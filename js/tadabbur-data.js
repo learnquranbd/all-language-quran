@@ -38971,6 +38971,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No one passes beyond Allah's reach, so stop running from what you owe Him and turn to Him while the warning can still be acted on.",
     "lessonBn": "আল্লাহর নাগালের বাইরে কেউ যেতে পারে না। তাই তাঁর কাছে যা পাওনা, তা থেকে পালানো বন্ধ করুন, আর সতর্কবাণী কাজে লাগানোর সময় থাকতেই তাঁর দিকে ফিরুন।"
+  },
+  "55:43": {
+    "reflectionEn": "The scene has moved quickly. The criminals have been known by their marks and seized by forelock and foot. Now a sentence is spoken over them, and even the words 'it will be said' are left unwritten; the context carries them. This is Hell, which the criminals deny. For years it was news: a warning recited, heard, and set aside. Now it stands before their eyes, and the one thing they refused to believe is the one thing they cannot stop seeing. The verse reaches me while it is still news. Hell is described to me here, not shown. What I do with a warning I can still only hear is the whole of my chance.",
+    "reflectionBn": "দৃশ্য দ্রুত এগিয়ে গেছে। চিহ্ন দেখে অপরাধীদের চেনা হয়ে গেছে, কপালের চুল আর পা ধরে পাকড়াওও শেষ। এবার তাদের সামনে একটি কথা বলা হয়। 'বলা হবে' কথাটুকুও আয়াতে লেখা নেই, প্রসঙ্গই তা বুঝিয়ে দেয়। এই সেই জাহান্নাম, অপরাধীরা যাকে মিথ্যা বলে। বছরের পর বছর এটা ছিল শুধু খবর। তিলাওয়াত হয়েছে, কানে এসেছে, তারা পাশে সরিয়ে রেখেছে। আজ তা চোখের সামনে দাঁড়িয়ে। যে জিনিস তারা বিশ্বাস করতে চায়নি, এখন সেটা থেকেই চোখ ফেরানোর উপায় নেই। আয়াতটি আমার কাছে পৌঁছাচ্ছে এমন সময়, যখন তা এখনো খবর। জাহান্নামের কথা এখানে আমাকে শোনানো হচ্ছে, দেখানো হচ্ছে না। যে সতর্কবাণী এখনো কেবল শুনতে পাই, তা নিয়ে আমি কী করি, আমার সুযোগ পুরোটাই সেখানে।",
+    "pointsEn": [
+      "Which warning of the Qur'an do I hear most often and act on least?",
+      "Is there something I deny not with my tongue but with the way I spend my days?",
+      "If what I have been told about the Hereafter stood in front of me today, what would I change first?",
+      "Do I treat the Fire as a real place I have been warned of, or as a word that belongs to sermons?",
+      "When I read 'the criminals', whom do I picture, and have I counted myself among those being warned?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন সতর্কবাণী আমি সবচেয়ে বেশি শুনি, অথচ সবচেয়ে কম মানি?",
+      "এমন কিছু কি আছে, যা আমি মুখে অস্বীকার করি না, কিন্তু দিন কাটানোর ধরন দিয়ে অস্বীকার করে চলেছি?",
+      "আখিরাত সম্পর্কে যা শুনেছি, তা যদি আজই আমার সামনে এসে দাঁড়াত, প্রথমে আমি কী বদলাতাম?",
+      "জাহান্নামকে কি আমি সত্যিকারের এক জায়গা মনে করি, যার ব্যাপারে আমাকে সতর্ক করা হয়েছে? নাকি এটা আমার কাছে শুধু ওয়াজের একটি শব্দ?",
+      "'অপরাধীরা' পড়লে আমার মনে কাদের ছবি ভাসে? যাদের সতর্ক করা হচ্ছে, তাদের মধ্যে নিজেকে কি গুনেছি?"
+    ],
+    "lessonEn": "Believe the warning of the Fire now, while it is still news you can only hear, and act on it before it becomes a sight no one can turn from.",
+    "lessonBn": "জাহান্নামের সতর্কবাণী এখনই বিশ্বাস করুন, যখন তা কেবল কানে শোনা খবর। দেখা জিনিসে পরিণত হওয়ার আগেই সে অনুযায়ী আমল করুন, কারণ তখন আর চোখ ফেরানোর পথ থাকবে না।"
   }
 };
 

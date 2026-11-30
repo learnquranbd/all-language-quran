@@ -2191,6 +2191,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "This, Said at the Edge",
+          "bn": "কিনারায় উচ্চারিত 'এই'"
+        },
+        "p": [
+          {
+            "en": "Ar-Rahman has brought the criminals to the edge. In 55:41, already covered, they are known by their marks and seized by the forelocks and the feet; the refrain follows in 55:42. Then 55:43 speaks six Arabic words: hadhihi jahannamu allati yukadhdhibu biha al-mujrimun, this is Hell, which the criminals deny. The next verse, 55:44, has them going round between it and scalding water, and the refrain returns in 55:45. After that, from 55:46, the surah turns to the two gardens promised to whoever fears standing before his Lord.",
+            "bn": "আর-রহমান অপরাধীদের এনে দাঁড় করিয়েছে একেবারে কিনারায়। ৫৫:৪১ আয়াতে, যার আলোচনা আগেই হয়েছে, তাদের চেনা যায় চিহ্ন দেখে, আর পাকড়াও করা হয় কপালের চুল ও পা ধরে। ৫৫:৪২ আয়াতে ফিরে আসে সেই পুনরাবৃত্ত প্রশ্ন। তারপর ৫৫:৪৩ আয়াতে আরবিতে ছয়টি শব্দ: হাযিহী জাহান্নামুল্লাতী ইউকাযযিবু বিহাল মুজরিমূন। এই সেই জাহান্নাম, অপরাধীরা যাকে মিথ্যা বলে। পরের আয়াত ৫৫:৪৪-এ তারা জাহান্নাম আর ফুটন্ত পানির মাঝে ঘুরপাক খায়, আর ৫৫:৪৫-এ প্রশ্নটি আবার আসে। এরপর ৫৫:৪৬ থেকে সূরা চলে যায় দুই বাগানের কথায়, যা রবের সামনে দাঁড়ানোর ভয় রাখে এমন মানুষের জন্য।"
+          },
+          {
+            "en": "The verse opens with hadhihi, this, a word that points at something near and in view. It does not describe Hell, give its depth, or name its keepers. It points. Everything the surah has said about the Day so far has been heard; here something is presented as seen. Then a relative clause does the real work: the Hell which the criminals deny. What is being identified is not only a place but a place that had been spoken of before, and that some had refused to believe in.",
+            "bn": "আয়াত শুরু হয় হাযিহী দিয়ে, মানে 'এই'। শব্দটি কাছের, চোখের সামনে থাকা কিছুর দিকে ইশারা করে। জাহান্নামের বর্ণনা এখানে নেই। কত গভীর, কারা পাহারায়, কিছুই বলা নেই। আছে শুধু আঙুল তুলে দেখিয়ে দেওয়া। দিনটি নিয়ে সূরা এ পর্যন্ত যা বলেছে, সবই ছিল শোনার জিনিস। এখানে কিছু একটা হাজির করা হচ্ছে দেখার জিনিস হিসেবে। এরপর একটি বাক্যাংশ আসল কাজটা করে: যে জাহান্নামকে অপরাধীরা মিথ্যা বলে। চিনিয়ে দেওয়া হচ্ছে শুধু একটি জায়গা নয়। এ এমন জায়গা, যার কথা আগেই বলা হয়েছিল, আর কিছু মানুষ তা বিশ্বাস করতে রাজি হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words the Verse Leaves Out",
+          "bn": "আয়াতে না-লেখা কথা"
+        },
+        "p": [
+          {
+            "en": "Who says this, and to whom? At-Tabari answers first with grammar. The verse means: it will be said to these criminals, the ones Allah has told us will be known on the Day of Resurrection by their marks when they are seized by forelocks and feet, this is Hell which the criminals deny. The word yuqal, it will be said, is left out, he explains, because the speech itself shows that it is meant. The verse does not say who speaks, and at-Tabari adds no name.",
+            "bn": "কে বলছে, কাকে বলছে? তাবারী প্রথমে জবাব দেন ব্যাকরণ দিয়ে। আয়াতের অর্থ এই: অপরাধীদের বলা হবে, 'এই সেই জাহান্নাম, অপরাধীরা যাকে মিথ্যা বলে।' এরা সেই অপরাধী, যাদের সম্পর্কে আল্লাহ জানিয়েছেন, কিয়ামতের দিন কপালের চুল ও পা ধরে পাকড়াও করার সময় চিহ্ন দেখে তাদের চেনা যাবে। তাবারীর ব্যাখ্যায় 'ইউকাল', অর্থাৎ 'বলা হবে' শব্দটি বাদ দেওয়া হয়েছে, কারণ কথার ধরনই বুঝিয়ে দেয় যে সেটাই উদ্দেশ্য। কে বলবে, আয়াত তা জানায় না। তাবারীও কোনো নাম যোগ করেন না।"
+          },
+          {
+            "en": "The other commentators supply the same word without stopping to argue for it. The Muyassar opens its gloss with it is said to these criminals; al-Qurtubi with it is said to them; as-Sa'di with it is said to those who deny the promise and the threat. Al-Baghawi writes thumma yuqalu lahum, then it is said to them, so that the words follow on from the seizing of 55:41. The Qur'an uses the full form elsewhere: in 83:17, thumma yuqalu hadha alladhi kuntum bihi tukadhdhibun, then it will be said, this is what you used to deny.",
+            "bn": "অন্য তাফসীরকারেরা যুক্তি না দেখিয়েই একই শব্দ জুড়ে দেন। মুয়াসসার ব্যাখ্যা শুরু করে এভাবে: এই অপরাধীদের বলা হবে। কুরতুবী লেখেন: তাদের বলা হবে। সা'দী লেখেন: যারা প্রতিশ্রুতি আর হুঁশিয়ারিকে মিথ্যা বলেছে, তাদের বলা হবে। বাগাভী লেখেন সুম্মা ইউকালু লাহুম, তারপর তাদের বলা হবে। 'তারপর' শব্দটি কথাটিকে ৫৫:৪১-এর পাকড়াওয়ের পরে এনে বসায়। কুরআন অন্য জায়গায় পুরো রূপটাই ব্যবহার করেছে। ৮৩:১৭ আয়াতে আছে: সুম্মা ইউকালু হাযাল্লাযী কুনতুম বিহী তুকাযযিবূন। তারপর বলা হবে, এটাই সেই জিনিস, যাকে তোমরা মিথ্যা বলতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Report to Sight",
+          "bn": "খবর থেকে চোখের দেখা"
+        },
+        "p": [
+          {
+            "en": "What exactly had been denied? Al-Qurtubi's one-line gloss frames it as news: this is the Fire you were told of, and you denied it. The denial he describes is a response to a report. Someone brought word of this Fire, and the word was rejected. Ibn Kathir names the object more sharply: this is the Fire whose very existence you used to deny. On his reading the criminals did not merely doubt how hot it would be or how long it would last; they refused to grant that it was there at all.",
+            "bn": "ঠিক কী অস্বীকার করা হয়েছিল? কুরতুবীর এক লাইনের ব্যাখ্যা বিষয়টিকে খবরের ভাষায় বলে: এ সেই আগুন, যার খবর তোমাদের দেওয়া হয়েছিল, আর তোমরা তা মিথ্যা বলেছিলে। তাঁর বর্ণনায় অস্বীকার ছিল একটি সংবাদের জবাব। কেউ এই আগুনের খবর এনেছিল, আর সে খবর ফিরিয়ে দেওয়া হয়েছিল। ইবন কাসীর বিষয়টিকে আরও ধারালো করে বলেন: এ সেই আগুন, যার অস্তিত্বই তোমরা অস্বীকার করতে। তাঁর ব্যাখ্যায় অপরাধীরা শুধু এর তাপ কত বা এটা কত দিন থাকবে, তা নিয়ে সন্দেহ করেনি। এটা যে আদৌ আছে, সেটাই তারা মানতে রাজি ছিল না।"
+          },
+          {
+            "en": "Ibn Kathir then completes the sentence: here it is, present, and you are watching it with your own eyes, 'iyanan. The abridged English gives it as: now you see it before your eyes. The weight of the verse sits in that change of state. What was once a report, open to being accepted or refused, is now a sight that allows neither. Belief was asked of them while it still meant trusting whoever told them; on that Day nothing is left to trust, only something to see.",
+            "bn": "এরপর ইবন কাসীর বাক্যটি শেষ করেন: এই তো সেটা, হাজির, তোমরা নিজের চোখে তা দেখছ, 'ইয়ানান। সংক্ষিপ্ত ইংরেজি সংস্করণে কথাটি এভাবে আছে: এখন তোমরা তা চোখের সামনে দেখছ। আয়াতের পুরো ভার এই অবস্থা-বদলের ওপর। যা একদিন ছিল খবর, মানা বা না-মানা দুটোরই সুযোগ ছিল, তা এখন চোখের দেখা। সেখানে মানা বা না-মানার কোনো প্রশ্নই আর ওঠে না। তাদের কাছে ঈমান চাওয়া হয়েছিল তখন, যখন তার মানে ছিল খবরদাতার ওপর আস্থা রাখা। সেদিন আস্থা রাখার কিছু থাকবে না, থাকবে শুধু দেখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rebuke in Four Words",
+          "bn": "চার শব্দে ভর্ৎসনা"
+        },
+        "p": [
+          {
+            "en": "Why say it at all, when they can see it? Ibn Kathir answers that the words are spoken to them as taqri' and tawbikh, reproach and rebuke, and as tasghir and tahqir, belittling and humiliation. The abridged English renders the four as chastised, criticised, disgraced and belittled. The Muyassar names two of them: it is said to the criminals in rebuke and humiliation. On this reading the sentence is not information. Nobody standing at the edge of Hell needs to be told where he is. It is a verdict on the denial itself.",
+            "bn": "চোখের সামনেই যখন দেখছে, তখন কথাটা বলার দরকার কী? ইবন কাসীর জবাব দেন, কথাটি তাদের বলা হবে তাকরী' আর তাওবীখ হিসেবে, মানে ধমক আর তিরস্কার। সেই সঙ্গে তাসগীর আর তাহকীর হিসেবে, মানে ছোট করা আর লাঞ্ছিত করা। সংক্ষিপ্ত ইংরেজি সংস্করণ এই চারটিকে প্রকাশ করেছে শাসানো, নিন্দা, অপমান আর হেয় করা বলে। মুয়াসসার এর দুটির নাম নেয়: অপরাধীদের এ কথা বলা হবে তিরস্কার আর লাঞ্ছনার জন্য। এ ব্যাখ্যায় বাক্যটি কোনো তথ্য নয়। জাহান্নামের কিনারায় দাঁড়ানো কাউকে বলে দিতে হয় না সে কোথায়। কথাটি আসলে তাদের অস্বীকারের ওপর রায়।"
+          },
+          {
+            "en": "As-Sa'di says when the words come: they are said to those who denied the promise and the threat at the moment Hell is set ablaze. Then he turns their own stance back on them, in a line of bitter irony: fa-l-yahna'hum takdhibuhum biha, so let their denial of it be a pleasure to them now. Let them taste, he continues, of its punishment, its exemplary torment, its blaze and its shackles, what is the recompense of their denial. The sentence they hear is the account of what they chose.",
+            "bn": "কথাটি কখন বলা হবে, সা'দী তা জানান: যখন জাহান্নামকে দাউদাউ করে জ্বালানো হবে, তখন বলা হবে তাদের, যারা প্রতিশ্রুতি আর হুঁশিয়ারিকে মিথ্যা বলেছিল। তারপর তিনি তাদের নিজেদের অবস্থানই তাদের দিকে ফিরিয়ে দেন, তীব্র বিদ্রূপভরা এক লাইনে: ফালইয়াহনা'হুম তাকযীবুহুম বিহা। এখন তাদের সেই অস্বীকার তাদের জন্য সুখের হোক! তিনি আরও বলেন, এর শাস্তি, এর দৃষ্টান্তমূলক আজাব, এর লেলিহান আগুন আর এর শিকল থেকে তারা স্বাদ নিক, যা তাদের অস্বীকারের প্রতিদান। যে কথা তারা শোনে, তা আসলে তাদের নিজেদের বেছে নেওয়া পথের হিসাব।"
+          },
+          {
+            "en": "Read together, the commentators see one sentence doing three things. It identifies the place, it recalls the old denial, and it lays the shame of that denial on those who made it. None of them treats this as a point of dispute; they differ only in what they bring forward. Al-Qurtubi foregrounds the report that was rejected, Ibn Kathir the existence that was denied and is now seen, as-Sa'di the recompense the denial has earned.",
+            "bn": "সব মিলিয়ে পড়লে দেখা যায়, তাফসীরকারদের চোখে একটি বাক্য তিনটি কাজ করে। জায়গাটিকে চিনিয়ে দেয়, পুরোনো অস্বীকারের কথা মনে করিয়ে দেয়, আর সেই অস্বীকারের লজ্জা চাপিয়ে দেয় অস্বীকারকারীদের ঘাড়ে। কেউই এটাকে মতভেদের বিষয় বানাননি। পার্থক্য শুধু এটুকু, কে কোন দিকটা সামনে আনেন। কুরতুবী সামনে আনেন ফিরিয়ে দেওয়া খবরকে। ইবন কাসীর আনেন সেই অস্তিত্বকে, যা অস্বীকার করা হয়েছিল আর এখন চোখে দেখা যাচ্ছে। সা'দী আনেন সেই প্রতিদান, যা অস্বীকারের বিনিময়ে তাদের প্রাপ্য হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming the Mujrimun",
+          "bn": "মুজরিমূন বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "Al-mujrimun, the criminals, is the same word that opens the scene in 55:41, and the commentators fill it in from different sides. At-Tabari ties it straight back to that verse: these are the criminals whom Allah has said will be known by their marks and seized by forelock and foot. The article on 55:41 sets out what the marks are and how the seizing is pictured, and none of that is repeated here. For at-Tabari, the criminals of this verse are simply the criminals of that one.",
+            "bn": "আল-মুজরিমূন, অপরাধীরা। ৫৫:৪১ আয়াতে দৃশ্যটি শুরু হয়েছিল এই শব্দ দিয়েই। তাফসীরকারেরা শব্দটির অর্থ খোলেন ভিন্ন ভিন্ন দিক থেকে। তাবারী একে সরাসরি ওই আয়াতের সঙ্গে জুড়ে দেন: এরা সেই অপরাধী, যাদের সম্পর্কে আল্লাহ বলেছেন, চিহ্ন দেখে তাদের চেনা যাবে আর কপালের চুল ও পা ধরে পাকড়াও করা হবে। চিহ্নগুলো কী, পাকড়াওয়ের ছবি কেমন, তা ৫৫:৪১-এর আলোচনায় আছে, এখানে আর বলা হচ্ছে না। তাবারীর কাছে এ আয়াতের অপরাধী আর ওই আয়াতের অপরাধী একই মানুষ।"
+          },
+          {
+            "en": "Al-Baghawi gives the word a single gloss: al-mushrikun, those who associate partners with Allah. As-Sa'di describes them by what they did: those who denied al-wa'd wal-wa'id, the promise and the threat. The abridged English Ibn Kathir says these words will be said to the disbelievers. None of them argues against the others. Al-Baghawi names their belief, as-Sa'di their answer to the promise and the threat, at-Tabari their place in the scene. Ma'arif al-Qur'an's note on this passage discusses the marks and the seizing of 55:41, and adds nothing on 55:43.",
+            "bn": "বাগাভী শব্দটির একটিমাত্র ব্যাখ্যা দেন: আল-মুশরিকূন, যারা আল্লাহর সঙ্গে শরিক করে। সা'দী তাদের চেনান কাজ দিয়ে: যারা আল-ওয়া'দ ওয়াল-ওয়াঈদ, অর্থাৎ প্রতিশ্রুতি আর হুঁশিয়ারিকে মিথ্যা বলেছে। সংক্ষিপ্ত ইংরেজি ইবন কাসীর বলে, কথাগুলো বলা হবে কাফিরদের। কেউ কারও বিরুদ্ধে যুক্তি দেননি। বাগাভী বলেন তাদের বিশ্বাসের কথা, সা'দী বলেন প্রতিশ্রুতি আর হুঁশিয়ারির প্রতি তাদের জবাবের কথা, তাবারী বলেন দৃশ্যে তাদের জায়গার কথা। মাআরিফুল কুরআনের এ অংশের টীকা ৫৫:৪১-এর চিহ্ন আর পাকড়াও নিয়ে কথা বলে, ৫৫:৪৩ নিয়ে নতুন কিছু যোগ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Present-Tense Denial",
+          "bn": "চলমান কালের অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "The verb is yukadhdhibu, an imperfect, the form Arabic uses for what is ongoing or habitual: the Hell which the criminals deny, not which they denied. The commentators place that denial in the life before. The Muyassar adds a phrase to the verse: which the criminals deny fid-dunya, in the world. Al-Qurtubi turns it into a simple past, fa-kadhdhabtum, and you denied it; Ibn Kathir into a past habit, kuntum tukadhdhibuna, you used to deny. All three read the denial as something done before this moment and now being named.",
+            "bn": "ক্রিয়াটি ইউকাযযিবু। আরবিতে এই রূপ দিয়ে চলমান বা অভ্যাসগত কাজ বোঝানো হয়: যে জাহান্নামকে অপরাধীরা মিথ্যা বলে, 'বলেছিল' নয়। তাফসীরকারেরা এই অস্বীকারকে রাখেন আগের জীবনে। মুয়াসসার আয়াতের সঙ্গে একটি কথা যোগ করে: অপরাধীরা দুনিয়ায় যাকে মিথ্যা বলে, ফিদ-দুনইয়া। কুরতুবী একে করেন সাধারণ অতীত, ফাকাযযাবতুম, আর তোমরা তা মিথ্যা বলেছিলে। ইবন কাসীর করেন অতীতের অভ্যাস, কুনতুম তুকাযযিবূনা, তোমরা মিথ্যা বলতে। তিনজনই অস্বীকারকে দেখেন এ মুহূর্তের আগে করা কাজ হিসেবে, যার কথা এখন তুলে ধরা হচ্ছে।"
+          },
+          {
+            "en": "Notice the person, too. The commentators speak to the criminals as you, and where the Qur'an addresses the deniers directly it does the same: in 52:14, hadhihi an-naru allati kuntum biha tukadhdhibun, this is the Fire which you used to deny, and in 34:42, already covered, taste the punishment of the Fire which you used to deny. This verse says neither you nor used to. It names them from outside, with a present-tense verb. Recited today, it describes a denial without saying when it ends, and the listener may ask whether it describes him.",
+            "bn": "সম্বোধনের দিকেও খেয়াল করুন। তাফসীরকারেরা অপরাধীদের সঙ্গে কথা বলেন 'তোমরা' বলে। কুরআন যেখানে অস্বীকারকারীদের সরাসরি ডাকে, সেখানেও তাই। ৫২:১৪ আয়াতে আছে: হাযিহিন নারুল্লাতী কুনতুম বিহা তুকাযযিবূন, এ সেই আগুন, যাকে তোমরা মিথ্যা বলতে। ৩৪:৪২ আয়াতে, যার আলোচনা আগেই হয়েছে: আগুনের সেই শাস্তি আস্বাদন করো, যাকে তোমরা মিথ্যা বলতে। এ আয়াতে 'তোমরা'ও নেই, 'বলতে'ও নেই। তাদের কথা বলা হয় বাইরে থেকে, 'অপরাধীরা' বলে, আর ক্রিয়াটি চলমান কালের। আজ তিলাওয়াত করলে আয়াতটি এমন এক অস্বীকারের কথা বলে, যার শেষ কবে, তা বলা নেই। শ্রোতা নিজেকে জিজ্ঞেস করতে পারেন, কথাটা তাঁর বেলায়ও খাটে কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reading in the Dual",
+          "bn": "দ্বিবচনে এক কিরাআত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari adds a report introduced with dhukira, it has been mentioned: that in the reading of 'Abdullah, that is Ibn Mas'ud, the words run wa hadhihi jahannamu allati kuntuma biha tukadhdhibani, tasliyaniha, la tamutani fiha wa la tahyayan. This is Hell which you two used to deny; you two will burn in it, neither dying in it nor living. He gives no chain for it. The wording sits outside the canonical text and is not recited as Qur'an; the verse recited is the six words above. Here it serves only to explain the sense.",
+            "bn": "তাবারী এরপর একটি বর্ণনা যোগ করেন 'যুকিরা' শব্দ দিয়ে, মানে 'উল্লেখ করা হয়েছে'। তা হলো, আবদুল্লাহ ইবন মাসঊদ (রাঃ)-এর কিরাআতে শব্দগুলো এরকম: ওয়া হাযিহী জাহান্নামুল্লাতী কুনতুমা বিহা তুকাযযিবান, তাসলাইয়ানিহা, লা তামূতানি ফীহা ওয়া লা তাহইয়ায়ান। এই সেই জাহান্নাম, যাকে তোমরা দুজন মিথ্যা বলতে। তোমরা দুজন এতে দগ্ধ হবে, এতে মরবেও না, বাঁচবেও না। তাবারী এর কোনো সনদ দেন না। এ শব্দরূপ কুরআনের স্বীকৃত পাঠের বাইরে, কুরআন হিসেবে তিলাওয়াত করা হয় না। তিলাওয়াতের আয়াত ওপরের ছয়টি শব্দই। এখানে এর কাজ শুধু অর্থ বুঝিয়ে দেওয়া।"
+          },
+          {
+            "en": "Two things in this wording stand out. It speaks in the second person, the you the commentators supply. And it uses the dual, kuntuma and tukadhdhibani, the form of the refrain that surrounds the verse, fa-bi-ayyi ala'i rabbikuma tukadhdhiban, which of your Lord's favours will you two deny. An editor's note in the printed at-Tabari adds that al-Farra' records this reading with one more word after tahyayan: tatufan, you two will go round, the dual of the verb that opens the next verse. What 55:44 describes is left to that verse.",
+            "bn": "এ শব্দরূপে দুটি জিনিস চোখে পড়ে। এটি সরাসরি সম্বোধন করে। তাফসীরকারেরা যে 'তোমরা' জুড়ে দেন, তা এখানে শব্দেই আছে। আর এতে আছে দ্বিবচন, কুনতুমা আর তুকাযযিবান। আয়াতের চারপাশে ফিরে ফিরে আসা প্রশ্নেও ঠিক এই রূপ: ফাবিআইয়ি আলা-ই রাব্বিকুমা তুকাযযিবান, তোমরা দুজন তোমাদের রবের কোন কোন অনুগ্রহ অস্বীকার করবে? তাবারীর মুদ্রিত সংস্করণে সম্পাদকের একটি টীকা জানায়, ফাররা এই কিরাআত উল্লেখ করেছেন তাহইয়ায়ান-এর পরে আরও একটি শব্দসহ: তাতূফান, তোমরা দুজন ঘুরপাক খাবে। পরের আয়াত যে ক্রিয়া দিয়ে শুরু, এটি তারই দ্বিবচন। ৫৫:৪৪ যা বর্ণনা করে, তা সেই আয়াতের আলোচনার জন্যই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard Elsewhere in the Qur'an",
+          "bn": "অন্য সূরায় একই বাক্য"
+        },
+        "p": [
+          {
+            "en": "The Qur'an speaks this sentence in other places too, almost word for word. 52:14 has been quoted above. In 36:63: hadhihi jahannamu allati kuntum tu'adun, this is Hell which you were promised, followed in 36:64 by the command to burn in it today for what you used to disbelieve. In 32:20 those who defiantly disobeyed are returned to the Fire each time they try to leave it, and told to taste the punishment of the Fire which they used to deny. In 77:29 the deniers are told to go on to what they used to deny.",
+            "bn": "এই বাক্য কুরআনে অন্য জায়গায়ও এসেছে, প্রায় হুবহু। ৫২:১৪ আয়াত ওপরে উদ্ধৃত হয়েছে। ৩৬:৬৩ আয়াতে আছে: হাযিহী জাহান্নামুল্লাতী কুনতুম তূ'আদূন, এই সেই জাহান্নাম, যার ওয়াদা তোমাদের দেওয়া হয়েছিল। এর পরেই ৩৬:৬৪ আয়াতে হুকুম আসে: তোমরা যে কুফরি করতে, তার কারণে আজ এতে প্রবেশ করে দগ্ধ হও। ৩২:২০ আয়াতে নাফরমানেরা যতবার আগুন থেকে বের হতে চায়, ততবার তাদের সেখানেই ফিরিয়ে দেওয়া হয়। তাদের বলা হয়: সেই আগুনের শাস্তি আস্বাদন করো, যাকে তোমরা মিথ্যা বলতে। ৭৭:২৯ আয়াতে অস্বীকারকারীদের বলা হয়: চলো সেই জিনিসের দিকে, যাকে তোমরা মিথ্যা বলতে।"
+          },
+          {
+            "en": "Set beside these, 55:43 is the plainest of them: no you, no used to, no command, only the pointing and the naming. Ibn Kathir, explaining 55:44 in the abridged English, cites 40:71 and 40:72, the collars and chains, then the boiling water and the Fire; that belongs to the next verse. No commentary consulted for this verse attaches a hadith to 55:43, and none gives an occasion of revelation for it. What the verse has to say, it says on its own.",
+            "bn": "এগুলোর পাশে রাখলে ৫৫:৪৩ সবচেয়ে সাদামাটা। 'তোমরা' নেই, 'বলতে' নেই, কোনো হুকুমও নেই। আছে শুধু আঙুল তুলে দেখানো আর নাম বলা। সংক্ষিপ্ত ইংরেজি ইবন কাসীর ৫৫:৪৪-এর ব্যাখ্যায় ৪০:৭১ ও ৪০:৭২ উদ্ধৃত করেন: গলায় বেড়ি আর শিকল, তারপর ফুটন্ত পানি আর আগুন। সেটা পরের আয়াতের প্রসঙ্গ। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই ৫৫:৪৩-এর সঙ্গে কোনো হাদীস যুক্ত করেনি, নাজিলের কোনো প্রেক্ষাপটও উল্লেখ করেনি। আয়াতটির যা বলার, তা সে নিজেই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While It Is Still News",
+          "bn": "যতক্ষণ তা শুধু খবর"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a scene of the Day, and the criminals in it are the ones the text describes. It licenses nothing against any living person or community, and gives no reader a label to fix on a neighbour, a rival or a people today. The commentators gloss the word as those who associate partners with Allah, or those who denied the promise and the threat; who is finally found among them on that Day is known to Allah alone, and the verse hands that knowledge to no one else.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কিয়ামতের দিনের একটি দৃশ্য বর্ণনা করে, আর এর অপরাধীরা তারাই, যাদের কথা আয়াত নিজে বলেছে। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে আয়াতটি কিছুরই অনুমতি দেয় না। আজ কোনো প্রতিবেশী, প্রতিপক্ষ বা কোনো জাতির গায়ে এই নাম সেঁটে দেওয়ার অধিকারও কোনো পাঠককে দেয় না। তাফসীরকারেরা শব্দটির ব্যাখ্যা দেন মুশরিক বলে, কিংবা যারা প্রতিশ্রুতি আর হুঁশিয়ারিকে মিথ্যা বলেছে, তারা বলে। সেদিন শেষ পর্যন্ত কারা তাদের মধ্যে থাকবে, তা কেবল আল্লাহ জানেন। আয়াতটি সে জ্ঞান আর কারও হাতে তুলে দেয় না।"
+          },
+          {
+            "en": "For the reader, the lesson sits in the gap between hearing and seeing. On that Day the Fire is pointed at, and pointing ends the argument. Here it is only told, and telling still leaves room to choose. The article on 55:41 closes on Ibn Kathir's remark about warnings such as these and why the refrain follows them; it is enough to point back to it. The refrain of 55:45 will ask its question again. Until then the Fire is still news, and news asks to be believed before it has to be seen.",
+            "bn": "পাঠকের শিক্ষা লুকিয়ে আছে শোনা আর দেখার মাঝখানের ফাঁকটুকুতে। সেদিন আগুনের দিকে আঙুল তোলা হবে, আর তাতেই সব তর্ক শেষ। এখানে তা শুধু বলা হচ্ছে, আর বলার মধ্যে এখনো বেছে নেওয়ার সুযোগ থাকে। ৫৫:৪১-এর আলোচনা শেষ হয়েছে এমন সতর্কবাণী নিয়ে ইবন কাসীরের মন্তব্যে, আর সেখানে আছে কেন এরপর প্রশ্নটি ফিরে আসে। সেদিকে ইশারা করাই এখানে যথেষ্ট। ৫৫:৪৫ আয়াতে প্রশ্নটি আবার আসবে। ততক্ষণ জাহান্নাম এখনো খবর। আর খবর চায়, চোখে দেখার আগেই তাকে বিশ্বাস করা হোক।"
+          }
+        ]
+      }
+    ]
+  },
   "55:46-47": {
     "sections": [
       {
