@@ -760,6 +760,7 @@
  "wa_diff_hard": "Difficile",
  "wa_hard_hint": "Le mode difficile ajoute des mots leurres tirés de versets proches",
  "mem_mode_record": "Enregistrer et vérifier",
+ "mem_mode_app": "Application Android (Quran Hifz)",
  "rec_title": "Enregistrer et s'auto-évaluer",
  "rec_subtitle": "Récitez de mémoire, réécoutez-vous et marquez chaque verset correct ou incorrect.",
  "rec_start": "Enregistrer",

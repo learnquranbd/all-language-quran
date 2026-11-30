@@ -760,6 +760,7 @@
  "wa_diff_hard": "Schwer",
  "wa_hard_hint": "Der schwere Modus mischt zusätzliche Köderwörter aus benachbarten Versen ein",
  "mem_mode_record": "Aufnehmen und prüfen",
+ "mem_mode_app": "Android-App (Quran Hifz)",
  "rec_title": "Aufnehmen & selbst prüfen",
  "rec_subtitle": "Rezitiere aus dem Gedächtnis, höre es dir an und bewerte jeden Vers als richtig oder falsch.",
  "rec_start": "Aufnehmen",

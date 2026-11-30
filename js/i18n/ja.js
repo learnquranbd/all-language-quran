@@ -760,6 +760,7 @@
  "wa_diff_hard": "むずかしい",
  "wa_hard_hint": "むずかしいモードでは近くの節から余分なおとり単語が混ざります",
  "mem_mode_record": "録音と確認",
+ "mem_mode_app": "Androidアプリ (Quran Hifz)",
  "rec_title": "録音してセルフチェック",
  "rec_subtitle": "暗記から読誦し、再生して各節を正誤で判定しましょう。",
  "rec_start": "録音",

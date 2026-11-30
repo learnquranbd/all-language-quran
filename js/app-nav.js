@@ -17,7 +17,8 @@ const APP_NAV_PRIMARY = [
       { mode: 'speech', emoji: '🎙️', label: 'mem_mode_speech' },
       { mode: 'typing', emoji: '⌨️', label: 'mem_mode_typing' },
       { mode: 'arrange', emoji: '🔀', label: 'mem_mode_arrange' },
-      { mode: 'record', emoji: '🔴', label: 'mem_mode_record' }
+      { mode: 'record', emoji: '🔴', label: 'mem_mode_record' },
+      { href: 'https://quran-hifz-bd.web.app', emoji: '📲', label: 'mem_mode_app' }
     ] },
   { id: 'quran', emoji: '📖', label: 'nav_quran', children: [
       { tab: 'mushaf', emoji: '📗', label: 'mushaf' },
@@ -90,6 +91,15 @@ const APP_NAV_PRIMARY = [
 ];
 
 class AppNav {
+  /* A Memorize entry is an in-app mode, or (with href) an external link opened in a new tab. */
+  static modeItem(m) {
+    return m.href
+      ? { key: m.href, kind: 'link', emoji: m.emoji, label: m.label }
+      : { key: m.mode, kind: 'mode', emoji: m.emoji, label: m.label };
+  }
+
+  static openLink(url) { window.open(url, '_blank', 'noopener'); }
+
   constructor() {
     this.root = document.getElementById('app-nav');
     if (!this.root) return;
@@ -195,7 +205,7 @@ class AppNav {
       });
     }
     if (primary.modes) {
-      return primary.modes.map(m => ({ key: m.mode, kind: 'mode', emoji: m.emoji, label: m.label }));
+      return primary.modes.map(m => AppNav.modeItem(m));
     }
     return [];
   }
@@ -293,6 +303,7 @@ class AppNav {
     if (drill === 'letters') { this._hidePopup(); this.openLetterPractice(); return; }
     const kind = btn.getAttribute('data-popup-kind');
     const key = btn.getAttribute('data-popup-child');
+    if (kind === 'link') { this._hidePopup(); AppNav.openLink(key); return; }
     if (kind === 'children') {
       const p = APP_NAV_PRIMARY.find(x => x.id === key);
       if (p) { this.onPrimary(key); }
@@ -411,7 +422,7 @@ class AppNav {
           const hasSub = c.children || c.modes;
           return { ...c, key: hasSub ? c.id : (c.module || c.tab), kind: hasSub ? 'children' : (c.tab ? 'tab' : 'module') };
         })
-      : primary.modes.map(m => ({ key: m.mode, kind: 'mode', emoji: m.emoji, label: m.label }));
+      : primary.modes.map(m => AppNav.modeItem(m));
     this.root.innerHTML = `
       <button data-nav-back class="w-full flex items-center gap-2 px-3 py-2 mb-2 rounded-lg text-sm font-semibold text-gray-200 hover:bg-white/10 hover:text-white">
         <span class="text-lg leading-none rtl-flip">←</span><span>${this.tt('back')}</span>
@@ -461,6 +472,7 @@ class AppNav {
           return;
         }
         const key = btn.getAttribute('data-child');
+        if (kind === 'link') { AppNav.openLink(key); return; }
         if (kind === 'mode') this.openMemMode(key);
         else if (kind === 'tab') { this.switchTab(key); this.closeSidebarMobile(); }
         else this.openLearnModule(key);

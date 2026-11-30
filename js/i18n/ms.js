@@ -760,6 +760,7 @@
  "wa_diff_hard": "Sukar",
  "wa_hard_hint": "Mod sukar mencampurkan perkataan pengalih tambahan dari ayat berdekatan",
  "mem_mode_record": "Rakam dan Sahkan",
+ "mem_mode_app": "Aplikasi Android (Quran Hifz)",
  "rec_title": "Rakam & Semak Sendiri",
  "rec_subtitle": "Baca dari hafalan, mainkan semula, dan tandakan setiap ayat betul atau salah.",
  "rec_start": "Rakam",

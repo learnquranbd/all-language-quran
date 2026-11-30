@@ -668,6 +668,7 @@ const TRANSLATIONS = {
    "wa_no_words": "No word data for this verse.",
    "mem_mode_arrange": "Arrange Words",
    "mem_mode_record": "Record and Verify",
+   "mem_mode_app": "Android App (Quran Hifz)",
    "rec_title": "Record & Self-check",
    "rec_subtitle": "Recite from memory, play it back, and mark each ayah right or wrong.",
    "rec_start": "Record",

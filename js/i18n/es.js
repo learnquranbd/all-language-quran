@@ -760,6 +760,7 @@
  "wa_diff_hard": "Difícil",
  "wa_hard_hint": "El modo difícil añade palabras señuelo de aleyas cercanas",
  "mem_mode_record": "Grabar y verificar",
+ "mem_mode_app": "App para Android (Quran Hifz)",
  "rec_title": "Grabar y autocorregir",
  "rec_subtitle": "Recita de memoria, escúchate y marca cada aleya como correcta o incorrecta.",
  "rec_start": "Grabar",

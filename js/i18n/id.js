@@ -760,6 +760,7 @@
  "wa_diff_hard": "Sulit",
  "wa_hard_hint": "Mode sulit menambahkan kata pengecoh dari ayat-ayat terdekat",
  "mem_mode_record": "Rekam dan Verifikasi",
+ "mem_mode_app": "Aplikasi Android (Quran Hifz)",
  "rec_title": "Rekam & Koreksi Diri",
  "rec_subtitle": "Baca dari hafalan, putar ulang, lalu tandai setiap ayat benar atau salah.",
  "rec_start": "Rekam",

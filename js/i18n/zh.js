@@ -760,6 +760,7 @@
  "wa_diff_hard": "困难",
  "wa_hard_hint": "困难模式会混入邻近经文的额外干扰词",
  "mem_mode_record": "录音与验证",
+ "mem_mode_app": "安卓应用 (Quran Hifz)",
  "rec_title": "录音与自检",
  "rec_subtitle": "凭记忆诵念、回放，并标注每一节对错。",
  "rec_start": "录音",

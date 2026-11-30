@@ -760,6 +760,7 @@
  "wa_diff_hard": "Zor",
  "wa_hard_hint": "Zor modda yakın ayetlerden ek yanıltıcı kelimeler eklenir",
  "mem_mode_record": "Kaydet ve Doğrula",
+ "mem_mode_app": "Android Uygulaması (Quran Hifz)",
  "rec_title": "Kaydet ve Kendini Kontrol Et",
  "rec_subtitle": "Ezberden oku, geri dinle ve her ayeti doğru veya yanlış olarak işaretle.",
  "rec_start": "Kaydet",
