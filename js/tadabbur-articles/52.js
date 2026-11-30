@@ -455,6 +455,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "52:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Day Tied to a Verdict",
+          "bn": "রায়ের সঙ্গে বাঁধা এক দিন"
+        },
+        "p": [
+          {
+            "en": "Yawma tamuru al-sama'u mawra: on the Day the sky sways, a swaying. The verse is four Arabic words, and its first word does not open a new sentence. It reaches back. The surah opens with oaths, by the Mount, the inscribed Book, the frequented House, the roof raised high and the sea, and 52:7 and 52:8 give their answer: inna 'adhaba rabbika la-waqi', ma lahu min dafi', indeed the punishment of your Lord will surely fall; there is nothing that can avert it. This verse says when.",
+            "bn": "ইয়াওমা তামূরুস সামাউ মাওরা: যেদিন আকাশ দুলবে, প্রবলভাবে দুলবে। আরবিতে আয়াতটি চারটি শব্দের। এর প্রথম শব্দ নতুন কোনো বাক্য শুরু করে না, বরং পেছনের কথার সঙ্গে জুড়ে যায়। সূরার শুরুতে কয়েকটি শপথ: তূর পাহাড়, লিখিত কিতাব, আবাদ ঘর, সুউচ্চ ছাদ আর সমুদ্র। ৫২:৭ ও ৫২:৮ আয়াতে আসে সেই শপথের জবাব: ইন্না আযাবা রাব্বিকা লাওয়াকি', মা লাহূ মিন দাফি'। নিশ্চয়ই তোমার রবের আযাব আসবেই, কেউ তা ঠেকাতে পারবে না। কবে আসবে, এ আয়াত সেটাই জানায়।"
+          },
+          {
+            "en": "The commentators make the link explicit. At-Tabari restates the sentence whole, the punishment of your Lord will fall on the Day the sky sways, and says that yawm is attached to waqi'. Al-Qurtubi names waqi' as the word that governs yawm and spells out the sense: the punishment will fall on them on the Day of Resurrection, and that is the Day on which the sky sways. Al-Baghawi opens his note on this verse with one clause: then He made clear when it will fall.",
+            "bn": "তাফসীরকারেরা এই সংযোগটা খুলে বলেন। তাবারী পুরো বাক্যটা একসঙ্গে পড়েন: তোমার রবের আযাব আসবে সেদিন, যেদিন আকাশ দুলবে। তাঁর ভাষায়, ইয়াওম শব্দটি ওয়াকি' শব্দের সঙ্গে যুক্ত। কুরতুবী বলেন, ইয়াওম শব্দকে নিয়ন্ত্রণ করছে ওয়াকি'। অর্থাৎ কিয়ামতের দিন তাদের উপর আযাব আসবে, আর সেটাই সেই দিন, যেদিন আকাশ দুলবে। বাগাভী এ আয়াতের আলোচনা শুরু করেন ছোট্ট একটি কথায়: তারপর তিনি স্পষ্ট করে দিলেন, তা কবে আসবে।"
+          },
+          {
+            "en": "The Muyassar, which glosses 52:7 to 52:10 as a single passage, reads them as one running sentence: the punishment of your Lord, O Messenger, on the disbelievers will fall; nothing can hold it back when it falls; on the Day the sky moves, its order breaks down and its parts are shaken, at the end of the life of this world, and the mountains leave their places. In this reading the verse is not a separate scene. It is the time clause of a verdict already given under oath.",
+            "bn": "মুয়াসসার ৫২:৭ থেকে ৫২:১০ পর্যন্ত একসঙ্গে ব্যাখ্যা করে, আর পড়ে একটানা এক বাক্যের মতো। হে রাসূল, কাফিরদের উপর আপনার রবের আযাব আসবেই। যখন আসবে, কেউ তা আটকাতে পারবে না। সেদিন আকাশ নড়ে উঠবে, তার শৃঙ্খলা ভেঙে পড়বে, তার অংশগুলো কেঁপে উঠবে। সেটা হবে দুনিয়ার জীবনের শেষে, আর পাহাড়গুলো সরে যাবে নিজের জায়গা থেকে। এভাবে পড়লে আয়াতটি আলাদা কোনো দৃশ্য নয়। শপথ করে যে রায় আগেই ঘোষণা হয়েছে, এ আয়াত তার সময়টুকু বলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Roof Sworn By, Then Shaken",
+          "bn": "যে ছাদের শপথ, সেটাই কাঁপে"
+        },
+        "p": [
+          {
+            "en": "Among the oaths was wa-l-saqfi al-marfu', and by the roof raised high, in 52:5. The abridged English Ibn Kathir, in its grouped note on 52:1 to 52:10, reports from 'Ali ibn Abi Talib that the raised roof means the sky, and that 'Ali recited 21:32 with it: and We made the sky a protected roof, yet they turn away from its signs. It adds that Mujahid, Qatadah, as-Suddi, Ibn Jurayj and Ibn Zayd said the same, and that Ibn Jarir preferred it.",
+            "bn": "শপথগুলোর একটি ছিল ৫২:৫ আয়াতে: ওয়াস সাকফিল মারফূ', শপথ সুউচ্চ ছাদের। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৫২:১ থেকে ৫২:১০ পর্যন্ত এক সঙ্গে আলোচনা করেছে। সেখানে আলী ইবন আবী তালিব (রাঃ) থেকে বর্ণিত: উঁচু ছাদ মানে আকাশ। আর এর সঙ্গে তিনি ২১:৩২ আয়াত তিলাওয়াত করেন: আমি আকাশকে বানিয়েছি সুরক্ষিত ছাদ, তবু তারা তার নিদর্শনগুলো থেকে মুখ ফিরিয়ে রাখে। সেখানে আরও বলা হয়েছে, মুজাহিদ, কাতাদা, সুদ্দী, ইবন জুরাইজ ও ইবন যায়দ একই কথা বলেছেন, আর ইবন জারীর এ মতটিকেই অগ্রাধিকার দিয়েছেন।"
+          },
+          {
+            "en": "Read on that gloss, the surah does something quiet. The sky is first brought in as a witness to the oath, a roof lifted high and, in 21:32, kept safe. Four verses later it returns as the sign that the oath has come true: the same roof sways. What was sworn by because it stands is the thing whose standing gives way. The oath and its fulfilment are written on the one surface every listener can see by simply looking up.",
+            "bn": "এই ব্যাখ্যা ধরে পড়লে সূরাটি নিঃশব্দে একটা কাজ করে। প্রথমে আকাশ আসে শপথের সাক্ষী হয়ে, উঁচু করে তোলা এক ছাদ, ২১:৩২ আয়াতের ভাষায় সুরক্ষিত। চারটি আয়াত পরে সেই আকাশই ফিরে আসে শপথ পূর্ণ হওয়ার আলামত হয়ে: ওই ছাদই দুলতে থাকে। যা স্থির থাকে বলেই তার শপথ করা হয়েছিল, সেদিন তারই স্থিরতা ভেঙে পড়ে। শপথ আর তার পূরণ, দুটোই লেখা আছে এমন এক জায়গায়, যা যে কোনো শ্রোতা শুধু মাথা তুললেই দেখতে পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Palm Bending in the Wind",
+          "bn": "বাতাসে হেলে পড়া খেজুর গাছ"
+        },
+        "p": [
+          {
+            "en": "The main reports on mawr, from at-Tabari's chains to al-Baghawi's millstone and ship, are set out in the article on 52:10 and are not repeated here. Al-Qurtubi adds a small wordbook. The people of the language, he says, use mara al-shay'u yamuru mawran for a thing that moved, came and went, as the tall palm, al-nakhla al-'aydana, sways this way and that; tamawwur means the same. Abu 'Ubayda and al-Akhfash, he reports, gloss it as takaffa'u, to tilt from side to side.",
+            "bn": "মাওর নিয়ে প্রধান বর্ণনাগুলো, তাবারীর সনদসহ বর্ণনা থেকে বাগাভীর চাক্কি আর নৌকার উপমা পর্যন্ত, ৫২:১০ আয়াতের প্রবন্ধে বলা হয়ে গেছে। এখানে আর সেগুলো ফিরিয়ে আনা হচ্ছে না। কুরতুবী এর সঙ্গে ছোট্ট একটা শব্দকোষ যোগ করেন। তিনি বলেন, ভাষাবিদদের কাছে মারাশ শাইউ ইয়ামূরু মাওরান মানে জিনিসটা নড়ল, একবার এল, একবার গেল। ঠিক যেমন লম্বা খেজুর গাছ, আন-নাখলাতুল আইদানা, এদিক-ওদিক দোলে। তামাওউর শব্দেরও একই অর্থ। আবু উবাইদা ও আখফাশ এর ব্যাখ্যা দেন তাকাফফা' দিয়ে, অর্থাৎ এপাশ-ওপাশ হেলে পড়া।"
+          },
+          {
+            "en": "He then gives a second sense under it is said: tajri jaryan, it flows, a flowing. For this he quotes a line of Jarir in which the blood of the slain is said to tamur in the Tigris, running on until the river's water changed its colour. Here the word is not a sway in place but a current that keeps moving. Al-Qurtubi sets the two senses side by side, the swaying and the flowing, and does not choose between them for the sky.",
+            "bn": "এরপর 'বলা হয়' কথাটি দিয়ে তিনি দ্বিতীয় একটি অর্থ আনেন: তাজরী জারইয়ান, বয়ে চলা। এর প্রমাণে তিনি কবি জারীরের একটি পঙক্তি উদ্ধৃত করেন। সেখানে নিহতদের রক্ত দজলা নদীতে তামূর করছে, মানে বয়ে চলেছে, যতক্ষণ না নদীর পানির রং বদলে যায়। এখানে শব্দটা এক জায়গায় দাঁড়িয়ে দোলা নয়, বরং থামতে না জানা স্রোত। কুরতুবী দোলা আর বয়ে চলা, দুটি অর্থই পাশাপাশি রাখেন। আকাশের ক্ষেত্রে কোনটি, সে বিষয়ে তিনি কোনো রায় দেন না।"
+          },
+          {
+            "en": "The list goes on. Mawr is also a road, and he cites Tarafa's half-line, fawqa mawrin mu'abbadi, over a well-trodden road. It is the wave. A she-camel is mawwarat al-yad when quick in the foreleg, and a camel's upper arms tamur when they swing to and fro along its flank. People say la adri aghara am mara, I do not know whether he went down to the lowland or turned and came back to Najd. And mur, with a u, is dust carried by the wind.",
+            "bn": "তালিকা আরও লম্বা। মাওর মানে রাস্তাও। এর সাক্ষী হিসেবে তিনি তারাফার আধখানা পঙক্তি আনেন: ফাওকা মাওরিন মুআব্বাদি, পায়ে পায়ে মসৃণ হওয়া রাস্তার উপর। মাওর মানে ঢেউও। যে উটনীর সামনের পা দ্রুত চলে, তাকে বলে মাওয়ারাতুল ইয়াদ। উটের বাহু যখন পাঁজরের পাশ ঘেঁষে আগে-পিছে দোলে, তখনও বলা হয় তা তামূর করছে। লোকে বলে, লা আদরী আগারা আম মারা: জানি না সে নিচু ভূমির দিকে নেমে গেছে, নাকি ঘুরে নজদে ফিরে এসেছে। আর পেশ দিয়ে মূর মানে বাতাসে উড়ে আসা ধুলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Motion That Never Settles",
+          "bn": "যে নড়া থামে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi does not draw a lesson from his list, but a reader can notice what the entries share. A palm bending and returning, blood running on in a river, a wave, a road worn by feet going back and forth, a camel's arm swinging at its side, a traveller who went down or turned back, dust lifted and carried. None of them is a single jolt that ends. Each is a movement that goes and comes again, and does not come to rest.",
+            "bn": "কুরতুবী তাঁর তালিকা থেকে কোনো শিক্ষা টানেন না। তবে পাঠক খেয়াল করতে পারেন, সবগুলোর মধ্যে মিল কোথায়। বাঁকা হয়ে আবার সোজা হওয়া খেজুর গাছ, নদীতে বয়ে চলা রক্ত, ঢেউ, যাওয়া-আসায় ক্ষয়ে যাওয়া পথ, উটের পাশে দুলতে থাকা বাহু, যে মুসাফির এক দিকে গেল নাকি ফিরে এল কেউ জানে না, বাতাসে উড়ে চলা ধুলো। এর কোনোটাই একবারের ধাক্কা নয়, যা ঘটে শেষ হয়ে যায়। প্রতিটিই এমন নড়াচড়া, যা যায়, আবার আসে, কোথাও গিয়ে থিতু হয় না।"
+          },
+          {
+            "en": "That matches the shape of the verse itself, where the verb tamuru is followed by its own verbal noun, mawra, the motion named and then named again. As-Sa'di's gloss, discussed with 52:10, says the motion lasts in turmoil with no rest. What the wordbook adds is the kind of motion the word carries. The words al-Qurtubi gathers for it belong to a bending palm, a running current and wind-blown dust, and the verse sets that word on the sky the surah has just called a roof raised high.",
+            "bn": "আয়াতের গঠনও একই কথা বলে। তামূরু ক্রিয়ার পরেই আসে তারই ক্রিয়াবাচক বিশেষ্য মাওরা, একই নড়াচড়ার নাম দুবার। সা'দীর ব্যাখ্যা ৫২:১০ আয়াতের প্রবন্ধে আলোচিত হয়েছে: সেই নড়া চলতেই থাকবে অস্থিরতায়, কোনো বিরাম ছাড়া। শব্দকোষটি নতুন যা যোগ করে, তা হলো শব্দটির ভেতরের নড়ার ধরন। কুরতুবী এর জন্য যেসব প্রয়োগ জড়ো করেছেন, সেগুলো হেলে পড়া খেজুর গাছের, বয়ে চলা স্রোতের, বাতাসে ওড়া ধুলোর। আর আয়াত সেই শব্দটাই বসিয়েছে এমন আকাশের উপর, যাকে সূরাটি একটু আগেই সুউচ্চ ছাদ বলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Further Readings, Left Open",
+          "bn": "আরও কয়েকটি মত, খোলা রেখে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also carries readings that the list in at-Tabari does not. From Ibn 'Abbas he gives, without a chain: the sky will sway on that Day with all that is in it, and be thrown into turmoil. That wording differs from both reports at-Tabari relays from him, one of moving and one of splitting. Then, under it is said, comes a reading that moves the motion to the sky's dwellers: its people will revolve within it and surge into one another.",
+            "bn": "কুরতুবী এমন কয়েকটি মতও আনেন, যা তাবারীর তালিকায় নেই। ইবন আব্বাস (রাঃ) থেকে তিনি সনদ ছাড়া বর্ণনা করেন: সেদিন আকাশ তার ভেতরের সবকিছু নিয়ে দুলবে, আর অস্থির হয়ে উঠবে। তাবারী তাঁর থেকে যে দুটি বর্ণনা এনেছেন, একটিতে নড়ে ওঠা আর অন্যটিতে ফেটে যাওয়া, এর ভাষা দুটোর থেকেই আলাদা। এরপর 'বলা হয়' দিয়ে আসে আরেকটি মত, যেখানে নড়াচড়াটা আকাশের বাসিন্দাদের: সেখানকার অধিবাসীরা তার ভেতরে ঘুরপাক খাবে, একে অপরের উপর ঢেউয়ের মতো আছড়ে পড়বে।"
+          },
+          {
+            "en": "Al-Baghawi adds a name absent from the others: 'Ata' al-Khurasani, who said takhtalifu ajza'uha ba'duha fi ba'd, its parts will come and go among one another. Al-Baghawi then records, under it is said, that the sky will be in turmoil. 'Ata''s wording sits close to ad-Dahhak's surging of parts into one another, reported by at-Tabari, but it is a separate voice, and al-Baghawi gives it as such. He places it beside Qatadah's plain gloss, it will move.",
+            "bn": "বাগাভী এমন একজনের নাম আনেন, যাঁর কথা অন্যদের কাছে নেই: আতা আল-খুরাসানী। তিনি বলেছেন, তাখতালিফু আজযাউহা বা'দুহা ফী বা'দ, অর্থাৎ তার অংশগুলো একে অপরের ভেতর দিয়ে আসা-যাওয়া করবে। এরপর বাগাভী 'বলা হয়' দিয়ে আনেন যে আকাশ অস্থির হয়ে উঠবে। তাবারী দাহহাক থেকে অংশগুলোর একে অপরের মধ্যে ঢেউ খেলার যে কথা এনেছেন, আতার ভাষা তার কাছাকাছি। তবু এটা আলাদা একটি কণ্ঠ, আর বাগাভী একে আলাদা করেই রেখেছেন, কাতাদার সাদামাটা ব্যাখ্যা 'নড়ে উঠবে'-এর পাশে।"
+          },
+          {
+            "en": "The last reading in al-Qurtubi is the most technical. He attributes it to Ibn Bahr: the sky here is al-falak, the sphere, and its mawr is the disorder of its arrangement and the variation of its course. The Muyassar's gloss, its order breaks down, touches the same idea of a broken order. Neither al-Qurtubi nor al-Baghawi sets these readings against each other or names one of them as correct, and this article does not either. Al-falak is Ibn Bahr's word, and no modern astronomy should be read into it.",
+            "bn": "কুরতুবীর শেষ মতটি সবচেয়ে পারিভাষিক। তিনি এটি ইবন বাহরের নামে বলেন: এখানে আকাশ মানে আল-ফালাক, অর্থাৎ ঘূর্ণায়মান মণ্ডল। আর তার মাওর মানে তার বিন্যাস এলোমেলো হয়ে যাওয়া, তার চলার পথ বদলে যাওয়া। মুয়াসসারের ব্যাখ্যায় 'তার শৃঙ্খলা ভেঙে পড়বে' কথাটিও শৃঙ্খলা ভাঙার একই ধারণা ছুঁয়ে যায়। কুরতুবী বা বাগাভী কেউই মতগুলোকে একটির বিরুদ্ধে আরেকটি দাঁড় করান না, কোনোটিকে সঠিক বলেও ঘোষণা করেন না। এ প্রবন্ধও তা করে না। আল-ফালাক ইবন বাহরের শব্দ, এর ভেতরে আধুনিক জ্যোতির্বিজ্ঞান খোঁজা ঠিক হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sky, Not the Earth",
+          "bn": "আকাশ, জমিন নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's Arabic note on this verse is brief. He runs through the early glosses, moving from Ibn 'Abbas and Qatadah, splitting in a second report from Ibn 'Abbas, revolving from Mujahid, and ad-Dahhak's revolving and moving by the command of Allah with its parts surging into each other. Then he names at-Tabari's choice: wa hadha ikhtiyaru Ibn Jarir annahu al-taharruku fi istidara, this is Ibn Jarir's choice, that it is a moving in a revolving. At-Tabari's own gloss agrees: it revolves and tilts.",
+            "bn": "এ আয়াতে ইবন কাসীরের আরবি আলোচনা সংক্ষিপ্ত। তিনি প্রাচীন ব্যাখ্যাগুলো এক নজরে দেখিয়ে যান। ইবন আব্বাস (রাঃ) ও কাতাদার কাছে নড়ে ওঠা। ইবন আব্বাস (রাঃ)-এর আরেক বর্ণনায় ফেটে যাওয়া। মুজাহিদের কাছে ঘুরতে থাকা। আর দাহহাকের কাছে আল্লাহর হুকুমে ঘোরা ও নড়া, অংশগুলো একে অপরের মধ্যে ঢেউ খেলবে। তারপর তিনি তাবারীর পছন্দের কথা বলেন: ওয়া হাযা ইখতিয়ারু ইবনি জারীর আন্নাহুত তাহাররুকু ফিসতিদারা। অর্থাৎ ইবন জারীরের পছন্দ হলো, এটা ঘুরতে ঘুরতে নড়া। তাবারীর নিজের ব্যাখ্যাও তাই বলে: আকাশ ঘুরবে আর হেলে পড়বে।"
+          },
+          {
+            "en": "A reader of the abridged English Ibn Kathir will find something different. It renders ad-Dahhak as saying that the earth will violently spin and move by Allah's command. The Arabic has no earth in it: istidaratuha wa tahrikuha, its revolving and its moving, with the pronoun pointing back to the sky of the verse, and at-Tabari's two chains from ad-Dahhak say the same. This article follows the Arabic. The small slip is a reminder to check a striking line against its original before building a reflection on it.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ যিনি পড়েন, তিনি অন্য কিছু পাবেন। সেখানে দাহহাকের কথা অনুবাদ করা হয়েছে এভাবে: আল্লাহর হুকুমে জমিন প্রচণ্ড বেগে ঘুরবে ও নড়বে। অথচ আরবিতে জমিনের কোনো উল্লেখই নেই। সেখানে আছে ইসতিদারাতুহা ওয়া তাহরীকুহা, তার ঘোরা আর তার নড়া। এই 'তার' সর্বনাম ফিরে যায় আয়াতের আকাশের দিকে। দাহহাক থেকে তাবারীর দুটি সনদও একই কথা বলে। এ প্রবন্ধ আরবি পাঠ অনুসরণ করেছে। ছোট্ট এই ভুল মনে করিয়ে দেয়, অনুবাদে চমক লাগানো কোনো লাইন পেলে তার উপর ভাবনা দাঁড় করানোর আগে মূলের সঙ্গে মিলিয়ে নেওয়া চাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Heard, Reports Weighed",
+          "bn": "বর্ণনা শোনা, বর্ণনা যাচাই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted attaches a hadith of the Prophet ﷺ to this verse, so none is quoted for it. One general narration, not about this verse, shows where these words were heard. The narration in al-Bukhari, quoted in full in the reflection on 52:1, records that the Messenger of Allah ﷺ recited at-Tur in the Maghrib prayer. The surah, with this verse inside it, was recited aloud at sunset in congregation.",
+            "bn": "যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। তাই এখানে কোনো হাদীস উদ্ধৃত হচ্ছে না। তবে একটি সাধারণ বর্ণনা, যা এ আয়াত নিয়ে নয়, দেখিয়ে দেয় এ কথাগুলো কোথায় শোনা যেত। বুখারীর যে বর্ণনা ৫২:১-এর আলোচনায় পুরোটা উদ্ধৃত হয়েছে, তাতে আছে, রাসূলুল্লাহ ﷺ মাগরিবের নামাযে সূরা তূর পড়েছেন। অর্থাৎ এ আয়াতসহ গোটা সূরাটি সূর্যাস্তের সময় জামাতে উঁচু আওয়াজে তিলাওয়াত হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir's grouped note relays from the hafiz Ibn Abi al-Dunya, through Ja'far ibn Zayd al-'Abdi, a report that 'Umar ibn al-Khattab heard a man recite this surah at night as far as 52:7 and 52:8, and was deeply affected by it. Ibn Kathir gives no full chain and no grading, and the report concerns the two verses before this one. It is mentioned here for what it is, a report about a listener, and nothing in this article is built on it.",
+            "bn": "ইবন কাসীরের সম্মিলিত আলোচনায় হাফিয ইবন আবিদ দুনিয়া থেকে, জাফর ইবন যায়দ আল-আবদীর সূত্রে, একটি বর্ণনা আছে। তাতে বলা হয়েছে, উমর ইবনুল খাত্তাব (রাঃ) রাতে এক ব্যক্তিকে এ সূরা তিলাওয়াত করতে শোনেন ৫২:৭ ও ৫২:৮ পর্যন্ত, আর তা তাঁকে গভীরভাবে নাড়া দেয়। ইবন কাসীর এর পূর্ণ সনদ দেননি, কোনো মানও বলেননি। বর্ণনাটি এ আয়াতের আগের দুটি আয়াত নিয়ে। এখানে এর উল্লেখ শুধু একজন শ্রোতার খবর হিসেবে। এ প্রবন্ধের কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "The rest needs its labels too. The words of the Successors on mawr come in at-Tabari with chains he does not grade, as the article on 52:10 notes, and that article also records Ibn Zayd's frank line that we have no knowledge of the mawr. Al-Qurtubi's report from Ibn 'Abbas and his readings under it is said carry no chain; al-Baghawi's from 'Ata' al-Khurasani carries none either. The sources are firm that the sky will sway, and say much less about how.",
+            "bn": "বাকি বর্ণনাগুলোরও মান জানিয়ে রাখা দরকার। মাওর নিয়ে তাবিঈদের কথা তাবারী এনেছেন সনদসহ, তবে সেগুলোর মান তিনি বলেননি। ৫২:১০ আয়াতের প্রবন্ধে তা উল্লেখ আছে। সেখানে ইবন যায়দের খোলামেলা কথাটিও আছে: মাওর সম্পর্কে আমাদের কোনো জ্ঞান নেই। কুরতুবী ইবন আব্বাস (রাঃ) থেকে যা এনেছেন আর 'বলা হয়' দিয়ে যেসব মত এনেছেন, তার কোনো সনদ নেই। আতা আল-খুরাসানী থেকে বাগাভীর বর্ণনারও সনদ নেই। আকাশ যে দুলবে, এ বিষয়ে সূত্রগুলো দৃঢ়। কীভাবে দুলবে, সে বিষয়ে তারা বলে অনেক কম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stillness Overhead, Time Granted",
+          "bn": "মাথার উপর স্থিরতা, হাতে সময়"
+        },
+        "p": [
+          {
+            "en": "The verdict this verse completes is addressed to someone: 'adhaba rabbika, the punishment of your Lord, and the Muyassar adds, O Messenger. The warning reaches every later listener through him ﷺ. Those who heard at-Tur in the Maghrib prayer heard it as the sun went down, under the very sky the verse describes. The listener does not need a picture of the Day to feel the weight of it. It is enough to look up at what has always stayed in place and remember that it is named here as the sign.",
+            "bn": "যে রায় এ আয়াতে পূর্ণ হয়, তা একজনকে সম্বোধন করে বলা: আযাবা রাব্বিকা, তোমার রবের আযাব। মুয়াসসার যোগ করে, হে রাসূল। পরের প্রত্যেক শ্রোতার কাছে সতর্কবাণী পৌঁছেছে তাঁর ﷺ মাধ্যমে। যারা মাগরিবের নামাযে সূরা তূর শুনেছেন, তাঁরা শুনেছেন সূর্য ডোবার সময়, ঠিক সেই আকাশের নিচে, যার কথা আয়াতে আছে। সেদিনের ভার অনুভব করতে শ্রোতার কোনো ছবি আঁকার দরকার নেই। যে জিনিস চিরকাল নিজের জায়গায় থেকেছে, সেদিকে একবার তাকানোই যথেষ্ট। মনে রাখা যথেষ্ট যে এখানে ঠিক সেটাকেই আলামত বলা হয়েছে।"
+          },
+          {
+            "en": "This needs saying plainly. In the Muyassar's gloss the punishment of 52:7 falls on the disbelievers, and 52:11 turns to the deniers. The verse describes what the text describes. It licenses nothing against any living person or community, and gives no reader the right to name who will stand under that punishment. Nor does it license reading any event of our own time as this Day: the commentators place it on the Day of Resurrection, at the end of the life of this world.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। মুয়াসসারের ব্যাখ্যায় ৫২:৭ আয়াতের আযাব আসবে কাফিরদের উপর, আর ৫২:১১ আয়াত কথা বলে মিথ্যা প্রতিপন্নকারীদের নিয়ে। আয়াত যা বর্ণনা করে, ঠিক ততটুকুই বর্ণনা করে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটা কোনো অনুমতি দেয় না। কে সেই আযাবের নিচে পড়বে, তা ঠিক করে দেওয়ার অধিকারও কোনো পাঠককে দেয় না। আমাদের কালের কোনো ঘটনাকে সেই দিন বলে ধরে নেওয়ার অনুমতিও এতে নেই। তাফসীরকারেরা একে রেখেছেন কিয়ামতের দিনে, দুনিয়ার জীবনের শেষে।"
+          },
+          {
+            "en": "What the verse leaves the reader is closer to home. The sky has not swayed today, and that stillness is not a promise that it never will. It is time. Every evening it stays in place is an evening in which tawbah, prayer and putting right what was wronged are still open. The verse gives a sign rather than a date, so the fitting answer is not to calculate but to prepare, and to let the steady sky above be a daily reminder of the Day it will not be steady.",
+            "bn": "আয়াতটি পাঠকের হাতে যা রেখে যায়, তা তার নিজের জীবনের কাছের কথা। আজ আকাশ দোলেনি। তবে এই স্থিরতা কোনো প্রতিশ্রুতি নয় যে কোনোদিন দুলবে না। এ হলো হাতে পাওয়া সময়। আকাশ যতগুলো সন্ধ্যা নিজের জায়গায় থাকে, ততগুলো সন্ধ্যায় তওবা, নামায আর অন্যের হক ফিরিয়ে দেওয়ার পথ খোলা থাকে। আয়াত তারিখ দেয়নি, দিয়েছে আলামত। তাই এর যথার্থ জবাব হিসাব কষা নয়, প্রস্তুতি নেওয়া। মাথার উপরের স্থির আকাশ হয়ে উঠুক রোজকার এক স্মারক, সেই দিনের, যেদিন তা আর স্থির থাকবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "52:10": {
     "sections": [
       {

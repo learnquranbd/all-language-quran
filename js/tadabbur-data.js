@@ -38671,6 +38671,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A mountain was sworn by for the revelation it received; honour Allah's word by listening when it is recited and by living the rulings it brings.",
     "lessonBn": "যে পাহাড়ে ওহী এসেছিল, আল্লাহ তার শপথ করেছেন। তিলাওয়াতের সময় মন দিয়ে শুনে আর তাঁর দেওয়া বিধান মেনে চলে আল্লাহর কালামকে সম্মান করুন।"
+  },
+  "52:9": {
+    "reflectionEn": "Allah swears by the Mount, the Book, the House, the roof raised high and the sea, and then gives the answer: the punishment of your Lord will surely fall, and nothing can push it back. This verse says when: on the Day the sky sways, a swaying. The sky is the one thing every person sees every day, and it has never moved for us. It was even sworn by a few verses earlier, a roof lifted high. On that Day the roof itself will come and go like a tall palm in the wind. The verse gives no date; it gives a sign nobody can miss. Do I take the stillness above me as a promise that nothing will change, or as time I have been given to prepare?",
+    "reflectionBn": "আল্লাহ শপথ করেন তূর পাহাড়ের, লিখিত কিতাবের, আবাদ ঘরের, সুউচ্চ ছাদের আর সমুদ্রের। তারপর আসে শপথের জবাব: তোমার রবের আযাব অবশ্যই আসবে, কেউ তা ঠেকাতে পারবে না। কবে আসবে, এ আয়াত সেটা বলে দেয়: যেদিন আকাশ দুলবে, প্রবলভাবে দুলবে। আকাশ এমন জিনিস, যা প্রত্যেক মানুষ রোজ দেখে, আর আমাদের চোখে তা কখনো নড়েনি। কয়েক আয়াত আগে সেই আকাশেরই শপথ করা হয়েছে, উঁচু করে তোলা এক ছাদ বলে। সেদিন সেই ছাদই দুলবে, বাতাসে লম্বা খেজুর গাছ যেমন এদিক-ওদিক দোলে। আয়াত কোনো তারিখ দেয় না, দেয় এমন এক আলামত যা কারও চোখ এড়াবে না। মাথার উপরের এই স্থিরতাকে আমি কী ভাবি? কিছুই বদলাবে না, তার নিশ্চয়তা? নাকি প্রস্তুতি নেওয়ার জন্য আমাকে দেওয়া সময়?",
+    "pointsEn": [
+      "When I look up at a still sky, do I ever remember that the Qur'an ties a Day to its swaying?",
+      "The warning in 52:7 comes with a time in 52:9. Which warnings do I treat as unreal only because they carry no date?",
+      "What in my life am I treating as a roof that can never move?",
+      "If nothing can push the punishment back, what am I doing today that is real preparation, and not just a hope that it will pass me by?",
+      "When I hear these verses recited, do I let them reach the heart, or do they pass over me like familiar sounds?"
+    ],
+    "pointsBn": [
+      "স্থির আকাশের দিকে তাকিয়ে আমার কি কখনো মনে পড়ে, কুরআন একটি দিনকে এই আকাশের দুলে ওঠার সঙ্গে বেঁধে দিয়েছে?",
+      "৫২:৭ আয়াতের সতর্কবাণীর সময়টা বলা হয়েছে ৫২:৯ আয়াতে। কোন কোন সতর্কবাণীকে আমি শুধু এই কারণে হালকা ভাবি যে তার কোনো তারিখ নেই?",
+      "আমার জীবনে কোন জিনিসকে আমি এমন ছাদ ভেবে বসে আছি, যা কোনোদিন নড়বে না?",
+      "আযাব যদি কেউ ঠেকাতেই না পারে, তবে আজ আমি এমন কী করছি যা সত্যিকারের প্রস্তুতি, শুধু এই আশা নয় যে তা আমাকে পাশ কাটিয়ে যাবে?",
+      "এ আয়াতগুলোর তিলাওয়াত শুনলে আমি কি সেগুলোকে অন্তরে পৌঁছাতে দিই, নাকি চেনা সুরের মতো সেগুলো আমার উপর দিয়ে চলে যায়?"
+    ],
+    "lessonEn": "The punishment Allah warns of has a Day, and its sign is the sky itself swaying; take the steady sky above you as time to prepare, not a promise that nothing changes.",
+    "lessonBn": "আল্লাহ যে আযাবের সতর্কবাণী দিয়েছেন, তার একটি দিন আছে, আর সেদিনের আলামত হলো আকাশের দুলে ওঠা। মাথার উপরের স্থির আকাশকে কিছুই বদলাবে না তার নিশ্চয়তা ভাববেন না, ভাবুন প্রস্তুতির সময়।"
   }
 };
 
