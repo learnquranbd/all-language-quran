@@ -899,6 +899,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words at the Table",
+          "bn": "দস্তরখানে পাঁচটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-qarrabahu ilayhim, qala ala ta'kulun: then he brought it near to them; he said, will you not eat? Five Arabic words, and two movements in them: a hand that brings the dish close and a voice that offers it. The verse sits inside a short scene that opens at 51:24 with the honoured guests of Ibrahim (AS). In 51:25 they greet him and he returns the greeting, finding them a people unknown. In 51:26 he goes to his household and comes back with a fat calf. This verse is the moment the meal reaches them.",
+            "bn": "ফা-কাররাবাহু ইলাইহিম, কালা আলা তা'কুলূন: তারপর তিনি সেটি তাদের কাছে এগিয়ে দিলেন, বললেন, আপনারা খাবেন না? আরবিতে মাত্র পাঁচটি শব্দ, আর তাতে দুটি নড়াচড়া। একটি হাত, যা খাবার কাছে এগিয়ে দেয়। একটি কণ্ঠ, যা খেতে অনুরোধ করে। আয়াতটি ছোট্ট এক দৃশ্যের অংশ, যা ৫১:২৪ আয়াতে শুরু হয় ইবরাহীম (আঃ)-এর সম্মানিত মেহমানদের কথা দিয়ে। ৫১:২৫ আয়াতে তারা সালাম দেয়, তিনি জবাব দেন এবং বুঝতে পারেন এরা অচেনা লোক। ৫১:২৬ আয়াতে তিনি ঘরের লোকদের কাছে গিয়ে একটি মোটাতাজা বাছুর নিয়ে ফেরেন। আর এই আয়াতে খাবার পৌঁছায় মেহমানদের সামনে।"
+          },
+          {
+            "en": "The story is told more than once in the Qur'an. Ibn Kathir's abridged commentary opens the passage by noting that it was mentioned before in Surah Hud and Surah al-Hijr, and he quotes 11:69, where Ibrahim (AS) hastens to bring a roasted calf, hanidh, which he explains as roasted on hot coals. Here in Surah adh-Dhariyat the telling is brief, and the brevity throws weight on small details: where the food was set, and how the invitation was worded. The commentators' notes on this verse are short, and almost all of them concern those two details.",
+            "bn": "কাহিনিটি কুরআনে একাধিকবার এসেছে। ইবন কাসীরের সংক্ষিপ্ত তাফসীর এই অংশের শুরুতেই মনে করিয়ে দেয়, সূরা হূদ ও সূরা হিজরে এ ঘটনা আগে বলা হয়েছে। তিনি ১১:৬৯ আয়াত উদ্ধৃত করেন, যেখানে ইবরাহীম (আঃ) দেরি না করে ভুনা বাছুর নিয়ে আসেন। সেখানকার শব্দ হানীয, আর ইবন কাসীর এর ব্যাখ্যা দেন গরম কয়লায় ভুনা। সূরা যারিয়াতে বর্ণনাটা সংক্ষিপ্ত। এই সংক্ষেপের কারণেই ছোট ছোট খুঁটিনাটির ওজন বেড়ে যায়: খাবার কোথায় রাখা হলো, আর দাওয়াতের কথাগুলো কেমন ছিল। এ আয়াতে তাফসীরকারদের মন্তব্য অল্প, আর তার প্রায় সবটাই এই দুটি বিষয় নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried to Them, Not Called",
+          "bn": "ডেকে নয়, এগিয়ে দিয়ে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir glosses qarrabahu ilayhim with a single word, adnahu minhum: he brought it close to them. The verb comes from the root q-r-b, nearness, and its doubled form says that he made the dish near, not merely that it was near. Al-Qurtubi adds only that the thing brought near is the calf, ya'ni al-'ijl. Al-Muyassar lays out the whole sequence in plain steps: he slaughtered the fat calf, roasted it over the fire, then placed it in front of them, wada'ahu amamahum. As-Sa'di says simply that he brought it near and offered them the food.",
+            "bn": "ইবন কাসীর কাররাবাহু ইলাইহিম-এর ব্যাখ্যা দেন এক শব্দে, আদনাহু মিনহুম: তিনি সেটি তাদের কাছে নিয়ে গেলেন। ক্রিয়াটির মূল ক-র-ব, অর্থ নৈকট্য। আর দ্বিত্বযুক্ত রূপটি বলে, খাবার আপনা থেকে কাছে ছিল না, তিনি নিজে তা কাছে এনেছিলেন। কুরতুবী শুধু যোগ করেন, যা কাছে আনা হলো তা সেই বাছুর, ইয়া'নিল ইজল। মুয়াসসার পুরো ঘটনাটা সহজ ধাপে সাজায়: তিনি মোটাতাজা বাছুরটি জবাই করলেন, আগুনে ভুনলেন, তারপর তাদের সামনে রাখলেন, ওয়াদা'আহু আমামাহুম। সা'দী সংক্ষেপে বলেন, তিনি খাবার কাছে এনে তাদের খেতে অনুরোধ করলেন।"
+          },
+          {
+            "en": "Ibn Kathir draws a point of manners from the placing itself. Ibrahim (AS), he says, did not put the food down somewhere and then tell his guests iqtarabu, come closer; he set it between their hands, bayna aydihim. The difference is small and easy to miss. A host who calls his guests to the food asks them to get up and come to his generosity. A host who carries the food to them spares them even that. Ma'arif al-Qur'an relays the same point under its heading on the rules of entertaining guests, naming Ibn Kathir as its source.",
+            "bn": "রাখার ধরন থেকেই ইবন কাসীর আদবের একটি কথা বের করেন। তিনি বলেন, ইবরাহীম (আঃ) খাবার কোথাও নামিয়ে রেখে মেহমানদের বলেননি, ইকতারিবূ, কাছে আসুন। তিনি তা রেখেছিলেন তাদের হাতের সামনে, বাইনা আইদীহিম। পার্থক্যটা ছোট, সহজেই চোখ এড়িয়ে যায়। যে মেজবান মেহমানকে খাবারের কাছে ডাকেন, তিনি তাদের উঠে এসে তাঁর বদান্যতা নিতে বলেন। আর যিনি খাবার বয়ে নিয়ে যান তাদের কাছে, তিনি সেই কষ্টটুকুও তাদের দেন না। মাআরিফুল কুরআন মেহমানদারির নিয়ম শিরোনামে একই কথা তুলে ধরে, আর উৎস হিসেবে ইবন কাসীরের নাম নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Offer Shaped as a Question",
+          "bn": "প্রশ্নের আকারে প্রস্তাব"
+        },
+        "p": [
+          {
+            "en": "The second half of the verse is speech: qala ala ta'kulun, he said, will you not eat? Ibn Kathir's first comment on it is brief: talattuf fi al-'ibara wa-'ardun hasan, gentleness in the wording and a fine offer. A little later he explains what he means. Ibrahim (AS) did not give his guests an order that would weigh on whoever heard it, in the decisive form of a command, bi-sighat al-jazm. He said ala ta'kulun by way of offering and gentleness, 'ala sabil al-'ard wa-t-talattuf.",
+            "bn": "আয়াতের দ্বিতীয় অর্ধেক কথা: কালা আলা তা'কুলূন, তিনি বললেন, আপনারা খাবেন না? এ নিয়ে ইবন কাসীরের প্রথম মন্তব্য খুব ছোট: তালাত্তুফুন ফিল ইবারাহ ওয়া আরদুন হাসান, কথায় কোমলতা আর সুন্দর প্রস্তাব। একটু পরে তিনি এর ব্যাখ্যা দেন। ইবরাহীম (আঃ) মেহমানদের এমন কোনো হুকুম দেননি, যা শ্রোতার কাছে ভারী লাগে, অর্থাৎ নির্দেশের দৃঢ় রূপে, বি-সীগাতিল জাযম। তিনি আলা তা'কুলূন বলেছিলেন প্রস্তাব আর কোমলতার পথে, আলা সাবীলিল আরদি ওয়াত-তালাত্তুফ।"
+          },
+          {
+            "en": "Ibn Kathir then gives an everyday comparison: it is as when someone says today, if you see fit to do a kindness, to be generous and to give, then do so. The request is real, but it comes wrapped in deference to the one being asked. His English abridgement renders it as one of us saying to a guest, would you be kind and generous to do such and such. Al-Muyassar uses the same verb as Ibn Kathir: he was gentle, talattafa, in inviting them to the food. As-Sa'di's word for it is 'arada, he offered.",
+            "bn": "তারপর ইবন কাসীর দৈনন্দিন জীবনের একটি তুলনা দেন। আজকাল কেউ যেমন বলে, আপনি যদি দয়া করে একটু অনুগ্রহ করেন, একটু উদার হয়ে দান করেন, তাহলে করুন। অনুরোধটা সত্যিই অনুরোধ, কিন্তু তা মোড়ানো থাকে যাঁকে বলা হচ্ছে তাঁর প্রতি সম্মানে। তাঁর তাফসীরের ইংরেজি সংক্ষেপে কথাটা এসেছে এভাবে: আমাদের কেউ মেহমানকে যেমন বলে, আপনি কি দয়া করে অমুক কাজটা করবেন? মুয়াসসার ইবন কাসীরের একই ক্রিয়া ব্যবহার করে: খাবারে ডাকার সময় তিনি কোমল ছিলেন, তালাত্তাফা। সা'দী শব্দ বেছে নেন আরাদা, অর্থাৎ তিনি প্রস্তাব দিলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an carries Ibn Kathir's comparison into its own idiom. The question, it says, is like one of us saying to a guest: would you kindly partake of it, even if you are not hungry, at least for my sake? The last clause is Ma'arif's own colouring; Ibn Kathir's Arabic says nothing about hunger. Yet it catches what Ibn Kathir, al-Muyassar and as-Sa'di share. The host is not testing the guest's appetite or insisting that the meal be finished. He is offering it, and the choice is left with the guest.",
+            "bn": "মাআরিফুল কুরআন ইবন কাসীরের তুলনাটিকে নিজের ভাষায় নিয়ে আসে। তার মতে প্রশ্নটা এমন, যেন আমাদের একজন মেহমানকে বলছে: দয়া করে একটু মুখে দিন, খিদে না থাকলেও অন্তত আমার খাতিরে। শেষ অংশটুকু মাআরিফের নিজের সংযোজন। ইবন কাসীরের আরবি পাঠে খিদের কোনো উল্লেখ নেই। তবু ইবন কাসীর, মুয়াসসার ও সা'দীর অভিন্ন কথাটা এতে ধরা পড়ে। মেজবান মেহমানের খিদে যাচাই করছেন না, খাবার শেষ করার জন্য চাপও দিচ্ছেন না। তিনি শুধু খাবারটা সামনে রাখছেন। খাবেন কি না, সে সিদ্ধান্ত মেহমানের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Kathir's Five Courtesies",
+          "bn": "ইবন কাসীরের পাঁচ আদব"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir states that this verse gathers in order the manners of hospitality: intazamat adab ad-diyafa. He then lists what he finds. First, Ibrahim (AS) brought his food quickly and from where the guests did not perceive it, min haythu la yash'urun. Second, he did not first lay a favour on them by asking, shall we bring you food? He brought it quickly and out of sight, bi-sur'a wa-khafa'. Third, he brought the best he could find of his wealth, which Ibn Kathir describes as a young, fat, roasted calf.",
+            "bn": "ইবন কাসীর বলেন, এই আয়াত মেহমানদারির আদবগুলো ধারাবাহিকভাবে গেঁথে দিয়েছে: ইনতাযামাত আদাবায-যিয়াফাহ। এরপর তিনি একে একে সেগুলো গোনেন। প্রথমত, ইবরাহীম (আঃ) খাবার এনেছিলেন দ্রুত, আর এমনভাবে যে মেহমানেরা টেরই পায়নি, মিন হাইসু লা ইয়াশ'উরূন। দ্বিতীয়ত, তিনি আগে জিজ্ঞেস করে তাদের উপর অনুগ্রহের বোঝা চাপাননি যে, আপনাদের জন্য খাবার আনব কি? তিনি তা এনেছিলেন তাড়াতাড়ি আর আড়ালে, বি-সুর'আতিন ওয়া খাফা। তৃতীয়ত, নিজের সম্পদ থেকে যা সবচেয়ে ভালো পেয়েছেন তা-ই এনেছেন। ইবন কাসীরের বর্ণনায় তা ছিল কচি, মোটাতাজা, ভুনা বাছুর।"
+          },
+          {
+            "en": "Fourth, the placing already noted: not set down at a distance with a call to come closer, but put before them. Fifth, the wording: no hard command, only an offer. Read as a list, the five touch almost every stage of a meal: preparing it, announcing it or not, choosing what to serve, where to put it, and how to invite. Ma'arif al-Qur'an reproduces the list and attributes it to Ibn Kathir. The other commentators fetched for this verse set out no such list, though al-Muyassar's gentle invitation agrees with its last item.",
+            "bn": "চতুর্থত, রাখার ধরন, যার কথা আগেই এসেছে: দূরে নামিয়ে রেখে কাছে ডাকা নয়, একেবারে সামনে রাখা। পঞ্চমত, কথার ধরন: কড়া হুকুম নয়, কেবল প্রস্তাব। তালিকা হিসেবে পড়লে দেখা যায়, এই পাঁচটি বিষয় খাবারের প্রায় প্রতিটি ধাপ ছুঁয়ে যায়। রান্না, আগে জানানো বা না জানানো, কী পরিবেশন করা হবে, কোথায় রাখা হবে, আর কীভাবে খেতে বলা হবে। মাআরিফুল কুরআন তালিকাটি হুবহু এনে ইবন কাসীরের নামে উল্লেখ করে। এ আয়াতে অন্য যে তাফসীরগুলো দেখা হয়েছে, সেগুলোতে এমন কোনো তালিকা নেই। তবে মুয়াসসারের কোমল দাওয়াতের কথা তালিকার শেষ বিষয়টির সঙ্গে মেলে।"
+          },
+          {
+            "en": "The second item deserves a pause. The verb Ibn Kathir uses, lam yamtann, means he did not hold it over them as a favour. Asking a guest whether food should be brought sounds polite, yet it puts the guest in the position of accepting a favour, or of refusing out of shyness. By bringing the meal without asking, the host lifted that weight off them. Ma'arif al-Qur'an, on the verse before, adds the reason for the discretion: had they sensed what he was doing, they would have stopped him.",
+            "bn": "দ্বিতীয় বিষয়টিতে একটু থামা দরকার। ইবন কাসীর যে ক্রিয়া ব্যবহার করেছেন, লাম ইয়ামতান্ন, তার অর্থ তিনি একে তাদের প্রতি অনুগ্রহ বলে জাহির করেননি। মেহমানকে খাবার আনব কি না জিজ্ঞেস করা শুনতে ভদ্র লাগে। কিন্তু তাতে মেহমানকে হয় একটা অনুগ্রহ মেনে নিতে হয়, নয়তো লজ্জায় না বলে দিতে হয়। না জিজ্ঞেস করে খাবার নিয়ে এসে মেজবান সেই বোঝা তাদের কাঁধ থেকে নামিয়ে দিলেন। মাআরিফুল কুরআন আগের আয়াতের আলোচনায় এই গোপনীয়তার কারণও বলে: তারা টের পেলে তাঁকে থামিয়ে দিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Falls Between the Clauses",
+          "bn": "দুই বাক্যের মাঝের ফাঁক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari approaches the verse through its grammar. In the speech, he says, something is left unstated, matruk, because the plain sense makes it unnecessary: he brought it near to them, and they held back from eating it, fa-amsaku 'an aklihi, and so he said, will you not eat? On this reading the question is not only an opening courtesy; it is a host's response to a dish that has not been touched. Al-Baghawi's short gloss runs the same way: he brought it near so that they would eat, but they did not eat, and he said, will you not eat?",
+            "bn": "তাবারী আয়াতটি পড়েন এর বাক্যগঠনের দিক থেকে। তিনি বলেন, কথার ভেতরে একটা অংশ উহ্য আছে, মাতরূক। বাহ্যিক অর্থই তা বুঝিয়ে দেয় বলে আর বলার দরকার পড়েনি। পুরো কথাটা এমন: তিনি খাবার তাদের কাছে এগিয়ে দিলেন, তারা খাওয়া থেকে বিরত রইল, ফা-আমসাকূ আন আকলিহি, তখন তিনি বললেন, আপনারা খাবেন না? এই পাঠে প্রশ্নটা কেবল শুরুর সৌজন্য নয়। না-ছোঁয়া খাবার দেখে মেজবানের সাড়াও বটে। বাগাভীর সংক্ষিপ্ত ব্যাখ্যাও একই পথে চলে: তিনি খাবার কাছে আনলেন যেন তারা খায়, কিন্তু তারা খেল না। তখন তিনি বললেন, আপনারা খাবেন না?"
+          },
+          {
+            "en": "The two approaches sit side by side rather than against each other. Ibn Kathir, al-Muyassar and as-Sa'di describe the tone of the question, gentle and inviting; at-Tabari and al-Baghawi supply the moment that prompted it. None of the texts fetched for this verse sets one reading against the other. What followed, the fear Ibrahim (AS) felt and the reason the commentators give for it, belongs to 51:28 and is discussed there. This verse stops at the offer, and so does this reading of it.",
+            "bn": "দুটি পাঠ পরস্পরবিরোধী নয়, পাশাপাশি চলে। ইবন কাসীর, মুয়াসসার ও সা'দী প্রশ্নের সুর বর্ণনা করেন: কোমল, আমন্ত্রণমূলক। তাবারী ও বাগাভী জানান কোন মুহূর্তে প্রশ্নটা এসেছিল। এ আয়াতে যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই একটি পাঠকে অন্যটির বিপরীতে দাঁড় করায় না। এরপর যা ঘটল, ইবরাহীম (আঃ)-এর মনে যে ভয় জাগল আর তাফসীরকারেরা তার যে কারণ দেখান, সে আলোচনা ৫১:২৮ আয়াতের। এই আয়াত থামে প্রস্তাবে এসে। এখানকার আলোচনাও সেখানেই থামছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calf, Cattle or Sheep",
+          "bn": "বাছুর, গরু না ভেড়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a remark of Qatada on why the dish was a calf: most of Ibrahim's wealth was cattle, 'ammatu mali Ibrahim al-baqar, and he chose a fat one for his guests to add to the honour he showed them. This sits close to Ibn Kathir's third courtesy, the best of what he found from his wealth, 'ijlun fatiyyun saminun mashwiyy, a young, fat, roasted calf. Ibn Kathir's English abridgement, on the verse before, says it came from the best of what he had to serve.",
+            "bn": "বাছুরই কেন, এ নিয়ে কুরতুবী কাতাদার একটি মন্তব্য উল্লেখ করেন: ইবরাহীমের সম্পদের বেশির ভাগই ছিল গরু, আম্মাতু মালি ইবরাহীমাল বাকার। মেহমানদের আরও বেশি সম্মান দেখাতে তিনি তাদের জন্য একটি মোটাতাজা বাছুর বেছে নেন। কথাটা ইবন কাসীরের তৃতীয় আদবের কাছাকাছি: সম্পদ থেকে যা সবচেয়ে ভালো পাওয়া গেছে, ইজলুন ফাতিয়্যুন সামীনুন মাশউই, কচি, মোটাতাজা, ভুনা বাছুর। আগের আয়াতের আলোচনায় ইবন কাসীরের ইংরেজি সংক্ষেপ বলে, বাছুরটি ছিল তাঁর পরিবেশনযোগ্য খাবারের মধ্যে সেরা।"
+          },
+          {
+            "en": "Al-Qurtubi also reports, with the word qila, it is said, another sense of the word: that in some dialects 'ijl means a sheep, ash-shah. He names al-Qushayri as the one who mentioned it, and does not adopt it himself. He then quotes the dictionary as-Sihah: al-'ijl is the young of a cow, al-'ijjawl is the same, its plural is 'ajajil and the female is 'ijla, on the authority of Abu al-Jarrah. Al-Qurtubi places the dialect report and the dictionary entry side by side without choosing between them, and this article leaves them there too.",
+            "bn": "কুরতুবী কীলা, বলা হয়, শব্দ দিয়ে আরেকটি অর্থও উল্লেখ করেন: কোনো কোনো আঞ্চলিক ভাষায় ইজল মানে ভেড়া, আশ-শাহ। কথাটা কুশাইরী উল্লেখ করেছেন বলে তিনি জানান, নিজে তা গ্রহণ করেন না। এরপর তিনি অভিধান আস-সিহাহ থেকে উদ্ধৃত করেন: আল-ইজল হলো গাভীর বাচ্চা, আল-ইজ্জাওলও একই, বহুবচন আজাজীল, আর স্ত্রীলিঙ্গ ইজলাহ। এ বর্ণনা আবুল জাররাহ থেকে। আঞ্চলিক অর্থের বর্ণনা আর অভিধানের সংজ্ঞা কুরতুবী পাশাপাশি রাখেন, কোনোটিকে বেছে নেন না। এখানেও দুটি সেভাবেই রইল।"
+          },
+          {
+            "en": "Al-Muyassar adds the steps the verse leaves out: he slaughtered the calf and roasted it over the fire before setting it down. Surah Hud names the dish with the word hanidh, which Ibn Kathir explains as roasted on hot coals. None of this changes the verse's point, but it shows how much work stood behind five quiet words. A calf had to be chosen, slaughtered and cooked, and, on Ibn Kathir's reading, the guests noticed none of it until it was placed before them.",
+            "bn": "আয়াত যে ধাপগুলো বলে না, মুয়াসসার সেগুলো যোগ করে: সামনে রাখার আগে তিনি বাছুরটি জবাই করে আগুনে ভুনেছিলেন। সূরা হূদে খাবারটির নাম এসেছে হানীয শব্দে, ইবন কাসীর যার ব্যাখ্যা দেন গরম কয়লায় ভুনা। এতে আয়াতের মূল কথা বদলায় না। তবে বোঝা যায়, শান্ত পাঁচটি শব্দের পেছনে কত পরিশ্রম জমে ছিল। একটি বাছুর বেছে নিতে হয়েছে, জবাই করতে হয়েছে, রান্না করতে হয়েছে। অথচ ইবন কাসীরের পাঠে, সামনে রাখার আগ পর্যন্ত মেহমানেরা এর কিছুই টের পায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honouring Guests He Did Not Know",
+          "bn": "অচেনা মেহমানের সম্মান"
+        },
+        "p": [
+          {
+            "en": "Who were the guests? Ibn Kathir's English abridgement, on the passage as a whole, names them as three angels, Jibril, Mika'il and Israfil, who came to Ibrahim (AS) in the form of handsome young men. That identification is his; the verse does not name them. What the surrounding verses do show is that Ibrahim did not recognise them. In 51:25 he answers their greeting and calls them qawmun munkarun, a people unknown, and Ibn Kathir links that remark to their appearance. Only in 51:31 does he address them as messengers.",
+            "bn": "মেহমান কারা ছিলেন? ইবন কাসীরের তাফসীরের ইংরেজি সংক্ষেপ পুরো অংশের আলোচনায় তাদের নাম দেয় তিনজন ফেরেশতা: জিবরীল, মীকাঈল ও ইসরাফীল। তার বর্ণনায় তারা ইবরাহীম (আঃ)-এর কাছে এসেছিলেন সুদর্শন যুবকের রূপে। নামগুলো ইবন কাসীরের দেওয়া, আয়াত কারও নাম বলে না। আশপাশের আয়াত যা দেখায় তা হলো, ইবরাহীম (আঃ) তাদের চিনতে পারেননি। ৫১:২৫ আয়াতে সালামের জবাব দিয়ে তিনি তাদের বলেন কাওমুন মুনকারূন, অচেনা লোক। ইবন কাসীর এ কথাকে তাদের চেহারার সঙ্গে যুক্ত করেন। ৫১:৩১ আয়াতে গিয়েই কেবল তিনি তাদের দূত বলে সম্বোধন করেন।"
+          },
+          {
+            "en": "This shapes how the offer should be read. Ibrahim (AS) set food before guests he did not know, as a generous host does. Nothing in the verse or in the commentaries fetched here faults him for it; Ibn Kathir draws the manners of hospitality from that very act. The honour in the scene is his honour as a host, given to strangers before he knew anything about them. Ibn Kathir notes too, on 51:25, that his reply to their greeting was the better of the two greetings, in keeping with 4:86.",
+            "bn": "প্রস্তাবটা কীভাবে পড়তে হবে, এ থেকেই তা ঠিক হয়। ইবরাহীম (আঃ) অচেনা মেহমানদের সামনে খাবার রেখেছিলেন, যেমনটা একজন উদার মেজবান রাখেন। এ জন্য আয়াতে বা এখানে দেখা কোনো তাফসীরে তাঁর কোনো দোষ ধরা হয়নি। উল্টো ইবন কাসীর ঠিক এই কাজ থেকেই মেহমানদারির আদব বের করেন। দৃশ্যটির মর্যাদা মেজবান হিসেবে তাঁর মর্যাদা, যা তিনি দেখিয়েছিলেন অচেনা মানুষদের, তাদের সম্পর্কে কিছু জানার আগেই। ৫১:২৫ আয়াতের আলোচনায় ইবন কাসীর আরও বলেন, সালামের যে জবাব তিনি দিয়েছিলেন তা ছিল দুটির মধ্যে উত্তম, ৪:৮৬ আয়াতের নির্দেশ অনুযায়ী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Laying a Table Today",
+          "bn": "আজকের দস্তরখানে"
+        },
+        "p": [
+          {
+            "en": "The commentators' notes on these five words are brief, but together they form a practical picture. Hospitality, on Ibn Kathir's reading, is not only giving food. It is giving it quickly, without a speech about the effort, from the best of what one has, placed where the guest can reach it, with words that invite and do not compel. Each of these can be practised at an ordinary table, in a small flat as easily as in a large house, over tea and a plate of rice as easily as over a roasted calf.",
+            "bn": "এই পাঁচ শব্দ নিয়ে তাফসীরকারদের মন্তব্য অল্প, কিন্তু সব মিলিয়ে একটা কাজের ছবি তৈরি হয়। ইবন কাসীরের পাঠে মেহমানদারি মানে শুধু খাবার দেওয়া নয়। দিতে হবে তাড়াতাড়ি, কত কষ্ট হলো তার বয়ান ছাড়া। দিতে হবে নিজের যা আছে তার সেরাটা। রাখতে হবে মেহমানের হাতের নাগালে। আর বলতে হবে এমন কথায়, যা ডাকে কিন্তু চাপ দেয় না। এর প্রতিটি সাধারণ দস্তরখানেই করা যায়। বড় বাড়িতে যেমন, ছোট্ট ফ্ল্যাটেও তেমন। ভুনা বাছুর দিয়ে যেমন, এক কাপ চা আর এক থালা ভাত দিয়েও তেমন।"
+          },
+          {
+            "en": "The verse also asks something of the heart. Ibrahim (AS) offered his best to people he did not know. Most of us find it easier to be generous to those who will notice and return the favour. The scene sets a different measure: honour that does not wait to learn who the guest is. No hadith is attached to this verse in the commentaries fetched for it, so none is quoted here. The lesson stands on the verse itself and on what the commentators read in it.",
+            "bn": "আয়াতটি অন্তরের কাছেও কিছু চায়। ইবরাহীম (আঃ) নিজের সেরাটা তুলে দিয়েছিলেন এমন মানুষদের, যাদের তিনি চিনতেন না। আমাদের বেশির ভাগের কাছে উদার হওয়া সহজ তাদের প্রতি, যারা খেয়াল করবে আর প্রতিদান দেবে। দৃশ্যটি অন্য এক মাপকাঠি দেয়: এমন সম্মান, যা মেহমানের পরিচয় জানার অপেক্ষায় থাকে না। এ আয়াতে দেখা তাফসীরগুলোতে আয়াতটির সঙ্গে যুক্ত কোনো হাদীস নেই, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি। শিক্ষাটি দাঁড়িয়ে আছে আয়াতের উপর, আর তাফসীরকারেরা তাতে যা পড়েছেন তার উপর।"
+          }
+        ]
+      }
+    ]
+  },
   "51:28": {
     "sections": [
       {

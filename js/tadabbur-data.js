@@ -38511,6 +38511,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hear the truth you are given while it is still a warning, and if you are denied for speaking it, remember that the messengers were denied before you.",
     "lessonBn": "সত্যটা যতক্ষণ সতর্কবাণী হয়ে আছে, ততক্ষণেই তা শুনে নিন। আর সত্য বলার জন্য কেউ অস্বীকার করলে মনে রাখুন, আপনার আগে রাসূলদেরকেও অস্বীকার করা হয়েছিল।"
+  },
+  "51:27": {
+    "reflectionEn": "He did not ask whether they were hungry, and he did not announce what he was about to do. He brought the best he had, set it right in front of his guests, and spoke an offer rather than an order: will you not eat? They were strangers to him. He had returned their greeting and found them unknown, and still the meal came quickly and came close. Generosity here has a shape. It is quick, it is quiet, it is the best rather than the leftovers, and it leaves the guest free. I think of the times I made a guest feel my effort, or pressed food on someone like a duty. Which of those habits would his table correct?",
+    "reflectionBn": "তিনি জিজ্ঞেস করেননি মেহমানদের খিদে পেয়েছে কি না। কী করতে যাচ্ছেন, সেটাও আগে ঘোষণা করেননি। ঘরে যা সবচেয়ে ভালো ছিল তা-ই নিয়ে এলেন, রাখলেন একেবারে তাদের সামনে। তারপর হুকুম নয়, প্রস্তাবের সুরে বললেন: আপনারা খাবেন না? অথচ এরা ছিল তাঁর অচেনা। সালামের জবাব দিয়েই তিনি বুঝেছিলেন, এদের তিনি চেনেন না। তবু খাবার এল দ্রুত, এল হাতের নাগালে। এখানে উদারতার একটা চেহারা আছে। তা দ্রুত, তা নীরব, তাতে থাকে সেরা জিনিস, বেঁচে যাওয়া উচ্ছিষ্ট নয়। আর মেহমানকে তা চাপে ফেলে না। মনে পড়ে, কতবার মেহমানকে বুঝিয়ে দিয়েছি আমার কত কষ্ট হলো, কিংবা কর্তব্যের মতো খাবার চাপিয়ে দিয়েছি। তাঁর দস্তরখান আমার কোন অভ্যাসটা শুধরে দিত?",
+    "pointsEn": [
+      "When someone visits me, do I bring what I have quickly and quietly, or do I first make them feel what it will cost me?",
+      "Is the best I own kept back for myself, or ready for a guest who arrives without warning?",
+      "Do I put what I offer within easy reach, or make people come and ask for it?",
+      "Does my invitation leave the other person free, or does it press on them like a command?",
+      "Would I honour a stranger I do not recognise as readily as a friend I know well?"
+    ],
+    "pointsBn": [
+      "কেউ বেড়াতে এলে আমি কি যা আছে তা দ্রুত আর চুপচাপ এনে দিই? নাকি আগে তাকে বুঝিয়ে দিই এতে আমার কত খরচ হবে?",
+      "আমার সবচেয়ে ভালো জিনিসটা কি শুধু নিজের জন্য তুলে রাখি, নাকি না জানিয়ে আসা মেহমানের জন্যও তা তৈরি থাকে?",
+      "যা দিতে চাই, তা কি হাতের কাছে রেখে দিই, নাকি মানুষকে এসে চেয়ে নিতে হয়?",
+      "আমার দাওয়াত কি অন্যজনকে স্বাধীন রাখে, নাকি হুকুমের মতো তার ঘাড়ে চেপে বসে?",
+      "যে অচেনা মানুষকে আমি চিনতে পারছি না, তাকেও কি চেনা বন্ধুর মতোই আপ্যায়ন করতে পারি?"
+    ],
+    "lessonEn": "Honour a guest as Ibrahim did: bring your best without announcing it, set it within easy reach, and invite gently rather than command.",
+    "lessonBn": "ইবরাহীম (আঃ)-এর মতো মেহমানের সম্মান করুন: ঘোষণা না দিয়ে সেরাটা নিয়ে আসুন, হাতের নাগালে রাখুন, আর হুকুম না করে নরম সুরে খেতে বলুন।"
   }
 };
 
