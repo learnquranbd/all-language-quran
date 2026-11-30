@@ -38791,6 +38791,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the Qur'an unsettle you rather than amuse you: when its truth seems too strange to accept, turn the wonder on your own heedlessness and listen again.",
     "lessonBn": "কুরআন যেন আপনাকে নাড়া দেয়, হাসির খোরাক না হয়। এর সত্য মেনে নেওয়া কঠিন ঠেকলে বিস্ময়টা নিজের উদাসীনতার দিকে ফেরান, তারপর আবার মন দিয়ে শুনুন।"
+  },
+  "54:4": {
+    "reflectionEn": "Just before this verse the moon has split, and the deniers have called it passing magic and gone after their own desires. Now the verse says they were not left without warning. News had already reached them: what happened to earlier peoples who rejected their messengers, told plainly enough to hold a muzdajar, something that holds a person back. The news was sufficient. What was missing was the willingness to be held. I know many of these stories well. I can name the nations and how each one ended. The verse asks whether that knowledge has ever stopped me from anything, or whether I keep it the way one keeps a history lesson: accurate, complete, and changing nothing.",
+    "reflectionBn": "এ আয়াতের ঠিক আগে চাঁদ দুই টুকরো হয়েছে। অস্বীকারকারীরা সেটাকে চলতি জাদু বলে উড়িয়ে দিয়েছে, তারপর নিজেদের খেয়ালখুশির পেছনে ছুটেছে। এবার আয়াত বলছে, সতর্ক না করে তাদের ছেড়ে দেওয়া হয়নি। খবর আগেই তাদের কাছে পৌঁছে গিয়েছিল: রাসূলদের প্রত্যাখ্যান করা আগের জাতিগুলোর পরিণতি কী হয়েছিল। সে খবর এত পরিষ্কার যে তাতে ছিল মুযদাজার, এমন কিছু যা মানুষকে থামিয়ে দেয়। খবরের কোনো ঘাটতি ছিল না। ঘাটতি ছিল থামতে রাজি হওয়ায়। এ কাহিনিগুলো আমি ভালো করেই জানি। জাতিগুলোর নাম বলতে পারি, কার শেষটা কেমন হয়েছিল তাও বলতে পারি। আয়াত আমাকে জিজ্ঞেস করে, এই জানা কি কখনো আমাকে কোনো কিছু থেকে থামিয়েছে? নাকি আমি এগুলো রেখে দিয়েছি ইতিহাসের পাঠের মতো, নির্ভুল আর পূর্ণ, কিন্তু জীবনে যার কোনো ছাপ নেই?",
+    "pointsEn": [
+      "Which story in the Qur'an do I know best, and when did it last hold me back from something I was about to do?",
+      "Do I read the accounts of destroyed peoples as warnings addressed to me, or as history about someone else?",
+      "If the warnings I already know are enough, what am I still waiting for before I act on them?",
+      "When a warning reaches me, do I look for a way to call it something that will soon pass?",
+      "Which one habit would change this week if I let a single verse I already know restrain me?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন কাহিনিটা আমি সবচেয়ে ভালো জানি? শেষ কবে সেটা আমাকে কোনো কাজ করতে যাওয়ার মুখে থামিয়ে দিয়েছে?",
+      "ধ্বংস হয়ে যাওয়া জাতিগুলোর বিবরণ আমি কি নিজের জন্য সতর্কবাণী হিসেবে পড়ি, নাকি অন্য কারও ইতিহাস হিসেবে?",
+      "যে সতর্কবাণী আমার জানা আছে তা-ই যদি যথেষ্ট হয়, তবে সে অনুযায়ী চলতে আমি আর কিসের অপেক্ষায় আছি?",
+      "কোনো সতর্কবাণী কানে এলে আমি কি সেটাকে ক্ষণিকের ব্যাপার বলে উড়িয়ে দেওয়ার পথ খুঁজি?",
+      "আমার জানা একটিমাত্র আয়াতকে যদি আমাকে থামাতে দিই, এ সপ্তাহে আমার কোন অভ্যাসটা বদলে যাবে?"
+    ],
+    "lessonEn": "The warnings you already know are enough to hold you back; let one of them stop you from a wrong before you go looking for more.",
+    "lessonBn": "যে সতর্কবাণী আপনার জানা আছে, আপনাকে থামানোর জন্য তা-ই যথেষ্ট। আরও খোঁজার আগে তার একটিকে অন্তত কোনো অন্যায় থেকে আপনাকে থামাতে দিন।"
   }
 };
 

@@ -155,6 +155,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "54:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Told Before They Refused",
+          "bn": "অস্বীকারের আগেই জানানো"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad ja'ahum mina l-anba'i ma fihi muzdajar: and there has already come to them, of the news, that in which there is deterrence. Seven Arabic words, and they arrive straight after a scene of refusal. In 54:1 the Hour draws near and the moon splits. In 54:2 the onlookers turn away from a sign and call it passing magic. In 54:3 they deny and follow their desires, and are told that every matter will settle. The fourth verse turns from what they saw to what they had already been told.",
+            "bn": "ওয়া লাকাদ জাআহুম মিনাল আনবাই মা ফীহি মুযদাজার: তাদের কাছে তো এমন সংবাদ এসেছেই, যাতে আছে থামিয়ে দেওয়ার মতো উপদেশ। আরবিতে মোট সাতটি শব্দ, আর তা আসে একটানা প্রত্যাখ্যানের দৃশ্যের ঠিক পরে। ৫৪:১ আয়াতে কিয়ামত কাছে এসেছে, চাঁদ দুই ভাগ হয়েছে। ৫৪:২ আয়াতে দর্শকেরা নিদর্শন দেখে মুখ ফিরিয়ে নিয়েছে, বলেছে এ তো চলতি জাদু। ৫৪:৩ আয়াতে তারা মিথ্যা বলে উড়িয়ে দিয়েছে, নিজেদের খেয়ালখুশির পেছনে চলেছে, আর শুনেছে যে প্রতিটি বিষয় একদিন স্থির হবেই। চতুর্থ আয়াত তাদের চোখে দেখা জিনিস থেকে সরে আসে তাদের আগেই শোনা কথার দিকে।"
+          },
+          {
+            "en": "At-Tabari names the people meant and ties them straight back to the verse before. Those to whom the news came, he says, are the idolaters of Quraysh who denied the signs of Allah and followed their desires. The Muyassar also says the disbelievers of Quraysh, and al-Baghawi says the people of Makkah. As-Sa'di introduces the verse by its purpose: Allah says it to make clear that they had no sound intention and no following of guidance. On his framing, the verse removes an excuse before anyone can offer it.",
+            "bn": "কাদের কথা বলা হচ্ছে, তাবারী তা স্পষ্ট করে দেন এবং আগের আয়াতের সঙ্গে সরাসরি জুড়ে দেন। তাঁর ভাষায় এরা কুরাইশের সেই মুশরিকরা, যারা আল্লাহর আয়াতকে মিথ্যা বলেছিল আর নিজেদের খেয়ালখুশির অনুসরণ করেছিল। মুয়াসসারও বলে কুরাইশের কাফিরদের কথা, আর বাগাভী বলেন মক্কাবাসীর কথা। সা'দী আয়াতটির শুরুতেই এর উদ্দেশ্য বলে দেন: আল্লাহ এ কথা বলছেন এটা দেখাতে যে তাদের কোনো সৎ উদ্দেশ্য ছিল না, হেদায়াত মেনে চলার ইচ্ছাও ছিল না। তাঁর এই উপস্থাপনায় আয়াতটি এমন এক অজুহাত আগেভাগেই বাতিল করে দেয়, যা কেউ তখনো মুখে আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Reports Had Reached Them",
+          "bn": "কোন খবর তাদের কাছে পৌঁছেছিল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains mina l-anba' as reports of the stories of the nations that denied the messengers, and of the punishment, exemplary penalty and torment that came down on them, as recited to them in this Qur'an. At-Tabari says much the same: reports of past nations who had denied Allah's messengers just as these were doing, and on whom Allah brought the punishments He has narrated in this Qur'an. The Muyassar and al-Baghawi also speak of the news of the nations that denied, al-Baghawi adding the words: in the Qur'an.",
+            "bn": "ইবন কাসীর মিনাল আনবা-র ব্যাখ্যা দেন এভাবে: রাসূলদের অস্বীকারকারী জাতিগুলোর কাহিনির খবর, আর তাদের উপর নেমে আসা শাস্তি, দৃষ্টান্তমূলক সাজা ও আজাবের খবর, যা এই কুরআনে তাদের সামনে তেলাওয়াত করা হয়। তাবারীর কথাও প্রায় একই। বিগত জাতিগুলো এদের মতোই আল্লাহর রাসূলদের মিথ্যা বলেছিল, আর আল্লাহ তাদের উপর যে শাস্তি নামিয়েছিলেন তার বিবরণ তিনি এই কুরআনে দিয়েছেন। মুয়াসসার ও বাগাভীও অস্বীকারকারী জাতিগুলোর সংবাদের কথা বলেন। বাগাভী সঙ্গে জুড়ে দেন: কুরআনে।"
+          },
+          {
+            "en": "Two other glosses draw the circle differently. At-Tabari records from Qatada, through his own chain, a short gloss on the whole verse: that is, this Qur'an. On that wording the news is the Book itself and not only the stories inside it. As-Sa'di widens the word in another direction. The anba', he says, are the reports, both earlier and later, and the manifest miracles. His list reaches beyond the past alone, and counts plain signs among what had already come to them.",
+            "bn": "আরও দুটি ব্যাখ্যা গণ্ডিটা টানে অন্যভাবে। তাবারী নিজের সনদে কাতাদা থেকে পুরো আয়াতের এক সংক্ষিপ্ত ব্যাখ্যা বর্ণনা করেন: অর্থাৎ এই কুরআন। এই ভাষ্যে সংবাদ বলতে শুধু কুরআনের ভেতরের কাহিনিগুলো নয়, গোটা কিতাবটাই। সা'দী শব্দটিকে প্রসারিত করেন অন্য দিকে। তাঁর মতে আনবা মানে আগের ও পরের সব খবর, সেই সঙ্গে প্রকাশ্য মুজিযাগুলোও। তাঁর তালিকা কেবল অতীতের গণ্ডিতে আটকে থাকে না। যা তাদের কাছে আগেই এসে গেছে, তার মধ্যে তিনি স্পষ্ট নিদর্শনগুলোকেও গোনেন।"
+          },
+          {
+            "en": "So the commentators give three ways of drawing the word's edge: the reports of nations that denied, which most of them name; the Qur'an itself, in Qatada's gloss; and reports of every time together with open miracles, in as-Sa'di's. Each stands in its own author's words, and this article does not choose between them. What they share is the verse's own claim: the information had already arrived, before the deniers turned away from the sign and settled on their verdict of magic.",
+            "bn": "তাহলে শব্দটির সীমা টানার তিনটি ধরন পাওয়া গেল। বেশির ভাগ তাফসীরকারের কাছে এ হলো অস্বীকারকারী জাতিগুলোর খবর। কাতাদার ব্যাখ্যায় স্বয়ং কুরআন। আর সা'দীর ব্যাখ্যায় সব কালের খবর, সঙ্গে প্রকাশ্য মুজিযা। প্রতিটি মত তার বক্তার নিজের ভাষায় রইল, এ লেখা এর কোনোটিকে বেছে নেয় না। তিনটির মধ্যে যা এক, তা আয়াতেরই দাবি: খবর আগেই পৌঁছে গিয়েছিল। অস্বীকারকারীরা নিদর্শন থেকে মুখ ফেরানোর আর জাদু বলে রায় দেওয়ার আগেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Some of the News, Chosen",
+          "bn": "বাছাই করা কিছু খবর"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reads the min of mina l-anba' as partitive: some of the news, not all of it. Of those reports, he says, Allah mentioned what He knew they needed and what held healing for them. There were matters beyond these, but He related to us only what He knew we had need of, and was silent about everything else. On his reading the accounts in the Qur'an are a selection, and the selection was made for the listeners and for their need.",
+            "bn": "কুরতুবী মিনাল আনবা-র মিন শব্দটিকে আংশিক অর্থে পড়েন: সব খবর নয়, কিছু খবর। তিনি বলেন, সেসব খবরের মধ্যে আল্লাহ সেটুকুই উল্লেখ করেছেন যা তাদের দরকার বলে তিনি জানতেন, আর যাতে তাদের জন্য শিফা ছিল। এর বাইরেও আরও অনেক ঘটনা ছিল। কিন্তু আমাদের যা প্রয়োজন বলে তিনি জানতেন, শুধু তা-ই আমাদের শুনিয়েছেন, বাকিটা নিয়ে নীরব থেকেছেন। তাঁর পাঠে কুরআনের কাহিনিগুলো তাই বাছাই করা, আর বাছাইটা হয়েছে শ্রোতাদের কথা ভেবে, তাদের প্রয়োজন মেপে।"
+          },
+          {
+            "en": "That reading changes how the stories can be approached. A reader who wants every name, date and detail of a destroyed people will not find them in the text, and al-Qurtubi's comment gives a reason: the accounts were cut to the measure of need. What remains is what heals and what restrains. The question the verse leaves, then, is not how much is known about those nations. It is whether the part that was told has done the work it was told for.",
+            "bn": "এ পাঠ কাহিনিগুলোর দিকে তাকানোর ভঙ্গিই বদলে দেয়। ধ্বংস হয়ে যাওয়া কোনো জাতির প্রতিটি নাম, সাল আর খুঁটিনাটি যে পাঠক খোঁজেন, কুরআনে তিনি তা পাবেন না। কুরতুবীর মন্তব্যে এর কারণও মেলে: বিবরণগুলো ছাঁটা হয়েছে প্রয়োজনের মাপে। যা রয়ে গেছে, তা আরোগ্য দেয় আর থামিয়ে রাখে। কাজেই আয়াতের রেখে যাওয়া প্রশ্নটা এ নয় যে ওই জাতিগুলো সম্পর্কে কতটা জানা আছে। প্রশ্ন হলো, যেটুকু বলা হয়েছে, যে কাজের জন্য বলা হয়েছে সে কাজটা তা করতে পেরেছে কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ta' That Became a Dal",
+          "bn": "তা যখন দাল হয়ে গেল"
+        },
+        "p": [
+          {
+            "en": "The key word, muzdajar, is built from zajr, to check someone or drive him back. At-Tabari names its pattern in a phrase: it is mufta'al from zajr. Al-Baghawi and al-Qurtubi both note that its base shape would be muztajar, and that the ta' of the pattern was turned into a dal. The word that reaches the ear, in other words, already carries a small sound change, and al-Qurtubi is the one who explains why it happened.",
+            "bn": "মূল শব্দ মুযদাজার এসেছে যাজর থেকে, যার অর্থ কাউকে আটকানো বা পেছনে হটিয়ে দেওয়া। তাবারী এক কথায় এর গঠন বলে দেন: যাজর থেকে মুফতাআল ওজনের শব্দ। বাগাভী ও কুরতুবী দুজনেই জানান, শব্দটির মূল চেহারা হতো মুযতাজার, পরে ওজনের তা (ت) অক্ষরটি দাল (د) হয়ে গেছে। অর্থাৎ যে শব্দ কানে আসে, তার ভেতরে আগেই ছোট্ট একটা ধ্বনি-বদল ঘটে আছে। কেন ঘটল, সে ব্যাখ্যা দেন কুরতুবী।"
+          },
+          {
+            "en": "The ta', he says, is a whispered letter and the zay a voiced letter, so the ta' was replaced by a dal, which matches the ta' in its point of articulation and the zay in its voicing. He gives the usage too: zajartuhu fa-nzajara, I checked him and he held back, which he explains as kafaftuhu fa-kaff, I restrained him and he refrained. He also reports, from az-Zamakhshari, a reading muzzajar, with the ta' turned into a zay and merged into it, and adds nothing on who read it so.",
+            "bn": "তিনি বলেন, তা (ت) হলো মাহমূস বা চাপা স্বরের অক্ষর, আর যা (ز) অক্ষরটি মাজহূর বা জোরালো স্বরের। তাই তা-অক্ষরের জায়গায় এসেছে দাল। উচ্চারণের স্থানে দাল মেলে তা-অক্ষরের সঙ্গে, আর স্বরের জোরে মেলে যা-অক্ষরের সঙ্গে। শব্দের ব্যবহারও তিনি দেখান: যাজারতুহু ফানযাজারা, আমি তাকে আটকালাম আর সে থেমে গেল। এর ব্যাখ্যায় বলেন কাফাফতুহু ফাকাফফা, আমি তাকে বিরত রাখলাম আর সে বিরত হলো। যামাখশারী থেকে তিনি মুয্যাজার পাঠটিও উল্লেখ করেন, যেখানে তা-অক্ষর বদলে যা-অক্ষর হয়ে আগের যা-অক্ষরের সঙ্গে মিশে গেছে। কারা এভাবে পড়েছেন, সে বিষয়ে তিনি আর কিছু বলেন না।"
+          },
+          {
+            "en": "Al-Qurtubi then cites a line by an unnamed poet about a man who no longer goes after the fair women: he has become muzdajaran 'an hawahu, held back from his desire. The poet's hawa is the singular of the ahwa' that the deniers followed in 54:3. The line and the verse sit on either side of the same movement: a desire that runs ahead, and something that checks it. In the poem the check worked. In the surah, the next verse says, the warnings did not avail.",
+            "bn": "এরপর কুরতুবী এক অজ্ঞাতনামা কবির পঙ্‌ক্তি উদ্ধৃত করেন। সেখানে এক লোকের কথা, যে আর সুন্দরী নারীদের পেছনে ছোটে না, সে হয়ে গেছে মুযদাজারান আন হাওয়াহু, নিজের কামনা থেকে নিবৃত্ত। কবির এই হাওয়া শব্দটি একবচন। ৫৪:৩ আয়াতে অস্বীকারকারীরা যে আহওয়া-র অনুসরণ করেছিল, তা এরই বহুবচন। কবিতার পঙ্‌ক্তি আর আয়াত তাই একই টানাপোড়েনের দুই দিকে দাঁড়িয়ে। একদিকে কামনা ছুটে চলে, অন্যদিকে কিছু একটা তাকে থামায়। কবিতায় সেই থামানো কাজে লেগেছিল। সূরায় পরের আয়াত জানিয়ে দেয়, সতর্কবাণী কোনো কাজে আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Checks, and Where to Stop",
+          "bn": "যা আটকায়, যেখানে থামতে হয়"
+        },
+        "p": [
+          {
+            "en": "On the meaning, the glosses share a centre and differ at the edges. At-Tabari: what deters them and drives them back from the denial of Allah's signs in which they persist. Ibn Kathir: something that admonishes them against associating partners with Allah and against carrying on in denial. As-Sa'di: a deterrent that drives them back from their error and misguidance. The Muyassar adds a measure: what is enough to deter them from their disbelief and their straying.",
+            "bn": "অর্থের প্রশ্নে ব্যাখ্যাগুলোর কেন্দ্র এক, কিনারায় কিছু তফাত। তাবারীর ভাষায়: যা তাদের আটকায় আর পেছনে হটিয়ে দেয় আল্লাহর আয়াত অস্বীকারের সেই অবস্থান থেকে, যাতে তারা অনড় হয়ে আছে। ইবন কাসীরের ভাষায়: এমন কিছু, যা তাদের শিরক থেকে আর অস্বীকারে লেগে থাকা থেকে উপদেশ দিয়ে ফেরায়। সা'দীর ভাষায়: এক বাধা, যা তাদের বিপথগামিতা আর গোমরাহি থেকে ফিরিয়ে রাখে। মুয়াসসার এর সঙ্গে একটা মাপও জুড়ে দেয়: তাদের কুফর আর পথভ্রষ্টতা থেকে আটকানোর জন্য যতটুকু যথেষ্ট।"
+          },
+          {
+            "en": "At-Tabari then lists two early glosses from a different angle. Mujahid, through Ibn Abi Najih, said of muzdajar: muntaha, an end point or limit. Sufyan said the same in almost the same words: al-muzdajar is al-muntaha. On this gloss the word names the place where a person is meant to stop, rather than the warning that tells him so. Al-Qurtubi's own definition sits near it: muzdajar comes from zajr, and zajr, he says, is intiha', desisting.",
+            "bn": "এরপর তাবারী ভিন্ন দিক থেকে আসা প্রথম যুগের দুটি ব্যাখ্যা উল্লেখ করেন। ইবন আবী নাজীহের সূত্রে মুজাহিদ মুযদাজার সম্পর্কে বলেছেন: মুনতাহা, অর্থাৎ শেষ সীমা। সুফিয়ানও প্রায় একই শব্দে একই কথা বলেছেন: আল-মুযদাজার মানে আল-মুনতাহা। এই ব্যাখ্যায় শব্দটি সতর্কবাণীর নাম নয়। এটা সেই জায়গার নাম, যেখানে মানুষের থেমে যাওয়ার কথা। কুরতুবীর নিজের সংজ্ঞাও এর কাছাকাছি। তিনি বলেন, মুযদাজার এসেছে যাজর থেকে, আর যাজর মানে ইনতিহা, অর্থাৎ বিরত হওয়া।"
+          },
+          {
+            "en": "Al-Baghawi treats the word as a verbal noun meaning izdijar, being held back, and explains it as prohibition and admonition; zajartuhu and izdajartuhu, he notes, are both said of forbidding someone from evil. At-Tabari, for his part, places Mujahid and Sufyan under the heading that the interpreters said something like what he himself said. A thing that restrains, a limit at which to stop, an act of restraint: the article leaves the glosses side by side, as at-Tabari does.",
+            "bn": "বাগাভী শব্দটিকে মাসদার বা ক্রিয়াবাচক বিশেষ্য হিসেবে নেন, যার অর্থ ইযদিজার, অর্থাৎ নিবৃত্ত হওয়া। তাঁর ব্যাখ্যায় এর মানে নিষেধ ও উপদেশ। তিনি জানান, কাউকে মন্দ কাজ থেকে নিষেধ করলে বলা হয় যাজারতুহু, আবার ইযদাজারতুহু। তাবারী নিজে মুজাহিদ ও সুফিয়ানের কথাকে রাখেন এই শিরোনামের নিচে যে তাফসীরকারেরা তাঁর কথার মতোই বলেছেন। যা আটকায়, যে সীমায় থামতে হয়, কিংবা থেমে যাওয়ার কাজটি: তাবারীর মতো এ লেখাও ব্যাখ্যাগুলোকে পাশাপাশি রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enough, Had It Been Accepted",
+          "bn": "যথেষ্ট, যদি তারা মেনে নিত"
+        },
+        "p": [
+          {
+            "en": "Two small words in the commentaries carry much of the verse's weight. The Muyassar says the news held kifaya, a sufficiency, to deter them. Al-Qurtubi adds a condition: the news held what would have deterred them from disbelief law qabiluhu, had they accepted it. Between those two words lies the whole difficulty. The warning was adequate to its task. What it could not do was accept itself on their behalf, and the verse places the failure with those who heard.",
+            "bn": "তাফসীরের দুটি ছোট্ট শব্দ আয়াতের ভারের অনেকটাই বহন করে। মুয়াসসার বলে, সেই খবরে তাদের থামানোর জন্য কিফায়া ছিল, অর্থাৎ যথেষ্ট পরিমাণ। কুরতুবী একটি শর্ত জুড়ে দেন: খবরে এমন কিছু ছিল যা তাদের কুফর থেকে থামিয়ে দিত, লাও কাবিলূহু, যদি তারা তা মেনে নিত। পুরো সমস্যাটা এই দুই শব্দের মাঝখানে। সতর্কবাণী তার কাজের জন্য যথেষ্টই ছিল। শুধু তাদের হয়ে নিজেকে মেনে নেওয়া তার পক্ষে সম্ভব ছিল না। ব্যর্থতার দায় তাই শ্রোতাদের ঘাড়েই পড়ে।"
+          },
+          {
+            "en": "The next verse names the outcome. 54:5 calls the news hikmatun balighah, wisdom that reaches its mark, and then says the warnings did not avail. Ibn Kathir, commenting on the two verses together, sets that line beside 6:149 and 10:101; those belong to the discussion of 54:5. Then 54:6 tells the Prophet ﷺ to turn away from them, and the surah moves to the Day of the caller, which the articles on 54:7 and 54:8 have already described.",
+            "bn": "পরের আয়াত পরিণতির কথা জানায়। ৫৪:৫ আয়াত এই খবরকে বলে হিকমাতুন বালিগাহ, লক্ষ্যে পৌঁছে যাওয়া প্রজ্ঞা, তারপর বলে সতর্কবাণী কোনো কাজে আসেনি। ইবন কাসীর দুই আয়াত একসঙ্গে ব্যাখ্যা করতে গিয়ে এ কথার পাশে রাখেন ৬:১৪৯ ও ১০:১০১ আয়াত। সে আলোচনা ৫৪:৫ আয়াতের জায়গা। এরপর ৫৪:৬ আয়াতে নবী ﷺ-কে বলা হয় তাদের থেকে মুখ ফিরিয়ে নিতে। সূরা তখন চলে যায় আহ্বানকারীর সেই দিনের দিকে, যার বর্ণনা ৫৪:৭ ও ৫৪:৮ আয়াতের লেখায় আগেই এসেছে।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it. The narrations in Ibn Kathir's comment on this group of verses concern the splitting of the moon and the nearness of the Hour, and belong with 54:1, whose article sets out two of them from al-Bukhari. Ma'arif al-Qur'an, commenting on 54:3 to 54:7 together, speaks only of the phrase every matter will settle, from 54:3, and says nothing particular to this verse.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীরে এর সঙ্গে কোনো হাদীস যুক্ত করা হয়নি। এই আয়াতগুচ্ছের ব্যাখ্যায় ইবন কাসীর যেসব বর্ণনা এনেছেন, সেগুলো চাঁদ দ্বিখণ্ডিত হওয়া আর কিয়ামত নিকটবর্তী হওয়া নিয়ে। সেগুলোর জায়গা ৫৪:১ আয়াত, যার লেখায় বুখারী থেকে তার দুটি বর্ণনা দেওয়া আছে। মাআরিফুল কুরআন ৫৪:৩ থেকে ৫৪:৭ পর্যন্ত একসঙ্গে আলোচনা করেছে। সেখানে কথা শুধু ৫৪:৩ আয়াতের প্রতিটি বিষয় স্থির হবেই অংশটি নিয়ে, এ আয়াত নিয়ে আলাদা কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Root Returns at 54:9",
+          "bn": "৫৪:৯ আয়াতে একই ধাতু"
+        },
+        "p": [
+          {
+            "en": "The surah itself goes on to lay out accounts of the kind this verse speaks of: the people of Nuh (AS) from 54:9, 'Ad from 54:18, Thamud from 54:23, the people of Lut (AS) from 54:33, and Pharaoh's people from 54:41. A reader who reaches 54:9 meets the same root again. Nuh's people called him a madman, wa-zdujir: and he was driven back. It is the same eighth form as muzdajar, now in the passive, and now aimed at a messenger.",
+            "bn": "এ আয়াত যে ধরনের খবরের কথা বলে, সূরা নিজেই এরপর তেমন বিবরণ একে একে সাজিয়ে দেয়। ৫৪:৯ থেকে নূহ (আঃ)-এর জাতি, ৫৪:১৮ থেকে আদ, ৫৪:২৩ থেকে সামূদ, ৫৪:৩৩ থেকে লূত (আঃ)-এর জাতি, আর ৫৪:৪১ থেকে ফিরআউনের লোকজন। ৫৪:৯ আয়াতে পৌঁছে পাঠক আবার একই ধাতুর দেখা পান। নূহের জাতি তাঁকে পাগল বলেছিল, ওয়াযদুজির: আর তাঁকে হটিয়ে দেওয়া হয়েছিল। শব্দটি মুযদাজারের মতোই অষ্টম রূপের ক্রিয়া, তবে এবার কর্মবাচ্যে, আর এবার তার লক্ষ্য একজন রাসূল।"
+          },
+          {
+            "en": "This observation comes from the text, not from a commentator, and it should be held lightly. The news that ought to have held the deniers back is told through a people who turned restraint the other way: instead of holding themselves back, they tried to hold back the man who warned them. What 54:9 says in full belongs to its own page. After 'Ad, the refrain at 54:22 asks whether anyone will take heed, and the article on that verse already sets out the glosses that read it as being held back by the verses.",
+            "bn": "এ পর্যবেক্ষণ আয়াতের শব্দ থেকে নেওয়া, কোনো তাফসীরকারের কথা নয়। তাই একে হালকা হাতেই ধরা উচিত। যে খবর অস্বীকারকারীদের থামিয়ে দেওয়ার কথা ছিল, তা বলা হয়েছে এমন এক জাতির মধ্য দিয়ে, যারা থামানোকে উল্টো দিকে ঘুরিয়ে দিয়েছিল। নিজেদের থামানোর বদলে তারা থামাতে চেয়েছিল সতর্ককারী মানুষটিকেই। ৫৪:৯ আয়াতের পুরো কথা তার নিজের জায়গায় আলোচনার বিষয়। আদের পরে ৫৪:২২ আয়াতের ঘুরে আসা বাক্যটি প্রশ্ন করে, কেউ কি উপদেশ নেবে? সেই আয়াতের লেখায় আয়াতের মাধ্যমে থেমে যাওয়ার অর্থে পড়া ব্যাখ্যাগুলো আগেই এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Restraint, Not a Weapon",
+          "bn": "থামানোর জন্য, আঘাতের জন্য নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of the deniers of Quraysh, as the commentators identify them, and of nations whose end the Qur'an has narrated. It describes what the text describes. It licenses nothing against any living person or community: it gives no one the right to name a present-day people as the heirs of 'Ad or Thamud, or to read a modern disaster as one of these punishments. The news was told as a restraint, and it is misused when it is turned into a verdict on others.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাফসীরকারদের বর্ণনা অনুযায়ী আয়াতটি কুরাইশের অস্বীকারকারীদের কথা বলে, আর বলে সেসব জাতির কথা যাদের পরিণতি কুরআন বর্ণনা করেছে। পাঠে যা আছে, আয়াত শুধু তা-ই বর্ণনা করে। বর্তমানের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। আজকের কোনো জাতিকে আদ বা সামূদের উত্তরসূরি বলার অধিকার এটি কাউকে দেয় না। এ যুগের কোনো দুর্যোগকে ওই শাস্তিগুলোর একটি বলে পড়ার অধিকারও দেয় না। খবরগুলো বলা হয়েছে থামানোর জন্য। অন্যের বিরুদ্ধে রায় বানালে তার অপব্যবহার হয়।"
+          },
+          {
+            "en": "What the verse does ask is turned inward. The deniers had the news, and by the Muyassar's word it was enough; what they lacked, in al-Qurtubi's condition, was acceptance. Most people who read this surah have heard the same accounts many times. The test the verse sets them is small and practical: whether one story they already know has, even once, stopped a hand or a word before it moved. Al-Qurtubi's remark that the stories were chosen for need suggests that each was meant for exactly that.",
+            "bn": "আয়াত যা চায়, তা ভেতরের দিকে ফেরানো। অস্বীকারকারীদের কাছে খবর ছিল, আর মুয়াসসারের ভাষায় তা যথেষ্ট ছিল। কুরতুবীর শর্ত অনুযায়ী তাদের যা ছিল না, তা হলো মেনে নেওয়া। এ সূরা যাঁরা পড়েন, তাঁদের বেশির ভাগই এই কাহিনিগুলো বহুবার শুনেছেন। আয়াত তাঁদের সামনে যে পরীক্ষা রাখে, তা ছোট আর বাস্তব। জানা কোনো একটি কাহিনি কি অন্তত একবার কোনো হাত বা কোনো কথাকে এগোনোর আগেই থামিয়ে দিয়েছে? প্রয়োজন মেপে কাহিনিগুলো বাছাই করা হয়েছে, কুরতুবীর এ মন্তব্য ইঙ্গিত দেয় যে প্রতিটি কাহিনির উদ্দেশ্য ঠিক এটাই।"
+          },
+          {
+            "en": "A muzdajar works only on someone who lets it work. The same verse that tells of news already sent also implies a hearer free to accept it or not, and the surah's later refrains keep asking that hearer the same question. The news is in hand. The stories of the nations are short, chosen, and told for a purpose. What remains open is whether, when the next desire runs ahead, any of them will be allowed to reach it in time.",
+            "bn": "মুযদাজার কেবল তার উপরই কাজ করে, যে তাকে কাজ করতে দেয়। যে আয়াত আগেই পাঠানো খবরের কথা বলে, তার ভেতরেই আছে এমন এক শ্রোতার ইঙ্গিত, যে মেনে নিতেও পারে, না-ও নিতে পারে। সূরার পরের ঘুরে আসা বাক্যগুলো সেই শ্রোতাকে বারবার একই প্রশ্ন করে। খবর হাতে এসে গেছে। জাতিগুলোর কাহিনি সংক্ষিপ্ত, বাছাই করা, আর একটা উদ্দেশ্য নিয়ে বলা। খোলা থাকে শুধু একটি প্রশ্ন: পরের বার কামনা যখন আগে ছুটে যাবে, এর কোনো একটি কাহিনিকে কি সময়মতো তার নাগাল পেতে দেওয়া হবে?"
+          }
+        ]
+      }
+    ]
+  },
   "54:7": {
     "sections": [
       {
