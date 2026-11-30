@@ -771,6 +771,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words Before the Dawn",
+          "bn": "ভোরের আগের তিনটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa bil-ashari hum yastaghfirun: and in the hours before dawn they would ask forgiveness. Three Arabic words close a short portrait. 51:15 placed the people of taqwa among gardens and springs, and 51:16 called them doers of good before that. 51:17 said they used to sleep but little of the night, which Ibn Kathir reads in two ways: awake for some part of every night, or asleep for only a small part of it, the reading Ibn Jarir preferred.",
+            "bn": "ওয়া বিল আসহারি হুম ইয়াসতাগফিরূন: আর ভোরের আগের প্রহরগুলোতে তারা ক্ষমা চাইত। আরবিতে মাত্র তিনটি শব্দ, অথচ এগুলো দিয়েই একটা ছোট্ট ছবি পূর্ণ হয়। ৫১:১৫ মুত্তাকীদের রেখেছে বাগান আর ঝর্ণার মাঝে, ৫১:১৬ বলেছে তারা এর আগে ছিল সৎকর্মশীল। ৫১:১৭ জানিয়েছে, রাতের সামান্য অংশই তারা ঘুমাত। ইবন কাসীর এর দুই রকম ব্যাখ্যা আনেন: প্রতি রাতের কিছু অংশ তারা জেগে কাটাত, অথবা রাতের অল্প অংশই ঘুমে যেত। দ্বিতীয়টি ইবন জারীর (তাবারী) পছন্দ করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi calls 51:18 a second praise, madh thani, after the praise of their little sleep. The Muyassar reads the two verses as one picture: these doers of good slept little of the night, praying to their Lord in humble devotion, and in the last part of the night, shortly before dawn, they asked Allah to forgive their sins. 51:19 turns to their wealth, which belongs to its own page.",
+            "bn": "কুরতুবী ৫১:১৮-কে বলেন দ্বিতীয় প্রশংসা, মাদহুন সানী। প্রথম প্রশংসা ছিল তাদের কম ঘুমের। মুয়াসসার দুই আয়াতকে একসঙ্গে একটি ছবি হিসেবে পড়ে। এই সৎকর্মশীলরা রাতে অল্পই ঘুমাত, বিনয়ের সঙ্গে রবের উদ্দেশে নামাজ পড়ত। আর রাতের শেষভাগে, ফজরের ঠিক আগে, আল্লাহর কাছে নিজেদের গুনাহের ক্ষমা চাইত। ৫১:১৯ চলে যায় তাদের সম্পদের দিকে। সে আলোচনা তার নিজের পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Last Sixth of the Night",
+          "bn": "রাতের শেষ ষষ্ঠাংশ"
+        },
+        "p": [
+          {
+            "en": "Ashar is the plural of sahar. At-Tabari closes his comment with Ibn Zayd's definition: as-sahar is the last sixth of the night. Ma'arif al-Qur'an gives the same measure. As-Sa'di glosses the ashar as the time just before dawn, qubayl al-fajr. Al-Qurtubi adds a word about the hour itself: the sahar is a time in which the answering of du'a is hoped for, and he refers the reader back to what he wrote under Surah Al 'Imran.",
+            "bn": "আসহার শব্দটি সাহরের বহুবচন। তাবারী তাঁর আলোচনা শেষ করেন ইবন যায়দের সংজ্ঞা দিয়ে: সাহর হলো রাতের শেষ ষষ্ঠাংশ। মাআরিফুল কুরআনও একই মাপ দেয়। সা'দী আসহারের ব্যাখ্যা দেন ফজরের ঠিক আগের সময় বলে, কুবাইলাল ফাজর। কুরতুবী সময়টা নিয়ে আরেকটি কথা যোগ করেন: সাহর এমন সময়, যখন দোয়া কবুলের আশা করা যায়। এ নিয়ে বিস্তারিত তিনি সূরা আলে ইমরানে বলেছেন বলে পাঠককে সেদিকে ফিরিয়ে দেন।"
+          },
+          {
+            "en": "That points to 3:17, which praises wal-mustaghfirina bil-ashar, those who seek forgiveness in the hours before dawn. As-Sa'di, Ibn Kathir and Ma'arif all cite it here, and as-Sa'di says that istighfar at the ashar has a merit and a distinction that no other time has. Ibn Zayd, in at-Tabari, also passes on a remark from unnamed people of knowledge linking this hour with the gates of Paradise; it has no further source, and nothing here rests on it.",
+            "bn": "সে ইঙ্গিত ৩:১৭ আয়াতের দিকে, যেখানে প্রশংসা এসেছে ওয়াল মুসতাগফিরীনা বিল আসহার, শেষ রাতে যারা ক্ষমা চায় তাদের। সা'দী, ইবন কাসীর আর মাআরিফুল কুরআন তিনজনই এখানে আয়াতটি আনেন। সা'দী বলেন, শেষ রাতের ইস্তিগফারের এমন ফজিলত ও বৈশিষ্ট্য আছে, যা অন্য কোনো সময়ের নেই। তাবারীর কাছে ইবন যায়দ নাম-না-জানা কিছু আলেমের একটি কথাও পৌঁছে দেন, যাতে এ সময়কে জান্নাতের দরজার সঙ্গে জোড়া হয়েছে। এর আর কোনো সূত্র নেই, আর এ পাতার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Prayer Is Called Istighfar",
+          "bn": "নামাজের নাম যখন ইস্তিগফার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens by stating that the people of interpretation differed over this verse. The first group said its meaning is: and at the ashar they pray. He gives it from Ibn 'Umar, through Jabala ibn Suhaym, and from Mujahid, through Ibn Abi Najih, and in both reports the whole explanation is a single word, yusallun, they pray. Ibn Kathir reports the same from Mujahid and, in his words, more than one other. On this reading, yastaghfirun in the verse names the prayer they stood for in the last hours of the night.",
+            "bn": "তাবারী শুরুতেই জানিয়ে দেন, এ আয়াতের ব্যাখ্যায় তাফসীরকারদের মধ্যে মতভেদ আছে। প্রথম দল বলেন, এর অর্থ: আর শেষ রাতে তারা নামাজ পড়ত। তিনি এ মত আনেন ইবন উমার (রাঃ) থেকে, জাবালা ইবন সুহাইমের সূত্রে, আর মুজাহিদ থেকে, ইবন আবী নাজীহের সূত্রে। দুই বর্ণনাতেই পুরো ব্যাখ্যা একটি শব্দে: ইউসাল্লূন, তারা নামাজ পড়ে। ইবন কাসীরও মুজাহিদ ও তাঁর ভাষায় আরও একাধিক জনের কাছ থেকে একই কথা আনেন। এই পাঠে আয়াতের ইয়াসতাগফিরূন শব্দটি সেই নামাজেরই নাম, যার জন্য তারা শেষ রাতে দাঁড়াত।"
+          },
+          {
+            "en": "Ad-Dahhak's report in at-Tabari says they rise and pray, and then adds: they used to stand and sleep. He cites 73:20, where Allah tells His Messenger that his Lord knows he stands nearly two thirds of the night, or half of it, or a third, he and a group of those with him, and he explains: this part is sleep and this part is standing. Al-Qurtubi carries a different report from ad-Dahhak: it is the Fajr prayer. The two reports are kept apart here, since they do not say the same thing.",
+            "bn": "তাবারীর কাছে দাহহাকের বর্ণনা বলে, তারা উঠে নামাজ পড়ত। তারপর যোগ করে: তারা দাঁড়াত, আবার ঘুমাতও। এর পক্ষে তিনি ৭৩:২০ আয়াত আনেন। সেখানে আল্লাহ তাঁর রাসূলকে জানাচ্ছেন, তাঁর রব জানেন তিনি রাতের প্রায় দুই-তৃতীয়াংশ, কখনো অর্ধেক, কখনো এক-তৃতীয়াংশ দাঁড়িয়ে কাটান, আর তাঁর সঙ্গীদের একটি দলও। দাহহাক ব্যাখ্যা করেন: এই অংশটা ঘুম, আর এই অংশটা দাঁড়ানো। কুরতুবী দাহহাক থেকে ভিন্ন আরেকটি বর্ণনা আনেন: এটা ফজরের নামাজ। দুটি বর্ণনা এক কথা বলে না, তাই এখানে আলাদা রাখা হলো।"
+          },
+          {
+            "en": "Al-Baghawi names three more for this side, al-Kalbi, Mujahid and Muqatil: at the ashar they pray, because their prayer at the ashar was for seeking forgiveness. Al-Qurtubi, giving the view of Ibn 'Umar and Mujahid, says it from the other end: they pray at the sahar, so the prayer was called istighfar. Both explain why a verse about night prayer uses the verb of seeking forgiveness.",
+            "bn": "বাগাভী এ পক্ষে আরও তিনজনের নাম নেন: কালবী, মুজাহিদ ও মুকাতিল। তাঁদের কথা, শেষ রাতে তারা নামাজ পড়ত, কারণ শেষ রাতের সেই নামাজ ছিল ক্ষমা পাওয়ার জন্য। কুরতুবী ইবন উমার (রাঃ) ও মুজাহিদের মত তুলে ধরে একই কথা উল্টো দিক থেকে বলেন: তারা সাহরের সময় নামাজ পড়ত, তাই নামাজকেই ইস্তিগফার নাম দেওয়া হয়েছে। রাতের নামাজের বর্ণনায় ক্ষমা চাওয়ার ক্রিয়া কেন এল, দুজনই তার কারণ বলে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Long Prayer, Then the Plea",
+          "bn": "দীর্ঘ নামাজ, তারপর মিনতি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's second group read the verse differently: rather, it means they put off seeking forgiveness for their sins until the sahar. His report from al-Hasan pictures it: they stretched out the prayer and kept at it with energy, until the istighfar came at the sahar. Al-Qurtubi opens his own comment with al-Hasan's gloss, they seek forgiveness for their sins, and gives al-Hasan on the verse before as well: they extended the prayer from the start of the night to the sahar, then asked forgiveness at the sahar.",
+            "bn": "তাবারীর দ্বিতীয় দল আয়াতটি পড়েন অন্যভাবে: বরং এর অর্থ, গুনাহের জন্য ক্ষমা চাওয়াটা তারা সাহর পর্যন্ত পিছিয়ে রাখত। হাসান থেকে তাঁর বর্ণনা ছবিটা এঁকে দেয়: তারা নামাজ লম্বা করত, উদ্যম নিয়ে লেগে থাকত, শেষে সাহরে এসে পৌঁছাত ইস্তিগফারে। কুরতুবীও নিজের আলোচনা শুরু করেন হাসানের ব্যাখ্যা দিয়ে: তারা নিজেদের গুনাহের ক্ষমা চায়। আগের আয়াত নিয়েও তিনি হাসানের কথা আনেন: রাতের শুরু থেকে সাহর পর্যন্ত তারা নামাজ দীর্ঘ করত, তারপর সাহরে ক্ষমা চাইত।"
+          },
+          {
+            "en": "Al-Baghawi's wording from al-Hasan adds a touch of realism: they slept no more than the least of the night, and at times, when energetic, they stretched on to the sahar, and then at the ashar they took up istighfar. As-Sa'di follows this line closely. They extended their prayer to the sahar, then sat at the close of their night of standing asking Allah's forgiveness, istighfar al-mudhnib li-dhanbih, the forgiveness-seeking of a sinner for his sin. Ibn Kathir states this side too: others said they stood the night and delayed the istighfar to the ashar.",
+            "bn": "বাগাভী হাসান থেকে যে ভাষ্য আনেন, তাতে বাস্তবের ছোঁয়া আরেকটু বেশি। তারা রাতের সবচেয়ে কম অংশটুকুই ঘুমাত। কখনো উদ্যম বেশি থাকলে সাহর পর্যন্ত টেনে নিত, তারপর শেষ রাতে ইস্তিগফারে মন দিত। সা'দী এই পথই অনুসরণ করেন। তারা সাহর পর্যন্ত নামাজ দীর্ঘ করত, তারপর রাতভর দাঁড়ানোর শেষে বসে আল্লাহর কাছে ক্ষমা চাইত, ইস্তিগফারুল মুযনিবি লি যানবিহি: গুনাহগার যেভাবে নিজের গুনাহের জন্য ক্ষমা চায়। ইবন কাসীরও এ পক্ষ উল্লেখ করেন: অন্যরা বলেছেন, তারা রাতে নামাজে দাঁড়াত আর ইস্তিগফার রেখে দিত শেষ রাতের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Readings Left Standing",
+          "bn": "দুই ব্যাখ্যাই বহাল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out both groups with their reports and then moves on without choosing. His comment closes with Ibn Zayd's definition of the sahar, not with a verdict. Al-Qurtubi and al-Baghawi likewise give both sides and name no winner. The one sentence of weighing comes from Ibn Kathir, and it ranks rather than rejects: fa-in kana al-istighfar fi salatin fa-huwa ahsan, if the istighfar is within a prayer, that is better. He does not say that the second group is wrong.",
+            "bn": "তাবারী দুই দলের মত তাদের বর্ণনাসহ সাজিয়ে দেন, তারপর কোনোটি বেছে না নিয়েই সামনে এগিয়ে যান। তাঁর আলোচনা শেষ হয় ইবন যায়দের দেওয়া সাহরের সংজ্ঞায়, কোনো রায়ে নয়। কুরতুবী আর বাগাভীও দুই পক্ষই আনেন, কাউকে জয়ী ঘোষণা করেন না। মাপজোখের একটিমাত্র বাক্য আসে ইবন কাসীরের কাছ থেকে, আর তা কোনো মতকে বাতিল করে না, শুধু একটিকে এগিয়ে রাখে: ফা ইন কানাল ইস্তিগফারু ফী সালাতিন ফাহুয়া আহসান, ইস্তিগফার যদি নামাজের ভেতরে হয়, তবে সেটা উত্তম। দ্বিতীয় দল ভুল, এমন কথা তিনি বলেন না।"
+          },
+          {
+            "en": "So the difference stays a difference. Ibn 'Umar, Mujahid, ad-Dahhak, al-Kalbi and Muqatil take yastaghfirun as the prayer itself, offered to be forgiven. Al-Hasan, at-Tabari's second group and as-Sa'di take it as the asking that follows a long night of prayer. Both agree on the hour and on the people, those whom 51:17 describes as sleeping little. They differ only over what the verb names, and this page does not settle it.",
+            "bn": "তাই মতভেদটা মতভেদ হিসেবেই থাকে। ইবন উমার (রাঃ), মুজাহিদ, দাহহাক, কালবী ও মুকাতিলের কাছে ইয়াসতাগফিরূন মানে নামাজ নিজেই, যা পড়া হতো ক্ষমা পাওয়ার আশায়। হাসান, তাবারীর দ্বিতীয় দল আর সা'দীর কাছে এর মানে দীর্ঘ রাতের নামাজের পরে মুখে ক্ষমা চাওয়া। সময় নিয়ে সবাই একমত, মানুষগুলো নিয়েও: ৫১:১৭ যাদের কম ঘুমের কথা বলেছে, তারাই। মতভেদ কেবল এখানে, ক্রিয়াটা আসলে কোন কাজের নাম। এ পাতা সে প্রশ্নের মীমাংসা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pardon After a Night of Worship",
+          "bn": "ইবাদতের রাত শেষে ক্ষমা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an raises the question a careful reader will ask. Forgiveness is sought where there are sins, yet these are people who spent most of the night worshipping Allah. What are they asking forgiveness for? Its answer, given from Tafsir Mazhari, is that they have a true sense of Allah's majesty, dignity and splendour, and they see the shortcomings in their night-long worship. So they ask His forgiveness for not having worshipped Him as He is due. The asking grows out of the worship, not out of its absence.",
+            "bn": "মনোযোগী পাঠকের মনে যে প্রশ্ন জাগে, মাআরিফুল কুরআন সেটাই তোলে। ক্ষমা তো চাওয়া হয় গুনাহ থাকলে। অথচ এরা রাতের বেশির ভাগ আল্লাহর ইবাদতে কাটিয়েছে। তাহলে তারা কীসের ক্ষমা চাইছে? তাফসীরে মাযহারী থেকে মাআরিফ এর জবাব দেয়। আল্লাহর বড়ত্ব, মর্যাদা আর মহিমা তারা সত্যিকার অর্থে বোঝে। তাই রাতভরের ইবাদতে নিজেদের কমতি তাদের চোখে পড়ে। তাঁর যেমন ইবাদত প্রাপ্য, তেমনটা করতে না পারার জন্যই তারা ক্ষমা চায়। ক্ষমা চাওয়াটা তাই জন্ম নেয় ইবাদত থেকেই, ইবাদতের অভাব থেকে নয়।"
+          },
+          {
+            "en": "As-Sa'di's phrase sits beside that answer: people who have just finished a night of standing, asking as a sinner asks for his sin. Al-Qurtubi's label points the same way, since the istighfar is itself listed among their praises, a second madh after the first. In this portrait, asking forgiveness is not a mark against the people of taqwa. It is one of the things for which they are praised.",
+            "bn": "সা'দীর কথাটা এ জবাবের পাশেই বসে। যারা সবে রাতভর দাঁড়িয়ে ইবাদত শেষ করেছে, তারা ক্ষমা চায় ঠিক যেভাবে একজন গুনাহগার নিজের গুনাহের জন্য চায়। কুরতুবীর দেওয়া নামও একই দিকে ইশারা করে: ইস্তিগফার নিজেই তাদের প্রশংসার তালিকায় উঠেছে, প্রথমটির পরে দ্বিতীয় প্রশংসা হিসেবে। এই ছবিতে ক্ষমা চাওয়া মুত্তাকীদের বিরুদ্ধে কোনো দাগ নয়। বরং এ গুণের জন্যই তাদের প্রশংসা করা হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi also records al-Ahnaf ibn Qays measuring himself against the verse. I set my deeds against the deeds of the people of Paradise, he said, and found a people far beyond us, whose deeds we cannot reach: they used to sleep but little of the night. I set my deeds against those of the people of the Fire and found a people with no good in them, who deny Allah's Book, His Messenger and the raising after death. And we found the best of us in rank to be a people who mixed a righteous deed with another that was bad, in the words of 9:102.",
+            "bn": "কুরতুবী আরও আনেন আহনাফ ইবন কায়সের কথা, যিনি এ আয়াতের মাপে নিজেকে মেপেছিলেন। তিনি বলেন, আমি আমার আমল জান্নাতবাসীদের আমলের সামনে রাখলাম। দেখি, এমন এক দল, যারা আমাদের থেকে বহু দূর এগিয়ে, তাদের আমলের নাগাল আমরা পাই না: রাতের সামান্য অংশই তারা ঘুমাত। তারপর আমার আমল রাখলাম জাহান্নামবাসীদের আমলের সামনে। দেখি, এমন এক দল, যাদের মধ্যে কোনো কল্যাণ নেই, যারা আল্লাহর কিতাব, তাঁর রাসূল আর মৃত্যুর পরের পুনরুত্থানকে মিথ্যা বলে। আর আমাদের মধ্যে মর্যাদায় সবচেয়ে ভালো পেলাম তাদের, যারা একটি নেক আমলের সঙ্গে আরেকটি মন্দ আমল মিশিয়ে ফেলেছে, ৯:১০২ আয়াতের ভাষায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Quba' to the Prophet's Mosque",
+          "bn": "কুবা থেকে মসজিদে নববী"
+        },
+        "p": [
+          {
+            "en": "Who were these people? Ibn Zayd, in at-Tabari, answers briefly: they are the believers. Al-Qurtubi records narrower reports through Ibn Wahb. In one, Ibn Wahb says the verse is about the Ansar, who used to set out early from Quba' and pray in the mosque of the Prophet ﷺ. In another, from Ibn Lahi'a from Yazid ibn Abi Habib, they drew water in buckets over the fruit trees for people of the Ansar, slept a little, then prayed at the end of the night. Neither is given as an occasion of revelation, and this page reads them as illustrations.",
+            "bn": "এরা কারা? তাবারীর কাছে ইবন যায়দ সংক্ষেপে জবাব দেন: এরা মুমিনরা। কুরতুবী ইবন ওয়াহবের সূত্রে আরও সুনির্দিষ্ট বর্ণনা আনেন। একটিতে ইবন ওয়াহব বলেন, আয়াতটি আনসারদের নিয়ে, যারা খুব ভোরে কুবা থেকে রওনা হয়ে নবী ﷺ-এর মসজিদে নামাজ পড়ত। আরেকটি ইবন লাহীআ থেকে, তিনি ইয়াযীদ ইবন আবী হাবীব থেকে: তারা আনসারদের কিছু লোকের জন্য বালতি ভরে ফলের গাছে পানি দিত, তারপর অল্প একটু ঘুমাত, তারপর রাতের শেষে নামাজ পড়ত। কোনোটিকেই আয়াত নাজিলের উপলক্ষ হিসেবে পেশ করা হয়নি। এ পাতা এগুলোকে উদাহরণ হিসেবেই পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ya'qub Chooses His Hour",
+          "bn": "ইয়াকুব (আঃ)-এর বেছে নেওয়া সময়"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd, in the same report in at-Tabari, turns to an earlier prophet. It reached us, he says, that when the sons of Ya'qub (AS) asked him, O our father, ask forgiveness for our sins, he answered, I will ask my Lord to forgive you, in 12:97 and 12:98, and some of the people of knowledge said that he put the istighfar off to the sahar. Ibn Kathir gives the same as the view of many of the mufassirun: he deferred them to the time of the sahar.",
+            "bn": "তাবারীর কাছে একই বর্ণনায় ইবন যায়দ আগের এক নবীর কথায় যান। তিনি বলেন, আমাদের কাছে পৌঁছেছে, ইয়াকুব (আঃ)-এর ছেলেরা যখন বলল, হে আমাদের পিতা, আমাদের গুনাহের জন্য ক্ষমা চান, তিনি জবাব দিলেন, আমি আমার রবের কাছে তোমাদের জন্য ক্ষমা চাইব। ঘটনাটি ১২:৯৭ ও ১২:৯৮ আয়াতে। কিছু আলেম বলেছেন, তিনি সেই ইস্তিগফার সাহর পর্যন্ত রেখে দিয়েছিলেন। ইবন কাসীর এটাকে বহু তাফসীরকারের মত হিসেবে আনেন: তিনি তাদের বিষয়টি সাহরের সময় পর্যন্ত রেখে দিয়েছিলেন।"
+          },
+          {
+            "en": "Read this way, his 'I will' was neither a refusal nor a reluctant delay. It was the choice of an hour: a father deciding that his plea for his sons would be made at the time that this verse and 3:17 tie to istighfar. Neither at-Tabari nor Ibn Kathir carries the report further, and this page does not either.",
+            "bn": "এভাবে পড়লে তাঁর 'চাইব' কথাটা অস্বীকারও ছিল না, অনিচ্ছার দেরিও ছিল না। তিনি সময় বেছে নিয়েছিলেন। একজন পিতা ঠিক করলেন, ছেলেদের জন্য তাঁর মিনতিটা তিনি করবেন সেই সময়ে, যে সময়কে এই আয়াত ও ৩:১৭ ইস্তিগফারের সঙ্গে জুড়ে দিয়েছে। তাবারী বা ইবন কাসীর কেউই বর্ণনাটিকে এর বেশি টানেন না, এ পাতাও টানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Seeking My Forgiveness?",
+          "bn": "কে আমার কাছে ক্ষমা চাইছে?"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir says it is established in the Sahih collections and others, from a number of Companions, that the Messenger of Allah ﷺ spoke of the last third of the night, and al-Baghawi gives it with his own chain from Abu Hurayrah. In al-Bukhari (no. 1145), from Abu Hurayrah: Allah's Messenger ﷺ said, \"Our Lord, Blessed and Exalted, descends every night to the nearest heaven when the last third of the night remains, saying: Who is calling upon Me, that I may answer him? Who is asking of Me, that I may give him? Who is seeking My forgiveness, that I may forgive him?\"",
+            "bn": "ইবন কাসীর বলেন, সহীহ গ্রন্থগুলোতে ও অন্যত্র একাধিক সাহাবী থেকে প্রমাণিত যে আল্লাহর রাসূল ﷺ রাতের শেষ তৃতীয়াংশ নিয়ে কথা বলেছেন। বাগাভী নিজের সনদে আবু হুরায়রা (রাঃ) থেকে হাদীসটি আনেন। বুখারীতে (নং ১১৪৫) আবু হুরায়রা (রাঃ) থেকে বর্ণিত, আল্লাহর রাসূল ﷺ বলেছেন: \"আমাদের রব, যিনি বরকতময় ও মহান, প্রতি রাতে নিকটতম আসমানে নেমে আসেন, যখন রাতের শেষ তৃতীয়াংশ বাকি থাকে। তিনি বলেন: কে আমাকে ডাকছে, আমি তার ডাকে সাড়া দেব? কে আমার কাছে চাইছে, আমি তাকে দেব? কে আমার কাছে ক্ষমা চাইছে, আমি তাকে ক্ষমা করব?\""
+          },
+          {
+            "en": "Al-Bukhari placed it in his Sahih. It is a general narration about the night, not said about this verse; the commentators set it beside 51:18 because it names the same hour and the same act. Its last question uses the verse's own verb, yastaghfiruni, and the last sixth that Ibn Zayd gives for the sahar lies within the last third it names. It is quoted here as worded, with nothing added.",
+            "bn": "বুখারী হাদীসটি তাঁর সহীহ গ্রন্থে রেখেছেন। এটা রাত নিয়ে একটি সাধারণ বর্ণনা, এ আয়াত উপলক্ষে বলা হয়নি। তাফসীরকারেরা একে ৫১:১৮-এর পাশে আনেন, কারণ এতে একই সময় আর একই কাজের কথা। এর শেষ প্রশ্নে আয়াতের ক্রিয়াটিই এসেছে, ইয়াসতাগফিরুনী। আর ইবন যায়দ সাহরের যে মাপ দেন, রাতের শেষ ষষ্ঠাংশ, তা হাদীসে বলা শেষ তৃতীয়াংশের ভেতরেই পড়ে। হাদীসটি এখানে যেমন বর্ণিত তেমনই উদ্ধৃত হলো, কিছু যোগ করা হয়নি।"
+          },
+          {
+            "en": "Al-Baghawi brings two more narrations through al-Bukhari. In the first, Ibn 'Abbas describes how the Prophet ﷺ, rising at night for tahajjud, began with long praise of Allah and, near its end, asked forgiveness for what he had sent ahead and held back, concealed and disclosed (al-Bukhari, no. 1120). Ibn Kathir, on 51:17, also brings a report from 'Abdullah ibn Salam and one recorded by Ahmad from 'Abdullah ibn 'Umar, one on the first words he heard from the Prophet ﷺ in Madinah, the other on rooms in Paradise. He gives no grading for them, they belong to 51:17, and nothing here is built on them.",
+            "bn": "বাগাভী বুখারীর সূত্রে আরও দুটি হাদীস আনেন। প্রথমটিতে ইবন আব্বাস (রাঃ) বর্ণনা করেন, নবী ﷺ রাতে তাহাজ্জুদের জন্য উঠে আল্লাহর দীর্ঘ প্রশংসা দিয়ে শুরু করতেন, আর শেষের দিকে আগে-পরে করা, গোপনে ও প্রকাশ্যে করা সবকিছুর জন্য ক্ষমা চাইতেন (বুখারী, নং ১১২০)। ইবন কাসীর ৫১:১৭ আয়াতের আলোচনায় আরও দুটি বর্ণনা আনেন: একটি আবদুল্লাহ ইবন সালাম (রাঃ) থেকে, অন্যটি আহমাদের সংকলনে আবদুল্লাহ ইবন উমার (রাঃ) থেকে। প্রথমটি মদীনায় নবী ﷺ-এর মুখে শোনা প্রথম কথাগুলো নিয়ে, দ্বিতীয়টি জান্নাতের কিছু কক্ষ নিয়ে। তিনি এগুলোর কোনো মান উল্লেখ করেন না, এগুলো ৫১:১৭-এর আলোচনার অংশ, আর এখানে এগুলোর উপর কিছুই দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "In the second narration al-Baghawi brings, 'Ubada reports that the Prophet ﷺ said: \"Whoever wakes in the night and says: none has the right to be worshipped but Allah alone, without partner; His is the dominion and His the praise, and He has power over all things. Praise be to Allah, glory be to Allah, none has the right to be worshipped but Allah, Allah is greatest, and there is no might nor power except with Allah; and then says, O Allah, forgive me, or makes du'a, is answered. And if he performs wudu and prays, his prayer is accepted\" (al-Bukhari, no. 1154).",
+            "bn": "বাগাভীর আনা দ্বিতীয় হাদীসে উবাদা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"যে রাতে জেগে উঠে বলে: আল্লাহ ছাড়া কোনো ইলাহ নেই, তিনি এক, তাঁর কোনো শরিক নেই, রাজত্ব তাঁরই, প্রশংসা তাঁরই, তিনি সব কিছুর উপর ক্ষমতাবান। সব প্রশংসা আল্লাহর, আল্লাহ পবিত্র, আল্লাহ ছাড়া কোনো ইলাহ নেই, আল্লাহ সবচেয়ে বড়, আল্লাহর সাহায্য ছাড়া কোনো শক্তি ও সামর্থ্য নেই; তারপর বলে, হে আল্লাহ, আমাকে ক্ষমা করুন, কিংবা দোয়া করে, তার দোয়া কবুল হয়। আর যদি অজু করে নামাজ পড়ে, তার নামাজ কবুল হয়\" (বুখারী, নং ১১৫৪)।"
+          }
+        ]
+      }
+    ]
+  },
   "51:20-21": {
     "sections": [
       {

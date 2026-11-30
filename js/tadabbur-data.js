@@ -38571,6 +38571,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Fear Allah unseen and keep turning back to Him, so you may hear 'enter in peace'; let a joy that never ends loosen your grip on joys that do.",
     "lessonBn": "না দেখেও আল্লাহকে ভয় করুন আর বারবার তাঁর দিকে ফিরে আসুন, যেন 'শান্তির সঙ্গে প্রবেশ করো' ডাকটা শুনতে পান। যে আনন্দ কখনো ফুরাবে না, তার আশায় ফুরিয়ে যাওয়া আনন্দগুলোর উপর মুঠো আলগা করুন।"
+  },
+  "51:18": {
+    "reflectionEn": "The verse before this one says they slept only a little of the night. This one says where the night ended for them: in the hours before dawn, asking forgiveness. Notice who is asking. Not people who wasted the night, but people who spent it standing before their Lord. They did not close their worship by admiring it. They closed it by asking pardon, as if all they had offered still fell short of the One they offered it to. The hour itself is quiet: the house asleep, no one to see, nothing to gain from being seen. Whatever is said then is said to Him alone. When my good deeds are done, do I count them, or do I ask Him to cover what was lacking in them?",
+    "reflectionBn": "আগের আয়াত বলেছে, রাতের সামান্য অংশই তারা ঘুমিয়ে কাটাত। এই আয়াত জানায়, তাদের রাত শেষ হতো কোথায়: ভোরের আগের প্রহরে, ক্ষমা চাইতে চাইতে। কারা ক্ষমা চাইছে, খেয়াল করুন। রাতটা যারা নষ্ট করেছে তারা নয়, বরং যারা রাতটা কাটিয়েছে রবের সামনে দাঁড়িয়ে। নিজের ইবাদতের দিকে তাকিয়ে তারা খুশি হয়ে বসে থাকেনি। ইবাদত শেষ করেছে ক্ষমা চেয়ে, যেন যা কিছু দিয়েছে, যাঁকে দিয়েছে তাঁর শান অনুযায়ী তা এখনো কম পড়ে গেছে। সময়টাও নিঃশব্দ। ঘরের সবাই ঘুমিয়ে, দেখার কেউ নেই, লোক দেখিয়ে পাওয়ারও কিছু নেই। তখন যা বলা হয়, শুধু তাঁকেই বলা হয়। আমার নেক আমল শেষ হলে আমি কি সেগুলো গুনতে বসি, নাকি তাঁর কাছে চাই, যেটুকু কমতি রয়ে গেল তা যেন তিনি ঢেকে দেন?",
+    "pointsEn": [
+      "When did I last ask Allah's forgiveness right after a good deed, rather than only after a sin?",
+      "Is there a time in my night or early morning that belongs to Allah alone, with no one else watching?",
+      "When I finish a prayer, what is the first thing my heart does: feel satisfied, or feel how much I owe?",
+      "What would it take for me to wake a little before Fajr once this week, even for a few minutes of istighfar?",
+      "Do I treat seeking forgiveness as something for bad days only, or as part of my ordinary worship?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কোনো নেক কাজ সেরে সঙ্গে সঙ্গে আল্লাহর কাছে ক্ষমা চেয়েছি, শুধু গুনাহের পরে নয়?",
+      "আমার রাত বা ভোরের এমন কোনো সময় কি আছে, যা কেবল আল্লাহর জন্য, যখন আর কেউ দেখছে না?",
+      "নামাজ শেষ করার পর আমার মন প্রথমে কী করে: তৃপ্তিতে ভরে যায়, নাকি টের পায় কত কিছু বাকি রয়ে গেল?",
+      "এ সপ্তাহে অন্তত একদিন ফজরের একটু আগে উঠে কয়েক মিনিট ইস্তিগফার করতে আমার কী লাগবে?",
+      "ইস্তিগফারকে কি আমি শুধু খারাপ দিনের কাজ মনে করি, নাকি রোজকার ইবাদতের অংশ বানিয়েছি?"
+    ],
+    "lessonEn": "End your worship by asking forgiveness rather than admiring it, and give Allah some of the quiet hour before dawn, when no one sees but Him.",
+    "lessonBn": "ইবাদত শেষে নিজের আমলে মুগ্ধ না হয়ে আল্লাহর কাছে ক্ষমা চান, আর ভোরের আগের নিঃশব্দ সময়ের কিছুটা তাঁকে দিন, যখন তিনি ছাড়া কেউ দেখে না।"
   }
 };
 
