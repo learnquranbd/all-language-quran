@@ -38611,6 +38611,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Trust that Allah knows where each believer stands, leave what you are told to leave without looking back, and read this ruin as a warning to yourself, never a label for anyone.",
     "lessonBn": "ভরসা রাখুন, প্রত্যেক মু'মিন কোথায় দাঁড়িয়ে আছে আল্লাহ তা জানেন। যা ছাড়তে বলা হয়েছে, পেছন ফিরে না তাকিয়ে ছেড়ে দিন। আর এই ধ্বংসকে নিজের জন্য সতর্কবাণী হিসেবে পড়ুন, কারও গায়ে লেবেল হিসেবে নয়।"
+  },
+  "51:52": {
+    "reflectionEn": "Twice the Prophet ﷺ has just said, I am to you from Him a clear warner, and now the verse turns to him rather than to his listeners. No messenger ever came to those before them, it says, without their saying: a magician, or a madman. The words were old long before they reached Makkah. The verse does not stop to argue with the label; it places it in a long line, and in that placing there is comfort. What was said of him had been said of every messenger before him. There is a question here for the listener too. When a reminder reaches me that I would rather not hear, do I weigh what it says, or reach for an old word to set it aside?",
+    "reflectionBn": "পরপর দুবার নবী ﷺ বলে এসেছেন, আমি তাঁর পক্ষ থেকে তোমাদের জন্য স্পষ্ট সতর্ককারী। এবার আয়াতটি শ্রোতাদের দিকে নয়, তাঁর দিকেই মুখ ফেরায়। এদের আগের লোকেদের কাছে যখনই কোনো রসূল এসেছেন, তারা বলেছে: যাদুকর, না হয় পাগল। মক্কায় পৌঁছানোর বহু আগেই কথাগুলো পুরোনো হয়ে গিয়েছিল। আয়াতটি এ তকমার সঙ্গে তর্কে নামে না। একে বসিয়ে দেয় দীর্ঘ এক সারিতে, আর সেখানেই সান্ত্বনা। তাঁকে যা বলা হচ্ছে, তা তাঁর আগের প্রত্যেক রসূলকেই বলা হয়েছিল। শ্রোতার জন্যও এখানে একটা প্রশ্ন আছে। যে নসিহত শুনতে আমার মন চায় না, তা কানে এলে আমি কি কথাটা ওজন করে দেখি, নাকি পুরোনো কোনো শব্দ টেনে এনে তাকে সরিয়ে রাখি?",
+    "pointsEn": [
+      "When did I last set aside a piece of advice by labelling the person who gave it, without ever weighing what they said?",
+      "Which words do I reach for, half out of habit, to dismiss a reminder I find uncomfortable?",
+      "When I speak a truth and am mocked for it, do I take that as a reason to stop, or remember who was mocked before me?",
+      "Am I careful never to borrow this verse's comfort for myself just because someone criticised me?",
+      "What would change if I answered the substance of what I hear, rather than the name I have given its speaker?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কারও উপদেশ আমি সরিয়ে রেখেছি শুধু বক্তার গায়ে একটা তকমা লাগিয়ে, কথাটা একবারও ওজন না করে?",
+      "অস্বস্তিকর কোনো নসিহত উড়িয়ে দিতে অভ্যাসবশে কোন শব্দগুলো আমার মুখে চলে আসে?",
+      "সত্য কথা বলে উপহাস শুনলে আমি কি চুপ হয়ে যাওয়ার অজুহাত খুঁজি, নাকি মনে করি আমার আগে কাদের উপহাস করা হয়েছিল?",
+      "কেউ আমার সমালোচনা করলেই এ আয়াতের সান্ত্বনা নিজের গায়ে টেনে নেওয়া থেকে আমি কি সাবধান থাকি?",
+      "বক্তাকে যে নাম দিয়েছি তার জবাব না দিয়ে যদি তার কথার জবাব দিতাম, তাহলে কী বদলাত?"
+    ],
+    "lessonEn": "When a reminder is unwelcome, weigh what it says before reaching for a label, and remember that patience under mockery has been the road of every messenger.",
+    "lessonBn": "নসিহত অপ্রিয় লাগলে তকমা লাগানোর আগে কথাটা ওজন করে দেখুন, আর মনে রাখুন, উপহাসের মুখে ধৈর্যই ছিল প্রত্যেক রসূলের পথ।"
   }
 };
 

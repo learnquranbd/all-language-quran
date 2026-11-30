@@ -2383,6 +2383,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Twice-Said Warning",
+          "bn": "দুবার বলা সতর্কবাণীর পর"
+        },
+        "p": [
+          {
+            "en": "The verse closes a short run of direct address. 51:50 opens with fa-firru ila Allah, so flee to Allah, and ends inni lakum minhu nadhirun mubin, I am to you from Him a clear warner. 51:51 forbids setting up another god beside Allah and ends with the same clause, word for word. Then 51:52 opens with kadhalika, likewise, and the gaze turns from the listeners to the past: no messenger came to those before them without their saying, a magician or a madman.",
+            "bn": "আয়াতটি সরাসরি সম্বোধনের ছোট একটি ধারার শেষ প্রান্তে। ৫১:৫০ শুরু হয় ফাফিররূ ইলাল্লাহ দিয়ে: অতএব আল্লাহর দিকে দৌড়াও। শেষ হয় ইন্নী লাকুম মিনহু নাযীরুম মুবীন দিয়ে: আমি তাঁর পক্ষ থেকে তোমাদের জন্য স্পষ্ট সতর্ককারী। ৫১:৫১ আল্লাহর সঙ্গে অন্য ইলাহ দাঁড় করাতে নিষেধ করে, আর শেষ হয় হুবহু ওই একই বাক্যে। তারপর ৫১:৫২ শুরু হয় কাযালিকা দিয়ে, অর্থাৎ এভাবেই। দৃষ্টি শ্রোতাদের থেকে সরে যায় অতীতের দিকে: এদের আগের লোকেদের কাছে যে রসূলই এসেছেন, তারা বলেছে, যাদুকর না হয় পাগল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an treats 51:50 to 51:55 as a single group and comments only on 51:50, reporting Ibn 'Abbas (RA): flee from your sins and take shelter in Allah through repentance. On this verse it says nothing of its own. Read in order, the passage moves from an urgent call, to the refusal such calls have always met, to the instruction in 51:54 to turn away from them, for the Prophet ﷺ is not to be blamed. This verse stands at the hinge between the call and that release.",
+            "bn": "মাআরিফুল কুরআন ৫১:৫০ থেকে ৫১:৫৫ পর্যন্ত আয়াতগুলোকে এক দলে রেখেছে, কিন্তু আলোচনা করেছে কেবল ৫১:৫০ নিয়ে। সেখানে ইবন আব্বাস (রাঃ)-এর কথা এনেছে: গুনাহ থেকে পালিয়ে তওবার মাধ্যমে আল্লাহর আশ্রয় নাও। এ আয়াত নিয়ে আলাদা কিছু বলেনি। ধারাবাহিকভাবে পড়লে অংশটি এগোয় তিন ধাপে। প্রথমে জরুরি এক ডাক। তারপর সেই প্রত্যাখ্যান, যা এমন ডাক সবসময় পেয়ে এসেছে। শেষে ৫১:৫৪-এর নির্দেশ: তাদের দিক থেকে মুখ ফিরিয়ে নাও, এর জন্য নবী ﷺ তিরস্কৃত হবেন না। ডাক আর সেই অব্যাহতির মাঝখানের জোড়াটাই এ আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not the First to Hear It",
+          "bn": "এ কথা প্রথম শোনেননি"
+        },
+        "p": [
+          {
+            "en": "The commentators agree on what the verse is doing. Ibn Kathir opens with musalliyan nabiyyahu: Allah speaks consoling His Prophet ﷺ, saying that just as these idolaters said it to you, the deniers of old said it to their messengers. Al-Qurtubi names it in two words, hadha tasliya, this is consolation for the Prophet ﷺ: as your people denied you and said magician or madman, those before them denied and said the like. As-Sa'di uses Ibn Kathir's word, musalliyan li-rasulihi, consoling His Messenger.",
+            "bn": "আয়াতটি কী কাজ করছে, সে ব্যাপারে তাফসীরকারেরা একমত। ইবন কাসীর শুরু করেন মুসাল্লিয়ান নাবিয়্যাহু দিয়ে: আল্লাহ তাঁর নবী ﷺ-কে সান্ত্বনা দিয়ে বলছেন, এই মুশরিকরা তোমাকে যা বলছে, আগের অস্বীকারকারীরাও তাদের রসূলদের তা-ই বলেছিল। কুরতুবী দুই শব্দে নাম দেন: হাযা তাসলিয়া, এটা নবী ﷺ-এর জন্য সান্ত্বনা। তোমার জাতি যেমন তোমাকে মিথ্যা বলেছে আর যাদুকর বা পাগল বলেছে, এদের আগের লোকেরাও তেমনি মিথ্যা বলেছিল আর একই কথা বলেছিল। সা'দীও ইবন কাসীরের শব্দটিই নেন: মুসাল্লিয়ান লিরাসূলিহি, তাঁর রসূলকে সান্ত্বনা দিয়ে।"
+          },
+          {
+            "en": "Al-Baghawi does not use the word, but his gloss has the same shape: kama kadhdhabaka qawmuka, as your people have denied you and said magician or madman, so too. The English abridgment of Ibn Kathir heads the passage, All Messengers met the Same Type of Denial from Their Nations. What none of them says matters as much. The consolation promises no quick end to the label and no swift change of heart in the listeners. It changes only where the Prophet ﷺ stands, and that is enough to steady him.",
+            "bn": "বাগাভী শব্দটা ব্যবহার করেন না, তবে তাঁর ব্যাখ্যার গড়ন একই: কামা কাযযাবাকা কাওমুকা, তোমার জাতি যেমন তোমাকে মিথ্যা বলেছে আর যাদুকর বা পাগল বলেছে, তেমনি। ইবন কাসীরের ইংরেজি সংক্ষেপে এ অংশের শিরোনাম: সব রসূলই নিজ নিজ জাতির কাছ থেকে একই ধরনের অস্বীকৃতি পেয়েছেন। কেউ কী বলেননি, সেটাও সমান জরুরি। এ সান্ত্বনা তকমা দ্রুত থেমে যাওয়ার কথা দেয় না, শ্রোতাদের মন শিগগির বদলে যাওয়ারও না। বদলায় শুধু নবী ﷺ-এর দাঁড়ানোর জায়গা, আর তাঁকে স্থির রাখতে সেটুকুই যথেষ্ট।"
+          },
+          {
+            "en": "He no longer stands alone at the head of a strange fate. He stands at the end of a long line, every member of which heard the same words. Two of the commentators also say who them, in those before them, refers to. At-Tabari reads min qablihim as before Quraysh, the people of Muhammad ﷺ. Al-Baghawi reads it as before the disbelievers of Makkah. Both tie the pronoun to the first audience of the verse, the people who were saying these things at the time it came down.",
+            "bn": "অদ্ভুত কোনো ভাগ্যের সামনে তিনি আর একা দাঁড়িয়ে নেই। তিনি দাঁড়িয়ে আছেন দীর্ঘ এক সারির শেষ মাথায়, যে সারির প্রত্যেকেই একই কথা শুনেছেন। 'এদের আগের লোকেরা' কথায় 'এদের' বলতে কারা, দুজন তাফসীরকার তাও জানিয়ে দেন। তাবারী মিন কাবলিহিম পড়েন এভাবে: মুহাম্মাদ ﷺ-এর জাতি কুরাইশের আগে। বাগাভী পড়েন: মক্কার কাফিরদের আগে। দুজনেই সর্বনামটিকে বাঁধেন আয়াতের প্রথম শ্রোতাদের সঙ্গে, অর্থাৎ আয়াত নাযিলের সময় যারা এসব কথা বলছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Poet Added, Nations Named",
+          "bn": "কবি তকমা আর জাতিগুলোর নাম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and the Muyassar fill in both sides of the comparison. Just as Quraysh denied their Prophet Muhammad ﷺ, at-Tabari writes, and said of him huwa sha'irun aw sahirun aw majnun, he is a poet or a magician or a madman, so did the denying nations treat their messengers. The verse itself quotes only two of these words. The third, poet, comes from the two commentaries, as part of what they report Quraysh saying. The Muyassar gives the same three words in the same order.",
+            "bn": "তুলনার দুই দিকই তাবারী আর মুয়াসসার ভরিয়ে দেন। তাবারী লেখেন, কুরাইশ যেমন তাদের নবী মুহাম্মাদ ﷺ-কে মিথ্যা বলেছিল আর তাঁর সম্পর্কে বলেছিল, হুয়া শা'ইরুন আও সাহিরুন আও মাজনূন, সে কবি, না হয় যাদুকর, না হয় পাগল, তেমনি অস্বীকারকারী জাতিগুলোও তাদের রসূলদের সঙ্গে করেছিল। আয়াত নিজে এর মধ্যে শুধু দুটি শব্দ উদ্ধৃত করে। তৃতীয়টি, কবি, এসেছে এই দুই তাফসীর থেকে, কুরাইশের মুখের কথা হিসেবে তারা যা বর্ণনা করেন তার অংশ হয়ে। মুয়াসসারও একই তিনটি শব্দ একই ক্রমে দেয়।"
+          },
+          {
+            "en": "The Qur'an records the charge of poet elsewhere in its own words. At 52:30 it asks, or do they say, a poet for whom we await a misfortune of time? At 37:36 the deniers ask, are we to leave our gods for a mad poet? Neither commentator cites these verses here; they are added only to show that the Qur'an itself lists poet among the charges. The earlier nations' words are recorded too: the people of Nuh (AS) said a madman at 54:9, and Pharaoh called Musa (AS) mad at 26:27.",
+            "bn": "কবি বলার অভিযোগ কুরআন অন্য জায়গায় নিজের ভাষায় তুলে রেখেছে। ৫২:৩০ আয়াতে প্রশ্ন: তারা কি বলে, সে এক কবি, যার জন্য আমরা কালের বিপদের অপেক্ষায় আছি? ৩৭:৩৬ আয়াতে অস্বীকারকারীরা বলে: আমরা কি এক পাগল কবির কথায় আমাদের ইলাহদের ছেড়ে দেব? দুই তাফসীরকারের কেউ এখানে এ আয়াতগুলো উল্লেখ করেননি। এগুলো আনা হলো শুধু এটুকু দেখাতে যে, কবি তকমাটিও কুরআন নিজেই অভিযোগগুলোর মধ্যে উল্লেখ করেছে। আগের জাতিগুলোর কথাও লেখা আছে। নূহ (আঃ)-এর জাতি ৫৪:৯ আয়াতে বলেছিল, এক পাগল। আর ২৬:২৭ আয়াতে ফেরাউন মূসা (আঃ)-কে পাগল বলেছিল।"
+          },
+          {
+            "en": "At-Tabari then names the nations: the people of Nuh, 'Ad and Thamud, and Pharaoh and his people, alladhina ahalla Allahu bihim naqmatahu, on whom Allah brought down His retribution. The Muyassar ends on the same thought, fa-ahalla Allahu bihim naqmatahu. These are the peoples this surah has just walked through: Pharaoh at 51:38 to 51:40, 'Ad at 51:41, Thamud from 51:43, the people of Nuh at 51:46. So those before them is no abstraction here. The reader of the surah has just read how each of them ended.",
+            "bn": "এরপর তাবারী জাতিগুলোর নাম বলেন: নূহের জাতি, আদ আর সামূদ, এবং ফেরাউন ও তার লোকজন, আল্লাযীনা আহাল্লাল্লাহু বিহিম নাকমাতাহু, যাদের ওপর আল্লাহ তাঁর শাস্তি নামিয়ে দিয়েছিলেন। মুয়াসসারও শেষ করে একই ভাবনায়: ফাআহাল্লাল্লাহু বিহিম নাকমাতাহু। এরা সেই জাতি, যাদের পাশ দিয়ে এ সূরা এইমাত্র হেঁটে এসেছে। ফেরাউন ৫১:৩৮ থেকে ৫১:৪০ আয়াতে, আদ ৫১:৪১ আয়াতে, সামূদ ৫১:৪৩ থেকে, আর নূহের জাতি ৫১:৪৬ আয়াতে। তাই এখানে 'আগের লোকেরা' কোনো বিমূর্ত কথা নয়। সূরার পাঠক এইমাত্র পড়ে এসেছেন, তাদের প্রত্যেকের পরিণতি কী হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Kadhalika Hangs On",
+          "bn": "কাযালিকা কিসের সঙ্গে বাঁধা"
+        },
+        "p": [
+          {
+            "en": "Only al-Qurtubi stops on the grammar of the opening word, and he gives two possibilities without choosing. The ka of kadhalika, the like of, may be in the accusative. Then it rests on an implied verb: andhirukum indharan ka-indhari man taqaddamani min ar-rusul, I warn you with a warning like the warning of the messengers who came before me and warned their peoples. Read this way, kadhalika reaches back to the nadhirun mubin just repeated in 51:50 and 51:51, and links the Prophet's warning to theirs.",
+            "bn": "শুরুর শব্দটির ব্যাকরণ নিয়ে থামেন শুধু কুরতুবী, আর তিনি দুটি সম্ভাবনা দেন, কোনোটিকে বেছে নেন না। কাযালিকা শব্দের কাফ, যার অর্থ 'মতো', নসবের অবস্থায় থাকতে পারে। তখন এর পেছনে একটা উহ্য ক্রিয়া থাকে: আনযিরুকুম ইনযারান কাইনযারি মান তাকাদ্দামানী মিনার রুসুল। অর্থাৎ, আমার আগে যে রসূলরা নিজ নিজ জাতিকে সতর্ক করেছিলেন, তাঁদের সতর্ক করার মতো করেই আমি তোমাদের সতর্ক করছি। এভাবে পড়লে কাযালিকা ফিরে যায় ৫১:৫০ ও ৫১:৫১-এ দুবার বলা নাযীরুম মুবীনের দিকে, আর নবী ﷺ-এর সতর্কবাণীকে জুড়ে দেয় তাঁদের সতর্কবাণীর সঙ্গে।"
+          },
+          {
+            "en": "Or the ka may be in the nominative, on the reading al-amru kadhalika, the matter is thus, meaning like what came before. Al-Qurtubi then says whom each reading addresses. The first, he writes, is takhwif, a warning meant to make afraid, for those of the monotheists who disobey Allah. The second is for those who associate partners with Him. One reading speaks to believers who fall short; the other speaks to those who reject Him outright. The single word carries a warning either way.",
+            "bn": "আবার কাফটি রফার অবস্থাতেও থাকতে পারে, আল-আমরু কাযালিকা অর্থে: ব্যাপারটা এমনই, অর্থাৎ আগে যা গেছে তার মতো। এরপর কুরতুবী বলেন, কোন পাঠ কাকে লক্ষ্য করে। তাঁর ভাষায় প্রথমটি তাখবীফ, ভয় দেখিয়ে সতর্ক করা, তাওহীদে বিশ্বাসীদের মধ্যে যারা আল্লাহর নাফরমানি করে তাদের জন্য। দ্বিতীয়টি তাদের জন্য, যারা তাঁর সঙ্গে শরীক করে। একটি পাঠ কথা বলে সেই মু'মিনদের সঙ্গে, যাদের আমলে ঘাটতি আছে। অন্যটি কথা বলে তাদের সঙ্গে, যারা তাঁকে সরাসরি অস্বীকার করে। যেভাবেই পড়া হোক, এই একটি শব্দ একটা সতর্কবাণী বহন করে।"
+          },
+          {
+            "en": "Al-Qurtubi adds a point about recitation. The sense is complete at kadhalika, he reports, from Ya'qub and others, so a reciter may pause on that word before the sentence about the messengers begins. He does not tie the pause to either grammatical reading, and he does not rank the two readings. This article keeps both as he left them. On either, the consolation the other commentators describe still stands; what differs is whether the word looks back to the warner's refrain or simply states that the matter has always been so.",
+            "bn": "তিলাওয়াত নিয়েও কুরতুবী একটা কথা যোগ করেন। তিনি ইয়াকূব ও অন্যদের সূত্রে জানান, অর্থ পূর্ণ হয় কাযালিকাতে গিয়ে। তাই রসূলদের নিয়ে বাক্যটি শুরুর আগে পাঠক এ শব্দে থামতে পারেন। এই থামাকে তিনি কোনো ব্যাকরণিক পাঠের সঙ্গে বাঁধেননি, আর দুই পাঠের মধ্যে কোনোটিকে এগিয়েও রাখেননি। এ প্রবন্ধও দুটিকে রেখে দিচ্ছে, যেমন তিনি রেখে গেছেন। যেকোনো পাঠেই অন্য তাফসীরকারদের বলা সান্ত্বনা বহাল থাকে। পার্থক্য শুধু এখানে: শব্দটি কি পেছনের সতর্ককারীর বারবার বলা কথার দিকে তাকায়, নাকি কেবল জানায় যে ব্যাপারটা চিরকাল এমনই ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Habit Older Than Makkah",
+          "bn": "মক্কার চেয়েও পুরোনো অভ্যাস"
+        },
+        "p": [
+          {
+            "en": "The verse is built as a denial closed by an exception: ma ata... min rasulin illa qalu, there came no messenger... except that they said. No messenger is left outside it. As-Sa'di turns the sentence round in his own words: fa-ma arsala Allahu min rasulin illa ramahu qawmuhu bis-sihri aw al-junun, Allah sent no messenger but his people threw at him the charge of magic or madness. His verb, rama, means to throw at someone, and it pictures the labels as something hurled.",
+            "bn": "আয়াতটির গড়ন হলো না-বাচক বাক্য, যা শেষ হয় এক ব্যতিক্রম দিয়ে: মা আতা... মির রাসূলিন ইল্লা কালূ, এমন কোনো রসূল আসেননি... যাঁকে তারা এ কথা বলেনি। কোনো রসূল এর বাইরে থাকেন না। সা'দী বাক্যটিকে নিজের ভাষায় ঘুরিয়ে বলেন: ফামা আরসালাল্লাহু মির রাসূলিন ইল্লা রামাহু কাওমুহু বিসসিহরি আওয়িল জুনূন। আল্লাহ যে রসূলকেই পাঠিয়েছেন, তাঁর জাতি তাঁর দিকে যাদু বা পাগলামির অভিযোগ ছুড়ে মেরেছে। তাঁর ক্রিয়াপদ রামা মানে ছোড়া। তাতে তকমাগুলো যেন ছুড়ে মারা ঢিল।"
+          },
+          {
+            "en": "As-Sa'di adds that these sayings ma zalat da'ban wa 'adatan, have remained a practice and a habit, of the criminals who deny the messengers. A habit is not thought out afresh each time. It is picked up, repeated and passed along, and it saves its user the trouble of listening. He also calls what the polytheists said al-aqwal ash-shani'a, hideous sayings,. The labels, in his reading, are ugly as well as false.",
+            "bn": "সা'দী যোগ করেন, এসব কথা মা যালাত দা'বান ওয়া আদাতান, রসূলদের অস্বীকারকারী অপরাধীদের চিরাচরিত রীতি আর অভ্যাস হয়ে আছে। অভ্যাস প্রতিবার নতুন করে ভেবে গড়া হয় না। তুলে নেওয়া হয়, বারবার বলা হয়, হাতে হাতে চলে যায়। আর যে ব্যবহার করে, তাকে শোনার ঝামেলা থেকে বাঁচিয়ে দেয়। মুশরিকদের কথাগুলোকে তিনি বলেন আল-আকওয়াল আশ-শানী'আ, জঘন্য কথা। তাঁর পাঠে তকমাগুলো কুৎসিত, আবার মিথ্যাও।"
+          },
+          {
+            "en": "The same pair of words has already appeared in this surah. At 51:39 Pharaoh turns from Musa (AS) and says sahirun aw majnun, and the article on that verse sets out what each label claims and how the commentators read the small word aw. That ground is not covered again here. What 51:52 adds is the plural. What 51:39 told of one ruler and one messenger, this verse says of every people and every messenger, so that Pharaoh's reply becomes one instance of a rule.",
+            "bn": "শব্দজোড়াটি এ সূরায় আগেই এসেছে। ৫১:৩৯ আয়াতে ফেরাউন মূসা (আঃ)-এর দিক থেকে মুখ ফিরিয়ে বলে, সাহিরুন আও মাজনূন। প্রতিটি তকমা কী দাবি করে আর ছোট্ট শব্দ 'আও' তাফসীরকারেরা কীভাবে পড়েন, সে আয়াতের প্রবন্ধে তা বিস্তারিত আছে। এখানে সে আলোচনা আর ফিরিয়ে আনা হচ্ছে না। ৫১:৫২ যা যোগ করে তা হলো বহুবচন। ৫১:৩৯ একজন শাসক আর একজন রসূলের যে কথা বলেছে, এ আয়াত তা বলে প্রত্যেক জাতি আর প্রত্যেক রসূল সম্পর্কে। এতে ফেরাউনের জবাব হয়ে যায় একটা নিয়মের একটি দৃষ্টান্তমাত্র।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Passed Down, or Alike Within",
+          "bn": "উত্তরাধিকার, নাকি ভেতরের মিল"
+        },
+        "p": [
+          {
+            "en": "The next verse asks the question this one raises. 51:53 says: a-tawasaw bihi, did they bequeath it to one another? Rather, they are a transgressing people. The English abridgment of Ibn Kathir explains the question as: have those of the past taught these words to the people of the present? Its answer is that they are a tyrannical people whose hearts are the same, so the later ones said what the earlier ones had said. That verse has its own place, and it is only pointed to here.",
+            "bn": "এ আয়াত যে প্রশ্ন জাগায়, পরের আয়াত সেটাই করে। ৫১:৫৩ বলে: আতাওয়াসাও বিহি, তারা কি একে অন্যকে এরই অসিয়ত করে গেছে? বরং তারা সীমালঙ্ঘনকারী জাতি। ইবন কাসীরের ইংরেজি সংক্ষেপ প্রশ্নটির ব্যাখ্যা দেয় এভাবে: অতীতের লোকেরা কি এ কথাগুলো বর্তমানের লোকেদের শিখিয়ে দিয়ে গেছে? জবাবও সেখানেই: তারা উদ্ধত এক জাতি, যাদের হৃদয় একই রকম। তাই পরের লোকেরা আগের লোকেদের কথাই বলেছে। সে আয়াতের আলোচনা তার নিজের জায়গায়, এখানে শুধু ইশারা দেওয়া হলো।"
+          },
+          {
+            "en": "Set this beside as-Sa'di's word habit. On the abridgment's explanation, the words recur with no teacher handing them on, because the hearts that speak them are alike. None of the commentaries consulted here attaches a hadith to this verse or gives an occasion for its revelation, so this article quotes no narration and names no setting beyond what at-Tabari and al-Baghawi say of its first audience. The verse is left to speak in its place in the surah, after the warning and before the release.",
+            "bn": "কথাটা সা'দীর 'অভ্যাস' শব্দের পাশে রেখে দেখুন। সংক্ষেপটির ব্যাখ্যায়, কোনো শিক্ষক হাতে হাতে না দিলেও একই কথা বারবার ফিরে আসে, কারণ যে হৃদয়গুলো তা বলে সেগুলো একই রকম। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো উপলক্ষও বলেনি। তাই এ প্রবন্ধ কোনো বর্ণনা উদ্ধৃত করছে না। প্রথম শ্রোতাদের নিয়ে তাবারী আর বাগাভী যা বলেছেন, তার বাইরে কোনো প্রেক্ষাপটও দাঁড় করাচ্ছে না। আয়াতটি কথা বলুক সূরায় নিজের জায়গা থেকে, সতর্কবাণীর পরে আর অব্যাহতির আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Record, Not a Branding Iron",
+          "bn": "বিবরণ, গায়ে দাগানোর লোহা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what earlier peoples said to their messengers, and at-Tabari and the Muyassar add how those peoples ended. It describes what the text describes and licenses nothing against any living person or community. No one alive today may be named, on the strength of this verse, as one of those before them, and no group may be branded the heirs of 'Ad or Thamud or Pharaoh's people. Their judgement was Allah's, and it is reported, not handed on.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায়, আগের জাতিগুলো তাদের রসূলদের কী বলেছিল। আর তাবারী ও মুয়াসসার যোগ করেন, সেই জাতিগুলোর পরিণতি কী হয়েছিল। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। এ আয়াতের জোরে আজকের কোনো মানুষকে 'আগের লোকেদের' একজন বলে চিহ্নিত করা যায় না। কোনো দলকে আদ, সামূদ বা ফেরাউনের লোকদের উত্তরসূরি বলে দেগে দেওয়াও যায় না। তাদের বিচার ছিল আল্লাহর। কুরআন তা জানিয়েছে, কারও হাতে তুলে দেয়নি।"
+          },
+          {
+            "en": "The verse can be misused from the other side too. Its comfort was given to a messenger carrying revelation. A speaker, writer or leader who is criticised today cannot borrow it to recast every critic as a denier of the messengers, or every objection as the old slander returning. Disagreement with a person is not rejection of a prophet. And on al-Qurtubi's first reading, the warning in kadhalika is aimed at monotheists who disobey, which is to say at people very like the reader.",
+            "bn": "আয়াতটির অপব্যবহার উল্টো দিক থেকেও হতে পারে। এর সান্ত্বনা দেওয়া হয়েছিল ওহী বহনকারী এক রসূলকে। আজ কোনো বক্তা, লেখক বা নেতা সমালোচনার মুখে পড়লে এ সান্ত্বনা ধার করে প্রত্যেক সমালোচককে রসূলদের অস্বীকারকারী বানাতে পারেন না। প্রতিটি আপত্তিকে সেই পুরোনো অপবাদের ফিরে আসা বলেও চালাতে পারেন না। কোনো মানুষের সঙ্গে দ্বিমত মানে নবীকে প্রত্যাখ্যান নয়। আর কুরতুবীর প্রথম পাঠ অনুযায়ী কাযালিকার সতর্কবাণী লক্ষ্য করে তাওহীদে বিশ্বাসী নাফরমানদের, অর্থাৎ পাঠকের মতোই মানুষদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Seats Beside the Verse",
+          "bn": "আয়াতের পাশে দুটি আসন"
+        },
+        "p": [
+          {
+            "en": "The reader can sit in one of two places near this verse. The first is beside the one being consoled, at a distance. No reader is a messenger, but anyone who tells the truth, keeps a prayer, or refuses a wrong may be laughed at for it. The verse does not promise that the laughing will stop. It shows that the road was walked long before, by better people, and that the mockery did not decide where any of them ended. That is reason enough to keep going.",
+            "bn": "এ আয়াতের কাছে পাঠক দুটি জায়গার যেকোনো একটিতে বসতে পারেন। প্রথমটি সান্ত্বনা পাওয়া মানুষটির পাশে, খানিকটা দূরত্ব রেখে। কোনো পাঠক রসূল নন। তবু যে সত্য বলে, নামাজ ধরে রাখে, বা অন্যায় করতে অস্বীকার করে, তাকে নিয়েও লোকে হাসতে পারে। আয়াত কথা দেয় না যে হাসি থেমে যাবে। দেখায় যে এ পথে আগেও হাঁটা হয়েছে, আমাদের চেয়ে অনেক ভালো মানুষেরা হেঁটেছেন। আর উপহাস তাঁদের কারও শেষ ঠিকানা ঠিক করে দেয়নি। এগিয়ে চলার জন্য এটুকুই যথেষ্ট কারণ।"
+          },
+          {
+            "en": "The second seat is among the listeners, and it is the more honest seat to check. The old words still have living forms, quicker and politer than magician or madman, which let a person wave a reminder away without weighing it. As-Sa'di called such words a habit, and habits are what we do without noticing. The passage itself moves on to 51:55, and remind, for the reminder benefits the believers. Whether it benefits me depends on whether I hear it before I name its speaker.",
+            "bn": "দ্বিতীয় আসনটি শ্রোতাদের মাঝে, আর নিজেকে যাচাই করতে হলে সেটাই বেশি জরুরি। পুরোনো কথাগুলোর আজও জীবন্ত রূপ আছে। যাদুকর বা পাগলের চেয়ে সেগুলো দ্রুত, ভদ্রও, আর সেগুলো দিয়ে কোনো নসিহত ওজন না করেই উড়িয়ে দেওয়া যায়। সা'দী এমন কথাকে অভ্যাস বলেছেন, আর অভ্যাস তো সেটাই, যা আমরা টের না পেয়েই করি। অংশটি নিজেও এগিয়ে যায় ৫১:৫৫-এর দিকে: আর উপদেশ দিতে থাক, উপদেশ মু'মিনদের উপকার করে। আমার উপকার হবে কি না, তা নির্ভর করে বক্তাকে কোনো নাম দেওয়ার আগে কথাটা আমি শুনি কি না তার ওপর।"
+          }
+        ]
+      }
+    ]
+  },
   "51:55-56": {
     "sections": [
       {
