@@ -2235,6 +2235,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eight Words After the Respite",
+          "bn": "অবকাশের পরে আটটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-'ataw 'an amri rabbihim fa-akhadhat-humu s-sa'iqatu wa hum yanzurun: but they defied the command of their Lord, so the thunderbolt seized them while they looked on. In Arabic it is eight words, and it completes a sentence that 51:43 began: and in Thamud, when they were told, enjoy yourselves until a time. The surah has been setting out signs in the fates of earlier peoples, and here the sign of Thamud reaches its end.",
+            "bn": "ফা'আতাও 'আন আমরি রাব্বিহিম ফাআখাযাতহুমুস সা'ইকাতু ওয়া হুম ইয়ানযুরূন: কিন্তু তারা তাদের রবের আদেশ অমান্য করল, ফলে তাদের চোখের সামনেই বজ্রাঘাত তাদের পাকড়াও করল। আরবিতে মোট আটটি শব্দ। ৫১:৪৩ আয়াতে যে বাক্য শুরু হয়েছিল, এখানে তা শেষ হয়: আর সামূদের মধ্যেও নিদর্শন আছে, যখন তাদের বলা হয়েছিল, একটা সময় পর্যন্ত ভোগ করে নাও। আগের জাতিগুলোর পরিণতিতে সূরাটি একের পর এক নিদর্শন দেখিয়ে আসছে। সামূদের নিদর্শন এসে থামে এই আয়াতে।"
+          },
+          {
+            "en": "Two particles of fa carry the verse. The first joins the defiance to the respite: they were told to enjoy themselves, and they defied. The second joins the seizing to the defiance: they defied, so it took them. The commentators read for this article report no occasion of revelation for the verse, so its setting is simply its place in the passage. The next verse, 51:45, adds that they could not rise and could not defend themselves; it is only pointed to here.",
+            "bn": "আয়াতটি দাঁড়িয়ে আছে দুটি 'ফা'-এর উপর। প্রথমটি অবকাশের সঙ্গে অবাধ্যতাকে জুড়ে দেয়: তাদের ভোগ করতে বলা হলো, আর তারা অমান্য করল। দ্বিতীয়টি অবাধ্যতার সঙ্গে পাকড়াওকে জোড়ে: তারা অমান্য করল, তাই শাস্তি তাদের ধরল। এ লেখার জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিতে এ আয়াতের শানে নুযূল নেই। তাই আয়াতটির প্রেক্ষাপট হলো এই অংশে তার অবস্থান। পরের আয়াত ৫১:৪৫ জানায়, তারা উঠে দাঁড়াতে পারেনি, আত্মরক্ষাও করতে পারেনি। সে আয়াতের দিকে এখানে শুধু ইঙ্গিত করা হলো।"
+          },
+          {
+            "en": "Thamud have met this reading before. 50:12 and 50:13 placed them in the roll of peoples who denied before them, and 51:39 and 51:41, on Pharaoh and on 'Ad, have articles of their own, so none of that is repeated here. The surah returns at 51:52 to what earlier peoples said to their messengers. This article stays with four words: hin from the verse before, and 'ataw, as-sa'iqa and yanzurun from this verse.",
+            "bn": "সামূদের দেখা আগেও মিলেছে। ৫০:১২ ও ৫০:১৩ আয়াত তাদের রেখেছে আগের অস্বীকারকারী জাতিগুলোর তালিকায়। ফেরাউন আর 'আদকে নিয়ে ৫১:৩৯ ও ৫১:৪১ আয়াতের আলাদা লেখা আছে, তাই সেসব কথা এখানে আর তোলা হলো না। আগের জাতিগুলো তাদের রাসূলদের কী বলেছিল, সূরাটি সে কথায় ফিরবে ৫১:৫২ আয়াতে। এ লেখা থাকবে চারটি শব্দ নিয়ে: আগের আয়াতের 'হীন', আর এই আয়াতের 'আতাও', আস-সা'ইকা ও ইয়ানযুরূন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lifespan or Three Days",
+          "bn": "গোটা জীবন, নাকি তিন দিন"
+        },
+        "p": [
+          {
+            "en": "Tamatta'u hatta hin: enjoy yourselves until a time. The verse before this one leaves the time unnamed, and the commentators fill it in two ways. Ibn Kathir quotes Ibn Jarir, that is at-Tabari, as saying it means until the time your lifespans run out. Al-Muyassar puts it the same way: make use of your lives until your terms come to an end. On this reading the words describe an ordinary respite, the length of a life, inside which they were free to choose.",
+            "bn": "তামাত্তা'ঊ হাত্তা হীন: একটা সময় পর্যন্ত ভোগ করে নাও। আগের আয়াত সময়টার নাম বলেনি, তাফসীরকারেরা তা পূরণ করেছেন দুইভাবে। ইবন কাসীর ইবন জারীর, অর্থাৎ তাবারীর কথা উদ্ধৃত করেন: এর মানে, যতদিন না তোমাদের আয়ু ফুরিয়ে যায়। মুয়াসসারও একই কথা বলে: আয়ু শেষ হওয়া পর্যন্ত জীবনকে কাজে লাগাও। এই পাঠে কথাটি এক সাধারণ অবকাশের বর্ণনা, একটা গোটা জীবনের দৈর্ঘ্য। তার ভেতরে বেছে নেওয়ার স্বাধীনতা তাদের ছিল।"
+          },
+          {
+            "en": "Ibn Kathir himself then reads the verse beside 41:17, where Thamud were guided but preferred blindness, so the thunderbolt of humiliating punishment seized them. He explains that they waited for the punishment three days, and it came to them on the morning of the fourth day, early in the day. At-Tabari, on this verse, brings Mujahid saying that Thamud were promised the punishment three days before it fell. Al-Baghawi says the thunderbolt seized them after the three days had passed.",
+            "bn": "এরপর ইবন কাসীর নিজে আয়াতটি পড়েন ৪১:১৭ আয়াতের পাশে রেখে। সেখানে আছে, সামূদকে পথ দেখানো হয়েছিল, কিন্তু তারা হেদায়েতের চেয়ে অন্ধত্বকে বেশি পছন্দ করল, ফলে অপমানজনক শাস্তির বজ্রাঘাত তাদের ধরল। তিনি ব্যাখ্যা করেন, তারা তিনটি দিন শাস্তির অপেক্ষায় ছিল, আর তা এল চতুর্থ দিনের ভোরে, দিনের একেবারে শুরুতে। তাবারী এ আয়াতে মুজাহিদের বর্ণনা আনেন: শাস্তি নামার তিন দিন আগেই সামূদকে তার ওয়াদা দেওয়া হয়েছিল। বাগাভী বলেন, তিন দিন পার হওয়ার পর বজ্রাঘাত তাদের পাকড়াও করে।"
+          },
+          {
+            "en": "A reader will notice that 11:65 uses the same verb, tamatta'u, when Salih (AS), after the she-camel is hamstrung, tells them to enjoy themselves in their homes for three days. None of the commentators fetched here cites that verse at this place, and none sets the two readings against each other. This article leaves both standing: the respite of a lifetime, and a respite of three days after the deed. Either way this verse opens with fa, and what fills the respite is defiance.",
+            "bn": "পাঠক খেয়াল করবেন, ১১:৬৫ আয়াতেও একই ক্রিয়া তামাত্তা'ঊ এসেছে। সেখানে উষ্ট্রীটির পা কেটে ফেলার পর সালিহ (আঃ) তাদের বলেন, নিজেদের ঘরে তিনটি দিন ভোগ করে নাও। এখানে যেসব তাফসীর পড়া হয়েছে, তার কোনোটি এ জায়গায় ওই আয়াতের উল্লেখ করেনি। দুই পাঠকে মুখোমুখি দাঁড় করিয়ে কেউ মীমাংসাও করেনি। এ লেখাও দুটোকেই রেখে দিচ্ছে: গোটা জীবনের অবকাশ, আর সেই কাজের পরে তিন দিনের অবকাশ। যেভাবেই পড়ি, এই আয়াত শুরু হয় 'ফা' দিয়ে, আর অবকাশটা ভরে ওঠে অবাধ্যতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning From the Command",
+          "bn": "আদেশ থেকে মুখ ফেরানো"
+        },
+        "p": [
+          {
+            "en": "Fa-'ataw 'an amri rabbihim. At-Tabari explains the verb through Ibn Zayd: al-'ati is the disobedient one who abandons the command of Allah. Al-Muyassar keeps to a single verb, they disobeyed the command of their Lord. Al-Qurtubi makes it concrete. They went against the command of Allah, he says, and hamstrung the she-camel. On his reading the defiance was not only a mood but a deed, done to the very sign they had been told to leave alone.",
+            "bn": "ফা'আতাও 'আন আমরি রাব্বিহিম। তাবারী ক্রিয়াটি ব্যাখ্যা করেন ইবন যায়দের কথা দিয়ে: 'আতী হলো সেই নাফরমান, যে আল্লাহর আদেশ ছেড়ে দেয়। মুয়াসসার এক কথায় সারে: তারা রবের আদেশ অমান্য করল। কুরতুবী বিষয়টাকে চোখের সামনে এনে দেন। তাঁর ভাষায়, তারা আল্লাহর আদেশের বিরোধিতা করল এবং উষ্ট্রীটির পা কেটে ফেলল। তাঁর পাঠে অবাধ্যতা শুধু মনের ভাব ছিল না, ছিল একটা কাজ। আর সেই কাজটা করা হয়েছিল ঠিক সেই নিদর্শনের উপর, যাকে ছেড়ে দিতে বলা হয়েছিল।"
+          },
+          {
+            "en": "The Qur'an itself joins the two. In 7:77 the same three words, wa-'ataw 'an amri rabbihim, follow directly on fa-'aqaru n-naqa, so they hamstrung the she-camel; that verse has its own article, and this one only points to it. The preposition 'an, away from, gives the defiance a direction: it was a turning away from a command, not ignorance of one. And the command is named as their Lord's, so the verse leaves no doubt whose word they turned from.",
+            "bn": "কুরআন নিজেও দুটি কথাকে পাশাপাশি রেখেছে। ৭:৭৭ আয়াতে হুবহু এই তিনটি শব্দ, ওয়া'আতাও 'আন আমরি রাব্বিহিম, এসেছে ঠিক ফা'আকারুন নাকা, অর্থাৎ তারা উষ্ট্রীটির পা কেটে ফেলল, কথাটির পরেই। সে আয়াতের আলাদা লেখা আছে, এখানে শুধু তার দিকে ইঙ্গিত করা হলো। 'আন অব্যয়টির অর্থ ‘থেকে সরে’। এই অব্যয় অবাধ্যতাকে একটা দিক দেয়। তারা আদেশ জানত না, ব্যাপারটা এমন নয়। তারা জেনেশুনে আদেশ থেকে মুখ ফিরিয়েছিল। আর আদেশটাকে বলা হয়েছে তাদের রবের আদেশ। কার কথা থেকে তারা মুখ ফেরাল, আয়াত তাতে কোনো সন্দেহ রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sudden, Death, or a Shout",
+          "bn": "আকস্মিক আঘাত, মৃত্যু, নাকি চিৎকার"
+        },
+        "p": [
+          {
+            "en": "Fa-akhadhat-humu s-sa'iqa: so the sa'iqa seized them. At-Tabari glosses it as the sa'iqa of punishment, coming suddenly, and says the people of interpretation held the like. Al-Muyassar uses the same pairing, the sa'iqa of punishment. Al-Baghawi reports Ibn 'Abbas (RA) as saying it is death, and Muqatil as saying it means the punishment, and he adds that a sa'iqa is any destroying punishment. Al-Qurtubi begins with death, then gives, under it is said, that it is every destroying punishment.",
+            "bn": "ফাআখাযাতহুমুস সা'ইকা: ফলে সা'ইকা তাদের পাকড়াও করল। তাবারীর ব্যাখ্যায় এটি শাস্তির সা'ইকা, যা হঠাৎ এসে পড়ে। তিনি বলেন, তাফসীরকারেরাও এমনই বলেছেন। মুয়াসসারও একই জোড় ব্যবহার করে: শাস্তির সা'ইকা। বাগাভী ইবন আব্বাস (রাঃ)-এর বরাতে বলেন, এর মানে মৃত্যু। মুকাতিলের বরাতে বলেন, এর মানে শাস্তি। সঙ্গে যোগ করেন, সা'ইকা হলো যেকোনো ধ্বংসকারী শাস্তি। কুরতুবী শুরু করেন মৃত্যু দিয়ে। তারপর 'বলা হয়' কথাটি জুড়ে আনেন যে, এটি প্রতিটি ধ্বংসকারী শাস্তি।"
+          },
+          {
+            "en": "Al-Qurtubi also quotes al-Husayn ibn Waqid: every sa'iqa in the Qur'an is punishment. Then he adds a further sense, that the sa'iqa is also the cry of punishment, and refers back to what he wrote in al-Baqara and elsewhere. As-Sa'di goes straight to that sense: the sa'iqa here, he says, is the great shout that destroyed them. So one word gathers several glosses in the sources read for this verse: a sudden punishment, death, any destroying punishment, and a shout.",
+            "bn": "কুরতুবী হুসাইন ইবন ওয়াকিদের কথাও উদ্ধৃত করেন: কুরআনে যত জায়গায় সা'ইকা এসেছে, সবখানে তা শাস্তি। এরপর তিনি আরেকটি অর্থ যোগ করেন: সা'ইকা শাস্তির চিৎকারকেও বলে। এ বিষয়ে সূরা বাকারা ও অন্যান্য জায়গায় যা লিখেছেন, সেদিকে তিনি ফিরিয়ে দেন। সা'দী সরাসরি এই অর্থেই যান। তাঁর মতে এখানে সা'ইকা মানে সেই প্রচণ্ড চিৎকার, যা তাদের ধ্বংস করে দিয়েছিল। এ আয়াতের জন্য পড়া উৎসগুলোতে তাই একটি শব্দে কয়েকটি ব্যাখ্যা জমা হয়েছে: আকস্মিক শাস্তি, মৃত্যু, যেকোনো ধ্বংসকারী শাস্তি, আর চিৎকার।"
+          },
+          {
+            "en": "The commentators set these glosses side by side and do not rank them, and this article does not rank them either. Al-Qurtubi is the one who holds three together in a single entry: death first, then any destroying punishment, then the cry. What none of them does is read the word as a weather report. Each gloss is about a punishment sent upon a people after a warning, not about lightning as an event of nature, and that point will matter again before the article ends.",
+            "bn": "তাফসীরকারেরা এই ব্যাখ্যাগুলো পাশাপাশি রেখেছেন, কোনোটিকে অন্যটির উপরে তোলেননি। এ লেখাও তোলে না। একই আলোচনায় তিনটি অর্থ একসঙ্গে ধরে রেখেছেন কুরতুবী: আগে মৃত্যু, তারপর যেকোনো ধ্বংসকারী শাস্তি, তারপর চিৎকার। তবে কেউই শব্দটাকে আবহাওয়ার খবর হিসেবে পড়েননি। প্রতিটি ব্যাখ্যা এমন এক শাস্তির কথা বলে, যা সতর্ক করার পর একটি জাতির উপর পাঠানো হয়েছিল। প্রকৃতির নিয়মে পড়া বজ্রপাতের কথা এগুলো বলে না। লেখার শেষ দিকে এ কথাটা আবার কাজে লাগবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Quake, Cry and Overwhelming",
+          "bn": "ভূমিকম্প, চিৎকার, প্রলয়"
+        },
+        "p": [
+          {
+            "en": "The Qur'an names Thamud's end with more than one word. In 7:78 it is ar-rajfa, the quake, that seized them. In 11:67 it is as-sayha, the cry, and in 54:31 a single cry sent upon them. In 69:5 they were destroyed bi-t-taghiya, by the overwhelming. And in 41:17, the verse Ibn Kathir set beside this one, it is sa'iqat al-'adhab al-hun, the thunderbolt of humiliating punishment. Several of these verses have articles of their own, so they are pointed to here, not retold.",
+            "bn": "সামূদের পরিণতির কথা কুরআন একাধিক শব্দে বলেছে। ৭:৭৮ আয়াতে যা তাদের ধরেছিল, তা আর-রাজফা, ভূমিকম্প। ১১:৬৭ আয়াতে আস-সাইহা, চিৎকার, আর ৫৪:৩১ আয়াতে তাদের উপর পাঠানো একটিমাত্র চিৎকার। ৬৯:৫ আয়াতে বলা হয়েছে, তাদের ধ্বংস করা হয়েছিল আত-তাগিয়া দিয়ে, সীমা ছাড়ানো প্রলয় দিয়ে। আর ৪১:১৭ আয়াতে, যা ইবন কাসীর এ আয়াতের পাশে রেখেছেন, আছে সা'ইকাতুল 'আযাবিল হূন, অপমানজনক শাস্তির বজ্রাঘাত। এসব আয়াতের কয়েকটির আলাদা লেখা আছে, তাই এখানে সেগুলোর দিকে শুধু ইঙ্গিত করা হলো।"
+          },
+          {
+            "en": "The glosses on this verse touch that range at one point. As-Sa'di's great shout and al-Qurtubi's cry of punishment bring the word sa'iqa close to the sayha of 11:67 and 54:31. Beyond that, the commentaries fetched for this verse do not say how the quake, the cry and the thunderbolt fit together, and this article does not supply an account they do not give. More than once, though, the Qur'an names the cause beside the end: in 41:17 it was for what they used to earn, and in 11:67 the cry took those who had done wrong.",
+            "bn": "এ আয়াতের ব্যাখ্যাগুলো ওই শব্দগুলোর একটিকে ছুঁয়ে যায়। সা'দীর 'প্রচণ্ড চিৎকার' আর কুরতুবীর 'শাস্তির চিৎকার' সা'ইকা শব্দটিকে ১১:৬৭ ও ৫৪:৩১ আয়াতের সাইহার কাছে নিয়ে আসে। এর বেশি কিছু এ আয়াতের জন্য পড়া তাফসীরগুলো বলেনি। ভূমিকম্প, চিৎকার আর বজ্রাঘাত কীভাবে মেলে, সে ব্যাখ্যা তারা দেয়নি। যে ব্যাখ্যা তারা দেয়নি, এ লেখাও তা বানিয়ে দেবে না। তবে কুরআন একাধিকবার পরিণতির পাশে কারণটাও বলে দিয়েছে। ৪১:১৭ আয়াতে তা ছিল তাদের কৃতকর্মের কারণে, আর ১১:৬৭ আয়াতে চিৎকার ধরেছিল তাদের, যারা জুলুম করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With the Alif or Without",
+          "bn": "আলিফসহ, নাকি আলিফ ছাড়া"
+        },
+        "p": [
+          {
+            "en": "The word itself has a second reading. At-Tabari reports that the readers of the great cities, except al-Kisa'i, read as-sa'iqa, with the alif. He relates, with a chain through 'Amr ibn Maymun al-Awdi, that 'Umar ibn al-Khattab (RA) read as-sa'qa, without the alif, and says al-Kisa'i read it that way too. Then he states his own choice: we read as-sa'iqa, with the alif, because the authoritative readers agree upon it.",
+            "bn": "শব্দটির আরেকটি কিরাআতও আছে। তাবারী জানান, কিসাঈ ছাড়া বড় বড় শহরের কারীরা পড়েছেন আস-সা'ইকা, আলিফসহ। আমর ইবন মাইমূন আল-আওদীর সূত্র ধরে তিনি বর্ণনা করেন, উমর ইবনুল খাত্তাব (রাঃ) পড়েছিলেন আস-সা'কা, আলিফ ছাড়া। কিসাঈও এভাবে পড়েছেন বলে তিনি উল্লেখ করেন। তারপর নিজের পছন্দ জানিয়ে দেন: আমরা আলিফসহ আস-সা'ইকাই পড়ি, কারণ নির্ভরযোগ্য কারীরা এর উপর একমত।"
+          },
+          {
+            "en": "Al-Qurtubi gives more names for the reading without the alif: 'Umar ibn al-Khattab, Humayd, Ibn Muhaysin, Mujahid and al-Kisa'i. He explains the word from ordinary usage. It is said sa'iqa the man, sa'qatan, when he falls into a faint, and sa'aqat-humu s-sama' when the sky has thrown a thunderbolt upon them. Al-Baghawi names al-Kisa'i for the same reading and gives its sense: as-sa'qa is the sound that comes from the sa'iqa. At-Tabari, for his part, keeps the alif.",
+            "bn": "আলিফ ছাড়া পাঠের পক্ষে কুরতুবী আরও কয়েকটি নাম দেন: উমর ইবনুল খাত্তাব, হুমাইদ, ইবন মুহাইসিন, মুজাহিদ ও কিসাঈ। শব্দটির মানে তিনি বোঝান সাধারণ ব্যবহার থেকে। কেউ বেহুঁশ হয়ে পড়লে আরবরা বলে, লোকটি সা'কা খেয়েছে। আর আকাশ কারও উপর বজ্র ফেললে বলে, আকাশ তাদের সা'কা দিয়েছে। বাগাভীও এই পাঠের জন্য কিসাঈর নাম নেন এবং অর্থটা বলে দেন: আস-সা'কা হলো সা'ইকা থেকে বেরোনো আওয়াজ। তাবারী অবশ্য আলিফসহ পাঠটিই ধরে রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking On, or Waiting",
+          "bn": "চেয়ে দেখা, নাকি অপেক্ষা"
+        },
+        "p": [
+          {
+            "en": "Wa hum yanzurun: while they were looking. Most of the commentators fetched read it as sight. Al-Muyassar and as-Sa'di use almost the same words: they were looking at their punishment with their own eyes. Al-Baghawi says they saw it openly, 'iyanan. Al-Qurtubi adds a time of day: they were looking at it by day. On this reading the end did not come in the dark or out of view. It came where they could watch it arrive, and they could do nothing to stop it.",
+            "bn": "ওয়া হুম ইয়ানযুরূন: আর তারা তাকিয়ে ছিল। যেসব তাফসীর পড়া হয়েছে, তার বেশিরভাগ একে চোখে দেখা অর্থে নিয়েছে। মুয়াসসার আর সা'দী প্রায় একই ভাষায় বলেন: তারা নিজেদের চোখে নিজেদের শাস্তির দিকে তাকিয়ে ছিল। বাগাভী বলেন, তারা তা দেখেছিল প্রকাশ্যে, চাক্ষুষ। কুরতুবী সময়টাও বলে দেন: তারা তা দেখছিল দিনের আলোয়। এই পাঠে শেষটা অন্ধকারে বা আড়ালে আসেনি। এসেছিল চোখের সামনে, তারা দেখছিল কীভাবে তা এগিয়ে আসছে, অথচ ঠেকানোর কিছুই তাদের হাতে ছিল না।"
+          },
+          {
+            "en": "At-Tabari brings Mujahid with a different sense: wa hum yanzurun means wa hum yantazirun, while they were waiting. In Mujahid's account Thamud were promised the punishment three days before it came, and signs of its coming were set for them within those three days. The signs appeared, and on the fourth day they woke certain that the punishment was coming down on them, waiting for it to fall. Ibn Kathir's wording leans the same way: they waited for the punishment three days.",
+            "bn": "তাবারী মুজাহিদের বর্ণনায় ভিন্ন একটি অর্থ আনেন: ইয়ানযুরূন মানে ইয়ানতাযিরূন, তারা অপেক্ষা করছিল। মুজাহিদের বর্ণনায়, শাস্তি নামার তিনটি দিন আগে সামূদকে তার ওয়াদা দেওয়া হয়েছিল। ওই তিন দিনের ভেতরে শাস্তি আসার কিছু আলামতও ঠিক করে দেওয়া হয়েছিল। আলামতগুলো একে একে দেখা দিল। চতুর্থ দিন সকালে তারা জেগে উঠল এই নিশ্চিত বিশ্বাস নিয়ে যে শাস্তি নেমে আসছে, আর তারই অপেক্ষায় রইল। ইবন কাসীরের কথাও এদিকেই ঝোঁকে: তারা তিন দিন শাস্তির অপেক্ষায় ছিল।"
+          },
+          {
+            "en": "Both readings are kept here, and they paint different pictures: eyes on the blow as it lands, or a people counting down to it. At-Tabari's own entry holds both 'suddenly' and Mujahid's three-day wait, so a punishment can be expected and still fall all at once. The Qur'an uses nearly the same words, fa-akhadhat-kumu s-sa'iqatu wa antum tanzurun, in 2:55, of the people of Musa (AS) who demanded to see Allah openly. That verse has its own article.",
+            "bn": "এখানে দুটো পাঠই রাখা হলো, আর দুটো দুই রকম ছবি আঁকে। একটিতে চোখ আটকে আছে নেমে আসা আঘাতের উপর। অন্যটিতে একটা জাতি দিন গুনছে তার জন্য। তাবারীর নিজের আলোচনাতেই দুটো কথা পাশাপাশি আছে: শাস্তি এসেছিল হঠাৎ, আবার মুজাহিদের বর্ণনায় তিন দিনের অপেক্ষাও আছে। অর্থাৎ শাস্তির অপেক্ষা থাকলেও তা নামতে পারে এক নিমেষে। প্রায় একই শব্দ কুরআনে এসেছে ২:৫৫ আয়াতে, ফাআখাযাতকুমুস সা'ইকাতু ওয়া আনতুম তানযুরূন। সেখানে কথাটা মূসা (আঃ)-এর সেই লোকদের নিয়ে, যারা আল্লাহকে প্রকাশ্যে দেখার দাবি করেছিল। সে আয়াতের আলাদা লেখা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thamud Then, No One Now",
+          "bn": "সেদিনের সামূদ, আজকের কেউ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: what happened to Thamud, a people whose story the Qur'an tells as closed and judged. It licenses nothing against any living person or community. It is not a verdict on anyone struck by lightning, flood, earthquake or any other disaster today, and it gives no one the right to read the victims of a storm as a defiant people. None of the commentaries fetched for this verse attaches a hadith to it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি শুধু সেটুকুই বলে, যা তার ভাষায় আছে: সামূদের কী হয়েছিল। তাদের কাহিনি কুরআন বলেছে শেষ হয়ে যাওয়া, মীমাংসিত এক ঘটনা হিসেবে। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু বলার অনুমতি এ আয়াত দেয় না। বজ্রপাত, বন্যা, ভূমিকম্প বা অন্য কোনো দুর্যোগে আজ যারা আক্রান্ত হয়, এ আয়াত তাদের উপর কোনো রায় নয়। ঝড়ে মারা যাওয়া মানুষকে অবাধ্য জাতি বলে দাগানোর অধিকারও এটি কাউকে দেয় না। আর এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "What the verse does address is the reader's own respite. Every life has its hin, its time until, whichever way the word is read in 51:43. The verse shows one way of spending it: turning away from a known command while the days run on. The surah's answer comes a few verses later, in 51:50: so flee to Allah. The respite, on either reading, is the time in which that flight is still possible, and the verse shows how quickly the time can close.",
+            "bn": "আয়াতটি যার কথা সত্যিই বলে, তা পাঠকের নিজের অবকাশ। ৫১:৪৩ আয়াতের 'হীন' শব্দ যেভাবেই পড়া হোক, প্রত্যেক জীবনেরই একটা 'যতক্ষণ না' আছে। সেই সময় কাটানোর একটা পথ আয়াতটি দেখিয়ে দেয়: দিন গড়িয়ে যাচ্ছে, আর মানুষ জানা আদেশ থেকে মুখ ফিরিয়ে রাখছে। সূরার জবাব আসে কয়েক আয়াত পরে, ৫১:৫০ আয়াতে: অতএব আল্লাহর দিকে দৌড়াও। দুই পাঠের যেটাই ধরি, অবকাশ মানে সেই সময়, যখন এই দৌড় এখনো সম্ভব। আর সে সময় কত দ্রুত ফুরিয়ে যেতে পারে, আয়াতটি তাও দেখিয়ে দেয়।"
+          },
+          {
+            "en": "So the questions turn inward. Is there a command I know and keep turning from, as if the time were mine to keep? When I see signs that a consequence is near, do I change course, or only wait to see whether it comes? And when I hear of disaster falling on others, do I reach for a verdict on them or for my own repentance? The verse ends on Thamud looking on, or waiting, as what they had been warned of arrived. It asks that my eyes open while the respite lasts.",
+            "bn": "তাই প্রশ্নগুলো ফিরে আসে নিজের দিকে। এমন কোনো আদেশ কি আছে, যা আমি জানি অথচ বারবার এড়িয়ে যাই, যেন সময়টা চিরকাল আমারই থাকবে? কোনো পরিণতি ঘনিয়ে আসার আলামত দেখলে আমি কি পথ বদলাই, নাকি শুধু দেখি সেটা আসে কি না? আর অন্যের উপর দুর্যোগ নামার খবর শুনলে আমি কি তাদের বিচার করতে বসি, নাকি নিজের তওবার কথা ভাবি? আয়াতটি শেষ হয় এমন মুহূর্তে, যখন সামূদ চেয়ে দেখছে, কিংবা অপেক্ষা করছে, আর যে বিষয়ে তাদের সতর্ক করা হয়েছিল তা এসে পড়ছে। আয়াত চায়, অবকাশ থাকতে থাকতেই আমার চোখ খুলুক।"
+          }
+        ]
+      }
+    ]
+  },
   "51:47-49": {
     "sections": [
       {

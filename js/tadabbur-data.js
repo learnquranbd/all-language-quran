@@ -38631,6 +38631,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a reminder is unwelcome, weigh what it says before reaching for a label, and remember that patience under mockery has been the road of every messenger.",
     "lessonBn": "নসিহত অপ্রিয় লাগলে তকমা লাগানোর আগে কথাটা ওজন করে দেখুন, আর মনে রাখুন, উপহাসের মুখে ধৈর্যই ছিল প্রত্যেক রসূলের পথ।"
+  },
+  "51:44": {
+    "reflectionEn": "Thamud were told to enjoy themselves for a while. Then they turned away from their Lord's command, and the thunderbolt took them while they looked on. The verse holds two things close together: a stretch of time, and what was done with it. Some read that time as the rest of their lives, others as three days of warning with signs they could see. Either way it was time given, and they spent it in defiance until the end came in plain view. The story is theirs, closed and judged; it names no one living and explains no storm today. What it asks about is my own respite. What am I doing with the time I have been given, and which command am I still turning from?",
+    "reflectionBn": "সামূদকে বলা হয়েছিল, একটা সময় পর্যন্ত ভোগ করে নাও। তারপর তারা রবের আদেশ থেকে মুখ ফিরিয়ে নিল, আর তাদের চোখের সামনেই বজ্রাঘাত তাদের পাকড়াও করল। আয়াতটি দুটো জিনিস পাশাপাশি রাখে: কিছুটা সময়, আর সেই সময়ে তারা কী করল। কেউ বলেন সেই সময় ছিল তাদের বাকি জীবন, কেউ বলেন চোখে দেখা আলামতসহ তিন দিনের সতর্কতা। যেভাবেই পড়ি, সময়টা ছিল দান। তারা তা খরচ করল অবাধ্যতায়, যতক্ষণ না শেষটা প্রকাশ্যে এসে হাজির হলো। কাহিনিটা তাদের, তার মীমাংসা হয়ে গেছে। আজকের কোনো মানুষের নাম এতে নেই, আজকের কোনো ঝড়ের ব্যাখ্যাও এতে নেই। প্রশ্নটা আমার নিজের অবকাশ নিয়ে। যে সময় আমাকে দেওয়া হয়েছে, তা দিয়ে আমি কী করছি? কোন আদেশ থেকে এখনো মুখ ফিরিয়ে আছি?",
+    "pointsEn": [
+      "If my time were measured in days rather than years, which command of my Lord would I stop putting off first?",
+      "Is there a clear instruction I keep turning away from while telling myself there is still time?",
+      "When I see signs that a consequence is near, do I change course, or only wait to see whether it really comes?",
+      "Thamud struck at the very sign they had been told to leave alone. Is there a reminder in my life that I push against instead of heeding?",
+      "What would change if I treated today's ease as a respite to use rather than a reward to enjoy?"
+    ],
+    "pointsBn": [
+      "আমার সময় যদি বছরে না মেপে দিনে মাপা হতো, রবের কোন আদেশটা ফেলে রাখা আমি সবার আগে বন্ধ করতাম?",
+      "এমন কোনো স্পষ্ট নির্দেশ কি আছে, যা থেকে আমি বারবার মুখ ফেরাই আর নিজেকে বোঝাই যে এখনো সময় আছে?",
+      "কোনো পরিণতি ঘনিয়ে আসার আলামত দেখলে আমি কি পথ বদলাই, নাকি শুধু অপেক্ষা করি সেটা সত্যিই আসে কি না?",
+      "যে নিদর্শনকে ছেড়ে দিতে বলা হয়েছিল, সামূদ তার উপরই আঘাত হেনেছিল। আমার জীবনে কি এমন কোনো উপদেশ আছে, যা মানার বদলে আমি তার বিরুদ্ধে ঠেলে যাই?",
+      "আজকের স্বস্তিকে উপভোগের পুরস্কার না ভেবে কাজে লাগানোর অবকাশ ভাবলে আমার দিনটা কীভাবে বদলাত?"
+    ],
+    "lessonEn": "Treat the time you are given as a respite for turning back, not for defiance, and read Thamud's end as a warning to yourself, never as a verdict on anyone struck today.",
+    "lessonBn": "যে সময় দেওয়া হয়েছে, তাকে অবাধ্যতার নয়, ফিরে আসার অবকাশ ভাবুন। আর সামূদের পরিণতি পড়ুন নিজের জন্য সতর্কবাণী হিসেবে, আজ বিপদে পড়া কারও উপর রায় হিসেবে কখনো নয়।"
   }
 };
 
