@@ -38591,6 +38591,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "End your worship by asking forgiveness rather than admiring it, and give Allah some of the quiet hour before dawn, when no one sees but Him.",
     "lessonBn": "ইবাদত শেষে নিজের আমলে মুগ্ধ না হয়ে আল্লাহর কাছে ক্ষমা চান, আর ভোরের আগের নিঃশব্দ সময়ের কিছুটা তাঁকে দিন, যখন তিনি ছাড়া কেউ দেখে না।"
+  },
+  "51:35": {
+    "reflectionEn": "A town is about to be overturned, and this verse does not look at the ruin. It looks at the road out. Before anything fell, whoever in it believed was brought out, and the verb is Allah's own: We brought out. Earlier, when Ibrahim worried that Lut was living in that town, the answer came that his Lord knew better who was in it. No believer was overlooked in the dark of that night. This is not a story for pointing at anyone living. It is a story about being known. When fear closes in around me, do I trust that my Lord sees exactly where I stand? And is my faith the kind that would be counted on such a night?",
+    "reflectionBn": "একটা জনপদ উল্টে যাওয়ার মুখে, অথচ আয়াতটি ধ্বংসের দিকে তাকায় না। তাকায় বেরিয়ে যাওয়ার পথের দিকে। কিছু ভেঙে পড়ার আগেই সেখানে যারা ঈমান এনেছিল, তাদের বের করে আনা হলো। আর কাজটা আল্লাহ নিজের বলে জানালেন: আমি বের করে আনলাম। এর আগে ইবরাহীম (আঃ) যখন চিন্তায় পড়েছিলেন যে লূত (আঃ) তো ওই জনপদেই থাকেন, জবাব এসেছিল: সেখানে কে আছে, তা আমরা ভালো করেই জানি। সেই রাতের অন্ধকারে একজন মু'মিনও বাদ পড়েনি। আজকের কোনো মানুষের দিকে আঙুল তোলার জন্য এ কাহিনি নয়। এ কাহিনি আল্লাহর কাছে চেনা থাকার। ভয় যখন চারদিক থেকে চেপে ধরে, আমি কি ভরসা রাখি যে আমার রব ঠিক দেখছেন আমি কোথায় দাঁড়িয়ে আছি? আর আমার ঈমান কি এমন, যা সে রকম রাতে গোনায় ধরা হবে?",
+    "pointsEn": [
+      "When I feel lost among people who have turned away from Allah, do I remember that He knows exactly who is among them?",
+      "If my faith were the only thing counted on a night like that, how much would it weigh?",
+      "Is there a place, habit or company I have already been told to leave, and still keep looking back at?",
+      "Do I read the stories of destroyed peoples as warnings to myself, or as labels to fasten on others?",
+      "Do I keep caring about people, as Ibrahim did, even when the news about them is hard?"
+    ],
+    "pointsBn": [
+      "আল্লাহ থেকে মুখ ফিরিয়ে নেওয়া লোকদের ভিড়ে যখন নিজেকে হারিয়ে যাওয়া মনে হয়, তখন কি মনে রাখি যে তাদের মধ্যে কে আছে, তিনি ঠিক জানেন?",
+      "সে রকম রাতে যদি শুধু ঈমানটুকুই গোনা হতো, আমার ঈমানের ওজন কতটুকু দাঁড়াত?",
+      "এমন কোনো জায়গা, অভ্যাস বা সঙ্গ কি আছে, যা ছেড়ে যেতে আমাকে আগেই বলা হয়েছে, তবু আমি বারবার পেছন ফিরে তাকাই?",
+      "ধ্বংস হয়ে যাওয়া জাতিগুলোর কাহিনি কি আমি নিজের জন্য সতর্কবাণী হিসেবে পড়ি, নাকি অন্যের গায়ে সাঁটার লেবেল হিসেবে?",
+      "খবর যত কঠিনই হোক, ইবরাহীম (আঃ)-এর মতো মানুষের জন্য দরদ কি আমার মনে বেঁচে থাকে?"
+    ],
+    "lessonEn": "Trust that Allah knows where each believer stands, leave what you are told to leave without looking back, and read this ruin as a warning to yourself, never a label for anyone.",
+    "lessonBn": "ভরসা রাখুন, প্রত্যেক মু'মিন কোথায় দাঁড়িয়ে আছে আল্লাহ তা জানেন। যা ছাড়তে বলা হয়েছে, পেছন ফিরে না তাকিয়ে ছেড়ে দিন। আর এই ধ্বংসকে নিজের জন্য সতর্কবাণী হিসেবে পড়ুন, কারও গায়ে লেবেল হিসেবে নয়।"
   }
 };
 

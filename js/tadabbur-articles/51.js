@@ -1799,6 +1799,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "Brought Out Before the End",
+          "bn": "শেষের আগেই বের করে আনা"
+        },
+        "p": [
+          {
+            "en": "Fa-akhrajna man kana fiha min al-mu'minin: So We brought out whoever was in it of the believers. The verse is six words long. It comes straight after the messengers have told Ibrahim (AS) their errand in 51:32 to 51:34, and adh-Dhariyat does not narrate their arrival at the house of Lut (AS), the welcome he gave them or the night itself. It passes from the errand to its outcome in a single step, and the first outcome it reports is not the punishment but a rescue.",
+            "bn": "ফা-আখরাজনা মান কানা ফীহা মিনাল মু'মিনীন: সেখানে মু'মিনদের যারা ছিল, আমি তাদের বের করে আনলাম। আয়াতটি মাত্র ছয়টি শব্দের। ৫১:৩২ থেকে ৫১:৩৪ আয়াতে ফেরেশতারা ইবরাহীম (আঃ)-কে তাদের কাজের কথা জানিয়েছেন, তার ঠিক পরেই এ আয়াত। লূত (আঃ)-এর ঘরে তাদের পৌঁছানো, তাঁর আপ্যায়ন, সেই রাত, এসবের কোনো বর্ণনা সূরা যারিয়াতে নেই। কাজের ঘোষণা থেকে সূরা এক লাফে চলে যায় তার পরিণতিতে। আর পরিণতির প্রথম যে খবর সে দেয়, তা শাস্তির নয়, উদ্ধারের।"
+          },
+          {
+            "en": "The speaker is Allah: akhrajna, We brought out. Up to 51:34 the words were the messengers' own, reporting what they had been sent to do. Here the narration passes to Him, and the act of bringing out is claimed in His own voice. The particle fa ties the verse to what came before, so the rescue reads as the next thing in the sequence the angels had described. The verse does not say how many were brought out, or give a single name. It identifies them by one quality only, their faith.",
+            "bn": "এখানে কথা বলছেন আল্লাহ নিজে: আখরাজনা, আমি বের করে আনলাম। ৫১:৩৪ পর্যন্ত কথাগুলো ছিল ফেরেশতাদের, তারা জানাচ্ছিলেন কী করতে তাদের পাঠানো হয়েছে। এ আয়াতে বর্ণনার ভার চলে যায় তাঁর কাছে, আর বের করে আনার কাজটা তিনি নিজের বলে ঘোষণা করেন। শুরুর ফা অব্যয়টি আয়াতকে আগের কথার সঙ্গে জুড়ে দেয়। তাই ফেরেশতারা যে ধারাবাহিকতার কথা বলেছিলেন, উদ্ধার আসে তারই পরের ধাপ হয়ে। কতজনকে বের করা হলো, আয়াত তা বলে না, একটি নামও নেয় না। তাদের চেনায় শুধু একটিমাত্র গুণ দিয়ে: তাদের ঈমান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Town the Surah Never Names",
+          "bn": "যে জনপদের নাম সূরায় নেই"
+        },
+        "p": [
+          {
+            "en": "Fiha, in it: in what? At-Tabari answers that it is the town of Sodom, the town of Lut's people. His gloss runs: so We brought out whoever was in the town of Sodom, the town of the people of Lut, of the people of faith in Allah. He then remarks on the pronoun itself. The town is alluded to in the words man kana fiha, he says, although it had not been mentioned before. In this surah the messengers spoke in 51:32 of a people, qawm, and never of a place.",
+            "bn": "ফীহা, অর্থাৎ তাতে। কিসে? তাবারীর জবাব: সাদূম জনপদে, লূত (আঃ)-এর কওমের জনপদে। তাঁর ব্যাখ্যার ভাষা এ রকম: সাদূম জনপদে, অর্থাৎ লূতের কওমের জনপদে আল্লাহর প্রতি ঈমানদারদের যারা ছিল, আমি তাদের বের করে আনলাম। তারপর তিনি সর্বনামটির দিকে নজর দেন। তাঁর কথায়, মান কানা ফীহা বলে জনপদের দিকে ইঙ্গিত করা হয়েছে, অথচ এর আগে জনপদের কোনো উল্লেখই আসেনি। সত্যিই, এ সূরায় ৫১:৩২ আয়াতে ফেরেশতারা বলেছিলেন এক কওমের কথা, কোনো জায়গার কথা নয়।"
+          },
+          {
+            "en": "The other commentators fill the gap in slightly different ways. The Muyassar keeps to the singular and names no city: whoever was in the town of Lut's people, of the people of faith. Al-Baghawi reads the pronoun as plural in sense: in the towns, qura, of Lut's people. The English translation used in this app follows the plural with its bracket, them, that is the cities. Neither commentator argues against the other, and the verse leaves the place unnamed, so both glosses stand side by side.",
+            "bn": "অন্য তাফসীরকারেরা ফাঁকটা ভরেন একটু ভিন্নভাবে। মুয়াসসার একবচনেই থাকে, কোনো শহরের নাম নেয় না: লূতের কওমের জনপদে ঈমানদারদের যারা ছিল। বাগাভী সর্বনামটিকে অর্থের দিক থেকে বহুবচন ধরেন: লূতের কওমের জনপদগুলোতে, কুরা। এই অ্যাপের ইংরেজি অনুবাদও বন্ধনীতে বহুবচন নিয়েছে, অর্থাৎ শহরগুলো। দুজনের কেউ অন্যজনের মত খণ্ডন করেন না। আয়াতও জায়গার নাম বলে না। তাই দুটি ব্যাখ্যাই পাশাপাশি থাকে।"
+          },
+          {
+            "en": "Al-Qurtubi takes the pronoun another way again. In his gloss the believers were brought out from among a people rather than from a place: when We willed the destruction of Lut's people, We brought out whoever of the believers was among his people. Town, towns or community, the reference is the same in substance, the home of those named in 51:32. The word fiha returns in 51:36 and 51:37, and those verses, with what they say was found and left there, belong to their own reading.",
+            "bn": "কুরতুবী সর্বনামটি ধরেন আরেকভাবে। তাঁর ব্যাখ্যায় মু'মিনদের বের করা হয়েছে কোনো জায়গা থেকে নয়, এক কওমের ভেতর থেকে: লূতের কওমকে যখন আমি ধ্বংস করতে চাইলাম, তখন তাঁর কওমের মধ্যে মু'মিনদের যারা ছিল, তাদের বের করে আনলাম। জনপদ, জনপদগুলো কিংবা কওম, যে নামেই ডাকা হোক, ইঙ্গিত একই দিকে: ৫১:৩২ আয়াতে যাদের কথা এসেছে, তাদের বসতি। ফীহা শব্দটি আবার এসেছে ৫১:৩৬ ও ৫১:৩৭ আয়াতে। সেখানে কী পাওয়া গেল আর কী রেখে দেওয়া হলো, সে আলোচনা ওই আয়াতগুলোর নিজস্ব পাঠের জন্য তোলা থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Daughters or a Household",
+          "bn": "দুই মেয়ে, নাকি গোটা পরিবার"
+        },
+        "p": [
+          {
+            "en": "Who, then, were the believers brought out? Here the commentators fetched for this verse give two answers. At-Tabari, having named the town, names the people too, in a short clause: wa-hum Lutun wa-bnatahu, and they are Lut and his two daughters. His gloss counts three persons and no more. He gives no further comment on the number in this place, and he does not set it against any other view; he simply states it as the meaning of whoever was in it of the believers.",
+            "bn": "তাহলে বের করে আনা সেই মু'মিনরা কারা? এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, সেগুলো এখানে দুই রকম জবাব দেয়। জনপদের নাম বলার পর তাবারী মানুষগুলোর নামও বলেন ছোট্ট এক বাক্যে: ওয়া হুম লূতুন ওয়াবনাতাহু, তারা হলেন লূত আর তাঁর দুই মেয়ে। তাঁর হিসাবে মোট তিনজন, এর বেশি নয়। সংখ্যা নিয়ে তিনি এখানে আর কিছু বলেন না, অন্য কোনো মতের সঙ্গে তুলনাও করেন না। সেখানে মু'মিনদের যারা ছিল, কথাটির অর্থ হিসেবেই তিনি এটা জানিয়ে দেন।"
+          },
+          {
+            "en": "Ibn Kathir words it differently. In his Arabic: wa-hum Lutun wa-ahlu baytihi illa imra'atahu, and they are Lut and the people of his house, except his wife; his abridged English has Lut and his family, except his wife. As-Sa'di, commenting on this verse and 51:36 together, writes that they are the house of Lut (AS), except his wife, for she was among those destroyed. Both speak of a household and its exception, and neither gives a count.",
+            "bn": "ইবন কাসীরের ভাষা অন্য রকম। তাঁর আরবিতে: ওয়া হুম লূতুন ওয়া আহলু বাইতিহি ইল্লা ইমরাআতাহু, তারা হলেন লূত আর তাঁর ঘরের লোকজন, তাঁর স্ত্রী ছাড়া। সংক্ষিপ্ত ইংরেজি সংস্করণেও একই কথা: লূত ও তাঁর পরিবার, স্ত্রী বাদে। সা'দী এ আয়াত আর ৫১:৩৬ একসঙ্গে ব্যাখ্যা করে লেখেন, তারা লূত (আঃ)-এর ঘরের লোক, তাঁর স্ত্রী ছাড়া, কেননা সে ছিল ধ্বংসপ্রাপ্তদের দলে। দুজনেই বলেন একটি পরিবার আর তার ব্যতিক্রমের কথা, কেউ সংখ্যা বলেন না।"
+          },
+          {
+            "en": "The Muyassar, al-Baghawi and al-Qurtubi name nobody at all; for them the verse speaks of the people of faith, the believers, and they leave it there. So the sources hold a genuine difference: at-Tabari's Lut and his two daughters, and the household wording of Ibn Kathir and as-Sa'di. This page settles neither. The verse gives no number, and the fetched texts say nothing more about Lut's wife than the exception itself, so nothing more is said about her here.",
+            "bn": "মুয়াসসার, বাগাভী আর কুরতুবী কারও নাম বলেন না। তাঁদের কাছে আয়াতের কথা ঈমানদারদের নিয়ে, মু'মিনদের নিয়ে, ব্যস এটুকুই। তাহলে উৎসগুলোতে সত্যিকারের একটা মতভেদ থাকল। তাবারীর মতে লূত আর তাঁর দুই মেয়ে, আর ইবন কাসীর ও সা'দীর ভাষায় ঘরের লোকজন। এ লেখা কোনোটির পক্ষে রায় দেয় না। আয়াত কোনো সংখ্যা বলে না। আর লূত (আঃ)-এর স্ত্রী সম্পর্কে দেখা তাফসীরগুলো ব্যতিক্রমের কথাটুকুর বাইরে কিছু বলে না, তাই এখানেও তার সম্পর্কে আর কিছু যোগ করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better Knowing Who Was There",
+          "bn": "কে ছিল, তা ভালো জানা ছিল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's abridged commentary on this passage sets another verse beside it. In 29:32 Ibrahim (AS) says to the messengers inna fiha Lutan, indeed Lut is in it, and they answer nahnu a'lamu bi-man fiha: we know better who is in it; we will surely save him and his family, except his wife. Ibn Kathir then writes, and He said here, and quotes 51:35. The two verses share their key words: man fiha there, whoever is in it, and man kana fiha here, whoever was in it.",
+            "bn": "এ অংশের সংক্ষিপ্ত ইংরেজি তাফসীরে ইবন কাসীর এ আয়াতের পাশে আরেকটি আয়াত রাখেন। ২৯:৩২ আয়াতে ইবরাহীম (আঃ) ফেরেশতাদের বলেন, ইন্না ফীহা লূতান, সেখানে তো লূত আছেন। তারা জবাব দেন, নাহনু আ'লামু বিমান ফীহা: সেখানে কে আছে, আমরা ভালো করেই জানি। আমরা অবশ্যই তাঁকে আর তাঁর পরিবারকে রক্ষা করব, তাঁর স্ত্রী ছাড়া। এরপর ইবন কাসীর লেখেন, আর এখানে তিনি বলেছেন, এবং ৫১:৩৫ উদ্ধৃত করেন। দুই আয়াতের মূল শব্দও এক। ওখানে মান ফীহা, যে সেখানে আছে। এখানে মান কানা ফীহা, যে সেখানে ছিল।"
+          },
+          {
+            "en": "Read together, the earlier verse holds the assurance and this one records it kept. Before the night, the messengers told Ibrahim (AS) that those in the town were known; after it, Allah says that those of faith in it were brought out. Surat al-'Ankabut tells the same assurance reaching Lut (AS) himself: in 29:33 the messengers say to him, do not fear and do not grieve; we will save you and your family, except your wife. Both prophets heard it before anything fell.",
+            "bn": "দুটি আয়াত একসঙ্গে পড়লে দেখা যায়, আগেরটিতে আশ্বাস, আর এটিতে সেই আশ্বাস পূরণের খবর। রাত নামার আগে ফেরেশতারা ইবরাহীম (আঃ)-কে জানিয়েছিলেন, জনপদে কারা আছে তা জানা আছে। রাত পেরোনোর পর আল্লাহ জানাচ্ছেন, সেখানকার ঈমানদারদের বের করে আনা হয়েছে। সূরা আনকাবূত বলে, একই আশ্বাস লূত (আঃ)-এর কাছেও পৌঁছেছিল। ২৯:৩৩ আয়াতে ফেরেশতারা তাঁকে বলেন: ভয় পাবেন না, দুঃখও করবেন না। আমরা আপনাকে আর আপনার পরিবারকে রক্ষা করব, আপনার স্ত্রী ছাড়া। কিছু ভেঙে পড়ার আগেই দুই নবী এ কথা শুনেছিলেন।"
+          },
+          {
+            "en": "Ibn Kathir opens the same passage with 11:74 to 11:76: when the fear had left Ibrahim (AS) and the glad tidings had reached him, he began to plead with Us concerning the people of Lut. In the middle of that account the Qur'an gives its own description of him, in 11:75: forbearing, grieving and returning to Allah. The reply came that the command of his Lord had arrived. The plea was answered with a decree, and the decree, as this verse shows, came with a rescue inside it.",
+            "bn": "ইবন কাসীর এ অংশের আলোচনা শুরু করেন ১১:৭৪ থেকে ১১:৭৬ আয়াত দিয়ে। ইবরাহীম (আঃ)-এর ভয় যখন কেটে গেল আর সুসংবাদ তাঁর কাছে পৌঁছাল, তিনি লূতের কওমের ব্যাপারে আমার কাছে আবেদন করতে লাগলেন। সেই বর্ণনার মাঝখানেই ১১:৭৫ আয়াতে কুরআন নিজে তাঁর পরিচয় দেয়: তিনি সহনশীল, কোমলহৃদয়, বারবার আল্লাহর দিকে ফেরেন। জবাব এল, তাঁর রবের হুকুম এসে গেছে। আবেদনের উত্তরে এল ফয়সালা। আর এ আয়াত দেখায়, সেই ফয়সালার ভেতরেই ছিল উদ্ধারের ব্যবস্থা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Out in a Part of Night",
+          "bn": "রাতের এক প্রহরে বেরিয়ে পড়া"
+        },
+        "p": [
+          {
+            "en": "How the bringing out happened, adh-Dhariyat does not say, and two commentators point to where the Qur'an does. Al-Qurtubi explains the verse this way: when We willed the destruction of Lut's people, We brought out whoever of the believers was among his people, so that the believers would not perish, li-alla yahlika al-mu'minun; and that, he adds, is His saying fa-asri bi-ahlika, so travel with your family by night, in 11:81. The rescue, in his reading, was the purpose of the bringing out.",
+            "bn": "বের করে আনা কীভাবে ঘটেছিল, সূরা যারিয়াত তা বলে না। কুরআনের কোথায় তা আছে, দুজন তাফসীরকার সেদিকে ইশারা করেন। কুরতুবী আয়াতটির ব্যাখ্যা দেন এভাবে: লূতের কওমকে যখন আমি ধ্বংস করতে চাইলাম, তখন তাঁর কওমের মু'মিনদের বের করে আনলাম, যাতে মু'মিনরা ধ্বংস না হয়, লিআল্লা ইয়াহলিকাল মু'মিনূন। তিনি যোগ করেন, এটাই আল্লাহর সেই বাণী: ফাআসরি বিআহলিকা, তোমার পরিবার নিয়ে রাতে বেরিয়ে পড়ো (১১:৮১)। তাঁর পাঠে বের করে আনার উদ্দেশ্যই ছিল মু'মিনদের বাঁচানো।"
+          },
+          {
+            "en": "Al-Baghawi joins the verse to the same command and quotes it a little further: fa-asri bi-ahlika bi-qit'in min al-layl, so travel with your family in a portion of the night. In 11:81 the messengers first reassure Lut (AS) that his people will never reach him, and they name the morning as the appointed time. Al-Hijr gives the same order in 15:65 and adds: follow behind them, and continue on to where you are commanded. Al-Qamar, in 54:34, says the family of Lut were saved bi-sahar, before dawn.",
+            "bn": "বাগাভীও আয়াতটিকে একই আদেশের সঙ্গে জোড়েন, আর আদেশটা আরেকটু বেশি উদ্ধৃত করেন: ফাআসরি বিআহলিকা বিকিত'ইম মিনাল লাইল, তোমার পরিবার নিয়ে রাতের একাংশে বেরিয়ে পড়ো। ১১:৮১ আয়াতে ফেরেশতারা প্রথমে লূত (আঃ)-কে আশ্বস্ত করেন যে তাঁর কওমের লোকেরা কখনো তাঁর নাগাল পাবে না। তারা নির্ধারিত সময় হিসেবে সকালের কথাও বলেন। সূরা হিজর ১৫:৬৫ আয়াতে একই আদেশ দেয়, সঙ্গে জুড়ে দেয়: তুমি তাদের পেছনে পেছনে চলো, আর যেখানে যেতে বলা হয়েছে সেখানে চলে যাও। সূরা কামার ৫৪:৩৪ আয়াতে বলে, লূতের পরিবারকে উদ্ধার করা হয়েছিল বিসাহার, ভোর হওয়ার আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saved Elsewhere, Brought Out Here",
+          "bn": "অন্যত্র রক্ষা, এখানে বের করা"
+        },
+        "p": [
+          {
+            "en": "The Qur'an tells this rescue in several surahs, and the wording elsewhere is fairly constant. Fa-anjaynahu wa-ahlahu illa imra'atahu: so We saved him and his family, except for his wife, in 7:83 and again in 27:57. Fa-najjaynahu wa-ahlahu ajma'in, illa 'ajuzan fi al-ghabirin: so We saved him and his family, all, except an old woman among those who remained behind, in 26:170 and 26:171, with near identical words in 37:134 and 37:135. Those verses name a man and his family.",
+            "bn": "কুরআন এ উদ্ধারের কথা বলেছে একাধিক সূরায়, আর অন্য জায়গাগুলোতে ভাষা প্রায় একই রকম। ফাআনজাইনাহু ওয়া আহলাহু ইল্লা ইমরাআতাহু: আমি তাঁকে আর তাঁর পরিবারকে রক্ষা করলাম, তাঁর স্ত্রী ছাড়া। এ কথা আছে ৭:৮৩ আয়াতে, আবার ২৭:৫৭ আয়াতে। ফানাজ্জাইনাহু ওয়া আহলাহু আজমাঈন, ইল্লা আজূযান ফিল গাবিরীন: আমি তাঁকে আর তাঁর পরিবারের সবাইকে রক্ষা করলাম, এক বৃদ্ধা ছাড়া, যে পেছনে থেকে যাওয়াদের দলে ছিল। এটা ২৬:১৭০ ও ২৬:১৭১ আয়াতে, আর প্রায় হুবহু একই কথা ৩৭:১৩৪ ও ৩৭:১৩৫ আয়াতে। ওই আয়াতগুলো একজন মানুষ আর তাঁর পরিবারের নাম নেয়।"
+          },
+          {
+            "en": "This verse names neither. It speaks of whoever was there and believed, and its verb is akhraja, to bring out, where those verses use the verbs of saving. The commentaries fetched for this verse do not remark on the change, so this page draws no doctrine from it. Nor do they discuss why the next verse, 51:36, speaks of Muslims where this verse speaks of believers, and no argument is built on that here. On the surface the point is simple: in adh-Dhariyat the rescued are described by their faith.",
+            "bn": "এ আয়াত কারও নাম নেয় না। এখানে কথা হলো সেখানে যারা ছিল আর ঈমান এনেছিল তাদের নিয়ে। আর এর ক্রিয়া আখরাজা, বের করে আনা, যেখানে ওই আয়াতগুলোতে আছে রক্ষা করার ক্রিয়া। এ আয়াতের জন্য দেখা তাফসীরগুলো এই পার্থক্য নিয়ে কিছু বলে না, তাই এ লেখাও এ থেকে কোনো মতবাদ দাঁড় করায় না। পরের আয়াত ৫১:৩৬ কেন মু'মিনের বদলে মুসলিম শব্দ বলে, সে আলোচনাও ওগুলোতে নেই, তাই এখানে সে নিয়েও কোনো যুক্তি গড়া হলো না। ওপরে যা দেখা যায় তা সরল: সূরা যারিয়াতে উদ্ধারপ্রাপ্তদের পরিচয় তাদের ঈমান দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Ruin Does Not Permit",
+          "bn": "এ ধ্বংস যার অনুমতি দেয় না"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none is offered here. They add no detail of the night beyond the verses already cited, and this page adds none either: no account of the road, no description of what the believers saw behind them, and nothing about Lut's wife beyond the exception the Qur'an itself states. The stones and their marking belong to the verses before, which have their own pages; this verse is about those who were not under them.",
+            "bn": "এ আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, এখানেও কোনো হাদীস আনা হলো না। আগে উল্লেখ করা আয়াতগুলোর বাইরে সেই রাতের কোনো খুঁটিনাটি তারা দেয় না, এ লেখাও দেয় না। পথের কোনো বিবরণ নেই, মু'মিনরা পেছনে কী দেখলেন তার বর্ণনা নেই। লূত (আঃ)-এর স্ত্রী সম্পর্কে কুরআন নিজে যে ব্যতিক্রমের কথা বলেছে, তার বাইরেও কিছু নেই। পাথর আর তার চিহ্নের কথা আগের আয়াতগুলোর, সেগুলোর আলাদা পাতা আছে। এ আয়াত তাদের নিয়ে, যারা সেই পাথরের নিচে ছিলেন না।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: the people of Lut, the town or towns they lived in, and, in the other surahs cited, a woman of Lut's own house who was not among those brought out. It licenses nothing against any living person or community. No group today is to be identified with Lut's people, and no woman today with his wife. The bringing out and the ruin were Allah's own acts in a past account, not a task for anyone's hands now.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: লূত (আঃ)-এর কওম, তারা যে জনপদ বা জনপদগুলোতে থাকত, আর উল্লেখ করা অন্য সূরাগুলোতে লূতের নিজের ঘরের এক নারী, যাকে বের করে আনাদের মধ্যে রাখা হয়নি। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের কোনো দলকে লূতের কওমের সঙ্গে মেলানো চলে না, কোনো নারীকে তাঁর স্ত্রীর সঙ্গেও নয়। বের করে আনা আর ধ্বংস, দুটোই ছিল অতীতের এক ঘটনায় আল্লাহর নিজের কাজ, আজ কারও হাতে তুলে নেওয়ার দায়িত্ব নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted on That Night",
+          "bn": "সেই রাতে গোনায় ধরা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the reason in a short clause: so that the believers would not perish. In a place where a decree was about to fall, those who believed were known, and they were brought out before it fell. The verse does not say they were many or strong. At-Tabari counts three; Ibn Kathir and as-Sa'di speak of a single household. Whichever reading is taken, their small number did not hide them, and the messengers' words in 29:32, we know better who is in it, held true.",
+            "bn": "কুরতুবী কারণটা বলেন ছোট্ট এক বাক্যাংশে: যাতে মু'মিনরা ধ্বংস না হয়। যে জায়গায় ফয়সালা নেমে আসার মুখে, সেখানে ঈমানদাররা চেনা ছিলেন, আর ফয়সালা নামার আগেই তাদের বের করে আনা হয়। আয়াত বলে না যে তারা সংখ্যায় বেশি বা শক্তিতে বড় ছিলেন। তাবারী গোনেন তিনজন, ইবন কাসীর আর সা'দী বলেন একটিমাত্র পরিবারের কথা। যে পাঠই নেওয়া হোক, তাদের অল্পসংখ্যা তাদের আড়াল করেনি। ২৯:৩২ আয়াতে ফেরেশতাদের কথা, সেখানে কে আছে আমরা ভালো জানি, সত্য প্রমাণিত হয়েছে।"
+          },
+          {
+            "en": "The question this verse turns towards the reader is not who in our world resembles the people of Lut. It is a quieter question: if faith were the only thing counted on such a night, would mine be counted? The verse does not list wealth, lineage, numbers or standing among those brought out. It names al-mu'minin, and leaves the reader to ask what that word would find in him. That question is asked of oneself, and it has no answer to give about anybody else.",
+            "bn": "এ আয়াত পাঠকের দিকে যে প্রশ্ন ঘুরিয়ে দেয়, তা এই নয় যে আমাদের জগতে কারা লূতের কওমের মতো। প্রশ্নটা আরও নিচু স্বরের: সে রকম রাতে যদি শুধু ঈমানই গোনা হতো, আমারটা কি গোনায় আসত? বের করে আনাদের তালিকায় আয়াত সম্পদ, বংশ, সংখ্যা বা মর্যাদার কথা বলে না। বলে আল-মু'মিনীন, আর পাঠককে ভাবতে দেয়, এ শব্দ তার ভেতরে কী খুঁজে পাবে। এ প্রশ্ন নিজেকে করার জন্য। অন্য কারও সম্পর্কে এর কোনো জবাব নেই।"
+          },
+          {
+            "en": "Adh-Dhariyat then says that a sign was left in that place for those who fear the painful punishment, in 51:37, and moves on at once to Musa (AS) and Pharaoh in 51:38. The reader is placed among those who fear, not among those who pass judgement. Ibrahim (AS) was told that those in the town were known; Lut (AS) was told not to fear, and to travel with his family by night. The comfort both were given is the comfort this verse still holds: no believer is lost in a crowd that Allah sees.",
+            "bn": "এরপর সূরা যারিয়াত ৫১:৩৭ আয়াতে জানায়, যারা যন্ত্রণাদায়ক আযাবকে ভয় করে, তাদের জন্য সেখানে একটি নিদর্শন রেখে দেওয়া হয়েছে। তারপরই ৫১:৩৮ আয়াতে চলে যায় মূসা (আঃ) আর ফেরাউনের কথায়। পাঠকের জায়গা তাই যারা ভয় করে তাদের মধ্যে, যারা বিচার করে বেড়ায় তাদের মধ্যে নয়। ইবরাহীম (আঃ)-কে জানানো হয়েছিল, জনপদে কারা আছে তা জানা আছে। লূত (আঃ)-কে বলা হয়েছিল ভয় না পেতে, আর পরিবার নিয়ে রাতে বেরিয়ে পড়তে। দুজন যে সান্ত্বনা পেয়েছিলেন, এ আয়াত আজও সেই সান্ত্বনা ধরে রেখেছে: আল্লাহ যে ভিড় দেখেন, তার মধ্যে কোনো মু'মিন হারিয়ে যায় না।"
+          }
+        ]
+      }
+    ]
+  },
   "51:39": {
     "sections": [
       {
