@@ -2831,6 +2831,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:59": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question in Four Words",
+          "bn": "চার শব্দের এক জিজ্ঞাসা"
+        },
+        "p": [
+          {
+            "en": "A-fa-min hadha al-hadithi ta'jabun: is it, then, at this discourse that you wonder? The verse is four Arabic words. The opening a- is the particle of question, and the fa- joined to it ties the question to what has just been said, so the line cannot be read as if it stood alone. Then comes min hadha al-hadith, at this discourse, placed ahead of its verb, and last ta'jabun, you wonder, a plural addressed to a group that is present and listening.",
+            "bn": "আফামিন হাযাল হাদীসি তা'জাবূন: তবে কি এই বাণী নিয়েই তোমরা বিস্মিত হচ্ছ? আরবিতে আয়াতটি মাত্র ৪টি শব্দের। শুরুর 'আ' প্রশ্নবোধক অব্যয়। তার সঙ্গে জোড়া 'ফা' প্রশ্নটাকে আগের কথার সঙ্গে বেঁধে দেয়, তাই আয়াতটিকে আলাদা করে পড়ার উপায় নেই। এরপর মিন হাযাল হাদীস, এই বাণী নিয়ে, যা বসেছে ক্রিয়ার আগে। সবশেষে তা'জাবূন, তোমরা বিস্মিত হচ্ছ। ক্রিয়াটি বহুবচন, সামনে বসে শুনছে এমন একদল মানুষকে লক্ষ্য করে বলা।"
+          },
+          {
+            "en": "The question is not a request for information. Al-Qurtubi names its kind in one phrase, istifham tawbikh, a question of rebuke, and glosses ta'jabun with takdhiban bihi: you wonder at it by way of denying it. Ibn Kathir opens his comment the same way. Allah says this, he writes, in censure of the associates for their listening to the Qur'an, their turning away from it and their diverting themselves from it. Notice the first item in his list. They listened. The rebuke falls on people who had heard.",
+            "bn": "প্রশ্নটা কিছু জানতে চাওয়ার জন্য নয়। কুরতুবী এক কথায় এর ধরন বলে দেন: ইসতিফহামু তাওবীখ, ভর্ৎসনার প্রশ্ন। তা'জাবূনের ব্যাখ্যায় তিনি লেখেন তাকযীবান বিহী, অর্থাৎ মিথ্যা মনে করেই তোমরা এতে বিস্মিত হও। ইবন কাসীরও শুরু করেন একই সুরে। তাঁর ভাষায়, মুশরিকদের তিরস্কার করে আল্লাহ এ কথা বলছেন, কারণ তারা কুরআন শোনে, তারপর মুখ ফিরিয়ে নেয় আর অন্য কিছুতে মন ভুলিয়ে রাখে। তাঁর তালিকার প্রথম কথাটা খেয়াল করুন: তারা শুনত। ভর্ৎসনা তাদের উপর, যারা শুনেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "This Discourse, Not Just This News",
+          "bn": "শুধু এই সংবাদ নয়, পুরো বাণী"
+        },
+        "p": [
+          {
+            "en": "The verse follows directly on 53:57 and 53:58: azifat al-azifah, the Approaching has drawn near, and none besides Allah can remove it. Just before those comes 53:56, this is a warner like the warners of old, which has its own article. Read only by its position, this discourse might seem to point to that latest piece of news, the nearness of the Hour. The demonstrative hadha points to something close at hand, and the warning of the Hour is the closest thing said.",
+            "bn": "আয়াতটি এসেছে ৫৩:৫৭ ও ৫৩:৫৮-এর ঠিক পরে: আযিফাতিল আযিফাহ, আসন্ন মুহূর্ত কাছে এসে গেছে, আল্লাহ ছাড়া কেউ তা সরাতে পারে না। তার আগে ৫৩:৫৬, এ-ও আগের সতর্ককারীদের মতো একজন সতর্ককারী। সে আয়াত নিয়ে আলাদা প্রবন্ধ আছে। শুধু অবস্থান দেখে পড়লে মনে হতে পারে, এই বাণী বলতে সর্বশেষ খবরটাই বোঝানো হয়েছে, অর্থাৎ কিয়ামত কাছে আসার খবর। হাযা শব্দটি হাতের কাছের জিনিসের দিকে ইশারা করে, আর কিয়ামতের সতর্কবাণীই সবচেয়ে কাছের কথা।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse limits it so. At-Tabari paraphrases it as this Qur'an. Al-Qurtubi and al-Baghawi each write ya'ni al-Qur'an, meaning the Qur'an. Al-Muyassar has this Qur'an; Ma'arif al-Qur'an says the phrase refers to the Qur'an; as-Sa'di calls it al-Qur'an al-'azim, the mighty Qur'an. Ibn Kathir frames the passage around their hearing the Qur'an and turning from it. So this points to the recital itself, sounding in the listeners' ears, of which the warning of the Hour is only the latest line.",
+            "bn": "এই আয়াতের জন্য সংগৃহীত কোনো তাফসীর অর্থটাকে এভাবে সীমিত করে না। তাবারী ব্যাখ্যা করেন: এই কুরআন। কুরতুবী আর বাগাভী দুজনেই লেখেন ইয়া'নিল কুরআন, অর্থাৎ কুরআন। মুয়াসসারেও আছে এই কুরআন। মাআরিফুল কুরআন বলে, শব্দগুচ্ছটি কুরআনকেই বোঝায়। সা'দী একে বলেন আল-কুরআনুল আযীম, মহান কুরআন। ইবন কাসীর পুরো অংশটা সাজান তাদের কুরআন শোনা আর তা থেকে মুখ ফেরানোকে ঘিরে। তাহলে হাযা ইশারা করছে খোদ তেলাওয়াতের দিকে, যা শ্রোতাদের কানে বাজছিল। কিয়ামতের সতর্কবাণী তার সর্বশেষ লাইন মাত্র।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Qur'an Calls Itself Hadith",
+          "bn": "কুরআন যখন নিজেকে হাদীস বলে"
+        },
+        "p": [
+          {
+            "en": "Hadith here is not the later technical term for a report from the Prophet ﷺ. It is the plain word for something told, a discourse, and the Qur'an uses it of itself more than once. In 39:23 Allah has sent down ahsan al-hadith, the best discourse, a Book at which the skins of those who fear their Lord shiver. In 52:34 the deniers are told to bring a hadith like it, if they are truthful. In 77:50 the question is in what hadith after it they will believe.",
+            "bn": "এখানে হাদীস বলতে পরবর্তী যুগের পারিভাষিক অর্থ, অর্থাৎ নবী ﷺ থেকে বর্ণিত বাণী বোঝানো হয়নি। শব্দটির সাধারণ অর্থ বলা কথা, বাণী। কুরআন একাধিক জায়গায় নিজের জন্য এ শব্দ ব্যবহার করেছে। ৩৯:২৩-এ আল্লাহ নাযিল করেছেন আহসানাল হাদীস, সর্বোত্তম বাণী। সেটি এমন কিতাব, যা শুনে রবকে ভয় করে এমন মানুষের গায়ের চামড়া শিউরে ওঠে। ৫২:৩৪-এ অস্বীকারকারীদের বলা হয়েছে, সত্যবাদী হলে এর মতো একটি হাদীস নিয়ে এসো। ৭৭:৫০-এ প্রশ্ন: এর পরে আর কোন হাদীসে তারা ঈমান আনবে?"
+          },
+          {
+            "en": "Closest in shape is 56:81, a-fa-bi-hadha al-hadithi antum mud-hinun: is it to this discourse that you are indifferent? The same question particle and fa, the same hadha al-hadith set in front, and then a charge. Laid side by side, the two verses show the Qur'an pointing at itself and asking the listener what he is doing with it. In al-Waqi'ah the failure is indifference; here it is wonder. And 68:44 speaks of whoever denies this hadith. The word is the same in each; what changes is the hearer's response.",
+            "bn": "গঠনে সবচেয়ে কাছের আয়াত ৫৬:৮১: আফাবিহাযাল হাদীসি আনতুম মুদহিনূন, তবে কি এই বাণীর প্রতিই তোমরা উদাসীন? সেই একই প্রশ্নবোধক 'আ' আর 'ফা', সেই একই হাযাল হাদীস সামনে বসানো, তারপর একটি অভিযোগ। দুটি আয়াত পাশাপাশি রাখলে দেখা যায়, কুরআন নিজের দিকে আঙুল তুলে শ্রোতাকে জিজ্ঞেস করছে, এটা নিয়ে তুমি কী করছ? সূরা ওয়াকিয়ায় ত্রুটি উদাসীনতা, এখানে বিস্ময়। আর ৬৮:৪৪ বলে, যে এই হাদীসকে মিথ্যা বলে তার কথা। প্রতিটি আয়াতে শব্দ একই, বদলায় কেবল শ্রোতার সাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Exactly Amazed Them",
+          "bn": "ঠিক কোন জিনিসে তারা অবাক"
+        },
+        "p": [
+          {
+            "en": "On the object of the wonder the commentaries agree; on its content they place the weight differently, and each emphasis belongs to its author. At-Tabari addresses the verse to the associates of Quraysh and paraphrases: is it at this Qur'an, O people, that you wonder, an nazala 'ala Muhammad, that it was sent down upon Muhammad ﷺ? For him the strangeness they felt lay in the sending down itself, and in the one it was sent down to. The Qur'an records that kind of wonder elsewhere, in 50:2 and 38:4: they wondered that a warner had come to them from among themselves.",
+            "bn": "বিস্ময়টা কী নিয়ে, তাতে তাফসীরগুলো একমত। কিন্তু বিস্ময়ের ভেতরের কথায় তারা জোর দেন ভিন্ন জায়গায়, আর প্রতিটি জোর যাঁর, তাঁর নামেই থাকা উচিত। তাবারী আয়াতটিকে কুরাইশের মুশরিকদের উদ্দেশে বলা ধরে এভাবে ব্যাখ্যা করেন: হে লোকেরা, এই কুরআন নিয়েই কি তোমরা বিস্মিত, আন নাযালা আলা মুহাম্মাদ, অর্থাৎ তা মুহাম্মাদ ﷺ-এর উপর নাযিল হয়েছে বলে? তাঁর মতে তাদের অবাক লাগার জায়গাটা ছিল নাযিল হওয়া, আর যাঁর উপর নাযিল হলো সেই মানুষটি। কুরআনও অন্যত্র এমন বিস্ময়ের কথা বলেছে। ৫০:২ ও ৩৮:৪-এ আছে, তাদের মধ্য থেকেই একজন সতর্ককারী এসেছেন বলে তারা অবাক হয়েছিল।"
+          },
+          {
+            "en": "Ibn Kathir and al-Muyassar put it in the same words: they wonder min an yakuna sahihan, that it should be true. The English abridgement of Ibn Kathir renders this as wonder doubting that it is true. Al-Qurtubi, as noted, makes the wonder a form of denial. As-Sa'di describes it as treating the Qur'an as something mukhalif lil-'adah, against the ordinary course of things, breaking through the matters and realities people know. To treat a message that way is to file it under the impossible, where it never has to be weighed.",
+            "bn": "ইবন কাসীর আর মুয়াসসার একই কথায় বলেন: তারা অবাক হয় মিন আন ইয়াকূনা সাহীহান, অর্থাৎ এটা সত্য হতে পারে ভেবে। ইবন কাসীরের ইংরেজি সংক্ষেপ এর অনুবাদ করেছে এভাবে: সত্য কিনা সন্দেহ করে বিস্মিত হওয়া। কুরতুবীর কথা আগেই এসেছে, তাঁর কাছে এ বিস্ময় অস্বীকারেরই এক রূপ। সা'দী একে বর্ণনা করেন এভাবে: তারা কুরআনকে ধরে নিয়েছিল মুখালিফ লিল আদাহ, স্বাভাবিক নিয়মের বিপরীত কিছু হিসেবে, যা মানুষের জানা বিষয় ও বাস্তবতাকে ভেঙে দেয়। কোনো বাণীকে এভাবে দেখা মানে তাকে অসম্ভবের খাতায় তুলে রাখা, যেখানে তা আর কখনো ওজন করে দেখতে হয় না।"
+          },
+          {
+            "en": "These are four emphases rather than four rival positions. A people can find a message strange because of who brought it, doubt that it can be true, deny it outright, and dismiss it as against all reason, all in the same hour. The fetched files do not set the readings against each other, and this article does not rank them. What they share is the turn the verse condemns: amazement used as a reason to stop listening, rather than as a reason to listen harder.",
+            "bn": "এগুলো চারটি পরস্পরবিরোধী মত নয়, বরং চার দিকে দেওয়া জোর। একই মানুষ একই সময়ে কোনো বাণীকে অদ্ভুত ভাবতে পারে বাহকের কারণে, সত্য হতে পারে কিনা তা নিয়ে সন্দেহ করতে পারে, সরাসরি অস্বীকার করতে পারে, আবার যুক্তির বাইরে বলে উড়িয়েও দিতে পারে। সংগৃহীত তাফসীরগুলো এ ব্যাখ্যাগুলোকে মুখোমুখি দাঁড় করায় না, এ প্রবন্ধও কোনোটাকে এগিয়ে রাখে না। সবগুলোর মধ্যে মিল একটাই, আর আয়াতের তিরস্কার সেখানেই। বিস্ময়কে তারা বেশি মন দিয়ে শোনার কারণ বানায়নি, বানিয়েছে শোনা বন্ধ করার অজুহাত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wonder Turned on the Wonderer",
+          "bn": "বিস্ময় ফেরে বিস্মিতের দিকে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse as a threat to those who reject the message of Muhammad ﷺ and give the lie to the Qur'an he brought. He then describes what they were wondering at: a discourse that is khayr al-kalam, the best of speech, its most excellent and its noblest. Their wonder, he says, comes from their ignorance, their straying and their obstinacy. Otherwise this is the discourse that tells truly when it tells, and whose word is al-qawl al-fasl laysa bil-hazl, the decisive word and no jest, wording that echoes 86:13 and 86:14.",
+            "bn": "সা'দীর পাঠে আয়াতটি এক হুমকি, তাদের প্রতি যারা মুহাম্মাদ ﷺ-এর রিসালাত অস্বীকার করে আর তাঁর আনা কুরআনকে মিথ্যা বলে। তারপর তিনি বলেন, তারা অবাক হচ্ছিল কোন জিনিস নিয়ে: এমন এক বাণী, যা খাইরুল কালাম, সব কথার সেরা, সবচেয়ে উত্তম, সবচেয়ে মর্যাদাপূর্ণ। তাঁর মতে এ বিস্ময়ের উৎস তাদের অজ্ঞতা, পথভ্রষ্টতা আর একগুঁয়েমি। নইলে এ তো সেই বাণী, যা কিছু জানালে সত্যই জানায়। আর এর কথা আল-কাওলুল ফাসল, লাইসা বিল হাযল: চূড়ান্ত মীমাংসার কথা, ঠাট্টা নয়। শব্দগুলো ৮৬:১৩ ও ৮৬:১৪-এর প্রতিধ্বনি।"
+          },
+          {
+            "en": "He goes on, in words that recall 59:21: were it sent down upon a mountain, you would see the mountain humbled and split apart from fear of Allah. It increases people of understanding, dhawi al-ahlam, in judgement and reason, in right direction and steadiness, in faith and certainty. Then comes his turn of the phrase. What truly calls for wonder, he writes, is the mind of whoever wonders at it, along with that person's folly and straying. The verse asked whether they wondered at this; as-Sa'di answers that they themselves are the wonder.",
+            "bn": "এরপর তিনি ৫৯:২১-এর ভাষা মনে করিয়ে দিয়ে বলেন, এই কুরআন কোনো পাহাড়ের উপর নাযিল হলে আপনি দেখতেন পাহাড়টি আল্লাহর ভয়ে বিনীত হয়ে ফেটে চৌচির হয়ে গেছে। যাবিল আহলাম, অর্থাৎ বুঝদার মানুষদের এ বাণী বাড়িয়ে দেয় বিচারবুদ্ধি আর বিবেকে, সঠিক দিশা আর দৃঢ়তায়, ঈমান আর ইয়াকীনে। এরপর আসে তাঁর মোক্ষম কথাটি। তিনি লেখেন, আসলে অবাক হওয়ার মতো জিনিস হলো সেই লোকের বুদ্ধি, যে এতে অবাক হয়, সঙ্গে তার নির্বুদ্ধিতা আর পথভ্রষ্টতা। আয়াত জিজ্ঞেস করেছিল, এ নিয়েই কি তোমরা বিস্মিত? সা'দীর উত্তর: বিস্ময়ের বিষয় তো তোমরা নিজেরাই।"
+          },
+          {
+            "en": "As-Sa'di does not say that wonder itself is the fault. He moves it to where it belongs. A mountain, in the image he borrows, would be humbled by this speech; that a human heart can hear it and stay unmoved is the strange thing. The reversal also leaves a test for any listener. If the discourse is doing its work, it should be adding to judgement, steadiness and certainty. Where it adds nothing, his reading suggests that the reason lies on the listener's side.",
+            "bn": "সা'দী বলেন না যে বিস্ময় জিনিসটাই দোষের। তিনি বিস্ময়কে তার আসল জায়গায় সরিয়ে দেন। যে উপমা তিনি টেনেছেন, তাতে একটা পাহাড়ও এ বাণীর সামনে নত হয়ে যেত। অথচ মানুষের হৃদয় তা শুনেও অটল থাকে, অবাক হওয়ার মতো ব্যাপার সেটাই। এই উল্টে দেওয়ার মধ্যে প্রত্যেক শ্রোতার জন্য একটা পরীক্ষাও আছে। বাণীটি যদি তার কাজ করে, তবে তা বিচারবুদ্ধি, দৃঢ়তা আর ইয়াকীন বাড়াবে। যেখানে কিছুই বাড়ে না, তাঁর ব্যাখ্যা অনুযায়ী কারণটা শ্রোতার দিকেই খুঁজতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Kinds of Amazement",
+          "bn": "দুই রকমের বিস্ময়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an adds a detail that keeps the picture honest. The Divine Discourse, it says, is itself a miracle, and it has already come to them. So the Discourse really is extraordinary. What Ma'arif faults is the response to it: they are surprised at it, laugh in jest and mock at it, and do not weep at their sins and shortcomings. The response to a miracle was mockery where tears would have fitted.",
+            "bn": "মাআরিফুল কুরআন এখানে এমন একটি কথা যোগ করে, যাতে ছবিটা পূর্ণ হয়। তার ভাষায়, এই ঐশী বাণী নিজেই এক মুজিযা, আর তা তাদের কাছে পৌঁছে গেছে। অর্থাৎ বাণীটি সত্যিই অসাধারণ। মাআরিফ দোষ ধরে এর প্রতি তাদের সাড়ায়। তারা এতে অবাক হয়, ঠাট্টা করে হাসে, বিদ্রূপ করে, আর নিজেদের গুনাহ ও ত্রুটির জন্য কাঁদে না। মুজিযার সামনে যেখানে চোখের পানি মানাত, সেখানে তারা দিল উপহাস।"
+          },
+          {
+            "en": "The Qur'an records a wonder that went the other way. In 72:1 a band of jinn listen to the recital and say, inna sami'na qur'anan 'ajaba, we have heard an amazing recital; and 72:2 continues, it guides to right conduct, so we have believed in it. The word comes from the same root, '-j-b, and the object is the same recital. Set beside it 50:2, where they wondered that a warner had come from among them, and those who disbelieved said, hadha shay'un 'ajib, this is an amazing thing. One wonder opened a door; the other closed it.",
+            "bn": "কুরআন উল্টো দিকে যাওয়া এক বিস্ময়ের কথাও লিখে রেখেছে। ৭২:১-এ একদল জিন তেলাওয়াত শুনে বলে: ইন্না সামি'না কুরআনান আজাবা, আমরা এক বিস্ময়কর কুরআন শুনেছি। ৭২:২-এ তারা আরও বলে, তা সঠিক পথের দিশা দেয়, তাই আমরা তাতে ঈমান এনেছি। শব্দটি এসেছে একই ধাতু আইন-জীম-বা থেকে, আর বিষয়ও সেই একই তেলাওয়াত। এর পাশে রাখুন ৫০:২। সেখানে তাদের মধ্য থেকে একজন সতর্ককারী আসায় তারা অবাক হয়েছিল, আর কাফিররা বলেছিল, হাযা শাইউন আজীব, এ তো এক আজব ব্যাপার। এক বিস্ময় দরজা খুলে দিল, অন্যটি দরজা বন্ধ করল।"
+          },
+          {
+            "en": "Ibn Kathir supplies the second half of the contrast from inside the passage. Their failure to weep, he says, stands against those who believe in the Qur'an and do weep, and he cites 17:109: they fall upon their faces weeping, and it increases them in humility. So one recital produced three responses on record: the jinn's wonder that ended in faith, the believers' tears that ended in humility, and the associates' wonder that ended in laughter. The words heard were the same.",
+            "bn": "বৈপরীত্যের অন্য অর্ধেকটা ইবন কাসীর এ অংশের ভেতর থেকেই এনে দেন। তিনি বলেন, তারা কাঁদে না, অথচ যারা কুরআনে ঈমান রাখে তারা কাঁদে। প্রমাণ হিসেবে তিনি উদ্ধৃত করেন ১৭:১০৯: তারা কাঁদতে কাঁদতে মুখ থুবড়ে লুটিয়ে পড়ে, আর এ কুরআন তাদের বিনয় আরও বাড়িয়ে দেয়। তাহলে একই তেলাওয়াতের তিনটি ভিন্ন সাড়া কুরআনে লেখা আছে। জিনদের বিস্ময় শেষ হয়েছে ঈমানে, মুমিনদের কান্না বিনয়ে, আর মুশরিকদের বিস্ময় হাসিতে। অথচ শোনা কথাগুলো ছিল একই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sentence That Keeps Going",
+          "bn": "যে বাক্য এখানে থামে না"
+        },
+        "p": [
+          {
+            "en": "The question does not end with ta'jabun. It runs on into 53:60, wa tad-hakuna wa la tabkun, and you laugh and do not weep, and into 53:61, wa antum samidun. At-Tabari carries his paraphrase straight through: you laugh at it in mockery and do not weep at the threat it holds for those who disobey Allah, though you are among them. Al-Muyassar does the same: laughing in scorn, not weeping in fear of its threat, heedless and turning away. The wonder of 53:59 is the first link in that chain.",
+            "bn": "প্রশ্নটা তা'জাবূনে এসে শেষ হয় না। তা গড়িয়ে যায় ৫৩:৬০-এ, ওয়া তাদহাকূনা ওয়ালা তাবকূন, আর তোমরা হাসছ, কাঁদছ না। তারপর ৫৩:৬১-এ, ওয়া আনতুম সামিদূন। তাবারী তাঁর ব্যাখ্যা এক টানে চালিয়ে যান: তোমরা বিদ্রূপ করে এ নিয়ে হাসো, অথচ আল্লাহর নাফরমানদের জন্য এতে যে শাস্তির হুঁশিয়ারি আছে তা শুনে কাঁদো না, যদিও তোমরা নিজেরাই নাফরমান। মুয়াসসারও তাই করে: ঠাট্টা করে হাসা, হুঁশিয়ারির ভয়ে না কাঁদা, উদাসীন থেকে মুখ ফিরিয়ে নেওয়া। ৫৩:৫৯-এর বিস্ময় সেই শিকলের প্রথম কড়া।"
+          },
+          {
+            "en": "The rest belongs to the verses that follow. The glosses on samidun that at-Tabari lists, and the readings Ibn Kathir reports from Ibn 'Abbas, are about 53:61 and are left for it. The command of 53:62, to prostrate to Allah and worship Him, has its own article, which covers what happened in the gathering where the surah was recited. None of the commentaries fetched for this verse attaches a hadith to 53:59 itself; the prostration reports Ibn Kathir gives in this passage concern 53:62 and are treated there.",
+            "bn": "বাকিটা পরের আয়াতগুলোর বিষয়। সামিদূন শব্দের যেসব ব্যাখ্যা তাবারী তুলে ধরেছেন, আর ইবন আব্বাস (রাঃ) থেকে ইবন কাসীর যেসব অর্থ বর্ণনা করেছেন, সেগুলো ৫৩:৬১-এর আলোচনা, সেখানকার জন্যই রইল। ৫৩:৬২-এর আদেশ, আল্লাহকে সিজদা করো আর তাঁর ইবাদত করো, তা নিয়ে আলাদা প্রবন্ধ আছে। যে মজলিসে সূরাটি তেলাওয়াত হয়েছিল, সেখানে কী ঘটেছিল তা সেখানেই আলোচিত। এই আয়াতের জন্য সংগৃহীত কোনো তাফসীর ৫৩:৫৯-এর সঙ্গে কোনো হাদীস যুক্ত করেনি। এ অংশে ইবন কাসীর সিজদার যে বর্ণনাগুলো এনেছেন, সেগুলো ৫৩:৬২-এর, আর সেখানেই আলোচিত হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken to Quraysh, Heard Today",
+          "bn": "কুরাইশকে বলা, আজও শোনা"
+        },
+        "p": [
+          {
+            "en": "The commentaries name the people addressed. At-Tabari says the words are spoken to the associates of Quraysh; al-Muyassar addresses them as ayyuha al-mushrikun, you associates; Ibn Kathir's censure is directed at al-mushrikin. The verse describes how that audience met the recital in Makkah, and it licenses nothing against any living person or community. It gives no one a warrant to label any present group as the people who laugh and do not weep, or to treat a sincere question about the Qur'an as the mockery rebuked here.",
+            "bn": "কাদের উদ্দেশে বলা, তাফসীরগুলো তা জানিয়ে দেয়। তাবারীর মতে কথাগুলো কুরাইশের মুশরিকদের প্রতি। মুয়াসসার তাদের সম্বোধন করে আইয়ুহাল মুশরিকূন, হে মুশরিকরা, বলে। ইবন কাসীরের তিরস্কারও আল-মুশরিকীনের প্রতি। মক্কায় সেই শ্রোতারা তেলাওয়াতকে কীভাবে গ্রহণ করেছিল, আয়াতটি তারই বর্ণনা। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কোনো দলকে 'যারা হাসে আর কাঁদে না' বলে দাগিয়ে দেওয়ার অধিকারও কাউকে দেয় না। কুরআন নিয়ে আন্তরিক কোনো প্রশ্নকে এখানে তিরস্কৃত বিদ্রূপের সঙ্গে গুলিয়ে ফেলারও সুযোগ নেই।"
+          },
+          {
+            "en": "What the verse leaves a reader is the question turned inward. Ibn Kathir's sequence, listening, then turning away, then diversion, is not reserved for those who reject the message. It can happen slowly to someone who believes every word. A surah heard at every prayer can stop surprising; a warning recited beautifully can be enjoyed for its sound and set aside for its content. The associates' fault was loud. Its quieter cousin is a recital that no longer reaches its hearer.",
+            "bn": "পাঠকের জন্য আয়াতটি রেখে যায় প্রশ্নটা, তবে নিজের দিকে ঘোরানো অবস্থায়। ইবন কাসীরের ধারা, প্রথমে শোনা, তারপর মুখ ফেরানো, তারপর অন্য কিছুতে মন ভোলানো, শুধু অস্বীকারকারীদের জন্য বাঁধা নয়। যে প্রতিটি শব্দ বিশ্বাস করে, তার ভেতরেও এটা ধীরে ধীরে ঘটে যেতে পারে। প্রতি নামাজে শোনা সূরা একসময় আর চমকে দেয় না। সুন্দর কণ্ঠের সতর্কবাণী শুনে কেউ সুরটা উপভোগ করে, কথাটা সরিয়ে রাখে। মুশরিকদের দোষ ছিল উচ্চকণ্ঠ। তার নীরব আত্মীয় হলো এমন তেলাওয়াত, যা শ্রোতার ভেতরে আর পৌঁছায় না।"
+          },
+          {
+            "en": "As-Sa'di's description gives a measure to check against. This discourse, in his words, increases people of understanding in judgement, steadiness, faith and certainty. A reader can ask, honestly and without despair, whether it is doing that for him this year. If it is not, the verse has already said where to look. The wonder should fall not on the speech that tells the truth plainly, but on the habits of mind that let it pass by. Then the fitting answer is the one 53:62 gives.",
+            "bn": "সা'দীর বর্ণনায় নিজেকে মেপে দেখার একটা মাপকাঠি আছে। তাঁর ভাষায়, এই বাণী বুঝদার মানুষের বিচারবুদ্ধি, দৃঢ়তা, ঈমান আর ইয়াকীন বাড়িয়ে দেয়। পাঠক সততার সঙ্গে, হতাশ না হয়ে, নিজেকে জিজ্ঞেস করতে পারেন: এ বছর কি এ বাণী আমার মধ্যে তা বাড়াচ্ছে? যদি না বাড়ায়, কোথায় খুঁজতে হবে আয়াত আগেই বলে দিয়েছে। যে বাণী সোজাসুজি সত্য বলে, বিস্ময় তার দিকে নয়। বিস্ময় হওয়া উচিত মনের সেই অভ্যাসগুলোর দিকে, যা বাণীটিকে পাশ কাটিয়ে যেতে দেয়। তারপর উপযুক্ত সাড়া সেটাই, যা ৫৩:৬২ বলে দিয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "53:62": {
     "sections": [
       {

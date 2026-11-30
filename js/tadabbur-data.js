@@ -38771,6 +38771,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stop where revealed knowledge stops: hold what the texts give about the unseen, leave open what they leave open, and treasure the prayers that were given at that boundary.",
     "lessonBn": "ওহির জ্ঞান যেখানে থামে, সেখানে থামুন। গায়েব সম্পর্কে বর্ণনা যা দেয় তা ধরে রাখুন, যা খোলা রাখে তা খোলা রাখুন, আর সেই সীমায় দেওয়া নামাজকে সযত্নে আগলে রাখুন।"
+  },
+  "53:59": {
+    "reflectionEn": "Four words, and the question arrives straight after a warning: the Approaching has drawn near, and none but Allah can lift it. Then: is it at this discourse that you wonder? The listeners were not deaf. They heard the recital, found it too strange to be true, and laughed. The verse turns their wonder around. What deserves amazement is not a speech that tells the truth plainly, but a mind that hears it and shrugs. The same recital brought others to their knees in tears. So the question reaches me as well. When a verse I know by heart is recited, does it still land, or have I learned to hear it the way one hears a familiar sound in the next room?",
+    "reflectionBn": "মাত্র চারটি শব্দ। প্রশ্নটা আসে এক সতর্কবাণীর ঠিক পরে: আসন্ন মুহূর্ত কাছে এসে গেছে, আল্লাহ ছাড়া কেউ তা সরাতে পারে না। তারপর জিজ্ঞাসা: এই বাণী নিয়েই কি তোমরা বিস্মিত হচ্ছ? শ্রোতারা বধির ছিল না। তেলাওয়াত তারা শুনেছিল, কিন্তু কথাগুলো এতটাই অদ্ভুত ঠেকেছিল যে সত্য বলে মানতে পারেনি, উল্টো হেসেছে। আয়াতটি তাদের বিস্ময়কে তাদের দিকেই ঘুরিয়ে দেয়। যে বাণী সোজাসুজি সত্য বলে, অবাক হওয়ার জিনিস সেটা নয়। অবাক হওয়ার জিনিস সেই মন, যে তা শুনেও কাঁধ ঝাঁকিয়ে চলে যায়। এই একই তেলাওয়াত শুনে অন্যরা কেঁদে মাটিতে লুটিয়ে পড়েছে। তাই প্রশ্নটা আমার কাছেও পৌঁছায়। যে আয়াত আমার মুখস্থ, তা তেলাওয়াত হলে কি এখনো ভেতরে গিয়ে লাগে? নাকি পাশের ঘরের চেনা কোনো শব্দের মতো শুনতে শিখে গেছি?",
+    "pointsEn": [
+      "When a verse unsettles something I already believe, is my first move to examine it or to call it implausible?",
+      "Which passage of the Qur'an have I heard so often that it no longer reaches me, and how could I hear it as if for the first time?",
+      "Have I ever laughed along while something sacred was made light of, because objecting felt awkward?",
+      "What would it take for a recitation to move me to tears, and what in me stands in the way?",
+      "When something strikes me as strange, do I ask whether the strangeness lies in it or in me?"
+    ],
+    "pointsBn": [
+      "কোনো আয়াত যখন আমার আগে থেকে মানা কোনো ধারণায় নাড়া দেয়, আমি কি আগে সেটা যাচাই করি, নাকি সঙ্গে সঙ্গে অবিশ্বাস্য বলে সরিয়ে রাখি?",
+      "কুরআনের কোন অংশ আমি এত বেশি শুনেছি যে তা আর ভেতরে পৌঁছায় না? কীভাবে তা প্রথমবারের মতো করে শুনতে পারি?",
+      "পবিত্র কোনো বিষয় নিয়ে হালকা কথা হচ্ছিল, আর আপত্তি তুলতে অস্বস্তি লাগছিল বলে আমিও কি হেসে সায় দিয়েছি?",
+      "কোন জিনিস থাকলে একটা তেলাওয়াত আমার চোখে পানি আনত? আমার ভেতরের কোন জিনিস পথ আটকে আছে?",
+      "কোনো কিছু অদ্ভুত লাগলে আমি কি ভেবে দেখি, অদ্ভুতটা আসলে সেই জিনিসে, নাকি আমার নিজের ভেতরে?"
+    ],
+    "lessonEn": "Let the Qur'an unsettle you rather than amuse you: when its truth seems too strange to accept, turn the wonder on your own heedlessness and listen again.",
+    "lessonBn": "কুরআন যেন আপনাকে নাড়া দেয়, হাসির খোরাক না হয়। এর সত্য মেনে নেওয়া কঠিন ঠেকলে বিস্ময়টা নিজের উদাসীনতার দিকে ফেরান, তারপর আবার মন দিয়ে শুনুন।"
   }
 };
 
