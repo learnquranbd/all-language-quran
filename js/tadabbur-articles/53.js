@@ -1051,6 +1051,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "Counted Before They Are Weighed",
+          "bn": "ওজনের আগে গোনা"
+        },
+        "p": [
+          {
+            "en": "Wa kam min malakin fi as-samawati la tughni shafa'atuhum shay'an illa min ba'di an ya'dhana Allahu li-man yasha'u wa yarda: and how many an angel there is in the heavens whose intercession avails nothing at all, except after Allah gives leave to whom He wills and is pleased with. Eighteen Arabic words. The sentence counts before it weighs. At-Tabari turns its opening into kathir min mala'ikat Allah, many of Allah's angels, and the Muyassar begins the same way, wa kathir min al-mala'ika: the angels arrive as a multitude before anything is said of what they can do.",
+            "bn": "ওয়া কাম মিন মালাকিন ফিস সামাওয়াতি লা তুগনী শাফাআতুহুম শাইআন ইল্লা মিন বা'দি আন ইয়া'যানাল্লাহু লিমান ইয়াশাউ ওয়া ইয়ারদা: আসমানে কত ফেরেশতা আছে, তাদের সুপারিশ কোনোই কাজে আসে না, তবে আল্লাহ যাকে চান ও যার প্রতি সন্তুষ্ট তার জন্য অনুমতি দেওয়ার পরে। আরবিতে আঠারোটি শব্দ। বাক্যটি আগে গোনে, পরে ওজন করে। তাবারী শুরুর অংশটাকে খুলে বলেন কাসীরুম মিন মালাইকাতিল্লাহ, আল্লাহর অনেক ফেরেশতা। মুয়াসসারও শুরু করে একইভাবে, ওয়া কাসীরুম মিনাল মালাইকা। ফেরেশতারা কী পারে, সে কথা ওঠার আগেই তারা হাজির হয় বিশাল এক দল হয়ে।"
+          },
+          {
+            "en": "The verse sits inside a passage that opened at 53:19 with al-Lat, al-'Uzza and Manat. The shipped entries on 53:19 and 53:23 treat those idols and their names, and are not retold here. Just before this verse, 53:24 asks whether man shall have whatever he wishes, and 53:25 answers that to Allah belong the last and the first. Al-Qurtubi ends his note on 53:25 with a line that leads straight in: He gives to whom He wills and withholds from whom He wills, not as anyone wishes. The verse then turns to the worshippers' hope in intercession.",
+            "bn": "আয়াতটি এমন এক অংশের ভেতরে, যার শুরু ৫৩:১৯ আয়াতে লাত, উয্যা আর মানাতের নাম দিয়ে। ওই মূর্তিগুলো আর প্রমাণ ছাড়া রাখা নামগুলোর আলোচনা ৫৩:১৯ ও ৫৩:২৩ আয়াতের প্রকাশিত লেখায় আছে, এখানে তার পুনরাবৃত্তি নেই। ঠিক আগে ৫৩:২৪ আয়াত প্রশ্ন করে, মানুষ কি যা চায় তা-ই পায়? আর ৫৩:২৫ জবাব দেয়, আখিরাত ও দুনিয়া আল্লাহরই। ৫৩:২৫-এর আলোচনা কুরতুবী শেষ করেন এমন এক বাক্যে, যা সোজা এ আয়াতে নিয়ে আসে: তিনি যাকে চান দেন, যাকে চান বঞ্চিত করেন, কারও ইচ্ছামতো নয়। এরপর আয়াতটি ধরে সেই আশাকে, যা পূজারিরা সুপারিশের উপর রেখেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Singular Noun, a Plural Pronoun",
+          "bn": "একবচন বিশেষ্য, বহুবচন সর্বনাম"
+        },
+        "p": [
+          {
+            "en": "The noun is singular, malak, an angel, yet the pronoun fastened to shafa'atuhum, their intercession, is plural. Al-Qurtubi reports al-Akhfash on the point: al-malak wahid wa ma'nahu jam', the word is one and its meaning is plural. He likens it to 69:47, fa-ma minkum min ahadin 'anhu hajizin, and none of you could have held Us back from him, where the singular ahad, one, is followed by the plural hajizin. He adds a second account under wa qila, it was said: a single angel is mentioned because kam itself points to a plural.",
+            "bn": "বিশেষ্যটি একবচন, মালাক, একজন ফেরেশতা। অথচ শাফাআতুহুম, তাদের সুপারিশ, শব্দে যুক্ত সর্বনামটি বহুবচন। কুরতুবী এ বিষয়ে আখফাশের কথা উদ্ধৃত করেন: আল-মালাকু ওয়াহিদুন ওয়া মা'নাহু জাম', শব্দ এক, অর্থ বহু। তিনি এর তুলনা দেন ৬৯:৪৭ আয়াতের সঙ্গে, ফামা মিনকুম মিন আহাদিন আনহু হাজিযীন, তোমাদের কেউ তাঁকে রক্ষা করতে পারত না। সেখানেও একবচন আহাদ, একজন, এর পরে এসেছে বহুবচন হাজিযীন। তারপর কুরতুবী 'বলা হয়েছে' বলে আরেকটি ব্যাখ্যা যোগ করেন: একজন ফেরেশতার উল্লেখ এসেছে, কারণ কাম শব্দটাই বহুত্ব বোঝায়।"
+          },
+          {
+            "en": "Al-Baghawi gives the same account in his own words. The pronoun in shafa'atuhum is gathered into the plural though malak is singular, he says, because what is meant by wa kam min malak is al-kathra, multitude, and he too cites 69:47. With at-Tabari's kathir min mala'ikat Allah, grammar and paraphrase agree: a great host is named, and the same is said of each member of it.",
+            "bn": "বাগাভীও একই কথা বলেন নিজের ভাষায়। মালাক একবচন হলেও শাফাআতুহুম-এর সর্বনাম বহুবচন হয়েছে, কারণ ওয়া কাম মিম মালাক বলে উদ্দেশ্য আল-কাসরা, অর্থাৎ সংখ্যার আধিক্য। তিনিও ৬৯:৪৭ আয়াতের উদাহরণ দেন। তাবারীর 'আল্লাহর অনেক ফেরেশতা' কথাটার সঙ্গে মিলিয়ে পড়লে ব্যাকরণ আর ব্যাখ্যা একই দিকে যায়। আয়াতটি এক বিশাল বাহিনীর কথা বলছে, আর তাদের প্রত্যেকের বেলায় একই কথা খাটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "High Rank, No Say",
+          "bn": "উঁচু মর্যাদা, নিজের এখতিয়ার নেই"
+        },
+        "p": [
+          {
+            "en": "The commentaries state the angels' rank before reading the negation. The Muyassar adds ma'a 'uluwwi manzilatihim, despite their lofty station. Al-Qurtubi says the angels, ma'a kathrati 'ibadatiha wa karamatihim 'ala Allah, with all their worship and their honour with Allah, intercede for none but those for whom He permits it. As-Sa'di glosses min malak as min al-mala'ika al-muqarrabin wa kiram al-mala'ika, of the angels brought near and the noble among the angels, and Ibn Kathir likewise speaks of al-mala'ika al-muqarrabin. The verse's force depends on that height: the higher the rank, the sharper the limit.",
+            "bn": "না-বাচক কথাটা পড়ার আগে তাফসীরগুলো যত্ন করে ফেরেশতাদের মর্যাদা উল্লেখ করে। মুয়াসসার যোগ করে মাআ উলুওয়ি মানযিলাতিহিম, তাদের উঁচু মর্যাদা সত্ত্বেও। কুরতুবী বলেন, ফেরেশতারা এত ইবাদত আর আল্লাহর কাছে এত সম্মান নিয়েও কেবল তার জন্যই সুপারিশ করে, যার পক্ষে সুপারিশের অনুমতি তিনি দেন। সা'দী মিম মালাক-এর ব্যাখ্যায় বলেন, নৈকট্যপ্রাপ্ত ফেরেশতা আর সম্মানিত ফেরেশতাদের মধ্য থেকে। ইবন কাসীরও বলেন আল-মালাইকাতুল মুকাররাবীন, নৈকট্যপ্রাপ্ত ফেরেশতা। আয়াতের জোর এই উচ্চতার উপরেই দাঁড়িয়ে। মর্যাদা যত উঁচু, সীমারেখাটা তত স্পষ্ট।"
+          },
+          {
+            "en": "Then comes la tughni shafa'atuhum shay'an. At-Tabari glosses the verb as la tanfa': their intercession does not benefit, before Allah, the person they intercede for, in anything. As-Sa'di looks to whoever relied on it: it does not profit man da'aha wa ta'allaqa biha wa rajaha, whoever called on it, clung to it and hoped in it. His opening names the Day: they claimed what they served would benefit them and intercede for them with Allah yawm al-qiyama, the Day of Resurrection. Shay'an, indefinite and under a negation, leaves no part of the benefit standing.",
+            "bn": "এরপর আসে লা তুগনী শাফাআতুহুম শাইআ। তাবারী ক্রিয়াটির ব্যাখ্যা দেন লা তানফা' দিয়ে: যার জন্য তারা সুপারিশ করে, আল্লাহর কাছে তাদের সুপারিশ তার কোনো উপকারে আসে না। সা'দী তাকান সেই মানুষের দিকে, যে এর উপর ভরসা করেছিল। যে একে ডেকেছে, আঁকড়ে ধরেছে আর এর কাছে আশা করেছে, তার কোনো লাভ হয় না। শুরুতেই তিনি দিনটির নাম বলেন: এই পূজারিরা দাবি করত, যাদের তারা উপাসনা করে তারা কিয়ামতের দিন আল্লাহর কাছে তাদের উপকার করবে, তাদের জন্য সুপারিশ করবে। শাইআন শব্দটি অনির্দিষ্ট, না-বাচকের অধীনে। ফলে উপকারের সামান্য অংশও আর টিকে থাকে না।"
+          },
+          {
+            "en": "The negation is not left absolute. Illa min ba'di an ya'dhana Allah: except after Allah gives leave. A reading of the text, not of the commentators: the exception is built on time. Leave comes first and intercession, where there is any, follows it; the verse describes no intercession that moves before His leave. Earlier the surah reached the Lote Tree of the Utmost Boundary at 53:14; here the heavens return, with the host that dwells there and the limit of its power.",
+            "bn": "না-বাচক কথাটা চূড়ান্ত রেখে দেওয়া হয়নি। ইল্লা মিম বা'দি আঁই ইয়া'যানাল্লাহ: তবে আল্লাহ অনুমতি দেওয়ার পরে। এটা তাফসীরকারদের নয়, আয়াতের শব্দ থেকে নেওয়া একটি পাঠ: ব্যতিক্রমটা গড়া হয়েছে সময়ের উপর। আগে অনুমতি, তারপর সুপারিশ, যদি তা হয়। অনুমতির আগে নড়ে ওঠা কোনো সুপারিশের কথা আয়াতে নেই। এর আগে সূরাটি ৫৩:১৪ আয়াতে পৌঁছেছিল শেষসীমার বরই গাছ পর্যন্ত। এখানে আবার আসমানের কথা, এবার সেখানকার বাসিন্দাদের, আর তাদের ক্ষমতার বাইরে কী, সে কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leave for Whom, Pleasure With Whom",
+          "bn": "অনুমতি কার, সন্তুষ্টি কার প্রতি"
+        },
+        "p": [
+          {
+            "en": "The last four words, li-man yasha'u wa yarda, are where the commentaries part. At-Tabari reads the leave as given to the angels themselves: they intercede for someone only after Allah permits them intercession, li-man yasha'u minhum an yashfa'u lahu, for whom He wills among them to intercede for him. He reads yarda the same way: He is pleased for His angels to intercede for that person. His closing paraphrase keeps both on the intercessors' side: My angels' intercession does not benefit anyone they intercede for, except after My leave to them and My pleasure.",
+            "bn": "শেষের চারটি শব্দ, লিমান ইয়াশাউ ওয়া ইয়ারদা, এখানে এসে তাফসীরগুলো আলাদা পথ ধরে। তাবারী অনুমতিটা পড়েন খোদ ফেরেশতাদের প্রতি দেওয়া অনুমতি হিসেবে। আল্লাহ তাদের সুপারিশের অনুমতি দেওয়ার পরেই তারা কারও জন্য সুপারিশ করে, তাদের মধ্যে যাকে তিনি চান তাকে সেই অনুমতি দেন। ইয়ারদা শব্দটাও তিনি একইভাবে পড়েন: যে ফেরেশতারা কারও জন্য সুপারিশ করবে, তাদের সেই সুপারিশে তিনি সন্তুষ্ট হওয়ার পরে। তাঁর সারকথাও দুটোকে সুপারিশকারীর দিকেই রাখে: আমার ফেরেশতাদের সুপারিশ কারও কাজে আসে না, যতক্ষণ না আমি তাদের অনুমতি দিই আর সন্তুষ্ট হই।"
+          },
+          {
+            "en": "As-Sa'di parses the same words into two conditions that must meet: la budda min ijtima' ash-shartayn, idhnuhu ta'ala fi ash-shafa'a wa ridahu 'an al-mashfu' lahu. His leave for the intercession, and His pleasure with the one interceded for. The Muyassar says the same in brief: until Allah gives them leave to intercede, wa yarda 'an al-mashfu' lahu, and is pleased with the one interceded for. On this reading the pleasure falls on a different person from the leave.",
+            "bn": "সা'দী একই শব্দগুলো ভেঙে দুটি শর্ত বের করেন, যা একসঙ্গে পূরণ হতে হবে। এক, সুপারিশের ব্যাপারে আল্লাহর অনুমতি। দুই, যার জন্য সুপারিশ, তার প্রতি তাঁর সন্তুষ্টি। মুয়াসসারও সংক্ষেপে একই কথা বলে: যতক্ষণ না আল্লাহ তাদের সুপারিশের অনুমতি দেন, আর যার জন্য সুপারিশ তার প্রতি সন্তুষ্ট হন। এই পাঠে অনুমতি আর সন্তুষ্টি পড়ে দুই ভিন্ন জনের উপর।"
+          },
+          {
+            "en": "Al-Baghawi reads li-man yasha'u wa yarda as the person interceded for and glosses it ay min ahl at-tawhid, that is, of the people of tawhid. He adds from Ibn 'Abbas: the angels do not intercede except for whoever Allah is pleased with. Al-Qurtubi's sentence also looks to the beneficiary: they intercede only li-man adhina an yushfa'a lahu, for whomever He permits to be interceded for. Ibn Kathir does not parse the clause. So at-Tabari ties the willing and the pleasure to the angels' interceding, and the others turn them towards the person interceded for. This entry names both readings and decides between neither.",
+            "bn": "বাগাভী লিমান ইয়াশাউ ওয়া ইয়ারদা বলতে বোঝেন যার জন্য সুপারিশ করা হবে তাকে, আর ব্যাখ্যা দেন: অর্থাৎ তাওহীদের অনুসারীদের মধ্য থেকে। সঙ্গে তিনি ইবন আব্বাস (রাঃ)-এর কথা আনেন: আল্লাহ যার প্রতি সন্তুষ্ট, কেবল তার জন্যই ফেরেশতারা সুপারিশ করে। কুরতুবীর বাক্যও উপকারভোগীর দিকে তাকায়: তারা কেবল তার জন্যই সুপারিশ করে, যার পক্ষে সুপারিশের অনুমতি তিনি দিয়েছেন। ইবন কাসীর বাক্যটির বিশ্লেষণে যান না। তাহলে তাবারী চাওয়া আর সন্তুষ্টিকে জুড়েছেন ফেরেশতাদের সুপারিশ করার সঙ্গে, আর বাকিরা তা ফিরিয়েছেন যার জন্য সুপারিশ, তার দিকে। এখানে দুটো পাঠই উল্লেখ করা হলো, কোনোটির পক্ষে রায় দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As-Sa'di's Further Step",
+          "bn": "সা'দীর আরেক ধাপ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not stop at the two conditions. He adds a premise: wa min al-ma'lum al-mutaqarrir, it is known and settled, that no deed is accepted except what was khalisan li-wajh Allah, done purely for Allah's sake, its doer following the Shari'a in it. From this he concludes: fa al-mushrikun idhan la nasib lahum min shafa'at ash-shafi'in, so the associators then have no share in the intercession of the intercessors. He closes: wa qad saddu 'ala anfusihim rahmat arham ar-rahimin, they have shut upon themselves the mercy of the Most Merciful of the merciful.",
+            "bn": "সা'দী দুটি শর্তে এসে থেমে যান না। তিনি একটি ভিত্তি যোগ করেন: এ কথা জানা ও প্রতিষ্ঠিত যে, কোনো আমল কবুল হয় না যদি না তা খাঁটিভাবে আল্লাহর সন্তুষ্টির জন্য হয়, আর আমলকারী তাতে শরীয়তের অনুসরণ করে। এ থেকে তাঁর সিদ্ধান্ত: তাহলে মুশরিকদের জন্য সুপারিশকারীদের সুপারিশে কোনো অংশ নেই। শেষে তিনি বলেন: তারা নিজেরাই নিজেদের উপর পরম দয়ালুর রহমতের দরজা বন্ধ করে দিয়েছে।"
+          },
+          {
+            "en": "The step is his own. The verse states a leave and a pleasure. As-Sa'di asks what Allah is pleased with, answers from what he calls settled knowledge about accepted deeds, and draws the consequence for those who associated others with Him. The other commentaries consulted state the rebuke without spelling out this chain. His final image places the closing on the people's own side: the mercy was not withheld from a distance; they shut it on themselves. Wider questions about intercession on the Day are not taken up by any commentary fetched for this verse, and are left aside here.",
+            "bn": "ধাপটা সা'দীর নিজের। আয়াত বলে অনুমতি আর সন্তুষ্টির কথা। সা'দী প্রশ্ন তোলেন, আল্লাহ কিসে সন্তুষ্ট হন। জবাব দেন কবুল আমল সম্পর্কে যাকে তিনি প্রতিষ্ঠিত জ্ঞান বলেন তা থেকে। তারপর যারা আল্লাহর সঙ্গে শরিক করেছে, তাদের বেলায় ফলাফল টানেন। দেখা অন্য তাফসীরগুলো তিরস্কারের কথা বলে, কিন্তু এই শৃঙ্খল খুলে দেখায় না। তাঁর শেষ ছবিটা দরজা বন্ধের দায় রাখে মানুষের নিজের দিকে। রহমত দূর থেকে আটকে রাখা হয়নি, তারা নিজেরাই তা বন্ধ করেছে। কিয়ামতের দিনের সুপারিশ নিয়ে বৃহত্তর প্রশ্নগুলো এ আয়াতের জন্য আনা কোনো তাফসীর তোলেনি, তাই এখানেও সেগুলো বাদ রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Not the Near, Then Who",
+          "bn": "নিকটজনেরাই না পারলে, আর কে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names the verse's purpose outright: innama hadha tawbikh, this is nothing but a rebuke from Allah to 'abadat al-awthan, the worshippers of idols, and the chiefs of Quraysh and others, who used to say ma na'buduhum illa li-yuqarribuna ila Allahi zulfa, we worship them only so that they bring us near to Allah, words reported at 39:3. If My angels who are with Me cannot benefit anyone except after My leave and pleasure, he paraphrases, fa-kayfa bi-shafa'ati man dunahum, then how about the intercession of those beneath them? So He taught them that what they worshipped would not benefit them.",
+            "bn": "আয়াতের উদ্দেশ্য তাবারী সরাসরি বলে দেন: এ তো কেবলই আল্লাহর পক্ষ থেকে তিরস্কার। তিরস্কার মূর্তিপূজারিদের প্রতি, কুরাইশের নেতাদের প্রতি আর অন্যদের প্রতি, যারা বলত: আমরা তো ওদের ইবাদত করি কেবল এজন্য যে ওরা আমাদের আল্লাহর নিকটে পৌঁছে দেবে। এমন লোকদের এই কথাই আল্লাহ ৩৯:৩ আয়াতে উদ্ধৃত করেছেন। তাবারীর ভাষ্যে আল্লাহ যেন বলছেন: আমার কাছে থাকা আমার ফেরেশতারাই যদি আমার অনুমতি ও সন্তুষ্টি ছাড়া কারও উপকার করতে না পারে, তবে তাদের চেয়ে নিচের যারা, তাদের সুপারিশের কী দশা? এভাবে তিনি জানিয়ে দিলেন, তারা যাদের ইবাদত করে তারা তাদের কোনো কাজে আসবে না।"
+          },
+          {
+            "en": "The others word the target differently. Al-Qurtubi calls the verse a tawbikh to whoever worshipped the angels and the idols and claimed this would bring him near to Allah. Al-Baghawi reads the angels as those whom these disbelievers worship and whose intercession they hope for. As-Sa'di has Allah munkiran, disapproving, of whoever worshipped angels or others besides Him. At-Tabari puts the idols at the centre and reasons from the angels down to them; al-Qurtubi, al-Baghawi and as-Sa'di place the angels themselves among the worshipped. Both lines arrive at the same verdict.",
+            "bn": "বাকিরা লক্ষ্যটা বলেন সামান্য ভিন্ন ভাষায়। কুরতুবী আয়াতটিকে বলেন তিরস্কার, তাদের প্রতি যারা ফেরেশতা ও মূর্তির ইবাদত করত আর ভাবত এতে আল্লাহর নৈকট্য মিলবে। বাগাভী ফেরেশতাদের বোঝেন এভাবে: এই কাফিররা যাদের ইবাদত করে আর যাদের সুপারিশের আশা রাখে। সা'দী শুরু করেন এভাবে যে, আল্লাহ তাদের নিন্দা করছেন, যারা তাঁকে ছেড়ে ফেরেশতা বা অন্য কারও ইবাদত করেছে। তাবারী মূর্তিগুলোকে কেন্দ্রে রেখে ফেরেশতাদের থেকে নিচে নেমে যুক্তি দেন। আর কুরতুবী, বাগাভী ও সা'দী ফেরেশতাদেরই উপাস্যদের মধ্যে গণ্য করেন। দুই পথই পৌঁছায় একই রায়ে।"
+          },
+          {
+            "en": "Ibn Kathir sets the verse beside two others: 2:255, man dha alladhi yashfa'u 'indahu illa bi-idhnih, who is it that can intercede with Him except by His leave, and 34:23, wa la tanfa'u ash-shafa'atu 'indahu illa li-man adhina lah, intercession with Him does not benefit except for whomever He permits. Then he presses the argument: if this is so for the angels brought near, how can you, ayyuha al-jahilun, O ignorant ones, hope for the intercession of these idols and rivals with Allah, when He never legislated their worship nor permitted it, but forbade it on the tongues of all His messengers and in all His Books?",
+            "bn": "ইবন কাসীর আয়াতটিকে আরও দুটি আয়াতের পাশে রাখেন। ২:২৫৫: কে আছে যে তাঁর অনুমতি ছাড়া তাঁর কাছে সুপারিশ করবে? আর ৩৪:২৩: তাঁর কাছে সুপারিশ কোনো কাজে আসে না, তবে যার জন্য তিনি অনুমতি দেন। তারপর তিনি যুক্তিটা চেপে ধরেন। নৈকট্যপ্রাপ্ত ফেরেশতাদের বেলায়ই যদি এই হয়, তবে হে অজ্ঞের দল, এই মূর্তি আর শরিকদের সুপারিশ তোমরা আল্লাহর কাছে কীভাবে আশা করো? অথচ তিনি এদের ইবাদতের বিধান দেননি, অনুমতিও দেননি। বরং তাঁর সব রাসূলের মুখে তা নিষেধ করেছেন, আর তাঁর সব কিতাবে সেই নিষেধ নাযিল করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where This Entry Stops",
+          "bn": "এ লেখা যেখানে থামে"
+        },
+        "p": [
+          {
+            "en": "The verse rebukes one practice in its own setting: worship given to angels and idols in the hope that they would bring the worshipper near to Allah and speak for him. It describes what the text describes. It licenses nothing against any living person or community, and it hands the reader no verdict to pass on anyone else. This entry keeps to the commentaries' ground and takes no side on who may intercede beyond what they say.",
+            "bn": "আয়াতটি তার নিজের প্রেক্ষাপটে একটি নির্দিষ্ট আচরণকে তিরস্কার করে: ফেরেশতা ও মূর্তির ইবাদত, এই আশায় যে তারা উপাসককে আল্লাহর নিকটে পৌঁছে দেবে আর তার হয়ে কথা বলবে। আয়াত যা বর্ণনা করে, ঠিক ততটুকুই বর্ণনা করে। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না, অন্য কারও উপর রায় দেওয়ার কোনো হাতিয়ারও পাঠকের হাতে তুলে দেয় না। এ লেখা তাফসীরগুলোর সীমার ভেতরেই থাকে। কে সুপারিশ করতে পারবে, সে প্রশ্নে তাদের কথার বাইরে কোনো পক্ষ নেয় না।"
+          },
+          {
+            "en": "Three absences belong here. None of the eight commentaries attaches a hadith to this verse; Ibn Kathir's grouped English section carries narrations, but on the idols and on 53:24, not on these words. Ma'arif al-Qur'an's grouped commentary spends itself on zann in 53:28 and says nothing on 53:26. None gives an occasion of revelation, so the verse's placement is its context. The next verse, 53:27, has its own entry on those who named the angels as females, and 53:28 says that assumption avails nothing against the truth. Later the surah asks at 53:35 whether a man has knowledge of the unseen, so that he sees.",
+            "bn": "এখানে তিনটি অনুপস্থিতির কথা বলা দরকার। আটটি তাফসীরের কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত তাফসীরের যৌথ অংশে কয়েকটি বর্ণনা আছে, তবে সেগুলো মূর্তিগুলো আর ৫৩:২৪ আয়াত নিয়ে, এ আয়াতের শব্দ নিয়ে নয়। মাআরিফুল কুরআনের যৌথ আলোচনা পুরোটা খরচ হয়েছে ৫৩:২৮ আয়াতের যন্ন নিয়ে, ৫৩:২৬ নিয়ে কিছু বলেনি। শানে নুযূলও কেউ দেয়নি, তাই আয়াতের অবস্থানই এর প্রেক্ষাপট। পরের আয়াত ৫৩:২৭, যার আলোচনা আলাদা লেখায় আছে, তাদের কথা বলে যারা ফেরেশতাদের নারীর নামে ডাকত। আর ৫৩:২৮ বলে, সত্যের মোকাবিলায় অনুমান কোনো কাজে আসে না। সামনে ৫৩:৩৫ আয়াতে সূরাটি প্রশ্ন করবে, তার কি অদৃশ্যের জ্ঞান আছে যে সে দেখতে পায়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope Sent to the Right Door",
+          "bn": "আশা পাঠান সঠিক দরজায়"
+        },
+        "p": [
+          {
+            "en": "The verse does not teach contempt for intercession; it teaches its order. Leave comes from Allah, and on the reading of as-Sa'di and the Muyassar, pleasure must rest on the person interceded for. On at-Tabari's reading the willing and the pleasure govern the angels' own act. Either way, nothing moves on its own. On as-Sa'di's account, the road to being among those He is pleased with runs through deeds done purely for Him and in line with the Shari'a. Anyone can walk that road today without waiting on another's word.",
+            "bn": "আয়াতটি সুপারিশকে তুচ্ছ করতে শেখায় না, শেখায় তার ক্রম। অনুমতি আসে আল্লাহর কাছ থেকে। সা'দী ও মুয়াসসারের পাঠে, যার জন্য সুপারিশ তার প্রতি আল্লাহর সন্তুষ্টিও থাকতে হবে। তাবারীর পাঠে চাওয়া আর সন্তুষ্টি নিয়ন্ত্রণ করে ফেরেশতাদের নিজেদের কাজকেই। যেভাবেই পড়ুন, কোনো কিছু নিজে থেকে নড়ে না। সা'দীর ব্যাখ্যায়, আল্লাহ যাদের প্রতি সন্তুষ্ট তাদের দলে ঢোকার পথ হলো এমন আমল, যা খাঁটিভাবে তাঁর জন্য আর শরীয়ত মেনে করা। এই পথে যে কেউ আজই হাঁটতে পারে, আর এর জন্য অন্য কারও কথার অপেক্ষা করতে হয় না।"
+          },
+          {
+            "en": "Few readers bow to stones, but the habit exposed here outlives them. People lean on a family name, a teacher, a position or a powerful friend, half believing it will carry them whatever they do. The verse asks a simple question of all such leaning: does this support move without Allah's leave? If the angels brought near cannot act without it, nothing lower can. The surah had already asked at 53:24 whether man shall have whatever he wishes. Hope placed in Allah, and work done for His pleasure, is this verse's answer.",
+            "bn": "আজ খুব কম পাঠকই পাথরের সামনে মাথা নোয়ান। কিন্তু আয়াত যে অভ্যাসটা ধরিয়ে দেয়, তা পাথরে আটকে থাকে না। মানুষ ভরসা করে বংশের নাম, কোনো উস্তাদ, কোনো পদ বা প্রভাবশালী বন্ধুর উপর, মনে মনে প্রায় বিশ্বাস করে যে যা-ই করুক এরা তাকে পার করে দেবে। এমন প্রতিটি ভরসাকে আয়াত একটা সোজা প্রশ্ন করে: আল্লাহর অনুমতি ছাড়া এ কি এক পা-ও নড়তে পারে? নৈকট্যপ্রাপ্ত ফেরেশতারাই যখন তাঁর অনুমতি ছাড়া পারে না, তখন তাদের চেয়ে নিচের কেউ পারবে না। সূরাটি আগেই ৫৩:২৪ আয়াতে জিজ্ঞেস করেছে, মানুষ কি যা চায় তা-ই পায়? আশা আল্লাহর উপর রাখা আর তাঁর সন্তুষ্টির জন্য আমল করা, এটাই এ আয়াতের জবাব।"
+          }
+        ]
+      }
+    ]
+  },
   "53:27": {
     "sections": [
       {

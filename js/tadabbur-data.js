@@ -38731,6 +38731,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not act as if you could see the unseen: give without fearing a ruin you cannot foresee, and trust no promise about the Hereafter beyond what Allah has told.",
     "lessonBn": "গায়েব দেখতে পান এমন ভাব নিয়ে চলবেন না। যে সর্বনাশ আপনি আগে থেকে দেখতে পান না, তার ভয়ে দান থামাবেন না, আর আখিরাত নিয়ে আল্লাহ যা জানিয়েছেন তার বাইরে কারও প্রতিশ্রুতিতে ভরসা করবেন না।"
+  },
+  "53:26": {
+    "reflectionEn": "The surah has just named the idols of Makkah and the hopes people hung on them. Now it lifts the eye to the heavens: how many angels are there, honoured and near, and their intercession avails nothing at all, except after Allah gives leave to whom He wills and is pleased with. If those in the heavens wait on His leave, what can a stone on earth do? The verse does not erase intercession; it places it wholly in His hand. And it asks me where my own hope is hung. Do I lean on a person, a rank or a connection as if it could carry me without Him? Or do I seek first the pleasure of the One who gives the leave?",
+    "reflectionBn": "এর আগেই সূরাটি মক্কার মূর্তিগুলোর নাম নিয়েছে, আর সেগুলোর উপর মানুষ যে আশা ঝুলিয়ে রেখেছিল তার কথাও বলেছে। এবার দৃষ্টি তুলে নেয় আসমানের দিকে। সেখানে কত ফেরেশতা, সম্মানিত আর নৈকট্যপ্রাপ্ত, অথচ তাদের সুপারিশ কোনোই কাজে আসে না, যতক্ষণ না আল্লাহ যাকে চান ও যার প্রতি সন্তুষ্ট তার জন্য অনুমতি দেন। আসমানের বাসিন্দারাই যদি তাঁর অনুমতির অপেক্ষায় থাকে, তবে মাটির উপর একটা পাথর কী করতে পারে? আয়াতটি সুপারিশকে মুছে দেয় না, পুরোটা তাঁর হাতে সঁপে দেয়। আর আমাকে জিজ্ঞেস করে, আমার নিজের আশা কোথায় ঝোলানো। আমি কি কোনো মানুষ, পদ বা পরিচয়ের উপর এমনভাবে ভর দিই, যেন তাঁকে ছাড়াই তা আমাকে পার করে দেবে? নাকি আগে খুঁজি সেই সত্তার সন্তুষ্টি, অনুমতি যাঁর হাতে?",
+    "pointsEn": [
+      "Whom or what do I quietly count on to speak for me, and have I ever asked whether that support depends on Allah's leave?",
+      "If the angels nearest to Him wait for His permission, why do I act as if a title, a family name or a friend could carry me without it?",
+      "Am I working to be among those He is pleased with, or only hoping that someone else will cover what I have left undone?",
+      "When I ask a person for help, do I remember that the help itself moves only when Allah permits it?",
+      "What hope have I hung on something that cannot answer, and what would it take to bring that hope back to Him?"
+    ],
+    "pointsBn": [
+      "কাকে বা কোন জিনিসকে আমি মনে মনে ধরে রেখেছি যে সে আমার হয়ে কথা বলবে? সেই ভরসা যে আল্লাহর অনুমতির উপর নির্ভর করে, তা কি কখনো ভেবে দেখেছি?",
+      "তাঁর সবচেয়ে কাছের ফেরেশতারাই যদি তাঁর অনুমতির অপেক্ষা করে, তবে আমি কেন এমন ভাব করি যেন কোনো পদবি, বংশের নাম বা বন্ধু তাঁর অনুমতি ছাড়াই আমাকে পার করে দেবে?",
+      "আমি কি তাঁর সন্তুষ্টি পাওয়ার মতো আমল করছি, নাকি শুধু আশা করে বসে আছি যে আমার অসমাপ্ত কাজের দায় অন্য কেউ ঢেকে দেবে?",
+      "কারও কাছে সাহায্য চাইলে আমার কি মনে থাকে যে সেই সাহায্যও আল্লাহর অনুমতি ছাড়া এক পা নড়ে না?",
+      "যা ডাকে সাড়া দিতে পারে না, এমন কিসের উপর আমি আশা ঝুলিয়ে রেখেছি? সেই আশা তাঁর দিকে ফিরিয়ে আনতে আমাকে কী করতে হবে?"
+    ],
+    "lessonEn": "Hang your hope on Allah alone: even the angels nearest Him intercede only by His leave, so seek His pleasure rather than leaning on any other support.",
+    "lessonBn": "আশা রাখুন কেবল আল্লাহর উপর। তাঁর সবচেয়ে কাছের ফেরেশতারাও তাঁর অনুমতি ছাড়া সুপারিশ করতে পারে না, তাই অন্য কোনো ভরসায় হেলান না দিয়ে তাঁর সন্তুষ্টি খুঁজুন।"
   }
 };
 
