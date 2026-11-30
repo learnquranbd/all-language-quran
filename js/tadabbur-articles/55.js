@@ -1043,6 +1043,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words Set on the Water",
+          "bn": "পানির বুকে ছয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-lahu al-jawari al-munsha'atu fi l-bahri ka-l-a'lam: and His are the running ships, raised up in the sea like mountains. The verse is six Arabic words long, and the written text keeps al-jawar without its final ya'. Until now the surah's gifts have mostly been things no one builds: the sun and moon, the sky, grain and fruit, two seas and what comes out of them. Here it sets on the water something people build and steer, and it opens with a possessive: lahu, His.",
+            "bn": "ওয়া লাহুল জাওয়ারিল মুনশাআতু ফিল বাহরি কাল আ'লাম: আর তাঁরই চলমান জাহাজগুলো, যেগুলো সমুদ্রে উঁচু হয়ে থাকে পাহাড়ের মতো। আরবিতে আয়াতটি ছয়টি শব্দের। লিখিত পাঠে আল-জাওয়ার শব্দের শেষের ইয়া নেই। এ পর্যন্ত সূরার নিয়ামতগুলোর বেশিরভাগই এমন, যা কেউ বানায় না: সূর্য ও চাঁদ, আকাশ, শস্য ও ফল, দুই সমুদ্র আর তা থেকে যা বের হয়। এবার সূরাটি পানির উপর এমন জিনিস রাখে, যা মানুষ বানায় আর চালায়। আর শুরুতেই একটি মালিকানার শব্দ: লাহু, তাঁরই।"
+          },
+          {
+            "en": "The verses around it have their own studies. The two seas that meet and the barrier between them are treated at 55:19 and 55:20, and the second of those already quotes as-Sa'di counting a road for ships among the gifts of the salt water. The pearl and coral of 55:22, and the refrain that answers this verse at 55:25, are only pointed to here. Right after that refrain, 55:26 turns to everyone upon the earth perishing, and its study notes that it follows these very ships. This study stays with the ships.",
+            "bn": "আশপাশের আয়াতগুলোর আলাদা আলোচনা আছে। যে দুই সমুদ্র মিলিত হয় আর তাদের মাঝের আড়াল, সে কথা এসেছে ৫৫:১৯ ও ৫৫:২০ আয়াতের আলোচনায়। দ্বিতীয়টিতে সা'দীর কথাও আছে, যিনি লোনা পানির নিয়ামতের মধ্যে জাহাজের চলার পথকে গুনেছেন। ৫৫:২২ আয়াতের মুক্তা ও প্রবাল, আর এ আয়াতের পরে ৫৫:২৫ আয়াতে যে প্রশ্ন ফিরে আসে, এখানে শুধু সেগুলোর দিকে ইঙ্গিত করা হলো। সেই প্রশ্নের ঠিক পরে ৫৫:২৬ আয়াত বলে, পৃথিবীর উপর যা আছে সবই ধ্বংসশীল। তার আলোচনাও লক্ষ করেছে, আয়াতটি আসে এই জাহাজগুলোর পরেই। এ আলোচনা থাকবে শুধু জাহাজ নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named for How They Run",
+          "bn": "চলার গুণে যাদের নাম"
+        },
+        "p": [
+          {
+            "en": "Al-jawar is a plural, and the commentators agree on what it names. At-Tabari explains it as the ships that run in the seas. Al-Qurtubi says simply that it means the ships, and al-Baghawi that it means the great ships. Ma'arif al-Qur'an gives the singular, jariya, and says that ship is one of its meanings and the one used here. The word does not describe the vessel by its timber or its shape. It names it by what it does on the water: it runs.",
+            "bn": "আল-জাওয়ার বহুবচন। শব্দটি কী বোঝায়, তাতে তাফসীরকারেরা একমত। তাবারী ব্যাখ্যা করেন: সমুদ্রে চলমান জাহাজ। কুরতুবী সোজা বলেন, এর অর্থ জাহাজ। বাগাভী বলেন, বড় বড় জাহাজ। মাআরিফুল কুরআন একবচনটি জানায়, জারিয়া, আর বলে যে এর কয়েকটি অর্থের একটি হলো জাহাজ, এখানে সেই অর্থই নেওয়া হয়েছে। শব্দটি জাহাজকে তার কাঠ বা গড়ন দিয়ে চেনায় না। চেনায় পানির উপর তার কাজ দিয়ে: সে চলে।"
+          },
+          {
+            "en": "Al-Qurtubi records a small difference in recitation. Ya'qub reads al-jawari with the ya' sounded when pausing on the word, while the other readers drop it, as the written text does. The later commentators fill in the picture of that running. As-Sa'di describes the ships as cutting through the sea and splitting it by Allah's leave. Al-Muyassar speaks of huge ships that run in the sea carrying what benefits people. Both keep the movement in view, and both tie it to Allah. The ship moves, but the leave to move is His.",
+            "bn": "কুরতুবী পাঠের একটি ছোট পার্থক্য উল্লেখ করেন। শব্দটির উপর থামলে ইয়াকূব ইয়া উচ্চারণ করে পড়েন আল-জাওয়ারী, আর অন্য কারীরা লিখিত পাঠের মতোই ইয়া বাদ দেন। পরের তাফসীরকারেরা এই চলার ছবিটা আরও ভরাট করেন। সা'দী বলেন, জাহাজগুলো আল্লাহর অনুমতিতে সমুদ্র চিরে চিরে এগোয়। মুয়াসসার বলে, বিশাল জাহাজ, যা মানুষের উপকারের জিনিস নিয়ে সমুদ্রে চলে। দুজনেই চলাটাকে চোখের সামনে রাখেন, আর দুজনেই তা জুড়ে দেন আল্লাহর সঙ্গে। জাহাজ চলে ঠিকই, তবে চলার অনুমতি তাঁর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sail Up, Planks Raised",
+          "bn": "পাল তোলা, তক্তার উপর তক্তা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports that the readers differed over al-munsha'at. The general body of readers in Basra and Madina, with some Kufans, read it with a fatha on the shin, meaning the ships whose sails are raised, which are made to come and go. He then gives Mujahid's line with its chains: a ship whose sail has been raised is munsha'a, and when its sail is not raised it is not. Ibn Kathir and al-Qurtubi relay the same words from Mujahid.",
+            "bn": "তাবারী জানান, আল-মুনশাআত শব্দের পাঠে কারীরা ভিন্ন ছিলেন। বসরা ও মদিনার অধিকাংশ কারী এবং কূফার কয়েকজন শীন অক্ষরে যবর দিয়ে পড়েছেন। তখন অর্থ দাঁড়ায়: যে জাহাজগুলোর পাল তোলা, যেগুলোকে আনা-নেওয়া করানো হয়। এরপর তিনি সনদসহ মুজাহিদের কথা আনেন: যে জাহাজের পাল তোলা হয়েছে, সেটা মুনশাআ, আর যার পাল তোলা হয়নি, সেটা মুনশাআ নয়। ইবন কাসীর ও কুরতুবীও মুজাহিদের এই একই কথা উদ্ধৃত করেন।"
+          },
+          {
+            "en": "Al-Baghawi reads the same fatha another way. For him the munsha'at are the raised ones, those whose timbers have been raised one upon another: the ship as a built-up thing, plank laid on plank. Only after this does he bring the sail, under the words it is said. Ma'arif al-Qur'an traces the word to nasha'a, to rise up or be lofty, and takes al-munsha'at to refer to the ships' lofty sails. So the one reading already holds two pictures of height, the sail and the hull.",
+            "bn": "বাগাভী একই যবরের পাঠকে আরেকভাবে বোঝেন। তাঁর মতে মুনশাআত মানে উঁচু করে তোলা জাহাজ, যার কাঠ একটার উপর আরেকটা বসিয়ে উপরে তোলা হয়েছে। অর্থাৎ তক্তার উপর তক্তা জুড়ে গড়ে তোলা জাহাজ। পালের কথা তিনি আনেন এর পরে, 'বলা হয়' কথাটি দিয়ে। মাআরিফুল কুরআন শব্দটিকে নিয়ে যায় নাশাআ ক্রিয়ায়, যার অর্থ উপরে ওঠা বা উঁচু হওয়া, আর বলে আল-মুনশাআত দিয়ে জাহাজের উঁচু পালের কথা বোঝানো হয়েছে। তাহলে একই পাঠের ভেতরে উচ্চতার দুটি ছবি আছে: পাল, আর জাহাজের দেহ।"
+          },
+          {
+            "en": "A third picture comes from Qatada. Ibn Kathir reports him saying that al-munsha'at means the created ones, and al-Qurtubi gives his words as created for running, taken from insha', bringing into being. Al-Baghawi has a related line under it is said: the created, the subjected. Al-Qurtubi adds al-Akhfash's gloss, the ones made to run. In at-Tabari's own chain from Qatada, and again from Ibn Zayd, the whole verse is glossed with a single word, the ships. Three readings of one fatha, then: a raised sail, a hull built up high, a vessel brought into being, and none of these commentators calls the others wrong.",
+            "bn": "তৃতীয় ছবিটি আসে কাতাদা থেকে। ইবন কাসীর তাঁর কথা জানান: আল-মুনশাআত মানে সৃষ্ট জিনিস। কুরতুবী তাঁর কথাটি দেন এভাবে: চলার জন্য সৃষ্ট, শব্দটি ইনশা থেকে নেওয়া, যার অর্থ অস্তিত্বে আনা। বাগাভীও 'বলা হয়' দিয়ে কাছাকাছি একটি মত আনেন: সৃষ্ট ও বশীভূত। কুরতুবী আখফাশের ব্যাখ্যাও যোগ করেন: যেগুলোকে চালানো হয়। তবে তাবারী কাতাদা থেকে নিজের সনদে যা আনেন, এবং ইবন যায়দ থেকেও, তাতে পুরো আয়াতের ব্যাখ্যা একটিমাত্র শব্দ: জাহাজ। তাহলে একই যবরের পাঠে তিনটি ছবি: তোলা পাল, উঁচু করে গড়া দেহ, আর অস্তিত্বে আনা জলযান। এই তাফসীরকারদের কেউ অন্যদের ভুল বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ships That Set Out",
+          "bn": "যে জাহাজ নিজেই যাত্রা ধরে"
+        },
+        "p": [
+          {
+            "en": "The other reading puts a kasra under the shin: al-munshi'at. At-Tabari attributes it to the general body of Kufan readers and explains it as the ships whose course is plain to see, coming forward and turning back. Al-Qurtubi and al-Baghawi name the readers: Hamza, and Abu Bakr from 'Asim, al-Qurtubi adding the words: with a difference in what is reported from him. Al-Qurtubi glosses it as those that set their course going, the act being assigned to the ships by a widening of language. Al-Baghawi has those that began and set out on their voyage.",
+            "bn": "অন্য পাঠে শীনের নিচে যের: আল-মুনশিআত। তাবারী এই পাঠ কূফার অধিকাংশ কারীর বলে উল্লেখ করেন, আর এর ব্যাখ্যা দেন: যে জাহাজগুলোর চলা স্পষ্ট দেখা যায়, যেগুলো এগিয়ে আসে আবার ফিরে যায়। কুরতুবী ও বাগাভী কারীদের নাম বলেন: হামযা, আর আসিম থেকে আবু বকর। কুরতুবী সঙ্গে যোগ করেন: তাঁর থেকে বর্ণনায় ভিন্নতা আছে। তাঁর ব্যাখ্যা: যারা নিজেদের চলা শুরু করে। ভাষার প্রশস্ততায় কাজটিকে জাহাজের উপরই আরোপ করা হয়েছে। বাগাভীর ব্যাখ্যা: যারা যাত্রা আরম্ভ করেছে, পথে নেমেছে।"
+          },
+          {
+            "en": "Ibn Kathir, quoting others, gives the kasra reading as al-badi'at, those that begin. Al-Qurtubi also lists, under it is said, those that raise their sails, and says that whoever reads with a fatha means the ones whose sails are raised. One reading tells what is done to the ship, the other what the ship does. At-Tabari settles the matter for himself: the two are known readings, both sound in meaning and close to each other, and whichever a reciter follows, he is right.",
+            "bn": "ইবন কাসীর অন্যদের বরাতে যেরের পাঠের অর্থ দেন আল-বাদিআত, অর্থাৎ যারা শুরু করে। কুরতুবী 'বলা হয়' দিয়ে আরেকটি অর্থও আনেন: যারা নিজেদের পাল তোলে। আর বলেন, যিনি যবর দিয়ে পড়েন, তাঁর কাছে অর্থ হলো যেগুলোর পাল তুলে দেওয়া হয়েছে। একটি পাঠ বলে জাহাজের সঙ্গে কী করা হয়, অন্যটি বলে জাহাজ নিজে কী করে। তাবারী নিজের দিক থেকে বিষয়টির নিষ্পত্তি করেন: দুটি পাঠই পরিচিত, অর্থে দুটোই সঠিক এবং একে অপরের কাছাকাছি। যে কারী যেটাই পড়ুন, তিনি সঠিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Peak, Then Another",
+          "bn": "এক চূড়া পেরোলে আরেক চূড়া"
+        },
+        "p": [
+          {
+            "en": "Ka-l-a'lam: like the a'lam. At-Tabari says it means like mountains: He likened the ships to mountains, and the Arabs call every tall mountain an 'alam. His witness is a half-line of Jarir's verse: whenever one 'alam is crossed, another 'alam comes into view. Al-Qurtubi gives the same definition, the 'alam being the tall mountain, and quotes the same half-line. In Jarir's picture the peaks rise one after another along a road, and the surah sets that picture on the sea.",
+            "bn": "কাল আ'লাম: আ'লামের মতো। তাবারী বলেন, এর অর্থ পাহাড়ের মতো। আল্লাহ জাহাজকে পাহাড়ের সঙ্গে তুলনা করেছেন, আর আরবরা প্রতিটি উঁচু পাহাড়কে আলাম বলে। এর সাক্ষী হিসেবে তিনি জারীরের কবিতার আধখানা চরণ আনেন: একটি আলাম পেরোলেই চোখে পড়ে আরেকটি আলাম। কুরতুবীও একই সংজ্ঞা দেন, আলাম মানে উঁচু পাহাড়, আর একই আধখানা চরণ উদ্ধৃত করেন। জারীরের ছবিতে পথের ধারে একের পর এক চূড়া মাথা তোলে। সূরাটি সেই ছবি তুলে এনে বসায় সমুদ্রের বুকে।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both put the comparison in one phrase: the ships at sea are like the mountains on land. Ibn Kathir says they are like mountains in their size. As-Sa'di says that from their size and their greatness they are like the a'lam, which are the great mountains. Al-Muyassar sees the height above the hull, the ships raising their masts and sails like mountains. The commentators differ only in where they place the likeness: in the bulk of the vessel or in the height of its rigging.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই তুলনাটা একটি বাক্যে বলেন: সমুদ্রে জাহাজ যেমন, ডাঙায় পাহাড় তেমন। ইবন কাসীর বলেন, আকারে বড় হওয়ায় জাহাজগুলো পাহাড়ের মতো। সা'দী বলেন, বিশালতা আর বিরাটত্বের কারণে এরা আ'লামের মতো, আর আ'লাম মানে বড় বড় পাহাড়। মুয়াসসার উচ্চতাটা দেখে জাহাজের দেহের উপরে: জাহাজগুলো পাহাড়ের মতো মাস্তুল আর পাল উঁচিয়ে রাখে। মিলটা কোথায়, শুধু এতেই তাঁদের পার্থক্য। কারও কাছে তা জাহাজের বিপুল দেহে, কারও কাছে মাস্তুল আর পালের উচ্চতায়।"
+          },
+          {
+            "en": "Al-Qurtubi closes his note by saying that he has already set out its explanation in ash-Shura. There, at 42:32, the same likeness stands as a sign: and among His signs are the ships in the sea like mountains. That verse is only pointed to here. The verse after it, 42:33, which has its own study, warns that if He willed He could still the wind and leave them motionless on the water's back. A mountain does not move, while these mountains run.",
+            "bn": "কুরতুবী তাঁর আলোচনা শেষ করেন এই বলে যে, এর ব্যাখ্যা তিনি সূরা আশ-শূরায় আগেই দিয়েছেন। সেখানে ৪২:৩২ আয়াতে একই তুলনা এসেছে নিদর্শন হিসেবে: তাঁর নিদর্শনের মধ্যে আছে সমুদ্রে চলমান জাহাজ, পাহাড়ের মতো। এখানে শুধু সে আয়াতের দিকে ইঙ্গিত করা হলো। তার পরের আয়াত ৪২:৩৩, যার আলাদা আলোচনা আছে, সতর্ক করে: তিনি চাইলে বাতাস থামিয়ে দিতে পারেন, তখন জাহাজগুলো পানির পিঠে নিশ্চল পড়ে থাকবে। পাহাড় এক জায়গায় দাঁড়িয়ে থাকে, অথচ এই পাহাড়গুলো চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Built by Us, Owned by Him",
+          "bn": "গড়ে মানুষ, মালিক তিনি"
+        },
+        "p": [
+          {
+            "en": "The verse begins with wa-lahu, and to Him, placed before the ships themselves. At-Tabari fills in the pronoun: to the Lord of the two easts and the two wests belong the running ships. That title reaches back to 55:17, which is only pointed to here. Al-Muyassar explains the ownership as the dominion of subjection: to Him, exalted, belongs the subjecting of the huge ships that run in the sea. Either way, the ship belongs to Him who made it serviceable.",
+            "bn": "আয়াতটি শুরু হয় ওয়া লাহু দিয়ে, আর তাঁরই, জাহাজের নাম আসার আগেই। তাবারী সর্বনামটির পরিচয় খুলে বলেন: দুই উদয়াচল ও দুই অস্তাচলের রবেরই এই চলমান জাহাজগুলো। এই পরিচয় ফিরে যায় ৫৫:১৭ আয়াতে, এখানে শুধু তার দিকে ইঙ্গিত করা হলো। মুয়াসসার মালিকানাটা বোঝায় বশীভূত করার মালিকানা হিসেবে: সমুদ্রে চলা বিশাল জাহাজগুলোকে বশে রাখার অধিকার মহান আল্লাহর। যেভাবেই বোঝা হোক, জাহাজ তাঁরই, যিনি তাকে কাজের উপযোগী করে দিয়েছেন।"
+          },
+          {
+            "en": "As-Sa'di holds both hands in view. Allah, he says, subjected the running ships for His servants, ships that human beings build. His verb for their building, yunshi'uha, comes from the same root as the verse's munsha'at. Then he adds that the Keeper of the heavens and the earth has kept them safe, and calls this one of Allah's great favours. The builders are not erased from his account; they are placed. People make the ship, and Allah subjects the sea to it and guards it.",
+            "bn": "সা'দী দুই হাতকেই চোখের সামনে রাখেন। তিনি বলেন, আল্লাহ তাঁর বান্দাদের জন্য চলমান জাহাজগুলোকে বশীভূত করে দিয়েছেন, যে জাহাজ মানুষ নিজেই তৈরি করে। তৈরি করার জন্য তিনি যে ক্রিয়াটি ব্যবহার করেন, ইউনশিউহা, তা আয়াতের মুনশাআত শব্দের একই ধাতু থেকে। এরপর তিনি যোগ করেন, আসমান ও জমিনের রক্ষক এগুলোকে রক্ষা করেছেন, আর একে বলেন আল্লাহর বড় নিয়ামতগুলোর একটি। তাঁর বর্ণনা থেকে নির্মাতারা মুছে যায় না, বরং নিজ জায়গা পায়। জাহাজ বানায় মানুষ, আর আল্লাহ তার জন্য সমুদ্রকে বশ করে দেন, তাকে রক্ষা করেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says the verse describes the wisdom of making the ship and of its running on the surface of the water. The skill to make it is counted among the gifts, alongside the sea that carries it. Other verses take up the same subjection of ships, among them 14:32, 16:14 and 45:12, and 43:13 gives the rider words of praise for Him who subjected this to us. Each has its own study. Here the claim is short: what people make is still His.",
+            "bn": "মাআরিফুল কুরআন বলে, আয়াতটি জাহাজ তৈরি আর পানির উপর তার চলার হিকমতের কথা বলছে। তাহলে যে দক্ষতায় জাহাজ বানানো হয়, সেটাও নিয়ামতের তালিকায় ঢুকে যায়, যে সমুদ্র তাকে বয়ে নেয় তার পাশেই। জাহাজকে বশীভূত করার কথা আরও কয়েকটি আয়াতে এসেছে, যেমন ১৪:৩২, ১৬:১৪ ও ৪৫:১২। আর ৪৩:১৩ আয়াত আরোহীকে শিখিয়ে দেয় সেই পবিত্র সত্তার প্রশংসার কথা, যিনি একে আমাদের বশীভূত করে দিয়েছেন। প্রতিটির আলাদা আলোচনা আছে। এখানে দাবিটা ছোট: মানুষ যা বানায়, তাও তাঁরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cargo From Clime to Clime",
+          "bn": "এক অঞ্চল থেকে আরেক অঞ্চলে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir finds the favour in what the ships hold as well as in their size. They are like mountains in their bulk, he says, and in the trade and earnings they carry from region to region and from clime to clime, which serve people's welfare by bringing them every kind of goods they need. Then he adds: and for this reason He said, so which of the favours of your Lord would you deny? On his reading the refrain at 55:25 answers that cargo.",
+            "bn": "ইবন কাসীর নিয়ামত খোঁজেন জাহাজের আকারে, আবার তার ভেতরে যা আছে তাতেও। তিনি বলেন, বিশালতায় এরা পাহাড়ের মতো, আর এরা ব্যবসার মাল ও উপার্জনের জিনিস বয়ে নেয় এক এলাকা থেকে আরেক এলাকায়, এক অঞ্চল থেকে আরেক অঞ্চলে। এতে মানুষের কল্যাণ, কারণ তাদের দরকারি সব রকম পণ্য এভাবেই তাদের কাছে পৌঁছায়। তারপর তিনি বলেন, এ কারণেই আল্লাহ বলেছেন: অতএব তোমাদের রবের কোন কোন নিয়ামত তোমরা অস্বীকার করবে? তাঁর পাঠে ৫৫:২৫ আয়াতের প্রশ্নটি এই মালপত্রেরই জবাব।"
+          },
+          {
+            "en": "As-Sa'di describes the same traffic: people ride the ships and load them with their belongings, their many kinds of trade and whatever else need and necessity call for. No hadith of the Prophet ﷺ on this verse appears in the commentaries read for it. Ibn Kathir, from Ibn Abi Hatim, and al-Qurtubi more briefly, relay that 'Ali (RA) recited it when a ship came by under sail. The report carries no grading and is mentioned here only.",
+            "bn": "সা'দী একই আনাগোনার কথা বলেন: মানুষ জাহাজে চড়ে, তাতে তোলে নিজেদের মালামাল, নানা রকম ব্যবসার পণ্য, আর প্রয়োজন ও দায়ে পড়ে যা কিছু লাগে। যেসব তাফসীর দেখা হয়েছে, তাতে এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত নেই। ইবন কাসীর ইবন আবী হাতিমের সূত্রে, আর কুরতুবী সংক্ষেপে, জানান যে পাল তোলা একটি জাহাজ পাশ দিয়ে যাওয়ার সময় আলী (রাঃ) এ আয়াত পড়েছিলেন। বর্ণনাটির কোনো মান উল্লেখ নেই; এখানে শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks for What We Make",
+          "bn": "নিজের হাতের কাজেও শুকরিয়া"
+        },
+        "p": [
+          {
+            "en": "The ships the commentators knew were timber and sail, and the verse names them by what they do and by whose they are. It is easy to feel awe at a mountain and to feel only pride at something we built. The surah closes that gap: the thing we build is given the same owner as everything else on its list. Whatever we build, and whatever reaches our homes from far away over water, came by skill, materials and a safe passage, and none of the three began with us. Pleasure in good work is not condemned here; it is simply given its proper owner.",
+            "bn": "তাফসীরকারেরা যে জাহাজ চিনতেন, তা ছিল কাঠ আর পালের। আয়াতটি সেগুলোর নাম নেয় তাদের কাজ দিয়ে, আর বলে দেয় সেগুলো কার। পাহাড় দেখে বিস্ময় জাগা সহজ, আর নিজের বানানো জিনিস দেখে জাগে শুধু অহংকার। সূরাটি এই ফাঁক বন্ধ করে দেয়: মানুষের বানানো জিনিসেরও মালিক তিনিই, যিনি তালিকার বাকি সবকিছুর মালিক। আমরা যা বানাই, আর দূর দেশ থেকে পানি পেরিয়ে আমাদের ঘরে যা আসে, তা এসেছে দক্ষতা, উপকরণ আর নিরাপদ যাত্রার পথ ধরে। এই তিনটির কোনোটাই আমাদের দিয়ে শুরু হয়নি। ভালো কাজের জন্য খুশি হওয়া এখানে নিন্দিত নয়, শুধু তার আসল মালিককে চিনিয়ে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "One way to carry the verse is to let a vessel remind you of it: a boat on a river, a ferry at the ghat, a container on a lorry. Each time, say the refrain to yourself and name the favour. If a ship carried the rice or cloth in your home, it belongs on the list the surah keeps. When you board, the Qur'an has already taught what to say, in 43:13 and in Nuh's words at 11:41: in the name of Allah is its course and its anchorage. And when your own work is praised, remember wa-lahu, and to Him.",
+            "bn": "আয়াতটি সঙ্গে রাখার একটি উপায়: কোনো জলযান চোখে পড়লেই আয়াতটি মনে করা। নদীতে নৌকা, ঘাটে ফেরি, ট্রাকে তোলা কোনো কনটেইনার। প্রতিবার মনে মনে প্রশ্নটি বলুন, আর নিয়ামতটির নাম নিন। আপনার ঘরের চাল বা কাপড় যদি কোনো জাহাজে চড়ে এসে থাকে, তবে সেটাও সূরার এই তালিকায় পড়ে। যানবাহনে ওঠার সময় কী বলতে হবে, কুরআন তা আগেই শিখিয়ে দিয়েছে, ৪৩:১৩ আয়াতে, আর ১১:৪১ আয়াতে নূহ (আঃ)-এর কথায়: আল্লাহর নামেই এর চলা আর এর থামা। আর যখন আপনার নিজের কাজের প্রশংসা হয়, মনে করুন ওয়া লাহু, আর তাঁরই।"
+          }
+        ]
+      }
+    ]
+  },
   "55:26-27": {
     "sections": [
       {

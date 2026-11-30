@@ -38911,6 +38911,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for the fruit He placed in the earth, the pleasures as well as the necessities, and notice the care with which He wraps what He gives.",
     "lessonBn": "যমীনে আল্লাহ যে ফল রেখেছেন, প্রয়োজনের হোক বা আনন্দের, সবকিছুর জন্য তাঁর শুকরিয়া আদায় করুন, আর খেয়াল করুন কত যত্নে তিনি তাঁর দান মুড়িয়ে দেন।"
+  },
+  "55:24": {
+    "reflectionEn": "A ship comes into view on the open water, raised so high it looks like a mountain standing on land. People cut its timbers, raised its mast and hung its sails, yet the verse opens with a small word: to Him. The ships are His. He made the sea that bears them, and He keeps them safe across it. Much of what reaches my home from far away came over such a crossing. Then the surah asks again: which of your Lord's favours will you deny? It is easy to see Allah's hand in a mountain and to miss it in something people built. What have I made, earned or carried that I quietly count as mine alone?",
+    "reflectionBn": "খোলা দরিয়ায় একটা জাহাজ ভেসে ওঠে, এত উঁচু যেন ডাঙায় দাঁড়ানো কোনো পাহাড়। এর কাঠ কেটেছে মানুষ, মাস্তুল তুলেছে মানুষ, পাল খাটিয়েছে মানুষ। তবু আয়াতটি শুরু হয় ছোট্ট একটি শব্দে: তাঁরই। জাহাজগুলো তাঁর। যে সমুদ্র এদের বুকে করে বয়ে নেয়, তা তিনিই বানিয়েছেন, আর পারাপারের পুরো পথে এদের তিনিই রক্ষা করেন। দূর দেশ থেকে আমার ঘরে যা পৌঁছায়, তার অনেকটাই এসেছে এমন কোনো যাত্রা পেরিয়ে। তারপর সূরাটি আবার সেই প্রশ্ন করে: তোমাদের রবের কোন কোন নিয়ামত তোমরা অস্বীকার করবে? পাহাড়ে আল্লাহর হাত দেখা সহজ, মানুষের বানানো জিনিসে সেটা চোখ এড়িয়ে যায়। যা আমি বানিয়েছি, কামিয়েছি বা বয়ে এনেছি, তার কোনটাকে আমি মনে মনে শুধু নিজের বলে ধরে রেখেছি?",
+    "pointsEn": [
+      "What have I made with my own hands or skill that I still speak of as if it were mine alone?",
+      "When something I need arrives from far away, do I think of the crossing it made and of the One who kept it safe?",
+      "Do I see Allah's favour as readily in the things people build as I do in mountains and seas?",
+      "Which ability has Allah given me, and am I using it to carry some good to people who need it?",
+      "On my next journey, will I set out remembering whose the road and the vessel really are?"
+    ],
+    "pointsBn": [
+      "নিজের হাতে বা নিজের দক্ষতায় এমন কী বানিয়েছি, যার কথা আমি এখনো এমনভাবে বলি যেন তা শুধুই আমার?",
+      "দরকারি কিছু যখন দূর দেশ থেকে এসে পৌঁছায়, তখন কি ভাবি কত পথ পেরিয়ে এল, আর কে তাকে নিরাপদে পৌঁছে দিলেন?",
+      "পাহাড় আর সমুদ্রে আল্লাহর নিয়ামত যত সহজে চোখে পড়ে, মানুষের বানানো জিনিসেও কি তত সহজে পড়ে?",
+      "আল্লাহ আমাকে কোন যোগ্যতা দিয়েছেন? যাদের প্রয়োজন, তাদের কাছে কিছু কল্যাণ পৌঁছে দিতে কি তা কাজে লাগাচ্ছি?",
+      "পরের সফরে বের হওয়ার সময় কি মনে রাখব, পথ আর বাহন আসলে কার?"
+    ],
+    "lessonEn": "Thank Allah for what people build and carry, ships among them, and remember that even what your own hands make belongs to Him.",
+    "lessonBn": "মানুষ যা বানায় আর বয়ে নেয়, জাহাজও তার একটি, সেসবের জন্য আল্লাহর শুকরিয়া আদায় করুন, আর মনে রাখুন, আপনার নিজের হাতে বানানো জিনিসও তাঁরই।"
   }
 };
 
