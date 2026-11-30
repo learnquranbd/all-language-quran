@@ -38531,6 +38531,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Honour a guest as Ibrahim did: bring your best without announcing it, set it within easy reach, and invite gently rather than command.",
     "lessonBn": "ইবরাহীম (আঃ)-এর মতো মেহমানের সম্মান করুন: ঘোষণা না দিয়ে সেরাটা নিয়ে আসুন, হাতের নাগালে রাখুন, আর হুকুম না করে নরম সুরে খেতে বলুন।"
+  },
+  "51:9": {
+    "reflectionEn": "The verse before this one tells the deniers that their talk is at odds with itself. They called the Messenger a sorcerer, then a soothsayer, then a madman, and their verdicts never agreed. Then come four words: turned away from it is whoever is turned away. The same verb stands twice, as if to say that such tangled talk carries off only someone already leaning away. It did not take everyone who heard it. That is a warning for me, not a label for others. Whose voices do I let stand between me and the Qur'an? And when I drift from it, do I blame the noise, or ask what in me was already turning?",
+    "reflectionBn": "আগের আয়াত অস্বীকারকারীদের বলে দেয়, তাদের কথা নিজের সঙ্গেই মেলে না। রাসূলকে তারা একবার বলেছে জাদুকর, একবার গণক, আবার পাগল। কোনো রায়ই অন্যটার সঙ্গে খাপ খায়নি। তারপর আসে চারটি শব্দ: তা থেকে ফিরিয়ে নেওয়া হয় তাকেই, যাকে ফিরিয়ে নেওয়া হয়েছে। একই ক্রিয়া দুবার। যেন বলা হচ্ছে, এমন জট পাকানো কথা কেবল তাকেই ভাসিয়ে নেয়, যে আগে থেকেই সরে যাচ্ছিল। যারা শুনেছে, তাদের সবাইকে নেয়নি। কথাটা আমার জন্য সতর্কবাণী, অন্যদের গায়ে লাগানোর তকমা নয়। কার কার কথাকে আমি আমার আর কুরআনের মাঝখানে দাঁড়াতে দিই? আর কুরআন থেকে দূরে সরে গেলে আমি কি শুধু চারপাশের হট্টগোলকে দোষ দিই, নাকি নিজেকে জিজ্ঞেস করি, আমার ভেতরের কোন অংশ আগে থেকেই মুখ ফেরাচ্ছিল?",
+    "pointsEn": [
+      "Which voices, online or close to me, most often come between me and opening the Qur'an?",
+      "When I hear claims about Islam that contradict one another, do I test them against the Book itself, or take on whichever is loudest?",
+      "Is some part of my heart already turning away, so that certain arguments find it easy to persuade me?",
+      "Have I ever been the voice that put someone off faith with a careless label or a mocking remark?",
+      "How can I ask Allah for steadiness without using this verse to judge the state of anyone else?"
+    ],
+    "pointsBn": [
+      "অনলাইনে বা আশপাশে কার কার কথা আমাকে সবচেয়ে বেশি কুরআন খোলা থেকে আটকে রাখে?",
+      "ইসলাম নিয়ে পরস্পরবিরোধী দাবি শুনলে আমি কি সেগুলো কুরআনের কাছে নিয়ে যাচাই করি, নাকি যার গলা সবচেয়ে চড়া, তারটাই মেনে নিই?",
+      "আমার মনের কোনো কোণ কি আগে থেকেই মুখ ফেরাচ্ছে, যে কারণে কিছু যুক্তি আমাকে এত সহজে টলিয়ে দেয়?",
+      "অবহেলায় দেওয়া কোনো তকমা বা ঠাট্টার কথায় আমি কি কখনো কাউকে ঈমান থেকে দূরে ঠেলে দিয়েছি?",
+      "এ আয়াত দিয়ে অন্য কারও অবস্থার বিচার না করে কীভাবে আমি আল্লাহর কাছে অবিচলতা চাইতে পারি?"
+    ],
+    "lessonEn": "Tangled talk carries off only a heart already leaning away; guard your own turning towards the Qur'an, and never use this verse to judge another person's heart.",
+    "lessonBn": "জট পাকানো কথা কেবল সেই হৃদয়কেই ভাসিয়ে নেয়, যা আগে থেকে সরে যাচ্ছিল। কুরআনের দিকে নিজের মুখ ফেরানোকে আগলে রাখুন, আর এ আয়াত দিয়ে কখনো অন্যের হৃদয়ের বিচার করবেন না।"
   }
 };
 

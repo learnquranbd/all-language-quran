@@ -319,6 +319,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words Completing a Sentence",
+          "bn": "চার শব্দে বাক্যের পূর্ণতা"
+        },
+        "p": [
+          {
+            "en": "Yu'faku 'anhu man ufika: turned away from it is whoever is turned away. The verse has four Arabic words, and two of them are one verb, from the same root and both in the passive. Read on its own, it can sound like a sentence that ends where it began. It is not meant to be read on its own. It completes a statement that opens in 51:7 with an oath by the sky and its pathways, and its subject is the speech described in 51:8.",
+            "bn": "ইউ'ফাকু আনহু মান উফিকা: তা থেকে ফিরিয়ে নেওয়া হয় তাকেই, যাকে ফিরিয়ে নেওয়া হয়েছে। আয়াতে আরবি শব্দ চারটি। তার দুটি আসলে একই ক্রিয়া, একই ধাতু থেকে, দুটোই কর্মবাচ্যে। আলাদা করে পড়লে মনে হতে পারে, বাক্যটা যেখান থেকে শুরু, সেখানেই থেমে গেছে। কিন্তু একে আলাদা করে পড়ার কথা নয়। ৫১:৭ আয়াতে পথ-ভরা আকাশের শপথ দিয়ে যে কথা শুরু হয়েছে, এ আয়াত সেটাকেই পূর্ণ করে। আর এর বিষয় হলো ৫১:৮ আয়াতে বর্ণিত সেই কথাবার্তা।"
+          },
+          {
+            "en": "Verse 51:8 tells the listeners, innakum la-fi qawlin mukhtalif: you are in speech that differs. Al-Muyassar addresses it to the deniers and names its topic: unsettled talk about this Qur'an and about the Messenger ﷺ. Ibn Kathir's English abridgement describes opinions that do not connect or conform to each other, and records Qatada's comment that some of them held the Qur'an to be true while others denied it. Verse 51:9 then says what that talk achieves and whom it carries off.",
+            "bn": "৫১:৮ আয়াত শ্রোতাদের বলে, ইন্নাকুম লাফী কাওলিম মুখতালিফ: তোমরা পরস্পরবিরোধী কথার মধ্যে পড়ে আছ। মুয়াসসার কথাটা অস্বীকারকারীদের উদ্দেশে বলা বলে ধরে, আর বিষয়টাও বলে দেয়: এই কুরআন আর রাসূল ﷺ সম্পর্কে তাদের এলোমেলো কথা। ইবন কাসীরের ইংরেজি সংক্ষেপ এমন মতামতের কথা বলে, যেগুলো একটা আরেকটার সঙ্গে জোড়া লাগে না, মেলেও না। সেখানে কাতাদার মন্তব্যও আছে: তাদের কেউ কুরআনকে সত্য মানত, কেউ অস্বীকার করত। এরপর ৫১:৯ জানায়, এই কথাবার্তা শেষ পর্যন্ত কী করে, আর কাকে ভাসিয়ে নেয়।"
+          },
+          {
+            "en": "The neighbouring verses are studied elsewhere. The certainty of the recompense in 51:6 and the askers of 51:12 have their own articles, while the sky of 51:7 and al-kharrasun of 51:10 are only pointed to here. This article stays with the four words and the three questions the commentators raise about them: what the verb means, what the pronoun in 'anhu refers to, and who it is that does the turning.",
+            "bn": "আশপাশের আয়াতগুলোর আলোচনা অন্য জায়গায়। ৫১:৬ আয়াতে প্রতিদানের নিশ্চয়তা আর ৫১:১২ আয়াতের প্রশ্নকারীদের নিয়ে আলাদা প্রবন্ধ আছে। ৫১:৭ আয়াতের আকাশ আর ৫১:১০ আয়াতের খাররাসূনের দিকে এখানে শুধু ইশারা করা হলো। এ প্রবন্ধ থাকবে ওই চারটি শব্দের সঙ্গে, আর তাফসীরকারেরা এগুলো নিয়ে যে তিনটি প্রশ্ন তোলেন, সেগুলোর সঙ্গে। ক্রিয়াটির মানে কী? আনহু শব্দের সর্বনাম কাকে বোঝায়? আর ফিরিয়ে নেওয়ার কাজটা করে কে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Overturned and Turned Aside",
+          "bn": "উল্টে দেওয়া, ঘুরিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the root first: afakahu ya'fikuhu afkan, meaning he overturned him and turned him away from a thing. He supports it from the Qur'an's own usage, quoting a-ji'tana li-ta'fikana, have you come to us to turn us away, from 46:22. Ma'arif al-Qur'an says the same in English: the word ufik literally denotes to turn away. So the verse does not describe someone who simply drifts. It speaks of being turned, and its verb leaves the one who turns unnamed.",
+            "bn": "কুরতুবী আগে ধাতুটা বুঝিয়ে দেন: আফাকাহু ইয়া'ফিকুহু আফকান, অর্থাৎ তাকে উল্টে দিল, কোনো জিনিস থেকে ঘুরিয়ে দিল। প্রমাণ হিসেবে তিনি কুরআনেরই একটি ব্যবহার আনেন, ৪৬:২২ আয়াত থেকে: আজি'তানা লিতা'ফিকানা, তুমি কি আমাদের ফিরিয়ে দিতে এসেছ? মাআরিফুল কুরআন ইংরেজিতে একই কথা বলে: উফিক শব্দের আক্ষরিক অর্থ ফিরিয়ে দেওয়া। তাই আয়াতটি এমন কারও কথা বলছে না, যে আপনা-আপনি ভেসে সরে যায়। এখানে কাউকে ফিরিয়ে দেওয়া হচ্ছে। আর কে ফেরাচ্ছে, ক্রিয়াটি তার নাম বলে না।"
+          },
+          {
+            "en": "Others offered near synonyms, and al-Qurtubi collects them. Qutrub glossed the verse with deceiving: yukhda'u 'anhu man khudi', deceived away from it is whoever is deceived. Al-Yazidi glossed it with pushing: yudfa'u 'anhu man dufi'. Al-Qurtubi closes the list in a line: the meaning is one, and all of it returns to the sense of turning away. At-Tabari's own paraphrase joins two of these verbs: turned from faith in this Qur'an is whoever is turned, and pushed from it is whoever is pushed.",
+            "bn": "অন্যরা কাছাকাছি অর্থের শব্দ দিয়ে ব্যাখ্যা করেছেন, কুরতুবী সেগুলো এক জায়গায় জড়ো করেন। কুতরুব ব্যাখ্যা করেছেন ধোঁকা দিয়ে: ইউখদা'উ আনহু মান খুদি', তা থেকে ধোঁকায় সরানো হয় তাকেই, যে ধোঁকা খেয়েছে। ইয়াযীদী ব্যাখ্যা করেছেন ঠেলে দেওয়া দিয়ে: ইউদফা'উ আনহু মান দুফি'। তালিকাটা কুরতুবী এক বাক্যে শেষ করেন: অর্থ একটাই, সবই গিয়ে মেলে ফিরিয়ে দেওয়ার অর্থে। তাবারী নিজের ব্যাখ্যায় এর দুটি ক্রিয়া একসঙ্গে আনেন: এই কুরআনের উপর ঈমান থেকে তাকেই ফেরানো হয়, যাকে ফেরানো হয়েছে, আর তা থেকে তাকেই ঠেলে সরানো হয়, যাকে ঠেলে সরানো হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir adds the gloss of Ibn 'Abbas and as-Suddi, which uses a verb of straying instead: yadillu 'anhu man dalla, led astray from it is whoever has strayed. At-Tabari keeps al-Hasan's wording, through Qatada: yusrafu 'anhu man surifa, turned from it is whoever is turned. Each of these glosses keeps the doubled shape of the verse, a verb stated and then restated. What changes from gloss to gloss is the colour of the loss: deception, pushing, straying, or a plain turning aside.",
+            "bn": "ইবন কাসীর যোগ করেন ইবন আব্বাস (রাঃ) ও সুদ্দীর ব্যাখ্যা। সেখানে ক্রিয়াটা পথ হারানোর: ইয়াদিল্লু আনহু মান দাল্লা, তা থেকে বিপথে যায় সে-ই, যে পথ হারিয়েছে। তাবারী কাতাদার সূত্রে হাসান বসরীর কথাটা রেখেছেন: ইউসরাফু আনহু মান সুরিফা, তা থেকে তাকেই ফেরানো হয়, যাকে ফেরানো হয়েছে। প্রতিটি ব্যাখ্যাই আয়াতের দ্বিগুণ গড়নটা ধরে রাখে, এক ক্রিয়া একবার বলা, তারপর আবার বলা। বদলায় শুধু ক্ষতির রং। কোথাও ধোঁকা, কোথাও ঠেলে সরানো, কোথাও পথ হারানো, আবার কোথাও সোজাসুজি মুখ ঘুরিয়ে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mujahid's Other Word",
+          "bn": "মুজাহিদের ভিন্ন শব্দ"
+        },
+        "p": [
+          {
+            "en": "Mujahid is reported with a different word. Ibn Kathir has him say yu'fanu 'anhu man ufina, and al-Qurtubi explains the noun behind it: al-afn is corruption of the mind. On that gloss, the one carried away from the truth is the one whose reasoning has already been spoiled. At-Tabari's chains for the saying show the narrators themselves unsure of the exact word. Ibn 'Amr reported it as yufi or yu'fan, or a word resembling it, while al-Harith said yu'fan without any doubt.",
+            "bn": "মুজাহিদের নামে ভিন্ন একটি শব্দ বর্ণিত হয়েছে। ইবন কাসীরের বর্ণনায় তিনি বলেন: ইউ'ফানু আনহু মান উফিনা। কুরতুবী এর মূল শব্দটা বুঝিয়ে দেন: আল-আফন মানে বুদ্ধির বিকৃতি। এ ব্যাখ্যায় সত্য থেকে তাকেই সরিয়ে নেওয়া হয়, যার বিচারবুদ্ধি আগেই নষ্ট হয়ে গেছে। তাবারীর সনদগুলো দেখায়, বর্ণনাকারীরা নিজেরাই শব্দটা নিয়ে নিশ্চিত ছিলেন না। ইবন আমরের বর্ণনায় আছে ইউফী, বা ইউ'ফান, বা এর কাছাকাছি কোনো শব্দ। আর হারিস কোনো সন্দেহ ছাড়াই বলেছেন ইউ'ফান।"
+          },
+          {
+            "en": "Al-Qurtubi then relays az-Zamakhshari, who said that it was read yu'fanu 'anhu man ufina, and gave it another sense: deprived of it is whoever is deprived. The picture comes from the udder, afana ad-dar', said when milking has drained it dry. This article reports that reading only in the words it reached us in, az-Zamakhshari's 'it was read' as al-Qurtubi relays it. Neither commentator says more here about who read it, so nothing more is claimed about it here.",
+            "bn": "এরপর কুরতুবী যামাখশারীর কথা উদ্ধৃত করেন। যামাখশারী বলেছেন, এটি ইউ'ফানু আনহু মান উফিনা রূপেও পড়া হয়েছে, আর তার অর্থ দিয়েছেন ভিন্ন: তা থেকে তাকেই বঞ্চিত করা হয়, যে বঞ্চিত। ছবিটা নেওয়া গাভীর ওলান থেকে। দোহন করতে করতে ওলান একেবারে শুকিয়ে গেলে বলা হয় আফানাদ দার'। এ প্রবন্ধ পাঠটির কথা বলছে শুধু সেই ভাষায়, যে ভাষায় তা আমাদের কাছে এসেছে: কুরতুবীর উদ্ধৃতিতে যামাখশারীর 'পড়া হয়েছে' কথাটি। কে পড়েছেন, সে বিষয়ে দুজনের কেউই এখানে আর কিছু বলেননি। তাই এখানেও এর বেশি কিছু দাবি করা হচ্ছে না।"
+          },
+          {
+            "en": "Set side by side, the two words sit close. Afaka is to be turned; afana is to be spoiled in mind, or drained like an udder. Mujahid's gloss and az-Zamakhshari's picture both describe a loss inside the person, while afaka describes the movement away. Al-Qurtubi, after listing every gloss, still brings them home to one meaning of turning, so in his presentation they are shades of a single picture rather than rival interpretations that a reader must choose between.",
+            "bn": "পাশাপাশি রাখলে দুটি শব্দ খুব কাছাকাছি। আফাকা মানে ফিরিয়ে দেওয়া। আফানা মানে বুদ্ধি নষ্ট হওয়া, কিংবা ওলানের মতো নিংড়ে খালি হয়ে যাওয়া। মুজাহিদের ব্যাখ্যা আর যামাখশারীর ছবি, দুটোই মানুষের ভেতরের এক ক্ষতির কথা বলে। আর আফাকা বলে সরে যাওয়ার গতির কথা। সব ব্যাখ্যা গুনে দেওয়ার পরও কুরতুবী সবগুলোকে ফিরিয়ে আনেন ফিরিয়ে দেওয়ার একটি অর্থে। তাই তাঁর উপস্থাপনায় এগুলো একই ছবির নানা রং, এমন প্রতিদ্বন্দ্বী ব্যাখ্যা নয় যার একটাকে পাঠককে বেছে নিতেই হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned Away From What?",
+          "bn": "ফেরানো হয় কিসের থেকে?"
+        },
+        "p": [
+          {
+            "en": "The pronoun in 'anhu, from it, needs a referent, and the commentators give two that differ in scope. The first is the Qur'an alone. Qatada, in at-Tabari's chain, said: whoever is turned away from it today, meaning the Book of Allah. At-Tabari's own paraphrase speaks of being turned from faith in this Qur'an. Ibn Kathir records al-Hasan al-Basri as saying: turned away from this Qur'an is whoever denies it.",
+            "bn": "আনহু, অর্থাৎ 'তা থেকে', এই সর্বনাম কাকে বোঝায়? তাফসীরকারেরা দুটি উত্তর দেন, যাদের পরিধি আলাদা। প্রথম উত্তর: শুধু কুরআন। তাবারীর সনদে কাতাদা বলেছেন: আজ যাকে তা থেকে ফেরানো হয়েছে, অর্থাৎ আল্লাহর কিতাব থেকে। তাবারীর নিজের ব্যাখ্যাতেও আছে এই কুরআনের উপর ঈমান থেকে ফিরিয়ে নেওয়ার কথা। ইবন কাসীর হাসান বসরীর কথা উদ্ধৃত করেন: এই কুরআন থেকে তাকেই ফেরানো হয়, যে একে মিথ্যা বলেছে।"
+          },
+          {
+            "en": "The second is the Qur'an together with the Messenger ﷺ. Al-Muyassar reads: turned away from the Qur'an and the Messenger ﷺ is whoever is turned from believing in them both. Al-Qurtubi gives: turned from faith in Muhammad and the Qur'an, and attributes it to al-Hasan and others. Al-Baghawi likewise names faith in Muhammad ﷺ and the Qur'an. Ma'arif al-Qur'an lists this as its first possibility, that the pronoun refers to the Qur'an and the Rasul.",
+            "bn": "দ্বিতীয় উত্তর: কুরআন ও রাসূল ﷺ, দুটো একসঙ্গে। মুয়াসসারের ভাষায়: কুরআন ও রাসূল ﷺ থেকে তাকেই ফেরানো হয়, যাকে এ দুয়ের উপর ঈমান থেকে ফেরানো হয়েছে। কুরতুবী বলেন: মুহাম্মাদ ও কুরআনের উপর ঈমান থেকে ফেরানো। কথাটা তিনি হাসান বসরী ও আরও কয়েকজনের নামে বলেন। বাগাভীও মুহাম্মাদ ﷺ ও কুরআনের উপর ঈমানের কথাই বলেন। মাআরিফুল কুরআন একে প্রথম সম্ভাবনা হিসেবে রাখে: সর্বনামটি কুরআন ও রাসূলকে বোঝায়।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, answers a different question, who the turned ones are, and says simply that the idolaters are turned away from it. Notice too that al-Hasan's name stands behind both wordings: Ibn Kathir quotes him on the Qur'an alone, al-Qurtubi on Muhammad and the Qur'an. The two referents are not far apart, since the differing speech of 51:8 was, in al-Muyassar's words, about the Qur'an and the Messenger together. Still, the texts record the difference, and none of them settles it.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ ভিন্ন এক প্রশ্নের উত্তর দেন: ফেরানো লোকেরা কারা? তাঁর সোজা কথা: মুশরিকদেরই তা থেকে ফেরানো হয়। আরেকটা বিষয়ও খেয়াল করার মতো। দুই ভাষ্যের পেছনেই হাসান বসরীর নাম আছে। ইবন কাসীর তাঁকে উদ্ধৃত করেন শুধু কুরআনের কথায়, কুরতুবী মুহাম্মাদ ও কুরআনের কথায়। দুই উত্তরের দূরত্ব খুব বেশি নয়, কারণ মুয়াসসারের ভাষায় ৫১:৮ আয়াতের বিরোধী কথাবার্তা ছিল কুরআন ও রাসূল, দুটো নিয়েই। তবু গ্রন্থগুলো মতভেদটা লিখে রেখেছে, কেউ তার মীমাংসা করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When 'An Means Because",
+          "bn": "'আন' যখন কারণ বোঝায়"
+        },
+        "p": [
+          {
+            "en": "A third reading changes the grammar. Al-Baghawi reports, as a view introduced with qila, it was said, that 'an here means min ajl, because of. The verse would then say: because of this differing talk, someone is turned away from faith. He describes how that happened. They used to meet a man who wanted to believe and tell him: he is a sorcerer, a soothsayer, a madman, and so they turned him away. Al-Baghawi says this is the meaning of Mujahid's saying.",
+            "bn": "তৃতীয় এক পাঠ ব্যাকরণটাই বদলে দেয়। বাগাভী 'কীলা', অর্থাৎ 'বলা হয়েছে' দিয়ে একটি মত আনেন: এখানে 'আন' মানে মিন আজলি, অর্থাৎ কারণে। তখন আয়াতের অর্থ দাঁড়ায়: এই পরস্পরবিরোধী কথার কারণে কাউকে ঈমান থেকে ফিরিয়ে দেওয়া হয়। কীভাবে, তাও তিনি বলেন। কেউ ঈমান আনতে চাইলে তারা তার সঙ্গে দেখা করে বলত: সে তো জাদুকর, গণক, পাগল। এভাবে তারা তাকে ঈমান থেকে সরিয়ে দিত। বাগাভী বলেন, মুজাহিদের কথার অর্থও এটাই।"
+          },
+          {
+            "en": "Al-Qurtubi has a close relative of this view, also under qila: whoever wanted faith was turned from it by their saying, it is magic, soothsaying and the tales of the ancients. Ma'arif al-Qur'an gives the same idea as its second possibility. There the pronoun refers to the contradictory statement, and the meaning becomes: he who turns away from the truth because of your discordant thoughts is the one deprived of truth. In this reading the talk of 51:8 is not only confused but harmful to others.",
+            "bn": "কুরতুবীর কাছেও এর কাছাকাছি একটি মত আছে, সেটাও 'কীলা' দিয়ে: যে ঈমান চাইত, তাদের এই কথায় তাকে ফিরিয়ে দেওয়া হতো যে, এ তো জাদু, গণকের কথা, আগের লোকদের কিসসা। মাআরিফুল কুরআন একই ভাবনাকে দ্বিতীয় সম্ভাবনা হিসেবে রাখে। সেখানে সর্বনামটি ওই পরস্পরবিরোধী কথাকে বোঝায়। অর্থ দাঁড়ায়: তোমাদের এলোমেলো ধারণার কারণে যে সত্য থেকে মুখ ফেরায়, সে-ই সত্য থেকে বঞ্চিত। এ পাঠে ৫১:৮ আয়াতের কথাবার্তা শুধু বিভ্রান্তই নয়, অন্যদের জন্য ক্ষতিকরও।"
+          },
+          {
+            "en": "Al-Qurtubi records one more view, which runs the sentence the other way: kept away from that differing is whoever Allah protects. Here the pronoun points to the talk itself, and being turned from it is a rescue, not a loss. So the sides stand like this: the Qur'an (Qatada, at-Tabari, al-Hasan in Ibn Kathir); the Qur'an and the Messenger (al-Muyassar, al-Qurtubi, al-Baghawi, Ma'arif); because of the talk (al-Baghawi, al-Qurtubi, Ma'arif); away from the talk (al-Qurtubi). This article leaves them side by side.",
+            "bn": "কুরতুবী আরও একটি মত লিখে রাখেন, যা বাক্যটাকে উল্টো দিকে ঘুরিয়ে দেয়: ওই মতভেদ থেকে তাকেই দূরে রাখা হয়, যাকে আল্লাহ রক্ষা করেন। এখানে সর্বনামটি ওই কথাবার্তাকেই বোঝায়। তা থেকে ফিরিয়ে নেওয়া তখন ক্ষতি নয়, উদ্ধার। তাহলে মতগুলো দাঁড়াল এভাবে। এক, শুধু কুরআন (কাতাদা, তাবারী, ইবন কাসীরের উদ্ধৃতিতে হাসান বসরী)। দুই, কুরআন ও রাসূল (মুয়াসসার, কুরতুবী, বাগাভী, মাআরিফ)। তিন, ওই কথার কারণে (বাগাভী, কুরতুবী, মাআরিফ)। চার, ওই কথা থেকে দূরে (কুরতুবী)। এ প্রবন্ধ এগুলো পাশাপাশিই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deprived, or Turning Away",
+          "bn": "বঞ্চিত, নাকি মুখ ফেরানো"
+        },
+        "p": [
+          {
+            "en": "The passive verb also raises the question of who does the turning, and here the commentators speak in two strands. One stresses deprivation. Al-Baghawi writes: turned from faith in him until he denies it, meaning the one whom Allah deprived of faith in Muhammad ﷺ and the Qur'an. At-Tabari's paraphrase ends on the same note: pushed from it is whoever is pushed, and so he is deprived of it. Ma'arif al-Qur'an says that only the one destined to be deprived of guidance turns away from the Qur'an.",
+            "bn": "কর্মবাচ্যের ক্রিয়া আরেকটি প্রশ্নও তোলে: ফেরায় কে? এখানে তাফসীরকারদের কথায় দুটি ধারা পাওয়া যায়। একটি ধারা জোর দেয় বঞ্চনার উপর। বাগাভী লেখেন: তাঁর উপর ঈমান থেকে তাকে ফেরানো হয়, শেষে সে তাঁকে মিথ্যা বলে। অর্থাৎ সেই ব্যক্তি, যাকে আল্লাহ মুহাম্মাদ ﷺ ও কুরআনের উপর ঈমান থেকে বঞ্চিত করেছেন। তাবারীর ব্যাখ্যাও শেষ হয় একই সুরে: যাকে ঠেলে সরানো হয়েছে, তাকেই তা থেকে সরানো হয়, ফলে সে তা থেকে বঞ্চিত হয়। মাআরিফুল কুরআন বলে, কুরআন থেকে কেবল সে-ই মুখ ফেরায়, যার ভাগ্যে হিদায়াত থেকে বঞ্চনা লেখা হয়েছে।"
+          },
+          {
+            "en": "The other strand looks at what the person himself did. As-Sa'di explains: turned from it is whoever was turned from faith and whose heart turned away from Allah's certain proofs and evidences. Al-Muyassar gives a reason in the same sentence: he was turned from believing in them because he turned aside from Allah's proofs and certain evidences, and so he was not granted success towards good. In both, the person's own turning aside stands at the root of what the verb describes.",
+            "bn": "অন্য ধারাটি তাকায় মানুষটি নিজে কী করেছে তার দিকে। সা'দী ব্যাখ্যা করেন: তা থেকে তাকেই ফেরানো হয়, যাকে ঈমান থেকে ফেরানো হয়েছে, আর যার হৃদয় আল্লাহর অকাট্য দলিল-প্রমাণ থেকে মুখ ফিরিয়ে নিয়েছে। মুয়াসসার একই বাক্যে কারণটাও বলে দেয়: আল্লাহর দলিল আর নিশ্চিত প্রমাণ থেকে সে মুখ ঘুরিয়ে নিয়েছিল, তাই তাকে এ দুয়ের উপর ঈমান থেকে ফেরানো হয়েছে, আর কল্যাণের তাওফীক সে পায়নি। দুই জায়গাতেই ক্রিয়াটি যা বর্ণনা করে, তার গোড়ায় আছে মানুষটির নিজের মুখ ফেরানো।"
+          },
+          {
+            "en": "Ibn Kathir's wording holds both. Such false talk, he says, gains ground only with someone astray in himself; whoever it carries off is ma'fuk and lost, a fool without understanding. He cites 37:161 to 37:163: you and what you worship cannot lead anyone astray, except him who is to burn in Hellfire. The commentators place these strands side by side without a formula, and this article keeps both as they stand, without taking a side on how divine decree and human choice meet.",
+            "bn": "ইবন কাসীরের ভাষায় দুটোই ধরা আছে। তিনি বলেন, এমন বাতিল কথা কেবল তার কাছেই চলে, যে নিজেই পথভ্রষ্ট। সে যাকে ভাসিয়ে নেয়, সে মা'ফূক, পথহারা, বোধহীন নির্বোধ। এর সমর্থনে তিনি ৩৭:১৬১ থেকে ৩৭:১৬৩ আয়াত আনেন: তোমরা আর তোমরা যাদের উপাসনা করো, কাউকে বিপথে নিতে পারবে না, শুধু তাকে ছাড়া যে জাহান্নামে জ্বলবে। তাফসীরকারেরা ধারা দুটিকে পাশাপাশি রাখেন, কোনো সূত্রে বেঁধে দেন না। এ প্রবন্ধও দুটোকে যেমন আছে তেমনই রাখছে। আল্লাহর তাকদীর আর মানুষের ইচ্ছা কীভাবে মেলে, সে প্রশ্নে কোনো পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Talk That Contradicts Itself",
+          "bn": "নিজেকেই খণ্ডন করা কথা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a lesson from the word mukhtalif. The differing of their talk, he says, is evidence of its corruption and falsehood, just as the truth Muhammad ﷺ brought agrees with itself, one part confirming another, with no contradiction or difference in it, and that is evidence that it is from Allah. He then quotes 4:82: had it been from other than Allah, they would have found in it much contradiction. The same quality that exposes the talk vouches for the Book.",
+            "bn": "মুখতালিফ শব্দ থেকে সা'দী একটি শিক্ষা বের করেন। তিনি বলেন, তাদের কথা যে পরস্পরবিরোধী, এটাই তার বিকৃতি আর অসারতার প্রমাণ। ঠিক যেমন মুহাম্মাদ ﷺ যে সত্য নিয়ে এসেছেন, তা নিজের সঙ্গে মেলে, এক অংশ অন্য অংশকে সত্যায়ন করে, তাতে কোনো বৈপরীত্য বা অমিল নেই। আর এটাই প্রমাণ যে তা আল্লাহর কাছ থেকে এসেছে। তারপর তিনি ৪:৮২ উদ্ধৃত করেন: এটি যদি আল্লাহ ছাড়া অন্য কারও কাছ থেকে আসত, তারা এতে অনেক অসঙ্গতি পেত। যে গুণ ওই কথাবার্তার মুখোশ খুলে দেয়, সেই গুণই কিতাবের সত্যতার সাক্ষ্য দেয়।"
+          },
+          {
+            "en": "The lists in the commentaries make his point visible. In al-Baghawi the labels are sorcerer, soothsayer and madman; in al-Qurtubi they are magic, soothsaying and the tales of the ancients. Each label tries to account for the same message, and each pulls a different way. The previous surah, at 50:5, describes the deniers' state in two words, amr marij, a confused affair; that verse can be read beside this one. None of the commentaries consulted here attaches a hadith to 51:9, so this article rests on the tafsir alone.",
+            "bn": "তাফসীরগুলোর তালিকাতেই সা'দীর কথাটা চোখে পড়ে। বাগাভীতে তকমাগুলো হলো জাদুকর, গণক আর পাগল। কুরতুবীতে জাদু, গণকের কথা আর আগের লোকদের কিসসা। প্রতিটি তকমা একই বাণীর ব্যাখ্যা দিতে চায়, আর প্রতিটি টানে আলাদা দিকে। আগের সূরার ৫০:৫ আয়াত অস্বীকারকারীদের অবস্থা দুই শব্দে বলে দেয়: আমরিম মারীজ, এক জট পাকানো ব্যাপার। সে আয়াতটি এর পাশে রেখে পড়া যায়। এখানে দেখা তাফসীরগুলোর কোনোটিই ৫১:৯ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই এ প্রবন্ধ শুধু তাফসীরের উপর দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Turning Is Described",
+          "bn": "কাদের মুখ ফেরানোর বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "The verse speaks about those it addresses. Al-Muyassar calls them the deniers, Ibn Zayd the idolaters, and al-Baghawi describes men who met those wanting to believe and handed them labels. The verse describes them and what their talk did. It is not a verdict on any doubter, questioner or struggling believer today, and it licenses no one to call a living person ma'fuk, turned away. What lies in another person's heart is known to Allah, and the verse gives no reader a view into it.",
+            "bn": "আয়াতটি তাদের কথাই বলছে, যাদের উদ্দেশে বলা হয়েছে। মুয়াসসার তাদের বলে অস্বীকারকারী, ইবন যায়দ বলেন মুশরিক। আর বাগাভী এমন লোকদের বর্ণনা দেন, যারা ঈমান আনতে ইচ্ছুকদের সঙ্গে দেখা করে তাদের হাতে তকমা ধরিয়ে দিত। আয়াতটি তাদের আর তাদের কথার পরিণতির বর্ণনা দেয়, এর বেশি কিছু নয়। আজকের কোনো সংশয়ী, প্রশ্নকারী বা দুর্বল ঈমানের মানুষের উপর এটি কোনো রায় নয়। কোনো জীবিত মানুষকে মা'ফূক, অর্থাৎ ফিরিয়ে দেওয়া লোক বলার অনুমতিও এটি কাউকে দেয় না। অন্যের হৃদয়ে কী আছে, তা আল্লাহ জানেন। এ আয়াত কোনো পাঠককে সেখানে উঁকি দেওয়ার সুযোগ দেয় না।"
+          },
+          {
+            "en": "Read inwardly, each strand becomes a question for the reader himself. Ibn Kathir's point is that false talk takes hold where something has already given way; al-Muyassar and as-Sa'di trace the loss to turning from proofs; al-Qurtubi's last view adds that being kept from the confusion is Allah's protection. So the verse asks the reader to test claims about the Qur'an against the Qur'an, as 4:82 invites, to ask Allah for that protection, and never to be the voice that stands between a seeker and faith.",
+            "bn": "নিজের দিকে তাকিয়ে পড়লে প্রতিটি ধারা পাঠকের নিজের জন্য একটি প্রশ্ন হয়ে দাঁড়ায়। ইবন কাসীরের কথা হলো, বাতিল কথা সেখানেই শিকড় গাড়ে, যেখানে আগেই কিছু ভেঙে গেছে। মুয়াসসার আর সা'দী ক্ষতির উৎস খুঁজে পান দলিল থেকে মুখ ফেরানোয়। কুরতুবীর শেষ মতটি যোগ করে, বিভ্রান্তি থেকে দূরে থাকতে পারাই আল্লাহর হেফাজত। তাই আয়াতটি পাঠককে বলে: কুরআন নিয়ে যে দাবিই শুনুন, ৪:৮২ আয়াতের আহ্বান মেনে কুরআন দিয়েই তা যাচাই করুন। আল্লাহর কাছে সেই হেফাজত চান। আর কখনো এমন কণ্ঠ হবেন না, যা ঈমানের পথে থাকা কারও সামনে দেয়াল হয়ে দাঁড়ায়।"
+          }
+        ]
+      }
+    ]
+  },
   "51:12": {
     "sections": [
       {
