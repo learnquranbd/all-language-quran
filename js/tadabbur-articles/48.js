@@ -1223,6 +1223,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "48:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Wrongs Named First",
+          "bn": "আগে তিনটি অন্যায়ের হিসাব"
+        },
+        "p": [
+          {
+            "en": "Hum alladhina kafaru: they are the ones who disbelieved. The verse follows 48:24, where Allah held each side's hands back from the other, and now it names the side that had given cause. Three wrongs come in a row: they disbelieved, they barred you from al-Masjid al-Haram, and they kept the offering from reaching its place. Ibn Kathir reads the opening pronoun as a limit, they and no others are the disbelievers, and adds of the Mosque that the believers were more entitled to it, and in truth its rightful people.",
+            "bn": "হুমুল্লাযীনা কাফারূ: তারাই তো কুফরী করেছে। আগের আয়াতে, ৪৮:২৪-এ, আল্লাহ দুই পক্ষের হাতকে একে অপরের থেকে থামিয়ে রেখেছিলেন। এবার তিনি বলে দিচ্ছেন, দোষটা ছিল কোন পক্ষের। পরপর তিনটি অন্যায়: তারা কুফরী করেছে, তোমাদের মাসজিদুল হারাম থেকে বাধা দিয়েছে, আর কুরবানীর পশুকে তার জায়গায় পৌঁছতে দেয়নি। ইবন কাসীর শুরুর সর্বনামটিকে সীমা টানা হিসেবে পড়েন: কাফির এরাই, অন্য কেউ নয়। মাসজিদ প্রসঙ্গে তিনি যোগ করেন, এর উপর মু'মিনদের হকই বেশি, আসলে তারাই এর প্রকৃত অধিকারী।"
+          },
+          {
+            "en": "Al-Qurtubi names them as Quraysh, who kept the Prophet ﷺ and his Companions out in the year of al-Hudaybiya after they had entered ihram for 'umra. He then makes a pointed remark: barring pilgrims was nothing they held as religion. Disdain carried them to it, and the zealotry of the Jahiliyya, the very phrase 48:26 will use. So Allah rebuked them, he says, and comforted His Messenger ﷺ with His explanation and His promise. As-Sa'di reads the list as the things that would rouse a fight, and the verse sets them out only to turn at once to why no fight came.",
+            "bn": "কুরতুবী তাদের নাম বলেন: কুরাইশ। হুদায়বিয়ার বছর নবী ﷺ ও সাহাবীরা উমরার ইহরাম বেঁধে আসার পর এরাই তাঁদের ঢুকতে দেয়নি। তারপর কুরতুবী একটি তীক্ষ্ণ কথা বলেন। হাজীদের আটকানোকে তারা নিজেরাও ধর্ম বলে মানত না। তাদের এ কাজে টেনে এনেছিল অহংকার আর জাহিলিয়াতের জিদ। ৪৮:২৬ আয়াত ঠিক এই শব্দটাই ব্যবহার করবে। তাই আল্লাহ তাদের ভর্ৎসনা করেছেন, আর নিজের ব্যাখ্যা ও ওয়াদা দিয়ে রসূল ﷺ-এর মনে প্রশান্তি দিয়েছেন। সা'দীর চোখে তালিকাটা হলো লড়াই উসকে দেওয়ার মতো কারণগুলো। আয়াত সেগুলো সাজিয়ে রাখে কেবল এ কথায় যাওয়ার জন্য যে লড়াই তবু কেন হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Camels Kept Waiting Outside",
+          "bn": "বাইরে আটকে রাখা উট"
+        },
+        "p": [
+          {
+            "en": "Wal-hadya ma'kufan: and the offering, held back. At-Tabari, with Qatada, and al-Baghawi gloss ma'kuf as confined. Al-Qurtubi adds two more glosses, halted, and, from Abu 'Amr ibn al-'Ala', gathered together. Citing al-Jawhari for 'akafahu, he confined it, he notes that i'tikaf in the mosque comes from the same root, since it too is a staying put. The word for a worshipper who stays in the mosque by choice here describes animals kept away from the sanctuary by force, garlanded for worship and left waiting outside.",
+            "bn": "ওয়াল হাদইয়া মা'কূফান: আর কুরবানীর পশু, আটকে রাখা অবস্থায়। তাবারী কাতাদার সূত্রে, আর বাগাভীও, মা'কূফের অর্থ করেন আটক বা বন্দী। কুরতুবী আরও দুটি অর্থ আনেন: থামিয়ে রাখা, আর আবু আমর ইবনুল আলার মতে একত্র করে রাখা। জাওহারীর সূত্রে তিনি বলেন, আকাফাহু মানে তাকে আটকাল। মাসজিদে ই'তিকাফও এসেছে একই ধাতু থেকে, কারণ সেটাও এক জায়গায় নিজেকে আটকে রাখা। যে শব্দে বোঝায় নিজের ইচ্ছায় মাসজিদে পড়ে থাকা ইবাদতকারীকে, সেই শব্দ এখানে বলছে জোর করে হারাম থেকে দূরে রাখা পশুর কথা। ইবাদতের মালা গলায়, অথচ দাঁড়িয়ে আছে বাইরে।"
+          },
+          {
+            "en": "How many were there? At-Tabari, al-Baghawi, al-Qurtubi and Ibn Kathir all give seventy camels. At-Tabari and al-Baghawi carry a report through Ibn Ishaq from az-Zuhri that the people were seven hundred, so each camel stood for ten men, while the same az-Zuhri line through Ma'mar in at-Tabari has a thousand and some hundreds setting out. Al-Qurtubi cites Jabir (RA) from Sahih Muslim, whose wording (1318a) is: We slaughtered with the Messenger of Allah ﷺ in the year of al-Hudaybiya the camel for seven and the cow for seven.",
+            "bn": "পশু কয়টি ছিল? তাবারী, বাগাভী, কুরতুবী ও ইবন কাসীর সবাই বলেন সত্তরটি উট। তাবারী ও বাগাভী ইবন ইসহাকের সূত্রে যুহরী থেকে একটি বর্ণনা আনেন: লোক ছিল সাতশো, তাই প্রতিটি উট ছিল দশজনের পক্ষ থেকে। অথচ তাবারীতেই মা'মারের সূত্রে যুহরীর একই বর্ণনায় রওনা হওয়া লোক ছিল এক হাজার কয়েকশো। কুরতুবী সহীহ মুসলিম থেকে জাবির (রাঃ)-এর কথা আনেন। মুসলিমের (১৩১৮ক) ভাষ্য: হুদায়বিয়ার বছর আমরা আল্লাহর রসূল ﷺ-এর সঙ্গে উট কুরবানী করেছি সাতজনের পক্ষ থেকে, গরু কুরবানী করেছি সাতজনের পক্ষ থেকে।"
+          },
+          {
+            "en": "In a later narration on the same page, Jabir, who was present at al-Hudaybiya, says they slaughtered seventy camels that day, seven sharing in each. So the reports agree on seventy and differ on how many shared, and the verse needs none of these numbers to make its point: the animals were real, marked for worship, and stopped. Muslim does not tie the narration to this verse; al-Qurtubi brings it here. The same pairing of an offering and its place recurs in 2:196, on the pilgrim who is held back.",
+            "bn": "একই পাতায় মুসলিমের পরের এক বর্ণনায় জাবির, যিনি হুদায়বিয়ায় উপস্থিত ছিলেন, বলেন, সেদিন তাঁরা সত্তরটি উট কুরবানী করেছিলেন, প্রতিটিতে সাতজন শরীক ছিলেন। তাহলে সত্তর সংখ্যায় বর্ণনাগুলো একমত, তফাত শুধু এক উটে কতজন শরীক ছিলেন তা নিয়ে। আয়াতের বক্তব্যের জন্য এর কোনো সংখ্যাই জরুরি নয়। পশুগুলো সত্যিই ছিল, ইবাদতের জন্য চিহ্নিত ছিল, আর তাদের থামিয়ে দেওয়া হয়েছিল। ইমাম মুসলিম এই বর্ণনাকে এ আয়াতের সঙ্গে জোড়েননি। কুরতুবী নিজে এটি এখানে এনেছেন। কুরবানীর পশু আর তার জায়গার এই জোড় আবার আসে ২:১৯৬ আয়াতে, যেখানে কথা হজের পথে আটকে পড়া মানুষকে নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Was Its Place?",
+          "bn": "কুরবানীর জায়গা কোথায় ছিল"
+        },
+        "p": [
+          {
+            "en": "An yablugha mahillahu: from reaching its place. Most of the tafsirs read the place as the Haram. At-Tabari says it is the place of its slaughter, which means entering the Haram, the spot where, once it arrives, its slaughter becomes lawful. Al-Baghawi and the Muyassar also name the Haram; as-Sa'di names Makka. Al-Qurtubi gives al-Farra' for the place of slaughter, then ash-Shafi'i for the Haram, and says Abu Hanifa likewise held that a blocked pilgrim's offering has the Haram as its place.",
+            "bn": "আন ইয়াবলুগা মাহিল্লাহু: তার জায়গায় পৌঁছতে। বেশির ভাগ তাফসীরে এই জায়গা মানে হারাম এলাকা। তাবারী বলেন, এ হলো জবাইয়ের জায়গা, অর্থাৎ হারামে ঢোকা। সেখানে পৌঁছলে তবেই পশুটি জবাই করা হালাল হয়। বাগাভী ও মুয়াসসারও হারামের কথাই বলে। সা'দী বলেন মক্কা। কুরতুবী ফাররা থেকে আনেন জবাইয়ের স্থান, তারপর শাফিয়ী থেকে হারাম। তিনি জানান, আবু হানিফাও মনে করতেন, পথে আটকে পড়া হাজীর কুরবানীর জায়গা হারাম।"
+          },
+          {
+            "en": "Then the other side of the record. Al-Qurtubi adds that Allah, by His grace, made that spot a place for the offering, and notes that the scholars differ over the question, referring back to his discussion at 2:196. At-Tabari carries Mujahid saying that in the 'umra when the offering was barred, the Prophet ﷺ slaughtered it in its place, by the tree. And he carries Ibn Zayd saying plainly that al-Hudaybiya lies outside the Haram. None of the files read here settles where the line ran, so the question stays open as the tafsirs leave it.",
+            "bn": "এবার অন্য দিকের কথা। কুরতুবী যোগ করেন, আল্লাহ নিজ অনুগ্রহে ওই জায়গাটিকেই পশুগুলোর জন্য কুরবানীর স্থান বানিয়ে দিয়েছেন। তিনি এটাও বলেন যে প্রশ্নটি নিয়ে আলেমদের মতভেদ আছে, আর এ বিষয়ে ২:১৯৬ আয়াতের আলোচনার দিকে ফিরিয়ে দেন। তাবারী মুজাহিদের কথা আনেন: যে উমরায় কুরবানীর পশু আটকানো হয়েছিল, সেবার নবী ﷺ গাছের কাছে পশুটি তার জায়গাতেই জবাই করেন। আবার ইবন যায়দের স্পষ্ট কথাও তিনি আনেন: হুদায়বিয়া হারামের বাইরে। সীমারেখা ঠিক কোথায় ছিল, এখানে পড়া কোনো তাফসীর তা মীমাংসা করে না। তাই প্রশ্নটি খোলা থাকে, তাফসীরগুলো যেমন রেখেছে।"
+          },
+          {
+            "en": "What is not in doubt is what happened. Ibn 'Umar (RA) says in Sahih al-Bukhari (1812): We set out with the Prophet ﷺ for 'umra, and the disbelievers of Quraysh came between him and the House, so the Messenger of Allah ﷺ slaughtered his camels and shaved his head. Al-Bukhari does not attach it to this verse; al-Qurtubi relays it here. The verse counts the barring as a wrong in itself: worship was ready and on its way, and pride stood in the road.",
+            "bn": "তবে কী ঘটেছিল, তাতে সন্দেহ নেই। সহীহ বুখারীতে (১৮১২) ইবন উমর (রাঃ) বলেন: আমরা নবী ﷺ-এর সঙ্গে উমরা করতে বের হলাম। কুরাইশের কাফিররা তাঁর আর বাইতুল্লাহর মাঝে বাধা হয়ে দাঁড়াল। তখন আল্লাহর রসূল ﷺ তাঁর উটগুলো কুরবানী করলেন এবং মাথা মুণ্ডন করলেন। বুখারী এই বর্ণনাকে এ আয়াতের সঙ্গে জোড়েননি। কুরতুবী এটি এখানে উল্লেখ করেছেন। আয়াতের চোখে বাধা দেওয়াটাই আলাদা এক অন্যায়। ইবাদত প্রস্তুত ছিল, পথেও নেমেছিল, আর অহংকার এসে রাস্তা আটকে দাঁড়াল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believers Nobody Could See",
+          "bn": "যে মু'মিনদের কেউ চিনত না"
+        },
+        "p": [
+          {
+            "en": "Wa-lawla rijalun mu'minuna wa-nisa'un mu'minat: and were it not for believing men and believing women. Ibn Kathir places them among the Makkans, hiding their faith out of fear for themselves from their own people. At-Tabari adds that the idolaters had confined them in Makka, so that they could not come out to join the believers. Al-Qurtubi calls them the oppressed among the believers in Makka, in the midst of the disbelievers, and names some of them: Salama ibn Hisham, 'Ayyash ibn Abi Rabi'a and Abu Jandal ibn Suhayl, and others like them.",
+            "bn": "ওয়া লাওলা রিজালুম মু'মিনূনা ওয়া নিসাউম মু'মিনাত: আর যদি না থাকত মু'মিন পুরুষ ও মু'মিন নারী। ইবন কাসীর বলেন, তারা মক্কাবাসীদের মাঝেই থাকত। নিজের লোকদের ভয়ে তারা ঈমান গোপন রাখত। তাবারী যোগ করেন, মুশরিকরা তাদের মক্কায় আটকে রেখেছিল, তাই তারা বেরিয়ে এসে মু'মিনদের সঙ্গে মিলতে পারছিল না। কুরতুবী তাদের বলেন মক্কার দুর্বল, নিপীড়িত মু'মিন, যারা কাফিরদের ঠিক মাঝখানে ছিল। কয়েকজনের নামও তিনি দেন: সালামা ইবন হিশাম, আইয়াশ ইবন আবী রাবীআ, আবু জানদাল ইবন সুহাইল, আর এদের মতো আরও অনেকে।"
+          },
+          {
+            "en": "Lam ta'lamuhum: whom you did not know. Al-Qurtubi gives two senses: you did not know them by face, or you did not know that they were believers. An tata'uhum: that you would tread on them, which he explains as killing and falling upon them, as Arabs say wati'tu al-qawm, I fell upon the people. Ibn Kathir puts the danger plainly: among them were people you would not recognise in the moment of killing. The army outside could see walls and fighters; it could not see faith.",
+            "bn": "লাম তা'লামূহুম: যাদের তোমরা জানতে না। কুরতুবী দুটি অর্থ দেন। হয় তোমরা তাদের চেহারায় চিনতে না, নয়তো জানতে না যে তারা মু'মিন। আন তাতাঊহুম: যে তোমরা তাদের পায়ে মাড়াবে। কুরতুবী এর ব্যাখ্যা দেন হত্যা করা ও তাদের উপর হামলে পড়া দিয়ে। আরবরা বলে ওয়াতি'তুল কাওম, মানে আমি দলটির উপর হামলে পড়লাম। ইবন কাসীর বিপদটা এক কথায় বলেন: তাদের মধ্যে এমন লোক ছিল, হত্যার মুহূর্তে যাদের তোমরা চিনতে পারতে না। বাইরের বাহিনী দেখতে পাচ্ছিল দেয়াল আর যোদ্ধা। ঈমান তারা দেখতে পাচ্ছিল না।"
+          },
+          {
+            "en": "Who exactly were they? Ibn Kathir relays, from at-Tabarani and from Ibn Abi Hatim, a report from one man who says the verse came down about him and his companions. The man's name varies between the chains, the two chains give different counts of men and women, and Ibn Kathir grades none of it. It is mentioned here as he relays it, and nothing is built on it. The verse itself leaves them unnamed and uncounted, which is part of its point.",
+            "bn": "তারা ঠিক কারা ছিল? ইবন কাসীর তাবারানী ও ইবন আবী হাতিম থেকে এক ব্যক্তির একটি বর্ণনা আনেন। লোকটি বলেন, আয়াতটি নেমেছিল তাঁকে ও তাঁর সঙ্গীদের নিয়ে। বিভিন্ন সূত্রে তাঁর নাম ভিন্ন ভিন্ন এসেছে। দুই সূত্রে পুরুষ ও নারীর সংখ্যাও আলাদা। আর ইবন কাসীর এর কোনো মান নির্ধারণ করেননি। তিনি যেভাবে এনেছেন, এখানে শুধু সেভাবে উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না। আয়াত নিজে তাদের নাম বলেনি, সংখ্যাও গোনেনি। আর সেটাই এর বক্তব্যের একটা অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sin, Shame or Blood-Money?",
+          "bn": "গুনাহ, লজ্জা, না রক্তপণ?"
+        },
+        "p": [
+          {
+            "en": "Fa-tusibakum minhum ma'arratun bi-ghayri 'ilm: and a ma'arra would befall you on their account, unknowingly. At-Tabari says openly that the interpreters differ over the word. Ibn Zayd took it as sin. Ibn Ishaq took it as paying their blood-money, and held that no sin would be counted against them. At-Tabari's own choice is a third: the expiation for killing by mistake, freeing a believing slave or, for one who cannot, fasting two months. His reason is 4:92, which requires expiation without blood-money for a believer from an enemy people.",
+            "bn": "ফাতুসীবাকুম মিনহুম মা'আররাতুম বিগাইরি ইলম: আর না জেনে তাদের কারণে তোমাদের উপর মা'আররা এসে পড়ত। তাবারী খোলাখুলি বলেন, এ শব্দ নিয়ে মুফাসসিরদের মতভেদ আছে। ইবন যায়দ এর অর্থ নিয়েছেন গুনাহ। ইবন ইসহাক নিয়েছেন রক্তপণ আদায় করা। তাঁর মতে এতে তাদের নামে কোনো গুনাহ লেখা হতো না। তাবারীর নিজের পছন্দ তৃতীয় একটি মত: ভুলবশত হত্যার কাফফারা, অর্থাৎ একজন মু'মিন দাস মুক্ত করা, আর যে তা পারে না তার জন্য দুই মাস রোজা। তাঁর দলিল ৪:৯২ আয়াত। শত্রু সম্প্রদায়ের মু'মিনকে ভুলে হত্যা করলে সেখানে রক্তপণ ছাড়া শুধু কাফফারার কথা আছে।"
+          },
+          {
+            "en": "Al-Qurtubi traces ma'arra to 'urr, mange, and gives blame as its first sense: the idolaters would say, they have killed the people of their own religion. Then the others: expiation, from al-Kalbi and Muqatil; sin, from Ibn Zayd; the burden of blood-money, from al-Jawhari and Ibn Ishaq; hardship, from Qutrub; and grief. Ibn Kathir joins sin and penalty, the Muyassar joins sin, disgrace and penalty, and Ma'arif al-Qur'an finds shame the fitting sense here. As-Sa'di reads it as the injury that fighting would bring upon the hidden believers themselves.",
+            "bn": "কুরতুবী মা'আররা শব্দের মূল খোঁজেন উর্র থেকে, যার অর্থ খোসপাঁচড়া। তাঁর প্রথম অর্থ বদনাম: মুশরিকরা বলত, ওরা তো নিজেদের দ্বীনের লোককেই মেরে ফেলেছে। তারপর বাকি মতগুলো। কালবী ও মুকাতিলের মতে কাফফারা, ইবন যায়দের মতে গুনাহ, জাওহারী ও ইবন ইসহাকের মতে রক্তপণের বোঝা, কুতরুবের মতে কষ্ট, আর কারও মতে দুঃখ। ইবন কাসীর গুনাহ আর জরিমানা একসঙ্গে বলেন। মুয়াসসার বলে গুনাহ, বদনাম ও জরিমানা তিনটিই। মাআরিফুল কুরআনের মতে এখানে লজ্জার অর্থই বেশি মানানসই। সা'দী একে পড়েন লড়াইয়ের ফলে লুকিয়ে থাকা মু'মিনদের উপর নেমে আসা আঘাত ও কষ্ট হিসেবে।"
+          },
+          {
+            "en": "Then bi-ghayri 'ilm, unknowingly. Al-Qurtubi hears in it praise of the Companions: their restraint from wrongdoing was such that if they had struck any of these believers, it could only have been without intent. He compares the ant's words about the army of Sulayman (AS) in 27:18, while they perceive not. Ma'arif al-Qur'an adds that the Companions were not infallible as prophets are, yet Allah shielded them from a mistake that would have brought them shame and regret. The weight here falls on the living too.",
+            "bn": "তারপর বিগাইরি ইলম, না জেনে। কুরতুবী এ কথায় সাহাবীদের প্রশংসা শুনতে পান। অন্যায় থেকে তাঁরা এতটাই দূরে থাকতেন যে এ মু'মিনদের কাউকে আঘাত করলেও তা হতো অনিচ্ছায়। তিনি তুলনা টানেন ২৭:১৮ আয়াতে সুলাইমান (আঃ)-এর বাহিনী সম্পর্কে পিঁপড়ার কথার সঙ্গে: অথচ তারা টেরও পাবে না। মাআরিফুল কুরআন যোগ করে, নবীরা যেমন নিষ্পাপ, সাহাবীরা তেমন ছিলেন না। তবু আল্লাহ তাঁদের এমন এক ভুল থেকে বাঁচিয়েছেন, যা তাঁদের জন্য লজ্জা আর আফসোস বয়ে আনত। এখানে ভারটা জীবিতদের উপরও পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had the Two Stood Apart",
+          "bn": "যদি তারা আলাদা হয়ে যেত"
+        },
+        "p": [
+          {
+            "en": "Law tazayyalu: had they been apart. Al-Qurtubi gives distinguished, from al-Qutabi, and scattered, from al-Kalbi. At-Tabari spells it out: had the hidden believers been marked off from the idolaters of Makka and left them, We would have killed those who remained by the sword, or destroyed them with some swift and painful punishment. Ibn Kathir and as-Sa'di both read it as giving the believers the upper hand over them. Then at-Tabari carries Qatada's short line: Allah repels from the disbelievers by means of the believers.",
+            "bn": "লাও তাযাইয়ালূ: যদি তারা আলাদা হয়ে যেত। কুরতুবী কুতাবী থেকে অর্থ দেন পৃথক হয়ে যাওয়া, কালবী থেকে ছড়িয়ে পড়া। তাবারী খুলে বলেন: লুকিয়ে থাকা মু'মিনরা যদি মক্কার মুশরিকদের থেকে আলাদা হয়ে বেরিয়ে যেত, তবে বাকিদের আমি তলোয়ার দিয়ে হত্যা করতাম, অথবা তাৎক্ষণিক কোনো যন্ত্রণাদায়ক শাস্তিতে ধ্বংস করতাম। ইবন কাসীর ও সা'দী দুজনেই এর অর্থ করেন, মু'মিনদের তাদের উপর বিজয়ী করে দেওয়া। তারপর তাবারী কাতাদার ছোট্ট একটি কথা আনেন: আল্লাহ মু'মিনদের উসিলায় কাফিরদের থেকেও বিপদ সরিয়ে রাখেন।"
+          },
+          {
+            "en": "Al-Qurtubi gives that same line under ad-Dahhak's name, and draws from the verse that the disbeliever was spared out of regard for the believer's sanctity, since the one could not be struck without striking the other. He also relays from ad-Dahhak a different reading: believers still in the loins of disbelieving men and the wombs of their women. Ibn al-'Arabi, whom he quotes, calls this weak, since one still in a loin or a womb cannot be trodden on. Al-Qurtubi also relays from 'Ali (RA) a report raising a reading of this kind to the Prophet ﷺ, with no grading; nothing here rests on it.",
+            "bn": "কুরতুবী একই কথা দাহহাকের নামে আনেন। আয়াত থেকে তিনি একটি নীতিও বের করেন: মু'মিনের মর্যাদার খাতিরে কাফিরকেও রেহাই দেওয়া হয়েছিল, কারণ একজনকে আঘাত না করে অন্যজনকে আঘাত করার উপায় ছিল না। দাহহাক থেকে তিনি ভিন্ন আরেকটি ব্যাখ্যাও আনেন: এ মু'মিনরা তখনো কাফির পুরুষদের ঔরসে আর তাদের নারীদের গর্ভে ছিল। কুরতুবী ইবনুল আরাবীর যে কথা উদ্ধৃত করেন, তাতে এ ব্যাখ্যা দুর্বল। কারণ যে এখনো ঔরসে বা গর্ভে আছে, তাকে পায়ে মাড়ানো যায় না। কুরতুবী আলী (রাঃ) থেকে এ ধরনের একটি ব্যাখ্যা নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনাও আনেন, কোনো মান নির্ধারণ ছাড়াই। এখানে তার উপর কিছুই দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Delay That Was Mercy",
+          "bn": "যে দেরিটা ছিল রহমত"
+        },
+        "p": [
+          {
+            "en": "Li-yudkhila Allahu fi rahmatihi man yasha': so that Allah might admit to His mercy whom He wills. At-Tabari supplies what the verse leaves unsaid after were it not: Allah would have permitted you to enter Makka, but He came between you and it, so as to bring into Islam whom He willed of its people before you entered. Al-Baghawi places that entry after the truce. Ibn Kathir says Allah delayed their punishment to bring the believers out from among them, and so that many of them would return to Islam.",
+            "bn": "লিইউদখিলাল্লাহু ফী রাহমাতিহী মাই ইয়াশা: যাতে আল্লাহ যাকে ইচ্ছা তাঁর রহমতে দাখিল করেন। 'যদি না থাকত' বলার পর আয়াত যে কথাটা উহ্য রেখেছে, তাবারী তা পূরণ করে দেন। আল্লাহ তোমাদের মক্কায় ঢোকার অনুমতি দিতেন, কিন্তু তিনি তোমাদের আর মক্কার মাঝে আড়াল হয়ে দাঁড়ালেন, যাতে তোমরা ঢোকার আগেই মক্কাবাসীদের মধ্যে যাকে ইচ্ছা ইসলামে নিয়ে আসেন। বাগাভীর মতে এই প্রবেশ ঘটবে সন্ধির পর। ইবন কাসীর বলেন, আল্লাহ তাদের শাস্তি পিছিয়ে দিলেন, যাতে তাদের মাঝ থেকে মু'মিনদের বের করে আনেন, আর তাদের অনেকে ইসলামে ফিরে আসে।"
+          },
+          {
+            "en": "Al-Qurtubi keeps several readings. In the first, the mercy is for the hidden believers themselves, had they been killed, and he insists it is for the men and the women alike. In the second, Allah withheld permission to fight so that those of Makka destined for Islam would accept it after the truce: and so it was, he says, many accepted it and held to it well. 48:24 has said the hands were held back; 48:26 and 48:27 will speak of calm and of the promised entry. This verse gives the reason in between: the restraint was itself a mercy.",
+            "bn": "কুরতুবী একাধিক ব্যাখ্যা রাখেন। প্রথম ব্যাখ্যায় রহমত ওই লুকানো মু'মিনদের জন্যই, যদি তারা নিহত হতো। তিনি জোর দিয়ে বলেন, এ রহমত পুরুষ আর নারী উভয়ের জন্য সমান। দ্বিতীয় ব্যাখ্যায়, আল্লাহ লড়াইয়ের অনুমতি দেননি, যাতে মক্কার যাদের ভাগ্যে ইসলাম লেখা আছে, তারা সন্ধির পর ইসলাম গ্রহণ করে। কুরতুবী বলেন, হয়েছেও তাই: অনেকে ইসলাম গ্রহণ করেছে এবং তাতে সুন্দরভাবে টিকে থেকেছে। ৪৮:২৪ আয়াত বলেছে হাত থামিয়ে রাখার কথা। ৪৮:২৬ ও ৪৮:২৭ বলবে প্রশান্তি আর ওয়াদা করা প্রবেশের কথা। এ আয়াত মাঝখানে কারণটা জানিয়ে দেয়: সংযমটাই ছিল রহমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Faith We Cannot See",
+          "bn": "যে ঈমান আমাদের চোখে পড়ে না"
+        },
+        "p": [
+          {
+            "en": "This verse describes what its text describes: the Quraysh of that day, who barred the believers and held back their offering. It licenses nothing against any living person or community, and it is no template for any present-day conflict or political cause. Al-Qurtubi goes on to questions of warfare that jurists, Malik among them, argued over in its light, and on which they differed; those belong to fiqh and its specialists, and are left there.",
+            "bn": "এ আয়াত শুধু তা-ই বর্ণনা করে, যা এর ভাষায় আছে: সেদিনের কুরাইশ, যারা মু'মিনদের পথ আটকেছিল আর তাদের কুরবানীর পশু আটকে রেখেছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো সংঘাত বা রাজনৈতিক উদ্দেশ্যের ছাঁচও এটি নয়। কুরতুবী এরপর যুদ্ধ সংক্রান্ত কিছু প্রশ্নে যান, যা নিয়ে ইমাম মালিকসহ ফকীহগণ এ আয়াতের আলোকে আলোচনা করেছেন এবং মতভেদও করেছেন। সেগুলো ফিকহ ও তার বিশেষজ্ঞদের বিষয়, তাই সেখানেই রেখে দেওয়া হলো।"
+          },
+          {
+            "en": "What the verse leaves a reader is closer to home. Every charge against Quraysh was true, and still a few believers no one could see outweighed the whole grievance. When I am sure I have been wronged by a group, I seldom know who stands inside it, or whose faith Allah is quietly protecting there. Holding back for their sake was not weakness; the verse calls it the way into His mercy.",
+            "bn": "আয়াতটি পাঠকের জন্য যা রেখে যায়, তা আরও কাছের কথা। কুরাইশের বিরুদ্ধে প্রতিটি অভিযোগই সত্য ছিল। তবু এমন অল্প কজন মু'মিন, যাদের কেউ চিনত না, পুরো অভিযোগের চেয়ে ভারী হয়ে গেল। কোনো দলের কাছ থেকে অন্যায় পেয়েছি বলে যখন আমি নিশ্চিত, তখন তার ভেতরে কে আছে, আল্লাহ সেখানে কার ঈমান চুপচাপ আগলে রাখছেন, তা আমি খুব কমই জানি। তাদের খাতিরে হাত থামানো দুর্বলতা ছিল না। আয়াত একে বলেছে তাঁর রহমতে প্রবেশের পথ।"
+          }
+        ]
+      }
+    ]
+  },
   "48:29": {
     "sections": [
       {

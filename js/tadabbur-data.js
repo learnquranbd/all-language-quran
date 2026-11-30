@@ -38411,6 +38411,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Faith in Allah and His Messenger is measured by the heart and not by a polished excuse; let your words and your heart agree before the fire this verse names.",
     "lessonBn": "আল্লাহ ও তাঁর রসূলের প্রতি ঈমানের মাপ হয় অন্তর দিয়ে, সাজানো অজুহাত দিয়ে নয়। এ আয়াত যে আগুনের কথা বলে, তার আগেই আপনার মুখ আর অন্তরকে এক করে নিন।"
+  },
+  "48:25": {
+    "reflectionEn": "They came dressed for worship, leading camels marked for sacrifice, and were stopped short of the House. Every wrong the verse lists belongs to the other side: the disbelief, the barring, the animals held back from their place. By any reckoning a fight was owed. Then comes the word that turns it all: were it not for believing men and believing women whom you did not know. A few believers hidden inside Makka, unseen by the army outside, outweighed the whole grievance, and Allah held the hands back so that His mercy could reach whom He willed. I rarely know who stands inside the crowd I am angry with. Whose unseen good has my restraint protected, and whose has my anger trampled?",
+    "reflectionBn": "তারা এসেছিল ইবাদতের পোশাকে, সঙ্গে কুরবানীর জন্য চিহ্ন দেওয়া উট। অথচ ঘরের কাছে পৌঁছানোর আগেই তাদের থামিয়ে দেওয়া হলো। আয়াত যে অন্যায়গুলো গুনে দেখায়, সবই অপর পক্ষের: কুফর, মাসজিদুল হারাম থেকে বাধা, কুরবানীর পশুকে তার জায়গায় পৌঁছতে না দেওয়া। হিসাব করলে লড়াই তো পাওনাই ছিল। তারপর আসে সেই কথা, যা সব হিসাব উল্টে দেয়: যদি না থাকত এমন মু'মিন পুরুষ ও মু'মিন নারী, যাদের তোমরা চিনতে না। মক্কার ভেতরে লুকিয়ে থাকা অল্প কয়েকজন মু'মিন, বাইরের বাহিনী যাদের দেখতেও পায়নি, পুরো অভিযোগের চেয়ে ভারী হয়ে গেল। আল্লাহ দুই পক্ষের হাত থামিয়ে রাখলেন, যেন যাকে ইচ্ছা তাঁর রহমতে দাখিল করতে পারেন। যে দলের উপর আমি রেগে আছি, তার ভেতরে কে দাঁড়িয়ে আছে, তা আমি খুব কমই জানি। আমার সংযম কার অদেখা নেকিকে বাঁচিয়ে দিয়েছে? আর আমার রাগ কার অদেখা নেকিকে পায়ে মাড়িয়েছে?",
+    "pointsEn": [
+      "When I feel wronged by a group, do I remember that there may be people inside it whose faith and goodness I cannot see?",
+      "Which of my grievances is fully justified, yet still better left unanswered for the sake of someone caught in the middle?",
+      "Have I ever counted the harm my anger could do to people I never meant to hurt?",
+      "Can I trust that a delay I resent may be Allah making room for someone to turn to Him?",
+      "Whose hidden faith, in my own family or neighbourhood, might Allah be shielding through my patience?"
+    ],
+    "pointsBn": [
+      "কোনো দলের কাছ থেকে অন্যায় পেলে আমার কি মনে থাকে যে তাদের ভেতরেও এমন মানুষ থাকতে পারে, যাদের ঈমান আর ভালো দিক আমি দেখতে পাই না?",
+      "আমার কোন অভিযোগটা পুরোপুরি ন্যায্য, তবু মাঝখানে আটকে পড়া কারও খাতিরে তার জবাব না দেওয়াই ভালো?",
+      "আমার রাগ এমন মানুষেরও ক্ষতি করতে পারে যাদের আঘাত করার কথা আমি ভাবিওনি, এ হিসাব কি কখনো করেছি?",
+      "যে দেরি আমাকে বিরক্ত করছে, তা হয়তো আল্লাহ কাউকে তাঁর দিকে ফেরার সুযোগ করে দিচ্ছেন, এ ভরসা কি রাখতে পারি?",
+      "আমার পরিবারে বা পাড়ায় কার লুকানো ঈমান হয়তো আল্লাহ আমার ধৈর্যের মাধ্যমে আগলে রাখছেন?"
+    ],
+    "lessonEn": "Even a just grievance can be outweighed by believers you cannot see; Allah's restraint is mercy, so hold back where your blow could fall on the hidden.",
+    "lessonBn": "ন্যায্য অভিযোগও অদেখা মু'মিনদের সামনে হালকা হয়ে যেতে পারে। আল্লাহর সংযম রহমত, তাই যেখানে আঘাত লুকিয়ে থাকা মানুষের উপর পড়তে পারে, সেখানে হাত থামান।"
   }
 };
 
