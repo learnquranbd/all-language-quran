@@ -38951,6 +38951,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the sun's shifting rising and setting points remind you that every season of your year runs under Allah's care, and thank Him for its changes as His gifts.",
     "lessonBn": "সূর্যের উদয় ও অস্তের সরে যাওয়া জায়গাগুলো আপনাকে মনে করিয়ে দিক, আপনার বছরের প্রতিটি ঋতু আল্লাহর তত্ত্বাবধানে চলে। এর প্রতিটি বদলের জন্য তাঁর শোকর আদায় করুন, তাঁরই দান মনে করে।"
+  },
+  "55:33": {
+    "reflectionEn": "Two verses earlier, jinn and humankind are told that Allah will attend to them. Now comes a dare: if you are able to pass beyond the regions of the heavens and the earth, then pass. It is not an invitation. It tells us there is no edge to run to. Whatever we are fleeing, whether death, the reckoning, or only the thought of standing before Him, every border we could reach is still inside His dominion, and nothing gets through except by the authority He gives. Then the surah turns straight back to its question about His favours. Being told this while there is still time to act on it is itself a favour. So where am I still running, and from what?",
+    "reflectionBn": "দুই আয়াত আগে জিন আর মানুষকে জানানো হয়েছে, আল্লাহ শিগগিরই তাদের দিকে মনোযোগ দেবেন। এবার আসে এক চ্যালেঞ্জ: আকাশ আর পৃথিবীর সীমানা পেরিয়ে যেতে পারলে যাও। এটা কোনো আমন্ত্রণ নয়। কথাটার মানে, পালিয়ে যাওয়ার মতো কোনো কিনারা নেই। আমরা যা থেকেই পালাই, মৃত্যু হোক, হিসাব হোক, কিংবা শুধু তাঁর সামনে দাঁড়ানোর ভাবনা, যত দূরের সীমানাতেই পৌঁছাই না কেন, সেটাও তাঁরই রাজত্বের ভেতরে। তাঁর দেওয়া অনুমতি ছাড়া কিছুই সেখান দিয়ে বেরোতে পারে না। এরপরই সূরা ফিরে যায় তাঁর নিয়ামত নিয়ে সেই প্রশ্নে। হাতে সময় থাকতে থাকতে কথাটা জানিয়ে দেওয়া, এটাও তো এক নিয়ামত। তাহলে আমি এখনো কোথায় পালাচ্ছি, আর কীসের থেকে?",
+    "pointsEn": [
+      "What am I quietly hoping to outrun: a duty, a reckoning, or a turning to my Lord that I keep putting off?",
+      "If every border I could ever reach is still within His dominion, what would change in how I spend this week?",
+      "Do I treat what I know as something I own, or as something I have only because Allah made it clear to me?",
+      "When I picture all creation standing together, with rank and wealth counting for nothing, what am I still leaning on?",
+      "Which warning have I heard and filed away, instead of taking it as a mercy sent ahead of the Day?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসকে আমি মনে মনে এড়িয়ে যেতে চাইছি? কোনো দায়িত্ব, কোনো হিসাব, নাকি রবের দিকে ফেরা, যা আমি কেবলই পিছিয়ে দিচ্ছি?",
+      "আমি কোনোদিন যত দূর পৌঁছাতে পারি, সবই যদি তাঁর রাজত্বের ভেতরে হয়, তাহলে এ সপ্তাহটা কাটানোর ধরনে কী বদলাবে?",
+      "যা জানি, তাকে কি নিজের সম্পদ ভাবি, নাকি মনে রাখি যে আল্লাহ স্পষ্ট করে দিয়েছেন বলেই জানতে পেরেছি?",
+      "গোটা সৃষ্টি একসঙ্গে দাঁড়িয়ে আছে, পদমর্যাদা আর টাকাপয়সার কোনো দাম নেই, এ ছবি কল্পনা করলে আমি এখনো কীসের উপর ভর দিয়ে আছি?",
+      "কোন সতর্কবাণী শুনে আমি তুলে রেখে দিয়েছি, অথচ সেটা ছিল সেই দিনের আগেই পাঠানো রহমত?"
+    ],
+    "lessonEn": "No one passes beyond Allah's reach, so stop running from what you owe Him and turn to Him while the warning can still be acted on.",
+    "lessonBn": "আল্লাহর নাগালের বাইরে কেউ যেতে পারে না। তাই তাঁর কাছে যা পাওনা, তা থেকে পালানো বন্ধ করুন, আর সতর্কবাণী কাজে লাগানোর সময় থাকতেই তাঁর দিকে ফিরুন।"
   }
 };
 

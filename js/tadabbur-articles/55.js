@@ -1615,6 +1615,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "Sixteen Words and a Dare",
+          "bn": "ষোলো শব্দের এক চ্যালেঞ্জ"
+        },
+        "p": [
+          {
+            "en": "Ya ma'shar al-jinni wal-insi in istata'tum an tanfudhu min aqtar as-samawati wal-ardi fa-nfudhu, la tanfudhuna illa bi-sultan: O company of jinn and humankind, if you are able to pass beyond the regions of the heavens and the earth, then pass; you will not pass except by authority. The verse is sixteen words in the Arabic. It comes after 55:31, where Allah says He will attend to the two weighty kinds, and after the refrain of 55:32. The refrain returns at once in 55:34, and the warning of 55:35 follows.",
+            "bn": "ইয়া মা'শারাল জিন্নি ওয়াল ইনসি ইনিসতাতা'তুম আন তানফুযূ মিন আকতারিস সামাওয়াতি ওয়াল আরদি ফানফুযূ, লা তানফুযূনা ইল্লা বিসুলতান: হে জিন ও মানুষের দল! আকাশ ও পৃথিবীর সীমানা পেরিয়ে যেতে পারলে পেরিয়ে যাও। সুলতান ছাড়া তোমরা পেরোতে পারবে না। আরবিতে আয়াতটি ষোলো শব্দের। এর আগে আছে ৫৫:৩১, যেখানে আল্লাহ বলেন তিনি দুই ভারী সৃষ্টির দিকে মনোযোগ দেবেন, তারপর ৫৫:৩২-এর ধুয়া। ধুয়াটা আবার ফিরে আসে সঙ্গে সঙ্গে, ৫৫:৩৪-এ। তার পরেই ৫৫:৩৫-এর সতর্কবাণী।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an notices that 55:31 called the pair ath-thaqalan, while this verse spells them out as the company of jinn and humankind. It also offers a reason for naming the jinn first, and offers it with the word presumably: passing beyond the confines of heaven and earth would need great power, and Allah has given the jinn more power than humans in such matters. That suggestion is Ma'arif's alone. The flame and the nuhas belong to the article on 55:35; this one stays with the dare itself.",
+            "bn": "মাআরিফুল কুরআন খেয়াল করেছে, ৫৫:৩১ আয়াতে দুই দলকে বলা হয়েছিল আস-সাকালান, আর এ আয়াতে নাম ধরে ডাকা হয়েছে জিন ও মানুষের দল বলে। জিনের নাম আগে কেন, তারও একটা কারণ সে দেখায়, তবে \"সম্ভবত\" শব্দ জুড়ে দিয়ে। আকাশ আর পৃথিবীর সীমা পেরোতে বিপুল শক্তি লাগবে, আর এ ধরনের ব্যাপারে আল্লাহ জিনকে মানুষের চেয়ে বেশি শক্তি দিয়েছেন। অনুমানটা কেবল মাআরিফের। আগুনের শিখা আর নুহাসের আলোচনা ৫৫:৩৫-এর প্রবন্ধে। এ প্রবন্ধ থাকবে চ্যালেঞ্জটা নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Edges, Exits and Incapacity",
+          "bn": "কিনারা, বেরোনো আর অক্ষমতা"
+        },
+        "p": [
+          {
+            "en": "Tanfudhu is to go through and come out the other side. Al-Baghawi glosses it as to cross and to exit, and aqtar as the sides and edges of the heavens and the earth. At-Tabari says aqtar is the plural of qutr, the edges, and carries Sufyan's gloss on this verse: from its edges. He gives the same gloss for the word in 33:14, wa law dukhilat 'alayhim min aqtariha. The Muyassar's paraphrase adds the motive: escaping through those edges, in flight from Allah's command and His judgement.",
+            "bn": "তানফুযূ মানে ভেদ করে ওপাশে বেরিয়ে যাওয়া। বাগাভী এর ব্যাখ্যা দেন অতিক্রম করা আর বেরিয়ে যাওয়া বলে, আর আকতার মানে আকাশ ও পৃথিবীর পাশ ও কিনারা। তাবারী বলেন, আকতার হলো কুতর শব্দের বহুবচন, অর্থ কিনারা। এ আয়াতে সুফিয়ানের ব্যাখ্যাও তিনি আনেন: এর কিনারাগুলো দিয়ে। ৩৩:১৪ আয়াতে, ওয়া লাও দুখিলাত আলাইহিম মিন আকতারিহা, একই শব্দের একই ব্যাখ্যা দেন তিনি। মুয়াসসার তার সরল বয়ানে উদ্দেশ্যটাও জুড়ে দেয়: আল্লাহর হুকুম আর ফয়সালা থেকে পালিয়ে ওই কিনারাগুলো দিয়ে বেরিয়ে যাওয়া।"
+          },
+          {
+            "en": "Fa-nfudhu, then pass, is a command in form. Al-Qurtubi names its kind: amr ta'jiz, a command that exposes the one addressed as incapable. As-Sa'di frames the whole address the same way. Allah says it to them, in his words, mu'jizan lahum, showing them their inability, and he reads the passing as finding a route by which to leave Allah's dominion and His authority. Ma'arif al-Qur'an calls the proposition hypothetical: its purport is not to show that the passing is possible but to show the utter powerlessness of jinn and humans to achieve it.",
+            "bn": "ফানফুযূ, তবে পেরিয়ে যাও, বাহ্যত একটা আদেশ। কুরতুবী এর ধরনটা চিনিয়ে দেন: আমর তা'জীয, এমন আদেশ যা সম্বোধিতের অক্ষমতা খুলে দেখায়। সা'দীও পুরো সম্বোধনটাকে এভাবেই দেখেন। তাঁর ভাষায় আল্লাহ কথাটা বলেন মু'জিযান লাহুম, তাদের অক্ষমতা তাদের সামনে তুলে ধরে। আর পেরোনো বলতে তিনি বোঝেন এমন পথ খুঁজে পাওয়া, যা দিয়ে আল্লাহর রাজত্ব ও কর্তৃত্বের বাইরে চলে যাওয়া যায়। মাআরিফুল কুরআন বলে, প্রস্তাবটা কাল্পনিক। পেরোনো যে সম্ভব, তা দেখানো এর উদ্দেশ্য নয়। উদ্দেশ্য হলো দেখানো যে জিন ও মানুষ এ কাজে পুরোপুরি অসহায়।"
+          },
+          {
+            "en": "The verse answers its own condition. Before a listener can weigh the offer, its last clause closes it: la tanfudhuna illa bi-sultan, you will not pass except by authority. What sultan means divides the commentators, and is taken up below. The prior question is where and when the dare is spoken. There at-Tabari opens by stating plainly that the people of interpretation differed.",
+            "bn": "আয়াত নিজের শর্তের জবাব নিজেই দিয়ে দেয়। শ্রোতা প্রস্তাবটা ভেবে দেখার আগেই শেষ বাক্যাংশ দরজা বন্ধ করে দেয়: লা তানফুযূনা ইল্লা বিসুলতান, সুলতান ছাড়া তোমরা পেরোতে পারবে না। সুলতান শব্দের মানে নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে, সে আলোচনা পরে আসছে। তার আগের প্রশ্ন, চ্যালেঞ্জটা কোথায় আর কখন বলা হচ্ছে। এখানে তাবারী শুরুতেই সোজাসুজি জানিয়ে দেন, ব্যাখ্যাকারেরা ভিন্ন মত দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Settings in At-Tabari",
+          "bn": "তাবারীর কাছে তিন প্রেক্ষাপট"
+        },
+        "p": [
+          {
+            "en": "On the first view, at-Tabari reports, the meaning is: if you are able to cross the edges of the heavens and the earth, and so put yourselves out of your Lord's power over you, then cross; you will not cross except by a sultan from your Lord. Those who hold it say these words will be spoken to them on the Day of Resurrection. They read the passage as one sequence: We will attend to you, O thaqalan, and then it will be said to them, O company of jinn and humankind.",
+            "bn": "তাবারী জানান, প্রথম মত অনুযায়ী অর্থ হলো: আকাশ ও পৃথিবীর কিনারা পেরিয়ে নিজেদেরকে তোমাদের রবের ক্ষমতার বাইরে নিয়ে যেতে পারলে পেরিয়ে যাও। তোমাদের রবের দেওয়া সুলতান ছাড়া তোমরা পেরোতে পারবে না। এ মতের লোকেরা বলেন, কথাগুলো তাদের বলা হবে কিয়ামতের দিন। পুরো অংশটা তাঁরা পড়েন একটানা: হে দুই ভারী সৃষ্টি, আমি শিগগিরই তোমাদের দিকে মনোযোগ দেব। তারপর তাদের বলা হবে, হে জিন ও মানুষের দল।"
+          },
+          {
+            "en": "He supports it with a report from ad-Dahhak ibn Muzahim. When the Day of Resurrection comes, Allah commands the lowest heaven and it splits open with its inhabitants; its angels descend and surround the earth and all on it. Then come those of the second heaven, and so on to the seventh, rank behind rank, and the final descent brings Hell on its left flank. When the people of the earth see it they bolt, yet at every edge of the earth they find seven rows of angels, and go back to where they were. Ad-Dahhak ties this to 40:32 and 40:33, 89:22 and 89:23, and 69:16 and 69:17.",
+            "bn": "এ মতের পক্ষে তিনি দাহহাক ইবন মুযাহিমের একটি বর্ণনা আনেন। কিয়ামতের দিন এলে আল্লাহ সবচেয়ে নিচের আসমানকে হুকুম দেবেন, আর তা তার বাসিন্দাদের নিয়ে ফেটে যাবে। সেখানকার ফেরেশতারা নেমে এসে পৃথিবী আর তার উপরের সবাইকে ঘিরে ফেলবেন। তারপর দ্বিতীয় আসমানের ফেরেশতারা, এভাবে সপ্তম পর্যন্ত, এক সারির পেছনে আরেক সারি। শেষ অবতরণের বাঁ পাশে থাকবে জাহান্নাম। তা দেখে পৃথিবীর মানুষ দিশেহারা হয়ে ছুটবে, কিন্তু যে কিনারাতেই যাক, সেখানে পাবে ফেরেশতাদের সাতটি সারি। শেষে ফিরে আসবে আগের জায়গায়। দাহহাক এর সঙ্গে জুড়ে দেন ৪০:৩২ ও ৪০:৩৩, ৮৯:২২ ও ৮৯:২৩, আর ৬৯:১৬ ও ৬৯:১৭।"
+          },
+          {
+            "en": "Others, at-Tabari says, read it as: pass beyond, fleeing death, for death will overtake you and flight will not help. A second report from ad-Dahhak says no one can shelter them from death; even had they passed those regions they would still be within Allah's sultan, and He would take them by death. A third group read it as knowledge. Ibn 'Abbas, in the 'Awfi family chain, said: if you are able to know what is in the heavens and the earth, know it; you will not know it except by a sultan, meaning clear evidence from Allah.",
+            "bn": "তাবারী বলেন, অন্যরা পড়েছেন এভাবে: মৃত্যু থেকে পালাতে চাইলে পেরিয়ে যাও, কারণ মৃত্যু তোমাদের ধরে ফেলবেই, পালিয়ে লাভ হবে না। দাহহাকের দ্বিতীয় এক বর্ণনা বলে, মৃত্যু থেকে কেউ তাদের আশ্রয় দিতে পারবে না। ওই সীমানা পেরিয়ে গেলেও তারা থাকত আল্লাহর সুলতানের ভেতরেই, আর তিনি মৃত্যু দিয়ে তাদের ধরতেন। তৃতীয় একটি দল আয়াতটিকে পড়েছেন জ্ঞানের প্রসঙ্গে। আওফী পরিবারের সূত্রে ইবন আব্বাস বলেন: আকাশ ও পৃথিবীতে কী আছে তা জানতে পারলে জেনে নাও। সুলতান ছাড়া তোমরা তা জানতে পারবে না, অর্থাৎ আল্লাহর পক্ষ থেকে স্পষ্ট প্রমাণ ছাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Narrator, Two Worlds",
+          "bn": "এক বর্ণনাকারী, দুই জগৎ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives ad-Dahhak's scene in another transmission, which Ibn al-Mubarak reported through Juwaybir. Here the angels of the split heaven stand on its edges until their Lord commands them, and then descend and surround the earth and those in it; the angels of each heaven in turn form a rank behind the rank before. The people hear Hell's roaring and its drawn breath, and reach no edge without finding rows of angels. At the end of the report al-Qurtubi's text adds a gloss of the last word: the sultan is the excuse, al-'udhr.",
+            "bn": "দাহহাকের এই দৃশ্য কুরতুবী আনেন আরেক সূত্রে, যা ইবনুল মুবারক জুওয়াইবিরের মাধ্যমে বর্ণনা করেছেন। এখানে ফেটে যাওয়া আসমানের ফেরেশতারা তার কিনারায় দাঁড়িয়ে থাকেন, যতক্ষণ না তাঁদের রব হুকুম দেন। তারপর নেমে এসে পৃথিবী আর তার ভেতরের সবাইকে ঘিরে ফেলেন। প্রতিটি আসমানের ফেরেশতারা পালাক্রমে আগের সারির পেছনে নতুন সারি বানান। মানুষ শুনতে পায় জাহান্নামের গর্জন আর তার শ্বাস টানার আওয়াজ। যে কিনারাতেই যায়, ফেরেশতাদের সারি সামনে পড়ে। বর্ণনার শেষে কুরতুবীর পাঠে শেষ শব্দটির একটি ব্যাখ্যা যুক্ত আছে: সুলতান মানে ওজর, আল-উযর।"
+          },
+          {
+            "en": "Then a different picture, which al-Qurtubi says an-Nahhas mentions from ad-Dahhak: while people are in their markets the sky opens, the angels come down, jinn and humans flee, and the angels close round them. Al-Qurtubi comments that on this report the scene is in this world, while on Ibn al-Mubarak's it is in the hereafter. He then adds ad-Dahhak's death reading and Ibn 'Abbas's knowledge reading, and chooses none. So ad-Dahhak's name stands behind three of the settings. The article keeps al-Qurtubi's posture: the readings are reported side by side, and none is settled here.",
+            "bn": "এরপর আরেকটি ছবি, যা কুরতুবীর ভাষ্যমতে নাহহাস দাহহাক থেকে উল্লেখ করেছেন। মানুষ বাজারে কেনাবেচায় ব্যস্ত, এমন সময় আকাশ খুলে যাবে, ফেরেশতারা নেমে আসবেন। জিন আর মানুষ পালাতে চাইবে, আর ফেরেশতারা তাদের চারদিক থেকে ঘিরে ধরবেন। কুরতুবী মন্তব্য করেন, এ বর্ণনা অনুযায়ী ঘটনাটা দুনিয়ায়, আর ইবনুল মুবারকের বর্ণনা অনুযায়ী আখিরাতে। তারপর তিনি দাহহাকের মৃত্যুর ব্যাখ্যা আর ইবন আব্বাসের জ্ঞানের ব্যাখ্যাও আনেন, কোনোটাকে বেছে নেন না। ফলে তিনটি প্রেক্ষাপটের পেছনেই দাহহাকের নাম। এ প্রবন্ধও কুরতুবীর পথ ধরে: মতগুলো পাশাপাশি থাকুক, এখানে কোনোটার মীমাংসা হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ringed at the Place of Gathering",
+          "bn": "হাশরের ময়দানে চারদিক ঘেরা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the verse as: you are not able to flee from Allah's command and His decree; it encompasses you, you cannot free yourselves from His judgement, and wherever you go you are surrounded. This, he says, is at maqam al-mahshar, the place of gathering, with the angels ringing the creatures in seven rows on every side, so that no one is able to go. Illa bi-sultan he reads as: except by Allah's command. He sets beside it 75:10 to 75:12, where man asks on that Day where the escape is and is told there is no refuge, and 10:27.",
+            "bn": "ইবন কাসীর আয়াতটি পড়েন এভাবে: আল্লাহর হুকুম আর তাকদীর থেকে পালানোর সাধ্য তোমাদের নেই। তা তোমাদের ঘিরে আছে। তাঁর ফয়সালা থেকে নিজেদের ছাড়িয়ে নিতে পারবে না, যেখানেই যাও, ঘেরাও হয়ে থাকবে। তিনি বলেন, এটা মাকামুল মাহশারে, হাশরের ময়দানে, যখন ফেরেশতারা প্রতিটি দিক থেকে সাতটি সারিতে সৃষ্টিকুলকে ঘিরে রাখবেন। কেউ সরে যেতে পারবে না। ইল্লা বিসুলতানের মানে তাঁর কাছে: আল্লাহর আদেশ ছাড়া। এর পাশে তিনি রাখেন ৭৫:১০ থেকে ৭৫:১২, যেখানে সেদিন মানুষ জিজ্ঞেস করবে পালানোর জায়গা কোথায়, আর জবাব আসবে, কোনো আশ্রয় নেই। সঙ্গে রাখেন ১০:২৭ আয়াতও।"
+          },
+          {
+            "en": "As-Sa'di places the words at the standing of the Resurrection, when Allah gathers them and tells them of their incapacity and weakness, and of the completeness of His authority and the reach of His will and power. They own for themselves no benefit or harm, no death, life or raising. At that standing, he says, no one speaks except by His leave, nothing is heard but a whisper, and kings and those they ruled, leaders and led, rich and poor stand equal. The Muyassar ends its paraphrase on the same note: how could you manage it, when you own neither benefit nor harm for yourselves?",
+            "bn": "সা'দী কথাগুলো রাখেন কিয়ামতের অবস্থানস্থলে, যখন আল্লাহ সবাইকে একত্র করে তাদের অক্ষমতা আর দুর্বলতার কথা জানাবেন, আর জানাবেন নিজের কর্তৃত্বের পূর্ণতা, তাঁর ইচ্ছা ও ক্ষমতা কতটা কার্যকর। নিজেদের জন্য তারা কোনো উপকার বা ক্ষতির মালিক নয়, মৃত্যু, জীবন বা পুনরুত্থানেরও নয়। তিনি বলেন, সেই অবস্থানে তাঁর অনুমতি ছাড়া কেউ কথা বলবে না, ফিসফিসানি ছাড়া কিছু শোনা যাবে না। রাজা আর প্রজা, নেতা আর অনুসারী, ধনী আর গরিব সেখানে সমান। মুয়াসসারও তার বয়ান শেষ করে একই সুরে: যারা নিজেদের উপকার বা ক্ষতিরও মালিক নয়, তারা এ কাজ পারবে কী করে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Sultan Means Here",
+          "bn": "এখানে সুলতান মানে কী"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gathers the readings of the closing clause. 'Ali ibn Abi Talha reports from Ibn 'Abbas that la tanfudhuna means you will not leave My sultan. On illa bi-sultan itself, some said it means by clear evidence, the report from Ibn 'Abbas already given. Others said by proof, hujja: 'Ikrima said that every sultan in the Qur'an is a proof, and Mujahid also said by proof. Others said by dominion. Qatada, in one chain: you will not pass except by dominion, and you have no dominion; in two others, except by a dominion from Allah.",
+            "bn": "শেষ বাক্যাংশের ব্যাখ্যাগুলো তাবারী এক জায়গায় জড়ো করেন। আলী ইবন আবী তালহা ইবন আব্বাস থেকে বর্ণনা করেন, লা তানফুযূনা মানে তোমরা আমার সুলতান থেকে বেরোতে পারবে না। খোদ ইল্লা বিসুলতান নিয়ে কেউ বলেছেন, স্পষ্ট প্রমাণ ছাড়া। এটি ইবন আব্বাসের সেই বর্ণনা, যা আগে এসেছে। কেউ বলেছেন হুজ্জত বা দলিল ছাড়া। ইকরিমা বলেন, কুরআনে যেখানেই সুলতান, সেখানেই তার মানে দলিল। মুজাহিদও বলেন, দলিল ছাড়া। আবার কেউ বলেছেন রাজত্ব ছাড়া। কাতাদার একটি সূত্রে: রাজত্ব ছাড়া তোমরা পেরোতে পারবে না, আর তোমাদের কোনো রাজত্ব নেই। অন্য দুটি সূত্রে: আল্লাহর দেওয়া রাজত্ব ছাড়া।"
+          },
+          {
+            "en": "Then at-Tabari states his preference. The most correct reading, he says, is by proof and clear evidence, because that is what sultan means in the speech of the Arabs; dominion may be included in it, since dominion is itself a proof. Al-Baghawi lists dominion first and proof second, and defines sultan as the power by which mastery over a matter is gained, so that dominion, power and proof are all sultan. His summary of the clause: wherever you turn, you are in My dominion and My authority. The Muyassar joins three of the senses: power, proof and a command from Allah.",
+            "bn": "এরপর তাবারী নিজের পছন্দ জানান। তাঁর মতে সবচেয়ে সঠিক অর্থ দলিল ও স্পষ্ট প্রমাণ, কারণ আরবদের ভাষায় সুলতান বলতে এটাই বোঝায়। রাজত্বও এর ভেতরে পড়তে পারে, কারণ রাজত্বও এক রকম দলিল। বাগাভী প্রথমে বলেন রাজত্ব, তারপর দলিল। তাঁর সংজ্ঞায় সুলতান হলো সেই শক্তি, যা দিয়ে কোনো বিষয়ের উপর কর্তৃত্ব খাটানো যায়। তাই রাজত্ব, ক্ষমতা আর দলিল, সবই সুলতান। বাক্যাংশটির সারকথা তিনি দেন এভাবে: তোমরা যেদিকেই মুখ ফেরাও, থাকবে আমার রাজত্ব আর কর্তৃত্বের ভেতরে। মুয়াসসার তিনটি অর্থ একসঙ্গে রাখে: শক্তি, দলিল আর আল্লাহর আদেশ।"
+          },
+          {
+            "en": "Two further readings come from al-Qurtubi. One is the gloss already met at the end of Ibn al-Mubarak's report: the sultan is the excuse. The other he introduces with it was said: illa bi-sultan means illa ila sultan, except to a sultan, with the particle bi standing for ila, as in 12:100, wa qad ahsana bi, he was good to me. He adds a line of verse as a witness. Al-Baghawi gives the same reading with the same verse of Surah Yusuf. At-Tabari ranks the readings; al-Baghawi and al-Qurtubi list them without ranking.",
+            "bn": "আরও দুটি ব্যাখ্যা পাওয়া যায় কুরতুবীর কাছে। একটি ইবনুল মুবারকের বর্ণনার শেষে আগেই দেখা গেছে: সুলতান মানে ওজর। অন্যটি তিনি আনেন \"বলা হয়েছে\" বলে: ইল্লা বিসুলতান মানে ইল্লা ইলা সুলতান, সুলতানের দিকে ছাড়া। এখানে বি অব্যয়টি ইলার অর্থে, যেমন ১২:১০০ আয়াতে, ওয়া কাদ আহসানা বী, তিনি আমার প্রতি সদয় হয়েছেন। সাক্ষী হিসেবে তিনি একটি কবিতার চরণও আনেন। বাগাভীও সূরা ইউসুফের একই আয়াত দিয়ে একই ব্যাখ্যা দেন। তাবারী মতগুলোর মধ্যে একটাকে অগ্রাধিকার দেন। বাগাভী আর কুরতুবী সেগুলো তুলে ধরেন, কোনোটাকে এগিয়ে রাখেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Death and the Reckoning Together",
+          "bn": "মৃত্যু আর হিসাব একসঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an holds two of the settings together: no one will be able to hide from death, and no one will escape attendance and the account of deeds. If the passing means escaping death, it says, the verse refers to this world and is phrased according to human thinking, for no one is outside Allah's power even if he crossed those bounds. If it means escaping the reckoning, the verse shows that this is absolutely impossible: on that Day the heaven cracks open, the angels line the sides of the earth, and people are hemmed in on every side.",
+            "bn": "মাআরিফুল কুরআন দুটি প্রেক্ষাপটকে একসঙ্গে ধরে রাখে: মৃত্যু থেকে কেউ লুকাতে পারবে না, আর হাজিরা ও আমলের হিসাব থেকেও কেউ রেহাই পাবে না। তার মতে পেরোনো বলতে যদি মৃত্যু এড়ানো বোঝায়, তবে আয়াতের প্রসঙ্গ এই দুনিয়া, আর কথাটা বলা হয়েছে মানুষের চিন্তার মাপে। নইলে ওই সীমা পেরিয়ে গেলেও কেউ আল্লাহর ক্ষমতার বাইরে নয়। আর যদি বোঝায় হিসাব এড়ানো, তবে আয়াত দেখায় যে তা একেবারেই অসম্ভব। সেদিন আসমান ফেটে যাবে, ফেরেশতারা পৃথিবীর চারপাশে সারি বাঁধবেন, আর মানুষ সব দিক থেকে ঘেরাও হয়ে পড়বে।"
+          },
+          {
+            "en": "The address is to all jinn and all humankind, the whole of both kinds, with no group singled out. The verse describes their powerlessness before Allah; it licenses nothing against any living person or community, and lets no one name others as its target. No commentary read for this verse attaches a hadith to it or gives an occasion of revelation, so the article offers neither. The refrain of 55:34 follows at once, and how a warning sits among the favours in this stretch is taken up in the article on 55:37.",
+            "bn": "সম্বোধনটা সব জিনের প্রতি, সব মানুষের প্রতি, দুই জাতির পুরোটার প্রতি। কোনো দলকে আলাদা করে বেছে নেওয়া হয়নি। আয়াতটি আল্লাহর সামনে তাদের অসহায়ত্বের বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। অন্যদেরকে এর নিশানা বানানোর অধিকারও কাউকে দেয় না। এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো উপলক্ষও জানায়নি। তাই প্রবন্ধে এর কোনোটাই নেই। এরপরই ৫৫:৩৪-এর ধুয়া। সূরার এ অংশে নিয়ামতের মাঝে সতর্কবাণী কেন, সে আলোচনা ৫৫:৩৭-এর প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Edge That Is Not His",
+          "bn": "সব কিনারাই তাঁর"
+        },
+        "p": [
+          {
+            "en": "The commentators differ on the setting, but every reading closes the same door. Whether the scene is a market that suddenly fills with angels, the flight from death, or the seven rows at the gathering, the one who runs finds no edge that lies outside Allah's dominion. Ibn 'Abbas's reading turns the same point inward, to knowledge: whatever is known of the heavens and the earth is known only by clear evidence from Allah. Each reaches the listener now, while the Qur'an is recited, before any of its settings arrives.",
+            "bn": "প্রেক্ষাপট নিয়ে তাফসীরকারেরা একমত নন, কিন্তু প্রতিটি ব্যাখ্যা একই দরজা বন্ধ করে। দৃশ্যটা হঠাৎ ফেরেশতায় ভরে যাওয়া কোনো বাজার হোক, মৃত্যু থেকে পালানো হোক, কিংবা হাশরের সাতটি সারি, যে পালায় সে এমন কোনো কিনারা পায় না যা আল্লাহর রাজত্বের বাইরে। ইবন আব্বাসের ব্যাখ্যা একই কথাকে ভেতরের দিকে ফেরায়, জ্ঞানের দিকে। আকাশ ও পৃথিবীর যা কিছু জানা যায়, তা জানা যায় কেবল আল্লাহর দেওয়া স্পষ্ট প্রমাণে। এর সবই শ্রোতার কাছে পৌঁছায় এখনই, কুরআন তিলাওয়াতের মধ্য দিয়ে, কোনো প্রেক্ষাপট বাস্তবে আসার আগেই।"
+          },
+          {
+            "en": "So the dare can be heard as a question put to the reader today. What am I hoping to outrun: a duty, a debt, a turning to my Lord that I keep postponing? As-Sa'di's picture of kings and subjects, rich and poor, standing equal is a fair test of what I lean on. Rank and wealth are not counted there. And when the surah asks straight afterwards which of your Lord's favours you would deny, one answer lies close by: being told, while there is still time, that there is nowhere to run except to Him.",
+            "bn": "তাই চ্যালেঞ্জটাকে আজকের পাঠকের প্রতি এক প্রশ্ন হিসেবেও শোনা যায়। আমি কী এড়িয়ে যেতে চাইছি? কোনো দায়িত্ব, কোনো ঋণ, নাকি রবের দিকে ফেরা, যা কেবলই পিছিয়ে দিচ্ছি? সা'দী যে ছবি আঁকেন, রাজা আর প্রজা, ধনী আর গরিব সমান হয়ে দাঁড়িয়ে আছে, তা দিয়ে যাচাই করা যায় আমি কীসের উপর ভর দিয়ে আছি। সেখানে পদ আর সম্পদের কোনো হিসাব নেই। আর এর ঠিক পরেই সূরা যখন জিজ্ঞেস করে, তোমাদের রবের কোন নিয়ামত অস্বীকার করবে, তখন একটা জবাব হাতের কাছেই: সময় থাকতে জানিয়ে দেওয়া যে পালানোর একমাত্র জায়গা তিনি নিজেই।"
+          }
+        ]
+      }
+    ]
+  },
   "55:35": {
     "sections": [
       {
