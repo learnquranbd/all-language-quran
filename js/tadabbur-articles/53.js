@@ -1495,6 +1495,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked Without Awaiting Reply",
+          "bn": "যে প্রশ্নের উত্তর প্রশ্নেই"
+        },
+        "p": [
+          {
+            "en": "A-'indahu 'ilmu l-ghaybi fa-huwa yara: does he have knowledge of the unseen, so that he sees? Five Arabic words, opened by the questioning a- and closed by a verb of seeing. 'Indahu, with him, places the knowledge in his keeping. Al-ghayb is whatever is absent from sight. The particle fa makes the seeing hang on the having: only if the knowledge were his could the seeing follow. The question does not wait for a reply. Ibn Kathir and the Muyassar both answer it in the same three words: laysa l-amru ka-dhalik, the matter is not so.",
+            "bn": "আ-ইনদাহু ইলমুল গাইবি ফাহুয়া ইয়ারা: তার কাছে কি গায়েবের জ্ঞান আছে, যার জোরে সে দেখতে পায়? আরবিতে পাঁচটি শব্দ। শুরুতে প্রশ্নবোধক আ, শেষে দেখার ক্রিয়া। ইনদাহু মানে তার কাছে, অর্থাৎ জ্ঞানটা যেন তার হাতে রাখা কোনো সম্পদ। গাইব হলো যা চোখের আড়ালে। ফা অব্যয়টি দেখাকে বেঁধে দেয় জ্ঞান থাকার সঙ্গে। জ্ঞান তার হলে তবেই দেখা সম্ভব। প্রশ্নটা অবশ্য উত্তরের অপেক্ষায় থাকে না। ইবন কাসীর আর মুয়াসসার দুজনেই একই তিনটি শব্দে উত্তর দিয়ে দেন: লাইসাল আমরু কাযালিক, ব্যাপারটা মোটেও তেমন নয়।"
+          },
+          {
+            "en": "The verse stands inside a run of questions about one figure. 53:33 opened it, have you seen the one who turned away, and 53:34 added that he gave a little and then held back; how wa-akda is glossed belongs to that verse and is not repeated here. The next verse, 53:36, sets a second possibility beside this one with am, or: has he not been told what is in the scrolls of Musa (AS)? This one stays with the first branch, the claim to see.",
+            "bn": "আয়াতটি একই মানুষকে ঘিরে কয়েকটি প্রশ্নের মাঝখানে দাঁড়িয়ে। শুরু ৫৩:৩৩ আয়াতে: তুমি কি তাকে দেখেছ, যে মুখ ফিরিয়ে নিল? ৫৩:৩৪ আয়াত যোগ করে, সে সামান্য দিল, তারপর থেমে গেল। ওয়া আকদা শব্দের ব্যাখ্যা সেই আয়াতেরই বিষয়, এখানে তার পুনরাবৃত্তি নেই। পরের আয়াত ৫৩:৩৬ আম, অর্থাৎ ‘নাকি’ শব্দ দিয়ে এর পাশে আরেকটি সম্ভাবনা রাখে: মূসা (আঃ)-এর সহীফায় যা আছে, তা কি তাকে জানানো হয়নি? এ লেখা থাকবে প্রথম দিকটা নিয়ে, অর্থাৎ দেখতে পাওয়ার দাবি নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seeing the Hidden as Present",
+          "bn": "আড়ালকে সামনের মতো দেখা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi stops on the verb. Yara here, he says, is the seeing that takes two objects, and both objects are left unstated, as though the verse said: so he sees the unseen as he sees what is present, al-ghayba mithla sh-shahada. On this account the verse is not asking about eyesight. It asks whether the man holds knowledge of hidden things as surely as he knows what stands in front of him, which is to treat the hidden as though it were in plain view.",
+            "bn": "কুরতুবী ক্রিয়াটির কাছে এসে থামেন। তাঁর মতে এখানে ইয়ারা সেই দেখা, যা দুটি কর্ম নেয়, আর দুটি কর্মই উহ্য। যেন আয়াতটি বলছে: সে গায়েবকে দেখে উপস্থিত জিনিসের মতো, আল-গাইবা মিসলাশ শাহাদাহ। এই ব্যাখ্যায় প্রশ্নটা চোখের দৃষ্টি নিয়ে নয়। প্রশ্ন হলো, সামনে রাখা জিনিস সম্পর্কে মানুষ যতটা নিশ্চিত, আড়ালের বিষয়ে সে কি ততটাই নিশ্চিত? তাহলে তো আড়ালের জিনিসকে ধরা হচ্ছে চোখের সামনের জিনিস হিসেবে।"
+          },
+          {
+            "en": "Ibn Kathir and the Muyassar put it more bluntly. Their paraphrase ends fa-huwa yara dhalika 'iyanan: does he see it with his own eyes? 'Iyan is eyewitness seeing, and the word sharpens the irony. The man acts with the confidence of someone who has watched the future happen. As-Sa'di sets a second verb beside the seeing: does he see the unseen and report it, wa-yukhbiru bih? On his reading the seeing would be the ground for a claim made to others, not only a private conviction.",
+            "bn": "ইবন কাসীর আর মুয়াসসার কথাটা আরও খোলাখুলি বলেন। তাঁদের ব্যাখ্যার শেষটা এরকম: ফাহুয়া ইয়ারা যালিকা ইয়ানান, সে কি তা নিজের চোখে দেখছে? ইয়ান মানে প্রত্যক্ষদর্শীর দেখা। শব্দটা ব্যঙ্গকে আরও তীক্ষ্ণ করে। লোকটা এমন আত্মবিশ্বাস নিয়ে চলে, যেন ভবিষ্যৎ ঘটতে সে নিজে দেখে এসেছে। সাদী দেখার পাশে আরেকটি ক্রিয়া জুড়ে দেন: সে কি গায়েব দেখে আর তার খবর দেয়, ওয়া ইউখবিরু বিহ? তাঁর পাঠে দেখাটা শুধু মনের বিশ্বাস নয়। অন্যদের সামনে দাবি করার ভিত্তিও সেটাই।"
+          },
+          {
+            "en": "Al-Baghawi's comment is a single line, and it ties the seeing to one object: he sees what is hidden from him and knows that his companion will carry his punishment for him. So the commentators agree on the form of the question and on its answer, that he sees nothing of the kind. Where they part is on what exactly he would need to see. That difference follows from who the man of 53:33 and 53:34 is taken to be.",
+            "bn": "বাগাভীর মন্তব্য মাত্র এক লাইনের। তিনি দেখাকে একটি নির্দিষ্ট বিষয়ের সঙ্গে জুড়ে দেন: যা তার কাছে আড়াল, সে কি তা দেখে, আর জানে যে তার সঙ্গী তার শাস্তি নিজের ঘাড়ে নেবে? তাহলে প্রশ্নের গড়ন নিয়ে তাফসীরকারেরা একমত, উত্তর নিয়েও একমত: সে এমন কিছুই দেখে না। তাঁদের পথ আলাদা হয় এক জায়গায়, ঠিক কী দেখার দরকার ছিল তাকে। সেই পার্থক্যের মূলে আছে ৫৩:৩৩ ও ৫৩:৩৪ আয়াতের লোকটিকে কে কীভাবে চিনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaning on Another's Promise",
+          "bn": "অন্যের কথায় ভর দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The first reading is at-Tabari's. His paraphrase names the man by his situation: does this man, for whom his companion guaranteed that he would carry Allah's punishment for him in the Hereafter, have knowledge of the unseen, so that he sees the truth of what the companion said and that he will keep his promise? The thing to be seen, on this reading, is a future act by someone else: whether an undertaking given in this world will be honoured in the next. Al-Baghawi reads it the same way.",
+            "bn": "প্রথম পাঠটি তাবারীর। তাঁর ব্যাখ্যায় লোকটির পরিচয় তার অবস্থা দিয়ে: যার সঙ্গী তাকে জামিন দিয়েছিল যে আখিরাতে আল্লাহর শাস্তি সে-ই তার হয়ে বইবে, তার কাছে কি গায়েবের জ্ঞান আছে? সে কি দেখতে পাচ্ছে সঙ্গীর কথা সত্যি, আর সঙ্গী তার ওয়াদা রাখবে? এই পাঠে যা দেখার কথা, তা অন্য একজনের ভবিষ্যৎ কাজ। দুনিয়ায় দেওয়া একটা কথা আখিরাতে রক্ষা হবে কি না, সেটাই প্রশ্ন। বাগাভীও এভাবেই পড়েন।"
+          },
+          {
+            "en": "Al-Qurtubi calls the man hadha l-mukdi, this one who held back, taking the word from wa-akda in 53:34. He asks whether the man knows what is hidden from him about the punishment, what is hidden about the Hereafter, and what will become of his own affair, so far as to rest on a guarantee that punishment will be carried on someone else's behalf. Then he gives a verdict that is unusually sharp for so short a comment: wa-kafa bi-hadha jahlan wa-humqa, that is ignorance and folly enough.",
+            "bn": "কুরতুবী লোকটিকে বলেন হাযাল মুকদী, অর্থাৎ যে দিতে দিতে থেমে গেছে। শব্দটি তিনি নিয়েছেন ৫৩:৩৪ আয়াতের ওয়া আকদা থেকে। তাঁর প্রশ্ন, শাস্তির ব্যাপারে যা তার কাছে আড়াল, আখিরাতের যা আড়াল, আর তার নিজের পরিণতি কী হবে, এসব কি সে জানে? এতটাই জানে যে অন্যের হয়ে শাস্তি বয়ে নেওয়ার জামিনে ভরসা করে বসেছে? তারপর এত ছোট মন্তব্যের তুলনায় বেশ কড়া একটা রায় দেন: ওয়া কাফা বিহাযা জাহলান ওয়া হুমকা। মূর্খতা আর নির্বুদ্ধিতা হিসেবে এটুকুই যথেষ্ট।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an frames this reading through the account it gives as the occasion of revelation: a man who had accepted Islam left it because a friend assured him he would bear his punishment in the Hereafter. Its verdict is that the arrangement was make-believe; the man neither knew the unseen, nor could anyone take on another's punishment and save him. The reports behind it are set out at 53:36 and not retold here. The commentaries fetched for this verse name no one.",
+            "bn": "মাআরিফুল কুরআন এই পাঠকে সাজায় একটি ঘটনার আলোয়, যাকে সে আয়াত নাযিলের প্রেক্ষাপট বলে উল্লেখ করে। এক ব্যক্তি ইসলাম গ্রহণ করেও তা ছেড়ে দেয়, কারণ তার এক বন্ধু আশ্বাস দিয়েছিল যে আখিরাতে তার শাস্তি সে-ই বহন করবে। মাআরিফের রায়, পুরো ব্যবস্থাটাই ছিল কল্পনা। লোকটি গায়েব জানত না, আর কেউ অন্যের শাস্তি নিজের কাঁধে নিয়ে তাকে বাঁচাতেও পারে না। এ ঘটনার বর্ণনাগুলো ৫৩:৩৬ আয়াতের প্রবন্ধে আছে, এখানে আবার বলা হলো না। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলো কারও নাম নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Afraid the Hand Would Empty",
+          "bn": "হাত খালি হওয়ার ভয়"
+        },
+        "p": [
+          {
+            "en": "The second reading moves from a promise to a purse. Ibn Kathir reads the man as someone who has held back his hand khashyata l-infaq, for fear of spending, and cut off his ma'ruf, the kindness he used to do. He then asks: does this man have knowledge of the unseen, that what is in his hand will run out, so that he held back his kindness, and does he see that with his own eyes? The answer follows at once: the matter is not so.",
+            "bn": "দ্বিতীয় পাঠে প্রশ্ন সরে যায় প্রতিশ্রুতি থেকে টাকার থলিতে। ইবন কাসীরের পাঠে লোকটি খাশইয়াতাল ইনফাক, অর্থাৎ খরচের ভয়ে হাত গুটিয়ে নিয়েছে। আগে যে মারূফ, যে সদাচরণ সে করত, তাও বন্ধ করে দিয়েছে। এরপর তিনি আয়াতটি এভাবে খুলে বলেন: তার কাছে কি গায়েবের এমন জ্ঞান আছে যে তার হাতের সম্পদ ফুরিয়ে যাবে? সে কারণেই কি সে সদাচরণ থামিয়েছে? সে কি তা নিজের চোখে দেখছে? উত্তর আসে সঙ্গে সঙ্গে: ব্যাপারটা মোটেও তেমন নয়।"
+          },
+          {
+            "en": "Ibn Kathir then names what is really at work. The man held back from sadaqa, ma'ruf, birr and sila, that is from charity, kindness, goodness and keeping ties with relatives, and he did so out of bukhl, shuhh and hala': stinginess, avarice and anxious alarm. The Muyassar gives almost the same sentence, keeping the first two causes and leaving out the third. On this reading the claim to see the unseen is tucked inside a feeling. Fear of poverty presents itself as foresight.",
+            "bn": "তারপর ইবন কাসীর আসল চালিকাশক্তির নাম বলেন। লোকটি সদকা, মারূফ, বির আর সিলা থেকে হাত গুটিয়েছে। মানে দান, সদাচরণ, ভালো কাজ আর আত্মীয়তার সম্পর্ক রক্ষা, সবই সে থামিয়েছে। কারণ তিনটি: বুখল, শুহ আর হালা, অর্থাৎ কৃপণতা, লোভী আঁকড়ে ধরা আর অস্থির আতঙ্ক। মুয়াসসার প্রায় একই বাক্য দেয়, প্রথম দুটি কারণ রাখে, তৃতীয়টি বাদ দেয়। এই পাঠে গায়েব দেখার দাবি লুকিয়ে আছে একটা অনুভূতির ভেতরে। গরিব হওয়ার ভয় নিজেকে দূরদৃষ্টি বলে চালায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives this as the verse's meaning apart from the story of the occasion: does the person who stopped giving for fear of poverty know the unseen, so as to know that his wealth will go if he keeps spending? No, it answers, and calls the idea absolutely false. It adds that he stopped spending on righteous causes, and did not keep relations with kin, out of miserliness and fear of poverty. The English abridgement of Ibn Kathir carries the same reading in nearly the same words.",
+            "bn": "মাআরিফুল কুরআন এটিকে বলে নাযিলের ঘটনার বাইরে আয়াতের অর্থ। যে লোক গরিব হওয়ার ভয়ে দান বন্ধ করেছে, সে কি গায়েব জানে, যাতে বুঝতে পারে খরচ চালিয়ে গেলে তার সম্পদ শেষ হয়ে যাবে? মাআরিফের জবাব, না, এ ধারণা একেবারেই মিথ্যা। সে আরও বলে, কৃপণতা আর দারিদ্র্যের ভয়ে লোকটি নেক কাজে খরচ থামিয়েছে, আত্মীয়দের সঙ্গে সম্পর্কও রাখেনি। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি অনুবাদেও প্রায় হুবহু একই পাঠ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speaking for the Unseen",
+          "bn": "গায়েবের নামে কথা বলা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di frames the question as a fork with two branches. Either the man has knowledge of the unseen, so that he sees it and reports it, or he is mutaqawwil 'ala Allah, someone who puts words in Allah's mouth, daring to combine isa'a, doing wrong, with tazkiya, declaring himself pure. As-Sa'di says plainly which branch is real: the second, kama huwa l-waqi', as is in fact the case. His reason: it is known that the man has no knowledge of the unseen at all, so the first branch was never open.",
+            "bn": "সাদী প্রশ্নটাকে দুই ভাগে ভাগ করেন। হয় লোকটির কাছে গায়েবের জ্ঞান আছে, ফলে সে তা দেখে আর তার খবর দেয়। নয়তো সে মুতাকাওয়িল আলাল্লাহ, আল্লাহর নামে মনগড়া কথা বলে। সে দুঃসাহস করে দুটি জিনিস একসঙ্গে করছে: ইসাআহ, মানে অন্যায়, আর তাযকিয়াহ, মানে নিজেকে পবিত্র বলে ঘোষণা। কোন ভাগটা আসল, সাদী তা সোজাসুজি বলে দেন: দ্বিতীয়টা, কামা হুয়াল ওয়াকি, বাস্তবে যা ঘটছে। কারণও সংক্ষিপ্ত। জানা কথা, লোকটির কাছে গায়েবের কোনো জ্ঞান নেই। কাজেই প্রথম পথটা কখনো খোলাই ছিল না।"
+          },
+          {
+            "en": "He then closes off even the hypothetical. Suppose the man did claim such knowledge: the decisive reports about the unseen that came through the Prophet ﷺ, whom as-Sa'di calls al-ma'sum, protected from error, state the opposite of what he says, and that proves his claim void. The two words as-Sa'di joins have roots in the verses just before. Asa'u is the verb of 53:31, those who do evil, and tazkiya is the noun of 53:32's fa-la tuzakku anfusakum, do not claim purity for yourselves. The man in his reading does both at once.",
+            "bn": "এরপর তিনি অনুমানের পথটাও বন্ধ করে দেন। ধরা যাক, লোকটি সত্যিই এমন জ্ঞানের দাবি করল। নবী ﷺ-এর মাধ্যমে গায়েব সম্পর্কে যে অকাট্য খবর এসেছে, তা তার কথার উল্টোটাই বলে। সাদী নবী ﷺ-কে এখানে বলেন আল-মাসূম, যিনি ভুল থেকে সুরক্ষিত। আর এটাই প্রমাণ যে লোকটির দাবি বাতিল। সাদী যে দুটি শব্দ পাশাপাশি বসান, তাদের শিকড় ঠিক আগের আয়াতগুলোতে। আসাউ ৫৩:৩১ আয়াতের ক্রিয়া, যারা মন্দ কাজ করে। আর তাযকিয়াহ ৫৩:৩২ আয়াতের ফালা তুযাক্কূ আনফুসাকুম, নিজেদের পবিত্র বলে দাবি করো না, সেই ক্রিয়ারই বিশেষ্য। তাঁর পাঠে লোকটি দুটোই একসঙ্গে করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Readings Left Standing",
+          "bn": "তিনটি পাঠ, পাশাপাশি"
+        },
+        "p": [
+          {
+            "en": "Set side by side, the three readings answer one question at different points. For at-Tabari, al-Baghawi and al-Qurtubi, the unseen the man would need to see is the fate of a promise in the Hereafter. For Ibn Kathir and the Muyassar, it is the fate of his own wealth in this world. For as-Sa'di, it is the unseen as such, which the man claims for himself when he does wrong and still declares himself pure. Ma'arif al-Qur'an carries the first two together, one tied to the occasion and one apart from it.",
+            "bn": "তিনটি পাঠ পাশাপাশি রাখলে দেখা যায়, একই প্রশ্নের উত্তর তারা দিচ্ছে তিন জায়গা থেকে। তাবারী, বাগাভী আর কুরতুবীর কাছে লোকটির যে গায়েব দেখা দরকার ছিল, তা আখিরাতে একটি প্রতিশ্রুতির পরিণতি। ইবন কাসীর আর মুয়াসসারের কাছে তা দুনিয়াতে তার নিজের সম্পদের পরিণতি। সাদীর কাছে তা খোদ গায়েব। অন্যায় করেও যখন সে নিজেকে পবিত্র ঘোষণা করে, তখনই সে গায়েব জানার দাবি করে বসে। মাআরিফুল কুরআন প্রথম দুটিকে একসঙ্গে রাখে। একটি নাযিলের ঘটনার সঙ্গে বাঁধা, অন্যটি তার বাইরে।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse ranks these readings against one another, and this article does not rank them either. Each begins from a different picture of the man in 53:33 and 53:34, and each finds the same flaw in him: he acts on a certainty he has no means of having. A reader can hold all three without choosing. Each describes a way of claiming to see what cannot be seen, whether by trusting a guarantee, by fearing a loss, or by passing a verdict on oneself.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এই পাঠগুলোর মধ্যে কোনটা অগ্রগণ্য তা বলে না, এ প্রবন্ধও বলবে না। প্রতিটি পাঠ শুরু হয় ৫৩:৩৩ ও ৫৩:৩৪ আয়াতের লোকটির ভিন্ন এক ছবি থেকে। কিন্তু তিনটিই তার মধ্যে একই ত্রুটি খুঁজে পায়। যে নিশ্চয়তা পাওয়ার কোনো উপায় তার নেই, সেই নিশ্চয়তার ওপর সে কাজ করে। পাঠক কোনোটা বেছে না নিয়েও তিনটিকেই ধরে রাখতে পারেন। প্রতিটিই অদেখাকে দেখতে পাওয়ার দাবির একেকটি ধরন। কেউ দাবি করে জামিনে ভরসা করে, কেউ ক্ষতির ভয়ে, কেউ নিজের ব্যাপারে নিজেই রায় দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Spending Does Not Forfeit",
+          "bn": "খরচ করলে যা হারায় না"
+        },
+        "p": [
+          {
+            "en": "Both Ibn Kathir and Ma'arif al-Qur'an close the miser reading with 34:39: whatever you spend of anything, He replaces it, and He is the best of providers. They cite it as the answer to the fear behind the withholding; here it is only cited. Ibn Kathir also brings a narration addressed to Bilal (RA) on spending, introduced only with fi l-hadith, in the hadith. He names no collection and gives no grading, and it could not be confirmed, so it is mentioned here and nothing is built on it.",
+            "bn": "ইবন কাসীর আর মাআরিফুল কুরআন দুজনেই কৃপণতার পাঠটি শেষ করেন ৩৪:৩৯ আয়াত দিয়ে: তোমরা যা কিছু খরচ করো, তিনি তার বদলে দেন, আর তিনিই শ্রেষ্ঠ রিযিকদাতা। হাত গুটানোর পেছনের ভয়ের জবাব হিসেবে তাঁরা আয়াতটি আনেন। এখানে শুধু তার উল্লেখই থাকল। ইবন কাসীর খরচ প্রসঙ্গে বিলাল (রাঃ)-কে সম্বোধন করা একটি বর্ণনাও আনেন, শুধু ফিল হাদীস, অর্থাৎ ‘হাদীসে আছে’ বলে। তিনি কোনো সংকলনের নাম দেননি, মানও বলেননি। বর্ণনাটি যাচাইও করা যায়নি। তাই এখানে শুধু উল্লেখ, এর ওপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to it. What the verse itself supplies is enough: a question about what anyone can claim to see. That shapes how it should be used. The miser reading describes the man the verse describes, a man who turned away and held back. It is not a yardstick for weighing anyone's giving today. A reader who knows how little he can see of his own future is in no position to say what lies behind another person's closed hand.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। আয়াত নিজে যা দেয়, তা-ই যথেষ্ট: কেউ কী দেখতে পায় বলে দাবি করতে পারে, সেই প্রশ্ন। আয়াতটি কীভাবে ব্যবহার করা উচিত, তাও এখান থেকে ঠিক হয়। কৃপণতার পাঠ সেই লোকটির বর্ণনা, যাকে আয়াত বর্ণনা করছে, যে মুখ ফিরিয়ে হাত গুটিয়ে নিয়েছিল। আজ কারও দান মাপার দাঁড়িপাল্লা এটা নয়। নিজের ভবিষ্যতের কতটুকু আমি দেখতে পাই, তা যে জানে, সে অন্যের বন্ধ হাতের পেছনে কী আছে বলার জায়গায় নেই।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what its text describes: one who turned away, gave a little and stopped, and acted as though he knew the unseen. It licenses nothing against any living person or community. It hands no reader a label to fasten on someone who gives less than he thinks they should, and no warrant to declare who has left the faith or why. Its question is put, before anyone else, to the person reading it: what have I actually seen, and what am I only assuming?",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ঠিক ততটুকুই বর্ণনা করে, যতটুকু তার শব্দে আছে: একজন, যে মুখ ফিরিয়ে নিল, সামান্য দিয়ে থেমে গেল, আর এমন ভাব করল যেন গায়েব জানে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। কেউ আমার হিসাবে কম দান করলে তার গায়ে তকমা লাগানোর সুযোগ এ আয়াত দেয় না। কে দ্বীন ছেড়েছে বা কেন ছেড়েছে, তা ঘোষণা করার অধিকারও দেয় না। এর প্রশ্ন সবার আগে পাঠকের নিজের কাছে: আমি আসলে কী দেখেছি, আর কী শুধু ধরে নিয়েছি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Acting on What Was Told",
+          "bn": "যা জানানো হয়েছে, তার ওপর চলা"
+        },
+        "p": [
+          {
+            "en": "The verse leaves little room to hide. Every refusal that rests on a forecast is exposed by it: I will not give, because I will need it later; I need not worry, because someone has assured me. The first borrows its certainty from fear, the second from a promise. Both treat the unseen as if it had already been shown to them. The verse asks only for honesty about what has actually been seen, and for every human being the honest answer is very little.",
+            "bn": "আয়াতটি লুকানোর জায়গা প্রায় রাখে না। ভবিষ্যতের আন্দাজের ওপর দাঁড়ানো প্রতিটি ‘না’ এখানে ধরা পড়ে যায়। দেব না, কারণ পরে আমারই লাগবে। চিন্তা নেই, কারণ একজন আমাকে ভরসা দিয়েছে। প্রথমটি নিশ্চয়তা ধার করে ভয় থেকে, দ্বিতীয়টি একটি প্রতিশ্রুতি থেকে। দুটোই এমনভাবে চলে, যেন গায়েব তাদের আগেই দেখিয়ে দেওয়া হয়েছে। আয়াত শুধু চায় সততা, আসলে কী দেখা হয়েছে সে বিষয়ে। আর যেকোনো মানুষের সৎ উত্তর হলো, খুব সামান্যই।"
+          },
+          {
+            "en": "The surah does not leave the man with nothing. Its next word, am, turns from what he cannot see to what he could have heard: what was written in the scrolls of Musa (AS) and of Ibrahim (AS), named at 53:36 and 53:37, and the principles that follow from 53:38 to 53:42, each treated in its own article. Where the unseen is closed, what has been told is open. The practical step is to act on what Allah has told, and to stop acting on what has merely been feared or promised.",
+            "bn": "সূরাটি লোকটিকে একেবারে খালি হাতে ফেরায় না। পরের শব্দ আম, অর্থাৎ ‘নাকি’, তাকে ফিরিয়ে নেয় সে যা দেখতে পায় না তা থেকে, সে যা শুনতে পারত তার দিকে। মূসা (আঃ) আর ইবরাহীম (আঃ)-এর সহীফায় যা লেখা ছিল, তার উল্লেখ ৫৩:৩৬ ও ৫৩:৩৭ আয়াতে। তারপর ৫৩:৩৮ থেকে ৫৩:৪২ পর্যন্ত যে নীতিগুলো আসে, প্রতিটির আলোচনা তার নিজের প্রবন্ধে। গায়েবের দরজা বন্ধ, কিন্তু যা জানানো হয়েছে তার দরজা খোলা। কাজের কথা তাই এটুকু: আল্লাহ যা জানিয়েছেন তার ওপর চলা। শুধু ভয় পাওয়া বা কারও প্রতিশ্রুতি পাওয়া বিষয়ের ওপর চলা থামানো।"
+          }
+        ]
+      }
+    ]
+  },
   "53:36": {
     "sections": [
       {

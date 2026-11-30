@@ -38711,6 +38711,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The truth was offered free of charge; when you hold back from it, look past the cost you imagine and name the real reason.",
     "lessonBn": "সত্যকে বিনা মূল্যে সামনে রাখা হয়েছিল। তা থেকে পিছিয়ে থাকলে কল্পিত দামের পেছনে না লুকিয়ে আসল কারণটা খুঁজে বের করুন।"
+  },
+  "53:35": {
+    "reflectionEn": "Five words, and the question is not asking for information. A man has turned away, given a little and then stopped. Now he behaves as if he knew how things will end. Perhaps he trusts a promise about the Hereafter that nobody could keep. Perhaps he keeps his hand shut because he is sure that giving would leave him poor. Either way he is acting as if the unseen lay open in front of him, and it does not. The verse asks him what he has actually seen. I make the same move more often than I admit. Which of my refusals rests on a future I claim to know, and who told me that future?",
+    "reflectionBn": "মাত্র পাঁচটি শব্দ, আর প্রশ্নটা কোনো খবর জানতে চাইছে না। একজন মুখ ফিরিয়ে নিয়েছে, সামান্য দিয়ে থেমে গেছে। এখন সে এমন ভাব করছে, যেন শেষটা কী হবে তা তার জানা। হয়তো সে আখিরাত নিয়ে এমন এক প্রতিশ্রুতিতে ভরসা করছে, যা কারও পক্ষে রাখা সম্ভব নয়। হয়তো সে হাত গুটিয়ে রেখেছে, কারণ তার পাকা ধারণা, দান করলেই সে গরিব হয়ে যাবে। দুই ক্ষেত্রেই সে চলছে যেন গায়েব তার চোখের সামনে খোলা পড়ে আছে, অথচ তা নয়। আয়াতটি তাকে জিজ্ঞেস করে, সে আসলে কী দেখেছে। আমিও একই কাজ করি, যতটা স্বীকার করি তার চেয়ে বেশি বার। আমার কোন ‘না’ দাঁড়িয়ে আছে এমন এক ভবিষ্যতের উপর, যা আমি জানি বলে ধরে নিয়েছি? আর সেই ভবিষ্যতের খবর আমাকে দিল কে?",
+    "pointsEn": [
+      "What do I hold back, whether money, time or kindness, because I am sure of a loss that has not happened yet?",
+      "Whose reassurance about my standing before Allah have I leaned on, as if someone else could answer for me?",
+      "When I speak confidently about how things will turn out, how much of it is knowledge and how much is a guess wearing the clothes of certainty?",
+      "What good did I begin and then stop, and what did I tell myself to make stopping feel reasonable?",
+      "Do I read a verse like this to examine my own giving, or to pass judgement on someone else's?"
+    ],
+    "pointsBn": [
+      "টাকা, সময় বা সদাচরণ, কোনটা আমি আটকে রাখি এমন এক ক্ষতির ভয়ে, যা এখনো ঘটেইনি অথচ আমি নিশ্চিত যে ঘটবে?",
+      "আল্লাহর কাছে আমার অবস্থান নিয়ে কার আশ্বাসে আমি ভর দিয়েছি, যেন আমার হয়ে অন্য কেউ জবাব দিয়ে দেবে?",
+      "সামনে কী ঘটবে তা নিয়ে যখন জোর গলায় কথা বলি, তার কতটা জ্ঞান আর কতটা নিশ্চয়তার পোশাক পরা অনুমান?",
+      "কোন ভালো কাজ আমি শুরু করে মাঝপথে থামিয়ে দিয়েছি? থামাটা যুক্তিসংগত মনে করাতে নিজেকে কী বুঝিয়েছি?",
+      "এমন আয়াত পড়ে আমি কি নিজের দানের হিসাব নিই, নাকি অন্যের দান নিয়ে রায় দিতে বসি?"
+    ],
+    "lessonEn": "Do not act as if you could see the unseen: give without fearing a ruin you cannot foresee, and trust no promise about the Hereafter beyond what Allah has told.",
+    "lessonBn": "গায়েব দেখতে পান এমন ভাব নিয়ে চলবেন না। যে সর্বনাশ আপনি আগে থেকে দেখতে পান না, তার ভয়ে দান থামাবেন না, আর আখিরাত নিয়ে আল্লাহ যা জানিয়েছেন তার বাইরে কারও প্রতিশ্রুতিতে ভরসা করবেন না।"
   }
 };
 
