@@ -1647,6 +1647,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:34": {
+    "sections": [
+      {
+        "h": {
+          "en": "Words Heard at the Threshold",
+          "bn": "দোরগোড়ায় শোনা কথা"
+        },
+        "p": [
+          {
+            "en": "Udkhuluha bi-salam, dhalika yawm al-khulud: enter it in peace; this is the Day of eternity. Five Arabic words close a short passage that began in 50:31, where Paradise is brought near to the God-conscious, not far off. In 50:32 they are told that this is what they were promised, for every returner and keeper, and 50:33 describes them further: whoever feared the Most Merciful unseen and came with a turning heart. This verse is what those people hear. How the opening word of 50:33 attaches to it was taken up in that verse's article and is not repeated here.",
+            "bn": "উদখুলূহা বিসালাম, যালিকা ইয়াওমুল খুলূদ: শান্তির সঙ্গে এতে প্রবেশ করো, এটা চিরস্থায়িত্বের দিন। আরবিতে মাত্র পাঁচ শব্দ, আর এতেই শেষ হয় ছোট একটি অংশ, যার শুরু ৫০:৩১ আয়াতে। সেখানে জান্নাতকে মুত্তাকীদের কাছে আনা হয়, একটুও দূরে নয়। ৫০:৩২ আয়াতে তাদের বলা হয়, এটাই সেই জিনিস যার ওয়াদা তোমাদের দেওয়া হয়েছিল, প্রত্যেক ফিরে আসা ও হেফাজতকারীর জন্য। ৫০:৩৩ আয়াত তাদের আরও চিনিয়ে দেয়: যে না দেখে পরম দয়াময়কে ভয় করেছে আর ফিরে আসা অন্তর নিয়ে হাজির হয়েছে। এ আয়াত সেই মানুষদের কানে পৌঁছানো কথা। ৫০:৩৩ আয়াতের প্রথম শব্দটি এর সঙ্গে কীভাবে জোড়া লাগে, তা ওই আয়াতের প্রবন্ধে আলোচিত হয়েছে, এখানে আবার বলা হচ্ছে না।"
+          },
+          {
+            "en": "Who says it? The verse does not say. Al-Qurtubi and al-Baghawi both open their comment with a passive: it will be said to the people of these qualities, enter it. The Muyassar uses the same form, it will be said to these believers, and as-Sa'di has it will be said to these pious and righteous ones. None of the four names a speaker for the command itself, and this article keeps the same reserve. Who greets them is a separate question, and the answer one early authority gives to it comes below.",
+            "bn": "কথাটা কে বলবেন? আয়াত তা বলে না। কুরতুবী ও বাগাভী দুজনেই কর্তা উহ্য রেখে ব্যাখ্যা শুরু করেন: এই গুণের অধিকারীদের বলা হবে, এতে প্রবেশ করো। মুয়াসসারও একই ধাঁচে বলে, এই মুমিনদের বলা হবে। সা'দী লেখেন, এই মুত্তাকী ও নেককারদের বলা হবে। চারজনের কেউই আদেশটির বক্তার নাম বলেননি, আর এ প্রবন্ধও সেই সংযম মেনে চলবে। তাদের সালাম কে দেবেন, সেটা আলাদা প্রশ্ন। প্রথম যুগের একজন ব্যাখ্যাকার তার যে জবাব দেন, তা সামনে আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Whoever, Many Who Enter",
+          "bn": "বর্ণনা একবচনে, প্রবেশ বহুবচনে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi pauses on a point of grammar. The passage began with man khashiya, whoever feared: a singular verb after a word that is singular in form. Yet the command here is udkhuluha, plural: enter it, all of you. His explanation is brief. He says man can carry the meaning of a plural. In form the word points to one person at a time, while in sense it covers everyone it describes, so the verse can move from whoever to all of you with no break in the sentence. Among the commentaries fetched for this verse, al-Qurtubi alone raises the point.",
+            "bn": "কুরতুবী এখানে ব্যাকরণের একটি বিষয়ে থামেন। অংশটির শুরু হয়েছিল মান খাশিয়া দিয়ে, অর্থাৎ যে ভয় করেছে। শব্দটি গঠনে একবচন, ক্রিয়াটিও একবচন। অথচ এখানে আদেশটি উদখুলূহা, বহুবচন: তোমরা সবাই এতে প্রবেশ করো। তাঁর ব্যাখ্যা ছোট্ট। তিনি বলেন, মান শব্দটি বহুবচনের অর্থ বহন করতে পারে। গঠনে সে একজন একজন করে মানুষকে দেখায়, কিন্তু অর্থে যাদের বর্ণনা দেয় তাদের সবাইকে ধরে। তাই বাক্য না ভেঙেই আয়াত যে থেকে তোমরা সবাই-তে চলে যেতে পারে। এ আয়াতের জন্য আনা তাফসীরগুলোর মধ্যে কেবল কুরতুবীই প্রসঙ্গটি তুলেছেন।"
+          },
+          {
+            "en": "The it in udkhuluha is Paradise. Ibn Kathir, al-Baghawi and the Muyassar say so outright, and at-Tabari paraphrases enter this Paradise. The pronoun reaches back to al-janna in 50:31, the Paradise brought near. That the description in 50:33 is singular, a fear and a heart that each person carries alone, while the entry is plural, is this article's own observation. Each comes with a heart of his own, and they go in together. The grammar does not make that point by itself; it only lets a reader notice it.",
+            "bn": "উদখুলূহা শব্দের হা, অর্থাৎ এতে, বলতে জান্নাত। ইবন কাসীর, বাগাভী ও মুয়াসসার সরাসরি তা বলেন, আর তাবারী ব্যাখ্যায় লেখেন: এই জান্নাতে প্রবেশ করো। সর্বনামটি ফিরে যায় ৫০:৩১ আয়াতের আল-জান্নাহ শব্দে, যে জান্নাতকে কাছে আনা হয়েছে। ৫০:৩৩ আয়াতের বর্ণনা একবচনে, কারণ ভয় আর অন্তর প্রত্যেকে একা বয়ে আনে। কিন্তু প্রবেশ বহুবচনে। এই পর্যবেক্ষণ প্রবন্ধের নিজের। প্রত্যেকে আসে নিজের অন্তর নিয়ে, আর ঢোকে সবাই একসঙ্গে। ব্যাকরণ নিজে এ কথা বলে না, শুধু পাঠককে তা খেয়াল করার সুযোগ দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safe From What Came Before",
+          "bn": "পেছনের সব কষ্ট থেকে নিরাপদ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads bi-salam as security, aman, and lists what it secures them from: worry, anger and punishment, and the hardships you used to meet in the world. The last item looks backward. The door of Paradise is where punishment is held off, and on his reading it is also where the ordinary griefs of a lifetime stop. He then gives Qatada's gloss with his own chain: they were safe from Allah's punishment, and greeting was given to them. In at-Tabari's wording the verb of that second clause has no stated subject.",
+            "bn": "তাবারী বিসালাম পড়েন নিরাপত্তা, আমান অর্থে, আর কী থেকে নিরাপত্তা তার তালিকাও দেন: দুশ্চিন্তা, ক্রোধ ও শাস্তি থেকে, আর দুনিয়ায় তোমরা যেসব কষ্টের মুখোমুখি হতে তা থেকে। শেষ কথাটা পেছনে ফিরে তাকায়। জান্নাতের দরজায় শাস্তি তো থেমে যায়ই, তাঁর ব্যাখ্যায় সেখানেই থেমে যায় সারা জীবনের সাধারণ দুঃখগুলোও। এরপর তিনি নিজের সনদে কাতাদার ব্যাখ্যা আনেন: তারা আল্লাহর শাস্তি থেকে নিরাপদ রইল, আর তাদের সালাম দেওয়া হলো। তাবারীর শব্দে দ্বিতীয় বাক্যাংশের ক্রিয়াটির কর্তা উল্লেখ নেই।"
+          },
+          {
+            "en": "Ibn Kathir cites the same Qatada with the subject filled in: they were safe from Allah's punishment, and the angels of Allah greeted them. The abridged English of his commentary gives the same two halves, security from the torment and the angels' salam, according to Qatada's explanation. So in Qatada's reading, as both commentators relay it, the word does two jobs at once: it removes a danger and it brings a greeting. Neither commentator sets it against any other reading or adds a reading of his own.",
+            "bn": "ইবন কাসীর একই কাতাদার কথা আনেন, তবে কর্তাসহ: তারা আল্লাহর শাস্তি থেকে নিরাপদ রইল, আর আল্লাহর ফেরেশতারা তাদের সালাম দিলেন। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও একই দুই অংশ আছে, কাতাদার ব্যাখ্যা অনুযায়ী আজাব থেকে নিরাপত্তা আর ফেরেশতাদের সালাম। অর্থাৎ দুই তাফসীরকারের বর্ণনায় কাতাদার পাঠে শব্দটি একসঙ্গে দুটি কাজ করে। বিপদ সরিয়ে দেয়, আবার অভ্যর্থনাও নিয়ে আসে। তাঁদের কেউই একে অন্য কোনো পাঠের মুখোমুখি দাঁড় করাননি, নিজের কোনো পাঠও যোগ করেননি।"
+          },
+          {
+            "en": "The Muyassar and as-Sa'di use almost the same sentence: an entry joined to safety from blights and evils, in which every hardship is kept away. As-Sa'di then adds his own clause: there is no break in their bliss, and nothing to muddy or spoil it. That pair names something most joys in this world carry, a small shadow that comes in with them, and he says it will be absent. Where at-Tabari counted the griefs that are left outside, as-Sa'di describes the joy that is let in.",
+            "bn": "মুয়াসসার ও সা'দী প্রায় একই বাক্য ব্যবহার করেন: এমন প্রবেশ, যার সঙ্গে আছে সব আপদ ও অনিষ্ট থেকে নিরাপত্তা, আর যেখানে সব অপ্রিয় জিনিস থেকে তারা নিরাপদ। সা'দী তারপর নিজের একটি বাক্য জোড়েন: তাদের নিয়ামতে কোনো ছেদ নেই, তাকে ঘোলা বা বিস্বাদ করার কিছুও নেই। দুনিয়ার বেশিরভাগ আনন্দের সঙ্গে একটা হালকা ছায়া লেগে থাকে। সা'দী বলছেন, সেখানে সেই ছায়া থাকবে না। তাবারী গুনেছেন কোন দুঃখগুলো বাইরে পড়ে থাকবে, আর সা'দী বর্ণনা দেন ভেতরে ঢোকা আনন্দের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safety, Greeting, or Lasting Gift",
+          "bn": "নিরাপত্তা, সালাম, নাকি অফুরান নিয়ামত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi set out the word's range in nearly identical lines. First, with safety from punishment; al-Baghawi adds, and from worries. Then, introduced by qila, it has been said: with salam from Allah and His angels upon them. Then a third, again with qila: with safety from the blessings ever passing away. Neither scholar names who held each view, and neither picks among them. The form qila marks them as reported opinions, set side by side, and the article leaves them that way.",
+            "bn": "কুরতুবী ও বাগাভী প্রায় একই ভাষায় শব্দটির অর্থের পরিসর তুলে ধরেন। প্রথমত, শাস্তি থেকে নিরাপত্তাসহ। বাগাভী সঙ্গে যোগ করেন, দুশ্চিন্তা থেকেও। তারপর কীলা, অর্থাৎ বলা হয়েছে, এই শব্দ দিয়ে আনেন: তাদের প্রতি আল্লাহ ও তাঁর ফেরেশতাদের সালামসহ। তারপর তৃতীয় অর্থ, আবারও কীলা দিয়ে: নিয়ামত কখনো ফুরিয়ে যাওয়া থেকে নিরাপত্তাসহ। কোন মত কার, তা তাঁরা কেউ বলেননি, কোনোটিকে বেছেও নেননি। কীলা শব্দটি বুঝিয়ে দেয় যে এগুলো বর্ণিত মত, পাশাপাশি রাখা। প্রবন্ধও এগুলোকে সেভাবেই রেখে দিচ্ছে।"
+          },
+          {
+            "en": "Two English-language sources on quranx frame the word the same way, as a choice between meanings. Al-Jalalayn gives secure from every fear, or else with a greeting, and explains the second as greet and enter. Sayyid Abul A'la Maududi says that if salam is taken as peace and security, the sense is enter safe from every grief, sorrow and anxiety; if it is taken as the greeting itself, the sense is enter welcomed with salam by Allah and His angels. He too leaves both standing.",
+            "bn": "কুরআনএক্স ওয়েবসাইটে ইংরেজিতে পাওয়া দুটি সূত্রও শব্দটিকে একইভাবে দেখে, কয়েকটি অর্থের মধ্যে বাছাইয়ের প্রশ্ন হিসেবে। জালালাইন বলে, সব ভয় থেকে নিরাপদ হয়ে, নয়তো সালামসহ। দ্বিতীয়টির ব্যাখ্যা দেয় এভাবে: সালাম দাও আর প্রবেশ করো। সাইয়্যেদ আবুল আ'লা মওদূদী বলেন, সালাম যদি শান্তি ও নিরাপত্তা অর্থে ধরা হয়, তাহলে মানে দাঁড়ায় সব দুঃখ, শোক ও উদ্বেগ থেকে মুক্ত হয়ে প্রবেশ করো। আর যদি সালাম মানে অভিবাদনই হয়, তবে অর্থ হবে আল্লাহ ও তাঁর ফেরেশতাদের সালামে স্বাগত হয়ে প্রবেশ করো। তিনিও দুটোকেই রেখে দেন।"
+          },
+          {
+            "en": "This article does not decide among them, and the sources give it no reason to. One remark only. Qatada's gloss, as at-Tabari and Ibn Kathir relay it, already holds two of the meanings together, safety and greeting, so the readings need not exclude each other. That is an observation about how the sources overlap, not a ruling between them. The third reading, safety from the blessings ever passing, is taken up again below, because it is the one that leans toward the second half of the verse.",
+            "bn": "এ প্রবন্ধ এদের মধ্যে কোনো রায় দিচ্ছে না, সূত্রগুলোও তেমন কোনো কারণ দেয় না। শুধু একটি কথা। তাবারী ও ইবন কাসীরের বর্ণনায় কাতাদার ব্যাখ্যায় দুটি অর্থ আগে থেকেই একসঙ্গে আছে, নিরাপত্তা আর সালাম। কাজেই পাঠগুলো একে অন্যকে বাতিল করে দেয়, এমন নয়। এটা সূত্রগুলো কোথায় মিলে যায় তার পর্যবেক্ষণ, তাদের মধ্যে ফয়সালা নয়। তৃতীয় পাঠটি, নিয়ামত ফুরিয়ে যাওয়া থেকে নিরাপত্তা, নিচে আবার আসবে, কারণ এটাই আয়াতের দ্বিতীয় অর্ধের দিকে ঝুঁকে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Death, No Moving On",
+          "bn": "মৃত্যু নেই, স্থানান্তরও নেই"
+        },
+        "p": [
+          {
+            "en": "Dhalika yawm al-khulud: that is the Day of eternity. At-Tabari reads the pointer dhalika back over the whole scene. In his paraphrase Allah says: this that I have described to you, people, of My bringing into Paradise whomever I bring in, is the day of people's entry into Paradise, remaining in it without end. On his reading the day takes its name from what begins on it. The entry happens once, at a moment; what it opens onto has no last moment at all.",
+            "bn": "যালিকা ইয়াওমুল খুলূদ: এটা চিরস্থায়িত্বের দিন। তাবারী যালিকা শব্দের ইশারা পুরো দৃশ্যের উপর ফিরিয়ে নেন। তাঁর ব্যাখ্যায় আল্লাহ বলছেন: হে মানুষ, যাকে আমি জান্নাতে প্রবেশ করাই তাকে প্রবেশ করানোর যে বিবরণ তোমাদের দিলাম, সেটা মানুষের জান্নাতে প্রবেশের দিন, যেখানে তারা থাকবে সীমাহীন কাল। তাঁর পাঠে দিনটির নাম হয়েছে সেদিন যা শুরু হয় তা দিয়ে। প্রবেশ ঘটে একবার, নির্দিষ্ট এক মুহূর্তে। কিন্তু যার দিকে তা খোলে, তার কোনো শেষ মুহূর্ত নেই।"
+          },
+          {
+            "en": "He then quotes Qatada, who swears to it: they have been made eternal, by Allah, so they do not die; they have settled, so they do not move on; they have been blessed, so they do not fall into misery. Each clause sets a gift against the loss that ends it in this world. A life here ends in death; a home here is left for another; comfort here gives way to hardship. Qatada names all three losses and shuts each of them out.",
+            "bn": "এরপর তাবারী কাতাদার কথা আনেন, যিনি কসম খেয়ে বলেন: আল্লাহর কসম, তাদের চিরস্থায়ী করা হয়েছে, তাই তারা মরবে না। তারা স্থায়ী হয়েছে, তাই অন্য কোথাও সরে যাবে না। তারা নিয়ামত পেয়েছে, তাই কখনো দুর্দশায় পড়বে না। প্রতিটি বাক্য এক একটি দানকে দাঁড় করায় সেই ক্ষতির বিপরীতে, যা দুনিয়ায় ওই দানকে শেষ করে দেয়। এখানে জীবন শেষ হয় মৃত্যুতে, ঘর ছেড়ে যেতে হয় অন্য ঘরে, আরাম বদলে যায় কষ্টে। কাতাদা তিনটি ক্ষতির নামই নেন, আর প্রতিটির পথ বন্ধ করে দেন।"
+          },
+          {
+            "en": "Ibn Kathir's wording runs close: they remain in Paradise forever, never dying, never moving away, and they do not seek any change from it. That last phrase, la yabghuna 'anha hiwala, is word for word the close of 18:108, though Ibn Kathir does not cite that verse here. As-Sa'di calls it the day that has no ending and no death, and none of the things that cloud a life. The Muyassar says simply: that is the Day of eternity, without interruption.",
+            "bn": "ইবন কাসীরের ভাষাও কাছাকাছি: তারা চিরকাল জান্নাতে থাকবে, কখনো মরবে না, কখনো সেখান থেকে সরবে না, আর সেখান থেকে কোনো বদলও চাইবে না। শেষ কথাটি, লা ইয়াবগূনা আনহা হিওয়ালা, হুবহু ১৮:১০৮ আয়াতের শেষাংশ। তবে ইবন কাসীর এখানে ওই আয়াতের উল্লেখ করেননি। সা'দী বলেন, এ এমন দিন যার কোনো অবসান নেই, মৃত্যু নেই, জীবন ঘোলা করার মতো কিছুই নেই। মুয়াসসার সংক্ষেপে বলে: এটাই চিরস্থায়িত্বের দিন, কোনো ছেদ ছাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Days Named in Qaf",
+          "bn": "সূরা কাফে নাম পাওয়া তিন দিন"
+        },
+        "p": [
+          {
+            "en": "The words dhalika yawm, that is the Day of, occur three times in this surah. In 50:20 the horn is blown: that is the Day of the threat. Here: that is the Day of eternity. In 50:42 they hear the Blast in truth: that is the Day of coming forth. The article on 50:20 already set the threat beside the promise, so a pointer back to it is enough. The pattern itself is the article's own observation from the surah's text; none of the commentaries fetched for this verse draws it.",
+            "bn": "যালিকা ইয়াওম, অর্থাৎ এটা অমুক দিন, কথাটি এ সূরায় তিনবার এসেছে। ৫০:২০ আয়াতে শিঙায় ফুঁ দেওয়া হয়: এটা হুঁশিয়ারির দিন। এখানে: এটা চিরস্থায়িত্বের দিন। ৫০:৪২ আয়াতে তারা সত্যসহ মহানাদ শুনবে: এটা বের হয়ে আসার দিন। হুঁশিয়ারি আর প্রতিশ্রুতিকে পাশাপাশি রাখার কাজটি ৫০:২০ আয়াতের প্রবন্ধে হয়ে গেছে, তাই সেদিকে শুধু ইশারাই যথেষ্ট। এই মিলটুকু সূরার পাঠ থেকে প্রবন্ধের নিজের পর্যবেক্ষণ। এ আয়াতের জন্য আনা কোনো তাফসীর তা দেখায়নি।"
+          },
+          {
+            "en": "Within the verse, the command comes before the name. People are first told to enter in peace, and only then told what day it is. If the peace includes, as the third reported reading in al-Qurtubi and al-Baghawi has it, safety from the blessings ever passing away, then the name that follows says the same thing a second time, as a fact about the day rather than a promise about the gift. As-Sa'di's gloss on the name, no ending and no death, points the same way. The link between the halves is this article's reading.",
+            "bn": "আয়াতের ভেতরে আদেশ আগে, নাম পরে। মানুষকে প্রথমে বলা হয় শান্তির সঙ্গে প্রবেশ করো, তারপর জানানো হয় এটা কোন দিন। কুরতুবী ও বাগাভীর উদ্ধৃত তৃতীয় মতে শান্তির মধ্যে যদি নিয়ামত কখনো না ফুরানোর নিরাপত্তাও থাকে, তবে পরের নামটি সেই কথাই দ্বিতীয়বার বলে। একবার দানের প্রতিশ্রুতি হিসেবে, আরেকবার দিনটির পরিচয় হিসেবে। দিনটির নামের ব্যাখ্যায় সা'দীর কথা, কোনো অবসান নেই, মৃত্যু নেই, একই দিকে ইশারা করে। দুই অংশের এই সংযোগ প্রবন্ধের নিজের পাঠ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Narration on This Verse",
+          "bn": "এ আয়াতে কোনো বর্ণনা নেই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it. The reports nearby belong to neighbouring verses. In the abridged English of Ibn Kathir, the narrations about Hell asking for more stand on 50:30, and the man who remembered Allah alone and wept is cited on 50:33, whose article discusses it. On 50:35, the next verse, Ibn Kathir compares and with Us is more to 10:26 and mentions a report in Muslim, from Suhayb, about the word more. That belongs to the next verse's discussion and is left there.",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীরই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। কাছাকাছি যেসব বর্ণনা আছে, সেগুলো পাশের আয়াতগুলোর। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে জাহান্নামের আরও চাওয়ার বর্ণনাগুলো ৫০:৩০ আয়াতের আলোচনায়। নির্জনে আল্লাহকে স্মরণ করে কেঁদে ফেলা মানুষের কথা এসেছে ৫০:৩৩ আয়াতে, আর সেটা ওই আয়াতের প্রবন্ধে আলোচিত। পরের আয়াত ৫০:৩৫-এ ইবন কাসীর আমার কাছে আরও আছে কথাটিকে ১০:২৬ আয়াতের সঙ্গে মিলিয়ে দেখেন, আর আরও শব্দটি নিয়ে সুহাইব (রাঃ) থেকে মুসলিমের একটি বর্ণনার উল্লেখ করেন। সেটা পরের আয়াতের আলোচনা, তাই সেখানেই থাকুক।"
+          },
+          {
+            "en": "One caution follows from the verse's shape. The words are addressed to people described by their qualities in 50:32 and 50:33, not by name, family or group. The verse tells the reader what will be said to such people. It gives no one the standing to say it now about another person, or to withhold it from anyone. What a reader can do with the verse is the subject of the last section: to ask what he is carrying toward that door, and what he will still be carrying when he reaches it.",
+            "bn": "আয়াতের গড়ন থেকেই একটা সতর্কতা আসে। কথাগুলো বলা হয়েছে ৫০:৩২ ও ৫০:৩৩ আয়াতে গুণ দিয়ে চেনানো মানুষদের, নাম, বংশ বা দল দিয়ে নয়। আয়াত পাঠককে জানায়, এমন মানুষদের কী বলা হবে। অন্য কারও ব্যাপারে আজই সে কথা ঘোষণা করার, বা কাউকে তা থেকে বঞ্চিত বলে দেওয়ার অধিকার কাউকে দেয় না। পাঠক এ আয়াত নিয়ে কী করতে পারেন, সেটা শেষ অংশের বিষয়। নিজেকে জিজ্ঞেস করা, ওই দরজার দিকে আমি কী বয়ে নিয়ে যাচ্ছি, আর সেখানে পৌঁছানোর সময়ও কী আমার সঙ্গে থেকে যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rehearsing the Word Salam",
+          "bn": "সালাম শব্দের মহড়া"
+        },
+        "p": [
+          {
+            "en": "Read with at-Tabari, the verse names what will be left outside: worry, anger, punishment, the hardships of the world. Most readers can name the ones they carry today. The verse does not ask anyone to pretend those away. It sets them, limited and dated, before a day that has no end, and a worry that feels total grows smaller against a horizon that long. That is not a promise about any one person's outcome. It is a sense of proportion the verse offers to whoever believes it.",
+            "bn": "তাবারীর ব্যাখ্যা ধরে পড়লে আয়াতটি বলে দেয়, কী কী বাইরে পড়ে থাকবে: দুশ্চিন্তা, ক্রোধ, শাস্তি, দুনিয়ার কষ্ট। আজ নিজে কোনগুলো বয়ে বেড়াচ্ছেন, বেশিরভাগ পাঠকই তা বলতে পারবেন। আয়াত সেগুলোকে না দেখার ভান করতে বলে না। বরং সীমিত, মেয়াদি সেই কষ্টগুলোকে দাঁড় করায় এমন এক দিনের সামনে যার কোনো শেষ নেই। এত দীর্ঘ দিগন্তের পাশে যে দুশ্চিন্তাকে সব কিছু মনে হয়, সেটাও ছোট হয়ে আসে। এটা কোনো একজন মানুষের পরিণতি নিয়ে প্রতিশ্রুতি নয়। এ হলো অনুপাতের বোধ, যা আয়াতটি বিশ্বাসী যে কাউকে দেয়।"
+          },
+          {
+            "en": "Two smaller habits follow, and both are this article's application, not a commentator's. One is to let as-Sa'di's phrase, a bliss with nothing to muddy it, loosen the grip on joys that do end, so that they are enjoyed without the demand that they last. The other is the word salam itself. A believer says it many times a day, at doors and in gatherings. Saying it with intent, as a real wish for the other person's safety, is a small rehearsal of the word that, on some of the readings above, will be heard at the last door.",
+            "bn": "এখান থেকে দুটি ছোট অভ্যাস আসে, আর দুটোই এ প্রবন্ধের প্রয়োগ, কোনো তাফসীরকারের কথা নয়। একটি হলো সা'দীর সেই কথা, যে নিয়ামতকে ঘোলা করার কিছু নেই, তা দিয়ে ফুরিয়ে যাওয়া আনন্দগুলোর উপর মুঠো আলগা করা। তখন সেগুলো উপভোগ করা যায়, স্থায়ী হওয়ার দাবি ছাড়াই। অন্যটি সালাম শব্দটি নিজেই। একজন মুমিন দিনে বহুবার তা বলেন, দরজায়, মজলিসে। অন্যের নিরাপত্তার সত্যিকারের কামনা নিয়ে মন থেকে বলা সালাম যেন সেই শব্দের ছোট্ট মহড়া, যা ওপরের কয়েকটি পাঠ অনুযায়ী শেষ দরজায় শোনা যাবে।"
+          }
+        ]
+      }
+    ]
+  },
   "50:37": {
     "sections": [
       {

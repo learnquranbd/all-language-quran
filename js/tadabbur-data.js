@@ -38551,6 +38551,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Tangled talk carries off only a heart already leaning away; guard your own turning towards the Qur'an, and never use this verse to judge another person's heart.",
     "lessonBn": "জট পাকানো কথা কেবল সেই হৃদয়কেই ভাসিয়ে নেয়, যা আগে থেকে সরে যাচ্ছিল। কুরআনের দিকে নিজের মুখ ফেরানোকে আগলে রাখুন, আর এ আয়াত দিয়ে কখনো অন্যের হৃদয়ের বিচার করবেন না।"
+  },
+  "50:34": {
+    "reflectionEn": "Two words open the door: enter it in peace. Then the day is given a name: the Day of eternity. Everything that spoiled joy in this world is answered here. Worry, punishment and the hardships people met on earth are left outside. Even the quiet fear that every good thing will end has no place, because this day opens onto no ending: no death, no leaving, no wish to be anywhere else. The verse is the second half of a sentence. The first half, just before it, says who hears these words: a person who feared the Most Merciful unseen and came with a heart that kept turning back to Him. Am I becoming someone for whom that sentence will be finished?",
+    "reflectionBn": "দুটি কথায় দরজা খুলে যায়: শান্তির সঙ্গে এতে প্রবেশ করো। তারপর দিনটার একটা নাম দেওয়া হয়: চিরস্থায়িত্বের দিন। দুনিয়ায় যা কিছু আনন্দকে মাটি করে দিত, তার জবাব এখানে। দুশ্চিন্তা, শাস্তি আর পৃথিবীতে সওয়া কষ্টগুলো দরজার বাইরেই পড়ে থাকে। প্রতিটি ভালো জিনিস একদিন ফুরিয়ে যাবে, মনের ভেতরের সেই চাপা ভয়টারও সেখানে জায়গা নেই। কারণ এ দিনের পরে আর কোনো শেষ নেই। মৃত্যু নেই, চলে যাওয়া নেই, অন্য কোথাও যাওয়ার ইচ্ছাটুকুও নেই। আয়াতটি আসলে একটি বাক্যের দ্বিতীয় অর্ধেক। প্রথম অর্ধেক ঠিক আগের আয়াতে, আর সেটাই বলে দেয় কে এ কথা শুনবে: যে না দেখে পরম দয়াময়কে ভয় করেছে, আর এমন অন্তর নিয়ে এসেছে যা বারবার তাঁর দিকে ফিরেছে। আমি কি এমন মানুষ হয়ে উঠছি, যার বেলায় বাক্যটা পূর্ণ হবে?",
+    "pointsEn": [
+      "Which worry do I carry on most days, and have I ever pictured the moment it is left outside a door for good?",
+      "When something good comes to me, how much of the joy is already spoiled by knowing that it will end?",
+      "If the word at that door is peace, how much peace do the people who come to my own door receive from me?",
+      "What am I doing this month to build the heart described in the verse before this one, the heart that hears these words?",
+      "Do I speak of Paradise as a real home I am walking towards, or only as a word I have heard all my life?"
+    ],
+    "pointsBn": [
+      "কোন দুশ্চিন্তা আমি প্রায় প্রতিদিন বয়ে বেড়াই? কখনো কি কল্পনা করেছি, এমন এক দরজার বাইরে সেটা চিরদিনের মতো পড়ে থাকবে?",
+      "ভালো কিছু হাতে এলে, ফুরিয়ে যাবে এই ভাবনাতেই আমার আনন্দের কতখানি আগেভাগে নষ্ট হয়ে যায়?",
+      "সেই দরজায় যদি প্রথম কথাটাই হয় শান্তি, তাহলে আমার দরজায় যারা আসে, তারা আমার কাছ থেকে কতটুকু শান্তি পায়?",
+      "আগের আয়াতে যে অন্তরের বর্ণনা, যে অন্তর এই ডাক শুনবে, তা গড়ে তুলতে এ মাসে আমি কী করছি?",
+      "জান্নাতের কথা কি আমি এমন এক বাস্তব ঠিকানা হিসেবে বলি যার দিকে হাঁটছি, নাকি সারা জীবন শুনে আসা একটা শব্দ হিসেবে?"
+    ],
+    "lessonEn": "Fear Allah unseen and keep turning back to Him, so you may hear 'enter in peace'; let a joy that never ends loosen your grip on joys that do.",
+    "lessonBn": "না দেখেও আল্লাহকে ভয় করুন আর বারবার তাঁর দিকে ফিরে আসুন, যেন 'শান্তির সঙ্গে প্রবেশ করো' ডাকটা শুনতে পান। যে আনন্দ কখনো ফুরাবে না, তার আশায় ফুরিয়ে যাওয়া আনন্দগুলোর উপর মুঠো আলগা করুন।"
   }
 };
 
