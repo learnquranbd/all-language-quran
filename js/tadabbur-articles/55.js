@@ -2499,6 +2499,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Branches, Water",
+          "bn": "ডালপালার পরে পানি"
+        },
+        "p": [
+          {
+            "en": "Fihima aynani tajriyan: in both of them are two springs, flowing. The verse is three Arabic words long, and it belongs to the first description of gardens in Surah ar-Rahman. That description opened at 55:46 with a promise of two gardens for whoever fears the standing before his Lord; the article on that verse discusses who is meant and which gardens these are. At 55:48 the gardens were given their first quality, spreading branches. Here a second arrives: water. At 55:52 a third will follow, every fruit in two kinds.",
+            "bn": "ফীহিমা আইনানি তাজরিয়ান: দুই বাগানেই আছে দুটি ঝরনা, বয়ে চলা। আরবিতে আয়াতটি মাত্র তিনটি শব্দের। সূরা আর-রহমানে বাগানের যে প্রথম বর্ণনা, এ আয়াত তারই অংশ। সে বর্ণনা শুরু হয়েছিল ৫৫:৪৬ আয়াতে, যেখানে রবের সামনে দাঁড়ানোর ভয় যে রাখে তাকে দুটি বাগানের প্রতিশ্রুতি দেওয়া হয়েছে। সে লোক কে আর বাগান দুটি কোনগুলো, তা ওই আয়াতের প্রবন্ধে আলোচিত হয়েছে। ৫৫:৪৮ আয়াতে বাগান দুটির প্রথম গুণ এসেছিল: ছড়ানো ডালপালা। এখানে এল দ্বিতীয় গুণ, পানি। ৫৫:৫২ আয়াতে আসবে তৃতীয়টি: প্রতিটি ফল দুই রকমের।"
+          },
+          {
+            "en": "Between each of these gifts the refrain returns, at 55:49 and again at 55:51: so which of the favours of your Lord would you two deny? The pattern is worth noticing before any commentary is opened. The surah does not give a long description and then ask one question at the end. It names one feature, stops, and asks; names the next, stops, and asks again. Branches, then the question. Springs, then the question. Fruit, then the question. Each gift is held up by itself, and the listener is given room to take it in before the next one comes.",
+            "bn": "প্রতিটি দানের মাঝখানে ফিরে আসে সেই প্রশ্ন, ৫৫:৪৯ আয়াতে, আবার ৫৫:৫১ আয়াতে: তোমরা দুই দল তোমাদের রবের কোন কোন নিয়ামত অস্বীকার করবে? কোনো তাফসীর খোলার আগেই ধরনটা চোখে পড়ার মতো। সূরাটি লম্বা একটা বর্ণনা দিয়ে শেষে একবার প্রশ্ন করে না। একটা গুণের কথা বলে থামে, তারপর প্রশ্ন করে। পরের গুণের কথা বলে আবার থামে, আবার প্রশ্ন। ডালপালা, তারপর প্রশ্ন। ঝরনা, তারপর প্রশ্ন। ফল, তারপর প্রশ্ন। প্রতিটি দানকে আলাদা করে সামনে রাখা হয়, যাতে পরেরটা আসার আগে শ্রোতা আগেরটা মনে গেঁথে নিতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Word a Dual",
+          "bn": "প্রতিটি শব্দই দ্বিবচন"
+        },
+        "p": [
+          {
+            "en": "Each of the three words is in the dual. Fihima means in the two of them, and the two are the gardens of 55:46. Aynani is the dual of ayn, a spring. Tajriyan is a dual verb in the present tense, they flow, so the picture is of water in motion. Al-Muyassar gives the plainest gloss: in these two gardens are two springs of water running through them, khilalahuma. At-Tabari's comment uses almost the same words and then, like the verse itself, moves straight on to the refrain.",
+            "bn": "তিনটি শব্দের প্রতিটিই দ্বিবচন। ফীহিমা মানে ওই দুটির মধ্যে, আর দুটি হলো ৫৫:৪৬ আয়াতের বাগান দুটি। আইনানি হলো আইন শব্দের দ্বিবচন, আইন মানে ঝরনা। তাজরিয়ান বর্তমান কালের দ্বিবচন ক্রিয়া: দুটি বয়ে চলে। ছবিটা তাই চলমান পানির। মুয়াসসার সবচেয়ে সরল ব্যাখ্যা দেয়: এই দুই বাগানে আছে পানির দুটি ঝরনা, যা বাগান দুটির ভেতর দিয়ে বয়ে যায়, খিলালাহুমা। তাবারীর মন্তব্যেও প্রায় একই শব্দ। তারপর তিনিও, আয়াতের মতোই, সোজা চলে যান সেই প্রশ্নে।"
+          },
+          {
+            "en": "The two translations on this site read the count differently. The English keeps the Arabic's own shape: in both of them are two springs. The Bengali says there are two springs in each garden, which would make four. The glosses of al-Muyassar and at-Tabari speak of two springs in the two gardens, and none of the commentaries fetched for this verse gives each garden two springs of its own. The Bengali has made a choice the Arabic words leave open, and a reader should know where the verse ends and the rendering begins.",
+            "bn": "সংখ্যাটা এ সাইটের দুই অনুবাদ দুইভাবে পড়েছে। ইংরেজি অনুবাদ আরবির গড়নটাই রেখেছে: দুটির মধ্যেই আছে দুটি ঝরনা। বাংলা অনুবাদ বলছে, দু’বাগানেই আছে দু’টো করে ঝর্ণা, অর্থাৎ মোট চারটি। মুয়াসসার আর তাবারীর ব্যাখ্যায় আছে দুই বাগানে দুটি ঝরনার কথা। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই প্রতিটি বাগানকে আলাদা দুটি ঝরনা দেয়নি। আরবি শব্দ যে প্রশ্ন খোলা রেখেছে, বাংলা অনুবাদ সেখানে একটা দিক বেছে নিয়েছে। আয়াত কোথায় শেষ আর অনুবাদ কোথায় শুরু, পাঠকের তা জানা থাকা ভালো।"
+          },
+          {
+            "en": "Much of what the commentators say on this verse has already been set out in the article on 55:66, which compares these flowing springs with the gushing springs of the second pair. Ibn Kathir's gloss, the names given to the two springs, a reading of one spring in each garden, a saying of Abu Bakr al-Warraq, and the question of which verb ranks higher are all discussed there and are not repeated here. This article turns to what remains in the commentaries: three further readings, and a set of reports that need careful handling.",
+            "bn": "এ আয়াত নিয়ে তাফসীরকারদের অনেক কথা আগেই ৫৫:৬৬ আয়াতের প্রবন্ধে এসেছে। সেখানে এই বয়ে চলা ঝরনার সঙ্গে দ্বিতীয় জোড়া বাগানের উথলে ওঠা ঝরনার তুলনা করা হয়েছে। ইবন কাসীরের ব্যাখ্যা, ঝরনা দুটির নাম, প্রতিটি বাগানে একটি করে ঝরনা থাকার ব্যাখ্যা, আবু বকর ওয়াররাকের একটি কথা, আর কোন ক্রিয়াটি বেশি জোরালো সেই প্রশ্ন, সবই সেখানে আলোচিত। এখানে সেগুলোর পুনরাবৃত্তি হবে না। এ প্রবন্ধ তাফসীরের বাকি অংশের দিকে যাবে: আরও তিনটি ব্যাখ্যা, আর কিছু বর্ণনা যেগুলো সাবধানে ধরতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Water, or Water and Wine",
+          "bn": "পানি, নাকি পানি ও শরাব"
+        },
+        "p": [
+          {
+            "en": "One report gives the two springs different contents. Ibn Kathir, al-Qurtubi and al-Baghawi all record it from a narrator they name only as Atiyya: one of them is of water ghayr asin, and the other of wine, ladhdhatin li-sh-sharibin, delicious to those who drink. The three give the saying in the same words and add nothing to it. Ghayr asin describes water that does not go stale; the abridged English Ibn Kathir renders it non-standing water. Both phrases are the Qur'an's own wording, found at 47:15.",
+            "bn": "একটি বর্ণনা ঝরনা দুটিতে দুই রকম জিনিসের কথা বলে। ইবন কাসীর, কুরতুবী আর বাগাভী তিনজনই এটি এনেছেন এমন এক বর্ণনাকারী থেকে, যাঁকে তাঁরা শুধু আতিয়্যা নামে উল্লেখ করেন। তাঁর কথা: একটি ঝরনা গাইরি আসিন পানির, অন্যটি শরাবের, লাযযাতিল লিশ-শারিবীন, পানকারীদের জন্য সুস্বাদু। তিনজনই কথাটি একই শব্দে এনেছেন, নিজেরা কিছু যোগ করেননি। গাইরি আসিন মানে এমন পানি যা বাসি হয় না। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ একে বলেছে নন-স্ট্যান্ডিং ওয়াটার, অর্থাৎ যে পানি জমে থাকে না। দুটি কথাই কুরআনের নিজের শব্দ, পাওয়া যায় ৪৭:১৫ আয়াতে।"
+          },
+          {
+            "en": "Beside this stand the glosses that speak only of water. At-Tabari calls them ayna ma', two springs of water, and al-Muyassar likewise says two springs min al-ma', of water. Neither mentions Atiyya's report, and none of the texts consulted weighs the two readings against each other. A reader is therefore left with both: two springs of water, and one spring of water beside one of wine. This article leaves them side by side. The verse itself names springs that flow, and says nothing of what they carry.",
+            "bn": "এর পাশেই আছে সেই ব্যাখ্যাগুলো, যেখানে শুধু পানির কথা। তাবারী বলেন আইনা মা, পানির দুটি ঝরনা। মুয়াসসারও বলে মিনাল মা, পানির দুটি ঝরনা। এঁদের কেউ আতিয়্যার বর্ণনার উল্লেখ করেননি। আর যে লেখাগুলো দেখা হয়েছে, তার কোনোটিই দুই ব্যাখ্যাকে পাল্লায় তুলে মাপেনি। পাঠকের সামনে তাই দুটিই থাকে: দুটিই পানির ঝরনা, অথবা একটি পানির আর একটি শরাবের। এ প্রবন্ধ দুটিকে পাশাপাশিই রেখে দিচ্ছে। আয়াত নিজে শুধু বয়ে চলা ঝরনার কথা বলে, তাতে কী বয়ে যায় তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Flowing With Increase and Honour",
+          "bn": "বাড়তি দান আর সম্মান নিয়ে"
+        },
+        "p": [
+          {
+            "en": "A second line of reports turns from what the springs contain to what their flowing means. Al-Qurtubi gives it from Ibn Abbas (RA): they flow with water, bi-z-ziyada wa-l-karama, with increase and honour from Allah the Exalted upon the people of the Garden. Al-Baghawi gives the same report from Ibn Abbas (RA) in a shorter form: with honour and increase upon the people of the Garden. His wording does not mention water, and it puts honour before increase. Neither commentator gives a chain for it.",
+            "bn": "দ্বিতীয় এক ধারার বর্ণনা ঝরনার ভেতরে কী আছে সে প্রশ্ন ছেড়ে তাকায় তার বয়ে চলার অর্থের দিকে। কুরতুবী এটি এনেছেন ইবন আব্বাস (রাঃ) থেকে: ঝরনা দুটি পানি নিয়ে বয়ে চলে, বিয-যিয়াদাতি ওয়াল-কারামা, জান্নাতবাসীদের প্রতি মহান আল্লাহর পক্ষ থেকে বাড়তি দান আর সম্মান নিয়ে। বাগাভীও ইবন আব্বাস (রাঃ) থেকে একই কথা এনেছেন, তবে ছোট করে: জান্নাতবাসীদের প্রতি সম্মান আর বাড়তি দান নিয়ে। তাঁর ভাষ্যে পানির উল্লেখ নেই, আর সম্মানের কথা আগে, বাড়তির কথা পরে। দুজনের কেউই এর সনদ উল্লেখ করেননি।"
+          },
+          {
+            "en": "On this reading the springs are more than a way of watering a garden. Their flowing is itself a sign of honour from Allah to those He has received. The report does not say what the increase consists of, and this article will not supply a meaning the report does not give. It is enough to see the direction of the reading: a Companion, as two commentators relay him, heard three words about water and understood them as speech about Allah's generosity towards the people of the Garden.",
+            "bn": "এ ব্যাখ্যায় ঝরনা শুধু বাগানে পানি দেওয়ার উপায় নয়। যাঁদের আল্লাহ গ্রহণ করে নিয়েছেন, তাঁদের প্রতি তাঁর দেওয়া সম্মানের চিহ্নই হলো এই বয়ে চলা। বাড়তি দানটা কী, বর্ণনায় তা বলা নেই। বর্ণনা যে অর্থ দেয়নি, এ প্রবন্ধ নিজে থেকে তা জুড়ে দেবে না। ব্যাখ্যাটা কোন দিকে যাচ্ছে, সেটুকু দেখাই যথেষ্ট। দুই তাফসীরকারের বর্ণনামতে, একজন সাহাবী পানি নিয়ে তিনটি শব্দ শুনে তাতে বুঝেছেন জান্নাতবাসীদের প্রতি আল্লাহর উদারতার কথা।"
+          },
+          {
+            "en": "Al-Qurtubi's short passage in fact carries three separate sayings from Ibn Abbas (RA). The first is this one, increase and honour. The second he gives from Ibn Abbas (RA) and al-Hasan together: the springs flow with al-ma' az-zulal, clear, sweet water, followed by the names of the two springs. Al-Baghawi has the same zulal wording from al-Hasan alone. The third saying is a longer description, taken up below. Al-Qurtubi sets the three side by side and does not choose among them.",
+            "bn": "কুরতুবীর ছোট্ট আলোচনায় আসলে ইবন আব্বাস (রাঃ)-এর তিনটি আলাদা কথা আছে। প্রথমটি এই বাড়তি দান আর সম্মানের কথা। দ্বিতীয়টি তিনি এনেছেন ইবন আব্বাস (রাঃ) ও হাসান দুজনের নামে: ঝরনা দুটি বয়ে চলে আল-মাউয যুলাল নিয়ে, অর্থাৎ স্বচ্ছ মিঠা পানি নিয়ে। এরপর আসে ঝরনা দুটির নাম। বাগাভী যুলাল শব্দটি এনেছেন শুধু হাসানের নামে। তৃতীয় কথাটি একটি দীর্ঘ বর্ণনা, যা নিচে আসছে। কুরতুবী তিনটি কথাই পাশাপাশি রেখেছেন, কোনোটিকে বেছে নেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sayings Left Without a Chain",
+          "bn": "সনদহীন কিছু কথা"
+        },
+        "p": [
+          {
+            "en": "The third saying al-Qurtubi relays from Ibn Abbas (RA) is the longest. It compares the two springs with those of this world, many times over, and then describes their pebbles, their soil, their mud and their banks in terms of precious stones and perfumes. Al-Qurtubi gives no chain for it, and neither al-Baghawi nor Ibn Kathir has it in the passages consulted. After it he places Atiyya's report, and then an unnamed line, introduced with qila, it is said, about where the two springs flow from.",
+            "bn": "কুরতুবী ইবন আব্বাস (রাঃ) থেকে যে তৃতীয় কথাটি এনেছেন, সেটাই সবচেয়ে লম্বা। তাতে ঝরনা দুটিকে দুনিয়ার ঝরনার সঙ্গে তুলনা করা হয়েছে, বহু গুণ বড় বলে। তারপর তাদের নুড়ি, মাটি, কাদা আর দুই পাড়ের বর্ণনা এসেছে দামি পাথর আর সুগন্ধির ভাষায়। কুরতুবী এর কোনো সনদ দেননি। যে অংশগুলো দেখা হয়েছে, তাতে বাগাভী বা ইবন কাসীরের কাছেও এটি নেই। এর পরে কুরতুবী রেখেছেন আতিয়্যার বর্ণনা। তারপর কায়লা, অর্থাৎ বলা হয়, শব্দ দিয়ে শুরু হওয়া একটি নামহীন কথা, ঝরনা দুটি কোথা থেকে বের হয় সে বিষয়ে।"
+          },
+          {
+            "en": "This article records that these sayings exist and builds nothing on them. Without a chain a reader cannot see how the long description reached al-Qurtubi, and an unnamed qila gives even less to check. What the commentaries consulted share is much smaller: two springs, flowing, in the two gardens. Paradise is among the things Allah has kept unseen, and a description of it is safest where it keeps to what the sources actually say, without adding colour or measure of its own.",
+            "bn": "এসব কথা যে আছে, এ প্রবন্ধ শুধু সেটুকু জানিয়ে রাখছে, এর উপর কিছু দাঁড় করাচ্ছে না। সনদ না থাকায় পাঠক দেখতে পান না দীর্ঘ বর্ণনাটি কুরতুবীর কাছে কীভাবে পৌঁছেছে। আর নামহীন কায়লা কথায় যাচাই করার মতো কিছু আরও কম। যে তাফসীরগুলো দেখা হয়েছে, সবগুলোতে যা মিলে, তা অনেক ছোট: দুই বাগানে দুটি ঝরনা, বয়ে চলা। জান্নাত সেই জিনিসগুলোর একটি, যা আল্লাহ অদৃশ্য রেখেছেন। তার বর্ণনা সবচেয়ে নিরাপদ থাকে যখন তা সূত্রের কথাতেই থেমে থাকে, নিজে থেকে কোনো রং বা মাপ জুড়ে দেয় না।"
+          },
+          {
+            "en": "No commentary consulted here attaches a hadith of the Prophet ﷺ to this verse, and none gives a cause of revelation for it. Ibn Kathir does quote a narration about gardens of silver and of gold over this group of verses, but it is given on 55:46 and is discussed in the article on that verse. Every reading set out above is the saying of a Companion or of a later scholar, and none of it should be read as a saying of the Prophet ﷺ.",
+            "bn": "যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, আর কোনোটিই এর নাযিলের কোনো প্রেক্ষাপট দেয়নি। এই আয়াতগুচ্ছের আলোচনায় ইবন কাসীর রুপা আর সোনার বাগান নিয়ে একটি বর্ণনা এনেছেন ঠিকই, তবে তা ৫৫:৪৬ আয়াতের অধীনে, আর ওই আয়াতের প্রবন্ধে তা আলোচিত হয়েছে। ওপরে যত ব্যাখ্যা এসেছে, সবই কোনো সাহাবী বা পরবর্তী কোনো আলিমের কথা। এর কোনোটিকেই নবী ﷺ-এর কথা বলে পড়া ঠিক হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made to Flow Where They Wish",
+          "bn": "যেদিকে চান সেদিকে বয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's comment is a single clause, and it says something none of the others says. In those two gardens are two flowing springs, he writes, yufajjirunaha ala ma yuriduna wa-yashtahun: they make them burst forth according to what they want and desire. The subject of the verb is the people of the Garden. The springs are not only described as running; they run at the wish of those who live beside them. The verb he uses, yufajjirunaha, is the one the Qur'an uses of a spring at 76:6.",
+            "bn": "সা’দীর মন্তব্য মাত্র এক বাক্যের, আর তাতে এমন একটা কথা আছে যা আর কেউ বলেননি। তিনি লেখেন, ওই দুই বাগানে আছে দুটি বয়ে চলা ঝরনা, ইউফাজ্জিরূনাহা আলা মা ইউরীদূনা ওয়া ইয়াশতাহূন: তারা যেমন চায় আর যেমন মন চায়, সেভাবে ঝরনাগুলোকে প্রবাহিত করে। ক্রিয়ার কর্তা জান্নাতবাসীরা। ঝরনা কেবল বয়েই চলে না, বয় পাশে যাঁরা থাকেন তাঁদের ইচ্ছা মেনে। তিনি যে ক্রিয়াটি ব্যবহার করেছেন, ইউফাজ্জিরূনাহা, কুরআন ঠিক এ শব্দটিই একটি ঝরনা সম্পর্কে ব্যবহার করেছে ৭৬:৬ আয়াতে।"
+          },
+          {
+            "en": "Taken together, the glosses look at the springs from different sides. In al-Muyassar and at-Tabari the water runs through the gardens, and the attention rests on the place. In the report from Ibn Abbas (RA) the water comes as honour, and the attention rests on the Giver. In as-Sa'di it answers the wishes of the people, and the attention rests on those received. These three need not compete. Each fixes on a different part of the same three words, and none claims to say everything the verse holds.",
+            "bn": "সবগুলো ব্যাখ্যা একসঙ্গে রাখলে দেখা যায়, প্রত্যেকে ঝরনাকে দেখছেন ভিন্ন ভিন্ন দিক থেকে। মুয়াসসার আর তাবারীর কাছে পানি বয়ে যায় বাগানের ভেতর দিয়ে, নজর সেখানে জায়গার দিকে। ইবন আব্বাস (রাঃ)-এর বর্ণনায় পানি আসে সম্মান হয়ে, নজর দাতার দিকে। সা’দীর কাছে পানি সাড়া দেয় জান্নাতবাসীদের ইচ্ছায়, নজর তাঁদের দিকে যাঁদের গ্রহণ করা হয়েছে। এই তিনটি ব্যাখ্যার মধ্যে বিরোধ থাকার দরকার নেই। প্রত্যেকটি একই তিন শব্দের আলাদা একটা দিক ধরে রেখেছে, আর কোনোটিই দাবি করে না যে আয়াতের সব কথা সে বলে ফেলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Assent Before Tasting",
+          "bn": "স্বাদ পাওয়ার আগেই স্বীকার"
+        },
+        "p": [
+          {
+            "en": "The refrain at 55:51 is a sentence the listener has heard many times by now, but what it follows has changed. Earlier in the surah it came after gifts of this world, the earth and its grain, the two seas, and after warnings of the Fire. Here it comes after water in a garden no one has yet seen. The question asks the listener to deny none of it before he has tasted any of it. To accept the springs of the Garden is to accept a report, on trust in the One who gives it.",
+            "bn": "৫৫:৫১ আয়াতের প্রশ্নটি শ্রোতা এতক্ষণে বহুবার শুনেছেন, তবে কীসের পরে তা আসছে, সেটা বদলে গেছে। সূরার শুরুর দিকে প্রশ্নটি এসেছিল দুনিয়ার দানের পরে, যেমন জমিন আর তার শস্য, দুই সাগর। এসেছিল জাহান্নামের সতর্কবাণীর পরেও। এখানে তা আসছে এমন এক বাগানের পানির পরে, যা আজও কেউ দেখেনি। প্রশ্নটি চায়, শ্রোতা এর কিছুই অস্বীকার করবেন না, যদিও এর কিছুরই স্বাদ তিনি এখনো পাননি। জান্নাতের ঝরনা মেনে নেওয়া মানে একটা খবর মেনে নেওয়া, খবরদাতার উপর ভরসা করে।"
+          },
+          {
+            "en": "That trust is not asked of a stranger to water. The listener already lives by water he did not make. It rises in wells and falls from the sky, and he drinks it every day without asking where it came from. A person who has noticed the water of this world, and thanked Allah for it, already knows something of how to receive the promise of water in the next. The refrain joins the two: the One who gives this water is the One who promises those springs, and He asks the same question about both.",
+            "bn": "এ ভরসা এমন কারও কাছে চাওয়া হচ্ছে না, যে পানি চেনে না। শ্রোতা তো এমনিতেই বেঁচে আছেন এমন পানিতে, যা তিনি নিজে বানাননি। সে পানি কুয়ায় উঠে আসে, আকাশ থেকে ঝরে, আর তিনি রোজ তা পান করেন, কোথা থেকে এল তা না ভেবেই। দুনিয়ার পানিকে যিনি খেয়াল করেছেন, আর তার জন্য আল্লাহর শুকরিয়া আদায় করেছেন, আখিরাতের পানির প্রতিশ্রুতি কীভাবে গ্রহণ করতে হয়, তা তিনি কিছুটা জানেন। প্রশ্নটি এই দুই পানিকে জুড়ে দেয়। যিনি এ পানি দেন, তিনিই ওই ঝরনার প্রতিশ্রুতি দেন, আর দুটো নিয়েই তিনি একই প্রশ্ন করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Way to Those Springs",
+          "bn": "ওই ঝরনার পথ"
+        },
+        "p": [
+          {
+            "en": "The springs of 55:50 are not offered to everyone who hears of them. They belong to the gardens promised at 55:46 to the one who fears the standing before his Lord. The commentaries on this verse add no further condition, and they need not; the condition was set four verses earlier. Whatever a reader concludes about the springs, water alone or water and wine, honour and increase, flowing where their owners wish, the way to them is the same, and it begins in this life.",
+            "bn": "৫৫:৫০ আয়াতের ঝরনা সবার জন্য নয়, যে-ই এর কথা শুনুক। এগুলো সেই বাগানের, যার প্রতিশ্রুতি ৫৫:৪৬ আয়াতে দেওয়া হয়েছে রবের সামনে দাঁড়ানোর ভয় যে রাখে তাকে। এ আয়াতের তাফসীরে নতুন কোনো শর্ত যোগ হয়নি, আর হওয়ার দরকারও নেই, শর্ত তো চারটি আয়াত আগেই বলা হয়ে গেছে। ঝরনা নিয়ে পাঠক যে ব্যাখ্যাই নিন, শুধু পানি হোক বা পানি আর শরাব, সম্মান আর বাড়তি দান হোক বা মালিকের ইচ্ছামতো বয়ে চলা, সেখানে পৌঁছানোর পথ একটাই। আর সে পথ শুরু হয় এই দুনিয়াতেই।"
+          },
+          {
+            "en": "The verse also sets a limit on the reader. It describes what Allah has prepared; it does not say which living person will be given it, and it licenses no one to say of another Muslim that these springs are, or are not, his. What it gives each reader is a question about himself. Do I live as one who expects to stand before his Lord? And when water reaches me today, in a glass or in the rain, do I count it among the favours the refrain will not let me deny?",
+            "bn": "আয়াতটি পাঠকের জন্য একটা সীমাও টেনে দেয়। আল্লাহ কী প্রস্তুত রেখেছেন, আয়াত তার বর্ণনা দেয়। কিন্তু কোন জীবিত মানুষ তা পাবে, সেটা বলে না। অন্য কোনো মুসলিম সম্পর্কে এ ঝরনা তার, বা তার নয়, এমন কথা বলার অনুমতিও কাউকে দেয় না। প্রত্যেক পাঠককে আয়াত দেয় নিজের সম্পর্কে একটা প্রশ্ন। রবের সামনে দাঁড়াতে হবে, এ কথা মাথায় রেখে কি আমি বাঁচি? আর আজ গ্লাসে বা বৃষ্টিতে যে পানি আমার কাছে পৌঁছাল, তাকে কি আমি সেই নিয়ামতগুলোর মধ্যে গুনি, যেগুলো অস্বীকার করার সুযোগ প্রশ্নটি আমাকে দেয় না?"
+          }
+        ]
+      }
+    ]
+  },
   "55:54": {
     "sections": [
       {

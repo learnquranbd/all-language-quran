@@ -38991,6 +38991,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Believe the warning of the Fire now, while it is still news you can only hear, and act on it before it becomes a sight no one can turn from.",
     "lessonBn": "জাহান্নামের সতর্কবাণী এখনই বিশ্বাস করুন, যখন তা কেবল কানে শোনা খবর। দেখা জিনিসে পরিণত হওয়ার আগেই সে অনুযায়ী আমল করুন, কারণ তখন আর চোখ ফেরানোর পথ থাকবে না।"
+  },
+  "55:50": {
+    "reflectionEn": "Three words: in both of them are two springs, flowing. The verse gives no more than that, and those who explain it stay close to it. Some say both springs carry water. An early report says one is water that never goes stale and the other a drink that delights. Another reading has the people of the Garden sending the water wherever they wish. No one claims to have seen it. What the verse does let me see is my own day: water reaches me every morning, and I hardly notice. Then the refrain asks which of my Lord's favours I would deny. Must I wait for the springs of the Garden before I learn to thank Him for the water I already have?",
+    "reflectionBn": "তিনটি শব্দ: দুই বাগানেই আছে দুটি ঝরনা, বয়ে চলা। আয়াত এর বেশি কিছু বলে না, আর যাঁরা এর ব্যাখ্যা করেছেন তাঁরাও এর কাছাকাছিই থেকেছেন। কেউ বলেন, দুই ঝরনাতেই পানি। একটি প্রাচীন বর্ণনা বলে, একটিতে এমন পানি যা কখনো বাসি হয় না, অন্যটিতে এমন পানীয় যা পানকারীকে তৃপ্তি দেয়। আরেক ব্যাখ্যায় জান্নাতবাসীরা নিজেরাই পানিকে যেখানে খুশি বইয়ে নেন। কেউই দাবি করেন না যে তিনি তা দেখেছেন। তবে আয়াতটি আমাকে নিজের দিনটা দেখিয়ে দেয়। রোজ সকালে পানি আমার কাছে পৌঁছে যায়, আর আমি খেয়ালই করি না। তারপর সেই প্রশ্ন আসে: রবের কোন নিয়ামত আমি অস্বীকার করব? জান্নাতের ঝরনা পর্যন্ত অপেক্ষা করেই কি আমি শুকরিয়া শিখব, নাকি যে পানি এখনই হাতে আছে তার জন্যই শুরু করব?",
+    "pointsEn": [
+      "What gift reaches me so steadily, like water from a tap, that I have stopped seeing it as a gift at all?",
+      "When I picture Paradise, do I keep to what Allah and His Messenger ﷺ have described, or fill the silence with my own imagination?",
+      "The springs belong to the one who fears standing before his Lord: what would change in my week if that fear guided it?",
+      "What do I direct as I wish today, my time, my money, my words, and where am I sending them?",
+      "Which favour have I, in practice, been denying by complaining about it more than I thank Allah for it?"
+    ],
+    "pointsBn": [
+      "কোন দান আমার কাছে এত নিয়মিত আসে, কলের পানির মতো, যে সেটাকে আর দান বলেই মনে হয় না?",
+      "জান্নাতের কথা ভাবতে গিয়ে আমি কি আল্লাহ ও তাঁর রাসূল ﷺ যা বলেছেন তাতেই থেমে থাকি, নাকি নীরব জায়গাগুলো নিজের কল্পনা দিয়ে ভরে ফেলি?",
+      "এই ঝরনা তার জন্য, যে রবের সামনে দাঁড়ানোর ভয় রাখে। সেই ভয় যদি আমার এই সপ্তাহটা চালাত, কী কী বদলে যেত?",
+      "আমার সময়, টাকা, কথা, আজ যা কিছু আমি নিজের ইচ্ছামতো চালাই, সেগুলো আমি কোন দিকে বইয়ে দিচ্ছি?",
+      "কোন নিয়ামতের জন্য আমি শুকরিয়ার চেয়ে অভিযোগ বেশি করেছি, আর এভাবে কাজে-কর্মে সেটাকেই অস্বীকার করে চলেছি?"
+    ],
+    "lessonEn": "Thank Allah for the water and the gifts that reach you without stopping, and seek His springs through fear of standing before Him, not by picturing what He has kept unseen.",
+    "lessonBn": "যে পানি আর যে দান আপনার কাছে বিরামহীন পৌঁছায়, তার জন্য আল্লাহর শুকরিয়া আদায় করুন। আর তাঁর ঝরনার পথ খুঁজুন তাঁর সামনে দাঁড়ানোর ভয় দিয়ে, তিনি যা অদৃশ্য রেখেছেন তার ছবি কল্পনা করে নয়।"
   }
 };
 
