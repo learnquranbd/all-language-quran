@@ -38691,6 +38691,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The punishment Allah warns of has a Day, and its sign is the sky itself swaying; take the steady sky above you as time to prepare, not a promise that nothing changes.",
     "lessonBn": "আল্লাহ যে আযাবের সতর্কবাণী দিয়েছেন, তার একটি দিন আছে, আর সেদিনের আলামত হলো আকাশের দুলে ওঠা। মাথার উপরের স্থির আকাশকে কিছুই বদলাবে না তার নিশ্চয়তা ভাববেন না, ভাবুন প্রস্তুতির সময়।"
+  },
+  "52:40": {
+    "reflectionEn": "A question that expects the answer no: do you ask them for a payment, so that they are weighed down by the debt? The Messenger ﷺ sent no bill for the message. Nothing he asked of them could explain why they turned away, and the commentators read the verse as clearing that excuse away before anyone could raise it. One of them adds the reverse: far from taking, he gave, even to people whose hearts were still being won. So the burden was never the price. When I hold back from something I know is true, what do I tell myself it would cost me? And is that cost real, or only the most comfortable reason to stay where I am?",
+    "reflectionBn": "প্রশ্নটার উত্তর আগে থেকেই ঠিক করা: না। তুমি কি তাদের কাছে পারিশ্রমিক চাইছ, যার দেনার ভারে তারা নুয়ে পড়েছে? রাসূল ﷺ বার্তা পৌঁছে দিয়ে কারও কাছে কোনো বিল পাঠাননি। তারা যে মুখ ফিরিয়ে নিল, তার কারণ তাঁর কোনো দাবি হতে পারে না। তাফসীরকারেরা আয়াতটিকে এভাবেই পড়েন: অজুহাতটা কেউ তোলার আগেই তা সরিয়ে দেওয়া হলো। তাঁদের একজন উল্টো দিকটাও দেখান। তিনি নেওয়া তো দূরের কথা, বরং দিতেন, এমনকি তাদেরও, যাদের মন তখনো জয় করার চেষ্টা চলছিল। তাহলে বোঝাটা কখনো দামের ছিল না। যে কথাকে আমি সত্য বলে জানি, তা থেকে পিছিয়ে থাকার সময় নিজেকে কী বলি, এর দাম কত পড়বে? সেই দাম কি সত্যিকারের, নাকি যেখানে আছি সেখানেই থেকে যাওয়ার সবচেয়ে আরামদায়ক অজুহাত?",
+    "pointsEn": [
+      "Which good thing do I keep putting off, and what price have I told myself it would cost without ever checking?",
+      "Which small demand of my faith do I complain about as if it were a heavy debt?",
+      "When I invite someone to something good, could they suspect that I want something from them in return?",
+      "Have I given anything, whether time, patience or money, so that another person's heart might come closer to the truth?",
+      "If every excuse I hold were taken away, what would still be keeping me back?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজটা আমি বারবার পিছিয়ে দিচ্ছি? যাচাই না করেই নিজেকে কী দাম শুনিয়ে রেখেছি?",
+      "দ্বীনের কোন ছোট দাবিটা নিয়ে আমি এমনভাবে বিরক্তি দেখাই, যেন তা ভারী দেনা?",
+      "কাউকে ভালো কাজের দিকে ডাকলে সে কি সন্দেহ করতে পারে যে বিনিময়ে আমি তার কাছে কিছু চাই?",
+      "সময়, ধৈর্য বা টাকা, এর কোনোটা কি আমি দিয়েছি, যাতে আরেকজনের মন সত্যের একটু কাছে আসে?",
+      "আমার সব অজুহাত সরিয়ে নিলে তারপরও কোন জিনিসটা আমাকে পিছনে টেনে রাখত?"
+    ],
+    "lessonEn": "The truth was offered free of charge; when you hold back from it, look past the cost you imagine and name the real reason.",
+    "lessonBn": "সত্যকে বিনা মূল্যে সামনে রাখা হয়েছিল। তা থেকে পিছিয়ে থাকলে কল্পিত দামের পেছনে না লুকিয়ে আসল কারণটা খুঁজে বের করুন।"
   }
 };
 

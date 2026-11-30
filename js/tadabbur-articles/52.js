@@ -2055,6 +2055,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "52:40": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Bill Never Sent",
+          "bn": "যে বিল কখনো পাঠানো হয়নি"
+        },
+        "p": [
+          {
+            "en": "Surah at-Tur's run of questions has just asked, in 52:39, whether Allah has daughters while its hearers have sons. The next question turns in a new direction. Am tas'aluhum ajran fa-hum min maghramin muthqalun: or do you ask them for a payment, so that they are weighed down by a debt? The verb is singular, and the you is the Messenger ﷺ. At-Tabari opens his paraphrase on exactly that point: Allah, exalted be His mention, is speaking to His Prophet Muhammad ﷺ.",
+            "bn": "সূরা তূরের প্রশ্নমালা এইমাত্র ৫২:৩৯ আয়াতে জানতে চেয়েছে, আল্লাহর জন্য কি কন্যা আর শ্রোতাদের জন্য পুত্র? পরের প্রশ্নটা মোড় নেয় অন্য দিকে। আম তাসআলুহুম আজরান ফাহুম মিম মাগরামিম মুসকালূন: নাকি তুমি তাদের কাছে পারিশ্রমিক চাইছ, ফলে দেনার ভারে তারা নুয়ে পড়েছে? ক্রিয়াটি একবচন, আর এই 'তুমি' হলেন রাসূল ﷺ। তাবারী তাঁর ব্যাখ্যা শুরুই করেন এ কথা দিয়ে: মহিমান্বিত আল্লাহ এখানে কথা বলছেন তাঁর নবী মুহাম্মাদ ﷺ-এর সঙ্গে।"
+          },
+          {
+            "en": "At-Tabari then spells out the whole question: do you ask these associates, to whom We sent you, O Muhammad, for a reward and a compensation out of their wealth, in return for what you call them to, the oneness of Allah and obedience to Him? The Muyassar renders the opening particle as bal a-, rather, do you, and inserts the address between dashes: O Messenger. As-Sa'di inserts the same words, ya ayyuha ar-rasul. Three commentaries, then, name the addressee aloud, so that no reader mistakes whom the question is put to.",
+            "bn": "এরপর তাবারী পুরো প্রশ্নটা খুলে বলেন: হে মুহাম্মাদ, যে মুশরিকদের কাছে আমি তোমাকে পাঠিয়েছি, তুমি তাদের আল্লাহর একত্ব আর তাঁর আনুগত্যের দিকে ডাকছ। এর বিনিময়ে কি তুমি তাদের সম্পদ থেকে কোনো প্রতিদান আর মূল্য চাইছ? মুয়াসসার শুরুর অব্যয়টিকে পড়ে 'বাল আ' হিসেবে, অর্থাৎ 'বরং তুমি কি', আর মাঝখানে বসিয়ে দেয় সম্বোধন: হে রাসূল। সা'দীও ঠিক এই কথাটি জুড়ে দেন, ইয়া আইয়ুহার রাসূল। তিনটি তাফসীর তাই সম্বোধিত ব্যক্তির নাম স্পষ্ট করে বলে দেয়, যাতে প্রশ্নটা কাকে করা হচ্ছে তা নিয়ে কোনো পাঠকের ভুল না হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Expecting No",
+          "bn": "উত্তর যার আগে থেকেই 'না'"
+        },
+        "p": [
+          {
+            "en": "The question asks for no information. Ibn Kathir writes its answer straight into his gloss: ay, lasta tas'aluhum 'ala dhalika shay'an, that is, you do not ask them anything for it. His abridged English commentary does the same: nay, you do not ask them for a wage. As-Sa'di answers in three Arabic words, laysa al-amru kadhalik, the matter is not so. None of the commentaries treats it as a real enquiry. They read it as a denial dressed as a question, one whose answer the listener already knows and is invited to say.",
+            "bn": "প্রশ্নটা কোনো তথ্য জানতে চায় না। ইবন কাসীর তাঁর ব্যাখ্যার ভেতরেই উত্তরটা লিখে দেন: অর্থাৎ, এর বিনিময়ে তুমি তাদের কাছে কিছুই চাও না। তাঁর সংক্ষিপ্ত ইংরেজি তাফসীরেও একই কথা: না, তুমি তাদের কাছে কোনো পারিশ্রমিক চাও না। সা'দী জবাব দেন তিনটি আরবি শব্দে, লাইসাল আমরু কাযালিক, ব্যাপারটা এমন নয়। কোনো তাফসীরই একে সত্যিকারের জিজ্ঞাসা হিসেবে পড়ে না। সবাই একে পড়েন প্রশ্নের চেহারায় অস্বীকৃতি হিসেবে। এর উত্তর শ্রোতা আগে থেকেই জানে, আর তাকে সেটা নিজের মুখে বলতে ডাকা হচ্ছে।"
+          },
+          {
+            "en": "The small fa- of fa-hum is the hinge. It ties a cause to its effect: had there been a payment, the payment would account for the weight. At-Tabari sets the chain out in full: then they, from the heaviness of the debt you had laid on them, would be unable to answer you in what you call them to. So the verse names a possible reason for refusing, and the shape of its question removes that reason. If they hang back, a bill from the Messenger ﷺ is not the cause.",
+            "bn": "ফাহুম শব্দের ছোট্ট 'ফা' অক্ষরটিই এখানে কবজা। এটা কারণকে তার ফলের সঙ্গে বেঁধে দেয়: পারিশ্রমিক চাওয়া হলে সেটাই হতো বোঝার কারণ। তাবারী পুরো যোগসূত্রটা খুলে বলেন: তখন তুমি তাদের ঘাড়ে যে দেনা চাপিয়েছ, তার ভারে তারা তোমার ডাকে সাড়া দিতে পারত না। আয়াতটি তাই অস্বীকারের সম্ভাব্য একটা কারণের নাম নেয়, আর প্রশ্নের ধরন দিয়েই সেটা সরিয়ে দেয়। তারা যদি পিছিয়ে থাকে, রাসূল ﷺ-এর কাছ থেকে আসা কোনো বিল তার কারণ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wage, Fee and Levy",
+          "bn": "পারিশ্রমিক, ফি আর জরিমানা"
+        },
+        "p": [
+          {
+            "en": "The commentators gloss ajr, the payment, in slightly different words. For Ibn Kathir it is an ujra, a fee, for conveying Allah's message to them. Al-Qurtubi, the Muyassar and as-Sa'di say the same in brief: a payment 'ala tablighi ar-risala, for delivering the message. At-Tabari makes it thawab and 'iwad, a reward and a compensation, and adds where it would come from: min amwalihim, out of their wealth. Al-Baghawi chooses ju'l, a set fee, for what you brought them and called them to of the religion.",
+            "bn": "আজর বা পারিশ্রমিক শব্দটির ব্যাখ্যায় তাফসীরকারদের ভাষা সামান্য আলাদা। ইবন কাসীরের কাছে এটা উজরা, অর্থাৎ তাদের কাছে আল্লাহর বার্তা পৌঁছে দেওয়ার মজুরি। কুরতুবী, মুয়াসসার আর সা'দী সংক্ষেপে একই কথা বলেন: রিসালাত পৌঁছানোর বিনিময়ে পারিশ্রমিক। তাবারী একে বলেন সাওয়াব ও ইওয়াদ, প্রতিদান ও বিনিময়মূল্য, আর জানিয়ে দেন তা আসত কোথা থেকে: তাদের সম্পদ থেকে। বাগাভী বেছে নেন জু'ল শব্দটি, অর্থাৎ নির্ধারিত ফি। তুমি তাদের কাছে যে দ্বীন নিয়ে এসেছ আর যার দিকে ডেকেছ, তার জন্য।"
+          },
+          {
+            "en": "Maghram is the charge itself. At-Tabari glosses it with ghurm, a debt or liability, and speaks of the ghurm you had made them carry. The Muyassar describes being bound to a gharama, a levy, that you demand of them. Al-Qurtubi writes of al-maghram alladhi tatlubuhum bihi, the charge you press them for. In each gloss the maghram is not a debt they chose to take on. It is a cost placed on them from outside, and the person imagined placing it is the Messenger ﷺ himself.",
+            "bn": "মাগরাম হলো সেই দায়টা। তাবারী এর ব্যাখ্যা করেন গুরম শব্দ দিয়ে, অর্থাৎ দেনা বা দায়, আর বলেন সেই দেনার কথা, যা তুমি তাদের বহন করতে দিয়েছ। মুয়াসসারের ভাষায়, তুমি তাদের কাছে যে গারামা বা জরিমানা দাবি করছ, তা মেনে নিতে বাধ্য হওয়া। কুরতুবী লেখেন, যে দায় পরিশোধের জন্য তুমি তাদের তাগাদা দিচ্ছ। প্রতিটি ব্যাখ্যায় মাগরাম এমন দেনা নয়, যা তারা নিজেরা বেছে নিয়েছে। এটা বাইরে থেকে চাপানো খরচ, আর কল্পনায় যিনি তা চাপাচ্ছেন, তিনি স্বয়ং রাসূল ﷺ।"
+          },
+          {
+            "en": "Muthqalun, the verse's last word, means loaded down, made heavy. The glosses stay close to the image of weight and strain. Al-Qurtubi pairs it with a near synonym, muthqalun mujhadun, weighed down and worn out. The Muyassar places them fi juhdin wa mashaqqa, in exhaustion and hardship. Ibn Kathir says the thing yuthqiluhum wa yashuqqu 'alayhim, weighs on them and is hard for them. Between ajr at the start and muthqalun at the end, the seven Arabic words hold a whole picture: a price, and the load it would make.",
+            "bn": "আয়াতের শেষ শব্দ মুসকালূন, অর্থাৎ বোঝাই করা, ভারী করে দেওয়া। ব্যাখ্যাগুলো ভার আর কষ্টের ছবির কাছাকাছিই থাকে। কুরতুবী এর পাশে কাছাকাছি অর্থের আরেকটি শব্দ বসান: মুসকালূন মুজহাদূন, ভারাক্রান্ত আর ক্লান্ত। মুয়াসসার তাদের দেখায় কষ্ট আর দুর্ভোগের মধ্যে। ইবন কাসীর বলেন, জিনিসটা তাদের ওপর ভারী হয়ে চাপে আর তাদের জন্য কঠিন হয়ে দাঁড়ায়। শুরুতে আজর আর শেষে মুসকালূন, এর মাঝে আয়াতের সাতটি আরবি শব্দে পুরো একটা ছবি ধরা আছে: একটা দাম, আর সেই দাম যে বোঝা তৈরি করত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Debt Would Do",
+          "bn": "দেনা থাকলে কী ঘটত"
+        },
+        "p": [
+          {
+            "en": "On what the imagined debt would do to them, the commentators lean different ways. At-Tabari makes it the barrier to answering: weighed down, they would be unable to accept what you call them to. He brings two early readings with their chains. Qatada: have you asked these people for a wage that exhausts them, so that they cannot accept Islam? Ibn Zayd: did you ask them for a wage for this, so that what is sought to be taken from them has weighed them down?",
+            "bn": "কল্পিত দেনা তাদের কী করত, এ প্রশ্নে তাফসীরকারদের ঝোঁক ভিন্ন দিকে। তাবারী একে বানান সাড়া দেওয়ার পথের বাধা: ভারে নুয়ে পড়ে তারা তোমার দাওয়াত কবুল করতে পারত না। তিনি সনদসহ প্রথম যুগের দুটি ব্যাখ্যা আনেন। কাতাদা বলেন, তুমি কি এই লোকদের কাছে এমন পারিশ্রমিক চেয়েছ, যা তাদের নিঃশেষ করে দেয়, ফলে তারা ইসলাম গ্রহণ করতে পারে না? ইবন যায়দ বলেন, তুমি কি এর জন্য তাদের কাছে পারিশ্রমিক চেয়েছ, ফলে তাদের কাছ থেকে যা আদায় করতে চাওয়া হচ্ছে, তা তাদের ভারাক্রান্ত করেছে?"
+          },
+          {
+            "en": "Al-Baghawi keeps to Qatada's line: that charge you ask of them weighed on them, fa-mana'ahum min dhalika 'an al-islam, and so kept them back from Islam. Al-Qurtubi stops at the strain itself: weighed down and worn out by what you have burdened them with. The Muyassar likewise speaks of exhaustion and hardship from a levy demanded of them. In this group the debt stands where the obstacle would stand, between the hearers and their answer, and the verse's denial clears that space.",
+            "bn": "বাগাভী কাতাদার পথেই থাকেন: তুমি তাদের কাছে যে দায় চাইছ, তা তাদের ওপর ভারী হয়ে চেপেছে, আর এ কারণেই তা তাদের ইসলাম থেকে আটকে রেখেছে। কুরতুবী থেমে যান কষ্টটুকুতেই: তুমি তাদের ওপর যা চাপিয়েছ, তার ভারে তারা ভারাক্রান্ত ও ক্লান্ত। মুয়াসসারও বলে দাবি করা জরিমানার কারণে কষ্ট আর দুর্ভোগের কথা। এই দলের ব্যাখ্যায় দেনা দাঁড়িয়ে আছে বাধার জায়গায়, শ্রোতা আর তাদের জবাবের মাঝখানে। আয়াতের অস্বীকৃতি সেই জায়গাটা খালি করে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir moves the weight onto the people themselves: fa-hum min adna shay'in yatabarramun minhu, they grow irritated at the least thing, and it weighs on them and is hard for them. His abridged English commentary puts it as complaining of the least bothersome thing. The emphasis has shifted from the size of the imagined charge to the temper of those who would carry it: even a little would be too much. The commentaries do not argue with each other here; they weigh the same words from different sides.",
+            "bn": "ইবন কাসীর ভারটা সরিয়ে আনেন মানুষগুলোর ওপর: সামান্যতম জিনিসেও তারা বিরক্ত হয়, তা তাদের ওপর ভারী হয়ে চাপে আর কঠিন লাগে। তাঁর সংক্ষিপ্ত ইংরেজি তাফসীরে কথাটা এসেছে এভাবে: সবচেয়ে ছোট ঝামেলা নিয়েও অভিযোগ করা। জোরটা তাই সরে গেছে কল্পিত দাবির আকার থেকে, যারা তা বহন করত তাদের মেজাজের দিকে। তাদের কাছে অল্পও বেশি মনে হতো। তাফসীরগুলো এখানে একে অন্যের সঙ্গে তর্ক করে না। একই শব্দগুলোকে তারা মাপে ভিন্ন ভিন্ন দিক থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Giving Rather Than Taking",
+          "bn": "নেওয়া নয়, বরং দেওয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di alone carries the denial into its opposite. After laysa al-amru kadhalik he writes: bal anta al-harisu 'ala ta'limihim, tabarru'an min ghayri shay', rather, you are the one eager to teach them, as a free gift, for nothing. Then he goes further than the verse's words: you spend abundant wealth on them, al-amwal al-jazila, for their accepting your message and answering your call. In his reading the Messenger ﷺ was not only free of any fee. The payments ran the other way.",
+            "bn": "অস্বীকৃতিকে তার উল্টো দিকে নিয়ে যান একমাত্র সা'দী। 'ব্যাপারটা এমন নয়' বলার পর তিনি লেখেন: বরং তুমিই তাদের শেখানোর জন্য ব্যাকুল, স্বেচ্ছায়, কোনো কিছুর বিনিময় ছাড়া। তারপর তিনি আয়াতের শব্দের চেয়ে আরও এগিয়ে যান: তোমার বার্তা গ্রহণ আর তোমার ডাকে সাড়া দেওয়ার জন্য তুমি তাদের পেছনে বিপুল সম্পদ খরচ করো। তাঁর পাঠে রাসূল ﷺ শুধু পারিশ্রমিকমুক্তই ছিলেন না। টাকার স্রোত বইত উল্টো দিকে।"
+          },
+          {
+            "en": "His last clause names a group: wa tu'ti al-mu'allafata qulubuhum, and you give to those whose hearts are being won over. The phrase is the Qur'an's own, from 9:60, where those whose hearts are to be brought together stand among the recipients of zakat. As-Sa'di does not cite that verse; the words simply match. None of the other seven commentaries makes this point. They stop at the denial, and the reverse picture, of a Messenger who gave to the very people he called, is his addition.",
+            "bn": "তাঁর শেষ বাক্যাংশে একটি দলের নাম আছে: আর তুমি দাও তাদের, যাদের মন জয় করার চেষ্টা চলছে, আল-মুআল্লাফাতু কুলূবুহুম। শব্দগুচ্ছটি কুরআনেরই, ৯:৬০ আয়াতের। সেখানে যাদের মন জোড়া লাগানো উদ্দেশ্য, তারা যাকাতের হকদারদের তালিকায় আছে। সা'দী আয়াতটির উল্লেখ করেন না, শব্দগুলো শুধু মিলে যায়। বাকি সাতটি তাফসীরের কোনোটিই এ কথা বলে না। তারা অস্বীকৃতিতেই থামে। যে রাসূল ﷺ যাদের ডাকতেন তাদেরই দিতেন, এই উল্টো ছবিটা সা'দীর সংযোজন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard Again in al-Qalam",
+          "bn": "সূরা কলমে আবার শোনা"
+        },
+        "p": [
+          {
+            "en": "These seven words return unchanged as 68:46, in Surah al-Qalam, and the verse that follows here, 52:41, returns as 68:47. In both places, then, the question of a wage is followed by the question of the Unseen: or do they have the Unseen, so that they write it down? Here at-Tur goes on from there to 52:42, on a plot that turns back on those who plot. Those verses have their own reading; this article only notes where the wage question stands, between a claim about Allah and a claim about the Unseen.",
+            "bn": "এই সাতটি শব্দ হুবহু ফিরে আসে সূরা কলমের ৬৮:৪৬ আয়াতে, আর এর পরের আয়াত ৫২:৪১ ফিরে আসে ৬৮:৪৭ হিসেবে। দুই জায়গাতেই তাই পারিশ্রমিকের প্রশ্নের পরে আসে গায়েবের প্রশ্ন: নাকি গায়েবের জ্ঞান তাদের কাছে আছে, আর তারা তা লিখে রাখছে? সূরা তূর সেখান থেকে এগিয়ে যায় ৫২:৪২ আয়াতে, যেখানে চক্রান্তকারীরা নিজেরাই চক্রান্তের ফাঁদে পড়ে। সে আয়াতগুলোর আলোচনা আলাদা। এ লেখা শুধু দেখিয়ে রাখে, পারিশ্রমিকের প্রশ্নটা কোথায় দাঁড়িয়ে: আল্লাহ সম্পর্কে এক দাবি আর গায়েব সম্পর্কে আরেক দাবির মাঝখানে।"
+          },
+          {
+            "en": "The disclaimer itself is a refrain across the Qur'an, though the commentaries on this verse do not gather it. Nuh (AS) tells his people in 26:109: wa ma as'alukum 'alayhi min ajr, in ajriya illa 'ala rabbi al-'alamin, I ask you no payment for it; my payment is only from the Lord of the worlds. The man who came running in 36:21 urges his town to follow those who ask no payment of you. In those verses a messenger or his supporter makes the claim. Here Allah puts it as a question, for the deniers to answer.",
+            "bn": "পারিশ্রমিক না চাওয়ার এ ঘোষণা গোটা কুরআনেই বারবার ফিরে আসে, যদিও এ আয়াতের তাফসীরগুলো সেগুলো একসঙ্গে জড়ো করে না। ২৬:১০৯ আয়াতে নূহ (আঃ) তাঁর কওমকে বলেন: এর জন্য আমি তোমাদের কাছে কোনো প্রতিদান চাই না, আমার প্রতিদান তো কেবল বিশ্বজগতের রবের কাছে। ৩৬:২১ আয়াতে ছুটে আসা লোকটি তার জনপদকে বলে, যারা তোমাদের কাছে কোনো প্রতিদান চায় না, তাদের অনুসরণ করো। সেসব আয়াতে দাবিটা করেন কোনো রাসূল বা তাঁর সমর্থক। এখানে আল্লাহ সেটাকে রাখেন প্রশ্ন হিসেবে, যার জবাব দেবে অস্বীকারকারীরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Narration, No Licence",
+          "bn": "বর্ণনাও নেই, অনুমতিও নেই"
+        },
+        "p": [
+          {
+            "en": "None of the eight commentary texts consulted for this verse attaches a hadith to it, and none gives an occasion of revelation, so neither is offered here. Ibn Kathir's abridged commentary does carry a narration in this passage, but it concerns 52:35 to 52:37 and stays with those verses. Ma'arif al-Qur'an's grouped notes for the stretch hold two footnotes, on 52:38 and on 52:44, and nothing on the wage. What the verse gives is its own wording and the commentators' short glosses, and that is what this article reads.",
+            "bn": "এ আয়াতের জন্য দেখা আটটি তাফসীর-পাঠের কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করে না, কোনোটিই শানে নুযূলও উল্লেখ করে না। তাই এখানে এর কোনোটিই আনা হয়নি। ইবন কাসীরের সংক্ষিপ্ত তাফসীরে এই অংশে একটি বর্ণনা আছে ঠিকই, তবে তা ৫২:৩৫ থেকে ৫২:৩৭ আয়াতের, আর সেখানেই থাকে। এ অংশের জন্য মাআরিফুল কুরআনের একত্রিত টীকায় আছে দুটি পাদটীকা, ৫২:৩৮ আর ৫২:৪৪ আয়াতের ওপর। পারিশ্রমিক নিয়ে সেখানে কিছু নেই। আয়াত নিজে দেয় তার শব্দগুলো আর তাফসীরকারদের ছোট ব্যাখ্যা, এ লেখা সেটুকুই পড়ে।"
+          },
+          {
+            "en": "At-Tabari names the people asked about: these associates to whom We sent you. They were the people of Makkah who rejected the Messenger ﷺ. The verse describes their refusal and the excuse it did not have, and it licenses nothing against any living person or community. Nor does it settle whether a teacher or an imam may be paid today. None of the commentaries consulted draws any such ruling from it, and this article draws none; that question belongs to the books of law and their own evidence.",
+            "bn": "যাদের নিয়ে প্রশ্ন, তাবারী তাদের পরিচয় দেন: যে মুশরিকদের কাছে আমি তোমাকে পাঠিয়েছি। তারা ছিল মক্কার সেই লোকেরা, যারা রাসূল ﷺ-কে প্রত্যাখ্যান করেছিল। আয়াতটি বর্ণনা করে তাদের অস্বীকার আর সেই অজুহাত, যা তাদের হাতে ছিল না। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আজ শিক্ষক বা ইমাম বেতন নিতে পারবেন কি না, সে প্রশ্নেরও মীমাংসা এ আয়াত করে না। দেখা তাফসীরগুলোর কোনোটিই এ থেকে এমন বিধান বের করে না, এ লেখাও করে না। সে প্রশ্নের জায়গা ফিকহের কিতাব, তার নিজস্ব দলিলসহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cost We Picture",
+          "bn": "যে দাম আমরা মনে মনে আঁকি"
+        },
+        "p": [
+          {
+            "en": "The verse clears the stage of one excuse so that the real reason has to show itself. The same move works on a reader. Most of us know some good we keep putting off, and most of us have a price ready to explain the delay: it would cost too much time, too much comfort, too much of what people think of us. The question is worth putting to ourselves in the verse's own form. Has anyone actually sent me that bill, or did I write it myself?",
+            "bn": "আয়াতটি মঞ্চ থেকে একটা অজুহাত সরিয়ে দেয়, যাতে আসল কারণটা সামনে আসতে বাধ্য হয়। পাঠকের বেলায়ও একই কৌশল খাটে। আমরা অনেকেই এমন কোনো ভালো কাজ জানি, যা বারবার পিছিয়ে দিচ্ছি। আর দেরির ব্যাখ্যায় একটা দামও তৈরি রাখি: অনেক সময় লাগবে, আরাম যাবে, লোকে কী ভাববে। প্রশ্নটা নিজেকে করা যায় আয়াতের ভঙ্গিতেই। এই বিল কি সত্যিই কেউ আমার কাছে পাঠিয়েছে, নাকি আমি নিজেই লিখে নিয়েছি?"
+          },
+          {
+            "en": "Ibn Kathir's gloss holds up a mirror of its own. People who grow irritated at the least thing feel every small demand as a heavy debt. A believer can test himself against that sentence: is the weight I feel in what Allah asks of me, or in my own reluctance? Often the demand is lighter than the complaint makes it sound. Naming that honestly is the first step to setting the load down, and the verse's question invites exactly that honesty.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা নিজেই একটা আয়না তুলে ধরে। যারা সামান্যতেই বিরক্ত হয়, তাদের কাছে প্রতিটি ছোট দাবিও ভারী দেনার মতো লাগে। একজন মুমিন এই বাক্যের সামনে নিজেকে যাচাই করতে পারেন: যে ভার আমি টের পাই, তা কি আল্লাহ আমার কাছে যা চান তার মধ্যে, নাকি আমার নিজের অনিচ্ছার মধ্যে? প্রায়ই দাবিটা অভিযোগের চেয়ে অনেক হালকা। এটুকু সৎভাবে স্বীকার করাই বোঝা নামানোর প্রথম ধাপ, আর আয়াতের প্রশ্ন ঠিক এই সততার দিকেই ডাকে।"
+          },
+          {
+            "en": "As-Sa'di's addition speaks to anyone who calls others to good. The Messenger ﷺ, in his reading, gave to those he invited and asked nothing back. That is a description of the Prophet's way, not a ruling for every case, but it sets a direction. Whoever invites another person to Allah can ask whether the invitation arrives with a hidden bill attached: a favour to be repaid, a following to be built. Better still, they can look for something to give.",
+            "bn": "সা'দীর সংযোজন কথা বলে তাদের সঙ্গে, যারা অন্যকে ভালোর দিকে ডাকেন। তাঁর পাঠে রাসূল ﷺ যাদের ডাকতেন, তাদের দিতেন, বিনিময়ে কিছু চাইতেন না। এটা নবীর পথের বর্ণনা, সব ক্ষেত্রের জন্য কোনো বিধান নয়, তবে একটা দিক দেখিয়ে দেয়। যে কাউকে আল্লাহর দিকে ডাকে, সে নিজেকে জিজ্ঞেস করতে পারে, আমার দাওয়াতের সঙ্গে কি কোনো লুকানো বিল জুড়ে আছে? শোধ করার মতো কোনো অনুগ্রহ, কিংবা নিজের অনুসারী বাড়ানোর হিসাব? আরও ভালো হয়, যদি সে দেওয়ার মতো কিছু খুঁজে নেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "52:44": {
     "sections": [
       {
