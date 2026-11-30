@@ -2243,6 +2243,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "54:45": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Reply in Four Words",
+          "bn": "চার শব্দে দেওয়া উত্তর"
+        },
+        "p": [
+          {
+            "en": "Sa-yuhzamu l-jam'u wa-yuwalluna d-dubur: the gathering will be routed, and they will turn their backs. The verse is four Arabic words, and it is a reply. In 54:43 the listeners are asked whether their disbelievers are better than the peoples already destroyed, or whether they hold an immunity in the scriptures. Then 54:44 quotes what they say: nahnu jami'un muntasir, we are a gathering that will prevail. The answer takes up their own word. They called themselves jami', a gathering; the verse says that al-jam', the gathering, will be routed.",
+            "bn": "সাইউহজামুল জামউ ওয়া ইউওয়াল্লূনাদ দুবুর: দলটি পরাজিত হবে, আর তারা পিঠ ফিরিয়ে পালাবে। আরবিতে আয়াতটি মাত্র চারটি শব্দের, আর পুরোটাই একটা জবাব। ৫৪:৪৩ আয়াতে শ্রোতাদের জিজ্ঞেস করা হয়েছে, তোমাদের কাফিররা কি আগের ধ্বংস হওয়া জাতিগুলোর চেয়ে ভালো, নাকি আসমানি কিতাবে তোমাদের জন্য কোনো দায়মুক্তি লেখা আছে? এরপর ৫৪:৪৪ আয়াত তাদের মুখের কথা তুলে ধরে: নাহনু জামীউম মুনতাসির, আমরা সংঘবদ্ধ দল, জয় আমাদেরই। জবাবে তাদের নিজেদের শব্দটাই ফিরে আসে। তারা নিজেদের বলেছিল জামী, সংঘবদ্ধ দল। আয়াত বলছে, আল-জাম, ওই দলটিই পরাজিত হবে।"
+          },
+          {
+            "en": "Ibn Kathir explains the reply in one phrase: their unity will be scattered and they will be overcome. In the English abridgement of his commentary, the boast of 54:44 is that they believed they would support each other, and that their great gathering would avail them against anyone who meant them harm. The verse does not argue with the claim of numbers. It names what the numbers will come to: the crowd that counted itself as one body will break apart and turn away.",
+            "bn": "ইবন কাসীর জবাবটা একটা বাক্যাংশে খুলে বলেন: তাদের ঐক্য ছত্রভঙ্গ হবে, আর তারা পরাজিত হবে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে ৫৪:৪৪ আয়াতের বড়াইটা এভাবে ধরা হয়েছে: তারা ভাবত, একে অন্যকে সাহায্য করবে, আর তাদের বিশাল দল যে কারও ক্ষতির চেষ্টা ঠেকিয়ে দেবে। সংখ্যার দাবি নিয়ে আয়াত তর্কে যায় না। সংখ্যাটা শেষে কোথায় গিয়ে দাঁড়াবে, শুধু সেটাই বলে দেয়। যে ভিড় নিজেকে এক দেহ ভেবেছিল, সে ভেঙে ছড়িয়ে পড়বে, আর মুখ ফিরিয়ে পালাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Gathering Is Meant",
+          "bn": "কোন দলের কথা বলা হলো"
+        },
+        "p": [
+          {
+            "en": "The commentators fetched for this verse agree on who the gathering is. Al-Muyassar names it the gathering of the disbelievers of Makkah, routed before the believers. Al-Qurtubi says the same in a short phrase: the gathering of the disbelievers of Makkah. Al-Baghawi, after recording the readings, adds: meaning the disbelievers of Makkah. Ibn Kathir's abridged English commentary, on 54:43, addresses the idolaters of Quraysh directly. None of the texts consulted here reads the gathering as a general term for every crowd that opposes the truth.",
+            "bn": "এ আয়াতের যেসব তাফসীর সংগ্রহ করা হয়েছে, দলটি কারা তা নিয়ে সবাই একমত। মুয়াসসার বলছে, এরা মক্কার কাফিরদের দল, যারা মুমিনদের সামনে পরাজিত হবে। কুরতুবীও ছোট্ট এক বাক্যে একই কথা বলেন: মক্কার কাফিরদের দল। বাগাভী কিরাআতগুলো উল্লেখ করার পর যোগ করেন: অর্থাৎ মক্কার কাফিররা। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর ৫৪:৪৩ আয়াতে সরাসরি কুরাইশের মুশরিকদের সম্বোধন করে। এখানে দেখা কোনো তাফসীরেই দলটিকে সত্যের বিরোধী যেকোনো ভিড়ের সাধারণ নাম হিসেবে পড়া হয়নি।"
+          },
+          {
+            "en": "As-Sa'di frames the verse by its purpose. Allah said it, he writes, to make clear their weakness, and that they are a people who will be defeated. That is a pointed word for a gathering that has just called itself muntasir, the one that wins. The boast and the reply sit in adjacent verses and use the same root for the crowd. What the deniers offered as their strength is the very thing the verse says will be broken.",
+            "bn": "সা'দী আয়াতটি পড়েন তার উদ্দেশ্য দিয়ে। তিনি লেখেন, আল্লাহ এ কথা বলেছেন তাদের দুর্বলতা স্পষ্ট করতে, আর এটা জানাতে যে তারা পরাজিত হওয়ার লোক। যে দল এইমাত্র নিজেকে মুনতাসির, মানে বিজয়ী বলে ঘোষণা করেছে, তার জন্য কথাটা বেশ তীক্ষ্ণ। বড়াই আর জবাব পাশাপাশি দুই আয়াতে, আর দুটোতেই দলটির জন্য একই ধাতুর শব্দ। অস্বীকারকারীরা যাকে নিজেদের শক্তি বলে দেখিয়েছিল, আয়াত বলছে ঠিক সেটাই ভেঙে পড়বে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Routed, or We Will Rout",
+          "bn": "পরাজিত হবে, নাকি আমি করব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records how the verse is read. The general reading is sa-yuhzamu with the letter ya, in the passive, whose doer is not named, and al-jam'u in the nominative. Ruways, from Ya'qub, reads sa-nahzimu with nun and a kasra under the za, and al-jam'a in the accusative: We will rout the gathering. Al-Baghawi gives the nun reading to Ya'qub, and says the others read with ya, the gathering in the nominative, without naming the doer.",
+            "bn": "আয়াতটি কীভাবে পড়া হয়, কুরতুবী তা লিখে রেখেছেন। সাধারণ কিরাআত হলো সাইউহজামু, ইয়া অক্ষর দিয়ে, কর্মবাচ্যে, যেখানে কাজটা কে করবে তার নাম নেই, আর আল-জামউ কর্তৃকারকে। ইয়াকূব থেকে রুওয়াইস পড়েন সানাহযিমু, নূন দিয়ে আর যা-এর নিচে যের দিয়ে, আর আল-জামআ কর্মকারকে। অর্থ দাঁড়ায়: আমি দলটিকে পরাজিত করব। বাগাভী নূনের কিরাআতটি ইয়াকূবের নামে উল্লেখ করেন। তিনি বলেন, বাকিরা পড়েন ইয়া দিয়ে, দলটি কর্তৃকারকে, কাজের কর্তার নাম না নিয়ে।"
+          },
+          {
+            "en": "There is a second difference, on the verb that follows. The general reading is wa-yuwalluna with ya, as a report about them: and they will turn their backs. Al-Qurtubi names 'Isa, Ibn Ishaq and Ruways from Ya'qub as reading wa-tuwalluna with ta, as direct address: and you will turn your backs. The readings sit side by side. One leaves the one who routs unnamed. One says it in the first person. One turns from speaking about the deniers to speaking to them.",
+            "bn": "পরের ক্রিয়াটিতেও একটা পার্থক্য আছে। সাধারণ কিরাআত ওয়া ইউওয়াল্লূনা, ইয়া দিয়ে, তাদের সম্পর্কে খবর হিসেবে: আর তারা পিঠ ফিরিয়ে পালাবে। কুরতুবী জানান, ঈসা, ইবন ইসহাক এবং ইয়াকূব থেকে রুওয়াইস পড়েন ওয়া তুওয়াল্লূনা, তা দিয়ে, সরাসরি সম্বোধনে: আর তোমরা পিঠ ফিরিয়ে পালাবে। কিরাআতগুলো পাশাপাশি থাকে। একটিতে যিনি পরাজিত করবেন, তাঁর নাম উহ্য। আরেকটিতে আল্লাহ নিজেই বলছেন, আমি। তৃতীয়টিতে অস্বীকারকারীদের সম্পর্কে কথা বলা থেকে সরে এসে সরাসরি তাদেরই বলা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Back for Many",
+          "bn": "অনেকের জন্য এক পিঠ"
+        },
+        "p": [
+          {
+            "en": "Ad-dubur is singular: the back. The deniers are many, so why one back? Al-Qurtubi answers that dubur is a generic noun, like dirham and dinar, put in the singular while the plural is meant, and he gives the reason: for the sake of the verse-endings. Al-Baghawi says the same. It means al-adbar, the backs, made singular for the verse-endings, and he offers an Arabic parallel: one may say we struck their heads, or we struck their head, when the single word carries the sense of many.",
+            "bn": "আদ-দুবুর শব্দটি একবচন, মানে পিঠ। অস্বীকারকারীরা তো অনেক, তবে পিঠ একটা কেন? কুরতুবীর জবাব: দুবুর জাতিবাচক বিশেষ্য, দিরহাম আর দীনারের মতো। শব্দটা একবচনে এসেছে, কিন্তু উদ্দেশ্য বহুবচন। কারণও তিনি বলে দেন: আয়াতের শেষগুলোর মিল রাখার জন্য। বাগাভীও একই কথা বলেন। এর মানে আল-আদবার, অর্থাৎ পিঠগুলো, আয়াতের শেষের মিলের জন্য একবচন করা হয়েছে। তিনি আরবি ভাষা থেকে উদাহরণও দেন: আমরা তাদের মাথাগুলোতে আঘাত করেছি, কিংবা তাদের মাথায় আঘাত করেছি, দুটোই বলা যায়, যখন একটা শব্দই অনেকের অর্থ বহন করে।"
+          },
+          {
+            "en": "The verses around it bear this out. The verse before ends on muntasir and the verse after on amarr, and through this passage the endings keep returning to the letter ra. So the singular is a matter of the surah's sound, and both commentators keep the meaning plural: many men, many backs. Al-Baghawi then spells out the sense of the whole clause. Allah told that they would turn their backs in flight, routed, and he adds that Allah made His promise true.",
+            "bn": "আশপাশের আয়াতগুলোও এ কথার সাক্ষী। আগের আয়াত শেষ হয়েছে মুনতাসির দিয়ে, পরেরটা আমার্র দিয়ে, আর এই অংশজুড়ে আয়াতের শেষে বারবার রা অক্ষরটি ফিরে আসে। তাই একবচনটা সূরার ধ্বনির ব্যাপার। দুই তাফসীরকারই অর্থটা বহুবচনে রাখেন: অনেক মানুষ, অনেক পিঠ। এরপর বাগাভী পুরো বাক্যাংশের অর্থ খুলে বলেন। আল্লাহ জানিয়ে দিয়েছিলেন, তারা পরাজিত হয়ে পিঠ ফিরিয়ে পালাবে। সঙ্গে তিনি যোগ করেন, আল্লাহ তাঁর ওয়াদা সত্য করে দেখিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Day They Name Badr",
+          "bn": "যে দিনের নাম বদর"
+        },
+        "p": [
+          {
+            "en": "The commentators also name the day on which the verse came true. At-Tabari gathers short explanations from the early generations, each with his own chain. From ar-Rabi' ibn Anas: the day of Badr. From 'Ikrima: the gathering will be routed means the gathering of Badr. From Ibn Zayd: this is the day of Badr. And through 'Ali ibn Abi Talha from Ibn 'Abbas: that was the day of Badr; they said, we are a gathering that will prevail, and this verse came down.",
+            "bn": "আয়াতের কথাটা কোন দিন সত্য হয়েছিল, তাফসীরকারেরা সেই দিনের নামও বলেন। তাবারী প্রথম যুগের মানুষদের ছোট ছোট ব্যাখ্যা জড়ো করেছেন, প্রত্যেকটি নিজের সনদে। রাবী ইবন আনাস বলেন: বদরের দিন। ইকরিমা বলেন: দলটি পরাজিত হবে মানে বদরের দল। ইবন যায়দ বলেন: এটা বদরের দিন। আর আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন: সেটা ছিল বদরের দিন। তারা বলেছিল, আমরা সংঘবদ্ধ দল, জয় আমাদেরই, তখন এ আয়াত নাজিল হয়।"
+          },
+          {
+            "en": "Al-Muyassar says plainly that this happened on the day of Badr. Al-Baghawi writes that Allah made His promise true and routed them at Badr. As-Sa'di gives the fullest account of the outcome: it happened as He had told; Allah routed their greatest gathering on the day of Badr, enough of their chiefs and great men were killed to humble them, and Allah gave victory to His religion, His Prophet and His party, the believers. Al-Qurtubi's wording is wider: that was on the day of Badr, and on others.",
+            "bn": "মুয়াসসার সোজাসুজি বলে, এটা ঘটেছিল বদরের দিন। বাগাভী লেখেন, আল্লাহ তাঁর ওয়াদা সত্য করেছেন আর বদরে তাদের পরাজিত করেছেন। ফলাফলের সবচেয়ে বিস্তারিত বিবরণ দেন সা'দী: যেমন তিনি জানিয়েছিলেন, তেমনই ঘটেছে। বদরের দিন আল্লাহ তাদের সবচেয়ে বড় দলটিকে পরাজিত করেন। তাদের নেতা আর বড় বড় লোকদের এত জন নিহত হয় যে তারা লাঞ্ছিত হয়ে পড়ে। আর আল্লাহ তাঁর দ্বীন, তাঁর নবী আর তাঁর দল মুমিনদের সাহায্য করেন। কুরতুবীর ভাষা আরেকটু প্রশস্ত: এটা ঘটেছিল বদরের দিন, এবং অন্য দিনেও।"
+          },
+          {
+            "en": "At-Tabari also carries two reports in which words are given to the Prophet ﷺ on that day: one from Qatada, introduced as something mentioned to us, and one from 'Ikrima with no Companion in its chain. Neither is graded in the text consulted, so both are only mentioned here, and their wording is left aside. What remains is the early scholars' own explanation of the verse, and on Badr they agree. Al-Qurtubi's added phrase, and on others, is the one note that leaves the fulfilment open beyond that single day.",
+            "bn": "তাবারী আরও দুটি বর্ণনা এনেছেন, যেখানে সেদিন নবী ﷺ-এর মুখে কিছু কথা দেওয়া হয়েছে। একটি কাতাদা থেকে, শুরু হয়েছে 'আমাদের কাছে উল্লেখ করা হয়েছে' বলে। অন্যটি ইকরিমা থেকে, যার সনদে কোনো সাহাবীর নাম নেই। এখানে দেখা পাঠে কোনোটিরই মান যাচাই করা নেই, তাই শুধু উল্লেখ করা হলো, কথাগুলো উদ্ধৃত করা হলো না। বাকি থাকে প্রথম যুগের আলিমদের নিজেদের ব্যাখ্যা, আর বদরের ব্যাপারে তাঁরা একমত। কুরতুবীর বাড়তি কথাটুকু, 'এবং অন্য দিনেও', একমাত্র ইঙ্গিত যা পূর্ণতাকে ওই এক দিনের বাইরেও খোলা রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Words Came Down",
+          "bn": "কথাগুলো কখন নাজিল হলো"
+        },
+        "p": [
+          {
+            "en": "When was the verse revealed? Al-Qurtubi relays two answers and leaves them standing together. Ibn 'Abbas said that between the revelation of this verse and Badr were seven years, and al-Qurtubi draws the consequence: on this view, the verse is Makkan. Muqatil gives an occasion on the battlefield itself. Abu Jahl, he says, struck his horse on the day of Badr and rode out ahead of the line, saying: today we take our victory over Muhammad and his companions. And Allah revealed the words of 54:44 and 54:45.",
+            "bn": "আয়াতটি কখন নাজিল হয়েছিল? কুরতুবী দুটি উত্তর বর্ণনা করেন, আর দুটোকেই পাশাপাশি রেখে দেন। ইবন আব্বাস (রাঃ) বলেছেন, এ আয়াত নাজিল হওয়া আর বদরের মাঝে ৭ বছরের ব্যবধান ছিল। কুরতুবী এর ফল টেনে বলেন: এ মত অনুযায়ী আয়াতটি মাক্কী। মুকাতিল নাজিলের উপলক্ষ দেখান খোদ রণাঙ্গনে। তাঁর বর্ণনায়, বদরের দিন আবু জাহল ঘোড়াকে আঘাত করে সারি থেকে সামনে এগিয়ে আসে আর বলে: আজ আমরা মুহাম্মাদ আর তার সঙ্গীদের উপর জয়ী হব। তখন আল্লাহ ৫৪:৪৪ ও ৫৪:৪৫ আয়াতের কথাগুলো নাজিল করেন।"
+          },
+          {
+            "en": "These are two different pictures, and the texts consulted here do not settle between them. On Ibn 'Abbas's report, as al-Qurtubi gives it, the promise was spoken years before the battle. On Muqatil's, the verse answered a boast made on the field. This study reports both with their names and takes neither side. The account through 'Ali ibn Abi Talha, quoted above, ties the verse to the boast of 54:44 but gives no time, so it does not decide the question either.",
+            "bn": "দুটো দুই রকম ছবি, আর এখানে দেখা তাফসীরগুলো এর মীমাংসা করে না। কুরতুবীর উদ্ধৃত ইবন আব্বাস (রাঃ)-এর বর্ণনা মানলে প্রতিশ্রুতিটা এসেছিল যুদ্ধের অনেক বছর আগে। মুকাতিলের বর্ণনা মানলে আয়াতটি ছিল ময়দানে করা এক বড়াইয়ের জবাব। এ আলোচনা দুটো মতই নামসহ তুলে ধরে, কোনো পক্ষ নেয় না। আলী ইবন আবী তালহার সূত্রে যে বর্ণনা ওপরে এসেছে, তা আয়াতটিকে ৫৪:৪৪ আয়াতের বড়াইয়ের সঙ্গে যুক্ত করে, কিন্তু সময় বলে না। তাই সেটাও প্রশ্নটার ফয়সালা করে না।"
+          },
+          {
+            "en": "Two further reports touch the same question and are only mentioned. Ibn Kathir relays from Ibn Abi Hatim, and at-Tabari gives with his own chain, a report from 'Ikrima that 'Umar heard the verse and did not know which gathering was meant until the day of Badr; in at-Tabari's chain, Ayyub says he knows it only from 'Ikrima. Al-Qurtubi relays a similar account from Sa'd ibn Abi Waqqas through Sa'id ibn Jubayr, naming no collection. Both include words of the Prophet ﷺ that are not graded in the texts consulted, so nothing here is built on them.",
+            "bn": "আরও দুটি বর্ণনা একই প্রশ্নের সঙ্গে জড়িত, সেগুলো শুধু উল্লেখ করা হলো। ইবন কাসীর ইবন আবী হাতিম থেকে, আর তাবারী নিজের সনদে, ইকরিমা থেকে একটি বর্ণনা আনেন: উমর (রাঃ) আয়াতটি শুনেছিলেন, কিন্তু বদরের দিন পর্যন্ত বুঝতে পারেননি কোন দলের কথা বলা হচ্ছে। তাবারীর সনদে আইয়ূব বলেন, তিনি এটা শুধু ইকরিমা থেকেই জানেন। কুরতুবী সাঈদ ইবন জুবাইরের সূত্রে সা'দ ইবন আবী ওয়াক্কাস (রাঃ) থেকে প্রায় একই রকম বিবরণ আনেন, কোনো হাদীসগ্রন্থের নাম ছাড়া। দুটোতেই নবী ﷺ-এর এমন কথা আছে, যার মান এখানে দেখা পাঠে যাচাই করা নেই। তাই এগুলোর উপর এখানে কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told, and as It Was Told",
+          "bn": "যেমন বলা, তেমনই ঘটা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi counts the verse among the miracles of the Prophet ﷺ, and gives his reason in a single line: he told of something unseen, and it was as he told. As-Sa'di says, in his own words, that it happened just as it was told. Al-Baghawi's phrase is that Allah made His promise true. Each reads the verse as a promise given in words and later seen in events. That is their reading, and it is reported here as theirs, in the terms each of them uses.",
+            "bn": "কুরতুবী আয়াতটিকে নবী ﷺ-এর মুজিযাগুলোর মধ্যে গণ্য করেন, আর কারণটা দেন এক লাইনে: তিনি অদৃশ্যের একটা খবর দিয়েছিলেন, আর তিনি যেমন বলেছিলেন, তেমনই ঘটেছিল। সা'দী নিজের ভাষায় বলেন, যেমন জানানো হয়েছিল ঠিক তেমনই ঘটেছে। বাগাভীর কথা: আল্লাহ তাঁর ওয়াদা সত্য করেছেন। তিনজনই আয়াতটিকে পড়েন কথায় দেওয়া এক প্রতিশ্রুতি হিসেবে, যা পরে ঘটনায় দেখা গেছে। এটা তাঁদের পাঠ। এখানে তা তাঁদেরই কথা হিসেবে, প্রত্যেকের নিজের শব্দে তুলে ধরা হলো।"
+          },
+          {
+            "en": "Ibn Kathir and al-Baghawi also cite through al-Bukhari, and al-Qurtubi gives from Ibn 'Abbas, the report in which the Prophet ﷺ, after pleading with his Lord in his tent on the day of Badr, went out in his armour reciting this verse. Al-Bukhari gives it in his Sahih, and one of his versions, 4875, ends the recitation at this verse. That report and its longer version are quoted whole in the study of 54:46, and they are not repeated here. That study also follows the turn the next verse takes, from the rout to the Hour.",
+            "bn": "ইবন কাসীর ও বাগাভী বুখারীর সূত্রে, আর কুরতুবী ইবন আব্বাস (রাঃ) থেকে, সেই বর্ণনাও আনেন, যেখানে বদরের দিন নবী ﷺ তাঁবুতে রবের কাছে কাতর মিনতি করার পর বর্ম পরে বেরিয়ে আসেন আর এ আয়াত তিলাওয়াত করেন। বুখারী এটি তাঁর সহীহ গ্রন্থে এনেছেন। তাঁর একটি বর্ণনায়, ৪৮৭৫ নম্বরে, তিলাওয়াত এ আয়াতেই থেমেছে। বর্ণনাটি আর তার দীর্ঘ রূপ ৫৪:৪৬ আয়াতের আলোচনায় পুরোটা উদ্ধৃত হয়েছে, এখানে আর পুনরাবৃত্তি করা হলো না। পরের আয়াত যে বাঁক নেয়, পরাজয় থেকে কিয়ামতের দিকে, সেটাও ওই আলোচনাতেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Closed Day, Not a Slogan",
+          "bn": "শেষ হয়ে যাওয়া দিন, স্লোগান নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of one gathering, the disbelievers of Makkah who boasted in 54:44, and of the day the commentators name as Badr. That event is closed. The verse describes what it describes and licenses nothing against any living person or community. No one may take the gathering will be routed as a promise about a present-day party, army, nation or rival, or as a warrant for violence, and no one may cast themselves as the victors of Badr in a quarrel of their own. Judgement belongs to Allah.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটি দলের কথা বলে: মক্কার সেই কাফিররা, যারা ৫৪:৪৪ আয়াতে বড়াই করেছিল। আর বলে সেই দিনের কথা, তাফসীরকারেরা যার নাম দিয়েছেন বদর। সে ঘটনা শেষ হয়ে গেছে। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। 'দলটি পরাজিত হবে' কথাটাকে আজকের কোনো দল, বাহিনী, জাতি বা প্রতিপক্ষ সম্পর্কে প্রতিশ্রুতি বানানো যাবে না, সহিংসতার ছাড়পত্রও নয়। নিজের কোনো ঝগড়ায় নিজেকে বদরের বিজয়ী সাজানোরও সুযোগ নেই। বিচারের ভার আল্লাহর।"
+          },
+          {
+            "en": "The verses that follow continue the same passage, and they are read here only as pointers. 54:46 turns from the rout to the Hour, which it calls more calamitous and more bitter, and 54:48 describes the criminals dragged on their faces into the Fire. Both have studies of their own, and their material is not retold here. What 54:45 holds by itself is narrow and complete: a boast made by a crowd that trusted its numbers, a reply of four words, and a day on which the reply was seen.",
+            "bn": "পরের আয়াতগুলো একই অংশের ধারাবাহিকতা, এখানে শুধু সেগুলোর দিকে ইশারা করা হলো। ৫৪:৪৬ আয়াত পরাজয় থেকে কিয়ামতের দিকে ফেরে, আর কিয়ামতকে বলে আরও ভয়াবহ, আরও তিক্ত। ৫৪:৪৮ আয়াতে অপরাধীদের মুখের ভরে আগুনে হিঁচড়ে নেওয়ার বর্ণনা আছে। দুটোরই নিজস্ব আলোচনা আছে, সেগুলোর কথা এখানে আবার বলা হলো না। ৫৪:৪৫ আয়াত নিজে যা ধরে রাখে, তা ছোট, কিন্তু পূর্ণ: সংখ্যার উপর ভরসা করা এক ভিড়ের বড়াই, চারটি শব্দের এক জবাব, আর এমন এক দিন, যেদিন জবাবটা চোখের সামনে দেখা গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counting the Wrong Thing",
+          "bn": "ভুল জিনিসের হিসাব"
+        },
+        "p": [
+          {
+            "en": "Read today, the verse asks the reader a quieter question. The deniers trusted a number: we are many, we stand together, we will win. A person can trust the same thing in smaller ways: a family name, a circle of friends, a following, a majority in the room. None of these is wrong to have. The warning is against making them the reason one feels safe from Allah's reckoning, or the reason one stops asking whether one is in the right at all.",
+            "bn": "আজ পড়লে আয়াতটি পাঠকের সামনে একটা নিচু স্বরের প্রশ্ন রাখে। অস্বীকারকারীরা ভরসা করেছিল একটা সংখ্যার উপর: আমরা অনেক, আমরা একসঙ্গে, আমরাই জিতব। মানুষ ছোট ছোট উপায়ে একই জিনিসের উপর ভরসা করতে পারে। বংশের নাম, বন্ধুর দল, অনুসারীর সংখ্যা, ঘরের বেশির ভাগ মানুষ যার পক্ষে। এগুলোর কোনোটা থাকা দোষের নয়। সতর্কতা হলো এগুলোকে আল্লাহর হিসাব থেকে নিরাপদ বোধ করার কারণ বানানো নিয়ে, কিংবা আমি আদৌ ঠিক পথে আছি কি না, সে প্রশ্ন করা বন্ধ করে দেওয়া নিয়ে।"
+          },
+          {
+            "en": "It also speaks to whoever feels outnumbered. The commentators read the verse as a promise that was kept. That does not mean every small group is in the right, or that every crowd is wrong. It means that numbers decide nothing about the truth, and that Allah's promise does not wait on them. The fitting response is what the next verse turns toward: to weigh every victory and every defeat, ours or anyone else's, against the Hour, and to prepare for that above all.",
+            "bn": "যে নিজেকে সংখ্যায় কম মনে করে, আয়াতটি তার সঙ্গেও কথা বলে। তাফসীরকারেরা আয়াতটিকে পড়েছেন এমন এক প্রতিশ্রুতি হিসেবে, যা পূর্ণ হয়েছে। এর মানে এই নয় যে প্রতিটি ছোট দলই সঠিক, কিংবা প্রতিটি ভিড়ই ভুল। মানে হলো, সত্য কোনটা তা সংখ্যা ঠিক করে না, আর আল্লাহর ওয়াদা সংখ্যার অপেক্ষায় থাকে না। উপযুক্ত জবাব সেটাই, পরের আয়াত যেদিকে ফেরে: নিজের হোক বা অন্যের, প্রতিটি জয় আর প্রতিটি পরাজয়কে কিয়ামতের সঙ্গে মেপে দেখা, আর সবকিছুর আগে সেদিনের জন্য প্রস্তুত হওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "54:46": {
     "sections": [
       {

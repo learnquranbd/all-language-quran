@@ -38851,6 +38851,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not weigh a reminder by the one who brings it: the Qur'an has been made easy for whoever wants it, so take heed today instead of learning tomorrow.",
     "lessonBn": "উপদেশ কে আনল তা দিয়ে উপদেশের ওজন মাপবেন না। যে চায় তার জন্য কুরআনকে সহজ করা হয়েছে, তাই আগামীকাল ঠেকে শেখার আগে আজই উপদেশ নিন।"
+  },
+  "54:45": {
+    "reflectionEn": "They counted themselves and liked the total. We are a gathering, they said, standing together, and we will win. The reply is four Arabic words: the gathering will be routed, and they will turn their backs. The commentators record that it came true at Badr, and that day is closed. The verse hands me no enemy to name today. It hands me a question about where my confidence sits. When I feel safe, what am I counting: my people, my money, the size of the crowd that agrees with me? A crowd can be loud and still be wrong. And when what is right looks outnumbered in my own life, do I still stand beside it, trusting Allah more than the count?",
+    "reflectionBn": "তারা নিজেদের গুনে দেখেছিল, আর সংখ্যাটা তাদের ভালো লেগেছিল। তারা বলেছিল, আমরা সংঘবদ্ধ দল, একে অন্যের পাশে আছি, জিতব আমরাই। জবাব এল আরবি চার শব্দে: এ দল শীঘ্রই পরাজিত হবে, আর তারা পিঠ ফিরিয়ে পালাবে। তাফসীরকারেরা লিখেছেন, কথাটা সত্য হয়েছিল বদরের দিন। সে দিন শেষ হয়ে গেছে। আজ কাউকে শত্রু বলে দাগিয়ে দেওয়ার সুযোগ এ আয়াত আমাকে দেয় না। বরং আমার সামনে একটা প্রশ্ন রাখে: আমার ভরসা আসলে কোথায় গিয়ে বসে আছে? নিজেকে নিরাপদ ভাবার সময় আমি কী গুনি? আমার লোকজন, আমার টাকা, নাকি আমার সঙ্গে একমত মানুষের ভিড়? ভিড় জোরে কথা বলেও ভুল হতে পারে। আর নিজের জীবনে যখন হক সংখ্যায় কম দেখায়, তখনো কি আমি তার পাশে দাঁড়াই, গোনাগুনতির চেয়ে আল্লাহর উপর বেশি ভরসা রেখে?",
+    "pointsEn": [
+      "When I feel safe, what am I really counting on: my people, my money, my connections, or Allah?",
+      "Have I ever taken being part of a large crowd as proof that I was in the right?",
+      "Where in my life does the right course look outnumbered right now, and am I still standing with it?",
+      "Do I boast about what my group can do, in words I would not want to hear answered?",
+      "Do I read this verse as the account of a closed day, or have I been tempted to make it a slogan for my own quarrels?"
+    ],
+    "pointsBn": [
+      "নিজেকে নিরাপদ ভাবার সময় আসলে আমি কীসের উপর ভর দিই? আমার লোকজন, টাকা, পরিচিতি, নাকি আল্লাহ?",
+      "বড় ভিড়ের অংশ হওয়াকেই কি কখনো ধরে নিয়েছি যে আমি ঠিক পথে আছি?",
+      "এই মুহূর্তে আমার জীবনের কোন জায়গায় সঠিক পথটা সংখ্যায় কম মনে হচ্ছে? আমি কি এখনো তার সঙ্গে আছি?",
+      "আমার দল কী করতে পারে তা নিয়ে কি এমন বড়াই করি, যার জবাব শুনতে আমি চাইব না?",
+      "এ আয়াতকে কি আমি শেষ হয়ে যাওয়া এক দিনের বিবরণ হিসেবে পড়ি, নাকি নিজের ঝগড়ার স্লোগান বানানোর লোভ হয়েছে?"
+    ],
+    "lessonEn": "Strength in numbers guarantees nothing; trust Allah's promise over any crowd, and read this rout as a closed event at Badr, not a slogan for today's quarrels.",
+    "lessonBn": "সংখ্যার জোর কোনো কিছুর নিশ্চয়তা দেয় না। যেকোনো ভিড়ের চেয়ে আল্লাহর ওয়াদার উপর বেশি ভরসা রাখুন, আর এ পরাজয়কে বদরের শেষ হয়ে যাওয়া ঘটনা হিসেবে পড়ুন, আজকের ঝগড়ার স্লোগান হিসেবে নয়।"
   }
 };
 
