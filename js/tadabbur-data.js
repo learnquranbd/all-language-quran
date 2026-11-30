@@ -38751,6 +38751,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hang your hope on Allah alone: even the angels nearest Him intercede only by His leave, so seek His pleasure rather than leaning on any other support.",
     "lessonBn": "আশা রাখুন কেবল আল্লাহর উপর। তাঁর সবচেয়ে কাছের ফেরেশতারাও তাঁর অনুমতি ছাড়া সুপারিশ করতে পারে না, তাই অন্য কোনো ভরসায় হেলান না দিয়ে তাঁর সন্তুষ্টি খুঁজুন।"
+  },
+  "53:14": {
+    "reflectionEn": "Three Arabic words name a place by its ending: the Lote Tree of the Utmost Boundary. Why the ending? The commentators gave many answers. Here the knowledge of created beings stops, said some. Here whatever rises from the earth and whatever comes down from above is halted, said others. One of them weighed every answer, settled on none, and said that nothing is sounder than the name the Lord Himself gave it. Every life has edges like that: of what I know, of what I can do, of the time I am given. The Prophet ﷺ was brought to that boundary and came back with gifts for his people, the five daily prayers among them. What do I bring back from my own edges?",
+    "reflectionBn": "মাত্র তিনটি আরবি শব্দ, আর তাতে একটি জায়গার নাম রাখা হয়েছে তার শেষ দিয়ে: শেষসীমার বরই গাছ। শেষসীমা কেন? তাফসীরকারেরা নানা উত্তর দিয়েছেন। কেউ বলেছেন, সৃষ্টির জ্ঞান এখানে এসে থেমে যায়। কেউ বলেছেন, পৃথিবী থেকে যা উপরে ওঠে আর উপর থেকে যা নামে, সবই এখানে এসে থামে। তাঁদের একজন সব উত্তর ওজন করে দেখলেন, কোনোটাকেই চূড়ান্ত বললেন না। বললেন, আমাদের রব নিজে যে নাম দিয়েছেন, তার চেয়ে সঠিক কথা আর নেই। প্রত্যেক জীবনেই এমন সীমা আছে: আমার জানার সীমা, সাধ্যের সীমা, হাতে পাওয়া সময়ের সীমা। নবী ﷺ-কে সেই সীমা পর্যন্ত নিয়ে যাওয়া হয়েছিল। তিনি ফিরেছিলেন উম্মতের জন্য উপহার নিয়ে, তার একটি পাঁচ ওয়াক্ত নামাজ। আমি আমার নিজের সীমাগুলো থেকে কী নিয়ে ফিরি?",
+    "pointsEn": [
+      "Where does my knowledge of my religion actually end, and when I reach that point, do I say that I do not know, or do I keep talking?",
+      "When the sources leave a question open, can I leave it open too, instead of picking an answer only so that I have one?",
+      "The five prayers were given at the farthest point of that journey; do I carry them as a gift, or as a chore to get through?",
+      "At which edge of my strength or my time am I standing now, and to whom do I turn when I reach it?",
+      "Do I describe the unseen in more detail than the texts give, because a vivid picture feels more convincing?"
+    ],
+    "pointsBn": [
+      "দ্বীন সম্পর্কে আমার জানা আসলে কোথায় গিয়ে শেষ হয়? সেই জায়গায় পৌঁছে আমি কি বলি যে আমি জানি না, নাকি কথা বলতেই থাকি?",
+      "যে প্রশ্ন উৎসগুলো খোলা রেখে দিয়েছে, আমি কি সেটা খোলা রাখতে পারি? নাকি শুধু একটা উত্তর হাতে রাখার জন্য যেকোনো একটা বেছে নিই?",
+      "পাঁচ ওয়াক্ত নামাজ দেওয়া হয়েছিল সেই সফরের সবচেয়ে দূরের জায়গায়। আমি কি এগুলোকে উপহার হিসেবে বয়ে বেড়াই, নাকি কোনোমতে সেরে ফেলার কাজ হিসেবে?",
+      "এখন আমি আমার শক্তি বা সময়ের কোন সীমায় দাঁড়িয়ে আছি? সেখানে পৌঁছে আমি কার দিকে ফিরি?",
+      "গায়েবের জগৎকে কি আমি বর্ণনার চেয়ে বেশি খুঁটিনাটি দিয়ে আঁকি, কারণ রঙিন ছবি বেশি বিশ্বাসযোগ্য মনে হয়?"
+    ],
+    "lessonEn": "Stop where revealed knowledge stops: hold what the texts give about the unseen, leave open what they leave open, and treasure the prayers that were given at that boundary.",
+    "lessonBn": "ওহির জ্ঞান যেখানে থামে, সেখানে থামুন। গায়েব সম্পর্কে বর্ণনা যা দেয় তা ধরে রাখুন, যা খোলা রাখে তা খোলা রাখুন, আর সেই সীমায় দেওয়া নামাজকে সযত্নে আগলে রাখুন।"
   }
 };
 

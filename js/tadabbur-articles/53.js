@@ -607,6 +607,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "At the Second Sighting",
+          "bn": "দ্বিতীয়বার দেখার জায়গা"
+        },
+        "p": [
+          {
+            "en": "'Inda sidrati l-muntaha: at the Lote Tree of the Utmost Boundary. In Arabic the verse is three words long and has no verb of its own. At-Tabari and al-Qurtubi both say that 'inda, at, is attached to ra'ahu, he saw him, in 53:13: he saw him at another descent, at the Lote Tree. The verse names the place of a sighting. The Muyassar, reading 53:13 to 53:18 together, says that Muhammad ﷺ saw Jibril (AS) in his true form a second time, at Sidrat al-Muntaha.",
+            "bn": "ইনদা সিদরাতিল মুনতাহা: শেষসীমার বরই গাছের কাছে। আরবিতে আয়াতটি মাত্র তিনটি শব্দের, এর নিজের কোনো ক্রিয়া নেই। তাবারী ও কুরতুবী দুজনেই বলেন, 'ইনদা' অর্থাৎ 'কাছে' শব্দটি জুড়ে আছে ৫৩:১৩ আয়াতের 'রাআহু' অর্থাৎ 'তাকে দেখেছিল' ক্রিয়ার সঙ্গে। মানে, আরেক অবতরণে তিনি তাকে দেখেছিলেন, ওই বরই গাছের কাছে। আয়াতটি তাই একটি দেখার জায়গার নাম বলে দেয়। মুয়াসসার ৫৩:১৩ থেকে ৫৩:১৮ একসঙ্গে পড়ে বলে, মুহাম্মাদ ﷺ জিবরাঈল (আঃ)-কে তাঁর আসল আকৃতিতে দ্বিতীয়বার দেখেছিলেন সিদরাতুল মুনতাহার কাছে।"
+          },
+          {
+            "en": "Ibn Kathir says the same: this was the second time the Messenger of Allah ﷺ saw Jibril in the form in which Allah created him, on the night of the Night Journey. Ma'arif al-Qur'an records two views on the pronoun him, Allah or Jibril (AS), and says the overwhelming majority take the descent as Jibril's second. Ibn Kathir notes that Ibn 'Abbas (RA) affirmed a sighting that night and cited this verse, while many Companions differed. That question belongs to 53:7 and 53:13, and is left there.",
+            "bn": "ইবন কাসীরও একই কথা বলেন: এটি ছিল দ্বিতীয়বার, যখন রাসূলুল্লাহ ﷺ জিবরাঈলকে সেই আকৃতিতে দেখেন, যে আকৃতিতে আল্লাহ তাঁকে সৃষ্টি করেছেন। সেটা ছিল ইসরার রাতে। 'তাকে' সর্বনামটি নিয়ে মাআরিফুল কুরআন দুটি মত উল্লেখ করে: আল্লাহ, অথবা জিবরাঈল (আঃ)। সেই সঙ্গে জানায়, বিপুল সংখ্যাগরিষ্ঠের মতে এটি জিবরাঈলের দ্বিতীয় অবতরণ। ইবন কাসীর বলেন, ইবন আব্বাস (রাঃ) সে রাতে দেখার কথা মানতেন এবং এ আয়াতকে দলিল হিসেবে আনতেন, আর অনেক সাহাবি ভিন্নমত পোষণ করতেন। সে প্রশ্নের জায়গা ৫৩:৭ ও ৫৩:১৩ আয়াত, এখানে তা সেখানেই রেখে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Lote and Its Fruit",
+          "bn": "বরই গাছ আর তার ফল"
+        },
+        "p": [
+          {
+            "en": "Sidrah is the lote tree, and at-Tabari defines it plainly as the tree of the nabq, the lote fruit, adding that the reports from the Messenger of Allah ﷺ and the statements of the scholars follow one another on this. Al-Qurtubi adds that nabiq, with the second letter voweled, is the fruit of the sidr. Nabq, with it unvoweled, is also said; Ya'qub mentions both in al-Islah and calls the second the usage of Egypt. The first, al-Qurtubi says, is more eloquent and is the form established from the Prophet ﷺ.",
+            "bn": "সিদরা মানে বরই গাছ। তাবারী সোজাসুজি বলেন, এটি নাবক অর্থাৎ বরই ফলের গাছ, আর এ বিষয়ে রাসূলুল্লাহ ﷺ থেকে আসা বর্ণনা ও আলেমদের বক্তব্য একের পর এক একই কথা বলে। কুরতুবী যোগ করেন, দ্বিতীয় অক্ষরে যের দিয়ে 'নাবিক' হলো সিদর গাছের ফল। দ্বিতীয় অক্ষরে সাকিন দিয়ে 'নাবক'-ও বলা হয়। ইয়াকুব তাঁর 'আল-ইসলাহ' গ্রন্থে দুটোই উল্লেখ করেছেন, আর দ্বিতীয়টিকে বলেছেন মিসরের লোকদের উচ্চারণ। কুরতুবীর মতে প্রথমটিই বেশি বিশুদ্ধ, আর নবী ﷺ থেকে সেটাই প্রমাণিত।"
+          },
+          {
+            "en": "Then the second word. Ma'arif al-Qur'an explains that sidrah literally denotes the lote tree and muntaha means the place of intiha', of ending. At-Tabari makes the point in grammatical form: al-muntaha means al-intiha', as if the verse said, at the Lote Tree of the Ending. The name tells the reader that something ends there. It does not say what. Here the commentators' long disagreement begins, and what follows sets out each answer without choosing.",
+            "bn": "এবার দ্বিতীয় শব্দ। মাআরিফুল কুরআন বুঝিয়ে বলে, সিদরার আক্ষরিক অর্থ বরই গাছ, আর মুনতাহা মানে ইনতিহা, অর্থাৎ শেষ হওয়ার জায়গা। তাবারী একই কথা বলেন ব্যাকরণের ভাষায়: আল-মুনতাহা মানে আল-ইনতিহা, যেন বলা হয়েছে, সমাপ্তির বরই গাছের কাছে। নাম থেকে বোঝা যায়, কিছু একটা সেখানে এসে শেষ হয়। কী শেষ হয়, তা নাম বলে না। এই নীরবতা থেকেই তাফসীরকারদের দীর্ঘ মতভেদের শুরু। পরের অংশগুলোতে প্রতিটি উত্তর রাখা হয়েছে, কোনোটাকে বেছে নেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Sides on al-Muntaha",
+          "bn": "মুনতাহা নিয়ে তিন পক্ষ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari arranges the answers into three sides. The first: the tree is so named because the knowledge of every knower ends at it. His evidence is a conversation, not a saying of the Prophet ﷺ. Ibn 'Abbas (RA) came to Ka'b al-Ahbar and asked him about the verse. Ka'b answered that it is a lote tree at the base of the Throne, at which the knowledge of every knower ends, an angel brought near or a prophet sent, and that what lies behind it is unseen, known only to Allah.",
+            "bn": "তাবারী উত্তরগুলোকে তিনটি পক্ষে সাজান। প্রথম পক্ষ: গাছটির এ নাম, কারণ প্রত্যেক জ্ঞানীর জ্ঞান এখানে এসে শেষ হয়। এর পক্ষে তাঁর প্রমাণ একটি কথোপকথন, নবী ﷺ-এর কোনো বাণী নয়। ইবন আব্বাস (রাঃ) কা'ব আল-আহবারের কাছে এসে আয়াতটি সম্পর্কে জানতে চাইলেন। কা'ব উত্তর দিলেন: এটি আরশের মূলে একটি বরই গাছ। প্রত্যেক জ্ঞানীর জ্ঞান এখানে এসে থামে, তিনি নৈকট্যপ্রাপ্ত ফেরেশতা হোন বা প্রেরিত নবী। এর পেছনে যা আছে তা গায়েব, আল্লাহ ছাড়া কেউ জানে না।"
+          },
+          {
+            "en": "In a second report, at which Hilal ibn Yasaf says he was present, Ka'b placed the tree on the heads of the bearers of the Throne, said that the knowledge of created beings ends at it and that no one has knowledge beyond it, and gave that as the reason for the name. These are Ka'b's words, and at-Tabari brings them as Ka'b's. They are not words of the Prophet ﷺ, and nothing about the unseen should be built on them as if they were.",
+            "bn": "আরেকটি বর্ণনায় হিলাল ইবন ইয়াসাফ জানান, তিনি নিজে সেখানে উপস্থিত ছিলেন। কা'ব সেখানে গাছটিকে রাখেন আরশ বহনকারীদের মাথার উপর। তিনি বলেন, সৃষ্টিকুলের জ্ঞান এখানে এসে শেষ হয়, এর পরে কারও কোনো জ্ঞান নেই, আর এ কারণেই এমন নাম। কথাগুলো কা'বের, আর তাবারী সেগুলো কা'বের কথা হিসেবেই এনেছেন। এগুলো নবী ﷺ-এর বাণী নয়। তাই গায়েব সম্পর্কে এগুলোর উপর এমনভাবে কিছু দাঁড় করানো চলে না, যেন এগুলো তাঁরই কথা।"
+          },
+          {
+            "en": "The second side: what rises and what descends ends there. At-Tabari gives it from 'Abd Allah ibn Mas'ud (RA): when the Messenger of Allah ﷺ was taken by night, he was brought to the Lote Tree; whoever ascends from the earth or from beneath it ends there and is taken from it, and what descends from above it ends there and is taken there. Ad-Dahhak, asked why it bears the name, answered that every matter from Allah ends at it and does not pass beyond it.",
+            "bn": "দ্বিতীয় পক্ষ: যা উপরে ওঠে আর যা নিচে নামে, সব সেখানে এসে থামে। তাবারী এটি আনেন আবদুল্লাহ ইবন মাসউদ (রাঃ) থেকে। রাসূলুল্লাহ ﷺ-কে যখন রাতে ভ্রমণ করানো হলো, তাঁকে সিদরাতুল মুনতাহা পর্যন্ত নিয়ে যাওয়া হলো। পৃথিবী বা তার নিচ থেকে যে-ই উপরে ওঠে, সে সেখানে এসে থামে এবং সেখান থেকেই তাকে গ্রহণ করা হয়। উপর থেকে যা নামে, তাও সেখানে এসে থামে এবং সেখানেই গ্রহণ করা হয়। দাহহাককে জিজ্ঞেস করা হয়েছিল, এর এমন নাম কেন। তিনি বললেন, আল্লাহর প্রতিটি বিষয় এখানে এসে শেষ হয়, এর বাইরে যায় না।"
+          },
+          {
+            "en": "The third side: everyone who was on the Sunnah and the way of the Messenger of Allah ﷺ reaches it. At-Tabari gives it from ar-Rabi': everyone who passed on the Sunnah of Ahmad ends there, and so it was named al-Muntaha. He adds a longer report through Abu Ja'far ar-Razi, who doubted whether it went back to Abu Hurayrah (RA) or to someone else. It tells what was said to the Prophet ﷺ at the tree, and is only mentioned here: the doubt stays in its chain, and no grading is given for it.",
+            "bn": "তৃতীয় পক্ষ: রাসূলুল্লাহ ﷺ-এর সুন্নাহ ও পথের উপর যে-ই ছিল, সে সেখানে গিয়ে পৌঁছায়। তাবারী এটি আনেন রাবী' থেকে: আহমাদের সুন্নাহর উপর থেকে যে-ই দুনিয়া ছেড়েছে, সে সেখানে পৌঁছায়, আর তাই এর নাম আল-মুনতাহা। তিনি আবু জা'ফর আর-রাযীর সূত্রে একটি দীর্ঘ বর্ণনাও আনেন। সেটি আবু হুরায়রা (রাঃ) থেকে নাকি অন্য কারও থেকে, আবু জা'ফর নিজেই তা নিয়ে সন্দিহান ছিলেন। এতে গাছটির কাছে নবী ﷺ-কে কী বলা হয়েছিল তার বিবরণ আছে। এখানে শুধু উল্লেখটুকু থাকল: সনদে ওই সন্দেহ রয়ে গেছে, আর এর কোনো মান জানানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Report Settles It",
+          "bn": "কোনো বর্ণনা ফয়সালা দেয় না"
+        },
+        "p": [
+          {
+            "en": "Having laid out the three sides, at-Tabari gives his own conclusion, and it is a refusal to choose. The correct thing to say, he writes, is that al-muntaha means the ending. It may have been so named because the knowledge of every knower among creatures ends at it, as Ka'b said; or because what rises from beneath it and comes down from above it ends there, as was reported from 'Abd Allah; or because everyone who passed on the Sunnah of the Messenger of Allah ﷺ ends there.",
+            "bn": "তিনটি পক্ষ সাজিয়ে রাখার পর তাবারী নিজের সিদ্ধান্ত জানান, আর সেটা আসলে বেছে নিতে অস্বীকার করা। তিনি লেখেন, সঠিক কথা হলো, আল-মুনতাহা মানে সমাপ্তি। হতে পারে এ নাম এ জন্য যে, সৃষ্টির প্রত্যেক জ্ঞানীর জ্ঞান সেখানে এসে শেষ হয়, যেমনটা কা'ব বলেছেন। হতে পারে এ জন্য যে, নিচ থেকে যা ওঠে আর উপর থেকে যা নামে, তা সেখানে এসে থামে, যেমনটা আবদুল্লাহ থেকে বর্ণিত। আবার হতে পারে এ জন্য যে, রাসূলুল্লাহ ﷺ-এর সুন্নাহর উপর থেকে যারা দুনিয়া ছেড়েছে, তারা সেখানে পৌঁছায়।"
+          },
+          {
+            "en": "It may also have been named for all of these together. There is, he says, no report that settles the matter by showing the name was given for one of these reasons rather than another, and so no saying on it is sounder than the one our Lord said: that it is Sidrat al-Muntaha. A commentator who has just assembled every report he holds stops at the name itself and leaves the reasons open.",
+            "bn": "আবার এই সবগুলো কারণ মিলিয়েও এ নাম হতে পারে। তিনি বলেন, এমন কোনো বর্ণনা নেই যা নিশ্চিত করে দেখায় যে এর একটা কারণেই নাম রাখা হয়েছে, অন্যটায় নয়। তাই এ বিষয়ে আমাদের রব যা বলেছেন, তার চেয়ে সঠিক কোনো কথা নেই: এটি সিদরাতুল মুনতাহা। যিনি এইমাত্র নিজের কাছে থাকা সব বর্ণনা জড়ো করলেন, তিনিই নামটিতে এসে থেমে গেলেন, কারণগুলো খোলা রেখে দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nine Views, Then Two",
+          "bn": "নয়টি মত, তারপর দুটি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi counts nine views on the name. First, Ibn Mas'ud's: what descends from above it and rises from below it ends there. Second, Ibn 'Abbas's: the knowledge of the prophets ends there, and what lies beyond is hidden from them. Third, ad-Dahhak's: deeds end there and are received from it. Fourth, Ka'b's: the angels and the prophets reach it and stop. Fifth, ar-Rabi' ibn Anas's: the souls of the martyrs end there. Sixth, Qatadah's: the souls of the believers end there.",
+            "bn": "এ নাম নিয়ে কুরতুবী নয়টি মত গোনেন। প্রথমটি ইবন মাসউদের (রাঃ): উপর থেকে যা নামে আর নিচ থেকে যা ওঠে, সব সেখানে এসে থামে। দ্বিতীয়টি ইবন আব্বাসের (রাঃ): নবীদের জ্ঞান সেখানে এসে শেষ হয়, তার ওপারে যা আছে তা তাঁদের অজানা। তৃতীয়টি দাহহাকের: আমলসমূহ সেখানে পৌঁছায় এবং সেখান থেকে গ্রহণ করা হয়। চতুর্থটি কা'বের: ফেরেশতা ও নবীরা সেখানে পৌঁছে থেমে যান। পঞ্চমটি রাবী' ইবন আনাসের: শহীদদের রূহ সেখানে গিয়ে পৌঁছায়। ষষ্ঠটি কাতাদার: মুমিনদের রূহ সেখানে গিয়ে পৌঁছায়।"
+          },
+          {
+            "en": "Seventh, from 'Ali (RA) and again ar-Rabi': everyone on the Sunnah and way of Muhammad ﷺ ends there. Eighth, Ka'b again: it is a tree on the heads of the Throne-bearers, where the knowledge of creatures ends. Ninth, unattributed: whoever is raised to it has reached the utmost in honour. On Ka'b's second saying al-Qurtubi comments with a cautious and Allah knows best: he takes it to mean that its top rises past the heads of the Throne-bearers, since its root is in the sixth heaven and its top in the seventh.",
+            "bn": "সপ্তমটি আলী (রাঃ) থেকে, আর আবারও রাবী' থেকে: মুহাম্মাদ ﷺ-এর সুন্নাহ ও পথের উপর যে-ই আছে, সে সেখানে পৌঁছায়। অষ্টমটি আবারও কা'ব থেকে: এটি আরশ বহনকারীদের মাথার উপর একটি গাছ, যেখানে সৃষ্টিকুলের জ্ঞান শেষ হয়। নবমটি কারও নাম ছাড়া: যাকে সেখানে তুলে নেওয়া হয়, সে মর্যাদার শেষ সীমায় পৌঁছে যায়। কা'বের দ্বিতীয় কথাটির ব্যাখ্যায় কুরতুবী সাবধানে 'আল্লাহই ভালো জানেন' যোগ করেন। তাঁর মতে এর মানে, গাছের চূড়া আরশ বহনকারীদের মাথা ছাড়িয়ে গেছে, কারণ এর মূল ষষ্ঠ আসমানে আর চূড়া সপ্তম আসমানে।"
+          },
+          {
+            "en": "As-Sa'di, far shorter, calls it a very great tree above the seventh heaven and gives two reasons for the name: either whatever ascends from the earth ends there, and whatever comes down from Allah, revelation and other things, comes down to it; or the knowledge of creation ends there, because it is above the heavens and the earth and so is the end in height. Then he adds: or for some other reason, and Allah knows best. Ma'arif al-Qur'an says that generally the access of angels ends at this point.",
+            "bn": "সা'দী অনেক সংক্ষেপে বলেন, এটি সপ্তম আসমানের উপরে এক বিশাল গাছ, আর নামের দুটি কারণ দেন। হয় পৃথিবী থেকে যা উপরে ওঠে তা সেখানে এসে থামে, আর আল্লাহর কাছ থেকে ওহিসহ যা কিছু নামে তা সেখানে নামে। নয়তো সৃষ্টির জ্ঞান সেখানে এসে শেষ হয়, কারণ এর অবস্থান আসমান ও জমিনের উপরে, উচ্চতায় এটাই শেষ। তারপর তিনি যোগ করেন: অথবা অন্য কোনো কারণে, আল্লাহই ভালো জানেন। মাআরিফুল কুরআন বলে, সাধারণত ফেরেশতাদের যাতায়াত এখানে এসে শেষ হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sixth Heaven or Seventh",
+          "bn": "ষষ্ঠ আসমান, নাকি সপ্তম"
+        },
+        "p": [
+          {
+            "en": "The reports also differ on where the tree stands. Al-Qurtubi states both at the outset: it is in the sixth heaven, and it has also come that it is in the seventh, and he traces each to Sahih Muslim. In Ibn Mas'ud's report as Muslim records it, the tree is in the sixth heaven, and at-Tabari's copy says the same; al-Baghawi quotes the report with the seventh. In Malik ibn Sa'sa'ah's account in al-Bukhari (3207), the tree is raised up after the Prophet ﷺ reaches the seventh heaven and greets Ibrahim (AS).",
+            "bn": "গাছটি কোথায়, তা নিয়েও বর্ণনাগুলো আলাদা। কুরতুবী শুরুতেই দুটি কথা বলেন: এটি ষষ্ঠ আসমানে, আবার সপ্তম আসমানে থাকার কথাও এসেছে, আর দুটোকেই তিনি সহীহ মুসলিমের বর্ণনার সঙ্গে যুক্ত করেন। মুসলিমে লিপিবদ্ধ ইবন মাসউদের (রাঃ) বর্ণনায় গাছটি ষষ্ঠ আসমানে, তাবারীর কাছে থাকা বর্ণনাতেও তাই। বাগাভী একই বর্ণনা আনেন সপ্তম আসমানের কথা দিয়ে। বুখারীর (৩২০৭) মালিক ইবন সা'সা'আর বর্ণনায় নবী ﷺ সপ্তম আসমানে পৌঁছে ইবরাহীম (আঃ)-কে সালাম দেন, তারপর গাছটি তাঁর সামনে তুলে ধরা হয়।"
+          },
+          {
+            "en": "Al-Qurtubi joins the two: the root is in the sixth heaven and the top in the seventh, and it rises higher still. Ma'arif al-Qur'an gives the same reconciliation and credits it to al-Qurtubi. The reconciliation is theirs. The verse itself names a tree and an ending and gives no number of heavens. What the texts share is the encounter: the Prophet ﷺ was brought to this tree and saw there what 53:13 to 53:18 describe.",
+            "bn": "কুরতুবী দুটি বর্ণনাকে মেলান এভাবে: মূল ষষ্ঠ আসমানে, চূড়া সপ্তম আসমানে, আর তা আরও উপরে উঠে গেছে। মাআরিফুল কুরআনও একই সমন্বয় দেয় এবং তা কুরতুবীর নামে উল্লেখ করে। সমন্বয়টা তাঁদের। আয়াত নিজে একটি গাছ আর একটি সমাপ্তির নাম বলে, কোন আসমান তা বলে না। বর্ণনাগুলো যেখানে এক, তা হলো সাক্ষাৎটি: নবী ﷺ-কে এই গাছ পর্যন্ত নিয়ে যাওয়া হয়েছিল, আর ৫৩:১৩ থেকে ৫৩:১৮ যা বর্ণনা করে, তিনি তা সেখানে দেখেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Moths of Gold, Three Gifts",
+          "bn": "সোনার পতঙ্গ, তিন উপহার"
+        },
+        "p": [
+          {
+            "en": "A narration in Sahih Muslim (173), which al-Qurtubi cites under this verse, names the tree. 'Abd Allah ibn Mas'ud (RA) said: When the Messenger of Allah ﷺ was taken on the Night Journey, he was brought to Sidrat al-Muntaha, which is in the sixth heaven. To it ends what is taken up from the earth, and it is received from there; and to it ends what is sent down from above it, and it is received from there. He said: When there covered the Lote Tree that which covered it (53:16). He said: moths of gold.",
+            "bn": "সহীহ মুসলিমের (১৭৩) একটি বর্ণনা গাছটির নাম ধরে কথা বলে, আর কুরতুবী এ আয়াতের আলোচনায় সেটি উল্লেখ করেন। আবদুল্লাহ ইবন মাসউদ (রাঃ) বলেন: রাসূলুল্লাহ ﷺ-কে যখন রাতের সফরে নেওয়া হলো, তাঁকে সিদরাতুল মুনতাহা পর্যন্ত পৌঁছানো হলো। সেটি ষষ্ঠ আসমানে। পৃথিবী থেকে যা উপরে তোলা হয়, তা সেখানে এসে থামে, আর সেখান থেকেই তা গ্রহণ করা হয়। উপর থেকে যা নামানো হয়, তাও সেখানে এসে থামে, আর সেখান থেকেই তা গ্রহণ করা হয়। তিনি বললেন: 'যখন গাছটিকে ঢেকে নিল যা ঢেকে নেওয়ার' (৫৩:১৬)। তিনি বললেন: সোনার পতঙ্গ।"
+          },
+          {
+            "en": "He said: And the Messenger of Allah ﷺ was given three things: he was given the five prayers, he was given the closing verses of Surat al-Baqarah, and for whoever of his community associates nothing with Allah, the grave sins were forgiven. That is Muslim's wording; he includes it in his Sahih without a separate grading. Its gloss on the covering belongs to 53:16.",
+            "bn": "তিনি বললেন: রাসূলুল্লাহ ﷺ-কে তিনটি জিনিস দেওয়া হলো। তাঁকে দেওয়া হলো পাঁচ ওয়াক্ত নামাজ, দেওয়া হলো সূরা বাকারার শেষ আয়াতগুলো, আর তাঁর উম্মতের যে কেউ আল্লাহর সঙ্গে কিছুকে শরিক করে না, তার কবীরা গুনাহগুলো মাফ করে দেওয়া হলো। এ হলো মুসলিমের শব্দ। তিনি এটি তাঁর সহীহ গ্রন্থে রেখেছেন, আলাদা কোনো মান উল্লেখ করেননি। গাছটি ঢেকে যাওয়ার ব্যাখ্যা ৫৩:১৬ আয়াতের বিষয়।"
+          },
+          {
+            "en": "Two passages from long narrations of the Night Journey add what the Prophet ﷺ described. In Anas's account in Muslim (162), its leaves were like the ears of elephants and its fruit like great jars, and when the command of Allah covered it, it changed, so that none of Allah's creation could describe its beauty. In Malik ibn Sa'sa'ah's account in al-Bukhari (3207), four rivers came out at its root, two hidden and two apparent; Jibril (AS) said the hidden two are in Paradise and the apparent two are the Nile and the Euphrates.",
+            "bn": "মি'রাজের দুটি দীর্ঘ বর্ণনার দুটি অংশে নবী ﷺ-এর দেওয়া আরও বিবরণ আছে। মুসলিমে (১৬২) আনাসের (রাঃ) বর্ণনায় আছে, গাছটির পাতা হাতির কানের মতো, ফল বড় বড় মটকার মতো। আল্লাহর আদেশ যখন তাকে ঢেকে নিল, তা এমনভাবে বদলে গেল যে আল্লাহর সৃষ্টির কেউ তার সৌন্দর্যের বর্ণনা দিতে পারে না। বুখারীতে (৩২০৭) মালিক ইবন সা'সা'আর বর্ণনায় আছে, তার মূল থেকে চারটি নদী বের হয়েছে, দুটি গোপন আর দুটি প্রকাশ্য। জিবরাঈল (আঃ) বললেন, গোপন দুটি জান্নাতে, আর প্রকাশ্য দুটি হলো নীল ও ফোরাত।"
+          },
+          {
+            "en": "Other reports are only mentioned here. At-Tirmidhi (2541) relays one from Asma' bint Abi Bakr about the tree's shade, and grades it hasan gharib. Al-Qurtubi notes that ath-Tha'labi relays the longer report from Abu Hurayrah, whose chain in at-Tabari carries the doubt noted above. Muqatil, in al-Baghawi, identifies the tree with Tuba. Jibril's wings belong to 53:10 and the Garden beside the tree to 53:15. Beyond what the reports above describe, nothing is pictured here.",
+            "bn": "আরও কিছু বর্ণনার এখানে শুধু উল্লেখ থাকল। তিরমিযী (২৫৪১) গাছটির ছায়া নিয়ে আসমা বিনতে আবী বকর (রাঃ) থেকে একটি বর্ণনা আনেন, আর একে হাসান গরীব বলেন। কুরতুবী জানান, সা'লাবী আবু হুরায়রা (রাঃ) থেকে সেই দীর্ঘ বর্ণনাটি আনেন, তাবারীর কাছে যার সনদে আগে বলা সন্দেহটি রয়েছে। বাগাভীর বর্ণনায় মুকাতিল গাছটিকে তূবা বলে চিহ্নিত করেন। জিবরাঈলের ডানার আলোচনা ৫৩:১০ আয়াতের, আর গাছের কাছের জান্নাতের আলোচনা ৫৩:১৫ আয়াতের। উপরের বর্ণনাগুলো যা বলে, তার বাইরে এখানে কোনো ছবি আঁকা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stopping Where Texts Stop",
+          "bn": "বর্ণনা যেখানে থামে, সেখানে থামা"
+        },
+        "p": [
+          {
+            "en": "The verse names a boundary, and the commentary on it shows a way of standing at one. At-Tabari gathered his reports, set out three sides, and would not go past the name our Lord gave. Al-Qurtubi listed nine views and closed his own suggestion with and Allah knows best. As-Sa'di gave two reasons and left room for others. It is the discipline of saying what the evidence carries and stopping there, which is what a muntaha, an ending, asks of whoever reaches it.",
+            "bn": "আয়াতটি একটি সীমার নাম বলে, আর এর তাফসীর দেখায় সীমায় দাঁড়ানোর আদব। তাবারী তাঁর বর্ণনাগুলো জড়ো করলেন, তিনটি পক্ষ সাজালেন, তারপর আমাদের রবের দেওয়া নামের বাইরে আর এগোলেন না। কুরতুবী নয়টি মত গুনলেন, আর নিজের ব্যাখ্যা শেষ করলেন 'আল্লাহই ভালো জানেন' বলে। সা'দী দুটি কারণ বললেন, অন্য কারণের জন্যও জায়গা রাখলেন। প্রমাণ যতটুকু বহন করে ততটুকু বলা আর সেখানেই থেমে যাওয়া, এটা এক শৃঙ্খলা। মুনতাহা, অর্থাৎ সমাপ্তি, যার কাছেই পৌঁছায় তার কাছে এটাই চায়।"
+          },
+          {
+            "en": "Notice, too, what the Prophet ﷺ brought back. Ibn Mas'ud's report does not end with a description; it ends with three gifts, the first of them the five prayers. A believer does not make that journey, yet meets what was given there five times a day. When curiosity about the unseen runs ahead of the texts, the commentators' course is the better one: hold what is reported, leave the rest with Allah, and stand for the prayer that came down from that boundary.",
+            "bn": "খেয়াল করার মতো আরেকটি বিষয়: নবী ﷺ সেখান থেকে কী নিয়ে ফিরলেন। ইবন মাসউদের (রাঃ) বর্ণনা কোনো দৃশ্যের বিবরণে শেষ হয় না। শেষ হয় তিনটি উপহারে, আর তার প্রথমটি পাঁচ ওয়াক্ত নামাজ। একজন মুমিন সে সফরে যায় না, কিন্তু সেখানে যা দেওয়া হয়েছিল তার সঙ্গে দেখা হয় দিনে পাঁচবার। গায়েব নিয়ে কৌতূহল যখন বর্ণনাকে ছাড়িয়ে যেতে চায়, তখন তাফসীরকারদের পথটাই ভালো: যা বর্ণিত তা ধরে রাখুন, বাকিটা আল্লাহর উপর ছেড়ে দিন, আর সেই সীমা থেকে আসা নামাজে দাঁড়িয়ে যান।"
+          }
+        ]
+      }
+    ]
+  },
   "53:15": {
     "sections": [
       {
