@@ -38931,6 +38931,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for what people build and carry, ships among them, and remember that even what your own hands make belongs to Him.",
     "lessonBn": "মানুষ যা বানায় আর বয়ে নেয়, জাহাজও তার একটি, সেসবের জন্য আল্লাহর শুকরিয়া আদায় করুন, আর মনে রাখুন, আপনার নিজের হাতে বানানো জিনিসও তাঁরই।"
+  },
+  "55:17": {
+    "reflectionEn": "Watch the sun come up from the same window for a year and you will see that it does not keep one place. In deep winter it rises at one point on the horizon, at midsummer at another, and it sets the same way. This verse names both ends, the two sunrises and the two sunsets, and calls Allah the Lord of each. Every morning of the year lies between them, and none of that travel is left to chance. All of it runs under His management, and its changes bring benefit to the jinn and mankind this surah addresses. The next line asks which of His favours we would deny. Do I meet the turning seasons as His gift, or only as weather?",
+    "reflectionBn": "এক বছর ধরে একই জানালা থেকে সূর্য ওঠা দেখুন, দেখবেন সে এক জায়গায় থাকে না। কনকনে শীতে সে ওঠে দিগন্তের এক বিন্দুতে, ভরা গ্রীষ্মে আরেক বিন্দুতে। ডোবার বেলাতেও তাই। এ আয়াত দুই প্রান্তকেই নাম ধরে বলে, দুই উদয়স্থল আর দুই অস্তাচল, আর আল্লাহকে বলে দুটোরই রব। বছরের প্রতিটি সকাল পড়ে আছে এ দুইয়ের মাঝখানে। এই আসা-যাওয়ার কিছুই এলোমেলো নয়। সবই চলে তাঁর তত্ত্বাবধানে, আর এই বদলের মধ্যে কল্যাণ আছে জ্বিন ও মানুষের জন্য, এ সূরা যাদের ডেকে কথা বলছে। ঠিক পরের আয়াতে প্রশ্ন আসে: তাঁর কোন নিয়ামত তোমরা অস্বীকার করবে? ঋতুর পালাবদলকে আমি কি তাঁর দান বলে গ্রহণ করি, নাকি কেবল আবহাওয়া বলে?",
+    "pointsEn": [
+      "When did I last watch a sunrise or a sunset on purpose, and remember whose Lordship it moves under?",
+      "Which season do I usually greet with complaint, and what good in it have I stopped noticing?",
+      "If the place the sun rises tomorrow is already managed, which part of my own year am I treating as if no one manages it?",
+      "Which ordinary gift that repeats every day have I stopped counting because it has never failed me?",
+      "How would my morning change if I began it by naming the Lord of the east and the west and trusting Him with the day?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আমি জেনেবুঝে সূর্যোদয় বা সূর্যাস্ত দেখেছি, আর মনে করেছি এ কার রুবূবিয়্যাতের অধীনে চলছে?",
+      "কোন ঋতুকে আমি সাধারণত অভিযোগ দিয়ে বরণ করি? তার কোন কল্যাণ আমার চোখে পড়া বন্ধ হয়ে গেছে?",
+      "কাল সূর্য কোথায় উঠবে, তা যদি আগেই তাঁর ব্যবস্থাপনায় থাকে, তবে নিজের বছরের কোন অংশকে আমি এমনভাবে দেখছি যেন তার কোনো ব্যবস্থাপক নেই?",
+      "প্রতিদিন ফিরে আসা কোন সাধারণ নিয়ামত আমি গোনা ছেড়ে দিয়েছি, শুধু এ কারণে যে তা কখনো বাদ পড়েনি?",
+      "পূর্ব ও পশ্চিমের রবের নাম নিয়ে আর দিনটা তাঁর হাতে সঁপে দিয়ে সকাল শুরু করলে আমার সকালটা কেমন বদলে যেত?"
+    ],
+    "lessonEn": "Let the sun's shifting rising and setting points remind you that every season of your year runs under Allah's care, and thank Him for its changes as His gifts.",
+    "lessonBn": "সূর্যের উদয় ও অস্তের সরে যাওয়া জায়গাগুলো আপনাকে মনে করিয়ে দিক, আপনার বছরের প্রতিটি ঋতু আল্লাহর তত্ত্বাবধানে চলে। এর প্রতিটি বদলের জন্য তাঁর শোকর আদায় করুন, তাঁরই দান মনে করে।"
   }
 };
 

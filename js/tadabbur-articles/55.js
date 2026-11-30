@@ -755,6 +755,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words Between Two Refrains",
+          "bn": "দুই প্রশ্নবাক্যের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Rabbu l-mashriqayni wa-rabbu l-maghribayn: Lord of the two easts and Lord of the two wests. The verse is four Arabic words, and the word Lord, rabb, is two of them. It stands between two askings of the refrain. Before it, 55:14 and 55:15 tell of man made from dry clay like pottery and of the jinn made from a smokeless flame, and 55:16 asks the refrain. After it the refrain comes again in 55:18, and then the two seas of 55:19 and 55:20. The surah passes from the creation of the two it addresses to the edges of the sky, and then to the waters.",
+            "bn": "রাব্বুল মাশরিকাইনি ওয়া রাব্বুল মাগরিবাইন: দুই পূর্বের রব এবং দুই পশ্চিমের রব। আরবিতে আয়াতটি মাত্র চারটি শব্দের, তার দুটিই রাব্ব। আয়াতটির দুই পাশে একই প্রশ্নবাক্য। আগে ৫৫:১৪ ও ৫৫:১৫ বলেছে, মানুষকে বানানো হয়েছে পোড়া মাটির মতো শুকনো কাদা থেকে, আর জ্বিনকে ধোঁয়াহীন আগুনের শিখা থেকে। তারপর ৫৫:১৬ আয়াতে সেই প্রশ্ন। এ আয়াতের পরে ৫৫:১৮-তে প্রশ্নটি আবার আসে, তারপর ৫৫:১৯ ও ৫৫:২০ আয়াতের দুই সমুদ্র। সূরাটি যাদের সম্বোধন করছে, তাদের সৃষ্টির কথা বলে সে চলে যায় আকাশের কিনারায়, সেখান থেকে পানির দিকে।"
+          },
+          {
+            "en": "The verse has no verb and no stated subject, so the commentators supply it. Al-Qurtubi opens with ay huwa rabbu l-mashriqayn, that is, He is the Lord of the two easts, and the Muyassar likewise begins with huwa, He, glorified and exalted. At-Tabari supplies the subject differently: dhalikum ayyuha th-thaqalan, that, O you two weighty kinds, is the Lord of the two easts. His gloss keeps speaking to the jinn and mankind whose creation the two verses before it described.",
+            "bn": "আয়াতে কোনো ক্রিয়া নেই, উদ্দেশ্যও উহ্য। তাফসীরকারেরা তাই উদ্দেশ্যটা জুড়ে দেন। কুরতুবী শুরু করেন এভাবে: আই হুওয়া রাব্বুল মাশরিকাইন, অর্থাৎ তিনিই দুই পূর্বের রব। মুয়াসসারও শুরু করে হুওয়া দিয়ে: তিনি, মহিমাময় ও সুউচ্চ। তাবারী উদ্দেশ্য বসান অন্যভাবে: যালিকুম আইয়ুহাস সাকালান। হে দুই ভারী সৃষ্টি, তিনিই দুই পূর্বের রব। তাঁর ব্যাখ্যায় কথা চলতে থাকে জ্বিন ও মানুষকে লক্ষ্য করেই, যাদের সৃষ্টির কথা ঠিক আগের দুই আয়াতে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Winter and Summer Dawn",
+          "bn": "শীতের ভোর, গ্রীষ্মের ভোর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own gloss is brief. By the two easts he means the place where the sun rises in winter and the place where it rises in summer; by the two wests, where it sets in winter and where it sets in summer. Then he adds that the people of ta'wil, the interpreters, said the like of what he has said. Mujahid, by two chains through Ibn Abi Najih, said: the east of winter and its west, and the east of summer and its west. Qatada said the same by two chains; one names only the two risings, the other repeats Mujahid's words exactly.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা ছোট। দুই পূর্ব বলতে তিনি বোঝান শীতে সূর্য যেখান থেকে ওঠে আর গ্রীষ্মে যেখান থেকে ওঠে। দুই পশ্চিম মানে শীতে যেখানে ডোবে আর গ্রীষ্মে যেখানে ডোবে। এরপর তিনি জানান, আহলুত তাবীল, অর্থাৎ ব্যাখ্যাকারেরা, তাঁর কথার মতোই বলেছেন। মুজাহিদ, ইবন আবী নাজীহের মাধ্যমে দুই সনদে, বলেছেন: শীতের পূর্ব ও তার পশ্চিম, গ্রীষ্মের পূর্ব ও তার পশ্চিম। কাতাদাও দুই সনদে একই কথা বলেছেন। এক বর্ণনায় শুধু দুই উদয়ের উল্লেখ, অন্যটিতে হুবহু মুজাহিদের শব্দ।"
+          },
+          {
+            "en": "The other commentaries fetched for this verse say the same in their own words. Al-Baghawi: the east of summer and the east of winter, the west of summer and the west of winter. The Muyassar: He is the Lord of the sun's two rising places in winter and summer, and of its two setting places in both. Ibn Kathir: the risings of summer and winter and the settings of summer and winter. Ma'arif al-Qur'an explains that the sun rises at different points in the east in winter and in summer, which gives the two easts, and sets at different points in the west, which gives the two wests.",
+            "bn": "এ আয়াতের জন্য আনা বাকি তাফসীরগুলোও নিজ নিজ ভাষায় একই কথা বলে। বাগাভী বলেন: গ্রীষ্মের পূর্ব ও শীতের পূর্ব, গ্রীষ্মের পশ্চিম ও শীতের পশ্চিম। মুয়াসসার বলে: তিনি শীত ও গ্রীষ্মে সূর্যের দুই উদয়স্থলের রব, আর দুই ঋতুতে তার দুই অস্তস্থলেরও রব। ইবন কাসীর বলেন: গ্রীষ্ম ও শীতের উদয়, গ্রীষ্ম ও শীতের অস্ত। মাআরিফুল কুরআন বুঝিয়ে দেয়, শীতে আর গ্রীষ্মে সূর্য পূর্ব দিকের ভিন্ন ভিন্ন বিন্দু থেকে ওঠে, তাই দুই পূর্ব। পশ্চিমেও সে ডোবে ভিন্ন ভিন্ন বিন্দুতে, তাই দুই পশ্চিম।"
+          },
+          {
+            "en": "Ibn Zayd, in a report at-Tabari gives through Ibn Wahb, words it differently. The two easts, he said, are the shortest rising in the year and the longest rising in the year, and the two wests are the shortest setting and the longest setting. At-Tabari places this report among those he lists under the heading of those who said what he said, so it is another way of putting the same reading, not a rival to it. The commentaries fetched here do not disagree on this verse.",
+            "bn": "ইবন ওয়াহবের মাধ্যমে তাবারী ইবন যায়দের যে বর্ণনা আনেন, তার শব্দ আলাদা। ইবন যায়দ বলেছেন, দুই পূর্ব হলো বছরের সবচেয়ে ছোট উদয় আর বছরের সবচেয়ে দীর্ঘ উদয়। দুই পশ্চিম হলো সবচেয়ে ছোট অস্ত আর সবচেয়ে দীর্ঘ অস্ত। তাবারী এ বর্ণনাটিও রেখেছেন সেই তালিকায়, যার শিরোনাম: যাঁরা আমাদের মতো বলেছেন। কাজেই এটা একই ব্যাখ্যার ভিন্ন প্রকাশ, তার প্রতিদ্বন্দ্বী কোনো মত নয়। এখানে আনা তাফসীরগুলো এ আয়াতে পরস্পরের সঙ্গে দ্বিমত করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Hundred and Sixty Risings",
+          "bn": "তিন শ ষাটটি উদয়স্থল"
+        },
+        "p": [
+          {
+            "en": "The fullest report in at-Tabari comes first in his list. Through Ibn Humayd, from Ya'qub al-Qummi, from Ja'far, he relays from Ibn Abza on this verse: the risings of summer and the settings of summer. Two easts in which the sun runs through 360, in 360 burj, and every burj has a place of rising; it does not rise two days from one place. And in the west there are 360 burj, every burj with a place of setting; it does not set two days in one burj.",
+            "bn": "তাবারীর তালিকায় প্রথমে আসে সবচেয়ে বিস্তারিত বর্ণনাটি। ইবন হুমাইদ থেকে, তিনি ইয়াকুব আল-কুম্মী থেকে, তিনি জাফর থেকে, এই সূত্রে তাবারী এ আয়াত সম্পর্কে ইবন আবযার কথা আনেন: গ্রীষ্মের উদয়স্থলগুলো আর গ্রীষ্মের অস্তস্থলগুলো। দুই পূর্ব, যাতে সূর্য চলে ৩৬০টিতে, ৩৬০টি বুরূজে। প্রতিটি বুরূজের আছে একটি উদয়স্থল, সূর্য দুই দিন এক জায়গা থেকে ওঠে না। পশ্চিমেও আছে ৩৬০টি বুরূজ, প্রতিটির একটি অস্তস্থল। সূর্য দুই দিন এক বুরূজে ডোবে না।"
+          },
+          {
+            "en": "At-Tabari gives the report with its chain and adds no comment and no grading of his own; he simply counts it among those who agree with his gloss. Burj is the report's word, and he does not explain it, so it is left untranslated here. Two things in its wording are plain. It keeps the verse's dual, two easts, while counting many rising places within them. And it says the sun does not rise from the same place on two days.",
+            "bn": "তাবারী বর্ণনাটি সনদসহ আনেন, নিজে কোনো মন্তব্য বা মান নির্ণয় করেন না। শুধু তাঁর ব্যাখ্যার সমর্থকদের মধ্যে একে গণ্য করেন। বুরূজ শব্দটি বর্ণনারই, তাবারী এর কোনো ব্যাখ্যা দেননি, তাই এখানেও অনুবাদ না করে রাখা হলো। শব্দের ভেতর দুটি বিষয় স্পষ্ট। আয়াতের দ্বিবচন, দুই পূর্ব, বর্ণনায় বহাল আছে, আবার তার ভেতরে অনেক উদয়স্থল গোনা হয়েছে। আর বলা হয়েছে, সূর্য দুই দিন একই জায়গা থেকে ওঠে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One, Two and Many",
+          "bn": "এক, দুই, অনেক"
+        },
+        "p": [
+          {
+            "en": "The Qur'an names the east and the west in three numbers. Here they are dual. In 73:9 they are singular: rabbu l-mashriqi wa-l-maghribi la ilaha illa huwa fa-ttakhidhhu wakila, Lord of the east and the west, there is no god but He, so take Him as your trustee. In 70:40 they are plural: fa-la uqsimu bi-rabbi l-mashariqi wa-l-magharib, so I swear by the Lord of the easts and the wests. And 37:5 says wa-rabbu l-mashariq, and Lord of the easts. That last is the verse al-Qurtubi points to, saying the matter was discussed there in as-Saffat.",
+            "bn": "কুরআন পূর্ব ও পশ্চিমের কথা বলেছে তিনটি বচনে। এখানে দ্বিবচন। ৭৩:৯ আয়াতে একবচন: রাব্বুল মাশরিকি ওয়াল মাগরিবি লা ইলাহা ইল্লা হুওয়া ফাত্তাখিযহু ওয়াকীলা। তিনি পূর্ব ও পশ্চিমের রব, তিনি ছাড়া কোনো ইলাহ নেই, অতএব তাঁকেই কর্মবিধায়ক বানাও। ৭০:৪০ আয়াতে বহুবচন: ফালা উকসিমু বিরাব্বিল মাশারিকি ওয়াল মাগারিব, আমি শপথ করছি পূর্বসমূহ ও পশ্চিমসমূহের রবের। আর ৩৭:৫ আয়াতে আছে ওয়া রাব্বুল মাশারিক, পূর্বসমূহের রব। কুরতুবী এখানে এই শেষ আয়াতটির দিকেই ইঙ্গিত করেন। তিনি বলেন, সূরা সাফফাতে এ নিয়ে আলোচনা আগেই হয়ে গেছে।"
+          },
+          {
+            "en": "Ibn Kathir reads the three together. After glossing this verse as the risings and settings of summer and winter, he cites 70:40 and explains its plural by the difference in the sun's rising places, its moving on every day, and its coming out from them to people. He then cites 73:9 and says that what is meant there is the genus of the easts and the wests, the east and the west as a kind. On his account the three numbers do not compete: the singular names the kind, the dual the summer and winter pair, and the plural its daily change.",
+            "bn": "ইবন কাসীর তিনটিকে একসঙ্গে পড়েন। এ আয়াতের অর্থ গ্রীষ্ম ও শীতের উদয় ও অস্ত বলে দেওয়ার পর তিনি ৭০:৪০ আয়াত আনেন। সেখানকার বহুবচনের কারণ হিসেবে বলেন, সূর্যের উদয়স্থল বদলায়, প্রতিদিন সে সরে যায়, আর সেখান থেকে মানুষের সামনে বেরিয়ে আসে। এরপর ৭৩:৯ আয়াত এনে বলেন, সেখানে উদ্দেশ্য পূর্ব ও পশ্চিমের জাত, অর্থাৎ শ্রেণি হিসেবে পূর্ব আর পশ্চিম। তাঁর ব্যাখ্যায় তিন বচনের মধ্যে কোনো বিরোধ নেই। একবচন বলে শ্রেণির কথা, দ্বিবচন গ্রীষ্ম ও শীতের জোড়ার কথা, আর বহুবচন প্রতিদিনের বদলের কথা।"
+          },
+          {
+            "en": "The verse Ibn Kathir brings from al-Muzzammil does not stop at the horizon. It moves at once from Lordship to worship and reliance: there is no god but He, so take Him as your trustee, wakil. The line here makes the claim of Lordship and leaves the response to the refrain that follows it. Calling Allah the Lord of the sunrise, then, is more than a remark about the sky. In 73:9 the same title is made the ground for worshipping Him alone and handing one's affairs to Him.",
+            "bn": "সূরা মুযযাম্মিল থেকে ইবন কাসীর যে আয়াত আনেন, তা দিগন্তে থেমে থাকে না। রুবূবিয়্যাত থেকে সে সঙ্গে সঙ্গে চলে যায় ইবাদত আর ভরসার দিকে: তিনি ছাড়া কোনো ইলাহ নেই, তাই তাঁকেই ওয়াকীল বানাও। আমাদের আয়াতটি শুধু রুবূবিয়্যাতের ঘোষণা দেয়, জবাবের ভার ছেড়ে দেয় পরের প্রশ্নবাক্যের উপর। কাজেই আল্লাহকে সূর্যোদয়ের রব বলা নিছক আকাশ নিয়ে কোনো মন্তব্য নয়। ৭৩:৯ আয়াতে এই একই পরিচয়কে ভিত্তি করা হয়েছে শুধু তাঁরই ইবাদত করা আর নিজের সব বিষয় তাঁর হাতে সঁপে দেওয়ার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All That the Light Touches",
+          "bn": "আলো যার উপর পড়ে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di widens the verse beyond the sun. He is the Lord, he writes, of everything the sun and the moon and the shining stars rise upon, and of everything they set upon, all of it under His management, tadbir, and His lordship, rububiyya. Only then does he explain the number. The dual comes here, he says, li-iradat al-'umum, to convey generality, and he names the sun's two rising places in winter and summer and its two settings likewise. On his reading the pair does not confine the Lordship to two points; it is meant to take in the whole.",
+            "bn": "সা'দী আয়াতটিকে সূর্যের বাইরেও ছড়িয়ে দেন। তিনি লেখেন, সূর্য, চাঁদ আর উজ্জ্বল তারকারা যা কিছুর উপর উদিত হয় আর যা কিছুর উপর অস্ত যায়, আল্লাহ সে সবকিছুর রব। সবই তাঁর তাদবীর, অর্থাৎ ব্যবস্থাপনা, আর তাঁর রুবূবিয়্যাতের অধীন। এরপরই তিনি বচনের ব্যাখ্যায় আসেন। তাঁর মতে এখানে দ্বিবচন এসেছে লি-ইরাদাতিল উমূম, ব্যাপকতা বোঝাতে। তারপর তিনি উল্লেখ করেন শীত ও গ্রীষ্মে সূর্যের দুই উদয়স্থল আর একইভাবে দুই অস্তস্থল। তাঁর পাঠে এই জোড়া রুবূবিয়্যাতকে দুটি বিন্দুতে আটকে দেয় না, বরং সবকিছুকে ধরে রাখে।"
+          },
+          {
+            "en": "The Muyassar ends its single sentence on the same note: fa-l-jami'u tahta tadbirihi wa-rububiyyatih, and all of it is under His management and His lordship. Two commentaries thus arrive at the same pair of words. Tadbir is the ordering of a thing's affairs as they unfold; rububiyya is being its Lord, the very word the verse uses twice. The verse does not say that Allah set the two easts in place once and left them. It calls Him their Lord in a sentence with no tense at all, as true of this morning's sunrise as of the first one.",
+            "bn": "মুয়াসসার তার একমাত্র বাক্যটি শেষ করে একই সুরে: ফাল জামীউ তাহতা তাদবীরিহী ওয়া রুবূবিয়্যাতিহ, সবকিছুই তাঁর ব্যবস্থাপনা ও রুবূবিয়্যাতের অধীনে। দুই তাফসীর এভাবে একই দুটি শব্দে এসে মেলে। তাদবীর মানে কোনো কিছুর কাজকর্ম ঘটতে ঘটতে তা সাজিয়ে চালানো। রুবূবিয়্যাত মানে তার রব হওয়া, আর আয়াতটি নিজেই রাব্ব শব্দটি দুবার বলেছে। আয়াত বলে না যে আল্লাহ একবার দুই পূর্ব বসিয়ে দিয়ে ছেড়ে দিয়েছেন। কালহীন এক বাক্যে তাঁকে তাদের রব বলা হয়েছে। প্রথম সূর্যোদয়ের বেলায় যেমন সত্য, আজ সকালের সূর্যোদয়ের বেলাতেও তেমনি সত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why a Horizon Counts as Favour",
+          "bn": "দিগন্ত কেন নিয়ামত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains why the refrain follows. His Arabic text begins the reason: since in the difference of these easts and wests there are benefits, masalih, for creation, jinn and mankind, and the fetched Arabic breaks off there, mid-sentence. The English abridgement completes the thought: the benefits that this variation brings to the created, mankind and jinn, followed at once by the refrain, then which of the blessings of your Lord will you both deny? He does not list those benefits, and this article does not invent a list. What he names as the favour is the variation itself.",
+            "bn": "পরের প্রশ্নবাক্য কেন আসে, ইবন কাসীর তার কারণ বলেন। তাঁর আরবি পাঠে কারণটা শুরু হয় এভাবে: যেহেতু এই উদয়স্থল ও অস্তস্থলগুলোর ভিন্নতায় সৃষ্টির জন্য, জ্বিন ও মানুষের জন্য, মাসালিহ বা কল্যাণ রয়েছে... এখানে আনা আরবি পাঠ বাক্যের মাঝখানেই থেমে গেছে। ইংরেজি সংক্ষিপ্ত সংস্করণ কথাটা পূর্ণ করে: এই ভিন্নতা সৃষ্টিকে, মানুষ ও জ্বিনকে, যে কল্যাণ এনে দেয়। তার পরপরই প্রশ্নবাক্য: তোমাদের রবের কোন নিয়ামত তোমরা দুজন অস্বীকার করবে? সেই কল্যাণগুলোর কোনো তালিকা তিনি দেননি, এ লেখাও কোনো তালিকা বানাবে না। তিনি নিয়ামত বলছেন খোদ এই ভিন্নতাকেই।"
+          },
+          {
+            "en": "The refrain in 55:18 is the third asking in the surah, and the reflection on 55:13 has already discussed what it means and to whom it is spoken, so that is not repeated here. Verse 55:5 had already spoken of the sun and the moon running by reckoning, and that count is treated there. Here the sun returns, not as a keeper of time but at the far edges of the sky, and the verse names not the sun but the Lord of the places it reaches.",
+            "bn": "৫৫:১৮ আয়াতের প্রশ্নবাক্য এ সূরায় তৃতীয়বারের মতো আসে। এর অর্থ কী আর কাকে বলা হচ্ছে, ৫৫:১৩ আয়াতের আলোচনায় তা বলা হয়ে গেছে, এখানে আর পুনরাবৃত্তি নয়। সূর্য ও চাঁদ হিসাব মেনে চলে, এ কথা ৫৫:৫ আয়াত আগেই বলেছে, আর সেই হিসাব নিয়ে আলোচনা সেখানেই আছে। এখানে সূর্য ফিরে আসে সময়ের হিসাবরক্ষক হয়ে নয়, আকাশের দূর কিনারায়। আর আয়াতটি নাম নেয় সূর্যের নয়, সূর্য যেসব জায়গায় পৌঁছায় তাদের রবের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Glosses Leave Unsaid",
+          "bn": "তাফসীর যেখানে নীরব"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it. The English abridgement of Ibn Kathir does carry a hadith of 'A'isha in the same grouped passage, but it concerns the creation of the jinn in 55:15, not the two easts, and it is not brought here. None of them gives an occasion of revelation for this verse either, and none is offered. The context the commentators give it is its place in the surah, between the creation of the two kinds it addresses and the two seas that follow.",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীরই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণে একই দলবদ্ধ অংশে আয়িশা (রাঃ)-এর একটি হাদীস আছে ঠিকই, তবে তা ৫৫:১৫ আয়াতের জ্বিন সৃষ্টির প্রসঙ্গে, দুই পূর্বের সঙ্গে তার সম্পর্ক নেই। তাই এখানে তা আনা হলো না। তাফসীরগুলো এ আয়াতের কোনো শানে নুযূলও উল্লেখ করেনি, তাই সে বিষয়ে কিছু বলা হচ্ছে না। তাফসীরকারেরা আয়াতটিকে বোঝেন সূরার ভেতরে তার অবস্থান দিয়ে: সম্বোধিত দুই সৃষ্টির জন্মকথার পরে, আর সামনের দুই সমুদ্রের আগে।"
+          },
+          {
+            "en": "Nor do the commentators turn the verse into a lesson in astronomy. Their glosses stay with what anyone who watches the sky through a year can see: the sun does not rise or set at a single point all year, and its winter place differs from its summer place. What the tafsirs fetched here claim for the verse is that plain observation and Allah's Lordship over it, and nothing in this article goes beyond that.",
+            "bn": "তাফসীরকারেরা আয়াতটিকে জ্যোতির্বিজ্ঞানের পাঠও বানান না। সারা বছর আকাশের দিকে চোখ রাখলে যে কেউ যা দেখতে পায়, তাঁদের ব্যাখ্যা সেখানেই থাকে। সূর্য সারা বছর এক বিন্দু থেকে ওঠে না, এক বিন্দুতে ডোবেও না। শীতে তার জায়গা এক, গ্রীষ্মে আরেক। এখানে আনা তাফসীরগুলো আয়াতের জন্য দাবি করে শুধু এই সহজ পর্যবেক্ষণ আর তার উপর আল্লাহর রুবূবিয়্যাত। এ লেখাও তার বাইরে যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sunrise From an Eastern Window",
+          "bn": "পূর্বমুখী জানালায় ভোর"
+        },
+        "p": [
+          {
+            "en": "A window that faces east, watched across a few months, is enough to see what the commentators describe. The sun's rising point moves, and a morning that feels the same as yesterday's is not quite the same. In the report at-Tabari relays from Ibn Abza, it does not rise two days from one place. Every one of those places has the same Lord, named twice in four words, and in the words of the Muyassar and as-Sa'di, all of it is under His management.",
+            "bn": "পূর্বমুখী একটা জানালা, কয়েক মাস ধরে খেয়াল করে দেখলেই তাফসীরকারেরা যা বলেছেন তা চোখে পড়ে। সূর্যের ওঠার জায়গা সরে সরে যায়। যে সকালকে গতকালের মতোই মনে হয়, তা হুবহু এক নয়। তাবারী ইবন আবযা থেকে যে বর্ণনা এনেছেন, তাতে আছে, সূর্য দুই দিন এক জায়গা থেকে ওঠে না। আর সেই প্রতিটি জায়গার রব একজনই, চারটি শব্দের ভেতরে যাঁর নাম দুবার এসেছে। মুয়াসসার ও সা'দীর ভাষায়, সবকিছুই তাঁর ব্যবস্থাপনার অধীন।"
+          },
+          {
+            "en": "That changes how a season can be met. Winter's short days and summer's long ones both sit inside this verse, and neither lies outside His Lordship; Ibn Kathir counts the variation itself among His favours to jinn and mankind. A season that brings hardship is still a season He manages, and the refrain that follows asks which of His favours we would call false. The answer the verse invites is to thank Him for the turning of the year, and to receive each change in it as coming from the Lord of both its ends.",
+            "bn": "এতে ঋতুকে বরণ করার ধরনটাই বদলে যায়। শীতের ছোট দিন আর গ্রীষ্মের লম্বা দিন, দুটোই এ আয়াতের ভেতরে, কোনোটাই তাঁর রুবূবিয়্যাতের বাইরে নয়। ইবন কাসীর তো এই ভিন্নতাকেই জ্বিন ও মানুষের প্রতি তাঁর নিয়ামতের মধ্যে গণ্য করেন। যে ঋতু কষ্ট নিয়ে আসে, সেটাও তাঁরই চালানো ঋতু। আর পরের প্রশ্নবাক্য জানতে চায়, তাঁর কোন নিয়ামতকে আমরা মিথ্যা বলব। আয়াতটি যে জবাবের দিকে ডাকে তা হলো, বছরের এই পালাবদলের জন্য তাঁর শোকর করা। আর এর প্রতিটি বদলকে গ্রহণ করা দুই প্রান্তের রবের দান হিসেবে।"
+          },
+          {
+            "en": "Ibn Kathir's other verse, 73:9, supplies the step after thanks. The Lord of the east and the west is the one besides whom there is no god, so take Him as your trustee. If He manages where the sun will rise tomorrow without help from anyone, the affairs of one person's day are not too much to entrust to Him. A believer can greet the dawn with that thought: the Lord of this sunrise is also the Lord of whatever this day brings.",
+            "bn": "ইবন কাসীরের আনা অন্য আয়াত, ৭৩:৯, শোকরের পরের ধাপটা দেখিয়ে দেয়। পূর্ব ও পশ্চিমের রব তিনিই, যিনি ছাড়া কোনো ইলাহ নেই, তাই তাঁকেই ওয়াকীল বানাও। কাল সূর্য কোথায় উঠবে, তা যদি তিনি কারও সাহায্য ছাড়াই চালান, তবে একজন মানুষের একটা দিনের কাজকর্ম তাঁর হাতে সঁপে দেওয়া কোনো বড় ব্যাপার নয়। একজন মুমিন এই ভাবনা নিয়ে ভোরকে স্বাগত জানাতে পারেন: এই সূর্যোদয়ের রব আজকের দিনে যা কিছু আসবে তারও রব।"
+          }
+        ]
+      }
+    ]
+  },
   "55:19": {
     "sections": [
       {
