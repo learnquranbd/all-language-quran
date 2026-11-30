@@ -1643,6 +1643,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "54:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Refrain After the Shout",
+          "bn": "চিৎকারের পরে সেই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Wa laqad yassarna al-Qur'ana lidh-dhikri fa-hal min muddakir: and We have certainly made the Qur'an easy for remembrance, so is there anyone who will take heed? Surah al-Qamar sounds these seven words four times, at 54:17, 54:22, here, and 54:40. This is the third sounding. The articles on the other three set out the readings of the line itself at length. This article stays with where the third falls: straight after the account of Thamud, the people of Salih (AS), told from 54:23 to 54:31.",
+            "bn": "ওয়া লাকাদ ইয়াসসারনাল কুরআনা লিয্‌যিকরি ফাহাল মিম মুদ্দাকির: আমি কুরআনকে উপদেশ গ্রহণের জন্য সহজ করে দিয়েছি, উপদেশ নেওয়ার কেউ আছে কি? সূরা আল-কামারে এই সাতটি শব্দ চারটি জায়গায় আসে: ৫৪:১৭, ৫৪:২২, এখানে, আর ৫৪:৪০। এটি তৃতীয়বার। বাকি তিনটি জায়গার প্রবন্ধে বাক্যটির নানা ব্যাখ্যা বিস্তারিত আলোচিত হয়েছে। এখানে নজর থাকবে এর অবস্থানে। তৃতীয়বার বাক্যটি আসে ঠিক সামূদের কাহিনির পরে। সালিহ (আঃ)-এর এই জাতির কথা বলা হয়েছে ৫৪:২৩ থেকে ৫৪:৩১ পর্যন্ত।"
+          },
+          {
+            "en": "That account moves quickly. Thamud deny the warnings (54:23), refuse to follow a single man from among themselves (54:24), and ask why the reminder should be cast on him of all of them (54:25). A she-camel is sent as a trial (54:27), the water is divided (54:28), they call their companion and he strikes (54:29), and 54:30 asks how the punishment and the warnings were. Then 54:31 ends it with one shout. The articles on 54:27 and 54:29 treat the she-camel and the deed, so neither is retold here.",
+            "bn": "কাহিনিটি দ্রুত এগোয়। সামূদ সতর্কবাণী অস্বীকার করে (৫৪:২৩)। নিজেদেরই এক মানুষের অনুসরণ করতে তারা রাজি নয় (৫৪:২৪)। তাদের প্রশ্ন, এত লোক থাকতে উপদেশ কেন ওই একজনের উপরই নামল (৫৪:২৫)। পরীক্ষা হিসেবে আসে একটি উষ্ট্রী (৫৪:২৭), পানি ভাগ হয়ে যায় (৫৪:২৮), তারা তাদের সঙ্গীকে ডাকে আর সে আঘাত হানে (৫৪:২৯)। ৫৪:৩০ জিজ্ঞেস করে, কেমন ছিল আমার শাস্তি আর সতর্কবাণী? তারপর ৫৪:৩১ একটিমাত্র চিৎকারে সব শেষ করে দেয়। উষ্ট্রী আর সেই কাজের কথা ৫৪:২৭ ও ৫৪:২৯-এর প্রবন্ধে আছে, তাই এখানে তা আর বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reminder Cast on One Man",
+          "bn": "একজনের কাছে আসা উপদেশ"
+        },
+        "p": [
+          {
+            "en": "One word links the story to the refrain: dhikr. In 54:25 Thamud ask, a-ulqiya adh-dhikru 'alayhi min baynina: has the reminder been cast on him, out of all of us? Seven verses later the refrain says the Qur'an was made easy lidh-dhikr, for remembrance, for the reminder. The same noun stands in both places. In the first it is something resented because of the man it came to. In the second it is something laid open to anyone who will take it.",
+            "bn": "কাহিনি আর এই প্রশ্নকে জুড়ে দেয় একটি শব্দ: যিকর। ৫৪:২৫-এ সামূদ বলে, আউলকিয়ায যিকরু আলাইহি মিম বাইনিনা: আমাদের সবার মধ্যে কেবল তার উপরই কি উপদেশ নামানো হলো? সাতটি আয়াত পরে এসে বলা হচ্ছে, কুরআনকে সহজ করা হয়েছে লিয্‌যিকর, অর্থাৎ উপদেশ ও স্মরণের জন্য। দুই জায়গায় একই শব্দ। প্রথমবার যিকর এমন জিনিস, যার উপর রাগ, কারণ তা এসেছে ওই মানুষটির কাছে। দ্বিতীয়বার সেই যিকরই খুলে রাখা হয়েছে যে কেউ নিতে চায় তার জন্য।"
+          },
+          {
+            "en": "Ibn Kathir's abridged English commentary, which treats 54:23 to 54:32 as one passage, reads their objection this way. They said they would have earned failure and loss had they all submitted to a man from among them. They were amazed that the Reminder had been sent to him alone among them, and so they accused him of being a liar; insolent, it explains, means that he had trespassed the limits in his lies. As that commentary reports it, the objection turns on whom the reminder came to.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর ৫৪:২৩ থেকে ৫৪:৩২ পর্যন্ত একসঙ্গে আলোচনা করে। সেখানে তাদের আপত্তির ব্যাখ্যা এরকম। তারা বলেছিল, নিজেদেরই একজন মানুষের কাছে সবাই মাথা নোয়ালে তাদের ভাগে জুটবে ব্যর্থতা আর ক্ষতি। গোটা জাতির মধ্যে কেবল তার কাছেই উপদেশ এসেছে দেখে তারা অবাক হয়েছিল, আর সে কারণেই তাঁকে মিথ্যাবাদী বলেছিল। দাম্ভিক কথাটির অর্থ, সেখানে বলা হয়েছে, মিথ্যায় সে সীমা ছাড়িয়ে গেছে। এই তাফসীরের বর্ণনায় আপত্তির মূল কথা হলো, উপদেশটা এসেছে কার কাছে।"
+          },
+          {
+            "en": "Set the two verses side by side and the refrain reads like an answer in kind. No commentary fetched for this verse draws that link, so it is offered here only as an observation on the wording. Thamud asked why the reminder should go to one man. The refrain does not argue the point. It says the reminder has been made easy, and asks whether there is anyone, min muddakir, a single person at all, who will take heed. A question about the messenger has become a question about the hearer.",
+            "bn": "দুটি আয়াত পাশাপাশি রাখলে মনে হয়, শেষের প্রশ্নটি যেন আগের প্রশ্নেরই জবাব। তবে এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটি এই যোগসূত্র টানেনি। তাই এটা শুধু শব্দের দিকে তাকিয়ে একটা পর্যবেক্ষণ। সামূদ জানতে চেয়েছিল, উপদেশ কেন ওই একজনের কাছে যাবে। এর জবাবে কোনো তর্ক নেই। বলা হচ্ছে, উপদেশকে সহজ করে দেওয়া হয়েছে। তারপর জিজ্ঞাসা, মিম মুদ্দাকির: একজনও কি আছে, যে উপদেশ নেবে? রাসূলকে নিয়ে তোলা প্রশ্ন এখন শ্রোতার নিজের দিকে ফিরে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man, Then One Shout",
+          "bn": "এক মানুষ, তারপর এক চিৎকার"
+        },
+        "p": [
+          {
+            "en": "A second word does similar work. In 54:24 Thamud say: a-basharan minna wahidan nattabi'uhu, a human being, one from among us, shall we follow him? Then we would be in error and distress. In 54:31 Allah says: inna arsalna 'alayhim sayhatan wahidatan, We sent upon them one shout. The word they used to belittle the messenger, one, returns as the measure of what ended them. Again this is the wording itself, not a reading taken from a commentator, and it is offered only as something a reciter can notice.",
+            "bn": "আরেকটি শব্দও একই রকম কাজ করে। ৫৪:২৪-এ সামূদ বলে: আবাশারাম মিন্না ওয়াহিদান নাত্তাবিউহু, আমাদেরই মধ্যকার একজন মানুষ, তার অনুসরণ করব? তাহলে তো আমরা বিভ্রান্তি আর দুর্দশায় পড়ব। ৫৪:৩১-এ আল্লাহ বলেন: ইন্না আরসালনা আলাইহিম সাইহাতাও ওয়াহিদাতান, আমি তাদের উপর পাঠালাম একটিমাত্র চিৎকার। রাসূলকে ছোট করতে তারা যে শব্দ ব্যবহার করেছিল, সেই 'এক' শব্দই ফিরে আসে তাদের শেষ করে দেওয়ার মাপ হয়ে। এটাও আয়াতের শব্দ থেকে দেখা, কোনো তাফসীরকারের ব্যাখ্যা নয়। পাঠক চাইলে খেয়াল করতে পারেন, এটুকুই।"
+          },
+          {
+            "en": "Ibn Kathir's abridged commentary describes the end briefly. They all perished and none of them remained; they died out as plants and grass dry and die out. It reports as-Suddi that they became like dry desert grass that is burned and scattered by the wind, and Ibn Zayd that the Arabs used to put up fences, hizar, of dried bushes around their camels and cattle, from which the word al-muhtazir in 54:31 comes. A story that began with a refusal ends as dry stalks by a pen.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত তাফসীর পরিণতির কথা অল্পে বলে। তারা সবাই ধ্বংস হয়ে গেল, একজনও বাকি রইল না। গাছপালা আর ঘাস যেমন শুকিয়ে মরে যায়, তারাও তেমনি শেষ হয়ে গেল। সেখানে সুদ্দীর কথা আছে: তারা হয়ে গেল মরুভূমির শুকনো ঘাসের মতো, যা পুড়ে যায় আর বাতাস চারদিকে উড়িয়ে নেয়। আর ইবন যায়দের কথা: আরবরা উট ও গবাদিপশুর চারপাশে শুকনো ঝোপ দিয়ে বেড়া দিত, যার নাম হিযার। ৫৪:৩১-এর আল-মুহতাযির শব্দ সেখান থেকেই এসেছে। যে কাহিনির শুরু অস্বীকারে, তার শেষ খোঁয়াড়ের পাশে শুকনো ডালপালায়।"
+          },
+          {
+            "en": "Then the refrain comes, and it stands differently in time. The account of Thamud is about a people already finished. The refrain's verb is past as well, We have made easy, but the ease it reports is still in place, and its question has no closing date: is there anyone who will take heed? Whoever hears it is not mainly being told what happened to Thamud. He is being asked what he will do, now that he has heard.",
+            "bn": "তারপর আসে সেই প্রশ্ন, আর সময়ের হিসাবে তার অবস্থান আলাদা। সামূদের কাহিনি এমন এক জাতির কথা, যারা আর নেই। এ বাক্যের ক্রিয়াও অতীতকালের: আমি সহজ করে দিয়েছি। কিন্তু সেই সহজ করে দেওয়া আজও বহাল, আর প্রশ্নটার কোনো শেষ তারিখ নেই: উপদেশ নেওয়ার কেউ আছে কি? যে শুনছে, তাকে সামূদের কী হয়েছিল সেটা জানানোই এখানে মূল কথা নয়। তাকে জিজ্ঞেস করা হচ্ছে, শোনার পর এখন সে কী করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing It Only Tomorrow",
+          "bn": "জানবে, তবে আগামীকাল"
+        },
+        "p": [
+          {
+            "en": "Between their objection and the she-camel stands 54:26: sa-ya'lamuna ghadan mani al-kadhdhabu al-ashir, they will know tomorrow who is the insolent liar. Ibn Kathir's abridged commentary calls this a warning and a threat to them, and a sure promise delivered to them. The verse places Thamud's knowledge in the future. They would learn the answer to their own accusation, but by the time they learned it, the learning could no longer change what they did.",
+            "bn": "তাদের আপত্তি আর উষ্ট্রীর মাঝখানে আছে ৫৪:২৬: সাইয়ালামূনা গাদাম মানিল কাযযাবুল আশির, আগামীকালই তারা জানবে কে আসলে দাম্ভিক মিথ্যাবাদী। ইবন কাসীরের সংক্ষিপ্ত তাফসীর একে বলে তাদের প্রতি সতর্কবাণী ও হুমকি, আর তাদের কাছে পৌঁছে দেওয়া এক নিশ্চিত প্রতিশ্রুতি। আয়াতটি সামূদের জানাকে রেখে দেয় ভবিষ্যতে। নিজেদের তোলা অভিযোগের জবাব তারা পাবে ঠিকই। কিন্তু যখন পাবে, তখন সেই জানা দিয়ে আর নিজেদের কাজ বদলানো যাবে না।"
+          },
+          {
+            "en": "The refrain at 54:32 offers another kind of knowing. It does not wait for tomorrow. It asks, once the story has been told, whether anyone will take heed now, while the account is still a warning and has not become an experience. At-Tabari's gloss on muddakir, set out below, describes someone who draws the lesson and is held back by it. Read in this placement, the refrain holds open for the listener the kind of knowing that Thamud put off until it came as a shout.",
+            "bn": "৫৪:৩২-এর প্রশ্ন অন্য এক জানার কথা বলে। সে আগামীকালের অপেক্ষা করে না। কাহিনি বলা শেষ হলে সে জিজ্ঞেস করে, এখনই কেউ উপদেশ নেবে কি না। কাহিনিটা এখনো সতর্কবাণী, নিজের জীবনে ঘটা ঘটনা হয়ে যায়নি। মুদ্দাকির শব্দের যে ব্যাখ্যা তাবারী দেন, তা নিচে আসছে: যে শিক্ষা নেয়, আর সেই শিক্ষা তাকে থামিয়ে দেয়। এই অবস্থানে পড়লে মনে হয়, যে জানা সামূদ পিছিয়ে রেখেছিল, যতক্ষণ না তা চিৎকার হয়ে এল, সেই জানার দরজাই শ্রোতার জন্য খুলে রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers to Easy",
+          "bn": "সহজ কথাটির তিন উত্তর"
+        },
+        "p": [
+          {
+            "en": "What has been made easy? The commentaries fetched for this verse answer in three ways, which the articles on 54:17 and 54:40 set out more fully. The first places the ease in the tongue and the memory. Ibn Kathir reports Mujahid, We made its reading light, and as-Suddi, We made its recitation easy on the tongues. Al-Qurtubi's first gloss is: We made it easy to memorise, and We help whoever wants to memorise it. He also allows the sense made ready, as a mount is saddled for travel.",
+            "bn": "সহজ করা হয়েছে কী? এ আয়াতের জন্য দেখা তাফসীরগুলো তিনটি উত্তর দেয়। ৫৪:১৭ ও ৫৪:৪০-এর প্রবন্ধে এর বিস্তারিত আছে। প্রথম উত্তর সহজতাকে রাখে জিভে আর স্মৃতিতে। ইবন কাসীর মুজাহিদের কথা আনেন: আমি এর পাঠ হালকা করেছি। আর সুদ্দীর কথা: আমি জিভের উপর এর তিলাওয়াত সহজ করেছি। কুরতুবীর প্রথম ব্যাখ্যা হলো, আমি একে মুখস্থ করার জন্য সহজ করেছি, আর যে মুখস্থ করতে চায় তাকে সাহায্য করি। তিনি আরেকটি অর্থও সম্ভব বলেন: প্রস্তুত করে দেওয়া, যেমন সফরের জন্য বাহনে জিন চড়ানো হয়।"
+          },
+          {
+            "en": "A second answer spreads the ease across wording and meaning. Ibn Kathir: We made its wording easy and its meaning easy for whoever wants it, so that people take heed, and he cites 38:29 and 19:97 beside it. The Muyassar divides it the same way, wording for recitation and memorising, meanings for understanding and reflection. A third answer is at-Tabari's: hawwanna al-Qur'an, bayyannahu lidh-dhikr, We made the Qur'an light and made it clear, for whoever wants to take heed by it and be admonished.",
+            "bn": "দ্বিতীয় উত্তরে সহজতা ছড়িয়ে আছে শব্দ আর অর্থ দুটোতেই। ইবন কাসীর বলেন, যে চায় তার জন্য আমি এর শব্দ সহজ করেছি, অর্থও সহজ করেছি, যাতে মানুষ উপদেশ নেয়। পাশে তিনি ৩৮:২৯ ও ১৯:৯৭ উল্লেখ করেন। মুয়াসসারও একইভাবে ভাগ করে: শব্দ তিলাওয়াত ও মুখস্থের জন্য, অর্থ বোঝা ও তাদাব্বুরের জন্য। তৃতীয় উত্তর তাবারীর: হাওওয়ান্নাল কুরআন, বাইয়ান্নাহু লিয্‌যিকর। আমি কুরআনকে হালকা করেছি, স্পষ্ট করেছি, যে এর দ্বারা উপদেশ নিতে আর সতর্ক হতে চায় তার জন্য।"
+          },
+          {
+            "en": "These are different emphases, and the sources do not settle between them. One measures the ease by what a reciter finds on the tongue, another by what a reader can understand, at-Tabari's by what a hearer can take admonition from. This article leaves all three standing. What the texts share is a condition. Ibn Kathir, at-Tabari and the Muyassar each say the ease is for whoever wants it, and al-Qurtubi's help is for whoever wants to memorise. After a people who refused the reminder, the condition is pointed.",
+            "bn": "এগুলো ভিন্ন ভিন্ন জোর, আর উৎসগুলো কোনোটিকে চূড়ান্ত বলে না। একটিতে সহজতার মাপ পাঠকের জিভ, আরেকটিতে বোঝার ক্ষমতা, আর তাবারীর কাছে শ্রোতা কতটা উপদেশ নিতে পারে। এই প্রবন্ধ তিনটিকেই যার যার জায়গায় রেখে দেয়। তবে সবগুলো লেখায় একটা শর্ত আছে। ইবন কাসীর, তাবারী আর মুয়াসসার প্রত্যেকে বলেন, সহজতা তার জন্য যে চায়। কুরতুবীর সাহায্যও তার জন্য, যে মুখস্থ করতে চায়। যে জাতি উপদেশ ফিরিয়ে দিয়েছিল, তাদের কাহিনির পরে এই শর্তটা আলাদা করে চোখে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Admonished, Reciting, or Seeking",
+          "bn": "উপদেশগ্রাহী, পাঠক, না অন্বেষী"
+        },
+        "p": [
+          {
+            "en": "The commentaries also differ on who the muddakir is. At-Tabari: someone admonished by it, who draws the lesson so that he is held back, fa-yartadi'u, from what Allah dislikes. The Muyassar asks simply whether there is anyone admonished by it. Ibn Kathir reports Muhammad ibn Ka'b al-Qurazi: is there anyone restrained from acts of disobedience? On this side, the person being sought is one whose conduct the reminder changes, and the proof of having heard is something left undone.",
+            "bn": "মুদ্দাকির কে, তা নিয়েও তাফসীরগুলোর বক্তব্য আলাদা। তাবারী বলেন: যে এর দ্বারা উপদেশ নেয়, শিক্ষা গ্রহণ করে, আর তাতে আল্লাহ যা অপছন্দ করেন তা থেকে থেমে যায়। তাঁর শব্দ ফাইয়ারতাদিউ, অর্থাৎ থেমে যায়। মুয়াসসার সোজা জিজ্ঞেস করে: এর দ্বারা উপদেশ নেওয়ার কেউ আছে কি? ইবন কাসীর মুহাম্মাদ ইবন কা'ব আল-কুরাযীর কথা আনেন: গুনাহ থেকে বিরত থাকার কেউ আছে কি? এই ব্যাখ্যায় যাকে খোঁজা হচ্ছে, উপদেশ তার আমল বদলে দেয়। শুনেছে কি না তার প্রমাণ, কোনো একটা কাজ সে আর করেনি।"
+          },
+          {
+            "en": "Others describe a reader, or a seeker who is helped. Al-Qurtubi's own gloss is a reader who recites it, and he reports Abu Bakr al-Warraq and Ibn Shawdhab: is there a seeker of good and of knowledge, so that he may be helped in it? Ibn Kathir's own gloss is anyone who takes heed by this Qur'an, whose memorising and meaning Allah has made easy. He also mentions a seeker-of-knowledge reading from Matar al-Warraq, which al-Bukhari cites without a chain. Neither side is chosen here.",
+            "bn": "অন্যরা বলেন পাঠকের কথা, কিংবা এমন অন্বেষীর কথা যাকে সাহায্য করা হয়। কুরতুবীর নিজের ব্যাখ্যা: এমন পাঠক, যে তা পড়ে। তিনি আবু বকর আল-ওয়াররাক ও ইবন শাওযাবের কথাও আনেন: কল্যাণ আর ইলমের এমন কোনো অন্বেষী আছে কি, যাকে এতে সাহায্য করা হবে? ইবন কাসীরের নিজের ব্যাখ্যা: এই কুরআন দিয়ে উপদেশ নেওয়ার কেউ আছে কি, যার মুখস্থ আর অর্থ আল্লাহ সহজ করে দিয়েছেন? তিনি মাতার আল-ওয়াররাকের একটি কথাও উল্লেখ করেন, ইলম অন্বেষীর অর্থে, যা বুখারী সনদ ছাড়া এনেছেন। এখানে কোনো পক্ষ বেছে নেওয়া হচ্ছে না।"
+          },
+          {
+            "en": "Placed after Thamud, both descriptions gain an edge. Thamud, by the abridged commentary's account, were given a sign they had asked for, and it did not restrain them. A muddakir in at-Tabari's sense is the reverse of that: someone a warning actually stops. A muddakir in al-Qurtubi's sense is someone who goes looking for what Thamud had in front of them and pushed away. The story does not choose between the two readings; it makes each of them easier to see.",
+            "bn": "সামূদের কাহিনির পরে রাখলে দুটো ব্যাখ্যাই আরও ধারালো হয়ে ওঠে। সংক্ষিপ্ত তাফসীরের বর্ণনায় সামূদ নিজেরাই একটা নিদর্শন চেয়েছিল, পেয়েওছিল, তবু সেটা তাদের থামাতে পারেনি। তাবারীর অর্থে মুদ্দাকির ঠিক তার উল্টো: সতর্কবাণী যাকে সত্যিই থামিয়ে দেয়। কুরতুবীর অর্থে মুদ্দাকির সেই মানুষ, যে খুঁজে খুঁজে সেই জিনিসের কাছে যায়, যা সামূদের চোখের সামনে ছিল আর তারা ঠেলে সরিয়ে দিয়েছিল। কাহিনিটি দুই ব্যাখ্যার কোনোটিকে বেছে নেয় না। শুধু দুটোকেই স্পষ্ট করে দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Thamud's Story Holds",
+          "bn": "সামূদের কাহিনিতে যে উপদেশ"
+        },
+        "p": [
+          {
+            "en": "Why does the line follow Thamud at all? Al-Qurtubi's text says it was repeated in this surah for alerting and for making understood, and records a fuller view introduced with qila, it is said: in this surah Allah recounted to this community the reports of earlier nations and the stories of the messengers, and in every story there was a reminder for the listener, if only he would take heed. The article on 54:40 sets that view out in full. Here it is enough to apply it to Thamud.",
+            "bn": "সামূদের কাহিনির পরেই বাক্যটি কেন? কুরতুবীর লেখায় আছে, এ সূরায় এর পুনরাবৃত্তি সজাগ করা আর বুঝিয়ে দেওয়ার জন্য। তারপর তিনি 'বলা হয়' কথাটি দিয়ে আরও বিস্তারিত একটি মত আনেন। সে মতে, এ সূরায় আল্লাহ এই উম্মতকে আগের জাতিগুলোর খবর আর রাসূলদের কাহিনি শুনিয়েছেন। প্রতিটি কাহিনিতে শ্রোতার জন্য উপদেশ ছিল, যদি সে উপদেশ নিত। মতটির পুরো আলোচনা ৫৪:৪০-এর প্রবন্ধে আছে। এখানে শুধু সামূদের কাহিনিতে তা মিলিয়ে দেখাই যথেষ্ট।"
+          },
+          {
+            "en": "What reminder might a listener take from this story? The verses from 54:23 to 54:31 supply the material: a reminder refused because of the man who brought it, a messenger called a liar, a sign they had asked for and then struck down, and a promise that they would know tomorrow. The refrain does not say which of these to take. It asks whether anyone is taking any of them, and it leaves the choosing to the person who has just heard the story through.",
+            "bn": "এই কাহিনি থেকে শ্রোতা কী উপদেশ নিতে পারে? ৫৪:২৩ থেকে ৫৪:৩১ পর্যন্ত আয়াতগুলোতেই উপকরণ আছে। উপদেশ ফিরিয়ে দেওয়া হয়েছে, কারণ যিনি এনেছেন তাঁকে তারা পছন্দ করেনি। রাসূলকে মিথ্যাবাদী বলা হয়েছে। নিজেদের চাওয়া নিদর্শনকেই তারা আঘাত করে শেষ করেছে। আর তাদের বলা হয়েছে, আগামীকাল তারা জানবে। এর কোনটা নিতে হবে, শেষ বাক্যটি তা বলে দেয় না। সে শুধু জিজ্ঞেস করে, কেউ কি কোনোটা নিচ্ছে? বেছে নেওয়ার ভার থাকে তার উপর, যে এইমাত্র পুরো কাহিনি শুনে উঠল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pausing Before the People of Lut",
+          "bn": "লূতের কওমের আগে একটু থামা"
+        },
+        "p": [
+          {
+            "en": "Something needs saying plainly. These verses describe what the text describes: Thamud, who denied their messenger, struck down the she-camel, and were ended by one shout. The account is closed. It licenses nothing against any living person or community, gives no one standing to name a present people, tribe or place as Thamud, and makes no reader a judge of anyone. The refrain itself turns away from them. Its question is put to whoever is listening now, and that includes the one reading this.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এই আয়াতগুলো কেবল তা-ই বর্ণনা করে, যা কুরআনে আছে: সামূদ তাদের রাসূলকে অস্বীকার করেছিল, উষ্ট্রীকে মেরে ফেলেছিল, আর একটিমাত্র চিৎকারে শেষ হয়ে গিয়েছিল। কাহিনিটি বন্ধ হয়ে গেছে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আজকের কোনো জাতি, গোত্র বা জায়গাকে সামূদ বলে চিহ্নিত করার অধিকারও কাউকে দেয় না, কোনো পাঠককে কারও বিচারকও বানায় না। প্রশ্নটা বরং তাদের থেকে মুখ ফিরিয়ে নেয়। তা করা হচ্ছে এখন যে শুনছে তাকে, যিনি এ লেখা পড়ছেন তাঁকেও।"
+          },
+          {
+            "en": "On hadith, the result is short. No commentary fetched for this verse attaches a sound hadith to it with its wording. Ibn Kathir only alludes to the Prophet's ﷺ statement that this Qur'an was sent down in seven ahruf, counting it among the ways recitation was eased, and refers back to where he gave its chains; the article on 54:40 quotes al-Bukhari's text. The Matar al-Warraq reading is a gloss on the verse, not a saying of the Prophet ﷺ, and nothing here is built on it.",
+            "bn": "হাদীসের ব্যাপারে ফলাফল সংক্ষিপ্ত। এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস তার শব্দসহ যুক্ত করেনি। ইবন কাসীর কেবল নবী ﷺ-এর সেই কথার দিকে ইঙ্গিত করেন যে, এই কুরআন সাতটি হরফে নাজিল হয়েছে। তিলাওয়াত সহজ করার একটা দিক হিসেবে তিনি এটা গণ্য করেন, আর সনদের জন্য আগের আলোচনার দিকে ফিরিয়ে দেন। বুখারীর বর্ণনাটি ৫৪:৪০-এর প্রবন্ধে উদ্ধৃত আছে। মাতার আল-ওয়াররাকের কথাটি আয়াতের একটি ব্যাখ্যা, নবী ﷺ-এর বাণী নয়। এখানে তার উপর কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "What can a reader do with the line in this place? Perhaps notice which part of Thamud's story sits closest. Many people do not refuse the Qur'an itself; they refuse a reminder because of who carries it, a younger relative, a plain speaker, someone they think no better than themselves. The refrain answers that the reminder has been made easy, and asks only whether anyone will take heed. The next verse, 54:33, opens on the people of Lut (AS), and the question waits to be answered before the story moves on.",
+            "bn": "এই জায়গায় বাক্যটি নিয়ে পাঠক কী করতে পারেন? হয়তো খেয়াল করতে পারেন, সামূদের কাহিনির কোন অংশটা তাঁর নিজের সবচেয়ে কাছে। অনেকে কুরআনকে সরাসরি ফিরিয়ে দেন না। তাঁরা ফিরিয়ে দেন উপদেশটা, কারণ কে বলছে সেটা তাঁদের পছন্দ নয়। হয়তো বয়সে ছোট কোনো আত্মীয়, সাদামাটা কথার কোনো মানুষ, কিংবা এমন কেউ যাকে তাঁরা নিজেদের চেয়ে বড় মনে করেন না। এর জবাবে বলা হচ্ছে, উপদেশকে সহজ করে দেওয়া হয়েছে। জিজ্ঞাসা শুধু এটুকু: কেউ কি তা নেবে? পরের আয়াত ৫৪:৩৩ শুরু হয় লূত (আঃ)-এর কওমের কথা দিয়ে। কাহিনি এগোনোর আগে প্রশ্নটা জবাবের অপেক্ষায় থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "54:34": {
     "sections": [
       {

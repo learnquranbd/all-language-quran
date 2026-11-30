@@ -38831,6 +38831,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you are denied for keeping to what is right, hold on: the ark of Nuh (AS) ran under Allah's watch, and his rescue was named a recompense for the one rejected.",
     "lessonBn": "ঠিক পথে অটল থাকার কারণে যখন আপনাকে অস্বীকার করা হয়, ধরে রাখুন: নূহ (আঃ)-এর নৌকা চলেছিল আল্লাহর নজরে, আর তাঁর রক্ষা পাওয়াকে বলা হয়েছে প্রত্যাখ্যাত মানুষটির প্রতিদান।"
+  },
+  "54:32": {
+    "reflectionEn": "Thamud were sent a reminder and asked why it had come to one man and not to them. They would not follow a single human being from among themselves, and in the end a single shout was enough. Then the surah pauses and says: We have made the Qur'an easy for remembrance, so is there anyone who will take heed? The reminder they resented is now held out to anyone at all, made light on the tongue and open to whoever wants it. The question is no longer about them. It is put to me. Do I still weigh a reminder by the person who brings it? And what have I been told that I keep leaving for tomorrow?",
+    "reflectionBn": "সামূদের কাছে উপদেশ এসেছিল, আর তারা প্রশ্ন তুলেছিল: আমাদের সবাইকে বাদ দিয়ে এটা কেবল ওই একজনের কাছে এল কেন? নিজেদেরই এক মানুষের পেছনে চলতে তারা রাজি হয়নি। শেষে একটিমাত্র চিৎকারই তাদের জন্য যথেষ্ট হলো। তারপর সূরাটি থেমে বলে: আমি কুরআনকে উপদেশ গ্রহণের জন্য সহজ করে দিয়েছি, উপদেশ নেওয়ার কেউ আছে কি? যে উপদেশ নিয়ে তাদের এত আপত্তি ছিল, তা এখন যে কারও সামনে খোলা। জিভে হালকা, আর যে চায় তার জন্য সহজ। প্রশ্নটা আর তাদের নিয়ে নয়, প্রশ্নটা আমাকে। উপদেশ কে নিয়ে এল, সেটা দেখেই কি আমি এখনো তার ওজন মাপি? আর যে কথা আমাকে বলা হয়েছে, তা কি আমি আগামীকালের জন্য ফেলে রাখছি?",
+    "pointsEn": [
+      "Whose reminder have I brushed aside lately because of who they are rather than what they said?",
+      "Which verse that I already know by heart has never yet held me back from anything?",
+      "What warning have I filed under 'later', as if the knowing could wait until tomorrow?",
+      "When I recite this surah, do I pause at the refrain and name one thing the story just told should change in me?",
+      "If the Qur'an has been made easy for whoever wants it, what does my week show about how much I want it?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কার উপদেশ আমি উড়িয়ে দিয়েছি, সে কী বলেছে তা না দেখে, সে কে তা দেখে?",
+      "যে আয়াত আমার মুখস্থ, তার কোনোটা কি আজ পর্যন্ত আমাকে কোনো কাজ থেকে থামিয়েছে?",
+      "কোন সতর্কবাণী আমি 'পরে দেখা যাবে' বলে তুলে রেখেছি, যেন বোঝার কাজটা আগামীকাল পর্যন্ত অপেক্ষা করতে পারে?",
+      "এ সূরা পড়ার সময় আমি কি এই প্রশ্নের জায়গায় থামি, আর এইমাত্র শোনা কাহিনি আমার ভেতরে কী বদলাবে তা নিজের কাছে বলি?",
+      "যে চায় তার জন্য কুরআনকে সহজ করা হয়েছে। আমার এই সপ্তাহটা কী বলে, আমি কতটা চাই?"
+    ],
+    "lessonEn": "Do not weigh a reminder by the one who brings it: the Qur'an has been made easy for whoever wants it, so take heed today instead of learning tomorrow.",
+    "lessonBn": "উপদেশ কে আনল তা দিয়ে উপদেশের ওজন মাপবেন না। যে চায় তার জন্য কুরআনকে সহজ করা হয়েছে, তাই আগামীকাল ঠেকে শেখার আগে আজই উপদেশ নিন।"
   }
 };
 
