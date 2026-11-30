@@ -910,5 +910,145 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "49:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Verb, Said Three Times",
+          "bn": "এক ক্রিয়া, তিনবার"
+        },
+        "p": [
+          {
+            "en": "Yamunnuna 'alayka an aslamu: they count it a favour to you that they have accepted Islam. In nineteen Arabic words the same verb turns up three times. They count a favour; do not count your Islam a favour to me; rather Allah counts a favour upon you. At-Tabari reads the opening as Allah speaking to His Prophet ﷺ: these bedouins count it a favour to you, Muhammad, that they accepted Islam. Ibn Kathir and the Muyassar name what was being counted: their Islam, their following of the Messenger and their support of him.",
+            "bn": "ইয়ামুন্নূনা আলাইকা আন আসলামূ: তারা ইসলাম কবুল করেছে বলে তোমার উপর অনুগ্রহ দেখায়। আরবিতে আয়াতটি উনিশ শব্দের, তার ভেতরে একই ক্রিয়া এসেছে তিনবার। তারা অনুগ্রহ দেখায়; তোমাদের ইসলাম দিয়ে আমার উপর অনুগ্রহ দেখিয়ো না; বরং আল্লাহই তোমাদের উপর অনুগ্রহ করেছেন। তাবারী শুরুর অংশটিকে পড়েন নবী ﷺ-এর প্রতি আল্লাহর সম্বোধন হিসেবে: হে মুহাম্মাদ, এই বেদুঈনরা ইসলাম কবুল করে তোমার উপর অনুগ্রহ দেখাচ্ছে। কী নিয়ে তারা অনুগ্রহ দেখাচ্ছিল, ইবন কাসীর আর মুয়াসসার তা খুলে বলেন: তাদের ইসলাম, রসূলের অনুসরণ আর তাঁকে সাহায্য করা।"
+          },
+          {
+            "en": "The verse closes a short passage about these bedouins. In 49:14 they said \"we believe\" and were told to say \"we have submitted\" instead; 49:16 asks whether they would teach Allah their religion. This verse takes up a third thing they did: they presented their entry into Islam as a gift. At-Tabari relays from Ibn Zayd that these verses came down about the bedouins. The surah then ends in 49:18 with Allah's knowledge of the unseen and His sight of what people do, so the passage closes where the hearts are.",
+            "bn": "এই বেদুঈনদের নিয়ে ছোট একটি অংশ আছে, আয়াতটি তার শেষ দিকের। ৪৯:১৪ আয়াতে তারা বলেছিল \"আমরা ঈমান এনেছি\", আর তাদের বলা হয়েছিল বরং বলো \"আমরা আত্মসমর্পণ করেছি\"। ৪৯:১৬ আয়াত প্রশ্ন করে, তোমরা কি আল্লাহকে তোমাদের দ্বীন শেখাতে চাও? এ আয়াত ধরে তাদের তৃতীয় কাজটি: ইসলামে প্রবেশকে তারা উপহার বানিয়ে পেশ করেছিল। তাবারী ইবন যায়দ থেকে বর্ণনা করেন, এ আয়াতগুলো বেদুঈনদের ব্যাপারে নাযিল হয়েছে। তারপর ৪৯:১৮ আয়াতে সূরা শেষ হয় আল্লাহর গায়েবের জ্ঞান আর মানুষের কাজ দেখার কথা দিয়ে। অংশটি তাই থামে ঠিক সেখানে, যেখানে অন্তরের হিসাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Never Fought You",
+          "bn": "আমরা তো আপনার সঙ্গে লড়িনি"
+        },
+        "p": [
+          {
+            "en": "Who were they? At-Tabari opens his answer with the word dhukira, \"it has been mentioned\": these bedouins were of Banu Asad, and they made a favour of it to the Messenger ﷺ, saying, we believed without fighting, and we did not fight you as others fought you. So Allah revealed these verses about them. Qatada, in the chain at-Tabari gives, has them say much the same: we accepted Islam without fighting, and did not fight you as Banu so-and-so and Banu so-and-so fought you.",
+            "bn": "তারা কারা ছিল? তাবারী উত্তর শুরু করেন যুকিরা শব্দ দিয়ে, অর্থাৎ \"উল্লেখ করা হয়েছে\": এই বেদুঈনরা ছিল বনু আসাদের লোক। তারা রসূল ﷺ-এর উপর অনুগ্রহ দেখিয়ে বলেছিল, আমরা লড়াই ছাড়াই ঈমান এনেছি, অন্যরা যেমন আপনার সঙ্গে লড়েছে, আমরা তেমন লড়িনি। তখন আল্লাহ তাদের ব্যাপারে এ আয়াতগুলো নাযিল করেন। তাবারীর দেওয়া সনদে কাতাদার বর্ণনাতেও তাদের মুখে প্রায় একই কথা: আমরা বিনা যুদ্ধে ইসলাম কবুল করেছি, অমুক অমুক গোত্র যেমন আপনার সঙ্গে লড়েছে, আমরা লড়িনি।"
+          },
+          {
+            "en": "The tribe's name comes with a hedge. Through two chains from Shu'ba, Abu Bishr asked Sa'id ibn Jubayr about this verse: are they Banu Asad? In the first Sa'id answered, \"That has been said.\" In the second he answered, \"They claim so.\" Neither reply is a flat yes. Ibn Zayd, as at-Tabari relays him, names no tribe at all and says only that these verses were revealed about the bedouins. So the identification is reported, and reported carefully; it is not something the verse itself states.",
+            "bn": "গোত্রের নামটা আসে সাবধানী ভাষায়। শু'বা থেকে দুটি সনদে আছে, আবু বিশর সাঈদ ইবন জুবাইরকে এ আয়াত সম্পর্কে জিজ্ঞেস করেছিলেন: এরা কি বনু আসাদ? এক বর্ণনায় সাঈদের জবাব, \"এমন বলা হয়েছে।\" অন্যটিতে, \"লোকে তা-ই দাবি করে।\" কোনোটাই সোজা হ্যাঁ নয়। তাবারী ইবন যায়দের যে কথা আনেন, তাতে কোনো গোত্রের নামই নেই, শুধু আছে যে এ আয়াতগুলো বেদুঈনদের ব্যাপারে নাযিল হয়েছে। কাজেই পরিচয়টা বর্ণনায় এসেছে, সতর্কতার সঙ্গে এসেছে। আয়াত নিজে তা বলে না।"
+          },
+          {
+            "en": "At-Tabari keeps one more exchange. Two men sat with al-Hajjaj, and the narrator is unsure of their names. One told the other that 49:4, about those who call from behind the chambers, came down about his people, Banu Tamim. When this reached Sa'id ibn Jubayr, he said that had the man known the end of the passage, he could have answered with this verse, where they said: we accepted Islam, and Banu Asad did not fight you. Even then, verses were being traded as points between tribes.",
+            "bn": "তাবারী আরও একটি ঘটনা রেখেছেন। হাজ্জাজের কাছে দুজন লোক বসে ছিল, তাদের নাম নিয়ে বর্ণনাকারী নিজেই নিশ্চিত নন। একজন অন্যজনকে শোনাল, ৪৯:৪ আয়াত, যেখানে হুজরার পেছন থেকে ডাকাডাকির কথা, নাযিল হয়েছে তার গোত্র বনু তামীমকে নিয়ে। কথাটা সাঈদ ইবন জুবাইরের কানে গেলে তিনি বললেন, লোকটা যদি অংশটির শেষটা জানত, তবে এ আয়াত দিয়েই জবাব দিতে পারত, যেখানে তারা বলেছিল: আমরা ইসলাম কবুল করেছি, আর বনু আসাদ আপনার সঙ্গে লড়েনি। সেকালেও দেখা যায়, আয়াত নিয়ে গোত্রে গোত্রে খোঁচাখুঁচি চলত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Loads, Families, a Lean Year",
+          "bn": "বোঝা, পরিবার, অভাবের বছর"
+        },
+        "p": [
+          {
+            "en": "Other commentators give the claim a different shape. Al-Qurtubi says the verse points to their words, \"we have come to you with our loads and our families\", and names no tribe at this verse. Ma'arif al-Qur'an, on 49:14 to 49:18 and citing Imam al-Baghawi, places a few men of Banu Asad in Madinah during a severe drought, declaring Islam to ask for help from the sadaqa funds and saying they had not fought as other tribes had, so they should be valued. Al-Baghawi's own text on this verse, as fetched, does not carry that account.",
+            "bn": "অন্য তাফসীরকারেরা দাবিটার চেহারা দেন একটু ভিন্ন। কুরতুবী বলেন, আয়াতটি তাদের এই কথার দিকে ইঙ্গিত করে: \"আমরা মালপত্র আর পরিবার নিয়ে আপনার কাছে এসেছি।\" এ আয়াতে তিনি কোনো গোত্রের নাম নেন না। ৪৯:১৪ থেকে ৪৯:১৮ আয়াতের আলোচনায় মাআরিফুল কুরআন ইমাম বাগাভীর বরাতে বলে, এক কঠিন দুর্ভিক্ষের সময় বনু আসাদের কয়েকজন মদীনায় আসে। সদকার তহবিল থেকে সাহায্য পাওয়ার জন্য তারা ইসলাম প্রকাশ করে, আর বলে, অন্য গোত্রগুলোর মতো তারা লড়েনি, কাজেই তাদের কদর করা উচিত। তবে এ আয়াতে বাগাভীর যে মূল পাঠ পাওয়া গেছে, তাতে এই বিবরণ নেই।"
+          },
+          {
+            "en": "Ibn Kathir adds a report he takes from al-Bazzar, through Ibn 'Abbas, which names Banu Asad and ties the verse's revelation to their claim. Al-Bazzar himself says he knows it only by this one route, and gives it no grading, so it is mentioned here and nothing is built on it. What the reports share is plain enough: some bedouins counted their acceptance of Islam as a favour to the Messenger ﷺ. The tribe, the drought and the exact words vary by source, and the verse's lesson does not wait on any of them.",
+            "bn": "ইবন কাসীর বাযযার থেকে ইবন আব্বাস (রাঃ)-এর সূত্রে একটি বর্ণনা আনেন। তাতে বনু আসাদের নাম আছে, আর তাদের দাবির সঙ্গে আয়াতটির নাযিল হওয়াকে জুড়ে দেওয়া হয়েছে। বাযযার নিজেই বলেন, এই একটি সূত্র ছাড়া বর্ণনাটি তাঁর জানা নেই, আর তিনি এর কোনো মান নির্ধারণ করেননি। তাই এখানে শুধু এর উল্লেখ থাকল, এর উপর কিছু দাঁড় করানো হলো না। বর্ণনাগুলোতে মিল যেখানে, তা পরিষ্কার: কিছু বেদুঈন ইসলাম কবুলকে রসূল ﷺ-এর উপর নিজেদের অনুগ্রহ ভেবেছিল। গোত্র, দুর্ভিক্ষ আর হুবহু কথাগুলো সূত্রভেদে আলাদা। আয়াতের শিক্ষা এর কোনোটার উপর নির্ভর করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Gift It Was",
+          "bn": "উপহারটা আসলে কার"
+        },
+        "p": [
+          {
+            "en": "Qul la tamunnu 'alayya islamakum: say, do not count your Islam a favour to me. Al-Qurtubi and al-Baghawi both gloss islamakum as bi-islamikum, by your Islam. Ibn Kathir and the Muyassar give the reason in the same words: the benefit of it returns to you alone, and the favour in it is Allah's, upon you. At-Tabari explains the guidance as tawfiq: Allah has favoured you by granting you success in believing in Him and in His Messenger. The account they had opened against the Messenger ﷺ is closed against them, in their favour.",
+            "bn": "কুল লা তামুন্নূ আলাইয়া ইসলামাকুম: বলো, তোমাদের ইসলাম দিয়ে আমার উপর অনুগ্রহ দেখিয়ো না। কুরতুবী আর বাগাভী দুজনেই ইসলামাকুম-এর অর্থ করেন বি-ইসলামিকুম, অর্থাৎ তোমাদের ইসলামের কারণে। ইবন কাসীর আর মুয়াসসার একই ভাষায় কারণটা বলেন: এর লাভ শুধু তোমাদেরই কাছে ফেরে, আর এতে অনুগ্রহ আল্লাহর, তোমাদের উপর। তাবারী হেদায়াতের ব্যাখ্যা করেন তাওফীক দিয়ে: আল্লাহ তোমাদের উপর অনুগ্রহ করেছেন, তাঁর ও তাঁর রসূলের উপর ঈমান আনার তাওফীক দিয়ে। রসূল ﷺ-এর নামে তারা যে হিসাব খুলেছিল, তা বন্ধ হলো তাদেরই নামে, আর তাদেরই লাভে।"
+          },
+          {
+            "en": "As-Sa'di reads the verse as describing a state of the person who claims faith without having it. Either the claim amounts to teaching Allah, who knows everything, or its aim is to make a favour of it to His Messenger, as though they had freely given him something that served his worldly share rather than their own good. He calls this adorning oneself with what does not adorn, and boasting over the Messenger of what was no boast. Allah favours them with creation and provision, he says, and His favour of guidance to Islam and to faith is greater than all of it.",
+            "bn": "সা'দী আয়াতটিকে পড়েন এমন লোকের এক অবস্থা হিসেবে, যে নিজের জন্য ঈমান দাবি করে অথচ তার ভেতরে তা নেই। হয় এই দাবি আল্লাহকে শেখানোর শামিল, অথচ তিনি সবকিছু জানেন। নয়তো এর উদ্দেশ্য তাঁর রসূলের উপর অনুগ্রহ দেখানো, যেন তারা নিজেদের কল্যাণে নয়, বরং রসূলের দুনিয়াবি ভাগের জন্য তাঁকে কিছু দান করে দিয়েছে। সা'দী একে বলেন এমন জিনিস দিয়ে নিজেকে সাজানো, যা মানায় না, আর রসূলের সামনে এমন কিছু নিয়ে গর্ব করা, যা নিয়ে গর্ব করা তাদের সাজে না। তাঁর কথায়, আল্লাহ তাদের সৃষ্টি করে আর রিজিক দিয়ে অনুগ্রহ করেন। আর ইসলাম ও ঈমানের পথ দেখানোর অনুগ্রহ এসবের চেয়েও বড়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only If the Claim Holds",
+          "bn": "দাবি যদি সত্য হয়"
+        },
+        "p": [
+          {
+            "en": "Notice the change of word inside the verse. They count it a favour an aslamu, that they accepted Islam. The reply names a different gift: an hadakum lil-iman, that He guided you to faith. Then comes the condition, in kuntum sadiqin, if you are truthful. The verse does not grant that they have faith; 49:14 had already said it had not yet entered their hearts. It says only that if faith is there, it is Allah's gift. How the two words differ is weighed in the article on 49:15 and is not repeated here.",
+            "bn": "আয়াতের ভেতরে শব্দ বদলের দিকে খেয়াল করুন। তারা অনুগ্রহ দেখায় আন আসলামূ বলে, অর্থাৎ তারা ইসলাম কবুল করেছে। জবাবে নাম আসে ভিন্ন এক দানের: আন হাদাকুম লিল-ঈমান, তিনি তোমাদের ঈমানের পথ দেখিয়েছেন। তারপর শর্ত: ইন কুনতুম সাদিকীন, যদি তোমরা সত্যবাদী হও। আয়াতটি মেনে নেয় না যে তাদের ঈমান আছে। ৪৯:১৪ আয়াত আগেই বলেছে, ঈমান এখনো তাদের অন্তরে ঢোকেনি। এ আয়াত শুধু বলে, ঈমান যদি থাকে, তবে তা আল্লাহর দান। দুই শব্দের পার্থক্যের আলোচনা ৪৯:১৫ আয়াতের প্রবন্ধে আছে, এখানে আর তার পুনরাবৃত্তি হলো না।"
+          },
+          {
+            "en": "The commentators read the condition alike. At-Tabari: if you are truthful in your saying \"we believe\", then it is Allah who favoured you by guiding you to it, so do not count your Islam a favour to me. Ibn Kathir: truthful in that claim of yours. Al-Baghawi and al-Qurtubi: truthful that you are believers. Al-Qurtubi then draws the consequence: the verse does not show that they were believers, because the sense of the words is, if you have believed, then that is Allah's favour upon you.",
+            "bn": "শর্তটিকে তাফসীরকারেরা পড়েন একইভাবে। তাবারী বলেন: \"আমরা ঈমান এনেছি\", তোমাদের এ কথায় যদি তোমরা সত্যবাদী হও, তবে আল্লাহই তোমাদের সে পথ দেখিয়ে তোমাদের উপর অনুগ্রহ করেছেন। কাজেই তোমাদের ইসলাম দিয়ে আমার উপর অনুগ্রহ দেখিয়ো না। ইবন কাসীর বলেন: তোমাদের সেই দাবিতে সত্যবাদী হলে। বাগাভী ও কুরতুবী বলেন: তোমরা যে মু'মিন, এ কথায় সত্যবাদী হলে। কুরতুবী এরপর ফলাফলটা টেনে আনেন: আয়াতটি প্রমাণ করে না যে তারা মু'মিন ছিল। কারণ কথার মর্ম হলো, তোমরা যদি ঈমান এনে থাকো, তবে সেটা তোমাদের উপর আল্লাহর অনুগ্রহ।"
+          },
+          {
+            "en": "Al-Qurtubi also records readings of the clause, and al-Baghawi shares one of them. In the mushaf of 'Abdullah ibn Mas'ud (RA), both say, it reads idh hadakum, \"when He guided you\". Al-Qurtubi adds that 'Asim read in hadakum, \"if He guided you\", with a kasra, and he finds that unlikely: one does not say He favours you if He guides you, if you are truthful. He calls an hadakum the evident reading. These are al-Qurtubi's reports and his judgement, set down as he gives them.",
+            "bn": "কুরতুবী বাক্যাংশটির কয়েকটি কিরাআতও উল্লেখ করেন, তার একটিতে বাগাভীও আছেন। দুজনেই বলেন, আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর মুসহাফে আছে ইয হাদাকুম, অর্থাৎ \"যখন তিনি তোমাদের পথ দেখালেন\"। কুরতুবী যোগ করেন, আসিম কাসরা দিয়ে পড়েছেন ইন হাদাকুম, অর্থাৎ \"যদি তিনি তোমাদের পথ দেখান\"। কুরতুবীর কাছে এটা দূরবর্তী মনে হয়। কারণ পরেই আছে \"যদি তোমরা সত্যবাদী হও\", আর এভাবে বলা হয় না যে তিনি তোমাদের পথ দেখালে অনুগ্রহ করেন, যদি তোমরা সত্যবাদী হও। তাঁর মতে আন হাদাকুম-ই প্রকাশ্য কিরাআত। এগুলো কুরতুবীর বর্ণনা ও তাঁর বিচার, তিনি যেভাবে দিয়েছেন সেভাবেই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unfinished Faith, or Pretence?",
+          "bn": "অপূর্ণ ঈমান, নাকি ভান?"
+        },
+        "p": [
+          {
+            "en": "What these bedouins were, the commentators do not settle alike. Ibn Kathir, in the abridged English on 49:14 to 49:18, holds that they were not hypocrites but Muslims in whose hearts faith was not yet firmly established; they claimed a higher grade than they had earned and were taught a lesson. He says this agrees with what Ibn 'Abbas, Ibrahim an-Nakha'i and Qatada said and with what at-Tabari preferred. Ma'arif al-Qur'an, on the same passage, calls them insincere: they were not sincere believers and declared Islam only to draw help from the sadaqa funds. Both views are given here, and neither is chosen.",
+            "bn": "এই বেদুঈনরা আসলে কী ছিল, তাফসীরকারেরা এক জায়গায় থামেন না। ৪৯:১৪ থেকে ৪৯:১৮ আয়াতের আলোচনায় সংক্ষিপ্ত ইংরেজি ইবন কাসীরের মত হলো, তারা মুনাফিক ছিল না। তারা ছিল এমন মুসলিম, যাদের অন্তরে ঈমান তখনো মজবুত হয়ে বসেনি। নিজেদের প্রাপ্যের চেয়ে উঁচু মর্যাদা তারা দাবি করেছিল, আর তার জন্য তাদের শিক্ষা দেওয়া হয়েছে। তিনি বলেন, এ মত ইবন আব্বাস (রাঃ), ইবরাহীম নাখঈ ও কাতাদার কথার সঙ্গে মেলে, আর তাবারীও এটাই বেছে নিয়েছেন। একই অংশের আলোচনায় মাআরিফুল কুরআন তাদের আন্তরিকতাহীন বলে: তারা খাঁটি মু'মিন ছিল না, শুধু সদকার তহবিল থেকে সাহায্য পেতে ইসলাম প্রকাশ করেছিল। দুটি মতই এখানে রাখা হলো, কোনোটাকে বেছে নেওয়া হলো না।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes particular bedouins at one moment, whom the reports place, with hedges, in Banu Asad. It licenses nothing against desert or village people as a type, against any tribe or its descendants, or against any living person or community. Nor does it hand anyone a warrant to sort other Muslims into the sincere and the insincere. The very next verse, 49:18, says that Allah knows the unseen of the heavens and the earth. The reader's question is about the reader's own heart.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে নির্দিষ্ট কিছু বেদুঈনের একটি মুহূর্ত। বর্ণনাগুলো তাদের বনু আসাদের লোক বলে, তাও সাবধানী ভাষায়। মরুবাসী বা গ্রামের মানুষকে জাত হিসেবে, কোনো গোত্র বা তার বংশধরদের, কিংবা জীবিত কোনো ব্যক্তি বা সম্প্রদায়কে হেয় করার কোনো অনুমতি এ আয়াত দেয় না। অন্য মুসলিমদের খাঁটি আর ভেজাল বলে ভাগ করার ছাড়পত্রও কাউকে দেয় না। ঠিক পরের আয়াত, ৪৯:১৮, বলে দেয় যে আসমান ও যমীনের গায়েব আল্লাহই জানেন। পাঠকের প্রশ্নটা তাই পাঠকের নিজের অন্তর নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Gracious, They Answered",
+          "bn": "আনসারদের জবাব"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets beside this verse the Prophet's words to the Ansar at Hunayn, naming no collection. They are in Sahih al-Bukhari (4330), from 'Abdullah ibn Zayd ibn 'Asim. After Hunayn he shared the spoils among those whose hearts were being won over and gave the Ansar nothing, and they were upset. He addressed them: \"O company of the Ansar, did I not find you astray, and Allah guided you through me; and divided, and Allah brought you together through me; and poor, and Allah made you rich through me?\" Each time he said something, they said, \"Allah and His Messenger are more gracious.\"",
+            "bn": "এ আয়াতের পাশে ইবন কাসীর হুনাইনের দিনে আনসারদের উদ্দেশে নবী ﷺ-এর কথাগুলো রাখেন, তবে কোনো হাদীসগ্রন্থের নাম নেন না। কথাগুলো আছে সহীহ বুখারীতে (৪৩৩০), আবদুল্লাহ ইবন যায়দ ইবন আসিম (রাঃ)-এর বর্ণনায়। হুনাইনের পর গনীমত তিনি ভাগ করে দেন তাদের মধ্যে, যাদের মন জয় করা হচ্ছিল। আনসারদের কিছুই দেননি, তাতে তারা মনঃক্ষুণ্ণ হন। তিনি তাদের সম্বোধন করে বলেন: \"হে আনসার সম্প্রদায়, আমি কি তোমাদের পথহারা পাইনি, তারপর আল্লাহ আমার মাধ্যমে তোমাদের পথ দেখালেন? বিচ্ছিন্ন পাইনি, তারপর আল্লাহ আমার মাধ্যমে তোমাদের জোড়া দিলেন? আর অভাবী পাইনি, তারপর আল্লাহ আমার মাধ্যমে তোমাদের সচ্ছল করলেন?\" তিনি যখনই কিছু বলছিলেন, তারা বলছিলেন: \"আল্লাহ ও তাঁর রসূলের অনুগ্রহই বেশি।\""
+          },
+          {
+            "en": "Their answer, amann, \"more gracious\", is built on the same root as the verse's yamunnuna. Bukhari's wording goes on with the Prophet ﷺ saying, \"If you wished, you could say: you came to us in such-and-such a state.\" The Ansar had a real claim of their own; he named it for them, and they had not made it. Ibn Kathir does not spell out why he places the two side by side. A reader can see one contrast, though: those who had given much said the favour was Allah's and His Messenger's, while these bedouins counted their bare entry into Islam as a gift.",
+            "bn": "তাদের জবাবের শব্দ আমান্নু, অর্থাৎ \"বেশি অনুগ্রহকারী\", আর আয়াতের ইয়ামুন্নূনা একই মূল থেকে এসেছে। বুখারীর বর্ণনায় এরপর নবী ﷺ বলেন: \"তোমরা চাইলে বলতে পারতে, আপনি আমাদের কাছে এসেছিলেন এমন এমন অবস্থায়।\" আনসারদেরও সত্যিকারের দাবি ছিল। নবী ﷺ নিজেই সে দাবির কথা মুখে আনলেন, অথচ তারা তা তোলেননি। দুটিকে কেন পাশাপাশি রাখলেন, ইবন কাসীর তা ভেঙে বলেন না। তবু একটা বৈপরীত্য পাঠকের চোখে পড়ে। যারা অনেক দিয়েছিলেন, তারা বললেন অনুগ্রহ আল্লাহ ও তাঁর রসূলের। আর এই বেদুঈনরা শুধু ইসলামে প্রবেশ করাটাকেই উপহার বলে গুনল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Receipt Kept in the Heart",
+          "bn": "মনের ভেতরে রাখা রসিদ"
+        },
+        "p": [
+          {
+            "en": "Nobody now walks up to the Messenger ﷺ to tell him what he owes them. The posture survives in quieter forms. Someone begins to pray regularly and feels that life should now go easier, as if Allah had been paid. Someone gives to a mosque and expects the committee to defer to them. Someone takes on a little more practice and starts to treat the religion as lucky to have them. None of this is said aloud. It sits in the heart as a receipt, and the verse asks who really wrote it.",
+            "bn": "রসূল ﷺ-এর কাছে গিয়ে তিনি কী পাওনা রাখেন, তা শুনিয়ে আসার সুযোগ আজ কারও নেই। তবু ভঙ্গিটা টিকে থাকে, চুপচাপ। কেউ নিয়মিত নামাজ ধরলেন, আর মনে হতে লাগল এখন জীবন সহজ হওয়া উচিত, যেন আল্লাহর পাওনা মিটিয়ে দেওয়া হয়েছে। কেউ মসজিদে দান করলেন, আর আশা করেন কমিটি তাঁর কথামতো চলবে। কেউ দ্বীনের পথে আরেকটু এগোলেন, আর ভাবতে লাগলেন দ্বীনই ভাগ্যবান যে তাঁকে পেয়েছে। এসব কেউ মুখে বলে না। মনের ভেতর রসিদের মতো পড়ে থাকে। আয়াতটি জিজ্ঞেস করে, রসিদটা আসলে লিখল কে?"
+          },
+          {
+            "en": "As-Sa'di's ranking of favours turns the question around. Creation and provision are Allah's favours; guidance to Islam and to faith is greater still. So the right response to my own prayer, giving and effort is thanks that I was guided to them, not a bill for them. The verse leaves my sincerity unexamined by anyone else: if you are truthful. And the surah's last words, in 49:18, put the whole account in His hands, for Allah knows the unseen of the heavens and the earth, and Allah sees what you do.",
+            "bn": "অনুগ্রহের যে ক্রম সা'দী দেখান, তা প্রশ্নটাকে উল্টে দেয়। সৃষ্টি আর রিজিক আল্লাহর অনুগ্রহ, আর ইসলাম ও ঈমানের পথ দেখানো তার চেয়েও বড় অনুগ্রহ। কাজেই আমার নামাজ, দান আর চেষ্টার সঠিক জবাব হলো শোকর, যে এসবের পথ আমাকে দেখানো হয়েছে। এগুলোর বিনিময়ে পাওনার হিসাব নয়। আমার আন্তরিকতা অন্য কেউ যাচাই করবে, আয়াত তা বলে না। বলে শুধু: যদি তোমরা সত্যবাদী হও। আর সূরার শেষ কথা, ৪৯:১৮ আয়াতে, পুরো হিসাবটা তাঁর হাতে তুলে দেয়: আসমান ও যমীনের গায়েব আল্লাহ জানেন, আর তোমরা যা করো আল্লাহ তা দেখেন।"
+          }
+        ]
+      }
+    ]
   }
 });

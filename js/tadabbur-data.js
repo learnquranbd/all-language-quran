@@ -38431,6 +38431,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Even a just grievance can be outweighed by believers you cannot see; Allah's restraint is mercy, so hold back where your blow could fall on the hidden.",
     "lessonBn": "ন্যায্য অভিযোগও অদেখা মু'মিনদের সামনে হালকা হয়ে যেতে পারে। আল্লাহর সংযম রহমত, তাই যেখানে আঘাত লুকিয়ে থাকা মানুষের উপর পড়তে পারে, সেখানে হাত থামান।"
+  },
+  "49:17": {
+    "reflectionEn": "Some people come to faith and then hold it out like a receipt. The verse describes people who did that: they had accepted Islam, and they let the Messenger ﷺ know he was in their debt for it. The answer turns the account around. The gift was never theirs to give. Being guided to faith is Allah's favour to them, if their claim is true at all. I may never say such a thing aloud, but I can feel it. After I pray, do I feel that Allah now owes me ease? After I work for a good cause, do I sit waiting to be thanked? The verse asks me to look at my own good deeds and see whose favour they really are.",
+    "reflectionBn": "কেউ কেউ ঈমান আনে, তারপর সেটা রসিদের মতো সামনে মেলে ধরে। আয়াতটি এমনই কিছু লোকের কথা বলে। তারা ইসলাম কবুল করেছিল, আর রসূল ﷺ-কে বুঝিয়ে দিচ্ছিল যে এর জন্য তিনি তাদের কাছে ঋণী। জবাবে হিসাবটাই উল্টে যায়। এ উপহার দেওয়ার মালিক তারা কখনো ছিল না। ঈমানের পথ দেখানোটাই তাদের উপর আল্লাহর অনুগ্রহ, যদি তাদের দাবি আদৌ সত্য হয়। আমি হয়তো মুখে কখনো এমন কথা বলি না, কিন্তু মনের ভেতর টের পাই। নামাজ শেষে কি মনে হয়, আল্লাহ এখন আমাকে স্বস্তি দিতে বাধ্য? কোনো ভালো কাজে খেটে কি বসে থাকি, কখন কেউ ধন্যবাদ দেবে? আয়াতটি আমাকে নিজের নেক আমলগুলোর দিকে তাকাতে বলে, আর দেখতে বলে, অনুগ্রহটা আসলে কার।",
+    "pointsEn": [
+      "Which of my good deeds do I quietly hold over Allah, as if He now owes me something in return?",
+      "When I give time or money to a mosque, a relative or a cause, how much of it is spoiled by waiting to be thanked?",
+      "Do I thank Allah for guiding me to faith as often as I thank Him for health and provision?",
+      "If my claim to believe were weighed by my week, would it read as truthful?",
+      "Who in my life has given far more than I have, and still speaks as if the favour was done to them?"
+    ],
+    "pointsBn": [
+      "আমার কোন নেক আমলটা আমি মনে মনে আল্লাহর সামনে তুলে ধরি, যেন এর বদলে এখন তিনি আমাকে কিছু দিতে বাধ্য?",
+      "মসজিদ, আত্মীয় বা কোনো ভালো উদ্যোগের জন্য সময় বা টাকা দিলে ধন্যবাদের অপেক্ষা তার কতটুকু নষ্ট করে দেয়?",
+      "সুস্থতা আর রিজিকের জন্য আমি আল্লাহর যত শোকর করি, ঈমানের পথ পাওয়ার জন্য কি ততবার করি?",
+      "আমার এই সপ্তাহের আমল দিয়ে যদি ঈমানের দাবি মাপা হতো, সেটা কি সত্য বলে প্রমাণ হতো?",
+      "আমার জীবনে কে আমার চেয়ে অনেক বেশি দিয়েছেন, অথচ এমনভাবে কথা বলেন যেন অনুগ্রহটা তাঁর উপরই করা হয়েছে?"
+    ],
+    "lessonEn": "Count your faith and your good deeds as Allah's favour to you, never as a favour you have done Him, His Messenger ﷺ or His religion.",
+    "lessonBn": "নিজের ঈমান আর নেক আমলকে আপনার উপর আল্লাহর অনুগ্রহ বলে জানুন, কখনো আল্লাহ, তাঁর রসূল ﷺ বা তাঁর দ্বীনের উপর আপনার করা অনুগ্রহ বলে নয়।"
   }
 };
 
