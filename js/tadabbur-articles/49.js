@@ -311,6 +311,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "49:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Fighting, Yet Named Believers",
+          "bn": "লড়াইয়ের মধ্যেও মুমিন নাম"
+        },
+        "p": [
+          {
+            "en": "Wa in ta'ifatani mina al-mu'minina iqtatalu fa-aslihu baynahuma: and if two factions of the believers fight, make peace between them. Ma'arif al-Qur'an marks the turn. The verses before set out the rights of the Prophet ﷺ; this pair, 49:9 and 49:10, turns to what believers owe each other in personal and social life. Al-Qurtubi notes that ta'ifah, a faction, can mean a single man, two, or a crowd, and that the verb is plural because the two factions stand for people.",
+            "bn": "ওয়া ইন তা-ইফাতানি মিনাল মুমিনীনা-কতাতালূ ফা-আসলিহূ বাইনাহুমা: মুমিনদের দুই দল যদি লড়াইয়ে জড়ায়, তাদের মধ্যে মীমাংসা করে দাও। মাআরিফুল কুরআন এখানে পালাবদলটা ধরিয়ে দেয়। আগের আয়াতগুলোতে ছিল নবী ﷺ-এর হক। ৪৯:৯ ও ৪৯:১০ আয়াতের এই জোড়া এবার ফেরে মুমিনদের পারস্পরিক হকের দিকে, ব্যক্তিজীবনে ও সমাজজীবনে। কুরতুবী বলেন, তাইফা বা দল শব্দটি একজন মানুষ, দুজন কিংবা একটা জমায়েত, সবার বেলায় খাটে। ক্রিয়াপদটি বহুবচন, কারণ দুই দল মানে আসলে অনেক মানুষ।"
+          },
+          {
+            "en": "Ibn Kathir draws the first lesson from a single word. Allah called them believers while they were fighting, and al-Bukhari and others, he says, took this as proof that a sin, however great, does not take a person out of faith. The article on 49:10 follows that point through. Here it is enough to keep hold of it: everything this verse goes on to say, the order to fight included, concerns people it still counts as believers.",
+            "bn": "ইবন কাসীর প্রথম শিক্ষাটা টানেন মাত্র একটি শব্দ থেকে। লড়াই চলার মধ্যেও আল্লাহ তাদের মুমিন বলেছেন। তিনি জানান, বুখারী ও অন্যরা এ থেকে প্রমাণ নিয়েছেন যে গুনাহ যত বড়ই হোক, তা মানুষকে ঈমান থেকে বের করে দেয় না। ৪৯:১০ আয়াতের আলোচনায় কথাটা বিস্তারিত এসেছে। এখানে শুধু এটুকু মনে রাখা দরকার: লড়াইয়ের আদেশসহ এ আয়াত এরপর যা কিছু বলে, সবই এমন মানুষদের নিয়ে, যাদের আয়াত তখনো মুমিন বলেই গণ্য করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Donkey Ride to Ibn Ubayy",
+          "bn": "গাধার পিঠে ইবন উবাইয়ের কাছে"
+        },
+        "p": [
+          {
+            "en": "The best-known report of the occasion is from Anas (RA). Al-Bukhari records it in his Sahih (2691): \"It was said to the Prophet ﷺ, 'Would that you see 'Abdullah bin Ubai.' So, the Prophet ﷺ went to him, riding a donkey, and the Muslims accompanied him, walking on salty barren land. When the Prophet ﷺ reached 'Abdullah bin Ubai, the latter said, 'Keep away from me! By Allah, the bad smell of your donkey has harmed me.' On that an Ansari man said (to 'Abdullah), 'By Allah! The smell of the donkey of Allah's Messenger ﷺ is better than your smell.'",
+            "bn": "শানে নুযূল হিসেবে সবচেয়ে পরিচিত বর্ণনাটি আনাস (রাঃ)-এর। বুখারী তাঁর সহীহ গ্রন্থে (২৬৯১) তা বর্ণনা করেন: \"নবী ﷺ-কে বলা হলো, 'আপনি যদি আবদুল্লাহ ইবন উবাইয়ের কাছে একবার যেতেন!' নবী ﷺ গাধায় চড়ে তার কাছে গেলেন। মুসলিমরা তাঁর সঙ্গে হেঁটে চলল, পথটা ছিল নোনা অনুর্বর জমি। নবী ﷺ আবদুল্লাহ ইবন উবাইয়ের কাছে পৌঁছালে সে বলল, 'আমার কাছ থেকে সরে যাও! আল্লাহর কসম, তোমার গাধার দুর্গন্ধে আমার কষ্ট হচ্ছে।' তখন আনসারদের একজন (আবদুল্লাহকে) বললেন, 'আল্লাহর কসম! আল্লাহর রসূলের গাধার গন্ধ তোমার গন্ধের চেয়ে ভালো।'"
+          },
+          {
+            "en": "Anas goes on: \"On that a man from 'Abdullah's tribe got angry for 'Abdullah's sake, and the two men abused each other which caused the friends of the two men to get angry, and the two groups started fighting with sticks, shoes and hands. We were informed that the following Divine Verse was revealed (in this concern): 'And if two groups of Believers fall to fighting then, make peace between them.' (49:9)\" Muslim records it too (1799), and Ibn Kathir names both.",
+            "bn": "আনাস (রাঃ) বলে চলেন: \"এতে আবদুল্লাহর গোত্রের একজন তার পক্ষ নিয়ে রেগে গেল। দুজনে একে অপরকে গালাগাল করল, ফলে দুজনেরই সঙ্গীরা ক্ষেপে উঠল। দুই দলের মধ্যে লাঠি, জুতা আর হাত দিয়ে মারামারি শুরু হয়ে গেল। আমাদের কাছে খবর পৌঁছেছে যে এ প্রসঙ্গেই এই আয়াত নাযিল হয়েছিল: 'মুমিনদের দুই দল যদি লড়াইয়ে জড়ায়, তাদের মধ্যে মীমাংসা করে দাও।' (৪৯:৯)\" মুসলিমও এটি বর্ণনা করেছেন (১৭৯৯), আর ইবন কাসীর দুটিরই উল্লেখ করেন।"
+          },
+          {
+            "en": "Notice how small the spark was: a rude remark about an animal, a sharp reply in defence of the Prophet ﷺ, and clan anger doing the rest. Anas does not claim to have seen the verse come down; he says it reached them. Al-Baghawi adds, under the words it is narrated and without a chain, that when it came down the Prophet ﷺ recited it and they made peace.",
+            "bn": "লক্ষ করুন, আগুনটা জ্বলেছিল কত ছোট স্ফুলিঙ্গ থেকে: একটা প্রাণী নিয়ে অভদ্র মন্তব্য, নবী ﷺ-এর পক্ষে এক ঝাঁঝালো জবাব, আর বাকিটা গোত্রের রাগ। আরও লক্ষ করুন, আনাস (রাঃ) আয়াত নাযিল হতে দেখেছেন বলে দাবি করেন না, বলেন খবরটা তাদের কাছে পৌঁছেছে। বাগাভী 'বর্ণিত আছে' বলে, কোনো সনদ ছাড়া, যোগ করেন যে আয়াত নাযিল হলে নবী ﷺ তা তিলাওয়াত করলেন, আর তারা মিটমাট করে নিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Quarrels Behind the Verse",
+          "bn": "আয়াতের পেছনে আরও কয়েকটি বিবাদ"
+        },
+        "p": [
+          {
+            "en": "Other reports stand beside it. Qatada, in at-Tabari, al-Baghawi and al-Qurtubi, tells of two Ansari men disputing a right. One said he would take it by force, because his clan was large; the other called him to the judgement of the Prophet ﷺ, and he refused. It ended in pushing and blows with hands and sandals. At-Tabari's and al-Baghawi's text adds that no swords were used; al-Qurtubi's copy lists swords. The texts differ on that detail.",
+            "bn": "এর পাশে আরও কিছু বর্ণনা আছে। তাবারী, বাগাভী ও কুরতুবীতে কাতাদা বলেন, আনসারদের দুজন লোকের মধ্যে একটা পাওনা নিয়ে বিবাদ ছিল। একজন বলল, সে জোর করে তা আদায় করবে, কারণ তার গোত্রের লোক বেশি। অন্যজন তাকে নবী ﷺ-এর ফয়সালার দিকে ডাকল, সে রাজি হলো না। শেষে ধাক্কাধাক্কি আর হাত ও জুতা দিয়ে মারামারি বাধল। তাবারী ও বাগাভীর পাঠে আছে, তলোয়ার ব্যবহার হয়নি। কুরতুবীর পাঠে তলোয়ারের কথাও আছে। এই খুঁটিনাটিতে পাঠগুলো মেলে না।"
+          },
+          {
+            "en": "Mujahid, in at-Tabari and al-Qurtubi, says the Aws and the Khazraj fought with sticks. Abu Malik, in at-Tabari, describes two clans of the Ansar who came to blows without weapons, and al-Hasan two clans who were called to judgement and refused. Al-Kalbi, in al-Qurtubi alone, names the feud of Sumayr and Hatib; Ibn Shihab, in at-Tabari, a clash between Ibn Rawahah and Ibn Ubayy that reached drawn weapons. As-Suddi's Umm Zayd is told under 49:10. Ma'arif al-Qur'an judges that all these together may be the occasion, or one was and the rest, being alike, were counted with it.",
+            "bn": "তাবারী ও কুরতুবীতে মুজাহিদ বলেন, আওস ও খাযরাজ লাঠি নিয়ে লড়েছিল। তাবারীতে আবু মালিক বলেন, আনসারদের দুই গোত্র অস্ত্র ছাড়া মারামারিতে জড়িয়েছিল। হাসানের বর্ণনায় দুই গোত্রকে ফয়সালার দিকে ডাকা হলে তারা মানেনি। শুধু কুরতুবীতে কালবী সুমাইর ও হাতিবের বিবাদের কথা বলেন। তাবারীতে ইবন শিহাব বলেন ইবন রাওয়াহা আর ইবন উবাইয়ের বিবাদের কথা, যা অস্ত্র বের করা পর্যন্ত গড়িয়েছিল। উম্মে যাইদকে নিয়ে সুদ্দীর বর্ণনা ৪৯:১০ আয়াতের আলোচনায় আছে। মাআরিফুল কুরআনের মতে, এসব ঘটনা মিলে হয়তো নাযিলের উপলক্ষ, আবার হয়তো একটিই আসল উপলক্ষ, আর বাকিগুলো একই রকম বলে তার সঙ্গে গোনা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First, Call Them to the Book",
+          "bn": "আগে কিতাবের দিকে ডাক"
+        },
+        "p": [
+          {
+            "en": "How is the first peace made? At-Tabari answers: by calling both sides to the judgement of Allah's Book, and to accepting what it holds for them and against them. Al-Baghawi and al-Qurtubi say the same, and the Muyassar adds the Sunnah of His Messenger ﷺ. So this peace is not a deal that splits the difference between the louder side and the quieter. It is a return, by both, to a judgement neither of them wrote.",
+            "bn": "প্রথম মীমাংসাটা হবে কীভাবে? তাবারীর জবাব: দুই পক্ষকেই আল্লাহর কিতাবের ফয়সালার দিকে ডাকা, আর সে কিতাবে তাদের পক্ষে বা বিপক্ষে যা আছে তা মেনে নিতে বলা। বাগাভী ও কুরতুবীও তা-ই বলেন, আর মুয়াসসার সঙ্গে যোগ করে রসূলুল্লাহ ﷺ-এর সুন্নাহ। কাজেই এ মীমাংসা জোরালো আর দুর্বল পক্ষের মাঝামাঝি কোনো রফা নয়। এ হলো দুই পক্ষেরই এমন এক ফয়সালার কাছে ফিরে আসা, যা তাদের কারও বানানো নয়।"
+          },
+          {
+            "en": "As-Sa'di reads a prohibition inside the command: believers must not transgress against each other or fight each other. When two factions do, he says, the other believers must remedy this great evil by reconciling them, mediating in the fullest way, and taking whatever road leads to a settlement. If the two make peace, so much the better; the rest of the verse is for when they do not.",
+            "bn": "সা'দী আদেশের ভেতরে একটি নিষেধও পড়েন: মুমিনরা একে অপরের উপর বাড়াবাড়ি করবে না, পরস্পর লড়বে না। তিনি বলেন, তবু দুটি দল লড়াইয়ে জড়ালে বাকি মুমিনদের দায়িত্ব এই বড় অনিষ্টের প্রতিকার করা। তারা মীমাংসা করাবে, পূর্ণভাবে মধ্যস্থতা করবে, আর যে পথে আপসে পৌঁছানো যায় সে পথ ধরবে। দুই দল মিটমাট করে নিলে তো খুবই ভালো। আয়াতের বাকি অংশ সেই অবস্থার জন্য, যখন তারা মেটায় না।"
+          },
+          {
+            "en": "Al-Qurtubi relays from the scholars a finer division. If both sides fight out of transgression, mediators walk between them to bring a halt; if they persist, both are fought. If they fight over a doubt, each sure it is right, the doubt is removed with clear proof, and only stubbornness after the truth is plain puts them with the transgressors. Argument comes before force.",
+            "bn": "কুরতুবী আলিমদের কাছ থেকে আরও সূক্ষ্ম একটা ভাগ উল্লেখ করেন। দুই পক্ষই যদি বাড়াবাড়ি করে লড়ে, মধ্যস্থতাকারীরা তাদের মাঝে গিয়ে লড়াই থামাবে। তবু তারা লেগে থাকলে দুই পক্ষের বিরুদ্ধেই লড়তে হবে। আর কোনো সংশয় থেকে লড়াই বাধলে, যেখানে দুই পক্ষই নিজেকে হকের উপর ভাবে, স্পষ্ট দলিল দিয়ে সংশয় দূর করতে হবে। সত্য পরিষ্কার হওয়ার পরও জেদ ধরে থাকলে তবেই তারা বাড়াবাড়িকারীদের কাতারে পড়ে। যুক্তি আগে, শক্তি পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Until It Comes Back",
+          "bn": "যতক্ষণ না ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "Fa-in baghat ihdahuma 'ala al-ukhra: but if one of them transgresses against the other. Al-Qurtubi defines baghy as overreaching and corruption. At-Tabari defines it by conduct: a faction refuses to answer to the Book's judgement, for it and against it, while the other answers. As-Suddi, in at-Tabari, says it means not accepting the settlement or ruling of the Messenger ﷺ. The transgressor is marked out by refusing a fair judgement, not by who struck first.",
+            "bn": "ফা-ইন বাগাত ইহদাহুমা আলাল উখরা: অতঃপর একটি দল যদি অপরটির উপর বাড়াবাড়ি করে। কুরতুবী বাগইয়ের অর্থ করেন সীমা ছাড়িয়ে যাওয়া ও বিপর্যয় ঘটানো। তাবারী সংজ্ঞাটা দেন আচরণ দিয়ে: এক দল কিতাবের ফয়সালা মানতে অস্বীকার করে, তা তার পক্ষে যাক বা বিপক্ষে, অথচ অন্য দলটি ডাকে সাড়া দেয়। তাবারীতে সুদ্দী বলেন, এর মানে রসূল ﷺ-এর মীমাংসা বা ফয়সালা মেনে না নেওয়া। বাড়াবাড়িকারী চেনা যায় ন্যায্য ফয়সালা ফিরিয়ে দেওয়া দিয়ে, কে আগে আঘাত করেছে তা দিয়ে নয়।"
+          },
+          {
+            "en": "Fa-qatilu allati tabghi hatta tafi'a ila amri Allah: then fight the faction that transgresses until it returns to the command of Allah. At-Tabari: to the judgement Allah gave in His Book. Ibn Kathir: until it listens to the truth and obeys it. As-Sa'di: until it returns to the limits set by Allah and His Messenger, doing good and leaving evil, the greatest evil here being the fighting itself. The aim written into the verse is return.",
+            "bn": "ফা-কাতিলুল্লাতী তাবগী হাত্তা তাফী-আ ইলা আমরিল্লাহ: তাহলে যে দল বাড়াবাড়ি করে তার বিরুদ্ধে লড়ো, যতক্ষণ না সে আল্লাহর আদেশের দিকে ফিরে আসে। তাবারীর ব্যাখ্যায়, আল্লাহ তাঁর কিতাবে যে ফয়সালা দিয়েছেন তার দিকে। ইবন কাসীরের ব্যাখ্যায়, যতক্ষণ না সে হক শোনে আর মেনে নেয়। সা'দীর ব্যাখ্যায়, আল্লাহ ও তাঁর রসূলের বেঁধে দেওয়া সীমার দিকে ফেরা পর্যন্ত, অর্থাৎ ভালো কাজ করা আর মন্দ ছাড়া, আর এখানে সবচেয়ে বড় মন্দ খোদ এই লড়াই। আয়াতে লেখা লক্ষ্যটাই হলো ফিরিয়ে আনা।"
+          },
+          {
+            "en": "Ibn Kathir sets a saying of the Prophet ﷺ beside this clause. Al-Bukhari records it in his Sahih (6952) from Anas (RA): \"Allah's Messenger ﷺ said, 'Help your brother whether he is an oppressor or an oppressed,' A man said, 'O Allah's Messenger ﷺ! I will help him if he is oppressed, but if he is an oppressor, how shall I help him?' The Prophet ﷺ said, 'By preventing him from oppressing (others), for that is how to help him.'\" Holding the transgressor back is help given to him.",
+            "bn": "এ অংশের পাশে ইবন কাসীর নবী ﷺ-এর একটি বাণী রাখেন। বুখারী তাঁর সহীহ গ্রন্থে (৬৯৫২) আনাস (রাঃ) থেকে বর্ণনা করেন: \"রসূলুল্লাহ ﷺ বললেন, 'তোমার ভাইকে সাহায্য করো, সে জালিম হোক বা মজলুম।' একজন বলল, 'হে আল্লাহর রসূল! মজলুম হলে তো তাকে সাহায্য করব, কিন্তু জালিম হলে কীভাবে সাহায্য করব?' তিনি বললেন, 'তাকে জুলুম থেকে আটকাবে বা বিরত রাখবে, এটাই তাকে সাহায্য করা।'\" জুলুমকারীকে থামিয়ে দেওয়াই তার প্রতি সাহায্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Told to Fight",
+          "bn": "লড়াইয়ের আদেশ কার প্রতি"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Abbas, in at-Tabari, says Allah commanded the Prophet ﷺ and the believers to call the two factions to His judgement; whoever refuses is the transgressor, and it falls on the imam of the believers to fight them until they return. Ibn Zayd says it is a command to those in authority, and only the imam fights the transgressing faction. Ma'arif al-Qur'an addresses it to rulers who have the means, with others helping; where there is no leader, both sides are urged to stop, and failing that, ordinary people keep away from both.",
+            "bn": "তাবারীতে ইবন আব্বাস বলেন, আল্লাহ নবী ﷺ ও মুমিনদের আদেশ দিয়েছেন দুই দলকে তাঁর ফয়সালার দিকে ডাকতে। যে অস্বীকার করবে সে-ই বাড়াবাড়িকারী, আর তারা ফিরে না আসা পর্যন্ত তাদের বিরুদ্ধে লড়াই করা মুমিনদের ইমামের দায়িত্ব। ইবন যায়দ বলেন, এ আদেশ শাসনক্ষমতায় থাকা লোকদের প্রতি, আর বাড়াবাড়িকারী দলের বিরুদ্ধে কেবল ইমামই লড়বেন। মাআরিফুল কুরআনের মতে সরাসরি সম্বোধন সেই শাসকদের প্রতি যাদের হাতে ক্ষমতা আছে, অন্যরা তাদের সহায়তা করবে। কোনো নেতা না থাকলে দুই পক্ষকে লড়াই থামাতে বোঝাতে হবে, তাতে কাজ না হলে সাধারণ মানুষ দুই পক্ষ থেকেই দূরে থাকবে।"
+          },
+          {
+            "en": "Al-Hasan, in at-Tabari, reads the fighting gently: push them to the judgement, for their fighting was a pushing. Qatada, in the same place, warns against those who took the verse as making a believer's killing lawful: Allah so magnified the believer's sanctity that He forbade you to think anything but good of your brother. Al-Qurtubi lists the limits that hold even under force: rebels are first invited back; captives are not killed, those who flee are not pursued, the wounded are not finished off, and families and wealth are not taken.",
+            "bn": "তাবারীতে হাসান লড়াইয়ের অর্থ নরমভাবে পড়েন: তাদের ধাক্কা দিয়ে ফয়সালার দিকে নিয়ে যাও, তাদের লড়াই ছিল ধাক্কাধাক্কিই। একই জায়গায় কাতাদা সতর্ক করেন তাদের ব্যাপারে, যারা এ আয়াতকে মুমিনের রক্ত হালাল করার সনদ বানিয়েছে। তিনি বলেন, আল্লাহ মুমিনের মর্যাদাকে এত বড় করেছেন যে নিজের ভাই সম্পর্কে ভালো ধারণা ছাড়া অন্য কিছু ভাবতেও নিষেধ করেছেন। শক্তি প্রয়োগের সময়ও যে সীমাগুলো থাকে, কুরতুবী তা গুনিয়ে দেন। বিদ্রোহীদের আগে ফিরে আসার দাওয়াত দেওয়া হবে। বন্দিকে হত্যা করা হবে না, পালিয়ে যাওয়াকে ধাওয়া করা হবে না, আহতকে শেষ করে দেওয়া হবে না, পরিবার আর সম্পদও নেওয়া হবে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds that their property is held in trust and returned once they repent. Al-Qurtubi also relays a report from Ibn 'Umar on these limits without naming a source; it is mentioned, not quoted. The verse lays a duty on the community and its rightful authority. It licenses no person or group to brand any living person or community the transgressing faction and take up arms, and it is not read here as a comment on any present conflict.",
+            "bn": "মাআরিফুল কুরআন যোগ করে, তাদের সম্পদ আমানত হিসেবে রাখা হবে, তওবা করলে ফেরত দেওয়া হবে। এ সীমাগুলো নিয়ে কুরতুবী ইবন উমার (রাঃ) থেকে একটি বর্ণনাও আনেন, তবে কোনো উৎস উল্লেখ করেননি। তাই এখানে শুধু তার উল্লেখ থাকল, উদ্ধৃতি নয়। আয়াতটি দায়িত্ব দেয় উম্মাহ ও তার বৈধ কর্তৃপক্ষকে। কোনো ব্যক্তি বা দলকে এ আয়াত এই অনুমতি দেয় না যে সে আজকের কোনো মানুষ বা সম্প্রদায়কে বাড়াবাড়িকারী দল ঘোষণা করে অস্ত্র ধরবে। এখানে আয়াতটিকে বর্তমান কোনো সংঘাতের উপর মন্তব্য হিসেবেও পড়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Justice Comes Second",
+          "bn": "দ্বিতীয় মীমাংসায় ইনসাফের কথা"
+        },
+        "p": [
+          {
+            "en": "Fa-in fa'at fa-aslihu baynahuma bi-l-'adli wa-aqsitu: and if it returns, make peace between them with justice, and be equitable. Justice is joined to the second peace, not the first. Al-Qurtubi relays az-Zamakhshari's reason. In the first case both fought as transgressors, or both under a doubt, so the duty is to show the truth and remove the doubt, and no liability arises. When one side alone transgressed, liability does arise, so justice is named.",
+            "bn": "ফা-ইন ফা-আত ফা-আসলিহূ বাইনাহুমা বিল আদলি ওয়া আকসিতূ: অতঃপর দলটি ফিরে এলে তাদের মধ্যে ইনসাফের সঙ্গে মীমাংসা করো, আর ন্যায়নিষ্ঠ থাকো। ইনসাফ শব্দটি এসেছে দ্বিতীয় মীমাংসার সঙ্গে, প্রথমটির সঙ্গে নয়। কুরতুবী এর কারণ আনেন যামাখশারী থেকে। প্রথম অবস্থায় দুই দলই বাড়াবাড়ি করে লড়েছে, কিংবা দুই দলই সংশয়ে ছিল। তখন কর্তব্য সত্য দেখিয়ে সংশয় দূর করা, ক্ষতিপূরণের প্রশ্ন সেখানে ওঠে না। কিন্তু যখন একটি দলই বাড়াবাড়ি করেছে, তখন ক্ষতিপূরণের প্রশ্ন ওঠে, তাই ইনসাফের কথা আলাদা করে এসেছে।"
+          },
+          {
+            "en": "On that liability the jurists differ, and al-Qurtubi names them. For his own school, rebels who repent are not held to account for lives and property destroyed under an interpretation, since pressing for it would drive them from peace. Abu Hanifa, he says, held them liable, and ash-Shafi'i had two views. Az-Zamakhshari, as al-Qurtubi quotes him, ties it to a faction's numbers and strength, notes that Muhammad ibn al-Hasan held a returning faction liable, and calls that reading the plain sense of the words.",
+            "bn": "এই ক্ষতিপূরণ নিয়ে ফকীহদের মধ্যে মতভেদ আছে, কুরতুবী তাঁদের নাম উল্লেখ করেন। তাঁর নিজের মাযহাবে, বিদ্রোহীরা তওবা করলে কোনো ব্যাখ্যার ভিত্তিতে নষ্ট করা জান-মালের জন্য তাদের দায়ী করা হয় না, কারণ তা দাবি করলে তারা মীমাংসা থেকে দূরে সরে যাবে। তিনি জানান, আবু হানীফা তাদের দায়ী মনে করতেন, আর শাফিঈর দুটি মত ছিল। কুরতুবীর উদ্ধৃতিতে যামাখশারী বিষয়টাকে দলের সংখ্যা ও শক্তির সঙ্গে জুড়ে দেন। তিনি জানান, মুহাম্মাদ ইবনুল হাসান ফিরে আসা দলকে দায়ী মনে করতেন, আর এই ব্যাখ্যাকে তিনি আয়াতের শব্দের সরাসরি অর্থ বলেন।"
+          },
+          {
+            "en": "As-Sa'di adds a warning any mediator can use. A settlement can exist without justice, made through wrong and bias against a party, and that is not the peace this verse commands; no side may be favoured for kinship, homeland or any other aim. At-Tabari glosses aqsitu: be just in your judgement, not overstepping that of Allah and His Messenger. Al-Qurtubi's own gloss is: be equitable, O people, and do not fight each other.",
+            "bn": "সা'দী এমন এক সতর্কবাণী যোগ করেন, যা যেকোনো মধ্যস্থতাকারীর কাজে লাগে। মীমাংসা ইনসাফ ছাড়াও হতে পারে, কোনো পক্ষের উপর জুলুম আর পক্ষপাত করে। কিন্তু এ আয়াত সে মীমাংসার আদেশ দেয় না। আত্মীয়তা, এলাকা বা অন্য কোনো স্বার্থের খাতিরে কারও দিকে ঝোঁকা চলবে না। তাবারী আকসিতূর ব্যাখ্যা দেন: তোমাদের ফয়সালায় ন্যায় করো, আল্লাহ ও তাঁর রসূলের ফয়সালা ছাড়িয়ে যেয়ো না। কুরতুবীর নিজের ব্যাখ্যা: হে লোকেরা, ন্যায়নিষ্ঠ হও আর পরস্পর লড়াই কোরো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seated on Pulpits of Light",
+          "bn": "নূরের মিম্বারে যাঁরা বসবেন"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha yuhibbu al-muqsitin: Allah loves those who act justly. The Muyassar notes that this affirms love as a true attribute of Allah, as befits His majesty. At-Tabari reads al-muqsitin as those just in their rulings. As-Sa'di widens it to every charge a person holds, even a man's justice toward his household, and cites a sound hadith. Muslim records it (1827) from 'Abdullah ibn 'Amr (RA); it is rendered here from Muslim's Arabic.",
+            "bn": "ইন্নাল্লাহা ইউহিব্বুল মুকসিতীন: আল্লাহ ন্যায়নিষ্ঠদের ভালোবাসেন। মুয়াসসার বলে, আয়াতটি আল্লাহর জন্য ভালোবাসার গুণ প্রকৃত অর্থেই সাব্যস্ত করে, যেভাবে তাঁর মহিমার উপযুক্ত। তাবারী মুকসিতীনের অর্থ করেন যারা নিজেদের ফয়সালায় ন্যায় করে। সা'দী অর্থটা ছড়িয়ে দেন মানুষের হাতে থাকা প্রতিটি দায়িত্বে, এমনকি পরিবারের প্রতি পুরুষের ইনসাফেও, আর একটি সহীহ হাদীস উদ্ধৃত করেন। মুসলিম তা বর্ণনা করেছেন (১৮২৭) আবদুল্লাহ ইবন আমর (রাঃ) থেকে। এখানে অনুবাদ করা হলো মুসলিমের আরবি পাঠ থেকে।"
+          },
+          {
+            "en": "The Prophet ﷺ said: \"The just will be with Allah on pulpits of light, at the right of the Most Merciful, Mighty and Majestic, and both His hands are right: those who are just in their judgement, with their families, and in whatever they are put in charge of.\" Ibn Kathir names the same report from Muslim and an-Nasa'i. He also relays, through Ibn Abi Hatim and an-Nasa'i, a second report on the reward of the just and judges its chain strong; it is mentioned here, not quoted.",
+            "bn": "নবী ﷺ বলেছেন: \"ন্যায়নিষ্ঠরা আল্লাহর কাছে থাকবে নূরের মিম্বারের উপর, পরম দয়াময় মহামহিম আল্লাহর ডান পাশে, আর তাঁর দুই হাতই ডান। তারা হলো সেই লোক, যারা নিজেদের বিচারে, নিজেদের পরিবারে, আর যা কিছুর দায়িত্ব তাদের হাতে দেওয়া হয়েছে তাতে ইনসাফ করে।\" ইবন কাসীরও এই বর্ণনাটি মুসলিম ও নাসাঈর বরাতে উল্লেখ করেন। ন্যায়নিষ্ঠদের প্রতিদান নিয়ে তিনি ইবন আবী হাতিম ও নাসাঈর সূত্রে আরও একটি বর্ণনা আনেন, আর তার সনদকে মজবুত বলেন। এখানে শুধু তার উল্লেখ থাকল, উদ্ধৃতি নয়।"
+          },
+          {
+            "en": "Most readers will never face two armed factions. They will face two brothers who no longer speak, two families split over an inheritance. The verse gives an order of work: call both sides to what is right before calling either wrong; hold back whichever refuses, and only until it returns; then settle with real fairness, even when your own people are a party. The love named at the end of the verse is for whoever does that last part well.",
+            "bn": "বেশির ভাগ পাঠকের সামনে কখনো দুটি সশস্ত্র দল আসবে না। আসবে কথা বন্ধ করে দেওয়া দুই ভাই, মীরাস নিয়ে ভাগ হয়ে যাওয়া দুই পরিবার। আয়াতটি কাজের একটা ক্রম দেয়। কাউকে দোষী বলার আগে দুই পক্ষকেই হকের দিকে ডাকুন। যে পক্ষ মানতে অস্বীকার করে, তাকে থামান, তবে শুধু ফিরে আসা পর্যন্ত। তারপর সত্যিকার ইনসাফের সঙ্গে বিষয়টা মিটিয়ে দিন, আপনার নিজের লোক কোনো পক্ষে থাকলেও। আয়াতের শেষে যে ভালোবাসার কথা, তা তার জন্য, যে এই শেষ কাজটা ঠিকভাবে করে।"
+          }
+        ]
+      }
+    ]
+  },
   "49:10": {
     "sections": [
       {

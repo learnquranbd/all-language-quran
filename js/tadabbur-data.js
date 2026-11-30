@@ -38451,6 +38451,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count your faith and your good deeds as Allah's favour to you, never as a favour you have done Him, His Messenger ﷺ or His religion.",
     "lessonBn": "নিজের ঈমান আর নেক আমলকে আপনার উপর আল্লাহর অনুগ্রহ বলে জানুন, কখনো আল্লাহ, তাঁর রসূল ﷺ বা তাঁর দ্বীনের উপর আপনার করা অনুগ্রহ বলে নয়।"
+  },
+  "49:9": {
+    "reflectionEn": "Two groups of believers are already fighting when this verse begins, and it does not stop to ask who started it. It turns to everyone else: make peace between them. The Qur'an still calls both sides believers, so no one may walk away saying they are no longer his concern. If one side turns down every fair settlement and keeps pressing, it must be stopped, and only until it comes back. Then comes the harder part, a second peace, this time with justice, and a fairness that does not lean toward the side we like. My own quarrels are usually smaller: in a family, a mosque, a workplace. When they flare, am I the one who calms them, or the one who picks a side first?",
+    "reflectionBn": "আয়াত যখন শুরু হয়, মুমিনদের দুটি দল তখন লড়াইয়ে জড়িয়ে পড়েছে। কে আগে শুরু করল, আয়াত সে প্রশ্নে থামে না। সে তাকায় বাকি সবার দিকে: ওদের মধ্যে মীমাংসা করে দাও। দুই পক্ষকেই কুরআন তখনো মুমিন বলছে। কাজেই 'ওরা এখন আর আমার কেউ নয়' বলে সরে পড়ার সুযোগ কারও নেই। কোনো দল যদি সব ন্যায্য মীমাংসা ফিরিয়ে দিয়ে বাড়াবাড়ি চালিয়েই যায়, তাকে থামাতে হবে, তবে কেবল ফিরে আসা পর্যন্ত। তারপর আসে কঠিন কাজটা। দ্বিতীয়বার মীমাংসা, এবার ইনসাফের সঙ্গে, নিজের পছন্দের পক্ষের দিকে একটুও না ঝুঁকে। আমার নিজের বিবাদগুলো সাধারণত এর চেয়ে ছোট: পরিবারে, মসজিদে, কর্মস্থলে। সেগুলো যখন জ্বলে ওঠে, আমি কি আগুন নেভাই, নাকি সবার আগে একটা পক্ষ বেছে নিই?",
+    "pointsEn": [
+      "When two people I know fall out, is my first move to bring them together, or to find out which of them is on my side?",
+      "Have I ever helped settle a quarrel in a way that quietly favoured my own relative or friend?",
+      "When someone close to me is in the wrong, have I held him back, or only stood beside him?",
+      "Do I still treat as a fellow believer someone I think has wronged another, while I work to stop the wrong?",
+      "Is there a peace I helped make that ended the shouting but left someone's right unpaid?"
+    ],
+    "pointsBn": [
+      "পরিচিত দুজনের মধ্যে ঝগড়া বাধলে আমার প্রথম চেষ্টা কী থাকে? দুজনকে মিলিয়ে দেওয়া, নাকি খুঁজে দেখা কে আমার পক্ষে?",
+      "কোনো বিবাদ মেটাতে গিয়ে আমি কি কখনো চুপিচুপি নিজের আত্মীয় বা বন্ধুর দিকে পাল্লা ভারী করেছি?",
+      "আপন কেউ যখন অন্যায় করছে, আমি কি তার হাত টেনে ধরেছি, নাকি শুধু তার পাশে দাঁড়িয়ে থেকেছি?",
+      "যাকে আমি অন্যের উপর জুলুমকারী মনে করি, তার জুলুম থামানোর চেষ্টার মধ্যেও কি তাকে মুমিন ভাই হিসেবেই দেখি?",
+      "আমার হাতে হওয়া কোনো মীমাংসা কি চিৎকার থামিয়েছে, অথচ কারও পাওনা হক অনাদায়ী রেখে গেছে?"
+    ],
+    "lessonEn": "When believers fall out, work to reconcile them; stop the side that refuses what is right, then settle between them with real justice, leaning toward no one.",
+    "lessonBn": "মুমিনরা বিবাদে জড়ালে মীমাংসার চেষ্টা করুন; যে পক্ষ হক মানতে অস্বীকার করে তাকে থামান, তারপর কারও দিকে না ঝুঁকে সত্যিকার ইনসাফের সঙ্গে ফয়সালা করুন।"
   }
 };
 
