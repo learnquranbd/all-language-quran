@@ -38871,6 +38871,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Strength in numbers guarantees nothing; trust Allah's promise over any crowd, and read this rout as a closed event at Badr, not a slogan for today's quarrels.",
     "lessonBn": "সংখ্যার জোর কোনো কিছুর নিশ্চয়তা দেয় না। যেকোনো ভিড়ের চেয়ে আল্লাহর ওয়াদার উপর বেশি ভরসা রাখুন, আর এ পরাজয়কে বদরের শেষ হয়ে যাওয়া ঘটনা হিসেবে পড়ুন, আজকের ঝগড়ার স্লোগান হিসেবে নয়।"
+  },
+  "54:50": {
+    "reflectionEn": "The verse before this one says that everything was created by a measure. This one says how what is measured comes to be: Our command is but one, like a glance of the eye. When a person wants something done, he gives an order, checks on it, repeats it, waits on others, and is often refused. Allah's command needs no second word, meets nothing that holds it back, and does not lag. Whatever He has promised, mercy or reckoning, is kept only by the time He has set. So the delay I feel, in a prayer not yet answered or a warning not yet come, says nothing about difficulty on His side. It asks what I am doing with the time in between.",
+    "reflectionBn": "আগের আয়াত বলেছে, সব কিছু সৃষ্টি হয়েছে নির্ধারিত পরিমাপে। এ আয়াত বলছে, মাপা জিনিসটা অস্তিত্বে আসে কীভাবে: আমার আদেশ তো একটিই, চোখের পলকের মতো। মানুষ কোনো কাজ করাতে চাইলে হুকুম দেয়, খোঁজ নেয়, আবার বলে, অন্যের ওপর ভরসা করে বসে থাকে, অনেক সময় হুকুম ফিরেও আসে। আল্লাহর আদেশে দ্বিতীয় কথার দরকার হয় না। কোনো কিছু তাকে আটকায় না, এক মুহূর্তও দেরি হয় না। রহমত হোক বা হিসাব, তিনি যা ওয়াদা করেছেন তা কেবল তাঁরই ঠিক করা সময়ের অপেক্ষায় আছে। তাই কোনো দোয়ার জবাব এখনো আসেনি বলে, বা কোনো সতর্কবাণী এখনো ঘটেনি বলে যে দেরি আমার চোখে পড়ে, তাতে তাঁর দিকের কোনো কষ্টের প্রমাণ নেই। প্রশ্নটা বরং আমার কাছে: মাঝের এই সময়টা আমি কী কাজে লাগাচ্ছি?",
+    "pointsEn": [
+      "When something I have prayed for has not come yet, do I read the wait as difficulty on Allah's side, or as time given to me?",
+      "Which warning in the Qur'an have I treated as far off only because nothing has happened yet?",
+      "How many times do I need to be told before I act, and what would it look like to answer His command the first time?",
+      "What am I putting off as though there will always be a later?",
+      "When a plan of mine stalls, do I remember that nothing He commands ever stalls?"
+    ],
+    "pointsBn": [
+      "যা চেয়ে দোয়া করেছি তা এখনো না এলে আমি অপেক্ষাটাকে কী ভাবি: আল্লাহর পক্ষে কঠিন কিছু, নাকি আমাকে দেওয়া বাড়তি সময়?",
+      "কুরআনের কোন সতর্কবাণীকে আমি দূরের ব্যাপার ধরে নিয়েছি, শুধু এ কারণে যে এখনো কিছু ঘটেনি?",
+      "কাজে নামার আগে আমাকে কতবার বলতে হয়? প্রথমবার শুনেই তাঁর আদেশ মানলে আমার জীবনটা কেমন দেখাত?",
+      "কোন কাজটা আমি এমনভাবে ফেলে রাখছি, যেন পরে সময় সবসময় থাকবেই?",
+      "আমার কোনো পরিকল্পনা আটকে গেলে কি মনে রাখি যে তাঁর কোনো আদেশ কখনো আটকে যায় না?"
+    ],
+    "lessonEn": "Allah's command needs one word and suffers no delay; so do not read His waiting as distance, and answer His command the first time you hear it.",
+    "lessonBn": "আল্লাহর আদেশে একটি কথাই যথেষ্ট, তাতে কোনো দেরি হয় না। তাই তাঁর অপেক্ষা করানোকে দূরত্ব ভাববেন না, আর তাঁর আদেশ প্রথমবার শুনেই মেনে নিন।"
   }
 };
 

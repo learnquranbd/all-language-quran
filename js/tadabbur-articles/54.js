@@ -2687,6 +2687,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "54:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "Measure First, Then Command",
+          "bn": "আগে পরিমাপ, তারপর আদেশ"
+        },
+        "p": [
+          {
+            "en": "Wa ma amruna illa wahidatun ka-lamhin bi-l-basar: and Our command is nothing but one, like a glance of the eye. Six Arabic words, and they come straight after a sentence about measure. In 54:49 Allah says, inna kulla shay'in khalaqnahu bi-qadar: indeed, every thing We created by a measure. That verse fixes each thing's measure; this one says how what is fixed is brought into being. The two stand together just before 54:51 turns back to the peoples already destroyed.",
+            "bn": "ওয়ামা আমরুনা ইল্লা ওয়াহিদাতুন কালামহিম বিল-বাসার: আর আমার আদেশ তো একটিই, চোখের পলকের মতো। আরবিতে মাত্র ছয়টি শব্দ। এর ঠিক আগে এসেছে পরিমাপের কথা। ৫৪:৪৯ আয়াতে আল্লাহ বলেন, ইন্না কুল্লা শাইয়িন খালাকনাহু বিকাদার: নিশ্চয়ই আমি প্রতিটি জিনিস সৃষ্টি করেছি নির্ধারিত পরিমাপে। সেখানে প্রতিটি জিনিসের মাপ ঠিক হলো, আর এখানে বলা হচ্ছে, যা ঠিক করা আছে তা অস্তিত্বে আসে কীভাবে। আয়াত দুটি পাশাপাশি দাঁড়িয়ে আছে, তার পরেই ৫৪:৫১ ফিরে যায় আগের ধ্বংসপ্রাপ্ত জাতিগুলোর কথায়।"
+          },
+          {
+            "en": "Ibn Kathir names the link between the two verses. This verse, he says, is information about the carrying-out of Allah's will in His creation, just as the verse before it gave information about the carrying-out of His decree in them. Decree and will run side by side: what was measured is then commanded, and what is commanded comes to be. The surah has spent its length on peoples who heard warnings and waved them away. Here, in six words, it says what it costs Allah to carry a warning out.",
+            "bn": "দুই আয়াতের যোগসূত্রটা ইবন কাসীর নিজেই বলে দেন। তাঁর ভাষায়, এ আয়াত সৃষ্টির মধ্যে আল্লাহর ইচ্ছা কার্যকর হওয়ার সংবাদ, ঠিক যেমন আগের আয়াত সংবাদ দিয়েছে সৃষ্টির মধ্যে তাঁর তাকদীর কার্যকর হওয়ার। তাকদীর আর ইচ্ছা চলে পাশাপাশি। যা মাপা হয়েছে, তার জন্য আদেশ আসে, আর যার আদেশ আসে, তা ঘটে যায়। সূরাটি দীর্ঘ জায়গা জুড়ে বলেছে এমন সব জাতির কথা, যারা সতর্কবাণী শুনেছিল কিন্তু উড়িয়ে দিয়েছিল। এখানে ছয়টি শব্দে জানিয়ে দেওয়া হলো, কোনো সতর্কবাণী বাস্তবায়ন করতে আল্লাহর কতটুকু লাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Saying, or One Time",
+          "bn": "একটি কথা, নাকি একবার"
+        },
+        "p": [
+          {
+            "en": "The commentators read wahida, one, in two ways, and the two readings sit together rather than against each other. At-Tabari supplies a noun: Our command to a thing, when We command it and will to bring it into being, is but one saying, qawla wahida: Kun, Be, and it is. Al-Muyassar says the same in its own words: one saying, and that saying is Be. As-Sa'di puts it as a condition: when He wills something, He says to it Be, and it is as He willed. On this reading, the one thing is a word.",
+            "bn": "ওয়াহিদা, অর্থাৎ এক, শব্দটি তাফসীরকারেরা দুইভাবে পড়েন। দুটি পাঠ একে অপরের বিরোধী নয়, বরং পাশাপাশি থাকে। তাবারী এখানে একটি বিশেষ্য বসিয়ে দেন। তাঁর ব্যাখ্যায়, কোনো জিনিসকে যখন আমি আদেশ করি এবং তাকে অস্তিত্বে আনতে চাই, তখন আমার আদেশ একটিমাত্র কথা, কাওলা ওয়াহিদা: কুন, হও, আর তা হয়ে যায়। মুয়াসসারও নিজের ভাষায় একই কথা বলে: একটি কথা, আর সে কথা হলো ‘হও’। সা'দী বলেন শর্তের আকারে: তিনি কিছু চাইলে তাকে বলেন ‘হও’, আর তা হয়ে যায় ঠিক যেমন তিনি চেয়েছেন। এ পাঠে ‘এক’ মানে একটি কথা।"
+          },
+          {
+            "en": "Al-Qurtubi supplies a different noun: illa marratan wahidatan, only one time. Ibn Kathir explains it the same way, in the Arabic and in the English abridgement alike: We command a thing only once, with no need to confirm it by a second. On this reading, the one thing is an occasion. The command is not issued, checked on and then issued again, as a person's order so often has to be. It is given once, and the matter is done.",
+            "bn": "কুরতুবী বসান অন্য একটি বিশেষ্য: ইল্লা মাররাতান ওয়াহিদাতান, কেবল একবার। ইবন কাসীরও এভাবেই ব্যাখ্যা করেন, আরবি মূল আর ইংরেজি সংক্ষেপ দুই জায়গাতেই: আমি কোনো জিনিসের আদেশ দিই মাত্র একবার, দ্বিতীয়বার বলে তা পাকা করার দরকার পড়ে না। এ পাঠে ‘এক’ মানে একটি বার। মানুষের হুকুম যেমন দিতে হয়, খোঁজ নিতে হয়, আবার দিতে হয়, এ আদেশ তেমন নয়। একবার দেওয়া হয়, আর কাজ সম্পন্ন হয়ে যায়।"
+          },
+          {
+            "en": "Al-Baghawi holds both. He notes first that wahida refers back to the meaning, not the wording: amr, command, is masculine in form and wahida is not, so the adjective agrees with a noun that is understood. His own gloss supplies it: one time. Then, under qila, it is said, he gives the other: one word, Be, and it is, with no going back over it. The article keeps both readings, a single word and a single occasion, without ranking them.",
+            "bn": "বাগাভী দুটিই রাখেন। প্রথমে তিনি বলেন, ওয়াহিদা শব্দটি ফিরে যায় অর্থের দিকে, শব্দের দিকে নয়। আমর, অর্থাৎ আদেশ, গঠনে পুংলিঙ্গ, আর ওয়াহিদা তা নয়। তাই বিশেষণটি মিলেছে না-বলা একটি বিশেষ্যের সঙ্গে। তাঁর নিজের ব্যাখ্যাই সেটি জানিয়ে দেয়: একবার। এরপর ‘বলা হয়’ কথাটি দিয়ে তিনি অন্য মতটি আনেন: একটি কথা, ‘হও’, আর তা হয়ে যায়, তাতে ফিরে দেখার কিছু নেই। এ লেখাও দুটি পাঠই রাখছে, একটি কথা আর একটি বার, কোনোটিকে অগ্রাধিকার না দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Sent Back",
+          "bn": "কিছুই ফেরত আসে না"
+        },
+        "p": [
+          {
+            "en": "What does one rule out? At-Tabari: la muraja'a fiha wa la muradda, no going back over it and no turning it back. Al-Baghawi's second view repeats the first half, la muraja'a fiha. Ibn Kathir: no need of a confirmation by a second command. As-Sa'di: min ghayr mumana'a wa la su'uba, without anything holding it back and without difficulty. Four phrasings give one picture: the command is not revised, not answered back, not resisted, and costs no effort.",
+            "bn": "‘এক’ বলে কী কী বাদ দেওয়া হলো? তাবারী: লা মুরাজাআতা ফীহা ওয়ালা মুরাদ্দা, তাতে না আছে ফিরে দেখা, না আছে ফিরিয়ে দেওয়া। বাগাভীর দ্বিতীয় মতে প্রথম অংশটি আবার আসে: লা মুরাজাআতা ফীহা। ইবন কাসীর বলেন, দ্বিতীয় আদেশ দিয়ে পাকা করার দরকার নেই। সা'দী বলেন, মিন গাইরি মুমানাআতিন ওয়ালা সুউবা: কোনো বাধা ছাড়া, কোনো কষ্ট ছাড়া। চারটি ভিন্ন বাক্যে একই ছবি। আদেশটি সংশোধন হয় না, তার প্রতিবাদ হয় না, কিছু তাকে ঠেকায় না, আর তাতে কোনো শ্রমও লাগে না।"
+          },
+          {
+            "en": "Set that beside the way a human command works. A person decides, gives an order, follows it up, repeats it, waits on others, and is often refused or misunderstood. The verse leaves out every one of those steps. It does not describe Allah's command as a strong order among other orders. It is of another kind: what is commanded is, in Ibn Kathir's words, present and existing like the glance of the eye, without lagging even the blink of an eye.",
+            "bn": "এবার মানুষের হুকুমের কথা ভাবুন। মানুষ সিদ্ধান্ত নেয়, নির্দেশ দেয়, খোঁজ রাখে, আবার মনে করিয়ে দেয়, অন্যের ওপর নির্ভর করে থাকে। অনেক সময় তার কথা অমান্য হয়, কখনো কেউ ভুল বোঝে। আয়াতটি এর কোনো ধাপই রাখেনি। আল্লাহর আদেশকে এখানে অনেক হুকুমের ভিড়ে একটি জোরালো হুকুম হিসেবে দেখানো হয়নি। এর ধরনই আলাদা। ইবন কাসীরের ভাষায়, যার আদেশ হয় তা চোখের পলকের মতো উপস্থিত ও বিদ্যমান হয়ে যায়, এক পলকও দেরি করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Light, Hasty Look",
+          "bn": "হালকা, ত্বরিত এক দৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "The second half gives the likeness: ka-lamhin bi-l-basar, like a glance with the eye. Al-Qurtubi defines lamh as looking in haste, and gives the usage lamaha al-barqa bi-basarihi, he caught the lightning with his eye. He then quotes the dictionary as-Sihah: lamahahu and almahahu are said when a person sees a thing with a light look, and the noun is lamha; and lamaha al-barqu wa-n-najmu means the lightning or the star flashed. The word holds both the eye's quick look and the brief flash it catches.",
+            "bn": "আয়াতের দ্বিতীয় অংশে উপমা: কালামহিম বিল-বাসার, চোখের পলকের মতো। কুরতুবী লামহ শব্দের অর্থ করেন তাড়াহুড়ো করে তাকানো। উদাহরণ দেন আরবদের কথা থেকে: লামাহাল বারকা বিবাসারিহী, সে চোখে বিদ্যুতের ঝলক ধরে ফেলল। তারপর তিনি আস-সিহাহ অভিধান থেকে উদ্ধৃত করেন। কোনো কিছুকে হালকা দৃষ্টিতে দেখলে বলা হয় লামাহাহু বা আলমাহাহু, আর বিশেষ্যটি হলো লামহা। আবার লামাহাল বারকু ওয়ান-নাজমু মানে বিদ্যুৎ বা তারা ঝলকে উঠল। শব্দটির ভেতরে তাই দুটিই আছে: চোখের দ্রুত চাহনি, আর সেই চাহনিতে ধরা পড়া ক্ষণিকের ঝলক।"
+          },
+          {
+            "en": "The commentators use the likeness to say one thing: no delay. At-Tabari: what We command and say Be to comes into being with the speed of a glance of the eye, la yubti'u wa la yata'akhkharu, it neither lingers nor lags. Al-Muyassar and Ibn Kathir both add la yata'akhkharu tarfata 'ayn, it does not lag even the blink of an eye. Al-Qurtubi presses the comparison further: My decree in My creation is faster than the glance of the eye.",
+            "bn": "এ উপমা দিয়ে তাফসীরকারেরা একটি কথাই বলতে চান: কোনো দেরি নেই। তাবারী বলেন, যাকে আমি আদেশ করি এবং বলি ‘হও’, তা অস্তিত্বে আসে চোখের পলকের গতিতে, লা ইউবতিউ ওয়ালা ইয়াতাআখখারু, না ধীর হয়, না পিছিয়ে যায়। মুয়াসসার আর ইবন কাসীর দুজনেই যোগ করেন, লা ইয়াতাআখখারু তারফাতা আইন, এক পলকও দেরি হয় না। কুরতুবী তুলনাটিকে আরও এগিয়ে নেন: সৃষ্টির মধ্যে আমার ফয়সালা চোখের পলকের চেয়েও দ্রুত।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse turns the glance into a measurement of time, or into an account of how things come to be. They use it as the Arabic uses it, as a way of saying at once. Reading more into it, a speed to be calculated or a mechanism to be described, would make the verse say what it does not say. What it does say is enough: between Allah's willing a thing and its being, as as-Sa'di puts it, there is nothing that holds it back and no difficulty.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই পলককে সময়ের মাপ বানায়নি, কিংবা জিনিস কীভাবে অস্তিত্বে আসে তার বিবরণও বানায়নি। আরবি ভাষা যেভাবে কথাটি ব্যবহার করে, তাঁরাও সেভাবেই নিয়েছেন: সঙ্গে সঙ্গে, এই অর্থে। এর চেয়ে বেশি টেনে বের করা, যেমন হিসাব কষার মতো কোনো গতি বা ব্যাখ্যা করার মতো কোনো প্রক্রিয়া খোঁজা, আয়াতের মুখে এমন কথা বসানো হবে যা আয়াত বলেনি। আয়াত যা বলেছে তা-ই যথেষ্ট। সা'দীর ভাষায়, আল্লাহ কিছু চাওয়া আর তা হয়ে যাওয়ার মাঝে কোনো বাধা নেই, কোনো কষ্টও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All Decree, or the Hour",
+          "bn": "সব ফয়সালা, নাকি কিয়ামত"
+        },
+        "p": [
+          {
+            "en": "Which command is meant? Al-Baghawi relays two reports, both traced to Ibn 'Abbas (RA). In the report of 'Ata', he means: My decree in My creation is faster than the glance of the eye. That takes the command broadly, as everything Allah decides in what He has made. In the report of al-Kalbi, he means: Our command for the coming of the Hour, in its swiftness, is but like the blink of the eye. That takes it narrowly, as the command that brings the Hour.",
+            "bn": "এখানে কোন আদেশের কথা? বাগাভী দুটি বর্ণনা আনেন, দুটিই ইবন আব্বাস (রাঃ)-এর সূত্রে। আতার বর্ণনায় তাঁর ব্যাখ্যা: সৃষ্টির মধ্যে আমার ফয়সালা চোখের পলকের চেয়েও দ্রুত। এ ব্যাখ্যায় আদেশ মানে আল্লাহ তাঁর সৃষ্টিতে যা কিছু ফয়সালা করেন, তার সবই। কালবীর বর্ণনায় তাঁর ব্যাখ্যা: কিয়ামত আনার জন্য আমার আদেশ দ্রুততায় চোখের পলকের মতোই। এ ব্যাখ্যায় আদেশ মানে বিশেষ করে সেই আদেশ, যা কিয়ামত নিয়ে আসবে।"
+          },
+          {
+            "en": "Al-Baghawi does not choose between them, and neither does this article. Al-Qurtubi's own wording matches the first report, and Ibn Kathir's framing, the carrying-out of Allah's will in His creation, is general too; no commentary fetched here argues against the second. Elsewhere the Qur'an uses the same image for the Hour: wa ma amru s-sa'ati illa ka-lamhi l-basari aw huwa aqrab, and the matter of the Hour is but like a glance of the eye, or nearer still (16:77). That verse is cited for its wording only; none of the fetched commentaries on 54:50 brings it in.",
+            "bn": "বাগাভী কোনোটিকে বেছে নেন না, এ লেখাও নেয় না। কুরতুবীর নিজের ভাষা প্রথম বর্ণনার সঙ্গে মেলে। ইবন কাসীরের কাঠামোও ব্যাপক: সৃষ্টির মধ্যে আল্লাহর ইচ্ছা কার্যকর হওয়া। আবার এখানে পড়া কোনো তাফসীর দ্বিতীয় ব্যাখ্যার বিরুদ্ধেও কিছু বলেনি। কুরআনের আরেক জায়গায় একই উপমা এসেছে কিয়ামতের জন্য: ওয়ামা আমরুস সাআতি ইল্লা কালামহিল বাসারি আও হুয়া আকরাব, কিয়ামতের ব্যাপার তো চোখের পলকের মতো, কিংবা তার চেয়েও নিকটে (১৬:৭৭)। আয়াতটি এখানে শুধু তার শব্দের জন্য আনা হলো। ৫৪:৫০ নিয়ে পড়া কোনো তাফসীর একে টেনে আনেনি।"
+          },
+          {
+            "en": "Either way, the verse stands where it does for a reason the surah makes plain. Earlier, 54:46 named the Hour as the appointment of those who denied; that verse has its own article, and its point is not retold here. Whether the command in 54:50 is all of Allah's decree or the Hour in particular, the listeners who thought the threat far off are told something about its carrying-out. The appointment is His to set. When it comes, the command that fulfils it will not need repeating, and it will not lag.",
+            "bn": "যে ব্যাখ্যাই নিন, আয়াতটি যেখানে বসেছে তার কারণ সূরাটিই স্পষ্ট করে দেয়। এর আগে ৫৪:৪৬ কিয়ামতকে অস্বীকারকারীদের নির্ধারিত সময় বলে ঘোষণা করেছে। সে আয়াতের নিজস্ব লেখা আছে, তার কথা এখানে আবার বলা হচ্ছে না। ৫৪:৫০ আয়াতের আদেশ আল্লাহর সব ফয়সালা হোক বা বিশেষ করে কিয়ামত, যারা হুমকিটাকে দূরের ভেবেছিল, তাদের জানিয়ে দেওয়া হলো তা বাস্তবায়নের ধরন কেমন। সময় ঠিক করা তাঁরই কাজ। আর সে সময় এলে যে আদেশ তা পূর্ণ করবে, তাকে দ্বিতীয়বার বলতে হবে না, এক মুহূর্তও দেরি হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kun in Other Surahs",
+          "bn": "অন্য সূরায় ‘কুন’"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, al-Muyassar, as-Sa'di and al-Baghawi's second view all take the one word to be Kun, Be. The Qur'an says this in several other places in its own words. When He decrees a matter, He only says to it Be, and it is: 2:117, 3:47, 19:35 and 40:68. Our only saying to a thing, when We will it, is that We say to it Be, and it is: 16:40. His command, when He wills a thing, is only to say to it Be, and it is: 36:82. Some of these verses have their own articles, and they are pointed to here, not retold.",
+            "bn": "তাবারী, মুয়াসসার, সা'দী আর বাগাভীর দ্বিতীয় মত, সবাই ‘একটি কথা’ বলতে বোঝেন কুন, অর্থাৎ ‘হও’। কুরআন নিজেও আরও কয়েক জায়গায় এ কথা নিজের ভাষায় বলেছে। তিনি যখন কোনো বিষয়ের ফয়সালা করেন, তখন শুধু বলেন ‘হও’, আর তা হয়ে যায়: ২:১১৭, ৩:৪৭, ১৯:৩৫ ও ৪০:৬৮। কোনো কিছু যখন আমি চাই, তখন তাকে শুধু বলি ‘হও’, আর তা হয়ে যায়: ১৬:৪০। তিনি কিছু চাইলে তাঁর কাজ কেবল তাকে বলা ‘হও’, আর তা হয়ে যায়: ৩৬:৮২। এর কয়েকটি আয়াতের নিজস্ব লেখা আছে। এখানে সেগুলোর দিকে শুধু ইঙ্গিত করা হলো, সেখানকার আলোচনা আবার করা হলো না।"
+          },
+          {
+            "en": "Notice which word 36:82 uses: amruhu, His command, the same noun as amruna in this verse. Ibn Kathir closes his short comment with a line of verse, introduced only as something some poets said, and he admires it: idha ma arada Allahu amran fa-innama yaqulu lahu kun, qawlatan, fa-yakunu, when Allah wills a matter, He only says to it Be, one saying, and it is. No poet is named. The line joins the two halves of the reading: one saying, which is at-Tabari's qawla wahida, and the thing's being, which the glance of the eye describes.",
+            "bn": "৩৬:৮২ আয়াতের শব্দটি লক্ষ করুন: আমরুহু, তাঁর আদেশ। এ আয়াতের আমরুনা শব্দের সঙ্গে বিশেষ্যটি একই। ইবন কাসীর তাঁর ছোট ব্যাখ্যাটি শেষ করেন একটি কবিতার চরণ দিয়ে। শুধু বলেন, কোনো কোনো কবি এ কথা বলেছেন, আর কী সুন্দরই না বলেছেন: ইযা মা আরাদাল্লাহু আমরান ফাইন্নামা ইয়াকূলু লাহু কুন, কাওলাতান, ফাইয়াকূনু। আল্লাহ যখন কোনো কিছু চান, তাকে শুধু বলেন ‘হও’, একটিমাত্র কথা, আর তা হয়ে যায়। কবির নাম তিনি দেননি। চরণটি ব্যাখ্যার দুই অংশকে জুড়ে দেয়: একটি কথা, যা তাবারীর কাওলা ওয়াহিদা, আর জিনিসটির হয়ে যাওয়া, যার ছবি আঁকে চোখের পলক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Within Its Sequence",
+          "bn": "ধারাবাহিকতার ভেতরে পড়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's comment does not stop at the end of this verse. Without a break, he moves on to the next: and We have already destroyed your likes, O Quraysh, among the nations of old, who were on the same denial as you. That part of his text belongs to 54:51, and it is pointed to here, not explained. What the run-on does show is the order he heard the words in: a statement of how Allah's command works, followed at once by a reminder of peoples on whom it had already been carried out.",
+            "bn": "তাবারীর ব্যাখ্যা এ আয়াতের শেষে এসে থামে না। কোনো বিরতি ছাড়াই তিনি পরের আয়াতে চলে যান: হে কুরাইশ, তোমাদের মতো অতীতের জাতিগুলোকে আমি আগেই ধ্বংস করেছি, যারা তোমাদের মতোই অস্বীকারে ডুবে ছিল। তাঁর লেখার এ অংশ ৫৪:৫১ আয়াতের। এখানে কেবল সেদিকে ইঙ্গিত করা হলো, ব্যাখ্যা করা হলো না। তবে এই টানা লেখা থেকে একটা জিনিস বোঝা যায়: কোন ক্রমে তিনি কথাগুলো শুনেছেন। আগে আল্লাহর আদেশ কীভাবে কাজ করে তার বর্ণনা, তারপরেই সেই জাতিগুলোর কথা, যাদের ওপর এ আদেশ আগেই কার্যকর হয়েছে।"
+          },
+          {
+            "en": "No commentary fetched for this verse attaches a hadith to it, and none names an occasion of revelation for 54:50 itself. The reports that appear nearby belong to the verse before. Ma'arif al-Qur'an's passage in this slot is about 54:49 and the question of decree, and Ibn Kathir's English abridgement gives its narrations on decree under that verse as well. Those reports concern 54:49 and the debate around it, not this verse, so they are left aside here.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি। ৫৪:৫০ আয়াত নাযিলের কোনো উপলক্ষও কেউ উল্লেখ করেননি। কাছাকাছি যেসব বর্ণনা দেখা যায়, সেগুলো আগের আয়াতের। এখানকার মাআরিফুল কুরআনের আলোচনা ৫৪:৪৯ আয়াত আর তাকদীরের প্রশ্ন নিয়ে। ইবন কাসীরের ইংরেজি সংক্ষেপও তাকদীর বিষয়ক বর্ণনাগুলো এনেছে ওই আয়াতের অধীনে। সেসব বর্ণনা ৫৪:৪৯ আর তাকে ঘিরে চলা আলোচনার, এ আয়াতের নয়। তাই এখানে সেগুলো আনা হলো না।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes the command of Allah, and the verse after it speaks of peoples He destroyed. It describes what the text describes. It gives no one licence to name any living person or community as the next to be struck, and no licence to read a disaster in the news as Allah's verdict on those it falls upon. The swiftness of His command is His; the judgement on any people is His alone. The reader's part is to take the warning for himself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি আল্লাহর আদেশের বর্ণনা দেয়, আর পরের আয়াত বলে সেই জাতিগুলোর কথা, যাদের তিনি ধ্বংস করেছেন। পাঠে যা আছে, আয়াত শুধু তা-ই বর্ণনা করে। আজকের কোনো মানুষ বা কোনো সম্প্রদায়কে পরবর্তী শিকার বলে চিহ্নিত করার অনুমতি এ আয়াত কাউকে দেয় না। খবরে দেখা কোনো দুর্যোগকে তার শিকার মানুষদের ওপর আল্লাহর রায় বলে পড়ারও অনুমতি দেয় না। আদেশের দ্রুততা তাঁর, যেকোনো জাতির বিচারও কেবল তাঁরই। পাঠকের কাজ হলো সতর্কবাণীটা নিজের জন্য গ্রহণ করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering at the First Word",
+          "bn": "প্রথম কথাতেই সাড়া"
+        },
+        "p": [
+          {
+            "en": "What does a reader do with a verse like this? Begin with the wait. Much of what Allah has promised, the answer to a prayer, relief after hardship, the reckoning itself, has not arrived for any of us yet. The verse does not say when it will. It says that when it is commanded, nothing slows it. So the delay we feel is not difficulty on His side, and it is not forgetting. The time belongs to Him, and the verse before it has already said that everything is created by its measure.",
+            "bn": "এমন আয়াত পড়ে পাঠক কী করবেন? শুরু করুন অপেক্ষা দিয়ে। আল্লাহ যা ওয়াদা করেছেন, তার অনেক কিছুই আমাদের কারও কাছে এখনো আসেনি: দোয়ার জবাব, কষ্টের পরে স্বস্তি, এমনকি হিসাবের দিনও। কবে আসবে, আয়াত তা বলে না। বলে শুধু এটুকু: যখন আদেশ হবে, কোনো কিছু তাকে ধীর করবে না। তাই আমরা যে দেরি অনুভব করি, তা তাঁর দিকের কোনো কষ্ট নয়, ভুলে যাওয়াও নয়। সময় তাঁর হাতে। আর আগের আয়াতই জানিয়ে দিয়েছে, সব কিছু সৃষ্টি হয়েছে তার নির্ধারিত পরিমাপে।"
+          },
+          {
+            "en": "Then turn the verse round. Allah's command needs one word and is never sent back. The commands He gives us are often heard many times before we act: the same reminder in the same prayer, the same intention made and remade. This is the reader's reflection, not a commentator's, but it follows from the contrast the commentators draw. What would it look like to answer His command the first time? Turning back to Him, when the moment comes, can be nearly as quick as a glance, if we stop putting it off.",
+            "bn": "এবার আয়াতটিকে নিজের দিকে ঘুরিয়ে দেখুন। আল্লাহর আদেশে একটি কথাই যথেষ্ট, তা কখনো ফেরত আসে না। অথচ তিনি আমাদের যে আদেশ দেন, কাজে নামার আগে তা আমরা বহুবার শুনি। একই নামাযে একই স্মরণ, একই নিয়ত বারবার করা আর ভাঙা। এ ভাবনা পাঠকের নিজের, কোনো তাফসীরকারের নয়। তবে তাঁরা যে তুলনা দেখিয়েছেন, সেখান থেকেই এটি আসে। প্রথমবার শুনেই যদি তাঁর আদেশে সাড়া দিতাম, কেমন হতো? মুহূর্তটা এলে তাঁর দিকে ফিরে যাওয়া প্রায় এক পলকের মতোই দ্রুত হতে পারে, যদি আমরা বারবার পিছিয়ে না দিই।"
+          }
+        ]
+      }
+    ]
+  },
   "54:54": {
     "sections": [
       {
