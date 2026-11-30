@@ -218,6 +218,8 @@ const RESOURCES_DATA = [
       en: 'Abrahamic history & archaeology of seerah sites', bn: 'সীরাহর স্থানসমূহের ইতিহাস ও প্রত্নতত্ত্ব বিশ্বকোষ'},
   ] },
   { id: 'memorization', emoji: '🧠', titleKey: 'resources_cat_memorization', items: [
+    { name: 'Quran Hifz (Android)', url: 'https://quran-hifz-bd.web.app', emoji: '📲',
+      en: 'Our free Android app: record a surah from memory, then mark wrong or forgotten ayahs', bn: 'আমাদের ফ্রি অ্যান্ড্রয়েড অ্যাপ: মুখস্থ সূরা রেকর্ড করে ভুল ও ভুলে যাওয়া আয়াত চিহ্নিত করুন'},
     { name: 'Hafiz Quran', url: 'https://hafiz-quran.com', emoji: '🧠',
       en: 'Free ad-free hifz tool using FSRS spaced repetition', bn: 'FSRS স্পেসড রিপিটিশনে বিনামূল্যের হিফজ টুল'},
     { name: 'Retain Quran', url: 'https://retainquranapp.com', emoji: '🔁',

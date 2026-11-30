@@ -84,6 +84,7 @@ class RecordMemorize {
         <div id="rc-recorder" class="text-center mb-4" role="status" aria-live="polite"></div>
         <div id="rc-board" class="bg-white dark:bg-gray-800 rounded-2xl shadow p-4 min-h-[140px]"></div>
         <p class="text-xs text-gray-400 dark:text-gray-500 text-center mt-3">🔒 ${this.tt('rec_privacy')}</p>
+        <p class="text-sm text-center mt-3"><a href="https://quran-hifz-bd.web.app" target="_blank" rel="noopener noreferrer" class="text-primary font-medium hover:underline">📲 ${lang === 'bn' ? 'পুরো সূরা রেকর্ড করে হিফজ পরীক্ষা করুন — Quran Hifz অ্যান্ড্রয়েড অ্যাপ' : 'Test a whole surah on your phone — Quran Hifz Android app'}</a></p>
       </div>`;
     this.renderRecorder();
     this.load();
