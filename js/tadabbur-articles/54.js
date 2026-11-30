@@ -759,6 +759,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "54:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words Afloat",
+          "bn": "ভেসে চলা ছয় শব্দ"
+        },
+        "p": [
+          {
+            "en": "Tajri bi-a'yunina jaza'an li-man kana kufira: it runs under Our eyes, a recompense for him who had been denied. Six Arabic words carry on from 54:13, wa-hamalnahu 'ala dhati alwahin wa-dusur, and We carried him on a thing of planks and dusur. What the planks and the dusur were belongs to 54:13 itself. The verb tajri, it runs or sails, has the vessel as its subject, and at-Tabari spells that out: the ship in which We carried Nuh.",
+            "bn": "তাজরী বিআ'য়ুনিনা জাযাআন লিমান কানা কুফিরা: তা চলছিল আমার চোখের সামনে, সেই ব্যক্তির প্রতিদান হিসেবে যাঁকে অস্বীকার করা হয়েছিল। আরবিতে মাত্র ছয়টি শব্দ, যা ৫৪:১৩-এর কথাটাকে এগিয়ে নেয়: আর আমি তাঁকে বহন করলাম তক্তা আর দুসুরের তৈরি এক বাহনে। তক্তা আর দুসুর আসলে কী, সে আলোচনা ৫৪:১৩-এর নিজস্ব। তাজরী মানে চলে বা ভেসে যায়, আর এর কর্তা নৌযানটি। তাবারী কথাটা খুলে বলেন: সেই নৌকা, যাতে আমি নূহকে বহন করেছিলাম।"
+          },
+          {
+            "en": "As-Sa'di widens who is aboard: it runs carrying Nuh, those who believed with him, and the kinds of creatures He had him carry. The water it sails on was described in 54:11 and 54:12, the gates of the sky opened and the earth made into springs, and the article on 54:12 discusses how those two waters met; this article does not retell it. After this verse, 54:15 says it was left as a sign and 54:16 asks how Allah's punishment and warnings were. Both are only pointed to here.",
+            "bn": "সা'দী নৌকার আরোহীদের তালিকা আরেকটু বড় করেন। তাঁর ভাষায় নৌকাটি বয়ে নিয়ে চলছিল নূহকে, তাঁর সঙ্গে যাঁরা ঈমান এনেছিলেন তাঁদেরকে, আর নানা জাতের সেই প্রাণীদের, যেগুলো আল্লাহ তাঁকে তুলে নিতে বলেছিলেন। যে পানির উপর দিয়ে নৌকাটি চলছিল, তার কথা আছে ৫৪:১১ ও ৫৪:১২ আয়াতে। আকাশের দরজা খুলে গিয়েছিল, জমিন হয়ে গিয়েছিল ঝর্ণা। দুই পানির সেই মিলন নিয়ে ৫৪:১২-এর প্রবন্ধে আলোচনা আছে, এখানে আর তা বলা হবে না। এর পরে ৫৪:১৫ বলে, একে নিদর্শন হিসেবে রেখে দেওয়া হয়েছে, আর ৫৪:১৬ প্রশ্ন করে, কেমন ছিল আল্লাহর শাস্তি ও সতর্কবাণী। এ দুটির দিকে এখানে শুধু ইঙ্গিত করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In Sight, by Command",
+          "bn": "নজরের ভেতর, হুকুমমতো"
+        },
+        "p": [
+          {
+            "en": "Bi-a'yunina is literally with or by Our eyes, and the commentators explain it in plain words. At-Tabari says Allah, exalted be His praise, is telling us that the ship runs bi-mar'an minna wa-manzar, within Our sight and Our view. Al-Baghawi opens with the same gloss, bi-mar'an minna, and so does al-Qurtubi before he lists other views. Al-Muyassar, which treats 54:13 and 54:14 together, says the ship ran within Our sight and keeping while the deniers were drowned.",
+            "bn": "বিআ'য়ুনিনা শব্দের আক্ষরিক মানে আমার চোখ দিয়ে বা আমার চোখের সঙ্গে। তাফসীরকারেরা এর ব্যাখ্যা দেন সহজ কথায়। তাবারী বলেন, আল্লাহ জানাচ্ছেন যে নৌকাটি চলছিল বিমার'আন মিন্না ওয়া মানযার, অর্থাৎ আমার দৃষ্টির ভেতরে, আমার চোখের সামনে। বাগাভীও শুরু করেন একই ব্যাখ্যা দিয়ে, বিমার'আন মিন্না। কুরতুবীও প্রথমে এ কথাই বলেন, তারপর অন্য মতগুলো তুলে ধরেন। মুয়াসসার ৫৪:১৩ ও ৫৪:১৪ একসঙ্গে ব্যাখ্যা করে। সেখানে বলা হয়েছে, নৌকাটি চলছিল আমার দৃষ্টি আর হেফাজতের ভেতরে, আর মিথ্যাবাদীদের ডুবিয়ে দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "A second gloss is command. At-Tabari reports it from Sufyan through a chain, Ibn Humayd from Mihran from Sufyan, who said of tajri bi-a'yunina: bi-amrina, by Our command. Al-Baghawi names Sufyan for the same, and al-Qurtubi lists by Our command without naming anyone. Ibn Kathir gathers command, sight and care into a single line: by Our command, within Our sight, and under Our keeping and protection, hifzina wa-kila'atina. The English abridgement of Ibn Kathir keeps the same three.",
+            "bn": "দ্বিতীয় ব্যাখ্যা হলো হুকুম। তাবারী এটি সুফিয়ান থেকে সনদসহ বর্ণনা করেন: ইবন হুমায়দ, মিহরান থেকে, তিনি সুফিয়ান থেকে। সুফিয়ান তাজরী বিআ'য়ুনিনা সম্পর্কে বলেছেন: বিআমরিনা, আমার হুকুমে। বাগাভীও এ মতের জন্য সুফিয়ানের নাম নেন। কুরতুবী 'আমার হুকুমে' ব্যাখ্যাটি আনেন কারও নাম না করে। ইবন কাসীর হুকুম, দৃষ্টি আর যত্ন তিনটিকে এক বাক্যে বাঁধেন: আমার হুকুমে, আমার চোখের সামনে, আমার হেফাজত ও তত্ত্বাবধানে, হিফযিনা ওয়া কিলাআতিনা। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও এই তিনটিই আছে।"
+          },
+          {
+            "en": "Read side by side, these glosses each draw out something the phrase holds: the ark was not drifting unseen, it moved as it had been commanded, and it was guarded on the way. The same phrase is spoken to Nuh (AS) while he builds the ark, in 11:37, and the article on that verse sets out the commentators' glosses there. Al-Qurtubi himself notes, at the gloss of keeping, that the matter was already treated in Surat Hud.",
+            "bn": "ব্যাখ্যাগুলো পাশাপাশি রাখলে দেখা যায়, প্রতিটি বাক্যাংশের ভেতরের একেকটি দিক সামনে আনে। নৌকাটি অদেখা অবস্থায় ভেসে বেড়াচ্ছিল না। হুকুম অনুযায়ী চলছিল, আর পথে পথে তাকে আগলে রাখা হচ্ছিল। নূহ (আঃ) যখন নৌকা বানাচ্ছিলেন, তখনও ১১:৩৭ আয়াতে তাঁকে এই একই বাক্যাংশে সম্বোধন করা হয়েছে। সেখানে তাফসীরকারদের ব্যাখ্যাগুলো ওই আয়াতের প্রবন্ধে সাজানো আছে। কুরতুবী নিজেও হেফাজতের ব্যাখ্যাটি দিতে গিয়ে বলেন, বিষয়টি সূরা হূদে আগেই আলোচিত হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Phrase Said at Parting",
+          "bn": "বিদায়বেলার এক বাক্য"
+        },
+        "p": [
+          {
+            "en": "The third gloss is keeping. Al-Baghawi reports Muqatil ibn Hayyan: bi-hifzina, by Our keeping, and adds that from this comes what people say to someone setting out: 'aynu llahi 'alayk, the eye of Allah be upon you. Al-Qurtubi gives the same gloss, by keeping and protection from Us, and explains the farewell phrase as meaning His keeping and protection. So the commentators heard in the verse an expression people already used when they let someone go on a journey.",
+            "bn": "তৃতীয় ব্যাখ্যা হলো হেফাজত। বাগাভী মুকাতিল ইবন হাইয়ান থেকে বর্ণনা করেন: বিহিফযিনা, আমার হেফাজতে। সঙ্গে যোগ করেন, এখান থেকেই এসেছে বিদায় নেওয়া মানুষকে বলা সেই কথা: 'আয়নুল্লাহি 'আলাইক, তোমার উপর আল্লাহর চোখ থাকুক। কুরতুবীও একই ব্যাখ্যা দেন, আমার পক্ষ থেকে হেফাজত ও তত্ত্বাবধান। বিদায়ের ওই কথার মানেও তিনি বলেন আল্লাহর হেফাজত ও তত্ত্বাবধান। অর্থাৎ মানুষ কাউকে সফরে বিদায় দেওয়ার সময় যে কথা আগে থেকেই বলত, তাফসীরকারেরা আয়াতের মধ্যে সেই কথাটিই শুনতে পেয়েছেন।"
+          },
+          {
+            "en": "As-Sa'di dwells longest on the care. The ark ran with Nuh and those with him under ri'aya, watchful care, from Allah, with His keeping of it from drowning, His regard and His protection, and he closes the clause: He is the best of keepers and guardians. His gloss joins seeing to keeping, so that the eyes of the phrase describe a vessel held above the drowning that, in his next sentence, overtook everyone else.",
+            "bn": "যত্নের দিকটায় সবচেয়ে বেশি সময় দেন সা'দী। তাঁর ভাষায়, নূহ ও তাঁর সঙ্গীদের নিয়ে নৌকাটি চলছিল আল্লাহর রি'আয়ার ভেতরে, মানে সজাগ দেখভালের ভেতরে। আল্লাহ তাকে ডুবে যাওয়া থেকে রক্ষা করছিলেন, তার দিকে নজর রাখছিলেন, তাকে আগলে রাখছিলেন। বাক্যটা তিনি শেষ করেন এভাবে: আর তিনিই উত্তম রক্ষাকারী, উত্তম কর্মবিধায়ক। তাঁর ব্যাখ্যায় দেখা আর রক্ষা করা এক হয়ে যায়। বাক্যাংশের চোখগুলো তখন এমন এক নৌকার ছবি আঁকে, যাকে সেই ডুবে যাওয়ার উপরে ভাসিয়ে রাখা হয়েছিল, যা তাঁর পরের বাক্যের ভাষায় আর সবাইকে গ্রাস করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Springs, Angels, Revelation",
+          "bn": "ঝর্ণা, ফেরেশতা আর ওহি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi goes further, listing views he introduces only with it was said. One is bi-wahyina, by Our revelation. Another reads a'yun not as eyes but as springs: the ark ran by the springs gushing from the earth. The noun is 'ayn, and its other plural, 'uyun, named the earth's springs in 54:12. A third takes the eyes as those of Our allies among the angels charged with guarding the ark, and he reasons that everything Allah created may be attributed to Him.",
+            "bn": "কুরতুবী আরও এগিয়ে যান। কিছু মত তিনি আনেন শুধু 'বলা হয়েছে' বলে। একটি হলো বিওয়াহয়িনা, আমার ওহি অনুযায়ী। আরেকটি মতে আ'য়ুন এখানে চোখ নয়, ঝর্ণা: নৌকাটি চলছিল জমিন থেকে উথলে ওঠা ঝর্ণাগুলোর পানিতে। শব্দটির একবচন 'আয়ন, আর এর অন্য বহুবচন 'উয়ূন দিয়েই ৫৪:১২ আয়াতে জমিনের ঝর্ণার কথা বলা হয়েছে। তৃতীয় মতে চোখগুলো আমার সেই বন্ধু ফেরেশতাদের, যাঁদের নৌকা পাহারার দায়িত্ব দেওয়া হয়েছিল। কুরতুবী এর পক্ষে যুক্তি দেন: আল্লাহর সৃষ্ট সবকিছুকেই তাঁর দিকে সম্বন্ধিত করা যায়।"
+          },
+          {
+            "en": "A last view in his list reads the phrase as it runs with Our allies, bi-awliya'ina. Al-Qurtubi supports it with a report he calls a khabar, on the topic of visiting the sick, and he gives it no chain, no collector and no grading. It could not be confirmed in a canonical collection for this article, so it is only mentioned here: it is not quoted, and nothing is built on it.",
+            "bn": "তাঁর তালিকার শেষ মতটি বাক্যাংশটিকে পড়ে এভাবে: নৌকা চলছিল আমার বন্ধুদের নিয়ে, বিআওলিয়াইনা। কুরতুবী এর সমর্থনে একটি বর্ণনা আনেন, যাকে তিনি খবর বলেন। বিষয় অসুস্থকে দেখতে যাওয়া। কিন্তু তিনি এর কোনো সনদ দেন না, কোন সংকলক এনেছেন তা বলেন না, মানও উল্লেখ করেন না। এ প্রবন্ধের জন্য কোনো প্রামাণ্য হাদীস সংকলনে বর্ণনাটি নিশ্চিত করা যায়নি। তাই এখানে শুধু এর উল্লেখটুকু থাকল। এর ভাষা উদ্ধৃত করা হয়নি, আর এর উপর কোনো কথাও দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "Al-Muyassar adds a statement of creed: in this verse is the affirmation of the attribute of the two eyes for Allah, glorified and exalted is He, as befits Him. That is its authors' sentence. It stands beside the glosses gathered above, which explain the phrase by sight, command, keeping, revelation, springs or angels. Each is reported here as its author wrote it, and this article settles nothing between them. The article on 11:37 records al-Qurtubi's fuller remarks on the plural eyes.",
+            "bn": "মুয়াসসার এখানে আকীদার একটি কথা যোগ করে: এ আয়াতে আল্লাহ সুবহানাহু ওয়া তা'আলার জন্য দুই চোখের সিফাত সাব্যস্ত হয়, যেভাবে তাঁর শানের উপযুক্ত। কথাটি মুয়াসসারের রচয়িতাদের। এর পাশেই রয়েছে উপরের ব্যাখ্যাগুলো, যেগুলো বাক্যাংশটিকে বুঝিয়েছে দৃষ্টি, হুকুম, হেফাজত, ওহি, ঝর্ণা বা ফেরেশতা দিয়ে। প্রতিটি মত এখানে তার প্রবক্তার ভাষাতেই রাখা হলো, এ প্রবন্ধ এগুলোর মধ্যে কোনো মীমাংসা করে না। বহুবচন 'চোখ' নিয়ে কুরতুবীর বিস্তারিত কথা আছে ১১:৩৭-এর প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kufira, a Verb in the Passive",
+          "bn": "কুফিরা: কর্মবাচ্যের ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "The second half turns on a passive verb. Jaza'an li-man kana kufira: a recompense for the one who had been kufira, disbelieved in, rejected, denied. The verse does not name him, and the commentators differ over who he is. The first answer is Nuh (AS). Al-Qurtubi: We made that a reward and recompense for Nuh for his patience under his people's harm, since he is al-makfur bihi, the one disbelieved in. The lam of li-man, he adds, gives the purpose.",
+            "bn": "আয়াতের দ্বিতীয় অর্ধেক ঘোরে একটি কর্মবাচ্যের ক্রিয়াকে ঘিরে। জাযাআন লিমান কানা কুফিরা: প্রতিদান তাঁর জন্য, যাঁকে কুফর করা হয়েছিল, মানে অবিশ্বাস, প্রত্যাখ্যান আর অস্বীকার করা হয়েছিল। আয়াত তাঁর নাম বলে না, আর তিনি কে, তা নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। প্রথম জবাব: নূহ (আঃ)। কুরতুবী বলেন, কওমের দেওয়া কষ্টে নূহ যে সবর করেছিলেন, তার পুরস্কার ও প্রতিদান হিসেবেই আমি এটা করেছি। কারণ তিনিই আল-মাকফূর বিহী, যাঁকে অবিশ্বাস করা হয়েছিল। কুরতুবী আরও বলেন, লিমান-এর লাম এখানে উদ্দেশ্য বোঝায়।"
+          },
+          {
+            "en": "Al-Baghawi reports the same from Muqatil ibn Hayyan: what We did to him and to them, saving Nuh and drowning his people, was a reward for the one who had been disbelieved in and whose command was denied, and that is Nuh (AS). As-Sa'di gives it as his first reading. We did for Nuh what We did, rescuing him from the drowning that took all, as recompense for him, since his people called him a liar and disbelieved in him, and he was patient in calling them and kept to Allah's command.",
+            "bn": "বাগাভী মুকাতিল ইবন হাইয়ান থেকে একই কথা বর্ণনা করেন। তাঁর সঙ্গে আর তাদের সঙ্গে যা করা হয়েছে, অর্থাৎ নূহকে বাঁচানো আর তাঁর কওমকে ডুবিয়ে দেওয়া, তা ছিল সেই ব্যক্তির পুরস্কার, যাঁকে অবিশ্বাস করা হয়েছিল এবং যাঁর কথা অস্বীকার করা হয়েছিল। তিনি নূহ (আঃ)। সা'দীর প্রথম ব্যাখ্যাও এটাই। সবকিছু গ্রাস করা প্লাবন থেকে নূহকে আমি রক্ষা করেছি তাঁর প্রতিদান হিসেবে। কারণ তাঁর কওম তাঁকে মিথ্যাবাদী বলেছিল, তাঁকে অবিশ্বাস করেছিল, আর তিনি সবর করে তাদের দাওয়াত দিয়ে গিয়েছিলেন, আল্লাহর হুকুমে অটল ছিলেন।"
+          },
+          {
+            "en": "No one turned him back from it, as-Sa'di says, and he cites 11:48, where Nuh is told to go down with peace from Us and blessings upon him and upon nations from those with him. Ibn Kathir joins both sides of the event in a single line: a recompense for them for their disbelief in Allah, and intisar, help and vindication, for Nuh (AS). On this first reading the verse ends on the man his people dismissed as mad in 54:9, who called himself overpowered in 54:10.",
+            "bn": "সা'দী বলেন, কেউ তাঁকে সে পথ থেকে ফেরাতে পারেনি। এরপর তিনি ১১:৪৮ উদ্ধৃত করেন, যেখানে নূহকে বলা হয়েছে: আমার পক্ষ থেকে শান্তি আর বরকত নিয়ে নেমে যাও, তোমার উপর আর তোমার সঙ্গীদের থেকে আসা জাতিগুলোর উপর। ইবন কাসীর ঘটনার দুই দিককে এক বাক্যে বাঁধেন: আল্লাহর প্রতি কুফরের কারণে তাদের প্রতিফল, আর নূহ (আঃ)-এর পক্ষে ইনতিসার, মানে সাহায্য ও তাঁর পক্ষে প্রতিশোধ। এই প্রথম পাঠে আয়াতটি শেষ হয় সেই মানুষটির উপর, যাঁকে তাঁর কওম ৫৪:৯ আয়াতে পাগল বলে উড়িয়ে দিয়েছিল, আর যিনি ৫৪:১০ আয়াতে নিজেকে পরাস্ত বলেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Whose Divinity They Denied",
+          "bn": "যাঁর উলূহিয়াত তারা অস্বীকার করেছিল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens this clause by saying that the people of interpretation differed. Some said: We did that as a reward for the one who had been disbelieved in, meaning disbelief in Allah. He brings this from Mujahid through Ibn Abi Najih by two chains, in two wordings: kafara bi-llah, disbelief in Allah, and li-man kana kufira fihi, for the one disbelieved in it. Al-Qurtubi lists the same as a separate view: man refers to Allah, and the recompense means punishment for their disbelief in Him.",
+            "bn": "এই অংশের শুরুতেই তাবারী বলেন, ব্যাখ্যাকারদের মধ্যে মতভেদ হয়েছে। কেউ কেউ বলেছেন: যাঁকে অবিশ্বাস করা হয়েছিল, তাঁর পুরস্কার হিসেবে আমি এটা করেছি, অর্থাৎ আল্লাহর প্রতি কুফর। এ মত তিনি মুজাহিদ থেকে আনেন ইবন আবী নাজীহের মাধ্যমে, দুটি সনদে, দুই রকম শব্দে। একটিতে আছে কাফারা বিল্লাহ, আল্লাহর প্রতি কুফর। অন্যটিতে লিমান কানা কুফিরা ফীহি, যাঁর ব্যাপারে কুফর করা হয়েছিল তাঁর জন্য। কুরতুবীও এটিকে আলাদা মত হিসেবে উল্লেখ করেন: মান বলতে এখানে আল্লাহকে বোঝানো হয়েছে, আর প্রতিদানের মানে শাস্তি, তাঁর প্রতি তাদের কুফরের সাজা।"
+          },
+          {
+            "en": "This is the view at-Tabari himself prefers, and he gives his reason. Kufr means juhud, denial, and what the people of Nuh denied was Allah's divinity and oneness, as when they said among themselves, do not leave your gods, in 71:23. So the meaning runs: We opened the gates of the sky and made the earth into springs, drowned the people of Nuh and saved Nuh, as a punishment from Allah and a reward for Him who was denied. On this reading, he says, they were punished for Allah and for their disbelief in Him.",
+            "bn": "তাবারী নিজে এই মতটিকেই প্রাধান্য দেন, আর কারণও বলেন। কুফর মানে জুহূদ, অস্বীকার। নূহের কওম যা অস্বীকার করেছিল, তা আল্লাহর উলূহিয়াত আর একত্ব। ৭১:২৩ আয়াতে তারা একে অন্যকে বলেছিল: তোমাদের উপাস্যদের ছেড়ো না। তাহলে অর্থ দাঁড়ায় এমন: আমি আকাশের দরজা খুলে দিলাম, জমিনকে ঝর্ণা বানিয়ে দিলাম, নূহের কওমকে ডুবিয়ে দিলাম আর নূহকে বাঁচালাম। এটা ছিল আল্লাহর পক্ষ থেকে শাস্তি, আর যাঁকে অস্বীকার করা হয়েছিল তাঁর প্রতিদান। তাবারী বলেন, এই ব্যাখ্যায় তাদের সাজা হয়েছে আল্লাহর জন্য, তাঁর প্রতি তাদের কুফরের কারণে।"
+          },
+          {
+            "en": "At-Tabari does not shut out the first reading. If someone took the verse to mean Nuh and those who believed with him, he writes, that would be a valid approach: We did that as recompense for Nuh and those with him in the ark, as if to say, We drowned them for Nuh, and for what they did to Nuh in disbelieving him. So the scholar who prefers one reading records the other as sound, and this article leaves the two where he leaves them.",
+            "bn": "প্রথম ব্যাখ্যার পথ তাবারী বন্ধ করে দেন না। তিনি লেখেন, কেউ যদি ধরে নেয় যে এখানে নূহ ও তাঁর সঙ্গী মুমিনদের বোঝানো হয়েছে, সেটাও একটা গ্রহণযোগ্য মত। তখন অর্থ হবে: নূহ আর নৌকায় তাঁর সঙ্গে যাঁরা ছিলেন, তাঁদের প্রতিদান হিসেবে আমি এটা করেছি। যেন বলা হচ্ছে, নূহের জন্য আমি তাদের ডুবিয়েছি, আর নূহকে অবিশ্বাস করে তারা তাঁর সঙ্গে যা করেছিল, তার জন্য। যিনি একটি মত বেছে নেন, তিনিই অন্যটিকে বৈধ বলে লিখে রাখেন। এ প্রবন্ধও দুটিকে সেখানেই রেখে দেয়, যেখানে তিনি রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Favours Denied, and Kafara",
+          "bn": "অস্বীকৃত নিয়ামত, আর কাফারা পাঠ"
+        },
+        "p": [
+          {
+            "en": "A third view changes what man refers to. At-Tabari files it under those who turn man, who, into ma, what: a recompense for what had been denied of Allah's gifts and favours among the drowned people of Nuh. For it he brings Ibn Zayd, through Ibn Wahb: whoever denied the favours of Allah, His gifts and bounties, His messengers and His books, that is a recompense for him. Al-Baghawi gives the man-as-ma reading without naming Ibn Zayd, and adds another: a recompense for what was done to Nuh and his companions.",
+            "bn": "তৃতীয় মতে বদলে যায় মান শব্দটি কাকে বোঝায়। তাবারী এটি রাখেন তাঁদের মতের মধ্যে, যাঁরা মান (যে) শব্দকে মা (যা) অর্থে নেন। তখন অর্থ হয়: ডুবে যাওয়া নূহের কওমের কাছে আল্লাহর যে দান ও নিয়ামত ছিল, যা তারা অস্বীকার করেছিল, তার প্রতিফল। এর পক্ষে তিনি ইবন ওয়াহবের মাধ্যমে ইবন যায়দের কথা আনেন: যে আল্লাহর নিয়ামত, তাঁর দান ও অনুগ্রহ, তাঁর রাসূল ও কিতাবসমূহ অস্বীকার করেছে, এটা তারই প্রতিফল। বাগাভী মান-কে মা অর্থে নেওয়ার মতটি আনেন ইবন যায়দের নাম না করে। সঙ্গে আরেকটি সম্ভাবনা যোগ করেন: নূহ ও তাঁর সঙ্গীদের সঙ্গে যা করা হয়েছিল, তার প্রতিফল।"
+          },
+          {
+            "en": "The last position is a different reading of the word itself. Al-Qurtubi reports that Yazid ibn Ruman, Qatada, Mujahid and Humayd read kafara, with kaf and fa' voweled with a, in the active: the drowning was a recompense and punishment for whoever disbelieved in Allah. Al-Baghawi names Mujahid for this reading and glosses it as a recompense for whoever disbelieved in Allah and denied His messenger. As-Sa'di's second reading, that the people of Nuh were destroyed and disgraced as recompense for their disbelief and obstinacy, he says fits the reading kafara.",
+            "bn": "শেষ মতটি শব্দটিরই ভিন্ন এক পাঠ। কুরতুবী জানান, ইয়াযীদ ইবন রূমান, কাতাদা, মুজাহিদ ও হুমায়দ পড়েছেন কাফারা, কাফ ও ফা-তে যবর দিয়ে, কর্তৃবাচ্যে। তখন অর্থ: ডুবে যাওয়াটা ছিল প্রতিফল ও শাস্তি তাদের জন্য, যারা আল্লাহর প্রতি কুফর করেছে। বাগাভী এ পাঠের জন্য মুজাহিদের নাম নেন। তাঁর ব্যাখ্যায় এটা তার প্রতিফল, যে আল্লাহর প্রতি কুফর করেছে আর তাঁর রাসূলকে মিথ্যা বলেছে। সা'দীর দ্বিতীয় ব্যাখ্যা হলো, নূহের কওমকে ধ্বংস ও লাঞ্ছিত করা হয়েছে তাদের কুফর আর হঠকারিতার প্রতিফল হিসেবে। তিনি বলেন, এ ব্যাখ্যা কাফারা পাঠের সঙ্গেই মেলে।"
+          },
+          {
+            "en": "So one short phrase holds several answers to a single question: is the recompense a reward for Nuh, a punishment for Allah's sake, a return for denied favours, or the penalty of those who disbelieved? The sources name their sides, and this article names them too and settles none. None of the tafsir texts fetched for this verse attaches a sound hadith to it, and the article therefore cites none.",
+            "bn": "তাহলে ছোট্ট একটি বাক্যাংশে একটিমাত্র প্রশ্নের কয়েকটি জবাব জমা হয়েছে। প্রতিদানটি কি নূহের পুরস্কার, নাকি আল্লাহর জন্য দেওয়া শাস্তি? অস্বীকৃত নিয়ামতের প্রতিফল, নাকি কুফরকারীদের সাজা? উৎসগুলো প্রত্যেক পক্ষের নাম বলে দিয়েছে। এ প্রবন্ধও সেই নামগুলো উল্লেখ করল, কোনোটির পক্ষে রায় দিল না। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। তাই এ প্রবন্ধেও কোনো হাদীস উদ্ধৃত হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rejected, Yet Kept in View",
+          "bn": "প্রত্যাখ্যাত, তবু নজরে রাখা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the Qur'an reports of the people of Nuh (AS), a past people who denied their prophet and were drowned, and it licenses nothing against any living person or community. It gives no one the right to call any group today the people of Nuh, or to read a flood that strikes others as their recompense. The recompense here is Allah's, named by Him, for a people whose account He has closed.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নূহ (আঃ)-এর কওম সম্পর্কে কুরআনের বর্ণনা দেয়। তারা অতীতের এক জাতি, যারা নিজেদের নবীকে অস্বীকার করেছিল এবং ডুবে গিয়েছিল। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো দলকে নূহের কওম বলার অধিকার এ আয়াত কাউকে দেয় না। অন্যদের উপর নেমে আসা বন্যাকে তাদের প্রতিফল বলে পড়ার অধিকারও দেয় না। এখানে প্রতিফল আল্লাহর, তিনি নিজেই তার নাম দিয়েছেন, এমন এক জাতির ব্যাপারে, যাদের হিসাব তিনি বন্ধ করে দিয়েছেন।"
+          },
+          {
+            "en": "What the verse leaves the reader is narrower and nearer. Nuh (AS) had been called mad and rebuffed in 54:9, and had told his Lord in 54:10 that he was overpowered. Every gloss of bi-a'yunina, whether sight, command or keeping, says that the one his people dismissed was not unseen. Whoever is rejected for keeping to what Allah commands can take the verse as a reason to keep going: the ark ran, and it was watched the whole way.",
+            "bn": "পাঠকের জন্য আয়াতটি যা রেখে যায়, তা আরও কাছের, আরও নির্দিষ্ট। ৫৪:৯ আয়াতে নূহ (আঃ)-কে পাগল বলা হয়েছিল, ধমক দিয়ে তাড়ানো হয়েছিল। ৫৪:১০ আয়াতে তিনি রবকে বলেছিলেন, আমি পরাস্ত। বিআ'য়ুনিনার প্রতিটি ব্যাখ্যা, দৃষ্টি হোক, হুকুম হোক বা হেফাজত, একই কথা বলে: যাঁকে তাঁর কওম উড়িয়ে দিয়েছিল, তিনি অদেখা ছিলেন না। আল্লাহর হুকুমে অটল থাকার কারণে যাকে প্রত্যাখ্যান সইতে হয়, সে এ আয়াত থেকে এগিয়ে চলার সাহস নিতে পারে। নৌকাটি চলেছিল, আর পুরো পথ জুড়ে তার উপর নজর ছিল।"
+          },
+          {
+            "en": "The commentators also heard in the verse the words people say at a parting, the eye of Allah be upon you. Said with attention, that phrase is more than a habit of speech. It entrusts whoever leaves to the same keeping that carried the ark over the water. When you send someone off, or set out yourself on a road you did not choose, the verse gives that farewell its weight.",
+            "bn": "তাফসীরকারেরা আয়াতে বিদায়বেলার সেই কথাটিও শুনতে পেয়েছেন: তোমার উপর আল্লাহর চোখ থাকুক। মন দিয়ে বললে কথাটা আর নিছক মুখের অভ্যাস থাকে না। যে চলে যাচ্ছে, তাকে সঁপে দেওয়া হয় সেই হেফাজতের হাতে, যা পানির উপর দিয়ে নৌকাটিকে বয়ে নিয়েছিল। কাউকে বিদায় দেওয়ার সময়, কিংবা নিজে এমন পথে রওনা হওয়ার সময়, যা আপনি বেছে নেননি, এ আয়াত ওই বিদায়ী কথাটিকে তার পূর্ণ ওজন ফিরিয়ে দেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "54:17": {
     "sections": [
       {

@@ -38811,6 +38811,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The warnings you already know are enough to hold you back; let one of them stop you from a wrong before you go looking for more.",
     "lessonBn": "যে সতর্কবাণী আপনার জানা আছে, আপনাকে থামানোর জন্য তা-ই যথেষ্ট। আরও খোঁজার আগে তার একটিকে অন্তত কোনো অন্যায় থেকে আপনাকে থামাতে দিন।"
+  },
+  "54:14": {
+    "reflectionEn": "A man his people called mad, who told his Lord he was overpowered, is now carried on a vessel of planks across water that has swallowed everything else. The verse does not describe the waves. It says only that the ark ran under Our eyes, watched and kept, and that this was a recompense for the one who had been denied. He had no harbour in sight, only a command he had kept to. When I am outnumbered and dismissed, do I believe I am still seen? And when my patience in doing right earns me nothing but rejection, can I trust that rejection is not the last word written about me?",
+    "reflectionBn": "যাঁকে তাঁর জাতি পাগল বলেছিল, যিনি রবের কাছে বলেছিলেন আমি পরাস্ত, তিনি এখন তক্তার এক নৌযানে ভাসছেন। চারপাশের সবকিছু পানি গিলে ফেলেছে। আয়াতটি ঢেউয়ের বর্ণনা দেয় না। শুধু বলে, নৌকাটি চলছিল আমার চোখের সামনে, নজরে আর হেফাজতে। আর এটা ছিল সেই ব্যক্তির প্রতিদান, যাঁকে অস্বীকার করা হয়েছিল। চোখের সামনে কোনো বন্দর ছিল না। ছিল কেবল একটা হুকুম, যা তিনি আঁকড়ে ধরে ছিলেন। লোকসংখ্যায় হেরে গেলে, সবাই আমাকে উড়িয়ে দিলে, আমি কি বিশ্বাস রাখি যে আমি এখনো তাঁর নজরে আছি? আর ঠিক কাজে অটল থেকে যখন প্রত্যাখ্যান ছাড়া কিছুই জোটে না, তখন কি ভরসা রাখতে পারি যে প্রত্যাখ্যানই আমার সম্পর্কে লেখা শেষ কথা নয়?",
+    "pointsEn": [
+      "Where in my life do I feel overpowered right now, and have I said so plainly to my Lord, as Nuh (AS) did?",
+      "Do I behave differently when I remember that I am seen, or only when I think other people are watching?",
+      "What command of Allah am I keeping to even though the people around me treat it as foolish?",
+      "When I say goodbye to someone, do I mean it when I entrust them to Allah's keeping, or is it only a habit of speech?",
+      "If what I am given back for my patience is delayed, am I still willing to keep building?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন জায়গায় আমি এখন নিজেকে পরাস্ত মনে করছি? নূহ (আঃ)-এর মতো সে কথা কি আমি সোজাসুজি রবকে বলেছি?",
+      "আমি যে তাঁর নজরে আছি, এ কথা মনে পড়লে কি আমার আচরণ বদলায়? নাকি বদলায় কেবল তখন, যখন ভাবি মানুষ দেখছে?",
+      "আল্লাহর কোন হুকুম আমি মেনে চলছি, অথচ আশপাশের লোকেরা সেটাকে বোকামি ভাবে?",
+      "কাউকে বিদায় দেওয়ার সময় যখন তাকে আল্লাহর হেফাজতে সঁপে দিই, তখন কি মন থেকে বলি, নাকি শুধু মুখের অভ্যাস?",
+      "ধৈর্যের প্রতিদান যদি দেরিতে আসে, তবুও কি আমি গড়ে তোলার কাজ চালিয়ে যেতে রাজি?"
+    ],
+    "lessonEn": "When you are denied for keeping to what is right, hold on: the ark of Nuh (AS) ran under Allah's watch, and his rescue was named a recompense for the one rejected.",
+    "lessonBn": "ঠিক পথে অটল থাকার কারণে যখন আপনাকে অস্বীকার করা হয়, ধরে রাখুন: নূহ (আঃ)-এর নৌকা চলেছিল আল্লাহর নজরে, আর তাঁর রক্ষা পাওয়াকে বলা হয়েছে প্রত্যাখ্যাত মানুষটির প্রতিদান।"
   }
 };
 
