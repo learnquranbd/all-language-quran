@@ -619,6 +619,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "48:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words That Seal a Passage",
+          "bn": "নয় শব্দে এক প্রসঙ্গের ইতি"
+        },
+        "p": [
+          {
+            "en": "Wa-man lam yu'min bi-llahi wa-rasulihi fa-inna a'tadna li-l-kafirina sa'ira: and whoever has not believed in Allah and His Messenger, then indeed We have prepared for the disbelievers a blaze. The verse is nine Arabic words long. It closes a short passage on the Bedouins who stayed behind (48:11 and 48:12), whose excuse and whose hidden assumption the verses before it have just exposed. This article does not retell that passage. It reads the sentence that seals it.",
+            "bn": "ওয়া মান লাম ইউমিন বিল্লাহি ওয়া রাসূলিহী ফাইন্না আ'তাদনা লিল-কাফিরীনা সাঈরা: যে আল্লাহ ও তাঁর রসূলের প্রতি ঈমান আনেনি, তবে নিশ্চয়ই আমি কাফিরদের জন্য প্রস্তুত করে রেখেছি জ্বলন্ত আগুন। আরবিতে আয়াতটি মাত্র ৯ শব্দের। পিছিয়ে থাকা বেদুঈনদের নিয়ে ছোট যে প্রসঙ্গ (৪৮:১১ ও ৪৮:১২), এ আয়াতে তার ইতি। আগের আয়াত দুটি তাদের অজুহাত আর মনের গোপন ধারণা খুলে দেখিয়েছে। সে কাহিনি এখানে আবার বলা হবে না। এখানে পড়া হবে সেই বাক্যটি, যা প্রসঙ্গটার উপর শেষ সিলমোহর দেয়।"
+          },
+          {
+            "en": "Ibn Kathir, in the abridged English, places the whole passage under the Bedouins who did not take part in al-Hudaybiyya and preferred to stay with their homes and wealth. Ma'arif al-Qur'an identifies them as tribes the Messenger ﷺ invited to join the 1,400 Muslims marching to Hudaybiya, who asked to be excused on one pretext or another. At-Tabari opens his comment by saying that Allah speaks these words to the hypocrites among those Bedouins. None of the commentators fetched for this verse attaches a hadith to it, and none gives it an occasion of revelation beyond this place in the passage.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ পুরো প্রসঙ্গটিকে সেই বেদুঈনদের সঙ্গে জোড়ে, যারা হুদাইবিয়ায় যায়নি, ঘরবাড়ি আর মালধন নিয়ে থেকে যাওয়াই পছন্দ করেছিল। মাআরিফুল কুরআন জানায়, এরা সেই গোত্রগুলো, যাদের রসূল ﷺ হুদাইবিয়ার পথে চলা ১,৪০০ মুসলিমের দলে যোগ দিতে ডেকেছিলেন। তারা নানা বাহানায় রেহাই চেয়ে নিয়েছিল। তাবারী তাঁর আলোচনা শুরু করেন এই বলে যে, আল্লাহ কথাগুলো বলছেন ওই বেদুঈনদের মুনাফিকদের উদ্দেশে। এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জোড়েনি। প্রসঙ্গের ভেতরে এর অবস্থানের বাইরে আলাদা কোনো শানে নুযূলও কেউ দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Of You, and of Others",
+          "bn": "তোমাদের মধ্যে হোক বা অন্যদের"
+        },
+        "p": [
+          {
+            "en": "The verse opens with man, whoever: a condition open to anyone who meets it. At-Tabari keeps both sides in view. He reads the words as spoken to the hypocrites of the Bedouins, and then paraphrases them: whoever does not believe in Allah and His Messenger, O Bedouins, whether of you or of others (minkum wa-min ghayrikum). The occasion belongs to them. The sentence is not confined to them. That is the frame for everything below: a verse sent down about one group, worded so that no reader stands outside it.",
+            "bn": "আয়াতের শুরু মান শব্দ দিয়ে, অর্থাৎ যে-ই হোক। শর্তটা যার উপর খাটবে, সে-ই এর আওতায়। তাবারী দুই দিকই চোখের সামনে রাখেন। তিনি বলেন, কথাগুলো বেদুঈন মুনাফিকদের উদ্দেশে। তারপর আয়াতের ভাব খুলে বলেন এভাবে: হে বেদুঈনরা, তোমাদের মধ্যে হোক বা অন্যদের মধ্যে (মিনকুম ওয়া মিন গাইরিকুম), যে-ই আল্লাহ ও তাঁর রসূলের প্রতি ঈমান আনে না। উপলক্ষটা ছিল তাদের, কিন্তু বাক্যটা তাদের মধ্যে আটকে নেই। পুরো আলোচনার কাঠামো এটাই। আয়াত নাজিল হয়েছে একটি দলকে ঘিরে, অথচ এর ভাষা এমন যে কোনো পাঠক এর বাইরে দাঁড়াতে পারে না।"
+          },
+          {
+            "en": "The second half names its object in a different way. It does not say We have prepared for him, but for the disbelievers, al-kafirin, a plural noun. At-Tabari's paraphrase gathers them up: We have prepared for them all (lahum jami'an) a blaze. Al-Muyassar and as-Sa'di make the step explicit in almost the same words: such a person is a disbeliever who has earned the punishment (kafir mustahiqq li-l-'iqab). The verse moves from a condition to a category, and the category is defined by the condition, not by a tribe.",
+            "bn": "আয়াতের দ্বিতীয় অংশে লক্ষ্যটার নাম আসে অন্যভাবে। এখানে বলা হয়নি, তার জন্য প্রস্তুত করেছি। বলা হয়েছে কাফিরদের জন্য, আল-কাফিরীন, বহুবচনে। তাবারীর ব্যাখ্যা সবাইকে এক জায়গায় জড়ো করে: তাদের সবার জন্য (লাহুম জামীআন) আমি প্রস্তুত রেখেছি জ্বলন্ত আগুন। মুয়াসসার আর সা'দী প্রায় একই ভাষায় ধাপটা স্পষ্ট করে দেন: এমন ব্যক্তি কাফির, শাস্তির উপযুক্ত (কাফিরুন মুস্তাহিক্কুন লিল-ইকাব)। আয়াত শর্ত থেকে যায় একটি শ্রেণিতে। আর সে শ্রেণি চেনা যায় শর্ত দিয়ে, কোনো গোত্রের নাম দিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believing What He Brought",
+          "bn": "তিনি যা এনেছেন, তা মেনে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "What does believing mean in this verse? At-Tabari defines it by its object: to believe the Messenger in what he reported (fa-yusaddiqahu 'ala ma akhbara bihi), and to acknowledge the truth he brought from his Lord. Al-Muyassar adds action to the affirmation: to affirm Allah and what His Messenger ﷺ brought, and to act by his law (wa-ya'mal bi-shar'ihi). The two definitions sit side by side, one stressing assent and the other joining practice to it. Neither commentator sets his reading against the other's.",
+            "bn": "এ আয়াতে ঈমান আনা মানে কী? তাবারী এর সংজ্ঞা দেন যার প্রতি ঈমান, তা দিয়ে। রসূল যা জানিয়েছেন তাতে তাঁকে সত্য বলে মেনে নেওয়া (ফা-ইউসাদ্দিকুহু আলা মা আখবারা বিহী), আর রবের কাছ থেকে তিনি যে হক এনেছেন তা স্বীকার করা। মুয়াসসার এই মেনে নেওয়ার সঙ্গে আমলও জুড়ে দেয়: আল্লাহকে আর তাঁর রসূল ﷺ যা এনেছেন তা সত্য বলে মানা, এবং তাঁর শরীআত অনুযায়ী আমল করা (ওয়া ইয়া'মালু বিশার'ইহী)। দুটি সংজ্ঞা পাশাপাশি থাকে। একটির জোর বিশ্বাসে, অন্যটি তার সঙ্গে আমলকে যুক্ত করে। কোনো তাফসীরকার নিজের ব্যাখ্যাকে অন্যের বিপরীতে দাঁড় করান না।"
+          },
+          {
+            "en": "Notice the pairing, Allah and His Messenger. A few verses earlier the surah gave the purpose for which the Prophet ﷺ was sent, in the same words: li-tu'minu bi-llahi wa-rasulihi, so that you believe in Allah and His Messenger (48:9). Here the same pair returns inside a negative condition. What the sending was for is now the measure the stayed-behind are weighed by. The verse does not ask whether they made the journey; it asks whether this belief was present at all.",
+            "bn": "জোড়টা খেয়াল করুন: আল্লাহ ও তাঁর রসূল। কয়েক আয়াত আগে সূরাটি নবী ﷺ-কে পাঠানোর উদ্দেশ্য বলেছে ঠিক এই শব্দেই: লিতু'মিনূ বিল্লাহি ওয়া রাসূলিহী, যেন তোমরা আল্লাহ ও তাঁর রসূলের প্রতি ঈমান আনো (৪৮:৯)। এখানে সেই জোড়াই ফিরে এসেছে, তবে না-বাচক শর্তের ভেতরে। রসূল পাঠানোর যে উদ্দেশ্য ছিল, পিছিয়ে থাকা লোকদের মাপা হচ্ছে সেটা দিয়েই। আয়াত জানতে চায় না তারা সফরে গিয়েছিল কি না। জানতে চায়, এই ঈমান আদৌ ছিল কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Tongue Outruns the Heart",
+          "bn": "মুখ যখন অন্তরকে ছাড়িয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the verse through what comes before it. In his Arabic, whoever does not believe means whoever does not make his deeds sincere for Allah, outwardly and inwardly (man lam yukhlis al-'amal fi z-zahir wa-l-batin lillah). Allah will punish such a person in the blaze, he says, even if he shows people a belief that differs from what is truly in him. The abridged English gives the same: even if he pretends to show people that he follows the faith, contradicting his true creed.",
+            "bn": "ইবন কাসীর আয়াতটি পড়েন আগের কথার আলোয়। তাঁর আরবি তাফসীরে, যে ঈমান আনে না মানে যে বাইরে-ভেতরে নিজের আমল আল্লাহর জন্য খাঁটি করে না (মান লাম ইউখলিসিল আমালা ফিয-যাহিরি ওয়াল-বাতিনি লিল্লাহ)। তিনি বলেন, আল্লাহ তাকে জ্বলন্ত আগুনে শাস্তি দেবেন, যদিও সে মানুষের সামনে এমন বিশ্বাস দেখায় যা তার আসল অবস্থার উল্টো। সংক্ষিপ্ত ইংরেজি সংস্করণেও একই কথা: সে যদি মানুষকে দেখায় যে দ্বীন মেনে চলে, অথচ তার আসল বিশ্বাস ভিন্ন, তবুও।"
+          },
+          {
+            "en": "Al-Qurtubi gives the verse a single line, and it has two parts: a threat to them (wa'id lahum), and a statement that they had disbelieved through hypocrisy (kafaru bi-n-nifaq). The commentary printed as Tanwir al-Miqbas and attributed to Ibn Abbas reads it from the same side: whoever is not true in his faith in Allah and His Messenger, and disbelievers who disbelieve openly or secretly. On these readings the verse reaches past open refusal to a belief that lived only on the tongue.",
+            "bn": "কুরতুবী আয়াতটির জন্য মাত্র এক লাইন লেখেন, আর তার দুটি অংশ। এক, এটি তাদের প্রতি হুঁশিয়ারি (ওয়াঈদুন লাহুম)। দুই, এতে জানিয়ে দেওয়া হয়েছে যে মুনাফেকির মধ্য দিয়েই তারা কুফরি করেছে (কাফারূ বিন-নিফাক)। তানবীরুল মিকবাস নামে ছাপা যে তাফসীর ইবন আব্বাস (রাঃ)-এর নামে চলে, সেটিও একই দিক থেকে পড়ে: যে আল্লাহ ও তাঁর রসূলের প্রতি ঈমানে সত্যবাদী নয়, আর কাফির বলতে যারা প্রকাশ্যে বা গোপনে কুফরি করে। এসব ব্যাখ্যায় আয়াতটি প্রকাশ্য অস্বীকার ছাড়িয়ে সেই ঈমান পর্যন্ত পৌঁছে যায়, যা কেবল মুখেই ছিল।"
+          },
+          {
+            "en": "That is why the verse sits so close to 48:11, where the stayed-behind say with their tongues what is not in their hearts. It speaks of something hidden, and only Allah sees what is hidden. The verse gives no reader the means to apply it to another person's heart. What it gives each reader is a question about his own: do my words about faith say more than my heart holds?",
+            "bn": "এ কারণেই আয়াতটি ৪৮:১১-এর এত কাছে। সেখানে পিছিয়ে থাকা লোকেরা মুখে এমন কথা বলে, যা তাদের অন্তরে নেই। আয়াত এখানে গোপন একটা জিনিসের কথা বলছে, আর গোপন জিনিস কেবল আল্লাহই দেখেন। অন্য কারও অন্তরে এ আয়াত খাটানোর কোনো উপায় পাঠকের হাতে নেই। প্রত্যেক পাঠকের হাতে এটি তুলে দেয় নিজেকে নিয়ে একটি প্রশ্ন: ঈমান নিয়ে আমার মুখের কথা কি আমার অন্তরের চেয়ে বেশি বলে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Certainty Worn Thin",
+          "bn": "দুর্বল হয়ে আসা ইয়াকীন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains how the verse is reached. On 48:12 he says the stayed-behind assumed that the Messenger and the believers would be killed and wiped out, and that this assumption kept being made attractive in their hearts, and they kept resting in it, until it settled firm. He names two causes. The first, filed under 48:12, is that they were a people bur: ruined, with no good in them. Had there been good in them, he says, this thought would not have been in their hearts.",
+            "bn": "সা'দী দেখান, আয়াতটি পর্যন্ত কীভাবে পৌঁছানো যায়। ৪৮:১২-এর আলোচনায় তিনি বলেন, পিছিয়ে থাকা লোকেরা ধরে নিয়েছিল যে রসূল ও মুমিনরা নিহত হবেন, একেবারে নিশ্চিহ্ন হয়ে যাবেন। এই ধারণা তাদের মনে বারবার সুন্দর করে তোলা হচ্ছিল, আর তারা তাতেই নিশ্চিন্ত থাকছিল, শেষে তা পাকাপোক্ত হয়ে বসে গেল। এর দুটি কারণ তিনি উল্লেখ করেন। প্রথমটি ৪৮:১২-এর অধীনে: তারা ছিল কাওমান বূরা, ধ্বংসপ্রাপ্ত, যাদের মধ্যে কোনো কল্যাণ নেই। তিনি বলেন, তাদের মধ্যে কল্যাণ থাকলে এমন ধারণা তাদের অন্তরে জায়গা পেত না।"
+          },
+          {
+            "en": "The second cause opens his comment on this verse: the weakness of their faith and their certainty in Allah's promise, in the help He gives His religion and in the raising of His word. For that reason, he says, Allah said: and whoever has not believed in Allah and His Messenger. Al-Qurtubi, on 48:12, names the evil assumption in the same direction: that Allah would not help His Messenger. Read through as-Sa'di, the verse ends a chain: weak certainty, then a bad assumption, then staying home, then a polished excuse.",
+            "bn": "দ্বিতীয় কারণ দিয়েই তিনি এ আয়াতের আলোচনা শুরু করেন: আল্লাহর ওয়াদায়, তাঁর দ্বীনের প্রতি তাঁর সাহায্যে আর তাঁর কালিমা বুলন্দ হওয়ার ব্যাপারে তাদের ঈমান ও ইয়াকীন ছিল দুর্বল। তিনি বলেন, এ জন্যই আল্লাহ বলেছেন: যে আল্লাহ ও তাঁর রসূলের প্রতি ঈমান আনেনি। কুরতুবীও ৪৮:১২-এর আলোচনায় সেই মন্দ ধারণাকে একই দিকে চিহ্নিত করেন: আল্লাহ তাঁর রসূলকে সাহায্য করবেন না। সা'দীর চোখে পড়লে আয়াতটি একটি শিকলের শেষ কড়া। প্রথমে দুর্বল ইয়াকীন, তারপর মন্দ ধারণা, তারপর ঘরে বসে থাকা, শেষে সাজানো অজুহাত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fire Lit and Stirred",
+          "bn": "জ্বালানো আর উসকে দেওয়া আগুন"
+        },
+        "p": [
+          {
+            "en": "A'tadna: We have prepared. At-Tabari glosses it with a'dadna, the plainer word for making something ready, and al-Muyassar uses the same word: We have made ready for the disbelievers the punishment of the blaze in the Fire. Both speak of the preparation as already done. Then sa'ir. At-Tabari explains it as a fire that blazes against them in Jahannam when they arrive at it on the Day of Resurrection. Al-Jalalayn glosses it in two words: a severe fire.",
+            "bn": "আ'তাদনা: আমি প্রস্তুত করে রেখেছি। তাবারী এর ব্যাখ্যায় আনেন আ'দাদনা, কোনো কিছু তৈরি করে রাখার সহজ শব্দ। মুয়াসসারও একই শব্দ ব্যবহার করে: কাফিরদের জন্য আমি আগুনে সাঈরের শাস্তি তৈরি করে রেখেছি। দুজনের কথাতেই প্রস্তুতিটা আগেই সারা। তারপর সাঈর। তাবারী বলেন, এ এমন আগুন যা জাহান্নামে তাদের উপর দাউদাউ করে জ্বলবে, যখন কিয়ামতের দিন তারা সেখানে গিয়ে পৌঁছাবে। জালালাইন দুই শব্দে এর অর্থ বলে দেয়: প্রচণ্ড আগুন।"
+          },
+          {
+            "en": "At-Tabari then turns to the word itself. One says sa'artu n-nar when one kindles a fire, he notes, and also when one stirs it. The mis'ar is called by that name because a fire is stirred with it. From the same root comes the phrase mis'ar harb, said of a man who kindles a war and keeps it raging. So the word sa'ir holds both actions at once: a fire lit, and a fire stirred.",
+            "bn": "এরপর তাবারী শব্দটির দিকে মন দেন। তিনি জানান, আগুন জ্বালালে আরবরা বলে সাআরতুন-নার, আবার আগুন নেড়েচেড়ে উসকে দিলেও তা-ই বলে। মিস'আর নামটাও এসেছে এখান থেকে, কারণ এটা দিয়ে আগুন খোঁচানো হয়। একই মূল থেকে এসেছে মিস'আরু হারব কথাটি। এমন লোককে তা বলা হয়, যে যুদ্ধের আগুন জ্বালায় আর তা উসকে রাখে। তাই সাঈর শব্দে দুটো কাজই একসঙ্গে ধরা আছে: আগুন জ্বালানো, আর জ্বলন্ত আগুনকে উসকে দেওয়া।"
+          },
+          {
+            "en": "The threat is stated in a single word and then left there. None of the commentaries fetched for this verse describes the blaze beyond these glosses, and this article adds nothing to them. What they stress instead is whom it is for: at-Tabari's for them all, al-Qurtubi's a threat to them, al-Muyassar's a disbeliever who has earned the punishment. The weight of the verse falls on its condition, not on a picture of the fire.",
+            "bn": "হুঁশিয়ারিটা এসেছে একটিমাত্র শব্দে, তারপর আয়াত থেমে গেছে। এ আয়াতের জন্য পড়া তাফসীরগুলোর কোনোটিই এই ব্যাখ্যার বাইরে সাঈরের আর কোনো বিবরণ দেয়নি, আর এ লেখাও তাতে কিছু যোগ করবে না। তাঁদের জোর বরং অন্য জায়গায়: আগুনটা কার জন্য। তাবারী বলেন, তাদের সবার জন্য। কুরতুবী বলেন, তাদের প্রতি হুঁশিয়ারি। মুয়াসসার বলে, এমন ব্যক্তি কাফির, শাস্তির উপযুক্ত। আয়াতের ভার তাই এর শর্তের উপর, আগুনের ছবি আঁকার উপর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiveness Named Straight After",
+          "bn": "ঠিক পরেই ক্ষমার কথা"
+        },
+        "p": [
+          {
+            "en": "The warning is not the passage's last word. 48:14 follows at once: to Allah belongs the dominion of the heavens and the earth; He forgives whom He wills and punishes whom He wills. At-Tabari reads it as spoken to the same hypocrites. No one can turn aside His punishment for their hypocrisy if they persist in it, he says, nor block His pardon if they repent. He calls the verse an urging (hathth) to these Bedouins to repent, as if Allah were saying to them: hasten to repent of staying behind, for Allah forgives those who repent.",
+            "bn": "হুঁশিয়ারিটাই এ প্রসঙ্গের শেষ কথা নয়। সঙ্গে সঙ্গে আসে ৪৮:১৪: আসমান ও জমিনের রাজত্ব আল্লাহর। যাকে চান তিনি মাফ করেন, যাকে চান শাস্তি দেন। তাবারী বলেন, এ কথাও সেই মুনাফিকদের উদ্দেশে। তারা মুনাফেকিতে অটল থাকলে তাঁর শাস্তি কেউ ফেরাতে পারবে না, আর তওবা করলে তাঁর মাফও কেউ আটকাতে পারবে না। তাবারী একে বলেন ওই বেদুঈনদের প্রতি তওবার তাগিদ (হাছ্ছ)। যেন আল্লাহ তাদের বলছেন: পিছিয়ে থাকার গুনাহ থেকে জলদি তওবা করো, কারণ আল্লাহ তওবাকারীদের মাফ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi, on 48:14, says Allah has no need of His servants and tested them with obligations only to reward whoever believes and punish whoever disbelieves and disobeys. Maududi, in Tafhim al-Qur'an, sees in the mention of forgiveness straight after the warning a quiet admonition: even now, if they give up insincerity and take up sincerity, they will find Allah forgiving and merciful. Ma'arif al-Qur'an adds that, according to some versions, some of those Bedouins later repented and became sincere Muslims. It does not say which versions.",
+            "bn": "কুরতুবী ৪৮:১৪-এর আলোচনায় বলেন, আল্লাহ তাঁর বান্দাদের মুখাপেক্ষী নন। তিনি তাদের উপর দায়িত্ব দিয়ে পরীক্ষা করেছেন শুধু এ জন্য যে, যে ঈমান আনে তাকে প্রতিদান দেবেন, আর যে কুফরি ও নাফরমানি করে তাকে শাস্তি দেবেন। মওদূদী তাফহীমুল কুরআনে বলেন, হুঁশিয়ারির ঠিক পরে ক্ষমার উল্লেখে আছে এক নীরব উপদেশ। এখনো যদি তারা কপটতা ছেড়ে আন্তরিকতা ধরে, আল্লাহকে তারা পাবে ক্ষমাশীল ও দয়ালু। মাআরিফুল কুরআন যোগ করে, কোনো কোনো বর্ণনামতে ওই বেদুঈনদের কেউ কেউ পরে তওবা করে খাঁটি মুসলিম হয়েছিল। কোন বর্ণনা, তা সেখানে বলা হয়নি।"
+          },
+          {
+            "en": "There is a turn in this that Ibn Kathir's reading brings out. In 48:11 the stayed-behind asked the Messenger ﷺ to seek forgiveness for them; Ibn Kathir says they asked not because they had faith in the Prophet and his prayer, but to show off and pretend. The forgiveness they asked for as a formality is the forgiveness 48:14 now holds out in earnest. At-Tabari names its condition, repenting of their hypocrisy, and Ibn Kathir ends on Allah as Forgiving and Merciful with those who repent and return to Him.",
+            "bn": "এর ভেতরে একটা মোড় আছে, যা ইবন কাসীরের ব্যাখ্যা থেকে ধরা পড়ে। ৪৮:১১-এ পিছিয়ে থাকা লোকেরা রসূল ﷺ-কে বলেছিল তাদের জন্য মাফ চেয়ে নিতে। ইবন কাসীর বলেন, নবীর প্রতি বা তাঁর দোয়ার প্রতি ঈমান থেকে তারা এ কথা বলেনি, বলেছিল লোক দেখাতে আর ভান করতে। যে মাফ তারা চেয়েছিল নিছক নিয়মরক্ষায়, ৪৮:১৪ সেই মাফই এখন সত্যিকারভাবে সামনে রাখছে। তাবারী এর শর্তও বলে দেন: মুনাফেকি থেকে তওবা। আর ইবন কাসীর শেষ করেন এই কথায় যে, যারা তওবা করে তাঁর দিকে ফিরে আসে, তাদের প্রতি আল্লাহ ক্ষমাশীল, দয়ালু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verdict Allah Keeps",
+          "bn": "যে রায় আল্লাহর হাতে"
+        },
+        "p": [
+          {
+            "en": "Two angles sit side by side here. Al-Qurtubi states plainly that those addressed had disbelieved through hypocrisy. Maududi, who also reads the verse as calling such people disbelievers devoid of faith, adds that this is not the kind of disbelief on which someone may be regarded in this world as excommunicated from Islam. It is the disbelief, he says, for which a person will be declared a disbeliever in the Hereafter. His reason is that the Prophet ﷺ, by his account, did not treat the people concerned as outside Islam after the verse came down.",
+            "bn": "এখানে দুটি দৃষ্টিকোণ পাশাপাশি থাকে। কুরতুবী সোজাসুজি বলেন, যাদের উদ্দেশে আয়াত, তারা মুনাফেকির মাধ্যমে কুফরি করেছিল। মওদূদীও আয়াতটিকে পড়েন এমন লোকদের কাফির ও ঈমানশূন্য ঘোষণা হিসেবে। তবে তিনি যোগ করেন, এ সেই কুফর নয় যার ভিত্তিতে দুনিয়াতে কাউকে ইসলাম থেকে খারিজ গণ্য করা যায়। তাঁর মতে এ সেই কুফর, যার জন্য আখিরাতে কাউকে কাফির ঘোষণা করা হবে। তাঁর যুক্তি, তাঁর বর্ণনামতে আয়াত নাজিলের পরও নবী ﷺ সংশ্লিষ্ট লোকদের ইসলামের বাইরে গণ্য করেননি।"
+          },
+          {
+            "en": "The verse describes what it describes: an inner refusal that Allah sees, and a fire He has prepared. It names no tribe and no person, and it licenses nothing against any living person or community. It gives no one the right to declare a named Muslim a disbeliever, to search a neighbour's heart for hypocrisy, or to cast anyone as the people of this verse. At-Tabari's of you and of others points the other way: the reader stands inside the condition, never above it.",
+            "bn": "আয়াত যা বলে, তা-ই বলে: অন্তরের এক অস্বীকার, যা আল্লাহ দেখেন, আর এক আগুন, যা তিনি প্রস্তুত রেখেছেন। এতে কোনো গোত্রের নাম নেই, কোনো মানুষের নামও নেই। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। নাম ধরে কোনো মুসলিমকে কাফির ঘোষণা করার, প্রতিবেশীর অন্তরে মুনাফেকি খুঁজে বেড়ানোর, বা কাউকে এ আয়াতের লোক বানিয়ে দেওয়ার অধিকার এটি কাউকে দেয় না। তাবারীর সেই কথা, তোমাদের মধ্যে হোক বা অন্যদের মধ্যে, উল্টো দিকে ইশারা করে। পাঠক শর্তের ভেতরেই দাঁড়িয়ে, তার উপরে নয়।"
+          },
+          {
+            "en": "For the reader, then, the verse is a question about agreement. Do the tongue and the heart say the same thing? Does certainty in Allah's promise hold when obeying Him costs wealth, family time or comfort, the very things the stayed-behind named in their excuse? And if tongue and heart have drifted apart, the passage has already shown the way back, one verse later, in the closing words: and Allah is ever Forgiving, Merciful.",
+            "bn": "পাঠকের জন্য তাই আয়াতটি মিলের প্রশ্ন। মুখ আর অন্তর কি একই কথা বলে? আল্লাহর হুকুম মানতে গিয়ে যখন মালধন, পরিবারের সময় বা আরাম খরচ হয়, তখনো কি তাঁর ওয়াদায় ইয়াকীন টিকে থাকে? পিছিয়ে থাকা লোকেরা তো অজুহাতে এগুলোরই নাম নিয়েছিল। আর মুখ ও অন্তর যদি আলাদা হয়ে গিয়ে থাকে, ফেরার পথ প্রসঙ্গটি নিজেই দেখিয়ে দিয়েছে, ঠিক এক আয়াত পরে, তার শেষ কথায়: আল্লাহ সর্বদা ক্ষমাশীল, পরম দয়ালু।"
+          }
+        ]
+      }
+    ]
+  },
   "48:16": {
     "sections": [
       {

@@ -38391,6 +38391,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah may name as a victory what the eye first reads as a setback; judge by His word and by what follows, not by how the day looked.",
     "lessonBn": "চোখ প্রথমে যাকে পিছু হটা ভাবে, আল্লাহ তাকেই বিজয় বলতে পারেন। তাই সেদিনটা কেমন দেখাল তা দিয়ে নয়, তাঁর কথা আর পরে যা ঘটে তা দিয়ে বিচার করুন।"
+  },
+  "48:13": {
+    "reflectionEn": "The Bedouins who stayed home had a polished excuse ready: our wealth and our families kept us busy, so ask forgiveness for us. The verses before this one say their tongues spoke what their hearts did not hold. Then comes this short verse, which names no tribe and no person. It simply says whoever has not believed in Allah and His Messenger, and the fire it promises is a blaze. The verse is not handing me a list of others to judge. It is asking me whether my own words and my own heart agree, and whether my faith holds when obeying costs me something. Hard as it sounds, the next verse opens with forgiveness, so the door is still open.",
+    "reflectionBn": "যে বেদুঈনরা ঘরে রয়ে গিয়েছিল, তাদের মুখে ছিল সাজানো অজুহাত: আমাদের মালধন আর পরিবার আমাদের ব্যস্ত রেখেছিল, আমাদের জন্য মাফ চেয়ে নিন। আগের আয়াতগুলো জানিয়ে দেয়, তাদের মুখের কথা অন্তরে ছিল না। তারপর আসে এই ছোট্ট আয়াত। এতে কোনো গোত্রের নাম নেই, কোনো মানুষের নামও নেই। শুধু বলা হয়েছে, যে আল্লাহ ও তাঁর রসূলের প্রতি ঈমান আনেনি, আর তার জন্য যে আগুন প্রস্তুত, তা দাউদাউ করে জ্বলা আগুন। অন্যদের বিচার করার তালিকা এ আয়াত আমার হাতে তুলে দেয় না। আমাকেই জিজ্ঞেস করে: আমার মুখ আর আমার অন্তর কি একই কথা বলে? আনুগত্যের দাম দিতে হলে আমার ঈমান কি টিকে থাকে? কথাটা কঠিন, তবু ঠিক পরের আয়াত শুরু হয় ক্ষমার কথা দিয়ে। দরজা তাই এখনো খোলা।",
+    "pointsEn": [
+      "Is there an excuse I have repeated so often that I now believe it myself?",
+      "Where do my words about faith run ahead of what my heart actually holds?",
+      "When obeying Allah last cost me money, time or comfort, did my faith hold, or did I find a reason to stay home?",
+      "Do I read verses of warning as a mirror for myself, or as a list of other people?",
+      "What would I need to change today to be among those the next verse calls to forgiveness?"
+    ],
+    "pointsBn": [
+      "এমন কোনো অজুহাত কি আছে, যা এত বার বলেছি যে এখন নিজেই তা বিশ্বাস করি?",
+      "ঈমান নিয়ে আমার মুখের কথা কোথায় অন্তরের আসল অবস্থাকে ছাড়িয়ে যায়?",
+      "শেষবার আল্লাহর হুকুম মানতে গিয়ে যখন টাকা, সময় বা আরাম খরচ হয়েছে, তখন কি আমার ঈমান টিকেছিল, নাকি ঘরে থেকে যাওয়ার কোনো কারণ খুঁজে নিয়েছিলাম?",
+      "সতর্কবাণীর আয়াত পড়লে আমি কি নিজেকে দেখি, নাকি অন্য মানুষদের তালিকা বানাই?",
+      "পরের আয়াত যাদের ক্ষমার দিকে ডাকে, তাদের দলে থাকতে হলে আজ আমার কী বদলাতে হবে?"
+    ],
+    "lessonEn": "Faith in Allah and His Messenger is measured by the heart and not by a polished excuse; let your words and your heart agree before the fire this verse names.",
+    "lessonBn": "আল্লাহ ও তাঁর রসূলের প্রতি ঈমানের মাপ হয় অন্তর দিয়ে, সাজানো অজুহাত দিয়ে নয়। এ আয়াত যে আগুনের কথা বলে, তার আগেই আপনার মুখ আর অন্তরকে এক করে নিন।"
   }
 };
 
