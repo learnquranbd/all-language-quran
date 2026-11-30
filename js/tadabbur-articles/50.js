@@ -167,6 +167,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words Against a Doubt",
+          "bn": "এক সংশয়ের জবাবে নয় শব্দ"
+        },
+        "p": [
+          {
+            "en": "Qad 'alimna ma tanqusu al-ardu minhum, wa-'indana kitabun hafiz: We know what the earth diminishes of them, and with Us is a retaining record. Nine Arabic words, placed straight after the claim of 50:3, where the deniers asked whether, once dead and turned to dust, they would come back, and called that a distant return. Ibn Kathir opens his comment with the words: Allah the Exalted said, answering them. The verse is a reply, and it does not open with power, as a reader might expect. It opens with knowledge.",
+            "bn": "কাদ আলিমনা মা তানকুসুল আরদু মিনহুম, ওয়া ইনদানা কিতাবুন হাফীয: মাটি তাদের কতটুকু ক্ষয় করে, আমি তা জানি, আর আমার কাছে আছে এক সংরক্ষণকারী কিতাব। আরবিতে মোট নয়টি শব্দ। এর ঠিক আগে ৫০:৩ আয়াতে অস্বীকারকারীরা প্রশ্ন তুলেছিল: মরে মাটি হয়ে যাওয়ার পর আবার ফিরে আসব? এ ফেরা তো বহু দূরের কথা। ইবন কাসীর তাঁর ব্যাখ্যা শুরু করেন এভাবে: আল্লাহ তাআলা তাদের জবাবে বললেন। আয়াতটি তাই একটি জবাব। পাঠক হয়তো ভাববেন, জবাব শুরু হবে ক্ষমতার কথা দিয়ে। কিন্তু শুরু হয় জ্ঞানের কথা দিয়ে।"
+          },
+          {
+            "en": "The verse has two clauses. The first speaks of what Allah knows, the second of what is kept with Him. Ma'arif al-Qur'an heads its comment Removal of a Doubt relating to Resurrection, and states the doubt in full: the deniers thought it impossible that bodies dead, disintegrated and torn apart could be brought back to their first shape. As-Sa'di names the line of argument in a single sentence. This, he says, is reasoning from the perfection of Allah's knowledge, and its breadth that none but He encompasses, to His power to bring the dead to life.",
+            "bn": "আয়াতে দুটি অংশ। প্রথমটি আল্লাহর জ্ঞানের কথা বলে, দ্বিতীয়টি তাঁর কাছে যা সংরক্ষিত আছে তার কথা। মাআরিফুল কুরআন এ আয়াতের আলোচনার শিরোনাম দিয়েছে: পুনরুত্থান নিয়ে এক সংশয়ের নিরসন। সংশয়টাও সেখানে পুরোপুরি তুলে ধরা হয়েছে। অস্বীকারকারীদের ধারণা ছিল, যে দেহ মরে গেছে, পচে গলে ছিন্নভিন্ন হয়ে গেছে, তাকে আগের আকৃতিতে ফিরিয়ে আনা অসম্ভব। সা'দী যুক্তির ধারাটা এক বাক্যে বলে দেন। তাঁর ভাষায়, এখানে আল্লাহর জ্ঞানের পূর্ণতা দিয়ে প্রমাণ দেওয়া হচ্ছে মৃতকে জীবিত করার ক্ষমতার। সে জ্ঞান এত বিস্তৃত যে, তিনি ছাড়া আর কেউ তার পরিধি জানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Ground Eats Away",
+          "bn": "মাটি যা খেয়ে ফেলে"
+        },
+        "p": [
+          {
+            "en": "Tanqusu means to diminish, to make less. Less of what? The reading most commentators give is the plainest: what the earth eats away of the bodies of the dead. At-Tabari puts it in his own words: We know what the earth eats of their bodies after their death. Al-Baghawi lists their flesh, their blood and their bones, and adds that nothing escapes His knowledge. Al-Muyassar pairs the verb with another: what the earth diminishes and wears away of their bodies. As-Sa'di places it in time, over the length of their stay in the barzakh.",
+            "bn": "তানকুসু মানে কমিয়ে দেওয়া, ক্ষয় করা। কিসের ক্ষয়? বেশির ভাগ তাফসীরকার সবচেয়ে সোজা অর্থটাই নেন: মৃতদের দেহ থেকে মাটি যা খেয়ে ফেলে। তাবারী নিজের ভাষায় বলেন: মৃত্যুর পর মাটি তাদের দেহের যা খেয়ে ফেলে, আমি তা জানি। বাগাভী গুনে গুনে বলেন তাদের গোশত, রক্ত আর হাড়ের কথা, সঙ্গে যোগ করেন, তাঁর জ্ঞান থেকে কিছুই আড়াল হয় না। মুয়াসসার ক্রিয়াটির পাশে আরেকটি ক্রিয়া বসায়: মাটি তাদের দেহের যা কমিয়ে দেয় আর নিঃশেষ করে। সা'দী একে সময়ের সঙ্গে বাঁধেন: বারযাখে তাদের অবস্থানের পুরো সময় জুড়ে।"
+          },
+          {
+            "en": "At-Tabari says the people of interpretation said the same, and gives their words with chains. From Ibn 'Abbas, by the route Ibn Kathir names as al-'Awfi's: what the earth eats of their flesh, their skins, their bones and their hair. From Mujahid, more briefly: of their bones. From Qatada, by the route of Sa'id: what the earth eats of them. From ad-Dahhak: what the earth has eaten of them, and We know it, and they are with Me, together with My knowledge of them, in a kitab hafiz. Ibn Kathir names Mujahid, Qatada and ad-Dahhak after Ibn 'Abbas, and adds: and others.",
+            "bn": "তাবারী বলেন, তাফসীরের আলেমরাও এমনই বলেছেন, আর সনদসহ তাঁদের কথা তুলে ধরেন। ইবন আব্বাস (রাঃ) থেকে, যে সূত্রকে ইবন কাসীর আওফীর সূত্র বলে উল্লেখ করেন: মাটি তাদের গোশত, চামড়া, হাড় আর চুলের যা খেয়ে ফেলে। মুজাহিদ আরও সংক্ষেপে বলেন: তাদের হাড় থেকে। কাতাদা সাঈদের সূত্রে বলেন: মাটি তাদের যা খেয়ে ফেলে। দাহহাকের বর্ণনায় আছে, মাটি তাদের যা খেয়েছে, আমি তা জানি। আর তারা আমার কাছে আছে, তাদের সম্পর্কে আমার জ্ঞানসহ, এক কিতাবে হাফীয। ইবন কাসীরও ইবন আব্বাস (রাঃ)-এর পর মুজাহিদ, কাতাদা আর দাহহাকের নাম নেন, তারপর বলেন: আরও অনেকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing al-Bahr al-Muhit, says this reading is reported from Ibn 'Abbas, Mujahid and the majority of the interpreters. It also matches the doubt it answers. The deniers had spoken of becoming dust, and the reply speaks of exactly what the dust took from them. Their complaint was that the body would be gone. The answer is that every part of it, at every stage of its going, was within the knowledge of Him who would bring it back.",
+            "bn": "মাআরিফুল কুরআন আল-বাহরুল মুহীতের বরাতে জানায়, এ ব্যাখ্যা ইবন আব্বাস (রাঃ), মুজাহিদ আর অধিকাংশ তাফসীরকার থেকে বর্ণিত। যে সংশয়ের জবাব, তার সঙ্গেও এ ব্যাখ্যা খাপ খায়। অস্বীকারকারীরা বলেছিল মাটি হয়ে যাওয়ার কথা। জবাবে বলা হলো, মাটি তাদের ঠিক কী কী নিয়ে গেছে, সেই কথা। তাদের আপত্তি ছিল, দেহটাই তো আর থাকবে না। জবাব হলো, দেহের প্রতিটি অংশ, ক্ষয়ের প্রতিটি ধাপে, সেই সত্তার জ্ঞানের ভেতরেই ছিল, যিনি তা আবার ফিরিয়ে আনবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fewer Among the Living",
+          "bn": "জীবিতদের সংখ্যা কমে আসা"
+        },
+        "p": [
+          {
+            "en": "Two other readings are recorded beside it. As-Suddi, quoted by al-Qurtubi and al-Baghawi, takes the diminishing to be death itself: We know who of them dies and who remains. Al-Qurtubi gives the reasoning behind it. Whoever dies is buried, and so it is as though the earth were taking away from the people. On this reading the verse speaks of a generation thinning, one burial at a time, rather than of a single body wearing away. At-Tabari records a wording of Qatada that holds both readings at once, with the narrator unsure which of the two he heard.",
+            "bn": "এর পাশে আরও দুটি ব্যাখ্যা বর্ণিত আছে। কুরতুবী ও বাগাভী সুদ্দীর কথা উদ্ধৃত করেন। তাঁর মতে এখানে ক্ষয় মানে মৃত্যু: তাদের কে মারা যায় আর কে বেঁচে থাকে, আমি জানি। কুরতুবী এর পেছনের যুক্তিও দেন। যে মারা যায়, তাকে দাফন করা হয়। তাই যেন মাটিই মানুষের সংখ্যা কমিয়ে আনছে। এ ব্যাখ্যায় আয়াত একটি দেহের ক্ষয়ের কথা বলছে না, বলছে এক প্রজন্মের ধীরে ধীরে কমে আসার কথা, একেকটি দাফনের সঙ্গে। তাবারী কাতাদার এমন এক বর্ণনা আনেন, যাতে দুই ব্যাখ্যাই আছে। বর্ণনাকারী নিশ্চিত নন, কাতাদা দুটির কোনটি বলেছিলেন।"
+          },
+          {
+            "en": "That wording, by the route of Ma'mar, reads: it means death, who of them dies; or he said, what the earth eats of them when they die. A third reading appears in al-Qurtubi alone, from Ibn 'Abbas: it refers to those of the idolaters who enter Islam. So Ibn 'Abbas stands behind two readings in these books, the eating of bodies by al-'Awfi's route and this one in al-Qurtubi. The commentators set the readings down side by side. At-Tabari and Ibn Kathir put the eating of the body first, and this page leaves the matter where they left it.",
+            "bn": "মা'মারের সূত্রে বর্ণনাটি এমন: এর মানে মৃত্যু, তাদের মধ্যে কে মারা যায়। অথবা তিনি বলেছিলেন, মারা গেলে মাটি তাদের যা খেয়ে ফেলে। তৃতীয় একটি ব্যাখ্যা আছে শুধু কুরতুবীতে, ইবন আব্বাস (রাঃ) থেকে: মুশরিকদের মধ্যে যারা ইসলামে প্রবেশ করে, তারাই উদ্দেশ্য। ফলে এসব গ্রন্থে ইবন আব্বাস (রাঃ)-এর নামে দুটি ব্যাখ্যা পাওয়া যায়। আওফীর সূত্রে দেহ খেয়ে ফেলার কথা, আর কুরতুবীতে এই কথা। তাফসীরকারেরা ব্যাখ্যাগুলো পাশাপাশি রেখে গেছেন। তাবারী ও ইবন কাসীর দেহ খেয়ে ফেলার ব্যাখ্যাকে আগে এনেছেন। এ লেখাও বিষয়টি সেখানেই রাখছে, যেখানে তাঁরা রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Scattered Yet Never Lost",
+          "bn": "ছড়িয়ে গেছে, হারায়নি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir spells out what the knowledge covers in three short questions: where the bodies were scattered, where they went, and what they became. We know that, he says, and none of it is hidden from Us. Ma'arif al-Qur'an follows the same line: where and how the bodies disintegrated, what they turned into, what they have become. Al-Qurtubi states the consequence that matters for the argument. Nothing of them strays from Allah, so that the return could become impossible for Him.",
+            "bn": "জ্ঞানের পরিধি কতদূর, ইবন কাসীর তা খুলে বলেন তিনটি ছোট প্রশ্নে: দেহগুলো কোথায় ছড়িয়ে পড়ল, কোথায় গেল, শেষে কী হয়ে গেল। তিনি বলেন, আমি তা জানি, এর কিছুই আমার কাছে গোপন নয়। মাআরিফুল কুরআনও একই পথে চলে: দেহ কোথায় কীভাবে পচে গলে গেল, কিসে রূপ নিল, এখন কী অবস্থায় আছে। কুরতুবী যুক্তির দিক থেকে আসল ফলাফলটা বলে দেন। তাদের কিছুই আল্লাহর কাছ থেকে হারিয়ে যায় না, যাতে ফিরিয়ে আনা তাঁর পক্ষে অসম্ভব হয়ে পড়ে।"
+          },
+          {
+            "en": "Al-Qurtubi then sets beside the verse a passage from Surat Ta Ha, 20:51 and 20:52. Pharaoh asked Musa (AS) about the generations of old, and Musa answered that their knowledge is with his Lord in a record, and his Lord neither errs nor forgets. Al-Qurtubi's own gloss on 50:4 uses the same verb as that answer: nothing strays from Us, la yadillu. Both passages pair knowledge with a record, and neither lets anything slip, whether a past generation or the dust of a single body.",
+            "bn": "এরপর কুরতুবী আয়াতটির পাশে রাখেন সূরা তাহার ২০:৫১ ও ২০:৫২ আয়াত। ফিরআউন মূসা (আঃ)-কে আগের যুগের মানুষদের কথা জিজ্ঞেস করেছিল। মূসা (আঃ) জবাব দেন, তাদের জ্ঞান আমার রবের কাছে এক কিতাবে আছে, আমার রব ভুল করেন না, ভুলেও যান না। ৫০:৪-এর ব্যাখ্যায় কুরতুবী নিজে যে ক্রিয়াটি ব্যবহার করেন, মূসা (আঃ)-এর জবাবেও সেই ক্রিয়া: লা ইয়াদিল্লু, কিছুই আমার কাছ থেকে হারায় না। দুই জায়গাতেই জ্ঞান আর কিতাব পাশাপাশি। কোনোটি থেকেই কিছু ফসকে যায় না, হোক তা এক অতীত প্রজন্ম, কিংবা একটি দেহের ধুলো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds a reflection of its own. Even the body of a living person, it says, is made of countless particles that Allah has joined together from different places. Whatever a person takes in as food or medicine is drawn from different parts of the earth and becomes part of the body. Why then should it be hard for Him to gather those parts again after they have come apart? The point is about the One who assembles, not about the chemistry of decay, and it is offered here as Ma'arif's reflection, no more.",
+            "bn": "মাআরিফুল কুরআন এখানে নিজের একটি ভাবনা যোগ করে। জীবিত মানুষের দেহও অগণিত কণা দিয়ে গড়া, আর আল্লাহ সেগুলো নানা জায়গা থেকে এনে জুড়ে দিয়েছেন। মানুষ খাবার বা ওষুধ হিসেবে যা গ্রহণ করে, তা আসে পৃথিবীর নানা প্রান্ত থেকে, আর তা দেহেরই অংশ হয়ে যায়। তাহলে সেই অংশগুলো ছড়িয়ে পড়ার পর আবার একত্র করা তাঁর জন্য কঠিন হবে কেন? কথাটা যিনি জোড়া লাগান তাঁকে নিয়ে, পচনের রসায়ন নিয়ে নয়। এখানে এটি মাআরিফুল কুরআনের ভাবনা হিসেবেই উল্লেখ করা হলো, এর বেশি কিছু নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Record That Never Fades",
+          "bn": "যে লেখা কখনো মোছে না"
+        },
+        "p": [
+          {
+            "en": "Wa-'indana kitabun hafiz: and with Us is a retaining record. At-Tabari reads it closely with the first clause. With Us, he says, is a book of what the earth eats and wears away of their bodies, a book written for them alongside Our knowledge of it, keeping all of it. Then he explains the word. Allah called it hafiz because what is written in it does not wear away, and does not change or alter.",
+            "bn": "ওয়া ইনদানা কিতাবুন হাফীয: আর আমার কাছে আছে এক সংরক্ষণকারী কিতাব। তাবারী এ অংশকে প্রথম অংশের সঙ্গে মিলিয়ে পড়েন। তাঁর ব্যাখ্যায়, আমার কাছে এমন এক কিতাব আছে, যাতে লেখা আছে মাটি তাদের দেহের কী খেয়েছে আর কী নিঃশেষ করেছে। আমার জ্ঞানের পাশাপাশি তাদের জন্য লেখা এ কিতাব সবকিছু সংরক্ষণ করে। তারপর তিনি শব্দটির ব্যাখ্যা দেন। আল্লাহ একে হাফীয বলেছেন, কারণ এতে যা লেখা আছে তা মুছে যায় না, বদলায় না, পাল্টেও যায় না।"
+          },
+          {
+            "en": "Others widen what the record holds. Al-Muyassar calls it a book guarded from change and alteration, holding everything that happens to them in their lives and after their deaths, and as-Sa'di says much the same. Ibn Kathir reads hafiz as keeping all of that, and draws the two clauses together: the knowledge is comprehensive, and the book too has everything in it precisely set down. The English abridgement of his tafsir calls it the Book of decrees. Ma'arif al-Qur'an names it the Preserved Tablet, where every person's course, before and after death, was recorded before he was created.",
+            "bn": "অন্যরা কিতাবের পরিধি আরও বড় করে দেখেন। মুয়াসসারের ভাষায়, এ কিতাব পরিবর্তন ও রদবদল থেকে সুরক্ষিত, আর তাদের জীবনে ও মৃত্যুর পরে যা কিছু ঘটে, সবই তাতে আছে। সা'দীও প্রায় একই কথা বলেন। ইবন কাসীর হাফীয মানে করেন: এসব কিছুর সংরক্ষণকারী। তারপর দুই অংশকে এক জায়গায় আনেন: জ্ঞান সবকিছু ঘিরে আছে, আর কিতাবেও সবকিছু নিখুঁতভাবে লেখা। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে একে বলা হয়েছে তাকদীরের কিতাব। মাআরিফুল কুরআন একে বলে লাওহে মাহফুজ। সেখানে প্রতিটি মানুষের সৃষ্টির আগেই লেখা হয়ে আছে, জীবনে ও মৃত্যুর পরে সে কোন কোন অবস্থা পার হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping or Being Kept",
+          "bn": "রক্ষা করে, নাকি রক্ষিত"
+        },
+        "p": [
+          {
+            "en": "The form hafiz can face two ways: a record that keeps, or a record that is kept. Al-Qurtubi gives the first sense first. The book keeps their number and their names, and hafiz here, he says, carries the active meaning: the keeper. Al-Baghawi gives the other sense first: guarded from the devils, and from wearing away and changing, and that is the Preserved Tablet. He then adds, as something said, that it keeps their number and their names. Al-Qurtubi also reports the Preserved Tablet reading, guarded from the devils, or a tablet in which everything is kept.",
+            "bn": "হাফীয শব্দটি দুই দিকে ঘুরতে পারে। এমন কিতাব যা সংরক্ষণ করে, অথবা এমন কিতাব যা নিজেই সংরক্ষিত। কুরতুবী প্রথম অর্থটি আগে আনেন। কিতাবটি তাদের সংখ্যা আর নাম সংরক্ষণ করে। তাঁর মতে এখানে হাফীয কর্তার অর্থে এসেছে, অর্থাৎ যে সংরক্ষণ করে। বাগাভী দ্বিতীয় অর্থটি আগে আনেন: শয়তানদের থেকে সুরক্ষিত, মুছে যাওয়া আর বদলে যাওয়া থেকেও সুরক্ষিত, আর তা হলো লাওহে মাহফুজ। তারপর তিনি 'বলা হয়' বলে যোগ করেন, এটি তাদের সংখ্যা ও নাম সংরক্ষণ করে। কুরতুবীও লাওহে মাহফুজের ব্যাখ্যা উল্লেখ করেন: শয়তানদের থেকে সুরক্ষিত, অথবা যাতে সবকিছু সংরক্ষিত।"
+          },
+          {
+            "en": "Al-Qurtubi reports two more views under it is said. One takes the book as a figure of speech for knowledge and counting, as one says I wrote this against you, meaning I kept it in mind. He rejects this one plainly: it leaves the apparent sense without any necessity. The other takes it as a book keeping the deeds of the children of Adam, so that He may hold them to account by it. Al-Qurtubi and al-Baghawi lead with different senses without arguing the other down, and this page decides between none of these readings.",
+            "bn": "কুরতুবী 'বলা হয়' বলে আরও দুটি মত উল্লেখ করেন। একটি মতে কিতাব এখানে জ্ঞান ও গণনার রূপক। যেমন কেউ বলে, আমি এটা তোমার নামে লিখে রেখেছি, মানে মনে রেখেছি। কুরতুবী এ মত সোজাসুজি নাকচ করেন। তাঁর কথায়, এতে কোনো প্রয়োজন ছাড়াই আয়াতের বাহ্যিক অর্থ ছেড়ে দেওয়া হয়। অন্য মতে এটি আদম সন্তানদের আমলের কিতাব, যাতে তিনি সে অনুযায়ী তাদের হিসাব নেন। কুরতুবী আর বাগাভী দুজন দুই অর্থ আগে এনেছেন, কেউ অন্যজনের মত খণ্ডন করেননি। এ লেখাও এসব ব্যাখ্যার কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Bone the Earth Leaves",
+          "bn": "যে হাড় মাটি রেখে দেয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi brings one hadith to this verse, introduced with the words in the Sahih. It is in Sahih Muslim, number 2955b, and the English of the edition consulted reads in full: Abu Huraira reported Allah's Messenger (ﷺ) as saying: The earth would consume all of the son of Adam except his tailbone. From it he was created, and from it he will be recreated (on the Day of Resurrection). The Arabic name of the bone is 'ajb adh-dhanab. Muslim placed the report in his Sahih, which is the collector's own judgement of it, and nothing more is claimed here.",
+            "bn": "কুরতুবী এ আয়াতের আলোচনায় একটি হাদীস আনেন, শুরু করেন 'সহীহ গ্রন্থে আছে' বলে। হাদীসটি সহীহ মুসলিম ২৯৫৫খ-এ আছে। আবু হুরায়রা (রাঃ) বর্ণনা করেন, আল্লাহর রসূল ﷺ বলেছেন: আদম সন্তানের সবটুকুই মাটি খেয়ে ফেলবে, শুধু তার মেরুদণ্ডের শেষ প্রান্তের হাড়টুকু ছাড়া। তা থেকেই তাকে সৃষ্টি করা হয়েছে, আর তা থেকেই (কিয়ামতের দিন) তাকে আবার গড়া হবে। আরবিতে হাড়টির নাম আজবুয যানাব। ইমাম মুসলিম বর্ণনাটিকে তাঁর সহীহ গ্রন্থে স্থান দিয়েছেন। এটাই সংকলকের নিজের বিচার, এর বেশি কোনো দাবি এখানে করা হচ্ছে না।"
+          },
+          {
+            "en": "The hadith is not reported as an explanation of this verse; al-Qurtubi places it here because both speak of what the earth eats. Read side by side, the verse says that whatever the earth takes is known to Allah, and the hadith says that the earth does not take everything. Al-Qurtubi follows it with a further statement of his own about the bodies of prophets, awliya' and martyrs, giving no source in this place and referring the reader to his book at-Tadhkira. It is noted here as his and not built upon. None of the tafsirs consulted gives an occasion of revelation for the verse.",
+            "bn": "হাদীসটি এ আয়াতের ব্যাখ্যা হিসেবে বর্ণিত হয়নি। কুরতুবী একে এখানে এনেছেন, কারণ দুটিই মাটি যা খায় তার কথা বলে। পাশাপাশি পড়লে আয়াত বলে, মাটি যা কিছু নেয়, আল্লাহ তা জানেন। আর হাদীস বলে, মাটি সবকিছু নিয়ে নেয় না। এরপর কুরতুবী নবী, ওলী ও শহীদদের দেহ সম্পর্কে নিজের পক্ষ থেকে আরেকটি কথা যোগ করেন। এখানে তিনি কোনো সূত্র দেন না, পাঠককে নিজের আত-তাযকিরা গ্রন্থের দিকে পাঠান। কথাটি এখানে তাঁর কথা হিসেবেই উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতটির শানে নুযূল উল্লেখ করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held Safe Until the Return",
+          "bn": "ফিরে আসা পর্যন্ত গচ্ছিত"
+        },
+        "p": [
+          {
+            "en": "The verse answers people who denied the return and said so in the words 50:3 quotes. It describes their doubt and Allah's reply to it, and nothing more. It is not a label for any person or community today, and it licenses nothing against anyone living. The surah moves on at once: 50:5 turns from the argument to the arguers, who denied the truth when it came and so are in a confused affair, and 50:12 and 50:13 later name peoples before them who also denied.",
+            "bn": "আয়াতটি সেই লোকদের জবাব, যারা ফিরে আসাকে অস্বীকার করেছিল, আর ৫০:৩ আয়াতে উদ্ধৃত কথায় তা বলেছিল। আয়াত তাদের সংশয় আর তার উপর আল্লাহর জবাব বর্ণনা করে, এর বেশি কিছু নয়। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের গায়ে লাগানোর তকমা এটি নয়। কোনো জীবিত মানুষের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। সূরাটি সঙ্গে সঙ্গে সামনে এগোয়। ৫০:৫ আয়াত যুক্তি থেকে সরে যুক্তিদাতাদের দিকে ফেরে: সত্য আসার পর তারা তা অস্বীকার করেছে, তাই তারা এক এলোমেলো অবস্থায় পড়ে আছে। পরে ৫০:১২ ও ৫০:১৩ আয়াত তাদের আগের এমন জাতিগুলোর নাম নেয়, যারা একইভাবে অস্বীকার করেছিল।"
+          },
+          {
+            "en": "For a reader who believes, the verse speaks first to grief. Most of us have stood at a grave and watched the earth close over someone loved, and felt that the person had gone somewhere past all reach. The verse does not deny what the earth does. It names it plainly: the earth diminishes them. But it sets beside that fact a larger truth. What the earth takes, Allah knows, part by part, and with Him is a record that neither fades nor changes. Loss is real in our sight, and not in His.",
+            "bn": "যে পাঠক ঈমান রাখেন, তাঁর কাছে আয়াতটি প্রথমে কথা বলে শোকের ভাষায়। আমাদের অনেকেই কবরের পাশে দাঁড়িয়ে দেখেছি, প্রিয় কারও উপর মাটি চাপা পড়ছে। মনে হয়েছে, মানুষটা এমন কোথাও চলে গেল, যেখানে আর নাগাল পাওয়া যায় না। মাটি যা করে, আয়াত তা অস্বীকার করে না, সোজাসুজি বলে দেয়: মাটি তাদের ক্ষয় করে। কিন্তু এর পাশে রাখে আরও বড় এক সত্য। মাটি যা নেয়, আল্লাহ তার প্রতিটি অংশ জানেন। আর তাঁর কাছে এমন কিতাব আছে, যা মোছে না, বদলায়ও না। হারানোটা সত্যি, তবে আমাদের চোখে, তাঁর কাছে নয়।"
+          },
+          {
+            "en": "The same verse also speaks to the careless. Al-Muyassar and as-Sa'di describe the record as holding everything that happens to people in their lives as well as after their deaths. If the knowledge reaches the dust of a body scattered through the ground, it reaches the hours of a life spent above it. The question the verse leaves with the reader is a quiet one. Not whether Allah can bring back what the earth has taken, since that was the deniers' question, but what the unfading record will hold when He does.",
+            "bn": "একই আয়াত উদাসীনকেও কিছু বলে। মুয়াসসার ও সা'দীর বর্ণনায়, মানুষের জীবনে আর মৃত্যুর পরে যা কিছু ঘটে, সবই সেই কিতাবে আছে। যে জ্ঞান মাটির ভেতরে ছড়িয়ে পড়া দেহের ধুলো পর্যন্ত পৌঁছে, সে জ্ঞান মাটির উপরে কাটানো জীবনের প্রতিটি প্রহরেও পৌঁছে। আয়াত পাঠকের কাছে একটি নিঃশব্দ প্রশ্ন রেখে যায়। মাটি যা নিয়েছে, আল্লাহ তা ফিরিয়ে আনতে পারেন কি না, সে প্রশ্ন ছিল অস্বীকারকারীদের। পাঠকের প্রশ্ন অন্য: তিনি যখন ফিরিয়ে আনবেন, সেই অমলিন কিতাবে তখন কী লেখা পাওয়া যাবে?"
+          }
+        ]
+      }
+    ]
+  },
   "50:7": {
     "sections": [
       {

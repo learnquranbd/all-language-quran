@@ -38471,6 +38471,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When believers fall out, work to reconcile them; stop the side that refuses what is right, then settle between them with real justice, leaning toward no one.",
     "lessonBn": "মুমিনরা বিবাদে জড়ালে মীমাংসার চেষ্টা করুন; যে পক্ষ হক মানতে অস্বীকার করে তাকে থামান, তারপর কারও দিকে না ঝুঁকে সত্যিকার ইনসাফের সঙ্গে ফয়সালা করুন।"
+  },
+  "50:4": {
+    "reflectionEn": "The objection was simple: once we are dead and turned to dust, how could anyone bring us back? The answer does not begin by arguing about bones. It begins with knowledge. Allah knows exactly what the earth takes from each body, and with Him is a record that does not fade. What feels lost is lost only to us. I have stood beside a grave and felt that someone had gone into the ground beyond all reach. The verse says otherwise: nothing of them has slipped out of His knowledge. That is comfort for the one who grieves, and a warning for the one who is careless, because the record that keeps the body also keeps all that happened in the life.",
+    "reflectionBn": "আপত্তিটা ছিল সাদামাটা: মরে মাটি হয়ে যাওয়ার পর কে আমাদের আবার ফিরিয়ে আনবে? জবাব হাড়গোড় নিয়ে তর্ক দিয়ে শুরু হয় না, শুরু হয় জ্ঞান দিয়ে। মাটি প্রতিটি দেহের কতটুকু খেয়ে নেয়, আল্লাহ তা ঠিক ঠিক জানেন। আর তাঁর কাছে আছে এমন এক কিতাব, যা মলিন হয় না। যা আমাদের কাছে হারিয়ে গেছে মনে হয়, তা হারিয়েছে শুধু আমাদের চোখে। কবরের পাশে দাঁড়িয়ে মনে হয়েছে, মানুষটা মাটির ভেতরে এমন জায়গায় চলে গেল, যেখানে আর নাগাল পাওয়া যায় না। আয়াত বলে, তা নয়। তার কিছুই তাঁর জ্ঞানের বাইরে যায়নি। শোকার্ত মানুষের জন্য এ সান্ত্বনা। আর উদাসীনের জন্য সতর্কবাণী, কারণ যে কিতাব দেহের হিসাব রাখে, জীবনে যা যা ঘটেছে তার হিসাবও সেখানেই রাখা আছে।",
+    "pointsEn": [
+      "When I think of the people I have buried, do I think of them as lost, or as known and kept by Allah?",
+      "Which part of the return after death do I find hardest to believe, and have I ever set that doubt beside the breadth of Allah's knowledge?",
+      "If nothing of my body escapes His knowledge, which of my days and deeds do I quietly imagine has escaped it?",
+      "What would I want to be written about me in a record that does not fade or change?",
+      "How do I speak about death to the young people around me: as a vanishing, or as a stage that Allah oversees down to the last detail?"
+    ],
+    "pointsBn": [
+      "যাদের আমি কবরে রেখে এসেছি, তাদের কথা ভাবলে কি মনে করি তারা হারিয়ে গেছে, নাকি মনে করি তারা আল্লাহর জানা ও তাঁর কাছে সংরক্ষিত?",
+      "মৃত্যুর পর ফিরে আসার কোন অংশটা বিশ্বাস করা আমার কাছে সবচেয়ে কঠিন লাগে? সেই সংশয়কে কি কখনো আল্লাহর জ্ঞানের বিশালতার পাশে রেখে দেখেছি?",
+      "আমার দেহের কিছুই যদি তাঁর জ্ঞানের বাইরে না যায়, তবে আমার কোন দিন আর কোন আমল তাঁর অগোচরে রয়ে গেছে বলে মনে মনে ভাবি?",
+      "যে কিতাব মলিন হয় না, বদলায়ও না, তাতে আমার সম্পর্কে কী লেখা থাকুক বলে চাই?",
+      "আশপাশের ছোটদের সঙ্গে মৃত্যু নিয়ে কীভাবে কথা বলি: একেবারে মিলিয়ে যাওয়া হিসেবে, নাকি এমন এক পর্ব হিসেবে, যার প্রতিটি খুঁটিনাটি আল্লাহর তত্ত্বাবধানে?"
+    ],
+    "lessonEn": "Nothing the earth takes from you is lost to Allah; live knowing that His knowledge holds every part of you for the return, and His record keeps your whole life.",
+    "lessonBn": "মাটি আপনার যা কিছু নিয়ে নেয়, তার কিছুই আল্লাহর কাছে হারায় না। এ কথা মনে রেখে বাঁচুন যে, ফিরে আসার দিনের জন্য তাঁর জ্ঞান আপনার প্রতিটি অংশ ধরে রাখে, আর তাঁর কিতাব ধরে রাখে আপনার গোটা জীবন।"
   }
 };
 
