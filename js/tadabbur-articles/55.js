@@ -463,6 +463,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words About the Ground",
+          "bn": "মাটি নিয়ে পাঁচটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fiha fakihatun wa-n-nakhlu dhatu l-akmam: in it is fruit, and the palm trees possessing coverings. Five Arabic words, and they do not stand on their own. The sentence begins in 55:10, wa-l-arda wada'aha li-l-anam, and the earth He laid down for living creatures, and it runs on into 55:12, and grain with husks, and fragrant plants. Only after all three does 55:13 ask which of your Lord's favours you would deny. That verse's article treats the refrain; this article stays with what grows.",
+            "bn": "ফীহা ফাকিহাতুন ওয়ান-নাখলু যাতুল আকমাম: তাতে আছে ফল, আর আছে আবরণওয়ালা খেজুর গাছ। আরবিতে পাঁচটি শব্দ, তবে এরা একা দাঁড়িয়ে নেই। বাক্যটা শুরু হয়েছে ৫৫:১০ আয়াতে: ওয়াল আরদা ওয়াদাআহা লিল আনাম, আর যমীন তিনি বিছিয়ে দিয়েছেন প্রাণীকুলের জন্য। চলেছে ৫৫:১২ পর্যন্ত, যেখানে আছে খোসাওয়ালা শস্য আর সুগন্ধি গাছ। তিনটি আয়াত শেষ হলে তবেই ৫৫:১৩ প্রশ্ন তোলে: তোমাদের রবের কোন নিয়ামত তোমরা অস্বীকার করবে? সেই প্রশ্নের আলোচনা ওই আয়াতের প্রবন্ধে আছে। এখানে কথা থাকবে যা মাটিতে জন্মায় তা নিয়ে।"
+          },
+          {
+            "en": "At-Tabari settles the pronoun first: the ha and alif of fiha refer back to the earth, so the meaning is that in the earth there is fruit. The Muyassar reads the three verses as one picture. He laid the earth down and made it smooth so that creation could settle on it; in it is the palm's fruit, with the containers from which that fruit comes, and grain in its husk as provision for you and your livestock, and every plant of pleasant scent. Just before the earth is mentioned, 55:9 commanded an upright balance, and its own article covers it.",
+            "bn": "তাবারী প্রথমে সর্বনামটা ঠিক করে নেন। ফীহা শব্দের হা আর আলিফ ফিরে যায় যমীনের দিকে, অর্থাৎ যমীনে আছে ফল। মুয়াসসার তিনটি আয়াতকে একটাই ছবি হিসেবে পড়ে। আল্লাহ যমীন বিছিয়ে সমান করে দিয়েছেন, যাতে সৃষ্টিকুল তার উপর স্থির হয়ে থাকতে পারে। তাতে আছে খেজুরের ফল, সঙ্গে সেই আধার যা থেকে ফলটা বের হয়। আছে খোসায় ঢাকা শস্য, তোমাদের আর তোমাদের পশুদের রিযিক হিসেবে। আর আছে সুগন্ধি সব উদ্ভিদ। যমীনের কথা আসার ঠিক আগে ৫৫:৯ আয়াত সঠিক দাঁড়িপাল্লার আদেশ দিয়েছে, তার আলোচনা সেই আয়াতের নিজের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fruit Eaten for Delight",
+          "bn": "মজা করে খাওয়ার ফল"
+        },
+        "p": [
+          {
+            "en": "Fakiha is the first gift named in the earth, and the commentators define it broadly. Al-Qurtubi: everything a person enjoys as fruit, of the many kinds of produce. Ibn Kathir: fruit differing in colour, taste and scent. Al-Baghawi: the kinds of fruit, and he relays a wider reading from Ibn Kaysan, that it means the blessings people delight in, which cannot be counted. Ma'arif al-Qur'an narrows it from the other side: the word refers to fruit normally eaten after a meal, for pleasure.",
+            "bn": "যমীনে যে নিয়ামতের নাম প্রথম এসেছে, তা হলো ফাকিহা। তাফসীরকারেরা শব্দটার অর্থ ধরেছেন বেশ খোলামেলাভাবে। কুরতুবীর মতে, নানা রকম ফলের মধ্যে মানুষ যা কিছু মজা করে খায়, সবই ফাকিহা। ইবন কাসীর বলেন, রঙে, স্বাদে আর ঘ্রাণে আলাদা আলাদা ফল। বাগাভী বলেন, নানা জাতের ফল। সঙ্গে তিনি ইবন কায়সানের আরও প্রশস্ত একটি ব্যাখ্যা আনেন: মানুষ যেসব নিয়ামত উপভোগ করে, যা গুনে শেষ করা যায় না। মাআরিফুল কুরআন উল্টো দিক থেকে সীমা টানে। তার মতে শব্দটা সেই ফলকে বোঝায়, যা সাধারণত খাওয়ার পরে খাওয়া হয়, শুধু তৃপ্তির জন্য।"
+          },
+          {
+            "en": "As-Sa'di frames the verse differently. He introduces it as Allah's mention of the necessary provisions the earth holds, then defines fakiha as all the trees that bear the fruits His servants enjoy, and he names some of them: grapes, figs, pomegranates and apples, among others. So the commentators hold both ideas together. Fruit is a pleasure, eaten beyond need, and it is also listed among the provisions that sustain life. The verse names it without drawing a line between the two, and the reader need not draw it either.",
+            "bn": "সা'দী আয়াতটাকে দেখেন অন্য কাঠামোয়। তাঁর ভূমিকায় এ আয়াত হলো যমীনে রাখা জরুরি খাদ্যসামগ্রীর বর্ণনা। তারপর তিনি ফাকিহার সংজ্ঞা দেন: যেসব গাছে এমন ফল ধরে যা আল্লাহর বান্দারা মজা করে খায়। কয়েকটির নামও বলেন: আঙুর, ডুমুর, ডালিম, আপেল, এমন আরও অনেক। ফলে তাফসীরকারদের কথায় দুটি ভাবনা পাশাপাশি থাকে। ফল একদিকে আনন্দের জিনিস, প্রয়োজনের বাইরে খাওয়া হয়। আবার জীবন টিকিয়ে রাখার রসদের তালিকাতেও তার নাম আছে। আয়াত দুটোর মাঝে কোনো দেয়াল তোলেনি, পাঠকেরও তোলার দরকার নেই।"
+          },
+          {
+            "en": "The word explains itself through its own verb. Al-Qurtubi, as-Sa'di and Ibn Kaysan in al-Baghawi all reach for tafakkaha, to take enjoyment in something, when they gloss it: fakiha is what people tafakkah with. Fruit, in this vocabulary, is defined by the pleasure it gives rather than by botany. That suits a surah that counts its gifts one by one. Beside the Qur'an taught in 55:2 and clear speech given in 55:4, it lists something whose whole purpose, as these definitions put it, is to be enjoyed.",
+            "bn": "শব্দটার ব্যাখ্যা লুকিয়ে আছে তারই ক্রিয়ায়। কুরতুবী, সা'দী আর বাগাভীর উদ্ধৃতিতে ইবন কায়সান, সবাই অর্থ বোঝাতে গিয়ে একই ধাতুর ক্রিয়া তাফাক্কাহা ব্যবহার করেছেন, যার মানে কোনো কিছু উপভোগ করা। অর্থাৎ ফাকিহা হলো তা-ই, যা মানুষ উপভোগ করে খায়। এই শব্দভান্ডারে ফলের পরিচয় উদ্ভিদবিদ্যা দিয়ে নয়, তা যে আনন্দ দেয় তা দিয়ে। সূরাটি এক এক করে নিয়ামত গোনে, তার সঙ্গে এটা বেশ মানানসই। ৫৫:২ আয়াতে কুরআন শেখানো, ৫৫:৪ আয়াতে স্পষ্ট ভাষা দান, আর তার পাশেই এমন এক দান, সংজ্ঞাগুলো যেমন বলে, যার পুরো উদ্দেশ্যই উপভোগ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Palm Stands Apart",
+          "bn": "খেজুর গাছ কেন আলাদা"
+        },
+        "p": [
+          {
+            "en": "Fruit in general is named first, and then the palm by itself. Ibn Kathir gives the reason: Allah singled it out for mention because of its honour and its benefit, fresh and dried. As-Sa'di spells the benefit out. The palm's clusters, he says, come out little by little until they are complete, and they become a staple that is eaten and stored, from which the resident and the traveller alike take provision, and at the same time a delicious fruit, among the finest of fruits.",
+            "bn": "প্রথমে সাধারণভাবে ফলের কথা, তারপর আলাদা করে খেজুর গাছের নাম। ইবন কাসীর কারণটা বলেন: এর মর্যাদা আর উপকারের জন্য আল্লাহ একে আলাদা করে উল্লেখ করেছেন, তাজা অবস্থায়ও, শুকনো অবস্থায়ও। সা'দী সেই উপকার খুলে বলেন। তাঁর বর্ণনায় খেজুরের কাঁদি একটু একটু করে বের হয়, শেষে পূর্ণ হয়ে ওঠে। তখন তা হয় এমন খাদ্য, যা খাওয়াও যায়, জমিয়েও রাখা যায়। ঘরে থাকা মানুষ আর মুসাফির, দুজনেই তা থেকে পাথেয় নেয়। আবার সেটাই এক সুস্বাদু ফল, ফলের মধ্যে সেরাগুলোর একটি।"
+          },
+          {
+            "en": "Ibn Kathir's phrase, ratban wa-yabisan, fresh and dried, carries most of that benefit: the same fruit serves while it is soft and again after it has dried. As-Sa'di's resident and traveller describe it from the side of use, since stored food feeds the person who stays at home and travels with the person who sets out. In his reading the palm joins the two things the previous section held side by side: a fruit eaten for pleasure, and a provision kept against need.",
+            "bn": "ইবন কাসীরের ছোট্ট কথাটা, রাতবান ওয়া ইয়াবিসান, তাজা ও শুকনো, এই উপকারের বড় অংশ ধরে রাখে। একই ফল কাজে লাগে নরম থাকতে, আবার শুকিয়ে যাওয়ার পরেও। সা'দীর ঘরের মানুষ আর মুসাফির একই কথা বলে ব্যবহারের দিক থেকে। জমানো খাবার ঘরে থাকা মানুষের পেট ভরায়, আর যে পথে বের হয় তার সঙ্গী হয়। তাঁর পাঠে খেজুর গাছ সেই দুটি জিনিসকে এক জায়গায় আনে, যা আগের অংশে পাশাপাশি রাখা ছিল: আনন্দের জন্য খাওয়া ফল, আর প্রয়োজনের দিনের জন্য রেখে দেওয়া রসদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kimm, Whatever Covers a Thing",
+          "bn": "কিম্ম: যা কিছু ঢেকে রাখে"
+        },
+        "p": [
+          {
+            "en": "The verse describes the palm by a single feature: dhat al-akmam, possessing akmam. At-Tabari gives the grammar: akmam is the plural of kimm, which is whatever something is wrapped inside. Al-Baghawi agrees that the singular is kimm and widens it. Everything that covers a thing, he says, is a kimm or kimma; the word for a shirt's sleeve comes from it, and a cap is called kimma. Ma'arif al-Qur'an renders it as the cover that surrounds and protects dates and other fruits in the beginning.",
+            "bn": "আয়াত খেজুর গাছের পরিচয় দেয় একটিমাত্র বৈশিষ্ট্য দিয়ে: যাতুল আকমাম, আকমামওয়ালা। তাবারী ব্যাকরণটা বলে দেন। আকমাম হলো কিম্ম শব্দের বহুবচন, আর কিম্ম মানে যার ভেতরে কোনো কিছু মোড়ানো থাকে। বাগাভীও বলেন একবচন কিম্ম, তবে তিনি অর্থটা আরও ছড়িয়ে দেন। তাঁর কথায়, যা কিছু অন্য জিনিসকে ঢেকে রাখে, তা-ই কিম্ম বা কিম্মা। জামার হাতার নামও এখান থেকে এসেছে, আর টুপিকে বলা হয় কিম্মা। মাআরিফুল কুরআনের ভাষায় এটি সেই আবরণ, যা শুরুর দিকে খেজুর ও অন্যান্য ফলকে ঘিরে রাখে আর রক্ষা করে।"
+          },
+          {
+            "en": "Al-Qurtubi gives the fullest word study, much of it from the lexicographer al-Jawhari. Kimma and kimama are the container of the palm's spathe and the cover of the blossom. A palm akammat when it put out its sheaths. A weaned camel calf is covered over out of concern for it until it grows strong. The kimam is also what is tied over a camel's mouth so that it cannot bite. The sleeve, kumm, belongs to the same family, and so does the round cap, so called because it covers the head.",
+            "bn": "শব্দটা নিয়ে সবচেয়ে বিস্তারিত আলোচনা কুরতুবীর, যার বড় অংশ তিনি নিয়েছেন অভিধানবিদ জাওহারী থেকে। কিম্মা আর কিমামা হলো খেজুরের মুকুলের খোল, ফুলের ঢাকনা। খেজুর গাছ যখন খোল বের করে, তখন বলা হয় আকাম্মাত। দুধ ছাড়ানো উটের বাচ্চার প্রতি মমতায় তাকে ঢেকে রাখা হয়, যতক্ষণ না সে শক্ত হয়ে ওঠে, সেটাও এই ধাতু থেকে। উট যাতে কামড়াতে না পারে, সেজন্য তার মুখে যা বাঁধা হয়, তাও কিমাম। জামার হাতা কুম্ম একই পরিবারের শব্দ। গোল টুপিও তাই, কারণ তা মাথা ঢেকে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fibre, Rufat or Sheath",
+          "bn": "আঁশ, রুফাত, নাকি খোল"
+        },
+        "p": [
+          {
+            "en": "Here the commentators genuinely differ, and at-Tabari lays out three sayings. The first is that the palm is wrapped in its fibre, al-lif. Abu Raja' asked al-Hasan about the phrase, and he answered that it was a sa'afa of fibre bound around it. Through Ma'mar, Qatada and al-Hasan say its akmam are its fibre; through Sa'id, Qatada says it is the fibre that is on the palm. Al-Qurtubi relays al-Hasan the same way: a palm is wrapped in fibre, and its kimam is the fibre at its neck.",
+            "bn": "এখানে তাফসীরকারদের মধ্যে সত্যিকারের মতভেদ আছে। তাবারী তিনটি মত সাজিয়ে দেন। প্রথম মত: খেজুর গাছ তার আঁশে মোড়ানো, আরবিতে লীফ। আবু রাজা হাসানকে এ বাক্যাংশ সম্পর্কে জিজ্ঞেস করেছিলেন। তিনি বললেন, আঁশের তৈরি এক সাআফা, যা দিয়ে গাছটাকে বেঁধে রাখা হয়েছে। মা'মারের সূত্রে কাতাদা ও হাসান বলেন, এর আকমাম হলো এর আঁশ। সাঈদের সূত্রে কাতাদা বলেন, গাছের গায়ে যে আঁশ থাকে, সেটাই। কুরতুবীও হাসানের কথা একইভাবে আনেন: খেজুর গাছ আঁশে মোড়ানো থাকে, আর তার কিমাম হলো গলার কাছের আঁশ।"
+          },
+          {
+            "en": "The second saying, again from Qatada but by another chain, is that the palm's akmam are its rufat, and at-Tabari keeps this as a separate view. Ibn Kathir reports it with the words it was said, attributes it to al-Hasan and Qatada, and glosses rufat as the fibre on the palm's neck, which brings it close to the first. Al-Baghawi's text has al-Hasan say that its akmam are its lafif, its wrapping. 'Ikrima, in al-Qurtubi, gives a different gloss altogether: dhat al-ahmal, the palm that carries loads.",
+            "bn": "দ্বিতীয় মতটাও কাতাদার, তবে ভিন্ন সূত্রে: খেজুর গাছের আকমাম হলো তার রুফাত। তাবারী একে আলাদা মত হিসেবেই রাখেন। ইবন কাসীর 'বলা হয়' কথাটি দিয়ে এটি উল্লেখ করেন, হাসান ও কাতাদার নামে আনেন, আর রুফাতের অর্থ বলেন গাছের গলায় জড়ানো আঁশ। তাতে এ মত প্রথমটার কাছাকাছি চলে আসে। বাগাভীর পাঠে হাসান বলেন, এর আকমাম হলো এর লাফীফ, অর্থাৎ মোড়ক। কুরতুবীর উদ্ধৃতিতে ইকরিমা একেবারে আলাদা অর্থ দেন: যাতুল আহমাল, বোঝা বহনকারী গাছ।"
+          },
+          {
+            "en": "The third saying is the sheath of the tal', the palm's young flower cluster. Ibn Kathir opens his account with it: Ibn Jurayj reports from Ibn 'Abbas (RA) that the akmam are the containers of the tal', and Ibn Kathir adds that more than one mufassir said the same. At-Tabari gives it from Ibn Zayd. Asked whether it was the tal', he said yes, it sits in a kimm until it splits open, and grain too is in akmam; then he recited 41:47. Ad-Dahhak, in al-Baghawi, says the word means sheaths, ghulf.",
+            "bn": "তৃতীয় মত হলো তাল'-এর খোল। তাল' মানে খেজুর গাছের নতুন মুকুল। ইবন কাসীর তাঁর আলোচনা এ মত দিয়েই শুরু করেন। ইবন জুরাইজ ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, আকমাম হলো তাল'-এর আধার। ইবন কাসীর যোগ করেন, একাধিক মুফাসসির এ কথাই বলেছেন। তাবারী মতটি আনেন ইবন যায়দ থেকে। তাঁকে জিজ্ঞেস করা হয়েছিল, এটা কি তাল'? তিনি বললেন, হ্যাঁ, ফেটে বের হওয়া পর্যন্ত তা একটি কিম্মের ভেতর থাকে, আর শস্যদানাও থাকে আকমামে। তারপর তিনি ৪১:৪৭ আয়াত তিলাওয়াত করেন। বাগাভীর উদ্ধৃতিতে দাহহাক বলেন, শব্দটার অর্থ খোলস, আরবিতে গুলুফ।"
+          },
+          {
+            "en": "Al-Baghawi's own gloss follows this third line: the containers in which the fruit is held, because the palm's fruit stays inside a casing until it splits. As-Sa'di, the Muyassar and Ma'arif al-Qur'an read it in the same way, as the vessel that holds the fruit. Among the commentaries fetched for this verse, then, the later glosses lean towards the sheath, while the early reports from al-Hasan and Qatada point to the fibre, and 'Ikrima's reading stands apart from both. The sources here keep all of these in view.",
+            "bn": "বাগাভীর নিজের ব্যাখ্যাও এই তৃতীয় পথে চলে। তাঁর মতে আকমাম হলো সেই আধার, যার ভেতরে ফল থাকে, কারণ খেজুরের ফল না ফাটা পর্যন্ত খোলের ভেতরেই থাকে। সা'দী, মুয়াসসার আর মাআরিফুল কুরআনও একইভাবে পড়েন: ফল ধরে রাখার পাত্র। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার মধ্যে পরের যুগের ব্যাখ্যাগুলো ঝুঁকেছে খোলের দিকে। হাসান ও কাতাদার প্রথম যুগের বর্ণনাগুলো ইঙ্গিত করে আঁশের দিকে। আর ইকরিমার মত এ দুয়ের কোনোটার সঙ্গেই মেলে না। এখানকার সূত্রগুলো সব কটি মতকেই সামনে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Declines to Narrow",
+          "bn": "তাবারী দুই অর্থই রাখেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then states which saying he finds most correct, and his answer declines to choose between them. Allah described the palm as possessing akmam. The palm is wrapped in its fibre, and its tal' is wrapped in its juff, the dry husk around it. Allah did not restrict the statement to the fibre, nor to the husk of the tal'; He made it general. So, at-Tabari concludes, the phrase means a palm that has fibre in which it is wrapped and a tal' wrapped in its husk, and the word stays as general as Allah made it.",
+            "bn": "এরপর তাবারী জানান, তাঁর কাছে কোন মত সবচেয়ে সঠিক। তাঁর উত্তর কোনো একটি মত বেছে নেয় না। আল্লাহ খেজুর গাছকে বলেছেন আকমামওয়ালা। গাছটা তার আঁশে মোড়ানো, আর তার তাল' মোড়ানো তার জুফফে, মানে চারপাশের শুকনো খোসায়। আল্লাহ কথাটাকে শুধু আঁশের মধ্যে আটকে রাখেননি, শুধু তাল'-এর খোসার মধ্যেও না। তিনি কথাটা ব্যাপক রেখেছেন। তাই তাবারীর সিদ্ধান্ত: এর অর্থ এমন খেজুর গাছ, যা আঁশে মোড়ানো, আর যার তাল' খোসার ভেতরে মোড়ানো। আল্লাহ শব্দটাকে যতটা ব্যাপক রেখেছেন, ততটাই ব্যাপক থাকবে।"
+          },
+          {
+            "en": "This is at-Tabari's preference, and it should be read as his. It is a method as much as a verdict: where the wording is wide and nothing in the verse narrows it, he does not narrow it either. The other commentators do not all follow him. Ibn Kathir leads with the sheath and lists the fibre under it was said; al-Qurtubi sets al-Hasan, Ibn Zayd and 'Ikrima side by side without deciding between them. The reader can leave the difference where the sources leave it.",
+            "bn": "এটা তাবারীর নিজের পছন্দ, তাঁর মত হিসেবেই একে পড়তে হবে। এ যতটা রায়, ততটাই একটা পদ্ধতি। শব্দ যেখানে প্রশস্ত আর আয়াতের ভেতরে কিছুই তাকে সংকুচিত করে না, সেখানে তিনিও তাকে সংকুচিত করেন না। অন্য তাফসীরকারেরা সবাই তাঁর পথে চলেননি। ইবন কাসীর শুরু করেন খোল দিয়ে, আর আঁশের মতটা রাখেন 'বলা হয়' শিরোনামে। কুরতুবী হাসান, ইবন যায়দ আর ইকরিমার কথা পাশাপাশি রাখেন, কোনোটার পক্ষে রায় দেন না। সূত্রগুলো মতভেদটাকে যেখানে রেখেছে, পাঠকও সেখানেই রাখতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Sheath to Ripened Cluster",
+          "bn": "খোল থেকে পাকা কাঁদি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir describes what the sheath does. It is the container in which the bunch first appears; then it splits open around the cluster, which becomes busr, the unripe date, then rutab, the fresh ripe date, and then ripens until it reaches full maturity. As-Sa'di describes the same opening: a container that splits away from the clusters, which come out little by little until they are complete. On this reading the akmam are a stage in a sequence, a covering that holds the fruit until the time comes to release it.",
+            "bn": "খোলের কাজটা কী, ইবন কাসীর তা বর্ণনা করেন। এটি সেই আধার, যার ভেতরে কাঁদি প্রথম দেখা দেয়। তারপর খোল ফেটে যায় আর থোকাটা বেরিয়ে আসে। প্রথমে তা হয় বুসর, মানে কাঁচা খেজুর। তারপর রুতাব, মানে তাজা পাকা খেজুর। তারপর পুরোপুরি পেকে পূর্ণতায় পৌঁছায়। সা'দীও একই ফাটার কথা বলেন: একটি আধার, যা ফেটে কাঁদিগুলো থেকে আলাদা হয়ে যায়, আর কাঁদিগুলো একটু একটু করে বের হয়ে পূর্ণ হয়। এই পাঠে আকমাম একটা ধারাবাহিকতার একটি ধাপ। এমন এক আবরণ, যা ফলকে ধরে রাখে, ছেড়ে দেওয়ার সময় না আসা পর্যন্ত।"
+          },
+          {
+            "en": "At this point Ibn Kathir relays a report through Ibn Abi Hatim, who introduces it with dhukira 'an, it was mentioned from, giving no connected chain of his own. In it ash-Sha'bi says that Caesar wrote to 'Umar ibn al-Khattab (RA) about a tree his envoys had described, and that 'Umar replied that the tree was known to them, identified it with the one Allah made grow for Maryam (AS) when she gave birth to 'Isa (AS), and closed by citing 3:59 and 3:60. It is mentioned only, and nothing is built on it. None of the commentaries fetched for this verse attaches a hadith to it.",
+            "bn": "এখানে ইবন কাসীর ইবন আবী হাতিমের মাধ্যমে একটি বর্ণনা আনেন। ইবন আবী হাতিম সেটি শুরু করেন যুকিরা আন, অর্থাৎ 'অমুকের থেকে উল্লেখ করা হয়েছে' বলে। মানে এর জন্য তাঁর নিজের কোনো অবিচ্ছিন্ন সনদ নেই। বর্ণনায় শা'বী বলেন, রোমের কায়সার উমার ইবনুল খাত্তাব (রাঃ)-কে চিঠি লিখে এমন এক গাছের কথা জানতে চান, যার বিবরণ তাঁর দূতেরা দিয়েছিল। উমার (রাঃ) উত্তরে জানান, গাছটা তাঁদের দেশেই আছে। ঈসা (আঃ)-এর জন্মের সময় আল্লাহ মারইয়াম (আঃ)-এর জন্য যে গাছ জন্মিয়েছিলেন, এটা সেটাই। চিঠির শেষে তিনি ৩:৫৯ ও ৩:৬০ আয়াত উদ্ধৃত করেন। সনদ অবিচ্ছিন্ন নয় বলে বর্ণনাটা শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না। এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sweetness That Arrives Wrapped",
+          "bn": "মিষ্টি আসে মোড়কে ঢাকা"
+        },
+        "p": [
+          {
+            "en": "The commentators keep to the plant, and a reflection drawn from them should stay close to it. Still, the vocabulary al-Qurtubi gathers is a vocabulary of covering for a purpose: a sleeve over the arm, a cap over the head, a cover over a young camel until it grows strong, a sheath over the tal' until it splits. Whether the akmam are the fibre round the trunk or the casing round the cluster, the palm this verse describes is a wrapped tree. The fruit that ends up in the hand was first kept out of sight.",
+            "bn": "তাফসীরকারেরা গাছের কথাতেই থেকেছেন, তাঁদের কথা থেকে নেওয়া ভাবনাও গাছের কাছাকাছি থাকা উচিত। তবু কুরতুবী যে শব্দগুলো জড়ো করেছেন, সবই উদ্দেশ্য নিয়ে ঢেকে রাখার শব্দ। হাতের উপর জামার হাতা, মাথার উপর টুপি, শক্ত না হওয়া পর্যন্ত উটের বাচ্চার উপর ঢাকনা, ফেটে না যাওয়া পর্যন্ত মুকুলের উপর খোল। আকমাম কাণ্ডের আঁশ হোক কিংবা কাঁদির খোল, এ আয়াত যে খেজুর গাছের ছবি আঁকে, তা মোড়কে ঢাকা এক গাছ। যে ফল শেষে আমাদের হাতে আসে, তা প্রথমে চোখের আড়ালেই রাখা ছিল।"
+          },
+          {
+            "en": "That gives the reader something to notice at the next meal. Fakiha is food beyond need, and it is named among the gifts all the same. The date is food that keeps, carried by the person who stays and the person who travels. Both reach the table after a long, covered growth that nobody watched. The sentence goes on in 55:12 to grain in its husk and fragrant plants, and then 55:13 asks its question. An honest answer begins with naming, one by one, what is already in front of us.",
+            "bn": "পরের বার খেতে বসলে পাঠক এখান থেকে একটা জিনিস খেয়াল করতে পারেন। ফাকিহা প্রয়োজনের বাইরের খাবার, তবু নিয়ামতের তালিকায় তার নাম আছে। খেজুর এমন খাবার, যা সহজে নষ্ট হয় না, ঘরে থাকা মানুষও রাখে, মুসাফিরও সঙ্গে নেয়। দুটোই দস্তরখানে পৌঁছায় লম্বা সময় ঢাকা অবস্থায় বেড়ে ওঠার পর, যা কেউ চেয়ে দেখেনি। বাক্যটা ৫৫:১২ আয়াতে এগিয়ে যায় খোসায় ঢাকা শস্য আর সুগন্ধি গাছের দিকে, তারপর ৫৫:১৩ তার প্রশ্নটা করে। সৎ উত্তরের শুরু হয় চোখের সামনে যা আছে, তার নাম এক এক করে বলা দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "55:13": {
     "sections": [
       {

@@ -38891,6 +38891,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's command needs one word and suffers no delay; so do not read His waiting as distance, and answer His command the first time you hear it.",
     "lessonBn": "আল্লাহর আদেশে একটি কথাই যথেষ্ট, তাতে কোনো দেরি হয় না। তাই তাঁর অপেক্ষা করানোকে দূরত্ব ভাববেন না, আর তাঁর আদেশ প্রথমবার শুনেই মেনে নিন।"
+  },
+  "55:11": {
+    "reflectionEn": "After the balance set beside the raised sky, the surah lowers its gaze to the ground. The earth is laid out for living things, and in it is fruit, and the palm with its coverings. Fruit is food eaten for delight, once hunger is already met, and still it is counted as a gift. The palm is named on its own, with a detail few people stop to notice: what wraps it. Fibre binds its trunk, and a sheath holds each new cluster closed until it is ready to split. Even sweetness reaches us covered and kept. The next verse asks which of these favours we would deny. Do I thank Him for what only pleases me, as well as for what keeps me alive?",
+    "reflectionBn": "দাঁড়িপাল্লা আর উঁচু আকাশের কথা শেষ করে সূরাটি চোখ নামায় মাটির দিকে। যমীন বিছিয়ে দেওয়া হয়েছে প্রাণীকুলের জন্য। তাতে আছে ফল, আর আছে মোড়কে ঢাকা খেজুর গাছ। ফল তো সেই খাবার, যা খাই ক্ষুধা মিটে যাওয়ার পরেও, শুধু মজার জন্য। তবু সেটাকেও নিয়ামতের তালিকায় গোনা হয়েছে। খেজুর গাছের নাম এসেছে আলাদা করে, সঙ্গে এমন এক খুঁটিনাটি, যা আমরা কেউ খেয়ালই করি না: তার মোড়ক। আঁশ জড়িয়ে থাকে কাণ্ডে, আর খোলের ভেতর নতুন মুকুল বন্ধ থাকে, ফেটে বের হওয়ার সময় না আসা পর্যন্ত। মিষ্টিটুকুও আমাদের হাতে আসে ঢাকা অবস্থায়, যত্নে রাখা অবস্থায়। পরের আয়াত জানতে চায়, এর কোন নিয়ামত আমরা অস্বীকার করব? যা আমাকে বাঁচিয়ে রাখে, শুধু তার জন্যই কি আমি শুকরিয়া জানাই, নাকি যা কেবল আনন্দ দেয়, তার জন্যও?",
+    "pointsEn": [
+      "When did I last eat a piece of fruit slowly enough to know it as a gift rather than a habit?",
+      "What good in my life came to me wrapped and protected, ripening long before I could see it?",
+      "Do I thank Allah for my pleasures as readily as for my necessities, or only for what I could not live without?",
+      "What food that keeps well is stored in my home today, and who nearby could share in it?",
+      "If I were asked today which favour I deny, which gift on my table have I been passing over without a word?"
+    ],
+    "pointsBn": [
+      "শেষ কবে এত ধীরে একটা ফল খেয়েছি যে সেটাকে অভ্যাস নয়, নিয়ামত বলে চিনতে পেরেছি?",
+      "আমার জীবনের কোন কল্যাণ ঢাকা আর সুরক্ষিত অবস্থায় এসেছিল, যা আমার চোখে পড়ার অনেক আগেই পেকে উঠছিল?",
+      "প্রয়োজনের জিনিসের জন্য যেমন আল্লাহর শুকরিয়া আদায় করি, আনন্দের জিনিসের জন্যও কি তেমনি করি? নাকি শুধু সেটার জন্য, যা ছাড়া বাঁচতে পারতাম না?",
+      "আজ আমার ঘরে কোন খাবার জমা আছে, যা সহজে নষ্ট হয় না? আশপাশের কে তাতে ভাগ পেতে পারে?",
+      "আজ যদি আমাকে জিজ্ঞেস করা হয়, কোন নিয়ামত অস্বীকার করছি, তবে আমার দস্তরখানের কোন দানটা আমি একটা কথাও না বলে পার করে যাচ্ছি?"
+    ],
+    "lessonEn": "Thank Allah for the fruit He placed in the earth, the pleasures as well as the necessities, and notice the care with which He wraps what He gives.",
+    "lessonBn": "যমীনে আল্লাহ যে ফল রেখেছেন, প্রয়োজনের হোক বা আনন্দের, সবকিছুর জন্য তাঁর শুকরিয়া আদায় করুন, আর খেয়াল করুন কত যত্নে তিনি তাঁর দান মুড়িয়ে দেন।"
   }
 };
 
