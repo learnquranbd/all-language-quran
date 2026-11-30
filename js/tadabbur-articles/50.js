@@ -607,6 +607,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:12-13": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Rain, Six Names",
+          "bn": "বৃষ্টির পরে ছয়টি নাম"
+        },
+        "p": [
+          {
+            "en": "The verses before these look up at a sky without a crack, down at an earth spread wide, and out at rain that raises gardens, grain and tall palms, until 50:11 closes: thus will be the coming forth. Then, without a pause, the surah turns from the land to the past. Seven Arabic words in 50:12 and four in 50:13 give six names of those who denied before. Maududi calls the passage a reasoning from history for the Hereafter: the earlier verses argued that a raising is possible, and these show what became of nations that denied it.",
+            "bn": "এর আগের আয়াতগুলো চোখ ফেরায় ফাটলহীন আকাশের দিকে, বিছিয়ে দেওয়া জমিনের দিকে, আর সেই বৃষ্টির দিকে যা বাগান, শস্য আর উঁচু খেজুরগাছ জন্মায়। ৫০:১১ শেষ হয় এই কথায়: এভাবেই হবে বের হয়ে আসা। তারপর কোনো বিরতি ছাড়াই সূরাটি মাটি থেকে মুখ ফেরায় অতীতের দিকে। ৫০:১২-এ সাতটি আরবি শব্দ আর ৫০:১৩-এ চারটি, এতেই ছয়টি নাম, যারা আগে অস্বীকার করেছিল তাদের। মওদূদী অংশটিকে বলেন আখিরাতের পক্ষে ইতিহাস থেকে আনা যুক্তি। আগের আয়াতগুলো দেখিয়েছে, আবার জীবিত করা সম্ভব। আর এ আয়াতগুলো দেখায়, যে জাতিগুলো তা অস্বীকার করেছিল তাদের কী হয়েছিল।"
+          },
+          {
+            "en": "Kadhdhabat qablahum qawmu Nuhin: before them the people of Noah denied. Al-Jalalayn notes that the verb is feminine because qawm, a people, carries a feminine sense. No story follows any name. Al-Qurtubi says he has told their stories elsewhere, and Ibn Kathir sends the reader back to Surat al-Furqan for ar-Rass. Nor does the list stop at 50:13. Al-Muyassar reads it on into 50:14, through the people of the thicket and of Tubba', to the verdict that closes it: all denied the messengers.",
+            "bn": "কাযযাবাত কাবলাহুম কাওমু নূহ: তাদের আগে নূহের জাতি অস্বীকার করেছিল। জালালাইন খেয়াল করিয়ে দেন, ক্রিয়াটি স্ত্রীবাচক, কারণ কাওম শব্দের অর্থে স্ত্রীবাচক ভাব আছে। কোনো নামের পরেই কাহিনি আসেনি। কুরতুবী শুধু বলেন, এদের কাহিনি তিনি অন্য জায়গায় বলে এসেছেন। আর রাসবাসীদের জন্য ইবন কাসীর পাঠককে ফেরত পাঠান সূরা ফুরকানে। তালিকাটা ৫০:১৩-এ থেমেও যায় না। মুয়াসসার একটানা পড়ে যান ৫০:১৪ পর্যন্ত। সেখানে আসে আইকাবাসী আর তুব্বার জাতি, তারপর সমাপ্তির রায়: এরা সবাই রাসূলদের অস্বীকার করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning and a Comfort",
+          "bn": "একই তালিকায় হুঁশিয়ারি ও সান্ত্বনা"
+        },
+        "p": [
+          {
+            "en": "Before them: before whom? At-Tabari answers at once. Before these polytheists of his own people who denied Muhammad ﷺ. Ibn Kathir names them and states the purpose. Allah is threatening the disbelievers of Quraysh with what He brought on their likes, their peers and their counterparts among the deniers before them: the blows of vengeance and the painful punishment in this world. On his reading the list is held up in front of Makka. Those who hear it are meant to recognise their own conduct in it, and to fear the same end.",
+            "bn": "তাদের আগে: কাদের আগে? তাবারী সঙ্গে সঙ্গে জবাব দেন। নবী মুহাম্মাদ ﷺ-এর নিজের জাতির যে মুশরিকরা তাঁকে অস্বীকার করেছিল, তাদের আগে। ইবন কাসীর তাদের নাম বলেন, উদ্দেশ্যটাও বলেন। আল্লাহ কুরাইশের কাফিরদের হুঁশিয়ার করছেন সেই পরিণতি দেখিয়ে, যা তিনি নামিয়েছিলেন তাদের আগের অস্বীকারকারীদের উপর, যারা ছিল তাদেরই মতো, তাদেরই সমগোত্রীয়। দুনিয়াতেই এসেছিল প্রতিশোধের আঘাত আর যন্ত্রণাদায়ক শাস্তি। তাঁর পাঠে তালিকাটা মক্কার সামনে তুলে ধরা হয়েছে, যাতে শ্রোতারা এতে নিজেদের আচরণ চিনতে পারে আর একই পরিণতির ভয় করে।"
+          },
+          {
+            "en": "Al-Qurtubi puts the same point as a likeness. As these deny, so those denied, and the punishment came down on them; He reminded them of the news of the deniers before them and made them fear what had seized them. Ma'arif al-Qur'an hears a second voice in the list. The preceding verses told how the disbelievers rejected the prophethood of the Prophet ﷺ and the Hereafter, and this, it says, upset him. So Allah consoles him with the stories of earlier prophets and their peoples, so that he should not lose heart.",
+            "bn": "কুরতুবী একই কথা বলেন তুলনা দিয়ে। এরা যেমন অস্বীকার করছে, ওরাও তেমনি অস্বীকার করেছিল, আর শাস্তি ওদের উপর নেমে এসেছিল। আল্লাহ এদের শুনিয়েছেন আগের অস্বীকারকারীদের খবর, আর ভয় দেখিয়েছেন সেই পাকড়াওয়ের, যা ওদের ধরেছিল। মাআরিফুল কুরআন তালিকার ভেতরে আরেকটি সুর শোনে। আগের আয়াতগুলোতে এসেছে, কাফিররা রাসূল ﷺ-এর নবুওয়াত আর আখিরাত দুটোই অস্বীকার করেছিল। তার ভাষায়, এতে তিনি কষ্ট পেয়েছিলেন। তাই আল্লাহ আগের নবীদের আর তাঁদের জাতির কাহিনি শুনিয়ে তাঁকে সান্ত্বনা দেন, যেন তিনি ভেঙে না পড়েন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denied What, Exactly",
+          "bn": "ঠিক কী অস্বীকার করেছিল"
+        },
+        "p": [
+          {
+            "en": "The verb kadhdhabat has no object in 50:12. The sentence says they denied and leaves the reader to supply what. As-Sa'di supplies the messengers: the nations before them denied their noble messengers and their great prophets. He then pairs each name with its prophet. Noah's people denied Noah (AS), Thamud denied Salih (AS), 'Ad denied Hud (AS), and the brothers of Lut denied Lut (AS). Tanwir al-Miqbas, a commentary attributed to Ibn 'Abbas, adds that Pharaoh and his folk denied Musa (AS). The list's own closing line in 50:14 agrees: all denied the messengers.",
+            "bn": "৫০:১২-এ কাযযাবাত ক্রিয়ার কোনো কর্ম নেই। বাক্যটি শুধু বলে, তারা অস্বীকার করেছিল। কী অস্বীকার করেছিল, তা পাঠককে বুঝে নিতে হয়। সাদী বসান রাসূলদের কথা: আগের জাতিগুলো তাদের সম্মানিত রাসূল আর মহান নবীদের অস্বীকার করেছিল। তারপর তিনি প্রতিটি নামের পাশে তার নবীকে বসিয়ে দেন। নূহের জাতি নূহ (আঃ)-কে, সামূদ সালিহ (আঃ)-কে, ‘আদ হূদ (আঃ)-কে, আর লূতের ভাইয়েরা লূত (আঃ)-কে অস্বীকার করেছিল। ইবন আব্বাসের নামে প্রচলিত তাফসীর তানভীরুল মিকবাস যোগ করে, ফেরাউন ও তার লোকেরা অস্বীকার করেছিল মূসা (আঃ)-কে। তালিকার নিজের সমাপ্তিবাক্যও, ৫০:১৪-এ, একই কথা বলে: সবাই রাসূলদের অস্বীকার করেছিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an fills the gap differently in its rendering of the verse: it, the resurrection, was rejected before them. That fits a list placed straight after the coming forth of 50:11. Maududi, commenting on the verdict that closes the list, joins the two readings. They denied, he writes, the apostleship of their messengers as well as the news those messengers gave, that they would be raised back to life after death.",
+            "bn": "মাআরিফুল কুরআন আয়াতের অনুবাদে ফাঁকটা পূরণ করে অন্যভাবে: তাদের আগে তা, অর্থাৎ পুনরুত্থান, অস্বীকার করা হয়েছিল। তালিকাটা বসেছে ঠিক ৫০:১১-এর বের হয়ে আসার কথার পরে, তাই এ পাঠ জায়গামতো মানিয়ে যায়। মওদূদী তালিকার শেষের রায়টির ব্যাখ্যায় দুই পাঠকে মিলিয়ে দেন। তাঁর ভাষায়, এরা রাসূলদের রিসালাতকেও অস্বীকার করেছিল, আর তাঁদের দেওয়া সেই খবরটাকেও, যে মৃত্যুর পর আবার জীবিত করে ওঠানো হবে।"
+          },
+          {
+            "en": "Ibn Kathir, commenting on the verdict in 50:14, takes the point further. Each nation denied its own messenger, yet whoever denies even one messenger is as if he had denied them all. He cites 26:105, where the people of Noah are said to have denied the messengers, in the plural, though only one was sent to them. Maududi reasons the same way. The message all the messengers brought was one, so to deny one was to deny every one; and these nations, he adds, rejected the very idea that a human being could be sent by Allah.",
+            "bn": "৫০:১৪-এর রায়ের ব্যাখ্যায় ইবন কাসীর কথাটা আরেক ধাপ এগিয়ে নেন। প্রতিটি জাতি অস্বীকার করেছিল নিজের রাসূলকে। কিন্তু যে একজন রাসূলকেও অস্বীকার করে, সে যেন সব রাসূলকেই অস্বীকার করল। প্রমাণ হিসেবে তিনি আনেন ২৬:১০৫, যেখানে বলা হয়েছে নূহের জাতি রাসূলদের অস্বীকার করেছিল। শব্দটা বহুবচন, অথচ তাদের কাছে এসেছিলেন একজনই। মওদূদীর যুক্তিও একই। সব রাসূল একটিই বার্তা এনেছিলেন, তাই একজনকে অস্বীকার করা মানে সবাইকে অস্বীকার করা। তিনি আরও বলেন, এ জাতিগুলো এই ধারণাটাই মানতে রাজি ছিল না যে আল্লাহ কোনো মানুষকে রাসূল করে পাঠাতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Well, and Whose It Was",
+          "bn": "কূপ আর তার বাসিন্দারা"
+        },
+        "p": [
+          {
+            "en": "The second name is the hardest. Ashab ar-Rass appear in 25:38 as well, again only inside a list. Ma'arif al-Qur'an notes that rass has several meanings in Arabic, the best known being a well not built up with bricks or stones. Al-Muyassar renders the name simply as the companions of the well, and at-Tabari carries Mujahid's gloss in a single word: a well. Al-Tustari says the same. Whatever else they were, these people are named after a well.",
+            "bn": "দ্বিতীয় নামটাই সবচেয়ে কঠিন। আসহাবুর রাস ২৫:৩৮ আয়াতেও এসেছে, সেখানেও শুধু এক তালিকার ভেতরে। মাআরিফুল কুরআন জানায়, আরবিতে রাস শব্দের কয়েকটি অর্থ আছে। সবচেয়ে পরিচিত অর্থ এমন কূপ, যা ইট বা পাথর দিয়ে বাঁধানো নয়। মুয়াসসার নামটার অর্থ করেন সোজাসুজি কূপবাসী, আর তাবারী মুজাহিদের ব্যাখ্যা আনেন এক শব্দে: কূপ। তুস্তারীও তা-ই বলেন। এরা আর যা-ই হোক, এদের নাম এসেছে একটা কূপ থেকে।"
+          },
+          {
+            "en": "Who they were is another matter. At-Tabari repeats what he had said earlier: they were a people who rassu their prophet in a well, that is, sank him into it, a reading he carries from 'Ikrima. From ad-Dahhak he relays that ar-Rass is the well in which the companion of Ya-Sin was killed, the man who came running in 36:20. Al-Jalalayn says ar-Rass was the name of a well around which they lived with their livestock, worshipping idols. It is said, he adds, that their prophet was Hanzala ibn Safwan, while others name someone else.",
+            "bn": "কিন্তু এরা কারা ছিল, সে প্রশ্ন আলাদা। তাবারী আগে যা বলে এসেছেন তা আবার বলেন: এরা এমন এক জাতি, যারা নিজেদের নবীকে কূপে ‘রাস্‌সু’ করেছিল, অর্থাৎ কূপে ডুবিয়ে দিয়েছিল। এ পাঠ তিনি আনেন ইকরিমা থেকে। দাহহাক থেকে তিনি বর্ণনা করেন, রাস সেই কূপ, যাতে সূরা ইয়াসীনের সেই ব্যক্তিকে হত্যা করা হয়েছিল, ৩৬:২০ আয়াতে যিনি দৌড়ে এসেছিলেন। জালালাইন বলেন, রাস ছিল একটা কূপের নাম। তার চারপাশে তারা পশুপাল নিয়ে বাস করত আর মূর্তিপূজা করত। তিনি যোগ করেন, বলা হয়, তাদের নবী ছিলেন হানযালা ইবন সাফওয়ান। আবার কেউ কেউ অন্য একজনের নাম বলেন।"
+          },
+          {
+            "en": "A third line ties the name to Shu'ayb (AS). Tanwir al-Miqbas places ar-Rass near al-Yamama and says its people were the folk of Shu'ayb, who denied him. At-Tabari, in his text filed under 50:13, carries Qatada's report that the people of the thicket and the people of ar-Rass were two nations to whom Allah sent one prophet, Shu'ayb, and that He punished them with two different punishments. Al-Muyassar names the people of the thicket in 50:14 as Shu'ayb's people, but says nothing about who was sent to ar-Rass. The reports do not agree, and none of them closes the question.",
+            "bn": "তৃতীয় এক ধারা নামটাকে জুড়ে দেয় শুআইব (আঃ)-এর সঙ্গে। তানভীরুল মিকবাস রাসকে বসায় ইয়ামামার কাছে, আর বলে এর অধিবাসীরা ছিল শুআইবের জাতি, যারা তাঁকে অস্বীকার করেছিল। ৫০:১৩-এর ঘরে রাখা তাবারীর লেখায় আছে কাতাদার বর্ণনা: আইকাবাসী আর রাসবাসী ছিল দুটি আলাদা জাতি। আল্লাহ দুজাতির কাছে একজন নবীই পাঠিয়েছিলেন, শুআইবকে, আর তাদের শাস্তি দিয়েছিলেন দুই রকম শাস্তিতে। মুয়াসসার ৫০:১৪-এর আইকাবাসীদের বলেন শুআইবের জাতি, কিন্তু রাসের কাছে কে এসেছিলেন সে বিষয়ে কিছু বলেন না। বর্ণনাগুলো মেলে না, আর কোনোটাই প্রশ্নটার মীমাংসা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Full Story or None",
+          "bn": "পুরো কাহিনি, নাকি কিছুই না"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, citing ad-Dahhak and other commentators, gives a full narrative. When the people of Salih (AS) were destroyed, a remnant of about 4,000 who had believed in him escaped. They left their homeland for Hadramawt in Yemen, with Salih among them, and settled by a well. In later generations their descendants took to idols; a prophet was sent to them, and they killed him. They were destroyed, the well their lives depended on fell useless, and their dwellings lay empty. Ma'arif links this to 22:45: many an abandoned well, and many a lofty palace.",
+            "bn": "মাআরিফুল কুরআন দাহহাক ও অন্য তাফসীরকারদের সূত্রে পুরো একটা কাহিনি দেয়। সালিহ (আঃ)-এর জাতি যখন ধ্বংস হলো, তাঁর প্রতি ঈমান আনা প্রায় ৪,০০০ মানুষের একটি অবশিষ্ট দল রক্ষা পেয়েছিল। তারা নিজেদের দেশ ছেড়ে ইয়েমেনের হাদরামাউতে চলে যায়, সালিহ (আঃ)-ও ছিলেন তাদের সঙ্গে। সেখানে এক কূপের পাশে তারা বসতি গড়ে। পরের প্রজন্মে তাদের বংশধরেরা মূর্তিপূজায় জড়িয়ে পড়ে। তাদের কাছে একজন নবী পাঠানো হলে তারা তাঁকে হত্যা করে। তারা ধ্বংস হয়, যে কূপের উপর তাদের জীবন নির্ভর করত তা অকেজো হয়ে যায়, ঘরবাড়ি পড়ে থাকে জনশূন্য। মাআরিফুল কুরআন এর সঙ্গে জুড়ে দেয় ২২:৪৫: কত পরিত্যক্ত কূপ, কত সুউচ্চ প্রাসাদ।"
+          },
+          {
+            "en": "Maududi takes the opposite course. Ar-Rass, he notes, is mentioned in 25:38 and here only among nations that rejected their prophets, with no further detail. Arab tradition knows two places of that name, one in Najd and one in northern Hijaz, and it is hard to say which was their home. No reliable detail of their story, he writes, survives in any tradition; the most that can be said with certainty is that they threw their prophet into a well. He adds that so brief an allusion suggests the Arabs of that time knew of them.",
+            "bn": "মওদূদী হাঁটেন উল্টো পথে। তিনি খেয়াল করান, ২৫:৩৮ আয়াতে আর এখানে রাসবাসীদের নাম এসেছে শুধু নবীদের প্রত্যাখ্যানকারী জাতিগুলোর সারিতে, এর বেশি কোনো বিবরণ নেই। আরবের ঐতিহ্যে রাস নামে দুটি জায়গা পরিচিত, একটি নজদে, অন্যটি উত্তর হিজাযে। এদের বাসস্থান কোনটি ছিল, তা বলা কঠিন। তাঁর ভাষায়, কোনো বর্ণনাতেই এদের কাহিনির নির্ভরযোগ্য বিবরণ টিকে নেই। নিশ্চিত করে বড়জোর এটুকু বলা যায় যে তারা নিজেদের নবীকে কূপে ফেলে দিয়েছিল। তিনি আরও বলেন, এত সংক্ষিপ্ত ইঙ্গিত দেখে মনে হয়, সে যুগের আরবরা এদের কথা জানত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thamud, 'Ad and One King",
+          "bn": "সামূদ, ‘আদ আর এক রাজা"
+        },
+        "p": [
+          {
+            "en": "The next names are better known. Thamud, says Ma'arif al-Qur'an, were the people of Salih (AS), whose story the Qur'an repeats several times. 'Ad, it says, were proverbial for their size, their physical strength and their power, and for the strength that came to them through their children. Hud (AS) was sent to them, and in the end they were destroyed by the punishment of a windstorm. As-Sa'di, as noted, gives each its prophet: Thamud denied Salih, and 'Ad denied Hud. Ibn Kathir names both inside the list and adds nothing to them here.",
+            "bn": "পরের নামগুলো বেশি পরিচিত। মাআরিফুল কুরআন বলে, সামূদ ছিল সালিহ (আঃ)-এর জাতি, যাদের কাহিনি কুরআনে বারবার এসেছে। আর ‘আদ ছিল প্রবাদতুল্য, দেহের আকারে, শারীরিক শক্তিতে আর ক্ষমতায়, সেই সঙ্গে সন্তানসন্ততি থেকে পাওয়া শক্তিতেও। তাদের কাছে পাঠানো হয়েছিল হূদ (আঃ)-কে। শেষে ঝড়ো বাতাসের শাস্তিতে তারা ধ্বংস হয়ে যায়। আগেই যেমন এসেছে, সাদী প্রত্যেকের পাশে তার নবীকে বসান: সামূদ অস্বীকার করেছিল সালিহকে, ‘আদ অস্বীকার করেছিল হূদকে। ইবন কাসীর এখানে দুটো নাম তালিকার ভেতরে উল্লেখ করেন, এর বেশি কিছু যোগ করেন না।"
+          },
+          {
+            "en": "Then comes Fir'awn, and with him the list changes shape: every other name in the two verses is a people, and this one is a single man. Ma'arif al-Qur'an explains the word as the title of the Egyptian king, notorious for his tyranny. Maududi pauses on the change. Pharaoh alone is named, he writes, because he had so dominated his people that they had no opinion or will of their own, and so he was held responsible for their deviation. Yet that does not absolve them, he adds: they answer for the weakness that let one man rule them so completely.",
+            "bn": "তারপর আসে ফেরাউন, আর তালিকার চেহারা বদলে যায়। দুই আয়াতের বাকি সব নাম একেকটি জাতির, এটি একজন মানুষের। মাআরিফুল কুরআন শব্দটির ব্যাখ্যা দেয়: মিসরের রাজার উপাধি, যে তার জুলুমের জন্য কুখ্যাত। মওদূদী এই বদলটাতেই থামেন। তাঁর মতে, শুধু ফেরাউনের নাম এসেছে, কারণ সে নিজের জাতির উপর এমনভাবে চেপে বসেছিল যে তাদের নিজস্ব মত বা ইচ্ছা বলে কিছু ছিল না। তাই তাদের বিপথে যাওয়ার দায় চাপানো হয়েছে তার ঘাড়ে। তবে এতে জাতি দায়মুক্ত হয় না, তিনি যোগ করেন। একজন মানুষকে নিজেদের উপর এতটা চেপে বসতে দেওয়ার দুর্বলতার জবাব তাদেরই দিতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Flood and a Foul Lake",
+          "bn": "মহাপ্লাবন আর দুর্গন্ধময় হ্রদ"
+        },
+        "p": [
+          {
+            "en": "The two verses open and close on the best-known endings. For the people of Noah (AS), Ibn Kathir recalls the drowning Allah sent on them, a flood that covered all the people of the earth. Ma'arif al-Qur'an recalls instead the length of the call: Nuh preached to his people for 950 years, and in answer they not only rejected him but put him through many hardships. The first name on the list is a people given a very long time to listen, who still refused.",
+            "bn": "দুই আয়াত শুরু আর শেষ হয়েছে সবচেয়ে পরিচিত দুই পরিণতি দিয়ে। নূহ (আঃ)-এর জাতির বেলায় ইবন কাসীর মনে করিয়ে দেন সেই ডুবিয়ে মারার কথা, যা আল্লাহ তাদের উপর পাঠিয়েছিলেন, এমন প্লাবন যা পৃথিবীর সব মানুষকে ঘিরে ফেলেছিল। মাআরিফুল কুরআন বরং মনে করায় দাওয়াতের দৈর্ঘ্য। নূহ (আঃ) ৯৫০ বছর তাঁর জাতিকে দাওয়াত দিয়েছিলেন। জবাবে তারা শুধু তাঁকে প্রত্যাখ্যানই করেনি, নানা কষ্টও দিয়েছিল। তালিকার প্রথম নামটি তাই এমন এক জাতির, যারা শোনার জন্য দীর্ঘ সময় পেয়েছিল, তবু ফিরিয়ে দিয়েছিল।"
+          },
+          {
+            "en": "The last name is ikhwan Lut, the brothers of Lut. Ibn Kathir explains them as the nation to whom he was sent, the people of Sodom and the settlements around it in the low valley. Allah, he writes, made the earth swallow them and turned their land into a foul, stinking lake, because of their disbelief, their tyranny and their opposition to the truth. Ma'arif al-Qur'an and Tanwir al-Miqbas both read the phrase plainly as the people of Lut (AS). None of the commentaries fetched for these verses pauses on the word brothers, and this article does not guess at it.",
+            "bn": "শেষ নামটি ইখওয়ানু লূত, লূতের ভাইয়েরা। ইবন কাসীর ব্যাখ্যা করেন, এরা সেই জাতি যাদের কাছে তাঁকে পাঠানো হয়েছিল: নিচু উপত্যকার সাদুম আর তার আশপাশের জনপদের অধিবাসীরা। তাঁর ভাষায়, আল্লাহ তাদেরসহ মাটি ধসিয়ে দেন আর তাদের দেশকে বানিয়ে দেন এক নোংরা, দুর্গন্ধময় হ্রদ। কারণ ছিল তাদের কুফর, সীমালঙ্ঘন আর সত্যের বিরোধিতা। মাআরিফুল কুরআন আর তানভীরুল মিকবাস দুটোই কথাটার সরল অর্থ করে: লূত (আঃ)-এর জাতি। এ দুই আয়াতের জন্য সংগৃহীত কোনো তাফসীর ভাইয়েরা শব্দটা নিয়ে আলাদা করে থামেনি, তাই এ প্রবন্ধও তা নিয়ে অনুমান করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Name for Anyone Living",
+          "bn": "আজকের কারও নাম এ তালিকায় নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. These verses name nations that denied their messengers, and the next verse says that Allah's threat fell due on them. They describe exactly that and nothing more. The judgement was Allah's own, carried out on peoples long gone. The commentaries fetched here identify no living people with ar-Rass, with Sodom or with any other name on the list, and no reader should. The verses give no licence to any person or group to call another community the heirs of these nations, or to treat anyone as marked for their fate.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ দুই আয়াত সেই জাতিগুলোর নাম বলে, যারা নিজেদের রাসূলদের অস্বীকার করেছিল। আর পরের আয়াত জানায়, আল্লাহর হুঁশিয়ারি তাদের উপর সত্য হয়ে নেমেছিল। আয়াতগুলো ঠিক এটুকুই বলে, এর বেশি নয়। ফয়সালা ছিল আল্লাহর নিজের, আর তা কার্যকর হয়েছিল বহু আগে বিলীন হয়ে যাওয়া জাতিগুলোর উপর। এখানে সংগৃহীত তাফসীরগুলো আজকের কোনো জনগোষ্ঠীকে রাসবাসী, সাদুমবাসী বা তালিকার অন্য কোনো নামের সঙ্গে মিলিয়ে দেয়নি, আর কোনো পাঠকেরও তা করা উচিত নয়। কোনো জাতিকে এদের উত্তরসূরি বলে দাগানোর, বা কাউকে এদের পরিণতির যোগ্য ঠাওরানোর কোনো অনুমতি এ আয়াত কোনো মানুষ বা দলকে দেয় না।"
+          },
+          {
+            "en": "The denial, in every case, belongs to the people who heard; the verses record nothing against the messengers sent to them. On hadith, none of the commentaries fetched for 50:12 and 50:13 attaches a narration to these two verses. The reports the commentators bring nearby, on Tubba' in 50:14 and on the raising again in 50:15, belong to those verses and are left to them. No occasion of revelation is given for these lines in the sources fetched either. What stands here is the Qur'an's own list, read by its commentators.",
+            "bn": "প্রতিটি ক্ষেত্রে অস্বীকারের দায় তাদের, যারা শুনেছিল। যে রাসূলদের পাঠানো হয়েছিল, তাঁদের বিরুদ্ধে আয়াতগুলো কিছুই লেখে না। হাদীসের কথা বললে, ৫০:১২ ও ৫০:১৩-এর জন্য সংগৃহীত কোনো তাফসীর এ দুই আয়াতের সঙ্গে কোনো বর্ণনা জুড়ে দেয়নি। তাফসীরকারেরা আশপাশে যে বর্ণনাগুলো আনেন, ৫০:১৪-এ তুব্বা নিয়ে আর ৫০:১৫-এ আবার সৃষ্টি করা নিয়ে, সেগুলো ওই আয়াতগুলোরই, সেখানেই থাকুক। সংগৃহীত সূত্রে এ দুই আয়াতের কোনো শানে নুযূলও আসেনি। এখানে যা আছে, তা কুরআনের নিজের তালিকা আর তার তাফসীরকারদের পাঠ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Finding My Own Line",
+          "bn": "তালিকায় নিজের লাইন খোঁজা"
+        },
+        "p": [
+          {
+            "en": "Each of these peoples once had a messenger standing in front of it, speaking plainly, and each is remembered now by little more than a name, a well, a flood or a lake. The Prophet ﷺ heard the list as comfort; his deniers were meant to hear it as warning. A reader today can hear it as both: the warning while it is still only a warning, and the comfort on the day doing right is mocked. A few verses on, the surah names what a reminder like this needs to land: a heart, or a hearing given with full attention (50:37).",
+            "bn": "এই জাতিগুলোর প্রত্যেকটির সামনে একদিন একজন রাসূল দাঁড়িয়ে সোজা কথায় সত্য বলেছিলেন। আজ তাদের মনে রাখা হয় প্রায় শুধু একটা নাম দিয়ে, একটা কূপ, একটা প্লাবন বা একটা হ্রদ দিয়ে। নবী ﷺ তালিকাটা শুনেছিলেন সান্ত্বনা হিসেবে, আর তাঁর অস্বীকারকারীদের তা শোনার কথা ছিল হুঁশিয়ারি হিসেবে। আজকের পাঠক দুটো হিসেবেই শুনতে পারেন। হুঁশিয়ারি, যতক্ষণ তা শুধু হুঁশিয়ারি হয়ে আছে। আর সান্ত্বনা, যেদিন ঠিক কাজ করার জন্য ঠাট্টা শুনতে হয়। কয়েক আয়াত পরে সূরাটি বলে দেয়, এমন উপদেশ কাজে লাগাতে কী লাগে: একটা হৃদয়, অথবা পুরো মনোযোগ দিয়ে কান পাতা (৫০:৩৭)।"
+          }
+        ]
+      }
+    ]
+  },
   "50:16": {
     "sections": [
       {

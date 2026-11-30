@@ -38491,6 +38491,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Nothing the earth takes from you is lost to Allah; live knowing that His knowledge holds every part of you for the return, and His record keeps your whole life.",
     "lessonBn": "মাটি আপনার যা কিছু নিয়ে নেয়, তার কিছুই আল্লাহর কাছে হারায় না। এ কথা মনে রেখে বাঁচুন যে, ফিরে আসার দিনের জন্য তাঁর জ্ঞান আপনার প্রতিটি অংশ ধরে রাখে, আর তাঁর কিতাব ধরে রাখে আপনার গোটা জীবন।"
+  },
+  "50:12-13": {
+    "reflectionEn": "Six names in two short verses, and not one story told in full: the people of Noah, the people of the well, Thamud, 'Ad, Pharaoh, the brothers of Lot. The list comes straight after rain that brings dead land back to life, and the words: so will be the coming forth. People who doubt they will be raised are shown others who heard the same message and refused it. The same list consoles the Messenger ﷺ: he is not the first to be called a liar. Each of these names once had a messenger standing before it, speaking plainly. Now the names are the warning. When the truth is spoken to me plainly, perhaps by someone I know, do I listen, or only wait for it to pass?",
+    "reflectionBn": "দুটি ছোট আয়াতে ছয়টি নাম, অথচ কোনো কাহিনিই পুরোটা বলা হয়নি: নূহের জাতি, কূপবাসী, সামূদ, ‘আদ, ফেরাউন আর লূতের ভাইয়েরা। তালিকাটা আসে ঠিক সেই বৃষ্টির কথার পরে, যা মরা মাটিকে আবার জাগিয়ে তোলে, আর তার সঙ্গে এই বাক্য: এভাবেই হবে বের হয়ে আসা। আবার ওঠানো হবে, এ কথা যারা মানতে চায় না, তাদের সামনে রাখা হলো আগের সেই মানুষদের, যারা একই বার্তা শুনে ফিরিয়ে দিয়েছিল। একই তালিকা রাসূল ﷺ-কে সান্ত্বনাও দেয়: মিথ্যাবাদী বলার অপবাদ প্রথম তিনিই শোনেননি। প্রতিটি নামের সামনে একদিন একজন রাসূল দাঁড়িয়ে পরিষ্কার কথায় সত্য বলেছিলেন। আজ নামগুলো নিজেরাই সতর্কবাণী। কেউ যখন আমাকে সোজা কথায় সত্যটা বলে, হয়তো খুব চেনা কেউ, আমি কি কান পেতে শুনি, নাকি কথাটা পার হয়ে যাওয়ার অপেক্ষায় থাকি?",
+    "pointsEn": [
+      "When I hear a warning I already know by heart, does it still reach me, or has familiarity worn it smooth?",
+      "Which truth am I putting off at present only because of who brings it to me?",
+      "When I am mocked for holding to what is right, do I remember that the messengers themselves were denied, and carry on with patience?",
+      "If my life were reduced to one line in a list, what would that line say I did with the truth I was given?",
+      "Do I read the fall of past nations as history about other people, or as a reminder addressed to me?"
+    ],
+    "pointsBn": [
+      "যে সতর্কবাণী আমার মুখস্থ, তা কি এখনো আমার ভেতরে পৌঁছায়? নাকি শুনতে শুনতে তার ধার ক্ষয়ে গেছে?",
+      "কোন সত্যটা আমি এখনো ঠেকিয়ে রেখেছি শুধু এই কারণে যে কথাটা কে বলছে তা আমার পছন্দ নয়?",
+      "ঠিক কাজে অটল থাকার জন্য কেউ ঠাট্টা করলে আমি কি মনে রাখি যে রাসূলদেরকেও অস্বীকার করা হয়েছিল? আর তা মনে রেখে কি ধৈর্য ধরে চলতে থাকি?",
+      "আমার গোটা জীবনকে যদি কোনো তালিকার এক লাইনে নামিয়ে আনা হয়, পাওয়া সত্যটা নিয়ে আমি কী করেছি, সেই লাইন কী বলবে?",
+      "আগের জাতিগুলোর পতনকে আমি কি অন্যদের ইতিহাস হিসেবে পড়ি, নাকি আমাকেই উদ্দেশ করে বলা উপদেশ হিসেবে?"
+    ],
+    "lessonEn": "Hear the truth you are given while it is still a warning, and if you are denied for speaking it, remember that the messengers were denied before you.",
+    "lessonBn": "সত্যটা যতক্ষণ সতর্কবাণী হয়ে আছে, ততক্ষণেই তা শুনে নিন। আর সত্য বলার জন্য কেউ অস্বীকার করলে মনে রাখুন, আপনার আগে রাসূলদেরকেও অস্বীকার করা হয়েছিল।"
   }
 };
 
