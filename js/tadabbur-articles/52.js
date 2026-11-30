@@ -11,6 +11,154 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "52:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Surah Opened by a Mountain",
+          "bn": "এক পাহাড় দিয়ে সূরার শুরু"
+        },
+        "p": [
+          {
+            "en": "Wa t-Tur: and by the Mount. The verse is a single Arabic word, and it gives Surah at-Tur its name. Al-Qurtubi records that the whole surah is Makki in the view of everyone, forty-nine verses long, and al-Baghawi and Ibn Kathir also label it Makki. Every commentary read for this verse takes the opening as an oath: al-Muyassar begins, Allah swore by at-Tur, and al-Baghawi ends his short note, Allah swore by it. The Mount is the first of six things sworn by in 52:1 to 52:6, and the sworn statement they lead to comes only in 52:7.",
+            "bn": "ওয়াত তূর: শপথ তূর পাহাড়ের। আয়াতটি আরবিতে একটিমাত্র শব্দ, আর এ থেকেই সূরা তূরের নাম। কুরতুবী লিখেছেন, সবার মতেই পুরো সূরাটি মাক্কী, আয়াত উনপঞ্চাশটি। বাগাভী আর ইবন কাসীরও একে মাক্কী বলেছেন। এ আয়াতের জন্য পড়া প্রতিটি তাফসীর শুরুর শব্দটিকে শপথ হিসেবে পড়ে। মুয়াসসারের প্রথম কথাই হলো, আল্লাহ তূরের শপথ করেছেন। বাগাভী তাঁর ছোট্ট টীকা শেষ করেন এই বলে যে, আল্লাহ এর শপথ করেছেন। ৫২:১ থেকে ৫২:৬ পর্যন্ত ছয়টি জিনিসের শপথ, পাহাড় তার প্রথমটি। যে কথার জন্য এত শপথ, সেটা আসে কেবল ৫২:৭ আয়াতে।"
+          },
+          {
+            "en": "Al-Muyassar explains all six oaths in one sentence: the Mount, then a written Book, which it takes as the Qur'an in open pages, then the frequented House in the heaven, the raised roof, which is the nearest sky, and the sea filled with water. The Book inscribed on parchment unrolled, in 52:2 and 52:3, Ibn Kathir explains either as the Preserved Tablet or as the revealed books that people recite. Those two verses, and the House and the sea already studied at 52:4 and 52:6, are left to their own pages. This article stays with the mountain.",
+            "bn": "মুয়াসসার ছয়টি শপথই একটি বাক্যে বুঝিয়ে দেয়। প্রথমে পাহাড়। তারপর লিখিত কিতাব, তার মতে খোলা পাতায় কুরআন। তারপর আসমানের আবাদ ঘর, উঁচু ছাদ মানে নিকটতম আকাশ, আর পানিতে ভরা সমুদ্র। ৫২:২ ও ৫২:৩ আয়াতে খোলা চামড়ার পাতায় লেখা যে কিতাবের কথা, ইবন কাসীর তার দুটি ব্যাখ্যা দেন: হয় লাওহে মাহফূয, নয়তো মানুষ যেসব নাযিলকৃত কিতাব পড়ে। ওই দুই আয়াত তাদের নিজ জায়গায় আলোচিত হবে। ঘর আর সমুদ্র নিয়ে আলোচনা আগেই হয়েছে ৫২:৪ ও ৫২:৬ আয়াতে। এ লেখা থাকবে শুধু পাহাড়টির সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nearly Every Answer Names Musa",
+          "bn": "প্রায় সব উত্তরে মূসা (আঃ)"
+        },
+        "p": [
+          {
+            "en": "What is at-Tur? Most of the commentaries give the same first answer. Al-Muyassar: the mountain on which Allah, glorified and exalted, spoke to Musa (AS). Al-Qurtubi: the name of the mountain on which Allah spoke to Musa. Al-Baghawi adds a location: the mountain on which Allah spoke to Musa, in the Holy Land. At-Tabari's gloss is plainer, the mountain that is called at-Tur, and he says he has already explained the word, with its evidence and the disagreement over it, earlier in his work, so he does not repeat it here.",
+            "bn": "তূর কী? বেশিরভাগ তাফসীর প্রথমে একই উত্তর দেয়। মুয়াসসার বলে, এ সেই পাহাড়, যার উপর মহান আল্লাহ মূসা (আঃ)-এর সঙ্গে কথা বলেছিলেন। কুরতুবী বলেন, যে পাহাড়ের উপর আল্লাহ মূসা (আঃ)-এর সঙ্গে কথা বলেছিলেন, তূর তারই নাম। বাগাভী জায়গাটাও বলে দেন: পবিত্র ভূমিতে সেই পাহাড়, যার উপর আল্লাহ মূসা (আঃ)-এর সঙ্গে কথা বলেছিলেন। তাবারীর ব্যাখ্যা আরও সাদামাটা: তূর নামে যে পাহাড়টিকে ডাকা হয়। তিনি জানান, শব্দটির অর্থ, তার সাক্ষ্য আর এ নিয়ে মতভেদ তিনি আগেই তাঁর গ্রন্থে বলে এসেছেন, তাই এখানে আর দোহরাচ্ছেন না।"
+          },
+          {
+            "en": "As-Sa'di says the most about what happened there. The Mount, he writes, is the mountain on which Allah spoke to His prophet Musa ibn 'Imran (AS) and revealed to him the rulings He revealed. In that, he continues, lay a favour to Musa and to his community, one of Allah's great signs and among His blessings, which servants can neither count nor put a price on. Ibn Kathir's example brings in a second prophet: a mountain such as the one on which Allah spoke to Musa (AS), and from which, he adds, He sent 'Isa (AS).",
+            "bn": "সেখানে কী ঘটেছিল, সে কথা সবচেয়ে বেশি বলেন সা'দী। তাঁর ভাষায়, তূর সেই পাহাড়, যার উপর আল্লাহ তাঁর নবী মূসা ইবন ইমরান (আঃ)-এর সঙ্গে কথা বলেছিলেন এবং তাঁর কাছে যে বিধান পাঠানোর ছিল, পাঠিয়েছিলেন। তিনি আরও বলেন, এতে মূসা (আঃ) আর তাঁর উম্মতের প্রতি ছিল বিরাট অনুগ্রহ। এ আল্লাহর মহান নিদর্শনগুলোর একটি, তাঁর এমন নিয়ামত, বান্দারা যার হিসাবও করতে পারে না, দামও দিতে পারে না। ইবন কাসীরের উদাহরণে আসেন আরেক নবী। তিনি বলেন, এমন পাহাড়, যেমনটির উপর আল্লাহ মূসা (আঃ)-এর সঙ্গে কথা বলেছিলেন, আর যেখান থেকে তিনি ঈসা (আঃ)-কে পাঠিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Borrowed Word for Mountain",
+          "bn": "পাহাড়ের এক ধার করা নাম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's one report on this verse is about language. Through Ibn Abi Najih, by two routes, he relays from Mujahid that at-Tur means the mountain in Syriac. Al-Qurtubi relays the same saying of Mujahid with an addition: the mountain meant here is Tur Sina, and as-Suddi, he says, held this too. On this reading tur is first a common word for a mountain, and the addition in al-Qurtubi fixes which mountain the verse intends: the one on which, as the commentators keep repeating, Musa (AS) was spoken to.",
+            "bn": "এ আয়াতে তাবারীর একমাত্র বর্ণনাটি ভাষা নিয়ে। ইবন আবী নাজীহের মাধ্যমে, দুটি সূত্রে, তিনি মুজাহিদ থেকে আনেন: সুরিয়ানি ভাষায় তূর মানে পাহাড়। কুরতুবীও মুজাহিদের একই কথা আনেন, সঙ্গে আরেকটু যোগ করে: এখানে উদ্দেশ্য তূরে সীনা, আর সুদ্দীও এ কথাই বলেছেন। এ ব্যাখ্যায় তূর আগে পাহাড়ের সাধারণ একটা নাম। কুরতুবীর যোগ করা অংশটি বলে দেয়, আয়াতে কোন পাহাড়ের কথা। তাফসীরকারেরা বারবার যে পাহাড়ের কথা বলেন, যার উপর মূসা (আঃ)-এর সঙ্গে কথা বলা হয়েছিল, এ সেই পাহাড়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an names a different language. Tur in Hebrew, it says, means a mountain that has trees, and its English translator adds in brackets that a mountain without trees is a jabal. So two sources give two languages for the same word, Syriac in Mujahid's saying and Hebrew in Ma'arif, and neither offers evidence for its choice in the text read here. This article reports both and settles neither.",
+            "bn": "মাআরিফুল কুরআন অন্য এক ভাষার নাম বলে। তার মতে হিব্রু ভাষায় তূর মানে গাছপালা আছে এমন পাহাড়। ইংরেজি অনুবাদক বন্ধনীর ভেতরে জুড়ে দেন, গাছহীন পাহাড়কে বলে জাবাল। একই শব্দের উৎস নিয়ে তাহলে দুই সূত্রে দুই ভাষা। মুজাহিদের কথায় সুরিয়ানি, মাআরিফে হিব্রু। এখানে পড়া লেখায় কেউই নিজের পক্ষে প্রমাণ দেননি। এ লেখা দুটো মতই জানিয়ে রাখছে, কোনোটির পক্ষে রায় দিচ্ছে না।"
+          },
+          {
+            "en": "The point about trees has older support. Ibn Kathir writes that at-Tur is the mountain on which there are trees; a mountain without trees is not called a tur, only a jabal. Al-Qurtubi relays a close version from Ibn 'Abbas: every mountain that grows things is a tur, and one that grows nothing is not. The two use it differently. Ibn Kathir gives the definition and then Musa's mountain as his example, while al-Qurtubi lists it as a separate view, introduced with qila, it is said, and refers the reader to his fuller discussion in al-Baqara.",
+            "bn": "গাছের কথাটির পেছনে পুরোনো সমর্থনও আছে। ইবন কাসীর লেখেন, তূর হলো সেই পাহাড়, যেখানে গাছপালা আছে। যে পাহাড়ে গাছ নেই, তাকে তূর বলা হয় না, বলা হয় জাবাল। কুরতুবী ইবন আব্বাস (রাঃ) থেকে প্রায় একই কথা আনেন: যে পাহাড়ে কিছু জন্মায় তা-ই তূর, আর যাতে কিছু জন্মায় না তা তূর নয়। তবে দুজন কথাটা কাজে লাগান দুভাবে। ইবন কাসীর সংজ্ঞাটা দিয়ে উদাহরণ হিসেবে আনেন মূসা (আঃ)-এর পাহাড়। কুরতুবী একে আলাদা এক মত হিসেবে রাখেন, 'বলা হয়' কথাটি দিয়ে শুরু করে। আর পাঠককে পাঠিয়ে দেন সূরা বাকারায় তাঁর বিস্তারিত আলোচনার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sinai, Zayta or Madyan",
+          "bn": "সীনা, যায়তা না মাদইয়ান"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then lists views on which mountain is meant. Muqatil ibn Hayyan says there are two turs, one called Tur Sina and the other Tur Zayta, so named because they grow the fig and the olive. The Qur'an pairs those trees with a mountain in 95:1 and 95:2, where the fig, the olive and Tur Sinin are sworn by together. Al-Qurtubi does not draw that link here; it is noted only as a passage to read alongside.",
+            "bn": "এরপর কুরতুবী কোন পাহাড় উদ্দেশ্য, সে বিষয়ে কয়েকটি মত সাজান। মুকাতিল ইবন হাইয়ান বলেন, তূর দুটি। একটির নাম তূরে সীনা, অন্যটির তূরে যায়তা। এমন নাম, কারণ এ দুই পাহাড়ে ডুমুর আর যয়তুন জন্মায়। কুরআনও ৯৫:১ ও ৯৫:২ আয়াতে এই দুই গাছের সঙ্গে একটি পাহাড়ের নাম একসঙ্গে এনেছে: ডুমুর, যয়তুন আর তূরে সীনীনের শপথ। তবে কুরতুবী এখানে এ সংযোগ টানেননি। শুধু পাশাপাশি পড়ার মতো আয়াত হিসেবে এর উল্লেখ করা হলো।"
+          },
+          {
+            "en": "Another view, again introduced with qila, says it is a mountain in Madyan named Zubayr, and al-Qurtubi quotes al-Jawhari: az-Zubayr is the mountain on which Allah spoke to Musa (AS). Al-Qurtubi then adds a note in his own voice: Madyan is in the Holy Land, and it is the town of Shu'ayb (AS). Ma'arif al-Qur'an says that Mount Sinai is situated in the land of Madyan, where Musa (AS) had the honour of Allah speaking to him. Al-Baghawi says only that the mountain is in the Holy Land.",
+            "bn": "আরেকটি মত, সেটাও 'বলা হয়' দিয়ে শুরু, বলে: এ মাদইয়ানের এক পাহাড়, নাম যুবাইর। কুরতুবী এখানে জাওহারীর কথা আনেন: যুবাইর সেই পাহাড়, যার উপর আল্লাহ মূসা (আঃ)-এর সঙ্গে কথা বলেছিলেন। তারপর কুরতুবী নিজের পক্ষ থেকে একটি টীকা জুড়ে দেন। মাদইয়ান পবিত্র ভূমিতেই, শুআইব (আঃ)-এর জনপদ। মাআরিফুল কুরআন বলে, সিনাই পাহাড় মাদইয়ানের ভূমিতে অবস্থিত। সেখানেই মূসা (আঃ) আল্লাহর সঙ্গে কথোপকথনের সম্মান পেয়েছিলেন। বাগাভী শুধু এটুকু বলেন যে, পাহাড়টি পবিত্র ভূমিতে।"
+          },
+          {
+            "en": "These are different claims about naming and place, and the texts read for this verse do not resolve them. Mujahid and as-Suddi name Tur Sina; Muqatil names two mountains; another view names Zubayr in Madyan; Ma'arif places Sinai in Madyan's land; al-Baghawi says the Holy Land. This article does not choose among them, and it adds no map or modern identification, since none of the commentaries read here offers any. What most of them share is the fact they begin with: this is the mountain where Allah spoke to Musa (AS).",
+            "bn": "নাম আর জায়গা নিয়ে এগুলো আলাদা আলাদা দাবি, আর এ আয়াতের জন্য পড়া লেখাগুলো এর মীমাংসা করে না। মুজাহিদ ও সুদ্দী বলেন তূরে সীনা। মুকাতিল বলেন দুটি পাহাড়। আরেক মতে মাদইয়ানের যুবাইর। মাআরিফ সিনাইকে রাখে মাদইয়ানের ভূমিতে। বাগাভী বলেন পবিত্র ভূমি। এ লেখা এদের কোনোটিকে বেছে নিচ্ছে না। কোনো মানচিত্র বা আধুনিক শনাক্তকরণও যোগ করছে না, কারণ এখানে পড়া কোনো তাফসীর তা দেয়নি। তাঁদের বেশিরভাগ যে কথা দিয়ে শুরু করেন, সেটাই সবার মিলের জায়গা: এ সেই পাহাড়, যেখানে আল্লাহ মূসা (আঃ)-এর সঙ্গে কথা বলেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Oath Is For",
+          "bn": "শপথটা কিসের জন্য"
+        },
+        "p": [
+          {
+            "en": "Why swear by a mountain? Al-Qurtubi gives three words for the purpose: Allah swore by it to honour it, to ennoble it, and to bring to mind the signs that are in it. Ma'arif al-Qur'an says much the same, that the oath by Tur carries a special significance and honour for the mount, and then adds a second meaning: it also signifies that Allah revealed injunctions for people to follow, and that compliance with them is obligatory. On these readings the honour points past the rock to what was given there.",
+            "bn": "একটা পাহাড়ের শপথ কেন? কুরতুবী উদ্দেশ্যটা বলেন তিনটি শব্দে: আল্লাহ এর শপথ করেছেন একে সম্মান দিতে, মর্যাদা বাড়াতে, আর এতে যেসব নিদর্শন আছে সেগুলো মনে করিয়ে দিতে। মাআরিফুল কুরআনও প্রায় একই কথা বলে: তূরের শপথে পাহাড়টির বিশেষ গুরুত্ব আর সম্মান প্রকাশ পায়। তারপর সে আরেকটি অর্থ যোগ করে। এ শপথ এটাও বোঝায় যে আল্লাহ মানুষের মানার জন্য বিধান নাযিল করেছেন, আর সেগুলো মেনে চলা আবশ্যক। এসব ব্যাখ্যায় সম্মানটা পাথর ছাড়িয়ে গিয়ে পৌঁছায় সেখানে যা দেওয়া হয়েছিল তার কাছে।"
+          },
+          {
+            "en": "As-Sa'di reads the oath as one part of a whole. Allah, he says, swears by these great matters, which contain lofty wisdom, upon the resurrection and the recompense of the God-fearing and of those who deny. The mountain belongs in that list because of what happened on it: speech to Musa (AS), rulings revealed, and a favour to him and to his community. Al-Muyassar likewise reads 52:1 to 52:6 as one chain of oaths, which sets the mountain beside the House, the raised roof and the sea.",
+            "bn": "সা'দী শপথটিকে পড়েন একটা পুরো ছবির অংশ হিসেবে। তিনি বলেন, গভীর হিকমতে ভরা এসব মহান জিনিসের শপথ আল্লাহ করেছেন পুনরুত্থান আর প্রতিদানের উপর, মুত্তাকীদের প্রতিদান আর অস্বীকারকারীদেরও। এ তালিকায় পাহাড়টির জায়গা হয়েছে তার উপর যা ঘটেছিল সে কারণে। সেখানে মূসা (আঃ)-এর সঙ্গে কথা হয়েছিল, বিধান নাযিল হয়েছিল, আর তা ছিল তাঁর ও তাঁর উম্মতের প্রতি অনুগ্রহ। মুয়াসসারও ৫২:১ থেকে ৫২:৬ পর্যন্ত আয়াতগুলোকে শপথের একটিই ধারা হিসেবে পড়ে। তাতে পাহাড় দাঁড়ায় ঘর, উঁচু ছাদ আর সমুদ্রের পাশে।"
+          },
+          {
+            "en": "Ibn Kathir frames the oaths by what they prove. Allah swears, he writes, by His creations that point to His immense power, that His punishment will fall on His enemies and that none can avert it from them. That sworn statement is the subject of 52:7 and 52:8, and this article only points to it. The verses describe what the text describes. They license nothing against any living person or community, and naming anyone as Allah's enemy is no part of what this oath hands a reader.",
+            "bn": "ইবন কাসীর শপথগুলোকে দেখেন সেগুলো কী প্রমাণ করে তা দিয়ে। তাঁর কথায়, আল্লাহ তাঁর এমন সব সৃষ্টির শপথ করেন, যা তাঁর বিপুল ক্ষমতার দিকে ইশারা করে। শপথটা এই কথার উপর যে, তাঁর শাস্তি তাঁর শত্রুদের উপর পড়বেই, আর কেউ তা তাদের থেকে ঠেকাতে পারবে না। সেই কথাটি ৫২:৭ ও ৫২:৮ আয়াতের বিষয়, এ লেখা শুধু সেদিকে ইশারা করছে। আয়াতগুলো যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এগুলো কোনো অনুমতি দেয় না। কাউকে আল্লাহর শত্রু বলে চিহ্নিত করার দায়িত্ব এ শপথ পাঠকের হাতে তুলে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard in the Maghrib Prayer",
+          "bn": "মাগরিবের নামাযে শোনা সূরা"
+        },
+        "p": [
+          {
+            "en": "No commentary read for this verse gives an occasion of revelation, and none attaches a hadith to the meaning of the word at-Tur. What Ibn Kathir and al-Qurtubi do bring is the surah in the Prophet's own prayer. Al-Bukhari records it in his Sahih, number 765, from Jubayr ibn Mut'im: \"I heard Allah's Messenger ﷺ reciting at-Tur in the Maghrib prayer.\" Muslim records the same report through Malik in his Sahih, number 463. Al-Qurtubi calls it agreed upon, and Ibn Kathir says both Sahihs carry it by way of Malik.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীর নাযিলের প্রেক্ষাপট দেয় না, আর তূর শব্দের অর্থের সঙ্গে কোনো হাদীসও জোড়ে না। ইবন কাসীর ও কুরতুবী যা আনেন, তা হলো নবী ﷺ-এর নিজের নামাযে এ সূরার তিলাওয়াত। বুখারী তাঁর সহীহে, ৭৬৫ নম্বরে, জুবাইর ইবন মুতইম (রাঃ) থেকে বর্ণনা করেন: \"আমি আল্লাহর রাসূল ﷺ-কে মাগরিবের নামাযে সূরা তূর পড়তে শুনেছি।\" মুসলিমও মালিকের সূত্রে একই বর্ণনা তাঁর সহীহে এনেছেন, ৪৬৩ নম্বরে। কুরতুবী একে মুত্তাফাকুন আলাইহি বলেছেন, আর ইবন কাসীর বলেন, দুই সহীহতেই মালিকের সূত্রে এটি আছে।"
+          },
+          {
+            "en": "Ibn Kathir's wording of Jubayr's report adds a line in praise of the Prophet's voice. That line does not appear in either entry fetched for this article, al-Bukhari 765 or Muslim 463, while words very close to it appear in al-Bukhari 769, from al-Bara', about another surah recited in the 'Isha prayer. The shorter wording is quoted here instead. A longer narration from Jubayr, about 52:35 to 52:37, is taken up at 52:36 and is not retold here.",
+            "bn": "ইবন কাসীর জুবাইর (রাঃ)-এর বর্ণনাটি যে শব্দে এনেছেন, তাতে নবী ﷺ-এর কণ্ঠের প্রশংসায় বাড়তি একটি বাক্য আছে। এ লেখার জন্য আনা দুটি বর্ণনায়, বুখারী ৭৬৫ আর মুসলিম ৪৬৩, সে বাক্য নেই। অথচ প্রায় একই কথা পাওয়া যায় বুখারী ৭৬৯-এ, বারা (রাঃ)-এর বর্ণনায়, এশার নামাযে পড়া অন্য এক সূরা প্রসঙ্গে। তাই এখানে ছোট বর্ণনাটিই উদ্ধৃত হলো। ৫২:৩৫ থেকে ৫২:৩৭ আয়াত নিয়ে জুবাইর (রাঃ)-এর একটি দীর্ঘ বর্ণনা আছে। তার আলোচনা ৫২:৩৬ আয়াতে, এখানে তা আবার বলা হচ্ছে না।"
+          },
+          {
+            "en": "Al-Bukhari also records in his Sahih, number 4853, a report from Umm Salama, which Ibn Kathir cites with the same chain. She told the Prophet ﷺ that she was unwell, and he told her to go round the House behind the people, riding. She did so while he was praying beside the House, reciting wa t-Tur wa kitabin mastur, the first two verses of this surah. Both reports concern the surah as a whole, recited aloud in prayer. Neither explains what the word at-Tur means, and neither is attached to the meaning of this verse.",
+            "bn": "বুখারী তাঁর সহীহে ৪৮৫৩ নম্বরে উম্মে সালামা (রাঃ)-এর একটি বর্ণনাও এনেছেন। ইবন কাসীর একই সনদে সেটি উল্লেখ করেন। উম্মে সালামা (রাঃ) নবী ﷺ-কে জানালেন যে তিনি অসুস্থ। নবী ﷺ তাঁকে বললেন লোকদের পেছন দিয়ে সওয়ার হয়ে কাবা তাওয়াফ করতে। তিনি তা-ই করলেন। নবী ﷺ তখন কাবার পাশে নামায পড়ছিলেন, পড়ছিলেন ওয়াত তূর, ওয়া কিতাবিম মাসতূর, এ সূরার প্রথম দুই আয়াত। দুটি বর্ণনাই পুরো সূরাটি নিয়ে, নামাযে উচ্চস্বরে তিলাওয়াতের কথা। তূর শব্দের অর্থ কোনোটিই বোঝায় না, আর কোনোটিই এ আয়াতের অর্থের সঙ্গে যুক্ত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mentioned, Not Built Upon",
+          "bn": "যেসব বর্ণনা দূরে রাখা হলো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also states, in his own comment, that at-Tur is one of the mountains of Paradise, and he relays a report attributed to the Prophet ﷺ through Isma'il ibn Ishaq, by way of Kathir ibn 'Abd Allah ibn 'Amr ibn 'Awf from his father from his grandfather, on mountains of Paradise, at-Tur among them. Ma'arif al-Qur'an mentions it as some reports, citing al-Qurtubi. Neither text gives it a grading, and it was not confirmed in a canonical collection for this article, so it is only mentioned here, and nothing is built on it.",
+            "bn": "কুরতুবী নিজের মন্তব্যেও বলেন, তূর জান্নাতের পাহাড়গুলোর একটি। এ প্রসঙ্গে তিনি নবী ﷺ-এর নামে বর্ণিত একটি রিওয়ায়াত আনেন, ইসমাঈল ইবন ইসহাকের মাধ্যমে, কাসীর ইবন আবদুল্লাহ ইবন আমর ইবন আওফ তাঁর পিতা থেকে, তিনি তাঁর দাদা থেকে। বিষয় জান্নাতের কিছু পাহাড়, তূর তার একটি। মাআরিফুল কুরআন কুরতুবীর বরাতে একে 'কিছু বর্ণনা' বলে উল্লেখ করে। কোনো লেখাতেই এর মান বলা নেই। এ লেখার জন্য কোনো প্রামাণ্য হাদীসগ্রন্থে এটি যাচাই করা যায়নি। তাই শুধু উল্লেখ করা হলো, এর উপর কিছুই দাঁড় করানো হচ্ছে না।"
+          },
+          {
+            "en": "The same caution governs what this article says about Musa (AS) and the mountain. The commentaries read for 52:1 say that Allah spoke to him there and revealed rulings to him; in these passages they do not tell the longer accounts given elsewhere in the Qur'an, and this article does not supply those accounts from memory. Where the texts read for this verse stop, the article stops with them.",
+            "bn": "মূসা (আঃ) আর পাহাড়টি নিয়ে এ লেখা যা বলছে, তাতেও একই সতর্কতা। ৫২:১ আয়াতের জন্য পড়া তাফসীরগুলো বলে, সেখানে আল্লাহ তাঁর সঙ্গে কথা বলেছিলেন আর তাঁর কাছে বিধান পাঠিয়েছিলেন। কুরআনের অন্য জায়গায় যে দীর্ঘ কাহিনি আছে, এ অংশে তারা তা বলে না। এ লেখাও স্মৃতি থেকে সেসব জুড়ে দিচ্ছে না। এ আয়াতের জন্য পড়া লেখাগুলো যেখানে থেমেছে, এ লেখাও সেখানেই থামছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Listening Beneath the Mount",
+          "bn": "পাহাড়ের পাদদেশে কান পেতে"
+        },
+        "p": [
+          {
+            "en": "What can a reader carry from one word? Three of the commentators read here tie the mountain's honour to what happened there. Al-Qurtubi speaks of its signs, as-Sa'di of rulings given and a favour beyond counting, Ma'arif of injunctions to be followed. The honour points past the rock to the speech and the guidance. A believer who has the Qur'an has also received words from Allah, and the oath leaves a question: is what I have been given honoured in my life the way this mountain is honoured in the verse?",
+            "bn": "একটি শব্দ থেকে পাঠক কী নিয়ে যাবেন? এখানে পড়া তিনজন তাফসীরকার পাহাড়টির সম্মানকে জুড়েছেন সেখানে যা ঘটেছিল তার সঙ্গে। কুরতুবী বলেন এর নিদর্শনের কথা। সা'দী বলেন দেওয়া বিধান আর অগণিত অনুগ্রহের কথা। মাআরিফ বলে মেনে চলার মতো বিধানের কথা। সম্মানটা তাই পাথর পেরিয়ে পৌঁছায় কালাম আর হিদায়াতের কাছে। যার কাছে কুরআন আছে, সেও আল্লাহর কালাম পেয়েছে। শপথটি তাই একটা প্রশ্ন রেখে যায়: আমাকে যা দেওয়া হয়েছে, আমার জীবনে কি তার সেই সম্মান আছে, যে সম্মান এ আয়াতে পাহাড়টি পেয়েছে?"
+          },
+          {
+            "en": "The two reports in al-Bukhari add a practical edge. The Prophet ﷺ recited this surah aloud in Maghrib, and beside the House while others went round it. Both times, others heard it. Reading it in one's own prayer, listening to it with attention, and letting its opening oath lead on to the sworn warning of 52:7 and the scenes of the Day that begin at 52:9 is one simple way to answer the oath. The mountain was sworn by for what it received; the listener is asked what he will do with what he has received.",
+            "bn": "বুখারীর দুটি বর্ণনা এর সঙ্গে একটা হাতে-কলমে দিক যোগ করে। নবী ﷺ এ সূরা মাগরিবে উচ্চস্বরে পড়েছেন, পড়েছেন কাবার পাশে, যখন অন্যরা তাওয়াফ করছিল। দুবারই অন্যরা তা শুনেছে। নিজের নামাযে এটি পড়া, মন দিয়ে শোনা, আর শুরুর শপথ থেকে এগিয়ে ৫২:৭ আয়াতের সতর্কবাণী ও ৫২:৯ থেকে শুরু হওয়া কিয়ামতের দৃশ্য পর্যন্ত পৌঁছানো, শপথের জবাব দেওয়ার এ এক সহজ পথ। পাহাড়টির শপথ করা হয়েছে সে যা পেয়েছিল তার জন্য। শ্রোতাকে জিজ্ঞেস করা হচ্ছে, সে যা পেয়েছে, তা নিয়ে সে কী করবে।"
+          }
+        ]
+      }
+    ]
+  },
   "52:4": {
     "sections": [
       {

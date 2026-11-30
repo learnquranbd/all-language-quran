@@ -38651,6 +38651,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Treat the time you are given as a respite for turning back, not for defiance, and read Thamud's end as a warning to yourself, never as a verdict on anyone struck today.",
     "lessonBn": "যে সময় দেওয়া হয়েছে, তাকে অবাধ্যতার নয়, ফিরে আসার অবকাশ ভাবুন। আর সামূদের পরিণতি পড়ুন নিজের জন্য সতর্কবাণী হিসেবে, আজ বিপদে পড়া কারও উপর রায় হিসেবে কখনো নয়।"
+  },
+  "52:1": {
+    "reflectionEn": "The surah opens with a single word: wa t-Tur, and by the Mount. Nothing is said about the mountain's height, its stone or its slopes. What makes it worth an oath is what happened on it: there Allah spoke to Musa (AS) and gave him rulings for a whole people. A place is honoured for the revelation it received. That turns the question back on me. Words from Allah have reached my ears many times, in prayer and outside it. Have they changed what I do? The oath does not stop at the mountain; it runs on toward a warning that will surely come to pass. When this surah is recited, do I hear a reminder, or only a beautiful sound?",
+    "reflectionBn": "সূরাটি শুরু হয় একটিমাত্র শব্দে: ওয়াত তূর, শপথ তূর পাহাড়ের। পাহাড়টা কত উঁচু, কোন পাথরে গড়া, ঢাল কেমন, এসবের কিছুই বলা হয় না। শপথের যোগ্য সে হয়েছে তার উপর যা ঘটেছিল সে কারণে। সেখানে আল্লাহ মূসা (আঃ)-এর সঙ্গে কথা বলেছিলেন, আর গোটা এক জাতির জন্য তাঁকে বিধান দিয়েছিলেন। জায়গার মর্যাদা আসে সেখানে নাযিল হওয়া ওহী থেকে। প্রশ্নটা তখন ফিরে আসে আমার দিকেই। আল্লাহর কালাম কতবার আমার কানে এসেছে, নামাযে আর নামাযের বাইরে। আমার কাজে কি তাতে কিছু বদলেছে? শপথ পাহাড়ে থেমে থাকে না, এগিয়ে যায় এক সতর্কবাণীর দিকে, যা ঘটবেই। এ সূরা যখন তিলাওয়াত হয়, আমি কি উপদেশ শুনি, নাকি শুধু সুন্দর একটা সুর?",
+    "pointsEn": [
+      "When I hear a surah recited in prayer, do I follow what it says, or only how it sounds?",
+      "A mountain is honoured for what was revealed on it; what part of my day is actually shaped by what has been revealed to me?",
+      "Which ruling of Allah do I know well but have still not put into practice?",
+      "Do I treat the places where Allah's word is read and remembered with the respect this oath shows to a mountain?",
+      "What would change if I heard each oath in the Qur'an as a call to stop and listen to what comes after it?"
+    ],
+    "pointsBn": [
+      "নামাযে কোনো সূরা তিলাওয়াত শুনলে আমি কি তার কথাগুলো অনুসরণ করি, নাকি শুধু তার সুর?",
+      "একটা পাহাড় মর্যাদা পেয়েছে তার উপর নাযিল হওয়া ওহীর জন্য। আমার দিনের কোন অংশটা সত্যিই আমার কাছে নাযিল হওয়া কালাম দিয়ে গড়া?",
+      "আল্লাহর কোন বিধান আমি ভালো করেই জানি, অথচ এখনো আমলে আনিনি?",
+      "যেখানে আল্লাহর কালাম পড়া হয়, তাঁর জিকির হয়, সেসব জায়গাকে কি আমি সেই সম্মান দিই, যা এ শপথ একটা পাহাড়কে দিয়েছে?",
+      "কুরআনের প্রতিটি শপথকে যদি থেমে গিয়ে পরের কথাটা শোনার ডাক হিসেবে নিতাম, তাহলে কী বদলাত?"
+    ],
+    "lessonEn": "A mountain was sworn by for the revelation it received; honour Allah's word by listening when it is recited and by living the rulings it brings.",
+    "lessonBn": "যে পাহাড়ে ওহী এসেছিল, আল্লাহ তার শপথ করেছেন। তিলাওয়াতের সময় মন দিয়ে শুনে আর তাঁর দেওয়া বিধান মেনে চলে আল্লাহর কালামকে সম্মান করুন।"
   }
 };
 
