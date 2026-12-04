@@ -1203,6 +1203,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "70:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words on the Body",
+          "bn": "দেহের কথা, চারটি শব্দে"
+        },
+        "p": [
+          {
+            "en": "Surah al-Ma'arij portrays the human being as restless and grasping, then names those who are excepted, beginning with those who pray (70:22). Mark by mark the list grows, and just after those who fear their Lord's punishment, from which no one may feel safe (70:27, 70:28), it reaches the body: wa-lladhina hum li-furujihim hafizun, and those who guard their private parts. In Arabic it is four words. The next verse names where no blame falls (70:30); it has its own study, and this article keeps to the guarding.",
+            "bn": "সূরা মাআরিজ মানুষের ছবি আঁকে অস্থির আর লোভী হিসেবে। তারপর জানায় কারা এর বাইরে, শুরু করে নামাযিদের দিয়ে (৭০:২২)। একের পর এক গুণ যোগ হতে থাকে। যারা রবের শাস্তিকে ভয় করে, যে শাস্তি থেকে কেউ নিজেকে নিরাপদ ভাবতে পারে না (৭০:২৭, ৭০:২৮), তাদের ঠিক পরেই তালিকা দেহের কথায় আসে: ওয়াল্লাযীনা হুম লিফুরূজিহিম হাফিযূন, আর যারা নিজেদের লজ্জাস্থান হেফাজত করে। আরবিতে মোট চারটি শব্দ। কোথায় কোনো দোষ নেই, তা বলে পরের আয়াত (৭০:৩০)। সে আয়াতের আলাদা আলোচনা আছে, এ লেখা থাকবে হেফাজতের কথাতেই।"
+          },
+          {
+            "en": "The word for what is guarded is furuj, whose singular, farj, appears in 21:91 and 66:12. The same plural describes the sky in 50:6, which is said to have no furuj, no rifts. The Qur'an names the most private part of a person with a plain word and says nothing further about the body. The weight of the verse falls instead on the people and on what they do: hafizun, guardians. A reader may count that restraint of language as the verse's first lesson, before any commentator has spoken.",
+            "bn": "যা হেফাজত করা হয়, তার নাম ফুরূজ। এর একবচন ফারজ এসেছে ২১:৯১ ও ৬৬:১২ আয়াতে। আর এই বহুবচন শব্দটাই ৫০:৬ আয়াতে আকাশের বর্ণনায় এসেছে: আকাশে কোনো ফুরূজ নেই, অর্থাৎ কোনো ফাটল নেই। মানুষের সবচেয়ে গোপন অঙ্গের নাম কুরআন নেয় সাদামাটা শব্দে, দেহ নিয়ে আর কিছু বলে না। আয়াতের সব ভার গিয়ে পড়ে মানুষগুলোর উপর, আর তাদের কাজের উপর: হাফিযূন, রক্ষকেরা। ভাষার এই সংযমকে পাঠক চাইলে আয়াতের প্রথম শিক্ষা ধরতে পারেন, কোনো তাফসীরকার কথা বলার আগেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named as Guardians",
+          "bn": "পরিচয় যাদের রক্ষক"
+        },
+        "p": [
+          {
+            "en": "The sentence is built like its neighbours in the list: wa-lladhina hum, and those who are, followed by a description. Hafizun is not a verb in the past or present tense but a noun of agent, a name for those who guard. The verse does not say they refrained on some occasion; it says what they are. The same frame holds for those constant in their prayer (70:23) and those fearful of their Lord's punishment (70:27). Each mark in the list is a standing trait, the kind of thing a person is known by.",
+            "bn": "বাক্যটির গড়ন তালিকার পাশের আয়াতগুলোর মতোই: ওয়াল্লাযীনা হুম, আর যারা, তারপর একটি বিশেষণ। হাফিযূন অতীত বা বর্তমান কালের কোনো ক্রিয়া নয়, কর্তাবাচক বিশেষ্য, যারা হেফাজত করে তাদের নাম। আয়াত বলছে না যে কোনো এক উপলক্ষে তারা বিরত থেকেছিল। আয়াত বলছে তারা কেমন মানুষ। নামাযে যারা স্থির (৭০:২৩) আর রবের শাস্তিকে যারা ভয় করে (৭০:২৭), তাদের বেলাতেও একই কাঠামো। তালিকার প্রতিটি গুণ স্থায়ী স্বভাব, যা দিয়ে মানুষকে চেনা যায়।"
+          },
+          {
+            "en": "The order of the words is worth hearing too. The thing guarded comes first, joined by li-, for: li-furujihim hafizun, of their private parts, guardians. Elsewhere the same root takes its object directly, after it. In 33:35 the Qur'an speaks of al-hafizina furujahum, the men who guard their private parts, and in 24:30 believing men are told yahfazu furujahum, to guard their private parts, with a verb of command. None of the commentators consulted for 70:29 remarks on the order, so this article notes it as an observation and builds nothing on it.",
+            "bn": "শব্দগুলোর ক্রমও কান পেতে শোনার মতো। যা হেফাজত করা হয়, তা আগে এসেছে, লি অব্যয়ের সঙ্গে: লিফুরূজিহিম হাফিযূন, নিজেদের লজ্জাস্থানের রক্ষক। অন্য জায়গায় একই ধাতুর কর্ম সরাসরি আসে, পরে। ৩৩:৩৫ আয়াতে কুরআন বলে আল-হাফিযীনা ফুরূজাহুম, যে পুরুষেরা লজ্জাস্থান হেফাজত করে। আর ২৪:৩০ আয়াতে মুমিন পুরুষদের আদেশের ক্রিয়ায় বলা হয়েছে ইয়াহফাযূ ফুরূজাহুম, তারা যেন লজ্জাস্থান হেফাজত করে। ৭০:২৯ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এই ক্রম নিয়ে কিছু বলেনি। তাই এ লেখা কথাটা কেবল লক্ষ করে রাখছে, এর উপর কিছু দাঁড় করাচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glosses That Barely Differ",
+          "bn": "প্রায় এক সুরের ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss is a single line. Ya'ni aqbalahum: he takes furuj as their fronts, and says they guard them 'an kulli ma harrama llahu 'alayhim wad'aha fihi, from everything Allah has forbidden them to place them in. Two words carry his reading. Kull, everything, leaves nothing forbidden outside the guarding. Harrama, has forbidden, makes the divine prohibition the measure: the line is drawn where Allah drew it, not by custom and not by what a person happens to feel at the time.",
+            "bn": "তাবারীর ব্যাখ্যা এক লাইনের। ইয়ানী আকবালাহুম: ফুরূজ বলতে তিনি বোঝেন সামনের অঙ্গ। তারপর বলেন, আল্লাহ যেখানে তা রাখা তাদের জন্য হারাম করেছেন, তার সবকিছু থেকে তারা তা হেফাজত করে: আন কুল্লি মা হাররামাল্লাহু আলাইহিম ওয়াদআহা ফীহি। তাঁর ব্যাখ্যার ভার বহন করে দুটি শব্দ। কুল্ল, সবকিছু, কোনো হারামকে হেফাজতের বাইরে রাখে না। হাররামা, হারাম করেছেন, মাপকাঠি বানায় আল্লাহর নিষেধকে। সীমারেখা সেখানেই, যেখানে আল্লাহ টেনেছেন। প্রথা দিয়ে নয়, কারও সেই মুহূর্তের অনুভূতি দিয়েও নয়।"
+          },
+          {
+            "en": "Ibn Kathir, in the Arabic, uses two verbs. Yakuffunaha 'ani l-haram: they hold them back from the forbidden. Wa yamna'unaha an tuda'a fi ghayri ma adhina llahu fihi: and they keep them from being placed anywhere other than where Allah has permitted. Then he adds wa li-hadha qala, and for this reason He said, and goes straight on to the next verse. The abridged English Ibn Kathir carries the same two clauses and the same turn. His second verb speaks of permission, so the guarding is framed from the start against a lawful place.",
+            "bn": "ইবন কাসীর তাঁর আরবি তাফসীরে দুটি ক্রিয়া ব্যবহার করেন। ইয়াকুফফূনাহা আনিল হারাম: তারা তা হারাম থেকে ফিরিয়ে রাখে। ওয়া ইয়ামনাঊনাহা আন তূদাআ ফী গাইরি মা আযিনাল্লাহু ফীহি: আল্লাহ যেখানে অনুমতি দিয়েছেন, তার বাইরে কোথাও তা রাখা হতে তারা বাধা দেয়। তারপর বলেন ওয়া লিহাযা কালা, এ কারণেই তিনি বলেছেন, আর সরাসরি চলে যান পরের আয়াতে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও একই দুটি বাক্যাংশ, একই মোড়। তাঁর দ্বিতীয় ক্রিয়াটি অনুমতির কথা বলে। ফলে হেফাজতের কথা শুরু থেকেই একটি হালাল জায়গার পাশে রেখে বলা।"
+          },
+          {
+            "en": "Al-Muyassar, in a note the API files with the verses before it, reaches this verse in its last sentence: wa-lladhina hum hafizuna li-furujihim 'an kulli ma harrama llahu 'alayhim, those who guard their private parts from everything Allah has forbidden them, and it runs on without a break into the exception. Its phrase echoes at-Tabari's kull and harrama. Set side by side, the glosses barely differ. Each reads the guarding as restraint measured by Allah's prohibition, each leans toward the verse that follows, and none records a dispute here.",
+            "bn": "আল-মুয়াসসারের যে টীকা আগের আয়াতগুলোর সঙ্গে রাখা, তার শেষ বাক্যে এসে এ আয়াতের কথা আছে: ওয়াল্লাযীনা হুম হাফিযূনা লিফুরূজিহিম আন কুল্লি মা হাররামাল্লাহু আলাইহিম, আল্লাহ তাদের জন্য যা কিছু হারাম করেছেন, তার সবকিছু থেকে যারা নিজেদের লজ্জাস্থান হেফাজত করে। বাক্যটি না থেমেই ব্যতিক্রমের কথায় চলে যায়। এখানেও তাবারীর মতো কুল্ল আর হাররামা শব্দ দুটি আছে। পাশাপাশি রাখলে ব্যাখ্যাগুলোর মধ্যে তফাত সামান্য। সবাই হেফাজতকে দেখেন আল্লাহর নিষেধ দিয়ে মাপা সংযম হিসেবে। সবাই ঝুঁকে থাকেন পরের আয়াতের দিকে। কেউ এখানে কোনো মতভেদের কথা বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As-Sa'di Widens the Watch",
+          "bn": "সা'দীর হাতে পাহারার বিস্তার"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di says more, and his gloss moves outward in three steps. First the act: fa-la yata'una biha wat'an muharraman, they do not use them in any forbidden intercourse. He then names forms of it: zina, liwat, intercourse in the rear passage or during menstruation, wa nahwa dhalik, and the like. The list is his, given as examples rather than a full count, and this article adds nothing to it. It records his words as his commentary on the verse, and as a verdict on no person and no community.",
+            "bn": "সা'দী আরও বেশি বলেন। তাঁর ব্যাখ্যা তিনটি ধাপে বাইরের দিকে ছড়ায়। প্রথম ধাপ কাজটি নিয়ে: ফালা ইয়াতাঊনা বিহা ওয়াতআন মুহাররামান, তারা কোনো হারাম সহবাসে তা ব্যবহার করে না। তারপর তিনি এর কয়েকটি রূপের নাম নেন: যিনা, লিওয়াত, পেছনের পথে সহবাস, কিংবা হায়েযের সময় সহবাস, ওয়া নাহওয়া যালিক, এবং এ ধরনের আর যা আছে। তালিকাটি তাঁর, উদাহরণ হিসেবে দেওয়া, পূর্ণ গণনা নয়। এ লেখা তাতে কিছু যোগ করে না। আয়াতের উপর তাঁর ব্যাখ্যা হিসেবেই কথাগুলো এখানে রাখা হলো। কোনো মানুষ বা সম্প্রদায় সম্পর্কে এগুলো কোনো রায় নয়।"
+          },
+          {
+            "en": "Second, the eye and the hand. Wa yahfazunaha aydan mina n-nazari ilayha wa massiha, mimman la yajuzu lahu dhalik: they also guard them from being looked at or touched by anyone for whom that is not permitted. Here the guarding is more than a curb on a person's own desire. It is also a covering, a care that what is private stays private. His gloss counts the eyes and hands of others within the guarding, and not only the deeds a person does himself.",
+            "bn": "দ্বিতীয় ধাপ চোখ আর হাত নিয়ে। ওয়া ইয়াহফাযূনাহা আইদান মিনান নাযারি ইলাইহা ওয়া মাসসিহা, মিম্মান লা ইয়াজূযু লাহু যালিক: যার জন্য দেখা বা ছোঁয়া জায়েয নয়, তার দৃষ্টি ও স্পর্শ থেকেও তারা তা হেফাজত করে। এখানে হেফাজত কেবল নিজের কামনায় লাগাম টানা নয়। এটা ঢেকে রাখাও, গোপন জিনিস যেন গোপনই থাকে, সেই যত্ন। তাঁর ব্যাখ্যায় অন্যের চোখ আর অন্যের হাতও হেফাজতের হিসাবে ঢুকে পড়ে, শুধু নিজের করা কাজ নয়।"
+          },
+          {
+            "en": "Third, the roads. Wa yatrukuna aydan wasa'ila l-muharramati d-da'iyata li-fi'li l-fahisha: and they also leave the means to forbidden things that call a person toward committing indecency. Wasa'il, means or routes, is the widest of his three steps. He names no particular means; he describes them by what they do, since they call, da'iya, toward the deed. As-Sa'di leaves the reader to recognise such roads in his own life, and this article does the same rather than drawing up a list on his behalf.",
+            "bn": "তৃতীয় ধাপ পথ নিয়ে। ওয়া ইয়াতরুকূনা আইদান ওয়াসাইলাল মুহাররামাতিদ দাইয়াতা লিফিলিল ফাহিশা: হারামের যে উপায়গুলো মানুষকে অশ্লীল কাজের দিকে ডাকে, সেগুলোও তারা ছেড়ে দেয়। ওয়াসাইল মানে উপায় বা রাস্তা। তাঁর তিনটি ধাপের মধ্যে এটিই সবচেয়ে প্রশস্ত। তিনি কোনো নির্দিষ্ট উপায়ের নাম নেন না। উপায়গুলো চেনান তাদের কাজ দিয়ে: এগুলো ডাকে, দাইয়া, কাজটির দিকে। নিজের জীবনে এমন পথ চিনে নেওয়ার ভার সা'দী পাঠকের হাতে ছেড়ে দেন। এ লেখাও তাই করে, তাঁর হয়ে কোনো তালিকা বানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guarding Starts at the Road",
+          "bn": "পাহারা শুরু পথের মুখে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di cites no other verse here, but the Qur'an itself makes the pairing his gloss draws. In 24:30 the command to guard the private parts comes joined to another: yaghuddu min absarihim, let them lower their gaze. The gaze and the guarding stand in a single sentence, the eye first. And in 17:32 the prohibition is not phrased as do not commit but as wa la taqrabu z-zina, do not come near zina, for it is an indecency and an evil way. The ban reaches the approach, not only the deed.",
+            "bn": "সা'দী এখানে অন্য কোনো আয়াতের উল্লেখ করেন না। কিন্তু তাঁর ব্যাখ্যায় যে জোড়, কুরআন নিজেই তা বেঁধে দিয়েছে। ২৪:৩০ আয়াতে লজ্জাস্থান হেফাজতের আদেশের সঙ্গে আরেকটি আদেশ জোড়া: ইয়াগুদ্দূ মিন আবসারিহিম, তারা যেন দৃষ্টি নিচু রাখে। দৃষ্টি আর হেফাজত একই বাক্যে, আর চোখের কথা আগে। ১৭:৩২ আয়াতে নিষেধটাও এভাবে আসেনি যে যিনা কোরো না। এসেছে এভাবে: ওয়ালা তাকরাবুয যিনা, যিনার কাছেও যেও না, কারণ তা অশ্লীল কাজ আর মন্দ পথ। নিষেধ পৌঁছে যায় কাছে যাওয়া পর্যন্ত, শুধু কাজটি পর্যন্ত নয়।"
+          },
+          {
+            "en": "Read beside those two verses, the single word hafizun gains depth. A guard who stood only at the final door would be a poor guard; guarding means watching the ways in. This is the reader's reflection on the verses together, not a claim made by any commentator consulted here. But it sits comfortably inside as-Sa'di's wasa'il, and it turns the verse from a description of what the excepted ones avoid into a picture of how they live: watchful early, and not only firm at the end.",
+            "bn": "এই দুটি আয়াতের পাশে রেখে পড়লে হাফিযূন শব্দটির গভীরতা বাড়ে। যে পাহারাদার কেবল শেষ দরজায় দাঁড়িয়ে থাকে, সে দুর্বল পাহারাদার। পাহারা মানে ঢোকার পথগুলোর উপর নজর রাখা। আয়াতগুলো একসঙ্গে পড়ে এটা পাঠকের নিজের ভাবনা, এখানে দেখা কোনো তাফসীরকারের দাবি নয়। তবে সা'দীর ওয়াসাইল কথাটির মধ্যে ভাবনাটা স্বচ্ছন্দে জায়গা পায়। আর আয়াতটি তখন আর শুধু তালিকাভুক্ত মানুষেরা কী এড়িয়ে চলে তার বর্ণনা থাকে না। হয়ে ওঠে তারা কীভাবে বাঁচে তার ছবি: শেষে গিয়ে দৃঢ়, শুধু তা নয়, শুরু থেকেই সজাগ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Men and Women Both Named",
+          "bn": "নারী ও পুরুষ, দুজনেরই নাম"
+        },
+        "p": [
+          {
+            "en": "The verse in al-Ma'arij uses a masculine plural, as the whole list does. Elsewhere the Qur'an names women in this virtue in words of their own. In 33:35, among those for whom Allah has prepared forgiveness and a great reward, it lists al-hafizina furujahum wa l-hafizat, the men who guard their private parts and the women who guard. In 24:31, straight after the command to the men, the believing women are told in the same terms to lower their gaze and guard their private parts.",
+            "bn": "সূরা মাআরিজের আয়াতে পুরুষবাচক বহুবচন, পুরো তালিকাতেই তাই। কুরআন অন্য জায়গায় এই গুণে নারীদের নাম আলাদা করে নিয়েছে। ৩৩:৩৫ আয়াতে যাদের জন্য আল্লাহ মাগফিরাত ও মহা প্রতিদান প্রস্তুত রেখেছেন, তাদের মধ্যে আছে আল-হাফিযীনা ফুরূজাহুম ওয়াল হাফিযাত: যে পুরুষেরা লজ্জাস্থান হেফাজত করে, আর যে নারীরা হেফাজত করে। ২৪:৩১ আয়াতে পুরুষদের আদেশের ঠিক পরেই মুমিন নারীদেরও একই ভাষায় বলা হয়েছে দৃষ্টি নিচু রাখতে আর লজ্জাস্থান হেফাজত করতে।"
+          },
+          {
+            "en": "The Qur'an also gives the virtue a face. Of Maryam it says, twice, allati ahsanat farjaha, she who guarded her chastity (21:91, 66:12), using the singular of the same noun with a different verb. In 66:12 she is held up as an example, and her chastity is named together with her belief in the words of her Lord and her devotion. The guarding praised in 70:29 belongs in that company: a mark of honour the Qur'an attaches to the best of people, never a stain or a source of shame.",
+            "bn": "কুরআন এই গুণকে একটি চেহারাও দিয়েছে। মারইয়াম সম্পর্কে দুবার বলেছে আল্লাতী আহসানাত ফারজাহা, যে নিজের সতীত্ব রক্ষা করেছিল (২১:৯১, ৬৬:১২)। সেখানে একই বিশেষ্যের একবচন, তবে ক্রিয়াটি ভিন্ন। ৬৬:১২ আয়াতে তাঁকে দৃষ্টান্ত হিসেবে সামনে আনা হয়েছে। তাঁর সতীত্বের কথা এসেছে রবের বাণীর প্রতি তাঁর বিশ্বাস আর তাঁর আনুগত্যের সঙ্গে একসাথে। ৭০:২৯ আয়াতে যে হেফাজতের প্রশংসা, তার জায়গা এই সঙ্গেই। কুরআন এটিকে শ্রেষ্ঠ মানুষদের সম্মানের চিহ্ন বানিয়েছে। কলঙ্ক বা লজ্জার বিষয় বানায়নি কখনো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pointed Back to al-Mu'minun",
+          "bn": "ইঙ্গিত সূরা মুমিনূনের দিকে"
+        },
+        "p": [
+          {
+            "en": "Two of the commentators send their reader elsewhere. Al-Qurtubi gives a single sentence: taqaddama l-qawlu fihi fi surati qad aflaha l-mu'minun, the discussion of it has already come in Surah al-Mu'minun. Ibn Kathir, in the abridged English, quotes this verse and the two after it, then says their explanation has already preceded at the beginning of Surah al-Mu'minun and need not be repeated. Both point to 23:5, where the same four words stand letter for letter. This article cites that pointer and does not import what either says there.",
+            "bn": "দুজন তাফসীরকার পাঠককে অন্য জায়গায় পাঠিয়ে দেন। কুরতুবী একটিমাত্র বাক্য লেখেন: তাকাদ্দামাল কাওলু ফীহি ফী সূরাতি কাদ আফলাহাল মুমিনূন, এর আলোচনা আগেই এসেছে সূরা মুমিনূনে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এ আয়াত আর এর পরের দুটি আয়াত উদ্ধৃত করে বলে, এগুলোর ব্যাখ্যা সূরা মুমিনূনের শুরুতে আগেই এসেছে, তাই আবার বলার দরকার নেই। দুজনেরই ইঙ্গিত ২৩:৫ আয়াতের দিকে, যেখানে হুবহু এই চারটি শব্দ আছে। এ লেখা সেই ইঙ্গিতটুকু জানায়, সেখানে তাঁরা কী বলেছেন তা এখানে টেনে আনে না।"
+          },
+          {
+            "en": "The remaining texts are briefer still. Al-Baghawi, at this verse, writes out its words and nothing more. Ma'arif al-Qur'an groups this verse with those from 70:24 to 70:30, but its note speaks only of the known right in wealth (70:24). No commentary consulted attaches a hadith to 70:29, and none records an occasion of revelation, so this article cites neither. The narrations Ibn Kathir brings in this passage belong to the verses on prayer and on trusts, and they are left to those verses.",
+            "bn": "বাকি লেখাগুলো আরও সংক্ষিপ্ত। বাগাভী এ আয়াতে শুধু আয়াতের শব্দগুলো লিখে দেন, আর কিছু নয়। মাআরিফুল কুরআন ৭০:২৪ থেকে ৭০:৩০ পর্যন্ত আয়াতগুলো একসঙ্গে রেখেছে, কিন্তু তার টীকায় কথা কেবল সম্পদের নির্ধারিত হক নিয়ে (৭০:২৪)। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই ৭০:২৯ আয়াতের সঙ্গে কোনো হাদিস জুড়ে দেয়নি, নাজিলের কোনো প্রেক্ষাপটও উল্লেখ করেনি। তাই এ লেখায় দুটোর কোনোটিই নেই। এই অংশে ইবন কাসীর যে বর্ণনাগুলো আনেন, সেগুলো নামায আর আমানতের আয়াতের সঙ্গে যুক্ত। সেগুলো সেই আয়াতগুলোর জন্যই রেখে দেওয়া হলো।"
+          },
+          {
+            "en": "A last pointer lies in the text itself. The root of hafizun returns at the close of the list: wa-lladhina hum 'ala salatihim yuhafizun, those who carefully maintain their prayer (70:34). The abridged English Ibn Kathir notes that the list opens and closes with prayer, as the list at the start of al-Mu'minun does (23:9). Before that closing mark, the guarding of 70:29 already shares its root. The commentators consulted draw no lesson from that echo, and this article simply notes that it is there for the listening ear.",
+            "bn": "শেষ ইঙ্গিতটি আছে আয়াতের ভেতরেই। হাফিযূন শব্দের ধাতু তালিকার শেষে আবার ফিরে আসে: ওয়াল্লাযীনা হুম আলা সালাতিহিম ইউহাফিযূন, যারা নিজেদের নামাযে যত্নবান (৭০:৩৪)। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ লক্ষ করে, তালিকাটি শুরু হয় নামায দিয়ে, শেষও হয় নামায দিয়ে, যেমন সূরা মুমিনূনের শুরুর তালিকায় (২৩:৯)। শেষ সেই গুণটির আগেই ৭০:২৯ আয়াতের হেফাজত একই ধাতু বহন করছে। যে তাফসীরগুলো দেখা হয়েছে, সেগুলো এই প্রতিধ্বনি থেকে কোনো শিক্ষা টানে না। এ লেখা শুধু জানিয়ে রাখছে যে মনোযোগী কানের জন্য তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Watch Kept Unseen",
+          "bn": "অদেখা প্রহরের পাহারা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse praises a group by what they do; it labels no one. It is not a verdict on any person or community, and it gives no warrant to search out, expose or shame anyone, nor to turn it against any group living today. As-Sa'di's list of forbidden acts is his commentary, recorded here as his. The verse describes those who guard, and it licenses nothing against any living person or community. Its question is addressed to the person reading it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একদল মানুষের প্রশংসা করে তাদের কাজ দিয়ে, কারও গায়ে কোনো তকমা লাগায় না। কোনো মানুষ বা সম্প্রদায় সম্পর্কে এটা কোনো রায় নয়। কারও খোঁজ নিয়ে বেড়ানো, কাউকে ফাঁস করা বা লজ্জা দেওয়ার কোনো অনুমতি এ আয়াত দেয় না। আজকের কোনো গোষ্ঠীর বিরুদ্ধে একে দাঁড় করানোরও না। হারাম কাজের যে তালিকা সা'দী দিয়েছেন, তা তাঁর ব্যাখ্যা, তাঁর কথা হিসেবেই এখানে রাখা। আয়াত হেফাজতকারীদের বর্ণনা দেয়, কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। এর প্রশ্নটা যিনি পড়ছেন, তাঁর জন্য।"
+          },
+          {
+            "en": "For that reader, the form of the word matters most. Hafizun names a state rather than an event; the guarding is kept over years, in crowds and alone, when the means are near and when they are far. The verses just before it speak of those who fear their Lord's punishment. None of the commentators consulted links the two marks, but a reader may notice that a watch kept in private is easier to hold for someone who remembers that Allah sees in private.",
+            "bn": "সেই পাঠকের কাছে শব্দটির গড়নই সবচেয়ে জরুরি। হাফিযূন কোনো ঘটনার নাম নয়, একটা অবস্থার নাম। এ হেফাজত চলে বছরের পর বছর, ভিড়ের মধ্যে আর একাকী, উপায় হাতের কাছে থাকলেও, দূরে থাকলেও। ঠিক আগের আয়াতগুলোতে তাদের কথা, যারা রবের শাস্তিকে ভয় করে। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এই দুই গুণকে মেলায়নি। তবে পাঠক হয়তো খেয়াল করবেন: আল্লাহ গোপনেও দেখেন, এ কথা যার মনে থাকে, গোপনের পাহারা তার পক্ষে ধরে রাখা সহজ।"
+          },
+          {
+            "en": "In practice, as-Sa'di's three steps give a reader a way to examine himself without examining anyone else. Where do my eyes rest when no one is checking? What do I leave in view that should stay covered? Which paths, places and habits keep calling me toward what I have already refused? The verse asks for no announcement and no display. It asks for a guard who keeps watch, and it counts that quiet watch among the marks of those excepted from the restless self.",
+            "bn": "কাজের বেলায় সা'দীর তিনটি ধাপ পাঠককে একটা উপায় দেয়: অন্য কারও হিসাব না নিয়ে নিজের হিসাব নেওয়ার উপায়। কেউ যখন খেয়াল রাখছে না, তখন আমার চোখ কোথায় গিয়ে থামে? যা ঢাকা থাকার কথা, তার কী আমি খোলা রেখে দিই? কোন পথ, কোন জায়গা, কোন অভ্যাস আমাকে বারবার সেদিকে ডাকে, যা আমি আগেই ফিরিয়ে দিয়েছি? আয়াত কোনো ঘোষণা চায় না, কোনো প্রদর্শনী চায় না। চায় এমন এক পাহারাদার, যে নজর রাখে। আর অস্থির মনের টান থেকে যারা রেহাই পেয়েছে, তাদের চিহ্নগুলোর মধ্যে আয়াত এই নীরব পাহারাকেও গোনে।"
+          }
+        ]
+      }
+    ]
+  },
   "70:30": {
     "sections": [
       {

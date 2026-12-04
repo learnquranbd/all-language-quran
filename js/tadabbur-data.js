@@ -39731,6 +39731,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an is not a messenger's composition but a sending-down from the Lord of the worlds; hear it as His speech addressed to you, and give it that place in your day.",
     "lessonBn": "কুরআন কোনো রাসূলের রচনা নয়, বিশ্বজগতের রবের নাযিল করা বাণী। একে আপনার প্রতি তাঁর সম্বোধন হিসেবে শুনুন, আর দিনের মধ্যে একে সেই মর্যাদাই দিন।"
+  },
+  "70:29": {
+    "reflectionEn": "The list of those who pray, and are spared the restless, grasping self, reaches the body in four short words: and those who guard their private parts. The word is guardians. It describes people, not one deed: a watch kept through the years, in company and alone. A guard does not wait at the last door; he watches the road that leads to it. So the guarding begins long before the act, with where the eyes rest, what the hand reaches for, and which paths a person lets himself walk down. The verse praises a quality and names no one to despise. It asks each reader a quieter question: what am I guarding, and where does my watch actually begin?",
+    "reflectionBn": "যারা নামায পড়ে, আর অস্থির, লোভী মনের টান থেকে যারা রেহাই পায়, তাদের তালিকা এবার দেহের কথায় আসে, মাত্র চার শব্দে: আর যারা নিজেদের লজ্জাস্থান হেফাজত করে। শব্দটা হলো রক্ষক। এটা মানুষের পরিচয়, একবারের কোনো কাজ নয়। বছরের পর বছর জেগে থাকা এক পাহারা, লোকের মাঝে যেমন, একা থাকলেও তেমন। পাহারাদার শেষ দরজায় গিয়ে দাঁড়ায় না, সে নজর রাখে দরজার দিকে যাওয়া পথের উপর। তাই হেফাজত শুরু হয় কাজের অনেক আগে: চোখ কোথায় থামে, হাত কীসের দিকে বাড়ে, কোন পথে নিজেকে হাঁটতে দিই। আয়াত একটি গুণের প্রশংসা করে, কাউকে ঘৃণা করার জন্য কারও নাম নেয় না। প্রত্যেক পাঠককে সে চুপচাপ একটা প্রশ্ন করে: আমি কী পাহারা দিচ্ছি, আর আমার পাহারা আসলে শুরু হয় কোথায়?",
+    "pointsEn": [
+      "Where does my guarding actually begin: at the act itself, or earlier, at the look and the path that lead to it?",
+      "Which screen, place or habit keeps walking me toward a door I have already decided not to open?",
+      "Is my guarding the same when no one can see me as when I am among people who know me?",
+      "When I think of this virtue, do I think first of keeping it myself, or of judging how others keep it?",
+      "What would help me hold this watch steadily, as part of who I am, and not only in moments of resolve?"
+    ],
+    "pointsBn": [
+      "আমার হেফাজত আসলে কোথায় শুরু হয়: কাজটার কাছে গিয়ে, নাকি তার আগে, যে দৃষ্টি আর যে পথ সেদিকে নিয়ে যায় সেখানে?",
+      "কোন পর্দা, কোন জায়গা বা কোন অভ্যাস আমাকে বারবার এমন দরজার দিকে হাঁটিয়ে নেয়, যা না খোলার সিদ্ধান্ত আমি আগেই নিয়েছি?",
+      "কেউ যখন দেখে না, তখনো কি আমার পাহারা ঠিক ততটাই থাকে, যতটা চেনা মানুষের ভিড়ে থাকে?",
+      "এই গুণের কথা ভাবলে আমি আগে কী ভাবি: নিজে তা ধরে রাখার কথা, নাকি অন্যরা কেমন রাখছে তার বিচার?",
+      "শুধু দৃঢ় প্রতিজ্ঞার মুহূর্তে নয়, আমার স্বভাবের অংশ হিসেবে এই পাহারা স্থির রাখতে কী আমাকে সাহায্য করবে?"
+    ],
+    "lessonEn": "Guard your chastity as a standing watch, not a single refusal: begin at the look, the touch and the path, long before the door itself.",
+    "lessonBn": "লজ্জাস্থানের হেফাজতকে একবারের অস্বীকার নয়, সারাক্ষণের পাহারা বানান: দরজায় পৌঁছানোর অনেক আগে, দৃষ্টি, স্পর্শ আর পথ থেকেই শুরু করুন।"
   }
 };
 
