@@ -41045,6 +41045,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every effort raises something behind it; aim your running at what pleases Allah, so that what it stirs up is good and not harm.",
     "lessonBn": "প্রতিটি চেষ্টা পেছনে কিছু না কিছু উড়িয়ে যায়। তাই দৌড়ের লক্ষ্য রাখুন আল্লাহর সন্তুষ্টি, যাতে তা কল্যাণ ওড়ায়, ক্ষতি নয়।"
+  },
+  "100:9": {
+    "reflectionEn": "Three charges have just been laid against man: ungrateful to his Lord, a witness to it himself, fierce in his love of wealth. The surah does not answer them with a fourth charge. It asks a question: does he not know? It does not ask whether he has been told. It asks whether he knows, as if the knowledge were already in his hands. The graves will be turned over and searched, and what lies in them brought out. The question is put to me as much as to anyone. I know this. I have said it beside a fresh grave. So why does it change so little in how I give thanks, and in how tightly I hold what I own?",
+    "reflectionBn": "মানুষের বিরুদ্ধে এইমাত্র তিনটি অভিযোগ এসেছে। সে তার রবের প্রতি অকৃতজ্ঞ, নিজেই তার সাক্ষী, আর সম্পদের ভালোবাসায় সে প্রচণ্ড। সূরা এর জবাবে চতুর্থ কোনো অভিযোগ আনে না, একটা প্রশ্ন রাখে: সে কি জানে না? তাকে জানানো হয়েছে কি না, প্রশ্ন সেটা নয়। প্রশ্ন হলো, সে কি জানে না, যেন জ্ঞানটা তার হাতের কাছেই আছে। কবরগুলো উল্টে খোঁজা হবে, ভেতরে যা আছে বের করে আনা হবে। প্রশ্নটা অন্য সবার মতো আমাকেও করা হচ্ছে। আমি তো এটা জানি। নতুন কবরের পাশে দাঁড়িয়ে নিজেই কথাটা বলেছি। তাহলে আমার শোকর আদায়ে, আর নিজের জিনিস আঁকড়ে ধরার ধরনে, এ জ্ঞান এত কম বদল আনে কেন?",
+    "pointsEn": [
+      "If I truly held in mind that the graves will be searched, what is one thing I would stop doing this week?",
+      "Which of my possessions do I hold as though it would come out of the grave with me?",
+      "When I stand at a burial, what do I promise myself, and how many days does that promise last?",
+      "Is my knowledge of the Last Day something I can recite, or something that shapes how I spend and give thanks?",
+      "What would I want to be found in my heart on the Day what is hidden is brought out?"
+    ],
+    "pointsBn": [
+      "কবরগুলো যে খুঁজে দেখা হবে, তা যদি সত্যিই মনে রাখতাম, এ সপ্তাহে কোন একটা কাজ আমি ছেড়ে দিতাম?",
+      "আমার কোন জিনিসটা এমনভাবে আঁকড়ে ধরি, যেন কবর থেকে সেটাও আমার সঙ্গে উঠে আসবে?",
+      "জানাজায় দাঁড়িয়ে নিজের কাছে কী ওয়াদা করি? আর সে ওয়াদা কয় দিন টেকে?",
+      "শেষ দিনের যে জ্ঞান আমার আছে, তা কি শুধু মুখস্থ বলার মতো, নাকি আমার খরচ আর শোকরের ধরন সেটাই ঠিক করে দেয়?",
+      "যেদিন লুকানো সবকিছু বের করে আনা হবে, সেদিন আমার অন্তরে কী পাওয়া যাক বলে আমি চাই?"
+    ],
+    "lessonEn": "Knowing that the graves will be opened is not enough; let that knowledge loosen your grip on wealth and turn you to thanks while there is still time.",
+    "lessonBn": "কবর একদিন খোলা হবে, শুধু এটুকু জানা যথেষ্ট নয়। সময় থাকতেই এ জ্ঞান যেন সম্পদের উপর আপনার মুঠো আলগা করে আর আপনাকে শোকরের দিকে ফেরায়।"
   }
 };
 

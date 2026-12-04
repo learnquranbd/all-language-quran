@@ -618,5 +618,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "100:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Verdicts, Then a Question",
+          "bn": "তিন রায়ের পর এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The three verses before it are statements, each driven home with inna at the start and la- at the end: man is ungrateful to his Lord, he is himself a witness to it, and he is intense in his love of wealth. Then the mode changes. A-fa-la ya'lamu: does he not, then, know? Ibn Kathir, in the abridged English, marks the turn. Allah now encourages abstinence from worldly things and striving for the Hereafter, and tells what the situation will be after this present condition, and what horrors man will face.",
+            "bn": "এর আগের তিনটি আয়াত ঘোষণা, প্রতিটির শুরুতে ইন্না আর শেষে লা- দিয়ে কথাটা পাকা করা হয়েছে। মানুষ তার রবের প্রতি অকৃতজ্ঞ, সে নিজেই এর সাক্ষী, আর সম্পদের ভালোবাসায় সে প্রচণ্ড। এরপর সুর বদলে যায়। আফালা ইয়া'লামু: তবে কি সে জানে না? ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এই মোড় ঘোরাটা চিহ্নিত করে। আল্লাহ এখন দুনিয়ার প্রতি অনাসক্তি আর আখিরাতের জন্য চেষ্টার দিকে উৎসাহ দিচ্ছেন। এই বর্তমান অবস্থার পরে কী দশা হবে, আর মানুষকে কী কী বিভীষিকার মুখোমুখি হতে হবে, তা-ও জানিয়ে দিচ্ছেন।"
+          },
+          {
+            "en": "As-Sa'di restates the opening words as halla ya'lamu, why does he not know, a form that presses rather than inquires. At-Tabari keeps the question and fills in its subject: does this man, the one of this description, not know? The verse itself is seven Arabic words, and it does not finish its thought. It names a moment, when what is in the graves is scattered, and stops there. The pause does work of its own. The hearer is left holding the moment before he is told what it means.",
+            "bn": "সা'দী শুরুর শব্দগুলো নতুন করে বলেন হাল্লা ইয়া'লামু, কেন সে জানে না। এ ধরন প্রশ্ন করার চেয়ে বেশি তাগাদা দেয়। তাবারী প্রশ্নটা রেখেই তার কর্তা বসিয়ে দেন: এই মানুষটি, যার এই বর্ণনা দেওয়া হলো, সে কি জানে না? আয়াতটি আরবিতে মাত্র সাতটি শব্দ, আর নিজের কথা সে শেষ করে না। একটা মুহূর্তের নাম নেয়, যখন কবরে যা আছে তা ওলটপালট করা হবে, তারপর থেমে যায়। এই থেমে যাওয়ারও একটা কাজ আছে। মুহূর্তটার অর্থ জানার আগেই শ্রোতাকে সেটা হাতে নিয়ে দাঁড়িয়ে থাকতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked of Whom, About What",
+          "bn": "প্রশ্ন কাকে, কী নিয়ে"
+        },
+        "p": [
+          {
+            "en": "The commentators fill the verb's unnamed subject in slightly different words, and the differences are worth hearing. At-Tabari has this man whose description has just been given; al-Baghawi says simply this man; al-Qurtubi widens it to the son of Adam. As-Sa'di is the sharpest: this deluded man, al-mughtarr, a man who has been taken in. Who exactly al-insan is in this surah, every person or the disbeliever, was set out in the study of 100:6 and is not repeated here.",
+            "bn": "ক্রিয়ার যে কর্তার নাম আয়াতে নেই, তাফসীরকারেরা তাকে একটু ভিন্ন ভিন্ন শব্দে বসান, আর পার্থক্যগুলো শোনার মতো। তাবারীর কাছে সে এই মানুষ, যার বর্ণনা এইমাত্র দেওয়া হলো। বাগাভী শুধু বলেন, এই মানুষ। কুরতুবী পরিসর বাড়িয়ে বলেন, আদম সন্তান। সবচেয়ে ধারালো সা'দী: এই প্রতারিত লোকটি, আল-মুগতার্র, যে ধোঁকায় পড়ে আছে। এ সূরার আল-ইনসান আসলে কে, প্রত্যেক মানুষ নাকি কাফির, সে আলোচনা ১০০:৬ আয়াতের পাঠে এসেছে। এখানে তা আর দোহরানো হলো না।"
+          },
+          {
+            "en": "The verb's object is left open as well. Does he not know what? The Muyassar supplies it: does man not know what awaits him when Allah brings the dead out of the graves for the reckoning and the recompense? Ma'arif al-Qur'an, in its rendering of the passage, adds the same thing in brackets: does he not then know what will happen. Ibn Kathir's English keeps the bare form, knows he not. The open object leaves room for each hearer to fill in whatever he has been putting off.",
+            "bn": "ক্রিয়ার কর্মও খোলা রাখা হয়েছে। সে কী জানে না? মুয়াসসার শূন্যস্থানটা পূরণ করে: আল্লাহ যখন হিসাব আর প্রতিদানের জন্য মৃতদের কবর থেকে বের করবেন, তখন তার জন্য কী অপেক্ষা করছে, মানুষ কি তা জানে না? মাআরিফুল কুরআন অংশটির অনুবাদে বন্ধনীর ভেতরে একই কথা যোগ করে: তবে কি সে জানে না, কী ঘটবে। ইবন কাসীরের ইংরেজি সংস্করণ খালি রূপটাই রাখে: সে কি জানে না। কর্ম খোলা থাকায় প্রত্যেক শ্রোতা সেখানে বসাতে পারে, যে কাজটা সে এতদিন পিছিয়ে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stirred, Overturned and Searched",
+          "bn": "নাড়া, উল্টানো, তল্লাশি"
+        },
+        "p": [
+          {
+            "en": "Bu'thira is a passive verb, and the commentators unpack it in layers. At-Tabari: what is in the graves is stirred up, the dead in them are brought out, and it is searched. Al-Qurtubi gives three verbs before the result: stirred, overturned and searched, and so what was in them is brought out. Al-Baghawi is shorter: stirred and brought out. Ibn Kathir in Arabic gives only the result, that what is in them of the dead is brought out, and his abridged English says the same.",
+            "bn": "বু'সিরা কর্মবাচ্য ক্রিয়া, আর তাফসীরকারেরা একে স্তরে স্তরে খোলেন। তাবারীর ব্যাখ্যা: কবরে যা আছে তা নাড়ানো হবে, ভেতরের মৃতদের বের করা হবে, আর তল্লাশি চালানো হবে। কুরতুবী ফলাফলের আগে তিনটি ক্রিয়া আনেন: নাড়ানো হবে, উল্টানো হবে, খোঁজা হবে, আর এভাবে ভেতরে যা ছিল বের করে আনা হবে। বাগাভী আরও সংক্ষেপে বলেন: নাড়ানো হবে আর বের করা হবে। ইবন কাসীর আরবিতে শুধু ফলটুকু বলেন, ভেতরে যত মৃত আছে বের করে আনা হবে। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণও একই কথা বলে।"
+          },
+          {
+            "en": "As-Sa'di and the Muyassar name the one who acts, whom the passive verb leaves unnamed: Allah brings the dead out of their graves. They also name the purpose. As-Sa'di says it is for their gathering and their raising, li-hashrihim wa nushurihim; the Muyassar says it is for the reckoning and the recompense. Al-Qurtubi relays from Muhammad ibn Ka'b a short gloss that ties the verb to its hour: that is when they are raised.",
+            "bn": "কর্মবাচ্য ক্রিয়া যাঁর নাম নেয় না, সা'দী আর মুয়াসসার তাঁর নাম স্পষ্ট বলেন: আল্লাহ মৃতদের তাদের কবর থেকে বের করবেন। উদ্দেশ্যও তাঁরা বলে দেন। সা'দীর ভাষায় তা লি-হাশরিহিম ওয়া নুশূরিহিম, তাদের একত্র করা আর পুনরুত্থানের জন্য। মুয়াসসার বলে, হিসাব আর প্রতিদানের জন্য। কুরতুবী মুহাম্মাদ ইবন কা'ব থেকে একটা ছোট ব্যাখ্যা আনেন, যা ক্রিয়াটিকে তার সময়ের সঙ্গে বেঁধে দেয়: এটা তখন, যখন তাদের ওঠানো হবে।"
+          },
+          {
+            "en": "These readings do not compete. They describe one event from different distances: the ground disturbed, the dead brought up, the purpose behind it. Read together, they give the verb its full weight. Nothing in a grave stays where it was laid. What was put there and covered over, so that the living could stop looking at it, is turned up and brought out. The verse asks the man of the three charges to hold that picture in his mind while he still has his wealth in his hands.",
+            "bn": "এ ব্যাখ্যাগুলোর মধ্যে কোনো বিরোধ নেই। একই ঘটনাকে এরা দেখে ভিন্ন ভিন্ন দূরত্ব থেকে: মাটি নাড়া খাচ্ছে, মৃতরা উঠে আসছে, আর এর পেছনে আছে একটা উদ্দেশ্য। সব একসঙ্গে পড়লে ক্রিয়াটি তার পুরো ভার পায়। কবরে যা রাখা হয়েছিল, কিছুই আর সেখানে থাকে না। যা মাটিচাপা দেওয়া হয়েছিল, যাতে জীবিতদের আর তাকাতে না হয়, তা উল্টে বের করে আনা হবে। যে লোকের বিরুদ্ধে তিনটি অভিযোগ, আয়াত তাকে বলে ছবিটা মনে ধরে রাখতে, যতক্ষণ সম্পদ এখনো তার হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ba'thara and Bahthara",
+          "bn": "বা'সারা আর বাহসারা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says the people of interpretation took bu'thira as buhitha, searched, and gives a chain through Mu'awiya and 'Ali from Ibn 'Abbas glossing the word that way. The report of 'Abdullah's copy and Abu 'Ubayda's image of goods turned bottom to top were already given in the study of 100:8. At-Tabari then adds a point of language that is new here: the Arabs have two forms of this verb, ba'thara and bahthara, and their meaning is one.",
+            "bn": "তাবারী বলেন, ব্যাখ্যাকারেরা বু'সিরা শব্দকে বুহিসা, অর্থাৎ তল্লাশি করা হবে, অর্থে বুঝেছেন। মুআবিয়া ও আলীর সূত্রে ইবন আব্বাস (রাঃ) থেকে তিনি এ অর্থের একটি বর্ণনাও আনেন। আবদুল্লাহর মুসহাফের বর্ণনা আর আবু উবায়দার মালপত্রের নিচটা উপরে তোলার উপমা ১০০:৮ আয়াতের পাঠে আগেই এসেছে। এরপর তাবারী ভাষার একটি কথা যোগ করেন, যা এখানে নতুন। আরবদের মুখে এ ক্রিয়ার দুটি রূপ আছে, বা'সারা আর বাহসারা, আর দুটির অর্থ একই।"
+          },
+          {
+            "en": "Al-Qurtubi carries the second form into recitation. He relays al-Farra', who said he heard some Bedouins of the Banu Asad recite buhthira, with ha in place of 'ayn. Al-Qurtubi adds that al-Mawardi relays this from Ibn Mas'ud, and he closes: the two have the same meaning. The form is reported as heard and recorded; this study takes no position on its standing as a reading, and nothing in the meaning turns on it either way.",
+            "bn": "দ্বিতীয় রূপটিকে কুরতুবী তিলাওয়াতের প্রসঙ্গে নিয়ে আসেন। তিনি ফাররার কথা আনেন। ফাররা বলেছেন, বনু আসাদের কিছু বেদুইনকে তিনি আইনের জায়গায় হা দিয়ে বুহসিরা পড়তে শুনেছেন। কুরতুবী যোগ করেন, মাওয়ার্দী এ পাঠ ইবন মাসউদ (রাঃ) থেকে বর্ণনা করেছেন। শেষে বলেন: দুটির অর্থ একই। রূপটি শোনা ও লিখে রাখা পাঠ হিসেবে বর্ণিত। কিরাআত হিসেবে এর মর্যাদা নিয়ে এ পাঠ কোনো অবস্থান নেয় না। আর যেভাবেই ধরা হোক, অর্থে কোনো বদল আসে না।"
+          },
+          {
+            "en": "What the variant does is underline one strand of the verb. The form with ha and the gloss buhitha both lean toward searching. The graves are not only emptied but gone through. The verse that follows applies the same thoroughness to the breasts, 100:10, which the study of 100:8 treats. Between them, the two verses leave nowhere for anything to stay hidden, neither in the ground nor in the heart, and the man of the three charges is told so before the Day.",
+            "bn": "এ ভিন্ন রূপ ক্রিয়াটির একটি দিককে জোর দিয়ে সামনে আনে। হা-যুক্ত রূপ আর বুহিসা ব্যাখ্যা, দুটোই ঝোঁকে তল্লাশির দিকে। কবর শুধু খালি করা হবে না, ভালো করে খুঁজেও দেখা হবে। পরের আয়াত ১০০:১০ একই খুঁটিনাটি দৃষ্টি ফেলে অন্তরের উপর, যার আলোচনা ১০০:৮ আয়াতের পাঠে আছে। দুই আয়াত মিলে কিছুই লুকিয়ে থাকার জায়গা রাখে না, মাটির নিচেও না, অন্তরের ভেতরেও না। আর তিনটি অভিযোগের সেই লোককে কথাটা জানিয়ে দেওয়া হচ্ছে দিনটি আসার আগেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What, Not Who, Is Raised",
+          "bn": "যারা নয়, যা আছে"
+        },
+        "p": [
+          {
+            "en": "The verse says ma fi l-qubur, what is in the graves. Elsewhere the Qur'an uses man, those who: wa anna Allaha yab'athu man fi l-qubur, and that Allah will raise those in the graves, 22:7. At-Tabari, al-Baghawi and Ibn Kathir all gloss the ma of this verse as the dead. None of the commentaries fetched for this verse remarks on the choice of word, and this study offers no explanation of its own. The reader can still notice that the verse says what.",
+            "bn": "আয়াতে আছে মা ফিল কুবূর, কবরে যা আছে। কুরআনের অন্য জায়গায় এসেছে মান, যারা: ওয়া আন্নাল্লাহা ইয়াব'আসু মান ফিল কুবূর, আর আল্লাহ কবরে যারা আছে তাদের ওঠাবেন, ২২:৭। তাবারী, বাগাভী ও ইবন কাসীর তিনজনই এ আয়াতের মা শব্দকে মৃতদের অর্থে ব্যাখ্যা করেন। এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিই শব্দ বাছাই নিয়ে কিছু বলে না। এ পাঠও নিজের দিক থেকে কোনো ব্যাখ্যা দেয় না। তবু পাঠক এটুকু লক্ষ করতে পারেন যে আয়াত বলছে, যা আছে।"
+          },
+          {
+            "en": "The same verb appears in only one other place: wa idha l-quburu bu'thirat, and when the graves are overturned, 82:4. There the very next verse says what follows: a soul will know what it has put forth and kept back, 82:5. Al-'Adiyat asks, does he not know; al-Infitar says, then he will know. And the surah just before this one has the earth bringing out its burdens, 99:2, and people going forth to be shown their deeds, 99:6.",
+            "bn": "এই ক্রিয়া কুরআনে আর মাত্র একটি জায়গায় এসেছে: ওয়া ইযাল কুবূরু বু'সিরাত, আর যখন কবরগুলো উল্টে দেওয়া হবে, ৮২:৪। ঠিক পরের আয়াত ৮২:৫ জানায় তারপর কী হবে: প্রত্যেকে জেনে নেবে সে কী আগে পাঠিয়েছে আর কী পেছনে রেখে এসেছে। সূরা আদিয়াত প্রশ্ন করে, সে কি জানে না? সূরা ইনফিতার বলে, তখন সে জানবে। আর এর ঠিক আগের সূরায় পৃথিবী তার বোঝা বের করে দেয়, ৯৯:২, আর মানুষ বেরিয়ে আসে নিজেদের আমল দেখার জন্য, ৯৯:৬।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known, Yet Not Heeded",
+          "bn": "জানা আছে, মানা নেই"
+        },
+        "p": [
+          {
+            "en": "The question assumes the knowledge is within reach. The man of 100:6 to 100:8 has heard of graves and of a Day; what is missing is that the knowledge has not reached his conduct. As-Sa'di's word for him fits this: al-mughtarr is not someone uninformed but someone taken in. Ma'arif al-Qur'an draws the practical line from the passage. Retribution in the Hereafter, it says, will be meted out to each person in proportion to his deeds, good or bad, since Allah is well aware of them.",
+            "bn": "প্রশ্নটা ধরে নেয়, জ্ঞানটা হাতের নাগালেই আছে। ১০০:৬ থেকে ১০০:৮ আয়াতের মানুষটি কবরের কথা শুনেছে, একটা দিনের কথাও শুনেছে। ঘাটতি অন্যখানে: সে জ্ঞান তার আচরণ পর্যন্ত পৌঁছায়নি। সা'দী তাকে যে শব্দে ডাকেন, তা এখানে খাপ খায়। আল-মুগতার্র মানে যে জানে না সে নয়, যে ধোঁকা খেয়েছে সে। মাআরিফুল কুরআন অংশটি থেকে বাস্তব শিক্ষাটা টেনে আনে। আখিরাতে প্রত্যেককে তার আমল অনুযায়ী প্রতিফল দেওয়া হবে, ভালো হোক বা মন্দ, কারণ আল্লাহ সে সম্পর্কে পুরোপুরি অবগত।"
+          },
+          {
+            "en": "Therefore, Ma'arif says, it would be wise for man to abstain from ingratitude, and not to love wealth so violently, or sink so far into worldly riches, that he can no longer separate the good from the bad. That is the bridge from the charges to the graves. Read this way, the graves are not raised for fear's own sake. They are raised to loosen a grip: on the thanks withheld in 100:6 and on the wealth held so hard in 100:8.",
+            "bn": "মাআরিফুল কুরআন বলে, তাই মানুষের জন্য বুদ্ধিমানের কাজ হলো অকৃতজ্ঞতা থেকে দূরে থাকা। সম্পদকে এমন উন্মত্তভাবে ভালোবাসা উচিত নয়, দুনিয়ার ধনে এতটা ডুবে যাওয়াও নয়, যাতে ভালো-মন্দ আলাদা করার ক্ষমতাই হারিয়ে যায়। অভিযোগ থেকে কবর পর্যন্ত সেতুটা এখানেই। এভাবে পড়লে কবরের কথা শুধু ভয় দেখানোর জন্য আসেনি। এসেছে মুঠো আলগা করতে। ১০০:৬ আয়াতে যে শোকর আটকে রাখা হয়েছিল, আর ১০০:৮ আয়াতে যে সম্পদ এত শক্ত করে ধরা ছিল, দুটোর উপর থেকেই।"
+          },
+          {
+            "en": "Most believers would answer the verse's question at once: yes, I know. Taken as a reflection, that quick answer is exactly where the surah presses. Knowledge that can be recited at a funeral and set aside by the afternoon has not yet done what knowledge is for. The test the verse leaves is plain and uncomfortable. If I know that the ground will be turned and searched, what has that knowledge changed this week in how I give thanks, and in how I hold what I own?",
+            "bn": "বেশিরভাগ মুমিন আয়াতের প্রশ্নের জবাব সঙ্গে সঙ্গেই দেবেন: হ্যাঁ, জানি। চিন্তার জায়গা থেকে দেখলে, সূরা চাপ দেয় ঠিক এই চটজলদি জবাবের উপর। যে জ্ঞান জানাজায় মুখে আওড়ানো যায়, আর বিকেল হতেই একপাশে সরিয়ে রাখা যায়, সে জ্ঞান এখনো তার আসল কাজটা করেনি। আয়াত যে পরীক্ষা রেখে যায়, তা সোজা এবং অস্বস্তিকর। মাটি উল্টে খোঁজা হবে, এ কথা যদি আমি জানি, তবে এ সপ্তাহে আমার শোকরে আর আমার জিনিস ধরে রাখার ধরনে সে জ্ঞান কী বদলেছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Most People, or the Disbeliever",
+          "bn": "অধিকাংশ মানুষ, নাকি কাফির"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an pauses on a difficulty. The prophets, the friends of Allah and many of His righteous servants are free of these qualities: they acquire wealth lawfully, are grateful for it and spend it in Allah's way. Why, then, are the faults laid on man in general? Its answer is that most people have them, which does not mean that all do without exception; the upright are excluded from the general statement. Some scholars, it adds, restrict man here to unbelievers.",
+            "bn": "মাআরিফুল কুরআন এখানে একটি প্রশ্নে থামে। নবীগণ, আল্লাহর ওলিরা আর তাঁর অনেক নেক বান্দা এসব দোষ থেকে মুক্ত। তাঁরা হালাল পথে সম্পদ উপার্জন করেন, তার জন্য শোকর আদায় করেন, আল্লাহর পথে খরচ করেন। তবে দোষগুলো সাধারণভাবে মানুষের ঘাড়ে চাপানো হলো কেন? জবাব হলো, অধিকাংশ মানুষের মধ্যে এগুলো আছে, তার মানে এই নয় যে ব্যতিক্রম ছাড়া সবার মধ্যে আছে। সৎ লোকেরা এ সাধারণ কথার বাইরে। মাআরিফুল কুরআন আরও বলে, কিছু আলিম এখানে মানুষ শব্দটিকে কাফিরদের মধ্যে সীমিত রাখেন।"
+          },
+          {
+            "en": "On that reading, Ma'arif says, these two qualities are the essential traits of unbelievers, and if they are found in a Muslim, he needs to reflect and be careful. The note keeps both readings, and on either one it turns the charge back toward the reader rather than outward. The fuller question of who al-insan is belongs to the study of 100:6; what this verse adds is that the question about graves is put to the same man.",
+            "bn": "সে পাঠ অনুযায়ী, মাআরিফুল কুরআন বলে, এ দুটি দোষ কাফিরদের মৌলিক বৈশিষ্ট্য। আর কোনো মুসলিমের মধ্যে যদি এগুলো পাওয়া যায়, তার উচিত ভেবে দেখা আর সাবধান হওয়া। টীকাটি দুটি পাঠই রাখে, আর দুটির যেকোনোটিতেই অভিযোগের মুখ ঘুরিয়ে দেয় পাঠকের নিজের দিকে, বাইরের কারও দিকে নয়। আল-ইনসান কে, সে বিস্তারিত প্রশ্ন ১০০:৬ আয়াতের পাঠের বিষয়। এ আয়াত শুধু যোগ করে, কবরের প্রশ্নটাও করা হচ্ছে সেই একই মানুষকে।"
+          },
+          {
+            "en": "Two things must be said plainly. Where the verse is read as the disbeliever, it describes what the text describes and licenses nothing against any living person or community; it hands no reader a verdict on anyone's heart or anyone's grave. And none of the commentaries fetched for this verse attaches a hadith to it, so this study cites none, rather than borrow a narration from elsewhere and present it as if it belonged here.",
+            "bn": "দুটি কথা সোজাসুজি বলা দরকার। আয়াতকে যেখানে কাফিরের কথা বলে পড়া হয়েছে, সেখানে আয়াত কেবল তা-ই বর্ণনা করে, যা তার শব্দে আছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কারও অন্তর বা কারও কবর নিয়ে রায় দেওয়ার ক্ষমতাও কোনো পাঠককে দেয় না। আর এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই এ পাঠও কোনো হাদীস আনে না। অন্য জায়গার কোনো বর্ণনা ধার করে এনে এখানকার বলে দেখানোর চেয়ে সেটাই ঠিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Ground Is Turned",
+          "bn": "মাটি ওল্টানোর আগেই"
+        },
+        "p": [
+          {
+            "en": "The surah sets two pictures side by side without comment. In 100:8 a man holds hard to al-khayr, the good, which the commentators on that verse take as wealth. In 100:9 the ground is turned and searched, and what is brought out is the dead. Nothing in the fetched commentaries says what becomes of the wealth, and the verse does not need to. The reader can draw the plain line himself: the thing he held so tightly has no place in the scene at all.",
+            "bn": "সূরা কোনো মন্তব্য ছাড়াই দুটি ছবি পাশাপাশি রাখে। ১০০:৮ আয়াতে একজন মানুষ আল-খাইর, অর্থাৎ ভালো জিনিস, শক্ত করে আঁকড়ে আছে। সে আয়াতের তাফসীরকারেরা একে সম্পদ বলে বুঝেছেন। ১০০:৯ আয়াতে মাটি উল্টে খোঁজা হচ্ছে, আর বের করে আনা হচ্ছে মৃতদের। সম্পদের কী হলো, আনা তাফসীরগুলো তা বলে না, আয়াতেরও বলার দরকার পড়ে না। সোজা হিসাবটা পাঠক নিজেই করে নিতে পারেন। যে জিনিস সে এত শক্ত করে ধরে রেখেছিল, এ দৃশ্যে তার কোনো জায়গাই নেই।"
+          },
+          {
+            "en": "So the question need not wait for the Day. It can be asked now, in small and concrete terms. What am I holding that I would not want found when what is in the breasts is brought out? What thanks have I owed and not paid? The overturned graves are a warning and a mercy at once, because the surah tells of them while the ground is still closed. The sentence runs on through 100:10 and 100:11, to the Lord who is fully aware of them that Day.",
+            "bn": "তাই প্রশ্নটার জন্য সেই দিনের অপেক্ষা করতে হয় না। এখনই করা যায়, ছোট আর নির্দিষ্ট করে। এমন কী আমি ধরে রেখেছি, অন্তরের সবকিছু বের করে আনার দিন যা পাওয়া যাক বলে চাই না? কোন শোকর আমার পাওনা ছিল, অথচ আদায় করিনি? উল্টে দেওয়া কবরের কথা একসঙ্গে সতর্কবাণী আর রহমত। কারণ সূরা কথাটা জানাচ্ছে মাটি যখন এখনো বন্ধ। বাক্যটি এগিয়ে যায় ১০০:১০ ও ১০০:১১ আয়াতে, সেই রবের কাছে, যিনি সেদিন তাদের সম্পর্কে পুরোপুরি অবহিত।"
+          }
+        ]
+      }
+    ]
   }
 });
