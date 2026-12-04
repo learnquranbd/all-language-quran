@@ -42583,6 +42583,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Everything in the heavens and the earth is already Allah's; hand your affairs to Him as your Guardian, rely on no one in His place, and do your part without dread.",
     "lessonBn": "আসমান ও যমীনের সবকিছু আগে থেকেই আল্লাহর। নিজের সব কাজ অভিভাবক হিসেবে তাঁর হাতে সঁপে দিন, তাঁর জায়গায় আর কারও উপর ভরসা করবেন না, আর ভয় ছাড়া নিজের দায়িত্বটুকু পালন করুন।"
+  },
+  "4:137": {
+    "reflectionEn": "The verse counts the turns out loud: believed, then disbelieved, then believed, then disbelieved, then grew in disbelief. Each step is a door walked through, and the last is never walked back. What seals the account is not how often someone fell but where he finally stayed, a heart that stopped returning and settled where it fell. The same words that warn so sharply also show where the door is: whoever turns back before that end is met with forgiveness, however many times the turning has happened. So the verse asks two things of me at once. Am I growing used to my own reversals? And am I still turning back, every time, before the habit decides for me?",
+    "reflectionBn": "আয়াতটি ধাপগুলো গুনে গুনে বলে: ঈমান আনল, তারপর কুফরী করল, আবার ঈমান আনল, আবার কুফরী করল, তারপর কুফরীতে আরও বেড়ে গেল। প্রতিটি ধাপ যেন একেকটা দরজা পার হওয়া, আর শেষ দরজা দিয়ে কেউ আর ফেরে না। হিসাব বন্ধ হয় কতবার পড়েছে তা দিয়ে নয়, শেষে কোথায় থেমে গেছে তা দিয়ে। যে হৃদয় ফেরা ছেড়ে দিয়ে পড়ে থাকার জায়গাতেই বসে যায়, বিপদ তার। যে কথাগুলো এত কঠিন সতর্কবাণী দেয়, সেগুলোই দেখিয়ে দেয় দরজা কোথায়। সেই শেষের আগে যে ফিরে আসে, যতবারই সে ঘুরে থাকুক, ক্ষমা তার জন্য খোলা। তাই আয়াতটি আমাকে একসঙ্গে দুটি প্রশ্ন করে। নিজের বারবার পিছলে যাওয়াকে কি আমি স্বাভাবিক ভাবতে শুরু করেছি? আর অভ্যাস আমার হয়ে সিদ্ধান্ত নেওয়ার আগে আমি কি প্রতিবারই ফিরে আসছি?",
+    "pointsEn": [
+      "Which reversal in my life have I started to treat as normal, something I expect to repeat rather than something I mean to leave?",
+      "When I fall back into a fault I had given up, do I return quickly, or do I wait until returning feels pointless?",
+      "Do I ever tell myself the door is closed to me, when the verse warns those who stop returning, not those who keep coming back?",
+      "What am I doing today to guard the faith I have, instead of assuming it will still be there tomorrow?",
+      "When I hear of someone who left faith and came back, do I meet that person with hope or with suspicion?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন উল্টো পথে যাওয়াটাকে আমি স্বাভাবিক ধরে নিয়েছি, যেন ওটা ছাড়ার নয়, আবার ঘটবে বলেই ধরে রাখা?",
+      "যে দোষ ছেড়ে দিয়েছিলাম, তাতে আবার পড়ে গেলে আমি কি তাড়াতাড়ি ফিরি, নাকি ফেরাটা অর্থহীন মনে হওয়া পর্যন্ত বসে থাকি?",
+      "আমি কি কখনো নিজেকে বলি যে দরজা আমার জন্য বন্ধ? অথচ আয়াতের সতর্কতা তো তাদের জন্য, যারা ফেরা ছেড়ে দেয়, যারা বারবার ফিরে আসে তাদের জন্য নয়।",
+      "যে ঈমান আজ আমার আছে, কাল তা এমনিই থাকবে ধরে না নিয়ে, আজ তা আগলে রাখতে আমি কী করছি?",
+      "কেউ ঈমান ছেড়ে আবার ফিরে এসেছে শুনলে আমি কি তাকে আশা নিয়ে গ্রহণ করি, নাকি সন্দেহ নিয়ে?"
+    ],
+    "lessonEn": "What ruins a person is not falling again but ceasing to return; keep turning back to Allah every time, before drifting hardens into a settled heart.",
+    "lessonBn": "মানুষকে ধ্বংস করে আবার পড়ে যাওয়া নয়, ফেরা বন্ধ করে দেওয়া। তাই প্রতিবারই আল্লাহর দিকে ফিরে আসুন, ভেসে যাওয়া অভ্যাস হৃদয়ে জমে বসার আগেই।"
   }
 };
 

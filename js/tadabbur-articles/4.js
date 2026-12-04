@@ -8691,6 +8691,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:137": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Verbs in a Row",
+          "bn": "পরপর পাঁচটি ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "The verse comes straight after the call of 4:136, where believers are told to believe in Allah, His Messenger and the Books sent down to him and before him. Then it turns to another kind of person and counts his steps aloud: amanu thumma kafaru thumma amanu thumma kafaru thumma izdadu kufran. They believed, then disbelieved, then believed, then disbelieved, then increased in disbelief. Five verbs stand in a row, linked by thumma, 'then', and only the last of them is never reversed.",
+            "bn": "আয়াতটি এসেছে ৪:১৩৬-এর ডাকের ঠিক পরে। সেখানে ঈমানদারদের বলা হয়েছে, আল্লাহর উপর, তাঁর রসূলের উপর, রসূলের উপর নাযিল হওয়া কিতাবের উপর এবং আগে নাযিল হওয়া কিতাবের উপর ঈমান আনো। এরপর আয়াত অন্য ধরনের মানুষের দিকে ফেরে এবং তার পদক্ষেপগুলো গুনে গুনে বলে: আমানূ সুম্মা কাফারূ সুম্মা আমানূ সুম্মা কাফারূ সুম্মাযদাদূ কুফরা। তারা ঈমান আনল, তারপর কুফরী করল, আবার ঈমান আনল, আবার কুফরী করল, তারপর কুফরীতে আরও বেড়ে গেল। পাঁচটি ক্রিয়া পরপর দাঁড়িয়ে, মাঝে মাঝে 'সুম্মা' অর্থাৎ 'তারপর'। শুধু শেষেরটি আর কখনো উল্টে যায় না।"
+          },
+          {
+            "en": "The sentence that follows is built strongly: lam yakuni Allahu li-yaghfira lahum wa-la li-yahdiyahum sabila, Allah was not going to forgive them, nor to guide them to a way. The Muyassar paraphrases it plainly. Those who entered faith, went back to disbelief, returned to faith, went back again, then insisted on their disbelief and continued in it: Allah will not forgive them, nor direct them to any of the paths of guidance by which they would be saved from an evil end. The next verse, 4:138, turns to the hypocrites by name.",
+            "bn": "এরপরের বাক্যটি জোরালো গড়নে বাঁধা: লাম ইয়াকুনিল্লাহু লিয়াগফিরা লাহুম ওয়ালা লিয়াহদিয়াহুম সাবীলা। আল্লাহ এমন নন যে তাদের ক্ষমা করবেন, কিংবা তাদের কোনো পথ দেখাবেন। মুয়াসসার সাদামাটা ভাষায় অর্থটা বলে দেয়। যারা ঈমানে ঢুকল, তারপর কুফরীতে ফিরে গেল, আবার ঈমানে এল, আবার কুফরীতে ফিরল, তারপর কুফরীতেই অটল হয়ে লেগে রইল, আল্লাহ তাদের ক্ষমা করবেন না। হিদায়াতের এমন কোনো পথও তাদের দেখাবেন না, যে পথে চললে মন্দ পরিণতি থেকে তারা বাঁচতে পারত। পরের আয়াত, ৪:১৩৮, মুনাফিকদের নাম ধরেই কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Followers of the Earlier Books",
+          "bn": "আগের কিতাবের অনুসারীরা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari notes that the interpreters differed. In the first reading the verse is about the followers of the earlier Books. Qatada, in two chains that at-Tabari gives, says these are the Jews and the Christians: the Jews believed in the Torah and then disbelieved, the Christians believed in the Gospel and then disbelieved, and their disbelief in it was their leaving it. Then they increased in disbelief by rejecting the Furqan and Muhammad ﷺ, and so Allah would not forgive them or guide them to a road of guidance.",
+            "bn": "তাবারী জানান, এ আয়াতের ব্যাখ্যায় তাফসীরকারদের মতভেদ আছে। প্রথম ব্যাখ্যায় আয়াতটি আগের কিতাবগুলোর অনুসারীদের নিয়ে। তাবারী দুটি সনদে কাতাদার কথা আনেন: এরা ইহুদি ও খ্রিস্টান। ইহুদিরা তাওরাতে ঈমান এনে পরে কুফরী করল, খ্রিস্টানরা ইনজীলে ঈমান এনে পরে কুফরী করল। আর কিতাবের সঙ্গে তাদের কুফরী মানে কিতাবটা ছেড়ে দেওয়া। তারপর ফুরকান আর মুহাম্মাদ ﷺ-কে অস্বীকার করে তারা কুফরীতে আরও বাড়ল। তাই আল্লাহ তাদের ক্ষমাও করবেন না, হিদায়াতের পথও দেখাবেন না।"
+          },
+          {
+            "en": "Al-Baghawi relays Qatada in a version about the Jews alone: they believed in Musa (AS), then disbelieved by worshipping the Calf, then believed in the Torah, then disbelieved in Isa (AS), then increased in disbelief by rejecting Muhammad ﷺ. Ma'arif al-Qur'an gives the same shape from Ruh al-Ma'ani, with a repentance after the Calf before the next fall. Al-Qurtubi adds two more versions, both under 'it is said', in which the line passes through 'Uzayr before it reaches Isa (AS) and then Muhammad ﷺ.",
+            "bn": "বাগাভী কাতাদার যে বর্ণনা আনেন, তা শুধু ইহুদিদের নিয়ে। তারা মূসা (আঃ)-এর উপর ঈমান আনল, তারপর বাছুরের পূজা করে কুফরী করল। এরপর তাওরাতে ঈমান আনল, তারপর ঈসা (আঃ)-কে অস্বীকার করল। শেষে মুহাম্মাদ ﷺ-কে অস্বীকার করে কুফরীতে আরও বাড়ল। মাআরিফুল কুরআন রূহুল মাআনী থেকে একই ছক আনে, তবে বাছুরের পরে একবার তওবার কথাও বলে। কুরতুবী 'বলা হয়' দিয়ে আরও দুটি রূপ দেন, যেখানে ধারাটা ঈসা (আঃ) ও মুহাম্মাদ ﷺ পর্যন্ত পৌঁছানোর আগে উযায়রের ভেতর দিয়ে যায়।"
+          },
+          {
+            "en": "At-Tabari judges this first reading the soundest. On his account, the people of the Book affirmed the ruling of the Torah and then denied it by going against it; those of them who affirmed Isa (AS) and the Gospel denied that in the same way; then they denied Muhammad ﷺ and the Furqan, adding disbelief to disbelief. His reason is the setting. The verse before it belongs to the account of the people of the two Books, and nothing shows that this verse breaks away from it, so it is joined to what precedes until proof of a break appears.",
+            "bn": "তাবারীর কাছে এই প্রথম ব্যাখ্যাটিই সবচেয়ে সঠিক। তাঁর বিবরণে আহলে কিতাব তাওরাতের বিধান মেনে নিয়েছিল, তারপর তার বিরোধিতা করে তা অস্বীকার করল। তাদের মধ্যে যারা ঈসা (আঃ) ও ইনজীলকে মেনেছিল, তারাও একইভাবে বিরোধিতা করে অস্বীকার করল। তারপর মুহাম্মাদ ﷺ ও ফুরকানকে অস্বীকার করে কুফরীর উপর কুফরী চাপাল। তাঁর যুক্তি প্রসঙ্গ। আগের আয়াতটি দুই কিতাবের অনুসারীদের কাহিনির অংশ। এই আয়াত যে সেখান থেকে আলাদা হয়ে গেছে, তার কোনো আলামত নেই। তাই আলাদা হওয়ার প্রমাণ না আসা পর্যন্ত একে আগের সঙ্গেই জুড়ে পড়া উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hypocrites, Sinners, Repeat Apostates",
+          "bn": "মুনাফিক, গুনাহগার, বারবার মুরতাদ"
+        },
+        "p": [
+          {
+            "en": "A second group read it of the hypocrites. Mujahid, in at-Tabari's chain, said: we used to reckon them the hypocrites, and whoever is like them enters into it. Ibn Zayd said: these are the hypocrites; they believed twice and disbelieved twice, then increased in disbelief after that. Ma'arif al-Qur'an gives this as its first reading. Ibn Kathir's English abridgement treats 4:137 to 4:140 under a heading on the hypocrites' traits, and says this pattern of believing and then disbelieving is theirs, which is why their hearts become sealed.",
+            "bn": "দ্বিতীয় একদল আয়াতটিকে মুনাফিকদের সঙ্গে মিলিয়ে পড়েছেন। তাবারীর সনদে মুজাহিদ বলেন: আমরা তাদের মুনাফিক বলেই মনে করতাম, আর যে তাদের মতো, সেও এর ভেতরে পড়ে। ইবন যায়দ বলেন: এরা মুনাফিক। দুবার ঈমান এনেছে, দুবার কুফরী করেছে, তারপর কুফরীতে আরও বেড়েছে। মাআরিফুল কুরআন এটাকেই প্রথম ব্যাখ্যা হিসেবে দেয়। ইবন কাসীরের ইংরেজি সংক্ষেপ ৪:১৩৭ থেকে ৪:১৪০ পর্যন্ত আয়াতগুলো মুনাফিকদের বৈশিষ্ট্যের শিরোনামে রাখে। সেখানে বলা হয়েছে, ঈমান এনে আবার কুফরী করার এই ধরন তাদেরই, আর এ কারণেই তাদের হৃদয়ে মোহর পড়ে যায়।"
+          },
+          {
+            "en": "A third reading, from Abu l-Aliya in at-Tabari, keeps the Jews and the Christians but changes what the turning was. They committed sins while in their shirk, then repented of those sins, and the repentance was not accepted from them while they stayed in their shirk. Had they repented of the shirk itself, he said, it would have been accepted. On this reading the repentance that failed was a repentance from lesser sins that left the greatest sin standing where it was.",
+            "bn": "তৃতীয় ব্যাখ্যাটি তাবারীতে আবুল আলিয়া থেকে এসেছে। এখানেও ইহুদি আর খ্রিস্টানরাই আছে, কিন্তু ঘুরে যাওয়াটা অন্য জিনিস। শিরকের ভেতরে থেকেই তারা নানা গুনাহ করত, পরে সেসব গুনাহ থেকে তওবা করত। কিন্তু শিরক আঁকড়ে থাকা অবস্থায় সেই তওবা কবুল হয়নি। তিনি বলেন, তারা যদি শিরক থেকেই তওবা করত, তবে তা কবুল হতো। এ ব্যাখ্যায় যে তওবা ব্যর্থ হলো, তা ছিল ছোট গুনাহ থেকে তওবা। আর সবচেয়ে বড় গুনাহটা যেখানে ছিল, সেখানেই রয়ে গেল।"
+          },
+          {
+            "en": "The widest reading takes the words at their surface: anyone who enters faith and leaves it, returns and leaves again. Al-Baghawi gives it under 'it is said', of people who apostatised again and again. Ibn Kathir's Arabic text speaks generally of whoever entered faith and went back from it, then returned and went back, and the Muyassar and as-Sa'di read it the same open way. At-Tabari preferred the first reading, Ma'arif leads with the second, and al-Baghawi lists three without choosing. This article does not choose between them either.",
+            "bn": "সবচেয়ে প্রশস্ত ব্যাখ্যা শব্দগুলোকে বাহ্যিক অর্থেই নেয়: যে-ই ঈমানে ঢুকে তা ছেড়ে দেয়, আবার ফিরে এসে আবার ছেড়ে দেয়। বাগাভী 'বলা হয়' দিয়ে এটা আনেন, এমন লোকদের ব্যাপারে যারা বারবার মুরতাদ হয়েছে। ইবন কাসীরের আরবি পাঠ সাধারণভাবেই বলে, যে ঈমানে ঢুকে তা থেকে ফিরে গেল, আবার এসে আবার ফিরে গেল। মুয়াসসার ও সা'দীও একই খোলা অর্থে পড়েন। তাবারী প্রথম ব্যাখ্যাকে প্রাধান্য দিয়েছেন, মাআরিফ দ্বিতীয়টি দিয়ে শুরু করে, আর বাগাভী তিনটি মত দিয়েছেন কোনোটিকে বেছে না নিয়ে। এ লেখাও তাদের মধ্যে কোনো একটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Increasing Until the End",
+          "bn": "শেষ নিঃশ্বাস পর্যন্ত বাড়তে থাকা"
+        },
+        "p": [
+          {
+            "en": "What does 'then increased in disbelief' add? The early answer is that they stayed in it until they died. Ibn Kathir relays from Ibn Abi Hatim, through Ikrima, that Ibn Abbas said: they persisted in their disbelief until they died; and he adds that Mujahid said the same. At-Tabari carries Mujahid's gloss in three chains, the shortest a single word: they died. Al-Qurtubi glosses the phrase as persisting in disbelief, and the Muyassar as insisting on it and continuing in it.",
+            "bn": "'তারপর কুফরীতে আরও বেড়ে গেল' কথাটা নতুন কী যোগ করে? পূর্বসূরিদের উত্তর: তারা মৃত্যু পর্যন্ত কুফরীতেই রয়ে গেল। ইবন কাসীর ইবন আবী হাতিম থেকে ইকরিমার সূত্রে আনেন, ইবন আব্বাস (রাঃ) বলেছেন: তারা মৃত্যু পর্যন্ত কুফরীতে অটল রইল। তিনি আরও বলেন, মুজাহিদও একই কথা বলেছেন। তাবারী মুজাহিদের এই ব্যাখ্যা তিনটি সনদে আনেন, সবচেয়ে ছোটটি মাত্র একটি শব্দ: মারা গেল। কুরতুবী অর্থ করেন কুফরীতে অনড় থাকা, আর মুয়াসসার বলে কুফরী আঁকড়ে ধরে তাতে লেগে থাকা।"
+          },
+          {
+            "en": "That reading explains why the sentence is final. Ibn Kathir draws it out: such a person has no repentance after his death; Allah will not forgive him, will not give him relief or a way out of where he is, and will not give him a road to guidance. At-Tabari explains both halves. Not forgiving means not covering their disbelief and sins by pardoning the punishment for them, but exposing them before the witnesses. Not guiding means not setting them right to find the way of truth, but forsaking them, as a penalty for the greatness of their crime and their boldness toward their Lord.",
+            "bn": "এ ব্যাখ্যা থেকেই বোঝা যায় রায়টা কেন চূড়ান্ত। ইবন কাসীর কথাটা খুলে বলেন: মৃত্যুর পরে এমন মানুষের আর তওবা নেই। আল্লাহ তাকে ক্ষমা করবেন না, যে অবস্থায় সে আছে তা থেকে স্বস্তি বা বেরোনোর পথ দেবেন না, হিদায়াতের দিকে কোনো রাস্তাও দেবেন না। তাবারী দুই অংশেরই ব্যাখ্যা দেন। ক্ষমা না করার মানে, শাস্তি মাফ করে তাদের কুফরী আর গুনাহ ঢেকে না দেওয়া, বরং সাক্ষীদের সামনে তাদের লাঞ্ছিত করা। পথ না দেখানোর মানে, সত্যের পথ খুঁজে পেতে তাদের সঠিক দিকে না চালানো, বরং সাহায্য তুলে নিয়ে ছেড়ে দেওয়া। এটা তাদের গুরুতর অপরাধ আর রবের বিরুদ্ধে দুঃসাহসের শাস্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Old Disbelief Returns",
+          "bn": "পুরোনো কুফর যখন ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both raise a puzzle. Allah does not forgive disbelief in any case, so why say of these people in particular that He will not forgive them? Their answer turns on what happens to the first disbelief. When a disbeliever believes, his earlier disbelief is forgiven. Al-Baghawi puts it this way: if he becomes Muslim the first time and stays so, his previous disbelief is forgiven; if he becomes Muslim, then disbelieves, then becomes Muslim, then disbelieves, the earlier disbelief, which would have been forgiven had he stayed, is not forgiven.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই একটা প্রশ্ন তোলেন। আল্লাহ তো কোনো অবস্থাতেই কুফর ক্ষমা করেন না। তাহলে বিশেষ করে এদের ব্যাপারে কেন বলা হলো যে তিনি ক্ষমা করবেন না? তাঁদের উত্তর ঘোরে প্রথম কুফরকে ঘিরে। কাফির যখন ঈমান আনে, তার আগের কুফর ক্ষমা হয়ে যায়। বাগাভী বলেন: সে যদি প্রথমবার মুসলিম হয়ে তাতেই টিকে থাকে, আগের কুফর মাফ। কিন্তু যদি মুসলিম হয়ে আবার কুফরী করে, আবার মুসলিম হয়ে আবার কুফরী করে, তবে আগের সেই কুফর আর মাফ হয় না, যা সে টিকে থাকলে মাফ হয়ে যেত।"
+          },
+          {
+            "en": "Al-Qurtubi supports this with a report in Sahih Muslim from Abdullah ibn Mas'ud (RA). In the wording at Muslim 120 (our translation): some people said to the Messenger of Allah ﷺ, 'Messenger of Allah, will we be taken to account for what we did in the Jahiliyya?' He said, 'As for whoever of you does well in Islam, he will not be taken to account for it; and whoever does ill will be taken to account for his deeds in the Jahiliyya and in Islam.' Muslim gives a second wording beside it, which al-Qurtubi also cites: whoever does ill in Islam is taken for the first and the last.",
+            "bn": "কুরতুবী এর সমর্থনে সহীহ মুসলিম থেকে আবদুল্লাহ ইবন মাসঊদ (রাঃ)-এর একটি বর্ণনা আনেন। মুসলিম ১২০-এর শব্দে: কিছু লোক রাসূলুল্লাহ ﷺ-কে বলল, 'হে আল্লাহর রাসূল, জাহিলিয়াতে আমরা যা করেছি, তার জন্য কি আমাদের পাকড়াও করা হবে?' তিনি বললেন, 'তোমাদের মধ্যে যে ইসলামে ভালো কাজ করে, তাকে তার জন্য পাকড়াও করা হবে না। আর যে মন্দ করে, তাকে জাহিলিয়াত ও ইসলাম দুই সময়ের আমলের জন্যই পাকড়াও করা হবে।' মুসলিম পাশে আরেকটি শব্দও এনেছেন, কুরতুবীও সেটা উল্লেখ করেন: যে ইসলামে মন্দ করে, তাকে আগের ও পরের দুটোর জন্যই ধরা হবে।"
+          },
+          {
+            "en": "Al-Qurtubi then narrows the word. Doing ill here, he says, means disbelief, and cannot mean committing a sin. Otherwise Islam would wipe out what came before it only for someone kept from every sin until his death, and that is false by consensus. Read his way, the hadith is no threat hanging over every Muslim who slips. It speaks of the person who leaves Islam itself and finds his old account opened again, which is exactly the person the verse describes.",
+            "bn": "এরপর কুরতুবী শব্দটার পরিধি বেঁধে দেন। তিনি বলেন, এখানে মন্দ করা মানে কুফর, কোনো গুনাহ করা নয়। নইলে দাঁড়ায়, ইসলাম আগের সব মুছে দেয় শুধু তার জন্য, যে মৃত্যু পর্যন্ত সব গুনাহ থেকে বেঁচে থাকল। আর এ কথা ইজমা অনুযায়ী বাতিল। তাঁর মতো করে পড়লে হাদীসটি পিছলে পড়া প্রত্যেক মুসলিমের মাথার উপর ঝুলে থাকা হুমকি নয়। এর কথা সেই ব্যক্তিকে নিয়ে, যে ইসলামকেই ছেড়ে দেয় আর দেখে তার পুরোনো হিসাবের খাতা আবার খুলে গেছে। আয়াতও ঠিক এমন মানুষেরই বর্ণনা দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guidance Withheld as Penalty",
+          "bn": "শাস্তি হিসেবে হিদায়াত আটকে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di describes such a person as guided and then went astray, who saw and then went blind, who believed and then disbelieved, and kept on in it and grew in it. Such a person is far from success and from guidance to the straightest road, and far from forgiveness, because he has brought the greatest barrier that keeps it from reaching him. His disbelief then becomes a penalty and a seal that does not lift. As-Sa'di supports this with 61:5 and 6:110.",
+            "bn": "সা'দী এমন মানুষের ছবি আঁকেন, যে হিদায়াত পেয়েও পথ হারাল, দেখতে পেয়েও অন্ধ হয়ে গেল, ঈমান এনেও কুফরী করল, তারপর তাতেই লেগে থেকে আরও বাড়ল। এমন মানুষ তাওফীক থেকে দূরে, সবচেয়ে সোজা পথের হিদায়াত থেকে দূরে। মাগফিরাত থেকেও দূরে, কারণ মাগফিরাত পাওয়ার পথে সবচেয়ে বড় বাধাটাই সে নিজে এনে দাঁড় করিয়েছে। তখন তার কুফরী হয়ে যায় শাস্তি, এমন এক মোহর যা আর ওঠে না। সা'দী এর সমর্থনে ৬১:৫ ও ৬:১১০ আয়াত উল্লেখ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi explains the way that is withheld as a road to Paradise, and adds, under 'it is said', that Allah does not single them out for the help He gives His friends. He also takes from the verse that the servant attains guidance only through Allah, and is denied it by Allah's will too, and he presents this as a reply to some theologians who held otherwise. Ma'arif al-Qur'an adds: the repeated return to disbelief takes away the very ability to receive guidance, so that the later option to repent is gone.",
+            "bn": "কুরতুবী যে পথ আটকে গেল তার ব্যাখ্যা করেন জান্নাতের পথ হিসেবে। 'বলা হয়' দিয়ে আরও যোগ করেন, আল্লাহ তাঁর বন্ধুদের যে বিশেষ তাওফীক দেন, তা এদের দেন না। আয়াত থেকে তিনি এটাও বের করেন যে বান্দা হিদায়াত পায় একমাত্র আল্লাহর মাধ্যমে, আর বঞ্চিতও হয় আল্লাহরই ইচ্ছায়। ভিন্নমত পোষণকারী কিছু কালামবিদের জবাব হিসেবেই তিনি কথাটা তোলেন। মাআরিফুল কুরআন যোগ করে: বারবার কুফরীতে ফিরে যাওয়া হিদায়াত গ্রহণের যোগ্যতাটাই কেড়ে নেয়, ফলে পরে তওবার সুযোগও আর থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unless They Turn Back",
+          "bn": "যদি তারা ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "Read alone, the verse can sound like a door slammed shut. The commentators read it otherwise. As-Sa'di draws the inference directly: the verse shows that if they do not increase in disbelief but return to faith and leave what they were on, Allah forgives them, even if their apostasy was repeated. And if that is the ruling for disbelief, he adds, it holds all the more for the lesser sins: a servant who repeats them and then returns to repentance finds Allah returning to him with forgiveness.",
+            "bn": "আয়াতটি আলাদা করে পড়লে মনে হতে পারে দরজা সজোরে বন্ধ হয়ে গেছে। তাফসীরকারেরা পড়েছেন অন্যভাবে। সা'দী সরাসরি সিদ্ধান্ত টানেন: আয়াত দেখায় যে তারা যদি কুফরীতে না বাড়ে, বরং ঈমানে ফিরে আসে আর যে কুফরীতে ছিল তা ছেড়ে দেয়, তবে আল্লাহ তাদের ক্ষমা করেন, বারবার মুরতাদ হয়ে থাকলেও। তিনি আরও বলেন, কুফরের বেলায় যদি এই বিধান হয়, তবে তার চেয়ে ছোট গুনাহের বেলায় তো আরও বেশি। বান্দা সেগুলো বারবার করেও যদি তওবায় ফেরে, আল্লাহও মাগফিরাত নিয়ে তার দিকে ফেরেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an agrees. The general rule of the Qur'an and Sunnah, it says, is that a disbeliever or an apostate, however hardened, has his past forgiven if his repentance is sincere and true; if such people change and repent, the way to forgiveness is open. Mujahid's gloss in al-Baghawi marks the limit in time: Allah will not forgive them as long as they remain on that. Abu l-Aliya's reading points the same way, since repentance from shirk itself would have been accepted.",
+            "bn": "মাআরিফুল কুরআনও একমত। কুরআন ও সুন্নাহর সাধারণ নিয়ম হলো, কাফির বা মুরতাদ যত কঠিন হৃদয়েরই হোক, তওবা খাঁটি ও সত্য হলে তার অতীত ক্ষমা হয়ে যায়। এমন লোকেরাও যদি বদলে গিয়ে তওবা করে, ক্ষমার পথ খোলা। বাগাভীতে মুজাহিদের ব্যাখ্যা সময়ের সীমাটা দেখিয়ে দেয়: যতক্ষণ তারা ওই অবস্থায় থাকে, ততক্ষণ আল্লাহ তাদের ক্ষমা করবেন না। আবুল আলিয়ার ব্যাখ্যাও একই দিকে ইঙ্গিত করে, কারণ তাঁর মতে শিরক থেকেই তওবা করলে তা কবুল হতো।"
+          },
+          {
+            "en": "So the warning is about a direction, not a count. The verse names no number of falls after which turning back stops working. What it describes is a habit of reversal in which each return weighs less than the last, until no return comes at all and death finds the person where he settled. The question it leaves for a reader is not how often he has slipped, but whether he is still coming back, and how soon.",
+            "bn": "তাই সতর্কবাণীটা দিক নিয়ে, সংখ্যা নিয়ে নয়। কতবার পড়ে গেলে আর ফেরা কাজে আসবে না, এমন কোনো সংখ্যা আয়াত বলে না। আয়াত যা দেখায় তা হলো উল্টে যাওয়ার এমন অভ্যাস, যেখানে প্রতিবারের ফেরা আগেরবারের চেয়ে হালকা হয়। শেষে ফেরা আর আসেই না, আর মৃত্যু মানুষটাকে সেখানেই পায় যেখানে সে বসে গেছে। পাঠকের জন্য প্রশ্নটা তাই এই নয় যে সে কতবার পিছলেছে। প্রশ্ন হলো, সে কি এখনো ফিরে আসছে, আর কত তাড়াতাড়ি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rulings Recorded, Not Applied",
+          "bn": "বিধানের উল্লেখ, প্রয়োগ নয়"
+        },
+        "p": [
+          {
+            "en": "Jurists also drew a ruling from the verse. At-Tabari reports that some took from it that an apostate is asked to repent three times, citing Ali (RA), through ash-Sha'bi, who recited this verse after saying so, and Ibn Umar, through an unnamed man; Ibn Kathir relays the Ali report as well. Others, among them Ibrahim, said he is asked each time he apostatises. At-Tabari reasons that every return counts like the first: the repentance is accepted, because the cause that protected his life the first time, his Islam, is present again.",
+            "bn": "ফকীহরাও আয়াত থেকে একটি বিধান বের করেছেন। তাবারী জানান, কেউ কেউ এ থেকে নিয়েছেন যে মুরতাদকে তিনবার তওবার সুযোগ দেওয়া হবে। তাঁরা শা'বীর সূত্রে আলী (রাঃ)-এর কথা আনেন, যিনি এ কথা বলে আয়াতটি পড়েছিলেন, আর এক অজ্ঞাত ব্যক্তির সূত্রে ইবন উমার (রাঃ)-এর কথা। ইবন কাসীরও আলী (রাঃ)-এর বর্ণনাটি আনেন। অন্যরা, তাঁদের মধ্যে ইবরাহীম, বলেছেন যতবার মুরতাদ হবে ততবারই সুযোগ দেওয়া হবে। তাবারীর যুক্তি, প্রতিবারের ফেরা প্রথমবারের মতোই: তওবা কবুল, কারণ প্রথমবার যে জিনিস তার জীবন রক্ষা করেছিল, অর্থাৎ তার ইসলাম, তা আবার ফিরে এসেছে।"
+          },
+          {
+            "en": "Al-Baghawi reports, in the passive voice, a view from Ali that such a person's repentance is not accepted, and adds that most scholars accept it. Al-Qurtubi refers the rulings back to his discussion of 2:217. These are questions for qualified judges, and here they are only recorded. The verse itself describes a pattern and its end. It licenses nothing against any living person or community, whether Jews, Christians, people suspected of hypocrisy or anyone who has left faith. It is a warning held up to every heart, the reader's own first.",
+            "bn": "বাগাভী কর্মবাচ্যে, অর্থাৎ 'বর্ণিত আছে' বলে, আলী (রাঃ)-এর একটি মত আনেন যে এমন ব্যক্তির তওবা কবুল হবে না। সঙ্গে যোগ করেন, অধিকাংশ আলিম তার তওবা কবুলের পক্ষে। কুরতুবী বিধানের আলোচনার জন্য ২:২১৭ আয়াতের ব্যাখ্যায় ফিরে যেতে বলেন। এগুলো যোগ্য বিচারকের প্রশ্ন, এখানে কেবল উল্লেখ করা হলো। আয়াত নিজে একটি ধরন আর তার পরিণতির বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে সে কোনো কিছুর অনুমতি দেয় না, হোক ইহুদি, খ্রিস্টান, নিফাকের সন্দেহে পড়া কেউ, কিংবা ঈমান ছেড়ে যাওয়া কেউ। এ এক সতর্কবাণী, প্রতিটি হৃদয়ের সামনে ধরা, আর সবার আগে পাঠকের নিজের হৃদয়ের সামনে।"
+          }
+        ]
+      }
+    ]
+  },
   "4:140": {
     "sections": [
       {
