@@ -3447,6 +3447,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:49": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Command Given Again",
+          "bn": "একই নির্দেশ, আবার"
+        },
+        "p": [
+          {
+            "en": "Wa-an uhkum baynahum bi-ma anzala Allah: and that you judge between them by what Allah has sent down. The words echo 5:48, where the same command came in nearly the same form. At-Tabari reads the opening as part of what was sent down: We sent down to you, O Muhammad, the Book confirming what came before it, and We sent down that you judge between them. Al-Qurtubi gives the same construction, with the clause joined to the Book.",
+            "bn": "ওয়া আনিহকুম বাইনাহুম বিমা আনযালাল্লাহ: আর তুমি তাদের মধ্যে ফায়সালা করো আল্লাহ যা নাযিল করেছেন তা দিয়ে। কথাগুলো ৫:৪৮-এর প্রতিধ্বনি, সেখানে প্রায় একই ভাষায় একই নির্দেশ এসেছিল। তাবারী শুরুর অংশটিকে নাযিল হওয়া বিষয়েরই অংশ হিসেবে পড়েন। তাঁর ব্যাখ্যায় অর্থ দাঁড়ায়: হে মুহাম্মাদ, আমি তোমার প্রতি কিতাব নাযিল করেছি, যা আগের কিতাবকে সত্যায়ন করে, আর এটাও নাযিল করেছি যে তুমি তাদের মধ্যে ফায়সালা করবে। কুরতুবীও একই গঠন দেখান, বাক্যাংশটি জুড়ে আছে কিতাব শব্দের সঙ্গে।"
+          },
+          {
+            "en": "Why say it twice in two verses? Ibn Kathir calls the repetition an emphasis of the command that came before, together with a prohibition of going against it. Al-Qurtubi offers two answers: emphasis, or that these are separate situations and separate rulings, and he was ordered to judge each one by what Allah sent down. On the first reading the repetition presses one point home. On the second it widens the command from a single case to every case that would come before him.",
+            "bn": "পরপর দুই আয়াতে একই কথা কেন? ইবন কাসীর বলেন, এ পুনরাবৃত্তি আগের নির্দেশকে জোরালো করে, আর তার বিরুদ্ধে যাওয়াকে নিষেধ করে। কুরতুবী দুটি উত্তর দেন। হয় এটা জোর দেওয়ার জন্য, নয়তো এখানে আলাদা আলাদা পরিস্থিতি আর আলাদা আলাদা বিধানের কথা, আর প্রতিটির বেলায় আল্লাহ যা নাযিল করেছেন তা দিয়েই ফায়সালা করতে তাঁকে আদেশ দেওয়া হয়েছে। প্রথম পাঠে পুনরাবৃত্তি একটি কথাকেই দৃঢ় করে। দ্বিতীয় পাঠে নির্দেশটি একটি মামলা ছাড়িয়ে তাঁর কাছে আসা সব মামলায় ছড়িয়ে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Choice, or a Duty?",
+          "bn": "ইচ্ছাধীন, নাকি বাধ্যতামূলক?"
+        },
+        "p": [
+          {
+            "en": "In 5:42 the Prophet ﷺ was told of those who came to him for a verdict: if they come to you, judge between them or turn away from them, and if you judge, judge with justice. The article on 5:48 has set out whether that choice was later closed. Al-Qurtubi, on this verse, adds a sharper exchange. He notes that this verse has been said to abrogate the choice, then relays scholars who argue in opposite directions.",
+            "bn": "৫:৪২ আয়াতে নবী ﷺ-কে বলা হয়েছিল, যারা রায় চাইতে আসে তারা এলে চাইলে ফায়সালা করো, চাইলে মুখ ফিরিয়ে নাও, আর ফায়সালা করলে ইনসাফের সঙ্গে করো। সেই ইচ্ছার সুযোগ পরে বন্ধ হয়েছিল কি না, ৫:৪৮-এর প্রবন্ধে তা আলোচিত হয়েছে। এ আয়াতে কুরতুবী আরও তীক্ষ্ণ এক বিতর্ক যোগ করেন। তিনি জানান, বলা হয়েছে এ আয়াত সেই সুযোগকে রহিত করেছে। তারপর তিনি এমন আলিমদের কথা আনেন, যাঁরা দুই বিপরীত দিকে যুক্তি দেন।"
+          },
+          {
+            "en": "Abu Ja'far an-Nahhas, as al-Qurtubi reports him, held that this verse came down later, so it would be the abrogating text, unless the words if you wish are read into it. Makki, also in al-Qurtubi, argues that the clause is joined by and to what came before, to if you judge, judge with justice, and to judge between them or turn away. An abrogating text, he says, is not tied to the text it abrogates, so the choice stands and this verse says how to judge if he chooses to.",
+            "bn": "কুরতুবীর বর্ণনায় আবু জাফর নাহহাসের মত হলো, এ আয়াত পরে নাযিল হয়েছে, তাই এটিই রহিতকারী। তবে কেউ যদি এর ভেতরে 'যদি তুমি চাও' কথাটি ধরে নেয়, তাহলে ভিন্ন কথা। মাক্কীর যুক্তিও কুরতুবী তুলে ধরেন। তাঁর মতে বাক্যাংশটি 'ওয়া' দিয়ে আগের কথার সঙ্গে যুক্ত: 'ফায়সালা করলে ইনসাফের সঙ্গে করো' এবং 'ফায়সালা করো অথবা মুখ ফিরিয়ে নাও'। রহিতকারী বিধান রহিত বিধানের সঙ্গে এভাবে জোড়া থাকে না। তাই সুযোগটি বহাল আছে, আর এ আয়াত শুধু বলে দেয়, তিনি ফায়সালা করতে চাইলে কীভাবে করবেন।"
+          },
+          {
+            "en": "Al-Qurtubi also relays Ibn al-Arabi, who calls the abrogation claim a broad one. One condition of abrogation is knowing which text came first, and the order of these two verses is unknown, so neither can be claimed to abrogate the other. As-Sa'di mentions abrogation as something that is said, then calls the correct view that it does not abrogate: 5:42 gives the choice because those litigants were not seeking the truth, and this verse governs the verdict once he judges. The sides stand as the sources give them.",
+            "bn": "কুরতুবী ইবনুল আরাবীর কথাও আনেন। তিনি রহিত হওয়ার দাবিকে বলেন এক বিরাট দাবি। রহিত হওয়ার একটি শর্ত হলো জানা থাকা, কোন বিধান আগে আর কোনটি পরে। এ দুই আয়াতের ক্রম অজানা, তাই কোনোটিকেই অন্যটির রহিতকারী বলা যায় না। সা'দী রহিত হওয়ার মতটি 'বলা হয়েছে' বলে উল্লেখ করেন, তারপর সঠিক মত বলেন এটিকে যে আয়াতটি রহিতকারী নয়। ৫:৪২ সুযোগ দিয়েছে, কারণ ওই বিবাদীরা সত্যের খোঁজে আসেনি। আর এ আয়াত ঠিক করে দেয়, তিনি ফায়সালা করলে রায় কেমন হবে। দুই পক্ষই রইল, যেমন উৎসগুলো তাদের রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Fairness Is Measured",
+          "bn": "ইনসাফের মাপকাঠি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains bi-ma anzala Allah as by the ruling of Allah which He sent down to you in His Book. Al-Muyassar says: by what Allah sent down to you in the Qur'an. As-Sa'di words it as what Allah sent down of the Book and the Sunnah. The three phrasings differ in scope, but each places the measure of the verdict outside the judge, in what was revealed to him.",
+            "bn": "বিমা আনযালাল্লাহর ব্যাখ্যায় তাবারী বলেন: আল্লাহর সেই বিধান দিয়ে, যা তিনি তাঁর কিতাবে তোমার প্রতি নাযিল করেছেন। মুয়াসসার বলে: আল্লাহ কুরআনে তোমার প্রতি যা নাযিল করেছেন তা দিয়ে। সা'দীর ভাষায়: কিতাব ও সুন্নাহর যা আল্লাহ নাযিল করেছেন। তিনটি ব্যাখ্যার পরিধি এক নয়। তবে তিনটিই রায়ের মাপকাঠি রাখে বিচারকের নিজের বাইরে, তাঁর প্রতি যা নাযিল হয়েছে তার ভেতরে।"
+          },
+          {
+            "en": "As-Sa'di then ties the verse back to qist, justice, in 5:42. If the Prophet ﷺ judges, he judges by what Allah sent down, and that, says as-Sa'di, is the justice already commanded there. He states the conclusion directly: the substance of justice is the rulings Allah has prescribed, for they contain the utmost of fairness, and whatever departs from them is injustice and wrong.",
+            "bn": "এরপর সা'দী আয়াতটিকে ৫:৪২-এর 'কিস্ত' বা ইনসাফ শব্দের সঙ্গে মিলিয়ে দেন। নবী ﷺ ফায়সালা করলে করবেন আল্লাহ যা নাযিল করেছেন তা দিয়ে, আর সা'দীর মতে সেখানে যে ইনসাফের আদেশ এসেছে, এটাই সেই ইনসাফ। উপসংহারটা তিনি সোজাসুজি বলেন: ইনসাফের মূল উপাদান হলো আল্লাহর দেওয়া বিধান, কারণ তাতেই আছে পূর্ণ ন্যায় ও সমতা। এর বিপরীত যা কিছু, তা জুলুম আর অবিচার।"
+          },
+          {
+            "en": "Who are them? At-Tabari names the Jews who brought their dispute to the Prophet ﷺ over their slain man and over the two of them who had committed adultery. He also relays from ash-Sha'bi that the Magians entered, alongside the People of the Book, into the scope of and judge between them by what Allah sent down. On that report, the command reaches Magian litigants as well.",
+            "bn": "'তাদের' বলতে কারা? তাবারী বলেন, সেই ইহুদিরা, যারা তাদের এক নিহত ব্যক্তি এবং ব্যভিচারে লিপ্ত তাদের দুজনের মামলা নিয়ে নবী ﷺ-এর কাছে এসেছিল। তাবারী শা'বী থেকে আরও বর্ণনা করেন, 'তাদের মধ্যে আল্লাহর নাযিল করা বিধান দিয়ে ফায়সালা করো' কথাটির আওতায় আহলে কিতাবের সঙ্গে অগ্নিপূজকরাও পড়ে। সে বর্ণনা অনুযায়ী অগ্নিপূজক বিবাদীদের বেলায়ও নির্দেশটি খাটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wishes That Leave the Truth",
+          "bn": "যে খেয়াল সত্য ছেড়ে যায়"
+        },
+        "p": [
+          {
+            "en": "Wa-la tattabi' ahwa'ahum: and do not follow their wishes. At-Tabari reads it as Allah forbidding His Prophet ﷺ to follow the wishes of the Jews who had brought him their dispute, and as a command to keep to acting on the Book sent down to him. As-Sa'di specifies which wishes are meant: their wishes that run against the truth. The wish forbidden is one that would pull the verdict off the truth.",
+            "bn": "ওয়া লা তাত্তাবি' আহওয়াআহুম: আর তাদের খেয়ালখুশির অনুসরণ করো না। তাবারীর ব্যাখ্যায় এখানে একটি নিষেধ আর একটি আদেশ আছে। যে ইহুদিরা বিবাদ নিয়ে এসেছিল, তাদের খেয়ালখুশি মানতে আল্লাহ তাঁর নবী ﷺ-কে নিষেধ করছেন। সঙ্গে আদেশ দিচ্ছেন তাঁর প্রতি নাযিল হওয়া কিতাব অনুযায়ী আমল আঁকড়ে থাকতে। কোন খেয়ালখুশির কথা বলা হচ্ছে, সা'দী তা নির্দিষ্ট করে দেন: তাদের সেই খেয়াল, যা সত্যের বিপরীত। নিষেধ সেই চাওয়ার, যা রায়কে সত্য থেকে সরিয়ে নিতে চায়।"
+          },
+          {
+            "en": "The same prohibition appeared in 5:48. As-Sa'di gives two reasons for repeating it. One is the severity of the warning against those wishes. The other is a difference of setting: the earlier prohibition stands where judgement and fatwa are both in view, the wider field, while this one concerns judgement alone. In both, the duty is the same. He then names how the harm works: following their wishes becomes a path that leads to abandoning the truth which must be followed.",
+            "bn": "একই নিষেধ ৫:৪৮-এও এসেছিল। পুনরাবৃত্তির দুটি কারণ বলেন সা'দী। একটি হলো সেই খেয়ালখুশি থেকে কঠোরভাবে সাবধান করা। অন্যটি প্রেক্ষাপটের পার্থক্য। আগের নিষেধ এসেছে এমন জায়গায়, যেখানে বিচার আর ফতোয়া দুটোই সামনে, তাই তার পরিধি বড়। এখানকার নিষেধ কেবল বিচার নিয়ে। দুই জায়গাতেই দায়িত্ব একই। এরপর তিনি দেখিয়ে দেন ক্ষতিটা কোন পথে আসে: তাদের খেয়ালখুশির অনুসরণ এক সিঁড়ি হয়ে দাঁড়ায়, যা নিয়ে যায় অবশ্য পালনীয় সত্যকে ছেড়ে দেওয়ার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Turning Called Fitnah",
+          "bn": "ফিতনা: পথ থেকে সরানো"
+        },
+        "p": [
+          {
+            "en": "Wa-hdharhum an yaftinuka 'an ba'di ma anzala Allahu ilayk: and beware of them, lest they turn you from some of what Allah has sent down to you. Al-Qurtubi says the root of fitnah is testing, and that its sense then varies: it can mean shirk, or an object lesson for others, as in the prayer our Lord, do not make us a fitnah for those who disbelieve (60:5), or turning someone from the way. Here, he says, yaftinuka means they would turn you aside and push you back.",
+            "bn": "ওয়াহযারহুম আঁই ইয়াফতিনূকা আন বা'দি মা আনযালাল্লাহু ইলাইক: আর তাদের থেকে সাবধান থেকো, তারা যেন আল্লাহ তোমার প্রতি যা নাযিল করেছেন তার কিছু অংশ থেকে তোমাকে সরিয়ে না দেয়। কুরতুবী বলেন, ফিতনার মূল অর্থ পরীক্ষা। তারপর প্রয়োগভেদে অর্থ বদলায়। কখনো তা শিরক। কখনো অন্যদের জন্য শিক্ষার দৃষ্টান্ত, যেমন এই দোয়ায়: হে আমাদের রব, আমাদেরকে কাফিরদের জন্য ফিতনা বানিয়ো না (৬০:৫)। আবার কখনো কাউকে পথ থেকে সরিয়ে দেওয়া। তিনি বলেন, এখানে ইয়াফতিনূকা মানে তারা তোমাকে সরিয়ে দেবে, পেছনে ফিরিয়ে দেবে।"
+          },
+          {
+            "en": "Ibn Kathir: beware lest they misrepresent the truth to you in the matters they bring to you, so do not be deceived by them. As-Sa'di: beware of being taken in by them. At-Tabari relays from Ibn Zayd a specific form: their saying the Torah says such-and-such, when Allah had already made clear what was in the Torah. Ibn Zayd then recited the verse of a life for a life (5:45). The danger was scripture misquoted and presented as authority.",
+            "bn": "ইবন কাসীর বলেন, সাবধান থেকো, তারা তোমার কাছে যেসব বিষয় পৌঁছায় তাতে যেন সত্যকে ঘুরিয়ে না দেখায়, তাদের কথায় প্রতারিত হয়ো না। সা'দী বলেন, খবরদার, তাদের ধোঁকায় পড়ো না। তাবারী ইবন যায়দ থেকে এর একটা নির্দিষ্ট রূপ বর্ণনা করেন: তারা বলত, তাওরাতে এমন এমন আছে, অথচ তাওরাতে কী আছে আল্লাহ তা আগেই স্পষ্ট করে দিয়েছেন। তারপর ইবন যায়দ জানের বদলে জানের আয়াতটি (৫:৪৫) তিলাওয়াত করেন। বিপদটা ছিল কিতাবের ভুল উদ্ধৃতি, যাকে দলিল বলে চালানো হতো।"
+          },
+          {
+            "en": "Then ba'd, some. Al-Qurtubi gives a reading in which some here means all of what was sent down, since Arabic can use ba'd for the whole, and he supports it with a line of poetry and with to make clear to you some of what you differ over (43:63). He then relays Ibn al-Arabi, who calls the sound view that some keeps its own meaning: what was meant was stoning, or the ruling they had wanted, and they did not aim to turn him from everything. The two readings stand side by side.",
+            "bn": "এরপর 'বা'দ' শব্দ, অর্থাৎ কিছু অংশ। কুরতুবী এমন এক পাঠ আনেন, যেখানে এই 'কিছু' মানে নাযিল হওয়া সবকিছু, কারণ আরবিতে 'বা'দ' কখনো পুরোটার অর্থেও আসে। এর পক্ষে তিনি একটি কবিতার চরণ আর এই আয়াত আনেন: যাতে তোমরা যে বিষয়ে মতভেদ করো তার কিছু আমি তোমাদের কাছে স্পষ্ট করে দিই (৪৩:৬৩)। তারপর তিনি ইবনুল আরাবীর মত আনেন। তাঁর মতে সঠিক কথা হলো, 'কিছু' এখানে নিজের অর্থেই আছে। উদ্দেশ্য ছিল রজম, অথবা তারা যে রায় চেয়েছিল সেটি। তারা তাঁকে সবকিছু থেকে সরাতে চায়নি। দুই পাঠই পাশাপাশি রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Addressed to Him, Meant for All",
+          "bn": "সম্বোধন তাঁকে, শিক্ষা সবার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, Ibn Kathir, al-Qurtubi and al-Baghawi relay from Ibn Abbas (RA), the first three through Ibn Ishaq, a report naming several rabbis, among them Ka'b ibn Asad and Ibn Suriya, who offered to believe if he ruled for them against their own people; the report says he refused. In at-Tabari and Ibn Kathir its chain passes through a narrator unsure whether he heard it from Sa'id ibn Jubayr or Ikrimah, and these files give it no grading. Al-Baghawi adds that their aim was not faith but confusion. It is mentioned here, and nothing is built on it.",
+            "bn": "তাবারী, ইবন কাসীর, কুরতুবী ও বাগাভী ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন, প্রথম তিনজন ইবন ইসহাকের সূত্রে। তাতে কা'ব ইবন আসাদ ও ইবন সূরিয়াসহ কয়েকজন রাব্বির নাম আছে, যারা প্রস্তাব দিয়েছিল, তিনি যদি তাদের নিজেদের লোকের বিরুদ্ধে তাদের পক্ষে রায় দেন, তবে তারা ঈমান আনবে। বর্ণনা অনুযায়ী তিনি তা প্রত্যাখ্যান করেন। তাবারী ও ইবন কাসীরের সনদে এমন এক বর্ণনাকারী আছেন, যিনি নিশ্চিত নন কথাটা সাঈদ ইবন জুবাইর থেকে শুনেছেন নাকি ইকরিমা থেকে। এই উৎসগুলোতে এর কোনো মান নির্ণয় নেই। বাগাভী যোগ করেন, তাদের উদ্দেশ্য ঈমান ছিল না, ছিল বিভ্রান্তি ছড়ানো। এখানে কেবল উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না।"
+          },
+          {
+            "en": "How should a warning addressed to the Prophet ﷺ be read? Al-Qurtubi draws a point of theology from the word yaftinuka: if such a turning happened at all, it could only be by forgetting, never by intent. He then records a second reading, that the address is to him while others are meant by it. Nothing in the verse describes him yielding; it describes a pressure and commands vigilance against it.",
+            "bn": "নবী ﷺ-কে সম্বোধন করা এক সতর্কবাণী কীভাবে পড়া উচিত? ইয়াফতিনূকা শব্দ থেকে কুরতুবী আকীদার একটি কথা বের করেন: এমন সরে যাওয়া যদি আদৌ ঘটে, তা ঘটতে পারে কেবল ভুলে যাওয়ার কারণে, কখনো ইচ্ছাকৃতভাবে নয়। তারপর তিনি দ্বিতীয় এক পাঠ উল্লেখ করেন: সম্বোধন তাঁকে, কিন্তু উদ্দেশ্য অন্যরা। আয়াতের কোথাও তাঁর নতি স্বীকারের বর্ণনা নেই। আয়াত বর্ণনা করে একটি চাপের, আর তার বিরুদ্ধে সজাগ থাকার আদেশ দেয়।"
+          },
+          {
+            "en": "Read through that second reading, the warning reaches every judge, mufti and person of authority who will ever be offered something for a softer verdict. Ma'arif al-Qur'an, telling the incident without a chain, puts the caution this way: never decide against justice and the law Allah sent down because of an offer to accept Islam, an offer that was not his concern. On that telling, the pull came dressed as a gain for the faith itself.",
+            "bn": "দ্বিতীয় পাঠের আলোয় দেখলে সতর্কবাণীটি পৌঁছে যায় প্রত্যেক বিচারক, মুফতি ও ক্ষমতাবান মানুষের কাছে, যাকে কখনো নরম রায়ের বিনিময়ে কিছু দেওয়ার প্রস্তাব আসবে। মাআরিফুল কুরআন ঘটনাটি সনদ ছাড়া বলে, আর সতর্কবাণীটা বোঝায় এভাবে: ইসলাম গ্রহণের প্রস্তাবের কারণেও কখনো ইনসাফ আর আল্লাহর নাযিল করা বিধানের বিরুদ্ধে ফায়সালা করবে না, সে প্রস্তাব নিয়ে ভাবা তাঁর দায়িত্ব ছিল না। এ বর্ণনায় টানটা এসেছিল দ্বীনেরই লাভের পোশাক পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Struck for Some of Their Sins",
+          "bn": "কিছু গুনাহের দায়ে"
+        },
+        "p": [
+          {
+            "en": "Fa-in tawallaw: and if they turn away. Al-Qurtubi: if they refuse your verdict and turn from it. At-Tabari: if these Jews who disputed before you turn away and leave acting on what you ruled. Then: know that Allah only intends to strike them for some of their sins. At-Tabari reads this as reassurance. They did not turn from your verdict, though you judged by the truth, except because Allah intends to hasten their punishment in this world for some of their past sins. Al-Baghawi says the same.",
+            "bn": "ফাইন তাওয়াল্লাও: আর যদি তারা মুখ ফিরিয়ে নেয়। কুরতুবী বলেন, যদি তারা তোমার রায় মানতে অস্বীকার করে আর তা থেকে সরে যায়। তাবারী বলেন, যে ইহুদিরা তোমার কাছে বিবাদ নিয়ে এসেছিল, তারা যদি তোমার কাছ থেকে ফিরে যায় আর তোমার দেওয়া রায় অনুযায়ী চলা ছেড়ে দেয়। তারপর আয়াত বলে: জেনে রেখো, আল্লাহ তাদের কিছু গুনাহের কারণে তাদের বিপদে ফেলতে চান। তাবারী একে সান্ত্বনা হিসেবে পড়েন। তুমি সত্য দিয়েই রায় দিয়েছ। তারা মুখ ফিরিয়েছে কারণ আল্লাহ তাদের আগের কিছু গুনাহের শাস্তি দুনিয়াতেই তাড়াতাড়ি দিতে চান। বাগাভীও একই কথা বলেন।"
+          },
+          {
+            "en": "Al-Qurtubi names the worldly forms: exile, the jizyah and killing, and he adds, and so it was. That is a record of what befell particular people in the Prophet's lifetime, and it licenses nothing against anyone today. Al-Muyassar and Ibn Kathir read the striking inwardly: Allah turns them from guidance because of sins they had earned before, which Ibn Kathir ties to Allah's decree and wisdom. Why some and not all? Al-Qurtubi answers that recompense for some was already enough to ruin them.",
+            "bn": "কুরতুবী দুনিয়ার সেই শাস্তিগুলোর নাম বলেন: নির্বাসন, জিযিয়া আর হত্যা। সঙ্গে যোগ করেন, আর তা-ই ঘটেছিল। এটা নবী ﷺ-এর জীবদ্দশায় নির্দিষ্ট কিছু মানুষের উপর যা ঘটেছিল তার ইতিহাস। আজকের কোনো মানুষের বিরুদ্ধে এটা কিছুরই অনুমতি দেয় না। মুয়াসসার ও ইবন কাসীর আঘাতটাকে পড়েন ভেতরের দিক থেকে: আগে অর্জিত গুনাহের কারণে আল্লাহ তাদের হিদায়াত থেকে ফিরিয়ে দেন। ইবন কাসীর একে জুড়ে দেন আল্লাহর তাকদীর ও হিকমতের সঙ্গে। পুরো নয়, কিছু গুনাহ কেন? কুরতুবীর জবাব: কিছু গুনাহের প্রতিফলই তাদের ধ্বংসের জন্য যথেষ্ট ছিল।"
+          },
+          {
+            "en": "As-Sa'di turns it inward. Sins, he says, have punishments both immediate and deferred, and among the greatest of punishments is that a servant is tried and made to find it attractive to leave following the Messenger, and that because of his fisq. On this reading, turning from the truth is not only what earns a penalty; it can already be part of one. Someone who keeps finding reasons to set aside a clear ruling might ask what came before.",
+            "bn": "সা'দী কথাটা ভেতরের দিকে ফেরান। তাঁর মতে গুনাহের শাস্তি আছে দুই রকম, তাৎক্ষণিক আর বিলম্বিত। সবচেয়ে বড় শাস্তিগুলোর একটি হলো, বান্দাকে এমন পরীক্ষায় ফেলা হয় যে রাসূলের অনুসরণ ছেড়ে দেওয়াটাই তার চোখে সুন্দর লাগে। আর এটা ঘটে তার নিজের নাফরমানির কারণে। এ পাঠে সত্য থেকে মুখ ফেরানো শুধু শাস্তি ডেকে আনে না, নিজেই শাস্তির অংশ হতে পারে। স্পষ্ট বিধান এড়ানোর অজুহাত যে বারবার খুঁজে পায়, সে নিজেকে জিজ্ঞেস করতে পারে, এর আগে কী ঘটেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Among the People",
+          "bn": "মানুষের মধ্যে অনেকেই"
+        },
+        "p": [
+          {
+            "en": "Wa-inna kathiran min an-nasi la-fasiqun: and indeed many among the people are defiantly disobedient. Who are the many? At-Tabari: many of the Jews, those who leave acting on Allah's Book and go out from His obedience into disobedience. Al-Baghawi and al-Qurtubi likewise say the Jews are meant. Ibn Kathir reads it widely: most people are outside the obedience of their Lord, opposing the truth and far from it, and he cites 12:103 and 6:116. The two readings stand.",
+            "bn": "ওয়া ইন্না কাসীরাম মিনান নাসি লাফাসিকূন: আর মানুষের মধ্যে অনেকেই অবশ্যই নাফরমান। এই 'অনেকে' কারা? তাবারী বলেন, ইহুদিদের অনেকে, যারা আল্লাহর কিতাব অনুযায়ী আমল ছেড়ে দেয় আর তাঁর আনুগত্য থেকে বেরিয়ে নাফরমানিতে চলে যায়। বাগাভী ও কুরতুবীও বলেন, এখানে ইহুদিদের কথা বলা হয়েছে। ইবন কাসীর অর্থটা ব্যাপক রাখেন: বেশিরভাগ মানুষ তাদের রবের আনুগত্যের বাইরে, সত্যের বিরোধী, সত্য থেকে দূরে। তিনি ১২:১০৩ ও ৬:১১৬ আয়াত উল্লেখ করেন। দুই পাঠই রইল।"
+          },
+          {
+            "en": "Whichever reading one takes, the verse describes a stance taken by particular people in Madinah: seeking a ruling that fits one's wish, and walking away when it does not. It is not a verdict on Jews today, and it carries no present-day political application. The stance it names is open to any person of any community, Muslims included, and the first use of the verse is against one's own habit of shopping for a convenient answer. No tafsir in these files attaches a sound hadith to this verse.",
+            "bn": "যে পাঠই নেওয়া হোক, আয়াতটি মদীনার নির্দিষ্ট কিছু মানুষের একটি আচরণের বর্ণনা দেয়: নিজের ইচ্ছামতো রায় খোঁজা, আর মনমতো না হলে মুখ ফিরিয়ে চলে যাওয়া। এটা আজকের ইহুদিদের উপর কোনো রায় নয়, আর এর কোনো সমকালীন রাজনৈতিক প্রয়োগও নেই। যে আচরণের কথা আয়াত বলছে, তা যেকোনো সম্প্রদায়ের যে কারও মধ্যে আসতে পারে, মুসলিমদের মধ্যেও। তাই আয়াতটি প্রথমে খাটানো উচিত নিজের উপর, সুবিধামতো উত্তর খুঁজে বেড়ানোর নিজের অভ্যাসের বিরুদ্ধে। এই আয়াতের সঙ্গে কোনো তাফসীর সহীহ কোনো হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "The verse ends where it began, with what Allah sent down. Between those points it names three pulls: the wish of the person asking, the quiet misquoting of the text, and the offer of a reward for bending. The questions it leaves are personal: whether I accept a judgement that goes against me, and whether my answers to others hold when holding them costs me something.",
+            "bn": "আয়াতটি যেখানে শুরু, সেখানেই শেষ: আল্লাহ যা নাযিল করেছেন। মাঝখানে সে তিনটি টানের নাম বলে। প্রার্থীর খেয়ালখুশি, কিতাবের নীরব ভুল উদ্ধৃতি, আর রায় বাঁকানোর বিনিময়ে পুরস্কারের প্রস্তাব। যে প্রশ্নগুলো রয়ে যায়, সেগুলো একান্ত নিজের। আমার বিপক্ষে যাওয়া রায় কি আমি মেনে নিই? আর অন্যদের যে উত্তর দিই, তা ধরে রাখতে নিজের কিছু খোয়াতে হলেও কি তা ধরে রাখি?"
+          }
+        ]
+      }
+    ]
+  },
   "5:51": {
     "sections": [
       {

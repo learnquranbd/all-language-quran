@@ -42863,6 +42863,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's limits are part of the favour He completed: fear Him rather than people, bring your decisions to Him, and take a concession only as far as real need goes.",
     "lessonBn": "আল্লাহর সীমাগুলো তাঁর পূর্ণ করা নিয়ামতেরই অংশ। মানুষকে নয়, তাঁকে ভয় করুন, সিদ্ধান্ত তাঁর কাছে নিয়ে যান, আর ছাড় নিন শুধু ততটুকু, যতটুকু সত্যিকার প্রয়োজন।"
+  },
+  "5:49": {
+    "reflectionEn": "The command to judge by what Allah sent down has just been given, and here it comes again, now with a warning attached: beware of them, lest they turn you from some of what was sent down to you. The danger named is not open defiance. It is a quieter pull, a request that the right answer bend a little, for reasons that sound good, toward what someone wants. Then the verse turns to those who walk away from a fair verdict, and links their turning away to sins already committed. That is a mirror. When the truth goes against me, do I look for another answer that suits me better? And when it displeases someone I want to keep, do I bend it for them?",
+    "reflectionBn": "আল্লাহ যা নাযিল করেছেন তা দিয়ে ফায়সালা করার নির্দেশ এইমাত্র এসেছে। এ আয়াতে সেটা আবার আসে, এবার সঙ্গে এক সতর্কবাণী: তাদের থেকে সাবধান থেকো, তারা যেন তোমার প্রতি নাযিল হওয়া কিছু অংশ থেকে তোমাকে সরিয়ে না দেয়। যে বিপদের কথা বলা হচ্ছে, তা খোলাখুলি অবাধ্যতা নয়। তা এক নীরব টান। কেউ চায়, ঠিক উত্তরটা একটু বেঁকে যাক তার পছন্দের দিকে, আর কারণগুলো শুনতেও ভালো লাগে। তারপর আয়াত কথা বলে তাদের নিয়ে, যারা ন্যায্য রায় পেয়েও মুখ ফিরিয়ে নেয়। সেই মুখ ফেরানোকে আয়াত জুড়ে দেয় আগে করা গুনাহের সঙ্গে। এ এক আয়না। সত্য যখন আমার বিপক্ষে যায়, আমি কি এমন আরেকটা উত্তর খুঁজি যা আমার মনমতো? আর যাকে হারাতে চাই না, সত্য তার অপছন্দ হলে কি আমি তার খাতিরে সত্যটা একটু বাঁকিয়ে দিই?",
+    "pointsEn": [
+      "When a ruling or a piece of advice goes against what I want, do I accept it, or keep asking until someone says what I hoped to hear?",
+      "Has an offer of friendship, money or approval ever made me soften a truth I knew?",
+      "Where am I being pulled away from only part of what I know is right, a small part I tell myself does not matter?",
+      "If I keep turning from a truth that is clear to me, what earlier habit might that turning be pointing to?",
+      "When I must decide between two people, do I weigh the case, or weigh which of them I want to keep?"
+    ],
+    "pointsBn": [
+      "কোনো রায় বা পরামর্শ যখন আমার ইচ্ছার বিপক্ষে যায়, আমি কি তা মেনে নিই? নাকি যতক্ষণ না কেউ আমার মনের কথাটা বলে, ততক্ষণ জিজ্ঞেস করতেই থাকি?",
+      "বন্ধুত্ব, টাকা বা কারও বাহবার লোভে কি কখনো জানা সত্যকে নরম করে বলেছি?",
+      "যা ঠিক বলে জানি, তার কোন ছোট অংশ থেকে আমাকে সরিয়ে নেওয়া হচ্ছে, আর আমি নিজেকে বোঝাচ্ছি যে ওটুকুতে কিছু যায় আসে না?",
+      "স্পষ্ট সত্য থেকে বারবার মুখ ফিরিয়ে নিলে, সেই মুখ ফেরানো আমার আগের কোন অভ্যাসের দিকে ইঙ্গিত করছে?",
+      "দুজনের মধ্যে ফায়সালা করতে হলে আমি কি মামলাটা ওজন করি, নাকি ওজন করি কাকে আমি হাতছাড়া করতে চাই না?"
+    ],
+    "lessonEn": "Let what Allah has made right decide the verdict, not the wishes of those who ask, and not the reward they promise for bending it.",
+    "lessonBn": "ফায়সালা হোক আল্লাহ যা ঠিক করে দিয়েছেন তা দিয়ে, প্রার্থীর খেয়ালখুশি দিয়ে নয়, আর রায় বাঁকানোর বিনিময়ে তারা যে পুরস্কারের কথা দেয় তা দিয়েও নয়।"
   }
 };
 
