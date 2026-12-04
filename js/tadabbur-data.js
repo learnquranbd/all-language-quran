@@ -41465,6 +41465,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Confirm your faith with what your hands do, since the good news is given to those who join the two, and let the promised Garden make today's good deeds lighter.",
     "lessonBn": "হাতের কাজ দিয়ে ঈমানের সত্যতা প্রমাণ করুন, কারণ সুসংবাদ তাদের জন্য যারা দুটোকে মিলিয়েছে। আর প্রতিশ্রুত জান্নাতের কথা মনে রেখে আজকের নেক আমলকে হালকা করে নিন।"
+  },
+  "2:219": {
+    "reflectionEn": "They asked about two things their city knew well, wine and the game of arrows, and the answer did not yet say stop. It weighed them: great sin, some benefit for people, and the sin heavier than the benefit. Then they asked how much to give, and the answer was a single word, al-'afw, what is left over. Both answers trust the listener to weigh. Few things in my life are pure gain or pure loss, but some cost my mind, my prayer and my peace with others far more than they pay. And my giving is measured by what I can spare without ruin, not by what I can show. What am I still keeping for its small benefit, though I know which side of the scale is heavier?",
+    "reflectionBn": "তারা জানতে চেয়েছিল এমন দুটি জিনিসের কথা, যা তাদের শহরে সবার চেনা: মদ আর তীর ঘুরিয়ে খেলা জুয়া। উত্তরে তখনো 'থামো' বলা হয়নি। বলা হয়েছে ওজনের কথা: এতে বড় গুনাহ আছে, মানুষের কিছু উপকারও আছে, তবে গুনাহর পাল্লাই ভারী। তারপর তারা জানতে চাইল, কতটুকু দান করবে। উত্তর এল এক শব্দে: আল-আফও, যা উদ্বৃত্ত। দুটি উত্তরই শ্রোতার উপর ভরসা রাখে যে সে নিজে মেপে দেখবে। আমার জীবনে খুব কম জিনিসই নিছক লাভ বা নিছক ক্ষতি। কিন্তু কিছু জিনিস আমার বুদ্ধি, আমার নামাজ আর মানুষের সঙ্গে আমার সম্পর্ক থেকে যা কেড়ে নেয়, তার তুলনায় ফেরত দেয় সামান্য। আর আমার দানের মাপ হলো, নিজের ক্ষতি না করে আমি কতটা ছাড়তে পারি। লোক দেখানোর মাপে তা মাপা হয় না। কোন পাল্লা ভারী, তা জেনেও সামান্য লাভের জন্য আমি এখনো কী আঁকড়ে আছি?",
+    "pointsEn": [
+      "Which habit have I defended by listing its benefits, while knowing its harm is the heavier side?",
+      "Which of my pastimes cost me attention in prayer or patience with the people closest to me?",
+      "When I give, is it from what is truly left over, or do I either hold back everything or give in a way that leaves my own family short?",
+      "Do I wait for a flat prohibition before leaving something, or do I let a clear warning be enough?",
+      "When I weigh this world against the next, does the weighing change anything I do tomorrow?"
+    ],
+    "pointsBn": [
+      "কোন অভ্যাসের পক্ষে আমি তার উপকারের তালিকা দিয়ে সাফাই গেয়েছি, অথচ জানি তার ক্ষতির পাল্লাই ভারী?",
+      "আমার কোন বিনোদন নামাজে আমার মনোযোগ, কিংবা কাছের মানুষদের প্রতি আমার ধৈর্য কেড়ে নেয়?",
+      "আমি যখন দান করি, তা কি সত্যিই উদ্বৃত্ত থেকে আসে? নাকি হয় সবই আটকে রাখি, নয়তো এমনভাবে দিই যে নিজের পরিবারই টানাটানিতে পড়ে?",
+      "কোনো কিছু ছাড়ার আগে আমি কি সরাসরি নিষেধের অপেক্ষায় থাকি, নাকি স্পষ্ট সতর্কবার্তাই আমার জন্য যথেষ্ট?",
+      "দুনিয়া আর আখিরাতকে পাশাপাশি মেপে দেখার পর আগামীকালের কোনো কাজে কি তার ছাপ পড়ে?"
+    ],
+    "lessonEn": "Weigh what you love honestly: leave what costs more than it gives, and give from what you can spare without harming those in your care.",
+    "lessonBn": "যা ভালোবাসেন, তা সৎভাবে মেপে দেখুন। যা দেয় কম আর কেড়ে নেয় বেশি, তা ছেড়ে দিন। আর দান করুন সেই উদ্বৃত্ত থেকে, যা দিলে আপনার উপর নির্ভরশীলদের ক্ষতি হয় না।"
   }
 };
 

@@ -11071,6 +11071,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:219": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Questions in One Verse",
+          "bn": "এক আয়াতে দুই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Yas'alunaka 'an al-khamri wa-l-maysir: they ask you about wine and maysir. The verse carries two questions and two answers. As-Sa'di explains why the first question arose. Both practices were in use in the Jahiliyya and in early Islam, so a difficulty was felt about them, and the believers asked. Al-Baghawi names who came: Umar ibn al-Khattab, Mu'adh ibn Jabal and a group of the Ansar, asking for a ruling because the two take away the mind and strip away wealth.",
+            "bn": "ইয়াসআলূনাকা আনিল খামরি ওয়াল মাইসির: তারা আপনাকে মদ ও জুয়া সম্পর্কে জিজ্ঞেস করে। আয়াতে দুটি প্রশ্ন, দুটি উত্তর। প্রথম প্রশ্নটা কেন উঠল, সা'দী তা বুঝিয়ে বলেন। জাহিলিয়াতে আর ইসলামের শুরুর দিকে দুটোই চালু ছিল। তাই এ নিয়ে মনে খটকা জাগে, আর মুমিনরা প্রশ্ন করেন। কারা এসেছিলেন, বাগাভী তাঁদের নাম বলেন: উমর ইবনুল খাত্তাব, মুআয ইবন জাবাল আর আনসারদের একদল। তাঁরা ফতোয়া চেয়েছিলেন, কারণ এ দুটো বুদ্ধি নষ্ট করে, সম্পদ কেড়ে নেয়।"
+          },
+          {
+            "en": "The second question echoes a question heard a little earlier. In 2:215 they asked what they should spend, and the answer named where it should go: parents, relatives, orphans, the needy and the traveller. Al-Qurtubi says the scholars took that first question to be about where spending is directed, since the answer matched it, and this second to be about how much. He places it in the affair of Amr ibn al-Jamuh, who, when the earlier verse came, asked how much he should give. Here the answer is a single word: al-'afw.",
+            "bn": "দ্বিতীয় প্রশ্নটা এর কিছু আগেও শোনা গেছে। ২:২১৫ আয়াতে তারা জানতে চেয়েছিল কী ব্যয় করবে, আর উত্তরে বলা হয়েছিল কোথায় ব্যয় করবে: পিতা-মাতা, আত্মীয়স্বজন, ইয়াতীম, অভাবী ও মুসাফির। কুরতুবী বলেন, আলেমরা সেই প্রথম প্রশ্নকে ধরেছেন ব্যয়ের খাত নিয়ে প্রশ্ন হিসেবে, কারণ উত্তর প্রশ্নের সঙ্গেই মিলে গেছে। আর এখানকার দ্বিতীয় প্রশ্নটা পরিমাণ নিয়ে। তিনি একে যুক্ত করেন আমর ইবনুল জামূহের ঘটনার সঙ্গে। আগের আয়াত নামার পর তিনি জিজ্ঞেস করেছিলেন, কতটুকু দেব? এখানে উত্তর মাত্র এক শব্দ: আল-আফও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Drink That Covers the Mind",
+          "bn": "যা বুদ্ধিকে ঢেকে দেয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari defines khamr as every drink that khamara the mind, screening and covering it, from khammartu al-ina', I covered the vessel. Al-Qurtubi gives three linked senses: covering, being left until it ripens, as dough is left to rise, and mixing with the mind. The three are close, he says, and the root is covering. Ibn Kathir cites Umar ibn al-Khattab: khamr is whatever khamara the mind. The Muyassar adds, whether drunk or eaten, and as-Sa'di, of whatever kind it be.",
+            "bn": "তাবারী খামরের সংজ্ঞা দেন এভাবে: যে পানীয় বুদ্ধিকে 'খামারা' করে, মানে আড়াল করে ঢেকে দেয়, সেটাই খামর। শব্দটা এসেছে 'খাম্মারতুল ইনা' থেকে, অর্থাৎ পাত্রটা ঢেকে দিলাম। কুরতুবী তিনটি কাছাকাছি অর্থ দেন: ঢেকে দেওয়া; খামির যেমন রেখে দিলে ফুলে ওঠে, তেমনি রেখে দিয়ে পাকানো; আর বুদ্ধির সঙ্গে মিশে যাওয়া। তাঁর মতে তিনটির মূল কথা ঢেকে দেওয়া। ইবন কাসীর উমর ইবনুল খাত্তাবের কথা আনেন: যা বুদ্ধিকে আচ্ছন্ন করে, তা-ই খামর। মুয়াসসার যোগ করে, পান করা হোক বা খাওয়া হোক। সা'দী বলেন, যে জাতেরই হোক।"
+          },
+          {
+            "en": "Behind the definition lies a dispute among jurists that both al-Qurtubi and al-Baghawi set out. Abu Hanifa, Sufyan ath-Thawri and a group of Kufan jurists held that the forbidden khamr is the juice of grapes or fresh dates, while drinks made from wheat, barley, honey and the like are forbidden only when they intoxicate. Most scholars held that whatever intoxicates in large amounts is khamr, so that a little of it is forbidden as well. Al-Qurtubi judges the first view weak and defers the argument to al-Ma'ida and an-Nahl.",
+            "bn": "এই সংজ্ঞার পেছনে ফকীহদের একটি মতভেদ আছে, কুরতুবী ও বাগাভী দুজনেই যা তুলে ধরেন। আবু হানীফা, সুফিয়ান সাওরী এবং কুফার একদল ফকীহর মতে নিষিদ্ধ খামর হলো আঙুর বা তাজা খেজুরের রস। গম, যব, মধু ইত্যাদি থেকে বানানো পানীয় হারাম হয় কেবল তখন, যখন তাতে নেশা হয়। অধিকাংশ আলেমের মত ভিন্ন: যে পানীয় বেশি খেলে নেশা হয়, তা-ই খামর, তাই তার অল্পটুকুও হারাম। কুরতুবী প্রথম মতকে দুর্বল বলেছেন এবং দলিলের আলোচনা রেখে দিয়েছেন সূরা মায়িদা ও নাহলের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arrows Over a Slaughtered Camel",
+          "bn": "জবাই করা উটের উপর তীর"
+        },
+        "p": [
+          {
+            "en": "Maysir, at-Tabari explains, comes from yasara, for a thing to fall due to someone; the gambler was called yasir and gambling maysir. Ibn Abbas, in a report at-Tabari and al-Baghawi both cite, says a man in the Jahiliyya would stake his family and property against another's, and the winner took both. Al-Baghawi then describes the classic form. Wealthy men bought a camel, cut it into ten portions and drew for them with ten arrows, seven bearing shares and three blank. Whoever drew a blank took nothing and paid for the whole camel, by the main account. The meat went to the poor, and the players boasted of it.",
+            "bn": "তাবারী বলেন, মাইসির শব্দটা এসেছে 'ইয়াসারা' থেকে, যার মানে কারও উপর কোনো কিছু প্রাপ্য হয়ে যাওয়া। সেখান থেকে জুয়াড়িকে বলা হতো ইয়াসির, আর জুয়াকে মাইসির। তাবারী ও বাগাভী দুজনেই ইবন আব্বাস (রাঃ)-এর বর্ণনা আনেন: জাহিলিয়াতে একজন লোক আরেকজনের সঙ্গে নিজের পরিবার আর সম্পদ বাজি ধরত, যে জিতত সে দুটোই নিয়ে যেত। তারপর বাগাভী এর প্রচলিত রূপটা বর্ণনা করেন। ধনীরা একটা উট কিনে ১০ ভাগ করত, তারপর ১০টি তীর দিয়ে ভাগ টানত। ৭টি তীরে অংশ লেখা থাকত, ৩টি থাকত খালি। প্রধান বর্ণনা অনুযায়ী, যার নামে খালি তীর উঠত, সে কিছুই পেত না, উল্টো পুরো উটের দাম দিত। মাংস যেত গরিবদের কাছে, আর খেলোয়াড়রা এ নিয়ে গর্ব করত।"
+          },
+          {
+            "en": "How far does the word reach? Mujahid, Tawus and Ata, as at-Tabari and al-Baghawi report them, said that everything with a stake in it is maysir, even children playing for walnuts. Al-Baghawi relays from Ali that backgammon and chess belong to it. Al-Qurtubi gives Malik's division into the maysir of amusement, which includes backgammon and chess, and the maysir of gambling, on which people stake things. As-Sa'di defines it as every contest with a stake from both sides, and exempts racing horses and camels and archery, which the Lawgiver permitted because they help in jihad.",
+            "bn": "শব্দটার পরিধি কতদূর? তাবারী ও বাগাভীর বর্ণনায় মুজাহিদ, তাউস ও আতা বলেছেন, যাতে বাজি আছে তা-ই মাইসির, এমনকি আখরোট নিয়ে বাচ্চাদের বাজির খেলাও। বাগাভী আলী (রাঃ) থেকে বর্ণনা করেন যে নারদ (পাশা) ও দাবা এরই অন্তর্ভুক্ত। কুরতুবী ইমাম মালিকের ভাগটা তুলে ধরেন। এক ভাগ খেলাধুলার মাইসির, যার মধ্যে নারদ ও দাবা পড়ে। আরেক ভাগ জুয়ার মাইসির, যাতে মানুষ কিছু বাজি ধরে। সা'দীর সংজ্ঞায় মাইসির হলো এমন সব প্রতিযোগিতা, যাতে দুই পক্ষ থেকেই বিনিময় থাকে। তবে ঘোড়দৌড়, উটের দৌড় আর তীরন্দাজি তিনি বাদ রাখেন। জিহাদে সহায়ক বলে শরীয়ত এগুলোর অনুমতি দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Great Sin, Some Benefit",
+          "bn": "বড় গুনাহ, কিছু উপকার"
+        },
+        "p": [
+          {
+            "en": "Qul fihima ithmun kabir: say, in them is great sin. As-Suddi, in at-Tabari: the drinker gets drunk and harms people; the gambler withholds what is due and does wrong. At-Tabari adds the loss of the drinker's mind until he forgets his Lord, the gravest of sins. Then the benefits. Al-Qurtubi calls trade the soundest account: wine was brought cheaply from Syria and sold dear in the Hijaz. Ibn Kathir names digestion and pleasure, and quotes Hassan ibn Thabit from before Islam: the drink left them kings and lions. Its sin, he says, lies in religion; its benefits are worldly.",
+            "bn": "কুল ফীহিমা ইসমুন কাবীর: বলুন, এ দুটোতে আছে বড় গুনাহ। তাবারীর বর্ণনায় সুদ্দী বলেন, মদ্যপ মাতাল হয়ে লোকজনকে কষ্ট দেয়। জুয়াড়ি পাওনা আটকে রাখে আর জুলুম করে। তাবারী যোগ করেন, মাতালের বুদ্ধি এমনভাবে লোপ পায় যে রবের পরিচয়ও তার মনে থাকে না। এটাই সবচেয়ে বড় গুনাহ। এরপর উপকারের কথা। কুরতুবীর মতে সবচেয়ে সঠিক ব্যাখ্যা ব্যবসা: শাম থেকে সস্তায় মদ এনে হিজাজে চড়া দামে বেচা হতো। ইবন কাসীর হজম আর আনন্দের কথা বলেন, আর হাসসান ইবন সাবিতের ইসলামপূর্ব জীবনের একটি পঙক্তি আনেন: মদ তাদের রাজা আর সিংহ বানিয়ে ছাড়ত। তাঁর মতে গুনাহটা দ্বীনের, আর উপকারগুলো দুনিয়ার।"
+          },
+          {
+            "en": "Wa-ithmuhuma akbaru min naf'ihima: and their sin is greater than their benefit. At-Tabari reports Ibn Abbas, ar-Rabi' and ad-Dahhak reading this as the sin after the ban outweighing the benefit before it, and al-Qurtubi takes that view. At-Tabari rejects it. Reports agree, he says, that the verse came before the ban, so the sin meant is the harm the two brought even then: drunk men leaping on each other, gamblers falling into strife. Al-Baghawi records both readings without choosing.",
+            "bn": "ওয়া ইসমুহুমা আকবারু মিন নাফইহিমা: আর এ দুটোর গুনাহ উপকারের চেয়ে বড়। তাবারী জানান, ইবন আব্বাস (রাঃ), রাবী ও দাহহাক এর অর্থ করেছেন এভাবে: নিষেধাজ্ঞার পরের গুনাহ নিষেধাজ্ঞার আগের উপকারের চেয়ে বড়। কুরতুবীও এই মত নেন। তাবারী নিজে মতটি মানেন না। তাঁর যুক্তি, বর্ণনাগুলো একমত যে আয়াতটি নিষেধাজ্ঞার আগে নেমেছে। তাই এখানে গুনাহ মানে সেই ক্ষতি, যা তখনো এ দুটি জিনিস ডেকে আনত: মাতাল হয়ে একে অপরের উপর ঝাঁপিয়ে পড়া, জুয়া নিয়ে ঝগড়া-বিবাদ। বাগাভী দুটো মতই আনেন, কোনোটিকে বেছে নেন না।"
+          },
+          {
+            "en": "Hamza and al-Kisa'i read ithmun kathir, much sin, as al-Baghawi and al-Qurtubi report, and al-Qurtubi adds that Ibn Mas'ud's codex had kathir and akthar in both places. The others read kabir, great. At-Tabari prefers kabir because every reader agrees on akbar in the next clause, which shows the first word describes size, not number; had number been meant, it would have said akthar.",
+            "bn": "বাগাভী ও কুরতুবী জানান, হামযা ও কিসাঈ পড়েছেন 'ইসমুন কাসীর', অর্থাৎ অনেক গুনাহ। কুরতুবী আরও বলেন, ইবন মাসউদ (রাঃ)-এর মুসহাফে দুই জায়গাতেই ছিল 'কাসীর' ও 'আকসার'। বাকিরা পড়েছেন 'কাবীর', বড়। তাবারী 'কাবীর' পছন্দ করেন। কারণ পরের বাক্যে 'আকবার' শব্দে সব কারী একমত, আর তাতে বোঝা যায় প্রথম শব্দটি আকার বোঝায়, সংখ্যা নয়। সংখ্যা বোঝানো উদ্দেশ্য হলে সেখানে 'আকসার' বলা হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Censure Before the Ban",
+          "bn": "নিষেধের আগে নিন্দা"
+        },
+        "p": [
+          {
+            "en": "Did this verse forbid the two? Ibn Kathir calls it a preparation for the outright ban, alluding rather than declaring, and the Muyassar calls it a paving of the way. As-Sa'di explains why: they were used to both, and a command to leave them at once would have been hard, so this verse came first, from His kindness and wisdom. Ibn Kathir names Ibn Umar, ash-Sha'bi, Mujahid, Qatada and others for the order: this verse, then 4:43, then 5:90 and 5:91. Meanwhile, as at-Tabari from Sa'id ibn Jubayr and al-Baghawi report, some left wine because of the words great sin, and others drank on because of the words benefits.",
+            "bn": "এ আয়াত কি এ দুটিকে হারাম করেছে? ইবন কাসীর বলেন, এ আয়াত পুরোপুরি নিষেধের পথ তৈরি করেছে, স্পষ্ট ঘোষণা না দিয়ে ইঙ্গিত দিয়েছে। মুয়াসসারও একে বলে ভূমিকা। কারণটা সা'দী বুঝিয়ে বলেন। তারা দুটোতেই অভ্যস্ত ছিল, একবারে ছেড়ে দেওয়ার হুকুম তাদের জন্য কঠিন হতো। তাই তাঁর দয়া ও প্রজ্ঞা থেকে এ আয়াত আগে এসেছে। ইবন কাসীর ইবন উমর (রাঃ), শা'বী, মুজাহিদ, কাতাদা প্রমুখের সূত্রে ক্রমটা জানান: প্রথমে এ আয়াত, তারপর ৪:৪৩, তারপর ৫:৯০ ও ৫:৯১। এর মধ্যে, তাবারীতে সাঈদ ইবন জুবাইরের বর্ণনা আর বাগাভী জানান, 'বড় গুনাহ' শুনে কেউ কেউ মদ ছেড়ে দেন, আর 'উপকার' শুনে কেউ কেউ পান করতে থাকেন।"
+          },
+          {
+            "en": "Al-Qurtubi records the opposite claim: some people of reasoning held that wine was forbidden by this very verse, since it says there is ithm in the two, and 7:33 says Allah has forbidden ithm. He quotes Ibn Atiyya calling the argument unsound, since what is forbidden is the sin in wine, not wine itself as the argument needs. Al-Qurtubi adds his own point: the verse says in them is sin, not they are sin. He closes with Qatada, that this verse censures wine and its prohibition is known from al-Ma'ida, and says most commentators hold the same.",
+            "bn": "কুরতুবী উল্টো দাবিটাও উল্লেখ করেন। যুক্তিবাদী কিছু লোকের মতে এ আয়াত দিয়েই মদ হারাম হয়েছে, কারণ আয়াত বলছে এ দুটিতে 'ইসম' আছে, আর ৭:৩৩ আয়াতে আল্লাহ ইসমকে হারাম করেছেন। কুরতুবী ইবন আতিয়্যার জবাব আনেন: এ যুক্তি ঠিক নয়। হারাম হলো মদের ভেতরের গুনাহটা, মদ নিজে নয়, অথচ এ যুক্তি দাঁড়াতে হলে মদকেই হারাম ধরতে হয়। কুরতুবী নিজেও একটি কথা যোগ করেন: আয়াত বলেছে 'এ দুটোতে গুনাহ আছে', বলেনি 'এ দুটো গুনাহ'। শেষে তিনি কাতাদার কথা আনেন: এ আয়াতে মদের নিন্দা আছে, আর হারাম হওয়ার বিধান জানা যায় সূরা মায়িদা থেকে। তিনি বলেন, অধিকাংশ মুফাসসির এ মতেই আছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Umar Asks for Healing Clarity",
+          "bn": "উমরের দোয়া: স্পষ্ট বিধান চাই"
+        },
+        "p": [
+          {
+            "en": "The best-known report on this verse is Umar's, and the wording followed here is Abu Dawud's (3670); at-Tirmidhi (3049) and an-Nasa'i (5540) record it too, all through Abu Ishaq from Abu Maysara, from Umar. Umar prayed: O Allah, make wine clear to us with a healing clarity. This verse came down and was recited to him, and he prayed the same. Then 4:43 came, and the Prophet's caller would announce at the iqama that no drunk person should come near the prayer. Umar prayed again, and the verse came that ends: will you then desist? Umar said: we desist.",
+            "bn": "এ আয়াত প্রসঙ্গে সবচেয়ে পরিচিত বর্ণনাটি উমর (রাঃ)-এর। এখানে শব্দ আবু দাউদের (৩৬৭০)। তিরমিযী (৩০৪৯) ও নাসাঈ (৫৫৪০)-ও এটি এনেছেন, সবাই আবু ইসহাক থেকে, তিনি আবু মাইসারা থেকে, তিনি উমর থেকে। উমর দোয়া করলেন: হে আল্লাহ, মদের ব্যাপারে আমাদের জন্য আরোগ্যদায়ী স্পষ্ট বর্ণনা দিন। তখন এ আয়াত নামল, তাঁকে পড়ে শোনানো হলো, আর তিনি আবার একই দোয়া করলেন। তারপর এল ৪:৪৩, আর নবী ﷺ-এর ঘোষক ইকামতের সময় ঘোষণা দিত: সাবধান, মাতাল যেন নামাজের কাছে না আসে। উমর আবার দোয়া করলেন। এবার নামল সেই আয়াত, যার শেষে আছে: তবে কি তোমরা বিরত হবে? উমর বললেন: আমরা বিরত হলাম।"
+          },
+          {
+            "en": "The chain carries a note. Ibn Kathir, who quotes the report from Ahmad, says Abu Zur'a held that Abu Maysara did not hear from Umar. At-Tirmidhi himself notes that the report also came from Israel in a disconnected form, and calls that form the more correct. Abu Dawud gives no grading. Other stories gather around the verse and are only mentioned here: as-Suddi and al-Baghawi on a meal after which a prayer was misrecited, and relayed by at-Tabari and al-Baghawi without any grading, a saying of the Prophet ﷺ about the ban.",
+            "bn": "সনদ নিয়ে একটি কথা আছে। ইবন কাসীর বর্ণনাটি আহমাদ থেকে এনে জানান, আবু যুরআর মতে আবু মাইসারা উমর থেকে সরাসরি শোনেননি। তিরমিযী নিজেও বলেন, ইসরাঈল থেকে বর্ণনাটি বিচ্ছিন্ন সূত্রেও এসেছে, আর সেই রূপটিকেই তিনি বেশি সঠিক বলেন। আবু দাউদ কোনো মান উল্লেখ করেননি। আয়াতটিকে ঘিরে আরও কিছু কাহিনি আছে, এখানে শুধু উল্লেখ করা হলো। সুদ্দী ও বাগাভী বলেন এক ভোজের কথা, যার পর নামাজে কিরাত ভুল হয়েছিল। তাবারী ও বাগাভী নিষেধাজ্ঞা বিষয়ে নবী ﷺ-এর একটি উক্তিও আনেন, কোনো মান উল্লেখ ছাড়াই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Left Over",
+          "bn": "যা বাড়তি থাকে"
+        },
+        "p": [
+          {
+            "en": "Qul il-'afw: say, the surplus; Abu Amr read al-'afw in the nominative, the rest in the accusative, and at-Tabari accepts both. Ibn Kathir reports from Ibn Abbas that it is what is left after your family, and lists many early scholars who said the same, among them Ibn Umar, Mujahid, Ata, Ikrima and Qatada. Other glosses widen it. Tawus said the easy part of everything; ar-Rabi', the best and purest of your wealth; Amr ibn Dinar, in al-Baghawi, the middle course without waste or stinginess, citing 25:67. Ibn Kathir holds that all of these come back to surplus.",
+            "bn": "কুলিল আফও: বলুন, যা উদ্বৃত্ত। আবু আমর শব্দটি পেশ দিয়ে পড়েছেন, বাকিরা যবর দিয়ে, আর তাবারী দুটোই সঠিক মানেন। ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এর অর্থ পরিবারের খরচের পর যা বাড়তি থাকে। একই কথা বলেছেন আরও অনেক পূর্বসূরি, তিনি তাঁদের নাম দেন: ইবন উমর, মুজাহিদ, আতা, ইকরিমা, কাতাদা প্রমুখ। অন্য ব্যাখ্যাগুলো অর্থটাকে আরও ছড়িয়ে দেয়। তাউস বলেন, সব কিছুর সহজ অংশ। রাবীর মতে, সম্পদের সবচেয়ে ভালো ও পবিত্র অংশ। বাগাভীর বর্ণনায় আমর ইবন দীনার বলেন, অপচয় আর কৃপণতার মাঝামাঝি পথ, আর দলিল দেন ২৫:৬৭ আয়াত থেকে। ইবন কাসীরের মতে এগুলোর সবই শেষ পর্যন্ত উদ্বৃত্তের অর্থেই ফেরে।"
+          },
+          {
+            "en": "At-Tabari chooses the surplus beyond what a man and his family need, and argues from the language: 'afw is increase, as in hatta 'afaw, until they increased, in 7:95. As-Sa'di says each person measures it by his own means, rich, poor or between, even if it is half a date. Al-Bukhari (1426) records from Abu Hurayra that the Prophet ﷺ said: \"The best charity is that given out of sufficiency, and begin with those you support.\" Muslim (997) has from Jabir the same order: yourself, then your family, then your relatives, then others.",
+            "bn": "তাবারী বেছে নেন এই অর্থ: নিজের ও পরিবারের প্রয়োজনের পর মানুষের সম্পদে যা বাড়তি থাকে। ভাষা থেকেও তিনি যুক্তি দেন: আরবিতে আফও মানে বৃদ্ধি, যেমন ৭:৯৫ আয়াতে 'হাত্তা আফাও', অর্থাৎ যতক্ষণ না তারা বেড়ে গেল। সা'দী বলেন, প্রত্যেকে নিজের সামর্থ্য অনুযায়ী এটা মাপবে, ধনী হোক, গরিব হোক বা মাঝামাঝি, তা অর্ধেক খেজুর হলেও। বুখারী (১৪২৬) আবু হুরাইরা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"সর্বোত্তম সদকা হলো যা সচ্ছলতা বজায় রেখে দেওয়া হয়। আর যাদের ভরণপোষণ তোমার দায়িত্বে, তাদের দিয়ে শুরু করো।\" মুসলিম (৯৯৭) জাবির (রাঃ) থেকে একই ক্রম বর্ণনা করেন: প্রথমে নিজে, তারপর পরিবার, তারপর আত্মীয়, তারপর অন্যরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cancelled, Explained, or Standing",
+          "bn": "রহিত, ব্যাখ্যাত, নাকি বহাল"
+        },
+        "p": [
+          {
+            "en": "Does the command still bind? Ibn Kathir gives two answers. Some said the verse of zakat abrogated it: Ali ibn Abi Talha and al-Awfi from Ibn Abbas, with Ata al-Khurasani and as-Suddi. Others, Mujahid among them, said zakat explains it, and Ibn Kathir calls that more fitting. Al-Qurtubi relays al-Kalbi's picture of the time before: a man of means kept a year's needs for his household and gave the rest, and a labourer kept a day's, until the verse of zakat came and abrogated it.",
+            "bn": "এ হুকুম কি এখনো বহাল? ইবন কাসীর দুটি মত উল্লেখ করেন। কারও মতে যাকাতের আয়াত একে রহিত করেছে। এ মত এসেছে আলী ইবন আবী তালহা ও আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে, আর আতা আল-খুরাসানী ও সুদ্দী থেকে। আবার মুজাহিদসহ অন্যদের মতে যাকাত একে বাতিল করেনি, ব্যাখ্যা করেছে। ইবন কাসীর এ মতকেই বেশি যুক্তিসঙ্গত বলেন। কুরতুবী কালবীর বর্ণনায় সে সময়ের ছবি তুলে ধরেন। সম্পদশালী লোক নিজের পরিবারের এক বছরের খরচ রেখে বাকিটা দান করত। যে হাতের কাজে রোজগার করত, সে রাখত এক দিনের খরচ। তারপর যাকাতের আয়াত এসে এ বিধান রহিত করে।"
+          },
+          {
+            "en": "At-Tabari argues for a third answer. The verse laid down no duty, he says; it told the questioners what spending pleases Allah, a lasting adab for voluntary giving that neither cancelled an earlier ruling nor was cancelled by a later one. Where, he asks, is the proof that giving the surplus was ever obligatory, so that zakat could lift it? He reads Ibn Abbas, through Atiyya al-Awfi, this way, though Ibn Kathir counts that chain for abrogation. Qays ibn Sa'd, in al-Qurtubi, held al-'afw to be zakat itself; at-Tabari rejects this, and al-Qurtubi says most scholars took it as voluntary.",
+            "bn": "তাবারী তৃতীয় একটি মতের পক্ষে যুক্তি দেন। তাঁর মতে আয়াতটি কোনো ফরজ চাপায়নি, শুধু প্রশ্নকারীদের জানিয়েছে কোন ব্যয়ে আল্লাহ খুশি হন। নফল দানের এ এক স্থায়ী আদব, যা আগের কোনো বিধান রহিত করেনি, পরের কোনো বিধানেও রহিত হয়নি। তিনি প্রশ্ন তোলেন, উদ্বৃত্ত দান করা যে কখনো ফরজ ছিল, যাকে যাকাত এসে তুলে দেবে, তার প্রমাণ কোথায়? আতিয়্যা আওফীর সূত্রে ইবন আব্বাস (রাঃ)-এর বর্ণনাকে তিনি এভাবেই পড়েন, অথচ ইবন কাসীর সেই সূত্রকে রহিত হওয়ার পক্ষে গণ্য করেন। কুরতুবীর বর্ণনায় কাইস ইবন সা'দের মতে আল-আফও খোদ যাকাত। তাবারী এ মত প্রত্যাখ্যান করেন, আর কুরতুবী বলেন, অধিকাংশ আলেম একে নফল দান হিসেবেই নিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reflection That Spans Two Abodes",
+          "bn": "দুই জগৎ জুড়ে চিন্তা"
+        },
+        "p": [
+          {
+            "en": "Kadhalika yubayyinu llahu lakumu l-ayati la'allakum tatafakkarun: thus Allah makes the signs clear to you, so that you may reflect. The sentence does not stop where the verse does; its object, fi d-dunya wa-l-akhira, about this world and the next, opens 2:220. At-Tabari gives Ibn Abbas: reflect on the passing and ending of this world and the approach and lasting of the next. Ibn Jurayj and Qatada say that whoever reflects on the pair knows this world as an abode of trial, then extinction, and the next as an abode of recompense, then permanence.",
+            "bn": "কাযালিকা ইউবাইয়িনুল্লাহু লাকুমুল আয়াতি লাআল্লাকুম তাতাফাক্কারূন: এভাবেই আল্লাহ তোমাদের জন্য আয়াতগুলো স্পষ্ট করেন, যাতে তোমরা চিন্তা করো। আয়াত এখানে থামলেও বাক্য থামেনি। চিন্তার বিষয়, 'ফিদ দুনইয়া ওয়াল আখিরাহ', অর্থাৎ দুনিয়া ও আখিরাত নিয়ে, এসেছে ২:২২০ আয়াতের শুরুতে। তাবারী ইবন আব্বাস (রাঃ)-এর কথা আনেন: দুনিয়ার বিদায় ও বিলুপ্তি, আর আখিরাতের আগমন ও স্থায়িত্ব নিয়ে চিন্তা করো। ইবন জুরাইজ ও কাতাদা বলেন, যে এ জোড়া নিয়ে ভাবে, সে বোঝে দুনিয়া পরীক্ষার ঘর, তারপর বিলীন। আর আখিরাত প্রতিদানের ঘর, তারপর চিরস্থায়ী।"
+          },
+          {
+            "en": "Al-Qurtubi reports al-Mufaddal ibn Salama tying the reflection to the spending just commanded: keep back what sets your worldly life right, and spend the rest on what will profit you hereafter. Read together, the verse's answers ask the same of the hearer: to weigh. A drink and a game were weighed and found heavier on the side of sin before any final ban was spoken. Wealth was weighed against need, and what lay beyond need became the measure of giving. The closing words set both inside a larger scale, this world against the next.",
+            "bn": "কুরতুবী মুফাদ্দাল ইবন সালামার ব্যাখ্যা আনেন, যিনি এই চিন্তাকে ঠিক আগে বলা ব্যয়ের হুকুমের সঙ্গে জুড়ে দেন: দুনিয়ার জীবন ঠিক রাখতে যা দরকার তা রেখে দাও, বাকিটা খরচ করো আখিরাতে যা কাজে আসবে তাতে। আয়াতের উত্তরগুলো পাশাপাশি পড়লে দেখা যায়, সবগুলোই শ্রোতার কাছে একই জিনিস চায়: মেপে দেখা। চূড়ান্ত নিষেধ আসার আগেই একটা পানীয় আর একটা খেলা মাপা হয়েছে, আর গুনাহর পাল্লাই ভারী হয়েছে। সম্পদকে মাপা হয়েছে প্রয়োজনের সঙ্গে, আর প্রয়োজনের বাইরে যা, তা-ই হয়েছে দানের মাপ। শেষের কথাগুলো দুটোকেই আরও বড় এক দাঁড়িপাল্লায় তোলে: দুনিয়া বনাম আখিরাত।"
+          }
+        ]
+      }
+    ]
+  },
   "2:222": {
     "sections": [
       {
