@@ -39651,6 +39651,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Day is named for what comes true in it: every promise, every warning, every deed's due. Settle your accounts now, before they are settled for you.",
     "lessonBn": "দিনটির নাম রাখা হয়েছে যা তাতে সত্য হয়ে ফলবে তা দিয়ে: প্রতিটি প্রতিশ্রুতি, প্রতিটি সতর্কবাণী, প্রতিটি আমলের পাওনা। সেদিন হিসাব নেওয়ার আগেই আজ নিজের হিসাব নিজে মিটিয়ে নিন।"
+  },
+  "69:11": {
+    "reflectionEn": "The surah has just listed peoples who were destroyed: Thamud, 'Ad, Pharaoh, the overturned towns. Then it turns to the listener: when the water passed its bound, We carried you in the running ship. Those who first heard this were not on that ship. Their forefathers were, and they were carried inside them. So every reader of this verse was rescued before being born. The rescue comes as a favour, placed right after people who disobeyed their messenger and were seized. I can read the flood as something that happened to others long ago, or as the reason I am here at all. What have I been carried through without knowing it, and do I live like someone who was saved?",
+    "reflectionBn": "সূরাটি এইমাত্র ধ্বংস হয়ে যাওয়া জাতিগুলোর নাম গুনে গেল: সামূদ, ‘আদ, ফেরাউন, উল্টে দেওয়া জনপদ। তারপর সে ফিরে তাকায় শ্রোতার দিকে: পানি যখন সীমা ছাড়িয়ে গেল, আমি তোমাদের চলন্ত নৌযানে তুলে নিলাম। যারা প্রথম এ আয়াত শুনেছিল, তারা কেউ সে নৌকায় ছিল না। ছিলেন তাদের পূর্বপুরুষেরা, আর তারা ছিল তাঁদের ভেতরেই। তাহলে এ আয়াতের প্রত্যেক পাঠক জন্মের আগেই রক্ষা পেয়েছে। রসূলের নাফরমানি করে যারা পাকড়াও হয়েছিল, তাদের কথার ঠিক পরেই এ উদ্ধারের কথা আসে অনুগ্রহ হিসেবে। প্লাবনটাকে আমি পড়তে পারি বহু আগে অন্যদের সঙ্গে ঘটে যাওয়া এক ঘটনা হিসেবে। আবার পড়তে পারি আমার আজ বেঁচে থাকার কারণ হিসেবে। না জেনেই কোন কোন বিপদ আমি পার হয়ে এসেছি? আর আমার চলাফেরা কি রক্ষা পাওয়া মানুষের মতো?",
+    "pointsEn": [
+      "What have I been carried through, before I even knew it was happening, that I have never once thanked Allah for?",
+      "When I read of peoples who were destroyed, do I read as a spectator, or as a descendant of the few who were saved?",
+      "Which limit in my own life is rising a little at a time while I still feel safe and dry?",
+      "The next time I board a car, a boat or a plane, will I remember who keeps it moving and who brings me down safely?",
+      "Whose prayers, patience and faith before I was born am I still living on today?"
+    ],
+    "pointsBn": [
+      "টের পাওয়ার আগেই কোন বিপদ আমাকে পার করে আনা হয়েছে, যার জন্য আল্লাহর শোকর আমি একবারও করিনি?",
+      "ধ্বংস হয়ে যাওয়া জাতিগুলোর কথা পড়ার সময় আমি কি দূরের দর্শক, নাকি রক্ষা পাওয়া অল্প কজনের বংশধর হিসেবে পড়ি?",
+      "আমার নিজের জীবনে কোন সীমা একটু একটু করে উঠে আসছে, অথচ আমি এখনো নিজেকে নিরাপদ আর শুকনো ভাবছি?",
+      "এরপর গাড়ি, নৌকা বা বিমানে ওঠার সময় কি মনে পড়বে, কে এটাকে চালিয়ে নিচ্ছেন আর কে আমাকে নিরাপদে নামিয়ে দেবেন?",
+      "আমার জন্মের আগে কার দোয়া, কার সবর আর কার ঈমানের ফল আমি আজও ভোগ করছি?"
+    ],
+    "lessonEn": "You were carried to safety in your forefathers before you were born. Read the stories of the drowned as a reminder of that favour, not as a verdict on anyone else.",
+    "lessonBn": "জন্মের আগেই পূর্বপুরুষদের ভেতরে থেকে আপনি রক্ষা পেয়েছেন। ডুবে যাওয়া মানুষদের কাহিনি সেই অনুগ্রহের স্মারক হিসেবে পড়ুন, অন্য কারও উপর রায় হিসেবে নয়।"
   }
 };
 

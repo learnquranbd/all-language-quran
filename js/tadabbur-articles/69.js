@@ -583,6 +583,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "69:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Seized to the Carried",
+          "bn": "পাকড়াও থেকে উদ্ধারের দিকে"
+        },
+        "p": [
+          {
+            "en": "Inna lamma tagha al-ma'u hamalnakum fi al-jariya: indeed, when the water passed its bound, We carried you in the running ship. Seven Arabic words close a list. From 69:4 the surah has named peoples who denied the Striking Calamity: Thamud, 'Ad, then Pharaoh, those before him and the overturned towns, who in 69:10 disobeyed the messenger of their Lord and were seized with a seizure exceeding in severity. The flood in the time of Nuh (AS) comes next in that line, but it is told from the other side.",
+            "bn": "ইন্না লাম্মা তাগাল মাউ হামালনাকুম ফিল জারিয়াহ: পানি যখন সীমা ছাড়িয়ে গেল, তখন আমি তোমাদের চলন্ত নৌযানে তুলে নিলাম। সাতটি আরবি শব্দে একটি তালিকা শেষ হয়। ৬৯:৪ থেকে সূরাটি একে একে সেই জাতিগুলোর নাম বলে আসছে, যারা মহাপ্রলয়কে অস্বীকার করেছিল: সামূদ, ‘আদ, তারপর ফেরাউন, তার আগের লোকেরা আর উল্টে দেওয়া জনপদগুলো। ৬৯:১০ বলছে, তারা নিজেদের রবের রসূলের নাফরমানি করেছিল, আর তিনি তাদের পাকড়াও করলেন অত্যন্ত কঠিন পাকড়াওয়ে। নূহ (আঃ)-এর যুগের প্লাবন এ ধারায় পরের ঘটনা। কিন্তু তা বলা হচ্ছে উল্টো দিক থেকে।"
+          },
+          {
+            "en": "The verse does not describe the drowning. It describes the rescue, and it speaks to the listener in the second person: We carried you. Al-Qurtubi names the purpose of the passage. The stories of these nations, and the punishment that came upon them, are meant to deter this Ummah from imitating them in disobeying the Messenger; then Allah reminded them of His favour by making them the offspring of those saved from drowning. What follows, the reminder and the retaining ear of 69:12, is left to its own study, as is the Horn of 69:13.",
+            "bn": "আয়াতটি ডুবে যাওয়ার ছবি আঁকে না। আঁকে উদ্ধারের ছবি, আর কথা বলে সরাসরি শ্রোতার সঙ্গে: আমি তোমাদের তুলে নিলাম। কুরতুবী গোটা অংশের উদ্দেশ্য বলে দেন। এসব জাতির কাহিনি আর তাদের উপর নেমে আসা শাস্তির বর্ণনা এসেছে এ উম্মাহকে সাবধান করতে, যেন রসূলের নাফরমানিতে তারা ওদের পথ না ধরে। তারপর আল্লাহ অনুগ্রহের কথা মনে করিয়ে দিলেন: ডুবে মরা থেকে যারা বেঁচেছিল, তোমরা তাদেরই সন্তান। এর পরের কথা, ৬৯:১২ আয়াতের স্মারক আর সংরক্ষণকারী কান, নিজের আলোচনার জন্য রইল। ৬৯:১৩ আয়াতের সিঙ্গার কথাও তাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Water Past Its Known Limit",
+          "bn": "চেনা সীমা ছাড়ানো পানি"
+        },
+        "p": [
+          {
+            "en": "Tagha is said of anything that passes its proper limit, and here its subject is water. At-Tabari's own gloss is careful: when the water became much and passed the limit known to be its own, and that was the time of the flood. He then gives the early glosses with their chains. Ibn 'Abbas (RA), by two routes, says simply that it became much; one route adds, in the nights when Allah drowned the people of Nuh. Mujahid's word differs by transmitter: in one route it rose high, in the other it appeared.",
+            "bn": "তাগা বলা হয় এমন কিছুর বেলায়, যা নিজের সীমা পেরিয়ে যায়। এখানে সেই কাজটা পানির। তাবারীর নিজের ব্যাখ্যা মাপা: পানি বেড়ে গেল আর তার চেনা সীমা ছাড়িয়ে গেল, আর সেটা ছিল প্লাবনের সময়। তারপর তিনি সনদসহ প্রথম যুগের ব্যাখ্যাগুলো আনেন। ইবন আব্বাস (রাঃ) থেকে দুটি সূত্রে আসে শুধু এটুকু: পানি বেড়ে গেল। একটি সূত্র যোগ করে, সেই রাতগুলোতে, যখন আল্লাহ নূহের জাতিকে ডুবিয়ে দিলেন। মুজাহিদের শব্দ বর্ণনাকারী ভেদে আলাদা। এক সূত্রে, পানি উঁচু হয়ে উঠল। আরেক সূত্রে, পানি উপরে ভেসে উঠল।"
+          },
+          {
+            "en": "Ad-Dahhak joins two senses: it became much and it rose. Al-Qurtubi opens with rose and climbed high. Al-Baghawi's gloss is the strongest: it was insolent and passed its bound until it climbed over everything and rose above it, meaning the time of Nuh (AS). Al-Muyassar says it passed its bound until it climbed and rose over everything. As-Sa'di places it on the face of the earth, where it climbed over the high places. Ibn Kathir adds what the others leave unsaid: it passed the limit by Allah's leave, and rose over all that exists.",
+            "bn": "দাহহাক দুটি অর্থ একসঙ্গে বলেন: পানি বেড়ে গেল আর উঁচু হলো। কুরতুবী শুরু করেন এ কথায়: উঠে গেল, উঁচুতে চড়ল। বাগাভীর ব্যাখ্যা সবচেয়ে জোরালো। পানি অবাধ্য হলো, নিজের সীমা ছাড়াল, শেষে সবকিছুর উপর চড়ে বসল আর তার উপরে উঠে গেল। এ কথা নূহ (আঃ)-এর যুগের। মুয়াসসার বলে, পানি সীমা ছাড়িয়ে সবকিছুর উপরে উঠে গেল। সা'দী পানিকে রাখেন পৃথিবীর বুকে, যেখানে তা উঁচু জায়গাগুলোও ছাপিয়ে গেল। অন্যরা যা মুখে আনেননি, ইবন কাসীর তা যোগ করেন: সীমা ছাড়ানো ঘটেছিল আল্লাহর অনুমতিতে, আর পানি উঠে গিয়েছিল যা কিছু আছে সবকিছুর উপরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fifteen Cubits, Passed On",
+          "bn": "পনেরো হাত, শোনা কথা"
+        },
+        "p": [
+          {
+            "en": "One measure appears in the reports, and it should be carried with the hedges it came with. At-Tabari, after his own gloss, adds: and it has been said that it rose above everything by fifteen cubits. He does not say it in his own voice; he introduces it with qila, it has been said, and then names who said it. The source is Qatada, by two chains. In the first, Qatada says: it has reached us that it overflowed above everything by fifteen cubits.",
+            "bn": "বর্ণনাগুলোতে একটি মাপ আসে, আর তা বহন করতে হবে যেসব সাবধানী শব্দসহ এসেছে সেগুলো সমেত। তাবারী নিজের ব্যাখ্যার পর যোগ করেন: বলা হয়েছে, পানি সবকিছুর উপরে পনেরো হাত উঠে গিয়েছিল। কথাটা তিনি নিজের মুখে বলেন না। শুরু করেন কীলা দিয়ে, অর্থাৎ বলা হয়েছে, তারপর জানান কে বলেছেন। সূত্র কাতাদা, দুটি সনদে। প্রথমটিতে কাতাদা বলেন: আমাদের কাছে খবর পৌঁছেছে যে পানি সবকিছু ছাপিয়ে পনেরো হাত উপরে উঠেছিল।"
+          },
+          {
+            "en": "In the second, Qatada says: that was the time of Nuh; the water overflowed everything by fifteen cubits. Al-Qurtubi gives Qatada's saying without the hedge: it rose over everything by fifteen cubits. Since Qatada's own first wording is balaghana, it reached us, the figure is a report he received and not something he saw, and it is reported here the same way. This article adds nothing about the depth, reach or geology of the flood beyond what these texts themselves say.",
+            "bn": "দ্বিতীয় সনদে কাতাদা বলেন: সেটা ছিল নূহের যুগ, পানি সবকিছুর উপরে পনেরো হাত উঠে গিয়েছিল। কুরতুবী কাতাদার কথাটা আনেন সাবধানী শব্দ ছাড়াই: পানি সবকিছুর উপরে পনেরো হাত বেড়ে গিয়েছিল। তবে কাতাদার নিজের প্রথম শব্দই বালাগানা, আমাদের কাছে পৌঁছেছে। তাই সংখ্যাটা তাঁর শোনা খবর, নিজের চোখে দেখা কিছু নয়। এখানেও একে সেভাবেই রাখা হলো। প্লাবনের গভীরতা, বিস্তার বা ভূতত্ত্ব নিয়ে এ লেখা এই উৎসগুলোর বাইরে কিছুই যোগ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keepers Who Could Not Hold It",
+          "bn": "রক্ষীরা যা ধরে রাখতে পারেননি"
+        },
+        "p": [
+          {
+            "en": "A second set of reports explains tagha through a picture of angels set over the rain. At-Tabari carries one from Sa'id ibn Jubayr: no drop came down from the sky except with the knowledge of the keepers, except where the water passed its bound; for it was angry with the anger of Allah, overpowered the keepers, and there came out what they did not know. The overflowing, in this report, is a breaking past the hands that ordinarily measure every drop.",
+            "bn": "আরেক দল বর্ণনা তাগা শব্দের ব্যাখ্যা দেয় বৃষ্টির উপর নিযুক্ত ফেরেশতাদের ছবি দিয়ে। তাবারী সাঈদ ইবন জুবাইর থেকে একটি আনেন। আকাশ থেকে একটি ফোঁটাও নামেনি রক্ষীদের অজান্তে, শুধু সেই সময়টুকু ছাড়া, যখন পানি সীমা ছাড়াল। কারণ তখন আল্লাহর ক্রোধের সঙ্গে পানিও ক্রুদ্ধ হয়েছিল। রক্ষীদের ছাপিয়ে গেল, আর এত বেরিয়ে এল যে তার পরিমাণ তারা জানতেই পারল না। এ বর্ণনায় সীমা ছাড়ানো মানে সেই হাতগুলোকে পেরিয়ে যাওয়া, যারা সাধারণত প্রতিটি ফোঁটা মেপে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir relays one from 'Ali ibn Abi Talib (RA), through Ibn Jarir, by a chain that runs from Abu Sinan through more than one unnamed narrator to 'Ali: not a drop of water came down except by measure on the hands of an angel; on the day of Nuh the water was given leave without the keepers, overpowered them and came out. The same report then turns to the wind of 'Ad, which defied its keepers. Ibn Kathir gives it no grading.",
+            "bn": "ইবন কাসীর ইবন জারীরের মাধ্যমে আলী ইবন আবী তালিব (রাঃ) থেকে একটি বর্ণনা আনেন। এর সনদ আবূ সিনান থেকে নাম-না-জানা একাধিক বর্ণনাকারী হয়ে আলী (রাঃ) পর্যন্ত গেছে। বর্ণনাটি বলে, পানির একটি ফোঁটাও নামেনি কোনো ফেরেশতার হাতে মাপ না হয়ে। নূহের দিনে পানিকে রক্ষীদের ছাড়াই বেরোনোর অনুমতি দেওয়া হলো। পানি তাদের ছাপিয়ে বেরিয়ে এল। তারপর একই বর্ণনা ‘আদের বাতাসের দিকে যায়, যা নিজের রক্ষীদের অবাধ্য হয়েছিল। ইবন কাসীর এর কোনো মান নির্ধারণ করেননি।"
+          },
+          {
+            "en": "Al-Qurtubi gives the 'Ali report without a chain and in a shorter form: the water overflowed its keepers among the angels, in anger for its Lord, and they were not able to hold it back. He gives Ibn 'Abbas (RA) in the same sense: in the time of Nuh the water overflowed its keepers and became too much for them, so they did not know how much had come out; and no drop of water comes down, before it or after, except by a known measure, other than that day.",
+            "bn": "কুরতুবী আলী (রাঃ)-এর বর্ণনাটি আনেন সনদ ছাড়া, আরও ছোট আকারে। পানি নিজের রব্বের জন্য ক্রুদ্ধ হয়ে ফেরেশতা রক্ষীদের ছাপিয়ে গেল, আর তারা তা আটকে রাখতে পারলেন না। একই অর্থে তিনি ইবন আব্বাস (রাঃ)-এর কথাও আনেন। নূহের যুগে পানি রক্ষীদের ছাপিয়ে গেল, তাদের সামলানোর চেয়ে বেশি হয়ে গেল, ফলে কতটা বেরিয়েছে তারা জানতে পারলেন না। সেই দিনের আগে বা পরে পানির প্রতিটি ফোঁটা নামে নির্দিষ্ট মাপে। ব্যতিক্রম শুধু সেই দিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held as Reports Only",
+          "bn": "শুধু বর্ণনা হিসেবেই রাখা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds one sentence about these reports: this has already passed, as marfu', at the start of the surah, that is, as carried up to the Prophet ﷺ. That remark is mentioned here and nothing is built on it. No source fetched for this verse grades the report, al-Qurtubi gives it here without a chain, and the study of 69:5 and 69:6 already weighs whose words it is. Here the reports stand as what Sa'id ibn Jubayr, 'Ali (RA) and Ibn 'Abbas (RA) are relayed as saying, and no more.",
+            "bn": "এসব বর্ণনা নিয়ে কুরতুবী একটি বাক্য যোগ করেন: সূরার শুরুতে এটি মারফূ হিসেবে, অর্থাৎ নবী ﷺ পর্যন্ত পৌঁছানো বর্ণনা হিসেবে, আগেই এসেছে। মন্তব্যটির উল্লেখ এখানে শুধু এটুকুই, এর উপর কিছু দাঁড় করানো হচ্ছে না। এ আয়াতের জন্য সংগৃহীত কোনো উৎস বর্ণনাটির মান বলে না। কুরতুবী নিজেও এখানে সনদ দেননি। আর কথাটা কার, সে প্রশ্ন ৬৯:৫ ও ৬৯:৬ আয়াতের আলোচনায় ইতিমধ্যে ওজন করা হয়েছে। এখানে বর্ণনাগুলো শুধু সাঈদ ইবন জুবাইর, আলী (রাঃ) ও ইবন আব্বাস (রাঃ)-এর নামে যা বর্ণিত হয়েছে, তা-ই।"
+          },
+          {
+            "en": "The wind half of the report belongs to 'Ad and was treated in that study under the word 'atiya, so it is not retold. No commentary consulted on this verse attaches a sound hadith to it, and none gives an occasion of revelation. What the reports offer, taken as reports, is an image the verse does not need but does not contradict: rain is ordinarily sent down by measure, and on that day the measure was set aside by the leave of the One who sets it.",
+            "bn": "বর্ণনার বাতাসের অংশটা ‘আদের, আর তা ওই আলোচনায় ‘আতিয়া শব্দের নিচে এসেছে। তাই এখানে আবার বলা হলো না। এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। শানে নুযূলও কেউ উল্লেখ করেনি। বর্ণনা হিসেবে ধরলে এগুলো একটা ছবি দেয়, যা আয়াতের দরকার নেই, তবে আয়াতের বিপরীতও নয়। বৃষ্টি সাধারণত নামে মাপমতো। আর সেই দিন মাপটা তুলে নেওয়া হয়েছিল তাঁরই অনুমতিতে, যিনি মাপ ঠিক করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried Before Being Born",
+          "bn": "জন্মের আগেই নৌকায়"
+        },
+        "p": [
+          {
+            "en": "Hamalnakum: We carried you. Those who first heard this verse were not on the ship. At-Tabari faces this directly. Allah addressed those among whom the Qur'an came down, although it was their ancestors, Nuh and his sons, who were carried, because those addressed were the offspring of those carried in the ship; so the carrying of the forefathers was a carrying of their descendants. He adds that he has explained parallels of this in many places in his book.",
+            "bn": "হামালনাকুম: আমি তোমাদের তুলে নিলাম। যারা প্রথম এ আয়াত শুনেছিল, তারা তো নৌকায় ছিল না। তাবারী প্রশ্নটার মুখোমুখি হন। আল্লাহ কথা বলেছেন তাদের সঙ্গে, যাদের মাঝে কুরআন নাযিল হয়েছিল। অথচ নৌকায় তোলা হয়েছিল তাদের পূর্বপুরুষদের, নূহ ও তাঁর ছেলেদের। কারণ যাদের সম্বোধন করা হলো, তারা নৌকায় তোলা মানুষদেরই সন্তান। তাই পূর্বপুরুষদের তুলে নেওয়া মানে তাদের বংশধরদেরও তুলে নেওয়া। তিনি জানান, এমন নজিরের ব্যাখ্যা তাঁর কিতাবের বহু জায়গায় আগেই দিয়েছেন।"
+          },
+          {
+            "en": "The others say the same in fewer words. Al-Baghawi and al-Qurtubi: We carried your fathers while you were in their loins. As-Sa'di: in the loins of their fathers and mothers whom Allah saved. Al-Muyassar: We carried your origins with Nuh in the ship. The Qur'an uses a related turn in 36:41, which Ibn Kathir's English abridgement cites under this passage: and a sign for them is that We carried their offspring in the laden ship.",
+            "bn": "অন্যরাও একই কথা বলেন, আরও কম শব্দে। বাগাভী ও কুরতুবী: আমি তোমাদের পিতাদের তুলে নিয়েছিলাম, তখন তোমরা ছিলে তাদের ঔরসে। সা'দী: তাদের সেই পিতা-মাতার ঔরসে, যাঁদের আল্লাহ রক্ষা করেছিলেন। মুয়াসসার: আমি নূহের সঙ্গে নৌকায় তোমাদের মূলকে তুলে নিয়েছিলাম। ৩৬:৪১ আয়াতে কুরআন কাছাকাছি একটি ভঙ্গি ব্যবহার করে, আর ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এ অংশে সেটি উদ্ধৃত করে: তাদের জন্য একটি নিদর্শন এই যে, আমি তাদের বংশধরদের ভরা নৌযানে তুলে নিয়েছিলাম।"
+          },
+          {
+            "en": "From this Ibn Kathir and al-Qurtubi draw a wider statement. Ibn Kathir: the flood covered the people of the earth except those with Nuh in the ship, so all people are from the line and the offspring of Nuh. Al-Qurtubi: those carried were Nuh and his children, and everyone on the face of the earth is of their descendants. These are reported as their statements; this article settles nothing further about lineages, peoples or the extent of the flood.",
+            "bn": "এখান থেকে ইবন কাসীর ও কুরতুবী আরও বড় একটি কথা বলেন। ইবন কাসীর: নূহের সঙ্গে যারা নৌকায় ছিল তারা ছাড়া পৃথিবীর সব মানুষকে প্লাবন ঢেকে ফেলেছিল। তাই সব মানুষই নূহের বংশ ও সন্তানদের থেকে। কুরতুবী: নৌকায় তোলা হয়েছিল নূহ ও তাঁর সন্তানদের, আর পৃথিবীর বুকে যারা আছে, সবাই তাদেরই বংশধর। কথা দুটো তাঁদের নামেই রাখা হলো। বংশধারা, জাতি বা প্লাবনের বিস্তার নিয়ে এ লেখা এর বেশি কিছু মীমাংসা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One That Runs",
+          "bn": "যে নৌযান ছুটে চলে"
+        },
+        "p": [
+          {
+            "en": "Al-jariya is a feminine participle, the one that runs, and the noun it describes is left unsaid. At-Tabari supplies it: the ship that runs in the water. Ibn 'Abbas (RA), in his report: al-jariya is the ship. Ibn Zayd makes it particular: the ship of Nuh in which you were carried. Al-Baghawi and al-Muyassar repeat the ship that runs in the water, and Ibn Kathir the ship that runs on the face of the water. Al-Qurtubi alone writes it as a plural, the running ships.",
+            "bn": "আল-জারিয়া শব্দটি স্ত্রীলিঙ্গ কর্তৃবাচক বিশেষণ, মানে যে ছুটে চলে। কোন জিনিস ছুটে চলে, সে নামটা উহ্য। তাবারী তা পূরণ করেন: পানির উপর দিয়ে চলা নৌকা। ইবন আব্বাস (রাঃ)-এর বর্ণনায়: আল-জারিয়া মানে নৌকা। ইবন যায়দ নির্দিষ্ট করে বলেন: নূহের নৌকা, যাতে তোমাদের তোলা হয়েছিল। বাগাভী ও মুয়াসসারও বলেন, পানিতে চলা নৌকা। ইবন কাসীর বলেন, পানির বুকে চলা নৌকা। একমাত্র কুরতুবী শব্দটি বহুবচনে লেখেন: চলমান নৌযানগুলো।"
+          },
+          {
+            "en": "The tone of the verse is a favour recalled, and three commentators name it so. Ibn Kathir says Allah said it reminding people of His favour, mumtannan. As-Sa'di: Allah reminded the creatures who came after them of His favour, imtanna, in carrying them in the ship. Al-Qurtubi, as above: He reminded them of His favour by making them the offspring of those who were saved. The verse that ends a list of destroyed peoples is, for its listener, a reminder of having been spared.",
+            "bn": "আয়াতের সুর হলো অনুগ্রহ মনে করিয়ে দেওয়া, আর তিনজন তাফসীরকার তা নাম ধরেই বলেন। ইবন কাসীর বলেন, মানুষকে নিজের অনুগ্রহের কথা মনে করিয়ে দিয়ে আল্লাহ এ কথা বলেছেন, শব্দটি মুমতান্নান। সা'দী: পরে যারা পৃথিবীতে এল, তাদের আল্লাহ অনুগ্রহ মনে করিয়ে দিলেন যে তিনি তাদের নৌকায় তুলে নিয়েছিলেন, শব্দটি ইমতান্না। কুরতুবীর কথা আগেই এসেছে: রক্ষা পাওয়াদের সন্তান বানিয়ে তিনি অনুগ্রহ করেছেন। ধ্বংস হওয়া জাতিগুলোর তালিকা যে আয়াতে শেষ হয়, শ্রোতার কাছে সেটিই হয়ে ওঠে বেঁচে যাওয়ার স্মারক।"
+          },
+          {
+            "en": "Ibn Kathir's English abridgement carries the thought into 69:12. He reads the it of the reminder as the kind, ships in general, kept in the earth for people to ride, and cites 43:12 and 43:13, where Allah made for you ships and cattle that you ride, so that you remember your Lord's favour once settled on them. He records Qatada's view that the ship itself remained until the first of this Ummah saw it, and calls the general reading the more apparent. That difference belongs to the study of 69:12.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ চিন্তাটা ৬৯:১২ পর্যন্ত টেনে নেয়। সেখানে স্মারক বলতে যা বোঝানো হয়েছে, তিনি তাকে পড়েন জাত হিসেবে, অর্থাৎ সাধারণভাবে নৌযান, যা মানুষের চড়ার জন্য পৃথিবীতে রেখে দেওয়া হয়েছে। প্রমাণ হিসেবে আনেন ৪৩:১২ ও ৪৩:১৩: আল্লাহ তোমাদের জন্য নৌযান ও চতুষ্পদ জন্তু বানিয়েছেন, যাতে চড়ে বসে তোমরা রবের অনুগ্রহ স্মরণ করো। কাতাদার মতও তিনি উল্লেখ করেন: নৌকাটি নিজেই টিকে ছিল, শেষে এ উম্মাহর প্রথম প্রজন্ম তা দেখেছে। তবে সাধারণ অর্থটিকেই তিনি বেশি স্পষ্ট বলেন। এ মতভেদের জায়গা ৬৯:১২ আয়াতের আলোচনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer Answered, a People Drowned",
+          "bn": "কবুল হওয়া দোয়া, ডুবে যাওয়া জাতি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the cause in one sentence: that was because of the supplication of Nuh (AS) against his people when they denied him, opposed him and worshipped other than Allah, so Allah answered him and the flood covered the people of the earth, except those who were with Nuh in the ship. As-Sa'di places them in the line of peoples just named: among those were the people of Nuh, whom Allah drowned in the sea. The verse itself names no cause; it names the rescue.",
+            "bn": "ইবন কাসীর কারণটা এক বাক্যে বলেন। নূহ (আঃ)-এর জাতি তাঁকে মিথ্যা বলল, তাঁর বিরোধিতা করল আর আল্লাহকে ছেড়ে অন্যের ইবাদত করল। তখন তিনি তাদের বিরুদ্ধে দোয়া করলেন, আল্লাহ তা কবুল করলেন, আর নৌকায় নূহের সঙ্গে যারা ছিল তারা ছাড়া পৃথিবীর সব মানুষকে প্লাবন ঢেকে ফেলল। সা'দী তাদের রাখেন এইমাত্র বলা জাতিগুলোর সারিতে: তাদেরই একটি নূহের জাতি, যাদের আল্লাহ সাগরে ডুবিয়ে দিয়েছিলেন। আয়াত নিজে কোনো কারণ বলে না। বলে শুধু উদ্ধারের কথা।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: a people of the distant past, the people of Nuh, drowned after denying their messenger, and a few carried to safety. It licenses nothing against any living person or community. It gives no one standing to name a family, nation or faith of today as heirs of the drowned, to call a flood that strikes people now a punishment upon them, or to treat descent from the saved as a rank, since on the commentators' own reading every reader shares it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি শুধু তা-ই বলে, যা সে বলে: বহু আগের এক জাতি, নূহের জাতি, নিজেদের রসূলকে অস্বীকার করার পর ডুবে গিয়েছিল, আর অল্প কজনকে নিরাপদে তুলে নেওয়া হয়েছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের কোনো পরিবার, জাতি বা ধর্মকে ডুবে যাওয়াদের উত্তরসূরি বলে দাগানোর অধিকার কাউকে দেয় না। আজ কোথাও বন্যা হলে তাকে সেখানকার মানুষের উপর শাস্তি বলার অধিকারও দেয় না। রক্ষা পাওয়াদের বংশধর হওয়াকে মর্যাদার সিঁড়ি বানানোরও সুযোগ নেই। তাফসীরকারদের নিজেদের কথামতোই তো প্রত্যেক পাঠক সেই বংশের।"
+          },
+          {
+            "en": "What is left for the reader is the angle the verse chose. It could have dwelt on the drowned; it spoke instead to the children of the carried. Al-Muyassar, reading on into 69:12, calls the event, with the rescue of the believers and the drowning of the disbelievers, a lesson and an admonition for every ear able to keep it. A reader carried before birth, through no deed of his own, has been handed a favour first and a warning beside it, and is asked to remember both.",
+            "bn": "পাঠকের জন্য যা থাকে, তা আয়াতের বেছে নেওয়া দৃষ্টিকোণ। ডুবে যাওয়াদের কথা বলতে পারত। বলেছে বরং নৌকায় তোলা মানুষদের সন্তানদের সঙ্গে। মুয়াসসার ৬৯:১২ পর্যন্ত পড়ে ঘটনাটিকে বলে শিক্ষা আর উপদেশ: মুমিনদের রক্ষা আর কাফিরদের ডুবে যাওয়া, যা ধরে রাখতে পারে এমন প্রতিটি কানের জন্য। যে পাঠককে জন্মের আগেই, নিজের কোনো আমল ছাড়াই, তুলে নেওয়া হয়েছে, তার হাতে আগে এসেছে অনুগ্রহ, পাশে এসেছে সতর্কবাণী। তার কাছে চাওয়া হচ্ছে দুটোই মনে রাখা।"
+          }
+        ]
+      }
+    ]
+  },
   "69:13": {
     "sections": [
       {
