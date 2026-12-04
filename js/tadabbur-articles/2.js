@@ -6247,6 +6247,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:108": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Naskh, a Sharper Question",
+          "bn": "নাসখের পর আরও ধারালো প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Am turiduna an tas'alu rasulakum kama su'ila Musa min qabl: or do you want to ask your Messenger as Musa was asked before? The verse belongs to a run that opened at 2:104 with a call to the believers, and it comes straight after 2:106 and 2:107, on replacing a verse and on whose dominion the heavens and the earth are. It does not open with a statement. It opens with am, a small particle that usually joins the two halves of a question, standing here with no first half in sight.",
+            "bn": "আম তুরীদূনা আন তাসআলূ রাসূলাকুম কামা সুইলা মূসা মিন কাবল: নাকি তোমরা তোমাদের রাসূলকে সেভাবে প্রশ্ন করতে চাও, যেভাবে আগে মূসা (আঃ)-কে প্রশ্ন করা হয়েছিল? ২:১০৪ আয়াতে মুমিনদের ডাক দিয়ে যে ধারা শুরু হয়েছে, এ আয়াত তারই অংশ। ঠিক আগে আছে ২:১০৬ ও ২:১০৭, আয়াত বদলে দেওয়া আর আসমান-জমিনের রাজত্ব কার, সে প্রসঙ্গে। আয়াতটি কোনো বিবৃতি দিয়ে শুরু হয় না। শুরু হয় 'আম' দিয়ে। এই ছোট্ট অব্যয় সাধারণত প্রশ্নের দুই অংশকে জোড়া লাগায়, অথচ এখানে প্রথম অংশটা কোথাও দেখা যায় না।"
+          },
+          {
+            "en": "The commentators read the particle differently. Al-Qurtubi calls it the cut-off am that means bal, rather: rather, do you want, and the sense of the speech is rebuke. Al-Baghawi gives two readings: the mim is a connective, so it simply means do you want; and, it was said, rather. Ibn Kathir allows both, rather or a true question of the disapproving kind. At-Tabari reviews the grammarians of Basra and Kufa and settles on a fresh question, made possible by the speech that comes before it, as in 32:3.",
+            "bn": "অব্যয়টি তাফসীরকারেরা ভিন্ন ভিন্নভাবে পড়েছেন। কুরতুবীর মতে এটি বিচ্ছিন্ন 'আম', যার অর্থ 'বাল', মানে বরং: বরং তোমরা কি চাও? আর কথাটির উদ্দেশ্য তিরস্কার। বাগাভী দুটো পাঠ দেন। এক, 'মীম' এখানে সংযোজক মাত্র, তাই অর্থ সোজা: তোমরা কি চাও? দুই, কারও কারও মতে অর্থ 'বরং'। ইবন কাসীর দুটোই মানেন: হয় 'বরং', নয়তো আপত্তি জানানোর ধাঁচের আসল প্রশ্ন। তাবারী বসরা ও কুফার ব্যাকরণবিদদের মত পর্যালোচনা করে এই সিদ্ধান্তে পৌঁছান যে এটি নতুন করে শুরু হওয়া প্রশ্ন। আগে কথা থাকায় এভাবে শুরু করা যায়, যেমন ৩২:৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Groups Named as Askers",
+          "bn": "প্রশ্নকারী হিসেবে তিন দলের নাম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens by saying that the people of interpretation differed over the cause for which the verse came down, and he lists the sides. In the first, Ibn Ishaq reports from Ibn 'Abbas, through a transmitter unsure whether he heard it from Sa'id ibn Jubayr or 'Ikrimah, that Rafi' ibn Huraymila and Wahb ibn Zayd said to the Messenger ﷺ: bring us a book you send down to us from the sky that we can read, and make rivers gush for us, and we will follow you and believe you. Ibn Kathir and al-Qurtubi carry the same report.",
+            "bn": "তাবারী শুরুতেই বলেন, আয়াতটি কোন উপলক্ষে নাযিল হয়েছে, তা নিয়ে তাফসীরবিদদের মধ্যে মতভেদ আছে। তারপর তিনি পক্ষগুলো একে একে সাজান। প্রথম বর্ণনায় ইবন ইসহাক ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন। মাঝের এক বর্ণনাকারী নিশ্চিত ছিলেন না, কথাটা তিনি সাঈদ ইবন জুবাইর থেকে শুনেছেন, নাকি ইকরিমা থেকে। বর্ণনাটি হলো: রাফি ইবন হুরাইমিলা ও ওয়াহব ইবন যায়দ রাসূল ﷺ-কে বলল, আকাশ থেকে আমাদের উপর একটা কিতাব নামিয়ে আনুন, যা আমরা পড়ব, আর আমাদের জন্য নদী বইয়ে দিন, তাহলে আমরা আপনার অনুসরণ করব, আপনাকে সত্য বলে মানব। ইবন কাসীর ও কুরতুবীও একই বর্ণনা এনেছেন।"
+          },
+          {
+            "en": "Al-Baghawi names the Jews and gives the demand another shape: a whole book at once, as Musa brought the Torah. Ma'arif al-Qur'an says the same, that they asked for the entire Qur'an all at once. A second group names the Arabs. As-Suddi says they asked the Messenger ﷺ to bring Allah so that they could see Him openly, and Mujahid says Quraysh asked that as-Safa be turned to gold. Al-Qurtubi gives the gold request from Ibn 'Abbas and Mujahid together, and with al-Baghawi recalls the demand recorded in 17:92, to bring Allah and the angels face to face.",
+            "bn": "বাগাভী সরাসরি ইহুদিদের কথা বলেন, আর দাবিটার চেহারা দেন একটু ভিন্ন: মূসা (আঃ) যেমন তাওরাত একবারে এনেছিলেন, তেমনি পুরো কিতাব একসঙ্গে চাই। মাআরিফুল কুরআনও তা-ই বলে, তারা গোটা কুরআন একবারে নামিয়ে আনার দাবি করেছিল। দ্বিতীয় দল আরবদের কথা বলে। সুদ্দী বলেন, তারা রাসূল ﷺ-কে বলেছিল আল্লাহকে এনে হাজির করতে, যাতে তাঁকে সামনাসামনি দেখতে পায়। মুজাহিদ বলেন, কুরাইশ চেয়েছিল সাফা পাহাড়টা সোনা হয়ে যাক। কুরতুবী সোনার দাবিটা ইবন আব্বাস (রাঃ) ও মুজাহিদ দুজনের সূত্রেই আনেন। তিনি ও বাগাভী ১৭:৯২ আয়াতে উল্লেখিত সেই দাবির কথাও মনে করিয়ে দেন: আল্লাহ ও ফেরেশতাদের চোখের সামনে এনে দাও।"
+          },
+          {
+            "en": "A third report, from Abu l-'Aliyah, concerns a man who wished aloud that the Muslims' expiations were like those of the Children of Israel. At-Tabari and Ibn Kathir relay it with a reply attributed to the Prophet ﷺ, and neither grades it, so it is only mentioned here; Mujahid's gold report also carries such a reply and is treated the same way. None of the commentators declares one occasion the right one, and no tafsir fetched for this verse attaches a sound hadith as its cause. The verse is better read by its place than by any single story.",
+            "bn": "তৃতীয় বর্ণনাটি আবুল আলিয়ার। এক ব্যক্তি আফসোস করে বলেছিলেন, আমাদের কাফফারাগুলো যদি বনী ইসরাঈলের কাফফারার মতো হতো! তাবারী ও ইবন কাসীর এ বর্ণনার সঙ্গে নবী ﷺ-এর নামে একটি জবাবও উল্লেখ করেন, কিন্তু কেউই তার মান যাচাই করে বলেননি। তাই এখানে কেবল উল্লেখটুকু রইল। মুজাহিদের সোনার বর্ণনাতেও নবী ﷺ-এর নামে এমন জবাব আছে, সেটার বেলাতেও একই কথা। কোনো তাফসীরকার কোনো একটি উপলক্ষকে চূড়ান্ত বলে রায় দেননি। আর এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীরে শানে নুযূল হিসেবে কোনো সহীহ হাদীস আসেনি। তাই কোনো একটি কাহিনির চেয়ে আয়াতের অবস্থান দিয়েই একে পড়া ভালো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Friends Rebuked, or Everyone",
+          "bn": "আপনজনকে তিরস্কার, নাকি সবাইকে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari finds in the closing clause clear evidence for what he had argued since 2:104: these verses are Allah's address to the believers among the Companions, a reproach for something that had passed from them, which pleased the Jews and which the Messenger ﷺ disliked for them, so Allah disliked it for them too. The clause, in his reading, tells them that whoever among them left his religion, taking disbelief in place of faith, had missed the aim of the way. On this view the rebuke is aimed first at the household of faith itself.",
+            "bn": "শেষ বাক্যাংশে তাবারী তাঁর সেই কথার স্পষ্ট প্রমাণ পান, যা তিনি ২:১০৪ থেকেই বলে আসছেন। তাঁর মতে এ আয়াতগুলোতে আল্লাহ সাহাবিদের মধ্যকার মুমিনদের সম্বোধন করছেন। এটা তাঁদের অতীতের এমন এক আচরণের জন্য মৃদু তিরস্কার, যাতে ইহুদিরা খুশি হয়েছিল আর রাসূল ﷺ তাঁদের জন্য অপছন্দ করেছিলেন। তাই আল্লাহও তা অপছন্দ করলেন। তাবারীর পাঠে বাক্যাংশটি তাঁদের জানিয়ে দেয়, তাঁদের কেউ যদি ঈমানের জায়গায় কুফর নিয়ে দ্বীন ছেড়ে দেয়, সে পথের লক্ষ্যই হারিয়ে ফেলল। এ মত অনুযায়ী তিরস্কারের প্রথম লক্ষ্য ঈমানদারদের নিজেদের ঘর।"
+          },
+          {
+            "en": "Ibn Kathir reads it wider: the question voices disapproval, and it covers believers and disbelievers alike, because he ﷺ is Allah's Messenger to all of them. Ma'arif al-Qur'an reads it first as a reprimand of the Jews of that time, then adds that if it is taken as addressed to the Muslims, it warns them against improper demands on the Prophet ﷺ. The Muyassar simply says: O people. The wording leaves room for each reading, and they are kept here side by side.",
+            "bn": "ইবন কাসীর আরও বিস্তৃত করে পড়েন। তাঁর মতে প্রশ্নটি আপত্তির প্রশ্ন, আর তা মুমিন-কাফির সবাইকেই শামিল করে, কারণ তিনি ﷺ সবার কাছেই আল্লাহর রাসূল। মাআরিফুল কুরআন প্রথমে একে সে সময়ের ইহুদিদের প্রতি ভর্ৎসনা হিসেবে পড়ে। তারপর যোগ করে, মুসলমানদের সম্বোধন ধরলে এর অর্থ হবে নবী ﷺ-এর কাছে অন্যায্য দাবি তোলার ব্যাপারে তাঁদের সতর্ক করা। মুয়াসসার সোজা বলে: হে লোকসকল। আয়াতের শব্দে প্রতিটি পাঠেরই জায়গা আছে, তাই এখানে সবগুলো পাশাপাশি রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Musa's People Demanded",
+          "bn": "মূসা (আঃ)-এর কওম যা দাবি করেছিল"
+        },
+        "p": [
+          {
+            "en": "Kama su'ila Musa min qabl. Qatadah, as at-Tabari reports him, says simply that Musa used to be asked, and it was said to him: show us Allah openly. As-Suddi and Mujahid give the same gloss, and al-Baghawi says it was his people who asked it. Ibn Kathir quotes 4:153 in full: the People of the Book ask you to bring down a book on them from the sky; they asked Musa for greater than that, saying, show us Allah openly, and the thunderbolt seized them for their wrongdoing.",
+            "bn": "কামা সুইলা মূসা মিন কাবল, যেভাবে আগে মূসাকে প্রশ্ন করা হয়েছিল। তাবারীর বর্ণনায় কাতাদা সংক্ষেপে বলেন, মূসা (আঃ)-কে প্রশ্ন করা হতো, তাঁকে বলা হয়েছিল: আমাদের আল্লাহকে প্রকাশ্যে দেখাও। সুদ্দী ও মুজাহিদও একই ব্যাখ্যা দেন, আর বাগাভী বলেন, প্রশ্নটা করেছিল তাঁর নিজের কওম। ইবন কাসীর ৪:১৫৩ আয়াত পুরোটা উদ্ধৃত করেন: কিতাবধারীরা আপনার কাছে দাবি করে, আকাশ থেকে তাদের উপর একটা কিতাব নামিয়ে আনুন। তারা তো মূসার কাছে এর চেয়েও বড় দাবি করেছিল। বলেছিল, আমাদের আল্লাহকে প্রকাশ্যে দেখাও। তখন তাদের জুলুমের কারণে বজ্র তাদের পাকড়াও করল।"
+          },
+          {
+            "en": "At-Tabari spells out where such asking leads. Do you want to ask your Messenger for things like those Musa's people asked, and then disbelieve if he withholds what Allah's wisdom does not allow giving you? Or, if His wisdom allows it and He grants it, disbelieve after that and perish, as nations before you perished, who asked their prophets for what was not theirs to ask, disbelieved once it was given, and were overtaken by punishment?",
+            "bn": "এমন প্রশ্ন শেষে কোথায় নিয়ে যায়, তাবারী তা খুলে বলেন। তোমরা কি রাসূলের কাছে সেরকম জিনিস চাইতে চাও, যা মূসা (আঃ)-এর কওম চেয়েছিল? তারপর আল্লাহর হিকমত যা দিতে অনুমতি দেয় না, তিনি তা না দিলে কুফরি করবে? নাকি হিকমত অনুমতি দিলে আল্লাহ তা দেবেন, আর তোমরা পাওয়ার পরও কুফরি করে ধ্বংস হবে? যেমন ধ্বংস হয়েছে আগের জাতিগুলো। তারা নবীদের কাছে এমন জিনিস চেয়েছিল, যা চাওয়ার অধিকার তাদের ছিল না। পাওয়ার পর কুফরি করেছে, আর সঙ্গে সঙ্গে শাস্তি নেমে এসেছে।"
+          },
+          {
+            "en": "Two things need saying plainly. The fault in 4:153 lies with those who demanded, never with Musa (AS), to whom the demand was put. And the verse describes what the text describes: demands made by certain people at a particular time. It licenses nothing against any Jew, any descendant of Quraysh or any community living today, and no one may read a whole people into a few askers. Its edge, on at-Tabari's reading, turns first toward the believers.",
+            "bn": "দুটি কথা সোজাসুজি বলা দরকার। ৪:১৫৩ আয়াতের দোষ দাবিকারীদের, মূসা (আঃ)-এর কোনো দোষ নেই, তিনি ছিলেন যাঁর কাছে দাবি তোলা হয়েছিল। আর আয়াতটি কেবল সেটুকুই বর্ণনা করে, যা পাঠে আছে: এক সময়ে নির্দিষ্ট কিছু লোকের তোলা দাবি। আজ বেঁচে থাকা কোনো ইহুদি, কুরাইশের কোনো বংশধর বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কয়েকজন প্রশ্নকারীর দায় গোটা জাতির ঘাড়ে চাপানোর সুযোগও কারও নেই। তাবারীর পাঠে এর ধার প্রথমে মুমিনদের দিকেই ফেরানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Question Makes a Law",
+          "bn": "প্রশ্ন যখন বিধান ডেকে আনে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens from another side: here Allah forbids asking the Prophet ﷺ many questions about things before they occur, as in 5:101, for a thing may be made forbidden because of the asking. The narrations he brings are general ones about asking, not reports of this verse's occasion. One is in Sahih al-Bukhari (7289), from Sa'd ibn Abi Waqqas: The Prophet ﷺ said, \"The most sinful person among the Muslims is the one who asked about something which had not been prohibited, but was prohibited because of his asking.\"",
+            "bn": "ইবন কাসীর শুরু করেন অন্য দিক থেকে। তাঁর মতে এখানে আল্লাহ নিষেধ করছেন, কোনো কিছু ঘটার আগেই সে বিষয়ে নবী ﷺ-কে বেশি বেশি প্রশ্ন করতে, যেমন ৫:১০১ আয়াতে। কারণ প্রশ্নের কারণেই কোনো জিনিস হারাম হয়ে যেতে পারে। তিনি যে বর্ণনাগুলো আনেন, সেগুলো প্রশ্ন করা নিয়ে সাধারণ হাদীস, এ আয়াতের শানে নুযূল নয়। একটি আছে সহীহ বুখারীতে (৭২৮৯), সাদ ইবন আবি ওয়াক্কাস (রাঃ) থেকে: নবী ﷺ বলেছেন, \"মুসলমানদের মধ্যে সবচেয়ে বড় অপরাধী সেই ব্যক্তি, যে এমন বিষয়ে প্রশ্ন করেছে যা হারাম ছিল না, অথচ তার প্রশ্নের কারণে তা হারাম করে দেওয়া হলো।\""
+          },
+          {
+            "en": "In Sahih Muslim (1337; our translation), Abu Hurayrah reports: Allah's Messenger ﷺ addressed us and said, \"O people, Allah has made Hajj obligatory for you, so perform Hajj.\" A man said, \"Every year, Messenger of Allah?\" He kept silent until the man had said it three times. Then he said, \"Had I said yes, it would have become obligatory, and you would not have been able to.\" Then he said, \"Leave me as I leave you. Those before you were destroyed by their many questions and their disputing with their prophets. When I command you something, do of it what you can; when I forbid you something, leave it.\"",
+            "bn": "সহীহ মুসলিমে (১৩৩৭) (মুসলিমের আরবি থেকে এখানে অনূদিত) আবু হুরায়রা (রাঃ) বলেন: রাসূলুল্লাহ ﷺ আমাদের উদ্দেশে খুতবা দিলেন, বললেন, \"হে লোকসকল, আল্লাহ তোমাদের উপর হজ ফরজ করেছেন, সুতরাং হজ করো।\" এক ব্যক্তি বলল, \"প্রতি বছর, হে আল্লাহর রাসূল?\" তিনি চুপ রইলেন। লোকটি তিনবার একই কথা বলল। তখন তিনি বললেন, \"আমি হ্যাঁ বললে তা ফরজ হয়ে যেত, আর তোমরা তা পালন করতে পারতে না।\" তারপর বললেন, \"আমি যতক্ষণ তোমাদের ছেড়ে রাখি, তোমরাও আমাকে ছেড়ে রাখো। তোমাদের আগের লোকেরা ধ্বংস হয়েছে বেশি বেশি প্রশ্ন আর নবীদের সঙ্গে মতবিরোধের কারণে। আমি কোনো কিছুর আদেশ দিলে যতটুকু পারো পালন করো, আর কোনো কিছু নিষেধ করলে তা ছেড়ে দাও।\""
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Learn, or to Corner",
+          "bn": "জানতে, নাকি কোণঠাসা করতে"
+        },
+        "p": [
+          {
+            "en": "What, then, is blamed? Ibn Kathir answers: Allah censured whoever asked the Messenger ﷺ about something by way of ta'annut and iqtirah, to make things hard and to dictate demands, as the Children of Israel asked Musa (AS) out of obstinacy, denial and defiance. Al-Baghawi says the verse holds them back from ugly questions after the proofs had appeared. The Muyassar names the motive as stubbornness and arrogant refusal. Ma'arif al-Qur'an adds that such askers never meant to seek guidance or settle a doubt, only to cast aspersion on a prophet.",
+            "bn": "তাহলে দোষটা কোথায়? ইবন কাসীর জবাব দেন: আল্লাহ নিন্দা করেছেন তাদের, যারা রাসূল ﷺ-কে প্রশ্ন করেছে তাআন্নুত আর ইকতিরাহ নিয়ে, মানে ঝামেলা বাধাতে আর নিজেদের ফরমায়েশ চাপাতে। যেমন বনী ইসরাঈল মূসা (আঃ)-কে প্রশ্ন করেছিল জেদ, অস্বীকার আর অবাধ্যতা থেকে। বাগাভী বলেন, দলিল-প্রমাণ স্পষ্ট হওয়ার পর কুৎসিত প্রশ্ন তোলা থেকে আয়াতটি তাদের বিরত রাখে। মুয়াসসার উদ্দেশ্যটাকে বলে একগুঁয়েমি আর অহংকারভরা অস্বীকৃতি। মাআরিফুল কুরআন যোগ করে, এমন প্রশ্নকারীরা কখনো হিদায়াত চায়নি, সন্দেহও দূর করতে চায়নি। চেয়েছিল শুধু নবীর গায়ে কালি লাগাতে।"
+          },
+          {
+            "en": "That is a different act from asking in order to know. Anas ibn Malik says in Sahih Muslim (12) that they were forbidden to ask the Prophet ﷺ about things, and were pleased when a sensible man from the desert came and asked while they listened; his questions were who created the sky and the earth, and whether Allah had sent him. The Qur'an itself answers questions put to the Prophet ﷺ, as in 2:219. And three verses on, 2:111 turns a claim back on its makers: bring your proof.",
+            "bn": "জানার জন্য প্রশ্ন করা একেবারে আলাদা কাজ। সহীহ মুসলিমে (১২) আনাস ইবন মালিক (রাঃ) বলেন, নবী ﷺ-কে কোনো বিষয়ে প্রশ্ন করতে তাঁদের নিষেধ করা হয়েছিল। তাই মরুভূমি থেকে কোনো বুদ্ধিমান লোক এসে প্রশ্ন করলে আর তাঁরা বসে শুনতে পেলে খুশি হতেন। সেই লোকের প্রশ্ন ছিল, আকাশ ও পৃথিবী কে সৃষ্টি করেছেন, আর আল্লাহ কি সত্যিই তাঁকে পাঠিয়েছেন। কুরআন নিজেও নবী ﷺ-কে করা প্রশ্নের জবাব দেয়, যেমন ২:২১৯ আয়াতে। আর তিনটি আয়াত পরে ২:১১১ এক দাবিকে তার দাবিদারদের দিকেই ফিরিয়ে দেয়: তোমাদের প্রমাণ আনো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith Handed Over for Denial",
+          "bn": "ঈমানের বদলে অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "Wa man yatabaddal al-kufra bil-iman: and whoever takes disbelief in exchange for faith. At-Tabari glosses yatabaddal as yastabdil, to take one thing in place of another. Kufr here is denial of Allah and His signs; iman is assent to Allah and His signs and acknowledging Him. His paraphrase: whoever takes disbelief in place of faith in Allah and His Messenger, and so leaves his religion, has turned away from the plain middle of the road. Ibn Kathir's word is a trade: whoever buys disbelief at the price of faith.",
+            "bn": "ওয়া মান ইয়াতাবাদ্দালিল কুফরা বিল ঈমান: আর যে ঈমানের বিনিময়ে কুফর গ্রহণ করে। তাবারী ইয়াতাবাদ্দাল-এর অর্থ করেন ইয়াসতাবদিল, অর্থাৎ একটি জিনিসের জায়গায় আরেকটি নেওয়া। এখানে কুফর মানে আল্লাহ ও তাঁর নিদর্শনকে অস্বীকার করা। আর ঈমান মানে আল্লাহ ও তাঁর নিদর্শনকে সত্য বলে মানা এবং তাঁকে স্বীকার করা। তাঁর ভাষায় পুরো অর্থ দাঁড়ায়: যে আল্লাহ ও রাসূলের প্রতি ঈমানের জায়গায় কুফর নিয়ে নিজের দ্বীন ছেড়ে দেয়, সে পথের স্পষ্ট মাঝখান থেকে সরে গেল। ইবন কাসীর শব্দটিকে দেখেন কেনাবেচা হিসেবে: যে ঈমানের দামে কুফর কিনে নেয়।"
+          },
+          {
+            "en": "Abu l-'Aliyah read it otherwise: exchanging hardship for ease. At-Tabari records this and says he knows hardship among no meanings of kufr, nor ease among those of iman, unless the speaker meant the hardships Allah has prepared for disbelievers and the bliss He has prepared for the people of faith in the Hereafter; that would be a sense, though far from the plain address. Ibn Kathir relays the saying and cites 14:28 and 14:29, on those who exchanged Allah's favour for disbelief. The verse names a road and its end; it sets out no legal ruling, and none is drawn here.",
+            "bn": "আবুল আলিয়া অন্যভাবে পড়েছেন: সচ্ছলতার বদলে কষ্ট নেওয়া। তাবারী মতটি উল্লেখ করে বলেন, কুফরের কোনো অর্থে কষ্ট আর ঈমানের কোনো অর্থে সচ্ছলতা আছে বলে তিনি জানেন না। তবে বক্তা যদি আখিরাতে কাফিরদের জন্য আল্লাহর রাখা কষ্ট আর মুমিনদের জন্য রাখা নিয়ামত বুঝিয়ে থাকেন, তাহলে এটাও একটা দিক হতে পারে, যদিও আয়াতের সরল অর্থ থেকে তা অনেক দূরে। ইবন কাসীর কথাটি উল্লেখ করেন, আর ১৪:২৮ ও ১৪:২৯ আয়াত আনেন, যারা আল্লাহর নিয়ামতকে কুফরে বদলে নিয়েছিল তাদের প্রসঙ্গে। আয়াতটি একটি পথ আর তার পরিণতির কথা বলে। এখানে কোনো শরয়ি বিধান নেই, আর এখান থেকে কোনো বিধান বের করাও হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Losing the Road's Middle",
+          "bn": "পথের মাঝখান হারিয়ে ফেলা"
+        },
+        "p": [
+          {
+            "en": "Fa-qad dalla sawa' as-sabil. Dalla, at-Tabari says, means went away and veered. For sawa', al-Qurtubi gives two views. Abu 'Ubaydah says the sawa' of anything is its middle, as in sawa' al-jahim, the middle of the Fire (37:55). Al-Farra' says it is the aim: the man has left the aim of the road and its direction, the road of obedience to Allah. Al-Baghawi gives both. At-Tabari joins them: sawa' is the aim and the plain route, and its root is the middle, as in a line of Hassan ibn Thabit that al-Qurtubi places in his elegy for the Prophet ﷺ.",
+            "bn": "ফাকাদ দাল্লা সাওয়াআস সাবীল। তাবারী বলেন, দাল্লা মানে সরে গেল, বেঁকে গেল। সাওয়া শব্দের দুটি অর্থ কুরতুবী উল্লেখ করেন। আবু উবায়দা বলেন, যেকোনো জিনিসের সাওয়া মানে তার মাঝখান, যেমন সাওয়াইল জাহীম, জাহান্নামের মাঝখান (৩৭:৫৫)। ফাররা বলেন, সাওয়া মানে লক্ষ্য। তখন অর্থ দাঁড়ায়, লোকটি পথের লক্ষ্য আর দিক হারিয়েছে, যে পথ আল্লাহর আনুগত্যের পথ। বাগাভী দুটোই আনেন। তাবারী দুটো মিলিয়ে দেন: সাওয়া হলো লক্ষ্য ও স্পষ্ট রাস্তা, আর এর মূল অর্থ মাঝখান। প্রমাণ হিসেবে আনেন হাসসান ইবন সাবিত (রাঃ)-এর একটি পঙক্তি, যা কুরতুবীর মতে নবী ﷺ-এর জন্য লেখা তাঁর শোকগাথার অংশ।"
+          },
+          {
+            "en": "Then at-Tabari draws the picture. Allah made His religion like a road: the traveller who keeps to its highway and its middle is saved and reaches what he set out for. Whoever veers from it is like one off the route, who the further he presses on, the further he gets from where he meant to arrive. This road, at-Tabari says, is the straight path we are commanded to ask for in 1:6. Al-Qurtubi also records that al-Hasan read kama sila, without the hamza, by a dialect form.",
+            "bn": "তারপর তাবারী একটি ছবি আঁকেন। আল্লাহ তাঁর দ্বীনকে বানিয়েছেন একটি রাস্তার মতো। যে পথিক বড় সড়ক ধরে মাঝখান দিয়ে চলে, সে বাঁচে, যেখানে যেতে চেয়েছিল সেখানে পৌঁছায়। আর যে সেখান থেকে সরে যায়, সে পথহারা মুসাফিরের মতো। যত সামনে এগোয়, গন্তব্য থেকে তত দূরে সরে। তাবারী বলেন, এই সেই সিরাতুল মুস্তাকীম, যার হিদায়াত চাইতে আমাদের আদেশ দেওয়া হয়েছে ১:৬ আয়াতে। কুরতুবী আরও জানান, হাসান পড়েছেন 'কামা সীলা', হামযা ছাড়া, আরবদের এক আঞ্চলিক উচ্চারণ অনুযায়ী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Raise My Hand",
+          "bn": "হাত তোলার আগে"
+        },
+        "p": [
+          {
+            "en": "The verse leaves two tests for any study circle or late-night search. The first is intention. The demands in the reports, a book from the sky, a hill of gold, a sight of Allah, share one shape: belief placed at the far end of a request the askers set for themselves. The second is weight. The Prophet ﷺ held back a yes that would have bound everyone to Hajj every year. Ask what you need, act on what you are told, and leave the rest where it was left.",
+            "bn": "যেকোনো দ্বীনি মজলিস বা গভীর রাতের অনুসন্ধানের জন্য আয়াতটি দুটি পরীক্ষা রেখে যায়। প্রথমটি নিয়ত। বর্ণনাগুলোতে যত দাবি এসেছে, আকাশ থেকে কিতাব, সোনার পাহাড়, আল্লাহকে চোখে দেখা, সবগুলোর গড়ন এক। ঈমানকে রাখা হয়েছে এমন এক ফরমায়েশের শেষ মাথায়, যা প্রশ্নকারীরা নিজেরাই ঠিক করেছে। দ্বিতীয়টি ভার। নবী ﷺ এমন একটি 'হ্যাঁ' আটকে রেখেছিলেন, যা বললে সবার উপর প্রতি বছর হজ ফরজ হয়ে যেত। যা দরকার তা জিজ্ঞেস করুন, যা জানলেন তার উপর আমল করুন, আর বাকিটা যেখানে রাখা হয়েছে সেখানেই থাকতে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:109": {
     "sections": [
       {

@@ -41605,6 +41605,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold the Book with earnest effort and keep what is in it before your mind; a reading that leaves your conduct untouched is not the holding it asks for.",
     "lessonBn": "কিতাবকে মনপ্রাণ দিয়ে শক্ত করে ধরুন, আর তাতে যা আছে তা চোখের সামনে রাখুন। যে পড়া আপনার আচরণে কোনো দাগ কাটে না, সে পড়া এ ধরে রাখা নয়।"
+  },
+  "2:108": {
+    "reflectionEn": "Some questions are asked to learn, and some are asked to corner. This verse answers with a question of its own: do you want to ask your Messenger as Musa was asked before? His people had demanded to see Allah openly, though the signs were already in front of them. The verse does not forbid asking. It weighs what the asking is for. A demand that sets the terms for believing, a book dropped from the sky or a hill turned to gold, is not a search for guidance but a condition placed on it. Then the verse names where that road ends. Before my next question about my religion, do I want the answer, or a reason to stay where I am?",
+    "reflectionBn": "কিছু প্রশ্ন করা হয় জানার জন্য, কিছু প্রশ্ন করা হয় কোণঠাসা করার জন্য। এ আয়াত জবাব দেয় পাল্টা প্রশ্নে: তোমরা কি তোমাদের রাসূলকে সেভাবে প্রশ্ন করতে চাও, যেভাবে আগে মূসা (আঃ)-কে করা হয়েছিল? তাঁর কওম আল্লাহকে সামনাসামনি দেখতে চেয়েছিল, অথচ নিদর্শন তখন তাদের চোখের সামনেই। আয়াতটি প্রশ্ন করতে নিষেধ করছে না। সে মেপে দেখছে, প্রশ্নটা কীসের জন্য। আকাশ থেকে নেমে আসা কিতাব, কিংবা সোনা হয়ে যাওয়া পাহাড়, এমন শর্ত জুড়ে দিয়ে যে দাবি তোলা হয়, তা হিদায়াত খোঁজা নয়। তা হিদায়াতের ঘাড়ে শর্ত চাপানো। তারপর আয়াত বলে দেয়, সে পথ কোথায় গিয়ে থামে। দ্বীন নিয়ে আমার পরের প্রশ্নটা করার আগে ভাবি: আমি কি উত্তর চাই, নাকি যেখানে আছি সেখানে থেকে যাওয়ার একটা অজুহাত?",
+    "pointsEn": [
+      "When I last asked about something in my religion, was I looking for an answer to act on, or for a way out of acting?",
+      "Is there a sign or a proof I have quietly made the condition of my obedience, still waiting for it before I begin?",
+      "Do I chase questions about cases that have not happened, and make the religion heavier for myself and others than it was given?",
+      "When someone brings me a sincere question about faith, do I hear a challenge, or answer with patience?",
+      "Which small trades, made one day at a time, could move me off the middle of the road without my noticing?"
+    ],
+    "pointsBn": [
+      "দ্বীনের কোনো বিষয়ে শেষবার যখন প্রশ্ন করেছি, আমি কি আমল করার মতো উত্তর খুঁজছিলাম, নাকি আমল এড়ানোর রাস্তা?",
+      "এমন কোনো নিদর্শন বা প্রমাণ কি আছে, যাকে আমি চুপচাপ আমার আনুগত্যের শর্ত বানিয়ে রেখেছি, আর শুরু করার আগে এখনো তার অপেক্ষায় বসে আছি?",
+      "যা ঘটেইনি এমন সব কাল্পনিক অবস্থা নিয়ে প্রশ্ন খুঁজে বেড়িয়ে কি আমি নিজের আর অন্যের জন্য দ্বীনকে তার দেওয়া রূপের চেয়ে ভারী করে তুলি?",
+      "কেউ যখন ঈমান নিয়ে আন্তরিক কোনো প্রশ্ন নিয়ে আসে, আমি কি তাতে আক্রমণ শুনি, নাকি ধৈর্য ধরে জবাব দিই?",
+      "রোজ রোজ করা কোন ছোট ছোট বিনিময় আমাকে টেরও পেতে না দিয়ে পথের মাঝখান থেকে সরিয়ে দিতে পারে?"
+    ],
+    "lessonEn": "Ask about your religion in order to learn and act, not to set conditions or to catch someone out; a question meant to obstruct can lead a person off the road.",
+    "lessonBn": "দ্বীন নিয়ে প্রশ্ন করুন জানার আর আমল করার জন্য, শর্ত জুড়ে দিতে বা কাউকে ফাঁদে ফেলতে নয়। বাধা দেওয়ার উদ্দেশ্যে করা প্রশ্ন মানুষকে পথ থেকেই সরিয়ে দিতে পারে।"
   }
 };
 
