@@ -43101,6 +43101,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Begin with praise for what Allah gave without being asked, and let nothing stand level with Him in your fear, your hope or your thanks.",
     "lessonBn": "না চাইতেই আল্লাহ যা দিয়েছেন তার জন্য প্রশংসা দিয়ে শুরু করুন, আর ভয়, আশা বা শুকরিয়ায় কাউকে তাঁর সমান হতে দেবেন না।"
+  },
+  "6:12": {
+    "reflectionEn": "A question is put, and before anyone else can speak, the answer is given: everything in the heavens and the earth belongs to Allah. The listeners did not dispute it. What follows is the surprise. The Owner of everything, who could call any debt in at once, tells us He has written mercy upon Himself. Then comes an oath: He will gather all of us to a Day about which there is no doubt. Mercy and the gathering sit in one verse, and the delay before that Day can be read as part of the mercy. The verse ends with those who lost themselves and do not believe. The door was written open. Am I using the time it gives me, or spending it?",
+    "reflectionBn": "একটা প্রশ্ন করা হলো, আর অন্য কেউ মুখ খোলার আগেই উত্তরটাও দেওয়া হলো: আসমান ও জমিনে যা কিছু আছে, সবই আল্লাহর। শ্রোতারাও এ কথা অস্বীকার করত না। চমকটা আসে এরপর। যিনি সবকিছুর মালিক, যিনি চাইলে যেকোনো পাওনা এই মুহূর্তে আদায় করতে পারেন, তিনি জানাচ্ছেন, রহমতকে তিনি নিজের উপর লিখে নিয়েছেন। তারপর একটা কসম: সন্দেহহীন এক দিনে তিনি আমাদের সবাইকে একত্র করবেনই। রহমত আর সেই একত্র করা এক আয়াতেই পাশাপাশি। সেই দিনের আগের অবকাশটুকুকেও তাই রহমতেরই অংশ হিসেবে পড়া যায়। আয়াত শেষ হয় তাদের কথায়, যারা নিজেদের হারিয়েছে, আর তারা ঈমান আনে না। দরজা খোলা রাখার কথা লেখা হয়ে গেছে। এ অবকাশ আমি কি কাজে লাগাচ্ছি, নাকি শুধু খরচ করে ফেলছি?",
+    "pointsEn": [
+      "If I already accept that everything I have belongs to Allah, which part of my life still behaves as if it were mine alone?",
+      "When I picture Allah, does mercy come to mind first, or do I picture Him mainly as waiting to punish?",
+      "What have I put off turning back from because I assumed the time would always be there?",
+      "Do I treat the delay before consequences as approval, or as room I was given to change?",
+      "Who has been patient with me lately, and have I shown anyone the same patience?"
+    ],
+    "pointsBn": [
+      "আমার যা কিছু আছে সবই আল্লাহর, এ কথা যদি মেনেই থাকি, তবে জীবনের কোন অংশটা এখনো এমনভাবে চলে যেন ওটা শুধু আমার?",
+      "আল্লাহর কথা ভাবলে আগে কি তাঁর রহমত মনে আসে, নাকি তাঁকে মূলত শাস্তির অপেক্ষায় থাকা কেউ হিসেবে কল্পনা করি?",
+      "কোন গুনাহ থেকে ফেরা আমি পিছিয়ে রেখেছি, এই ভেবে যে সময় তো সবসময় থাকবেই?",
+      "পরিণতি আসতে দেরি হলে আমি কি সেটাকে সম্মতি ধরে নিই, নাকি বদলানোর জন্য পাওয়া সুযোগ হিসেবে দেখি?",
+      "ইদানীং কে আমার প্রতি ধৈর্য দেখিয়েছে? আমি কি কারও প্রতি তেমন ধৈর্য দেখিয়েছি?"
+    ],
+    "lessonEn": "The Owner of everything has written mercy upon Himself and still will gather everyone to a certain Day, so use the respite to turn back, not to drift.",
+    "lessonBn": "সবকিছুর মালিক নিজের উপর রহমত লিখে নিয়েছেন, আবার সবাইকে নিশ্চিত এক দিনে একত্রও করবেন। তাই এ অবকাশ ফিরে আসার কাজে লাগান, গা ভাসিয়ে দেওয়ার কাজে নয়।"
   }
 };
 

@@ -1011,6 +1011,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked, Then Answered at Once",
+          "bn": "প্রশ্ন করেই নিজে উত্তর"
+        },
+        "p": [
+          {
+            "en": "Qul li-man ma fi s-samawati wa-l-ard, qul lillah: say, to whom belongs what is in the heavens and the earth? Say, to Allah. The verse follows straight on from 6:11, where the listeners were told to travel the land and look at the end of the deniers. Al-Qurtubi calls this verse a further argument against them. At-Tabari reads the question as being about ownership, and the answer as naming Him who has subdued everything by His dominion, not the idols, which can neither bring benefit to themselves nor ward off harm.",
+            "bn": "কুল লিমান মা ফিস সামাওয়াতি ওয়াল আরদ, কুল লিল্লাহ: বলুন, আসমান ও জমিনে যা আছে তা কার? বলুন, আল্লাহর। আয়াতটি আসে ৬:১১-এর ঠিক পরে, যেখানে শ্রোতাদের বলা হয়েছিল জমিনে ঘুরে দেখতে, অস্বীকারকারীদের পরিণাম কী হয়েছিল। কুরতুবী এ আয়াতকে তাদের বিরুদ্ধে আরেকটি যুক্তি বলেছেন। তাবারীর ব্যাখ্যায় প্রশ্নটা মালিকানা নিয়ে। আর উত্তরে নাম আসে সেই সত্তার, যিনি নিজের রাজত্ব আর ক্ষমতায় সবকিছুকে বশে রেখেছেন। মূর্তিগুলোর নাম আসে না, কারণ তারা নিজেদের কোনো উপকারও করতে পারে না, নিজেদের থেকে ক্ষতিও ঠেকাতে পারে না।"
+          },
+          {
+            "en": "The unusual thing is that the questioner gives the answer. Ma'arif al-Qur'an explains why: the idolaters of Makkah, for all their shirk, did not deny that Allah owned the heavens and the earth, so the answer was a fact they already accepted. The Muyassar says the same in a phrase, to Allah, as you acknowledge and know, and draws the conclusion: so worship Him alone. As-Sa'di turns it into a question back to them. Since they admit that Allah alone owns and governs, should they not also admit that worship is owed to Him alone?",
+            "bn": "অবাক করার মতো ব্যাপার হলো, যিনি প্রশ্ন করছেন উত্তরটাও তিনিই দিচ্ছেন। মাআরিফুল কুরআন কারণ বলে দেয়। মক্কার মুশরিকরা শিরকে জড়িত থাকলেও আসমান-জমিনের মালিক যে আল্লাহ, তা অস্বীকার করত না। উত্তরটা তাই তাদের কাছে আগে থেকেই স্বীকৃত সত্য। মুয়াসসার একই কথা বলে ছোট্ট এক বাক্যে: আল্লাহর, যেমনটা তোমরা স্বীকার করো ও জানো। তারপর টেনে আনে ফলাফল: অতএব একমাত্র তাঁরই ইবাদত করো। সা'দী বিষয়টা তাদের দিকেই প্রশ্ন করে ফিরিয়ে দেন। আল্লাহই একমাত্র মালিক ও পরিচালক, এ কথা যখন তারা মানে, তখন ইবাদতও যে একমাত্র তাঁরই প্রাপ্য, সেটা কেন মানবে না?"
+          },
+          {
+            "en": "Al-Baghawi pictures the exchange as it would happen: if they answer you, well and good; if not, you say it. He gives the reason the answer is commanded right after the question: so that it strikes deeper and stands firmer as proof. Al-Qurtubi takes the next step. Once it is established that everything belongs to Him and that He created all of it, whether by their own admission or because the proof stands against them, then Allah is able to punish them at once and to raise them after death.",
+            "bn": "বাগাভী কথোপকথনটা যেভাবে ঘটত সেভাবেই দেখান: তারা উত্তর দিলে তো ভালো, না দিলে আপনিই বলে দিন। প্রশ্নের ঠিক পরেই উত্তর দেওয়ার আদেশ কেন, তারও কারণ দেন তিনি: এতে কথাটা মনে আরও গভীরে পৌঁছায়, প্রমাণ হিসেবেও আরও মজবুত হয়। কুরতুবী এক ধাপ এগিয়ে যান। সবকিছু যে তাঁর, সবকিছুর স্রষ্টা যে তিনি, এটা যখন প্রতিষ্ঠিত হলো, তাদের নিজেদের স্বীকারোক্তিতে হোক বা তাদের বিরুদ্ধে দাঁড়ানো প্রমাণে, তখন আল্লাহ চাইলে এখনই তাদের শাস্তি দিতে পারেন, মৃত্যুর পর আবার জীবিতও করতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Written Instead",
+          "bn": "শাস্তির জায়গায় রহমত"
+        },
+        "p": [
+          {
+            "en": "Kataba 'ala nafsihi r-rahmah: He has written mercy upon Himself. At-Tabari and al-Baghawi both gloss kataba as qada, He decreed. At-Tabari spells out what was decreed: that He is merciful to His servants, does not hasten punishment upon them, and accepts their turning back and their repentance. Al-Qurtubi reads it as a promise: He promised mercy out of His own grace and generosity, and that is why He gives respite. So He who could punish at once, as the first half established, has bound Himself to wait.",
+            "bn": "কাতাবা আলা নাফসিহির রাহমাহ: তিনি নিজের উপর রহমত লিখে নিয়েছেন। তাবারী ও বাগাভী দুজনেই কাতাবা-র অর্থ করেছেন কাদা, অর্থাৎ তিনি স্থির করেছেন। কী স্থির করেছেন, তাবারী খুলে বলেন: তিনি তাঁর বান্দাদের প্রতি দয়ালু, তাদের শাস্তি দিতে তাড়াহুড়া করেন না, আর তাদের ফিরে আসা ও তওবা কবুল করেন। কুরতুবী একে দেখেন প্রতিশ্রুতি হিসেবে। নিজের অনুগ্রহ ও উদারতা থেকে তিনি রহমতের ওয়াদা করেছেন, আর সে কারণেই অবকাশ দেন। আয়াতের প্রথম অংশে যিনি এখনই শাস্তি দিতে সক্ষম বলে প্রতিষ্ঠিত হলেন, তিনিই নিজেকে অপেক্ষার প্রতিশ্রুতিতে বেঁধে নিলেন।"
+          },
+          {
+            "en": "Who is this sentence for? At-Tabari, al-Baghawi and al-Qurtubi use nearly the same words: it is an appeal from Allah to those who have turned away from Him, to come towards Him. At-Tabari voices the appeal as Allah's own: these who set equals beside Me and deny your prophethood, O Muhammad, if they repent and turn back, I accept their repentance. The ones being invited are the deniers of the previous verse, the very people just told to look at the ruins of those before them.",
+            "bn": "এ বাক্য কাদের জন্য? তাবারী, বাগাভী আর কুরতুবী প্রায় একই ভাষায় বলেন: এটি আল্লাহর পক্ষ থেকে তাদের প্রতি কোমল আহ্বান, যারা তাঁর কাছ থেকে মুখ ফিরিয়ে নিয়েছে, যাতে তারা তাঁর দিকে এগিয়ে আসে। তাবারী আহ্বানটি আল্লাহর নিজের কথার আকারে তুলে ধরেন: হে মুহাম্মাদ, যারা আমার সমকক্ষ দাঁড় করায় আর আপনার নবুওয়াত অস্বীকার করে, তারা যদি তওবা করে ফিরে আসে, আমি তাদের তওবা কবুল করব। যাদের ডাকা হচ্ছে তারা আগের আয়াতের সেই অস্বীকারকারীরাই, একটু আগে যাদের বলা হয়েছিল পূর্ববর্তীদের ধ্বংসাবশেষ দেখে আসতে।"
+          },
+          {
+            "en": "Al-Qurtubi also pauses on the word nafs. Its mention here, he says, expresses His very being, the firmness of His promise, and that no intermediary stands in between. At-Tabari adds, in his own paraphrase and not as a quoted verse, that Allah has decreed in His creation that His mercy encompasses everything. The phrase returns later in this surah, in 6:54, addressed to believers who have come; here it is addressed to those who stayed away.",
+            "bn": "কুরতুবী নাফস শব্দটির কাছেও একটু থামেন। তাঁর মতে এখানে শব্দটির উল্লেখ বোঝায় তাঁর নিজ সত্তা, তাঁর ওয়াদার দৃঢ়তা, আর মাঝখানে কোনো মাধ্যম না থাকা। তাবারী নিজের ভাষায়, কোনো আয়াত উদ্ধৃত করে নয়, যোগ করেন যে আল্লাহ তাঁর সৃষ্টির ব্যাপারে স্থির করে রেখেছেন, তাঁর রহমত সবকিছুকে ঘিরে আছে। একই বাক্যাংশ এই সূরাতেই পরে আবার আসে, ৬:৫৪ আয়াতে। সেখানে সম্বোধন যারা এসে গেছে সেই মুমিনদের প্রতি, আর এখানে যারা দূরে রয়ে গেছে তাদের প্রতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Book Kept Above the Throne",
+          "bn": "আরশের উপরে রাখা লিপি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets a hadith beside the clause and says it is established in the two Sahihs, by way of al-A'mash from Abu Salih from Abu Hurayrah (RA). Al-Bukhari records it by that route (7404). The Prophet ﷺ said: \"When Allah created the creation, He wrote in His Book, and He wrote it upon Himself, and it is placed with Him on the Throne: Verily My mercy overcomes My anger.\" The phrase he wrote it upon Himself in the hadith answers the verse's own words, kataba 'ala nafsihi, almost exactly.",
+            "bn": "ইবন কাসীর এ অংশের পাশে একটি হাদীস রাখেন এবং বলেন, এটি দুই সহীহ গ্রন্থে প্রমাণিত, আ'মাশ থেকে আবূ সালিহ হয়ে আবূ হুরায়রা (রাঃ)-এর সূত্রে। বুখারী এই সূত্রেই হাদীসটি এনেছেন (৭৪০৪)। নবী ﷺ বলেছেন: \"আল্লাহ যখন সৃষ্টিজগৎ সৃষ্টি করলেন, তখন তাঁর কিতাবে লিখলেন, তিনি তা নিজের উপর লিখলেন, আর তা তাঁর কাছে আরশের উপর রাখা আছে: নিশ্চয়ই আমার রহমত আমার ক্রোধের উপর প্রবল থাকে।\" হাদীসের তিনি তা নিজের উপর লিখলেন কথাটি আয়াতের নিজের শব্দ কাতাবা আলা নাফসিহি-র প্রায় হুবহু প্রতিধ্বনি।"
+          },
+          {
+            "en": "The commentators carry the report with three verbs. Al-Qurtubi and Ma'arif al-Qur'an cite Sahih Muslim with taghlibu, it overcomes, which Ma'arif renders as My mercy shall remain dominant over My wrath. At-Tabari brings it through al-A'mash and through Hammam ibn Munabbih with sabaqat, it has gone ahead of. Al-Baghawi brings Hammam's route with ghalabat, it has overcome, and notes that al-A'raj's route from Abu Hurayrah has sabaqat. Al-Qurtubi joins both ideas in a single gloss: it goes ahead of My anger and exceeds it.",
+            "bn": "তাফসীরকারেরা বর্ণনাটি এনেছেন তিনটি ভিন্ন ক্রিয়াপদে। কুরতুবী ও মাআরিফুল কুরআন সহীহ মুসলিম থেকে উদ্ধৃত করেন তাগলিবু শব্দে, অর্থাৎ প্রবল থাকে। মাআরিফ এর অর্থ করে: আমার রহমত আমার ক্রোধের উপর সবসময় প্রবল থাকবে। তাবারী আ'মাশ ও হাম্মাম ইবন মুনাব্বিহের সূত্রে আনেন সাবাকাত শব্দে, অর্থাৎ আগে চলে গেছে। বাগাভী হাম্মামের সূত্রে আনেন গালাবাত, অর্থাৎ প্রবল হয়েছে। সঙ্গে উল্লেখ করেন, আবূ হুরায়রা থেকে আ'রাজের সূত্রে আছে সাবাকাত। কুরতুবী দুটো ভাবকে এক ব্যাখ্যায় মিলিয়ে দেন: রহমত ক্রোধের আগে চলে, আর তাকে ছাড়িয়েও যায়।"
+          },
+          {
+            "en": "Al-Qurtubi also asks what the writing means. When Allah made His decree manifest, he says, He made manifest a book, in the Preserved Tablet or wherever He willed, whose content is a true report and a truthful promise: My mercy overcomes My anger. Read with the verse, the hadith says what kind of writing this is. It is not a passing mood but a standing record, set down when the creation itself was made, and set down in mercy's favour.",
+            "bn": "লেখার অর্থ কী, কুরতুবী সে প্রশ্নও তোলেন। তিনি বলেন, আল্লাহ যখন তাঁর ফয়সালা প্রকাশ করলেন, তখন একটি কিতাব প্রকাশ করলেন, লাওহে মাহফূজে কিংবা তিনি যেখানে চেয়েছেন সেখানে। তার বিষয়বস্তু এক সত্য সংবাদ ও এক সত্য ওয়াদা: আমার রহমত আমার ক্রোধের উপর প্রবল। আয়াতের সঙ্গে মিলিয়ে পড়লে হাদীসটি বলে দেয় এ লেখা কেমন। এটা ক্ষণিকের কোনো মেজাজ নয়, স্থায়ী এক দলিল। সৃষ্টিজগৎ যখন বানানো হলো, তখনই তা লেখা হয়েছে, আর লেখা হয়েছে রহমতের পক্ষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mother Among the Captives",
+          "bn": "বন্দিনীদের মাঝে এক মা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi brings two more reports with his own chains. In the first, from 'Ata' ibn Abi Rabah from Abu Hurayrah (RA), Allah has one mercy shared among jinn, humans, animals and creeping things, by which they feel for one another, and He has kept back ninety-nine mercies for His servants on the Day of Resurrection. Sahih Muslim records a narration in that wording (2752) among its versions of the hundred mercies. The second report reaches al-Baghawi through al-Bukhari himself, and al-Bukhari's own wording is quoted below.",
+            "bn": "বাগাভী নিজের সনদে আরও দুটি বর্ণনা আনেন। প্রথমটি আতা ইবন আবী রাবাহ থেকে আবূ হুরায়রা (রাঃ)-এর সূত্রে। তাতে আছে, আল্লাহর একটি রহমত জিন, মানুষ, পশু আর কীটপতঙ্গের মাঝে ভাগ করা, যার জোরে তারা একে অন্যের প্রতি মমতা দেখায়। আর নিরানব্বইটি রহমত তিনি কিয়ামতের দিন তাঁর বান্দাদের জন্য রেখে দিয়েছেন। সহীহ মুসলিমে শত রহমতের বর্ণনাগুলোর মধ্যে এই শব্দে একটি বর্ণনা আছে (২৭৫২)। দ্বিতীয় বর্ণনাটি বাগাভীর কাছে পৌঁছেছে খোদ বুখারীর মাধ্যমে, আর নিচে বুখারীর নিজের শব্দই উদ্ধৃত হলো।"
+          },
+          {
+            "en": "'Umar ibn al-Khattab (RA) said: Captives were brought to the Prophet ﷺ, and a woman among them was pressing milk from her breasts to give drink; whenever she found a child among the captives, she took it, pressed it to her belly and nursed it. The Prophet ﷺ said to us: \"Do you think that this woman would throw her child into the fire?\" We said: \"No, not if she is able not to throw it.\" He said: \"Allah is more merciful to His servants than this woman is to her child\" (al-Bukhari 5999).",
+            "bn": "উমর ইবনুল খাত্তাব (রাঃ) বলেন: নবী ﷺ-এর কাছে কিছু বন্দি আনা হলো। তাদের মধ্যে এক মহিলা স্তন থেকে দুধ বের করছিল পান করানোর জন্য। বন্দিদের মাঝে কোনো শিশু পেলেই সে তাকে তুলে নিয়ে পেটের সঙ্গে চেপে ধরে দুধ খাওয়াত। নবী ﷺ আমাদের বললেন: \"তোমাদের কী মনে হয়, এই মহিলা কি তার সন্তানকে আগুনে ফেলে দিতে পারে?\" আমরা বললাম: \"না, যতক্ষণ না ফেলার সামর্থ্য তার আছে।\" তিনি বললেন: \"এই মহিলা তার সন্তানের প্রতি যতটা দয়ালু, আল্লাহ তাঁর বান্দাদের প্রতি এর চেয়েও বেশি দয়ালু\" (বুখারী ৫৯৯৯)।"
+          },
+          {
+            "en": "At-Tabari also relays reports from Companions and Successors, not clearly raised to the Prophet ﷺ, about a hundred mercies, among them Salman's saying that this is found in the Torah, and a report from 'Ikrimah about a book brought out from beneath the Throne after the judgement. Ibn Kathir relays from Ibn Mardawayh a report about the gathering, which he himself calls gharib. Nothing in this article rests on them.",
+            "bn": "তাবারী সাহাবী ও তাবেঈদের থেকে আরও কিছু বর্ণনা আনেন, যেগুলো নবী ﷺ পর্যন্ত স্পষ্টভাবে পৌঁছায় না। সেগুলো শত রহমত নিয়ে। তার মধ্যে আছে সালমানের কথা যে এটি তাওরাতে পাওয়া যায়, আর ইকরিমা থেকে এক বর্ণনা, ফয়সালার পর আরশের নিচ থেকে একটি লিপি বের করা নিয়ে। ইবন কাসীর ইবন মারদুওয়াইহ থেকে হাশরের সমাবেশ নিয়ে একটি বর্ণনা আনেন, যাকে তিনি নিজেই গরীব বলেছেন। এ লেখার কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sworn by the Most Truthful",
+          "bn": "সর্বাধিক সত্যবাদীর কসম"
+        },
+        "p": [
+          {
+            "en": "La-yajma'annakum ila yawmi l-qiyamah: He will surely gather you to the Day of Resurrection. Ibn Kathir, al-Qurtubi and al-Baghawi all read the opening lam as the lam of an oath, with the doubled nun adding emphasis; al-Baghawi spells it out as by Allah, He will surely gather you. Ibn Kathir says Allah swore by His own noble Self that He would gather His servants. As-Sa'di calls it an oath from the most truthful of all who speak, backed by proofs and evidence that make it certain.",
+            "bn": "লাইয়াজমাআন্নাকুম ইলা ইয়াওমিল কিয়ামাহ: তিনি অবশ্যই তোমাদের কিয়ামতের দিনে একত্র করবেন। ইবন কাসীর, কুরতুবী ও বাগাভী তিনজনেই শুরুর লামকে কসমের লাম বলেছেন, আর দ্বিত্ব নূনটি দিচ্ছে বাড়তি জোর। বাগাভী তা খুলে বলেন এভাবে: আল্লাহর কসম, তিনি তোমাদের অবশ্যই একত্র করবেন। ইবন কাসীর বলেন, আল্লাহ তাঁর নিজের মহান সত্তার কসম খেয়েছেন যে তিনি তাঁর বান্দাদের একত্র করবেন। সা'দী একে বলেছেন সব বক্তার মধ্যে সবচেয়ে সত্যবাদীর কসম, যার পেছনে আছে এমন সব যুক্তি ও প্রমাণ, যা একে করে তোলে নিশ্চিত সত্য।"
+          },
+          {
+            "en": "La rayba fihi: there is no doubt about it. At-Tabari reads it as no doubt that Allah will gather you and then give every doer among you the reward of what he did, good or bad. Ibn Kathir adds who the doubt belongs to: His believing servants have none, while those who deny and reject keep wavering in theirs. As-Sa'di says of the wrongdoers that they denied Allah's power to raise His creatures, and so grew bold in disobedience.",
+            "bn": "লা রাইবা ফীহ: এতে কোনো সন্দেহ নেই। তাবারীর ব্যাখ্যায়, আল্লাহ যে তোমাদের একত্র করবেন, তারপর তোমাদের প্রত্যেক আমলকারীকে তার ভালো বা মন্দ আমলের প্রতিদান দেবেন, এতে কোনো সন্দেহ নেই। ইবন কাসীর যোগ করেন, সন্দেহটা কার। তাঁর মুমিন বান্দাদের কোনো সন্দেহ নেই। আর যারা অস্বীকার করে ও মিথ্যা বলে উড়িয়ে দেয়, তারাই নিজেদের সন্দেহে দোল খেতে থাকে। সা'দী জালিমদের সম্পর্কে বলেন, সৃষ্টিকে আবার জীবিত করার আল্লাহর ক্ষমতা তারা অস্বীকার করেছে, ফলে নাফরমানিতে দুঃসাহসী হয়ে উঠেছে।"
+          },
+          {
+            "en": "The small word ila, to, carries two readings. Al-Baghawi and al-Qurtubi both give it the sense of fi, in: He will gather you on the Day of Resurrection. Both also report a second view: He will go on gathering you in your graves until the Day of Resurrection, the very Day that the deniers rejected. Ma'arif al-Qur'an, following al-Qurtubi, sets the two side by side: either everyone from first to last gathered on that Day, or people kept gathered in their resting places until it comes and they are raised.",
+            "bn": "ইলা, অর্থাৎ দিকে, এই ছোট্ট শব্দটির দুটি পাঠ আছে। বাগাভী ও কুরতুবী দুজনেই একে ফী, অর্থাৎ মধ্যে, অর্থে নিয়েছেন: তিনি তোমাদের কিয়ামতের দিনে একত্র করবেন। দুজনেই দ্বিতীয় একটি মতও উল্লেখ করেন: তিনি তোমাদের কবরে একত্র করতে থাকবেন কিয়ামতের দিন পর্যন্ত, যে দিনটিকে অস্বীকারকারীরা মানেনি। মাআরিফুল কুরআন কুরতুবীকে অনুসরণ করে দুটো পাশাপাশি রাখে। হয় প্রথম থেকে শেষ পর্যন্ত সবাইকে সেই দিনে একত্র করা হবে, নয়তো মানুষকে তাদের বিশ্রামস্থলে জমা রাখা হবে, যতক্ষণ না সেই দিন আসে আর তাদের উঠানো হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the First Sentence Stops",
+          "bn": "প্রথম বাক্য কোথায় থামে"
+        },
+        "p": [
+          {
+            "en": "Where does the sentence about mercy stop? At-Tabari reports a Kufan grammarian allowing either a stop at ar-rahmah or la-yajma'annakum as the object of kataba. He prefers the stop, with a new statement following: Allah will gather you who set equals beside Him to take retribution for your disbelief, since kataba already has ar-rahmah as its object and gathering is no description of mercy. Al-Qurtubi reports al-Farra' and others allowing the stop, yet reading the next clause as explaining the mercy, and az-Zajjaj making it the object of kataba: the mercy is respite until that Day.",
+            "bn": "রহমতের বাক্যটি কোথায় শেষ? তাবারী কূফার এক ব্যাকরণবিদের মত উল্লেখ করেন, যিনি দুটোই বৈধ বলেছেন: আর-রাহমাহ-তে থামা, অথবা লাইয়াজমাআন্নাকুমকে কাতাবা-র কর্ম ধরা। তাবারী নিজে থামাকেই বেছে নেন। তাঁর মতে এরপরেরটা নতুন বাক্য: হে আল্লাহর সমকক্ষ দাঁড় করানো লোকেরা, তোমাদের কুফরির প্রতিশোধ নিতে আল্লাহ তোমাদের একত্র করবেন। কারণ কাতাবা ইতিমধ্যে আর-রাহমাহকে কর্ম হিসেবে নিয়েছে, আর একত্র করা রহমতের কোনো বিবরণ নয়। কুরতুবী জানান, ফাররা ও অন্যরাও থামা বৈধ বলেন, তবে পরের অংশকে রহমতের ব্যাখ্যা ধরেন। আর যাজ্জাজ একে কাতাবা-র কর্ম বানান। তাঁদের মতে রহমত মানে সেই দিন পর্যন্ত অবকাশ।"
+          },
+          {
+            "en": "These readings do not cancel each other out; each brings out something the verse holds. On at-Tabari's reading, the appeal comes first and the warning follows straight after, both addressed to the same people. On the reading al-Qurtubi relays from al-Farra' and az-Zajjaj, the delay before the gathering is itself the mercy that was written. Either way, mercy and the Day are not set against each other in this verse. They are spoken in one breath, to people who still have time.",
+            "bn": "এ ব্যাখ্যাগুলো একটা আরেকটাকে বাতিল করে না। প্রতিটি আয়াতের ভেতরের কিছু একটা সামনে আনে। তাবারীর ব্যাখ্যায় আগে আসে আহ্বান, ঠিক পরেই সতর্কবাণী, আর দুটোই একই মানুষদের উদ্দেশে। কুরতুবী ফাররা ও যাজ্জাজ থেকে যে ব্যাখ্যা আনেন, তাতে একত্র হওয়ার আগের অবকাশটাই সেই লিখে রাখা রহমত। যেভাবেই পড়া হোক, এ আয়াতে রহমত আর সেই দিন একে অন্যের প্রতিপক্ষ নয়। দুটো কথা বলা হয়েছে এক নিঃশ্বাসে, এমন মানুষদের উদ্দেশে, যাদের হাতে এখনো সময় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Short-Changed in the Bargain",
+          "bn": "নিজের সঙ্গেই ঠকে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Alladhina khasiru anfusahum fa-hum la yu'minun: those who have lost themselves, they do not believe. Al-Baghawi glosses khasiru as ghubinu, they were cheated. At-Tabari says the root of khasar is ghubn, as when a man is cheated in a sale. They ruined themselves and short-changed their own souls by claiming an equal for Allah, and so wrecked them by earning His displeasure and painful punishment in the Return. Because of that ruin, he says, they do not affirm His oneness, believe His promise and threat, or accept the prophethood of Muhammad ﷺ. The Muyassar names the same three.",
+            "bn": "আল্লাযীনা খাসিরূ আনফুসাহুম ফাহুম লা ইউ'মিনূন: যারা নিজেদের হারিয়েছে, তারা ঈমান আনে না। বাগাভী খাসিরূ-র অর্থ করেন গুবিনূ, অর্থাৎ তারা ঠকেছে। তাবারী বলেন, খাসার শব্দের মূল অর্থ গুবন, যেমন কেউ বেচাকেনায় ঠকে যায়। আল্লাহর সমকক্ষ দাবি করে তারা নিজেদের ধ্বংস করেছে, নিজেদের প্রাপ্য থেকে নিজেদেরই বঞ্চিত করেছে। আখিরাতে আল্লাহর অসন্তোষ আর যন্ত্রণাদায়ক শাস্তি নিজেদের উপর অবধারিত করে নিজেদের সর্বনাশ ডেকে এনেছে। তাবারী বলেন, এই সর্বনাশের কারণেই তারা আল্লাহর একত্ব মানে না, তাঁর ওয়াদা ও হুঁশিয়ারি বিশ্বাস করে না, মুহাম্মাদ ﷺ-এর নবুওয়াত স্বীকার করে না। মুয়াসসারও ঠিক এই তিনটির কথাই বলে।"
+          },
+          {
+            "en": "Ibn Kathir places the loss on the Day of Resurrection: they do not believe in the Return, and so do not fear the evil of that Day. As-Sa'di says they lost both their world and their Hereafter. The grammar of the phrase is also disputed. Al-Qurtubi relays az-Zajjaj, who reads it as a new sentence, subject and predicate, and calls this the best view; al-Akhfash allowed it to stand in apposition to the you of la-yajma'annakum, which al-Mubarrad rejected as an error. At-Tabari, for his part, takes it as explaining that you.",
+            "bn": "ইবন কাসীর এই ক্ষতিকে রাখেন কিয়ামতের দিনে: তারা পুনরুত্থানে বিশ্বাস করে না, তাই সেই দিনের অনিষ্টকেও ভয় করে না। সা'দী বলেন, তারা দুনিয়া ও আখিরাত দুটোই হারিয়েছে। বাক্যাংশটির ব্যাকরণ নিয়েও মতভেদ আছে। কুরতুবী যাজ্জাজের মত আনেন, যিনি একে উদ্দেশ্য ও বিধেয় মিলিয়ে নতুন বাক্য ধরেন, আর কুরতুবী একেই সবচেয়ে ভালো মত বলেছেন। আখফাশ একে লাইয়াজমাআন্নাকুম-এর তোমাদের শব্দটির বদল হিসেবে পড়ার সুযোগ রেখেছিলেন, যাকে মুবাররাদ ভুল বলে প্রত্যাখ্যান করেন। তাবারী অবশ্য একে ওই তোমাদের-এরই ব্যাখ্যা হিসেবে নেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, following al-Qurtubi, draws the line back to the start of the verse: the deniers' deprivation of the mercy just mentioned came from their own deeds, because they did not take the way that brings mercy, which is faith. The same sentence closes 6:20. It describes what the text describes: people who refused to believe in the Day that is coming. It names no living person, and it licenses nothing against any person or community today. Its work is to show the reader where the open door was left unused.",
+            "bn": "মাআরিফুল কুরআন কুরতুবীকে অনুসরণ করে কথাটিকে আয়াতের শুরুর সঙ্গে জুড়ে দেয়। একটু আগে যে রহমতের কথা এল, অস্বীকারকারীরা তা থেকে বঞ্চিত হয়েছে নিজেদের আমলের কারণেই। রহমত পাওয়ার যে পথ, সেই ঈমানের পথ তারা ধরেনি। ৬:২০ আয়াতও শেষ হয় এই একই বাক্যে। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: এমন লোকদের কথা, যারা আসন্ন দিনটিতে ঈমান আনতে অস্বীকার করেছিল। এতে কোনো জীবিত মানুষের নাম নেই, আর আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। এর কাজ পাঠককে দেখানো, খোলা দরজাটা কোথায় অব্যবহৃত পড়ে ছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "6:15": {
     "sections": [
       {
