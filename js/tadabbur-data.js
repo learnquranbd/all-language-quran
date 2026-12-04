@@ -40009,6 +40009,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Being released on that Day is a mercy from Allah, not a purchase. Pay what you owe to Him and to people, and rely on His grace, not on your record.",
     "lessonBn": "সেদিন ছাড়া পাওয়া আল্লাহর রহমত, কেনা জিনিস নয়। তাঁর হক আর মানুষের হক আদায় করুন, আর ভরসা রাখুন নিজের আমলনামায় নয়, তাঁর অনুগ্রহে।"
+  },
+  "75:4": {
+    "reflectionEn": "Open your hand, then close it. The verse before this one reports a doubt: does man think We will not gather his bones? The answer opens with one word, yes, and then goes further than the doubt asked. Not only the bones, but the fingertips, the smallest and most finely made part of him. One way of reading it looks back: the One who could have left your hand a solid hoof gave you fingers that grip, write and sew. Another looks ahead: the One who sets these tiny bones in order at the raising will not struggle with the large ones. Either way, the evidence sits at the end of my own arm. What have I been doing with it?",
+    "reflectionBn": "হাতটা একবার মেলুন, তারপর মুঠো করুন। আগের আয়াতে একটা সন্দেহের কথা আছে: মানুষ কি ভাবে, আমি তার হাড়গুলো জোড়া লাগাতে পারব না? জবাবের শুরু একটিমাত্র শব্দে, হ্যাঁ, অবশ্যই। তারপর জবাবটা সন্দেহের চেয়েও এক ধাপ এগিয়ে যায়। শুধু হাড় নয়, আঙুলের ডগা পর্যন্ত, মানুষের শরীরের সবচেয়ে ছোট আর সবচেয়ে সূক্ষ্মভাবে গড়া অংশ। এক রকম পাঠ পেছনে তাকায়: যিনি চাইলে আপনার হাতকে খুরের মতো এক টুকরো বানিয়ে রাখতে পারতেন, তিনিই দিয়েছেন আঙুল, যা দিয়ে ধরা যায়, লেখা যায়, সেলাই করা যায়। আরেক রকম পাঠ সামনে তাকায়: পুনরুত্থানের দিন যিনি এই ছোট ছোট হাড় ঠিকঠাক বসিয়ে দেবেন, বড় হাড় নিয়ে তাঁর কোনো কষ্ট হবে না। যেভাবেই পড়ি, প্রমাণটা আমার নিজের বাহুর মাথায় লেগে আছে। এ হাত দিয়ে আমি কী করে চলেছি?",
+    "pointsEn": [
+      "When did I last look at my own hands and think of the One who shaped them, rather than of what I wanted them to do next?",
+      "Which doubt about the Hereafter do I carry quietly, without ever setting it beside what I can already see in my own body?",
+      "What did my hands take, write or touch this week that I would not want gathered and shown back to me?",
+      "If I believe even the smallest bone will be restored, why do I still act as if small deeds will be lost?",
+      "Whose work, done by hand for my sake, have I taken for granted the way I take my own fingers for granted?"
+    ],
+    "pointsBn": [
+      "শেষ কবে নিজের হাতের দিকে তাকিয়ে ভেবেছি কে এটা গড়েছেন? নাকি সব সময় শুধু ভেবেছি, এরপর হাত দিয়ে কী করব?",
+      "আখিরাত নিয়ে কোন সন্দেহটা আমি চুপচাপ বয়ে বেড়াই, অথচ নিজের শরীরে যা দেখতে পাই তার পাশে কখনো রেখে যাচাই করিনি?",
+      "এ সপ্তাহে আমার হাত কী নিয়েছে, কী লিখেছে, কী ছুঁয়েছে, যা জড়ো করে আমাকে আবার দেখানো হোক তা আমি চাই না?",
+      "সবচেয়ে ছোট হাড়টাও ফিরিয়ে আনা হবে, এ কথা যদি বিশ্বাস করি, তবে ছোট আমলগুলো হারিয়ে যাবে ভেবে কেন চলি?",
+      "আমার জন্য অন্যের হাতে করা কোন কাজকে আমি নিজের আঙুলের মতোই এমনি এমনি পাওয়া জিনিস ধরে নিয়েছি?"
+    ],
+    "lessonEn": "The One who shaped your fingertips can restore them. Use the hands you were given for what you will be glad to see gathered with you on that Day.",
+    "lessonBn": "যিনি আপনার আঙুলের ডগা গড়েছেন, তিনি তা আবার গড়ে দিতে পারেন। যে হাত পেয়েছেন, তা এমন কাজে লাগান, যা সেদিন আপনার সঙ্গে জড়ো হতে দেখে আপনি খুশি হবেন।"
   }
 };
 

@@ -155,6 +155,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "75:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Word Against a Doubt",
+          "bn": "এক শব্দে সন্দেহের জবাব"
+        },
+        "p": [
+          {
+            "en": "Bala qadirina 'ala an nusawwiya bananahu: yes, able to set right even his fingertips. Six Arabic words, and the first is a reply. The verse before, 75:3, asks whether man reckons that We will not gather his bones, and the question carries a negative inside it. Bala answers such a question by overturning its negative: not 'yes, that is so', but 'yes, We will'. Al-Muyassar spells the reply out: yes, We will gather them, able to make his fingers or fingertips, after gathering and composing them, a well-formed creation as they were before death.",
+            "bn": "বালা কাদিরীনা আলা আন নুসাওয়িয়া বানানাহু: হ্যাঁ, আমি তার আঙুলের ডগা পর্যন্ত ঠিকঠাক গড়ে দিতে সক্ষম। আরবিতে ছয়টি শব্দ, আর প্রথম শব্দটিই একটা জবাব। আগের আয়াত, ৭৫:৩, প্রশ্ন তোলে: মানুষ কি ভাবে, আমি তার হাড়গুলো জোড়া লাগাতে পারব না? প্রশ্নটার ভেতরেই একটা 'না' লুকিয়ে আছে। বালা শব্দ এমন প্রশ্নের জবাব দেয় সেই 'না'-কে উল্টে দিয়ে। মানে 'হ্যাঁ, কথাটা ঠিক' নয়, বরং 'হ্যাঁ, অবশ্যই জোড়া লাগাব'। মুয়াসসার জবাবটা খুলে বলে: হ্যাঁ, আমি সেগুলো জড়ো করব। হাড় জড়ো করে গেঁথে দেওয়ার পর তার আঙুল বা আঙুলের ডগাকেও আমি মৃত্যুর আগের মতো সুগঠিত করে দিতে সক্ষম।"
+          },
+          {
+            "en": "Al-Qurtubi marks bala as a good place to pause: the reciter stops on the yes, then begins again with qadirina. The pause lets the single word stand on its own as the whole answer before the verse says what lies beyond it. And the answer reaches past what was asked. The doubter spoke of bones, the heavy frame that lies in the grave; the reply names banan, the fingertips. Who the doubter is, and what he goes on to say in 75:5 and 75:6, belongs to those verses. This one keeps to the reply.",
+            "bn": "কুরতুবী বলেন, বালা শব্দে থামা ভালো। পাঠক 'হ্যাঁ'-তে থেমে আবার কাদিরীনা থেকে শুরু করবেন। এই বিরতিতে একটিমাত্র শব্দ পুরো জবাব হয়ে দাঁড়িয়ে যায়, তার পরে আয়াত বলে এর চেয়েও বেশি কী। জবাবটা প্রশ্নকেও ছাড়িয়ে যায়। সন্দেহকারী কথা বলেছিল হাড় নিয়ে, কবরে পড়ে থাকা ভারী কাঠামো নিয়ে। জবাবে নাম এল বানানের, অর্থাৎ আঙুলের ডগার। সন্দেহকারী কে, আর ৭৫:৫ ও ৭৫:৬ আয়াতে সে আর কী বলে, সে আলোচনা ওই আয়াতগুলোর। এ আয়াত জবাবেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Able, With the Verb Unsaid",
+          "bn": "ক্রিয়া উহ্য, সক্ষমতা স্পষ্ট"
+        },
+        "p": [
+          {
+            "en": "Qadirina, able, stands in a form the grammarians had to account for, since no verb in the verse governs it outright. Al-Qurtubi sets out the views. Sibawayh takes it as describing the state of the subject of an implied verb: We gather them, being able. Al-Farra' takes it as going out from najma', We gather, in the verse before; al-Qurtubi also records from him a second option, let him reckon Us able. Others supply we were able, at the first creation, which, al-Qurtubi notes, the idolaters themselves conceded.",
+            "bn": "কাদিরীনা, অর্থাৎ সক্ষম। শব্দটি যে রূপে বসেছে, তার ব্যাখ্যা ব্যাকরণবিদদের দিতে হয়েছে, কারণ আয়াতে এমন কোনো ক্রিয়া সরাসরি নেই যা তাকে এ রূপ দেয়। কুরতুবী মতগুলো সাজিয়ে দেন। সীবাওয়াইহের মতে, এখানে একটি ক্রিয়া উহ্য: আমি সেগুলো জড়ো করব, সক্ষম অবস্থায়। ফাররার মতে, শব্দটি এসেছে আগের আয়াতের নাজমাআ, অর্থাৎ 'আমি জড়ো করব' থেকে বেরিয়ে। কুরতুবী তাঁর কাছ থেকে আরেকটি সম্ভাবনাও আনেন: সে বরং আমাকে সক্ষমই ধরে নিক। কেউ কেউ উহ্য ধরেছেন 'আমি সক্ষম ছিলাম', প্রথম সৃষ্টির সময়ে। কুরতুবী মনে করিয়ে দেন, মুশরিকরা নিজেরাই এ কথা মানত।"
+          },
+          {
+            "en": "At-Tabari gives the debate as three positions. Some said qadirina stands in place of We are able, a verb turned into a participle. A Kufan grammarian rejected that, arguing that a verb does not take this case simply by being changed into a participle, and read it as going out from najma'; at-Tabari reports the dispute over a line of al-Farazdaq that each side used. A Basran grammarian read it as resting on najma': rather, We gather them, able. At-Tabari calls this view the closer to correctness by the method of the Arabic scholars.",
+            "bn": "তাবারী বিতর্কটা তিনটি মতে ভাগ করে দেখান। কেউ কেউ বলেছেন, কাদিরীনা বসেছে 'আমি পারি' ক্রিয়ার জায়গায়, ক্রিয়াটি কর্তাবাচক বিশেষ্যে বদলে গেছে মাত্র। কূফার এক ব্যাকরণবিদ এ মত মানেননি। তাঁর যুক্তি, ক্রিয়াকে শুধু রূপ বদলে দিলেই সে এভাবে বসে না। তিনি পড়েছেন নাজমাআ থেকে বেরিয়ে আসা হিসেবে। এ নিয়ে ফারাযদাকের একটি পঙ্‌ক্তি ঘিরে যে তর্ক চলত, তাবারী তাও উল্লেখ করেন। বসরার এক ব্যাকরণবিদ পড়েছেন নাজমাআর উপর ভর করে: বরং আমি সেগুলো জড়ো করব, সক্ষম অবস্থায়। তাবারীর মতে, আরবি ভাষাবিদদের পদ্ধতিতে এই মতটিই সঠিকের বেশি কাছাকাছি।"
+          },
+          {
+            "en": "Al-Baghawi glosses qadirina as We are able, a future turned to the present, and cites al-Farra''s reading. Ibn Kathir calls it the apparent sense that qadirina describes the subject of najma': does man think We will not gather his bones? Yes, We will gather them, able to set his fingertips right. Nothing in the verse's meaning hangs on which grammarian prevails. Every view arrives at the same assurance: the gathering will happen, and the power behind it is not stretched by it.",
+            "bn": "বাগাভী কাদিরীনার অর্থ করেন 'আমি পারি', ভবিষ্যৎকে বর্তমানে ফিরিয়ে আনা হয়েছে। সঙ্গে ফাররার পাঠও উল্লেখ করেন। ইবন কাসীরের মতে আয়াতের বাহ্যিক অর্থ হলো, কাদিরীনা নাজমাআর কর্তার অবস্থা বোঝায়। অর্থাৎ মানুষ কি ভাবে আমি তার হাড় জড়ো করব না? অবশ্যই জড়ো করব, তার আঙুলের ডগা পর্যন্ত ঠিকঠাক করে দিতে সক্ষম অবস্থায়। কোন ব্যাকরণবিদের মত টিকল, তার উপর আয়াতের অর্থ ঝুলে নেই। সব মতই এক নিশ্চয়তায় গিয়ে পৌঁছায়: জড়ো করা হবেই, আর যে শক্তি তা করবে, এ কাজ তার কাছে ভারী নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fingertips Standing for the Rest",
+          "bn": "আঙুলের ডগায় গোটা দেহের ইশারা"
+        },
+        "p": [
+          {
+            "en": "Bananahu, his banan. Al-Qurtubi says that among the Arabs banan means the fingers, the singular being banana, and he cites lines from an-Nabigha and 'Antara in which the word carries that sense. Ad-Dahhak, in at-Tabari, says the same: banan is the fingers. Ibn Kathir narrows it to the tips of the fingers, and as-Sa'di to the tips of the fingers and their bones. Al-Muyassar keeps both: his fingers or his fingertips. Al-Baghawi glosses it as his fingertips, then speaks of the fingers of both hands and feet.",
+            "bn": "বানানাহু, তার বানান। এটি আরবি শব্দ, বাংলার 'বানান' নয়। কুরতুবী বলেন, আরবদের ভাষায় বানান মানে আঙুল, এর একবচন বানানা। প্রমাণ হিসেবে তিনি নাবিগা আর আনতারার কবিতার পঙ্‌ক্তি আনেন, যেখানে শব্দটি এ অর্থেই এসেছে। তাবারীর বর্ণনায় দাহহাকও একই কথা বলেন: বানান মানে আঙুল। ইবন কাসীর অর্থটা আরও ছোট করে আনেন আঙুলের ডগায়। সা'দী বলেন আঙুলের ডগা ও তার হাড়। মুয়াসসার দুটোই রাখে: তার আঙুল, অথবা আঙুলের ডগা। বাগাভী প্রথমে বলেন আঙুলের ডগা, পরে হাত-পা দুয়েরই আঙুলের কথা বলেন।"
+          },
+          {
+            "en": "Why name the smallest part when the doubt was about bones? Al-Qurtubi gives two reasons. By the banan the verse draws attention to the rest of the limbs; and they are the smallest of the bones, so they were singled out for mention. As-Sa'di puts it from the other end: making the fingertips entails making every part of the body, because once the fingertips and finger-ends exist, the creation of the body is complete. The detail is chosen because it carries the whole within it.",
+            "bn": "সন্দেহ ছিল হাড় নিয়ে, তবু সবচেয়ে ছোট অংশের নাম কেন? কুরতুবী দুটি কারণ বলেন। বানানের কথা তুলে আয়াত বাকি অঙ্গগুলোর দিকে ইশারা করেছে। আবার এগুলো সব হাড়ের মধ্যে সবচেয়ে ছোট, তাই আলাদা করে এদের নাম এসেছে। সা'দী কথাটা বলেন উল্টো দিক থেকে। আঙুলের ডগা গড়া মানেই শরীরের সব অংশ গড়া, কারণ আঙুলের ডগা আর মাথা তৈরি হয়ে গেলে দেহের গঠন পূর্ণ হয়ে যায়। ছোট খুঁটিনাটিটা বেছে নেওয়া হয়েছে, কারণ গোটা দেহ তার ভেতরেই ধরা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hand Left as a Hoof",
+          "bn": "খুরের মতো এক টুকরো হাত"
+        },
+        "p": [
+          {
+            "en": "The reading most of the early authorities give turns the verse towards this world. At-Tabari opens with a scene. Sa'id ibn Jubayr says that Ibn 'Abbas told him to ask, so he recited this passage, and Ibn 'Abbas said: had He willed, He would have made it a camel's foot or a hoof. In another report, through al-'Awfi, Ibn 'Abbas paraphrases it in Allah's own voice: I am able to make his palm one joined piece, like the foot of a camel.",
+            "bn": "আগের যুগের বেশির ভাগ আলেম আয়াতটিকে পড়েছেন এই দুনিয়ার দিকে মুখ করে। তাবারী শুরু করেন একটি দৃশ্য দিয়ে। সাঈদ ইবন জুবায়র বলেন, ইবন আব্বাস (রাঃ) তাঁকে বললেন, জিজ্ঞেস করো। তিনি এ আয়াতগুলো পড়লেন। ইবন আব্বাস (রাঃ) বললেন: তিনি চাইলে একে উটের পায়ের পাতা বা খুর বানিয়ে দিতেন। আওফীর সূত্রে আরেক বর্ণনায় ইবন আব্বাস (রাঃ) কথাটা বলেন আল্লাহর নিজের জবানিতে: আমি তার হাতের তালুকে উটের পায়ের মতো জোড়া লাগানো এক টুকরো বানাতে সক্ষম।"
+          },
+          {
+            "en": "The others at-Tabari cites say the same, each with a slightly different picture. 'Ikrima: like the foot of a camel or the hoof of a donkey. Qatada swears by Allah that He is able to make the fingers like a beast's hoof or a camel's foot, and names what would follow: the man would then clean his food only with his mouth. Ad-Dahhak: We are able to make his fingers like a camel's foot. Mujahid applies the verse to the feet: like a camel's foot, so that he could do nothing with them.",
+            "bn": "তাবারী আর যাঁদের কথা আনেন, তাঁরাও একই কথা বলেন, শুধু ছবিটা একটু একটু আলাদা। ইকরিমা বলেন: উটের পায়ের পাতা বা গাধার খুরের মতো। কাতাদা আল্লাহর কসম খেয়ে বলেন, তিনি আঙুলগুলোকে পশুর খুর বা উটের পায়ের মতো বানাতে সক্ষম। তারপর কী হতো, তাও বলেন: মানুষ তখন খাবার পরিষ্কার করত কেবল মুখ দিয়ে। দাহহাক বলেন: আমি তার আঙুলগুলোকে উটের পায়ের মতো বানাতে সক্ষম। মুজাহিদ আয়াতটি প্রয়োগ করেন পায়ের উপর: উটের পায়ের মতো, ফলে তা দিয়ে সে কিছুই করতে পারত না।"
+          },
+          {
+            "en": "Al-Baghawi calls this the view of most commentators and fills in the loss: hands and feet made one piece, with no use for gripping and spreading or for fine work such as writing and sewing. Al-Qurtubi gives it from Ibn 'Abbas and the generality of commentators, adds a pig's cloven hoof to the comparisons, and states the other side: but We separated his fingers, so that he takes up with them whatever he wishes. Ibn Kathir lists the same names, with at-Tabari among them, and says at-Tabari explained it as something He could have done in this world.",
+            "bn": "বাগাভী একে বলেন বেশির ভাগ মুফাসসিরের মত, আর কী হারাত তাও খুলে বলেন: হাত-পা এক টুকরো হয়ে যেত। মুঠো করা, মেলে ধরা, লেখা বা সেলাইয়ের মতো সূক্ষ্ম কোনো কাজেই তা লাগত না। কুরতুবী মতটি আনেন ইবন আব্বাস (রাঃ) ও সাধারণ মুফাসসিরদের সূত্রে। উপমার তালিকায় তিনি শূকরের চেরা খুরও যোগ করেন, আর উল্টো দিকটাও বলেন: কিন্তু আমি তার আঙুলগুলো আলাদা করে দিয়েছি, যাতে সে যা চায় তা দিয়ে ধরতে পারে। ইবন কাসীর একই নামগুলো উল্লেখ করেন, তাবারীকেও তাদের মধ্যে রাখেন। তিনি বলেন, তাবারী এর ব্যাখ্যা দিয়েছেন এভাবে: আল্লাহ চাইলে দুনিয়াতেই এটা করতে পারতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fingers That Open and Close",
+          "bn": "যে আঙুল মেলে আর গুটায়"
+        },
+        "p": [
+          {
+            "en": "Al-Hasan's wording, in at-Tabari, turns the possibility into a gift. He made it a hand, and made it fingers that he closes and spreads; had He willed, He would have joined them, and you would have met the ground with your mouth, but He fashioned you into a fine creation. Al-Qurtubi gives al-Hasan's line a little differently: He gave you fingers that you spread and close; had Allah willed, He would have joined them, and you would shield yourself from the ground only with your palms.",
+            "bn": "তাবারীর বর্ণনায় হাসানের কথায় সম্ভাবনাটা হয়ে ওঠে একটা দান। তিনি একে হাত বানিয়েছেন, আর বানিয়েছেন আঙুল, যা মানুষ গুটায় আর মেলে। চাইলে তিনি আঙুলগুলো জুড়ে দিতেন, তখন মাটি থেকে নিজেকে সামলাতে হতো মুখ দিয়ে। কিন্তু তিনি আপনাকে সুন্দর গড়নে গড়েছেন। কুরতুবী হাসানের কথাটা আনেন একটু ভিন্নভাবে: তিনি আপনাকে আঙুল দিয়েছেন, যা আপনি মেলেন আর গুটান। আল্লাহ চাইলে সেগুলো জুড়ে দিতেন, তখন মাটি থেকে নিজেকে বাঁচাতেন কেবল দুই হাতের তালু দিয়ে।"
+          },
+          {
+            "en": "Abu Raja', who relays al-Hasan's line, adds that 'Ikrima was asked and said the same: had He willed, He would have made it like a camel's foot. On this reading the verse argues from what the doubter already holds in his hand. The One who chose to divide the fingers, when He could have left them fused, has shown in this life the very power the raising calls for, and shown it on the part of the body that does the finest work. The answer to a doubt about bones is a hand that writes.",
+            "bn": "যিনি হাসানের কথাটা বর্ণনা করেন, সেই আবু রাজা যোগ করেন: ইকরিমাকে জিজ্ঞেস করা হলে তিনিও একই কথা বলেছিলেন, তিনি চাইলে একে উটের পায়ের মতো বানিয়ে দিতেন। এ পাঠে আয়াত যুক্তি টানে সন্দেহকারীর নিজের হাতে যা আছে তা থেকেই। যিনি চাইলে আঙুলগুলো জোড়া রেখে দিতে পারতেন, অথচ আলাদা করে দিয়েছেন, তিনি এই দুনিয়াতেই সেই শক্তি দেখিয়ে দিয়েছেন যা পুনরুত্থানের জন্য লাগে। আর দেখিয়েছেন শরীরের সেই অংশে, যা সবচেয়ে সূক্ষ্ম কাজ করে। হাড় নিয়ে সন্দেহের জবাব তাই একটা লিখতে পারা হাত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Small Bones Set Back in Place",
+          "bn": "ছোট হাড় আবার যথাস্থানে"
+        },
+        "p": [
+          {
+            "en": "Ibn Qutayba and az-Zajjaj read the verse towards the raising itself. Al-Qurtubi and al-Baghawi both report their account: the deniers held that Allah does not raise the dead and cannot gather the bones, so Allah said, yes, able to bring back the small finger-bones despite their smallness and fit them together until the fingers are made whole again. Whoever can do this with the small bones is all the more able to gather the large ones.",
+            "bn": "ইবন কুতাইবা আর যাজ্জাজ আয়াতটিকে পড়েছেন পুনরুত্থানের দিকে মুখ করে। কুরতুবী ও বাগাভী দুজনেই তাঁদের ব্যাখ্যা উদ্ধৃত করেন। অস্বীকারকারীরা দাবি করত, আল্লাহ মৃতদের ওঠাবেন না, হাড় জড়ো করতেও পারবেন না। তখন আল্লাহ বললেন: হ্যাঁ, আঙুলের ছোট ছোট হাড় যত ছোটই হোক, সেগুলো ফিরিয়ে এনে জুড়ে দিতে আমি সক্ষম, যতক্ষণ না আঙুল আবার পুরো হয়। ছোট হাড় নিয়ে যিনি এ কাজ পারেন, বড় হাড় জড়ো করা তাঁর পক্ষে আরও সহজ।"
+          },
+          {
+            "en": "Ibn Kathir calls this the apparent sense of the verse, reading qadirina with najma': Our power is fit to gather them, and had We willed We would have raised him with more than he had, making his fingertips level. He says this is the meaning of Ibn Qutayba and az-Zajjaj. Al-Muyassar, quoted above, stands here too: the fingers restored as a well-formed creation, as they were before death. As-Sa'di reads in the same direction, with the fingertips standing for the whole body brought back.",
+            "bn": "ইবন কাসীর একেই বলেন আয়াতের বাহ্যিক অর্থ, আর কাদিরীনাকে পড়েন নাজমাআর সঙ্গে মিলিয়ে: তাদের জড়ো করার শক্তি আমার আছে। আর চাইলে আমি তাকে আগের চেয়েও বেশি দিয়ে ওঠাতে পারতাম, তার আঙুলের ডগাগুলো সমান করে দিয়ে। তিনি বলেন, ইবন কুতাইবা ও যাজ্জাজের কথার অর্থও এটাই। আগে উদ্ধৃত মুয়াসসারও এদিকেই: মৃত্যুর আগে যেমন ছিল, আঙুলগুলো তেমনই সুগঠিত করে ফিরিয়ে দেওয়া হবে। সা'দীর পাঠও একই দিকে, যেখানে আঙুলের ডগা গোটা দেহ ফিরে পাওয়ার প্রতীক।"
+          },
+          {
+            "en": "Al-Qurtubi records a third view under it is said: We are able to bring man back in the form of beasts, so how much more in the form he had, comparing 56:60 and 56:61, We are not to be outrun in replacing your likenesses and producing you in what you do not know. He then gives his own preference: the first interpretation fits the flow of the verse best. In the order he lays them out, the first is the reading of Ibn Qutayba and az-Zajjaj. The early majority read the verse one way, these two the other; this article leaves them side by side.",
+            "bn": "কুরতুবী 'বলা হয়' বলে তৃতীয় একটি মতও আনেন: মানুষকে পশুর আকৃতিতে ফিরিয়ে আনতেও আমি সক্ষম, তাহলে তার নিজের আকৃতিতে ফিরিয়ে আনা তো আরও সহজ। এর সঙ্গে তিনি মিলিয়ে দেখান ৫৬:৬০ ও ৫৬:৬১: তোমাদের মতো অন্যদের তোমাদের জায়গায় আনতে আর তোমাদের এমন রূপে গড়তে, যা তোমরা জানো না, কেউ আমাকে হারাতে পারবে না। তারপর তিনি নিজের পছন্দ জানান: প্রথম ব্যাখ্যাটিই আয়াতের ধারার সঙ্গে সবচেয়ে বেশি মেলে। তিনি যে ক্রমে মতগুলো সাজিয়েছেন, তাতে প্রথমটি ইবন কুতাইবা ও যাজ্জাজের পাঠ। আগের যুগের বেশির ভাগ আলেম আয়াতটি পড়েছেন এক দিকে, এ দুজন অন্য দিকে। এ লেখা দুটোকেই পাশাপাশি রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prints, Read Much Later",
+          "bn": "আঙুলের ছাপ, অনেক পরের পাঠ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, a much later commentary than the others cited here, takes the second reading and extends it. It says Allah is able to reconstruct every part of the body down to the delicate fingertips and individual fingerprints, and that man will be raised with the same face, shape and distinguishing features. It also offers a further reason for naming the fingertips: every human body carries marks that tell one person from another, and it points to fingerprints, no two alike, and to their use in court judgments.",
+            "bn": "মাআরিফুল কুরআন এখানে উদ্ধৃত অন্য তাফসীরগুলোর অনেক পরের লেখা। সে দ্বিতীয় পাঠটি নিয়ে আরও এগিয়ে যায়। তার কথা, আল্লাহ শরীরের প্রতিটি অংশ আবার গড়ে দিতে সক্ষম, আঙুলের সূক্ষ্ম ডগা আর প্রত্যেকের নিজস্ব আঙুলের ছাপ পর্যন্ত। মানুষকে ওঠানো হবে একই চেহারা, গড়ন আর নিজস্ব চিহ্ন নিয়ে। আঙুলের ডগার নাম আসার আরেকটি কারণও সে দেখায়। প্রত্যেক মানুষের শরীরে এমন চিহ্ন আছে, যা দিয়ে একজনকে আরেকজন থেকে আলাদা করা যায়। এখানে সে আঙুলের ছাপের কথা তোলে, যার দুটো কখনো এক রকম হয় না, আর আদালতের রায়ে যার ব্যবহারের কথাও বলে।"
+          },
+          {
+            "en": "That is Ma'arif's reflection, and it should be read as one. None of the earlier commentaries fetched for this verse mentions fingerprints; they speak of fused fingers or of small bones restored. This article does not present the verse as a forecast of modern forensic science. What can be said is narrower: the verse chose the smallest and most individual part of the hand, and later readers have found more in that choice. None of the tafsirs fetched for this verse attaches a hadith or an occasion of revelation to it.",
+            "bn": "এটা মাআরিফুল কুরআনের ভাবনা, আর ভাবনা হিসেবেই পড়া উচিত। এ আয়াতের জন্য দেখা আগের যুগের তাফসীরগুলোর কোনোটিতে আঙুলের ছাপের কথা নেই। সেগুলোতে আছে জোড়া লাগানো আঙুলের কথা, অথবা ছোট হাড় ফিরিয়ে আনার কথা। এ লেখা আয়াতটিকে আধুনিক ফরেনসিক বিজ্ঞানের ভবিষ্যদ্বাণী হিসেবে দেখায় না। বলা যায় এর চেয়ে ছোট একটা কথা: আয়াত হাতের সবচেয়ে ছোট আর সবচেয়ে ব্যক্তিগত অংশটি বেছে নিয়েছে, আর পরের যুগের পাঠকেরা সেই বাছাইয়ে আরও কিছু খুঁজে পেয়েছেন। এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো হাদীস বা নাযিলের প্রেক্ষাপট জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hands That Will Be Gathered",
+          "bn": "যে হাত জড়ো করা হবে"
+        },
+        "p": [
+          {
+            "en": "Who is the man of 75:3? Al-Muyassar names him: this disbelieving human who thinks We cannot gather his bones after they are scattered. Al-Qurtubi and al-Baghawi report the claim of those who held that Allah does not raise the dead. The verse describes that doubt and answers it. It licenses nothing against any living person or community, and gives no one a warrant to brand a neighbour as the man of this verse. Its address reaches whoever hears it, the believer included.",
+            "bn": "৭৫:৩ আয়াতের মানুষটি কে? মুয়াসসার তার পরিচয় দেয়: এই কাফির মানুষ, যে ভাবে হাড় ছড়িয়ে পড়ার পর আমি তা জড়ো করতে পারব না। কুরতুবী আর বাগাভী তাদের দাবির কথা আনেন, যারা বলত আল্লাহ মৃতদের ওঠাবেন না। আয়াতটি সেই সন্দেহের বর্ণনা দেয় আর তার জবাব দেয়, এর বেশি কিছু নয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কাউকে এ আয়াতের সেই মানুষ বলে দাগিয়ে দেওয়ার অধিকারও কাউকে দেয় না। যে-ই এটা শোনে, মুমিন হলেও, আয়াতের ডাক তার কাছেও পৌঁছায়।"
+          },
+          {
+            "en": "As-Sa'di adds a diagnosis that leads into the next verse: the denial of Allah's power does not come from any shortage in the evidence, but from the man's intent to deny what lies ahead of him, the raising. That is the subject of 75:5, and it belongs there. For the reader of 75:4 the evidence is closer to hand. The fingers holding this page were either kept apart by choice or will be set back in place by power, and on either reading they are His work.",
+            "bn": "সা'দী এমন এক রোগ ধরিয়ে দেন, যা পরের আয়াতের দিকে নিয়ে যায়। আল্লাহর শক্তিকে অস্বীকার করার কারণ প্রমাণের কোনো ঘাটতি নয়। কারণ হলো, সামনে যা আসছে, সেই পুনরুত্থানকে মিথ্যা বলার ইচ্ছা। সে আলোচনা ৭৫:৫ আয়াতের, সেখানেই থাকুক। ৭৫:৪ আয়াতের পাঠকের জন্য প্রমাণ আরও কাছে। যে আঙুল এই লেখা ধরে আছে, হয় তা ইচ্ছা করে আলাদা রাখা হয়েছে, নয়তো শক্তি দিয়ে আবার যথাস্থানে বসানো হবে। যেভাবেই পড়ি, দুটোই তাঁর কাজ।"
+          },
+          {
+            "en": "A hand can grip, write, sew, give and withhold. The verse does not list what it should do. It leaves a quieter question with the one who reads it: since these fingers were shaped with care and will be gathered with care, what are they being spent on now? The bones the doubter thought lost will be brought back, and the reader is left to ask what those hands will be found to have done, however small each piece of it seemed at the time.",
+            "bn": "হাত দিয়ে ধরা যায়, লেখা যায়, সেলাই করা যায়, দেওয়া যায়, আবার আটকেও রাখা যায়। হাত দিয়ে কী করতে হবে, আয়াত তার তালিকা দেয় না। পাঠকের কাছে সে রেখে যায় একটা শান্ত প্রশ্ন। এ আঙুল যত্ন করে গড়া হয়েছে, যত্ন করেই জড়ো করা হবে। তাহলে এখন তা খরচ হচ্ছে কী কাজে? যে হাড় সন্দেহকারী হারিয়ে গেছে ভেবেছিল, তা ফিরিয়ে আনা হবে। পাঠকের কাছে প্রশ্নটা থেকে যায়: সেদিন দেখা যাবে এ হাত কী করেছে, প্রতিটি কাজ তখন যত ছোটই মনে হোক না কেন।"
+          }
+        ]
+      }
+    ]
+  },
   "75:7": {
     "sections": [
       {
