@@ -42063,6 +42063,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave every gain Allah has forbidden, however firmly it is owed; repentance does not strip you of what is fairly yours, it removes only what was never yours.",
     "lessonBn": "আল্লাহ যে লাভ হারাম করেছেন, যত পাকা পাওনাই হোক, তা ছেড়ে দিন। তওবা আপনার ন্যায্য সম্পদ কেড়ে নেয় না, সরিয়ে দেয় শুধু সেটুকু, যা কখনো আপনার ছিল না।"
+  },
+  "3:137": {
+    "reflectionEn": "The verse comes to people still counting their dead. It does not explain the loss away. It turns their eyes backwards: ways have passed before you, so travel the earth and look at how those who denied ended. Two lessons sit inside that look. Those who believed before were tested too, and the end was theirs. Those who denied were often given time, even the upper hand for a while, until a set term ran out. A setback is not a verdict, and a delay is not a release. Ruins are a strange comfort, but an honest one: they show that power passes and the truth stays. When my own day goes badly, do I read it as the end of the story, or as one turn inside it?",
+    "reflectionBn": "আয়াতটি এসেছে এমন মানুষের কাছে, যারা তখনও নিজেদের শহীদদের গুনছে। ক্ষতিটাকে সে কথার মারপ্যাঁচে উড়িয়ে দেয় না। বরং তাদের চোখ ফিরিয়ে দেয় পেছনের দিকে: তোমাদের আগেও অনেক রীতি গত হয়েছে, তাই জমিনে ঘুরে দেখো, যারা মিথ্যা বলেছিল তাদের শেষটা কেমন হয়েছিল। এই দেখার ভেতরে দুটো শিক্ষা। আগের ঈমানদারেরাও পরীক্ষায় পড়েছিল, আর শেষ ফল তাদের পক্ষেই গিয়েছিল। আর যারা অস্বীকার করেছিল, তারা প্রায়ই সময় পেয়েছিল, কিছুদিনের জন্য বিজয়ও, যতক্ষণ না নির্ধারিত মেয়াদ ফুরিয়েছে। ধাক্কা খাওয়া মানে রায় হয়ে যাওয়া নয়, আর ছাড় পাওয়া মানে রেহাই পাওয়া নয়। ধ্বংসস্তূপ অদ্ভুত এক সান্ত্বনা, তবে সৎ সান্ত্বনা। সে দেখায়, ক্ষমতা চলে যায়, সত্য থেকে যায়। আমার নিজের দিনটা খারাপ গেলে আমি কি একে গল্পের শেষ ধরে নিই, নাকি গল্পের ভেতরের একটা বাঁক?",
+    "pointsEn": [
+      "When something I hoped for collapses, do I take it as Allah's final word, or as one turn in a longer story?",
+      "Whose success, won by wrong means, have I quietly taken as proof that wrong pays?",
+      "When I pass old ruins or read how a great power fell, do I look with my eyes only, or with my heart as well?",
+      "Which hardship in my past did I once think would never end, and how did it actually end?",
+      "Do I use the fall of others to warn myself, or only to pass judgement on them?"
+    ],
+    "pointsBn": [
+      "যে জিনিসের আশা করেছিলাম তা ভেঙে পড়লে আমি কি একে আল্লাহর শেষ কথা ধরে নিই, নাকি লম্বা এক গল্পের একটা বাঁক?",
+      "অন্যায় পথে পাওয়া কার সাফল্য দেখে আমি মনে মনে মেনে নিয়েছি যে অন্যায়েই লাভ?",
+      "পুরোনো ধ্বংসাবশেষের পাশ দিয়ে গেলে, বা কোনো বড় শক্তির পতনের ইতিহাস পড়লে, আমি কি শুধু চোখ দিয়ে দেখি, নাকি অন্তর দিয়েও?",
+      "অতীতের কোন বিপদকে একসময় মনে হয়েছিল কোনো দিন শেষ হবে না, আর শেষ পর্যন্ত তা কীভাবে শেষ হলো?",
+      "অন্যের পতন দেখে আমি কি নিজেকে সাবধান করি, নাকি শুধু তাদের বিচার করে বসি?"
+    ],
+    "lessonEn": "Read a setback as one turn, not the end: believers before you were tested and the end was theirs, and the time given to wrongdoers is no release.",
+    "lessonBn": "ধাক্কাকে শেষ নয়, একটা বাঁক হিসেবে দেখুন: আগের ঈমানদারেরাও পরীক্ষায় পড়েছিল আর শেষ ফল তাদেরই ছিল, আর অন্যায়কারীদের দেওয়া সময় তাদের রেহাই নয়।"
   }
 };
 

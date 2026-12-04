@@ -7731,6 +7731,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:137": {
+    "sections": [
+      {
+        "h": {
+          "en": "Thirteen Words for the Wounded",
+          "bn": "আহতদের জন্য তেরোটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Qad khalat min qablikum sunanun: ways have passed before you, so travel through the earth and look how the end of the deniers was. In Arabic the verse is thirteen words. It follows straight on from 3:133 to 3:136, where the God-fearing are promised forgiveness and gardens, and it opens the part of Al Imran that turns to the defeat at Uhud. Ibn Kathir names the listeners at once: the believers struck on the day of Uhud, seventy of whom were killed.",
+            "bn": "কাদ খালাত মিন কাবলিকুম সুনানুন: তোমাদের আগেও অনেক রীতি গত হয়েছে, তাই জমিনে ঘুরে দেখো, মিথ্যা প্রতিপন্নকারীদের পরিণাম কেমন হয়েছিল। আরবিতে আয়াতটি তেরো শব্দের। ঠিক আগে ৩:১৩৩ থেকে ৩:১৩৬ আয়াতে মুত্তাকীদের জন্য মাগফিরাত আর জান্নাতের ওয়াদা এসেছে। তার পরেই এ আয়াত দিয়ে আলে ইমরানের সেই অংশ শুরু, যেখানে আলোচনা ফেরে উহুদের পরাজয়ের দিকে। শ্রোতা কারা, ইবন কাসীর শুরুতেই বলে দেন: উহুদের দিন যে মুমিনেরা আঘাত পেয়েছিলেন, যাঁদের সত্তরজন শহীদ হন।"
+          },
+          {
+            "en": "The commentators agree on the purpose. Al-Qurtubi calls it a consolation from Allah to the believers, and the Muyassar says the same in one word. As-Sa'di says that in these verses and those after them in the story of Uhud, Allah consoles His believing servants and comforts them. At-Tabari records from Ibn Ishaq that Allah here turned to the calamity that struck the Muslims at Uhud and spoke to console them, and to make them understand what they had done and what He would do with them.",
+            "bn": "উদ্দেশ্য নিয়ে মুফাসসিরদের মধ্যে মতভেদ নেই। কুরতুবী একে বলেন মুমিনদের জন্য আল্লাহর পক্ষ থেকে সান্ত্বনা, মুয়াসসারও এক শব্দে একই কথা বলে। সা'দী বলেন, উহুদের কাহিনিতে এ আয়াত আর এর পরের আয়াতগুলোতে আল্লাহ তাঁর মুমিন বান্দাদের সান্ত্বনা দিচ্ছেন, তাদের মন হালকা করছেন। তাবারী ইবন ইসহাক থেকে বর্ণনা করেন: উহুদে মুসলিমদের উপর যে বিপদ নেমেছিল, আল্লাহ এখানে সেদিকে মুখ ফেরালেন। কথা বললেন তাদের সান্ত্বনা দিতে, আর বুঝিয়ে দিতে যে তারা কী করেছে এবং তিনি তাদের সঙ্গে কী করবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Passed On, and From Whom",
+          "bn": "কী গত হলো, কার পক্ষ থেকে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses qad khalat as have gone and gone before, and he adds a word that shapes everything after it: from Me. Ways have passed from Me, he paraphrases, among those before you, O company of the Companions of Muhammad and people of faith in him, among nations such as 'Ad, Thamud, the people of Lut and other peoples of old. Al-Baghawi gives the same paraphrase in his own words. The ways are not blind patterns of history; they are Allah's dealings with people.",
+            "bn": "কাদ খালাত-এর অর্থ তাবারী করেন: গত হয়েছে, আগে চলে গেছে। তারপর এমন একটি শব্দ যোগ করেন, যা পরের সব কথার রং ঠিক করে দেয়: আমার পক্ষ থেকে। তাঁর ভাষ্যে কথাটা দাঁড়ায় এমন: হে মুহাম্মাদের সাহাবিরা, হে তাঁর প্রতি ঈমান আনা লোকেরা, তোমাদের আগে আদ, সামূদ, লূতের কওম আর আরও বহু প্রাচীন জাতির মধ্যে আমার রীতি চলে গেছে। বাগাভীও নিজের ভাষায় একই ব্যাখ্যা দেন। অর্থাৎ এগুলো ইতিহাসের অন্ধ ছক নয়, মানুষের সঙ্গে আল্লাহর আচরণ।"
+          },
+          {
+            "en": "The Qur'an uses the same pairing of word and verb elsewhere. In 33:62 it speaks of Allah's way with those who passed before, and adds that no change will be found in it. In 40:85 it speaks of Allah's way that has passed among His servants, at the moment when a people's late faith did not help them. Read beside those verses, 3:137 is a reminder to the Companions that they too stand inside a pattern Allah has already shown, and that its end is known.",
+            "bn": "শব্দ আর ক্রিয়ার এই জোড়া কুরআনে অন্য জায়গাতেও এসেছে। ৩৩:৬২ আয়াতে আছে, যারা আগে গত হয়েছে তাদের ব্যাপারে আল্লাহর রীতি, আর সে রীতিতে কোনো বদল পাওয়া যাবে না। ৪০:৮৫ আয়াতে আছে আল্লাহর সেই রীতির কথা, যা তাঁর বান্দাদের মধ্যে চলে এসেছে, ঠিক সেই মুহূর্তে যখন এক জাতির দেরিতে আনা ঈমান তাদের কোনো কাজে আসেনি। এ আয়াতগুলোর পাশে রেখে পড়লে ৩:১৩৭ সাহাবিদের মনে করিয়ে দেয়: তাঁরাও এমন এক ধারার ভেতরে দাঁড়িয়ে, যা আল্লাহ আগেই দেখিয়ে দিয়েছেন, আর যার শেষটা জানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Many Readings",
+          "bn": "এক শব্দে অনেক পাঠ"
+        },
+        "p": [
+          {
+            "en": "Sunan is the plural of sunna. At-Tabari defines a sunna as the example that is followed and the leader whose lead is taken: one says a man set a good sunna or a bad one when he did something that others then copied. He cites Labid: for every people there is a way, and one who leads it. Al-Qurtubi opens with a different sense, the straight road, so that a man is on the sunna when he walks level and leans towards no whim, and he quotes a line by al-Hudhali on accepting a road one has walked.",
+            "bn": "সুনান শব্দটি সুন্নাহর বহুবচন। তাবারীর সংজ্ঞায় সুন্নাহ হলো সেই নমুনা, যা অনুসরণ করা হয়, সেই নেতা, যার পেছনে লোকে চলে। কেউ এমন কাজ করল যা পরে অন্যরা অনুকরণ করল, তখন বলা হয়, সে ভালো সুন্নাহ চালু করেছে, কিংবা মন্দ সুন্নাহ। প্রমাণ হিসেবে তিনি লাবীদের কবিতা আনেন: প্রত্যেক জাতির একটি রীতি আছে, আর আছে তার নেতা। কুরতুবী শুরু করেন অন্য অর্থে: সোজা রাস্তা। কেউ সুন্নাহর উপর আছে মানে সে সমান পথে চলছে, কোনো খেয়ালখুশির দিকে ঝুঁকছে না। সঙ্গে আনেন হুযালীর একটি পঙ্‌ক্তি, নিজের হাঁটা পথ মেনে নেওয়া নিয়ে।"
+          },
+          {
+            "en": "Other readings follow. Al-Qurtubi reports from al-Mufaddal that a sunna is a nation, so that sunan means nations, and al-Baghawi gives the same as one view among several, with a line of poetry on past sunan. Al-Qurtubi reports from az-Zajjaj that the sense is people of the ways, with the first word of the phrase left unsaid, and al-Baghawi again lists it as a view. Likenesses is a third reading: al-Qurtubi gives it from Abu Zayd, and at-Tabari records it from Ibn Zayd.",
+            "bn": "এরপর আরও কয়েকটি পাঠ। কুরতুবী মুফাদ্দাল থেকে বর্ণনা করেন, সুন্নাহ মানে উম্মত বা জাতি, ফলে সুনান মানে জাতিসমূহ। বাগাভীও এটিকে কয়েকটি মতের একটি হিসেবে আনেন, অতীতের সুনান নিয়ে একটি পঙ্‌ক্তিসহ। কুরতুবী যাজ্জাজ থেকে আনেন: অর্থ হলো রীতির অনুসারী লোকেরা, বাক্যাংশের প্রথম শব্দটি উহ্য রাখা হয়েছে। বাগাভী এটিকেও একটি মত হিসেবে তালিকায় রাখেন। তৃতীয় পাঠ হলো দৃষ্টান্ত। কুরতুবী এটি আনেন আবু যায়দ থেকে, আর তাবারী বর্ণনা করেন ইবন যায়দ থেকে।"
+          },
+          {
+            "en": "'Ata' reads sunan as revealed laws, in both al-Qurtubi and al-Baghawi. Al-Baghawi gives al-Kalbi's fuller form: to every nation there passed a way and a method, and when they followed it Allah was pleased with them. Mujahid is reported two ways. In al-Qurtubi and al-Baghawi he reads the ways as destruction among those who denied before, al-Qurtubi naming 'Ad and Thamud. In at-Tabari, by two chains, he says the ways ran among the disbelievers and the believers, in good and in evil. These readings are listed here as they stand, and none is chosen.",
+            "bn": "আতা সুনানের অর্থ করেন শরীয়ত বা বিধান। কুরতুবী আর বাগাভী দুজনেই এটি এনেছেন। বাগাভী কালবীর আরও বিস্তারিত কথা আনেন: প্রত্যেক জাতির জন্য একটি পথ ও পদ্ধতি গত হয়েছে, তারা তা মেনে চললে আল্লাহ তাদের উপর সন্তুষ্ট হতেন। মুজাহিদ থেকে বর্ণনা এসেছে দুই রকম। কুরতুবী ও বাগাভীতে তাঁর মতে রীতি মানে আগের মিথ্যা প্রতিপন্নকারীদের ধ্বংস, আর কুরতুবী উদাহরণ দেন আদ ও সামূদের। তাবারীতে দুটি সনদে তিনি বলেন, এ রীতি চলেছে কাফির ও মুমিন দুই দলের মধ্যেই, ভালো ও মন্দ দুই দিকেই। পাঠগুলো এখানে যেমন আছে তেমনই রাখা হলো, কোনোটিকে বেছে নেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Time Given, Then a Term",
+          "bn": "সময় দেওয়া, তারপর মেয়াদ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own reading is the most detailed. The sunan, he says, are exemplary punishments that Allah carried out among earlier nations and those who denied their prophets. He gave the deniers respite and drew them on step by step, until the decree reached the term He had set for giving His prophets and the believers the upper hand over them. Then He brought His punishment down on them and left them as examples and lessons for those who came after. Al-Baghawi gives the same sequence as the meaning of the verse.",
+            "bn": "সবচেয়ে বিস্তারিত ব্যাখ্যা তাবারীর নিজের। তাঁর মতে সুনান হলো দৃষ্টান্তমূলক শাস্তি, যা আল্লাহ আগের জাতিগুলোর মধ্যে আর নবীদের অস্বীকারকারীদের মধ্যে কার্যকর করেছেন। অস্বীকারকারীদের তিনি অবকাশ দিয়েছেন, ধাপে ধাপে টেনে নিয়ে গেছেন। এভাবে চলেছে যতক্ষণ না লিখিত ফয়সালা সেই মেয়াদে পৌঁছেছে, যা তিনি নির্ধারণ করেছিলেন নবীদের ও মুমিনদের তাদের উপর বিজয়ী করার জন্য। তারপর তিনি তাদের উপর শাস্তি নামিয়েছেন, আর পরবর্তীদের জন্য তাদের রেখে দিয়েছেন দৃষ্টান্ত ও শিক্ষা হিসেবে। বাগাভীও আয়াতের অর্থ হিসেবে এই একই ধারা বর্ণনা করেন।"
+          },
+          {
+            "en": "At-Tabari then records those who read it the same way. Al-Hasan paraphrases the verse as a question: have you not travelled the earth and seen how Allah punished the people of Nuh, the people of Lut, the people of Salih and the other nations He punished? Ibn Ishaq lists 'Ad, Thamud, the people of Lut and the people of Madyan as the scenes of that vengeance. Qatadah gives the shortest form: He let them enjoy the world a little, then brought them to the Fire.",
+            "bn": "এরপর তাবারী তাঁদের কথা আনেন, যাঁরা একইভাবে পড়েছেন। হাসান আয়াতটিকে প্রশ্নের আকারে বলেন: তোমরা কি জমিনে ঘুরে দেখোনি, আল্লাহ নূহের কওম, লূতের কওম, সালিহের কওম আর অন্য যেসব জাতিকে শাস্তি দিয়েছেন, তা কেমন ছিল? ইবন ইসহাক সেই প্রতিশোধের ঘটনাস্থল হিসেবে নাম নেন আদ, সামূদ, লূতের কওম আর মাদয়ানবাসীর। কাতাদার কথা সবচেয়ে ছোট: দুনিয়ায় তিনি তাদের অল্প কিছুদিন ভোগ করতে দিয়েছেন, তারপর আগুনে পৌঁছে দিয়েছেন।"
+          },
+          {
+            "en": "These nations' stories are told in full elsewhere in the Qur'an, and they are only named here. What this reading draws out is the order of events. The deniers were not struck at once. They were given time, sometimes ease, sometimes the upper hand, and only when the term was reached did the end come. None of the fetched commentaries attaches a hadith of the Prophet ﷺ to this verse, so the article cites none.",
+            "bn": "এসব জাতির কাহিনি কুরআনের অন্য জায়গায় বিস্তারিত এসেছে, এখানে শুধু নাম উল্লেখ করা হলো। এই পাঠ যা সামনে আনে, তা হলো ঘটনার ক্রম। অস্বীকারকারীরা সঙ্গে সঙ্গে ধরা পড়েনি। তারা সময় পেয়েছে, কখনো স্বচ্ছলতা, কখনো বিজয়ও। মেয়াদ পূর্ণ হওয়ার পরেই এসেছে পরিণাম। এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস সংগৃহীত তাফসীরগুলোর কোনোটিই যুক্ত করেনি, তাই এ লেখাতেও কোনো হাদীস আনা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believers Tried, Then Vindicated",
+          "bn": "পরীক্ষিত মুমিন, পরে বিজয়ী"
+        },
+        "p": [
+          {
+            "en": "A second group of commentators looks at the same past from the believers' side. Ibn Kathir says that something like this had already happened to the nations before, those who followed the prophets, and then the end was theirs and the turn went against the disbelievers. The Muyassar says that the believers among earlier nations were tried by fighting the disbelievers, and the end was theirs. As-Sa'di describes generations that were tested and kept passing through turns and clashes, until Allah gave the end to the God-fearing and the victory to His believing servants.",
+            "bn": "মুফাসসিরদের আরেক দল একই অতীতকে দেখেন মুমিনদের দিক থেকে। ইবন কাসীর বলেন, এমন ঘটনা আগের জাতিগুলোর উপরও ঘটেছে, যারা নবীদের অনুসরণ করত। তারপর শেষ ফল তাদের পক্ষে গেছে, আর পাল্লা ঘুরেছে কাফিরদের বিরুদ্ধে। মুয়াসসার বলে, আগের জাতিগুলোর মুমিনেরা কাফিরদের সঙ্গে যুদ্ধে পরীক্ষিত হয়েছিল, আর শেষ ফল ছিল তাদেরই। সা'দী এমন বহু প্রজন্মের কথা বলেন, যারা পরীক্ষায় পড়েছিল, একবার এদিক একবার ওদিক, সংঘাতের পর সংঘাত পেরিয়েছিল। শেষে আল্লাহ পরিণাম দিলেন মুত্তাকীদের, আর বিজয় দিলেন তাঁর মুমিন বান্দাদের।"
+          },
+          {
+            "en": "The two groups do not contradict each other, and as-Sa'di's own passage holds both: the end went to the believers, and at the last the turn came down on the deniers, whom Allah abandoned while helping His messengers and their followers. What differs is the weight. At-Tabari and al-Baghawi dwell on the respite given to the deniers; Ibn Kathir and the Muyassar dwell on the endurance of earlier believers. The next verses carry the thought on: 3:140 speaks of days that Allah rotates among people, and 3:146 of the many who fought beside prophets.",
+            "bn": "দুই দলের কথায় কোনো বিরোধ নেই। সা'দীর নিজের লেখাতেই দুটো একসঙ্গে আছে: শেষ ফল গেছে মুমিনদের পক্ষে, আর সবশেষে পাল্লা নেমে এসেছে অস্বীকারকারীদের উপর। আল্লাহ তাঁর রাসূলদের ও তাঁদের অনুসারীদের সাহায্য করেছেন, আর ওদের সাহায্যহীন ছেড়ে দিয়েছেন। পার্থক্যটা কেবল জোর দেওয়ায়। তাবারী ও বাগাভী থামেন অস্বীকারকারীদের পাওয়া অবকাশে। ইবন কাসীর ও মুয়াসসার থামেন আগের মুমিনদের সহিষ্ণুতায়। পরের আয়াতগুলো এই ভাবনাকে আরও এগিয়ে নেয়। ৩:১৪০ আয়াতে আছে সেই দিনগুলোর কথা, যা আল্লাহ মানুষের মধ্যে পালাক্রমে ঘোরান, আর ৩:১৪৬ আয়াতে আছে নবীদের পাশে লড়াই করা বহু মানুষের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Uhud Read as Respite",
+          "bn": "উহুদ, অবকাশের আলোয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari applies the verse directly to the battle. The command to travel, he says, is addressed to those who supposed that the upper hand Allah gave the idolaters over Muhammad ﷺ and his Companions at Uhud was something other than drawing on those who associated partners with Him. Let them walk through the lands of earlier nations who held what these deniers held, and see how their denial ended. They would learn that the upper hand at Uhud was only respite, so that the decree might reach its appointed term.",
+            "bn": "তাবারী আয়াতটিকে সরাসরি যুদ্ধের উপর প্রয়োগ করেন। তাঁর মতে ঘুরে দেখার এ আদেশ তাদের প্রতি, যারা ভেবেছিল, উহুদে মুহাম্মাদ ﷺ ও তাঁর সাহাবিদের উপর মুশরিকদের যে প্রাধান্য আল্লাহ দিয়েছিলেন, তা শিরককারীদের ধাপে ধাপে টেনে নেওয়া ছাড়া অন্য কিছু। তারা ঘুরে আসুক সেই পুরোনো জাতিগুলোর দেশে, যারা এই অস্বীকারকারীদের মতো বিশ্বাসেই ছিল। দেখুক তাদের অস্বীকারের পরিণাম কী হয়েছে। তখন তারা বুঝবে, উহুদের সেই প্রাধান্য ছিল কেবল অবকাশ, যাতে লিখিত ফয়সালা তার নির্ধারিত মেয়াদে পৌঁছায়।"
+          },
+          {
+            "en": "Ibn Ishaq, in at-Tabari's record, gives the purpose from the believers' side: so that you do not think My vengeance has been cut off from your enemy and Mine because of the turn I gave them over you, by which I test you and come to know what is with you. Al-Qurtubi and al-Baghawi both say plainly that the verse concerns Uhud, and both gloss the term as the victory of the Prophet ﷺ and the believers and the ruin of their enemies.",
+            "bn": "তাবারীর সংকলনে ইবন ইসহাক উদ্দেশ্যটা বলেন মুমিনদের দিক থেকে: যাতে তোমরা না ভাবো যে তোমাদের ও আমার শত্রুর উপর থেকে আমার প্রতিশোধ উঠে গেছে, শুধু এ কারণে যে তোমাদের উপর আমি তাদের একবার জয় দিয়েছি। সেই জয় দিয়ে আমি তোমাদের পরীক্ষা করি, জেনে নিই তোমাদের ভেতরে কী আছে। কুরতুবী আর বাগাভী দুজনেই স্পষ্ট বলেন, আয়াতটি উহুদ নিয়ে। দুজনেই মেয়াদের ব্যাখ্যা করেন এভাবে: নবী ﷺ ও মুমিনদের বিজয়, আর তাদের শত্রুদের ধ্বংস।"
+          },
+          {
+            "en": "At-Tabari then adds a clause that is easy to miss. After the respite, he says, the deniers' state will go one of two ways: either it ends as the earlier nations' did, with punishment brought forward, or they turn back to obedience to Allah and follow His Messenger. The term is fixed, but the door of return stays open until it comes. Respite is not release, and neither is it a sealed sentence.",
+            "bn": "এরপর তাবারী এমন একটি কথা যোগ করেন, যা সহজেই চোখ এড়িয়ে যায়। তিনি বলেন, অবকাশের পর অস্বীকারকারীদের অবস্থা দুই পথের এক পথে যাবে। হয় আগের জাতিগুলোর মতো তাড়াতাড়ি শাস্তি নেমে আসবে, নয়তো তারা আল্লাহর আনুগত্যে ফিরে আসবে, তাঁর রাসূলের অনুসরণ করবে। মেয়াদ নির্ধারিত, কিন্তু তা আসার আগ পর্যন্ত ফেরার দরজা খোলা। অবকাশ মানে রেহাই নয়, আবার চূড়ান্ত সিলমোহর মারা রায়ও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking With Feet and Heart",
+          "bn": "পায়ে হেঁটে, অন্তর দিয়ে"
+        },
+        "p": [
+          {
+            "en": "Fa-siru fi l-ard: travel through the earth. As-Sa'di explains it as travel with your bodies and your hearts. Look, he says, and you will find the deniers only as people punished with worldly penalties of many kinds: their homes fallen empty, their loss plain to everyone, their might and kingdom gone, their luxury and boasting vanished. Is there not in this, he asks, the greatest proof and the clearest witness to the truth of what the messengers brought, and to Allah's wisdom in testing His servants, to show the truthful apart from the liar?",
+            "bn": "ফাসীরূ ফিল আরদ: জমিনে ঘুরে বেড়াও। সা'দী ব্যাখ্যা করেন: শরীর নিয়ে ঘোরো, অন্তর নিয়েও। তিনি বলেন, দেখলে অস্বীকারকারীদের পাবে কেবল নানা রকম দুনিয়াবি শাস্তিতে আক্রান্ত অবস্থায়। তাদের ঘরবাড়ি খাঁ খাঁ করছে, তাদের ক্ষতি সবার চোখে স্পষ্ট, তাদের প্রতাপ আর রাজত্ব চলে গেছে, বিলাস আর অহংকার মুছে গেছে। তাঁর প্রশ্ন: এতে কি রাসূলরা যা এনেছিলেন তার সত্যতার সবচেয়ে বড় প্রমাণ আর সবচেয়ে জোরালো সাক্ষ্য নেই? নেই কি আল্লাহর সেই হিকমতের সাক্ষ্য, যা দিয়ে তিনি বান্দাদের পরীক্ষা করেন, সত্যবাদীকে মিথ্যাবাদী থেকে আলাদা করে দেখান?"
+          },
+          {
+            "en": "The same command comes in 6:11, with then in place of so: travel through the earth, then look how the end of the deniers was. And 22:46 asks why people have not travelled so as to have hearts to reason with, for it is not the eyes that go blind but the hearts within the breasts. As-Sa'di's pairing of body and heart fits that verse well. A traveller can stand among ruins and see only stones. The verse that follows, 3:138, calls this a clear statement for people, and guidance and admonition for the God-fearing.",
+            "bn": "একই আদেশ এসেছে ৬:১১ আয়াতে, সেখানে 'তাই'-এর জায়গায় 'তারপর': জমিনে ঘুরে বেড়াও, তারপর দেখো মিথ্যা প্রতিপন্নকারীদের পরিণাম কেমন হয়েছিল। আর ২২:৪৬ আয়াত প্রশ্ন তোলে, তারা কেন এমনভাবে ঘোরেনি যাতে তাদের এমন অন্তর হয়, যা দিয়ে তারা বোঝে? কেননা অন্ধ হয় না চোখ, অন্ধ হয় বুকের ভেতরের অন্তর। শরীর আর অন্তরকে সা'দী যে একসঙ্গে জুড়েছেন, তা এ আয়াতের সঙ্গে ভালোই মেলে। একজন পর্যটক ধ্বংসস্তূপের মাঝে দাঁড়িয়েও শুধু পাথর দেখতে পারে। পরের আয়াত ৩:১৩৮ একে বলে মানুষের জন্য স্পষ্ট বর্ণনা, আর মুত্তাকীদের জন্য হিদায়াত ও উপদেশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ruins Are Not a Verdict",
+          "bn": "ধ্বংসস্তূপ কারও রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: earlier nations that denied their messengers and the end Allah brought upon them, and a defeated army told how to read its loss. It licenses nothing against any living person or community. No one may name a present-day people as the next 'Ad or Thamud, or read a modern war, an election or a market as proof of whose turn it now is. The term and the judgement belong to Allah alone, and at-Tabari himself left room for return before it comes.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা তার শব্দে আছে: আগের যে জাতিগুলো নিজেদের রাসূলদের মিথ্যা বলেছিল, আর আল্লাহ তাদের যে পরিণাম দিয়েছিলেন। সঙ্গে আছে পরাজিত এক বাহিনী, যাদের শেখানো হচ্ছে ক্ষতিটা কীভাবে বুঝতে হবে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো জাতিকে পরবর্তী আদ বা সামূদ বলে দাগানো যায় না। আজকের কোনো যুদ্ধ, নির্বাচন বা বাজারের ওঠানামাকে কার পালা চলছে তার প্রমাণ বানানোও যায় না। মেয়াদ আর ফয়সালা কেবল আল্লাহর হাতে। তাবারী নিজেও সেই মেয়াদের আগে ফেরার পথ খোলা রেখেছেন।"
+          },
+          {
+            "en": "What the verse asks of its listeners is closer to home. Ibn Ishaq's words in at-Tabari join two things: consolation, and teaching the Companions what they had done. The wounded are not told that their loss was meaningless, nor that it proved them wrong. They are told to look at a longer span than one day at Uhud, and to measure a setback against the whole course of Allah's dealings with people. Grief is allowed. Despair about the truth is not.",
+            "bn": "আয়াতটি শ্রোতাদের কাছে যা চায়, তা আরও কাছের ব্যাপার। তাবারীতে ইবন ইসহাকের কথায় দুটি জিনিস একসঙ্গে: সান্ত্বনা, আর সাহাবিদের বুঝিয়ে দেওয়া তাঁরা কী করেছেন। আহতদের বলা হয়নি যে তাঁদের ক্ষতি অর্থহীন, আবার এ-ও বলা হয়নি যে ক্ষতিটাই প্রমাণ করল তাঁরা ভুল পথে। তাঁদের বলা হয়েছে উহুদের একটি দিনের চেয়ে অনেক লম্বা সময়ের দিকে তাকাতে। মানুষের সঙ্গে আল্লাহর আচরণের পুরো ধারার পাশে রেখে একটি ধাক্কাকে মাপতে। দুঃখ করা চলে। সত্য নিয়ে হতাশ হওয়া চলে না।"
+          },
+          {
+            "en": "As-Sa'di's two words for the journey, bodies and hearts, also describe how the verse can be carried today. Few readers will walk through the lands of Thamud, but each has a past of their own: hardships that once seemed endless, and successes won by wrong that once seemed secure. Looking back at them with the heart, and not only with the eyes, is a small form of the travel the verse commands. The end, as the verse says, is what shows how each road ran.",
+            "bn": "যাত্রার জন্য সা'দীর দুটি শব্দ, শরীর আর অন্তর, আজকের পাঠকের কাছে আয়াতটি কীভাবে পৌঁছাতে পারে তারও ইঙ্গিত দেয়। খুব কম পাঠকই সামূদের দেশে হেঁটে যাবেন। কিন্তু প্রত্যেকের নিজের একটা অতীত আছে। সেখানে এমন বিপদ আছে, যা একসময় শেষ হবে না বলে মনে হয়েছিল, আর অন্যায়ে পাওয়া এমন সাফল্যও আছে, যা একসময় পাকা মনে হয়েছিল। শুধু চোখ দিয়ে নয়, অন্তর দিয়ে সেদিকে ফিরে তাকানো, আয়াতের আদেশ করা ভ্রমণেরই এক ছোট রূপ। আয়াত যেমন বলে, কোন পথ কোথায় গিয়ে ঠেকল, তা দেখায় তার পরিণাম।"
+          }
+        ]
+      }
+    ]
+  },
   "3:139": {
     "sections": [
       {
