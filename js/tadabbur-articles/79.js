@@ -895,6 +895,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "79:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words After the Denial",
+          "bn": "অস্বীকারের পরের তিন শব্দ"
+        },
+        "p": [
+          {
+            "en": "Thumma adbara yas'a: then he turned his back, striving. Three Arabic words carry the next step in the account of Musa (AS) and Fir'awn, and the passage has been moving quickly. In 79:17 Musa is sent to a ruler who has transgressed. In 79:18 and 79:19 he is told to offer him purification and guidance to his Lord. In 79:20 he shows him the great sign, and in 79:21 Fir'awn denies and disobeys. This verse records what he did once that refusal had been made.",
+            "bn": "সুম্মা আদবারা ইয়াস'আ: তারপর সে পিঠ ফিরিয়ে চলে গেল, চেষ্টায় লেগে। মূসা (আঃ) ও ফেরাউনের কাহিনির পরের ধাপটা এই তিনটি আরবি শব্দে। আগের আয়াতগুলো দ্রুত এগিয়েছে। ৭৯:১৭ আয়াতে মূসাকে পাঠানো হয় এমন এক শাসকের কাছে, যে সীমা ছাড়িয়েছে। ৭৯:১৮ ও ৭৯:১৯ আয়াতে তাঁকে বলা হয় তাকে পবিত্রতার আর রবের পথের দাওয়াত দিতে। ৭৯:২০ আয়াতে তিনি তাকে মহানিদর্শন দেখান, আর ৭৯:২১ আয়াতে ফেরাউন অস্বীকার করে ও অমান্য করে। প্রত্যাখ্যানের পর সে কী করল, এ আয়াত সেটাই জানায়।"
+          },
+          {
+            "en": "The verse opens with thumma, then, where 79:21 had joined its two verbs with a plain and. Two verbs follow. Adbara is built on the root d-b-r, the back: to turn so that the back faces what is being left. Yas'a, from s-'-y, covers both moving quickly and working hard at something. Which of those senses the verse intends is exactly where the commentators part company, and the sections below set out what each of the six consulted here actually wrote.",
+            "bn": "আয়াতটি শুরু হয়েছে সুম্মা দিয়ে, যার অর্থ তারপর। অথচ ৭৯:২১ আয়াত তার দুটি ক্রিয়া জুড়েছিল সাধারণ ওয়া, অর্থাৎ ‘এবং’ দিয়ে। এরপর আসে দুটি ক্রিয়া। আদবারা এসেছে দাল-বা-রা ধাতু থেকে, যার মূলে আছে পিঠ। মানে এমনভাবে ঘুরে যাওয়া, যাতে যা ছেড়ে যাচ্ছে তার দিকে পিঠ থাকে। ইয়াস'আ এসেছে সীন-আইন-ইয়া ধাতু থেকে। এর ভেতরে দ্রুত চলা আর কোনো কাজে খেটে যাওয়া, দুটো অর্থই আছে। আয়াতে কোন অর্থটা উদ্দেশ্য, ঠিক সেখানেই তাফসীরকারদের পথ আলাদা হয়েছে। এখানে যে ছয়টি তাফসীর দেখা হয়েছে, সেগুলোর লেখকেরা আসলে কী লিখেছেন, পরের অংশগুলোতে তা-ই সাজানো হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned Away From the Offer",
+          "bn": "দাওয়াত থেকে মুখ ফেরানো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads adbara as a turning of the will. His gloss: then he turned away, averse to what Musa (AS) had called him to, namely obedience to his Lord, fear of Him and His oneness. The items he names are the substance of the invitation itself. The offer in 79:18 and 79:19 was purification, guidance to his Lord, and the fear that such guidance brings. In at-Tabari's wording, what Fir'awn turned his back on is named as the content of that call.",
+            "bn": "তাবারী আদবারা শব্দকে দেখেন ইচ্ছার মোড় ঘোরানো হিসেবে। তাঁর ব্যাখ্যা: তারপর সে মুখ ফিরিয়ে নিল। মূসা (আঃ) তাকে যেদিকে ডেকেছিলেন, রবের আনুগত্য, তাঁর ভয় আর তাঁর একত্ব, সেসব থেকে সে বিমুখ হলো। তাবারী যে বিষয়গুলোর নাম নেন, সেগুলোই দাওয়াতের সারকথা। ৭৯:১৮ ও ৭৯:১৯ আয়াতের প্রস্তাব ছিল পবিত্রতা, রবের দিকে পথনির্দেশ, আর সেই পথনির্দেশ থেকে জন্মানো ভয়। তাবারীর ভাষায় ফেরাউন যার দিকে পিঠ ফেরাল, তা ওই দাওয়াতেরই বিষয়বস্তু।"
+          },
+          {
+            "en": "Three others put it in a single word. Al-Baghawi: he turned and withdrew from faith. Al-Qurtubi: he turned, going back, averse to faith. The Muyassar treats 79:20 to 79:22 as a single group and summarises it in a single run: Musa showed Fir'awn the greatest sign, the staff and the hand; Fir'awn denied Allah's prophet Musa and disobeyed his Lord; then he turned, averse to faith, striving hard against Musa. Where at-Tabari lists what the call contained, these three name it simply as iman.",
+            "bn": "বাকি তিনজন কথাটা বলেন এক শব্দে। বাগাভী: সে ঘুরে গেল, ঈমান থেকে সরে গেল। কুরতুবী: সে পিছু ফিরে চলে গেল, ঈমান থেকে বিমুখ হয়ে। মুয়াসসার ৭৯:২০ থেকে ৭৯:২২ পর্যন্ত আয়াতগুলোকে এক দলে রেখে টানা এক বর্ণনায় সারকথা দেয়। মূসা ফেরাউনকে সবচেয়ে বড় নিদর্শন দেখালেন, লাঠি আর হাত। ফেরাউন আল্লাহর নবী মূসাকে মিথ্যা বলল, রবের নাফরমানি করল। তারপর ঈমান থেকে মুখ ফিরিয়ে মূসার বিরোধিতায় খেটে চলল। তাবারী দাওয়াতের ভেতরের বিষয়গুলো গুনে দেখান, আর এই তিনজন সেটাকে এক কথায় বলেন ঈমান।"
+          },
+          {
+            "en": "In these four readings the turning is a direction of the heart rather than a step across a room. That fits the root image of the verb. A person who presents his back to something no longer sees it, however clearly it stood in front of him a moment before. The sign of 79:20 had been seen. The verse does not say it was forgotten or disproved. It says he turned so that it was behind him, and then got busy with something else.",
+            "bn": "এই চারটি ব্যাখ্যায় মুখ ফেরানোটা ঘরের এক কোণ থেকে আরেক কোণে হেঁটে যাওয়া নয়, অন্তরের গতিপথ বদলানো। ক্রিয়াটির মূল ছবির সঙ্গে এটা মেলে। কোনো কিছুর দিকে যে পিঠ দেয়, সে আর তা দেখতে পায় না, এক মুহূর্ত আগে তা যত স্পষ্টই সামনে থাকুক। ৭৯:২০ আয়াতের নিদর্শন সে দেখেছিল। আয়াত বলে না যে সে তা ভুলে গেল বা ভুল প্রমাণ করল। আয়াত বলে, সে এমনভাবে ঘুরল যে নিদর্শনটা পেছনে পড়ে রইল, তারপর অন্য কাজে ব্যস্ত হয়ে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Running From the Serpent, Some Said",
+          "bn": "সাপ দেখে পালানো, এক মত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a further view, introduced with qila, it was said, and attributed to no one: adbara yas'a means that he turned back running, fleeing from the serpent. On this reading both verbs are physical. Adbara is a literal turning of the back, and yas'a takes its sense of moving fast. The definite word al-hayya, the serpent, points back to the great sign; the Muyassar names that sign as the staff and the hand, and the sign itself belongs to the reflection on 79:20.",
+            "bn": "কুরতুবী আরেকটি মত উল্লেখ করেন ‘কীলা’, অর্থাৎ ‘বলা হয়েছে’ কথাটি দিয়ে, কারও নামে নয়। সে মত অনুযায়ী আদবারা ইয়াস'আ মানে সে সাপের ভয়ে পিছু ফিরে দৌড়ে পালাল। এ ব্যাখ্যায় দুটি ক্রিয়াই শারীরিক। আদবারা আক্ষরিক অর্থে পিঠ ফেরানো, আর ইয়াস'আ নিয়েছে দ্রুত চলার অর্থ। আল-হাইয়া শব্দটি নির্দিষ্ট রূপে এসেছে, তাই তা আগের মহানিদর্শনের দিকে ইঙ্গিত করে। মুয়াসসার সেই নিদর্শনের নাম বলে লাঠি আর হাত। নিদর্শনের আলোচনা ৭৯:২০ আয়াতের নিজস্ব প্রতিফলনে।"
+          },
+          {
+            "en": "It should be weighed as al-Qurtubi presents it. He gives it last, after his main gloss of turning from faith and after a second unnamed view, and he names no one who held it. It stands, then, as a minority view beside the main reading, recorded here and not promoted. One point is clear on either reading: the one who turns and runs is Fir'awn. Musa (AS) is the one calling throughout the passage, and nothing in these readings places any fault on him.",
+            "bn": "কুরতুবী যেভাবে মতটা এনেছেন, সেভাবেই এর ওজন ধরা উচিত। তিনি এটি দেন সবার শেষে, ঈমান থেকে মুখ ফেরানোর মূল ব্যাখ্যার পরে, আরেকটি নামহীন মতেরও পরে। কে এ মত পোষণ করতেন, তাঁর নাম তিনি বলেননি। তাই মূল ব্যাখ্যার পাশে এটি এক সংখ্যালঘু মত হিসেবেই থাকে। এখানে তা উল্লেখ করা হলো, বাড়িয়ে তোলা হলো না। তবে যে ব্যাখ্যাই ধরা হোক, একটি কথা পরিষ্কার: যে ঘুরে দৌড়ায়, সে ফেরাউন। গোটা অংশে ডাক দিচ্ছেন মূসা (আঃ), আর এসব ব্যাখ্যার কোনোটিই তাঁর উপর কোনো দোষ চাপায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Busy in Disobedience",
+          "bn": "নাফরমানিতে ব্যস্ত থাকা"
+        },
+        "p": [
+          {
+            "en": "For the main reading, yas'a is not running but working. At-Tabari's gloss: he works in disobedience to Allah, and in what brings His displeasure upon him. He then adds that the people of interpretation said the like of what he has said, and he names one of them. The striving, on his account, is a whole course of conduct. Fir'awn does not simply withdraw from the call; he throws himself into its opposite, into what his Lord forbids and what draws His anger.",
+            "bn": "মূল ব্যাখ্যায় ইয়াস'আ মানে দৌড়ানো নয়, খেটে চলা। তাবারীর ব্যাখ্যা: সে আল্লাহর নাফরমানিতে কাজ করে চলে, আর এমন কাজে, যা তার উপর আল্লাহর অসন্তোষ ডেকে আনে। এরপর তিনি যোগ করেন, তাফসীরের আলেমরাও তাঁর মতোই বলেছেন, আর তাঁদের একজনের নাম উল্লেখ করেন। তাঁর বর্ণনায় এই চেষ্টা এক পুরো আচরণের ধারা। ফেরাউন শুধু দাওয়াত থেকে সরে দাঁড়ায় না। সে ঝাঁপিয়ে পড়ে তার উল্টো দিকে, যা তার রব নিষেধ করেছেন আর যা তাঁর ক্রোধ টেনে আনে, সেদিকে।"
+          },
+          {
+            "en": "That one is Mujahid. At-Tabari gives his comment through two chains: from Muhammad ibn 'Amr, from Abu 'Asim, from 'Isa, and from al-Harith, from al-Hasan, from Warqa', the two meeting at Ibn Abi Najih, who relays it from Mujahid. The comment is very short. On then he turned his back, striving, Mujahid said: he works corruption. One report, two chains to a single student, and a two-word Arabic gloss, ya'malu bil-fasad, which at-Tabari treats as the same sense as his own.",
+            "bn": "সেই একজন হলেন মুজাহিদ। তাবারী তাঁর কথাটি আনেন দুটি সনদে। একটি মুহাম্মাদ ইবন আমর থেকে, আবু আসিম হয়ে, ঈসা পর্যন্ত। অন্যটি হারিস থেকে, হাসান হয়ে, ওয়ারকা পর্যন্ত। দুটি সনদ মিলেছে ইবন আবী নাজীহের কাছে, যিনি কথাটি মুজাহিদ থেকে বর্ণনা করেন। কথাটি খুব ছোট। ‘তারপর সে পিঠ ফিরিয়ে চেষ্টায় লাগল’ প্রসঙ্গে মুজাহিদ বলেন: সে ফাসাদের কাজ করে। একটি বর্ণনা, এক ছাত্র পর্যন্ত দুটি সনদ, আর দুই শব্দের আরবি ব্যাখ্যা: ইয়া'মালু বিল-ফাসাদ। তাবারী একে নিজের ব্যাখ্যার সমার্থক বলেই ধরেন।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi use nearly Mujahid's words and add a place: he works corruption in the land. The two glosses, disobedience and corruption, sit close together. One names the deed as it stands before Allah; the other names what the deed does to the earth and the people on it. None of them sets the two against each other, and they are not set against each other here. Between them they describe a man whose refusal became a programme.",
+            "bn": "বাগাভী ও কুরতুবী প্রায় মুজাহিদের ভাষাই ব্যবহার করেন, শুধু একটি জায়গার কথা যোগ করেন: সে দেশে ফাসাদের কাজ করে। নাফরমানি আর ফাসাদ, দুই ব্যাখ্যা খুব কাছাকাছি। একটি কাজটাকে দেখে আল্লাহর সামনে তার অবস্থান থেকে। অন্যটি দেখে কাজটা পৃথিবী আর তার মানুষের কী ক্ষতি করে। কোনো তাফসীরকার দুটিকে পরস্পরের বিরুদ্ধে দাঁড় করাননি, এখানেও করা হচ্ছে না। দুটি মিলে এমন এক মানুষের ছবি আঁকে, যার প্রত্যাখ্যান গড়িয়ে গেছে এক পরিকল্পিত কর্মসূচিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Aimed at Musa, Aimed at Truth",
+          "bn": "নিশানা মূসা, নিশানা হক"
+        },
+        "p": [
+          {
+            "en": "Other commentators give the striving a target. The Muyassar, in the summary already quoted, says he turned from faith striving hard in opposing Musa. Al-Qurtubi records, again with it was said and without a name, that he worked to harm Musa, using a word, nikaya, for inflicting damage on an opponent. On these readings the effort that followed the refusal was not spread vaguely over the land. It was pointed at the messenger who had brought the call and the sign.",
+            "bn": "কয়েকজন তাফসীরকার এই চেষ্টার একটা নিশানা দেখান। মুয়াসসার আগে উদ্ধৃত সারকথাতেই বলে, সে ঈমান থেকে মুখ ফিরিয়ে মূসার বিরোধিতায় প্রাণপণ খাটতে লাগল। কুরতুবী আবার ‘বলা হয়েছে’ বলে, কারও নাম না নিয়ে, একটি মত আনেন: সে মূসার ক্ষতি করার কাজে লেগে গেল। এখানে শব্দটি নিকায়া, যার অর্থ প্রতিপক্ষকে আঘাত করে ক্ষতিগ্রস্ত করা। এসব ব্যাখ্যায় প্রত্যাখ্যানের পরের পরিশ্রম গোটা দেশে এলোমেলো ছড়িয়ে থাকেনি। তা তাক করা ছিল সেই রাসূলের দিকে, যিনি দাওয়াত আর নিদর্শন নিয়ে এসেছিলেন।"
+          },
+          {
+            "en": "As-Sa'di widens the target from the man to what he carried: he exerts himself in confronting the truth and waging war on it. The word he uses, mubaraza, is the stepping out of a champion to meet an opponent in single combat. Ibn Kathir is the most concrete of all. Yas'a, he says, means meeting the truth with falsehood, and that was his gathering the magicians to confront the dazzling miracles Musa (AS) had brought. The striving, on his account, took the form of a contest staged against the sign.",
+            "bn": "সা'দী নিশানাটা মানুষ থেকে সরিয়ে নেন তাঁর বয়ে আনা জিনিসের দিকে: সে হকের মোকাবিলায় আর তার বিরুদ্ধে লড়াইয়ে প্রাণপণ খাটতে লাগল। তাঁর ব্যবহার করা শব্দ মুবারাযা, অর্থাৎ দ্বন্দ্বযুদ্ধে প্রতিপক্ষের মুখোমুখি হতে কোনো বীরের বেরিয়ে আসা। সবচেয়ে নির্দিষ্ট কথা বলেন ইবন কাসীর। তাঁর মতে ইয়াস'আ মানে বাতিল দিয়ে হকের মোকাবিলা করা। আর সেটা ছিল জাদুকরদের জড়ো করা, যাতে তারা মূসা (আঃ)-এর আনা চোখধাঁধানো মুজিযার মোকাবিলা করতে পারে। তাঁর বর্ণনায় এই চেষ্টা নিদর্শনের বিরুদ্ধে সাজানো এক প্রতিযোগিতার রূপ নিয়েছিল।"
+          },
+          {
+            "en": "Set side by side, the readings differ in where they point: disobedience to Allah, corruption in the land, harm to Musa, war on the truth, the magicians. This article leaves them as they stand, each with its name. Ibn Kathir's gathering of the magicians leans into the next verse, 79:23, where Fir'awn gathers and calls out; that verse has its own place. Here it is enough to see that every reading, whatever its target, describes effort, and effort spent against what had just been shown.",
+            "bn": "পাশাপাশি রাখলে দেখা যায়, ব্যাখ্যাগুলোর তফাত নিশানায়: আল্লাহর নাফরমানি, দেশে ফাসাদ, মূসার ক্ষতি, হকের বিরুদ্ধে লড়াই, জাদুকরদের জড়ো করা। এ লেখা এগুলোকে যার যার নামসহ যেমন আছে তেমনই রাখছে। ইবন কাসীরের জাদুকর জড়ো করার কথা ঝুঁকে আছে পরের আয়াত ৭৯:২৩-এর দিকে, যেখানে ফেরাউন লোক জড়ো করে ঘোষণা দেয়। সে আয়াতের আলোচনা তার নিজের জায়গায়। এখানে এটুকু দেখাই যথেষ্ট যে নিশানা যা-ই হোক, প্রতিটি ব্যাখ্যা পরিশ্রমের কথা বলে। আর সে পরিশ্রম খরচ হয়েছে সদ্য দেখানো সত্যের বিরুদ্ধেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing It, Refusing It",
+          "bn": "জেনেও না মানা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, in the abridged English rendering, says something on the verse just before this one, 79:21, that helps read the turning. Fir'awn's heart disbelieved, and Musa's call could not move it inwardly or outwardly. His knowing that what Musa brought was the truth did not make him a believer in it, because recognition is the knowledge of the heart, and faith is its action: complying with the truth and submitting to it. That is Ibn Kathir's explanation of one man's case, cited here as his.",
+            "bn": "ইবন কাসীর, তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি রূপে, ঠিক আগের আয়াত ৭৯:২১ প্রসঙ্গে এমন একটি কথা বলেন, যা এই মুখ ফেরানো বুঝতে সাহায্য করে। ফেরাউনের অন্তর কুফরি করল, মূসার দাওয়াত তাকে ভেতরে বা বাইরে কোথাও নাড়াতে পারল না। মূসা যা এনেছেন তা যে সত্য, এটা জানা তাকে মুমিন বানায়নি। কারণ চেনা হলো অন্তরের জ্ঞান, আর ঈমান হলো অন্তরের আমল: সত্যকে মেনে নেওয়া আর তার কাছে নত হওয়া। এটি এক ব্যক্তির ঘটনা নিয়ে ইবন কাসীরের ব্যাখ্যা, এখানে তাঁর কথা হিসেবেই উদ্ধৃত।"
+          },
+          {
+            "en": "Placed beside 79:22, the explanation gives the turning a shape. A man who knows and still refuses does not stand still. The verse that follows the refusal shows him at work, and the commentators' glosses fill in the work. This article draws no wider doctrinal conclusion from Ibn Kathir's distinction and takes no side among those who have discussed it. It is enough that, in this account, clear knowledge was present and submission was not, and the gap between them was filled with striving.",
+            "bn": "৭৯:২২ আয়াতের পাশে রাখলে এ ব্যাখ্যা মুখ ফেরানোর একটা চেহারা দেয়। যে জানে, তবু মানে না, সে স্থির হয়ে বসে থাকে না। প্রত্যাখ্যানের পরের আয়াত তাকে দেখায় কাজে ব্যস্ত, আর তাফসীরকারদের ব্যাখ্যা বলে দেয় কাজটা কী। ইবন কাসীরের এই পার্থক্য থেকে এ লেখা কোনো বড় আকিদাগত সিদ্ধান্ত টানছে না, যাঁরা এ নিয়ে আলোচনা করেছেন তাঁদের কারও পক্ষও নিচ্ছে না। এটুকুই যথেষ্ট: এই কাহিনিতে স্পষ্ট জ্ঞান ছিল, আত্মসমর্পণ ছিল না। আর দুইয়ের মাঝের ফাঁকটা ভরে উঠেছিল খাটুনিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Past King, No Present Verdict",
+          "bn": "অতীতের রাজা, আজকের রায় নয়"
+        },
+        "p": [
+          {
+            "en": "None of the six commentaries consulted here attaches a hadith to this verse, and none gives an occasion of revelation for it. No sound narration is tied to these three words, so none is cited. What the commentators offer is explanation of the words themselves, and that is what this article has set out. The Muyassar's summary, at-Tabari's report from Mujahid and the brief glosses of the others are the whole of the material, and nothing has been added to it from elsewhere.",
+            "bn": "এখানে যে ছয়টি তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি, কোনো শানে নুযূলও দেয়নি। এই তিনটি শব্দের সঙ্গে কোনো সহীহ বর্ণনা যুক্ত নেই, তাই কোনো বর্ণনা উদ্ধৃত করা হলো না। তাফসীরকারেরা যা দিয়েছেন তা শব্দগুলোরই ব্যাখ্যা, আর এ লেখা সেটাই সাজিয়েছে। মুয়াসসারের সারকথা, মুজাহিদ থেকে তাবারীর বর্ণনা আর অন্যদের সংক্ষিপ্ত ব্যাখ্যা, এই হলো পুরো উপকরণ। বাইরে থেকে এতে কিছু যোগ করা হয়নি।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: one ruler, named in 79:17, who turned from a call and spent himself against it. It licenses nothing against any living person, ruler, state or community, and gives no reader the right to name anyone today Fir'awn and treat them as condemned. The readings above name kinds of conduct, and judgement of who answers to them belongs to Allah. What a reader can take from the verse is a question turned inward.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ঠিক ততটুকুই বলে, যতটুকু তার ভাষায় আছে: একজন শাসক, যার নাম এসেছে ৭৯:১৭ আয়াতে, যে এক দাওয়াত থেকে মুখ ফিরিয়ে তার বিরুদ্ধে নিজেকে খাটিয়েছে। আজকের কোনো জীবিত মানুষ, শাসক, রাষ্ট্র বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কাউকে আজ ফেরাউন বলে দাগিয়ে দণ্ডিত ধরে নেওয়ার অধিকারও কোনো পাঠককে দেয় না। উপরের ব্যাখ্যাগুলো কিছু আচরণের নাম বলে, আর কে তার জন্য দায়ী, সে বিচার আল্লাহর। পাঠকের জন্য থাকে নিজের দিকে ফেরানো একটি প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Effort Goes Next",
+          "bn": "খাটুনি এরপর কোন দিকে"
+        },
+        "p": [
+          {
+            "en": "The same verb returns later in the surah. In 79:35 it says that on a coming Day man will remember ma sa'a, what he strove for. That verse has its own reflection, and the link is only noted here. But it frames this one. Everyone strives; the surah's question is toward what. Here the striving of one man is recorded at the moment it changed direction, just after he had been offered purification and shown a sign he could not answer.",
+            "bn": "একই ক্রিয়া সূরার পরের দিকে আবার ফিরে আসে। ৭৯:৩৫ আয়াত বলে, আগত এক দিনে মানুষ মনে করবে মা সা'আ, সে কীসের জন্য খেটেছিল। সে আয়াতের আলোচনা তার নিজের জায়গায়, এখানে কেবল যোগসূত্রটা দেখানো হলো। তবে এ যোগসূত্র এই আয়াতকে একটা কাঠামো দেয়। চেষ্টা সবাই করে, সূরার প্রশ্ন হলো কোন দিকে। এখানে এক মানুষের চেষ্টা লেখা হয়েছে ঠিক সেই মুহূর্তে, যখন তার দিক বদলে গেল। তাকে সবে পবিত্রতার দাওয়াত দেওয়া হয়েছে, এমন নিদর্শন দেখানো হয়েছে যার জবাব তার কাছে ছিল না।"
+          },
+          {
+            "en": "Ordinary life has smaller versions of the same turn. Someone points out a fault, and instead of weighing it we start assembling reasons why the person is wrong. A clear duty is put in front of us, and the energy that could have met it goes into explaining it away. The commentators' different targets are useful here: sometimes the effort runs against the truth itself, sometimes against the person who brought it, and sometimes it simply spreads into wrongdoing.",
+            "bn": "সাধারণ জীবনেও এমন মোড় ঘোরে, ছোট আকারে। কেউ আমাদের দোষ ধরিয়ে দিল, আর আমরা কথাটা ওজন না করে তিনি যে ভুল, তার কারণ জোগাড় করতে লেগে গেলাম। স্পষ্ট কোনো দায়িত্ব সামনে এল, আর যে শক্তিতে তা পালন করা যেত, সেটা খরচ হলো তাকে এড়ানোর ব্যাখ্যা বানাতে। তাফসীরকারদের ভিন্ন ভিন্ন নিশানা এখানে কাজে আসে। কখনো খাটুনিটা যায় খোদ সত্যের বিরুদ্ধে, কখনো যে সত্যটা এনেছে তার বিরুদ্ধে, আবার কখনো তা সোজা ছড়িয়ে পড়ে গুনাহের কাজে।"
+          },
+          {
+            "en": "The passage itself keeps a door in view. The offer in 79:18, would you purify yourself, was made to the very man who then turned his back, which shows that the call reaches even those who will refuse it. So the questions are simple. What have I turned my back on, and where has my effort gone since? Have I started working against something I already know to be true? And if so, what would it take to turn round and face it again?",
+            "bn": "এই অংশ নিজেই একটা দরজা খোলা রাখে। ৭৯:১৮ আয়াতের প্রস্তাব, তুমি কি পবিত্র হতে চাও, দেওয়া হয়েছিল ঠিক সেই মানুষকেই, যে পরে পিঠ ফিরিয়ে চলে গেল। বোঝা যায়, দাওয়াত তার কাছেও পৌঁছায়, যে তা ফিরিয়ে দেবে। তাই প্রশ্নগুলো সরল। আমি কীসের দিকে পিঠ ফিরিয়েছি, আর তারপর আমার খাটুনি কোথায় গেছে? যা সত্য বলে আগেই জানি, তার বিরুদ্ধেই কি কাজ শুরু করে দিয়েছি? যদি করে থাকি, তবে ঘুরে দাঁড়িয়ে আবার তার মুখোমুখি হতে আমার কী লাগবে?"
+          }
+        ]
+      }
+    ]
+  },
   "79:25": {
     "sections": [
       {

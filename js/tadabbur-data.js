@@ -40207,6 +40207,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Even the mountains will end as a mirage. Hold the things of this world lightly, and put your weight on Allah and on deeds that will still stand on that Day.",
     "lessonBn": "পাহাড়ও একদিন মরীচিকা হয়ে যাবে। দুনিয়ার জিনিস হালকা হাতে ধরুন, আর ভর রাখুন আল্লাহর উপর ও এমন আমলের উপর, যা সেদিনও টিকে থাকবে।"
+  },
+  "79:22": {
+    "reflectionEn": "He had been invited to purify himself and shown the great sign. He denied and disobeyed. Then he turned his back, striving. The refusal did not leave him idle; it sent him working the other way. The commentators name that work differently: corruption in the land, disobedience to his Lord, opposing Musa (AS), meeting the truth with falsehood. Each one is effort, and all of it spent against what he had just been shown. The verse describes one ruler of the past and licenses nothing against anyone living. But it asks me something. When I turn from a truth I have seen, where does my energy go next? Do I rest in my refusal, or start building a case against what I refused?",
+    "reflectionBn": "তাকে পবিত্র হওয়ার দাওয়াত দেওয়া হয়েছিল, মহানিদর্শনও দেখানো হয়েছিল। সে অস্বীকার করল, অমান্য করল। তারপর পিঠ ফিরিয়ে চলে গেল, আর লেগে গেল চেষ্টায়। প্রত্যাখ্যান তাকে বসিয়ে রাখেনি, উল্টো দিকে খাটিয়ে নিয়েছে। সেই খাটুনির নাম তাফসীরকারেরা দেন ভিন্ন ভিন্ন: দেশে ফাসাদ, রবের নাফরমানি, মূসা (আঃ)-এর বিরোধিতা, বাতিল দিয়ে হকের মোকাবিলা। প্রতিটিই পরিশ্রম, আর পুরোটাই খরচ হয়েছে সদ্য দেখা সত্যের বিরুদ্ধে। আয়াতটি অতীতের এক শাসকের বর্ণনা, আজকের কোনো জীবিত মানুষের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। তবু প্রশ্নটা আমার দিকে ফেরে। দেখা সত্য থেকে মুখ ফেরালে আমার শক্তি এরপর কোথায় যায়? আমি কি প্রত্যাখ্যান করেই থেমে থাকি, নাকি যা ফিরিয়ে দিয়েছি তার বিরুদ্ধে যুক্তি সাজাতে লেগে যাই?",
+    "pointsEn": [
+      "Which truth have I turned my back on, and how much effort have I since spent defending that choice?",
+      "When I am corrected, do I go looking for allies against the correction instead of weighing it?",
+      "Where is my hardest work going this month: toward what I know is right, or around it?",
+      "Is there someone whose good advice I now oppose simply because I once refused it?",
+      "What would it take for me to turn back toward a truth I walked away from?"
+    ],
+    "pointsBn": [
+      "কোন সত্য থেকে আমি পিঠ ফিরিয়েছি, আর সেই সিদ্ধান্তের পক্ষে সাফাই গাইতে তারপর কত পরিশ্রম করেছি?",
+      "কেউ আমার ভুল ধরিয়ে দিলে আমি কি কথাটা ওজন করে দেখি, নাকি তার বিরুদ্ধে দলে লোক খুঁজতে নামি?",
+      "এ মাসে আমার সবচেয়ে বড় খাটুনি কোন দিকে যাচ্ছে: যা সঠিক জানি তার দিকে, নাকি তাকে পাশ কাটিয়ে?",
+      "এমন কেউ কি আছেন, যাঁর ভালো পরামর্শের বিরোধিতা আমি শুধু এ জন্যই করি যে একবার তা ফিরিয়ে দিয়েছিলাম?",
+      "যে সত্য থেকে সরে এসেছি, তার দিকে আবার ফিরতে আমার কী লাগবে?"
+    ],
+    "lessonEn": "Refusing the truth rarely ends in stillness; it turns into effort against it. When you have turned from something clear, turn back before your striving builds on the refusal.",
+    "lessonBn": "সত্যকে প্রত্যাখ্যান করে মানুষ খুব কমই থেমে থাকে, সেটা গড়িয়ে যায় তার বিরুদ্ধে খাটুনিতে। স্পষ্ট কিছু থেকে মুখ ফেরালে, সেই প্রত্যাখ্যানের উপর আপনার চেষ্টা দাঁড়িয়ে যাওয়ার আগেই ফিরে আসুন।"
   }
 };
 
