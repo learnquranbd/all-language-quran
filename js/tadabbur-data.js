@@ -39031,6 +39031,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You strike the spark, but Allah made the wood that holds the fire; let every flame you light remind you whose gift it is, and thank Him for it.",
     "lessonBn": "ঘষা দেন আপনি, কিন্তু যে কাঠে আগুন লুকিয়ে থাকে তা বানিয়েছেন আল্লাহ। প্রতিটি শিখা আপনাকে মনে করিয়ে দিক এটা কার দান, আর তার জন্য তাঁর শোকর আদায় করুন।"
+  },
+  "56:21": {
+    "reflectionEn": "The list of what is brought to the foremost runs on: couches, cups, chosen fruit, and now the meat of birds, from whatever they desire. Four words, and the last of them is desire itself. In this world desire is something to be watched, trimmed and often refused. Here it is simply answered, because the Garden holds nothing that could make it wrong. A few verses later the list closes by calling all of it a reward for what they used to do. So the plate in the Garden is connected to the hunger a person held back here. What do I want badly enough to lose my footing for it? And what am I willing to leave untouched now, trusting it is kept for later?",
+    "reflectionBn": "আগে যাঁরা এগিয়ে গেছেন, তাঁদের সামনে যা আনা হবে তার তালিকা চলছে। আসন, পানপাত্র, বেছে নেওয়া ফল, আর এখন পাখির গোশত, যা তাঁদের মন চায়। চার শব্দের আয়াত, তার শেষ শব্দটাই মনের চাওয়া। দুনিয়ায় এই চাওয়াকে পাহারা দিতে হয়, ছাঁটতে হয়, অনেক সময় না বলতে হয়। জান্নাতে তা সোজা পূরণ হয়, কারণ সেখানে এমন কিছুই নেই যা চাওয়াকে অন্যায় বানাতে পারে। কয়েক আয়াত পরে তালিকাটা শেষ হয় এই কথায়: সবই তাঁদের আমলের প্রতিদান। তাহলে জান্নাতের থালার সঙ্গে জুড়ে আছে সেই ক্ষুধা, যা মানুষ দুনিয়ায় সংযত রেখেছিল। কোন জিনিস আমি এত বেশি চাই যে তার জন্য পা পিছলে যেতে পারে? আর কোন জিনিস আমি আজ না ছুঁয়ে রেখে দিতে রাজি, এই ভরসায় যে তা পরের জন্য তোলা আছে?",
+    "pointsEn": [
+      "Which desire of mine this week asked for something Allah has not allowed, and did I answer it or wait?",
+      "When I sit down to eat, do I remember that the food is a gift before it is a right?",
+      "What would change in my day if I believed that what I hold back now is kept for me, not lost?",
+      "Do I speak of the delights of the Garden with longing and dignity, or with jokes and idle guesses?",
+      "Whose hunger near me could I ease today from what I have been given?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমার কোন চাওয়া এমন কিছু চেয়েছিল যা আল্লাহ অনুমতি দেননি? আমি কি সাড়া দিয়েছি, নাকি অপেক্ষা করেছি?",
+      "খেতে বসে কি মনে থাকে যে খাবারটা আমার অধিকার হওয়ার আগে আল্লাহর দান?",
+      "যদি সত্যিই বিশ্বাস করি যে আজ যা সংযত রাখছি তা হারাচ্ছি না, আমার জন্য তোলা থাকছে, তাহলে আমার দিনটা কোথায় বদলে যেত?",
+      "জান্নাতের নিয়ামতের কথা আমি কি আকাঙ্ক্ষা আর মর্যাদা নিয়ে বলি, নাকি ঠাট্টা আর অলস অনুমানে?",
+      "আমার আশেপাশে কার ক্ষুধা আজ আমি আমাকে দেওয়া রিজিক থেকে একটু মেটাতে পারি?"
+    ],
+    "lessonEn": "The Garden answers desire because nothing there can make it wrong; guard your wants here, eat with thanks, and trust that what you hold back is kept for you.",
+    "lessonBn": "জান্নাতে চাওয়া পূরণ হয়, কারণ সেখানে কিছুই তাকে অন্যায় বানাতে পারে না। দুনিয়ায় চাওয়াকে পাহারা দিন, শুকরিয়া নিয়ে খান, আর ভরসা রাখুন যে যা সংযত রাখছেন তা আপনার জন্য তোলা আছে।"
   }
 };
 

@@ -747,6 +747,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "Meat Follows the Fruit",
+          "bn": "ফলের পরে পাখির গোশত"
+        },
+        "p": [
+          {
+            "en": "Wa-lahmi tayrin mimma yashtahun: and the meat of birds, from whatever they desire. The verse sits inside the passage on the foremost, those brought near, and from 56:15 that passage lists what they are given. They sit on woven couches facing each other; youths who do not age go round them (56:17) with cups, pitchers and a drink from a flowing spring (56:18) that brings no headache and no loss of mind (56:19), and fruit of what they choose (56:20). This verse adds meat.",
+            "bn": "ওয়া লাহমি তাইরিম মিম্মা ইয়াশতাহূন: আর পাখির গোশত, যা তাঁদের মন চায়। আয়াতটি অগ্রগামী, অর্থাৎ নৈকট্যপ্রাপ্তদের প্রসঙ্গের ভেতরে। ৫৬:১৫ থেকে সেখানে গোনা হচ্ছে তাঁদের কী কী দেওয়া হবে। তাঁরা মুখোমুখি বসবেন কারুকাজ করা আসনে। চির কিশোররা তাঁদের চারপাশে ঘুরবে (৫৬:১৭), হাতে পানপাত্র, কেটলি আর ঝর্ণার প্রবাহিত পানীয় (৫৬:১৮)। সে পানীয়তে মাথা ধরে না, বুদ্ধিও লোপ পায় না (৫৬:১৯)। সঙ্গে থাকবে তাঁদের বেছে নেওয়া ফল (৫৬:২০)। এ আয়াত তালিকায় যোগ করে গোশত।"
+          },
+          {
+            "en": "Two more verses complete the list. The next, 56:22 and 56:23, names companions likened to hidden pearls, and 56:24 closes it all as a reward for what they used to do. This article keeps to the four words of 56:21. The serving youths and the companions have their own pages at 56:17 and 56:22, and the fruit of 56:20 is only pointed to here. What follows is the grammar, the commentators' glosses, one graded hadith and the reports that must be held at a distance.",
+            "bn": "তালিকা পূর্ণ হয় আরও দুই জায়গায়। ৫৬:২২ ও ৫৬:২৩ আয়াতে আসে লুকিয়ে রাখা মুক্তোর মতো সঙ্গিনীদের কথা, আর ৫৬:২৪ সবকিছুকে বলে তাঁদের আমলের প্রতিদান। এ লেখা ৫৬:২১-এর চারটি শব্দের মধ্যেই থাকবে। সেবায় নিয়োজিত কিশোর আর সঙ্গিনীদের আলোচনা আছে ৫৬:১৭ ও ৫৬:২২-এর আলাদা পাতায়। ৫৬:২০-এর ফলের দিকে এখানে শুধু ইশারা করা হবে। সামনে আছে ব্যাকরণ, তাফসীরকারদের ব্যাখ্যা, মান উল্লেখসহ একটি হাদীস, আর সেই বর্ণনাগুলো যাদের দূরত্ব রেখে দেখতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried In by Serving Hands",
+          "bn": "সেবকের হাতে আনা খাবার"
+        },
+        "p": [
+          {
+            "en": "Lahm, meat, is in the genitive, and so is fakiha, fruit, in the verse before. Both continue the chain that began with bi-akwabin, with cups, in 56:18: the youths go round them with cups, and with fruit, and with meat. At-Tabari says exactly this: and they also go round them with the meat of birds, of the birds their souls desire. His word also points back to the servers of 56:17. The meat is not something the people of the Garden go and fetch; it is brought to them.",
+            "bn": "লাহম, অর্থাৎ গোশত, শব্দটি যেরযুক্ত। আগের আয়াতের ফাকিহা, অর্থাৎ ফলও তাই। দুটোই জুড়ে আছে ৫৬:১৮-এর বি-আকওয়াবিন, মানে পানপাত্র নিয়ে, কথাটির সঙ্গে। কিশোররা তাঁদের চারপাশে ঘুরবে পানপাত্র নিয়ে, ফল নিয়ে, গোশত নিয়ে। তাবারী ঠিক এ কথাই বলেন: তারা আরও ঘুরবে পাখির গোশত নিয়ে, সেই পাখির, যা তাঁদের মন চায়। তাঁর ব্যাখ্যা ফিরে যায় ৫৬:১৭-এর সেবকদের কাছে। জান্নাতবাসীকে গোশত খুঁজে আনতে যেতে হবে না, তা তাঁদের কাছে পৌঁছে দেওয়া হবে।"
+          },
+          {
+            "en": "Al-Muyassar, which reads 56:20 to 56:24 as one passage, names the servers outright: the boys go round them with the fruit they choose and with the meat of birds their souls long for. Ibn Kathir, who also takes 56:20 and 56:21 together, glosses the first half the same way: they go round them with whatever fruit they choose. Three commentators therefore read the meat as served, the last item carried by the same hands that carried the cups. On this there is no disagreement among the sources fetched.",
+            "bn": "মুয়াসসার ৫৬:২০ থেকে ৫৬:২৪ একটি প্রসঙ্গ হিসেবে পড়ে এবং সেবকদের নাম সরাসরি বলে দেয়: কিশোররা তাঁদের চারপাশে ঘুরবে বেছে নেওয়া ফল আর মনের চাহিদামতো পাখির গোশত নিয়ে। ইবন কাসীরও ৫৬:২০ ও ৫৬:২১ একসঙ্গে ধরেন। প্রথম অংশের ব্যাখ্যায় তিনিও বলেন, তারা ঘুরবে তাঁদের পছন্দের ফল নিয়ে। তাহলে তিনজন তাফসীরকারের কাছেই গোশত পরিবেশন করা খাবার। যে হাত পানপাত্র এনেছিল, সেই হাতেই আসে তালিকার শেষ খাবার। যেসব তাফসীর এখানে দেখা হয়েছে, তাদের মধ্যে এ নিয়ে কোনো মতভেদ নেই।"
+          },
+          {
+            "en": "Tayr, birds, is left unnamed. The verse gives no species, no size and no number, and the indefinite noun leaves the field open. Mimma joins min and ma: from among what. The sentence does not promise every bird there is; it promises birds drawn from whatever they desire, so the boundary is set by the wanting, not by a menu. Yashtahun, they desire, comes from shahwa, appetite, and it is the last word of the verse. The list of food ends on the people who eat it.",
+            "bn": "তাইর, অর্থাৎ পাখি, শব্দটির কোনো নাম-পরিচয় নেই। কোন প্রজাতি, কত বড়, কয়টি, আয়াত কিছুই বলে না। অনির্দিষ্ট শব্দটা ক্ষেত্রটা খোলা রাখে। মিম্মা হলো মিন আর মা মিলে: যা থেকে। আয়াত দুনিয়ার সব পাখির ওয়াদা করছে না। ওয়াদা করছে তাঁদের চাওয়া থেকে বেছে আনা পাখির। সীমা টানে মনের চাওয়া, কোনো তালিকা নয়। ইয়াশতাহূন মানে তারা চায়, শব্দটি এসেছে শাহওয়া থেকে, যার অর্থ রুচি বা আকাঙ্ক্ষা। এটিই আয়াতের শেষ শব্দ। খাবারের তালিকা থামে যাঁরা খাবেন তাঁদের কাছে এসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chosen Fruit, Desired Meat",
+          "bn": "বাছাই করা ফল, মনের চাওয়া গোশত"
+        },
+        "p": [
+          {
+            "en": "Set 56:20 and 56:21 side by side and they are built alike: a food, then mimma, then a verb. Fruit comes from what they yatakhayyarun, select; meat from what they yashtahun, desire. Ibn Kathir draws a ruling from the first half: the verse, he says, is evidence that it is permitted to eat fruit by picking among it. The narrations he adds in support concern fruit and belong with 56:20, so they are left there; the same goes for a dream report he places beside the fruit.",
+            "bn": "৫৬:২০ আর ৫৬:২১ পাশাপাশি রাখলে দেখা যায় দুটো একই ছাঁচে গড়া: প্রথমে একটি খাবার, তারপর মিম্মা, তারপর একটি ক্রিয়া। ফল আসে তাঁরা যা ইয়াতাখাইয়ারূন, অর্থাৎ বেছে নেন, তা থেকে। গোশত আসে তাঁরা যা ইয়াশতাহূন, অর্থাৎ মন চায়, তা থেকে। ইবন কাসীর প্রথম অংশ থেকে একটি বিধান বের করেন। তাঁর মতে আয়াতটি প্রমাণ করে, ফলের মধ্য থেকে বেছে বেছে খাওয়া জায়েয। সমর্থনে তিনি যেসব বর্ণনা আনেন, সেগুলো ফল নিয়ে, তাই সেগুলোর জায়গা ৫৬:২০। ফলের পাশে রাখা একটি স্বপ্নের বর্ণনার বেলায়ও একই কথা।"
+          },
+          {
+            "en": "Why the verb changes from selecting to desiring, none of the commentators fetched for this verse says, and this article will not invent a reason. What can be said is only what the words carry. One verb names a choice made among things already laid out; the other names an appetite that rises in the self. Taken together, the two verses cover both ways a person comes to food: picking from what is in front of him, and wanting what is not yet there.",
+            "bn": "বেছে নেওয়া থেকে মনের চাওয়ায় ক্রিয়াটি কেন বদলাল, এ আয়াতের জন্য দেখা কোনো তাফসীরকার তা বলেননি। এ লেখাও নিজে থেকে কোনো কারণ বানাবে না। বলা যায় শুধু শব্দ যা বহন করে, ততটুকু। একটি ক্রিয়া বোঝায় সামনে সাজানো জিনিসের মধ্য থেকে বাছাই। অন্যটি বোঝায় ভেতর থেকে জেগে ওঠা রুচি। দুই আয়াত মিলে খাবারের কাছে মানুষের পৌঁছানোর দুটো পথই ধরে রাখে। একটি হলো সামনে যা আছে তা থেকে তুলে নেওয়া, অন্যটি হলো যা এখনো আসেনি তা চাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Any Kind, Any Way Prepared",
+          "bn": "যে পাখি, যেভাবে রান্না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di spells out how wide the promise runs. From every kind of bird they desire, he writes, and from whatever sort of its meat they want, and if they wish it roasted, or cooked, or otherwise. His gloss opens three doors at once: the kind of bird, the part of it, and the way it is prepared. None of these is named in the verse, and he does not name them either; he only says that each is left to their wish.",
+            "bn": "ওয়াদাটা কতটা প্রশস্ত, সা'দী তা খুলে বলেন। তাঁর ভাষায়: যে জাতের পাখি তাঁরা চান, তার গোশতের যে অংশ তাঁরা চান, আর চাইলে ভুনা, চাইলে রান্না করা, কিংবা অন্য কোনোভাবে। তাঁর ব্যাখ্যা একসঙ্গে তিনটি দরজা খুলে দেয়: পাখির জাত, গোশতের অংশ আর রান্নার ধরন। আয়াতে এর কোনোটিরই নাম নেই, সা'দীও নাম দেন না। তিনি শুধু বলেন, প্রতিটি বিষয় তাঁদের ইচ্ছার উপর ছেড়ে দেওয়া।"
+          },
+          {
+            "en": "At-Tabari and al-Muyassar place the desire in the same spot: in the nafs, the self. At-Tabari speaks of the birds tashtahihi nufusuhum, which their souls desire; al-Muyassar of what targhabu fihi nufusuhum, what their souls long for. The phrasing matters. The measure of the dish is not a cook's plan or a fixed portion but the inner wish of the one who will eat it. In this world appetite has to ask permission; in the Garden it is the measure.",
+            "bn": "তাবারী আর মুয়াসসার চাওয়াটাকে রাখেন একই জায়গায়, নফসে, অর্থাৎ অন্তরে। তাবারী বলেন সেই পাখির কথা, যা তাঁদের নফস চায়। মুয়াসসার বলে, যার প্রতি তাঁদের নফস আগ্রহী। কথাটা গুরুত্বপূর্ণ। থালার মাপ ঠিক করে না কোনো বাবুর্চির পরিকল্পনা বা বাঁধা পরিমাণ, ঠিক করে যিনি খাবেন তাঁর অন্তরের ইচ্ছা। দুনিয়ায় রুচিকে অনুমতি নিয়ে চলতে হয়। জান্নাতে রুচিই মাপকাঠি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wish Crossing the Heart",
+          "bn": "মনে উঁকি দেওয়া ইচ্ছা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi gives one line from Ibn 'Abbas, with no chain attached: the meat of a bird crosses his heart, and it comes to be set out before him just as he desired. The gloss says nothing about the kind of bird or the cooking. It speaks of time. Between the wish and the dish there is no waiting, no asking and no labour; the thought is enough. That fits the verse's last word, yashtahun, which places the whole matter in the one who wants.",
+            "bn": "বাগাভী ইবন আব্বাস (রাঃ)-এর একটি কথা আনেন, কোনো সনদ উল্লেখ ছাড়া: পাখির গোশতের কথা তাঁর মনে উঁকি দেয়, আর সঙ্গে সঙ্গে তা তাঁর সামনে হাজির হয়, ঠিক যেমনটি তিনি চেয়েছিলেন। এ ব্যাখ্যা পাখির জাত বা রান্না নিয়ে কিছু বলে না। কথা বলে সময় নিয়ে। ইচ্ছা আর থালার মাঝে কোনো অপেক্ষা নেই, চাইতে হয় না, খাটতেও হয় না। মনে আসাই যথেষ্ট। আয়াতের শেষ শব্দ ইয়াশতাহূনের সঙ্গে এ ব্যাখ্যা মেলে, কারণ সে শব্দ পুরো বিষয়টাকে রাখে যিনি চান তাঁর কাছে।"
+          },
+          {
+            "en": "Al-Baghawi then adds a second line under the words wa-yuqal, and it is said: the bird lands on the man's platter, he eats of it what he desires, and then it flies off and goes. He gives it no name and no chain, and his wording marks it as a report in circulation, not as his own reading. The verse itself says only meat of birds from whatever they desire. The flying-off belongs to the it-is-said, and should be told that way if it is told at all.",
+            "bn": "এরপর বাগাভী ওয়া ইউকাল, অর্থাৎ 'বলা হয়', কথাটি দিয়ে আরেকটি বিবরণ জুড়ে দেন: পাখিটি লোকটির থালায় এসে নামে, তিনি তা থেকে যতটা চান খান, তারপর পাখিটি উড়ে চলে যায়। এর কোনো বর্ণনাকারী বা সনদ তিনি উল্লেখ করেন না। তাঁর শব্দচয়নই বলে দেয় এটা লোকমুখে চলা কথা, তাঁর নিজের ব্যাখ্যা নয়। আয়াত শুধু বলে, পাখির গোশত, যা তাঁদের মন চায়। উড়ে যাওয়ার কথাটা 'বলা হয়'-এর অংশ। বলতে হলে সেভাবেই বলা উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Birds on the River al-Kawthar",
+          "bn": "কাওসার নহরের পাখি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens his note on this verse with a hadith from at-Tirmidhi, and Ibn Kathir brings it too. At-Tirmidhi's wording (Jami' at-Tirmidhi 2542) runs: Anas bin Malik narrated that the Messenger of Allah ﷺ was asked, \"What is al-Kawthar?\" He said: \"That is a river that Allah has given me\" (that is, in Paradise) \"whiter than milk and sweeter than honey. In it are birds whose necks are like the necks of camels.\" 'Umar said: \"Indeed this is plump and luxurious then.\" So the Messenger of Allah ﷺ said, \"Those who consume it are more [plump] than it.\"",
+            "bn": "কুরতুবী এ আয়াতের আলোচনা শুরু করেন তিরমিযীর একটি হাদীস দিয়ে, ইবন কাসীরও হাদীসটি আনেন। তিরমিযীর ভাষ্য (জামে তিরমিযী ২৫৪২) এরকম: আনাস ইবন মালিক (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ-কে জিজ্ঞেস করা হলো, \"কাওসার কী?\" তিনি বললেন: \"এটা একটি নহর, যা আল্লাহ আমাকে দিয়েছেন, জান্নাতে। দুধের চেয়ে সাদা, মধুর চেয়ে মিষ্টি। তাতে আছে এমন পাখি, যাদের গলা উটের গলার মতো।\" উমর (রাঃ) বললেন, \"তাহলে তো এগুলো বেশ নাদুসনুদুস, আরামে পালিত।\" রাসূলুল্লাহ ﷺ বললেন, \"যারা এগুলো খাবে, তারা এদের চেয়েও বেশি আরামে থাকবে।\""
+          },
+          {
+            "en": "At-Tirmidhi grades it hasan, and that is how it stands here. Ibn Kathir also gives it through Ibn Abi d-Dunya and then notes at-Tirmidhi's route and grading. The hadith is about al-Kawthar and the birds on that river; it does not mention this verse, and nothing in it was said about 56:21. The commentators place it beside the verse because both speak of birds in the Garden. Read that way, it shows that the birds of 56:21 are no figure of speech in the Prophet's ﷺ own descriptions of Paradise.",
+            "bn": "তিরমিযী হাদীসটিকে হাসান বলেছেন, এখানেও সেই মানেই রাখা হলো। ইবন কাসীর এটি ইবন আবিদ দুনইয়ার সূত্রেও আনেন, তারপর তিরমিযীর সূত্র ও তাঁর মান উল্লেখ করেন। হাদীসটি কাওসার আর সে নহরের পাখি নিয়ে। এতে এ আয়াতের উল্লেখ নেই, ৫৬:২১ নিয়ে এ কথা বলা হয়নি। দুটোই জান্নাতের পাখির কথা বলে, তাই তাফসীরকারেরা হাদীসটি আয়াতের পাশে রাখেন। সেভাবে পড়লে বোঝা যায়, জান্নাতের বর্ণনায় নবী ﷺ নিজেও পাখির কথা বলেছেন। ৫৬:২১-এর পাখি তাই নিছক উপমা নয়।"
+          },
+          {
+            "en": "Notice where the exchange ends. 'Umar remarks on the birds, and the reply turns his gaze from the bird to the one who eats it. That is the same turn the verse makes on its own, ending not on the meat but on yashtahun, the wanting of the people served. The point of the promise is not the size of a bird. It is the state of those to whom it is brought, honoured guests whose wish is met before they ask.",
+            "bn": "কথোপকথনটা কোথায় থামে, খেয়াল করুন। উমর (রাঃ) পাখি দেখে মন্তব্য করেন, আর জবাব তাঁর দৃষ্টি পাখি থেকে ঘুরিয়ে দেয় যে খাবে তার দিকে। আয়াতও নিজে একই মোড় নেয়। শেষ হয় গোশতে নয়, ইয়াশতাহূনে, অর্থাৎ যাঁদের পরিবেশন করা হচ্ছে তাঁদের চাওয়ায়। ওয়াদার আসল কথা পাখির আকার নয়। আসল কথা যাঁদের সামনে তা আনা হয়, তাঁদের অবস্থা। তাঁরা সম্মানিত অতিথি, চাওয়ার আগেই যাঁদের ইচ্ছা পূরণ হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Kept at Arm's Length",
+          "bn": "যে বর্ণনা দূরে রাখা হলো"
+        },
+        "p": [
+          {
+            "en": "The tafsirs gather more reports on the birds of the Garden, and most must be mentioned rather than quoted. Ibn Kathir relays from Imam Ahmad a report from Anas about the birds of Paradise and an exchange with Abu Bakr, and notes that Ahmad alone has it by that route; no grading is given. He relays from al-Maqdisi's book on the description of the Garden a report from Ibn 'Umar about the tree Tuba and the birds on it, and from Qatada a report about Abu Bakr introduced only with it was mentioned to us.",
+            "bn": "জান্নাতের পাখি নিয়ে তাফসীরগুলোতে আরও বর্ণনা আছে, তবে বেশিরভাগই শুধু উল্লেখ করা চলে, উদ্ধৃত করা চলে না। ইবন কাসীর ইমাম আহমাদ থেকে আনাস (রাঃ)-এর একটি বর্ণনা আনেন। বিষয় জান্নাতের পাখি আর আবু বকর (রাঃ)-এর সঙ্গে একটি কথোপকথন। তিনি জানান, এ সূত্রে বর্ণনাটি শুধু আহমাদের কাছেই আছে, কোনো মান উল্লেখ করেন না। মাকদিসীর জান্নাতের বিবরণ বিষয়ক বই থেকে তিনি ইবন উমর (রাঃ)-এর একটি বর্ণনা আনেন, তূবা গাছ আর তার উপর বসা পাখি নিয়ে। কাতাদা থেকে আনেন আবু বকর (রাঃ) সংক্রান্ত আরেকটি বর্ণনা, যার শুরু শুধু 'আমাদের কাছে উল্লেখ করা হয়েছে' দিয়ে।"
+          },
+          {
+            "en": "Two more come with warnings attached. A report from Abu Sa'id al-Khudri about a bird of Paradise and the food it yields is relayed by Ibn Kathir from Ibn Abi Hatim; Ibn Kathir then calls it very gharib and says al-Wassafi and his shaykh are both weak; al-Qurtubi gives it only as it is narrated. Al-Qurtubi also relays, through ath-Tha'labi, a report from Abu d-Darda' about the birds of the Garden, with no grading. Ibn Kathir relays from al-Hasan ibn 'Arafa a report from Ibn Mas'ud on the same theme, ungraded.",
+            "bn": "আরও দুটি বর্ণনার সঙ্গে সতর্কতা জুড়ে আছে। আবু সাঈদ খুদরী (রাঃ) থেকে একটি বর্ণনা আছে জান্নাতের এক পাখি আর তা থেকে পাওয়া খাবার নিয়ে। ইবন কাসীর এটি ইবন আবী হাতিম থেকে আনেন, তারপর বলেন হাদীসটি খুবই গরীব, আর ওয়াসসাফী ও তাঁর শায়খ দুজনই দুর্বল। কুরতুবী এটি আনেন শুধু 'বর্ণিত আছে' বলে। কুরতুবী সা'লাবীর মাধ্যমে আবুদ দারদা (রাঃ) থেকেও জান্নাতের পাখি নিয়ে একটি বর্ণনা আনেন, কোনো মান ছাড়া। ইবন কাসীর হাসান ইবন আরাফা থেকে ইবন মাসউদ (রাঃ)-এর একটি বর্ণনা আনেন একই বিষয়ে, সেটিরও মান উল্লেখ নেই।"
+          },
+          {
+            "en": "Ibn Kathir closes with a saying of Ka'b describing the birds of the Garden, and judges its chain sound as far as Ka'b. That makes it Ka'b's own words, not the Prophet's ﷺ, and it is mentioned here as such. Ma'arif al-Qur'an, on this verse, refers to a Prophetic tradition without naming where it is recorded; since it cannot be traced from the text, it is set aside. None of this changes the meaning of the verse, which the commentators above read without needing any of it.",
+            "bn": "ইবন কাসীর শেষ করেন কা'বের একটি কথা দিয়ে, যাতে জান্নাতের পাখির বর্ণনা আছে। তিনি বলেন, কা'ব পর্যন্ত এর সনদ সহীহ। অর্থাৎ এটা কা'বের নিজের কথা, নবী ﷺ-এর বাণী নয়, এখানে সেভাবেই উল্লেখ করা হলো। মাআরিফুল কুরআন এ আয়াতের আলোচনায় একটি হাদীসের দিকে ইশারা করে, কিন্তু কোথায় তা বর্ণিত, তা জানায় না। লেখা থেকে উৎস খুঁজে পাওয়া যায় না বলে সেটি বাদ রাখা হলো। এসব বর্ণনার কোনোটি আয়াতের অর্থ বদলায় না। উপরের তাফসীরকারেরা এগুলোর উপর ভর না দিয়েই আয়াতটি পড়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Desire Kept for Its Home",
+          "bn": "চাওয়ার আসল ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "Three verses on, the list closes with jaza'an bima kanu ya'malun, a reward for what they used to do (56:24). Al-Muyassar, reading 56:20 to 56:24 together, glosses it as a reward for the righteous deeds they did in the world. That line is the hinge of the whole passage; here it is only pointed to, as the frame of this verse. The meat of birds is not described as a pleasure the foremost stumble upon. It is set down at the end of a life of deeds.",
+            "bn": "তিনটি আয়াত পরে তালিকা শেষ হয় জাযাআম বিমা কানূ ইয়া'মালূন দিয়ে, তাঁদের আমলের প্রতিদান (৫৬:২৪)। মুয়াসসার ৫৬:২০ থেকে ৫৬:২৪ একসঙ্গে পড়ে এর ব্যাখ্যা দেয়: দুনিয়ায় তাঁরা যে নেক আমল করতেন, তার প্রতিদান। পুরো প্রসঙ্গের কবজা এই আয়াত। এখানে শুধু ইশারা করা হলো, কারণ এ আয়াতকে তা-ই ঘিরে রাখে। পাখির গোশত এমন কোনো আনন্দ নয় যা অগ্রগামীরা হঠাৎ পেয়ে যান। এটা রাখা হয় আমলে ভরা এক জীবনের শেষে।"
+          },
+          {
+            "en": "That gives the verse a lesson for the present without stretching it. Here, appetite has to be governed: what is lawful, how much, and when to say no. The verse does not shame desire; it promises a place where desire is simply answered. Those who keep their wants within bounds now are not killing them but sending them ahead. Speak of these delights as the Qur'an does, briefly and with dignity, without adding to what the reports say, and eat today's bread with thanks.",
+            "bn": "এতে আয়াতটিকে না টেনেও বর্তমানের জন্য একটা শিক্ষা পাওয়া যায়। দুনিয়ায় রুচিকে শাসনে রাখতে হয়: কী হালাল, কতটুকু, কখন না বলতে হবে। আয়াত চাওয়াকে লজ্জার বিষয় বানায় না। বরং এমন এক জায়গার ওয়াদা দেয়, যেখানে চাওয়া সোজা পূরণ হয়। যাঁরা আজ নিজের চাওয়াকে সীমার ভেতরে রাখেন, তাঁরা চাওয়াকে মেরে ফেলছেন না, আগেভাগে পাঠিয়ে দিচ্ছেন। কুরআন যেভাবে বলে, এসব নিয়ামতের কথা সেভাবেই বলুন: সংক্ষেপে, মর্যাদা নিয়ে, বর্ণনার বাইরে কিছু না জুড়ে। আর আজকের রুটি খান শুকরিয়া নিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "56:22": {
     "sections": [
       {
