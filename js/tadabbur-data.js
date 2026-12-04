@@ -43041,6 +43041,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not make your faith wait on a sign of your own choosing; the time you are given without one is a mercy, room to turn back before the matter is decided.",
     "lessonBn": "নিজের পছন্দের কোনো নিদর্শনের অপেক্ষায় ঈমানকে আটকে রাখবেন না। নিদর্শন ছাড়া যে সময়টুকু পাচ্ছেন, সেটাই রহমত, ফায়সালা হয়ে যাওয়ার আগে ফিরে আসার সুযোগ।"
+  },
+  "5:118": {
+    "reflectionEn": "A prophet stands before his Lord and speaks about people who made him into what he never was. He does not curse them, and he does not argue their case. He says two short sentences and stops. If You punish them, they are Your servants. If You forgive them, You are the Mighty, the Wise. Both outcomes are named, and the choice is handed back to the only One who holds it. There is no anger in the words, and no claim to decide anyone's end. I pass verdicts on other people's fates far more easily than that. When someone has wronged what I hold sacred, can I leave their end with Allah, and still wish them guidance?",
+    "reflectionBn": "একজন নবী তাঁর রবের সামনে দাঁড়িয়ে আছেন। কথা বলছেন সেই লোকদের নিয়ে, যারা তাঁকে বানিয়েছে এমন কিছু, যা তিনি কখনো ছিলেন না। তিনি তাদের অভিশাপ দেন না, আবার তাদের পক্ষে ওকালতিও করেন না। ছোট দুটি বাক্য বলে থেমে যান। আপনি যদি তাদের শাস্তি দেন, তারা তো আপনারই বান্দা। আর যদি ক্ষমা করেন, আপনিই তো মহাপরাক্রমশালী, প্রজ্ঞাময়। দুটি পরিণতিই তিনি মুখে আনেন, তারপর ফয়সালার ভার ফিরিয়ে দেন তাঁর কাছে, যাঁর হাতে আসলে তা আছে। কথায় কোনো রাগ নেই, কারও শেষ পরিণতি নিজে ঠিক করে দেওয়ার দাবিও নেই। অথচ অন্যের পরিণতি নিয়ে রায় দিতে আমার মুখে বাধে না। আমি যা পবিত্র মনে করি, কেউ তার অবমাননা করলে আমি কি তার শেষটা আল্লাহর হাতে ছেড়ে দিয়েও তার হিদায়াত কামনা করতে পারি?",
+    "pointsEn": [
+      "When I speak of someone who has gone astray, do my words sound more like a verdict or like a handing over?",
+      "Is there anyone whose final end I have already settled in my own mind, as though the decision were mine to make?",
+      "When Allah forgives, do I picture it as softness that gave way, or as the act of One whom nothing can overrule?",
+      "Have I let anger at what people believe turn into cursing them, when I could have prayed for their guidance?",
+      "When did I last ask Allah, with any real feeling, for the people around me as well as for myself?"
+    ],
+    "pointsBn": [
+      "পথ হারানো কারও কথা যখন বলি, আমার কথাগুলো কি রায়ের মতো শোনায়, নাকি আল্লাহর হাতে সঁপে দেওয়ার মতো?",
+      "এমন কেউ কি আছে, যার শেষ পরিণতি আমি মনে মনে ঠিক করে ফেলেছি, যেন ফয়সালাটা আমারই করার কথা?",
+      "আল্লাহ যখন ক্ষমা করেন, আমি কি একে নরম হয়ে হার মানা ভাবি, নাকি ভাবি এমন সত্তার কাজ, যাঁর ইচ্ছা কেউ ঠেকাতে পারে না?",
+      "মানুষের বিশ্বাস নিয়ে রাগ কি কখনো আমাকে তাদের অভিশাপ দেওয়ার দিকে ঠেলে দিয়েছে, যেখানে তাদের হিদায়াতের দোয়া করতে পারতাম?",
+      "শেষ কবে আমি নিজের পাশাপাশি আশপাশের মানুষদের জন্যও মন থেকে আল্লাহর কাছে চেয়েছি?"
+    ],
+    "lessonEn": "Leave the end of others with Allah: His punishment is never unjust, and His forgiveness comes from might and wisdom, not from weakness.",
+    "lessonBn": "অন্যের শেষ পরিণতি আল্লাহর হাতে ছেড়ে দিন। তাঁর শাস্তি কখনো অন্যায় নয়, আর তাঁর ক্ষমা আসে পরাক্রম ও প্রজ্ঞা থেকে, দুর্বলতা থেকে নয়।"
   }
 };
 

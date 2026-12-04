@@ -7991,6 +7991,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:118": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Sentences, Then Silence",
+          "bn": "দুটি বাক্য, তারপর নীরবতা"
+        },
+        "p": [
+          {
+            "en": "In tu'adhdhibhum fa-innahum 'ibaduka, wa-in taghfir lahum fa-innaka anta al-'Azizu al-Hakim: if You punish them, they are Your servants; and if You forgive them, You are the Mighty, the Wise. Eleven Arabic words make two conditional sentences, each closed by its own answer. Al-Qurtubi names the grammar and nothing more: a condition with its answer, and the second like it. These are the last words of 'Isa (AS) in the exchange that opened at 5:116 with a question about those who took him and his mother as gods besides Allah.",
+            "bn": "ইন তুআয্যিবহুম ফাইন্নাহুম ইবাদুকা, ওয়া ইন তাগফির লাহুম ফাইন্নাকা আনতাল আযীযুল হাকীম: আপনি যদি তাদের শাস্তি দেন, তারা তো আপনারই বান্দা; আর যদি ক্ষমা করেন, আপনিই তো মহাপরাক্রমশালী, প্রজ্ঞাময়। আরবিতে ১১টি শব্দ, তাতে দুটি শর্তবাক্য, প্রতিটির জবাব তার নিজের ভেতরেই। কুরতুবী এখানে শুধু ব্যাকরণটুকু বলেন: একটি শর্ত আর তার জবাব, দ্বিতীয়টিও তেমনই। ৫:১১৬ আয়াতে যে প্রশ্ন দিয়ে কথোপকথন শুরু হয়েছিল, এ হলো তার শেষে ঈসা (আঃ)-এর শেষ কথা। প্রশ্নটি ছিল তাদের নিয়ে, যারা আল্লাহকে ছেড়ে তাঁকে আর তাঁর মাকে ইলাহ বানিয়েছিল।"
+          },
+          {
+            "en": "The verse before it, 5:117, is his account of his own part: he told them only what he was commanded, and he was a witness over them while he lived among them. That account is closed there. Here he turns from what he did to what will be done with them, and he puts it as two conditions, naming both outcomes and choosing neither. Al-Muyassar sums up the whole verse as praise of Allah for His wisdom, His justice and the completeness of His knowledge. Allah's reply follows in 5:119.",
+            "bn": "আগের আয়াত ৫:১১৭-এ তিনি নিজের দায়ের হিসাব দিয়েছেন: যা আদেশ পেয়েছিলেন, তা-ই তাদের বলেছেন, আর যতদিন তাদের মাঝে ছিলেন, তাদের উপর সাক্ষী ছিলেন। সে হিসাব সেখানেই শেষ। এখানে তিনি নিজের কাজের কথা ছেড়ে আসেন তাদের সঙ্গে কী করা হবে সেই কথায়। কথাটা তিনি রাখেন দুটি শর্তে: দুই পরিণতিই উল্লেখ করেন, কোনোটিকে বেছে নেন না। মুয়াসসার পুরো আয়াতটিকে দেখে আল্লাহর প্রশংসা হিসেবে: তাঁর প্রজ্ঞা, তাঁর ইনসাফ আর তাঁর পূর্ণ জ্ঞানের প্রশংসা। আল্লাহর জবাব আসে পরের আয়াত ৫:১১৯-এ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Servants Still, Whatever They Said",
+          "bn": "যা-ই বলুক, তারা তাঁরই বান্দা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the first half closely. If You punish those who said this, by letting them die upon it, then they are Your servants: submitted to You, unable to hold back anything You intend for them, unable to ward off from themselves any harm or any decree You bring upon them. On this reading the word 'ibad is not a compliment. It states a fact of belonging and of helplessness: whatever they claimed about 'Isa (AS), they themselves remained creatures in their Lord's hand.",
+            "bn": "প্রথম অংশটি তাবারী খুঁটিয়ে পড়েন। যারা এ কথা বলেছে, তাদের যদি আপনি এর উপরই মৃত্যু দিয়ে শাস্তি দেন, তবে তারা আপনার বান্দা। আপনার কাছে তারা সমর্পিত, তাদের জন্য আপনি যা চান তা ঠেকানোর সাধ্য তাদের নেই। আপনি যে ক্ষতি বা যে ফয়সালা তাদের উপর আনেন, নিজেদের থেকে তা সরানোর ক্ষমতাও নেই। এ পাঠে ইবাদ শব্দটি প্রশংসা নয়। এতে আছে মালিকানা আর অসহায়ত্বের সত্য। ঈসা (আঃ)-কে নিয়ে তারা যা-ই দাবি করুক, নিজেরা থেকে গেছে রবের হাতের সৃষ্টি হয়েই।"
+          },
+          {
+            "en": "As-Sa'di hears a second note in the same words. They are Your servants, and You are more merciful to them than they are to themselves, and You know their states better; had they not been servants in open rebellion, You would not punish them. Al-Muyassar puts it close to that: they are Your servants, You know their states best, and You do with them what You will by Your justice. A punishment, on this reading, falls only on those who earned it, and comes from the One who knows them best.",
+            "bn": "একই শব্দে সা'দী আরেকটি সুর শোনেন। তারা আপনার বান্দা, আর আপনি তাদের প্রতি তাদের নিজেদের চেয়েও বেশি দয়ালু, তাদের অবস্থাও আপনিই বেশি জানেন। তারা যদি খোলাখুলি নাফরমান বান্দা না হতো, আপনি তাদের শাস্তি দিতেন না। মুয়াসসারের কথাও কাছাকাছি: তারা আপনার বান্দা, তাদের হাল আপনিই সবচেয়ে ভালো জানেন, আর আপনার ইনসাফ দিয়ে তাদের সঙ্গে যা চান তা-ই করেন। এ পাঠে শাস্তি নামে শুধু তাদের উপর, যারা তা অর্জন করেছে। আর তা আসে এমন সত্তার কাছ থেকে, যিনি তাদের সবচেয়ে ভালো চেনেন।"
+          },
+          {
+            "en": "Al-Qurtubi relays a third angle with \"it was said\": that 'Isa (AS) spoke by way of seeking compassion for them, as a master is appealed to on behalf of his servant, and that this is why he did not say \"they disobeyed You\". Set the three side by side and one detail stands out. Of everything he could have called them after what they said of him, he chose the word that names what ties them to Allah, not the word that names their offence.",
+            "bn": "কুরতুবী 'বলা হয়েছে' বলে তৃতীয় একটি দিক আনেন। ঈসা (আঃ) কথাটা বলেছিলেন তাদের প্রতি দয়া চেয়ে, যেমন কোনো মনিবের কাছে তার গোলামের জন্য দয়া চাওয়া হয়। এ কারণেই তিনি বলেননি, 'তারা আপনার নাফরমানি করেছে।' তিনটি কথা পাশাপাশি রাখলে একটা জিনিস চোখে পড়ে। তাঁকে নিয়ে তারা যা বলেছে, তার পরে তাদের যে নামেই ডাকা যেত। তিনি বেছে নিলেন সেই শব্দ, যা আল্লাহর সঙ্গে তাদের সম্পর্কের কথা বলে, তাদের অপরাধের নাম নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Speak of Forgiveness at All",
+          "bn": "ক্ষমার কথা উঠল কেন"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi puts the obvious question in plain words: how could he ask forgiveness for them when they were disbelievers? The commentators answer in more than one way, and they do not agree. One answer is submission. Al-Qurtubi relays that he said it handing the matter to Allah and seeking refuge from His punishment, knowing that a disbeliever is not forgiven. Al-Baghawi says it was not a request for forgiveness at all, but a surrender of the matter to His will. Ibn Kathir says the words return the will to Allah, who does what He wills and is not asked about what He does.",
+            "bn": "সোজা প্রশ্নটা বাগাভী সোজা ভাষাতেই তোলেন: তারা কাফির, তবু তিনি তাদের জন্য ক্ষমা চাইলেন কীভাবে? মুফাসসিররা এর একাধিক জবাব দেন, আর তাঁরা একমত নন। একটি জবাব হলো আত্মসমর্পণ। কুরতুবী বর্ণনা করেন, তিনি কথাটা বলেছিলেন ব্যাপারটা আল্লাহর হাতে সঁপে দিয়ে আর তাঁর শাস্তি থেকে আশ্রয় চেয়ে, অথচ জানতেন কাফিরকে ক্ষমা করা হয় না। বাগাভী বলেন, এটা আদৌ ক্ষমা প্রার্থনা নয়, বরং বিষয়টা তাঁর ইচ্ছার কাছে সঁপে দেওয়া। ইবন কাসীর বলেন, এ কথায় ইচ্ছাকে ফিরিয়ে দেওয়া হয়েছে আল্লাহর কাছে। তিনি যা চান তা-ই করেন, আর তিনি যা করেন সে বিষয়ে তাঁকে প্রশ্ন করা যায় না।"
+          },
+          {
+            "en": "A second answer divides the pronoun. Al-Qurtubi relays that \"them\" in \"if You punish them\" means those of them who died upon disbelief, while \"them\" in \"if You forgive them\" means those who repented before death, and he calls this a good reading. Al-Baghawi gives the same in short: two groups, those of them who disbelieved and those who believed. A third answer, also in al-Qurtubi, holds that 'Isa (AS) had in view sins they introduced after him while still on the pillar of his religion, and asked forgiveness for those.",
+            "bn": "দ্বিতীয় জবাবে সর্বনামটি দুই ভাগ হয়। কুরতুবী বর্ণনা করেন, 'তাদের শাস্তি দেন' কথায় 'তাদের' মানে যারা কুফরের উপর মারা গেছে। আর 'তাদের ক্ষমা করেন' কথায় 'তাদের' মানে যারা মৃত্যুর আগে তওবা করেছে। এ মতকে তিনি বলেন উত্তম। বাগাভী একই কথা সংক্ষেপে বলেন: দুটি দল, তাদের মধ্যে যারা কুফরি করেছে আর যারা ঈমান এনেছে। তৃতীয় এক জবাবও কুরতুবীতে আছে। ঈসা (আঃ)-এর মনে ছিল, তাঁর পরে তারা কিছু গুনাহ চালু করেছে, তবে তখনও তাঁর দ্বীনের মূল খুঁটির উপরই ছিল। তিনি ক্ষমা চেয়েছেন সেই গুনাহগুলোর জন্য।"
+          },
+          {
+            "en": "One view al-Qurtubi refuses outright: the claim that 'Isa (AS) did not know a disbeliever is not forgiven. He calls it the saying of someone bold against the Book of Allah, because what Allah reports is not abrogated. Whichever of the other answers a reader prefers, none of them has the prophet unaware. Al-Baghawi adds a related point: in principle the disbelievers could fall within His wisdom and the breadth of His mercy, but He has told us that He does not forgive them, and He does not break His word.",
+            "bn": "একটি মত কুরতুবী সরাসরি নাকচ করেন। মতটা হলো, ঈসা (আঃ) জানতেন না যে কাফিরকে ক্ষমা করা হয় না। কুরতুবী বলেন, এ কথা আল্লাহর কিতাবের বিরুদ্ধে দুঃসাহস দেখানো লোকের কথা, কারণ আল্লাহ যে খবর দেন, তা রহিত হয় না। বাকি জবাবগুলোর যেটাই পাঠক বেছে নিন, কোনোটিতেই নবী অজ্ঞ নন। বাগাভী এর সঙ্গে যুক্ত একটি কথা যোগ করেন। নীতিগতভাবে কাফিররাও তাঁর প্রজ্ঞা আর রহমতের প্রশস্ততার ভেতরে পড়তে পারত। কিন্তু তিনি জানিয়ে দিয়েছেন যে তাদের ক্ষমা করবেন না, আর তিনি নিজের কথার খেলাফ করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said in This World or That",
+          "bn": "দুনিয়ায় বলা, না কিয়ামতে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes forgiveness here to mean guiding them to repentance from what they said, and so covering it over. He then records as-Suddi on the verse: if You forgive them, You bring them out of the creed they held and guide them to Islam; and, as-Suddi adds, this is what 'Isa (AS) said in this world. Al-Baghawi notes that the reading \"punish them for persisting in disbelief, forgive them after they believe\" holds on as-Suddi's view, that the words came before the Day of Resurrection, because faith brings no benefit on that Day.",
+            "bn": "তাবারী এখানে ক্ষমার অর্থ ধরেন, তারা যা বলেছে তা থেকে তওবার পথে তাদের হিদায়াত দেওয়া, আর এভাবে তা ঢেকে দেওয়া। তারপর তিনি আয়াতটির উপর সুদ্দীর কথা আনেন: আপনি যদি তাদের ক্ষমা করেন, মানে তাদের ধরে রাখা বিশ্বাস থেকে বের করে এনে ইসলামের পথ দেখান। সুদ্দী আরও বলেন, এ কথা ঈসা (আঃ) বলেছিলেন দুনিয়াতে। বাগাভী লক্ষ করেন, 'কুফরে অটল থাকার জন্য শাস্তি, ঈমান আনার পরে ক্ষমা' এই ব্যাখ্যা টেকে সুদ্দীর মতের উপর। সে মতে কথাটা কিয়ামতের আগের, কারণ কিয়ামতের দিন ঈমান কোনো কাজে আসে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, following Shabbir Ahmad Usmani, places the words on the Day of Resurrection, in the gathering where no intercession for disbelievers and no appeal for mercy on their behalf will be accepted, and draws the choice of divine names from that setting. The two placements explain the same wording by different routes. One takes forgiveness as guidance still open in this life; the other reads the verse as spoken where that door has closed. Both come from the commentators, and the article leaves them side by side.",
+            "bn": "মাআরিফুল কুরআন শাব্বির আহমদ উসমানীর অনুসরণে কথাটাকে রাখে কিয়ামতের দিনে, হাশরের সেই সমাবেশে, যেখানে কাফিরদের জন্য কোনো সুপারিশ বা দয়ার আবেদন গ্রহণ করা হবে না। আল্লাহর কোন নাম বেছে নেওয়া হলো, সেটাও তারা এই প্রেক্ষাপট থেকে ব্যাখ্যা করে। দুই মতই একই শব্দের ব্যাখ্যা দেয়, তবে ভিন্ন পথে। একটিতে ক্ষমা মানে হিদায়াত, যার দরজা এই জীবনে এখনো খোলা। অন্যটিতে আয়াতের কথা বলা হচ্ছে সেখানে, যেখানে সে দরজা বন্ধ হয়ে গেছে। দুটিই মুফাসসিরদের মত, আর এ লেখা দুটিকেই পাশাপাশি রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Might Where Mercy Was Expected",
+          "bn": "যেখানে রহমতের নাম প্রত্যাশিত"
+        },
+        "p": [
+          {
+            "en": "A reader expects forgiveness to close with the Forgiving, the Merciful. Al-Qurtubi records Abu Bakr al-Anbari answering those who attacked the Qur'an on exactly that point. Moved to al-Ghafur ar-Rahim, he says, the ending would belong to the second condition alone and lose its tie to the first. Al-'Aziz al-Hakim covers both, punishment and forgiveness alike, so it suits the place better for its reach; and what bears witness to Allah's greatness and justice across the whole verse is weightier than what fits only half of it.",
+            "bn": "ক্ষমার কথার পরে পাঠক আশা করেন, শেষটা হবে ক্ষমাশীল, পরম দয়ালু নামে। কুরতুবী আবু বকর আল-আম্বারীর কথা আনেন, যিনি ঠিক এ জায়গাটা নিয়ে কুরআনের উপর আপত্তি তোলা লোকদের জবাব দিয়েছেন। তাঁর মতে, শেষটা আল-গাফুরুর রাহীম করলে তা শুধু দ্বিতীয় শর্তের সঙ্গে জুড়ত, প্রথমটির সঙ্গে তার কোনো সম্পর্ক থাকত না। আল-আযীযুল হাকীম দুটিকেই ধরে, শাস্তি আর ক্ষমা দুই-ই। তাই ব্যাপকতার কারণে এ জায়গায় এটিই বেশি মানানসই। আর যে কথা পুরো আয়াত জুড়ে আল্লাহর মহত্ত্ব ও ইনসাফের সাক্ষ্য দেয়, তা অর্ধেক আয়াতে খাপ খাওয়া কথার চেয়ে বেশি ভারী।"
+          },
+          {
+            "en": "Al-Qurtubi adds his own reason: had the verse ended with the Forgiving, the Merciful, it would suggest a prayer of forgiveness for one who died in his shirk, which cannot be. Al-'Aziz, he says, is the One from whom nothing He wills is withheld, and al-Hakim is wise in what He does. As-Sa'di reads might into the forgiveness itself: it issues from complete might and power, unlike one who pardons out of weakness, and wisdom forgives whoever brings the means of forgiveness. Ma'arif al-Qur'an likewise says His forgiveness is never a matter of being unable to do otherwise.",
+            "bn": "কুরতুবী নিজেও একটি কারণ যোগ করেন। আয়াতটি ক্ষমাশীল, পরম দয়ালু নামে শেষ হলে মনে হতো, শিরকের উপর মারা যাওয়া লোকের জন্য ক্ষমার দোয়া করা হচ্ছে, আর তা অসম্ভব। তাঁর ব্যাখ্যায় আল-আযীয তিনি, যিনি যা চান তা থেকে তাঁকে কিছুই ফেরাতে পারে না। আর আল-হাকীম তাঁর প্রতিটি কাজে প্রজ্ঞাময়। সা'দী পরাক্রমকে দেখেন ক্ষমার ভেতরেই। তাঁর ক্ষমা আসে পূর্ণ পরাক্রম আর ক্ষমতা থেকে, অক্ষম হয়ে মাফ করে দেওয়া লোকের মতো নয়। আর প্রজ্ঞার দাবি হলো, যে ক্ষমার উপকরণ নিয়ে আসে, তাকে ক্ষমা করা। মাআরিফুল কুরআনও বলে, তাঁর ক্ষমা কখনো অন্য কিছু করতে না পারার ফল নয়।"
+          },
+          {
+            "en": "Two side reports belong here only as reports. Al-Baghawi relates that Ibn Mas'ud (RA) read \"the Forgiving, the Merciful\" and that his copy had it so; al-Qurtubi, citing al-Qadi 'Iyad's al-Shifa, says a group read it that way and that it is not of the mushaf. The recited text is al-'Aziz al-Hakim. Some also proposed reading the verse as transposed, pairing forgiveness with \"they are Your servants\" and punishment with the Mighty, the Wise. Al-Qurtubi answers that taking the words in their own order is better, for the reasons already given.",
+            "bn": "এখানে দুটি পার্শ্ব বর্ণনা আসে, শুধু বর্ণনা হিসেবেই। বাগাভী বর্ণনা করেন, ইবন মাসঊদ (রাঃ) পড়তেন 'ক্ষমাশীল, পরম দয়ালু', আর তাঁর মুসহাফেও তেমনই লেখা ছিল। কুরতুবী কাজী ইয়াযের 'আশ-শিফা' থেকে বলেন, একদল এভাবে পড়েছে, তবে তা মুসহাফের অংশ নয়। তিলাওয়াত করা পাঠ হলো আল-আযীযুল হাকীম। কেউ কেউ আবার আয়াতটিকে আগপিছ করে পড়ার প্রস্তাব দিয়েছেন: ক্ষমার সঙ্গে 'তারা আপনার বান্দা', আর শাস্তির সঙ্গে মহাপরাক্রমশালী, প্রজ্ঞাময়। কুরতুবীর জবাব, আগে বলা কারণগুলোর জন্য শব্দগুলোকে তাদের নিজের ক্রমেই নেওয়া উত্তম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "O Allah, My Ummah",
+          "bn": "হে আল্লাহ, আমার উম্মত"
+        },
+        "p": [
+          {
+            "en": "Muslim records a hadith on this verse, and al-Qurtubi and al-Baghawi both bring it here, al-Baghawi through his own chain that runs through Muslim. In Muslim's wording, 'Abd Allah ibn 'Amr ibn al-'As (RA) reported that the Prophet ﷺ recited the words of Allah, Mighty and Majestic, about Ibrahim (AS), \"My Lord, they have led many of mankind astray; so whoever follows me is of me,\" to the end of the verse, and that 'Isa (AS) said, \"If You punish them, they are Your servants, and if You forgive them, You are the Mighty, the Wise.\"",
+            "bn": "এ আয়াত নিয়ে মুসলিম একটি হাদীস বর্ণনা করেছেন। কুরতুবী ও বাগাভী দুজনেই এখানে তা এনেছেন, বাগাভী তাঁর নিজের সনদে, যা মুসলিমের মধ্য দিয়ে গেছে। মুসলিমের ভাষ্যে আবদুল্লাহ ইবন আমর ইবনুল আস (রাঃ) বর্ণনা করেন, নবী ﷺ ইবরাহীম (আঃ) সম্পর্কে মহান আল্লাহর বাণী তিলাওয়াত করলেন: 'হে আমার রব, এরা বহু মানুষকে পথভ্রষ্ট করেছে; সুতরাং যে আমার অনুসরণ করে, সে আমার দলের', আয়াতের শেষ পর্যন্ত। আর ঈসা (আঃ) যা বলেছিলেন: 'আপনি যদি তাদের শাস্তি দেন, তারা তো আপনার বান্দা, আর যদি তাদের ক্ষমা করেন, তবে আপনিই মহাপরাক্রমশালী, প্রজ্ঞাময়।'"
+          },
+          {
+            "en": "\"Then he raised his hands and said, 'O Allah, my Ummah, my Ummah,' and wept. Allah, Mighty and Majestic, said, 'O Jibril, go to Muhammad, though your Lord knows best, and ask him what makes him weep.' Jibril (AS) came to him and asked him, and the Messenger of Allah ﷺ told him what he had said, though He knows best. Then Allah said, 'O Jibril, go to Muhammad and say: We will please you concerning your Ummah, and We will not grieve you.'\" It stands in Muslim's Sahih as hadith 202.",
+            "bn": "'তারপর তিনি দুই হাত তুললেন এবং বললেন, হে আল্লাহ, আমার উম্মত, আমার উম্মত, আর কাঁদলেন। মহান আল্লাহ বললেন, হে জিবরীল, মুহাম্মাদের কাছে যাও, যদিও তোমার রব সবচেয়ে ভালো জানেন, আর তাঁকে জিজ্ঞেস করো, কী তাঁকে কাঁদাচ্ছে। জিবরীল (আঃ) তাঁর কাছে এসে জিজ্ঞেস করলেন। আল্লাহর রাসূল ﷺ যা বলেছিলেন তা তাঁকে জানালেন, যদিও আল্লাহ তা ভালোই জানেন। তখন আল্লাহ বললেন, হে জিবরীল, মুহাম্মাদের কাছে যাও এবং বলো: আপনার উম্মতের ব্যাপারে আমি আপনাকে সন্তুষ্ট করব, আপনাকে কষ্ট দেব না।' সহীহ মুসলিমে হাদীসটির নম্বর ২০২।"
+          },
+          {
+            "en": "The Ibrahim verse is 14:36, and it closes differently: whoever disobeys me, You are Forgiving, Merciful. Ma'arif al-Qur'an sets the two endings against each other, noting that Ibrahim (AS) spoke in this world, where repentance was still possible. The hadith itself draws no rule from the contrast. What it records is simpler: the Prophet ﷺ heard two earlier prophets speak to their Lord about their people, raised his hands for his own people, and wept, and the answer came back as a promise.",
+            "bn": "ইবরাহীম (আঃ)-এর আয়াতটি ১৪:৩৬, আর তার সমাপ্তি ভিন্ন: যে আমার অবাধ্য হয়, আপনি তো ক্ষমাশীল, পরম দয়ালু। মাআরিফুল কুরআন দুই সমাপ্তিকে মুখোমুখি রাখে। সেখানে বলা হয়েছে, ইবরাহীম (আঃ) কথাটা বলেছিলেন দুনিয়াতে, যখন তওবার সুযোগ তখনও ছিল। হাদীসটি নিজে এ পার্থক্য থেকে কোনো বিধান বের করে না। সে যা ধরে রাখে, তা আরও সহজ। নবী ﷺ শুনলেন, আগের দুই নবী নিজেদের কওমের ব্যাপারে রবের সঙ্গে কথা বলছেন। তিনি নিজের উম্মতের জন্য হাত তুললেন, কাঁদলেন, আর জবাব এল একটি প্রতিশ্রুতি হয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi cites an-Nasa'i for a second report. In an-Nasa'i's wording, Jasra bint Dijaja said she heard Abu Dharr (RA) say: \"The Prophet ﷺ stood in prayer until morning with one verse, and the verse was: If You punish them, they are Your servants, and if You forgive them, You are the Mighty, the Wise.\" An-Nasa'i gives no grading. Ibn Kathir relays from Ahmad two longer versions of Abu Dharr's report, on what the Prophet ﷺ asked for that night, and a long report from Hudhayfa through Ibn Lahi'a; they are mentioned here only, not graded, and nothing is built on them.",
+            "bn": "কুরতুবী দ্বিতীয় একটি বর্ণনার জন্য নাসাঈর উদ্ধৃতি দেন। নাসাঈর ভাষ্যে জাসরা বিনতে দাজাজা বলেন, তিনি আবু যর (রাঃ)-কে বলতে শুনেছেন: 'নবী ﷺ একটি আয়াত নিয়ে ভোর পর্যন্ত নামাজে দাঁড়িয়ে ছিলেন। আয়াতটি ছিল: আপনি যদি তাদের শাস্তি দেন, তারা তো আপনার বান্দা, আর যদি তাদের ক্ষমা করেন, তবে আপনিই মহাপরাক্রমশালী, প্রজ্ঞাময়।' নাসাঈ এর কোনো মান উল্লেখ করেননি। ইবন কাসীর আহমাদ থেকে আবু যর (রাঃ)-এর বর্ণনার দুটি দীর্ঘ রূপ আনেন, সে রাতে নবী ﷺ কী চেয়েছিলেন সে বিষয়ে। ইবন লাহীআর সূত্রে হুযাইফা (রাঃ)-এর একটি দীর্ঘ বর্ণনাও আনেন। এগুলোর শুধু উল্লেখ রইল, মান নির্ধারিত নয়, এগুলোর উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving the End With Allah",
+          "bn": "শেষ ফয়সালা আল্লাহর হাতে"
+        },
+        "p": [
+          {
+            "en": "Handing the verdict back is not indifference to the belief. Ibn Kathir says these words also carry a disowning of those who lied against Allah and His Messenger and ascribed to Him a rival, a consort and a son, Allah being far above what they say. The plain truth about the claim was already spoken in 'Isa's (AS) own voice in 5:116 and 5:117. What this verse withholds is something else: a sentence on the people, which he leaves to the One who alone can pass it.",
+            "bn": "ফয়সালা আল্লাহর হাতে ফিরিয়ে দেওয়া মানে বিশ্বাসটির ব্যাপারে উদাসীন থাকা নয়। ইবন কাসীর বলেন, এ কথায় তাদের থেকে সম্পর্কচ্ছেদও আছে, যারা আল্লাহ ও তাঁর রাসূলের নামে মিথ্যা বলেছে, আর আল্লাহর জন্য শরিক, স্ত্রী ও সন্তান সাব্যস্ত করেছে। তারা যা বলে, আল্লাহ তার বহু ঊর্ধ্বে। দাবিটির ব্যাপারে খাঁটি সত্য ঈসা (আঃ) নিজের মুখেই বলে দিয়েছেন, ৫:১১৬ ও ৫:১১৭ আয়াতে। এ আয়াত যা নিজের হাতে নেয় না, তা অন্য জিনিস: মানুষগুলোর উপর রায়। সে রায় তিনি ছেড়ে দেন একমাত্র তাঁর হাতে, যিনি তা দিতে পারেন।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: a prophet's words before his Lord about those who took him and his mother as gods. It licenses nothing against any living person or community: no contempt, no hostility, no harm, and no private verdict on anyone's end. At-Tabari records Qatada on this verse: \"By Allah, they were not given to taunting or to cursing,\" and adds no gloss. The reader's share is the same restraint, and a prayer for guidance where a curse would come more easily.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: যারা তাঁকে আর তাঁর মাকে ইলাহ বানিয়েছিল, তাদের নিয়ে রবের সামনে একজন নবীর কথা। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। অবজ্ঞা নয়, শত্রুতা নয়, ক্ষতি নয়, কারও শেষ পরিণতি নিয়ে নিজের মনগড়া রায়ও নয়। তাবারী এ আয়াতের উপর কাতাদার কথা আনেন: 'আল্লাহর কসম, তাঁরা খোঁটা দেওয়ার লোকও ছিলেন না, অভিশাপ দেওয়ার লোকও না।' তাবারী এর কোনো ব্যাখ্যা যোগ করেননি। পাঠকের ভাগে পড়ে সেই একই সংযম, আর যেখানে অভিশাপ সহজে মুখে আসে, সেখানে হিদায়াতের দোয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "5:119": {
     "sections": [
       {
