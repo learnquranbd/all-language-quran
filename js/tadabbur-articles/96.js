@@ -155,6 +155,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "96:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Generosity Shown as Teaching",
+          "bn": "শিক্ষাদানেই দানশীলতার পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Al-ladhi 'allama bi-l-qalam: who taught by the pen. The verse is three Arabic words, and the first is a relative pronoun reaching back to the verse before it, where the Lord is called al-Akram, the Most Generous. The sentence therefore says what kind of generosity is meant. As-Sa'di's whole comment is a single line: it is of His generosity that He taught knowledge, and taught by the pen. In these opening verses the generosity named is neither wealth nor rain but teaching, and one particular instrument of it.",
+            "bn": "আল্লাযী আল্লামা বিল-কালাম: যিনি কলম দিয়ে শিখিয়েছেন। আরবিতে আয়াতটি মাত্র তিনটি শব্দের। প্রথম শব্দটি সম্বন্ধবাচক সর্বনাম, যা ফিরে যায় আগের আয়াতে, যেখানে রবকে বলা হয়েছে আল-আকরাম, সবচেয়ে দানশীল। ফলে এ বাক্যই জানিয়ে দেয়, কোন দানশীলতার কথা হচ্ছে। সা'দীর পুরো ব্যাখ্যা এক লাইনের: তাঁর দানশীলতারই অংশ যে তিনি জ্ঞান শিখিয়েছেন, আর শিখিয়েছেন কলম দিয়ে। সূরার শুরুর এ আয়াতগুলোতে দানশীলতার যে রূপ সামনে আসে, তা ধনসম্পদ বা বৃষ্টি নয়। তা হলো শেখানো, আর শেখানোর একটি নির্দিষ্ট উপকরণ।"
+          },
+          {
+            "en": "The verb 'allama, taught, has no stated object here; the next verse supplies one, teaching man what he did not know, and that verse is left for its own page. Ma'arif al-Qur'an draws a contrast inside the passage. Knowledge passes by two means, it says: by word of mouth and by the pen. The command iqra', read or recite, at the head of the surah points to the spoken way; this verse, which speaks of teaching more explicitly, names the written way, by which knowledge is recorded and handed from one generation to the next.",
+            "bn": "আল্লামা, শিখিয়েছেন, ক্রিয়াটির কর্ম এখানে উল্লেখ নেই। পরের আয়াত তা জানিয়ে দেয়: মানুষকে শিখিয়েছেন যা সে জানত না। সে আয়াতের আলোচনা তার নিজের জায়গায় হবে। মাআরিফুল কুরআন এ অংশের ভেতরেই একটা তুলনা দেখায়। তার মতে জ্ঞান পৌঁছায় দুই পথে, মুখের কথায় আর কলমে। সূরার শুরুতে ইকরা, পড়ো বা তিলাওয়াত করো, এই আদেশ ইঙ্গিত করে মৌখিক পথের দিকে। আর এ আয়াত, যেখানে শেখানোর কথা আরও স্পষ্ট, নাম নেয় লিখিত পথের, যার মাধ্যমে জ্ঞান লিখে রাখা হয় এবং এক প্রজন্ম থেকে আরেক প্রজন্মে পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Script, Writing and the Pared Reed",
+          "bn": "হরফ, লেখা আর ছাঁটা কলম"
+        },
+        "p": [
+          {
+            "en": "On what the teaching consists of, the commentators speak with one voice. At-Tabari: He taught His creation writing and script. Al-Baghawi: the verse means script and writing. Al-Qurtubi: it means script and writing, that is, He taught man to form letters with the pen. The Muyassar, glossing the whole opening passage at once, says the Most Generous taught His creation writing by the pen. For all of them the pen of this verse is the instrument people write with, and the teaching is the craft of putting words into letters.",
+            "bn": "শেখানোটা আসলে কী, এ নিয়ে তাফসীরকারেরা একই কথা বলেন। তাবারী বলেন, তিনি তাঁর সৃষ্টিকে লেখা ও হরফ আঁকা শিখিয়েছেন। বাগাভী বলেন, আয়াতের অর্থ হরফ ও লেখা। কুরতুবীও বলেন, এর মানে হরফ ও লেখা, অর্থাৎ মানুষকে তিনি কলম দিয়ে অক্ষর গড়তে শিখিয়েছেন। মুয়াসসার শুরুর পুরো অংশটির ব্যাখ্যা একসঙ্গে দিয়ে বলে, সবচেয়ে দানশীল রব তাঁর সৃষ্টিকে কলম দিয়ে লেখা শিখিয়েছেন। তাঁদের সবার কাছে এ আয়াতের কলম সেই জিনিস, যা দিয়ে মানুষ লেখে। আর শেখানো মানে কথাকে অক্ষরে বাঁধার বিদ্যা।"
+          },
+          {
+            "en": "Al-Qurtubi adds a note on the word itself. The pen is called qalam, he says, because it is pared, yuqlam, the same root as taqlim al-zufr, the trimming of a fingernail. He follows it with two lines by a later poet, who pictures the pen with its head dyed by the ink as an old man dyeing his hair to win a young bride, and then asks why he should not look upon it with reverence, when by it the written pages are raised to Allah. The lines are al-Qurtubi's ornament, not his argument.",
+            "bn": "শব্দটা নিয়েও কুরতুবী একটা কথা যোগ করেন। কলমকে কালাম বলা হয় কারণ একে ছাঁটা হয়, ইউকলামু। একই ধাতু থেকে আসে তাকলীমুয যুফর, নখ কাটা। এরপর তিনি পরবর্তী যুগের এক কবির দুটি পঙক্তি আনেন। কবি কলমকে দেখেন এমন এক বুড়োর মতো, কালি যার মাথা রাঙিয়ে দিয়েছে, যেন তরুণী বধূর মন পেতে চুলে খেজাব দিয়েছে। তারপর তিনি প্রশ্ন করেন, একে আমি শ্রদ্ধার চোখে দেখব না কেন, যখন এর মাধ্যমেই লেখা পাতাগুলো আল্লাহর কাছে উঠে যায়? পঙক্তিগুলো কুরতুবীর অলংকার, তাঁর যুক্তি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Adam, Idris, or Every Writer",
+          "bn": "আদম, ইদরীস, নাকি প্রত্যেক লেখক"
+        },
+        "p": [
+          {
+            "en": "Whom did Allah teach by the pen? Al-Qurtubi records three answers. Ka'b al-Ahbar said it was Adam (AS), because he was the first to write. Ad-Dahhak said it was Idris (AS), and that he was the first to write. The third answer, which al-Qurtubi gives without a name, takes in everyone who has ever written with a pen, because none of them learned it except by Allah's teaching; in this way, it says, Allah joined His favour on man in creating him to His favour in teaching him, and so completed the favour.",
+            "bn": "আল্লাহ কলম দিয়ে কাকে শিখিয়েছেন? কুরতুবী তিনটি জবাব উল্লেখ করেন। কা'ব আল-আহবার বলেছেন, তিনি আদম (আঃ), কারণ তিনিই প্রথম লিখেছিলেন। দাহহাক বলেছেন, তিনি ইদরীস (আঃ), আর তিনিই প্রথম লেখক। তৃতীয় জবাবটি কুরতুবী কারও নামে দেন না। এ মত অনুযায়ী কলম দিয়ে যে-ই কখনো লিখেছে, সবাই এর আওতায় পড়ে, কারণ আল্লাহ না শেখালে কেউ তা শিখত না। এভাবে আল্লাহ মানুষকে সৃষ্টি করার নিয়ামতের সঙ্গে তাকে শেখানোর নিয়ামত জুড়ে দিয়েছেন, আর নিয়ামতকে পূর্ণ করেছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reports the same disagreement, naming Ka'b al-Ahbar for Adam (AS) and ad-Dahhak for Idris (AS), and gives the third view as the skill of writing being a gift Allah grants to whomever He wills. Neither commentator weighs the first two against each other, and neither will be weighed here. What the three answers share matters more to a reader: whoever first wrote did not invent the craft. He was taught it, and so was everyone who learned it after him.",
+            "bn": "মাআরিফুল কুরআনেও একই মতভেদ এসেছে। আদম (আঃ)-এর পক্ষে কা'ব আল-আহবারের নাম, ইদরীস (আঃ)-এর পক্ষে দাহহাকের নাম। তৃতীয় মতটি সেখানে এভাবে এসেছে: লেখার বিদ্যা আল্লাহর এক দান, যাকে ইচ্ছা তিনি তা দেন। প্রথম দুই মতের মধ্যে কোনটি অগ্রগণ্য, দুই তাফসীরের কোনোটিই তা বলেনি, এখানেও বলা হবে না। পাঠকের কাছে বড় কথা হলো তিনটি জবাবের মিলটুকু। প্রথম যিনি লিখেছেন, বিদ্যাটা তিনি আবিষ্কার করেননি। তাঁকে শেখানো হয়েছিল, আর তাঁর পরে যারা শিখেছে, তাদেরও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Without It, Nothing Would Stand",
+          "bn": "কলম না থাকলে কিছুই টিকত না"
+        },
+        "p": [
+          {
+            "en": "Qatada's comment is the one early saying that both at-Tabari and al-Qurtubi bring for this verse. At-Tabari gives it with his chain, from Bishr, from Yazid, from Sa'id, from Qatada, who recited the surah's opening as far as taught by the pen and said: the pen is a great favour from Allah; without it, there would be no standing, and no living would be set right. In at-Tabari's printed text the subject of would not stand is missing. Al-Qurtubi's version, from Sa'id from Qatada, supplies it: no religion would stand.",
+            "bn": "কাতাদার একটি মন্তব্যই এমন প্রাচীন বক্তব্য, যা তাবারী ও কুরতুবী দুজনেই এ আয়াতের অধীনে আনেন। তাবারী তা আনেন নিজের সনদে: বিশর, ইয়াযীদ, সাঈদ হয়ে কাতাদা। কাতাদা সূরার শুরু থেকে কলম দিয়ে শিখিয়েছেন পর্যন্ত তিলাওয়াত করে বলেন, কলম আল্লাহর এক মহা নিয়ামত। এটা না থাকলে কিছু টিকে থাকত না, জীবনযাত্রাও ঠিকঠাক চলত না। তাবারীর ছাপা পাঠে কী টিকত না, সেই শব্দটি নেই। কুরতুবী সাঈদ থেকে কাতাদার যে পাঠ আনেন, সেখানে শব্দটি আছে: দীন টিকে থাকত না।"
+          },
+          {
+            "en": "Al-Qurtubi then spells out why. By this, he says, Allah showed the fullness of His generosity: He taught His servants what they did not know, moved them from the darkness of ignorance to the light of knowledge, and drew attention to the merit of writing, whose benefits only He can encompass. The sciences were not compiled, wisdom was not bound, the reports and sayings of earlier peoples were not kept, nor were Allah's revealed books, except by writing; and without it the affairs of religion and of the world would not be upright.",
+            "bn": "কুরতুবী এরপর কারণটা খুলে বলেন। তাঁর ভাষায়, এর মাধ্যমে আল্লাহ তাঁর দানশীলতার পূর্ণতা দেখিয়েছেন। বান্দারা যা জানত না, তা তিনি তাদের শিখিয়েছেন, অজ্ঞতার অন্ধকার থেকে জ্ঞানের আলোয় নিয়ে এসেছেন। আর লেখার মর্যাদার দিকে দৃষ্টি ফিরিয়েছেন, যার উপকার তিনি ছাড়া কেউ গুনে শেষ করতে পারে না। বিদ্যাগুলো সংকলিত হয়েছে লেখার মাধ্যমেই। প্রজ্ঞার কথা বাঁধা পড়েছে, আগের জাতিগুলোর খবর ও কথা সংরক্ষিত হয়েছে, আল্লাহর নাযিল করা কিতাবগুলোও লেখা হয়েছে এরই মাধ্যমে। লেখা না থাকলে দীন ও দুনিয়ার কোনো কাজই সোজা থাকত না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an carries the same thought into its own century and turns it into a complaint. Scholars of every age, it says, understood the pen's role in keeping and passing on knowledge and left behind a vast legacy of books, while in its own day students and scholars had neglected the skill, so that only a few among millions had mastered it. The complaint is Ma'arif's, made of its own time. The question beneath it reaches every reader who can write: what has the skill been used for?",
+            "bn": "মাআরিফুল কুরআন একই চিন্তাকে নিজের যুগে টেনে আনে, আর তা হয়ে ওঠে আক্ষেপ। তার বক্তব্য, প্রতি যুগের আলেমরা জ্ঞান রক্ষা ও পৌঁছে দেওয়ায় কলমের ভূমিকা বুঝেছিলেন, তাই বইপত্রের বিশাল ভাণ্ডার রেখে গেছেন। অথচ তার নিজের সময়ে ছাত্র ও আলেমরা এ বিদ্যাকে অবহেলা করেছেন, ফলে লাখো মানুষের মধ্যে হাতেগোনা কয়েকজনই তাতে দক্ষ। আক্ষেপটা মাআরিফের, তার নিজের সময়কে নিয়ে। কিন্তু এর নিচে যে প্রশ্ন, তা লিখতে জানা প্রত্যেক পাঠকের কাছে পৌঁছায়: এ বিদ্যা আমি কোন কাজে লাগিয়েছি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Pens in Order",
+          "bn": "পরপর তিনটি কলম"
+        },
+        "p": [
+          {
+            "en": "In a second discussion al-Qurtubi passes on, under the words our scholars said, a division of pens into three. The first is the pen Allah created by His hand and commanded to write. The second is the pens of the angels, placed in their hands, with which they write the decrees, the things that come to be, and people's deeds. The third is the pens of people, placed in their hands, with which they write their speech and reach their aims. Writing, he adds, belongs to bayan, clear expression, and bayan is particular to the children of Adam.",
+            "bn": "দ্বিতীয় আলোচনায় কুরতুবী 'আমাদের আলেমরা বলেছেন' বলে কলমের তিনটি ভাগ তুলে ধরেন। প্রথমটি সেই কলম, যা আল্লাহ নিজ হাতে সৃষ্টি করে লেখার আদেশ দিয়েছেন। দ্বিতীয়টি ফেরেশতাদের কলম, যা তাঁদের হাতে দেওয়া হয়েছে। এ দিয়ে তাঁরা তাকদীর, ঘটে চলা বিষয় আর মানুষের আমল লেখেন। তৃতীয়টি মানুষের কলম, তাদের হাতে দেওয়া হয়েছে, যা দিয়ে তারা নিজেদের কথা লেখে আর প্রয়োজন মেটায়। কুরতুবী যোগ করেন, লেখা বায়ান বা স্পষ্ট প্রকাশেরই অংশ, আর বায়ান আদমসন্তানের বিশেষ বৈশিষ্ট্য।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reproduces the three pens from al-Qurtubi. Both also mention a report from Mujahid, relayed from Abu 'Umar (Ma'arif reads Abu 'Amr), that counts the pen among four things created by Allah's hand; neither gives it a source or a grading, so it is only noted here. The pen gives its name to a later surah as well: 68:1 opens with an oath by the pen and what they inscribe, and a report at-Tabari gives from Mujahid names Nun wa-l-qalam as the next to come down.",
+            "bn": "মাআরিফুল কুরআন কুরতুবী থেকেই তিনটি কলমের কথা এনেছে। দুটিতেই মুজাহিদের একটি বর্ণনা আছে, আবু উমর থেকে (মাআরিফে আবু আমর), যাতে আল্লাহর নিজ হাতে সৃষ্ট চারটি জিনিসের মধ্যে কলমকে গোনা হয়েছে। কেউই এর সূত্র বা মান উল্লেখ করেনি, তাই এখানে কেবল উল্লেখটুকুই থাকল। কলমের নামে একটি সূরাও আছে। ৬৮:১ শুরু হয় কলম আর তারা যা লেখে তার শপথ দিয়ে। আর তাবারী মুজাহিদ থেকে যে বর্ণনা আনেন, তাতে নূন ওয়াল-কালামকে বলা হয়েছে এর পরে নাযিল হওয়া সূরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Written Above the Throne",
+          "bn": "আরশের উপরে লেখা কথা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then brings narrations about divine writing. The first is from Abu Hurayra (RA), and Muslim records it (2751) in the same Arabic wording al-Qurtubi uses. In it, when Allah created the creation, He wrote in His Book, which is with Him above the Throne: 'Verily, My mercy predominates My wrath.' Al-Bukhari has it as well (3194), opening with when Allah had completed the creation. Under a verse about the pen, the narration recalls what Allah wrote concerning Himself: that His mercy predominates.",
+            "bn": "এরপর কুরতুবী আল্লাহর লেখা নিয়ে কয়েকটি বর্ণনা আনেন। প্রথমটি আবু হুরায়রা (রাঃ) থেকে। মুসলিম তা বর্ণনা করেছেন (২৭৫১), আর কুরতুবীর আরবি শব্দও হুবহু একই। তাতে আছে, আল্লাহ যখন সৃষ্টিকে সৃষ্টি করলেন, তখন তিনি তাঁর কিতাবে লিখলেন, যা আরশের উপরে তাঁর কাছে আছে: “নিশ্চয়ই আমার রহমত আমার ক্রোধের উপর প্রবল।” বুখারীতেও আছে (৩১৯৪), শুরুটা সেখানে এমন: আল্লাহ যখন সৃষ্টির কাজ সম্পন্ন করলেন। কলমের আয়াতের নিচে বর্ণনাটি মনে করিয়ে দেয়, আল্লাহ নিজের সম্পর্কে কী লিখে রেখেছেন: তাঁর রহমতই প্রবল।"
+          },
+          {
+            "en": "Of the second al-Qurtubi says it is established, naming no collection: the first thing Allah created was the pen, and He told it to write. Abu Dawud records it (4700) from 'Ubada ibn as-Samit (RA), who told his son that he heard the Messenger of Allah ﷺ say: 'The first thing Allah created was the pen. He said to it: Write. It asked: What should I write, my Lord? He said: Write what was decreed about everything till the Last Hour comes.' Abu Dawud gives it no grading. At-Tirmidhi brings it by another route (2155) and calls it gharib from that route.",
+            "bn": "দ্বিতীয়টি সম্পর্কে কুরতুবী বলেন, এটি প্রমাণিত, তবে কোনো গ্রন্থের নাম নেন না: আল্লাহ প্রথম কলম সৃষ্টি করেন এবং তাকে লিখতে বলেন। আবু দাউদ এটি বর্ণনা করেছেন (৪৭০০) উবাদা ইবনুস সামিত (রাঃ) থেকে। তিনি ছেলেকে বলেছিলেন, তিনি রাসূলুল্লাহ ﷺ-কে বলতে শুনেছেন: “আল্লাহ সর্বপ্রথম যা সৃষ্টি করেন তা কলম। তিনি তাকে বললেন: লেখো। সে বলল: হে আমার রব, কী লিখব? তিনি বললেন: কিয়ামত কায়েম হওয়া পর্যন্ত প্রতিটি জিনিসের তাকদীর লেখো।” আবু দাউদ এর কোনো মান উল্লেখ করেননি। তিরমিযী অন্য এক সূত্রে এটি এনেছেন (২১৫৫) এবং বলেছেন, এ সূত্রে হাদিসটি গরীব।"
+          },
+          {
+            "en": "The third al-Qurtubi gives as Ibn Mas'ud's (RA), from the Sahih. It is in Muslim (2645), but there the words from the Prophet ﷺ are narrated by Hudhayfa ibn Asid al-Ghifari (RA); Ibn Mas'ud's part is his own saying that the wretched one is wretched in his mother's womb. In Hudhayfa's narration, after forty-two nights an angel is sent who asks his Lord about the child's sex, term and provision, writes what is decreed, and leaves with the scroll in his hand, adding nothing and taking nothing away. Al-Qurtubi adds 82:10 and 82:11, on the noble scribes.",
+            "bn": "তৃতীয়টি কুরতুবী আনেন ইবন মাসঊদ (রাঃ)-এর বর্ণনা হিসেবে, সহীহ থেকে। বর্ণনাটি মুসলিমে আছে (২৬৪৫), কিন্তু সেখানে নবী ﷺ-এর কথাগুলো বর্ণনা করেছেন হুযায়ফা ইবন আসীদ আল-গিফারী (রাঃ)। ইবন মাসঊদ (রাঃ)-এর অংশ তাঁর নিজের উক্তি: হতভাগা সে, যে মায়ের পেটেই হতভাগা। হুযায়ফার বর্ণনায় বিয়াল্লিশ রাত পেরোলে একজন ফেরেশতা পাঠানো হয়। তিনি রবের কাছে জানতে চান সন্তান ছেলে না মেয়ে, তার আয়ু কত, রিযিক কী। যা ফয়সালা হয় তা লিখে নেন, তারপর খাতা হাতে বেরিয়ে যান, তাতে কিছু বাড়ানো হয় না, কমানোও হয় না। কুরতুবী সঙ্গে আনেন ৮২:১০ ও ৮২:১১, সম্মানিত লেখক ফেরেশতাদের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Messenger Who Did Not Write",
+          "bn": "যে রাসূল লিখতেন না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's third discussion turns to the Messenger receiving these verses. Our scholars said, he writes, that the Arabs knew less of writing than any other people, and that among the Arabs al-Mustafa ﷺ, the Chosen, knew least of it; he was turned away from learning it so that his miracle would be more firmly established and his proof stronger. Al-Qurtubi refers back to his fuller treatment in al-'Ankabut; compare 29:48. In his reading, the Prophet's ﷺ not writing is a safeguard around the message, not a lack in the messenger.",
+            "bn": "কুরতুবীর তৃতীয় আলোচনা সেই মানুষটিকে নিয়ে, যাঁর উপর এ আয়াতগুলো নাযিল হলো। তিনি লেখেন, আমাদের আলেমরা বলেছেন, আরবরা লেখা সম্পর্কে অন্য সব জাতির চেয়ে কম জানত। আর আরবদের মধ্যে সবচেয়ে কম জানতেন আল-মুস্তফা ﷺ। লেখা শেখা থেকে তাঁকে ফিরিয়ে রাখা হয়েছিল, যাতে তাঁর মুজিযা আরও দৃঢ় হয়, তাঁর দলিল আরও মজবুত হয়। এ বিষয়ে বিস্তারিত আলোচনার জন্য কুরতুবী সূরা আনকাবূতের দিকে ইঙ্গিত করেন; দেখুন ২৯:৪৮। তাঁর ব্যাখ্যায় নবী ﷺ-এর না লেখা রাসূলের কোনো ঘাটতি নয়, বরং বার্তাকে ঘিরে রাখা এক সুরক্ষা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, adapting al-Qurtubi, finds it significant that the pen should be praised in a Book revealed to a man who did not himself read or write. He was raised among people with little access to learning, it says, and was never given the chance to become literate; then prophethood came to him with a flow of knowledge and wisdom that the finest poets and orators of Arabia could not match. Any open-minded observer, Ma'arif argues, can see that such attainments were not acquired by his own effort but granted.",
+            "bn": "মাআরিফুল কুরআন কুরতুবীর কথা ধরে বলে, তাৎপর্যপূর্ণ ব্যাপার হলো, কলমের প্রশংসা এসেছে এমন এক কিতাবে, যা নাযিল হয়েছে এমন মানুষের উপর যিনি নিজে পড়তে বা লিখতে জানতেন না। তিনি বড় হয়েছেন এমন লোকদের মধ্যে, যাদের কাছে বিদ্যার সুযোগ ছিল সামান্য। লেখাপড়া শেখার সুযোগ তিনি কখনো পাননি। তারপর নবুওয়াত এলো জ্ঞান ও প্রজ্ঞার এমন ধারা নিয়ে, আরবের সেরা কবি ও বক্তারাও যার সমকক্ষ হতে পারেনি। মাআরিফের যুক্তি, খোলা মনের যে কেউ দেখবে, এ অর্জন তাঁর নিজের চেষ্টার ফল নয়, এ ছিল দান।"
+          },
+          {
+            "en": "Writing among his Companions is another matter. Abu Dawud records (3646) from 'Abd Allah ibn 'Amr (RA) that he used to write everything he heard from the Messenger of Allah ﷺ until Quraysh objected; when he mentioned it, the Prophet ﷺ pointed to his mouth and said: 'Write, by Him in Whose hand my soul lies, only right comes out from it.' Abu Dawud gives no grading, and the narration is general, not attached to this verse. Al-Qurtubi links a different report on writing to this verse, but names no source for it, so it is only mentioned.",
+            "bn": "সাহাবিদের লেখার প্রসঙ্গ অবশ্য আলাদা। আবু দাউদ বর্ণনা করেছেন (৩৬৪৬), আবদুল্লাহ ইবন আমর (রাঃ) রাসূলুল্লাহ ﷺ থেকে যা শুনতেন সবই লিখে রাখতেন। কুরাইশরা আপত্তি করলে তিনি থেমে যান এবং বিষয়টি নবী ﷺ-কে জানান। তিনি আঙুল দিয়ে নিজের মুখের দিকে ইশারা করে বললেন: “লেখো। যাঁর হাতে আমার প্রাণ, তাঁর কসম, এ থেকে হক ছাড়া কিছু বের হয় না।” আবু দাউদ এর মান উল্লেখ করেননি, আর বর্ণনাটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। কুরতুবী লেখা নিয়ে ভিন্ন একটি বর্ণনা এ আয়াতের সঙ্গে জোড়েন, কিন্তু তার কোনো সূত্র দেন না, তাই কেবল উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Pen Placed in My Hand",
+          "bn": "আমার হাতে তুলে দেওয়া কলম"
+        },
+        "p": [
+          {
+            "en": "The verse names a tool and credits its use to Allah. Whatever I can read or write, and whoever taught me, the third answer in al-Qurtubi counts me among those taught by the pen, since none learns it except by His teaching. His list of what writing has preserved, from the sciences to the revealed books, is also a list of what reached me only because someone once wrote it down. Before I take pride in what I know, the verse asks a quieter question: who placed the pen in my hand?",
+            "bn": "আয়াতটি একটি উপকরণের নাম নেয়, আর তার ব্যবহার শেখানোর কৃতিত্ব দেয় আল্লাহকে। আমি যতটুকুই পড়তে বা লিখতে পারি, যিনিই আমাকে শিখিয়ে থাকুন, কুরতুবীর উল্লেখ করা তৃতীয় জবাব আমাকেও কলম দিয়ে শেখানো মানুষের মধ্যে গোনে। কারণ তাঁর শেখানো ছাড়া কেউ তা শেখে না। লেখা যা কিছু রক্ষা করেছে বলে কুরতুবী তালিকা দেন, বিদ্যা থেকে নাযিল হওয়া কিতাব পর্যন্ত, সেটা আমার কাছে পৌঁছানো জিনিসেরও তালিকা। কেউ লিখে রেখেছিল বলেই তা পৌঁছেছে। নিজের জ্ঞান নিয়ে গর্ব করার আগে আয়াতটি নিচু স্বরে জিজ্ঞেস করে: কলমটা আমার হাতে কে তুলে দিল?"
+          },
+          {
+            "en": "Al-Qurtubi's three pens also leave an order worth keeping in mind. The pen of decree wrote first; the angels' pens record what I do; my own pen comes last, and it writes on a page that is itself being written. Ibn Kathir ends his comment on the passage with two sayings he labels athar, one on recording knowledge and one on acting on what one knows, giving no source for either; they are noted here and nothing is built on them. What the verse itself asks is simpler: write what is true, and give thanks for having been taught to write at all.",
+            "bn": "কুরতুবীর তিনটি কলম একটা ক্রমও মনে করিয়ে দেয়। তাকদীরের কলম লিখেছে সবার আগে। ফেরেশতাদের কলম লিখে রাখছে আমি যা করি। আমার নিজের কলম আসে সবার শেষে, আর সে যে পাতায় লেখে, সেই পাতাটাও লেখা হচ্ছে। ইবন কাসীর এ অংশের আলোচনা শেষ করেন দুটি উক্তি দিয়ে, যাকে তিনি আসার বলেন। একটি জ্ঞান লিখে রাখা নিয়ে, অন্যটি জানা অনুযায়ী আমল করা নিয়ে। কোনোটিরই সূত্র তিনি দেননি, তাই এখানে কেবল উল্লেখ থাকল, এর উপর কিছু দাঁড় করানো হলো না। আয়াত নিজে যা চায় তা আরও সহজ: সত্য লিখুন, আর লিখতে শেখানো হয়েছে বলে শুকরিয়া আদায় করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "96:7": {
     "sections": [
       {

@@ -40985,6 +40985,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah swears by the fig and the olive, so let the everyday food in your hand remind you of the One who provides it, and answer it with thanks.",
     "lessonBn": "আল্লাহ তীন ও যাইতূনের শপথ করেছেন। তাই হাতের রোজকার খাবার যেন আপনাকে রিজিকদাতার কথা মনে করিয়ে দেয়, আর আপনি তার জবাব দেন শুকরিয়া দিয়ে।"
+  },
+  "96:4": {
+    "reflectionEn": "In the very first verses revealed, to a Messenger who did not write, the pen is already named. The One who taught by it has just been called the Most Generous, as if one of the first gifts worth naming is the power to set knowledge down so that it outlives the person who knew it. Almost everything I have learned from people I never met reached me because a hand once wrote it. So the pen I hold is not neutral. It records what I owe, what I promise, what I say about others and what I pass on. Is what I write true, or only something I heard? And have I ever thanked Allah for being taught to write at all?",
+    "reflectionBn": "সবার আগে যে আয়াতগুলো নাযিল হলো, আর যাঁর উপর নাযিল হলো তিনি নিজে লিখতেন না, সেখানেই কলমের নাম এসে গেছে। যিনি কলম দিয়ে শিখিয়েছেন, ঠিক আগের আয়াতে তাঁকে বলা হয়েছে সবচেয়ে দানশীল। যেন প্রথম দিকের যে দানগুলো উল্লেখ করার মতো, তার একটি হলো জ্ঞানকে লিখে রাখার ক্ষমতা, যাতে জ্ঞানী মানুষটি চলে গেলেও জ্ঞান থেকে যায়। যাদের কখনো দেখিনি, তাদের কাছ থেকে যা কিছু শিখেছি, প্রায় সবই আমার কাছে এসেছে কারণ কোনো একদিন কারও হাত তা লিখে রেখেছিল। তাই আমার হাতের কলমটা নিরপেক্ষ কোনো জিনিস নয়। আমার দেনা, আমার ওয়াদা, অন্যদের নিয়ে আমার কথা, আর আমি যা অন্যের কাছে পৌঁছে দিই, সবই সে লিখে রাখে। আমি যা লিখি তা কি সত্য, নাকি কেবল শোনা কথা? আর লিখতে যে শিখেছি, সে জন্য কি কখনো আল্লাহর শুকরিয়া আদায় করেছি?",
+    "pointsEn": [
+      "Who first taught me to read and write, and when did I last thank Allah for the teacher He sent me?",
+      "Of everything I wrote this week, messages included, how much would I be glad to find recorded for me?",
+      "Do I check what I pass on in writing, or do I forward what I have only heard?",
+      "Is there something useful I know that will be lost with me if I never write it down for others?",
+      "When I feel proud of what I know, do I remember that I was taught every letter of it?"
+    ],
+    "pointsBn": [
+      "আমাকে প্রথম পড়তে আর লিখতে কে শিখিয়েছিলেন? আল্লাহ যে শিক্ষককে পাঠিয়েছিলেন, তাঁর জন্য শেষ কবে শুকরিয়া আদায় করেছি?",
+      "মেসেজসহ এ সপ্তাহে যা কিছু লিখেছি, তার কতটুকু আমার আমলনামায় দেখতে পেলে খুশি হব?",
+      "লিখে যা অন্যের কাছে পাঠাই, তা কি যাচাই করে নিই, নাকি শুধু শোনা কথাই এগিয়ে দিই?",
+      "আমার জানা এমন কোনো উপকারী কথা কি আছে, যা অন্যদের জন্য লিখে না গেলে আমার সঙ্গেই হারিয়ে যাবে?",
+      "নিজের জ্ঞান নিয়ে যখন গর্ব জাগে, তখন কি মনে পড়ে যে এর প্রতিটি অক্ষর আমাকে শেখানো হয়েছে?"
+    ],
+    "lessonEn": "Your ability to read and write is a teaching from the Most Generous; thank Him for it by writing only what is true and beneficial.",
+    "lessonBn": "আপনার পড়তে ও লিখতে পারা সবচেয়ে দানশীল রবের শেখানো দান; শুধু সত্য ও উপকারী কথা লিখে এর শুকরিয়া আদায় করুন।"
   }
 };
 
