@@ -4179,6 +4179,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:91": {
+    "sections": [
+      {
+        "h": {
+          "en": "Enough for Us, They Said",
+          "bn": "আমাদের এটুকুই যথেষ্ট"
+        },
+        "p": [
+          {
+            "en": "Wa-idha qila lahum aminu bi-ma anzala Allah: and when it is said to them, believe in what Allah has sent down. At-Tabari names those addressed as the Jews of the Children of Israel who lived around the city to which the Messenger of Allah ﷺ had emigrated, and he glosses what Allah sent down as the Quran revealed to Muhammad ﷺ. Al-Muyassar puts the call in the mouths of some of the Muslims. Ibn Kathir widens the circle a little: the Jews and those like them among the People of the Book.",
+            "bn": "ওয়া ইযা কীলা লাহুম আমিনূ বিমা আনযালাল্লাহ: আর যখন তাদের বলা হয়, আল্লাহ যা নাযিল করেছেন তাতে ঈমান আনো। তাবারী বলেন, এখানে সম্বোধিত হলো বনী ইসরাঈলের সেই ইহুদিরা, যারা রাসূলুল্লাহ ﷺ-এর হিজরতের শহরের আশপাশে বাস করত। আল্লাহ যা নাযিল করেছেন, তাঁর ব্যাখ্যায় তা মুহাম্মাদ ﷺ-এর উপর নাযিল হওয়া কুরআন। মুয়াসসারের ভাষ্যে কথাটা বলেছিলেন কিছু মুসলমান। ইবন কাসীর পরিধিটা একটু বাড়ান: ইহুদিরা, আর আহলে কিতাবের মধ্যে তাদের মতো যারা।"
+          },
+          {
+            "en": "Their answer is short: nu'minu bi-ma unzila 'alayna, we believe in what was sent down to us. At-Tabari takes this to mean the Torah revealed to Musa (AS). Al-Baghawi and Ibn Kathir both supply the attitude behind the words with the same phrase, yakfina, it is enough for us; Ibn Kathir adds that they meant the Torah and the Injil and would acknowledge nothing else. The verse follows 2:89 and 2:90, which describe a Book they recognised and still refused. Here the refusal is given in their own words.",
+            "bn": "তাদের জবাব ছোট: নু'মিনু বিমা উনযিলা আলাইনা, আমাদের উপর যা নাযিল হয়েছে আমরা তাতে ঈমান রাখি। তাবারীর মতে এর অর্থ মূসা (আঃ)-এর উপর নাযিল হওয়া তাওরাত। বাগাভী ও ইবন কাসীর দুজনেই কথার পেছনের মনোভাবটা একই শব্দে ধরেন: ইয়াকফীনা, আমাদের এটুকুই যথেষ্ট। ইবন কাসীর যোগ করেন, তারা বোঝাত তাওরাত ও ইনজীল, এর বাইরে কিছুই স্বীকার করত না। আয়াতটি এসেছে ২:৮৯ ও ২:৯০-এর পরে, যেখানে এমন এক কিতাবের কথা আছে যা তারা চিনেও প্রত্যাখ্যান করেছিল। এখানে সেই প্রত্যাখ্যান শোনা যায় তাদের নিজের মুখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wara'ahu, Besides or After",
+          "bn": "ওয়ারাআহু: এর বাইরে, না এর পরে"
+        },
+        "p": [
+          {
+            "en": "Wa-yakfuruna bi-ma wara'ahu: and they disbelieve in what lies wara'ahu. The word usually means behind, and the commentators give it two senses here. Al-Qurtubi reports from al-Farra' that it means what is besides it, siwahu; al-Baghawi and as-Sa'di gloss it the same way, as the other books. Qatadah, Abu l-'Aliyah and ar-Rabi', in reports at-Tabari carries with their chains, say what came after it, meaning after the Torah. Ibn Kathir and al-Muyassar also read it as what came after.",
+            "bn": "ওয়া ইয়াকফুরূনা বিমা ওয়ারাআহু: আর এর ওয়ারা-তে যা আছে, তা তারা অস্বীকার করে। শব্দটির সাধারণ অর্থ পেছনে, আর এখানে তাফসীরকারেরা এর দুটি অর্থ দেন। কুরতুবী ফাররা থেকে বর্ণনা করেন, এর মানে এর বাইরে যা আছে, সিওয়াহু। বাগাভী ও সা'দীও একইভাবে ব্যাখ্যা করেন: অন্যান্য কিতাব। কাতাদা, আবুল আলিয়া ও রাবী' বলেন, এর পরে যা এসেছে, অর্থাৎ তাওরাতের পরে। তাবারী এসব বর্ণনা সনদসহ এনেছেন। ইবন কাসীর ও মুয়াসসারও অর্থ করেন, এর পরে যা এসেছে।"
+          },
+          {
+            "en": "At-Tabari prefers besides, and shows it from ordinary speech: of a man who speaks well one says, there is nothing wara' this talk, meaning he has nothing besides it. Yet his own gloss joins both senses, what is besides the Torah and what came after it of Allah's books, and al-Qurtubi, after naming both views, says simply that the meaning is one. Abu 'Ubaydah appears on both sides: al-Qurtubi lists him with Qatadah, while al-Baghawi quotes him as saying besides it, of the books. Al-Baghawi adds 23:7 as a parallel use of the word.",
+            "bn": "তাবারী 'এর বাইরে' অর্থটিকেই অগ্রাধিকার দেন, আর তা দেখান সাধারণ কথাবার্তা থেকে। কেউ সুন্দর কথা বললে আরবরা বলে, এ কথার ওয়ারা-তে কিছু নেই, অর্থাৎ এর বাইরে তার কাছে আর কিছু নেই। তবু তাঁর নিজের ব্যাখ্যায় দুই অর্থ একসঙ্গে আছে: তাওরাতের বাইরে যা, আর তার পরে আল্লাহর যত কিতাব এসেছে। কুরতুবী দুই মত উল্লেখ করে সোজা বলে দেন, অর্থ একই। আবু উবাইদাকে দুই দিকেই পাওয়া যায়। কুরতুবী তাঁকে কাতাদার পাশে রাখেন, আর বাগাভী তাঁর কথা উদ্ধৃত করেন 'এর বাইরের কিতাবসমূহ' হিসেবে। বাগাভী শব্দটির এমন ব্যবহারের নজির হিসেবে ২৩:৭ আয়াতও আনেন।"
+          },
+          {
+            "en": "Al-Qurtubi then records a note from the lexicographer al-Jawhari: wara' means behind, and it can also mean in front, so it is one of the addad, words that carry a sense and its opposite. His example is 18:79, wa-kana wara'ahum malikun, where the king lay ahead of them. Al-Qurtubi also recalls a phrase of Ibrahim (AS) in the hadith of intercession, which Muslim records in his Sahih (195) from Abu Hurayrah and Hudhayfah: 'I am not the one for that. I was only a friend from behind, behind.' The narration explains a word and is not attached to this verse.",
+            "bn": "এরপর কুরতুবী অভিধানবিদ জাওহারীর একটি মন্তব্য আনেন। ওয়ারা মানে পেছনে, আবার কখনো সামনেও। তাই এটি আদদাদ শ্রেণির শব্দ, যার মধ্যে একটি অর্থ ও তার বিপরীত অর্থ দুটোই থাকে। তাঁর উদাহরণ ১৮:৭৯: ওয়া কানা ওয়ারাআহুম মালিকুন, যেখানে বাদশাহ ছিল তাদের সামনে। কুরতুবী শাফাআতের হাদীসে ইবরাহীম (আঃ)-এর একটি কথাও স্মরণ করান। ইমাম মুসলিম তাঁর সহীহ গ্রন্থে (১৯৫) আবু হুরাইরা ও হুযাইফা (রাঃ) থেকে তা বর্ণনা করেছেন: 'আমি এর উপযুক্ত নই। আমি তো ছিলাম পেছনের, পেছনের বন্ধু।' এ বর্ণনা কেবল শব্দটি বোঝায়, এ আয়াতের সঙ্গে এর কোনো সম্পর্ক নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Truth That Agrees With Theirs",
+          "bn": "যে সত্য তাদের কিতাবেরই সায় দেয়"
+        },
+        "p": [
+          {
+            "en": "Wa-huwa al-haqqu musaddiqan li-ma ma'ahum: while it is the truth, confirming what is with them. Ibn Kathir reads the clause as a statement of what they already knew: that what was revealed to Muhammad ﷺ is the truth. Musaddiqan, he notes, is a hal, a word describing a state: the Quran is the truth in the very act of confirming the Torah and the Injil in their hands, so the proof stands against them. He sets beside it 2:146: those to whom We gave the Book recognise him as they recognise their own sons.",
+            "bn": "ওয়া হুয়াল হাক্কু মুসাদ্দিকাল লিমা মাআহুম: অথচ তা সত্য, তাদের কাছে যা আছে তার সত্যায়নকারী। ইবন কাসীর এ অংশকে পড়েন তাদের জানা কথার বিবরণ হিসেবে। তারা জানত, মুহাম্মাদ ﷺ-এর উপর যা নাযিল হয়েছে তা সত্য। তিনি বলেন, মুসাদ্দিকান শব্দটি হাল, অর্থাৎ অবস্থা বোঝায়। কুরআন সত্য ঠিক সেই অবস্থায়, যখন তা তাদের হাতের তাওরাত ও ইনজীলকে সত্যায়ন করছে। তাই প্রমাণ তাদের বিরুদ্ধেই দাঁড়িয়ে যায়। পাশে তিনি রাখেন ২:১৪৬: যাদের আমি কিতাব দিয়েছি তারা তাঁকে চেনে, যেমন চেনে নিজেদের সন্তানদের।"
+          },
+          {
+            "en": "At-Tabari, with a report from as-Suddi, identifies the truth here as the Quran, and explains why its confirming matters. The books of Allah confirm one another, he says: in the Injil and the Quran there is the same command to follow Muhammad ﷺ and believe in him as in the Torah of Musa (AS). So the Quran agrees with their book on the very point they deny. His conclusion is pointed. Their denial of the Injil and the Quran puts them in the same position toward the Torah itself, out of obstinacy toward Allah and transgression against His messengers.",
+            "bn": "তাবারী সুদ্দীর একটি বর্ণনাসহ বলেন, এখানে সত্য মানে কুরআন। সত্যায়নের ব্যাপারটা কেন গুরুত্বপূর্ণ, তাও তিনি ব্যাখ্যা করেন। আল্লাহর কিতাবগুলো একটি আরেকটির সত্যায়ন করে। মুহাম্মাদ ﷺ-এর অনুসরণ ও তাঁর প্রতি ঈমানের যে নির্দেশ মূসা (আঃ)-এর তাওরাতে আছে, ইনজীল ও কুরআনেও সেই একই নির্দেশ। অর্থাৎ ঠিক যে বিষয়টা তারা অস্বীকার করছে, সেখানেই কুরআন তাদের কিতাবের সঙ্গে একমত। তাঁর উপসংহার ধারালো। ইনজীল ও কুরআনকে অস্বীকার করে তারা খোদ তাওরাতের বেলায়ও একই অবস্থানে দাঁড়ায়। এর মূলে আল্লাহর প্রতি জেদ আর তাঁর রাসূলদের বিরুদ্ধে সীমালঙ্ঘন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Striking at One's Own Witness",
+          "bn": "নিজের সাক্ষীকেই আঘাত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws out the principle first. What is required is belief in whatever Allah has sent down, whether to them or to others, and that alone is the faith that benefits. To divide between the messengers and the books, claiming belief in some and not others, is not faith at all, he says, but disbelief itself; he cites 4:150 and 4:151, where those who say we believe in some and disbelieve in some are called the disbelievers in truth. Why believe in what came to you and reject its like? That, he says, is partisanship and following desire, not guidance.",
+            "bn": "সা'দী আগে মূলনীতিটা বের করে আনেন। আল্লাহ যা নাযিল করেছেন, তাদের উপর হোক বা অন্যদের উপর, তার সবকিছুতে ঈমান আনা জরুরি। উপকারী ঈমান কেবল এটাই। রাসূলদের মধ্যে আর কিতাবগুলোর মধ্যে ভাগাভাগি করা, কিছুতে ঈমানের দাবি আর কিছুতে নয়, তাঁর মতে এটা ঈমানই নয়, বরং খোদ কুফর। প্রমাণ হিসেবে তিনি আনেন ৪:১৫০ ও ৪:১৫১, যেখানে 'কিছু মানি, কিছু মানি না' বলা লোকদের প্রকৃত কাফির বলা হয়েছে। নিজের কাছে যা এসেছে তা মেনে তারই মতো আরেকটাকে অস্বীকার কেন? সা'দী বলেন, এ তো দলীয় গোঁড়ামি আর প্রবৃত্তির অনুসরণ, হিদায়াতের অনুসরণ নয়।"
+          },
+          {
+            "en": "His second argument is sharper. Because the Quran confirms what they hold, it is their proof for the truth of their own books, and they have no other way to establish them. To reject it, he says, is to be like a man who brings a claim with a single proof and witness, whose case stands only if that proof is sound, and who then turns on his own evidence, attacks it and calls it a lie. Is that not folly, as-Sa'di asks, and something close to madness? Their disbelief in the Quran became disbelief in what was in their own hands.",
+            "bn": "তাঁর দ্বিতীয় যুক্তি আরও ধারালো। কুরআন যেহেতু তাদের কাছে থাকা কিতাবের সত্যায়ন করে, তাই তাদের কিতাবগুলো যে সত্য তার প্রমাণই হলো কুরআন। তা প্রমাণের আর কোনো পথ তাদের নেই। সা'দী একটি উপমা দেন। এক লোক মামলা নিয়ে এসেছে, তার হাতে একটিমাত্র প্রমাণ আর একজনমাত্র সাক্ষী। প্রমাণটা টিকলে তবেই তার দাবি টেকে। অথচ সে নিজেই সেই প্রমাণের উপর হামলা করে, তাকে মিথ্যা বলে। এটা কি বোকামি আর পাগলামি নয়? কুরআনকে অস্বীকার করে তারা আসলে নিজেদের হাতের কিতাবকেই অস্বীকার করল, তাকেই ভেঙে দিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an finds three refutations in the verse. First, once the truth of the other Books rests on firm arguments, a flat refusal means nothing; if they doubted the arguments, they could have said so and looked into them. Second, those Books confirm the Torah, so denying them denies the Torah. Third, by every revealed Book killing a prophet is disbelief, and the prophets they killed were Israelites teaching by the Torah. Al-Muyassar puts the whole case in a line: had they truly believed in their own books, they would have believed in the Quran that confirmed them.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিতে তিনটি খণ্ডন দেখে। এক, অন্য কিতাবগুলোর সত্যতা যখন মজবুত যুক্তিতে প্রতিষ্ঠিত, তখন সোজা অস্বীকারের কোনো মানে নেই। যুক্তিতে সন্দেহ থাকলে তারা তা বলতে পারত, যাচাই করে নিতে পারত। দুই, সেই কিতাবগুলো তাওরাতের সত্যায়ন করে, তাই সেগুলো অস্বীকার করা মানে তাওরাতকেই অস্বীকার করা। তিন, প্রতিটি আসমানী কিতাবে নবী হত্যা কুফর। আর তারা যে নবীদের হত্যা করেছিল, তাঁরা ছিলেন বনী ইসরাঈলেরই লোক, শিক্ষা দিতেন তাওরাত দিয়ে। মুয়াসসার পুরো কথাটা এক লাইনে বলে দেয়: নিজেদের কিতাবে সত্যিই ঈমান থাকলে তারা সেই কুরআনেও ঈমান আনত, যা ওই কিতাবগুলোর সত্যায়ন করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Past Deed in Present Tense",
+          "bn": "অতীতের কাজ, বর্তমানের ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Qul fa-lima taqtuluna anbiya'a Allahi min qabl: say, then why do you kill the prophets of Allah from before? At-Tabari raises the obvious question. The verb is in the form used for the present and the future, yet min qabl places the act in the past. The scholars of Arabic, he says, differ over it. Some of the Basrans hold that the meaning is why did you kill, as in 2:102, where tatlu means what the devils recited; they argue that fa'ala and yaf'alu can share one meaning, and support it with verses of poetry, one of them by al-Hutay'ah.",
+            "bn": "কুল ফালিমা তাকতুলূনা আম্বিয়াআল্লাহি মিন কাবল: বলুন, তবে কেন তোমরা এর আগে আল্লাহর নবীদের হত্যা করো? তাবারী সহজ প্রশ্নটাই তোলেন। ক্রিয়াটি বর্তমান ও ভবিষ্যতের রূপে, অথচ মিন কাবল কাজটাকে অতীতে বসিয়ে দেয়। তিনি জানান, আরবি ভাষাবিদেরা এ নিয়ে একমত নন। বসরার কয়েকজন বলেন, এর অর্থ: কেন হত্যা করেছিলে? যেমন ২:১০২ আয়াতে তাতলূ মানে শয়তানেরা যা পাঠ করেছিল। তাঁদের যুক্তি, ফাআলা আর ইয়াফআলু, অতীত আর বর্তমানের দুই রূপ, কখনো একই অর্থ বহন করে। এর পক্ষে তাঁরা কবিতা থেকে নজির আনেন, তার একটি হুতাইআর।"
+          },
+          {
+            "en": "One of the Kufan grammarians explains it another way. The present form is how a man rebukes another for something already done, as when he says, woe to you, why do you lie? The sense is known, so the form misleads no one, and min qabl makes the past plain. Al-Qurtubi gives the grammar briefly: the future form carries the past here because min qabl removes any ambiguity, and where nothing is unclear either tense may stand for the other. He too quotes al-Hutay'ah's line, in which shahida, he testified, stands for he will testify.",
+            "bn": "কূফার একজন ব্যাকরণবিদ অন্যভাবে ব্যাখ্যা করেন। আগে করে ফেলা কোনো কাজের জন্য কাউকে তিরস্কার করতে গেলে মানুষ বর্তমানের রূপই ব্যবহার করে। যেমন বলে, আফসোস, তুমি মিথ্যা বলো কেন? অর্থটা সবার জানা, তাই রূপ দেখে কেউ ভুল বোঝে না, আর মিন কাবল অতীতটা স্পষ্ট করে দেয়। কুরতুবী ব্যাকরণটা সংক্ষেপে বলেন। মিন কাবল সব অস্পষ্টতা দূর করেছে বলেই এখানে ভবিষ্যতের রূপ অতীতের অর্থ বহন করছে। আর যেখানে কোনো অস্পষ্টতা নেই, সেখানে এক কালের রূপ অন্য কালের জায়গায় বসতে পারে। তিনিও হুতাইআর সেই চরণ উদ্ধৃত করেন, যেখানে শাহিদা, সাক্ষ্য দিল, মানে সাক্ষ্য দেবে।"
+          },
+          {
+            "en": "At-Tabari's own view is wider. Throughout al-Baqarah, he says, Allah addresses the Jews who met the Messenger ﷺ with what He did for their forebears and what their forebears did, and ascribes it to those addressed. Arabs speak this way to one another: we did such and such to you on such a day, meaning our forefathers did it to yours. Since all knew the killing was the forebears' act, min qabl could stand beside it. Al-Qurtubi records one more suggestion, under it is said, that in kuntum mu'minin means you were not believers. The readings stand side by side here, and the article takes no side.",
+            "bn": "তাবারীর নিজের মত আরও বিস্তৃত। তিনি বলেন, সূরা বাকারা জুড়ে আল্লাহ রাসূল ﷺ-এর যুগের ইহুদিদের সম্বোধন করেছেন তাদের পূর্বপুরুষদের প্রতি তাঁর অনুগ্রহ আর তাদের পূর্বপুরুষদের কাজকর্ম দিয়ে, আর সেগুলো জুড়ে দিয়েছেন সম্বোধিতদের নামে। আরবরা পরস্পরকে এভাবেই বলে: অমুক দিন আমরা তোমাদের সঙ্গে এই এই করেছি। অর্থাৎ আমাদের পূর্বপুরুষেরা তোমাদের পূর্বপুরুষদের সঙ্গে করেছিল। হত্যাটা যে পূর্বপুরুষদের কাজ, তা সবার জানা ছিল, তাই মিন কাবল পাশে বসতে পেরেছে। কুরতুবী 'বলা হয়' বলে আরেকটি মত আনেন: ইন কুনতুম মু'মিনীন মানে তোমরা মু'মিন ছিলে না। মতগুলো এখানে পাশাপাশি রইল, এ লেখা কোনো একটির পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering for the Forebears",
+          "bn": "পূর্বপুরুষের কাজের দায়"
+        },
+        "p": [
+          {
+            "en": "That leaves the harder question: why are the living rebuked for what the dead did? The Kufan grammarian in at-Tabari answers it directly. Those addressed were not the killers. Their forebears killed the prophets, and these took those forebears as their own and approved of what they did, so the killing was ascribed to them. At-Tabari closes on the same point in his own words: they were allied to the first generations who killed Allah's prophets and content with their deeds. The question then becomes, if you believe as you claim, why do you side with the killers of Allah's prophets?",
+            "bn": "তাহলে কঠিন প্রশ্নটা বাকি থাকে: মৃতদের কাজের জন্য জীবিতদের কেন তিরস্কার? তাবারীর উদ্ধৃত কূফার ব্যাকরণবিদ সরাসরি এর জবাব দেন। যাদের সম্বোধন করা হচ্ছে, তারা হত্যাকারী ছিল না। নবীদের হত্যা করেছিল তাদের পূর্বপুরুষেরা। এরা সেই পূর্বপুরুষদের আপন করে নিয়েছিল, তাদের কাজে খুশি ছিল, তাই হত্যাটা এদের নামেও লেখা হলো। তাবারী নিজের ভাষায়ও একই কথায় শেষ করেন। আল্লাহর নবীদের যারা হত্যা করেছিল, সেই আগের প্রজন্মের সঙ্গে এরা মিত্রতা রাখত, তাদের কাজে রাজি ছিল। তাই প্রশ্নটা দাঁড়ায়: দাবিমতো ঈমান থাকলে নবীহত্যাকারীদের পক্ষ নাও কেন?"
+          },
+          {
+            "en": "Al-Qurtubi gives two reasons. The address, he says, is to those present in the time of Muhammad ﷺ, and the meaning is their forebears; it is turned to the sons because they took the killers as allies. He cites 5:81: had they believed in Allah, the Prophet and what was sent down to him, they would not have taken them as allies. Whoever allies himself with such people stands in their place. Then, under it is said, he adds a second reason: they approved of the deed, so it was ascribed to them. Ma'arif al-Qur'an makes a similar point: they accepted the killers as their chiefs.",
+            "bn": "কুরতুবী দুটি কারণ বলেন। তাঁর মতে সম্বোধন মুহাম্মাদ ﷺ-এর সময়ে উপস্থিত লোকদের প্রতি, আর উদ্দেশ্য তাদের পূর্বপুরুষেরা। সন্তানদের দিকে কথা ফেরানো হয়েছে, কারণ তারা হত্যাকারীদের মিত্র বানিয়েছিল। এর প্রমাণে তিনি আনেন ৫:৮১: তারা যদি আল্লাহ, নবী এবং তাঁর উপর যা নাযিল হয়েছে তাতে ঈমান রাখত, তবে ওদের বন্ধু বানাত না। এমন লোকদের যে মিত্র বানায়, সে তাদেরই কাতারে দাঁড়ায়। এরপর 'বলা হয়' বলে তিনি দ্বিতীয় কারণ আনেন: তারা ওই কাজে খুশি ছিল, তাই কাজটা তাদের দিকে সম্পৃক্ত হয়েছে। মাআরিফুল কুরআনও কাছাকাছি কথা বলে: তারা হত্যাকারীদের নিজেদের নেতা মেনে নিয়েছিল।"
+          },
+          {
+            "en": "Ibn Kathir names what lay beneath the killing. The prophets came confirming the Torah, ruling by it and not abrogating it, and their killers knew them to be truthful; they were killed out of transgression, stubbornness and arrogance toward Allah's messengers, and he cites 2:87: a party you denied, and a party you kill. The verse describes the Jews of Madinah and their forebears as the commentators frame them, and licenses nothing against any Jewish person or community today. Where these sources give a reason for blaming the living, it is allegiance and approval, not descent. No one carries that guilt by birth.",
+            "bn": "ইবন কাসীর হত্যার পেছনের কারণটা বলেন। নবীরা এসেছিলেন তাওরাতের সত্যায়ন করতে, তা দিয়ে বিচার করতে, তা রহিত করতে নয়। হত্যাকারীরা জানত তাঁরা সত্যবাদী। তবু সীমালঙ্ঘন, জেদ আর আল্লাহর রাসূলদের উপর অহংকারের বশে তাঁদের হত্যা করা হয়েছিল। এখানে তিনি ২:৮৭ আনেন: একদলকে তোমরা অস্বীকার করেছ, আরেক দলকে হত্যা করছ। তাফসীরকারেরা যেভাবে বলেছেন, আয়াতটি মদীনার ইহুদি আর তাদের পূর্বপুরুষদের কথা বলে। আজকের কোনো ইহুদি ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এই সূত্রগুলো জীবিতদের দোষারোপের যে কারণ দেখায়, তা মিত্রতা ও সমর্থন, বংশ নয়। জন্মসূত্রে কেউ এ দায় বহন করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Claim in Our Mouths",
+          "bn": "একই দাবি, আমাদের মুখে"
+        },
+        "p": [
+          {
+            "en": "The commentators read the verse against the Jews of Madinah, but its logic does not stop with them. No tafsir fetched here attaches a sound hadith to this verse, so the lesson comes from the verse itself. A believer today can say we believe in what was sent down to us and mean only the parts that suit his group, his teachers or his habits, which is the partisanship as-Sa'di named. He can also defend the wrongs of those he counts as his own, the allegiance al-Qurtubi warned of. The test is the same: does the claim survive contact with conduct?",
+            "bn": "তাফসীরকারেরা আয়াতটি পড়েছেন মদীনার ইহুদিদের প্রসঙ্গে, কিন্তু এর যুক্তি সেখানেই থেমে থাকে না। এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। তাই শিক্ষাটা আসে আয়াত থেকেই। একজন মুসলমানও বলতে পারে, আমাদের উপর যা নাযিল হয়েছে আমরা তাতে ঈমান রাখি, অথচ মানে শুধু সেটুকু, যা তার দল, উস্তাদ বা অভ্যাসের সঙ্গে মেলে। সা'দী একেই বলেছেন দলীয় গোঁড়ামি। সে নিজের লোকদের অন্যায়ের সাফাইও গাইতে পারে, যে মিত্রতার ব্যাপারে কুরতুবী সতর্ক করেছেন। পরীক্ষাটা একই: আমলের সামনে এসে দাবিটা কি টেকে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truth From Outside the Circle",
+          "bn": "গণ্ডির বাইরে থেকে আসা সত্য"
+        },
+        "p": [
+          {
+            "en": "Three habits follow. Take a truth on its evidence, not on the name of whoever brings it. When a fact cuts against your side, do not attack the evidence you rely on everywhere else, which is the folly as-Sa'di described. And when the past wrongs of your own people come up, call them wrongs rather than inherit them by approval. Faith in what reached me, if it is real, will recognise its own confirmation when that arrives from elsewhere, and will need no defence of anyone's injustice to stay loyal.",
+            "bn": "এখান থেকে তিনটি অভ্যাস বেরিয়ে আসে। সত্যকে নিন তার প্রমাণ দেখে, কে নিয়ে এল তার নাম দেখে নয়। কোনো তথ্য নিজের পক্ষের বিরুদ্ধে গেলে সেই প্রমাণের উপর হামলা করবেন না, অন্য সব জায়গায় যার উপর আপনি ভর করেন। সা'দী একেই বলেছেন বোকামি। আর নিজের লোকদের অতীত অন্যায়ের প্রসঙ্গ উঠলে তাকে অন্যায় বলুন, সমর্থন দিয়ে সেই দায় নিজের ঘাড়ে তুলে নেবেন না। আমার কাছে যা এসেছে তাতে ঈমান যদি সত্যি হয়, তবে অন্য দিক থেকে তার সত্যায়ন এলে সে তা চিনে নেবে। অনুগত থাকার জন্য কারও জুলুমের সাফাই তার লাগবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "2:93": {
     "sections": [
       {

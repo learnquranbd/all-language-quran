@@ -41325,6 +41325,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Recognising the truth is not yet believing it; faith is accepting what you know and acting on it, whoever brings it to you.",
     "lessonBn": "সত্যকে চেনা মানেই ঈমান নয়। যা জানেন তা মেনে নেওয়া এবং তার উপর আমল করাই ঈমান, সত্যটা যে-ই নিয়ে আসুক।"
+  },
+  "2:91": {
+    "reflectionEn": "Asked to believe in what Allah has revealed, they answer with a sentence that sounds like loyalty: we believe in what was sent down to us. The verse lets the sentence stand and then tests it twice. What they refuse is the truth, and it confirms the very book they say they hold. And if that book was truly believed, why were the prophets who came to uphold it killed, and why were the killers still honoured? Faith that accepts only what arrives under its own name is closer to belonging than to belief. The question comes home quickly. Do I accept the truth when it reaches me from outside my own circle, and do I still defend the wrongs my own side once did?",
+    "reflectionBn": "আল্লাহ যা নাযিল করেছেন তাতে ঈমান আনতে বলা হলে তারা এমন এক জবাব দেয়, যা শুনতে আনুগত্যের মতো: আমাদের উপর যা নাযিল হয়েছে, আমরা তাতেই ঈমান রাখি। আয়াতটি কথাটা কেড়ে নেয় না, বরং দুইভাবে যাচাই করে। যা তারা প্রত্যাখ্যান করছে তা সত্য, আর সেটাই তাদের হাতের কিতাবকে সত্যায়ন করে। আর সেই কিতাবে যদি সত্যিই ঈমান থাকত, তবে যে নবীরা তা কায়েম করতে এসেছিলেন তাঁদের হত্যা করা হলো কেন, আর হত্যাকারীরা কেন সম্মান পেয়ে গেল? যে ঈমান কেবল নিজের নামে আসা জিনিসটুকুই মানে, তা ঈমানের চেয়ে দলবাজির বেশি কাছাকাছি। প্রশ্নটা দ্রুতই নিজের ঘরে ফেরে। সত্য যখন আমার নিজের গণ্ডির বাইরে থেকে আসে, আমি কি তা মেনে নিই? আর আমার নিজের পক্ষের লোকেরা একসময় যে অন্যায় করেছে, আমি কি এখনো তার সাফাই গাই?",
+    "pointsEn": [
+      "Is there a truth I have refused only because it came from outside my group, my school of thought or my family?",
+      "When I say I follow the Quran, which of its commands do I quietly treat as written for someone else?",
+      "Whose past wrongs do I still defend, or explain away, because they belong to my side?",
+      "Have I ever undermined the very evidence my own position rests on, just to avoid conceding one point?",
+      "If my claim of faith were tested by what I did this week, what would the test find?"
+    ],
+    "pointsBn": [
+      "এমন কোনো সত্য কি আছে, যা আমি ফিরিয়ে দিয়েছি শুধু এ কারণে যে তা আমার দল, মত বা পরিবারের বাইরে থেকে এসেছে?",
+      "আমি বলি কুরআন মেনে চলি। তার কোন কোন হুকুমকে আমি মনে মনে অন্যের জন্য লেখা ধরে নিই?",
+      "নিজের পক্ষের বলে কার অতীত অন্যায়ের সাফাই আমি এখনো গাই, বা ব্যাখ্যা দিয়ে হালকা করে দিই?",
+      "একটা কথা মেনে না নেওয়ার জেদে আমি কি কখনো সেই প্রমাণকেই দুর্বল করেছি, যার উপর আমার নিজের অবস্থান দাঁড়িয়ে?",
+      "এ সপ্তাহে যা করেছি, তা দিয়ে যদি আমার ঈমানের দাবি যাচাই হয়, তবে যাচাইয়ে কী ধরা পড়বে?"
+    ],
+    "lessonEn": "Belief that accepts only what comes under its own name is loyalty, not faith; take the truth from wherever Allah sends it, and stop defending the wrongs of your own side.",
+    "lessonBn": "যে বিশ্বাস কেবল নিজের নামে আসা জিনিসই মানে, তা ঈমান নয়, দলপ্রীতি। আল্লাহ যেখান থেকেই সত্য পাঠান, তা গ্রহণ করুন, আর নিজের পক্ষের অন্যায়ের সাফাই গাওয়া ছেড়ে দিন।"
   }
 };
 
