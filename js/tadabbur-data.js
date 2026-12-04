@@ -42903,6 +42903,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah rewarded words of faith that came from a sincere heart: say the truth you have recognised, and let your life stand behind what you say.",
     "lessonBn": "খাঁটি অন্তর থেকে বের হওয়া ঈমানের কথাকে আল্লাহ পুরস্কৃত করেছেন। যে সত্য চিনেছেন তা মুখে বলুন, আর আপনার জীবন যেন সেই কথার পেছনে দাঁড়িয়ে থাকে।"
+  },
+  "5:73": {
+    "reflectionEn": "The verse quotes one sentence, Allah is the third of three, and answers it with another: there is no god except one God. Then, before the threat, it sets a condition: if they do not desist. The very next verse opens the door outright: will they not repent to Allah and seek His forgiveness? The verdict is severe, and the way back is left open in the same breath. Worship counts only to one, never to one among others. Most of us would never say the sentence this verse refutes. The quieter test is whether, in fear or in hope, we count someone beside Him: a patron, a cause, our own cleverness. When I am afraid, whom do I add to the One?",
+    "reflectionBn": "আয়াতটি একটি কথা উদ্ধৃত করে: আল্লাহ তিনজনের একজন। জবাবে আরেকটি কথা রাখে: এক ইলাহ ছাড়া আর কোনো ইলাহ নেই। তারপর সতর্কবাণীর আগে একটা শর্ত জুড়ে দেয়: যদি তারা বিরত না হয়। ঠিক পরের আয়াতেই দরজাটা পুরো খুলে যায়: তারা কি আল্লাহর কাছে তওবা করবে না, তাঁর কাছে মাগফিরাত চাইবে না? রায় কঠিন, অথচ ফেরার পথ একই নিঃশ্বাসে খোলা রাখা হয়েছে। ইবাদতের হিসাব একেই থামে, কয়েকজনের মধ্যে একজন বলে কিছু নেই। আমাদের প্রায় কেউই আয়াতে খণ্ডিত কথাটা মুখে আনবে না। আসল পরীক্ষা আরও নিঃশব্দ: ভয়ে বা আশায় আমরা কি তাঁর পাশে আর কাউকে গুনে ফেলি? কোনো মুরুব্বি, কোনো দল, কিংবা নিজের চালাকি। ভয় পেলে আমি এককের সঙ্গে কাকে যোগ করি?",
+    "pointsEn": [
+      "When I am afraid or in need, whom do I count beside Allah, even if I would never call it worship?",
+      "The verse names an error and the next verse invites repentance: when I correct someone, do I leave that door open?",
+      "Could I explain calmly, in my own words, why a believer says one and never one of three, to a friend who asks?",
+      "What have I been told to desist from that I keep on saying anyway, and what stops me from turning back?",
+      "Do I speak of other people's beliefs with the verse's plainness, and without a contempt it never uses?"
+    ],
+    "pointsBn": [
+      "ভয়ে বা প্রয়োজনে আমি আল্লাহর পাশে কাকে গুনি, যদিও তাকে কখনো ইবাদত বলে মানব না?",
+      "আয়াতটি একটা ভুলের নাম নেয়, আর পরের আয়াত তওবার ডাক দেয়। কাউকে শোধরাতে গিয়ে আমি কি সেই দরজাটা খোলা রাখি?",
+      "কোনো বন্ধু জানতে চাইলে একজন মুমিন কেন এক বলে, কখনো তিনের একজন বলে না, তা কি শান্তভাবে নিজের ভাষায় বোঝাতে পারব?",
+      "কোন কথা থেকে বিরত হতে বলা হয়েছে, তবু আমি বলেই চলেছি? ফিরে আসতে আমাকে আটকে রাখছে কী?",
+      "অন্যের বিশ্বাস নিয়ে কথা বলার সময় আমি কি আয়াতের মতো স্পষ্ট থাকি, আর আয়াত যে তাচ্ছিল্য কখনো দেখায় না, তা থেকে দূরে থাকি?"
+    ],
+    "lessonEn": "Worship counts only to one: say plainly that Allah has no partner, and keep open the door the next verse opens, the call to turn back and be forgiven.",
+    "lessonBn": "ইবাদতের হিসাব একেই শেষ: স্পষ্ট বলুন আল্লাহর কোনো শরিক নেই, আর পরের আয়াত যে দরজা খোলে, ফিরে এসে ক্ষমা পাওয়ার সেই ডাক, তা খোলা রাখুন।"
   }
 };
 

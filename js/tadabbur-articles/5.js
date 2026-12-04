@@ -5047,6 +5047,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:73": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Second Saying, the Same Verdict",
+          "bn": "দ্বিতীয় দাবি, একই রায়"
+        },
+        "p": [
+          {
+            "en": "Two verses in a row open with the same words, laqad kafara alladhina qalu, they have certainly disbelieved who say. 5:72 quotes the claim that Allah is the Messiah, son of Maryam, and answers it with the Messiah's own command to worship Allah, my Lord and your Lord. 5:73 quotes a different claim, that Allah is the third of three, and answers it without any witness at all, by a bare statement of fact: there is no god except one God. Then 5:74 asks whether they will not repent, and 5:75 says what the Messiah and his mother were.",
+            "bn": "পরপর দুটি আয়াত একই কথায় শুরু: লাকাদ কাফারাল্লাযীনা কালূ, তারা অবশ্যই কুফরী করেছে যারা বলে। ৫:৭২ উদ্ধৃত করে এই দাবি যে আল্লাহই মারইয়াম-পুত্র মাসীহ। তার জবাব আসে মাসীহের নিজের মুখের আদেশে: আল্লাহর ইবাদত কর, যিনি আমার রব ও তোমাদের রব। ৫:৭৩ উদ্ধৃত করে আরেকটি দাবি: আল্লাহ তিনজনের তৃতীয়জন। এবার জবাবে কোনো সাক্ষী আনা হয় না। আসে খালি এক তথ্য: এক ইলাহ ছাড়া কোনো ইলাহ নেই। তারপর ৫:৭৪ জিজ্ঞেস করে, তারা কি তওবা করবে না? আর ৫:৭৫ বলে দেয়, মাসীহ ও তাঁর মা আসলে কী ছিলেন।"
+          },
+          {
+            "en": "At-Tabari ties the verse back further. He calls it another report from Allah about a party of the Israelites described in the verses before: when He tested them, after they had reckoned in 5:71 that there would be no trial, they said this in disbelief and association. Ibn Kathir says the correct view, held by Mujahid and others, is that it was sent down about the Christians in particular. None of the commentaries fetched for this verse gives a specific occasion of revelation, so its sense is fixed by its place in this run of verses.",
+            "bn": "তাবারী আয়াতটিকে আরও পেছনে জুড়ে দেন। তাঁর মতে এটি বানী ইসরাঈলের আরেক দলের খবর, যাদের বর্ণনা আগের আয়াতগুলোতে এসেছে। ৫:৭১-এ তারা ভেবেছিল কোনো পরীক্ষা আসবে না। পরীক্ষা যখন এলো, তারা রবের সঙ্গে কুফরী ও শিরক করে এ কথা বলল। ইবন কাসীর বলেন, সঠিক মত হলো আয়াতটি নাযিল হয়েছে বিশেষভাবে খ্রিস্টানদের ব্যাপারে, এ কথা মুজাহিদ ও আরও অনেকের। এ আয়াতের জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই নির্দিষ্ট শানে নুযূল দেয় না। তাই আয়াতের অর্থ ঠিক হয় এই ধারাবাহিকতায় তার অবস্থান থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One of Three, in Arabic",
+          "bn": "তিনের একজন: আরবি গঠন"
+        },
+        "p": [
+          {
+            "en": "Thalithu thalathatin: the third of three. Al-Qurtubi explains it as one of three, and notes from az-Zajjaj and others that the phrase cannot take tanwin. Arabic has a second construction, he says, rabi'u thalathatin, the fourth of three, which means the one who turns three into four by being counted with them; with that meaning the following noun may be genitive or accusative, and thalithu ithnayn, the third of two, may likewise take tanwin. The verse uses the first construction: not someone who completes a pair, but one member of a set of three.",
+            "bn": "সালিসু সালাসাহ: তিনজনের তৃতীয়জন। কুরতুবী এর ব্যাখ্যা দেন তিনজনের একজন বলে। যাজ্জাজ ও অন্যদের সূত্রে তিনি বলেন, এ শব্দগুচ্ছে তানবীন বসানো যায় না। আরবিতে আরেকটা গঠনও আছে, রাবিউ সালাসাহ, তিনের চতুর্থজন। এর মানে, যে নিজে যুক্ত হয়ে তিনজনকে চারজন বানায়। সে অর্থে পরের বিশেষ্য যের বা যবর দুটোই নিতে পারে। একইভাবে সালিসুস নাইন, দুজনের তৃতীয়জন, তানবীন নিতে পারে। আয়াতে এসেছে প্রথম গঠনটি। অর্থাৎ এমন কেউ নয় যে দুজনকে পূর্ণ করে, বরং তিনজনের দলের একজন সদস্য।"
+          },
+          {
+            "en": "Wa ma min ilahin illa ilahun wahid: and there is no god except one God. Al-Qurtubi calls the min here an added particle, and records that outside the Qur'an the accusative ilahan wahidan would be allowed as an exception, and that al-Kisa'i allowed the genitive as a substitute. Then wa in lam yantahu 'amma yaqulun: and if they do not desist from what they are saying. Yantahu is from the root n-h-y, to stop or reach a limit; al-Qurtubi glosses it yakuffu, to hold back, from the saying of the three.",
+            "bn": "ওয়া মা মিন ইলাহিন ইল্লা ইলাহুন ওয়াহিদ: ইলাহ একজনই, তিনি ছাড়া কোনো ইলাহ নেই। কুরতুবীর মতে এখানে মিন অতিরিক্ত অব্যয়। তিনি লেখেন, কুরআনের বাইরে ব্যতিক্রম হিসেবে যবর দিয়ে ইলাহান ওয়াহিদান বলা চলত, আর কিসাঈ বদল হিসেবে যের দেওয়াও জায়েয রেখেছেন। তারপর ওয়া ইন লাম ইয়ানতাহূ আম্মা ইয়াকূলূন: তারা যা বলছে তা থেকে যদি বিরত না হয়। ইয়ানতাহূ এসেছে ন-হ-ই ধাতু থেকে, যার অর্থ থামা বা সীমায় পৌঁছানো। কুরতুবী এর অর্থ করেন ইয়াকুফফূ, অর্থাৎ তিনজনের কথা বলা থেকে হাত গুটিয়ে নেওয়া।"
+          },
+          {
+            "en": "La-yamassanna alladhina kafaru minhum 'adhabun alim: a painful punishment will surely touch those of them who disbelieve. The verb is from m-s-s, to touch, made emphatic with the lam of oath and the doubled nun; al-Baghawi glosses it la-yusibanna, will surely strike. Al-Muyassar renders the punishment as painful and aching, and gives its cause as their disbelief in Allah.",
+            "bn": "লা-ইয়ামাসসান্নাল্লাযীনা কাফারূ মিনহুম আযাবুন আলীম: তাদের মধ্যে যারা কুফরী করেছে, যন্ত্রণাদায়ক আযাব তাদের অবশ্যই স্পর্শ করবে। ক্রিয়াটি ম-স-স ধাতুর, যার অর্থ ছোঁয়া। শপথের লাম আর দ্বিগুণ নূন এতে জোর এনেছে। বাগাভী এর অর্থ করেন লা-ইউসীবান্না, অবশ্যই আঘাত করবে। মুয়াসসার আযাবকে বলে বেদনাদায়ক ও কষ্টকর, আর এর কারণ বলে আল্লাহর সঙ্গে তাদের কুফরী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Three, by Whose Account",
+          "bn": "কোন তিন, কার বর্ণনায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir first reports, through Ibn Abi Hatim, a reading from Abu Sakhr: the verse answers two sayings together, the Jews' saying that 'Uzayr is the son of Allah and the Christians' saying that the Messiah is the son of Allah, both quoted in 9:30, and by the two of them they made Allah the third of three. Ibn Kathir calls this a strange reading of the verse. The correct view, he says, is that it came down about the Christians in particular. Within that view the commentators then describe the three in two ways.",
+            "bn": "ইবন কাসীর প্রথমে ইবন আবী হাতিমের সূত্রে আবূ সাখরের একটি ব্যাখ্যা আনেন। তাঁর মতে আয়াতটি দুটি কথার একসঙ্গে জবাব দেয়। ইহুদিরা বলেছিল উযাইর আল্লাহর পুত্র, খ্রিস্টানরা বলেছিল মাসীহ আল্লাহর পুত্র, দুটোই ৯:৩০-এ উদ্ধৃত। এ দুই কথা মিলে তারা আল্লাহকে বানাল তিনজনের তৃতীয়জন। ইবন কাসীর একে আয়াতের এক অদ্ভুত ব্যাখ্যা বলেন। সঠিক মত, তাঁর ভাষায়, আয়াতটি এসেছে বিশেষভাবে খ্রিস্টানদের নিয়ে। এই মতের ভেতরেও মুফাসসিররা তিনকে দুইভাবে বর্ণনা করেন।"
+          },
+          {
+            "en": "In the first, the three are persons within one Godhead. Al-Muyassar and al-Qurtubi name them Father, Son and Holy Spirit; Ibn Kathir names the third as the Word proceeding from the Father to the Son. At-Tabari reports that, as it reached him, this was held by most Christians before they divided into groups: the eternal God is one substance comprising three persons, a Father who begets and is not begotten, a Son who is begotten and does not beget, and a third between the two.",
+            "bn": "প্রথম বর্ণনায় তিন হলো এক উলূহিয়্যাতের ভেতরের তিনটি সত্তা। মুয়াসসার ও কুরতুবী তাদের নাম দেন পিতা, পুত্র ও পবিত্র আত্মা। ইবন কাসীর তৃতীয়টিকে বলেন সেই বাণী, যা পিতা থেকে পুত্রের দিকে প্রবাহিত। তাবারী জানান, তাঁর কাছে যা পৌঁছেছে সে অনুযায়ী দলে দলে ভাগ হওয়ার আগে অধিকাংশ খ্রিস্টানের এটাই বিশ্বাস ছিল। তাদের কথা ছিল, অনাদি ইলাহ এক সত্তা, যা তিন ব্যক্তিকে ধারণ করে। পিতা, যিনি জন্ম দেন কিন্তু জন্ম নেননি। পুত্র, যিনি জন্ম নিয়েছেন কিন্তু জন্ম দেন না। আর এ দুইয়ের মাঝে তৃতীয় একজন।"
+          },
+          {
+            "en": "In the second, the three are Allah, the Messiah and his mother. At-Tabari relates it with its chain from as-Suddi, who links it to 5:116, where Isa (AS) is asked whether he told people to take him and his mother as two gods, and from Mujahid in similar words. As-Sa'di and al-Baghawi give the same three. Ibn Kathir reports both views and calls the second the more apparent, and Allah knows best. Ma'arif al-Qur'an names both sets. This page sets the two side by side and settles neither.",
+            "bn": "দ্বিতীয় বর্ণনায় তিনজন হলেন আল্লাহ, মাসীহ ও তাঁর মা। তাবারী সনদসহ এটি আনেন সুদ্দী থেকে। সুদ্দী একে জুড়ে দেন ৫:১১৬-এর সঙ্গে, যেখানে ঈসা (আঃ)-কে জিজ্ঞেস করা হবে, তিনি কি মানুষকে বলেছিলেন তাঁকে ও তাঁর মাকে দুই ইলাহ বানাতে। মুজাহিদ থেকেও তাবারী প্রায় একই কথা আনেন। সা'দী ও বাগাভীও এই তিনের কথাই বলেন। ইবন কাসীর দুটো মতই আনেন, আর দ্বিতীয়টিকে বলেন বেশি স্পষ্ট, আল্লাহই ভালো জানেন। মাআরিফুল কুরআন দুই রকম তিনের কথাই উল্লেখ করে। এ লেখা দুটোকে পাশাপাশি রাখছে, কোনোটির পক্ষে রায় দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Father Nor Begotten",
+          "bn": "জন্ম দেননি, জন্ম নেননি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi raises the objection a careful reader would raise. Those he describes do not say three gods; they say the Father, the Son and the Holy Spirit are one God. His answer is that they refuse the expression, yet it is entailed by what they do say, since they call the Son god, the Father god and the Holy Spirit god, and a saying may be reported in the words it entails. So the verse reports the belief by what it amounts to, and replies that God is not more than one.",
+            "bn": "সতর্ক পাঠকের মনে যে আপত্তি জাগে, কুরতুবী নিজেই তা তোলেন। যাদের কথা তিনি বলছেন, তারা তিনজন ইলাহের কথা বলে না। তারা বলে, পিতা, পুত্র ও পবিত্র আত্মা মিলে একজন ইলাহ। তাঁর জবাব: শব্দটা তারা এড়িয়ে যায়, কিন্তু তাদের নিজেদের কথা থেকেই তা অনিবার্যভাবে আসে। কারণ তারা পুত্রকে ইলাহ বলে, পিতাকে ইলাহ বলে, পবিত্র আত্মাকেও ইলাহ বলে। আর কোনো কথা থেকে যা অনিবার্যভাবে আসে, সেই ভাষায় কথাটি বর্ণনা করা চলে। তাই আয়াতটি বিশ্বাসটিকে তার আসল পরিণতি দিয়ে তুলে ধরে, আর জবাব দেয়: ইলাহ একের বেশি হন না।"
+          },
+          {
+            "en": "At-Tabari reads the reply as Allah giving the lie to the saying: you have no object of worship, O people, except one, who is father of nothing and was not begotten, but is the Creator of every father and every child. Al-Muyassar's wording is the wording of 112:3, lam yalid wa lam yulad, He did not beget and was not begotten, and at-Tabari's is close to it. Both commentaries turn the reply from a number into a description of who Allah is.",
+            "bn": "তাবারীর পাঠে এ জবাব হলো আল্লাহর পক্ষ থেকে কথাটিকে মিথ্যা প্রতিপন্ন করা। হে মানুষ, তোমাদের মাবূদ একজনই। তিনি কারও পিতা নন, কারও থেকে জন্মও নেননি, বরং প্রত্যেক পিতা ও প্রত্যেক সন্তানের স্রষ্টা। মুয়াসসারের শব্দ হুবহু ১১২:৩-এর শব্দ, লাম ইয়ালিদ ওয়া লাম ইউলাদ, তিনি জন্ম দেননি, জন্ম নেননি। তাবারীর শব্দও তার খুব কাছাকাছি। দুই তাফসীরই জবাবটিকে একটা সংখ্যা থেকে সরিয়ে আনে আল্লাহ কে, সেই পরিচয়ে।"
+          },
+          {
+            "en": "As-Sa'di fills the one God with His attributes: described with every attribute of perfection, free of every deficiency, alone in creating and governing, so that no blessing reaches creation except from Him. How then, he asks, can another god be set beside Him? Ibn Kathir says He is not multiple but alone without partner, the God of all beings and everything that exists. Read together, they make the reply more than arithmetic. Whatever is counted beside Him lacks the very things that make Him God.",
+            "bn": "সা'দী একমাত্র ইলাহকে তাঁর গুণাবলি দিয়ে পূর্ণ করে দেখান। তিনি সব পূর্ণতার গুণে গুণান্বিত, সব ত্রুটি থেকে মুক্ত, সৃষ্টি ও পরিচালনায় একক। সৃষ্টির কাছে যত নিয়ামত পৌঁছায়, সব তাঁরই কাছ থেকে। তাহলে, তিনি প্রশ্ন করেন, তাঁর পাশে আরেক ইলাহ বসানো যায় কীভাবে? ইবন কাসীর বলেন, তিনি বহু নন, বরং একক, তাঁর কোনো শরিক নেই, সব সৃষ্টি ও সব অস্তিত্বের ইলাহ। দুজনের কথা মিলিয়ে পড়লে জবাবটা আর নিছক হিসাব থাকে না। তাঁর পাশে যাকেই গোনা হোক, যে গুণগুলোর কারণে তিনি ইলাহ, সেগুলোই তার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Condition Before the Threat",
+          "bn": "সতর্কবাণীর আগে শর্ত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari asks why the verse says those of them who disbelieve, rather than simply them. Had it said it will touch them, he argues, the threat would belong only to those who say Allah is the third of three, leaving out those of 5:72 who say the Messiah is Allah. So the wording is made general, to cover both parties and every disbeliever who follows their way, and the pronoun in minhum, he says, returns to the Children of Israel.",
+            "bn": "তাবারী প্রশ্ন তোলেন, আয়াত কেন শুধু তাদের না বলে বলল, তাদের মধ্যে যারা কুফরী করেছে। তাঁর যুক্তি, যদি বলা হতো আযাব তাদের স্পর্শ করবে, তবে সতর্কবাণী সীমিত থাকত কেবল তাদের মধ্যে যারা বলে আল্লাহ তিনজনের তৃতীয়জন। ৫:৭২-এর লোকেরা, যারা বলে মাসীহই আল্লাহ, বাদ পড়ে যেত। তাই শব্দটা ব্যাপক রাখা হয়েছে, যাতে দুই দলই এর আওতায় আসে, আর তাদের পথে চলা প্রত্যেক কাফিরও। মিনহুম-এর সর্বনাম, তিনি বলেন, ফিরে যায় বানী ইসরাঈলের দিকে।"
+          },
+          {
+            "en": "Al-Baghawi gives a different reason for the same words: they single out those who disbelieve because Allah knew that some of them would come to believe. The two readings meet in one result, that the verse does not hang its threat on a name. On when the punishment falls they differ. Al-Qurtubi says the painful punishment is in this world and in the next; Ibn Kathir places it in the Hereafter, with shackles and torment. Each is reported here as his own reading.",
+            "bn": "একই শব্দের পেছনে বাগাভী দেন ভিন্ন কারণ। তাঁর মতে যারা কুফরী করেছে, তাদের আলাদা করে বলা হয়েছে, কারণ আল্লাহ জানতেন তাদের কেউ কেউ ঈমান আনবে। দুই ব্যাখ্যা একই ফলে গিয়ে মেলে: আয়াত সতর্কবাণী কোনো নামের সঙ্গে বাঁধে না। আযাব কখন আসবে, সে প্রশ্নে তাঁদের মত আলাদা। কুরতুবী বলেন, যন্ত্রণাদায়ক আযাব দুনিয়াতেও, আখিরাতেও। ইবন কাসীর একে রাখেন আখিরাতে, শিকল আর শাস্তিসহ। প্রত্যেকের কথা এখানে তাঁর নিজের ব্যাখ্যা হিসেবেই রাখা হলো।"
+          },
+          {
+            "en": "The condition is the mercy inside the threat. Intahu, desist, is the command 4:171 gives on this same subject: do not say three; desist, it is better for you. Here the verb becomes a condition, and in the next verse an invitation: will they not repent to Allah and seek His forgiveness, and Allah is Forgiving, Merciful. Ibn Kathir, on that verse, calls it a sign of Allah's generosity and mercy to His creatures: after so grave a saying, He still calls them to repent so that He may forgive.",
+            "bn": "শর্তটাই সতর্কবাণীর ভেতরের রহমত। ইনতাহূ, বিরত হও, ঠিক এই তিনজনের প্রসঙ্গেই ৪:১৭১ এ আদেশ দেয়: তিন বলো না, বিরত হও, তোমাদের জন্য তা-ই ভালো। এখানে সেই ক্রিয়া হয়ে গেছে শর্ত। আর পরের আয়াতে তা হয়ে যায় আহ্বান: তারা কি আল্লাহর কাছে তওবা করবে না, তাঁর কাছে মাগফিরাত চাইবে না? আল্লাহ তো ক্ষমাশীল, দয়াময়। ইবন কাসীর সেই আয়াতের আলোচনায় একে বলেন সৃষ্টির প্রতি আল্লাহর উদারতা ও রহমতের নিদর্শন। এত বড় কথার পরও তিনি তাদের তওবার দিকে ডাকেন, যাতে ক্ষমা করতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Third in the Cave",
+          "bn": "গুহায় তৃতীয়জন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a sound hadith to its occasion. Al-Baghawi brings a sound one for another purpose, to mark the edge of the verse's verdict. Whoever says Allah is the third of three without meaning divinity by it, he writes, does not disbelieve, and he cites two texts: 58:7, there is no private conversation of three but He is the fourth of them, and the words of the Prophet ﷺ to Abu Bakr (RA) in the cave.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই আয়াতের প্রেক্ষাপটের সঙ্গে কোনো সহীহ হাদীস জোড়ে না। বাগাভী একটি সহীহ হাদীস আনেন অন্য উদ্দেশ্যে: আয়াতের রায়ের সীমাটা দেখাতে। তিনি লেখেন, কেউ যদি আল্লাহকে তিনের তৃতীয় বলে, কিন্তু তা দিয়ে উলূহিয়্যাত বোঝায় না, তবে সে কাফির হয় না। প্রমাণ হিসেবে তিনি দুটি দলিল আনেন। একটি ৫৮:৭: তিনজনের কোনো গোপন আলাপ হয় না, যেখানে তিনি তাদের চতুর্থ নন। অন্যটি গুহায় আবূ বকর (রাঃ)-কে বলা নবী ﷺ-এর কথা।"
+          },
+          {
+            "en": "Sahih al-Bukhari (3653) records it from Anas, from Abu Bakr (RA): I said to the Prophet ﷺ while I was in the Cave, If any of them should look under his feet, he would see us. He said, O Abu Bakr! What do you think of two, the third of whom is Allah? The hadith is in al-Bukhari's Sahih. Its last word, thalithuhuma, their third, is built on the same root and pattern as thalith in the verse.",
+            "bn": "সহীহ বুখারী (৩৬৫৩) আনাসের সূত্রে আবূ বকর (রাঃ) থেকে বর্ণনা করে: আমি গুহায় থাকা অবস্থায় নবী ﷺ-কে বললাম, তাদের কেউ যদি নিজের পায়ের নিচে তাকায়, আমাদের দেখে ফেলবে। তিনি বললেন, হে আবূ বকর! সেই দুজন সম্পর্কে তোমার কী ধারণা, যাঁদের তৃতীয়জন আল্লাহ? হাদীসটি বুখারীর সহীহ গ্রন্থে আছে। এর শেষ শব্দ সালিসুহুমা, তাদের তৃতীয়, আয়াতের সালিস শব্দের একই ধাতু ও একই গঠনে তৈরি।"
+          },
+          {
+            "en": "The verse and the hadith use one word for two different things. 58:7 opens by saying that Allah knows what is in the heavens and the earth, and closes that He knows all things, so it frames His being the fourth of three within His knowledge. In the cave the words comforted a frightened companion. In the saying the verse refutes, He is counted as one member of a set of gods. Al-Baghawi's point is that the number alone does not decide; what is meant by it does.",
+            "bn": "আয়াত আর হাদীস একই শব্দ ব্যবহার করে দুটি আলাদা জিনিস বোঝাতে। ৫৮:৭ শুরু হয় এই কথায় যে আকাশ ও পৃথিবীতে যা আছে আল্লাহ তা জানেন, আর শেষ হয় এই কথায় যে তিনি সব কিছু জানেন। তিনজনের চতুর্থ হওয়ার কথাটি তাই আয়াত রাখে তাঁর জ্ঞানের ভেতরে। গুহায় এই কথা এক ভীত সঙ্গীকে সান্ত্বনা দিয়েছিল। আর আয়াত যে কথা খণ্ডন করে, সেখানে আল্লাহকে গোনা হয় কয়েক ইলাহের দলের এক সদস্য হিসেবে। বাগাভীর কথা হলো, শুধু সংখ্যা দিয়ে রায় হয় না, রায় হয় সংখ্যা দিয়ে কী বোঝানো হচ্ছে তা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering a Creed, Honouring People",
+          "bn": "বিশ্বাসের জবাব, মানুষের সম্মান"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse quotes a belief and refutes it, and calls the saying disbelief in the Qur'an's own terms. It describes what the text describes and licenses nothing against any living person or community: no insult, no contempt, no harm, and no reading of present-day quarrels into it. Its tone is set by the verses around it: a condition to desist, then an invitation to repent.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটি বিশ্বাস উদ্ধৃত করে তা খণ্ডন করে, আর কুরআনের নিজের পরিভাষায় কথাটিকে কুফরী বলে। আয়াতটি কেবল ততটুকুই বর্ণনা করে, যতটুকু পাঠে আছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। অপমান নয়, তাচ্ছিল্য নয়, ক্ষতি নয়, আর আজকের কোনো বিবাদকে এর ভেতরে টেনে আনাও নয়। চারপাশের আয়াতগুলোই এর সুর ঠিক করে দেয়: আগে বিরত হওয়ার শর্ত, তারপর তওবার ডাক।"
+          },
+          {
+            "en": "Christians today hold, as a matter of their creeds, belief in one God in three persons, and many hold Maryam (AS) in deep honour. Muslims hold that Allah is one, without partner, and that Isa (AS) is His servant and messenger. A Muslim speaking with a Christian friend can state that difference as plainly as the verse does, and with the Qur'an's courtesy: describe the belief accurately, in the terms its holders use, before answering it, and leave every heart to Allah.",
+            "bn": "আজকের খ্রিস্টানরা তাদের ধর্মবিশ্বাসের অংশ হিসেবে মানেন, ঈশ্বর একজন, তবে তিনটি ব্যক্তিসত্তায়। অনেকে মারইয়াম (আঃ)-কে গভীর শ্রদ্ধা করেন। মুসলিমরা মানেন, আল্লাহ এক, তাঁর কোনো শরিক নেই, আর ঈসা (আঃ) তাঁর বান্দা ও রসূল। কোনো খ্রিস্টান বন্ধুর সঙ্গে কথা বলার সময় একজন মুসলিম এই পার্থক্য আয়াতের মতোই স্পষ্ট করে বলতে পারেন, কুরআনের ভদ্রতা বজায় রেখে। জবাব দেওয়ার আগে বিশ্বাসটা ঠিকঠাক বর্ণনা করুন, যারা মানেন তাদের নিজেদের ভাষায়। আর প্রত্যেকের অন্তরের বিচার আল্লাহর হাতে ছেড়ে দিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counting Only to One",
+          "bn": "হিসাব থামে একে"
+        },
+        "p": [
+          {
+            "en": "Most readers will never say the sentence this verse quotes, and its question reaches them anyway. When I am afraid, whom do I count beside Allah: a patron, a doctor, a balance in an account, my own cleverness? Using means is not the error. Leaning on them as though they could act without Him is the quiet form of the count the verse refuses. Do I say there is no god except one God with my tongue, and then arrange my hopes as if there were several?",
+            "bn": "আয়াতে উদ্ধৃত কথাটা বেশির ভাগ পাঠক কখনো মুখে আনবেন না। তবু এর প্রশ্নটা তাদের কাছেও পৌঁছায়। ভয় পেলে আমি আল্লাহর পাশে কাকে গুনি? কোনো মুরুব্বি, কোনো ডাক্তার, ব্যাংকের হিসাব, নাকি নিজের চালাকি? উপায় অবলম্বন করা ভুল নয়। ভুল হলো এমনভাবে তার উপর ভর দেওয়া, যেন তাঁকে ছাড়াই সে কিছু করতে পারে। আয়াত যে গোনা প্রত্যাখ্যান করে, এ তারই নিঃশব্দ রূপ। মুখে বলি ইলাহ একজনই, তিনি ছাড়া কোনো ইলাহ নেই, অথচ আশাগুলো কি এমনভাবে সাজাই যেন ইলাহ কয়েকজন?"
+          },
+          {
+            "en": "The verse's order is also a lesson for anyone who must correct another. It quotes the claim exactly, answers it with a truth, states the consequence under a condition, and in the next verse opens the door: will they not repent? When I correct someone, do I quote them fairly, answer with something true, and leave the way back open? And what have I myself been told to desist from, that I keep on saying anyway?",
+            "bn": "কাউকে শোধরাতে হয় যাকে, তার জন্যও আয়াতের ক্রমটা এক শিক্ষা। আয়াত দাবিটা হুবহু উদ্ধৃত করে, জবাব দেয় এক সত্য দিয়ে, পরিণতি জানায় শর্তের সঙ্গে, আর পরের আয়াতে দরজা খুলে দেয়: তারা কি তওবা করবে না? কাউকে শোধরাতে গিয়ে আমি কি তার কথা ন্যায্যভাবে উদ্ধৃত করি, সত্য দিয়ে জবাব দিই, আর ফেরার পথ খোলা রাখি? আর আমাকে নিজেকে কোন কথা থেকে বিরত হতে বলা হয়েছে, যা আমি এখনো বলেই চলেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "5:75": {
     "sections": [
       {
