@@ -154,5 +154,149 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "111:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words After the Wealth",
+          "bn": "সম্পদের পরে চার শব্দ"
+        },
+        "p": [
+          {
+            "en": "Sa-yasla naran dhata lahab: he will burn in a fire of flame. The verse has four Arabic words. Sa-yasla is a verb carrying sa-, the Arabic prefix that turns a verb towards the future. Naran is a fire, left without the definite article, and dhata lahab, possessing flame, describes it. The man in view is the one named in 111:1. At-Tabari's entire comment on the verse does no more than name him: Abu Lahab will burn in a fire of flame. He adds no explanation, report or reading beyond that sentence.",
+            "bn": "সাইয়াসলা নারান যাতা লাহাব: অচিরেই সে লেলিহান শিখার আগুনে জ্বলবে। আয়াতে আরবি শব্দ চারটি। সাইয়াসলা একটি ক্রিয়া, যার শুরুতে আছে সা। আরবিতে এই উপসর্গ ক্রিয়াকে ভবিষ্যতের দিকে ঘুরিয়ে দেয়। নারান মানে আগুন, নির্দিষ্টবাচক চিহ্ন ছাড়া। আর যাতা লাহাব, অর্থাৎ শিখাওয়ালা, আগুনটির বিশেষণ। এখানে যার কথা হচ্ছে, তার নাম এসেছে ১১১:১ আয়াতে। আয়াতটির উপর তাবারীর পুরো মন্তব্য শুধু নামটাই বসিয়ে দেয়: আবু লাহাব শিখাওয়ালা আগুনে জ্বলবে। এর বাইরে তিনি কোনো ব্যাখ্যা, বর্ণনা বা ভিন্ন পাঠ আনেন না।"
+          },
+          {
+            "en": "Al-Baghawi marks the turn in the surah with one clause: then He threatened him with the Fire. The verse before, 111:2, had said that his wealth and what he earned did not avail him; this one says where he is going. The Muyassar paraphrases: he will enter the fire of Jahannam, of blazing flame, and it folds in his wife, who used to carry thorns and throw them in the Prophet's ﷺ path. She belongs to 111:4 and 111:5, which speak of her in their own words. This article stays with the four words of 111:3.",
+            "bn": "সূরার এই মোড়টা বাগাভী ধরিয়ে দেন একটি বাক্যে: তারপর তিনি তাকে আগুনের হুমকি দিলেন। আগের আয়াত ১১১:২ বলেছিল, তার সম্পদ আর তার উপার্জন তার কোনো কাজে আসেনি। এ আয়াত বলছে, সে যাচ্ছে কোথায়। মুয়াসসারের সরল ভাষ্য: সে জাহান্নামের জ্বলন্ত শিখার আগুনে প্রবেশ করবে। সঙ্গে তার স্ত্রীকেও জুড়ে দেয়, যে কাঁটা বয়ে এনে নবী ﷺ-এর পথে ফেলে রাখত। তার কথা ১১১:৪ ও ১১১:৫ আয়াতের, সেখানে নিজস্ব ভাষায় তার বর্ণনা এসেছে। এই লেখা থাকবে ১১১:৩ আয়াতের চারটি শব্দের সঙ্গেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Voicings of Yasla",
+          "bn": "ইয়াসলা পড়ার তিন ধরন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records three ways the first word was read. The reading of the generality is sa-yasla, with the ya voiced with a. Abu Raja' and al-A'mash read sa-yusla, the ya voiced with u. He adds that this second reading was transmitted by Mahbub from Isma'il from Ibn Kathir, here the reader and not the commentator quoted below, and by Husayn from Abu Bakr from 'Asim, and that it was also reported from al-Hasan. A third reading, sa-yusalla, with the lam doubled, he gives from Ashhab al-'Uqayli, Abu Sammal al-'Adawi and one further reader.",
+            "bn": "প্রথম শব্দটি কয়েকভাবে পড়া হয়েছে, কুরতুবী তিনটি পাঠের কথা লিখে রাখেন। সর্বসাধারণের পাঠ সাইয়াসলা, ইয়া হরফে যবর দিয়ে। আবু রাজা আর আ'মাশ পড়তেন সাইউসলা, ইয়া হরফে পেশ দিয়ে। কুরতুবী জানান, এই দ্বিতীয় পাঠ মাহবূব বর্ণনা করেছেন ইসমাঈল থেকে, তিনি ইবন কাসীর থেকে। এই ইবন কাসীর কিরাআতের ইমাম, নিচে উদ্ধৃত তাফসীরকার নন। হুসাইনও এটি বর্ণনা করেছেন আবু বকর থেকে, তিনি আসিম থেকে। হাসান থেকেও পাঠটি বর্ণিত। তৃতীয় পাঠ সাইউসাল্লা, লাম হরফে তাশদীদ দিয়ে। এটি তিনি আনেন আশহাব আল-উকাইলী, আবু সাম্মাল আল-আদাবী আর আরও একজন কারী থেকে।"
+          },
+          {
+            "en": "He then explains each. Sa-yusalla comes from tasliya, and its sense is that Allah will make him burn, as in wa tasliyatu jahim, and burning in Hellfire, in 56:94. Sa-yusla comes from isla', again meaning Allah will make him burn, as in fa-sawfa nuslihi naran, We will make him burn in a fire, in 4:30. The first reading is preferred, he says, because the people are agreed on it, and it comes from illa man huwa sali al-jahim, except him who is to burn in Hellfire, in 37:163.",
+            "bn": "তারপর তিনি প্রতিটির ব্যাখ্যা দেন। সাইউসাল্লা এসেছে তাসলিয়া থেকে। এর অর্থ, আল্লাহ তাকে আগুনে জ্বালাবেন, যেমন ৫৬:৯৪ আয়াতে আছে ওয়া তাসলিয়াতু জাহীম, আর জাহান্নামে দগ্ধ হওয়া। সাইউসলা এসেছে ইসলা থেকে। এরও অর্থ, আল্লাহ তাকে আগুনে জ্বালাবেন, যেমন ৪:৩০ আয়াতে ফাসাওফা নুসলীহি নারান, আমি তাকে আগুনে জ্বালাব। আর প্রথম পাঠটিই গ্রহণযোগ্য, কুরতুবী বলেন, কারণ মানুষ এর উপর একমত। এর উৎস ৩৭:১৬৩ আয়াতের ইল্লা মান হুয়া সালিল জাহীম, তবে সে ছাড়া, যে জাহান্নামে জ্বলবে।"
+          },
+          {
+            "en": "Two things follow. The recited text is sa-yasla; the other two are readings al-Qurtubi reports, and they are set out here to show how the verb was heard, not to replace what is recited. And the difference between them is one of angle. In sa-yasla the man is the subject: he himself will burn. In the other two, by al-Qurtubi's own gloss, Allah is the one who makes him burn. Either way, the verse ends at the same fire, and no reading he lists softens it or moves it away.",
+            "bn": "এখান থেকে দুটি কথা বেরিয়ে আসে। তিলাওয়াতের পাঠ সাইয়াসলা। বাকি দুটি কুরতুবীর বর্ণনা করা পাঠ। এখানে সেগুলো আনা হয়েছে ক্রিয়াটি সে যুগে কীভাবে শোনা হতো তা দেখাতে, তিলাওয়াতের পাঠের বদলে বসাতে নয়। আর পাঠগুলোর পার্থক্য মূলত দেখার কোণের। সাইয়াসলা পাঠে লোকটি নিজেই কর্তা, সে নিজে জ্বলবে। অন্য দুটিতে, কুরতুবীর নিজের ব্যাখ্যা অনুযায়ী, আল্লাহই তাকে জ্বালাবেন। যে পাঠই ধরা হোক, আয়াত শেষ হয় একই আগুনে। তাঁর উল্লেখ করা কোনো পাঠ সেই আগুনকে হালকা করে না, দূরেও সরায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sparks, Blaze and Encircling Fire",
+          "bn": "স্ফুলিঙ্গ, শিখা আর ঘেরা আগুন"
+        },
+        "p": [
+          {
+            "en": "Dhata lahab is where the commentators spend most of their few words. Al-Qurtubi glosses it as possessing kindling and flaring, ishti'al and talahhub, and says the discussion of the word has already passed in Surat al-Mursalat, sending the reader back there rather than repeating it. Al-Baghawi gives a fire that flares over him, and the small preposition matters: the flame is not only in the fire but rises upon the man. The Muyassar names it al-lahab al-mushta'il, the flame that is alight, and places that fire in Jahannam.",
+            "bn": "যাতা লাহাব শব্দ দুটিতেই তাফসীরকারেরা তাঁদের অল্প কথার বেশিটা খরচ করেন। কুরতুবী এর ব্যাখ্যা দেন: প্রজ্বলন আর শিখায় ভরা, তাঁর শব্দে ইশতিআল ও তালাহহুব। তিনি জানান, শব্দটির আলোচনা সূরা মুরসালাতে আগেই হয়ে গেছে। পুনরাবৃত্তি না করে তিনি পাঠককে সেখানে ফেরত পাঠান। বাগাভী বলেন, এমন আগুন যা তার উপর লেলিয়ে ওঠে। ছোট্ট 'উপর' শব্দটার ওজন আছে: শিখা শুধু আগুনের ভেতরে নয়, লোকটির উপর চড়াও হয়ে ওঠে। মুয়াসসার একে বলে আল-লাহাবুল মুশতাইল, জ্বলন্ত শিখা, আর সেই আগুনের জায়গা ঠিক করে দেয় জাহান্নামে।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic is three nouns in a row: possessing sharar, lahab and severe burning, that is, sparks, flame and a fierce scorching. The abridged English translation of his tafsir renders the first of these as evil, which reads the word differently; the Arabic edition fetched for this verse has sharar, sparks. As-Sa'di takes another angle altogether. His gloss is not about the flame's look but its reach: the fire will surround him from every side. At-Tabari, as noted, says nothing about the flame beyond repeating the verse.",
+            "bn": "ইবন কাসীরের আরবি ব্যাখ্যায় পরপর তিনটি বিশেষ্য: শারার, লাহাব আর কঠিন দহন, অর্থাৎ স্ফুলিঙ্গ, শিখা আর তীব্র পোড়ানো। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি অনুবাদ প্রথম শব্দটিকে করেছে 'মন্দ', মানে শব্দটিকে অন্যভাবে পড়েছে। এই আয়াতের জন্য যে আরবি পাঠ আনা হয়েছে, তাতে আছে শারার, স্ফুলিঙ্গ। সা'দী একেবারে ভিন্ন দিক থেকে দেখেন। তাঁর ব্যাখ্যা শিখার চেহারা নিয়ে নয়, তার নাগাল নিয়ে: আগুন তাকে চারদিক থেকে ঘিরে ফেলবে। আর তাবারী, আগেই বলা হয়েছে, আয়াতটি আবার বলা ছাড়া শিখা নিয়ে কিছুই বলেন না।"
+          },
+          {
+            "en": "Set side by side, the glosses do not compete; they stress different parts of one picture. Al-Qurtubi and the Muyassar stress the burning itself, al-Baghawi the flame rising over the man, Ibn Kathir the sparks and the severity, and as-Sa'di the fact that there is no side without it. None of them softens the phrase, and none of them adds a narration to it. The verse is short, and the commentators keep their comments short, leaving the weight on the two words the Qur'an chose.",
+            "bn": "ব্যাখ্যাগুলো পাশাপাশি রাখলে দেখা যায়, এদের মধ্যে কোনো বিরোধ নেই। একই ছবির ভিন্ন ভিন্ন অংশে তাঁরা জোর দেন। কুরতুবী আর মুয়াসসার জোর দেন জ্বলে ওঠার উপর। বাগাভী জোর দেন লোকটির উপর লেলিয়ে ওঠা শিখায়। ইবন কাসীর স্ফুলিঙ্গ আর তীব্রতায়। আর সা'দী জোর দেন এই কথায় যে আগুনহীন কোনো দিক থাকবে না। তাঁদের কেউ কথাটিকে হালকা করেন না, কেউ এর সঙ্গে কোনো বর্ণনাও জোড়েন না। আয়াত ছোট, তাফসীরকারেরাও তাঁদের কথা ছোট রাখেন। ভারটা থেকে যায় কুরআনের বেছে নেওয়া দুটি শব্দের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abu Lahab, Dhat Lahab",
+          "bn": "আবু লাহাব, যাতা লাহাব"
+        },
+        "p": [
+          {
+            "en": "The same word, lahab, sits in the man's name and in the fire's description. Ibn Kathir gives the background. His name was 'Abd al-'Uzza ibn 'Abd al-Muttalib, and his kunya was Abu 'Utayba; he was called Abu Lahab, father of flame, only because of the brightness of his face. So the name by which the surah calls him was not an insult his enemies coined. It was what his own people called him, a nickname drawn from his looks, the kind of name a man of standing carries with ease.",
+            "bn": "একই শব্দ, লাহাব, বসে আছে লোকটির নামে, আবার আগুনের বর্ণনাতেও। পটভূমিটা দেন ইবন কাসীর। তার নাম ছিল আবদুল উযযা ইবন আবদুল মুত্তালিব, আর কুনিয়াত আবু উতাইবা। তাকে আবু লাহাব, অর্থাৎ শিখার পিতা, বলা হতো শুধু তার চেহারার উজ্জ্বলতার কারণে। তাহলে যে নামে সূরা তাকে ডাকছে, সেটা শত্রুদের বানানো কোনো গালি ছিল না। তার নিজের লোকেরাই তাকে এ নামে ডাকত। চেহারা দেখে দেওয়া ডাকনাম, প্রভাবশালী মানুষ যেমন নাম অনায়াসে বয়ে বেড়ায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an points to the link in one line: there is a rhetorical relationship between Abu Lahab and dhata lahab, full of flames. It names the connection and leaves it there, and this article does the same. It does not claim the name caused his end, or that the verse is playing with his face. What it notes is simpler. A word his people used for a bright face is the word the Qur'an uses for the fire that awaits him, and the reader hears both at once in a verse of four words.",
+            "bn": "মাআরিফুল কুরআন একটি লাইনে সম্পর্কটির দিকে ইশারা করে: আবু লাহাব আর যাতা লাহাব, অর্থাৎ শিখায় ভরা, এ দুইয়ের মধ্যে অলংকারগত সম্পর্ক আছে। সম্পর্কটির নাম বলেই মাআরিফ থেমে যায়, এই লেখাও সেখানেই থামবে। নামটাই তার পরিণতির কারণ, বা আয়াত তার চেহারা নিয়ে খেলছে, এমন দাবি এখানে নেই। যা দেখার, তা আরও সরল। উজ্জ্বল চেহারার জন্য তার লোকেরা যে শব্দ ব্যবহার করত, কুরআন সেই শব্দই ব্যবহার করে তার জন্য অপেক্ষমাণ আগুনের বর্ণনায়। চারটি শব্দের এক আয়াতে পাঠক দুটোই একসঙ্গে শোনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In the Grave or at Judgement",
+          "bn": "কবরে, নাকি কিয়ামতের দিন"
+        },
+        "p": [
+          {
+            "en": "When does the burning begin? Ma'arif al-Qur'an answers with two possibilities and does not choose between them: either on the Day of Judgement, or immediately after his death, while in the grave, he will be pushed into the blazing fire. The other commentators fetched for this verse do not take the question up. This article keeps both of Ma'arif's options open. The article on 111:2 in this series sets out a separate disagreement about the timing of that verse; it is not repeated here, and this verse's own gloss is the one given above.",
+            "bn": "জ্বলা শুরু হবে কখন? মাআরিফুল কুরআন দুটি সম্ভাবনার কথা বলে, কোনোটিকে বেছে নেয় না: হয় কিয়ামতের দিন, নয়তো মৃত্যুর ঠিক পরেই, কবরে থাকা অবস্থায়, তাকে জ্বলন্ত আগুনে ঠেলে দেওয়া হবে। এই আয়াতের জন্য আনা অন্য তাফসীরগুলো প্রশ্নটি তোলেই না। এই লেখাও মাআরিফের দুটি সম্ভাবনাই খোলা রাখে। এই সিরিজে ১১১:২ আয়াতের লেখায় সেই আয়াতের সময় নিয়ে আলাদা একটি মতভেদের আলোচনা আছে। সেটা এখানে আর বলা হচ্ছে না। এ আয়াতের নিজের ব্যাখ্যা ওপরে যা দেওয়া হলো, সেটুকুই।"
+          },
+          {
+            "en": "What the others do give is the direction of time, not its date. At-Tabari keeps the future verb, he will burn. The Muyassar writes sa-yadkhul, he will enter. As-Sa'di uses the future as well: the fire will surround him. Al-Baghawi calls the verse a threat, aw'adahu, a word for warning of what is to come. Each of them keeps the verse pointing ahead, as its sa- does, and none of them fixes the moment. The verse states the end and does not name its hour, and the commentators here leave the hour unnamed as well.",
+            "bn": "অন্যরা যা দেন, তা সময়ের দিক, নির্দিষ্ট তারিখ নয়। তাবারী ভবিষ্যৎ ক্রিয়াটিই রাখেন: সে জ্বলবে। মুয়াসসার লেখে সাইয়াদখুল, সে প্রবেশ করবে। সা'দীও ভবিষ্যৎ কাল ব্যবহার করেন: আগুন তাকে ঘিরে ফেলবে। বাগাভী আয়াতটিকে বলেন হুমকি, তাঁর শব্দ আওআদাহু, যা আসন্ন বিপদের সতর্কবাণী বোঝায়। আয়াতের সা উপসর্গের মতোই তাঁরা সবাই কথাটিকে সামনের দিকে রাখেন, কিন্তু কেউই মুহূর্তটা নির্দিষ্ট করেন না। আয়াত পরিণতিটা জানিয়ে দেয়, তার সময়ের নাম বলে না। এখানকার তাফসীরকারেরাও সময়টা অনির্দিষ্টই রেখে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Narrations Reach",
+          "bn": "বর্ণনাগুলোর নাগাল কতদূর"
+        },
+        "p": [
+          {
+            "en": "No hadith in the tafsir texts fetched for this verse is about 111:3 itself, and this article does not borrow one to fill the space. Ibn Kathir opens the surah with a report he gives from al-Bukhari, from Ibn 'Abbas, about the Prophet's ﷺ public warning to Quraysh from a mountain and Abu Lahab's reply, after which the surah was revealed. That report concerns the opening of the surah, 111:1, and the articles on 111:2 and 26:214 in this series already deal with it. It is not retold here.",
+            "bn": "এই আয়াতের জন্য আনা তাফসীরগুলোতে এমন কোনো হাদীস নেই, যা সরাসরি ১১১:৩ নিয়ে। ফাঁক ভরাতে এই লেখা অন্য কোথাও থেকে হাদীস ধার করে আনবে না। ইবন কাসীর সূরাটি শুরু করেন একটি বর্ণনা দিয়ে, যা তিনি আনেন বুখারী থেকে, ইবন আব্বাস (রাঃ)-এর সূত্রে। বিষয়: পাহাড়ে উঠে কুরাইশকে নবী ﷺ-এর প্রকাশ্য সতর্কবাণী আর আবু লাহাবের জবাব, যার পর সূরাটি নাযিল হয়। সে বর্ণনা সূরার শুরু, ১১১:১ আয়াতের সঙ্গে জড়িত। এই সিরিজে ১১১:২ ও ২৬:২১৪ আয়াতের লেখায় তা নিয়ে আগেই আলোচনা হয়েছে, তাই এখানে আবার বলা হচ্ছে না।"
+          },
+          {
+            "en": "Ibn Kathir also relays, from Imam Ahmad, a report from a man named Rabi'a ibn 'Abbad about Abu Lahab's conduct towards the Prophet ﷺ at the market of Dhul-Majaz, and he notes that Ahmad alone recorded it. Ibn Kathir gives it no grading in the text fetched here, and it is not attached to this verse, so the article only mentions that it exists and builds nothing on it. What the commentators do say of the man is brief: Ibn Kathir describes him as a man who often harmed the Messenger of Allah ﷺ and hated and scorned him and his religion.",
+            "bn": "ইবন কাসীর ইমাম আহমাদ থেকে আরেকটি বর্ণনা আনেন। বর্ণনাকারী রাবীআ ইবন আব্বাদ নামের এক ব্যক্তি, আর বিষয় যুল-মাজায বাজারে নবী ﷺ-এর সঙ্গে আবু লাহাবের আচরণ। ইবন কাসীর জানান, এটি শুধু আহমাদই বর্ণনা করেছেন। এখানে আনা পাঠে তিনি এর কোনো মান উল্লেখ করেননি, আর বর্ণনাটি এই আয়াতের সঙ্গে জোড়াও নয়। তাই এই লেখা শুধু এর অস্তিত্বের কথা জানায়, এর উপর কিছু দাঁড় করায় না। লোকটি সম্পর্কে তাফসীরকারেরা যা বলেন তা সংক্ষিপ্ত। ইবন কাসীরের বর্ণনায় সে প্রায়ই রাসূলুল্লাহ ﷺ-কে কষ্ট দিত, তাঁকে আর তাঁর দ্বীনকে ঘৃণা ও অবজ্ঞা করত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man of That Time",
+          "bn": "সে যুগের একজন মানুষ"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse names one man who lived in the Prophet's ﷺ own time, and it speaks only of him. It licenses nothing against any living person or community. It gives no ground for any statement about his descendants, his relatives, or any family or clan today, including the Prophet's ﷺ own clan, to which he belonged. It is not a pattern for declaring that this or that person alive now is bound for the fire. The Qur'an named him; no reader is given the right to name anyone else in his place.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগের একজন মানুষের নাম নেয়, আর কথা বলে শুধু তার সম্পর্কেই। আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। তার বংশধর, তার আত্মীয়, কিংবা আজকের কোনো পরিবার বা গোত্র সম্পর্কে কোনো মন্তব্যেরও ভিত্তি দেয় না। নবী ﷺ-এর নিজের গোত্র, যার সদস্য সে নিজেও ছিল, সেটাও এর বাইরে নয়। এখনকার অমুক বা তমুক জাহান্নামে যাবে, এমন রায় দেওয়ার কোনো নমুনাও এ আয়াত নয়। কুরআন তার নাম নিয়েছে। তার জায়গায় অন্য কারও নাম বসানোর অধিকার কোনো পাঠককে দেওয়া হয়নি।"
+          },
+          {
+            "en": "The commentators fetched for this verse say what is reported above: a threat of a fire of flame, its sparks and its reach, and the two possible times of its beginning. They do not take up other questions here, such as what the verse might imply about the rest of his life, and this article leaves those questions alone rather than answer them from elsewhere. What the sources say of him is theirs and is reported as theirs. The article adds nothing to it, and it does not retell his story from memory.",
+            "bn": "এই আয়াতের জন্য আনা তাফসীরগুলো যা বলে, তা ওপরে এসেছে: শিখাওয়ালা আগুনের হুমকি, তার স্ফুলিঙ্গ আর নাগাল, আর শুরু হওয়ার দুটি সম্ভাব্য সময়। অন্য কোনো প্রশ্ন তারা এখানে তোলে না, যেমন তার বাকি জীবন সম্পর্কে আয়াতটি কী ইঙ্গিত দেয়। অন্য কোথাও থেকে উত্তর এনে সেসব প্রশ্নের মীমাংসা এই লেখা করবে না, সেগুলো যেমন আছে তেমনই থাকবে। লোকটি সম্পর্কে সূত্রগুলো যা বলে, তা তাদেরই কথা, আর তাদের কথা হিসেবেই এখানে এসেছে। এই লেখা তাতে কিছু যোগ করে না, স্মৃতি থেকে তার কাহিনিও শোনায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Threat Read Inward",
+          "bn": "নিজের দিকে ফেরানো হুমকি"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi calls this verse a threat, and a threat in the Qur'an reaches every reader, not only the man it names. The verse before it, 111:2, said that what Abu Lahab relied on did not avail him. This verse shows where that reliance ended. The reader is not asked to watch the fire from a safe distance, as though it concerned someone else's story. The question it leaves is turned back on whoever reads it: what am I relying on, and would it hold if the warning were about me?",
+            "bn": "বাগাভী এ আয়াতকে বলেন হুমকি। কুরআনের হুমকি শুধু যার নাম এসেছে তার কাছে নয়, প্রত্যেক পাঠকের কাছে পৌঁছায়। আগের আয়াত ১১১:২ বলেছিল, আবু লাহাব যার উপর ভরসা করেছিল, তা তার কাজে আসেনি। এ আয়াত দেখায়, সেই ভরসা তাকে শেষে কোথায় নিয়ে গেল। পাঠককে নিরাপদ দূরত্বে দাঁড়িয়ে আগুন দেখতে বলা হচ্ছে না, যেন এটা অন্য কারও গল্প। আয়াত যে প্রশ্ন রেখে যায়, তা ফিরে আসে পাঠকের নিজের দিকেই: আমি কিসের উপর ভরসা করে আছি? সতর্কবাণীটা যদি আমাকে নিয়ে হতো, সে ভরসা কি টিকত?"
+          },
+          {
+            "en": "Ibn Kathir counts him among the uncles of the Messenger of Allah ﷺ. Few people stood nearer to the Prophet ﷺ by blood, and the surah names him all the same. The article on 26:214, where the Prophet ﷺ is told to warn his nearest kin, makes the same point from the other side: nearness by blood is no shield. His people's name for him came from a bright face, and he had wealth and standing besides. The verse sets all of it beside a fire of flame and lets the reader weigh which lasts.",
+            "bn": "ইবন কাসীর তাকে গণ্য করেন রাসূলুল্লাহ ﷺ-এর চাচাদের একজন হিসেবে। রক্তের সম্পর্কে নবী ﷺ-এর এর চেয়ে কাছের মানুষ কমই ছিল, তবু সূরা তার নাম নিয়েছে। ২৬:২১৪ আয়াতে নবী ﷺ-কে নিকটাত্মীয়দের সতর্ক করতে বলা হয়েছে। সেই আয়াতের লেখা উল্টো দিক থেকে একই কথা বলে: রক্তের আত্মীয়তা কাউকে বাঁচায় না। তার লোকেরা তাকে যে নামে ডাকত, তা এসেছিল উজ্জ্বল চেহারা থেকে। তার উপর ছিল সম্পদ আর প্রভাব। আয়াতটি এসব কিছু শিখাওয়ালা আগুনের পাশে রেখে দেয়। কোনটা টেকে, পাঠক নিজেই মেপে দেখুক।"
+          },
+          {
+            "en": "The commentators describe the fire with sparks, flame and an encircling reach, and that description has a purpose. It is not there to give anyone a picture to hold over others. It is there to move a heart while there is still time to move. The right response to a verse like this is not to ask who else belongs in it, but to look at what I am building on and to turn to Allah now, with faith and deeds, while the warning is still a warning and not yet the thing it warns of.",
+            "bn": "তাফসীরকারেরা আগুনের বর্ণনা দেন স্ফুলিঙ্গ, শিখা আর চারদিক ঘিরে ধরা নাগাল দিয়ে। এই বর্ণনার একটা উদ্দেশ্য আছে। অন্যদের মাথার উপর ঝুলিয়ে রাখার মতো কোনো ছবি কাউকে দেওয়া এর কাজ নয়। এর কাজ হৃদয়কে নাড়া দেওয়া, যতক্ষণ নড়ার সময় আছে। এমন আয়াতের সঠিক জবাব এই প্রশ্ন নয় যে আর কে এর মধ্যে পড়ে। সঠিক জবাব হলো নিজের ভিতটা দেখে নেওয়া, আর এখনই ঈমান ও আমল নিয়ে আল্লাহর দিকে ফেরা। সতর্কবাণী যতক্ষণ সতর্কবাণী আছে, যে বিপদের কথা সে বলে তা এখনো আসেনি, ততক্ষণই সেই সুযোগ।"
+          }
+        ]
+      }
+    ]
   }
 });

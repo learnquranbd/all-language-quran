@@ -41165,6 +41165,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Wealth cannot keep its owner; the Qur'an answers that hope with kalla. Pay what is due on what you hold, and keep your trust in Allah rather than in your count.",
     "lessonBn": "সম্পদ তার মালিককে টিকিয়ে রাখতে পারে না; সে আশার জবাবে কুরআন বলে, কাল্লা। যা আছে তার হক আদায় করুন, আর ভরসা রাখুন আল্লাহর উপর, নিজের হিসাবের উপর নয়।"
+  },
+  "111:3": {
+    "reflectionEn": "Four Arabic words, and the surah says where the man of the last verse is heading: he will burn in a fire of flame. His people called him by a nickname that, it is said, came from the brightness of his face, and the word in that name returns here as the fire itself. The verse is a warning, not a spectacle. No one is invited to enjoy it, or to turn it against anyone alive today. It reaches me as a warning too. This man was the Prophet's ﷺ own uncle, and that nearness did not shield him. Nothing I own, no family I belong to and no name I carry will shield me either. What am I trusting in, and where does it lead?",
+    "reflectionBn": "আরবি চারটি শব্দ। আগের আয়াতে যার কথা ছিল, এবার সূরা জানিয়ে দেয় সে কোথায় যাচ্ছে: অচিরেই সে লেলিহান শিখার আগুনে জ্বলবে। তার লোকেরা তাকে একটা ডাকনামে ডাকত। বলা হয়, নামটা এসেছিল তার চেহারার উজ্জ্বলতা থেকে। সেই নামের শব্দটাই এখানে ফিরে আসে আগুনের বর্ণনা হয়ে। আয়াতটি সতর্কবাণী, তামাশা নয়। কাউকে এ নিয়ে আনন্দ করতে ডাকা হয়নি। আজ বেঁচে থাকা কারও বিরুদ্ধে একে ব্যবহার করারও সুযোগ নেই। সতর্কবাণীটা আমার কাছেও আসে। এই লোক ছিল নবী ﷺ-এর আপন চাচা, অথচ সেই আত্মীয়তা তাকে বাঁচাতে পারেনি। আমার সম্পদ, আমার বংশ, আমার নাম, কোনোটাই আমাকেও বাঁচাবে না। আমি আসলে কিসের উপর ভরসা করে আছি, আর সে ভরসা আমাকে কোথায় নিয়ে যাচ্ছে?",
+    "pointsEn": [
+      "When I hear a verse of warning, whom do I picture first: someone else, or myself?",
+      "What do I quietly count on to protect me, a family name, a good reputation, a look of success, that the Qur'an says cannot?",
+      "Have I ever taken a verse about one man of the past and used it to judge a living person or family?",
+      "Does the thought of the Fire change anything I will do today, or is it only a picture I look at?",
+      "Which of my habits would I drop at once if I saw clearly where it leads?"
+    ],
+    "pointsBn": [
+      "সতর্কবাণীর কোনো আয়াত শুনলে আমার চোখে প্রথমে কার ছবি ভাসে, অন্য কারও, নাকি নিজের?",
+      "বংশের নাম, সুনাম, সফল চেহারা: এমন কিসের উপর আমি মনে মনে ভরসা করি, যা কুরআনের কথায় কাউকে বাঁচাতে পারে না?",
+      "অতীতের একজন মানুষকে নিয়ে নাযিল হওয়া আয়াত দিয়ে আমি কি কখনো আজকের কোনো মানুষ বা পরিবারের বিচার করেছি?",
+      "জাহান্নামের কথা ভেবে আজ আমার কোনো কাজ কি বদলায়, নাকি সেটা শুধু চোখের সামনে একটা ছবি হয়ে থাকে?",
+      "আমার কোন অভ্যাসটা কোথায় নিয়ে যাচ্ছে তা পরিষ্কার দেখতে পেলে আমি সেটা সঙ্গে সঙ্গে ছেড়ে দিতাম?"
+    ],
+    "lessonEn": "Heed the Fire as a warning to yourself: no name, wealth or nearness to the righteous shields anyone, and the verse licenses no judgement against anyone living.",
+    "lessonBn": "জাহান্নামের কথাকে নিজের জন্য সতর্কবাণী হিসেবে নিন। নাম, সম্পদ বা নেককারদের সঙ্গে আত্মীয়তা কাউকে বাঁচায় না, আর এ আয়াত আজ বেঁচে থাকা কারও বিচারের অনুমতি দেয় না।"
   }
 };
 
