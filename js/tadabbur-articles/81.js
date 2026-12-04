@@ -439,6 +439,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "81:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words Put to Her",
+          "bn": "তিন শব্দের একটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Bi-ayyi dhanbin qutilat: for what sin was she killed? In Arabic the verse is three words, and it completes the clause before it. Verse 81:8 says that the girl buried alive is asked; this verse gives the question itself. Bi-ayyi asks: by which? Dhanb is a sin, a fault that carries blame. Qutilat is passive, she was killed, so her killer is not named in the verb. Most of what the commentators say about this verse turns on these three pieces of wording and on what they leave unsaid.",
+            "bn": "বিআইয়ি যামবিন কুতিলাত: কোন অপরাধে তাকে হত্যা করা হয়েছিল? আরবিতে আয়াতটি তিন শব্দের, আর আগের আয়াতের বাক্যটা এখানে এসে পূর্ণ হয়। ৮১:৮ বলে, জীবন্ত পুঁতে ফেলা মেয়েটিকে জিজ্ঞেস করা হবে। কী জিজ্ঞেস করা হবে, তা আসে এই আয়াতে। বিআইয়ি মানে কোনটির কারণে। যামব হলো অপরাধ, এমন ভুল যার জন্য দোষ বর্তায়। কুতিলাত কর্মবাচ্য: তাকে হত্যা করা হয়েছিল। ক্রিয়াপদে হত্যাকারীর নাম নেই। তাফসীরকারদের বেশির ভাগ আলোচনা এই তিনটি শব্দ আর এগুলো যা না বলে রেখে দেয়, তা ঘিরেই।"
+          },
+          {
+            "en": "Much of the surrounding material has been set out already. The article on 81:8 covers whether the girl is asked or herself asks, the reading sa'alat linked to Ibn 'Abbas and Abu ad-Duha, the rebuke al-Hasan heard in the question, al-Qurtubi's comparison with 5:116, and the report from Judama bint Wahb in Muslim. None of that is retold here. This article stays with the question's own words: what kind of question it is, whose voice it carries, how its verb was read, and what the act it names was taken to include.",
+            "bn": "আশপাশের অনেক আলোচনা আগেই হয়ে গেছে। মেয়েটিকে জিজ্ঞেস করা হবে, নাকি সে নিজে জিজ্ঞেস করবে; ইবন আব্বাস ও আবুদ দুহার সঙ্গে যুক্ত সাআলাত পাঠ; প্রশ্নের ভেতরে আল-হাসান যে তিরস্কার শুনেছেন; ৫:১১৬-এর সঙ্গে কুরতুবীর তুলনা; আর মুসলিমে জুদামা বিনতে ওয়াহব (রাঃ)-এর বর্ণনা, এসবই ৮১:৮-এর প্রবন্ধে আছে। সেগুলো এখানে আবার বলা হবে না। এ প্রবন্ধ থাকবে প্রশ্নটির নিজের শব্দের কাছে। প্রশ্নটা কোন ধরনের, এতে কার কণ্ঠ, ক্রিয়াপদটি কীভাবে পড়া হয়েছে, আর যে কাজের কথা বলছে, তাফসীরকারেরা তার ভেতরে কী কী ধরেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Already Answered",
+          "bn": "জানা উত্তরের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's comment on the verse is a single sentence. She is asked, bi-ayyi dhanbin qutilat, and it is known that she has no sin; in this, he says, there is tawbikh and taqri', rebuke and reproach, for those who killed her. The logic of the verse sits in that sentence. A question whose answer everyone already knows is not seeking information. It is put for the sake of someone else who is listening, and as-Sa'di names who that is: her killers, in the plural.",
+            "bn": "আয়াতটি নিয়ে সা'দীর মন্তব্য এক বাক্যের। তাকে জিজ্ঞেস করা হবে, বিআইয়ি যামবিন কুতিলাত। অথচ সবারই জানা, তার কোনো অপরাধ নেই। তাই এ প্রশ্নে আছে তাওবীখ ও তাকরী, অর্থাৎ তার হত্যাকারীদের প্রতি তিরস্কার ও ভর্ৎসনা। আয়াতের পুরো যুক্তিটা এই এক বাক্যেই ধরা আছে। যে প্রশ্নের উত্তর সবাই আগে থেকে জানে, তা কিছু জানার জন্য করা হয় না। করা হয় পাশে দাঁড়িয়ে শুনছে এমন অন্য কারও উদ্দেশ্যে। সেই অন্যজন কে, সা'দী তা বলে দেন: তার হত্যাকারীরা। শব্দটি তিনি বহুবচনে আনেন।"
+          },
+          {
+            "en": "Two other commentators supply the answer outright. At-Tabari reports Qatada reciting the verse and adding two words: la bi-dhanb, for no sin. The question is asked, and Qatada answers it before anyone else can. Al-Baghawi puts the answer in the girl's own mouth. She is asked, he writes, and it is said to her: for what sin were you killed? The point of asking her is to rebuke her killer, because she will say: I was killed without any sin. In both, the reply is the same, and it is the reply the killer cannot give.",
+            "bn": "আরও দুজন তাফসীরকার উত্তরটা সরাসরি বলে দেন। তাবারী কাতাদার কথা আনেন। তিনি আয়াতটি পড়ে দুটি শব্দ যোগ করেন: লা বিযামব, কোনো অপরাধে নয়। প্রশ্ন আসে, আর অন্য কেউ মুখ খোলার আগেই কাতাদা জবাব দিয়ে দেন। বাগাভী জবাবটা দেন মেয়েটির নিজের মুখে। তিনি লেখেন, তাকে জিজ্ঞেস করা হবে, বলা হবে: কোন অপরাধে তোমাকে হত্যা করা হয়েছিল? তাকে জিজ্ঞেস করার উদ্দেশ্য হত্যাকারীকে তিরস্কার করা। কারণ সে বলবে: আমাকে বিনা অপরাধে হত্যা করা হয়েছে। দুই বর্ণনাতেই উত্তর এক, আর হত্যাকারীর মুখে এর কোনো পাল্টা উত্তর নেই।"
+          },
+          {
+            "en": "Al-Qurtubi explains why the question carries such force. Killing, he says, is among the things that cannot be valid except for a sin, so the verse asks: then for which sin was it? When it becomes plain that she had none, the calamity is greater and the proof against her killer more evident. The question first assumes the standard, that a life may not be taken without cause, and then asks for the cause. Ibn Kathir reaches the same end by another road: if the one wronged is questioned, what then will the wrongdoer expect?",
+            "bn": "প্রশ্নটার জোর কোথায়, কুরতুবী তা ব্যাখ্যা করেন। তাঁর কথায়, হত্যা এমন কাজ, যা অপরাধ ছাড়া বৈধ হতে পারে না। তাই আয়াত জানতে চায়: তাহলে কোন অপরাধে? যখন স্পষ্ট হয়ে যায় তার কোনো অপরাধ ছিল না, তখন বিপদটা আরও বড় হয়ে দেখা দেয়, আর হত্যাকারীর বিরুদ্ধে প্রমাণ আরও প্রকাশ্য হয়। প্রশ্নটা আগে একটা মানদণ্ড ধরে নেয়: কারণ ছাড়া কারও প্রাণ নেওয়া চলে না। তারপর সেই কারণটা দেখতে চায়। ইবন কাসীর ভিন্ন পথে একই জায়গায় পৌঁছান: যার উপর জুলুম হয়েছে তাকেই যদি প্রশ্ন করা হয়, জালিম তখন কী আশা করবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Her Words in Another's Mouth",
+          "bn": "তার কথা, অন্যের বয়ানে"
+        },
+        "p": [
+          {
+            "en": "If the girl is the one asked, why does the question say she was killed rather than you were killed, or I was killed? At-Tabari answers with a rule of Arabic usage. The sentence is hikaya, reported speech, and when speech is reported, he says, both ways are allowed. One may say: 'Abdullah said, for what sin was he struck? The report puts in the third person words that were first spoken directly. So too here, at-Tabari explains: a direct question, turned back into the form of a report.",
+            "bn": "প্রশ্ন যদি মেয়েটিকেই করা হয়, তাহলে বলা হলো কেন 'তাকে হত্যা করা হয়েছিল', কেন 'তোমাকে' বা 'আমাকে' নয়? তাবারী এর জবাব দেন আরবি ভাষার এক রীতি দিয়ে। বাক্যটি হিকায়া, অর্থাৎ অন্যের কথা বর্ণনা করে শোনানো। তিনি বলেন, কারও কথা বর্ণনা করার সময় দুইভাবেই বলা চলে। যেমন বলা যায়: আব্দুল্লাহ বলল, কোন অপরাধে তাকে মারা হলো? কথাটা প্রথমে বলা হয়েছিল সরাসরি, বর্ণনায় এসে তা অন্যের সম্পর্কে বলা কথার রূপ নিয়েছে। তাবারী বলেন, এখানেও তাই। সরাসরি করা একটি প্রশ্ন বর্ণনার ছাঁচে ফিরিয়ে আনা হয়েছে।"
+          },
+          {
+            "en": "He supports the rule with poetry. 'Antara speaks of two men who reviled his honour though he had not reviled them, and who vowed his blood when he should meet them. At-Tabari explains that the two used to say, when we meet 'Antara we will kill him, and 'Antara reported their saying in his own words. He then offers a second way to take the verse: the girl asks those who killed and buried her, for what sin did they kill her? Then the sentence is turned into the passive, with no doer named. Either way, the verse reports a question rather than quoting it word for word.",
+            "bn": "রীতিটির পক্ষে তিনি কবিতা আনেন। আনতারা দুই লোকের কথা বলেন, যারা তাঁর সম্মানে গালি দিত, অথচ তিনি তাদের গালি দেননি, আর মুখোমুখি হলে তাঁর রক্ত ঝরানোর মানত করত। তাবারী বুঝিয়ে বলেন, ওই দুজন বলত: আনতারার দেখা পেলে আমরা তাকে মেরে ফেলব। আনতারা তাদের সেই কথাই নিজের ভাষায় কবিতায় তুলে এনেছেন। তারপর তাবারী আয়াতটি বোঝার দ্বিতীয় একটি পথ দেখান। মেয়েটি যারা তাকে মেরেছে ও পুঁতেছে, তাদের জিজ্ঞেস করে: কোন অপরাধে তারা তাকে মেরেছিল? পরে বাক্যটিকে এমন কর্মবাচ্যে আনা হয়, যেখানে কর্তার নাম নেই। যে ব্যাখ্যাই ধরা হোক, আয়াত প্রশ্নটাকে হুবহু উদ্ধৃত করে না, বর্ণনা করে শোনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verb Read Two Ways",
+          "bn": "এক ক্রিয়ার দুই পাঠ"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi records how the verb was read. The general body of readers, he says, read both verbs of the pair as passive, su'ilat and qutilat, she is asked and she was killed. Abu Ja'far read qutilat with a doubled middle letter, quttilat. Al-Qurtubi notes the same doubled reading without naming the reader. Neither of them, in the text fetched for this verse, explains what the doubling adds to the sense, so nothing is added here. Al-Baghawi then gives the meaning plainly: the girl is asked, and it is said to her, for what sin were you killed?",
+            "bn": "ক্রিয়াপদটি কীভাবে পড়া হয়েছে, বাগাভী তা লিখে রাখেন। তিনি বলেন, সাধারণ কারিগণ জোড়ার দুটি ক্রিয়াই কর্মবাচ্যে পড়েছেন: সুইলাত ও কুতিলাত, তাকে জিজ্ঞেস করা হবে আর তাকে হত্যা করা হয়েছিল। আবু জা'ফর কুতিলাত পড়েছেন মাঝের হরফে তাশদীদ দিয়ে, কুত্তিলাত। কুরতুবীও তাশদীদওয়ালা পাঠটির কথা বলেন, তবে কারির নাম নেন না। এ আয়াতের জন্য আনা লেখায় দুজনের কেউই ব্যাখ্যা করেননি যে তাশদীদে অর্থে কী যোগ হয়, তাই এখানেও কিছু যোগ করা হলো না। এরপর বাগাভী অর্থটা সোজা ভাষায় বলেন: মেয়েটিকে জিজ্ঞেস করা হবে, বলা হবে, কোন অপরাধে তোমাকে হত্যা করা হয়েছিল?"
+          },
+          {
+            "en": "Al-Baghawi adds that Jabir ibn Zayd and Abu ad-Duha read the pair in their own way. The printed text does not mark the vowels clearly enough to show which form they read, and the reading sa'alat, she asked, is discussed in the article on 81:8, so it is left there. At-Tabari, for his part, judges the reading su'ilat with bi-ayyi dhanbin qutilat the sounder, since the authoritative readers agree on it. In every reading reported here, the three words of 81:9 stand as a question about a killing.",
+            "bn": "বাগাভী আরও জানান, জাবির ইবন যায়দ ও আবুদ দুহা জোড়াটি নিজেদের মতো করে পড়তেন। ছাপা লেখায় হরকত এতটা স্পষ্ট নেই যে তাঁরা কোন রূপ পড়েছেন তা বোঝা যায়। আর সাআলাত, অর্থাৎ সে জিজ্ঞেস করল, এ পাঠ নিয়ে আলোচনা আছে ৮১:৮-এর প্রবন্ধে, তাই সেটা সেখানেই থাকল। তাবারী নিজে সুইলাতের সঙ্গে বিআইয়ি যামবিন কুতিলাত পাঠটিকেই বেশি সঠিক মনে করেন, কারণ নির্ভরযোগ্য কারিগণ এতে একমত। এখানে উল্লেখ করা প্রতিটি পাঠেই ৮১:৯-এর তিনটি শব্দ একটি হত্যা নিয়ে প্রশ্ন হয়েই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Struck, Buried and Slain",
+          "bn": "মার, মাটিচাপা, মৃত্যু"
+        },
+        "p": [
+          {
+            "en": "A gloss in al-Qurtubi widens the question. Ibn Aslam, he reports, took it as bi-ayyi dhanbin duribat, for what sin was she beaten, and gave the reason: they used to beat her. Al-Qurtubi adds nothing to the remark, and it stands as Ibn Aslam's. It fits the image al-Qurtubi opens with, of a child who has been struck and is asked, why were you struck, what was your fault? On his page, then, the question reaches beyond the burial to the beatings as well, and the girl is asked about both.",
+            "bn": "কুরতুবীর এক বর্ণনায় প্রশ্নটার পরিধি বড় হয়ে যায়। তিনি জানান, ইবন আসলাম এর অর্থ নিয়েছেন বিআইয়ি যামবিন দুরিবাত, কোন অপরাধে তাকে মারা হয়েছিল। কারণও তিনি বলেন: লোকেরা তাকে মারধর করত। কুরতুবী এর সঙ্গে আর কিছু যোগ করেন না, কথাটা ইবন আসলামেরই থাকে। কুরতুবী যে ছবি দিয়ে শুরু করেন, তার সঙ্গেও এটা মেলে। মার খাওয়া এক শিশুকে জিজ্ঞেস করা হয়, তোমাকে মারল কেন, তোমার দোষ কী? তাঁর আলোচনায় তাই প্রশ্নটা শুধু মাটিচাপায় থেমে থাকে না, মারধর পর্যন্তও পৌঁছে যায়। মেয়েটিকে দুটো নিয়েই জিজ্ঞেস করা হয়।"
+          },
+          {
+            "en": "The other glosses each name the act in their own words. The Muyassar renders the question as bi-ayyi dhanbin kana dafnuha, for what sin was her burial, putting the burying where the verse has the killing. Ibn Kathir, in the abridged English, has her asked what sin she committed that caused her to be murdered. Ma'arif al-Qur'an speaks of the girls being questioned for what crime they were killed. Read side by side, the glosses show one act from several sides: a girl beaten, buried in the earth, and killed by it.",
+            "bn": "বাকি ব্যাখ্যাগুলো কাজটার নাম দেয় যার যার ভাষায়। মুয়াসসার প্রশ্নটা লেখে এভাবে: বিআইয়ি যামবিন কানা দাফনুহা, কোন অপরাধে তাকে দাফন করা হয়েছিল? আয়াতে যেখানে হত্যা, মুয়াসসার সেখানে বসায় মাটিচাপা দেওয়াকে। সংক্ষিপ্ত ইংরেজি ইবন কাসীরে আছে, তাকে জিজ্ঞেস করা হবে সে কোন অপরাধ করেছিল যে তাকে হত্যা করা হলো। মাআরিফুল কুরআন বলে, মেয়েদের জিজ্ঞেস করা হবে কোন অপরাধে তাদের মেরে ফেলা হয়েছিল। ব্যাখ্যাগুলো পাশাপাশি রাখলে একই কাজ কয়েক দিক থেকে দেখা যায়: মেয়েটিকে মারা হয়েছে, মাটিতে পুঁতে ফেলা হয়েছে, আর তাতেই তার মৃত্যু হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rulings Drawn From One Word",
+          "bn": "এক শব্দ থেকে বিধান"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ends his comment on the verse with an inference. In it, he says, is clear evidence that the children of the idolaters are not punished, and that punishment is deserved only for a sin. The article on 81:8 reports this, together with the narrations Ibn Kathir gathers on the matter, which do not all agree. What belongs here is where al-Qurtubi's argument rests. It rests on the word dhanb. If the verse's question takes for granted that she had no sin, then punishment, which is deserved only for a sin, has nothing to attach to.",
+            "bn": "আয়াতটির আলোচনা কুরতুবী শেষ করেন একটি সিদ্ধান্ত টেনে। তিনি বলেন, এতে স্পষ্ট প্রমাণ আছে যে মুশরিকদের শিশুদের শাস্তি দেওয়া হবে না, আর শাস্তি প্রাপ্য হয় কেবল অপরাধের কারণে। ৮১:৮-এর প্রবন্ধে কথাটা আছে, এ বিষয়ে ইবন কাসীর যে বর্ণনাগুলো জড়ো করেন সেগুলোর কথাও আছে, যেগুলো সব এক কথা বলে না। এখানে যা দেখার, তা হলো কুরতুবীর যুক্তি দাঁড়িয়ে আছে কোথায়। দাঁড়িয়ে আছে যামব শব্দটির উপর। আয়াতের প্রশ্ন যদি ধরেই নেয় যে তার কোনো অপরাধ ছিল না, তাহলে শাস্তি দাঁড়ানোর কোনো ভিত্তি থাকে না, কারণ শাস্তি প্রাপ্য হয় কেবল অপরাধের কারণে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, after these verses, adds juristic rulings of its own. Under the first it says that burying or killing infants is a major sin, and that aborting a foetus after four months falls under the same category in the Shari'a, because by then the foetus has received the soul. That is Ma'arif's extension, reported here as its own and not weighed. The verse itself speaks of one thing only: the girl buried alive whom 81:8 names, and the question of what sin she was killed for.",
+            "bn": "এই আয়াতগুলোর পর মাআরিফুল কুরআন নিজের কিছু ফিকহি বিধান যোগ করে। প্রথমটিতে বলে, শিশুকে জীবন্ত পুঁতে ফেলা বা হত্যা করা কবিরা গুনাহ। ৪ মাস পর গর্ভপাতও শরিয়তে একই শ্রেণিতে পড়ে, কারণ ততদিনে ভ্রূণে রুহ এসে যায়। এটা মাআরিফের নিজের সম্প্রসারণ। এখানে তা তারই কথা হিসেবে জানানো হলো, ওজন করে দেখা হলো না। আয়াত নিজে শুধু একটি বিষয়ের কথা বলে। ৮১:৮ যে মেয়েটির কথা বলে, যাকে জীবন্ত পুঁতে ফেলা হয়েছিল, তাকে কোন অপরাধে হত্যা করা হলো, সেই প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Narrations Named, Not Quoted",
+          "bn": "বর্ণনার নাম আছে, উদ্ধৃতি নেই"
+        },
+        "p": [
+          {
+            "en": "The one sound report the commentators attach to this passage is Judama bint Wahb's, in Muslim's Sahih, in which the Prophet ﷺ calls 'azl a hidden burying, and in which one transmission adds the words of 81:8. It is quoted in full, with its sources, in the article on that verse. None of the commentaries fetched for 81:9 attaches a sound hadith to the words bi-ayyi dhanbin qutilat themselves, and none gives a cause of revelation for them. That is a complete answer, and the gap is left as it is.",
+            "bn": "এ অংশের সঙ্গে তাফসীরকারেরা যে একটি সহীহ বর্ণনা যুক্ত করেন, তা জুদামা বিনতে ওয়াহব (রাঃ)-এর, মুসলিমের সহীহ গ্রন্থে। তাতে নবী ﷺ আযলকে বলেছেন গোপন জীবন্ত দাফন, আর এক সনদে ৮১:৮-এর শব্দগুলোও যুক্ত আছে। বর্ণনাটি পুরোটা, সূত্রসহ, ওই আয়াতের প্রবন্ধে উদ্ধৃত হয়েছে। ৮১:৯-এর জন্য আনা তাফসীরগুলোর কোনোটিই বিআইয়ি যামবিন কুতিলাত শব্দগুলোর সঙ্গে আলাদা কোনো সহীহ হাদীস যুক্ত করে না। নাযিলের কোনো প্রেক্ষাপটও কেউ বলে না। এটাই পূর্ণ উত্তর, আর ফাঁকটা ফাঁক হিসেবেই রাখা হলো।"
+          },
+          {
+            "en": "Two other reports appear in the commentaries and are only named here. Al-Qurtubi relays from 'Ikrima, from Ibn 'Abbas, words raised to the Prophet ﷺ about a woman who kills her own child and how that child comes on the Day of Resurrection; he gives no source and no grading. Ibn Kathir relays from 'Abd ar-Razzaq, through 'Umar, a report about Qays ibn 'Asim, who had buried daughters before Islam, and what he was told to do for each; at-Tabari has a version through Qatada. Neither is quoted, and nothing in this article rests on them.",
+            "bn": "তাফসীরে আরও দুটি বর্ণনা আছে, এখানে কেবল সেগুলোর নাম নেওয়া হলো। কুরতুবী ইকরিমা থেকে, তিনি ইবন আব্বাস (রাঃ) থেকে, নবী ﷺ-এর দিকে সম্পৃক্ত একটি কথা আনেন। বিষয়: যে নারী নিজের সন্তানকে হত্যা করে, আর কিয়ামতের দিন সেই সন্তান কীভাবে আসবে। কুরতুবী এর কোনো উৎস বা মান উল্লেখ করেন না। ইবন কাসীর আবদুর রাযযাক থেকে, উমর (রাঃ)-এর সূত্রে, কায়স ইবন আসিম সম্পর্কে একটি বর্ণনা আনেন। ইসলামের আগে তিনি কয়েকটি মেয়েকে জীবন্ত পুঁতেছিলেন, আর প্রত্যেকের বদলে তাঁকে কী করতে বলা হয়েছিল, সেটাই বিষয়। তাবারীতে এর একটি রূপ আছে কাতাদার সূত্রে। কোনোটিই এখানে উদ্ধৃত হয়নি, এ প্রবন্ধের কিছুই এগুলোর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blame Laid Where It Belongs",
+          "bn": "দায় যার, তার কাঁধেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a wrong done to particular girls by those who buried them, in the age the commentators call the Jahiliyya. The article on 81:8 records, from al-Qurtubi, that people of standing in that same society refused the practice and stopped others from it. The ones condemned are the killers of that age, and the one wronged is a girl. The verse licenses nothing against any living person or community, and no people, tribe or land today inherits the charge it lays.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এক বিশেষ অন্যায়ের বর্ণনা দেয়, যা কিছু মেয়েশিশুর উপর করেছিল তাদেরই কবরে পুঁতে ফেলা লোকেরা, সেই যুগে, যাকে তাফসীরকারেরা জাহিলিয়াত বলেন। ৮১:৮-এর প্রবন্ধে কুরতুবীর সূত্রে আছে, সেই সমাজেরই সম্মানিত লোকেরা এ প্রথা মানতেন না, অন্যদেরও বাধা দিতেন। দোষী সাব্যস্ত হয় সেই যুগের হত্যাকারীরা, আর অন্যায়ের শিকার একটি মেয়ে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো জাতি, গোত্র বা দেশ এ অভিযোগের উত্তরাধিকারী নয়।"
+          },
+          {
+            "en": "What the verse does hand on is the shape of its question. The logic of al-Qurtubi's point, that killing cannot be valid except for a sin, can be carried by the reader into small things too. Most harm done to a weaker person comes with a reason ready: she was disobedient, he was in the way, they asked for it. The verse imagines that reason tested in the hearing of the one it was used against. It is worth testing one's own reasons that way now, while there is still time to put right what they were used to excuse.",
+            "bn": "আয়াতটি যা পরের মানুষের হাতে তুলে দেয়, তা হলো প্রশ্নটার ধরন। কুরতুবীর কথা ছিল, অপরাধ ছাড়া হত্যা বৈধ হতে পারে না। পাঠক এই যুক্তি ছোট ছোট ব্যাপারেও নিজের উপর খাটাতে পারেন। দুর্বল কারও ক্ষতি যখন করা হয়, প্রায় সব সময়ই একটা কারণ তৈরি থাকে: মেয়েটা কথা শোনে না, ছেলেটা পথে বাধা, ওরা নিজেরাই ডেকে এনেছে। আয়াত দেখায়, সেই কারণ যাচাই হচ্ছে ঠিক তার সামনে, যার বিরুদ্ধে কারণটা খাটানো হয়েছিল। নিজের কারণগুলো এখনই এভাবে যাচাই করে নেওয়া ভালো, যখন সেগুলো দিয়ে যা ঢাকা হয়েছিল তা শোধরানোর সময় এখনো আছে।"
+          },
+          {
+            "en": "The verse never says who killed her. It does not need to. Qatada's two words, la bi-dhanb, for no sin, answer the question before the killer is called, and al-Baghawi has the girl give the same answer herself. The one who did it stands in the silence after that answer, with nothing to offer. A reader who wants to stand anywhere else on that Day has a simple test available today: before any harsh word or hand, ask the verse's question, for what sin, and listen honestly for the answer.",
+            "bn": "কে তাকে হত্যা করেছিল, আয়াত কখনো তা বলে না। বলার দরকারও পড়ে না। কাতাদার দুটি শব্দ, লা বিযামব, কোনো অপরাধে নয়, হত্যাকারীকে ডাকার আগেই প্রশ্নের জবাব দিয়ে দেয়। বাগাভীর বর্ণনায় মেয়েটি নিজেও একই জবাব দেয়। যে কাজটা করেছে, সে দাঁড়িয়ে থাকে সেই জবাবের পরের নীরবতায়, বলার মতো কিছুই তার কাছে নেই। সেদিন অন্য কোথাও দাঁড়াতে চাইলে পাঠকের হাতে আজই একটা সহজ পরীক্ষা আছে। কোনো কঠোর কথা বলার বা হাত তোলার আগে আয়াতের প্রশ্নটা করুন: কোন অপরাধে? তারপর সৎভাবে উত্তরটা শুনুন।"
+          }
+        ]
+      }
+    ]
+  },
   "81:12": {
     "sections": [
       {

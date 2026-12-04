@@ -40447,6 +40447,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The deniers are named by what they deny: the Day of Recompense. Let your dealings show that you expect every deed to be repaid.",
     "lessonBn": "অস্বীকারকারীদের পরিচয় তারা যা অস্বীকার করে তা দিয়েই: কর্মফল দিবস। আপনার লেনদেনেই যেন ফুটে ওঠে যে প্রতিটি আমলের প্রতিদান আপনি আশা করেন।"
+  },
+  "81:9": {
+    "reflectionEn": "Three words carry the question: for which sin was she killed? It is asked about a girl who was buried alive, and everyone who hears it already knows the answer. There was none. A question like this is not looking for information. Taking a life needs a reason, and here there is no reason to give, so the question turns towards whoever did it and leaves him with nothing to say. The verse does not even name him; it only asks. That is the mirror. When I am harsh with someone weaker than me, I usually have a reason ready. Would my reason still stand if the one I hurt were asked, in front of everyone, what she had done to deserve it?",
+    "reflectionBn": "তিনটি শব্দে একটি প্রশ্ন: কোন অপরাধে তাকে হত্যা করা হয়েছিল? প্রশ্নটা এক মেয়েশিশুকে নিয়ে, যাকে জীবন্ত মাটিতে পুঁতে ফেলা হয়েছিল। যে শোনে, সে উত্তর আগেই জানে। কোনো অপরাধ ছিল না। এমন প্রশ্ন তথ্য জানতে চায় না। কারও প্রাণ নিতে হলে কারণ লাগে, আর এখানে দেখানোর মতো কোনো কারণ নেই। তাই প্রশ্নটা ঘুরে যায় তার দিকে, যে কাজটা করেছে, আর তার মুখে কোনো কথা থাকে না। আয়াতটি তার নামও নেয় না, শুধু জিজ্ঞেস করে। এখানেই আয়নাটা। নিজের চেয়ে দুর্বল কারও সঙ্গে আমি যখন কঠোর হই, একটা কারণ আমার হাতে তৈরিই থাকে। যাকে কষ্ট দিয়েছি, তাকে যদি সবার সামনে জিজ্ঞেস করা হয় সে কী দোষ করেছিল, আমার সেই কারণ কি তখনো টিকবে?",
+    "pointsEn": [
+      "When I am harsh with someone who cannot answer back, what reason do I give myself, and would it hold if they were asked what they had done?",
+      "Is there someone I have quietly blamed in my own mind, so that what I did to them would feel deserved?",
+      "How are the girls in my family spoken to, and is any of them ever made to feel that she has to earn her place?",
+      "Which small wrongs do I let pass because the one wronged is too young, too poor or too quiet to complain?",
+      "If someone I have hurt were asked about me, what would they say?"
+    ],
+    "pointsBn": [
+      "যে পাল্টা জবাব দিতে পারে না, তার সঙ্গে কঠোর হলে আমি নিজেকে কী কারণ দেখাই? তাকে যদি জিজ্ঞেস করা হয় সে কী করেছিল, আমার কারণটা কি টিকবে?",
+      "মনে মনে চুপচাপ কাউকে কি দোষী বানিয়ে রেখেছি, যাতে তার সঙ্গে আমার আচরণটা প্রাপ্য বলে মনে হয়?",
+      "আমার পরিবারের মেয়েদের সঙ্গে কেমন করে কথা বলা হয়? তাদের কাউকে কি কখনো বোঝানো হয় যে ঘরে নিজের জায়গাটুকু তাকে অর্জন করে নিতে হবে?",
+      "কোন ছোট ছোট অন্যায় আমি ছেড়ে দিই শুধু এই কারণে যে ভুক্তভোগী খুব ছোট, খুব গরিব বা খুব চুপচাপ, নালিশ করবে না?",
+      "যাকে আমি কষ্ট দিয়েছি, তাকে যদি আমার কথা জিজ্ঞেস করা হয়, সে কী বলবে?"
+    ],
+    "lessonEn": "Before you are harsh with anyone weaker than you, ask the verse's question: for what sin? If there is no honest answer, stop, and put right what you have already done.",
+    "lessonBn": "নিজের চেয়ে দুর্বল কারও সঙ্গে কঠোর হওয়ার আগে আয়াতের প্রশ্নটা করুন: কোন অপরাধে? সৎ কোনো উত্তর না থাকলে থামুন, আর যা করে ফেলেছেন তা শুধরে নিন।"
   }
 };
 
