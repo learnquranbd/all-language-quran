@@ -1035,6 +1035,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "77:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Lodging That Runs Out",
+          "bn": "যে আশ্রয়ের মেয়াদ ফুরায়"
+        },
+        "p": [
+          {
+            "en": "Ila qadar ma'lum: for a known extent. The verse has three words and no verb of its own. The Quranic Arabic Corpus parses them as a preposition, a genitive noun, and an adjective that is a passive participle. They hang on the verse before, and We placed it in a firm lodging, and finish its sentence by naming where the lodging stops. Ila marks a limit. Whatever is placed in that secure place is placed there until something, not for good.",
+            "bn": "ইলা কাদার মা'লূম: নির্দিষ্ট এক মেয়াদ পর্যন্ত। আয়াতে মাত্র তিনটি শব্দ, নিজস্ব কোনো ক্রিয়া নেই। কুরআনিক অ্যারাবিক কর্পাসের বিশ্লেষণে প্রথমটি অব্যয়, দ্বিতীয়টি বিশেষ্য, আর তৃতীয়টি বিশেষণ, যার গড়ন কর্মবাচ্যের: যা জানা হয়েছে। শব্দগুলো ঝুলে আছে আগের আয়াতের সঙ্গে: আর আমি তা রেখেছি এক সুরক্ষিত আশ্রয়ে। সে বাক্যটি শেষ হয় এখানে এসে, আশ্রয়টা কোথায় থামবে তা বলে। ইলা মানে সীমা। সুরক্ষিত জায়গায় যা রাখা হলো, তা রাখা হলো একটা সময় পর্যন্ত, চিরকালের জন্য নয়।"
+          },
+          {
+            "en": "The article on 77:20 has already treated the weak water and the secure lodging; this one stays with the limit. The Muyassar reads 77:21 to 77:23 as one sentence and gives the limit two adjectives: until a time bounded and known to Allah, ila waqtin mahdudin wa ma'lumin 'inda Allah. The first adjective says the stay ends. The second says that someone knows when. The rest of this article follows the commentators as they ask what that ending is, and who knows it.",
+            "bn": "দুর্বল পানি আর সুরক্ষিত আশ্রয়ের কথা ৭৭:২০ আয়াতের লেখায় আগেই এসেছে। এ লেখা থাকবে সীমাটাকে নিয়ে। মুয়াসসার ৭৭:২১ থেকে ৭৭:২৩ পর্যন্ত একটিমাত্র বাক্য হিসেবে পড়ে, আর সীমাটার গায়ে লাগায় দুটি বিশেষণ: আল্লাহর কাছে সীমাবদ্ধ ও জানা এক সময় পর্যন্ত। আরবিতে ইলা ওয়াকতিন মাহদূদিন ওয়া মা'লূমিন ইনদাল্লাহ। প্রথম বিশেষণ বলে, থাকাটা শেষ হবে। দ্বিতীয়টি বলে, কখন শেষ হবে তা কেউ একজন জানেন। সেই শেষটা কী, আর কে তা জানেন, তাফসীরকারেরা এ প্রশ্ন কীভাবে তোলেন, বাকি লেখা তা-ই অনুসরণ করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Length or a Day",
+          "bn": "পুরো মেয়াদ, নাকি একটি দিন"
+        },
+        "p": [
+          {
+            "en": "The first answer reads qadar as a length of time. Ibn Kathir's Arabic gloss is one line: ila muddatin mu'ayyanatin min sittati ashhurin aw tis'ati ashhur, to a specified period, of six months or nine months. The qadar here is the whole stay, measured from its start. A small point of wording: the abridged English edition renders this as from six months to nine months, a range, while the Arabic names two figures joined by or. Both are reported as their texts give them.",
+            "bn": "প্রথম উত্তরে কাদার মানে সময়ের দৈর্ঘ্য। ইবন কাসীরের আরবি ব্যাখ্যা এক লাইনের: ইলা মুদ্দাতিন মুআইয়্যানাতিন মিন সিত্তাতি আশহুরিন আও তিস'আতি আশহুর। অর্থাৎ নির্দিষ্ট এক মেয়াদ পর্যন্ত, ৬ মাস বা ৯ মাস। এখানে কাদার হলো শুরু থেকে মাপা পুরো থাকাটা। শব্দের একটা ছোট পার্থক্যও চোখে পড়ে। সংক্ষিপ্ত ইংরেজি সংস্করণ একে লিখেছে ৬ মাস থেকে ৯ মাস, যেন একটা পরিসর। আরবিতে কিন্তু দুটি সংখ্যা, মাঝে আও, মানে বা। দুটোই এখানে রাখা হলো যার যার পাঠ যেমন বলে।"
+          },
+          {
+            "en": "The second answer reads qadar as a point in time. At-Tabari: ila waqtin ma'lumin li-khurujihi min ar-rahim 'inda Allah, to a time known to Allah for its coming out of the womb. Al-Baghawi says it in three words: wa huwa waqt al-wilada, and that is the time of birth. The Jalalayn, read on quranx for this verse, gives the time for delivery. For these three, the known thing is not how long the stay lasts but the day on which it ends.",
+            "bn": "দ্বিতীয় উত্তরে কাদার মানে সময়ের একটি বিন্দু। তাবারী বলেন: ইলা ওয়াকতিন মা'লূমিন লি-খুরূজিহী মিনার রাহিমি ইনদাল্লাহ, অর্থাৎ গর্ভ থেকে বেরিয়ে আসার এমন এক সময় পর্যন্ত, যা আল্লাহর কাছে জানা। বাগাভী বলেন তিন শব্দে: ওয়া হুয়া ওয়াকতুল বিলাদাহ, আর সেটা জন্মের সময়। quranx-এ এ আয়াতের জন্য পড়া জালালাইনও বলে প্রসবের সময়ের কথা। এই তিনজনের কাছে জানা বিষয়টা থাকার দৈর্ঘ্য নয়। জানা বিষয় হলো সেই দিন, যেদিন থাকাটা শেষ হয়।"
+          },
+          {
+            "en": "The two answers sit close together, and no commentator read here calls the other wrong. A length has an end, and an end implies a length. Still they look from different places. One stands at the start of the stay and measures forward; the other stands at the door and names the hour it opens. The preposition ila carries either: up to the close of a measured span, or up to a fixed moment. This article keeps both, as the sources do.",
+            "bn": "দুটি উত্তর খুব কাছাকাছি। এখানে পড়া কোনো তাফসীরকার অন্যটিকে ভুল বলেননি। দৈর্ঘ্যের একটা শেষ থাকে, আবার শেষ থাকলে দৈর্ঘ্যও থাকে। তবু দুটি উত্তর তাকায় দুই জায়গা থেকে। একটি দাঁড়িয়ে আছে থাকার শুরুতে, সেখান থেকে সামনের দিকে মাপে। অন্যটি দাঁড়িয়ে আছে দরজায়, বলে দেয় কোন মুহূর্তে দরজা খুলবে। ইলা অব্যয়টি দুটোই বহন করতে পারে: মাপা মেয়াদের শেষ পর্যন্ত, অথবা নির্দিষ্ট একটি মুহূর্ত পর্যন্ত। উৎসগুলোর মতো এ লেখাও দুটোই রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Until the Form Is Given",
+          "bn": "আকৃতি পাওয়া পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's entry on this verse is two sentences, and the first carries a third answer. Mujahid said: ila an nusawwirahu, until We shape him. Then, without a name, he adds: wa qila, and it was said, until the time of birth. For Mujahid the limit falls inside the stay rather than at its door. The lodging in 77:21 reaches its purpose once the child has been given its form; the known measure is the point of shaping, not of leaving.",
+            "bn": "এ আয়াতে কুরতুবীর আলোচনা মাত্র দুই বাক্যের, আর প্রথম বাক্যেই তৃতীয় একটি উত্তর। মুজাহিদ বলেছেন: ইলা আন নুসাওয়িরাহু, যতক্ষণ না আমি তাকে আকৃতি দিই। তারপর কারও নাম না নিয়ে কুরতুবী যোগ করেন: ওয়া কীলা, আর বলা হয়েছে, জন্মের সময় পর্যন্ত। মুজাহিদের মতে সীমাটা থাকার ভেতরেই, দরজায় নয়। ৭৭:২১ আয়াতের আশ্রয় তার উদ্দেশ্যে পৌঁছে যায় যখন শিশুটি আকৃতি পায়। জানা মাপটা তাই আকৃতি দেওয়ার মুহূর্ত, বেরিয়ে আসার নয়।"
+          },
+          {
+            "en": "Mujahid's reading leans towards the next verse, and that is worth noticing without crossing into it. The Muyassar, explaining 77:23, speaks of Allah having power over the child's creation, its forming and its bringing out: khalqihi wa taswirihi wa ikhrajihi. Forming and bringing out are Mujahid's limit and at-Tabari's limit, named one after the other. The answers point at three stations of one stay. Whether they are rivals or parts of one picture, the sources read here do not say; al-Qurtubi lists two side by side without choosing, and this article does not choose either.",
+            "bn": "মুজাহিদের পাঠ পরের আয়াতের দিকে ঝুঁকে আছে। সেদিকে পা না বাড়িয়েও কথাটা লক্ষ করার মতো। মুয়াসসার ৭৭:২৩ ব্যাখ্যা করতে গিয়ে বলে, শিশুর সৃষ্টি, তার আকৃতি দান আর তাকে বের করে আনার উপর আল্লাহর ক্ষমতা ছিল: খালকিহী ওয়া তাসবীরিহী ওয়া ইখরাজিহী। আকৃতি দান হলো মুজাহিদের সীমা, বের করে আনা তাবারীর সীমা। মুয়াসসার দুটোকে পরপর উল্লেখ করেছে। উত্তর তিনটি তাই একই থাকার তিনটি ধাপের দিকে ইঙ্গিত করে। এগুলো পরস্পরের প্রতিদ্বন্দ্বী, নাকি একই ছবির অংশ, এখানে পড়া উৎসগুলো তা বলে না। কুরতুবী দুটি পাশাপাশি রেখেছেন, কোনোটিকে বেছে নেননি। এ লেখাও বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known, With the Knower Unnamed",
+          "bn": "জানা, কিন্তু জ্ঞাতার নাম নেই"
+        },
+        "p": [
+          {
+            "en": "Ma'lum is a passive participle: known, without saying by whom. The verse leaves the knower unnamed, and the commentators supply him. At-Tabari ends his gloss with 'inda Allah, with Allah; the Muyassar does the same. As-Sa'di adds a different shade with two words, wa waqtin muqaddar, and an appointed time. His word muqaddar comes from the same root as qadar itself, so where the others stress that the time is known, he stresses that it was set.",
+            "bn": "মা'লূম শব্দের গড়ন কর্মবাচ্যের: জানা, কিন্তু কে জানেন তা বলা নেই। আয়াত জ্ঞাতার নাম নেয় না, তাফসীরকারেরা তা পূরণ করেন। তাবারী তাঁর ব্যাখ্যা শেষ করেন ইনদাল্লাহ দিয়ে, অর্থাৎ আল্লাহর কাছে। মুয়াসসারও তা-ই করে। সা'দী দুই শব্দে একটু ভিন্ন রং যোগ করেন: ওয়া ওয়াকতিন মুকাদ্দার, আর নির্ধারিত এক সময়। তাঁর মুকাদ্দার শব্দটি এসেছে কাদার শব্দের ধাতু থেকেই। অন্যরা জোর দেন সময়টা জানা হওয়ার উপর, তিনি জোর দেন সময়টা ঠিক করে রাখার উপর।"
+          },
+          {
+            "en": "Maududi, in Tafhim al-Qur'an as given on quranx, presses the point furthest. He writes that qadar ma'lum means not only that the term is appointed and fixed, but that it is known to Allah alone. About no child, he says, can anyone know how many months, days, hours, minutes and seconds it will stay in the womb, or the exact time of its birth; Allah alone fixed a term for each child, and He alone knows it. This reading is his, reported here as his.",
+            "bn": "quranx-এ দেওয়া তাফহীমুল কুরআনে মওদূদী কথাটাকে সবচেয়ে দূর পর্যন্ত টেনে নেন। তিনি লেখেন, কাদার মা'লূম মানে শুধু এই নয় যে মেয়াদটা নির্ধারিত ও স্থির। এর ভেতরে এ অর্থও আছে যে তা জানা কেবল আল্লাহর কাছে। তাঁর ভাষায়, কোনো শিশুর বেলায়ই মানুষ জানতে পারে না সে কত মাস, কত দিন, ঘণ্টা, মিনিট আর সেকেন্ড মায়ের গর্ভে থাকবে, ঠিক কখন তার জন্ম হবে। প্রতিটি শিশুর জন্য আল্লাহই একটা মেয়াদ ঠিক করেছেন, আর তিনিই কেবল তা জানেন। পাঠটি মওদূদীর, এখানে তাঁর কথা হিসেবেই রাখা হলো।"
+          },
+          {
+            "en": "No tafsir read for this verse attaches a hadith to it. A general narration bears on the same knowledge, though it is not tied to this verse. In Sahih al-Bukhari (4697), Ibn 'Umar reports that the Messenger of Allah ﷺ said: \"The keys of Unseen are five which none knows but Allah: None knows what will happen tomorrow but Allah; none knows what is in the wombs (a male child or a female) but Allah; none knows when it will rain but Allah; none knows at what place one will die; none knows when the Hour will be established but Allah.\"",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীর আয়াতটির সঙ্গে কোনো হাদীস যুক্ত করেনি। তবে একটি সাধারণ বর্ণনা একই জ্ঞানের কথা বলে, যদিও তা এ আয়াতের সঙ্গে বাঁধা নয়। সহীহ বুখারীতে (৪৬৯৭) ইবন উমার (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: গায়েবের চাবি পাঁচটি, আল্লাহ ছাড়া কেউ তা জানে না। আগামীকাল কী হবে, আল্লাহ ছাড়া কেউ জানে না। গর্ভ কী কমিয়ে দেয়, আল্লাহ ছাড়া কেউ জানে না। বৃষ্টি কখন আসবে, আল্লাহ ছাড়া কেউ জানে না। কেউ জানে না কোন মাটিতে সে মারা যাবে। আর কিয়ামত কখন কায়েম হবে, আল্লাহ ছাড়া কেউ জানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Six Months Come From",
+          "bn": "ছয় মাসের হিসাব কোথা থেকে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir names six months on this verse without giving his basis here. He gives it on 46:15, which says that the carrying and weaning of a child take thirty months. There he reports that Ali joined that verse to 31:14, his weaning is in two years, and to 2:233, mothers nurse their children two complete years, and drew from them that the shortest pregnancy is six months. Ibn Kathir calls it a strong and sound inference, and says Uthman and a group of Companions agreed with him.",
+            "bn": "এ আয়াতে ইবন কাসীর ৬ মাসের কথা বলেন, কিন্তু ভিত্তিটা এখানে দেন না। দেন ৪৬:১৫ আয়াতে, যেখানে বলা হয়েছে, সন্তানকে গর্ভে বহন আর দুধ ছাড়ানোয় লাগে ত্রিশ মাস। সেখানে তিনি জানান, আলী (রাঃ) এ আয়াতকে মিলিয়েছিলেন ৩১:১৪ আয়াতের সঙ্গে, যেখানে আছে দুধ ছাড়ানো হয় দুই বছরে। আর মিলিয়েছিলেন ২:২৩৩ আয়াতের সঙ্গে, যেখানে মায়েরা সন্তানকে পূর্ণ দুই বছর দুধ পান করান। এ থেকে তিনি বের করেন, গর্ভের সবচেয়ে কম মেয়াদ ৬ মাস। ইবন কাসীর একে বলেন জোরালো ও সঠিক সিদ্ধান্ত, আর জানান উসমান (রাঃ) ও সাহাবীদের একটি দল এতে তাঁর সঙ্গে একমত হয়েছিলেন।"
+          },
+          {
+            "en": "On the same verse Ibn Kathir relays, through Ibn Abi Hatim, a piece of arithmetic from Ibn Abbas. If a woman gives birth at nine months, twenty-one months of nursing suffice; at seven months, twenty-three; at six months, two full years, because Allah says the carrying and weaning are thirty months. The womb and the breast share one span between them. What one takes, the other gives back. The term of 77:22 is one part of a longer measure that the Qur'an counts as a whole.",
+            "bn": "একই আয়াতে ইবন কাসীর ইবন আবী হাতিমের সূত্রে ইবন আব্বাস (রাঃ)-এর একটা হিসাব তুলে ধরেন। নারী ৯ মাসে সন্তান প্রসব করলে একুশ মাস দুধ খাওয়ানোই যথেষ্ট। ৭ মাসে প্রসব করলে তেইশ মাস। ৬ মাসে করলে পূর্ণ দুই বছর। কারণ আল্লাহ বলেছেন, গর্ভে বহন আর দুধ ছাড়ানো মিলে ত্রিশ মাস। গর্ভ আর মায়ের বুক একটাই মেয়াদ ভাগ করে নেয়। একটা যতটুকু নেয়, অন্যটা ততটুকু ফিরিয়ে দেয়। ৭৭:২২ আয়াতের মেয়াদ তাই এক দীর্ঘ মাপের অংশ, যাকে কুরআন একসঙ্গে গোনে।"
+          },
+          {
+            "en": "The Tanwir al-Miqbas, attributed to Ibn Abbas and read on quranx, leaves the figure open: until the time of its birth, after nine months or less or more. That is as far as the sources read here go. They give six and nine as the commentators' figures, and the Tanwir allows for more. This article adds no medical timeline of its own and makes no claim that any science confirms the verse. The verse's own word for the term is simply known, and that word covers every length a child is given.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর নামে প্রচলিত তানবীরুল মিকবাস, যা quranx-এ পড়া হয়েছে, সংখ্যাটা খোলা রাখে: ৯ মাস বা তার কম কিংবা বেশি সময় পর জন্মের সময় পর্যন্ত। এখানে পড়া উৎসগুলো এর বেশি যায় না। তাফসীরকারদের দেওয়া সংখ্যা ৬ আর ৯, আর তানবীর বেশিরও সুযোগ রাখে। এ লেখা নিজে থেকে চিকিৎসাবিজ্ঞানের কোনো সময়রেখা যোগ করে না। কোনো বিজ্ঞান আয়াতটিকে প্রমাণ করেছে, এমন দাবিও করে না। মেয়াদটার জন্য আয়াতের নিজের শব্দ শুধু একটাই: জানা। প্রতিটি শিশুকে যত দিনই দেওয়া হোক, শব্দটি সবটুকু ধারণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Pair Heard Again in al-Hijr",
+          "bn": "আল-হিজরে আবার সেই জোড়া"
+        },
+        "p": [
+          {
+            "en": "The two words qadar ma'lum occur together once more in the Qur'an, in 15:21: there is not a thing but that with Us are its stores, and We do not send it down except according to a known measure. The preposition changes from ila to bi. In al-Hijr the phrase measures a supply as it comes down; in al-Mursalat it measures a stay until it ends. One phrase serves both. What comes down from the stores and a child from the womb both arrive by a measure that is already known.",
+            "bn": "কাদার মা'লূম, এই শব্দজোড়া কুরআনে আরেকবার একসঙ্গে এসেছে, ১৫:২১ আয়াতে: এমন কোনো জিনিস নেই যার ভাণ্ডার আমার কাছে নেই, আর আমি তা নামাই কেবল জানা এক পরিমাণে। সেখানে অব্যয় ইলা নয়, বি। আল-হিজরে শব্দজোড়া মাপে ভাণ্ডার থেকে নেমে আসা জিনিসের পরিমাণ। আল-মুরসালাতে মাপে একটা থাকা, যতক্ষণ না তা শেষ হয়। একই কথা দুই কাজ করে। ভাণ্ডার থেকে যা নামে আর গর্ভ থেকে যে সন্তান আসে, দুটোই আসে আগে থেকে জানা এক মাপে।"
+          },
+          {
+            "en": "Two other verses come close in thought. In 22:5, addressed to people in doubt about the Resurrection, Allah says: We settle in the wombs whom We will for a specified term, ila ajalin musamma, then We bring you out as a child. And 13:8 says Allah knows what every female carries and what the wombs fall short of and exceed, and everything with Him is by measure. On that last word, Ibn Kathir reports Qatada: by a term; He kept the provisions and terms of His creation, and set for that a known term.",
+            "bn": "আরও দুটি আয়াত ভাবনায় কাছাকাছি। পুনরুত্থান নিয়ে যারা সন্দেহে আছে, তাদের উদ্দেশে ২২:৫ আয়াতে আল্লাহ বলেন: আমি যাকে ইচ্ছা করি, নির্দিষ্ট এক মেয়াদ পর্যন্ত গর্ভে রাখি, ইলা আজালিম মুসাম্মা, তারপর তোমাদের বের করে আনি শিশু হিসেবে। আর ১৩:৮ আয়াত বলে, প্রতিটি নারী কী বহন করে, গর্ভ কী কমায় আর কী বাড়ায়, আল্লাহ জানেন, আর তাঁর কাছে সবকিছু এক পরিমাণ অনুযায়ী। এই শেষ শব্দটির ব্যাখ্যায় ইবন কাসীর কাতাদার কথা আনেন: একটি মেয়াদ অনুযায়ী। আল্লাহ তাঁর সৃষ্টির রিযিক ও মেয়াদ সংরক্ষণ করেছেন, আর এর জন্য ঠিক করেছেন জানা এক মেয়াদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Root Across Two Verses",
+          "bn": "দুই আয়াতে একই ধাতু"
+        },
+        "p": [
+          {
+            "en": "In the Corpus, qadar in this verse and two words in the next, faqadarna and al-qadirun, all come from the root q-d-r. The term is named, and at once He who set it speaks of having determined. How faqadarna should be read, from measuring or from power, belongs to 77:23, and the article on 77:20 has noted the two readings. Here it is enough to see the thread. The limit of 77:22 is not an accident of the body; the next breath of the passage claims it as His doing.",
+            "bn": "কর্পাস অনুযায়ী এ আয়াতের কাদার, আর পরের আয়াতের দুটি শব্দ, ফাকাদারনা ও আল-কাদিরূন, তিনটিই এসেছে ক-দ-র ধাতু থেকে। মেয়াদের নাম নেওয়া হলো, আর সঙ্গে সঙ্গে যিনি তা ঠিক করেছেন তিনি বলেন, আমি নির্ধারণ করেছি। ফাকাদারনা পরিমাপ অর্থে পড়া হবে নাকি ক্ষমতা অর্থে, সে প্রশ্ন ৭৭:২৩ আয়াতের। ৭৭:২০ আয়াতের লেখায় দুটো পাঠের কথা এসেছে। এখানে সুতোটা দেখাই যথেষ্ট। ৭৭:২২ আয়াতের সীমা শরীরের কোনো আকস্মিক ঘটনা নয়। পরের বাক্যেই আল্লাহ একে নিজের কাজ বলে ঘোষণা করেন।"
+          },
+          {
+            "en": "The Muyassar sets an address into its paraphrase of 77:20, ya ma'shar al-kuffar, O company of disbelievers, and the refrain of 77:24 follows these verses. The verse describes what the text describes: a question put to those who deny the Return. It licenses nothing against any living person or community, and it names no one. Maududi, on 77:20 to 77:24, draws from it an argument for the life after death: if Allah had the power to shape you from an insignificant drop, He is not helpless to create you again.",
+            "bn": "মুয়াসসার ৭৭:২০ আয়াতের ব্যাখ্যার ভেতরে একটি সম্বোধন বসিয়ে দেয়: ইয়া মা'শারাল কুফফার, হে কাফিরদের দল। আর এ আয়াতগুলোর পরেই আসে ৭৭:২৪ আয়াতের পুনরাবৃত্ত বাক্য। আয়াতটি শুধু তা-ই বর্ণনা করে, যা পাঠ বর্ণনা করে: আখিরাতে ফেরা অস্বীকারকারীদের প্রতি একটি প্রশ্ন। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না, কারও নামও নেয় না। মওদূদী ৭৭:২০ থেকে ৭৭:২৪ আয়াতের আলোচনায় এ থেকে আখিরাতের পক্ষে যুক্তি টানেন। তুচ্ছ এক ফোঁটা থেকে আকৃতি দিয়ে গড়ার ক্ষমতা যাঁর ছিল, তোমাদের আবার সৃষ্টি করতে তিনি অক্ষম নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living Inside a Measure",
+          "bn": "মাপের ভেতরে বেঁচে থাকা"
+        },
+        "p": [
+          {
+            "en": "The first lesson is about safety and its limits. The womb is the most guarded place a person will ever live in, and 77:21 calls it firm. Yet even that lodging was given until a measure. No one stayed in it by choice, and no one left it by choice. If the safest home had a term, then no home after it is meant for ever, and the heart that settles anywhere as though it will never move has misread what it was taught before it could read.",
+            "bn": "প্রথম শিক্ষা নিরাপত্তা আর তার সীমা নিয়ে। মানুষ জীবনে যত জায়গায় থাকে, তার মধ্যে সবচেয়ে সুরক্ষিত মায়ের গর্ভ, আর ৭৭:২১ আয়াত একে বলে মজবুত আশ্রয়। তবু সেই আশ্রয়ও দেওয়া হয়েছিল একটা মাপ পর্যন্ত। কেউ নিজের ইচ্ছায় সেখানে থাকেনি, নিজের ইচ্ছায় বেরিয়েও আসেনি। সবচেয়ে নিরাপদ ঘরেরই যদি মেয়াদ থাকে, তাহলে পরের কোনো ঘরই চিরকালের জন্য নয়। যে মন কোথাও এমনভাবে থিতু হয় যেন আর কখনো সরতে হবে না, সে পড়তে শেখার আগে পাওয়া শিক্ষাটা ভুল পড়েছে।"
+          },
+          {
+            "en": "The second is for those who wait. Parents counting the weeks know the commentators' figures and still do not know the day. The verse does not ask them to know it. It tells them the day is known, and by whom. That is a different kind of rest from certainty about a date: it is trust in Him who holds the date. Waiting then becomes a time for du'a and patience rather than for dread, since the hour was set before the first week was counted.",
+            "bn": "দ্বিতীয় শিক্ষা অপেক্ষায় থাকা মানুষদের জন্য। যে বাবা-মা সপ্তাহ গুনছেন, তাঁরা তাফসীরকারদের দেওয়া সংখ্যাগুলো জানেন, তবু দিনটা জানেন না। আয়াত তাঁদের দিনটা জানতে বলে না। জানিয়ে দেয়, দিনটা জানা আছে, আর কার কাছে জানা। তারিখ নিশ্চিত জানার স্বস্তি এক জিনিস। যিনি তারিখটা হাতে রেখেছেন, তাঁর উপর ভরসার স্বস্তি আরেক জিনিস। অপেক্ষার সময় তখন ভয়ের সময় থাকে না, হয়ে ওঠে দুআ আর সবরের সময়। কারণ প্রথম সপ্তাহ গোনার আগেই মুহূর্তটা ঠিক হয়ে ছিল।"
+          },
+          {
+            "en": "The third reaches past birth. Qatada, on 13:8, speaks of the provisions and terms of all creation kept by Allah with a known term set for them. The stay in the womb ended at its measure, and the stay on earth will end at its own. The question the passage puts to the denier can be put to the believer as well. You were brought out once, on a day you did not choose and could not see coming; what are you doing to be ready for the next going out?",
+            "bn": "তৃতীয় শিক্ষা জন্মের সীমা ছাড়িয়ে যায়। ১৩:৮ আয়াতের আলোচনায় কাতাদা বলেন, আল্লাহ গোটা সৃষ্টির রিযিক আর মেয়াদ সংরক্ষণ করেছেন, আর তার জন্য ঠিক করেছেন জানা এক মেয়াদ। গর্ভের থাকা শেষ হয়েছিল তার মাপে। দুনিয়ার থাকাও শেষ হবে নিজের মাপে। অস্বীকারকারীর সামনে এ অংশ যে প্রশ্ন রাখে, তা মুমিনের সামনেও রাখা যায়। একবার আপনাকে বের করে আনা হয়েছে, এমন এক দিনে যা আপনি বেছে নেননি, আসতে দেখেননি। পরের বেরিয়ে যাওয়ার জন্য আপনি কী প্রস্তুতি নিচ্ছেন?"
+          }
+        ]
+      }
+    ]
+  },
   "77:25": {
     "sections": [
       {

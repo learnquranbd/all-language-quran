@@ -40247,6 +40247,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The verse names a state and where it ends; check today whether your choices put this world's ease above Allah's command, and turn them while the road is still open.",
     "lessonBn": "আয়াতটি একটি অবস্থা আর তার পরিণতির কথা বলে। আজই যাচাই করুন, আপনার বাছাইগুলো আল্লাহর হুকুমের চেয়ে দুনিয়ার আরামকে বড় করে দেখছে কি না, আর পথ খোলা থাকতেই সেগুলো ঘুরিয়ে নিন।"
+  },
+  "77:22": {
+    "reflectionEn": "For a known measure. Three words, and they tell me that my first home came with an end already set. I was kept in the safest place there is, fed and guarded before I could ask for anything, and still the stay ran towards a point fixed beforehand. I could not hurry it by a day or hold it back by an hour. I did not know that point, and my mother did not know it either. Only He knew. Since then I have lived through many waits that felt endless and seasons I wanted over early. Each of them was held to a term, as that first one was. Do I trust the One who timed my birth with the timing of everything after it?",
+    "reflectionBn": "নির্দিষ্ট এক মেয়াদ পর্যন্ত। মাত্র তিনটি শব্দ, অথচ এগুলো জানিয়ে দেয়, আমার প্রথম ঘরের শেষ দিনটা আগে থেকেই ঠিক করা ছিল। সবচেয়ে নিরাপদ জায়গায় আমাকে রাখা হয়েছিল। কিছু চাইতে শেখার আগেই আমি খাবার পেয়েছি, পাহারা পেয়েছি। তবু সেই থাকা এগিয়ে চলেছিল আগে থেকে ঠিক করা এক সীমার দিকে। একটা দিনও আমি তা এগিয়ে আনতে পারতাম না, এক ঘণ্টাও পিছিয়ে দিতে পারতাম না। সেই সীমা আমি জানতাম না, আমার মা-ও জানতেন না। জানতেন শুধু তিনি। তারপর কত অপেক্ষা পার করেছি, যা মনে হয়েছে শেষ হবে না। কত সময় চেয়েছি তাড়াতাড়ি ফুরিয়ে যাক। প্রথমটির মতো সেগুলোও বাঁধা ছিল নির্দিষ্ট মেয়াদে। যিনি আমার জন্মের সময় ঠিক করেছেন, পরের সবকিছুর সময় নিয়েও কি আমি তাঁর উপর ভরসা রাখি?",
+    "pointsEn": [
+      "Which wait in my life right now am I treating as endless, when it too runs to a term Allah already knows?",
+      "Do I remember that I was kept safe and fed for months before I could ask Him for anything?",
+      "When something I want is delayed, do I read the delay as neglect, or as a measure I cannot yet see?",
+      "If my first stay had a known end, how am I preparing for the end of this one?",
+      "Have I thanked my mother, who carried me through a term whose last day she did not know?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন অপেক্ষাটাকে আমি এখন অন্তহীন ভাবছি, অথচ সেটাও চলছে আল্লাহর জানা এক নির্দিষ্ট মেয়াদ পর্যন্ত?",
+      "আমার কি মনে থাকে, তাঁর কাছে কিছু চাইতে শেখার আগেই মাসের পর মাস তিনি আমাকে নিরাপদে রেখেছেন, খাইয়েছেন?",
+      "চাওয়া কিছু দেরিতে এলে আমি কি দেরিটাকে অবহেলা ভাবি, নাকি এমন এক মাপ, যা এখনো আমার চোখে পড়েনি?",
+      "আমার প্রথম থাকার যদি নির্দিষ্ট শেষ থাকে, তাহলে এই থাকার শেষের জন্য আমি কী প্রস্তুতি নিচ্ছি?",
+      "যে মা শেষ দিনটা না জেনেই পুরো মেয়াদ আমাকে বহন করেছেন, তাঁর প্রতি কি আমি কৃতজ্ঞতা জানিয়েছি?"
+    ],
+    "lessonEn": "Your stay in the womb ran to a term Allah knew and fixed; trust His timing in every wait, and prepare for the end of this stay too.",
+    "lessonBn": "গর্ভে আপনার থাকা চলেছিল আল্লাহর জানা ও নির্ধারিত এক মেয়াদ পর্যন্ত। প্রতিটি অপেক্ষায় তাঁর ঠিক করা সময়ের উপর ভরসা রাখুন, আর এই জীবনের শেষের জন্যও প্রস্তুত হোন।"
   }
 };
 
