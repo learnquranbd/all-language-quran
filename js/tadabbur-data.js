@@ -39291,6 +39291,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Value the time of those who guide you: come with something to give, ask for what you truly need, and remember that Allah does not shut out the one who has nothing.",
     "lessonBn": "যাঁরা আপনাকে পথ দেখান, তাঁদের সময়ের কদর করুন। দেওয়ার মতো কিছু নিয়ে যান, যা সত্যিই দরকার তা-ই চান, আর মনে রাখুন, যার কিছু নেই আল্লাহ তাকে ফিরিয়ে দেন না।"
+  },
+  "56:89": {
+    "reflectionEn": "The surah sorts the dying into three, and the first answer is three gifts long: rawh, rayhan and a garden of bliss. Rawh carries rest, relief and gladness, like a cool breeze after a stifling day. Rayhan is fragrance, and in an old usage it also means provision. The garden is what lasts. The verse is about those brought near, the foremost, and it names their welcome before it names their home, as if the first thing they meet is ease. No one can claim that rank for himself or grant it to another. What I can ask is what I am doing now that would make such a welcome fitting. Am I working toward rest, or only running from effort?",
+    "reflectionBn": "সূরাটি মৃত্যুপথযাত্রীদের তিন ভাগে ভাগ করে। প্রথম ভাগের জবাব তিনটি দান: রাওহ, রায়হান আর নি'মাতে ভরা জান্নাত। রাওহ মানে আরাম, স্বস্তি আর খুশি, গুমোট দিনের শেষে শীতল হাওয়ার মতো। রায়হান মানে সুবাস, আর পুরোনো এক ব্যবহারে রিযিকও। জান্নাত হলো যা চিরকাল থাকে। আয়াতটি নৈকট্যপ্রাপ্ত অগ্রগামীদের কথা বলছে। তাদের ঠিকানার আগে তাদের অভ্যর্থনার কথা বলছে, যেন প্রথম যা তারা পায় তা হলো প্রশান্তি। এ মর্যাদা কেউ নিজের জন্য দাবি করতে পারে না, অন্যকে দিতেও পারে না। আমি শুধু নিজেকে জিজ্ঞেস করতে পারি: এখন কী করছি, যাতে এমন অভ্যর্থনা আমার সঙ্গে মানায়? আমি কি আরামের দিকে কাজ করে এগোচ্ছি, নাকি শুধু পরিশ্রম থেকে পালাচ্ছি?",
+    "pointsEn": [
+      "When I picture my own last hour, is it dread I feel or hope, and what in my days now feeds each of them?",
+      "Which of my habits would I want to have kept if I knew that rest was waiting at the end of them?",
+      "Do I look for rest by leaving duties undone, or by finishing them well and then letting go?",
+      "How do I speak of people who have died, and do I leave their end with Allah instead of guessing at it?",
+      "What one act this week would bring me nearer to the people this verse describes?"
+    ],
+    "pointsBn": [
+      "নিজের শেষ মুহূর্তের কথা ভাবলে আমার মনে কী জাগে, ভয় না আশা? আজকের দিনগুলোর কোন জিনিস কোনটাকে বাড়িয়ে তুলছে?",
+      "যদি জানতাম কোনো অভ্যাসের শেষে আরাম অপেক্ষা করছে, তাহলে কোন অভ্যাসগুলো আমি ধরে রাখতে চাইতাম?",
+      "আমি কি দায়িত্ব ফেলে রেখে আরাম খুঁজি, নাকি দায়িত্ব ভালোভাবে শেষ করে তারপর নিশ্চিন্ত হই?",
+      "যারা মারা গেছে তাদের নিয়ে আমি কীভাবে কথা বলি? তাদের পরিণাম নিয়ে অনুমান না করে আমি কি তা আল্লাহর হাতে ছেড়ে দিই?",
+      "এ সপ্তাহে এমন কোন একটি আমল আছে, যা আমাকে এ আয়াতে বলা মানুষদের একটু কাছে নিয়ে যাবে?"
+    ],
+    "lessonEn": "The near are met with rest, fragrance and a garden; live now so that the welcome you hope for fits the life you have led.",
+    "lessonBn": "নৈকট্যপ্রাপ্তদের অভ্যর্থনা হয় আরাম, সুবাস আর জান্নাত দিয়ে। এখনই এমনভাবে জীবন কাটান, যাতে যে অভ্যর্থনার আশা করেন তা আপনার জীবনের সঙ্গে মানায়।"
   }
 };
 

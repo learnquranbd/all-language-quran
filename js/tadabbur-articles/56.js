@@ -4267,6 +4267,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:89": {
+    "sections": [
+      {
+        "h": {
+          "en": "Answer to the Nearest Rank",
+          "bn": "সবচেয়ে নিকটজনের জবাব"
+        },
+        "p": [
+          {
+            "en": "Fa-rawhun wa-rayhanun wa-jannatu na'im: then rawh and rayhan and a garden of bliss. These four Arabic words answer the condition set in 56:88, if he was of those brought near. Ma'arif al-Qur'an reads the passage as a summary of the surah's opening: the three groups sorted there, the foremost, the companions of the right and the deniers, are now named by what meets each of them at death. Our verse gives the first of the three answers.",
+            "bn": "ফারাওহুন ওয়া রায়হানুন ওয়া জান্নাতু না'ঈম: তাহলে রাওহ, রায়হান আর নি'মাতে ভরা জান্নাত। আরবিতে চারটি শব্দ, আর এগুলো ৫৬:৮৮ আয়াতের শর্তের জবাব: সে যদি নৈকট্যপ্রাপ্তদের একজন হয়। মাআরিফুল কুরআন এ অংশকে সূরার শুরুর সারসংক্ষেপ হিসেবে পড়ে। সেখানে মানুষকে যে তিন দলে ভাগ করা হয়েছিল, অগ্রগামী, ডান দিকের লোক আর অস্বীকারকারী, এখন প্রত্যেক দলকে চেনানো হচ্ছে মৃত্যুর সময় তার সামনে যা আসে তা দিয়ে। আমাদের আয়াতে আছে তিনটি জবাবের প্রথমটি।"
+          },
+          {
+            "en": "All three nouns are indefinite, and the words for him are left unsaid; the Muyassar and as-Sa'di both supply them. The Muyassar, glossing 56:88 and 56:89 together, says that the one who was among the foremost, the near, has at his death vast mercy, joy and what gladdens his soul, and a garden of bliss in the hereafter. That short gloss already holds the question this article follows: which gift belongs to the deathbed, and which to the life after it. The commentators do not all answer it alike.",
+            "bn": "তিনটি বিশেষ্যই অনির্দিষ্ট, আর 'তার জন্য' কথাটি উহ্য। মুয়াসসার ও সা'দী দুজনেই সেটি জুড়ে দিয়ে পড়েন। মুয়াসসার ৫৬:৮৮ ও ৫৬:৮৯ একসঙ্গে ব্যাখ্যা করে বলে, যে অগ্রগামী নৈকট্যপ্রাপ্তদের একজন ছিল, মৃত্যুর সময় তার জন্য আছে প্রশস্ত রহমত, আনন্দ আর মন ভালো করে দেওয়ার মতো সবকিছু, আর পরকালে নি'মাতের জান্নাত। ছোট্ট এ ব্যাখ্যার ভেতরেই সেই প্রশ্নটা লুকিয়ে আছে, যার পেছনে এ লেখা চলবে: কোন দান মৃত্যুশয্যার, আর কোনটা তার পরের জীবনের? তাফসীরকারেরা সবাই এর একই জবাব দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rawh as Rest or Gladness",
+          "bn": "রাওহ: আরাম, না আনন্দ"
+        },
+        "p": [
+          {
+            "en": "Rawh, with the r open, is the reading al-Qurtubi calls that of the generality, and its meaning divides the early authorities. Ibn Kathir and at-Tabari both relay from Ibn 'Abbas, through 'Ali b. Abi Talha, that rawh and rayhan mean rest and a place of rest. Mujahid, in both books, says rawh is rest. Abu Hazra, in Ibn Kathir, narrows it to rest from the world, and al-Qurtubi gives rest from the world as the meaning held by Ibn 'Abbas and others.",
+            "bn": "রা-তে যবর দিয়ে 'রাওহ' পড়াকে কুরতুবী বলেন সাধারণ কারীদের কিরাআত। এর অর্থ নিয়ে পূর্বসূরিদের মত ভিন্ন। ইবন কাসীর ও তাবারী দুজনেই আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন: রাওহ আর রায়হান মানে আরাম আর আরামের জায়গা। মুজাহিদ দুই কিতাবেই বলেন, রাওহ মানে আরাম। ইবন কাসীরে আবু হাযরা অর্থটা আরও নির্দিষ্ট করেন: দুনিয়া থেকে মুক্তির আরাম। কুরতুবীও ইবন আব্বাস (রাঃ) ও অন্যদের মত হিসেবে এ অর্থই দেন।"
+          },
+          {
+            "en": "A second group hears gladness: Sa'id b. Jubayr gives al-farah, joy, in at-Tabari, Ibn Kathir and al-Baghawi, and Ibn Kathir adds as-Suddi. A third hears mercy: Qatada in at-Tabari and Ibn Kathir, al-Hasan in al-Qurtubi. Ad-Dahhak gives forgiveness and mercy in at-Tabari and al-Baghawi, while al-Qurtubi records him as saying rest; the difference is kept as the books give it. Ibn Kathir also relays from Mujahid a broader phrase: a garden and ease.",
+            "bn": "আরেক দল শুনেছেন আনন্দের কথা। তাবারী, ইবন কাসীর ও বাগাভীতে সাঈদ ইবন জুবায়র বলেন, রাওহ মানে খুশি, আর ইবন কাসীর তাঁর পাশে সুদ্দীর নামও রাখেন। তৃতীয় দল শুনেছেন রহমতের কথা: তাবারী ও ইবন কাসীরে কাতাদা, আর কুরতুবীতে হাসান। তাবারী ও বাগাভীতে দাহহাক বলেন মাগফিরাত ও রহমত, অথচ কুরতুবী তাঁর মুখে বসান আরামের কথা। কিতাবে যেমন আছে, পার্থক্যটা এখানে তেমনই রাখা হলো। ইবন কাসীর মুজাহিদ থেকে আরও প্রশস্ত একটি কথাও আনেন: জান্নাত আর স্বচ্ছন্দ জীবন।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi add rarer glosses. Al-Qutabi, in al-Qurtubi, reads the phrase as a pleasant breeze for the near one in the grave. Abu Bakr al-Warraq, in al-Baghawi, takes rawh as rescue from the Fire and rayhan as entry into the abode that lasts. Al-Qurtubi also records Abu l-'Abbas b. 'Ata' reading the three gifts as kinds of nearness to Allah in the hereafter; that reading is his alone, and nothing here rests on it.",
+            "bn": "কুরতুবী ও বাগাভী আরও কিছু বিরল ব্যাখ্যা যোগ করেন। কুরতুবীতে কুতাবী বলেন, অর্থ হলো কবরে নৈকট্যপ্রাপ্ত ব্যক্তি পাবেন মধুর হাওয়া। বাগাভীতে আবু বকর ওয়াররাক বলেন, রাওহ মানে জাহান্নাম থেকে মুক্তি, আর রায়হান মানে চিরস্থায়ী ঘরে প্রবেশ। কুরতুবী আবুল আব্বাস ইবন আতার একটি কথাও লিখে রাখেন, যেখানে তিনটি দানকে পরকালে আল্লাহর নৈকট্যের বিভিন্ন রূপ হিসেবে পড়া হয়েছে। কথাটি শুধু তাঁর নিজের, আর এ লেখার কিছুই এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Relief Like a Cool Breeze",
+          "bn": "গুমোট গরমে শীতল হাওয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, after setting out these views, states his own preference: rawh means joy, mercy and forgiveness. He traces the word to an Arab expression, wajadtu rawhan, I found rawh, said of someone who meets a breeze that relieves the distress of heat. On his reading the first gift is named after a familiar feeling, the moment stifling air moves and a person can breathe again. The image is the commentator's, drawn from how the Arabs spoke.",
+            "bn": "এসব মত সাজিয়ে দেখানোর পর তাবারী নিজের পছন্দ জানান: রাওহ মানে আনন্দ, রহমত ও মাগফিরাত। শব্দটির মূল তিনি খুঁজে পান আরবদের এক কথায়: ওয়াজাদতু রাওহান, আমি রাওহ পেলাম। গরমের কষ্টের মধ্যে কেউ স্বস্তির হাওয়া পেলে এ কথা বলা হয়। তাঁর পাঠে প্রথম দানটির নাম এসেছে এক চেনা অনুভূতি থেকে: গুমোট বাতাস হঠাৎ নড়ে ওঠে, আর মানুষ আবার শ্বাস নিতে পারে। ছবিটা তাফসীরকারের, আরবদের মুখের ভাষা থেকে নেওয়া।"
+          },
+          {
+            "en": "Ibn Kathir declines to choose. All of these sayings, he writes, are close to one another and correct, because whoever dies among the near receives all of it: mercy, rest, relief, joy, happiness, good provision and a garden of bliss. As-Sa'di gives rawh the same breadth: rest and tranquillity, gladness and delight, the bliss of heart and soul. In his reading rawh names what the inner self receives, set beside a word for what the body receives.",
+            "bn": "ইবন কাসীর কোনো একটিকে বেছে নেন না। তিনি লেখেন, এসব কথা একটি আরেকটির কাছাকাছি, আর সবগুলোই সঠিক। কারণ নৈকট্যপ্রাপ্ত অবস্থায় যে মারা যায়, সে এর সবই পায়: রহমত, আরাম, স্বস্তি, আনন্দ, খুশি, উত্তম রিযক আর নি'মাতের জান্নাত। সা'দীও রাওহকে একই রকম প্রশস্ত করে পড়েন: আরাম ও প্রশান্তি, খুশি ও উৎফুল্লতা, হৃদয় ও রূহের নি'মাত। তাঁর ব্যাখ্যায় রাওহ হলো ভেতরের মানুষটির প্রাপ্তির নাম, আর এর পাশে আসে শরীরের প্রাপ্তির জন্য আরেকটি শব্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rayhan Between Bread and Basil",
+          "bn": "রায়হান: রিযিক, না সুবাস"
+        },
+        "p": [
+          {
+            "en": "Rayhan is read in three main ways. The first is provision. Ibn Kathir names Ibn 'Abbas, Mujahid and Sa'id b. Jubayr for it, and at-Tabari, al-Qurtubi and al-Baghawi each give it from Mujahid and Sa'id. Al-Qurtubi and al-Baghawi add Muqatil's note that rayhan means provision in the dialect of Himyar, where one says, I went out seeking Allah's rayhan, meaning His provision. Al-Qurtubi supports this with a line of an-Namir b. Tawlab that sets Allah's rayhan beside His peace and His mercy.",
+            "bn": "রায়হান শব্দটি মূলত তিনটি অর্থে পড়া হয়েছে। প্রথম অর্থ রিযিক। ইবন কাসীর এ মতের জন্য ইবন আব্বাস (রাঃ), মুজাহিদ ও সাঈদ ইবন জুবায়রের নাম নেন। তাবারী, কুরতুবী ও বাগাভী প্রত্যেকে মুজাহিদ ও সাঈদ থেকে একই কথা আনেন। কুরতুবী ও বাগাভী এর সঙ্গে মুকাতিলের ব্যাখ্যা জুড়ে দেন: হিময়ারের ভাষায় রায়হান মানে রিযিক। সেখানে লোকে বলে, আমি আল্লাহর রায়হান খুঁজতে বের হলাম, মানে তাঁর রিযিক। কুরতুবী এর পক্ষে নামির ইবন তাওলাবের একটি কবিতার চরণ আনেন, যেখানে আল্লাহর সালাম আর রহমতের পাশে তাঁর রায়হানের কথা আছে।"
+          },
+          {
+            "en": "The second is rest. At-Tabari gives it from ad-Dahhak, for whom rawh was forgiveness and mercy and rayhan was rest, and al-Baghawi lists rest as well; Ibn 'Abbas's place of rest, cited above, belongs here too. The third is the plant itself, the sweet-smelling rayhan everyone knows. Al-Qurtubi names al-Hasan and Qatada for it, and Qatada, in at-Tabari, says it is what the dying person is met with at death. Al-Qurtubi adds Abu l-Jawza': when his soul is taken, he is met with bundles of rayhan.",
+            "bn": "দ্বিতীয় অর্থ আরাম। তাবারী এটি আনেন দাহহাক থেকে, যাঁর মতে রাওহ মানে মাগফিরাত ও রহমত, আর রায়হান মানে আরাম। বাগাভীর তালিকাতেও আরাম আছে। আগে বলা ইবন আব্বাসের (রাঃ) 'আরামের জায়গা' কথাটিও এ দলেই পড়ে। তৃতীয় অর্থ গাছটি নিজেই, সেই সুগন্ধি রায়হান যা সবাই চেনে। কুরতুবী এর জন্য হাসান ও কাতাদার নাম নেন। তাবারীতে কাতাদা বলেন, মৃত্যুর সময় মৃত্যুপথযাত্রীকে এ দিয়েই স্বাগত জানানো হয়। কুরতুবী আবুল জাওযার কথাও আনেন: রূহ কবজের সময় তাকে রায়হানের গুচ্ছ দিয়ে স্বাগত জানানো হয়।"
+          },
+          {
+            "en": "Abu l-'Aliya, in four of the books, says none of the near leaves this world until a branch of Paradise's rayhan is brought to him; in at-Tabari he smells it and is then taken, in Ibn Kathir his soul is taken in it, and al-Qurtubi has two branches. At-Tabari chooses this third reading as the commonest and most evident sense of the word. As-Sa'di leans the other way: rayhan gathers every bodily pleasure, food, drink and more, or, if it is the known fragrance, one kind names the whole. The garden, he says, combines both gifts.",
+            "bn": "চারটি কিতাবে আবুল আলিয়ার কথা আছে: নৈকট্যপ্রাপ্তদের কেউ দুনিয়া ছেড়ে যান না, যতক্ষণ না জান্নাতের রায়হানের একটি ডাল তাঁর কাছে আনা হয়। তাবারীতে তিনি তা শোঁকেন, তারপর রূহ কবজ হয়। ইবন কাসীরে রূহ কবজ হয় সেই ডালের ভেতরেই, আর কুরতুবীতে ডাল দুটি। তাবারী এ তৃতীয় অর্থই বেছে নেন, কারণ শব্দটির সবচেয়ে প্রচলিত ও স্পষ্ট অর্থ এটাই। সা'দী ঝোঁকেন অন্য দিকে। তাঁর মতে রায়হান খাবার, পানীয় ও এমন সব শারীরিক স্বাদের নাম। আর এটি পরিচিত সুগন্ধি হলে এক প্রকারের নাম দিয়ে পুরো জাতকে বোঝানো হয়েছে। তিনি বলেন, জান্নাত এ দুটিকেই একসঙ্গে ধারণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read With a Damma",
+          "bn": "পেশ দিয়ে আরেক পাঠ"
+        },
+        "p": [
+          {
+            "en": "A second reading gives the first word a damma: fa-ruhun, a word that also means soul. Ibn Kathir relays from Imam Ahmad that 'A'isha heard the Messenger of Allah ﷺ recite it so, and adds that Abu Dawud, at-Tirmidhi and an-Nasa'i record it through Harun b. Musa al-A'war. Abu Dawud's wording (3991): Narrated Aisha, Ummul Mu'minin: I heard the Messenger of Allah (ﷺ) read: \"(There is for him) Rest and satisfaction\" (faruhun wa rayhan). Abu Dawud gives no grading.",
+            "bn": "আরেকটি কিরাআতে প্রথম শব্দের রা-তে পেশ: ফারূহুন। এ শব্দের আরেক অর্থ রূহ বা প্রাণ। ইবন কাসীর ইমাম আহমাদ থেকে আনেন, আয়েশা (রাঃ) রাসূলুল্লাহ ﷺ-কে এভাবে পড়তে শুনেছেন। তিনি আরও বলেন, আবু দাউদ, তিরমিযী ও নাসাঈ হারুন ইবন মূসা আল-আওয়ারের সূত্রে এটি বর্ণনা করেছেন। আবু দাউদের ভাষ্য (৩৯৯১): আয়েশা (রাঃ) বলেন, আমি নবী ﷺ-কে আয়াতটি এভাবে পড়তে শুনেছি: ফারূহুন ওয়া রায়হান। আবু দাউদ এর কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "At-Tirmidhi records the same report (2938) and grades it himself: hasan gharib, known to him only through Harun al-A'war. Ibn Kathir and al-Baghawi say this was the reading of Ya'qub alone, the others reading rawh. Al-Qurtubi adds al-Hasan, Qatada, Nasr b. 'Asim, al-Jahdari, and Ruways and Zayd from Ya'qub, and says it is also narrated from Ibn 'Abbas. The difference is one vowel, carried by transmitted recitation.",
+            "bn": "তিরমিযীও একই বর্ণনা এনেছেন (২৯৩৮), আর নিজেই এর মান বলে দিয়েছেন: হাসান গারীব। তাঁর জানামতে হারুন আল-আওয়ার ছাড়া আর কারও সূত্রে এটি আসেনি। ইবন কাসীর ও বাগাভী বলেন, এ পাঠ শুধু ইয়াকুবের, বাকিরা পড়েছেন রাওহ। কুরতুবী এ পাঠে আরও যোগ করেন হাসান, কাতাদা, নাসর ইবন আসিম, জাহদারী, আর ইয়াকুব থেকে রুওয়াইস ও যায়দকে। তিনি বলেন, ইবন আব্বাস (রাঃ) থেকেও এটি বর্ণিত। পার্থক্য একটিমাত্র হরকতের, যা এসেছে বর্ণনাসূত্রে পাওয়া তিলাওয়াত থেকে।"
+          },
+          {
+            "en": "What does ruh mean on this reading? At-Tabari reports that its readers took ruh as the person's own soul and rayhan as the known plant: the souls of the near leave their bodies at death with rayhan they smell. Al-Hasan, in at-Tabari, says his soul goes out in a rayhan. Al-Qurtubi gives al-Hasan another line, that ruh is mercy, since mercy is like life to its receiver, and explains 'A'isha's reading as lasting and life in Paradise. Al-Baghawi gives al-Hasan's view, Qatada's mercy, and an unnamed one: life and lasting.",
+            "bn": "এ পাঠে রূহের অর্থ কী? তাবারী জানান, যাঁরা এভাবে পড়েছেন তাঁরা রূহ বলতে মানুষের নিজের প্রাণ বুঝেছেন, আর রায়হান বলতে চেনা গাছটি। অর্থাৎ মৃত্যুর সময় নৈকট্যপ্রাপ্তদের রূহ শরীর থেকে বের হয় রায়হানের ঘ্রাণ নিতে নিতে। তাবারীতে হাসান বলেন, তাঁর রূহ বের হয় একটি রায়হানের ভেতরে। কুরতুবী হাসানের আরেকটি কথা আনেন: রূহ মানে রহমত, কারণ রহমতপ্রাপ্তের কাছে রহমত জীবনের মতো। আয়েশার (রাঃ) পাঠের অর্থ তিনি করেন জান্নাতে স্থায়িত্ব ও জীবন। বাগাভী আনেন হাসানের মত, কাতাদার রহমতের কথা, আর নামহীন এক মত: জীবন ও স্থায়িত্ব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At the Deathbed or Beyond",
+          "bn": "মৃত্যুশয্যায়, না পরকালে"
+        },
+        "p": [
+          {
+            "en": "When are these gifts given? The early authorities differed. Ar-Rabi' b. Khuthaym, in at-Tabari, says of the near: this is at death, and of rawh and rayhan: it is brought to him from Paradise. In al-Qurtubi he adds that the garden is kept hidden for him until he is raised. Al-Hasan, in at-Tabari, says the reverse: that is in the hereafter. The report then has someone in the gathering answer him: by Allah, they see it at death.",
+            "bn": "এ দানগুলো কখন দেওয়া হয়? পূর্বসূরিদের মত এখানে ভিন্ন। তাবারীতে রাবী ইবন খুসাইম নৈকট্যপ্রাপ্তদের সম্পর্কে বলেন, এটা মৃত্যুর সময়ের কথা। আর রাওহ ও রায়হান সম্পর্কে বলেন, এগুলো জান্নাত থেকে তার কাছে আনা হয়। কুরতুবীতে তিনি যোগ করেন, জান্নাত তার জন্য লুকিয়ে রাখা থাকে পুনরুত্থান পর্যন্ত। তাবারীতে হাসান বলেন উল্টো কথা: এটা পরকালে। বর্ণনায় এরপর আছে, মজলিসের একজন তাঁকে জবাব দিলেন: আল্লাহর কসম, তাঁরা মৃত্যুর সময়ই তা দেখতে পান।"
+          },
+          {
+            "en": "Others place the glad news at death without denying what follows. Ibn Kathir says the angels give the near these tidings at death, and Ibn Zayd, in at-Tabari, says of the garden: it has been shown to him. As-Sa'di says the news given at the point of death almost makes souls fly with joy. He reads it beside 41:30 to 41:32, where angels descend on those who said our Lord is Allah and stood firm, and notes that 10:64, glad tidings in this world's life, has been explained as this very news.",
+            "bn": "অন্যরা সুসংবাদটাকে মৃত্যুর মুহূর্তে রাখেন, তবে পরের কিছুকে অস্বীকার করেন না। ইবন কাসীর বলেন, মৃত্যুর সময় ফেরেশতারা নৈকট্যপ্রাপ্তদের এ সুসংবাদ দেন। তাবারীতে ইবন যায়দ জান্নাত সম্পর্কে বলেন: তা তার সামনে পেশ করা হয়েছে। সা'দী বলেন, মৃত্যুর মুহূর্তে দেওয়া এ সুসংবাদের খুশিতে রূহ যেন উড়ে যেতে চায়। তিনি একে পড়েন ৪১:৩০ থেকে ৪১:৩২ আয়াতের পাশে, যেখানে যারা বলেছে আমাদের রব আল্লাহ, তারপর অবিচল থেকেছে, তাদের উপর ফেরেশতা নামে। তিনি আরও বলেন, ১০:৬৪ আয়াতে দুনিয়ার জীবনের যে সুসংবাদ, তার ব্যাখ্যা করা হয়েছে এই সুসংবাদ দিয়েই।"
+          },
+          {
+            "en": "Ibn Kathir's remark that the near receive all of it lets a reader hold both moments, and the Muyassar divides it the same way: mercy and joy at death, the garden in the hereafter. Ibn Kathir also relays Muhammad b. Ka'b: no one dies until he knows whether he is of the people of Paradise or of the Fire. Still, ar-Rabi' and al-Hasan stand on two sides in at-Tabari's report, and this article leaves them there.",
+            "bn": "নৈকট্যপ্রাপ্তরা এর সবই পান, ইবন কাসীরের এ কথা পাঠককে দুটি মুহূর্তই একসঙ্গে ধরে রাখতে দেয়। মুয়াসসারও একইভাবে ভাগ করে: মৃত্যুর সময় রহমত ও আনন্দ, আর পরকালে জান্নাত। ইবন কাসীর মুহাম্মাদ ইবন কা'বের কথাও আনেন: কেউ মারা যায় না, যতক্ষণ না সে জানতে পারে সে জান্নাতবাসী না জাহান্নামবাসী। তবু তাবারীর বর্ণনায় রাবী ও হাসান দুই দিকে দাঁড়িয়ে আছেন, আর এ লেখা তাঁদের সেখানেই রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glad News Before the Meeting",
+          "bn": "সাক্ষাতের আগে সুসংবাদ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir ties the verse to narrations about the dying. He recalls al-Bara''s long report on the soul's departure but names no collection for it here, and he points to a long report from Tamim ad-Dari without grading it; both are only mentioned. Imam Ahmad's report through 'Abd ar-Rahman b. Abi Layla, from an unnamed Companion, recites this verse; it was discussed at 56:93, and its wording is not quoted here.",
+            "bn": "ইবন কাসীর আয়াতটিকে মৃত্যুপথযাত্রীদের নিয়ে কয়েকটি বর্ণনার সঙ্গে যুক্ত করেন। রূহ বের হওয়া নিয়ে বারা (রাঃ)-এর দীর্ঘ বর্ণনার কথা তিনি মনে করিয়ে দেন, তবে এখানে কোনো হাদীসগ্রন্থের নাম দেন না। তামীম দারী (রাঃ)-এর একটি দীর্ঘ বর্ণনার দিকেও ইঙ্গিত করেন, কোনো মান না বলে। দুটিরই এখানে শুধু উল্লেখ। আবদুর রহমান ইবন আবী লায়লার সূত্রে ইমাম আহমাদের বর্ণনায় নামহীন এক সাহাবী থেকে এ আয়াত পড়ার কথা আছে। ৫৬:৯৩ আয়াতের আলোচনায় এটি এসেছে, তাই এর ভাষ্য এখানে উদ্ধৃত করা হলো না।"
+          },
+          {
+            "en": "For a sound narration, Ibn Kathir points to the Sahih, saying it holds a hadith from 'A'isha with the same meaning. Muslim records it (2684a): A'isha reported that Allah's Messenger (ﷺ) said: He who loves to meet Allah, Allah loves to meet him, and he who dislikes to meet Allah, Allah abhors to meet him. I ('A'isha) said: Allah's Apostle, so far as the feeling of aversion against death is concerned, we all have this feeling.",
+            "bn": "সহীহ বর্ণনার জন্য ইবন কাসীর সহীহ গ্রন্থের দিকে ইশারা করেন। তিনি বলেন, সেখানে আয়েশা (রাঃ) থেকে একই অর্থের একটি হাদীস আছে। মুসলিম এটি বর্ণনা করেছেন (২৬৮৪ক)। আয়েশা (রাঃ) বলেন, রাসূলুল্লাহ ﷺ বলেছেন: যে আল্লাহর সাক্ষাৎ ভালোবাসে, আল্লাহও তার সাক্ষাৎ ভালোবাসেন। আর যে আল্লাহর সাক্ষাৎ অপছন্দ করে, আল্লাহও তার সাক্ষাৎ অপছন্দ করেন। আমি বললাম, হে আল্লাহর নবী, এর মানে কি মৃত্যুকে অপছন্দ করা? আমরা তো সবাই মৃত্যুকে অপছন্দ করি।"
+          },
+          {
+            "en": "Thereupon he (the Holy Prophet) said: It is not that (which you construe), but (this) that when a believer (at the time of death) is given the glad tidings of the mercy of Allah, His Pleasure, and of Paradise, he loves to meet Allah, and Allah also loves to meet him, and when an unbeliever is given the news of the torment at the Hand of Allah, and Hardship to be imposed by Him, he dislikes to meet Allah and Allah also abhors to meet him. Muslim's wording does not mention 56:89; it is a general narration that Ibn Kathir sets beside the verse for its meaning.",
+            "bn": "তিনি বললেন: ব্যাপারটা তেমন নয়। বরং মুমিনকে যখন আল্লাহর রহমত, তাঁর সন্তুষ্টি আর তাঁর জান্নাতের সুসংবাদ দেওয়া হয়, তখন সে আল্লাহর সাক্ষাৎ ভালোবাসে, আর আল্লাহও তার সাক্ষাৎ ভালোবাসেন। আর কাফিরকে যখন আল্লাহর আযাব ও তাঁর অসন্তুষ্টির সংবাদ দেওয়া হয়, তখন সে আল্লাহর সাক্ষাৎ অপছন্দ করে, আর আল্লাহও তার সাক্ষাৎ অপছন্দ করেন। মুসলিমের ভাষ্যে ৫৬:৮৯ আয়াতের উল্লেখ নেই। এটি একটি সাধারণ হাদীস, যা ইবন কাসীর অর্থের মিল দেখাতে আয়াতের পাশে রেখেছেন।"
+          },
+          {
+            "en": "Ibn Kathir then turns to where believers' souls go. He relays from Ahmad a report of Umm Hani' whose chain includes Ibn Lahi'a, and a report of Ka'b b. Malik, which an-Nasa'i also records (2073) without a grading of his own; both are mentioned, not quoted. Muslim records Ibn Mas'ud's report on the martyrs' souls (1887) under 3:169. None of these is attached to 56:89, and nothing here rests on them.",
+            "bn": "এরপর ইবন কাসীর আলোচনা করেন মুমিনদের রূহ কোথায় যায় তা নিয়ে। তিনি আহমাদ থেকে উম্মে হানী (রাঃ)-এর একটি বর্ণনা আনেন, যার সনদে ইবন লাহীআ আছেন। কা'ব ইবন মালিক (রাঃ)-এর একটি বর্ণনাও আনেন, যা নাসাঈও এনেছেন (২০৭৩), তবে নিজে কোনো মান বলেননি। দুটিরই শুধু উল্লেখ, উদ্ধৃতি নয়। শহীদদের রূহ নিয়ে ইবন মাসউদ (রাঃ)-এর বর্ণনা মুসলিম এনেছেন (১৮৮৭), ৩:১৬৯ আয়াতের ব্যাখ্যায়। এগুলোর কোনোটিই ৫৬:৮৯ আয়াতের সঙ্গে যুক্ত নয়, আর এখানে কিছুই এগুলোর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rank Earned Before Dying",
+          "bn": "মৃত্যুর আগেই গড়া মর্যাদা"
+        },
+        "p": [
+          {
+            "en": "The verse answers a condition, in kana, if he was, and that condition is settled by a life, not by a deathbed. Ibn Kathir describes the near of 56:88 by their conduct: they kept the obligations and the recommended acts, and avoided the forbidden, the disliked and even some of the allowed. The gifts come as the answer to that life. No one standing by can bring a soul back, and no one standing by can hand it these gifts.",
+            "bn": "আয়াতটি একটি শর্তের জবাব: ইন কানা, সে যদি হয়। আর সে শর্ত পূরণ হয় গোটা জীবন দিয়ে, মৃত্যুশয্যায় নয়। ইবন কাসীর ৫৬:৮৮ আয়াতের নৈকট্যপ্রাপ্তদের চেনান তাঁদের আমল দিয়ে। তাঁরা ফরজ ও মুস্তাহাব পালন করতেন, আর হারাম, মাকরূহ, এমনকি কিছু হালাল থেকেও দূরে থাকতেন। দানগুলো আসে সেই জীবনের জবাব হিসেবে। পাশে দাঁড়ানো কেউ রূহ ফিরিয়ে আনতে পারে না, আর পাশে দাঁড়ানো কেউ তার হাতে এ দানগুলো তুলেও দিতে পারে না।"
+          },
+          {
+            "en": "Nor can anyone say who received them. The verse describes a rank, not a list of names, and licenses no claim about the state of any person, past or present, at death. A reader can instead ask which of his days move toward that rest and which only move away from effort. At-Tabari's breeze after heat is a picture worth carrying: the relief comes after the heat, and a believer may hope for it while still bearing the heat of obedience.",
+            "bn": "কে এ দান পেয়েছে, তা-ও কেউ বলতে পারে না। আয়াতটি একটি মর্যাদার বর্ণনা দেয়, কোনো নামের তালিকা নয়। অতীতের বা বর্তমানের কোনো মানুষের মৃত্যুকালীন অবস্থা নিয়ে দাবি করার অনুমতি এ আয়াত দেয় না। পাঠক বরং নিজেকে জিজ্ঞেস করতে পারেন, তাঁর কোন দিনগুলো সেই আরামের দিকে এগোচ্ছে, আর কোনগুলো শুধু পরিশ্রম থেকে পালাচ্ছে। তাবারীর গরমের পর শীতল হাওয়ার ছবিটা সঙ্গে রাখার মতো। স্বস্তি আসে গরমের পরে, আর আনুগত্যের তাপ সইতে সইতেই একজন মুমিন সে হাওয়ার আশা করতে পারেন।"
+          }
+        ]
+      }
+    ]
+  },
   "56:91": {
     "sections": [
       {
