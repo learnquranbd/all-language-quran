@@ -41865,6 +41865,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never let withdrawal from your spouse become a weapon; keep any distance short, and make the way back the first door you reach for.",
     "lessonBn": "স্বামী বা স্ত্রীর কাছ থেকে সরে থাকাকে কখনো অস্ত্র বানাবেন না। দূরত্ব হলেও তা ছোট রাখুন, আর ফিরে আসার দরজাটাই সবার আগে খুঁজুন।"
+  },
+  "3:53": {
+    "reflectionEn": "The disciples have just told 'Isa (AS) that they are the helpers of Allah. Now they turn from their prophet to their Lord, and the same commitment becomes a prayer. It moves in three steps. We have believed in what You sent down. We have followed the messenger. So write us among the witnesses. They do not ask people to notice them. They ask that their names be set down beside those who bore witness to the truth, and kept there. Belief comes first, then following, and only after both comes the request. That order is a fair test to hold oneself to. What have I actually followed this week, beyond what I say I believe? And beside whose names am I asking to be written?",
+    "reflectionBn": "হাওয়ারিরা এইমাত্র ঈসা (আঃ)-কে জানিয়েছেন, তাঁরা আল্লাহর সাহায্যকারী। এবার তাঁরা নবীর দিক থেকে মুখ ফেরালেন রবের দিকে, আর সেই অঙ্গীকারটাই হয়ে গেল দোয়া। দোয়ার তিনটি ধাপ। তুমি যা নাযিল করেছ, আমরা তাতে ঈমান এনেছি। আমরা রসূলের অনুসরণ করেছি। কাজেই আমাদের সাক্ষীদের সঙ্গে লিখে নাও। মানুষ তাঁদের দেখুক, এমন কিছু তাঁরা চাননি। চেয়েছেন, যাঁরা সত্যের সাক্ষ্য দিয়েছেন তাঁদের নামের পাশে তাঁদের নামও লেখা হোক, আর সেখানেই থাকুক। আগে ঈমান, তারপর অনুসরণ, দুটো হয়ে গেলে তবেই চাওয়া। নিজেকে মাপার জন্য এ ক্রমটা ন্যায্য। মুখে যা বিশ্বাস করি বলি, তার বাইরে এ সপ্তাহে আসলে কী মেনে চলেছি? আর কাদের নামের পাশে নিজের নাম লেখাতে চাইছি?",
+    "pointsEn": [
+      "Where has my belief in what Allah sent down stayed a statement, without yet becoming something I follow?",
+      "If my name were written today beside a group of people, whose names would this past week have placed it next to?",
+      "The disciples said their yes to their prophet first and then carried the same words to their Lord. Do my private du'as match what I say in front of others?",
+      "What have I borne witness to lately, by what I said or by how I lived, when staying quiet would have been easier?"
+    ],
+    "pointsBn": [
+      "আল্লাহ যা নাযিল করেছেন, তার উপর আমার ঈমান কোথায় এখনো শুধু মুখের কথা হয়ে আছে, মেনে চলার জিনিস হয়ে ওঠেনি?",
+      "আজ যদি আমার নাম কোনো একদল মানুষের পাশে লেখা হতো, গত সপ্তাহটা আমাকে কাদের নামের পাশে বসাত?",
+      "হাওয়ারিরা আগে নবীকে হ্যাঁ বলেছেন, তারপর একই কথা নিয়ে গেছেন রবের কাছে। মানুষের সামনে আমি যা বলি, আমার একান্ত দোয়া কি তার সঙ্গে মেলে?",
+      "চুপ থাকা সহজ ছিল, তবু কথায় বা জীবনে আমি সম্প্রতি কোন সত্যের সাক্ষ্য দিয়েছি?"
+    ],
+    "lessonEn": "Let your belief become following, then ask Allah to count you among those who bore witness to the truth and to keep your name with theirs.",
+    "lessonBn": "ঈমানকে অনুসরণে পরিণত করুন, তারপর আল্লাহর কাছে চান, যাঁরা সত্যের সাক্ষ্য দিয়েছেন তিনি যেন আপনাকে তাঁদের মধ্যে গণ্য করেন আর আপনার নাম তাঁদের সঙ্গেই রাখেন।"
   }
 };
 

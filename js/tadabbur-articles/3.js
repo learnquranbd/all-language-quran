@@ -2867,6 +2867,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:53": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Their Prophet to Their Lord",
+          "bn": "নবীর সামনে থেকে রবের দরবারে"
+        },
+        "p": [
+          {
+            "en": "Rabbana amanna bima anzalta wa-ttaba'na ar-rasula fa-ktubna ma'a ash-shahidin: our Lord, we have believed in what You sent down and have followed the messenger, so write us down among the witnesses. The verse carries straight on from 3:52, where 'Isa (AS) sensed denial and asked who would be his helpers for Allah, and the disciples answered him. At-Tabari opens by saying that this is news from Allah about the disciples, that they said these words. Al-Qurtubi supplies the unspoken verb: that is, they say, our Lord, we have believed.",
+            "bn": "রব্বানা আমান্না বিমা আনযালতা ওয়াত্তাবা'নার রসূলা ফাকতুবনা মা'আশ শাহিদীন: হে আমাদের রব, তুমি যা নাযিল করেছ তাতে আমরা ঈমান এনেছি, রসূলের অনুসরণ করেছি, কাজেই আমাদের সাক্ষীদের সঙ্গে লিখে নাও। আয়াতটি সরাসরি ৩:৫২-এর ধারাবাহিকতা। সেখানে ঈসা (আঃ) অস্বীকার টের পেয়ে জানতে চেয়েছিলেন, আল্লাহর পথে কে তাঁর সাহায্যকারী হবে, আর হাওয়ারিরা জবাব দিয়েছিলেন। তাবারী শুরুতেই বলেন, এটি হাওয়ারিদের সম্পর্কে আল্লাহর দেওয়া খবর যে তাঁরা এ কথাগুলো বলেছিলেন। কুরতুবী না-বলা ক্রিয়াটা জুড়ে দেন: অর্থাৎ তাঁরা বলেন, হে আমাদের রব, আমরা ঈমান এনেছি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 3:52 and 3:53 together, describes the shape of the passage: the first followers of 'Isa (AS) state their creed before their prophet and then, in verse 53, repeat it as a prayer before their Lord. A commitment made to a man is carried to the One it was really for. In Arabic the verse is nine words with three movements: a statement of belief, a statement of following, and a request opened by fa, so. The plotting that comes next, in 3:54, belongs to another scene.",
+            "bn": "মাআরিফুল কুরআন ৩:৫২ ও ৩:৫৩ একসঙ্গে আলোচনা করে অংশটির গড়ন দেখিয়ে দেয়। ঈসা (আঃ)-এর প্রথম অনুসারীরা নিজেদের আকীদা আগে জানিয়েছেন নবীর সামনে, তারপর ৫৩ নম্বর আয়াতে সেটাই আবার বলেছেন দোয়ার আকারে, রবের সামনে। একজন মানুষকে দেওয়া কথা পৌঁছে গেল তাঁর কাছে, যাঁর জন্য আসলে কথাটা দেওয়া। আরবিতে আয়াতটি ৯টি শব্দের, তাতে তিনটি ধাপ: ঈমানের ঘোষণা, অনুসরণের ঘোষণা, আর ফা (কাজেই) দিয়ে শুরু হওয়া একটি আবেদন। এরপর ৩:৫৪-এ যে চক্রান্তের কথা, সেটা আলাদা দৃশ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What You Sent Down, Named",
+          "bn": "যা নাযিল করেছ, তার পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Amanna, we have believed. At-Tabari glosses it as saddaqna, we have affirmed as true, and the Muyassar uses the same word. Its object is bima anzalta, in what You sent down, and the commentators fill that in a little differently. At-Tabari: what You sent down of Your Book upon Your prophet 'Isa. The Muyassar names it outright as the Injil. Al-Baghawi says only: of Your Book. Al-Qurtubi widens it: in Your Book, and in what You made manifest of Your judgement.",
+            "bn": "আমান্না, আমরা ঈমান এনেছি। তাবারী এর অর্থ করেন সাদ্দাকনা, আমরা সত্য বলে মেনে নিয়েছি। মুয়াসসারও একই শব্দ ব্যবহার করে। কীসে ঈমান? বিমা আনযালতা, তুমি যা নাযিল করেছ তাতে। এখানটা তাফসীরকারেরা একটু ভিন্নভাবে পূরণ করেন। তাবারী বলেন, তোমার নবী ঈসার উপর তোমার কিতাব থেকে যা নাযিল করেছ। মুয়াসসার সরাসরি নাম বলে দেয়: ইঞ্জিল। বাগাভী শুধু বলেন, তোমার কিতাব থেকে। কুরতুবী পরিধিটা বাড়ান: তোমার কিতাবে যা আছে, আর তোমার বিধান থেকে যা তুমি প্রকাশ করে দিয়েছ।"
+          },
+          {
+            "en": "The differences are small but not empty. Naming the Injil keeps the sentence inside its own story, the scripture given to 'Isa (AS), which 3:48 lists beside the Torah among what Allah would teach him. Al-Qurtubi's addition reaches past the written text to the rulings Allah made plain, so that the belief covers both what was revealed and what it required of them. On every reading, the disciples begin with what came from above, and only then speak of the man who brought it.",
+            "bn": "পার্থক্যগুলো ছোট, তবে অর্থহীন নয়। ইঞ্জিলের নাম নিলে বাক্যটা নিজের কাহিনির ভেতরেই থাকে, অর্থাৎ ঈসা (আঃ)-কে দেওয়া কিতাব। ৩:৪৮ আয়াতে আল্লাহ তাঁকে যা শেখাবেন তার তালিকায় তাওরাতের পাশে এ কিতাবেরও নাম আছে। কুরতুবীর সংযোজন লিখিত পাঠের বাইরে গিয়ে আল্লাহর স্পষ্ট করে দেওয়া বিধান পর্যন্ত পৌঁছায়। তাতে ঈমানের ভেতর পড়ে দুটোই: যা নাযিল হয়েছে, আর তা তাঁদের কাছে যা দাবি করেছে। যে ব্যাখ্যাই নিন, হাওয়ারিরা শুরু করেছেন উপর থেকে যা এসেছে তা দিয়ে। যিনি তা বহন করে এনেছেন, তাঁর কথা এসেছে তার পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Followers of a Sent Messenger",
+          "bn": "প্রেরিত রসূলের অনুসারী"
+        },
+        "p": [
+          {
+            "en": "Wa-ttaba'na ar-rasul: and we have followed the messenger. At-Tabari, al-Qurtubi, al-Baghawi and the Muyassar all identify the messenger as 'Isa (AS), and the Muyassar calls him rasulaka, Your messenger. At-Tabari spells the following out: we have become followers of 'Isa upon Your religion with which You sent him, and his helpers upon the truth with which You sent him to Your servants. In this reading the disciples follow a man in a message that is not his own; 'Isa (AS) is followed because Allah sent him.",
+            "bn": "ওয়াত্তাবা'নার রসূল: আর আমরা রসূলের অনুসরণ করেছি। তাবারী, কুরতুবী, বাগাভী ও মুয়াসসার সবাই বলেন, এই রসূল ঈসা (আঃ)। মুয়াসসার তাঁকে বলে রসূলাকা, তোমার রসূল। তাবারী অনুসরণের অর্থ খুলে বলেন: তুমি তাঁকে যে দ্বীন দিয়ে পাঠিয়েছ, সেই দ্বীনের উপর আমরা ঈসার অনুসারী হয়েছি। আর যে সত্য দিয়ে তুমি তাঁকে তোমার বান্দাদের কাছে পাঠিয়েছ, সে সত্যের উপর আমরা তাঁর সাহায্যকারী। এ ব্যাখ্যায় হাওয়ারিরা একজন মানুষের অনুসরণ করছেন এমন এক বার্তায়, যা তাঁর নিজের নয়। ঈসা (আঃ)-এর অনুসরণ, কারণ আল্লাহ তাঁকে পাঠিয়েছেন।"
+          },
+          {
+            "en": "The order of the two verbs matters. Belief in the revelation comes first, and following the messenger who brought it comes second, as its proof. 5:111 records the same pair from the other side: Allah inspired the disciples to believe in Him and in His messenger, and they answered, we have believed. Belief held in the chest and following shown in the day are not two faiths. In this prayer they are two halves of one claim, laid before the Lord who knows whether both are true.",
+            "bn": "দুটি ক্রিয়ার ক্রম গুরুত্বপূর্ণ। আগে নাযিলকৃত বাণীর উপর ঈমান, পরে যিনি তা এনেছেন তাঁর অনুসরণ, সে ঈমানের প্রমাণ হিসেবে। ৫:১১১ একই জোড়া দেখায় অন্য দিক থেকে। আল্লাহ হাওয়ারিদের অন্তরে ইলহাম করেছিলেন, আমার উপর ও আমার রসূলের উপর ঈমান আনো। তাঁরা জবাব দিয়েছিলেন, আমরা ঈমান আনলাম। বুকের ভেতরের ঈমান আর দিনের কাজে দেখা যাওয়া অনুসরণ দুই রকম দ্বীন নয়। এ দোয়ায় দুটো মিলে একটাই দাবি। আর দাবিটা পেশ করা হচ্ছে সেই রবের সামনে, যিনি জানেন দুটোই সত্য কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names Set Down Beside Theirs",
+          "bn": "তাঁদের নামের পাশে আমাদের নাম"
+        },
+        "p": [
+          {
+            "en": "Fa-ktubna: so write us. At-Tabari and al-Qurtubi both read the request as a matter of names. At-Tabari: fix our names with the names of those who bore witness to the truth. Al-Qurtubi: fix our names with their names, and make us part of their number. At-Tabari carries it further: count us among them, and with them in the honour You give them; give us their place; and do not make us among those who disbelieved in You, turned others from Your path and opposed Your command and prohibition.",
+            "bn": "ফাকতুবনা: কাজেই আমাদের লিখে নাও। তাবারী ও কুরতুবী দুজনেই আবেদনটাকে নামের ব্যাপার হিসেবে পড়েন। তাবারী বলেন, যাঁরা সত্যের সাক্ষ্য দিয়েছেন তাঁদের নামের সঙ্গে আমাদের নাম স্থির করে দাও। কুরতুবী বলেন, তাঁদের নামের সঙ্গে আমাদের নাম স্থির করে দাও, আর আমাদের তাঁদের দলের অংশ করে নাও। তাবারী আরও এগিয়ে যান। আমাদের তাঁদের মধ্যে গণ্য করো, তুমি তাঁদের যে সম্মান দাও তাতে আমাদেরও তাঁদের সঙ্গী করো, তাঁদের জায়গায় আমাদের জায়গা দাও। আর যারা তোমার সঙ্গে কুফরি করেছে, তোমার পথ থেকে মানুষকে ফিরিয়েছে, তোমার আদেশ-নিষেধের বিরোধিতা করেছে, আমাদের তাদের দলে রেখো না।"
+          },
+          {
+            "en": "So the prayer is not for one moment of recognition. To be written is to be recorded and kept, and the disciples ask for a lasting place in a company, together with what that company receives. In at-Tabari's reading the request also has a second edge: to be written with one group is to be kept out of the other. Their answer in 3:52 ended by asking for witness to their submission; here they go further and ask Allah Himself to record them among the witnesses.",
+            "bn": "তাহলে এ দোয়া এক মুহূর্তের স্বীকৃতির জন্য নয়। লিখে রাখা মানে নথিভুক্ত করা আর সংরক্ষণ করা। হাওয়ারিরা চাইছেন একটি দলের মধ্যে স্থায়ী জায়গা, সেই দল যা পায় তা-সহ। তাবারীর ব্যাখ্যায় আবেদনের আরেকটা দিকও আছে। এক দলের সঙ্গে লেখা হওয়ার মানে অন্য দল থেকে আলাদা থাকা। ৩:৫২-এ তাঁদের জবাব শেষ হয়েছিল নিজেদের আত্মসমর্পণের সাক্ষী চেয়ে। এখানে তাঁরা আরও এগিয়ে আল্লাহর কাছেই চাইছেন, তিনি যেন তাঁদের সাক্ষীদের মধ্যে লিখে নেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Witnesses Are Meant",
+          "bn": "কোন সাক্ষীদের কথা বলা হচ্ছে"
+        },
+        "p": [
+          {
+            "en": "Who are ash-shahidin? Here the commentators genuinely differ. Ibn Kathir relays a report through Ibn Abi Hatim, by way of 'Ikrimah, from Ibn Abbas: with the Ummah of Muhammad ﷺ. Ibn Kathir himself calls the chain jayyid, good. Al-Qurtubi gives the same reading from Ibn Abbas, and al-Baghawi reports it with a reason attached: with Muhammad ﷺ and his Ummah, because they bear witness for the messengers that they conveyed. The Muyassar folds this into its paraphrase: those who testified to Your oneness and to Your prophets' mission, namely the Ummah of Muhammad ﷺ.",
+            "bn": "আশ-শাহিদীন কারা? এখানে তাফসীরকারদের মধ্যে সত্যিকারের মতভেদ আছে। ইবন কাসীর ইবন আবী হাতিমের সূত্রে, ইকরিমার মাধ্যমে, ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন: মুহাম্মাদ ﷺ-এর উম্মতের সঙ্গে। সনদটিকে ইবন কাসীর নিজে বলেন জাইয়িদ, অর্থাৎ ভালো। কুরতুবীও ইবন আব্বাস (রাঃ) থেকে একই ব্যাখ্যা আনেন। বাগাভী তা বর্ণনা করেন কারণসহ: মুহাম্মাদ ﷺ ও তাঁর উম্মতের সঙ্গে, কারণ তাঁরা রসূলদের পক্ষে সাক্ষ্য দেবেন যে তাঁরা বার্তা পৌঁছে দিয়েছেন। মুয়াসসার এটাকে নিজের ব্যাখ্যার ভেতরেই নিয়ে নেয়: যাঁরা তোমার একত্বের আর তোমার নবীদের রিসালাতের সাক্ষ্য দিয়েছেন, অর্থাৎ মুহাম্মাদ ﷺ-এর উম্মত।"
+          },
+          {
+            "en": "Al-Baghawi then gives a second view, from 'Ata': with the prophets, because every prophet is a witness over his own people. A third, which al-Baghawi gives as his own gloss and al-Qurtubi introduces with it was said, is wider: those who bore witness to the truthfulness of Your prophets. At-Tabari's reading is wider again: those who bore witness to the truth, affirmed Your oneness, believed Your messengers and followed Your command and prohibition. Each step outward makes the company larger and the qualification less a matter of time and place.",
+            "bn": "এরপর বাগাভী আতা থেকে দ্বিতীয় একটি মত আনেন: নবীদের সঙ্গে, কারণ প্রত্যেক নবী নিজ উম্মতের উপর সাক্ষী। তৃতীয় মতটি আরও প্রশস্ত। বাগাভী এটাকে নিজের ব্যাখ্যা হিসেবে দেন, আর কুরতুবী আনেন 'বলা হয়' কথাটি দিয়ে: যাঁরা তোমার নবীদের সত্যবাদিতার সাক্ষ্য দিয়েছেন। তাবারীর ব্যাখ্যা তারও চেয়ে প্রশস্ত: যাঁরা সত্যের সাক্ষ্য দিয়েছেন, তোমার একত্ব স্বীকার করেছেন, তোমার রসূলদের সত্য বলে মেনেছেন এবং তোমার আদেশ-নিষেধ মেনে চলেছেন। প্রতিটি ধাপে দলটা বড় হয়, আর যোগ্যতার শর্তটা সময় ও স্থানের উপর কম নির্ভর করে।"
+          },
+          {
+            "en": "As-Sa'di asks what kind of witnessing is meant rather than which group. The testimony he names is the testimony that benefits: bearing witness to Allah's oneness and to the truth of His messenger, together with acting on it. These readings do not make the same claim. One places the disciples in the company of a later Ummah, one places them beside the prophets, and the others describe a quality anyone can have. This article sets them side by side and does not rule between them.",
+            "bn": "সা'দী জানতে চান কোন দল নয়, বরং কেমন সাক্ষ্যের কথা বলা হচ্ছে। তাঁর মতে এটা উপকারী সাক্ষ্য: আল্লাহর একত্ব আর তাঁর রসূলের সত্যতার সাক্ষ্য দেওয়া, সঙ্গে সে অনুযায়ী আমল করা। এ ব্যাখ্যাগুলো এক কথা বলে না। একটি হাওয়ারিদের বসায় পরবর্তী এক উম্মতের দলে, আরেকটি নবীদের পাশে, আর বাকিগুলো এমন এক গুণের বর্ণনা দেয় যা যে-কারও মধ্যে থাকতে পারে। এ লেখা মতগুলো পাশাপাশি রাখছে, কোনোটির পক্ষে রায় দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Witnesses Elsewhere in the Qur'an",
+          "bn": "কুরআনের অন্য আয়াতে সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "The Qur'an's own verses sit beside these readings without settling them. 2:143 says Allah made this Ummah a middle community, to be witnesses over the people, with the Messenger a witness over them, and 22:78 repeats the pairing. The reason al-Baghawi gives for Ibn Abbas's view uses that same vocabulary of testifying. 4:41 and 16:89 speak of a witness brought from every nation, with the Prophet ﷺ brought as a witness over his own, which stands close to 'Ata's view that each prophet is the witness over his people.",
+            "bn": "কুরআনের নিজের আয়াতগুলো এ ব্যাখ্যাগুলোর পাশেই আছে, তবে কোনোটিকে চূড়ান্ত করে না। ২:১৪৩ বলে, আল্লাহ এ উম্মতকে মধ্যপন্থী উম্মত বানিয়েছেন, যাতে তারা মানুষের উপর সাক্ষী হয় আর রসূল তাদের উপর সাক্ষী হন। ২২:৭৮ একই জোড়া আবার বলে। ইবন আব্বাস (রাঃ)-এর মতের পক্ষে বাগাভী যে কারণ দেন, তাতেও সাক্ষ্যের এই একই ভাষা। ৪:৪১ ও ১৬:৮৯ বলে, প্রত্যেক উম্মত থেকে একজন সাক্ষী আনা হবে, আর নবী ﷺ-কে আনা হবে নিজের উম্মতের উপর সাক্ষী হিসেবে। এটা আতার সেই মতের কাছাকাছি, যে প্রত্যেক নবী নিজ উম্মতের উপর সাক্ষী।"
+          },
+          {
+            "en": "None of the tafsirs fetched for this verse attaches a hadith of the Prophet ﷺ to it; the report from Ibn Abbas is his own explanation. A general narration, not tied to 3:53, shows the scene behind the reason al-Baghawi gives. Al-Bukhari (4487) records from Abu Sa'id al-Khudri that the Prophet ﷺ said Nuh (AS) will be asked on the Day of Resurrection whether he conveyed, his people will deny it, and he will name Muhammad and his Ummah as his witnesses, who will testify that he did. Al-Bukhari places it under 2:143, and the article on 2:143 and 2:144 treats it.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। ইবন আব্বাস (রাঃ)-এর বর্ণনাটি তাঁর নিজের ব্যাখ্যা। তবে একটি সাধারণ বর্ণনা আছে, যা ৩:৫৩-এর সঙ্গে যুক্ত নয়, কিন্তু বাগাভীর দেওয়া কারণের পেছনের দৃশ্যটা দেখায়। বুখারী (৪৪৮৭) আবূ সাঈদ খুদরী (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: কিয়ামতের দিন নূহ (আঃ)-কে জিজ্ঞেস করা হবে তিনি বার্তা পৌঁছেছেন কি না। তাঁর কওম তা অস্বীকার করবে। তিনি সাক্ষী হিসেবে মুহাম্মাদ ও তাঁর উম্মতের নাম বলবেন, আর তাঁরা সাক্ষ্য দেবেন যে তিনি পৌঁছেছেন। বুখারী এটি এনেছেন ২:১৪৩-এর অধীনে। ২:১৪৩ ও ২:১৪৪ আয়াতের প্রবন্ধে এর আলোচনা আছে।"
+          },
+          {
+            "en": "Two other passages carry the same words. In 5:83, people who weep on hearing what was sent down to the Messenger say: our Lord, we have believed, so write us among the witnesses. In 3:81, after the prophets acknowledge their covenant, Allah says: then bear witness, and I am with you among the witnesses. Both have their own articles. In each, the witnessing follows an acknowledgement, as it does here, where the disciples first affirm what was sent down and the messenger who brought it.",
+            "bn": "আরও দুটি জায়গায় একই শব্দ আছে। ৫:৮৩ আয়াতে রসূলের উপর নাযিল হওয়া বাণী শুনে যাঁদের চোখ ভিজে যায়, তাঁরা বলেন: হে আমাদের রব, আমরা ঈমান এনেছি, কাজেই আমাদের সাক্ষীদের সঙ্গে লিখে নাও। ৩:৮১ আয়াতে নবীরা অঙ্গীকার স্বীকার করার পর আল্লাহ বলেন: তাহলে তোমরা সাক্ষী থাকো, আর আমিও তোমাদের সঙ্গে সাক্ষীদের একজন। দুটো অংশেরই আলাদা প্রবন্ধ আছে। প্রতিটিতে সাক্ষ্য আসে স্বীকৃতির পরে। এখানেও তাই। হাওয়ারিরা আগে মেনে নিয়েছেন নাযিলকৃত বাণী আর তা বহনকারী রসূলকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Path Shown to Be Walked",
+          "bn": "হাঁটার জন্য দেখানো পথ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains why Allah reports the disciples' words at all. Through them, he says, Allah makes known to His creation the way of those whose words and deeds He was pleased with, so that others may walk in their footsteps, follow their method, and reach the like of the ranks of honour they reached. On this reading the prayer is preserved to be learned and repeated. Whoever prays it today joins a line of speakers that began with the first followers of 'Isa (AS).",
+            "bn": "আল্লাহ হাওয়ারিদের কথা কেন জানালেন, তাবারী তা ব্যাখ্যা করেন। তাঁর মতে এর মাধ্যমে আল্লাহ তাঁর সৃষ্টিকে দেখিয়ে দেন, কাদের কথা ও কাজে তিনি সন্তুষ্ট হয়েছেন, আর তাঁদের পথ কেমন ছিল। উদ্দেশ্য, মানুষ যেন তাঁদের পদচিহ্ন ধরে চলে, তাঁদের পদ্ধতি মেনে চলে, আর তাঁরা সম্মানের যে স্তরে পৌঁছেছেন তেমন স্তরে পৌঁছায়। এ ব্যাখ্যায় দোয়াটি সংরক্ষিত হয়েছে শেখার আর বারবার বলার জন্য। আজ যে এটি পড়ে, সে যোগ দেয় এমন এক ধারায়, যার শুরু ঈসা (আঃ)-এর প্রথম অনুসারীদের দিয়ে।"
+          },
+          {
+            "en": "He names two further purposes. The report answers those of other religions who claimed that Allah's prophets were on something other than the hanif, Muslim way. And it is an argument against the delegation from Najran who disputed with the Prophet ﷺ: the words of the followers of 'Isa (AS) with whom Allah was pleased were different from theirs, and their way was another way. He then relays, through Ibn Ishaq, a short gloss from Muhammad ibn Ja'far ibn az-Zubayr: that is, this is how their word and their faith were.",
+            "bn": "তাবারী আরও দুটি উদ্দেশ্যের কথা বলেন। প্রথমত, অন্য ধর্মের যারা দাবি করত যে আল্লাহর নবীরা একনিষ্ঠ মুসলিম পথ ছাড়া অন্য কিছুর উপর ছিলেন, এ বর্ণনা তাদের দাবি খণ্ডন করে। দ্বিতীয়ত, নাজরানের যে প্রতিনিধিদল নবী ﷺ-এর সঙ্গে বিতর্ক করেছিল, তাদের বিরুদ্ধে এটি একটি দলিল। ঈসা (আঃ)-এর যে অনুসারীদের উপর আল্লাহ সন্তুষ্ট ছিলেন, তাঁদের কথা ছিল ওই দলের কথা থেকে ভিন্ন, তাঁদের পথও ছিল ভিন্ন। এরপর তাবারী ইবন ইসহাকের সূত্রে মুহাম্মাদ ইবন জা'ফর ইবনুয যুবাইরের ছোট একটি ব্যাখ্যা আনেন: অর্থাৎ, তাঁদের কথা আর তাঁদের ঈমান এমনই ছিল।"
+          },
+          {
+            "en": "As-Sa'di adds what followed their stand. When they rose with 'Isa (AS) to support Allah's religion and establish His law, a party of the Children of Israel believed and a party disbelieved; the two fought, and Allah aided the believers against their enemy until they prevailed. His closing words match the end of 61:14. All of this describes that time and those people. It says nothing about any community living now, and licenses nothing against anyone.",
+            "bn": "তাঁদের অবস্থান নেওয়ার পর কী ঘটেছিল, সা'দী তা যোগ করেন। আল্লাহর দ্বীনের সাহায্যে আর তাঁর শরীয়ত কায়েমে তাঁরা যখন ঈসা (আঃ)-এর পাশে দাঁড়ালেন, বনী ইসরাঈলের একদল ঈমান আনল, আরেক দল কুফরি করল। দুই দলে লড়াই হলো, আর আল্লাহ মু'মিনদের তাদের শত্রুর বিরুদ্ধে সাহায্য করলেন, ফলে তারা বিজয়ী হলো। তাঁর শেষ কথাগুলো ৬১:১৪ আয়াতের শেষাংশের সঙ্গে মিলে যায়। এ সবই সেই সময়ের, সেই মানুষদের বর্ণনা। আজকের কোনো জনগোষ্ঠী সম্পর্কে এখানে কিছু বলা হয়নি, আর কারও বিরুদ্ধে কোনো কিছুর অনুমতিও এ থেকে মেলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praying It Through an Ordinary Week",
+          "bn": "সাধারণ সপ্তাহে এই দোয়া"
+        },
+        "p": [
+          {
+            "en": "The verse is a du'a in the Qur'an's own words, and it can be prayed as it stands: Rabbana amanna bima anzalta wa-ttaba'na ar-rasula fa-ktubna ma'a ash-shahidin. The structure carries over unchanged. First comes the claim of belief in what Allah sent down, then the evidence of following the messenger, and only after both comes the request. The disciples did not open with what they wanted. They opened with what they had already done, and then asked Allah to count it.",
+            "bn": "আয়াতটি কুরআনের নিজের ভাষায় একটি দোয়া, যেমন আছে তেমনই পড়া যায়: রব্বানা আমান্না বিমা আনযালতা ওয়াত্তাবা'নার রসূলা ফাকতুবনা মা'আশ শাহিদীন। এর গড়ন বদলায় না। প্রথমে আল্লাহর নাযিল করা বাণীর উপর ঈমানের দাবি, তারপর রসূলের অনুসরণের প্রমাণ, আর দুটোর পরে তবেই আবেদন। হাওয়ারিরা যা চান তা দিয়ে দোয়া শুরু করেননি। শুরু করেছেন যা ইতিমধ্যে করেছেন তা দিয়ে, তারপর আল্লাহর কাছে চেয়েছেন তিনি যেন সেটা গণ্য করেন।"
+          },
+          {
+            "en": "Each half can be checked against an ordinary day. Belief in what was sent down shows in whether it is read, and whether its commands are allowed to change a plan. Following shows in small choices made because the Messenger ﷺ taught them, not because they were convenient. The request is the humbling part. Whatever a person has done, it is Allah who writes the names, and the disciples asked to be written rather than assuming they already were.",
+            "bn": "প্রতিটি অংশ সাধারণ একটা দিনের সঙ্গে মিলিয়ে দেখা যায়। নাযিলকৃত বাণীর উপর ঈমান বোঝা যায়, তা পড়া হয় কি না, আর তার আদেশকে নিজের পরিকল্পনা বদলাতে দেওয়া হয় কি না। অনুসরণ বোঝা যায় ছোট ছোট সিদ্ধান্তে, যেগুলো নেওয়া হয় রসূল ﷺ শিখিয়েছেন বলে, সুবিধাজনক বলে নয়। আবেদনের অংশটা মানুষকে বিনয়ী করে। মানুষ যা-ই করুক, নাম লেখেন আল্লাহ। হাওয়ারিরা ধরে নেননি যে তাঁদের নাম লেখা হয়ে গেছে, তাঁরা লেখার জন্য চেয়েছেন।"
+          },
+          {
+            "en": "Each of the commentators' readings gives a reader something to ask for. To be counted with the Ummah that will testify that the messengers conveyed is to live as someone who has received the message whole. To be counted with those who bore witness to the truth is to say it when it is due. As-Sa'di's testimony that benefits, tawhid and belief in the messenger carried out in practice, may be the most searching, because it asks whether the witness can be seen in what a person does.",
+            "bn": "তাফসীরকারদের প্রতিটি ব্যাখ্যাই পাঠককে চাওয়ার মতো কিছু দেয়। যে উম্মত সাক্ষ্য দেবে যে রসূলরা বার্তা পৌঁছে দিয়েছেন, তাঁদের মধ্যে গণ্য হতে চাওয়া মানে এমনভাবে বাঁচা, যেন পুরো বার্তাটাই হাতে পেয়েছি। যাঁরা সত্যের সাক্ষ্য দিয়েছেন, তাঁদের মধ্যে গণ্য হতে চাওয়া মানে সময় এলে সত্যটা বলা। সা'দীর উপকারী সাক্ষ্য, অর্থাৎ তাওহীদ আর রসূলের উপর ঈমান যা আমলে পরিণত হয়েছে, সম্ভবত সবচেয়ে কঠিন প্রশ্ন তোলে। প্রশ্নটা হলো, আমার কাজে সেই সাক্ষ্য দেখা যায় কি না।"
+          }
+        ]
+      }
+    ]
+  },
   "3:55": {
     "sections": [
       {
