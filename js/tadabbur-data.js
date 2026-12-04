@@ -41883,6 +41883,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your belief become following, then ask Allah to count you among those who bore witness to the truth and to keep your name with theirs.",
     "lessonBn": "ঈমানকে অনুসরণে পরিণত করুন, তারপর আল্লাহর কাছে চান, যাঁরা সত্যের সাক্ষ্য দিয়েছেন তিনি যেন আপনাকে তাঁদের মধ্যে গণ্য করেন আর আপনার নাম তাঁদের সঙ্গেই রাখেন।"
+  },
+  "3:58": {
+    "reflectionEn": "After the long account of Maryam, her mother, Zakariyya, Yahya and 'Isa, the Qur'an pauses on seven words: this is what We recite to you, of the signs and the wise Reminder. The story was not gathered from travellers or from old books. It was recited, to a man who did not read. So the closing line is a claim about where the account comes from, and a question for me as a listener. I hear many versions of the past, about prophets and about people. Which one do I let settle the matter? The verse calls the Qur'an a Reminder full of wisdom and gives it as a favour, so that the heart which hears it grows steady.",
+    "reflectionBn": "মারইয়াম, তাঁর মা, যাকারিয়্যা, ইয়াহইয়া আর ঈসা (আঃ)-এর দীর্ঘ কাহিনি শেষ হলে কুরআন সাতটি শব্দে একটু থামে: এ হলো আয়াত আর প্রজ্ঞাময় যিকর থেকে, যা আমি তোমাকে পড়ে শোনাচ্ছি। কাহিনিটা পথিকের মুখ থেকে কুড়ানো নয়, পুরোনো কোনো বই থেকেও নেওয়া নয়। এটা তিলাওয়াত করে শোনানো হয়েছে এমন একজনকে, যিনি পড়তে জানতেন না। তাই শেষ লাইনটা আসলে উৎসের দাবি। আর শ্রোতা হিসেবে আমার সামনেও এক প্রশ্ন। নবীদের নিয়ে, মানুষের অতীত নিয়ে কত রকম ভাষ্য আমার কানে আসে। চূড়ান্ত কথা কোনটাকে বলতে দিই? আয়াতটি কুরআনকে বলে প্রজ্ঞায় ভরা উপদেশ, আর তা দেয় অনুগ্রহ হিসেবে, যাতে যে হৃদয় তা শোনে সে স্থির হয়।",
+    "pointsEn": [
+      "When I read a story of a prophet in the Qur'an, do I read it as an old tale, or as something recited to me?",
+      "Where does my picture of the prophets really come from: the Qur'an, or what I have picked up elsewhere?",
+      "Is there a report or a popular story I let quietly overrule what a clear verse says?",
+      "What did the last Qur'anic story I read leave in me: a lesson, a proof, or a steadier heart?",
+      "How much of the Qur'an do I hear each day as speech addressed to me, and not only as sound?"
+    ],
+    "pointsBn": [
+      "কুরআনে কোনো নবীর কাহিনি পড়ার সময় আমি কি তা পুরোনো গল্প হিসেবে পড়ি, নাকি আমাকে পড়ে শোনানো কথা হিসেবে?",
+      "নবীদের সম্পর্কে আমার মনের ছবিটা আসলে কোথা থেকে এসেছে: কুরআন থেকে, নাকি এখান-ওখান থেকে শোনা কথা থেকে?",
+      "এমন কোনো বর্ণনা বা প্রচলিত গল্প কি আছে, যাকে আমি নিঃশব্দে স্পষ্ট আয়াতের উপরে জায়গা দিয়ে রেখেছি?",
+      "শেষ যে কুরআনি কাহিনিটা পড়েছি, তা আমার ভেতরে কী রেখে গেছে: শিক্ষা, প্রমাণ, নাকি আরও স্থির একটা হৃদয়?",
+      "প্রতিদিন কুরআনের কতটুকু আমি শুধু আওয়াজ হিসেবে নয়, আমাকে উদ্দেশ করে বলা কথা হিসেবে শুনি?"
+    ],
+    "lessonEn": "Receive the Qur'an's accounts as revelation recited by Allah: let them settle what you believe about the prophets, and let them steady your heart.",
+    "lessonBn": "কুরআনের কাহিনিগুলোকে আল্লাহর তিলাওয়াত করে শোনানো ওহি হিসেবে গ্রহণ করুন। নবীদের ব্যাপারে আপনার বিশ্বাসের চূড়ান্ত মীমাংসা সেগুলোই করুক, আর আপনার হৃদয়কে স্থির রাখুক।"
   }
 };
 

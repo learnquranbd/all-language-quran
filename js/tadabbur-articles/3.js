@@ -3155,6 +3155,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words Close the Account",
+          "bn": "সাত শব্দে কাহিনির ইতি"
+        },
+        "p": [
+          {
+            "en": "Dhalika natluhu 'alayka mina al-ayati wa-dh-dhikri al-hakim: this is what We recite to you of the signs and the wise Reminder. In Arabic it is seven words, and it stands at a turning point. The account that opened with the family of 'Imran in 3:33 has run through Maryam's birth, Zakariyya's prayer, the good news of Yahya and of 'Isa (AS), his signs, his disciples, the plot against him and the promise of 3:55. Before the argument of 3:59 begins, the verse pauses and names what has just been heard.",
+            "bn": "যালিকা নাতলূহু আলাইকা মিনাল আয়াতি ওয়ায-যিকরিল হাকীম: এ হলো আয়াত আর প্রজ্ঞাময় যিকর থেকে, যা আমি তোমাকে পড়ে শোনাই। আরবিতে মাত্র সাতটি শব্দ, অথচ দাঁড়িয়ে আছে এক মোড়ে। ৩:৩৩ আয়াতে ইমরান-পরিবারের কথা দিয়ে যে বর্ণনা শুরু হয়েছিল, তা পেরিয়ে এসেছে মারইয়ামের জন্ম, যাকারিয়্যার দুআ, ইয়াহইয়া ও ঈসা (আঃ)-এর সুসংবাদ, তাঁর মুজিযা, হাওয়ারিগণ, তাঁর বিরুদ্ধে চক্রান্ত আর ৩:৫৫ আয়াতের প্রতিশ্রুতি। ৩:৫৯ আয়াতে যুক্তির পালা শুরুর আগে আয়াতটি একটু থেমে বলে দেয়, এতক্ষণ যা শোনা হলো তা আসলে কী।"
+          },
+          {
+            "en": "Dhalika, that, reaches back over all of it, and the commentators measure its reach differently. At-Tabari spells it out: the reports Allah gave His Prophet about 'Isa and his mother Maryam, her mother Hanna, Zakariyya and his son Yahya, and what He related of the disciples and of the Jews of the Children of Israel. Al-Baghawi keeps a shorter list: the report about 'Isa, Maryam and the disciples. Ibn Kathir narrows it to 'Isa himself, the beginning of his birth and how his affair unfolded.",
+            "bn": "যালিকা, অর্থাৎ 'ওই', শব্দটা পেছনের পুরো বর্ণনাকে ছুঁয়ে যায়। তবে কতদূর ছোঁয়, সে মাপ তাফসীরকারেরা ভিন্নভাবে নেন। তাবারী খুলে বলেন: ঈসা ও তাঁর মা মারইয়াম, মারইয়ামের মা হান্না, যাকারিয়্যা ও তাঁর পুত্র ইয়াহইয়া সম্পর্কে আল্লাহ তাঁর নবীকে যে খবর দিয়েছেন, আর হাওয়ারিগণ ও বনী ইসরাঈলের ইহুদিদের সম্পর্কে যা বর্ণনা করেছেন, সবই এর ভেতরে। বাগাভীর তালিকা ছোট: ঈসা, মারইয়াম আর হাওয়ারিগণের খবর। ইবন কাসীর আরও সংকুচিত করেন: শুধু ঈসা (আঃ), তাঁর জন্মের সূচনা আর তাঁর পুরো বিষয়টা কীভাবে ঘটেছে।"
+          },
+          {
+            "en": "Ibn Kathir adds that this is what Allah said, revealed and sent down to the Prophet ﷺ, so there is no doubt or uncertainty in it, and he sets beside it the matching lines of Surah Maryam, 19:34 and 19:35, where the same word opens a verdict: that is 'Isa, son of Maryam, the word of truth about which they dispute. Al-Qurtubi's note here is grammar only: dhalika is the subject and natluhu its predicate, or the subject is understood, as if to say: the matter is that.",
+            "bn": "ইবন কাসীর যোগ করেন, এ সেই কথা যা আল্লাহ বলেছেন, ওহি করেছেন আর নবী ﷺ-এর উপর নাযিল করেছেন। তাই এতে কোনো সন্দেহ বা দ্বিধার অবকাশ নেই। পাশে তিনি রাখেন সূরা মারইয়ামের ১৯:৩৪ ও ১৯:৩৫ আয়াত, যেখানে একই শব্দ দিয়ে এক রায় শুরু হয়: ইনিই মারইয়ামের পুত্র ঈসা, সেই সত্য কথা, যা নিয়ে তারা বিতর্ক করে। কুরতুবীর মন্তব্য এখানে শুধু ব্যাকরণের। তাঁর মতে যালিকা উদ্দেশ্য আর নাতলূহু তার বিধেয়। আবার উদ্দেশ্য উহ্য ধরেও পড়া যায়, যেন বলা হচ্ছে: ব্যাপারটা এই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Out by Jibril",
+          "bn": "জিবরীলের কণ্ঠে পড়ে শোনানো"
+        },
+        "p": [
+          {
+            "en": "Natluhu 'alayka: We recite it to you. At-Tabari glosses it: We read it to you, O Muhammad, on the tongue of Jibril, by Our revealing it to you. Al-Baghawi says the same in his own words: We inform you of it through Jibril's recitation to you. Both commentators place the angel between the speaker and the hearer. The words are Allah's, the voice that carried them was Jibril's, and the one who received them was the Prophet ﷺ, who then recited them to the people.",
+            "bn": "নাতলূহু আলাইকা: আমি তা তোমাকে পড়ে শোনাই। তাবারীর ব্যাখ্যা: হে মুহাম্মাদ, জিবরীলের মুখে আমি তা তোমাকে পাঠ করে শোনাই, তোমার কাছে ওহি পাঠিয়ে। বাগাভীও নিজের ভাষায় একই কথা বলেন: জিবরীলের তিলাওয়াতের মাধ্যমে আমি তোমাকে এর খবর দিই। দুজনেই বক্তা আর শ্রোতার মাঝখানে ফেরেশতাকে রাখেন। কথা আল্লাহর, তা বহন করে এনেছে জিবরীলের কণ্ঠ, আর গ্রহণ করেছেন নবী ﷺ। তারপর তিনিই মানুষকে তা পড়ে শুনিয়েছেন।"
+          },
+          {
+            "en": "Three other verses use the same verb for the Qur'an's own recitation, and each attaches a different consequence to it. In 2:252: these are the verses of Allah which We recite to you in truth, and indeed you are among the messengers. In 3:108, later in this surah: We recite them to you in truth, and Allah wants no injustice for the worlds. In 45:6: then in what statement, after Allah and His verses, will they believe? Recitation, in these verses, carries a claim to truth with it.",
+            "bn": "আরও তিনটি আয়াতে কুরআনের নিজের তিলাওয়াতের জন্য এই একই ক্রিয়া এসেছে, আর প্রতিটি তার সঙ্গে জুড়ে দিয়েছে ভিন্ন একটি ফল। ২:২৫২ আয়াতে: এগুলো আল্লাহর আয়াত, যা আমি তোমাকে যথাযথভাবে পড়ে শোনাই, আর নিশ্চয়ই তুমি রাসূলদের একজন। এই সূরারই ৩:১০৮ আয়াতে: আমি তা তোমাকে যথাযথভাবে পড়ে শোনাই, আর আল্লাহ জগৎবাসীর প্রতি কোনো জুলুম চান না। ৪৫:৬ আয়াতে: তবে আল্লাহ ও তাঁর আয়াতের পর তারা আর কোন কথায় ঈমান আনবে? এসব আয়াতে তিলাওয়াতের সঙ্গে সত্যের দাবিও চলে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lessons, Proofs, Marks of Prophethood",
+          "bn": "শিক্ষা, প্রমাণ, নবুওয়াতের আলামত"
+        },
+        "p": [
+          {
+            "en": "Mina al-ayat: of the signs. At-Tabari reads ayat here as lessons and proofs, 'ibar and hujaj, against those who argued with the Prophet ﷺ: the delegation of the Christians of Najran, and the Jews of the Children of Israel who denied him and denied the truth he brought. On his reading the story is not only told; it is evidence, set before people who had come to dispute. The delegation and the challenge that answered it belong to 3:59 to 3:61, which have their own article.",
+            "bn": "মিনাল আয়াত: আয়াত থেকে, নিদর্শন থেকে। তাবারী এখানে আয়াত বলতে বোঝেন ইবার ও হুজাজ, অর্থাৎ শিক্ষা আর প্রমাণ। সেগুলো তাদের বিরুদ্ধে, যারা নবী ﷺ-এর সঙ্গে তর্ক করতে এসেছিল: নাজরানের খ্রিস্টানদের প্রতিনিধিদল, আর বনী ইসরাঈলের সেই ইহুদিরা, যারা তাঁকে ও তাঁর আনা সত্যকে মিথ্যা বলেছিল। তাঁর পাঠে কাহিনিটা শুধু বলা হচ্ছে না, তর্ক করতে আসা মানুষের সামনে তা প্রমাণ হিসেবে রাখা হচ্ছে। প্রতিনিধিদল আর তাদের দেওয়া জবাবের কথা ৩:৫৯ থেকে ৩:৬১ আয়াতের, সেগুলোর আলাদা প্রবন্ধ আছে।"
+          },
+          {
+            "en": "Al-Baghawi records a second reading under the words it was said: the ayat are marks pointing to your prophethood, because these are reports that only a reader of scripture, or one who receives revelation, could know, and you are unlettered and do not read. Al-Muyassar puts both ideas into one line: what We relate to you about 'Isa is among the clear proofs that your message is true, and that the wise Qur'an, which divides truth from falsehood, is true, so there is no doubt or wavering about it.",
+            "bn": "বাগাভী 'বলা হয়েছে' কথাটি দিয়ে আরেকটি পাঠ উল্লেখ করেন: এখানে আয়াত মানে তোমার নবুওয়াতের আলামত। কারণ এগুলো এমন খবর, যা কেবল কিতাব পড়া মানুষ অথবা ওহিপ্রাপ্ত মানুষই জানতে পারে, আর তুমি উম্মী, পড়তে জানো না। মুয়াসসার দুটো ভাবনাকে এক বাক্যে বেঁধে দেয়: ঈসা সম্পর্কে আমি তোমাকে যা শোনাই, তা তোমার রিসালাত সত্য হওয়ার স্পষ্ট প্রমাণগুলোর একটি। প্রমাণ এ কথারও যে, সত্য আর মিথ্যাকে আলাদা করে দেওয়া প্রজ্ঞাময় কুরআন সত্য, তাতে কোনো সংশয় বা দোলাচল নেই।"
+          },
+          {
+            "en": "One thing should be said plainly. At-Tabari names the parties who argued with the Prophet ﷺ in his own lifetime, and the verse describes what the text describes about that dispute. It licenses nothing against any living person or community. Its proof is offered to settle the listener's own certainty, and the passage's next steps, in 3:59 to 3:64, are an argument made to the people who came, and then an invitation to a word held in common.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। নবী ﷺ-এর জীবদ্দশায় যারা তাঁর সঙ্গে তর্ক করেছিল, তাবারী তাদের নাম বলেছেন। আর সেই বিতর্ক সম্পর্কে পাঠ যা বলে, আয়াতটি ঠিক ততটুকুই বলে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না। এর প্রমাণ রাখা হয়েছে শ্রোতার নিজের বিশ্বাসকে দৃঢ় করতে। আর ৩:৫৯ থেকে ৩:৬৪ আয়াতে এর পরের ধাপগুলো হলো আগত মানুষদের সামনে যুক্তি, তারপর সবার মাঝে সমান এক কথার দিকে আহ্বান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports No Reader Could Bring",
+          "bn": "পড়ে জানার উপায় ছিল না"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi's second reading has an echo inside this very surah. A few verses earlier, 3:44 closes the scene of Maryam's guardianship with the same opening word: that is from the news of the unseen which We reveal to you, and you were not with them when they cast their pens over which of them would take charge of Maryam, nor were you with them when they disputed. The account is offered as something its hearer could not have witnessed, and could not have looked up.",
+            "bn": "বাগাভীর দ্বিতীয় পাঠের প্রতিধ্বনি এই সূরার ভেতরেই আছে। কয়েক আয়াত আগে ৩:৪৪ আয়াত মারইয়ামের অভিভাবকত্বের দৃশ্যটা শেষ করে একই শব্দে: এ হলো গায়েবের খবর, যা আমি তোমার কাছে ওহি করি। মারইয়ামের দায়িত্ব কে নেবে, এ নিয়ে তারা যখন কলম ফেলছিল, তুমি তখন তাদের কাছে ছিলে না। আর তারা যখন ঝগড়া করছিল, তখনও ছিলে না। শ্রোতা নিজে যা দেখেননি, কোথাও খুঁজে পড়েও যা জানতে পারতেন না, কাহিনিটা আসছে সেভাবেই।"
+          },
+          {
+            "en": "The same pattern returns with other prophets. After Nuh's flood, 11:49: that is from the news of the unseen; neither you nor your people knew it before this. After Yusuf's brothers, 12:102: you were not with them when they agreed on their plan. And 29:48 names the fact behind them all: you did not recite any scripture before it, nor write it with your right hand, or the people of falsehood would have had grounds to doubt.",
+            "bn": "অন্য নবীদের বেলায়ও এই ধাঁচ ফিরে আসে। নূহ (আঃ)-এর প্লাবনের পর ১১:৪৯ আয়াতে: এ গায়েবের খবর, এর আগে তুমিও জানতে না, তোমার কওমও না। ইউসুফ (আঃ)-এর ভাইদের কাহিনির পর ১২:১০২ আয়াতে: তারা যখন নিজেদের ষড়যন্ত্র পাকা করছিল, তুমি তাদের কাছে ছিলে না। আর ২৯:৪৮ আয়াত সবগুলোর পেছনের সত্যটা বলে দেয়: এর আগে তুমি কোনো কিতাব পড়োনি, নিজ হাতে লেখোওনি। তেমন হলে মিথ্যাপন্থীরা সন্দেহ করার সুযোগ পেত।"
+          },
+          {
+            "en": "This is the logic al-Baghawi draws on. The argument rests on something everyone in Makkah and Madinah could check for themselves: the man reciting these detailed accounts had never been a reader of books. The seven words of 3:58 point the listener back over the story and ask a simple question about it: where could this have come from, if not from the One who says, We recite it to you?",
+            "bn": "বাগাভী যে যুক্তির দিকে ইশারা করেন, তা এটাই। যুক্তিটা দাঁড়িয়ে আছে এমন এক তথ্যের উপর, যা মক্কা-মদীনার যে কেউ নিজে যাচাই করতে পারত: এত খুঁটিনাটিসহ কাহিনি যিনি তিলাওয়াত করছেন, তিনি কখনো বই পড়া মানুষ ছিলেন না। ৩:৫৮ আয়াতের সাতটি শব্দ শ্রোতাকে কাহিনির দিকে আবার ফিরিয়ে নিয়ে সরল একটা প্রশ্ন রাখে: যিনি বলছেন 'আমি তোমাকে পড়ে শোনাই', তিনি ছাড়া এ আর কোথা থেকে আসতে পারে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reminder Perfect in Wisdom",
+          "bn": "প্রজ্ঞায় পূর্ণ এক যিকর"
+        },
+        "p": [
+          {
+            "en": "Wa-dh-dhikri al-hakim: and the wise Reminder. At-Tabari says adh-dhikr here means the Qur'an, and narrates the same from ad-Dahhak and from Ibn Abbas (RA), the second through 'Ali ibn Abi Talha. In that narration Ibn Abbas explains al-hakim as the one that has been made perfect in its wisdom. Al-Baghawi's first gloss agrees: the Qur'an, the Reminder possessing wisdom. Read this way, the verse names two things that are one: the account is among the signs, and it is part of the Qur'an.",
+            "bn": "ওয়ায-যিকরিল হাকীম: আর প্রজ্ঞাময় যিকর থেকে। তাবারী বলেন, এখানে যিকর মানে কুরআন। একই কথা তিনি বর্ণনা করেন দাহহাক থেকে, আর আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে। সেই বর্ণনায় ইবন আব্বাস (রাঃ) হাকীমের ব্যাখ্যা দেন এভাবে: যার প্রজ্ঞা পূর্ণতা পেয়েছে। বাগাভীর প্রথম ব্যাখ্যাও তাই: কুরআন, প্রজ্ঞার অধিকারী যিকর। এভাবে পড়লে আয়াতটি দুটি নামে একই জিনিসকে ডাকে। কাহিনিটা আয়াতের অংশ, আবার কুরআনেরও অংশ।"
+          },
+          {
+            "en": "At-Tabari then says what the wisdom does. Al-hakim is the one possessing wisdom that divides between truth and falsehood, and that divides between you, O Muhammad, and those who trace the Messiah to a lineage that is not his. The word is not praise in the abstract. It names a function: in the dispute about 'Isa (AS), the Reminder is the thing that separates the two sides. At-Tabari keeps to that description and adds no charge of his own, and neither does this article.",
+            "bn": "এরপর তাবারী বলেন, এই প্রজ্ঞা কী কাজ করে। হাকীম মানে এমন প্রজ্ঞার অধিকারী, যা সত্য ও মিথ্যার মাঝে ফয়সালা করে দেয়। আর ফয়সালা করে দেয় তোমার, হে মুহাম্মাদ, আর তাদের মাঝে, যারা মাসীহকে তাঁর নিজের নয় এমন বংশে যুক্ত করে। শব্দটা তাই শূন্যে ভাসা প্রশংসা নয়, একটা কাজের নাম। ঈসা (আঃ)-কে নিয়ে বিতর্কে যিকরই দুই পক্ষকে আলাদা করে দেয়। তাবারী এই বর্ণনাতেই থেমে যান, নিজের পক্ষ থেকে কোনো অভিযোগ জোড়েন না। এ প্রবন্ধও জোড়ে না।"
+          },
+          {
+            "en": "Al-Baghawi brings a further gloss from Muqatil: al-hakim means al-muhkam, the firmly made, barred from falsehood. The Qur'an says something close of itself in 41:42: falsehood cannot approach it from before it or from behind it, a revelation from One Wise and Praiseworthy. As-Sa'di gathers the senses together: the Reminder is muhkam and mutqan, firmly built and precisely made, and it sets out in detail the rulings, the lawful and the unlawful, and the reports of the earlier prophets and their miracles.",
+            "bn": "বাগাভী মুকাতিলের আরেকটি ব্যাখ্যা আনেন: হাকীম মানে মুহকাম, মজবুত করে গড়া, মিথ্যা থেকে সুরক্ষিত। কুরআন নিজের সম্পর্কে প্রায় একই কথা বলে ৪১:৪২ আয়াতে: মিথ্যা এর কাছে আসতে পারে না, সামনে দিয়েও না, পেছন দিয়েও না। এ নাযিল হয়েছে প্রজ্ঞাময়, প্রশংসিতের পক্ষ থেকে। সা'দী অর্থগুলো এক জায়গায় জড়ো করেন। তাঁর ভাষায় এই যিকর মুহকাম ও মুতকান, মজবুত আর নিখুঁত। তাতে খুঁটিয়ে বলা আছে বিধান, হালাল-হারাম, আগের নবীদের খবর আর তাঁদের মুজিযার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Qur'an or the Tablet",
+          "bn": "কুরআন, নাকি লাওহে মাহফুজ"
+        },
+        "p": [
+          {
+            "en": "Not every commentator takes adh-dhikr al-hakim to be the Qur'an. Al-Baghawi records, again under it was said and with no name, that the wise Reminder is the Preserved Tablet, al-Lawh al-Mahfuz. He attaches an unsourced description of the Tablet to that report, and this article does not take it further. The Qur'an itself joins the two ideas in 85:21 and 85:22: a glorious Qur'an, in a Preserved Tablet.",
+            "bn": "যিকরে হাকীম মানেই কুরআন, সব তাফসীরকার এমন বলেন না। বাগাভী আবারও 'বলা হয়েছে' কথাটি দিয়ে, কোনো নাম ছাড়া, উল্লেখ করেন যে প্রজ্ঞাময় যিকর হলো লাওহে মাহফুজ, সংরক্ষিত ফলক। ওই বর্ণনার সঙ্গে তিনি ফলকের এক বিবরণও জুড়ে দেন, যার কোনো সূত্র তিনি দেননি। এ প্রবন্ধ সেটা নিয়ে আর এগোয় না। কুরআন নিজেই ৮৫:২১ ও ৮৫:২২ আয়াতে দুটি ভাবনাকে মিলিয়েছে: বরং এ মহিমান্বিত কুরআন, সংরক্ষিত ফলকে।"
+          },
+          {
+            "en": "Ibn Kathir mentions the Tablet too, but in a different role. He does not say the Reminder is the Tablet. He says the account of 'Isa (AS) is what Allah revealed to the Prophet ﷺ and sent down to him from the Preserved Tablet. For him the Tablet is the source of the descent, not the meaning of the word. So there are two readings of the phrase: the Qur'an, held by at-Tabari with ad-Dahhak and Ibn Abbas (RA), and the Tablet, reported by al-Baghawi without a name. This article leaves them side by side.",
+            "bn": "ইবন কাসীরও লাওহে মাহফুজের কথা বলেন, তবে অন্য ভূমিকায়। তিনি বলেন না যে যিকরই সেই ফলক। তিনি বলেন, ঈসা (আঃ)-এর কাহিনি আল্লাহ নবী ﷺ-এর কাছে ওহি করেছেন এবং লাওহে মাহফুজ থেকে তাঁর উপর নাযিল করেছেন। তাঁর কাছে ফলক হলো নাযিলের উৎস, শব্দটার অর্থ নয়। তাহলে বাক্যাংশটির দুটি পাঠ দাঁড়াল। একটি হলো কুরআন, যা তাবারী বলেন দাহহাক ও ইবন আব্বাস (রাঃ)-এর সঙ্গে। অন্যটি লাওহে মাহফুজ, যা বাগাভী উল্লেখ করেন কোনো নাম ছাড়া। এ প্রবন্ধ দুটোকে পাশাপাশিই রেখে দেয়।"
+          },
+          {
+            "en": "A third voice speaks less of what the Reminder is than of what it does. At-Tabari narrates from Ibn Ishaq that Muhammad ibn Ja'far ibn az-Zubayr explained the verse this way: the decisive, separating truth, with no falsehood mixed into it, of the report about 'Isa and of what they differed over in his affair, so accept no report other than it. Here the wise Reminder is a ruling on rival accounts. Where the stories about 'Isa (AS) diverge, the recited account settles the matter.",
+            "bn": "তৃতীয় এক কণ্ঠ যিকর কী, তার চেয়ে বেশি বলে যিকর কী করে, সেই কথা। তাবারী ইবন ইসহাকের সূত্রে মুহাম্মাদ ইবন জা'ফর ইবন যুবাইরের ব্যাখ্যা বর্ণনা করেন: এ হলো চূড়ান্ত, ফয়সালাকারী সত্য, যাতে মিথ্যার কোনো মিশ্রণ নেই। তা ঈসার খবর নিয়ে, আর তাঁর ব্যাপারে তারা যা নিয়ে মতভেদ করেছে তা নিয়ে। কাজেই এ ছাড়া আর কোনো খবর গ্রহণ কোরো না। এখানে প্রজ্ঞাময় যিকর পরস্পরবিরোধী ভাষ্যের উপর এক রায়। ঈসা (আঃ)-কে নিয়ে কাহিনিগুলো যেখানে আলাদা হয়ে যায়, সেখানে তিলাওয়াত করা ভাষ্যটাই মীমাংসা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Favour That Steadies Hearts",
+          "bn": "যে অনুগ্রহ হৃদয় স্থির করে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse first as a gift. This, he says, is a great favour upon His Messenger Muhammad ﷺ and upon his Ummah, that He sent down to them this wise Reminder. The Qur'an relates to us everything of benefit among reports and rulings, and from them come three things: knowledge, a lesson, and a heart made firm. That, he says, is among the greatest mercies of the Lord of the servants.",
+            "bn": "সা'দী আয়াতটিকে প্রথমে পড়েন উপহার হিসেবে। তিনি বলেন, এ তাঁর রাসূল মুহাম্মাদ ﷺ আর তাঁর উম্মতের উপর এক বিরাট অনুগ্রহ যে, তিনি তাদের প্রতি এই প্রজ্ঞাময় যিকর নাযিল করেছেন। যত খবর আর বিধান আমাদের উপকারে আসে, এই কুরআন তার সবই আমাদের শোনায়। আর তা থেকে আসে তিনটি জিনিস: ইলম, শিক্ষা, আর দৃঢ় হৃদয়। তাঁর ভাষায় এটা বান্দাদের রবের সবচেয়ে বড় রহমতগুলোর একটি।"
+          },
+          {
+            "en": "His third item, tathbit al-fu'ad, a heart made firm, is the Qur'an's own word for what its stories do. In 11:120: every report of the messengers that We relate to you is that by which We make your heart firm. In 12:3: We relate to you the best of stories in what We have revealed to you of this Qur'an. The stories are recited for their first hearer, and for everyone who hears them after him.",
+            "bn": "তাঁর তিন নম্বর কথা, তাসবীতুল ফুআদ বা হৃদয়ের দৃঢ়তা, কুরআনের কাহিনিগুলো কী করে, তা বোঝাতে কুরআন নিজেও এই শব্দ ব্যবহার করে। ১১:১২০ আয়াতে: রাসূলদের যত খবর আমি তোমাকে শোনাই, তা দিয়ে আমি তোমার হৃদয়কে দৃঢ় করি। ১২:৩ আয়াতে: এই কুরআন তোমার কাছে ওহি করার মাধ্যমে আমি তোমাকে সবচেয়ে সুন্দর কাহিনি শোনাই। প্রথম যিনি শুনেছেন, কাহিনিগুলো তাঁর জন্য, তাঁর পরে যারা শোনে তাদের জন্যও।"
+          },
+          {
+            "en": "None of the commentaries read for this verse attaches a hadith to it, so this article cites none. The occasion at-Tabari gives is the dispute with the Najran delegation and the Jews, which the shipped article on 3:59 to 3:61 covers. The question of punishment in this world raised by 3:56, and the reward of 3:57, belong to those verses. And the disciples' prayer in 3:53, Our Lord, we have believed in what You sent down, is the response this verse invites.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই এ প্রবন্ধও কোনো হাদীস আনছে না। তাবারী যে প্রেক্ষাপট বলেন, তা নাজরানের প্রতিনিধিদল আর ইহুদিদের সঙ্গে বিতর্ক, যার আলোচনা ৩:৫৯ থেকে ৩:৬১ আয়াতের প্রবন্ধে আছে। দুনিয়াতেই শাস্তির যে প্রশ্ন ৩:৫৬ আয়াত তোলে, আর ৩:৫৭ আয়াতের প্রতিদান, সেগুলো ওই আয়াতগুলোর আলোচনা। আর ৩:৫৩ আয়াতে হাওয়ারিগণের দুআ, হে আমাদের রব, তুমি যা নাযিল করেছ তাতে আমরা ঈমান এনেছি, এ আয়াতের ডাকে সেটাই যথার্থ সাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Letting the Recited Account Decide",
+          "bn": "তিলাওয়াতের ভাষ্যই মানদণ্ড"
+        },
+        "p": [
+          {
+            "en": "For a reader today the verse asks for a habit. Stories of the prophets reach us from many directions: sermons, books, films, things half remembered from childhood. Ibn az-Zubayr's words, accept no report other than it, put them in order. What the Qur'an recites about 'Isa (AS) and his family is the measure, and whatever contradicts it gives way, however often it has been repeated.",
+            "bn": "আজকের পাঠকের কাছে আয়াতটি একটা অভ্যাস চায়। নবীদের কাহিনি নানা দিক থেকে আমাদের কাছে আসে: বয়ান, বই, সিনেমা, ছোটবেলায় শোনা আধভোলা গল্প। ইবন যুবাইরের কথা, এ ছাড়া আর কোনো খবর গ্রহণ কোরো না, এগুলোকে জায়গামতো বসিয়ে দেয়। ঈসা (আঃ) আর তাঁর পরিবার সম্পর্কে কুরআন যা তিলাওয়াত করে শোনায়, সেটাই মাপকাঠি। এর বিপরীত যা কিছু, তা যত বারই বলা হোক, সরে দাঁড়াবে।"
+          },
+          {
+            "en": "The other readings add the manner of listening. At-Tabari heard lessons and proofs in the ayat; as-Sa'di heard knowledge, a lesson and a steadied heart. When I next reach the end of a story in the Qur'an, I can stop where 3:58 stops, and ask what it has left with me: something learned, something proved, or a heart a little firmer than before.",
+            "bn": "বাকি পাঠগুলো শেখায় কীভাবে শুনতে হয়। তাবারী আয়াতের মধ্যে শুনেছেন শিক্ষা আর প্রমাণ। সা'দী শুনেছেন ইলম, শিক্ষা আর স্থির হৃদয়ের কথা। এরপর কুরআনের কোনো কাহিনির শেষে পৌঁছালে আমি ৩:৫৮ আয়াতের মতো সেখানে একটু থামতে পারি। নিজেকে জিজ্ঞেস করতে পারি, কাহিনিটা আমার ভেতরে কী রেখে গেল: নতুন কিছু জানা, কোনো প্রমাণ, নাকি আগের চেয়ে একটু বেশি দৃঢ় এক হৃদয়।"
+          }
+        ]
+      }
+    ]
+  },
   "3:59-61": {
     "sections": [
       {
