@@ -40407,6 +40407,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What a person carries inside will rest on the face that Day; turn back to Allah now, while the dust can still be washed away.",
     "lessonBn": "ভেতরে যা বয়ে বেড়ানো হয়, সেদিন তা মুখের উপর জমে থাকবে। তাই ধুলো ধুয়ে ফেলার সময় থাকতেই এখন আল্লাহর দিকে ফিরে আসুন।"
+  },
+  "81:3": {
+    "reflectionEn": "The surah opens with the sky giving way: the sun is folded, the stars fall. Then it turns to the earth, and to the thing on it that seems least able to move. The mountains are set travelling. The verb does not name who moves them, and it does not need to. In three words, what people have always used to mark the fixed edge of the world is shown leaving its place. And the sentence is not finished. It hangs, waiting for the answer the surah gives later: on that Day each soul will know what it has brought. If the mountains will not stay, what am I treating as permanent, and what am I actually bringing with me?",
+    "reflectionBn": "সূরাটি শুরু হয় আকাশ ভেঙে পড়ার ছবি দিয়ে। সূর্য গুটিয়ে যায়, তারাগুলো খসে পড়ে। তারপর দৃষ্টি নামে জমিনে, আর জমিনের সেই জিনিসটার দিকে যাকে নড়ানো সবচেয়ে অসম্ভব মনে হয়। পাহাড়গুলোকে চালিয়ে দেওয়া হয়। কে চালান, ক্রিয়াটি তা বলে না, বলার দরকারও পড়ে না। মানুষ চিরকাল যে জিনিস দিয়ে দুনিয়ার অটল সীমানা চিনেছে, মাত্র তিনটি শব্দে সেটাই জায়গা ছেড়ে চলে যায়। বাক্যটা এখানে শেষও হয় না। জবাবের অপেক্ষায় ঝুলে থাকে, যে জবাব সূরা দেবে আরও পরে: সেদিন প্রত্যেক প্রাণ জানবে সে কী নিয়ে এসেছে। পাহাড়ই যদি টিকে না থাকে, তবে আমি কোন জিনিসকে চিরস্থায়ী ধরে বসে আছি? আর সত্যি সত্যি আমার সঙ্গে আমি কী নিয়ে যাচ্ছি?",
+    "pointsEn": [
+      "What in my life do I treat as a mountain, so settled that I never picture it moving?",
+      "Which of my plans quietly assume that this world will hold still?",
+      "When I read about the end of the world, do I watch it like a spectacle, or ask what it asks of me?",
+      "When something I leaned on shifts, do I turn to the One who moves mountains, or only mourn what moved?",
+      "What am I bringing toward the Day when every soul will know what it has brought?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে কোন জিনিসকে আমি পাহাড়ের মতো ধরে নিয়েছি, এতটাই স্থির যে তার নড়ে যাওয়ার কথা কখনো ভাবিই না?",
+      "আমার কোন কোন পরিকল্পনা চুপচাপ ধরে নিয়েছে যে দুনিয়াটা এভাবেই থেমে থাকবে?",
+      "দুনিয়ার শেষ নিয়ে পড়ার সময় আমি কি তা তামাশার মতো দেখি, নাকি জানতে চাই এ আয়াত আমার কাছে কী চায়?",
+      "যার উপর ভর দিয়েছিলাম তা সরে গেলে আমি কি পাহাড় যিনি সরান তাঁর দিকে ফিরি, নাকি শুধু হারানো জিনিসের শোক করি?",
+      "যেদিন প্রত্যেক প্রাণ জানবে সে কী নিয়ে এসেছে, সেদিনের দিকে আমি কী নিয়ে এগোচ্ছি?"
+    ],
+    "lessonEn": "Hold nothing in this world as if it could never move, not even what seems as firm as a mountain, and put your effort into what you will bring to that Day.",
+    "lessonBn": "দুনিয়ার কোনো কিছুকেই অনড় ভাববেন না, পাহাড়ের মতো মজবুত মনে হলেও না। বরং সেদিনের জন্য কী নিয়ে যাবেন, সেখানেই আপনার মেহনত দিন।"
   }
 };
 

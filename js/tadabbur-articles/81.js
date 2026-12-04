@@ -151,6 +151,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "81:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Third When in the Run",
+          "bn": "সারির তৃতীয় 'যখন'"
+        },
+        "p": [
+          {
+            "en": "Wa idha al-jibalu suyyirat: and when the mountains are set moving. The verse is three Arabic words: wa idha, and when; al-jibalu, the mountains; and the verb suyyirat. It is the third in a run of clauses that each open with idha, from the sun in 81:1 to Paradise brought near in 81:13. None of them completes the sentence. The answer comes only at 81:14, and Ibn Kathir calls that verse the conclusive response to the statements before it: every soul will know what it has brought.",
+            "bn": "ওয়া ইযাল জিবালু সুয়্যিরাত: আর যখন পাহাড়গুলোকে চালিয়ে দেওয়া হবে। আয়াতটি আরবিতে তিনটি শব্দের। ওয়া ইযা, আর যখন; আল-জিবালু, পাহাড়গুলো; আর ক্রিয়া সুয়্যিরাত। ৮১:১ আয়াতের সূর্য থেকে ৮১:১৩ আয়াতে কাছে আনা জান্নাত পর্যন্ত একের পর এক বাক্যাংশ শুরু হয় ইযা দিয়ে, আর এটি তার তৃতীয়টি। এর কোনোটিই বাক্যটা পূর্ণ করে না। জবাব আসে কেবল ৮১:১৪ আয়াতে। ইবন কাসীর সেটিকে আগের সব কথার চূড়ান্ত জবাব বলেছেন: প্রত্যেক প্রাণ জানবে সে কী নিয়ে এসেছে।"
+          },
+          {
+            "en": "Al-Muyassar reads the run as one sentence. Its paraphrase lists the sun wrapped and its light gone, the stars scattered, the mountains moved from the face of the earth and turned to scattered dust, and the rest in turn, and then closes: when that happens, every soul will be certain of, and will find, what it sent ahead of good or evil. The order is worth noticing. Two clauses about the sky come first. This is the first clause about the earth, and it begins with the part of the earth that seems least able to move.",
+            "bn": "মুয়াসসার পুরো সারিটাকে একটিমাত্র বাক্য হিসেবে পড়ে। তার ব্যাখ্যায় একে একে আসে: সূর্য গুটিয়ে আলো হারায়, তারাগুলো ছড়িয়ে পড়ে, পাহাড়গুলো জমিনের বুক থেকে সরে গিয়ে বিক্ষিপ্ত ধুলায় পরিণত হয়, তারপর বাকিগুলো। শেষে সে বলে, যখন এসব ঘটবে, প্রত্যেক প্রাণ নিশ্চিতভাবে জানবে এবং সামনে পাবে ভালো-মন্দ যা সে আগে পাঠিয়েছে। ক্রমটা খেয়াল করার মতো। প্রথম দুটি বাক্যাংশ আকাশের। জমিন নিয়ে প্রথম কথা এটিই, আর তা শুরু হয় জমিনের সেই অংশ দিয়ে যাকে নড়ানো সবচেয়ে অসম্ভব মনে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made to Travel, Mover Unnamed",
+          "bn": "চালানো হলো, চালকের নাম নেই"
+        },
+        "p": [
+          {
+            "en": "The verb suyyirat comes from the root s-y-r, which carries the sense of travelling. It is in the second verbal form, which here makes the action causative, and it is passive: the mountains are made to travel. The sentence names the mountains and says what happens to them, but it does not say who does it. Most of the clauses around it share that pattern. The sun is wrapped, the seas are set ablaze, the buried girl is asked, each with no agent named in the verb.",
+            "bn": "সুয়্যিরাত ক্রিয়ার ধাতু স-য়-র, যার মূল ভাব চলা বা ভ্রমণ করা। ক্রিয়াটি দ্বিতীয় রূপের, যা এখানে কাজটিকে অন্যকে দিয়ে করানোর অর্থ দেয়। আবার এটি কর্মবাচ্যে: পাহাড়গুলোকে চালানো হবে। বাক্যে পাহাড়ের নাম আছে, তাদের কী হবে তাও আছে। কিন্তু কে করবেন, সে কথা নেই। আশপাশের বেশিরভাগ বাক্যাংশও এমন। সূর্যকে গুটিয়ে নেওয়া হবে, সমুদ্রকে জ্বালিয়ে দেওয়া হবে, জীবন্ত পুঁতে ফেলা মেয়েকে জিজ্ঞেস করা হবে। কোথাও ক্রিয়ার ভেতরে কর্তার নাম আসে না।"
+          },
+          {
+            "en": "At-Tabari supplies the agent in his first words: and when the mountains, Allah sets them moving, and they become a mirage and scattered dust. Al-Qurtubi says the verse is like 18:47: wa yawma nusayyiru al-jibala, and the Day We set the mountains moving. There the same verb, in the same form, is active and spoken by Allah in the first person. The 52:10 article follows al-Qurtubi's longer note on 18:47 and its readings, so it is enough here to see the two verses side by side: one hides the mover, the other speaks as Him.",
+            "bn": "তাবারী তাঁর প্রথম কথাতেই কর্তাকে সামনে আনেন: আর যখন পাহাড়গুলো, আল্লাহ সেগুলোকে চালিয়ে দেবেন, ফলে সেগুলো হবে মরীচিকা আর বিক্ষিপ্ত ধুলা। কুরতুবী বলেন, আয়াতটি ১৮:৪৭ আয়াতের মতো: ওয়া ইয়াওমা নুসায়্যিরুল জিবাল, আর যেদিন আমি পাহাড়গুলোকে চালিয়ে দেব। সেখানে একই ধাতুর একই রূপের ক্রিয়া, তবে কর্তা সরাসরি উপস্থিত, আর বক্তা আল্লাহ নিজে: আমি চালিয়ে দেব। ১৮:৪৭ আয়াতে কুরতুবীর দীর্ঘ আলোচনা ও কিরাআতের কথা ৫২:১০ আয়াতের প্রবন্ধে এসেছে। এখানে দুই আয়াত পাশাপাশি রাখাই যথেষ্ট। একটিতে চালক আড়ালে, অন্যটিতে চালক নিজেই কথা বলছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gone, Uprooted, Blown Away",
+          "bn": "চলে গেল, উপড়ে গেল, উড়ে গেল"
+        },
+        "p": [
+          {
+            "en": "The glosses are short, and they agree more than they differ. Ibn Kathir's Arabic says the mountains pass from their places and are blasted away, so that the earth is left qa'an safsafa, a level, bare plain. The English abridgement of his tafsir gives the same idea: they will not remain in their places, they will be destroyed, and the earth will be left as a flat, level plain. Al-Baghawi has them uprooted from the face of the earth, and then they become haba' manthur, scattered dust.",
+            "bn": "ব্যাখ্যাগুলো ছোট, আর তাদের মধ্যে অমিলের চেয়ে মিলই বেশি। ইবন কাসীরের আরবি তাফসীর বলে, পাহাড়গুলো নিজ নিজ জায়গা থেকে সরে যাবে, তাদের উড়িয়ে দেওয়া হবে, আর জমিন পড়ে থাকবে কা'আন সাফসাফা হয়ে, অর্থাৎ খোলা সমতল ময়দান। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও একই কথা: সেগুলো নিজের জায়গায় থাকবে না, ধ্বংস হয়ে যাবে, আর জমিন থাকবে সমান, সমতল প্রান্তর হয়ে। বাগাভীর ভাষায়, পাহাড়গুলোকে জমিনের বুক থেকে উপড়ে ফেলা হবে, তারপর সেগুলো হবে হাবাআন মানসূরা, ছড়ানো ধুলা।"
+          },
+          {
+            "en": "Al-Muyassar is close to al-Baghawi: the mountains are moved from the face of the earth and become haba' munbath, dust scattered abroad. At-Tabari, after his own paraphrase, says the people of interpretation said something similar, and gives one report for it. Through his chain from Isra'il, from Abu Yahya, Mujahid said of wa idha al-jibalu suyyirat a single word: dhahabat, they went. It is the shortest gloss of all, and it keeps only the result. The mountains were there, and now they are gone.",
+            "bn": "মুয়াসসারের কথা বাগাভীর কাছাকাছি: পাহাড়গুলো জমিনের বুক থেকে সরিয়ে নেওয়া হবে, আর সেগুলো হবে হাবাআন মুম্বাসসা, চারদিকে উড়ে যাওয়া ধুলা। তাবারী নিজের ব্যাখ্যার পর বলেন, তাফসীরবিদরাও এ রকমই বলেছেন, আর প্রমাণ হিসেবে একটি বর্ণনা আনেন। ইসরাঈল থেকে, আবূ ইয়াহইয়া থেকে, তাঁর সনদে মুজাহিদ ওয়া ইযাল জিবালু সুয়্যিরাত সম্পর্কে মাত্র একটি শব্দ বলেছেন: যাহাবাত, চলে গেল। সব ব্যাখ্যার মধ্যে এটিই সবচেয়ে ছোট, আর এতে কেবল পরিণতিটুকু থাকে। পাহাড় ছিল, এখন আর নেই।"
+          },
+          {
+            "en": "Read side by side, these say much the same thing with different weight. Ibn Kathir stresses the place left behind, al-Baghawi the uprooting, Mujahid the going, and at-Tabari and al-Muyassar what the mountains become. None of them argues with another, and none rules another out. The one place where the files offer two distinct ways of taking the verb is in al-Qurtubi: whether suyyirat means moved through space, or means a change in what the mountains are made of.",
+            "bn": "পাশাপাশি পড়লে দেখা যায়, সবাই প্রায় একই কথা বলছেন, শুধু জোর পড়েছে ভিন্ন জায়গায়। ইবন কাসীরের জোর খালি পড়ে থাকা জায়গার উপর, বাগাভীর উপড়ে ফেলার উপর, মুজাহিদের চলে যাওয়ার উপর, আর তাবারী ও মুয়াসসারের জোর পাহাড়গুলো কী হয়ে যায় তার উপর। কেউ কারও সঙ্গে তর্ক করেন না, কেউ কাউকে বাতিলও করেন না। ক্রিয়াটি বোঝার দুটি আলাদা পথ এসব উৎসে পাওয়া যায় কেবল কুরতুবীর কাছে। সুয়্যিরাত মানে কি জায়গা বদলে চলে যাওয়া, নাকি পাহাড় যে উপাদানে গড়া, তারই বদলে যাওয়া?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Through Air, or Out of Stone",
+          "bn": "শূন্যে ভেসে, নাকি পাথর বদলে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's first reading is the plain one: suyyirat means the mountains are torn up from the earth and moved through the air, as in 18:47. Then, under the words it is said, he gives a second: their moving is their change from the state of stone. They become kathib mahil, which he explains as flowing sand; they become like 'ihn, wool; they become haba' manthur, scattered dust; and they become sarab, a mirage, like the mirage that is nothing at all.",
+            "bn": "কুরতুবীর প্রথম ব্যাখ্যা সরল: সুয়্যিরাত মানে পাহাড়গুলোকে জমিন থেকে উপড়ে শূন্যে চালিয়ে দেওয়া হবে, যেমন ১৮:৪৭ আয়াতে আছে। তারপর 'বলা হয়' কথাটি জুড়ে তিনি দ্বিতীয় একটি ব্যাখ্যা আনেন। পাহাড়ের চলা মানে পাথরের অবস্থা থেকে তার বদলে যাওয়া। সেগুলো হবে কাসীবান মাহীলা, যার ব্যাখ্যা তিনি দেন বয়ে চলা বালু। হবে ইহনের মতো, মানে পশমের মতো। হবে হাবাআন মানসূরা, ছড়ানো ধুলা। আর হবে সারাব, মরীচিকা, সেই মরীচিকার মতো যা আসলে কিছুই নয়।"
+          },
+          {
+            "en": "As-Sa'di's note is built on the stages. The mountains become kathib mahil, then like al-'ihn al-manfush, carded wool, which is the wording of 101:5; then they change and become haba' munbath; and they are moved from their places. In his sentence the change of substance and the removal sit together, with the removal named last. So the two readings that al-Qurtubi sets apart, the journey and the transformation, are joined in as-Sa'di's single line rather than set against each other.",
+            "bn": "সা'দীর ব্যাখ্যা দাঁড়িয়ে আছে ধাপগুলোর উপর। পাহাড় প্রথমে হবে কাসীবান মাহীলা, তারপর আল-ইহনিল মানফূশের মতো, ধুনা পশমের মতো, যা ১০১:৫ আয়াতের শব্দ। তারপর আরও বদলে হবে হাবাআন মুম্বাসসা, আর নিজ নিজ জায়গা থেকে সরিয়ে দেওয়া হবে। তাঁর বাক্যে উপাদানের বদল আর স্থানচ্যুতি একসঙ্গেই আছে, স্থানচ্যুতির কথা এসেছে সবার শেষে। কুরতুবী যে দুটি ব্যাখ্যা আলাদা করে রেখেছেন, চলে যাওয়া আর রূপ বদলানো, সা'দীর এক লাইনে সেগুলো পরস্পরের বিরোধী নয়, বরং মিলে গেছে।"
+          },
+          {
+            "en": "Neither commentator presents this as a quarrel, and the verse does not force a choice. A mountain torn loose and carried, and a mountain that crumbles to sand and then to dust, are both mountains that do not stay. The stages are treated at length in the articles on 73:14 and 101:5, where kathib mahil and the carded wool have verses of their own. This one only marks where 81:3 meets them: in a verb that al-Qurtubi lets carry both pictures.",
+            "bn": "দুজনের কেউই একে বিবাদ হিসেবে দেখান না, আর আয়াতও কোনো একটিকে বেছে নিতে বাধ্য করে না। উপড়ে নিয়ে উড়িয়ে নেওয়া পাহাড়, আর ভেঙে বালু হয়ে তারপর ধুলা হয়ে যাওয়া পাহাড়, দুটোই এমন পাহাড় যা টিকে থাকে না। ধাপগুলোর বিস্তারিত আলোচনা আছে ৭৩:১৪ ও ১০১:৫ আয়াতের প্রবন্ধে, যেখানে কাসীবান মাহীলা আর ধুনা পশম নিজ নিজ আয়াতে এসেছে। এখানে শুধু দেখানো হলো, ৮১:৩ সেগুলোর সঙ্গে কোথায় মেলে: এমন এক ক্রিয়ায়, যাকে কুরতুবী দুটি ছবিই বহন করতে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glossed by Other Verses",
+          "bn": "অন্য আয়াত দিয়ে ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Much of what the commentators say about 81:3 is borrowed from the Qur'an itself. The verb suyyirat appears again in 78:20, and there it is completed: wa suyyirati al-jibalu fa-kanat saraba, and the mountains are set moving and become a mirage. At-Tabari's gloss on our verse uses those very words, fa-kanat saraban, and then adds haba'an munbaththa, the phrase of 56:6, where the crumbled mountains become dust scattered abroad. His explanation is, in effect, two other verses joined to ours.",
+            "bn": "৮১:৩ নিয়ে তাফসীরকারেরা যা বলেন, তার বড় অংশই কুরআন থেকে নেওয়া। সুয়্যিরাত ক্রিয়াটি আবার এসেছে ৭৮:২০ আয়াতে, আর সেখানে বাক্যটা পূর্ণ: ওয়া সুয়্যিরাতিল জিবালু ফাকানাত সারাবা, আর পাহাড়গুলোকে চালানো হবে, ফলে তা মরীচিকা হয়ে যাবে। আমাদের আয়াতের ব্যাখ্যায় তাবারী হুবহু সেই শব্দই ব্যবহার করেন, ফাকানাত সারাবান। তারপর যোগ করেন হাবাআন মুম্বাসসা, যা ৫৬:৬ আয়াতের শব্দ, যেখানে চূর্ণ পাহাড় ছড়ানো ধুলায় পরিণত হয়। তাঁর ব্যাখ্যা আসলে আরও দুটি আয়াতকে এ আয়াতের সঙ্গে জুড়ে দেওয়া।"
+          },
+          {
+            "en": "Ibn Kathir's phrase qa'an safsafa is the wording of 20:106, where the earth is left a level plain. Al-Qurtubi uses it too, and goes on with the next verse, 20:107: you will see in it no crookedness and no rise. There is also a small difference of wording between the glosses. Al-Baghawi and al-Qurtubi say haba' manthur; at-Tabari, as-Sa'di and al-Muyassar say haba' munbath, as 56:6 does. Both describe dust scattered apart, and nothing in the files makes the difference a point of dispute.",
+            "bn": "ইবন কাসীরের কা'আন সাফসাফা কথাটি ২০:১০৬ আয়াতের শব্দ, যেখানে জমিনকে সমতল ময়দান করে রেখে দেওয়ার কথা আছে। কুরতুবীও কথাটি ব্যবহার করেন, আর তার পরের আয়াত ২০:১০৭-ও টেনে আনেন: তাতে তুমি কোনো বাঁক বা উঁচু-নিচু দেখবে না। ব্যাখ্যাগুলোর মধ্যে শব্দের ছোট একটা পার্থক্যও আছে। বাগাভী ও কুরতুবী বলেন হাবাআন মানসূরা। তাবারী, সা'দী ও মুয়াসসার বলেন হাবাআন মুম্বাসসা, ৫৬:৬ আয়াতের মতো। দুটোই ছড়িয়ে পড়া ধুলার বর্ণনা। উৎসগুলোর কোথাও এ পার্থক্যকে মতভেদ বানানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pegs, Then a Mirage",
+          "bn": "কীলক থেকে মরীচিকা"
+        },
+        "p": [
+          {
+            "en": "One observation belongs to the reader rather than to the commentators. In surah 78, which gives the completion of our verb, the mountains appear twice. At 78:7 they are awtad, pegs, named among the things Allah has made for people. At 78:20 they are set moving and become a mirage. What is offered first as a sign of firmness is later shown dissolving. Al-Qurtubi's description of where that ends is short: like the mirage that is nothing.",
+            "bn": "একটা বিষয় তাফসীরকারদের নয়, পাঠকের নিজের চোখে পড়ার মতো। যে সূরায় আমাদের ক্রিয়াটির পূর্ণ বাক্য আছে, সেই ৭৮ নম্বর সূরায় পাহাড় এসেছে দুবার। ৭৮:৭ আয়াতে সেগুলো আওতাদ, কীলক, আল্লাহ মানুষের জন্য যা যা বানিয়েছেন তার তালিকায়। আর ৭৮:২০ আয়াতে সেগুলোকে চালিয়ে দেওয়া হয়, তারা মরীচিকা হয়ে যায়। যা প্রথমে আসে দৃঢ়তার নিদর্শন হয়ে, পরে তাকেই দেখা যায় মিলিয়ে যেতে। এর শেষটা কুরতুবী বলেছেন ছোট্ট কথায়: সেই মরীচিকার মতো, যা কিছুই নয়।"
+          },
+          {
+            "en": "That is not a lesson in geology, and the verse makes no claim of that kind. It is a lesson about trust. If what the Qur'an itself calls pegs can travel and thin to a mirage, then nothing a person builds on the earth is more lasting than the earth's own mountains. Wealth, standing, and the plans that assume tomorrow will look like today are all smaller than any mountain. The verse does not tell a believer to stop building. It warns against mistaking what is built for what lasts.",
+            "bn": "এটা ভূতত্ত্বের পাঠ নয়, আয়াতও এমন কোনো দাবি করে না। এটা ভরসার পাঠ। কুরআন নিজে যাকে কীলক বলেছে, তা-ই যদি চলে যেতে পারে, পাতলা হয়ে মরীচিকা হয়ে যেতে পারে, তবে মানুষ জমিনের উপর যা কিছু গড়ে, কোনোটাই জমিনের পাহাড়ের চেয়ে বেশি টেকসই নয়। ধনসম্পদ, মানসম্মান, আর যেসব পরিকল্পনা ধরে নেয় কালকের দিনটা আজকের মতোই হবে, সবই যেকোনো পাহাড়ের চেয়ে ছোট। আয়াত মুমিনকে গড়া থামাতে বলে না। সতর্ক করে, যা গড়া হয়েছে তাকে যেন চিরস্থায়ী ভেবে না বসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Files Leave Unsaid",
+          "bn": "উৎসগুলো যা বলে না"
+        },
+        "p": [
+          {
+            "en": "No commentator in these files attaches a sound hadith to 81:3 itself. Ibn Kathir opens the surah with a report relayed from Ahmad and at-Tirmidhi on reading this surah, and the article on 81:1 discusses it, so it is not repeated here. Al-Bukhari's report about the sun and the moon also belongs with 81:1. For the mountains in particular, the files give glosses and parallel verses, and no words of the Prophet ﷺ. That is an honest limit, and the article keeps to it.",
+            "bn": "এসব উৎসে কোনো তাফসীরকার ৮১:৩ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেননি। ইবন কাসীর সূরার শুরুতে আহমাদ ও তিরমিযীর সূত্রে এ সূরা পাঠ সম্পর্কে একটি বর্ণনা আনেন। ৮১:১ আয়াতের প্রবন্ধে তার আলোচনা আছে, তাই এখানে আর তোলা হলো না। সূর্য ও চাঁদ নিয়ে বুখারীর বর্ণনাটিও ৮১:১ আয়াতের সঙ্গেই সম্পর্কিত। বিশেষ করে পাহাড় নিয়ে উৎসগুলো দেয় শুধু ব্যাখ্যা আর সমার্থক আয়াত, নবী ﷺ-এর কোনো বাণী নয়। এটা সৎভাবে মেনে নেওয়ার মতো সীমা, আর প্রবন্ধটি সেই সীমার ভেতরেই থাকছে।"
+          },
+          {
+            "en": "Ibn Kathir also relays, as Ibn Jarir recorded it, a statement of the Companion Ubayy b. Ka'b through Abu l-'Aliya, on signs that come before the Day while people are still in their markets, the mountains among them. It is a Companion's statement and not words of the Prophet ﷺ, and Ibn Kathir gives it no grading in the text here, so it is noted and nothing is built on it. The article on 81:14 discusses how it divides the surah's events, and that is not repeated here either.",
+            "bn": "ইবন কাসীর আরও আনেন, ইবন জারীরের বর্ণনা অনুযায়ী, আবুল আলিয়ার সূত্রে সাহাবী উবাই ইবন কা'ব (রাঃ)-এর একটি উক্তি। বিষয়: কিয়ামতের আগের কিছু নিদর্শন, যখন মানুষ তখনো তাদের বাজারে থাকবে, আর সেগুলোর মধ্যে পাহাড়ও আছে। এটি একজন সাহাবীর কথা, নবী ﷺ-এর বাণী নয়। ইবন কাসীর এখানে এর কোনো মান উল্লেখ করেননি। তাই কেবল উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। সূরার ঘটনাগুলোকে এটি কীভাবে ভাগ করে, তা ৮১:১৪ আয়াতের প্রবন্ধে আছে। এখানে তারও পুনরাবৃত্তি হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Landmarks Are Gone",
+          "bn": "নিশানাগুলো সরে গেলে"
+        },
+        "p": [
+          {
+            "en": "Read in its place, the verse is a clause waiting for its answer. The mountains are moved, the camels left, the seas set ablaze, and the sentence does not close until 81:14 says that every soul will know what it has brought. Placed beside that answer, the moving of the mountains does more than paint a scene. It clears the ground. When the largest landmarks are gone, nothing stands between a person and what they sent ahead of good or evil, the phrase al-Muyassar uses to close the run.",
+            "bn": "নিজের জায়গায় রেখে পড়লে আয়াতটি এমন এক বাক্যাংশ, যা জবাবের অপেক্ষায় আছে। পাহাড় সরে যায়, উটনী অবহেলায় পড়ে থাকে, সমুদ্রে আগুন জ্বলে, তবু বাক্য শেষ হয় না, যতক্ষণ না ৮১:১৪ বলে প্রত্যেক প্রাণ জানবে সে কী নিয়ে এসেছে। সেই জবাবের পাশে রাখলে পাহাড় সরে যাওয়া শুধু একটা দৃশ্য থাকে না। ময়দানটা খালি হয়ে যায়। সবচেয়ে বড় নিশানাগুলোই যখন নেই, তখন মানুষ আর তার আগে পাঠানো ভালো-মন্দের মাঝে আড়াল করার মতো কিছু থাকে না। মুয়াসসার সারিটা শেষ করেছে ঠিক এ কথা দিয়েই।"
+          },
+          {
+            "en": "There is mercy in hearing this now. The surah describes these things before they happen, while a listener can still change what they will bring. Its first verses take away the sun's light and the stars; this verse takes away the mountains; the verses after it turn to camels, beasts, seas and souls, and to the question in 81:8 and 81:9 about a buried girl. Each removes one more thing a person might have leaned on, until only the soul and what it has done are left.",
+            "bn": "এ কথা আজই শুনতে পাওয়াটা রহমত। সূরাটি এসব ঘটার আগেই বর্ণনা করছে, যখন শ্রোতা এখনো বদলাতে পারে সে কী নিয়ে যাবে। প্রথম আয়াতগুলো কেড়ে নেয় সূর্যের আলো আর তারাদের। এ আয়াত কেড়ে নেয় পাহাড়। এরপরের আয়াতগুলো যায় উটনী, বন্য পশু, সমুদ্র আর প্রাণের দিকে, আর ৮১:৮ ও ৮১:৯ আয়াতে জীবন্ত পুঁতে ফেলা মেয়েকে করা প্রশ্নের দিকে। প্রতিটি আয়াত মানুষের ভরসার আরও একটা অবলম্বন সরিয়ে দেয়। শেষে বাকি থাকে শুধু প্রাণ আর তার আমল।"
+          },
+          {
+            "en": "A practical reading follows. Notice what you treat as a mountain: the job, the house, the good name, the health that has never failed. None of them is wrong to have, and the verse does not ask anyone to despise them. It asks that they be held as things that move. Lean your weight on Allah rather than on them, since He is the One who sets the mountains travelling, and spend your effort on what you will carry into the Day when every soul will know what it has brought.",
+            "bn": "এখান থেকে একটা কাজের কথা বেরিয়ে আসে। খেয়াল করুন, কোন জিনিসকে আপনি পাহাড় ভেবে বসে আছেন: চাকরি, বাড়ি, সুনাম, কিংবা যে স্বাস্থ্য কখনো ভেঙে পড়েনি। এগুলো থাকা দোষের নয়, আয়াত এগুলোকে তুচ্ছ করতেও বলে না। শুধু চায়, এগুলোকে যেন চলে যাওয়ার মতো জিনিস হিসেবেই ধরা হয়। ভর দিন আল্লাহর উপর, এগুলোর উপর নয়, কারণ পাহাড়কে তিনিই চালিয়ে দেন। আর মেহনত দিন সেই জিনিসে, যা নিয়ে আপনি সেদিন হাজির হবেন, যেদিন প্রত্যেক প্রাণ জানবে সে কী নিয়ে এসেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "81:8": {
     "sections": [
       {
