@@ -599,6 +599,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "75:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words Answer a Cry",
+          "bn": "এক আর্তনাদের জবাবে তিন শব্দ"
+        },
+        "p": [
+          {
+            "en": "Kalla la wazar: no, there is no refuge. Three Arabic words, and they answer a cry. The sentence that 75:7 opened with the dazzled sight, and carried through the darkened moon and the joining of the sun and the moon, reaches its main clause in 75:10: man will say on that Day, ayna al-mafarr, where is the escape? This verse is the reply. It does not close the passage, because 75:12 completes it at once: to your Lord, that Day, is the place of settling. This article stays with the reply, and turns to its neighbours only where they explain it.",
+            "bn": "কাল্লা লা ওয়াযার: কখনো না, কোনো আশ্রয় নেই। আরবিতে মাত্র তিনটি শব্দ, আর এগুলো এক আর্তনাদের জবাব। ৭৫:৭ আয়াতে যে বাক্য শুরু হয়েছিল ধাঁধানো চোখ দিয়ে, তারপর আলোহীন চাঁদ আর সূর্য-চাঁদের একত্র হওয়া পেরিয়ে, তা মূল কথায় পৌঁছায় ৭৫:১০ আয়াতে: সেদিন মানুষ বলবে, আইনাল মাফার্র, পালানোর জায়গা কোথায়? এ আয়াত সেই প্রশ্নের জবাব। তবে এখানেই অংশটি শেষ নয়। ৭৫:১২ সঙ্গে সঙ্গে কথাটা পূর্ণ করে: সেদিন ঠাঁই তোমার রবেরই কাছে। এ লেখা থাকবে জবাবটুকু নিয়েই, আশপাশের আয়াতে যাবে শুধু ততটুকু, যতটুকু জবাবটা বুঝতে লাগে।"
+          },
+          {
+            "en": "The cry itself needs a word first. At-Tabari, explaining 75:10, reads al-mafarr with a fatha on the fa, as the readers of the great cities recited it, meaning the act of fleeing. It is reported, he says, that Ibn 'Abbas read it with a kasra, al-mafirr, and said that the mafirr is the place where a beast flees. At-Tabari accepts no reading but the fatha, because the authoritative readers agree on it and because what is meant in this place is flight.",
+            "bn": "আর্তনাদটা নিয়ে আগে একটু কথা দরকার। ৭৫:১০ আয়াতের ব্যাখ্যায় তাবারী আল-মাফার্র পড়েন ফা অক্ষরে যবর দিয়ে, বড় বড় নগরের কারীরা যেভাবে পড়তেন। এর অর্থ পালিয়ে যাওয়ার কাজটা। তিনি জানান, ইবন আব্বাস (রাঃ) থেকে বর্ণিত আছে যে তিনি যের দিয়ে আল-মাফির্র পড়তেন এবং বলতেন, মাফির্র হলো সেই জায়গা যেদিকে পশু পালায়। তাবারী যবর ছাড়া অন্য কোনো পাঠ মানেন না। কারণ নির্ভরযোগ্য কারীরা এ পাঠে একমত, আর এখানে বোঝানো হয়েছে পালানোটাই।"
+          },
+          {
+            "en": "His paraphrase then sets the scene for the verse in hand. Man, on the day he beholds the terrors of the Day of Resurrection, says: where is the flight from the horror of this thing that has come down? At-Tabari ends the sentence with two words of his own, wa-la firar: and there is no flight. Those two words are a fair summary of what 75:11 says, and the commentators below unfold the same answer in their own ways.",
+            "bn": "এরপর তাবারীর ব্যাখ্যামূলক বর্ণনাই আমাদের আয়াতের মঞ্চ সাজিয়ে দেয়। কিয়ামতের বিভীষিকা যেদিন মানুষ নিজের চোখে দেখবে, সেদিন সে বলবে: যে ভয়ংকর জিনিস নেমে এসেছে, তা থেকে পালাব কোথায়? বাক্যটা তাবারী শেষ করেন নিজের দুটি শব্দে, ওয়া লা ফিরার: আর পালানোর কোনো উপায় নেই। ৭৫:১১ যা বলে, এ দুই শব্দ তার ভালো সারকথা। নিচের তাফসীরকারেরা সেই একই জবাব নিজ নিজ ভঙ্গিতে খুলে বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Kalla Is This?",
+          "bn": "এই কাল্লা কার মুখের?"
+        },
+        "p": [
+          {
+            "en": "Kalla is a word of rejection, and al-Qurtubi asks who says it. His answer: kalla here means there is no escape, and it is a radd, a rebuttal, from the speech of Allah the Exalted. Then, he says, Allah explains the rebuttal with la wazar, which he glosses as no refuge from the Fire. Al-Baghawi and Ibn Kathir open their comments the same way, with the words Allah the Exalted said, before quoting the verse. On this reading the man of 75:10 is not answering himself. His question is met from above.",
+            "bn": "কাল্লা নাকচ করার শব্দ। কুরতুবী প্রশ্ন তোলেন, কথাটা বলছেন কে? তাঁর জবাব: এখানে কাল্লা মানে পালানোর কোনো পথ নেই, আর এটি রাদ্দ, অর্থাৎ খণ্ডন, যা মহান আল্লাহর বাণী। এরপর, তিনি বলেন, আল্লাহ সেই খণ্ডনের ব্যাখ্যা দিয়েছেন লা ওয়াযার দিয়ে। কুরতুবীর ভাষায় এর অর্থ, জাহান্নাম থেকে কোনো আশ্রয় নেই। বাগাভী আর ইবন কাসীরও আয়াতটি উদ্ধৃত করার আগে একই কথায় শুরু করেন: মহান আল্লাহ বলেছেন। এ পাঠ অনুযায়ী ৭৫:১০-এর মানুষটি নিজেই নিজের প্রশ্নের উত্তর দিচ্ছে না। জবাব আসছে ওপর থেকে।"
+          },
+          {
+            "en": "Al-Muyassar turns the rebuttal into words addressed to the man himself: the matter is not as you wish, O man, in seeking to flee; there is no refuge for you and no rescue. So kalla refuses something specific. The man is not asking out of curiosity. He hopes there is a way out, and it is the hope that is turned down. The answer does not tell him his fear is groundless. It tells him that the thing he is looking for, a place beyond reach, does not exist on that Day.",
+            "bn": "মুয়াসসার এই খণ্ডনকে সরাসরি মানুষটির উদ্দেশে বলা কথায় রূপ দেন: হে মানুষ, পালানোর যে আশা তুমি করছ, ব্যাপারটা তেমন নয়। তোমার জন্য কোনো আশ্রয় নেই, রেহাইয়ের পথও নেই। তাহলে কাল্লা একটা নির্দিষ্ট জিনিসকে নাকচ করছে। লোকটা কৌতূহল থেকে প্রশ্ন করছে না। সে আশা করছে বেরোনোর একটা পথ থাকবে, আর নাকচ হচ্ছে ঠিক সেই আশাটাই। জবাবটা বলে না যে তার ভয় অমূলক। বলে, সে যা খুঁজছে, নাগালের বাইরের কোনো জায়গা, সেদিন তার অস্তিত্বই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for the High Ground",
+          "bn": "উঁচু জায়গার নাম ওয়াযার"
+        },
+        "p": [
+          {
+            "en": "In the language, al-Qurtubi says, wazar is whatever a person takes refuge in, a fortress, a mountain or anything else. He supports it with two lines of poetry. The first, given without a poet's name, runs: by my life, a young man has no wazar from death, which overtakes him, nor from old age. The second is from Tarafa: Bakr knows well that we are sound in counsel, and in the alarm of battle a wazar. Al-Qurtubi explains the last word as a refuge for the frightened, and notes that the line is also transmitted with waqar in its place.",
+            "bn": "কুরতুবী বলেন, ভাষার দিক থেকে ওয়াযার হলো যার কাছে মানুষ আশ্রয় নেয়: দুর্গ, পাহাড় বা অন্য কিছু। সমর্থনে তিনি দুটি কবিতার চরণ আনেন। প্রথমটির কবির নাম নেই: আমার জীবনের কসম, মৃত্যু থেকে যুবকের কোনো ওয়াযার নেই, যে মৃত্যু তাকে ধরে ফেলে, বার্ধক্য থেকেও নেই। দ্বিতীয়টি তারাফার: বকর গোত্র ভালো করেই জানে, পরামর্শে আমরা সেরা, আর বিপদের আতঙ্কে আমরাই ওয়াযার। শেষ শব্দটির অর্থ কুরতুবী বলেন, ভীত মানুষের আশ্রয়। তিনি এ-ও জানান, চরণটি ওয়াযারের জায়গায় ওয়াকার শব্দ দিয়েও বর্ণিত হয়েছে।"
+          },
+          {
+            "en": "The two lines show the weight the word carried. In the first, the poet already knows of one pursuer that no shelter keeps out: death, and the age that leads to it. In the second, a tribe boasts that it is itself the refuge others run to when fear strikes. Ad-Dahhak, in a report at-Tabari carries, adds that in the dialect of Himyar wazar means the mountain. A fortress, a protector, a height: the single la in the verse denies every one of them at once.",
+            "bn": "চরণ দুটি দেখায়, শব্দটির ভার কতখানি। প্রথম চরণে কবি এমন এক পিছু-ধাওয়াকারীর কথা আগেই জানেন, যাকে কোনো আশ্রয় ঠেকাতে পারে না: মৃত্যু, আর মৃত্যুর দিকে নিয়ে যাওয়া বার্ধক্য। দ্বিতীয় চরণে এক গোত্র গর্ব করে বলছে, ভয় নামলে অন্যরা তাদের কাছেই ছুটে আসে, তারাই সেই আশ্রয়। তাবারীর আনা এক বর্ণনায় দাহহাক যোগ করেন, হিময়ারের ভাষায় ওয়াযার মানে পাহাড়। দুর্গ, রক্ষাকারী, উঁচু জায়গা: আয়াতের একটিমাত্র লা এর সবকটিকে একসঙ্গে নাকচ করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Mountain, the Mountain!",
+          "bn": "পাহাড়ে চলো, পাহাড়ে!"
+        },
+        "p": [
+          {
+            "en": "At-Tabari preserves a picture from al-Hasan that shows why a mountain came to mind. The Arabs used to terrorise each other, al-Hasan said. Two men would be out with their flocks and notice nothing until the horsemen were upon them, and the first to see would shout to his companion: so-and-so, al-wazar, al-wazar! The mountain, the mountain! In a second report al-Hasan says that in the days of ignorance, when they feared an enemy, they would say 'alaykum al-wazar, make for the wazar, meaning the mountain.",
+            "bn": "পাহাড়ের কথা কেন মনে আসে, তার একটা ছবি তাবারী হাসানের সূত্রে রেখে গেছেন। হাসান বলেন, আরবরা একে অপরকে আতঙ্কে রাখত। দুজন লোক হয়তো পশুর পাল নিয়ে মাঠে আছে, কিছুই টের পায়নি, হঠাৎ ঘোড়সওয়ারের দল ঘাড়ের ওপর এসে পড়ল। যে আগে দেখত, সে সঙ্গীকে চিৎকার করে ডাকত: অমুক, আল-ওয়াযার, আল-ওয়াযার! পাহাড়, পাহাড়! আরেক বর্ণনায় হাসান বলেন, জাহিলী যুগে শত্রুর ভয় পেলে তারা বলত, আলাইকুম আল-ওয়াযার, ওয়াযারের দিকে যাও। অর্থাৎ পাহাড়ের দিকে।"
+          },
+          {
+            "en": "At-Tabari also reports that Mutarrif ibn ash-Shikhkhir was heard reciting this surah, and when he reached kalla la wazar he said: it is the mountain; when people flee, they say, take to the wazar. Another narrator heard him put it in three words: kalla, la jabal, no, no mountain. Al-Hasan's own short gloss, carried by several chains, is the same: no mountain. Mujahid joins the two senses, no refuge and no mountain, and Qatada in one report says no mountain, no place of safekeeping and no deliverance.",
+            "bn": "তাবারী আরও জানান, মুতাররিফ ইবনুশ শিখখীরকে এ সূরা তিলাওয়াত করতে শোনা গেছে। কাল্লা লা ওয়াযার পর্যন্ত পৌঁছে তিনি বললেন: এ হলো পাহাড়। মানুষ যখন পালায়, তখন বলে, ওয়াযারে ওঠো। আরেক বর্ণনাকারী তাঁকে তিনটি শব্দে বলতে শুনেছেন: কাল্লা, লা জাবাল, না, কোনো পাহাড় নেই। কয়েকটি সূত্রে আসা হাসানের নিজের সংক্ষিপ্ত ব্যাখ্যাও একই: কোনো পাহাড় নেই। মুজাহিদ দুই অর্থ একসঙ্গে বলেন, কোনো আশ্রয় নেই, কোনো পাহাড় নেই। আর কাতাদার এক বর্ণনায় আছে: কোনো পাহাড় নেই, নিরাপদে রাখার জায়গা নেই, মুক্তির পথও নেই।"
+          },
+          {
+            "en": "As-Suddi draws the line from that habit to the verse. Al-Qurtubi reports him saying that in this world, when they were frightened, they would fortify themselves in the mountains, so Allah said to them: no wazar will protect you that Day from Me. Al-Baghawi has the same report in a shorter form, ending: no mountain that Day will shield them. The verse takes the oldest instinct of a hunted man, to climb out of reach, and tells him there is nowhere left to climb.",
+            "bn": "সেই অভ্যাস থেকে আয়াত পর্যন্ত রেখাটা টানেন সুদ্দী। কুরতুবী তাঁর কথা উদ্ধৃত করেন: দুনিয়ায় ভয় পেলে তারা পাহাড়ে গিয়ে আশ্রয় নিত, দুর্গের মতো। তাই আল্লাহ তাদের বললেন, সেদিন কোনো ওয়াযার তোমাদের আমার হাত থেকে রক্ষা করবে না। বাগাভীতেও একই বর্ণনা আছে, একটু ছোট আকারে, শেষ কথাটা এই: সেদিন কোনো পাহাড় তাদের রক্ষা করবে না। তাড়া খাওয়া মানুষের সবচেয়ে পুরোনো প্রবৃত্তি হলো নাগালের বাইরে উঠে যাওয়া। আয়াতটি সেই প্রবৃত্তিকেই বলে দেয়, ওঠার মতো কোনো জায়গা আর বাকি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Glosses, a Single Sense",
+          "bn": "নানা ব্যাখ্যা, অর্থ অভিন্ন"
+        },
+        "p": [
+          {
+            "en": "The early glosses can read like a list of rival opinions. They are not. At-Tabari's own wording gathers them: there is no flight there that benefits the fugitive, because his flight will not save him, and nothing to take refuge in, no fortress, no mountain and no stronghold, from the command of Allah that has arrived; and that is the wazar. He adds that the people of interpretation said much the same, and lists them. Ibn 'Abbas, through a single chain, says no safekeeping, and through another, no fortress and no refuge.",
+            "bn": "প্রথম যুগের ব্যাখ্যাগুলো পড়লে মনে হতে পারে, এ যেন পরস্পরবিরোধী মতের তালিকা। আসলে তা নয়। তাবারীর নিজের কথাতেই সব এক জায়গায় আসে: সেখানে এমন কোনো পালানো নেই যা পলাতকের কাজে আসে, কারণ পালিয়ে সে বাঁচবে না। আশ্রয় নেওয়ার মতো কিছুও নেই, না দুর্গ, না পাহাড়, না কোনো সুরক্ষিত ঘাঁটি, আল্লাহর যে ফয়সালা এসে গেছে তা থেকে। আর এটাই ওয়াযার। তিনি বলেন, তাফসীরকারেরাও প্রায় এ কথাই বলেছেন, তারপর তাঁদের নাম আনেন। এক সূত্রে ইবন আব্বাস (রাঃ) বলেন, নিরাপদে রাখার কোনো জায়গা নেই। আরেক সূত্রে বলেন, কোনো দুর্গ নেই, কোনো আশ্রয় নেই।"
+          },
+          {
+            "en": "In at-Tabari's reports Abu Qilaba, Sa'id ibn Jubayr and ad-Dahhak each say no fortress, and Qatada is reported once as no fortress and once as no mountain. Ibn Zayd puts it as no hiding place in which to hide from that matter, and no escape for him from it. Al-Qurtubi gives a shorter list: Ibn Mas'ud said no fortress, al-Hasan no mountain, Ibn 'Abbas no refuge, and Ibn Jubayr no way out and no protection. Then he concludes: the meaning in all of it is the same.",
+            "bn": "তাবারীর বর্ণনায় আবু কিলাবা, সাঈদ ইবন জুবাইর আর দাহহাক প্রত্যেকে বলেন, কোনো দুর্গ নেই। কাতাদা থেকে এক বর্ণনায় আসে কোনো দুর্গ নেই, আরেক বর্ণনায় কোনো পাহাড় নেই। ইবন যাইদের ভাষায়: সেই ব্যাপার থেকে লুকিয়ে থাকার মতো কোনো আড়াল নেই, তার রেহাইয়ের পথও নেই। কুরতুবী তালিকাটা ছোট করে দেন: ইবন মাসউদ (রাঃ) বলেছেন কোনো দুর্গ নেই, হাসান বলেছেন কোনো পাহাড় নেই, ইবন আব্বাস (রাঃ) বলেছেন কোনো আশ্রয় নেই, আর ইবন জুবাইর বলেছেন বেরোনোর পথ নেই, রক্ষাও নেই। তারপর তাঁর সিদ্ধান্ত: এসবের অর্থ একই।"
+          },
+          {
+            "en": "Ibn Kathir compresses the names into a single word. Ibn Mas'ud, Ibn 'Abbas, Sa'id ibn Jubayr and several others of the early generations, he says, explained it as no salvation. The sources do not always put the same gloss in the same mouth, but nothing here is a dispute. A fortress, a mountain, a hiding place and a rescue are the same thing seen from several sides: somewhere to be safe from what has come.",
+            "bn": "ইবন কাসীর নামগুলোকে এক শব্দে গুটিয়ে আনেন। তিনি বলেন, ইবন মাসউদ (রাঃ), ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবাইর এবং পূর্বসূরিদের আরও কয়েকজন এর ব্যাখ্যা করেছেন: কোনো নাজাত নেই। কোন ব্যাখ্যা কার মুখে, সব সূত্রে তা হুবহু মেলে না। তবু এখানে কোনো মতবিরোধ নেই। দুর্গ, পাহাড়, লুকোনোর আড়াল আর রেহাই, সবই একই জিনিস, শুধু ভিন্ন ভিন্ন দিক থেকে দেখা: যা এসে পড়েছে তা থেকে নিরাপদ থাকার কোনো জায়গা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Corner to Pass Unknown",
+          "bn": "অচেনা হয়ে থাকার কোণ নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets the verse beside 42:47: you will have no refuge that Day, and no nakir. He explains the second word as a place where you could disguise yourselves, and then glosses la wazar to match: you will have no place to hold fast in. Read together, the two verses close two doors. The first is the door of strength, a place too high or too walled to be reached. The second is the door of concealment, a place where a person might pass unrecognised and be left alone.",
+            "bn": "ইবন কাসীর আয়াতটিকে ৪২:৪৭-এর পাশে রাখেন: সেদিন তোমাদের কোনো আশ্রয় থাকবে না, কোনো নাকীরও থাকবে না। দ্বিতীয় শব্দটির ব্যাখ্যা তিনি দেন এমন জায়গা, যেখানে তোমরা ছদ্মবেশে অচেনা হয়ে থাকতে পারতে। তারপর সেই সুরে লা ওয়াযারের ব্যাখ্যা করেন: আঁকড়ে ধরে রক্ষা পাওয়ার মতো কোনো জায়গা তোমাদের থাকবে না। দুটি আয়াত পাশাপাশি পড়লে দুটি দরজা বন্ধ হয়ে যায়। প্রথমটি শক্তির দরজা, এত উঁচু বা এত সুরক্ষিত কোনো জায়গা, যার নাগাল পাওয়া যায় না। দ্বিতীয়টি আড়ালের দরজা, এমন কোনো জায়গা, যেখানে মানুষ না চেনা অবস্থায় পার পেয়ে যেতে পারে।"
+          },
+          {
+            "en": "Ibn Zayd's gloss, quoted above, falls on the second door: no place to vanish into. Concealment is the refuge people reach for most often in this life. A matter is forgotten, a deed slips out of view as the years pass, a name stops being connected with what it did. The verse says that this door, too, is shut on that Day. What follows from the shutting is left to 75:13, where man is told of what he sent ahead and what he kept back.",
+            "bn": "ইবন যাইদের যে ব্যাখ্যা আগে এসেছে, তা পড়ে এই দ্বিতীয় দরজার ওপর: হারিয়ে যাওয়ার মতো কোনো আড়াল নেই। দুনিয়ার জীবনে মানুষ সবচেয়ে বেশি যে আশ্রয় খোঁজে, তা এই আড়াল। কোনো ঘটনা লোকে ভুলে যায়, বছর গড়াতে গড়াতে কোনো কাজ চোখের আড়ালে চলে যায়, একটা নাম তার করা কাজের সঙ্গে আর জড়িয়ে থাকে না। আয়াত বলে, সেদিন এই দরজাও বন্ধ। বন্ধ হওয়ার পর কী ঘটে, তা বলা হয়েছে ৭৫:১৩ আয়াতে, যেখানে মানুষকে জানানো হবে সে কী আগে পাঠিয়েছে আর কী পেছনে রেখে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Refuge That Remains",
+          "bn": "যে আশ্রয় তখনো খোলা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's comment on the verse is a single line: no refuge for anyone apart from Allah. The phrase apart from Allah is easy to pass over, yet it turns a denial into a direction. The verse closes every other refuge; it does not say there is none at all. Al-Muyassar, explaining the verse together with the next, says it outright: to Allah alone is the destination of the creatures on the Day of Resurrection, and their settling, and He recompenses each as he deserves.",
+            "bn": "এ আয়াতে সা'দীর মন্তব্য মাত্র এক লাইনের: আল্লাহ ছাড়া কারও জন্য কোনো আশ্রয় নেই। আল্লাহ ছাড়া কথাটা সহজেই চোখ এড়িয়ে যায়, অথচ এটাই নাকচকে দিক-নির্দেশে বদলে দেয়। আয়াতটি বাকি সব আশ্রয় বন্ধ করে, কিন্তু বলে না যে আশ্রয় বলে কিছুই নেই। মুয়াসসার আয়াতটিকে পরেরটির সঙ্গে মিলিয়ে ব্যাখ্যা করেন এবং কথাটা খোলাখুলি বলেন: কিয়ামতের দিন সৃষ্টিজগতের গন্তব্য আর ঠাঁই একমাত্র আল্লাহর কাছে, আর তিনি প্রত্যেককে তার প্রাপ্য প্রতিদান দেবেন।"
+          },
+          {
+            "en": "75:12 deserves its own discussion, and only its outline belongs here. At-Tabari reads al-mustaqarr as the settling: to your Lord, O man, is the settling that Day, and He is the one who settles all His creation in their places. He records that the interpreters differed. Ibn Zayd said the people of Paradise settle in Paradise and the people of the Fire in the Fire; Qatada said it means the end, the final point. Either way, the flight that 75:10 hoped for has a destination after all, and it is not away from Allah.",
+            "bn": "৭৫:১২ আয়াতের আলাদা আলোচনা প্রাপ্য। এখানে শুধু তার রূপরেখাটুকু। তাবারী আল-মুস্তাকার্র অর্থ করেন স্থির হওয়া: হে মানুষ, সেদিন স্থির হওয়া তোমার রবেরই কাছে, তিনিই তাঁর সব সৃষ্টিকে তাদের ঠিকানায় স্থির করেন। তিনি জানান, তাফসীরকারদের মধ্যে মতভেদ আছে। ইবন যাইদ বলেছেন, জান্নাতবাসী জান্নাতে স্থির হবে আর জাহান্নামবাসী জাহান্নামে। কাতাদা বলেছেন, এর অর্থ শেষ সীমা, চূড়ান্ত গন্তব্য। যেভাবেই পড়া হোক, ৭৫:১০-এ যে পালানোর আশা ছিল, তার একটা গন্তব্য আছেই। আর সে গন্তব্য আল্লাহর কাছ থেকে দূরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Running Towards, Not Away",
+          "bn": "পালানো নয়, তাঁর দিকে ছোটা"
+        },
+        "p": [
+          {
+            "en": "Who is the man of 75:10? The surah has already introduced him: he is the man who wants to go on in sin ahead of him, in 75:5, and who asks in 75:6 when the Day of Resurrection will be. The verse describes what the text describes, a man who put the Day off and finds on it that nothing can be put off any longer. It passes no verdict on any living person or community and licenses nothing against anyone. Its business is with the reader, who is still on this side of that Day.",
+            "bn": "৭৫:১০-এর মানুষটি কে? সূরা আগেই তার পরিচয় দিয়েছে। ৭৫:৫ আয়াতে সে সামনের দিনগুলোতেও পাপ চালিয়ে যেতে চায়, আর ৭৫:৬ আয়াতে জিজ্ঞেস করে, কিয়ামতের দিন কবে? আয়াতটি শুধু তা-ই বর্ণনা করে, যা পাঠে আছে: এমন এক মানুষ, যে দিনটাকে পিছিয়ে রেখেছিল, আর সেদিন এসে দেখে কোনো কিছুই আর পেছানো যায় না। কোনো জীবিত মানুষ বা সম্প্রদায় সম্পর্কে এ আয়াত কোনো রায় দেয় না, কারও বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না। এর কাজ পাঠকের সঙ্গে, যিনি এখনো সেই দিনের এপারে আছেন।"
+          },
+          {
+            "en": "None of the commentaries consulted for this verse attaches a hadith to it or names an occasion of revelation, so it is read from its place in the passage. What it leaves is plain enough. Most people keep a wazar of some kind, a place they run to when fear comes: savings, a family name, a powerful friend, physical distance, a crowded diary that keeps hard questions at arm's length. None of these is wrong in its place.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো উপলক্ষও বলেনি। তাই আয়াতটি পড়া হয় অংশটির ভেতরে তার অবস্থান থেকে। এর শিক্ষা যথেষ্ট পরিষ্কার। বেশির ভাগ মানুষেরই কোনো না কোনো ওয়াযার থাকে, ভয় এলে যেদিকে ছুটে যায়: জমানো টাকা, বংশের নাম, প্রভাবশালী বন্ধু, দূরে সরে যাওয়া, কিংবা ব্যস্ততায় ঠাসা দিনপঞ্জি, যা কঠিন প্রশ্নগুলোকে দূরে ঠেকিয়ে রাখে। নিজ নিজ জায়গায় এর কোনোটিই দোষের নয়।"
+          },
+          {
+            "en": "The verse only says what each will be worth on that Day if it was ever meant to stand between a person and Allah: nothing. As-Sa'di's phrase, apart from Allah, holds the remedy. The direction that will be open then is open now, and turning towards it now is not flight from the Day but preparation for it. The man in 75:10 asked where to run when running was over. The reader can still ask the question while the answer can change something.",
+            "bn": "আয়াতটি শুধু এটুকু বলে: এগুলোর কোনোটিকে যদি কখনো মানুষ আর আল্লাহর মাঝখানে দাঁড় করানো হয়ে থাকে, সেদিন তার দাম শূন্য। সা'দীর কথা, আল্লাহ ছাড়া, এর মধ্যেই প্রতিকার আছে। সেদিন যে দিকটা খোলা থাকবে, তা আজও খোলা। আজ সেদিকে ফেরা দিনটা থেকে পালানো নয়, বরং তার প্রস্তুতি। ৭৫:১০-এর মানুষটি পালানোর পথ খুঁজেছিল তখন, যখন পালানোর সময় শেষ। পাঠক প্রশ্নটা এখনো করতে পারেন, যখন জবাবটা কিছু বদলে দিতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "75:14": {
     "sections": [
       {

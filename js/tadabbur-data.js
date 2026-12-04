@@ -40029,6 +40029,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The One who shaped your fingertips can restore them. Use the hands you were given for what you will be glad to see gathered with you on that Day.",
     "lessonBn": "যিনি আপনার আঙুলের ডগা গড়েছেন, তিনি তা আবার গড়ে দিতে পারেন। যে হাত পেয়েছেন, তা এমন কাজে লাগান, যা সেদিন আপনার সঙ্গে জড়ো হতে দেখে আপনি খুশি হবেন।"
+  },
+  "75:11": {
+    "reflectionEn": "A man who once asked when the Day would come now asks something else: where is the escape? The answer comes in three Arabic words. Kalla: no. La wazar: there is no refuge. In the old speech of the Arabs, wazar was the high ground people ran to when raiders appeared, the mountain or the fortress that put them out of reach. On that Day there is no such height, no wall and no corner to hide in. The next verse names the only place left: to your Lord, that Day, is the settling. The shelters I lean on now, money, people, distance, a crowded diary, will not be there. While running still means something, am I running from Him, or towards Him?",
+    "reflectionBn": "যে মানুষ একদিন জানতে চেয়েছিল কিয়ামত কবে আসবে, সেদিন তার প্রশ্ন পাল্টে যাবে: পালানোর জায়গা কোথায়? জবাব আসে আরবি তিনটি শব্দে। কাল্লা, কখনো না। লা ওয়াযার, কোনো আশ্রয় নেই। পুরোনো আরবদের মুখে ওয়াযার ছিল সেই উঁচু জায়গা, লুটেরার দল দেখা দিলে লোকে যেদিকে ছুটত। পাহাড় বা দুর্গ, যেখানে উঠলে আর নাগাল পাওয়া যায় না। সেদিন এমন কোনো উঁচু জায়গা থাকবে না, দেয়াল থাকবে না, লুকোনোর কোণও না। পরের আয়াতই বলে দেয় বাকি থাকে কোন জায়গা: সেদিন ঠাঁই তোমার রবেরই কাছে। আজ যেসব আশ্রয়ে আমি ভর দিই, টাকা, মানুষ, দূরত্ব, ব্যস্ততায় ঠাসা দিনপঞ্জি, সেদিন তার কোনোটাই থাকবে না। দৌড়ানোর যখন এখনো মানে আছে, আমি কি তাঁর কাছ থেকে পালাচ্ছি, নাকি তাঁর দিকেই ছুটছি?",
+    "pointsEn": [
+      "What is my wazar today, the thing I run to first when I am afraid, and would it stand for a moment on that Day?",
+      "Is there a question about my life I keep busy to avoid, as if distance from it were the same as an answer?",
+      "When I feel exposed, do I turn to Allah first, or only after every other shelter has given way?",
+      "If nothing can be hidden then, what am I still hiding now that I could set right while it is still possible?"
+    ],
+    "pointsBn": [
+      "আজ আমার ওয়াযার কী? ভয় পেলে প্রথমেই যার দিকে ছুটি, সেদিন কি তা এক মুহূর্তও টিকবে?",
+      "জীবনের এমন কোনো প্রশ্ন কি আছে, যার মুখোমুখি না হতে আমি নিজেকে ব্যস্ত রাখি? দূরে সরে থাকাকেই কি জবাব ধরে নিয়েছি?",
+      "নিজেকে অরক্ষিত মনে হলে আমি কি আগে আল্লাহর দিকে ফিরি, নাকি বাকি সব আশ্রয় ভেঙে পড়ার পরে?",
+      "সেদিন কিছুই লুকোনো যাবে না। তাহলে এখনো কী লুকিয়ে রাখছি, যা শুধরে নেওয়ার সময় এখনো হাতে আছে?"
+    ],
+    "lessonEn": "There will be no mountain to run to on that Day, so make Allah your refuge now, while turning to Him still changes where you will settle.",
+    "lessonBn": "সেদিন ছুটে গিয়ে ওঠার মতো কোনো পাহাড় থাকবে না। তাই আল্লাহকেই এখন আশ্রয় বানান, যখন তাঁর দিকে ফেরা এখনো ঠিক করে দিতে পারে আপনার শেষ ঠিকানা।"
   }
 };
 
