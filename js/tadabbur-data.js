@@ -42941,6 +42941,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep Allah's limits most of all where the forbidden is easy to take and nobody would see; that is the fear this verse is built to reveal.",
     "lessonBn": "নিষিদ্ধ জিনিস যেখানে সহজে হাতে আসে আর কেউ দেখার নেই, সেখানেই আল্লাহর সীমা সবচেয়ে বেশি মেনে চলুন; এ আয়াত ঠিক এই ভয়টাই প্রকাশ করে দিতে চায়।"
+  },
+  "5:100": {
+    "reflectionEn": "Say: the bad and the good are not equal, even if the abundance of the bad impresses you. The verse does not pretend the bad is scarce. It admits there may be more of it, more money from the wrong source, more people doing the wrong thing, more noise around what should not be done, and that the sheer amount can dazzle. Then it refuses the conclusion the eye wants to draw. Quantity is not a verdict. A small lawful portion and a large unlawful one are not two sizes of the same thing; they are two different things. The call is made to people of understanding, as if to say: a mind that counts and stops there has not yet understood. Taqwa is what turns counting into weighing.",
+    "reflectionBn": "বলুন, মন্দ আর ভালো সমান নয়, মন্দের আধিক্য আপনাকে মুগ্ধ করলেও। আয়াত এমন ভান করে না যে মন্দ খুব কম। বরং মেনে নেয়, মন্দই হয়তো বেশি। ভুল পথে আসা টাকা বেশি, ভুল কাজে মেতে থাকা মানুষ বেশি, যা করা উচিত নয় তা ঘিরে হইচইও বেশি। আর এত পরিমাণ দেখে চোখ ধাঁধিয়ে যেতে পারে। তারপর আয়াত সেই সিদ্ধান্তটা মানতে অস্বীকার করে, যা চোখ টানতে চায়। পরিমাণ কোনো রায় নয়। অল্প হালাল আর অনেক হারাম একই জিনিসের ছোট-বড় দুই মাপ নয়, দুটো আলাদা জিনিস। ডাকটা এসেছে বুদ্ধিমানদের প্রতি, যেন বলা হচ্ছে: যে মন শুধু গোনে আর সেখানেই থেমে যায়, সে এখনো বোঝেনি। তাকওয়াই গোনাকে মাপায় পরিণত করে।",
+    "pointsEn": [
+      "Where in my life am I treating 'everyone does it' as if it settled whether it is right?",
+      "Is there income, however small, that I would be ashamed to trace back to its source?",
+      "When I compare my portion with someone else's, do I compare only the size, or also where it came from?",
+      "What good thing have I left because it felt lonely, and what would it take to return to it?",
+      "If I weighed my week instead of counting it, which small deed would turn out heaviest?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন জায়গায় আমি 'সবাই তো করে' কথাটাকে ঠিক-বেঠিকের মীমাংসা ধরে নিচ্ছি?",
+      "আমার আয়ের এমন কোনো অংশ কি আছে, যত ছোটই হোক, যার উৎস খুঁজে দেখাতে আমি লজ্জা পাব?",
+      "নিজের ভাগ অন্যের ভাগের সঙ্গে মেলাতে গিয়ে আমি কি শুধু পরিমাণ দেখি, নাকি কোথা থেকে এল সেটাও দেখি?",
+      "একা পড়ে যাওয়ার ভয়ে কোন ভালো কাজ আমি ছেড়ে দিয়েছি, আর সেখানে ফিরতে আমার কী লাগবে?",
+      "এ সপ্তাহটা গুনে না দেখে যদি ওজন করি, তবে কোন ছোট আমলটা সবচেয়ে ভারী হবে?"
+    ],
+    "lessonEn": "Do not let the amount of something decide whether it is good; a little that is lawful outweighs much that is not, and taqwa is how the wise weigh.",
+    "lessonBn": "কোনো কিছুর পরিমাণ দেখে তার ভালো-মন্দ ঠিক করবেন না। অল্প হালাল অনেক হারামের চেয়ে ভারী, আর তাকওয়া দিয়েই বুদ্ধিমানেরা ওজন করে।"
   }
 };
 

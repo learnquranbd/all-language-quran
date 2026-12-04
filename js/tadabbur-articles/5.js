@@ -6495,6 +6495,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:100": {
+    "sections": [
+      {
+        "h": {
+          "en": "Fifteen Words to Convey",
+          "bn": "পৌঁছে দেওয়ার পনেরো শব্দ"
+        },
+        "p": [
+          {
+            "en": "The verses before this one move from the rules of hunting in ihram to the House itself. 5:97 calls the Ka'bah a standing for the people; 5:98 tells the reader to know that Allah is severe in penalty and also Forgiving and Merciful; 5:99 says the Messenger's only duty is to convey, and that Allah knows what is shown and what is hidden. Then 5:100 opens with a single command: Qul, say. The one just described as a conveyer is handed a sentence to convey.",
+            "bn": "এর আগের আয়াতগুলো ইহরাম অবস্থায় শিকারের বিধান থেকে সরে এসেছে কা'বাঘরের কথায়। ৫:৯৭ কা'বাকে বলেছে মানুষের টিকে থাকার অবলম্বন। ৫:৯৮ জানিয়ে দেয়, আল্লাহ শাস্তিতে কঠোর, আবার ক্ষমাশীল ও দয়ালুও। ৫:৯৯ বলে, রাসূলের দায়িত্ব শুধু পৌঁছে দেওয়া, আর মানুষ যা প্রকাশ করে ও যা লুকায়, আল্লাহ সবই জানেন। তারপর ৫:১০০ শুরু হয় একটিমাত্র আদেশে: কুল, বলুন। যাঁকে এইমাত্র বার্তাবাহক বলা হলো, তাঁর হাতেই তুলে দেওয়া হলো পৌঁছে দেওয়ার মতো একটি বাক্য।"
+          },
+          {
+            "en": "The sentence is fifteen words in Arabic and has three parts. First a denial: the bad and the good are not equal. Then a concession: even if the abundance of the bad impresses you. Then a command with a hope attached: so fear Allah, O people of understanding, that you may succeed. What follows in 5:101 turns to questions better left unasked, and 5:104 to people who answer revelation with the custom of their fathers. Both are treated in their own articles; this one stays with the principle stated between them.",
+            "bn": "আরবিতে বাক্যটি পনেরো শব্দের, আর এর তিনটি অংশ। প্রথমে অস্বীকার: মন্দ আর ভালো সমান নয়। তারপর একটা স্বীকারোক্তি: মন্দের আধিক্য আপনাকে মুগ্ধ করলেও। শেষে আদেশ, সঙ্গে একটা আশা: অতএব হে বুদ্ধিমানেরা, আল্লাহকে ভয় করো, যাতে তোমরা সফল হও। পরের ৫:১০১ আয়াত চলে যায় এমন প্রশ্নের দিকে, যা না করাই ভালো। আর ৫:১০৪ আয়াতের বিষয় সেই লোকেরা, যারা ওহির জবাবে বাপ-দাদার রীতি তুলে ধরে। দুটো নিয়েই আলাদা লেখা আছে। এ লেখা থাকবে মাঝখানের সেই মূলনীতির সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Running the Same Way",
+          "bn": "দুটো পথ এক দিকে যায় না"
+        },
+        "p": [
+          {
+            "en": "La yastawi: they are not equal. At-Tabari glosses it as la ya'tadil, they do not balance, and lists the pairs at once: the poor and the excellent, the righteous and the corrupt, the obedient and the disobedient. Al-Qurtubi goes to the root. The reality of istiwa', he writes, is continuing in one direction; its like is istiqama, being straight, and its opposite is crookedness. Two things are not level when they do not run the same way, and he says where they part: the good takes the right-hand side and the Garden, the bad the left and the Fire.",
+            "bn": "লা ইয়াসতাওয়ী: সমান নয়। তাবারী এর অর্থ করেন লা ইয়া'তাদিল, অর্থাৎ পাল্লায় সমান হয় না। সঙ্গে সঙ্গে জোড়াগুলোও গুনিয়ে দেন: নিকৃষ্ট আর উৎকৃষ্ট, সৎ আর অসৎ, আনুগত্যকারী আর নাফরমান। কুরতুবী যান শব্দের মূলে। তাঁর কথায়, ইসতিওয়ার আসল অর্থ এক দিকে চলতে থাকা। এরই কাছাকাছি শব্দ ইসতিকামা, সোজা থাকা, আর এর বিপরীত বাঁকা হয়ে যাওয়া। দুটি জিনিস সমান নয় মানে দুটি একই দিকে চলে না। কোথায় গিয়ে আলাদা হয়, তাও তিনি বলেন: ভালো যায় ডান দিকে, জান্নাতে; মন্দ যায় বাম দিকে, জাহান্নামে।"
+          },
+          {
+            "en": "Khabith and tayyib are a pair of opposites. Ma'arif al-Qur'an defines tayyib as what is best and purest in everything, and khabith as what is most condemned and evil. Notice how the verse distributes its words. Khabith appears twice, once in the denial and once in the concession, and only the bad side is given a quantity: kathrat al-khabith, the abundance of the bad. The good is given no number at all. For a'jabaka, impresses you, al-Baghawi gives the plainer sarraka, pleased you.",
+            "bn": "খাবীস আর তাইয়্যিব পরস্পরের বিপরীত শব্দ। মাআরিফুল কুরআনের সংজ্ঞায় তাইয়্যিব হলো প্রতিটি জিনিসের সবচেয়ে ভালো আর পবিত্র অংশ, আর খাবীস হলো সবচেয়ে নিন্দিত আর মন্দ অংশ। আয়াতে শব্দগুলো কীভাবে বসানো, সেটা খেয়াল করার মতো। খাবীস এসেছে দুবার, একবার অস্বীকারে, একবার স্বীকারোক্তিতে। আর পরিমাণ দেওয়া হয়েছে শুধু মন্দের দিকে: কাসরাতুল খাবীস, মন্দের আধিক্য। ভালোর কোনো সংখ্যাই বলা হয়নি। আ'জাবাকা, মুগ্ধ করে, শব্দটির অর্থ বাগাভী আরও সহজ করে বলেন সাররাকা, তোমাকে খুশি করে।"
+          },
+          {
+            "en": "The closing words name their audience. Ulu al-albab, at-Tabari says, are the people of intellect and understanding who grasped Allah's signs and knew where His proofs lie. As-Sa'di calls them people of ample minds and complete judgement, and adds that Allah directs His address to them because they are the ones who are heeded and in whom good is hoped for. La'allakum tuflihun: at-Tabari reads it as succeeding in what you seek from Him, and Ibn Kathir as success in this world and the Hereafter.",
+            "bn": "আয়াতের শেষ অংশ নিজের শ্রোতাকে নাম ধরে ডাকে। উলুল আলবাব, তাবারীর ব্যাখ্যায়, বুদ্ধি আর বিবেচনার অধিকারী মানুষ, যারা আল্লাহর আয়াত বুঝেছে আর তাঁর প্রমাণ কোথায় তা চিনেছে। সা'দী বলেন, তারা পূর্ণ বুদ্ধি আর পরিণত মতামতের মানুষ। আল্লাহ তাদের দিকেই কথা ফেরান, কারণ তাদের কথাই গণ্য হয়, আর তাদের কাছেই কল্যাণের আশা করা যায়। লাআল্লাকুম তুফলিহূন: তাবারী এর অর্থ করেন, তাঁর কাছে যা চাও তাতে সফল হওয়া। ইবন কাসীর বলেন, দুনিয়া ও আখিরাত দুই জায়গাতেই সফলতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Bad, Which Good",
+          "bn": "কোন মন্দ, কোন ভালো"
+        },
+        "p": [
+          {
+            "en": "The commentators name the two sides differently. Al-Qurtubi reports al-Hasan: the bad and the good are the lawful and the unlawful, and al-Baghawi glosses the verse the same way; Ma'arif al-Qur'an says this is the view of the majority of commentators. As-Suddi, in a chain at-Tabari gives through Asbat, says the bad are the idolaters and the good are the believers; al-Qurtubi reports him as saying the believer and the disbeliever. Others, al-Qurtubi notes, said the obedient and the disobedient, or the poor and the excellent.",
+            "bn": "দুই পক্ষকে তাফসীরকারেরা ভিন্ন ভিন্ন নামে চিনিয়েছেন। কুরতুবী হাসানের মত উদ্ধৃত করেন: মন্দ আর ভালো মানে হারাম আর হালাল। বাগাভীও আয়াতের অর্থ করেন একইভাবে। মাআরিফুল কুরআন বলে, অধিকাংশ তাফসীরকারের মত এটাই। সুদ্দীর মত তাবারী আসবাতের সূত্রে বর্ণনা করেন: মন্দ হলো মুশরিকরা, আর ভালো হলো মু'মিনরা। কুরতুবী সুদ্দীর কথা আনেন মু'মিন আর কাফির শব্দে। কুরতুবী আরও জানান, কেউ কেউ বলেছেন আনুগত্যকারী আর নাফরমান, আবার কেউ বলেছেন নিকৃষ্ট আর উৎকৃষ্ট।"
+          },
+          {
+            "en": "Al-Qurtubi then settles the matter for himself. The pairing of poor and excellent, he says, is by way of example, and the correct view is that the wording is general across all things: earnings, deeds, people, and branches of knowledge. The bad in all of these does not prosper, does not bear good fruit and has no good end even if it is much; the good, even if little, is beneficial and ends well. The Muyassar and as-Sa'di both read min kulli shay', of every kind, and give their own lists.",
+            "bn": "এরপর কুরতুবী নিজের সিদ্ধান্ত জানান। নিকৃষ্ট-উৎকৃষ্টের জোড়াটা, তাঁর মতে, উদাহরণ হিসেবে বলা। সঠিক কথা হলো, শব্দটি সব বিষয়ে ব্যাপক: উপার্জন, আমল, মানুষ, আর জ্ঞানের নানা শাখা। এর সবকিছুর মধ্যে যা মন্দ, তা সফল হয় না, ভালো ফল দেয় না, বেশি হলেও তার শেষটা ভালো হয় না। আর ভালো অল্প হলেও উপকারী, তার পরিণতি সুন্দর। মুয়াসসার আর সা'দী দুজনেই অর্থ করেন মিন কুল্লি শাই', সব রকমের জিনিসে, আর দুজনেই নিজের মতো তালিকা দেন।"
+          },
+          {
+            "en": "The Muyassar's list: the disbeliever is not equal to the believer, the disobedient to the obedient, the ignorant to the learned, the innovator to the follower, or unlawful wealth to lawful. As-Sa'di's: faith and disbelief, obedience and disobedience, the people of the Garden and of the Fire, bad deeds and good deeds, unlawful wealth and lawful. Ma'arif al-Qur'an, after giving the majority view, also widens it to wealth, people, and deeds and morals together. Al-Qurtubi's ruling that the wording is general is what lets the narrower readings stand as instances of it.",
+            "bn": "মুয়াসসারের তালিকা: কাফির মু'মিনের সমান নয়, নাফরমান আনুগত্যকারীর সমান নয়, অজ্ঞ আলেমের সমান নয়, বিদআতি সুন্নাহর অনুসারীর সমান নয়, হারাম সম্পদ হালালের সমান নয়। সা'দীর তালিকা: ঈমান আর কুফর, আনুগত্য আর নাফরমানি, জান্নাতবাসী আর জাহান্নামবাসী, মন্দ আমল আর ভালো আমল, হারাম সম্পদ আর হালাল সম্পদ। মাআরিফুল কুরআনও অধিকাংশের মত বলার পর অর্থটা ছড়িয়ে দেয় সম্পদ, মানুষ, আর আমল ও চরিত্র, এই তিনটির উপর। শব্দটি ব্যাপক, কুরতুবীর এই সিদ্ধান্তের ফলেই সংকীর্ণ ব্যাখ্যাগুলো তার উদাহরণ হয়ে দাঁড়াতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Abundance Impresses",
+          "bn": "আধিক্য কাকে মুগ্ধ করে"
+        },
+        "p": [
+          {
+            "en": "A'jabaka is singular, and it follows a command to the Prophet ﷺ, so the question is who is being impressed. Al-Qurtubi gives two views. In the first, the address is to the Prophet ﷺ but his community is meant, because the bad does not please him. In the second, the Prophet ﷺ himself is meant, and his being impressed means that it struck him as a cause of wonder: the number of disbelievers and the amount of unlawful wealth he saw, against how few the believers were and how little the lawful wealth.",
+            "bn": "আ'জাবাকা শব্দটি একবচন, আর এসেছে নবী ﷺ-কে দেওয়া আদেশের পরে। তাই প্রশ্ন ওঠে, মুগ্ধ হচ্ছে কে। কুরতুবী দুটি মত আনেন। প্রথম মতে, সম্বোধন নবী ﷺ-কে, কিন্তু উদ্দেশ্য তাঁর উম্মত, কারণ মন্দ জিনিস তাঁকে খুশি করে না। দ্বিতীয় মতে, উদ্দেশ্য নবী ﷺ নিজেই। তবে এখানে মুগ্ধ হওয়ার মানে বিস্ময়। কাফিরদের সংখ্যা আর হারাম সম্পদের পরিমাণ তিনি যা দেখছিলেন, আর তার পাশে মু'মিন কত কম, হালাল সম্পদ কত অল্প, এই অনুপাতটাই তাঁর কাছে অবাক করার মতো ঠেকেছিল।"
+          },
+          {
+            "en": "At-Tabari takes the first line and argues for it from the verse itself. The speech comes out as an address to the Messenger, he says, but what is meant is some of his followers, and the proof is what follows: so fear Allah, O people of understanding, that you may succeed, in the plural. Ibn Kathir reads it differently again, inserting \"O human\" after the verb, and the Muyassar does the same. So three readings stand side by side: the community, the Prophet ﷺ in the sense of wonder, and any human being.",
+            "bn": "তাবারী প্রথম মতটাই নেন, আর যুক্তি দেন আয়াত থেকেই। তাঁর কথায়, বাক্যের বাইরের রূপ রাসূলকে সম্বোধন, কিন্তু উদ্দেশ্য তাঁর কিছু অনুসারী। প্রমাণ পরের অংশ: অতএব হে বুদ্ধিমানেরা, আল্লাহকে ভয় করো, যাতে তোমরা সফল হও। এখানে সম্বোধন বহুবচনে। ইবন কাসীর আবার অন্যভাবে পড়েন। ক্রিয়ার পরে তিনি জুড়ে দেন \"হে মানুষ\", আর মুয়াসসারও তাই করে। ফলে তিনটি ব্যাখ্যা পাশাপাশি থাকে: উম্মত, বিস্ময়ের অর্থে নবী ﷺ নিজে, আর যেকোনো মানুষ।"
+          },
+          {
+            "en": "At-Tabari also says what the concession guards against. Do not be astonished, he paraphrases, at how many disobey Allah while He grants them respite and does not hasten their punishment, because the good outcome with Him belongs to the people of obedience even if they are few, and the people of disobedience are the greatest losers even if they are many. Ma'arif al-Qur'an names the mistake behind the wonder: onlookers awed by the spread of something evil come to think it good because it is everywhere and seems to be winning.",
+            "bn": "স্বীকারোক্তির অংশটা কিসের বিরুদ্ধে সতর্ক করে, তাবারী সেটাও বলেন। তাঁর ভাষ্যে কথাটা এমন: যারা আল্লাহর নাফরমানি করে, তারা সংখ্যায় কত বেশি আর আল্লাহ তাদের অবকাশ দিয়ে যাচ্ছেন, শাস্তি তাড়াতাড়ি দিচ্ছেন না, এ দেখে অবাক হয়ো না। কারণ তাঁর কাছে ভালো পরিণাম আনুগত্যকারীদের জন্য, তারা কম হলেও। আর নাফরমানরাই সবচেয়ে বড় ক্ষতিগ্রস্ত, তারা বেশি হলেও। মাআরিফুল কুরআন এই বিস্ময়ের পেছনের ভুলটা ধরিয়ে দেয়। মন্দ ছড়িয়ে পড়লে দর্শকেরা অভিভূত হয়, আর সব জায়গায় দেখা যায় বলে, জিতে যাচ্ছে মনে হয় বলে, সেটাকেই ভালো ভাবতে শুরু করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Mentioned, Not Relied On",
+          "bn": "বর্ণনা আছে, ভরসা নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi says the verse came down about Shurayh ibn Dubay'a al-Bakri and the pilgrims of Bakr ibn Wa'il, and he reads \"so fear Allah\" as: do not interfere with the pilgrims, even though they were idolaters. He refers back to the story at the start of the surah and gives no chain here, so it is mentioned and not built on. Ma'arif al-Qur'an relays, from \"some narrations\" with no source named, a report about a liquor trader asking what his savings from that trade would be worth if spent on good causes. It is not graded and is not used here.",
+            "bn": "বাগাভী বলেন, আয়াতটি নাযিল হয়েছিল শুরাইহ ইবন দুবাইআ আল-বাকরী আর বাকর ইবন ওয়াইল গোত্রের হাজীদের প্রসঙ্গে। তাঁর ব্যাখ্যায় \"অতএব আল্লাহকে ভয় করো\" মানে: হাজীদের পথে বাধা হয়ো না, তারা মুশরিক হলেও। কাহিনিটির জন্য তিনি সূরার শুরুর দিকে ফিরে যেতে বলেন, এখানে কোনো সনদ দেন না। তাই এটা শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। মাআরিফুল কুরআন \"কিছু বর্ণনা\" বলে, কোনো উৎসের নাম ছাড়া, এক মদ ব্যবসায়ীর কথা আনে। সে জানতে চেয়েছিল, ওই ব্যবসার সঞ্চয় ভালো কাজে খরচ করলে তার কী মূল্য হবে। বর্ণনাটির কোনো মান উল্লেখ নেই, এখানে এটা ব্যবহার করা হয়নি।"
+          },
+          {
+            "en": "Ma'arif also cites Ibn Abi Hatim, through al-Durr al-Manthur, for a letter in which 'Umar ibn 'Abd al-'Aziz answered a governor's complaint about a shrinking treasury by quoting this verse; it reaches us second-hand and is only noted. Ibn Kathir adds, \"as has come in the hadith\", a saying on the same theme without naming a collection, and relays from al-Baghawi's Mu'jam, through Abu Umama, a report about Tha'laba ibn Hatib asking for wealth. Neither is graded in what was fetched, so neither is quoted. No fetched tafsir attaches a sound hadith to this verse.",
+            "bn": "মাআরিফুল কুরআন আদ-দুররুল মানসূরের মাধ্যমে ইবন আবী হাতিমের বরাতে একটি চিঠির কথাও আনে। রাজকোষ কমে যাচ্ছে, এক গভর্নরের এমন অভিযোগের জবাবে উমর ইবন আবদুল আযীয নাকি এই আয়াত লিখে পাঠিয়েছিলেন। বর্ণনাটি এসেছে অন্যের হাত ঘুরে, তাই শুধু উল্লেখ করা হলো। ইবন কাসীর \"যেমন হাদীসে এসেছে\" বলে একই বিষয়ে একটি কথা আনেন, কোনো গ্রন্থের নাম বলেন না। আর বাগাভীর মু'জাম থেকে আবু উমামার সূত্রে সা'লাবা ইবন হাতিবের সম্পদ চাওয়া নিয়ে একটি বর্ণনা দেন। যা আনা হয়েছে, তাতে এ দুটোর কোনোটির মান উল্লেখ নেই, তাই কোনোটির বক্তব্য উদ্ধৃত করা হলো না। আনা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Jurists Took It",
+          "bn": "ফকীহদের হাতে আয়াতটি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi follows the general wording into law. A void sale, he reports from some of his school, is undone whenever it is found and is not allowed to stand like a valid one because prices or the goods have changed; others held it is not undone, to spare the seller a loss. He prefers the first, for the generality of the verse and for a hadith. In Muslim's wording from 'A'isha (1718b): \"Whoever does a deed that is not in accordance with our affair, it is rejected.\"",
+            "bn": "কুরতুবী আয়াতের ব্যাপক শব্দকে ফিকহের মাসআলা পর্যন্ত নিয়ে যান। তিনি নিজ মাযহাবের কিছু আলেমের মত জানান: ফাসিদ বেচাকেনা যখনই ধরা পড়ুক, বাতিল হবে। বাজারদর বদলেছে বা পণ্যের অবস্থা বদলেছে বলে তাকে সহীহ বেচাকেনার মতো টিকিয়ে রাখা হবে না। অন্য একদল বলেছেন, বিক্রেতার লোকসান এড়াতে তা বাতিল হবে না। কুরতুবী প্রথম মতটাকেই অগ্রাধিকার দেন, আয়াতের ব্যাপকতা আর একটি হাদীসের কারণে। মুসলিমে আয়েশা (রাঃ) থেকে বর্ণিত শব্দ (১৭১৮খ): \"যে এমন কোনো আমল করে, যার উপর আমাদের নির্দেশনা নেই, তা প্রত্যাখ্যাত।\""
+          },
+          {
+            "en": "He applies it to seized land as well: whatever a usurper builds or plants on it must be pulled out, \"because it is khabith\", while Abu Hanifa held it is not uprooted and the owner takes its value. Al-Qurtubi answers with Abu Dawud's narration from Sa'id ibn Zayd (3073): \"If anyone brings barren land into cultivation, it belongs to him, and the unjust vein has no right\", which Abu Dawud gives without a grading. He also cites Abu Dawud's account of two men who disputed over palms one had planted in the other's land; the land was returned and the palms cut out.",
+            "bn": "জবরদখল করা জমির ক্ষেত্রেও তিনি একই নীতি খাটান। দখলকারী সেখানে যা গড়েছে বা লাগিয়েছে, তা উপড়ে ফেলতে হবে, \"কারণ তা খাবীস\"। আবু হানীফার মত ছিল ভিন্ন: উপড়ানো হবে না, জমির মালিক তার দাম নেবে। কুরতুবী জবাব দেন সাঈদ ইবন যায়দ (রাঃ) থেকে আবু দাউদের বর্ণনা দিয়ে (৩০৭৩): \"যে অনাবাদি জমি আবাদ করে, সেটা তার। আর জালিমের শিকড়ের কোনো হক নেই।\" আবু দাউদ এর কোনো মান উল্লেখ করেননি। তিনি আবু দাউদ থেকে আরেকটি ঘটনাও আনেন। দুজন লোক খেজুর গাছ নিয়ে বিবাদ করেছিল, একজন অন্যজনের জমিতে গাছ লাগিয়েছিল। জমি মালিককে ফিরিয়ে দেওয়া হয়, আর গাছগুলো কেটে তুলে ফেলা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Verses That Refuse to Equate",
+          "bn": "যে আয়াতগুলো সমান করে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets three other verses beside this verse, without numbering them. 7:58: the good land brings forth its plants by its Lord's permission, while from the bad land nothing comes out but sparsely. 38:28: shall We treat those who believe and do righteous deeds like those who spread corruption in the land, or the God-fearing like the wicked? 45:21: do those who commit evils think We will make them like those who believed and did righteous deeds? The same pair of words returns in 3:179 and 8:37, where Allah separates the bad from the good.",
+            "bn": "কুরতুবী এ আয়াতের পাশে আরও তিনটি আয়াত রাখেন, নম্বর না দিয়ে। ৭:৫৮: উৎকৃষ্ট ভূমি তার রবের অনুমতিতে ফসল দেয়, আর নিকৃষ্ট ভূমি থেকে সামান্য ছাড়া কিছুই বের হয় না। ৩৮:২৮: যারা ঈমান এনে সৎকাজ করে, তাদের কি আমি দুনিয়ায় বিপর্যয় সৃষ্টিকারীদের মতো গণ্য করব? মুত্তাকীদের কি পাপাচারীদের মতো? ৪৫:২১: যারা মন্দ কাজ করে, তারা কি ভেবেছে, আমি তাদের ঈমানদার সৎকর্মশীলদের মতো করে দেব? খাবীস আর তাইয়্যিব শব্দজোড়া আবার ফিরে আসে ৩:১৭৯ ও ৮:৩৭ আয়াতে, যেখানে আল্লাহ মন্দকে ভালো থেকে আলাদা করেন।"
+          },
+          {
+            "en": "One reading, as-Suddi's, names the idolaters as the bad. The verse speaks of worth before Allah and of where each side ends; it describes what the text describes and licenses nothing against any living person or community, no contempt, no harm and no denial of rights. The single occasion al-Baghawi attaches to it points the other way: he reads its call to taqwa as forbidding interference with pilgrims who were idolaters. Judging the end of any person belongs to Allah alone.",
+            "bn": "একটি ব্যাখ্যায়, সুদ্দীর ব্যাখ্যায়, মুশরিকদের মন্দ বলা হয়েছে। আয়াতটি কথা বলে আল্লাহর কাছে মূল্য নিয়ে, আর কোন পক্ষের শেষ কোথায় তা নিয়ে। পাঠ যা বর্ণনা করে, আয়াত শুধু তাই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না: না অবজ্ঞার, না ক্ষতির, না কারও হক কেড়ে নেওয়ার। বাগাভী আয়াতের সঙ্গে যে একটিমাত্র প্রেক্ষাপট জোড়েন, সেটাও উল্টো দিকে ইঙ্গিত করে। তিনি এর তাকওয়ার ডাককে পড়েন মুশরিক হাজীদের পথে বাধা দেওয়ার নিষেধ হিসেবে। কোনো মানুষের শেষ পরিণতির বিচার শুধু আল্লাহর হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighing Instead of Counting",
+          "bn": "গুনে নয়, ওজন করে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir turns the verse into a rule for provision: avoid the unlawful and leave it, be content with the lawful and let it suffice. As-Sa'di explains why. The bad, however abundant, brings its owner no benefit; it harms him in his religion and his world. Success, he adds, depends on taqwa, which he defines as agreeing with Allah in what He commands and forbids: whoever has it succeeds fully, and whoever abandons it suffers loss and misses the gain.",
+            "bn": "ইবন কাসীর আয়াতটিকে রিযিকের নিয়মে পরিণত করেন: হারাম এড়িয়ে চলো, ছেড়ে দাও। হালালে সন্তুষ্ট থাকো, তাকেই যথেষ্ট মনে করো। কারণটা বলেন সা'দী। মন্দ যত বেশিই হোক, তার মালিকের কোনো উপকার করে না। বরং তার দ্বীন আর দুনিয়া দুটোরই ক্ষতি করে। তিনি আরও বলেন, সফলতা নির্ভর করে তাকওয়ার উপর। তাঁর সংজ্ঞায় তাকওয়া মানে আল্লাহর আদেশ আর নিষেধে তাঁর সঙ্গে একমত হয়ে চলা। যার তা আছে, সে পুরোপুরি সফল। যে তা ছেড়ে দেয়, সে ক্ষতির মুখে পড়ে, লাভও হাতছাড়া হয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws the wider lesson: a thing's being plentiful or scarce does not settle whether it is good, and the call to people of understanding implies that being drawn by sheer quantity is not how the wise judge. The test comes quietly: an income that grows faster than it should, a habit defended because everyone has it, a good deed left because it feels lonely. The verse asks for one change of instrument. Before deciding, stop counting, and weigh.",
+            "bn": "মাআরিফুল কুরআন এখান থেকে বড় শিক্ষাটা টানে। কোনো কিছু বেশি না কম, তা দিয়ে ঠিক হয় না সেটা ভালো কি না। আর বুদ্ধিমানদের ডাক দেওয়াটাই বুঝিয়ে দেয়, শুধু পরিমাণ দেখে টলে যাওয়া জ্ঞানীর বিচার নয়। পরীক্ষাটা আসে চুপিচুপি। যে আয় যতটা বাড়ার কথা তার চেয়ে দ্রুত বাড়ছে, যে অভ্যাস টিকিয়ে রাখা হচ্ছে কারণ সবারই আছে, যে নেক কাজ ছেড়ে দেওয়া হয়েছে কারণ সেখানে একা লাগে। আয়াত শুধু একটা জিনিস বদলাতে বলে: মাপার যন্ত্র। সিদ্ধান্তের আগে গোনা থামান, ওজন করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "5:101": {
     "sections": [
       {
