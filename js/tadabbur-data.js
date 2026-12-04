@@ -41405,6 +41405,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep your face and your heart the same towards people, choose your confidants with open eyes, and remember that Allah knows what every breast conceals.",
     "lessonBn": "মানুষের প্রতি আপনার চেহারা আর অন্তর এক রাখুন, চোখ খোলা রেখে আপনজন বাছুন, আর মনে রাখুন, প্রতিটি বুকে যা লুকানো আছে আল্লাহ তা জানেন।"
+  },
+  "2:47": {
+    "reflectionEn": "A gift handed down can be worn in two ways: as a badge, or as a debt. Here the Children of Israel of the Prophet's day are told to remember a favour that had been given to their forebears, and that they had been preferred over the worlds. The favour reached them through their fathers, and so did the call to answer for it. The very next verse warns of a Day when no soul will avail another at all. Much of what I have came to me the same way: faith taught at home, a name, a mosque down the road, the Book itself. Do I carry it as proof that I am better, or as thanks still owed, which nobody else can pay for me?",
+    "reflectionBn": "উত্তরাধিকারে পাওয়া উপহার দুভাবে বহন করা যায়: পদক হিসেবে, অথবা ঋণ হিসেবে। নবী ﷺ-এর যুগের বানী ইসরাঈলকে এখানে বলা হচ্ছে সেই অনুগ্রহ স্মরণ করতে, যা দেওয়া হয়েছিল তাদের পূর্বপুরুষদের। বলা হচ্ছে, জগৎবাসীর উপর তাদের শ্রেষ্ঠত্ব দেওয়া হয়েছিল। অনুগ্রহটা তাদের কাছে পৌঁছেছে বাপ-দাদার হাত ঘুরে। তার জবাব দেওয়ার দায়ও এসেছে একই পথে। ঠিক পরের আয়াতেই সতর্ক করা হচ্ছে এমন এক দিনের ব্যাপারে, যেদিন কেউ কারও কোনো কাজে আসবে না। আমার কাছে যা আছে, তার অনেকটাই এসেছে এভাবে: ঘরে শেখা ঈমান, একটা নাম, পাড়ার মসজিদ, আল্লাহর কিতাব। আমি কি এগুলোকে নিজের বড়ত্বের প্রমাণ বানিয়ে ঘুরি? নাকি বুঝি, এর শোকর এখনো বাকি, আর সেই দেনা আমার হয়ে আর কেউ শোধ করবে না?",
+    "pointsEn": [
+      "Which blessing in my life did I inherit rather than earn, and when did I last thank Allah for it by name?",
+      "Have I ever leaned on my family, my community or my label as if it could stand in for my own deeds?",
+      "When I read that a people was preferred, do I feel the pull of pride, or the weight of what was asked of them?",
+      "What would show this week that a favour I was handed has become obedience in my own hands?",
+      "What am I passing on to those who come after me: a reason to boast, or a trust to keep?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন নিয়ামত আমি অর্জন করিনি, উত্তরাধিকারে পেয়েছি? শেষ কবে সেটার নাম ধরে আল্লাহর শোকর করেছি?",
+      "পরিবার, সমাজ বা পরিচয়ের উপর কি কখনো এমনভাবে ভর দিয়েছি, যেন তা আমার নিজের আমলের জায়গা নিতে পারে?",
+      "কোনো জাতিকে শ্রেষ্ঠত্ব দেওয়া হয়েছিল, এ কথা পড়লে আমার মনে কি অহংকার জাগে? নাকি তাদের কাছে যা চাওয়া হয়েছিল, তার ভার টের পাই?",
+      "এ সপ্তাহে কোন কাজে বোঝা যাবে যে হাতে তুলে দেওয়া অনুগ্রহ আমার নিজের আনুগত্যে রূপ নিয়েছে?",
+      "আমার পরে যারা আসবে, তাদের হাতে আমি কী রেখে যাচ্ছি: গর্ব করার উপলক্ষ, নাকি রক্ষা করার আমানত?"
+    ],
+    "lessonEn": "A favour handed down is a debt, not a rank: remember what reached you through others, and repay it yourself with thanks and obedience.",
+    "lessonBn": "উত্তরাধিকারে পাওয়া অনুগ্রহ মর্যাদার সনদ নয়, এক দেনা। অন্যের হাত ঘুরে যা পেয়েছেন তা স্মরণ করুন, আর শোকর ও আনুগত্য দিয়ে নিজেই তা শোধ করুন।"
   }
 };
 

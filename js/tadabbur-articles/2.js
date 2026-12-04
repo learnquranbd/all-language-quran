@@ -2127,6 +2127,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:47": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Call Returns, Extended",
+          "bn": "ফিরে আসা ডাক, নতুন সংযোজন"
+        },
+        "p": [
+          {
+            "en": "A few verses after 2:40, the same words come back: O Children of Israel, remember My favour that I bestowed upon you. At-Tabari does not explain the opening a second time. He says its interpretation here matches its interpretation in the earlier verse, and sends his reader back there. What is new is a single clause: and that I preferred you over the worlds. At-Tabari counts it as one more of the favours Allah was reminding them of, so the clause sits inside the act of remembering, not beside it.",
+            "bn": "২:৪০ আয়াতের কয়েক আয়াত পরেই একই কথা আবার ফিরে আসে: হে বানী ইসরাঈল, আমার সেই অনুগ্রহ স্মরণ কর, যা আমি তোমাদের দিয়েছিলাম। তাবারী শুরুর অংশটার ব্যাখ্যা দ্বিতীয়বার করেন না। তিনি বলেন, এখানে এর ব্যাখ্যা আগের আয়াতের ব্যাখ্যার মতোই, আর পাঠককে সেখানে ফিরে যেতে বলেন। নতুন শুধু একটা বাক্যাংশ: আর এই যে, আমি তোমাদের জগৎবাসীর উপর শ্রেষ্ঠত্ব দিয়েছিলাম। তাবারীর হিসাবে এটাও সেইসব অনুগ্রহের একটি, যা আল্লাহ তাদের মনে করিয়ে দিচ্ছিলেন। তাই বাক্যাংশটা স্মরণের বাইরের কিছু নয়, স্মরণেরই অংশ।"
+          },
+          {
+            "en": "As-Sa'di reads the repetition as deliberate. Allah, he says, repeated to the Children of Israel the reminder of His favour as admonition, as warning and as urging, and then made them fear the Day of Resurrection, which is the subject of 2:48. Between the first call and this call, 2:41 to 2:46 set out what was asked of them. After it, 2:49 and 2:50 and then 2:52 show the favour as scenes, a rescue from Pharaoh's people and a pardon after the calf, each treated in its own article.",
+            "bn": "সা'দীর মতে এই পুনরাবৃত্তি ইচ্ছাকৃত। তিনি বলেন, আল্লাহ বানী ইসরাঈলকে নিজের অনুগ্রহের কথা আবার মনে করিয়ে দিলেন উপদেশ হিসেবে, সতর্কবাণী হিসেবে, আর উৎসাহ দিতে। তারপর তাদের ভয় দেখালেন কিয়ামতের দিনের, যার কথা আসছে ২:৪৮ আয়াতে। প্রথম ডাক আর এই ডাকের মাঝখানে ২:৪১ থেকে ২:৪৬ জানিয়ে দিয়েছে, তাদের কাছে কী চাওয়া হচ্ছে। এর পরে ২:৪৯ ও ২:৫০, তারপর ২:৫২ সেই অনুগ্রহকে দৃশ্যের আকারে দেখায়: ফেরাউনের লোকদের হাত থেকে উদ্ধার, আর বাছুরের ঘটনার পর ক্ষমা। প্রতিটি নিয়ে আলাদা প্রবন্ধ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faddaltukum, and Which Worlds",
+          "bn": "ফাদ্দালতুকুম: কোন জগৎ"
+        },
+        "p": [
+          {
+            "en": "The verb is faddaltukum, I preferred you, from the root f-d-l, the root of fadl, bounty: to prefer is to give a party more than others. What they are set against is al-'alamin, the worlds, a word that can reach every created thing or every people. Which of these is meant decides the whole verse. The Muyassar answers briefly: the worlds of your time, and it names how the preference showed, in the many prophets among them and the books sent down, such as the Tawrat and the Injil.",
+            "bn": "ক্রিয়াটি ফাদ্দালতুকুম, আমি তোমাদের শ্রেষ্ঠত্ব দিয়েছি। ধাতু ফ-দ-ল, যা থেকে এসেছে ফাদল, মানে অনুগ্রহ বা বাড়তি দান। কাউকে শ্রেষ্ঠত্ব দেওয়া মানে অন্যের চেয়ে তাকে বেশি দেওয়া। কাদের তুলনায়? আল-আলামীন, জগৎসমূহ। শব্দটি সমস্ত সৃষ্টিকে বোঝাতে পারে, আবার সব মানবগোষ্ঠীকেও। এখানে কোনটা উদ্দেশ্য, তার উপরই গোটা আয়াতের অর্থ ঝুলে আছে। মুয়াসসার সংক্ষেপে উত্তর দেয়: তোমাদের যুগের জগৎবাসী। শ্রেষ্ঠত্বটা কীভাবে প্রকাশ পেয়েছিল, তাও বলে দেয়: তাদের মধ্যে বহু নবী, আর নাযিল হওয়া কিতাব, যেমন তাওরাত ও ইঞ্জীল।"
+          },
+          {
+            "en": "At-Tabari names the shape of the sentence. Allah, he says, brought out the words and that I preferred you over the worlds in the form of a general statement while meaning something particular. The sense is: I preferred you over the world of those among whom you lived, in their time. Al-Baghawi gives the same gloss even more briefly, the worlds of your time. Al-Qurtubi puts it first too, and adds the reason in a phrase that the early reports will repeat: the people of every age are a world.",
+            "bn": "বাক্যটির গড়ন তাবারী খুলে বলেন। তাঁর ভাষায়, আল্লাহ 'আমি তোমাদের জগৎবাসীর উপর শ্রেষ্ঠত্ব দিয়েছি' কথাটা বলেছেন সাধারণ বক্তব্যের আকারে, কিন্তু উদ্দেশ্য ছিল নির্দিষ্ট। অর্থাৎ: তোমরা যাদের মাঝে বাস করতে, সেই যুগের সেই জগতের উপর আমি তোমাদের শ্রেষ্ঠত্ব দিয়েছি। বাগাভী আরও ছোট করে একই কথা বলেন: তোমাদের যুগের জগৎবাসী। কুরতুবীও প্রথমে এই অর্থই দেন। সঙ্গে কারণটা জুড়ে দেন এক বাক্যে, যা পূর্বসূরিদের বর্ণনায় বারবার আসবে: প্রতিটি যুগের মানুষ নিজেই এক জগৎ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The People of That Age",
+          "bn": "প্রতিটি যুগের নিজস্ব জগৎ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari supports his reading with the early authorities. From Qatada: He preferred them over the world of that time. From Abu l-'Aliya, through ar-Rabi': for what they were given of kingship, messengers and books, over the world of whoever lived in that time, for every time has its world. From Mujahid, by two separate chains: over those among whom they were living. And Ibn Wahb asked Ibn Zayd about the clause, and he answered: the world of the people of that time.",
+            "bn": "তাবারী নিজের ব্যাখ্যার পক্ষে পূর্বসূরিদের কথা আনেন। কাতাদা বলেন: তিনি তাদের শ্রেষ্ঠত্ব দিয়েছিলেন সেই যুগের জগতের উপর। রবী'র সূত্রে আবুল আলিয়া বলেন: রাজত্ব, রাসূল আর কিতাব, যা তাদের দেওয়া হয়েছিল, তার কারণে সেই যুগে যারা ছিল তাদের জগতের উপর। কারণ প্রতিটি যুগের নিজস্ব এক জগৎ আছে। মুজাহিদ থেকে আসে আলাদা দুই সনদে: তারা যাদের মাঝে বাস করত, তাদের উপর। আর ইবন ওয়াহব ইবন যায়দকে এই বাক্যাংশ নিয়ে জিজ্ঞেস করলে তিনি জবাব দেন: সেই যুগের মানুষের জগৎ।"
+          },
+          {
+            "en": "Ibn Kathir brings the same report from Abu l-'Aliya, and says that something similar is reported from Mujahid, ar-Rabi' ibn Anas, Qatada and Isma'il ibn Abi Khalid. Then he states his own position firmly: the verse must be read this way. His reason is a comparison he draws from the Qur'an itself, that the community of Muhammad ﷺ is better than them, and he cites 3:110, You are the best nation brought forth for mankind. He also sets 44:32 and 5:20 beside the verse as parallels.",
+            "bn": "ইবন কাসীরও আবুল আলিয়ার একই বর্ণনা আনেন। তিনি জানান, মুজাহিদ, রবী' ইবন আনাস, কাতাদা আর ইসমাঈল ইবন আবী খালিদ থেকেও এ ধরনের কথা বর্ণিত আছে। তারপর দৃঢ়ভাবে নিজের অবস্থান বলেন: আয়াতটিকে এই অর্থেই নিতে হবে। কারণ হিসেবে তিনি কুরআন থেকেই এক তুলনা টানেন। মুহাম্মাদ ﷺ-এর উম্মত তাদের চেয়ে উত্তম, আর প্রমাণ দেন ৩:১১০ দিয়ে: তোমরা শ্রেষ্ঠ উম্মত, মানুষের জন্য তোমাদের বের করা হয়েছে। আয়াতের পাশে তিনি ৪৪:৩২ ও ৫:২০ আয়াতও সমান্তরাল হিসেবে রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Wider Readings, Questioned",
+          "bn": "আরও বিস্তৃত দুই পাঠ, আপত্তিসহ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir records two other readings and questions both. The first, which he says Fakhr ad-Din ar-Razi relates, keeps all the worlds but narrows the kind of preference: they were favoured over all people in some particular excellence, which does not make them favoured absolutely. Ibn Kathir's comment is brief, fihi nazar, this needs looking into. Ma'arif al-Qur'an allows a limit of either sort, saying the preference was only in certain matters, or only over a large part of mankind, such as the contemporaries of the earlier Israelites.",
+            "bn": "ইবন কাসীর আরও দুটি পাঠ উল্লেখ করেন, আর দুটিতেই আপত্তি তোলেন। প্রথমটি, তাঁর ভাষ্যমতে, ফখরুদ্দীন রাযী বর্ণনা করেছেন। এতে জগৎ পুরোটাই থাকে, তবে শ্রেষ্ঠত্বের ধরন সীমিত হয়ে যায়: কোনো এক বিশেষ গুণে তারা সব মানুষের উপর শ্রেষ্ঠ ছিল, তাতে সর্বতোভাবে শ্রেষ্ঠ হওয়া জরুরি হয় না। ইবন কাসীরের মন্তব্য ছোট: ফীহি নাযার, এ কথা ভেবে দেখার দাবি রাখে। মাআরিফুল কুরআন দুই রকম সীমাই মেনে নেয়। তার মতে শ্রেষ্ঠত্ব ছিল কেবল কিছু বিষয়ে, অথবা কেবল মানুষের এক বড় অংশের উপর, যেমন আগের যুগের ইসরাঈলীদের সমসাময়িকদের উপর।"
+          },
+          {
+            "en": "The second reading keeps all the worlds and the full sense of preference, and grounds it in the prophets. Al-Qurtubi records it after his own gloss, under the words it is said: over all the worlds, by the prophets He placed among them, a distinction belonging to them and to no one else. Ibn Kathir attributes this to al-Qurtubi's tafsir and again says fihi nazar. The worlds, he argues, is general and includes the prophets before them and after them. Ibrahim (AS), the Friend, came before them and is better than all their prophets; Muhammad ﷺ came after them and is better than all creation.",
+            "bn": "দ্বিতীয় পাঠে জগৎও পুরো থাকে, শ্রেষ্ঠত্বও পূর্ণ অর্থে থাকে, আর তার ভিত্তি ধরা হয় নবীদের। কুরতুবী নিজের ব্যাখ্যার পর 'বলা হয়' কথাটি দিয়ে এটি আনেন: সমস্ত জগতের উপর, তাদের মধ্যে যে নবীদের পাঠানো হয়েছিল তাঁদের কারণে। আর এ বৈশিষ্ট্য কেবল তাদের, অন্য কারও নয়। ইবন কাসীর মতটিকে কুরতুবীর তাফসীরের বলে উল্লেখ করে আবারও বলেন: ফীহি নাযার। তাঁর যুক্তি, আল-আলামীন শব্দটি ব্যাপক। তাদের আগের ও পরের নবীরাও এর মধ্যে পড়েন। খলীল ইবরাহীম (আঃ) এসেছিলেন তাদের আগে, আর তিনি তাদের সব নবীর চেয়ে উত্তম। মুহাম্মাদ ﷺ এসেছেন তাদের পরে, আর তিনি সমগ্র সৃষ্টির মধ্যে শ্রেষ্ঠ।"
+          },
+          {
+            "en": "So the sides can be named. At-Tabari, al-Baghawi, the Muyassar, al-Qurtubi in his first gloss and Ibn Kathir read the worlds as the people of that age, with the early reports behind them. A reading Ibn Kathir traces to ar-Razi limits the kind of preference instead of the age. A reading al-Qurtubi relays with it is said extends it to all the worlds through the prophets. Ibn Kathir questions the last two; Ma'arif keeps the first two open. The article reports these positions and takes none of its own.",
+            "bn": "তাহলে পক্ষগুলো চিহ্নিত করা যায়। তাবারী, বাগাভী, মুয়াসসার, প্রথম ব্যাখ্যায় কুরতুবী, আর ইবন কাসীর জগৎ বলতে বোঝেন সেই যুগের মানুষ। তাঁদের পেছনে আছে পূর্বসূরিদের বর্ণনা। ইবন কাসীর যে পাঠ রাযীর দিকে সম্বন্ধ করেন, তা যুগ নয়, শ্রেষ্ঠত্বের ধরনকে সীমিত করে। কুরতুবী 'বলা হয়' দিয়ে যে পাঠ আনেন, তা নবীদের সূত্রে শ্রেষ্ঠত্বকে সব জগতে ছড়িয়ে দেয়। শেষের দুটিতে ইবন কাসীর আপত্তি তোলেন, আর মাআরিফুল কুরআন প্রথম দুটিকে খোলা রাখে। এ প্রবন্ধ মতগুলো শুধু তুলে ধরছে, নিজে কোনো পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seventy Nations, Completed",
+          "bn": "সত্তর উম্মতের পূর্ণতা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari offers a narration as the proof of his reading. He gives it through Bahz ibn Hakim, from his father, from his grandfather Mu'awiya ibn Hayda (RA), by two chains, and draws a conclusion from it: the Children of Israel were not preferred over the community of Muhammad ﷺ, so this clause, and its twin in 45:16, carry the limited sense he has explained. Ibn Kathir relays the same narration from the Musnad and Sunan collections, and says the hadiths on this subject are many and will come at 3:110.",
+            "bn": "নিজের ব্যাখ্যার প্রমাণ হিসেবে তাবারী একটি বর্ণনা আনেন। বাহয ইবন হাকীম তাঁর পিতা থেকে, তিনি দাদা মুআবিয়া ইবন হায়দা (রাঃ) থেকে, দুই সনদে। এ থেকে তাবারী সিদ্ধান্ত টানেন: বানী ইসরাঈলকে মুহাম্মাদ ﷺ-এর উম্মতের উপর শ্রেষ্ঠত্ব দেওয়া হয়নি। তাই এই বাক্যাংশ, আর ৪৫:১৬ আয়াতে তার জোড়া বাক্যাংশ, সেই সীমিত অর্থই বহন করে যা তিনি ব্যাখ্যা করেছেন। ইবন কাসীরও মুসনাদ ও সুনান গ্রন্থগুলো থেকে একই বর্ণনা আনেন। তিনি বলেন, এ বিষয়ে হাদীস অনেক, সেগুলো আসবে ৩:১১০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tirmidhi records it as number 3001. Bahz ibn Hakim narrated from his father, from his grandfather, that he heard the Prophet ﷺ saying, about the words of Allah, You are the best of peoples ever raised up for mankind (3:110): You are the completion of seventy nations, you are the best of them, and the most honourable of them to Allah. At-Tirmidhi calls it hasan, and notes that others narrated it from Bahz without mentioning the verse. Ibn Majah has a close wording at 4288, without a grading.",
+            "bn": "তিরমিযী এটি এনেছেন ৩০০১ নম্বরে। বাহয ইবন হাকীম তাঁর পিতা থেকে, তিনি দাদা থেকে বর্ণনা করেন, দাদা নবী ﷺ-কে আল্লাহর বাণী 'তোমরা শ্রেষ্ঠ উম্মত, মানুষের জন্য তোমাদের বের করা হয়েছে' (৩:১১০) প্রসঙ্গে বলতে শুনেছেন: তোমরা সত্তরটি উম্মতকে পূর্ণ করছ। তোমরা তাদের মধ্যে সর্বোত্তম, আর আল্লাহর কাছে তাদের মধ্যে সবচেয়ে সম্মানিত। তিরমিযী একে হাসান বলেছেন। তিনি এটাও জানান, অন্য অনেকে বাহয থেকে হাদীসটি বর্ণনা করেছেন আয়াতের উল্লেখ ছাড়া। ইবন মাজাহর ৪২৮৮ নম্বরে কাছাকাছি শব্দে বর্ণনাটি আছে, কোনো মান-নির্ণয় ছাড়া।"
+          },
+          {
+            "en": "Notice where the report belongs. At-Tirmidhi attaches it to 3:110, not to this verse; at-Tabari and Ibn Kathir bring it here as supporting evidence for the time-bound reading. None of the tafsirs read here cites a hadith that speaks of 2:47 itself. And the report, like the verse, speaks of a rank Allah assigns. It does not invite anyone to look down on another people, and the condition Ibn Zayd attaches to every such rank, taken up below, applies to this community as much as to the Children of Israel.",
+            "bn": "বর্ণনাটির জায়গা কোথায়, খেয়াল করুন। তিরমিযী এটি যুক্ত করেছেন ৩:১১০ আয়াতের সঙ্গে, এ আয়াতের সঙ্গে নয়। তাবারী আর ইবন কাসীর যুগসীমিত অর্থের সমর্থনে এটিকে এখানে আনেন। এখানে পড়া তাফসীরগুলোর কোনোটিই এমন হাদীস আনেনি, যা সরাসরি ২:৪৭ আয়াত নিয়ে কথা বলে। আর আয়াতের মতো এই বর্ণনাও আল্লাহর দেওয়া এক মর্যাদার কথা বলে। অন্য কোনো জাতিকে হেয় করার আমন্ত্রণ এতে নেই। এমন প্রতিটি মর্যাদার সঙ্গে ইবন যায়দ যে শর্ত জুড়ে দেন, যা নিচে আসছে, তা বানী ইসরাঈলের মতো এই উম্মতের বেলাতেও সমান খাটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Fathers' Honour, the Sons' Debt",
+          "bn": "পূর্বপুরুষের সম্মান, উত্তরসূরির দায়"
+        },
+        "p": [
+          {
+            "en": "The people addressed were not the people preferred. At-Tabari says the verse means I preferred your forebears, and that Allah ascribed to the sons His favours upon their fathers, because the fathers' merits are merits for the sons, and favours upon the fathers are favours upon the sons, since the sons come from the fathers. Al-Baghawi says the same in a sentence: that preference, though it was in the right of the fathers, brings honour to the sons.",
+            "bn": "যাদের ডাকা হচ্ছে, শ্রেষ্ঠত্ব আসলে তাদের দেওয়া হয়নি। তাবারী বলেন, আয়াতের অর্থ: আমি তোমাদের পূর্বপুরুষদের শ্রেষ্ঠত্ব দিয়েছিলাম। বাপ-দাদার উপর করা অনুগ্রহকে আল্লাহ সন্তানদের উপর করা অনুগ্রহ বলেছেন। কারণ পূর্বপুরুষের কীর্তি উত্তরসূরিরও কীর্তি, বাপ-দাদার উপর অনুগ্রহ সন্তানদের উপরও অনুগ্রহ। সন্তানরা তো তাদেরই থেকে এসেছে। বাগাভী একই কথা এক বাক্যে বলেন: সেই শ্রেষ্ঠত্ব বাপ-দাদার প্রাপ্য হলেও তার সম্মান গিয়ে পৌঁছায় সন্তানদের কাছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes the same point and then names the purpose. The verse is addressed to the Jews of the Prophet's time while the blessing had been received by their forefathers; when a man receives a special favour, his children usually share in its benefits. The call to remember is meant, it says, so that recognising the benefits may move them to be thankful to Allah and so to obey Him. On this account the inherited favour arrives with a claim attached: thanks, and the obedience that thanks produces.",
+            "bn": "মাআরিফুল কুরআনও একই কথা বলে, তারপর উদ্দেশ্যটা স্পষ্ট করে। আয়াতের সম্বোধন নবী ﷺ-এর যুগের ইহুদিদের প্রতি, অথচ নিয়ামত পেয়েছিল তাদের পূর্বপুরুষরা। কেউ বিশেষ কোনো অনুগ্রহ পেলে সাধারণত তার সন্তান-সন্ততিও এর সুফল ভোগ করে। মাআরিফুল কুরআনের মতে স্মরণের এই ডাক এজন্য, যাতে উপকারগুলো চিনতে পেরে তারা আল্লাহর শোকর করে, আর সেই শোকর তাদের আনুগত্যের দিকে নিয়ে যায়। এ হিসাবে উত্তরাধিকারে পাওয়া অনুগ্রহ আসে একটা দাবি সঙ্গে নিয়ে: শোকর, আর শোকর থেকে জন্মানো আনুগত্য।"
+          },
+          {
+            "en": "Ibn Zayd, in the report at-Tabari gives, adds the condition. After glossing the worlds as the people of that time, he recited 44:32, We chose them knowingly over the worlds, and said: this is for whoever obeyed Him and followed His command. Then he recited 3:110, addressed to this community, and said the same: this is for whoever obeys Allah, follows His command and avoids what He has forbidden. On his reading, neither people holds its rank by descent; each holds it by obedience.",
+            "bn": "তাবারীর আনা বর্ণনায় ইবন যায়দ এর সঙ্গে শর্তটা জুড়ে দেন। জগৎ মানে সেই যুগের মানুষ, এ কথা বলার পর তিনি ৪৪:৩২ পড়েন: আমি জেনেশুনে তাদের জগৎবাসীর উপর বেছে নিয়েছিলাম। তারপর বলেন: এ তার জন্য, যে তাঁর আনুগত্য করেছে আর তাঁর হুকুম মেনেছে। এরপর তিনি পড়েন ৩:১১০, যার সম্বোধন এই উম্মতের প্রতি, আর একই কথা বলেন: এ তার জন্য, যে আল্লাহর আনুগত্য করে, তাঁর হুকুম মানে আর তাঁর নিষেধ থেকে দূরে থাকে। তাঁর পাঠে কোনো জাতিই বংশের জোরে মর্যাদা ধরে রাখে না। ধরে রাখে আনুগত্যের জোরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Favour, Not a Verdict",
+          "bn": "অনুগ্রহের কথা, রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: a favour Allah gave the Children of Israel in their history, and a call to their descendants in the Prophet's day to remember it. It licenses nothing against any living person or community, and it says nothing about any present-day state or its politics. Where peoples are compared above, the comparison is the commentators' own, reported as theirs. Read with Ibn Zayd's condition, the verse licenses no pride for Muslims either, since 3:110 describes its best nation by what they do.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কেবল সেটুকুই বর্ণনা করে, যা কুরআনের ভাষায় আছে: বানী ইসরাঈলের ইতিহাসে আল্লাহর দেওয়া এক অনুগ্রহ, আর নবী ﷺ-এর যুগে তাদের বংশধরদের প্রতি তা স্মরণ করার ডাক। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। বর্তমান কালের কোনো রাষ্ট্র বা তার রাজনীতি নিয়েও এ আয়াত কিছু বলে না। উপরে জাতিগুলোর যে তুলনা এসেছে, তা তাফসীরকারদের নিজেদের কথা, তাঁদের নামেই উল্লেখ করা হয়েছে। ইবন যায়দের শর্ত মাথায় রাখলে মুসলিমদের অহংকারের অনুমতিও এ আয়াত দেয় না। কারণ ৩:১১০ শ্রেষ্ঠ উম্মতের পরিচয় দেয় তাদের কাজ দিয়ে।"
+          },
+          {
+            "en": "The order of the passage makes the same point without comment. The favour is named in 2:47, and the very next verse turns to a Day when no soul will avail another at all, no compensation will be taken from it, and none will be helped (2:48). Whatever a people inherited, the reckoning that follows is of each soul. Ma'arif discusses intercession at length under that next verse; that discussion belongs to 2:48 and is left there. What 2:47 adds is the memory that should make such a Day feared.",
+            "bn": "অংশটির বিন্যাসও কোনো মন্তব্য ছাড়াই একই কথা বলে। অনুগ্রহের কথা আসে ২:৪৭ আয়াতে। ঠিক পরের আয়াতেই আসে এমন এক দিনের কথা, যেদিন কেউ কারও কোনো কাজে আসবে না, কারও কাছ থেকে বিনিময় নেওয়া হবে না, কেউ সাহায্যও পাবে না (২:৪৮)। কোনো জাতি উত্তরাধিকারে যা-ই পাক, তারপরের হিসাব হবে প্রত্যেকের নিজের। মাআরিফুল কুরআন পরের আয়াতে শাফাআত নিয়ে বিস্তারিত আলোচনা করে। সে আলোচনা ২:৪৮ আয়াতের, তাই এখানে আনা হলো না। ২:৪৭ যা যোগ করে, তা সেই স্মৃতি, যা এমন একটি দিনের ভয় জাগানোর কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gifts That Came Through Others",
+          "bn": "অন্যের হাত ঘুরে আসা দান"
+        },
+        "p": [
+          {
+            "en": "Most of what a Muslim reader holds came the way this favour came, through others: faith taught at home, a name, the words of the prayer, a mosque within walking distance, a printed Qur'an on the shelf. At-Tabari's principle cuts both ways. If favours upon the fathers count as favours upon the sons, then the duty that came with them counts too. Take a single inherited blessing this week and do with it what Ma'arif says remembering is for: thank Allah for it by name, then obey Him where it reaches.",
+            "bn": "একজন মুসলিম পাঠকের হাতে যা আছে, তার বেশির ভাগই এসেছে এই অনুগ্রহের মতো, অন্যের হাত ঘুরে। ঘরে শেখা ঈমান, একটা নাম, নামাযের দোয়া-কালাম, হাঁটা পথের মসজিদ, তাকে রাখা ছাপা কুরআন। তাবারীর নীতি দুদিকেই কাটে। বাপ-দাদার উপর অনুগ্রহ যদি সন্তানের উপরও অনুগ্রহ হয়, তবে তার সঙ্গে আসা দায়ও সন্তানের ঘাড়েই পড়ে। এ সপ্তাহে উত্তরাধিকারে পাওয়া কোনো এক নিয়ামত বেছে নিন। মাআরিফুল কুরআন স্মরণের যে উদ্দেশ্য বলে, তা-ই করুন: নাম ধরে আল্লাহর শোকর করুন, তারপর সেই নিয়ামত যেখানে পৌঁছায়, সেখানে তাঁর আনুগত্য করুন।"
+          },
+          {
+            "en": "Then check the opposite reflex, which the next verse closes off: leaning on a family, a community or a label as if it could carry you on a Day when no soul avails another. The pattern of the passage helps here. 2:52, already treated, names gratitude as the purpose of a pardon; 2:47 asks the same gratitude for a gift received before the reader was born. A favour remembered brings duty, not entitlement, and the remembering starts with the reader, not with someone else's history.",
+            "bn": "এরপর উল্টো প্রবণতাটা যাচাই করুন, যার পথ পরের আয়াতই বন্ধ করে দেয়। পরিবার, সমাজ বা কোনো পরিচয়ের উপর এমনভাবে ভর দেওয়া, যেন যেদিন কেউ কারও কাজে আসবে না, সেদিনও তা আপনাকে পার করে দেবে। এখানে অংশটির ধারাবাহিকতা কাজে আসে। ২:৫২ আয়াত, যা নিয়ে আগেই আলোচনা হয়েছে, ক্ষমার উদ্দেশ্য বলে শোকর। আর ২:৪৭ সেই শোকরই চায় এমন দানের জন্য, যা পাঠকের জন্মের আগেই এসে গিয়েছিল। স্মরণ করা অনুগ্রহ দাবি তৈরি করে না, দায় তৈরি করে। আর সেই স্মরণ শুরু হয় পাঠকের নিজেকে দিয়ে, অন্য কারও ইতিহাস দিয়ে নয়।"
+          },
+          {
+            "en": "Some questions to carry from the verse. Which blessing did I receive through someone else, and have I ever thanked Allah for it in so many words? Where have I treated my family, my circle or my label as a guarantee, when the next verse says no soul will avail another? If the best nation of 3:110 is known by what it does, what did I enjoin, forbid or believe in practice this week? And what am I handing on to those after me: a boast, or a trust?",
+            "bn": "আয়াত থেকে সঙ্গে নেওয়ার মতো কয়েকটি প্রশ্ন। কোন নিয়ামত আমি অন্য কারও মাধ্যমে পেয়েছি, আর স্পষ্ট ভাষায় কখনো কি তার জন্য আল্লাহর শোকর করেছি? পরিবার, আশপাশের মানুষ বা নিজের পরিচয়কে কোথায় আমি নিশ্চয়তা ভেবে বসে আছি, অথচ পরের আয়াত বলছে কেউ কারও কাজে আসবে না? ৩:১১০ যদি শ্রেষ্ঠ উম্মতকে চেনায় তার কাজ দিয়ে, তবে এ সপ্তাহে কাজে-কর্মে আমি কোন ভালোর আদেশ দিয়েছি, কোন মন্দে বাধা দিয়েছি, কোথায় ঈমানের প্রমাণ রেখেছি? আর আমার পরে যারা আসবে, তাদের হাতে আমি কী তুলে দিচ্ছি: গর্ব, নাকি আমানত?"
+          }
+        ]
+      }
+    ]
+  },
   "2:49-50": {
     "sections": [
       {
