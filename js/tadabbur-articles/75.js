@@ -1331,6 +1331,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "75:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Sentence at the Bedside",
+          "bn": "শয্যাপাশের একটি বাক্য"
+        },
+        "p": [
+          {
+            "en": "This verse sits inside one long sentence that runs from 75:26 to 75:30: no, when the soul reaches the collarbones, and it is said, who is a healer, and he is sure that it is the parting, and the shin is wound about the shin, then to your Lord on that Day is the driving. Al-Muyassar reads the five verses as a single scene: the soul reaches the top of the chest, those present ask whether anyone can recite over him and cure him, and the dying man is certain that what has come on him is parting from this world, for he sees the angels of death.",
+            "bn": "আয়াতটি একটি লম্বা বাক্যের ভেতরে বসানো, যা ৭৫:২৬ থেকে ৭৫:৩০ পর্যন্ত চলেছে: কখনো নয়, প্রাণ যখন কণ্ঠার হাড়ে পৌঁছবে, আর বলা হবে, ঝাড়ফুঁক করার কেউ আছে কি, আর সে নিশ্চিত হবে যে এ বিদায়, আর নলা জড়িয়ে যাবে নলার সঙ্গে, সেদিন তোমার রবের দিকেই হবে যাত্রা। মুয়াসসার পাঁচটি আয়াতকে একটিই দৃশ্য হিসেবে পড়ে। প্রাণ বুকের উপরের অংশে উঠে আসে। উপস্থিত লোকেরা একে অন্যকে জিজ্ঞেস করে, এমন কেউ কি আছে যে দোয়া পড়ে তাকে সারিয়ে তুলবে? আর মুমূর্ষু মানুষটি নিশ্চিত হয়ে যায়, তার উপর যা নেমেছে তা দুনিয়া থেকে বিদায়। কারণ মৃত্যুর ফেরেশতাদের সে নিজের চোখে দেখছে।"
+          },
+          {
+            "en": "The at-Tabari text filed under this verse's slot actually glosses the verse before it. Qatada reads zanna there as he became certain that it is the parting. Ibn Zayd explains why a word of supposing is used: no creature of Allah can push death away or deny it, but a sick man does not know whether he will die of this illness or of another, and that is the only doubt here. Then come three Arabic words, wa-ltaffati s-saqu bi-s-saq: and the shin is wound about the shin. Everything below asks what that shin is.",
+            "bn": "এ আয়াতের ঘরে তাবারীর যে লেখা রাখা আছে, তা আসলে আগের আয়াতের ব্যাখ্যা। কাতাদা সেখানে যান্না শব্দের অর্থ করেন: সে নিশ্চিত হলো যে এ বিদায়। অনুমানবাচক শব্দ কেন এল, ইবন যায়দ তা বুঝিয়ে দেন। আল্লাহর কোনো সৃষ্টি মৃত্যুকে ঠেকাতে পারে না, অস্বীকারও করে না। তবে অসুস্থ মানুষ জানে না, এই রোগেই সে মারা যাবে নাকি অন্য কোনো রোগে। সংশয় শুধু এটুকুই। এরপর আসে তিনটি আরবি শব্দ, ওয়াল্তাফ্ফাতিস সাকু বিস সাক: আর নলা জড়িয়ে গেল নলার সঙ্গে। এই নলা আসলে কী, নিচের সব আলোচনা সেই প্রশ্ন নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Arabic Puts a Shin",
+          "bn": "আরবি ভাষায় নলার জায়গা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the word its weight in the language: the Arabs mention the shin only for trials and great hardships. They say the world stood on a shin, and the war stood on a shin, and he quotes a poet who tells someone to be patient, for the war has risen with us on a shin. He adds that this meaning was already discussed at the end of Surat al-Qalam, the surah whose verse 68:42 speaks of a Day when a shin is laid bare. A reader meets the word here already carrying that charge.",
+            "bn": "কুরতুবী শব্দটির ভাষাগত ভার তুলে ধরেন। আরবরা নলার কথা তোলে কেবল বিপদ আর বড় বড় কষ্টের প্রসঙ্গে। তারা বলে, দুনিয়া নলার উপর দাঁড়িয়েছে, যুদ্ধ নলার উপর দাঁড়িয়েছে। একজন কবির পঙ্‌ক্তিও তিনি উদ্ধৃত করেন, যেখানে কবি কাউকে ধৈর্য ধরতে বলছেন, কারণ যুদ্ধ আমাদের নিয়ে নলার উপর খাড়া হয়ে উঠেছে। তিনি আরও জানান, এ অর্থ নিয়ে সূরা আল-কলমের শেষে আগেই আলোচনা হয়ে গেছে। ওই সূরারই ৬৮:৪২ আয়াতে আছে এমন এক দিনের কথা, যেদিন নলা উন্মুক্ত করা হবে। তাই এখানে শব্দটি পাঠকের সামনে আসে আগে থেকেই সেই ভার নিয়ে।"
+          },
+          {
+            "en": "At-Tabari makes the same point from ordinary speech. Of any matter that has grown severe, the Arabs say it has tucked up its garment from its shin, or uncovered its shin. He then explains the verb itself: one of the two hardships has stuck fast to the other, just as a woman whose thighs press against each other is called laffa', from the same idea of things wound tightly together. So the word saq holds two things at once, a limb of the body and a figure for distress, and the commentators divide according to which of the two they see first.",
+            "bn": "তাবারী একই কথা বলেন সাধারণ মানুষের মুখের ভাষা থেকে। কোনো ব্যাপার কঠিন হয়ে উঠলে আরবরা বলে, সে তার নলা থেকে কাপড় গুটিয়ে নিয়েছে, কিংবা নলা খুলে ফেলেছে। এরপর তিনি ক্রিয়াটির ব্যাখ্যা দেন। দুটি কষ্টের একটি আরেকটির গায়ে শক্ত করে লেগে গেছে। যে নারীর দুই ঊরু পরস্পর লেগে থাকে, তাকে বলা হয় লাফ্‌ফা, শক্ত করে জড়িয়ে থাকার একই ধারণা থেকে। ফলে সাক শব্দে একসঙ্গে দুটি জিনিস আছে: শরীরের একটি অঙ্গ, আবার কষ্টের একটি রূপক। কে কোনটিকে আগে দেখেছেন, সেই অনুযায়ী তাফসীরকারদের পথ ভাগ হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Last Day Pressed to First",
+          "bn": "শেষ দিনের গায়ে প্রথম দিন"
+        },
+        "p": [
+          {
+            "en": "The best-known reading comes from Ibn 'Abbas (RA) through 'Ali ibn Abi Talha, and at-Tabari, Ibn Kathir and al-Qurtubi all carry it: it is the last day of this world and the first day of the next, so hardship meets hardship, except for whomever Allah has mercy on. Al-Qurtubi spells out the two hardships: the distress of the death agony joined to the terror of al-muttala', what the soul comes upon once it has passed. On this reading nothing in the verse is about legs at all.",
+            "bn": "সবচেয়ে পরিচিত ব্যাখ্যাটি ইবন আব্বাস (রাঃ)-এর, আলী ইবন আবী তালহার সূত্রে। তাবারী, ইবন কাসীর আর কুরতুবী তিনজনই এটি এনেছেন। এটি দুনিয়ার শেষ দিন আর আখিরাতের প্রথম দিন। তাই কষ্ট গিয়ে মেলে কষ্টের সঙ্গে, তবে আল্লাহ যার উপর রহম করেন সে ছাড়া। কুরতুবী দুটি কষ্টকে নাম ধরে বলেন: মৃত্যুযন্ত্রণার কষ্ট, তার সঙ্গে জুড়ে যায় আল-মুত্তালার ভয়াবহতা। মুত্তালা মানে পার হওয়ার পর প্রাণ যার মুখোমুখি হয়। এই ব্যাখ্যায় আয়াতের কোথাও পায়ের কোনো কথাই নেই।"
+          },
+          {
+            "en": "At-Tabari gives Ibn 'Abbas (RA) in other chains too. Through Abu l-Jawza' he says: this world with the next, in hardship. Through another chain he says this world was wound with the next, that is the shin of this world and of the next, and he asks, have you not heard Him say, to your Lord on that Day is the driving? Ibn Kathir has a shorter form from him: this world and the next were wound about him. At-Tabari lists the same meaning from al-Hasan by way of Qatada, from ad-Dahhak, ar-Rabi' and 'Atiyya.",
+            "bn": "তাবারী ইবন আব্বাস (রাঃ)-এর কথা অন্য সূত্রেও এনেছেন। আবুল জাওযার সূত্রে তিনি বলেন: দুনিয়া আখিরাতের সঙ্গে, কষ্টে। আরেক সূত্রে বলেন, দুনিয়া জড়িয়ে গেল আখিরাতের সঙ্গে, এটাই দুনিয়া আর আখিরাতের নলা। তারপর প্রশ্ন রাখেন: তুমি কি শোননি, তিনি বলছেন, সেদিন তোমার রবের দিকেই যাত্রা? ইবন কাসীর তাঁর কাছ থেকে আরও ছোট একটি রূপ এনেছেন: দুনিয়া আর আখিরাত তাকে জড়িয়ে ধরল। একই অর্থ তাবারী উল্লেখ করেছেন কাতাদার মাধ্যমে হাসান বসরী থেকে, আর দাহহাক, রাবী ও আতিয়্যা থেকে।"
+          },
+          {
+            "en": "The shorter commentaries keep to this line. Al-Muyassar says the hardship of the end of this world was joined to the hardship of the beginning of the next. As-Sa'di says the hardships gathered and wound together, the matter grew great and the distress grew hard, and the soul that had grown used to the body, never once leaving it, was now to be drawn out. Al-Baghawi records Qatada saying hardship with hardship, and 'Ata' saying the hardship of death with the hardship of the next world.",
+            "bn": "সংক্ষিপ্ত তাফসীরগুলোও এই পথেই থাকে। মুয়াসসার বলে, দুনিয়ার শেষের কষ্ট জুড়ে গেল আখিরাতের শুরুর কষ্টের সঙ্গে। সা'দীর ভাষায়, কষ্টগুলো জমা হয়ে একটার সঙ্গে আরেকটা জড়িয়ে গেল, ব্যাপারটা গুরুতর হলো, যন্ত্রণা কঠিন হলো। যে প্রাণ শরীরের সঙ্গে মিশে ছিল, কখনো তাকে ছেড়ে যায়নি, এখন তাকেই বের করে নেওয়ার পালা। বাগাভী কাতাদার কথা লিখেছেন: কষ্টের সঙ্গে কষ্ট। আর আতার কথা: মৃত্যুর কষ্টের সঙ্গে আখিরাতের কষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Ordeal Upon Another",
+          "bn": "বিপদের উপর বিপদ"
+        },
+        "p": [
+          {
+            "en": "Others put the figure in their own words without naming the two worlds. 'Ikrima, in Ibn Kathir, says the great matter with the great matter. Mujahid says trial with trial, a wording found in Ibn Kathir, al-Qurtubi and at-Tabari, and al-Qurtubi explains it: hardships came one after another upon him. Al-Baghawi has Sa'id ibn Jubayr saying the same. As-Suddi, in al-Baghawi, gives it a picture: he does not come out of one distress before a harder one reaches him. At-Tabari adds Abu 'Isa: the matter with the matter.",
+            "bn": "অন্যরা দুই জগতের নাম না নিয়ে নিজের ভাষায় রূপকটি বলেছেন। ইবন কাসীরে ইকরিমার কথা: বড় ব্যাপারের সঙ্গে বড় ব্যাপার। মুজাহিদ বলেন, বিপদের সঙ্গে বিপদ। এ কথা ইবন কাসীর, কুরতুবী আর তাবারী তিনজনের কাছেই আছে। কুরতুবী এর ব্যাখ্যা দেন: একের পর এক কষ্ট তার উপর আসতে থাকল। বাগাভী সাঈদ ইবন জুবাইর থেকেও একই কথা এনেছেন। বাগাভীতে সুদ্দী একটা ছবি এঁকে দেন: এক যন্ত্রণা থেকে বের হওয়ার আগেই তার চেয়ে কঠিন আরেকটা এসে পড়ে। তাবারী আবু ঈসার কথাও যোগ করেন: ব্যাপারের সঙ্গে ব্যাপার।"
+          },
+          {
+            "en": "Mujahid is reported in several forms. In at-Tabari he says the affair of this world was wound with the affair of the next at death, and in another chain, the last day of this world and the first of the next. In al-Baghawi he says life and death came together in him. At-Tabari also records Isma'il ibn Abi Khalid answering a question about the verse with a phrase of a different kind: the work of this world with the work of the next. That wording turns the image from the pain of the hour towards what a person brings to it.",
+            "bn": "মুজাহিদের কথা একাধিক রূপে এসেছে। তাবারীতে তিনি বলেন, মৃত্যুর সময় দুনিয়ার ব্যাপার জড়িয়ে গেল আখিরাতের ব্যাপারের সঙ্গে। আরেক সূত্রে বলেন, দুনিয়ার শেষ দিন আর আখিরাতের প্রথম দিন। বাগাভীতে তাঁর কথা: জীবন আর মৃত্যু তার মধ্যে একসঙ্গে মিলল। তাবারী আরও লিখেছেন, ইসমাঈল ইবন আবী খালিদকে আয়াতটি নিয়ে প্রশ্ন করা হলে তিনি ভিন্ন ধরনের এক উত্তর দেন: দুনিয়ার আমলের সঙ্গে আখিরাতের আমল। এই ভাষ্য ছবিটাকে ওই মুহূর্তের যন্ত্রণা থেকে ঘুরিয়ে দেয় সেদিকে, মানুষ ওই মুহূর্তে কী সঙ্গে নিয়ে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Body Here, the Soul There",
+          "bn": "এখানে দেহ, ওখানে রূহ"
+        },
+        "p": [
+          {
+            "en": "Ad-Dahhak reads the two shins as two preparations happening at once. Two matters gathered upon him: people prepare his body, and the angels prepare his soul. Ibn Kathir and al-Baghawi carry this from him, al-Qurtubi gives it from ad-Dahhak and Ibn Zayd together and calls the two matters severe, and at-Tabari has it from ad-Dahhak in several chains, one of them worded: the people of this world prepare the body, and the people of the next world prepare the soul.",
+            "bn": "দাহহাক দুই নলাকে দেখেন একই সময়ে চলা দুটি প্রস্তুতি হিসেবে। তার উপর দুটি ব্যাপার একসঙ্গে এসে পড়ল: মানুষ তার দেহ প্রস্তুত করছে, আর ফেরেশতারা প্রস্তুত করছেন তার রূহ। ইবন কাসীর আর বাগাভী এ কথা তাঁর কাছ থেকে এনেছেন। কুরতুবী এটি এনেছেন দাহহাক ও ইবন যায়দ দুজনের নামে, আর ব্যাপার দুটিকে বলেছেন কঠিন। তাবারী দাহহাক থেকে এটি কয়েকটি সূত্রে দিয়েছেন। তার একটির ভাষা: দুনিয়ার লোকেরা দেহ প্রস্তুত করে, আর আখিরাতের লোকেরা প্রস্তুত করে রূহ।"
+          },
+          {
+            "en": "The picture is quiet and exact. In the room there is water for washing, cloth for the shroud, relatives making du'a, practical questions about the burial. Alongside all of it, unseen, another preparation is under way. Al-Qurtubi also reports that a group read the two shins in sequence: the first is the disbeliever's soul being tormented as it leaves, and the second is the shin of the resurrection and its hardships. He relays this from unnamed people, and it is one view among several he records.",
+            "bn": "ছবিটা নীরব, কিন্তু নিখুঁত। ঘরে গোসলের পানি, কাফনের কাপড়, আত্মীয়দের দোয়া, দাফন নিয়ে নানা কাজের কথা। এসবের পাশাপাশি, চোখের আড়ালে, চলছে আরেকটি প্রস্তুতি। কুরতুবী আরও জানান, একদল লোক দুই নলাকে পরপর দুটি ধাপ হিসেবে পড়েছেন। প্রথমটি হলো বের হওয়ার সময় কাফিরের রূহের শাস্তি। দ্বিতীয়টি পুনরুত্থানের নলা, তার সব কষ্টসহ। কথাটি তিনি এনেছেন নাম না জানা কিছু লোকের কাছ থেকে। তাঁর উল্লেখ করা অনেকগুলো মতের মধ্যে এটি একটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Legs That Once Roamed",
+          "bn": "যে পা একদিন ঘুরে বেড়াত"
+        },
+        "p": [
+          {
+            "en": "The second group of readings takes the shins as shins. Ash-Sha'bi, in al-Qurtubi, says a person's two shins twist together at death from the severity of the distress, and al-Baghawi gives him briefly: they are his shins at death. At-Tabari carries this from ash-Sha'bi in four chains, and from Abu Malik. Qatada asks, in al-Qurtubi and at-Tabari: have you not seen him, as he nears death, strike a leg against the other? Ma'arif al-Qur'an puts it as restlessness, striking or rubbing a shank against the other.",
+            "bn": "দ্বিতীয় ধারার ব্যাখ্যায় নলা মানে নলাই। কুরতুবীতে শা'বী বলেন, মৃত্যুর সময় প্রচণ্ড যন্ত্রণায় মানুষের দুই নলা পরস্পর মোচড় খেয়ে জড়িয়ে যায়। বাগাভী তাঁর কথা সংক্ষেপে এনেছেন: এ হলো মৃত্যুর সময় তার দুই নলা। তাবারী শা'বী থেকে এ কথা চারটি সূত্রে দিয়েছেন, আবু মালিক থেকেও। কুরতুবী আর তাবারীতে কাতাদা প্রশ্ন রাখেন: তুমি কি তাকে দেখোনি, মৃত্যুর কাছাকাছি এসে সে এক পা দিয়ে অন্য পায়ে আঘাত করে? মাআরিফুল কুরআন একে অস্থিরতা হিসেবে দেখায়: সে এক নলা দিয়ে অন্য নলায় আঘাত করে বা ঘষতে থাকে।"
+          },
+          {
+            "en": "Another wording looks at what the legs can no longer do. Al-Hasan al-Basri, in Ibn Kathir and al-Qurtubi, says his legs have died and no longer carry him, though he used to roam about on them; al-Qurtubi's wording adds that his shins dried. At-Tabari gives almost the same sentence from Qatada. As-Suddi, from Abu Malik, says it means their drying at death, which at-Tabari lists as a view of its own. Ma'arif al-Qur'an adds that a leg laid over the other cannot be moved however much he wants to, naming ash-Sha'bi and al-Hasan for this line.",
+            "bn": "আরেকটি ভাষ্য দেখে, পা দুটো এখন কী আর পারে না। ইবন কাসীর আর কুরতুবীতে হাসান বসরী বলেন, তার পা দুটো মরে গেছে, তারা আর তাকে বইতে পারে না। অথচ এই পায়ে ভর করেই সে ঘুরে বেড়াত। কুরতুবীর ভাষ্যে আরও আছে, তার নলা শুকিয়ে গেছে। তাবারী প্রায় একই বাক্য এনেছেন কাতাদা থেকে। আবু মালিক থেকে সুদ্দী বলেন, এর মানে মৃত্যুর সময় পা দুটো শুকিয়ে যাওয়া। তাবারী এটিকে আলাদা একটি মত হিসেবে রেখেছেন। মাআরিফুল কুরআন আরও বলে, এক পা অন্য পায়ের উপর রাখা থাকলে সে শত চাইলেও তা সরাতে পারে না। এই ধারার ব্যাখ্যায় সেখানে শা'বী ও হাসানের নাম আছে।"
+          },
+          {
+            "en": "A third wording moves past death to the shroud. Al-Qurtubi gives Sa'id ibn al-Musayyib and al-Hasan: they are a person's two shins when they are wound together in the shroud. Al-Baghawi and Ibn Kathir carry the same from al-Hasan, and at-Tabari has it from him in three chains, worded: your two shins when they are wrapped in the shroud. Zayd ibn Aslam, in al-Qurtubi, turns it slightly: the shank of the shroud wound about the shank of the dead man. At-Tabari also gives al-Hasan saying Allah's command wound them.",
+            "bn": "তৃতীয় একটি ভাষ্য মৃত্যু পেরিয়ে চলে যায় কাফন পর্যন্ত। কুরতুবী সাঈদ ইবনুল মুসাইয়্যিব আর হাসান বসরীর কথা এনেছেন: কাফনে যখন দুই নলা একসঙ্গে পেঁচিয়ে বাঁধা হয়। বাগাভী আর ইবন কাসীরও হাসান থেকে একই কথা এনেছেন। তাবারী তাঁর কাছ থেকে এটি তিনটি সূত্রে দিয়েছেন, এই ভাষায়: কাফনে যখন তোমার দুই নলা জড়িয়ে বাঁধা হয়। কুরতুবীতে যায়দ ইবন আসলাম একটু ঘুরিয়ে বলেন: কাফনের নলা জড়িয়ে গেল মৃতের নলার সঙ্গে। তাবারী হাসান থেকে আরও এনেছেন: আল্লাহর হুকুম দুটোকে জড়িয়ে দিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Readings Were Weighed",
+          "bn": "মতগুলো কীভাবে মাপা হলো"
+        },
+        "p": [
+          {
+            "en": "Two verdicts are on record. Al-Qurtubi quotes an-Nahhas: the first saying, hardship joined to hardship, is the best of them. At-Tabari, after listing every view, gives his own: the most correct is that the shin of this world was wound with the shin of the next, the distress of death with the terror of what follows, and the proof is the next verse, to your Lord on that Day is the driving. Ibn Zayd, in at-Tabari, says the scholars held two views, then adds that he has no doubt it is the shin of the next world.",
+            "bn": "দুটি রায় লিপিবদ্ধ আছে। কুরতুবী নাহহাসের কথা উদ্ধৃত করেন: প্রথম মতটি, অর্থাৎ কষ্টের সঙ্গে কষ্ট জুড়ে যাওয়া, সবগুলোর মধ্যে উত্তম। তাবারী সব মত গুনিয়ে নিজের রায় দেন। তাঁর মতে সবচেয়ে সঠিক হলো, দুনিয়ার নলা জড়িয়ে গেল আখিরাতের নলার সঙ্গে, মৃত্যুযন্ত্রণার কষ্ট জুড়ল পরের ভয়াবহতার সঙ্গে। প্রমাণ পরের আয়াত: সেদিন তোমার রবের দিকেই যাত্রা। তাবারীতে ইবন যায়দ জানান, আলেমদের দুটি মত ছিল। তারপর যোগ করেন, এটি যে আখিরাতের নলা, তাতে তাঁর কোনো সন্দেহ নেই।"
+          },
+          {
+            "en": "Ibn Zayd's reasoning leans on the same next verse: once the next world was wound with this world, the driving was to Allah. Al-Qurtubi too points to 75:30 as the proof for Ibn 'Abbas's reading. Yet the literal side is not a stray voice. Ibn Kathir lists both kinds of saying without a verdict, and Ma'arif al-Qur'an sets them side by side and closes with and Allah knows best. Al-Hasan and Qatada each appear on both sides, in different chains. None of the tafsir fetched for this verse attaches a hadith to it.",
+            "bn": "ইবন যায়দের যুক্তিও দাঁড়িয়ে আছে পরের আয়াতের উপর। আখিরাত যখন দুনিয়ার সঙ্গে জড়িয়ে গেল, তখন যাত্রা হলো আল্লাহর দিকে। কুরতুবীও ইবন আব্বাস (রাঃ)-এর ব্যাখ্যার প্রমাণ হিসেবে ৭৫:৩০ আয়াতকেই দেখান। তবু আক্ষরিক ব্যাখ্যাটি দলছুট কোনো মত নয়। ইবন কাসীর কোনো রায় না দিয়ে দুই ধরনের কথাই তুলে ধরেন। মাআরিফুল কুরআন দুটোকে পাশাপাশি রেখে শেষ করে, আল্লাহই ভালো জানেন বলে। হাসান বসরী আর কাতাদা, দুজনেই ভিন্ন ভিন্ন সূত্রে দুই পক্ষেই আছেন। এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Legs Still Walk",
+          "bn": "পা যতদিন চলে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an reads the passage as a call to look at a person's own approaching death. Man forgets it until the soul is at his throat, the healers fail, and people look for someone to recite over him. At this juncture, Ma'arif says, neither his repentance nor a righteous deed is accepted, and so a wise person makes amends before the moment comes. The next verse, 75:31, names what the man in this scene left undone, and it is treated in its own place; this verse holds only the hour itself.",
+            "bn": "মাআরিফুল কুরআন এই অংশকে পড়ে নিজের ঘনিয়ে আসা মৃত্যুর দিকে তাকানোর ডাক হিসেবে। প্রাণ গলায় না আসা পর্যন্ত মানুষ মৃত্যুকে ভুলে থাকে। চিকিৎসকেরা হার মানে, লোকে ঝাড়ফুঁকের কাউকে খোঁজে। মাআরিফের কথায়, এই মুহূর্তে তার তওবাও কবুল হয় না, কোনো নেক আমলও না। তাই বুদ্ধিমান মানুষ সেই মুহূর্ত আসার আগেই নিজেকে শুধরে নেয়। পরের আয়াত ৭৫:৩১ বলে দেয়, এ দৃশ্যের মানুষটি কী কী করেনি। সে আলোচনা তার নিজের জায়গায়। এ আয়াত ধরে রাখে কেবল ওই মুহূর্তটুকু।"
+          },
+          {
+            "en": "The passage turns in 75:31 and 75:32 to one who neither affirmed nor prayed, but denied and turned away. The verse describes the deathbed the text describes. It licenses no verdict on any particular dying person or any community, and a hard death, restless legs or a long agony are not a reading of anyone's end. Ibn 'Abbas (RA) built the exception into his own words: hardship meets hardship, except for the one on whom Allah has mercy. Whoever sits by a dying person brings that mercy to mind, not a judgement.",
+            "bn": "৭৫:৩১ ও ৭৫:৩২ আয়াতে বক্তব্য ঘুরে যায় এমন একজনের দিকে, যে বিশ্বাসও করেনি, নামাযও পড়েনি, বরং অস্বীকার করেছে আর মুখ ফিরিয়ে নিয়েছে। আয়াতটি সেই মৃত্যুশয্যারই বর্ণনা দেয়, যা কুরআন বর্ণনা করেছে। কোনো নির্দিষ্ট মুমূর্ষু মানুষ বা কোনো সম্প্রদায় সম্পর্কে রায় দেওয়ার অনুমতি এ আয়াত দেয় না। কঠিন মৃত্যু, অস্থির পা কিংবা দীর্ঘ যন্ত্রণা কারও পরিণতির সংকেত নয়। ইবন আব্বাস (রাঃ) নিজের কথার ভেতরেই ব্যতিক্রমটি রেখে দিয়েছেন: কষ্ট কষ্টের সঙ্গে মেলে, তবে আল্লাহ যার উপর রহম করেন সে ছাড়া। মৃত্যুপথযাত্রীর পাশে যিনি বসেন, তিনি সেই রহমতের কথাই মনে আনেন, রায় নয়।"
+          },
+          {
+            "en": "What remains is practical. The legs that will one day lie still side by side are carrying us now, to work, to family, to the masjid, or to places we would rather not be found. Every reading of the verse agrees that the hour arrives and that what follows it belongs to Allah. The time to choose the road, to repay a debt, to ask someone's pardon, to stand in prayer, is while the shins still walk. Each step taken now is one fewer thing to wish undone on that bed.",
+            "bn": "বাকি থাকে কাজের কথা। যে পা দুটো একদিন পাশাপাশি নিথর পড়ে থাকবে, তারাই এখন আমাদের বইছে। কাজে, পরিবারের কাছে, মসজিদে, আবার এমন জায়গাতেও, যেখানে কেউ আমাদের দেখে ফেলুক তা আমরা চাই না। আয়াতের সব ব্যাখ্যা এক জায়গায় একমত: সেই মুহূর্ত আসবেই, আর তার পরের সবকিছু আল্লাহর হাতে। পথ বেছে নেওয়া, ঋণ শোধ করা, কারও কাছে মাফ চাওয়া, নামাযে দাঁড়ানো, এসবের সময় এখনই, পা যতদিন চলে। এখন নেওয়া প্রতিটি পদক্ষেপ মানে সেই বিছানায় শুয়ে আফসোস করার একটি কারণ কমে যাওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "75:31": {
     "sections": [
       {

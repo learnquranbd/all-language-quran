@@ -40047,6 +40047,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "There will be no mountain to run to on that Day, so make Allah your refuge now, while turning to Him still changes where you will settle.",
     "lessonBn": "সেদিন ছুটে গিয়ে ওঠার মতো কোনো পাহাড় থাকবে না। তাই আল্লাহকেই এখন আশ্রয় বানান, যখন তাঁর দিকে ফেরা এখনো ঠিক করে দিতে পারে আপনার শেষ ঠিকানা।"
+  },
+  "75:29": {
+    "reflectionEn": "The room has gone quiet. The soul has climbed to the collarbones, someone has asked who can cure him, and he himself knows this is the parting. Then three short words: the shin is wound about the shin. Legs that carried him everywhere lie still, or twist against each other, or are wrapped side by side in a shroud. Many read the shin as hardship as well: the last day of this world pressing against the first day of the next, one distress meeting another. Either way, the scene belongs to no stranger. Every life reaches this bed. What am I sending ahead while my legs still carry me, and would I want them to carry me where they are taking me today?",
+    "reflectionBn": "ঘরটা চুপ হয়ে গেছে। প্রাণ উঠে এসেছে কণ্ঠার হাড় পর্যন্ত। কেউ একজন জিজ্ঞেস করেছে, তাকে বাঁচানোর কেউ আছে কি? আর সে নিজেও বুঝে গেছে, এবার বিদায়। তারপর ছোট্ট তিনটি শব্দ: পায়ের নলা জড়িয়ে গেল পায়ের নলার সঙ্গে। যে পা দুটো তাকে সারা জীবন সবখানে নিয়ে গেছে, সে দুটো এখন নিথর। হয়তো একটা আরেকটার গায়ে মোচড় খায়, হয়তো কাফনে পাশাপাশি পেঁচিয়ে বাঁধা হয়। অনেকে নলা বলতে কষ্টও বুঝেছেন: দুনিয়ার শেষ দিন চেপে বসে আখিরাতের প্রথম দিনের উপর, এক যন্ত্রণা গিয়ে মেলে আরেক যন্ত্রণায়। যেভাবেই পড়ি, দৃশ্যটা অচেনা কারও নয়। প্রতিটি জীবন এই বিছানায় এসে পৌঁছায়। পা দুটো যতদিন আমাকে বইছে, ততদিনে আমি সামনে কী পাঠাচ্ছি? আর আজ তারা আমাকে যেখানে নিয়ে যাচ্ছে, সেখানেই কি আমি যেতে চাইতাম?",
+    "pointsEn": [
+      "If my legs stopped carrying me tonight, where would I wish they had last taken me?",
+      "What good am I postponing because I assume there will always be a later?",
+      "Which hardship of this world do I treat as the worst there is, and do I ever weigh it against the one that follows it?",
+      "Is there someone I have wronged whom I am leaving to a sickbed to set right?",
+      "When I sit beside someone who is dying, do I bring mercy and du'a, or only my own fear and my own verdicts?"
+    ],
+    "pointsBn": [
+      "আজ রাতেই যদি পা দুটো আমাকে বইতে না পারে, শেষবার তারা আমাকে কোথায় নিয়ে গেলে আমি খুশি হতাম?",
+      "পরে তো সময় থাকবেই, এই ভরসায় কোন ভালো কাজটা আমি ফেলে রাখছি?",
+      "দুনিয়ার কোন কষ্টকে আমি সবচেয়ে বড় কষ্ট ভাবি? তার পরে যে কষ্ট আসছে, তার সঙ্গে কি কখনো মেপে দেখেছি?",
+      "এমন কেউ কি আছে যার উপর আমি অন্যায় করেছি, আর মিটমাটটা রেখে দিয়েছি মৃত্যুশয্যার জন্য?",
+      "মৃত্যুপথযাত্রী কারও পাশে বসলে আমি কি রহমতের কথা আর দোয়া নিয়ে যাই, নাকি শুধু নিজের ভয় আর নিজের রায়?"
+    ],
+    "lessonEn": "The legs that carry you today will one day lie still side by side, so walk them now towards what you will be glad to meet beyond that bed.",
+    "lessonBn": "আজ যে পা দুটো আপনাকে বইছে, একদিন তারা পাশাপাশি নিথর পড়ে থাকবে। তাই এখনই তাদের সেই পথে চালান, যার শেষে যা পাবেন তাতে আপনি খুশি হবেন।"
   }
 };
 
