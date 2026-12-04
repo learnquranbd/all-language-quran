@@ -12111,6 +12111,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:198": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Word Turns the Scene",
+          "bn": "এক শব্দে দৃশ্যের মোড়"
+        },
+        "p": [
+          {
+            "en": "Lakini alladhina ittaqaw rabbahum: but those who feared their Lord. The verse opens on a turn. The two verses before it, 3:196 and 3:197, warn the listener not to be deceived by the disbelievers moving about through the land: it is a small enjoyment, then Hell is their refuge, and a wretched resting place. Ibn Kathir reads the order plainly: having described the disbelievers' state in this world and their end in the Fire, Allah says this next. In Arabic the verse runs to twenty-one words, and its main terms answer the two verses before it.",
+            "bn": "লাকিনিল্লাযীনাত্তাকাও রব্বাহুম: কিন্তু যারা তাদের রবকে ভয় করেছে। আয়াতটি শুরু হয় একটা মোড় দিয়ে। এর আগের দুই আয়াত, ৩:১৯৬ ও ৩:১৯৭, শ্রোতাকে সতর্ক করে: দেশে দেশে কাফিরদের অবাধ চলাফেরা যেন ধোঁকা না দেয়। ওটা সামান্য ভোগ, তারপর তাদের ঠিকানা জাহান্নাম, আর তা কতই না নিকৃষ্ট বিশ্রামস্থল। ইবন কাসীর এই ক্রমটা সহজভাবেই পড়েন। দুনিয়াতে কাফিরদের অবস্থা আর আগুনে তাদের পরিণতির কথা বলার পর আল্লাহ এ আয়াত বলেছেন। আরবিতে আয়াতটি একুশ শব্দের, আর এর মূল শব্দগুলো আগের দুই আয়াতের কথার জবাব দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi names the device. Lakin here is an istidrak, a correction that follows words carrying the sense of a negation: the disbelievers have no great benefit in their moving about the land, but the God-fearing have the great benefit and the lasting stay. He adds that Yazid ibn al-Qa'qa' read lakinna, with a doubled nun. Ma'arif al-Qur'an, taking 3:195 to 3:199 as one passage, says this fourth verse restates the promise of Paradise's lasting blessings for believers who keep fearing Allah.",
+            "bn": "কুরতুবী এই কৌশলের নাম বলে দেন। এখানে লাকিন হলো ইসতিদরাক, অর্থাৎ এমন কথার পর সংশোধন, যার ভেতরে না-বাচক অর্থ ছিল। দেশে দেশে ঘুরে বেড়িয়ে কাফিরদের বড় কোনো লাভ নেই, কিন্তু মুত্তাকীদের জন্য আছে বড় লাভ আর চিরস্থায়ী বাস। তিনি আরও জানান, ইয়াযীদ ইবনুল কা'কা' নূনে তাশদীদ দিয়ে লাকিন্না পড়েছেন। মাআরিফুল কুরআন ৩:১৯৫ থেকে ৩:১৯৯ পর্যন্ত আয়াতগুলোকে একটি অংশ ধরে পড়ে। তার মতে এই চতুর্থ আয়াতটি আবার মনে করিয়ে দেয়, যে মুমিনরা সবসময় আল্লাহকে ভয় করে চলে, তাদের জন্য জান্নাতের স্থায়ী নিয়ামতের ওয়াদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Staying Where Rivers Run",
+          "bn": "নদীর ধারে চিরকালের বাস"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses each phrase in turn. Those who feared their Lord feared Him through obeying Him and following what pleases Him, doing what He commanded and avoiding what He forbade. Jannat are gardens, basatin. Khalidina fiha means remaining in them forever. Al-Muyassar gives the same sense of taqwa, fear of their Lord shown in carrying out His commands and keeping away from His prohibitions, and adds a picture: gardens with rivers running beneath their trees, which are their lasting home, and they do not leave it.",
+            "bn": "তাবারী একের পর এক প্রতিটি অংশের ব্যাখ্যা দেন। যারা রবকে ভয় করেছে, তারা তাঁকে ভয় করেছে আনুগত্য দিয়ে আর তাঁর সন্তুষ্টির পথ ধরে, তিনি যা আদেশ করেছেন তা পালন করে আর যা নিষেধ করেছেন তা থেকে দূরে থেকে। জান্নাত মানে বাগান, বাসাতীন। খালিদীনা ফীহা মানে সেখানে চিরকাল থেকে যাওয়া। মুয়াসসার তাকওয়ার একই অর্থ দেয়: রবকে ভয় করা, যা দেখা যায় তাঁর আদেশ পালনে আর নিষেধ এড়িয়ে চলায়। সঙ্গে একটা ছবিও যোগ করে: বাগানের গাছের নিচ দিয়ে নদী বয়ে যায়, সেটাই তাদের স্থায়ী ঠিকানা, সেখান থেকে তারা আর বের হবে না।"
+          },
+          {
+            "en": "Set beside 3:196 and 3:197, the pairing is close. There the disbelievers move about the land; here the God-fearing remain. There the enjoyment is small; here the gardens are lasting. There the end is a refuge in Hell and a wretched resting place; here it is a reception from Allah. At-Tabari draws the same line when he explains the verse's last clause: what the disbelievers move about in will pass away and perish, a small and paltry enjoyment, while what Allah keeps of His honour for the righteous remains, neither perishing nor passing.",
+            "bn": "৩:১৯৬ ও ৩:১৯৭ আয়াতের পাশে রাখলে জোড়গুলো স্পষ্ট হয়ে ওঠে। সেখানে কাফিররা দেশে দেশে ঘুরে বেড়ায়, এখানে মুত্তাকীরা স্থির হয়ে থাকে। সেখানে ভোগ সামান্য, এখানে বাগান স্থায়ী। সেখানে শেষ ঠিকানা জাহান্নাম আর নিকৃষ্ট বিশ্রামস্থল, এখানে আল্লাহর পক্ষ থেকে আপ্যায়ন। আয়াতের শেষ অংশের ব্যাখ্যায় তাবারীও একই রেখা টানেন। কাফিররা যার মধ্যে ঘোরাফেরা করে, তা চলে যাবে, ফুরিয়ে যাবে। তা সামান্য আর তুচ্ছ ভোগ। আর নেককারদের জন্য আল্লাহ যে সম্মান রেখে দিয়েছেন, তা থেকে যাবে, কখনো ফুরাবে না, চলেও যাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nuzul, Readied for a Guest",
+          "bn": "নুযুল: মেহমানের জন্য আয়োজন"
+        },
+        "p": [
+          {
+            "en": "Nuzulan min 'indi Llah: as nuzul from Allah. Ibn Kathir gives one word for it, diyafa, hospitality from Allah. Al-Qurtubi explains that nuzul is what is made ready for the nazil, and the nazil is the guest. He quotes a poet: the guest of a people is the greatest of them in rights, and Allah's right lies within the guest's right. At-Tabari reads the word through its verb: Allah lodging them in the gardens, a place in which they are lodged. Al-Muyassar's phrase, their lasting home, sits close to this. Each picture is of arrival and of being received.",
+            "bn": "নুযুলান মিন ইনদিল্লাহ: আল্লাহর পক্ষ থেকে নুযুল হিসেবে। ইবন কাসীর এর অর্থ দেন একটি শব্দে, দিয়াফা, অর্থাৎ আল্লাহর পক্ষ থেকে মেহমানদারি। কুরতুবী বুঝিয়ে বলেন, নাযিলের জন্য যা প্রস্তুত রাখা হয় তা-ই নুযুল, আর নাযিল মানে মেহমান। তিনি এক কবির পঙক্তি আনেন: কোনো গোত্রের মেহমানের হকই তাদের মধ্যে সবচেয়ে বড়, আর আল্লাহর হকও মেহমানের হকের ভেতরেই। তাবারী শব্দটি পড়েন এর ক্রিয়ামূল ধরে: আল্লাহ তাদের বাগানে এনে নামান, আর সেখানেই তারা অবস্থান করে। মুয়াসসারের কথা, তাদের স্থায়ী ঠিকানা, এর খুব কাছাকাছি। সবগুলো ছবিতেই আছে এসে পৌঁছানো আর সাদরে বরণ।"
+          },
+          {
+            "en": "Not every commentator stops at hospitality. Al-Baghawi glosses nuzulan as recompense and reward, jaza'an wa-thawaban, and al-Qurtubi relays the same from al-Harawi: nuzulan from Allah means reward. Al-Qurtubi also records a view, introduced with it is said, that it means provision, rizq, and notes that nuzl is used for yield as well, as in food with much nuzl. The meanings lie close together: a reward given the way a host gives, provision laid out for one who has come. The emphases differ, and each belongs to the one who gave it.",
+            "bn": "সব তাফসীরকার মেহমানদারিতে থামেন না। বাগাভী নুযুলানের অর্থ করেন প্রতিদান ও পুরস্কার, জাযাআন ওয়া সাওয়াবান। কুরতুবীও হারাভী থেকে একই কথা আনেন: আল্লাহর পক্ষ থেকে নুযুল মানে সওয়াব। কুরতুবী 'বলা হয়' দিয়ে আরেকটি মতও লেখেন: এর অর্থ রিযক, জীবিকা। তিনি জানান, নুযুল শব্দটি বাড়তি ফলন বা বরকত অর্থেও আসে, যেমন বলা হয়, অমুক খাবারে নুযুল বেশি। অর্থগুলো একে অপরের খুব কাছে। মেজবান যেভাবে দেয় সেভাবে দেওয়া পুরস্কার, কিংবা আগত মানুষের সামনে সাজানো রিযক। তবে কে কোন দিকে জোর দিয়েছেন, তা আলাদা, আর প্রতিটি মত যাঁর, তাঁরই।"
+          },
+          {
+            "en": "The word's grammar is discussed too. At-Tabari says nuzulan is in the accusative by way of tafsir, explaining the gardens, as in the sayings: you have gardens with Allah as a reward, or this is yours as a gift. Al-Qurtubi reports that the Basran grammarians treat nuzulan like thawaban, that al-Kisa'i takes it as a verbal noun, and that al-Farra' calls it explanatory. Al-Baghawi adds, with it is said, that the sense is: He made that a nuzul. Al-Qurtubi also records that al-Hasan and an-Nakha'i read nuzlan, lightening the zay to avoid two dammas, while the others read it full.",
+            "bn": "শব্দটির ব্যাকরণ নিয়েও আলোচনা আছে। তাবারী বলেন, নুযুলান যবরযুক্ত হয়েছে তাফসীর হিসেবে, অর্থাৎ বাগানগুলোর ব্যাখ্যা দিতে। যেমন বলা হয়, আল্লাহর কাছে তোমার জন্য পুরস্কার হিসেবে বাগান আছে, কিংবা এটা তোমার জন্য উপহার। কুরতুবী জানান, বসরার ব্যাকরণবিদেরা নুযুলানকে সাওয়াবানের মতো ধরেন, কিসাঈ একে মাসদার বা ক্রিয়াবাচক বিশেষ্য ধরেন, আর ফাররা একে বলেন ব্যাখ্যামূলক। বাগাভী 'বলা হয়' দিয়ে যোগ করেন, অর্থ হলো: তিনি সেটাকে নুযুল বানিয়েছেন। কুরতুবী আরও লেখেন, দুই পেশ ভারী লাগে বলে হাসান ও নাখঈ যা হালকা করে নুযলান পড়েছেন, আর বাকিরা পুরোটা পড়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gift at the Gate",
+          "bn": "প্রবেশের মুহূর্তের উপহার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then offers a suggestion of his own, marked with perhaps, and Allah knows best: that the nuzul may be what is described in a hadith of Thawban, the freed slave of the Messenger of Allah ﷺ, in Sahih Muslim. In Muslim's long narration (315), a rabbi asks a series of questions. Among them: who will be the first to cross, and what their gift, tuhfa, will be when they enter Paradise. The answers name the poor among the emigrants, then the extra lobe of the fish's liver, an ox of Paradise slaughtered for them, and a drink from a spring there called Salsabil.",
+            "bn": "এরপর কুরতুবী নিজের একটি প্রস্তাব দেন, 'হয়তো' আর 'আল্লাহই ভালো জানেন' বলে সাবধানে। তাঁর মতে নুযুল হয়তো সেটাই, যার বর্ণনা আছে সহীহ মুসলিমে রাসূলুল্লাহ ﷺ-এর মুক্ত করা গোলাম সাওবান (রাঃ)-এর হাদীসে। মুসলিমের দীর্ঘ বর্ণনায় (৩১৫) এক ইহুদি আলেম একের পর এক প্রশ্ন করেন। তার মধ্যে আছে: কারা প্রথম পার হবে, আর জান্নাতে ঢোকার সময় তাদের তুহফা বা উপহার কী হবে। উত্তরে আসে মুহাজিরদের দরিদ্ররা, তারপর মাছের কলিজার বাড়তি অংশ, তাদের জন্য জবাই করা জান্নাতের একটি ষাঁড়, আর সেখানকার সালসাবীল নামের ঝর্ণা থেকে পানীয়।"
+          },
+          {
+            "en": "Al-Qurtubi explains the link. The linguists say a tuhfa is the fruit or delicacy with which a person is honoured, and he says this agrees with what he said of nuzul. The connection is his reasoning, offered tentatively; Muslim records the hadith without tying it to 3:198. No fetched commentary attaches a hadith that explains this verse directly, so the hadith here illustrates and does not decide. What it shows is how al-Qurtubi heard the word: a first welcome set before those who have just arrived.",
+            "bn": "সংযোগটা কুরতুবী নিজেই ব্যাখ্যা করেন। ভাষাবিদদের মতে তুহফা হলো সেই ফল বা উপাদেয় খাবার, যা দিয়ে কাউকে সম্মান জানানো হয়। তিনি বলেন, নুযুল সম্পর্কে তিনি যা বলেছেন, তার সঙ্গে এটা মিলে যায়। সংযোগটা তাঁর নিজের যুক্তি, তাও সতর্কভাবে বলা। মুসলিম হাদীসটি ৩:১৯৮ আয়াতের সঙ্গে জুড়ে দেননি। এ আয়াতের সরাসরি ব্যাখ্যা দেয় এমন কোনো হাদীস সংগৃহীত তাফসীরগুলোর কোনোটিতে নেই। তাই এখানে হাদীসটি উদাহরণ, ফয়সালা নয়। এতে বোঝা যায় কুরতুবী শব্দটিকে কীভাবে শুনেছেন: সদ্য পৌঁছানো মানুষদের সামনে সাজানো প্রথম আপ্যায়ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better Than What, Exactly",
+          "bn": "ঠিক কীসের চেয়ে উত্তম"
+        },
+        "p": [
+          {
+            "en": "Wa ma 'inda Llahi khayrun lil-abrar: and what is with Allah is better for the righteous. The verse says 'inda Llah twice: the reception is from Allah, and what is with Allah is better. At-Tabari reads the first as from Allah's side, from His honouring of them and His gifts to them. The second he fills with life, honour and a good return, better than what the disbelievers move about in. Al-Qurtubi likewise says better than what the disbelievers move about in in this world, and al-Muyassar, greater and more excellent than the worldly bliss they go about in.",
+            "bn": "ওয়া মা ইনদাল্লাহি খাইরুল লিল আবরার: আর আল্লাহর কাছে যা আছে, তা নেককারদের জন্য উত্তম। আয়াতে ইনদাল্লাহ কথাটা আসে দুবার। আপ্যায়ন আল্লাহর পক্ষ থেকে, আর আল্লাহর কাছে যা আছে তা উত্তম। প্রথমটির অর্থ তাবারী করেন: আল্লাহর দিক থেকে, তাঁর দেওয়া সম্মান আর দান থেকে। দ্বিতীয়টিকে তিনি ভরে দেন জীবন, সম্মান আর উত্তম প্রত্যাবর্তন দিয়ে, যা কাফিরদের ঘোরাফেরার সবকিছুর চেয়ে উত্তম। কুরতুবীও বলেন, দুনিয়াতে কাফিররা যার মধ্যে ঘোরাফেরা করে, তার চেয়ে উত্তম। আর মুয়াসসারের ভাষায়, দুনিয়ার যে নিয়ামতে তারা ঘুরে বেড়ায়, তার চেয়ে বড় ও শ্রেষ্ঠ।"
+          },
+          {
+            "en": "Al-Baghawi frames it more widely: better than the goods of this world, min mata' ad-dunya, without limiting it to the disbelievers' share. Under the verse he cites, through al-Bukhari, 'Umar ibn al-Khattab's account of finding the Prophet ﷺ in an upper room lying on a bare mat, its marks pressed into his side, and of weeping as he thought of Chosroes and Caesar, and the Prophet's reply weighing this world against the Hereafter. In al-Bukhari (4913) the scene sits inside a much longer narration, and al-Baghawi cites it without calling it the verse's occasion.",
+            "bn": "বাগাভী তুলনাটা আরও বড় পরিসরে রাখেন: দুনিয়ার সব ভোগ্যবস্তুর চেয়ে উত্তম, মিন মাতাইদ দুনইয়া। কাফিরদের ভাগের মধ্যে তিনি একে সীমিত রাখেন না। এ আয়াতের অধীনে তিনি বুখারীর সূত্রে উমার ইবনুল খাত্তাব (রাঃ)-এর বর্ণনা আনেন। উপরের এক কামরায় গিয়ে তিনি দেখেন, নবী ﷺ খালি চাটাইয়ের উপর শুয়ে আছেন, পাঁজরে চাটাইয়ের দাগ বসে গেছে। কিসরা ও কায়সারের কথা মনে করে উমার (রাঃ) কেঁদে ফেলেন, আর নবী ﷺ-এর জবাবে দুনিয়া ও আখিরাতকে পাশাপাশি মাপা হয়। বুখারীতে (৪৯১৩) দৃশ্যটি অনেক দীর্ঘ এক বর্ণনার ভেতরে আছে। বাগাভী এটাকে আয়াত নাযিলের উপলক্ষ বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Abrar, Described Four Ways",
+          "bn": "আবরারের চার রকম পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Who are the abrar? At-Tabari says they are the people of obedience to Allah, and he cites Ibn Zayd on this very phrase: better for whoever obeys Allah. As-Sa'di looks inward: they are those whose hearts were dutiful, so their words and deeds were dutiful too, and al-Barr, the Merciful, rewarded them from His kindness with a great reward, a vast gift and a lasting triumph. The same word closes the prayer of 3:193, cause us to die among the abrar, so this verse tells those who prayed it what the abrar will find.",
+            "bn": "আবরার কারা? তাবারী বলেন, তারা আল্লাহর আনুগত্যকারী মানুষ। এই অংশের ব্যাখ্যায় তিনি ইবন যায়দের কথাও আনেন: উত্তম তার জন্য, যে আল্লাহর আনুগত্য করে। সা'দী তাকান ভেতরের দিকে। তাঁর মতে আবরার তারা, যাদের অন্তর ছিল নেক, তাই তাদের কথা আর কাজও নেক হয়েছে। আর পরম দয়ালু আল-বার্র নিজের অনুগ্রহ থেকে তাদের দিয়েছেন বিরাট প্রতিদান, বিপুল দান আর চিরস্থায়ী সাফল্য। ৩:১৯৩ আয়াতের দোয়া শেষ হয় এই শব্দেই: আবরারের সঙ্গে আমাদের মৃত্যু দাও। তাই যারা সেই দোয়া করেছে, এ আয়াত তাদের জানিয়ে দেয় আবরার কী পাবে।"
+          },
+          {
+            "en": "Ibn Kathir relays a narrower explanation. Ibn Abi Hatim reports from Ibn 'Umar: Allah named them abrar only because they were dutiful to fathers and to sons; just as your parents have a right over you, your child has a right over you too. Ibn Kathir notes that Ibn Marduwayh carries a version through 'Abd Allah ibn 'Amr ibn al-'As raised to the Prophet ﷺ, and he judges the version that stops at Ibn 'Umar to be more likely. That raised version is only mentioned here; the saying is given as Ibn 'Umar's own.",
+            "bn": "ইবন কাসীর এর চেয়ে সুনির্দিষ্ট একটি ব্যাখ্যা আনেন। ইবন আবী হাতিম ইবন উমার (রাঃ) থেকে বর্ণনা করেন: আল্লাহ তাদের আবরার নাম দিয়েছেন, কারণ তারা পিতাদের প্রতি আর সন্তানদের প্রতি কর্তব্য পালন করেছে। তোমার উপর যেমন তোমার মা-বাবার হক আছে, তেমনি তোমার সন্তানেরও তোমার উপর হক আছে। ইবন কাসীর জানান, ইবন মারদুওয়াইহ আবদুল্লাহ ইবন আমর ইবনুল আস (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো একটি ভাষ্য এনেছেন। তবে ইবন কাসীরের বিচারে ইবন উমার (রাঃ)-এ থেমে যাওয়া ভাষ্যটিই বেশি সম্ভাব্য। নবী ﷺ পর্যন্ত পৌঁছানো ভাষ্যটির এখানে শুধু উল্লেখ, কথাটি ইবন উমার (রাঃ)-এর নিজের বলেই আনা হলো।"
+          },
+          {
+            "en": "A further saying reaches lower still. Ibn Abi Hatim reports through Hisham ad-Dastuwa'i, from a man he does not name, that al-Hasan said: the abrar are those who do not harm even the dharr, the tiny ants. Set side by side, the four descriptions do not cancel one another: obedience to Allah, a dutiful heart that shows in speech and deed, dutifulness to parents and to children, and care not to harm the smallest creature. Ibn Kathir weighs only between the two versions of the saying on parents and children, and leaves the rest standing.",
+            "bn": "আরেকটি কথা আরও নিচের দিকে, একেবারে ক্ষুদ্র প্রাণী পর্যন্ত নেমে আসে। ইবন আবী হাতিম হিশাম দাসতাওয়াঈর মাধ্যমে, এমন এক ব্যক্তি থেকে যার নাম বলা হয়নি, বর্ণনা করেন যে হাসান বলেছেন: আবরার তারা, যারা যার্র, অর্থাৎ ছোট্ট পিঁপড়াকেও কষ্ট দেয় না। চারটি পরিচয় পাশাপাশি রাখলে একটি অন্যটিকে বাতিল করে না। আল্লাহর আনুগত্য, নেক অন্তর যা কথা ও কাজে প্রকাশ পায়, মা-বাবা আর সন্তানের প্রতি কর্তব্য, আর ক্ষুদ্রতম প্রাণীকেও কষ্ট না দেওয়ার সতর্কতা। ইবন কাসীর শুধু মা-বাবা ও সন্তান বিষয়ক কথাটির দুই ভাষ্যের মধ্যে তুলনা করেছেন, বাকিগুলো যেমন আছে তেমনই রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Mas'ud Reads Two Verses",
+          "bn": "ইবন মাসউদের দুই আয়াত পাঠ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and Ibn Kathir both carry a saying of 'Abd Allah ibn Mas'ud: there is no soul, dutiful or wicked, but death is better for it. At-Tabari gives it through 'Abd ar-Razzaq from ath-Thawri; Ibn Kathir gives it through Ibn Abi Hatim and notes 'Abd ar-Razzaq's report as well. Ibn Mas'ud then recited two verses. For the dutiful he recited this one: what is with Allah is better for the abrar. For the other he recited 3:178: let not the disbelievers think that the respite We give them is good for them; We give them respite only so that they increase in sin.",
+            "bn": "তাবারী ও ইবন কাসীর দুজনেই আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর একটি কথা এনেছেন: নেককার হোক বা পাপী, এমন কোনো প্রাণ নেই যার জন্য মৃত্যু উত্তম নয়। তাবারী এটি এনেছেন আবদুর রাযযাকের মাধ্যমে, সাওরী থেকে। ইবন কাসীর এনেছেন ইবন আবী হাতিমের সূত্রে, সঙ্গে আবদুর রাযযাকের বর্ণনার কথাও জানিয়েছেন। এরপর ইবন মাসউদ (রাঃ) দুটি আয়াত পড়েন। নেককারের জন্য পড়েন এ আয়াত: আল্লাহর কাছে যা আছে, তা আবরারের জন্য উত্তম। অন্যজনের জন্য পড়েন ৩:১৭৮: কাফিররা যেন না ভাবে, তাদের যে অবকাশ দিই তা তাদের জন্য ভালো। আমি তো তাদের অবকাশ দিই শুধু এজন্য যে তারা গুনাহ আরও বাড়িয়ে নেবে।"
+          },
+          {
+            "en": "The reasoning runs through the two verses together. For the dutiful, death opens onto what is with Allah, which this verse calls better. For the wicked, more time only adds to the sin of which 3:178 speaks. At-Tabari and Ibn Kathir also relay a similar saying from Abu d-Darda', which this article does not build on. Ibn Mas'ud's words read the two verses side by side; they are not a call to seek death. They say where the dutiful are headed, and what added years can become for one who spends them on wrong.",
+            "bn": "যুক্তিটা চলে দুই আয়াত একসঙ্গে ধরে। নেককারের জন্য মৃত্যু খুলে দেয় আল্লাহর কাছে যা আছে তার দরজা, আর এ আয়াত সেটাকেই বলে উত্তম। পাপীর জন্য বাড়তি সময় শুধু সেই গুনাহই বাড়ায়, যার কথা ৩:১৭৮ আয়াতে আছে। তাবারী ও ইবন কাসীর আবুদ দারদা (রাঃ) থেকেও এমন একটি কথা আনেন, তবে এই লেখা তার উপর কিছু দাঁড় করায় না। ইবন মাসউদ (রাঃ)-এর কথা হলো দুই আয়াতকে পাশাপাশি পড়া, মৃত্যু কামনার আহ্বান নয়। কথাটা জানায় নেককারেরা কোথায় চলেছে, আর অন্যায়ে খরচ হলে বাড়তি বছরগুলো কী হয়ে দাঁড়াতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gift Shaped Like a Trial",
+          "bn": "পরীক্ষার রূপে উপহার"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the lesson for the believer's hardships. The God-fearing, he says, have the gardens along with whatever honour and good they gain in this world. Even if it were supposed that every misery and hardship, every toil and difficulty had come upon them in this world, it would be, beside the lasting bliss, the sound life, the joy and the delight, a small and meagre thing, and a gift in the shape of a trial, minha fi surati mihna. That, he says, is why Allah said: and what is with Allah is better for the abrar.",
+            "bn": "মুমিনের কষ্টের জন্য সা'দী এখান থেকে শিক্ষা টানেন। তিনি বলেন, মুত্তাকীরা দুনিয়ায় যে সম্মান ও কল্যাণ পায় তা তো পায়ই, সঙ্গে আছে জান্নাত। ধরা যাক, দুনিয়ায় তাদের উপর সব রকম দুর্দশা আর কাঠিন্য, সব পরিশ্রম আর কষ্ট এসে পড়েছে। তবু স্থায়ী নিয়ামত, নিরাপদ জীবন, আনন্দ আর খুশির পাশে তা হবে খুবই সামান্য। বরং তা হবে পরীক্ষার রূপে আসা এক উপহার, মিনহাতুন ফী সূরাতি মিহনা। তিনি বলেন, এজন্যই আল্লাহ বলেছেন: আল্লাহর কাছে যা আছে, তা আবরারের জন্য উত্তম।"
+          },
+          {
+            "en": "Ibn Kathir, in the English abridgement, sets the passage beside other verses that pair a brief worldly enjoyment with what follows it: 40:4, 10:69 and 10:70, 31:24, 86:17 and 28:61. And this needs saying plainly. The verse sets the God-fearing against the disbelievers of 3:196 and 3:197 and describes what the text describes, an end in the next life decided by Allah. It licenses nothing against any living person or community, and gives no one the right to pronounce on another's end. What it asks of its reader is fear of one's own Lord.",
+            "bn": "ইংরেজি সংক্ষিপ্ত ইবন কাসীর এ অংশকে আরও কিছু আয়াতের পাশে রাখে, যেখানে দুনিয়ার অল্প ভোগের সঙ্গে তার পরের পরিণতি জোড়া হয়েছে: ৪০:৪, ১০:৬৯ ও ১০:৭০, ৩১:২৪, ৮৬:১৭ এবং ২৮:৬১। আর একটি কথা সোজাসুজি বলা দরকার। আয়াতটি ৩:১৯৬ ও ৩:১৯৭ আয়াতের কাফিরদের বিপরীতে মুত্তাকীদের রাখে, আর পাঠ যা বর্ণনা করে তা-ই বর্ণনা করে: আখিরাতের পরিণতি, যার ফয়সালা আল্লাহর হাতে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। অন্যের পরিণতি ঘোষণা করার অধিকারও কাউকে দেয় না। পাঠকের কাছে এর দাবি শুধু নিজের রবকে ভয় করা।"
+          }
+        ]
+      }
+    ]
+  },
   "3:200": {
     "sections": [
       {

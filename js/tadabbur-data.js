@@ -42163,6 +42163,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Repent of your faults before they become Satan's foothold, and never reopen an account that Allah has already pardoned.",
     "lessonBn": "গুনাহ শয়তানের পা রাখার জায়গা হয়ে ওঠার আগেই তওবা করুন, আর আল্লাহ যে হিসাব ক্ষমা করে মিটিয়ে দিয়েছেন, তা কখনো আবার খুলবেন না।"
+  },
+  "3:198": {
+    "reflectionEn": "The verses just before warn against being dazzled by those who deny the truth moving freely through the land: a small enjoyment, then a wretched resting place. Then one word turns the scene: but. Those who fear their Lord have gardens with rivers flowing beneath, and there they stay. The word for what they receive, nuzul, is what a host makes ready for a guest who has arrived. Everything I envy in this world is something I will leave behind. What is with Allah is something I will be received into. The verse calls it better, and better for the abrar, the dutiful. So the question is not whether I can bear to let go of what others hold. It is whether I am becoming someone who is welcomed.",
+    "reflectionBn": "ঠিক আগের আয়াতগুলো সতর্ক করে: সত্য অস্বীকারকারীরা দেশে দেশে অবাধে ঘুরে বেড়ায়, তা দেখে চোখ যেন ধাঁধিয়ে না যায়। ওটা সামান্য ভোগ, তারপর নিকৃষ্ট বিশ্রামস্থল। এরপর একটি শব্দে দৃশ্য ঘুরে যায়: কিন্তু। যারা নিজেদের রবকে ভয় করে, তাদের জন্য আছে বাগান, যার নিচ দিয়ে নদী বয়ে চলে, আর সেখানেই তারা থাকবে। তারা যা পাবে, তার নাম নুযুল। মেহমান এসে পৌঁছালে মেজবান তার জন্য যে আয়োজন সাজিয়ে রাখে, সেটাই নুযুল। দুনিয়ার যা কিছু দেখে আমার ঈর্ষা জাগে, সবই একদিন পেছনে ফেলে যেতে হবে। আর আল্লাহর কাছে যা আছে, সেখানে আমাকে বরণ করে নেওয়া হবে। আয়াত বলে, সেটাই উত্তম, আর উত্তম আবরারের জন্য, যারা কর্তব্যপরায়ণ। তাই প্রশ্নটা এ নয় যে অন্যের হাতে যা আছে তা ছেড়ে থাকতে পারব কি না। প্রশ্ন হলো, আমি কি এমন মানুষ হয়ে উঠছি, যাকে সাদরে বরণ করা হবে?",
+    "pointsEn": [
+      "Whose ease or wealth have I watched lately with a quiet envy, and how does it look when I set it beside what is with Allah?",
+      "If a host is preparing for my arrival, what in my week shows that I expect to arrive?",
+      "What am I chasing that I already know is a small enjoyment, and how much of my day does it take?",
+      "Am I dutiful to those who have a right over me, parents and children included, or only in the duties other people can see?",
+      "When hardship comes, can I see it, even for a moment, as small beside what lasts?"
+    ],
+    "pointsBn": [
+      "ইদানীং কার সচ্ছলতা বা সম্পদের দিকে আমি চুপচাপ ঈর্ষা নিয়ে তাকিয়েছি? আল্লাহর কাছে যা আছে তার পাশে রাখলে সেটা কেমন দেখায়?",
+      "কোনো মেজবান যদি আমার আগমনের জন্য আয়োজন করে থাকেন, তবে আমার এ সপ্তাহের কোন কাজ দেখায় যে আমি সত্যিই সেখানে পৌঁছানোর আশা রাখি?",
+      "কোন জিনিসের পেছনে আমি ছুটছি, যা সামান্য ভোগ বলে আমি নিজেই জানি? আর তা আমার দিনের কতটা সময় খেয়ে ফেলে?",
+      "যাদের হক আমার উপর আছে, মা-বাবা আর সন্তানসহ, তাদের প্রতি কি আমি কর্তব্য পালন করি? নাকি শুধু সেসব দায়িত্বে, যা অন্যরা দেখতে পায়?",
+      "কষ্ট এলে, এক মুহূর্তের জন্য হলেও, চিরস্থায়ীর পাশে তাকে ছোট করে দেখতে পারি কি?"
+    ],
+    "lessonEn": "Do not be dazzled by what others enjoy for a while; fear your Lord and be dutiful, for what is with Allah is better, and it lasts.",
+    "lessonBn": "অন্যরা অল্প কদিন যা ভোগ করে, তা দেখে চোখ ধাঁধিয়ে যেতে দেবেন না। রবকে ভয় করুন আর কর্তব্যপরায়ণ হোন, কারণ আল্লাহর কাছে যা আছে তা-ই উত্তম, আর তা স্থায়ী।"
   }
 };
 
