@@ -159,6 +159,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "61:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Deed They Had Asked For",
+          "bn": "যে আমলের খোঁজ তারা চেয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Inna-llaha yuhibbu-lladhina yuqatiluna fi sabilihi saffan ka-annahum bunyanun marsus: indeed, Allah loves those who fight in His way in a row, as though they were a structure firmly joined. At-Tabari reads it as spoken to the very people who had said: if we knew the deed most beloved to Allah, we would do it until we die. To them, in his paraphrase, Allah now says: O people, Allah loves those who fight in His way.",
+            "bn": "ইন্নাল্লাহা ইউহিব্বুল্লাযীনা ইউকাতিলূনা ফী সাবীলিহী সাফ্ফান কাআন্নাহুম বুনইয়ানুম মারসূস: আল্লাহ তাদের ভালোবাসেন, যারা তাঁর পথে কাতারবন্দি হয়ে লড়াই করে, যেন তারা মজবুতভাবে গাঁথা এক প্রাচীর। তাবারীর পাঠে আয়াতটি বলা হচ্ছে ঠিক সেই লোকদের, যারা বলেছিল: আল্লাহর কাছে সবচেয়ে প্রিয় আমল কোনটা জানতে পারলে আমরা মৃত্যু পর্যন্ত তা করে যেতাম। তাবারীর ভাষ্যে আল্লাহ এবার তাদের বলছেন: হে লোকেরা, আল্লাহ ভালোবাসেন তাদের, যারা তাঁর পথে লড়াই করে।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, draws the line between two groups. Those who fight in a row, he says, are the ones who made their deeds confirm their words. The others did not: when the Prophet ﷺ went out, they shrank back from him and stayed behind. Ma'arif al-Qur'an makes the same link for the surah as a whole. Its main subject, the purpose for which it was sent down, is to name the dearest deed in Allah's sight, and this verse names it as jihad in His way.",
+            "bn": "তাবারীতে ইবন যায়দ দুই দলের মাঝে সীমারেখা টানেন। তাঁর কথায়, কাতারবন্দি হয়ে যারা লড়ে, তারাই নিজেদের কথাকে আমল দিয়ে সত্য প্রমাণ করেছে। অন্যরা তা করেনি। নবী ﷺ যখন বের হলেন, তারা পিছু হটে গেল, পেছনে রয়ে গেল। মাআরিফুল কুরআন একই সংযোগ টানে পুরো সূরার স্তরে। সূরাটির মূল বিষয়, যে উদ্দেশ্যে তা নাযিল হয়েছে, তা হলো আল্লাহর দৃষ্টিতে সবচেয়ে প্রিয় আমলের কথা বলা। আর এই আয়াত সেই আমলের নাম দেয়: আল্লাহর পথে জিহাদ।"
+          },
+          {
+            "en": "Ibn Kathir relays from Muqatil ibn Hayyan that the believers had asked for the dearest deed, were told it in this verse, and were then tested at Uhud, where they fell back. The occasion of 61:2, with the boasters in the reports of Qatada and ad-Dahhak, belongs to that verse's article and is not retold here. What matters for 61:4 is where it stands: after the question why do you say what you do not do, and after 61:3 calls that greatly hateful, comes a picture of words turned into deeds.",
+            "bn": "ইবন কাসীর মুকাতিল ইবন হাইয়ানের সূত্রে আনেন: মু'মিনরা সবচেয়ে প্রিয় আমলের খোঁজ চেয়েছিল, এই আয়াতে তাদের তা জানানো হলো, তারপর উহুদে তাদের পরীক্ষা হলো, আর তারা পিছিয়ে গেল। ৬১:২ আয়াতের প্রেক্ষাপট, কাতাদা ও যাহহাকের বর্ণনায় আসা বড়াইকারীদের কথা, সেই আয়াতের প্রবন্ধেরই বিষয়। এখানে তা আবার বলা হবে না। ৬১:৪-এর বেলায় আসল কথা তার অবস্থান। প্রথমে প্রশ্ন: যা করো না তা বলো কেন? তারপর ৬১:৩ সেটাকে বলে চরম ঘৃণ্য। এর পরেই আসে এমন এক ছবি, যেখানে কথা আমলে পরিণত হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cause the Verse Names",
+          "bn": "আয়াতে যে পথের কথা"
+        },
+        "p": [
+          {
+            "en": "Fi sabilihi, in His way. At-Tabari glosses it as His path and the religion He called people to, and explains saffan as fighting the enemies of Allah while drawn up in line. Ibn Kathir spells out the aim: the verse tells of Allah's love for His believing servants when they line up facing the enemies of Allah in the thick of battle, fighting those who disbelieved in Him, so that the word of Allah is the highest and His religion prevails over every other. Ma'arif al-Qur'an likewise speaks of a row held firm to make Allah's word prevail.",
+            "bn": "ফী সাবীলিহী, তাঁর পথে। তাবারী এর ব্যাখ্যা দেন: তাঁর রাস্তা আর সেই দীন, যার দিকে তিনি মানুষকে ডেকেছেন। সাফ্ফান সম্পর্কে তিনি বলেন, তারা সারি বেঁধে আল্লাহর দুশমনদের সঙ্গে লড়ে। ইবন কাসীর উদ্দেশ্যটা খুলে বলেন। আয়াতটি জানায়, যুদ্ধের তুমুল মুহূর্তে আল্লাহর দুশমনদের মুখোমুখি কাতারবন্দি হয়ে দাঁড়ানো মু'মিন বান্দাদের আল্লাহ ভালোবাসেন। তারা লড়ে তাদের বিরুদ্ধে যারা আল্লাহকে অস্বীকার করেছে, যাতে আল্লাহর কালিমা সবার উপরে থাকে আর তাঁর দীন অন্য সব দীনের উপর বিজয়ী হয়। মাআরিফুল কুরআনও বলে আল্লাহর কালিমা বুলন্দ করার জন্য দৃঢ়ভাবে দাঁড়ানো কাতারের কথা।"
+          },
+          {
+            "en": "Al-Muyassar's lesson is plain: the verse shows the merit of jihad and of those who strive, since Allah loves His believing servants when they stand in line facing His enemies. As-Sa'di calls it Allah's urging of His servants to strive in His way and His teaching them how to go about it, and grounds it in practice: when fighting came, the Prophet ﷺ would line up his Companions and set each of them in his place. As the commentators read it, the verse is about the ranks of the Prophet ﷺ and his Companions.",
+            "bn": "মুয়াসসার সবচেয়ে সরল শিক্ষাটা টানে। আয়াতে জিহাদ ও মুজাহিদদের মর্যাদা প্রকাশ পায়, কারণ আল্লাহর মু'মিন বান্দারা যখন তাঁর দুশমনদের মুখোমুখি সারি বেঁধে দাঁড়ায়, তিনি তাদের ভালোবাসেন। সা'দীর মতে এটি আল্লাহর পথে জিহাদের জন্য বান্দাদের প্রতি তাঁর উৎসাহ, সঙ্গে তা কীভাবে করতে হবে তার শিক্ষাও। তিনি একে বাস্তব আমলের সঙ্গে জোড়েন: লড়াইয়ের সময় এলে নবী ﷺ সাহাবীদের কাতারে দাঁড় করাতেন, প্রত্যেককে তার জায়গায় বসাতেন। তাফসীরকারদের পাঠে আয়াতটি তাই নবী ﷺ ও তাঁর সাহাবীদের কাতারের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drawing Themselves Into Line",
+          "bn": "নিজেদের সারিতে দাঁড় করানো"
+        },
+        "p": [
+          {
+            "en": "Saffan means a row, and the commentators explain how it sits in the sentence. Al-Qurtubi says it means they form a row, with the object left unstated: they draw themselves up in a row. Al-Baghawi says the same in nearly the same words, and adds a clause that already carries the verse's meaning: they set themselves in a row when fighting, and do not move from their places. At-Tabari has simply that they fight the enemies of Allah standing in line.",
+            "bn": "সাফ্ফান মানে সারি, বা সারিবদ্ধ হওয়া। বাক্যে শব্দটা কীভাবে বসেছে, তাফসীরকারেরা তা বুঝিয়ে দেন। কুরতুবী বলেন, এর মানে তারা সারি বাঁধে, আর ক্রিয়ার কর্মটি উহ্য: তারা নিজেদের সারিতে দাঁড় করায়। বাগাভী প্রায় একই ভাষায় একই কথা বলেন, তবে একটা বাক্যাংশ যোগ করেন, যাতে আয়াতের মূল ভাবটা আগেই ধরা পড়ে: লড়াইয়ের সময় তারা নিজেদের সারিতে দাঁড় করায় আর নিজেদের জায়গা থেকে সরে না। তাবারী শুধু বলেন, তারা সারি বেঁধে আল্লাহর দুশমনদের সঙ্গে লড়ে।"
+          },
+          {
+            "en": "Sa'id ibn Jubayr, in Ibn Kathir, ties the word to the Prophet's ﷺ own practice: the Messenger of Allah ﷺ would not fight the enemy until he had faced them in drawn-up rows, and this, he said, is a teaching from Allah to the believers. Al-Qurtubi gives Sa'id's words as a teaching from Allah on how the believers should be when they fight their enemy. On this reading the row is more than a battle formation. It is how the believers are meant to stand when the hard moment comes.",
+            "bn": "ইবন কাসীরে সাঈদ ইবন জুবাইর শব্দটিকে নবী ﷺ-এর নিজের আমলের সঙ্গে জোড়েন। আল্লাহর রাসূল ﷺ সারি বেঁধে দুশমনের মুখোমুখি না দাঁড়িয়ে লড়াই শুরু করতেন না, আর তাঁর কথায় এটি মু'মিনদের প্রতি আল্লাহর শিক্ষা। কুরতুবী সাঈদের কথাটি আনেন এভাবে: দুশমনের সঙ্গে লড়াইয়ের সময় মু'মিনরা কেমন থাকবে, এ তারই শিক্ষা আল্লাহর পক্ষ থেকে। এই পাঠে কাতার নিছক যুদ্ধের বিন্যাস নয়। কঠিন মুহূর্ত এলে মু'মিনরা কীভাবে দাঁড়াবে, এ তারই ছবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lead, or Stones Set Close",
+          "bn": "সীসা, নাকি গায়ে গায়ে গাঁথা"
+        },
+        "p": [
+          {
+            "en": "Then the image: ka-annahum bunyanun marsus, as though they were a building that is marsus. The word is explained in several ways. Al-Qurtubi gives al-Farra': marsus means built with lead, rasas. At-Tabari records the same as what some used to say, and al-Baghawi lists it under it is said: like lead. Ma'arif al-Qur'an follows this line: a strong structure cemented with molten lead, which it ties to the courage and unshaken resolve of those who strive.",
+            "bn": "তারপর উপমাটি: কাআন্নাহুম বুনইয়ানুম মারসূস, যেন তারা মারসূস এক প্রাচীর। শব্দটির ব্যাখ্যা একাধিক। কুরতুবী আনেন ফাররার মত: মারসূস মানে সীসা দিয়ে গাঁথা, আরবিতে রাসাস। তাবারী একে কারও কারও কথা হিসেবে উল্লেখ করেন, আর বাগাভী রাখেন 'বলা হয়' কথাটির অধীনে: সীসার মতো। মাআরিফুল কুরআনও নিজের ব্যাখ্যায় এ পথ ধরে: গলানো সীসায় জোড়া মজবুত ইমারত। মুজাহিদদের সাহস আর অটল সংকল্পের সঙ্গে এই ছবিকে সে মিলিয়ে দেয়।"
+          },
+          {
+            "en": "Al-Mubarrad, also in al-Qurtubi, takes the word from rasastu al-bina', said when one sets a building's parts so close together that it becomes like a single piece. A third view, which al-Qurtubi gives under it is said, takes it from rasis, the teeth drawn close to one another, and he notes that tarass means clinging together. At-Tabari's own gloss is of walls built and pressed close, made firm and finished, with nothing left loose. Al-Baghawi has part joined to part, made firm, with no opening and no gap in it.",
+            "bn": "কুরতুবীতেই মুবাররাদের মত আছে। তাঁর মতে শব্দটি এসেছে রাসাসতুল বিনা থেকে। ইমারতের অংশগুলো এত ঘন করে বসানো হয় যে তা একটা আস্ত টুকরোর মতো হয়ে যায়, তখন এ কথা বলা হয়। তৃতীয় একটি মত কুরতুবী 'বলা হয়' কথাটি দিয়ে আনেন: শব্দটি রাসীস থেকে, অর্থাৎ দাঁতের পরস্পর গায়ে গায়ে লেগে থাকা। তিনি জানান, তারাস্সু মানে একে অপরের সঙ্গে সেঁটে থাকা। তাবারীর নিজের ব্যাখ্যায় এ এমন দেয়াল, যা গেঁথে ঠেসে বসানো, মজবুত ও নিখুঁত, কিছুই আলগা নেই। বাগাভীর ভাষায়, এক অংশ আরেক অংশের সঙ্গে জোড়া, মজবুত করা, কোথাও ফাঁক বা ফাটল নেই।"
+          },
+          {
+            "en": "Among the early authorities, Sa'id ibn Jubayr and Muqatil ibn Hayyan, both in Ibn Kathir, say its parts are stuck to each other. Ibn 'Abbas (RA) says it is fixed and does not shift, its parts cemented together. Al-Qurtubi lists the readings of the word side by side without choosing between them, and then states what the comparison is for: Allah loves whoever stands firm in striving in His way and keeps to his place as a building stands firm. Lead or close-set stone, the meaning they share is steadiness.",
+            "bn": "প্রথম যুগের ব্যাখ্যাকারদের মধ্যে সাঈদ ইবন জুবাইর আর মুকাতিল ইবন হাইয়ান, দুজনেই ইবন কাসীরে, বলেন: এর অংশগুলো একে অপরের সঙ্গে সেঁটে আছে। ইবন আব্বাস (রাঃ) বলেন: এ স্থির, নড়ে না, এর অংশগুলো পরস্পর জোড়া লাগানো। কুরতুবী শব্দটির ব্যাখ্যাগুলো পাশাপাশি রাখেন, কোনোটিকে বেছে নেন না। তারপর বলেন উপমাটি কিসের জন্য: আল্লাহ ভালোবাসেন তাকে, যে তাঁর পথে জিহাদে অটল থাকে আর ইমারত যেমন স্থির থাকে, তেমনি নিজের জায়গা আঁকড়ে থাকে। সীসা হোক বা ঘন করে বসানো পাথর, সব ব্যাখ্যার মিলের জায়গা এই অবিচলতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Even Ranks, Every Post Kept",
+          "bn": "সমান কাতার, যার যার জায়গা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains why the line matters. Those who strive, he says, should stand in a row pressed close and level, with no gap opening in the ranks, and their ranks should follow an order and an arrangement. From that order come equality among them, mutual support, awe in the enemy, and the heartening of one another. Al-Muyassar gives the same in its own image: a structure pressed close and made firm, through which the enemy cannot pass.",
+            "bn": "কাতার কেন জরুরি, সা'দী তা বুঝিয়ে বলেন। তাঁর কথায়, মুজাহিদরা দাঁড়াবে ঘন আর সমান সারিতে, কাতারে কোথাও ফাঁক থাকবে না। তাদের কাতারে থাকবে শৃঙ্খলা আর বিন্যাস। এই শৃঙ্খলা থেকেই আসে পরস্পরের মধ্যে সমতা, একে অপরের প্রতি সহযোগিতা, দুশমনের মনে ভয় আর একে অপরকে উদ্দীপ্ত করা। মুয়াসসার একই কথা বলে নিজের ছবিতে: ঘন করে গাঁথা মজবুত ইমারত, যা ভেদ করে দুশমন ঢুকতে পারে না।"
+          },
+          {
+            "en": "As-Sa'di then explains why the Prophet ﷺ arranged his Companions when battle came: he set each in his station so that no one would lean on another, and each group would attend to its own post and do its own task. By this method, as-Sa'di concludes, deeds are completed and perfection is reached. In his reading the row is a lesson in shared duty. Each stands level with the others, and no one hides behind the person beside him.",
+            "bn": "এরপর সা'দী বলেন, লড়াইয়ের সময় নবী ﷺ কেন সাহাবীদের সাজাতেন। তিনি প্রত্যেককে তার অবস্থানে দাঁড় করাতেন, যাতে কেউ অন্যের উপর ভরসা করে বসে না থাকে। বরং প্রতিটি দল নিজের ঘাঁটির খেয়াল রাখে আর নিজের দায়িত্ব পালন করে। সা'দীর উপসংহার: এই পদ্ধতিতেই কাজ পূর্ণ হয় আর পূর্ণতা অর্জিত হয়। তাঁর পাঠে কাতার মানে ভাগ করে নেওয়া দায়িত্বের শিক্ষা। সবাই সমান হয়ে দাঁড়ায়, পাশের জনের আড়ালে কেউ লুকায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Builder Who Wants No Unevenness",
+          "bn": "যে নির্মাতা বাঁকা দেয়াল চান না"
+        },
+        "p": [
+          {
+            "en": "Qatada, in both at-Tabari and Ibn Kathir, turns the building into a lesson about Allah's command. Have you not seen the owner of a building, he asks, how he does not want his building to be uneven? So too Allah's command does not vary; in Ibn Kathir's wording, Allah loves that His command should not vary. Allah, Qatada says, set the believers in rows in their fighting as He set them in rows in their prayer. So hold to the command of Allah, for it is a protection for whoever takes hold of it.",
+            "bn": "কাতাদা, তাবারী ও ইবন কাসীর দুজনের বর্ণনাতেই, ইমারতের উপমাকে আল্লাহর আদেশের শিক্ষায় পরিণত করেন। তিনি প্রশ্ন করেন: ইমারতের মালিককে দেখোনি, সে কীভাবে চায় না যে তার দেয়াল এবড়োখেবড়ো হোক? আল্লাহর আদেশও তেমনি এলোমেলো হয় না। ইবন কাসীরের ভাষায়, আল্লাহ ভালোবাসেন যে তাঁর আদেশে কোনো গরমিল না থাকুক। কাতাদা বলেন, আল্লাহ মু'মিনদের লড়াইয়ে কাতারবন্দি করেছেন, যেমন কাতারবন্দি করেছেন নামাযে। তাই আল্লাহর আদেশ আঁকড়ে ধরো, কারণ যে তা ধরে, তার জন্য এ এক রক্ষাকবচ।"
+          },
+          {
+            "en": "Ibn Kathir also relays, from Ibn Abi Hatim, a description of this community that Ka'b al-Ahbar attributed to earlier scripture, ending with the recitation of this verse. It is a report from Ka'b, not a word of the Prophet ﷺ, and no grading is given; it is mentioned here only, and nothing is built on it. In the same passage Ibn Kathir relays from Imam Ahmad a narration of Abu Sa'id al-Khudri (RA) on the rows of prayer and of fighting. He gives no grading for it, and it too is only mentioned.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিমের সূত্রে এই উম্মতের এমন এক বিবরণও আনেন, যা কা'ব আল-আহবার পূর্ববর্তী কিতাবের বলে উল্লেখ করেছেন। বিবরণের শেষে এই আয়াত পাঠ করা হয়েছে। এটি কা'বের বর্ণনা, নবী ﷺ-এর বাণী নয়, এবং এর কোনো মান নির্ণয় করা হয়নি। তাই শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না। একই জায়গায় ইবন কাসীর ইমাম আহমাদের সূত্রে আবু সাঈদ খুদরী (রাঃ)-এর একটি বর্ণনা আনেন, বিষয় নামায ও লড়াইয়ের কাতার। তিনি এর কোনো মান উল্লেখ করেননি, তাই এটিও শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "Ibn Kathir adds that Ibn Majah narrates it through Mujalid. Ibn Majah's own wording, Hadith 200, from Abu Sa'id: 'The Messenger of Allah said: Allah smiles at three things: a row in the prayer, a man who prays in the depths of the night, and a man who fights, I think he said, behind the battalion.' Ibn Majah gives it no grading. His wording names a row only in prayer, so its tie to this verse is Ibn Kathir's placement, not the text's. The collector-graded sound wording the tafsirs point to is the Abu Dharr hadith below.",
+            "bn": "ইবন কাসীর আরও জানান, ইবন মাজাহ মুজালিদের সূত্রে এটি বর্ণনা করেছেন। আবু সাঈদ (রাঃ) থেকে ইবন মাজাহর নিজের ভাষ্য, হাদীস ২০০: 'আল্লাহর রাসূল ﷺ বলেছেন: আল্লাহ তিনটি জিনিসে হাসেন: নামাযের কাতার, গভীর রাতে নামায পড়া মানুষ, আর এমন মানুষ যে লড়াই করে, আমার মনে হয় তিনি বলেছেন, বাহিনীর পেছনে।' ইবন মাজাহ এর কোনো মান উল্লেখ করেননি। তাঁর ভাষ্যে কাতারের কথা আছে কেবল নামাযে। তাই এ আয়াতের সঙ্গে এর সংযোগ ইবন কাসীরের বিন্যাস থেকে, বর্ণনার শব্দ থেকে নয়। তাফসীরগুলো যে বর্ণনার দিকে ইঙ্গিত করে, তার মধ্যে সংকলক নিজে সহীহ বলেছেন কেবল নিচের আবু যার (রাঃ)-এর হাদীসটিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On Foot or on Horseback",
+          "bn": "পায়ে হেঁটে, না ঘোড়ার পিঠে"
+        },
+        "p": [
+          {
+            "en": "From the word saffan some drew a ruling about how to fight. At-Tabari reports that some of the people of knowledge used to say Allah said in a row to show that fighting on foot is dearer to Him than fighting on horseback, because horsemen do not form rows; only men on foot do. He gives it from Abu Bahriyya: they used to dislike fighting on horses and prefer fighting on the ground, citing this verse. Abu Bahriyya would also say: if you see me turn aside in the row, strike me on the jaw.",
+            "bn": "সাফ্ফান শব্দ থেকে কেউ কেউ লড়াইয়ের পদ্ধতি নিয়ে বিধান বের করেছেন। তাবারী জানান, কিছু আলিম বলতেন, আল্লাহ 'সারিবদ্ধ হয়ে' বলেছেন এটা বোঝাতে যে ঘোড়ায় চড়ে লড়ার চেয়ে পায়ে হেঁটে লড়া তাঁর কাছে বেশি প্রিয়। কারণ ঘোড়সওয়াররা সারি বাঁধে না, সারি বাঁধে পদাতিকরা। তিনি আবু বাহরিয়্যার সূত্রে আনেন: তাঁরা ঘোড়ার পিঠে লড়াই অপছন্দ করতেন আর মাটিতে দাঁড়িয়ে লড়াই পছন্দ করতেন, প্রমাণ হিসেবে এই আয়াত। আবু বাহরিয়্যা এ-ও বলতেন: কাতারে আমাকে এদিক-ওদিক তাকাতে দেখলে আমার চোয়ালে আঘাত কোরো।"
+          },
+          {
+            "en": "Al-Qurtubi reports the same inference from some of the people of interpretation, and answers it through al-Mahdawi: that is not sound, given what has come about the horseman's merit in reward and in spoils, and horsemen are not excluded from the verse's meaning, because its meaning is steadfastness. Both views stand, as at-Tabari and al-Qurtubi record them. Al-Qurtubi also holds that leaving the row is not allowed except for a need, and refers the fuller discussion back to 2:195.",
+            "bn": "কুরতুবী একই সিদ্ধান্তের কথা জানান কিছু তাফসীরকারের সূত্রে, তারপর মাহদাবীর মাধ্যমে তার জবাব দেন। মাহদাবীর কথায়, এটা ঠিক নয়, কারণ সওয়াব ও গনীমতে ঘোড়সওয়ারের মর্যাদার কথা এসেছে। আর ঘোড়সওয়াররা আয়াতের অর্থের বাইরে নয়, কেননা এর অর্থ অবিচলতা। তাবারী ও কুরতুবী যেভাবে এনেছেন, দুটি মত সেভাবেই রইল। কুরতুবীর মতে প্রয়োজন ছাড়া কাতার ছেড়ে যাওয়া জায়েয নয়, আর বিস্তারিত আলোচনার জন্য তিনি ২:১৯৫ আয়াতের দিকে ফিরিয়ে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith That Holds Its Place",
+          "bn": "যে ঈমান জায়গা ছাড়ে না"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir relays from Ibn Abi Hatim a report in which Mutarrif met Abu Dharr (RA) and asked about a hadith of three whom Allah loves, and in it Abu Dharr recited this verse. Ibn Kathir says this chain gives the hadith abridged, and that at-Tirmidhi and an-Nasa'i have it fuller through Zayd ibn Zabyan; the abridged report is mentioned here only. At-Tirmidhi's wording, Hadith 2568, which he grades sahih, names among the three whom Allah loves 'a man who was in a small expedition and met the enemy and they were vanquished, yet he faced them until he was killed or victory was granted to him.'",
+            "bn": "ইবন কাসীর ইবন আবী হাতিমের সূত্রে এক বর্ণনা আনেন। মুতাররিফ আবু যার (রাঃ)-এর সঙ্গে দেখা করে আল্লাহর ভালোবাসার তিন ব্যক্তির হাদীস সম্পর্কে জিজ্ঞেস করেন, আর সেখানে আবু যার এই আয়াত পাঠ করেন। ইবন কাসীর বলেন, এই সূত্রে হাদীসটি সংক্ষিপ্ত, তিরমিযী ও নাসাঈ যায়দ ইবন যাবইয়ানের সূত্রে আরও পূর্ণাঙ্গ রূপে এনেছেন। সংক্ষিপ্ত বর্ণনাটি এখানে শুধু উল্লেখ করা হলো। তিরমিযীর ভাষ্য, হাদীস ২৫৬৮, যাকে তিনি সহীহ বলেছেন, আল্লাহর প্রিয় তিনজনের মধ্যে গণ্য করে 'এমন লোককে, যে ছোট এক অভিযানে ছিল, দুশমনের মুখোমুখি হলো, সঙ্গীরা পরাজিত হলো, তবু সে বুক পেতে এগিয়ে গেল, যতক্ষণ না নিহত হলো বা তাকে বিজয় দেওয়া হলো।'"
+          },
+          {
+            "en": "At-Tirmidhi's fuller wording does not quote 61:4 or speak of a row. Its other two beloved are one who gives in secret to a man refused by others, and one who rises in the night to recite while his travelling companions sleep. This needs saying plainly: the verse describes the believers' ranks in the battles of the Prophet ﷺ, and the enemies named in the commentaries are the enemies of that time. It licenses nothing against any living person or community, and no present-day group or cause may claim it as its own warrant.",
+            "bn": "তিরমিযীর পূর্ণাঙ্গ ভাষ্যে ৬১:৪ উদ্ধৃত হয়নি, কাতারের কথাও নেই। বাকি দুই প্রিয়জনের একজন সেই লোক, যে অন্যদের ফিরিয়ে দেওয়া এক প্রার্থীকে গোপনে দান করে। অন্যজন সফরসঙ্গীরা ঘুমিয়ে পড়লে রাতে উঠে আয়াত তিলাওয়াত করে। একটি কথা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুদ্ধগুলোতে মু'মিনদের কাতারের বর্ণনা দেয়, আর তাফসীরে যে দুশমনদের কথা এসেছে, তারা সেই সময়ের দুশমন। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। বর্তমানের কোনো দল বা আন্দোলন একে নিজের সনদ বলে দাবি করতে পারে না।"
+          },
+          {
+            "en": "For every reader, the verse holds the shape it praises. It follows a rebuke of words without deeds, so its first lesson is that Allah's love is won by doing, not by declaring. Its row asks for order and for each to keep his place; its building asks for steadiness, parts set so close that the whole does not shift. Qatada heard in it a call to hold to Allah's command without letting it come apart. In a family, a mosque or any shared work, the level line and the kept post remain a picture of faith become deed.",
+            "bn": "প্রত্যেক পাঠকের জন্য আয়াতটির যা রয়ে যায়, তা হলো সে যে রূপের প্রশংসা করে। আমলহীন কথার তিরস্কারের পরেই এর অবস্থান। তাই প্রথম শিক্ষা: আল্লাহর ভালোবাসা মেলে করে দেখানোয়, ঘোষণা দেওয়ায় নয়। এর কাতার চায় শৃঙ্খলা, চায় প্রত্যেকে নিজের জায়গা ধরে রাখুক। এর প্রাচীর চায় অবিচলতা, অংশগুলো এত ঘন যে পুরোটা নড়ে না। কাতাদা এতে শুনেছিলেন আল্লাহর আদেশ আঁকড়ে থাকার ডাক, যাতে তা ছড়িয়ে-ছিটিয়ে না যায়। পরিবারে, মসজিদে বা যেকোনো যৌথ কাজে সমান সারি আর আঁকড়ে রাখা জায়গা আজও আমলে রূপ নেওয়া ঈমানের ছবি।"
+          }
+        ]
+      }
+    ]
+  },
   "61:6": {
     "sections": [
       {

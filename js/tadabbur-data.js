@@ -39411,6 +39411,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your word be true enough to need no oath, never use faith as a shield, and leave the judging of other people's hearts to Allah.",
     "lessonBn": "আপনার কথা এমন সত্য হোক যে কসমের দরকারই না পড়ে। ঈমানকে কখনো ঢাল বানাবেন না, আর অন্যের অন্তরের বিচার আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "61:4": {
+    "reflectionEn": "The surah has just asked why believers say what they do not do. Here is the deed that answers the question, and its picture is a wall. In a sound wall every stone is set close to the next, none jutting out and none leaving a gap, each holding its place so that the whole stands. The verse speaks of the believers' ranks in the battles of the Prophet ﷺ, and it licenses nothing against anyone today. Its shape still reaches further: Allah loves people whose words have become a place they keep, beside others who keep theirs. Where do I stand in the rows I belong to? Am I a stone that holds, or a gap the others must cover?",
+    "reflectionBn": "সূরাটি এইমাত্র প্রশ্ন করেছে, মু'মিনরা যা করে না তা বলে কেন। এবার এল সেই আমল, যা ওই প্রশ্নের জবাব, আর তার ছবি একটা দেয়াল। মজবুত দেয়ালে প্রতিটি ইট পাশের ইটের গায়ে গায়ে বসানো। কোনোটা বেরিয়ে থাকে না, কোনোটার পাশে ফাঁক থাকে না। প্রত্যেকটা নিজের জায়গা ধরে রাখে বলেই পুরো দেয়াল দাঁড়িয়ে থাকে। আয়াতটি নবী ﷺ-এর যুদ্ধগুলোতে মু'মিনদের কাতারের কথা বলছে, আর আজকের কারও বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। তবু এর ছবিটা আরও দূর পর্যন্ত পৌঁছায়। আল্লাহ ভালোবাসেন এমন মানুষদের, যাদের মুখের কথা পরিণত হয়েছে নিজের জায়গা ধরে রাখায়, পাশের মানুষগুলোও যার যার জায়গা ধরে আছে। যেসব কাতারে আমি আছি, সেখানে আমার অবস্থান কোথায়? আমি কি টিকে থাকা ইট, নাকি এমন ফাঁক যা অন্যদের ঢেকে দিতে হয়?",
+    "pointsEn": [
+      "Which promise of mine is still only words, and what one step this week would turn it into a deed?",
+      "In my family, my mosque or my work, which place is mine to hold, and have I left it for someone else to fill?",
+      "Do I stand evenly with the people beside me, or do I push ahead to be noticed and lag behind for comfort?",
+      "When pressure comes, do I keep my place, or do I start looking for a way out of the line?",
+      "Whose steadiness have I leaned on so long that I forgot to carry my own share?"
+    ],
+    "pointsBn": [
+      "আমার কোন ওয়াদাটা এখনো শুধু মুখের কথা হয়ে আছে? এ সপ্তাহে কোন একটা পদক্ষেপে সেটা আমলে পরিণত হতে পারে?",
+      "পরিবারে, মসজিদে বা কাজের জায়গায় কোন জায়গাটা ধরে রাখার দায় আমার? সেটা কি অন্য কারও ভরসায় ফেলে রেখেছি?",
+      "পাশের মানুষদের সঙ্গে আমি কি সমান হয়ে দাঁড়াই, নাকি নজরে পড়তে আগে ঠেলে যাই আর আরামের খোঁজে পিছিয়ে পড়ি?",
+      "চাপ এলে আমি কি নিজের জায়গায় অটল থাকি, নাকি কাতার থেকে বেরোনোর পথ খুঁজতে শুরু করি?",
+      "কার অবিচলতার উপর এত দিন ভর দিয়ে আছি যে নিজের ভাগের বোঝা বইতেই ভুলে গেছি?"
+    ],
+    "lessonEn": "Let your words become deeds that hold their place: stand steady and even beside others, like stones set firmly in one wall.",
+    "lessonBn": "আপনার কথাকে এমন আমলে পরিণত করুন যা নিজের জায়গা ধরে রাখে: অন্যদের পাশে অবিচল আর সমান হয়ে দাঁড়ান, এক দেয়ালে শক্ত করে গাঁথা ইটের মতো।"
   }
 };
 
