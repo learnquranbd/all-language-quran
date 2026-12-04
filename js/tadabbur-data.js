@@ -39711,6 +39711,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not read Allah's delay as proof that His warning is empty; ask Him for pardon while asking can still bring mercy.",
     "lessonBn": "আল্লাহ দেরি করছেন বলে তাঁর সতর্কবাণীকে ফাঁকা ভাববেন না। চাওয়ার সময় থাকতে থাকতেই তাঁর কাছে ক্ষমা চেয়ে নিন।"
+  },
+  "69:43": {
+    "reflectionEn": "Two verses refuse two labels: this is not a poet's word, and not a soothsayer's. This one gives the right name, in four Arabic words: a sending-down from the Lord of the worlds. The noble messenger who recited it carried it; he did not compose it. That changes how it asks to be heard. A poet's lines are weighed for their beauty, and a fortune-teller's for what they foretell. Words sent down by the Lord of everything that exists are heard as an address from the One who made and sustains the listener. So the question is not only what I call the Qur'an. It is whether, when I open it, I listen as someone my Lord is speaking to.",
+    "reflectionBn": "আগের দুই আয়াত দুটি তকমা নাকচ করেছে: এ কোনো কবির কথা নয়, কোনো গণকের কথাও নয়। এ আয়াত চার আরবি শব্দে আসল নামটা জানিয়ে দেয়: বিশ্বজগতের রবের কাছ থেকে নাযিল করা বাণী। যে সম্মানিত রাসূল এটি পড়ে শুনিয়েছেন, তিনি এর বাহক, রচয়িতা নন। এতে শোনার ধরনটাই বদলে যায়। কবির পঙক্তি মানুষ মাপে তার সৌন্দর্য দিয়ে, গণকের কথা মাপে তার ভবিষ্যদ্বাণী দিয়ে। কিন্তু যিনি সবকিছুর রব, তাঁর নাযিল করা কথা শোনা হয় সেই সত্তার সম্বোধন হিসেবে, যিনি শ্রোতাকে সৃষ্টি করেছেন আর লালন করছেন। তাই প্রশ্ন শুধু এটা নয় যে আমি কুরআনকে কী নামে ডাকি। প্রশ্ন হলো, কুরআন খুললে আমি কি এমনভাবে শুনি, যেন আমার রব আমার সঙ্গেই কথা বলছেন?",
+    "pointsEn": [
+      "When I read the Qur'an, do I listen as someone being addressed, or as someone browsing a text?",
+      "Which label do I give it in practice: a beautiful sound, background for the day, a book of quick answers, or speech from my Lord?",
+      "If I truly held that this came down from the Lord of the worlds, what would I stop putting ahead of it in my day?",
+      "The one who brought it carried it without adding a word of his own; am I as careful when I pass on what it says?",
+      "Which verse have I read many times without once asking what my Lord is telling me in it?"
+    ],
+    "pointsBn": [
+      "কুরআন পড়ার সময় আমি কি নিজেকে সম্বোধিত মানুষ হিসেবে শুনি, নাকি শুধু একটা লেখার পাতা উল্টে যাই?",
+      "কাজে-কর্মে আমি একে কোন তকমা দিই: মধুর একটা সুর, দিনের পেছনে বাজতে থাকা আওয়াজ, চটজলদি উত্তরের বই, নাকি আমার রবের কালাম?",
+      "সত্যিই যদি মানতাম যে এটি বিশ্বজগতের রবের কাছ থেকে নেমে এসেছে, তাহলে দিনের কোন কাজগুলোকে আর এর আগে রাখতাম না?",
+      "যিনি এটি নিয়ে এসেছেন, তিনি নিজের একটি শব্দও যোগ না করে পৌঁছে দিয়েছেন। এর কথা অন্যকে বলার সময় আমি কি ততটা সতর্ক থাকি?",
+      "কোন আয়াত আমি বহুবার পড়েছি, অথচ একবারও ভাবিনি যে আমার রব এতে আমাকে কী বলছেন?"
+    ],
+    "lessonEn": "The Qur'an is not a messenger's composition but a sending-down from the Lord of the worlds; hear it as His speech addressed to you, and give it that place in your day.",
+    "lessonBn": "কুরআন কোনো রাসূলের রচনা নয়, বিশ্বজগতের রবের নাযিল করা বাণী। একে আপনার প্রতি তাঁর সম্বোধন হিসেবে শুনুন, আর দিনের মধ্যে একে সেই মর্যাদাই দিন।"
   }
 };
 

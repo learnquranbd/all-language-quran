@@ -2047,6 +2047,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "69:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words That Name It",
+          "bn": "চার শব্দে আসল পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Surah al-Haqqah has sworn by what its hearers see and what they do not see, said at 69:40 that this is the word of a noble messenger, and then refused two labels in 69:41 and 69:42: not the word of a poet, not the word of a soothsayer. Our verse answers with the name the speech gives itself: tanzilun min rabbi al-'alamin, a sending-down from the Lord of the worlds. Four Arabic words, with no verb and no stated subject, settle what the two denials left open.",
+            "bn": "সূরা আল-হাক্কাহ আগে কসম করেছে শ্রোতারা যা দেখে আর যা দেখে না তার নামে। ৬৯:৪০ আয়াতে বলেছে, এ এক সম্মানিত রাসূলের বাণী। তারপর ৬৯:৪১ ও ৬৯:৪২ আয়াতে দুটি তকমা নাকচ করেছে: এ কবির কথা নয়, গণকের কথাও নয়। আমাদের আয়াত এবার কালামটির নিজের দেওয়া পরিচয় জানায়: তানযীলুম মির রাব্বিল আলামীন, বিশ্বজগতের রবের কাছ থেকে নাযিল করা। মাত্র চারটি আরবি শব্দ। ক্রিয়া নেই, কর্তাও উল্লেখ নেই। তবু দুই অস্বীকারের পর যে প্রশ্ন খোলা ছিল, তার মীমাংসা এখানেই হয়ে যায়।"
+          },
+          {
+            "en": "Tanzil shares its root, n-z-l, with the verbs the commentators use to explain it. At-Tabari writes nazala 'alayh, it came down upon him, and the Muyassar writes anzalahu 'ala rasulihi Muhammad, which He sent down upon His Messenger Muhammad ﷺ. The preposition min, from, names the source, and the source is named by a title rather than a proper name: Rabb al-'alamin, the Lord of the worlds. The verse says where the Qur'an came from, and in saying so it says where it did not come from.",
+            "bn": "তানযীল শব্দের ধাতু ন-য-ল। তাফসীরকারেরা এর ব্যাখ্যাতেও এই ধাতুর ক্রিয়াই ব্যবহার করেন। তাবারী লেখেন নাযালা আলাইহি, তাঁর উপর নেমে এসেছে। মুয়াসসার লেখে আনযালাহু আলা রাসূলিহী মুহাম্মাদ, যা তিনি তাঁর রাসূল মুহাম্মাদ ﷺ-এর উপর নাযিল করেছেন। মিন অব্যয়টি উৎস জানায়, আর সেই উৎসকে চেনানো হয়েছে কোনো নাম দিয়ে নয়, একটি উপাধি দিয়ে: রাব্বুল আলামীন, বিশ্বজগতের রব। আয়াতটি বলে দেয় কুরআন কোথা থেকে এসেছে। আর সেটা বলতে গিয়েই বলে দেয়, কোথা থেকে আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Supplying the Unstated Subject",
+          "bn": "উহ্য কর্তার খোঁজে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi supplies the missing subject in two words: huwa tanzil, it is a sending-down. Then he says what the phrase is joined to. It is, he writes, a conjunction on innahu la-qawlu rasulin karim in 69:40, so that the two verses read as one statement: it is the word of a noble messenger, and it is a sending-down from the Lord of the worlds. On his reading the denials of 69:41 and 69:42 stand between two halves of a single description, and our verse completes what 69:40 began.",
+            "bn": "কুরতুবী দুই শব্দে উহ্য কর্তাটি বসিয়ে দেন: হুয়া তানযীল, এটি নাযিল করা বাণী। তারপর জানান, বাক্যাংশটি কার সঙ্গে যুক্ত। তাঁর মতে এটি ৬৯:৪০ আয়াতের ইন্নাহূ লাকাওলু রাসূলিন কারীম-এর উপর সংযোজিত। ফলে দুই আয়াত মিলে একটাই বক্তব্য: এ এক সম্মানিত রাসূলের বাণী, আর এ বিশ্বজগতের রবের কাছ থেকে নাযিল করা। এভাবে পড়লে ৬৯:৪১ ও ৬৯:৪২ আয়াতের দুই অস্বীকার একই বর্ণনার দুই অংশের মাঝখানে দাঁড়িয়ে থাকে। ৬৯:৪০ যে কথা শুরু করেছিল, আমাদের আয়াত তা পূর্ণ করে।"
+          },
+          {
+            "en": "At-Tabari ties the words to a different neighbour. His comment opens: wa-lakinnahu tanzilun min rabbi al-'alamin, but rather it is a sending-down from the Lord of the worlds, which came down upon him. The word he supplies, lakin, but rather, links the verse to the denials just before it: not a poet's word, not a soothsayer's, but a sending-down. Al-Jalalayn has the same turn, rather it is a revelation from the Lord of the worlds, and the Muyassar closes its paraphrase of 69:38 to 69:43 with wa-lakinnahu kalamu rabbi al-'alamin, but it is the speech of the Lord of the worlds.",
+            "bn": "তাবারী আয়াতটিকে জোড়েন অন্য প্রতিবেশীর সঙ্গে। তাঁর ব্যাখ্যা শুরু হয় এভাবে: ওয়া লাকিন্নাহূ তানযীলুম মির রাব্বিল আলামীন, বরং এটি বিশ্বজগতের রবের কাছ থেকে নাযিল করা, যা তাঁর উপর নেমে এসেছে। তিনি যে শব্দটি যোগ করেন, লাকিন বা বরং, তা আয়াতটিকে ঠিক আগের দুই অস্বীকারের সঙ্গে বেঁধে দেয়। কবির কথা নয়, গণকের কথা নয়, বরং নাযিল করা বাণী। জালালাইনেও একই মোড়: বরং এটি বিশ্বজগতের রবের কাছ থেকে নাযিল করা। মুয়াসসার ৬৯:৩৮ থেকে ৬৯:৪৩ আয়াতের ভাবার্থ শেষ করে ওয়া লাকিন্নাহূ কালামু রাব্বিল আলামীন বলে, অর্থাৎ বরং এটি বিশ্বজগতের রবের কালাম।"
+          },
+          {
+            "en": "The two links do not compete. Al-Qurtubi's ties the verse back to the affirmation in 69:40, at-Tabari's to the denials just before it, and a verse placed where this verse stands can carry both. With al-Qurtubi, the passage says twice what the Qur'an is; with at-Tabari, it sets the true name against two false ones. Either way the supplied word is slight, huwa or lakinnahu, and the weight of the verse falls on what follows it: where the speech came from.",
+            "bn": "দুই সংযোগের মধ্যে কোনো বিরোধ নেই। কুরতুবী আয়াতটিকে পেছনে ৬৯:৪০ আয়াতের ইতিবাচক ঘোষণার সঙ্গে জোড়েন, তাবারী জোড়েন ঠিক আগের দুই অস্বীকারের সঙ্গে। যে আয়াত এই জায়গায় বসে আছে, সে দুটো ভারই বইতে পারে। কুরতুবীর মতো পড়লে অংশটি দুবার জানায় কুরআন আসলে কী। তাবারীর মতো পড়লে দুটি ভুল নামের সামনে আসল নামটি দাঁড় করায়। যেভাবেই পড়ি, যোগ করা শব্দটি ছোট, হুয়া কিংবা লাকিন্নাহূ। আয়াতের আসল ভার পড়ে তার পরের অংশে: এই কালাম এসেছে কোথা থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried, Not Composed",
+          "bn": "বহন করা, রচনা নয়"
+        },
+        "p": [
+          {
+            "en": "This is where 69:43 does its main work in the passage. Calling the Qur'an the word of a messenger in 69:40 could, heard alone, sound like a claim of authorship. Ibn Kathir explains the description: it carries the meaning of conveying, because the duty of a messenger is to convey from the sender. Who that messenger is, angel or Prophet, was taken up at 69:41 and is not repeated here. What matters for our verse is Ibn Kathir's reason, and the word with which he moves on to it: thus.",
+            "bn": "এ অংশে ৬৯:৪৩ আয়াতের মূল কাজটা এখানেই। ৬৯:৪০ আয়াতে কুরআনকে এক রাসূলের বাণী বলা হয়েছে। আলাদা করে শুনলে মনে হতে পারে, রচয়িতা বুঝি তিনিই। ইবন কাসীর এই বর্ণনার অর্থ খুলে বলেন: এতে আছে পৌঁছে দেওয়ার ভাব, কারণ রাসূলের দায়িত্বই হলো প্রেরকের পক্ষ থেকে পৌঁছে দেওয়া। সেই রাসূল ফেরেশতা না নবী, সে আলোচনা ৬৯:৪১ আয়াতে হয়ে গেছে, এখানে আর তোলা হচ্ছে না। আমাদের আয়াতের জন্য জরুরি হলো ইবন কাসীরের যুক্তিটি, আর যে শব্দ দিয়ে তিনি এই আয়াতে পৌঁছান: সুতরাং।"
+          },
+          {
+            "en": "His reason is that each messenger conveys from Allah what has been entrusted to him of Allah's revelation and speech. Thus, he writes, Allah says: tanzilun min rabbi al-'alamin. Maududi, in Tafhim al-Qur'an, asks the same question outright: in what sense is the Qur'an called the word of Muhammad ﷺ here and of Jibril (AS) in at-Takwir? The people, he answers, heard it recited by the tongue of the Prophet ﷺ, and the Prophet ﷺ heard it by the tongue of Jibril (AS), so in a sense it was the word of each.",
+            "bn": "তাঁর যুক্তি হলো, প্রত্যেক রাসূলই আল্লাহর কাছ থেকে সেটুকু পৌঁছে দেন, আল্লাহর ওহী ও কালামের যতটুকু তাঁর কাছে আমানত রাখা হয়েছে। সুতরাং, তিনি লেখেন, আল্লাহ বলেছেন: তানযীলুম মির রাব্বিল আলামীন। মওদূদী তাফহীমুল কুরআনে প্রশ্নটা সরাসরি তোলেন। এখানে কুরআনকে মুহাম্মাদ ﷺ-এর বাণী আর সূরা আত-তাকভীরে জিবরীল (আঃ)-এর বাণী বলা হয়েছে কোন অর্থে? তাঁর জবাব: মানুষ এটি শুনেছে নবী ﷺ-এর মুখে, আর নবী ﷺ শুনেছেন জিবরীল (আঃ)-এর মুখে। তাই এক অর্থে এটি দুজনেরই বাণী।"
+          },
+          {
+            "en": "But a little further on, Maududi notes, the passage states outright that it is a revelation from the Lord of the worlds. He then draws a point from the title itself: the word Messenger shows that the speech belongs to neither of them, and that they presented it as messengers of the One who sent it down. Ibn Kathir's conveying and Maududi's title reach the same place by different routes, and our verse is where they meet. A messenger's word is a message. Our verse names its sender.",
+            "bn": "তবে মওদূদী দেখান, এর একটু পরেই অংশটি স্পষ্ট বলে দিয়েছে: এটি বিশ্বজগতের রবের কাছ থেকে নাযিল করা। তারপর তিনি উপাধিটি থেকেই একটি কথা বের করেন। রাসূল শব্দটিই জানিয়ে দেয়, কালামটি তাঁদের কারও নিজের নয়। তাঁরা এটি পেশ করেছেন যিনি নাযিল করেছেন তাঁর বার্তাবাহক হিসেবে। ইবন কাসীরের পৌঁছে দেওয়ার কথা আর মওদূদীর উপাধির যুক্তি দুই পথে এসে এক জায়গায় মেলে, আর সেই জায়গাটি আমাদের আয়াত। রাসূলের বাণী মানে বার্তা। আর আমাদের আয়াত সেই বার্তার প্রেরকের নাম জানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the First Hearers Knew",
+          "bn": "প্রথম শ্রোতারা যা জানত"
+        },
+        "p": [
+          {
+            "en": "Maududi's note on the oath of 69:38 and 69:39 lists what the people of Makkah could see for themselves, and several of his points bear on the claim our verse makes. The man presenting the speech was known to all of them; everyone knew him as the best of their people in conduct, and no one could expect such a man to forge a lie and attribute it to Allah, Lord of the worlds. The title Maududi reaches for there is the title of our verse.",
+            "bn": "৬৯:৩৮ ও ৬৯:৩৯ আয়াতের কসম প্রসঙ্গে মওদূদী একটি তালিকা দেন: মক্কার মানুষ নিজের চোখে কী কী দেখতে পাচ্ছিল। তার কয়েকটি কথা সরাসরি আমাদের আয়াতের দাবির সঙ্গে জড়িত। যিনি কালামটি পেশ করছিলেন, তাঁকে সবাই চিনত। সবাই জানত, চরিত্রে তিনি তাদের জাতির সেরা মানুষ। এমন মানুষ মিথ্যা বানিয়ে বিশ্বজগতের রব আল্লাহর নামে চালিয়ে দেবেন, এমনটা কেউ আশা করতে পারত না। লক্ষ করুন, মওদূদী সেখানে আল্লাহর যে উপাধি ব্যবহার করেন, সেটা আমাদের আয়াতেরই উপাধি।"
+          },
+          {
+            "en": "Two more of his points concern the speech itself. The language the Prophet ﷺ used in his own speech, Maududi writes, differed greatly in literary beauty and merit from the language of the Qur'an, so that no Arabic speaker who heard both could say they came from the same person. And until the day before his claim, Makkah had never heard from him anything of the Qur'an's themes, nor knew of any means by which he could have learned them. These are Maududi's arguments, reported as his. The verse itself does not argue; it states the conclusion: tanzil.",
+            "bn": "আরও দুটি কথা খোদ কালাম নিয়ে। মওদূদী লেখেন, নবী ﷺ নিজে যে ভাষায় কথা বলতেন, সাহিত্যের সৌন্দর্য আর মানে তা কুরআনের ভাষা থেকে অনেক আলাদা ছিল। দুটোই শুনেছে এমন কোনো আরবিভাষী বলতে পারত না যে দুটো একই মানুষের মুখ থেকে এসেছে। আর নবুওয়াতের দাবির আগের দিন পর্যন্ত মক্কাবাসী তাঁর মুখে কুরআনের বিষয়গুলোর কিছুই শোনেনি। এসব জানার কোনো উপায় তাঁর ছিল বলেও তারা জানত না। এগুলো মওদূদীর যুক্তি, তাঁর নামেই বলা হলো। আয়াত নিজে যুক্তি দেয় না, সিদ্ধান্তটা জানিয়ে দেয়: তানযীল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speech That Shows Its Speaker",
+          "bn": "কালামই চেনায় বক্তাকে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws out what the name in our verse implies about the speech. What the Messenger ﷺ brought is the sending-down of the Lord of the worlds, and it does not befit it to be the word of human beings. It is, rather, speech that points to the greatness of Him who spoke it, to the majesty of His attributes, to the perfection of His tarbiya, His nurturing care, of His servants, and to His highness above His servants. On his reading, the speech is itself the evidence for each of these.",
+            "bn": "আমাদের আয়াতের এই নাম কালামটি সম্পর্কে কী জানায়, সা'দী তা খুলে বলেন। রাসূল ﷺ যা এনেছেন, তা বিশ্বজগতের রবের নাযিল করা বাণী। মানুষের কথা হওয়া এর সঙ্গে মানায় না। বরং এ এমন কালাম, যা দেখিয়ে দেয় যিনি এটি বলেছেন তাঁর মহত্ত্ব, তাঁর গুণাবলির মর্যাদা, বান্দাদের প্রতি তাঁর তারবিয়া বা লালন-পালনের পূর্ণতা, আর বান্দাদের উপরে তাঁর সমুন্নত অবস্থান। তাঁর পড়ায় কালামটিই এই প্রতিটি কথার সাক্ষী।"
+          },
+          {
+            "en": "His four points are worth holding apart. Greatness and majesty concern the Speaker; nurture and highness concern His relation to those who receive the speech, and they sit together in his sentence: He who cares for His servants is also above them. As-Sa'di offers this as what the Qur'an indicates, and this article goes no further than his wording into the wider discussions that theologians have held about Allah's speech. His sentence gives the reader enough: a way of hearing the Qur'an that leads back to its Speaker.",
+            "bn": "তাঁর চারটি কথা আলাদা করে দেখার মতো। মহত্ত্ব আর মর্যাদা বক্তার নিজের সঙ্গে জড়িত। লালন-পালন আর সমুন্নত অবস্থান জড়িত যারা কালামটি পায় তাদের সঙ্গে তাঁর সম্পর্কে। এ দুটি তাঁর বাক্যে পাশাপাশি বসে আছে: যিনি বান্দাদের যত্ন নেন, তিনিই তাদের উপরে। সা'দী এটাকে কুরআনের দেওয়া ইঙ্গিত হিসেবে পেশ করেন। আল্লাহর কালাম নিয়ে কালামশাস্ত্রবিদদের বড় আলোচনায় এ লেখা তাঁর শব্দের বাইরে যাচ্ছে না। তাঁর বাক্য পাঠককে যা দেয়, তা-ই যথেষ্ট: কুরআন শোনার এমন এক ধরন, যা শ্রোতাকে বক্তার কাছে ফিরিয়ে নেয়।"
+          },
+          {
+            "en": "Why the Lord of the worlds, rather than another of Allah's names? The commentaries fetched for this verse do not stop to ask. As-Sa'di's line on the perfection of His nurture is the nearest they come, and he does not tie it to the word rabb himself, so this article builds no explanation from the word. Ibn Kathir's translation renders the title the Lord of all that exists, which at least makes plain its reach: the hearers who were refusing the speech in 69:41 and 69:42 were among the worlds whose Lord sent it.",
+            "bn": "অন্য কোনো নাম নয়, বিশ্বজগতের রব কেন? এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, সেগুলো এ প্রশ্নে থামে না। সবচেয়ে কাছাকাছি সা'দীর লালন-পালনের পূর্ণতার কথা। তবে তিনি নিজে সেটাকে রব শব্দের সঙ্গে জোড়েননি, তাই এ লেখাও শব্দটি থেকে কোনো ব্যাখ্যা দাঁড় করাচ্ছে না। ইবন কাসীরের ইংরেজি অনুবাদে উপাধিটি এসেছে সমস্ত অস্তিত্বের রব হিসেবে। এতে অন্তত তার পরিধি স্পষ্ট হয়: ৬৯:৪১ ও ৬৯:৪২ আয়াতে যে শ্রোতারা কালামটি অস্বীকার করছিল, তারাও সেই জগতেরই অংশ, যার রব এটি নাযিল করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report From 'Umar's Past",
+          "bn": "উমর (রাঃ)-এর অতীতের এক বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Under this verse Ibn Kathir relays a report from Imam Ahmad, through Shurayh ibn 'Ubayd Allah, from 'Umar ibn al-Khattab. Its subject is a time before 'Umar accepted Islam, when he heard the Prophet ﷺ recite Surah al-Haqqah, and the denials of 69:41 and 69:42 met what he himself was thinking as he listened. Ibn Kathir counts it among the causes that Allah made effective in 'Umar's guidance. He gives the report no grading, and none is given here.",
+            "bn": "এ আয়াতের অধীনে ইবন কাসীর ইমাম আহমাদের সূত্রে একটি বর্ণনা আনেন, যা শুরাইহ ইবন উবাইদুল্লাহর মাধ্যমে উমর ইবনুল খাত্তাব (রাঃ) থেকে এসেছে। এর বিষয় উমর (রাঃ)-এর ইসলাম গ্রহণের আগের একটি সময়। তখন তিনি নবী ﷺ-কে সূরা আল-হাক্কাহ পড়তে শোনেন, আর ৬৯:৪১ ও ৬৯:৪২ আয়াতের দুই অস্বীকার তাঁর মনের তখনকার ভাবনার সামনে এসে দাঁড়ায়। ইবন কাসীর একে সেসব কারণের মধ্যে গণ্য করেন, যেগুলোকে আল্লাহ উমর (রাঃ)-এর হিদায়াতে কার্যকর করেছিলেন। তিনি বর্ণনাটির কোনো মান উল্লেখ করেননি, এখানেও করা হচ্ছে না।"
+          },
+          {
+            "en": "Two cautions follow. The report is not an occasion of revelation: it describes the surah being recited, not being sent down, and Ibn Kathir does not present it as the cause of the verse. And since it reaches us here only through Ahmad's chain as Ibn Kathir relays it, nothing in this article is built on it. As for sound hadith, none of the commentaries fetched for this verse attaches a hadith to it, so none is quoted here.",
+            "bn": "এ থেকে দুটি সতর্কতা আসে। বর্ণনাটি শানে নুযূল নয়। এতে সূরাটি পড়ার কথা আছে, নাযিল হওয়ার কথা নেই, আর ইবন কাসীরও একে আয়াতের নাযিলের কারণ হিসেবে পেশ করেন না। তা ছাড়া এখানে এটি পৌঁছেছে কেবল ইবন কাসীরের উদ্ধৃত আহমাদের সনদে, তাই এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। আর সহীহ হাদীসের কথা: এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এ লেখায় কোনো হাদীস উদ্ধৃত হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering a Charge of Its Day",
+          "bn": "সেকালের এক অভিযোগের জবাব"
+        },
+        "p": [
+          {
+            "en": "The labels our verse corrects were a charge made by particular people at a particular time. Maududi notes that it was Muhammad ﷺ, not Jibril (AS), whom the disbelievers of Makkah branded a poet and a soothsayer. The verse answers that charge, made then by the people of Makkah who heard him. It licenses nothing against any living person or community, names no one today as a denier, and gives no reader a label to throw at a neighbour who believes differently. Its subject is the Qur'an and where it came from.",
+            "bn": "আমাদের আয়াত যে তকমাগুলো শুধরে দেয়, সেগুলো ছিল নির্দিষ্ট সময়ে নির্দিষ্ট কিছু মানুষের তোলা অভিযোগ। মওদূদী লক্ষ করেন, মক্কার কাফেররা কবি আর গণক বলে দাগিয়েছিল মুহাম্মাদ ﷺ-কে, জিবরীল (আঃ)-কে নয়। আয়াতটি সেই অভিযোগের জবাব, যা তুলেছিল তখনকার মক্কাবাসী, যারা তাঁর মুখে কুরআন শুনেছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজ কাউকে অস্বীকারকারী বলে চিহ্নিত করে না, ভিন্ন বিশ্বাসের প্রতিবেশীর দিকে ছুঁড়ে মারার মতো কোনো তকমাও পাঠকের হাতে তুলে দেয় না। এর বিষয় কুরআন নিজে, আর কুরআন কোথা থেকে এসেছে।"
+          },
+          {
+            "en": "The verse also hands on to what follows. At-Tabari runs straight from it into the next verse without a pause, and 69:44 to 69:47 go on to say what would follow if the Messenger had invented sayings and attributed them to Allah. Those verses have their own explanation and are left to it. At 69:48 the passage turns to what the Qur'an does for those who guard themselves, a reminder for the muttaqin, and 69:51 closes on its being certain truth.",
+            "bn": "আয়াতটি পরের অংশের হাতেও কথা তুলে দেয়। তাবারী কোনো বিরতি ছাড়াই এ আয়াত থেকে সোজা পরের আয়াতে চলে যান। ৬৯:৪৪ থেকে ৬৯:৪৭ আয়াত জানায়, রাসূল যদি নিজে কিছু কথা বানিয়ে আল্লাহর নামে চালাতেন, তবে কী হতো। সেসব আয়াতের ব্যাখ্যা তাদের নিজেদের জায়গায়, এখানে তোলা হচ্ছে না। ৬৯:৪৮ আয়াতে অংশটি দেখায়, যারা নিজেকে বাঁচিয়ে চলে তাদের জন্য কুরআন কী করে: মুত্তাকীদের জন্য উপদেশ। আর ৬৯:৫১ আয়াত শেষ হয় এ কথায় যে এটি নিশ্চিত সত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Listening as the Addressed",
+          "bn": "সম্বোধিত হয়ে শোনা"
+        },
+        "p": [
+          {
+            "en": "For a reader now, the verse settles a question before any other is asked. Whatever the Qur'an says about prayer, patience or the Last Day, it says as a sending-down from the Lord of the worlds, which is why its first hearers could not file it under poetry and walk away. The same temptation takes quieter forms today: hearing it as beautiful sound, as heritage, or as a store of quotations. Each keeps the Speaker at a distance.",
+            "bn": "আজকের পাঠকের জন্য আয়াতটি অন্য সব প্রশ্নের আগে একটি প্রশ্নের মীমাংসা করে দেয়। নামায, সবর কিংবা আখিরাত, কুরআন যা নিয়েই কথা বলুক, বলে বিশ্বজগতের রবের নাযিল করা বাণী হিসেবে। এ কারণেই প্রথম শ্রোতারা একে কবিতার খাতায় তুলে রেখে চলে যেতে পারেনি। একই প্রলোভন আজ আসে আরও নিঃশব্দে। কেউ শোনে মধুর সুর হিসেবে, কেউ ঐতিহ্য হিসেবে, কেউ উদ্ধৃতির ভাণ্ডার হিসেবে। প্রতিটিই বক্তাকে দূরে সরিয়ে রাখে।"
+          },
+          {
+            "en": "As-Sa'di's reading points the other way. If the speech shows the greatness of the One who spoke it and His care for His servants, then reading it is a way of coming to know Him, and the fitting posture is that of someone being addressed. The reader meets the same title in al-Fatihah, al-hamdu lillahi rabbi al-'alamin, at 1:2. Our verse adds that the Lord praised there is also the One whose speech is being recited, and the praise and the listening belong together.",
+            "bn": "সা'দীর পড়া উল্টো দিকে নিয়ে যায়। কালামটি যদি বক্তার মহত্ত্ব আর বান্দাদের প্রতি তাঁর যত্ন দেখিয়ে দেয়, তবে কুরআন পড়া মানে তাঁকে চেনার একটা পথ। তখন পাঠকের যথাযথ অবস্থান সেই মানুষের, যাকে সম্বোধন করা হচ্ছে। এই উপাধি পাঠক সূরা আল-ফাতিহাতেও পান, ১:২ আয়াতে: আলহামদু লিল্লাহি রাব্বিল আলামীন। আমাদের আয়াত যোগ করে, সেখানে যে রবের প্রশংসা করা হয়, যে কালাম তিলাওয়াত হচ্ছে তা তাঁরই। তাই প্রশংসা আর মন দিয়ে শোনা একসঙ্গেই চলে।"
+          },
+          {
+            "en": "The messenger in 69:40 conveyed the Qur'an without adding to it, which is the point of the title on Ibn Kathir's and Maududi's reading. A reader's share is smaller but of the same kind: to receive it as sent, to pass it on as it is, and not to present one's own opinion as its word. That is a demanding standard and also a freeing one, because the weight of the message never rested on whoever carried it. It rests on the Lord of the worlds who sent it down.",
+            "bn": "৬৯:৪০ আয়াতের রাসূল কুরআন পৌঁছে দিয়েছেন কিছু যোগ না করে। ইবন কাসীর আর মওদূদীর পড়ায় রাসূল উপাধির মর্মই এটা। পাঠকের ভাগ ছোট, কিন্তু একই রকম: যেমন পাঠানো হয়েছে তেমনভাবে গ্রহণ করা, যেমন আছে তেমনভাবে অন্যকে পৌঁছানো, আর নিজের মতকে কুরআনের কথা বলে চালিয়ে না দেওয়া। মানদণ্ডটা কঠিন, আবার স্বস্তিরও। কারণ বার্তার ভার কখনো বাহকের কাঁধে ছিল না। সে ভার বিশ্বজগতের সেই রবের, যিনি এটি নাযিল করেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "69:48": {
     "sections": [
       {
