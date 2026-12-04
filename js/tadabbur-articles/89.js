@@ -627,6 +627,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "89:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words After the Whip",
+          "bn": "চাবুকের পরে তিন শব্দ"
+        },
+        "p": [
+          {
+            "en": "Inna rabbaka la-bil-mirsad: indeed your Lord is at the lookout. Three Arabic words close the account of 'Ad, Thamud and Pharaoh, and they come straight after the whip of 89:13. The same words, your Lord, stand in both verses: the One who poured out the punishment is the One who keeps watch. The reflection on 89:12 already treats the word mirsad, its root, and the readings of it as a road or a place of watching. This article does not repeat them, and turns to what the commentaries add on this verse itself.",
+            "bn": "ইন্না রাব্বাকা লাবিল মিরসাদ: নিশ্চয়ই তোমার রব ঘাঁটিতে ওত পেতে আছেন। আরবি তিনটি শব্দে আদ, সামূদ আর ফেরাউনের বিবরণ শেষ হয়, আর তা আসে ঠিক ৮৯:১৩ আয়াতের চাবুকের পরেই। দুই আয়াতেই একই সম্বোধন, তোমার রব। যিনি শাস্তি ঢেলে দিলেন, পাহারাও তিনিই দিচ্ছেন। মিরসাদ শব্দ, তার ধাতু, আর একে পথ বা পাহারার জায়গা হিসেবে পড়ার মতগুলো ৮৯:১২ আয়াতের আলোচনায় এসে গেছে। এখানে সেগুলোর পুনরাবৃত্তি নেই। এ লেখা দেখবে, এই আয়াতেই তাফসীরগুলো নতুন কী যোগ করে।"
+          },
+          {
+            "en": "At-Tabari opens with his own reading, and it is addressed to the Prophet ﷺ. Your Lord, O Muhammad, he paraphrases, is at the lookout for these peoples whose stories I have told you, and for their like among the people of disbelief. He watches them by their deeds in this world and in the next, on the bridges of Hell, so that He may cast them into it in heaps when they arrive there on the Day of Resurrection. On his reading the watch spans both lives and ends at a crossing.",
+            "bn": "তাবারী শুরু করেন নিজের ব্যাখ্যা দিয়ে, আর সে ব্যাখ্যায় সম্বোধন নবী ﷺ-কে। তাঁর ভাষায় কথাটা এমন: হে মুহাম্মাদ, যাদের কাহিনি আমি তোমাকে শোনালাম, আর কুফরের পথে তাদের মতো যারা, তোমার রব তাদের জন্য ঘাঁটিতে ওত পেতে আছেন। দুনিয়াতেও তিনি তাদের আমল দেখে রাখছেন, আখিরাতেও, জাহান্নামের সাঁকোগুলোর উপর। কিয়ামতের দিন তারা সেখানে পৌঁছালে তিনি তাদের স্তূপ করে তাতে ফেলবেন। তাবারীর পাঠে এ পাহারা দুই জীবন জুড়ে, আর তার শেষ এক পারাপারের মুখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seeing, or Lying in Wait",
+          "bn": "দেখা, নাকি ওত পেতে থাকা"
+        },
+        "p": [
+          {
+            "en": "Then at-Tabari says plainly that the people of interpretation differed over the phrase. Some took la-bil-mirsad to mean that He is where He sees and hears, and for this he gives Ibn 'Abbas (RA), through his chain, in two words: He sees and hears. Others said it means He keeps a lookout for the people of wrong. The difference is real. The first reading speaks of a knowledge that misses nothing; the second speaks of a reckoning lying in wait for those who do injustice.",
+            "bn": "এরপর তাবারী সোজাসুজি জানান, এ বাক্যের ব্যাখ্যায় মুফাসসিরদের মধ্যে মতভেদ আছে। একদল বলেন, লাবিল মিরসাদ মানে তিনি এমন জায়গায় আছেন যেখান থেকে দেখেন ও শোনেন। এ মতের পক্ষে তিনি নিজের সনদে ইবন আব্বাস (রাঃ)-এর দুই শব্দের ব্যাখ্যা আনেন: তিনি দেখেন ও শোনেন। আরেক দল বলেন, এর মানে তিনি জালিমদের জন্য ঘাঁটি পেতে আছেন। পার্থক্যটা আসল। প্রথম মতে কথা এমন জ্ঞানের, যার চোখ এড়িয়ে কিছু যায় না। দ্বিতীয় মতে কথা এমন হিসাবের, যা জুলুমকারীদের জন্য অপেক্ষা করছে।"
+          },
+          {
+            "en": "For the second reading at-Tabari cites a report from ad-Dahhak, through Juwaybir, describing a scene on the Day of Resurrection in which no one who has wronged another passes on. It is a Successor's report that carries words ascribed to Allah, and at-Tabari gives it no grading, so it is mentioned here only, not quoted, and nothing is built on it. He lists the two readings side by side and does not weigh them in this passage. His last report is from al-Hasan: a lookout over the deeds of the children of Adam.",
+            "bn": "দ্বিতীয় মতের পক্ষে তাবারী জুওয়াইবিরের সূত্রে দাহহাকের একটি বর্ণনা আনেন। তাতে কিয়ামতের দিনের এমন এক দৃশ্যের কথা আছে, যেখানে অন্যের উপর জুলুম করে কেউ পার পায় না। এটি একজন তাবিঈর বর্ণনা, তাতে আল্লাহর দিকে সম্পর্কিত কথা আছে, আর তাবারী এর কোনো মান উল্লেখ করেননি। তাই এখানে শুধু উল্লেখ করা হলো, উদ্ধৃতি দেওয়া হলো না, এর উপর কিছু দাঁড় করানোও হলো না। এই আলোচনায় তাবারী দুই মত পাশাপাশি রাখেন, কোনোটিকে অগ্রাধিকার দেন না। তাঁর শেষ বর্ণনা হাসানের: আদম সন্তানের আমলের উপর এক পাহারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words, Whispers and Secrets",
+          "bn": "কথা, কানাকানি আর গোপন কাজ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reports the same words of Ibn 'Abbas, hears and sees, and adds a judgement of his own: this is a good saying. He hears their words and their secret talk, and He sees, that is, He knows their deeds and their secrets, and so He repays each according to his deed. The gloss widens the verse from the tyrants of the passage to every speaker and every hidden act. Nothing said under the breath and nothing done behind a closed door falls outside it.",
+            "bn": "কুরতুবীও ইবন আব্বাস (রাঃ)-এর সেই কথা আনেন, তিনি শোনেন ও দেখেন। তারপর নিজের মত জুড়ে দেন: এটি উত্তম ব্যাখ্যা। তিনি তাদের কথাও শোনেন, কানাকানিও শোনেন। আর দেখেন মানে, তাদের আমল ও গোপন বিষয় তিনি জানেন, তাই প্রত্যেককে তার আমল অনুযায়ী প্রতিদান দেন। এ ব্যাখ্যায় আয়াতটি আর শুধু ওই জালিমদের মধ্যে আটকে থাকে না, পৌঁছে যায় প্রত্যেক বক্তা আর প্রত্যেক গোপন কাজ পর্যন্ত। ফিসফিস করে বলা কথা কিংবা বন্ধ দরজার আড়ালে করা কাজ, কিছুই এর বাইরে নয়।"
+          },
+          {
+            "en": "Ibn Kathir explains the same words of Ibn 'Abbas: He watches His creation in what they do. Then he looks ahead. All creatures will be presented to Him, and He will judge among them by His justice and give each what he deserves. Al-Baghawi records a further reading under it was said: creation returns to His judgment and His command, and to Him is their final destination. On these glosses the lookout is less a place on a road than the end that every road reaches.",
+            "bn": "ইবন কাসীর ইবন আব্বাস (রাঃ)-এর ওই কথার ব্যাখ্যা দেন এভাবে: সৃষ্টি যা করে, তিনি তার উপর নজর রাখেন। তারপর তিনি সামনের দিকে তাকান। সব সৃষ্টিকে তাঁর সামনে হাজির করা হবে, তিনি ন্যায়বিচারে তাদের মীমাংসা করবেন, আর যার যা প্রাপ্য তাকে তা-ই দেবেন। বাগাভী 'বলা হয়েছে' বলে আরেকটি মত আনেন: সৃষ্টির প্রত্যাবর্তন তাঁরই বিচার ও আদেশের দিকে, আর শেষ গন্তব্যও তাঁরই কাছে। এসব ব্যাখ্যায় ঘাঁটিটা কোনো এক পথের এক জায়গা কম, বরং সেই শেষ বিন্দু, যেখানে সব পথ গিয়ে মেলে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws the practical conclusion. Allah is ever watching and observing their movements and activities, so no one should think he could escape His punishment, since all are under His authority and power and He may administer it whenever He wills. Read together, the commentators move from hearing to seeing to judging: first a word, then a deed, then a verdict that no one can step around.",
+            "bn": "মাআরিফুল কুরআন এখান থেকে কাজের কথাটা বের করে আনে। আল্লাহ সারাক্ষণ তাদের চলাফেরা আর কাজকর্ম দেখছেন। কাজেই কেউ যেন না ভাবে যে তাঁর শাস্তি এড়িয়ে যেতে পারবে। সবাই তাঁর কর্তৃত্ব ও ক্ষমতার অধীন, আর তিনি যখন চান শাস্তি দিতে পারেন। মুফাসসিরদের কথা একসঙ্গে পড়লে একটা ধারা চোখে পড়ে: শোনা, তারপর দেখা, তারপর বিচার। আগে কথা, তারপর আমল, শেষে এমন রায়, যা পাশ কাটিয়ে যাওয়ার উপায় কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bridges Named in the Reports",
+          "bn": "বর্ণনায় সাঁকোর কথা"
+        },
+        "p": [
+          {
+            "en": "Several commentators relay reports that picture the lookout as crossings over Hell. In the files read for this verse none of them is attributed to the Prophet ﷺ; each belongs to the person it is told from, and their numbers differ. At-Tabari gives 'Amr ibn Qays, who says it reached him that Hell has three bridges: one with the trust on it, which says, Lord, this one was trustworthy, Lord, this one betrayed; one with kinship, which says, this one joined, this one cut; and one on which is the Lord.",
+            "bn": "কয়েকজন মুফাসসির এমন কিছু বর্ণনা আনেন, যেখানে এই ঘাঁটিকে দেখানো হয়েছে জাহান্নামের উপরের পারাপার হিসেবে। এ আয়াতের জন্য পড়া তাফসীরগুলোতে এর কোনোটিই নবী ﷺ-এর দিকে সম্পর্কিত নয়। প্রতিটি বর্ণনা যার কাছ থেকে এসেছে তারই কথা, আর সাঁকোর সংখ্যাও এক নয়। তাবারী আমর ইবন কায়সের কথা আনেন। তিনি বলেন, তাঁর কাছে খবর পৌঁছেছে যে জাহান্নামের উপর তিনটি সাঁকো। একটিতে আমানত, যা বলে: হে রব, এ লোক আমানতদার, হে রব, এ লোক খেয়ানতকারী। আরেকটিতে আত্মীয়তা, যা বলে: এ সম্পর্ক রেখেছে, এ ছিন্ন করেছে। আর একটির উপর রব।"
+          },
+          {
+            "en": "At-Tabari also gives Sufyan with three bridges. In his text the first holds mercy; al-Qurtubi, quoting ath-Thawri, gives kinship in its place, beside trust and the Lord. Al-Qurtubi relays, through ad-Dahhak from Ibn 'Abbas, a report of seven bridges. A person is asked at each in turn about faith, prayer, zakat, the fast of Ramadan, Hajj and 'Umra, and the ties of kinship, and at the last about wrongs done to others, while a caller summons anyone owed a wrong to come and take his due.",
+            "bn": "তাবারী সুফইয়ানের সূত্রেও তিনটি সাঁকোর কথা আনেন। তাঁর পাঠে প্রথম সাঁকোয় রহমত। কুরতুবী সাওরীর যে বক্তব্য উদ্ধৃত করেন, সেখানে রহমতের জায়গায় আত্মীয়তা, সঙ্গে আমানত আর রব। কুরতুবী দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে সাতটি সাঁকোর একটি বর্ণনাও আনেন। প্রতিটিতে মানুষকে পালাক্রমে জিজ্ঞেস করা হবে ঈমান, নামাজ, যাকাত, রমজানের রোজা, হজ ও উমরা, আর আত্মীয়তার সম্পর্ক নিয়ে। শেষ সাঁকোয় প্রশ্ন অন্যের উপর করা জুলুম নিয়ে। তখন একজন ঘোষক ডাকবে: যার কোনো পাওনা জুলুম আছে, সে এসে তার হক বুঝে নিক।"
+          },
+          {
+            "en": "Ibn Kathir relays from Ibn Abi Hatim a sermon of Ayfa' ibn 'Abd al-Kala'i, who spoke of seven bridges with the Sirat over them. At the first the creatures are held, with the words of 37:24, stop them, they are to be questioned, and asked about prayer; at the second about the trust, how they fulfilled or betrayed it; at the third about kinship, which pleads that whoever joins it be joined and whoever cuts it be cut. Ibn Kathir notes that Ibn Abi Hatim gave the report this far and did not complete it.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিম থেকে আয়ফা ইবন আব্দ আল-কালাঈর একটি ওয়াজ আনেন। তিনি সাতটি সাঁকোর কথা বলেছিলেন, যেগুলোর উপর দিয়ে গেছে সিরাত। প্রথম সাঁকোয় সৃষ্টিকে আটকানো হবে, ৩৭:২৪ আয়াতের ভাষায়: তাদের থামাও, তাদের জিজ্ঞাসা করা হবে। সেখানে প্রশ্ন নামাজ নিয়ে। দ্বিতীয়টিতে আমানত নিয়ে, তারা তা কীভাবে আদায় করেছে বা খেয়ানত করেছে। তৃতীয়টিতে আত্মীয়তা নিয়ে, আর আত্মীয়তা তখন মিনতি করবে: যে আমাকে জুড়ে রেখেছে তাকে জুড়ে দাও, যে ছিন্ন করেছে তাকে ছিন্ন করো। ইবন কাসীর জানান, ইবন আবী হাতিম বর্ণনাটি এ পর্যন্তই এনেছেন, পুরোটা দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Held at Their Owners' Word",
+          "bn": "যার কথা, তারই কাছে রাখা"
+        },
+        "p": [
+          {
+            "en": "What can these reports carry? They share a picture: the reckoning is a crossing, and what is asked about there reaches far beyond the deeds of 'Ad and Pharaoh. Yet they disagree on the number of bridges, on their order and on what stands on each, and in the commentaries read none is the Prophet's ﷺ own word. They are kept here as their owners' words, not as a map of the Hereafter. Where they meet, on trust, kinship and wrongs, sound narrations speak too, and the next sections turn to those.",
+            "bn": "এসব বর্ণনা কতটা ভার বইতে পারে? একটা ছবিতে তারা একমত: হিসাব মানে এক পারাপার, আর সেখানে যা জিজ্ঞেস করা হবে, তা আদ আর ফেরাউনের কাজের সীমা ছাড়িয়ে অনেক দূর যায়। তবু সাঁকোর সংখ্যা, তাদের ক্রম, কোনটির উপর কী থাকবে, এসব নিয়ে তারা একমত নয়। পড়া তাফসীরগুলোতে এর কোনোটিই নবী ﷺ-এর নিজের কথা নয়। তাই এখানে এগুলো যার যার কথা হিসেবেই রইল, আখিরাতের মানচিত্র হিসেবে নয়। আমানত, আত্মীয়তা আর জুলুম, যেখানে বর্ণনাগুলো মেলে, সেখানে সহীহ হাদীসও কথা বলে। পরের অংশগুলো সেদিকে যাবে।"
+          },
+          {
+            "en": "One phrase needs care. 'Amr ibn Qays and Sufyan speak of a bridge on which is the Lord. Al-Qurtubi, after Sufyan's version, glosses it in his own voice: that is, His wisdom, His will and His command, and Allah knows best. This article reports that gloss as his, and takes no side in questions about the divine attributes. The words of the reports remain their narrators', and the verse itself says only what it says: your Lord is at the lookout.",
+            "bn": "একটি কথায় সাবধান থাকা দরকার। আমর ইবন কায়স আর সুফইয়ান এমন এক সাঁকোর কথা বলেন, যার উপর রব। সুফইয়ানের বর্ণনার পর কুরতুবী নিজের পক্ষ থেকে ব্যাখ্যা দেন: অর্থাৎ তাঁর হিকমত, তাঁর ইচ্ছা ও তাঁর আদেশ, আর আল্লাহই ভালো জানেন। এ লেখা ব্যাখ্যাটি কুরতুবীর বলেই উল্লেখ করছে। আল্লাহর গুণাবলি নিয়ে কোনো বিতর্কে পক্ষ নিচ্ছে না। বর্ণনার ভাষা বর্ণনাকারীদেরই। আর আয়াত নিজে যা বলে, শুধু সেটুকুই: তোমার রব ঘাঁটিতে ওত পেতে আছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bridge Where Wrongs Are Settled",
+          "bn": "যে সাঁকোয় জুলুমের হিসাব মেটে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a sound hadith to it. The one narration raised to the Prophet ﷺ that Ibn Kathir relays here, through Mu'adh (RA), he himself calls very gharib; Ibn Abi Hatim, who transmits it, says two of its narrators are unknown and its chain to Mu'adh is broken. It is discussed under 89:12 and only mentioned here. A sound general narration, which no commentator here attaches to this verse, speaks to the theme of wrongs that do not slip past.",
+            "bn": "এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। মুআয (রাঃ)-এর সূত্রে নবী ﷺ-এর দিকে সম্পর্কিত যে একটি বর্ণনা ইবন কাসীর এখানে আনেন, তিনি নিজেই সেটিকে অত্যন্ত গরীব বলেছেন। বর্ণনাকারী ইবন আবী হাতিম জানান, এর দুজন রাবী অজ্ঞাত, আর মুআয পর্যন্ত সনদ বিচ্ছিন্ন। ৮৯:১২ আয়াতের আলোচনায় এর কথা এসেছে, এখানে শুধু উল্লেখ। তবে একটি সহীহ সাধারণ হাদীস আছে, যা এখানকার কোনো মুফাসসির এ আয়াতের সঙ্গে যুক্ত করেননি। জুলুম যে পার পায় না, সে কথাই তাতে আছে।"
+          },
+          {
+            "en": "Al-Bukhari records from Abu Sa'id al-Khudri (RA) that the Messenger of Allah ﷺ said: When the believers pass safely over (the bridge across) Hell, they will be stopped at a bridge in between Hell and Paradise where they will retaliate upon each other for the injustices done among them in the world, and when they get purified of all their sins, they will be admitted into Paradise. By Him in Whose Hands the life of Muhammad is everybody will recognize his dwelling in Paradise better than he recognizes his dwelling in this world. It is in al-Bukhari's Sahih, number 2440.",
+            "bn": "বুখারী আবু সাঈদ খুদরী (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: মুমিনরা যখন জাহান্নাম থেকে নিস্তার পাবে, তখন তাদের জান্নাত ও জাহান্নামের মাঝখানে এক সাঁকোয় আটকে রাখা হবে। দুনিয়াতে তাদের মধ্যে যেসব জুলুম ঘটেছিল, সেখানে তারা একে অন্যের কাছ থেকে তার বদলা নেবে। যখন তারা পরিচ্ছন্ন ও পরিশুদ্ধ হবে, তখন তাদের জান্নাতে প্রবেশের অনুমতি দেওয়া হবে। যাঁর হাতে মুহাম্মাদের প্রাণ, তাঁর শপথ, দুনিয়ায় নিজের ঘর সে যতটা চিনত, জান্নাতে নিজের বাসস্থান তার চেয়েও ভালো চিনবে। হাদীসটি সহীহ বুখারীতে, নম্বর ২৪৪০।"
+          },
+          {
+            "en": "The narration concerns believers, and it does not explain this verse. What it shows, in sound wording, is that wrongs between people are not simply dropped, even for those who have already crossed. The last bridge in the report al-Qurtubi relays, and the second reading in at-Tabari, look at the same thing from the commentators' side. The practical point lies close at hand: a debt, a slander or a harsh word owed to someone is better settled in this world, while settling it is still in our hands.",
+            "bn": "হাদীসটি মুমিনদের নিয়ে, আর এটি এ আয়াতের ব্যাখ্যা নয়। তবে সহীহ ভাষায় এটুকু দেখায় যে মানুষের মধ্যকার জুলুম এমনি এমনি মাফ হয়ে যায় না, যারা পার হয়ে গেছে তাদের বেলাতেও না। কুরতুবীর আনা বর্ণনার শেষ সাঁকো আর তাবারীর উল্লেখ করা দ্বিতীয় মত, মুফাসসিরদের দিক থেকে একই বিষয়ের দিকে তাকায়। কাজের কথাটা হাতের কাছেই। কারও কাছে ঋণ, কারও নামে অপবাদ, কাউকে বলা কটু কথা, এসবের হিসাব দুনিয়াতেই মিটিয়ে ফেলা ভালো, যতক্ষণ তা আমাদের হাতে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Tie That Pleads",
+          "bn": "আত্মীয়তার আকুতি"
+        },
+        "p": [
+          {
+            "en": "Kinship stands on a bridge in every one of these reports, in Sufyan's only as al-Qurtubi gives it, and in Ayfa''s sermon it speaks, asking that whoever joins it be joined and whoever cuts it be cut. That is a Successor's sermon. A sound narration, not attached to this verse by any commentator here, gives words close to it from the Prophet ﷺ. Muslim records from 'A'isha (RA) that the Messenger of Allah ﷺ said: The tie of kinship is suspended to the Throne and says: He who unites me Allah would unite him and he who severed me Allah would sever him. It is in Muslim's Sahih, number 2555.",
+            "bn": "এই সবকটি বর্ণনাতেই কোনো এক সাঁকোয় আত্মীয়তা আছে, সুফইয়ানের বর্ণনায় অবশ্য শুধু কুরতুবীর পাঠে। আয়ফার ওয়াজে আত্মীয়তা নিজেই কথা বলে, মিনতি করে যে তাকে যে জুড়ে রাখে তাকে যেন জুড়ে দেওয়া হয়, আর যে ছিন্ন করে তাকে যেন ছিন্ন করা হয়। সেটি একজন তাবিঈর ওয়াজ। একটি সহীহ হাদীসে নবী ﷺ থেকে কাছাকাছি কথা এসেছে, যদিও এখানকার কোনো মুফাসসির সেটিকে এ আয়াতের সঙ্গে যুক্ত করেননি। মুসলিম আয়েশা (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: আত্মীয়তা আরশের সঙ্গে ঝুলে আছে, আর বলে, যে আমাকে জুড়ে রাখে আল্লাহ তাকে জুড়ে রাখবেন, যে আমাকে ছিন্ন করে আল্লাহ তাকে ছিন্ন করবেন। হাদীসটি সহীহ মুসলিমে, নম্বর ২৫৫৫।"
+          },
+          {
+            "en": "Trust and kinship are the two things on which 'Amr ibn Qays's report and Sufyan's, in al-Qurtubi's text, agree. Neither is a ritual act; both are what passes between people. The lookout of this verse, then, watches more than a pharaoh's armies. It watches the money held for someone else, the secret kept or spread, the sister not called for a year, the uncle quietly left off the guest list. Those are roads every reader walks this week, and each of them runs past the lookout.",
+            "bn": "আমর ইবন কায়সের বর্ণনা আর কুরতুবীর পাঠে সুফইয়ানের বর্ণনা, দুটোই দুটি বিষয়ে একমত: আমানত আর আত্মীয়তা। কোনোটিই আনুষ্ঠানিক ইবাদত নয়, দুটোই মানুষে মানুষে লেনদেনের ব্যাপার। তাহলে এ আয়াতের পাহারা শুধু ফেরাউনের সেনাবাহিনীর উপর নয়। অন্যের রেখে যাওয়া টাকা, রাখা বা ফাঁস করে দেওয়া গোপন কথা, এক বছর ধরে ফোন না করা বোন, দাওয়াতের তালিকা থেকে চুপচাপ বাদ পড়া চাচা, সবকিছুর উপরেই সে পাহারা। এসব পথে প্রত্যেক পাঠক এ সপ্তাহেই হাঁটেন, আর প্রতিটি পথই যায় সেই ঘাঁটির সামনে দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Lookout Is His, Not Ours",
+          "bn": "পাহারা তাঁর, আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: 'Ad, Thamud and Pharaoh, and in at-Tabari's words their like among the people of disbelief, whose stories the Qur'an itself told. It licenses nothing against any living person or community. It gives no one standing to declare a neighbour, a nation or a ruler of today to be the ones being watched for, or to read a disaster that strikes others as this verse fulfilled. Allah is at the lookout; the reader is not.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সেটুকুই বর্ণনা করে, যা তার ভাষায় আছে: আদ, সামূদ আর ফেরাউন, আর তাবারীর ভাষায় কুফরের পথে তাদের মতো যারা, যাদের কাহিনি কুরআন নিজেই শুনিয়েছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। কোনো প্রতিবেশী, জাতি বা আজকের কোনো শাসককে এর লক্ষ্য বলে ঘোষণা করার অধিকার কাউকে দেয় না। অন্যের উপর নেমে আসা বিপদকে এ আয়াতের বাস্তবায়ন বলে পড়ারও অধিকার দেয় না। ঘাঁটিতে আছেন আল্লাহ, পাঠক নয়।"
+          },
+          {
+            "en": "Al-Qurtubi tells of two people who spoke this verse. A Bedouin, asked where his Lord was, answered with it: at the lookout. And 'Amr ibn 'Ubayd recited the surah before the caliph al-Mansur and, on reaching this verse, added: O Abu Ja'far. Al-Qurtubi quotes az-Zamakhshari, who reads the address as a pointed warning and praises it. These are anecdotes, kept as al-Qurtubi tells them. They are not a pattern for confronting anyone today, and the verse is read here for the self.",
+            "bn": "কুরতুবী দুজন মানুষের কথা বলেন, যারা এ আয়াত মুখে এনেছিলেন। এক বেদুইনকে জিজ্ঞেস করা হয়েছিল, তোমার রব কোথায়? তিনি এ আয়াতের ভাষাতেই উত্তর দিয়েছিলেন: ঘাঁটিতে। আর আমর ইবন উবাইদ খলিফা মানসূরের সামনে সূরাটি পড়ছিলেন, এ আয়াতে পৌঁছে যোগ করেছিলেন: হে আবু জাফর। কুরতুবী যামাখশারীর মন্তব্য উদ্ধৃত করেন, যিনি এ সম্বোধনকে ইঙ্গিতপূর্ণ সতর্কবাণী হিসেবে পড়েন আর তার প্রশংসা করেন। এগুলো ঘটনা, কুরতুবী যেভাবে বলেছেন সেভাবেই রাখা হলো। আজ কারও মুখোমুখি হওয়ার নমুনা এগুলো নয়। এখানে আয়াতটি পড়া হচ্ছে নিজের জন্য।"
+          },
+          {
+            "en": "Read for the self, the verse asks something modest. The verses after it, 89:15 and 89:16, turn to a person who takes ease and hardship as his Lord's verdict on him, and they are left for their own pages. Until the crossing, each day is a road that runs past Him who hears and sees. Keep the trust you were handed, reach again for the relative you let drop, and return what you owe to others while returning it is still easy.",
+            "bn": "নিজের জন্য পড়লে আয়াতটি খুব বড় কিছু চায় না। পরের দুই আয়াত, ৮৯:১৫ ও ৮৯:১৬, এমন মানুষের কথা বলে, যে সচ্ছলতা আর অভাবকে নিজের ব্যাপারে রবের রায় বলে ধরে নেয়। সে আলোচনা তাদের নিজস্ব পাতার জন্য রইল। পারাপারের দিন পর্যন্ত প্রতিটি দিন এমন এক পথ, যা যায় সেই সত্তার সামনে দিয়ে, যিনি শোনেন ও দেখেন। যে আমানত হাতে পেয়েছেন তা রক্ষা করুন। যে আত্মীয়কে হাতছাড়া করেছেন, আবার তার দিকে হাত বাড়ান। অন্যের যা পাওনা, ফিরিয়ে দিন, যতক্ষণ ফিরিয়ে দেওয়া সহজ।"
+          }
+        ]
+      }
+    ]
+  },
   "89:18": {
     "sections": [
       {

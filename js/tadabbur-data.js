@@ -40745,6 +40745,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Aim your effort now at what you will be content to look back on, because striving is seen, recorded and met again on that Day.",
     "lessonBn": "এখনই নিজের চেষ্টাকে সেই দিকে চালান, যা ফিরে দেখে আপনি সন্তুষ্ট হতে পারবেন, কারণ চেষ্টা দেখা হয়, লিখে রাখা হয়, আর সেদিন তার সঙ্গে আবার দেখা হবে।"
+  },
+  "89:14": {
+    "reflectionEn": "After 'Ad, Thamud and Pharaoh, after the whip, the passage stops on three Arabic words: indeed your Lord is at the lookout. A lookout sits on a road that every traveller has to pass. The tyrants of those verses filled the land with harm as if it were theirs, but the road they took ran past the One who watches it. The same road runs through every ordinary day. Words spoken in private are heard, and deeds done out of sight are seen. A trust handed over, a family tie kept or cut, a wrong done to someone else: none of it is left behind on the way. The watch warns the one who wrongs, and tells the one wronged that nothing is lost.",
+    "reflectionBn": "আদ, সামূদ আর ফেরাউনের কথা শেষ হলো, শাস্তির চাবুকও নেমে এল। তারপর আয়াত থামে আরবি তিনটি শব্দে: নিশ্চয়ই তোমার রব ঘাঁটিতে ওত পেতে আছেন। ঘাঁটি থাকে পথের ধারে, আর সে পথ দিয়ে প্রত্যেক যাত্রীকে যেতেই হয়। ওই আয়াতগুলোর জালিমেরা দেশটাকে নিজেদের সম্পত্তি ভেবে বিপর্যয়ে ভরে দিয়েছিল। অথচ তারা যে পথ ধরেছিল, তা গিয়েছিল ঠিক সেই পাহারাদারের সামনে দিয়ে। আমাদের প্রতিদিনের জীবনও চলে সেই পথ ধরেই। গোপনে বলা কথা তিনি শোনেন, আড়ালে করা কাজ তিনি দেখেন। কারও রেখে যাওয়া আমানত, আত্মীয়তার বাঁধন রাখা বা ছিন্ন করা, অন্যের উপর করা জুলুম: পথে কিছুই পড়ে থাকে না। এ পাহারা জালিমের জন্য সতর্কবাণী, আর মজলুমের জন্য আশ্বাস যে কিছুই হারিয়ে যায় না।",
+    "pointsEn": [
+      "If I truly believed every road I take runs past the One who watches it, which journey would I change this week?",
+      "What have I said under my breath that I would not want heard, and do I remember that it was heard?",
+      "Is there a trust someone placed with me, a loan, a secret or a task, that I have quietly let slip?",
+      "Which tie of family have I let go cold, and what small step would warm it again?",
+      "Have I wronged someone and counted on time to erase it, when I could still put it right today?"
+    ],
+    "pointsBn": [
+      "যদি সত্যিই বিশ্বাস করতাম যে আমার প্রতিটি পথ সেই পাহারাদারের সামনে দিয়ে যায়, তবে এ সপ্তাহের কোন যাত্রাটা আমি বদলে ফেলতাম?",
+      "চুপিচুপি এমন কী বলেছি, যা কেউ শুনুক তা চাই না? মনে আছে তো, সে কথাও শোনা হয়েছে?",
+      "কেউ কি আমার কাছে কোনো আমানত রেখেছিল, ধার, গোপন কথা বা কোনো দায়িত্ব, যা আমি চুপচাপ হাত থেকে ফসকে যেতে দিয়েছি?",
+      "কোন আত্মীয়ের সঙ্গে সম্পর্কটা ঠান্ডা হয়ে গেছে? ছোট কোন পদক্ষেপে তা আবার উষ্ণ হতে পারে?",
+      "কারও উপর অন্যায় করে কি ভেবে বসে আছি, সময় সব মুছে দেবে? অথচ আজও তো তা শুধরে নেওয়া যায়।"
+    ],
+    "lessonEn": "Live as someone who will pass the lookout: keep the trusts you hold, keep your family ties, and put right your wrongs to others while you still can.",
+    "lessonBn": "এমনভাবে চলুন, যেন আপনাকে সেই ঘাঁটি পার হতেই হবে: হাতে থাকা আমানত রক্ষা করুন, আত্মীয়তার বাঁধন অটুট রাখুন, আর সময় থাকতেই অন্যের উপর করা অন্যায় শুধরে নিন।"
   }
 };
 
