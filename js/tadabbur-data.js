@@ -43201,6 +43201,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Praise Allah for His justice and His kept word, never for anyone's ruin, and leave wrongdoing while a warning is still only a warning.",
     "lessonBn": "আল্লাহর প্রশংসা করুন তাঁর ইনসাফ আর রক্ষা করা ওয়াদার জন্য, কারও সর্বনাশের জন্য নয়। আর সতর্কবাণী যতক্ষণ কেবল সতর্কবাণী, ততক্ষণেই জুলুম ছেড়ে দিন।"
+  },
+  "6:47": {
+    "reflectionEn": "The verse before this one asked who could give back hearing and sight if Allah took them away. This one opens the same way, tell me, and asks a second question. Suppose His punishment came, without warning or in plain view: who would be destroyed except the wrongdoing people? The question carries its own answer. It was put to people who worshipped others beside Allah, and its point is that the punishment falls by cause, not by chance. Yet the verse names no one, and it gives me no right to point at anyone struck by hardship. It sends me back to the one record I can actually check, my own. If something came suddenly tonight, which side of that question would I be standing on?",
+    "reflectionBn": "আগের আয়াত জিজ্ঞেস করেছিল, আল্লাহ যদি শোনার আর দেখার শক্তি কেড়ে নেন, কে তা ফিরিয়ে দেবে। এ আয়াতও শুরু হয় একই কথায়, বলো তো দেখি, তারপর আসে দ্বিতীয় প্রশ্ন। ধরুন তাঁর শাস্তি এসে পড়ল, হঠাৎ করে কিংবা চোখের সামনে। তখন যালিম সম্প্রদায় ছাড়া আর কে ধ্বংস হবে? উত্তরটা প্রশ্নের ভেতরেই আছে। প্রশ্নটা রাখা হয়েছিল তাদের সামনে, যারা আল্লাহর পাশাপাশি অন্যদের ইবাদত করত। কথাটা হলো, শাস্তি আসে কারণের সূত্র ধরে, এলোমেলো ভাগ্যে নয়। তবু আয়াতটি কারও নাম নেয় না। বিপদে পড়া কাউকে আঙুল তুলে দেখানোর অধিকারও আমাকে দেয় না। বরং আমাকে ফিরিয়ে আনে সেই একটিমাত্র হিসাবের খাতায়, যা আমি সত্যিই যাচাই করতে পারি: আমার নিজের খাতা। আজ রাতেই যদি হঠাৎ কিছু এসে পড়ে, এ প্রশ্নের কোন পাশে আমি দাঁড়িয়ে থাকব?",
+    "pointsEn": [
+      "If what I fear came without warning tonight, is there a wrong I would wish I had already left?",
+      "Do I take a warning I can see coming more seriously than one that could arrive with no sign at all?",
+      "When I hear of a disaster striking others, do I reach for a verdict on them or for a question about myself?",
+      "Is there anything I lean on beside Allah that I would be ashamed to name if this question were put to me directly?",
+      "Which wrong am I still holding on to only because nothing has happened yet?"
+    ],
+    "pointsBn": [
+      "যে জিনিসের ভয় পাই, তা যদি আজ রাতেই কোনো সতর্কতা ছাড়া এসে পড়ে, এমন কোন অন্যায় আছে যা আগেই ছেড়ে দিলে ভালো হতো বলে মনে হবে?",
+      "যে সতর্কবার্তা আসতে দেখি, সেটাকে কি আমি বেশি গুরুত্ব দিই, আর যা কোনো আলামত ছাড়াই আসতে পারে, সেটাকে কম?",
+      "অন্যদের উপর বিপদ নেমে আসার খবর শুনলে আমি কি তাদের নিয়ে রায় খুঁজি, নাকি নিজের জন্য একটা প্রশ্ন?",
+      "আল্লাহ ছাড়া এমন কিছুর উপর কি ভরসা করি, এ প্রশ্ন সরাসরি আমাকে করা হলে যার নাম নিতে লজ্জা লাগবে?",
+      "কোন অন্যায় আমি এখনো আঁকড়ে আছি শুধু এ কারণে যে এখন পর্যন্ত কিছু ঘটেনি?"
+    ],
+    "lessonEn": "Leave wrongdoing while you are still safe, and keep this verse's question for your own record, never as a verdict on others who suffer.",
+    "lessonBn": "নিরাপদ থাকতে থাকতেই অন্যায় ছেড়ে দিন। এ আয়াতের প্রশ্নটা নিজের আমলের হিসাবের জন্য রাখুন, বিপদে পড়া অন্যদের উপর রায় দেওয়ার জন্য কখনো নয়।"
   }
 };
 

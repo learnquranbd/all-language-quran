@@ -3367,6 +3367,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:47": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Second Question, Same Opening",
+          "bn": "একই শুরু, দ্বিতীয় প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Here Surah al-An'am sets two questions side by side, each opened by a command to the Prophet ﷺ to say something. 6:46 asked: if Allah took away your hearing and your sight and sealed your hearts, which god other than Allah could bring them back to you? 6:47 follows with a second: qul ara'aytakum, say, tell me, if the punishment of Allah came to you suddenly or openly, would any be destroyed except the wrongdoing people? The first question concerns a loss within the person; the second, a blow from outside.",
+            "bn": "সূরা আন'আম এখানে পাশাপাশি দুটি প্রশ্ন রাখে, আর দুটোরই শুরুতে নবী ﷺ-কে বলা হয়েছে: বলো। ৬:৪৬ জিজ্ঞেস করেছিল, আল্লাহ যদি তোমাদের শোনার শক্তি আর দেখার শক্তি কেড়ে নেন, অন্তরে মোহর মেরে দেন, তবে আল্লাহ ছাড়া কোন ইলাহ তা ফিরিয়ে দেবে? ৬:৪৭ এর পরেই দ্বিতীয় প্রশ্নটি আনে: কুল আরাআইতাকুম। বলো, আমাকে জানাও তো, আল্লাহর শাস্তি যদি হঠাৎ কিংবা প্রকাশ্যে তোমাদের উপর এসে পড়ে, যালিম সম্প্রদায় ছাড়া আর কেউ কি ধ্বংস হবে? প্রথম প্রশ্নের বিষয় মানুষের ভেতরের ক্ষতি। দ্বিতীয়টির বিষয় বাইরে থেকে আসা আঘাত।"
+          },
+          {
+            "en": "Three of the commentaries gloss the opening word the same way. At-Tabari paraphrases it akhbiruni, tell me, and al-Muyassar and as-Sa'di use the same word. The grammar of ara'aytakum, with its added pronoun, was taken up at 6:40, where this opening first appears in the passage, and is not repeated here. What matters for this verse is the effect: the listener is asked to report his own conclusion, so the answer, when it comes, is placed in his own mouth rather than handed to him.",
+            "bn": "তিনটি তাফসীর শুরুর শব্দটির একই অর্থ করে। তাবারী এর অর্থ করেন আখবিরূনী, আমাকে জানাও। মুয়াসসার আর সা'দীও একই শব্দ ব্যবহার করেন। আরাআইতাকুম শব্দে যে বাড়তি সর্বনাম আছে, তার ব্যাকরণ নিয়ে আলোচনা হয়েছে ৬:৪০ আয়াতে, যেখানে এ অংশে কথাটা প্রথম এসেছে। এখানে সে আলোচনা আর টানা হচ্ছে না। এ আয়াতের জন্য জরুরি হলো কথাটার প্রভাব। শ্রোতাকে বলা হচ্ছে নিজের সিদ্ধান্তটা নিজেই জানাতে। ফলে উত্তর যখন আসে, তা তার হাতে তুলে দেওয়া হয় না, বেরিয়ে আসে তার নিজের মুখ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Was Asked, and Why",
+          "bn": "প্রশ্ন কাদের, কেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names the people being asked. Allah tells His Prophet ﷺ: say, O Muhammad, to these who make idols equal with their Lord and who deny that you are My messenger to them, tell me. Al-Muyassar puts it more briefly: say, O Messenger, to these mushrikun. The question belongs first to a debate, put to people who had heard the call and refused it. The verses around it, from 6:40 onward, keep returning to that same audience.",
+            "bn": "প্রশ্নটা কাদের করা হচ্ছে, তাবারী তা স্পষ্ট করে বলেন। আল্লাহ তাঁর নবী ﷺ-কে বলছেন: হে মুহাম্মাদ, যারা মূর্তিকে তাদের রবের সমকক্ষ বানায় আর অস্বীকার করে যে তুমি তাদের কাছে আমার রাসূল, তাদের বলো, আমাকে জানাও তো। মুয়াসসার আরও সংক্ষেপে বলে: হে রাসূল, এই মুশরিকদের বলো। অর্থাৎ প্রশ্নটা প্রথমত এক বিতর্কের অংশ। যারা দাওয়াত শুনেছিল আর ফিরিয়ে দিয়েছিল, তাদের সামনেই এটা রাখা হয়েছিল। ৬:৪০ থেকে আশপাশের আয়াতগুলো বারবার সেই শ্রোতাদের কাছেই ফিরে আসে।"
+          },
+          {
+            "en": "At-Tabari does not leave 'adhab Allah, the punishment of Allah, unexplained. He glosses it as His penalty, 'iqab, for the idols and rivals you associate with Him, and for your denial of me after you have seen with your own eyes the proof that what I say is true. In his reading the punishment is no random blow. It is tied in the same breath to two things the listeners were doing, the shirk and the denial of the messenger, and to the evidence they had already been shown.",
+            "bn": "আযাবুল্লাহ, আল্লাহর শাস্তি, কথাটা তাবারী ব্যাখ্যা ছাড়া রেখে দেন না। তাঁর মতে এর মানে আল্লাহর দেওয়া সাজা, ইকাব। সাজাটা দুই কারণে। এক, তোমরা যে মূর্তি আর প্রতিদ্বন্দ্বীদের তাঁর শরীক বানাও। দুই, আমার কথা যে সত্য, তার প্রমাণ নিজের চোখে দেখার পরও তোমরা আমাকে মিথ্যা বলেছ। তাবারীর পাঠে শাস্তিটা তাই এলোমেলো কোনো আঘাত নয়। এক নিঃশ্বাসে তিনি একে বেঁধে দেন শ্রোতাদের দুটি কাজের সঙ্গে, শিরক আর রাসূলকে অস্বীকার। সেই সঙ্গে বেঁধে দেন সেই প্রমাণের সঙ্গেও, যা তাদের আগেই দেখানো হয়েছিল।"
+          },
+          {
+            "en": "Al-Muyassar also renders it 'iqab Allah, and uses the verb nazala: if the punishment of Allah came down upon you. Its closing words name the same two grounds as at-Tabari: the wrongdoers are those who overstepped the limit by directing worship to other than Allah and by denying His messengers. The verse itself says only atakum, came to you. It says nothing of when, and none of the commentaries fetched for it supplies a time. The question is put as a condition, in, if, and is left open.",
+            "bn": "মুয়াসসারও এখানে ইকাবুল্লাহ বলে, আর ক্রিয়া হিসেবে নেয় নাযালা: আল্লাহর শাস্তি যদি তোমাদের উপর নেমে আসে। শেষ কথায় সে তাবারীর মতোই দুটি কারণের নাম করে। যালিম তারা, যারা সীমা ছাড়িয়ে গেছে, ইবাদত আল্লাহ ছাড়া অন্যের দিকে ফিরিয়ে দিয়ে আর তাঁর রাসূলদের মিথ্যা বলে। আয়াত নিজে শুধু বলে আতাকুম, তোমাদের কাছে এল। কখন আসবে, সে কথা আয়াতে নেই। এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিও কোনো সময় বলে দেয় না। প্রশ্নটা রাখা হয়েছে শর্তের আকারে, ইন, যদি, আর তা খোলাই থেকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unawares, or While Watching",
+          "bn": "অজান্তে, নাকি চোখের সামনে"
+        },
+        "p": [
+          {
+            "en": "Baghtatan aw jahratan, suddenly or openly. The commentators give this pair several senses, and three readings can be set side by side. The first, which most of the commentaries fetched for this verse give, contrasts not seeing with seeing. At-Tabari says baghtatan means fajatan, suddenly, catching you off guard while you do not perceive it; jahratan means that it comes while you see it and look at it. He adds that jahra comes from ijhar, the showing of a thing to the eye.",
+            "bn": "বাগতাতান আও জাহরাতান, হঠাৎ অথবা প্রকাশ্যে। এই জোড়া শব্দের একাধিক অর্থ তাফসীরকারেরা দিয়েছেন। তিনটি পাঠ পাশাপাশি রাখা যায়। প্রথম পাঠটিই এ আয়াতের বেশির ভাগ তাফসীরে আছে: না দেখা আর দেখার পার্থক্য। তাবারী বলেন, বাগতাতান মানে ফাজআতান, আচমকা, এমনভাবে যে তোমরা অসতর্ক, টেরও পাও না। আর জাহরাতান মানে শাস্তি এমনভাবে আসে যে তোমরা তা দেখছ, তাকিয়ে আছ তার দিকে। তিনি যোগ করেন, জাহরা শব্দ এসেছে ইজহার থেকে, যার মানে কোনো জিনিসকে চোখের সামনে প্রকাশ করা।"
+          },
+          {
+            "en": "He supports the second half with two reports from Mujahid through Ibn Abi Najih. In the first (13249), jahratan is wa hum yanzurun, while they are looking on. In the second (13250), Mujahid glosses both words: baghtatan, suddenly, aminin, while they feel safe; jahratan, while they are looking on. That small word aminin adds something the bare dictionary sense does not. In Mujahid's gloss, the sudden punishment comes on people who feel secure.",
+            "bn": "দ্বিতীয় শব্দটির পক্ষে তাবারী ইবন আবী নাজীহের সূত্রে মুজাহিদের দুটি বর্ণনা আনেন। প্রথমটিতে (১৩২৪৯) জাহরাতান মানে ওয়া হুম ইয়ানযুরূন, তারা তাকিয়ে থাকা অবস্থায়। দ্বিতীয়টিতে (১৩২৫০) মুজাহিদ দুটি শব্দেরই অর্থ বলেন। বাগতাতান মানে হঠাৎ, আমিনীন, তারা নিজেদের নিরাপদ ভাবছে এমন অবস্থায়। জাহরাতান মানে তারা তাকিয়ে আছে এমন অবস্থায়। ছোট্ট শব্দ আমিনীন এখানে এমন কিছু যোগ করে, যা অভিধানের সাদামাটা অর্থে নেই। মুজাহিদের ব্যাখ্যায় আচমকা শাস্তি নামে তাদের উপর, যারা নিজেদের নিরাপদ মনে করছিল।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic says the same in his own words: while you are not aware of it, until it takes you by surprise and comes on you suddenly; or openly, meaning manifest and before the eyes. Al-Muyassar repeats it: suddenly while you are unaware, or plainly while you look at it. Al-Baghawi has fajatan, suddenly, and mu'ayanatan, witnessed, you see it as it descends. Al-Qurtubi gives the plain sense, suddenly, with the words it is said, and adds al-Kisa'i's note that one says baghatahum al-amr when a matter comes upon people suddenly.",
+            "bn": "ইবন কাসীরের আরবি তাফসীর একই কথা নিজের ভাষায় বলে: তোমরা টেরও পাও না, এমন সময় তা তোমাদের চমকে দেয়, আচমকা এসে পড়ে। অথবা প্রকাশ্যে, মানে স্পষ্টভাবে, চোখের সামনে। মুয়াসসারও তাই বলে: তোমরা অসতর্ক থাকা অবস্থায় হঠাৎ, অথবা তাকিয়ে থাকা অবস্থায় খোলাখুলি। বাগাভীর শব্দ ফাজআতান, হঠাৎ, আর মুআয়ানাতান, চাক্ষুষ, নামার সময় তোমরা তা দেখতে পাবে। কুরতুবী 'বলা হয়' কথাটি জুড়ে হঠাৎ অর্থটি দেন। সঙ্গে আনেন কিসাঈর ভাষাগত মন্তব্য: কোনো ব্যাপার আচমকা কারও উপর এসে পড়লে আরবরা বলে বাগাতাহুমুল আমর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By Night, by Day, or Forewarned",
+          "bn": "রাতে, দিনে, নাকি আগাম জানিয়ে"
+        },
+        "p": [
+          {
+            "en": "The second reading moves the pair from the eye to the clock. Al-Qurtubi reports al-Hasan: baghtatan by night, jahratan by day. Al-Baghawi gives the same from Ibn 'Abbas and al-Hasan together: by night or by day. On this reading baghta is the punishment that comes in the dark, and jahra the one that comes in daylight. Al-Qurtubi places al-Hasan's view first, then adds the plainer sense of suddenly under it is said, without choosing between them.",
+            "bn": "দ্বিতীয় পাঠে জোড়াটা চোখের প্রসঙ্গ ছেড়ে সময়ের প্রসঙ্গে চলে যায়। কুরতুবী হাসানের কথা উদ্ধৃত করেন: বাগতাতান মানে রাতে, জাহরাতান মানে দিনে। বাগাভী একই কথা আনেন ইবন আব্বাস (রাঃ) আর হাসান দুজনের নামে: রাতে অথবা দিনে। এ পাঠে বাগতা হলো অন্ধকারে নেমে আসা শাস্তি, আর জাহরা দিনের আলোয় আসা শাস্তি। কুরতুবী আগে হাসানের মত রাখেন। তারপর 'বলা হয়' বলে হঠাৎ অর্থটি যোগ করেন। দুটির মধ্যে কোনোটিকে তিনি বেছে নেন না।"
+          },
+          {
+            "en": "The English abridgement of Ibn Kathir joins the first two readings together: while you are unaware, or during the night, striking you all of a sudden; or openly, during the day, or publicly. The Arabic text of Ibn Kathir fetched for this verse has only the first pair, unaware and manifest. The night and the day there belong to the abridgement, and are credited here to it rather than to his Arabic.",
+            "bn": "ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ প্রথম দুটি পাঠকে এক বাক্যে জুড়ে দেয়: তোমরা অসতর্ক থাকা অবস্থায়, কিংবা রাতে, হঠাৎ আঘাত করে। অথবা প্রকাশ্যে, দিনের বেলায়, কিংবা সবার সামনে। কিন্তু এ আয়াতে ইবন কাসীরের যে আরবি পাঠ দেখা হয়েছে, তাতে আছে শুধু প্রথম জোড়াটি: অসতর্ক অবস্থায় আর স্পষ্ট চোখের সামনে। রাত আর দিনের কথাটি তাই সংক্ষিপ্ত সংস্করণের। এখানে তা সেই সংস্করণের নামেই বলা হলো, তাঁর আরবি তাফসীরের নামে নয়।"
+          },
+          {
+            "en": "As-Sa'di gives a third reading. Baghtatan is mufaja'a, taking by surprise; jahratan is a punishment that has had forerunners go ahead of it, muqaddimat, by which you come to know that it will fall. The contrast here is neither unseen against seen nor night against day, but no notice against notice. These are three readings of the same two words. The commentaries fetched for this verse set them out without weighing one against another, and they are left side by side here.",
+            "bn": "সা'দী দেন তৃতীয় পাঠ। বাগতাতান মানে মুফাজাআ, আচমকা ধরে ফেলা। আর জাহরাতান এমন শাস্তি, যার আগে আগে কিছু পূর্বলক্ষণ, মুকাদ্দিমাত, এসে যায়, যা দেখে তোমরা বুঝে নাও যে শাস্তি নামতে চলেছে। এখানে পার্থক্যটা দেখা আর না দেখার নয়, রাত আর দিনেরও নয়। পার্থক্যটা হলো আগাম খবর ছাড়া আর আগাম খবরসহ। একই দুটি শব্দের এই তিনটি পাঠ। এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, সেগুলো একটিকে অন্যটির উপর প্রাধান্য না দিয়েই পাঠগুলো তুলে ধরে। এখানেও সেগুলো পাশাপাশিই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Shaped as Denial",
+          "bn": "না-বাচক গড়নের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The last clause is hal yuhlaku illa al-qawmu az-zalimun: will any be destroyed except the wrongdoing people? A question with illa, except, inside it reads as a denial: none will be destroyed but they. Ibn Kathir's paraphrase opens with innama, only: the punishment encompassed only the wrongdoers. Al-Qurtubi points to the same shape elsewhere, fa-hal yuhlaku illa al-qawmu al-fasiqun, will any be destroyed except the defiantly disobedient people? That is the closing verse of Surah al-Ahqaf, 46:35, and he calls it this verse's nazir, its parallel.",
+            "bn": "শেষ বাক্যটি হাল ইউহলাকু ইল্লাল কাওমুয যালিমূন: যালিম সম্প্রদায় ছাড়া আর কেউ কি ধ্বংস হবে? প্রশ্নের ভেতরে ইল্লা, ছাড়া, থাকায় এটা আসলে না-বাচক কথা: তারা ছাড়া আর কেউ ধ্বংস হবে না। ইবন কাসীরের ব্যাখ্যা শুরু হয় ইন্নামা দিয়ে, যার মানে কেবল: শাস্তি কেবল যালিমদেরই ঘিরে ধরেছিল। কুরতুবী অন্য জায়গায় একই গড়নের কথা দেখান: ফাহাল ইউহলাকু ইল্লাল কাওমুল ফাসিকূন, নাফরমান সম্প্রদায় ছাড়া আর কেউ কি ধ্বংস হবে? এটি সূরা আহকাফের শেষ আয়াত, ৪৬:৩৫। কুরতুবী একে এ আয়াতের নাযীর, অর্থাৎ সমতুল্য দৃষ্টান্ত বলেছেন।"
+          },
+          {
+            "en": "The verb is passive, yuhlaku, will be destroyed, and the verse does not name who destroys. At-Tabari supplies it, and adds two words that change how the question sounds: will Allah destroy, of us and of you, minna wa minkum, any but the one who worships other than the One who deserves our worship, and has left the worship of the One who deserves it? In his paraphrase the Prophet ﷺ does not stand outside the question. He places himself and his hearers under one rule, and lets the rule decide.",
+            "bn": "ক্রিয়াটি কর্মবাচ্যে, ইউহলাকু, ধ্বংস করা হবে। কে ধ্বংস করবেন, আয়াত তা বলে না। তাবারী তা খুলে বলেন, আর সঙ্গে জোড়েন দুটি শব্দ, যাতে প্রশ্নের সুরটাই বদলে যায়। আল্লাহ কি আমাদের মধ্য থেকে আর তোমাদের মধ্য থেকে, মিন্না ওয়া মিনকুম, এমন কাউকে ছাড়া আর কাউকে ধ্বংস করবেন, যে ইবাদত করে তাঁকে ছেড়ে অন্যের, যিনি আমাদের ইবাদতের হকদার, আর ছেড়ে দিয়েছে সেই হকদারের ইবাদত? তাবারীর ব্যাখ্যায় নবী ﷺ নিজেকে প্রশ্নের বাইরে রাখেন না। নিজেকে আর শ্রোতাদের একই নিয়মের অধীনে রাখেন, আর ফয়সালা ছেড়ে দেন সেই নিয়মের উপর।"
+          },
+          {
+            "en": "Al-Qurtubi's paraphrase is more pointed: will any be destroyed but you, because of your shirk? He reads the question as aimed squarely at the audience at-Tabari named, and the answer as already given. Ibn Kathir's Arabic says the punishment encompassed those who wronged themselves by associating partners with Allah. Both tie the destruction to a cause named in the text, li-shirkikum in al-Qurtubi and bi-sh-shirk in Ibn Kathir, so that what falls on the wrongdoers is explained by what they did.",
+            "bn": "কুরতুবীর ব্যাখ্যা আরও সরাসরি: তোমাদের শিরকের কারণে তোমরা ছাড়া আর কেউ কি ধ্বংস হবে? তাঁর পাঠে প্রশ্নটি সোজা তাক করা তাবারীর বলা সেই শ্রোতাদের দিকেই, আর উত্তরটাও যেন আগেই দেওয়া। ইবন কাসীরের আরবি তাফসীর বলে, শাস্তি ঘিরে ধরেছিল তাদের, যারা আল্লাহর সঙ্গে শরীক করে নিজেদের উপর যুলম করেছিল। দুজনেই ধ্বংসকে বাঁধেন পাঠে উল্লেখ করা এক কারণের সঙ্গে। কুরতুবীর শব্দ লিশিরকিকুম, ইবন কাসীরের শব্দ বিশশিরক। ফলে যালিমদের উপর যা নামে, তার ব্যাখ্যা মেলে তাদের নিজেদের কাজেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming the Wrong",
+          "bn": "যুলমের নাম ধরে"
+        },
+        "p": [
+          {
+            "en": "Who are al-qawm az-zalimun? Zulm is a broad word, and the commentators narrow it here. Al-Baghawi gives a single word: al-mushrikun, those who associate partners with Allah. Al-Qurtubi says zulm in this verse means shirk, and supports it with Luqman's words to his son: O my son, do not associate anything with Allah, for shirk is a great wrong (31:13). Ibn Kathir names the same wrong from the side of the self: those who wronged themselves by associating others with Allah.",
+            "bn": "আল কাওমুয যালিমূন কারা? যুলম শব্দের পরিধি অনেক বড়, তবে তাফসীরকারেরা এখানে তা সংকুচিত করে আনেন। বাগাভী একটি শব্দেই বলেন: আল মুশরিকূন, যারা আল্লাহর সঙ্গে শরীক করে। কুরতুবী বলেন, এ আয়াতে যুলম মানে শিরক। প্রমাণ হিসেবে আনেন লুকমানের কথা, যা তিনি তাঁর ছেলেকে বলেছিলেন: হে আমার ছেলে, আল্লাহর সঙ্গে শরীক কোরো না, নিশ্চয়ই শিরক এক বিরাট যুলম (৩১:১৩)। ইবন কাসীরও একই অন্যায়ের নাম নেন, তবে নিজের উপর যুলমের দিক থেকে: যারা আল্লাহর সঙ্গে অন্যকে শরীক করে নিজেদের প্রতি যুলম করেছে।"
+          },
+          {
+            "en": "Ibn Kathir then names the other group. Those who worshipped Allah alone, with no partner, are saved, and no fear will be on them, nor will they grieve. He cites 6:82, on those who believe and do not mix their faith with zulm, for whom there is safety. The verse after this one, 6:48, opens with the messengers sent as bearers of good news and warners, and its own article starts from this line of Ibn Kathir, so here it is only noted.",
+            "bn": "এরপর ইবন কাসীর অন্য দলটির কথা বলেন। যারা শরীক ছাড়া একমাত্র আল্লাহর ইবাদত করেছে, তারা রক্ষা পায়। তাদের কোনো ভয় নেই, তারা দুঃখও পাবে না। এর সমর্থনে তিনি আনেন ৬:৮২, যেখানে বলা হয়েছে, যারা ঈমান এনেছে আর ঈমানকে যুলমের সঙ্গে মিশিয়ে ফেলেনি, নিরাপত্তা তাদেরই জন্য। পরের আয়াত ৬:৪৮ শুরু হয় রাসূলদের সুসংবাদদাতা ও সতর্ককারী হিসেবে পাঠানোর কথা দিয়ে। সে আয়াতের নিজের প্রবন্ধ ইবন কাসীরের এ কথা থেকেই শুরু হয়েছে। তাই এখানে শুধু উল্লেখ করে রাখা হলো।"
+          },
+          {
+            "en": "Two other commentators describe the wrongdoers more broadly. Al-Muyassar calls them those who overstepped the limit by turning worship to other than Allah and by denying His messengers, so denial stands beside shirk. As-Sa'di does not name the wrong at all; he names its effect. They are the ones who became the cause of the punishment falling on them, through their zulm and their 'inad, their stubborn refusal. Across the five, the wrong is a belief, then a denial joined to it, then an obstinacy that holds it in place.",
+            "bn": "আরও দুজন তাফসীরকার যালিমদের কথা বলেন আরেকটু বিস্তৃতভাবে। মুয়াসসারের মতে তারা সীমা ছাড়িয়ে গেছে, ইবাদত আল্লাহ ছাড়া অন্যের দিকে ফিরিয়ে দিয়ে আর তাঁর রাসূলদের মিথ্যা বলে। এখানে শিরকের পাশে এসে দাঁড়ায় অস্বীকারও। সা'দী অন্যায়টির নাম মোটেই নেন না, নেন তার পরিণামের নাম। তারা এমন লোক, যারা নিজেদের যুলম আর ইনাদ, অর্থাৎ গোঁয়ার্তুমির কারণে নিজেরাই নিজেদের উপর শাস্তি নামার কারণ হয়ে গেছে। পাঁচটি তাফসীর মিলিয়ে দেখলে অন্যায়টা প্রথমে বিশ্বাসের, তারপর তার সঙ্গে যোগ হয় অস্বীকার, তারপর এমন জেদ, যা অন্যায়টাকে আঁকড়ে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remaining in Wrong",
+          "bn": "অন্যায়ে টিকে থাকা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes with a sentence that reaches past the first audience: so beware of remaining in wrong, for it is everlasting destruction and endless misery. His verb, an tuqimu 'ala, means to stay on in a thing, to persist in it. The warning in his reading falls on the staying. The verse was spoken to those who denied, yet as-Sa'di turns its question into counsel that any reader can take.",
+            "bn": "সা'দী শেষ করেন এমন এক বাক্যে, যা প্রথম শ্রোতাদের ছাড়িয়ে আরও দূরে পৌঁছায়: সাবধান, যুলমের উপর টিকে থেকো না। কারণ তা চিরস্থায়ী ধ্বংস আর অন্তহীন দুর্ভাগ্য। তাঁর ক্রিয়াপদ আন তুকীমূ আলা, অর্থাৎ কোনো কিছুর উপর অটল থেকে যাওয়া। তাঁর পাঠে সতর্কবাণীর ভার পড়ে এই থেকে যাওয়ার উপর। আয়াতটি বলা হয়েছিল অস্বীকারকারীদের, তবু সা'দী এর প্রশ্নকে এমন উপদেশে বদলে দেন, যা যেকোনো পাঠক নিতে পারে।"
+          },
+          {
+            "en": "Mujahid's aminin, feeling safe, sits beside this counsel. In his gloss the sudden punishment comes on people who felt secure. The verse does not call feeling secure a wrong, and none of the commentators does. But if the wrong is the cause, then the absence of any sign is no proof that all is well, and the time to leave the wrong is before anything gives notice. None of the commentaries fetched for this verse attaches a hadith or an occasion of revelation to it, so neither is given here.",
+            "bn": "মুজাহিদের আমিনীন, নিজেদের নিরাপদ ভাবা, এই উপদেশের পাশেই বসে। তাঁর ব্যাখ্যায় আচমকা শাস্তি আসে তাদের উপর, যারা নিজেদের নিরাপদ মনে করছিল। নিরাপদ বোধ করাকে আয়াত যুলম বলে না, কোনো তাফসীরকারও বলেন না। কিন্তু কারণ যদি অন্যায়টাই হয়, তবে কোনো আলামত না থাকা মানে সব ঠিক আছে, এমন নয়। অন্যায় ছাড়ার সময় তাই কোনো আগাম খবর আসার আগেই। এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস বা শানে নুযূল যুক্ত করেনি। তাই এখানে এর কোনোটিই আনা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict on the Afflicted",
+          "bn": "বিপদগ্রস্তের উপর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. As the commentators read it, the verse speaks of the punishment of Allah coming on a people who associated partners with Him and denied His messenger, and it describes only what the text describes. It licenses nothing against any living person or community. It gives no one the right to say that people struck by an earthquake, a flood, a war or an epidemic were the wrongdoing people, or to read any present-day calamity as a political sign about those who suffered it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাফসীরকারদের পাঠে আয়াতটি সেই সম্প্রদায়ের উপর আল্লাহর শাস্তির কথা বলে, যারা তাঁর সঙ্গে শরীক করেছিল আর তাঁর রাসূলকে মিথ্যা বলেছিল। পাঠে যা আছে, আয়াত কেবল সেটুকুই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। ভূমিকম্প, বন্যা, যুদ্ধ বা মহামারিতে আক্রান্ত মানুষদের যালিম সম্প্রদায় বলে দেওয়ার অধিকার এ আয়াত কাউকে দেয় না। আজকের কোনো বিপর্যয়কে ভুক্তভোগীদের সম্পর্কে রাজনৈতিক ইঙ্গিত হিসেবে পড়ার অধিকারও দেয় না।"
+          },
+          {
+            "en": "The question in the verse runs the other way. It was put to listeners about themselves, and at-Tabari's minna wa minkum, of us and of you, placed the speaker inside it as well. Read now, it is a question each reader asks about his own worship and conduct, never a question he answers for others. The commentators differ on which pair the two words describe; none of them reads the destruction as falling on anyone but the wrongdoers. That part a reader can act on today, while all is still quiet.",
+            "bn": "আয়াতের প্রশ্ন চলে উল্টো দিকে। শ্রোতাদের সামনে প্রশ্নটা রাখা হয়েছিল তাদের নিজেদের নিয়েই। আর তাবারীর মিন্না ওয়া মিনকুম, আমাদের মধ্য থেকে আর তোমাদের মধ্য থেকে, বক্তাকেও এর ভেতরে এনে দাঁড় করায়। আজ পড়লে এটা এমন প্রশ্ন, যা প্রত্যেক পাঠক নিজের ইবাদত আর নিজের আচরণ নিয়ে নিজেকে করে, অন্যের হয়ে এর উত্তর দেয় না। দুটি শব্দ কোন জোড়ার কথা বলে, তা নিয়ে তাফসীরকারদের মতভেদ আছে। কিন্তু ধ্বংস যালিমরা ছাড়া অন্য কারও উপর পড়ে, এমন পাঠ তাঁদের কারও নেই। এই অংশটুকু নিয়েই পাঠক আজ কাজ শুরু করতে পারে, যখন চারদিক এখনো শান্ত।"
+          }
+        ]
+      }
+    ]
+  },
   "6:48": {
     "sections": [
       {
