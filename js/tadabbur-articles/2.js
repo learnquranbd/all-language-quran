@@ -14107,6 +14107,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:231": {
+    "sections": [
+      {
+        "h": {
+          "en": "Near the Close of Waiting",
+          "bn": "ইদ্দতের শেষ কয়েকটা দিন"
+        },
+        "p": [
+          {
+            "en": "Two verses back, 2:229 set the count: divorce is twice, then keep with what is right or release with kindness, and 2:230 closed the door after a third. Now the surah returns to the man who still holds a right of return, which at-Tabari and as-Sa'di both place after a first or a second divorce. Wa-idha tallaqtumu n-nisa'a fa-balaghna ajalahunna: and when you divorce women and they reach their term. The very next verse, 2:232, opens with the same words, yet the two cannot mean the same thing.",
+            "bn": "দুই আয়াত আগে ২:২২৯ সংখ্যাটা বেঁধে দিয়েছে: তালাক দুইবার, তারপর হয় ন্যায়সঙ্গতভাবে রেখে দেওয়া, নয়তো সদ্ভাবে বিদায় দেওয়া। ২:২৩০ তৃতীয় তালাকের পর দরজা বন্ধ করে দিয়েছে। এবার সূরা ফিরে আসে সেই স্বামীর কাছে, যার হাতে এখনো ফিরিয়ে নেওয়ার হক আছে। তাবারী ও সা'দী দুজনেই বলেন, এ হক প্রথম বা দ্বিতীয় তালাকের পর। ওয়া ইযা তাল্লাকতুমুন নিসাআ ফাবালাগনা আজালাহুন্না: যখন তোমরা স্ত্রীদের তালাক দাও আর তারা তাদের মেয়াদে পৌঁছে যায়। ঠিক পরের আয়াত ২:২৩২ শুরু হয় হুবহু এই শব্দগুলো দিয়ে। অথচ দুই জায়গায় অর্থ এক হতে পারে না।"
+          },
+          {
+            "en": "Al-Qurtubi explains why. Here balaghna means they came near, and he says the scholars agree on this, because once the term has actually passed the husband no longer has the choice of keeping her. In 2:232 the same verb means the term has truly ended: literal there, figurative here. Al-Baghawi adds that the verb carries both senses in ordinary speech, since one says he reached the city both when he drew close and when he entered it. As-Sa'di and the Muyassar give the same gloss. The verse stands at the last few days of a waiting, and asks what a man will do with them.",
+            "bn": "কুরতুবী কারণটা বুঝিয়ে দেন। এখানে বালাগনা মানে তারা কাছাকাছি পৌঁছে গেছে। তিনি বলেন, এ অর্থে আলেমদের ইজমা আছে, কারণ মেয়াদ সত্যিই পার হয়ে গেলে স্বামীর আর রেখে দেওয়ার সুযোগ থাকে না। ২:২৩২-এ একই ক্রিয়ার অর্থ মেয়াদ সত্যিই শেষ হয়ে যাওয়া। সেখানে শব্দটা আক্ষরিক অর্থে, এখানে রূপক অর্থে। বাগাভী যোগ করেন, সাধারণ আরবি কথাতেও শব্দটা দুই অর্থই বহন করে। কেউ শহরের কাছে এলেও বলা হয় সে শহরে পৌঁছেছে, শহরে ঢুকলেও তাই বলা হয়। সা'দী ও মুয়াসসারও একই ব্যাখ্যা দেন। আয়াতটা তাই দাঁড়িয়ে আছে ইদ্দতের শেষ কয়েকটা দিনে, আর জানতে চায়: এই দিনগুলো নিয়ে পুরুষটি কী করবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Doors, One Measure",
+          "bn": "দুই দরজা, একই মাপকাঠি"
+        },
+        "p": [
+          {
+            "en": "Fa-amsikuhunna bi-ma'rufin aw sarrihuhunna bi-ma'ruf: retain them with what is right or release them with what is right. Ma'arif al-Qur'an notes that bi-ma'ruf stands separately after each choice, and reads it as a sign that keeping has its conditions just as releasing does. Either choice, it says, must follow the manner the Shari'ah prescribes and not the heat of anger. Neither option is left bare.",
+            "bn": "ফাআমসিকূহুন্না বিমা'রূফিন আও সাররিহূহুন্না বিমা'রূফ: তাদের ন্যায়সঙ্গতভাবে রেখে দাও, অথবা ন্যায়সঙ্গতভাবে বিদায় দাও। মাআরিফুল কুরআন খেয়াল করিয়ে দেয়, বিমা'রূফ শব্দটা দুই পথের প্রতিটির পরে আলাদা করে এসেছে। এর মানে, ছেড়ে দেওয়ার যেমন নিয়ম আছে, রেখে দেওয়ারও তেমনি শর্ত আছে। যে পথই বেছে নেওয়া হোক, তা হতে হবে শরীয়তের দেখানো পদ্ধতিতে, রাগের মাথায় নয়। কোনো পথই খালি হাতে ছেড়ে দেওয়া হয়নি।"
+          },
+          {
+            "en": "On keeping, Ibn Kathir says the husband takes her back into his marriage with witnesses to the return, intending to live with her kindly. At-Tabari says it is the return Allah permitted, witnessed before the waiting ends rather than made by intercourse, followed by good companionship. Al-Baghawi reports the witnesses and the spoken return under 'it was said'. As-Sa'di and the Muyassar frame it as intention: he takes her back meaning to give her her rights. Al-Qurtubi defines it as doing what he owes her, and Ma'arif points to 65:2, which asks for two just witnesses.",
+            "bn": "রেখে দেওয়া প্রসঙ্গে ইবন কাসীর বলেন, স্বামী সাক্ষী রেখে তাকে নিজের বিবাহবন্ধনে ফিরিয়ে আনবে, আর নিয়ত রাখবে তার সঙ্গে সদ্ভাবে সংসার করার। তাবারীর মতে এ সেই রুজু, যার অনুমতি আল্লাহ দিয়েছেন: ইদ্দত শেষ হওয়ার আগে সাক্ষী রেখে, সহবাসের মাধ্যমে নয়। তারপর চাই ভালো সাহচর্য। বাগাভী 'বলা হয়' কথাটি জুড়ে সাক্ষী রাখা আর মুখে বলে ফিরিয়ে নেওয়ার কথা আনেন। সা'দী ও মুয়াসসার জোর দেন নিয়তের উপর: তার হক আদায়ের ইচ্ছা নিয়েই তাকে ফিরিয়ে নেবে। কুরতুবীর সংজ্ঞায় এ হলো স্ত্রীর যা পাওনা তা আদায় করা। মাআরিফ ৬৫:২ আয়াতের দিকে ইঙ্গিত করে, যেখানে দুজন ন্যায়পরায়ণ সাক্ষী রাখতে বলা হয়েছে।"
+          },
+          {
+            "en": "Releasing has its standard too. Ibn Kathir says he leaves her until her waiting ends and lets her leave his house in the best way, without quarrel, dispute or ugly words. At-Tabari says it means giving her every right owed, the dower, the parting gift, maintenance and the rest. He also explains the image inside tasrih: the sarh of a tribe is its livestock sent out to graze, and a woman whose husband let her go was said to be sent out in the same way. Al-Baghawi adds that she is then in charge of herself.",
+            "bn": "বিদায় দেওয়ারও মাপকাঠি আছে। ইবন কাসীর বলেন, ইদ্দত শেষ হওয়া পর্যন্ত তাকে ছেড়ে রাখবে, তারপর সবচেয়ে ভালো উপায়ে তাকে ঘর থেকে বিদায় দেবে। কোনো ঝগড়া নয়, বিবাদ নয়, কটু কথা নয়। তাবারীর মতে এর অর্থ তার প্রতিটি পাওনা বুঝিয়ে দেওয়া: মহর, বিদায়ী উপহার, খোরপোশ, আর যা কিছু তার হক। তাসরীহ শব্দের ভেতরের ছবিটাও তিনি খুলে বলেন। কোনো গোত্রের সারহ হলো তাদের পশুপাল, যাদের চরতে ছেড়ে দেওয়া হয়। স্বামী যে স্ত্রীকে মুক্ত করে দিত, তার বেলাতেও তাই বলা হতো: তাকে ছেড়ে দেওয়া হলো। বাগাভী যোগ করেন, তখন সে নিজের ব্যাপারে নিজেই সিদ্ধান্তের মালিক হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Only to Be Hurt",
+          "bn": "শুধু কষ্ট দিতে আটকে রাখা"
+        },
+        "p": [
+          {
+            "en": "Wa-la tumsikuhunna diraran li-ta'tadu: do not keep them to harm them, so that you transgress. Ibn Kathir records from Ibn Abbas (RA), Mujahid, Masruq, al-Hasan, Qatadah, ad-Dahhak, ar-Rabi', Muqatil ibn Hayyan and others what was being done. A man would divorce his wife, and as her waiting neared its end he would take her back to harm her, so that she could not go to another man. Then he would divorce her again, and as the new waiting neared its end, divorce her once more, to make the waiting long for her.",
+            "bn": "ওয়ালা তুমসিকূহুন্না দিরারান লিতা'তাদূ: ক্ষতি করার উদ্দেশ্যে তাদের আটকে রেখো না, যাতে সীমা লঙ্ঘন করো। তখন আসলে কী ঘটত, ইবন কাসীর তা উল্লেখ করেন ইবন আব্বাস (রাঃ), মুজাহিদ, মাসরূক, হাসান, কাতাদা, দাহহাক, রাবী', মুকাতিল ইবন হাইয়ান প্রমুখের সূত্রে। কেউ স্ত্রীকে তালাক দিত। ইদ্দত শেষ হয়ে আসতেই কষ্ট দেওয়ার জন্য তাকে ফিরিয়ে নিত, যাতে সে অন্য কারও কাছে যেতে না পারে। তারপর আবার তালাক দিত। নতুন ইদ্দত শেষ হয়ে আসতেই আবার তালাক। উদ্দেশ্য একটাই, তার অপেক্ষাকে লম্বা করে দেওয়া।"
+          },
+          {
+            "en": "In at-Tabari, Mujahid says the man would take her back on the last day of her term, until he had stretched it to nine months. As-Suddi, also in at-Tabari, names a man of the Ansar, Thabit ibn Yasar, who took his wife back with two or three days left and divorced her again until nine months had passed, and says the verse came down about him. Al-Baghawi names him without a chain. Malik, from Thawr ibn Zayd ad-Dili, reports a man who returned only to lengthen the waiting. These are reported occasions, not one established event.",
+            "bn": "তাবারীর সংকলনে মুজাহিদ বলেন, লোকটা মেয়াদের একেবারে শেষ দিনে স্ত্রীকে ফিরিয়ে নিত, এভাবে টেনে টেনে নয়টি মাসে নিয়ে যেত। সেখানেই সুদ্দী আনসারের এক ব্যক্তির নাম বলেন, সাবিত ইবন ইয়াসার। ইদ্দতের দুই বা তিনটি দিন বাকি থাকতে সে স্ত্রীকে ফিরিয়ে নিত, তারপর আবার তালাক দিত, এভাবে নয়টি মাস পার হয়ে যায়। সুদ্দীর মতে আয়াতটি তার ব্যাপারেই নাযিল হয়। বাগাভীও তার নাম নেন, তবে কোনো সনদ ছাড়া। মালিক, সাওর ইবন যায়দ দীলীর সূত্রে, এমন এক লোকের কথা বলেন, যে শুধু ইদ্দত লম্বা করতেই স্ত্রীকে ফিরিয়ে নিত। এগুলো বর্ণিত উপলক্ষ, একটিমাত্র প্রতিষ্ঠিত ঘটনা নয়।"
+          },
+          {
+            "en": "At-Tabari sees a second aim in the same trick: pressing her until she asked for khul', release for a payment, so that he took back some of what he had given. Ad-Dahhak, in at-Tabari, says it plainly: he divorces and returns, again and again, so that she buys her way out. As-Sa'di reads li-ta'tadu as stepping through a lawful act into the unlawful: keeping with what is right is lawful, harming is forbidden. The outward act is the same; the intention changes it.",
+            "bn": "একই কৌশলের পেছনে তাবারী আরেকটা উদ্দেশ্যও দেখেন: স্ত্রীকে এতটা চাপে রাখা, যাতে সে নিজেই টাকার বিনিময়ে খুলা চায়, আর স্বামী যা দিয়েছিল তার কিছু ফেরত পায়। তাবারীর সংকলনে দাহহাক সোজাসুজি বলেন: সে বারবার তালাক দেয় আর ফিরিয়ে নেয়, যাতে স্ত্রী টাকা দিয়ে নিজেকে ছাড়িয়ে নেয়। সা'দী লিতা'তাদূ বুঝেছেন এভাবে: হালাল কাজের পথ ধরে হারামে ঢুকে পড়া। ন্যায়সঙ্গতভাবে রেখে দেওয়া হালাল, কষ্ট দেওয়া হারাম। বাইরের কাজ একই, নিয়ত তাকে বদলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Harm Comes Back",
+          "bn": "ক্ষতি ফিরে আসে নিজের দিকেই"
+        },
+        "p": [
+          {
+            "en": "Wa-man yaf'al dhalika fa-qad zalama nafsah: whoever does that has wronged himself. It is the woman who is kept waiting, yet the verse names the man as wronged. Ibn Kathir says he wrongs himself by defying Allah's command. Az-Zajjaj, quoted by al-Qurtubi, says he exposes himself to punishment, since doing what Allah forbade is exposure to it. At-Tabari says he loads his soul with sin and earns a penalty from Allah, and recalls his definition of zulm: putting a thing where it does not belong, doing what the doer has no right to do.",
+            "bn": "ওয়ামান ইয়াফ'আল যালিকা ফাকাদ যালামা নাফসাহ: যে এমন করে, সে নিজের উপরই যুলম করে। অপেক্ষায় আটকে আছে স্ত্রী, অথচ আয়াত যুলমের শিকার বলছে স্বামীকে। ইবন কাসীর বলেন, আল্লাহর হুকুম অমান্য করে সে নিজের উপর যুলম করে। কুরতুবী যাজ্জাজের কথা উদ্ধৃত করেন: সে নিজেকে শাস্তির মুখে ঠেলে দেয়, কারণ আল্লাহ যা নিষেধ করেছেন তা করা মানেই তাঁর শাস্তির সামনে দাঁড়ানো। তাবারী বলেন, সে নিজের ঘাড়ে গুনাহ চাপায় আর আল্লাহর কাছ থেকে সাজা কামায়। যুলমের যে সংজ্ঞা তিনি আগে দিয়েছেন, তাও মনে করিয়ে দেন: কোনো জিনিসকে তার জায়গার বাইরে রাখা, এমন কাজ করা যার অধিকার কর্তার নেই।"
+          },
+          {
+            "en": "As-Sa'di puts it most sharply: even when the right belongs to a creature, the harm returns to the one who intended harm. Ma'arif al-Qur'an adds that in the Hereafter no wrong goes unanswered, and that a wrongdoer often tastes some of the consequence in this life too; it quotes a Persian couplet of Shaykh Sa'di in which the oppressor's blow passes its target and lands on his own neck. The man thought he was cornering her. The verse says he was cornering himself.",
+            "bn": "সা'দী কথাটা সবচেয়ে ধারালোভাবে বলেন: হকটা যদি কোনো মানুষেরও হয়, তবু যে ক্ষতি করতে চেয়েছিল, ক্ষতি ফিরে আসে তার কাছেই। মাআরিফুল কুরআন যোগ করে, আখিরাতে কোনো যুলমই জবাব ছাড়া পার পাবে না। আর অনেক সময় যালিম দুনিয়াতেই তার কিছু ফল ভোগ করে। এখানে শায়খ সা'দীর একটি ফারসি শ্লোক উদ্ধৃত হয়েছে: যালিমের আঘাত লক্ষ্য ছুঁয়ে বেরিয়ে যায়, গিয়ে পড়ে তার নিজের ঘাড়েই। লোকটা ভেবেছিল সে স্ত্রীকে কোণঠাসা করছে। আয়াত বলছে, কোণঠাসা হচ্ছিল সে নিজেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rulings Are Not Playthings",
+          "bn": "বিধান খেলনা নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-la tattakhidhu ayati llahi huzuwan: do not take Allah's ayat in jest. At-Tabari explains them as Allah's markers and the dividing lines between lawful and unlawful, His command and His prohibition. He adds that Allah set out divorce and return as a mercy: divorce as a way out for a spouse harmed by the other, and return as a road back to a spouse still wanted. To use that mercy as a trap is to make sport of it. Al-Qurtubi says Allah's rulings are earnest, all of them.",
+            "bn": "ওয়ালা তাত্তাখিযূ আয়াতিল্লাহি হুযুওয়া: আল্লাহর আয়াতকে ঠাট্টার বস্তু বানিয়ো না। তাবারী এর ব্যাখ্যা দেন আল্লাহর নিশানা হিসেবে, যা হালাল আর হারামের মাঝে, তাঁর আদেশ আর নিষেধের মাঝে সীমারেখা টানে। তিনি আরও বলেন, তালাক আর রুজুর বিধান আল্লাহ দিয়েছেন রহমত হিসেবে। যে অন্যজনের কাছে কষ্ট পাচ্ছে, তালাক তার জন্য বেরোনোর পথ। আর রুজু হলো সেই মানুষের কাছে ফেরার রাস্তা, যাকে এখনো মন চায়। এই রহমতকে ফাঁদ বানানো মানে তাকে নিয়ে খেলা করা। কুরতুবী বলেন, আল্লাহর বিধানগুলো সবই গুরুতর, কোনোটাই হালকা নয়।"
+          },
+          {
+            "en": "The commentators draw the clause at different widths. Masruq, in at-Tabari, says the man who returns only to divorce again is the one who harms and takes Allah's ayat in jest. Al-Kalbi, in al-Baghawi, says the ayat meant are keep with what is right or release with kindness, and al-Baghawi adds that whoever opposes the law's command takes them in jest. As-Sa'di lists harmful keeping or parting, frequent divorce, and joining three pronouncements at once; Allah, he says, made it one after another out of kindness. Al-Qurtubi says all these readings fall within the verse, and adds asking forgiveness aloud while persisting in the deed.",
+            "bn": "এই বাক্যের পরিধি তাফসীরকারেরা আঁকেন ভিন্ন ভিন্ন মাপে। তাবারীর সংকলনে মাসরূক বলেন, যে শুধু আবার তালাক দেওয়ার জন্য ফিরিয়ে নেয়, সে-ই ক্ষতি করে আর আল্লাহর আয়াতকে ঠাট্টার বস্তু বানায়। বাগাভীর বর্ণনায় কালবী বলেন, এখানে আয়াত বলতে বোঝানো হয়েছে ন্যায়সঙ্গতভাবে রেখে দেওয়া বা সদ্ভাবে বিদায় দেওয়ার বিধানটিকেই। বাগাভী যোগ করেন, শরীয়তের হুকুমের বিরোধিতা যে-ই করে, সে-ই আয়াতকে ঠাট্টা বানায়। সা'দী গুনে দেখান: ক্ষতির উদ্দেশ্যে রাখা বা ছাড়া, ঘন ঘন তালাক, তিনটি তালাক একসঙ্গে দেওয়া। তাঁর মতে আল্লাহ দয়া করেই তালাককে একটার পর একটা করে রেখেছেন। কুরতুবী বলেন, এসব ব্যাখ্যা সবই আয়াতের অর্থের ভেতরে পড়ে। তিনি আরও যোগ করেন, মুখে ইস্তিগফার অথচ কাজে গুনাহে অটল থাকাও এর মধ্যে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said in Jest, Held in Earnest",
+          "bn": "মুখে ঠাট্টা, ফল সত্যিকারের"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir names al-Hasan, Qatadah, 'Ata' al-Khurasani, ar-Rabi' and Muqatil ibn Hayyan: a man would divorce, or free a slave, or marry, and then say he had only been playing, and the verse came down and held him to it. Al-Baghawi and al-Qurtubi give the same from Abu d-Darda' (RA), al-Qurtubi placing it in the Jahiliyya. Ibn Kathir also brings versions in which such words are raised to the Prophet ﷺ; he calls the one from al-Hasan mursal and the one from Abu d-Darda' mawquf, so they are only mentioned here.",
+            "bn": "ইবন কাসীর হাসান, কাতাদা, আতা খুরাসানী, রাবী' ও মুকাতিল ইবন হাইয়ানের সূত্রে একটি অভ্যাসের কথা বলেন। কেউ তালাক দিত, কিংবা দাস মুক্ত করত, কিংবা বিয়ে করত, তারপর বলত, আমি তো খেলছিলাম। তখন আয়াত নাযিল হয় আর তাকে তার কথায় বেঁধে দেয়। বাগাভী ও কুরতুবী একই কথা আনেন আবুদ দারদা (রাঃ)-এর সূত্রে। কুরতুবী ঘটনাটিকে জাহিলিয়াতের যুগে রাখেন। ইবন কাসীর এমন কিছু বর্ণনাও আনেন, যেখানে কথাগুলো নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে। হাসানের বর্ণনাটিকে তিনি মুরসাল আর আবুদ দারদার বর্ণনাটিকে মাওকূফ বলেন। তাই এখানে সেগুলোর শুধু উল্লেখ রইল।"
+          },
+          {
+            "en": "The version Ibn Kathir calls the well-known one is in the Sunan. Abu Dawud (2194) records from Abu Hurayrah (RA) that the Prophet ﷺ said: 'There are three things which, whether undertaken seriously or in jest, are treated as serious: Marriage, divorce and taking back a wife (after a divorce which is not final).' Abu Dawud gives no grading. At-Tirmidhi (1184) records it by the same route and grades it hasan gharib, and it is given here at that grade. Al-Baghawi and al-Qurtubi also cite it.",
+            "bn": "ইবন কাসীর যে বর্ণনাকে সুপরিচিত বলেছেন, তা সুনান গ্রন্থে আছে। আবু দাউদ (২১৯৪) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: 'তিনটি জিনিস এমন, যা গুরুত্বের সঙ্গে করা হোক বা ঠাট্টা করে, গুরুতর বলেই গণ্য হয়: বিয়ে, তালাক, আর (চূড়ান্ত নয় এমন তালাকের পর) স্ত্রীকে ফিরিয়ে নেওয়া।' আবু দাউদ এর কোনো মান উল্লেখ করেননি। তিরমিযী (১১৮৪) একই সূত্রে এটি বর্ণনা করে একে হাসান গারীব বলেছেন। এখানে সেই মান নিয়েই হাদীসটি দেওয়া হলো। বাগাভী ও কুরতুবীও এটি উল্লেখ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi states the ruling: there is no disagreement among scholars that one who divorces in jest is bound by it. Ma'arif al-Qur'an explains it in practical terms: when divorce is pronounced in clear words, the plea of having meant nothing is not accepted. Two more reports are only mentioned. At-Tabari carries one from Abu Musa al-Ash'ari (RA) about men who would say 'I divorced, I took back'; Ibn Kathir notes that a narrator in it, Abu Khalid ad-Dalani, has been spoken about. Al-Qurtubi relays, with 'it is reported', a saying from Aisha (RA) about a husband who used the return to keep his wife in limbo.",
+            "bn": "কুরতুবী বিধানটা স্পষ্ট বলে দেন: ঠাট্টা করে তালাক দিলেও তালাক হয়ে যায়, এ নিয়ে আলেমদের মধ্যে কোনো মতভেদ নেই। মাআরিফুল কুরআন ব্যাপারটা ব্যবহারিক ভাষায় বোঝায়: স্পষ্ট শব্দে তালাক উচ্চারণ করার পর 'আমার তো কোনো নিয়ত ছিল না' বলে পার পাওয়া যায় না। আরও দুটি বর্ণনার এখানে শুধু উল্লেখ রইল। তাবারী আবু মূসা আশআরী (রাঃ) থেকে একটি বর্ণনা আনেন, এমন লোকদের নিয়ে যারা বলত 'তালাক দিলাম, ফিরিয়ে নিলাম'। ইবন কাসীর জানান, এর এক বর্ণনাকারী আবু খালিদ দালানী সম্পর্কে আপত্তি আছে। কুরতুবী 'বর্ণিত আছে' বলে আয়েশা (রাঃ)-এর একটি কথা আনেন, এমন এক স্বামীকে নিয়ে যে রুজুকে ব্যবহার করত স্ত্রীকে ঝুলিয়ে রাখতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Favour, Book and Wisdom",
+          "bn": "নিয়ামত, কিতাব ও হিকমত"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns from warning to memory: wa-dhkuru ni'mata llahi 'alaykum, remember Allah's favour upon you. At-Tabari reads it as Islam, to which He guided them. Ibn Kathir reads it as His sending the Messenger with guidance and clear proofs. Al-Qurtubi says Islam and the explaining of rulings. As-Sa'di says it is remembered in three ways: on the tongue as praise, in the heart as acknowledgement, and in the limbs by spending them in His obedience. A man who remembers what he has been given is slower to turn it against someone.",
+            "bn": "এরপর আয়াত সতর্কবাণী থেকে স্মরণের দিকে মোড় নেয়: ওয়াযকুরূ নি'মাতাল্লাহি আলাইকুম, তোমাদের উপর আল্লাহর নিয়ামত স্মরণ করো। তাবারীর মতে এ নিয়ামত ইসলাম, যার পথ আল্লাহ দেখিয়েছেন। ইবন কাসীরের মতে, হিদায়াত আর স্পষ্ট প্রমাণসহ রাসূল পাঠানো। কুরতুবী বলেন, ইসলাম আর বিধানগুলোর ব্যাখ্যা। সা'দী বলেন, এ স্মরণ হয় তিনটি উপায়ে: জিহ্বায় প্রশংসা দিয়ে, অন্তরে স্বীকার করে, আর অঙ্গপ্রত্যঙ্গকে তাঁর আনুগত্যে লাগিয়ে। যে মনে রাখে তাকে কী দেওয়া হয়েছে, সে তা কারও বিরুদ্ধে ব্যবহার করতে সহজে হাত বাড়ায় না।"
+          },
+          {
+            "en": "Wa-ma anzala 'alaykum mina l-kitabi wa-l-hikma: and what He sent down to you of the Book and wisdom. For the wisdom, at-Tabari, Ibn Kathir, al-Baghawi, al-Qurtubi and as-Sa'di give the Sunnah. Al-Baghawi also reports, under 'it was said', the admonitions of the Qur'an. As-Sa'di gives a second view, the inner reasons of the law: the Book carries the ruling, the wisdom shows why. He calls both correct, and says the next words, ya'izukum bihi, He admonishes you by it, strengthen the second, since admonition works by showing ruling and reason together.",
+            "bn": "ওয়ামা আনযালা আলাইকুম মিনাল কিতাবি ওয়াল হিকমাহ: আর কিতাব ও হিকমতের যা তিনি তোমাদের উপর নাযিল করেছেন। হিকমত বলতে তাবারী, ইবন কাসীর, বাগাভী, কুরতুবী ও সা'দী সুন্নাহ বুঝিয়েছেন। বাগাভী 'বলা হয়' কথাটি জুড়ে আরেকটি মত আনেন: কুরআনের উপদেশমালা। সা'দী দ্বিতীয় একটি মতও দেন: শরীয়তের ভেতরের রহস্য ও কারণ। কিতাবে আছে বিধান, আর হিকমত দেখায় বিধানের পেছনের কারণ। তিনি দুটিকেই সঠিক বলেন। তবে তাঁর মতে পরের শব্দগুলো, ইয়াইযুকুম বিহী, তিনি এর দ্বারা তোমাদের উপদেশ দেন, দ্বিতীয় মতটিকে শক্ত করে। কারণ উপদেশ কাজ করে বিধান আর তার কারণ দুটো একসঙ্গে দেখিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen by the All-Knowing",
+          "bn": "সর্বজ্ঞের চোখের সামনে"
+        },
+        "p": [
+          {
+            "en": "The verse closes: fear Allah, and know that Allah knows all things. Ibn Kathir says none of their affairs, secret or open, is hidden from Him, and He will repay them. At-Tabari says He knows the hidden and the open and repays good with good and bad with bad, unless He pardons. Ma'arif al-Qur'an applies it to intention: when a man must divorce, let it be to end disputes, not to vent anger or to disgrace or hurt. A court sees a witnessed return and a pronounced divorce; it does not always see why. The verse reaches past the steps to the purpose.",
+            "bn": "আয়াতের শেষ কথা: আল্লাহকে ভয় করো, আর জেনে রাখো, আল্লাহ সব বিষয়ে সর্বজ্ঞ। ইবন কাসীর বলেন, তাদের গোপন বা প্রকাশ্য কোনো ব্যাপারই তাঁর কাছে লুকানো নয়, আর তিনি এর প্রতিদান দেবেন। তাবারী বলেন, তিনি গোপন ও প্রকাশ্য সবই জানেন। ভালোর প্রতিদান দেন ভালো দিয়ে, মন্দের প্রতিদান মন্দ দিয়ে, যদি না তিনি ক্ষমা করেন। মাআরিফুল কুরআন কথাটা নিয়তের উপর প্রয়োগ করে: তালাক দিতেই হলে তা যেন হয় বিবাদ মেটাতে, রাগ ঝাড়তে বা অপমান করতে বা কষ্ট দিতে নয়। আদালত দেখে সাক্ষী রেখে রুজু, উচ্চারিত তালাক। কেন করা হলো, তা সব সময় দেখে না। আয়াত ধাপগুলো পেরিয়ে পৌঁছে যায় উদ্দেশ্য পর্যন্ত।"
+          },
+          {
+            "en": "One more thing needs saying plainly. The verse addresses husbands who misused a right of return to harm their wives, and it describes what the text describes. It licenses no suspicion of men in general, and it does not cast women as passive objects of the law: it defends her term, her rights and her freedom to move on, and judges the man by how he treats them. Anyone who holds a power over another, a deadline, a signature, a decision, is asked the same question: is it being used to do good, or held back for the moment it hurts most?",
+            "bn": "আরেকটা কথা সোজাসুজি বলা দরকার। আয়াতটি সেই স্বামীদের উদ্দেশে, যারা রুজুর হককে স্ত্রীদের ক্ষতি করার কাজে লাগাত। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে। এতে সাধারণভাবে পুরুষদের সন্দেহ করার কোনো অনুমতি নেই। নারীদেরও এখানে আইনের নিষ্ক্রিয় পাত্র হিসেবে দেখানো হয়নি। আয়াত তার ইদ্দত, তার হক আর নতুন জীবনে এগিয়ে যাওয়ার স্বাধীনতার পক্ষে দাঁড়ায়, আর পুরুষকে বিচার করে এগুলোর সঙ্গে তার আচরণ দিয়ে। যার হাতেই অন্যের উপর কোনো ক্ষমতা আছে, কোনো সময়সীমা, কোনো সই, কোনো সিদ্ধান্ত, তাকেও একই প্রশ্ন করা হচ্ছে: এটা কি ভালোর জন্য ব্যবহার হচ্ছে, নাকি জমিয়ে রাখা হচ্ছে ঠিক সেই মুহূর্তের জন্য, যখন তাতে সবচেয়ে বেশি লাগবে?"
+          }
+        ]
+      }
+    ]
+  },
   "2:233": {
     "sections": [
       {

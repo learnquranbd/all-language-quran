@@ -41805,6 +41805,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Enjoy what Allah has made beautiful, but never let wealth become your measure of people; those mocked for their faith may stand far above the mockers on the Last Day.",
     "lessonBn": "আল্লাহ যা সুন্দর করেছেন তা উপভোগ করুন, কিন্তু সম্পদকে কখনো মানুষ মাপার মাপকাঠি বানাবেন না। ঈমানের জন্য যাদের নিয়ে ঠাট্টা হয়, কিয়ামতের দিন তারা ঠাট্টাকারীদের অনেক উপরে থাকতে পারে।"
+  },
+  "2:231": {
+    "reflectionEn": "Her waiting is almost over. In a few days she will be free to begin again. Then he takes her back, not because he wants her, but so that the clock starts over and he can divorce her again and keep her waiting. The verse names this exactly: do not keep them to harm them. It leaves two paths only, keeping her well or letting her go well, and it says that whoever plays the law this way has wronged his own soul. A permission can be turned into a weapon while every step still looks lawful. Do I use a right I genuinely hold at the very moment it hurts someone most? And when I say I was only joking, did my words still do their work?",
+    "reflectionBn": "তার ইদ্দত প্রায় শেষ। আর কয়েক দিন পরেই সে নতুন করে জীবন শুরু করতে পারবে। ঠিক তখনই স্বামী তাকে ফিরিয়ে নেয়। তাকে চায় বলে নয়, বরং যাতে হিসাব আবার গোড়া থেকে শুরু হয়, আবার তালাক দিয়ে তাকে আবার বসিয়ে রাখা যায়। আয়াত ঠিক এ কাজটারই নাম ধরে বলে: ক্ষতি করার জন্য তাদের আটকে রেখো না। পথ খোলা মাত্র দুটি: ভালোভাবে রেখে দেওয়া, নয়তো ভালোভাবে বিদায় দেওয়া। যে আইন নিয়ে এভাবে খেলে, আয়াত বলে, সে নিজের উপরই যুলম করল। একটা অনুমতিকে অস্ত্র বানানো যায়, অথচ প্রতিটি ধাপ তখনও বৈধ দেখায়। আমার হাতে যে হক সত্যিই আছে, তা কি আমি ঠিক সেই মুহূর্তে খাটাই, যখন তাতে অন্যের সবচেয়ে বেশি লাগে? আর আমি যখন বলি 'মজা করছিলাম', আমার কথাগুলো কি তবু তাদের কাজ করে যায়নি?",
+    "pointsEn": [
+      "Is there a right I hold over someone, a deadline, a signature, a decision, that I have used to make them wait rather than to do them good?",
+      "When I take someone back into my life after a quarrel or a parting, is it to mend things or to keep control?",
+      "If a relationship of mine must end, what would ending it with what is right look like, in words and in money?",
+      "Have I ever treated serious words, a promise, an oath, a divorce, as something I could later call a joke?",
+      "Which part of the guidance I know have I been reading without letting it change how I treat the people closest to me?"
+    ],
+    "pointsBn": [
+      "কারও উপর আমার এমন কোনো হক আছে কি, কোনো সময়সীমা, কোনো সই, কোনো সিদ্ধান্ত, যা আমি তার ভালোর জন্য নয়, তাকে ঝুলিয়ে রাখার জন্য ব্যবহার করেছি?",
+      "ঝগড়া বা বিচ্ছেদের পর কাউকে যখন আবার জীবনে ফিরিয়ে আনি, তা কি সম্পর্ক জোড়া লাগাতে, নাকি নিয়ন্ত্রণ হাতে রাখতে?",
+      "আমার কোনো সম্পর্ক যদি শেষ করতেই হয়, ন্যায়সঙ্গতভাবে শেষ করা মানে কথায় আর টাকায় আমার জন্য কী দাঁড়ায়?",
+      "ওয়াদা, কসম কিংবা তালাকের মতো গুরুতর কথাকে কি কখনো এমনভাবে নিয়েছি, যেন পরে 'মজা ছিল' বলে পার পাওয়া যাবে?",
+      "যে হিদায়াত আমি জানি, তার কোন অংশ আমি পড়ে যাচ্ছি, অথচ কাছের মানুষদের সঙ্গে আচরণে তার কোনো ছাপ পড়তে দিইনি?"
+    ],
+    "lessonEn": "Use every right Allah gives you to do good, never to trap or harm: keep with kindness or part with kindness, and treat His rulings as serious.",
+    "lessonBn": "আল্লাহ যে হক দিয়েছেন তা ভালো কাজে লাগান, কাউকে আটকে রাখতে বা কষ্ট দিতে নয়। রাখলে ভালোভাবে রাখুন, ছাড়লে ভালোভাবে ছাড়ুন, আর তাঁর বিধানকে কখনো হালকাভাবে নেবেন না।"
   }
 };
 
