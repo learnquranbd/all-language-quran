@@ -40765,6 +40765,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live as someone who will pass the lookout: keep the trusts you hold, keep your family ties, and put right your wrongs to others while you still can.",
     "lessonBn": "এমনভাবে চলুন, যেন আপনাকে সেই ঘাঁটি পার হতেই হবে: হাতে থাকা আমানত রক্ষা করুন, আত্মীয়তার বাঁধন অটুট রাখুন, আর সময় থাকতেই অন্যের উপর করা অন্যায় শুধরে নিন।"
+  },
+  "90:1": {
+    "reflectionEn": "The surah opens with a no before an oath: la uqsimu bi-hadha al-balad, I swear by this city. Readers have long weighed that small word. Some hear it as emphasis, others as a rejection of what the deniers assumed, after which the oath begins. Either way, the city is Makkah, and its sanctity is Allah's gift, not its people's achievement. The oath is also not an end in itself. It opens onto what the surah says next about man, his toil and his choices. So the verse asks two things of me. When I honour a sacred place, do I honour the One who made it sacred? And before the truth reaches me, which of my assumptions needs a plain no?",
+    "reflectionBn": "সূরাটি শুরু হয় শপথের আগে একটি 'না' দিয়ে: লা উকসিমু বিহাযাল বালাদ, আমি শপথ করছি এই নগরের। ছোট্ট এই শব্দটি নিয়ে আলেমরা অনেক ভেবেছেন। কেউ একে জোর দেওয়ার শব্দ বলেছেন। কেউ বলেছেন, এটা অস্বীকারকারীদের ধারণার জবাব, তারপর শুরু হয়েছে শপথ। যেভাবেই পড়ি, নগরটি মক্কা। আর তার মর্যাদা আল্লাহর দান, সেখানকার মানুষের অর্জন নয়। শপথটা নিজেই শেষ কথাও নয়। এর পরেই সূরা বলে মানুষের কথা, তার কষ্ট আর তার বেছে নেওয়ার কথা। তাই আয়াতটি আমার কাছে দুটি প্রশ্ন রাখে। কোনো পবিত্র স্থানকে সম্মান করার সময় আমি কি তাঁকে সম্মান করি, যিনি একে পবিত্র করেছেন? আর সত্য আমার কাছে পৌঁছানোর আগে আমার কোন ধারণাগুলোকে সোজা 'না' বলা দরকার?",
+    "pointsEn": [
+      "Which of my settled assumptions would I least like to hear answered with a plain no?",
+      "When I think of Makkah, do I think first of the One who made it sacred, or only of the place?",
+      "Before a reminder reaches me, do I clear room for it, or do I listen only for what agrees with me?",
+      "If an oath this weighty leads straight to man's toil, what does that say about how seriously my own effort is taken?",
+      "Is there a place I love whose worth I measure by myself rather than by what Allah placed in it?"
+    ],
+    "pointsBn": [
+      "আমার মনে গেঁথে থাকা কোন ধারণার জবাবে সোজা 'না' শুনতে আমার সবচেয়ে খারাপ লাগবে?",
+      "মক্কার কথা ভাবলে আমার মনে আগে কে আসেন, যিনি একে পবিত্র করেছেন তিনি, নাকি শুধু জায়গাটা?",
+      "কোনো নসিহত আমার কাছে আসার আগে আমি কি মনে জায়গা খালি রাখি, নাকি শুধু নিজের মতের সঙ্গে মেলে এমন কথাই খুঁজি?",
+      "এত বড় শপথ যদি সোজা মানুষের কষ্টের কথায় গিয়ে পৌঁছায়, তবে আমার নিজের চেষ্টাকে কতটা গুরুত্ব দিয়ে দেখা হচ্ছে?",
+      "এমন কোনো প্রিয় জায়গা কি আছে, যার মূল্য আমি নিজের মন দিয়ে মাপি, আল্লাহ তাতে যা রেখেছেন তা দিয়ে নয়?"
+    ],
+    "lessonEn": "Let the truth clear away your false assumptions, and honour Makkah as a city whose worth comes from the One who made it sacred.",
+    "lessonBn": "সত্যকে আপনার ভুল ধারণাগুলো সরিয়ে দিতে দিন, আর মক্কাকে সম্মান করুন এমন নগর হিসেবে, যার মর্যাদা এসেছে তাঁর কাছ থেকে, যিনি একে পবিত্র করেছেন।"
   }
 };
 

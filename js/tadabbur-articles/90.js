@@ -11,6 +11,154 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "90:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Oath by a Place",
+          "bn": "এক জনপদের নামে শপথ"
+        },
+        "p": [
+          {
+            "en": "La uqsimu bi-hadha al-balad: I swear by this city. The surah's first four Arabic words are an oath, and the oath is by a place. Al-Qurtubi notes that the surah is Makkan by agreement and has twenty verses. Al-Baghawi also marks it as Makkan, and his whole comment on the verse is two short glosses: la uqsimu means I swear, and this city means Makkah. Those two glosses set the questions for this article: what the opening la is doing, and which city is meant.",
+            "bn": "লা উকসিমু বিহাযাল বালাদ: আমি শপথ করছি এই নগরের। সূরার প্রথম চারটি আরবি শব্দই একটি শপথ, আর শপথটা একটি জায়গার নামে। কুরতুবী জানান, সূরাটি সবার ঐকমত্যে মাক্কী, আয়াত বিশটি। বাগাভীও একে মাক্কী বলেন। এই আয়াতে তাঁর পুরো আলোচনা মাত্র দুটি ছোট ব্যাখ্যা: লা উকসিমু মানে আমি শপথ করছি, আর এই নগর মানে মক্কা। এই দুই ব্যাখ্যা থেকেই এ লেখার দুটি প্রশ্ন বেরিয়ে আসে। শুরুর 'লা' শব্দটি এখানে কী কাজ করছে, আর কোন নগরের কথা বলা হচ্ছে।"
+          },
+          {
+            "en": "The oath does not stand alone. It runs on into 90:2, where the Prophet ﷺ is addressed about this same city, and 90:3, which swears by a father and what he begot; al-Muyassar names that father as Adam (AS). The answer to these oaths comes in 90:4, on man created in toil, which has its own article. Here the focus stays on the opening: one small particle that the commentators read in several ways, and one city that they name almost with one voice.",
+            "bn": "শপথটি একা দাঁড়িয়ে নেই। এটি গড়িয়ে যায় ৯০:২ আয়াতে, যেখানে এই নগর নিয়েই নবী ﷺ-কে সম্বোধন করা হয়েছে। তারপর ৯০:৩ আয়াতে শপথ জন্মদাতার আর সে যা জন্ম দিয়েছে তার। মুয়াসসার বলে, এই জন্মদাতা আদম (আঃ)। এসব শপথের জবাব আসে ৯০:৪ আয়াতে, কষ্টের মধ্যে মানুষের সৃষ্টির কথায়, আর সে আয়াতের আলাদা লেখা আছে। এখানে নজর থাকবে শুরুটার ওপর। একটি ছোট অব্যয়, যা তাফসীরকারেরা নানাভাবে পড়েছেন। আর একটি নগর, যার নাম তাঁরা প্রায় এক কণ্ঠে বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A No That Swears",
+          "bn": "যে 'না' শপথই করে"
+        },
+        "p": [
+          {
+            "en": "The particle la normally means no, so the question is how a no can open an oath. Al-Qurtubi's first answer is that it may be extra, a connective with no negating force, as he already explained at la uqsimu bi-yawmi al-qiyamah, 75:1. He attributes this to al-Akhfash: the sense is simply I swear. Al-Baghawi reads it the same way. Ma'arif al-Qur'an opens its comment by saying that the particle has no meaning here and that such particles are commonplace in Arabic.",
+            "bn": "'লা' সাধারণত 'না' বোঝায়। তাহলে একটি 'না' দিয়ে শপথ শুরু হয় কীভাবে? কুরতুবীর প্রথম জবাব: এটি অতিরিক্ত হতে পারে, এক সংযোজক শব্দ, যার কোনো নাকচ করার জোর নেই। লা উকসিমু বিইয়াওমিল কিয়ামাহ, ৭৫:১ আয়াতে তিনি এ কথা আগেই বলে এসেছেন। মতটি তিনি আখফাশের নামে উল্লেখ করেন: অর্থ শুধু এটুকু, আমি শপথ করছি। বাগাভীও একই অর্থ নেন। মাআরিফুল কুরআন শুরুতেই বলে, এখানে শব্দটির নিজস্ব কোনো অর্থ নেই, আর আরবি ভাষায় এমন শব্দ খুবই প্রচলিত।"
+          },
+          {
+            "en": "Al-Qurtubi gives a reason from the Qur'an itself. Allah has sworn by this very city elsewhere, in wa-hadha al-baladi al-amin, and this secure city, 95:3. How then could the oath by it be denied here, when He has sworn by it there? He adds a line of poetry where la appears without negating anything: a man remembers Layla, longing seizes him, and the heart all but breaks. The Arabic literally says the heart all but does not break, and al-Qurtubi explains that it means it breaks.",
+            "bn": "কুরতুবী কুরআন থেকেই একটি যুক্তি দেন। আল্লাহ অন্য জায়গায় ঠিক এই নগরেরই শপথ করেছেন: ওয়া হাযাল বালাদিল আমীন, আর এই নিরাপদ নগরের শপথ, ৯৫:৩। সেখানে যার শপথ করা হয়েছে, এখানে তার শপথ অস্বীকার করা হবে কীভাবে? তিনি একটি কবিতার চরণও আনেন, যেখানে 'লা' কিছুই নাকচ করে না। কবির লায়লার কথা মনে পড়ে, আকুলতা তাকে ঘিরে ধরে, হৃদয় যেন ফেটে যায়। আরবিতে হুবহু আছে 'হৃদয় প্রায় ফাটে না', আর কুরতুবী বুঝিয়ে দেন, এর মানে ফেটে যায়।"
+          },
+          {
+            "en": "His Qur'anic parallel is the clearest. In 7:12 Iblis is asked ma mana'aka alla tasjuda, literally what prevented you that you not prostrate. Al-Qurtubi sets beside it the wording in Surah Sad, 38:75, ma mana'aka an tasjuda, what prevented you from prostrating, with no la at all. The two verses report the same question, so the la in the first adds no denial. On this reading la uqsimu is a plain, strong oath, and the opening la is a connective that leaves the meaning untouched.",
+            "bn": "কুরআন থেকে তাঁর সবচেয়ে স্পষ্ট দৃষ্টান্তটি ইবলীসকে করা প্রশ্ন। ৭:১২ আয়াতে আছে মা মানাআকা আল্লা তাসজুদা, হুবহু অর্থ: কিসে তোমাকে বাধা দিল যে তুমি সিজদা করবে না? কুরতুবী এর পাশে রাখেন সূরা সাদের ৩৮:৭৫ আয়াত: মা মানাআকা আন তাসজুদা, কিসে তোমাকে সিজদা করতে বাধা দিল? সেখানে 'লা' একেবারেই নেই। দুই আয়াতে একই প্রশ্নের বর্ণনা। তাই প্রথমটির 'লা' কোনো অস্বীকার যোগ করে না। এই পাঠে লা উকসিমু এক সরল, জোরালো শপথ, আর শুরুর 'লা' এমন এক সংযোজক, যা অর্থে হাত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Ways to Recite It",
+          "bn": "পড়ার আরও কয়েকটি পথ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then records a variant recitation. Al-Hasan, al-A'mash and Ibn Kathir read la-uqsimu, with no alif after the lam, as an affirmation: verily I swear. The Ibn Kathir named here appears in a list of reciters, in a sentence about how the verse is read; he is not the commentator whose tafsir is cited elsewhere in this article. On this recitation there is no no to explain at all. The oath is affirmed from its first letter, and the question of a negating particle does not arise.",
+            "bn": "এরপর কুরতুবী একটি ভিন্ন কিরাআতের কথা আনেন। হাসান, আ'মাশ ও ইবন কাসীর পড়েছেন 'লাউকসিমু', লামের পরে আলিফ ছাড়া, অর্থাৎ ইতিবাচক অর্থে: নিশ্চয়ই আমি শপথ করছি। এখানে যে ইবন কাসীরের নাম, তিনি কারীদের তালিকায় আছেন, আয়াতটি কীভাবে পড়া হয় সেই বাক্যে। এ লেখায় অন্য জায়গায় যাঁর তাফসীর উদ্ধৃত হয়েছে, তিনি সেই মুফাসসির নন। এই কিরাআতে ব্যাখ্যা করার মতো কোনো 'না'-ই নেই। শপথটি প্রথম অক্ষর থেকেই দৃঢ়, নাকচ করার অব্যয়ের প্রশ্ন এখানে ওঠেই না।"
+          },
+          {
+            "en": "Two more options appear in the same passage. Al-Akhfash also allowed the particle to carry the sense of ala, the opening word that calls a listener to attention. And a view introduced with it is said likens it to a habit of Arab speech: la wallahi la fa'altu, no by Allah, I did not do it, or la wallahi la-af'alanna, no by Allah, I will surely do it. In such phrases, al-Qurtubi says, the la is not a negation of the oath. The oath still stands, and the no only comes before it.",
+            "bn": "একই আলোচনায় আরও দুটি সম্ভাবনা আছে। আখফাশ এটাও অনুমোদন করেছেন যে শব্দটি 'আলা' অর্থে হতে পারে, যে শব্দ দিয়ে শ্রোতার মনোযোগ টানা হয়। আর 'বলা হয়' দিয়ে আনা একটি মত একে আরবদের কথার এক অভ্যাসের সঙ্গে মেলায়। তারা বলে লা ওয়াল্লাহি লা ফাআলতু, না, আল্লাহর কসম, আমি তা করিনি। অথবা লা ওয়াল্লাহি লাআফআলান্না, না, আল্লাহর কসম, আমি অবশ্যই তা করব। কুরতুবী বলেন, এসব কথায় 'লা' শপথকে নাকচ করে না। শপথ বহাল থাকে, 'না' শুধু তার আগে আসে।"
+          },
+          {
+            "en": "One opinion takes the negation at face value. Al-Qurtubi relates, from Makki, a reading that it is a genuine negation, with the sense: I do not swear by this city when you are not in it, after you have left it. On this view the oath is held back in a time of absence rather than affirmed. It ties the verse to the Prophet's ﷺ presence in the city, which the next verse, 90:2, also brings into view. Al-Qurtubi relates it among the other opinions and gives it no preference.",
+            "bn": "একটি মত 'না'-কে তার আক্ষরিক অর্থেই নেয়। কুরতুবী মাক্কীর বরাতে উল্লেখ করেন, এটি সত্যিকারের নাকচ। তখন অর্থ দাঁড়ায়: তুমি যখন এই নগরে নেই, এখান থেকে বেরিয়ে যাওয়ার পর, তখন আমি এর শপথ করি না। এই মতে শপথটা দৃঢ় করা হয়নি, অনুপস্থিতির সময়ের জন্য তা স্থগিত। এভাবে আয়াতটি নগরে নবী ﷺ-এর উপস্থিতির সঙ্গে যুক্ত হয়ে যায়, যা পরের আয়াত ৯০:২-ও সামনে আনে। কুরতুবী মতটি অন্য মতগুলোর সঙ্গেই উল্লেখ করেছেন, একে আলাদা করে প্রাধান্য দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reply Before the Oath",
+          "bn": "শপথের আগে একটি জবাব"
+        },
+        "p": [
+          {
+            "en": "The last reading makes la a reply. Ibn Kathir reports from Khusayf, from Mujahid: la is a rejoinder against them, and then, I swear by this city. In Ibn Kathir's English abridgement, 'them' is glossed as Quraysh. Al-Qurtubi carries the same words from Mujahid by another route, through Ibn Abi Najih: la, a rejoinder against them. On this view the no answers something already being said by the other side, and the oath proper begins only after it.",
+            "bn": "শেষ মতটি 'লা'-কে একটি জবাব বানায়। ইবন কাসীর খুসাইফের সূত্রে মুজাহিদ থেকে বর্ণনা করেন: 'লা' হলো তাদের কথার প্রত্যাখ্যান, তারপর: আমি এই নগরের শপথ করছি। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণে 'তাদের' বলতে কুরাইশ বোঝানো হয়েছে। কুরতুবী মুজাহিদের একই কথা আরেক সূত্রে আনেন, ইবন আবী নাজীহের মাধ্যমে: 'লা', তাদের প্রত্যাখ্যান। এই মতে 'না' শব্দটি অপর পক্ষের আগে থেকে চলা কোনো কথার জবাব দিচ্ছে। আসল শপথ শুরু হচ্ছে তার পরে।"
+          },
+          {
+            "en": "Al-Qurtubi notes that this is the choice of Ibn al-'Arabi and quotes his reasoning: whoever says it is a rejoinder has given a view that admits no rejoinder, because with it the meaning holds and both wording and intent fall into place. Ibn al-'Arabi also names whom it answers: those who denied the resurrection, after which the oath begins. Al-Qushayri, also quoted by al-Qurtubi, names a different target: the man described later in this very surah, deceived by worldly life.",
+            "bn": "কুরতুবী জানান, এটাই ইবনুল আরাবীর পছন্দের মত, আর তাঁর যুক্তিও উদ্ধৃত করেন। যিনি বলেন এটা প্রত্যাখ্যান, তাঁর কথা প্রত্যাখ্যান করার উপায় নেই। কারণ এতে অর্থ ঠিক থাকে, শব্দ আর উদ্দেশ্য দুটোই জায়গামতো বসে। কাকে জবাব দেওয়া হচ্ছে, তাও ইবনুল আরাবী বলেন: যারা পুনরুত্থান অস্বীকার করেছে, তাদের কথা। তারপর শপথ শুরু। কুশাইরীর কথাও কুরতুবী আনেন, তবে তিনি অন্য লক্ষ্যের কথা বলেন। তাঁর মতে জবাবটা এই সূরাতেই পরে বর্ণিত সেই মানুষের প্রতি, যে দুনিয়ার ধোঁকায় পড়ে আছে।"
+          },
+          {
+            "en": "For al-Qushayri the no means: the matter is not as that man reckons, that no one has power over him; then the oath begins. That man appears in 90:5. Ma'arif al-Qur'an calls the rejoinder reading the more appropriate view: when a surah opens with la followed by an oath, it came to refute a false assumption of the opponents, as though Allah says, no, what you say or think is not correct; the truth is what We swear to. Others above read the particle otherwise, and the sources fetched here leave the question open.",
+            "bn": "কুশাইরীর মতে 'না'-এর অর্থ: ব্যাপারটা সে যেমন ভাবছে তেমন নয়, যে তার ওপর কারও ক্ষমতা নেই। তারপর শপথ শুরু হয়। সেই মানুষের কথা আসে ৯০:৫ আয়াতে। মাআরিফুল কুরআন প্রত্যাখ্যানের এই মতকেই বেশি যথাযথ বলে। তার কথা: কোনো সূরা যখন 'লা' আর তারপর শপথ দিয়ে শুরু হয়, তখন তা বিরোধীদের কোনো ভুল ধারণা খণ্ডন করতে নাযিল হয়। যেন আল্লাহ বলছেন, না, তোমরা যা বলছ বা ভাবছ তা ঠিক নয়, সত্য সেটাই যার ওপর আমি শপথ করছি। ওপরে অন্যরা শব্দটি অন্যভাবে পড়েছেন। এখানে পাওয়া সূত্রগুলো প্রশ্নটির মীমাংসা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which City Is Meant",
+          "bn": "কোন নগরের কথা"
+        },
+        "p": [
+          {
+            "en": "On the city there is near agreement. At-Tabari explains the verse as: I swear, O Muhammad, by this sacred city, which is Makkah, and says the people of interpretation said the same. He gives chains for it: from Ibn 'Abbas, Makkah; from Mujahid by three routes, twice Makkah and once simply al-haram, the sacred; from Qatada, the city is Makkah; from 'Ata', Makkah; and from Ibn Zayd, Makkah. Ibn Kathir adds a report from 'Ikrima from Ibn 'Abbas with the same answer.",
+            "bn": "নগর নিয়ে প্রায় সবাই একমত। তাবারী আয়াতের ব্যাখ্যা দেন এভাবে: হে মুহাম্মাদ, আমি শপথ করছি এই সম্মানিত নগরের, আর তা মক্কা। তিনি জানান, তাফসীরের আলেমরাও এ কথাই বলেছেন। এর পক্ষে তিনি সনদসহ বর্ণনা আনেন। ইবন আব্বাস (রাঃ) থেকে: মক্কা। মুজাহিদ থেকে ৩টি সূত্রে, দুবার মক্কা আর একবার শুধু 'আল-হারাম', সম্মানিত। কাতাদা থেকে: নগর মানে মক্কা। আতা থেকে: মক্কা। ইবন যায়দ থেকেও: মক্কা। ইবন কাসীর ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে একই জবাব যোগ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi states that they agreed on it. He then records one dissent: al-Wasiti took the city to be al-Madina, which Allah ennobled by the Prophet's ﷺ presence in life and his blessing in death. Al-Qurtubi answers in a sentence: the first view is sounder, because the surah was revealed in Makkah by agreement. Ma'arif al-Qur'an reaches Makkah by comparing 95:3, where Allah swears by this secure city, and draws from that adjective the superiority and honour of Makkah over other cities.",
+            "bn": "কুরতুবী বলেন, এ বিষয়ে তাঁরা একমত। তারপর তিনি একটি ভিন্নমত উল্লেখ করেন। ওয়াসিতী নগর বলতে মদীনা বুঝেছেন, যাকে আল্লাহ মর্যাদা দিয়েছেন নবী ﷺ-এর জীবদ্দশায় সেখানে থাকা আর ওফাতের পর তাঁর বরকত দিয়ে। কুরতুবী এক বাক্যে জবাব দেন: প্রথম মতটিই বেশি সঠিক, কারণ সবার ঐকমত্যে সূরাটি মক্কায় নাযিল হয়েছে। মাআরিফুল কুরআন মক্কায় পৌঁছায় ৯৫:৩ আয়াতের সঙ্গে মিলিয়ে, যেখানে আল্লাহ শপথ করেছেন এই নিরাপদ নগরের। 'নিরাপদ' বিশেষণ থেকে সে অন্য সব নগরের ওপর মক্কার শ্রেষ্ঠত্ব আর সম্মান বের করে আনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why This City Is Sworn By",
+          "bn": "এই নগরের শপথ কেন"
+        },
+        "p": [
+          {
+            "en": "The commentators also say why this place is sworn by. As-Sa'di calls Makkah the best of lands absolutely, especially at the time the Messenger ﷺ dwelt in it. Ibn Kathir describes the verse as an oath from Allah by Makkah, the Mother of Towns, while the one who lives there is within it, to draw attention to the greatness of its standing at a time when its people are in a state of sanctity. Al-Qurtubi gives a reason addressed to the Prophet ﷺ: I swear by the sacred city in which you are, for your honour with Me and My love for you.",
+            "bn": "এই জায়গার শপথ কেন, তাফসীরকারেরা তাও বলেন। সা'দীর মতে মক্কা সব দিক থেকে শ্রেষ্ঠ ভূমি, বিশেষ করে যখন রাসূল ﷺ সেখানে বাস করতেন। ইবন কাসীর বলেন, এটি উম্মুল কুরা মক্কার নামে আল্লাহর শপথ, এমন অবস্থায় যখন এর বাসিন্দা এর ভেতরেই আছেন। উদ্দেশ্য এর মর্যাদার বিশালতার দিকে দৃষ্টি ফেরানো, যখন এর অধিবাসীরা পবিত্রতার অবস্থায়। কুরতুবী একটি কারণ বলেন নবী ﷺ-কে সম্বোধন করে: আমি শপথ করছি সেই সম্মানিত নগরের, যেখানে তুমি আছ, আমার কাছে তোমার মর্যাদার জন্য আর তোমার প্রতি আমার ভালোবাসার জন্য।"
+          },
+          {
+            "en": "So the oath gathers reasons that do not compete: the city's rank in itself, the sanctity Allah placed on it, and the presence of the Prophet ﷺ in it. Al-Muyassar, reading on into 90:2, sees there glad tidings for the Prophet ﷺ of the Conquest of Makkah at his hands. Ibn Kathir reports Ibn 'Abbas and many others on that verse: fighting in it was made lawful for him. Those meanings belong to the next verse and are noted here only as the oath's continuation.",
+            "bn": "তাই শপথটির পেছনে কয়েকটি কারণ একসঙ্গে জড়ো হয়, যারা একে অন্যের প্রতিদ্বন্দ্বী নয়। নগরের নিজস্ব মর্যাদা, আল্লাহর দেওয়া পবিত্রতা, আর সেখানে নবী ﷺ-এর উপস্থিতি। মুয়াসসার ৯০:২ আয়াতে এগিয়ে গিয়ে সেখানে নবী ﷺ-এর জন্য সুসংবাদ দেখে: তাঁর হাতেই মক্কা বিজয় হবে। ইবন কাসীর সে আয়াতে ইবন আব্বাস (রাঃ) ও আরও অনেকের কথা আনেন: সেখানে লড়াই তাঁর জন্য বৈধ করা হয়েছিল। এসব অর্থ পরের আয়াতের। এখানে শুধু শপথের ধারাবাহিকতা হিসেবে তা উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dearest of Allah's Land",
+          "bn": "আল্লাহর জমিনের প্রিয়তম অংশ"
+        },
+        "p": [
+          {
+            "en": "No fetched tafsir attaches a sound hadith or an occasion of revelation to this verse. Ma'arif al-Qur'an, after explaining the city, cites a narration from 'Abd Allah ibn 'Adiyy, the Prophet's ﷺ words addressed to Makkah, transmitted by at-Tirmidhi and Ibn Majah, which it takes via al-Mazhari. The narration is about the city and is not attached to this verse. Ma'arif places it at the migration to Madinah; the collections themselves describe him standing at al-Hazwarah, which Ibn Majah's translator notes is a place in Makkah.",
+            "bn": "এখানে পাওয়া কোনো তাফসীর এই আয়াতের সঙ্গে কোনো সহীহ হাদীস বা নাযিলের প্রেক্ষাপট যুক্ত করেনি। মাআরিফুল কুরআন নগরের ব্যাখ্যার পর আবদুল্লাহ ইবন আদী (রাঃ)-এর একটি বর্ণনা আনে, মক্কাকে উদ্দেশ করে নবী ﷺ-এর কথা। সে জানায়, তিরমিযী ও ইবন মাজাহ এটি বর্ণনা করেছেন, আর সে নিয়েছে মাযহারী থেকে। বর্ণনাটি নগর নিয়ে, এই আয়াতের সঙ্গে যুক্ত নয়। মাআরিফ একে মদীনায় হিজরতের সময়ের ঘটনা বলে। আর হাদীসগ্রন্থ দুটি বলে, তিনি দাঁড়িয়ে ছিলেন হাযওয়ারায়। ইবন মাজাহর অনুবাদক টীকায় জানান, এটি মক্কার একটি জায়গা।"
+          },
+          {
+            "en": "Ibn Majah, 3108, has it from 'Abd Allah ibn 'Adiyy ibn al-Hamra': \"I saw the Messenger of Allah ﷺ, when he was on his she-camel, standing in al-Hazwarah, saying: By Allah, you are the best land of Allah, and the dearest of the land of Allah to me. By Allah, had I not been expelled from you I would never have left.\" Ibn Majah gives no grading. At-Tirmidhi, 3925, relates it through the same chain from az-Zuhri, with the wording 'the most beloved of Allah's earth to Allah', and grades it hasan sahih gharib.",
+            "bn": "ইবন মাজাহ (৩১০৮) এটি এনেছেন আবদুল্লাহ ইবন আদী ইবনুল হামরা (রাঃ) থেকে: \"আমি রাসূলুল্লাহ ﷺ-কে দেখলাম, তিনি তাঁর উটনীর পিঠে হাযওয়ারায় দাঁড়িয়ে বলছেন: আল্লাহর কসম, তুমি আল্লাহর জমিনের সবচেয়ে উত্তম অংশ, আর আল্লাহর জমিনের মধ্যে আমার কাছে সবচেয়ে প্রিয়। আল্লাহর কসম, আমাকে তোমার থেকে বের করে দেওয়া না হলে আমি কখনো বের হতাম না।\" ইবন মাজাহ এর কোনো মান উল্লেখ করেননি। তিরমিযী (৩৯২৫) যুহরী থেকে একই সনদে এটি এনেছেন, সেখানে শব্দ: 'আল্লাহর জমিনের মধ্যে আল্লাহর কাছে সবচেয়ে প্রিয়'। তিনি একে বলেছেন হাসান সহীহ গারীব।"
+          },
+          {
+            "en": "A second narration serves the next verse more than this one. Al-Bukhari, 1834, records from Ibn 'Abbas that on the day Makkah was conquered the Prophet ﷺ said Allah had made the city a sanctuary on the day He created the heavens and the earth, that fighting in it had been permitted to him only for a portion of a day, and that it remains sacred by Allah's sanctity until the Day of Resurrection. That is the sanctity the oath presupposes: given by Allah, not won by anyone.",
+            "bn": "দ্বিতীয় একটি বর্ণনা এই আয়াতের চেয়ে পরের আয়াতের সঙ্গে বেশি সম্পর্কিত। বুখারী (১৮৩৪) ইবন আব্বাস (রাঃ) থেকে এনেছেন, মক্কা বিজয়ের দিন নবী ﷺ বলেছিলেন: আসমান-জমিন সৃষ্টির দিনই আল্লাহ এই নগরকে হারাম করেছেন। এখানে লড়াই তাঁর জন্য বৈধ হয়েছিল দিনের এক অংশের জন্য মাত্র। আর কিয়ামত পর্যন্ত এটি আল্লাহর দেওয়া পবিত্রতায় হারাম থাকবে। শপথের পেছনে এই পবিত্রতাই কাজ করছে। এটা আল্লাহর দান, কেউ লড়ে জিতে নেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reverence, Not a Slogan",
+          "bn": "শ্রদ্ধা, স্লোগান নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse swears by Makkah, and the next verse speaks of a lawfulness granted to the Prophet ﷺ in it. Neither is a licence for anyone today to claim that sanctity for a cause of his own, or to turn the city's status into a political argument. The narration in al-Bukhari itself says the city stays sacred by Allah's sanctity until the Day of Resurrection, and that what was permitted to him was a portion of one day. What the verse asks of the reader is reverence, not a slogan.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি মক্কার শপথ করে, আর পরের আয়াত সেখানে নবী ﷺ-কে দেওয়া এক বৈধতার কথা বলে। এর কোনোটিই আজ কাউকে এই পবিত্রতা নিজের কোনো উদ্দেশ্যের পক্ষে দাবি করার অনুমতি দেয় না। নগরের মর্যাদাকে রাজনৈতিক যুক্তি বানানোরও অনুমতি দেয় না। বুখারীর বর্ণনাই বলে, কিয়ামত পর্যন্ত নগরটি আল্লাহর দেওয়া পবিত্রতায় হারাম থাকবে। আর তাঁকে যা দেওয়া হয়েছিল, তা ছিল একটি দিনের এক অংশ মাত্র। আয়াতটি পাঠকের কাছে চায় শ্রদ্ধা, কোনো স্লোগান নয়।"
+          },
+          {
+            "en": "The opening also leaves the reader a habit of mind. Whether the la strengthens the oath, or rejects what the deniers of the resurrection assumed, or what the self-deceived man of 90:5 reckoned, the surah begins by bringing the listener to attention before it states, in 90:4, the truth about man. It will go on to the two ways of 90:10 and the two companies at its close, 90:18 and 90:19. Before reaching them, a reader can ask which of his own assumptions the opening no might be answering.",
+            "bn": "শুরুর আয়াতটি পাঠকের মনে একটি অভ্যাসও রেখে যায়। 'লা' শপথকে জোরালো করুক, পুনরুত্থান অস্বীকারকারীদের ধারণা খণ্ডন করুক, কিংবা ৯০:৫ আয়াতের আত্মপ্রতারিত মানুষটির হিসাব ভেঙে দিক, সূরাটি শুরু হয় শ্রোতাকে সজাগ করে। তারপর ৯০:৪ আয়াতে বলে মানুষের আসল অবস্থার কথা। সামনে আসবে ৯০:১০ আয়াতের দুই পথ, আর সূরার শেষে ৯০:১৮ ও ৯০:১৯ আয়াতের দুই দল। সেখানে পৌঁছানোর আগে পাঠক নিজেকে জিজ্ঞেস করতে পারেন, শুরুর এই 'না' তাঁর নিজের কোন ধারণার জবাব দিচ্ছে।"
+          }
+        ]
+      }
+    ]
+  },
   "90:4": {
     "sections": [
       {
