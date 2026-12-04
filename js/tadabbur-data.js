@@ -40825,6 +40825,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The verse sorts people by how they answer Allah's signs, not by name; read it as a question about your own answer, never as a verdict on someone else.",
     "lessonBn": "আয়াতটি মানুষকে ভাগ করে নাম দিয়ে নয়, আল্লাহর নিদর্শনের জবাব তারা কীভাবে দেয় তা দিয়ে। একে নিজের জবাব নিয়ে প্রশ্ন হিসেবে পড়ুন, অন্য কারও উপর রায় হিসেবে কখনো নয়।"
+  },
+  "91:6": {
+    "reflectionEn": "The surah has sworn by the sun, the moon, the day, the night and the sky. Now it lowers its gaze to the ground: by the earth and the One who spread it. Of everything named so far, this is the one we stand on, sleep on, plant in and are buried in, and the one we notice least. The word chosen for it means spreading out, stretching wide, laid open on every side. Someone did that, and it was not us. The next oath turns to the soul, and the surah's point arrives soon after. Before it speaks of what I make of myself, it asks me to look at the floor I was given. Did I lay any of it? Have I ever thanked the One who did?",
+    "reflectionBn": "সূরাটি শপথ করেছে সূর্যের, চাঁদের, দিনের, রাতের আর আকাশের। এবার দৃষ্টি নেমে আসে মাটিতে: শপথ যমীনের আর তাঁর, যিনি একে বিছিয়েছেন। এ পর্যন্ত যা কিছুর নাম এসেছে, তার মধ্যে এটাই সেই জিনিস, যার উপর আমরা দাঁড়াই, ঘুমাই, ফসল বুনি, একদিন যার ভেতরে আমাদের কবর হবে। অথচ এর দিকেই আমাদের নজর পড়ে সবচেয়ে কম। এখানে যে শব্দটি বেছে নেওয়া হয়েছে, তার মানে মেলে দেওয়া, চারদিকে ছড়িয়ে প্রশস্ত করা। কেউ একজন কাজটা করেছেন, আর তিনি আমরা নই। পরের শপথ যায় প্রাণের দিকে, তার একটু পরেই আসে সূরার মূল কথা। আমি নিজেকে কী বানাব, সে প্রসঙ্গে যাওয়ার আগে সূরাটি আমাকে বলে পায়ের নিচের মেঝেটা একবার দেখতে। এর কোনো অংশ কি আমি বিছিয়েছি? যিনি বিছিয়েছেন, তাঁর শুকরিয়া কি কখনো আদায় করেছি?",
+    "pointsEn": [
+      "When did I last notice the ground under my feet as something given to me, rather than something that is simply there?",
+      "What have I built, planted or earned on this earth that I quietly treat as entirely my own work?",
+      "The surah moves from the sky, to the earth, to the soul: when I look at creation, does my looking ever turn back on myself?",
+      "How do I treat an earth that was spread out for every creature, and not for me alone?",
+      "Is the room I have been given to live and move in being used for what the next verses ask of the soul?"
+    ],
+    "pointsBn": [
+      "পায়ের নিচের মাটিকে শেষ কবে আমি দান হিসেবে দেখেছি, এমনি এমনি পড়ে থাকা কিছু হিসেবে নয়?",
+      "এই যমীনের উপর যা কিছু গড়েছি, বুনেছি বা উপার্জন করেছি, তার কোনটাকে আমি মনে মনে পুরোপুরি নিজের কৃতিত্ব ধরে নিই?",
+      "সূরাটি আকাশ থেকে যমীনে, যমীন থেকে প্রাণে নেমে আসে। সৃষ্টির দিকে তাকিয়ে আমার দৃষ্টি কি কখনো নিজের দিকে ফেরে?",
+      "যে যমীন সব সৃষ্টির জন্য বিছানো হয়েছে, শুধু আমার একার জন্য নয়, তার সঙ্গে আমি কেমন আচরণ করি?",
+      "বাঁচার আর চলাফেরার যে জায়গা আমাকে দেওয়া হয়েছে, পরের আয়াতগুলো প্রাণের কাছে যা চায়, সে কাজে কি তা ব্যবহার করছি?"
+    ],
+    "lessonEn": "The ground you walk on was spread out for you by Allah; notice it, thank Him for it, and let that gratitude lead you to look after your own soul.",
+    "lessonBn": "যে মাটিতে আপনি হাঁটেন, আল্লাহ তা আপনার জন্য বিছিয়ে দিয়েছেন। একে খেয়াল করুন, এর জন্য তাঁর শুকরিয়া আদায় করুন, আর সেই কৃতজ্ঞতা আপনাকে নিজের প্রাণের যত্ন নিতে শেখাক।"
   }
 };
 

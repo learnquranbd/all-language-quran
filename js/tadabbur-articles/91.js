@@ -163,6 +163,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "91:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Ground Beneath the Oaths",
+          "bn": "শপথের নিচে মাটি"
+        },
+        "p": [
+          {
+            "en": "Wal-ardi wa ma tahaha: and by the earth and what spread it. Three Arabic words make the sixth oath of Surah ash-Shams. After four oaths by light and darkness, and a fifth in 91:5 by the sky and what built it, the eye comes down from above to the ground underfoot. At-Tabari opens his comment by saying that this verse is a counterpart of the verse before it, and they do read as a pair: the sky and its building, the earth and its spreading.",
+            "bn": "ওয়াল আরদি ওয়া মা তাহাহা: শপথ যমীনের আর যা তাকে বিছিয়েছে। আরবিতে মাত্র তিনটি শব্দ, আর এটিই সূরা আশ-শামসের ষষ্ঠ শপথ। আলো আর অন্ধকারের চারটি শপথের পর ৯১:৫ আয়াতে এসেছে পঞ্চম শপথ, আকাশ আর যা তাকে বানিয়েছে। এবার দৃষ্টি উপর থেকে নেমে আসে পায়ের নিচের মাটিতে। তাবারী তাঁর আলোচনা শুরুই করেন এই বলে যে, এ আয়াত আগেরটিরই জোড়া। পড়লেও তা-ই মনে হয়: একদিকে আকাশ ও তার নির্মাণ, অন্যদিকে যমীন ও তার বিস্তার।"
+          },
+          {
+            "en": "Al-Muyassar, which explains 91:1 to 91:10 in a single paragraph, gives this verse only a few words: and by the earth and its spreading. The next oath, in 91:7, turns to the soul and what proportioned it, and from there the surah reaches the statement it has been swearing towards, in 91:9 and 91:10: success for whoever purifies the soul, failure for whoever buries it. The earth stands one step before that turn inward, the last thing outside a person that the surah names before it names the person.",
+            "bn": "মুয়াসসার ৯১:১ থেকে ৯১:১০ পর্যন্ত পুরো অংশটা একটিমাত্র অনুচ্ছেদে ব্যাখ্যা করেছে। এ আয়াতের ভাগে সেখানে পড়েছে অল্প কয়েকটি শব্দ: শপথ যমীনের ও তার বিস্তারের। পরের শপথ, ৯১:৭ আয়াতে, প্রাণ আর যা তাকে সুবিন্যস্ত করেছে তার। সেখান থেকে সূরা পৌঁছে যায় সেই কথায়, যার জন্য এতগুলো শপথ: ৯১:৯ ও ৯১:১০ আয়াতে বলা হয়েছে, যে প্রাণকে পবিত্র করল সে সফল, যে তাকে চাপা দিল সে ব্যর্থ। ভেতরের দিকে সেই মোড় নেওয়ার ঠিক আগের ধাপে যমীনের অবস্থান। মানুষের কথা তোলার আগে মানুষের বাইরের যে শেষ জিনিসটির নাম সূরা নেয়, সেটি এই মাটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Its Spreader, or Its Spreading",
+          "bn": "বিছানেওয়ালা, নাকি বিছানো"
+        },
+        "p": [
+          {
+            "en": "The small word ma raises the same question here that it raises at 91:5 and 91:7, and the article on 91:7 sets that question out with the names the commentators give at 91:5. For this verse, as fetched, the picture is short. At-Tabari reads ma as man, who: the meaning of the words, he says, is and the earth and the One who spread it. Al-Qurtubi puts the verbal noun first, and its spreading, and then gives under it is said the other reading, and the One who spread it, referring back to what he has just set out.",
+            "bn": "ছোট্ট শব্দ মা এখানে সেই একই প্রশ্ন তোলে, যা তোলে ৯১:৫ ও ৯১:৭ আয়াতে। ৯১:৭-এর প্রবন্ধে প্রশ্নটি খুলে বলা হয়েছে, ৯১:৫ আয়াতে তাফসীরকারেরা যাঁদের নাম দেন তাঁদের নামসহ। এ আয়াতে, যা পাওয়া গেছে তার ভিত্তিতে, ছবিটা সংক্ষিপ্ত। তাবারী মা-কে পড়েন মান অর্থে, অর্থাৎ যিনি। তাঁর ভাষায় কথাটির মানে: শপথ যমীনের আর তাঁর, যিনি একে বিছিয়েছেন। কুরতুবী প্রথমে রাখেন ক্রিয়াবাচক বিশেষ্যের অর্থ: আর তার বিছানো। তারপর 'বলা হয়েছে' বলে আনেন অন্য পাঠটি: আর যিনি তাকে বিছিয়েছেন। এখানে তিনি ঠিক আগে যা বলেছেন, সেদিকেই ইশারা করেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes ma as a verbal-noun particle, giving by the earth and its expanse. It reports that Qatada and others held this reading and that al-Kashshaf, al-Baydawi and al-Qurtubi preferred it. It adds that some commentators take ma as man, who, referring it to Allah, so that among oaths by created things an oath by their Maker stands in between. Ibn Kathir, on 91:5, calls the two views interrelated. Here they are simply set side by side, and the verse is left to carry both.",
+            "bn": "মাআরিফুল কুরআন মা-কে ধরে ক্রিয়াবাচক বিশেষ্য গঠনের অব্যয় হিসেবে। তাতে অর্থ দাঁড়ায়: শপথ যমীনের ও তার বিস্তৃতির। বইটি জানায়, কাতাদা ও আরও কেউ কেউ এ ব্যাখ্যা দিয়েছেন, আর কাশশাফ, বায়যাবী ও কুরতুবী একে অগ্রাধিকার দিয়েছেন। সঙ্গে এ-ও বলে যে কিছু তাফসীরকার মা-কে 'যিনি' অর্থে নিয়ে আল্লাহর দিকে ফিরিয়েছেন। তাহলে সৃষ্টির নামে করা শপথগুলোর মাঝখানে স্রষ্টার নামেও শপথ এসে পড়ে। ইবন কাসীর ৯১:৫ আয়াতে দুই মতকে পরস্পর জড়িত বলেছেন। এখানে দুটিকে কেবল পাশাপাশি রাখা হলো, আয়াত দুটি অর্থই ধারণ করুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Interpreters Parted",
+          "bn": "তাহাহা নিয়ে মতভেদ"
+        },
+        "p": [
+          {
+            "en": "The verse's real dispute is over the verb itself. At-Tabari first gives his own gloss: tahaha means He spread it out, to the right and to the left and on every side. Then he says plainly that the people of interpretation differed over its meaning, and records three answers, each with its chain. The first is a report from Ibn 'Abbas, one that Ibn Kathir gives through al-'Awfi: and the earth and what He created in it. On this report the phrase points to what was made within the earth.",
+            "bn": "আয়াতের আসল মতভেদ ক্রিয়াপদটি নিয়েই। তাবারী প্রথমে নিজের ব্যাখ্যা দেন: তাহাহা মানে তিনি একে ডানে, বাঁয়ে, সবদিকে বিছিয়ে দিয়েছেন। তারপর সোজাসুজি জানান, ব্যাখ্যাকারেরা এর অর্থ নিয়ে ভিন্নমত পোষণ করেছেন। তিনটি জবাব তিনি এনেছেন, প্রতিটি সনদসহ। প্রথমটি ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা, ইবন কাসীর যা আনেন আওফীর সূত্রে: শপথ যমীনের আর তাতে তিনি যা সৃষ্টি করেছেন তার। এ বর্ণনা অনুযায়ী কথাটা ইশারা করে যমীনের ভেতরে যা বানানো হয়েছে, তার দিকে।"
+          },
+          {
+            "en": "The second answer is spreading. At-Tabari gives it from Mujahid, through Ibn Abi Najih, as dahaha, the verb that 79:30 uses of the earth: and after that He spread the earth. He gives it again from Ibn Zayd as basataha, He spread it out. The third answer is Ibn 'Abbas again, now through 'Ali, whom Ibn Kathir names in full as 'Ali ibn Abi Talha: qasamaha, He divided it. At-Tabari records all three here without ruling between them, beyond the gloss of spreading that he opened with.",
+            "bn": "দ্বিতীয় জবাব হলো বিছানো। তাবারী মুজাহিদ থেকে ইবন আবী নাজীহের সূত্রে এটি আনেন দাহাহা শব্দে। যমীনের প্রসঙ্গে ৭৯:৩০ আয়াতেও এই ক্রিয়াই এসেছে: অতঃপর তিনি যমীনকে বিস্তীর্ণ করেছেন। ইবন যায়দ থেকেও তিনি একই অর্থ আনেন বাসাতাহা শব্দে, অর্থাৎ তিনি একে মেলে দিয়েছেন। তৃতীয় জবাব আবার ইবন আব্বাস (রাঃ)-এর, এবার আলীর সূত্রে, যাঁর পুরো নাম ইবন কাসীর দেন আলী ইবন আবী তালহা: কাসামাহা, তিনি একে ভাগ করেছেন। শুরুতে বিছানোর যে ব্যাখ্যা তাবারী দিয়েছিলেন, তার বাইরে এখানে তিনটির মধ্যে তিনি কোনো ফয়সালা দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spread, Divided, or Created",
+          "bn": "বিস্তার, বণ্টন, না সৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the same three and fills in the names. Mujahid: dahaha. Ibn 'Abbas through al-'Awfi: what He created in it. Ibn 'Abbas through 'Ali ibn Abi Talha: qasamaha. Then a list for spreading: Mujahid, Qatada, ad-Dahhak, as-Suddi, ath-Thawri, Abu Salih and Ibn Zayd. Unlike at-Tabari in this passage, he weighs them. Spreading, he says, is the best known of the sayings, the view most commentators hold, and the sense known among the scholars of language; he quotes al-Jawhari: tahawtuhu is like dahawtuhu, that is, I spread it out.",
+            "bn": "ইবন কাসীরও এই তিনটি মত আনেন, আর নামগুলো পূর্ণ করে দেন। মুজাহিদ: দাহাহা। আওফীর সূত্রে ইবন আব্বাস (রাঃ): তাতে তিনি যা সৃষ্টি করেছেন। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ): কাসামাহা। এরপর বিছানোর পক্ষে নামের তালিকা: মুজাহিদ, কাতাদা, দাহহাক, সুদ্দী, সাওরী, আবূ সালিহ ও ইবন যায়দ। তাবারী এ জায়গায় যা করেননি, ইবন কাসীর তা করেন: মতগুলো ওজন করেন। তাঁর কথায়, বিছানোর অর্থটিই সবচেয়ে প্রসিদ্ধ, অধিকাংশ তাফসীরকার এ মতেই, আর ভাষাবিদদের কাছেও এটিই পরিচিত। প্রমাণ হিসেবে তিনি জাওহারীকে উদ্ধৃত করেন: তাহাওতুহু আর দাহাওতুহু একই রকম, অর্থাৎ আমি একে বিছিয়ে দিয়েছি।"
+          },
+          {
+            "en": "A note on the second Ibn 'Abbas report. A widely read English abridgement of Ibn Kathir renders it as He proportioned it. The Arabic in both Ibn Kathir and at-Tabari is qasamaha, from the word for dividing and sharing out: He divided it, He apportioned it. Proportioning belongs to the very next verse, wa nafsin wa ma sawwaha, where the verb is sawwa. Keeping the two apart matters, because the surah itself keeps them apart: it gives the earth its own verb and the soul another.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর দ্বিতীয় বর্ণনা নিয়ে একটু সতর্কতা দরকার। ইবন কাসীরের বহুল পঠিত এক ইংরেজি সংক্ষেপে এর অনুবাদ করা হয়েছে: তিনি একে সুবিন্যস্ত করেছেন। অথচ ইবন কাসীর ও তাবারী, দুজনের আরবি পাঠেই শব্দটি কাসামাহা, যার মূলে আছে ভাগ করা ও বণ্টন করা। মানে দাঁড়ায়: তিনি একে ভাগ করেছেন, অংশে অংশে বণ্টন করেছেন। সুবিন্যস্ত করার কথা আসে ঠিক পরের আয়াতে, ওয়া নাফসিন ওয়া মা সাওওয়াহা, যেখানে ক্রিয়াটি হলো সাওওয়া। দুটিকে আলাদা রাখা জরুরি, কারণ সূরা নিজেই এদের আলাদা রেখেছে। যমীনের জন্য এক ক্রিয়া, প্রাণের জন্য আরেক।"
+          },
+          {
+            "en": "Al-Qurtubi widens the field. He says the general body of commentators read tahaha as He spread it, like dahaha, and that al-Hasan, Mujahid and others said tahaha and dahaha are the same, spread out on every side. He too gives qasamaha from Ibn 'Abbas. Then, under it is said, he adds created it, with a line of poetry as witness: wa ma tadri Jadhimatu man tahaha, Jadhima does not know who made it. And he reports a possibility raised by al-Mawardi: that the word points to what comes out of the earth, plants, springs and treasures, since these are life for what was created upon it.",
+            "bn": "কুরতুবী আলোচনার পরিসর আরও বাড়ান। তিনি বলেন, তাফসীরকারদের প্রায় সবাই তাহাহা পড়েছেন 'বিছিয়েছেন' অর্থে, দাহাহার মতোই। হাসান, মুজাহিদ ও অন্যরা বলেছেন, তাহাহা আর দাহাহা একই কথা: চারদিক থেকে মেলে দেওয়া। ইবন আব্বাস (রাঃ) থেকে কাসামাহার অর্থও তিনি আনেন। তারপর 'বলা হয়েছে' বলে যোগ করেন আরেকটি অর্থ, সৃষ্টি করেছেন। সাক্ষী হিসেবে আনেন কবিতার একটি চরণ: ওয়া মা তাদরী জাযীমাতু মান তাহাহা, জাযীমা জানে না কে একে বানিয়েছেন। মাওয়ারদীর একটি সম্ভাবনার কথাও তিনি উল্লেখ করেন: শব্দটি হয়তো ইঙ্গিত করে যমীন থেকে যা বেরিয়ে আসে তার দিকে, গাছপালা, ঝরনা আর গুপ্তধন। কারণ এগুলোই যমীনের উপর সৃষ্ট সবকিছুর জীবন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb of Going Far",
+          "bn": "দূরে চলে যাওয়ার ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also records how the word lives in ordinary Arabic, and the uses he collects share a sense of stretching out and going far. At-tahw is spreading, and the verb has more than a single form. From Abu 'Amr he gives tahaytu, I lay down on my side, and taha ar-rajul, the man went off into the land, as in the saying: I do not know where he has wandered off to. And it is said taha bihi qalbuhu, his heart carried him away, when a man's heart takes him off into everything.",
+            "bn": "সাধারণ আরবিতে শব্দটি কীভাবে চলে, কুরতুবী তা-ও লিখে রাখেন। তাঁর জড়ো করা ব্যবহারগুলোতে একটা মিল আছে: ছড়িয়ে পড়া, দূরে চলে যাওয়া। আত-তাহউ মানে বিছানো, আর ক্রিয়াটির রূপও একাধিক। আবূ আমর থেকে তিনি আনেন তাহাইতু, আমি কাত হয়ে শুয়ে পড়লাম। আরও আনেন তাহার রাজুল, লোকটি দেশান্তরে চলে গেল। যেমন লোকে বলে: জানি না সে কোথায় হারিয়ে গেল! আবার বলা হয় তাহা বিহী কালবুহু, তার মন তাকে টেনে নিয়ে গেল। মন যখন মানুষকে সবকিছুর পেছনে ছুটিয়ে বেড়ায়, তখন এ কথা বলা হয়।"
+          },
+          {
+            "en": "He quotes the poet 'Alqama for that last sense: a heart eager for beauty carried you off, shortly after youth, at the time when grey hair had come. And he notes an Arab oath, la wal-qamari t-tahi, no, by the tahi moon, meaning the moon that is high, overlooking and shining. These are witnesses to a word, not comment on the verse, and they settle nothing about its meaning. They do show the range the word carries for an Arab ear: something stretched out, raised, extended, reaching wide.",
+            "bn": "শেষ অর্থটির সাক্ষী হিসেবে তিনি কবি আলকামার চরণ আনেন: সুন্দরের পেছনে ছুটে চলা এক মন তোমাকে টেনে নিয়ে গেছে, যৌবন সবে পেরিয়েছে, চুলে পাক ধরার সময় এসে গেছে। সঙ্গে উল্লেখ করেন আরবদের একটি শপথ: লা ওয়াল কামারিত তাহী, না, তাহী চাঁদের কসম। অর্থাৎ উঁচুতে থাকা, সবকিছুর উপর আলো ফেলা উজ্জ্বল চাঁদ। এগুলো একটা শব্দের সাক্ষী, আয়াতের ব্যাখ্যা নয়। আয়াতের অর্থ এগুলো দিয়ে নির্ধারিত হয় না। তবে আরবের কানে শব্দটা কতদূর পৌঁছায়, তার আন্দাজ এতে মেলে: টেনে মেলে দেওয়া, উঁচু করা, বহুদূর ছড়িয়ে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground Made Ready to Use",
+          "bn": "ব্যবহারের জন্য তৈরি মাটি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di keeps to the plain meaning and adds its purpose. Tahaha, he says, means He stretched it out and made it wide, so that creatures were then able to benefit from it in every way of benefiting. Al-Baghawi gives the bare verb, basataha, He spread it out, and al-Muyassar the noun, its spreading. None of the commentators fetched for this verse uses it to discuss the overall shape of the earth. Their interest is the earth as a place laid open and made usable for those who live on it.",
+            "bn": "সা'দী সরল অর্থেই থাকেন, তবে সঙ্গে এর উদ্দেশ্যটাও বলে দেন। তাঁর মতে তাহাহা মানে তিনি একে টেনে লম্বা করেছেন, প্রশস্ত করেছেন। ফলে সৃষ্টিকুল সব রকম উপায়ে এ থেকে উপকার নিতে পেরেছে। বাগাভী দেন শুধু ক্রিয়াটি, বাসাতাহা, তিনি একে বিছিয়েছেন। মুয়াসসার দেয় বিশেষ্যটি: তার বিস্তার। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এখানে পৃথিবীর সামগ্রিক আকৃতি নিয়ে আলোচনা করেনি। তাঁদের মনোযোগ যমীনের সেই দিকে, যেখানে তা খুলে মেলে রাখা এক জায়গা, এর বাসিন্দাদের কাজে লাগার উপযোগী করে তৈরি।"
+          },
+          {
+            "en": "Ibn Kathir links the verse to a passage he quotes on the sky just before it, 51:47 and 51:48: and the heaven We constructed with strength, and indeed We are its expander; and the earth We have spread out, and excellent is the preparer. Mujahid's gloss, dahaha, is the very verb of 79:30: and after that He spread the earth. Three passages and three verbs give a single picture, of ground laid out and made ready, and made ready not by those who live on it.",
+            "bn": "ইবন কাসীর আয়াতটিকে জুড়ে দেন ঠিক আগে আকাশ প্রসঙ্গে উদ্ধৃত ৫১:৪৭ ও ৫১:৪৮ আয়াতের সঙ্গে: আকাশ আমি বানিয়েছি নিজ শক্তিতে, আর আমিই তার প্রসারণকারী; আর যমীন, তাকে আমিই বিছিয়েছি, কত সুন্দর প্রস্তুতকারী আমি! মুজাহিদের ব্যাখ্যা দাহাহা হুবহু ৭৯:৩০ আয়াতের ক্রিয়া: অতঃপর তিনি যমীনকে বিস্তীর্ণ করেছেন। তিনটি জায়গা, তিনটি ক্রিয়া, অথচ ছবি একটিই। মাটি মেলে দেওয়া হয়েছে, বসবাসের উপযোগী করা হয়েছে। আর সে কাজ এর বাসিন্দারা করেনি।"
+          },
+          {
+            "en": "As-Sa'di's phrase is wide: every way of benefiting. Walking, building, sowing, drawing water, travelling and burying the dead all depend on ground stretched out enough to hold them. Al-Mawardi's possibility, which al-Qurtubi reports, looks at the same gift from below, to the plants, springs and treasures that come out of the earth as life for what lives upon it. Read with these, the oath is about more than extent. It points to provision laid out before anyone thought to ask for it.",
+            "bn": "সা'দীর কথাটা অনেক বড় পরিসরের: সব রকম উপায়ে উপকার নেওয়া। হাঁটা, ঘর তোলা, বীজ বোনা, পানি তোলা, সফর করা, মৃতকে কবর দেওয়া, সবকিছুর জন্যই চাই এমন মাটি, যা এগুলো ধরে রাখার মতো করে মেলে দেওয়া। কুরতুবী মাওয়ারদীর যে সম্ভাবনার কথা জানান, তা একই দানকে দেখে নিচের দিক থেকে: যমীন থেকে বেরিয়ে আসা গাছপালা, ঝরনা আর গুপ্তধন, যা এর উপরের বাসিন্দাদের জীবন। এসবের আলোয় পড়লে শপথটা কেবল বিস্তারের কথা থাকে না। তা দেখিয়ে দেয় সেই রিযিক, যা কেউ চাওয়ার কথা ভাবার আগেই বিছিয়ে রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sky, Ground, Then Soul",
+          "bn": "আকাশ, মাটি, তারপর প্রাণ"
+        },
+        "p": [
+          {
+            "en": "The order of the oaths repays attention. The surah moves from the lights of the sky, to the sky itself and what built it, to the earth and what spread it, and then in 91:7 to a soul and what proportioned it. The sequence comes down from far overhead to the ground underfoot, and then goes inward. Whichever reading of ma a reader follows, each of these oaths holds up something made, and all of them lead to the statement the surah swears to in 91:9 and 91:10.",
+            "bn": "শপথগুলোর ক্রম খেয়াল করার মতো। সূরা শুরু করে আকাশের আলো দিয়ে। তারপর আকাশ নিজে ও যা তাকে বানিয়েছে, তারপর যমীন ও যা তাকে বিছিয়েছে। এরপর ৯১:৭ আয়াতে প্রাণ ও যা তাকে সুবিন্যস্ত করেছে। ক্রমটা মাথার অনেক উপর থেকে নেমে আসে পায়ের নিচের মাটিতে, তারপর ঢুকে যায় ভেতরে। মা শব্দের যে পাঠই কেউ গ্রহণ করুন, প্রতিটি শপথ সামনে তুলে ধরে কোনো না কোনো বানানো জিনিস। আর সবগুলোই গিয়ে মেলে ৯১:৯ ও ৯১:১০ আয়াতের সেই কথায়, যার জন্য শপথ করা হয়েছে।"
+          },
+          {
+            "en": "That statement, and the people of Thamud whose story begins at 91:11, belong to other verses and are taken up there. For this verse it is enough to see where it stands: a step before the turn inward. The ground is spread before the soul is named. As for hadith, none of the tafsirs fetched for this verse attaches a narration to it, so this article quotes none. The verse is carried here by its words, the commentators' readings of them, and the verses the commentators set beside it.",
+            "bn": "সেই কথা আর ৯১:১১ থেকে শুরু হওয়া সামূদ জাতির কাহিনি অন্য আয়াতের বিষয়, সেখানেই এদের আলোচনা। এ আয়াতের বেলায় এটুকু দেখাই যথেষ্ট যে এর জায়গা কোথায়: ভেতরে মোড় নেওয়ার ঠিক এক ধাপ আগে। প্রাণের নাম আসার আগেই মাটি বিছানো হয়ে গেছে। হাদীসের কথা বললে, এ আয়াতের জন্য দেখা কোনো তাফসীরই এর সঙ্গে কোনো বর্ণনা যুক্ত করেনি। তাই এ প্রবন্ধেও কোনো হাদীস উদ্ধৃত হয়নি। এখানে আয়াতটিকে বহন করছে তার নিজের শব্দ, সেগুলোর তাফসীরকারদের পাঠ, আর তাঁরা যে আয়াতগুলো এর পাশে রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Standing on a Gift",
+          "bn": "দানের উপর দাঁড়িয়ে"
+        },
+        "p": [
+          {
+            "en": "The earth is the sign in this list that people almost never look at. The sun is watched as it rises and the new moon is searched for at the start of the month, but the ground is simply walked on. The oath asks for a second look. Every reading the commentators give returns to something done for us: spread out on every side, divided, filled with what was created in it, made wide so that creatures could benefit from it in every way. None of it was our doing.",
+            "bn": "এই তালিকায় যমীনই সেই নিদর্শন, যার দিকে মানুষ প্রায় কখনো তাকায় না। সূর্য ওঠার সময় আমরা তাকিয়ে দেখি, মাসের শুরুতে নতুন চাঁদ খুঁজি, অথচ মাটির উপর দিয়ে কেবল হেঁটে যাই। শপথটি বলে, আরেকবার তাকান। তাফসীরকারদের প্রতিটি পাঠ শেষ পর্যন্ত এমন কিছুর কথা বলে, যা আমাদের জন্য করা হয়েছে। চারদিকে মেলে দেওয়া, ভাগ করে দেওয়া, ভেতরে নানা সৃষ্টি রেখে দেওয়া, এমন প্রশস্ত করা যাতে সৃষ্টিকুল সব রকমে এর উপকার নিতে পারে। এর কোনোটাই আমাদের হাতের কাজ নয়।"
+          },
+          {
+            "en": "The surah does not stop at gratitude for the ground. It moves straight on to the soul, and the order invites a connection: the One who laid out the earth is the One who shaped the soul that walks on it. A practical answer can be small. Notice the floor beneath you as given. Use the room you were given without spoiling it for the other creatures it was spread for. Then let that noticing turn inward, to the soul the next verse names, and to what you are making of it.",
+            "bn": "মাটির জন্য শুকরিয়াতেই সূরা থেমে যায় না, সোজা চলে যায় প্রাণের কথায়। এই ক্রম একটা যোগসূত্রের দিকে ডাকে: যিনি যমীন বিছিয়েছেন, তিনিই গড়েছেন সেই প্রাণ, যা এর উপর হেঁটে বেড়ায়। এর বাস্তব জবাব ছোট হতে পারে। পায়ের নিচের মাটিকে দান হিসেবে খেয়াল করুন। যে জায়গা আপনাকে দেওয়া হয়েছে, তা ব্যবহার করুন এমনভাবে, যাতে অন্য যে সৃষ্টিদের জন্যও তা বিছানো হয়েছে, তাদের ক্ষতি না হয়। তারপর এই খেয়াল করাটাকে ভেতরের দিকে ফেরান, পরের আয়াত যে প্রাণের নাম নেয় তার দিকে, আর আপনি তাকে কী বানাচ্ছেন তার দিকে।"
+          }
+        ]
+      }
+    ]
+  },
   "91:7": {
     "sections": [
       {
