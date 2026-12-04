@@ -39091,6 +39091,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Paradise keeps its gifts whole for its people; guard your own gaze and chastity now as a trust, and judge no one by this verse.",
     "lessonBn": "জান্নাত তার মানুষদের জন্য নিজের নিয়ামত অক্ষত রাখে। আপনিও এখন নিজের দৃষ্টি ও লজ্জাস্থান আমানত হিসেবে হেফাজত করুন, আর এ আয়াত দিয়ে কাউকে বিচার করবেন না।"
+  },
+  "56:31": {
+    "reflectionEn": "Two words: and water poured out. Picture the land where these verses were first heard: hot ground, few rivers, water reached only by lowering a bucket on a rope. Into that thirst comes the promise of water that runs where no channel was dug for it, night and day, never cut off, set beside a shade that stretches on. The explanations differ only in what they stress: the pouring, the flowing, the plenty. Later in this same surah, the water I drink today is held up as a question: who sent it down from the clouds? A promise of water that never stops is also a call to notice the water that has not stopped yet. Do I drink it as a gift?",
+    "reflectionBn": "মাত্র দুটি শব্দ: আর ঢেলে দেওয়া পানি। যে দেশে প্রথম এ আয়াত শোনা গিয়েছিল, সেটার কথা ভাবুন। তপ্ত মাটি, নদী হাতে গোনা, পানি মেলে কেবল দড়িতে বালতি নামিয়ে। সেই তৃষ্ণার মাঝে এল এমন পানির প্রতিশ্রুতি, যা বয়ে চলে কোনো খোঁড়া নালা ছাড়াই, দিনরাত, কখনো থামে না। পাশে তার দীর্ঘ ছায়া। ব্যাখ্যাগুলোর তফাত শুধু জোরের জায়গায়: কেউ বলেন ঢালার কথা, কেউ বয়ে চলার, কেউ প্রাচুর্যের। এই সূরারই পরের দিকে আজকের খাওয়ার পানিকে প্রশ্ন হিসেবে সামনে রাখা হয়েছে: মেঘ থেকে কে তা নামিয়েছে? যে পানি কখনো থামবে না, তার প্রতিশ্রুতি আসলে ডাক দেয় সেই পানির দিকে তাকাতে, যা এখনো থামেনি। আমি কি তা দান হিসেবে পান করি?",
+    "pointsEn": [
+      "When did I last drink a glass of water and stop to think who sent it down and kept it sweet?",
+      "What in my life do I treat as if it could never be cut off, and how would I give thanks for it if I knew it might be?",
+      "Does the promise of the Garden move me to deeds this week, or only to pleasant imagining?",
+      "Who near me still draws water the hard way, and what share of my ease could reach them?",
+      "When I picture the reward, am I content with the Qur'an's own words, without adding details it does not give?"
+    ],
+    "pointsBn": [
+      "শেষ কবে এক গ্লাস পানি খেতে গিয়ে থেমে ভেবেছি, কে তা নামালেন আর কে তা মিঠা রাখলেন?",
+      "জীবনের কোন জিনিসকে আমি এমন ধরে নিয়েছি যেন তা কখনো বন্ধ হবে না? বন্ধ হতে পারে জানলে তার জন্য কীভাবে শোকর আদায় করতাম?",
+      "জান্নাতের প্রতিশ্রুতি কি এ সপ্তাহে আমাকে আমলের দিকে টানছে, নাকি শুধু মধুর কল্পনায় আটকে রাখছে?",
+      "আমার আশেপাশে কে এখনো কষ্ট করে পানি জোগাড় করে? আমার স্বস্তির কতটুকু তার কাছে পৌঁছাতে পারে?",
+      "প্রতিদানের ছবি আঁকতে গিয়ে আমি কি কুরআনের নিজের কথাতেই সন্তুষ্ট থাকি, নাকি এমন খুঁটিনাটি জুড়ে দিই যা কুরআন বলেনি?"
+    ],
+    "lessonEn": "Paradise is promised with water that flows unbidden and never fails; let that promise make you grateful for the water you drink today and eager for the deeds that lead there.",
+    "lessonBn": "জান্নাতে এমন পানির প্রতিশ্রুতি, যা আপনা থেকেই বয়ে চলে আর কখনো ফুরায় না। এ প্রতিশ্রুতি যেন আজকের খাওয়ার পানির জন্য আপনাকে কৃতজ্ঞ করে, আর সেখানে পৌঁছে দেওয়া আমলের প্রতি আগ্রহী করে।"
   }
 };
 

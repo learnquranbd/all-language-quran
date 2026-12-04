@@ -1343,6 +1343,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "Water After the Shade",
+          "bn": "ছায়ার পরে পানি"
+        },
+        "p": [
+          {
+            "en": "Wa-ma'in maskub: and water poured out. Two Arabic words, and the fourth gift in the answer to the question of 56:27, what are the companions of the right? The answer began at 56:28 with thornless lote trees, went on at 56:29 to the talh laden from root to crown, and at 56:30 to shade extended. After the water come abundant fruit, neither cut off nor withheld, at 56:32 and 56:33, and raised furnishings at 56:34. The question and the second tree have their own articles; the shade, the fruit and the couches are left for their own verses.",
+            "bn": "ওয়া মা'ইন মাসকূব: আর ঢেলে দেওয়া পানি। আরবিতে দুটি শব্দ। ৫৬:২৭ আয়াতে প্রশ্ন ছিল, ডান দিকের দল, কেমন তারা? তার উত্তরে এটি চতুর্থ দান। উত্তর শুরু হয়েছিল ৫৬:২৮ আয়াতে কাঁটাহীন কুলগাছ দিয়ে। ৫৬:২৯ আয়াতে এল গোড়া থেকে মাথা পর্যন্ত ফলে ভরা তালহ, ৫৬:৩০ আয়াতে বিস্তৃত ছায়া। পানির পরে আসবে প্রচুর ফল, যা ফুরায় না আর আটকেও রাখা হয় না (৫৬:৩২ ও ৫৬:৩৩), তারপর উঁচু বিছানা (৫৬:৩৪)। প্রশ্নটি আর দ্বিতীয় গাছটি নিয়ে আলাদা প্রবন্ধ আছে। ছায়া, ফল আর বিছানার কথা থাকল তাদের নিজ নিজ আয়াতের জন্য।"
+          },
+          {
+            "en": "Both words are indefinite, and the second has the same passive shape as mamdud in the verse before it: shade extended, water poured out. The verse names no source, no channel and no one who pours. It gives the thing and the state it is in, and stops. The site's English renders it 'and water poured out'. Its Bengali translation reads it as water flowing without pause, and that rendering already carries one of the explanations set out below, as the next sections show.",
+            "bn": "দুটি শব্দই অনির্দিষ্ট। দ্বিতীয়টির গড়ন আগের আয়াতের মামদূদ শব্দের মতোই কর্মবাচ্য: বিস্তৃত ছায়া, ঢেলে দেওয়া পানি। পানির উৎস কোথায়, কোন নালা দিয়ে বয়, কে ঢালে, আয়াত তার কিছুই বলে না। শুধু জিনিসটি আর তার অবস্থা জানিয়ে থেমে যায়। এই সাইটের ইংরেজি অনুবাদে আছে 'and water poured out', অর্থাৎ ঢেলে দেওয়া পানি। বাংলা অনুবাদ একে পড়েছে অবিরাম প্রবহমান পানি হিসেবে। নিচে যে ব্যাখ্যাগুলো আসছে, তার একটি এই অনুবাদে আগেই ঢুকে আছে। পরের অংশগুলোতে তা স্পষ্ট হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pouring at the Root",
+          "bn": "শব্দের মূলে ঢালা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi goes to the root. The origin of as-sakb, he writes, is as-sabb, pouring. One says sakabahu sakban, he poured it, and as-sukub is its pouring out; the forms without an object are sakaba sukuban and insakaba insikaban, it poured, it spilled. So the water here is, in his words, ma' masbub, water that has been poured. At-Tabari reaches the same word by a shorter road: Allah is saying that in the garden there is also water maskub, meaning masbub sa'il, poured and running.",
+            "bn": "কুরতুবী যান শব্দের মূলে। তিনি লেখেন, আস-সাকবের মূল অর্থ আস-সাব্ব, অর্থাৎ ঢালা। বলা হয় সাকাবাহু সাকবান, সে তা ঢালল। আস-সুকূব মানে তার ঢলে পড়া। কর্ম ছাড়া রূপগুলো হলো সাকাবা সুকূবান আর ইনসাকাবা ইনসিকাবান, অর্থাৎ ঢলে পড়ল, উপচে গেল। তাই তাঁর ভাষায় এখানকার পানি মা' মাসবূব, ঢেলে দেওয়া পানি। তাবারী একই জায়গায় পৌঁছান আরও ছোট পথে। তিনি বলেন, আল্লাহ জানাচ্ছেন জান্নাতে আরও আছে মাসকূব পানি, অর্থাৎ মাসবূব সাইল: ঢেলে দেওয়া আর বয়ে চলা।"
+          },
+          {
+            "en": "Notice what the two glosses add to the bare root. Pouring alone could describe one jug tipped once and then set down. Neither commentator leaves it there. At-Tabari joins sa'il, running, to masbub; al-Qurtubi opens his comment with jarin la yanqati', flowing and never cut off, before he turns to the root at all. For both of them the poured water of this verse does not stop once it has been poured. It keeps moving, and that is the thread the other commentators take up, each in his own words.",
+            "bn": "মূল শব্দের সঙ্গে দুই ব্যাখ্যা কী যোগ করল, সেটা খেয়াল করার মতো। শুধু ঢালা বললে এমনও হতে পারে যে একটা কলস একবার কাত করে আবার নামিয়ে রাখা হলো। দুজনের কেউই সেখানে থামেননি। তাবারী মাসবূবের সঙ্গে জুড়ে দেন সাইল, বয়ে চলা। কুরতুবী শব্দমূলের আলোচনায় যাওয়ার আগেই শুরু করেন জারিন লা ইয়ানকাতি' দিয়ে: বয়ে চলে, কখনো বন্ধ হয় না। দুজনের কাছেই এ আয়াতের পানি একবার ঢেলে থেমে যায় না, চলতেই থাকে। অন্য তাফসীরকারেরাও নিজ নিজ ভাষায় এই সুতোটাই ধরেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Running Where No Trench Was Dug",
+          "bn": "খোঁড়া খাদ ছাড়াই বয়ে চলা"
+        },
+        "p": [
+          {
+            "en": "The most quoted early explanation is very short. At-Tabari gives it with his chain: Ibn Humayd told us, from Mihran, from Sufyan, that on wa-ma'in maskub he said yajri fi ghayri ukhdud, it runs without a channel. At-Tabari's chain names him only as Sufyan; Ibn Kathir's Arabic quotes the same words and names the speaker ath-Thawri. At-Tabari's own gloss closes with the same phrase, and al-Baghawi and al-Qurtubi both repeat it. On this picture the four agree, and none of them argues for it.",
+            "bn": "প্রাথমিক যুগের যে ব্যাখ্যা সবচেয়ে বেশি উদ্ধৃত হয়, সেটা খুবই ছোট। তাবারী তা দেন সনদসহ: ইবন হুমাইদ আমাদের বলেছেন মিহরান থেকে, তিনি সুফিয়ান থেকে। সুফিয়ান ওয়া মা'ইন মাসকূব সম্পর্কে বলেছেন, ইয়াজরী ফী গাইরি উখদূদ, খাদ ছাড়াই বয়ে চলে। তাবারীর সনদে নামটা শুধু সুফিয়ান। ইবন কাসীরের আরবি তাফসীর একই কথা উদ্ধৃত করে বক্তার নাম বলে সাওরী। তাবারীর নিজের ব্যাখ্যাও শেষ হয় এই কথায়, আর বাগাভী ও কুরতুবী দুজনেই কথাটা আবার বলেন। এই ছবিতে চারজন একমত, যদিও কেউ এর পক্ষে আলাদা যুক্তি দেননি।"
+          },
+          {
+            "en": "The word ukhdud is the one that gives the companions of the trench their name at 85:4: a cut dug into the ground. Water on earth needs such a bed. A river has banks, a canal is dug, a stream follows the fold of the land. The explanation says the water of the garden depends on none of that. It runs over open ground and keeps its course with nothing cut to hold it. Ma'arif al-Qur'an says the same thing in English: the water will be flowing constantly on the surface of the ground.",
+            "bn": "উখদূদ সেই শব্দ, যা থেকে ৮৫:৪ আয়াতে আসহাবুল উখদূদ, খাদের লোকেরা, নাম পেয়েছে। মাটিতে খুঁড়ে তৈরি করা গর্ত বা খাদ। দুনিয়ার পানির এমন একটা খাত লাগে। নদীর থাকে দুই পাড়, খাল খুঁড়তে হয়, ঝরনা চলে জমির ভাঁজ ধরে। এ ব্যাখ্যা বলছে, জান্নাতের পানির এসবের কোনোটাই লাগে না। খোলা জমির উপর দিয়েই সে বয়, ধরে রাখার জন্য কিছু কাটা না থাকলেও পথ হারায় না। মাআরিফুল কুরআন ইংরেজিতে একই কথা বলে: পানি সারাক্ষণ বয়ে চলবে মাটির উপরিভাগ দিয়ে।"
+          },
+          {
+            "en": "None of the commentators read here explains how water keeps a course without banks, and this article will not supply an explanation they do not give. The verse names a gift; the glosses describe its manner; its nature belongs to the unseen. What a reader can take is the contrast they draw. On earth, even plentiful water is held by what has been dug for it, by people who laboured to dig it. In the garden, by their account, no one digs and nothing holds it, and still it runs.",
+            "bn": "পাড় ছাড়া পানি কীভাবে পথ ধরে রাখে, এখানে পড়া তাফসীরগুলোর কেউ তা ব্যাখ্যা করেননি। তাঁরা যা বলেননি, এ প্রবন্ধও তা বানিয়ে বলবে না। আয়াত একটি দানের নাম বলে, ব্যাখ্যাগুলো তার ধরন জানায়, আর তার আসল রূপ গায়েবের বিষয়। পাঠকের হাতে যা থাকে, তা হলো তাঁদের দেখানো বৈপরীত্য। দুনিয়ায় প্রচুর পানিও আটকে থাকে খুঁড়ে রাখা খাতে, আর সেই খাত খুঁড়তে মানুষকে খাটতে হয়েছে। তাঁদের বর্ণনায় জান্নাতে কেউ খোঁড়ে না, কিছু ধরেও রাখে না, তবু পানি বয়ে চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Night and Day, Never Cut Off",
+          "bn": "দিনরাত, কখনো বন্ধ নয়"
+        },
+        "p": [
+          {
+            "en": "A second thread runs through almost every gloss: the water does not stop. Al-Muyassar, which explains the whole answer from 56:27 to 56:34 in a single sentence, renders this item ma' jarin la yanqati', running water that is not cut off. Al-Baghawi writes masbub yajri da'iman, poured, running always, and ends with la yanqati'. Al-Qurtubi gives the fullest form: poured water that runs night and day, without a channel, not cut off from them. His last word, 'from them', turns the description towards the people of the right themselves.",
+            "bn": "প্রায় প্রতিটি ব্যাখ্যায় আরেকটি সুতো আছে: পানি থামে না। মুয়াসসার ৫৬:২৭ থেকে ৫৬:৩৪ পর্যন্ত গোটা উত্তরটা এক বাক্যে ব্যাখ্যা করে। সেখানে এই দানটির রূপ মা' জারিন লা ইয়ানকাতি', বয়ে চলা পানি, যা বন্ধ হয় না। বাগাভী লেখেন মাসবূব ইয়াজরী দাইমান, ঢেলে দেওয়া, সবসময় বয়ে চলে, আর শেষ করেন লা ইয়ানকাতি' দিয়ে। সবচেয়ে পূর্ণ রূপটি কুরতুবীর: ঢেলে দেওয়া পানি, যা রাতদিন বয়, খাদ ছাড়াই, তাদের থেকে কখনো বিচ্ছিন্ন হয় না। শেষ কথাটি, 'তাদের থেকে', বর্ণনাটিকে ফিরিয়ে দেয় ডান দিকের মানুষদের দিকেই।"
+          },
+          {
+            "en": "Al-Muyassar's sentence shows the same mark on the gifts around the water. The shade before it is da'im la yazul, lasting and never fading. The fruit after it neither runs out nor is cut off from them, and nothing withholds it. In that summary the water is one of several gifts that share a single quality: none of them comes to an end. The Qur'an itself says la maqtu'atin wa-la mamnu'a of the fruit at 56:33; al-Muyassar and the other glosses on this verse carry that 'never cut off' over to the water.",
+            "bn": "মুয়াসসারের বাক্যে পানির আশপাশের দানগুলোতেও একই ছাপ। আগের ছায়া দাইম লা ইয়াযূল, স্থায়ী, কখনো সরে না। পরের ফল ফুরায় না, তাদের থেকে বিচ্ছিন্নও হয় না, আর কিছুই তা আটকে রাখে না। ওই সারসংক্ষেপে পানি এমন কয়েকটি দানের একটি, যাদের গুণ এক: কোনোটারই শেষ নেই। ফলের ব্যাপারে কুরআন নিজেই ৫৬:৩৩ আয়াতে বলেছে লা মাকতূআতিন ওয়ালা মামনূআ। মুয়াসসার আর এ আয়াতের অন্য ব্যাখ্যাগুলো সেই 'কখনো বন্ধ নয়' কথাটি পানির বেলাতেও টেনে এনেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plenty in as-Sa'di's Reading",
+          "bn": "সা'দীর পাঠে প্রাচুর্য"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di puts the weight elsewhere. His whole comment is a single line: maskub means plentiful, made of springs and of rivers that run freely, al-anhar as-sariha, and of waters that gush forth, al-miyah al-mutadaffiqa. He says nothing of channels, nor of night and day. Where at-Tabari and al-Baghawi describe the manner in which the water moves, as-Sa'di describes its quantity and its force. The singular noun in the verse, ma', becomes in his gloss many springs, many rivers and many waters.",
+            "bn": "সা'দী জোর দেন অন্য জায়গায়। তাঁর পুরো ব্যাখ্যা এক লাইনের: মাসকূব মানে প্রচুর, অনেক ঝরনা আর অবাধে বয়ে চলা নদী, আল-আনহার আস-সারিহা, আর উছলে ওঠা পানি, আল-মিয়াহ আল-মুতাদাফফিকা। খাদের কথা তিনি বলেন না, রাতদিনের কথাও না। তাবারী আর বাগাভী দেখান পানি কীভাবে চলে। সা'দী দেখান তার পরিমাণ আর তার বেগ। আয়াতে মা' শব্দটা একবচন, তাঁর ব্যাখ্যায় তা হয়ে যায় অনেক ঝরনা, অনেক নদী, অনেক পানি।"
+          },
+          {
+            "en": "These readings differ in emphasis, not in kind. Poured and running, without a channel, always, never cut off, plentiful and gushing: each is one side of a single picture, and no commentator read here rejects another's. The article sets them side by side as the sources give them and settles nothing between them. A reader who hears maskub as water flowing without pause, with the Bengali translation, and a reader who hears it as plenty, with as-Sa'di, are both standing on a gloss given for this verse.",
+            "bn": "এসব ব্যাখ্যার তফাত জোরের জায়গায়, মূল কথায় নয়। ঢেলে দেওয়া আর বয়ে চলা, খাদ ছাড়া, সবসময়, কখনো বন্ধ নয়, প্রচুর আর উছলে ওঠা: সবগুলোই একই ছবির ভিন্ন ভিন্ন দিক। এখানে পড়া কোনো তাফসীরকার অন্যজনের কথা নাকচ করেননি। সূত্রে যেভাবে আছে, এ প্রবন্ধ সেভাবেই এগুলো পাশাপাশি রাখল, কোনোটিকে প্রাধান্য দিল না। বাংলা অনুবাদের মতো যিনি মাসকূবকে অবিরাম প্রবহমান পানি বোঝেন, আর সা'দীর মতো যিনি একে প্রাচুর্য বোঝেন, দুজনের পায়ের নিচেই এ আয়াতের কোনো না কোনো ব্যাখ্যা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Bucket and the Rope",
+          "bn": "বালতি আর দড়ির দেশ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then asks why the garden is described this way, and he answers from its first hearers. The Arabs, he writes, were people of the open desert and of hot lands. Rivers were rare in their country, and they reached water only with the bucket and the rope, bi-d-dalwi wa-r-risha'. So they were promised in the garden the opposite of that. Water that runs of itself, with no channel dug for it, stands against water drawn up by hand, length by length, from the bottom of a well.",
+            "bn": "কুরতুবী এরপর প্রশ্ন তোলেন, জান্নাতের বর্ণনা এভাবে কেন? উত্তর দেন প্রথম শ্রোতাদের দিকে তাকিয়ে। তিনি লেখেন, আরবরা ছিল মরু অঞ্চলের মানুষ, তাদের দেশ ছিল গরম। সেখানে নদী ছিল দুর্লভ। বালতি আর দড়ি ছাড়া তারা পানির নাগাল পেত না, বিদ-দালবি ওয়ার-রিশা'। তাই জান্নাতে তাদের প্রতিশ্রুতি দেওয়া হলো ঠিক তার উল্টোটার। কুয়ার তলা থেকে হাতে টেনে টেনে তোলা পানির বিপরীতে এমন পানি, যা কোনো খোঁড়া খাত ছাড়াই আপনা থেকে বয়ে চলে।"
+          },
+          {
+            "en": "He widens the point to the whole passage. They were described, he says, the means of delight already known to them in this world: trees and their shade, waters and rivers and their steady running. That matches what the verses name from 56:28 to 56:31, trees first, then shade, then water. In al-Qurtubi's reading the choice of what is named speaks to the hearers' own longing. The promise opens with blessings its first audience already knew how to want, and then, in the verses that follow, keeps going.",
+            "bn": "তিনি কথাটা পুরো অংশে ছড়িয়ে দেন। তাঁর ভাষায়, তাদের কাছে বর্ণনা করা হয়েছিল দুনিয়ায় তাদের চেনা আনন্দের উপকরণগুলো: গাছ আর তার ছায়া, পানি আর নদী আর তাদের অবিরাম বয়ে চলা। ৫৬:২৮ থেকে ৫৬:৩১ আয়াতে ঠিক এগুলোরই নাম এসেছে: আগে গাছ, তারপর ছায়া, তারপর পানি। কুরতুবীর পাঠে কোন জিনিসের নাম আসবে, সেটা বাছা হয়েছে শ্রোতাদের নিজের আকাঙ্ক্ষার দিকে তাকিয়ে। প্রথম শ্রোতারা যা চাইতে জানত, প্রতিশ্রুতি শুরু হয় সেখান থেকে, আর পরের আয়াতগুলোতে আরও এগিয়ে যায়।"
+          },
+          {
+            "en": "The point travels well beyond Arabia. A reader in a city with a tap in every room may hear 'water poured out' and feel very little. The verse was not first heard by such a reader, and al-Qurtubi's note lets us hear it with the ears of people who drew water by bucket and rope. Wherever water is still scarce, the promise lands as it first landed. Wherever it is easy, the same two words ask for a pause before the glass, and some thought for those still drawing water the hard way.",
+            "bn": "কথাটা আরব ভূখণ্ড ছাড়িয়েও খাটে। যে শহরে প্রতিটি ঘরে কল, সেখানকার পাঠক 'ঢেলে দেওয়া পানি' শুনে হয়তো তেমন কিছু অনুভব করেন না। কিন্তু প্রথম যারা আয়াতটি শুনেছিল, তারা এমন পাঠক ছিল না। কুরতুবীর এই কথা আমাদের সুযোগ দেয় আয়াতটি বালতি-দড়িতে পানি তোলা মানুষের কান দিয়ে শোনার। যেখানে পানি আজও দুর্লভ, প্রতিশ্রুতিটি সেখানে পৌঁছায় ঠিক প্রথম দিনের মতো। আর যেখানে পানি সহজ, সেখানে এই দুটি শব্দ গ্লাস হাতে নেওয়ার আগে একটু থামতে বলে, আর মনে করিয়ে দেয় তাদের কথা, যারা এখনো কষ্ট করে পানি তোলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rivers and Springs Elsewhere",
+          "bn": "অন্য আয়াতের নদী ও ঝরনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir adds nothing further of his own here. After ath-Thawri's line he says the discussion was already given at the explanation of 47:15, fiha anharun min ma'in ghayri asin, in it are rivers of water unaltered, and that this spares repeating it. That is a pointer, and it is cited here only as a pointer; the verse in surah Muhammad, with its rivers of water, milk, wine and honey, has its own place. Ibn Kathir's abridged English, which covers 56:27 to 56:36 together, says nothing on the water.",
+            "bn": "ইবন কাসীর এখানে নিজের থেকে আর কিছু যোগ করেন না। সাওরীর কথাটি উদ্ধৃত করে তিনি বলেন, ৪৭:১৫ আয়াতের ব্যাখ্যায় এ আলোচনা আগেই হয়ে গেছে, ফীহা আনহারুম মিম মা'ইন গাইরি আসিন, সেখানে আছে এমন পানির নদী যা বদলায় না। তাই এখানে আবার বলার দরকার নেই। এটা একটা ইশারা, আর এখানে তা ইশারা হিসেবেই উল্লেখ করা হলো। পানি, দুধ, শরাব আর মধুর নদীর কথা বলা সূরা মুহাম্মাদের সেই আয়াতের আলোচনা তার নিজের জায়গায়। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৫৬:২৭ থেকে ৫৬:৩৬ একসঙ্গে আলোচনা করে, পানির ব্যাপারে সেখানে কিছু নেই।"
+          },
+          {
+            "en": "Other verses set water in the garden in their own words. 55:66 has two springs, naddakhatan, gushing, and has its own article; 55:50 has two springs flowing; 88:12, a flowing spring. 77:41 pairs the same two gifts that stand side by side here at 56:30 and 56:31: the righteous will be among shades and springs. 13:35 joins them as well: beneath the garden rivers flow, its fruit is lasting, and its shade. The pairing of water with shade is the Qur'an's own, made in more than one surah.",
+            "bn": "অন্য আয়াতগুলো জান্নাতের পানির কথা বলে নিজ নিজ ভাষায়। ৫৫:৬৬ আয়াতে আছে দুটি উছলে ওঠা ঝরনা, নাদ্দাখাতান, যার আলাদা প্রবন্ধ আছে। ৫৫:৫০ আয়াতে দুটি বয়ে চলা ঝরনা, ৮৮:১২ আয়াতে একটি প্রবহমান ঝরনা। এখানে ৫৬:৩০ ও ৫৬:৩১ আয়াতে যে দুটি দান পাশাপাশি, ৭৭:৪১ আয়াতও সেই জোড়া বাঁধে: মুত্তাকীরা থাকবে ছায়া আর ঝরনার মাঝে। ১৩:৩৫ আয়াতেও দুটি একসঙ্গে: জান্নাতের নিচ দিয়ে নদী বয়ে যায়, তার ফল স্থায়ী, তার ছায়াও। পানির সঙ্গে ছায়ার এই জোড় কুরআনেরই, একাধিক সূরায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Smoke and Scalding Drink",
+          "bn": "ধোঁয়া আর ফুটন্ত পানীয়"
+        },
+        "p": [
+          {
+            "en": "The surah sets this water against another drink. The companions of the left, at 56:42 to 56:44, are in scorching fire and scalding water, hamim, and in a shade of black smoke, neither cool nor generous. At 56:54 and 56:55 they drink hamim on top of their food, drinking as thirsty camels drink. The two scenes answer each other line by line: shade extended against smoke that gives no cool, water poured out and never cut off against a drink that scalds and does not quench.",
+            "bn": "সূরাটি এই পানির বিপরীতে রেখেছে আরেক পানীয়। ৫৬:৪২ থেকে ৫৬:৪৪ আয়াতে বাম দিকের লোকেরা থাকবে ঝলসানো আগুন আর ফুটন্ত পানির মধ্যে, হামীম, আর কালো ধোঁয়ার ছায়ায়, যা না শীতল, না আরামদায়ক। ৫৬:৫৪ ও ৫৬:৫৫ আয়াতে তারা খাবারের উপর হামীম পান করবে, পিপাসার্ত উটের মতো করে। দুই দৃশ্য যেন লাইনে লাইনে একে অপরের জবাব। একদিকে বিস্তৃত ছায়া, অন্যদিকে এমন ধোঁয়া যাতে কোনো শীতলতা নেই। একদিকে ঢেলে দেওয়া, কখনো বন্ধ না হওয়া পানি, অন্যদিকে এমন পানীয় যা পোড়ায়, তৃষ্ণা মেটায় না।"
+          },
+          {
+            "en": "Like every scene of punishment in the Qur'an, this scene describes what the text describes: the end of those whom the surah itself names, the companions of the left. It licenses nothing against any living person or community, and it hands no reader the seat of judge over anyone else. Its address is to the reader. While deeds are still possible, the two drinks are held up side by side so that each reader may look to his or her own road, and turn towards the water that is never cut off.",
+            "bn": "কুরআনের শাস্তির প্রতিটি দৃশ্যের মতো এটিও শুধু তা-ই বর্ণনা করে, যা আয়াতে আছে: সূরাটি নিজে যাদের নাম বলেছে, সেই বাম দিকের লোকদের পরিণতি। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। কোনো পাঠককে অন্যের বিচারকের আসনেও বসায় না। এর সম্বোধন পাঠকের নিজের প্রতি। আমলের সুযোগ থাকতে থাকতেই দুই পানীয় পাশাপাশি দেখানো হয়েছে, যাতে প্রত্যেকে নিজের পথের দিকে তাকায় এবং সেই পানির দিকে ফেরে, যা কখনো বন্ধ হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Water You Drink Now",
+          "bn": "যে পানি আজ পান করছেন"
+        },
+        "p": [
+          {
+            "en": "The surah does not leave the subject of water in the next world alone. At 56:68 to 56:70 it turns to this world: have you seen the water that you drink? Is it you who brought it down from the clouds, or is it We who bring it down? If We willed, We could make it bitter; so why are you not grateful? The same Speaker who promises water poured out and never cut off asks the listener to look at the water in his own cup that has not yet been cut off.",
+            "bn": "পরকালের পানির কথা বলেই সূরাটি থেমে যায়নি। ৫৬:৬৮ থেকে ৫৬:৭০ আয়াতে তা ফিরে আসে এই দুনিয়ায়: তোমরা যে পানি পান কর, তা কি ভেবে দেখেছ? মেঘ থেকে তা কি তোমরা নামাও, নাকি আমি নামাই? আমি চাইলে তা লোনা করে দিতে পারতাম, তবু কেন তোমরা শোকর কর না? যিনি ঢেলে দেওয়া, কখনো বন্ধ না হওয়া পানির প্রতিশ্রুতি দেন, তিনিই শ্রোতাকে বলছেন নিজের পেয়ালার দিকে তাকাতে, যে পানি এখনো বন্ধ হয়নি।"
+          },
+          {
+            "en": "None of the tafsirs read for this verse attaches a hadith to it, and none gives an occasion of revelation, so it is read here from its words and its place alone. What it leaves is plain enough. A people who knew the bucket and the rope heard of water that runs without a channel, night and day. A reader today can hear the same two words both as a promise to hope for and as a reminder to give thanks, glass by glass, for the water still being given.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীরে এর সঙ্গে কোনো হাদীস যুক্ত নেই, শানে নুযূলও কেউ উল্লেখ করেননি। তাই এখানে আয়াতটি পড়া হলো শুধু তার শব্দ আর তার অবস্থান থেকে। যা রেখে যায়, তা যথেষ্ট পরিষ্কার। বালতি আর দড়ি চেনা মানুষেরা শুনেছিল এমন পানির কথা, যা খাদ ছাড়াই রাতদিন বয়ে চলে। আজকের পাঠকও একই দুটি শব্দ শুনতে পারেন দুইভাবে: আশা করার মতো এক প্রতিশ্রুতি হিসেবে, আর এখনো যে পানি দেওয়া হচ্ছে, প্রতিটি গ্লাসের জন্য তার শোকর আদায়ের তাগিদ হিসেবে।"
+          }
+        ]
+      }
+    ]
+  },
   "56:35": {
     "sections": [
       {
