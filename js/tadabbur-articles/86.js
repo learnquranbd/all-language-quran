@@ -11,6 +11,166 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "86:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words, Two Oaths",
+          "bn": "দুই শব্দে দুই শপথ"
+        },
+        "p": [
+          {
+            "en": "Wa-s-sama'i wa-t-tariq: by the sky, and by at-tariq, the one that comes at night. The verse is two words in the Arabic text, and it opens Surat at-Tariq, which Ibn Kathir, al-Baghawi and al-Qurtubi all call Makkan. Al-Qurtubi adds that it has seventeen verses. Before he explains a single word, he counts what the verse holds: two oaths. The sky is one oath, he says, and at-tariq is another. So the surah begins with two witnesses, joined by a single wa, and.",
+            "bn": "ওয়াস সামায়ি ওয়াত তারিক: শপথ আসমানের, আর শপথ আত-তারিকের, যে রাতে আসে। আরবি পাঠে আয়াতটি মাত্র দুটি শব্দ। এ দিয়েই শুরু সূরা আত-তারিক, যাকে ইবন কাসীর, বাগাভী ও কুরতুবী তিনজনই মক্কী বলেছেন। কুরতুবী যোগ করেন, এর আয়াত সতেরোটি। কোনো শব্দের ব্যাখ্যায় যাওয়ার আগে তিনি গুনে দেখান আয়াতে কী আছে: দুটি শপথ। আসমান একটি শপথ, আর আত-তারিক আরেকটি। অর্থাৎ সূরা শুরু হচ্ছে দুজন সাক্ষী দিয়ে, মাঝে শুধু একটি ওয়া, মানে আর।"
+          },
+          {
+            "en": "An oath in Arabic leaves the listener waiting for what it is sworn for. The next verse asks, and what will make you know what at-tariq is? The verse after answers, an-najm ath-thaqib, the piercing star. Only then comes the sentence the oaths were sworn for, that every soul has a guardian over it, treated in its own article under 86:4. As-Sa'di's note on this verse is a single line: Allah the Exalted says, followed by the two words themselves.",
+            "bn": "আরবিতে শপথ শুনলে শ্রোতা অপেক্ষা করে, কীসের জন্য এই শপথ। পরের আয়াতে প্রশ্ন: আত-তারিক কী, তা তোমাকে কে জানাবে? তার পরের আয়াতে উত্তর: আন-নাজমুস সাকিব, ভেদকারী তারা। তারপরই আসে সেই বাক্য, যার জন্য শপথগুলো করা হয়েছে: প্রত্যেক প্রাণের উপর একজন রক্ষক আছে। সে আলোচনা ৮৬:৪ আয়াতের নিজস্ব প্রবন্ধে। এ আয়াতে সাদীর টীকা মাত্র এক লাইন: আল্লাহ তাআলা বলেন, তারপর শব্দ দুটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sky and What It Holds",
+          "bn": "আসমান ও তার বুকে যা আছে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the pair as one picture. Allah swears, he says, by the sky and by what He has placed in it of shining stars, and that is why He said, by the sky and at-tariq. The Muyassar puts it in one line: Allah, glorified is He, swore by the sky and by the star that comes at night. At-Tabari and al-Qurtubi both relay from Ibn 'Abbas the shortest gloss: the sky, and what comes knocking in it. On each reading the second oath belongs to the first.",
+            "bn": "ইবন কাসীর জোড়াটিকে একটি ছবি হিসেবে পড়েন। তাঁর ভাষায়, আল্লাহ শপথ করছেন আসমানের, আর তাতে তিনি যে উজ্জ্বল তারাগুলো রেখেছেন তার। সে কারণেই বলেছেন: শপথ আসমানের ও আত-তারিকের। মুয়াসসার এক লাইনে বলে: মহিমাময় আল্লাহ শপথ করেছেন আসমানের, আর সেই তারার যা রাতে আসে। তাবারী ও কুরতুবী দুজনেই ইবন আব্বাস (রাঃ) থেকে সবচেয়ে ছোট ব্যাখ্যাটি আনেন: আসমান, আর তাতে যা কড়া নেড়ে আসে। প্রতিটি পাঠেই দ্বিতীয় শপথ প্রথমটিরই অংশ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an calls this the first oath of the surah, by the sky and tariq, and renders the word as the Night-Comer. Stars, it explains, normally disappear during the day and appear only at night, and so they are called tariq. It notes that the Qur'an itself raises the question in 86:2 and answers it in 86:3. The two words of this verse are a summons to look up; what is seen there is named a moment later.",
+            "bn": "মাআরিফুল কুরআন একে বলে সূরার প্রথম শপথ: আসমান ও তারিকের শপথ। শব্দটির অর্থ সেখানে রাতের আগন্তুক। ব্যাখ্যা এই: তারারা সাধারণত দিনে হারিয়ে যায়, দেখা দেয় শুধু রাতে, তাই তাদের তারিক বলা হয়। মাআরিফ লক্ষ করে, প্রশ্নটা কুরআন নিজেই তোলে ৮৬:২ আয়াতে, আর উত্তরও দেয় ৮৬:৩ আয়াতে। এ আয়াতের দুটি শব্দ আসলে উপরে তাকানোর ডাক। সেখানে কী দেখা যায়, তার নাম আসে একটু পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Name for Every Night Visitor",
+          "bn": "রাতের সব আগন্তুকের এক নাম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records Qatada's view that the word is general, covering all the stars, because they rise by night, and whoever comes to you by night is a tariq. Al-Qurtubi then states it as his own explanation: at-tariq is the star, a name for a kind rather than for one star, so called because it comes by night. Al-Baghawi says the same in fewer words: at-tariq is the star that appears at night, and whatever comes to you by night is a tariq.",
+            "bn": "কুরতুবী কাতাদার মত উল্লেখ করেন: শব্দটি সাধারণ, সব তারাকে বোঝায়, কারণ তারা রাতে ওঠে। আর যে রাতে তোমার কাছে আসে, সে-ই তারিক। এরপর কুরতুবী নিজের ব্যাখ্যা হিসেবে বলেন: আত-তারিক মানে তারা। এটি কোনো একটি তারার নাম নয়, গোটা জাতের নাম। রাতে আসে বলেই এ নাম। বাগাভী আরও কম কথায় একই কথা বলেন: আত-তারিক সেই তারা যা রাতে দেখা দেয়, আর রাতে যা-ই তোমার কাছে আসে, তা-ই তারিক।"
+          },
+          {
+            "en": "Al-Qurtubi writes that the Arabs call anyone who heads somewhere at night a tariq. People say taraqa fulan, so-and-so came by night, and the verb runs taraqa, yatruqu, turuqan, and the person who does it is a tariq. At-Tabari gives Qatada by a second chain with a slightly different turn: at-tariq is the appearing of the stars, as if to say, it comes to you at night. The root's older sense of knocking, which al-Qurtubi takes from al-Mawardi, is set out under 86:4.",
+            "bn": "কুরতুবী লেখেন, রাতে কোথাও যাওয়া যে-কোনো লোককে আরবরা বলে তারিক। বলা হয়, তারাকা ফুলান, অমুক রাতে এসেছে। ক্রিয়াটির রূপ তারাকা, ইয়াতরুকু, তুরূকান, আর যে আসে সে তারিক। তাবারী আরেকটি সনদে কাতাদার কথা আনেন, তাতে সামান্য ভিন্ন সুর: আত-তারিক মানে তারাদের দেখা দেওয়া, যেন বলা হচ্ছে, সে রাতে তোমার কাছে আসে। ধাতুটির পুরোনো অর্থ কড়া নাড়া, যা কুরতুবী মাওয়ারদী থেকে নিয়েছেন, তার আলোচনা ৮৬:৪ আয়াতে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws the plain conclusion. The Qur'an does not specify any particular star, and so the word may be applied to any star. It adds that some commentators name the Pleiades or Saturn, and support their view from Arabic speech. That dispute is laid out under 86:4. What this verse adds is the breadth of the word: a name that the Arabs gave to every arrival after dark, which the Qur'an here gives to the stars.",
+            "bn": "মাআরিফুল কুরআন সহজ সিদ্ধান্ত টানে। কুরআন কোনো নির্দিষ্ট তারার কথা বলেনি, তাই শব্দটি যে-কোনো তারার বেলায় খাটে। সেখানে এ কথাও আছে যে কিছু তাফসীরকার সুরাইয়া (কৃত্তিকা নক্ষত্রপুঞ্জ) কিংবা শনি গ্রহের নাম বলেন, আর আরবদের কথা থেকে প্রমাণ দেন। সেই মতভেদের আলোচনা ৮৬:৪ আয়াতে। এ আয়াত যা যোগ করে তা শব্দটির প্রশস্ততা: আরবরা অন্ধকারের পর আসা সব আগন্তুককে যে নাম দিত, কুরআন এখানে সে নামটাই দিচ্ছে তারাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By Night, or Also by Day",
+          "bn": "শুধু রাতে, নাকি দিনেও"
+        },
+        "p": [
+          {
+            "en": "Most of the sources tie the word to the night. At-Tabari's Qatada says a visitor that knocks by night and hides by day; al-Baghawi says whatever comes to you by night; Ma'arif al-Qur'an says the stars appear only at night. Al-Qurtubi records a dissenting note with the words wa-qala qawm, and a group said: it can also be by day. He supports it from Arab usage, where one says ataytuka al-yawma tarqatayn, I came to you today twice, using the same root for a daytime visit.",
+            "bn": "বেশির ভাগ উৎস শব্দটিকে রাতের সঙ্গে বাঁধে। তাবারীর বর্ণনায় কাতাদা বলেন, এমন আগন্তুক যে রাতে কড়া নাড়ে আর দিনে লুকিয়ে থাকে। বাগাভী বলেন, রাতে যা তোমার কাছে আসে। মাআরিফুল কুরআন বলে, তারারা দেখা দেয় শুধু রাতে। কুরতুবী এর বিপরীতে একটি মত আনেন, ওয়া কালা কাওম, অর্থাৎ একদল বলেছে: দিনেও হতে পারে। প্রমাণ দেন আরবদের বাকরীতি থেকে। তারা বলে, আতাইতুকাল ইয়াওমা তারকাতাইন, আজ আমি তোমার কাছে দুবার এসেছি। দিনের বেলার আসাতেও একই ধাতু।"
+          },
+          {
+            "en": "Al-Qurtubi follows this with a supplication he attributes to the Prophet ﷺ that uses the plural tawariq of the night and of the day. He gives it no source and no chain, and no fetched page confirms it, so it is only mentioned here as evidence he offers for usage, and nothing is built on it. He does not decide between the two views, and neither does this article. For the verse itself the difference is small: the star it swears by is one that is seen once the day has gone.",
+            "bn": "এরপর কুরতুবী নবী ﷺ-এর নামে একটি দোয়া উল্লেখ করেন, যাতে রাতের ও দিনের তাওয়ারিক, অর্থাৎ আগন্তুকদের কথা আছে। তিনি এর কোনো উৎস বা সনদ দেননি, আর যাচাই করা কোনো পৃষ্ঠাও তা নিশ্চিত করে না। তাই শব্দের ব্যবহার দেখাতে তিনি যে প্রমাণ দিয়েছেন, শুধু সে হিসেবেই এর উল্লেখ। এর উপর কিছু দাঁড় করানো হলো না। দুই মতের মধ্যে কুরতুবী কোনোটি বেছে নেননি, এ প্রবন্ধও নেয় না। আয়াতের জন্য পার্থক্যটা সামান্য। যে তারার শপথ এখানে, তা দেখা যায় দিন ফুরোনোর পর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lines the Poets Left",
+          "bn": "কবিদের রেখে যাওয়া চরণ"
+        },
+        "p": [
+          {
+            "en": "To show how the Arabs used the word, al-Qurtubi quotes their poets. He first quotes two lines of old love poetry for the verb of coming by night, one of them saying, whenever I came as a tariq. Then he gives two lines of Ibn ar-Rumi: O you who sleep the night, glad at its beginning, misfortunes may come knocking before dawn. Do not rejoice in a night whose first part was sweet, for many a night's end has kindled a fire. Here the verb yatruqna, they knock by night, is used of calamities.",
+            "bn": "আরবরা শব্দটি কীভাবে ব্যবহার করত, তা দেখাতে কুরতুবী তাদের কবিদের উদ্ধৃত করেন। রাতে আসার ক্রিয়ার প্রমাণে তিনি প্রথমে পুরোনো প্রেমের কবিতার দুটি চরণ আনেন। একটিতে কবি বলেন, যখনই আমি তারিক হয়ে এসেছি। তারপর ইবনুর রূমীর দুটি চরণ: ওহে রাতের ঘুমন্ত, রাতের শুরু দেখে খুশি হয়ে আছ, বিপদ কিন্তু ভোরের আগেই কড়া নাড়তে পারে। যে রাতের প্রথম ভাগ মধুর, তা নিয়ে উল্লাস কোরো না। কত রাতের শেষ ভাগে আগুন জ্বলে উঠেছে। এখানে ইয়াতরুকনা, রাতে কড়া নাড়ে, ক্রিয়াটি বলা হয়েছে বিপদের বেলায়।"
+          },
+          {
+            "en": "He also cites Jarir on turuq, a night visit: the hunter of hearts came to you by night, but this is no hour for visiting, so go back in peace. And he gives a lexical witness. In as-Sihah, he reports, at-tariq is the star that is called the morning star. From that sense comes the line of Hind: nahnu banatu Tariq, we are the daughters of Tariq, walking on cushions. Al-Qurtubi explains it: our father, in nobility, is like the shining star.",
+            "bn": "রাতের আগমন, তুরূক, বোঝাতে তিনি জারীরের চরণও আনেন: হৃদয়-শিকারিণী রাতে তোমার কাছে এসেছে, কিন্তু এটা দেখা করার সময় নয়, শান্তিতে ফিরে যাও। সঙ্গে একটি অভিধানের সাক্ষ্যও দেন। তিনি জানান, আস-সিহাহ অভিধানে আত-তারিক সেই তারা, যাকে ভোরের তারা বলা হয়। এই অর্থ থেকেই হিন্দের চরণ: নাহনু বানাতু তারিক, আমরা তারিকের কন্যা, গদির উপর দিয়ে হাঁটি। কুরতুবী এর ব্যাখ্যা দেন: আমাদের পিতা আভিজাত্যে উজ্জ্বল তারার মতো।"
+          },
+          {
+            "en": "These lines are evidence for meaning, not commentary on the verse. Together they show the range of the word: a visit in love poetry, a guest turned away, a disaster before dawn, a noble ancestor, the morning star. The Qur'an takes a word that carried all of this and fixes its sense for the listener in 86:3. Ibn ar-Rumi's two lines are worth keeping all the same. A night that began well is not yet over, and the surah itself soon turns to the Day when secrets are put to the test, in 86:9.",
+            "bn": "এ চরণগুলো অর্থের সাক্ষী, আয়াতের তাফসীর নয়। একসঙ্গে রাখলে শব্দটির পরিসর চোখে পড়ে: প্রেমের কবিতার রাতের সাক্ষাৎ, ফিরিয়ে দেওয়া অতিথি, ভোরের আগের বিপদ, অভিজাত পূর্বপুরুষ, ভোরের তারা। এত অর্থ বহন করা একটি শব্দ কুরআন নেয়, আর ৮৬:৩ আয়াতে শ্রোতার জন্য তার অর্থ বেঁধে দেয়। তবু ইবনুর রূমীর চরণ দুটি মনে রাখার মতো। যে রাত ভালোভাবে শুরু হয়েছে, তা এখনো শেষ হয়নি। আর সূরাটিও একটু পরেই ফিরে তাকায় সেই দিনের দিকে, যেদিন গোপন কথাগুলো যাচাই করা হবে, ৮৬:৯ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Traveller Coming Home Late",
+          "bn": "দেরিতে ঘরে ফেরা মুসাফির"
+        },
+        "p": [
+          {
+            "en": "The same verb appears in a hadith. Al-Qurtubi cites a prohibition on the traveller coming to his family by night; Ibn Kathir says the authentic hadith supports Qatada's reading. Al-Bukhari records it in his Sahih from Jabir in these words: the Prophet ﷺ forbade a man to come to his family by night. The Arabic is an yatruqa ahlahu laylan, and the case meant is a man returning from a journey. In another entry al-Bukhari records from Jabir that the Prophet ﷺ disliked a man coming to his family turuqan, by night.",
+            "bn": "একই ক্রিয়া একটি হাদীসে এসেছে। কুরতুবী উল্লেখ করেন, মুসাফিরকে রাতে পরিবারের কাছে আসতে নিষেধ করা হয়েছে। ইবন কাসীর বলেন, সহীহ হাদীস কাতাদার ব্যাখ্যাকে সমর্থন করে। বুখারী তাঁর সহীহ গ্রন্থে জাবির (রাঃ) থেকে তা বর্ণনা করেছেন এই ভাষায়: নবী ﷺ নিষেধ করেছেন, কেউ যেন রাতে নিজের পরিবারের কাছে না আসে। আরবিতে: আন ইয়াতরুকা আহলাহু লাইলান। কথাটা সফর থেকে ফেরা লোকের বেলায়। আরেকটি বর্ণনায় বুখারী জাবির (রাঃ) থেকে আনেন, নবী ﷺ অপছন্দ করতেন কেউ তুরূকান, অর্থাৎ রাতে, নিজের পরিবারের কাছে আসুক।"
+          },
+          {
+            "en": "Al-Qurtubi's version gives the reason: so that the household may make itself ready, and al-Bukhari records a reason of that kind from Jabir in a separate entry. The hadith is about manners, not about this verse, and none of the commentators attaches it to the oath as its meaning. What it shows is the feel of the word: a tariq arrives unannounced, after the house has settled. The star of this verse comes the same way, without asking, once the light is gone.",
+            "bn": "কুরতুবীর বর্ণনায় কারণটাও আছে: যাতে ঘরের লোকেরা নিজেদের গুছিয়ে নিতে পারে। এ ধরনের কারণ বুখারীও জাবির (রাঃ) থেকে আলাদা একটি বর্ণনায় এনেছেন। হাদীসটি আদব নিয়ে, এ আয়াত নিয়ে নয়। কোনো তাফসীরকারই একে শপথটির অর্থ হিসেবে জোড়েননি। এটি দেখায় শব্দটির স্বাদ: তারিক আসে না জানিয়ে, ঘর যখন নিঝুম হয়ে গেছে তখন। এ আয়াতের তারাও আসে সেভাবেই, অনুমতি না চেয়ে, আলো নিভে যাওয়ার পর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recited at Zuhr and 'Asr",
+          "bn": "জোহর ও আসরের তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "One narration names this surah in the daily prayer. At-Tirmidhi records from Jabir ibn Samura: For Zuhr and 'Asr, Allah's Messenger ﷺ would recite: By the heavens, holding the Buruj, and By the heavens and at-Tariq, and similar to them. At-Tirmidhi grades it hasan. An-Nasa'i records the same report from Jabir ibn Samura in his Sunan, without a grading of his own. None of the tafsir fetched for this verse cites it, and it is not attached to the verse's meaning; it tells us how the surah was used.",
+            "bn": "একটি বর্ণনায় দৈনিক নামাজে এ সূরার নাম এসেছে। তিরমিযী জাবির ইবন সামুরা (রাঃ) থেকে বর্ণনা করেন: জোহর ও আসরে আল্লাহর রাসূল ﷺ পড়তেন ওয়াস সামায়ি যাতিল বুরূজ, আর ওয়াস সামায়ি ওয়াত তারিক, আর এ রকম সূরা। তিরমিযী একে হাসান বলেছেন। নাসায়ীও তাঁর সুনানে জাবির ইবন সামুরা (রাঃ) থেকে একই বর্ণনা এনেছেন, নিজে কোনো মান উল্লেখ করেননি। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এটি উদ্ধৃত করেনি, আর এটি আয়াতের অর্থের সঙ্গে জোড়া নয়। এ থেকে জানা যায়, সূরাটি কীভাবে পড়া হতো।"
+          },
+          {
+            "en": "Ibn Kathir also opens the surah with a narration which he relays from an-Nasa'i through Jabir, about Mu'adh lengthening the Maghrib prayer, in which this surah is named among those that would have sufficed. That wording could not be confirmed on a fetched page. The entry on the Mu'adh episode fetched from an-Nasa'i's Sunan names other surahs and not this surah. So Ibn Kathir's report is mentioned here, with its source as he gives it, and nothing is drawn from its wording.",
+            "bn": "ইবন কাসীর সূরার শুরুতে আরেকটি বর্ণনা আনেন, যা তিনি নাসায়ী থেকে জাবির (রাঃ)-এর সূত্রে উল্লেখ করেন। বিষয়: মুআয (রাঃ) মাগরিবের নামাজ লম্বা করেছিলেন, আর সেখানে যে সূরাগুলো যথেষ্ট হতো তার মধ্যে এ সূরার নাম আছে। এই ভাষ্য যাচাই করা কোনো পৃষ্ঠায় নিশ্চিত করা যায়নি। নাসায়ীর সুনান থেকে মুআয (রাঃ)-এর ঘটনার যে বর্ণনা সংগ্রহ করা হয়েছে, তাতে অন্য সূরার নাম আছে, এটির নয়। তাই ইবন কাসীরের বর্ণনাটি তাঁর দেওয়া উৎসসহ শুধু উল্লেখ করা হলো। এর ভাষা থেকে কিছু নেওয়া হলো না।"
+          },
+          {
+            "en": "What can be said with confidence is modest and useful. A surah of seventeen short verses, opening with two words about the night sky, was part of the noon and afternoon prayers. By at-Tirmidhi's grading, a believer who learns it recites what the Prophet ﷺ recited. The oath that begins it then reaches ordinary worshippers in the quiet of the noon and afternoon prayers, and not only those who read tafsir.",
+            "bn": "নিশ্চিতভাবে যা বলা যায় তা সামান্য, কিন্তু কাজের। রাতের আকাশ নিয়ে দুটি শব্দে শুরু হওয়া সতেরো ছোট আয়াতের এই সূরা জোহর ও আসরের নামাজে পড়া হতো। তিরমিযীর দেওয়া মান অনুযায়ী, যে মুমিন এটি শেখে, সে তা-ই পড়ে যা নবী ﷺ পড়তেন। ফলে এর শুরুর শপথটি শুধু তাফসীর-পাঠকের কাছে নয়, জোহর ও আসরের নীরব তিলাওয়াতে সাধারণ নামাজির কাছেও পৌঁছে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports About Its Setting",
+          "bn": "প্রেক্ষাপট নিয়ে দুটি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir begins his tafsir of the surah with a report through 'Abdullah, son of Imam Ahmad, from Khalid al-'Adwani. Khalid recalls seeing the Prophet ﷺ in the east of Thaqif, standing on a bow or a staff, when he had come to them seeking support, and hearing him recite this surah to its end. He says he memorised it as an idolater and recited it again in Islam, and that Quraysh who were present dismissed it. Ibn Kathir gives no grading, so the report is mentioned and not built on.",
+            "bn": "ইবন কাসীর সূরার তাফসীর শুরু করেন ইমাম আহমাদের পুত্র আবদুল্লাহর সূত্রে খালিদ আল-আদওয়ানী থেকে আসা একটি বর্ণনা দিয়ে। খালিদ স্মরণ করেন, তিনি নবী ﷺ-কে সাকীফ গোত্রের পূর্ব দিকে একটি ধনুক বা লাঠির উপর ভর দিয়ে দাঁড়ানো দেখেছিলেন। নবী ﷺ তখন তাদের কাছে সাহায্য চাইতে গিয়েছিলেন, আর খালিদ তাঁকে এ সূরা শেষ পর্যন্ত পড়তে শোনেন। তিনি বলেন, মুশরিক অবস্থায় সূরাটি মুখস্থ করেন, পরে ইসলামে এসে আবার পড়েন, আর সেখানে উপস্থিত কুরাইশরা একে উড়িয়ে দিয়েছিল। ইবন কাসীর কোনো মান উল্লেখ করেননি, তাই বর্ণনাটির শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "The second report concerns an occasion of revelation. Al-Baghawi relays from al-Kalbi, and al-Qurtubi through Abu Salih from Ibn 'Abbas, a story in which a star fell while the Prophet ﷺ sat with Abu Talib, Abu Talib was alarmed, and the verse then came down. Neither author grades it, and neither presents it as settled. It is mentioned here as their report only, not as the established cause of the surah. Ibn Kathir, al-Baghawi and al-Qurtubi all call the surah Makkan, and the fetched sources go no further than that.",
+            "bn": "দ্বিতীয় বর্ণনা নাযিলের উপলক্ষ নিয়ে। বাগাভী কালবী থেকে, আর কুরতুবী আবু সালিহের সূত্রে ইবন আব্বাস (রাঃ) থেকে একটি কাহিনি আনেন: নবী ﷺ আবু তালিবের সঙ্গে বসে ছিলেন, এমন সময় একটি তারা খসে পড়ে, আবু তালিব ভয় পান, আর তখন আয়াতটি নাযিল হয়। দুজনের কেউই এর মান উল্লেখ করেননি, কেউই একে নিশ্চিত বলে উপস্থাপন করেননি। তাই এটি শুধু তাঁদের বর্ণনা হিসেবে উল্লেখ করা হলো, সূরার প্রতিষ্ঠিত শানে নুযূল হিসেবে নয়। ইবন কাসীর, বাগাভী ও কুরতুবী তিনজনই সূরাটিকে মক্কী বলেন। সংগৃহীত উৎস এর বেশি কিছু বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Witness, Not an Omen",
+          "bn": "সাক্ষী, কুলক্ষণ নয়"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. The verse swears by the sky and by a star as things Allah made; Ibn Kathir's phrase is what He has placed in it. It says nothing about stars shaping a person's fortune, and it gives no licence to read the night sky for luck, marriage or harvest. The oath points the other way, from the star to the soul. Ma'arif al-Qur'an moves from it straight to the guardian over every person and the record kept for the Day of Reckoning.",
+            "bn": "একটি কথা সোজাসুজি বলা দরকার। আয়াতটি আসমান আর একটি তারার শপথ করছে আল্লাহর সৃষ্টি হিসেবে। ইবন কাসীরের ভাষায়, তিনি তাতে যা রেখেছেন। তারা মানুষের ভাগ্য গড়ে দেয়, এমন কোনো কথা এতে নেই। ভাগ্য, বিয়ে বা ফসলের খবর জানতে রাতের আকাশ পড়ার কোনো অনুমতিও এ আয়াত দেয় না। শপথটি উল্টো দিকে ইশারা করে, তারা থেকে মানুষের প্রাণের দিকে। মাআরিফুল কুরআন এখান থেকে সোজা চলে যায় প্রত্যেক মানুষের উপর নিযুক্ত রক্ষক আর হিসাবের দিনের জন্য রাখা আমলনামার কথায়।"
+          },
+          {
+            "en": "So the verse asks the listener to look up on a dark night and notice what has come. It names a star that shows itself only when the day is done, in an oath that will soon turn to his own soul. Whatever else knocks on a person's door at night, a worry, a temptation, a hard memory, this verse sets one visitor first: a sign from Allah, sworn by, and waiting to be understood.",
+            "bn": "আয়াতটি শ্রোতাকে বলে অন্ধকার রাতে চোখ তুলে দেখতে, কী এসেছে। নাম নেয় এমন এক তারার, যা দিন শেষ হলে তবেই দেখা দেয়, এমন এক শপথে যা একটু পরেই ফিরবে তার নিজের প্রাণের দিকে। রাতে মানুষের দরজায় আর যা-ই কড়া নাড়ুক, দুশ্চিন্তা, প্রলোভন বা কোনো কষ্টের স্মৃতি, এ আয়াত একজন আগন্তুককে সবার আগে রাখে: আল্লাহর এক নিদর্শন, যার শপথ করা হয়েছে, আর যা বোঝার অপেক্ষায় আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "86:4": {
     "sections": [
       {

@@ -40705,6 +40705,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Remind others plainly, leave their return and their reckoning to Allah, and live today as someone who is certainly going back to Him.",
     "lessonBn": "অন্যকে স্পষ্ট করে উপদেশ দিন, তাদের ফিরে যাওয়া আর হিসাব আল্লাহর হাতে ছেড়ে দিন, আর আজকের দিনটা কাটান এমন মানুষের মতো, যে নিশ্চিতভাবে তাঁর কাছেই ফিরে যাচ্ছে।"
+  },
+  "86:1": {
+    "reflectionEn": "The surah opens with two words: by the sky, and by the one that comes at night. The Arabs used that second word for any visitor who arrives after dark and has to knock. Here it is a star, the bright one that appears when the day has gone and is hidden while the sun is up. Most nights I do not look at it. Yet Allah swears by it before He says anything else, so that the listener lifts his eyes before he hears the claim. The night sky is not read here for fortunes; it is a creation, offered as a witness. What has come knocking in my own nights, and did I open the door to it as a sign, or sleep through it?",
+    "reflectionBn": "সূরাটি শুরু হয় দুটি শব্দে: শপথ আসমানের, আর শপথ রাতে আগমনকারীর। আরবরা দ্বিতীয় শব্দটি বলত এমন যে-কোনো অতিথিকে, যে অন্ধকার নামার পর আসে আর দরজায় কড়া নাড়ে। এখানে সে একটি তারা, সেই উজ্জ্বল তারা যা দিন ফুরোলে দেখা দেয় আর সূর্য থাকতে লুকিয়ে থাকে। বেশির ভাগ রাতে আমি তার দিকে তাকাই না। অথচ আল্লাহ আর কিছু বলার আগে তারই শপথ করছেন, যেন শ্রোতা দাবিটা শোনার আগে চোখ তুলে উপরে তাকায়। রাতের আকাশ এখানে ভাগ্য গোনার জন্য নয়। সে এক সৃষ্টি, সাক্ষী হিসেবে সামনে আনা। আমার নিজের রাতগুলোতে কী এসে কড়া নেড়েছে? আমি কি তাকে নিদর্শন ভেবে দরজা খুলেছি, নাকি ঘুমিয়ে কাটিয়ে দিয়েছি?",
+    "pointsEn": [
+      "When did I last stop at night and look at the sky long enough to remember who placed the stars in it?",
+      "Allah swears by the sky before stating His claim. Do I let His signs prepare my heart before I hear a reminder, or do I hear reminders with my eyes still down?",
+      "Is there any part of me that still treats the stars as messages about my luck rather than as creations that point to their Maker?",
+      "What knocks on my door late at night, a worry, a screen or a temptation, and what would it mean to let only good things in?",
+      "This surah is short enough to recite in prayer. Do I know it well enough to pray with it tonight?"
+    ],
+    "pointsBn": [
+      "শেষ কবে রাতে থেমে আকাশের দিকে এতক্ষণ তাকিয়েছি যে মনে পড়েছে তারাগুলো কে সেখানে বসিয়েছেন?",
+      "আল্লাহ তাঁর কথা বলার আগে আসমানের শপথ করেন। উপদেশ শোনার আগে আমি কি তাঁর নিদর্শনকে আমার মন তৈরি করতে দিই, নাকি চোখ নামিয়ে রেখেই উপদেশ শুনি?",
+      "আমার ভেতরে কি এখনো কোনো কোণ আছে যা তারাকে স্রষ্টার দিকে ইশারা করা সৃষ্টি না ভেবে আমার ভাগ্যের খবর ভাবে?",
+      "গভীর রাতে আমার দরজায় কী কড়া নাড়ে: দুশ্চিন্তা, মোবাইলের পর্দা, নাকি কোনো প্রলোভন? শুধু ভালোটাকে ভেতরে ঢুকতে দেওয়ার মানে আমার জন্য কী?",
+      "সূরাটি নামাজে পড়ার মতো ছোট। আজ রাতে এটি দিয়ে নামাজ পড়ার মতো করে কি আমি তা জানি?"
+    ],
+    "lessonEn": "Allah opens this surah by swearing by the sky and its night star; look up at His creation as a witness to Him, never as a reader of your fortune.",
+    "lessonBn": "আল্লাহ এ সূরা শুরু করেন আসমান আর তার রাতের তারার শপথে। তাঁর সৃষ্টির দিকে তাকান তাঁর সাক্ষী হিসেবে, কখনো নিজের ভাগ্য পড়ার জন্য নয়।"
   }
 };
 
