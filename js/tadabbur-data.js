@@ -39451,6 +39451,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Pray for yourself and for the believers who went before you, and ask Allah to leave no rancour in your heart towards any believer.",
     "lessonBn": "নিজের জন্য আর আপনার আগে চলে যাওয়া মুমিনদের জন্য দোয়া করুন, আর আল্লাহর কাছে চান যেন কোনো মুমিনের প্রতি আপনার অন্তরে বিদ্বেষ না থাকে।"
+  },
+  "65:8": {
+    "reflectionEn": "The surah has spent seven verses on the end of a marriage: when to divorce, how to count the waiting, where she stays, who pays for the nursing. Then, with no pause, it turns to ruined towns. How many a town turned in disdain from the command of its Lord and His messengers, so We took it to severe account and punished it with a terrible punishment. The placement teaches. Rules about one house and one household belong to the same command by which whole peoples were judged. It is easy to picture defiance as something loud and public, done by others. This verse sits beside the quiet choices of a home. Where am I treating His limits as small because no one is watching?",
+    "reflectionBn": "সাতটি আয়াত জুড়ে সূরাটি কথা বলেছে একটি বিয়ের শেষ নিয়ে। কখন তালাক দেবে, ইদ্দত কীভাবে গুনবে, স্ত্রী কোথায় থাকবে, দুধ পান করানোর খরচ কে দেবে। তারপর কোনো বিরতি ছাড়াই সূরা ফিরে তাকায় ধ্বংস হয়ে যাওয়া জনপদের দিকে। কত জনপদ তাদের রবের আর তাঁর রাসূলদের হুকুম থেকে অহংকারে মুখ ফিরিয়েছে, ফলে আমি তাদের কঠিন হিসাব নিয়েছি আর ভয়ংকর শাস্তি দিয়েছি। জায়গাটাই শিক্ষা দেয়। একটি ঘর আর একটি সংসারের নিয়মও সেই একই হুকুমের অংশ, যার মাপে গোটা জাতির বিচার হয়েছে। নাফরমানি বললে আমরা ভাবি বড়, প্রকাশ্য কিছু, যা অন্যরা করে। অথচ এ আয়াত বসে আছে ঘরের নীরব সিদ্ধান্তগুলোর পাশে। কেউ দেখছে না বলে আমি কোথায় তাঁর সীমাকে ছোট করে দেখছি?",
+    "pointsEn": [
+      "Which ruling of Allah do I keep in front of people but bend at home, where only my family would notice?",
+      "When a command of His feels inconvenient, do I quietly set it aside, or ask Him for the strength to keep it?",
+      "What am I relying on to keep me safe from consequences: numbers, standing, habit, or my obedience?",
+      "If my household were called to account today, which of my dealings in it would I most want to have put right?",
+      "When I read about ruined peoples, do I look for someone else to apply it to, or turn it on myself first?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন বিধান আমি মানুষের সামনে মানি, কিন্তু ঘরে এসে বাঁকিয়ে ফেলি, যেখানে শুধু পরিবারের লোকেরাই টের পায়?",
+      "তাঁর কোনো হুকুম অসুবিধাজনক মনে হলে আমি কি চুপচাপ সেটা সরিয়ে রাখি, নাকি তা মানার শক্তি তাঁর কাছেই চাই?",
+      "পরিণতি থেকে বাঁচতে আমি আসলে কিসের উপর ভরসা করছি: লোকবল, মর্যাদা, অভ্যাস, নাকি আমার আনুগত্য?",
+      "আজই যদি আমার সংসারের হিসাব নেওয়া হতো, সেখানে আমার কোন লেনদেনটা আগে ঠিক করে রাখতে চাইতাম?",
+      "ধ্বংস হয়ে যাওয়া জাতির কথা পড়ে আমি কি অন্য কারও ঘাড়ে তা চাপানোর লোক খুঁজি, নাকি আগে নিজের দিকে ফিরাই?"
+    ],
+    "lessonEn": "Allah's commands inside the home are still His commands. Keep His limits there with care, for peoples who brushed His command aside met a severe reckoning.",
+    "lessonBn": "ঘরের ভেতরের হুকুমও আল্লাহরই হুকুম। সেখানেও যত্ন নিয়ে তাঁর সীমা রক্ষা করুন, কারণ যারা তাঁর হুকুম উপেক্ষা করেছিল, তাদের কঠিন হিসাবের মুখোমুখি হতে হয়েছে।"
   }
 };
 

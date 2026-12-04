@@ -315,6 +315,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "65:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ruined Towns After Household Rules",
+          "bn": "সংসারের বিধানের পর ধ্বংসের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa ka-ayyin min qaryatin 'atat 'an amri rabbiha wa rusulihi, fa-hasabnaha hisaban shadidan wa 'adhdhabnaha 'adhaban nukra: and how many a town turned in disdain from the command of its Lord and His messengers, so We took it to a severe account and punished it with a terrible punishment. Fourteen Arabic words, and they come straight after the rulings of divorce. Seven verses have set the waiting period, the wife's lodging, provision during pregnancy and the wage for nursing. Now the surah looks back at towns.",
+            "bn": "ওয়া কাআইয়্যিন মিন কারইয়াতিন আতাত আন আমরি রাব্বিহা ওয়া রুসুলিহি, ফাহাসাবনাহা হিসাবান শাদীদান ওয়া আযযাবনাহা আযাবান নুকরা: কত জনপদ তাদের রবের আর তাঁর রাসূলদের হুকুম থেকে অবজ্ঞাভরে মুখ ফিরিয়েছে, ফলে আমি তাদের কঠিন হিসাব নিয়েছি আর তাদের দিয়েছি ভয়ংকর শাস্তি। আরবিতে চৌদ্দটি শব্দ। এগুলো এসেছে তালাকের বিধানের ঠিক পরেই। আগের সাতটি আয়াতে ঠিক হয়েছে ইদ্দতের মেয়াদ, স্ত্রীর থাকার জায়গা, গর্ভকালের খরচ আর দুধ পান করানোর পারিশ্রমিক। এবার সূরাটি পেছনে ফিরে তাকায় পুরোনো জনপদগুলোর দিকে।"
+          },
+          {
+            "en": "Al-Qurtubi names the move in one line: having mentioned the rulings, Allah warned against defying the command, and mentioned the insolence of a people and the punishment that came down on them. The wording carries the same link. Verse 65:5 closed a run of these rulings with dhalika amru Allah, that is the command of Allah which He sent down to you, and 65:1 called them the limits of Allah. Here a town turns from amri rabbiha, the command of its Lord. The reader has just been handed a command.",
+            "bn": "কুরতুবী এক লাইনে ব্যাপারটা ধরিয়ে দেন: বিধানগুলো বলার পর আল্লাহ হুকুম অমান্য করা থেকে সাবধান করেছেন, আর এক জাতির ঔদ্ধত্য ও তাদের উপর নেমে আসা শাস্তির কথা উল্লেখ করেছেন। শব্দের মধ্যেও এই যোগসূত্র আছে। ৬৫:৫ আয়াত এ বিধানগুলোর একটি ধারা শেষ করেছে যালিকা আমরুল্লাহ বলে: এটা আল্লাহর হুকুম, যা তিনি তোমাদের প্রতি নাযিল করেছেন। ৬৫:১ আয়াত এগুলোকে বলেছে আল্লাহর সীমা। আর এখানে এক জনপদ মুখ ফিরিয়েছে আমরি রাব্বিহা থেকে, তার রবের হুকুম থেকে। পাঠকের হাতে সবে একটি হুকুম তুলে দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Count Too Large to Give",
+          "bn": "গুনে শেষ করা যায় না"
+        },
+        "p": [
+          {
+            "en": "Ka-ayyin is an Arabic way of saying how many, in the sense of a great many. Al-Qurtubi does not stop on it here; he says he has already discussed it in Al 'Imran, where it opens 3:146, wa ka-ayyin min nabiyyin, how many a prophet fought with many devoted men beside him. Al-Muyassar renders the phrase in this verse plainly as many of the towns. The same opening, ka-ayyin min qaryatin, also begins 22:45 and 22:48, where towns that did wrong are destroyed or given respite and then seized.",
+            "bn": "কাআইয়্যিন মানে কত, অর্থাৎ অনেক। কুরতুবী এখানে এ শব্দে থামেন না। তিনি বলেন, আলে ইমরানে এ নিয়ে আগেই কথা বলেছেন। সেখানে ৩:১৪৬ আয়াত শুরু হয়েছে ওয়া কাআইয়্যিন মিন নাবিয়্যিন দিয়ে: কত নবী ছিলেন, যাঁদের সঙ্গে থেকে বহু আল্লাহওয়ালা লড়াই করেছেন। মুয়াসসার এই আয়াতের কথাটাকে সহজভাবে বলে: অনেক জনপদ। একই শুরু, কাআইয়্যিন মিন কারইয়াতিন, পাওয়া যায় ২২:৪৫ ও ২২:৪৮ আয়াতেও। সেখানে জুলুমকারী জনপদ কোথাও ধ্বংস হয়েছে, কোথাও অবকাশ পেয়ে পরে পাকড়াও হয়েছে।"
+          },
+          {
+            "en": "The verse speaks of the town, but the commentators read through to its people. Al-Qurtubi says it outright: the town is named, and its people are meant. At-Tabari begins his gloss with the words the people of a town, and al-Muyassar says many towns whose people disobeyed. The Arabic keeps the town as its grammatical subject, so the verbs and pronouns that follow are feminine to match it. But houses and streets do not defy a command. People do, and it is people who are reckoned with.",
+            "bn": "আয়াতটি জনপদের কথা বলে, কিন্তু তাফসীরকারেরা দেখেন তার মানুষগুলোকে। কুরতুবী সোজা বলে দেন: নাম নেওয়া হয়েছে জনপদের, উদ্দেশ্য তার অধিবাসীরা। তাবারী তাঁর ব্যাখ্যা শুরু করেন 'এক জনপদের অধিবাসীরা' কথাটি দিয়ে। মুয়াসসারও বলে, অনেক জনপদ, যার অধিবাসীরা নাফরমানি করেছে। আরবি বাক্যে জনপদই কর্তা, তাই পরের ক্রিয়া আর সর্বনামগুলো তার সঙ্গে মিলিয়ে স্ত্রীলিঙ্গে এসেছে। তবে ঘরবাড়ি আর রাস্তাঘাট হুকুম অমান্য করে না। অমান্য করে মানুষ, আর হিসাবও নেওয়া হয় মানুষেরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'Atat Holds",
+          "bn": "আতাত শব্দের ভেতরে"
+        },
+        "p": [
+          {
+            "en": "The verb 'atat is the hinge of the verse, and the commentators gloss it with a cluster of words. Ibn Kathir: it rebelled, transgressed and was too proud to follow the command of Allah and to follow His messengers. Al-Baghawi: it disobeyed and transgressed, and he reads the second object as the command of His messengers. Al-Qurtubi gives the bare sense, it disobeyed. Disobedience names the act, transgression the crossing of a line, pride the stance behind both.",
+            "bn": "আয়াতের কেন্দ্রে আছে আতাত ক্রিয়াটি। তাফসীরকারেরা কয়েকটি শব্দ মিলিয়ে এর অর্থ খোলেন। ইবন কাসীর বলেন: বিদ্রোহ করেছে, সীমা ছাড়িয়েছে, আর আল্লাহর হুকুম মানতে ও তাঁর রাসূলদের অনুসরণ করতে অহংকার দেখিয়েছে। বাগাভী বলেন: নাফরমানি করেছে আর সীমা ছাড়িয়েছে। দ্বিতীয় অংশটিকে তিনি পড়েন 'তাঁর রাসূলদের হুকুম' হিসেবে। কুরতুবী দেন সবচেয়ে ছোট অর্থটি: নাফরমানি করেছে। নাফরমানি হলো কাজটা। সীমালঙ্ঘন হলো রেখা পার হওয়া। আর অহংকার হলো দুটোর পেছনের মনোভাব।"
+          },
+          {
+            "en": "At-Tabari stretches the verb across time: the people of a town transgressed against their Lord's command and opposed it, and the command of His messengers, then persisted in their transgression and insolence and pressed on in their disbelief. He reports two early glosses. As-Suddi said: it altered and disobeyed. Ibn Zayd said that 'utuw here means disbelief and disobedience, and that 'atat 'an amri rabbiha means it left the command and did not accept it. On every gloss, the command had arrived and was refused.",
+            "bn": "তাবারী ক্রিয়াটিকে সময়ের উপর ছড়িয়ে দেন। এক জনপদের লোকেরা তাদের রবের হুকুমের বিরুদ্ধে সীমা ছাড়িয়েছে, তা অমান্য করেছে, রবের রাসূলদের হুকুমও। তারপর নিজেদের সীমালঙ্ঘন আর ঔদ্ধত্যে লেগে থেকেছে, কুফরিতে আরও গভীরে ঢুকেছে। তিনি আগের যুগের দুটি ব্যাখ্যা উদ্ধৃত করেন। সুদ্দী বলেছেন: বদলে দিয়েছে আর নাফরমানি করেছে। ইবন যায়দ বলেছেন, এখানে উতুউ মানে কুফরি আর নাফরমানি। আর আতাত আন আমরি রাব্বিহা মানে, হুকুমটা ছেড়ে দিয়েছে, কবুল করেনি। যে ব্যাখ্যাই ধরুন, হুকুম তাদের কাছে পৌঁছেছিল, আর তারা তা ফিরিয়ে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Any Defiant People, or One?",
+          "bn": "যেকোনো জাতি, নাকি নির্দিষ্ট একটি?"
+        },
+        "p": [
+          {
+            "en": "The main reading leaves the towns unnamed and general. Ibn Kathir says Allah here threatens whoever opposes His command, denies His messengers and follows a way other than what He laid down, by telling what befell earlier nations for doing the same. As-Sa'di says Allah is telling of His destruction of the insolent nations and the generations that denied the messengers. At-Tabari's own gloss is general too: the people of a town who transgressed against their Lord's command and that of His messengers.",
+            "bn": "প্রধান ব্যাখ্যায় জনপদগুলোর নাম নেই, কথাটা সাধারণ। ইবন কাসীর বলেন, যে আল্লাহর হুকুমের বিরোধিতা করে, তাঁর রাসূলদের মিথ্যা বলে আর তাঁর দেওয়া পথ ছেড়ে অন্য পথ ধরে, আল্লাহ এখানে তাকে সতর্ক করছেন। সতর্ক করছেন আগের জাতিগুলোর পরিণতি শুনিয়ে, যারা ঠিক এ কাজই করেছিল। সা'দী বলেন, আল্লাহ এখানে জানাচ্ছেন কীভাবে তিনি উদ্ধত জাতিগুলো আর রাসূলদের অস্বীকারকারী প্রজন্মগুলোকে ধ্বংস করেছেন। তাবারীর নিজের ব্যাখ্যাও সাধারণ: এক জনপদের লোকেরা, যারা রবের হুকুম আর তাঁর রাসূলদের হুকুমের বিরুদ্ধে সীমা ছাড়িয়েছে।"
+          },
+          {
+            "en": "At-Tabari then adds a narrower reading under the words it has been said: they were a people who opposed their Lord's command concerning divorce, and by telling of them Allah threatened this community that He would do to it what He did to them if it opposed His command in that. He gives a chain for it to 'Umar ibn Sulayman, who said of this verse: a town that was punished over divorce. Neither at-Tabari nor any other commentary fetched here names that town or tells its story.",
+            "bn": "এরপর তাবারী 'বলা হয়েছে' কথাটি দিয়ে আরও সংকীর্ণ একটি ব্যাখ্যা আনেন। তারা ছিল এমন এক জাতি, যারা তালাকের ব্যাপারে রবের হুকুমের বিরোধিতা করেছিল। তাদের খবর শুনিয়ে আল্লাহ এই উম্মতকে সতর্ক করেছেন: এ ব্যাপারে তারাও যদি হুকুমের বিরোধিতা করে, তাদের সঙ্গেও তা-ই করা হবে, যা ওদের সঙ্গে করা হয়েছিল। এর জন্য তিনি উমর ইবন সুলায়মান পর্যন্ত একটি সনদ দেন, যিনি এ আয়াত সম্পর্কে বলেছেন: এক জনপদ, যাকে তালাকের কারণে শাস্তি দেওয়া হয়েছিল। তাবারী বা এখানে দেখা অন্য কোনো তাফসীর সেই জনপদের নাম বা কাহিনি বলে না।"
+          },
+          {
+            "en": "The two readings differ in scope, and at-Tabari sets the second after his own without weighing them. For the reader of Surat at-Talaq they meet at one point. On the general reading, the rulings just given are part of the command of the Lord that such towns refused. On the narrower one, they are the very matter over which a town was punished. Either way, the verse is not changing the subject. It is telling the household what is at stake.",
+            "bn": "দুটি ব্যাখ্যার পরিধি আলাদা। তাবারী নিজের ব্যাখ্যার পরে দ্বিতীয়টি রেখেছেন, দুটোকে পাল্লায় তুলে মাপেননি। তবে সূরা তালাকের পাঠকের জন্য দুটোই এক জায়গায় এসে মেলে। সাধারণ ব্যাখ্যায়, সবে যে বিধানগুলো দেওয়া হলো, সেগুলো রবের সেই হুকুমেরই অংশ, যা ওই জনপদগুলো প্রত্যাখ্যান করেছিল। সংকীর্ণ ব্যাখ্যায়, ঠিক এ বিষয়েই একটি জনপদ শাস্তি পেয়েছিল। যেভাবেই পড়ুন, আয়াতটি প্রসঙ্গ বদলাচ্ছে না। সংসারকে জানিয়ে দিচ্ছে, এখানে কী ঝুঁকি রয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Comes First, Here or There?",
+          "bn": "কোনটা আগে, দুনিয়া না আখিরাত?"
+        },
+        "p": [
+          {
+            "en": "The real disagreement concerns when the account and the punishment fall. Al-Qurtubi's first reading: fa-hasabnaha means We repaid it with punishment in this world, and the terrible punishment is in the Hereafter. At-Tabari says the punishment that is nukr is the punishment of Hell. Al-Baghawi cites Muqatil: He reckoned with it by its deeds in this world and repaid it with punishment, and that is the punishment the verse names next. Al-Baghawi then glosses that punishment as horrid, and as the punishment of the Fire.",
+            "bn": "আসল মতভেদ হলো, হিসাব আর শাস্তি কখন আসে। কুরতুবীর প্রথম ব্যাখ্যা: ফাহাসাবনাহা মানে, দুনিয়াতে আমি তাকে শাস্তি দিয়ে প্রতিফল দিয়েছি, আর ভয়ংকর শাস্তিটি আখিরাতে। তাবারী বলেন, নুকর শাস্তি মানে জাহান্নামের শাস্তি। বাগাভী মুকাতিলের কথা আনেন: দুনিয়াতে তার আমল দিয়ে তার হিসাব নিয়েছেন, তারপর শাস্তি দিয়ে প্রতিফল দিয়েছেন, আর আয়াতের পরের অংশে সেই শাস্তিরই কথা। এরপর বাগাভী নিজে সেই শাস্তির অর্থ করেন বীভৎস, আর বলেন এটা জাহান্নামের আগুনের শাস্তি।"
+          },
+          {
+            "en": "Both al-Qurtubi and al-Baghawi then record, under the words it has been said, a reading that reverses the order. The verse, on this view, has a part brought forward and a part held back: We punished it in this world with hunger, drought and the sword, and took it to a severe account in the Hereafter. Al-Qurtubi's list goes on to swallowing by the earth, transformation and every other calamity; al-Baghawi closes his with all other trials. Both name this world for the punishment and the Hereafter for the account.",
+            "bn": "কুরতুবী আর বাগাভী দুজনেই এরপর 'বলা হয়েছে' কথাটি দিয়ে এমন এক ব্যাখ্যা উল্লেখ করেন, যা ক্রম উল্টে দেয়। এ মতে আয়াতে একটি অংশ আগে আর একটি অংশ পরে এসেছে। অর্থ দাঁড়ায়: দুনিয়াতে আমি তাদের ক্ষুধা, দুর্ভিক্ষ আর তরবারি দিয়ে শাস্তি দিয়েছি, আর কঠিন হিসাব নিয়েছি আখিরাতে। কুরতুবীর তালিকায় আরও আছে মাটিতে ধসে যাওয়া, চেহারা বিকৃত হওয়া আর অন্য সব বিপদ। বাগাভী তালিকা শেষ করেন 'অন্য সব বিপদ-আপদ' বলে। দুজনের বর্ণনাতেই শাস্তি দুনিয়াতে, হিসাব আখিরাতে।"
+          },
+          {
+            "en": "Al-Muyassar says: We took them to account for their deeds in this world with a severe account, and punished them with a great, abhorrent punishment. Its phrase in this world can be read with the account or with the deeds, and Muqatil's line has the same two edges. The commentators record these readings without one cancelling another, and this article leaves them there. None of them questions that the account was severe and the punishment terrible.",
+            "bn": "মুয়াসসার বলে: আমি দুনিয়াতে তাদের আমলের কঠিন হিসাব নিয়েছি, আর তাদের দিয়েছি ভয়াবহ, ঘৃণ্য শাস্তি। আরবিতে 'দুনিয়াতে' কথাটি হিসাবের সঙ্গেও পড়া যায়, আমলের সঙ্গেও। মুকাতিলের কথাতেও একই দুই দিক আছে। তাফসীরকারেরা একটি দিয়ে অন্যটি বাতিল না করে এ ব্যাখ্যাগুলো উল্লেখ করেছেন। এ লেখাও এগুলোকে সেখানেই রেখে দিচ্ছে। তবে হিসাব যে কঠিন ছিল আর শাস্তি যে ভয়ংকর, তা নিয়ে কারও কোনো প্রশ্ন নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Past Verbs, Unfinished Story",
+          "bn": "অতীতের ক্রিয়া, অসমাপ্ত কাহিনি"
+        },
+        "p": [
+          {
+            "en": "Both verbs, hasabna and 'adhdhabna, are in the past tense, and any reading that places the account or the punishment in the Hereafter must account for that. Al-Baghawi answers in a clause: their wording is past and their meaning is future. Ma'arif al-Qur'an, drawing on Ruh al-Ma'ani, reads the severe account and the terrible punishment as what will happen in the Hereafter, and explains the past tense as a way of showing that these events are as certain as if they had already taken place.",
+            "bn": "হাসাবনা আর আযযাবনা, দুটি ক্রিয়াই অতীতকালে। তাই হিসাব বা শাস্তিকে যে ব্যাখ্যা আখিরাতে রাখে, তাকে এর কারণ বলতে হয়। বাগাভী এক বাক্যে উত্তর দেন: শব্দ দুটি অতীতের, অর্থ ভবিষ্যতের। মাআরিফুল কুরআন রূহুল মাআনীর বরাতে কঠিন হিসাব আর ভয়ংকর শাস্তিকে আখিরাতের ঘটনা হিসেবে পড়ে। অতীতকাল ব্যবহারের ব্যাখ্যা সেখানে এই: ঘটনাগুলো এতটাই নিশ্চিত, যেন ঘটে গেছে।"
+          },
+          {
+            "en": "Ma'arif then offers two other ways in. Hisab here may not mean questioning at all but the fixing of the punishment, in which case it could refer to what the deniers met in this world. Or the severe account will indeed take place in the Hereafter, but it has already been recorded, and is being recorded day by day, in the register of deeds, which is why it is spoken of as done. On that reading the punishment is the destruction of past nations, and only 65:10 turns to the Hereafter.",
+            "bn": "এরপর মাআরিফ আরও দুটি পথ দেখায়। এখানে হিসাব মানে হয়তো জিজ্ঞাসাবাদ নয়, বরং শাস্তি নির্ধারণ। তাহলে কথাটি দুনিয়াতেই অস্বীকারকারীদের উপর আসা শাস্তির দিকে ইঙ্গিত করতে পারে। অথবা কঠিন হিসাবটি হবে আখিরাতেই, কিন্তু আমলনামায় তা আগেই লেখা হয়ে গেছে, প্রতিদিন লেখা হচ্ছে। তাই একে সম্পন্ন কাজ হিসেবে বলা হয়েছে। এ ব্যাখ্যায় শাস্তি মানে পুরোনো জাতিগুলোর ধ্বংস, যারা আল্লাহ আর তাঁর রাসূলদের হুকুম অমান্য করেছিল। আখিরাতের কথা আসে কেবল ৬৫:১০ আয়াতে।"
+          },
+          {
+            "en": "The next verses finish the warning. Verse 65:9 says the town tasted the evil result of its affair and its end was loss, and 65:10 says Allah has prepared for them a severe punishment. Ibn Kathir, in the English abridgement, translates the second verb of 65:8 as and We shall punish it, and reads the prepared punishment of 65:10 as being in the Hereafter, added to the torment sent down on them in this life.",
+            "bn": "পরের আয়াতগুলোতে সতর্কবাণী শেষ হয়। ৬৫:৯ আয়াত বলে, জনপদটি তার কাজের মন্দ পরিণাম ভোগ করেছে, আর তার শেষটা ছিল ক্ষতি। ৬৫:১০ আয়াত বলে, আল্লাহ তাদের জন্য কঠিন শাস্তি প্রস্তুত রেখেছেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৬৫:৮ আয়াতের দ্বিতীয় ক্রিয়াটির অনুবাদ করেছে ভবিষ্যৎকালে: আর আমি তাকে শাস্তি দেব। আর ৬৫:১০ আয়াতের প্রস্তুত শাস্তিকে পড়েছে আখিরাতের শাস্তি হিসেবে, যা দুনিয়াতে নেমে আসা আযাবের উপর অতিরিক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reckoning That Overlooks Nothing",
+          "bn": "যে হিসাবে কিছুই ছাড় পায় না"
+        },
+        "p": [
+          {
+            "en": "What made the account severe? At-Tabari says: We took it to account for Our blessings upon it and for its gratitude, a reckoning in which We went into everything against them, pardoned them nothing and passed over nothing. He reports Ibn Zayd: We did not let it off; the severe account is that which has no pardon in it. Through 'Ali ibn Abi Talha he reports Ibn 'Abbas (RA): We did not show mercy. Al-Baghawi names the manner: by close scrutiny and going into every detail.",
+            "bn": "হিসাবটা কঠিন হলো কেন? তাবারী বলেন: তাদের উপর আমার নিয়ামত আর সেই নিয়ামতের শুকরিয়ার হিসাব নিয়েছি। এমন হিসাব, যেখানে খুঁটিয়ে সব ধরা হয়েছে, কিছুই মাফ করা হয়নি, কিছুই এড়িয়ে যাওয়া হয়নি। তিনি ইবন যায়দের কথা আনেন: আমি তাকে ছাড় দিইনি। কঠিন হিসাব মানে সেই হিসাব, যাতে মাফের কিছুই নেই। আলী ইবন আবী তালহার সূত্রে তিনি ইবন আব্বাস (রাঃ)-এর কথা আনেন: আমি দয়া করিনি। বাগাভী এর ধরন বলে দেন: চুলচেরা যাচাই আর প্রতিটি খুঁটিনাটি ধরে।"
+          },
+          {
+            "en": "At-Tabari's phrase repays attention. The account is over blessings and thanks. The towns were not only told what to do; they had been given much, and the reckoning asked what they had done with it. Ibn Zayd and Ibn 'Abbas describe the same account from its other side: what was withheld was pardon and mercy. A reckoning can be strict and still forgive. This one, on their reading, was strict and did not, because the people had refused the command that came with the gifts.",
+            "bn": "তাবারীর কথাটা মনে রাখার মতো। হিসাবটা নিয়ামত আর শুকরিয়ার। জনপদগুলোকে শুধু হুকুম দেওয়া হয়নি, তাদের অনেক কিছু দেওয়াও হয়েছিল। হিসাবের প্রশ্ন ছিল, সেগুলো দিয়ে তারা কী করেছে। ইবন যায়দ আর ইবন আব্বাস (রাঃ) একই হিসাবকে দেখেন অন্য দিক থেকে: যা আটকে রাখা হয়েছিল, তা হলো মাফ আর দয়া। কড়া হিসাবেও ক্ষমা থাকতে পারে। কিন্তু তাঁদের ব্যাখ্যায় এ হিসাব ছিল কড়া, ক্ষমা ছিল না। কারণ উপহারের সঙ্গে যে হুকুম এসেছিল, লোকেরা সেটাই ফিরিয়ে দিয়েছিল।"
+          },
+          {
+            "en": "Nukr is the second weight. Ibn Kathir and al-Baghawi gloss it as abhorrent and horrid; at-Tabari as great and abhorrent. Al-Qurtubi says an-nukr is al-munkar, that it has been read both light and heavy, nukr and nukur, and that he dealt with it in al-Kahf. There the same word appears in 18:74, and 18:87 has the very phrase 'adhaban nukra. As-Sa'di adds that their numbers and strength did not help them at all once the severe account came.",
+            "bn": "দ্বিতীয় ভার হলো নুকর শব্দটি। ইবন কাসীর আর বাগাভী এর অর্থ করেন ঘৃণ্য ও বীভৎস। তাবারী বলেন, বিশাল আর ঘৃণ্য। কুরতুবী বলেন, আন-নুকর মানে আল-মুনকার। শব্দটি হালকা আর ভারী দুভাবেই পড়া হয়েছে, নুকর ও নুকুর, আর সূরা কাহফে তিনি এ নিয়ে আলোচনা করেছেন। সেখানে ১৮:৭৪ আয়াতে একই শব্দ আছে, আর ১৮:৮৭ আয়াতে হুবহু আযাবান নুকরা কথাটি। সা'দী যোগ করেন, কঠিন হিসাব যখন এল, তাদের লোকবল আর শক্তি তাদের কোনো কাজে আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bringing the Warning Home",
+          "bn": "সতর্কবাণী নিজের ঘরে"
+        },
+        "p": [
+          {
+            "en": "The verse tells of peoples who defied their Lord and His messengers, and of what came to them. It names no present-day town, nation or community, and it gives no reader a licence to aim it at any of them, or to turn it into a verdict on any living people. The commentators read it as a warning addressed to those who hear it. Ibn Kathir says Allah is threatening whoever opposes His command, and at-Tabari's narrower report makes it a threat to this community over its own conduct.",
+            "bn": "আয়াতটি সেই জাতিগুলোর কথা বলে, যারা তাদের রব আর তাঁর রাসূলদের অমান্য করেছিল, আর বলে তাদের পরিণতির কথা। আজকের কোনো জনপদ, দেশ বা গোষ্ঠীর নাম এতে নেই। কাউকে আঙুল তুলে এ আয়াত কারও দিকে তাক করার অনুমতিও দেয় না, জীবিত কোনো জাতির ব্যাপারে রায় বানানোর অনুমতিও দেয় না। তাফসীরকারেরা একে পড়েছেন শ্রোতার প্রতি সতর্কবাণী হিসেবে। ইবন কাসীর বলেন, আল্লাহ সতর্ক করছেন তাকে, যে তাঁর হুকুমের বিরোধিতা করে। আর তাবারীর সংকীর্ণ বর্ণনায় সতর্কবাণীটা এই উম্মতের প্রতি, তার নিজের আচরণ নিয়ে।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and this article brings none. What it has instead is its setting. The command the towns turned from sits, for this reader, in the rulings just before it: count the waiting period, do not put her out of her home, do not harm her to make life narrow for her, spend on her through pregnancy, pay her for nursing. These are household matters. The verse sets them inside the Lord's command.",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, এ লেখাও কোনো হাদীস আনছে না। তার বদলে আছে আয়াতের প্রেক্ষাপট। জনপদগুলো যে হুকুম থেকে মুখ ফিরিয়েছিল, এ পাঠকের জন্য তা রয়েছে ঠিক আগের বিধানগুলোতে। ইদ্দত গুনে রাখো, স্ত্রীকে তার ঘর থেকে বের করে দিয়ো না, তাকে কষ্টে ফেলতে জ্বালাতন কোরো না, গর্ভকালে খরচ দাও, দুধ পান করালে পারিশ্রমিক দাও। এগুলো সংসারের ভেতরের ব্যাপার। আয়াতটি এগুলোকে রবের হুকুমের মধ্যেই রেখে দেয়।"
+          },
+          {
+            "en": "Verse 65:10 draws the conclusion in its own words: so fear Allah, O people of understanding who have believed. Ibn Kathir, in the English abridgement, glosses it as do not be like them, or you will suffer what they suffered. The ruined towns are offered not as spectacle but as the end of a road that begins with a command treated as optional. The question the verse leaves is a private one: which command of my Lord am I leaving where it lies?",
+            "bn": "৬৫:১০ আয়াত নিজের ভাষাতেই উপসংহার টানে: অতএব আল্লাহকে ভয় করো, হে বুদ্ধিমান লোকেরা, যারা ঈমান এনেছ। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এর অর্থ করে: তাদের মতো হয়ো না, হলে তারা যা ভোগ করেছে, তোমরাও তা ভোগ করবে। ধ্বংস হয়ে যাওয়া জনপদগুলোকে তামাশা হিসেবে নয়, দেখানো হয়েছে একটি পথের শেষ হিসেবে, যে পথের শুরু হুকুমকে ঐচ্ছিক ভাবা থেকে। আয়াতটি যে প্রশ্ন রেখে যায়, তা একান্ত নিজের: আমার রবের কোন হুকুম আমি যেখানে পড়ে আছে, সেখানেই ফেলে রেখেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "65:12": {
     "sections": [
       {
