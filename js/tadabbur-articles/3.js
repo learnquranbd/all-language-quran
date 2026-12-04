@@ -1503,6 +1503,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Day Is Fastened",
+          "bn": "দিনটি কিসের সঙ্গে বাঁধা"
+        },
+        "p": [
+          {
+            "en": "Yawma tajidu kullu nafsin: the Day every soul will find. The verse opens on a word of time with no verb of its own before it, and the commentators ask what holds it. Al-Qurtubi lists four possibilities. It may hang on 'And Allah warns you of Himself', on 'and to Allah is the destination' at the end of 3:28, or on 'Allah is over all things competent' at the end of 3:29. Or it may stand apart, with 'remember' understood before it, as a Day follows a description of Allah in 14:47 and 14:48.",
+            "bn": "ইয়াওমা তাজিদু কুল্লু নাফসিন: যেদিন প্রত্যেক প্রাণ পাবে। আয়াতটি শুরু হয়েছে সময়বাচক একটি শব্দ দিয়ে, যার আগে তার নিজের কোনো ক্রিয়া নেই। তাই তাফসীরকারেরা জানতে চান, শব্দটিকে কোন কথা ধরে রেখেছে। কুরতুবী চারটি সম্ভাবনা গুনে দেখান। হতে পারে এটি এই আয়াতেরই 'আল্লাহ তোমাদেরকে তাঁর নিজের ব্যাপারে সাবধান করছেন' কথার সঙ্গে যুক্ত। হতে পারে ৩:২৮ আয়াতের শেষে 'আর আল্লাহরই দিকে প্রত্যাবর্তন' কথার সঙ্গে, কিংবা ৩:২৯ আয়াতের শেষে 'আল্লাহ সকল বস্তুর উপর ক্ষমতাবান' কথার সঙ্গে। আবার এটি আলাদাও দাঁড়াতে পারে, আগে 'স্মরণ কর' উহ্য ধরে নিয়ে। ১৪:৪৭ ও ১৪:৪৮ আয়াতেও আল্লাহর গুণের বর্ণনার পর এভাবে একটি দিনের কথা আসে।"
+          },
+          {
+            "en": "At-Tabari takes the first: Allah warns you of Himself on the Day every soul finds what it did, for on that Day your return is to Him, so beware of Him for your own sakes on account of your sins. He also reports that some scholars of Arabic read it as 'and remember the Day', because the Qur'an came down to command and to remind, and in several places says 'fear a Day'. Al-Baghawi gives two routes: 'in the Day', with the preposition dropped, or a verb understood, 'remember and fear the Day'.",
+            "bn": "তাবারী প্রথম মতটি নেন। তাঁর ব্যাখ্যায় কথাটা দাঁড়ায় এমন: যেদিন প্রত্যেক প্রাণ নিজের কাজ পাবে, সেদিনের ব্যাপারে আল্লাহ তোমাদেরকে তাঁর নিজের সম্পর্কে সাবধান করছেন। কারণ সেদিন তোমাদের ফেরা তাঁরই কাছে, তাই নিজেদের গুনাহের কথা ভেবে নিজেদের স্বার্থেই তাঁকে ভয় কর। তিনি আরও জানান, আরবি ভাষার কিছু পণ্ডিত এর অর্থ করেছেন 'আর সেই দিনকে স্মরণ কর'। তাঁদের যুক্তি, কুরআন নেমেছে আদেশ ও উপদেশের জন্য, আর একাধিক জায়গায় বলে 'সেই দিনকে ভয় কর'। বাগাভী দুটি পথ দেখান: হয় 'সেই দিনে', অব্যয়টি বাদ পড়েছে; নয়তো উহ্য ক্রিয়া, 'সেই দিনকে স্মরণ কর ও ভয় কর'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Found Waiting, Kept in Full",
+          "bn": "সাজিয়ে রাখা, পুরোটা রাখা"
+        },
+        "p": [
+          {
+            "en": "Kullu nafsin: every soul. As-Sa'di defines the two words that divide the verse. Khayr is a name that gathers every righteous deed that brings a person near to Allah, small or great; su' is a name that gathers every evil deed that angers Him, small or great. At-Tabari adds a point of grammar. The ma before 'amilat means 'that which', not 'whatever' as a condition, because the verb tajid acts on it. So the verse reads: the Day every soul finds that which it did of good, and that which it did of evil.",
+            "bn": "কুল্লু নাফসিন: প্রত্যেক প্রাণ। আয়াতটি যে দুটি শব্দে ভাগ হয়েছে, সা'দী সেগুলোর সংজ্ঞা দেন। খাইর এমন এক নাম, যার ভেতরে পড়ে আল্লাহর নিকটে নিয়ে যাওয়া প্রতিটি নেক আমল, ছোট হোক বা বড়। সূ' এমন এক নাম, যার ভেতরে পড়ে আল্লাহকে অসন্তুষ্ট করা প্রতিটি মন্দ আমল, ছোট হোক বা বড়। তাবারী ব্যাকরণের একটি কথা যোগ করেন। 'আমিলাত'-এর আগের 'মা' এখানে 'যা কিছু', শর্তের অর্থে 'যদি যা' নয়, কারণ তাজিদ ক্রিয়াটি সরাসরি এর উপর পড়েছে। ফলে অর্থ দাঁড়ায়: যেদিন প্রত্যেক প্রাণ পাবে তার করা ভালো কাজ, আর তার করা মন্দ কাজ।"
+          },
+          {
+            "en": "Then muhdaran, made present. Qatada, in at-Tabari's chain, glosses it muwaffaran: in full, and at-Tabari's own paraphrase uses the same word. As-Sa'di says complete and in full, not short by an atom's weight, and cites 99:7, whoever does an atom's weight of good will see it. Al-Baghawi says nothing of it is withheld, citing 18:49, they will find what they did present. The Muyassar pictures the good waiting for its owner, in full, to be repaid. Ibn Kathir says all of a servant's deeds, good and evil, are brought before him, and cites 75:13.",
+            "bn": "এরপর মুহদারান, হাজির করা। তাবারীর সনদে কাতাদা এর অর্থ করেন মুওয়াফফারান, অর্থাৎ পুরোপুরি। তাবারী নিজের ব্যাখ্যাতেও এই শব্দটিই ব্যবহার করেন। সা'দী বলেন, পূর্ণ ও পুরোপুরি, এক অণু পরিমাণও কম নয়। প্রমাণ হিসেবে আনেন ৯৯:৭: কেউ অণু পরিমাণ ভালো কাজ করলে তা দেখবে। বাগাভী বলেন, এর কিছুই কেটে রাখা হবে না, আর উদ্ধৃত করেন ১৮:৪৯: তারা যা করেছে, তা হাজির পাবে। মুয়াসসারের ছবিতে ভালো কাজটি তার মালিকের অপেক্ষায় থাকে, পুরোপুরি, যাতে তার প্রতিদান দেওয়া হয়। ইবন কাসীর বলেন, বান্দার ভালো-মন্দ সব আমল তার সামনে হাজির করা হবে, আর উদ্ধৃত করেন ৭৫:১৩।"
+          },
+          {
+            "en": "Al-Baghawi reports that some read 'what it did of evil' as part of what the soul finds present, while others read it as a new sentence. The second group's evidence is the reading of Ibn Mas'ud (RA): wa ma 'amilat min su'in waddat, with the wish in the past tense. Al-Qurtubi explains why that matters. With tawaddu in the present, ma cannot be a condition unless a dropped fa is assumed; had the verb been past, it could have been. On the first reading the verse says outright that evil too is found present.",
+            "bn": "বাগাভী জানান, কেউ কেউ 'আর যা সে মন্দ করেছে' অংশটিকে প্রাণ যা হাজির পাবে তারই অংশ ধরেছেন। অন্যরা একে নতুন বাক্য হিসেবে পড়েছেন। দ্বিতীয় দলের প্রমাণ ইবন মাসঊদ (রাঃ)-এর কিরাআত: ওয়া মা 'আমিলাত মিন সূইন ওয়াদ্দাত, যেখানে কামনার ক্রিয়াটি অতীত কালে। কেন এটা গুরুত্বপূর্ণ, কুরতুবী তা বুঝিয়ে দেন। তাওয়াদ্দু বর্তমান কালে থাকায় 'মা' শর্তবাচক হতে পারে না, যদি না একটি বাদ পড়া 'ফা' ধরে নেওয়া হয়। ক্রিয়াটি অতীত হলে তা হতে পারত। প্রথম পাঠে আয়াতটি সরাসরিই বলে দেয়, মন্দ কাজও হাজির পাওয়া যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far Is Amad Ba'id?",
+          "bn": "আমাদান বাঈদা কত দূর"
+        },
+        "p": [
+          {
+            "en": "Amadan ba'idan: a far amad. At-Tabari defines amad as the ghaya, the end-point a thing reaches, and quotes a line of at-Tirimmah: every living thing completes the count of its years and perishes when its amad runs out, meaning the end of its term. Al-Qurtubi also says amad is the ghaya, with the plural amad, and notes the phrase used of a horse that seizes the mark ahead of the field, quoting an-Nabigha. He adds a separate sense: anger, from amida, to be angry.",
+            "bn": "আমাদান বাঈদা: দূরের এক আমাদ। তাবারী আমাদের অর্থ করেন গায়া, অর্থাৎ যে শেষ সীমায় কোনো কিছু গিয়ে পৌঁছায়। সঙ্গে তিরিম্মাহর একটি পঙক্তি আনেন: প্রতিটি প্রাণী তার আয়ুর গোনা দিনগুলো পূর্ণ করে, আর তার আমাদ ফুরোলে বিদায় নেয়। তাবারী বলেন, এখানে আমাদ মানে তার মেয়াদের শেষ সীমা। কুরতুবীও বলেন আমাদ মানে গায়া, বহুবচন আমাদ। দৌড়ে যে ঘোড়া সবার আগে নিশানায় পৌঁছে, তার বেলায় যে কথাটা বলা হয়, সেটাও তিনি উল্লেখ করেন, আর নাবিগার কবিতা উদ্ধৃত করেন। আলাদা একটি অর্থও তিনি জানান: রাগ, আমিদা থেকে, অর্থাৎ রেগে যাওয়া।"
+          },
+          {
+            "en": "The early glosses measure the distance differently. As-Suddi says a far place, in at-Tabari and al-Baghawi. Ibn Jurayj, in at-Tabari, says a term, ajal. Muqatil, in al-Baghawi, says as between the east and the west, and al-Qurtubi glosses it the same way in passing. The Muyassar says a distant stretch of time. As-Sa'di says a long distance, because of the greatness of the soul's regret and the force of its grief. Place, time or end-point: each gloss gives the wish a different shape, and all of them describe a distance the soul can no longer make.",
+            "bn": "প্রথম যুগের ব্যাখ্যাগুলো দূরত্বটা মাপে ভিন্ন ভিন্নভাবে। তাবারী ও বাগাভীর বর্ণনায় সুদ্দী বলেন, দূরের কোনো জায়গা। তাবারীর বর্ণনায় ইবন জুরাইজ বলেন, একটি মেয়াদ, আজাল। বাগাভীর বর্ণনায় মুকাতিল বলেন, পূর্ব আর পশ্চিমের মাঝে যতটা দূরত্ব। কুরতুবীও প্রসঙ্গক্রমে একই অর্থ করেন। মুয়াসসার বলে, দীর্ঘ এক সময়ের ব্যবধান। সা'দী বলেন, অনেক লম্বা দূরত্ব, কারণ প্রাণটির আফসোস তখন বিশাল আর দুঃখ প্রবল। জায়গা, সময় কিংবা শেষ সীমা, প্রতিটি ব্যাখ্যা কামনাটিকে ভিন্ন চেহারা দেয়। তবে সবগুলোই এমন এক দূরত্বের কথা, যা প্রাণটি তখন আর নিজে তৈরি করতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sin Once Relished",
+          "bn": "যে গুনাহ একদিন মজা দিত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari brings a saying of al-Hasan through his own chain, and al-Baghawi carries it too. It would please someone never to meet that deed of his; that would be all he wished for, though in the world it was a sin he took pleasure in. Al-Baghawi adds another view, under 'it is said': he wishes he had never done it. Ibn Kathir describes the two moments of finding. What the servant sees of his good deeds gladdens and delights him; what he sees of his ugly deeds grieves and angers him, and he wishes he could disown it.",
+            "bn": "তাবারী নিজের সনদে হাসানের একটি কথা আনেন, বাগাভীও কথাটি বর্ণনা করেন। মানুষটি তখন খুশি হতো, যদি নিজের ওই কাজটার সঙ্গে আর কখনো দেখা না হতো। তখন এটাই হবে তার একমাত্র চাওয়া, অথচ দুনিয়ায় ওই গুনাহটা সে উপভোগ করত। বাগাভী 'বলা হয়' কথাটি দিয়ে আরেকটি মত যোগ করেন: সে চাইবে, কাজটা যদি সে করেই না থাকত! ইবন কাসীর খুঁজে পাওয়ার দুটি মুহূর্ত আঁকেন। নিজের ভালো কাজ দেখে বান্দা খুশি হয়, আনন্দ পায়। আর নিজের কুৎসিত কাজ দেখে সে কষ্ট পায়, রাগে জ্বলে, আর চায় ওটার দায় থেকে নিজেকে মুক্ত করতে।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di both join the verse to 43:38, where a man says to his companion, would that between me and you were the distance of the two easts. Ibn Kathir names the companion: the devil paired with him in the world, who emboldened him to do evil. As-Sa'di gathers more voices of that Day: 39:56, alas for what I neglected in regard to Allah; 4:42, those who wish the earth were levelled over them; and 25:27 and 25:28, the wrongdoer biting his hands and wishing he had not taken so-and-so as a close friend.",
+            "bn": "ইবন কাসীর ও সা'দী দুজনেই আয়াতটিকে ৪৩:৩৮ আয়াতের সঙ্গে মেলান। সেখানে এক লোক তার সঙ্গীকে বলে, হায়, তোমার আর আমার মাঝে যদি দুই পূর্বের দূরত্ব থাকত! সঙ্গীটি কে, ইবন কাসীর তা বলে দেন: দুনিয়ায় যে শয়তান তার সঙ্গে জুড়ে ছিল, যে তাকে মন্দ কাজে সাহস জুগিয়েছিল। সা'দী সেদিনের আরও কিছু আর্তনাদ একসঙ্গে আনেন। ৩৯:৫৬: হায় আফসোস, আল্লাহর ব্যাপারে আমি কত অবহেলা করেছি! ৪:৪২: যারা চাইবে, মাটি যদি তাদের উপর সমান করে দেওয়া হতো! আর ২৫:২৭ ও ২৫:২৮: জালিম নিজের দুই হাত কামড়াবে, আর বলবে, হায়, অমুককে যদি অন্তরঙ্গ বন্ধু না বানাতাম!"
+          },
+          {
+            "en": "As-Sa'di then speaks to the reader directly. By Allah, he says, giving up every desire and pleasure in this world, however hard that is on the self, is easier than suffering those hardships and bearing those disgraces. But the servant, out of his wrongdoing and ignorance, looks only at what is in front of him now. He lacks the full understanding that would let him see where things end, so that he would go towards what benefits him now and later, and hold back from what harms him now and later.",
+            "bn": "এরপর সা'দী সরাসরি পাঠকের সঙ্গে কথা বলেন। আল্লাহর কসম, তিনি বলেন, দুনিয়ার প্রতিটি কামনা আর মজা ছেড়ে দেওয়া, তা নফসের জন্য যত কঠিনই হোক, সেদিনের কষ্ট সহ্য করা আর লাঞ্ছনা বয়ে বেড়ানোর চেয়ে সহজ। কিন্তু বান্দা নিজের জুলুম আর অজ্ঞতার কারণে শুধু সামনের জিনিসটাই দেখে। পরিণতি দেখার মতো পূর্ণ বুদ্ধি তার থাকে না। থাকলে সে এগিয়ে যেত সেই দিকে, যা তার এখনো উপকার করে, পরেও করবে। আর পিছিয়ে আসত সেই জিনিস থেকে, যা এখনো ক্ষতি করে, পরেও করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Warned Out of Kindness",
+          "bn": "মমতা থেকেই সাবধান করা"
+        },
+        "p": [
+          {
+            "en": "Wa yuhadhdhirukumu Allahu nafsahu: and Allah warns you of Himself. At-Tabari: He warns you lest you bring His displeasure on yourselves by committing what displeases Him, and then come to Him on the Day every soul finds its deeds while He is displeased with you, so that you meet a painful punishment you have no power to bear. Ibn Kathir says Allah speaks here confirming, threatening and warning: He makes you fear His punishment. The Muyassar turns it into a command: prepare for this Day, and fear the assault of the Compeller.",
+            "bn": "ওয়া ইউহাযযিরুকুমুল্লাহু নাফসাহু: আর আল্লাহ তোমাদেরকে তাঁর নিজের ব্যাপারে সাবধান করছেন। তাবারী কথাটা খুলে বলেন। তিনি সাবধান করছেন, যাতে তোমরা তাঁর অপছন্দের কাজ করে নিজেদের উপর তাঁর অসন্তুষ্টি ডেকে না আনো। নইলে যেদিন প্রত্যেক প্রাণ নিজের আমল পাবে, সেদিন তোমরা তাঁর কাছে হাজির হবে এমন অবস্থায় যে তিনি তোমাদের উপর অসন্তুষ্ট। তখন এমন যন্ত্রণাদায়ক শাস্তির মুখে পড়বে, যা সহ্য করার শক্তি তোমাদের নেই। ইবন কাসীর বলেন, এখানে আল্লাহ জোর দিয়ে, হুমকি দিয়ে, সতর্ক করে কথা বলছেন: তিনি তোমাদের মনে তাঁর শাস্তির ভয় জাগাচ্ছেন। মুয়াসসার একে আদেশের রূপ দেয়: এই দিনের জন্য প্রস্তুত হও, আর মহাপরাক্রমশালী রবের পাকড়াওকে ভয় কর।"
+          },
+          {
+            "en": "Then the verse closes: wa Allahu ra'ufun bil-'ibad, and Allah is Kind to His servants. At-Tabari reads the two halves as a single thought. Allah tells them that He is kind and merciful to His servants, and that part of His kindness is His warning them of Himself, making them fear His punishment, and forbidding them the disobedience He has forbidden. He then brings al-Hasan through a chain: of His kindness to them, He warned them of Himself. Ibn Kathir carries the same saying and names its speaker as al-Hasan al-Basri.",
+            "bn": "তারপর আয়াতটি শেষ হয়: ওয়াল্লাহু রাঊফুম বিল-'ইবাদ, আর আল্লাহ বান্দাদের প্রতি বড়ই মমতাময়। তাবারী দুই অংশকে একটিমাত্র ভাবনা হিসেবে পড়েন। আল্লাহ জানিয়ে দিচ্ছেন, তিনি বান্দাদের প্রতি মমতাময় ও দয়ালু। আর তাঁর মমতারই অংশ হলো তাঁর নিজের ব্যাপারে তাদের সাবধান করা, তাঁর শাস্তির ভয় দেখানো, আর যেসব নাফরমানি তিনি নিষেধ করেছেন, তা থেকে তাদের বারণ করা। এরপর তিনি সনদসহ হাসানের কথা আনেন: তাদের প্রতি মমতা থেকেই তিনি তাদেরকে নিজের ব্যাপারে সাবধান করেছেন। ইবন কাসীরও একই কথা বর্ণনা করেন, আর বক্তার নাম বলেন হাসান বসরী।"
+          },
+          {
+            "en": "Ibn Kathir also gives the closing name a second role. After the warning, Allah speaks to give His servants hope, so that they do not despair of His mercy or lose hope of His gentleness. Others, he reports, say it means He is merciful to His creation and loves for them to keep to His straight path and His upright religion, and to follow His noble Messenger. The Muyassar puts it in a single line: with all the severity of His punishment, He is perfect in mercy to His servants. The warning and the hope are given in the same breath.",
+            "bn": "ইবন কাসীর শেষের নামটিকে আরেকটি ভূমিকাও দেন। সাবধান করার পর আল্লাহ বান্দাদের মনে আশা জাগাতে কথা বলছেন, যাতে তারা তাঁর রহমত থেকে নিরাশ না হয়, তাঁর কোমলতা থেকে হতাশ না হয়। অন্যদের মত তিনি এভাবে জানান: তিনি সৃষ্টির প্রতি দয়ালু। তিনি ভালোবাসেন, তারা তাঁর সরল পথ আর সঠিক দ্বীনের উপর অটল থাকুক, আর তাঁর সম্মানিত রাসূলের অনুসরণ করুক। মুয়াসসার পুরো কথাটা এক লাইনে বলে দেয়: শাস্তি যত কঠিনই হোক, বান্দাদের প্রতি তাঁর রহমত পূর্ণ। সতর্কবাণী আর আশা এখানে একই নিঃশ্বাসে দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Warning, Said Again",
+          "bn": "একই সতর্কবাণী, আবার"
+        },
+        "p": [
+          {
+            "en": "The words 'and Allah warns you of Himself' have already come in 3:28; here they return, two verses later. As-Sa'di explains the repetition. Allah repeated His warning of Himself out of kindness and mercy to us, lest the time grow long over us and our hearts harden, and to join for us the encouragement that brings hope and good deeds with the warning that brings fear and the leaving of sins. His word for that long time is amad, the verse's own word for the wished-for distance.",
+            "bn": "'আর আল্লাহ তোমাদেরকে তাঁর নিজের ব্যাপারে সাবধান করছেন' কথাটি আগেই ৩:২৮ আয়াতে এসেছে। দুই আয়াত পরে এখানে তা আবার ফিরে এল। সা'দী এই পুনরাবৃত্তির কারণ বলেন। আমাদের প্রতি মমতা আর রহমত থেকেই আল্লাহ তাঁর নিজের ব্যাপারে সাবধানবাণী আবার দিয়েছেন, যাতে আমাদের উপর দিয়ে সময় দীর্ঘ হয়ে মন শক্ত না হয়ে যায়। আর যাতে আমাদের জন্য একসঙ্গে থাকে আশা জাগানো উৎসাহ, যা নেক আমলে টানে, আর ভয় জাগানো সতর্কতা, যা গুনাহ ছাড়ায়। সময় দীর্ঘ হওয়া বোঝাতে তিনি যে শব্দ ব্যবহার করেন, তা আমাদ। প্রাণটি যে দূরত্ব কামনা করবে, আয়াতও সেটাকে এই শব্দেই বলেছে।"
+          },
+          {
+            "en": "The verse also sits in a short chain. 3:29 says Allah knows what is in the breasts, concealed or shown. Ibn Kathir, in the abridged English, says that verse alerts His servants to fear Him, since He knows all they do and is able to punish, and adds: this is why Allah said afterwards, the Day every soul will find. Ma'arif al-Qur'an reads the warning here back to the prohibition in 3:28, a subject that belongs to that verse. Straight after this verse, 3:31 asks for love of Allah to be proved by following.",
+            "bn": "আয়াতটি ছোট একটি শিকলেরও অংশ। ৩:২৯ আয়াত বলে, বুকের ভেতরে যা আছে, গোপন হোক বা প্রকাশ্য, আল্লাহ তা জানেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বলে, ওই আয়াত বান্দাদের সতর্ক করে যেন তারা তাঁকে ভয় করে, কারণ তিনি তাদের সব কাজ জানেন এবং শাস্তি দিতে সক্ষম। তারপর যোগ করে: এজন্যই আল্লাহ এর পরে বলেছেন, যেদিন প্রত্যেক প্রাণ পাবে। মাআরিফুল কুরআন এখানকার সতর্কবাণীকে ৩:২৮ আয়াতের নিষেধের সঙ্গে যুক্ত করে পড়ে। সে বিষয়টি ওই আয়াতেরই। এই আয়াতের ঠিক পরেই ৩:৩১ আয়াত বলে, আল্লাহর প্রতি ভালোবাসার প্রমাণ অনুসরণে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing but What Went Ahead",
+          "bn": "আগে পাঠানো ছাড়া কিছু নেই"
+        },
+        "p": [
+          {
+            "en": "Sahih al-Bukhari (7512) has a general narration, not attached to this verse, from 'Adi ibn Hatim (RA). The Prophet ﷺ said, \"There will be none among you but his Lord will talk to him, and there will be no interpreter between him and Allah. He will look to his right and see nothing but his deeds which he has sent forward, and will look to his left and see nothing but his deeds which he has sent forward, and will look in front of him and see nothing but the (Hell) Fire facing him. So save yourself from the (Hell) Fire even with half a date (given in charity).\"",
+            "bn": "সহীহ বুখারীতে (৭৫১২) আদী ইবন হাতিম (রাঃ) থেকে একটি সাধারণ বর্ণনা আছে, যা এই আয়াতের সঙ্গে যুক্ত নয়। নবী ﷺ বলেছেন: \"তোমাদের প্রত্যেকের সঙ্গেই তার রব কথা বলবেন, তার আর তাঁর মাঝে কোনো দোভাষী থাকবে না। সে ডান দিকে তাকাবে, নিজের আগে পাঠানো আমল ছাড়া কিছুই দেখবে না। বাঁ দিকে তাকাবে, আগে পাঠানো আমল ছাড়া কিছুই দেখবে না। সামনে তাকাবে, মুখের সামনে আগুন ছাড়া কিছুই দেখবে না। তাই আধখানা খেজুর দিয়ে হলেও আগুন থেকে বাঁচো।\""
+          },
+          {
+            "en": "No tafsir fetched for this verse attaches this or any other hadith to it. Al-Bukhari adds, through al-A'mash, that Khaythama narrated the same with the words 'even with a good word'. The narration and the verse meet at a single point: what a person sent ahead is what he finds. Ibn Kathir's parallel, 75:13: on that Day man will be told what he sent forward and what he left behind. And the narration makes the same turn as as-Sa'di's counsel, turning the scene of that Day into something to do today, while a half date or a good word can still be given.",
+            "bn": "এই আয়াতের জন্য আনা কোনো তাফসীরই আয়াতের সঙ্গে এটি বা অন্য কোনো হাদীস যুক্ত করেনি। বুখারী আ'মাশের সূত্রে আরও জানান, খাইসামাও একই হাদীস বর্ণনা করেছেন, সঙ্গে এই কথাটুকু: \"একটি ভালো কথা দিয়ে হলেও।\" হাদীস আর আয়াত মিলেছে এক জায়গায়: মানুষ যা আগে পাঠিয়েছে, সেটাই সে পায়। ইবন কাসীর যে ৭৫:১৩ আয়াত পাশে আনেন, সেটিও একই কথা বলে: সেদিন মানুষকে জানানো হবে, সে কী আগে পাঠিয়েছে আর কী পেছনে রেখে গেছে। আর সা'দীর উপদেশের মতো হাদীসটিও একই দিকে মোড় নেয়: সেদিনের দৃশ্যটাকে আজকের করণীয় বানিয়ে দেওয়া, যখন আধখানা খেজুর বা একটি ভালো কথা এখনো দেওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Making the Distance While You Can",
+          "bn": "দূরত্বটা এখনই গড়ে নিন"
+        },
+        "p": [
+          {
+            "en": "The wish in this verse is for a distance that can no longer be made. On this side of that Day it still can: by not doing the deed, by stopping it, by turning back in tawbah. As-Sa'di: let the servant beware of the evil deeds over which he must grieve with the deepest grief, and let him leave them while it is still possible, before he says, alas for what I neglected. The distance the soul will beg for later is the distance a person can walk away from today.",
+            "bn": "এই আয়াতের কামনাটা এমন এক দূরত্বের জন্য, যা তখন আর তৈরি করা যায় না। কিন্তু সেই দিনের এপারে এখনো যায়: কাজটা না করে, মাঝপথে থেমে, তওবা করে ফিরে এসে। সা'দী কথাটা সোজাসুজি বলেন। বান্দা যেন সেসব মন্দ কাজ থেকে সাবধান থাকে, যার জন্য তাকে গভীরতম দুঃখে পুড়তে হবে। আর যেন সুযোগ থাকতেই সেগুলো ছেড়ে দেয়, 'হায় আফসোস, কত অবহেলা করেছি' বলার আগেই। সেদিন প্রাণটি যে দূরত্বের জন্য মিনতি করবে, আজ মানুষ নিজের পায়ে হেঁটেই সেই দূরত্ব তৈরি করতে পারে।"
+          },
+          {
+            "en": "The good half carries its own instruction. If khayr gathers every deed that brings a person near to Allah, small or great, and nothing of it is found short, then no small good is too small to do. And the warning repeated twice within three verses suggests a habit: say the reminder again before the heart has time to harden. As-Sa'di closes his comment with a du'a worth keeping: we ask Him to grant us wariness of Him always, so that we do nothing that angers Him and brings His displeasure.",
+            "bn": "ভালো কাজের অংশেও একটা শিক্ষা আছে। খাইর যদি আল্লাহর নিকটে নেওয়া ছোট-বড় প্রতিটি আমলকে ধারণ করে, আর তার কিছুই সেদিন কম পাওয়া না যায়, তাহলে কোনো ছোট নেক কাজই করার অযোগ্য নয়। আর তিনটি আয়াতের মধ্যে দুবার আসা সতর্কবাণী একটা অভ্যাসের ইঙ্গিত দেয়: মন শক্ত হওয়ার আগেই উপদেশটা নিজেকে আবার শোনান। সা'দী তাঁর ব্যাখ্যা শেষ করেন এমন এক দোয়ায়, যা মনে রাখার মতো: আমরা তাঁর কাছে চাই, তিনি যেন আমাদের সবসময় তাঁর ব্যাপারে সাবধান থাকার তাওফীক দেন, যাতে আমরা এমন কিছু না করি, যা তাঁকে অসন্তুষ্ট ও রাগান্বিত করে।"
+          }
+        ]
+      }
+    ]
+  },
   "3:31": {
     "sections": [
       {

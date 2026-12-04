@@ -41365,6 +41365,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turning away from Ibrahim's way of pure worship harms no one but the one who turns; hold to it, and ask Allah to make you among the righteous.",
     "lessonBn": "ইবরাহীমের খাঁটি ইবাদতের পথ থেকে মুখ ফেরালে ক্ষতি হয় শুধু যে ফেরায় তারই। সে পথ আঁকড়ে থাকুন, আর আল্লাহর কাছে চান যেন তিনি আপনাকে নেককারদের একজন বানান।"
+  },
+  "3:30": {
+    "reflectionEn": "Picture the Day this verse opens on. Every soul finds the good it did already there, brought forward and kept in full, with nothing worn away. It finds the evil it did as well, and wishes there were a great distance between itself and that deed. Some of those deeds were enjoyed when they were done. Then the verse repeats what was said two verses earlier: Allah warns you of Himself. And it closes on His kindness, as though the warning were itself the kindness. What would I most want to be far from on that Day? Then why do I keep it so close today? And which small good have I skipped, as though it would not be found?",
+    "reflectionBn": "যে দিনের কথা দিয়ে আয়াতটি শুরু, সেই দিনটা একবার চোখের সামনে আনুন। প্রত্যেক প্রাণ দেখবে, তার করা ভালো কাজগুলো আগেই হাজির করে রাখা, পুরোপুরি, কিছুই ক্ষয়ে যায়নি। মন্দ কাজগুলোও সে সেখানে পাবে। তখন সে চাইবে, আহা, তার আর ওই কাজের মাঝে যদি অনেক দূরত্ব থাকত! অথচ এর কিছু কাজ করার সময় তার ভালোই লেগেছিল। তারপর আয়াতটি সেই কথাই আবার বলে, যা দুই আয়াত আগে বলা হয়েছে: আল্লাহ তোমাদেরকে তাঁর নিজের ব্যাপারে সাবধান করছেন। শেষ হয় তাঁর মমতার কথায়, যেন সাবধান করাটাই মমতা। সেদিন আমি কোন জিনিস থেকে সবচেয়ে দূরে থাকতে চাইব? তাহলে আজ সেটাকে এত কাছে রেখেছি কেন? আর কোন ছোট নেক কাজটা আমি বাদ দিয়েছি, যেন ওটা কোথাও পাওয়া যাবে না?",
+    "pointsEn": [
+      "Which deed of mine would I most want a great distance from on that Day, and what would it take to put that distance there now?",
+      "Is there a sin I still find sweet that I already know I will wish away when I meet it again?",
+      "Have I let a good deed go because it looked too small to matter, when nothing done is found short?",
+      "When Allah warns me of Himself, do I hear only a threat, or can I also hear His care for me in it?",
+      "This warning is given twice within three verses. What reminder do I need to repeat to myself so that my heart does not harden over time?"
+    ],
+    "pointsBn": [
+      "সেদিন আমার কোন কাজটা থেকে আমি সবচেয়ে বেশি দূরে থাকতে চাইব? আর সেই দূরত্ব আজই তৈরি করতে আমাকে কী করতে হবে?",
+      "এমন কোনো গুনাহ কি আছে, যা এখনো আমার কাছে মিষ্টি লাগে, অথচ জানি, আবার যখন তার মুখোমুখি হব, তখন চাইব ওটা যেন না থাকে?",
+      "কোনো নেক কাজ কি আমি ছেড়ে দিয়েছি এই ভেবে যে এত ছোট কাজের কী দাম, অথচ করা কোনো কিছুই সেদিন কম পাওয়া যাবে না?",
+      "আল্লাহ যখন আমাকে তাঁর নিজের ব্যাপারে সাবধান করেন, আমি কি শুধু হুমকিই শুনি, নাকি তার ভেতরে আমার প্রতি তাঁর যত্নটাও শুনতে পাই?",
+      "তিন আয়াতের মধ্যে এই সতর্কবাণী দুবার এসেছে। মন যাতে সময়ের সঙ্গে শক্ত না হয়ে যায়, সেজন্য কোন কথাটা আমার নিজেকে বারবার মনে করিয়ে দেওয়া দরকার?"
+    ],
+    "lessonEn": "Every deed will be found waiting. Put distance between yourself and evil now, while it is still yours to make, and hear Allah's warning as His kindness.",
+    "lessonBn": "প্রতিটি কাজই সেদিন অপেক্ষায় পাওয়া যাবে। মন্দ থেকে দূরত্ব আজই তৈরি করুন, যখন তা আপনার হাতে আছে, আর আল্লাহর সতর্কবাণীকে তাঁর মমতা হিসেবেই গ্রহণ করুন।"
   }
 };
 
