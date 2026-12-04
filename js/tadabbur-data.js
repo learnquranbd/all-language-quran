@@ -39771,6 +39771,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Being near the truth is not the same as accepting it: hurry to hear, but let what you hear reach your deeds, not only your ears.",
     "lessonBn": "সত্যের কাছে থাকা আর সত্যকে গ্রহণ করা এক কথা নয়: শুনতে দৌড়ে যান, কিন্তু যা শোনেন তা যেন শুধু কানে নয়, আমলেও পৌঁছায়।"
+  },
+  "71:15": {
+    "reflectionEn": "Nuh has promised his people rain, wealth and gardens, and reminded them that they were made in stages. Now he asks them to raise their eyes. Have you not seen how Allah created seven heavens, one above another? He points to nothing hidden. The sky stood over every head that heard him, the believer's and the denier's alike. The argument is plain: the One who built that is the One who deserves to be worshipped. Yet what is seen every day is the easiest thing to stop seeing. The verse asks me whether the sky over my own head is still a sign to me, or only weather and a ceiling. When did I last look up and let what I saw lead me to its Maker?",
+    "reflectionBn": "নূহ (আঃ) তাঁর কওমকে বৃষ্টি, ধনসম্পদ আর বাগানের ওয়াদা শুনিয়েছেন। মনে করিয়ে দিয়েছেন, তাদের সৃষ্টি হয়েছে ধাপে ধাপে। এবার তিনি তাদের চোখ উপরের দিকে তুলতে বলেন। তোমরা কি দেখ না, আল্লাহ কীভাবে সাতটি আসমান বানিয়েছেন, একটার উপর আরেকটা? তিনি কোনো গোপন জিনিস দেখাচ্ছেন না। যারা তাঁর কথা শুনছিল, মুমিন হোক বা অস্বীকারকারী, সবার মাথার উপরেই ছিল ওই আসমান। যুক্তিটা সোজা: যিনি ওটা বানিয়েছেন, ইবাদত পাওয়ার হক তাঁরই। অথচ রোজ যা চোখে পড়ে, সেটাই সবার আগে চোখ থেকে হারিয়ে যায়। আয়াতটি আমাকে জিজ্ঞেস করে, আমার মাথার উপরের আকাশ কি এখনো আমার কাছে নিদর্শন, নাকি শুধু আবহাওয়া আর একটা ছাদ? শেষ কবে আমি উপরে তাকিয়েছি আর যা দেখেছি তা আমাকে এর স্রষ্টার কাছে নিয়ে গেছে?",
+    "pointsEn": [
+      "When did I last look at the sky and think of who made it, and not only of what the weather will do?",
+      "Which of Allah's signs have I seen so often that I no longer see them at all?",
+      "Nuh argued from what his people could already see. When I speak about faith, do I begin from what the listener already knows?",
+      "Does remembering the heavens built one above another bring my own worries back to their true size?",
+      "If the One who made the heavens alone deserves worship, what in my ordinary day shows that I believe it?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আকাশের দিকে তাকিয়ে ভেবেছি কে এটা বানিয়েছেন, শুধু আজকের আবহাওয়া কেমন যাবে তা নয়?",
+      "আল্লাহর কোন কোন নিদর্শন এত বেশি দেখেছি যে এখন আর সেগুলো চোখেই পড়ে না?",
+      "নূহ (আঃ) যুক্তি দিয়েছেন তাঁর কওম যা আগে থেকেই দেখতে পেত তা দিয়ে। ঈমানের কথা বলার সময় আমি কি শ্রোতার জানা জিনিস থেকে শুরু করি?",
+      "স্তরে স্তরে সাজানো আসমানের কথা মনে পড়লে আমার নিজের দুশ্চিন্তাগুলো কি তাদের আসল মাপে ফিরে আসে?",
+      "আসমানের স্রষ্টাই যদি একমাত্র ইবাদতের হকদার হন, আমার সাধারণ দিনের কোন কাজে তা বোঝা যায় যে আমি এ কথা বিশ্বাস করি?"
+    ],
+    "lessonEn": "Look at the heavens as a sign, not a ceiling: the One who built them one above another is the One who alone deserves your worship.",
+    "lessonBn": "আসমানকে ছাদ নয়, নিদর্শন হিসেবে দেখুন। যিনি তা একটার উপর আরেকটা করে বানিয়েছেন, ইবাদত পাওয়ার হক কেবল তাঁরই।"
   }
 };
 

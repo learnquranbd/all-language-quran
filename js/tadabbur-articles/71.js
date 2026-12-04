@@ -443,6 +443,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "71:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Stages to the Sky",
+          "bn": "ধাপ পেরিয়ে আসমানের দিকে"
+        },
+        "p": [
+          {
+            "en": "Alam taraw kayfa khalaqa Allahu sab'a samawatin tibaqan: have you not seen how Allah created seven heavens in layers? The verse is eight Arabic words and a single question. It opens with alam taraw, have you not seen, spoken to a whole people in the plural. It then moves from whether to how, with kayfa, and names the Maker outright. The object comes next, seven heavens, and the verse ends on a single word, tibaqan, which carries most of what the commentators have to say about it.",
+            "bn": "আলাম তারাও কাইফা খালাকাল্লাহু সাব'আ সামাওয়াতিন তিবাকা: তোমরা কি দেখ না, আল্লাহ কীভাবে সাতটি আসমান স্তরে স্তরে সৃষ্টি করেছেন? আরবিতে আয়াতটি আটটি শব্দ, আর পুরোটাই একটি প্রশ্ন। শুরু আলাম তারাও দিয়ে, মানে তোমরা কি দেখ না। সম্বোধন বহুবচনে, গোটা কওমকে। এরপর কাইফা, কীভাবে। প্রশ্নটা তখন আর শুধু হয়েছে কি না তা নিয়ে থাকে না, কীভাবে হয়েছে তা নিয়ে হয়। স্রষ্টার নাম আসে সরাসরি, তারপর সাতটি আসমান। আয়াত থামে একটিমাত্র শব্দে, তিবাকা। তাফসীরকারদের বেশির ভাগ কথা এই শব্দটিকে ঘিরেই।"
+          },
+          {
+            "en": "The question comes in the middle of Nuh's address to his people, an address he reports to his Lord. In 71:10 he had told them to seek their Lord's forgiveness. Then 71:12 promises wealth, children, gardens and rivers, 71:13 asks what is wrong with them that they do not hold Allah in due awe, and 71:14 reminds them that He created them in stages. The Muyassar paraphrases 71:12 to 71:16 as a single appeal: the promise of plenty, then the question of why they do not fear Allah's greatness and authority, then the heavens.",
+            "bn": "প্রশ্নটি এসেছে কওমের উদ্দেশে নূহ (আঃ)-এর ভাষণের মাঝখানে, আর সে ভাষণের কথা তিনি নিজেই শোনাচ্ছেন তাঁর রবকে। ৭১:১০ আয়াতে তিনি তাদের রবের কাছে মাগফিরাত চাইতে বলেছিলেন। তারপর ৭১:১২ আয়াতে ধনসম্পদ, সন্তান, বাগান আর নদীর ওয়াদা। ৭১:১৩ আয়াতে প্রশ্ন: তোমাদের কী হলো, আল্লাহর মর্যাদা তোমরা কেন মানো না? ৭১:১৪ আয়াত মনে করিয়ে দেয়, তিনি তোমাদের সৃষ্টি করেছেন ধাপে ধাপে। মুয়াসসার ৭১:১২ থেকে ৭১:১৬ পর্যন্ত আয়াতগুলোকে একটানা একটি আহ্বান হিসেবে ব্যাখ্যা করে। প্রথমে প্রাচুর্যের ওয়াদা, তারপর প্রশ্ন, আল্লাহর মহিমা ও ক্ষমতাকে কেন ভয় কর না, আর তারপর আসমান।"
+          },
+          {
+            "en": "As-Sa'di names the turn. Nuh, he says, also argued against them from the creation of the heavens, which is greater than the creation of people. The previous verse had pointed them to their own bodies, formed stage by stage; this verse points them upward, to something far larger than they are, which none of them could claim to have made. The next verse, 71:16, goes on to the moon and the sun set in these heavens, and its own entry takes that up. Here the subject is the heavens themselves.",
+            "bn": "মোড়টা সা'দী স্পষ্ট করে দেন। তাঁর ভাষায়, নূহ (আঃ) আসমানের সৃষ্টি দিয়েও তাদের বিরুদ্ধে যুক্তি দিয়েছেন, আর আসমানের সৃষ্টি মানুষের সৃষ্টির চেয়ে বড়। আগের আয়াত তাদের দেখিয়েছিল তাদের নিজেদের শরীর, যা গড়ে উঠেছে ধাপে ধাপে। এ আয়াত চোখ তুলে দেয় উপরে, এমন কিছুর দিকে যা তাদের চেয়ে বহু গুণ বড়, আর যা বানানোর দাবি তাদের কেউ করতে পারে না। পরের আয়াত, ৭১:১৬, এই আসমানে রাখা চাঁদ আর সূর্যের কথা বলে। সে আলোচনা তার নিজের অংশে। এখানে বিষয় আসমান নিজেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proof Set Before a People",
+          "bn": "এক কওমের সামনে রাখা দলিল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the verse as argument. Allah, he says, is informing us of what Nuh said to his people, who associated others with their Lord, as he argued against them with Allah's proofs of His oneness. His gloss on the question keeps its purpose in view: have you not seen, O people, and so taken the lesson? The seeing is not asked for its own sake. It is meant to end in i'tibar, in drawing from what has been seen the conclusion it requires.",
+            "bn": "তাবারী আয়াতটিকে পড়েন যুক্তি হিসেবে। তিনি বলেন, আল্লাহ এখানে জানাচ্ছেন নূহ (আঃ) তাঁর কওমকে কী বলেছিলেন। সেই কওম তাদের রবের সঙ্গে শরিক করত, আর নূহ (আঃ) আল্লাহর একত্বের পক্ষে আল্লাহরই দলিল দিয়ে তাদের সামনে যুক্তি দাঁড় করাচ্ছিলেন। প্রশ্নটির ব্যাখ্যায় তাবারী এর উদ্দেশ্যও ধরে রাখেন: হে কওম, তোমরা কি দেখ না, যাতে শিক্ষা নাও? দেখাটা নিছক দেখার জন্য নয়। এর গন্তব্য ই'তিবার, অর্থাৎ যা দেখা হলো তা থেকে যে সিদ্ধান্ত আসা উচিত, সেখানে পৌঁছানো।"
+          },
+          {
+            "en": "Al-Qurtubi calls the verse another proof set before them, and states what it proves: have you not come to know that the One who was able to do this is the One who must be worshipped? The step is short. The power seen in the making is the ground of the claim to worship. Ma'arif al-Qur'an, taking 71:15 and 71:16 together, says the same in its own words: these verses are adduced as proof positive of Divine Oneness and of His power.",
+            "bn": "কুরতুবী আয়াতটিকে বলেন তাদের সামনে রাখা আরেকটি দলিল, আর জানিয়ে দেন দলিলটা কী প্রমাণ করে: তোমরা কি জানো না, যিনি এ কাজ করতে সক্ষম, ইবাদত পাওয়ার যোগ্য তিনিই? ধাপটা ছোট। সৃষ্টির মধ্যে যে কুদরত চোখে পড়ে, ইবাদতের দাবি দাঁড়িয়ে আছে তারই উপর। মাআরিফুল কুরআন ৭১:১৫ ও ৭১:১৬ আয়াত একসঙ্গে নিয়ে নিজের ভাষায় একই কথা বলে: এ আয়াতগুলো আনা হয়েছে আল্লাহর একত্ব আর তাঁর কুদরতের অকাট্য প্রমাণ হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen by Way of Report",
+          "bn": "খবরের পথে দেখা"
+        },
+        "p": [
+          {
+            "en": "In what sense had Nuh's people seen the heavens created? Al-Qurtubi answers in a line. Alam taraw here is by way of informing, not of eyewitnessing, as a speaker might say, have you not seen how I dealt with so-and-so, of something the listener knows rather than watched. That fits his first gloss, have you not come to know. The Muyassar renders it have you not looked, and at-Tabari, as above, joins the seeing to the lesson taken from it.",
+            "bn": "নূহ (আঃ)-এর কওম আসমানের সৃষ্টি দেখেছে, এ কথা কোন অর্থে? কুরতুবী এক বাক্যে উত্তর দেন। এখানে আলাম তারাও এসেছে জানানোর অর্থে, চাক্ষুষ দেখার অর্থে নয়। যেমন কেউ বলে, তুমি কি দেখোনি অমুকের সঙ্গে আমি কী করেছি? শ্রোতা ঘটনাটা নিজের চোখে দেখেনি, কিন্তু জানে। কুরতুবীর প্রথম ব্যাখ্যার সঙ্গেও এটা মেলে: তোমরা কি জানো না? মুয়াসসার বলে, তোমরা কি তাকিয়ে দেখোনি? আর তাবারী, যেমন আগে এসেছে, দেখার সঙ্গে জুড়ে দেন তা থেকে শিক্ষা নেওয়াকে।"
+          },
+          {
+            "en": "Ibn Kathir raises the question beneath this. Is the knowledge of seven heavens received only through hearing, from revelation, or is it among the things the senses can reach? He summarises what writers on the heavenly spheres in his day said, then sets it aside: they disagree in many places, he says, which he is not here to explain, and the point is only that Allah created seven heavens in layers. He leaves his own question open, and the article leaves it there with him.",
+            "bn": "ইবন কাসীর এর নিচের প্রশ্নটি তোলেন। সাতটি আসমানের জ্ঞান কি শুধু শোনার মাধ্যমে, ওহি থেকেই আসে, নাকি তা ইন্দ্রিয় দিয়েও ধরা যায়? তাঁর যুগে যারা আকাশের কক্ষপথ নিয়ে লিখতেন, তিনি তাদের কথার সারসংক্ষেপ দেন, তারপর সরিয়ে রাখেন। তিনি বলেন, তাদের মধ্যে বহু জায়গায় মতভেদ আছে, আর তা ব্যাখ্যা করা তাঁর উদ্দেশ্য নয়। আসল কথা শুধু এটুকু: আল্লাহ সাতটি আসমান স্তরে স্তরে সৃষ্টি করেছেন। নিজের তোলা প্রশ্নের মীমাংসা তিনি করেন না, এ লেখাও প্রশ্নটি সেখানেই রেখে দিচ্ছে।"
+          },
+          {
+            "en": "So the verse is not read here as asking its hearers to adopt a model of the sky, ancient or modern, and nothing in this article is a claim about astronomy either way. What it asks is narrower and harder: to look at a sky they could not have made, and to draw from it the conclusion that at-Tabari and al-Qurtubi name. The question reaches for the heart by way of the eyes. An answer that stops at the eyes has not yet answered it.",
+            "bn": "তাই এখানে আয়াতটিকে এভাবে পড়া হচ্ছে না যে তা শ্রোতাদের আকাশের কোনো কাঠামো মেনে নিতে বলছে, পুরোনো হোক বা আধুনিক। জ্যোতির্বিদ্যা নিয়ে এ লেখা কোনো দিকেই কোনো দাবি করছে না। আয়াতের চাওয়া আরও সরু, আরও কঠিন। যে আকাশ তারা বানাতে পারত না, তার দিকে তাকাতে হবে, আর তাবারী ও কুরতুবী যে সিদ্ধান্তের কথা বলেন, সেখানে পৌঁছাতে হবে। প্রশ্নটি চোখের পথ ধরে অন্তরে পৌঁছাতে চায়। যে উত্তর চোখে এসেই থেমে যায়, সে এখনো প্রশ্নের জবাব দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heaven Laid Over Heaven",
+          "bn": "আসমানের উপর আসমান"
+        },
+        "p": [
+          {
+            "en": "On tibaqan the sources agree more closely than on anything else in the verse. At-Tabari: some of them above others, heaven above heaven, matching. Ibn Kathir: one above one. As-Sa'di: each heaven above the other. The Muyassar: seven heavens matching, some above others. Four commentaries give the same picture in nearly the same words. The heavens are not scattered and not set side by side. They are placed in order, each of them over the next.",
+            "bn": "তিবাকা শব্দে সূত্রগুলো যতটা একমত, আয়াতের আর কোথাও ততটা নয়। তাবারী: একটির উপর আরেকটি, আসমানের উপর আসমান, পরস্পর মিলিয়ে। ইবন কাসীর: একটার উপর একটা। সা'দী: প্রতিটি আসমান অন্যটির উপরে। মুয়াসসার: সাতটি আসমান, পরস্পর মেলানো, একটির উপর আরেকটি। চারটি তাফসীর প্রায় একই ভাষায় একই ছবি আঁকে। আসমানগুলো ছড়ানো-ছিটানো নয়, পাশাপাশি রাখাও নয়। সেগুলো সাজানো, প্রতিটি তার পরেরটার উপরে।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same sense and then two reports that fill it out. Each heaven, he says, is laid over the next like domes, and he attributes this to Ibn 'Abbas and as-Suddi. From al-Hasan he reports a wider picture: Allah created seven heavens in layers over seven earths, and between each earth and the next, and each heaven and the next, there is creation and command. Al-Qurtubi relays both without comment. The article keeps them as he does, as words of the early generations and not of the Prophet ﷺ.",
+            "bn": "কুরতুবী একই অর্থ দেন, তারপর দুটি বর্ণনা আনেন যা ছবিটাকে আরও ভরাট করে। তিনি বলেন, প্রতিটি আসমান তার পরেরটার উপর গম্বুজের মতো বসানো, আর এ কথা তিনি ইবন আব্বাস (রাঃ) ও সুদ্দীর নামে উল্লেখ করেন। হাসান থেকে তিনি আরও বড় এক ছবি আনেন: আল্লাহ সাতটি আসমান স্তরে স্তরে সৃষ্টি করেছেন সাতটি জমিনের উপরে। প্রতিটি জমিন ও তার পরের জমিনের মাঝে, প্রতিটি আসমান ও তার পরের আসমানের মাঝে আছে সৃষ্টি আর আদেশ। কুরতুবী দুটিই কোনো মন্তব্য ছাড়া উল্লেখ করেন। এ লেখাও সেগুলো সেভাবেই রাখছে, পূর্বসূরিদের কথা হিসেবে, নবী ﷺ-এর বাণী হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Masdar or Hal",
+          "bn": "মাসদার, নাকি হাল"
+        },
+        "p": [
+          {
+            "en": "The grammar is brief and does not change the meaning. At-Tabari explains tibaq as a verbal noun from the expression tabaqtu mutabaqatan wa-tibaqan, and glosses the verse as heaven above heaven, matching. Al-Qurtubi gives two analyses. Tibaqan may stand in the accusative as a verbal noun, in the sense of mutabaqatan tibaqan. Or it may describe the state of the heavens, meaning possessing layers, with the word dhat, possessing, left out and tibaq standing in its place. Al-Qurtubi does not choose between the two.",
+            "bn": "ব্যাকরণের আলোচনা ছোট, আর তাতে অর্থ বদলায় না। তাবারী বলেন, তিবাক একটি মাসদার, এসেছে তাবাকতু মুতাবাকাতান ওয়া তিবাকা কথাটি থেকে। আয়াতের অর্থ তিনি লেখেন এভাবে: আসমানের উপর আসমান, পরস্পর মিলিয়ে। কুরতুবী দুটি বিশ্লেষণ দেন। প্রথমটিতে তিবাকা মাসদার হিসেবে মানসূব, অর্থাৎ মুতাবাকাতান তিবাকা। দ্বিতীয়টিতে এটি হাল, আসমানগুলোর অবস্থা বোঝায়, অর্থ স্তরবিশিষ্ট। মূলে যাত, মানে বিশিষ্ট, শব্দটি ছিল। সেটি বাদ পড়েছে, আর তিবাক তার জায়গা নিয়েছে। কুরতুবী এ দুটির কোনোটিকে বেছে নেন না।"
+          },
+          {
+            "en": "On either analysis the word carries more than height. At-Tabari's mutabaqa and the Muyassar's mutatabiqa both describe heavens that correspond to one another, not a heap. Read with the kayfa that opens the verse, the point is not only that the heavens are many and high but that they are made in order. The how is answered by the last word: a making set out layer upon layer, which the listener is asked to take as the work of a single Maker who alone deserves worship.",
+            "bn": "যে বিশ্লেষণই নেওয়া হোক, শব্দটি শুধু উচ্চতার কথা বলে না। তাবারীর মুতাবাকা আর মুয়াসসারের মুতাতাবিকা, দুটোই এমন আসমানের কথা বলে যেগুলো একে অন্যের সঙ্গে মেলানো, স্তূপ করে রাখা নয়। আয়াতের শুরুর কাইফা মাথায় রেখে পড়লে কথাটা দাঁড়ায় এই: আসমান শুধু অনেক আর উঁচু নয়, সেগুলো সাজিয়ে বানানো। কীভাবে, তার উত্তর দেয় শেষ শব্দটি। স্তরের উপর স্তর সাজিয়ে এক নির্মাণ, যাকে শ্রোতা দেখবে একমাত্র স্রষ্টার কাজ হিসেবে, যিনি একাই ইবাদতের হকদার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope, Awe, Then the Sky",
+          "bn": "আশা, ভয়, তারপর আসমান"
+        },
+        "p": [
+          {
+            "en": "The order of the appeal is worth noticing, and the Muyassar's paraphrase follows it step by step. First comes hope: forgiveness, rain, wealth, children, gardens and rivers. Then a rebuke: why do you not fear Allah's greatness, when He made you in graded stages? Then the heavens over their heads. The listener is led from what he wants, to what he is, to what stands above him. Each step widens the frame, and each leaves less room to treat Allah as smaller than He is.",
+            "bn": "আহ্বানের ধারাটা খেয়াল করার মতো, আর মুয়াসসারের ব্যাখ্যা ধাপে ধাপে সেই ধারা ধরেই চলে। প্রথমে আশা: মাগফিরাত, বৃষ্টি, ধনসম্পদ, সন্তান, বাগান আর নদী। তারপর তিরস্কার: আল্লাহ যখন তোমাদের ধাপে ধাপে গড়েছেন, তখন তাঁর মহিমাকে ভয় কর না কেন? তারপর মাথার উপরের আসমান। শ্রোতাকে নিয়ে যাওয়া হয় সে যা চায় সেখান থেকে, সে নিজে যা সেখানে, আর সেখান থেকে তার উপরে যা আছে সেখানে। প্রতিটি ধাপে ছবিটা বড় হয়। আর প্রতিটি ধাপে আল্লাহকে তাঁর আসল মর্যাদার চেয়ে ছোট করে দেখার সুযোগ কমে আসে।"
+          },
+          {
+            "en": "It is also an argument from shared ground. Nuh does not ask his people to grant a premise they reject. Everyone who heard him lived under the same sky, the believer and the denier alike, and as-Sa'di's remark that its creation is greater than the creation of people was something any of them could weigh by looking up. That a people refused such an argument says nothing against the one who made it. The surah shows Nuh calling night and day, openly and in private, and the refusal was theirs.",
+            "bn": "এটা এমন এক যুক্তি, যার ভিত্তি সবার কাছে সমান। নূহ (আঃ) তাঁর কওমকে এমন কোনো কথা আগে মেনে নিতে বলেন না, যা তারা মানে না। যারা তাঁর কথা শুনত, মুমিন হোক বা অস্বীকারকারী, সবাই একই আকাশের নিচে থাকত। আসমানের সৃষ্টি মানুষের সৃষ্টির চেয়ে বড়, সা'দীর এই কথা তাদের যে কেউ উপরে তাকিয়েই যাচাই করতে পারত। এমন যুক্তিও কোনো কওম ফিরিয়ে দিলে তাতে যুক্তিদাতার কোনো দোষ প্রমাণ হয় না। সূরাটি দেখায়, নূহ (আঃ) দিনরাত ডেকেছেন, প্রকাশ্যে ডেকেছেন, গোপনেও বুঝিয়েছেন। প্রত্যাখ্যান ছিল তাদেরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken Then, Read Now",
+          "bn": "তখন বলা, আজ পড়া"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports Nuh's words to his own people, who rejected him and were drowned, as 71:25 records. It describes what the text describes: a prophet reasoning with a particular people at a particular time. It licenses nothing against any living person or community, and it gives no one the standing to cast anyone today as the people of Nuh. What it offers a reader now is the argument itself, which works on anyone who looks up, and the question of how he will answer it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নূহ (আঃ)-এর সেই কথা জানায়, যা তিনি নিজের কওমকে বলেছিলেন। সেই কওম তাঁকে প্রত্যাখ্যান করেছিল আর ডুবে গিয়েছিল, ৭১:২৫ আয়াতে যেমন আছে। আয়াতটি যা বর্ণনা করে তা-ই বর্ণনা করে: একজন নবী নির্দিষ্ট এক সময়ে নির্দিষ্ট এক কওমের সঙ্গে যুক্তি দিচ্ছেন। আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আজ কাউকে নূহ (আঃ)-এর কওম বলে দাগিয়ে দেওয়ার অধিকারও এটা কাউকে দেয় না। আজকের পাঠকের জন্য এতে আছে যুক্তিটা নিজেই, যা উপরে তাকানো যে কারও উপর খাটে, আর প্রশ্নটা, সে এর কী জবাব দেবে।"
+          },
+          {
+            "en": "None of the commentaries consulted for this verse attaches a hadith to it, and none reports an occasion of revelation; the verse is read in its place in Nuh's address. Ma'arif al-Qur'an, taking this verse with the next, refers the reader to its fuller discussion under 25:61, which it renders: glorious is the One who made stellar formations in the sky and placed therein a lamp and a bright moon. That discussion concerns the lights placed in the heavens, and so belongs with 71:16 rather than here.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, কোনোটিই শানে নুযূলও উল্লেখ করেনি। আয়াতটি পড়া হয় নূহ (আঃ)-এর ভাষণে তার নিজের জায়গায় রেখে। মাআরিফুল কুরআন এ আয়াত আর পরেরটি একসঙ্গে নিয়ে পাঠককে পাঠায় ২৫:৬১ আয়াতের বিস্তারিত আলোচনায়। সে আয়াতের অনুবাদ সেখানে এমন: মহিমাময় তিনি, যিনি আকাশে নক্ষত্রপুঞ্জ বানিয়েছেন আর তাতে রেখেছেন একটি প্রদীপ ও একটি উজ্জ্বল চাঁদ। সে আলোচনা আসমানে রাখা আলোগুলো নিয়ে, তাই তার জায়গা ৭১:১৬, এখানে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raising the Eyes Again",
+          "bn": "আবার চোখ তুলে দেখা"
+        },
+        "p": [
+          {
+            "en": "The danger this verse meets is familiarity. The sky is the thing every person sees every day, and for that very reason it is easily not seen at all. Nuh's question cuts through that. Have you not seen? Of course they had, every morning of their lives. What the question presses is whether the seeing had ever gone as far as at-Tabari's i'tibar, the lesson drawn, or al-Qurtubi's conclusion, that the Maker of this is the One to be worshipped.",
+            "bn": "এ আয়াত যে বিপদের মোকাবিলা করে, তা হলো অভ্যস্ততা। আকাশ এমন জিনিস যা প্রত্যেক মানুষ রোজ দেখে, আর ঠিক এ কারণেই তা সহজে চোখ এড়িয়ে যায়। নূহ (আঃ)-এর প্রশ্ন এই পর্দা ছিঁড়ে দেয়। তোমরা কি দেখ না? দেখেছে তো বটেই, জীবনের প্রতিটি সকালে। প্রশ্নটা আসলে জানতে চায়, সেই দেখা কি কখনো তাবারীর ই'তিবার পর্যন্ত, মানে শিক্ষা নেওয়া পর্যন্ত পৌঁছেছে? নাকি কুরতুবীর সেই সিদ্ধান্ত পর্যন্ত, যে এর স্রষ্টাই একমাত্র ইবাদতের যোগ্য?"
+          },
+          {
+            "en": "A small habit follows without stretching the verse. On a clear night, on the way to Fajr, or simply on stepping outside, a person can lift his eyes and let the old question be asked of him again. Read beside 71:14, the verse also joins two scales of creation: the self formed in stages within, and the heavens laid in layers above. One Maker made both, and whoever looks honestly at either is looking at a reason to worship Him alone.",
+            "bn": "আয়াতকে টেনে লম্বা না করেও এ থেকে একটা ছোট অভ্যাস বেরিয়ে আসে। পরিষ্কার রাতে, ফজরে যাওয়ার পথে, কিংবা শুধু ঘর থেকে বাইরে পা রাখলেই মানুষ চোখ তুলে তাকাতে পারে, আর পুরোনো প্রশ্নটা নিজেকে আবার করতে দিতে পারে। ৭১:১৪ আয়াতের পাশে রেখে পড়লে এ আয়াত সৃষ্টির দুই মাপকে এক জায়গায় আনে: ভেতরে ধাপে ধাপে গড়া মানুষ, উপরে স্তরে স্তরে সাজানো আসমান। দুটোরই স্রষ্টা একজন। যে সৎভাবে এর যে কোনোটির দিকে তাকায়, সে আসলে দেখছে একমাত্র তাঁরই ইবাদতের এক কারণ।"
+          },
+          {
+            "en": "The verse also gives a person's own worries their proper size. A concern that fills a whole day looks different under a sky built layer over layer by its Creator. That is no reason to call the concern unimportant, only a reason to carry it to the right door. Nuh's people were asked to look up and turn to their Lord, and they would not. The same sky is spread over every reader of the verse, and the same turning is asked of each of them.",
+            "bn": "আয়াতটি মানুষের নিজের দুশ্চিন্তাকেও তার সঠিক মাপে ফিরিয়ে আনে। যে চিন্তা সারাটা দিন জুড়ে থাকে, স্রষ্টার হাতে স্তরের পর স্তর সাজানো আকাশের নিচে দাঁড়ালে তাকে অন্য রকম দেখায়। এর মানে এই নয় যে চিন্তাটা তুচ্ছ। এর মানে শুধু এই যে তা নিয়ে যেতে হবে সঠিক দরজায়। নূহ (আঃ)-এর কওমকে বলা হয়েছিল উপরে তাকাতে আর রবের দিকে ফিরতে, তারা তা করেনি। একই আকাশ আজ এ আয়াতের প্রত্যেক পাঠকের মাথার উপর বিছানো, আর প্রত্যেকের কাছে একই ফেরা চাওয়া হচ্ছে।"
+          }
+        ]
+      }
+    ]
+  },
   "71:16": {
     "sections": [
       {
