@@ -40327,6 +40327,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A reminder is meant to benefit, not only to be heard; take heed of it yourself, and never withhold it from anyone who comes asking.",
     "lessonBn": "উপদেশ শুধু শোনার জন্য নয়, উপকারের জন্য। নিজে তা মেনে চলুন, আর যে জানতে আসে তাকে কখনো তা থেকে বঞ্চিত করবেন না।"
+  },
+  "80:11": {
+    "reflectionEn": "The surah has just set out a moment of misplaced attention: a man who thought he needed nothing was given it, and a man who came running and afraid was passed over. Then one word stops the scene: kalla, no. What follows is not a longer charge but a plain statement: indeed, it is a reminder. The correction is not left as a private reproach. It becomes a lesson set down for everyone who will ever read it, and a reminder only works on someone willing to be reminded. When the Qur'an says no to the way I weigh people, do I argue with it, or let the word stop me? And do I hear it as a reminder for me, or only for others?",
+    "reflectionBn": "সূরাটি এইমাত্র এক মুহূর্তের ছবি এঁকেছে, যেখানে মনোযোগ ভুল জায়গায় গেছে। যে নিজেকে কারও মুখাপেক্ষী ভাবে না, সে পেল মনোযোগ। আর যে ভয় নিয়ে ছুটে এসেছিল, সে রয়ে গেল উপেক্ষিত। তারপর একটি শব্দে দৃশ্যটা থেমে যায়: কাল্লা, না। এরপর আর লম্বা কোনো অভিযোগ আসে না, আসে সোজা একটি ঘোষণা: নিশ্চয়ই এটা উপদেশ। সংশোধনটা তাই গোপন তিরস্কার হয়ে থাকে না। তা হয়ে যায় এমন শিক্ষা, যা পড়বে এরপর আসা প্রত্যেক পাঠক। আর উপদেশ কাজ করে কেবল তার উপর, যে উপদেশ নিতে রাজি। মানুষকে আমি যেভাবে মাপি, কুরআন যখন তাতে না বলে, আমি কি তর্ক জুড়ি, নাকি শব্দটার সামনে থেমে যাই? আর এ উপদেশ কি আমি নিজের জন্য শুনি, নাকি কেবল অন্যদের জন্য?",
+    "pointsEn": [
+      "When I last weighed two people by what each could offer me, what did I miss in the one I passed over?",
+      "Is there a 'no' in the Qur'an that I keep reading as though it were meant for someone else?",
+      "A reminder brings back what I already know: what do I know about fairness that I have let myself forget?",
+      "When I am corrected, do I let the correction become a lesson I can pass on, or a wound I hide?",
+      "Whose eagerness to learn have I left waiting this week because someone else seemed more important?"
+    ],
+    "pointsBn": [
+      "শেষবার কখন দুজন মানুষকে মেপেছি, কে আমাকে কী দিতে পারে সেই হিসাবে? যাকে পাশ কাটিয়ে গেছি, তার মধ্যে কী আমার চোখ এড়িয়ে গেছে?",
+      "কুরআনের এমন কোনো 'না' কি আছে, যা আমি বারবার পড়ি যেন সেটা অন্য কারও জন্য বলা?",
+      "উপদেশ মনে করিয়ে দেয় যা আমি আগে থেকেই জানি। ন্যায্য আচরণ নিয়ে কোন কথাটা জেনেও আমি ভুলে থাকতে দিয়েছি?",
+      "কেউ আমাকে শুধরে দিলে সেটা কি এমন শিক্ষা হয়ে ওঠে যা অন্যকেও দিতে পারি, নাকি হয়ে থাকে লুকিয়ে রাখা এক ক্ষত?",
+      "এ সপ্তাহে কার শেখার আগ্রহকে আমি অপেক্ষায় বসিয়ে রেখেছি, শুধু এজন্য যে অন্য কাউকে বেশি গুরুত্বপূর্ণ মনে হয়েছিল?"
+    ],
+    "lessonEn": "When the Qur'an says no to how you treat people, stop there; its correction is a reminder for every reader, and it is meant for you before anyone else.",
+    "lessonBn": "মানুষের সঙ্গে আপনার আচরণে কুরআন যখন না বলে, সেখানেই থামুন। তার সংশোধন প্রত্যেক পাঠকের জন্য উপদেশ, আর অন্য কারও আগে তা আপনার জন্য।"
   }
 };
 

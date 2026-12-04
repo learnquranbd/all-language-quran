@@ -599,6 +599,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "80:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Word Halts the Scene",
+          "bn": "এক শব্দে থেমে যাওয়া দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "Kalla innaha tadhkirah: no, indeed it is a reminder. The verse is three Arabic words, and it stands at a hinge of the surah. The first ten verses describe a scene and then speak to the Messenger ﷺ directly: a man who thought himself without need was given attention, and a man who came running while he feared was turned from. With 80:11 the passage changes direction. One word halts what came before, and a short sentence names what these verses are. From here the surah speaks of the reminder itself, where it is kept and who carries it, before it turns to man in 80:17.",
+            "bn": "কাল্লা ইন্নাহা তাযকিরা: না, নিশ্চয়ই এটা উপদেশ। আরবিতে আয়াতটি তিনটি শব্দের, আর সূরার ঠিক এক সন্ধিস্থলে এর অবস্থান। প্রথম দশটি আয়াত একটি দৃশ্য তুলে ধরে, তারপর সরাসরি রাসূল ﷺ-কে সম্বোধন করে। যে নিজেকে কারও মুখাপেক্ষী ভাবত না, সে পেয়েছিল মনোযোগ। আর যে ভয় বুকে নিয়ে ছুটে এসেছিল, তার দিক থেকে মনোযোগ সরে গিয়েছিল। ৮০:১১ আয়াতে এসে আলোচনার দিক বদলে যায়। একটি শব্দ আগের সবকিছু থামিয়ে দেয়, আর ছোট্ট একটি বাক্য জানিয়ে দেয় এ আয়াতগুলো আসলে কী। এরপর সূরা কথা বলে উপদেশ নিয়েই: তা কোথায় রাখা আছে, কারা তা বহন করে। তারপর ৮০:১৭ আয়াতে মানুষের দিকে ফেরে।"
+          },
+          {
+            "en": "The first word is the one that stops. Kalla is not frequent in the Qur'an. A count of the Arabic text finds it 33 times in 15 surahs, and none of them comes before Surah Maryam, where it first appears at 19:79. This surah uses it twice, here and again at 80:23: kalla, he has not yet fulfilled what He commanded him. In both places the word stands at the head of its verse and breaks off what precedes it. What exactly it breaks off here, and in which sense, is the commentators' first question.",
+            "bn": "প্রথম শব্দটিই থামিয়ে দেয়। কুরআনে কাল্লা খুব বেশি আসেনি। আরবি পাঠ গুনলে দেখা যায়, শব্দটি এসেছে ৩৩ বার, ১৫টি সূরায়। এর একটিও সূরা মারইয়ামের আগে নয়, সেখানে প্রথম দেখা মেলে ১৯:৭৯ আয়াতে। এ সূরায় শব্দটি এসেছে দুবার, এখানে আর ৮০:২৩ আয়াতে: কাল্লা, তিনি তাকে যা আদেশ করেছিলেন, সে এখনো তা পালন করেনি। দুই জায়গাতেই শব্দটি আয়াতের শুরুতে দাঁড়িয়ে আগের কথাকে কেটে দেয়। এখানে ঠিক কোন জিনিসকে কাটছে, আর কোন অর্থে, সেটাই তাফসীরকারদের প্রথম প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Restraint and Rebuke",
+          "bn": "নিবৃত্তি আর ধমকের শব্দ"
+        },
+        "p": [
+          {
+            "en": "The first reading takes kalla as a word that holds back. Al-Qurtubi defines it at once: kalimat rad' wa zajr, a word of restraint and rebuke. He then says what is being restrained. The matter is not as you do with the two parties; that is, do not do the like of it after this: your turning towards the rich man and your turning away from the poor believer. Al-Baghawi gives the same reading in fewer words. Kalla, he writes, is zajr, a rebuke, meaning do not do the like of it after this.",
+            "bn": "প্রথম ব্যাখ্যায় কাল্লা এমন শব্দ, যা কাউকে কিছু থেকে ফিরিয়ে রাখে। কুরতুবী শুরুতেই এর সংজ্ঞা দেন: কালিমাতু রাদ'ইন ওয়া যাজর, নিবৃত্ত করার ও ধমক দেওয়ার শব্দ। কী থেকে নিবৃত্ত করা হচ্ছে, সেটাও তিনি বলে দেন। দুই পক্ষের সঙ্গে আপনি যা করছেন, ব্যাপারটা তেমন নয়। অর্থাৎ এরপর আর এমনটি করবেন না: ধনীর দিকে মুখ ফেরানো আর দরিদ্র মুমিন থেকে মুখ ঘুরিয়ে নেওয়া। বাগাভী একই ব্যাখ্যা দেন আরও সংক্ষেপে। তাঁর ভাষায় কাল্লা হলো যাজর, ধমক, যার মানে: এরপর আর এমনটি করবেন না।"
+          },
+          {
+            "en": "At-Tabari reaches the same sense by paraphrase rather than definition. In his wording Allah is saying: kalla, the matter is not as you do, O Muhammad, frowning in the face of the one who came to you running while he feared, and giving your attention to the one who thought himself self-sufficient. The Muyassar, explaining 80:9 to 80:16 as one group, condenses it further: the matter is not as you did, O Messenger. On this reading the word faces backwards. It closes the scene of the first ten verses with a judgement on it, and it looks ahead only in the words after this.",
+            "bn": "তাবারী একই অর্থে পৌঁছান সংজ্ঞা দিয়ে নয়, আয়াতের ভাব নিজের কথায় খুলে বলে। তাঁর ভাষ্যে আল্লাহ যেন বলছেন: কাল্লা, হে মুহাম্মাদ, আপনি যা করছেন ব্যাপারটা তেমন নয়। যে ভয় নিয়ে ছুটে এসেছে, তার সামনে আপনি ভ্রূ কুঁচকাচ্ছেন, আর যে নিজেকে অভাবমুক্ত ভাবে, তার দিকে মনোযোগ দিচ্ছেন। মুয়াসসার ৮০:৯ থেকে ৮০:১৬ আয়াত এক সঙ্গে ব্যাখ্যা করতে গিয়ে কথাটা আরও ছোট করে আনে: হে রাসূল, আপনি যা করেছেন ব্যাপারটা তেমন নয়। এ ব্যাখ্যায় শব্দটির মুখ পেছনের দিকে। প্রথম দশটি আয়াতের দৃশ্যটি সে একটি রায় দিয়ে শেষ করে। সামনের দিকে তাকায় কেবল ওই 'এরপর' কথাটুকুতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Haqqan, Read Forwards",
+          "bn": "হাক্কান: সামনের দিকে পড়া"
+        },
+        "p": [
+          {
+            "en": "A second reading takes kalla in the sense of haqqan, truly. As-Sa'di reads the verse this way and mentions no other: truly, this admonition is a reminder from Allah. Al-Qurtubi records the same meaning as his second option. On this reading kalla pushes nothing away. It confirms what follows, and the weight falls on the sentence it opens: innaha tadhkirah, it is indeed a reminder. The word then belongs with what comes after it rather than with what came before.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় কাল্লা মানে হাক্কান, সত্যিই। সা'দী আয়াতটি এভাবেই পড়েন, অন্য কোনো অর্থের কথা তোলেন না: সত্যিই, এই উপদেশ আল্লাহর পক্ষ থেকে এক স্মারক। কুরতুবীও এই অর্থটি রাখেন তাঁর দ্বিতীয় বিকল্প হিসেবে। এ পাঠে কাল্লা কিছুকে ঠেলে সরায় না। বরং পরের কথাকে পাকা করে, আর জোরটা গিয়ে পড়ে সেই বাক্যে যা সে শুরু করছে: ইন্নাহা তাযকিরা, এটা অবশ্যই উপদেশ। শব্দটি তখন আগের কথার অংশ থাকে না, যুক্ত হয় পরের কথার সঙ্গে।"
+          },
+          {
+            "en": "Al-Qurtubi ties the two readings to recitation. If kalla is a rebuke, the reciter may pause on it, so that the word stands at the close of the scene. If it means truly, one may pause instead at the end of 80:10, on talahha, and then begin with kalla, joined to what it confirms. He states both as permitted and gives no ruling between them. The difference is real: one reading hears a closing rebuke, the other an opening affirmation. Al-Baghawi, at-Tabari and the Muyassar give only the first, and al-Qurtubi gives it before turning to the second; as-Sa'di gives only the second. This article keeps both.",
+            "bn": "কুরতুবী দুই ব্যাখ্যাকে তিলাওয়াতের সঙ্গে জুড়ে দেন। কাল্লা যদি ধমক হয়, তবে পাঠক এর উপর থামতে পারেন। তখন শব্দটি দাঁড়ায় দৃশ্যের সমাপ্তি হয়ে। আর যদি এর মানে হয় সত্যিই, তবে থামা যায় ৮০:১০ আয়াতের শেষে, তালাহহা শব্দে। তারপর নতুন করে শুরু করতে হয় কাল্লা দিয়ে, যাতে শব্দটি যে কথাকে পাকা করছে তার সঙ্গে মিলে থাকে। দুটোকেই তিনি বৈধ বলেন, কোনোটির পক্ষে রায় দেন না। পার্থক্যটা সত্যিকারের। একটি পাঠে শোনা যায় সমাপ্তির ধমক, অন্যটিতে সূচনার দৃঢ় ঘোষণা। বাগাভী, তাবারী ও মুয়াসসার দেন কেবল প্রথম অর্থ। কুরতুবীও প্রথমে সেটি দেন, তারপর আসেন দ্বিতীয়টিতে। সা'দী দেন কেবল দ্বিতীয়টি। এ লেখা দুটোই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Correction Set in Scripture",
+          "bn": "কিতাবে লেখা এক সংশোধন"
+        },
+        "p": [
+          {
+            "en": "On either reading the words of this passage are addressed to the Messenger ﷺ, and the commentators speak of them with care. Al-Qurtubi, after giving the sense of rebuke, adds one line on how the event should be named, citing al-Qushayri: what happened from the Prophet ﷺ was tark al-awla, leaving the better course. This article reports that phrase as theirs and passes no judgement of its own on the Messenger ﷺ. Its concern is with what the verse does next, which is the same on both readings of kalla.",
+            "bn": "দুই ব্যাখ্যাতেই এ অংশের কথাগুলো রাসূল ﷺ-কে সম্বোধন করে বলা, আর তাফসীরকারেরা এ নিয়ে কথা বলেন সাবধানে। ধমকের অর্থটি দেওয়ার পর কুরতুবী ঘটনাটিকে কী নামে ডাকা উচিত, সে বিষয়ে এক লাইন যোগ করেন, কুশাইরীর বরাতে: নবী ﷺ থেকে যা ঘটেছিল তা ছিল তারকুল আওলা, অপেক্ষাকৃত উত্তম পথটি ছেড়ে দেওয়া। এ লেখা কথাটি তাঁদের কথা হিসেবেই উল্লেখ করছে, রাসূল ﷺ সম্পর্কে নিজের পক্ষ থেকে কোনো রায় দিচ্ছে না। এখানে দেখার বিষয় হলো আয়াতটি এরপর কী করে। কাল্লার দুই অর্থেই সেটা একই।"
+          },
+          {
+            "en": "What it does is turn at once from the moment to the message. The rebuke is not left as a private word between Allah and His Messenger ﷺ; it is followed straight away by innaha tadhkirah, and it stands inside the very reminder he was sent to convey. The surah that records the correction is itself the thing called a reminder. At-Tabari's paraphrase keeps the address to the Prophet ﷺ and then names the surah as an admonition. Where that reminder is said to rest is the subject of 80:13.",
+            "bn": "আয়াতটি সঙ্গে সঙ্গে ঘটনা থেকে বার্তার দিকে মুখ ফেরায়। ধমকটা আল্লাহ ও তাঁর রাসূল ﷺ-এর মাঝে গোপন কোনো কথা হয়ে থাকে না। ঠিক পরেই আসে ইন্নাহা তাযকিরা, আর পুরো কথাটা জায়গা পায় সেই উপদেশের ভেতরেই, যা পৌঁছে দেওয়ার জন্য তাঁকে পাঠানো হয়েছিল। যে সূরা সংশোধনটি লিখে রেখেছে, সেই সূরাকেই বলা হচ্ছে উপদেশ। তাবারীর ভাষ্যে প্রথমে নবী ﷺ-এর প্রতি সম্বোধনটি থাকে, তারপর তিনি সূরাটিকে বলেন উপদেশ। এ উপদেশ কোথায় সংরক্ষিত, তা নিয়ে কথা হয়েছে ৮০:১৩ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Innaha Points To",
+          "bn": "ইন্নাহা কাকে নির্দেশ করে"
+        },
+        "p": [
+          {
+            "en": "Innaha: indeed it. The pronoun is feminine, and the commentators ask what it refers to. At-Tabari answers with two nouns side by side: this admonition and this surah are a reminder. Ibn Kathir also offers two, but a different pair: this surah, or the wasiyyah, the counsel, to treat people equally in conveying knowledge, the noble among them and the lowly. He then reports that Qatadah and as-Suddi said it means the Qur'an. Even within one commentary, then, the reference runs from a single passage to the whole Book.",
+            "bn": "ইন্নাহা: নিশ্চয়ই এটা। সর্বনামটি স্ত্রীলিঙ্গ, আর তাফসীরকারেরা প্রশ্ন তোলেন, এটা কাকে বোঝাচ্ছে। তাবারী উত্তর দেন দুটি শব্দ পাশাপাশি রেখে: এই উপদেশ আর এই সূরা হলো স্মারক। ইবন কাসীরও দুটি সম্ভাবনা দেন, তবে অন্য জোড়া। হয় এই সূরা, নয়তো সেই ওয়াসিয়্যাত বা নসিহত যে ইলম পৌঁছে দেওয়ার বেলায় মানুষের মধ্যে সমান আচরণ করতে হবে, সম্ভ্রান্ত হোক কিংবা সাধারণ। তারপর তিনি জানান, কাতাদা ও সুদ্দী বলেছেন এর মানে কুরআন। একটি তাফসীরের ভেতরেই তাই নির্দেশটা ছড়িয়ে যায় একটি অংশ থেকে গোটা কিতাব পর্যন্ত।"
+          },
+          {
+            "en": "Al-Baghawi takes it as this admonition and reports Muqatil as saying the verses of the Qur'an. Al-Qurtubi gives the surah or the verses of the Qur'an. As-Sa'di speaks of this admonition, and the Muyassar of this surah, an admonition for the Messenger and for all who wish to take it. The answers run from narrow to wide: the passage just heard, the surah that holds it, the verses of the Qur'an, the Qur'an itself. They sit easily together, since a lesson in one surah is part of the Book. Still, each is stated as its own reading.",
+            "bn": "বাগাভী এর অর্থ নেন এই উপদেশ, আর মুকাতিলের বরাতে জানান: কুরআনের আয়াতসমূহ। কুরতুবী বলেন সূরাটি, অথবা কুরআনের আয়াতসমূহ। সা'দী বলেন এই উপদেশের কথা। মুয়াসসার বলে এই সূরার কথা, যা রাসূলের জন্য এবং উপদেশ নিতে আগ্রহী সবার জন্য নসিহত। উত্তরগুলো সরু থেকে চওড়া হয়েছে: এইমাত্র শোনা অংশটুকু, সেটি ধারণকারী সূরা, কুরআনের আয়াতগুলো, তারপর কুরআন নিজেই। এগুলো সহজেই পাশাপাশি থাকে, কারণ একটি সূরার শিক্ষাও কিতাবেরই অংশ। তবু প্রত্যেকটি আলাদা ব্যাখ্যা হিসেবেই বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Feminine Pronoun, Masculine Book",
+          "bn": "স্ত্রীলিঙ্গ সর্বনাম, পুংলিঙ্গ কিতাব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a grammatical note from al-Jurjani, who takes the pronoun to mean the Qur'an. The word Qur'an is masculine, so why is the pronoun feminine? Because, al-Jurjani says, once the Qur'an has been made a tadhkirah, the pronoun takes the form of that word, which is feminine. Had it been masculine, that too would have been allowed, as Allah says in another place: kalla innahu tadhkirah. That place is 74:54, near the close of al-Muddaththir, where the same three words appear with the masculine pronoun.",
+            "bn": "কুরতুবী জুরজানীর একটি ব্যাকরণগত মন্তব্য যোগ করেন। জুরজানীর মতে সর্বনামটি দিয়ে কুরআনকেই বোঝানো হয়েছে। কিন্তু কুরআন শব্দটি তো পুংলিঙ্গ, তাহলে সর্বনাম স্ত্রীলিঙ্গ কেন? জুরজানী বলেন, কুরআনকে যখন তাযকিরা বলা হলো, তখন সর্বনামটি সেই শব্দের রূপ নিল, আর তাযকিরা স্ত্রীলিঙ্গ। পুংলিঙ্গ সর্বনাম এলেও তা বৈধ হতো, যেমন আল্লাহ অন্য জায়গায় বলেছেন: কাল্লা ইন্নাহু তাযকিরা। সেই জায়গাটি ৭৪:৫৪, সূরা মুদ্দাসসিরের শেষ দিকে। সেখানে একই তিনটি শব্দ এসেছে, শুধু সর্বনামটি পুংলিঙ্গ।"
+          },
+          {
+            "en": "Al-Jurjani then finds support for the Qur'an reading in the next verse. Fa-man sha'a dhakarahu, so whoever wills may remember it (80:12): there the pronoun is masculine, because tadhkirah carries the sense of dhikr and wa'z, remembrance and admonition. In the passage al-Qurtubi gives, remembering it means keeping it in memory and not forgetting it; al-Qurtubi's own gloss just before is taking admonition from the Qur'an. Al-Muddaththir has the same pair, 74:54 followed by 74:55, fa-man sha'a dhakarahu. The two surahs share the second verse word for word and differ in the first by one pronoun.",
+            "bn": "এরপর জুরজানী কুরআন-ব্যাখ্যার পক্ষে প্রমাণ খুঁজে পান পরের আয়াতে। ফামান শাআ যাকারাহু, কাজেই যার ইচ্ছা সে তা স্মরণ করবে (৮০:১২)। সেখানে সর্বনাম পুংলিঙ্গ, কারণ তাযকিরা শব্দে যিকর ও ওয়া'য, অর্থাৎ স্মরণ ও নসিহতের ভাব আছে। কুরতুবী যে অংশটি উদ্ধৃত করেন, তাতে স্মরণ করার মানে তা মুখস্থ রাখা, ভুলে না যাওয়া। এর ঠিক আগে কুরতুবীর নিজের ব্যাখ্যা: কুরআন থেকে উপদেশ গ্রহণ করা। সূরা মুদ্দাসসিরেও একই জোড়া আছে, ৭৪:৫৪ আয়াতের পর ৭৪:৫৫, ফামান শাআ যাকারাহু। দুই সূরায় দ্বিতীয় আয়াতটি হুবহু এক, আর প্রথমটিতে পার্থক্য শুধু একটি সর্বনামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Admonition That Opens Eyes",
+          "bn": "যে নসিহত চোখ খুলে দেয়"
+        },
+        "p": [
+          {
+            "en": "The third word, tadhkirah, comes from the root dh-k-r, the root of remembering, and the commentators gloss it in pairs. At-Tabari: 'izah wa 'ibrah, an admonition and a lesson. Al-Qurtubi: maw'izah wa tabsirah lil-khalq, an admonition and an opening of the eyes for creation. Al-Baghawi: maw'izah wa tadhkir lil-khalq, an admonition and a reminding for creation. Two of them add lil-khalq, for creation. Even the gloss of a single word widens the circle, from one man in one scene to everyone the reminder reaches.",
+            "bn": "তৃতীয় শব্দ তাযকিরা এসেছে য-ক-র ধাতু থেকে, যা স্মরণের ধাতু। তাফসীরকারেরা এর অর্থ দেন জোড়ায় জোড়ায়। তাবারী: ইযাহ ওয়া ইবরাহ, নসিহত ও শিক্ষা। কুরতুবী: মাও'ইযাহ ওয়া তাবসিরাহ লিল-খালক, সৃষ্টির জন্য নসিহত ও চোখ খুলে দেওয়ার উপায়। বাগাভী: মাও'ইযাহ ওয়া তাযকীর লিল-খালক, সৃষ্টির জন্য নসিহত ও স্মরণ করিয়ে দেওয়া। দুজনই জুড়ে দেন লিল-খালক, সৃষ্টির জন্য। একটি শব্দের ব্যাখ্যাতেই তাই পরিধি বড় হয়ে যায়। এক দৃশ্যের এক মানুষ থেকে তা ছড়িয়ে পড়ে সেই সবার কাছে, যাদের কাছে এ উপদেশ পৌঁছায়।"
+          },
+          {
+            "en": "As-Sa'di unfolds the word furthest. It is a reminder from Allah by which He reminds His servants; in His Book He makes clear to them what they need, and He makes plain ar-rushd min al-ghayy, right guidance from error. The Qur'an uses the same word of itself elsewhere: inna hadhihi tadhkirah, fa-man sha'a ittakhadha ila rabbihi sabila, indeed this is a reminder, so whoever wills may take a way to his Lord (73:19 and 76:29). That pattern, a reminder followed by the listener's will, is drawn here from the verses themselves, not from a commentator on 80:11. None of the commentaries consulted attaches a hadith to this verse.",
+            "bn": "শব্দটিকে সবচেয়ে বেশি খুলে বলেন সা'দী। এটা আল্লাহর পক্ষ থেকে এমন স্মারক, যা দিয়ে তিনি তাঁর বান্দাদের মনে করিয়ে দেন। নিজের কিতাবে তিনি তাদের প্রয়োজনের কথা স্পষ্ট করে দেন, আর আলাদা করে দেখান আর-রুশদ মিনাল গাই, সঠিক পথ আর বিভ্রান্তি। কুরআন অন্য জায়গাতেও নিজের সম্পর্কে এ শব্দ ব্যবহার করেছে: নিশ্চয়ই এটা উপদেশ, কাজেই যার ইচ্ছা সে তার রবের দিকে পথ ধরুক (৭৩:১৯ ও ৭৬:২৯)। প্রথমে উপদেশ, তারপর শ্রোতার ইচ্ছা, এই ধাঁচটি এখানে নেওয়া হয়েছে আয়াতগুলো থেকেই, ৮০:১১ আয়াতের কোনো তাফসীরকার থেকে নয়। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Equal Shares in the Lesson",
+          "bn": "শিক্ষায় সবার সমান হিস্যা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's second candidate turns the verse into a standing rule. If innaha points to the counsel of equality, then what is called a reminder is precisely this: in conveying knowledge, the noble and the lowly are to be treated alike. That reaches anyone who teaches. An imam choosing whose question to answer first, a parent deciding which child's curiosity deserves time, a teacher drawn to the well-connected student: each meets the same pull the surah describes, towards the one who seems to matter. The verse names that pull and says no to it.",
+            "bn": "ইবন কাসীরের দ্বিতীয় সম্ভাবনাটি আয়াতটিকে এক স্থায়ী নিয়মে পরিণত করে। ইন্নাহা যদি সমতার নসিহতকেই বোঝায়, তবে যাকে উপদেশ বলা হচ্ছে তা ঠিক এই: ইলম পৌঁছে দেওয়ার সময় সম্ভ্রান্ত আর সাধারণ মানুষকে একইভাবে দেখতে হবে। কথাটা পৌঁছে যায় যে-ই শেখায় তার কাছে। ইমাম ভাবছেন কার প্রশ্নের জবাব আগে দেবেন। বাবা-মা ভাবছেন কোন সন্তানের কৌতূহলে সময় দেবেন। শিক্ষক টান অনুভব করছেন প্রভাবশালী পরিবারের ছাত্রের দিকে। প্রত্যেকে সেই একই টানের মুখোমুখি, যার কথা সূরাটি বলেছে: যাকে গুরুত্বপূর্ণ মনে হয় তার দিকে ঝুঁকে পড়া। আয়াত সেই টানকে চিনিয়ে দেয় আর তাতে না বলে।"
+          },
+          {
+            "en": "The verse also shows how a correction can be carried. It stops what is wrong, and then, without dwelling, it names what remains: a reminder. A reader can take the same order into his own day. When I catch myself weighing people by what they can give me, kalla is the word to say inwardly, and then the next step is to remember what I already knew. A reminder does not bring new information. It brings back what was known and set aside, and it waits on the listener to take it up.",
+            "bn": "সংশোধন কীভাবে বহন করতে হয়, আয়াতটি তাও দেখায়। যা ভুল তা থামিয়ে দেয়, তারপর আর দেরি না করে জানিয়ে দেয় যা রয়ে গেল: উপদেশ। পাঠক নিজের দিনেও এই ক্রম মেনে চলতে পারেন। মানুষকে যখন দেখি কে আমাকে কী দিতে পারে সেই হিসাবে মাপছি, তখন মনে মনে বলার শব্দ হলো কাল্লা। তারপরের ধাপ হলো যা আগেই জানতাম তা মনে করা। উপদেশ নতুন খবর আনে না। যা জানা ছিল অথচ পাশে সরিয়ে রাখা হয়েছিল, তা ফিরিয়ে আনে, আর অপেক্ষা করে শ্রোতা কখন তা তুলে নেবে।"
+          },
+          {
+            "en": "The next verse says it in three words: whoever wills may remember it. Nobody is forced into the reminder, and nobody is shut out of it. The man who came running and the man who needed nothing were both within its reach, and what it asks of each is the same: the will to take heed. For the reader the question is the same. The reminder has already been given. Whether it becomes remembrance depends on what each of us does with it, and the word kalla is the place to begin.",
+            "bn": "পরের আয়াত কথাটা বলে তিনটি শব্দে: যার ইচ্ছা সে তা স্মরণ করবে। উপদেশ নিতে কাউকে বাধ্য করা হয় না, আবার কারও জন্য দরজা বন্ধও নয়। যে লোক ছুটে এসেছিল আর যে নিজেকে অভাবমুক্ত ভাবত, দুজনের নাগালেই তা ছিল, আর দুজনের কাছে তার চাওয়া একই: উপদেশ নেওয়ার ইচ্ছা। পাঠকের সামনেও প্রশ্নটা একই। উপদেশ দেওয়া হয়ে গেছে। তা স্মরণে পরিণত হবে কি না, নির্ভর করে আমরা প্রত্যেকে এ নিয়ে কী করি তার উপর। আর শুরু করার জায়গা ওই কাল্লা শব্দটি।"
+          }
+        ]
+      }
+    ]
+  },
   "80:13": {
     "sections": [
       {
