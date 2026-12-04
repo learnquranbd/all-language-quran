@@ -41145,6 +41145,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Finish the verse's unspoken sentence today: let certain knowledge of being raised and questioned halt the chase for more and send you hurrying to good deeds while there is time.",
     "lessonBn": "আয়াতের না-বলা বাক্যটা আজই শেষ করুন। ওঠানো আর প্রশ্নের মুখোমুখি হওয়ার নিশ্চিত জ্ঞান যেন বেশি পাওয়ার দৌড় থামিয়ে দেয়, আর সময় থাকতেই আপনাকে নেক আমলের দিকে ছুটিয়ে নেয়।"
+  },
+  "104:4": {
+    "reflectionEn": "The man of the verses before this one has done his sums. He gathered wealth, counted it again and again, and concluded that it would keep him forever. This verse answers in a single word: kalla, no. The supposition is wrong, and the rest of the verse shows how wrong. The one who gathered so carefully will himself be flung, as something is thrown aside, into al-Hutamah, the Crusher, a fire named for breaking whatever is cast into it. Wealth is not the charge here; trust in it is. The question is where my own sense of safety is kept. If everything I have counted were taken away tonight, what would be left of the person who did the counting?",
+    "reflectionBn": "আগের আয়াতগুলোর লোকটি নিজের হিসাব কষে ফেলেছে। সে সম্পদ জমিয়েছে, বার বার গুনেছে, তারপর সিদ্ধান্তে পৌঁছেছে যে এই সম্পদই তাকে চিরকাল টিকিয়ে রাখবে। এ আয়াত জবাব দেয় এক শব্দে: কাল্লা, কক্ষনো না। তার ধারণা ভুল, আর আয়াতের বাকি অংশ দেখায় কতটা ভুল। যে এত যত্ন করে জমিয়েছিল, ছুড়ে ফেলা জিনিসের মতো তাকেই নিক্ষেপ করা হবে আল-হুতামায়, চূর্ণকারী সেই আগুনে, যার নামই এসেছে তাতে যা ফেলা হয় তা ভেঙে দেওয়া থেকে। সম্পদ এখানে অপরাধ নয়, অপরাধ সম্পদের উপর ভরসা। প্রশ্ন হলো, আমার নিরাপত্তার বোধটা আমি কোথায় রেখেছি? যা কিছু গুনে রেখেছি, আজ রাতেই যদি সব চলে যায়, তবে যে গুনত, সেই মানুষটার আর কী বাকি থাকে?",
+    "pointsEn": [
+      "What have I quietly concluded will keep me safe, and has that conclusion ever been put to the test of a kalla?",
+      "Do I count what I own more often than I count what I owe, to Allah and to people?",
+      "When I picture losing my savings, what fear comes first, and what does it tell me about where my trust sits?",
+      "Is there a due on my wealth, a zakat, a debt or a promised gift, that I have been putting off?",
+      "How would I live this week if I believed that I, not my wealth, am what will be called to account?"
+    ],
+    "pointsBn": [
+      "নিঃশব্দে আমি কোন জিনিসকে ধরে নিয়েছি যে তা আমাকে নিরাপদ রাখবে? সেই ধারণা কি কখনো কোনো 'কাল্লা'র মুখোমুখি হয়েছে?",
+      "আমার যা আছে তা কি আমি বেশি গুনি, নাকি আল্লাহ আর মানুষের কাছে আমার যা পাওনা আছে তা?",
+      "সঞ্চয় হারানোর কথা ভাবলে প্রথমে কোন ভয়টা আসে? আমার ভরসা কোথায় রাখা, সে ভয় তা নিয়ে কী বলে?",
+      "আমার সম্পদের উপর এমন কোনো হক কি আছে, যাকাত, ঋণ বা কথা দেওয়া কোনো দান, যা আমি পিছিয়ে চলেছি?",
+      "যদি সত্যিই বিশ্বাস করতাম যে হিসাব দিতে হবে আমাকে, আমার সম্পদকে নয়, তবে এ সপ্তাহটা আমি কীভাবে কাটাতাম?"
+    ],
+    "lessonEn": "Wealth cannot keep its owner; the Qur'an answers that hope with kalla. Pay what is due on what you hold, and keep your trust in Allah rather than in your count.",
+    "lessonBn": "সম্পদ তার মালিককে টিকিয়ে রাখতে পারে না; সে আশার জবাবে কুরআন বলে, কাল্লা। যা আছে তার হক আদায় করুন, আর ভরসা রাখুন আল্লাহর উপর, নিজের হিসাবের উপর নয়।"
   }
 };
 

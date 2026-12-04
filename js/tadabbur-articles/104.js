@@ -155,6 +155,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "104:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sum Answered in One Word",
+          "bn": "এক শব্দে হিসাবের জবাব"
+        },
+        "p": [
+          {
+            "en": "Kalla, la-yunbadhanna fi al-hutamah: no! He will surely be flung into al-Hutamah. Four Arabic words, and the first of them is a reply. The verses before it have drawn a man in two strokes. In 104:2 he gathered wealth and counted it; in 104:3 he supposes that his wealth has made him everlasting. Those two verses have their own reading and are only pointed to here. What matters for this verse is that 104:3 ends on a thought inside the man's head, and 104:4 begins by contradicting it.",
+            "bn": "কাল্লা, লাইউনবাযান্না ফিল হুতামাহ: কক্ষনো না! তাকে অবশ্যই নিক্ষেপ করা হবে আল-হুতামায়। আরবিতে চারটি শব্দ, আর প্রথম শব্দটিই একটি জবাব। আগের আয়াত দুটি এক লোকের ছবি এঁকেছে দুই টানে। ১০৪:২ আয়াতে সে সম্পদ জমিয়েছে আর গুনেছে। ১০৪:৩ আয়াতে সে মনে করে, তার সম্পদ তাকে চিরস্থায়ী করে দিয়েছে। ওই দুই আয়াতের নিজস্ব আলোচনা আছে, এখানে শুধু সেদিকে ইশারা। এ আয়াতের জন্য জরুরি কথা হলো, ১০৪:৩ শেষ হয় লোকটির মনের ভেতরের একটি ধারণায়, আর ১০৪:৪ শুরু হয় সেই ধারণাকে নাকচ করে।"
+          },
+          {
+            "en": "So the verse moves in two steps. The first answers a supposition: the man reckoned, and the reckoning is wrong. The second says what will happen instead, and it reverses the picture of the verses before. He was the gatherer, who held things together and counted them; now he is thrown. The commentators follow both steps, the denial and the throwing, and this article follows them.",
+            "bn": "ফলে আয়াতটি এগোয় দুই ধাপে। প্রথম ধাপ একটি ধারণার জবাব: লোকটি হিসাব কষেছিল, আর সে হিসাব ভুল। দ্বিতীয় ধাপ বলে, তার বদলে কী ঘটবে, আর সেখানে আগের আয়াতগুলোর ছবি উল্টে যায়। সে ছিল জমাকারী, যে জিনিস আঁকড়ে রাখত আর গুনত। এখন তাকেই ছুড়ে ফেলা হচ্ছে। তাফসীরকারেরা দুটো ধাপেরই ব্যাখ্যা দেন, নাকচেরও, নিক্ষেপেরও। এ প্রবন্ধ তাঁদের পথ ধরেই এগোবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Kalla Denies",
+          "bn": "কাল্লা যা নাকচ করে"
+        },
+        "p": [
+          {
+            "en": "The commentators agree on what kalla is answering. At-Tabari: ma dhalika kama zanna, it is not as he supposed; his wealth is not making him everlasting. The Muyassar uses nearly the same words, the matter is not as he supposed. Al-Baghawi calls the word a rebuttal of him, that his wealth will not make him last forever. Al-Qurtubi calls it a rebuttal of what the disbeliever imagined, and spells it out: he will not be made to last, and no wealth will remain to him. He adds that kalla has already been discussed in full earlier in his commentary.",
+            "bn": "কাল্লা কিসের জবাব, এ নিয়ে তাফসীরকারেরা একমত। তাবারী বলেন, মা যালিকা কামা যান্না: ব্যাপারটা সে যেমন ভেবেছে তেমন নয়, তার সম্পদ তাকে চিরস্থায়ী করছে না। মুয়াসসার প্রায় একই কথা বলে: ব্যাপারটা সে যা ভেবেছে তা নয়। বাগাভী শব্দটিকে বলেন লোকটির কথার খণ্ডন, তার সম্পদ তাকে চিরকাল টিকিয়ে রাখবে না। কুরতুবী একে বলেন কাফিরের কল্পনার খণ্ডন, আর খুলে বলেন: সে চিরকাল থাকবে না, তার সম্পদও তার কাছে টিকবে না। তিনি এটাও জানান যে কাল্লা নিয়ে পূর্ণ আলোচনা তাঁর তাফসীরে আগেই এসে গেছে।"
+          },
+          {
+            "en": "Al-Qurtubi then relays a sharper line from Umar ibn Abd Allah, the freedman of Ghufra: when you hear Allah, Mighty and Majestic, say kalla, He is saying, you lied. Set beside the verse, that gloss has a particular edge. The man of 104:3 told no lie to anyone else; what he held was a belief about himself. On this reading the word treats that private belief as a falsehood all the same. A person can deceive himself as surely as he deceives others, and the word kalla answers both kinds alike.",
+            "bn": "এরপর কুরতুবী গুফরার মুক্ত দাস উমর ইবন আবদুল্লাহর আরও তীক্ষ্ণ একটি কথা জানান: যখন শুনবে মহিমান্বিত আল্লাহ কাল্লা বলছেন, বুঝবে তিনি বলছেন, তুমি মিথ্যা বলেছ। আয়াতের পাশে রাখলে এ ব্যাখ্যার একটা আলাদা ধার আছে। ১০৪:৩ আয়াতের লোকটি অন্য কাউকে মিথ্যা বলেনি। তার কাছে ছিল নিজের সম্পর্কে একটা বিশ্বাস। এ ব্যাখ্যায় সেই গোপন বিশ্বাসকেও মিথ্যাই ধরা হয়। মানুষ অন্যকে যেমন ঠকায়, নিজেকেও তেমনি ঠকাতে পারে। কাল্লা দুটোরই জবাব দেয়।"
+          },
+          {
+            "en": "At-Tabari carries the answer past the denial. After saying the man's wealth will not keep him, he writes that Allah then informed that he is perishing and will be punished for his deeds and his acts of disobedience which he used to commit in this world. In at-Tabari's reading the punishment is tied to what the man did, not to the fact that he owned something, a theme a later section returns to.",
+            "bn": "তাবারী জবাবটাকে নাকচের চেয়ে আরও এগিয়ে নেন। লোকটির সম্পদ তাকে টিকিয়ে রাখবে না, এ কথা বলার পর তিনি লেখেন: তারপর আল্লাহ জানালেন, সে ধ্বংস হবে আর শাস্তি পাবে তার সেই কাজ ও নাফরমানির জন্য, যা সে দুনিয়ায় করত। তাবারীর পাঠে শাস্তি বাঁধা লোকটির কাজের সঙ্গে, তার কিছু একটার মালিক হওয়ার সঙ্গে নয়। সামনের এক অংশে এ কথায় আবার ফেরা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Flung, Cast and Thrown",
+          "bn": "ছুড়ে ফেলা, নিক্ষেপ করা"
+        },
+        "p": [
+          {
+            "en": "The verb is la-yunbadhanna, from nabdh, and the commentators gloss it with a cluster of words for throwing. As-Sa'di and al-Baghawi both give la-yutrahanna, he will surely be flung down; the Muyassar uses the same verb. Al-Qurtubi pairs it with a second, la-yutrahanna wa-la-yulqayanna, flung and cast. The Arabic Ibn Kathir gives la-yulqayanna, he will surely be cast. At-Tabari chooses la-yuqdhafanna, he will surely be hurled, and fixes the time: yawm al-qiyamah, on the Day of Resurrection. None of them softens the verb into something gentler.",
+            "bn": "ক্রিয়াটি লাইউনবাযান্না, এসেছে নাবয থেকে। তাফসীরকারেরা এর ব্যাখ্যা দেন ছুড়ে ফেলার কয়েকটি শব্দ দিয়ে। সা'দী ও বাগাভী দুজনেই বলেন লাইউতরাহান্না, তাকে অবশ্যই ছুড়ে ফেলা হবে। মুয়াসসারও একই ক্রিয়া ব্যবহার করে। কুরতুবী এর সঙ্গে আরেকটি জোড়েন: লাইউতরাহান্না ওয়া লাইউলকায়ান্না, ছুড়ে ফেলা হবে, নিক্ষেপ করা হবে। ইবন কাসীরের আরবি তাফসীরে আছে লাইউলকায়ান্না, তাকে অবশ্যই নিক্ষেপ করা হবে। তাবারী বেছে নেন লাইউকযাফান্না, তাকে অবশ্যই ছুড়ে মারা হবে, আর সময়টাও বেঁধে দেন: ইয়াওমাল কিয়ামাহ, কিয়ামতের দিন। কেউই ক্রিয়াটিকে নরম করে অন্য কিছু বানান না।"
+          },
+          {
+            "en": "The force of the verb comes from two features. It opens with la- and closes with the doubled nun, the Arabic way of saying surely, and the commentators keep that emphasis in every gloss. And it is passive: the man does not walk in, he is thrown, and the verse does not stop to name who throws him. Read after 104:2, the contrast is plain. The man whose life was spent gathering things in is now himself something cast out. The verb that ends his story is the opposite of the verb that described it.",
+            "bn": "ক্রিয়াটির জোর আসে দুটি বৈশিষ্ট্য থেকে। শুরুতে লা-, শেষে দ্বিত্ব নূন, আরবিতে 'অবশ্যই' বলার ধরন, আর তাফসীরকারেরা প্রতিটি ব্যাখ্যায় সেই জোর ধরে রাখেন। আর ক্রিয়াটি কর্মবাচ্য: লোকটি নিজে হেঁটে ঢোকে না, তাকে ছুড়ে ফেলা হয়। কে ছুড়ে ফেলে, আয়াত তা থেমে বলে না। ১০৪:২ আয়াতের পরে পড়লে বৈপরীত্যটা চোখে পড়ে। যার জীবন কেটেছে জিনিস কুড়িয়ে জমা করতে, এখন সে নিজেই ছুড়ে ফেলা জিনিস। যে ক্রিয়ায় তার গল্প শেষ হয়, তা ঠিক সেই ক্রিয়ার উল্টো, যা দিয়ে তার গল্প বলা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Ways the Verb Was Read",
+          "bn": "ক্রিয়াটির অন্য পাঠগুলো"
+        },
+        "p": [
+          {
+            "en": "The recited text, the one in the mushaf and in the translations above, is la-yunbadhanna, singular: he will be thrown. Two commentators record other forms reported from early figures. At-Tabari, introducing it with dhukira, it is mentioned, says al-Hasan al-Basri used to read la-yunbadhanni, in the dual: he will be thrown, together with his wealth. At-Tabari explains the dual himself: this humazah lumazah and his wealth, so he made it two. Al-Qurtubi gives the same dual reading from a longer list: al-Hasan, Muhammad ibn Ka'b, Nasr ibn Asim, Mujahid, Humayd and Ibn Muhaysin.",
+            "bn": "তিলাওয়াতের পাঠ, যা মুসহাফে আছে আর উপরের অনুবাদগুলোতে এসেছে, তা হলো লাইউনবাযান্না, একবচন: তাকে নিক্ষেপ করা হবে। দুজন তাফসীরকার প্রথম যুগের কয়েকজনের নামে বর্ণিত অন্য কয়েকটি রূপ লিখে রেখেছেন। তাবারী 'যুকিরা', অর্থাৎ 'উল্লেখ আছে', বলে জানান যে হাসান বসরী পড়তেন লাইউনবাযান্নি, দ্বিবচনে: তাকে আর তার সম্পদকে একসঙ্গে নিক্ষেপ করা হবে। দ্বিবচনের ব্যাখ্যাও তাবারী নিজেই দেন: এই খোঁটাদাতা নিন্দুক আর তার সম্পদ, তাই দুজন ধরা হয়েছে। কুরতুবী একই দ্বিবচন পাঠ আনেন আরও লম্বা তালিকা থেকে: হাসান, মুহাম্মাদ ইবন কা'ব, নাসর ইবন আসিম, মুজাহিদ, হুমাইদ ও ইবন মুহাইসিন।"
+          },
+          {
+            "en": "Al-Qurtubi then lists three further forms, all from al-Hasan. One, which he explains as meaning his wealth, makes the wealth the object of the throwing. Another, la-nanbudhannahu, with the first-person nun, has Allah speaking of Himself: We will surely fling him, meaning the owner of the wealth. A third, la-yunbadhunna, with a damma on the dhal, is plural, and al-Qurtubi says it takes in the humazah, the lumazah, the wealth and the one who gathered it. He records the forms and their sense, and chooses none of them.",
+            "bn": "এরপর কুরতুবী আরও তিনটি রূপ জানান, সবগুলোই হাসানের নামে। একটির অর্থ তিনি বলেন 'তার সম্পদ', অর্থাৎ নিক্ষেপের বস্তু হয়ে যায় সম্পদ। আরেকটি লানাম্বুযান্নাহু, শুরুতে নূন দিয়ে, যেখানে আল্লাহ নিজের কথা বলছেন: আমি অবশ্যই তাকে ছুড়ে ফেলব, অর্থাৎ সম্পদের মালিককে। তৃতীয়টি লাইউনবাযুন্না, যালে পেশ দিয়ে, বহুবচন। কুরতুবীর কথায় এতে খোঁটাদাতা, নিন্দুক, সম্পদ আর সম্পদের জমাকারী, সবাই এসে যায়। রূপগুলো আর তাদের অর্থ তিনি লিখে রাখেন, কোনোটিকে বেছে নেন না।"
+          },
+          {
+            "en": "These are reports of how individuals read, carried by the commentators; none is the text recited today, and this article settles nothing between them. The dual and the plural both put the wealth into the fire beside its owner, so that what he trusted to keep him goes down with him. That picture belongs to these reported readings, not to the recited verse, which speaks of the man alone.",
+            "bn": "এগুলো কয়েকজন ব্যক্তির পাঠের বর্ণনা, তাফসীরকারেরা যা বহন করে এনেছেন। আজ যা তিলাওয়াত হয়, এর কোনোটিই তা নয়, আর এ প্রবন্ধ এগুলোর মধ্যে কোনো মীমাংসা করে না। দ্বিবচন আর বহুবচন দুটোতেই সম্পদকে তার মালিকের পাশাপাশি আগুনে ফেলা হয়। ফলে টিকে থাকার জন্য যার উপর সে ভরসা করত, তা-ও তার সঙ্গে ডোবে। তবে এ ছবি বর্ণিত এই পাঠগুলোর। তিলাওয়াতের আয়াত কেবল লোকটির কথাই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name Among the Fire's Names",
+          "bn": "আগুনের বহু নামের এক নাম"
+        },
+        "p": [
+          {
+            "en": "The reflection on 104:1 has already given Ibn Kathir's line on the name, so here the other commentators speak. At-Tabari calls al-Hutamah one of the names of the Fire, as it is also called Jahannam, Saqar and Laza; al-Baghawi lists it the same way beside Saqar and Laza. At-Tabari then offers the reason with a careful wa-ahsibuha, and I reckon: it was named so for crushing everything cast into it, just as a man who eats greedily is called a hutamah. The word that names the fire was already in use for a glutton.",
+            "bn": "নামটি নিয়ে ইবন কাসীরের কথা ১০৪:১ আয়াতের আলোচনায় এসে গেছে, তাই এখানে অন্য তাফসীরকারদের কথা। তাবারী বলেন, আল-হুতামা আগুনের নামগুলোর একটি, যেমন তাকে জাহান্নাম, সাকার ও লাযা বলা হয়। বাগাভীও একইভাবে সাকার ও লাযার পাশে একে রাখেন। তারপর তাবারী সতর্ক শব্দে কারণ বলেন, ওয়া আহসিবুহা, আমার ধারণা: যা কিছু এতে ফেলা হয়, সব চূর্ণ করে বলেই এ নাম, যেমন খুব বেশি খায় এমন লোককে বলা হয় হুতামা। যে শব্দে আগুনের নাম, সে শব্দ পেটুক লোকের জন্য আগে থেকেই চালু ছিল।"
+          },
+          {
+            "en": "The others describe the breaking in their own words. Al-Baghawi says it was named Hutamah because it crushes the bones and smashes them. The Muyassar glosses the whole phrase as the fire that shatters everything thrown into it. Al-Qurtubi calls it nar Allah, the Fire of Allah, named for breaking, crushing and shattering whatever is cast in, and he cites a rajaz line for the verb: we crushed Mus'ab with the rod, the day we broke his nose to make him angry. In ordinary speech, hatama is what a rod does to a nose.",
+            "bn": "ভাঙার কথাটা অন্যরা বলেন নিজের নিজের ভাষায়। বাগাভী বলেন, এর নাম হুতামা কারণ তা হাড় চূর্ণ করে, ভেঙে ফেলে। মুয়াসসার পুরো কথাটির ব্যাখ্যা দেয় এভাবে: সেই আগুন, যাতে যা ফেলা হয় সব গুঁড়িয়ে দেয়। কুরতুবী একে বলেন নারুল্লাহ, আল্লাহর আগুন, যার নাম এসেছে যা কিছু ফেলা হয় তা ভাঙা, চূর্ণ করা আর গুঁড়িয়ে দেওয়া থেকে। ক্রিয়াটির প্রমাণে তিনি রজয ছন্দের একটি চরণ আনেন: লাঠি দিয়ে আমরা মুসআবকে চূর্ণ করেছিলাম, যেদিন তাকে রাগাতে তার নাক ভেঙে দিয়েছিলাম। চলতি কথায় হাতামা মানে লাঠি নাকের সঙ্গে যা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Level, If a Level",
+          "bn": "কোন স্তর, আদৌ স্তর কি না"
+        },
+        "p": [
+          {
+            "en": "Whether al-Hutamah is one part of the Fire or another name for all of it, the sources do not agree. Al-Qurtubi gathers the views. Al-Mawardi relates from al-Kalbi that it is the sixth layer of Jahannam; al-Qushayri relates from the same al-Kalbi that it is the second level of the Fire. Ad-Dahhak says the fourth level. Ibn Zayd says it is simply one of the names of Jahannam.",
+            "bn": "আল-হুতামা কি আগুনের একটি অংশ, নাকি পুরো আগুনেরই আরেক নাম, এ নিয়ে সূত্রগুলো একমত নয়। কুরতুবী মতগুলো এক জায়গায় আনেন। মাওয়ারদী কালবী থেকে বর্ণনা করেন, এটি জাহান্নামের ষষ্ঠ স্তর। কুশাইরী সেই কালবী থেকেই বর্ণনা করেন, এটি আগুনের দ্বিতীয় স্তর। যাহহাক বলেন চতুর্থ স্তর। ইবন যায়দ বলেন, এটি কেবল জাহান্নামের নামগুলোর একটি।"
+          },
+          {
+            "en": "The other commentators line up without settling it. Ibn Kathir, in his Arabic text, calls al-Hutamah the name of a tabaqah, a layer, among the names of the Fire, without saying which. At-Tabari and al-Baghawi call it one of the Fire's names, like Saqar and Laza, which sits closer to Ibn Zayd. No commentator consulted here brings a narration from the Prophet ﷺ to decide the matter. The sides are recorded as they stand, and this article does not number the Fire's levels where the sources themselves do not agree.",
+            "bn": "বাকি তাফসীরকারেরাও বিষয়টির মীমাংসা করেন না। ইবন কাসীর তাঁর আরবি তাফসীরে আল-হুতামাকে বলেন আগুনের নামগুলোর মধ্যে একটি তাবাকা বা স্তরের নাম, তবে কোন স্তর তা বলেন না। তাবারী ও বাগাভী একে বলেন সাকার ও লাযার মতো আগুনের একটি নাম, যা ইবন যায়দের মতের কাছাকাছি। এখানে আনা কোনো তাফসীরকার বিষয়টি নিষ্পত্তির জন্য নবী ﷺ থেকে কোনো বর্ণনা আনেন না। প্রতিটি মত যেমন আছে তেমনই রাখা হলো। সূত্রগুলো নিজেরাই যেখানে একমত নয়, সেখানে এ প্রবন্ধ আগুনের স্তর গুনে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not the Owning but the Trusting",
+          "bn": "মালিকানা নয়, ভরসাটাই দোষ"
+        },
+        "p": [
+          {
+            "en": "A verse this severe, placed straight after a man counting his money, invites a careless conclusion: that wealth itself leads to the Crusher. Ma'arif al-Qur'an, commenting on 104:2 to 104:6 together, closes that door. It says that other verses and hadith bear witness that amassing wealth is not in principle prohibited or sinful, and that the verse must be read in their light. The condemnation falls on a particular kind of man, and the commentary goes on to describe him in three ways.",
+            "bn": "এত কঠোর একটি আয়াত, তাও আবার টাকা গোনা এক লোকের ঠিক পরেই, একটা অসতর্ক সিদ্ধান্তের দিকে টানে: সম্পদই বুঝি মানুষকে চূর্ণকারী আগুনে নিয়ে যায়। মাআরিফুল কুরআন ১০৪:২ থেকে ১০৪:৬ আয়াত একসঙ্গে আলোচনা করে, আর এই ভুল পথটা বন্ধ করে দেয়। সেখানে বলা হয়েছে, অন্য আয়াত ও হাদিস সাক্ষ্য দেয় যে সম্পদ জমানো মূলত নিষিদ্ধ বা গুনাহ নয়, আর এ আয়াতকে সেগুলোর আলোতেই বুঝতে হবে। নিন্দাটা পড়ে বিশেষ এক ধরনের মানুষের উপর, আর ব্যাখ্যায় তাকে চেনানো হয়েছে তিনটি দিক থেকে।"
+          },
+          {
+            "en": "He is the man who gathers wealth and does not pay the dues obligatory on it; or whose greed for it leads him to pride and arrogance; or whose love of hoarding absorbs him so deeply that he forgets his religious obligations. Such a person, the commentary says, is condemned in the strongest terms. This matches at-Tabari's phrasing above, that the man is punished for his deeds and his disobedience. The verses do not punish him for a balance in an account. They answer what the balance did to him, and what he left undone because of it.",
+            "bn": "সে এমন লোক, যে সম্পদ জমায় কিন্তু তার উপর ফরজ হক আদায় করে না। অথবা সম্পদের লোভ যাকে অহংকার আর দম্ভের দিকে ঠেলে দেয়। অথবা জমানোর মোহে যে এতটা ডুবে যায় যে দ্বীনের ফরজগুলোই ভুলে বসে। মাআরিফুল কুরআন বলে, এমন মানুষের কাজের নিন্দা করা হয়েছে সবচেয়ে কঠিন ভাষায়। উপরে তাবারীর কথার সঙ্গে এটা মিলে যায়: লোকটি শাস্তি পায় তার কাজ আর নাফরমানির জন্য। হিসাবের খাতায় কত টাকা জমা আছে, সেজন্য আয়াতগুলো তাকে শাস্তি দেয় না। জবাব দেয় সেই টাকা তার কী করেছে, আর সে কারণে সে কী কী করতে বাকি রেখেছে, তার।"
+          },
+          {
+            "en": "The surah's own words point the same way. The fault named in 104:3 is not having wealth but a belief about it, that it has made its owner everlasting, and kalla answers the belief. Ibn Kathir's English abridgement, on 104:2, compares 70:18, and gathered and hoarded, a verse with its own reading. In both places the Qur'an joins gathering to withholding.",
+            "bn": "সূরার নিজের শব্দও একই দিকে ইঙ্গিত করে। ১০৪:৩ আয়াতে যে দোষের কথা, তা সম্পদ থাকা নয়, বরং সম্পদ নিয়ে একটা বিশ্বাস: এটি মালিককে চিরস্থায়ী করে দিয়েছে। কাল্লা জবাব দেয় সেই বিশ্বাসেরই। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ১০৪:২ আয়াতের আলোচনায় তুলনা টানে ৭০:১৮ আয়াতের সঙ্গে: সে জমা করেছিল আর আগলে রেখেছিল। সে আয়াতের নিজস্ব আলোচনা আছে। দুই জায়গাতেই কুরআন জমানোর সঙ্গে আটকে রাখাকে জুড়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gathered In, Then Thrown Out",
+          "bn": "কুড়িয়ে জমানো, শেষে ছুড়ে ফেলা"
+        },
+        "p": [
+          {
+            "en": "The verse also leaves a question open, and the next verse asks it aloud: what will make you know what al-Hutamah is? The answer in 104:5 to 104:7, the Fire of Allah kindled, mounting over the hearts, belongs to those verses. The reports from Thabit al-Bunani and Muhammad ibn Ka'b on the fire reaching the heart are given in the reflection on 104:1, and the closing over in 104:8 has its own page. This verse stops at the threshold: the man, the throw, and the name of the place.",
+            "bn": "আয়াতটি একটা প্রশ্নও খোলা রেখে যায়, আর পরের আয়াত তা জোরে জিজ্ঞেস করে: আল-হুতামা কী, তা তোমাকে কিসে জানাবে? এর জবাব, আল্লাহর প্রজ্বলিত আগুন, যা হৃদয় পর্যন্ত চড়ে যায়, ১০৪:৫ থেকে ১০৪:৭ আয়াতের বিষয়। হৃদয় পর্যন্ত আগুন পৌঁছানো নিয়ে সাবিত আল-বুনানী ও মুহাম্মাদ ইবন কা'বের বর্ণনা ১০৪:১ আয়াতের আলোচনায় এসেছে, আর ১০৪:৮ আয়াতের বন্ধ হয়ে যাওয়ার কথার আলাদা পাতা আছে। এ আয়াত থামে দোরগোড়ায়: লোকটি, ছুড়ে ফেলা, আর জায়গাটির নাম।"
+          },
+          {
+            "en": "No tafsir consulted for this verse attaches a hadith to it, and none is supplied here. What the verse gives instead is a reversal a reader can test on himself. The man spent his effort gathering, and the effort was real; what failed was the conclusion he drew from it. Kalla does not tell anyone to stop earning. It tells the man who counts that the count is not a shelter. The useful question is not how much I have, but what I believe my having will do for me.",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদিস জুড়ে দেয়নি, আর এখানেও কোনো হাদিস আনা হলো না। আয়াতটি তার বদলে দেয় এমন এক উল্টে যাওয়ার ছবি, যা পাঠক নিজের উপর যাচাই করতে পারেন। লোকটি জমানোর পেছনে খেটেছে, আর সে খাটুনি মিথ্যা ছিল না। ভুল ছিল সেখান থেকে টানা তার সিদ্ধান্তে। কাল্লা কাউকে উপার্জন ছাড়তে বলে না। যে গোনে, তাকে বলে: এই হিসাব কোনো আশ্রয় নয়। কাজের প্রশ্নটা তাই এই নয় যে আমার কত আছে। প্রশ্ন হলো, আমার যা আছে তা আমার জন্য কী করবে বলে আমি বিশ্বাস করি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drawn by Deeds, Not by Name",
+          "bn": "নাম নয়, কাজ দিয়ে আঁকা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The man thrown in this verse is the figure the surah has drawn by his conduct: the mocker and slanderer of 104:1, the gatherer and counter of 104:2, the man of 104:3 who trusts his wealth to keep him. The verse describes what the text describes, and it licenses nothing against any living person or community. It names no tribe, no class and no neighbour, and it does not make the rich as a group its target. Judgement over any soul belongs to Allah, not to a reader.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াতে যাকে ছুড়ে ফেলা হয়, সে সেই লোক, সূরাটি যার ছবি এঁকেছে তার আচরণ দিয়ে: ১০৪:১ আয়াতের খোঁটাদাতা ও নিন্দুক, ১০৪:২ আয়াতের জমাকারী ও গণনাকারী, ১০৪:৩ আয়াতের সেই লোক, যে ভরসা করে তার সম্পদ তাকে টিকিয়ে রাখবে। আয়াতটি কেবল তা-ই বর্ণনা করে, যা পাঠে আছে। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি এটি দেয় না। এতে কোনো গোত্র, শ্রেণি বা প্রতিবেশীর নাম নেই, আর ধনীদের গোটা দলকেও এ আয়াত নিশানা বানায় না। কোনো মানুষের ব্যাপারে ফয়সালা আল্লাহর, পাঠকের নয়।"
+          },
+          {
+            "en": "There is a reason beyond caution. A reader who fastens this verse on a wealthy rival or a miserly relative has taken up the very weapon the surah opened against, the tongue that faults others. Read inwardly instead, kalla becomes a question put to the reader while there is still time to answer it: what have I been counting on, and would it hold if it were taken away?",
+            "bn": "সাবধানতার বাইরেও একটা কারণ আছে। কোনো পাঠক যদি এ আয়াত কোনো ধনী প্রতিদ্বন্দ্বী বা কৃপণ আত্মীয়ের গায়ে সেঁটে দেন, তবে সূরাটি যে অস্ত্রের বিরুদ্ধে শুরু হয়েছিল, অন্যের দোষ ধরা সেই জিহ্বাই তিনি হাতে তুলে নিলেন। বরং নিজের দিকে ফিরিয়ে পড়লে কাল্লা হয়ে ওঠে পাঠকের প্রতি একটি প্রশ্ন, এমন সময়ে যখন জবাব দেওয়ার সুযোগ এখনো আছে: আমি কিসের উপর ভরসা করে আছি, আর তা কেড়ে নেওয়া হলে কি টিকবে?"
+          }
+        ]
+      }
+    ]
+  },
   "104:8": {
     "sections": [
       {
