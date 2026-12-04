@@ -39471,6 +39471,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's commands inside the home are still His commands. Keep His limits there with care, for peoples who brushed His command aside met a severe reckoning.",
     "lessonBn": "ঘরের ভেতরের হুকুমও আল্লাহরই হুকুম। সেখানেও যত্ন নিয়ে তাঁর সীমা রক্ষা করুন, কারণ যারা তাঁর হুকুম উপেক্ষা করেছিল, তাদের কঠিন হিসাবের মুখোমুখি হতে হয়েছে।"
+  },
+  "67:12": {
+    "reflectionEn": "The surah has just let the people of the Blaze speak: if only we had listened or reasoned. Now it turns to another group, known by one thing they do. They fear their Lord bil-ghayb, in the unseen. The commentators read the phrase more than one way: fearing Him when no one else is watching, fearing Him without having seen Him, or fearing a punishment that no eye has seen yet. Each describes a fear that does not wait to be shown anything. And that fear is not left as a weight on the heart, for the verse closes on forgiveness and a great reward. So the question is simple: what do I do in the hours when only Allah can see me?",
+    "reflectionBn": "সূরাটি এইমাত্র জ্বলন্ত আগুনের বাসিন্দাদের মুখে কথা তুলে দিয়েছে: হায়, আমরা যদি শুনতাম বা বুঝতাম! এবার সে ফিরছে আরেক দলের দিকে, যাদের পরিচয় একটিমাত্র কাজে। তারা তাদের রবকে ভয় করে বিল-গায়ব, অর্থাৎ না দেখা অবস্থায়। তাফসীরকারেরা কথাটা একাধিকভাবে পড়েছেন। কেউ বলেছেন, মানুষের চোখের আড়ালেও তাঁকে ভয় করা। কেউ বলেছেন, তাঁকে না দেখেই ভয় করা। কেউ বলেছেন, যে শাস্তি এখনো কারও চোখে পড়েনি, তাকে ভয় করা। তিনটিই এমন ভয়, যা দেখার অপেক্ষায় বসে থাকে না। আর এ ভয়কে আয়াতটি বুকের বোঝা বানিয়ে রাখেনি। শেষ করেছে মাগফিরাত আর মহা পুরস্কারের কথায়। প্রশ্নটা তাই সোজা: যে সময়টায় আল্লাহ ছাড়া আমাকে আর কেউ দেখে না, তখন আমি কী করি?",
+    "pointsEn": [
+      "What do I do differently when I am sure that no one but Allah can see me?",
+      "Does my fear of Allah change what I actually do and leave undone, or does it stay a feeling?",
+      "Which of my good deeds would I still do if no one were ever to learn of them?",
+      "Do I take a punishment I have not seen as seriously as a loss I can already see coming?",
+      "When I think of my sins, does fear of Allah lead me to hope for His forgiveness, or only to dread?"
+    ],
+    "pointsBn": [
+      "যখন নিশ্চিত থাকি যে আল্লাহ ছাড়া কেউ আমাকে দেখছে না, তখন আমার আচরণে কী বদলে যায়?",
+      "আল্লাহর ভয় কি সত্যিই আমার করা আর না-করা কাজগুলো বদলে দেয়, নাকি তা শুধু মনের একটা অনুভূতি হয়েই থাকে?",
+      "কেউ কোনো দিন জানতে পারবে না জেনেও আমার কোন কোন নেক আমল আমি তবু করে যেতাম?",
+      "যে ক্ষতি সামনে আসছে বলে চোখে দেখতে পাই, তাকে যতটা গুরুত্ব দিই, না-দেখা শাস্তিকে কি ততটা দিই?",
+      "নিজের গুনাহের কথা ভাবলে আল্লাহর ভয় কি আমাকে তাঁর মাগফিরাতের আশার দিকে নিয়ে যায়, নাকি শুধু আতঙ্কেই আটকে রাখে?"
+    ],
+    "lessonEn": "Fear Allah in the places only He can see, and let that fear keep you from sin and at your duties, for it leads to forgiveness and a great reward.",
+    "lessonBn": "যেখানে আল্লাহ ছাড়া কেউ দেখে না, সেখানেও তাঁকে ভয় করুন। সে ভয় আপনাকে গুনাহ থেকে দূরে আর দায়িত্বে অটল রাখুক, কারণ এর শেষে আছে মাগফিরাত আর মহা পুরস্কার।"
   }
 };
 

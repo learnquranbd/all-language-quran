@@ -451,6 +451,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "67:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Blaze to the Blessed",
+          "bn": "আগুনের পর সৌভাগ্যবানদের কথা"
+        },
+        "p": [
+          {
+            "en": "Al-Mulk has just spent six verses on the Fire. In 67:6 those who disbelieved in their Lord are promised the punishment of Jahannam. In 67:7 to 67:9 they are thrown in, hear its roar, and are questioned by its keepers. In 67:10 and 67:11 they confess: if only we had listened or reasoned. Then, in nine Arabic words, the scene changes: inna alladhina yakhshawna rabbahum bil-ghaybi lahum maghfiratun wa ajrun kabir. Indeed, those who fear their Lord unseen will have forgiveness and a great reward.",
+            "bn": "আল-মুলক এইমাত্র ছয়টি আয়াত জুড়ে জাহান্নামের কথা বলেছে। ৬৭:৬ আয়াতে যারা নিজেদের রবকে অস্বীকার করেছে, তাদের জন্য জাহান্নামের শাস্তির ঘোষণা। ৬৭:৭ থেকে ৬৭:৯ আয়াতে তাদের সেখানে ছুড়ে ফেলা হয়, তারা তার গর্জন শোনে, আর তার রক্ষীরা তাদের প্রশ্ন করে। ৬৭:১০ ও ৬৭:১১ আয়াতে তারা স্বীকার করে: হায়, আমরা যদি শুনতাম বা বুঝতাম! এরপর মাত্র নয়টি আরবি শব্দে দৃশ্য বদলে যায়: ইন্নাল্লাযীনা ইয়াখশাওনা রাব্বাহুম বিল-গায়বি লাহুম মাগফিরাতুঁও ওয়া আজরুন কাবীর। নিশ্চয় যারা না দেখে তাদের রবকে ভয় করে, তাদের জন্য আছে মাগফিরাত আর মহা পুরস্কার।"
+          },
+          {
+            "en": "As-Sa'di names the turn in a single clause: having mentioned the state of the wretched and the wicked, He mentions the state of the happy and the righteous. Ma'arif al-Qur'an, commenting on the whole passage, counts the verses. From 67:6, it says, the subject becomes the punishment of the unbelievers and the reward of the believers and the obedient; that subject runs through seven verses, and after it the theme of Allah's knowledge and power is taken up again. On that count 67:12 is the seventh verse and the last of the unit.",
+            "bn": "সা'দী এই মোড় চিনিয়ে দেন এক বাক্যে: হতভাগা পাপীদের অবস্থা বলার পর আল্লাহ বলছেন সৌভাগ্যবান নেককারদের অবস্থা। মাআরিফুল কুরআন পুরো অংশটির আলোচনায় আয়াতগুলো গুনে দেখায়। তার কথায়, ৬৭:৬ থেকে আলোচ্য বিষয় হয়ে যায় কাফিরদের শাস্তি আর মুমিন ও অনুগতদের পুরস্কার। এ বিষয় চলে সাতটি আয়াত জুড়ে, তারপর আবার ফিরে আসে আল্লাহর জ্ঞান ও কুদরতের আলোচনা। এই হিসাবে ৬৭:১২ সেই সাত আয়াতের সপ্তমটি, অংশটির শেষ আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear Measured in Deeds",
+          "bn": "ভয়ের মাপ আমলে"
+        },
+        "p": [
+          {
+            "en": "The verb is yakhshawna, they fear. At-Tabari and the Muyassar both restate it with the common verb yakhafuna, they fear, and none of the fetched commentaries weighs it against other words for fear. What they do instead is say what the fear does. Ibn Kathir speaks of a man who fears the standing of his Lord, maqam rabbihi, in what lies between himself and Allah, so that he holds back from acts of disobedience and carries out acts of obedience. The Muyassar: they fear their Lord, so they worship Him and do not disobey Him.",
+            "bn": "ক্রিয়াটি ইয়াখশাওনা, তারা ভয় করে। তাবারী আর মুয়াসসার দুজনেই একে বুঝিয়েছেন ভয়ের প্রচলিত ক্রিয়া ইয়াখাফূনা দিয়ে। পড়া তাফসীরগুলোর কোনোটিই ভয়ের অন্য শব্দের সঙ্গে একে মেপে দেখেনি। তারা বরং বলেছেন, এ ভয় মানুষকে দিয়ে কী করায়। ইবন কাসীর এমন মানুষের কথা বলেন, যে তার আর আল্লাহর মাঝের ব্যাপারে রবের সামনে দাঁড়ানোকে, মাকামা রাব্বিহী, ভয় করে। ফলে সে নাফরমানি থেকে বিরত থাকে আর আনুগত্যের কাজগুলো করে যায়। মুয়াসসার বলে: তারা রবকে ভয় করে, তাই তাঁর ইবাদত করে, তাঁর নাফরমানি করে না।"
+          },
+          {
+            "en": "As-Sa'di puts it as two refusals: they do not venture upon His disobedience, and they do not fall short in what He commanded. In none of these glosses is the fear a mood. It is measured by two lists, what a person stops doing and what he keeps doing. The verse itself names only the fear; Ibn Kathir, the Muyassar and as-Sa'di each supply the conduct. That three readers do so suggests, and this is the article's inference rather than any commentator's claim, that a fear which changes nothing is not the fear the verse rewards.",
+            "bn": "সা'দী বিষয়টি বলেন দুটি 'না' দিয়ে: তারা তাঁর নাফরমানির দিকে পা বাড়ায় না, আর তাঁর হুকুম পালনে কমতি করে না। এসব ব্যাখ্যার কোনোটিতেই ভয় নিছক মনের অবস্থা নয়। তার মাপ দুটি তালিকায়: মানুষ কী ছেড়ে দেয়, আর কী ধরে রাখে। আয়াত নিজে শুধু ভয়ের কথা বলেছে। ইবন কাসীর, মুয়াসসার আর সা'দী তিনজনেই সঙ্গে আমলের কথা জুড়ে দিয়েছেন। তিনজনের এই মিল থেকে একটা ইঙ্গিত মেলে: যে ভয় কিছুই বদলায় না, আয়াতটি সে ভয়ের পুরস্কারের কথা বলছে না। এটি এই লেখার নিজস্ব অনুমান, কোনো তাফসীরকারের দাবি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Out of People's Sight",
+          "bn": "মানুষের চোখের আড়ালে"
+        },
+        "p": [
+          {
+            "en": "What, then, is bil-ghayb? The commentaries fetched for this verse take it in three directions. The first places the unseen in the believer's own situation: he is out of other people's sight. Ibn Kathir says the man fears his Lord when he is absent from people, idha kana gha'iban 'an an-nas, and acts as he does where no one sees him except Allah. The Muyassar says the same in its own words: they worship Him and do not disobey Him while they are absent from the eyes of people.",
+            "bn": "তাহলে বিল-গায়ব কী? এ আয়াতের জন্য পড়া তাফসীরগুলো কথাটিকে তিনটি দিকে নিয়ে গেছে। প্রথম দিক অনুযায়ী গায়ব বা অদৃশ্যটা মুমিনের নিজের অবস্থায়: সে তখন অন্য মানুষের চোখের বাইরে। ইবন কাসীর বলেন, লোকটি রবকে ভয় করে যখন সে মানুষ থেকে আড়ালে, ইযা কানা গাইবান আনিন নাস। আর সে এমন জায়গায় এভাবে চলে, যেখানে আল্লাহ ছাড়া কেউ তাকে দেখে না। মুয়াসসার নিজের ভাষায় একই কথা বলে: মানুষের চোখের আড়ালে থেকেও তারা তাঁর ইবাদত করে, তাঁর নাফরমানি করে না।"
+          },
+          {
+            "en": "As-Sa'di widens the frame: in all their states, even in the state in which none but Allah looks upon them. His wording keeps the public hours in view too. The fear is meant to hold everywhere; the hour with no human witness is simply where it is tested hardest. On this reading, the verse is about a change of audience. When the watchers drop to one, and that one is Allah, the question is whether the fear and the conduct it produces are still there.",
+            "bn": "সা'দী পরিসরটা আরও বড় করেন: তাদের সব অবস্থায়, এমনকি সেই অবস্থাতেও, যখন আল্লাহ ছাড়া কেউ তাদের দেখে না। তাঁর কথায় প্রকাশ্য সময়গুলোও বাদ পড়ে না। ভয়টা থাকার কথা সবখানে। মানুষের সাক্ষী নেই এমন সময়ে শুধু তার পরীক্ষাটা সবচেয়ে কঠিন হয়। এ পাঠ অনুযায়ী আয়াতটির বিষয় হলো দর্শক বদলে যাওয়া। দেখার লোক কমতে কমতে যখন একজনে নামে, আর সেই একজন আল্লাহ, তখন প্রশ্ন হলো: ভয়টা কি তখনও আছে, আর সে ভয় থেকে জন্মানো আমলগুলোও কি আছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Anything Is Seen",
+          "bn": "কিছু দেখার আগেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the phrase another way. Those who fear their Lord bil-ghayb, he says, means: while they have not seen Him, wa hum lam yarawhu. Here the unseen is not the absence of a human audience but Allah Himself, whom no one in this world has looked upon. The fear is directed at a Lord the believer knows only through what has reached him. Two verses earlier, in 67:10, the people of the Blaze say that if only they had listened or reasoned they would not be there; the link between the two verses is this article's, not at-Tabari's.",
+            "bn": "তাবারী কথাটি পড়েন অন্যভাবে। যারা বিল-গায়ব তাদের রবকে ভয় করে, তাঁর ব্যাখ্যায় এর অর্থ: অথচ তারা তাঁকে দেখেনি, ওয়া হুম লাম ইয়ারাওহু। এখানে অদৃশ্য মানে মানুষের চোখের অনুপস্থিতি নয়, বরং স্বয়ং আল্লাহ, যাঁকে এ দুনিয়ায় কেউ দেখেনি। মুমিন যাঁকে ভয় করে, তাঁকে সে চেনে কেবল তার কাছে যা পৌঁছেছে তার মাধ্যমে। দুই আয়াত আগে, ৬৭:১০ আয়াতে, জ্বলন্ত আগুনের বাসিন্দারা বলে: আমরা যদি শুনতাম বা বুঝতাম, তাহলে এখানে থাকতাম না। দুই আয়াতের এই যোগসূত্র এই লেখার নিজের, তাবারীর নয়।"
+          },
+          {
+            "en": "Al-Qurtubi gives the third reading: they fear Allah and they fear His punishment, which is in the unseen, and that is the punishment of the Day of Resurrection. The Muyassar holds this beside its first reading: they fear the punishment in the Hereafter before seeing it with their eyes, qabla mu'ayanatihi. Al-Qurtubi also points to a parallel, man khashiya ar-Rahmana bil-ghayb in 50:33, whoever feared the Most Merciful unseen, and says that he has already discussed the phrase there.",
+            "bn": "তৃতীয় পাঠটি কুরতুবীর: তারা আল্লাহকে ভয় করে, আর ভয় করে তাঁর সেই শাস্তিকে, যা এখনো অদৃশ্যে। সে শাস্তি কিয়ামতের দিনের শাস্তি। মুয়াসসার প্রথম পাঠের পাশাপাশি এটিও রাখে: চোখে দেখার আগেই তারা আখিরাতের শাস্তিকে ভয় করে, কাবলা মুআয়ানাতিহী। কুরতুবী একটি সমান্তরাল আয়াতের দিকেও ইশারা করেন: মান খাশিয়ার রাহমানা বিল-গায়ব, যে না দেখে পরম দয়াময়কে ভয় করে (৫০:৩৩)। তিনি বলেন, কথাটির আলোচনা সেখানে আগেই হয়ে গেছে।"
+          },
+          {
+            "en": "So the ghayb sits, in turn, in the believer's privacy, in Allah unseen, and in the Judgement still to come. The Muyassar holds two of these at once, and nothing in the fetched texts makes them exclude one another. This article settles none of them. Each describes a fear that does not wait for proof before the eyes. The same phrase, alladhina yakhshawna rabbahum bil-ghayb, returns in 21:49, where such people are also anxious about the Hour, and in 35:18, where they are the ones a warning benefits.",
+            "bn": "তাহলে গায়ব একেক পাঠে একেক জায়গায়: মুমিনের একান্ত অবস্থায়, অদেখা আল্লাহর মধ্যে, আর সামনে আসা বিচারের দিনে। মুয়াসসার এর দুটিকে একসঙ্গে ধরে রাখে। পড়া তাফসীরগুলোর কিছুই এদের একটিকে দিয়ে আরেকটিকে বাতিল করে না। এ লেখা এগুলোর কোনোটির পক্ষ নেয় না। প্রতিটিই এমন ভয়ের কথা বলে, যা চোখের সামনে প্রমাণের অপেক্ষায় থাকে না। আল্লাযীনা ইয়াখশাওনা রাব্বাহুম বিল-গায়ব কথাটি আবার এসেছে ২১:৪৯ আয়াতে, যেখানে এরা কিয়ামত নিয়েও শঙ্কিত। আর ৩৫:১৮ আয়াতে, যেখানে সতর্কবাণী কাজে আসে এদেরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiveness Comes First",
+          "bn": "আগে মাগফিরাত"
+        },
+        "p": [
+          {
+            "en": "The promise opens with maghfira, forgiveness, and only then turns to reward. At-Tabari: a pardon from Allah for their sins. Ibn Kathir: He expiates his sins for him. Al-Qurtubi and the Muyassar likewise make it forgiveness of their sins. None of them pictures the people of this verse as sinless. The promise assumes they have sins to be forgiven, so the fear it praises is not the same as being faultless. The first thing these people are given is relief from what they did wrong, and only after that the reward.",
+            "bn": "প্রতিশ্রুতিটি শুরু হয় মাগফিরাত দিয়ে, পুরস্কারের কথা আসে তার পরে। তাবারী বলেন: তাদের গুনাহের জন্য আল্লাহর পক্ষ থেকে ক্ষমা। ইবন কাসীর বলেন: তিনি তার গুনাহগুলো মুছে দেন। কুরতুবী আর মুয়াসসারও একে তাদের গুনাহের ক্ষমা বলেই ব্যাখ্যা করেন। কেউই এ আয়াতের মানুষদের নিষ্পাপ হিসেবে আঁকেননি। প্রতিশ্রুতিটাই ধরে নিচ্ছে যে তাদের ক্ষমা পাওয়ার মতো গুনাহ আছে। তাই আয়াতের প্রশংসিত ভয় আর নির্ভুল হওয়া এক জিনিস নয়। এ মানুষেরা প্রথমে পায় নিজেদের ভুলের বোঝা থেকে মুক্তি, পুরস্কার আসে তার পরে।"
+          },
+          {
+            "en": "As-Sa'di explains what this forgiveness carries: when Allah forgives their sins, He shields them from the harm of those sins and shields them from the punishment of al-Jahim. The verse before has the people of the Blaze confess their sin, fa'tarafu bi-dhanbihim, at a point where the confession no longer helped them. The people of 67:12 had sins too. What differed was a fear that came while there was still time. That contrast between the two verses is this article's observation; no fetched commentator draws it.",
+            "bn": "এ মাগফিরাতের ভেতরে কী আছে, সা'দী তা খুলে বলেন: আল্লাহ যখন তাদের গুনাহ মাফ করেন, তখন সেই গুনাহের অনিষ্ট থেকে তাদের রক্ষা করেন, আর রক্ষা করেন জাহীমের শাস্তি থেকে। আগের আয়াতে জ্বলন্ত আগুনের বাসিন্দারা নিজেদের গুনাহ স্বীকার করে, ফা'তারাফূ বিযাম্বিহিম। কিন্তু তখন সে স্বীকারোক্তি আর কোনো কাজে আসে না। ৬৭:১২ আয়াতের মানুষদেরও গুনাহ ছিল। পার্থক্য ছিল এক ভয়ে, যা সময় থাকতেই এসেছিল। দুই আয়াতের এই তুলনা এই লেখার নিজের, পড়া তাফসীরগুলোর কেউ তা টানেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ajrun Kabir, Then More",
+          "bn": "আজরুন কাবীর, তারও বেশি"
+        },
+        "p": [
+          {
+            "en": "Then ajrun kabir, a great reward. At-Tabari ties it to the fear itself: a reward from Allah to them for their fear of Him in the unseen, and an abundant reward. Ibn Kathir says the man is repaid with abundant reward. Al-Qurtubi and the Muyassar give the reward its name: it is Paradise. None of these glosses measures the reward by the number of deeds. At-Tabari's wording makes the fear in the unseen the very thing being rewarded, which suits a verse that has named no other deed.",
+            "bn": "তারপর আজরুন কাবীর, মহা পুরস্কার। তাবারী একে ভয়ের সঙ্গেই জুড়ে দেন: বিল-গায়ব আল্লাহকে ভয় করার কারণে তাদের প্রতি আল্লাহর পক্ষ থেকে পুরস্কার, আর তা প্রচুর। ইবন কাসীর বলেন, লোকটিকে বিপুল সওয়াব দিয়ে প্রতিদান দেওয়া হয়। কুরতুবী আর মুয়াসসার পুরস্কারটির নাম বলে দেন: তা জান্নাত। এসব ব্যাখ্যার কোনোটিই পুরস্কারকে আমলের সংখ্যা দিয়ে মাপে না। তাবারীর ভাষায় না দেখে ভয় করাটাই পুরস্কারের কারণ। আয়াতটিও আর কোনো আমলের নাম নেয়নি, তাই এ ব্যাখ্যা তার সঙ্গে মানানসই।"
+          },
+          {
+            "en": "As-Sa'di opens the word out. The great reward, he says, is what Allah has prepared for them in Paradise: lasting bliss, a great kingdom, continuing delights and things desired, lofty palaces and dwellings, the beautiful hur, and servants and youths. Then he adds the line that crowns his gloss: greater than that, and grander, is the good pleasure of ar-Rahman, which Allah causes to settle upon the people of the Gardens. In his reading the reward ends not in any thing given but in His good pleasure.",
+            "bn": "সা'দী শব্দটিকে মেলে ধরেন। তাঁর কথায়, মহা পুরস্কার হলো জান্নাতে আল্লাহ তাদের জন্য যা প্রস্তুত রেখেছেন: চিরস্থায়ী নিয়ামত, বিশাল রাজত্ব, অবিরাম আনন্দ আর মনের চাওয়া জিনিস, উঁচু প্রাসাদ আর আবাস, সুন্দরী হুর, খাদেম আর কিশোর সেবক। তারপর তিনি যোগ করেন তাঁর ব্যাখ্যার মুকুট: এ সবকিছুর চেয়ে বড় ও মহান হলো রহমানের সন্তুষ্টি, যা আল্লাহ জান্নাতবাসীদের উপর নাযিল করবেন। তাঁর পাঠে পুরস্কারের শেষ কোনো বস্তুতে নয়, বরং তাঁর সন্তুষ্টি পাওয়ায়।"
+          },
+          {
+            "en": "The closing words, lahum maghfiratun wa ajrun kabir, recur elsewhere. In 11:11 they close a verse about those who were patient and did righteous deeds. In 35:7 they come after the same contrast as here: those who disbelieved will have a severe punishment, and those who believed and did righteous deeds will have forgiveness and a great reward. The likeness in pattern between 35:7 and 67:6 to 67:12 is this article's own observation.",
+            "bn": "শেষের কথাগুলো, লাহুম মাগফিরাতুঁও ওয়া আজরুন কাবীর, অন্য জায়গাতেও এসেছে। ১১:১১ আয়াতে এ কথা দিয়ে শেষ হয়েছে ধৈর্যশীল ও নেক আমলকারীদের কথা। ৩৫:৭ আয়াতে এ কথা এসেছে ঠিক এখানকার মতো এক বৈপরীত্যের পরে: যারা কুফরি করেছে তাদের জন্য কঠিন শাস্তি, আর যারা ঈমান এনেছে ও নেক আমল করেছে তাদের জন্য মাগফিরাত ও মহা পুরস্কার। ৩৫:৭ আর ৬৭:৬ থেকে ৬৭:১২ পর্যন্ত অংশের এই কাঠামোগত মিল এই লেখার নিজস্ব পর্যবেক্ষণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Men in the Shade",
+          "bn": "ছায়ার নিচে দুজন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir illustrates the verse with a hadith he says is established in the two Sahihs. In Sahih al-Bukhari, number 660, Abu Hurayrah narrates that the Prophet ﷺ said: \"Allah will give shade, to seven, on the Day when there will be no shade but His.\" The seven are a just ruler, a youth raised in the worship of Allah, a man whose heart is attached to the mosques, two who love each other for Allah, the two men Ibn Kathir quotes, and one who remembers Allah alone until his eyes flood with tears.",
+            "bn": "ইবন কাসীর আয়াতটি বোঝাতে একটি হাদীস আনেন, যা তাঁর কথায় দুই সহীহ গ্রন্থে প্রমাণিত। সহীহ বুখারীর ৬৬০ নম্বর হাদীসে আবু হুরায়রা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"সাতজনকে আল্লাহ সেদিন তাঁর ছায়া দেবেন, যেদিন তাঁর ছায়া ছাড়া আর কোনো ছায়া থাকবে না।\" সেই সাতজন হলেন: ন্যায়পরায়ণ শাসক, আল্লাহর ইবাদতে বেড়ে ওঠা যুবক, মসজিদের সঙ্গে হৃদয় বাঁধা মানুষ, আল্লাহর জন্য পরস্পরকে ভালোবাসা দুজন, ইবন কাসীরের উদ্ধৃত দুই ব্যক্তি, আর সেই মানুষ, যে একান্তে আল্লাহকে স্মরণ করে আর তার চোখ অশ্রুতে ভেসে যায়।"
+          },
+          {
+            "en": "The two Ibn Kathir singles out are, in al-Bukhari's wording: \"a man who refuses the call of a charming woman of noble birth for illicit intercourse with her and says: I am afraid of Allah, a man who gives charitable gifts so secretly that his left hand does not know what his right hand has given.\" Both acts happen where no one else would ever know. Sahih Muslim, number 1031, carries the hadith too, but there the hands are reversed: the right hand does not know what the left has given. Ibn Kathir's quotation follows al-Bukhari's order.",
+            "bn": "ইবন কাসীর যে দুজনকে আলাদা করে আনেন, বুখারীর ভাষায় তারা হলেন: \"এমন ব্যক্তি, যাকে অভিজাত বংশের সুন্দরী এক নারী অবৈধ মিলনের জন্য ডাকে, আর সে বলে: আমি আল্লাহকে ভয় করি। আর এমন ব্যক্তি, যে এত গোপনে দান করে যে তার ডান হাত কী দিল, বাঁ হাত তা জানে না।\" দুটি কাজই ঘটে এমন জায়গায়, যার খবর আর কেউ কোনো দিন পাবে না। সহীহ মুসলিমের ১০৩১ নম্বরেও হাদীসটি আছে, তবে সেখানে হাত দুটি উল্টো: ডান হাত জানে না বাঁ হাত কী দিল। ইবন কাসীরের উদ্ধৃতি বুখারীর ক্রম অনুসরণ করে।"
+          },
+          {
+            "en": "Two cautions. The hadith does not mention this verse; the link is Ibn Kathir's comparison, not a report that the Prophet ﷺ explained 67:12 with it. The shipped article on 50:33 already draws on the seventh man in the same hadith. Ibn Kathir also relays, from the Musnad of al-Bazzar, a report from Anas (RA) about the Companions' state of heart when away from the Prophet ﷺ. He notes that, as far as he knows, only al-Harith ibn 'Ubayd narrates it from Thabit, and he gives no grading. It is mentioned here, not quoted, and nothing is built on it.",
+            "bn": "দুটি সতর্কতা। হাদীসটিতে এ আয়াতের উল্লেখ নেই। যোগসূত্রটা ইবন কাসীরের তুলনা, এমন কোনো বর্ণনা নয় যে নবী ﷺ এ হাদীস দিয়ে ৬৭:১২ ব্যাখ্যা করেছেন। ৫০:৩৩ আয়াতের প্রকাশিত লেখায় এ হাদীসের সপ্তম ব্যক্তির কথা আগেই এসেছে। ইবন কাসীর বাযযারের মুসনাদ থেকে আনাস (রাঃ)-এর একটি বর্ণনাও আনেন, যার বিষয় নবী ﷺ-এর কাছ থেকে দূরে থাকা অবস্থায় সাহাবীদের অন্তরের অবস্থা। তিনি জানান, তাঁর জানামতে সাবিত থেকে এটি একমাত্র হারিস ইবন উবায়দ বর্ণনা করেছেন। কোনো মান তিনি উল্লেখ করেননি। এখানে বর্ণনাটির শুধু উল্লেখ, উদ্ধৃতি নয়, আর এর উপর কিছুই দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Only Allah Sees",
+          "bn": "যখন শুধু আল্লাহ দেখেন"
+        },
+        "p": [
+          {
+            "en": "A further caution, said plainly. The verse sets two groups side by side and describes what the text describes. The companions of the Blaze in 67:10 and 67:11 are not a list of anyone now living, and the verse licenses nothing against any person or community. Fear bil-ghayb is, on every reading above, a fear that no one else can inspect. So it can never become a measure of who else fears Allah. The verse holds up a mirror to the person reading it, and to no one else.",
+            "bn": "আরেকটি সতর্কতা, সোজাসুজি বলা দরকার। আয়াতটি দুটি দলকে পাশাপাশি রেখেছে, আর বর্ণনা দিয়েছে কেবল ততটুকুই, যতটুকু পাঠে আছে। ৬৭:১০ ও ৬৭:১১ আয়াতের জ্বলন্ত আগুনের বাসিন্দারা আজকের কোনো জীবিত মানুষের তালিকা নয়। কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে আয়াতটি কিছুরই অনুমতি দেয় না। উপরের প্রতিটি পাঠেই বিল-গায়ব ভয় এমন ভয়, যা অন্য কেউ যাচাই করতে পারে না। তাই অন্য কে আল্লাহকে ভয় করে, তা মাপার মাপকাঠি এটি কখনো হতে পারে না। আয়াতটি আয়না ধরে আছে শুধু পাঠকের সামনে, আর কারও সামনে নয়।"
+          },
+          {
+            "en": "Held up that way, the verse asks about ordinary hours. The closed door, the screen no one else sees, the sum no one will audit, the kindness no one will hear of. The two men of the hadith were each in such an hour: one refused where no one would have known, and one gave where no one would know. On Ibn Kathir's reading the test is what a person does when the only one who sees him is Allah; on as-Sa'di's, that same fear runs through every state.",
+            "bn": "এভাবে ধরলে আয়াতটি প্রশ্ন তোলে খুব সাধারণ মুহূর্তগুলো নিয়ে। বন্ধ দরজা, যে পর্দায় আর কারও চোখ পড়ে না, যে হিসাব কেউ মিলিয়ে দেখবে না, যে উপকারের কথা কেউ শুনবে না। হাদীসের দুই ব্যক্তি ঠিক এমন মুহূর্তেই ছিলেন। একজন ফিরিয়ে দিয়েছিলেন এমন সময়ে, যখন কেউ জানতেই পারত না। আরেকজন দান করেছিলেন এমনভাবে, যে কেউ জানবে না। ইবন কাসীরের পাঠে পরীক্ষা হলো, আল্লাহ ছাড়া যখন কেউ দেখে না তখন মানুষ কী করে। সা'দীর পাঠে সেই একই ভয় চলে প্রতিটি অবস্থায়।"
+          },
+          {
+            "en": "And the verse does not leave its reader in dread. It names the fear in one clause and spends the rest on what the fear receives: forgiveness for sins its people still carry, and a reward that al-Qurtubi and the Muyassar call Paradise and as-Sa'di crowns with the good pleasure of ar-Rahman. So let hope and fear together shape the hours no one else will ever see.",
+            "bn": "আর আয়াতটি পাঠককে আতঙ্কে ফেলে রেখে যায় না। ভয়ের কথা সে বলে একটি বাক্যাংশে, বাকিটা খরচ করে সে ভয়ের প্রাপ্তির কথায়। প্রথমে মাগফিরাত, সেই গুনাহগুলোর জন্য যা এ মানুষদেরও আছে। তারপর এমন পুরস্কার, যাকে কুরতুবী আর মুয়াসসার জান্নাত বলেছেন, আর সা'দী যার মুকুট বলেছেন রহমানের সন্তুষ্টিকে। তাই আশা আর ভয় মিলেই গড়ে উঠুক সেই মুহূর্তগুলো, যা আর কেউ কোনো দিন দেখবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "67:14": {
     "sections": [
       {
