@@ -863,6 +863,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "81:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words That Finish an Oath",
+          "bn": "দুই শব্দে শপথ পূর্ণ"
+        },
+        "p": [
+          {
+            "en": "Al-jawari al-kunnas: those that run, those that slip into hiding. The verse is two words in Arabic, both plural descriptions, and neither names the thing it describes. It completes 81:15, fa-la uqsimu bi-l-khunnas, so I swear by those that draw back. Three descriptions now stand in a row. The oath then turns to the night in 81:17 and the dawn in 81:18, and its answer comes in 81:19, which has its own article. What this verse leaves its readers is one question: who, or what, are these runners?",
+            "bn": "আল-জাওয়ারিল কুন্নাস: যারা চলে, যারা লুকিয়ে পড়ে। আরবিতে আয়াতটি মাত্র দুটি শব্দ। দুটিই বহুবচনের বিশেষণ, কিন্তু কার বিশেষণ, তার নাম কোথাও নেই। আয়াতটি ৮১:১৫-এর কথাটাকে পূর্ণ করে: ফালা উকসিমু বিল-খুন্নাস, আমি শপথ করছি তাদের, যারা পিছিয়ে যায়। এভাবে তিনটি গুণ পাশাপাশি দাঁড়াল। এরপর শপথ চলে যায় ৮১:১৭-এর রাতের দিকে আর ৮১:১৮-এর ভোরের দিকে। শপথের জবাব আসে ৮১:১৯-এ, যার আলাদা প্রবন্ধ আছে। এ আয়াত পাঠকের সামনে রেখে যায় একটিই প্রশ্ন: এই চলমানেরা কারা, বা কী?"
+          },
+          {
+            "en": "Ibn Kathir opens his comment on this verse with the report in Sahih Muslim that 'Amr ibn Hurayth heard the Prophet ﷺ recite these oaths in the dawn prayer. Muslim's wording at 456, which names 81:17, is quoted in the article on 81:19 and is not repeated here. It shows that the oath was heard at dawn; it says nothing about what the khunnas are. None of the commentaries consulted for this verse carries a word from the Prophet ﷺ explaining them, so every answer below comes from the Companions and the generation after them.",
+            "bn": "এ আয়াতের আলোচনা ইবন কাসীর শুরু করেন সহীহ মুসলিমের একটি বর্ণনা দিয়ে। আমর ইবন হুরাইস (রাঃ) ফজরের নামাজে নবী ﷺ-কে এই শপথগুলো তিলাওয়াত করতে শুনেছিলেন। মুসলিমের ৪৫৬ নম্বরে বর্ণনাটির যে ভাষ্য আছে, তাতে ৮১:১৭-এর উল্লেখ। সেটি ৮১:১৯-এর প্রবন্ধে উদ্ধৃত হয়েছে, এখানে আর পুনরাবৃত্তি করা হলো না। এ বর্ণনা জানায়, শপথটি ভোরবেলা শোনা গিয়েছিল। খুন্নাস কারা, সে বিষয়ে এতে কিছু নেই। এ আয়াতের জন্য দেখা কোনো তাফসীরে খুন্নাসের ব্যাখ্যায় নবী ﷺ-এর কোনো কথা আসেনি। তাই নিচের সব উত্তর এসেছে সাহাবিদের আর তাঁদের পরের প্রজন্মের কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drawing Back, Running, Retiring",
+          "bn": "পিছু হটা, ছুটে চলা, আশ্রয়ে ঢোকা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets out the words. Khanasa, yakhnusu, khunusan means to lag behind, and akhnasahu means someone left him behind and went on. Khanas is also a nose set back from the face with a slight rise at the tip: a man so shaped is akhnas, a woman khansa', and all cattle, he says, are khuns. Al-Baghawi gives the root sense of khunus as going back. Al-jawari is the plural of jariya, from jara, yajri, to run. Kunnas and khunnas are plurals of kanis and khanis, masculine or feminine.",
+            "bn": "শব্দগুলোর অর্থ কুরতুবী গুছিয়ে দেন। খানাসা, ইয়াখনুসু, খুনুসান মানে পিছিয়ে পড়া। আখনাসাহু মানে কেউ তাকে পেছনে ফেলে এগিয়ে গেল। খানাস নাকের একটা গড়নও বোঝায়: নাক মুখের সমতল থেকে একটু পেছনে বসা, ডগাটা সামান্য উঁচু। এমন পুরুষকে বলে আখনাস, নারীকে খানসা। তাঁর কথায় গরু মাত্রই খুনস। বাগাভীর মতে খুনুসের মূল অর্থ পেছনের দিকে ফিরে যাওয়া। আল-জাওয়ারি হলো জারিয়ার বহুবচন, এসেছে জারা, ইয়াজরি থেকে, যার অর্থ চলা বা ছোটা। কুন্নাস আর খুন্নাস যথাক্রমে কানিস ও খানিসের বহুবচন, পুরুষবাচক ও স্ত্রীবাচক দুটোরই।"
+          },
+          {
+            "en": "Kunus, at-Tabari explains, is retiring into the makanis, which for the Arabs are the places where wild cows and gazelles take shelter; the singular is maknis or kinas. Al-Qurtubi says al-kunnas are those that disappear, taken from the kinas, the den in which a wild animal hides. Ibn Kathir reports from some of the scholars that the stars are called khunnas as they rise, jawari while they run in their sphere, and kunnas as they set, from the Arab saying that a gazelle went to its kinas when it vanished into it.",
+            "bn": "তাবারী বলেন, কুনুস মানে নিজের মাকানিসে গিয়ে আশ্রয় নেওয়া। আরবদের ভাষায় মাকানিস সেই জায়গা, যেখানে বুনো গরু আর হরিণ গিয়ে আশ্রয় নেয়। এর একবচন মাকনিস বা কিনাস। কুরতুবীর কথায় আল-কুন্নাস তারা, যারা অদৃশ্য হয়ে যায়। শব্দটি কিনাস থেকে নেওয়া, যা বন্য প্রাণীর সেই গর্ত বা আস্তানা, যেখানে সে লুকিয়ে থাকে। ইবন কাসীর কয়েকজন আলেমের কথা আনেন: উদয়ের সময় তারাদের বলা হয় খুন্নাস, কক্ষপথে চলার সময় জাওয়ারি, আর অস্ত যাওয়ার সময় কুন্নাস। এটি আরবদের সেই কথা থেকে, হরিণ যখন নিজের কিনাসে ঢুকে চোখের আড়াল হয়।"
+          },
+          {
+            "en": "At-Tabari supports the word with lines from al-A'sha, Tarafa and Aws ibn Hajar. Of these, he uses Aws's line about the dust-coloured gazelles in their kinas to show that the shelter can belong to gazelles as well as to wild cows. Then comes the remark that joins the two worlds: it is not objectionable, he says, that the word should be borrowed for the places in the sky where the stars are. Whichever reading a commentator prefers, then, the picture inside the word comes from the desert, from an animal ducking into cover.",
+            "bn": "শব্দটির পক্ষে তাবারী আ'শা, তারাফা আর আওস ইবন হাজারের কবিতা থেকে পঙ্‌ক্তি আনেন। এর মধ্যে আওসের পঙ্‌ক্তিতে আছে ধূসর রঙের হরিণের কথা, যারা নিজেদের কিনাসে রয়েছে। এ দিয়ে তিনি দেখান, এমন আস্তানা শুধু বুনো গরুর নয়, হরিণেরও হয়। তারপর তিনি এমন একটি কথা বলেন, যা দুই জগৎকে জুড়ে দেয়। তাঁর মতে আকাশে তারাদের যে অবস্থান, সেখানে এ শব্দ ধার করে ব্যবহার করায় আপত্তির কিছু নেই। তাই কোনো তাফসীরকার যে মতই নিন, শব্দের ভেতরের ছবিটা মরুভূমির। কোনো প্রাণী মাথা নিচু করে আড়ালে ঢুকে পড়ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stars That Hide by Day",
+          "bn": "দিনের আলোয় লুকানো তারা"
+        },
+        "p": [
+          {
+            "en": "The first group at-Tabari records reads them as stars. At-Tabari narrates from Khalid ibn 'Ar'ara that a man stood up before 'Ali and asked what al-jawari al-kunnas were, and he said: the heavenly bodies. In another chain Khalid heard 'Ali, when asked about the verse, answer: they are the stars that draw back by day and retire by night. Ibn Kathir calls this chain good and sound up to Khalid, and adds that Abu Hatim ar-Razi listed Khalid as narrating from 'Ali without recording any criticism or praise of him.",
+            "bn": "তাবারী প্রথমে যাঁদের মত আনেন, তাঁদের কাছে এরা তারা। তাবারী খালিদ ইবন আর'আরা থেকে বর্ণনা করেন, এক ব্যক্তি আলী (রাঃ)-এর সামনে দাঁড়িয়ে জিজ্ঞেস করল, আল-জাওয়ারিল কুন্নাস কী? তিনি বললেন: আকাশের জ্যোতিষ্ক। আরেক সূত্রে খালিদ শুনেছেন, আয়াতটি সম্পর্কে প্রশ্ন করা হলে আলী (রাঃ) বলেন: এরা সেই তারা, যা দিনে পিছিয়ে যায় আর রাতে আশ্রয়ে ঢোকে। ইবন কাসীর বলেন, খালিদ পর্যন্ত এ সনদ ভালো ও সহীহ। তিনি আরও জানান, আবু হাতিম রাযী খালিদকে আলী (রাঃ)-এর বর্ণনাকারী হিসেবে উল্লেখ করেছেন, কিন্তু তাঁর সম্পর্কে কোনো সমালোচনা বা প্রশংসা লেখেননি।"
+          },
+          {
+            "en": "Other routes carry the same answer. At-Tabari has it from a man of the tribe of Murad, who heard 'Ali ask, do you know what the khunnas are? They are the stars that run by night and draw back by day. Ibn Kathir adds a report through al-Harith from 'Ali, and writes that the same is narrated from Ibn Abbas, Mujahid, al-Hasan, Qatada, as-Suddi and others: they are the stars. Al-Baghawi quotes Qatada: they appear at night and draw back by day, hidden so that they are not seen.",
+            "bn": "অন্য সূত্রেও একই উত্তর এসেছে। তাবারী এটি এনেছেন মুরাদ গোত্রের এক ব্যক্তির সূত্রে, যিনি আলী (রাঃ)-কে বলতে শুনেছেন: তোমরা কি জানো খুন্নাস কী? এরা সেই তারা, যা রাতে চলে আর দিনে পিছিয়ে যায়। ইবন কাসীর আলী (রাঃ) থেকে হারিসের সূত্রে আরেকটি বর্ণনা যোগ করেন। তিনি লেখেন, ইবন আব্বাস (রাঃ), মুজাহিদ, হাসান, কাতাদা, সুদ্দী প্রমুখ থেকেও একই কথা এসেছে: এরা তারা। বাগাভী কাতাদার কথা উদ্ধৃত করেন: তারাগুলো রাতে দেখা দেয়, দিনে পিছিয়ে যায়, এমনভাবে লুকিয়ে থাকে যে চোখে পড়ে না।"
+          },
+          {
+            "en": "Some of the Followers add detail. Al-Hasan, in at-Tabari, says the stars draw back by day, and that al-jawari al-kunnas is their course once they have set. Bakr ibn 'Abdullah describes them as the brilliant stars that run facing the east. Ibn Zayd reads each word in turn: they are khunnas because they fall behind their rising point, a little later every year; kunnas because they retire by day and are not seen; and jawari because they run on afterwards. All three keep to the sky.",
+            "bn": "তাবেয়িদের কেউ কেউ আরও খুঁটিনাটি যোগ করেন। তাবারীর বর্ণনায় হাসান বলেন, তারাগুলো দিনে পিছিয়ে যায়, আর আল-জাওয়ারিল কুন্নাস হলো অস্ত যাওয়ার পর তাদের চলা। বাকর ইবন আবদুল্লাহর বর্ণনায় এরা সেই উজ্জ্বল তারা, যা পূর্ব দিকে মুখ করে চলে। ইবন যায়দ প্রতিটি শব্দ আলাদা করে পড়েন। খুন্নাস, কারণ এরা নিজেদের উদয়স্থল থেকে পিছিয়ে পড়ে, প্রতি বছর একটু একটু করে দেরিতে ওঠে। কুন্নাস, কারণ দিনে আড়ালে চলে যায়, দেখা যায় না। আর জাওয়ারি, কারণ এরপরও চলতে থাকে। এই তিনজনের ব্যাখ্যাই আকাশকে ঘিরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five That Seem to Turn",
+          "bn": "যে পাঁচ গ্রহ ফিরে যায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's heading for that first group is narrower than the reports beneath it. Some said, he writes, that they are the five bright stars, which draw back in their course and return, and retire, hiding in their houses as gazelles hide in their caves; he names them as Bahram, Saturn, Mercury, Venus and Jupiter. Al-Qurtubi gives the same five as what the people of tafsir mention, narrated from 'Ali, and quotes al-Farra' for them too. It is said, he adds, that they are called khunnas because they lag, being the wandering planets that go back, then go straight.",
+            "bn": "প্রথম দলের জন্য তাবারী যে শিরোনাম দেন, তা নিচের বর্ণনাগুলোর চেয়ে সরু। তিনি লেখেন, কেউ কেউ বলেছেন: এরা পাঁচটি উজ্জ্বল তারা। নিজেদের পথে এরা পিছিয়ে যায়, ফিরে আসে, তারপর নিজেদের ঘরে ঢুকে লুকিয়ে পড়ে, যেমন হরিণ গুহায় লুকায়। পাঁচটির নামও তিনি দেন: বাহরাম, যুহাল, উতারিদ, যুহারা ও মুশতারি, অর্থাৎ মঙ্গল, শনি, বুধ, শুক্র ও বৃহস্পতি। কুরতুবী একই পাঁচটির কথা বলেন তাফসীরবিদদের বক্তব্য হিসেবে, আলী (রাঃ) থেকে বর্ণিত বলে। ফাররাও একই পাঁচটির কথা বলেছেন বলে তিনি উল্লেখ করেন। তিনি আরও জানান, বলা হয়ে থাকে, পিছিয়ে পড়ার জন্যই এদের নাম খুন্নাস। এরা সেই দিশেহারা গ্রহ, যারা পেছনে যায়, তারপর আবার সোজা চলে।"
+          },
+          {
+            "en": "Why single out these five? Al-Qurtubi records two answers: because they face the sun, said by Bakr al-Muzani, and because they cross the Milky Way, said by Ibn Abbas. He also cites the lexicon al-Sihah, where the khunnas are all the stars, since they all draw back at setting or by day, and adds that some say only the moving stars, not the fixed ones. Al-Baghawi gives the five planets as the view of a group, alongside the stars read generally.",
+            "bn": "সব তারার মধ্যে বিশেষ করে এই পাঁচটি কেন? কুরতুবী দুটি উত্তর আনেন। বাকর আল-মুযানীর মতে, এরা সূর্যের মুখোমুখি থাকে। ইবন আব্বাস (রাঃ)-এর মতে, এরা ছায়াপথ পার হয়ে যায়। তিনি আস-সিহাহ অভিধানের কথাও উল্লেখ করেন। সেখানে খুন্নাস মানে সব তারা, কারণ সবই অস্ত যাওয়ার সময় বা দিনের বেলা পিছিয়ে যায়। সঙ্গে তিনি জানান, কারও মতে এরা শুধু চলমান গ্রহ, স্থির তারা নয়। বাগাভী পাঁচ গ্রহের মতটিকে একদল লোকের মত হিসেবে উল্লেখ করেন, পাশে রাখেন সাধারণভাবে তারা বলার মতটিও।"
+          },
+          {
+            "en": "As-Sa'di, writing on 81:15, counts seven moving bodies: the sun, the moon, Venus, Jupiter, Mars, Saturn and Mercury. Each has two motions, he says, one toward the west with the other stars and a contrary one toward the east. On this verse he adds that all the stars may be meant. Ma'arif al-Qur'an speaks of five stars the ancient Greeks called the five wandering ones, then says the Qur'an did not draw its readers into debates over their motion. This article reports these readings and makes no astronomical claim of its own.",
+            "bn": "সা'দী ৮১:১৫-এর আলোচনায় সাতটি চলমান জ্যোতিষ্কের কথা বলেন: সূর্য, চাঁদ, শুক্র, বৃহস্পতি, মঙ্গল, শনি ও বুধ। তাঁর কথায় এদের প্রত্যেকের দুটি গতি। একটি বাকি তারাদের সঙ্গে পশ্চিমের দিকে, অন্যটি তার উল্টো, পূর্বের দিকে। এ আয়াতে এসে তিনি যোগ করেন, সব তারাই উদ্দেশ্য হতে পারে। মাআরিফুল কুরআন পাঁচটি তারার কথা বলে, প্রাচীন গ্রিকরা যাদের বলত পাঁচ দিশেহারা তারা। তারপর বলে, এদের গতি নিয়ে বিতর্কে কুরআন পাঠককে জড়ায়নি। এ প্রবন্ধ শুধু এই মতগুলো তুলে ধরছে, নিজের পক্ষ থেকে জ্যোতির্বিজ্ঞানের কোনো দাবি করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Herds Ducking Into Cover",
+          "bn": "আস্তানায় ঢোকা বুনো পাল"
+        },
+        "p": [
+          {
+            "en": "The second reading turns from sky to desert. Al-Qurtubi relays from Abu Maysara 'Amr ibn Shurahbil that Ibn Mas'ud said to him: you are Arabs, so what are the khunnas? He answered: wild cows. Ibn Mas'ud said: I think so too. At-Tabari carries the exchange through several chains; in one, Ibn Mas'ud asks, O 'Amr, what are al-jawari al-kunnas, or how do you see them? Al-Qurtubi names Ibrahim an-Nakha'i and Jabir ibn 'Abdullah with Ibn Mas'ud, noting that Ibn Mas'ud and Jabir were both Companions.",
+            "bn": "দ্বিতীয় মতটি আকাশ থেকে নেমে আসে মরুভূমিতে। কুরতুবী আবু মাইসারা আমর ইবন শুরাহবিলের সূত্রে বর্ণনা করেন, ইবন মাসউদ (রাঃ) তাঁকে বললেন: তোমরা তো আরব, বলো দেখি খুন্নাস কী? তিনি উত্তর দিলেন: বুনো গরু। ইবন মাসউদ (রাঃ) বললেন: আমারও তা-ই মনে হয়। তাবারী কথোপকথনটি কয়েকটি সূত্রে এনেছেন। একটিতে ইবন মাসউদ (রাঃ) জিজ্ঞেস করেন: হে আমর, আল-জাওয়ারিল কুন্নাস কী, তোমার কী মনে হয়? কুরতুবী ইবন মাসউদ (রাঃ)-এর সঙ্গে ইবরাহীম নাখঈ ও জাবির ইবন আবদুল্লাহ (রাঃ)-এর নাম আনেন। তিনি মনে করিয়ে দেন, ইবন মাসউদ ও জাবির দুজনেই সাহাবি।"
+          },
+          {
+            "en": "Ibn Abbas is reported on both animals. Ibn Kathir has, through Sa'id ibn Jubayr, that they are wild cows retiring into the shade, and, through al-'Awfi, that they are gazelles. Al-Qurtubi has 'Ikrima's report from him dividing the words: the khunnas are the cows and the kunnas the gazelles, which draw back when they see a person, shrink, hang back and go into their shelters. Ibn Kathir names Sa'id ibn Jubayr, Mujahid and ad-Dahhak for gazelles, and Jabir ibn Zayd for gazelles and cows together.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে দুই প্রাণীর কথাই এসেছে। ইবন কাসীর সাঈদ ইবন জুবাইরের সূত্রে আনেন, এরা বুনো গরু, যারা ছায়ায় গিয়ে আশ্রয় নেয়। আর আওফীর সূত্রে আনেন, এরা হরিণ। কুরতুবীর কাছে ইকরিমার একটি বর্ণনা আছে, যাতে ইবন আব্বাস (রাঃ) শব্দ দুটি ভাগ করে দেন: খুন্নাস হলো গরু, কুন্নাস হলো হরিণ। মানুষ দেখলে এরা পিছিয়ে যায়, গুটিয়ে যায়, থমকে দাঁড়ায়, তারপর আস্তানায় ঢুকে পড়ে। ইবন কাসীর হরিণের মতে নাম নেন সাঈদ ইবন জুবাইর, মুজাহিদ ও দাহহাকের। আর জাবির ইবন যায়দের মতে হরিণ ও গরু দুটোই।"
+          },
+          {
+            "en": "At-Tabari's own wording for Jabir ibn Zayd is cows, when they enter their shelters, and Ibn Wahb, a narrator in that chain, glossed it as cows fleeing from wolves. One more view stands apart from both sky and desert. Al-Qurtubi records, with the words it has been said, that they are angels, and cites al-Mawardi as reporting it; no early authority is named for it. He also relays from al-Qushayri that khunnas may refer to the set-back noses of cows and gazelles, the khanas of the dictionaries.",
+            "bn": "তাবারীর বর্ণনায় জাবির ইবন যায়দের ভাষা একটু ভিন্ন: এরা গরু, যখন নিজেদের আস্তানায় ঢোকে। ওই সনদেরই একজন বর্ণনাকারী ইবন ওয়াহব এর ব্যাখ্যা দেন এভাবে: নেকড়ের তাড়া খেয়ে পালানো গরু। আরেকটি মত আকাশ ও মরুভূমি দুটো থেকেই আলাদা। কুরতুবী 'বলা হয়েছে' বলে উল্লেখ করেন, এরা ফেরেশতা, আর জানান মাওয়ার্দী মতটি উল্লেখ করেছেন। আগের যুগের কারও নাম এ মতের সঙ্গে আসেনি। কুশাইরী থেকে তিনি আরও আনেন, খুন্নাস কথাটি গরু ও হরিণের পেছনে বসা নাকের দিকেও ইঙ্গিত করতে পারে, অভিধানে যাকে বলে খানাস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mujahid at Ibrahim's Gathering",
+          "bn": "ইবরাহীমের মজলিসে মুজাহিদ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari preserves a scene between two Followers, through al-Mughira, in three versions. Mujahid is asked about the verse while sitting with Ibrahim an-Nakha'i and says: I do not know. Ibrahim rebukes him: why do you not know? Mujahid says that people narrate from 'Ali that they are the stars, while he used to hear that they were the cows. Ibrahim answers that they are the cows, and in two versions adds: they lie against 'Ali. Ibn Kathir quotes one of these versions in his own comment.",
+            "bn": "তাবারী দুই তাবেয়ির মধ্যকার একটি দৃশ্য সংরক্ষণ করেছেন, মুগীরার সূত্রে, তিনটি ভাষ্যে। ইবরাহীম নাখঈর কাছে বসা অবস্থায় মুজাহিদকে আয়াতটি সম্পর্কে জিজ্ঞেস করা হয়। তিনি বলেন: আমি জানি না। ইবরাহীম তাঁকে ধমক দেন: কেন জানো না? মুজাহিদ বলেন, লোকেরা আলী (রাঃ) থেকে বর্ণনা করে যে এরা তারা, আর তিনি শুনে এসেছেন এরা গরু। ইবরাহীম জবাব দেন, এরা গরুই। দুটি ভাষ্যে তিনি আরও বলেন: তারা আলী (রাঃ)-এর নামে মিথ্যা বলে। ইবন কাসীর নিজের আলোচনায় এর একটি ভাষ্য উদ্ধৃত করেছেন।"
+          },
+          {
+            "en": "Mujahid's name, in fact, stands on several sides. At-Tabari has him through al-A'mash saying they are the stars, and through Ibn Abi Najih saying, as the narrator thinks he said: we used to say gazelles, until Sa'id ibn Jubayr said he had asked Ibn Abbas, who only recited the verse back to him. Ibrahim's remark is reported here as at-Tabari gives it. This article does not weigh it against the chain Ibn Kathir graded good up to Khalid; it records that the doubt was voiced, and by whom.",
+            "bn": "আসলে মুজাহিদের নাম একাধিক পক্ষেই পাওয়া যায়। তাবারীর বর্ণনায় আ'মাশের সূত্রে তিনি বলেন, এরা তারা। আবার ইবন আবী নাজীহের সূত্রে বলেন, বর্ণনাকারীর যতদূর মনে পড়ে: আমরা বলতাম হরিণ। তারপর সাঈদ ইবন জুবাইর জানালেন, তিনি ইবন আব্বাস (রাঃ)-কে জিজ্ঞেস করেছিলেন, আর তিনি শুধু আয়াতটি আবার পড়ে শুনিয়েছিলেন। ইবরাহীমের মন্তব্যটি এখানে তাবারী যেভাবে এনেছেন, সেভাবেই রাখা হলো। খালিদ পর্যন্ত যে সনদকে ইবন কাসীর ভালো বলেছেন, তার বিপরীতে এ মন্তব্যকে এ প্রবন্ধ ওজন করছে না। শুধু জানিয়ে রাখছে, সংশয়টা উঠেছিল, আর কে তুলেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Runner, or the Stars",
+          "bn": "সব চলমান, নাকি তারা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes with his own judgement. Allah swore, he says, by things that draw back at times, run at times and retire at others into their shelters. Since nothing in the verse shows that the stars are meant rather than the cows, or the cows rather than the gazelles, the right course is to take it generally, for everything so described. Ibn Kathir sums this up: Ibn Jarir held back from choosing between the stars and the gazelles and wild cows, and said that all of them may be meant.",
+            "bn": "শেষে তাবারী নিজের রায় দেন। তাঁর কথায়, আল্লাহ শপথ করেছেন এমন জিনিসের, যা কখনো পিছিয়ে যায়, কখনো চলে, আবার কখনো নিজের আস্তানায় ঢোকে। আয়াতে এমন কোনো ইঙ্গিত নেই যে গরু নয়, তারাই উদ্দেশ্য, কিংবা হরিণ নয়, গরুই উদ্দেশ্য। তাই সঠিক পথ হলো একে ব্যাপক অর্থে নেওয়া, যার মধ্যেই এ গুণগুলো পাওয়া যায় তার সবার জন্য। ইবন কাসীর বিষয়টি এভাবে গুছিয়ে বলেন: তারা, নাকি হরিণ ও বুনো গরু, এ প্রশ্নে ইবন জারীর কোনো একটি বেছে নেননি। তিনি বলেছেন, সবগুলোই উদ্দেশ্য হতে পারে।"
+          },
+          {
+            "en": "Others lean toward the sky. Al-Qurtubi quotes al-Qushayri: taking it as the stars is more correct, because the night and the dawn are mentioned next, and stars suit them better. Al-Qurtubi's own word is that Allah may swear by whatever He wills of His creation, animal or inanimate, even when the wisdom in it is not known; he then lists the animal reports and adds that the stars being meant is not far-fetched. Al-Muyassar reads stars whose light is hidden by day. The commentators leave the question open, and so does this article.",
+            "bn": "অন্যরা আকাশের দিকে ঝোঁকেন। কুরতুবী কুশাইরীর কথা উদ্ধৃত করেন: তারা অর্থে নেওয়াই বেশি সঠিক, কারণ এরপরই রাত ও ভোরের কথা এসেছে, আর তাদের সঙ্গে তারার কথাই বেশি মানায়। কুরতুবীর নিজের কথা হলো, আল্লাহ তাঁর সৃষ্টির যেকোনো কিছুর শপথ করতে পারেন, প্রাণী হোক বা জড়, তার পেছনের হিকমত আমরা না জানলেও। তারপর তিনি প্রাণী-সংক্রান্ত বর্ণনাগুলো উল্লেখ করে যোগ করেন, তারা উদ্দেশ্য হওয়াও অসম্ভব কিছু নয়। মুয়াসসার পড়ে: সেই তারা, দিনের বেলা যাদের আলো লুকিয়ে থাকে। তাফসীরকারেরা প্রশ্নটি খোলা রেখেছেন, এ প্রবন্ধও খোলা রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still Moving When Unseen",
+          "bn": "চোখের আড়ালেও চলমান"
+        },
+        "p": [
+          {
+            "en": "Set the readings side by side and they share a shape. A star that draws back by day is still in its place; a planet that seems to turn is keeping its course; a gazelle in its shelter is alive and will come out again. Each reading swears by something that is present, then hidden, then present again, moving whether or not anyone is watching. The oath then passes to the night closing in and the dawn breathing, and only then to its point, in 81:19.",
+            "bn": "মতগুলো পাশাপাশি রাখলে একটা মিল চোখে পড়ে। দিনে যে তারা পিছিয়ে যায়, সে তখনো নিজের জায়গাতেই আছে। যে গ্রহ ফিরে যাচ্ছে বলে মনে হয়, সে নিজের পথ ধরেই চলছে। আস্তানায় ঢোকা হরিণ বেঁচে আছে, আবার বেরিয়ে আসবে। প্রতিটি মতেই শপথ এমন কিছুর, যা থাকে, তারপর লুকায়, তারপর আবার দেখা দেয়, আর কেউ দেখুক বা না দেখুক, চলতেই থাকে। এরপর শপথ যায় ঘনিয়ে আসা রাতের দিকে, নিঃশ্বাস ফেলা ভোরের দিকে। তারপরই আসে আসল কথা, ৮১:১৯-এ।"
+          },
+          {
+            "en": "Two habits of reading come out of these pages. One is the scholars' way with a word they could not settle: Ibn Mas'ud asking a student what he, as an Arab, made of it, and agreeing with him; at-Tabari declining to narrow what the verse leaves wide. The other is a habit of the eye. Much of what holds a life together is out of view at any given hour. The verse invites its reader to trust that what has withdrawn from sight has not stopped running in the order Allah gave it.",
+            "bn": "এ আলোচনা থেকে পড়ার দুটি অভ্যাস বেরিয়ে আসে। একটি হলো, যে শব্দের অর্থ নিশ্চিত করা যায় না, তার সঙ্গে আলেমদের আচরণ। ইবন মাসউদ (রাঃ) একজন ছাত্রকে জিজ্ঞেস করেন, আরব হিসেবে সে কী বোঝে, তারপর তার সঙ্গে একমত হন। তাবারী আয়াত যা প্রশস্ত রেখেছে, তা সরু করতে রাজি হন না। অন্য অভ্যাসটি দেখার। জীবনকে যা ধরে রাখে, তার অনেকটাই যেকোনো মুহূর্তে চোখের আড়ালে থাকে। আয়াতটি পাঠককে ডাকে এই ভরসায়: যা দৃষ্টির আড়ালে গেছে, তা আল্লাহর দেওয়া নিয়মে চলা থামায়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "81:19": {
     "sections": [
       {

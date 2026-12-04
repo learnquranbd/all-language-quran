@@ -40487,6 +40487,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an reminds everyone, but it profits whoever truly wants to go straight. Want it, ask Allah for it, and keep to the straight course once it is plain to you.",
     "lessonBn": "কুরআন সবাইকে মনে করিয়ে দেয়, কিন্তু উপকার পায় সে, যে সত্যিই সোজা পথে চলতে চায়। সেটা চান, আল্লাহর কাছে তাওফীক চান, আর পথ স্পষ্ট হয়ে গেলে তার উপর টিকে থাকুন।"
+  },
+  "81:16": {
+    "reflectionEn": "Two words, and the oath begun in the verse before is complete: by those that draw back, that run their course, that slip into hiding. The early readers heard in them the stars that vanish by day and return at night, a few planets that seem to turn back in the sky, and the wild cows and gazelles that dart into their shelters. Some held that all of these may be meant. Either way, Allah swears by things that keep their course unwatched. I lose sight of so much: a blessing hidden by routine, a duty set aside for later. Does what leaves my sight also leave my care? And when a truth is out of view, do I still trust it is moving as it was told?",
+    "reflectionBn": "দুটি শব্দেই আগের আয়াতে শুরু হওয়া শপথটি পূর্ণ হলো: শপথ তাদের, যারা পিছিয়ে যায়, নিজের পথে চলে, আর লুকিয়ে পড়ে। আগের যুগের আলেমরা এতে শুনেছেন নানা কিছু। কেউ দেখেছেন সেই তারা, যা দিনে হারিয়ে যায় আর রাতে ফিরে আসে। কেউ দেখেছেন কয়েকটি গ্রহ, আকাশে যারা মাঝে মাঝে উল্টো দিকে সরে যায় বলে মনে হয়। আবার কেউ দেখেছেন বুনো গরু আর হরিণ, যারা ছুটে গিয়ে আশ্রয়ে ঢুকে পড়ে। কারও মতে এর সবই উদ্দেশ্য হতে পারে। যেটাই হোক, আল্লাহ শপথ করছেন এমন জিনিসের, যা কেউ না দেখলেও নিজের পথে চলতে থাকে। আমার চোখের আড়ালে কত কিছু চলে যায়: অভ্যাসের নিচে চাপা পড়া কোনো নিয়ামত, পরে করব বলে সরিয়ে রাখা কোনো দায়িত্ব। চোখের আড়াল হলেই কি তা আমার মনেরও আড়াল হয়ে যায়? আর কোনো সত্য যখন চোখে পড়ে না, তখনো কি আমি ভরসা রাখি যে তা আল্লাহর হুকুম মতোই চলছে?",
+    "pointsEn": [
+      "Which blessing in my life have I stopped noticing simply because it is always there?",
+      "When I look up at the night sky, do I see only points of light, or signs that Allah chose to swear by?",
+      "When people of knowledge differ over a word, can I hold their readings with respect instead of forcing a winner?",
+      "What good habit of mine has slipped out of sight, and what would bring it back into its course?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন নিয়ামতটা সবসময় হাতের কাছে আছে বলেই আমি আর খেয়াল করি না?",
+      "রাতের আকাশের দিকে তাকালে আমি কি শুধু আলোর বিন্দু দেখি, নাকি সেই নিদর্শন দেখি, যার শপথ আল্লাহ নিজে করেছেন?",
+      "কোনো শব্দের অর্থ নিয়ে আলেমরা ভিন্নমত করলে আমি কি সম্মানের সঙ্গে সব মতকে জায়গা দিতে পারি, নাকি জোর করে একটাকে জিতিয়ে দিতে চাই?",
+      "আমার কোন ভালো অভ্যাসটা চোখের আড়ালে হারিয়ে গেছে, আর কী করলে তা আবার নিজের পথে ফিরে আসবে?"
+    ],
+    "lessonEn": "Let the stars that vanish by day and return by night remind you that what is hidden from your eyes still runs in the order Allah set for it.",
+    "lessonBn": "দিনে হারিয়ে যাওয়া আর রাতে ফিরে আসা তারাগুলো আপনাকে মনে করিয়ে দিক: আপনার চোখের আড়ালে যা আছে, তাও আল্লাহর বেঁধে দেওয়া নিয়মেই চলছে।"
   }
 };
 
