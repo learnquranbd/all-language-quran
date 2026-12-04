@@ -1290,5 +1290,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "81:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words That Name the Hearer",
+          "bn": "পাঁচ শব্দে শ্রোতার পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Li-man sha'a minkum an yastaqim: for whoever among you wills to go straight. In the Arabic the verse is five words. Li, for, is joined to man, whoever; sha'a, wills, is a verb in the past form; minkum means among you; and an with the verb yastaqima gives to go straight. The verse has no main verb of its own. It leans on the sentence before it, 81:27: it is nothing but a reminder to the worlds. Read together, the two verses say for whom the reminder does its work.",
+            "bn": "লিমান শা-আ মিনকুম আন ইয়াসতাকীম: তোমাদের মধ্যে যে সোজা পথে চলতে চায়, তার জন্য। আরবিতে আয়াতটি পাঁচ শব্দের। লি মানে জন্য, তার সঙ্গে জোড়া মান, অর্থাৎ যে। শা-আ মানে চায়, ক্রিয়াটি অতীতের রূপে এসেছে। মিনকুম মানে তোমাদের মধ্য থেকে। আর আন এবং ইয়াসতাকীমা মিলে অর্থ দাঁড়ায় সোজা পথে চলা। আয়াতটির নিজস্ব কোনো মূল ক্রিয়া নেই। এটি ভর দিয়ে আছে আগের বাক্যের উপর, ৮১:২৭: এটা তো বিশ্ববাসীর জন্য উপদেশ ছাড়া আর কিছু নয়। দুটি আয়াত একসঙ্গে পড়লে বোঝা যায়, উপদেশটা কার বেলায় কাজ করে।"
+          },
+          {
+            "en": "Much of what the commentators say on this verse has already been set out in the article on 81:26, which runs on through the verses after it: at-Tabari's point about this for, Mujahid's gloss, Ibn Kathir's words on guidance and the Qur'an, and the report brought for 81:29. They are not repeated here. This article stays with what is left: the verb yastaqim itself, the second verb that two commentators add to it, the will placed after the road is plain, and the verb's company elsewhere in the Qur'an.",
+            "bn": "এ আয়াত নিয়ে তাফসীরকারদের অনেক কথা ৮১:২৬ আয়াতের প্রবন্ধে আগেই এসে গেছে, কারণ সে প্রবন্ধ পরের আয়াতগুলো পর্যন্ত গড়িয়েছে। সেখানে আছে এই জন্য শব্দটি নিয়ে তাবারীর ব্যাখ্যা, মুজাহিদের অর্থ, হিদায়াত ও কুরআন নিয়ে ইবন কাসীরের কথা, আর ৮১:২৯ আয়াতের সঙ্গে আনা বর্ণনাটি। এখানে সেগুলো আর বলা হবে না। এই প্রবন্ধ থাকবে বাকি কথাগুলো নিয়ে। ইয়াসতাকীম ক্রিয়াটি নিজে, দুজন তাফসীরকার এর সঙ্গে যে দ্বিতীয় ক্রিয়া জুড়েছেন, পথ স্পষ্ট হওয়ার পরে ইচ্ছার জায়গা, আর কুরআনের অন্য আয়াতে এই ক্রিয়ার ব্যবহার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rooted in Standing Upright",
+          "bn": "মূলে সোজা হয়ে দাঁড়ানো"
+        },
+        "p": [
+          {
+            "en": "Yastaqim belongs to the root q-w-m, the root of qama, to stand. In 2:20 the same root gives qamu: when darkness comes over them, they stand still. The verse here uses the tenth verb form, istaqama, and its participle is al-mustaqim. That is the word in the prayer of 1:6: guide us to as-sirat al-mustaqim, the straight path. So the one who yastaqim, in the plain sense of the words, is the one who goes along that path, and whoever recites al-Fatihah has already asked for what this verse names.",
+            "bn": "ইয়াসতাকীম এসেছে ক-ও-ম ধাতু থেকে। এই ধাতু থেকেই কামা, অর্থাৎ দাঁড়ানো। ২:২০ আয়াতে একই ধাতু থেকে এসেছে কামূ: অন্ধকার নেমে এলে তারা থমকে দাঁড়ায়। আমাদের আয়াতে ক্রিয়াটি দশম রূপে, ইসতাকামা, আর তার কর্তৃবাচক রূপ আল-মুসতাকীম। সূরা ফাতিহার দুআয় ১:৬ আয়াতে এই শব্দটিই আছে: আমাদের সিরাতুল মুসতাকীম, সরল পথ দেখাও। কাজেই শব্দের সোজা অর্থে, যে ইয়াসতাকীম করে, সে ওই পথ ধরেই চলে। যে-ই ফাতিহা পড়েছে, সে আগেই চেয়ে নিয়েছে সেই জিনিস, যার নাম এই আয়াত নিচ্ছে।"
+          },
+          {
+            "en": "The verse does not say for whoever goes straight. It says for whoever wills to, and so it sets the hearer's own will between the reminder and the going straight. The reminder is the same for every listener; what differs is whether one wants what it points to. Al-Muyassar shows this narrowing inside a single sentence. It calls the Qur'an a maw'izah min Allah li-jami' an-nas, an admonition from Allah to all people, and goes straight on: for whoever among you wills to go straight. The offer is wide, and the verse names who takes it up.",
+            "bn": "আয়াতটি বলছে না, যে সোজা পথে চলে তার জন্য। বলছে, যে চলতে চায় তার জন্য। ফলে উপদেশ আর সোজা চলার মাঝখানে বসানো হয়েছে শ্রোতার নিজের ইচ্ছা। উপদেশ সব শ্রোতার জন্য একই। পার্থক্য হয় এখানে: উপদেশ যেদিকে দেখায়, সেটা কেউ চায় কি না। মুয়াসসার একই বাক্যের ভেতরে এই সীমা টেনে দেখায়। কুরআনকে সে বলে মাওইযাতুম মিনাল্লাহি লিজামীইন নাস, সব মানুষের জন্য আল্লাহর পক্ষ থেকে নসিহত। তারপর সঙ্গে সঙ্গে বলে: তোমাদের মধ্যে যে সোজা পথে চলতে চায়, তার জন্য। দাওয়াত সবার জন্য খোলা, আর আয়াত জানিয়ে দেয়, তা গ্রহণ করে কে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Following, Then Staying Put",
+          "bn": "অনুসরণ, তারপর টিকে থাকা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi gloss the clause in identical words: ay yattabi'u al-haqqa wa-yuqimu 'alayh, that is, he follows the truth and stays upon it. The first half matches the gloss of Mujahid that at-Tabari relays. The second half is their addition, and it is built from the same root as yastaqim: yuqimu, from q-w-m again, joined to 'alayh, upon it. Their gloss returns the verse's own root to it, now in the sense of remaining where one has arrived.",
+            "bn": "কুরতুবী আর বাগাভী এ অংশের ব্যাখ্যা দেন হুবহু একই ভাষায়: আই ইয়াত্তাবিউল হাক্কা ওয়া ইউকীমু আলাইহি, অর্থাৎ সে সত্যের অনুসরণ করে এবং তার উপর টিকে থাকে। প্রথম অর্ধেকটা মুজাহিদের সেই অর্থের সঙ্গে মেলে, যা তাবারী বর্ণনা করেছেন। দ্বিতীয় অর্ধেকটা তাঁদের সংযোজন। মজার ব্যাপার, এটিও ইয়াসতাকীমের ধাতু থেকেই তৈরি: ইউকীমু, আবার সেই ক-ও-ম, সঙ্গে আলাইহি, তার উপর। তাঁদের ব্যাখ্যা আয়াতের নিজের ধাতুকেই আয়াতে ফিরিয়ে দেয়। এবার তার অর্থ, যেখানে পৌঁছেছেন সেখানেই থেকে যাওয়া।"
+          },
+          {
+            "en": "In their reading, going straight is two acts and not one. Following the truth is a turning towards it; staying upon it is what comes after the turning, tomorrow and the day after. Neither of them sets this against Mujahid. They add to his one verb rather than correct it, and nothing in the texts consulted shows a disagreement among the commentators on this point. The will in the verse, read this way, is a will to set out and also to keep going.",
+            "bn": "তাঁদের পড়ায় সোজা পথে চলা একটি কাজ নয়, দুটি। সত্যের অনুসরণ মানে তার দিকে ফেরা। আর তার উপর টিকে থাকা হলো ফেরার পরের কাজ, আগামীকাল, তার পরদিন, এভাবে চলতে থাকা। তাঁদের কেউই একে মুজাহিদের বিপরীতে দাঁড় করাননি। মুজাহিদের একটিমাত্র ক্রিয়ার সঙ্গে তাঁরা আরেকটি যোগ করেছেন, সংশোধন করেননি। যে তাফসীরগুলো দেখা হয়েছে, তাতে এ বিষয়ে তাফসীরকারদের মধ্যে কোনো মতভেদ চোখে পড়ে না। এভাবে পড়লে আয়াতের ইচ্ছা শুধু পথে নামার ইচ্ছা নয়, চলতে থাকারও ইচ্ছা।"
+          },
+          {
+            "en": "Many readers know the experience this answers. A truth is seen clearly in a moment of being moved, at a lecture, in Ramadan, after a loss, and it is followed for a while. Then the moment passes, and the following passes with it. The gloss of al-Qurtubi and al-Baghawi does not count the first part as the whole. Going straight, as they put it, is measured by what remains once the feeling has gone.",
+            "bn": "অনেক পাঠকের চেনা একটা অভিজ্ঞতার জবাব এখানে আছে। কোনো আলোচনায়, রমযানে কিংবা প্রিয় কাউকে হারানোর পর মন নরম হয়, তখন একটা সত্য খুব পরিষ্কার দেখা যায়। কিছুদিন মানাও হয়। তারপর সেই মুহূর্ত চলে যায়, সঙ্গে চলে যায় মানাটাও। কুরতুবী ও বাগাভীর ব্যাখ্যা শুরুর অংশটুকুকে পুরো কাজ বলে ধরে না। তাঁদের কথায়, সোজা পথে চলার আসল মাপ হলো আবেগ চলে যাওয়ার পর কতটুকু টিকে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Upon the Way of Truth",
+          "bn": "সত্যের পথের উপর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives the meaning of the whole: it is nothing but a reminder for whoever among you wills to go straight 'ala sabil al-haqq, upon the way of the truth, fa-yattabi'ahu wa-yu'mina bih, and so follows it and believes in it. Three things stand in his sentence: a way that belongs to the truth, the following of it, and faith in it. He adds that the people of interpretation said the like, and gives Mujahid as his witness.",
+            "bn": "তাবারী পুরো কথার অর্থ বলেন এভাবে: এটা তো কেবল উপদেশ, তোমাদের মধ্যে তার জন্য, যে আলা সাবীলিল হাক্ক, সত্যের পথের উপর সোজা হয়ে চলতে চায়, ফা-ইয়াত্তাবিআহু ওয়া ইউমিনা বিহি, ফলে তার অনুসরণ করে ও তার উপর ঈমান আনে। তাঁর বাক্যে তিনটি জিনিস আছে। সত্যের নিজস্ব একটা পথ, সেই পথের অনুসরণ, আর তার প্রতি ঈমান। তিনি যোগ করেন, তাফসীরের আলেমরাও এমনটাই বলেছেন, আর সাক্ষী হিসেবে আনেন মুজাহিদকে।"
+          },
+          {
+            "en": "Al-Muyassar names two objects: whoever wills an yastaqima 'ala al-haqq wa-l-iman, to go straight upon the truth and upon faith. At-Tabari and al-Muyassar both reach for the same small word that al-Qurtubi and al-Baghawi use in yuqimu 'alayh: 'ala, upon. In each of these glosses going straight is going straight upon something, with ground under it: a way, a truth, a faith. The straightness is not a mood of the person. It is a line that already exists, and whoever wills it keeps to it.",
+            "bn": "মুয়াসসার দুটি জিনিসের নাম নেয়: যে চায় আন ইয়াসতাকীমা আলাল হাক্কি ওয়াল ঈমান, সত্য ও ঈমানের উপর সোজা হয়ে চলতে। তাবারী আর মুয়াসসার দুজনেই সেই ছোট্ট শব্দটির কাছে যান, যা কুরতুবী ও বাগাভী ইউকীমু আলাইহির মধ্যে ব্যবহার করেছেন: আলা, উপর। এই প্রতিটি ব্যাখ্যায় সোজা চলা মানে কোনো কিছুর উপর সোজা চলা, পায়ের নিচে মাটি আছে। সেই মাটি হলো পথ, সত্য, ঈমান। এখানে সোজা থাকা মানুষের কোনো মেজাজ নয়। এ এমন এক রেখা, যা আগে থেকেই টানা আছে, আর যে চায়, সে তা ধরে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Willing Once the Road Shows",
+          "bn": "রাস্তা দেখা গেলে তবেই ইচ্ছা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds no gloss on the verb. He adds a time: for whoever wills to go straight, ba'da ma tabayyana ar-rushd min al-ghayy, wa-l-huda min ad-dalal, after right guidance has become distinct from error, and guidance from misguidance. The first pair is in the wording of 2:256: the right course has become distinct from the wrong. As-Sa'di does not say why he borrows those words here, and this article will not speak for him beyond what he wrote.",
+            "bn": "সা'দী ক্রিয়াটির কোনো ব্যাখ্যা দেন না, যোগ করেন একটা সময়। তাঁর কথায়, যে সোজা পথে চলতে চায়, বা'দা মা তাবাইয়ানার রুশদু মিনাল গাই, ওয়াল হুদা মিনাদ দালাল, সঠিক পথ ভুল পথ থেকে আর হিদায়াত গোমরাহী থেকে আলাদা হয়ে যাওয়ার পর। প্রথম জোড়াটি ২:২৫৬ আয়াতের ভাষা: সঠিক পথ ভুল পথ থেকে সুস্পষ্ট হয়ে গেছে। সা'দী এখানে কেন সেই শব্দগুলো ধার নিলেন, তা বলেননি। তিনি যা লিখেছেন, এই প্রবন্ধ তার বাইরে তাঁর হয়ে কিছু বলবে না।"
+          },
+          {
+            "en": "For a reader, that order closes a familiar door. It is easy to say one is still waiting: for certainty, for the right teacher, for a sign, for a calmer season of life. As-Sa'di's clause puts the will after the clarity, not before it. So the question the verse leaves is not whether the road has been shown, but what has already been made plain and whether it has been acted on. Once the road stands distinct, waiting is itself a direction taken.",
+            "bn": "পাঠকের জন্য এই ক্রম একটা চেনা অজুহাতের দরজা বন্ধ করে দেয়। বলা সহজ, আমি তো এখনো অপেক্ষায় আছি। পুরো নিশ্চিত হওয়ার, ঠিক উস্তাদ পাওয়ার, কোনো ইশারার, কিংবা জীবনের একটু শান্ত সময়ের। সা'দীর কথায় ইচ্ছা আসে স্পষ্টতার পরে, আগে নয়। তাই আয়াত যে প্রশ্ন রেখে যায় তা এই নয় যে পথ দেখানো হয়েছে কি না। প্রশ্ন হলো, কোন কথাটা আমার কাছে আগেই পরিষ্কার, আর আমি তা মেনেছি কি না। পথ আলাদা হয়ে স্পষ্ট হয়ে গেলে, বসে থাকাটাও একটা দিক বেছে নেওয়া।"
+          },
+          {
+            "en": "The verse after this one, 81:29, says that this will does not run apart from the will of Allah, Lord of the worlds. Al-Muyassar already joins the two in a single sentence: you do not will going straight, nor are you able to, except by the will of Allah. How the two wills stand together belongs to 81:29, and so does the report of its revelation that al-Qurtubi gives from Abu Hurayrah (RA) and Sulayman ibn Musa, which the article on 81:26 sets out.",
+            "bn": "এর পরের আয়াত ৮১:২৯ বলে, এই ইচ্ছা বিশ্বজগতের রব আল্লাহর ইচ্ছা থেকে আলাদা হয়ে চলে না। মুয়াসসার একটি বাক্যেই দুটিকে জুড়ে দেয়: আল্লাহর ইচ্ছা ছাড়া তোমরা সোজা পথে চলতে চাও না, পারোও না। দুই ইচ্ছা কীভাবে একসঙ্গে থাকে, সে আলোচনা ৮১:২৯ আয়াতের। কুরতুবী আবু হুরায়রা (রাঃ) ও সুলাইমান ইবন মূসা থেকে ওই আয়াত নাযিল হওয়ার যে বর্ণনা আনেন, সেটিও সেখানকার বিষয়। ৮১:২৬ আয়াতের প্রবন্ধে তা বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then They Held Straight",
+          "bn": "তারপর তারা অটল রইল"
+        },
+        "p": [
+          {
+            "en": "The Qur'an uses this verb elsewhere, and its own wording there sheds light on it. 41:30 and 46:13 open alike: those who said, our Lord is Allah, thumma istaqamu, then went straight. The word thumma, then, sets the going straight after the saying, as a second thing. 41:30 goes on to angels descending on them: do not fear and do not grieve, and receive good news of the Garden you were promised. 46:13 says: no fear will be on them, nor will they grieve.",
+            "bn": "কুরআন এই ক্রিয়াটি অন্য জায়গাতেও ব্যবহার করেছে, আর সেখানকার ভাষাই এর উপর আলো ফেলে। ৪১:৩০ ও ৪৬:১৩ শুরু হয় একইভাবে: যারা বলেছে, আমাদের রব আল্লাহ, সুম্মাস তাকামূ, তারপর অটল রয়েছে। সুম্মা মানে তারপর। শব্দটি সোজা থাকাকে বসিয়েছে মুখের কথার পরে, আলাদা দ্বিতীয় একটি কাজ হিসেবে। ৪১:৩০ আয়াতে এরপর তাদের উপর ফেরেশতা নামার কথা: ভয় পেয়ো না, দুঃখ কোরো না, আর যে জান্নাতের ওয়াদা তোমাদের দেওয়া হয়েছিল তার সুসংবাদ নাও। ৪৬:১৩ বলে: তাদের কোনো ভয় নেই, তারা দুঃখও পাবে না।"
+          },
+          {
+            "en": "In other verses the verb is a command, and it comes with a fence beside it. 11:112: so go straight as you have been commanded, you and those who have turned back with you, and do not transgress. 42:15: go straight as you have been commanded, and do not follow their desires. In 10:89 Musa and Harun (AS) are told: your supplication has been answered, so go straight, and do not follow the way of those who do not know. Each time, going straight stands beside a way not to leave by.",
+            "bn": "অন্য কিছু আয়াতে ক্রিয়াটি এসেছে আদেশ হয়ে, আর পাশে থাকে একটা বেড়া। ১১:১১২: কাজেই যেভাবে তোমাকে আদেশ করা হয়েছে, সেভাবে অটল থাকো, তুমি আর তোমার সঙ্গে যারা তওবা করে ফিরেছে তারাও, আর সীমা ছাড়িয়ো না। ৪২:১৫: যেভাবে আদেশ করা হয়েছে সেভাবে অটল থাকো, আর তাদের খেয়ালখুশির পেছনে চলো না। ১০:৮৯ আয়াতে মূসা ও হারূন (আঃ)-কে বলা হয়: তোমাদের দুআ কবুল হয়েছে, কাজেই অটল থাকো, আর যারা জানে না তাদের পথে চলো না। প্রতিবারই সোজা থাকার পাশে দেখিয়ে দেওয়া হয়েছে এমন এক পথ, যেদিকে বেরিয়ে যাওয়া চলবে না।"
+          },
+          {
+            "en": "72:16 has the verb take the same small word the commentators used: and if they had gone straight 'ala at-tariqah, upon the way, We would have given them abundant water to drink. In the Qur'an's own sentence the verb takes 'ala with a way after it, much as at-Tabari's gloss has upon the way of the truth. These verses are read here only for what their words say. None of the commentators consulted on 81:28 links them to it.",
+            "bn": "৭২:১৬ আয়াতে ক্রিয়াটির সঙ্গে এসেছে সেই ছোট্ট শব্দটিই, যা তাফসীরকারেরা ব্যবহার করেছেন: তারা যদি আলাত তারীকা, পথের উপর অটল থাকত, তবে আমি তাদের প্রচুর পানি পান করাতাম। কুরআনের নিজের বাক্যেই ক্রিয়াটির পরে আলা, আর তার পরে পথ। তাবারীর ব্যাখ্যায় যেমন আছে সত্যের পথের উপর, অনেকটা তেমনই। এই আয়াতগুলো এখানে পড়া হয়েছে শুধু তাদের শব্দে যা আছে, সেটুকুর জন্য। ৮১:২৮ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এগুলোকে এ আয়াতের সঙ্গে জোড়েনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reminder, Then Whoever Wills",
+          "bn": "উপদেশ, তারপর যার ইচ্ছা"
+        },
+        "p": [
+          {
+            "en": "Pairing a reminder with whoever wills is a pattern of the surahs near the end of the mushaf. In 74:54 and 74:55: no, it is a reminder; then whoever wills will remember it. 80:11 and 80:12 say the same of the verses there. 73:19 and 76:29 share a wording: this is a reminder, so whoever wills may take to his Lord a way. 78:39: so whoever wills may take to his Lord a place of return. And 76:30 carries the very words of 81:29: and you do not will except that Allah wills.",
+            "bn": "উপদেশের সঙ্গে যার ইচ্ছা কথাটি জুড়ে দেওয়া মুসহাফের শেষ দিকের সূরাগুলোর একটা চেনা ধরন। ৭৪:৫৪ ও ৭৪:৫৫ আয়াতে: কখনো না, এ তো উপদেশ। কাজেই যার ইচ্ছা, সে তা স্মরণ করবে। ৮০:১১ ও ৮০:১২ সেখানকার আয়াতগুলো সম্পর্কে একই কথা বলে। ৭৩:১৯ ও ৭৬:২৯ আয়াতের ভাষা একই: এ এক উপদেশ, কাজেই যার ইচ্ছা সে তার রবের দিকে পথ ধরুক। ৭৮:৩৯: কাজেই যার ইচ্ছা সে তার রবের কাছে ফেরার ঠিকানা বানিয়ে নিক। আর ৭৬:৩০ আয়াতে হুবহু ৮১:২৯ আয়াতের কথা: আল্লাহ না চাইলে তোমরা চাইতে পারো না।"
+          },
+          {
+            "en": "In each place the reminder comes first, as a fact about the Qur'an, and the will comes second, as something asked of the hearer. What changes is what the will reaches for: to remember it, to take a way to one's Lord, to take a place of return. In 81:28 it reaches for going straight. A remembering may happen in a moment and a road may be taken in a step. The verb here, as the glosses on this verse read it, names something that is held.",
+            "bn": "প্রতিটি জায়গায় উপদেশ আসে আগে, কুরআন সম্পর্কে একটা সত্য কথা হিসেবে। ইচ্ছা আসে পরে, শ্রোতার কাছে চাওয়া একটা জিনিস হিসেবে। বদলায় শুধু ইচ্ছার লক্ষ্য: কখনো স্মরণ করা, কখনো রবের দিকে পথ ধরা, কখনো ফেরার ঠিকানা বানানো। ৮১:২৮ আয়াতে লক্ষ্য হলো সোজা পথে চলা। স্মরণ এক মুহূর্তেই হতে পারে, পথে নামাও এক কদমে হয়। কিন্তু এ আয়াতের ক্রিয়াটি, তাফসীরকারদের ব্যাখ্যা অনুযায়ী, এমন কিছুর নাম, যা ধরে রাখতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Steadiness in Two Sound Reports",
+          "bn": "দুই সহীহ বর্ণনায় অবিচলতা"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs consulted here attaches a sound hadith of the Prophet ﷺ to this verse. Two narrations in the Sahih collections speak to its subject in general, and they are given as that, not as an explanation of 81:28. Muslim (38) records from Sufyan ibn 'Abd Allah ath-Thaqafi (RA): I said, Messenger of Allah, tell me a word about Islam that I will not ask anyone about after you (in Abu Usama's narration: other than you). He said: Say, I believe in Allah, then go straight. The command, fa-staqim, is from the verb of this verse.",
+            "bn": "এখানে দেখা কোনো তাফসীরই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো সহীহ হাদীস জোড়েনি। সহীহ সংকলনের দুটি বর্ণনা সাধারণভাবে এর বিষয় নিয়ে কথা বলে। সেগুলো সেভাবেই আনা হলো, ৮১:২৮ আয়াতের ব্যাখ্যা হিসেবে নয়। মুসলিম (৩৮) সুফইয়ান ইবন আবদুল্লাহ আস-সাকাফী (রাঃ) থেকে বর্ণনা করেন: আমি বললাম, হে আল্লাহর রাসূল, ইসলাম সম্পর্কে আমাকে এমন একটি কথা বলে দিন, যা নিয়ে আপনার পরে আর কাউকে জিজ্ঞেস করতে হবে না (আবু উসামার বর্ণনায়: আপনি ছাড়া আর কাউকে)। তিনি বললেন: বলো, আমি আল্লাহর উপর ঈমান আনলাম, তারপর অটল থাকো। ফাসতাকিম আদেশটি এ আয়াতের ক্রিয়া থেকেই এসেছে।"
+          },
+          {
+            "en": "Al-Bukhari (6464) records from 'A'ishah (RA) that the Messenger of Allah ﷺ said: Saddidu wa-qaribu, keep to what is right and come as near to it as you can, and know that no one's deed will admit him to Paradise, and that the most beloved of deeds to Allah is the most constant, even if it is little. It too is general and not attached to this verse. Its last clause sits beside the gloss of al-Qurtubi and al-Baghawi: the deed most beloved to Allah, in this report, is whatever is kept up.",
+            "bn": "বুখারী (৬৪৬৪) আয়েশা (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: সাদ্দিদূ ওয়া কারিবূ, সঠিকটা ধরে থাকো আর যতটা পারো তার কাছাকাছি থাকো। জেনে রাখো, কারও আমল তাকে জান্নাতে নিয়ে যাবে না। আর আল্লাহর কাছে সবচেয়ে প্রিয় আমল হলো সেটি, যা সবচেয়ে নিয়মিত, পরিমাণে অল্প হলেও। এটিও সাধারণ বর্ণনা, এ আয়াতের সঙ্গে জোড়া নয়। তবে এর শেষ অংশটি কুরতুবী ও বাগাভীর ব্যাখ্যার পাশে সুন্দর মানায়। এই বর্ণনায় আল্লাহর সবচেয়ে প্রিয় আমল সেটিই, যা ধরে রাখা হয়।"
+          },
+          {
+            "en": "The verse leaves the reader with a question about wanting. The reminder is already in hand, and the road, in as-Sa'di's words, has been made distinct from its opposite. What remains is whether one wills to go straight and, in the sense two commentators gave the word, whether one will stay. That answer is not given once and filed away. It is given again each day, in the small deeds that keep a person upon the way after the first resolve has cooled.",
+            "bn": "আয়াতটি পাঠকের সামনে চাওয়া নিয়ে একটা প্রশ্ন রেখে যায়। উপদেশ হাতেই আছে। আর পথ, সা'দীর ভাষায়, তার উল্টো পথ থেকে আলাদা করে স্পষ্ট করে দেওয়া হয়েছে। বাকি থাকে শুধু এটুকু: আমি সোজা পথে চলতে চাই কি না, আর দুজন তাফসীরকার শব্দটিকে যে অর্থ দিয়েছেন, সে অর্থে টিকে থাকব কি না। এ প্রশ্নের জবাব একবার দিয়ে তুলে রাখার নয়। প্রথম সংকল্পের উত্তাপ কমে যাওয়ার পরও যে ছোট ছোট আমল মানুষকে পথের উপর ধরে রাখে, সেগুলোর ভেতর দিয়ে জবাবটা প্রতিদিন নতুন করে দিতে হয়।"
+          }
+        ]
+      }
+    ]
   }
 });

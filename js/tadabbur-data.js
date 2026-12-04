@@ -40467,6 +40467,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you are harsh with anyone weaker than you, ask the verse's question: for what sin? If there is no honest answer, stop, and put right what you have already done.",
     "lessonBn": "নিজের চেয়ে দুর্বল কারও সঙ্গে কঠোর হওয়ার আগে আয়াতের প্রশ্নটা করুন: কোন অপরাধে? সৎ কোনো উত্তর না থাকলে থামুন, আর যা করে ফেলেছেন তা শুধরে নিন।"
+  },
+  "81:28": {
+    "reflectionEn": "The surah has just called the Qur'an a reminder to the worlds. Now it names who gains from it: whoever among you wills to go straight. The reminder is offered to everyone, yet it works on whoever wants it. The verb is not about setting out once. It is the verb of standing upright and staying so, and the explanations of it pair following the truth with remaining on it. Many people take a first step towards Allah and then drift. The verse asks for something steadier: a direction kept. It also speaks of the will after the road has been made plain, so no one can say the way was hidden. What do I want from this book: a passing mood, or a straight course I keep?",
+    "reflectionBn": "সূরাটি এইমাত্র কুরআনকে বিশ্ববাসীর জন্য উপদেশ বলেছে। এবার জানিয়ে দিচ্ছে, এ থেকে লাভবান হবে কে: তোমাদের মধ্যে যে সোজা পথে চলতে চায়। উপদেশ সবার সামনেই রাখা আছে, কিন্তু কাজ করে তার ভেতরে, যে নিজে তা চায়। ক্রিয়াটি একবার পথে নামার কথা বলে না। এর মূলে আছে সোজা হয়ে দাঁড়ানো আর সেভাবেই থেকে যাওয়া। ব্যাখ্যাকারেরাও সত্যের অনুসরণের সঙ্গে জুড়ে দিয়েছেন তার উপর টিকে থাকা। অনেকে আল্লাহর দিকে প্রথম কদমটা ফেলে, তারপর ধীরে ধীরে সরে যায়। আয়াতটি চায় এর চেয়ে মজবুত কিছু: এমন এক দিক, যা ধরে রাখা হয়। আর ইচ্ছার কথা এসেছে পথ স্পষ্ট হয়ে যাওয়ার পরে, তাই কেউ বলতে পারবে না যে রাস্তা লুকানো ছিল। এই কিতাবের কাছে আমি আসলে কী চাই? ক্ষণিকের একটু ভালো লাগা, নাকি এমন এক সোজা পথ, যার উপর আমি টিকে থাকব?",
+    "pointsEn": [
+      "When I open the Qur'an, do I come wanting to be set straight, or only wanting to feel better for a while?",
+      "Where in my life did I once go straight and then let the line bend, and what would returning to it look like today?",
+      "Which small good deed could I keep up every day, so that going straight becomes a place I stay rather than a step I take once?",
+      "Is there a truth already plain to me that I am still waiting to feel ready to follow?",
+      "Do I ask Allah for steadiness on the straight path as often as I ask Him for other things?"
+    ],
+    "pointsBn": [
+      "কুরআন খোলার সময় আমি কি সোজা হতে চেয়ে আসি, নাকি শুধু কিছুক্ষণের জন্য মনটা হালকা করতে?",
+      "জীবনের কোন জায়গায় আমি একসময় সোজা পথে চলেছিলাম, তারপর পথটা বাঁকতে দিয়েছি? আজ সেখানে ফিরে যাওয়া দেখতে কেমন হবে?",
+      "কোন ছোট্ট নেক আমলটা আমি প্রতিদিন ধরে রাখতে পারি, যাতে সোজা পথে চলা একবারের পদক্ষেপ না হয়ে আমার থাকার জায়গা হয়ে ওঠে?",
+      "এমন কোনো সত্য কি আছে, যা আমার কাছে অনেক আগেই স্পষ্ট, অথচ মানার জন্য আমি এখনো মন তৈরি হওয়ার অপেক্ষায় বসে আছি?",
+      "অন্য সব জিনিস যত বার চাই, সরল পথে অটল থাকার তাওফীক কি আল্লাহর কাছে ততবার চাই?"
+    ],
+    "lessonEn": "The Qur'an reminds everyone, but it profits whoever truly wants to go straight. Want it, ask Allah for it, and keep to the straight course once it is plain to you.",
+    "lessonBn": "কুরআন সবাইকে মনে করিয়ে দেয়, কিন্তু উপকার পায় সে, যে সত্যিই সোজা পথে চলতে চায়। সেটা চান, আল্লাহর কাছে তাওফীক চান, আর পথ স্পষ্ট হয়ে গেলে তার উপর টিকে থাকুন।"
   }
 };
 
