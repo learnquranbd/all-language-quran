@@ -41625,6 +41625,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask about your religion in order to learn and act, not to set conditions or to catch someone out; a question meant to obstruct can lead a person off the road.",
     "lessonBn": "দ্বীন নিয়ে প্রশ্ন করুন জানার আর আমল করার জন্য, শর্ত জুড়ে দিতে বা কাউকে ফাঁদে ফেলতে নয়। বাধা দেওয়ার উদ্দেশ্যে করা প্রশ্ন মানুষকে পথ থেকেই সরিয়ে দিতে পারে।"
+  },
+  "2:95": {
+    "reflectionEn": "The challenge had been put plainly: if the home of the Hereafter is yours alone, then wish for death. This verse answers before anyone could reply. They will never wish for it, ever, because of what their hands have sent ahead. The refusal is not traced to fear of pain or love of family. It is traced to a record. Whatever a person does, by hand, by tongue or in the heart, goes on ahead of him, and he knows roughly what is waiting there. A claim of nearness to Allah can be loud and still be emptied by what was quietly sent forward. And Allah knows the wrongdoers. So the question turns to me: if my deeds arrived before me today, would I be glad to follow them?",
+    "reflectionBn": "চ্যালেঞ্জটা দেওয়া হয়েছিল খোলাখুলি: পরকালের ঘর যদি শুধু তোমাদেরই হয়, তবে মৃত্যু কামনা করো। কেউ জবাব দেওয়ার আগেই এ আয়াত জবাব দিয়ে দেয়। তারা কখনো তা কামনা করবে না, কোনো দিনই না, নিজেদের হাতে আগে পাঠানো আমলের কারণে। অস্বীকারের কারণ হিসেবে এখানে ব্যথার ভয় বা পরিবারের মায়ার কথা আসেনি। এসেছে একটা হিসাবের খাতার কথা। মানুষ হাতে, মুখে বা মনে যা করে, তা তার আগে আগে চলে যায়। সেখানে কী অপেক্ষা করছে, মোটামুটি সে জানেও। আল্লাহর নৈকট্যের দাবি খুব জোরালো হতে পারে, তবু চুপচাপ আগে পাঠানো আমল সেই দাবিকে ফাঁপা করে দেয়। আর আল্লাহ যালিমদের ভালো করেই জানেন। তাই প্রশ্নটা এবার আমার দিকে: আজ যদি আমার আমল আমার আগে গিয়ে পৌঁছায়, আমি কি খুশি মনে তার পেছনে যেতে পারব?",
+    "pointsEn": [
+      "If what my hands have sent ahead arrived before me today, what would I hope to find there, and what would I dread?",
+      "Which of my claims about my own standing with Allah would I hesitate to stake anything on?",
+      "The verse credits to the hand what the heart and the tongue did as well: what have my words sent ahead this week?",
+      "Do I want a longer life in order to add good deeds and repent, or only to put off a meeting I am not ready for?",
+      "When I hear that Allah knows the wrongdoers, do I think of other people first, or of myself?"
+    ],
+    "pointsBn": [
+      "আমার হাতে আগে পাঠানো আমল যদি আজই আমার আগে গিয়ে পৌঁছায়, সেখানে কী পাওয়ার আশা করব, আর কী দেখার ভয় পাব?",
+      "আল্লাহর কাছে নিজের অবস্থান নিয়ে আমার কোন দাবির ওপর আমি কিছু বাজি ধরতে ইতস্তত করব?",
+      "মন আর মুখ যা করেছে, আয়াতটি তাও হাতের নামে লিখেছে। এ সপ্তাহে আমার কথাগুলো আমার আগে কী পাঠিয়েছে?",
+      "আমি কি লম্বা জীবন চাই আরও নেক আমল করতে আর তওবা করতে, নাকি শুধু এমন এক সাক্ষাৎ পিছিয়ে দিতে, যার জন্য আমি তৈরি নই?",
+      "আল্লাহ যালিমদের জানেন, এ কথা শুনে আমার মনে আগে অন্যদের মুখ ভাসে, নাকি নিজের?"
+    ],
+    "lessonEn": "What we send ahead shapes how we face the meeting with Allah; rest your hope on deeds you would be glad to follow, not on a claim of belonging.",
+    "lessonBn": "আমরা যা আগে পাঠাই, তা-ই ঠিক করে আল্লাহর সঙ্গে সাক্ষাতের মুখোমুখি আমরা কীভাবে হব। তাই আশা রাখুন এমন আমলের ওপর, যার পেছনে খুশি মনে যেতে পারবেন, কোনো দলের দাবির ওপর নয়।"
   }
 };
 

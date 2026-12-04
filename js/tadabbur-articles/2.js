@@ -5503,6 +5503,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:95": {
+    "sections": [
+      {
+        "h": {
+          "en": "Answered Before Anyone Spoke",
+          "bn": "কেউ মুখ খোলার আগেই জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa-lan yatamannawhu abadan bima qaddamat aydihim, wa-llahu 'alimun bi-z-zalimin: but they will never wish for it, ever, because of what their hands have sent ahead, and Allah knows the wrongdoers. The verse before it, 2:94, put a challenge to those who claimed the home of the Hereafter as theirs alone: then wish for death, if you are truthful. Whether that wish meant a plain longing or a mutual invocation against the liar is weighed in the article on 2:94. This verse turns to the answer, and gives it before anyone has spoken.",
+            "bn": "ওয়া লান ইয়াতামান্নাওহু আবাদান বিমা কাদ্দামাত আইদীহিম, ওয়াল্লাহু আলীমুন বিয-যালিমীন: কিন্তু নিজেদের হাতে আগে পাঠানো আমলের কারণে তারা কখনো তা কামনা করবে না, আর আল্লাহ যালিমদের ভালো করেই জানেন। আগের আয়াত ২:৯৪ একটি চ্যালেঞ্জ দিয়েছিল তাদের, যারা দাবি করত পরকালের ঘর কেবল তাদেরই: তাহলে মৃত্যু কামনা করো, যদি সত্যবাদী হও। সেই কামনা সাধারণ আকাঙ্ক্ষা ছিল, নাকি মিথ্যাবাদীর বিরুদ্ধে পরস্পর বদদোয়া, সে আলোচনা ২:৯৪-এর প্রবন্ধে হয়েছে। এ আয়াত আসে জবাব নিয়ে। কেউ কিছু বলার আগেই জবাবটা দেওয়া হয়ে গেছে।"
+          },
+          {
+            "en": "At-Tabari reads it as Allah's report about the Jews of that time: their dislike of death and their refusal to wish for it. He gives two reasons. They knew that if they did so, the threat would fall on them and death would come. And they knew Muhammad ﷺ to be a messenger sent to them, whose every report had proved true, even as they denied him. So they were wary of wishing for death, fearing Allah's punishment for the sins their hands had earned.",
+            "bn": "তাবারীর কাছে এটি সে যুগের ইহুদিদের সম্পর্কে আল্লাহর দেওয়া সংবাদ: তারা মৃত্যুকে অপছন্দ করত, আর মৃত্যু কামনা করতে রাজি হয়নি। তিনি এর দুটি কারণ বলেন। তারা জানত, এমন কামনা করলেই সতর্কবাণী তাদের ওপর নেমে আসবে, মৃত্যু এসে পড়বে। আর তারা জানত, মুহাম্মাদ ﷺ তাদের কাছে পাঠানো রাসূল, যাঁর প্রতিটি খবর সত্য প্রমাণিত হয়েছে, যদিও তারা তাঁকে অস্বীকার করছিল। তাই মৃত্যু কামনা করতে তারা ভয় পেত, নিজেদের হাতে কামানো গুনাহর কারণে আল্লাহর শাস্তি নেমে আসার ভয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never, Said in Advance",
+          "bn": "আগেভাগে বলা এক কখনো না"
+        },
+        "p": [
+          {
+            "en": "Lan negates the future, and abadan stretches it. Al-Qurtubi calls abadan a word of time that can cover a little or a great deal, like hin and waqt, and says that here it runs from the start of a life to its end. On bima he allows two readings: either that which their hands sent ahead, with the pronoun left unspoken, or simply their hands' sending ahead. The meaning holds either way. The refusal is tied to a whole lifetime, and to what that lifetime had already put forward.",
+            "bn": "লান ভবিষ্যৎকে নাকচ করে, আর আবাদান সেই নাকচকে টেনে লম্বা করে। কুরতুবী বলেন, আবাদান সময়বাচক শব্দ। হীন আর ওয়াক্তের মতো এটি অল্প সময়ও বোঝাতে পারে, দীর্ঘ সময়ও। এখানে তা জীবনের শুরু থেকে মৃত্যু পর্যন্ত বিস্তৃত। বিমা শব্দেও তিনি দুটি পাঠ মেনে নেন: হাত যা আগে পাঠিয়েছে, যেখানে সর্বনামটি উহ্য। অথবা শুধু হাতের আগে পাঠানোর কাজটি। যেভাবেই পড়া হোক, অর্থ একই থাকে। অস্বীকারটা বাঁধা পড়েছে গোটা একটা জীবনের সঙ্গে, আর সেই জীবন আগেভাগে যা পাঠিয়ে রেখেছে তার সঙ্গে।"
+          },
+          {
+            "en": "Ma'arif al-Quran reads the sentence as a prediction: the Quran foretold that they would never have the courage to go through the trial. Given their hostility to the Prophet ﷺ, they might have been expected to seize the challenge. They refused, because in their heart of hearts they knew where the truth lay, and feared that death, and the Fire after it, would come the moment they voiced the wish. The refusal, Ma'arif says, is itself evidence of the truth of Islam. Whether a silent wish in the heart would count is answered in the article on 2:94.",
+            "bn": "মাআরিফুল কুরআন বাক্যটিকে পড়ে ভবিষ্যদ্বাণী হিসেবে: কুরআন আগেই জানিয়ে দিয়েছিল, এই পরীক্ষায় নামার সাহস তাদের কখনো হবে না। নবী ﷺ-এর প্রতি তাদের শত্রুতা দেখে মনে হতে পারত, তারা চ্যালেঞ্জটা লুফে নেবে। কিন্তু তারা পিছিয়ে গেল। মনের গভীরে তারা জানত সত্য কোন পক্ষে। তাদের ভয় ছিল, কামনাটা মুখে আনামাত্র মৃত্যু আসবে, তারপর জাহান্নাম। মাআরিফের মতে এই পিছিয়ে যাওয়াটাই ইসলামের সত্যতার প্রমাণ। মনে মনে করা কামনা গণ্য হত কি না, সে প্রশ্নের জবাব ২:৯৪-এর প্রবন্ধে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Written to the Hand's Account",
+          "bn": "সবই হাতের খাতায়"
+        },
+        "p": [
+          {
+            "en": "Bima qaddamat aydihim: because of what their hands have sent ahead. At-Tabari glosses it as what their hands had put forward beforehand, and calls the phrase an idiom of the Arabs. They say to a man punished for an offence: this reached you because of what your hands committed, what your hands earned, what your hands sent ahead. They credit it to the hand even when the offence was by the tongue or some other part of the body. The reason, he says, is that most of the wrongs people commit are done with their hands.",
+            "bn": "বিমা কাদ্দামাত আইদীহিম: নিজেদের হাতে আগে পাঠানো আমলের কারণে। তাবারী এর অর্থ করেন, তাদের হাত আগেভাগে যা পাঠিয়ে রেখেছে। তিনি বলেন, এটি আরবদের একটি বাগধারা। কেউ কোনো অপরাধের শাস্তি পেলে আরবরা বলে: তোমার দুই হাত যা করেছে, যা কামিয়েছে, যা আগে পাঠিয়েছে, তারই ফল তুমি পেলে। অপরাধটা মুখ দিয়ে হোক বা শরীরের অন্য কোনো অঙ্গ দিয়ে, তারা দায়টা হাতের ঘাড়েই দেয়। তাবারী কারণ বলেন: মানুষের বেশিরভাগ অপরাধ হাত দিয়েই হয়।"
+          },
+          {
+            "en": "So when the Quran speaks of their hands, at-Tabari says, it means what they had sent ahead in their lives: refusing Allah's command to follow Muhammad ﷺ while they found him written in the Torah and knew him to be a prophet. Allah credited to their hands what was folded in their hearts and spoken by their tongues: envy of the Prophet ﷺ, hostility to him, denial of his message. At-Tabari also relays Ibn Abbas, through ad-Dahhak, glossing the phrase as what their hands had sent before, and Ibn Jurayj: they knew Muhammad ﷺ was a prophet, and hid it.",
+            "bn": "তাবারী বলেন, এখানে হাত বলতে বোঝানো হয়েছে জীবনে তারা যা আগে পাঠিয়েছে। মুহাম্মাদ ﷺ-কে তারা তাওরাতে লেখা পেয়েছিল, নবী বলে চিনেও ছিল। তবু তাঁকে অনুসরণের যে হুকুম আল্লাহ দিয়েছিলেন, তা তারা মানেনি। তাদের অন্তরে যা লুকানো ছিল আর মুখে যা উচ্চারিত হত, আল্লাহ সেটাকেই হাতের নামে লিখেছেন: নবী ﷺ-এর প্রতি হিংসা, তাঁর বিরুদ্ধে সীমালঙ্ঘন, তাঁর রিসালাত অস্বীকার। তাবারী দাহহাকের সূত্রে ইবন আব্বাস (রাঃ)-এর ব্যাখ্যাও আনেন: হাত আগেভাগে যা পাঠিয়েছে। আর ইবন জুরাইজ বলেন: তারা জানত মুহাম্মাদ ﷺ নবী, তবু তা গোপন রেখেছিল।"
+          },
+          {
+            "en": "Al-Baghawi says the same in fewer words: the deeds they had sent ahead, credited to the hand because most of a person's wrongdoing is by the hand, even where the hand had no part. As-Sa'di names the content: disbelief and sins. They knew death was their road to being repaid for foul deeds, he says, so they hated it above all things. Al-Muyassar joins two causes: what they knew of the Prophet's ﷺ truthfulness and of their own lying, and the disbelief and disobedience that lead into the Fire.",
+            "bn": "বাগাভী একই কথা বলেন আরও সংক্ষেপে: তারা যে আমল আগে পাঠিয়েছে। হাতের নাম আসার কারণ, মানুষের বেশিরভাগ অপরাধ হাত দিয়েই হয়, যদিও কোনো কোনোটায় হাতের ভূমিকা থাকে না। সা'দী সেই আমলের নাম বলেন: কুফর আর গুনাহ। তাঁর ব্যাখ্যায়, তারা জানত মৃত্যুই তাদের নিয়ে যাবে নোংরা আমলের প্রতিফলের দিকে, তাই মৃত্যুকেই তারা সবচেয়ে বেশি অপছন্দ করত। মুয়াসসার দুটি কারণ একসঙ্গে বলে: নবী ﷺ-এর সত্যবাদিতা আর নিজেদের মিথ্যা সম্পর্কে তাদের জানা, আর সেই কুফর ও নাফরমানি, যা জাহান্নামে নিয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Knew Their Own Claim",
+          "bn": "নিজেদের দাবির সত্য তারা জানত"
+        },
+        "p": [
+          {
+            "en": "Why did no one take it up? The plainest answer runs through several sources. At-Tabari relays Ibn Abbas, through ad-Dahhak: they will never wish for it because they know they are lying; had they been truthful they would have wished for it and longed to hasten to My honour. Through Ibn Ishaq he relays Ibn Abbas again: because of the knowledge they held about you, and their denial of it. Al-Baghawi says simply that they knew they were lying in their claim. Ibn Jurayj adds that the Jews ran hardest from death, and were never going to wish for it.",
+            "bn": "কেউ চ্যালেঞ্জটা নিল না কেন? সবচেয়ে সোজা জবাবটা কয়েকটি সূত্রে এসেছে। তাবারী দাহহাকের সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন: তারা কখনো তা কামনা করবে না, কারণ তারা জানে তারা মিথ্যাবাদী। সত্যবাদী হলে তারা তা কামনা করত, আর আমার সম্মানের দিকে তাড়াতাড়ি পৌঁছাতে চাইত। ইবন ইসহাকের সূত্রে তিনি আবার ইবন আব্বাস (রাঃ)-এর কথা আনেন: আপনার ব্যাপারে তাদের কাছে যে জ্ঞান ছিল আর সেটাকে তারা যেভাবে অস্বীকার করেছিল, সে কারণে। বাগাভী শুধু বলেন, তারা জানত নিজেদের দাবিতে তারা মিথ্যাবাদী। ইবন জুরাইজ যোগ করেন, ইহুদিরা মৃত্যু থেকে সবচেয়ে বেশি পালাত, তা কামনা করার লোক তারা ছিল না।"
+          },
+          {
+            "en": "Al-Qurtubi gathers the reasons into three ways, set out in full in the article on 2:94. First, they held back in dread of Allah, for the ugliness of their deeds, their knowledge of their own disbelief and their greed for this world, and Allah's never confirms their lie. Second, a report raised to the Prophet ﷺ, taken up below. Third, introduced with it is said: Allah turned them away from voicing the wish, to make it a sign for His Prophet ﷺ. He lists the three without choosing between them.",
+            "bn": "কুরতুবী কারণগুলোকে তিনটি দিকে সাজান, ২:৯৪-এর প্রবন্ধে যার পুরো বিবরণ আছে। প্রথমত, নিজেদের আমলের কদর্যতা, নিজেদের কুফর সম্পর্কে জানা আর দুনিয়ার লোভের কারণে তারা আল্লাহর ভয়ে পিছিয়ে গিয়েছিল। আল্লাহর এই কখনো না তাদের মিথ্যাকেই পাকা করে দেয়। দ্বিতীয়ত, নবী ﷺ-এর নামে বর্ণিত একটি রিওয়ায়াত, যার কথা একটু পরে আসছে। তৃতীয়ত, 'বলা হয়' কথাটি দিয়ে তিনি আনেন: আল্লাহ তাদের কামনাটা মুখে আনা থেকে ফিরিয়ে রেখেছিলেন, যাতে তা তাঁর নবী ﷺ-এর জন্য নিদর্শন হয়। তিনটির কোনোটিকেই তিনি বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wish That Would Have Killed",
+          "bn": "যে কামনায় মৃত্যু নামত"
+        },
+        "p": [
+          {
+            "en": "Would wishing for it have killed them? Early in his comment on this verse, Ibn Kathir says that had they wished for death on the day it was put to them, not one Jew on earth would have remained alive. He then gives Ibn Abbas's words by several routes. Through 'Ikrimah, recorded by 'Abd ar-Razzaq: had the Jews wished for death, they would have died. Through Sa'id ibn Jubayr, recorded by Ibn Abi Hatim: had they wished for death, one of them would have choked on his own saliva. Ibn Kathir's judgement: these are sound chains to Ibn Abbas.",
+            "bn": "কামনা করলে কি সত্যিই তারা মারা যেত? ইবন কাসীর এ আয়াতের ব্যাখ্যার শুরুর দিকেই বলেন: যেদিন তাদের এ কথা বলা হয়েছিল, সেদিন তারা মৃত্যু কামনা করলে পৃথিবীতে একজন ইহুদিও জীবিত থাকত না। তারপর তিনি কয়েকটি সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন। ইকরিমার সূত্রে, আবদুর রাযযাকের বর্ণনায়: ইহুদিরা মৃত্যু কামনা করলে মারা যেত। সাঈদ ইবন জুবাইরের সূত্রে, ইবন আবী হাতিমের বর্ণনায়: তারা মৃত্যু কামনা করলে তাদের যে কারও নিজের থুতুই গলায় আটকে যেত। ইবন কাসীরের রায়: ইবন আব্বাস (রাঃ) পর্যন্ত এগুলো সহীহ সনদ।"
+          },
+          {
+            "en": "A report raised to the Prophet ﷺ on the same point also circulates. Ibn Kathir relays it from at-Tabari, who introduces it with it has reached us, and notes that Ahmad recorded it too; al-Qurtubi gives it with it is narrated. No grading appears in the texts fetched for this verse, and it was not confirmed in a collection here, so its wording is not quoted and nothing is built on it. The words of Ibn Abbas stand on their own, as a Companion's.",
+            "bn": "এ বিষয়ে নবী ﷺ-এর নামে বর্ণিত একটি রিওয়ায়াতও প্রচলিত আছে। ইবন কাসীর তা আনেন তাবারী থেকে, যিনি শুরু করেন 'আমাদের কাছে পৌঁছেছে' বলে। ইবন কাসীর জানান, আহমাদও এটি বর্ণনা করেছেন। কুরতুবী আনেন 'বর্ণিত আছে' বলে। এ আয়াতের জন্য সংগৃহীত লেখাগুলোয় এর কোনো মান নির্ণয় নেই, কোনো হাদীসগ্রন্থে তা যাচাইও হয়নি। তাই এর ভাষা এখানে উদ্ধৃত হয়নি, এর ওপর কিছু দাঁড় করানোও হয়নি। ইবন আব্বাস (রাঃ)-এর কথা নিজের জায়গায় থাকে, একজন সাহাবীর কথা হিসেবে।"
+          },
+          {
+            "en": "Al-Hasan saw it differently. Ibn Abi Hatim records that he was asked: had they loved death when told to wish for it, do you think they would have died? He answered: no, by Allah, they would not have died even had they wished for it, but they were never going to wish for it, and he recited this verse. Ibn Kathir calls this report from al-Hasan gharib, unusual. So two readings stand side by side: a wish that would have been fatal, held back by what they knew, and a wish that was simply never going to be made.",
+            "bn": "হাসান বিষয়টা দেখেছেন অন্যভাবে। ইবন আবী হাতিম বর্ণনা করেন, তাঁকে জিজ্ঞেস করা হয়েছিল: কামনা করতে বলার সময় তারা যদি মৃত্যুকে ভালোবাসত, আপনার কি মনে হয় তারা মারা যেত? তিনি বলেন: না, আল্লাহর কসম। কামনা করলেও তারা মরত না। কিন্তু কামনা করার লোক তারা ছিল না। তারপর তিনি এ আয়াতটি পড়েন। ইবন কাসীর হাসানের এই বর্ণনাকে গারীব, অর্থাৎ বিরল, বলেছেন। ফলে দুটি পাঠ পাশাপাশি থাকে। এক পাঠে কামনাটা প্রাণঘাতী ছিল, নিজেদের জানা সত্য তাদের থামিয়ে রেখেছিল। অন্য পাঠে সেই কামনা কোনো দিন করাই হত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Wrongdoer Known",
+          "bn": "কোনো যালিমই অজানা নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu 'alimun bi-z-zalimin. At-Tabari reads the closing words wide: Allah has knowledge of the wrongdoers among the children of Adam, Jews and Christians and the people of every other faith, and of what they do. Then he names the wrong in view here: their refusal to follow Muhammad ﷺ after they used to seek victory through him and his coming, as 2:89 recalls, and their denial of his prophethood while knowing him to be Allah's messenger to them. Al-Muyassar adds the consequence: He knows the wrongdoers among His servants, and He will repay them.",
+            "bn": "ওয়াল্লাহু আলীমুন বিয-যালিমীন। শেষ কথাটিকে তাবারী পড়েন বিস্তৃত অর্থে: আদমসন্তানদের মধ্যে যারা যালিম, ইহুদি হোক, খ্রিস্টান হোক বা অন্য যেকোনো ধর্মের মানুষ, তাদের আর তাদের কাজকর্ম আল্লাহ জানেন। তারপর তিনি এখানকার যুলুমটির নাম বলেন। মুহাম্মাদ ﷺ-এর আগমনের আগে তারা তাঁর উসিলায় বিজয় চাইত, ২:৮৯ যা মনে করিয়ে দেয়। অথচ তিনি এলে তারা তাঁকে অনুসরণ করল না। তিনি যে তাদের কাছে আল্লাহর রাসূল, তা জেনেও তাঁর নবুওয়াত অস্বীকার করল। মুয়াসসার পরিণতির কথা যোগ করে: আল্লাহ তাঁর বান্দাদের মধ্যে যালিমদের জানেন, আর তিনি তাদের প্রতিফল দেবেন।"
+          },
+          {
+            "en": "One boundary must be stated plainly. Ma'arif al-Quran stresses that the challenge was put not to all the Jews of all the ages but to those who lived alongside the Prophet ﷺ and denied him out of envy after recognising him. The verse describes what the text describes, and licenses nothing against any living person or community. It is no curse to be pronounced on a people today, and no material for politics. At-Tabari's wide reading of the wrongdoers points the other way: the closing words reach every reader, including the one holding this page.",
+            "bn": "একটি সীমারেখা সোজাসুজি বলে রাখা দরকার। মাআরিফুল কুরআন জোর দিয়ে বলে, চ্যালেঞ্জটা সব যুগের সব ইহুদির প্রতি ছিল না। তা ছিল নবী ﷺ-এর সমকালীন সেই লোকদের প্রতি, যারা তাঁকে চিনেও শুধু হিংসা আর বিদ্বেষে অস্বীকার করত। আয়াতটি কেবল তা-ই বর্ণনা করে, যা এতে বর্ণিত। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আজ কোনো জাতির ওপর অভিশাপ দেওয়ার উপকরণ এটি নয়, রাজনীতির হাতিয়ারও নয়। তাবারীর বিস্তৃত পাঠ বরং উল্টো দিকে ইশারা করে: শেষ কথাটি প্রত্যেক পাঠকের কাছে পৌঁছায়, এই পাতা যিনি পড়ছেন, তাঁর কাছেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Long Life, Well Spent",
+          "bn": "লম্বা জীবন, ভালো আমল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir weighs another reading. Some theologians and others took the verse as a plain call: if you are truthful in your claim, wish for death now. At-Tabari, he says, leaned towards this after coming close to the first. Ibn Kathir finds its beginning good and its end in need of examination. There is no necessary link, he argues, between being righteous and wishing for death. How many righteous people do not wish for death, but would love a long life in which to add to their good and rise in rank in Paradise.",
+            "bn": "ইবন কাসীর আরেকটি পাঠ যাচাই করেন। কিছু কালামশাস্ত্রবিদ ও অন্যরা আয়াতটিকে সাদামাটা আহ্বান হিসেবে পড়েছেন: দাবিতে সত্যবাদী হলে এখনই মৃত্যু কামনা করো। ইবন কাসীর বলেন, তাবারী প্রথম মতের কাছাকাছি গিয়েও শেষে এদিকেই ঝুঁকেছেন। ইবন কাসীরের মতে এ কথার শুরুটা ভালো, কিন্তু শেষটা ভেবে দেখার মতো। তাঁর যুক্তি, নেককার হওয়া আর মৃত্যু কামনা করার মধ্যে কোনো অনিবার্য সম্পর্ক নেই। কত নেককার মানুষ মৃত্যু কামনা করেন না। তাঁরা বরং লম্বা জীবন চান, যাতে নেক আমল বাড়ে আর জান্নাতে মর্যাদা উঁচু হয়।"
+          },
+          {
+            "en": "To show that the righteous need not long for death, Ibn Kathir cites two narrations without naming a collection; both were looked up for this article. At-Tirmidhi records from Abu Bakrah that a man said: O Messenger of Allah, which of the people is best? He said: He whose life is long and his deeds are good. He said: Then which of the people is worst? He said: He whose life is long and his deeds are bad. At-Tirmidhi calls it hasan sahih.",
+            "bn": "নেককারদের মৃত্যু কামনা করা জরুরি নয়, এ কথা দেখাতে ইবন কাসীর দুটি বর্ণনা আনেন, কোনো হাদীসগ্রন্থের নাম না নিয়ে। এ প্রবন্ধের জন্য দুটিই খুঁজে দেখা হয়েছে। তিরমিযী আবু বাকরা (রাঃ) থেকে বর্ণনা করেন, এক ব্যক্তি জিজ্ঞেস করল: হে আল্লাহর রাসূল, মানুষের মধ্যে সবচেয়ে ভালো কে? তিনি বললেন: যার আয়ু দীর্ঘ আর আমল ভালো। লোকটি জিজ্ঞেস করল: তাহলে মানুষের মধ্যে সবচেয়ে মন্দ কে? তিনি বললেন: যার আয়ু দীর্ঘ আর আমল মন্দ। তিরমিযী একে হাসান সহীহ বলেছেন।"
+          },
+          {
+            "en": "For the second, Ibn Kathir says only that the forbidding of wishing for death is in the Sahih. Al-Bukhari records from Abu Hurayrah that the Messenger of Allah ﷺ said: None of you should wish for death; if he is doing good, perhaps he will do more, and if he is doing wrong, perhaps he will turn back and seek to be pardoned. Both are general narrations, not attached to this verse. Beside them, the verse shames no one for loving life; it exposes a claim that would not risk a single sentence.",
+            "bn": "দ্বিতীয়টির বেলায় ইবন কাসীর শুধু বলেন, মৃত্যু কামনার নিষেধ সহীহ গ্রন্থে আছে। বুখারী আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: তোমাদের কেউ যেন মৃত্যু কামনা না করে। সে যদি নেককার হয়, হয়তো তার নেকি আরও বাড়বে। আর যদি গুনাহগার হয়, হয়তো সে ফিরে এসে ক্ষমা চেয়ে নেবে। দুটিই সাধারণ বর্ণনা, এ আয়াতের সঙ্গে সরাসরি যুক্ত নয়। এগুলোর পাশে রেখে পড়লে বোঝা যায়, জীবনকে ভালোবাসার জন্য আয়াতটি কাউকে লজ্জা দেয় না। আয়াতটি উন্মোচন করে এমন দাবি, যার জন্য একটি বাক্যের ঝুঁকিও কেউ নেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gone On Ahead of Me",
+          "bn": "আমার আগে যা চলে গেছে"
+        },
+        "p": [
+          {
+            "en": "The verse turns easily into a question for oneself. Qaddamat, sent ahead, pictures deeds travelling before their owner and waiting where he is going. At-Tabari's reading widens the hand to the heart and the tongue: envy nursed in private, a truth known and kept hidden, a word spoken against someone who was in the right. None of these feels like an act of the hands, and all of them, the verse says, go on ahead. A person may hold a confident claim about his standing with Allah and still flinch at the thought of arriving.",
+            "bn": "আয়াতটি সহজেই নিজের দিকে ফেরানো প্রশ্ন হয়ে যায়। কাদ্দামাত, আগে পাঠানো, শব্দটি এমন এক ছবি আঁকে যেখানে আমল মালিকের আগে আগে যায়, আর সে যেখানে যাচ্ছে সেখানে অপেক্ষা করে। তাবারীর ব্যাখ্যা হাতের সীমা টেনে নিয়ে যায় অন্তর আর জিহ্বা পর্যন্ত। গোপনে পুষে রাখা হিংসা, জেনেও চেপে রাখা সত্য, যে সঠিক তার বিরুদ্ধে বলা একটা কথা। এর কোনোটাকেই হাতের কাজ মনে হয় না, অথচ আয়াত বলছে, সবই আগে চলে যায়। আল্লাহর কাছে নিজের অবস্থান নিয়ে মানুষ খুব নিশ্চিত দাবি করতে পারে, তবু সেখানে পৌঁছানোর কথা ভাবলে তার বুক কেঁপে উঠতে পারে।"
+          },
+          {
+            "en": "So the measure this verse leaves is not a longing to die; the narrations above forbid wishing for death and praise a long life well used. The measure is whether what has been sent ahead would make the meeting something to hope for. That can still be changed. Whoever is doing good may add to it, and whoever has done wrong may turn back, for as long as life lasts. A claim cannot be sent ahead. Deeds can, and Allah knows which of us has been sending what.",
+            "bn": "তাই এ আয়াত যে মাপকাঠি রেখে যায়, তা মৃত্যুর জন্য ব্যাকুল হওয়া নয়। ওপরের বর্ণনাগুলো মৃত্যু কামনা করতে নিষেধ করে, আর ভালো আমলে কাটানো লম্বা জীবনের প্রশংসা করে। আসল মাপকাঠি হল, যা আগে পাঠানো হয়েছে তা সেই সাক্ষাৎকে আশার জিনিস বানায় কি না। এটা এখনো বদলানো যায়। যে নেক আমল করছে, সে আরও বাড়াতে পারে। যে গুনাহ করেছে, সে ফিরে আসতে পারে, যতক্ষণ জীবন আছে। দাবি আগে পাঠানো যায় না, আমল যায়। আর আমাদের কে কী পাঠাচ্ছে, আল্লাহ তা জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:97-98": {
     "sections": [
       {
