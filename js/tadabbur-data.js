@@ -39491,6 +39491,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Fear Allah in the places only He can see, and let that fear keep you from sin and at your duties, for it leads to forgiveness and a great reward.",
     "lessonBn": "যেখানে আল্লাহ ছাড়া কেউ দেখে না, সেখানেও তাঁকে ভয় করুন। সে ভয় আপনাকে গুনাহ থেকে দূরে আর দায়িত্বে অটল রাখুক, কারণ এর শেষে আছে মাগফিরাত আর মহা পুরস্কার।"
+  },
+  "67:24": {
+    "reflectionEn": "Look at the people on any street: different tongues, different faces, different colours, each one living somewhere he did not choose to be born. The verse tells the Prophet ﷺ to say it plainly: it is He who spread you through the earth. Not by accident; one Maker placed each of us where we stand. Then the sentence turns: and to Him you will be gathered. Everyone who was scattered will be brought together, from every corner, before the One who scattered them. Between those two verbs runs a single life. Where has He set me down, and what am I doing in the place He gave me? And when the gathering comes, what will I bring with me?",
+    "reflectionBn": "যেকোনো রাস্তায় মানুষের দিকে তাকান। ভাষা আলাদা, চেহারা আলাদা, গায়ের রং আলাদা। প্রত্যেকে এমন কোথাও বাস করে, যেখানে জন্ম নেওয়াটা সে নিজে বেছে নেয়নি। আয়াতটি নবী ﷺ-কে সোজাসুজি বলে দিতে বলে: তিনিই তোমাদেরকে যমীনে ছড়িয়ে দিয়েছেন। ব্যাপারটা কাকতালীয় নয়। একই স্রষ্টা আমাদের প্রত্যেককে যার যার জায়গায় বসিয়েছেন। তারপর বাক্যটা মোড় নেয়: আর তাঁর কাছেই তোমাদেরকে সমবেত করা হবে। যাদের ছড়িয়ে দেওয়া হয়েছিল, প্রতিটি কোণ থেকে তাদের এক জায়গায় আনা হবে, যিনি ছড়িয়েছিলেন তাঁরই সামনে। এই দুই কাজের মাঝখান দিয়ে বয়ে যায় একটি জীবন। তিনি আমাকে কোথায় রেখেছেন, আর তাঁর দেওয়া জায়গায় আমি কী করছি? সমাবেশের দিন এলে আমি সঙ্গে কী নিয়ে যাব?",
+    "pointsEn": [
+      "Where has Allah set me down, in family, town and work, and do I treat that place as a trust or as an accident?",
+      "When I meet someone whose language, colour or face is unlike mine, do I see the work of the same Maker who made me?",
+      "If I were gathered today from wherever I am, what would I be carrying with me?",
+      "Which of the blessings I use every day in the place He settled me have I never once thanked Him for?",
+      "Does the thought that every road leads back to Him make me lighter, or do I avoid thinking about it?"
+    ],
+    "pointsBn": [
+      "পরিবার, শহর আর কাজের ভেতর দিয়ে আল্লাহ আমাকে কোথায় রেখেছেন? সেই জায়গাকে আমি আমানত মনে করি, নাকি নিছক ঘটনাচক্র?",
+      "যার ভাষা, গায়ের রং বা চেহারা আমার মতো নয়, তার সঙ্গে দেখা হলে আমি কি সেই একই স্রষ্টার হাতের কাজ দেখি, যিনি আমাকেও বানিয়েছেন?",
+      "আজই যদি যেখানে আছি সেখান থেকে আমাকে জড়ো করে নেওয়া হয়, আমার সঙ্গে কী থাকবে?",
+      "তিনি আমাকে যেখানে বসিয়েছেন, সেখানে রোজ যেসব নিয়ামত ভোগ করি, তার কোনটির জন্য আমি একবারও শোকর করিনি?",
+      "সব পথ তাঁরই কাছে ফিরে যায়, এই ভাবনা কি আমাকে হালকা করে, নাকি আমি ভাবনাটা এড়িয়ে চলি?"
+    ],
+    "lessonEn": "Wherever Allah has placed you on the earth, live there as one who will be gathered back to Him, and see every people as His making.",
+    "lessonBn": "আল্লাহ পৃথিবীর যেখানেই আপনাকে রেখেছেন, সেখানে এমনভাবে বাঁচুন যেন তাঁরই কাছে আপনাকে জড়ো করা হবে, আর প্রতিটি জাতিকে দেখুন তাঁর সৃষ্টি হিসেবে।"
   }
 };
 

@@ -1171,6 +1171,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "67:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "Say It a Second Time",
+          "bn": "দ্বিতীয়বার 'বলে দাও'"
+        },
+        "p": [
+          {
+            "en": "Al-Mulk is drawing its argument to a close. Verse 67:23 has just told the Prophet ﷺ to say: it is He who produced you and made for you hearing, vision and hearts; little are you grateful. Verse 67:24 opens with the very same words, qul huwa alladhi, say, it is He who, and then turns from what a person carries inside him to where people stand on the earth. It is eight words in Arabic, two clauses joined by and: one looks back at something already done, the other forward to something still to come.",
+            "bn": "সূরা মুলক তার যুক্তির শেষ প্রান্তে পৌঁছে গেছে। ৬৭:২৩ আয়াতে আল্লাহ নবী ﷺ-কে বলতে বলেছেন: তিনিই তোমাদেরকে সৃষ্টি করেছেন, তোমাদের দিয়েছেন শোনার ও দেখার শক্তি আর অন্তঃকরণ, তোমরা শোকর করো খুব কমই। ৬৭:২৪ শুরু হয় হুবহু সেই শব্দগুলো দিয়ে: কুল হুয়াল্লাযী, বলে দাও, তিনিই সেই সত্তা যিনি। তারপর দৃষ্টি সরে যায় মানুষের ভেতরের ক্ষমতা থেকে পৃথিবীর বুকে মানুষের অবস্থানের দিকে। আরবিতে আয়াতটিতে শব্দ আছে আটটি। 'আর' দিয়ে জোড়া দুটি অংশ। একটি পেছনে তাকায়, যা ঘটে গেছে তার দিকে। অন্যটি সামনে, যা এখনো আসেনি তার দিকে।"
+          },
+          {
+            "en": "At-Tabari reads the opening as a command to the Prophet ﷺ: say, O Muhammad, Allah is the one who did this. Al-Muyassar puts it the same way, say to them, O Messenger, and since its gloss on 67:23 addresses the deniers directly, the you here is first of all those who had turned away. The verse describes the people it was first said to; it licenses no verdict on any living person or community. Every reader is spread on the earth and will be gathered, so each takes it first as a reminder to himself. Verse 67:25 records their reply.",
+            "bn": "তাবারী শুরুটাকে পড়েন নবী ﷺ-এর প্রতি আদেশ হিসেবে: হে মুহাম্মাদ, বলে দাও, আল্লাহই সেই সত্তা যিনি এ কাজ করেছেন। মুয়াসসারও একই কথা বলে: হে রাসূল, তাদের বলে দাও। আগের আয়াত, ৬৭:২৩-এর ব্যাখ্যায় মুয়াসসার সরাসরি অবিশ্বাসীদের সম্বোধন করেছে, তাই এখানকার 'তোমরা' প্রথমত তারাই, যারা মুখ ফিরিয়ে নিয়েছিল। আয়াতটি যাদের উদ্দেশে প্রথম বলা হয়েছিল, তাদের কথাই বলে। আজকের কোনো মানুষ বা সম্প্রদায় সম্পর্কে রায় দেওয়ার অনুমতি এ আয়াত দেয় না। প্রত্যেক পাঠককেই পৃথিবীতে ছড়িয়ে রাখা হয়েছে, প্রত্যেককেই সমবেত করা হবে। তাই পাঠক একে আগে নিজের জন্য স্মরণ হিসেবে নেন। তাদের জবাব এসেছে ৬৭:২৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dhara'a: Made, or Spread Out?",
+          "bn": "যারাআ: সৃষ্টি, নাকি ছড়িয়ে দেওয়া?"
+        },
+        "p": [
+          {
+            "en": "Everything turns on the verb dhara'akum. Al-Qurtubi records two readings and names an authority for each. The first: He created you in the earth, which he attributes to Ibn 'Abbas (RA). The second, introduced with it is said: He spread you out in it and dispersed you over its surface, which he attributes to Ibn Shajara. At-Tabari, without naming a source, gives the first sense: Allah who created you in the earth. Two meanings sit inside one word, and the commentators do not all choose the same one.",
+            "bn": "পুরো আয়াত ঘুরছে একটি ক্রিয়াকে ঘিরে: যারাআকুম। কুরতুবী এর দুটি অর্থ উল্লেখ করেন, আর প্রত্যেকটির সঙ্গে একজনের নাম দেন। প্রথম অর্থ: তিনি তোমাদেরকে পৃথিবীতে সৃষ্টি করেছেন। এ কথা তিনি ইবন আব্বাস (রাঃ)-এর বলে উল্লেখ করেন। দ্বিতীয় অর্থটি আনেন 'বলা হয়েছে' দিয়ে: তিনি তোমাদেরকে পৃথিবীতে ছড়িয়ে দিয়েছেন, এর পিঠে বিক্ষিপ্ত করেছেন। এটি ইবন শাজারার কথা। তাবারী কোনো সূত্রের নাম না নিয়ে প্রথম অর্থটিই দেন: আল্লাহ, যিনি তোমাদেরকে পৃথিবীতে সৃষ্টি করেছেন। এক শব্দের ভেতর দুই অর্থ, আর তাফসীরকারেরা সবাই একটাই বেছে নেননি।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di read it the second way. Ibn Kathir: He spread you and dispersed you through the regions of the earth and its far sides. As-Sa'di: He spread you through its regions. Al-Muyassar does not choose; it joins the two: Allah is the one who created you and spread you in the earth. The disagreement is kept here as the sources keep it. Whether the word names the act of bringing into being or the act of dispersal, both are the work of the One the verse points to, and both readings stand in the commentaries.",
+            "bn": "ইবন কাসীর ও সা'দী দ্বিতীয় অর্থে পড়েন। ইবন কাসীরের ভাষায়: তিনি তোমাদেরকে পৃথিবীর নানা অঞ্চলে ও প্রান্তে ছড়িয়ে দিয়েছেন, বিস্তৃত করেছেন। সা'দী বলেন: তিনি তোমাদেরকে এর নানা অঞ্চলে ছড়িয়ে দিয়েছেন। মুয়াসসার কোনো একটা বেছে নেয় না, দুটোকে একসঙ্গে রাখে: আল্লাহই তোমাদেরকে সৃষ্টি করেছেন এবং পৃথিবীতে ছড়িয়ে দিয়েছেন। মতভেদটা এখানে তেমনই থাকল, যেমন সূত্রগুলো রেখেছে। শব্দটি অস্তিত্বে আনার কথা বলুক বা ছড়িয়ে দেওয়ার, দুটি কাজই সেই সত্তার, যাঁর দিকে আয়াতটি ইশারা করছে। আর দুটি অর্থই তাফসীরের পাতায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Tongues, One Maker",
+          "bn": "ভাষা অনেক, স্রষ্টা এক"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir does not leave the spreading abstract. He fills it with what differs between people: you were spread through the earth with your tongues differing in your languages, and your colours, your features, your shapes and your forms. The list is his, not the verse's, but it is a fair picture of what the eye meets. No two regions speak alike or look alike, and yet the verse gathers all that difference under a single subject: huwa, He. The variety is not presented as an accident of geography. It is something that was done, and done by One.",
+            "bn": "ইবন কাসীর ছড়িয়ে দেওয়ার কথাটাকে বিমূর্ত রাখেন না। মানুষে মানুষে যা আলাদা, তা দিয়ে তিনি ছবিটা ভরে দেন: তোমাদের ছড়িয়ে দেওয়া হয়েছে পৃথিবীতে, তোমাদের মুখের ভাষা আলাদা, গায়ের রং আলাদা, চেহারা, গড়ন আর আকৃতিও আলাদা। তালিকাটা তাঁর, আয়াতের নয়। তবে চোখ যা দেখে, তার সঙ্গে মিলে যায়। দুই অঞ্চলের মানুষ একভাবে কথা বলে না, দেখতেও একরকম নয়। তবু আয়াতটি এত বৈচিত্র্যকে রাখে একটিমাত্র কর্তার অধীনে: হুয়া, তিনি। এ বৈচিত্র্য ভূগোলের দুর্ঘটনা হিসেবে আসেনি। কাজটা করা হয়েছে, আর করেছেন একজনই।"
+          },
+          {
+            "en": "That reading carries a quiet discipline. A person meeting a face, a speech or a colour unlike his own is meeting, on this verse's account, another part of the same dispersal that placed him where he is. The verse makes no ranking among the dispersed and says nothing of nations or borders; it speaks only of the Maker and the gathering. What it asks of the reader is the habit of seeing difference as handiwork, and of remembering that every one of these varied people is heading to the same assembly.",
+            "bn": "এ পাঠ চুপচাপ একটা শৃঙ্খলা শেখায়। নিজের থেকে আলাদা চেহারা, ভাষা বা রঙের কারও সামনে দাঁড়ালে, এই আয়াতের হিসেবে আপনি সেই একই বিস্তারের আরেকটা অংশের সামনে দাঁড়িয়েছেন, যে বিস্তার আপনাকেও আপনার জায়গায় বসিয়েছে। ছড়িয়ে থাকা মানুষদের মধ্যে আয়াতটি কোনো উঁচু-নিচু সাজায় না, জাতি বা সীমানার কথাও তোলে না। এর কথা শুধু স্রষ্টা আর সমাবেশ নিয়ে। পাঠকের কাছে এর চাওয়া একটা অভ্যাস: ভিন্নতাকে তাঁর হাতের কাজ হিসেবে দেখা, আর মনে রাখা যে এই নানা রকম মানুষের প্রত্যেকে একই সমাবেশের দিকে চলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Housed, Then Given Orders",
+          "bn": "বসতি দিলেন, দিলেন আদেশও"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a step the others do not spell out. After spreading you through the earth's regions, he says, He settled you in its corners, and commanded you and forbade you, and bestowed on you blessings from which you benefit; then after that He will gather you for the Day of Resurrection. In his reading the spreading is not a scattering into nothing. People are housed, given a charge, and given what they need, and only then does the verse reach its second clause.",
+            "bn": "সা'দী এমন একটা ধাপ যোগ করেন, যা অন্যেরা খুলে বলেননি। পৃথিবীর নানা অঞ্চলে ছড়িয়ে দেওয়ার পর, তিনি বলেন, আল্লাহ তোমাদেরকে এর প্রান্তে প্রান্তে বসতি দিয়েছেন, তোমাদের আদেশ করেছেন, নিষেধ করেছেন, আর এমন সব নিয়ামত দিয়েছেন যা থেকে তোমরা উপকার পাও। এরপর কিয়ামতের দিনের জন্য তিনি তোমাদের সমবেত করবেন। তাঁর পাঠে ছড়িয়ে দেওয়া মানে শূন্যে ছিটিয়ে দেওয়া নয়। মানুষকে ঘর দেওয়া হয়েছে, দায়িত্ব দেওয়া হয়েছে, প্রয়োজনের জিনিসও দেওয়া হয়েছে। তারপরই আয়াত পৌঁছায় তার দ্বিতীয় অংশে।"
+          },
+          {
+            "en": "That sequence turns a fact of geography into a trust. A person did not choose the land of his birth, nor, often, the place his work later took him, but on as-Sa'di's account he was settled there with commands and prohibitions and with blessings to use. The question the verse leaves, read this way, is not why I was placed here but what I am doing with the place. The gathering in the second clause is where that question is finally answered.",
+            "bn": "এই ধারাবাহিকতা ভূগোলের একটা তথ্যকে আমানতে বদলে দেয়। কোন দেশে জন্ম হবে, মানুষ তা বেছে নেয়নি। পরে কাজের টানে কোথায় গিয়ে থাকবে, তাও অনেক সময় তার হাতে থাকে না। কিন্তু সা'দীর ব্যাখ্যায়, যেখানেই থাকুক, তাকে সেখানে বসানো হয়েছে আদেশ-নিষেধ আর ভোগ করার মতো নিয়ামতসহ। এভাবে পড়লে আয়াতটি যে প্রশ্ন রেখে যায়, তা এই নয় যে আমাকে এখানে কেন রাখা হলো। প্রশ্নটা হলো, এই জায়গা নিয়ে আমি কী করছি। দ্বিতীয় অংশের সমাবেশেই সে প্রশ্নের শেষ জবাব মিলবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Him Comes First",
+          "bn": "আগে আসে 'তাঁরই কাছে'"
+        },
+        "p": [
+          {
+            "en": "The second clause is wa ilayhi tuhsharun. In the Arabic, ilayhi, to Him, stands before the verb, and al-Muyassar renders it with an added word: to Him alone you will be gathered. The verb says you will be gathered, not you will go; people do not walk to this assembly by their own plan, they are brought to it. At-Tabari explains it in two steps: to Allah you will be gathered, and you will be brought together from your graves to the standing-place of the reckoning. On his account the gathering starts from the graves.",
+            "bn": "দ্বিতীয় অংশটি হলো ওয়া ইলাইহি তুহশারূন। আরবিতে 'ইলাইহি', তাঁর কাছে, শব্দটি ক্রিয়ার আগে বসেছে। মুয়াসসার অর্থ করতে গিয়ে একটি শব্দ যোগ করে: কেবল তাঁরই কাছে তোমাদের সমবেত করা হবে। ক্রিয়াটি বলে 'তোমাদের জড়ো করা হবে', 'তোমরা যাবে' বলে না। মানুষ নিজের পরিকল্পনায় এই সমাবেশে হেঁটে যায় না, তাদের সেখানে আনা হয়। তাবারী দুই ধাপে ব্যাখ্যা করেন: আল্লাহর কাছেই তোমাদের সমবেত করা হবে, কবর থেকে তোমাদের একত্র করে আনা হবে হিসাবের জন্য দাঁড়ানোর জায়গায়। তাঁর বর্ণনায় সমাবেশ শুরু হয় কবর থেকে।"
+          },
+          {
+            "en": "Earlier in the surah, 67:15 closed on a related phrase, wa ilayhi n-nushur, to Him is the raising, after a verse about walking the earth's shoulders and eating from His provision. Here the word is a different one, a word of gathering, and it follows a word of spreading. The surah has now twice told its listeners that the road out across the earth leads back to Him: once in the language of rising, and once in the language of being brought together from wherever they went.",
+            "bn": "সূরার আগের দিকে ৬৭:১৫ আয়াত শেষ হয়েছিল কাছাকাছি একটি বাক্যে: ওয়া ইলাইহিন নুশূর, তাঁর কাছেই পুনরুত্থান। সেখানে আগে ছিল পৃথিবীর কাঁধে চলাফেরা আর তাঁর রিযক খাওয়ার কথা। এখানে শব্দটা ভিন্ন, জড়ো করার শব্দ, আর তা আসে ছড়িয়ে দেওয়ার শব্দের পরে। সূরাটি তার শ্রোতাদের এভাবে দুবার জানিয়ে দিল যে পৃথিবীজুড়ে বেরিয়ে যাওয়া পথ ফিরে আসে তাঁরই কাছে। একবার উঠে দাঁড়ানোর ভাষায়, আরেকবার যে যেখানে গেছে সেখান থেকে একত্র হওয়ার ভাষায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As He Scattered, He Gathers",
+          "bn": "যেমন ছড়ালেন, তেমনই জড়ো করবেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sees the hinge of the verse here. Wa ilayhi tuhsharun, he says, means you will be brought together after this separation and dispersal: He gathers you as He scattered you, and He brings you back as He began you. In his reading the two clauses form one argument. The power that sent people out to every region is the same power that will collect them, and the first act is the evidence for the second. Al-Muyassar makes the same link: to Him alone you will be gathered after this scattering, for the reckoning and the recompense.",
+            "bn": "ইবন কাসীর আয়াতের কবজাটা দেখেন এখানেই। ওয়া ইলাইহি তুহশারূনের অর্থ, তিনি বলেন, এই বিচ্ছেদ আর বিক্ষিপ্ততার পর তোমাদের একত্র করা হবে। যেভাবে তিনি তোমাদের ছড়িয়ে দিয়েছেন, সেভাবেই জড়ো করবেন। যেভাবে প্রথমবার শুরু করেছেন, সেভাবেই ফিরিয়ে আনবেন। তাঁর পাঠে দুই অংশ মিলে একটাই যুক্তি। যে ক্ষমতা মানুষকে প্রতিটি অঞ্চলে পাঠিয়েছে, সেই ক্ষমতাই তাদের কুড়িয়ে আনবে। প্রথম কাজটিই দ্বিতীয়টির প্রমাণ। মুয়াসসারও একই সুতো ধরে: এই ছড়িয়ে পড়ার পর হিসাব ও প্রতিদানের জন্য কেবল তাঁরই কাছে তোমাদের জড়ো করা হবে।"
+          },
+          {
+            "en": "This is also why the verse sits where it does. Ibn Kathir, moving on to 67:25, takes the deniers' question, when is this promise, to be asking when this gathering after separation will come. The verse has already laid the ground for an answer, even though the timing is withheld; 67:26 says that knowledge is with Allah alone. Whoever accepts that he was spread across the earth by Someone has, in that very admission, already granted that the same Someone can bring him back.",
+            "bn": "আয়াতটি ঠিক এই জায়গায় কেন বসেছে, তাও এখান থেকে বোঝা যায়। ইবন কাসীর ৬৭:২৫-এ গিয়ে অবিশ্বাসীদের প্রশ্ন, এই প্রতিশ্রুতি কবে, পড়েন এভাবে: বিচ্ছেদের পর যে সমাবেশের খবর দিচ্ছ, তা কবে ঘটবে? সময়টা গোপন রাখা হলেও জবাবের ভিত্তি আয়াতটি আগেই দিয়ে রেখেছে। ৬৭:২৬ বলে, সে জ্ঞান কেবল আল্লাহর কাছে। যে মানুষ মেনে নেয় যে কেউ একজন তাকে পৃথিবীতে ছড়িয়ে দিয়েছেন, সে এই স্বীকারোক্তির ভেতরেই মেনে নিয়েছে যে সেই একজন তাকে ফিরিয়েও আনতে পারেন।"
+          },
+          {
+            "en": "For the reader, the argument is meant to be felt as well as followed. Scattering looks permanent from inside it: families divided by distance, people buried in places no one now visits, peoples who never met. The verse treats all of that as one half of a single movement. Nothing that was spread is lost to the One who spread it, and no distance between people is a distance from Him. Those who lie far apart on the earth will stand together at the reckoning.",
+            "bn": "পাঠকের জন্য যুক্তিটা শুধু বোঝার নয়, অনুভব করারও। ভেতর থেকে দেখলে বিক্ষিপ্ততাকে চিরস্থায়ী মনে হয়: দূরত্বে ভাগ হয়ে যাওয়া পরিবার, এমন জায়গায় দাফন হওয়া মানুষ যেখানে আর কেউ যায় না, কখনো দেখা না হওয়া নানা জাতি। আয়াতটি এ সবকিছুকে একটিমাত্র চলার অর্ধেক হিসেবে দেখে। যিনি ছড়িয়েছেন, তাঁর কাছ থেকে ছড়ানো কিছুই হারিয়ে যায় না। মানুষে মানুষে যত দূরত্বই থাকুক, তাঁর থেকে কেউ দূরে নয়। পৃথিবীতে যারা বহু দূরে দূরে শুয়ে আছে, হিসাবের দিন তারা একসঙ্গে দাঁড়াবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gathering With a Purpose",
+          "bn": "উদ্দেশ্য নিয়ে সমাবেশ"
+        },
+        "p": [
+          {
+            "en": "The commentators also say why people are gathered. Al-Qurtubi glosses the clause with a purpose: you are gathered so that He may repay each one for his deed. Al-Muyassar names the same two ends, the reckoning and the recompense, and at-Tabari names the place, the standing for the reckoning. As-Sa'di simply names the day: the Day of Resurrection. The gathering is not a reunion for its own sake. It is the occasion on which what was done in the places people were spread to is weighed.",
+            "bn": "কেন জড়ো করা হবে, সে কথাও তাফসীরকারেরা বলেন। কুরতুবী অংশটির ব্যাখ্যায় উদ্দেশ্য জুড়ে দেন: তোমাদের সমবেত করা হবে, যাতে তিনি প্রত্যেককে তার আমলের প্রতিদান দেন। মুয়াসসার একই দুই লক্ষ্যের নাম নেয়, হিসাব আর প্রতিদান। তাবারী নাম নেন জায়গার, হিসাবের জন্য দাঁড়ানোর স্থান। সা'দী সোজা দিনটির নাম বলেন: কিয়ামতের দিন। এ সমাবেশ নিছক মিলনের জন্য নয়। যেসব জায়গায় মানুষকে ছড়িয়ে দেওয়া হয়েছিল, সেখানে তারা যা করেছে, তা মাপা হবে এই দিনে।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none gives an occasion of revelation for it. The verse stands on its own words and its place in the surah. Its near twin is 23:79, which reads wa huwa alladhi dhara'akum fi l-ardi wa ilayhi tuhsharun, with and in place of say. The two verses keep the same pairing of spreading and gathering in two surahs, and in both it comes straight after a verse on hearing, sight and hearts.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জোড়েনি, কোনো শানে নুযূলও দেয়নি। আয়াতটি দাঁড়িয়ে আছে নিজের শব্দ আর সূরার ভেতরে নিজের অবস্থানের উপর। এর প্রায় যমজ আয়াত ২৩:৭৯: ওয়া হুয়াল্লাযী যারাআকুম ফিল আরদি ওয়া ইলাইহি তুহশারূন। পার্থক্য শুধু এটুকু যে সেখানে 'বলে দাও'-এর জায়গায় আছে 'আর'। দুই সূরায় ছড়ানো আর জড়ো করার জোড়াটি একই রকম, আর দুই জায়গাতেই ঠিক আগের আয়াতে আছে শোনা, দেখা ও অন্তরের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living Between Two Verbs",
+          "bn": "দুই কাজের মাঝখানে বসবাস"
+        },
+        "p": [
+          {
+            "en": "The verse gives a life two fixed points and leaves the middle to the one living it. Behind him is a placing he did not choose: a land, a language, a face, a family. Ahead of him is a gathering he cannot avoid. As-Sa'di fills the middle with commands, prohibitions and blessings, and al-Qurtubi names what happens at the end: each is repaid for his deed. Between the two, the reader is asked to make of his place something he would be glad to bring to the assembly.",
+            "bn": "আয়াতটি একটি জীবনকে দুটি স্থির বিন্দু দেয়, আর মাঝখানটা ছেড়ে দেয় যে বাঁচছে তার হাতে। পেছনে আছে এমন জায়গা, যা সে বেছে নেয়নি: দেশ, ভাষা, চেহারা, পরিবার। সামনে আছে এমন সমাবেশ, যা সে এড়াতে পারবে না। সা'দী মাঝখানটা ভরে দেন আদেশ, নিষেধ আর নিয়ামত দিয়ে। কুরতুবী বলে দেন শেষে কী হবে: প্রত্যেককে তার আমলের প্রতিদান দেওয়া হবে। এই দুইয়ের মাঝে পাঠকের কাছে চাওয়া হলো, নিজের জায়গাটাকে এমন কিছুতে পরিণত করা, যা নিয়ে সমাবেশে যেতে সে খুশি হবে।"
+          },
+          {
+            "en": "Read that way, the verse speaks gently as well as sternly. No corner of the earth is too remote to lie within the reach of the One who placed a person there, and no exile, move or loss takes anyone outside His gathering. The same verse that warned its first hearers also steadies anyone who feels scattered: he was put where he is by Someone, and he is on his way back to Him. The fitting response is to live in one's place with thanks, obedience and readiness.",
+            "bn": "এভাবে পড়লে আয়াতে সতর্কতার পাশাপাশি সান্ত্বনাও আছে। পৃথিবীর কোনো কোণ এত দূরে নয় যে, যিনি মানুষকে সেখানে রেখেছেন, তাঁর নাগালের বাইরে পড়ে। কোনো নির্বাসন, স্থানান্তর বা হারানো কাউকে তাঁর সমাবেশের বাইরে নিয়ে যায় না। যে আয়াত প্রথম শ্রোতাদের সতর্ক করেছিল, সেই আয়াতই নিজেকে ছিন্নভিন্ন মনে করা মানুষকে স্থির করে দেয়। কেউ একজন তাকে এখানে রেখেছেন, আর সে তাঁরই কাছে ফিরে চলেছে। তাই উপযুক্ত জবাব হলো, নিজের জায়গায় শোকর, আনুগত্য আর প্রস্তুতি নিয়ে বাঁচা।"
+          }
+        ]
+      }
+    ]
+  },
   "67:26": {
     "sections": [
       {
