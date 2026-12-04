@@ -611,6 +611,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "73:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Refusal, Then the Taking",
+          "bn": "আগে অস্বীকার, তারপর পাকড়াও"
+        },
+        "p": [
+          {
+            "en": "The verse closes a comparison that 73:15 opens. Speaking to the people of Makka, the surah has said that a messenger has been sent to them as a witness over them, just as a messenger was sent to Pharaoh. 73:16 then finishes the older half of the comparison in six Arabic words: fa-'asa Fir'awnu al-rasula, fa-akhadhnahu akhdhan wabila. Pharaoh disobeyed the messenger, so We seized him with a heavy seizure. The verse names no plague and no sea. It gives the bare sequence, refusal and then the taking.",
+            "bn": "৭৩:১৫ আয়াতে যে তুলনা শুরু হয়েছে, এ আয়াত তা শেষ করে। মক্কার লোকদের উদ্দেশে সূরাটি বলেছে, তাদের কাছে একজন রসূল পাঠানো হয়েছে তাদের উপর সাক্ষী করে, যেমন একজন রসূল পাঠানো হয়েছিল ফেরাউনের কাছে। তুলনার পুরনো অংশটা ৭৩:১৬ শেষ করে মাত্র ছয়টি আরবি শব্দে: ফাআসা ফিরআউনুর রসূলা, ফাআখাযনাহু আখযান ওয়াবীলা। ফেরাউন রসূলের নাফরমানি করল, তাই আমি তাকে ধরলাম ভারী এক ধরায়। কোনো মহামারির কথা নেই, সাগরের কথাও নেই। আছে শুধু ঘটনার কাঠামো: আগে অস্বীকার, তারপর পাকড়াও।"
+          },
+          {
+            "en": "The Muyassar reads the two verses as one continuous address to the people of Makka. We sent you Muhammad ﷺ as a witness over the disbelief and disobedience that came from you, as We sent Musa (AS) to the tyrant Pharaoh; Pharaoh denied Musa, did not believe in his message and disobeyed his command, so We destroyed him with a severe destruction. It then names the purpose: a warning against disobeying the Messenger Muhammad ﷺ, for fear that the disobedient be struck by what struck Pharaoh and his people. The particle fa carries that logic twice.",
+            "bn": "মুয়াসসার দুটি আয়াতকে পড়ে মক্কাবাসীর প্রতি একটানা এক সম্বোধন হিসেবে। তোমাদের কাছে আমি মুহাম্মাদ ﷺ-কে পাঠিয়েছি, তোমাদের কুফর আর নাফরমানির উপর সাক্ষী করে, যেমন পাঠিয়েছিলাম মূসা (আঃ)-কে জালিম ফেরাউনের কাছে। ফেরাউন মূসাকে মিথ্যা বলল, তাঁর রিসালাতে ঈমান আনল না, তাঁর আদেশ অমান্য করল। ফলে আমি তাকে কঠিনভাবে ধ্বংস করলাম। এরপর মুয়াসসার উদ্দেশ্যটাও বলে দেয়: এ হলো রসূল মুহাম্মাদ ﷺ-এর নাফরমানির বিরুদ্ধে সতর্কবাণী, যাতে নাফরমানের উপর সেই বিপদ না আসে, যা এসেছিল ফেরাউন ও তার লোকদের উপর। ফা অব্যয়টি এ যুক্তি দুবার বহন করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Messenger Already Named",
+          "bn": "আগেই যাঁর কথা এসেছে"
+        },
+        "p": [
+          {
+            "en": "The second mention of a messenger in the pair carries the definite article. 73:15 says rasulan, a messenger, without it; 73:16 says al-rasula, the messenger. Al-Qurtubi relays al-Mahdawi's explanation: the alif and lam entered al-rasul because the messenger had already been mentioned. He adds a parallel from letter writing, where the opening greeting was chosen as salamun 'alaykum and the closing one as al-salamu 'alaykum, the second, with its article, pointing back to the first.",
+            "bn": "জোড়ার দ্বিতীয়বার রসূল শব্দটি এসেছে নির্দিষ্টবাচক আলিফ-লাম নিয়ে। ৭৩:১৫ আয়াতে আছে রসূলান, একজন রসূল, আলিফ-লাম ছাড়া। ৭৩:১৬ আয়াতে আছে আর-রসূলা, সেই রসূল। কুরতুবী এখানে মাহদাবীর ব্যাখ্যা উদ্ধৃত করেন: রসূলের কথা আগেই এসে গেছে, তাই আলিফ-লাম যুক্ত হয়েছে। সঙ্গে তিনি চিঠি লেখার রীতি থেকে একটি নজির দেন। চিঠির শুরুর সালাম হিসেবে বেছে নেওয়া হয়েছে সালামুন আলাইকুম, আর শেষের সালাম আসসালামু আলাইকুম। শেষেরটা আলিফ-লাম নিয়ে প্রথমটার দিকেই ইশারা করে।"
+          },
+          {
+            "en": "At-Tabari glosses the same word with a short relative clause: the messenger whom We sent to him. Both explanations keep the reference tight. The verse is not speaking of messengers in general but of the one announced a verse earlier, the messenger sent to Pharaoh. The grammar holds the listener's attention on a single figure, so that when the comparison turns back to Makka, the single figure there, Muhammad ﷺ, stands in the matching place, sent as the other was sent.",
+            "bn": "একই শব্দের ব্যাখ্যায় তাবারী ছোট্ট একটি বাক্যাংশ জুড়ে দেন: যে রসূলকে আমি তার কাছে পাঠিয়েছিলাম। দুটি ব্যাখ্যাই ইশারাটাকে নির্দিষ্ট করে রাখে। আয়াতটি সাধারণভাবে রসূলদের কথা বলছে না। বলছে ঠিক আগের আয়াতে ঘোষিত সেই রসূলের কথা, যাঁকে ফেরাউনের কাছে পাঠানো হয়েছিল। ব্যাকরণ শ্রোতার চোখ একজনের উপরই আটকে রাখে। ফলে তুলনা যখন আবার মক্কার দিকে ফেরে, সেখানেও একজনই দাঁড়িয়ে থাকেন একই জায়গায়: মুহাম্মাদ ﷺ, যাঁকে পাঠানো হয়েছে যেমন পাঠানো হয়েছিল আগের জনকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised Among Them as a Child",
+          "bn": "শৈশব কেটেছিল তাদেরই মাঝে"
+        },
+        "p": [
+          {
+            "en": "Why this story, out of all the stories of earlier messengers? Al-Qurtubi records Muqatil's answer. Musa and Pharaoh are mentioned because the people of Makka looked down on Muhammad ﷺ and made light of him, since he had been born among them, just as Pharaoh looked down on Musa (AS) because he had raised him and Musa had grown up among them. Muqatil supports this with Pharaoh's own words in 26:18: did we not raise you among us as a child?",
+            "bn": "আগের নবীদের এত কাহিনি থাকতে এখানে এই কাহিনি কেন? কুরতুবী মুকাতিলের জবাব উদ্ধৃত করেন। মূসা ও ফেরাউনের কথা আনা হয়েছে, কারণ মক্কার লোকেরা মুহাম্মাদ ﷺ-কে তুচ্ছ জ্ঞান করত, তাঁকে হালকা চোখে দেখত। তাঁর জন্ম তো তাদেরই মাঝে। ঠিক তেমনি ফেরাউনও মূসা (আঃ)-কে তুচ্ছ করেছিল, কারণ সে-ই তাঁকে লালন-পালন করেছিল, আর তিনি বড় হয়েছিলেন তাদেরই মধ্যে। মুকাতিল এর পক্ষে আনেন ২৬:১৮ আয়াতে ফেরাউনের নিজের কথা: আমরা কি তোমাকে শিশু অবস্থায় আমাদের মাঝে লালন করিনি?"
+          },
+          {
+            "en": "On that reading the likeness lies in familiarity. A messenger who grew up in plain view can be dismissed precisely because he is known, and his childhood is held against his message. Pharaoh turned the years Musa (AS) had spent in his house into an argument, and the Makkans, in Muqatil's account, used the Prophet's ﷺ birth among them in the same way. In both cases the fault lies with the one who turned familiarity into contempt; the messenger delivered what he was sent with.",
+            "bn": "এই ব্যাখ্যায় মিলটা হলো চেনাজানায়। যে রসূল সবার চোখের সামনে বড় হয়েছেন, তাঁকে উড়িয়ে দেওয়া সহজ, কারণ সবাই তাঁকে চেনে। তাঁর শৈশবকেই দাঁড় করানো হয় তাঁর বার্তার বিরুদ্ধে। মূসা (আঃ) তার ঘরে যে বছরগুলো কাটিয়েছিলেন, ফেরাউন সেগুলোকেই যুক্তি বানিয়েছিল। মুকাতিলের বর্ণনায় মক্কাবাসীও নবী ﷺ-এর জন্ম তাদের মাঝে হওয়াকে একইভাবে ব্যবহার করেছিল। দুই ক্ষেত্রেই দোষ তার, যে চেনাজানাকে অবজ্ঞায় পরিণত করেছে। রসূল তো যা নিয়ে প্রেরিত হয়েছিলেন, তা পৌঁছে দিয়েছেন।"
+          },
+          {
+            "en": "Ibn Kathir draws a different conclusion from the comparison, framed as a warning: beware of denying this Messenger, lest what befell Pharaoh befall you, since Allah seized him with the seizure of One Mighty and Powerful. Then he adds a step: you are more deserving of ruin and destruction if you deny, because your Messenger is nobler and greater than Musa son of 'Imran. He notes that this last point is reported from Ibn 'Abbas and Mujahid, using the passive form of reporting.",
+            "bn": "ইবন কাসীর তুলনা থেকে অন্য একটি সিদ্ধান্ত টানেন, সতর্কবাণীর আকারে। এই রসূলকে মিথ্যা বলা থেকে সাবধান থাকো, নইলে ফেরাউনের যা হয়েছিল তোমাদেরও তা-ই হবে। আল্লাহ তাকে ধরেছিলেন মহাপরাক্রমশালী, সর্বশক্তিমানের ধরায়। এরপর তিনি আরেক ধাপ এগোন। তোমরা যদি মিথ্যা বলো, তবে ধ্বংস আর বিনাশের তোমরাই বেশি উপযুক্ত, কারণ তোমাদের রসূল ইমরানের পুত্র মূসার চেয়েও অধিক মর্যাদাবান ও মহান। শেষ কথাটি ইবন আব্বাস (রাঃ) ও মুজাহিদ থেকে বর্ণিত বলে তিনি উল্লেখ করেন, তবে 'বর্ণনা করা হয়' এই কর্মবাচ্য রূপে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Disobeying the Message Itself",
+          "bn": "নাফরমানি খোদ বার্তার সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Fa-'asa, he disobeyed, is explained by the commentators as more than a single act of defiance. Al-Qurtubi opens his comment with it: that is, he denied him and did not believe. As-Sa'di fills in what the messenger had brought: Allah sent Musa son of 'Imran to Pharaoh, who called him to Allah and commanded him to affirm His oneness; Pharaoh did not believe him, but rather disobeyed him. The Muyassar lists three verbs together: he denied Musa, did not believe in his message, and disobeyed his command.",
+            "bn": "ফাআসা, সে নাফরমানি করল। তাফসীরকারেরা একে একবারের অবাধ্য আচরণের চেয়ে বেশি কিছু হিসেবে ব্যাখ্যা করেন। কুরতুবী তাঁর আলোচনা শুরুই করেন এ দিয়ে: অর্থাৎ সে তাঁকে মিথ্যা বলল, ঈমান আনল না। রসূল কী নিয়ে এসেছিলেন, সা'দী তা খুলে বলেন। আল্লাহ ইমরানের পুত্র মূসাকে ফেরাউনের কাছে পাঠালেন। তিনি তাকে আল্লাহর দিকে ডাকলেন, তাওহীদের আদেশ দিলেন। ফেরাউন তাঁকে সত্য বলে মানল না, বরং তাঁর নাফরমানি করল। মুয়াসসার একসঙ্গে তিনটি ক্রিয়া সাজায়: সে মূসাকে মিথ্যা বলল, তাঁর রিসালাতে ঈমান আনল না, আর তাঁর আদেশ অমান্য করল।"
+          },
+          {
+            "en": "Read together, these glosses place the disobedience at the root, in the refusal of the message itself, and only then in the refusal of particular commands. The verse also keeps the roles distinct. The messenger delivered; the call to Allah and to His oneness reached Pharaoh in full. The verb belongs to Pharaoh alone, and the seizure is tied to his refusal by the particle fa, so then. As-Sa'di frames the whole verse as an address to its hearers: lest you disobey your Messenger and become like Pharaoh.",
+            "bn": "ব্যাখ্যাগুলো একসঙ্গে পড়লে বোঝা যায়, নাফরমানির শিকড় খোদ বার্তা প্রত্যাখ্যানে। নির্দিষ্ট আদেশ অমান্য করা আসে তার পরে। ভূমিকাগুলোও আয়াত আলাদা করে রাখে। রসূল পৌঁছে দিয়েছেন। আল্লাহর দিকে আর তাঁর একত্বের দিকে ডাক ফেরাউনের কাছে পুরোপুরি পৌঁছেছিল। ক্রিয়াটি কেবল ফেরাউনের। আর পাকড়াওকে তার প্রত্যাখ্যানের সঙ্গে বেঁধে দিয়েছে ফা অব্যয়টি, যার অর্থ ফলে। সা'দী গোটা আয়াতকে শ্রোতাদের প্রতি সম্বোধন হিসেবে পড়েন: সাবধান, তোমরা যেন তোমাদের রসূলের নাফরমানি করে ফেরাউনের মতো না হয়ে যাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Chains, One Word",
+          "bn": "চারটি সনদ, একটিই শব্দ"
+        },
+        "p": [
+          {
+            "en": "What kind of seizure? At-Tabari answers first in his own words: We seized him with a severe seizure, and destroyed him and those with him, all together. He then says that the people of interpretation said much the same, and gives his chains. From Ibn 'Abbas, through 'Ali from Mu'awiya: severe. From Mujahid, through Ibn Abi Najih: severe. From Qatada, by two routes, one through Sa'id and one through Ma'mar: severe. Four reports, and each gives the same single word, shadidan.",
+            "bn": "কেমন পাকড়াও? তাবারী প্রথমে নিজের ভাষায় জবাব দেন: আমি তাকে ধরলাম কঠিন ধরায়, আর তাকে ও তার সঙ্গের সবাইকে একসঙ্গে ধ্বংস করলাম। এরপর তিনি বলেন, তাফসীরের আলেমরাও প্রায় একই কথা বলেছেন, আর নিজের সনদগুলো পেশ করেন। ইবন আব্বাস (রাঃ) থেকে, আলী ও মুআবিয়ার সূত্রে: কঠিন। মুজাহিদ থেকে, ইবন আবী নাজীহের সূত্রে: কঠিন। কাতাদা থেকে দুটি পথে, একটি সাঈদের সূত্রে, অন্যটি মা'মারের সূত্রে: কঠিন। চারটি বর্ণনা, আর প্রতিটিতে একই শব্দ: শাদীদান।"
+          },
+          {
+            "en": "Ibn Kathir gives the same gloss with a longer list of names: Ibn 'Abbas, Mujahid, Qatada, as-Suddi and ath-Thawri all said that wabil here means severe. Al-Qurtubi likewise reports, from Ibn 'Abbas and Mujahid, that a wabil blow and a wabil punishment mean a severe one. As-Sa'di pairs the word with a second adjective, shadidan balighan, severe and far-reaching. On the core meaning, then, the sources fetched here agree. What the commentators go on to add are the shades the Arabic word brings with it.",
+            "bn": "ইবন কাসীরও একই অর্থ দেন, নামের তালিকা আরেকটু লম্বা করে: ইবন আব্বাস (রাঃ), মুজাহিদ, কাতাদা, সুদ্দী ও সাওরী, সবাই বলেছেন এখানে ওয়াবীল মানে কঠিন। কুরতুবীও ইবন আব্বাস (রাঃ) ও মুজাহিদ থেকে বর্ণনা করেন যে ওয়াবীল আঘাত আর ওয়াবীল শাস্তি মানে কঠিন আঘাত, কঠিন শাস্তি। সা'দী শব্দটির পাশে আরেকটি বিশেষণ জুড়ে দেন: শাদীদান বালীগান, কঠিন এবং চূড়ান্ত মাত্রার। তাহলে মূল অর্থে এখানে সংগৃহীত সব সূত্র একমত। তাফসীরকারেরা এরপর যা যোগ করেন, তা হলো আরবি শব্দটির সঙ্গে আসা নানা সূক্ষ্ম আভা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pasture That Does Not Agree",
+          "bn": "যে চারণভূমি সয় না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave wabil as a bare synonym. He roots it in an Arab expression, kala' mustawbal, said of pasture when it is not wholesome to graze, and he adds that food is spoken of in the same way. The image behind the seizure, on his account, is of something taken in that does not go down well. The severity he names first is thus given a texture: not only hard, but the kind of hardness that sits badly with the one who receives it.",
+            "bn": "তাবারী ওয়াবীলকে শুধু একটি সমার্থক শব্দ দিয়ে ছেড়ে দেন না। তিনি এর শিকড় খোঁজেন আরবদের একটি কথায়: কালা মুসতাওবাল। যে চারণভূমির ঘাস খেলে পশুর গায়ে সয় না, তাকে এ নামে ডাকা হয়। খাবারের বেলায়ও একই কথা বলা হয়, তিনি জানান। তাঁর ব্যাখ্যায় এই পাকড়াওয়ের পেছনের ছবিটা এমন কিছুর, যা ভেতরে নেওয়া হয়েছে অথচ হজম হয় না। প্রথমে তিনি যে কাঠিন্যের কথা বলেছেন, তা এভাবে একটা স্বাদ পায়। শুধু কঠিন নয়, বরং এমন কঠিন, যা গ্রহণকারীর ভেতরে গিয়ে বিঁধে থাকে।"
+          },
+          {
+            "en": "Al-Qurtubi gathers the same family of usages. Water that is wabil is heavy and unwholesome; pasture and food that are mustawbal are those that do not go down well; and to say that someone istawbala a thing means he did not find its outcome praiseworthy. He quotes Zuhayr on warriors who, having dealt death among themselves, then turned away to a kala' mustawbal mutawakhkham, a pasture unwholesome and heavy, and an unattributed line about tasting at last the bitterness of al-kala' al-wabil.",
+            "bn": "কুরতুবী একই শব্দপরিবারের ব্যবহারগুলো এক জায়গায় জড়ো করেন। ওয়াবীল পানি মানে ভারী, অস্বাস্থ্যকর পানি। মুসতাওবাল ঘাস বা খাবার মানে যা পেটে সয় না। আর কেউ কোনো কিছুকে ইসতাওবালা করল মানে, তার পরিণাম সে প্রশংসনীয় পায়নি। এখানে তিনি যুহাইরের কবিতা আনেন। যোদ্ধারা নিজেদের মধ্যে মৃত্যু বণ্টন শেষ করে ফিরে গেল কালা মুসতাওবাল মুতাওয়াখখামের দিকে, এমন চারণভূমিতে যা অস্বাস্থ্যকর ও ভারী। সঙ্গে আনেন কবির নাম ছাড়া একটি পঙক্তি, যাতে শেষমেশ আল-কালা আল-ওয়াবীলের তিক্ততা টের পাওয়ার কথা আছে।"
+          },
+          {
+            "en": "Al-Khansa' is cited for the phrase itself: on the day Bajila met the horsemen of Malik, it ate an akl wabil, a ruinous meal. Al-Qurtubi also records that al-wabil is a thick staff, quoting an unattributed line, and that it can mean a bundle of firewood, after which he cites a line of Tarafa. He lists these as usages of the word in Arabic and does not tie each one to the verse; what they share, on their surface, is weight.",
+            "bn": "শব্দবন্ধটির জন্য খানসার কবিতা উদ্ধৃত হয়েছে: যেদিন বাজীলা গোত্র মালিকের অশ্বারোহীদের মুখোমুখি হলো, সেদিন সে খেল আকলান ওয়াবীলা, এক সর্বনাশা আহার। কুরতুবী আরও জানান, আল-ওয়াবীল মানে মোটা লাঠিও। এর পক্ষে তিনি কবির নাম ছাড়া একটি পঙক্তি আনেন। শব্দটির আরেক অর্থ কাঠের আঁটি, আর তারপর তিনি তারাফার একটি পঙক্তি উদ্ধৃত করেন। এগুলোকে তিনি আরবি ভাষায় শব্দটির ব্যবহার হিসেবেই তালিকাভুক্ত করেন। প্রতিটিকে আলাদা করে আয়াতের সঙ্গে জোড়েন না। বাইরে থেকে দেখলে এদের সবার মধ্যে মিল একটাই: ভার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heavy, Coarse or Ruinous",
+          "bn": "ভারী, রূঢ়, নাকি বিনাশী"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's own first gloss is thaqilan shadidan, heavy and severe, and he sets several voices beside it. Al-Akhfash links the word to matar wabil, heavy rain, which he too explains as severe. Az-Zajjaj glosses it as thaqilan ghalizan, heavy and coarse, and says the downpour is called wabil from the same sense. A further view, introduced only with qila, it is said, takes it as muhlikan, ruinous, and the meaning becomes: We punished him with a coarse punishment.",
+            "bn": "কুরতুবীর নিজের প্রথম ব্যাখ্যা সাকীলান শাদীদান, ভারী ও কঠিন। এর পাশে তিনি আরও কয়েকজনের মত রাখেন। আখফাশ শব্দটিকে জোড়েন মাতারুন ওয়াবিল, অর্থাৎ মুষলধারার বৃষ্টির সঙ্গে, আর সেটাকেও তিনি ব্যাখ্যা করেন কঠিন বলে। যাজ্জাজের ব্যাখ্যা সাকীলান গালীযান, ভারী ও রূঢ়। তাঁর মতে মুষলধারার বৃষ্টিকে ওয়াবিল বলা হয় এই অর্থ থেকেই। আরেকটি মত আসে কেবল 'কীলা', অর্থাৎ 'বলা হয়' দিয়ে। সে মতে শব্দটির অর্থ মুহলিকান, বিনাশী। তখন অর্থ দাঁড়ায়: আমি তাকে রূঢ় শাস্তি দিলাম।"
+          },
+          {
+            "en": "Al-Baghawi joins two of these, shadidan thaqilan, severe and heavy, meaning We punished him with a coarse punishment, and he adds the aim of the verse: to make the disbelievers of Makka afraid. The commentators thus move between severity, weight, coarseness and ruin, and between rain, pasture and food as the picture behind the word. The texts fetched for this verse do not rank these meanings against each other, and this article leaves them side by side, each describing the seizure from a different side.",
+            "bn": "বাগাভী এর দুটিকে এক করেন: শাদীদান সাকীলান, কঠিন ও ভারী, অর্থাৎ আমি তাকে রূঢ় শাস্তি দিলাম। সঙ্গে তিনি আয়াতের উদ্দেশ্যও বলেন: মক্কার কাফিরদের ভয় দেখানো। তাফসীরকারেরা তাই ঘুরে ফেরেন কাঠিন্য, ভার, রূঢ়তা আর বিনাশের মধ্যে। শব্দের পেছনের ছবি হিসেবে কখনো আসে বৃষ্টি, কখনো চারণভূমি, কখনো খাবার। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এসব অর্থের মধ্যে কোনোটিকে অন্যটির উপর প্রাধান্য দেয় না। এ লেখাও সেগুলো পাশাপাশিই রেখে দেয়। প্রতিটি অর্থ একই পাকড়াওকে দেখায় ভিন্ন দিক থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Past the Water, Into the Fire",
+          "bn": "পানিতে শেষ নয়, আগুন পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd, in at-Tabari, gives the word a different centre. Al-wabil, he says, is evil, and the Arabs say of someone on whom evil follows evil, laqad awbala 'alayh, and they also say awbalta 'ala sharrik. He then applies it to Pharaoh: Allah was not content that he be drowned and punished, but went on until he was settled in a lasting punishment, until he is sent on to the Fire on the Day of Resurrection. On this reading, the seizure does not end at the water.",
+            "bn": "তাবারীর তাফসীরে ইবন যায়দ শব্দটির কেন্দ্র সরিয়ে আনেন অন্যখানে। তাঁর মতে আল-ওয়াবীল মানে অনিষ্ট। যার উপর একের পর এক অনিষ্ট নেমে আসে, তার সম্পর্কে আরবরা বলে, লাকাদ আওবালা আলাইহি। তারা আরও বলে, আওবালতা আলা শাররিক। এরপর তিনি কথাটা ফেরাউনের উপর প্রয়োগ করেন। তাকে ডুবিয়ে মারা আর শাস্তি দেওয়াতেই আল্লাহ ক্ষান্ত হননি। তাকে স্থায়ী শাস্তিতে স্থির করে রেখেছেন, যতদিন না কিয়ামতের দিন তাকে জাহান্নামের দিকে পাঠানো হয়। এ ব্যাখ্যায় পাকড়াও পানিতে এসে থেমে যায়নি।"
+          },
+          {
+            "en": "Ibn Kathir points to a parallel without arguing for it, 79:25: so Allah seized him with the exemplary punishment of al-akhira and al-ula. Ma'arif al-Qur'an, reading 73:14 to 73:19 together, puts the weight on this world. Allah seized Pharaoh with terrible severity right here, and the pagans of Makka, if they persisted, could be seized the same way in this world; and if no punishment came here, none could escape the Day that 73:17 goes on to describe, which turns children grey.",
+            "bn": "ইবন কাসীর তর্ক না করে শুধু একটি মিলের দিকে ইশারা করেন, ৭৯:২৫ আয়াত: ফলে আল্লাহ তাকে পাকড়াও করলেন আল-আখিরা ও আল-উলার দৃষ্টান্তমূলক শাস্তিতে। মাআরিফুল কুরআন ৭৩:১৪ থেকে ৭৩:১৯ পর্যন্ত একসঙ্গে পড়ে জোর দেয় এই দুনিয়ার উপর। আল্লাহ ফেরাউনকে এখানেই ভয়াবহ কঠোরতায় ধরেছিলেন। মক্কার মুশরিকরা জিদ ধরে থাকলে তাদেরও এই দুনিয়াতেই একইভাবে ধরা হতে পারে। আর দুনিয়ায় শাস্তি না এলেও সেদিন থেকে কেউ বাঁচবে না, যার কথা ৭৩:১৭ আয়াত সামনে বলে, যেদিন শিশুদের চুল পেকে যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Turned to the Hearer",
+          "bn": "প্রশ্নটা শ্রোতার দিকেই"
+        },
+        "p": [
+          {
+            "en": "The verse describes what the text describes: one ruler who refused one messenger, and the seizure that followed, set before the deniers of Makka as a warning to them. It names no one living and licenses nothing against any person, ruler or community today. The Muyassar calls Pharaoh al-taghiya, the tyrant, as a description of the man in this story, not as a label to fasten on anyone now. Nor do any of the commentaries fetched for this verse attach a hadith to it.",
+            "bn": "আয়াতটি বর্ণনা করে কেবল সেটুকু, যা পাঠে আছে: একজন শাসক, যে একজন রসূলকে প্রত্যাখ্যান করেছিল, আর তার পরে আসা পাকড়াও। মক্কার অস্বীকারকারীদের সামনে এটা রাখা হয়েছে তাদেরই জন্য সতর্কবাণী হিসেবে। আয়াতটি জীবিত কারও নাম নেয় না। আজকের কোনো মানুষ, শাসক বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না। মুয়াসসার ফেরাউনকে বলে আত-তাগিয়া, জালিম। এটা এই কাহিনির মানুষটির বর্ণনা, আজ কারও গায়ে সেঁটে দেওয়ার তকমা নয়। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীসও যুক্ত করেনি।"
+          },
+          {
+            "en": "What the verse does turn outward is a question. Every commentary read here frames it as addressed to its own hearers: beware of denying this Messenger, as Ibn Kathir has it, and lest you disobey your Messenger, as as-Sa'di puts it. The story is not offered so that a listener can locate Pharaoh in someone else. It is offered so that the listener asks whether the call that reached him has been answered with obedience, or with the refusal that the first clause of this verse records.",
+            "bn": "আয়াতটি বাইরের দিকে যা ছুড়ে দেয়, তা একটা প্রশ্ন। এখানে পড়া প্রতিটি তাফসীর একে তার নিজের শ্রোতাদের প্রতি সম্বোধন হিসেবে দেখে। ইবন কাসীরের ভাষায়, এই রসূলকে মিথ্যা বলা থেকে সাবধান। সা'দীর ভাষায়, তোমরা যেন তোমাদের রসূলের নাফরমানি না করো। কাহিনিটা এজন্য বলা হয়নি যে শ্রোতা অন্য কারও মধ্যে ফেরাউনকে খুঁজে বের করবে। বলা হয়েছে, যাতে শ্রোতা নিজেকে জিজ্ঞেস করে: যে ডাক আমার কাছে পৌঁছেছে, তার জবাব কি আমি দিয়েছি আনুগত্য দিয়ে, নাকি সেই প্রত্যাখ্যান দিয়ে, যার কথা এ আয়াতের প্রথম অংশেই লেখা?"
+          }
+        ]
+      }
+    ]
+  },
   "73:20": {
     "sections": [
       {

@@ -39889,6 +39889,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Right guidance is Allah's to give, not any person's to hand over; speak the truth plainly, ask Him for the hearts you love, and seek your own guidance from Him alone.",
     "lessonBn": "সঠিক পথ দেওয়ার মালিক আল্লাহ, কোনো মানুষ তা কারও হাতে তুলে দিতে পারে না। সত্য পরিষ্কার করে বলুন, প্রিয় মানুষদের হৃদয়ের জন্য তাঁর কাছে চান, আর নিজের হিদায়াতও কেবল তাঁর কাছেই খুঁজুন।"
+  },
+  "73:16": {
+    "reflectionEn": "Two short clauses carry the story: Pharaoh disobeyed the messenger, so We seized him with a heavy seizure. Nothing else of that long history is told here. The surah has just reminded the people of Makka that a messenger had come to them, as one once came to Pharaoh, and now it lets the old story finish in front of them. The word for the seizure carries the sense of food that will not go down well, something taken in that turns against the one who took it. Pharaoh heard the call and pushed it away, and the verse leaves its listeners to draw the line themselves. When a clear word from Allah reaches me, do I obey it, or look for a reason it does not apply to me?",
+    "reflectionBn": "পুরো কাহিনি এখানে দুটি ছোট বাক্যাংশে শেষ: ফেরাউন রসূলের নাফরমানি করল, তাই আমি তাকে ধরলাম কঠিন ধরায়। সেই দীর্ঘ ইতিহাসের আর কিছুই এখানে বলা হয়নি। ঠিক আগেই সূরাটি মক্কার লোকদের মনে করিয়ে দিয়েছে, তাদের কাছে একজন রসূল এসেছেন, যেমন একদিন এসেছিলেন ফেরাউনের কাছে। এবার পুরনো কাহিনিটা তাদের চোখের সামনেই শেষ হয়। ধরার জন্য যে শব্দ, তার ভেতরে আছে এমন খাবারের ভাব, যা পেটে সয় না। যা গ্রহণ করা হলো, তা-ই উল্টো ঘুরে দাঁড়ায় গ্রহণকারীর বিরুদ্ধে। ফেরাউন ডাক শুনেছিল, আর ঠেলে সরিয়ে দিয়েছিল। মিলটা টানার ভার আয়াত ছেড়ে দেয় শ্রোতার উপর। আল্লাহর কোনো স্পষ্ট কথা আমার কাছে পৌঁছালে আমি কি তা মেনে নিই, নাকি খুঁজি এমন কোনো কারণ, যাতে কথাটা আমার বেলায় খাটে না?",
+    "pointsEn": [
+      "When a clear instruction from Allah reaches me, what do I most often do with it: obey it, delay it, or explain it away?",
+      "Have I ever taken a reminder lightly only because the person who brought it is someone I know too well?",
+      "Which of my habits feels easy now but may leave a bitter aftertaste that I will have to live with later?",
+      "Do I read the stories of past peoples as news about others, or as a warning addressed to me?",
+      "When I hear of someone overtaken by consequences, do I sit in judgement on them, or check my own answer to the Messenger ﷺ?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোনো স্পষ্ট নির্দেশ আমার কাছে এলে বেশিরভাগ সময় আমি কী করি: মেনে নিই, ফেলে রাখি, নাকি ব্যাখ্যা দিয়ে পাশ কাটাই?",
+      "যে নসিহত করছে তাকে খুব ভালো করে চিনি বলেই কি কখনো তার কথাকে হালকাভাবে নিয়েছি?",
+      "আমার কোন অভ্যাসটা এখন সহজ লাগে, অথচ পরে এর তেতো স্বাদ নিয়েই হয়তো আমাকে বাঁচতে হবে?",
+      "আগের জাতিগুলোর কাহিনি আমি কি অন্যদের খবর হিসেবে পড়ি, নাকি আমার নিজের জন্য সতর্কবাণী হিসেবে?",
+      "কাউকে নিজের কাজের পরিণতিতে ধরা পড়তে শুনলে আমি কি তার বিচারে বসে যাই, নাকি রসূল ﷺ-এর ডাকে আমার নিজের জবাবটা যাচাই করি?"
+    ],
+    "lessonEn": "Answer the Messenger ﷺ with obedience while his message is still a reminder, before refusal becomes a seizure, as it did for Pharaoh.",
+    "lessonBn": "রসূল ﷺ-এর বার্তা যতক্ষণ নসিহত হয়ে আছে, ততক্ষণেই আনুগত্য দিয়ে তাঁর ডাকে সাড়া দিন। নইলে ফেরাউনের মতো অস্বীকারই একদিন কঠিন ধরা হয়ে আসে।"
   }
 };
 
