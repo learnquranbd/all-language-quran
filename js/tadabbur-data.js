@@ -42083,6 +42083,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Read a setback as one turn, not the end: believers before you were tested and the end was theirs, and the time given to wrongdoers is no release.",
     "lessonBn": "ধাক্কাকে শেষ নয়, একটা বাঁক হিসেবে দেখুন: আগের ঈমানদারেরাও পরীক্ষায় পড়েছিল আর শেষ ফল তাদেরই ছিল, আর অন্যায়কারীদের দেওয়া সময় তাদের রেহাই নয়।"
+  },
+  "3:149": {
+    "reflectionEn": "This verse comes straight after a portrait of believers who fought beside earlier prophets and did not give in. Now the other half of the lesson: if you obey those who disbelieve, they will turn you back on your heels, and you will turn over as losers. The picture is of someone walking forward who is made to walk backwards, to where he began. It seldom happens in one step. A piece of advice is taken here, a doubt accepted there, a voice trusted in matters of faith that never wished that faith well. The very next verse gives the answer: rather, Allah is your Protector, and He is the best of helpers. Whose counsel am I taking about my religion, and which way is it walking me?",
+    "reflectionBn": "এ আয়াতের ঠিক আগে আছে আগের নবীদের সঙ্গীদের ছবি। তাঁরা নবীর পাশে দাঁড়িয়ে লড়েছেন, ভেঙে পড়েননি। এবার শিক্ষার বাকি অর্ধেক: তোমরা যদি কাফিরদের কথা মেনে চলো, তারা তোমাদের উল্টো দিকে ফিরিয়ে দেবে, আর তোমরা ক্ষতিগ্রস্ত হয়ে ফিরবে। ছবিটা এমন একজনের, যে সামনে হাঁটছিল, অথচ তাকে পিছু হাঁটিয়ে আবার শুরুর জায়গায় নিয়ে যাওয়া হচ্ছে। কাজটা সাধারণত এক ধাপে হয় না। এখানে একটা পরামর্শ মেনে নেওয়া, ওখানে একটা সন্দেহ মনে ঢুকতে দেওয়া। দ্বীনের ব্যাপারে এমন কারও কথায় ভরসা করা, যে এই ঈমানের ভালো কখনো চায়নি। ঠিক পরের আয়াতেই জবাব: বরং আল্লাহই তোমাদের অভিভাবক, আর তিনিই শ্রেষ্ঠ সাহায্যকারী। আমার দ্বীনের ব্যাপারে আমি কার পরামর্শ নিচ্ছি, আর সে আমাকে কোন দিকে হাঁটাচ্ছে?",
+    "pointsEn": [
+      "Whose voice do I listen to most on matters of faith, and does that voice want my faith to grow?",
+      "Is there a doubt I picked up from someone that has moved me back a step without my noticing?",
+      "When a loss shakes me, do I turn towards Allah, or towards whoever offers the easiest way out?",
+      "What changes in my day if I truly take Allah as my Protector and the best of helpers?",
+      "How can I keep fair and kind dealings with people while never handing them the steering of my religion?"
+    ],
+    "pointsBn": [
+      "ঈমানের ব্যাপারে আমি সবচেয়ে বেশি কার কথা শুনি? সেই মানুষটি কি চায় আমার ঈমান বাড়ুক?",
+      "কারও কাছ থেকে পাওয়া এমন কোনো সন্দেহ কি আছে, যা আমার অজান্তেই আমাকে এক ধাপ পিছিয়ে দিয়েছে?",
+      "কোনো ক্ষতি যখন আমাকে নাড়িয়ে দেয়, তখন আমি কি আল্লাহর দিকে ফিরি, নাকি সবচেয়ে সহজ রাস্তা দেখানো লোকটির দিকে?",
+      "আল্লাহকে সত্যিই অভিভাবক আর শ্রেষ্ঠ সাহায্যকারী বলে মেনে নিলে আমার দিনটা কোথায় কোথায় বদলে যায়?",
+      "মানুষের সঙ্গে ন্যায্য ও সদয় লেনদেন বজায় রেখেও দ্বীনের হাল কারও হাতে তুলে না দিয়ে আমি কীভাবে চলতে পারি?"
+    ],
+    "lessonEn": "Never let those who reject the faith steer your religion; take Allah as your Protector, and notice small steps backwards before they become a turning on your heels.",
+    "lessonBn": "যারা ঈমানকে অস্বীকার করে, তাদের হাতে নিজের দ্বীনের হাল তুলে দেবেন না। আল্লাহকে অভিভাবক মানুন, আর ছোট ছোট পিছু হটাকে চিনে ফেলুন, উল্টো দিকে ফিরে যাওয়ার আগেই।"
   }
 };
 

@@ -8627,6 +8627,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:149": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Steadfast, a Warning",
+          "bn": "অবিচলদের পরেই সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha alladhina amanu in tuti'u alladhina kafaru yaruddukum 'ala a'qabikum fa-tanqalibu khasirin: O you who believe, if you obey those who disbelieve, they will turn you back on your heels, and you will turn over as losers. Twelve Arabic words, placed straight after the portrait in 3:146 to 3:148 of devoted men who fought beside earlier prophets and did not weaken. Al-Qurtubi names the link: once Allah had commanded the believers to follow those who went before as helpers of the prophets, He warned them against obeying the disbelievers.",
+            "bn": "ইয়া আইয়ুহাল্লাযীনা আমানূ ইন তুতী'উল্লাযীনা কাফারূ ইয়ারুদ্দূকুম 'আলা আ'কাবিকুম ফাতানকালিবূ খাসিরীন: হে ঈমানদারগণ, তোমরা যদি কাফিরদের আনুগত্য করো, তারা তোমাদের পেছনের দিকে ফিরিয়ে দেবে, আর তোমরা ক্ষতিগ্রস্ত হয়ে ফিরে যাবে। আরবিতে মাত্র বারোটি শব্দ। এর ঠিক আগে ৩:১৪৬ থেকে ৩:১৪৮ আয়াতে আছে সেই নিবেদিত মানুষদের ছবি, যাঁরা আগের নবীদের পাশে থেকে লড়েছেন, দুর্বল হননি। কুরতুবী যোগসূত্রটা বলে দেন। নবীদের আগেকার সাহায্যকারীদের অনুসরণের আদেশ দেওয়ার পর আল্লাহ মুমিনদের কাফিরদের আনুগত্য থেকে সাবধান করলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the pair the same way. The verses before told the believers to follow the men of Allah; this verse tells them not to act on the advice of those set against Islam, and to stay on guard against them. At-Tabari begins with the address itself and spells out what believing means here: you who have affirmed Allah and His Messenger in Allah's promise and His threat, His command and His prohibition. The warning is aimed at people who have already accepted all four.",
+            "bn": "মাআরিফুল কুরআনও আয়াত দুটিকে একসঙ্গে পড়ে। আগের আয়াতগুলো বলেছিল আল্লাহর লোকদের অনুসরণ করতে। এ আয়াত বলছে, যারা ইসলামের বিরুদ্ধে দাঁড়িয়েছে তাদের পরামর্শে কাজ কোরো না, আর তাদের ব্যাপারে সজাগ থাকো। তাবারী শুরু করেন সম্বোধন থেকেই, আর এখানে ঈমান আনার মানে খুলে বলেন: যারা আল্লাহ ও তাঁর রসূলকে সত্য বলে মেনেছে আল্লাহর ওয়াদা ও হুঁশিয়ারিতে, তাঁর আদেশ ও নিষেধে। সতর্কবাণীটা তাই তাদের উদ্দেশে, যারা এই চারটি জিনিস আগেই মেনে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Warning Names",
+          "bn": "সতর্কবাণীর লক্ষ্য কারা"
+        },
+        "p": [
+          {
+            "en": "Who are those who disbelieve here? At-Tabari answers in his own voice: those who denied the prophethood of your Prophet Muhammad ﷺ, of the Jews and the Christians, in what they command you and forbid you. He supports it with Ibn Jurayj, who explained the verse as: do not take the Jews and the Christians as advisers on your religion, and do not believe them in anything of your religion. Al-Baghawi opens with the same identification, the Jews and the Christians, before giving a second view.",
+            "bn": "এখানে কাফির বলতে কারা? তাবারী নিজের ভাষায় উত্তর দেন: ইহুদি ও খ্রিস্টানদের মধ্যে যারা তোমাদের নবী মুহাম্মাদ ﷺ-এর নবুওয়াত অস্বীকার করেছে, তারা তোমাদের যা করতে বলে আর যা থেকে বারণ করে, সে বিষয়ে। এর পক্ষে তিনি আনেন ইবন জুরাইজের ব্যাখ্যা: ইহুদি-খ্রিস্টানদের তোমাদের দ্বীনের ব্যাপারে উপদেষ্টা বানিয়ো না, আর তোমাদের দ্বীনের কোনো বিষয়ে তাদের কথা সত্য বলে মেনো না। বাগাভীও শুরু করেন একই পরিচয় দিয়ে, ইহুদি ও খ্রিস্টান। তারপর তিনি দ্বিতীয় একটি মত আনেন।"
+          },
+          {
+            "en": "A second line of reports points at Makkah. At-Tabari records from as-Suddi: if you obey Abu Sufyan, he will turn you back as disbelievers. Al-Qurtubi gives this reading first and without qualification: the idolaters of the Arabs, Abu Sufyan and his companions. Only then does he add, under the words it was said, that the Jews and the Christians are meant. Neither argues the other reading away.",
+            "bn": "আরেক ধারার বর্ণনা ইঙ্গিত করে মক্কার দিকে। তাবারী সুদ্দী থেকে উল্লেখ করেন: তোমরা যদি আবূ সুফিয়ানের কথা মেনে চলো, সে তোমাদের কাফির বানিয়ে ফিরিয়ে দেবে। কুরতুবী এই মতটিকেই প্রথমে রাখেন, কোনো শর্ত ছাড়া: আরবের মুশরিকরা, অর্থাৎ আবূ সুফিয়ান ও তার সঙ্গীরা। এরপর 'বলা হয়েছে' কথাটি জুড়ে তিনি আনেন ইহুদি-খ্রিস্টানদের মত। কেউই অন্যের মতটিকে খণ্ডন করতে যাননি।"
+          },
+          {
+            "en": "The third reading is given from 'Ali (RA), by both al-Qurtubi and al-Baghawi: the hypocrites are meant, for what they said to the believers at the moment of the rout. The two record his wording differently. In al-Qurtubi the hypocrites say: go back to the religion of your fathers. In al-Baghawi they say: go back to your brothers and enter their religion. Ma'arif al-Qur'an sets the verse in the same hour, after the rumour of the Prophet's death, with the hypocrites proposing a return to the old faith.",
+            "bn": "তৃতীয় মতটি আলী (রাঃ)-এর সূত্রে, কুরতুবী ও বাগাভী দুজনেই তা এনেছেন: এখানে উদ্দেশ্য মুনাফিকরা, পরাজয়ের মুহূর্তে মুমিনদের তারা যা বলেছিল সেই কারণে। দুজনের কাছে কথাটার ভাষা আলাদা। কুরতুবীর বর্ণনায় মুনাফিকরা বলে: তোমাদের বাপ-দাদার ধর্মে ফিরে যাও। বাগাভীর বর্ণনায় বলে: তোমাদের ভাইদের কাছে ফিরে যাও, তাদের ধর্মে ঢুকে পড়ো। মাআরিফুল কুরআনও আয়াতটিকে সেই সময়েই রাখে। নবী ﷺ-এর মৃত্যুর গুজব ছড়ানোর পর মুনাফিকরা পুরনো ধর্মে ফিরে যাওয়ার প্রস্তাব দিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Groups, Left Unsettled",
+          "bn": "চার দল, মীমাংসা ছাড়াই"
+        },
+        "p": [
+          {
+            "en": "The later commentators widen the circle rather than choose within it. Al-Muyassar names all four groups at once: those who denied My divinity and did not believe in My messengers, of the Jews, the Christians, the hypocrites and the idolaters. As-Sa'di speaks of the disbelievers among the hypocrites and the idolaters. Ibn Kathir, opening the verse, says Allah warns His believing servants against obeying the disbelievers and the hypocrites. Each list is shorter or longer, but none of them drops the hypocrites.",
+            "bn": "পরের যুগের তাফসীরকারেরা এর মধ্য থেকে একটি বেছে না নিয়ে বরং পরিধিটা বড় করেছেন। মুয়াসসার চারটি দলের নামই একসঙ্গে নেয়: যারা আমার উলূহিয়্যাত অস্বীকার করেছে আর আমার রসূলদের উপর ঈমান আনেনি, ইহুদি, খ্রিস্টান, মুনাফিক ও মুশরিকদের মধ্য থেকে। সা'দী বলেন মুনাফিক ও মুশরিকদের মধ্যকার কাফিরদের কথা। ইবন কাসীর আলোচনার শুরুতেই বলেন, আল্লাহ তাঁর মুমিন বান্দাদের সাবধান করছেন কাফির ও মুনাফিকদের আনুগত্য থেকে। কারও তালিকা ছোট, কারও বড়। তবে মুনাফিকদের কেউ বাদ দেননি।"
+          },
+          {
+            "en": "This article leaves the question where the commentators leave it: each reading has its supporters, and the texts fetched settle nothing between them. What the readings share matters more. In all of them, the people to be obeyed stand outside the faith the believers have just been urged to hold, and their advice would take the believers out of it. The words given to the hypocrites belong to that hour and those speakers; they license no such label for any person living today.",
+            "bn": "প্রশ্নটা তাফসীরকারেরা যেখানে রেখেছেন, এ লেখাও সেখানেই রাখছে। প্রতিটি মতের পক্ষে লোক আছে, আর হাতে আসা পাঠগুলো কোনোটির পক্ষে রায় দেয় না। এর চেয়ে জরুরি হলো মতগুলোর মিলের জায়গাটা। প্রতিটি মতেই যাদের আনুগত্যের কথা উঠছে, তারা সেই ঈমানের বাইরে, যা আঁকড়ে থাকার কথা মুমিনদের এইমাত্র বলা হলো। আর তাদের পরামর্শ মুমিনদের সেই ঈমান থেকেই বের করে নিয়ে যেত। মুনাফিকদের মুখে যে কথা বসানো হয়েছে, তা ওই সময়ের, ওই বক্তাদের। আজকের কোনো মানুষের গায়ে এমন তকমা লাগানোর অনুমতি এ থেকে মেলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obedience in Which Matters",
+          "bn": "কোন বিষয়ে আনুগত্য"
+        },
+        "p": [
+          {
+            "en": "The verb is tuti'u, you obey, and the commentators ask: obey them in what? At-Tabari's answer: in what they command you and what they forbid you, so that you accept their opinion in it, and take them as sincere advisers in what they claim to be advising you about. He then states the verse's purpose: by it Allah forbids the people of faith to obey the people of disbelief in their opinions, and to seek their counsel in their religions. Al-Muyassar keeps the same frame: in what they command you and forbid you.",
+            "bn": "ক্রিয়াটি তুতী'ঊ, তোমরা আনুগত্য করো। তাফসীরকারেরা জানতে চান, কোন বিষয়ে আনুগত্য? তাবারীর উত্তর: তারা যা করতে বলে আর যা থেকে বারণ করে, সে বিষয়ে। অর্থাৎ সেখানে তাদের মতকে মেনে নেওয়া, আর যে ব্যাপারে তারা নিজেদের তোমাদের হিতাকাঙ্ক্ষী বলে দাবি করে, সে ব্যাপারে তাদের আন্তরিক উপদেষ্টা বলে ধরে নেওয়া। এরপর তিনি আয়াতের উদ্দেশ্য বলে দেন। এর মাধ্যমে আল্লাহ ঈমানদারদের নিষেধ করছেন কুফরের লোকদের মতামতের আনুগত্য করতে, আর দ্বীনের ব্যাপারে তাদের পরামর্শ চাইতে। মুয়াসসারও একই কাঠামোয় থাকে: তারা যা করতে বলে আর যা থেকে বারণ করে।"
+          },
+          {
+            "en": "Ibn Jurayj, in at-Tabari's report, puts the limit in plain words twice: on your religion, and in anything of your religion. Ma'arif al-Qur'an says that at that moment the believers were told not to listen to them, not to make them a party to their own consultations, and not to follow any advice they gave. In each case the counsel in question is counsel about the faith itself: what to believe, whether to hold on, which way to turn when the ground shakes.",
+            "bn": "তাবারীর বর্ণনায় ইবন জুরাইজ সীমাটা দুবার সোজা ভাষায় বলেন: তোমাদের দ্বীনের ব্যাপারে, আর তোমাদের দ্বীনের যেকোনো বিষয়ে। মাআরিফুল কুরআন সেই মুহূর্তের কথা বলতে গিয়ে জানায়, মুমিনদের বলা হয়েছিল তাদের কথায় কান না দিতে, নিজেদের পরামর্শসভায় তাদের শরিক না করতে, আর তাদের দেওয়া কোনো পরামর্শ না মানতে। প্রতিটি ক্ষেত্রেই আলোচ্য পরামর্শটা ঈমান নিয়েই। কী বিশ্বাস করব, টিকে থাকব কি না, মাটি কেঁপে উঠলে কোন দিকে ফিরব।"
+          },
+          {
+            "en": "That limit should be kept as the commentators keep it. None of the commentaries fetched for this verse reads it as a ban on every dealing with people of another faith, on buying and selling, or on neighbourliness. The obedience warned against is the kind that ends in being turned back on the heels: taking their view of your religion as your own. To stretch the verse further than its commentators stretched it would be to put words into it.",
+            "bn": "সীমাটা তাফসীরকারেরা যেভাবে রেখেছেন, সেভাবেই রাখা উচিত। এ আয়াতের জন্য যেসব তাফসীর হাতে এসেছে, তার কোনোটিই একে অন্য ধর্মের মানুষের সঙ্গে সব রকম লেনদেনের উপর নিষেধাজ্ঞা হিসেবে পড়েনি। কেনাবেচা বা প্রতিবেশীসুলভ আচরণের কথা এখানে নেই। যে আনুগত্য থেকে সাবধান করা হচ্ছে, তার শেষ পরিণতি পেছনের দিকে ফিরে যাওয়া। অর্থাৎ নিজের দ্বীন সম্পর্কে তাদের মতকে নিজের মত বানিয়ে নেওয়া। তাফসীরকারেরা আয়াতটিকে যতদূর টেনেছেন, তার বাইরে টানলে আয়াতের মুখে এমন কথা বসানো হয়, যা সে বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walked Back to the Start",
+          "bn": "পিছু হেঁটে শুরুর জায়গায়"
+        },
+        "p": [
+          {
+            "en": "Yaruddukum 'ala a'qabikum: they will turn you back on your heels. The commentators agree on where the backward walk ends. At-Tabari says they will carry you into apostasy after faith, into disbelief in Allah, His signs and His Messenger after Islam. Al-Baghawi says they will return you to the first state of your affair, associating partners with Allah. Al-Qurtubi gives it in a single phrase: to disbelief. Three phrasings, and one destination.",
+            "bn": "ইয়ারুদ্দূকুম 'আলা আ'কাবিকুম: তারা তোমাদের পেছনের দিকে ফিরিয়ে দেবে। এই পিছু হাঁটা কোথায় গিয়ে থামে, সে ব্যাপারে তাফসীরকারেরা একমত। তাবারী বলেন, তারা তোমাদের ঈমানের পর মুরতাদ হওয়ার দিকে নিয়ে যাবে, ইসলামের পর আল্লাহ, তাঁর আয়াত আর তাঁর রসূলকে অস্বীকারের দিকে। বাগাভী বলেন, তারা তোমাদের প্রথম অবস্থায় ফিরিয়ে নেবে, আল্লাহর সঙ্গে শিরকে। কুরতুবী বলেন এক কথায়: কুফরের দিকে। তিনটি ভিন্ন ভাষা, গন্তব্য একটাই।"
+          },
+          {
+            "en": "The heels have already appeared five verses earlier, in 3:144, whose readings are discussed in its own article. Here the grammar adds something. In 3:144 the believers are asked whether they themselves would turn back, inqalabtum. In this verse there are two verbs and two agents. First yaruddukum: they turn you back, so the push comes from outside. Then fa-tanqalibu: and you turn over, so the believers complete the movement. The loss is begun by others and finished by oneself.",
+            "bn": "পেছনের দিকে ফিরে যাওয়ার ছবিটা পাঁচ আয়াত আগে ৩:১৪৪-এ একবার এসেছে, আর তার পাঠভেদ নিয়ে সে আয়াতের নিজের লেখায় আলোচনা আছে। এখানে ব্যাকরণ নতুন কিছু যোগ করে। ৩:১৪৪-এ মুমিনদের জিজ্ঞেস করা হয়েছিল, তোমরা নিজেরাই কি ফিরে যাবে, ইনকালাবতুম? এ আয়াতে ক্রিয়া দুটি, কর্তাও দুজন। প্রথমে ইয়ারুদ্দূকুম, তারা তোমাদের ফিরিয়ে দেবে। ধাক্কাটা আসে বাইরে থেকে। তারপর ফাতানকালিবূ, আর তোমরা উল্টে ফিরবে। চলাটা শেষ করে মুমিনরা নিজেই। ক্ষতির শুরু অন্যের হাতে, শেষ নিজের হাতে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains why such a turning is seldom noticed. The real aim of the opponents of Islam, it says, is to separate Muslims from their faith by planting suspicion, sometimes openly and sometimes covertly. The covert way is designed to lessen the love and honour of Islam in the heart little by little, until a person's position has reversed. It draws the conclusion plainly: those who aim to push Muslims into loss cannot be their friends, even if they claim to be.",
+            "bn": "এমন ফিরে যাওয়া কেন সাধারণত টেরই পাওয়া যায় না, মাআরিফুল কুরআন তা ব্যাখ্যা করে। তার কথায়, ইসলামের বিরোধীদের আসল লক্ষ্য সন্দেহ ঢুকিয়ে মুসলিমদের ঈমান থেকে আলাদা করা। কখনো খোলাখুলি, কখনো গোপনে। গোপন পথটা এমনভাবে সাজানো, যাতে অন্তর থেকে ইসলামের ভালোবাসা আর সম্মান একটু একটু করে কমে, শেষে মানুষটির অবস্থানই উল্টে যায়। উপসংহারও সেখানে সোজা: যারা মুসলিমদের ক্ষতির দিকে ঠেলে দিতে চায়, তারা নিজেদের বন্ধু দাবি করলেও বন্ধু হতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cheated in the Exchange",
+          "bn": "লেনদেনে ঠকে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-tanqalibu khasirin: and you turn over as losers. At-Tabari unpacks the word in a run of phrases: perishing, having lost your own selves, having strayed from your religion, with your world and your Hereafter gone. He then cites Ibn Ishaq on the verse: that is, turned back from your religion, so that your world and your Hereafter both go. On this reading the loss reaches past this life into the next.",
+            "bn": "ফাতানকালিবূ খাসিরীন: আর তোমরা ক্ষতিগ্রস্ত হয়ে ফিরবে। তাবারী শব্দটিকে কয়েকটি কথায় খুলে বলেন: ধ্বংসপ্রাপ্ত, নিজেদেরই হারিয়ে ফেলা, নিজের দ্বীন থেকে পথ হারানো, আর দুনিয়া ও আখিরাত দুটোই হাতছাড়া। এরপর তিনি আয়াতটির ব্যাপারে ইবন ইসহাকের কথা আনেন: অর্থাৎ দ্বীন থেকে ফিরে যাওয়া, ফলে তোমাদের দুনিয়া আর আখিরাত দুটোই চলে যায়। এই পাঠে ক্ষতিটা এই জীবন পেরিয়ে পরের জীবন পর্যন্ত গিয়ে পৌঁছায়।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both gloss khasirin with a single word, maghbunin. It is the word for someone who has been cheated in a trade, who handed over more than he received. The believers would have exchanged a faith they had been guided to for the opinion of people who wished them no good, and found the bargain empty when it was too late to undo. Al-Muyassar names the end in two phrases: a manifest loss and a certain ruin.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই খাসিরীন-এর ব্যাখ্যা দেন এক শব্দে, মাগবূনীন। শব্দটা এমন মানুষের জন্য, যে কেনাবেচায় ঠকেছে, যা পেয়েছে তার চেয়ে বেশি দিয়ে ফেলেছে। হেদায়াত পেয়ে যে ঈমান তারা পেয়েছিল, তা দিয়ে কিনে নিত এমন লোকদের মত, যারা তাদের ভালো চায় না। আর যখন ফেরানোর উপায় নেই, তখন দেখত লেনদেনটা ফাঁকা। মুয়াসসার পরিণতির নাম দেয় দুই কথায়: সুস্পষ্ট ক্ষতি আর নিশ্চিত ধ্বংস।"
+          },
+          {
+            "en": "As-Sa'di explains why the bargain could only go one way. If the believers obeyed these people, he says, the advisers would want nothing for them but harm, since their aim is to return them to the disbelief whose end is disappointment and loss. Ibn Kathir's opening sentence makes the same point from the other side: obeying them brings ruin in this world and the Hereafter. The loser, then, has traded away what mattered most.",
+            "bn": "লেনদেনটা কেন এক দিকেই যেত, সা'দী তা বুঝিয়ে দেন। তাঁর কথায়, মুমিনরা যদি এদের কথা মানত, এই পরামর্শদাতারা তাদের জন্য অনিষ্ট ছাড়া আর কিছুই চাইত না। কারণ তাদের উদ্দেশ্য মুমিনদের সেই কুফরে ফিরিয়ে নেওয়া, যার শেষ ব্যর্থতা আর ক্ষতি। ইবন কাসীরের প্রথম বাক্যও অন্য দিক থেকে একই কথা বলে: তাদের আনুগত্য দুনিয়া ও আখিরাতে ধ্বংস ডেকে আনে। তাহলে এই ক্ষতিগ্রস্ত মানুষটি নিজের সবচেয়ে দামি জিনিসটাই হাতছাড়া করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rather, a Better Protector",
+          "bn": "বরং আরও উত্তম অভিভাবক"
+        },
+        "p": [
+          {
+            "en": "The next verse, 3:150, opens with bal, rather: bal Allahu mawlakum wa huwa khayru n-nasirin, rather, Allah is your Protector, and He is the best of helpers. Ibn Kathir reads it as the positive half of the same command: Allah tells the believers to obey Him, take Him as their protector, seek His aid and trust in Him. Ma'arif al-Qur'an adds that even if their opponents offer plans of help, the believers should not follow them against the commands of Allah and the Messenger.",
+            "bn": "পরের আয়াত ৩:১৫০ শুরু হয় বাল দিয়ে, অর্থাৎ বরং: বালিল্লাহু মাওলাকুম ওয়া হুয়া খাইরুন নাসিরীন, বরং আল্লাহই তোমাদের অভিভাবক, আর তিনিই শ্রেষ্ঠ সাহায্যকারী। ইবন কাসীর একে একই আদেশের ইতিবাচক অর্ধেক হিসেবে পড়েন। আল্লাহ মুমিনদের বলছেন তাঁরই আনুগত্য করতে, তাঁকেই অভিভাবক বানাতে, তাঁরই সাহায্য চাইতে আর তাঁরই উপর ভরসা রাখতে। মাআরিফুল কুরআন যোগ করে, বিরোধীরা সাহায্যের কোনো পরিকল্পনা নিয়ে এলেও আল্লাহ ও রসূলের হুকুমের বিরুদ্ধে গিয়ে মুমিনরা তা মানবে না।"
+          },
+          {
+            "en": "The word mawla was spoken on the same field. In al-Bara's long report of Uhud in Sahih al-Bukhari (4043), when Abu Sufyan boasted of al-'Uzza, the Prophet ﷺ told his Companions to reply: Say: Allah is our Helper and you have no helper. In Arabic the reply is Allahu mawlana wa la mawla lakum. The 3:139 article gives the exchange in full; it is placed here only for the shared word, not as this verse's occasion. Al-Bukhari placed the report in his Sahih.",
+            "bn": "মাওলা শব্দটা একই রণক্ষেত্রে উচ্চারিত হয়েছিল। সহীহ বুখারীতে (৪০৪৩) উহুদ নিয়ে বারা (রাঃ)-এর দীর্ঘ বর্ণনায় আছে, আবূ সুফিয়ান যখন উযযা নিয়ে গর্ব করল, নবী ﷺ সাহাবীদের জবাব দিতে বললেন: বলো, আল্লাহ আমাদের সাহায্যকারী, আর তোমাদের কোনো সাহায্যকারী নেই। আরবিতে জবাবটি আল্লাহু মাওলানা ওয়া লা মাওলা লাকুম। পুরো কথোপকথনটি ৩:১৩৯ আয়াতের লেখায় আছে। এখানে তা আনা হলো শুধু শব্দটির মিলের জন্য, এ আয়াতের নাযিলের প্রেক্ষাপট হিসেবে নয়। বুখারী বর্ণনাটি তাঁর সহীহ গ্রন্থে স্থান দিয়েছেন।"
+          },
+          {
+            "en": "On 3:151, which promises terror in the disbelievers' hearts, Ibn Kathir cites from the Two Sahihs the report of Jabir ibn 'Abdullah (RA) on five things given to the Prophet ﷺ, the first of them help through fear at a month's distance; al-Bukhari records it as hadith 335. It belongs to 3:151, not to this verse. None of the commentaries fetched attaches a hadith to 3:149 itself, and no occasion of revelation for it is established in them beyond the setting at Uhud.",
+            "bn": "৩:১৫১ আয়াত কাফিরদের অন্তরে ভয় ঢেলে দেওয়ার প্রতিশ্রুতি দেয়। সেখানে ইবন কাসীর দুই সহীহ গ্রন্থ থেকে জাবির ইবন আব্দুল্লাহ (রাঃ)-এর বর্ণনা আনেন, নবী ﷺ-কে দেওয়া পাঁচটি জিনিস নিয়ে। তার প্রথমটি এক মাসের দূরত্ব পর্যন্ত ভয়ের মাধ্যমে সাহায্য। বুখারী এটি ৩৩৫ নম্বর হাদীস হিসেবে এনেছেন। হাদীসটি ৩:১৫১-এর, এ আয়াতের নয়। হাতে আসা কোনো তাফসীরই ৩:১৪৯-এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি। উহুদের প্রেক্ষাপটের বাইরে এর নাযিলের আলাদা কোনো কারণও সেগুলোতে প্রতিষ্ঠিত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Counsel Steers the Faith",
+          "bn": "ঈমানের হাল কার পরামর্শে"
+        },
+        "p": [
+          {
+            "en": "It needs saying plainly. The verse describes what its text describes: a warning given to believers in the days around Uhud, about groups the commentators identify in different ways. It licenses nothing against any living person or community, and it is no warrant for a present-day political reading about whom a country or a party may deal with. The commentaries fetched speak of counsel on religion, of opinions that would carry believers out of their faith.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা এর পাঠে আছে: উহুদের সময়ে মুমিনদের দেওয়া এক সতর্কবাণী, এমন কিছু দল নিয়ে, যাদের পরিচয় তাফসীরকারেরা ভিন্ন ভিন্নভাবে দিয়েছেন। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কোনো দেশ বা দল কার সঙ্গে সম্পর্ক রাখবে, সে বিষয়ে আজকের রাজনৈতিক পাঠ বানানোর ভিত্তিও এটি নয়। হাতে আসা তাফসীরগুলো কথা বলে দ্বীনের ব্যাপারে পরামর্শ নিয়ে, এমন মত নিয়ে যা মুমিনদের ঈমান থেকেই বের করে নিত।"
+          },
+          {
+            "en": "Within that limit the verse still asks something of every reader. Whose view of the faith am I absorbing, from what I read, watch and hear? Does that voice wish my faith well, or does it wear down its love and honour a little at a time, as Ma'arif al-Qur'an describes? The verse's own grammar leaves the final step with the believer: others may push, but it is the believer who turns over.",
+            "bn": "সেই সীমার ভেতরেও আয়াতটি প্রত্যেক পাঠকের কাছে কিছু চায়। যা পড়ি, দেখি আর শুনি, তা থেকে ঈমান সম্পর্কে কার দৃষ্টিভঙ্গি আমি নিজের ভেতরে নিচ্ছি? সেই কণ্ঠ কি আমার ঈমানের ভালো চায়? নাকি মাআরিফুল কুরআন যেমন বলেছে, অন্তর থেকে ঈমানের ভালোবাসা আর সম্মান একটু একটু করে ক্ষইয়ে দেয়? আয়াতের নিজের ব্যাকরণ শেষ ধাপটা মুমিনের হাতেই রাখে। অন্যরা ধাক্কা দিতে পারে, কিন্তু উল্টে ফেরে মুমিন নিজেই।"
+          },
+          {
+            "en": "And the verse does not end the matter on fear. Its answer comes at once in 3:150: Allah is your Protector, and He is the best of helpers. The believers were not asked to find their footing alone; they were told whose counsel to take instead. A believer who weighs every voice against that voice has a way to notice a backward step early, and to turn again towards Him, who does not abandon.",
+            "bn": "আর আয়াতটি বিষয়টাকে ভয়ের উপর শেষ করে না। জবাব আসে সঙ্গে সঙ্গে, ৩:১৫০-এ: আল্লাহই তোমাদের অভিভাবক, আর তিনিই শ্রেষ্ঠ সাহায্যকারী। মুমিনদের একা নিজের পায়ের জমি খুঁজে নিতে বলা হয়নি। বরং বলে দেওয়া হলো, এর বদলে কার কথা নিতে হবে। যে মুমিন প্রতিটি কণ্ঠকে সেই এক কণ্ঠের সঙ্গে মিলিয়ে দেখে, সে পিছু হটার প্রথম ধাপটাই টের পায়। আর আবার মুখ ফেরাতে পারে তাঁর দিকে, যিনি কখনো ছেড়ে যান না।"
+          }
+        ]
+      }
+    ]
+  },
   "3:152": {
     "sections": [
       {
