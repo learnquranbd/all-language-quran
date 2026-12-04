@@ -40865,6 +40865,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Denial of the truth often begins as a habit of crossing limits; guard the small limits, and the heart stays able to hear.",
     "lessonBn": "সত্য অস্বীকার অনেক সময় শুরু হয় সীমা ডিঙানোর অভ্যাস থেকে। ছোট সীমাগুলো রক্ষা করুন, তাহলে মন সত্য শোনার ক্ষমতা হারাবে না।"
+  },
+  "92:18": {
+    "reflectionEn": "The verse spends four words on the person kept far from the Fire: he gives his wealth, purifying himself. It says nothing about the size of the gift, or who saw it. It names the giving and what the giving does to the giver. The commentators hear in that purifying a cleansing from sins, a wish to be pure before Allah rather than to be seen, and a self and a wealth made clean together. One of them draws a warning from it as well: a generous gift that leaves a debt unpaid or a family unprovided for does not purify. So the verse puts two questions to every gift. Whom is it for? And what did I already owe before I gave it?",
+    "reflectionBn": "আগুন থেকে যাকে দূরে রাখা হবে, তার পরিচয় আয়াতটি দেয় মাত্র চারটি শব্দে: সে নিজের সম্পদ দান করে, নিজেকে পবিত্র করতে। দানের পরিমাণ কত, কে দেখল, সে কথা নেই। আছে শুধু দেওয়াটা, আর দেওয়াটা দাতার ভেতরে কী করে, সেটা। তাফসীরকারেরা এই পবিত্রতার ভেতরে কয়েকটি জিনিস দেখেন: গুনাহ থেকে ধুয়ে যাওয়া, মানুষকে দেখানোর বদলে আল্লাহর কাছে পবিত্র হতে চাওয়া, আর নিজের সঙ্গে নিজের সম্পদও পাক হয়ে যাওয়া। তাঁদের একজন এখান থেকে একটা সতর্কবাণীও বের করেন। যে দান করতে গিয়ে দেনা পড়ে থাকে বা পরিবারের খরচ আটকে যায়, সে দান মানুষকে পবিত্র করে না। তাই প্রতিটি দানের সামনে আয়াতটি দুটি প্রশ্ন রাখে। দানটা কার জন্য? আর দেওয়ার আগে আমার ঘাড়ে কী পাওনা আগে থেকেই ছিল?",
+    "pointsEn": [
+      "The last time I gave something, would I have given it the same way if no one had ever found out?",
+      "Is there a debt, a family need or another due that my voluntary giving is quietly pushing aside?",
+      "Do I think of what I give as a loss to my wealth, or as what makes me and the rest of it clean?",
+      "Which gift this month could I make so quietly that only Allah knows of it?",
+      "When praise follows my generosity, do I notice that part of me was waiting for it?"
+    ],
+    "pointsBn": [
+      "শেষবার যা দান করেছি, কেউ কোনোদিন জানতে না পারলেও কি ঠিক সেভাবেই দিতাম?",
+      "কোনো দেনা, পরিবারের কোনো প্রয়োজন বা অন্য কোনো হক কি আমার নফল দানের আড়ালে চুপচাপ পিছিয়ে পড়ছে?",
+      "যা দিই, তাকে কি আমি সম্পদের ক্ষতি ভাবি, নাকি এমন কিছু ভাবি যা আমাকে আর বাকি সম্পদকে পাক করে?",
+      "এ মাসে কোন দানটা এমন নীরবে করতে পারি, যা শুধু আল্লাহই জানবেন?",
+      "দানের পর প্রশংসা এলে কি টের পাই যে মনের একটা অংশ সেটার অপেক্ষাতেই ছিল?"
+    ],
+    "lessonEn": "Give from your wealth to be made pure before Allah, not to be seen, and settle what you owe before you give what is extra.",
+    "lessonBn": "মানুষকে দেখাতে নয়, আল্লাহর কাছে পবিত্র হতে নিজের সম্পদ থেকে দান করুন, আর নফল দেওয়ার আগে যা পাওনা তা আগে মিটিয়ে দিন।"
   }
 };
 

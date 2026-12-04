@@ -619,6 +619,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "92:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "Named by What He Does",
+          "bn": "পরিচয় তার কাজে"
+        },
+        "p": [
+          {
+            "en": "Wa-sayujannabuha al-atqa: and the most God-fearing will be kept away from it. 92:17 makes that promise in two words, and 92:18 at once says who is meant: alladhi yu'ti malahu yatazakka, the person who gives his wealth, purifying himself. Four Arabic words, and the portrait is drawn entirely through money. The person spared the Fire is introduced by what he does with what he owns, and by what that doing does to him.",
+            "bn": "ওয়া সাইউজান্নাবুহাল আতকা: সবচেয়ে মুত্তাকি মানুষটিকে তা থেকে দূরে রাখা হবে। ৯২:১৭ এই প্রতিশ্রুতি দেয় দুটি শব্দে। ৯২:১৮ সঙ্গে সঙ্গে জানিয়ে দেয় লোকটি কে: আল্লাযী ইউতী মালাহু ইয়াতাযাক্কা, যে নিজের সম্পদ দান করে, নিজেকে পবিত্র করতে। আরবিতে মাত্র চারটি শব্দ, আর পুরো ছবিটা আঁকা হয়েছে সম্পদ দিয়ে। আগুন থেকে বেঁচে যাওয়া মানুষটিকে চেনানো হচ্ছে তার হাতের সম্পদ দিয়ে সে কী করে তা দিয়ে, আর সেই কাজ তাকে কী বানায় তা দিয়ে।"
+          },
+          {
+            "en": "The verse stands inside a pair of portraits. 92:15 and 92:16 have just named the most wretched one, who denied and turned away; this verse answers him with a giver. What follows completes the line: 92:19 says the gift repays no favour owed to anyone, and 92:20 names the face of his Lord as its only aim. Those verses carry their own discussion. This one stays with the act and its first purpose: giving, and being made pure by it.",
+            "bn": "আয়াতটি দুটি ছবির মাঝখানে দাঁড়িয়ে। ৯২:১৫ ও ৯২:১৬ সবেমাত্র চরম হতভাগার কথা বলেছে, যে অস্বীকার করেছে আর মুখ ফিরিয়ে নিয়েছে। এ আয়াত তার জবাবে সামনে আনে একজন দাতাকে। পরের আয়াতগুলো ছবিটা পূর্ণ করে। ৯২:১৯ বলে, এ দান কারও কোনো অনুগ্রহের বদলা নয়। ৯২:২০ জানায়, তার একমাত্র লক্ষ্য রবের চেহারা। সে আলোচনা ওই আয়াতগুলোর। এখানে কথা থাকবে কাজটা আর তার প্রথম উদ্দেশ্য নিয়ে: দান করা, আর সেই দানে পবিত্র হওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rights He Made Binding",
+          "bn": "আল্লাহর ধার্য করা হক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses yu'ti malahu as giving his wealth in this world in the rights of Allah which He made binding on him. That is a definite reading. On his account the giver of this verse is first of all someone who pays what is owed: the dues Allah has placed on wealth, met in this life while there is still time to meet them. His gloss names obligation, and the purifying he goes on to describe follows from that giving.",
+            "bn": "তাবারী ইউতী মালাহু-র ব্যাখ্যা দেন এভাবে: দুনিয়াতে সে নিজের সম্পদ দেয় আল্লাহর সেই সব হকে, যা আল্লাহ তার উপর বাধ্যতামূলক করেছেন। ব্যাখ্যাটা নির্দিষ্ট। তাঁর হিসাবে এ আয়াতের দাতা সবার আগে এমন মানুষ, যে পাওনা পরিশোধ করে। সম্পদের উপর আল্লাহ যে দায় রেখেছেন, সময় থাকতে এই জীবনেই সে তা আদায় করে। তাঁর ব্যাখ্যায় প্রথমে আসে ফরজ দায়, আর যে পবিত্রতার কথা তিনি পরে বলেন, তা আসে এই দেওয়া থেকেই।"
+          },
+          {
+            "en": "Others word it more widely. Ibn Kathir, in the Arabic and in the English abridgement alike, says he spends his wealth in obedience to his Lord, and Ma'arif al-Qur'an uses almost the same words. The Muyassar's verb is yabdhul: he gives his wealth freely, without holding back. Between them the commentators cover the whole range of giving, from the due that cannot be skipped to the open-handed gift that no law requires, and the verse's plain wording carries all of it.",
+            "bn": "অন্যরা কথাটা আরও খোলা রাখেন। ইবন কাসীর আরবি মূলে এবং ইংরেজি সংক্ষেপে একই কথা বলেন: সে রবের আনুগত্যে নিজের সম্পদ খরচ করে। মাআরিফুল কুরআনের ভাষাও প্রায় এক। মুয়াসসার ক্রিয়া বেছে নেয় ইয়াবযুলু, মানে মন খুলে, হাত না গুটিয়ে দেয়। সব মিলিয়ে দানের পুরো পরিসরটাই তাঁদের কথায় ধরা পড়ে। একদিকে এমন পাওনা, যা বাদ দেওয়ার উপায় নেই। অন্যদিকে এমন উদার দান, যা কোনো বিধান চায় না। আয়াতের সরল শব্দ দুটোকেই ধারণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Giving Washes",
+          "bn": "দানে যা ধুয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "Yatazakka is the verse's last word, and at-Tabari reads it as the effect of the gift: yatatahhar, he is purified, by giving that, from his sins. The wealth goes out, and something goes out of the giver with it. As-Sa'di says much the same but places it in the giver's intention: his aim in the giving is to purify his self and to cleanse it of sins and of faults. The faults are as-Sa'di's addition, a wider net than sins alone.",
+            "bn": "ইয়াতাযাক্কা আয়াতের শেষ শব্দ। তাবারী একে পড়েন দানের ফল হিসেবে: ইয়াতাতাহহারু, ওই দানের মাধ্যমে সে নিজের গুনাহ থেকে পবিত্র হয়। সম্পদ হাত থেকে বেরিয়ে যায়, আর তার সঙ্গে দাতার ভেতর থেকেও কিছু বেরিয়ে যায়। সা'দীর কথাও কাছাকাছি, তবে তিনি একে রাখেন দাতার নিয়তে। দানের পেছনে তার উদ্দেশ্য নিজেকে পবিত্র করা, গুনাহ আর দোষত্রুটি থেকে নিজেকে সাফ করা। দোষত্রুটির কথাটা সা'দীর সংযোজন। শুধু গুনাহর চেয়ে তাঁর জাল আরও বড়।"
+          },
+          {
+            "en": "Ibn Kathir widens the object further. In his Arabic, the giver spends in obedience to his Lord to purify his self and his wealth and whatever Allah has granted him of religion and of the world. Three things are cleansed by one act: the person, the property he gave from, and everything else he has been given, faith included. The English abridgement keeps all three. Read this way, a gift does not shrink what remains; it is what makes what remains clean.",
+            "bn": "ইবন কাসীর পবিত্রতার পরিধি আরও বাড়ান। তাঁর আরবি ভাষ্যে দাতা রবের আনুগত্যে খরচ করে নিজেকে পাক করতে, নিজের সম্পদ পাক করতে, আর দ্বীন ও দুনিয়ার যা কিছু আল্লাহ তাকে দিয়েছেন তা পাক করতে। একটি কাজে তিনটি জিনিস পবিত্র হয়: মানুষটি নিজে, যে সম্পদ থেকে সে দিল সেই সম্পদ, আর ঈমানসহ তাকে দেওয়া বাকি সব। ইংরেজি সংক্ষেপেও তিনটিই আছে। এভাবে পড়লে দান বাকি সম্পদকে ছোট করে না। বাকি যা থাকে, দানই তাকে পাক করে।"
+          },
+          {
+            "en": "The Muyassar takes a different turn. Its rendering of this verse is that he spends his wealth ibtigha' al-mazid min al-khayr, seeking more of the good. Where the others hear cleansing in yatazakka, the Muyassar hears increase. The two need not compete. The word zakat comes from the same root, and both ideas live in the commentaries on this verse: the giver is cleansed of what weighs on him, and he grows in the good he is seeking.",
+            "bn": "মুয়াসসার একটু অন্য দিকে যায়। এ আয়াতের অর্থ সে বলে এভাবে: সে নিজের সম্পদ খরচ করে আরও বেশি কল্যাণের খোঁজে, ইবতিগাআল মাযীদি মিনাল খাইর। অন্যরা ইয়াতাযাক্কা শব্দে শোনেন পবিত্রতা, মুয়াসসার শোনে বৃদ্ধি। দুই পাঠের মধ্যে বিরোধ নেই। যাকাত শব্দটিও এসেছে একই ধাতু থেকে। এ আয়াতের তাফসীরে দুটো ভাবনাই পাশাপাশি আছে। দাতার উপর যা বোঝা হয়ে আছে তা ধুয়ে যায়, আর যে কল্যাণ সে খুঁজছে তাতে সে বেড়ে ওঠে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not for Show or Repute",
+          "bn": "লোক দেখানো বা সুনামের জন্য নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi give the same gloss almost word for word: he seeks to be zaki, pure, in Allah's sight, and does not seek by it riya' or sum'a. Riya' is giving in order to be seen; sum'a is giving in order to be heard of, so that the story of the gift travels. Al-Qurtubi finishes the sentence: rather, he gives it in charity seeking by it the face of Allah the Exalted. Purity in this reading is measured where Allah sees, not where people do.",
+            "bn": "কুরতুবী আর বাগাভী প্রায় হুবহু একই ব্যাখ্যা দেন: সে চায় আল্লাহর কাছে যাকি, অর্থাৎ পবিত্র হতে। এ দিয়ে সে রিয়া বা সুমআ চায় না। রিয়া মানে মানুষকে দেখানোর জন্য দেওয়া। সুমআ মানে লোকমুখে শোনানোর জন্য দেওয়া, যাতে দানের গল্প ছড়িয়ে পড়ে। কুরতুবী বাক্যটা শেষ করেন এভাবে: বরং সে আল্লাহ তাআলার চেহারা চেয়ে সদকা করে। এই পাঠে পবিত্রতার মাপ হয় আল্লাহ যেখানে দেখেন সেখানে, মানুষ যেখানে দেখে সেখানে নয়।"
+          },
+          {
+            "en": "So two readings of yatazakka sit side by side. At-Tabari makes the purifying the result of the gift; al-Qurtubi, al-Baghawi and as-Sa'di make it the giver's aim. They combine rather than clash. A gift aimed at being pure before Allah is the kind that purifies. Both verbs, yu'ti and yatazakka, are in the imperfect, the form Arabic uses for what is ongoing, so the portrait is of a way of living with wealth, not of one famous donation.",
+            "bn": "তাহলে ইয়াতাযাক্কা শব্দের দুটি পাঠ পাশাপাশি দাঁড়ায়। তাবারীর কাছে পবিত্রতা দানের ফল। কুরতুবী, বাগাভী আর সা'দীর কাছে তা দাতার লক্ষ্য। দুটো একে অপরকে কাটে না, বরং মিলে যায়। আল্লাহর কাছে পবিত্র হওয়ার লক্ষ্যে যে দান, সেটাই মানুষকে পবিত্র করে। ইউতী আর ইয়াতাযাক্কা, দুটো ক্রিয়াই আরবির অসম্পূর্ণ কালে, যা চলমান কিছু বোঝায়। তাই ছবিটা কোনো একটি বিখ্যাত দানের নয়। ছবিটা একটা জীবনধারার: হাতে সম্পদ থাকলে মানুষ কীভাবে বাঁচে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Extra Costs the Due",
+          "bn": "নফল যখন ফরজকে ঠেলে দেয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a rule out of the verse, and it is the most practical line in the commentaries gathered here. Because the aim of the giving is to be purified, he says, if recommended spending involves leaving an obligation undone, such as a debt or the maintenance owed to dependants, then it is not lawful. Indeed, he adds, the gift itself is rejected according to many of the scholars. His reason is short: a person is not purified by a recommended act that makes him miss an obligatory one.",
+            "bn": "সা'দী এ আয়াত থেকে একটি বিধান বের করেন। এখানে জড়ো করা তাফসীরগুলোর মধ্যে এটিই সবচেয়ে হাতে-কলমে কাজের কথা। তাঁর যুক্তি: দানের লক্ষ্য যেহেতু পবিত্র হওয়া, তাই নফল খরচ করতে গিয়ে যদি কোনো ফরজ দায় বাদ পড়ে, যেমন দেনা কিংবা পরিবারের ভরণপোষণ, তবে সে খরচ শরীয়তসম্মত নয়। তিনি আরও বলেন, অনেক আলেমের মতে এমন দান ফিরিয়ে দেওয়া হয়, কবুল হয় না। কারণটা তিনি অল্প কথায় দেন: যে নফল আমল ফরজকে হাতছাড়া করায়, তা দিয়ে মানুষ পবিত্র হয় না।"
+          },
+          {
+            "en": "The rule cuts against a familiar kind of generosity, the kind that is loud abroad and short at home. A donation made while a creditor waits, or while a family goes without what it is owed, looks like this verse from the outside and fails its test from the inside. As-Sa'di's rule sits well beside at-Tabari's gloss, which read the giving itself as the rights Allah made binding. What is given beyond those rights purifies only when what was owed has been met.",
+            "bn": "বিধানটা চেনা এক ধরনের উদারতার বিরুদ্ধে যায়। বাইরে সে দানবীর, ঘরে টানাটানি। পাওনাদার অপেক্ষা করছে, কিংবা পরিবার তার প্রাপ্য পাচ্ছে না, এমন অবস্থায় যে দান, বাইরে থেকে তা এই আয়াতের মতোই দেখায়। কিন্তু ভেতরের পরীক্ষায় সে টেকে না। সা'দীর বিধানটা তাবারীর ব্যাখ্যার পাশে ভালোই মানায়। তাবারী তো দানটাকেই পড়েছিলেন আল্লাহর ধার্য করা হক হিসেবে। সেই হকের বাইরে যা দেওয়া হয়, তা পবিত্র করে কেবল তখনই, যখন পাওনাগুলো আগে মেটানো হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Most Fearing, or Simply Fearing",
+          "bn": "সবচেয়ে মুত্তাকি, নাকি মুত্তাকি"
+        },
+        "p": [
+          {
+            "en": "The verse describes al-atqa, a form that normally means the most God-fearing, and Ma'arif al-Qur'an takes it that way: atqa is the superlative and signifies the person of taqwa at its height. Al-Qurtubi records another view from some of the scholars of meanings, ahl al-ma'ani. They hold that al-atqa and al-ashqa here mean simply at-taqi and ash-shaqi, the God-fearing and the wretched, with the form af'al standing in the place of the plain adjective.",
+            "bn": "আয়াতে আছে আল-আতকা শব্দটি। এই গঠনের সাধারণ অর্থ সবচেয়ে বেশি আল্লাহভীরু। মাআরিফুল কুরআন সেভাবেই নেয়: আতকা শব্দটি তুলনার সর্বোচ্চ রূপ, অর্থাৎ তাকওয়ার চূড়ায় থাকা মানুষ। কুরতুবী আরেকটি মত উল্লেখ করেন অর্থতত্ত্বের কিছু আলেমের, যাঁদের বলা হয় আহলুল মাআনী। তাঁদের মতে এখানে আল-আতকা ও আল-আশকা মানে শুধু আত-তাকী ও আশ-শাকী, অর্থাৎ আল্লাহভীরু আর হতভাগা। আফআল গঠনটি এখানে সাধারণ বিশেষণের জায়গায় বসেছে।"
+          },
+          {
+            "en": "The argument, as al-Qurtubi gives it, cites a line by the poet Tarafa in which awhad means simply one, alone, and two familiar phrases: Allahu akbar in the sense of kabir, great, and 30:27, wa-huwa ahwanu 'alayh, in the sense of hayyin, easy. The difference touches who stands under 92:18. Read as a superlative, the verse praises the height of fear and giving; read plainly, it speaks to every God-fearing giver. As for al-ashqa, 92:15 and 92:16 describe him as the text describes him, and that licenses nothing against any living person or community.",
+            "bn": "কুরতুবী যুক্তিটা যেভাবে তুলে ধরেন, তাতে আছে কবি তারাফার একটি পঙ্‌ক্তি, যেখানে আওহাদ মানে শুধু একা, একজন। আরও আছে দুটি পরিচিত দৃষ্টান্ত। আল্লাহু আকবার, অর্থ কাবীর, মহান। আর ৩০:২৭ আয়াতের ওয়া হুয়া আহওয়ানু আলাইহি, অর্থ হাইয়িন, সহজ। এই পার্থক্যের সঙ্গে জড়িয়ে আছে প্রশ্নটা: ৯২:১৮ কাদের কথা বলে। সর্বোচ্চ রূপ ধরলে আয়াতটি প্রশংসা করে ভয় আর দানের চূড়াকে। সাধারণ অর্থে পড়লে কথাটা প্রত্যেক আল্লাহভীরু দাতার। আর আল-আশকা প্রসঙ্গে: ৯২:১৫ ও ৯২:১৬ তার যে বর্ণনা দেয়, তা কেবল সেই বর্ণনাই। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Foremost Under General Words",
+          "bn": "সাধারণ শব্দের প্রথম সারিতে"
+        },
+        "p": [
+          {
+            "en": "Many commentators name a person here. Al-Baghawi says the giver is Abu Bakr as-Siddiq, in the saying of all. Ibn Kathir, in the English abridgement, reports that many scholars of tafsir held these verses came down about Abu Bakr and that some even mentioned a consensus. He then makes his own point: the wording of the verses is general, and Abu Bakr is the first and foremost of this Ummah to have these qualities. These are their statements, reported as theirs.",
+            "bn": "অনেক তাফসীরকার এখানে একজন মানুষের নাম নেন। বাগাভী বলেন, এই দাতা আবু বকর সিদ্দীক (রাঃ), আর এটা সবার কথা। ইবন কাসীর ইংরেজি সংক্ষেপে জানান, তাফসীরের অনেক আলেম বলেছেন এ আয়াতগুলো আবু বকরকে নিয়ে নাযিল হয়েছে, আর কেউ কেউ ঐকমত্যের কথাও বলেছেন। তারপর তিনি নিজের কথা যোগ করেন: আয়াতগুলোর শব্দ সাধারণ, আর এই উম্মতের মধ্যে এসব গুণ যাঁর মধ্যে সবার আগে ও সবচেয়ে বেশি ছিল, তিনি আবু বকর। এগুলো তাঁদের বক্তব্য, তাঁদের নামেই বলা হলো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws the same distinction in its own terms: the wording gives good news in general to anyone who spends in Allah's cause in a state of faith, while the occasion of revelation points to Abu Bakr in particular. It cites Ibn Abi Hatim from 'Urwa, through Mazhari, on his buying and freeing seven persecuted Muslims. Al-Baghawi gives reports of those freed, Bilal among them, through Ibn al-Zubayr, Ibn Ishaq and Sa'id ibn al-Musayyib, without a grading. The articles on 92:7 and 92:20 take those reports up.",
+            "bn": "মাআরিফুল কুরআন নিজের ভাষায় একই পার্থক্য টানে। শব্দের দিক থেকে সুসংবাদটা সাধারণ, ঈমানের সঙ্গে আল্লাহর পথে যে-ই খরচ করে তার জন্য। আর নাযিলের প্রেক্ষাপট বিশেষভাবে আবু বকরের দিকে ইঙ্গিত করে। মাআরিফ মাযহারীর সূত্রে ইবন আবী হাতিম থেকে উরওয়ার বর্ণনা আনে, নির্যাতিত সাতজন মুসলিমকে তিনি কিনে মুক্ত করেছিলেন। বাগাভী ইবনুয যুবাইর, ইবন ইসহাক আর সাঈদ ইবনুল মুসাইয়িবের সূত্রে মুক্তিপ্রাপ্তদের বর্ণনা আনেন, বিলালও তাঁদের একজন। তিনি কোনো মান নির্ণয় করেননি। ৯২:৭ ও ৯২:২০ আয়াতের প্রবন্ধে সেসব বর্ণনা এসেছে।"
+          },
+          {
+            "en": "Ibn Kathir adds one scene that shows the quality from the other side. On the day of al-Hudaybiyya, 'Urwa ibn Mas'ud, chief of Thaqif, told Abu Bakr that were it not for a debt he owed him and had not repaid, he would have answered him; and Abu Bakr, Ibn Kathir says, was angered at being told so. Ibn Kathir reads it as the mark of a man who did not count his kindness as a debt others owed him, the quality 92:19 goes on to name.",
+            "bn": "ইবন কাসীর একটি দৃশ্য যোগ করেন, যেখানে গুণটা দেখা যায় উল্টো দিক থেকে। হুদায়বিয়ার দিন সাকীফ গোত্রের সর্দার উরওয়া ইবন মাসঊদ আবু বকরকে বললেন, আপনার কাছে আমার একটা ঋণ আছে যা এখনো শোধ করিনি; সেটা না থাকলে আপনার কথার জবাব দিতাম। ইবন কাসীর বলেন, এ কথা শুনে আবু বকর রেগে গিয়েছিলেন। ইবন কাসীরের পাঠে এটা এমন মানুষের চিহ্ন, যিনি নিজের উপকারকে অন্যের ঘাড়ে চাপানো ঋণ বলে গুনতেন না। ৯২:১৯ পরে ঠিক এই গুণের কথাই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called From the Gates",
+          "bn": "জান্নাতের দরজা থেকে ডাক"
+        },
+        "p": [
+          {
+            "en": "No commentary consulted here attaches a hadith to the wording of 92:18. Ibn Kathir closes his commentary on the surah with a narration from the Two Sahihs on spending in Allah's way; it is general and not tied to this verse. Bukhari 1897 carries a longer version naming the gates by deed, and Muslim carries a shorter one. Ibn Kathir's own wording mixes phrases from different versions, so the article quotes a single version whole, Muslim's.",
+            "bn": "এখানে দেখা কোনো তাফসীর ৯২:১৮-এর শব্দের সঙ্গে কোনো হাদীস যুক্ত করেনি। ইবন কাসীর সূরার তাফসীর শেষ করেন দুই সহীহ থেকে আল্লাহর পথে খরচ নিয়ে একটি বর্ণনা দিয়ে। বর্ণনাটি সাধারণ, এ আয়াতের সঙ্গে বাঁধা নয়। বুখারী ১৮৯৭-এ আছে লম্বা রূপ, যেখানে আমল অনুযায়ী দরজাগুলোর নাম আছে। মুসলিমে আছে ছোট একটি রূপ। ইবন কাসীরের নিজের শব্দে কয়েকটি রূপের কথা মিশে গেছে, তাই এখানে একটিমাত্র রূপ পুরোটা উদ্ধৃত হলো, মুসলিমেরটা।"
+          },
+          {
+            "en": "In Sahih Muslim (1027), through Abu Salama from Abu Huraira: \"He who spent pairs for the sake of Allah, the guardians of Paradise would call him, (in fact) every guardian of the door (of Paradise would welcome him saying): O, so and so, come on.\" Upon this Abu Bakr said: \"Messenger of Allah, (it means) there would be no distress on this person.\" The Messenger of Allah ﷺ said: \"I hope you would be among them.\" Muslim includes it in his Sahih.",
+            "bn": "সহীহ মুসলিমে (১০২৭) আবু সালামার সূত্রে আবু হুরায়রা (রাঃ) থেকে: \"যে আল্লাহর পথে জোড়া জোড়া খরচ করে, জান্নাতের রক্ষীরা তাকে ডাকবে, প্রতিটি দরজার রক্ষী: হে অমুক, এসো।\" তখন আবু বকর বললেন: \"হে আল্লাহর রাসূল, এমন মানুষের তো কোনো ক্ষতি নেই।\" রাসূলুল্লাহ ﷺ বললেন: \"আমি আশা করি, তুমি তাদের একজন হবে।\" ইমাম মুসলিম হাদীসটি তাঁর সহীহ গ্রন্থে এনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settle First, Then Give Quietly",
+          "bn": "আগে দেনা, তারপর নীরবে দান"
+        },
+        "p": [
+          {
+            "en": "Put together, the commentaries give the verse a shape a reader can act on. First comes the due: the rights Allah made binding, the debt, the family's maintenance; as-Sa'di's rule says a gift that skips these does not purify. Then the aim: to be pure before Allah, not seen or spoken of, as al-Qurtubi and al-Baghawi put it. Then the effect: the giver cleansed of sins, and his wealth and what he holds made clean, in at-Tabari's and Ibn Kathir's words.",
+            "bn": "তাফসীরগুলো একসঙ্গে রাখলে আয়াতটি এমন এক রূপ নেয়, যা ধরে পাঠক কাজ করতে পারেন। প্রথমে পাওনা: আল্লাহর ধার্য করা হক, দেনা, পরিবারের ভরণপোষণ। সা'দীর বিধান বলে, এগুলো ডিঙিয়ে যে দান, তা পবিত্র করে না। তারপর লক্ষ্য: কুরতুবী আর বাগাভীর ভাষায়, আল্লাহর কাছে পবিত্র হওয়া, মানুষের চোখে পড়া বা মুখে মুখে ফেরা নয়। তারপর ফল: তাবারী আর ইবন কাসীরের কথায়, দাতা গুনাহ থেকে ধুয়ে যায়, আর তার সম্পদ ও যা কিছু তার হাতে আছে, সব পাক হয়।"
+          },
+          {
+            "en": "None of this asks a believer to give less. It asks that the giving be in order. Before a donation this week, two plain questions are worth asking: is anything I owe still waiting, and would I give this the same way if no one ever knew? The verse describes the person kept far from the Fire by the use of his wealth, and by what that use made of him. Its wording is general, and anyone who gives in this way stands under it.",
+            "bn": "এর কোনোটাই কম দিতে বলে না। বলে, দানটা যেন ঠিক ক্রমে হয়। এ সপ্তাহে কোনো দান করার আগে দুটি সাদা প্রশ্ন করে নেওয়া যায়। আমার কোনো দেনা কি এখনো পড়ে আছে? আর কেউ কোনোদিন না জানলেও কি ঠিক এভাবেই দিতাম? আগুন থেকে দূরে রাখা মানুষটির পরিচয় আয়াতটি দেয় তার সম্পদের ব্যবহার দিয়ে, আর সেই ব্যবহার তাকে কী বানিয়েছে তা দিয়ে। আয়াতের শব্দ সাধারণ। এভাবে যে-ই দান করে, সে-ই এর আওতায় আসে।"
+          }
+        ]
+      }
+    ]
+  },
   "92:20": {
     "sections": [
       {
