@@ -2571,6 +2571,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:53": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Pardon, a Book",
+          "bn": "ক্ষমার পরে কিতাব"
+        },
+        "p": [
+          {
+            "en": "Wa-idh atayna Musa al-kitaba wal-furqana la'allakum tahtadun: and when We gave Musa the Book and the Furqan, so that you might be guided. The passage has already recalled the rescue from Pharaoh's people and the parted sea in 2:49 and 2:50, the forty nights and the calf in 2:51, and the pardon in 2:52. This verse adds what came after the pardon and retells none of it. The Muyassar reads it as another favour: remember Our favour upon you when We gave Musa (AS) the Book that separates truth from falsehood, which is the Torah.",
+            "bn": "ওয়া ইয আতাইনা মূসাল কিতাবা ওয়াল ফুরকানা লাআল্লাকুম তাহতাদূন: আর স্মরণ কর, যখন আমি মূসাকে দিয়েছিলাম কিতাব ও ফুরকান, যাতে তোমরা পথ পাও। এর আগেই ২:৪৯ ও ২:৫০ আয়াতে ফেরাউন গোষ্ঠীর হাত থেকে মুক্তি আর সাগর ভাগ হওয়ার কথা এসেছে। ২:৫১ আয়াতে এসেছে চল্লিশ রাত আর বাছুরের কথা, ২:৫২ আয়াতে ক্ষমার কথা। এ আয়াত সেসব আর বলে না। ক্ষমার পরে কী এল, শুধু সেটুকু যোগ করে। মুয়াসসার একে আরেকটি নিয়ামত হিসেবেই পড়ে: তোমাদের উপর আমার অনুগ্রহ স্মরণ কর, যখন মূসা (আঃ)-কে দিয়েছিলাম সত্য-মিথ্যার পার্থক্যকারী কিতাব, আর সেটি হলো তাওরাত।"
+          },
+          {
+            "en": "Al-Qurtubi begins with the grammar of remembering. Idh names a time already past, as idha names one still to come, and atayna means We gave. On the first noun he reports no dispute: al-kitab here is the Torah, by the agreement of the interpreters. At-Tabari supplies the verb the sentence leaves unsaid: and remember also when We gave Musa the Book and the Furqan. The verse carries on the call of 2:47 to the Children of Israel, remember My favour, and this favour is a Book.",
+            "bn": "কুরতুবী শুরু করেন স্মরণের ব্যাকরণ দিয়ে। ইয শব্দ অতীত সময় বোঝায়, যেমন ইযা বোঝায় সামনের সময়। আতাইনা মানে আমি দিয়েছি। প্রথম শব্দটি নিয়ে তিনি কোনো মতভেদ উল্লেখ করেন না। তাঁর ভাষায়, এখানে কিতাব মানে তাওরাত, আর এতে মুফাসসিরদের ঐকমত্য আছে। বাক্যে যে ক্রিয়াটা উহ্য, তাবারী সেটা খুলে বলেন: আরও স্মরণ কর, যখন মূসাকে কিতাব ও ফুরকান দিয়েছিলাম। ২:৪৭ আয়াতে বানী ইসরাঈলকে যে ডাক দেওয়া হয়েছিল, আমার নিয়ামত স্মরণ কর, এ আয়াত সেই ডাকেরই ধারাবাহিকতা। আর এবারের নিয়ামতটি একটি কিতাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Written, and Dividing",
+          "bn": "লিখিত, আর পৃথককারী"
+        },
+        "p": [
+          {
+            "en": "Two nouns carry the verse. At-Tabari says al-kitab means al-maktub, what is written, and refers the reader to his discussion of the word near the start of his work. His paraphrase of the verse says where it was written: the Torah, which We wrote for him on the tablets. The Qur'an says the same in 7:145: and We wrote for him on the tablets something of every thing, an admonition and a detailing of every thing. The Book was, in the plainest sense, a text set down.",
+            "bn": "আয়াতের ভার বহন করছে দুটি শব্দ। তাবারী বলেন, কিতাব মানে মাকতূব, অর্থাৎ যা লেখা হয়েছে। শব্দটির বিস্তারিত আলোচনা তিনি তাঁর গ্রন্থের শুরুর দিকে করেছেন, পাঠককে সেখানে ফিরে যেতে বলেন। আয়াতের ব্যাখ্যায় তিনি এটাও বলে দেন যে লেখা হয়েছিল কোথায়: সেই তাওরাত, যা আমি তার জন্য ফলকে লিখে দিয়েছিলাম। কুরআন নিজেও ৭:১৪৫ আয়াতে একই কথা বলে: আমি তার জন্য ফলকে লিখে দিলাম সব বিষয়ের উপদেশ আর সব বিষয়ের বিশদ বিবরণ। একেবারে সাদা অর্থেই কিতাবটি ছিল লিখে রাখা বাণী।"
+          },
+          {
+            "en": "Al-furqan is built on the root f-r-q, to part or separate. At-Tabari defines it as al-fasl, the dividing line between truth and falsehood. Ibn Kathir names two pairs: what separates truth from falsehood, and guidance from misguidance. Ma'arif al-Qur'an says that in the language of the Qur'an al-furqan is whatever separates truth from falsehood, or tells the one from the other. So much is common ground. Where the commentators part ways is on what, in this verse, the Furqan given to Musa (AS) actually was.",
+            "bn": "ফুরকান শব্দের মূল ফা-রা-কাফ, যার অর্থ ভাগ করা, আলাদা করা। তাবারী এর অর্থ করেন ফাসল, অর্থাৎ সত্য আর মিথ্যার মাঝখানের সীমারেখা। ইবন কাসীর দুই জোড়ার কথা বলেন: যা সত্যকে মিথ্যা থেকে আলাদা করে, আর হেদায়াতকে গোমরাহি থেকে। মাআরিফুল কুরআন বলে, কুরআনের ভাষায় ফুরকান হলো এমন কিছু, যা সত্য ও মিথ্যাকে পৃথক করে, একটাকে অন্যটা থেকে চিনিয়ে দেয়। এটুকু নিয়ে সবাই একমত। মতভেদ শুরু হয় অন্য জায়গায়: এ আয়াতে মূসা (আঃ)-কে যে ফুরকান দেওয়া হয়েছিল, সেটা আসলে কী ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Book Under Two Names",
+          "bn": "এক কিতাবের দুই নাম"
+        },
+        "p": [
+          {
+            "en": "The reading with the widest support is that the Furqan is the Torah itself. At-Tabari gives it from Abu al-'Aliyah through ar-Rabi' ibn Anas: by it He separated truth from falsehood. He gives it from Mujahid through three chains: the Book is the Furqan, a separation between truth and falsehood. Al-Baghawi has Mujahid in nearly the same sense: it is the Torah too, mentioned by two names. On this reading the verse does not list two gifts. It names one gift twice, first by what it is, then by what it does.",
+            "bn": "সবচেয়ে বেশি সমর্থন পাওয়া ব্যাখ্যা হলো, ফুরকান মানে তাওরাতই। তাবারী এটি এনেছেন আবুল আলিয়া থেকে, রবী ইবন আনাসের সূত্রে: এর মাধ্যমে তিনি সত্য ও মিথ্যাকে আলাদা করেছেন। মুজাহিদ থেকে তিনটি সূত্রে আনেন: কিতাবই ফুরকান, সত্য আর মিথ্যার মাঝে বিভাজক। বাগাভীতে মুজাহিদের কথা প্রায় একই: এটাও তাওরাত, দুই নামে উল্লেখ করা হয়েছে। এ ব্যাখ্যায় আয়াত দুটি আলাদা দানের তালিকা দিচ্ছে না। একই দানকে দুবার নাম ধরে ডাকছে। প্রথমবার সেটা কী তা দিয়ে, দ্বিতীয়বার সেটা কী করে তা দিয়ে।"
+          },
+          {
+            "en": "At-Tabari takes this reading as his own and gives his reason. The noun just before al-furqan is al-kitab, and furqan means division; joining a description to the word beside it is more fitting than joining it to something further off. So al-kitab stands in for the Torah, and al-furqan is joined to it as another of its qualities. He adds a careful clause: the verse can bear other readings, but this one fits it best. He counts Ibn 'Abbas (RA) among those who held it, with Abu al-'Aliyah and Mujahid.",
+            "bn": "তাবারী এ ব্যাখ্যাকেই নিজের মত হিসেবে গ্রহণ করেন, কারণও বলেন। ফুরকানের ঠিক আগের শব্দ কিতাব, আর ফুরকান মানে বিভাজন। কোনো গুণকে দূরের কিছুর সঙ্গে না জুড়ে পাশের শব্দের সঙ্গে জোড়াই বেশি সংগত। তাই কিতাব শব্দটি তাওরাতের জায়গায় বসেছে, আর ফুরকান যুক্ত হয়েছে তারই আরেকটি গুণ হিসেবে। সঙ্গে তিনি সাবধানী একটি কথা যোগ করেন: আয়াতে অন্য ব্যাখ্যারও অবকাশ আছে, তবে এটাই সবচেয়ে মানানসই। আবুল আলিয়া ও মুজাহিদের সঙ্গে তিনি ইবন আব্বাস (রাঃ)-কেও এ মতের লোক হিসেবে গণ্য করেন।"
+          },
+          {
+            "en": "Al-Qurtubi relays az-Zajjaj on the same side: the Furqan is the Book, named again under a second name for emphasis, as poets join two words for one thing, a lie and a falsehood, distance and remoteness. Ibn Kathir quotes the same lines of verse for the same point. An-Nahhas, in al-Qurtubi, is less at ease with the device. That kind of doubling, he says, belongs to poetry; the best thing said here is Mujahid's: a separation between truth and falsehood, meaning what Allah taught Musa (AS).",
+            "bn": "কুরতুবী যাজ্জাজের মতও এ পক্ষেই আনেন: ফুরকান সেই কিতাবই, জোর দেওয়ার জন্য দ্বিতীয় নামে আবার উল্লেখ করা হয়েছে। কবিরা যেমন একই জিনিসের জন্য দুটি শব্দ পাশাপাশি বসান, মিথ্যা আর অসত্য, দূরত্ব আর ব্যবধান। ইবন কাসীরও এ কথা বোঝাতে কবিতার সেই চরণগুলোই উদ্ধৃত করেন। কুরতুবীর বর্ণনায় নাহহাস অবশ্য এ কৌশলে স্বস্তি পান না। তাঁর মতে এমন দ্বিরুক্তি কবিতার জিনিস। এখানে সবচেয়ে ভালো কথা মুজাহিদের: সত্য আর মিথ্যার মাঝে পার্থক্য, অর্থাৎ যা আল্লাহ মূসা (আঃ)-কে শিখিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Joined, or Made One",
+          "bn": "সংযোগ, নাকি একই জিনিস"
+        },
+        "p": [
+          {
+            "en": "A second reading reaches the same Book by another road. Al-Baghawi reports al-Kisa'i: al-furqan is a description of al-kitab and the waw is extra, so the meaning is the Book that divides the lawful from the unlawful. Al-Qurtubi gives the view without a name, calling the waw a connective that can be added between descriptions, and he supports it with 6:154: then We gave Musa the Book, completing [the favour] on the one who did good and detailing every thing. He explains the detailing as lawful and unlawful, belief and disbelief, promise and threat.",
+            "bn": "দ্বিতীয় একটি ব্যাখ্যা ভিন্ন পথে সেই একই কিতাবে পৌঁছায়। বাগাভী কিসাঈর মত বর্ণনা করেন: ফুরকান হলো কিতাবের বিশেষণ, আর মাঝের ওয়াও অতিরিক্ত। তাহলে অর্থ দাঁড়ায়, সেই কিতাব যা হালাল আর হারামকে আলাদা করে। কুরতুবী কারও নাম ছাড়াই মতটি আনেন। তাঁর ভাষায় এ ওয়াও সংযোজক, বিশেষণের মাঝে এমন ওয়াও যোগ হতে পারে। প্রমাণ হিসেবে তিনি ৬:১৫৪ আয়াত আনেন: তারপর আমি মূসাকে কিতাব দিলাম, সৎকর্মশীলের উপর নিয়ামত পূর্ণ করে আর সব বিষয়ের বিশদ বিবরণ হিসেবে। তাঁর ব্যাখ্যায় এই বিবরণ মানে হালাল-হারাম, ঈমান-কুফর, প্রতিশ্রুতি আর সতর্কবাণী।"
+          },
+          {
+            "en": "Ibn Kathir mentions the extra-waw reading and calls it gharib, strange, while leaving the two-names reading without comment. Ibn Jurayj, in at-Tabari, relays a short line from Ibn 'Abbas (RA) without naming who told him: that al-furqan is a name gathering the Torah, the Injil, the Zabur and the Furqan. At-Tabari records it among the reports and does not dwell on it, and nothing here is built on it. The commentators differ on the grammar of the waw, and still agree on the Book.",
+            "bn": "ইবন কাসীর অতিরিক্ত ওয়াওয়ের মতটি উল্লেখ করে একে গরীব, অর্থাৎ অপ্রচলিত বলেন। দুই নামের মত নিয়ে তিনি কোনো মন্তব্য করেন না। তাবারীতে ইবন জুরাইজ ইবন আব্বাস (রাঃ) থেকে ছোট্ট একটি কথা আনেন, কিন্তু কার কাছে শুনেছেন তা বলেন না: ফুরকান এমন এক নাম, যা তাওরাত, ইঞ্জিল, যাবূর ও ফুরকানকে একসঙ্গে বোঝায়। তাবারী বর্ণনাগুলোর মধ্যে এটি রেখে দেন, এ নিয়ে আর কিছু বলেন না। এখানেও এর উপর কিছু দাঁড় করানো হয়নি। ওয়াওয়ের ব্যাকরণ নিয়ে মুফাসসিরদের মতভেদ আছে, কিন্তু কিতাব নিয়ে তাঁরা একমত।"
+          },
+          {
+            "en": "One reading is rejected outright. Al-Qurtubi reports al-Farra' and Qutrub taking the verse to mean: We gave Musa the Torah, and gave Muhammad ﷺ the Furqan. An-Nahhas calls this wrong twice over. In grammar, what is joined to a thing is of its kind, and this reading would join a thing to something else. In meaning, the Qur'an says in 21:48: and We gave Musa and Harun the Furqan. Al-Qurtubi also relays the two-names view from al-Farra', so the reports from him point both ways.",
+            "bn": "একটি ব্যাখ্যা সরাসরি প্রত্যাখ্যাত। কুরতুবী জানান, ফাররা ও কুতরুব আয়াতের অর্থ করেছেন এভাবে: আমি মূসাকে দিলাম তাওরাত, আর মুহাম্মাদ ﷺ-কে দিলাম ফুরকান। নাহহাস বলেন, এটা দুদিক থেকেই ভুল। ব্যাকরণে যাকে কোনো কিছুর সঙ্গে জোড়া হয়, সে তারই সমগোত্রীয় হয়। এ ব্যাখ্যায় একটা জিনিসকে জুড়ে দেওয়া হচ্ছে সম্পূর্ণ ভিন্ন জিনিসের সঙ্গে। আর অর্থের দিক থেকে কুরআন নিজেই ২১:৪৮ আয়াতে বলে: আমি মূসা ও হারূনকে ফুরকান দিয়েছিলাম। অবশ্য দুই নামের মতটিও কুরতুবী ফাররার নামে আনেন। ফলে তাঁর কাছ থেকে দুই রকম বর্ণনাই পাওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sea, a Victory, a Release",
+          "bn": "সাগর, বিজয় আর মুক্তি"
+        },
+        "p": [
+          {
+            "en": "Other commentators look for the Furqan in events. At-Tabari reports Ibn Zayd, asked about this verse, pointing to 8:41, the day of al-Furqan, the day the two hosts met. That was Badr, he says, the day Allah divided truth from falsehood. So too Allah gave Musa (AS) a Furqan: He divided between them, kept him safe and rescued him, divided them by victory. As He set that line between the Prophet ﷺ and the idolaters, He set it between Musa and Pharaoh.",
+            "bn": "কোনো কোনো মুফাসসির ফুরকান খোঁজেন ঘটনার মধ্যে। তাবারী জানান, ইবন যায়দকে এ আয়াত সম্পর্কে জিজ্ঞেস করা হলে তিনি ৮:৪১ আয়াতের দিকে ইঙ্গিত করেন: ফুরকানের দিন, যেদিন দুই দল মুখোমুখি হয়েছিল। তিনি বলেন, সেটা ছিল বদরের দিন, যেদিন আল্লাহ সত্য আর মিথ্যাকে আলাদা করে দিয়েছিলেন। মূসা (আঃ)-কেও আল্লাহ একইভাবে ফুরকান দিয়েছিলেন। তিনি দুই পক্ষকে আলাদা করলেন, মূসাকে নিরাপদ রাখলেন, উদ্ধার করলেন, বিজয় দিয়ে পার্থক্য গড়ে দিলেন। নবী ﷺ ও মুশরিকদের মাঝে যে রেখা টেনেছিলেন, সেই রেখাই টেনেছিলেন মূসা ও ফেরাউনের মাঝে।"
+          },
+          {
+            "en": "Al-Qurtubi reports Ibn Zayd differently: the Furqan was the sea parting for Musa (AS) into separate parts, so that they crossed. Al-Baghawi gives the sea reading from Yaman ibn Ri'ab, who cites 2:50, when We parted the sea for you. Al-Qurtubi adds two views from others. One is the separation between them and Pharaoh's people, these saved and those drowned. The other is relief from distress, since they had been held in servitude with the Copts; for that sense he cites 8:29, He will make for you a furqan, glossed as relief and a way out.",
+            "bn": "কুরতুবী ইবন যায়দের কথা আনেন ভিন্নভাবে: ফুরকান হলো মূসা (আঃ)-এর জন্য সাগর ভাগ হয়ে আলাদা আলাদা অংশ হয়ে যাওয়া, যাতে তারা পার হয়ে যায়। বাগাভী সাগরের ব্যাখ্যাটি আনেন ইয়ামান ইবন রিআব থেকে, যিনি দলিল দেন ২:৫০ আয়াত দিয়ে: যখন তোমাদের জন্য সাগর ভাগ করেছিলাম। কুরতুবী অন্যদের আরও দুটি মত যোগ করেন। একটি হলো তাদের আর ফেরাউন গোষ্ঠীর মাঝে পার্থক্য, এরা রক্ষা পেল, ওরা ডুবল। অন্যটি হলো সংকট থেকে মুক্তি, কারণ তারা কিবতিদের অধীনে দাসত্বে ছিল। এ অর্থের সমর্থনে তিনি ৮:২৯ আয়াত আনেন, তিনি তোমাদের জন্য ফুরকান করে দেবেন, আর এর ব্যাখ্যা করেন মুক্তি ও বেরোনোর পথ।"
+          },
+          {
+            "en": "Two more remain. Ibn Bahr, in al-Qurtubi, says the Furqan is the proof and the clear exposition. Ma'arif al-Qur'an gives three options: the rulings of the Shari'ah in the Torah, which settle disputes in belief and practice; the miracles, which decide between a true claim and a false one; or the Torah itself. At-Tabari has chosen, and he has said why. The others set the views side by side without choosing, and this article leaves the question where they left it.",
+            "bn": "বাকি থাকে আরও দুটি মত। কুরতুবীর বর্ণনায় ইবন বাহর বলেন, ফুরকান মানে দলিল আর সুস্পষ্ট বর্ণনা। মাআরিফুল কুরআন তিনটি সম্ভাবনার কথা বলে। হতে পারে তাওরাতে থাকা শরীয়তের বিধান, যা আকীদা ও আমলের বিরোধ মিটিয়ে দেয়। হতে পারে মুজিযা, যা সত্য ও মিথ্যা দাবির মাঝে ফয়সালা করে। আবার হতে পারে তাওরাত নিজেই। তাবারী একটি মত বেছে নিয়েছেন এবং কারণও বলেছেন। বাকিরা মতগুলো পাশাপাশি রেখেছেন, কোনোটিকে বেছে নেননি। এ লেখাও প্রশ্নটিকে সেখানেই রেখে দিচ্ছে, যেখানে তাঁরা রেখে গেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given After the Crossing",
+          "bn": "সাগর পেরোনোর পরের দান"
+        },
+        "p": [
+          {
+            "en": "When was the Book given? Ibn Kathir says this too came after they had left the sea, as the order of the account in al-A'raf shows, and he adds 28:43: and We gave Musa the Book after We had destroyed the former generations, as insights for people, and guidance and mercy, that they might take heed. The ruin of Pharaoh's people came first, and then the Book. The abridged English Ibn Kathir labels that verse as Surat al-A'raf; his Arabic text correctly names al-Qasas.",
+            "bn": "কিতাব দেওয়া হয়েছিল কখন? ইবন কাসীর বলেন, এটাও ঘটেছিল সাগর থেকে বেরিয়ে আসার পরে। সূরা আল-আরাফের বর্ণনার ধারা তা-ই দেখায়। সঙ্গে তিনি ২৮:৪৩ আয়াত আনেন: আগের প্রজন্মগুলোকে ধ্বংস করার পর আমি মূসাকে কিতাব দিয়েছিলাম, মানুষের জন্য অন্তর্দৃষ্টি, হেদায়াত ও রহমত হিসেবে, যাতে তারা উপদেশ নেয়। অর্থাৎ আগে ফেরাউন গোষ্ঠীর পতন, তারপর কিতাব। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে আয়াতটিকে সূরা আল-আরাফের বলে উল্লেখ করা হয়েছে। তাঁর আরবি মূল পাঠে ঠিকভাবেই সূরা আল-কাসাসের নাম আছে।"
+          },
+          {
+            "en": "The abridged English, reading 2:51 to 2:53 together, places Musa's (AS) meeting with his Lord at the end of forty days, citing 7:142, thirty nights completed with ten. It adds, under it was said, that these were Dhul-Qa'dah and the first ten days of Dhul-Hijjah. As-Sa'di has no comment on this verse in the source fetched; writing on 2:51, he says the forty nights were appointed for the Torah to be sent down to them, a Torah holding great favours and wide benefit. The calf's place in that span is left as the verses tell it.",
+            "bn": "সংক্ষিপ্ত ইংরেজি সংস্করণ ২:৫১ থেকে ২:৫৩ একসঙ্গে পড়ে। সেখানে রবের সঙ্গে মূসা (আঃ)-এর সাক্ষাৎ চল্লিশ দিনের শেষে বলে উল্লেখ আছে, প্রমাণ ৭:১৪২ আয়াত: ত্রিশ রাত, তারপর আরও দশ দিয়ে পূর্ণ। 'বলা হয়' কথাটি জুড়ে সেখানে আরও আছে যে দিনগুলো ছিল জিলকদ মাস আর জিলহজ্জের প্রথম দশটি দিন। যে উৎস আনা হয়েছে, তাতে এ আয়াতে সা'দীর কোনো ব্যাখ্যা নেই। তবে ২:৫১ আয়াতের ব্যাখ্যায় তিনি লেখেন, চল্লিশ রাত নির্ধারিত হয়েছিল তাদের উপর তাওরাত নাযিলের জন্য, যে তাওরাতে ছিল বিরাট নিয়ামত আর ব্যাপক কল্যাণ। ওই সময়ের মধ্যে বাছুরের ঘটনা ঠিক কোথায়, তা আয়াত যেভাবে বলে সেভাবেই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given, Then to Be Followed",
+          "bn": "শুধু পাওয়া নয়, পথ ধরা"
+        },
+        "p": [
+          {
+            "en": "La'allakum tahtadun. At-Tabari says the phrase works like la'allakum tashkurun in 2:52, whose article treats la'alla at length: its sense is li-tahtadu, so that you be guided. He spells it out: remember when We gave Musa the Torah that separates truth from falsehood, so that you be guided by it and follow the truth in it, for I made it a guidance for whoever is guided by it and follows what is in it. The Muyassar and al-Qurtubi say: guided out of misguidance. Al-Baghawi says: by the Torah.",
+            "bn": "লাআল্লাকুম তাহতাদূন। তাবারী বলেন, এ বাক্যাংশ ২:৫২ আয়াতের লাআল্লাকুম তাশকুরূনের মতোই। লাআল্লা নিয়ে বিস্তারিত আলোচনা সেই আয়াতের লেখায় আছে। এখানে অর্থ লিতাহতাদূ, অর্থাৎ যাতে তোমরা হেদায়াত পাও। তিনি খুলে বলেন: স্মরণ কর, যখন মূসাকে সত্য-মিথ্যার পার্থক্যকারী তাওরাত দিয়েছিলাম, যাতে তোমরা তা দিয়ে পথ পাও আর এর ভেতরের সত্য মেনে চলো। কারণ আমি একে হেদায়াত বানিয়েছি তার জন্য, যে এর দ্বারা পথ পায় আর এতে যা আছে তা মেনে চলে। মুয়াসসার ও কুরতুবী বলেন: গোমরাহি থেকে বেরিয়ে পথ পাও। বাগাভী বলেন: তাওরাতের মাধ্যমে।"
+          },
+          {
+            "en": "Look at the condition inside at-Tabari's last clause. The Book is guidance for whoever is guided by it and follows it. The giving was entire; the following was left to those who received it. None of the commentaries fetched for this verse attaches a hadith to it, so none is quoted here. And the verse speaks to the Children of Israel about their own history. It describes what the text describes, a favour and its purpose, and it licenses nothing against any living person or community.",
+            "bn": "তাবারীর শেষ বাক্যের ভেতরের শর্তটা খেয়াল করুন। কিতাব হেদায়াত তার জন্য, যে এর দ্বারা পথ পায় আর একে মেনে চলে। দেওয়ার কাজটা পুরোপুরি হয়ে গিয়েছিল। মেনে চলার কাজটা ছিল যারা পেয়েছে তাদের হাতে। এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি। আরেকটি কথা। আয়াতটি বানী ইসরাঈলকে তাদের নিজেদের ইতিহাসের কথা বলছে। আয়াত যা বলে, তা-ই বলে: একটি নিয়ামত আর তার উদ্দেশ্য। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Furqan in Your Own Hands",
+          "bn": "আপনার হাতের ফুরকান"
+        },
+        "p": [
+          {
+            "en": "The word does not stay with Musa (AS). The Qur'an gives itself the same name: blessed is He who sent down the Furqan upon His servant, in 25:1; and the month of Ramadan is the one in which the Qur'an was sent down as guidance for people, clear signs of guidance and the Furqan, in 2:185. The reader of 2:53 holds a Book that also separates. The question the verse returns to him is the one inside at-Tabari's paraphrase: do I follow what is in it, or only keep it near me?",
+            "bn": "শব্দটা মূসা (আঃ)-এর কাছেই থেমে থাকে না। কুরআন নিজেকেও একই নামে ডাকে। ২৫:১ আয়াতে: মহা বরকতময় তিনি, যিনি তাঁর বান্দার উপর ফুরকান নাযিল করেছেন। আর ২:১৮৫ আয়াতে: রমযান সেই মাস, যাতে কুরআন নাযিল হয়েছে মানুষের জন্য হেদায়াত, হেদায়াতের সুস্পষ্ট নিদর্শন আর ফুরকান হিসেবে। তাহলে ২:৫৩ যিনি পড়ছেন, তাঁর হাতেও আছে এমন এক কিতাব যা আলাদা করে। আয়াতটি তাঁকে সেই প্রশ্নই ফিরিয়ে দেয়, যা তাবারীর ব্যাখ্যার ভেতরে লুকিয়ে আছে: আমি কি এর ভেতরের কথা মেনে চলি, নাকি শুধু কাছে রেখে দিই?"
+          },
+          {
+            "en": "A practical test follows from the readings above. If the Furqan is the Book's own power to divide, then reading it should leave some line clearer than before: a doubtful earning, a habit of speech, a duty put off. If it is a rescue, as the sea and Badr readings hold, then the rescues of your own life are also meant to send you back to the Book. Before one decision this week, open it first, find what it says on the matter, and let that line, rather than your preference, mark the way.",
+            "bn": "উপরের ব্যাখ্যাগুলো থেকে একটা বাস্তব পরীক্ষা বেরিয়ে আসে। ফুরকান যদি কিতাবেরই ভাগ করে দেওয়ার ক্ষমতা হয়, তবে তা পড়ার পর কোনো না কোনো রেখা আগের চেয়ে স্পষ্ট হওয়ার কথা। হতে পারে সন্দেহজনক কোনো উপার্জন, মুখের কোনো অভ্যাস, কিংবা ফেলে রাখা কোনো দায়িত্ব। আর ফুরকান যদি উদ্ধার হয়, যেমনটা সাগর আর বদরের ব্যাখ্যা বলে, তবে আপনার জীবনের উদ্ধারগুলোও আপনাকে কিতাবের দিকেই ফেরানোর কথা। এ সপ্তাহে অন্তত একটা সিদ্ধান্তের আগে কিতাবটা খুলুন। বিষয়টা নিয়ে সে কী বলে তা খুঁজে বের করুন। তারপর নিজের পছন্দ নয়, সেই রেখাই পথ ঠিক করে দিক।"
+          }
+        ]
+      }
+    ]
+  },
   "2:55-56": {
     "sections": [
       {

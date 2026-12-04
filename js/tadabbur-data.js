@@ -41425,6 +41425,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A favour handed down is a debt, not a rank: remember what reached you through others, and repay it yourself with thanks and obedience.",
     "lessonBn": "উত্তরাধিকারে পাওয়া অনুগ্রহ মর্যাদার সনদ নয়, এক দেনা। অন্যের হাত ঘুরে যা পেয়েছেন তা স্মরণ করুন, আর শোকর ও আনুগত্য দিয়ে নিজেই তা শোধ করুন।"
+  },
+  "2:53": {
+    "reflectionEn": "First the rescue at the sea, then the calf, then the pardon, and now this: We gave Musa the Book and the Furqan, so that you might be guided. A people who had just been forgiven were handed a Book that separates truth from falsehood. The gift was complete on the Giver's side. The guidance still had to be walked on theirs. The verse names the purpose plainly: so that you might be guided, not so that you might own a Book. I have been given a Book that sorts the true from the false as well. Do I open it while a choice is still in front of me, or only after it is made? And what has it actually separated in my life this year?",
+    "reflectionBn": "আগে সাগর পার করে মুক্তি, তারপর বাছুর, তারপর ক্ষমা। এবার এল এই আয়াত: আমি মূসাকে দিলাম কিতাব ও ফুরকান, যাতে তোমরা পথ পাও। সদ্য ক্ষমা পাওয়া এক জাতির হাতে তুলে দেওয়া হলো এমন এক কিতাব, যা সত্যকে মিথ্যা থেকে আলাদা করে। দাতার দিক থেকে দান পূর্ণ ছিল। পথে হাঁটার কাজটা বাকি ছিল তাদের দিকে। আয়াত উদ্দেশ্যটাও সোজা বলে দেয়: যাতে তোমরা হেদায়াত পাও। কিতাবের মালিক হওয়া উদ্দেশ্য নয়। সত্য-মিথ্যা আলাদা করার মতো একটা কিতাব আমার হাতেও আছে। সিদ্ধান্ত যখন সামনে ঝুলে থাকে, তখন কি আমি সেটা খুলি, নাকি সিদ্ধান্ত হয়ে যাওয়ার পরে? আর এ বছর আমার জীবনে সে আসলে কী কী আলাদা করে দিয়েছে?",
+    "pointsEn": [
+      "When did I last open the Quran before a decision rather than after it, to see what it separates?",
+      "Is there something in my life I keep blurred on purpose, because a clear line would ask me to change?",
+      "Do I treat owning a copy, or reciting it well, as though it were the same as being guided by it?",
+      "After a fault Allah has covered for me, did I return to His Book, or simply move on?",
+      "Which one line of the Quran will I let decide something for me this week?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কোনো সিদ্ধান্তের আগে, পরে নয়, কুরআন খুলে দেখেছি সে কোন রেখা টেনে দেয়?",
+      "জীবনের এমন কিছু কি আছে যা আমি ইচ্ছে করেই ঝাপসা রাখি, কারণ রেখা স্পষ্ট হলে আমাকে বদলাতে হবে?",
+      "এক কপি কুরআন ঘরে রাখা বা সুন্দর করে তিলাওয়াত করাকেই কি আমি হেদায়াত পাওয়া ভেবে বসে আছি?",
+      "আল্লাহ আমার কোনো দোষ ঢেকে দেওয়ার পর আমি কি তাঁর কিতাবের দিকে ফিরেছি, নাকি শুধু সামনে এগিয়ে গেছি?",
+      "এ সপ্তাহে কুরআনের কোন একটি আয়াতকে আমি আমার একটা সিদ্ধান্তের ফয়সালা করতে দেব?"
+    ],
+    "lessonEn": "The Book was given so that its people would be guided by it; let what it separates decide your choices, rather than letting it sit beside them.",
+    "lessonBn": "কিতাব দেওয়া হয়েছিল যেন মানুষ তা দিয়ে পথ পায়। কিতাব যে রেখা টানে, আপনার সিদ্ধান্ত সেই রেখা মেনে নিন, তাকে কেবল পাশে রেখে দেবেন না।"
   }
 };
 
