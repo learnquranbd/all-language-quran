@@ -11651,6 +11651,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:188": {
+    "sections": [
+      {
+        "h": {
+          "en": "Pleased With Wrong, Hungry for Credit",
+          "bn": "কাজে খুশি, কৃতিত্বের লোভ"
+        },
+        "p": [
+          {
+            "en": "La tahsabanna alladhina yafrahuna bima ataw wa yuhibbuna an yuhmadu bima lam yaf'alu: do not think that those who rejoice in what they have done and love to be praised for what they did not do. The verse comes straight after 3:187, where Allah took a covenant from those given the Scripture to make it clear to people and not conceal it, and they threw it behind their backs. Twenty Arabic words follow that broken pledge, describing two habits held at once.",
+            "bn": "লা তাহসাবান্নাল্লাযীনা ইয়াফরাহূনা বিমা আতাও ওয়া ইউহিব্বূনা আন ইউহমাদূ বিমা লাম ইয়াফআলূ: যারা নিজেদের কৃতকর্মে আনন্দিত আর যা করেনি তার জন্য প্রশংসিত হতে ভালোবাসে, তাদের তুমি ভেবো না। আয়াতটি আসে ঠিক ৩:১৮৭-এর পরে। সেখানে আল্লাহ কিতাবপ্রাপ্তদের কাছ থেকে অঙ্গীকার নিয়েছিলেন যে, তারা কিতাবকে মানুষের কাছে স্পষ্ট করে বলবে, গোপন করবে না। অথচ তারা তা পিঠের পেছনে ছুড়ে ফেলেছিল। সেই ভাঙা অঙ্গীকারের পরে আসে আরবির বিশটি শব্দ, যাতে একই সঙ্গে দুটি স্বভাবের ছবি।"
+          },
+          {
+            "en": "The first habit looks backward, at gladness over something already done. The second looks forward, to praise for something never done. Between them the verse repeats its opening command, fa-la tahsabannahum, then do not think them, and only then gives the verdict: bi-mafazatin min al-'adhab, in a place of escape from the punishment. They are in no such place. The last clause states it outright: wa lahum 'adhabun alim, and for them is a painful punishment. Who exactly were they? The commentators gave many answers.",
+            "bn": "প্রথম স্বভাবের চোখ পেছনে, আগেই করে ফেলা কাজে খুশি। দ্বিতীয়টির চোখ সামনে, না করা কাজের প্রশংসায়। এ দুয়ের মাঝখানে আয়াত শুরুর আদেশটি আবার বলে: ফালা তাহসাবান্নাহুম, তবে তাদের ভেবো না। তারপরই রায়: বিমাফাযাতিম মিনাল আযাব, আযাব থেকে নিরাপদ আশ্রয়ে। না, তারা সেখানে নেই। শেষ অংশ কথাটা সরাসরি বলে দেয়: ওয়া লাহুম আযাবুন আলীম, তাদের জন্য রয়েছে যন্ত্রণাদায়ক শাস্তি। কিন্তু এরা ঠিক কারা? এ প্রশ্নে তাফসীরকারদের জবাব অনেক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Answers in at-Tabari",
+          "bn": "তাবারীর কাছে সাতটি জবাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens by saying that the people of interpretation differed, and he sets out seven positions. Some said the verse meant hypocrites who stayed behind when the Prophet ﷺ went out against the enemy, then made excuses on his return and wanted praise for what they had not done; he gives this from Abu Sa'id al-Khudri. Ibn Zayd describes the same men telling the Prophet ﷺ that if he went out they would go with him, then staying behind, lying, and counting it a clever ruse.",
+            "bn": "তাবারী শুরুতেই বলেন, ব্যাখ্যাকারেরা এখানে একমত নন, তারপর সাতটি মত সাজিয়ে দেন। কেউ বলেছেন, আয়াতটি সেই মুনাফিকদের নিয়ে, যারা নবী ﷺ শত্রুর বিরুদ্ধে বের হলে পেছনে থেকে যেত। তিনি ফিরে এলে অজুহাত দেখাত, আর যা করেনি তার জন্য প্রশংসা চাইত। এ মত তিনি আনেন আবু সাঈদ খুদরী (রাঃ) থেকে। ইবন যায়দ একই লোকদের ছবি আঁকেন এভাবে: তারা নবী ﷺ-কে বলত, আপনি বের হলে আমরাও সঙ্গে যাব। তিনি বের হলে তারা থেকে যেত, মিথ্যা বলত, আর ভাবত দারুণ এক কৌশল খাটানো গেল।"
+          },
+          {
+            "en": "Others said it meant rabbis. Through Ibn Ishaq, from 'Ikrima or Sa'id ibn Jubayr, at-Tabari names Finhas, Ashya' and their like: glad at worldly gain won by dressing up error for people, and wanting to be called scholars when they were not people of knowledge. A third set of reports, from ad-Dahhak, as-Suddi, Sa'id ibn Jubayr and a chain to Ibn 'Abbas, has Jews glad at agreeing together to deny Muhammad ﷺ, while calling themselves people of prayer and fasting, or followers of Ibrahim's (AS) religion.",
+            "bn": "অন্যদের মতে এখানে উদ্দেশ্য ইহুদি আলেমরা। ইবন ইসহাকের সূত্রে, ইকরিমা অথবা সাঈদ ইবন জুবাইর থেকে, তাবারী নাম করেন ফিনহাস, আশইয়া আর তাদের মতো আলেমদের। মানুষের সামনে গোমরাহিকে সাজিয়ে তুলে তারা যে দুনিয়া কামাত, তাতেই খুশি থাকত। আর চাইত মানুষ তাদের আলেম বলুক, অথচ তারা জ্ঞানের লোক ছিল না। তৃতীয় একগুচ্ছ বর্ণনা এসেছে দাহহাক, সুদ্দী, সাঈদ ইবন জুবাইর আর ইবন আব্বাস (রাঃ) পর্যন্ত পৌঁছানো এক সূত্রে। তাতে আছে, ইহুদিরা মুহাম্মাদ ﷺ-কে অস্বীকারে একজোট হতে পেরে খুশি ছিল। অথচ নিজেদের বলত নামাজ-রোজার লোক, কিংবা ইবরাহীম (আঃ)-এর দ্বীনের অনুসারী।"
+          },
+          {
+            "en": "Mujahid said they were glad that people admired their altering of the Book and praised them for it. Another report from Sa'id ibn Jubayr has them glad at what Allah gave Ibrahim (AS); al-Baghawi's version adds that they had no part in it. Then comes the view built on Ibn 'Abbas's answer to Marwan, about Jews who hid what the Prophet ﷺ asked them. Last, Qatada says the Jews of Khaybar claimed to accept his message and follow him while holding to their own way.",
+            "bn": "মুজাহিদ বলেন, কিতাব বদলে দেওয়ার পরও মানুষ তাদের বাহবা দিচ্ছিল, প্রশংসা করছিল, আর তাতেই তারা খুশি ছিল। সাঈদ ইবন জুবাইরের আরেক বর্ণনায় আছে, আল্লাহ ইবরাহীম (আঃ)-কে যা দিয়েছেন, তা নিয়ে তারা খুশি ছিল। বাগাভীর ভাষ্যে যোগ হয়েছে, অথচ তাতে তাদের কোনো অংশ ছিল না। এরপর সেই মত, যা দাঁড়িয়ে আছে মারওয়ানকে দেওয়া ইবন আব্বাস (রাঃ)-এর জবাবের উপর: নবী ﷺ কিছু ইহুদিকে একটা বিষয় জিজ্ঞেস করেছিলেন, তারা তা লুকিয়ে অন্য কথা বলেছিল। সবশেষে কাতাদা বলেন, খাইবারের ইহুদিরা এসে দাবি করেছিল, তারা তাঁর আনা বাণীতে রাজি, তাঁর অনুসারী। অথচ ভেতরে নিজেদের পথই আঁকড়ে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rafi' Carries the Question",
+          "bn": "রাফি' নিয়ে গেলেন প্রশ্নটি"
+        },
+        "p": [
+          {
+            "en": "Two of these views rest on reports that al-Bukhari placed in his Sahih. The first, number 4567, is from Abu Sa'id al-Khudri (RA): During the lifetime of Allah's Messenger ﷺ, some men among the hypocrites used to remain behind him when he went out for a Ghazwa, and they would be pleased to stay at home behind Allah's Messenger ﷺ. When Allah's Messenger ﷺ returned, they would put forward excuses and take oaths, wishing to be praised for what they had not done. So there was revealed: Think not that those who rejoice in what they have done...",
+            "bn": "এর মধ্যে দুটি মতের ভিত্তি এমন দুটি বর্ণনা, যা বুখারী তাঁর সহীহ গ্রন্থে রেখেছেন। প্রথমটি, ৪৫৬৭ নম্বর, আবু সাঈদ খুদরী (রাঃ) থেকে: রাসূলুল্লাহ ﷺ-এর জীবদ্দশায় মুনাফিকদের কিছু লোক এমন ছিল যে, তিনি যুদ্ধে বের হলে তারা পেছনে থেকে যেত, আর রাসূলুল্লাহ ﷺ-এর পেছনে ঘরে বসে থাকতে পেরে খুশি হতো। রাসূলুল্লাহ ﷺ ফিরে এলে তারা অজুহাত দেখাত, কসম খেত, আর যা করেনি তার জন্য প্রশংসিত হতে চাইত। তখন নাযিল হলো: যারা নিজেদের কৃতকর্মে আনন্দিত, তাদের তুমি ভেবো না..."
+          },
+          {
+            "en": "The second, number 4568, opens on another scene. Marwan sent his gatekeeper Rafi' to Ibn 'Abbas with an anxious question: if everyone who rejoices in what he has done and likes praise for what he has not done is punished, then all of us will be. Ibn 'Abbas said the verse had nothing to do with them. The Prophet ﷺ had called the Jews and asked them about something; they hid it, told him something else, posed as deserving his thanks, and were glad of what they concealed.",
+            "bn": "দ্বিতীয়টি, ৪৫৬৮ নম্বর, খোলে অন্য এক দৃশ্যে। মারওয়ান তাঁর দারোয়ান রাফি'কে ইবন আব্বাস (রাঃ)-এর কাছে পাঠালেন উদ্বেগভরা এক প্রশ্ন দিয়ে। নিজের কাজে যে খুশি হয় আর না করা কাজে প্রশংসা পেতে চায়, তাদের প্রত্যেককে যদি শাস্তি দেওয়া হয়, তাহলে তো আমরা সবাই শাস্তি পাব। ইবন আব্বাস (রাঃ) জানালেন, এ আয়াতের সঙ্গে তোমাদের কোনো সম্পর্ক নেই। নবী ﷺ ইহুদিদের ডেকে একটা বিষয় জিজ্ঞেস করেছিলেন। তারা আসল কথা লুকিয়ে অন্য কথা বলেছিল। তারপর এমন ভাব দেখিয়েছিল যেন জবাব দিয়ে তাঁর ধন্যবাদ পাওয়ার যোগ্য হয়েছে, আর যা লুকিয়েছিল তাতেই খুশি ছিল।"
+          },
+          {
+            "en": "Ibn 'Abbas then recited 3:187 and 3:188 together. Marwan had heard a description, not a name, and measured himself by it. Al-Qurtubi draws a point of method from this: Marwan's reading shows that Arabic has set forms for general statements, and alladhina, those who, is one of them. Ibn Kathir also relays, from Ibn Marduwayh, a fuller scene before Marwan and a report about Thabit ibn Qays fearing his love of praise; neither is graded there, so both are only mentioned.",
+            "bn": "এরপর ইবন আব্বাস (রাঃ) ৩:১৮৭ ও ৩:১৮৮ একসঙ্গে তিলাওয়াত করলেন। মারওয়ান আয়াতে কারও নাম শোনেননি, শুনেছিলেন একটা বর্ণনা, আর নিজেকে সেই বর্ণনার পাশে রেখে মেপেছিলেন। কুরতুবী এই কথোপকথন থেকে একটা নিয়ম বের করেন: মারওয়ানের বোঝা দেখায়, আরবিতে সাধারণ অর্থ বোঝানোর নির্দিষ্ট শব্দরূপ আছে, আর আল্লাযীনা, অর্থাৎ যারা, তার একটি। ইবন কাসীর ইবন মারদুওয়াইহ থেকে মারওয়ানের দরবারের আরও বিস্তারিত এক দৃশ্য আনেন। প্রশংসার প্রতি নিজের টান নিয়ে সাবিত ইবন কায়স (রাঃ)-এর ভয় সংক্রান্ত একটি বর্ণনাও আনেন। কোনোটির মান সেখানে বলা নেই, তাই এখানে শুধু উল্লেখ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chosen, Combined, or Joined",
+          "bn": "বাছাই, সমন্বয়, নাকি দুই কারণ"
+        },
+        "p": [
+          {
+            "en": "How do the reports fit together? At-Tabari chooses. The likeliest view, he says, is that the verse means the People of the Book whose covenant Allah took, to make the matter of Muhammad ﷺ clear and not hide it, because it sits within the account of them and resembles their story. In his paraphrase they rejoice in breaking that covenant and want people to praise them as people of obedience, worship, prayer and fasting, when they have done none of it.",
+            "bn": "বর্ণনাগুলো তাহলে মেলে কীভাবে? তাবারী একটিকে বেছে নেন। তাঁর মতে সবচেয়ে সঠিক কথা হলো, আয়াতটি সেই আহলে কিতাবকে নিয়ে, যাদের কাছ থেকে আল্লাহ অঙ্গীকার নিয়েছিলেন যে, তারা মুহাম্মাদ ﷺ-এর বিষয়টি মানুষের কাছে খুলে বলবে, লুকাবে না। কারণ আয়াতটি তাদেরই বিবরণের ধারায় এসেছে, আর তাদের কাহিনির সঙ্গেই মেলে। তাঁর ব্যাখ্যায় তারা অঙ্গীকার ভেঙে খুশি। আবার চায় মানুষ তাদের আনুগত্য, ইবাদত, নামাজ আর রোজার লোক বলে প্রশংসা করুক, অথচ এর কিছুই তারা করেনি।"
+          },
+          {
+            "en": "Ibn Kathir reads the verse first as about the showy, who make much of what they were not given. After both Sahih reports he says there is no contradiction between Ibn 'Abbas and the others, because the verse is general in all that was mentioned. Al-Qurtubi names the tension openly: the first hadith runs against what the second requires. He suggests it may have come down for both causes at once, since they fell in one period, answering both groups.",
+            "bn": "ইবন কাসীর প্রথমেই আয়াতটিকে পড়েন লোক দেখানো মানুষদের প্রসঙ্গে, যারা যা পায়নি তা নিয়েও নিজেকে বড় করে দেখায়। সহীহ দুটি বর্ণনা আনার পর তিনি বলেন, ইবন আব্বাস (রাঃ) যা বলেছেন আর অন্যরা যা বলেছেন, তাতে কোনো বিরোধ নেই। কারণ উল্লেখ করা সবকিছুতেই আয়াতটি সাধারণ। কুরতুবী টানাপোড়েনটা খোলাখুলিই বলেন: প্রথম হাদীস দ্বিতীয়টির দাবির উল্টো। তারপর তাঁর প্রস্তাব, হয়তো দুই কারণেই আয়াতটি একসঙ্গে নেমেছিল, কেননা দুটি ঘটনা একই সময়ের। তাহলে এটি ছিল দুই দলেরই জবাব।"
+          },
+          {
+            "en": "Al-Baghawi gives Qatada's report together with Muqatil and adds a detail. When the men of Khaybar left the Prophet ﷺ, the Muslims asked what they had done. They said they had recognised him and believed him, and the Muslims answered, well done, keep doing so, praising them and praying for them. Here the praise the verse condemns was actually given, by people who did not know. At-Tabari's choice, Ibn Kathir's generality and al-Qurtubi's double occasion stand side by side; this article settles none of them.",
+            "bn": "বাগাভী কাতাদার বর্ণনা আনেন মুকাতিলের সঙ্গে মিলিয়ে, আর একটা খুঁটিনাটি যোগ করেন। খাইবারের লোকেরা নবী ﷺ-এর কাছ থেকে বেরিয়ে এলে মুসলমানরা জিজ্ঞেস করলেন, কী করে এলে? তারা বলল, আমরা তাঁকে চিনেছি, তাঁকে সত্য বলে মেনেছি। মুসলমানরা বললেন, বেশ করেছ, এভাবেই চলো। তাঁরা ওদের প্রশংসা করলেন, ওদের জন্য দোয়াও করলেন। অর্থাৎ আয়াত যে প্রশংসার নিন্দা করে, তা এখানে সত্যিই দেওয়া হয়েছিল, না জেনে। তাবারীর বাছাই, ইবন কাসীরের সাধারণ অর্থ আর কুরতুবীর দুই কারণ, তিনটিই পাশাপাশি থাকুক। এ লেখা কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Thinking Is Corrected",
+          "bn": "কার ধারণা শোধরানো হচ্ছে"
+        },
+        "p": [
+          {
+            "en": "The opening command can be heard two ways. Al-Baghawi reports that 'Asim, Hamza and al-Kisa'i read la tahsabanna, with ta: do not think, O Muhammad, that those who rejoice are safe. Al-Qurtubi calls this the Kufan reading, an address to the Prophet ﷺ. Nafi', Ibn 'Amir, Ibn Kathir and Abu 'Amr, he says, read la yahsabanna, with ya: let not those who rejoice think their rejoicing will save them. Read with ta, an onlooker is corrected; read with ya, the rejoicers themselves.",
+            "bn": "শুরুর আদেশটি দুইভাবে শোনা যায়। বাগাভী জানান, আসিম, হামযা ও কিসাঈ পড়েছেন লা তাহসাবান্না, তা দিয়ে: হে মুহাম্মাদ, আনন্দে মত্ত লোকদের তুমি নিরাপদ ভেবো না। কুরতুবী একে বলেন কূফার কারীদের পাঠ, যেখানে সম্বোধন নবী ﷺ-কে। আর নাফি', ইবন আমির, ইবন কাসীর ও আবু আমর পড়েছেন লা ইয়াহসাবান্না, ইয়া দিয়ে: আনন্দে মত্ত লোকেরা যেন না ভাবে যে তাদের এই আনন্দ তাদের বাঁচিয়ে দেবে। তা দিয়ে পড়লে ধারণা শোধরানো হচ্ছে দর্শকের, ইয়া দিয়ে পড়লে খুশি হওয়া লোকদের নিজেদেরই।"
+          },
+          {
+            "en": "The repeated phrase varies too. Ibn Kathir and Abu 'Amr read fa-la yahsabunnahum, a report about the rejoicers: let them not think themselves safe. Others read fa-la tahsabannahum, again addressed to the Prophet ﷺ. Al-Baghawi and al-Qurtubi both call the repetition emphasis, and both note that in the text of 'Abdullah ibn Mas'ud the phrase appears once, without the repeat. Ibn Kathir sums up the effect: read with ta it addresses one person, read with ya it reports about them, and either way they will not escape.",
+            "bn": "পুনরাবৃত্ত অংশেও পাঠভেদ আছে। ইবন কাসীর ও আবু আমর পড়েছেন ফালা ইয়াহসাবুন্নাহুম। এটি খুশি হওয়া লোকদের সম্পর্কে খবর: তারা যেন নিজেদের নিরাপদ না ভাবে। অন্যরা পড়েছেন ফালা তাহসাবান্নাহুম, এখানেও সম্বোধন নবী ﷺ-কে। বাগাভী ও কুরতুবী দুজনেই বলেন, এই পুনরাবৃত্তি জোর দেওয়ার জন্য। দুজনেই এটাও জানান যে, আবদুল্লাহ ইবন মাসঊদ (রাঃ)-এর পাঠে অংশটি একবারই আছে, পুনরাবৃত্তি ছাড়া। ইবন কাসীর ফলটা গুছিয়ে বলেন: তা দিয়ে পড়লে সম্বোধন একজনকে, ইয়া দিয়ে পড়লে তাদের সম্পর্কে খবর। যেভাবেই পড়া হোক, আযাব থেকে তারা রেহাই পাবে না।"
+          },
+          {
+            "en": "The verb ataw has its own variants. Al-Qurtubi says most of the seven readers read it short, ataw, meaning the lies and concealment they came with; al-Baghawi quotes al-Farra' that it means what they did, as in 19:27, laqad ji'ti shay'an fariyya, you have done a monstrous thing. Marwan ibn al-Hakam, al-A'mash and Ibrahim an-Nakha'i read it long, atau, what they gave. Sa'id ibn Jubayr read utu, what they were given.",
+            "bn": "আতাও ক্রিয়াটিরও আলাদা পাঠ আছে। কুরতুবী বলেন, সাতজন কারীর অধিকাংশ পড়েছেন হ্রস্ব করে, আতাও। অর্থ, যে মিথ্যা আর গোপনীয়তা নিয়ে তারা হাজির হয়েছিল। বাগাভী ফাররা থেকে উদ্ধৃত করেন, এর মানে তারা যা করেছে। যেমন ১৯:২৭ আয়াতে লাকাদ জি'তি শাইআন ফারিয়্যা, তুমি তো এক সাংঘাতিক কাণ্ড করে বসেছ। মারওয়ান ইবনুল হাকাম, আ'মাশ ও ইবরাহীম নাখাঈ পড়েছেন দীর্ঘ করে, আ-তাও, অর্থাৎ যা তারা দিয়েছে। আর সাঈদ ইবন জুবাইর পড়েছেন উতূ, অর্থাৎ যা তাদের দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Desert Named for Escape",
+          "bn": "রেহাইয়ের নামে মরুভূমি"
+        },
+        "p": [
+          {
+            "en": "Mafaza comes from faza, yafuzu, to escape, and al-Qurtubi defines it as a place of rescue: they are not among those who get away. The same word names a waterless desert, and al-Qurtubi records an argument over why. Al-Asma'i said a place of terror was called mafaza in hope of good, as a man bitten by a snake is called salim, sound. Tha'lab put this to Ibn al-A'rabi, who said al-Asma'i was wrong: it is called mafaza because whoever crosses it has come through.",
+            "bn": "মাফাযা এসেছে ফাযা, ইয়াফূযু থেকে, যার অর্থ রেহাই পাওয়া। কুরতুবী এর অর্থ করেন বাঁচার জায়গা: অর্থাৎ তারা রেহাই পাওয়াদের দলে নেই। একই শব্দে পানিশূন্য মরুভূমিকেও বোঝায়, আর কেন এমন নাম, তা নিয়ে কুরতুবী একটি বিতর্ক তুলে আনেন। আসমাঈ বলেছেন, ভয়ের জায়গাকে মাফাযা বলা হয় শুভ কামনা করে, যেমন সাপে কাটা লোককে বলা হয় সালীম, অর্থাৎ নিরাপদ। সা'লাব কথাটা ইবনুল আরাবীকে শোনালে তিনি বলেন, আসমাঈ ভুল করেছেন। মাফাযা বলা হয় এ জন্য যে, যে তা পার হতে পারে, সে-ই রেহাই পায়।"
+          },
+          {
+            "en": "Either way the picture is a wide and dangerous expanse, and these people are not on its far side. At-Tabari explains that they are not safe from the punishment Allah has prepared for His enemies in this world, such as the earth swallowing them, transformation, earthquake and killing, nor far from it. Wa lahum 'adhabun alim, he says, adds a painful punishment in the Hereafter as well, beside what comes early in this world. As-Sa'di puts it briefly: they have earned it and will arrive at it.",
+            "bn": "যে ব্যাখ্যাই নেওয়া হোক, ছবিটা এক বিশাল বিপজ্জনক প্রান্তরের, আর এরা তার ওপারে পৌঁছায়নি। তাবারী ব্যাখ্যা করেন, আল্লাহ তাঁর শত্রুদের জন্য দুনিয়াতে যে শাস্তি তৈরি রেখেছেন, তা থেকে তারা নিরাপদ নয়, দূরেও নয়। যেমন মাটিতে ধসে যাওয়া, আকৃতি বদলে যাওয়া, ভূমিকম্প আর নিহত হওয়া। তিনি বলেন, ওয়া লাহুম আযাবুন আলীম এর সঙ্গে যোগ করে আখিরাতের যন্ত্রণাদায়ক শাস্তিও, দুনিয়াতে আগেভাগে যা আসে তার পাশাপাশি। সা'দী অল্প কথায় বলেন: তারা এর যোগ্য হয়ে গেছে, আর এর দিকেই যাচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise for Good Truly Done",
+          "bn": "সত্যিকারের ভালো কাজের প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "Does the verse condemn every wish to be well spoken of? As-Sa'di answers from its implied sense: loving praise for good actually done and truth actually followed, without aiming at show or reputation, is not blameworthy; it is even sought, a reward Allah gives those who do good. He cites Ibrahim's (AS) prayer for a truthful tongue among later generations (26:84), peace upon Nuh (AS) among the worlds (37:79 and 37:80), and the servants of the Most Merciful asking to be leaders for the God-fearing (25:74).",
+            "bn": "তাহলে কি সুনামের যেকোনো ইচ্ছাই নিন্দনীয়? সা'দী আয়াতের অন্তর্নিহিত অর্থ থেকে জবাব দেন। যে সত্যিই ভালো কাজ করেছে, সত্যিই হক মেনেছে, আর লোক দেখানো বা নাম কামানোর নিয়ত ছাড়া তার প্রশংসা পেতে ভালোবাসে, সে নিন্দার পাত্র নয়। বরং এটা কাম্য জিনিস, নেককারদের প্রতি আল্লাহর এক প্রতিদান। প্রমাণ হিসেবে তিনি আনেন পরবর্তীদের মধ্যে সত্যভাষী সুনামের জন্য ইবরাহীম (আঃ)-এর দোয়া (২৬:৮৪), বিশ্বজগতে নূহ (আঃ)-এর প্রতি সালাম (৩৭:৭৯ ও ৩৭:৮০), আর মুত্তাকীদের ইমাম হওয়ার জন্য রহমানের বান্দাদের প্রার্থনা (২৫:৭৪)।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing Bayan al-Qur'an, draws the line from the other side. Doing a good deed and then looking to be praised for it, especially working to bring the praise about, is blameworthy despite the deed; wanting praise without the deed is far worse. The natural wish to be known for good falls outside the ruling unless a person contrives to win it. Al-Muyassar widens the warning to everyone who does evil and admires it, and everyone who boasts of what he did not do so that people will praise him.",
+            "bn": "মাআরিফুল কুরআন, বায়ানুল কুরআনের বরাতে, সীমারেখাটা টানে অন্য দিক থেকে। ভালো কাজ করে তার প্রশংসার আশায় থাকা, বিশেষ করে প্রশংসা আদায়ের জন্য তৎপর হওয়া, কাজটি করা সত্ত্বেও নিন্দনীয়। আর কাজ না করেই প্রশংসা চাওয়া তার চেয়ে অনেক খারাপ। তবে ভালো কাজের জন্য সুনাম পাওয়ার স্বাভাবিক ইচ্ছা এই বিধানের আওতায় পড়ে না, যদি না কেউ তা আদায়ে কৌশল খাটায়। মুয়াসসার সতর্কবাণীকে আরও ছড়িয়ে দেয়: যে মন্দ কাজ করে তাতে মুগ্ধ থাকে, আর যে না করা কাজের বড়াই করে যাতে মানুষ তার প্রশংসা করে, সবার জন্যই কঠিন হুঁশিয়ারি।"
+          },
+          {
+            "en": "Ibn Kathir sets beside the verse sayings not tied to its occasion. Al-Bukhari records (5219) from Asma' that a woman said: O Allah's Messenger, I have a co-wife; is it a sin for me to claim my husband gave me what he does not give me? He ﷺ said: The one who pretends he has been given what he has not been given is like one who wears two garments of falsehood. Muslim (110) has, in a longer report from Thabit ibn ad-Dahhak, that a false claim made to gain more brings only less.",
+            "bn": "ইবন কাসীর আয়াতের পাশে এমন কিছু হাদীস রাখেন, যা এর নাযিলের প্রেক্ষাপট নিয়ে নয়। বুখারী (৫২১৯) আসমা (রাঃ) থেকে বর্ণনা করেন, এক নারী বললেন: হে আল্লাহর রাসূল, আমার এক সতীন আছে। স্বামী আমাকে যা দেন না, তা দিয়েছেন বলে দাবি করলে কি আমার গুনাহ হবে? তিনি ﷺ বললেন: যাকে যা দেওয়া হয়নি তা পেয়েছে বলে যে ভান করে, সে মিথ্যার দুই কাপড় পরা একজন লোকের মতো। মুসলিম (১১০) সাবিত ইবন দাহহাক (রাঃ)-এর দীর্ঘ এক বর্ণনার ভেতরে আনেন যে, বেশি পাওয়ার জন্য মিথ্যা দাবি করলে কমই জোটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Applause Settles",
+          "bn": "প্রশংসা গায়ে মাখার আগে"
+        },
+        "p": [
+          {
+            "en": "This verse describes particular people in the Prophet's ﷺ lifetime, as the reports name them: hypocrites who stayed behind, and some among the People of the Book who broke a covenant and concealed what they knew. The blame falls on the deeds the verse names, gladness at a wrong and hunger for unearned praise, never on a people as such. It licenses nothing against any Jewish person or community today, and nothing against any living person accused of hypocrisy.",
+            "bn": "বর্ণনাগুলো যাদের নাম নেয়, আয়াতটি নবী ﷺ-এর জীবদ্দশার সেই নির্দিষ্ট মানুষদের কথা বলে: পেছনে থেকে যাওয়া মুনাফিকরা, আর আহলে কিতাবের এমন কিছু লোক, যারা অঙ্গীকার ভেঙে জানা কথা লুকিয়েছিল। নিন্দা পড়ে আয়াতে বলা কাজগুলোর উপর, অর্থাৎ অন্যায়ে খুশি থাকা আর না কামানো প্রশংসার লোভ। কোনো জাতির উপর নয়। আজকের কোনো ইহুদি ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। মুনাফিক বলে অভিযুক্ত কোনো জীবিত মানুষের বিরুদ্ধেও না।"
+          },
+          {
+            "en": "What it leaves with a reader is Marwan's worry, turned inward. Is there something I hid or avoided that I now recall with satisfaction? Is there praise I am carrying for work that was someone else's, or for devotion I only describe? As-Sa'di's line marks the way out: let a good name follow good actually done. And the verse's double warning, do not think them safe, is a reason to correct the record while correcting it is still possible.",
+            "bn": "পাঠকের জন্য আয়াতটি রেখে যায় মারওয়ানের সেই দুশ্চিন্তা, তবে নিজের দিকে ফেরানো। এমন কিছু কি আছে যা লুকিয়েছি বা এড়িয়ে গেছি, আর এখন মনে পড়লে তৃপ্তি লাগে? অন্যের করা কাজের, কিংবা শুধু মুখে বলা ইবাদতের প্রশংসা কি আমি বয়ে বেড়াচ্ছি? সা'দীর কথায় বেরোনোর পথ আছে: সুনাম আসুক সত্যিই করা ভালো কাজের পেছনে পেছনে। আর আয়াতের দুবারের সতর্কবাণী, তাদের নিরাপদ ভেবো না, তাগিদ দেয় এখনই ভুল শুধরে নেওয়ার, যতক্ষণ শোধরানোর সুযোগ আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "3:189": {
     "sections": [
       {

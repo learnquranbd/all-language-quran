@@ -42203,6 +42203,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Guard every word you say about Allah and every wrong you quietly approve, for both are heard and written down.",
     "lessonBn": "আল্লাহ সম্পর্কে বলা প্রতিটি কথা আর মনে মনে সমর্থন করা প্রতিটি অন্যায়ের ব্যাপারে সাবধান থাকুন, কারণ দুটোই শোনা হয়, দুটোই লিখে রাখা হয়।"
+  },
+  "3:188": {
+    "reflectionEn": "Two habits sit side by side in this verse. The first is gladness at a wrong already done: a truth hidden, a duty dodged, and a quiet satisfaction that it worked. The second is an appetite for credit never earned: to be thanked for help not given, admired for knowledge not held, counted among the devout without the devotion. The verse does not wave these away as small vanities. Twice it says: do not think them safe from the punishment. So it leaves a question for me. When did I last feel pleased that something I avoided went unnoticed? And when praise reached me for what I did not do, did I correct it, or let it settle on me?",
+    "reflectionBn": "এ আয়াতে পাশাপাশি দুটি স্বভাব। প্রথমটি হলো করে ফেলা অন্যায়ে খুশি থাকা। সত্য চাপা পড়েছে, দায়িত্ব এড়ানো গেছে, আর মনের ভেতরে একটা তৃপ্তি যে কাজটা উতরে গেল। দ্বিতীয়টি এমন কৃতিত্বের লোভ, যা কখনো অর্জিতই হয়নি। যে সাহায্য করা হয়নি তার জন্য ধন্যবাদ, যে জ্ঞান নেই তার জন্য সম্মান, ইবাদত ছাড়াই ইবাদতগুজার বলে নাম। আয়াতটি এগুলোকে তুচ্ছ অহংকার বলে ছেড়ে দেয় না। দুবার বলে: তাদের আযাব থেকে নিরাপদ ভেবো না। তাই আমার জন্যও একটা প্রশ্ন থেকে যায়। শেষ কবে খুশি হয়েছিলাম এই ভেবে যে, এড়িয়ে যাওয়া কাজটা কারও চোখে পড়েনি? আর যা করিনি তার প্রশংসা কানে এলে আমি কি শুধরে দিয়েছি, নাকি চুপচাপ নিজের গায়ে মেখে নিয়েছি?",
+    "pointsEn": [
+      "Is there a wrong I have done that I now remember with satisfaction rather than regret?",
+      "Have I accepted thanks or admiration recently for work that was really someone else's, or that never happened?",
+      "When I describe my own practice of the religion to others, do I describe what I do or what I would like to be seen doing?",
+      "If the excuses I gave for staying away from a duty were examined, how many of them would hold?",
+      "Can I be glad of a good name I truly earned without arranging things to win it?"
+    ],
+    "pointsBn": [
+      "এমন কোনো অন্যায় কি আমি করেছি, যা মনে পড়লে অনুশোচনা নয়, বরং তৃপ্তি লাগে?",
+      "সম্প্রতি এমন কাজের জন্য কি ধন্যবাদ বা বাহবা নিয়েছি, যা আসলে অন্যের করা, কিংবা যা কখনো হয়ইনি?",
+      "নিজের দ্বীনদারির কথা অন্যকে বলার সময় আমি কি যা করি তা-ই বলি, নাকি যা করতে দেখা যাক বলে চাই তা বলি?",
+      "কোনো দায়িত্ব এড়াতে যেসব অজুহাত দিয়েছি, সেগুলো যাচাই করলে কয়টা টিকবে?",
+      "সত্যিই অর্জন করা সুনামে কি আমি খুশি থাকতে পারি, তা পাওয়ার জন্য আগেভাগে আয়োজন না করে?"
+    ],
+    "lessonEn": "Do not be pleased with a wrong that went unnoticed, and do not accept praise for good you never did; let your name rest only on what you truly do.",
+    "lessonBn": "কারও চোখে না পড়া অন্যায়ে খুশি হবেন না, আর যে ভালো কাজ করেননি তার প্রশংসা গ্রহণ করবেন না। আপনার সুনাম দাঁড়াক কেবল যা সত্যিই করেন তার উপর।"
   }
 };
 
