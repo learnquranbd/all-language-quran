@@ -40287,6 +40287,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Denial starts as a habit of pushing back. When a clear sign or sound reminder reaches you, stop and weigh it before reflex dismisses it.",
     "lessonBn": "অস্বীকারের শুরু হয় ঠেলে সরিয়ে দেওয়ার অভ্যাস থেকে। কোনো স্পষ্ট নিদর্শন বা সঠিক উপদেশ আপনার কাছে এলে, অভ্যাসবশে ফিরিয়ে দেওয়ার আগে থামুন, ওজন করে দেখুন।"
+  },
+  "79:6": {
+    "reflectionEn": "The verse is three words and does not finish its own sentence: on the day the quaking one quakes. It names a day and a shaking, then stops. What shakes, as the commentators picture it, is the earth and the mountains, the things we use to mean steady. Most of us plan as if the floor will hold, and for now it does. The verse is not asking me to fear the ground. It asks what I am standing on inside: what would still be mine if everything under my feet began to move? The verses after it turn to hearts that tremble on that day. The day will come either way. Whether it finds me prepared is the part still open.",
+    "reflectionBn": "আয়াতটি তিন শব্দের, আর নিজের বাক্যটাও শেষ করে না: যেদিন কম্পনকারী কেঁপে উঠবে। একটা দিনের নাম আর একটা কাঁপুনি, তারপরই থেমে যায়। তাফসীরকারদের বর্ণনায় যা কাঁপে তা হলো জমিন আর পাহাড়, অর্থাৎ যাদের আমরা অটলতার উপমা বানাই। আমরা বেশির ভাগ মানুষ পরিকল্পনা করি এমনভাবে, যেন পায়ের নিচের মাটি চিরকাল টিকে থাকবে। এখনকার মতো টিকেও আছে। আয়াত আমাকে মাটিকে ভয় করতে বলছে না। প্রশ্ন করছে ভেতরের ভিত নিয়ে: পায়ের নিচের সবকিছু নড়ে উঠলে কোনটা তখনো আমার থাকবে? পরের আয়াতগুলো চলে যায় সেদিনের কম্পিত হৃদয়ের দিকে। দিনটা আসবেই। সে দিন আমাকে প্রস্তুত পাবে কি না, সেটুকুই এখনো খোলা।",
+    "pointsEn": [
+      "What in my life do I treat as fixed ground, though this verse says the ground itself will shake?",
+      "If that day began tonight, what would I wish I had done with this week?",
+      "When I hear verses about the end, do I let them change one plan, or do I only find them moving?",
+      "Whom have I been meaning to make peace with, as if there will always be more time?",
+      "What daily remembrance of Allah could I keep, so that the day is not a stranger when it comes?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন জিনিসটাকে আমি অটল মাটি ভেবে বসে আছি, অথচ এ আয়াত বলছে মাটিও একদিন কাঁপবে?",
+      "সেই দিন যদি আজ রাতেই শুরু হয়, এ সপ্তাহটা নিয়ে আমার কী আফসোস থাকবে?",
+      "শেষ দিনের আয়াত শুনলে আমি কি অন্তত একটা পরিকল্পনা বদলাই, নাকি শুধু মন ভিজিয়েই থেমে যাই?",
+      "কার সঙ্গে মিটমাট করব করব করে রেখে দিয়েছি, যেন সময় কখনো ফুরাবে না?",
+      "আল্লাহর কোন জিকির আমি রোজ ধরে রাখতে পারি, যাতে দিনটা এলে তা অচেনা না লাগে?"
+    ],
+    "lessonEn": "The ground that seems most solid will one day shake; build your life on what will still stand when it does, while there is time.",
+    "lessonBn": "যে মাটিকে সবচেয়ে মজবুত মনে হয়, একদিন তা-ও কাঁপবে। সময় থাকতেই জীবন গড়ুন এমন কিছুর উপর, যা সেদিনও দাঁড়িয়ে থাকবে।"
   }
 };
 

@@ -159,6 +159,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "79:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words, One Shaking",
+          "bn": "তিন শব্দে এক কম্পন"
+        },
+        "p": [
+          {
+            "en": "Yawma tarjufu ar-rajifa: on the day the quaking one quakes. In Arabic the verse is three words, and two of them share one root, r-j-f, which carries shaking and convulsion. The verb comes first and then a noun built from that same verb, so the thing that shakes is named by its shaking. Five oaths have just been sworn in 79:1 to 79:5, and this is the verse where the surah turns from what it swears by to the day it describes.",
+            "bn": "ইয়াওমা তারজুফুর রাজিফা: যেদিন কম্পনকারী কেঁপে উঠবে। আরবিতে আয়াতটি তিনটি শব্দের, আর তার দুটি শব্দ এসেছে একই ধাতু র-জ-ফ থেকে, যার মধ্যে আছে কাঁপুনি আর আলোড়নের অর্থ। আগে ক্রিয়া, তারপর সেই ক্রিয়া থেকেই গড়া একটি বিশেষ্য। ফলে যা কাঁপে, তার নামই হয়ে যায় তার কাঁপুনি। ৭৯:১ থেকে ৭৯:৫ পর্যন্ত পাঁচটি শপথ এইমাত্র শেষ হয়েছে। এই আয়াতে এসে সূরা শপথের বিষয় ছেড়ে সেই দিনের বর্ণনায় ঢোকে।"
+          },
+          {
+            "en": "The next verse, 79:7, completes the picture with a second that follows the first, and the article on that verse gathers the reports that read the pair as two blasts of the Horn, the forty between them, and the night call of the Prophet ﷺ that quotes both verses. None of that is repeated here. This page stays with two narrower questions that the commentators raise about 79:6 itself: what exactly ar-rajifa is, and what the word yawma, on the day, hangs on in the sentence.",
+            "bn": "পরের আয়াত ৭৯:৭ ছবিটা সম্পূর্ণ করে: প্রথমটির পেছনে আসে দ্বিতীয়টি। জোড়াটিকে শিঙ্গার দুই ফুঁক হিসেবে পড়ার বর্ণনা, দুইয়ের মাঝের চল্লিশ, আর দুটি আয়াত উদ্ধৃত করে নবী ﷺ-এর রাতের সেই আহ্বান, সবই সে আয়াতের প্রবন্ধে আলোচিত হয়েছে। এখানে সেগুলো আর বলা হবে না। এ লেখা থাকবে ৭৯:৬ নিয়ে তাফসীরকারদের তোলা দুটি সরু প্রশ্নে। রাজিফা আসলে কী? আর ইয়াওমা, অর্থাৎ যেদিন, শব্দটি বাক্যের কোথায় গিয়ে ঝুলে আছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Convulsed, and the Convulsed One",
+          "bn": "আলোড়িত হওয়া, আর আলোড়িত যে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi glosses the verb and the noun in turn. Tarjufu means tadtaribu: it is convulsed, thrown into commotion. Ar-rajifa means al-mudtariba, the convulsed one. Read this way, the noun names the thing that undergoes the shaking rather than the thing that causes it. The verb in the verse also has no object. The quaking one quakes, and the sentence does not say what else it shakes. That open space is part of why the commentators give more than one answer to what the rajifa is.",
+            "bn": "কুরতুবী ক্রিয়া আর বিশেষ্য দুটোরই অর্থ আলাদা করে বলেন। তারজুফু মানে তাদতারিবু: আলোড়িত হয়, অস্থির হয়ে ওঠে। আর রাজিফা মানে আল-মুদতারিবা, যে আলোড়িত। এভাবে পড়লে বিশেষ্যটি সেই জিনিসের নাম, যার উপর কাঁপুনি নামে, কাঁপুনি যে ঘটায় তার নয়। আয়াতের ক্রিয়াটিরও কোনো কর্ম নেই। কম্পনকারী কাঁপে, কিন্তু আর কী কাঁপায়, বাক্য তা বলে না। এই ফাঁকা জায়গার কারণেই রাজিফা কী, সে প্রশ্নে তাফসীরকারেরা একটি নয়, একাধিক উত্তর দেন।"
+          },
+          {
+            "en": "Al-Muyassar's paraphrase uses al-Qurtubi's verb: on the day the earth is convulsed, tadtarib, by the first blast. At-Tabari keeps the root of the verse itself: on the day the earth and the mountains quake, tarjufu, for the first blast. Al-Baghawi brings in two more verbs, yatazalzalu and yataharraku, everything quakes and moves for it. Each sentence describes motion in what had seemed still. Whatever the rajifa turns out to be, the scene opens with the most fixed things a listener knows beginning to move.",
+            "bn": "মুয়াসসারের ভাষ্যে কুরতুবীর ক্রিয়াটিই আছে: যেদিন প্রথম ফুঁকে জমিন আলোড়িত হবে, তাদতারিবু। তাবারী আয়াতের নিজের ধাতুটাই রাখেন: যেদিন প্রথম ফুঁকের কারণে জমিন আর পাহাড় কেঁপে উঠবে, তারজুফু। বাগাভী আরও দুটি ক্রিয়া আনেন, ইয়াতাযালযালু আর ইয়াতাহাররাকু: তার জন্য সবকিছু থরথর করে কাঁপে আর নড়ে ওঠে। প্রতিটি বাক্যেই যা স্থির মনে হতো, তাতে গতি নামে। রাজিফা শেষমেশ যা-ই হোক, দৃশ্যের শুরু এখানেই: শ্রোতার চেনা সবচেয়ে অটল জিনিসগুলো নড়তে শুরু করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blast, Ground or Hour",
+          "bn": "ফুঁক, জমিন, নাকি কিয়ামত"
+        },
+        "p": [
+          {
+            "en": "The largest group of readings ties ar-rajifa to the first blowing of the Horn. At-Tabari's own gloss is that the earth and the mountains quake for the first blast, and he supports it with one report, through Mu'awiya and Ali, from Ibn Abbas (RA), who said of the verse: the first blast. Al-Baghawi is more direct. It means the first blast, for which everything quakes and moves, and from which all creatures die. Al-Muyassar names it the blast of death, nafkhat al-imata.",
+            "bn": "সবচেয়ে বড় দলের ব্যাখ্যা রাজিফাকে জুড়ে দেয় শিঙ্গার প্রথম ফুঁকের সঙ্গে। তাবারীর নিজের ব্যাখ্যা হলো, প্রথম ফুঁকের কারণে জমিন আর পাহাড় কেঁপে উঠবে। এর সমর্থনে তিনি একটি বর্ণনা আনেন মুআবিয়া ও আলীর সূত্রে, ইবন আব্বাস (রাঃ) থেকে। আয়াত সম্পর্কে তিনি বলেছেন: প্রথম ফুঁক। বাগাভী আরও সরাসরি বলেন, এর অর্থ প্রথম ফুঁক। তার জন্য সবকিছু থরথর করে কাঁপে ও নড়ে ওঠে, আর তাতেই সব সৃষ্টি মারা যায়। মুয়াসসার এর নাম দেয় নাফখাতুল ইমাতা, মৃত্যুর ফুঁক।"
+          },
+          {
+            "en": "Two other readings name a different thing. Al-Qurtubi reports from Abd ar-Rahman ibn Zayd that the rajifa is the earth itself, while the radifa after it is the Hour. He also gives Mujahid's one-word gloss, az-zalzala, the great quake. As-Sa'di, whose comment on the verse is a single clause, names neither a sound nor the ground but the whole event: it is qiyam as-sa'a, the rising of the Hour. These are not three wordings of one gloss. They answer the question in different ways.",
+            "bn": "আরও দুটি ব্যাখ্যা অন্য কিছুর নাম নেয়। কুরতুবী আবদুর রহমান ইবন যায়দ থেকে বর্ণনা করেন, রাজিফা হলো খোদ জমিন, আর তার পেছনে আসা রাদিফা হলো কিয়ামত। তিনি মুজাহিদের এক শব্দের ব্যাখ্যাও দেন: আয-যালযালা, মহাভূমিকম্প। সা'দীর মন্তব্য এই আয়াতে মাত্র এক বাক্যাংশ। তিনি কোনো আওয়াজ বা মাটির নাম নেন না, নেন পুরো ঘটনার: এটি কিয়ামুস সাআ, কিয়ামতের সংঘটন। এগুলো একই ব্যাখ্যার তিনটি ভিন্ন রূপ নয়। প্রশ্নটির উত্তর তারা দেন ভিন্ন ভিন্নভাবে।"
+          },
+          {
+            "en": "The differences are small but real. On at-Tabari's reading the earth shakes, and the blast is its cause; the lam in lil-nafkha, for the blast, marks the reason. On al-Baghawi's, the blast is itself the rajifa, and the shaking of everything follows from it. On Ibn Zayd's, the earth is what is convulsed, which fits al-Qurtubi's gloss of the noun. As-Sa'di speaks of the event as a whole. The texts read here set these side by side, and this page leaves them there.",
+            "bn": "পার্থক্যগুলো ছোট, কিন্তু সত্যিকারের। তাবারীর পাঠে কাঁপে জমিন, আর ফুঁক তার কারণ। লিন-নাফখা শব্দের লাম, অর্থাৎ ফুঁকের জন্য, সেই কারণটাই জানায়। বাগাভীর পাঠে ফুঁক নিজেই রাজিফা, আর সবকিছুর কাঁপুনি আসে তার থেকে। ইবন যায়দের পাঠে আলোড়িত হয় জমিন, যা কুরতুবীর দেওয়া বিশেষ্যের অর্থের সঙ্গে মেলে। সা'দী কথা বলেন গোটা ঘটনাটি নিয়ে। এখানে পড়া গ্রন্থগুলো মতগুলোকে পাশাপাশি রাখে, এ লেখাও সেভাবেই রেখে দিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Yawma Hangs On",
+          "bn": "ইয়াওমা কোথায় বাঁধা"
+        },
+        "p": [
+          {
+            "en": "The second question is grammatical, and it matters more than it first looks. Yawma, day, stands in the accusative, the case Arabic gives a time at which something happens. A time phrase needs something to attach to: on the day the quaking one quakes, what then? The verse does not finish the thought. So the commentators had to decide where its anchor lies, and al-Qurtubi ties that decision to a larger question, the answer to the five oaths that open the surah.",
+            "bn": "দ্বিতীয় প্রশ্নটি ব্যাকরণের, আর প্রথম দেখায় যতটা মনে হয়, তার গুরুত্ব তার চেয়ে বেশি। ইয়াওমা শব্দটি নাসব অবস্থায় আছে। কোনো কাজ যে সময়ে ঘটে, আরবি সেই সময়কে এই রূপেই বসায়। সময়বাচক শব্দকে কোনো একটি ক্রিয়া বা ভাবের সঙ্গে বাঁধা থাকতে হয়: যেদিন কম্পনকারী কাঁপবে, সেদিন কী? আয়াত কথাটা শেষ করে না। তাই তাফসীরকারদের ঠিক করতে হয়েছে, এর নোঙর কোথায়। কুরতুবী এই সিদ্ধান্তকে বাঁধেন আরও বড় এক প্রশ্নের সঙ্গে: সূরার শুরুর পাঁচ শপথের জবাব কী?"
+          },
+          {
+            "en": "The oath's answer is discussed under 79:1. In the passage just before it, al-Qurtubi reports al-Farra' saying the answer is left unspoken because hearers know the meaning, as if He said: you will surely be raised and reckoned. The passage adds that 79:11, the deniers' question about decayed bones, points to it, reading like a reply to their asking whether they would be raised. Al-Muyassar runs that answer straight into this verse: creation will surely be raised and reckoned, on the day the earth is convulsed. On that reading, yawma simply tells when the raising takes place.",
+            "bn": "শপথের জবাব নিয়ে আলোচনা আছে ৭৯:১ আয়াতের প্রবন্ধে। ঠিক আগের অংশে কুরতুবী ফাররার কথা আনেন: জবাবটা উহ্য রাখা হয়েছে, কারণ শ্রোতারা অর্থ জানে। যেন বলা হয়েছে, তোমাদের অবশ্যই ওঠানো হবে, অবশ্যই হিসাব নেওয়া হবে। সেখানে আরও বলা হয়েছে, ৭৯:১১ আয়াতে পচা হাড় নিয়ে অস্বীকারকারীদের প্রশ্নই এ জবাবের দিকে ইঙ্গিত করে। আয়াতটি যেন তাদের সেই প্রশ্নের উত্তর: আমাদের কি আবার ওঠানো হবে? মুয়াসসার এই জবাবকে সরাসরি এ আয়াতের সঙ্গে জুড়ে দেয়: সৃষ্টিকে অবশ্যই ওঠানো হবে ও হিসাব নেওয়া হবে, সেদিন যেদিন জমিন আলোড়িত হবে। এই পাঠে ইয়াওমা শুধু বলে দেয়, ওঠানো হবে কবে।"
+          },
+          {
+            "en": "Al-Qurtubi records other places for the answer as well. Some put it in 79:26, surely in that is a lesson for whoever fears, arguing that an oath landing on words stated openly in the surah is more fitting than supplying words that are not there; Ibn al-Anbari, as al-Qurtubi quotes him, calls this ugly, because too much speech stands between oath and answer. Others take it to be 79:15, has the story of Musa reached you, meaning it has reached you. The readings that pass through 79:6 itself come next.",
+            "bn": "জবাবের জন্য কুরতুবী আরও কিছু জায়গার কথা বলেন। কেউ কেউ তা রেখেছেন ৭৯:২৬ আয়াতে: নিশ্চয় এতে শিক্ষা আছে তার জন্য যে ভয় করে। তাঁদের যুক্তি, উহ্য কথা ধরে নেওয়ার চেয়ে সূরায় স্পষ্ট বলা কথার উপর শপথ পড়াই বেশি মানানসই। কুরতুবীর উদ্ধৃতিতে ইবনুল আনবারী একে বলেন কুৎসিত, কারণ শপথ আর জবাবের মাঝে কথা অনেক লম্বা হয়ে গেছে। অন্যরা জবাব ধরেছেন ৭৯:১৫, মূসার কাহিনি কি তোমার কাছে পৌঁছেছে, যার অর্থ: পৌঁছেছে। যে মতগুলো খোদ ৭৯:৬ দিয়ে যায়, সেগুলো এরপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Dropped Lam, a Moved Oath",
+          "bn": "হারানো লাম, সরানো শপথ"
+        },
+        "p": [
+          {
+            "en": "Two readings make 79:6 itself the place where the oath lands. The first, which al-Qurtubi introduces with qila, it was said, takes yawma tarjufu ar-rajifa as the answer with a lam dropped: the intended sense is li-yawmi tarjufu, for the day the quaking one quakes. On this reading the oaths are tied directly to that day, and the small particle that would have shown the tie has been left out of the wording. Al-Qurtubi records it without comment of his own.",
+            "bn": "দুটি মত বলে, শপথ এসে পড়েছে খোদ ৭৯:৬ আয়াতে। প্রথমটি কুরতুবী আনেন কীলা, অর্থাৎ বলা হয়েছে, কথাটি দিয়ে। এ মতে ইয়াওমা তারজুফুর রাজিফাই জবাব, শুধু একটি লাম বাদ পড়েছে। মূল অর্থ লি-ইয়াওমি তারজুফু, সেই দিনের জন্য যেদিন কম্পনকারী কাঁপবে। এভাবে পড়লে শপথগুলো সরাসরি সেই দিনের সঙ্গে বাঁধা। যে ছোট অব্যয়টি বাঁধনটা দেখিয়ে দিত, শব্দের ভেতর থেকে তা ছেড়ে দেওয়া হয়েছে। কুরতুবী নিজের কোনো মন্তব্য ছাড়াই মতটি লিখে রাখেন।"
+          },
+          {
+            "en": "The second speaks of taqdim wa ta'khir, a fronting and a delay, meaning the parts are understood in a different order from the recited one. Al-Qurtubi gives the sense as: on the day the quaking one quakes and the follower follows, by those who pull out, drowning. As-Sijistani allowed a version of it that reaches further down the surah, as if He had said: then at once they are on the open ground, and by those who pull out. That pairs the oaths with the words of 79:14 instead.",
+            "bn": "দ্বিতীয় মতটি তাকদীম ও তাখীরের কথা বলে, অর্থাৎ আগে-পরে করা। তিলাওয়াতের ক্রম একটি, কিন্তু অর্থ বুঝতে হবে অন্য ক্রমে। কুরতুবী অর্থটা এভাবে দেন: যেদিন কম্পনকারী কাঁপবে আর পরবর্তীটি পেছনে আসবে, শপথ তাদের, যারা ডুবে গিয়ে টেনে বের করে। সিজিস্তানী এর এমন এক রূপকে সম্ভব বলেছেন, যা সূরার আরও নিচে পৌঁছে যায়। যেন বলা হয়েছে: অমনি তারা খোলা ময়দানে, আর শপথ তাদের যারা টেনে বের করে। এতে শপথ গিয়ে জোড়া লাগে ৭৯:১৪ আয়াতের কথার সঙ্গে।"
+          },
+          {
+            "en": "Ibn al-Anbari answered as-Sijistani in one line, which al-Qurtubi quotes: this is a mistake, because the fa' cannot open speech. The fa' is the particle that begins 79:14, fa-idha, then at once, and a sentence that starts with then needs something before it. The objection is about the structure of Arabic, not the meaning of the day. Ibn al-Anbari then adds, wa-l-awwal al-wajh, the first is the right way, and the passage as fetched does not make plain which earlier view he means by the first.",
+            "bn": "ইবনুল আনবারী এক বাক্যে সিজিস্তানীর জবাব দিয়েছেন, কুরতুবী তা উদ্ধৃত করেন: এটি ভুল, কারণ ফা দিয়ে কথা শুরু হয় না। ৭৯:১৪ আয়াত শুরু হয়েছে এই ফা দিয়েই, ফা-ইযা, অমনি। আর অমনি দিয়ে শুরু হওয়া বাক্যের আগে কিছু একটা থাকা চাই। আপত্তিটা আরবির গঠন নিয়ে, দিনটির অর্থ নিয়ে নয়। এরপর ইবনুল আনবারী যোগ করেন, ওয়াল আওয়ালুল ওয়াজহ: প্রথমটিই সঠিক পথ। তবে প্রথম বলতে আগের কোন মতটি, যে অংশটুকু পড়া হয়েছে তাতে তা পরিষ্কার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sworn on the Trembling Hearts",
+          "bn": "কম্পিত হৃদয়ের উপর শপথ"
+        },
+        "p": [
+          {
+            "en": "A further reading, again under qila, moves the weight to 79:8. On it, al-Qurtubi says, the oath fell on this: that the hearts of the people of the Fire tremble and their eyes are humbled. Yawma is then in the accusative because of that meaning, though the oath does not fall on the day itself. Az-Zajjaj spells out the link: hearts trembling on the day it convulses. His gloss simply sets the words of 79:8 in front of the day, qulubun wajifatun yawma tarjufu. In plain words, the day is the time of the trembling, and the trembling is what is sworn to.",
+            "bn": "আরেকটি মত, এটিও কীলা দিয়ে আনা, ভারটা সরিয়ে নেয় ৭৯:৮ আয়াতে। কুরতুবী বলেন, এ মতে শপথ পড়েছে এই কথার উপর: জাহান্নামবাসীদের হৃদয় কাঁপবে আর তাদের দৃষ্টি নত হবে। তখন ইয়াওমা নাসব অবস্থায় আসে এই অর্থের কারণে, যদিও শপথ খোদ দিনটির উপর পড়েনি। যাজ্জাজ বাঁধনটা খুলে বলেন: কত হৃদয় কাঁপবে সেদিন, যেদিন সে আলোড়িত হবে। তাঁর ব্যাখ্যা ৭৯:৮ আয়াতের শব্দগুলোকেই দিনের আগে বসিয়ে দেয়: কুলুবুন ওয়াজিফাতুন ইয়াওমা তারজুফু। সোজা কথায়, দিনটি হলো কাঁপুনির সময়। আর শপথ করা হয়েছে সেই কাঁপুনির উপরেই।"
+          },
+          {
+            "en": "Read this way, the verse sets one shaking beside another: the ground convulses in 79:6, and hearts tremble in 79:8, as the translation of that verse puts it. That pairing is this page's observation, not al-Qurtubi's. The reading speaks of the people of the Fire because that is how al-Qurtubi frames it. It describes what these verses describe about that Day, and it licenses nothing against any living person or community. No one alive is shown here as the owner of those hearts.",
+            "bn": "এভাবে পড়লে একটি কাঁপুনির পাশে আরেকটি কাঁপুনি এসে দাঁড়ায়। ৭৯:৬ আয়াতে আলোড়িত হয় মাটি, আর ৭৯:৮ আয়াতের অনুবাদ যেমন বলে, সেখানে কাঁপে হৃদয়। এই জোড়া মেলানো এ লেখার নিজের পর্যবেক্ষণ, কুরতুবীর নয়। মতটি জাহান্নামবাসীদের কথা বলে, কারণ কুরতুবী এভাবেই সাজিয়েছেন। সেদিন সম্পর্কে আয়াতগুলো যা বলে, এ মতও কেবল তা-ই বলে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। ওই হৃদয়গুলো কোন জীবিত মানুষের, তা এখানে দেখানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Unspoken Command to Remember",
+          "bn": "না-বলা আদেশ: স্মরণ করো"
+        },
+        "p": [
+          {
+            "en": "The last view al-Qurtubi gives on the grammar is the plainest. Yawma is in the accusative through an implied udhkur, remember. The verse then carries a command whose verb is understood rather than spoken: remember the day the quaking one quakes. This reading needs no link to the oaths at all. In plain words, it lets the verse turn straight to the listener and point at a time. Al-Qurtubi gives it, like the others before it, under qila and without choosing among them.",
+            "bn": "ব্যাকরণ নিয়ে কুরতুবীর দেওয়া শেষ মতটি সবচেয়ে সরল। ইয়াওমা নাসব পেয়েছে একটি উহ্য উযকুর, অর্থাৎ স্মরণ করো, ক্রিয়ার কারণে। তখন আয়াতে থাকে এমন এক আদেশ, যার ক্রিয়া বলা হয়নি, বুঝে নিতে হয়: স্মরণ করো সেই দিন, যেদিন কম্পনকারী কাঁপবে। এ পাঠে শপথের সঙ্গে কোনো বাঁধনের দরকারই পড়ে না। সোজা কথায়, আয়াত তখন সরাসরি শ্রোতার দিকে ফিরে একটি সময়ের দিকে আঙুল তোলে। আগের মতগুলোর মতো এটিও কুরতুবী আনেন কীলা দিয়ে, কোনোটিকে বেছে না নিয়ে।"
+          },
+          {
+            "en": "Set side by side, the readings differ on structure and agree on the day. Yawma may be the time of the raising, the thing sworn to by way of a dropped lam, the head of a reordered passage, the time of the hearts' trembling, or the object of an unspoken remember. Each points to the same event. None of them changes what the day is; they differ only in how the sentence carries it. The only verdicts the fetched texts record are Ibn al-Anbari's, against 79:26 and against as-Sijistani. The rest stand as al-Qurtubi left them, said and also said.",
+            "bn": "পাশাপাশি রাখলে দেখা যায়, মতগুলো গঠনে আলাদা, দিনটিতে এক। ইয়াওমা হতে পারে ওঠানোর সময়, হারানো লামের পথে শপথের বিষয়, আগে-পরে সাজানো অংশের শুরু, হৃদয় কাঁপার সময়, কিংবা না-বলা স্মরণ করোর কর্ম। সবগুলোই একই ঘটনার দিকে ইশারা করে। দিনটা কী, তা কোনো মতেই বদলায় না। বদলায় শুধু, বাক্য দিনটিকে কীভাবে বহন করছে। পড়া গ্রন্থগুলোতে রায় বলতে কেবল ইবনুল আনবারীর কথা: ৭৯:২৬ মতের বিরুদ্ধে, আর সিজিস্তানীর বিরুদ্ধে। বাকিগুলো কুরতুবী যেভাবে রেখেছেন, সেভাবেই আছে: বলা হয়েছে, আরও বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Ground Moves",
+          "bn": "মাটি নড়ে ওঠার আগে"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a hadith to it alone. The narration that quotes it, the Prophet's ﷺ night call that the rajifa has come, belongs to the pair and is treated under 79:7. What remains is the picture the commentators build out of three words: the earth and the mountains, the most settled things a person knows, set in motion, and every creature, in al-Baghawi's words, dying of the first blast. The verse holds that picture in a single breath. It gives no date and no sign of how near the day is, only the certainty that it comes.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীর শুধু এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। যে বর্ণনায় আয়াতটি উদ্ধৃত হয়েছে, রাজিফা এসে গেছে বলে নবী ﷺ-এর রাতের সেই আহ্বান, তা জোড়াটির, আর তার আলোচনা ৭৯:৭ আয়াতে। থেকে যায় তিনটি শব্দ দিয়ে তাফসীরকারদের আঁকা ছবিটি। জমিন আর পাহাড়, মানুষের চেনা সবচেয়ে স্থির জিনিস, নড়ে উঠছে। আর বাগাভীর ভাষায়, প্রথম ফুঁকেই মারা যাচ্ছে সব সৃষ্টি। আয়াত পুরো ছবিটা ধরে রাখে এক নিঃশ্বাসে। কোনো তারিখ দেয় না, দিনটা কত কাছে তারও কোনো আভাস দেয় না। দেয় শুধু এটুকু নিশ্চয়তা যে দিনটা আসবে।"
+          },
+          {
+            "en": "The grammar leaves a practical thought as well. On the last reading the verse is something to be remembered, and remembering is done now, not on the day. The deniers in 79:10 to 79:12 ask whether they will really be returned, and the surah has placed the day before their question. A person who keeps that day in mind does not need the ground to shake in order to take it seriously. The quake will come either way. The remembering is the part still open.",
+            "bn": "ব্যাকরণ থেকেও একটা কাজের কথা বেরিয়ে আসে। শেষ মতে আয়াতটি স্মরণ করার জিনিস, আর স্মরণ করতে হয় এখনই, সেদিন নয়। ৭৯:১০ থেকে ৭৯:১২ আয়াতে অস্বীকারকারীরা জানতে চায়, সত্যিই কি তাদের ফিরিয়ে আনা হবে। সূরা তাদের প্রশ্নের আগেই দিনটিকে বসিয়ে রেখেছে। যে মানুষ দিনটিকে মনে রাখে, তাকে গুরুত্ব দিতে মাটি কেঁপে ওঠার অপেক্ষা তার করতে হয় না। কম্পন আসবেই। স্মরণের অংশটুকুই এখনো খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "79:7": {
     "sections": [
       {
