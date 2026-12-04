@@ -41585,6 +41585,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The door of repentance stays open until the last breath, so turn back while there is time, and leave every person's final end to Allah.",
     "lessonBn": "শেষ নিঃশ্বাস পর্যন্ত তওবার দরজা খোলা থাকে। তাই সময় থাকতেই ফিরে আসুন, আর কার শেষটা কেমন হবে, সে ভার আল্লাহর উপর ছেড়ে দিন।"
+  },
+  "2:63": {
+    "reflectionEn": "The covenant was taken with a mountain raised overhead, and the words that came with it were these: take what We have given you with strength, and remember what is in it, so that you may be mindful. Nothing in the command is about owning the Book or keeping it safe on a shelf. Taking it with strength means earnest effort in doing what it asks, without slackness. Remembering what is in it means reading it, thinking it through and acting on it, and not letting it slip from the mind. No mountain hangs over us, and the next verse says they turned away even after it. So the question falls on the reader: how do I hold what I have been given when nothing presses me to hold it?",
+    "reflectionBn": "মাথার উপর পাহাড় তুলে ধরে অঙ্গীকার নেওয়া হয়েছিল। সঙ্গে বলা হয়েছিল: যা দিয়েছি তা শক্ত করে ধরো, আর তাতে যা আছে তা মনে রাখো, যেন তোমরা তাকওয়া অবলম্বন করতে পারো। এ আদেশে কিতাব নিজের কাছে রাখা বা তাকে যত্নে তুলে রাখার কোনো কথা নেই। শক্ত করে ধরা মানে, যা করতে বলা হয়েছে তা ঢিলেমি ছাড়া মনপ্রাণ দিয়ে করা। মনে রাখা মানে পড়া, ভেবে দেখা, সে অনুযায়ী আমল করা, আর তাকে মন থেকে সরে যেতে না দেওয়া। আমাদের মাথার উপর কোনো পাহাড় ঝুলে নেই। আর পরের আয়াতই বলছে, পাহাড় দেখার পরও তারা মুখ ফিরিয়ে নিয়েছিল। তাই প্রশ্নটা পাঠকের দিকেই ফেরে: কোনো চাপ যখন নেই, তখন আমাকে যা দেওয়া হয়েছে, তা আমি কীভাবে ধরে রাখি?",
+    "pointsEn": [
+      "Which command of the Qur'an do I already know well but hold loosely, as if waiting for something to press me before I act on it?",
+      "When I read the Qur'an, does anything in my day change because of it, or does the reading end where the page ends?",
+      "Am I more careful to finish a recitation than to remember what that recitation asked of me?",
+      "What part of my religion did I take on gladly at first and now carry only out of habit?",
+      "Which one passage could I study closely this week, alone or with someone, until I know how to live by it?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন আদেশটা আমি ভালো করেই জানি, অথচ আলগা করে ধরে আছি, যেন কোনো চাপ না আসা পর্যন্ত আমল করব না?",
+      "কুরআন পড়ার পর আমার দিনের কোনো কিছু কি বদলায়, নাকি পাতা শেষ হলেই পড়াও শেষ?",
+      "তিলাওয়াত শেষ করার দিকে আমার যতটা খেয়াল, সেই তিলাওয়াত আমার কাছে কী চাইল, তা মনে রাখার দিকে কি ততটা খেয়াল আছে?",
+      "দ্বীনের কোন অংশটা শুরুতে খুশিমনে নিয়েছিলাম, আর এখন শুধু অভ্যাসের বশে বয়ে বেড়াচ্ছি?",
+      "এ সপ্তাহে কোন একটি অংশ আমি একা বা কারও সঙ্গে বসে এত মন দিয়ে পড়তে পারি, যাতে বুঝি সে অনুযায়ী কীভাবে চলতে হয়?"
+    ],
+    "lessonEn": "Hold the Book with earnest effort and keep what is in it before your mind; a reading that leaves your conduct untouched is not the holding it asks for.",
+    "lessonBn": "কিতাবকে মনপ্রাণ দিয়ে শক্ত করে ধরুন, আর তাতে যা আছে তা চোখের সামনে রাখুন। যে পড়া আপনার আচরণে কোনো দাগ কাটে না, সে পড়া এ ধরে রাখা নয়।"
   }
 };
 

@@ -3479,6 +3479,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:63": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Mountain Above the Pledge",
+          "bn": "অঙ্গীকারের মাথায় পাহাড়"
+        },
+        "p": [
+          {
+            "en": "Wa-idh akhadhna mithaqakum wa-rafa'na fawqakum at-Tur: and recall when We took your covenant and raised the mountain above you. The verse belongs to al-Baqarah's long run of reminders to the Children of Israel, each opening with wa-idh, and it follows the promise in 2:62 of reward to all who believe and do good. Then the command: khudhu ma ataynakum bi-quwwatin wa-dhkuru ma fihi la'allakum tattaqun, take what We have given you with strength, and remember what is in it, that you may be mindful.",
+            "bn": "ওয়া ইয আখাযনা মীসাকাকুম ওয়া রাফা'না ফাওকাকুমুত তূর: স্মরণ কর, যখন আমি তোমাদের অঙ্গীকার নিয়েছিলাম এবং তোমাদের উপর তূর পাহাড় তুলে ধরেছিলাম। সূরা বাকারায় বনী ইসরাঈলকে স্মরণ করিয়ে দেওয়ার যে লম্বা ধারা চলছে, যার প্রতিটি 'ওয়া ইয' দিয়ে শুরু, আয়াতটি তারই অংশ। এর ঠিক আগে ২:৬২ আয়াতে ঈমান এনে সৎকাজ করা সবার জন্য প্রতিদানের ওয়াদা। তারপর আদেশ: খুযূ মা আতাইনাকুম বিকুওয়াতিন ওয়াযকুরূ মা ফীহি লা'আল্লাকুম তাত্তাকূন। যা দিয়েছি তা শক্ত করে ধরো, আর তাতে যা আছে তা মনে রাখো, যেন তোমরা তাকওয়া অবলম্বন করতে পারো।"
+          },
+          {
+            "en": "Three parts, then: a covenant taken, a mountain raised, and a command with a purpose. The next verse, 2:64, gives the sequel: then you turned away after that, and but for Allah's favour upon you and His mercy you would have been among the losers. Ibn Kathir, in the abridged English, reads that favour as His forgiving them and sending them messengers. The story ends not at the mountain but with a pledge broken and a mercy that still held.",
+            "bn": "তাহলে আয়াতে তিনটি অংশ: অঙ্গীকার নেওয়া, পাহাড় তুলে ধরা, আর উদ্দেশ্যসহ একটি আদেশ। পরের আয়াত ২:৬৪ বাকিটা বলে দেয়: এরপর তোমরা মুখ ফিরিয়ে নিলে। তোমাদের উপর আল্লাহর অনুগ্রহ ও রহমত না থাকলে তোমরা ক্ষতিগ্রস্তদের দলে পড়ে যেতে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ সেই অনুগ্রহের ব্যাখ্যা দেয় এভাবে: তিনি তাদের মাফ করেছেন, তাদের কাছে রাসূল পাঠিয়েছেন। তাই কাহিনি পাহাড়ে গিয়ে থামে না। থামে ভাঙা অঙ্গীকারে, আর এমন রহমতে, যা তখনো তাদের ছেড়ে যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mithaq and Nataqna",
+          "bn": "মীসাক ও নাতাকনা"
+        },
+        "p": [
+          {
+            "en": "Mithaq is a form built on wathiqa, a bond, and at-Tabari says such a bond may be made by an oath, by a pledge or by any other means of making a thing firm. Al-Qurtubi says this verse explains 7:171, where the verb is nataqna, and gathers the linguists on it: Abu 'Ubayda said it means We shook the mountain and pulled it from its place; others said simply, We raised it. Al-Qutabi took it from shaking a waterskin until the butter comes loose, and said the mountain was torn from its base.",
+            "bn": "মীসাক শব্দটি এসেছে ওয়াসীকা থেকে, যার মানে বাঁধন। তাবারী বলেন, এমন বাঁধন কসম দিয়েও হতে পারে, প্রতিশ্রুতি দিয়েও হতে পারে, কিংবা কোনো কিছু পাকা করার অন্য যেকোনো উপায়ে। কুরতুবী বলেন, এ আয়াত ৭:১৭১ আয়াতের অর্থ খুলে দেয়। সেখানে ক্রিয়াটি 'নাতাকনা', আর তিনি এ শব্দে ভাষাবিদদের কথা একসঙ্গে এনেছেন। আবু উবাইদা বলেন, এর মানে আমি পাহাড়টি নাড়িয়ে তার জায়গা থেকে উপড়ে আনলাম। অন্যরা সোজা বলেছেন, আমি তা তুলে ধরলাম। কুতাবী শব্দটি নিয়েছেন মশক ঝাঁকানো থেকে, যতক্ষণ না মাখন আলাদা হয়ে আসে। তাঁর মতে পাহাড়টি গোড়া থেকে উপড়ে আনা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Any Mountain, or That One",
+          "bn": "যেকোনো পাহাড়, নাকি সেই পাহাড়"
+        },
+        "p": [
+          {
+            "en": "Which mountain was it? At-Tabari gives three views with their chains. Mujahid, Qatada, Abu l-'Aliya, 'Ikrima, as-Suddi and Ibn Zayd take at-Tur as a mountain, whichever it was, and Mujahid and Ibn Zayd add that tur is the word for mountain in Syriac. Ibn Jurayj reports Ibn 'Abbas (RA) saying it is the mountain on which the Torah was sent down to Musa (AS), with the Children of Israel below it. Ad-Dahhak reports Ibn 'Abbas saying a tur is only a mountain on which things grow; a bare mountain is not a tur.",
+            "bn": "পাহাড়টি কোনটি ছিল? তাবারী সনদসহ তিনটি মত এনেছেন। মুজাহিদ, কাতাদা, আবুল আলিয়া, ইকরিমা, সুদ্দী ও ইবন যায়দের মতে তূর মানে পাহাড়, যে পাহাড়ই হোক। মুজাহিদ ও ইবন যায়দ যোগ করেন, সুরিয়ানী ভাষায় পাহাড়কে তূর বলা হয়। ইবন জুরাইজ ইবন আব্বাস (রাঃ)-এর কথা বর্ণনা করেন: এ সেই পাহাড়, যার উপর মূসা (আঃ)-এর কাছে তাওরাত নাযিল হয়েছিল, আর বনী ইসরাঈল ছিল তার নিচে। দাহহাক ইবন আব্বাসের আরেক কথা বর্ণনা করেন: যে পাহাড়ে গাছপালা জন্মায়, শুধু সেটাই তূর। ন্যাড়া পাহাড় তূর নয়।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same three views. Ibn Kathir takes at-Tur as the mountain, as 7:171 explains it, names Ibn 'Abbas, Mujahid, 'Ata', 'Ikrima, al-Hasan, ad-Dahhak and ar-Rabi' ibn Anas among those who said so, and calls this the evident reading. On the Syriac remark, al-Baghawi notes that most scholars hold the Qur'an has no language but Arabic; words like this one are shared by both languages.",
+            "bn": "কুরতুবীও একই তিনটি মত দেন। ইবন কাসীরের মতে তূর মানে পাহাড়, যেমন ৭:১৭১ আয়াত তা খুলে বলেছে। যাঁরা এমন বলেছেন, তাঁদের মধ্যে তিনি ইবন আব্বাস, মুজাহিদ, আতা, ইকরিমা, হাসান, দাহহাক ও রাবী ইবন আনাসের নাম নেন, আর এটাকেই স্পষ্ট অর্থ বলেন। সুরিয়ানী শব্দের প্রসঙ্গে বাগাভী জানান, অধিকাংশ আলেমের মতে কুরআনে আরবি ছাড়া অন্য কোনো ভাষা নেই। এ জাতীয় শব্দ দুই ভাষাতেই মিলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Pledge Was Sealed",
+          "bn": "কোন অঙ্গীকার পাকা হলো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says in his own voice that the covenant meant here is the one in 2:83 to 2:85, which begins: you shall worship none but Allah, and be good to parents. Ibn Zayd's report points the same way, for after telling the story he recited that passage. Its terms belong to the articles on 2:83 and on 2:84 to 2:86; this verse records the moment the pledge was sealed.",
+            "bn": "তাবারী নিজের ভাষায় বলেন, এখানে যে অঙ্গীকারের কথা, তা ২:৮৩ থেকে ২:৮৫ আয়াতের অঙ্গীকার। তার শুরু এভাবে: তোমরা আল্লাহ ছাড়া আর কারও ইবাদত করবে না, আর মা-বাবার সঙ্গে সদ্ব্যবহার করবে। ইবন যায়দের বর্ণনাও একই দিকে ইঙ্গিত করে, কারণ কাহিনি বলার পর তিনি ওই অংশটিই তিলাওয়াত করেন। শর্তগুলোর আলোচনা ২:৮৩ এবং ২:৮৪ থেকে ২:৮৬ আয়াতের প্রবন্ধে আছে। এ আয়াত ধরে রাখে অঙ্গীকার পাকা হওয়ার মুহূর্তটি।"
+          },
+          {
+            "en": "The others describe the pledge by its content. Ibn Kathir: to believe in Him alone, with no partner, and to follow His messengers; the mountain was raised so that they would affirm it and take it with strength and resolve. Al-Muyassar: to believe in Allah and single Him out in worship. As-Sa'di calls it the heavy covenant, made firm by the fear of the mountain raised above them.",
+            "bn": "অন্যরা অঙ্গীকারকে চিনিয়েছেন তার বিষয়বস্তু দিয়ে। ইবন কাসীরের মতে তা ছিল শরিকহীন এক আল্লাহর উপর ঈমান আর তাঁর রাসূলদের অনুসরণ। পাহাড় তোলা হয়েছিল, যাতে তারা তা মেনে নেয় আর দৃঢ়তা ও সংকল্পের সঙ্গে ধরে রাখে। মুয়াসসারের ভাষায়, আল্লাহর উপর ঈমান আর একমাত্র তাঁরই ইবাদত। সা'দী একে বলেন ভারী অঙ্গীকার, মাথার উপর তোলা পাহাড়ের ভয় দিয়ে যা মজবুত করা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Mountain Rose",
+          "bn": "পাহাড় কেন উঠল"
+        },
+        "p": [
+          {
+            "en": "Why was the mountain raised at all? The commentators carry several reports from the Companions and their students, and they do not agree. In Ibn Zayd's account in at-Tabari, Musa (AS) brought the tablets, and his people said they would not take them on his word until they saw Allah openly. A thunderbolt struck them dead; revived and told again to take the Book, they refused. Then angels raised the mountain over them, and they took it by covenant. The article on 2:55 and 2:56 covers the thunderbolt.",
+            "bn": "পাহাড় তোলার দরকারই বা কেন হলো? তাফসীরকারেরা সাহাবী ও তাঁদের ছাত্রদের কয়েকটি বর্ণনা এনেছেন, আর সেগুলো এক রকম নয়। তাবারীতে ইবন যায়দের বর্ণনায় আছে, মূসা (আঃ) ফলকগুলো নিয়ে এলেন। তাঁর কওম বলল, শুধু তোমার কথায় আমরা তা নেব না, যতক্ষণ না আল্লাহকে প্রকাশ্যে দেখি। তখন বজ্র এসে তাদের মেরে ফেলল। জীবিত করার পর আবার কিতাব নিতে বলা হলে তারা আবারও অস্বীকার করল। এরপর ফেরেশতারা তাদের মাথার উপর পাহাড় তুলে ধরলেন, আর তারা অঙ্গীকারসহ কিতাব নিল। বজ্রের ঘটনা ২:৫৫ ও ২:৫৬ আয়াতের প্রবন্ধে আছে।"
+          },
+          {
+            "en": "Ibn Zayd closed with a line that al-Qurtubi also relays, through at-Tabari, from some scholars: had they taken it the first time, they would have taken it without a covenant. Al-Baghawi gives a different cause from Ibn 'Abbas: they refused the Torah for the heavy burdens in it. Mujahid and as-Suddi, in at-Tabari, place the event at the gate of 2:58, where they would not enter bowing; Mujahid says that under the mountain they entered prostrate, in fear, their eyes on it.",
+            "bn": "ইবন যায়দ শেষ করেন একটি বাক্যে, যা কুরতুবীও তাবারীর সূত্রে কিছু আলেমের কথা হিসেবে এনেছেন: প্রথমবারেই নিয়ে নিলে তারা অঙ্গীকার ছাড়াই কিতাব পেত। বাগাভী ইবন আব্বাস (রাঃ) থেকে ভিন্ন কারণ আনেন: তাওরাতের ভারী বোঝার কারণে তারা তা নিতে চায়নি। তাবারীতে মুজাহিদ ও সুদ্দী ঘটনাটিকে ২:৫৮ আয়াতের দরজার সঙ্গে যুক্ত করেন, যেখানে তারা মাথা নুইয়ে ঢুকতে রাজি হয়নি। মুজাহিদ বলেন, পাহাড়ের নিচে তারা ভয়ে সিজদাবনত হয়ে ঢুকল, চোখ রইল পাহাড়ের দিকে।"
+          },
+          {
+            "en": "Ibn Kathir mentions that the long narration known as hadith al-futun, from Ibn 'Abbas, has the mountain raised when they refused obedience. Al-Baghawi, from Ibn 'Abbas, and al-Qurtubi, naming no one, describe a mountain of Palestine uprooted to the size of their camp; al-Baghawi adds a report through 'Ata' of fire before them and the sea behind. These are reports, and none is settled here. Plainly said: the verse describes the Children of Israel in the time of Musa (AS), and licenses nothing against any Jewish person or community living now.",
+            "bn": "ইবন কাসীর উল্লেখ করেন, ইবন আব্বাস থেকে 'হাদীসুল ফুতূন' নামে যে দীর্ঘ বর্ণনা আছে, তাতে বলা হয়েছে, আনুগত্যে অস্বীকৃতি জানালে পাহাড় তোলা হয়। বাগাভী ইবন আব্বাস থেকে, আর কুরতুবী কারও নাম না নিয়ে বর্ণনা করেন, ফিলিস্তিনের একটি পাহাড় তাদের শিবিরের মাপে উপড়ে আনা হয়েছিল। বাগাভী আতার সূত্রে আরেকটি বর্ণনা যোগ করেন: সামনে আগুন, পেছনে সাগর। এগুলো বর্ণনা মাত্র, এখানে কোনোটির পক্ষে রায় দেওয়া হচ্ছে না। একটি কথা স্পষ্ট বলা দরকার। আয়াতটি মূসা (আঃ)-এর যুগের বনী ইসরাঈলের কথা বলে। আজকের কোনো ইহুদি ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith Under a Falling Mountain?",
+          "bn": "ঝুলন্ত পাহাড়ের নিচে ঈমান?"
+        },
+        "p": [
+          {
+            "en": "How can a pledge taken under a mountain be squared with 2:256, there is no compulsion in religion? Ma'arif al-Qur'an raises this and answers that they were not being forced to change their religion. They had already accepted Musa (AS) as a prophet and willingly pledged to act on Allah's Book once it was given; refusing it was rebellion against a law they themselves owned as divine. On this reading the threat fell on a broken pledge, not on a belief.",
+            "bn": "প্রশ্ন জাগতে পারে, ২:২৫৬ আয়াত তো বলে দ্বীনের ব্যাপারে কোনো জোরজবরদস্তি নেই। তাহলে মাথার উপর পাহাড় রেখে অঙ্গীকার নেওয়ার সঙ্গে তা মেলে কীভাবে? মাআরিফুল কুরআন এ প্রশ্ন তুলে জবাব দেয়, তাদের ধর্ম বদলাতে বাধ্য করা হচ্ছিল না। মূসা (আঃ)-কে তারা আগেই নবী বলে মেনেছিল। কিতাব পেলে সে অনুযায়ী চলবে, এ অঙ্গীকারও নিজের ইচ্ছায় করেছিল। এখন অস্বীকার করা মানে নিজেরাই যাকে আল্লাহর বিধান বলে মানে, তার বিরুদ্ধে বিদ্রোহ। এ ব্যাখ্যায় হুমকি এসেছিল অঙ্গীকার ভাঙার উপর, বিশ্বাসের উপর নয়।"
+          },
+          {
+            "en": "Al-Qurtubi answers from another side, quoting Ibn 'Atiyya: the only sound view is that Allah created faith in their hearts at the moment of their prostration, not that they believed under force with hearts not at rest. As-Suddi's report in at-Tabari adds that they fell prostrate on one side, watching the mountain with the other, until Allah had mercy on them and lifted it. One answer concerns the law they had accepted, the other the heart; each stays its author's.",
+            "bn": "কুরতুবী অন্য দিক থেকে জবাব দেন, ইবন আতিয়্যার কথা উদ্ধৃত করে: একমাত্র সঠিক মত হলো, সিজদায় পড়ার মুহূর্তে আল্লাহ তাদের অন্তরে ঈমান সৃষ্টি করে দেন। এমন নয় যে অন্তরে প্রশান্তি ছাড়াই তারা চাপে পড়ে ঈমান এনেছিল। তাবারীতে সুদ্দীর বর্ণনা যোগ করে, তারা এক পাশ দিয়ে সিজদায় লুটিয়ে পড়েছিল আর অন্য পাশ দিয়ে পাহাড়ের দিকে তাকিয়ে ছিল, যতক্ষণ না আল্লাহ দয়া করে তা সরিয়ে নিলেন। একটি জবাব তাদের মেনে নেওয়া বিধান নিয়ে, অন্যটি অন্তর নিয়ে। প্রতিটি তার বক্তার নামেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bi-Quwwa Is Not a Grip",
+          "bn": "বিকুওয়াহ মানে মুঠোর জোর নয়"
+        },
+        "p": [
+          {
+            "en": "Bi-quwwa, with strength, does not mean a physical grip. At-Tabari explains it as earnestness in carrying out what was made obligatory: accept what We laid on you in Our Book and act on it with effort, without shortfall or slackness. Al-Qurtubi gives earnestness and effort from Ibn 'Abbas, Qatada and as-Suddi; Abu l-'Aliya says with obedience, Mujahid by acting on it. Al-Qurtubi adds two unnamed views, sincerity and much study; as-Sa'di adds patience upon Allah's commands.",
+            "bn": "বিকুওয়াহ, মানে শক্তির সঙ্গে। এখানে হাতের মুঠোর জোর বোঝানো হয়নি। তাবারী এর ব্যাখ্যা দেন ফরয আদায়ে আন্তরিক চেষ্টা হিসেবে: আমার কিতাবে তোমাদের উপর যা ফরয করেছি, তা মেনে নাও, আর কোনো ত্রুটি বা গড়িমসি ছাড়া চেষ্টা করে আমল কর। কুরতুবী ইবন আব্বাস, কাতাদা ও সুদ্দী থেকে আনেন আন্তরিকতা ও প্রচেষ্টার অর্থ। আবুল আলিয়া বলেন, আনুগত্যের সঙ্গে। মুজাহিদ বলেন, তার উপর আমল করে। কুরতুবী নাম ছাড়া আরও দুটি মত আনেন: ইখলাস, আর বেশি বেশি পড়াশোনা। সা'দী যোগ করেন আল্লাহর আদেশের উপর সবর।"
+          },
+          {
+            "en": "Qatada's version, in at-Tabari and Ibn Kathir, keeps the scene in view: strength is earnestness, or else I will cast it upon you, meaning the mountain, and they affirmed that they would take it with strength. Al-Hasan, in Ibn Kathir, says what We have given you is the Torah. The same words, take it with strength, are said of the tablets to Musa (AS) in 7:145 and to Yahya (AS) in 19:12.",
+            "bn": "তাবারী ও ইবন কাসীরে কাতাদার বর্ণনা দৃশ্যটি চোখের সামনে রাখে: শক্তি মানে আন্তরিকতা, নইলে আমি এটি তোমাদের উপর ফেলে দেব, মানে পাহাড়টি। তখন তারা স্বীকার করল, শক্ত করেই ধরবে। ইবন কাসীরে হাসান বলেন, 'যা দিয়েছি' মানে তাওরাত। শক্ত করে ধরার এই একই কথা ৭:১৪৫ আয়াতে ফলকগুলো নিয়ে মূসা (আঃ)-কে, আর ১৯:১২ আয়াতে ইয়াহইয়া (আঃ)-কে বলা হয়েছে।"
+          },
+          {
+            "en": "Wa-dhkuru ma fihi, remember what is in it, also asks for more than memory. At-Tabari: remember its promise and severe warning, its encouragement and caution, then recite it, take lessons from it and reflect on it. Abu l-'Aliya and ar-Rabi', in Ibn Kathir: read what is in the Torah and act on it. Ibn Zayd: act on it, and do not forget or neglect it. La'allakum tattaqun, at-Tabari says, is so that you fear My punishment and leave disobedience; Ibn 'Abbas, through 'Ikrima: so that you desist from what you are on.",
+            "bn": "ওয়াযকুরূ মা ফীহি, তাতে যা আছে তা মনে রাখো। এখানেও শুধু মুখস্থ রাখার কথা নয়। তাবারী বলেন, এর প্রতিশ্রুতি আর কঠিন সতর্কবাণী, এর উৎসাহ আর ভয় দেখানো মনে রাখো। তারপর তিলাওয়াত কর, শিক্ষা নাও, চিন্তা কর। ইবন কাসীরে আবুল আলিয়া ও রাবী' বলেন: তাওরাতে যা আছে তা পড়ো এবং সে অনুযায়ী আমল কর। ইবন যায়দ বলেন: তার উপর আমল কর, তাকে ভুলে যেও না, অবহেলাও কোরো না। তাবারীর মতে লা'আল্লাকুম তাত্তাকূন মানে, যেন তোমরা আমার শাস্তিকে ভয় কর আর নাফরমানি ছাড়। ইকরিমার সূত্রে ইবন আব্বাস বলেন: যাতে তোমরা যে অবস্থায় আছ, তা থেকে ফিরে আস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read, and Not Restrained",
+          "bn": "পড়ে, অথচ থামে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi turns the verse toward its later readers. This, he says, is the purpose of the Books: acting on what they require, not reciting them with the tongue and chanting them, for that is to cast them aside, a point he credits to ash-Sha'bi and Ibn 'Uyayna. What was binding on those before us, he adds, is binding on us, citing 39:55: follow the best of what has been sent down to you from your Lord. He then brings two narrations, neither attached to this verse: Sunan an-Nasa'i 3106 and Jami' at-Tirmidhi 2653.",
+            "bn": "কুরতুবী আয়াতটিকে পরের পাঠকদের দিকে ঘুরিয়ে দেন। তিনি বলেন, আসমানি কিতাবের আসল উদ্দেশ্য তার দাবি অনুযায়ী আমল করা, শুধু জিহ্বায় তিলাওয়াত আর সুর করে পড়া নয়। তেমন পড়া কিতাবকে ছুঁড়ে ফেলারই নামান্তর। এ কথা তিনি শা'বী ও ইবন উয়াইনার নামে বলেন। তিনি যোগ করেন, আমাদের আগের লোকদের উপর যা বাধ্যতামূলক ছিল, তা আমাদের উপরও বাধ্যতামূলক। দলিল হিসেবে আনেন ৩৯:৫৫ আয়াত: তোমাদের রবের পক্ষ থেকে তোমাদের প্রতি যা নাযিল হয়েছে, তার উত্তমটির অনুসরণ কর। তারপর তিনি দুটি বর্ণনা আনেন, সুনান নাসাঈ ৩১০৬ আর জামে তিরমিযী ২৬৫৩। কোনোটিই এ আয়াতের সঙ্গে যুক্ত নয়।"
+          },
+          {
+            "en": "Abu Sa'id al-Khudri (RA) narrates a sermon at Tabuk in which the Messenger of Allah ﷺ said: 'Shall I not tell you of the best of the people and the worst of the people? Among the best of the people is a man who strives in the cause of Allah on the back of his horse, or on the back of his camel, or on his own two feet, until death comes to him. And among the worst of the people, is an immoral man (Fajir) who reads the Book of Allah but he does not refrain from doing anything bad because of it.'",
+            "bn": "আবু সাঈদ খুদরী (রাঃ) তাবুকের এক খুতবার কথা বর্ণনা করেন, যেখানে রাসূলুল্লাহ ﷺ বলেছিলেন, 'আমি কি তোমাদের বলব না, মানুষের মধ্যে সবচেয়ে ভালো কে আর সবচেয়ে মন্দ কে? সবচেয়ে ভালো মানুষের একজন সেই ব্যক্তি, যে ঘোড়ার পিঠে, উটের পিঠে বা নিজের দুই পায়ে আল্লাহর পথে কাজ করে যায়, যতক্ষণ না তার মৃত্যু আসে। আর সবচেয়ে মন্দ মানুষের একজন সেই পাপাচারী, যে আল্লাহর কিতাব পড়ে, অথচ তার কারণে কোনো মন্দ কাজ থেকে সে বিরত থাকে না।'"
+          },
+          {
+            "en": "The second, in Jami' at-Tirmidhi from Abu d-Darda' (RA) and relayed here by al-Qurtubi, concerns the taking away of knowledge; at-Tirmidhi grades it hasan gharib, so it is only mentioned here. At-Tirmidhi notes a route through 'Awf ibn Malik, which al-Qurtubi says an-Nasa'i records; an-Nasa'i gives the Abu Sa'id hadith no grading. Al-Qurtubi also cites Ibn Mas'ud's words in the Muwatta' on a coming time when the Qur'an's letters are kept and its limits lost, and Malik's remark that one in whom there is no good may still read the Qur'an.",
+            "bn": "দ্বিতীয়টি জামে তিরমিযীতে আবুদ দারদা (রাঃ) থেকে বর্ণিত, কুরতুবী তা এখানে উল্লেখ করেছেন। এর বিষয় মানুষের কাছ থেকে ইলম তুলে নেওয়া। তিরমিযী একে হাসান গরীব বলেছেন, তাই এখানে কেবল উল্লেখ করা হলো। তিরমিযী জানান, এর একটি সূত্র আওফ ইবন মালিক হয়ে এসেছে, আর কুরতুবী বলেন, নাসাঈ সেই সূত্রটি এনেছেন। আবু সাঈদের হাদীসটির কোনো মান নাসাঈ উল্লেখ করেননি। কুরতুবী মুয়াত্তা থেকে ইবন মাসউদ (রাঃ)-এর কথাও আনেন, এমন এক সময় নিয়ে যখন কুরআনের অক্ষর রক্ষা করা হবে, কিন্তু তার সীমারেখা নষ্ট হবে। মালিকের এ কথাও তিনি আনেন: যার মধ্যে কোনো কল্যাণ নেই, সেও কুরআন পড়তে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Mountain in Other Surahs",
+          "bn": "অন্য সূরায় সেই পাহাড়"
+        },
+        "p": [
+          {
+            "en": "The raised mountain returns elsewhere. In 7:171 it hangs over them like a canopy and they think it will fall on them, and the command repeats this verse word for word. In 2:93 the scene is recalled with another ending: take what We have given you with strength and listen; they said, we hear and we disobey. And 4:154 joins the raised mountain to their covenant, the gate and the Sabbath. Earlier in the same run, 2:53 speaks of the Book and the Criterion given to Musa (AS).",
+            "bn": "তুলে ধরা পাহাড়ের কথা কুরআনে আরও আসে। ৭:১৭১ আয়াতে পাহাড়টি তাদের উপর ছাউনির মতো ঝুলে থাকে, আর তারা ভাবে, এই বুঝি তাদের উপর পড়ল। তারপর আদেশটি হুবহু এ আয়াতের ভাষায় আসে। ২:৯৩ আয়াতে একই দৃশ্য, তবে শেষটা ভিন্ন: যা দিয়েছি শক্ত করে ধরো আর শোনো। তারা বলল, আমরা শুনলাম এবং অমান্য করলাম। ৪:১৫৪ আয়াত তুলে ধরা পাহাড়কে জুড়ে দেয় তাদের অঙ্গীকার, দরজা আর শনিবারের বিধানের সঙ্গে। আর এ ধারারই আগের দিকে ২:৫৩ আয়াত মূসা (আঃ)-কে দেওয়া কিতাব ও ফুরকানের কথা বলে।"
+          },
+          {
+            "en": "For a reader now, the verse is not a scene watched from outside. Al-Qurtubi said that what bound them binds us. The mountain was a sign given once, and 2:64 records that it did not keep them from turning away. What keeps a reader is the unforced, daily holding the verse names: earnest effort, reading with reflection, and acting on what is read, in the hope of taqwa.",
+            "bn": "আজকের পাঠকের কাছে এ আয়াত বাইরে দাঁড়িয়ে দেখার কোনো দৃশ্য নয়। কুরতুবী বলেছেন, যা তাদের উপর বাধ্যতামূলক ছিল, তা আমাদের উপরও বাধ্যতামূলক। পাহাড় ছিল একবারের নিদর্শন, আর ২:৬৪ আয়াত জানায়, তাও তাদের মুখ ফিরিয়ে নেওয়া ঠেকাতে পারেনি। পাঠককে যা ধরে রাখে, তা আয়াতে বলা সেই রোজকার, চাপহীন ধরে রাখা: মনপ্রাণ দিয়ে চেষ্টা, ভেবে ভেবে পড়া, আর পড়া অনুযায়ী আমল করা, তাকওয়ার আশায়।"
+          }
+        ]
+      }
+    ]
+  },
   "2:65-66": {
     "sections": [
       {
