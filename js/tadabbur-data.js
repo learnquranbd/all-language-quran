@@ -40227,6 +40227,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Refusing the truth rarely ends in stillness; it turns into effort against it. When you have turned from something clear, turn back before your striving builds on the refusal.",
     "lessonBn": "সত্যকে প্রত্যাখ্যান করে মানুষ খুব কমই থেমে থাকে, সেটা গড়িয়ে যায় তার বিরুদ্ধে খাটুনিতে। স্পষ্ট কিছু থেকে মুখ ফেরালে, সেই প্রত্যাখ্যানের উপর আপনার চেষ্টা দাঁড়িয়ে যাওয়ার আগেই ফিরে আসুন।"
+  },
+  "79:39": {
+    "reflectionEn": "Two verses draw a person in two strokes: he overstepped the bounds Allah set, and he chose this life over the next. Then four Arabic words give the end: the Blaze, it is the abode. No name is given, only a state, and the place answers to the state. The same word for abode returns two verses later for Paradise, and between the two endings only one noun changes. So the verse reads less like a door slammed shut than a signpost read while the road can still be changed. Every day I choose between an ease that costs me later and an obedience that costs me now. Where is my choosing pointing? And do I hear this verse as a sentence on others, or as a warning to myself?",
+    "reflectionBn": "দুই আয়াতে দুই আঁচড়ে একজন মানুষের ছবি আঁকা হয়েছে। সে আল্লাহর বেঁধে দেওয়া সীমা ছাড়িয়েছে, আর পরকালের বদলে দুনিয়ার জীবনকে বেছে নিয়েছে। তারপর চারটি আরবি শব্দে তার শেষটা জানানো হয়: জাহীম, সেটাই আবাস। কারও নাম নেই, আছে শুধু একটা অবস্থা, আর ঠিকানা মিলে যায় সেই অবস্থার সঙ্গে। দুই আয়াত পরে জান্নাতের বেলায় আবাস শব্দটাই আবার ফিরে আসে। দুই পরিণতির মাঝে বদলায় কেবল একটি বিশেষ্য। তাই আয়াতটা যেন মুখের উপর বন্ধ করে দেওয়া দরজা নয়, বরং পথের ধারে লেখা এক ফলক, যা পড়ার সময় পথ বদলানোর সুযোগ এখনো আছে। প্রতিদিন আমি বেছে নিই: এমন আরাম, যার দাম পরে দিতে হবে, নাকি এমন আনুগত্য, যার দাম এখনই দিতে হয়। আমার বাছাইগুলো কোন দিকে মুখ করে আছে? আর এ আয়াত শুনে আমি কি অন্যের উপর রায় খুঁজি, নাকি নিজের জন্য সতর্কবাণী শুনি?",
+    "pointsEn": [
+      "Where in my week do I take the ease now and push the cost to later, and which way does that trade lean?",
+      "Which command of Allah have I been treating as something to argue with rather than something to obey?",
+      "If my daily habits were a road, which of the two abodes named in 79:39 and 79:41 would they be heading towards?",
+      "When I hear a warning like this one, does my mind go first to other people, or does it reach me?",
+      "What one choice could I change today so that what I strive for points the other way?"
+    ],
+    "pointsBn": [
+      "আমার সপ্তাহের কোন জায়গায় আমি আরামটা এখনই নিয়ে নিই আর দামটা পরের জন্য ঠেলে দিই? সেই লেনদেন কোন দিকে হেলে আছে?",
+      "আল্লাহর কোন হুকুমকে আমি মেনে নেওয়ার বদলে তর্কের বিষয় বানিয়ে রেখেছি?",
+      "আমার রোজকার অভ্যাসগুলো যদি একটা পথ হতো, ৭৯:৩৯ ও ৭৯:৪১ আয়াতে বলা দুই আবাসের কোনটির দিকে তা এগোত?",
+      "এমন সতর্কবাণী শুনলে আমার মন কি প্রথমে অন্যদের কথা ভাবে, নাকি কথাটা আমার কাছেই পৌঁছায়?",
+      "আজ কোন একটি বাছাই বদলালে আমার চেষ্টা-সাধনার মুখ অন্য দিকে ঘুরবে?"
+    ],
+    "lessonEn": "The verse names a state and where it ends; check today whether your choices put this world's ease above Allah's command, and turn them while the road is still open.",
+    "lessonBn": "আয়াতটি একটি অবস্থা আর তার পরিণতির কথা বলে। আজই যাচাই করুন, আপনার বাছাইগুলো আল্লাহর হুকুমের চেয়ে দুনিয়ার আরামকে বড় করে দেখছে কি না, আর পথ খোলা থাকতেই সেগুলো ঘুরিয়ে নিন।"
   }
 };
 

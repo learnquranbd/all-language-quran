@@ -1627,6 +1627,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "79:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Answer Fa-Amma Awaited",
+          "bn": "ফা-আম্মা যে জবাবের অপেক্ষায়"
+        },
+        "p": [
+          {
+            "en": "Fa-inna al-jahima hiya al-ma'wa: then indeed the Blaze, it is the abode. The verse is four Arabic words long, and it is not a sentence that stands on its own. Two verses earlier, fa-amma man tagha, so as for the one who transgressed, opened a condition, and 79:38 added a second act, wa athara al-hayata ad-dunya, and preferred the life of this world. This verse is the answer that condition was waiting for, and its opening fa is the link that ties the answer back to it.",
+            "bn": "ফাইন্নাল জাহীমা হিয়াল মা'ওয়া: তবে নিশ্চয়ই জাহীম, সেটাই আবাস। আয়াতটি মাত্র চারটি আরবি শব্দের, আর একা দাঁড়িয়ে থাকা পূর্ণ বাক্য এটি নয়। দুই আয়াত আগে ফাআম্মা মান তাগা, অর্থাৎ যে সীমালঙ্ঘন করেছে, এই কথায় একটা শর্ত খোলা হয়েছিল। ৭৯:৩৮ আয়াত তাতে দ্বিতীয় কাজটি যোগ করে: ওয়া আছারাল হায়াতাদ দুনইয়া, আর সে দুনিয়ার জীবনকে প্রাধান্য দিয়েছে। সেই শর্ত যে জবাবের অপেক্ষায় ছিল, এ আয়াত সেই জবাব। শুরুর ফা অক্ষরটিই জবাবকে শর্তের সঙ্গে বেঁধে দেয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, which treats 79:37 to 79:39 as one passage, counts what comes before this verse as the two marks of the people of the Fire. The first is that, instead of remaining loyal to Allah and His Messenger ﷺ and following their commands, they take the line of rejection and rebellion. The second is that they prefer the life of this world to that of the Hereafter. Those who carry both marks, it says, will have the Blazing Fire, that is Hell, as their abode. The two earlier verses are read here only as the setting.",
+            "bn": "মাআরিফুল কুরআন ৭৯:৩৭ থেকে ৭৯:৩৯ পর্যন্ত একটি অংশ হিসেবে আলোচনা করে। এ আয়াতের আগের কথাগুলোকে সে গোনে জাহান্নামবাসীদের দুটি চিহ্ন হিসেবে। প্রথমটি হলো, আল্লাহ ও তাঁর রাসূল ﷺ-এর প্রতি অনুগত থেকে তাঁদের হুকুম মানার বদলে তারা প্রত্যাখ্যান আর বিদ্রোহের পথ ধরে। দ্বিতীয়টি হলো, তারা পরকালের চেয়ে দুনিয়ার জীবনকে বেশি পছন্দ করে। মাআরিফ বলে, যাদের মধ্যে এই দুই চিহ্ন আছে, জ্বলন্ত আগুন অর্থাৎ জাহান্নামই হবে তাদের আবাস। আগের দুই আয়াত এখানে শুধু প্রেক্ষাপট হিসেবে পড়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Article Doing a Pronoun's Work",
+          "bn": "সর্বনামের জায়গায় আলিফ-লাম"
+        },
+        "p": [
+          {
+            "en": "The English printed with the verse here reads Hellfire will be [his] refuge, and the brackets are honest: the Arabic has no separate word for his. It says al-ma'wa, the abode, with the definite article and nothing more. Al-Qurtubi addresses exactly this gap. His whole comment on the verse is two short clauses: ay ma'wahu, meaning his abode; wa-l-alif wa-l-lam badal min al-ha', and the alif and lam stand in place of the ha'. The ha' is the attached pronoun his, and on his reading the article al- is doing that pronoun's work.",
+            "bn": "এখানে আয়াতের সঙ্গে ছাপা ইংরেজি অনুবাদে his শব্দটি বন্ধনীর ভেতরে রাখা হয়েছে, আর বন্ধনীটা সৎ। আরবিতে 'তার' বোঝাতে আলাদা কোনো শব্দ নেই। আছে শুধু আল-মা'ওয়া, নির্দিষ্টবাচক আল সহ 'আবাস', এর বেশি কিছু নয়। কুরতুবী ঠিক এই ফাঁকটার কথাই বলেন। আয়াতের উপর তাঁর পুরো মন্তব্য দুটি ছোট বাক্যাংশ: আই মা'ওয়াহু, অর্থাৎ তার আবাস; ওয়াল আলিফু ওয়াল লামু বাদালুন মিনাল হা, আর আলিফ-লাম এসেছে হা-এর বদলে। এই হা হলো শব্দের সঙ্গে জোড়া সর্বনাম 'তার'। তাঁর পাঠে আল নিজেই সেই সর্বনামের কাজ করছে।"
+          },
+          {
+            "en": "So the definite word is not a general statement that Hell is a refuge for people at large. It points back to one person, the one drawn in 79:37 and 79:38, and says his abode is the Blaze. The Bengali translation printed here supplies tar, his, as al-Qurtubi does. As-Sa'di reaches the same place by another route: right after quoting the verse he adds lahu, for him, before his gloss begins. The two commentators fill the one gap in the wording, each in his own way, and both fill it with the same person.",
+            "bn": "তাই নির্দিষ্টবাচক শব্দটি সাধারণভাবে সব মানুষের জন্য জাহান্নামকে আশ্রয় বলছে না। শব্দটি পেছনে ফিরে ইঙ্গিত করে একজনের দিকে, ৭৯:৩৭ ও ৭৯:৩৮ আয়াতে যার ছবি আঁকা হয়েছে। বলছে, তার আবাস জাহীম। এখানে ছাপা বাংলা অনুবাদও কুরতুবীর মতো 'তার' শব্দটি বসিয়ে দিয়েছে: জাহান্নামই হবে তার আবাসস্থল। সা'দী একই জায়গায় পৌঁছান অন্য পথে। আয়াত উদ্ধৃত করেই তিনি ব্যাখ্যার আগে জুড়ে দেন লাহু, অর্থাৎ তার জন্য। শব্দের একটিমাত্র ফাঁক দুই তাফসীরকার নিজ নিজ ভঙ্গিতে পূরণ করেন, আর দুজনেই পূরণ করেন একই মানুষ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dwelling, Abode and Destination",
+          "bn": "মনজিল, মা'ওয়া, মাসীর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss is the longest of the Arabic ones fetched for this verse, and it still fits in one sentence. He first names the place: nar Allah allati ismuha al-jahim, the Fire of Allah whose name is al-Jahim. The word in the verse is treated as a name, the name of that Fire. Then he unfolds al-ma'wa into three nouns: hiya manziluhu wa ma'wahu, it is his dwelling and his abode, wa masiruhu alladhi yasiru ilayhi yawm al-qiyama, and his destination, which he comes to on the Day of Resurrection.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা আরবি তাফসীরগুলোর মধ্যে তাবারীর ব্যাখ্যাই সবচেয়ে দীর্ঘ, তবু তা একটি বাক্যেই শেষ। প্রথমে তিনি জায়গাটির পরিচয় দেন: নারুল্লাহিল্লাতী ইসমুহাল জাহীম, আল্লাহর সেই আগুন, যার নাম জাহীম। অর্থাৎ আয়াতের শব্দটিকে তিনি নাম হিসেবে পড়েন, সেই আগুনের নাম। তারপর আল-মা'ওয়াকে তিনি খুলে বলেন তিনটি বিশেষ্যে: হিয়া মানযিলুহু ওয়া মা'ওয়াহু, সেটাই তার মনজিল ও তার আবাস; ওয়া মাসীরুহুল্লাযী ইয়াসীরু ইলাইহি ইয়াওমাল কিয়ামাহ, আর তার গন্তব্য, কিয়ামতের দিন যেখানে সে গিয়ে পৌঁছাবে।"
+          },
+          {
+            "en": "The three nouns do not repeat one another. The first two name a place where he stays; the second is the verse's own word, now with the pronoun spelled out, just as al-Qurtubi said it should be read. The third adds movement and time: a place arrived at, and arrived at on a named day. At-Tabari's last phrase also answers a question the verse leaves open, namely when. The verse has no verb and no tense; it says only that the Blaze is the abode. At-Tabari places the arrival on the Day of Resurrection, the Day the surrounding verses describe.",
+            "bn": "তিনটি বিশেষ্য একই কথার পুনরাবৃত্তি নয়। প্রথম দুটি এমন জায়গার নাম, যেখানে সে থাকবে। দ্বিতীয়টি আয়াতেরই শব্দ, এবার সর্বনামটা স্পষ্ট করে বলা, ঠিক যেভাবে কুরতুবী পড়তে বলেছিলেন। তৃতীয়টি যোগ করে চলা আর সময়: এমন জায়গা, যেখানে গিয়ে পৌঁছাতে হয়, আর পৌঁছাতে হয় নির্দিষ্ট এক দিনে। তাবারীর শেষ বাক্যাংশ আয়াতের খোলা রাখা একটি প্রশ্নেরও জবাব দেয়: কখন? আয়াতে কোনো ক্রিয়া নেই, কাল নেই। শুধু বলা হয়েছে, জাহীমই আবাস। তাবারী পৌঁছানোর সময় বেঁধে দেন কিয়ামতের দিনে, আশপাশের আয়াতগুলো যে দিনের বর্ণনা দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Residence Tied to a Condition",
+          "bn": "অবস্থার সঙ্গে বাঁধা ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di uses two other nouns: al-maqarr wa-l-maskan, the place of settling and the place of living. Then comes the phrase that shapes how the passage is read: li-man hadhihi haluhu, for whoever this is his condition. He does not say for a certain man, or for a certain people. He says for whoever is in this state, the state 79:37 and 79:38 have just drawn. On his wording the verse attaches the abode to a condition, and whoever is in that condition falls under it, without the verse naming any of them.",
+            "bn": "সা'দী ব্যবহার করেন আরও দুটি বিশেষ্য: আল-মাকাররু ওয়াল মাসকান, স্থির হয়ে থাকার জায়গা আর বসবাসের জায়গা। তারপর আসে সেই বাক্যাংশ, যা পুরো অংশটি পড়ার ধরন ঠিক করে দেয়: লিমান হাযিহী হালুহু, যার অবস্থা এমন, তার জন্য। তিনি বলেন না, অমুক লোকের জন্য, বা অমুক জাতির জন্য। তিনি বলেন, যে এই অবস্থায় আছে, তার জন্য। অবস্থাটা সেটাই, যার ছবি ৭৯:৩৭ ও ৭৯:৩৮ আয়াত এইমাত্র এঁকেছে। তাঁর ভাষায় আয়াতটি আবাসকে বেঁধে দেয় একটা অবস্থার সঙ্গে। যে সেই অবস্থায় থাকবে, সে-ই এর আওতায় পড়বে, অথচ আয়াত কারও নাম নেয় না।"
+          },
+          {
+            "en": "The Muyassar takes 79:37 to 79:39 in one sentence and words the condition its own way: as for whoever rebelled against Allah's command, tamarrada 'ala amr Allah, and preferred the life of this world to the Hereafter, fa-inna masirahu ila an-nar, then his destination is the Fire. Two things in that sentence are worth noticing. The transgression of tagha is measured against Allah's command, not against some loose idea of excess. And where the verse says al-jahim, the Muyassar says simply an-nar, the Fire, the plain word at-Tabari also used when he named it.",
+            "bn": "মুয়াসসার ৭৯:৩৭ থেকে ৭৯:৩৯ পর্যন্ত একটি বাক্যে বলে, আর অবস্থাটা নিজের মতো করে প্রকাশ করে: যে আল্লাহর হুকুমের বিরুদ্ধে বিদ্রোহ করেছে, তামাররাদা আলা আমরিল্লাহ, আর আখিরাতের উপর দুনিয়ার জীবনকে প্রাধান্য দিয়েছে, ফাইন্না মাসীরাহু ইলান নার, তার গন্তব্য আগুন। এ বাক্যে দুটি জিনিস খেয়াল করার মতো। তাগা শব্দের সীমালঙ্ঘন মাপা হয়েছে আল্লাহর হুকুম দিয়ে, বাড়াবাড়ির কোনো ঢিলেঢালা ধারণা দিয়ে নয়। আর আয়াতে যেখানে আল-জাহীম, মুয়াসসার সেখানে সোজা বলে আন-নার, আগুন। তাবারীও জাহীমের পরিচয় দিতে এই সাদামাটা শব্দটিই ব্যবহার করেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Zaqqum and Hamim in One Line",
+          "bn": "এক বাক্যে যাক্কুম ও হামীম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's Arabic comment is a single sentence, and it is the only one fetched here that says what the abode holds. Fa-inna masirahu ila al-jahim, his destination is the Blaze; wa inna mat'amahu min az-zaqqum, and his food is from Zaqqum; wa mashrabahu min al-hamim, and his drink is from Hamim. The abridged English edition, which treats 79:34 to 79:43 together, keeps the same three parts: his final destination will be Hell, his food will be from the tree of Zaqqum, and his drink will be from Hamim.",
+            "bn": "ইবন কাসীরের আরবি মন্তব্য একটিমাত্র বাক্য। এখানে সংগ্রহ করা তাফসীরগুলোর মধ্যে কেবল এটিই বলে, সেই আবাসে কী আছে। ফাইন্না মাসীরাহু ইলাল জাহীম, তার গন্তব্য জাহীম; ওয়া ইন্না মাত'আমাহু মিনায যাক্কুম, তার খাবার যাক্কুম থেকে; ওয়া মাশরাবাহু মিনাল হামীম, আর তার পানীয় হামীম থেকে। ইংরেজি সংক্ষিপ্ত সংস্করণ ৭৯:৩৪ থেকে ৭৯:৪৩ পর্যন্ত একসঙ্গে আলোচনা করে, আর সেখানেও এই তিনটি অংশই আছে: তার শেষ গন্তব্য জাহান্নাম, তার খাবার যাক্কুম গাছ থেকে, আর তার পানীয় হামীম থেকে।"
+          },
+          {
+            "en": "Ibn Kathir gives no verse references for Zaqqum or Hamim at this place, and this article adds none from memory; it reports his sentence as he wrote it. His wording also shows how he hears al-ma'wa. Like at-Tabari and the Muyassar, he renders it with masir, destination, a word that looks towards an end that is reached. Three of the six Arabic texts fetched thus meet on one noun. Al-Baghawi, the sixth, gives no gloss at all here: his entry for the verse repeats its words, fa-inna al-jahima hiya al-ma'wa, and goes no further.",
+            "bn": "যাক্কুম বা হামীমের জন্য ইবন কাসীর এখানে কোনো আয়াতের উল্লেখ দেননি, আর এ লেখাও স্মৃতি থেকে কোনো উল্লেখ জুড়ছে না। তাঁর বাক্য যেমন লিখেছেন, তেমনই তুলে ধরা হলো। তাঁর শব্দ থেকে এটাও বোঝা যায়, আল-মা'ওয়াকে তিনি কীভাবে শোনেন। তাবারী ও মুয়াসসারের মতো তিনিও একে বলেন মাসীর, গন্তব্য, এমন শব্দ যার চোখ শেষ ঠিকানার দিকে। ফলে সংগ্রহ করা ছয়টি আরবি তাফসীরের তিনটি একই বিশেষ্যে এসে মেলে। ষষ্ঠটি বাগাভী, এখানে তিনি কোনো ব্যাখ্যাই দেননি। আয়াতের জন্য তাঁর লেখায় শুধু আয়াতটিই আছে, ফাইন্নাল জাহীমা হিয়াল মা'ওয়া, এর বেশি কিছু নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Six Glosses Without a Quarrel",
+          "bn": "ছয় ব্যাখ্যা, কোনো বিরোধ নেই"
+        },
+        "p": [
+          {
+            "en": "Set side by side, the glosses fetched for this verse do not disagree. Each takes al-jahim as the Fire and al-ma'wa as the place where the transgressor ends up and stays. What differs is the angle of the noun each one reaches for. Al-Qurtubi spells out the missing pronoun. At-Tabari gives a dwelling, an abode and a destination, and dates the arrival. As-Sa'di gives a settling place and a home, and ties them to a condition. The Muyassar and Ibn Kathir give a destination, and Ibn Kathir adds the food and drink.",
+            "bn": "পাশাপাশি রাখলে দেখা যায়, এ আয়াতের জন্য সংগ্রহ করা ব্যাখ্যাগুলোর মধ্যে কোনো মতভেদ নেই। সবাই আল-জাহীম বলতে আগুন বোঝেন, আর আল-মা'ওয়া বলতে সেই জায়গা, যেখানে সীমালঙ্ঘনকারী শেষে গিয়ে থেকে যায়। পার্থক্য শুধু এতে যে, কে কোন বিশেষ্য বেছে নিয়েছেন। কুরতুবী না-বলা সর্বনামটা স্পষ্ট করেন। তাবারী দেন মনজিল, আবাস আর গন্তব্য, সঙ্গে পৌঁছানোর দিনটাও। সা'দী দেন স্থির হওয়ার জায়গা আর বাসস্থান, আর সেগুলো বেঁধে দেন একটা অবস্থার সঙ্গে। মুয়াসসার আর ইবন কাসীর বলেন গন্তব্য, আর ইবন কাসীর জুড়ে দেন খাবার ও পানীয়ের কথা।"
+          },
+          {
+            "en": "No commentator here offers a second reading of the verse to be weighed against the first, so none is invented for the sake of balance. The verse is short, and the commentaries are short with it. When the condition has been drawn in full across two verses, the answer needs only four words, and the commentators found nothing in those four words that needed defending or disputing. What they did was name the place, say whose it is, and say when he reaches it. The verse leaves the rest to what came before it.",
+            "bn": "এখানে কোনো তাফসীরকার আয়াতের এমন দ্বিতীয় কোনো পাঠ দেননি, যা প্রথমটির বিপরীতে মেপে দেখতে হবে। তাই ভারসাম্যের খাতিরে কোনো মতভেদ বানিয়ে নেওয়া হচ্ছে না। আয়াত ছোট, আর তাফসীরগুলোও তার সঙ্গে ছোট। দুই আয়াত জুড়ে অবস্থাটার পুরো ছবি আঁকা হয়ে গেলে জবাবের জন্য চারটি শব্দই যথেষ্ট। ওই চার শব্দে তাফসীরকারেরা এমন কিছু পাননি, যার পক্ষে যুক্তি দিতে হবে বা যা নিয়ে তর্ক করতে হবে। তাঁরা যা করেছেন তা হলো জায়গাটার নাম বলা, সেটা কার তা বলা, আর সে কখন সেখানে পৌঁছাবে তা বলা। বাকিটা আয়াত ছেড়ে দেয় আগের আয়াতগুলোর হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Garden in the Same Frame",
+          "bn": "একই কাঠামোয় জান্নাত"
+        },
+        "p": [
+          {
+            "en": "Two verses later the same sentence returns with one word changed: fa-inna al-jannata hiya al-ma'wa, then indeed the Garden, it is the abode. That verse has its own reflection and is only pointed to here. Ibn Kathir, in the abridged English, glosses it as his final abode, his destination and his place of return, the spacious Paradise. The frame is identical: fa-inna, the place, hiya, al-ma'wa. Only the noun for the place differs, so the two outcomes are set out in matching words, after two portraits that also match in shape.",
+            "bn": "দুই আয়াত পরে একই বাক্য ফিরে আসে, বদলায় শুধু একটি শব্দ: ফাইন্নাল জান্নাতা হিয়াল মা'ওয়া, তবে নিশ্চয়ই জান্নাত, সেটাই আবাস। সে আয়াতের আলাদা আলোচনা আছে, এখানে শুধু তার দিকে ইঙ্গিত করা হলো। ইংরেজি সংক্ষিপ্ত সংস্করণে ইবন কাসীর এর ব্যাখ্যা দেন এভাবে: তার শেষ আবাস, তার গন্তব্য, তার ফেরার জায়গা হবে প্রশস্ত জান্নাত। কাঠামো হুবহু এক: ফাইন্না, তারপর জায়গার নাম, তারপর হিয়া, তারপর আল-মা'ওয়া। আলাদা কেবল জায়গার নামটি। ফলে দুই পরিণতি বলা হয়েছে মিলিয়ে রাখা শব্দে, আর তার আগে আঁকা দুই ছবিও গড়নে মেলানো।"
+          },
+          {
+            "en": "The pronoun hiya, it, standing between the place and the word abode, appears in both verses. No commentary fetched here remarks on it, so nothing about it is attributed. What the reader can notice, as this article's own observation, is what the shared frame does. It puts the two endings into one sentence shape, so that the whole difference falls on what was done: in 79:37 and 79:38 on one side, in 79:40 on the other. The abode is the same word for both. Which place it names follows from the life described before it.",
+            "bn": "জায়গার নাম আর 'আবাস' শব্দের মাঝখানে যে সর্বনাম হিয়া, অর্থাৎ 'সেটা', দুই আয়াতেই তা আছে। এখানে সংগ্রহ করা কোনো তাফসীর এ নিয়ে কিছু বলেনি, তাই এ সম্পর্কে কারও নামে কিছু বলা হচ্ছে না। তবে পাঠক নিজেই লক্ষ করতে পারেন, আর এটা এ লেখার নিজস্ব পর্যবেক্ষণ, যে একই কাঠামো কী কাজ করে। দুই পরিণতিকে সে একই বাক্যের ছাঁচে ঢালে। ফলে পুরো পার্থক্যটা গিয়ে পড়ে মানুষটি কী করেছে তার উপর: একদিকে ৭৯:৩৭ ও ৭৯:৩৮, অন্যদিকে ৭৯:৪০। আবাস শব্দটা দুজনের জন্যই এক। কোন জায়গার নাম তাতে বসবে, তা ঠিক করে আগে বর্ণিত জীবনটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A State Named, Nobody Named",
+          "bn": "অবস্থার বর্ণনা, কারও নাম নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none reports a cause of revelation for it. The one narration in the long Ibn Kathir passage, the reply given when Jibril asked the Messenger of Allah ﷺ about the time of the Hour, belongs to his comment on 79:42 to 79:44, not to this verse, and it is left in its place. Nothing in this article rests on a report about the verse. It rests on the verse's four words and on the glosses fetched for it.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, আর কোনোটিই এর নাযিলের প্রেক্ষাপট বর্ণনা করেনি। ইবন কাসীরের দীর্ঘ অংশে একটিমাত্র বর্ণনা আছে: জিবরীল (আঃ) যখন রাসূলুল্লাহ ﷺ-কে কিয়ামতের সময় সম্পর্কে জিজ্ঞেস করেছিলেন, তখনকার জবাব। সেটা ৭৯:৪২ থেকে ৭৯:৪৪ আয়াতের আলোচনার অংশ, এ আয়াতের নয়, তাই তা সেখানেই রেখে দেওয়া হলো। এ লেখার কোনো কথা আয়াত সম্পর্কিত কোনো বর্ণনার উপর দাঁড়িয়ে নেই। দাঁড়িয়ে আছে আয়াতের চারটি শব্দ আর তার জন্য সংগ্রহ করা ব্যাখ্যাগুলোর উপর।"
+          },
+          {
+            "en": "Something more needs saying plainly. The verse describes a state and its end: one who transgressed and preferred this world, and the Fire as his abode. It names no living person and no community, and it licenses no verdict on anyone. As-Sa'di's own wording points the same way, for whoever this is his condition, and a condition lives in a heart and a record that no onlooker can read in full. The verse is a warning to be heard by the one reading it, not a label to fix on someone else.",
+            "bn": "আরেকটি কথা সোজাসুজি বলা দরকার। আয়াতটি একটা অবস্থা আর তার পরিণতির বর্ণনা দেয়: যে সীমালঙ্ঘন করেছে আর দুনিয়াকে প্রাধান্য দিয়েছে, আগুনই তার আবাস। আয়াত কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের নাম নেয় না, আর কারও উপর কোনো রায় দেওয়ার অনুমতিও দেয় না। সা'দীর নিজের ভাষাও সেদিকেই ইঙ্গিত করে: যার অবস্থা এমন, তার জন্য। অবস্থা থাকে মানুষের অন্তরে আর আমলনামায়, বাইরে থেকে কেউ তা পুরোপুরি পড়তে পারে না। এ আয়াত পাঠকের নিজের কানে শোনার সতর্কবাণী, অন্য কারও গায়ে সেঁটে দেওয়ার তকমা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Road Still Turns",
+          "bn": "পথ যখনো ঘোরানো যায়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an explains the second mark in practical terms. If such a person were to do a deed that gives comfort and pleasure in this world but punishment in the Hereafter, he would prefer the comfort and pleasure of this life to the pleasure of the next. That describes a choice, and choices are made in ordinary days. The verse's word for the end is an abode, and on at-Tabari's reading it is reached on the Day of Resurrection. Until that Day, what the verse describes is still a direction of travel.",
+            "bn": "দ্বিতীয় চিহ্নটিকে মাআরিফুল কুরআন ব্যাখ্যা করে দৈনন্দিন ভাষায়। এমন মানুষের সামনে যদি এমন কোনো কাজ আসে, যা দুনিয়াতে আরাম আর মজা দেয় কিন্তু আখিরাতে শাস্তি ডেকে আনে, সে পরকালের আনন্দের চেয়ে এ জীবনের আরাম আর মজাকেই বেছে নেবে। এ হলো একটা বাছাইয়ের বর্ণনা, আর বাছাই হয় সাধারণ দিনগুলোতেই। আয়াতে পরিণতির নাম আবাস, আর তাবারীর পাঠে সেখানে পৌঁছানো হবে কিয়ামতের দিন। সেই দিন আসার আগ পর্যন্ত আয়াত যা বর্ণনা করছে, তা এখনো চলার একটা দিক মাত্র।"
+          },
+          {
+            "en": "So the verse asks something plain of whoever hears it now. It does not ask him to picture the Fire for its own sake, or to sort other people into the two portraits. It asks him to look at his own trades between the near ease and the later account, and at whether Allah's command or his own wish settles them. The abode in 79:39 and the abode in 79:41 both still lie ahead of every reader. Which of them his choices point towards is the one question the verse leaves with him.",
+            "bn": "তাই আজ যে এ আয়াত শোনে, তার কাছে আয়াতের চাওয়া খুব সাদামাটা। আগুনের ছবি শুধু কল্পনা করার জন্য কল্পনা করতে বলে না, অন্যদের দুই ছবির কোনোটায় ভাগ করে বসাতেও বলে না। বলে, নিজের লেনদেনগুলোর দিকে তাকাতে: হাতের কাছের আরাম আর পরের হিসাবের মধ্যে আমি কী বেছে নিই, আর সেই বাছাই ঠিক করে কে, আল্লাহর হুকুম, নাকি আমার নিজের ইচ্ছা। ৭৯:৩৯ আয়াতের আবাস আর ৭৯:৪১ আয়াতের আবাস, দুটোই প্রতিটি পাঠকের সামনে এখনো বাকি। তার বাছাইগুলো কোনটির দিকে মুখ করে আছে, আয়াত এই একটি প্রশ্নই তার হাতে রেখে যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "79:40": {
     "sections": [
       {
