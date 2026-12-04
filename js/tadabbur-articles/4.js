@@ -2959,6 +2959,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:47": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Describing to Addressing",
+          "bn": "বর্ণনা থেকে সরাসরি ডাক"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha alladhina utu al-kitab: O you who were given the Scripture. The surah has been speaking about a group: those given a portion of the Scripture who purchase error (4:44), and those who move words from their places (4:46). Now the speech turns and addresses them directly. At-Tabari identifies them as the Jews of the Children of Israel who lived around the place to which the Messenger of Allah ﷺ had migrated, and al-Baghawi likewise says the verse addresses the Jews.",
+            "bn": "ইয়া আইয়ুহাল্লাযীনা ঊতুল কিতাব: ওহে যাদের কিতাব দেওয়া হয়েছে। সূরাটি এতক্ষণ একটি দলের কথা বলছিল দূর থেকে, 'তারা' বলে। তারা কিতাবের একাংশ পেয়েও পথভ্রষ্টতা কিনে নেয় (৪:৪৪), আর কথাকে তার জায়গা থেকে সরিয়ে দেয় (৪:৪৬)। এবার কথার মোড় ঘুরে যায়, আল্লাহ তাদের সরাসরি ডাকেন। তাবারী বলেন, এরা বনী ইসরাঈলের সেই ইয়াহুদিরা, যারা রাসূলুল্লাহ ﷺ-এর হিজরতের জায়গার আশপাশে বাস করত। বাগাভীও বলেন, আয়াতটির সম্বোধন ইয়াহুদিদের প্রতি।"
+          },
+          {
+            "en": "At-Tabari ties the identification to 4:44 itself: the people warned here are the ones described there as purchasing error, and when the command came, he says, they were still in disbelief. As-Sa'di reads the address more widely, as Allah commanding the People of the Book, from the Jews and the Christians alike, to believe in the Messenger ﷺ and in the Qur'an sent down to him.",
+            "bn": "তাবারী এই পরিচয়কে সরাসরি ৪:৪৪ আয়াতের সঙ্গে জুড়ে দেন। এখানে যাদের সতর্ক করা হচ্ছে, তারা সেই লোক, যাদের সেখানে পথভ্রষ্টতার ক্রেতা বলা হয়েছে। তাঁর কথায়, হুকুম যখন এল, তখনো তারা কুফরিতেই ছিল। সা'দী সম্বোধনটাকে আরও বড় পরিসরে পড়েন। তাঁর মতে আল্লাহ এখানে ইয়াহুদি ও খ্রিস্টান উভয় আহলে কিতাবকে রাসূল ﷺ এবং তাঁর উপর নাযিল হওয়া কুরআনে ঈমান আনতে বলছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believe in What Confirms",
+          "bn": "যা সত্যায়ন করে, তাতে ঈমান"
+        },
+        "p": [
+          {
+            "en": "Aminu bima nazzalna musaddiqan lima ma'akum: believe in what We have sent down, confirming what is with you. Al-Baghawi glosses what We sent down as the Qur'an and what is with you as the Torah. At-Tabari explains musaddiqan as muhaqqiqan, making true what they held of the Torah that Allah sent down to Musa (AS). Al-Qurtubi adds a note of grammar: the word is a hal, describing the state of what was sent down.",
+            "bn": "আমিনূ বিমা নাযযালনা মুসাদ্দিকাল লিমা মা'আকুম: আমি যা নাযিল করেছি তাতে ঈমান আনো, যা তোমাদের কাছে থাকা কিতাবের সত্যায়ন করে। বাগাভী বলেন, যা নাযিল করেছি মানে কুরআন, আর তোমাদের কাছে যা আছে মানে তাওরাত। তাবারী মুসাদ্দিক শব্দের ব্যাখ্যা দেন মুহাক্কিক দিয়ে: মূসা (আঃ)-এর উপর আল্লাহ যে তাওরাত নাযিল করেছিলেন, তাদের হাতে থাকা সেই তাওরাতকে যা সত্য প্রমাণ করে। কুরতুবী ব্যাকরণের দিক থেকে বলেন, শব্দটি হাল, অর্থাৎ নাযিল হওয়া বস্তুর অবস্থা জানায়।"
+          },
+          {
+            "en": "Ibn Kathir names what is confirmed: the reports in their hands, the glad tidings, which the great Book sent down to Muhammad ﷺ bears out. As-Sa'di explains the logic. The earlier books foretold this Messenger, so when he came, his coming was the confirmation of their report. And if they did not believe in this Qur'an, he argues, they did not truly believe in what they held either, because Allah's books confirm and agree with each other. To claim belief in some and not in others is a claim that cannot be true.",
+            "bn": "কী সত্যায়িত হচ্ছে, ইবন কাসীর তা স্পষ্ট বলেন: তাদের হাতে থাকা খবরগুলো, বিশেষ করে সুসংবাদগুলো। মুহাম্মাদ ﷺ-এর উপর নাযিল হওয়া মহান কিতাব সেগুলোকে সত্য প্রমাণ করে। সা'দী যুক্তিটা খুলে বলেন। আগের কিতাবগুলো এই রাসূলের আগমনের খবর দিয়েছিল। তিনি যখন এলেন, তাঁর আসাটাই হলো সে খবরের সত্যতার প্রমাণ। সা'দী আরও বলেন, এই কুরআনে যারা ঈমান আনল না, তারা নিজেদের হাতের কিতাবেও আসলে ঈমান আনেনি। কারণ আল্লাহর কিতাবগুলো একে অপরকে সমর্থন করে, একে অপরের সঙ্গে মেলে। কিছু কিতাব মানা আর কিছু না মানার দাবি তাই কখনো সত্য হতে পারে না।"
+          },
+          {
+            "en": "As-Sa'di draws one more point from the phrase. Because Allah had favoured them with knowledge and a book, they ought to have hastened to it before anyone else, and what was owed by them was greater than what was owed by others. That, he says, is why the verse attaches a warning to their failure to believe.",
+            "bn": "এই অংশ থেকে সা'দী আরও একটি কথা বের করেন। আল্লাহ তাদের ইলম ও কিতাব দিয়ে অনুগ্রহ করেছিলেন। তাই সবার আগে তাদেরই এর দিকে ছুটে আসার কথা ছিল, আর তাদের উপর দায়ও ছিল অন্যদের চেয়ে বড়। সা'দী বলেন, এ কারণেই ঈমান না আনার সঙ্গে আয়াতটি জুড়ে দিয়েছে এক কঠিন সতর্কবাণী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worn Smooth Like Old Waymarks",
+          "bn": "ক্ষয়ে যাওয়া পথচিহ্নের মতো"
+        },
+        "p": [
+          {
+            "en": "Min qabli an natmisa wujuhan: before We efface faces. At-Tabari defines tams as wearing away until a thing lies level. The waymarks of a road are said to be effaced when they wear out, sink into the ground and become level with it, and he cites a line of Ka'b ibn Zuhayr on a route whose waymarks are effaced. From the same root, he says, a blind man whose eyelids have no slit left between them is called matmus, and he points to 36:66: had We willed, We would have effaced their eyes.",
+            "bn": "মিন কাবলি আন নাতমিসা উজূহান: আমি চেহারাগুলো মুছে দেওয়ার আগেই। তাবারীর সংজ্ঞায় তামস মানে ক্ষয়ে যেতে যেতে সমান হয়ে যাওয়া। রাস্তার নিশানা যখন ক্ষয়ে মাটিতে বসে যায় আর মাটির সঙ্গে মিশে সমান হয়ে যায়, আরবরা তখন বলে, নিশানাগুলো তামস হয়ে গেছে। এর প্রমাণে তিনি কা'ব ইবন যুহাইরের একটি পঙ্‌ক্তি আনেন, যেখানে এমন এক পথের কথা আছে, যার নিশানা মুছে গেছে। তাবারী বলেন, একই ধাতু থেকে সেই অন্ধকে মাতমূস বলা হয়, যার দুই চোখের পাতার মাঝের ফাঁকটুকুও মুছে গেছে। সঙ্গে তিনি ৩৬:৬৬ আয়াতের দিকে ইশারা করেন: আমি চাইলে তাদের চোখ মুছে দিতাম।"
+          },
+          {
+            "en": "Al-Qurtubi gives tams as removing every trace of a thing, and brings the Qur'an's own uses: when the stars are effaced (77:8), and the prayer in 10:88, our Lord, efface their wealth, which he glosses after Ibn 'Arafah as destroy it. Then comes fa-naruddaha 'ala adbariha: and turn them on their backs. The commentators explain the adbar as the napes, so that the face would stand where the back of the head had been.",
+            "bn": "কুরতুবীর মতে তামস হলো কোনো কিছুর চিহ্ন একেবারে উপড়ে ফেলা। কুরআনেই এর ব্যবহার তিনি দেখান: যখন নক্ষত্রগুলো নিষ্প্রভ করে দেওয়া হবে (৭৭:৮)। আর ১০:৮৮ আয়াতের দোয়া: হে আমাদের রব, তাদের সম্পদ মুছে দিন। ইবন আরাফার সূত্রে তিনি এর অর্থ করেন, ধ্বংস করে দিন। এরপর আসে ফানারুদ্দাহা আলা আদবারিহা: অতঃপর সেগুলোকে পেছনের দিকে ফিরিয়ে দিই। তাফসীরকারেরা আদবার বলতে ঘাড়ের পেছনের দিক বোঝান। মানে চেহারা গিয়ে বসবে মাথার পেছনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Literal Face or Blinded Heart",
+          "bn": "আসল চেহারা, না অন্ধ হৃদয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out the disagreement in four positions. The first is literal. Ibn 'Abbas (RA), in the report Ibn Kathir names as al-'Awfi's, says the effacing is blinding, and the turning is that their faces are set toward their napes, so that they walk backwards with eyes in the back of the head. 'Atiyyah al-'Awfi says the faces are put in the napes and they walk backwards on their heels, and Qatadah says their faces are turned toward their backs.",
+            "bn": "তাবারী মতভেদটা চারটি অবস্থানে সাজিয়েছেন। প্রথমটি আক্ষরিক। ইবন আব্বাস (রাঃ)-এর বর্ণনায়, যাকে ইবন কাসীর আওফীর সূত্র বলে উল্লেখ করেন, মুছে দেওয়া মানে অন্ধ করে দেওয়া। আর ফিরিয়ে দেওয়া মানে তাদের মুখ ঘাড়ের দিকে বসিয়ে দেওয়া, ফলে মাথার পেছনে চোখ নিয়ে তারা উল্টো দিকে হাঁটবে। আতিয়্যা আওফী বলেন, চেহারাগুলো ঘাড়ে বসিয়ে দেওয়া হবে, তারা গোড়ালির উপর ভর দিয়ে পিছু হাঁটবে। কাতাদা বলেন, তাদের মুখ পিঠের দিকে ঘুরিয়ে দেওয়া হবে।"
+          },
+          {
+            "en": "The second is figurative. Mujahid reads it as turning them from the path of truth, back into misguidance; al-Hasan, as effacing them from the truth and returning them to their error; as-Suddi and ad-Dahhak, as turning them back from the truth and from guidance. The third, from Ibn Zayd reporting his father, takes the faces as the quarters they lived in, so that they would be driven back to Sham, where they first came from. A fourth makes the faces grow hair like the faces of apes, since human hair grows at the back.",
+            "bn": "দ্বিতীয়টি রূপক। মুজাহিদের মতে এর মানে, তাদের সত্যের পথ থেকে সরিয়ে আবার গোমরাহিতে ফিরিয়ে দেওয়া। হাসানের মতে, সত্য থেকে তাদের মুছে দিয়ে তাদের ভ্রষ্টতায় ফেরত পাঠানো। সুদ্দী ও দাহহাকের মতে, সত্য ও হিদায়াত থেকে তাদের পিছু হটিয়ে দেওয়া। তৃতীয় মতটি ইবন যায়দ তাঁর পিতা থেকে বর্ণনা করেন। এখানে চেহারা মানে তাদের বসতির দিক, অর্থাৎ যেখান থেকে তারা প্রথমে এসেছিল, সেই শামে তাদের ফেরত পাঠানো হবে। চতুর্থ মত হলো, বানরের মুখের মতো তাদের মুখে লোম গজিয়ে দেওয়া, কারণ মানুষের চুল গজায় মাথার পেছনে।"
+          },
+          {
+            "en": "At-Tabari prefers the first. The people addressed, he argues, were already in disbelief when the command came, so a threat to return them to misguidance makes no sense: a person is turned back into something only after leaving it. The Sham reading, he grants, has some basis, but it is far from the apparent wording, since in Arabic the familiar sense of faces is the face as opposed to the nape. The hair reading he calls contrary to the scholars of the Companions, the Followers and those after them.",
+            "bn": "তাবারী প্রথম মতটিকেই অগ্রাধিকার দেন। তাঁর যুক্তি, যাদের সম্বোধন করা হচ্ছে, হুকুম আসার সময় তারা তো কুফরিতেই ছিল। যে গোমরাহিতে আছে, তাকে গোমরাহিতে ফিরিয়ে দেওয়ার হুমকির কোনো মানে হয় না। কোনো কিছুতে ফেরানো যায় কেবল তাকে, যে সেখান থেকে বেরিয়ে গেছে। শামের ব্যাখ্যা প্রসঙ্গে তিনি মানেন, এর একটা ভিত্তি আছে। তবে তা আয়াতের বাহ্যিক শব্দ থেকে দূরে, কারণ আরবদের ভাষায় চেহারার পরিচিত অর্থ ঘাড়ের বিপরীতে থাকা মুখমণ্ডল, কোনো দিক বা এলাকা নয়। লোম গজানোর মতটিকে তিনি সাহাবা, তাবেয়ি ও পরবর্তী আলিমদের কথার বিরোধী বলেন।"
+          },
+          {
+            "en": "The others divide along the same line. Al-Qurtubi frames it as two views, a real effacement or an expression for misguidance in the heart, and reports from Ubayy ibn Ka'b (RA): before We misguide you so that you are not guided after it. Al-Baghawi adds from Ibn 'Abbas (RA): We make them like a camel's hoof. Ibn Kathir finds the literal sense the severer penalty, and adds that it is also a likeness for their turning from truth to falsehood, comparing what some said of 36:8 and 36:9.",
+            "bn": "অন্যরাও একই রেখা ধরে ভাগ হয়েছেন। কুরতুবী বিষয়টিকে দুই মত হিসেবে দেখান: সত্যিকারের মুছে দেওয়া, নাকি অন্তরের গোমরাহির রূপক। উবাই ইবন কা'ব (রাঃ) থেকে তিনি বর্ণনা করেন: তোমাদের এমনভাবে পথভ্রষ্ট করার আগে, যার পর আর হিদায়াত পাবে না। বাগাভী ইবন আব্বাস (রাঃ) থেকে যোগ করেন: আমি সেগুলোকে উটের খুরের মতো করে দেব। ইবন কাসীর আক্ষরিক অর্থকে শাস্তি হিসেবে কঠোরতর বলেন। সঙ্গে যোগ করেন, এটি সত্য ছেড়ে বাতিলের দিকে তাদের ফিরে যাওয়ার উপমাও, যেমন কেউ কেউ ৩৬:৮ ও ৩৬:৯ আয়াত সম্পর্কে বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As the Sabbath-Breakers Were Cursed",
+          "bn": "শনিবারওয়ালাদের মতো অভিশাপ"
+        },
+        "p": [
+          {
+            "en": "Aw nal'anahum kama la'anna ashab as-sabt: or curse them as We cursed the people of the Sabbath. At-Tabari explains: or We curse you, disgrace you and make you apes, as We disgraced those of your forebears who transgressed on the Sabbath. In the reports he carries, Qatadah, al-Hasan and as-Suddi all say: or We make them apes. Al-Baghawi, Ibn Kathir and the Muyassar say apes and swine, and as-Sa'di speaks of apes, citing be apes, despised (2:65). The story itself is told in 7:163 to 7:166.",
+            "bn": "আও নাল'আনাহুম কামা লা'আন্না আসহাবাস সাবত: অথবা তাদের অভিশাপ দিই, যেমন অভিশাপ দিয়েছিলাম শনিবারওয়ালাদের। তাবারীর ব্যাখ্যা: অথবা আমি তোমাদের লানত দেব, লাঞ্ছিত করব, বানর বানিয়ে দেব, যেমন লাঞ্ছিত করেছিলাম তোমাদের পূর্বপুরুষদের মধ্যে যারা শনিবারে সীমা লঙ্ঘন করেছিল। তাঁর আনা বর্ণনাগুলোতে কাতাদা, হাসান ও সুদ্দী একই কথা বলেন: অথবা তাদের বানর বানিয়ে দেব। বাগাভী, ইবন কাসীর ও মুয়াসসার বলেন বানর ও শূকর। সা'দী বানরের কথা বলেন এবং প্রমাণ আনেন ২:৬৫ আয়াত থেকে: তোমরা লাঞ্ছিত বানর হয়ে যাও। মূল কাহিনিটি এসেছে ৭:১৬৩ থেকে ৭:১৬৬ আয়াতে।"
+          },
+          {
+            "en": "Wa kana amru Allahi maf'ula: and the command of Allah is ever done. At-Tabari takes amr here as the thing commanded: whatever Allah commands to be comes to be, and nothing He wills to create resists Him. For Ibn Kathir, when He commands a thing, He is neither opposed nor withstood. As-Sa'di points to 36:82: His command, when He wills a thing, is only to say to it be, and it is.",
+            "bn": "ওয়া কানা আমরুল্লাহি মাফ'ঊলা: আর আল্লাহর আদেশ কার্যকর হয়েই থাকে। তাবারী এখানে আমর বলতে বোঝেন আদিষ্ট বিষয়টিকে। আল্লাহ যা হতে বলেন, তা হয়ে যায়। তিনি যা সৃষ্টি করতে চান, কোনো কিছুই তাঁকে ঠেকাতে পারে না। ইবন কাসীরের কথায়, তিনি কোনো কিছুর আদেশ দিলে কেউ তার বিরোধিতা করতে বা তা আটকাতে পারে না। সা'দী মনে করিয়ে দেন ৩৬:৮২ আয়াত: তিনি কিছু চাইলে তাঁর আদেশ শুধু এই যে বলেন, হও, আর তা হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Was the Warning Carried Out?",
+          "bn": "সতর্কবাণী কি কার্যকর হয়েছিল?"
+        },
+        "p": [
+          {
+            "en": "If the threat was made and many did not believe, why did it not fall? At-Tabari answers plainly: it did not happen, because a group of them believed, among them 'Abdullah ibn Salam, Tha'labah ibn Sa'yah, Asad ibn Sa'yah, Asad ibn 'Ubayd and Mukhayriq, and through their faith it was turned away. Al-Qurtubi gives the same answer, the threat lifted from the rest once these believed, and al-Baghawi frames it as a conditional threat, set aside when 'Abdullah ibn Salam and his companions accepted Islam.",
+            "bn": "হুমকি দেওয়া হলো, অনেকে ঈমানও আনল না, তবু তা কার্যকর হলো না কেন? তাবারীর উত্তর সোজা: তা ঘটেনি, কারণ তাদের একটি দল ঈমান এনেছিল। তাঁদের মধ্যে ছিলেন আবদুল্লাহ ইবন সালাম, সা'লাবা ইবন সা'ইয়া, আসাদ ইবন সা'ইয়া, আসাদ ইবন উবাইদ ও মুখাইরিক। তাঁদের ঈমানের ওসিলায় শাস্তি সরিয়ে নেওয়া হয়। কুরতুবীর উত্তরও একই: এঁরা ঈমান আনার পর বাকিদের উপর থেকে হুমকি তুলে নেওয়া হয়। বাগাভী একে শর্তযুক্ত হুমকি হিসেবে দেখেন, আবদুল্লাহ ইবন সালাম ও তাঁর সঙ্গীরা ইসলাম গ্রহণ করলে যা সরিয়ে নেওয়া হয়।"
+          },
+          {
+            "en": "Others answer differently. Al-Qurtubi reports al-Mubarrad as saying the threat remains, awaited before the Day of Resurrection, and al-Baghawi lists the same view under it is said, along with a third: that the verse means the Resurrection itself. Ma'arif al-Qur'an records the two main answers, then Maulana Ashraf Thanavi's view that the question does not arise. No word of the verse says the punishment will certainly come; it says they deserve it, and sparing them would be Allah's mercy.",
+            "bn": "অন্যদের উত্তর ভিন্ন। কুরতুবী মুবাররাদের মত উল্লেখ করেন: হুমকি এখনো বহাল, কিয়ামতের আগে তা আসার অপেক্ষায়। বাগাভী 'বলা হয়' বলে এই মতও আনেন, সঙ্গে তৃতীয় আরেকটি: আয়াতে আসলে কিয়ামতের কথাই বলা হয়েছে। মাআরিফুল কুরআন প্রধান দুই উত্তর উল্লেখ করে মাওলানা আশরাফ থানভীর মত আনে। তাঁর মতে প্রশ্নটাই ওঠে না। আয়াতের কোনো শব্দ বলে না যে শাস্তি নিশ্চিতভাবে আসবেই। বলে শুধু, তারা এর যোগ্য, আর তাদের রেহাই দিলে সেটা হবে আল্লাহর রহমত।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: a call to the People of the Book of that time to believe, joined to a warning whose purpose was to bring them to answer. It gives no one a verdict on any Jew or Christian living today, no licence to treat any people with contempt or to harm them, and no reading of any present-day political conflict. The same commentators who report the threat report the men who answered it, and what Allah does with His warning is His alone to decide.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: সে সময়ের আহলে কিতাবের প্রতি ঈমানের ডাক, আর তার সঙ্গে এক সতর্কবাণী, যার উদ্দেশ্য ছিল তাদের সাড়া দেওয়ানো। আজকের কোনো ইয়াহুদি বা খ্রিস্টানের উপর রায় দেওয়ার অধিকার এ আয়াত কাউকে দেয় না। কোনো জনগোষ্ঠীকে তুচ্ছ করা বা ক্ষতি করার অনুমতিও দেয় না। বর্তমান কোনো রাজনৈতিক সংঘাতে একে টেনে আনারও সুযোগ নেই। যে তাফসীরকারেরা হুমকির কথা বলেছেন, তাঁরাই সেই মানুষদের কথাও বলেছেন, যাঁরা ডাকে সাড়া দিয়েছিলেন। আর নিজের সতর্কবাণী নিয়ে কী করবেন, সে সিদ্ধান্ত একমাত্র আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Heard and Came",
+          "bn": "যাঁরা শুনে ছুটে এলেন"
+        },
+        "p": [
+          {
+            "en": "On the occasion, at-Tabari and al-Qurtubi carry a report of Ibn Ishaq from Ibn 'Abbas (RA) that the Messenger of Allah ﷺ spoke with leading rabbis, among them 'Abdullah ibn Suriya and Ka'b ibn Asad, and called them to Islam; they refused, and the verse came down about them. As-Suddi, in at-Tabari, names instead Malik ibn as-Sayf and Rifa'ah ibn Zayd of Banu Qaynuqa'. Neither report is graded in these texts, so they stand only as the setting the commentators give.",
+            "bn": "নাযিলের প্রেক্ষাপট নিয়ে তাবারী ও কুরতুবী ইবন ইসহাকের একটি বর্ণনা আনেন, ইবন আব্বাস (রাঃ) থেকে। তাতে আছে, রাসূলুল্লাহ ﷺ ইয়াহুদিদের কয়েকজন নেতৃস্থানীয় আলিমের সঙ্গে কথা বলেছিলেন, তাঁদের মধ্যে আবদুল্লাহ ইবন সূরিয়া ও কা'ব ইবন আসাদ। তিনি তাদের ইসলামের দাওয়াত দেন, তারা অস্বীকার করে, আর তাদের ব্যাপারে আয়াতটি নাযিল হয়। তাবারীর সংকলনে সুদ্দী এর বদলে বনু কায়নুকার মালিক ইবনুস সাইফ ও রিফাআ ইবন যায়দের নাম বলেন। এই তাফসীরগুলোতে কোনো বর্ণনারই মান যাচাই করা হয়নি। তাই এগুলো কেবল তাফসীরকারদের দেওয়া প্রেক্ষাপট হিসেবেই থাকছে।"
+          },
+          {
+            "en": "Other reports tell of men who heard the verse and hurried. At-Tabari carries from Ibrahim that Ka'b al-Ahbar held back when 'Umar (RA) invited him to Islam, then in Hims heard a man sorrowfully reciting this verse, and said: my Lord, I believe; my Lord, I submit, fearing the verse would strike him. Ibn Kathir adds Ibn Abi Hatim's different version, in which Ka'b washed and kept wiping his face for fear of its being effaced.",
+            "bn": "আরও কিছু বর্ণনায় আছে, কেউ কেউ আয়াতটি শুনেই ছুটে এসেছিলেন। তাবারী ইবরাহীমের সূত্রে বর্ণনা করেন, উমর (রাঃ) কা'ব আল-আহবারকে ইসলামের দাওয়াত দিলে তিনি তখন পিছিয়ে যান। পরে হিমসে গিয়ে তিনি শুনলেন, সেখানকার এক লোক বিষণ্ণ কণ্ঠে এই আয়াত তিলাওয়াত করছে। কা'ব বলে উঠলেন: হে রব, আমি ঈমান আনলাম, হে রব, আমি আত্মসমর্পণ করলাম। তাঁর ভয় ছিল, আয়াতের হুমকি তাঁর উপর এসে পড়বে। ইবন কাসীর ইবন আবী হাতিমের ভিন্ন এক বর্ণনাও আনেন। তাতে আছে, কা'ব গোসল করেন এবং চেহারা মুছে যাওয়ার ভয়ে বারবার মুখে হাত বোলাতে থাকেন।"
+          },
+          {
+            "en": "Al-Qurtubi gives Malik's version, in which Ka'b passed a man reciting at night, put his palms over his face and walked backwards to his house. Of 'Abdullah ibn Salam (RA), al-Qurtubi and al-Baghawi relate that on hearing the verse he came to the Prophet ﷺ before reaching his family, fearing his face would be turned to his nape; al-Baghawi adds that his hand was on his face. None of these reports is graded in the texts fetched, and none of the tafsir attaches a sound hadith to this verse.",
+            "bn": "কুরতুবী ইমাম মালিকের বর্ণনা আনেন: কা'ব রাতে এক লোককে এই আয়াত পড়তে শুনে দুই হাতের তালু মুখের উপর রেখে পিছু হেঁটে ঘরে ফিরে যান। আবদুল্লাহ ইবন সালাম (রাঃ) সম্পর্কে কুরতুবী ও বাগাভী বর্ণনা করেন, আয়াতটি শুনে তিনি পরিবারের কাছে যাওয়ার আগেই নবী ﷺ-এর কাছে চলে আসেন। তাঁর ভয় ছিল, চেহারা ঘুরে ঘাড়ের দিকে চলে যাবে। বাগাভী যোগ করেন, তখন তাঁর হাত ছিল মুখের উপর। এখানে আনা তাফসীরগুলোতে এসব বর্ণনার কোনোটিরই মান যাচাই করা হয়নি। আর কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Book in My Own Hands",
+          "bn": "আমার নিজের হাতের কিতাব"
+        },
+        "p": [
+          {
+            "en": "A narration not tied to this verse shows the other side of its call. Al-Bukhari, in his Sahih (97), narrates from Abu Burdah's father that the Messenger of Allah ﷺ said: Three have two rewards: a man of the People of the Book who believed in his prophet and believed in Muhammad ﷺ; the owned slave when he fulfils the right of Allah and the right of his masters; and a man who had a slave woman, trained her and trained her well, taught her and taught her well, then freed her and married her. He has two rewards.",
+            "bn": "এ আয়াতের সঙ্গে যুক্ত নয়, এমন একটি বর্ণনা এর ডাকের অন্য দিকটা দেখায়। বুখারী তাঁর সহীহ গ্রন্থে (৯৭) আবু বুরদার পিতা থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: তিনজন মানুষের জন্য দুটি করে প্রতিদান: আহলে কিতাবের সেই লোক, যে নিজের নবীর উপর ঈমান এনেছে, তারপর মুহাম্মাদ ﷺ-এর উপরও ঈমান এনেছে; সেই মালিকানাধীন দাস, যে আল্লাহর হক এবং নিজের মনিবদের হক আদায় করে; আর সেই লোক, যার একজন দাসী ছিল, সে তাকে আদব শিখিয়েছে এবং উত্তমভাবে শিখিয়েছে, ইলম শিখিয়েছে এবং উত্তমভাবে শিখিয়েছে, তারপর তাকে আজাদ করে বিয়ে করেছে। তার জন্য দুটি প্রতিদান।"
+          },
+          {
+            "en": "The verse warns and the hadith promises, and both point the same way. For as-Sa'di, knowledge given was a reason to be first and also a weight: what is owed grows with what is known. I hold the Qur'an as they held the Torah, and I know more of it than I act on. In the reports, Ka'b answered where he heard it, Ibn Salam before reaching home. Take one thing the Qur'an has already made clear to you, a prayer kept late, a debt unpaid, an apology owed, and answer it today. Allah's command is done; the answer is the part He has left to you.",
+            "bn": "আয়াতটি সতর্ক করে, হাদীসটি সুসংবাদ দেয়, আর দুটোই একই দিকে ইশারা করে। সা'দীর কাছে ইলম পাওয়া মানে আগে সাড়া দেওয়ার কারণ, আবার এক বোঝাও: যত বেশি জানা, তত বেশি দায়। তারা যেমন তাওরাত হাতে রেখেছিল, আমিও তেমনি কুরআন হাতে রেখেছি, আর তার যতটা জানি, ততটা আমল করি না। বর্ণনায় কা'ব সাড়া দিয়েছিলেন যেখানে শুনেছিলেন সেখানেই, ইবন সালাম ঘরে পৌঁছানোর আগেই। কুরআন যে কথাটা আপনার কাছে আগেই স্পষ্ট করেছে, তার একটা বেছে নিন: দেরিতে পড়া কোনো নামাজ, শোধ না করা কোনো ঋণ, কিংবা এখনো চাওয়া হয়নি এমন কোনো মাফ। আজই তাতে সাড়া দিন। আল্লাহর আদেশ কার্যকর হয়েই থাকে, সাড়া দেওয়ার অংশটুকু তিনি আপনার হাতে রেখেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "4:49-52": {
     "sections": [
       {

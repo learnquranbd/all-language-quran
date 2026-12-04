@@ -42363,6 +42363,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not crave the very gift Allah placed in another's hand; work for the share your effort earns, and ask Him of His bounty, for He knows what He gave each.",
     "lessonBn": "আল্লাহ অন্যের হাতে যে নিয়ামত রেখেছেন, ঠিক সেটার লোভ করবেন না। নিজের চেষ্টায় যে অংশ মেলে, তার জন্য খাটুন, আর তাঁর অনুগ্রহ তাঁর কাছেই চান। কাকে কী দিয়েছেন, তিনিই জানেন।"
+  },
+  "4:47": {
+    "reflectionEn": "The verse is spoken to people who already held a scripture, and it asks one thing of them: believe in what has now come down, confirming what is already with you. Knowledge here is no shelter. It is a reason to answer first. The warning that follows is hard to picture, faces wiped smooth and turned toward the back, and those who explain it differ on whether it is meant to the letter or as a figure. Either way, its shape is a call made before a deadline. I hold a Book too, and I know more of it than I act on. Which of its commands have I kept beside me unanswered, as though there were no before?",
+    "reflectionBn": "আয়াতটি বলা হয়েছে এমন লোকদের, যাদের হাতে আগে থেকেই আসমানি কিতাব ছিল। তাদের কাছে চাওয়া একটাই: এখন যা নাযিল হলো, তাতে ঈমান আনো, কারণ তা তোমাদের কাছে যা আছে তারই সত্যায়ন করে। জানা থাকা এখানে আশ্রয় নয়, বরং আগে সাড়া দেওয়ার কারণ। এরপর যে সতর্কবাণী, তা কল্পনা করাও কঠিন: চেহারা মুছে সমান করে পেছনের দিকে ঘুরিয়ে দেওয়া। কথাটা আক্ষরিক না রূপক, ব্যাখ্যাকারীরা এ নিয়ে ভিন্নমত পোষণ করেছেন। যেভাবেই পড়া হোক, ডাকটা এসেছে সময় ফুরানোর আগে। আমার হাতেও একটি কিতাব আছে, আর তার যতটুকু জানি, ততটুকু আমল করি না। তার কোন হুকুমগুলো আমি সাড়া না দিয়ে পাশে ফেলে রেখেছি, যেন সময়ের কোনো সীমাই নেই?",
+    "pointsEn": [
+      "What do I already know to be true from the Qur'an that I have not yet let change what I do?",
+      "Do I treat knowing more as a reason to answer sooner, or as a reason to feel safe?",
+      "When a warning in the Qur'an frightens me, do I let it turn me toward Allah, or do I look away from it?",
+      "Is there a truth I have recognised and then, in practice, behaved as if I did not know?",
+      "Which one call could I answer today, before the time for answering it runs out?"
+    ],
+    "pointsBn": [
+      "কুরআন থেকে কোন কথাটা আমি সত্য বলে জানি, অথচ এখনো তা আমার আমলে কোনো বদল আনতে দিইনি?",
+      "বেশি জানাকে আমি কি আগে সাড়া দেওয়ার কারণ মনে করি, নাকি নিশ্চিন্ত থাকার কারণ?",
+      "কুরআনের কোনো সতর্কবাণী যখন আমাকে ভয় পাইয়ে দেয়, আমি কি সে ভয়কে আল্লাহর দিকে ফেরার পথ বানাই, নাকি চোখ সরিয়ে নিই?",
+      "এমন কোনো সত্য কি আছে, যা আমি চিনেছি, তবু কাজে এমন আচরণ করেছি যেন জানিই না?",
+      "আজ কোন একটা ডাকে আমি সাড়া দিতে পারি, সাড়া দেওয়ার সময় ফুরিয়ে যাওয়ার আগেই?"
+    ],
+    "lessonEn": "Let what you already know make you quicker to believe and obey, and answer Allah's call while there is still time to answer it.",
+    "lessonBn": "যা আপনি আগে থেকেই জানেন, তা যেন আপনাকে ঈমান ও আনুগত্যে আরও দ্রুত করে। আল্লাহর ডাকে সাড়া দিন, সাড়া দেওয়ার সময় থাকতে থাকতেই।"
   }
 };
 
