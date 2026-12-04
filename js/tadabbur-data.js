@@ -41485,6 +41485,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh what you love honestly: leave what costs more than it gives, and give from what you can spare without harming those in your care.",
     "lessonBn": "যা ভালোবাসেন, তা সৎভাবে মেপে দেখুন। যা দেয় কম আর কেড়ে নেয় বেশি, তা ছেড়ে দিন। আর দান করুন সেই উদ্বৃত্ত থেকে, যা দিলে আপনার উপর নির্ভরশীলদের ক্ষতি হয় না।"
+  },
+  "2:100": {
+    "reflectionEn": "The verse asks a question that already knows its answer: is it not so that every time they made a covenant, a party of them threw it away? The word every time turns a broken promise into a habit. A pledge is made today and dropped tomorrow, and the verse names what lies underneath: most of them do not believe. A promise kept only while it costs nothing was never really believed. The verse speaks of a people at the time it came down, and only of a party of them; it is no verdict on anyone living now. It is a mirror for my own pledges. Which promise to Allah have I renewed so often that I no longer expect to keep it?",
+    "reflectionBn": "আয়াতটি এমন প্রশ্ন করে, যার উত্তর আগে থেকেই জানা: এমন কি নয় যে যখনই তারা কোনো অঙ্গীকার করেছে, তাদের একদল তা ছুড়ে ফেলেছে? ‘যখনই’ শব্দটা একবারের ভাঙা কথাকে অভ্যাসে পরিণত করে। আজ অঙ্গীকার, কাল তা ফেলে দেওয়া। এর নিচে কী আছে, আয়াত তাও বলে দেয়: তাদের অধিকাংশই ঈমান রাখে না। যে কথা কেবল ততক্ষণ রাখা হয় যতক্ষণ তাতে কোনো খরচ নেই, সে কথায় আসলে কখনো বিশ্বাসই ছিল না। আয়াতটি নাজিলের সময়কার একটি জনগোষ্ঠীর কথা বলে, তাও তাদের একটি দলের। আজ বেঁচে থাকা কারও বিরুদ্ধে এটা কোনো রায় নয়। এ আমার নিজের অঙ্গীকারগুলোর আয়না। আল্লাহর সঙ্গে কোন ওয়াদা আমি এত বার নতুন করে করেছি যে এখন আর তা রাখার আশাই করি না?",
+    "pointsEn": [
+      "Which promise to Allah have I made more than once, after a fall, and then let slip again within days?",
+      "Do I treat my word to people as binding when keeping it costs me, or only while it is convenient?",
+      "When I break a commitment, do I admit the breaking, or quietly persuade myself that it never bound me?",
+      "Is faith the root of the promises I keep, or do I keep them only out of habit and fear of what people will say?",
+      "Whose trust have I thrown behind my back this year, and what would it take to return it?"
+    ],
+    "pointsBn": [
+      "আল্লাহর সঙ্গে কোন ওয়াদা আমি পড়ে গিয়ে একাধিকবার করেছি, তারপর কয়েক দিনের মধ্যেই আবার হাতছাড়া করেছি?",
+      "মানুষকে দেওয়া কথা কি আমার কাছে তখনো বাধ্যতামূলক, যখন তা রাখতে আমার ক্ষতি হয়? নাকি কেবল সুবিধা থাকা পর্যন্ত?",
+      "কোনো প্রতিশ্রুতি ভাঙলে আমি কি ভাঙার কথা স্বীকার করি, নাকি চুপচাপ নিজেকে বোঝাই যে ওটা আমার ওপর কখনো বাধ্যই ছিল না?",
+      "যে ওয়াদাগুলো আমি রাখি, তার শিকড় কি ঈমান? নাকি কেবল অভ্যাস আর লোকে কী বলবে সেই ভয় থেকে রাখি?",
+      "এ বছর কার আস্থা আমি পিঠের পেছনে ছুড়ে ফেলেছি, আর তা ফিরিয়ে দিতে আমাকে কী করতে হবে?"
+    ],
+    "lessonEn": "A promise kept only while it is easy was never truly believed; let faith, not convenience, be what holds your word to Allah and to people.",
+    "lessonBn": "যে কথা কেবল সহজ থাকা পর্যন্ত রাখা হয়, তাতে আসলে বিশ্বাস ছিল না। আল্লাহ ও মানুষকে দেওয়া আপনার কথা ধরে রাখুক ঈমান, সুবিধা নয়।"
   }
 };
 

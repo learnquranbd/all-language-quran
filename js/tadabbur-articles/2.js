@@ -5183,6 +5183,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:100": {
+    "sections": [
+      {
+        "h": {
+          "en": "Every Time, Some of Them",
+          "bn": "যখনই অঙ্গীকার, তখনই একদল"
+        },
+        "p": [
+          {
+            "en": "The verse follows a statement and a charge: Allah has sent down clear signs to the Prophet ﷺ, and only the defiantly disobedient reject them (2:99). Then comes a question that carries a rebuke. A-wa-kullama 'ahadu 'ahdan nabadhahu fariqun minhum: is it not so that every time they made a covenant, a party of them threw it away? Bal aktharuhum la yu'minun: rather, most of them do not believe. Ten Arabic words, and a long history pressed into them.",
+            "bn": "আগের আয়াতে একটি ঘোষণা আর একটি অভিযোগ: আল্লাহ নবী ﷺ-এর কাছে সুস্পষ্ট নিদর্শন নাজিল করেছেন, আর ফাসিকরা ছাড়া কেউ তা অস্বীকার করে না (২:৯৯)। তারপর আসে ভর্ৎসনায় ভরা একটি প্রশ্ন। আওয়া কুল্লামা আহাদূ আহদান নাবাযাহু ফারীকুম মিনহুম: এমন কি নয় যে যখনই তারা কোনো অঙ্গীকার করেছে, তাদের একদল তা ছুড়ে ফেলেছে? বাল আকসারুহুম লা ইউ'মিনূন: বরং তাদের অধিকাংশই ঈমান রাখে না। আরবিতে মাত্র দশটি শব্দ, অথচ তার ভেতরে চাপা পড়ে আছে দীর্ঘ এক ইতিহাস।"
+          },
+          {
+            "en": "As-Sa'di reads the question as astonishment at how many covenants they made and how little patience they had in keeping them. Kullama, he notes, carries repetition: whenever a covenant existed, breaking it followed. The Muyassar opens with an exclamation at how ugly the state of the Children of Israel was in breaking covenants, sealing a pledge today and undoing it tomorrow. Neither treats it as a single slip. The grammar of every time turns the slip into a pattern.",
+            "bn": "সা'দী প্রশ্নটিকে পড়েন বিস্ময় হিসেবে: কত অঙ্গীকার তারা করেছে, আর তা রক্ষায় তাদের ধৈর্য কত কম! তিনি দেখান, কুল্লামা শব্দে পুনরাবৃত্তির অর্থ আছে। যখনই অঙ্গীকার হয়েছে, পেছনে পেছনে এসেছে তা ভাঙা। মুয়াসসার শুরুই করে এক আক্ষেপ দিয়ে: অঙ্গীকার ভাঙায় বনী ইসরাঈলের অবস্থা কত কদর্য! আজ চুক্তি পাকা করে, কাল তা ভেঙে দেয়। কেউই এটাকে একবারের পদস্খলন হিসেবে দেখেন না। ‘যখনই’ শব্দটাই পদস্খলনকে নিয়মে পরিণত করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wa, Kullama, Nabadha",
+          "bn": "ওয়া, কুল্লামা, নাবাযা"
+        },
+        "p": [
+          {
+            "en": "The small wa after the question letter drew the grammarians. Al-Qurtubi gives the view of Sibawayh: it is the conjunction wa, with the question hamzah set before it, just as the hamzah stands before fa in other verses. Al-Akhfash held that the wa is extra. Al-Kisa'i took it as the word aw, its letter given a vowel for ease, and some read it as aw with a silent waw, meaning rather. Al-Qurtubi then quotes Ibn 'Atiyyah: all of this is forced, and the sound view is Sibawayh's.",
+            "bn": "প্রশ্নবোধক অক্ষরের পরের ছোট্ট ‘ওয়া’ নিয়ে ব্যাকরণবিদেরা ভেবেছেন। কুরতুবী সিবাওয়াইহের মত আনেন: এটি সংযোজক ওয়া, তার আগে বসেছে প্রশ্নের হামযা, যেমন অন্য আয়াতে হামযা বসে ‘ফা’-এর আগে। আখফাশের মতে ওয়া এখানে অতিরিক্ত। কিসাঈ একে ‘আও’ শব্দ ধরেছেন, উচ্চারণ সহজ করতে যার ওয়াও-তে স্বর দেওয়া হয়েছে। আর কেউ কেউ পড়েছেন সাকিন ওয়াও দিয়ে ‘আও’, যার অর্থ বরং। এরপর কুরতুবী ইবন আতিয়্যার কথা উদ্ধৃত করেন: এসবই টেনেটুনে বানানো, সঠিক মত সিবাওয়াইহেরটাই।"
+          },
+          {
+            "en": "At-Tabari reaches the same answer by his own road. Some Basran grammarians, he reports, called the wa extra, and some Kufan grammarians called it a conjunction with the question letter brought in before it. His own choice is the conjunction, and he dismisses the first view: he has already shown, he says, that the Book of Allah holds no letter without meaning. For him the question is joined back to the earlier record, where they said, we hear and we disobey (2:93), and it lands on that whole history.",
+            "bn": "তাবারী নিজের পথে হেঁটে একই সিদ্ধান্তে পৌঁছান। তিনি জানান, বসরার কিছু ব্যাকরণবিদ ওয়াকে অতিরিক্ত বলেছেন, আর কুফার কিছু ব্যাকরণবিদ বলেছেন, এটি সংযোজক অব্যয়, যার আগে প্রশ্নের অক্ষর ঢোকানো হয়েছে। তাঁর নিজের পছন্দ সংযোজক অর্থ। প্রথম মতটি তিনি নাকচ করেন। তাঁর কথা, আল্লাহর কিতাবে অর্থহীন কোনো অক্ষর নেই, এটা তিনি আগেই দেখিয়েছেন। তাঁর পাঠে প্রশ্নটি জুড়ে আছে আগের সেই বিবরণের সঙ্গে, যেখানে তারা বলেছিল: আমরা শুনলাম এবং অমান্য করলাম (২:৯৩)। প্রশ্নের আঘাত তাই পড়ে পুরো ইতিহাসটার ওপর।"
+          },
+          {
+            "en": "Nabadha means to throw. At-Tabari gives its root sense in the speech of the Arabs as casting away: a foundling is called manbudh because it was cast aside, and nabidh takes its name from raisins or dates thrown into a vessel and then steeped in water. He cites Abu l-Aswad ad-Du'ali: I looked at its heading, then threw it away, as you throw off a worn-out sandal. Qatadah, in at-Tabari and Ibn Kathir, glosses nabadhahu as naqadahu, broke it, and Ibn Jurayj reports that 'Abdullah's reading has naqadahu in the verse itself.",
+            "bn": "নাবাযা মানে ছুড়ে ফেলা। তাবারী বলেন, আরবদের ভাষায় এর মূল অর্থ ফেলে দেওয়া। কুড়িয়ে পাওয়া শিশুকে তাই বলে মানবূয, কারণ তাকে ফেলে রাখা হয়েছিল। আর নাবীয নামটা এসেছে কিশমিশ বা খেজুর থেকে, যা পাত্রে ফেলে পানিতে ভিজিয়ে রাখা হয়। তিনি আবুল আসওয়াদ আদ-দুআলীর পঙ্‌ক্তি আনেন: চিঠির শিরোনামে চোখ বুলিয়েই ছুড়ে ফেললাম, যেমন তুমি ছুড়ে ফেলো ক্ষয়ে যাওয়া জুতো। কাতাদা নাবাযাহুর অর্থ করেছেন নাকাদাহু, অর্থাৎ ভেঙে ফেলল। তাবারী ও ইবন কাসীর দুজনেই তা এনেছেন। আর ইবন জুরাইজ জানান, আবদুল্লাহর কিরাআতে আয়াতেই আছে নাকাদাহু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Pledge Was Thrown",
+          "bn": "কোন অঙ্গীকার ছুড়ে ফেলা হলো"
+        },
+        "p": [
+          {
+            "en": "The commentators differ over which covenant is meant. At-Tabari takes it as the pledge the Children of Israel gave their Lord to act on what is in the Torah, broken by some of them time after time. Allah rebuked them for it, he says, and reproached their sons with it when they followed the same road in what had been taken from them about believing in Muhammad ﷺ: they disbelieved, and denied his description in the Torah.",
+            "bn": "কোন অঙ্গীকারের কথা বলা হচ্ছে, তা নিয়ে মুফাসসিরদের মতভেদ আছে। তাবারীর মতে এটি সেই প্রতিজ্ঞা, যা বনী ইসরাঈল তাদের রবকে দিয়েছিল যে তাওরাতে যা আছে তার ওপর আমল করবে। তাদের কেউ কেউ বারবার তা ভেঙেছে। তাবারী বলেন, আল্লাহ এজন্য তাদের ভর্ৎসনা করেছেন। আর তাদের সন্তানেরা যখন একই পথে চলল, তখন তাদেরও এ দিয়ে লজ্জা দিয়েছেন। মুহাম্মাদ ﷺ-এর ওপর ঈমান আনার যে অঙ্গীকার তাদের কাছ থেকে নেওয়া হয়েছিল, তারা তা অস্বীকার করল, আর তাওরাতে লেখা তাঁর গুণাবলি মানতে চাইল না।"
+          },
+          {
+            "en": "Al-Baghawi names a narrower pledge: the Jews had promised that if Muhammad ﷺ appeared they would believe in him, and when he appeared they disbelieved. Al-Qurtubi carries this under it is said, adding that they would stand with him against the Arab idolaters. A third view is 'Ata''s, in both al-Qurtubi and al-Baghawi: the covenants between the Prophet ﷺ and the Jews, which they broke, as Qurayzah and an-Nadir did. Al-Baghawi gives the term, not to aid the idolaters against him, and both cite 8:56.",
+            "bn": "বাগাভী একটি নির্দিষ্ট প্রতিশ্রুতির কথা বলেন: ইহুদিরা বলেছিল, মুহাম্মাদ ﷺ আত্মপ্রকাশ করলে তারা তাঁর ওপর ঈমান আনবে। তিনি এলেন, আর তারা অস্বীকার করল। কুরতুবীও এ মত আনেন ‘বলা হয়’ কথাটি জুড়ে, সঙ্গে যোগ করেন: তারা আরবের মুশরিকদের বিরুদ্ধে তাঁর পাশে থাকবে বলেছিল। তৃতীয় মতটি আতার, কুরতুবী ও বাগাভী দুজনেই তা এনেছেন। নবী ﷺ আর ইহুদিদের মধ্যে যেসব চুক্তি হয়েছিল, তারা তা ভেঙেছিল, যেমন কুরাইযা ও নাদীর করেছিল। বাগাভী চুক্তির শর্তটাও বলেন: মুশরিকদের তাঁর বিরুদ্ধে সাহায্য করবে না। দুজনেই প্রমাণ হিসেবে ৮:৫৬ আনেন।"
+          },
+          {
+            "en": "Behind the first view stands a report of the occasion. At-Tabari relays it from Ibn 'Abbas through Ibn Ishaq, on a chain that wavers between Sa'id ibn Jubayr and 'Ikrimah: a man of the Jews, Malik ibn as-Sayf, denied that any covenant about Muhammad ﷺ had been taken from them, and the verse came down. Ibn Kathir, al-Baghawi and al-Qurtubi carry it without grading it. Al-Baghawi adds that Abu Raja' al-'Utaridi read 'uhidu, they were covenanted with. This page records the views and settles none.",
+            "bn": "প্রথম মতের পেছনে নাজিলের প্রেক্ষাপট নিয়ে একটি বর্ণনা আছে। তাবারী তা আনেন ইবন আব্বাস (রাঃ) থেকে, ইবন ইসহাকের সূত্রে। সূত্রের এক জায়গায় বর্ণনাকারী নিশ্চিত নন, সাঈদ ইবন জুবাইর নাকি ইকরিমা। বর্ণনার বিষয়: ইহুদিদের একজন, মালিক ইবনুস সাইফ, অস্বীকার করেছিল যে মুহাম্মাদ ﷺ সম্পর্কে তাদের কাছ থেকে কোনো অঙ্গীকার নেওয়া হয়েছিল। তখন আয়াতটি নাজিল হয়। ইবন কাসীর, বাগাভী ও কুরতুবী তা উল্লেখ করেছেন, কেউই এর মান নির্ণয় করেননি। বাগাভী যোগ করেন, আবু রাজা আল-উতারিদী পড়েছেন ‘উহিদূ’, অর্থাৎ তাদের কাছ থেকে অঙ্গীকার নেওয়া হয়েছিল। এই লেখা মতগুলো তুলে ধরে, কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rather, Most of Them",
+          "bn": "বরং তাদের অধিকাংশ"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns on bal, rather. At-Tabari gives two ways of reading the turn. In the first it raises the count: it is not merely a party that breaks the covenant and so disbelieves in Allah, but most of them, not the few. In the second the contrast is with a breaker who still holds that breaking is not permitted to him: they are not like that; rather most of them do not believe in Allah and His messengers, nor in His promise and His warning. Iman, he adds, means tasdiq, holding true.",
+            "bn": "এরপর আয়াত মোড় নেয় ‘বাল’ শব্দে, অর্থাৎ বরং। তাবারী এ মোড়ের দুটি ব্যাখ্যা দেন। প্রথম ব্যাখ্যায় সংখ্যা বাড়ে: অঙ্গীকার ভেঙে আল্লাহকে অস্বীকার করে কেবল একটি দল নয়, তাদের অধিকাংশই, অল্প কয়েকজন নয়। দ্বিতীয় ব্যাখ্যায় তুলনা এমন ভঙ্গকারীর সঙ্গে, যে ভাঙে অথচ বিশ্বাস করে যে ভাঙা তার জন্য জায়েজ নয়। তারা সে রকম নয়। বরং তাদের অধিকাংশ আল্লাহ ও তাঁর রাসূলদের বিশ্বাস করে না, তাঁর প্রতিশ্রুতি ও সতর্কবাণীতেও না। তাবারী যোগ করেন, ঈমান মানে তাসদীক, সত্য বলে মেনে নেওয়া।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws a line between the two failures. Going against a pledge is a sin and a transgression, it says, but having no faith in the pledge given to Allah is outright disbelief. As-Sa'di asks why the breaking keeps following the making, and answers: because most of them do not believe. Their lack of iman is what drove the breaking, and had their faith been true they would have been like those of whom Allah says, among the believers are men who were true to what they pledged to Allah (33:23).",
+            "bn": "মাআরিফুল কুরআন দুই ধরনের ব্যর্থতার মধ্যে সীমারেখা টানে। প্রতিশ্রুতির খেলাফ করা গুনাহ ও সীমালঙ্ঘন। কিন্তু আল্লাহকে দেওয়া প্রতিশ্রুতিতেই বিশ্বাস না থাকা সরাসরি কুফর। সা'দী প্রশ্ন তোলেন, অঙ্গীকার করার পর বারবার ভাঙাটাই কেন আসে? উত্তরও দেন: কারণ তাদের অধিকাংশ ঈমান রাখে না। ঈমানের অভাবই তাদের অঙ্গীকার ভাঙতে বাধ্য করেছে। ঈমান খাঁটি হলে তারা হতো তাদের মতো, যাদের সম্পর্কে আল্লাহ বলেন: মুমিনদের মধ্যে এমন কিছু পুরুষ আছে, যারা আল্লাহর সঙ্গে করা অঙ্গীকার সত্যে পরিণত করেছে (৩৩:২৩)।"
+          },
+          {
+            "en": "A remark travels under two names. Ibn Kathir gives it to al-Hasan al-Basri, as his comment on rather, most of them do not believe: there is no covenant on earth they pledge themselves to without breaking it and throwing it away; they pledge today and break tomorrow. At-Tabari gives almost the same words to Ibn Jurayj, as his comment on a party of them threw it away. As-Suddi, in Ibn Kathir, reads the closing clause as not believing in what Muhammad ﷺ brought, and the Muyassar says the same.",
+            "bn": "একই মন্তব্য দুই নামে পাওয়া যায়। ইবন কাসীর এটি হাসান বসরীর নামে আনেন, ‘বরং তাদের অধিকাংশ ঈমান রাখে না’ অংশের ব্যাখ্যায়: পৃথিবীতে এমন কোনো অঙ্গীকার নেই যা তারা করেছে অথচ ভেঙে ছুড়ে ফেলেনি। আজ অঙ্গীকার করে, কাল ভাঙে। তাবারী প্রায় একই কথা আনেন ইবন জুরাইজের নামে, ‘তাদের একদল তা ছুড়ে ফেলেছে’ অংশের ব্যাখ্যায়। ইবন কাসীরে সুদ্দী শেষ বাক্যের অর্থ করেন: মুহাম্মাদ ﷺ যা নিয়ে এসেছেন, তাতে তারা ঈমান রাখে না। মুয়াসসারও একই কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Party, Not the Whole",
+          "bn": "একটি দল, সবাই নয়"
+        },
+        "p": [
+          {
+            "en": "The word fariq matters. At-Tabari defines it as a group with no singular formed from its own root, like army and band, and says the pronoun in minhum points to the Jews of the Children of Israel. Al-Baghawi glosses it as factions. Ma'arif al-Qur'an presses the point: the Qur'an speaks of a group here and a group there breaking the pledge, not of all the Jews, because some among them did fulfil their pledges, so much so that many finally accepted the Prophet ﷺ and joined the Muslims.",
+            "bn": "ফারীক শব্দটি গুরুত্বপূর্ণ। তাবারী এর সংজ্ঞা দেন: এমন দল, যার একবচন এই শব্দ থেকে গঠিত হয় না, যেমন সেনাবাহিনী বা জনদল। তিনি বলেন, মিনহুম-এর সর্বনাম বনী ইসরাঈলের ইহুদিদের দিকে ফেরে। বাগাভী এর অর্থ করেন বিভিন্ন গোষ্ঠী। মাআরিফুল কুরআন কথাটায় জোর দেয়: কুরআন বলছে এ দল বা ও দল অঙ্গীকার ভেঙেছে, সব ইহুদি নয়। কারণ তাদের মধ্যে কেউ কেউ অঙ্গীকার রক্ষা করেছিল। এমনকি তাদের অনেকে শেষ পর্যন্ত নবী ﷺ-কে সত্য নবী বলে মেনে নিয়ে মুসলিমদের দলে যোগ দিয়েছিল।"
+          },
+          {
+            "en": "That care is a model for how to read the verse. It describes what the text describes: the Jews of Madinah at the time it came down, and the history of the Israelite covenant as the commentators frame it. Qurayzah and an-Nadir are 'Ata''s example from that time, nothing more. The verse licenses nothing against any Jewish person or community living today, and supports no claim about any people's trustworthiness now. To turn it into such a claim is to ignore its own measure, which counted a party, not a nation.",
+            "bn": "এই সতর্কতাই আয়াতটি পড়ার আদর্শ। আয়াত যা বর্ণনা করে, কেবল তাই বর্ণনা করে: নাজিলের সময়কার মদিনার ইহুদিরা, আর মুফাসসিররা যেভাবে তুলে ধরেছেন সেভাবে বনী ইসরাঈলের অঙ্গীকারের ইতিহাস। কুরাইযা ও নাদীর সেই সময়ের উদাহরণ, আতা তা এনেছেন, এর বেশি কিছু নয়। আজ বেঁচে থাকা কোনো ইহুদি ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এখনকার কোনো জাতির বিশ্বস্ততা নিয়েও কোনো দাবির ভিত্তি এটা নয়। আয়াতকে এমন দাবিতে পরিণত করা মানে তার নিজের মাপকাঠি উপেক্ষা করা। আয়াত তো গুনেছে একটি দল, গোটা জাতি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cast Behind the Back",
+          "bn": "পিঠের পেছনে ফেলে রাখা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi notes that throwing is a figure the Arabs use for treating a thing lightly and not acting on it: put this behind your back, under your foot, meaning leave it and turn from it. He cites a verse with the same picture, you have taken Him behind your backs (11:92), and the very next verse here uses it too: a party of those given the Scripture threw the Book of Allah behind their backs, as if they did not know (2:101). The covenant thrown away and the Book thrown back belong together.",
+            "bn": "কুরতুবী বলেন, ছুড়ে ফেলা আরবদের এক উপমা: কোনো কিছুকে হালকাভাবে নেওয়া, তার ওপর আমল না করা। আরবরা বলে, এটাকে পিঠের পেছনে রাখো, পায়ের নিচে রাখো, অর্থাৎ ছেড়ে দাও, মুখ ফিরিয়ে নাও। একই ছবির একটি আয়াত তিনি আনেন: তোমরা তাঁকে পিঠের পেছনে ফেলে রেখেছ (১১:৯২)। আর ঠিক পরের আয়াতও এই ছবি ব্যবহার করে: যাদের কিতাব দেওয়া হয়েছিল তাদের একদল আল্লাহর কিতাবকে পিঠের পেছনে ছুড়ে ফেলল, যেন তারা কিছুই জানে না (২:১০১)। ছুড়ে ফেলা অঙ্গীকার আর পেছনে ফেলা কিতাব একই সূত্রে গাঁথা।"
+          },
+          {
+            "en": "Ibn Kathir draws the thread between them. Allah blamed them, he says, for throwing away the covenants He had set before them to hold fast to and fulfil, and so their denial of the Messenger followed: the Messenger sent to them and to all people, whose description is in their books, and whom they were told there to follow, back and support. He cites 7:157, those who follow the unlettered Prophet whom they find written with them in the Torah and the Gospel. Here the broken covenant leads straight into the rejected messenger.",
+            "bn": "ইবন কাসীর এ দুয়ের মধ্যে সুতোটা টেনে দেন। তিনি বলেন, আল্লাহ তাদের নিন্দা করেছেন, কারণ যে অঙ্গীকার আঁকড়ে ধরতে ও পূরণ করতে তিনি তাদের আগেই বলেছিলেন, তারা তা ছুড়ে ফেলেছে। এর ফলেই এসেছে রাসূলকে অস্বীকার করা। সেই রাসূল, যাঁকে পাঠানো হয়েছে তাদের কাছে এবং সব মানুষের কাছে, যাঁর বর্ণনা তাদের কিতাবেই আছে, আর সেখানেই তাদের বলা হয়েছিল তাঁকে অনুসরণ করতে, সাহায্য ও সমর্থন করতে। তিনি ৭:১৫৭ আনেন: যারা অনুসরণ করে উম্মী নবীর, যাঁর কথা তারা নিজেদের কাছে তাওরাত ও ইনজীলে লেখা পায়। এখানে ভাঙা অঙ্গীকার সোজা গিয়ে মেশে প্রত্যাখ্যাত রাসূলের সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pledged Today, Undone Tomorrow",
+          "bn": "আজ ওয়াদা, কাল ভাঙা"
+        },
+        "p": [
+          {
+            "en": "A reader who stops at them has missed what the verse is for. Every Muslim has made covenants: the testimony of faith, the words iyyaka na'budu in each prayer, the tawbah after a fall, the vow made on a hard night. Kullama, every time, asks how many of those I have made and then let slip within days. A single break can be weakness. A pattern of making and breaking, the verse suggests, reaches down to something underneath.",
+            "bn": "যে পাঠক ‘তারা’ পর্যন্ত এসে থেমে যান, তিনি আয়াতের উদ্দেশ্যটাই হারান। প্রত্যেক মুসলিম অঙ্গীকার করেছেন: ঈমানের সাক্ষ্য, প্রতি নামাজে ইয়্যাকা না'বুদু, পদস্খলনের পর তওবা, কঠিন রাতে করা মানত। কুল্লামা, অর্থাৎ যখনই, আমাকে জিজ্ঞেস করে: এমন কতগুলো ওয়াদা আমি করেছি, তারপর কয়েক দিনেই হাতছাড়া করেছি? কোনো একবারের ভাঙন দুর্বলতা হতে পারে। কিন্তু করা আর ভাঙার যে চক্র, আয়াতের ইশারা অনুযায়ী তার শিকড় আরও গভীরে।"
+          },
+          {
+            "en": "The line drawn in Ma'arif al-Qur'an helps here. To fail a promise still believed in is a sin that tawbah can answer. To stop believing that a word given to Allah binds at all is a different illness, and a far graver illness. The danger lies not only in the broken promise but in the quiet story that follows it, that the promise never really counted. As-Sa'di's reading points to the cure at the root: where iman is true, keeping faith follows from it.",
+            "bn": "মাআরিফুল কুরআনের টানা সীমারেখা এখানে কাজে আসে। যে প্রতিশ্রুতিতে এখনো বিশ্বাস আছে, তা রাখতে না পারা গুনাহ, তওবা তার জবাব দিতে পারে। কিন্তু আল্লাহকে দেওয়া কথা আদৌ বাধ্যতামূলক, এ বিশ্বাসই হারিয়ে ফেলা আলাদা রোগ, আর তা অনেক বেশি ভয়ংকর। বিপদ কেবল ভাঙা প্রতিশ্রুতিতে নয়। বিপদ তার পরের সেই নীরব গল্পে, যে ওয়াদাটা আসলে কখনো গোনার মধ্যেই ছিল না। সা'দীর ব্যাখ্যা শিকড়ের চিকিৎসার দিকে ইশারা করে: ঈমান খাঁটি হলে অঙ্গীকার রক্ষা তা থেকেই আসে।"
+          },
+          {
+            "en": "The same holds for promises between people. 'Ata' read the verse as being about treaties, and 8:56 speaks of those who break their pledge every time. A contract signed, a debt promised, a word given to a spouse or a child: these are covenants too. The believer's word is meant to outlast the moment that made it easy to give, and to be kept on the day keeping it costs something.",
+            "bn": "মানুষে মানুষে প্রতিশ্রুতির বেলায়ও কথাটা খাটে। আতা আয়াতটিকে চুক্তির প্রসঙ্গে পড়েছেন, আর ৮:৫৬ আয়াত বলে তাদের কথা, যারা প্রতিবার অঙ্গীকার ভাঙে। সই করা চুক্তি, শোধের প্রতিশ্রুতি দেওয়া ঋণ, স্বামী বা স্ত্রী কিংবা সন্তানকে দেওয়া কথা, এগুলোও অঙ্গীকার। মুমিনের কথা টিকে থাকার কথা সেই মুহূর্ত পেরিয়েও, যখন কথা দেওয়া সহজ ছিল। আর রাখতে হয় সেদিনও, যেদিন রাখতে কিছু খরচ হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Made Pledges",
+          "bn": "অঙ্গীকার দুই পক্ষই করেছিল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's contrast gives the verse its other side. Against those who throw the covenant away, 33:23 sets men among the believers who were true to what they pledged to Allah. The difference is not that the first made pledges and the second did not; both made them. The difference is what stood behind the pledge. Before the next promise to Allah, it is worth asking whether faith will still be there to hold it when keeping it costs something.",
+            "bn": "সা'দীর তুলনা আয়াতটির অন্য দিকটা দেখায়। যারা অঙ্গীকার ছুড়ে ফেলে, তাদের বিপরীতে ৩৩:২৩ রাখে মুমিনদের সেই পুরুষদের, যারা আল্লাহকে দেওয়া অঙ্গীকার সত্যে পরিণত করেছে। পার্থক্য এই নয় যে একদল অঙ্গীকার করেছে আর অন্য দল করেনি। দুই পক্ষই করেছিল। পার্থক্য হলো অঙ্গীকারের পেছনে কী দাঁড়িয়ে ছিল। তাই আল্লাহর কাছে পরের ওয়াদাটা করার আগে নিজেকে জিজ্ঞেস করা ভালো: যেদিন তা রাখতে মূল্য দিতে হবে, সেদিনও কি ঈমান তা ধরে রাখতে পাশে থাকবে?"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a sound hadith to it, and none is added here. Its own words are enough to carry: every time, a party, rather most. The verse ends on belief, not on behaviour, because the commentators read the breaking as the fruit and the missing faith as the root. Tend the root, and kept promises have something to grow from.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস যোগ করা হয়নি। আয়াতের নিজের শব্দগুলোই বয়ে নেওয়ার জন্য যথেষ্ট: যখনই, একদল, বরং অধিকাংশ। আয়াত শেষ হয় ঈমানে, আচরণে নয়। কারণ মুফাসসিররা ভাঙাকে দেখেছেন ফল হিসেবে, আর ঈমানের অভাবকে শিকড় হিসেবে। শিকড়ের যত্ন নিন, তবেই রক্ষা করা অঙ্গীকার বেড়ে ওঠার মাটি পাবে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:102": {
     "sections": [
       {
