@@ -4899,6 +4899,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:79": {
+    "sections": [
+      {
+        "h": {
+          "en": "From a Crowd to One Listener",
+          "bn": "ভিড় থেকে একজন শ্রোতা"
+        },
+        "p": [
+          {
+            "en": "Ma asabaka min hasanatin fa-mina Allah: whatever good reaches you is from Allah, and whatever ill reaches you is from yourself. Just before it, 4:78 reported people who credited Allah with their good fortune and blamed the Prophet ﷺ for their bad, and answered them: say, all is from Allah. Now the plural they becomes a singular you. Ibn Kathir says the address is to the Messenger ﷺ while the human kind is meant, so that the answer reaches everyone; al-Baghawi says the address is to the Prophet ﷺ and others are meant.",
+            "bn": "মা আসাবাকা মিন হাসানাতিন ফামিনাল্লাহ: তোমার যা কল্যাণ ঘটে তা আল্লাহর পক্ষ থেকে, আর যা অকল্যাণ ঘটে তা তোমার নিজের কারণে। ঠিক আগে ৪:৭৮ আয়াতে এমন লোকদের কথা এসেছে, যারা সুদিন এলে বলত আল্লাহর পক্ষ থেকে, আর দুর্দিন এলে দোষ দিত নবী ﷺ-কে। জবাব ছিল: বলুন, সবই আল্লাহর পক্ষ থেকে। এবার বহুবচনের 'তারা' হয়ে গেল একবচনের 'তুমি'। ইবন কাসীর বলেন, সম্বোধন রাসূল ﷺ-কে, কিন্তু উদ্দেশ্য গোটা মানবজাতি, যাতে জবাবটা সবার কাছে পৌঁছায়। বাগাভীও বলেন, কথা নবী ﷺ-কে বলা হয়েছে, আর বোঝানো হয়েছে অন্যদের।"
+          },
+          {
+            "en": "Al-Qurtubi relays from al-Hasan and as-Suddi, among others, that the address is to the Prophet ﷺ and the meaning is his community, and compares 65:1, which calls O Prophet and then speaks in the plural. He also reports that the human being is addressed as a kind, as in 103:2. Al-Muyassar simply inserts: O human. Al-Qurtubi notes two further readings: that they say is understood, joining the words to 4:78 as the doubters' claim, which al-Baghawi reports too, or that a question is implied: is it from yourself? He lists them without deciding, and so does this article.",
+            "bn": "কুরতুবী হাসান ও সুদ্দীসহ আরও কয়েকজনের সূত্রে বলেন, সম্বোধন নবী ﷺ-কে, কিন্তু উদ্দেশ্য তাঁর উম্মত। তুলনা হিসেবে তিনি ৬৫:১ আনেন, যেখানে 'হে নবী' বলে ডেকে কথা এগোয় বহুবচনে। আরেক মতও তিনি জানান: এখানে মানুষকে ডাকা হয়েছে গোটা জাত হিসেবে, যেমন ১০৩:২ আয়াতে। মুয়াসসার সরাসরি জুড়ে দেয়: হে মানুষ। কুরতুবী আরও দুটি পাঠের কথা বলেন। এক, এখানে 'তারা বলে' কথাটা উহ্য, ফলে বাক্যটি ৪:৭৮-এর সঙ্গে জুড়ে গিয়ে সংশয়ীদের দাবি হয়ে যায়। বাগাভীও এই মত উল্লেখ করেন। দুই, একটি প্রশ্ন উহ্য: তা কি তোমার নিজের থেকে? কুরতুবী মতগুলোর কোনোটিকে চূড়ান্ত করেন না, এ লেখাও করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Befell, Not Committed",
+          "bn": "ঘটে যাওয়া, করা নয়"
+        },
+        "p": [
+          {
+            "en": "The key word is asabaka: it reached you, it befell you. Al-Baghawi builds his reading on it. Of obedience and sin, he says, no one says it befell me; a person says I did it. Of blessings and trials people do say it befell me. So hasanah and sayyi'ah here are not the good and bad deeds a person earns but the favours and ordeals that come to him, and the verse attaches no reward or punishment to them, as it would to deeds.",
+            "bn": "মূল শব্দ আসাবাকা: তোমার কাছে পৌঁছাল, তোমার উপর এসে পড়ল। বাগাভী তাঁর ব্যাখ্যা এর উপরই দাঁড় করান। তিনি বলেন, আনুগত্য বা গুনাহের বেলায় কেউ বলে না 'আমার উপর এসে পড়ল', বলে 'আমি তা করলাম'। নিয়ামত আর বিপদের বেলাতেই বলা হয় 'আমার উপর এসে পড়ল'। তাই এখানে হাসানা আর সাইয়্যিআ মানে মানুষের কামানো নেক আমল বা বদ আমল নয়, বরং তার কাছে আসা নিয়ামত আর পরীক্ষা। আমলের বেলায় যেমন সওয়াব বা শাস্তির কথা থাকে, এখানে তেমন কিছু জোড়া হয়নি।"
+          },
+          {
+            "en": "He sets two verses beside it. In 7:131, Pharaoh's people said of good times, this is ours, and when ill befell them they took it as an omen from Musa (AS) and those with him: again, what befalls. In 6:160, whoever brings a good deed has ten like it, and whoever brings an evil deed is repaid only with its like: there the deeds belong to the doer, and reward and penalty follow. Al-Qurtubi argues the same from the verb: had deeds been meant, the verse would have said ma asabta, what you did.",
+            "bn": "পার্থক্যটা দেখাতে তিনি পাশে দুটি আয়াত রাখেন। ৭:১৩১ আয়াতে ফিরআউনের লোকেরা সুদিনে বলত, এ আমাদের প্রাপ্য, আর দুর্দিন এলে মূসা (আঃ) ও তাঁর সঙ্গীদের অশুভ লক্ষণ বলে ধরত। সেখানেও কথাটা ঘটে যাওয়ার। আর ৬:১৬০ আয়াতে, যে নেক আমল নিয়ে আসবে সে পাবে তার মতো দশটি, আর যে বদ আমল নিয়ে আসবে তাকে কেবল সমপরিমাণ প্রতিফল দেওয়া হবে। সেখানে আমল কর্তার নিজের, তাই সওয়াব আর শাস্তিও আছে। কুরতুবীও ক্রিয়াপদ থেকে একই যুক্তি দেন: আমল বোঝানো হলে আয়াত বলত মা আসাবতা, তুমি যা করেছ।"
+          },
+          {
+            "en": "Al-Qurtubi's own gloss is plenty and ease, health and safety on one side, drought and hardship on the other. He reports two views on the little word ma: al-Akhfash takes it as that which, others as a condition. An-Nahhas sides with al-Akhfash, because, he says, the verse came down about one particular thing, the drought, and has nothing to do with sins. Ma'arif al-Qur'an, citing Mazhari, gives hasanah as blessing and sayyi'ah as musibah, a misfortune. As-Sa'di widens both to matters of the religion and of the world.",
+            "bn": "কুরতুবী নিজে অর্থ করেন এভাবে: এক দিকে প্রাচুর্য, স্বচ্ছলতা, সুস্থতা ও নিরাপত্তা, অন্য দিকে খরা আর কষ্ট। ছোট্ট শব্দ 'মা' নিয়ে তিনি দুটি মত জানান। আখফাশের মতে এর অর্থ 'যা', অন্যদের মতে এটি শর্তবাচক। নাহহাস আখফাশের পক্ষ নেন। তাঁর যুক্তি, আয়াতটি নাজিল হয়েছিল একটি নির্দিষ্ট বিষয়ে, অর্থাৎ খরা নিয়ে, গুনাহের সঙ্গে এর কোনো সম্পর্ক নেই। মাআরিফুল কুরআন মাযহারীর বরাতে হাসানা মানে বলে নিয়ামত, আর সাইয়্যিআ মানে মুসীবত, বিপদ। সা'দী দুটোকেই ছড়িয়ে দেন দ্বীন ও দুনিয়া উভয় ক্ষেত্রে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Badr, Uhud and Another View",
+          "bn": "বদর, উহুদ আর ভিন্ন মত"
+        },
+        "p": [
+          {
+            "en": "Not everyone in at-Tabari's collection reads the pair as fortune and misfortune. He reports from Abu al-Aliyah, by two chains, a single sentence: this concerns good deeds and evil deeds. That stands apart from the reading of al-Baghawi and al-Qurtubi built on asabaka. At-Tabari's own gloss speaks of ease and hardship, yet he records this view without comment, and Abu al-Aliyah does not explain it further. So nothing more is built on it here; the difference is kept as a difference.",
+            "bn": "তাবারীর সংকলনে সবাই জোড়াটিকে সুদিন-দুর্দিন অর্থে পড়েননি। তিনি দুটি সূত্রে আবুল আলিয়া থেকে একটিমাত্র বাক্য বর্ণনা করেন: এ আয়াত নেক আমল ও বদ আমল নিয়ে। আসাবাকা শব্দের উপর দাঁড়ানো বাগাভী ও কুরতুবীর ব্যাখ্যা থেকে এটি আলাদা। তাবারীর নিজের ব্যাখ্যা স্বচ্ছলতা আর কষ্ট নিয়েই, তবু এ মতটি তিনি কোনো মন্তব্য ছাড়া লিপিবদ্ধ করেন। আবুল আলিয়া নিজেও কথাটি আর খুলে বলেননি। তাই এর উপর এখানে আর কিছু গড়া হচ্ছে না। মতভেদটা মতভেদ হিসেবেই রইল।"
+          },
+          {
+            "en": "At-Tabari also reports, through Ali ibn Abi Talhah, that Ibn Abbas named the two: the good was what Allah opened at Badr, its victory and spoils, and the ill was what befell at Uhud. Al-Baghawi gives a similar view under it is said, explaining from yourself as the sin of going against the Messenger's ﷺ order. Al-Qurtubi, setting out the same view, names the archers who left the post they had been told to hold, and links 3:165, where the Uhud loss is called from yourselves. At-Tabari reports Ibn Zayd making that link too.",
+            "bn": "তাবারী আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর ব্যাখ্যাও আনেন, যিনি দুটির নাম বলে দেন: কল্যাণ হলো বদরের দিন আল্লাহ যে বিজয় আর গনীমত দিয়েছিলেন, আর অকল্যাণ হলো উহুদের দিন যা ঘটেছিল। বাগাভী 'বলা হয়' বলে কাছাকাছি একটি মত আনেন এবং 'তোমার নিজের কারণে' কথাটির ব্যাখ্যা দেন রাসূল ﷺ-এর নির্দেশ অমান্য করার গুনাহ হিসেবে। কুরতুবী একই মত তুলে ধরতে গিয়ে সেই তীরন্দাজদের কথা বলেন, যাঁরা নির্ধারিত জায়গা ছেড়ে গিয়েছিলেন। তিনি ৩:১৬৫ আয়াতও জুড়ে দেন, যেখানে উহুদের বিপর্যয়কে বলা হয়েছে 'তোমাদের নিজেদের পক্ষ থেকে'। তাবারীও ইবন যায়দ থেকে একই যোগসূত্র বর্ণনা করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Decreed Above, Earned Below",
+          "bn": "ফয়সালা তাঁর, কামাই নিজের"
+        },
+        "p": [
+          {
+            "en": "How can 4:78 say all is from Allah and 4:79 say the ill is from yourself? Al-Baghawi answers directly. All is from Allah means plenty and drought, victory and defeat alike come from Him. From yourself means that the ill which reaches you from Allah comes because of your own sin, as a penalty, as 42:30 says: whatever misfortune befalls you is for what your hands have earned, and He pardons much. Ibn Kathir cites the same verse and glosses from yourself as from your side, from your own doing.",
+            "bn": "৪:৭৮ বলছে সবই আল্লাহর পক্ষ থেকে, আর ৪:৭৯ বলছে অকল্যাণ তোমার নিজের কারণে। দুটো মেলে কীভাবে? বাগাভী সরাসরি জবাব দেন। 'সবই আল্লাহর পক্ষ থেকে' মানে প্রাচুর্য ও খরা, বিজয় ও পরাজয়, সবই তাঁর কাছ থেকে আসে। আর 'তোমার নিজের কারণে' মানে আল্লাহর পক্ষ থেকে যে অকল্যাণ তোমার কাছে আসে, তা আসে তোমার গুনাহের শাস্তি হিসেবে। যেমন ৪২:৩০ বলছে: তোমাদের উপর যে বিপদ আসে তা তোমাদের হাতের কামাই, আর তিনি অনেক কিছু ক্ষমা করে দেন। ইবন কাসীরও এ আয়াত উদ্ধৃত করেন এবং অর্থ করেন: তোমার দিক থেকে, তোমার নিজের আমলের কারণে।"
+          },
+          {
+            "en": "The early glosses keep the same balance. Ibn Kathir lists as-Suddi, al-Hasan al-Basri, Ibn Jurayj and Ibn Zayd: from yourself means by your sin. At-Tabari reports Qatada: a punishment, O son of Adam, for your sin; and by another chain Qatada adds that all is from Allah, the blessings and the calamities. Abu Salih, in at-Tabari, holds both halves in one breath: by your sin, and I am the One who decreed it upon you. Ma'arif al-Qur'an puts it plainly: calamities are created by Allah, but their cause lies in a person's own misdeeds.",
+            "bn": "প্রথম যুগের ব্যাখ্যাগুলোও একই ভারসাম্য রাখে। ইবন কাসীর সুদ্দী, হাসান বসরী, ইবন জুরাইজ ও ইবন যায়দের নাম নিয়ে বলেন, 'তোমার নিজের কারণে' মানে তোমার গুনাহের কারণে। তাবারী কাতাদা থেকে বর্ণনা করেন: হে আদমসন্তান, এ তোমার গুনাহের শাস্তি। আরেক সূত্রে কাতাদা যোগ করেন, সবই আল্লাহর পক্ষ থেকে, নিয়ামতও, বিপদও। তাবারীর বর্ণনায় আবু সালিহ দুই দিক এক নিঃশ্বাসে ধরে রাখেন: তোমার গুনাহের কারণে, আর আমিই তা তোমার জন্য নির্ধারণ করেছি। মাআরিফুল কুরআন সোজা কথায় বলে: বিপদ আল্লাহরই সৃষ্টি, কিন্তু তার কারণ মানুষের নিজের মন্দ আমল।"
+          },
+          {
+            "en": "Al-Baghawi supports this with a report through Mujahid that Ibn Abbas recited the clause with a short phrase about decree added to it. Al-Qurtubi gives the same addition from Ibn Abbas, Ubayy and Ibn Mas'ud and calls it a reading by way of explanation. Some who strayed, he says, counted it as Qur'an, and the report from Ibn Mas'ud and Ubayy is broken, since Mujahid never saw either of them. It is mentioned here only as commentary on the verse, never as its text, and its wording is not quoted.",
+            "bn": "বাগাভী এর সমর্থনে মুজাহিদের সূত্রে একটি বর্ণনা আনেন: ইবন আব্বাস (রাঃ) বাক্যটি পড়তেন তাকদীর বিষয়ে ছোট্ট একটি কথা জুড়ে দিয়ে। কুরতুবী একই সংযোজন আনেন ইবন আব্বাস, উবাই ও ইবন মাসউদ (রাঃ) থেকে, আর একে বলেন ব্যাখ্যামূলক পাঠ। তাঁর ভাষায়, বিপথগামী কেউ কেউ একে কুরআনের অংশ বানিয়ে ফেলেছে। আর ইবন মাসউদ ও উবাই থেকে বর্ণনাটি বিচ্ছিন্ন, কারণ মুজাহিদ তাঁদের কাউকে দেখেননি। এখানে কথাটি আয়াতের ব্যাখ্যা হিসেবেই উল্লেখ করা হলো, আয়াতের পাঠ হিসেবে কখনোই নয়, আর এর শব্দগুলোও উদ্ধৃত করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verse, Pulled Two Ways",
+          "bn": "এক আয়াত, দুই দিকে টান"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives a separate discussion to the way this verse has been pulled from two sides. Some took sayyi'ah as sin and argued that the verse assigns sin to the human being apart from Allah. Others seized all is from Allah in 4:78 to argue that good and evil acts belong to Him apart from His creatures. He calls those who argue this way, on either side, ignorant, because both built on reading sayyi'ah as sin, which it is not here; had the deed been meant, the verse would have said asabta.",
+            "bn": "এ আয়াতকে দুই দিক থেকে টানাটানির বিষয়ে কুরতুবী আলাদা একটি আলোচনা রেখেছেন। কেউ কেউ সাইয়্যিআ মানে গুনাহ ধরে নিয়ে বলেছে, আয়াত গুনাহকে আল্লাহর বদলে মানুষের দিকে সম্পৃক্ত করেছে। অন্যরা ৪:৭৮-এর 'সবই আল্লাহর পক্ষ থেকে' কথাটি আঁকড়ে ধরে বলেছে, ভালো-মন্দ সব কাজ তাঁরই, সৃষ্টির নয়। দুই দলের যারা এভাবে যুক্তি দেয়, কুরতুবী তাদের বলেন অজ্ঞ। কারণ দুই পক্ষই দাঁড়িয়েছে সাইয়্যিআকে গুনাহ ধরে, অথচ এখানে তার অর্থ তা নয়। আমল বোঝানো হলে আয়াত বলত আসাবতা।"
+          },
+          {
+            "en": "Ibn Kathir brings a saying of Mutarrif ibn Abdullah, through Ibn Abi Hatim: what do you want from qadar? Is the verse in Surat an-Nisa not enough for you? He recited the words of 4:78 about good and ill, with from you explained as from yourself, and swore: by Allah, they were not left to qadar; they were commanded, and to Him they return. Ibn Kathir calls it firm, strong speech answering two opposite errors about decree. Read this way, the verse lets no one hide behind decree, and places no one outside it.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিমের সূত্রে মুতাররিফ ইবন আবদুল্লাহর একটি কথা আনেন: তাকদীর নিয়ে তোমরা কী চাও? সূরা নিসার আয়াতটি কি তোমাদের জন্য যথেষ্ট নয়? এরপর তিনি ৪:৭৮-এর ভালো-মন্দের কথাগুলো পড়েন, যেখানে 'তোমার পক্ষ থেকে' কথাটির অর্থ করা হয়েছে 'তোমার নিজের থেকে'। তারপর কসম করে বলেন: আল্লাহর কসম, তাদের তাকদীরের হাতে ছেড়ে দেওয়া হয়নি। তাদের আদেশ দেওয়া হয়েছে, আর তাঁর কাছেই তারা ফিরে যাবে। ইবন কাসীর একে বলেন দৃঢ়, শক্তিশালী কথা, যা তাকদীর নিয়ে দুই বিপরীত ভ্রান্তির জবাব দেয়। এভাবে পড়লে তাকদীরের আড়ালে কেউ লুকাতে পারে না, আবার কেউ তাকদীরের বাইরেও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Thorn and an Expiation",
+          "bn": "কাঁটা আর কাফফারা"
+        },
+        "p": [
+          {
+            "en": "Qatada, in at-Tabari and Ibn Kathir, follows his gloss with a saying he says was mentioned to them from the Prophet ﷺ, on small hurts, sin and Allah's pardon. It reaches at-Tabari with no Companion named between Qatada and the Prophet ﷺ, so it is mentioned here and not quoted. Ibn Kathir says that what Qatada reported without a connected chain has come connected in the Sahih, and he quotes a narration about expiation. The narration below is al-Bukhari's own wording on that theme.",
+            "bn": "তাবারী ও ইবন কাসীরের বর্ণনায় কাতাদা নিজের ব্যাখ্যার পর একটি কথা আনেন, যা তাঁর ভাষায় নবী ﷺ থেকে তাদের কাছে বলা হয়েছিল। বিষয় ছোটখাটো আঘাত, গুনাহ আর আল্লাহর ক্ষমা। তাবারীর কাছে এটি পৌঁছেছে কাতাদা ও নবী ﷺ-এর মাঝে কোনো সাহাবীর নাম ছাড়া, তাই এখানে কেবল উল্লেখ করা হলো, উদ্ধৃত নয়। ইবন কাসীর বলেন, কাতাদা যা সংযুক্ত সনদ ছাড়া বর্ণনা করেছেন, তা সহীহ গ্রন্থে সংযুক্ত সনদে এসেছে, এবং তিনি কাফফারা বিষয়ক একটি বর্ণনা উদ্ধৃত করেন। নিচের বর্ণনাটি সেই বিষয়ে বুখারীর নিজস্ব ভাষ্য।"
+          },
+          {
+            "en": "In al-Bukhari (5641), Abu Sa'id al-Khudri and Abu Hurayrah report that the Prophet ﷺ said: “No fatigue, nor disease, nor sorrow, nor sadness, nor hurt, nor distress befalls a Muslim, even if it were the prick he receives from a thorn, but that Allah expiates some of his sins for that.” Al-Bukhari does not attach it to this verse. Read beside 4:79, it turns the hard half toward hope: what came through sin can also carry sins away. Abu Musa's report in at-Tirmidhi (3252), cited by Ma'arif, is graded gharib by at-Tirmidhi himself, so it is only noted.",
+            "bn": "বুখারীতে (৫৬৪১) আবু সাঈদ খুদরী ও আবু হুরায়রা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: “মুসলিমের উপর যে ক্লান্তি, রোগ, দুশ্চিন্তা, দুঃখ, কষ্ট বা মনোবেদনা আসে, এমনকি তার গায়ে যে কাঁটা বিঁধে, তার বিনিময়েও আল্লাহ তার কিছু গুনাহ মাফ করে দেন।” বুখারী একে এ আয়াতের সঙ্গে যুক্ত করেননি। ৪:৭৯-এর পাশে রেখে পড়লে আয়াতের কঠিন অংশটি আশার দিকে ফেরে: যা গুনাহের পথে এসেছে, তা গুনাহ মুছেও নিয়ে যায়। মাআরিফুল কুরআন তিরমিযী (৩২৫২) থেকে আবু মূসা (রাঃ)-এর যে বর্ণনা আনে, তিরমিযী নিজেই তাকে গরীব বলেছেন, তাই কেবল উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grace That Is Never Owed",
+          "bn": "যে অনুগ্রহ পাওনা নয়"
+        },
+        "p": [
+          {
+            "en": "The first half deserves its own look. Ibn Kathir glosses from Allah as from His bounty, favour, kindness and mercy; at-Tabari, as a grace He gives you out of His goodness. As-Sa'di adds that it was He who granted it and eased it by easing its causes. Ma'arif al-Qur'an draws the consequence: no good reaches a person as a right. Even the ability to worship is Allah's gift, His tawfiq, and limited acts of worship could never purchase blessings that are countless.",
+            "bn": "আয়াতের প্রথম অংশও আলাদা করে দেখার মতো। ইবন কাসীর 'আল্লাহর পক্ষ থেকে' কথাটির অর্থ করেন তাঁর দয়া, অনুগ্রহ, কোমলতা আর রহমত থেকে। তাবারী বলেন, এ তাঁর ফযল, যা তিনি নিজের ইহসান থেকে তোমাকে দেন। সা'দী যোগ করেন, তিনিই তা দান করেছেন এবং তার উপকরণগুলো সহজ করে দিয়ে তা সহজ করেছেন। মাআরিফুল কুরআন এ থেকে সিদ্ধান্ত টানে: কোনো কল্যাণই মানুষের কাছে তার অধিকার হিসেবে আসে না। ইবাদত করার সামর্থ্যও আল্লাহর দান, তাঁর তাওফীক। সীমিত ইবাদত দিয়ে অগণিত নিয়ামত কেনা যায় না।"
+          },
+          {
+            "en": "Ma'arif supports this with a hadith that al-Bukhari (5673) records from Abu Hurayrah: no one's deeds will bring him into Paradise; asked whether that held even for him, the Prophet ﷺ said not even for himself, unless Allah covered him with grace and mercy. It is a general narration, not attached to this verse. As-Sa'di joins the two halves: Allah has opened the doors of His goodness and invited His servants in, and told them that sins block His favour, so whoever commits them should blame no one but himself.",
+            "bn": "মাআরিফ এর সমর্থনে একটি হাদীস আনে, যা বুখারী (৫৬৭৩) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেছেন: কারও আমল তাকে জান্নাতে নিয়ে যাবে না। সাহাবীরা জিজ্ঞেস করলেন, আপনার বেলাতেও কি তাই? নবী ﷺ বললেন, আমার বেলাতেও, যদি না আল্লাহ আমাকে তাঁর অনুগ্রহ ও রহমতে ঢেকে নেন। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। সা'দী আয়াতের দুই অংশ জোড়া লাগান: আল্লাহ বান্দাদের জন্য তাঁর ইহসানের দরজা খুলে দিয়ে ভেতরে ডেকেছেন, আর জানিয়ে দিয়েছেন যে গুনাহ তাঁর অনুগ্রহ আটকে দেয়। তাই যে গুনাহ করে, সে যেন নিজেকে ছাড়া আর কাউকে দোষ না দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent to People, Witnessed by Allah",
+          "bn": "মানুষের রাসূল, সাক্ষী আল্লাহ"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns to the Messenger ﷺ himself: and We sent you to the people as a messenger. As-Sa'di reads it as news of the universality of his message, and Ma'arif al-Qur'an, citing Mazhari, says it shows he was sent to all peoples, not to the Arabs alone, until the Last Day. At-Tabari draws a different lesson from the same words: you are a messenger between Us and creation, and nothing is on you but conveying; if they accept, it is for themselves, and if they refuse, it is against themselves.",
+            "bn": "এরপর আয়াত ফেরে রাসূল ﷺ-এর দিকে: আর আমি তোমাকে মানুষের জন্য রাসূল করে পাঠিয়েছি। সা'দী একে পড়েন তাঁর রিসালাত সবার জন্য হওয়ার ঘোষণা হিসেবে। মাআরিফুল কুরআন মাযহারীর বরাতে বলে, এ থেকে প্রমাণ হয় তিনি কেবল আরবদের নন, কিয়ামত পর্যন্ত সব মানুষের রাসূল। তাবারী একই শব্দ থেকে ভিন্ন শিক্ষা নেন: তুমি আমার ও সৃষ্টির মাঝে বার্তাবাহক, পৌঁছে দেওয়া ছাড়া তোমার উপর আর কোনো দায় নেই। তারা মানলে লাভ তাদেরই, ফিরিয়ে দিলে ক্ষতিও তাদের।"
+          },
+          {
+            "en": "Wa kafa billahi shahidan: and Allah suffices as witness. Witness to what? As-Sa'di, al-Muyassar and al-Qurtubi say: to the truth of his message. As-Sa'di explains how: through the help, the miracles and the clear proofs Allah gave him, the greatest testimony of all, citing 6:19, and he recalls 69:44 to 69:46, that a messenger inventing sayings in Allah's name would have been seized. At-Tabari reads it as a witness over the Messenger ﷺ in his conveying and over those he was sent to in how they received it, who will repay each for what he did.",
+            "bn": "ওয়া কাফা বিল্লাহি শাহীদা: আর সাক্ষী হিসেবে আল্লাহই যথেষ্ট। কিসের সাক্ষী? সা'দী, মুয়াসসার ও কুরতুবী বলেন: তাঁর রিসালাত সত্য হওয়ার। সা'দী ব্যাখ্যা করেন, আল্লাহ তাঁকে যে সাহায্য, মুজিযা আর উজ্জ্বল প্রমাণ দিয়েছেন, সেটাই সবচেয়ে বড় সাক্ষ্য। তিনি ৬:১৯ উদ্ধৃত করেন, আর মনে করিয়ে দেন ৬৯:৪৪ থেকে ৬৯:৪৬ আয়াত: রাসূল আল্লাহর নামে কোনো কথা বানিয়ে বললে তাঁকে পাকড়াও করা হতো। তাবারীর পাঠ ভিন্ন: আল্লাহ সাক্ষী রাসূল ﷺ-এর উপর, তিনি কী পৌঁছালেন, আর যাদের কাছে পাঠানো হলো তাদের উপর, তারা কীভাবে গ্রহণ করল। প্রত্যেককে তিনি তার কাজের প্রতিদান দেবেন।"
+          },
+          {
+            "en": "Ibn Kathir holds both: a witness that He sent you, and a witness between you and them, knowing what you convey and how they answer. Al-Baghawi gives the witness to your sending and your truthfulness, and reports another view, that He is witness that good and ill are all from Allah. Here the verse closes the circle it opened. The people of 4:78 blamed the Messenger ﷺ for their losses; he was sent to convey, Allah is his witness, and 4:80 goes on to say what obeying him means. For my own losses, the first place to look is myself.",
+            "bn": "ইবন কাসীর দুটোই রাখেন: আল্লাহ সাক্ষী যে তিনিই তোমাকে পাঠিয়েছেন, আবার তিনি সাক্ষী তোমার ও তাদের মাঝে। তুমি কী পৌঁছাও আর তারা কী জবাব দেয়, সব তিনি জানেন। বাগাভী বলেন, তিনি সাক্ষী তোমার প্রেরিত হওয়া আর সত্যবাদিতার। আরেকটি মতও তিনি জানান: তিনি সাক্ষী যে ভালো-মন্দ সবই আল্লাহর পক্ষ থেকে। এখানে আয়াত যেখান থেকে শুরু করেছিল সেখানেই ফিরে আসে। ৪:৭৮-এর লোকেরা নিজেদের লোকসানের দায় রাসূল ﷺ-এর উপর চাপিয়েছিল। অথচ তাঁকে পাঠানো হয়েছে পৌঁছে দিতে, আল্লাহ তাঁর সাক্ষী, আর তাঁর আনুগত্যের অর্থ বলবে পরের আয়াত ৪:৮০। আমার নিজের লোকসানের বেলায় কারণ খোঁজার প্রথম জায়গা আমি নিজে।"
+          }
+        ]
+      }
+    ]
+  },
   "4:82": {
     "sections": [
       {

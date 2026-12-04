@@ -42443,6 +42443,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count being enabled to obey as the real blessing, and never thank Allah for an escape that kept you from doing good alongside others.",
     "lessonBn": "আনুগত্যের তাওফীক পাওয়াকেই আসল নিয়ামত মনে করুন, আর যে রেহাই আপনাকে অন্যদের সঙ্গে ভালো কাজ থেকে দূরে রেখেছে, তার জন্য কখনো আল্লাহর শোকর করবেন না।"
+  },
+  "4:79": {
+    "reflectionEn": "The verse turns from a crowd that blamed the Prophet ﷺ for its losses to a single listener: you. Whatever good reaches you is from Allah; whatever ill reaches you is from yourself. Both verbs say reached, befell. Neither speaks of what you did. The good arrives as a gift no one fully earns; the hardship comes through a door your own hands opened, though nothing happens outside His decree. So the verse closes two easy exits at once: taking credit for my blessings, and handing someone else the blame for my setbacks. It also gives me no right to read my neighbour's calamity as a verdict on him, because it speaks to me about mine. When something goes wrong, where do I look first?",
+    "reflectionBn": "আগের আয়াতে একদল লোক নিজেদের লোকসানের দায় নবী ﷺ-এর ঘাড়ে চাপাচ্ছিল। এ আয়াত সেই ভিড় থেকে সরে এসে কথা বলে একজন শ্রোতার সঙ্গে, একবচনে: তোমার যা কল্যাণ ঘটে তা আল্লাহর পক্ষ থেকে, আর যা অকল্যাণ ঘটে তা তোমার নিজের কারণে। দুই জায়গাতেই ক্রিয়াটির অর্থ ঘটে যাওয়া, এসে পড়া। আপনি কী করেছেন, সে কথা সেখানে নেই। কল্যাণ আসে দান হয়ে, যা কেউ পুরোপুরি উপার্জন করে না। কষ্ট আসে এমন দরজা দিয়ে, যা নিজের হাতই খুলেছে, যদিও তাঁর ফয়সালার বাইরে কিছুই ঘটে না। ফলে দুটো সহজ পথ একসঙ্গে বন্ধ হয়ে যায়: নিয়ামতের কৃতিত্ব নিজে নেওয়া, আর বিপদের দোষ অন্যের ঘাড়ে দেওয়া। প্রতিবেশীর বিপদকে তার বিরুদ্ধে রায় ভাবার অধিকারও আমার থাকে না, কারণ আয়াত আমার সঙ্গে কথা বলছে আমার বিপদ নিয়ে। কিছু খারাপ হলে আমি প্রথমে কোন দিকে তাকাই?",
+    "pointsEn": [
+      "When something good came to me this week, did I thank Allah for it, or quietly put it down to my own skill?",
+      "Which setback am I still blaming on someone else, and what share of it did my own choices bring?",
+      "Have I ever treated another person's hardship as proof of their sins, when the verse speaks to me only about mine?",
+      "Can I hold both truths at once: this was decreed by Allah, and I still need to look at what my hands have earned?",
+      "Which present hardship could I meet with patience and repentance, so that it cleanses me instead of embittering me?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোনো ভালো কিছু পেয়ে আমি কি আল্লাহর শোকর করেছি, নাকি চুপচাপ নিজের দক্ষতার খাতায় লিখে রেখেছি?",
+      "কোন ব্যর্থতার দায় আমি এখনো অন্যের ঘাড়ে চাপিয়ে রেখেছি? তার কতটুকু এসেছে আমার নিজের সিদ্ধান্ত থেকে?",
+      "অন্যের বিপদকে কি কখনো তার গুনাহের প্রমাণ বলে ধরে নিয়েছি, অথচ আয়াত আমাকে বলছে কেবল আমার নিজের কথা?",
+      "দুটো সত্য কি একসঙ্গে ধরে রাখতে পারি: এটা আল্লাহর ফয়সালা, আর তবুও আমার হাত কী কামিয়েছে তা আমাকে দেখতে হবে?",
+      "এখনকার কোন কষ্টকে সবর আর তওবা দিয়ে গ্রহণ করলে তা আমাকে তিক্ত না করে পরিষ্কার করে দেবে?"
+    ],
+    "lessonEn": "Thank Allah for every good as His gift, look first to your own deeds when hardship comes, and do not lay on others what your own hands earned.",
+    "lessonBn": "প্রতিটি কল্যাণকে আল্লাহর দান বলে শোকর করুন, কষ্ট এলে আগে নিজের আমলের দিকে তাকান, আর নিজের হাতের কামাই অন্যের ঘাড়ে চাপাবেন না।"
   }
 };
 
