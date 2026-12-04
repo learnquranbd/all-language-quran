@@ -13807,6 +13807,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:226": {
+    "sections": [
+      {
+        "h": {
+          "en": "Swearing to Stay Away",
+          "bn": "দূরে থাকার কসম"
+        },
+        "p": [
+          {
+            "en": "The verses just before are about oaths. Do not make Allah's name a barrier against doing good (2:224), and Allah does not take you to task for the slip in your oaths, only for what your hearts have earned (2:225). This verse then turns to one oath in particular, the one a husband swears against his own wife. Li-lladhina yu'luna min nisa'ihim: for those who swear off their wives. Sa'id ibn al-Musayyib, in a report at-Tabari gives, glosses yu'luna simply: they swear.",
+            "bn": "ঠিক আগের আয়াতগুলোর বিষয় কসম। আল্লাহর নামকে ভালো কাজের পথে বাধা বানিয়ো না (২:২২৪)। কসমের অনিচ্ছাকৃত কথার জন্য আল্লাহ পাকড়াও করেন না, পাকড়াও করেন অন্তর যা অর্জন করেছে তার জন্য (২:২২৫)। এরপর এ আয়াত একটি বিশেষ কসমের দিকে ফেরে: যে কসম স্বামী খায় নিজের স্ত্রীর বিরুদ্ধে। লিল্লাযীনা ইউ'লূনা মিন নিসাইহিম: যারা নিজেদের স্ত্রীদের থেকে দূরে থাকার কসম খায়। তাবারী সাঈদ ইবনুল মুসাইয়িবের একটি বর্ণনা আনেন, যেখানে ইউ'লূনার ব্যাখ্যা সোজা: তারা কসম খায়।"
+          },
+          {
+            "en": "At-Tabari notes that a phrase is left unspoken: those who swear to keep apart from their wives, the words 'to keep apart' dropped because the sentence already makes them plain. Al-Qurtubi reports that Ubayy and Ibn Abbas recited yuqsimun, they swear, and says this is known to be an explanation of yu'luna. He ties the root to 24:22, wa la ya'tali, let not those of grace among you swear.",
+            "bn": "তাবারী দেখান, বাক্যে একটি অংশ উহ্য আছে। আসল অর্থ: যারা কসম খায় যে স্ত্রীদের থেকে আলাদা থাকবে। 'আলাদা থাকবে' কথাটা বাদ পড়েছে, কারণ বাক্যের বাকি অংশই তা বুঝিয়ে দেয়। কুরতুবী জানান, উবাই ও ইবন আব্বাস (রাঃ) পড়তেন ইউকসিমূন, অর্থাৎ তারা শপথ করে। তিনি বলেন, এটা যে ইউ'লূনারই ব্যাখ্যা, তা জানা কথা। একই ধাতু তিনি খুঁজে পান ২৪:২২ আয়াতে: ওয়া লা ইয়া'তালি, তোমাদের মধ্যে যারা মর্যাদাবান তারা যেন কসম না খায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Wife Nor Free",
+          "bn": "স্ত্রীও নয়, মুক্তও নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Abbas, as al-Qurtubi reports him, says the ila' of the Jahiliyya ran for a year, two years or longer, and that its purpose was to hurt the woman when there was bad feeling. So they were given a set time of four months, he says, and an oath for less than that is not ila' in the legal sense. Qatada, in al-Baghawi, puts it more bluntly: for the people of the Jahiliyya, ila' was a form of divorce.",
+            "bn": "কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, জাহিলি যুগের ঈলা চলত এক বছর, দুই বছর, কখনো আরও বেশি। মনোমালিন্য হলে এর উদ্দেশ্য ছিল স্ত্রীকে কষ্ট দেওয়া। তাই তাদের জন্য ৪ মাসের সময় বেঁধে দেওয়া হলো। তাঁর কথায়, এর কম সময়ের কসম শরিয়তের বিধানে ঈলা নয়। বাগাভীতে কাতাদা আরও খোলাখুলি বলেন: জাহিলি যুগের লোকদের কাছে ঈলা ছিল এক ধরনের তালাক।"
+          },
+          {
+            "en": "Sa'id ibn al-Musayyib, also in al-Baghawi, describes the harm from the inside. A man who did not love his wife, yet did not want another man to marry her, would swear never to go near her, and leave her neither unmarried nor with a husband. People kept to this at the start of Islam, he says, until Allah set a term for it. The oath was a way of holding a woman in place while denying her what marriage is for.",
+            "bn": "বাগাভীতেই সাঈদ ইবনুল মুসাইয়িব ক্ষতিটা ভেতর থেকে দেখান। কোনো লোক স্ত্রীকে ভালোবাসত না, অথচ চাইত না অন্য কেউ তাকে বিয়ে করুক। তখন সে কসম খেত, কখনো তার কাছে যাবে না। স্ত্রী পড়ে থাকত এমন অবস্থায় যে সে স্বামীহীনও নয়, আবার স্বামীর ঘরেও নয়। তিনি বলেন, ইসলামের শুরুতেও লোকেরা এ রীতিতে চলছিল, শেষে আল্লাহ এর একটা মেয়াদ ঠিক করে দেন। কসমটা ছিল একজন নারীকে আটকে রাখার কৌশল, অথচ বিয়ের আসল হকটুকুই তাকে দেওয়া হতো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Term Counted From the Oath",
+          "bn": "কসমের দিন থেকে গোনা"
+        },
+        "p": [
+          {
+            "en": "Tarabbusu arba'ati ashhur: a waiting of four months. At-Tabari defines tarabbus as looking and pausing; al-Qurtubi as deliberation and delay. Ibn Kathir counts the four months from the moment of the oath, after which the husband is stopped and asked either to return or to divorce. If the oath was for less than four months, he says, the husband may wait out his own term, and the wife cannot demand his return within it.",
+            "bn": "তারাব্বুসু আরবা'আতি আশহুর: চার মাসের অপেক্ষা। তাবারীর ব্যাখ্যায় তারাব্বুস মানে তাকিয়ে থাকা ও থেমে থাকা, কুরতুবীর ব্যাখ্যায় ধীরে চলা ও পিছিয়ে রাখা। ইবন কাসীর ৪ মাস গোনেন কসম খাওয়ার মুহূর্ত থেকে। মেয়াদ শেষে স্বামীকে থামানো হবে, আর তার কাছে দাবি উঠবে: হয় ফিরে আসো, নয় তালাক দাও। তিনি বলেন, কসম যদি ৪ মাসের কম সময়ের হয়, স্বামী নিজের মেয়াদ পূর্ণ হওয়া পর্যন্ত অপেক্ষা করতে পারে, আর এর মধ্যে স্ত্রী তার ফিরে আসা দাবি করতে পারে না।"
+          },
+          {
+            "en": "Ibn Kathir cites both Sahihs for this, from Aisha and from Umar. Al-Bukhari (5289) has it from Anas: \"Allah's Messenger (ﷺ) took an oath that he would abstain from his wives, and at that time his leg had been sprained (dislocated). So he stayed in the Mashruba (an attic room) of his for 29 days. Then he came down, and they (the people) said, \"O Allah's Messenger (ﷺ)! You took an oath to abstain from your wives for one month.\" He said, \"The month is of twenty nine days.\"\"",
+            "bn": "ইবন কাসীর এর জন্য দুই সহীহ গ্রন্থের বরাত দেন, আয়েশা (রাঃ) ও উমার (রাঃ) দুজনের সূত্রে। বুখারী (৫২৮৯) আনাস (রাঃ) থেকে এভাবে এনেছেন: \"আল্লাহর রাসূল ﷺ কসম করলেন, স্ত্রীদের থেকে দূরে থাকবেন। সে সময় তাঁর পা মচকে গিয়েছিল। তিনি তাঁর মাশরুবায় (ওপরতলার একটি কামরা) ২৯ দিন থাকলেন। তারপর নেমে এলেন। লোকেরা বলল, হে আল্লাহর রাসূল, আপনি তো এক মাস স্ত্রীদের থেকে দূরে থাকার কসম করেছিলেন। তিনি বললেন: মাস ২৯ দিনের।\""
+          },
+          {
+            "en": "Al-Qurtubi records why that oath was sworn. His wives had asked him for maintenance he did not have, he says, citing Muslim; Muslim's report from Jabir (1478) does describe the wives around him asking for money, and his withdrawing from them for a month or twenty-nine days, after which 33:28 came down. Al-Qurtubi adds a second account, which he takes from Ibn Majah, that Zaynab had returned a gift of his.",
+            "bn": "সেই কসমের কারণও কুরতুবী লিখে রেখেছেন। মুসলিমের বরাতে তিনি বলেন, স্ত্রীরা তাঁর কাছে এমন খোরপোশ চেয়েছিলেন, যা তাঁর কাছে ছিল না। জাবির (রাঃ) থেকে মুসলিমের বর্ণনাতেও (১৪৭৮) আছে, স্ত্রীরা তাঁকে ঘিরে বসে অর্থ চাইছিলেন। এরপর তিনি এক মাস, বা উনত্রিশ দিন, তাঁদের থেকে আলাদা থাকেন, আর তারপর নাযিল হয় ৩৩:২৮। কুরতুবী আরেকটি বিবরণ আনেন ইবন মাজাহ থেকে: যায়নাব (রাঃ) তাঁর দেওয়া একটি উপহার ফিরিয়ে দিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Oaths Become Ila'",
+          "bn": "কোন কসমে ঈলা হয়"
+        },
+        "p": [
+          {
+            "en": "The jurists did not agree on how long the oath must be. Al-Qurtubi sets out four positions. Ibn Abbas: a man is not bound by ila' until he swears never to touch her. Ibn Mas'ud, an-Nakha'i and Ishaq: an oath for any period, even a day, followed by four months without relations, separates her from him; Ibn al-Mundhir notes that many scholars rejected this. Malik, ash-Shafi'i, Ahmad and Abu Thawr, whom al-Qurtubi calls the majority: more than four months. Ath-Thawri, the Kufans and Ata: four months or more.",
+            "bn": "কসম কত দিনের হলে ঈলা হবে, এ নিয়ে ফকীহরা একমত হননি। কুরতুবী চারটি মত সাজিয়েছেন। ইবন আব্বাস (রাঃ)-এর মতে, 'কখনো ছোঁব না' বলে কসম না খাওয়া পর্যন্ত কেউ ঈলাকারী হয় না। ইবন মাসউদ (রাঃ), নাখঈ ও ইসহাকের মতে, কসম যত দিনেরই হোক, এমনকি এক দিনের, তারপর চার মাস মিলন না হলে স্ত্রী বিচ্ছিন্ন হয়ে যায়। ইবনুল মুনযির জানান, বহু আলেম এ মত প্রত্যাখ্যান করেছেন। মালিক, শাফেয়ী, আহমাদ ও আবু সাওর, কুরতুবী যাঁদের জুমহুর বলেন, তাঁদের মতে চার মাসের বেশি হতে হবে। সাওরী, কুফার আলেমরা ও আতার মতে চার মাস বা তার বেশি।"
+          },
+          {
+            "en": "A second question was whether the oath must be sworn in anger. At-Tabari gives several reports of a man who swore not to approach his wife until she had weaned a nursing child, and of Ali telling him, in one of them, \"You only wanted good; ila' is only in anger.\" Ibn Abbas is reported saying there is no ila' except in anger, and al-Hasan and Ata are named with him. On the other side al-Qurtubi names Ibn Sirin, Ibn Mas'ud, ath-Thawri, Malik, ash-Shafi'i and Ahmad: anger or contentment, it is ila'.",
+            "bn": "দ্বিতীয় প্রশ্ন ছিল, কসমটা কি রাগের মাথায় খেতে হবে? তাবারী কয়েকটি বর্ণনা আনেন এক লোককে নিয়ে, যে কসম খেয়েছিল দুধের শিশুকে দুধ ছাড়ানো পর্যন্ত স্ত্রীর কাছে যাবে না। তার একটিতে আলী (রাঃ) তাকে বলেন: \"তুমি তো ভালোই চেয়েছিলে। ঈলা হয় কেবল রাগে।\" ইবন আব্বাস (রাঃ) থেকেও বর্ণিত, রাগ ছাড়া ঈলা নেই। হাসান ও আতার নামও এ মতের সঙ্গে আসে। অন্য দিকে কুরতুবী নাম করেন ইবন সীরীন, ইবন মাসউদ (রাঃ), সাওরী, মালিক, শাফেয়ী ও আহমাদের: রাগে হোক বা খুশিতে, কসমটা ঈলাই।"
+          },
+          {
+            "en": "Ibn al-Mundhir, as al-Qurtubi quotes him, calls the second view more correct, since divorce, zihar and other oaths count the same in anger and in contentment. At-Tabari chooses the same: any oath that keeps a man from his wife for longer than the term Allah set, whether sworn in anger or not. A further disagreement concerns which oaths count. Ash-Shafi'i's later view, in al-Qurtubi, accepts only an oath by Allah; Ibn Abbas, ash-Sha'bi, an-Nakha'i and Malik count any oath that bars relations with her.",
+            "bn": "কুরতুবী ইবনুল মুনযিরের কথা উদ্ধৃত করেন: দ্বিতীয় মতটাই বেশি সঠিক। কারণ তালাক, যিহার ও অন্য সব কসম রাগে আর খুশিতে একই রকম গণ্য হয়। তাবারীও একই মত বেছে নেন: আল্লাহর ঠিক করা মেয়াদের চেয়ে বেশি সময় স্ত্রীর কাছে যাওয়া থেকে যে কসম মানুষকে আটকে রাখে, তা-ই ঈলা, রাগে খাওয়া হোক বা না হোক। আরেকটি মতভেদ কসমের ধরন নিয়ে। কুরতুবী জানান, শাফেয়ীর পরবর্তী মতে কেবল আল্লাহর নামের কসমেই ঈলা হয়। আর ইবন আব্বাস (রাঃ), শা'বী, নাখঈ ও মালিকের মতে, স্ত্রীর সঙ্গে মিলনে বাধা দেয় এমন যেকোনো কসমই ঈলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Returning, by Body or Heart",
+          "bn": "ফেরা: দেহে, না মনে"
+        },
+        "p": [
+          {
+            "en": "Fa-in fa'u: and if they return. At-Tabari says fay' is a return from state to state, and points to 49:9, until it returns to the command of Allah. Ibn Kathir calls it an allusion to intercourse, naming Ibn Abbas, Masruq, ash-Sha'bi, Sa'id ibn Jubayr and Ibn Jarir. Ibn al-Mundhir, in al-Qurtubi, reports agreement among all the scholars he knew that for a man with no excuse, fay' means intercourse.",
+            "bn": "ফা-ইন ফা-ঊ: আর যদি তারা ফিরে আসে। তাবারী বলেন, ফাই মানে এক অবস্থা থেকে আরেক অবস্থায় ফিরে যাওয়া। তিনি দেখান ৪৯:৯ আয়াত, যতক্ষণ না তারা আল্লাহর নির্দেশের দিকে ফিরে আসে। ইবন কাসীর একে মিলনের ইঙ্গিত বলেন, এবং নাম করেন ইবন আব্বাস (রাঃ), মাসরূক, শা'বী, সাঈদ ইবন জুবাইর ও ইবন জারীরের। কুরতুবীতে ইবনুল মুনযির জানান, যাঁদের মত তাঁর জানা, তাঁরা সবাই একমত: যার কোনো ওজর নেই, তার ফেরা মানে মিলন।"
+          },
+          {
+            "en": "What of a man who is ill, travelling or in prison? Sa'id ibn Jubayr, in at-Tabari, allowed no excuse, even for the prisoner or the traveller. Others accepted a return by word or by heart. At-Tabari reports that a man whose wife had just given birth asked Alqama what to do, and Alqama said, \"Have you not returned in your heart and been content?\" When the man said yes, Alqama told him, \"Then you have returned; she is your wife.\" Al-Qurtubi gives Ahmad's view that the excused man returns in his heart, and Abu Hanifa's that he says, \"I have returned to her.\"",
+            "bn": "কিন্তু যে অসুস্থ, সফরে আছে, বা কারাগারে? তাবারীর বর্ণনায় সাঈদ ইবন জুবাইর কোনো ওজর মানতেন না, কারাবন্দি বা মুসাফিরের জন্যও না। অন্যরা মুখের কথা বা মনের ফেরাও গ্রহণ করেছেন। তাবারী বর্ণনা করেন, এক লোকের স্ত্রী সবে সন্তান প্রসব করেছিল। সে আলকামাকে জিজ্ঞেস করল কী করবে। আলকামা বললেন: \"তুমি কি মনে মনে ফিরে আসোনি, রাজি হওনি?\" লোকটি হ্যাঁ বলল। আলকামা বললেন: \"তাহলে তুমি ফিরে এসেছ, সে তোমার স্ত্রী।\" কুরতুবী আহমাদের মত দেন: ওজর থাকলে মন দিয়ে ফিরবে। আর আবু হানীফার মত: মুখে বলবে, আমি তার দিকে ফিরে এসেছি।"
+          },
+          {
+            "en": "At-Tabari's own ruling joins the two. Since ila' for him is only an oath against intercourse, the return that undoes it can only be intercourse, if the man is able. But a man prevented by an excuse is not truly abandoning her, he reasons, because a person only abandons what he has a way to do. So a fresh resolve in his heart suffices until the way opens, and if he also says so aloud and has it witnessed, at-Tabari adds, \"that is more pleasing to me.\"",
+            "bn": "তাবারীর নিজের সিদ্ধান্ত দুই মতকে মিলিয়ে দেয়। তাঁর কাছে ঈলা কেবল মিলন না করার কসম, তাই যে ফেরা কসমটা ভাঙে, তা-ও সামর্থ্য থাকলে মিলনই। কিন্তু ওজরে আটকে পড়া মানুষ আসলে স্ত্রীকে ছেড়ে রাখছে না। তাঁর যুক্তি: মানুষ কেবল সেই কাজই ছাড়ে, যা করার পথ তার সামনে খোলা। তাই পথ খোলা না পর্যন্ত মনে নতুন করে সংকল্প করাই যথেষ্ট। আর সে যদি মুখেও তা বলে এবং সাক্ষী রাখে, তাবারী যোগ করেন, \"তা আমার কাছে বেশি পছন্দের।\""
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiving, Yet an Expiation?",
+          "bn": "ক্ষমা আছে, কাফফারাও কি?"
+        },
+        "p": [
+          {
+            "en": "Fa-inna llaha ghafurun rahim: then Allah is Forgiving, Merciful. Forgiving of what? At-Tabari answers: of the falsehood in their oaths, having sworn not to go to their wives and then going, and of having sworn what they had no right to swear. Ibn Kathir reads it as forgiveness for the shortfall in the wife's rights that the oath caused. Whatever the oath was, the verse closes the door of return with two names of mercy, not with a threat.",
+            "bn": "ফা-ইন্নাল্লাহা গাফূরুর রাহীম: তবে আল্লাহ ক্ষমাশীল, পরম দয়ালু। কিসের ক্ষমা? তাবারীর উত্তর: কসমের ভেতরের অসত্যের ক্ষমা, কারণ তারা কসম খেয়েছিল স্ত্রীর কাছে যাবে না, তারপর গেছে। আর যে কসম খাওয়ার অধিকারই তাদের ছিল না, তা খাওয়ার ক্ষমা। ইবন কাসীরের পাঠে এ ক্ষমা সেই ঘাটতির জন্য, যা কসমের কারণে স্ত্রীর হকে ঘটেছে। কসম যেমনই হোক, ফেরার দরজায় আয়াতটি হুমকি রাখেনি, রেখেছে রহমতের দুটি নাম।"
+          },
+          {
+            "en": "Does the man who returns still owe an expiation for breaking his oath? Al-Hasan said no, and an-Nakha'i reported that earlier people held his return to be its expiation; Ibn Kathir notes this as ash-Shafi'i's earlier view, and mentions in its support a report through Amr ibn Shu'ayb, which Ahmad and Abu Dawud relay, about leaving an oath for something better. The tafsir gives it no grading, so it is not quoted here. Ibn Kathir and al-Qurtubi give the opposite as the majority view, and ash-Shafi'i's later one: the expiation is owed.",
+            "bn": "যে ফিরে এল, কসম ভাঙার কাফফারা কি তবু তাকে দিতে হবে? হাসানের মতে না। নাখঈ জানান, আগের লোকেরা মনে করতেন, ফিরে আসাটাই এর কাফফারা। ইবন কাসীর বলেন, এটা শাফেয়ীর আগের মত। এর সমর্থনে তিনি আমর ইবন শুআইবের সূত্রে একটি বর্ণনার উল্লেখ করেন, যা আহমাদ ও আবু দাউদ এনেছেন, বিষয়: ভালো কিছুর জন্য কসম ছেড়ে দেওয়া। তাফসীরে এর কোনো মান বলা হয়নি, তাই এখানে তা উদ্ধৃত করা হলো না। ইবন কাসীর ও কুরতুবী উল্টো মতটিকেই জুমহুরের মত বলেন, যা শাফেয়ীর পরবর্তী মতও: কাফফারা দিতেই হবে।"
+          },
+          {
+            "en": "At-Tabari reports from Ibn Abbas that the man who goes back to his wife expiates his oath by feeding or clothing ten poor people or freeing a slave, and if he cannot, by fasting three days. At-Tabari judges this reading correct. Al-Baghawi explains how the majority read the verse's closing: the forgiveness lifts the punishment, not the expiation. Al-Qurtubi gives their proof from the Prophet ﷺ; in Muslim (1650): \"He who took an oath and (later on) found another thing better than that, he should do that which is better, and expiate for the vow.\"",
+            "bn": "তাবারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: যে স্ত্রীর কাছে ফিরে যায়, সে কসমের কাফফারা দেবে, দশজন মিসকিনকে খাইয়ে বা কাপড় দিয়ে, কিংবা একজন দাস মুক্ত করে। তা না পারলে ৩ দিন রোজা রাখবে। তাবারী এই পাঠকেই সঠিক বলেন। আয়াতের শেষ অংশ জুমহুর কীভাবে বোঝেন, বাগাভী তা খুলে বলেন: ক্ষমা শাস্তি তুলে নেয়, কাফফারা নয়। কুরতুবী তাঁদের দলিল দেন নবী ﷺ-এর কথা থেকে। মুসলিমে (১৬৫০) আছে: \"যে কসম করল, তারপর অন্য কিছুকে তার চেয়ে ভালো দেখল, সে যেন ভালোটাই করে এবং কসমের কাফফারা দেয়।\""
+          },
+          {
+            "en": "As-Sa'di finds mercy on both sides of the act. Allah is Merciful, he says, in giving their oaths an expiation and a way out, and not making them binding with no release. And He is Merciful to them because they returned to their wives, felt tenderness for them and showed them mercy. Earlier in the same passage he states the preference plainly: returning to one's wife is more beloved to Allah. Of the two doors, it is the one He prefers.",
+            "bn": "সা'দী কাজটার দুই দিকেই রহমত দেখেন। তাঁর কথায়, আল্লাহ দয়ালু, কারণ তিনি তাদের কসমের জন্য কাফফারা আর বেরোনোর পথ রেখেছেন, কসমকে এমন বাঁধন বানাননি যা খোলা যায় না। আর তিনি তাদের প্রতিও দয়ালু, কারণ তারা স্ত্রীদের কাছে ফিরে এসেছে, তাদের প্রতি মমতা দেখিয়েছে, দয়া করেছে। একই আলোচনায় আগেই তিনি পরিষ্কার বলেছেন: স্ত্রীর কাছে ফিরে আসা আল্লাহর কাছে বেশি প্রিয়। দুই দরজার মধ্যে আল্লাহ এটাই বেশি পছন্দ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Four Months End",
+          "bn": "চার মাস ফুরোলে"
+        },
+        "p": [
+          {
+            "en": "The next verse, 2:227, speaks of those who resolve on divorce. The first view holds that when the term ends the husband is stopped and must either return or divorce, once the wife asks. Al-Baghawi names Umar, Uthman, Ali, Abu d-Darda' and Ibn Umar, and quotes Sulayman ibn Yasar: he met a dozen-odd Companions who all said the man is stopped; in al-Qurtubi's report Sulayman says nine. Al-Bukhari (5290) gives Ibn Umar's words: \"If the period of Ila expires, then the husband has either to retain his wife in a handsome manner or to divorce her as Allah has ordered.\"",
+            "bn": "পরের আয়াত ২:২২৭ বলে, যারা তালাকের দৃঢ় সিদ্ধান্ত নেয়। প্রথম মতে মেয়াদ ফুরোলে, স্ত্রী দাবি করলে, স্বামীকে থামানো হবে: হয় ফিরে আসবে, নয় তালাক দেবে। বাগাভী নাম করেন উমার, উসমান, আলী, আবুদ দারদা ও ইবন উমার (রাঃ)-এর। তিনি সুলাইমান ইবন ইয়াসারের কথা উদ্ধৃত করেন: দশের কিছু বেশি সাহাবীকে তিনি পেয়েছেন, সবাই বলতেন ঈলাকারীকে থামানো হবে। কুরতুবীর বর্ণনায় সুলাইমান সংখ্যাটা বলেন নয়জন। বুখারী (৫২৯০) ইবন উমার (রাঃ)-এর কথা এনেছেন: \"ঈলার মেয়াদ পার হয়ে গেলে স্বামীকে হয় স্ত্রীকে ভালোভাবে রেখে দিতে হবে, নয়তো আল্লাহর আদেশমতো তালাক দিতে হবে।\""
+          },
+          {
+            "en": "Malik, ash-Shafi'i, Ahmad and Ishaq hold this view, al-Baghawi says. Against them, others held that the passing of four months is itself a divorce. Al-Baghawi names Ibn Abbas, Ibn Mas'ud, ath-Thawri and the people of opinion for an irrevocable divorce, and Sa'id ibn al-Musayyib and az-Zuhri for a revocable divorce. Ma'arif al-Qur'an, citing Bayan al-Qur'an, takes the irrevocable view. Ibn Abbas appears on both lists: Ibn Kathir names him among those reported for the stopping. This article settles none of it.",
+            "bn": "বাগাভী বলেন, মালিক, শাফেয়ী, আহমাদ ও ইসহাক এ মতের পক্ষে। তাঁদের বিপরীতে অন্যরা বলেছেন, ৪ মাস পার হওয়াটাই তালাক। বাগাভী এক তালাক বায়েন, অর্থাৎ ফেরানো যায় না এমন তালাকের মতে নাম করেন ইবন আব্বাস (রাঃ), ইবন মাসউদ (রাঃ), সাওরী ও আসহাবুর রায়ের। আর ফেরানো যায় এমন তালাকের মতে সাঈদ ইবনুল মুসাইয়িব ও যুহরীর নাম আনেন। মাআরিফুল কুরআন বায়ানুল কুরআনের বরাতে বায়েন তালাকের মত নেয়। ইবন আব্বাস (রাঃ)-এর নাম দুই তালিকাতেই আছে: ইবন কাসীর তাঁকে থামানোর মতের বর্ণনাকারীদের মধ্যেও রাখেন। কোন মত ঠিক, এ লেখা তার মীমাংসা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Weapon Made of Distance",
+          "bn": "দূরত্ব যেন অস্ত্র না হয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari states what the term is for: Allah made it a way out for the woman from a husband who holds her back and harms her, against her right to good companionship and fair living together. Al-Qurtubi carries the logic past oaths. A husband who keeps away from his wife to harm her, with no oath at all, is ordered to resume; if he persists, some would separate them, some would set the ila' term, and some would admonish him to fear Allah and not keep her only to hurt her.",
+            "bn": "মেয়াদটা কেন, তাবারী তা বলে দেন: আল্লাহ একে নারীর জন্য বেরোনোর পথ বানিয়েছেন, এমন স্বামীর হাত থেকে যে তাকে আটকে রেখে কষ্ট দেয়। অথচ ভালো সঙ্গ আর ন্যায্যভাবে একসঙ্গে থাকা তার হক। কুরতুবী একই যুক্তি কসমের বাইরেও নিয়ে যান। কোনো কসম ছাড়াই যে স্বামী স্ত্রীকে কষ্ট দিতে তার থেকে দূরে থাকে, তাকে ফিরে আসার নির্দেশ দেওয়া হবে। তবু অনড় থাকলে কারও মতে দুজনকে আলাদা করে দেওয়া হবে, কারও মতে ঈলার মেয়াদ বেঁধে দেওয়া হবে। আর কারও মতে তাকে উপদেশ দেওয়া হবে, সে যেন আল্লাহকে ভয় করে, স্ত্রীকে শুধু কষ্ট দেওয়ার জন্য আটকে না রাখে।"
+          },
+          {
+            "en": "Why four months? Ibn Kathir relays from Malik's Muwatta' a report, well known through several routes, of Umar on a night walk and his question to Hafsa about how long a wife can bear her husband's absence; in al-Qurtubi's version he asks the women. Jurists cite it, he says, to explain the number; it is not given as the verse's cause. The verse addresses husbands who used an oath to harm their wives. It licenses no judgement about men or women as such, and gives no one leave to punish a spouse with distance.",
+            "bn": "৪ মাস কেন? ইবন কাসীর মালিকের মুওয়াত্তা থেকে একটি বর্ণনা আনেন, যা তাঁর কথায় নানা সূত্রে প্রসিদ্ধ: রাতে টহলের সময় উমার (রাঃ)-এর একটি অভিজ্ঞতা, আর হাফসা (রাঃ)-কে তাঁর প্রশ্ন, স্বামীর অনুপস্থিতি স্ত্রী কত দিন সইতে পারে। কুরতুবীর বর্ণনায় তিনি প্রশ্নটা করেন নারীদের। তাঁর কথায়, ফকীহরা এটি আনেন সংখ্যাটার হিকমত বোঝাতে। আয়াত নাযিলের কারণ হিসেবে এটি আসেনি। আয়াতটি সেই স্বামীদের উদ্দেশে, যারা কসমকে স্ত্রীকে কষ্ট দেওয়ার হাতিয়ার বানিয়েছিল। পুরুষ বা নারী জাতি সম্পর্কে এটি কোনো রায় দেয় না, আর স্বামী বা স্ত্রী কাউকেই দূরত্ব দিয়ে শাস্তি দেওয়ার অনুমতি দেয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "2:228": {
     "sections": [
       {

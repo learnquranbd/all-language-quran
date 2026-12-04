@@ -41845,6 +41845,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take sensible care, but never imagine any flight can outrun Allah's decree, and meet each day of life He gives back with gratitude.",
     "lessonBn": "বুদ্ধিমানের মতো সাবধান হোন, কিন্তু কখনো ভাববেন না যে পালিয়ে আল্লাহর তাকদির এড়ানো যায়। আর তিনি যে জীবন প্রতিদিন ফিরিয়ে দেন, তা শোকরের সঙ্গে গ্রহণ করুন।"
+  },
+  "2:226": {
+    "reflectionEn": "A man swears that he will not come near his wife. Before Islam such an oath could run for a year or longer, and she was left hanging, neither free to marry nor truly married. The verse does not simply forbid the oath; it puts a clock on it. Four months, and then a decision. And the first door it holds open is the way back: if they return, Allah is Forgiving, Merciful. Distance in a marriage is not always sworn aloud. Sometimes it is a long silence, a turned back, weeks of coldness meant to wound. The verse asks how long I have let mine run, and whether I am only waiting for the other person to break first.",
+    "reflectionBn": "এক লোক কসম খেয়ে বসে, সে স্ত্রীর কাছে যাবে না। ইসলামের আগে এমন কসম এক বছর, দুই বছর, এমনকি তার বেশিও চলত। স্ত্রী ঝুলে থাকত মাঝখানে: অন্য কোথাও বিয়ে করার স্বাধীনতা নেই, আবার সংসারের সত্যিকার স্ত্রীও সে নয়। আয়াতটি কসমটাকে শুধু নিষেধ করে থেমে যায়নি, তার গায়ে একটা সময়সীমা বেঁধে দিয়েছে। চার মাস, তারপর সিদ্ধান্ত। আর সবার আগে যে দরজাটা খোলা রাখা হয়েছে, তা ফিরে আসার দরজা: তারা ফিরে এলে আল্লাহ ক্ষমাশীল, পরম দয়ালু। দাম্পত্যে দূরত্ব সব সময় কসম খেয়ে আসে না। কখনো তা দীর্ঘ নীরবতা, কখনো ফিরিয়ে রাখা পিঠ, কখনো আঘাত দেওয়ার জন্যই সপ্তাহের পর সপ্তাহ শীতলতা। আয়াতটি আমাকে জিজ্ঞেস করে, আমার দূরত্বটা কত দিন চলতে দিয়েছি? আমি কি শুধু অপেক্ষা করছি, কখন অন্যজন আগে ভেঙে পড়বে?",
+    "pointsEn": [
+      "Is there a silence or a distance in my home that began as a reaction and has quietly become a punishment?",
+      "When I withdraw from someone close to me, do I set myself a limit, or let it run until they give in?",
+      "The verse speaks of returning before it speaks of parting. In my own disputes, which of the two do I reach for first?",
+      "Have I ever sworn, in anger, to something that harms the very person I am bound to care for?",
+      "What would returning look like for me this week, in something I do and not only in what I say?"
+    ],
+    "pointsBn": [
+      "আমার ঘরে কি এমন কোনো নীরবতা বা দূরত্ব আছে, যা শুরু হয়েছিল রাগের প্রতিক্রিয়া হিসেবে, আর এখন চুপচাপ শাস্তিতে পরিণত হয়েছে?",
+      "কাছের কারও কাছ থেকে যখন সরে যাই, নিজের জন্য কি কোনো সীমা ঠিক করি? নাকি সে হার না মানা পর্যন্ত টেনে নিয়ে যাই?",
+      "আয়াতটি বিচ্ছেদের কথা বলার আগে ফিরে আসার কথা বলেছে। আমার নিজের ঝগড়াঝাঁটিতে আমি আগে কোনটার দিকে হাত বাড়াই?",
+      "রাগের মাথায় কি কখনো এমন কিছুর কসম খেয়েছি, যাতে ক্ষতি হয় ঠিক সেই মানুষটার, যার যত্ন নেওয়া আমার দায়িত্ব?",
+      "এ সপ্তাহে আমার ফিরে আসাটা কেমন হবে, শুধু মুখের কথায় নয়, কাজে?"
+    ],
+    "lessonEn": "Never let withdrawal from your spouse become a weapon; keep any distance short, and make the way back the first door you reach for.",
+    "lessonBn": "স্বামী বা স্ত্রীর কাছ থেকে সরে থাকাকে কখনো অস্ত্র বানাবেন না। দূরত্ব হলেও তা ছোট রাখুন, আর ফিরে আসার দরজাটাই সবার আগে খুঁজুন।"
   }
 };
 
