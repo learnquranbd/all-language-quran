@@ -43121,6 +43121,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Owner of everything has written mercy upon Himself and still will gather everyone to a certain Day, so use the respite to turn back, not to drift.",
     "lessonBn": "সবকিছুর মালিক নিজের উপর রহমত লিখে নিয়েছেন, আবার সবাইকে নিশ্চিত এক দিনে একত্রও করবেন। তাই এ অবকাশ ফিরে আসার কাজে লাগান, গা ভাসিয়ে দেওয়ার কাজে নয়।"
+  },
+  "6:36": {
+    "reflectionEn": "A Messenger is told not to let his people's turning away crush him, and then he is given the reason in one short sentence: only those who hear will respond. Everyone in Makka could hear the recitation with their ears. What set apart those who answered from those who walked off was a hearing that let the words in and then acted on them. The others are spoken of as the dead, and the verse closes by saying the dead will be raised and returned to Allah. That ending includes me. Before I sort other people into the living and the dead, the verse puts a nearer question. When a verse reaches me, do I hear it, or do I only register the sound?",
+    "reflectionBn": "একজন রাসূলকে বলা হচ্ছে, মানুষের মুখ ফিরিয়ে নেওয়া যেন তাঁকে ভেঙে না দেয়। তারপর ছোট্ট এক বাক্যে কারণটাও জানিয়ে দেওয়া হচ্ছে: সাড়া দেয় কেবল তারাই, যারা শোনে। মক্কার সবাই কানে তিলাওয়াত শুনত। যারা ডাকে সাড়া দিল আর যারা উঠে চলে গেল, তাদের মধ্যে তফাত গড়েছিল অন্য এক শোনা। সে শোনা কথাকে ভেতরে ঢুকতে দেয়, তারপর সে অনুযায়ী আমল করে। বাকিদের কথা বলা হয়েছে মৃত বলে। আর আয়াত শেষ হয়েছে এই কথায় যে মৃতদের আল্লাহ উঠাবেন, তারপর তাঁর কাছেই ফিরিয়ে নেওয়া হবে। এই শেষ কথার ভেতরে আমিও আছি। অন্যদের জীবিত আর মৃতের দলে ভাগ করার আগে আয়াতটা আমার সামনে আরও কাছের একটা প্রশ্ন রাখে। কোনো আয়াত যখন আমার কাছে পৌঁছায়, আমি কি সত্যিই তা শুনি, নাকি শুধু আওয়াজটুকু কানে যায়?",
+    "pointsEn": [
+      "Which verse have I heard many times without it changing anything I actually do?",
+      "When I am reminded of something I would rather not do, is my first move to understand it or to answer it back?",
+      "Have I written someone off as beyond reach, when the verse leaves the raising of the dead to Allah alone?",
+      "If I were returned to Allah today, what would I wish I had answered that I have so far only heard?",
+      "What keeps my hearing alive: whose company, which recitation, what hour of the day, and am I keeping it up?"
+    ],
+    "pointsBn": [
+      "কোন আয়াত আমি বহুবার শুনেছি, অথচ আমার কোনো আমলে তা একটুও বদল আনেনি?",
+      "যে কাজ করতে মন চায় না, তার কথা মনে করিয়ে দিলে আমি কি আগে বোঝার চেষ্টা করি, নাকি আগে পাল্টা জবাব দিই?",
+      "কাউকে কি আমি নাগালের বাইরে বলে বাদ দিয়ে দিয়েছি, অথচ মৃতকে উঠানোর কাজ আয়াতটি কেবল আল্লাহর হাতেই রেখেছে?",
+      "আজই যদি আল্লাহর কাছে ফিরে যেতে হয়, এতদিন শুধু শুনেছি কিন্তু সাড়া দিইনি, এমন কোন ডাকের জন্য আফসোস হবে?",
+      "আমার শোনাকে কী জীবিত রাখে: কাদের সঙ্গ, কোন তিলাওয়াত, দিনের কোন সময়? আর সেগুলো কি আমি ধরে রাখছি?"
+    ],
+    "lessonEn": "Hear the call with your heart and act on it, leave the verdict on who is spiritually dead to Allah, and remember that you too are returning to Him.",
+    "lessonBn": "ডাক শুনুন অন্তর দিয়ে আর সে অনুযায়ী আমল করুন। কে অন্তরে মৃত, সে রায় আল্লাহর হাতে ছেড়ে দিন, আর মনে রাখুন, আপনিও তাঁর কাছেই ফিরে যাচ্ছেন।"
   }
 };
 

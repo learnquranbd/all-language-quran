@@ -2483,6 +2483,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Comfort Turns",
+          "bn": "সান্ত্বনা যেখানে মোড় নেয়"
+        },
+        "p": [
+          {
+            "en": "This verse closes a run of consolation addressed to the Prophet ﷺ. In 6:33 Allah says He knows that what they say grieves him; 6:34 recalls messengers denied before him who stayed patient; 6:35 speaks of a tunnel into the earth or a ladder into the sky, should he find one, to bring them a sign. Then come ten Arabic words: innama yastajibu alladhina yasma'un, only those who hear will respond. The second half turns to the dead, their raising by Allah, and their return to Him.",
+            "bn": "নবী ﷺ-কে সান্ত্বনা দেওয়ার একটা ধারাবাহিক কথার শেষে এ আয়াত। ৬:৩৩ আয়াতে আল্লাহ বলেন, তারা যা বলে তাতে যে তিনি কষ্ট পান, আল্লাহ তা জানেন। ৬:৩৪ মনে করিয়ে দেয়, তাঁর আগেও রাসূলদের মিথ্যাবাদী বলা হয়েছিল, আর তাঁরা সবর করেছিলেন। ৬:৩৫ আয়াতে আসে মাটির নিচে সুড়ঙ্গ কিংবা আকাশে সিঁড়ির কথা, যদি তিনি তা খুঁজে পান আর তাদের কাছে কোনো নিদর্শন এনে দিতে পারেন। এরপর আসে আরবি দশটি শব্দ: ইন্নামা ইয়াসতাজীবুল্লাযীনা ইয়াসমাঊন, সাড়া দেয় কেবল তারাই, যারা শোনে। দ্বিতীয় অংশের কথা মৃতদের নিয়ে: আল্লাহ তাদের উঠাবেন, তারপর তাঁর কাছেই তারা ফিরবে।"
+          },
+          {
+            "en": "At-Tabari reads the verse as continuing the verse before it. Allah is telling His Prophet: do not let the turning away of these people weigh heavy on you, their turning from you and from answering your call to the oneness of their Lord and to acknowledging your prophethood, because none answers that call except those whose hearing Allah has opened. Read this way, the sentence explains more than it commands. It tells the caller where a response comes from, so that its absence need not become his own load.",
+            "bn": "তাবারী আয়াতটিকে আগের আয়াতের ধারাবাহিকতা হিসেবে পড়েন। আল্লাহ তাঁর নবীকে বলছেন: এই লোকদের মুখ ফিরিয়ে নেওয়া যেন তোমার কাছে ভারী না লাগে। তারা তোমার কাছ থেকে সরে যাচ্ছে, তাদের রবের তাওহীদ আর তোমার নবুওয়াত মেনে নেওয়ার ডাকে সাড়া দিচ্ছে না। কারণ এ ডাকে সাড়া দেয় কেবল তারা, যাদের শোনার পথ আল্লাহ খুলে দিয়েছেন। এভাবে পড়লে বাক্যটি আদেশের চেয়ে বেশি ব্যাখ্যা। আহ্বানকারীকে জানিয়ে দেয় সাড়া কোথা থেকে আসে, যাতে সাড়া না পাওয়ার বোঝা তাঁর নিজের কাঁধে চেপে না বসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering, and Answering What",
+          "bn": "সাড়া, কিন্তু কিসের ডাকে"
+        },
+        "p": [
+          {
+            "en": "Yastajibu means to respond, and the verse leaves its object unstated. The commentators supply it. Ibn Kathir: those who respond to your call, O Muhammad. Al-Muyassar: those who answer you, O Messenger, to the guidance you called them to. As-Sa'di widens it into three verbs: those who respond to your call, answer your message, and submit to your command and your prohibition. In his reading, then, a response is more than agreement in the mind. It reaches as far as obeying what is commanded and leaving what is forbidden.",
+            "bn": "ইয়াসতাজীবু মানে সাড়া দেয়। কিসের ডাকে, আয়াত তা খুলে বলেনি। তাফসীরকারেরা তা পূরণ করেন। ইবন কাসীর বলেন: হে মুহাম্মাদ, তোমার ডাকে যারা সাড়া দেয়। মুয়াসসার বলে: হে রাসূল, যে হিদায়াতের দিকে তুমি ডেকেছ, সেদিকে যারা তোমার ডাকে সাড়া দেয়। সা'দী একে তিনটি ক্রিয়ায় ছড়িয়ে দেন: যারা তোমার দাওয়াতে সাড়া দেয়, তোমার রিসালাতের ডাকে লাব্বাইক বলে, আর তোমার আদেশ-নিষেধের সামনে মাথা নত করে। তাঁর পাঠে সাড়া তাই মনের সম্মতির চেয়ে বেশি কিছু। আদেশ পালন আর নিষেধ থেকে সরে থাকা পর্যন্ত তা গড়ায়।"
+          },
+          {
+            "en": "Innama narrows the claim to one group: these, and only these, will respond. At-Tabari restates it as an exception, none answers except those whose hearing was opened. The verse does not say the others never heard the words. The surah has already shown people who sat close enough to listen and still came away arguing (6:25). The restriction concerns who answers, and the verse places the difference inside a kind of hearing. That is where the commentators go next: what sort of hearing is it that ends in a response?",
+            "bn": "ইন্নামা শব্দটি দাবিটাকে একটি দলের মধ্যে সীমিত করে দেয়: সাড়া দেবে এরাই, কেবল এরাই। তাবারী কথাটা ব্যতিক্রমের ভাষায় বলেন: যাদের শোনার পথ খুলে দেওয়া হয়েছে, তারা ছাড়া কেউ সাড়া দেয় না। অন্যরা যে কথাগুলো কখনো শোনেনি, আয়াত তা বলে না। সূরাটি আগেই দেখিয়েছে, কিছু লোক কাছে বসে শুনত, তারপরও তর্ক নিয়েই ফিরে যেত (৬:২৫)। সীমাটা টানা হয়েছে সাড়া দেওয়ার ব্যাপারে। আর তফাতটা আয়াত রেখেছে এক বিশেষ ধরনের শোনার ভেতরে। তাফসীরকারেরা এরপর সে প্রশ্নেই যান: কেমন শোনা শেষ পর্যন্ত সাড়ায় গিয়ে পৌঁছায়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing That Takes Hold",
+          "bn": "যে শোনা ভেতরে গেঁথে যায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi defines it as the hearing of attention, of seeking to understand, and of wanting the truth. Those who hear in this way are the believers, who accept what they hear, benefit from it and act on it. He says this is the meaning given by al-Hasan and Mujahid, and then marks a pause: with that, the sentence is complete. The pause matters, because it separates the first clause from wal-mawta, the dead, and leaves room for more than one reading of what follows, as later sections show.",
+            "bn": "কুরতুবী এর সংজ্ঞা দেন এভাবে: মনোযোগ দিয়ে শোনা, বোঝার চেষ্টা নিয়ে শোনা, সত্য পাওয়ার ইচ্ছা নিয়ে শোনা। এভাবে যারা শোনে তারা মুমিন। যা শোনে তা কবুল করে, তা থেকে উপকার নেয়, সে অনুযায়ী আমল করে। তিনি বলেন, এ অর্থ হাসান ও মুজাহিদের। এরপর তিনি একটা বিরতি চিহ্নিত করেন: এখানেই কথাটি পূর্ণ হলো। বিরতিটা গুরুত্বপূর্ণ। প্রথম অংশকে তা আলাদা করে দেয় ওয়াল মাওতা, অর্থাৎ মৃতরা, কথাটি থেকে। ফলে পরের অংশের একাধিক পাঠের সুযোগ থাকে, যা সামনের অংশগুলোতে আসছে।"
+          },
+          {
+            "en": "At-Tabari's narrations agree on who is meant. Mujahid: those who hear are the believers, hearing the Reminder. Al-Hasan, through two chains: the believers. Qatada gives a likeness: this is the likeness of the believer, who heard the Book of Allah, benefited from it, took hold of it and understood it. Then Qatada sets beside it a phrase from further on, those who deny Our verses are deaf and dumb (6:39), and calls that the likeness of the disbeliever, deaf and dumb, who neither sees guidance nor benefits from it.",
+            "bn": "কারা উদ্দেশ্য, এ নিয়ে তাবারীর বর্ণনাগুলো একমত। মুজাহিদ বলেন: যারা শোনে তারা মুমিন, তারা যিকর শোনে। হাসান দুটি সনদে বলেন: মুমিনরা। কাতাদা একটা উপমা দেন: এ হলো মুমিনের দৃষ্টান্ত। সে আল্লাহর কিতাব শুনেছে, তা থেকে উপকার নিয়েছে, তা আঁকড়ে ধরেছে, আর তা বুঝেছে। তারপর কাতাদা এর পাশে রাখেন সামনের একটি আয়াতের কথা: যারা আমার আয়াতকে মিথ্যা বলে তারা বধির ও বোবা (৬:৩৯)। তাঁর মতে এটা কাফিরের দৃষ্টান্ত। সে বধির, বোবা, হিদায়াত দেখে না, তা থেকে উপকারও নেয় না।"
+          },
+          {
+            "en": "As-Sa'di draws the sharpest line. Those who hear are those who hear with their hearts what benefits them, the people of understanding and of hearing. The hearing meant here, he says, is the hearing of the heart that leads to a response; mere hearing with the ear is shared by the righteous and the wicked alike. Then he adds a consequence: every accountable person has had Allah's proof established against them by hearing His verses, so no excuse remains for not accepting. Ear-hearing leaves the proof in place; heart-hearing answers it.",
+            "bn": "সবচেয়ে স্পষ্ট রেখা টানেন সা'দী। যারা শোনে, তারা অন্তর দিয়ে শোনে যা তাদের উপকারে আসে। তারা বুঝদার, শোনার মতো কান তাদের আছে। তাঁর মতে এখানে শোনা মানে অন্তরের শোনা, যার ফল সাড়া দেওয়া। শুধু কানে শোনায় নেককার আর বদকার দুজনেই সমান। তারপর তিনি একটা ফল টেনে আনেন: শরীয়তের দায়িত্ব যার উপর আছে, আল্লাহর আয়াত শুনিয়ে তার বিরুদ্ধে আল্লাহর হুজ্জত কায়েম হয়ে গেছে। কবুল না করার কোনো অজুহাত আর বাকি নেই। কানের শোনা প্রমাণটা শুধু সামনে রেখে দেয়। অন্তরের শোনা সে প্রমাণে সাড়া দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing Opened, Hearing Sealed",
+          "bn": "খোলা কান, মোহর করা কান"
+        },
+        "p": [
+          {
+            "en": "At-Tabari describes the responders by what Allah did for them: He opened their hearing to listen to the truth and made following right guidance easy for them. Opposite them is the one whose hearing Allah has sealed. Of your call to Allah and to the truth, such a person understands only what cattle understand of the voices of their herders, and at-Tabari cites 2:171: deaf, dumb and blind, so they do not reason. Al-Baghawi says the same in fewer words: the believers who hear the Reminder, follow it and benefit, unlike one whose hearing Allah has sealed.",
+            "bn": "সাড়া যারা দেয়, তাবারী তাদের পরিচয় দেন আল্লাহ তাদের জন্য যা করেছেন তা দিয়ে। সত্য শোনার জন্য আল্লাহ তাদের কান খুলে দিয়েছেন, সঠিক পথ মানা তাদের জন্য সহজ করে দিয়েছেন। তাদের বিপরীতে সে, যার শোনার উপর আল্লাহ মোহর মেরে দিয়েছেন। আল্লাহ ও সত্যের দিকে তোমার ডাক থেকে সে ততটুকুই বোঝে, যতটুকু পশু তার রাখালের আওয়াজ থেকে বোঝে। এখানে তাবারী ২:১৭১ উদ্ধৃত করেন: তারা বধির, বোবা, অন্ধ, তাই তারা বোঝে না। বাগাভী কম কথায় একই কথা বলেন: মুমিনরা যিকর শোনে, তা মেনে চলে, তা থেকে উপকার নেয়। যার কানে আল্লাহ মোহর মেরেছেন, সে এমন নয়।"
+          },
+          {
+            "en": "The picture is of sound that arrives while meaning does not. A voice reaches the animal, and the animal moves, yet nothing of the words passes into it. For a reader the lesson runs in two directions. Hearing that answers is described here as something Allah opens, so it is asked for rather than assumed. And no one can treat it as a possession, since the same verses that open a listener's hearing are heard by another who walks away with the sound alone.",
+            "bn": "ছবিটা এমন আওয়াজের, যা পৌঁছায় কিন্তু অর্থ পৌঁছায় না। ডাক পশুর কানে যায়, পশু নড়েচড়ে ওঠে, অথচ কথার কিছুই তার ভেতরে ঢোকে না। পাঠকের জন্য এ থেকে দুই দিকের শিক্ষা। সাড়া দেওয়ার মতো শোনাকে এখানে বলা হয়েছে আল্লাহর খুলে দেওয়া জিনিস। তাই তা ধরে নেওয়ার জিনিস নয়, চেয়ে নেওয়ার জিনিস। আবার কেউ একে নিজের সম্পত্তিও ভাবতে পারে না। যে আয়াত এক শ্রোতার কান খুলে দেয়, সেই আয়াতই আরেকজন শোনে, আর শুধু আওয়াজটুকু নিয়ে উঠে চলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Meant by the Dead",
+          "bn": "মৃত বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "Wal-mawta, and the dead, is where the commentators divide. Most of those fetched read it as a figure for the disbelievers. Mujahid: the dead are the disbelievers, when Allah raises them with the dead. Al-Hasan: the disbelievers. Al-Baghawi: the disbelievers. At-Tabari explains why: Allah counted them among the dead, who hear no voice, grasp no call and understand no speech, because they did not reflect on Allah's proofs, take lesson from His signs, or remember and so hold back from denying His messengers.",
+            "bn": "ওয়াল মাওতা, আর মৃতরা: এখানে এসে তাফসীরকারদের পথ ভাগ হয়ে যায়। যাঁদের তাফসীর দেখা হয়েছে, তাঁদের বেশির ভাগ একে কাফিরদের উপমা হিসেবে পড়েন। মুজাহিদ বলেন: মৃতরা হলো কাফির, যখন আল্লাহ তাদের মৃতদের সঙ্গে উঠাবেন। হাসান বলেন: কাফিররা। বাগাভীও বলেন: কাফিররা। তাবারী কারণটা বুঝিয়ে দেন। আল্লাহ তাদের গুনেছেন মৃতদের মধ্যে, যারা কোনো আওয়াজ শোনে না, কোনো ডাক বোঝে না, কোনো কথা ধরতে পারে না। কেননা তারা আল্লাহর দলিল নিয়ে চিন্তা করেনি, তাঁর নিদর্শন থেকে শিক্ষা নেয়নি, উপদেশ নিয়ে রাসূলদের মিথ্যা বলা থেকে বিরত হয়নি।"
+          },
+          {
+            "en": "Ibn Kathir agrees on the meaning and adds a judgement on the tone. The disbelievers are meant because their hearts are dead, so Allah likened them to dead bodies, and this, he says, is by way of mockery of them and belittling them. That is his reading of divine speech, and the article does not borrow it as its own voice. His parallel is 36:70, to warn whoever is alive. Al-Muyassar gives the reason behind the figure: the disbelievers are counted among the dead because real life is only through Islam.",
+            "bn": "অর্থের ব্যাপারে ইবন কাসীর একমত, সঙ্গে সুর নিয়েও একটা মত দেন। কাফিরদের কথা বলা হয়েছে, কারণ তাদের অন্তর মৃত। তাই আল্লাহ তাদের তুলনা করেছেন মৃতদেহের সঙ্গে। তাঁর ভাষায় এ তুলনা তাদের প্রতি বিদ্রূপ আর তাচ্ছিল্যের ধরন থেকে। এটা আল্লাহর কালাম সম্পর্কে তাঁর পাঠ। এ লেখা সে সুরকে নিজের কণ্ঠ বানিয়ে নেয় না। তাঁর দেওয়া সমান্তরাল আয়াত ৩৬:৭০: যাতে তিনি সতর্ক করেন তাকে, যে জীবিত। মুয়াসসার উপমার পেছনের কারণটা বলে: কাফিরদের মৃতদের মধ্যে গোনা হয়, কারণ আসল জীবন কেবল ইসলামের মধ্য দিয়েই আসে।"
+          },
+          {
+            "en": "Al-Qurtubi records a second reading, introduced with it is said: the dead are everyone who dies, raised for the reckoning. As-Sa'di holds both open. The clause may be the counterpart of the first half: only the living in heart respond, while the dead in heart, who do not sense their own happiness or feel what would save them, do not, and their appointment is the Resurrection. Or the verse may be on its plain sense, affirming the return, in which case, he says, it carries encouragement to respond and a warning against refusing.",
+            "bn": "কুরতুবী দ্বিতীয় একটি পাঠও লিখে রাখেন, 'বলা হয়' কথাটি দিয়ে: মৃত মানে যারাই মারা যায়, হিসাবের জন্য তাদের উঠানো হবে। সা'দী দুটো সম্ভাবনাই খোলা রাখেন। হতে পারে অংশটি প্রথম অংশের বিপরীত চিত্র। তখন অর্থ দাঁড়ায়: সাড়া দেয় কেবল জীবিত অন্তরের মানুষ। আর যাদের অন্তর মৃত, যারা নিজের কল্যাণ টের পায় না, কিসে মুক্তি তা অনুভব করে না, তারা সাড়া দেয় না। তাদের প্রতিশ্রুত সময় কিয়ামত। আবার হতে পারে আয়াতটি তার বাহ্যিক অর্থেই, আখিরাতে ফেরার কথা প্রতিষ্ঠা করছে। সে ক্ষেত্রে, তিনি বলেন, এতে আছে সাড়া দেওয়ার উৎসাহ আর সাড়া না দেওয়ার ব্যাপারে সতর্কবাণী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised From Graves, or From Shirk",
+          "bn": "কবর থেকে, নাকি শিরক থেকে"
+        },
+        "p": [
+          {
+            "en": "If the dead are the disbelievers, what is their raising? Mujahid and at-Tabari take it as the Resurrection: the disbelievers are raised along with the dead. Al-Muyassar reads it the same way, Allah bringing the dead out of their graves alive. Al-Qurtubi notes another possibility on this first reading: yab'athuhum, He raises them, would then mean their being guided to faith in Allah and in His Messenger ﷺ. The dead in heart would be brought to life by guidance in this world, and the raising would come before the grave rather than after it.",
+            "bn": "মৃত বলতে যদি কাফির বোঝায়, তবে তাদের উঠানো মানে কী? মুজাহিদ ও তাবারী একে কিয়ামতের পুনরুত্থান ধরেন: কাফিরদের উঠানো হবে মৃতদের সঙ্গে। মুয়াসসারও একই পথে যায়: আল্লাহ মৃতদের কবর থেকে জীবিত করে বের করবেন। কুরতুবী এই প্রথম পাঠের ভেতরেই আরেকটা সম্ভাবনার কথা বলেন। তখন ইয়াবআসুহুম, তিনি তাদের উঠাবেন, অর্থ দাঁড়ায় আল্লাহ ও তাঁর রাসূল ﷺ-এর প্রতি ঈমানের দিকে তাদের হিদায়াত দেওয়া। মৃত অন্তরকে তখন দুনিয়াতেই হিদায়াত দিয়ে জীবিত করা হবে। উঠানোটা ঘটবে কবরের আগে, পরে নয়।"
+          },
+          {
+            "en": "Al-Qurtubi then reports al-Hasan with a narrower version: it is Allah raising them out of their shirk until they believe in you, O Muhammad, meaning when death arrives, in a state of compulsion in this world. In at-Tabari's two chains from al-Hasan, the recorded words are only that the dead are the disbelievers. The commentators set these readings side by side, Resurrection, guidance in life, and belief at the approach of death, and the article leaves them there. It makes no claim of its own about what follows from a faith that comes at death.",
+            "bn": "এরপর কুরতুবী হাসানের একটি বক্তব্য আনেন, যা আরও সংকীর্ণ: আল্লাহ তাদের শিরক থেকে উঠাবেন, যতক্ষণ না তারা তোমার প্রতি ঈমান আনে, হে মুহাম্মাদ। অর্থাৎ মৃত্যু উপস্থিত হলে, দুনিয়াতে নিরুপায় অবস্থায়। তাবারীর দুটি সনদে হাসানের যে কথা এসেছে, তাতে শুধু এটুকু আছে যে মৃতরা হলো কাফির। তাফসীরকারেরা এ পাঠগুলো পাশাপাশি রেখেছেন: কিয়ামতের পুনরুত্থান, জীবদ্দশায় হিদায়াত, আর মৃত্যু ঘনিয়ে এলে ঈমান। এ লেখাও সেগুলো সেভাবেই রেখে দেয়। মৃত্যুর সময়ে আসা ঈমানের পরিণতি কী, সে ব্যাপারে নিজের থেকে কোনো দাবি করে না।"
+          },
+          {
+            "en": "What holds across every reading is the subject of the verb. Yab'athuhumu Allah: it is Allah who raises them, whether from graves on the Last Day or from a dead heart into faith. The verse before has already said that had Allah willed, He would have gathered them all upon guidance (6:35). The raising is not assigned to the caller, his arguments or his grief. That is part of the consolation. The caller's work is to call; bringing the dead to life, in either sense, belongs to Allah.",
+            "bn": "সব পাঠেই একটা জিনিস স্থির, ক্রিয়াটির কর্তা। ইয়াবআসুহুমুল্লাহ: উঠান আল্লাহ। কিয়ামতের দিন কবর থেকে হোক, কিংবা মৃত অন্তর থেকে ঈমানের দিকে হোক। আগের আয়াত বলেই দিয়েছে, আল্লাহ চাইলে তাদের সবাইকে হিদায়াতের উপর একত্র করতেন (৬:৩৫)। উঠানোর দায়িত্ব আহ্বানকারীর উপর দেওয়া হয়নি। তাঁর যুক্তি বা তাঁর দুঃখের উপরও নয়। এটাও সান্ত্বনার অংশ। আহ্বানকারীর কাজ ডাকা। মৃতকে জীবিত করা, যে অর্থেই হোক, আল্লাহর কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Groups Come Back",
+          "bn": "দুই দলই ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "Thumma ilayhi yurja'un, then to Him they will be returned. At-Tabari gives the pronoun its full reach: to Allah return the believers who responded to Allah and the Messenger, and the disbelievers whom Allah bars from understanding anything from you. He rewards the believer for the good he did in the world with what He promised the people of faith, and punishes the disbeliever with what He threatened the people of disbelief, and He wrongs none of them by the weight of an atom.",
+            "bn": "সুম্মা ইলাইহি ইউরজাঊন, তারপর তাঁর কাছেই তাদের ফিরিয়ে নেওয়া হবে। তাবারী সর্বনামটিকে পুরো বিস্তারে পড়েন। আল্লাহর কাছে ফিরবে মুমিনরা, যারা আল্লাহ ও রাসূলের ডাকে সাড়া দিয়েছে। ফিরবে কাফিররাও, যাদের আর তোমার কথা বোঝার মাঝে আল্লাহ আড়াল টেনে দেন। দুনিয়াতে মুমিন যে নেক আমল করেছে, ঈমানদারদের জন্য দেওয়া ওয়াদা অনুযায়ী আল্লাহ তার প্রতিদান দেবেন। আর কাফিরকে শাস্তি দেবেন কুফরকারীদের যে শাস্তির হুমকি দেওয়া হয়েছে, সে অনুযায়ী। তাদের কারও উপর তিনি অণু পরিমাণও জুলুম করবেন না।"
+          },
+          {
+            "en": "Al-Baghawi closes it briefly: He recompenses them for their deeds. Al-Muyassar says they return to Him on the Day of Resurrection to be paid their reckoning and recompense in full. In at-Tabari's reading, the first half of the verse divides people into those who answer and those who do not, and the last clause gathers both again in a single return. The surah has already warned of those who denied the meeting with Allah and found it arriving suddenly (6:31). Here the meeting is stated without condition: everyone comes back.",
+            "bn": "বাগাভী সংক্ষেপে শেষ করেন: তিনি তাদের আমলের প্রতিদান দেবেন। মুয়াসসার বলে, কিয়ামতের দিন তারা তাঁর কাছে ফিরবে, যাতে তাদের হিসাব আর প্রতিদান পুরোপুরি বুঝিয়ে দেওয়া হয়। তাবারীর পাঠে আয়াতের প্রথম অংশ মানুষকে দুই ভাগে ভাগ করে: যারা সাড়া দেয়, আর যারা দেয় না। শেষ অংশ আবার দুই দলকে এক প্রত্যাবর্তনে জড়ো করে। যারা আল্লাহর সাক্ষাৎকে মিথ্যা বলেছিল আর হঠাৎ তা সামনে এসে দাঁড়িয়েছিল, সূরাটি আগেই তাদের কথা বলেছে (৬:৩১)। এখানে সাক্ষাতের কথা এসেছে কোনো শর্ত ছাড়াই: সবাই ফিরে আসবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Describing Hearts, Naming No One",
+          "bn": "অন্তরের বর্ণনা, কারও নাম নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes hearts as the commentators read them in the setting of the Prophet's call ﷺ in Makka. It licenses nothing against any living person or community, and gives no one leave to call another person or people dead or beyond response. Ibn Kathir's word about mockery is his reading of what Allah said, not a manner for believers to take up toward their neighbours. On every reading the raising belongs to Allah, and on every reading the return includes whoever is doing the reading.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। মক্কায় নবী ﷺ-এর দাওয়াতের প্রেক্ষাপটে তাফসীরকারেরা অন্তরের যে অবস্থা পড়েছেন, আয়াত তারই বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কাউকে বা কোনো জনগোষ্ঠীকে মৃত বলার, কিংবা সাড়ার নাগালের বাইরে ঘোষণা করার অধিকারও কাউকে দেয় না। বিদ্রূপ নিয়ে ইবন কাসীরের কথা আল্লাহর বাণী সম্পর্কে তাঁর পাঠ। প্রতিবেশীর সঙ্গে আচরণে মুমিনের নেওয়ার মতো ধরন সেটা নয়। সব পাঠেই উঠানো আল্লাহর কাজ। আর সব পাঠেই প্রত্যাবর্তনের মধ্যে আছে সেই পাঠকও, যে আয়াতটি পড়ছে।"
+          },
+          {
+            "en": "None of the tafsirs fetched for this verse attaches a hadith to it, and none gives it an occasion of revelation; the narrations in Ma'arif al-Qur'an's grouped commentary belong to 6:33. The verse is left to speak through its own words. For anyone who calls others to good, a parent, a teacher, a friend, it removes a weight that was never theirs: the response is not produced by the caller. What remains for the caller is the calling, done well and patiently, as the verses before it describe.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো প্রেক্ষাপটও বলেনি। মাআরিফুল কুরআনের একসঙ্গে রাখা আলোচনায় যে বর্ণনাগুলো আছে, সেগুলো ৬:৩৩ আয়াতের। আয়াতটি তাই কথা বলে নিজের শব্দ দিয়েই। যিনি অন্যকে ভালোর দিকে ডাকেন, তিনি মা-বাবা হোন, শিক্ষক হোন বা বন্ধু, তাঁর কাঁধ থেকে আয়াতটি এমন এক বোঝা নামিয়ে দেয়, যা কখনো তাঁর ছিলই না। সাড়া আহ্বানকারী তৈরি করেন না। তাঁর ভাগে থাকে ডাকা, সুন্দরভাবে আর সবরের সঙ্গে, যেমনটা আগের আয়াতগুলো দেখিয়েছে।"
+          },
+          {
+            "en": "For the listener the verse turns inward. As-Sa'di's line, that ear-hearing is shared by the righteous and the wicked, removes the comfort of having heard. The Quran recited in prayer, a verse quoted in a gathering, a verse that surfaces at the wrong moment, each establishes the proof whether or not it is answered. The question the verse leaves is not who among others is dead. It is whether my own hearing, today, is the kind that responds, and what I will bring back when I am returned.",
+            "bn": "শ্রোতার জন্য আয়াতটা ভেতরের দিকে ফেরে। সা'দীর কথা, কানে শোনায় নেককার আর বদকার সমান, শুনে ফেলার আত্মতৃপ্তিটুকু কেড়ে নেয়। নামাযে তিলাওয়াত, মজলিসে উদ্ধৃত কোনো আয়াত, অসময়ে মনে ভেসে ওঠা কোনো আয়াত, সাড়া দিই বা না দিই, প্রতিটিই হুজ্জত কায়েম করে যায়। আয়াত যে প্রশ্নটা রেখে যায়, তা এ নয় যে অন্যদের মধ্যে কে মৃত। প্রশ্নটা হলো, আজ আমার নিজের শোনা কি সাড়া দেওয়ার মতো শোনা? আর যখন আমাকে ফিরিয়ে নেওয়া হবে, তখন সঙ্গে কী নিয়ে ফিরব?"
+          }
+        ]
+      }
+    ]
+  },
   "6:38": {
     "sections": [
       {
