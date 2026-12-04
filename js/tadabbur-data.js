@@ -40785,6 +40785,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the truth clear away your false assumptions, and honour Makkah as a city whose worth comes from the One who made it sacred.",
     "lessonBn": "সত্যকে আপনার ভুল ধারণাগুলো সরিয়ে দিতে দিন, আর মক্কাকে সম্মান করুন এমন নগর হিসেবে, যার মর্যাদা এসেছে তাঁর কাছ থেকে, যিনি একে পবিত্র করেছেন।"
+  },
+  "90:10": {
+    "reflectionEn": "Two eyes, a tongue, two lips, and then two roads. The list in this passage moves from what sits in the face to what sits in the soul. A najd is a road that climbs, and both roads are set high and in plain view, so no one can say he never saw them. Being shown a way is not the same as being made to walk it. The roads are lit and the choice is left, and the very next verse reports that the man did not take the steep one. Sight and speech were given for a purpose, and so was the knowledge of good and evil. The question for me is not whether I know the better road. It is whether knowing it has moved my feet.",
+    "reflectionBn": "দুটো চোখ, জিহ্বা, দুটো ঠোঁট, তারপর দুটো পথ। এই আয়াতগুলোর তালিকা চেহারা থেকে নেমে আসে মনের ভেতরে। নাজদ বলে সেই পথকে, যা উপরের দিকে ওঠে। দুটো পথই উঁচুতে, চোখের সামনে খোলা, তাই কেউ বলতে পারবে না যে সে দেখেনি। তবে পথ দেখানো আর জোর করে হাঁটানো এক কথা নয়। পথে আলো ফেলা হয়েছে, বেছে নেওয়ার ভার রাখা হয়েছে মানুষের উপর। আর ঠিক পরের আয়াতই জানায়, লোকটি খাড়া পথে পা বাড়ায়নি। দেখা আর বলার ক্ষমতা যেমন উদ্দেশ্য নিয়ে দেওয়া, ভালো-মন্দের জ্ঞানও তেমনি। তাই আমার প্রশ্ন এটা নয় যে ভালো পথটা আমি চিনি কি না। প্রশ্ন হলো, এই চেনা আমার পা দুটোকে নাড়াতে পেরেছে কি না।",
+    "pointsEn": [
+      "Where in my life do I already know the better road, and still stand at the fork?",
+      "Do I treat knowing right from wrong as a gift to thank Allah for, or as a weight I would rather not carry?",
+      "When my conscience and the Book say the same thing, which of the two am I most tempted to argue with?",
+      "Have the eyes and the tongue I was given helped me climb, or have I used them to make the low road look easier?",
+      "What would it take, this week, to turn one thing I know into one thing I do?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন জায়গায় ভালো পথটা আমি চিনি, অথচ এখনো মোড়ে দাঁড়িয়ে আছি?",
+      "ভালো-মন্দ চিনতে পারাকে আমি কি নিয়ামত হিসেবে দেখি, যার জন্য আল্লাহর শুকরিয়া আদায় করা উচিত? নাকি বোঝা হিসেবে, যা বইতে মন চায় না?",
+      "আমার বিবেক আর আল্লাহর কিতাব যখন একই কথা বলে, তখন কোনটার সঙ্গে তর্ক করতে আমার বেশি ইচ্ছা হয়?",
+      "যে চোখ আর জিহ্বা পেয়েছি, তা কি আমাকে উপরে উঠতে সাহায্য করেছে? নাকি সেগুলো দিয়ে আমি নিচের পথটাকে সহজ করে দেখিয়েছি?",
+      "যা জানি, তার একটা কথাকে এ সপ্তাহে একটা কাজে বদলাতে আমার কী লাগবে?"
+    ],
+    "lessonEn": "Allah has shown you both roads plainly. Knowing good from evil is a gift that asks to be acted on, so choose the climb instead of waiting to be pushed.",
+    "lessonBn": "আল্লাহ আপনাকে দুটো পথই স্পষ্ট করে দেখিয়েছেন। ভালো-মন্দের জ্ঞান এমন নিয়ামত, যা আমল দাবি করে। তাই কেউ ঠেলে দেবে, এই অপেক্ষায় না থেকে উপরে ওঠার পথটা বেছে নিন।"
   }
 };
 

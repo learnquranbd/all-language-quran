@@ -463,6 +463,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "90:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words, Two High Roads",
+          "bn": "দুই শব্দে দুই উঁচু পথ"
+        },
+        "p": [
+          {
+            "en": "Wa-hadaynahu an-najdayn: and We showed him the two najds. The verse is two Arabic words, the last item in a list that began at 90:8 with two eyes and ran on through a tongue and two lips. The verb comes from the root h-d-y, to guide or to show the way, and its object is a dual. At-Tabari glosses the whole verse as: and We showed him the two roads. He then defines the noun in three words: a najd is a road on rising ground. Al-Baghawi gives the same definition.",
+            "bn": "ওয়া হাদাইনাহুন নাজদাইন: আর আমি তাকে দুটি নাজদ দেখিয়েছি। আয়াতটি আরবিতে মাত্র দুটি শব্দ। ৯০:৮ আয়াতে দুটি চোখ দিয়ে যে তালিকা শুরু হয়েছিল, জিহ্বা আর দুটি ঠোঁট পেরিয়ে এখানে এসে তা শেষ হয়। ক্রিয়াটির ধাতু হ-দ-ই, যার অর্থ পথ দেখানো বা পথে চালানো। আর এর কর্মপদটি দ্বিবচন। তাবারী গোটা আয়াতের অর্থ করেন এভাবে: আমি তাকে দুটি রাস্তা দেখিয়েছি। তারপর শব্দটির সংজ্ঞা দেন তিনটি শব্দে: নাজদ হলো উঁচু জমিনের দিকে উঠে যাওয়া পথ। বাগাভীও একই সংজ্ঞা দেন।"
+          },
+          {
+            "en": "Al-Qurtubi gives the word more body. Najd means height, he says, its plural is nujud, and the region of Najd took its name from standing above low-lying Tihamah; the two najds are therefore the two high roads. He cites a line of Imru' al-Qays as a witness for the usage, in which one party crosses the hollow of Nakhlah and another crosses the najd of Kabkab. Ma'arif al-Qur'an renders najd an elevated or conspicuous road, so that the dual names two high and conspicuous ways: of good and evil, or of success and destruction.",
+            "bn": "কুরতুবী শব্দটিকে আরেকটু খুলে বলেন। নাজদ মানে উচ্চতা, বহুবচনে নুজূদ। নিচু তিহামার তুলনায় উঁচু বলেই নাজদ অঞ্চলের এই নাম। তাই নাজদাইন মানে দুটি উঁচু পথ। শব্দের এই ব্যবহারের সাক্ষী হিসেবে তিনি ইমরুল কায়সের একটি পঙ্‌ক্তি আনেন। তাতে এক দল পার হয় নাখলার নিচু উপত্যকা, আর আরেক দল পার হয় কাবকাবের নাজদ। মাআরিফুল কুরআন নাজদের অর্থ করে উঁচু বা চোখে পড়ার মতো পথ। ফলে দ্বিবচনটি বোঝায় দুটি উঁচু, স্পষ্ট পথ: ভালো আর মন্দের পথ, কিংবা সাফল্য আর ধ্বংসের পথ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Face to the Soul",
+          "bn": "চেহারা পেরিয়ে অন্তরে"
+        },
+        "p": [
+          {
+            "en": "Where the verse stands matters. The three verses run as one question: have We not made for him two eyes, and a tongue and two lips, and shown him the two ways? The Muyassar folds them into a single sentence: eyes he sees with, a tongue and lips he speaks with, and We made clear to him the two ways of good and evil. The last gift is of a different kind from the others. Eyes and lips belong to the body. The two roads are a kind of knowledge.",
+            "bn": "আয়াতটি কোথায় বসেছে, সেটা গুরুত্বপূর্ণ। তিনটি আয়াত মিলে একটিই প্রশ্ন: আমি কি তাকে দুটি চোখ দিইনি, আর জিহ্বা ও দুটি ঠোঁট, আর দেখাইনি দুটি পথ? মুয়াসসার তিনটিকে এক বাক্যে বেঁধে দেয়: দুটি চোখ, যা দিয়ে সে দেখে। জিহ্বা আর দুটি ঠোঁট, যা দিয়ে সে কথা বলে। আর আমি তার সামনে ভালো ও মন্দের দুটি পথ স্পষ্ট করে দিয়েছি। শেষ দানটি বাকিগুলোর মতো নয়। চোখ আর ঠোঁট শরীরের অংশ। দুটি পথ এক ধরনের জ্ঞান।"
+          },
+          {
+            "en": "As-Sa'di marks the turn with a phrase of his own: then He said, among the favours of religion. He glosses the two najds as the way of good and the way of evil, and says Allah made clear to him guidance as distinct from misguidance, and sound conduct as distinct from error. The English abridgement of Ibn Kathir heads the verse in the same spirit: the ability to distinguish between good and evil is also a blessing. The list that began with the eye ends with the conscience, and it is still a list of gifts.",
+            "bn": "বাঁকটা সা'দী চিহ্নিত করেন নিজের একটি কথায়: এরপর তিনি দ্বীনের নিয়ামতের কথা বললেন। দুই নাজদের অর্থ তিনি করেন ভালোর পথ আর মন্দের পথ। তাঁর কথায়, আল্লাহ তার সামনে হেদায়াতকে গোমরাহি থেকে আর সঠিক পথকে বিভ্রান্তি থেকে আলাদা করে স্পষ্ট করে দিয়েছেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও আয়াতটির শিরোনাম দেয় একই সুরে: ভালো আর মন্দের পার্থক্য করার ক্ষমতাও একটি নিয়ামত। চোখ দিয়ে যে তালিকা শুরু, তা শেষ হয় বিবেকে এসে। আর তালিকাটা তখনো দানেরই তালিকা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shown, Not Driven",
+          "bn": "পথ দেখানো, ঠেলে নেওয়া নয়"
+        },
+        "p": [
+          {
+            "en": "What does hadayna mean here? Three of the commentators reach for the same verb to explain it. Al-Qurtubi: We made the two clear to him. As-Sa'di: We made clear to him guidance from misguidance. The Muyassar: We made clear to him the two ways. In all three, the guidance of this verse is a showing, the lighting of both roads, and not a leading of the man by the hand down one of them. It is the same verb that 76:3 uses: We guided him to the way, whether he be grateful or ungrateful.",
+            "bn": "এখানে হাদাইনা মানে কী? তিনজন তাফসীরকার এর ব্যাখ্যায় একই ক্রিয়া বেছে নেন। কুরতুবী বলেন: আমি পথ দুটি তার সামনে স্পষ্ট করে দিয়েছি। সা'দী বলেন: আমি তার সামনে হেদায়াতকে গোমরাহি থেকে আলাদা করে স্পষ্ট করেছি। মুয়াসসার বলে: আমি তার সামনে দুটি পথ স্পষ্ট করেছি। তিনজনের কাছেই এ আয়াতের হেদায়াত মানে দেখিয়ে দেওয়া, দুটি পথেই আলো ফেলা। হাত ধরে কোনো একটি পথে টেনে নিয়ে যাওয়া নয়। ৭৬:৩ আয়াতেও একই ক্রিয়া এসেছে: আমি তাকে পথ দেখিয়েছি, এখন সে হয় কৃতজ্ঞ হবে, নয়তো অকৃতজ্ঞ।"
+          },
+          {
+            "en": "Al-Baghawi widens the pair. Most commentators, he says, take the two najds as the way of good and evil, of truth and falsehood, and of guidance and misguidance, and he sets 76:3 beside the verse. The three pairs are one reading said three ways. Whatever the field, conduct, belief or worship, there is a road that goes up and a road that goes down, and both have been pointed out. The road down is shown as well, and a road a person can see is a road a person can refuse.",
+            "bn": "বাগাভী জোড়াটাকে আরও বড় করে দেখান। তাঁর কথায়, অধিকাংশ মুফাসসির দুই নাজদ বলতে বোঝেন ভালো ও মন্দের পথ, হক ও বাতিলের পথ, হেদায়াত ও গোমরাহির পথ। আয়াতটির পাশে তিনি রাখেন ৭৬:৩। তিনটি জোড়া আসলে একই ব্যাখ্যা, তিনভাবে বলা। আচরণ হোক, আকীদা হোক বা ইবাদত, প্রতিটি ক্ষেত্রেই একটা পথ উপরে ওঠে, আরেকটা নিচে নামে। আর দুটোই চিনিয়ে দেওয়া হয়েছে। নিচের পথটাও দেখানো হয়েছে। যে পথ চোখে দেখা যায়, সে পথে না যাওয়ার সিদ্ধান্তও নেওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Lamps on the Roads",
+          "bn": "দুই পথে দুই বাতি"
+        },
+        "p": [
+          {
+            "en": "How was the showing done? Al-Qurtubi answers in a single clause: We made the two clear to him by the messengers We sent. On his reading, what lights the two roads is revelation, the prophets and the message they carried. Knowledge of the high road is not left to guesswork. It has been announced, by people sent to announce it, and whoever has heard that message has been shown the fork by the ones whose task was to show it.",
+            "bn": "দেখানোটা হলো কীভাবে? কুরতুবী উত্তর দেন এক বাক্যে: আমি যে রাসূলদের পাঠিয়েছি, তাঁদের মাধ্যমে পথ দুটি তার সামনে স্পষ্ট করেছি। তাঁর ব্যাখ্যায় দুই পথে আলো ফেলে ওয়াহী, অর্থাৎ নবীগণ আর তাঁদের আনা বাণী। উঁচু পথের জ্ঞান আন্দাজের উপর ছেড়ে দেওয়া হয়নি। ঘোষণা দেওয়া হয়েছে, আর ঘোষণা দিয়েছেন তাঁরা, যাঁদের পাঠানোই হয়েছিল এ কাজে। যার কানে সেই বাণী পৌঁছেছে, তাকে মোড়টা দেখিয়ে দিয়েছেন সেই মানুষেরা, যাঁদের দায়িত্বই ছিল দেখানো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an begins a step further in. Allah, it says, has equipped man with the ability to distinguish good from evil and right from wrong, and it cites 91:8: then He inspired the soul with its wickedness and its piety. Thus, it continues, man first receives guidance from his own conscience, and this is supported by the guidance of the prophets and the heavenly books, which make it clear. On this account conscience comes first in time, and revelation confirms what it senses and spells it out.",
+            "bn": "মাআরিফুল কুরআন শুরু করে আরও ভেতর থেকে। তার কথায়, আল্লাহ মানুষকে ভালো-মন্দ আর ঠিক-বেঠিক চেনার ক্ষমতা দিয়েছেন। এর সমর্থনে সে আনে ৯১:৮ আয়াত: তারপর তিনি আত্মাকে তার পাপ আর তাকওয়ার বোধ দিয়েছেন। এরপর সে বলে, মানুষ প্রথম হেদায়াত পায় নিজের বিবেক থেকে। তারপর নবীগণের হেদায়াত আর আসমানী কিতাব সেটাকে সমর্থন করে এবং স্পষ্ট করে দেয়। এ ব্যাখ্যায় সময়ের হিসাবে বিবেক আগে আসে। ওয়াহী এসে বিবেক যা টের পায় তার সত্যতা নিশ্চিত করে, আর খুলে বলে।"
+          },
+          {
+            "en": "The two accounts differ in emphasis, not in substance. Al-Qurtubi names the messengers and says nothing here of an inner sense; Ma'arif names both and puts the inner sense first. A reader can hold them together, as a compass set inside the soul and a map handed down to read it by. Both agree that the roads have been lit. They differ only on which lamp they mention first, and neither pictures the fork as a place of darkness.",
+            "bn": "দুই ব্যাখ্যার পার্থক্য জোরের জায়গায়, মূল কথায় নয়। কুরতুবী এখানে রাসূলদের কথা বলেন, ভেতরের কোনো বোধের কথা বলেন না। মাআরিফুল কুরআন দুটোর কথাই বলে, আর ভেতরের বোধকে রাখে আগে। পাঠক চাইলে দুটোকে একসঙ্গে ধরতে পারেন। একটি যেন অন্তরে বসানো কম্পাস, অন্যটি উপর থেকে পাঠানো মানচিত্র, যা দেখে কম্পাসটা পড়তে হয়। পথে যে আলো পড়েছে, এ নিয়ে দুজনেই একমত। তফাত শুধু এই যে কোন বাতির কথা কে আগে বলেন। মোড়টাকে অন্ধকার জায়গা হিসেবে কেউই আঁকেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Able to Take Either Way",
+          "bn": "দুই পথেই চলার সামর্থ্য"
+        },
+        "p": [
+          {
+            "en": "Why show both roads, and not only the good one? Ma'arif al-Qur'an answers plainly: man has been shown the two ways of good and evil, and of right and wrong, so that he may choose between the two. Obviously, it adds, he should choose the good way. Then comes a sentence about human make-up: in it there exists the ability to take either way. The showing and the ability belong together, for a road shown to someone who could not walk it would be no favour at all.",
+            "bn": "শুধু ভালো পথটা না দেখিয়ে দুটো পথই কেন দেখানো হলো? মাআরিফুল কুরআন সোজাসুজি উত্তর দেয়: মানুষকে ভালো-মন্দ আর ঠিক-বেঠিকের দুটি পথ দেখানো হয়েছে, যাতে সে দুটির মধ্যে বেছে নিতে পারে। তারপর যোগ করে, বলাই বাহুল্য, তার উচিত ভালো পথটাই বেছে নেওয়া। এরপর মানুষের গঠন নিয়ে একটি বাক্য: তার স্বভাবের মধ্যেই দুই পথে চলার সামর্থ্য আছে। দেখানো আর সামর্থ্য একসঙ্গে চলে। যে হাঁটতেই পারে না, তাকে পথ দেখানো কোনো নিয়ামত হতো না।"
+          },
+          {
+            "en": "That is as far as the verse is taken here. How human choice stands beside Allah's decree is a large question that theologians have long debated, and two words of the Qur'an are not the place to settle it; the commentaries fetched for this verse do not try. What they give is narrower, and enough to act on: the roads were shown, a person is able to walk either road, and the verses that follow ask what this man did with that.",
+            "bn": "এ আয়াত নিয়ে এখানে এর বেশি এগোনো হচ্ছে না। মানুষের বেছে নেওয়া আর আল্লাহর তাকদীর কীভাবে পাশাপাশি থাকে, সেটা বড় প্রশ্ন। আলেমরা এ নিয়ে বহুকাল আলোচনা করেছেন। কুরআনের দুটি শব্দ সে প্রশ্নের মীমাংসার জায়গা নয়, আর এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোও সে চেষ্টা করে না। তারা যা দেয়, তা আরও সীমিত, কিন্তু আমলের জন্য যথেষ্ট। পথ দেখানো হয়েছে, মানুষ দুটোর যেকোনোটায় চলতে পারে। আর পরের আয়াতগুলো জানতে চায়, এই লোকটি সেই সামর্থ্য দিয়ে কী করল।"
+          },
+          {
+            "en": "At-Tabari and Ibn Kathir both set 76:2 and 76:3 beside this verse: We created man from a mingled drop to test him, and made him hearing and seeing; We guided him to the way, whether he be grateful or ungrateful. The parallel is close. Senses come first, then the way shown, then two possible answers. The surah of 90:10 leaves the answer unspoken at this point, and 76:3 says it aloud: the choice between the roads turns out to be a choice between gratitude and ingratitude.",
+            "bn": "তাবারী ও ইবন কাসীর দুজনেই এ আয়াতের পাশে রাখেন ৭৬:২ ও ৭৬:৩: আমি মানুষকে মিশ্র শুক্রবিন্দু থেকে সৃষ্টি করেছি তাকে পরীক্ষা করার জন্য, আর তাকে বানিয়েছি শোনার ও দেখার ক্ষমতাসম্পন্ন। আমি তাকে পথ দেখিয়েছি, এখন সে হয় কৃতজ্ঞ হবে, নয়তো অকৃতজ্ঞ। মিলটা খুব কাছের। আগে ইন্দ্রিয়, তারপর পথ দেখানো, তারপর দুই রকম জবাবের সম্ভাবনা। ৯০:১০ আয়াতে এসে জবাবটা উচ্চারিত হয় না, ৭৬:৩ তা খোলাখুলি বলে দেয়। পথ বেছে নেওয়া আসলে শুকরিয়া আর নাশুকরির মধ্যে বেছে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Breasts Reading, in Brief",
+          "bn": "স্তনের ব্যাখ্যা, সংক্ষেপে"
+        },
+        "p": [
+          {
+            "en": "One reading has been left aside so far, and the article on 90:8 sets it out in full. Some early authorities took an-najdayn as a mother's two breasts, the infant's two paths to milk: at-Tabari gives it from Ibn 'Abbas (RA) and ad-Dahhak, al-Qurtubi from 'Ikrimah, Sa'id ibn al-Musayyib and ad-Dahhak. The larger company, Ibn Mas'ud (RA), Ibn 'Abbas (RA), Mujahid and others, read good and evil. At-Tabari judged good and evil the sounder reading, because when Allah counts His favours in 76:2 and 76:3 He counts among them guiding man to the way.",
+            "bn": "একটি ব্যাখ্যা এতক্ষণ পাশে রাখা ছিল। ৯০:৮ আয়াতের প্রবন্ধে সেটি বিস্তারিত আছে। প্রথম যুগের কেউ কেউ নাজদাইন বলতে বুঝেছেন মায়ের দুটি স্তন, শিশুর দুধ পাওয়ার দুই পথ। তাবারী এ মত আনেন ইবন আব্বাস (রাঃ) ও দাহহাক থেকে, কুরতুবী আনেন ইকরিমা, সাঈদ ইবনুল মুসাইয়িব আর দাহহাক থেকে। বড় দলটি, অর্থাৎ ইবন মাসউদ (রাঃ), ইবন আব্বাস (রাঃ), মুজাহিদ ও অন্যরা, পড়েছেন ভালো আর মন্দের পথ। তাবারী ভালো-মন্দের ব্যাখ্যাকেই বেশি সঠিক ধরেছেন। কারণ ৭৬:২ ও ৭৬:৩ আয়াতে আল্লাহ যখন নিজের নিয়ামত গোনেন, পথ দেখানোকেও সেখানে গোনেন।"
+          },
+          {
+            "en": "Three details in the files add to that picture. At-Tabari says he knows of no saying on the verse other than these two, so the field as he surveyed it held only good and evil, or the breasts. Among those for good and evil he also gives Ibn Zayd, whose gloss names the road of good and evil and who recited 76:3 with it. And the sources do not agree on every name: at-Tabari's reports have ar-Rabi' ibn Khuthaym say they are not the two breasts, while Ibn Kathir lists him among those reported to say they are.",
+            "bn": "সংগৃহীত তাফসীরে আরও তিনটি খুঁটিনাটি আছে। তাবারী বলেন, এ আয়াত নিয়ে এই দুই মতের বাইরে আর কোনো কথা তাঁর জানা নেই। অর্থাৎ তাঁর সামনে ক্ষেত্রটিতে ছিল কেবল দুটি মত: ভালো-মন্দ, অথবা স্তন। ভালো-মন্দের পক্ষে তিনি ইবন যায়দকেও আনেন। তাঁর ব্যাখ্যায় এসেছে ভালো ও মন্দের পথের কথা, আর সঙ্গে তিনি পড়েছেন ৭৬:৩ আয়াত। আবার সব নামের বেলায় সূত্রগুলো একমত নয়। তাবারীর বর্ণনায় রবী' ইবন খুসাইম বলেন, এ দুটি স্তন নয়। অথচ ইবন কাসীর তাঁকে রাখেন তাঁদের দলে, যাঁদের থেকে স্তনের ব্যাখ্যা বর্ণিত।"
+          },
+          {
+            "en": "A saying about the two najds, raised to the Prophet ﷺ, also appears under this verse. At-Tabari and Ibn Kathir give it from al-Hasan and Qatadah with no Companion named, and Ibn Kathir calls it mursal; his one linked version, from Anas (RA), runs only through Sinan ibn Sa'd, whom Ibn Ma'in trusted and Ahmad and an-Nasa'i called munkar al-hadith. It is mentioned here by topic only and not used. None of the fetched commentaries attaches a graded hadith to 90:10, and none gives an occasion of revelation for it.",
+            "bn": "দুই নাজদ নিয়ে নবী ﷺ-এর নামে বর্ণিত একটি উক্তিও এ আয়াতের আলোচনায় আসে। তাবারী ও ইবন কাসীর এটি আনেন হাসান বসরী আর কাতাদা থেকে, মাঝে কোনো সাহাবীর নাম নেই, আর ইবন কাসীর একে মুরসাল বলেন। আনাস (রাঃ) থেকে তাঁর একমাত্র সংযুক্ত সূত্রটি চলে কেবল সিনান ইবন সা'দের মাধ্যমে। ইবন মাঈন তাঁকে নির্ভরযোগ্য বলেছেন, আর আহমাদ ও নাসাঈ বলেছেন মুনকারুল হাদীস। তাই এখানে শুধু বিষয়টির উল্লেখ রইল, ব্যবহার নয়। সংগৃহীত কোনো তাফসীর ৯০:১০ আয়াতের সঙ্গে মান নির্ধারিত কোনো হাদীস জোড়েনি, শানে নুযূলও দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing the Low Road",
+          "bn": "নিচের পথটাও চেনা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes his short note with a judgement on the whole list. These generous favours, he says, require of the servant that he fulfil Allah's rights, thank Allah for His favours, and not use them as help in disobeying Him. Then half a sentence turns the page: but this man did not do that. The gifts of 90:8 to 90:10, eyes, tongue, lips and the two roads, are not there to be admired. They are a debt to be paid in conduct.",
+            "bn": "সা'দী তাঁর ছোট আলোচনা শেষ করেন পুরো তালিকা নিয়ে একটি রায় দিয়ে। তাঁর কথায়, এত বড় বড় নিয়ামতের দাবি হলো বান্দা আল্লাহর হক আদায় করবে, তাঁর নিয়ামতের জন্য শুকরিয়া আদায় করবে, আর সেগুলোকে তাঁর নাফরমানির কাজে লাগাবে না। তারপর আধা বাক্যে পাতা উল্টে যায়: কিন্তু এই লোক তা করেনি। ৯০:৮ থেকে ৯০:১০ পর্যন্ত চোখ, জিহ্বা, ঠোঁট আর দুটি পথের যে দান, তা শুধু মুগ্ধ হয়ে দেখার জিনিস নয়। এ এমন ঋণ, যা শোধ করতে হয় আচরণ দিয়ে।"
+          },
+          {
+            "en": "It is worth pausing on what that makes of the knowledge of evil. As-Sa'di counts the showing of both roads among the favours of religion, and at-Tabari, defending the good-and-evil reading, calls guidance to the way of good one of the favours Allah counts on His servant. To know where the low road runs is part of the gift, because a pit that is marked can be stepped around. The danger the passage points to is not knowing too little. It is knowing, and turning aside anyway.",
+            "bn": "মন্দের জ্ঞানকে এ কথা কোথায় দাঁড় করায়, সেটা একটু ভেবে দেখার মতো। সা'দী দুই পথ দেখানোকে দ্বীনের নিয়ামতের মধ্যে গোনেন। আর তাবারী ভালো-মন্দের ব্যাখ্যার পক্ষে যুক্তি দিতে গিয়ে বলেন, কল্যাণের পথে হেদায়াত সেইসব নিয়ামতের একটি, যা আল্লাহ বান্দার সামনে গুনে দেখান। নিচের পথটা কোথা দিয়ে গেছে, তা জানাও দানেরই অংশ। যে গর্তে চিহ্ন দেওয়া আছে, তা পাশ কাটিয়ে যাওয়া যায়। এ আয়াতগুলো যে বিপদের দিকে ইঙ্গিত করে, তা কম জানার বিপদ নয়। বিপদ হলো জেনেশুনেও মুখ ফিরিয়ে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Standing at the Fork",
+          "bn": "মোড়ে দাঁড়িয়ে"
+        },
+        "p": [
+          {
+            "en": "The very next words are fa-la iqtahama al-'aqabah: yet he has not broken through the steep pass. The picture carries on from the najd. Both roads were shown on high ground, and the good one turns out to be a climb that has to be forced. What the pass is, and why it is steep, the verses from 90:12 onward explain. Here it is enough to see that the list of gifts ends at a fork, and the next sentence reports a refusal to climb.",
+            "bn": "ঠিক পরের কথাগুলো হলো ফালাক তাহামাল আকাবা: তবু সে দুর্গম গিরিপথে ঢুকে পড়েনি। নাজদের ছবিটা এখানে এসে আরও এগোয়। দুটি পথই দেখানো হয়েছিল উঁচু জমিনে, আর দেখা গেল ভালো পথটা এমন চড়াই, যাতে জোর খাটিয়ে উঠতে হয়। গিরিপথটা কী আর কেন তা এত খাড়া, ৯০:১২ থেকে পরের আয়াতগুলো তা খুলে বলে। এখানে এটুকু দেখাই যথেষ্ট যে দানের তালিকা শেষ হয় একটা মোড়ে এসে, আর পরের বাক্যেই খবর আসে, লোকটি চড়তে রাজি হয়নি।"
+          },
+          {
+            "en": "The man the passage describes boasted of wealth spent and thought no one saw him. The verse answers him and describes him; it licenses nothing against any living person or community. Its question points inward instead. Every reader has been shown the two roads in the same plain light, and every reader stands, most days, at some small fork between them. The verse does not ask whether the roads were visible. It treats that as settled, and leaves open only which one the feet will take.",
+            "bn": "এই আয়াতগুলো যে লোকটির কথা বলে, সে খরচ করা সম্পদ নিয়ে বড়াই করত, আর ভাবত তাকে কেউ দেখেনি। আয়াতটি তাকে জবাব দেয়, তার ছবি আঁকে। কিন্তু কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি দেয় না। এর প্রশ্ন বরং ভেতরের দিকে তাক করা। প্রত্যেক পাঠককে দুটি পথ দেখানো হয়েছে একই স্পষ্ট আলোয়। আর প্রায় প্রতিদিনই প্রত্যেকে কোনো না কোনো ছোট মোড়ে দাঁড়ান। পথ দুটি দেখা গিয়েছিল কি না, আয়াত তা জিজ্ঞেস করে না। ওটা মীমাংসিত ধরে নিয়ে শুধু খোলা রাখে, পা কোন পথে যাবে।"
+          }
+        ]
+      }
+    ]
+  },
   "90:12": {
     "sections": [
       {
