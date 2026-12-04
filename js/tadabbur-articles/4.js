@@ -4447,6 +4447,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:72": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Portrait Right After the Call",
+          "bn": "ডাকের ঠিক পরেই এক ছবি"
+        },
+        "p": [
+          {
+            "en": "Wa-inna minkum la-man la-yubatti'anna: and indeed, among you is one who will surely lag behind. In seventeen Arabic words the verse draws a man rather than giving an order. It comes straight after 4:71, where the believers were told to take their precautions and go forth in companies or all together. The very next thing the listener hears is that not everyone will go, and that one who stays will later find words for his staying. The portrait continues in 4:73, its pair, which shows the same man on a day when the news is good.",
+            "bn": "ওয়া ইন্না মিনকুম লামান লাইউবাত্তিআন্না: আর নিশ্চয়ই তোমাদের মধ্যে এমন লোক আছে, যে অবশ্যই পিছিয়ে থাকবে। আরবিতে সতেরোটি শব্দ। আয়াতটি কোনো আদেশ দেয় না, একজন মানুষের ছবি আঁকে। ঠিক আগের আয়াত ৪:৭১-এ মুমিনদের বলা হয়েছিল সতর্ক থাকতে, আর দলে দলে কিংবা সবাই মিলে বেরিয়ে পড়তে। এর পরপরই শ্রোতা শোনে, সবাই যাবে না। আর যে থেকে যাবে, পরে সে নিজের থেকে যাওয়ার পক্ষে কথাও খুঁজে নেবে। ছবিটা চলতে থাকে জোড়া আয়াত ৪:৭৩-এ, যেখানে একই লোককে দেখা যায় সুখবরের দিনে।"
+          },
+          {
+            "en": "At-Tabari reports from Mujahid, by two chains, that everything from this verse up to the promise of a great reward in 4:74 concerns the hypocrites. Those later verses, 4:74 to 4:76, answer this man with their own call and have their own reflections. This article stays with the seventeen words: the lagging, the oath inside the sentence, what among you means, and the strange gratitude of a man who was not there.",
+            "bn": "তাবারী দুটি সনদে মুজাহিদ থেকে বর্ণনা করেন: এই আয়াত থেকে ৪:৭৪-এর মহাপুরস্কারের প্রতিশ্রুতি পর্যন্ত সবই মুনাফিকদের নিয়ে। পরের আয়াতগুলো, ৪:৭৪ থেকে ৪:৭৬, নিজেদের ডাক দিয়ে এই লোকের জবাব দেয়। সেগুলোর আলোচনা আলাদা। এ লেখা থাকবে সতেরোটি শব্দের সঙ্গেই: পিছিয়ে থাকা, বাক্যের ভেতরে গাঁথা কসম, তোমাদের মধ্যে কথাটির মানে, আর যে লোক সেখানে ছিল না তার অদ্ভুত শোকর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Slow Himself, Slowing Others",
+          "bn": "নিজে পিছিয়ে, অন্যকেও পিছিয়ে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi starts with the word. Tabti'a and ibta' both mean lagging. The verb can stand alone, as in the question what kept you so long from us, and then it describes the man himself. It can also take an object: batta'tu fulanan, I held so-and-so back. Al-Qurtubi says both meanings are intended in the verse: they would sit back from going out, and they would make others sit back too. One verb carries two faults, the man who will not move and the man who stops others from moving.",
+            "bn": "কুরতুবী শুরু করেন শব্দটি দিয়ে। তাবতিআ আর ইবতা, দুটোরই মানে পিছিয়ে থাকা। ক্রিয়াটি কর্ম ছাড়াও বসে, যেমন প্রশ্ন করা হয়: আমাদের কাছে আসতে তোমার এত দেরি হলো কেন? তখন এটি লোকটির নিজের অবস্থা বোঝায়। আবার কর্ম নিয়েও বসে: বাত্তা'তু ফুলানান, অর্থাৎ আমি অমুককে আটকে রাখলাম। কুরতুবী বলেন, আয়াতে দুটো অর্থই উদ্দেশ্য। তারা নিজেরা বের হওয়া থেকে বসে থাকত, আর অন্যদেরও বসিয়ে রাখত। একটি ক্রিয়ার ভেতরে তাই দুটি দোষ: নিজে না নড়া, আর অন্যকে নড়তে না দেওয়া।"
+          },
+          {
+            "en": "Ibn Kathir reports Muqatil ibn Hayyan's gloss: he stays back from jihad. He then allows that both may be meant, the man lagging in himself and holding others back, as 'Abdullah ibn Ubayy did, and says this is the view of Ibn Jurayj and of Ibn Jarir, that is, at-Tabari. At-Tabari's own wording fits it: the hypocrite holds back those of you who obey him. Ibn Jurayj, in at-Tabari, says the hypocrite holds the Muslims back from striving in the way of Allah.",
+            "bn": "ইবন কাসীর মুকাতিল ইবন হাইয়ানের ব্যাখ্যা আনেন: সে জিহাদ থেকে পেছনে থেকে যায়। তারপর তিনি সম্ভাবনা রাখেন যে দুটোই উদ্দেশ্য হতে পারে: লোকটি নিজেও পিছিয়ে থাকে, অন্যদেরও আটকে রাখে, যেমনটা করত আবদুল্লাহ ইবন উবাই। তিনি বলেন, এটি ইবন জুরাইজ ও ইবন জারীর, অর্থাৎ তাবারীর মত। তাবারীর নিজের ভাষাও তা-ই বলে: মুনাফিক লোকটি তোমাদের মধ্যে যারা তার কথা শোনে, তাদের পিছিয়ে রাখে। তাবারীর বর্ণনায় ইবন জুরাইজ বলেন, মুনাফিক মুসলমানদের আল্লাহর পথে জিহাদ থেকে পিছিয়ে রাখে।"
+          },
+          {
+            "en": "Al-Baghawi glosses the verb as to stay back and to be heavy about going out, and names the man as 'Abdullah ibn Ubayy the hypocrite. The Muyassar holds both halves together: a group among you hangs back, sluggish, from going out to meet the enemy, and holds others back on purpose and with persistence. Al-Qurtubi also records that Mujahid, an-Nakha'i and al-Kalbi read la-yubti'anna, without the doubled letter, and he says the meaning is the same.",
+            "bn": "বাগাভী ক্রিয়াটির মানে করেন পেছনে থেকে যাওয়া আর বের হতে গড়িমসি করা। লোকটির নামও তিনি বলেন: মুনাফিক আবদুল্লাহ ইবন উবাই। মুয়াসসার দুটো দিক একসঙ্গে ধরে রাখে। তোমাদের মধ্যে একদল আছে, যারা শত্রুর মুখোমুখি হতে বের হওয়ায় ভারী পায়ে পিছিয়ে থাকে, আর জেনেবুঝে, জেদ ধরে অন্যদেরও আটকে রাখে। কুরতুবী আরও জানান, মুজাহিদ, নাখাঈ ও কালবী শব্দটি পড়েছেন লাইউবতিআন্না, তাশদীদ ছাড়া। তাঁর মতে অর্থ একই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Lams and a Hidden Oath",
+          "bn": "দুই লাম, এক লুকানো কসম"
+        },
+        "p": [
+          {
+            "en": "The sentence is built with unusual weight. At-Tabari explains that the first lam, in la-man, is the lam of emphasis that enters the predicate alongside inna, as when someone says: indeed in the house is one who will honour you. The second lam, in la-yubatti'anna, answers an oath, so the sense is: and among you, O people, is one who, by Allah, will surely lag behind. Al-Qurtubi agrees: the first is a lam of emphasis and the second a lam of oath, and the clause after man carries the meaning of an oath. Al-Baghawi likewise calls the lam of la-yubatti'anna a lam of oath.",
+            "bn": "বাক্যটিতে অস্বাভাবিক রকমের জোর। তাবারী ব্যাখ্যা করেন, লামান শব্দের প্রথম লামটি তাকীদের লাম, যা ইন্নার সঙ্গে খবরের উপর বসে। যেমন কেউ বলে: নিশ্চয়ই ঘরে এমন লোক আছে, যে তোমাকে সম্মান করবে। লাইউবাত্তিআন্না শব্দের দ্বিতীয় লামটি কসমের জবাব। তাই অর্থ দাঁড়ায়: হে লোকেরা, তোমাদের মধ্যে এমন একজন আছে, যে আল্লাহর কসম, অবশ্যই পিছিয়ে থাকবে। কুরতুবীও একমত। প্রথমটি তাকীদের লাম, দ্বিতীয়টি কসমের লাম, আর মান শব্দের পরের অংশটুকু কসমের অর্থ বহন করে। বাগাভীও লাইউবাত্তিআন্নার লামকে কসমের লাম বলেন।"
+          },
+          {
+            "en": "Read plainly, the listener is not left to wonder whether such a man stands in the ranks; his presence is affirmed twice over before a word of his is reported. Yet the verse gives no name. It gives a habit of speech, the sentence he will say when the news is bad, and a habit of speech is something every listener can check in himself.",
+            "bn": "সোজা করে পড়লে, কাতারে এমন লোক আছে কি না, তা নিয়ে শ্রোতাকে আর ভাবতে হয় না। তার একটি কথাও উদ্ধৃত করার আগে তার উপস্থিতি দুবার জোর দিয়ে বলা হয়ে গেছে। তবু আয়াতে কোনো নাম নেই। আছে কথা বলার একটা অভ্যাস, খারাপ খবর এলে যে বাক্যটা সে বলবে। আর কথার অভ্যাস এমন জিনিস, যা প্রত্যেক শ্রোতা নিজের ভেতরে মিলিয়ে দেখতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Among You, in What Sense?",
+          "bn": "তোমাদের মধ্যে, কোন অর্থে?"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators fetched here read the man as a hypocrite. Ibn Kathir reports from Mujahid and others that the verse came down about the hypocrites. At-Tabari explains among you as of your number and your people: a man who makes himself look like you and shows that he belongs to your call and your religion, while he is a hypocrite. Al-Baghawi says among you was said because they shared with the believers in kind, in lineage and in professing Islam, not in the reality of faith.",
+            "bn": "এখানে যে তাফসীরগুলো দেখা হয়েছে, তার বেশিরভাগ লোকটিকে মুনাফিক হিসেবে পড়ে। ইবন কাসীর মুজাহিদ ও আরও অনেকের সূত্রে জানান, আয়াতটি নাযিল হয়েছিল মুনাফিকদের ব্যাপারে। তাবারী তোমাদের মধ্যে কথাটির মানে করেন: তোমাদের দলভুক্ত ও তোমাদের কওমের লোক। সে তোমাদের মতো সাজে, দেখায় যে সে তোমাদের দাওয়াত আর তোমাদের দ্বীনের লোক, অথচ সে মুনাফিক। বাগাভী বলেন, তোমাদের মধ্যে বলা হয়েছে কারণ তারা মুমিনদের সঙ্গে জাতে, বংশে আর মুখে ইসলাম প্রকাশে শরিক ছিল, ঈমানের হাকীকতে নয়।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same reading: your insiders and your kind, who displayed their faith to you. Outwardly the hypocrites were counted among the Muslims, he says, because the rulings of Islam were applied to them. He records a second view, introduced with it was said: some believers are meant, since Allah addressed them as among you, yet in 9:56 says of hypocrites, and they are not of you. He rejects it as against the flow and plain sense of the passage, and calls the hypocrite reading the majority's and the correct one, if Allah wills: such words come only from a hypocrite.",
+            "bn": "কুরতুবীও একই কথা বলেন: তোমাদের ভেতরের লোক, তোমাদের জাতের লোক, যারা তোমাদের সামনে ঈমান প্রকাশ করেছে। তাঁর মতে বাহ্যিকভাবে মুনাফিকরা মুসলমানদের মধ্যেই গণ্য হতো, কারণ মুসলমানদের বিধান তাদের উপরও চালু ছিল। 'বলা হয়' দিয়ে তিনি দ্বিতীয় একটি মত আনেন: এখানে কিছু মুমিনের কথা বলা হয়েছে, কারণ আল্লাহ তাদের তোমাদের মধ্যে বলে সম্বোধন করেছেন, অথচ ৯:৫৬ আয়াতে মুনাফিকদের সম্পর্কে বলেছেন, তারা তোমাদের অন্তর্ভুক্ত নয়। কুরতুবী মতটি নাকচ করেন, কারণ আলোচনার ধারা আর বাহ্যিক অর্থ তা মানে না। মুনাফিক হওয়ার ব্যাখ্যাকে তিনি জমহুরের মত বলেন, আর বলেন, ইনশাআল্লাহ এটিই সঠিক। তাঁর যুক্তি, এমন কথা মুনাফিক ছাড়া কারও মুখ থেকে বের হয় না।"
+          },
+          {
+            "en": "As-Sa'di reads it the other way: Allah now tells of believers weak in faith, sluggish about jihad, whose lagging is a heaviness born of weakness, faintness and cowardice. Holding others back he gives as a second view, which would make them hypocrites. He prefers the first for two reasons: among you addresses the believers, and 4:73 says as if there had been no affection between you and him, while Allah has cut affection between believers and all disbelievers, hypocrites included. He adds that believers are of two kinds, the truthful and the weak, pointing to 49:14. Both readings stand here.",
+            "bn": "সা'দী পড়েন উল্টো দিক থেকে। তাঁর মতে এবার আল্লাহ এমন মুমিনদের কথা জানাচ্ছেন যাদের ঈমান দুর্বল, যারা জিহাদে গড়িমসি করে। তাদের পিছিয়ে থাকা দুর্বলতা, হীনবল আর ভীরুতা থেকে জন্মানো ভার। অন্যকে আটকে রাখার ব্যাখ্যাটি তিনি আনেন দ্বিতীয় মত হিসেবে, যাতে তারা হয় মুনাফিক। প্রথম মতটি তাঁর কাছে উত্তম দুই কারণে। এক, তোমাদের মধ্যে কথাটি মুমিনদের সম্বোধন। দুই, ৪:৭৩ বলে, যেন তোমাদের ও তার মধ্যে কোনো ভালোবাসাই ছিল না। অথচ মুশরিক হোক বা মুনাফিক, সব কাফিরের সঙ্গে মুমিনদের ভালোবাসার বাঁধন আল্লাহ কেটে দিয়েছেন। তিনি আরও বলেন, মুমিন দুই রকম, সত্যনিষ্ঠ আর দুর্বল, আর ৪৯:১৪ আয়াতের দিকে ইঙ্গিত করেন। দুটো ব্যাখ্যাই এখানে পাশাপাশি থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Present, Not Martyred",
+          "bn": "শাহীদ মানে এখানে হাজির"
+        },
+        "p": [
+          {
+            "en": "Fa-in asabatkum musibatun: then if a misfortune strikes you. At-Tabari spells it out as a defeat, or killing or wounds from your enemy. In his collection of reports Ibn Zayd says simply defeat, and Ibn Jurayj says the enemy's killing of Muslims. Al-Qurtubi and al-Baghawi both write killing and defeat. Ibn Kathir and as-Sa'di both add that when the enemy prevails, it is for a wisdom Allah has in it.",
+            "bn": "ফাইন আসাবাতকুম মুসীবাহ: তারপর যদি তোমাদের উপর কোনো বিপদ আসে। তাবারী খুলে বলেন: পরাজয়, কিংবা শত্রুর হাতে নিহত বা আহত হওয়া। তাঁর সংকলিত বর্ণনায় ইবন যায়দ শুধু বলেন, পরাজয়। ইবন জুরাইজ বলেন, শত্রুর হাতে মুসলমানদের নিহত হওয়া। কুরতুবী ও বাগাভী দুজনেই লেখেন, হত্যা ও পরাজয়। ইবন কাসীর ও সা'দী দুজনেই যোগ করেন, শত্রু যখন জয়ী হয়, তাতেও আল্লাহর কোনো হিকমত থাকে।"
+          },
+          {
+            "en": "Then his sentence: qad an'ama Allahu 'alayya idh lam akun ma'ahum shahida. Shahid here does not mean martyr. Al-Baghawi glosses it as hadir, present in that expedition, so that what struck them would have struck me. The Muyassar has the same: since I was not present with those to whom happened what I dislike for myself. Ibn Kathir: since I did not attend the fighting with them. At-Tabari completes the thought the man leaves unsaid: so that wounds or pain or death would have reached me.",
+            "bn": "তারপর তার বাক্য: কাদ আনআমাল্লাহু আলাইয়্যা ইয লাম আকুন মাআহুম শাহীদা। শাহীদ শব্দের মানে এখানে শহীদ নয়। বাগাভী এর ব্যাখ্যা দেন হাযির, অর্থাৎ সেই অভিযানে উপস্থিত, যাতে তাদের যা ঘটেছে আমারও তা ঘটত। মুয়াসসারেও একই কথা: কারণ আমি ওদের সঙ্গে হাজির ছিলাম না, যাদের উপর এমন কিছু ঘটেছে যা আমি নিজের জন্য অপছন্দ করি। ইবন কাসীর বলেন: কারণ আমি তাদের সঙ্গে যুদ্ধের ময়দানে হাজির হইনি। লোকটি যে কথা মুখে আনে না, তাবারী সেটুকু পূর্ণ করে দেন: তাহলে আমারও আঘাত, কষ্ট বা মৃত্যু হতো।"
+          },
+          {
+            "en": "Ibn Kathir then turns the sentence over. The man counts his absence among Allah's favours to him, he writes, and does not know what reward he missed: the reward of patience, or of martyrdom had he been killed. So the very thing he thanks Allah for sparing him is, in Ibn Kathir's account, the thing he lost.",
+            "bn": "এরপর ইবন কাসীর বাক্যটাকে উল্টে দেখান। তিনি লেখেন, লোকটি নিজের অনুপস্থিতিকে আল্লাহর নিয়ামতের মধ্যে গণ্য করে। অথচ সে জানে না কোন সওয়াব তার হাতছাড়া হলো: সবরের সওয়াব, কিংবা নিহত হলে শাহাদাতের সওয়াব। অর্থাৎ যে জিনিস থেকে বেঁচে যাওয়ার জন্য সে আল্লাহর শোকর করছে, ইবন কাসীরের বর্ণনায় সেটাই তার হারানো জিনিস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks on a Denier's Tongue",
+          "bn": "অস্বীকারকারীর মুখে শোকর"
+        },
+        "p": [
+          {
+            "en": "Two early voices in at-Tabari name the sentence for what it is. Qatada says: this is the word of a denier. Ibn Jurayj says: this is the word of a man who gloats. At-Tabari draws them together. The man was pleased at having stayed away from you, gloating over you, because he doubts the reward Allah promised the believers for what befalls them in His way, and doubts His warning too. So he neither hopes for a reward nor fears a punishment.",
+            "bn": "তাবারীর সংকলনে দুটি প্রাচীন কণ্ঠ বাক্যটিকে তার আসল নামে ডাকে। কাতাদা বলেন, এটা অস্বীকারকারীর কথা। ইবন জুরাইজ বলেন, এটা অন্যের বিপদে খুশি হওয়া লোকের কথা। তাবারী দুটোকে এক জায়গায় আনেন। তোমাদের থেকে দূরে থাকতে পেরে লোকটি খুশি হয়েছিল, তোমাদের বিপদে মনে মনে উল্লাস করছিল। কারণ আল্লাহর পথে মুমিনদের উপর যা আসে তার বিনিময়ে আল্লাহ যে প্রতিদানের ওয়াদা দিয়েছেন, তাতে তার সন্দেহ আছে, তাঁর সতর্কবাণীতেও সন্দেহ আছে। তাই সে সওয়াবের আশাও রাখে না, শাস্তির ভয়ও করে না।"
+          },
+          {
+            "en": "The Muyassar catches his tone in a single word: he says it mustabshiran, cheered, as though at good news. His sentence is pious in form. He names Allah, uses the vocabulary of favour, and presents himself as protected. As-Sa'di explains how such a man comes to say it: out of the weakness of his understanding and his faith, he saw sitting back from the effort in which that misfortune fell as a blessing. The words of gratitude are real; what they are attached to is the problem.",
+            "bn": "মুয়াসসার এক শব্দে তার সুরটা ধরে ফেলে: সে কথাটা বলে মুসতাবশিরান, অর্থাৎ যেন সুখবর পেয়েছে এমন খুশি মনে। বাইরের দিক থেকে তার বাক্যটা দ্বীনদারের বাক্য। আল্লাহর নাম আছে, অনুগ্রহের শব্দ আছে, নিজেকে সে দেখায় আল্লাহর হেফাজতে থাকা লোক হিসেবে। এমন লোক কীভাবে এ কথা বলে, সা'দী তা ব্যাখ্যা করেন। বুদ্ধি আর ঈমানের দুর্বলতার কারণে, যে প্রচেষ্টার মধ্যে ওই বিপদ এসেছিল, তা থেকে বসে থাকাকেই সে নিয়ামত মনে করেছে। শোকরের শব্দগুলো সত্যিকারের। সমস্যা হলো, শব্দগুলো সে জুড়েছে কোন জিনিসের সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heaviest at Night and Dawn",
+          "bn": "এশা আর ফজরের ভার"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched here attaches a hadith to this verse as its occasion. Al-Qurtubi instead points to a narration that looks towards it, which the imams relate from Abu Hurayra (RA) about the hypocrites. In al-Bukhari's Sahih (657), Abu Hurayra reports that the Prophet ﷺ said: 'No prayer is heavier upon the hypocrites than the Fajr and the 'Isha' prayers, and if they knew what is in them, they would have attended them, even if crawling.'",
+            "bn": "এখানে দেখা কোনো তাফসীরই এ আয়াতের শানে নুযূল হিসেবে কোনো হাদীস জুড়ে দেয়নি। কুরতুবী বরং এমন এক বর্ণনার দিকে ইঙ্গিত করেন, যার দৃষ্টি এ আয়াতের দিকে। ইমামগণ তা আবু হুরায়রা (রাঃ) থেকে মুনাফিকদের সম্পর্কে বর্ণনা করেছেন। সহীহ বুখারীতে (৬৫৭) আবু হুরায়রা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: 'মুনাফিকদের উপর ফজর আর এশার চেয়ে ভারী কোনো নামায নেই। এ দুটিতে কী আছে তা যদি তারা জানত, তবে হামাগুড়ি দিয়ে হলেও আসত।'"
+          },
+          {
+            "en": "The report continues: 'Certainly, I felt the urge to order the mu'adhdhin so that he would pronounce the iqama, then order a man to lead the people, then take a flame of fire so that I burn the houses upon those who had not left for the prayer yet.' It is a general narration, not attached to this verse; al-Qurtubi sets it beside the verse for a likeness. Al-Bukhari gives no separate grading.",
+            "bn": "একই বর্ণনায় এরপর আছে: 'আমার ইচ্ছা হয়েছিল, মুয়াযযিনকে বলি যেন সে ইকামত দেয়, তারপর একজনকে লোকদের ইমামতি করতে বলি, তারপর আগুনের মশাল নিয়ে তাদের ঘর জ্বালিয়ে দিই, যারা এখনো নামাযের জন্য বের হয়নি।' এটি সাধারণ বর্ণনা, এ আয়াতের সঙ্গে জোড়া নয়। কুরতুবী সাদৃশ্যের জন্য একে আয়াতের পাশে রেখেছেন। বুখারী আলাদা কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "Al-Qurtubi also quotes another version, which Muslim records (651): if one of them knew he would find a fat bone, he would attend it, meaning the 'Isha' prayer. His gloss is the point of the comparison. Were something of this world to appear that they could take, and be sure of, they would rush to it. The prayer at night and the expedition share a shape: the cost is felt now and the reward is unseen. The man of 4:72 weighs both in the same way. The narration's if they knew names exactly what he lacks.",
+            "bn": "কুরতুবী আরেকটি বর্ণনাও আনেন, যা মুসলিম সংকলন করেছেন (৬৫১): তাদের কেউ যদি জানত যে সে একটা মাংসল হাড় পাবে, তবে সে এতে হাজির হতো, অর্থাৎ এশার নামাযে। তুলনার মূল কথাটা তাঁর ব্যাখ্যাতেই। দুনিয়ার কোনো জিনিস যদি চোখের সামনে ঝলক দিত, যা তারা নিতে পারবে আর যার ব্যাপারে নিশ্চিত, তারা ছুটে যেত। রাতের নামায আর অভিযানের গড়ন একই: খরচটা টের পাওয়া যায় এখনই, প্রতিদান থাকে চোখের আড়ালে। ৪:৭২-এর লোকটি দুটোকে একই পাল্লায় মাপে। হাদীসের 'যদি তারা জানত' কথাটিই ঠিক সেই জিনিসের নাম, যা তার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Counts as the Favour",
+          "bn": "আসল নিয়ামত কোনটা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di supplies the verse's hinge. The man did not know, he writes, that the true blessing is being granted success in this great act of obedience, by which faith grows strong, the servant is kept safe from punishment and loss, and gains a great reward and the pleasure of the Generous, the Giver. As for sitting back, even if he rests a little, long weariness and great pains follow it, and he misses what those who strove attain. The quarrel is not over whether to thank Allah, but over what to thank Him for.",
+            "bn": "আয়াতের মূল কথাটা ধরিয়ে দেন সা'দী। তিনি লেখেন, লোকটি জানত না যে আসল নিয়ামত হলো এই বড় আনুগত্যের তাওফীক পাওয়া। এর মাধ্যমেই ঈমান মজবুত হয়, বান্দা শাস্তি আর ক্ষতি থেকে বাঁচে, আর পায় বিশাল সওয়াব ও মহান দাতার সন্তুষ্টি। আর বসে থাকা? সে কিছুক্ষণ আরাম পেলেও এর পেছনে আসে দীর্ঘ ক্লান্তি আর বড় বড় কষ্ট। যারা চেষ্টা করেছে, তারা যা পায়, তাও সে হারায়। তাই প্রশ্নটা আল্লাহর শোকর করা নিয়ে নয়, কীসের জন্য শোকর করা হচ্ছে তা নিয়ে।"
+          },
+          {
+            "en": "For a reader today the test sits in ordinary places. A shared duty is called for, in a family, a masjid or a neighbourhood, and someone finds a reason not to come. When it goes badly, the absent feel relief before sorrow, and may dress that relief in pious words. The verse asks me to listen to my own sentences: which escapes have I called favours? Its neighbour 4:77, on a party who asked why fighting was written for them, has its own reading.",
+            "bn": "আজকের পাঠকের জন্য পরীক্ষাটা থাকে সাধারণ জায়গায়। পরিবারে, মসজিদে বা পাড়ায় সবাই মিলে কোনো দায়িত্ব পালনের ডাক আসে, আর কেউ একজন না আসার একটা কারণ খুঁজে নেয়। কাজটা খারাপ দিকে গড়ালে অনুপস্থিত লোকটি আগে স্বস্তি পায়, কষ্ট পায় পরে, এমনকি সেই স্বস্তিকে দ্বীনি শব্দে মুড়েও দেয়। আয়াতটি আমাকে বলে নিজের বাক্যগুলো কান পেতে শুনতে: কোন কোন রেহাইকে আমি নিয়ামত বলেছি? প্রতিবেশী আয়াত ৪:৭৭, যেখানে একদল জিজ্ঞেস করে কেন তাদের উপর লড়াই ফরয করা হলো, তার আলোচনা আলাদা।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes a man in Madinah, in that time, whom the commentators read as a hypocrite or as a believer weak in faith. It licenses nothing against any living person or community. It is not a label to pin on a neighbour or a rival, and it carries no present-day political or military application. What it offers is a description of a stance that any heart can slide into, and so the only person it permits me to examine is myself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সেই যুগের মদীনার এক লোকের বর্ণনা দেয়, যাকে তাফসীরকারেরা পড়েছেন মুনাফিক হিসেবে, কিংবা দুর্বল ঈমানের মুমিন হিসেবে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে আয়াতটি কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী বা প্রতিপক্ষের গায়ে লাগিয়ে দেওয়ার মতো তকমা এটা নয়। আজকের কোনো রাজনৈতিক বা সামরিক কাজে এর কোনো প্রয়োগও নেই। এটা এমন এক মনোভাবের বর্ণনা, যেদিকে যে কোনো হৃদয় গড়িয়ে যেতে পারে। তাই এ আয়াত দিয়ে আমি কেবল একজনকেই যাচাই করতে পারি: নিজেকে।"
+          }
+        ]
+      }
+    ]
+  },
   "4:74-76": {
     "sections": [
       {

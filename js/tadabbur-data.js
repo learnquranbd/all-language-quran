@@ -42423,6 +42423,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take on only what you can carry with justice, and where you fear you will wrong someone who depends on you, choose the lighter load.",
     "lessonBn": "যতটুকু ইনসাফের সঙ্গে বইতে পারবেন, ততটুকুই কাঁধে নিন। আর যেখানে ভয় হয় যে আপনার উপর নির্ভরশীল কারও প্রতি জুলুম হয়ে যাবে, সেখানে হালকা বোঝাটাই বেছে নিন।"
+  },
+  "4:72": {
+    "reflectionEn": "The call has gone out: take your precautions, and go forth in companies or all together. One man finds a reason to stay behind. Then news comes back of a defeat, of the wounded and the dead, and he says: Allah has favoured me, since I was not there with them. He speaks the language of gratitude, and he means it. That is what makes the verse uncomfortable. It is possible to thank Allah for the very thing that kept me from Him, and to call my own absence a mercy. The verse does not ask me to point at anyone. It asks what I count as a blessing: the comfort I kept, or the obedience I was given the chance to do.",
+    "reflectionBn": "ডাক এসে গেছে: সতর্ক হও, দলে দলে বা সবাই একসঙ্গে বেরিয়ে পড়ো। একজন লোক কোনো একটা অজুহাত খুঁজে নিয়ে পেছনে থেকে যায়। তারপর খবর আসে, পরাজয় হয়েছে, কেউ আহত, কেউ নিহত। সে বলে, আল্লাহ আমার উপর অনুগ্রহ করেছেন, আমি তো ওদের সঙ্গে ছিলাম না। মুখে শোকরের ভাষা, আর মনেও সে সত্যিই তা-ই ভাবে। আয়াতটা অস্বস্তি জাগায় ঠিক এখানেই। যে জিনিস আমাকে আল্লাহর কাজ থেকে দূরে রাখল, তার জন্যই আল্লাহকে ধন্যবাদ দেওয়া যায়। নিজের অনুপস্থিতিকে রহমত বলে চালিয়ে দেওয়া যায়। আয়াতটি কারও দিকে আঙুল তুলতে বলে না। সে আমাকেই জিজ্ঞেস করে: আমি নিয়ামত গুনি কোনটাকে? যে আরাম বাঁচিয়ে রাখলাম সেটাকে, নাকি যে আনুগত্যের সুযোগ পেয়েছিলাম সেটাকে?",
+    "pointsEn": [
+      "What have I recently thanked Allah for escaping that was really a chance to serve Him?",
+      "When others carry a shared burden and it goes badly, is my first feeling sorrow for them or relief for myself?",
+      "Do I only slow myself down, or have my words also made someone else slower to do good?",
+      "Which act of obedience do I keep putting off until I am sure it will cost me nothing?",
+      "How would my list of blessings change if being enabled to obey stood at the top of it?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কোন জিনিস থেকে রেহাই পেয়ে আমি আল্লাহর শোকর করেছি, যা আসলে ছিল তাঁর কাজ করার একটা সুযোগ?",
+      "সবাই মিলে যে বোঝা বইছে, তা যখন খারাপ দিকে গড়ায়, আমার প্রথম অনুভূতি কী হয়: তাদের জন্য কষ্ট, নাকি নিজের জন্য স্বস্তি?",
+      "আমি কি শুধু নিজেকেই পিছিয়ে রাখি, নাকি আমার কথায় অন্য কেউও ভালো কাজে ঢিলে হয়ে পড়েছে?",
+      "কোন আমলটা আমি বারবার পিছিয়ে দিই, যতক্ষণ না নিশ্চিত হই যে এতে আমার কিছুই খরচ হবে না?",
+      "আনুগত্যের তাওফীক পাওয়াকে যদি নিয়ামতের তালিকার একেবারে উপরে রাখি, তালিকাটা কেমন বদলে যায়?"
+    ],
+    "lessonEn": "Count being enabled to obey as the real blessing, and never thank Allah for an escape that kept you from doing good alongside others.",
+    "lessonBn": "আনুগত্যের তাওফীক পাওয়াকেই আসল নিয়ামত মনে করুন, আর যে রেহাই আপনাকে অন্যদের সঙ্গে ভালো কাজ থেকে দূরে রেখেছে, তার জন্য কখনো আল্লাহর শোকর করবেন না।"
   }
 };
 
