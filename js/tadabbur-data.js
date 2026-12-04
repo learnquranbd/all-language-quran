@@ -41205,6 +41205,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the dark settles, name what you fear and hand it to Allah in words, seeking refuge from its evil rather than dreading the night itself.",
     "lessonBn": "আঁধার যখন ছেয়ে যায়, ভয়ের নাম ধরে মুখের কথায় তা আল্লাহর কাছে সোপর্দ করুন। রাতকে ভয় না করে আশ্রয় চান তার ভেতরের অনিষ্ট থেকে।"
+  },
+  "105:1": {
+    "reflectionEn": "The surah opens with a question that expects a yes: have you not seen how your Lord dealt with the companions of the elephant? The one first addressed had not yet been born when it happened, and still the word is seen, because some knowledge is as sure as sight. An army had come to pull down a House, bringing an animal larger than anything the Arabs had faced. The verse does not open with the army's size. It opens with your Lord, and with how He dealt with them. The question still reaches every reader. What have I been told so often, and so surely, that I should count it as seen? And which plan in my life have I measured against the wrong power?",
+    "reflectionBn": "সূরাটি শুরু হয় এমন এক প্রশ্ন দিয়ে, যার উত্তর হ্যাঁ ছাড়া আর কিছু হয় না: তুমি কি দেখনি, তোমার রব হাতিওয়ালাদের সঙ্গে কেমন আচরণ করেছিলেন? যাঁকে প্রথম সম্বোধন করা হচ্ছে, ঘটনার সময় তাঁর জন্মই হয়নি। তবু শব্দটা দেখা, কারণ কিছু জানা চোখে দেখার মতোই নিশ্চিত। একটা বাহিনী এসেছিল একটি ঘর ভেঙে ফেলতে, সঙ্গে এনেছিল এমন এক প্রাণী, যার মতো বড় কিছুর মুখোমুখি আরবরা কখনো হয়নি। আয়াতটি কিন্তু বাহিনীর আকার দিয়ে শুরু হয় না। শুরু হয় আপনার রবকে দিয়ে, আর তিনি তাদের সঙ্গে কী করেছিলেন তা দিয়ে। প্রশ্নটা আজও প্রত্যেক পাঠকের কাছে পৌঁছায়। কোন কথা আমি এত বার, এত নিশ্চিতভাবে শুনেছি যে তাকে দেখা বলেই ধরা উচিত? আর জীবনের কোন পরিকল্পনা আমি ভুল শক্তির সঙ্গে মেপে দেখেছি?",
+    "pointsEn": [
+      "Which of Allah's past dealings do I know as surely as if I had seen them, yet live as though I had never heard of them?",
+      "When something large comes against what I hold sacred, do I look first at its size or at my Lord?",
+      "Do I guard what is truly mine to guard, and leave to Allah what only He can protect?",
+      "What harm was turned away from me before I was old enough to understand it, and have I ever thanked Him for it?",
+      "When I read how my Lord dealt with a people, do I read as a learner or as a spectator who feels safely outside the story?"
+    ],
+    "pointsBn": [
+      "আল্লাহ অতীতে যা করেছেন, তার কোনটা আমি চোখে দেখার মতো নিশ্চিত জানি, অথচ চলি এমনভাবে যেন কখনো শুনিইনি?",
+      "আমার কাছে পবিত্র কোনো কিছুর বিরুদ্ধে বড় কিছু এগিয়ে এলে আমি আগে কী দেখি, তার আকার, নাকি আমার রবকে?",
+      "যা সত্যিই আমার রক্ষা করার দায়িত্ব, তা কি আমি রক্ষা করি? আর যা কেবল তিনিই রক্ষা করতে পারেন, তা কি তাঁর হাতে ছেড়ে দিই?",
+      "বোঝার বয়স হওয়ার আগেই কোন বিপদ আমার কাছ থেকে সরিয়ে দেওয়া হয়েছিল? তার জন্য কি কখনো তাঁর শুকরিয়া আদায় করেছি?",
+      "রব কোনো জাতির সঙ্গে কেমন আচরণ করেছিলেন, তা পড়ার সময় আমি কি শিক্ষার্থীর মতো পড়ি, নাকি নিজেকে কাহিনির বাইরে নিরাপদ ভাবা দর্শকের মতো?"
+    ],
+    "lessonEn": "The question expects a yes: what your Lord did to the companions of the elephant is known as surely as sight, so measure every plan against Him.",
+    "lessonBn": "প্রশ্নটার উত্তর হ্যাঁ: হাতিওয়ালাদের সঙ্গে আপনার রব যা করেছিলেন, তা চোখে দেখার মতোই নিশ্চিত জানা। তাই যেকোনো পরিকল্পনাকে তাঁর সামনে রেখে মাপুন।"
   }
 };
 

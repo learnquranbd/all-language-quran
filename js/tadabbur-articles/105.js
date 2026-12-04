@@ -11,6 +11,166 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "105:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question Asking for Yes",
+          "bn": "হ্যাঁ শুনতে চাওয়া প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Alam tara kayfa fa'ala rabbuka bi-ashab al-fil: have you not seen how your Lord dealt with the companions of the elephant? The surah opens with a question, and al-Qurtubi says what kind. The wording is a question, he writes, and the meaning is affirmation: the hearer is not asked for news but brought to admit what he already knows. For tara he gives three glosses: have you not been told; or, as some say, have you not known; while Ibn 'Abbas said, have you not heard.",
+            "bn": "আলাম তারা কাইফা ফাআলা রাব্বুকা বিআসহাবিল ফীল: তুমি কি দেখনি, তোমার রব হাতিওয়ালাদের সঙ্গে কেমন আচরণ করেছিলেন? সূরা শুরু হয় একটি প্রশ্ন দিয়ে, আর প্রশ্নটা কোন ধরনের, কুরতুবী তা বলে দেন। শব্দে এটা প্রশ্ন, কিন্তু অর্থে স্বীকার করিয়ে নেওয়া। শ্রোতার কাছে খবর চাওয়া হচ্ছে না, তাকে দিয়ে মানিয়ে নেওয়া হচ্ছে যা সে আগে থেকেই জানে। তারা শব্দের তিনটি ব্যাখ্যা তিনি দেন: তোমাকে কি জানানো হয়নি; কারও মতে, তুমি কি জানো না; আর ইবন আব্বাস (রাঃ) বলেছেন, তুমি কি শোনোনি।"
+          },
+          {
+            "en": "The address, al-Qurtubi goes on, is to the Prophet ﷺ but general, as if the hearers were told: have you not seen what I did to the companions of the elephant? You did see it, and you knew the place of My favour on you, so why do you not believe? At-Tabari takes the seeing inward: have you not looked, Muhammad, with the eye of your heart, and so seen how your Lord dealt with them?",
+            "bn": "কুরতুবী আরও বলেন, সম্বোধন নবী ﷺ-কে, কিন্তু কথাটা সবার জন্য। যেন শ্রোতাদের বলা হচ্ছে: হাতিওয়ালাদের সঙ্গে আমি যা করেছি, তোমরা কি দেখনি? তোমরা তো দেখেছ, তোমাদের উপর আমার অনুগ্রহ কোথায়, তাও চিনেছ। তাহলে ঈমান আনছ না কেন? তাবারী দেখাকে নিয়ে যান ভেতরের দিকে: হে মুহাম্মাদ, তুমি কি অন্তরের চোখ দিয়ে তাকাওনি, আর সে চোখে দেখোনি তোমার রব তাদের সঙ্গে কী করেছিলেন?"
+          },
+          {
+            "en": "The shorter commentaries keep to the same line. Al-Muyassar renders the opening as have you not known, O Messenger, and names the companions of the elephant as Abraha the Abyssinian and his army, who wanted to destroy the blessed Ka'ba. As-Sa'di widens what was there to be seen: in what Allah did to them, have you not seen His power and the greatness of His affair, His mercy to His servants, the proofs of His oneness, and the truthfulness of His Messenger Muhammad ﷺ?",
+            "bn": "ছোট তাফসীরগুলোও একই পথে চলে। মুয়াসসার শুরুর কথাটার অর্থ করে: হে রাসূল, তুমি কি জানো না? হাতিওয়ালাদের পরিচয়ও দেয়: হাবশি আবরাহা আর তার বাহিনী, যারা বরকতময় কাবা ধ্বংস করতে চেয়েছিল। সা'দী দেখার পরিধি বাড়িয়ে দেন। আল্লাহ তাদের সঙ্গে যা করেছেন, তার মধ্যে কি তুমি দেখোনি তাঁর কুদরত আর মহিমা, বান্দাদের প্রতি তাঁর রহমত, তাঁর একত্বের প্রমাণ, আর তাঁর রাসূল মুহাম্মাদ ﷺ-এর সত্যতা?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen Before He Was Born",
+          "bn": "জন্মের আগের ঘটনা, তবু দেখা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an raises the obvious difficulty: the event took place before the Prophet's ﷺ birth, so he did not witness it with his own eyes. Its answer is that the incident was so widely known that it was as if he had seen it, and knowledge that certain is called ru'ya, seeing. Al-Qurtubi relays from 'our scholars' a related point: when the Prophet ﷺ recited this surah, many in Makka had witnessed the event, hence the words, have you not seen.",
+            "bn": "মাআরিফুল কুরআন স্পষ্ট প্রশ্নটা তোলে। ঘটনাটি ঘটেছিল নবী ﷺ-এর জন্মের আগে, তাই নিজের চোখে তিনি তা দেখেননি। জবাব হলো, ঘটনাটা এত ব্যাপকভাবে জানা ছিল যে মনে হতো তিনি নিজেই দেখেছেন, আর এমন নিশ্চিত জানাকে বলা হয় রুইয়া, অর্থাৎ দেখা। কুরতুবী 'আমাদের আলেমগণ'-এর বরাতে কাছাকাছি একটা কথা আনেন। নবী ﷺ যখন এ সূরা তিলাওয়াত করেন, মক্কায় তখন অনেকেই ছিলেন যাঁরা ঘটনাটা চোখে দেখেছিলেন। সে কারণেই বলা হয়েছে: তুমি কি দেখনি।"
+          },
+          {
+            "en": "The commentators also relay reports that traces of the event outlived it. Al-Qurtubi gives 'A'isha, young as she was, as saying she saw the elephant's leader and driver blind and asking people for food; Ma'arif, through Ibn Ishaq, adds her sister Asma'. Al-Qurtubi also relays 'Attab ibn Asid, who met the two blind and crippled, and Abu Salih, who saw some of those stones in the house of Umm Hani'. The sources grade none of these reports.",
+            "bn": "ঘটনার চিহ্ন যে ঘটনার পরেও টিকে ছিল, তাফসীরকারেরা এমন কিছু বর্ণনাও আনেন। কুরতুবীর বর্ণনায় আয়েশা (রাঃ), অল্প বয়সেই, হাতির পথপ্রদর্শক আর চালককে অন্ধ অবস্থায় মানুষের কাছে খাবার চাইতে দেখেছিলেন। মাআরিফুল কুরআন ইবন ইসহাকের সূত্রে তাঁর বোন আসমা (রাঃ)-এর নামও যোগ করে। কুরতুবী আরও আনেন আত্তাব ইবন আসীদ (রাঃ)-এর কথা, তিনি ওই দুজনকে অন্ধ ও পঙ্গু অবস্থায় পেয়েছিলেন। আর আবু সালিহ উম্মে হানী (রাঃ)-এর ঘরে সেই পাথরের কিছু দেখেছিলেন। সূত্রগুলো এর কোনো বর্ণনারই মান যাচাই করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How, and Why One Elephant",
+          "bn": "কেমন করে, আর হাতি কেন একটি"
+        },
+        "p": [
+          {
+            "en": "Kayfa, how, carries weight of its own. Al-Qurtubi notes that it is governed by fa'ala, dealt, and not by alam tara, because it keeps the sense of a question. The verse points the hearer not only to the fact that something happened but to the manner of it, how the Lord dealt with them. On al-fil he adds that the same root yields fil al-ra'y, a man weak in judgement.",
+            "bn": "কাইফা, অর্থাৎ কেমন করে, শব্দটার নিজস্ব ভার আছে। কুরতুবী দেখান, এটি আলাম তারা-র অধীন নয়, ফাআলা ক্রিয়ার অধীন, কারণ এর ভেতরে প্রশ্নের অর্থ রয়ে গেছে। আয়াতটি তাই শ্রোতার নজর শুধু কিছু একটা ঘটেছিল, সেদিকে টানে না। টানে ঘটনার ধরনের দিকে: রব তাদের সঙ্গে কেমন আচরণ করেছিলেন। ফীল শব্দ নিয়ে তিনি আরও জানান, একই ধাতু থেকে আসে ফীলুর রা'য়, অর্থাৎ দুর্বল বিচারবুদ্ধির মানুষ।"
+          },
+          {
+            "en": "The verse says the elephant, in the singular, and the reports differ over how many there were. Al-Qurtubi says most hold there was one, while ad-Dahhak said eight. Al-Baghawi gives Muqatil for one, ad-Dahhak for eight and others for twelve besides the greatest, and explains the singular: the army is named after the greatest elephant, or, it is said, the word suits the verse endings. Ibn Kathir names the great elephant Mahmud and reports eight more, or twelve, closing with: and Allah knows best.",
+            "bn": "আয়াতে হাতি একবচনে, অথচ হাতি কয়টি ছিল, তা নিয়ে বর্ণনায় মতভেদ আছে। কুরতুবী বলেন, বেশির ভাগের মতে একটি, আর দাহহাক বলেছেন আটটি। বাগাভী মুকাতিলের নামে একটি, দাহহাকের নামে আটটি, আর অন্যদের নামে সবচেয়ে বড়টি বাদে বারোটির কথা আনেন। একবচনের কারণও তিনি বলেন: বাহিনীকে সবচেয়ে বড় হাতিটির নামে ডাকা হয়েছে। কারও মতে, আয়াতগুলোর শেষ অন্ত্যমিলের সঙ্গে শব্দটি মেলে বলে। ইবন কাসীর বড় হাতিটির নাম বলেন মাহমূদ, আরও আটটি বা বারোটির কথা আনেন, আর শেষে বলেন: আল্লাহই ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Church Built at San'a'",
+          "bn": "সানআয় বানানো গির্জা"
+        },
+        "p": [
+          {
+            "en": "The story behind the name reaches the commentators from the sira. Al-Baghawi gives it as Muhammad ibn Ishaq related it from some people of knowledge, from Sa'id ibn Jubayr and 'Ikrima, from Ibn 'Abbas, and as al-Waqidi mentioned it. None of the tafsirs consulted here grades it, and what follows is told as their report. Abraha, an Abyssinian commander confirmed by the Najashi as ruler of Yemen, built a church in San'a'. Ibn Kathir says the Arabs called it al-Qalis for its height.",
+            "bn": "নামের পেছনের কাহিনি তাফসীরকারদের কাছে এসেছে সীরাত থেকে। বাগাভী বলেন, মুহাম্মাদ ইবন ইসহাক কিছু আলেমের কাছ থেকে, তাঁরা সাঈদ ইবন জুবাইর ও ইকরিমা থেকে, তাঁরা ইবন আব্বাস (রাঃ) থেকে এটি বর্ণনা করেছেন, আর ওয়াকিদীও এর উল্লেখ করেছেন। এখানে দেখা তাফসীরগুলোর কোনোটিই এর মান যাচাই করেনি, তাই নিচের কথাগুলো তাঁদের বর্ণনা হিসেবেই বলা হচ্ছে। হাবশি সেনাপতি আবরাহাকে নাজাশী ইয়ামানের শাসক হিসেবে বহাল রেখেছিলেন। সে সানআয় একটি গির্জা বানায়। ইবন কাসীর বলেন, উঁচু হওয়ার কারণে আরবরা এর নাম দিয়েছিল কুলাইস।"
+          },
+          {
+            "en": "Abraha wrote to the Najashi that he would not rest until he had turned the Arabs' pilgrimage to it. Then someone fouled the church, and who it was is reported differently: al-Baghawi says a man of Banu Malik ibn Kinana, al-Qurtubi a man of an-Nasa'a, Ibn Kathir some of Quraysh, angry for their House. Ibn Kathir also gives Muqatil ibn Sulayman's account of young Qurayshis lighting a fire in it, while al-Qurtubi and al-Baghawi have Muqatil's fire burn a different church, on the coast in the Najashi's land. Either way, Abraha swore to march on the House at Makka and destroy it.",
+            "bn": "আবরাহা নাজাশীকে লিখে জানায়, আরবদের হজ এই গির্জার দিকে না ফেরানো পর্যন্ত সে থামবে না। তারপর কেউ একজন গির্জাটা নোংরা করে দেয়। লোকটি কে, তা নিয়ে বর্ণনা ভিন্ন। বাগাভী বলেন বনূ মালিক ইবন কিনানার এক লোক, কুরতুবী বলেন নাসাআ গোষ্ঠীর এক লোক, আর ইবন কাসীর বলেন কুরাইশের কেউ কেউ, নিজেদের ঘরের অপমানে ক্ষুব্ধ হয়ে। ইবন কাসীর মুকাতিল ইবন সুলাইমানের একটি বর্ণনাও আনেন: কুরাইশের কয়েকজন যুবক গির্জার ভেতরে আগুন জ্বালিয়েছিল। কুরতুবী ও বাগাভীতে মুকাতিলের সেই আগুন পোড়ায় অন্য এক গির্জা, নাজাশীর দেশে সমুদ্রতীরে। যেভাবেই হোক, আবরাহা কসম খেল, মক্কার ঘরের দিকে অভিযান চালিয়ে তা ভেঙে ফেলবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Resisted, Then Guided In",
+          "bn": "প্রথমে বাধা, পরে পথ দেখানো"
+        },
+        "p": [
+          {
+            "en": "When the Arabs heard of the march, al-Qurtubi and al-Baghawi report, they held that fighting him was a duty upon them. Dhu Nafr, a noble of Yemen, gathered his people and was defeated and taken captive. In the land of Khath'am, Nufayl ibn Habib fought with his tribes and was defeated too, and saved his life by offering to guide the army. Ibn Kathir says the defeats came about because of what Allah willed of honour and reverence for the House.",
+            "bn": "কুরতুবী ও বাগাভী বর্ণনা করেন, অভিযানের খবর শুনে আরবরা তার বিরুদ্ধে লড়াইকে নিজেদের দায়িত্ব বলে ধরল। ইয়ামানের অভিজাত নেতা যু নাফর নিজের লোকজন জড়ো করলেন, কিন্তু হেরে গিয়ে বন্দি হলেন। খাসআমের এলাকায় নুফাইল ইবন হাবীব তাঁর গোত্রগুলো নিয়ে লড়লেন, তিনিও হারলেন। বাহিনীকে পথ দেখানোর প্রস্তাব দিয়ে তিনি প্রাণ বাঁচালেন। ইবন কাসীর বলেন, এই পরাজয়গুলো ঘটেছিল ঘরটির সম্মান ও মর্যাদা নিয়ে আল্লাহর যা ইচ্ছা ছিল, সে কারণেই।"
+          },
+          {
+            "en": "At at-Ta'if, the reports continue, men of Thaqif came out to Abraha. They told him their own house, meaning al-Lat, was not the House he wanted, and sent Abu Righal with him as a guide. Al-Qurtubi and al-Baghawi say Abu Righal died at al-Mughammas, near Makka, and that his is the grave people used to stone. As-Sa'di sums up where things stood: a host from Abyssinia and Yemen that the Arabs could not withstand, and the people of Makka leaving their city in fear for their lives.",
+            "bn": "বর্ণনা চলতে থাকে। তায়েফে সাকীফ গোত্রের লোকেরা আবরাহার কাছে বেরিয়ে এল। তারা বলল, তাদের নিজেদের ঘর, মানে লাত, সেই ঘর নয় যা সে খুঁজছে। পথ দেখাতে তারা আবু রিগালকে তার সঙ্গে পাঠাল। কুরতুবী ও বাগাভী বলেন, মক্কার কাছে মুগাম্মাসে আবু রিগাল মারা যায়। লোকেরা যে কবরে পাথর ছুড়ত, সেটা তারই কবর। পরিস্থিতিটা সা'দী এক কথায় গুছিয়ে দেন। হাবশা আর ইয়ামান থেকে এমন এক বাহিনী এসেছিল, যার মোকাবেলা আরবদের সাধ্যে ছিল না, আর মক্কার লোকেরা প্রাণের ভয়ে শহর ছেড়ে বেরিয়ে গিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lord of the Camels",
+          "bn": "উটের মালিক, ঘরের মালিক"
+        },
+        "p": [
+          {
+            "en": "From al-Mughammas, Abraha's vanguard raided the herds of Makka and took two hundred camels belonging to 'Abd al-Muttalib, the chief of Quraysh. Abraha's envoy, Hunata al-Himyari, told him that Abraha had come to destroy the House, not to fight unless opposed. 'Abd al-Muttalib answered, as al-Qurtubi and Ibn Kathir give it, that they had neither the wish nor the power for war: this was Allah's Sacred House and the House of His friend Ibrahim (AS), and if He kept Abraha from it, it was His House and His sanctuary.",
+            "bn": "মুগাম্মাস থেকে আবরাহার অগ্রবর্তী দল মক্কার পশুপাল লুট করে। তার মধ্যে ছিল কুরাইশ সর্দার আবদুল মুত্তালিবের দুইশ উট। আবরাহার দূত হুনাতা আল-হিমইয়ারী তাঁকে জানাল, আবরাহা এসেছে ঘরটা ভাঙতে, বাধা না পেলে লড়াই করতে নয়। কুরতুবী ও ইবন কাসীরের বর্ণনায় আবদুল মুত্তালিব জবাব দেন, যুদ্ধের ইচ্ছাও তাঁদের নেই, সে শক্তিও নেই। এ আল্লাহর পবিত্র ঘর, তাঁর বন্ধু ইবরাহীম (আঃ)-এর ঘর। তিনি যদি আবরাহাকে ঠেকান, তবে সে তো তাঁরই ঘর, তাঁরই হারাম।"
+          },
+          {
+            "en": "Brought before Abraha, he asked only for his camels. Abraha, the reports say, told him through an interpreter that he had admired him on sight and thought less of him now: he spoke of two hundred camels and said nothing of a House that was his religion and his fathers' religion. 'Abd al-Muttalib replied, in the words Ibn Kathir and al-Qurtubi give: I am the lord of the camels, and the House has a Lord who will protect it. Ma'arif's rendering adds: I am not the owner of Allah's House.",
+            "bn": "আবরাহার সামনে আনা হলে তিনি শুধু নিজের উটগুলো ফেরত চাইলেন। বর্ণনায় আছে, আবরাহা দোভাষীর মাধ্যমে বলল: প্রথম দেখায় তোমাকে আমার ভালো লেগেছিল, এখন তোমার মূল্য কমে গেল। তুমি দুইশ উটের কথা বলছ, অথচ যে ঘর তোমার আর তোমার বাপ-দাদার দীন, তার ব্যাপারে একটা কথাও বলছ না। ইবন কাসীর ও কুরতুবী আবদুল মুত্তালিবের জবাব আনেন এই ভাষায়: আমি উটের মালিক, আর ঘরের একজন মালিক আছেন, তিনিই তা রক্ষা করবেন। মাআরিফুল কুরআনের ভাষ্যে আরও আছে: আমি আল্লাহর ঘরের মালিক নই।"
+          },
+          {
+            "en": "He then told Quraysh to take to the mountain tops, and took hold of the ring of the Ka'ba's door, praying with a group of Quraysh for help against Abraha and his army. Ibn Kathir, al-Qurtubi and al-Baghawi give lines of verse in his name, asking that their cross and their strength not overcome Yours; they are his words in the report. A reader may notice that the verse uses the very word he relied on: rabbuka, your Lord. What he could only hope for, the surah states as already done.",
+            "bn": "তারপর তিনি কুরাইশকে পাহাড়ের চূড়ায় সরে যেতে বললেন। নিজে কাবার দরজার কড়া ধরে কুরাইশের কয়েকজনকে সঙ্গে নিয়ে আবরাহা ও তার বাহিনীর বিরুদ্ধে আল্লাহর সাহায্য চাইলেন। ইবন কাসীর, কুরতুবী ও বাগাভী তাঁর নামে কয়েকটি কবিতার চরণ আনেন, যেখানে তিনি চান, ওদের ক্রুশ আর ওদের শক্তি যেন তোমার শক্তির উপর জয়ী না হয়। এগুলো বর্ণনায় তাঁর নিজের কথা হিসেবেই এসেছে। পাঠক হয়তো খেয়াল করবেন, তিনি যে শব্দের উপর ভরসা করেছিলেন, আয়াতটিও সেই শব্দই ব্যবহার করে: রাব্বুকা, তোমার রব। তিনি যা কেবল আশা করতে পেরেছিলেন, সূরাটি তা ঘটে যাওয়া কথা হিসেবে জানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Elephant That Knelt",
+          "bn": "যে হাতি বসে পড়ল"
+        },
+        "p": [
+          {
+            "en": "In the morning, the reports go on, Abraha readied his army and his elephant, named Mahmud. As they turned it towards Makka, Nufayl ibn Habib, the captive guide, came to its side, took hold of its ear and told it to kneel and go back safely the way it had come, for it was in Allah's sacred land; then he ran up the mountain. The elephant knelt. They struck its head and goaded it with hooked staffs, and still it would not rise.",
+            "bn": "বর্ণনা অনুযায়ী, সকালে আবরাহা তার বাহিনী আর মাহমূদ নামের হাতিটিকে প্রস্তুত করল। হাতিটাকে মক্কার দিকে ফেরানো হতেই বন্দি পথপ্রদর্শক নুফাইল ইবন হাবীব তার পাশে এসে দাঁড়ালেন। কান ধরে বললেন: বসে পড়ো, মাহমূদ, যেখান থেকে এসেছ নিরাপদে সেখানে ফিরে যাও, কারণ তুমি আল্লাহর হারাম শহরে আছ। তারপর তিনি দৌড়ে পাহাড়ে উঠে গেলেন। হাতিটি বসে পড়ল। লোকেরা তার মাথায় আঘাত করল, বাঁকা লাঠি দিয়ে খোঁচাল, তবু সে উঠল না।"
+          },
+          {
+            "en": "Then comes the detail the main accounts share. Turned towards Yemen, it rose and hurried; turned towards Syria, and towards the east, it did the same; turned towards Makka, it knelt again. Al-Baghawi adds from al-Waqidi that Mahmud lay down, did not advance on the sanctuary and was spared, while another elephant pressed on and was struck. What followed belongs to the next verses: 105:2 asks whether He did not make their plot go astray, and 105:3, 105:4 and 105:5 tell of the birds and the stones.",
+            "bn": "এরপর আসে সেই খুঁটিনাটি, যা মূল বর্ণনাগুলোতে একই রকম। ইয়ামানের দিকে ফেরালে সে উঠে দ্রুত চলতে লাগল। শামের দিকে, পূর্বের দিকে ফেরালেও তাই। আবার মক্কার দিকে ফেরাতেই বসে পড়ল। বাগাভী ওয়াকিদী থেকে যোগ করেন, মাহমূদ শুয়ে পড়েছিল, হারামের দিকে এগোয়নি, তাই বেঁচে গিয়েছিল। আরেকটি হাতি সাহস করে এগিয়েছিল, আর পাথরের আঘাতে পড়েছিল। এর পরের কথা পরের আয়াতগুলোর। ১০৫:২ জিজ্ঞেস করে, তিনি কি তাদের চক্রান্ত ব্যর্থ করে দেননি? আর ১০৫:৩, ১০৫:৪ ও ১০৫:৫ আয়াত বলে পাখি আর পাথরের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sign Ahead of the Mission",
+          "bn": "নবুয়তের আগেই নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens the surah by calling it one of the favours Allah reminded Quraysh of: He turned away from them the companions of the elephant, who had resolved to pull down the Ka'ba. Then he makes a point of his own. The army were Christians, he says, and their religion was at that time nearer the right state than the idol-worship of Quraysh. But this was irhas, a preparing of the way for the mission of the Messenger of Allah ﷺ, who on the best-known saying was born that very year.",
+            "bn": "ইবন কাসীর সূরাটির শুরুতেই বলেন, এটি সেই অনুগ্রহগুলোর একটি, যা আল্লাহ কুরাইশকে মনে করিয়ে দিয়েছেন। কাবা ভেঙে ফেলতে যারা দৃঢ় সংকল্প করেছিল, সেই হাতিওয়ালাদের তিনি কুরাইশের উপর থেকে সরিয়ে দিয়েছিলেন। এরপর তিনি নিজের একটি কথা যোগ করেন। বাহিনীটি ছিল খ্রিস্টান, আর তাদের ধর্ম তখন কুরাইশের মূর্তিপূজার চেয়ে সঠিক অবস্থার বেশি কাছাকাছি ছিল। কিন্তু ঘটনাটা ছিল ইরহাস, অর্থাৎ রাসূলুল্লাহ ﷺ-এর আগমনের জন্য পথ তৈরি। সবচেয়ে প্রসিদ্ধ মত অনুযায়ী, সে বছরই তাঁর জন্ম।"
+          },
+          {
+            "en": "He gives the meaning as though the decree itself were speaking: We did not help you, people of Quraysh, against the Abyssinians because you were better than them, but to guard the Ancient House, which We would honour by sending the unlettered Prophet. Ma'arif explains the term: a mu'jiza follows a prophet's commission, while a wonder that comes before it, announcing him, the scholars of hadith call irhas. Al-Qurtubi's 'our scholars' count the event among his miracles even so, since it confirmed and prepared his affair.",
+            "bn": "অর্থটা তিনি তুলে ধরেন এমনভাবে, যেন তাকদীর নিজেই কথা বলছে: হে কুরাইশ, হাবশিদের বিরুদ্ধে তোমাদের সাহায্য করেছি তোমরা তাদের চেয়ে ভালো বলে নয়। করেছি প্রাচীন ঘরটিকে রক্ষা করতে, যাকে আমি উম্মী নবীকে পাঠিয়ে সম্মানিত করব। পরিভাষাটা মাআরিফুল কুরআন ব্যাখ্যা করে। মু'জিযা আসে নবীকে পাঠানোর পরে। পাঠানোর আগেই যে অলৌকিক ঘটনা তাঁর আগমনের খবর দেয়, হাদীসের আলেমগণ তাকে বলেন ইরহাস। তবু কুরতুবীর উদ্ধৃত 'আমাদের আলেমগণ' ঘটনাটিকে নবী ﷺ-এর মু'জিযার মধ্যেই গণ্য করেন, কারণ তা তাঁর ব্যাপারটিকে মজবুত করেছিল, তার পথ তৈরি করেছিল।"
+          },
+          {
+            "en": "The year itself is disputed. Al-Qurtubi and al-Baghawi report Muqatil placing it forty years before the Prophet's ﷺ birth and al-Kalbi twenty-three, al-Qurtubi adding 'Ubayd ibn 'Umayr. Al-Baghawi says most hold it was the year of his birth, and al-Qurtubi calls that correct, citing through al-Mawardi a report attributed to the Prophet ﷺ, with no collection named and no grading; it is mentioned here, not quoted. He also relays Qays ibn Makhrama's report of being born that same year. No tafsir consulted here attaches a sound hadith to this verse.",
+            "bn": "সালটা নিয়েই মতভেদ আছে। কুরতুবী ও বাগাভী জানান, মুকাতিলের মতে ঘটনাটি নবী ﷺ-এর জন্মের চল্লিশ বছর আগের, আর কালবীর মতে তেইশ বছর আগের। কালবীর সঙ্গে কুরতুবী উবাইদ ইবন উমাইরের নামও যোগ করেন। বাগাভী বলেন, বেশির ভাগের মতে সেটা তাঁর জন্মের বছর। কুরতুবী এ মতকেই সঠিক বলেন এবং মাওয়ারদীর বরাতে নবী ﷺ-এর নামে একটি বর্ণনা আনেন, কোনো হাদীসগ্রন্থের নাম বা মান ছাড়াই। তাই এখানে শুধু উল্লেখ থাকল, উদ্ধৃতি নয়। কায়স ইবন মাখরামা (রাঃ)-এর বর্ণনাও তিনি আনেন যে তিনিও সে বছরই জন্মেছিলেন। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Army, One Moment",
+          "bn": "একটি বাহিনী, একটি সময়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse names the companions of the elephant, and the reports name Abraha's army from Abyssinia and Yemen. It describes that army, at that time, and licenses nothing against any living person or community: not against Abyssinians or Ethiopians, not against Christians, and it gives nobody the right to cast a present-day group as a new army of the elephant. Ibn Kathir himself says Quraysh were not helped because they were better than that army, but to guard the House.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি হাতিওয়ালাদের নাম নেয়, আর বর্ণনাগুলো বলে, তারা হাবশা ও ইয়ামান থেকে আসা আবরাহার বাহিনী। আয়াত বর্ণনা করে সেই বাহিনী আর সেই সময়ের কথা। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। হাবশি বা ইথিওপীয়দের বিরুদ্ধে নয়, খ্রিস্টানদের বিরুদ্ধেও নয়। আজকের কোনো দলকে নতুন হাতিওয়ালা বাহিনী বানানোর অধিকারও এ আয়াত কাউকে দেয় না। ইবন কাসীর নিজেই বলেন, কুরাইশকে সাহায্য করা হয়েছিল ওই বাহিনীর চেয়ে তারা ভালো ছিল বলে নয়, ঘরটি রক্ষা করার জন্য।"
+          },
+          {
+            "en": "What, then, does the opening verse ask of a reader? It asks for a yes. Ibn Kathir reads the surah as a favour named to Quraysh, and the next surah opens, in 106:1 and 106:2, by naming Quraysh and their journeys. Al-Qurtubi's paraphrase draws the line from favour to faith: you saw it, you knew My favour, so why do you not believe? The verse does not open with Abraha, the elephant or the march, but with your Lord, and with how He dealt with them.",
+            "bn": "তাহলে প্রথম আয়াতটি পাঠকের কাছে কী চায়? চায় একটা হ্যাঁ। ইবন কাসীর সূরাটিকে পড়েন কুরাইশকে মনে করিয়ে দেওয়া এক অনুগ্রহ হিসেবে, আর পরের সূরা শুরুই হয় ১০৬:১ ও ১০৬:২ আয়াতে কুরাইশ আর তাদের সফরের নাম নিয়ে। কুরতুবীর ব্যাখ্যা অনুগ্রহ থেকে ঈমান পর্যন্ত রেখাটা টেনে দেয়: তোমরা দেখেছ, আমার অনুগ্রহ চিনেছ, তবু ঈমান আনছ না কেন? আয়াতটি শুরু করে না আবরাহা, হাতি বা অভিযান দিয়ে। শুরু করে তোমার রবকে দিয়ে, আর তিনি তাদের সঙ্গে কেমন আচরণ করেছিলেন, তা দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "105:3": {
     "sections": [
       {
