@@ -39051,6 +39051,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Garden answers desire because nothing there can make it wrong; guard your wants here, eat with thanks, and trust that what you hold back is kept for you.",
     "lessonBn": "জান্নাতে চাওয়া পূরণ হয়, কারণ সেখানে কিছুই তাকে অন্যায় বানাতে পারে না। দুনিয়ায় চাওয়াকে পাহারা দিন, শুকরিয়া নিয়ে খান, আর ভরসা রাখুন যে যা সংযত রাখছেন তা আপনার জন্য তোলা আছে।"
+  },
+  "55:56": {
+    "reflectionEn": "After the couches lined with brocade, the verse turns to companions, and it describes them first by what they do with their eyes: they keep their glances for their own spouses and look for no one else. Then it describes them by what has never happened: no human and no jinn has touched them before. Both are a promise of honour, made to those who feared the standing before their Lord. A restraint practised in this world is answered there with a faithfulness that never wanders. The verse asks nothing of anyone today; it describes a gift. Yet it leaves the reader a question. Where do my eyes go when no one is watching, and what am I keeping for the one who is mine?",
+    "reflectionBn": "ব্রোকেডের আস্তর দেওয়া শয্যার কথা বলার পর আয়াতটি সঙ্গিনীদের দিকে ফেরে। প্রথমে তাদের পরিচয় দেয় চোখ দিয়ে: দৃষ্টি তারা নিজের স্বামীর জন্যই রাখে, অন্য কাউকে খোঁজে না। তারপর পরিচয় দেয় এমন কিছু দিয়ে যা কখনো ঘটেনি: আগে কোনো মানুষ বা জিন তাদের স্পর্শ করেনি। দুটোই সম্মানের প্রতিশ্রুতি, আর তা দেওয়া হয়েছে তাদের, যারা রবের সামনে দাঁড়ানোর ভয় করেছে। দুনিয়ায় যে সংযম চর্চা করা হয়, সেখানে তার জবাব আসে এমন বিশ্বস্ততায়, যা কখনো এদিক-ওদিক যায় না। আজকের কারও উপর আয়াতটি কিছু চাপায় না, একটি দানের বর্ণনা দেয় মাত্র। তবু পাঠকের জন্য একটা প্রশ্ন রেখে যায়। কেউ দেখছে না এমন সময়ে আমার চোখ কোথায় যায়? আর যে মানুষটি আমার, তার জন্য আমি কী আগলে রাখছি?",
+    "pointsEn": [
+      "Where do my eyes rest when no one else can see where they rest?",
+      "This promise is made to those who feared standing before their Lord. What in my past week was shaped by that fear?",
+      "Do I give my spouse and the people closest to me the attention I give to what is new and far away?",
+      "When I read a description of Paradise, does it turn my longing towards the gift alone, or towards the One who promised it?",
+      "Which blessing in my own home have I stopped counting because it has always been there?"
+    ],
+    "pointsBn": [
+      "কেউ যখন দেখতে পায় না আমার চোখ কোথায় থামছে, তখন আমার চোখ কোথায় থামে?",
+      "এ প্রতিশ্রুতি তাদের জন্য, যারা রবের সামনে দাঁড়ানোর ভয় করেছে। গত সপ্তাহে আমার কোন কাজটা সেই ভয় থেকে এসেছিল?",
+      "নতুন আর দূরের জিনিসকে আমি যতটা মনোযোগ দিই, স্ত্রী বা স্বামী আর সবচেয়ে কাছের মানুষদের কি ততটা দিই?",
+      "জান্নাতের বর্ণনা পড়লে আমার আকাঙ্ক্ষা কি শুধু দানের দিকে যায়, নাকি যিনি দানের প্রতিশ্রুতি দিয়েছেন তাঁর দিকেও?",
+      "নিজের ঘরের কোন নিয়ামতটা সবসময় ছিল বলে আমি আর গুনি না?"
+    ],
+    "lessonEn": "Guard your gaze and keep your heart for what is yours: Paradise honours those who feared standing before their Lord with a faithfulness that never wanders.",
+    "lessonBn": "দৃষ্টি সংযত রাখুন, আর হৃদয় রাখুন যা আপনার তার জন্য। রবের সামনে দাঁড়ানোর ভয় যারা করেছে, জান্নাত তাদের সম্মান জানায় এমন বিশ্বস্ততা দিয়ে, যা কখনো অন্যদিকে যায় না।"
   }
 };
 

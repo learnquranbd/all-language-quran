@@ -2795,6 +2795,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:56": {
+    "sections": [
+      {
+        "h": {
+          "en": "Companions After the Couches",
+          "bn": "শয্যার পরে সঙ্গিনীরা"
+        },
+        "p": [
+          {
+            "en": "Fihinna qasiratu at-tarfi lam yatmith-hunna insun qablahum wa-la jann: in them are those who restrain their glances, untouched before them by man or jinn. The verse is nine Arabic words long and belongs to the first description of gardens in Surah ar-Rahman, the pair promised at 55:46 to whoever fears the standing before his Lord. At 55:54 the people of those gardens recline on furnishings lined with brocade, the fruit hanging low. The refrain follows at 55:55, and then this verse brings in their companions.",
+            "bn": "ফীহিন্না কাসিরাতুত তারফি লাম ইয়াতমিসহুন্না ইনসুন কাবলাহুম ওয়া লা জান: তাদের মধ্যে আছে সংযত-নয়না সঙ্গিনীরা, যাদের আগে কোনো মানুষ বা জিন স্পর্শ করেনি। আরবিতে আয়াতটি ৯টি শব্দের। সূরা আর-রাহমানে বাগানের যে প্রথম বর্ণনা, এ আয়াত তারই অংশ। সেই বাগান-জোড়ার প্রতিশ্রুতি এসেছে ৫৫:৪৬ আয়াতে, যে নিজের রবের সামনে দাঁড়ানোর ভয় করে তার জন্য। ৫৫:৫৪ আয়াতে সেই বাগানের বাসিন্দারা হেলান দিয়ে বসে আছে ব্রোকেডের আস্তর দেওয়া শয্যায়, ফল ঝুলে আছে হাতের নাগালে। এরপর ৫৫:৫৫ আয়াতে ফিরে আসে সেই প্রশ্ন, আর তারপর এ আয়াত সামনে আনে তাদের সঙ্গিনীদের।"
+          },
+          {
+            "en": "What follows frames the verse. At 55:58 the companions are likened to rubies and coral, and at 55:72, in the second pair of gardens, they are kept in pavilions; the articles on those verses take up each image. At 55:74 the second clause of this verse returns word for word for the second pair, and that verse will have its own article. The work here is narrower: one pronoun, one phrase about the eyes, one verb about touch, and the question of who these companions are.",
+            "bn": "পরের আয়াতগুলো এ আয়াতকে ঘিরে রাখে। ৫৫:৫৮ আয়াতে সঙ্গিনীদের তুলনা করা হয়েছে পদ্মরাগ আর প্রবালের সঙ্গে। আর ৫৫:৭২ আয়াতে, দ্বিতীয় বাগান-জোড়ায়, তারা থাকে তাঁবুর ভেতরে সংরক্ষিত। প্রতিটি ছবির আলোচনা আছে সেসব আয়াতের প্রবন্ধে। ৫৫:৭৪ আয়াতে দ্বিতীয় জোড়ার জন্য এ আয়াতের দ্বিতীয় অংশটি হুবহু ফিরে আসে, সে আয়াতের জন্যও আলাদা প্রবন্ধ থাকবে। এখানকার কাজ তাই সীমিত: একটি সর্বনাম, চোখ নিয়ে একটি বাক্যাংশ, স্পর্শ নিয়ে একটি ক্রিয়া, আর এই সঙ্গিনীরা কারা, সেই প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Plural After Two Gardens",
+          "bn": "দুই বাগানের পরে বহুবচন"
+        },
+        "p": [
+          {
+            "en": "The verse opens with fihinna, in them, a plural pronoun, though the verses before it speak of the gardens in the dual: fihima, in both of them, at 55:50 and 55:52. What does the plural point back to? At-Tabari answers at once: in these furnishings whose linings are of brocade. Ibn Kathir reads it the same way and gives the order of thought: having mentioned the furnishings and their grandeur, He then says, in them. Al-Muyassar agrees: in these furnishings are wives who keep their sight on their husbands.",
+            "bn": "আয়াত শুরু হয় ফীহিন্না দিয়ে, অর্থাৎ সেগুলোর মধ্যে। সর্বনামটি বহুবচন, অথচ আগের আয়াতগুলো বাগানের কথা বলেছে দ্বিবচনে: ৫৫:৫০ ও ৫৫:৫২ আয়াতে ফীহিমা, দুটির মধ্যেই। তাহলে বহুবচনটি কোন দিকে ইশারা করছে? তাবারী সঙ্গে সঙ্গে উত্তর দেন: এই শয্যাগুলোতে, যার আস্তর পুরু রেশমের। ইবন কাসীরও তা-ই পড়েন, আর চিন্তার ক্রমটাও দেখিয়ে দেন: শয্যা আর তার মহিমার কথা বলার পরই আল্লাহ বলেছেন, সেগুলোর মধ্যে। মুয়াসসারও একমত: এই শয্যাগুলোতে আছে এমন স্ত্রীরা, যারা দৃষ্টি স্বামীর উপরেই রাখে।"
+          },
+          {
+            "en": "Al-Qurtubi records two answers and opens each with qila, it has been said. One is that the pronoun refers to the two gardens already named. Here he quotes az-Zajjaj on why the plural was used and not the dual: because the two gardens were meant together with all the bliss prepared for their owner. The other answer is the brocade-lined furnishings. Al-Qurtubi does not choose between them, and the reader need not either; on both readings the companions belong to the same reward.",
+            "bn": "কুরতুবী দুটি উত্তর উল্লেখ করেন, আর প্রতিটির শুরুতে বলেন কীলা, অর্থাৎ বলা হয়েছে। একটি হলো, সর্বনামটি আগে উল্লিখিত দুই বাগানের দিকে ফেরে। এখানে তিনি যাজ্জাজের কথা আনেন, কেন দ্বিবচন না বলে বহুবচন বলা হলো: কারণ উদ্দেশ্য ছিল দুই বাগান, সঙ্গে বাগানের মালিকের জন্য প্রস্তুত রাখা সব নিয়ামত। অন্য উত্তরটি হলো রেশমি আস্তরের সেই শয্যা। কুরতুবী এ দুয়ের কোনোটিকে বেছে নেন না, পাঠকেরও বাছাইয়ের দরকার নেই। যেভাবেই পড়া হোক, সঙ্গিনীরা একই প্রতিদানের অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glances Kept for One",
+          "bn": "একজনের জন্য রাখা দৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "Qasiratu at-tarf has its own article at 37:48, and the article on 55:72 sets it beside maqsurat, so a short gloss serves here. At-Tabari explains it as women whose glances are restricted to their husbands, so that they look at no other men, and records this from Mujahid, Qatada and Ibn Zayd. Ibn Kathir gives the same sense, that they see nothing in the Garden fairer than their husbands, naming Ibn Abbas (RA), Qatada, 'Ata' al-Khurasani and Ibn Zayd. As-Sa'di adds that they also keep their husbands' glances on themselves.",
+            "bn": "কাসিরাতুত তারফ নিয়ে ৩৭:৪৮ আয়াতের আলাদা প্রবন্ধ আছে, আর ৫৫:৭২ আয়াতের প্রবন্ধ একে মাকসূরাতের পাশে রেখে তুলনা করেছে। তাই এখানে সংক্ষিপ্ত ব্যাখ্যাই যথেষ্ট। তাবারী বলেন, এরা সেই নারী, যাদের দৃষ্টি স্বামীর উপর সীমিত, অন্য পুরুষের দিকে তারা তাকায় না। এ কথা তিনি বর্ণনা করেন মুজাহিদ, কাতাদা ও ইবন যায়দ থেকে। ইবন কাসীরও একই অর্থ দেন: জান্নাতে স্বামীর চেয়ে সুন্দর কিছু তারা দেখে না। তিনি নাম নেন ইবন আব্বাস (রাঃ), কাতাদা, আতা আল-খুরাসানী ও ইবন যায়দের। সা'দী যোগ করেন, স্বামীদের দৃষ্টিও তারা নিজেদের উপর ধরে রাখে।"
+          },
+          {
+            "en": "Al-Qurtubi adds a point of grammar. At-tarf, the glance, stays singular though it is joined to a plural, because it carries the sense of a verbal noun, from tarafat 'aynuhu, his eye blinked. The eye itself later took that name, so the word serves for one or for many, as Arabs say qawmun 'adl, a just people, with the noun left singular. Al-Muyassar adds a word of feeling to the plain gloss: they look at no one but their husbands, and are attached to them.",
+            "bn": "কুরতুবী একটি ব্যাকরণগত কথা যোগ করেন। আত-তারফ, মানে দৃষ্টি, বহুবচনের সঙ্গে যুক্ত হয়েও একবচন থেকে গেছে। কারণ শব্দটি ক্রিয়াবাচক বিশেষ্যের অর্থ বহন করে, তারাফাত আইনুহু থেকে, তার চোখ পলক ফেলল। পরে চোখকেই এ নামে ডাকা হয়েছে। তাই একজনের বেলায়ও শব্দটি চলে, অনেকের বেলায়ও। আরবরা যেমন বলে কাওমুন আদল, ন্যায়পরায়ণ এক সম্প্রদায়, বিশেষ্যটিকে একবচনে রেখেই। মুয়াসসার সাধারণ ব্যাখ্যার সঙ্গে একটু অনুভূতির কথা জুড়ে দেয়: স্বামী ছাড়া কারও দিকে তারা তাকায় না, তাদের সঙ্গেই তারা জড়িয়ে থাকে।"
+          },
+          {
+            "en": "At-Tabari and al-Baghawi both relay from Ibn Zayd the words such a wife says to her husband: by the might of my Lord, I see nothing in the Garden fairer than you, so praise be to Allah who made you my husband and made me your wife. At-Tabari's wording adds His majesty and His beauty to the oath. Ibn Kathir carries a similar saying with a longer ending, introduced only by qad warada, it has been reported, with no source named. It is Ibn Zayd's report, and it is not offered here as a hadith.",
+            "bn": "তাবারী ও বাগাভী দুজনেই ইবন যায়দ থেকে সেই কথাগুলো বর্ণনা করেন, যা এমন স্ত্রী তার স্বামীকে বলে: আমার রবের ইজ্জতের কসম, জান্নাতে তোমার চেয়ে সুন্দর কিছু আমি দেখি না। সব প্রশংসা আল্লাহর, যিনি তোমাকে আমার স্বামী আর আমাকে তোমার স্ত্রী বানিয়েছেন। তাবারীর বর্ণনায় কসমের মধ্যে আল্লাহর জালাল ও জামালের কথাও আছে। ইবন কাসীর এর কাছাকাছি একটি কথা আনেন, শেষটা আরও লম্বা, শুধু কাদ ওয়ারাদা, অর্থাৎ বর্ণিত হয়েছে বলে। কোনো সূত্রের নাম তিনি দেন না। কথাটি ইবন যায়দের বর্ণনা, এখানে একে হাদীস হিসেবে পেশ করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tamth: Blood or Union",
+          "bn": "তামস: রক্ত, নাকি মিলন"
+        },
+        "p": [
+          {
+            "en": "Lam yatmith-hunna: they have not been touched. At-Tabari glosses the verb first as touch, and supports it with a saying of the Arabs: ma tamatha hadha al-ba'ira hablun qattu, no rope has ever touched this camel. Then he reports that some Kufan scholars of the Arabs' speech said tamth is union accompanied by bleeding, and that tamth is blood. His own conclusion is that the verse here means that no human before them, and no jinn, has had union with them.",
+            "bn": "লাম ইয়াতমিসহুন্না: তাদের স্পর্শ করা হয়নি। তাবারী প্রথমে ক্রিয়াটির অর্থ বলেন স্পর্শ, আর প্রমাণ হিসেবে আনেন আরবদের একটি কথা: মা তামাসা হাযাল বাঈরা হাবলুন কাত্তু, এই উটকে কোনো দড়ি কখনো ছোঁয়নি। এরপর জানান, আরবি ভাষায় পণ্ডিত কূফার কিছু আলেম বলতেন, তামস হলো রক্তপাতসহ মিলন, আর তামস মানে রক্ত। তাবারীর নিজের সিদ্ধান্ত হলো, এখানে আয়াতের অর্থ: তাদের আগে কোনো মানুষ বা জিন এদের সঙ্গে মিলিত হয়নি।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same view under al-Farra's name: at-tamth is al-iftidad, the taking of virginity, union with bleeding, and from it a menstruating woman was called tamith. Others, he says, differ from al-Farra' and make it union of any kind, but al-Farra's view is the better known and more widespread. At-Tabari relays from Ibn Abbas (RA), through 'Ali ibn Abi Talha: lam yudmi-hinna, none has caused them to bleed. Al-Baghawi traces the word to blood in the same way, and Ma'arif al-Qur'an takes the sense of union with a virgin as the one meant here.",
+            "bn": "কুরতুবী একই মত আনেন ফাররার নামে: তামস হলো ইফতিদাদ, অর্থাৎ কুমারীত্ব ভাঙা, রক্তপাতসহ মিলন। এ থেকেই ঋতুমতী নারীকে বলা হয় তামিস। কুরতুবী বলেন, অন্যরা ফাররার সঙ্গে দ্বিমত করে একে যেকোনো ধরনের মিলন বলেন, তবে ফাররার মতই বেশি পরিচিত ও বেশি প্রচলিত। তাবারী আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: লাম ইউদমিহিন্না, কেউ তাদের রক্ত ঝরায়নি। বাগাভীও শব্দটিকে একইভাবে রক্তের সঙ্গে যুক্ত করেন। আর মাআরিফুল কুরআন বলে, এখানে উদ্দেশ্য কুমারীর সঙ্গে মিলনের অর্থটি।"
+          },
+          {
+            "en": "Two early voices in at-Tabari turn the word's usage the other way. 'Ikrima said: do not call a woman tamith, for tamth is intercourse; Allah says lam yatmith-hunna. And when a man told Abu al-'Aliya that tamith meant menstruating, he answered with a question: menstruating? Does Allah not say lam yatmith-hunna? Both took the word in this verse as union, and both used that reading to question calling a menstruating woman tamith, the very usage that al-Farra' and al-Baghawi give as the word's origin.",
+            "bn": "তাবারীর বর্ণনায় প্রথম যুগের দুজন শব্দটির ব্যবহারকে উল্টো দিকে নিয়ে যান। ইকরিমা বলেছেন: কোনো নারীকে তামিস বোলো না, কারণ তামস হলো সহবাস, আল্লাহ তো বলেছেন লাম ইয়াতমিসহুন্না। আরেকবার এক ব্যক্তি আবুল আলিয়াকে বলল, তামিস মানে ঋতুমতী। তিনি প্রশ্ন দিয়েই উত্তর দিলেন: ঋতুমতী? আল্লাহ কি বলেননি লাম ইয়াতমিসহুন্না? দুজনেই এ আয়াতে শব্দটিকে মিলন অর্থে বুঝেছেন। আর সেই বোঝা থেকেই ঋতুমতী নারীকে তামিস বলার আপত্তি তুলেছেন। অথচ ফাররা ও বাগাভী ঠিক এই ব্যবহারকেই শব্দের মূল বলে দেখান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Any Touch at All",
+          "bn": "যেকোনো ছোঁয়া"
+        },
+        "p": [
+          {
+            "en": "A second line of explanation makes the verb wider. Al-Qurtubi, opening with qila, gives it as lam yamsas-hunna, they have not been touched, and quotes Abu 'Amr: at-tamth is touch, said of anything that is touched. One says of a pasture, ma tamatha dhalika al-marta'a qablana ahad, no one grazed that pasture before us, and of a she-camel that no rope has touched her, meaning no hobble. At-Tabari relays the same plain sense from Mujahid: lam yamassa-hunna, none has touched them.",
+            "bn": "ব্যাখ্যার আরেকটি ধারা ক্রিয়াটির অর্থ আরও বিস্তৃত করে। কুরতুবী কীলা বলে শুরু করে অর্থ দেন লাম ইয়ামসাসহুন্না, তাদের ছোঁয়া হয়নি। এরপর আবু আমরের কথা আনেন: তামস মানে স্পর্শ, যা কিছু ছোঁয়া হয় সবকিছুর বেলায় বলা হয়। চারণভূমি সম্পর্কে বলা হয়, মা তামাসা যালিকাল মারতাআ কাবলানা আহাদ, আমাদের আগে কেউ ওই চারণভূমিতে চরায়নি। উটনী সম্পর্কে বলা হয়, কোনো দড়ি তাকে ছোঁয়নি, মানে পায়ে বাঁধার রশি পড়েনি। তাবারী মুজাহিদ থেকে একই সরল অর্থ বর্ণনা করেন: লাম ইয়ামাসসাহুন্না, কেউ তাদের স্পর্শ করেনি।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, goes furthest: nothing has touched them, human or anything else. Al-Mubarrad, in al-Qurtubi, takes another path: lam yudhallil-hunna, no human before them and no jinn has subdued them, for tamth, he says, is tadhlil, bringing into submission. At-Tabari also relays, through an unnamed man, a word from 'Ali (RA): since He created them. The explanations differ in how much the verb says, yet they meet in what it honours, a purity no one has entered upon, and the commentators keep its language modest.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ সবচেয়ে দূর পর্যন্ত যান: মানুষ হোক বা অন্য কিছু, কোনো কিছুই তাদের ছোঁয়নি। কুরতুবীর বর্ণনায় মুবাররাদ ভিন্ন পথ ধরেন: লাম ইউযাল্লিলহুন্না, তাদের আগে কোনো মানুষ বা জিন তাদের বশ করেনি। তাঁর মতে তামস মানে তাযলীল, বশে আনা। তাবারী নাম না জানা এক ব্যক্তির মাধ্যমে আলী (রাঃ) থেকেও একটি কথা বর্ণনা করেন: যখন থেকে তিনি তাদের সৃষ্টি করেছেন। ক্রিয়াটি কতখানি বলে, সে বিষয়ে ব্যাখ্যাগুলো আলাদা। কিন্তু যে বিষয়কে আয়াত সম্মান দেয়, সেখানে তারা মেলে: এমন পবিত্রতা, যার কাছে কেউ আগে যায়নি। আর তাফসীরকারেরা এর ভাষাকে শালীন রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Damma, Kasra and a Hamza",
+          "bn": "পেশ, যের আর হামযা"
+        },
+        "p": [
+          {
+            "en": "The verb is also read with two vowels. The printed text has yatmith-hunna, with kasra on the mim. Al-Qurtubi notes that al-Kisa'i read yatmuth-hunna, with damma, and notes that the verb has more than one form in Arabic usage, one of them a dialect form. He quotes a line of al-Farazdaq that uses the verb in this same sense. Al-Baghawi reports that Talha ibn Musarrif read damma in both places, here and at 55:74, where the same clause returns for the second pair of gardens.",
+            "bn": "ক্রিয়াটি দুই রকম স্বরচিহ্নেও পড়া হয়। ছাপা মুসহাফে আছে ইয়াতমিসহুন্না, মীমের নিচে যের। কুরতুবী জানান, কিসাঈ পড়েছেন ইয়াতমুসহুন্না, মীমে পেশ দিয়ে। তিনি জানান, আরবি ব্যবহারে ক্রিয়াটির একাধিক রূপ আছে, তার একটি আঞ্চলিক রীতি। এই একই অর্থে ক্রিয়াটি ব্যবহার করা ফারাযদাকের একটি পঙক্তিও তিনি উদ্ধৃত করেন। বাগাভী জানান, তালহা ইবন মুসাররিফ দুই জায়গাতেই পেশ দিয়ে পড়েছেন: এখানে, আর ৫৫:৭৪ আয়াতে, যেখানে দ্বিতীয় বাগান-জোড়ার জন্য একই বাক্যাংশ ফিরে আসে।"
+          },
+          {
+            "en": "Al-Kisa'i, al-Baghawi adds, read one of the two with damma and the other with kasra: if he gave kasra to the first, he gave damma to the second, and the reverse. The reason comes through Abu Ishaq as-Sabi'i, who said he prayed behind the companions of 'Ali (RA) and heard them read with damma, and behind the companions of 'Abdullah ibn Mas'ud (RA) and heard them read with kasra. Al-Kisa'i alternated so as not to leave either report. Al-Qurtubi also records that al-Hasan read ja'an, with a hamza.",
+            "bn": "বাগাভী আরও জানান, কিসাঈ দুই জায়গার একটিতে পেশ আর অন্যটিতে যের দিয়ে পড়তেন। প্রথমটিতে যের দিলে দ্বিতীয়টিতে পেশ দিতেন, আর প্রথমটিতে পেশ দিলে দ্বিতীয়টিতে যের। কারণটা এসেছে আবু ইসহাক সাবিঈর সূত্রে। তিনি বলেছেন, আলী (রাঃ)-এর শিষ্যদের পেছনে নামায পড়ে শুনেছেন তারা পেশ দিয়ে পড়ছেন। আর আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর শিষ্যদের পেছনে নামায পড়ে শুনেছেন যের দিয়ে। কোনো বর্ণনা থেকেই যেন সরে না যান, তাই কিসাঈ দুটোকে পালা করে পড়তেন। কুরতুবী আরও উল্লেখ করেন, হাসান পড়েছেন জাআন, হামযা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made There, or Made Anew",
+          "bn": "সেখানেই সৃষ্টি, নাকি নতুন করে"
+        },
+        "p": [
+          {
+            "en": "Who are these companions? Al-Baghawi sets out two answers. Muqatil said of this verse: because they were created in the Garden; on his view, al-Baghawi explains, they are from the hur of Paradise. Ash-Sha'bi said they are women of this world who have not been touched since they were brought into being anew, and that is also the view of al-Kalbi: no human and no jinn has had union with them in the new creation in which they were formed. Al-Baghawi lists both and settles neither.",
+            "bn": "এই সঙ্গিনীরা কারা? বাগাভী দুটি উত্তর সাজিয়ে দেন। মুকাতিল এ আয়াত সম্পর্কে বলেছেন: কারণ তাদের সৃষ্টি জান্নাতেই। বাগাভী ব্যাখ্যা করেন, তাঁর মতে এরা জান্নাতের হূরদের মধ্য থেকে। শা'বী বলেছেন, এরা দুনিয়ার নারী, নতুন করে সৃষ্টি হওয়ার পর থেকে যাদের কেউ স্পর্শ করেনি। কালবীরও একই মত: যে নতুন সৃষ্টিতে তাদের গড়া হয়েছে, সেখানে কোনো মানুষ বা জিন তাদের সঙ্গে মিলিত হয়নি। বাগাভী দুটো মতই উল্লেখ করেন, কোনোটির পক্ষে রায় দেন না।"
+          },
+          {
+            "en": "The other commentators describe them without taking a side. Ibn Kathir says they are abkar 'urub atrab, virgins, loving, of equal age, whom no one approached before their husbands, of humans or jinn. As-Sa'di says much the same, adding that they win their husbands' love with every grace of companionship. The word qablahum, before them, at-Tabari ties to the people described at 55:46, those who feared the standing before their Lord: no one came to these companions before the people of that verse.",
+            "bn": "অন্য তাফসীরকারেরা কোনো পক্ষ না নিয়েই তাদের বর্ণনা দেন। ইবন কাসীর বলেন, তারা আবকার উরুব আতরাব: কুমারী, প্রেমময়ী, সমবয়সী। স্বামীদের আগে মানুষ বা জিন কেউ তাদের কাছে যায়নি। সা'দীও প্রায় একই কথা বলেন, সঙ্গে যোগ করেন, সঙ্গ দেওয়ার সব রকম মাধুর্য দিয়ে তারা স্বামীর ভালোবাসা জয় করে। কাবলাহুম, অর্থাৎ তাদের আগে, এই শব্দকে তাবারী যুক্ত করেন ৫৫:৪৬ আয়াতে বর্ণিত মানুষদের সঙ্গে, যারা রবের সামনে দাঁড়ানোর ভয় করেছে। অর্থাৎ সেই আয়াতের মানুষদের আগে কেউ এই সঙ্গিনীদের কাছে আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nor Jinn: The Reward Widens",
+          "bn": "জিনও নয়: প্রতিদান আরও প্রশস্ত"
+        },
+        "p": [
+          {
+            "en": "The words wa-la jann, nor jinn, drew a further remark. Ibn Kathir calls the verse one of the proofs that the believers among the jinn enter Paradise. He quotes Artat ibn al-Mundhir: Damra ibn Habib was asked whether the jinn enter Paradise, and he said yes, and they marry, jinn women for the jinn and human women for humans, and he recited this verse. At-Tabari gives the report through his own chain, with the question put as, do the jinn have a reward? Damra said yes, and drew on this verse.",
+            "bn": "ওয়া লা জান, জিনও নয়, এই শব্দগুলো থেকে আরেকটি কথা উঠে এসেছে। ইবন কাসীর আয়াতটিকে সেই প্রমাণগুলোর একটি বলেন, যা দেখায় মুমিন জিনেরা জান্নাতে প্রবেশ করবে। তিনি আরতাত ইবন মুনযিরের কথা আনেন: দামরা ইবন হাবীবকে জিজ্ঞেস করা হলো, জিনেরা কি জান্নাতে যাবে? তিনি বললেন, হ্যাঁ, আর তারা বিয়েও করবে। জিনদের জন্য জিন নারী, মানুষের জন্য মানুষ নারী। তারপর তিনি এ আয়াত পড়লেন। তাবারী নিজের সনদে বর্ণনাটি আনেন, সেখানে প্রশ্ন ছিল: জিনদের কি সওয়াব আছে? দামরা বললেন, হ্যাঁ, আর দলিল হিসেবে এ আয়াত আনলেন।"
+          },
+          {
+            "en": "At-Tabari introduces that report by saying that some people of knowledge drew from this verse that the jinn enter Paradise. Al-Qurtubi makes it the third of his three questions on the verse: it shows that the jinn will enter Paradise and have spouses of their own kind there, and he too cites Damra. Al-Baghawi quotes az-Zajjaj that the verse shows the jinn are like humans in having marital union. These are the commentators' readings of the verse, reported as theirs; the article takes no creedal side.",
+            "bn": "তাবারী বর্ণনাটির আগে বলেন, কিছু আলেম এ আয়াত থেকে সিদ্ধান্ত টেনেছেন যে জিনেরা জান্নাতে যাবে। কুরতুবী আয়াতটির উপর তাঁর ৩টি আলোচনার তৃতীয়টি এ নিয়েই করেন: আয়াতটি দেখায়, জিনেরা জান্নাতে যাবে, আর সেখানে নিজেদের জাতের সঙ্গী পাবে। তিনিও দামরার কথা উল্লেখ করেন। বাগাভী যাজ্জাজের কথা আনেন যে, দাম্পত্য মিলনের বেলায় জিনও মানুষের মতো, আয়াতটি তার প্রমাণ। এগুলো তাফসীরকারদের নিজস্ব ব্যাখ্যা, তাঁদের নামেই উল্লেখ করা হলো। এ প্রবন্ধ কোনো আকীদাগত পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honour Promised, Nothing Ruled",
+          "bn": "সম্মানের প্রতিশ্রুতি, কোনো বিধান নয়"
+        },
+        "p": [
+          {
+            "en": "One thing should be said plainly. The verse describes the companions given in Paradise to those who feared the standing before their Lord. It is a promise of honour inside a description of reward. It sets no worldly ruling, ranks no woman of this world, and says nothing against any woman today, married or unmarried, by what has or has not happened to her. Its commentators read it as a gift of the Hereafter. No commentary fetched for this verse attaches a hadith to it.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি জান্নাতের সেই সঙ্গিনীদের বর্ণনা দেয়, যাদের দেওয়া হবে রবের সামনে দাঁড়ানোর ভয় যারা করেছে তাদের। প্রতিদানের বর্ণনার ভেতরে এটি সম্মানের এক প্রতিশ্রুতি। দুনিয়ার কোনো বিধান এ আয়াত থেকে আসে না। দুনিয়ার কোনো নারীর মর্যাদাও এ দিয়ে মাপা হয় না। বিবাহিত হোক বা অবিবাহিত, তার জীবনে কী ঘটেছে বা ঘটেনি, তা নিয়ে আজকের কোনো নারীর বিরুদ্ধে আয়াতটি কিছুই বলে না। তাফসীরকারেরা একে আখিরাতের দান হিসেবেই পড়েন। এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "Then the refrain returns at 55:57: so which of the favours of your Lord would you deny? The verse holds two kinds of faithfulness together, eyes that rest on one and a purity no one has touched, and as-Sa'di's gloss runs both ways, each spouse's glance kept on the other. The verse does not command anything here, but a reader who hopes for such faithfulness in the next life has good reason to begin practising its first half now: keeping the eyes, and the heart behind them, for what is rightfully one's own.",
+            "bn": "এরপর ৫৫:৫৭ আয়াতে ফিরে আসে সেই প্রশ্ন: অতএব তোমরা তোমাদের রবের কোন কোন নিয়ামত অস্বীকার করবে? আয়াতটি দুই রকম বিশ্বস্ততাকে একসঙ্গে ধরে রাখে: একজনের উপর থেমে থাকা চোখ, আর এমন পবিত্রতা যা কেউ ছোঁয়নি। সা'দীর ব্যাখ্যা দুই দিকেই যায়, স্বামী-স্ত্রী দুজনের দৃষ্টিই একে অপরের উপর রাখা। আয়াত এখানে কোনো আদেশ দেয় না। তবু আখিরাতে এমন বিশ্বস্ততার আশা যে রাখে, তার প্রথম অংশটির চর্চা এখনই শুরু করার যথেষ্ট কারণ তার আছে: নিজের চোখ, আর চোখের পেছনের হৃদয়, শুধু তার জন্য রাখা, যা ন্যায্যভাবে নিজের।"
+          }
+        ]
+      }
+    ]
+  },
   "55:58": {
     "sections": [
       {
