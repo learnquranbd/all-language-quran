@@ -11,6 +11,142 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "93:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Surah Opened in Daylight",
+          "bn": "দিনের আলোয় খোলা সূরা"
+        },
+        "p": [
+          {
+            "en": "Wa-d-duha: and by the forenoon. Surah ad-Duha opens with a single Arabic word, the particle of the oath joined to the thing sworn by. Al-Qurtubi records that the surah is Makki by agreement and eleven verses long, and Ibn Kathir and al-Baghawi also mark it as Makki. The oath does not stand alone. Verse 93:2 adds a second, by the night when it settles, and the Muyassar, which treats 93:1 to 93:3 as one passage, moves from the two oaths straight to what they are sworn over: your Lord has not left you, O Prophet, nor hated you by the slowing of revelation to you.",
+            "bn": "ওয়াদ-দুহা: পূর্বাহ্নের শপথ। সূরা আদ-দুহা শুরু হয় একটিমাত্র আরবি শব্দে, যেখানে শপথের অব্যয় জুড়ে আছে যার শপথ করা হচ্ছে তার সঙ্গে। কুরতুবী জানান, সূরাটি সর্বসম্মতভাবে মাক্কী, আয়াত সংখ্যা ১১। ইবন কাসীর ও বাগাভীও একে মাক্কী বলেছেন। শপথটি একা দাঁড়িয়ে নেই। ৯৩:২ আয়াত যোগ করে দ্বিতীয় শপথ: রাতের শপথ, যখন তা থিতু হয়। মুয়াসসার ৯৩:১ থেকে ৯৩:৩ পর্যন্ত এক অংশ ধরে ব্যাখ্যা করে, আর দুই শপথের পরই সরাসরি চলে যায় সেই কথায়, যার জন্য শপথ: হে নবী, তোমার রব তোমাকে ছেড়ে যাননি, ওহি দেরিতে আসার কারণে তোমার উপর বিরূপও হননি।"
+          },
+          {
+            "en": "Why the surah was revealed is told in full in the article on 93:3 to 93:5: the report of Jundub in al-Bukhari (4950), the nights the Prophet ﷺ did not rise to pray, and a woman's taunt. It is not repeated here. Nor is the takbir that some reciters say from this surah onward, which Ibn Kathir discusses with notes on its chain, and which the article on 93:11 treats. This article stays with the first word: what the forenoon is, what the commentators heard in it, and what it asks of whoever recites it.",
+            "bn": "সূরাটি কেন নাযিল হয়েছিল, সে কাহিনি পুরোটা আছে ৯৩:৩ থেকে ৯৩:৫ আয়াতের প্রবন্ধে: বুখারীতে (৪৯৫০) জুনদুবের বর্ণনা, নবী ﷺ যে কয়েক রাত নামাযে দাঁড়াতে পারেননি, আর এক নারীর খোঁচা। এখানে তা আর বলা হবে না। কিছু কারী এই সূরা থেকে যে তাকবীর বলেন, ইবন কাসীর তার সনদ নিয়ে মন্তব্যসহ যা আলোচনা করেছেন, সেটাও এখানে নয়, ৯৩:১১ আয়াতের প্রবন্ধে আছে। এ প্রবন্ধ থাকবে প্রথম শব্দটির কাছেই: পূর্বাহ্ন জিনিসটা কী, তাফসীরকারেরা তাতে কী শুনেছেন, আর যে তিলাওয়াত করে তার কাছে শব্দটি কী চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Day Set Against Night",
+          "bn": "রাতের মুখোমুখি গোটা দিন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari begins plainly: our Lord swore by the duha, and it is the whole of the day. He then suggests, with the cautious words I reckon, where the word comes from: the Arab saying that a man dahiya to the sun when he came out into it and was exposed. His witness is 20:119, wa la tadha, which he glosses as: the sun will not strike you there. He adds that he has already set out the scholars' disagreement over the word, with his own preference, at 91:1, and the article on that verse follows that discussion.",
+            "bn": "তাবারী শুরু করেন সোজা কথায়: আমাদের রব দুহার শপথ করেছেন, আর দুহা মানে গোটা দিন। তারপর 'আমার ধারণা' বলে সাবধানে শব্দটির উৎস দেখান। আরবরা বলত, অমুক রোদের দিকে 'দাহিয়া' হলো, মানে বেরিয়ে এসে রোদের সামনে খোলা পড়ল। তাঁর সাক্ষী ২০:১১৯ আয়াতের 'ওয়া লা তাদহা'। তাবারী এর ব্যাখ্যা দেন: সেখানে রোদ তোমাকে লাগবে না। তিনি এ-ও জানান, শব্দটি নিয়ে আলেমদের মতভেদ আর নিজের পছন্দের মত তিনি আগেই বলে এসেছেন ৯১:১ আয়াতে। সে আলোচনা ওই আয়াতের প্রবন্ধে আছে।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi reach the same sense by another road. The duha here means the day, they say, because the very next verse sets it against the night: the pairing decides it. Both bring 7:98 as a parallel, where the people of the towns are asked whether they feel safe from Allah's punishment coming to them duhan while they play, and both explain duhan there as by day. The Muyassar folds both descriptions into one phrase: Allah swore by the time of the duha, and what is meant by it is the whole day.",
+            "bn": "কুরতুবী আর বাগাভী একই অর্থে পৌঁছান অন্য পথে। তাঁদের কথা, এখানে দুহা মানে দিন, কারণ ঠিক পরের আয়াতেই একে রাখা হয়েছে রাতের মুখোমুখি। জোড়াটাই অর্থ ঠিক করে দেয়। দুজনেই দৃষ্টান্ত হিসেবে আনেন ৭:৯৮ আয়াত, যেখানে জনপদবাসীকে জিজ্ঞেস করা হয়েছে, খেলায় মত্ত থাকা অবস্থায় 'দুহান' আল্লাহর শাস্তি এসে পড়া থেকে কি তারা নিশ্চিন্ত? দুজনেই সেখানে 'দুহান' মানে করেন দিনের বেলা। মুয়াসসার দুই বর্ণনাকে এক বাক্যে মিলিয়ে দেয়: আল্লাহ দুহার সময়ের শপথ করেছেন, আর এর দ্বারা উদ্দেশ্য গোটা দিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or the Hour the Sun Climbs",
+          "bn": "নাকি সূর্য চড়ার প্রহর"
+        },
+        "p": [
+          {
+            "en": "Against the whole-day reading stands a narrower one. At-Tabari reports, under the words it was said, that the time of the duha is meant, and gives with his chain to Qatada the gloss: an hour among the hours of the day. Al-Baghawi names Qatada and Muqatil for the same side and describes the hour: the one in which the sun has risen high and the day is moderate in heat and cold, in summer and in winter. On this reading the oath is by the forenoon itself, a stretch of morning that is gentle in every season.",
+            "bn": "গোটা দিনের ব্যাখ্যার পাশে আছে আরেকটি, তুলনায় সরু। তাবারী 'বলা হয়েছে' কথাটি দিয়ে জানান, এখানে দুহার সময়টুকুই উদ্দেশ্য। নিজের সনদে কাতাদা থেকে তিনি আনেন এই ব্যাখ্যা: দিনের প্রহরগুলোর একটি প্রহর। বাগাভী এ মতের পক্ষে কাতাদা ও মুকাতিলের নাম নেন এবং প্রহরটির বর্ণনা দেন: যখন সূর্য উপরে উঠে আসে, আর গরমে-ঠান্ডায়, গ্রীষ্মে-শীতে দিনটা থাকে মাঝামাঝি। এই পাঠে শপথ পূর্বাহ্নেরই, সকালের সেই অংশের, যা সব ঋতুতেই কোমল।"
+          },
+          {
+            "en": "As-Sa'di's single sentence holds something of both: He, exalted, swore by the day when its light spreads, at the duha. The oath is by the day, but by the day at one moment, once its light has spread. None of the texts consulted settles the question for the reader, and this article does not either. At-Tabari states his own view, the whole day, and still records Qatada's hour; al-Baghawi gives the whole day first, with its proof, and then Qatada and Muqatil. The sides are set down here as each mufassir gives them.",
+            "bn": "সা'দীর একটিমাত্র বাক্যে দুটোরই কিছু আছে: মহান আল্লাহ শপথ করেছেন দিনের, যখন দুহার সময় তার আলো ছড়িয়ে পড়ে। শপথ দিনেরই, তবে দিনের একটি বিশেষ মুহূর্তের, যখন আলো ছড়িয়ে গেছে। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই পাঠকের জন্য প্রশ্নটার মীমাংসা করে দেয় না, এ প্রবন্ধও করবে না। তাবারী নিজের মত জানান, গোটা দিন, তবু কাতাদার প্রহরের কথাও লিখে রাখেন। বাগাভী আগে গোটা দিনের মত দলিলসহ দেন, তারপর কাতাদা ও মুকাতিলের মত। প্রত্যেক মুফাসসির যেভাবে দিয়েছেন, দুই পক্ষ এখানে সেভাবেই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Forenoon of Speech to Musa",
+          "bn": "মূসার সঙ্গে কথার পূর্বাহ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then carries a reading the others consulted here do not. Qatada, Muqatil and Ja'far as-Sadiq, he writes, said that Allah swore by the duha in which He spoke to Musa (AS), and by the night of the Mi'raj. On this view the two oaths of 93:1 and 93:2 point to two particular moments, a forenoon of speech and a night of ascent, rather than to every day and every night. Al-Qurtubi gives no chain for it, and none of the other tafsirs consulted for this verse mentions it.",
+            "bn": "কুরতুবী এরপর এমন এক ব্যাখ্যা আনেন, যা এখানে দেখা অন্য তাফসীরে নেই। তিনি লেখেন, কাতাদা, মুকাতিল ও জা'ফর আস-সাদিক বলেছেন: আল্লাহ শপথ করেছেন সেই দুহার, যখন তিনি মূসা (আঃ)-এর সঙ্গে কথা বলেছিলেন, আর মি'রাজের রাতের। এই মতে ৯৩:১ ও ৯৩:২ আয়াতের দুই শপথ প্রতিদিনের দিন আর প্রতিরাতের রাতের দিকে নয়, বরং দুটি বিশেষ মুহূর্তের দিকে ইশারা করে: কথোপকথনের এক পূর্বাহ্ন, আর ঊর্ধ্বগমনের এক রাত। কুরতুবী এর কোনো সনদ দেননি, আর এ আয়াতের জন্য দেখা অন্য কোনো তাফসীরে এর উল্লেখ নেই।"
+          },
+          {
+            "en": "The names deserve a second look. Al-Baghawi attributes to Qatada and Muqatil the time-of-duha reading, the hour of the risen sun; at-Tabari's chain to Qatada gives an hour among the hours of the day; al-Qurtubi attributes to the same two men, with Ja'far, the forenoon of Musa. The transmissions are kept side by side as each mufassir gives them. Al-Qurtubi adds one more, introduced with it is said: the duha is the hour in which the sorcerers fell down in prostration, and he offers 20:59, let the people be gathered at duha, as its explanation.",
+            "bn": "নামগুলোর দিকে আরেকবার তাকানো দরকার। বাগাভী কাতাদা ও মুকাতিলের নামে দেন দুহার সময়ের ব্যাখ্যা, সূর্য উপরে ওঠার প্রহর। তাবারীর সনদে কাতাদা বলেন, দিনের প্রহরগুলোর একটি প্রহর। আর কুরতুবী ওই দুজনেরই নামে, সঙ্গে জা'ফরকে রেখে, দেন মূসা (আঃ)-এর পূর্বাহ্নের ব্যাখ্যা। প্রত্যেক মুফাসসির যেভাবে বর্ণনা দিয়েছেন, এখানে সেগুলো পাশাপাশি রাখা হলো। কুরতুবী 'বলা হয়' দিয়ে আরও একটি মত আনেন: দুহা সেই প্রহর, যখন জাদুকরেরা সিজদায় লুটিয়ে পড়েছিল। এর ব্যাখ্যা হিসেবে তিনি দেখান ২০:৫৯ আয়াত: লোকদের যেন দুহার সময় জড়ো করা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By the Lord of the Forenoon",
+          "bn": "পূর্বাহ্নের রবের শপথ"
+        },
+        "p": [
+          {
+            "en": "A last note in al-Qurtubi turns from the word to the grammar of the oath. The ahl al-ma'ani, the scholars of meaning, say of this verse and of others like it that something is left unspoken: its sense is, by the Lord of the duha. On that account the one sworn by is Allah, named as Lord of the forenoon, and the forenoon is what He is Lord over. Al-Qurtubi records the view as theirs and ends his passage there. It stands beside the plain reading, in which the forenoon itself is what is sworn by.",
+            "bn": "কুরতুবীর শেষ মন্তব্যটি শব্দ থেকে সরে যায় শপথের বাক্যগঠনে। আহলুল মা'আনী, অর্থতত্ত্বের আলেমগণ, এ আয়াত ও এ ধরনের অন্য আয়াত সম্পর্কে বলেন, এখানে একটি শব্দ উহ্য আছে। আসল অর্থ: দুহার রবের শপথ। এই হিসাবে শপথ আসলে আল্লাহর নামেই, পূর্বাহ্নের রব হিসেবে তাঁকে ডাকা হয়েছে, আর পূর্বাহ্ন হলো যার তিনি রব। কুরতুবী মতটি তাঁদের নামেই উদ্ধৃত করেন, আর সেখানেই তাঁর আলোচনা শেষ। এর পাশেই রয়েছে সরল পাঠ, যেখানে শপথ খোদ পূর্বাহ্নের।"
+          },
+          {
+            "en": "The Muyassar keeps the plain reading and answers the question it raises with a rule. After explaining both oaths it adds: Allah swears by whatever He wills of His creatures; as for the creature, it is not permitted for him to swear by other than his Creator, for swearing by other than Allah is shirk. Those are the Muyassar's words, and the judgement is its own. They draw a line between the Speaker and the hearer. Allah may swear by the forenoon; the person reciting the verse, who hears Him do it, may not.",
+            "bn": "মুয়াসসার সরল পাঠটিই রাখে, আর এতে যে প্রশ্ন জাগে তার জবাব দেয় একটি নিয়ম দিয়ে। দুই শপথের ব্যাখ্যার পর সে যোগ করে: আল্লাহ তাঁর সৃষ্টির যেটার ইচ্ছা শপথ করেন। কিন্তু সৃষ্টির জন্য তার স্রষ্টা ছাড়া অন্য কিছুর নামে শপথ করা জায়েয নয়, কারণ আল্লাহ ছাড়া অন্য কিছুর নামে শপথ শিরক। কথাগুলো মুয়াসসারের, রায়টাও তার নিজের। এতে বক্তা আর শ্রোতার মাঝে একটা সীমারেখা টানা হয়। আল্লাহ পূর্বাহ্নের শপথ করতে পারেন। কিন্তু যে বান্দা আয়াতটি তিলাওয়াত করে এবং তাঁকে শপথ করতে শোনে, সে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Swear by Allah or Keep Quiet",
+          "bn": "আল্লাহর নামে, নয়তো চুপ"
+        },
+        "p": [
+          {
+            "en": "No tafsir consulted for this verse attaches a hadith to the Muyassar's rule, so what follows is a general narration, not a report tied to this verse. Al-Bukhari (6646) records from Ibn Umar that the Messenger of Allah ﷺ came upon Umar ibn al-Khattab while he was travelling with a group of riders and swearing by his father. The page's English gives the Prophet's words: \"Lo! Allah forbids you to swear by your fathers, so whoever has to take an oath, he should swear by Allah or keep quiet.\"",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীর মুয়াসসারের নিয়মটির সঙ্গে কোনো হাদীস জোড়েনি। তাই নিচের বর্ণনা সাধারণ, এ আয়াতের সঙ্গে বাঁধা নয়। বুখারী (৬৬৪৬) ইবন উমার (রাঃ) থেকে বর্ণনা করেন: উমার ইবনুল খাত্তাব (রাঃ) একদল আরোহীর সঙ্গে পথ চলছিলেন আর নিজের বাবার নামে কসম খাচ্ছিলেন। রাসূলুল্লাহ ﷺ তাঁর কাছে এসে বললেন: \"শোনো! আল্লাহ তোমাদের নিষেধ করেছেন বাপ-দাদার নামে কসম খেতে। কাজেই যাকে কসম খেতেই হয়, সে যেন আল্লাহর নামে কসম খায়, নয়তো চুপ থাকে।\""
+          },
+          {
+            "en": "At-Tirmidhi (1535), also a general narration, records that Ibn Umar heard a man say, no, by the Ka'bah, and told him that nothing is sworn by other than Allah, for he had heard the Messenger of Allah ﷺ say: \"Whoever swears by other than Allah, he has committed disbelief or shirk.\" At-Tirmidhi grades it hasan. He adds that some of the people of knowledge explain the words disbelief or shirk as a stern warning, and he gives as their proof the report of the Prophet ﷺ forbidding Umar to swear by his fathers.",
+            "bn": "তিরমিযীর (১৫৩৫) বর্ণনাও সাধারণ। ইবন উমার (রাঃ) এক লোককে বলতে শুনলেন: না, কা'বার কসম। তিনি তাকে বললেন, আল্লাহ ছাড়া অন্য কিছুর নামে কসম খাওয়া যায় না, কারণ আমি রাসূলুল্লাহ ﷺ-কে বলতে শুনেছি: \"যে আল্লাহ ছাড়া অন্য কিছুর নামে কসম খায়, সে কুফর করল অথবা শিরক করল।\" তিরমিযী হাদীসটিকে হাসান বলেছেন। তিনি আরও জানান, কিছু আলেম 'কুফর অথবা শিরক' কথাটিকে কঠোর সতর্কবাণী হিসেবে ব্যাখ্যা করেন। তাঁদের দলিল হিসেবে তিনি আনেন সেই বর্ণনা, যেখানে নবী ﷺ উমার (রাঃ)-কে বাপ-দাদার নামে কসম খেতে নিষেধ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Maker of Light and Dark",
+          "bn": "আলো ও আঁধারের স্রষ্টা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's comment on the oath itself is short. In his Arabic tafsir it is an oath from Allah by the duha and by the light He has placed in it. The English abridgement carries on to the next verse and then reads the pair together: this is a clear proof of the power of the Creator of this light and that darkness. It sets two passages beside it, 92:1 and 92:2, by the night as it envelops and by the day as it appears, and 6:96, which calls Him the Cleaver of the daybreak who has appointed the night for resting.",
+            "bn": "শপথটি নিয়ে ইবন কাসীরের মন্তব্য সংক্ষিপ্ত। তাঁর আরবি তাফসীরে এটি আল্লাহর শপথ, দুহার এবং তাতে তিনি যে আলো রেখেছেন তার। ইংরেজি সংক্ষিপ্ত সংস্করণ পরের আয়াত পর্যন্ত গিয়ে জোড়াটিকে একসঙ্গে পড়ে: এ হলো এই আলো আর ওই আঁধারের স্রষ্টার ক্ষমতার স্পষ্ট প্রমাণ। পাশে রাখা হয় আরও দুটি জায়গা। একটি ৯২:১ ও ৯২:২ আয়াত, রাতের শপথ যখন তা ঢেকে ফেলে, দিনের শপথ যখন তা উদ্ভাসিত হয়। অন্যটি ৬:৯৬ আয়াত, যেখানে তিনি প্রভাতের উন্মেষকারী, যিনি রাতকে করেছেন বিশ্রামের সময়।"
+          },
+          {
+            "en": "Ibn Kathir also records a different account of how the surah came. Some of the salaf, he writes, among them Ibn Ishaq, said that this surah is what Jibril revealed to the Messenger of Allah ﷺ when he appeared to him in the form in which Allah created him, drew near and came down to him while he was at al-Abtah. He cites 53:10, so He revealed to His servant what He revealed, and adds that Jibril spoke this surah to him. Ibn Kathir gives no chain for it and passes no judgement, and it is set down here as his report from them.",
+            "bn": "সূরাটি কীভাবে এল, সে বিষয়ে ইবন কাসীর ভিন্ন একটি বর্ণনাও লিখে রাখেন। তিনি বলেন, কিছু সালাফ, তাঁদের মধ্যে ইবন ইসহাক, বলেছেন: জিবরীল (আঃ) আল্লাহর সৃষ্টি করা নিজের আসল আকৃতিতে রাসূলুল্লাহ ﷺ-এর সামনে প্রকাশ পেয়েছিলেন। তিনি তখন আবতাহে ছিলেন, আর জিবরীল (আঃ) কাছে এসে তাঁর দিকে নেমে আসেন। সেই সময় যা ওহি করেছিলেন, তা এই সূরা। এখানে ইবন কাসীর উল্লেখ করেন ৫৩:১০ আয়াত: তখন তিনি তাঁর বান্দার প্রতি যা ওহি করার ছিল, তা ওহি করলেন। ইবন কাসীর এর সনদ দেননি, কোনো রায়ও দেননি। তাঁর বর্ণনা হিসেবেই কথাটি এখানে রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Daylight Before the Reassurance",
+          "bn": "সান্ত্বনার আগে দিনের আলো"
+        },
+        "p": [
+          {
+            "en": "Read in its place, the verse does its work before a single word of comfort arrives. The article on 93:3 to 93:5 tells of nights when the Prophet ﷺ did not rise and of a taunt that he had been left. The surah answers, but not at once. It first sets the listener in daylight, then in a night that settles, and only then says: your Lord has not left you. Whether the duha is the whole day or the climbing hour, every reading the commentators give is a reading of daytime, and the reassurance reaches a listener already standing in it.",
+            "bn": "নিজের জায়গায় রেখে পড়লে দেখা যায়, সান্ত্বনার একটি শব্দ আসার আগেই আয়াতটি তার কাজ সেরে ফেলে। ৯৩:৩ থেকে ৯৩:৫ আয়াতের প্রবন্ধে আছে সেই রাতগুলোর কথা, যখন নবী ﷺ নামাযে দাঁড়াতে পারেননি, আর সেই খোঁচার কথা যে তাঁকে ছেড়ে দেওয়া হয়েছে। সূরা জবাব দেয়, তবে সঙ্গে সঙ্গে নয়। প্রথমে শ্রোতাকে দাঁড় করায় দিনের আলোয়, তারপর থিতু হয়ে আসা রাতে, তারপর বলে: তোমার রব তোমাকে ছেড়ে যাননি। দুহা গোটা দিন হোক বা সূর্য চড়ার প্রহর, তাফসীরকারদের প্রতিটি ব্যাখ্যাই দিনের আলোর ব্যাখ্যা। ফলে সান্ত্বনা যখন আসে, শ্রোতা তখন আলোর ভেতরেই দাঁড়িয়ে।"
+          },
+          {
+            "en": "Ibn Kathir's line gives the reader a way to hold this. The Creator of the light is the Creator of the dark, and the surah swears by both, one after the other. What follows is a reflection, not a tafsir: nothing in the texts consulted turns the oath into a promise to any particular reader. Yet a season of silence, in a life or in a heart, is not outside His making either. The surah that answers a time of waiting opens by naming the morning, and it asks the one who reads it to remember that the night is also His.",
+            "bn": "ইবন কাসীরের কথাটি পাঠককে বিষয়টা ধরে রাখার একটা উপায় দেয়। যিনি আলোর স্রষ্টা, তিনিই আঁধারের স্রষ্টা, আর সূরাটি একের পর এক দুটোরই শপথ করে। এরপর যা বলা হচ্ছে তা চিন্তা, তাফসীর নয়। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এই শপথকে কোনো নির্দিষ্ট পাঠকের জন্য প্রতিশ্রুতি বানায়নি। তবু জীবনে বা মনে নীরবতার কোনো মৌসুমও তাঁর সৃষ্টির বাইরে নয়। অপেক্ষার এক সময়ের জবাবে যে সূরা এল, তা শুরু হয় সকালের নাম নিয়ে। আর যে পড়ে, তাকে মনে করিয়ে দেয় যে রাতও তাঁরই।"
+          },
+          {
+            "en": "The Muyassar's rule gives the verse a second, quieter use. Each time a believer recites wa-d-duha, he hears Allah swear by a creature of His, and is reminded that he himself may swear only by Allah. So the forenoon becomes both a thing to look at and a thing not to swear by. With its pair, the night of 93:2, the oath asks for two responses from whoever hears it: to see the light, and the dark, as His making, and to keep his own oaths for Him alone.",
+            "bn": "মুয়াসসারের নিয়মটি আয়াতটিকে আরেকটি নীরব কাজে লাগায়। মুমিন যতবার 'ওয়াদ-দুহা' তিলাওয়াত করেন, ততবার শোনেন আল্লাহ তাঁর এক সৃষ্টির শপথ করছেন। আর মনে পড়ে, তিনি নিজে শপথ করতে পারেন শুধু আল্লাহর নামে। পূর্বাহ্ন তাই একসঙ্গে দুটো জিনিস হয়ে ওঠে: চেয়ে দেখার মতো জিনিস, আর যার নামে শপথ চলে না এমন জিনিস। জোড়ার অন্য শপথ, ৯৩:২ আয়াতের রাত, তার সঙ্গে মিলে শ্রোতার কাছে দুটি সাড়া চায়: আলো আর আঁধার দুটোকেই তাঁর সৃষ্টি বলে দেখা, আর নিজের শপথ শুধু তাঁর জন্য রাখা।"
+          }
+        ]
+      }
+    ]
+  },
   "93:3-5": {
     "sections": [
       {

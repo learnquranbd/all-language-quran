@@ -40885,6 +40885,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give from your wealth to be made pure before Allah, not to be seen, and settle what you owe before you give what is extra.",
     "lessonBn": "মানুষকে দেখাতে নয়, আল্লাহর কাছে পবিত্র হতে নিজের সম্পদ থেকে দান করুন, আর নফল দেওয়ার আগে যা পাওনা তা আগে মিটিয়ে দিন।"
+  },
+  "93:1": {
+    "reflectionEn": "The surah opens with a single word: by the forenoon. Before any comfort is spoken, the listener is set down in daylight. The next verse swears by the night when it settles, and only then comes the sentence the oaths are sworn over: your Lord has not left you, nor is He displeased. The commentators differ over whether the word means the whole day or only the bright hour after the sun climbs, yet every reading points at a light the listener did not make and cannot hold back. Allah swears by what He wills of His creation; we swear only by Him. So which of my nights am I living as though no morning were promised after it?",
+    "reflectionBn": "সূরাটি শুরু হয় একটিমাত্র শব্দে: পূর্বাহ্নের শপথ। সান্ত্বনার কোনো কথা আসার আগেই শ্রোতাকে দাঁড় করানো হয় দিনের আলোয়। পরের আয়াতে শপথ রাতের, যখন তা থিতু হয়ে আসে। তারপরই আসে সেই বাক্য, যার জন্য এত শপথ: তোমার রব তোমাকে ছেড়ে যাননি, তোমার উপর নারাজও নন। শব্দটির মানে গোটা দিন, নাকি সূর্য উপরে ওঠার পরের উজ্জ্বল প্রহরটুকু, তা নিয়ে তাফসীরকারদের মত আলাদা। তবে প্রতিটি ব্যাখ্যাই এমন এক আলোর দিকে ইশারা করে, যা শ্রোতা নিজে বানায়নি, আটকেও রাখতে পারে না। আল্লাহ তাঁর সৃষ্টির যেটার ইচ্ছা শপথ করেন। আমরা শপথ করি শুধু তাঁর নামে। তাহলে আমার কোন রাতগুলো আমি এমনভাবে কাটাচ্ছি, যেন তার পরে কোনো সকালের ওয়াদা নেই?",
+    "pointsEn": [
+      "When did I last stop to notice the morning light itself, and not only the tasks I had to finish in it?",
+      "Which silence in my life am I reading as abandonment, when it may only be the night that comes before a forenoon?",
+      "Do my words ever lean on oaths by something other than Allah, even out of habit or as a joke?",
+      "If the bright hour of the day is worth an oath from my Lord, how am I spending my own forenoons?",
+      "Who do I know who is living through a long night, and what small light could I carry to them this week?"
+    ],
+    "pointsBn": [
+      "শেষ কবে থেমে দাঁড়িয়ে সকালের আলোটাকেই খেয়াল করেছি, শুধু সে আলোয় সারতে হবে এমন কাজগুলো নয়?",
+      "আমার জীবনের কোন নীরবতাকে আমি পরিত্যাগ বলে ধরে নিচ্ছি, অথচ হয়তো তা পূর্বাহ্নের আগের রাত মাত্র?",
+      "অভ্যাসে বা ঠাট্টাচ্ছলে হলেও আমার মুখে কি কখনো আল্লাহ ছাড়া অন্য কিছুর নামে কসম উঠে আসে?",
+      "দিনের উজ্জ্বল প্রহর যদি আমার রবের শপথের যোগ্য হয়, তবে আমার নিজের সকালগুলো আমি কীভাবে কাটাচ্ছি?",
+      "চেনাজানা কে এখন লম্বা কোনো রাত পার করছে, আর এ সপ্তাহে তার কাছে কোন ছোট্ট আলোটুকু আমি নিয়ে যেতে পারি?"
+    ],
+    "lessonEn": "Allah swears by the light of day before He comforts His Prophet: trust that your night is not the last word, and swear only by Him.",
+    "lessonBn": "নবী ﷺ-কে সান্ত্বনা দেওয়ার আগে আল্লাহ দিনের আলোর শপথ করেছেন। ভরসা রাখুন, আপনার রাতই শেষ কথা নয়, আর শপথ করুন শুধু তাঁর নামে।"
   }
 };
 
