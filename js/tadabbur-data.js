@@ -40187,6 +40187,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an draws the Fire with sights people knew; let the picture move you to fear it and to ask Allah for safety from it while there is time.",
     "lessonBn": "কুরআন আগুনের ছবি আঁকে মানুষের চেনা দৃশ্য দিয়ে। সেই ছবি যেন আপনাকে আগুনের ভয় জাগায়, আর সময় থাকতেই আল্লাহর কাছে তা থেকে নিরাপত্তা চাইতে শেখায়।"
+  },
+  "78:20": {
+    "reflectionEn": "Of everything on earth, the mountains look the least likely to go anywhere. Earlier in this surah they are called stakes. Here, on the Day of Decision, they are set moving and become a mirage: something the eye still takes for solid while there is nothing left inside it, and then not even that. If the firmest thing I can see will end as an appearance, I should ask what I am leaning on. Position, savings, health and reputation can look like mountains from where I stand. None of them is evil; each is lent for a time. The verse does not ask me to despise them. It asks me not to mistake them for the ground, and to rest my weight on the One who sets mountains moving.",
+    "reflectionBn": "পৃথিবীর সবকিছুর মধ্যে পাহাড়কেই সবচেয়ে অনড় মনে হয়। এই সূরারই আগের দিকে পাহাড়কে বলা হয়েছে কীলক। অথচ এখানে, মীমাংসার দিনে, সেই পাহাড়কে চালিয়ে দেওয়া হবে, আর তা হয়ে যাবে মরীচিকা। চোখ তখনো তাকে কিছু একটা ভাবে, কিন্তু ভেতরে আর কিছুই নেই। তারপর সেই দেখাটুকুও থাকে না। যা দেখি তার মধ্যে সবচেয়ে মজবুত জিনিসটাই যদি শেষে শুধু চোখের ভুল হয়ে যায়, তাহলে নিজেকে জিজ্ঞেস করা দরকার, আমি ভর দিয়ে আছি কিসের উপর। পদ, সঞ্চয়, সুস্থতা, সুনাম, যেখানে দাঁড়িয়ে আছি সেখান থেকে সবই পাহাড়ের মতো দেখায়। এগুলো খারাপ কিছু নয়, কিছুদিনের জন্য ধার দেওয়া মাত্র। আয়াতটি এগুলোকে তুচ্ছ করতে বলে না। বলে, এগুলোকে মাটি ভেবে ভুল করবেন না। ভর রাখুন তাঁর উপর, যিনি পাহাড়কেও চালিয়ে দেন।",
+    "pointsEn": [
+      "What in my life do I treat as a mountain, so solid that I never picture it moving?",
+      "If that thing were gone tomorrow, what would still be holding me up?",
+      "Do I spend more care on how my life looks from a distance than on what it is up close?",
+      "When I hear that the mountains will be set moving, does the Day feel nearer to me, or does it stay a picture I watch from far off?",
+      "What deed can I do this week that will still stand when the earth is laid bare?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে কোন জিনিসকে আমি পাহাড় ভেবে বসে আছি, এতটাই মজবুত যে তার নড়ে যাওয়ার কথা কখনো কল্পনাও করি না?",
+      "কাল যদি সেটা চলে যায়, তখন আমাকে আর কী ধরে রাখবে?",
+      "দূর থেকে আমার জীবন কেমন দেখায়, সে চিন্তা কি কাছ থেকে তা আসলে কেমন, তার চেয়ে বেশি করি?",
+      "পাহাড় চালিয়ে দেওয়ার কথা শুনলে সেই দিনটাকে কি কাছে মনে হয়, নাকি তা দূর থেকে দেখা একটা ছবি হয়েই থাকে?",
+      "এ সপ্তাহে এমন কোন আমল করতে পারি, যা পৃথিবী উন্মুক্ত প্রান্তর হয়ে গেলেও টিকে থাকবে?"
+    ],
+    "lessonEn": "Even the mountains will end as a mirage. Hold the things of this world lightly, and put your weight on Allah and on deeds that will still stand on that Day.",
+    "lessonBn": "পাহাড়ও একদিন মরীচিকা হয়ে যাবে। দুনিয়ার জিনিস হালকা হাতে ধরুন, আর ভর রাখুন আল্লাহর উপর ও এমন আমলের উপর, যা সেদিনও টিকে থাকবে।"
   }
 };
 

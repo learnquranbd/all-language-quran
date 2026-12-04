@@ -891,6 +891,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "78:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "Gates Above, Mirage Below",
+          "bn": "ওপরে দরজা, নিচে মরীচিকা"
+        },
+        "p": [
+          {
+            "en": "Wa suyyirat al-jibalu fa-kanat saraba: and the mountains are set moving, and they become a mirage. The verse belongs to a run of scenes from the Day that 78:17 has just called an appointed time. The Horn is blown and people come in crowds (78:18); the sky is opened and becomes gates (78:19); then this verse turns from the sky to the mountains. The verses after it, 78:21 and 78:22, turn again, to the Fire lying in wait for the transgressors.",
+            "bn": "ওয়া সুয়্যিরাতিল জিবালু ফাকানাত সারাবা: আর পাহাড়গুলোকে চালিয়ে দেওয়া হবে, ফলে সেগুলো হয়ে যাবে মরীচিকা। ৭৮:১৭ আয়াত সবে যে দিনটিকে নির্ধারিত সময় বলেছে, এ আয়াত সেই দিনের ধারাবাহিক দৃশ্যগুলোর একটি। শিঙ্গায় ফুঁক পড়ে, মানুষ দলে দলে আসে (৭৮:১৮)। আকাশ খুলে দেওয়া হয়, তা হয়ে যায় অনেক দরজা (৭৮:১৯)। তারপর এ আয়াত আকাশ থেকে চোখ ফেরায় পাহাড়ের দিকে। এর পরের দুই আয়াত, ৭৮:২১ ও ৭৮:২২, আবার মোড় নেয় সীমালঙ্ঘনকারীদের জন্য ওঁৎ পেতে থাকা জাহান্নামের দিকে।"
+          },
+          {
+            "en": "The verse is built like the verse before it. Each opens with a passive verb whose doer is not named, and each closes with fa-kanat and a single noun: the sky was opened, fa-kanat abwaba; the mountains were set moving, fa-kanat saraba. The pairing sits in the Arabic wording of the two verses themselves. Above, what was closed becomes open; below, what was heavy and fixed becomes something the eye can barely hold. This article stays with the second half of that pair.",
+            "bn": "আগের আয়াত আর এ আয়াতের গড়ন একই রকম। আরবিতে দুটিরই শুরু এমন এক ক্রিয়া দিয়ে, যেখানে কাজটা কে করছেন তা বলা হয়নি। আর দুটিরই শেষ ফাকানাত আর একটিমাত্র বিশেষ্য দিয়ে। আকাশ খুলে দেওয়া হলো, ফাকানাত আবওয়াবা। পাহাড় চালিয়ে দেওয়া হলো, ফাকানাত সারাবা। জোড়টা দুই আয়াতের আরবি শব্দেই দেখা যায়। ওপরে যা বন্ধ ছিল তা খুলে যায়। নিচে যা ভারী আর অনড় ছিল, তা এমন কিছু হয়ে যায় যাকে চোখ ঠিকমতো ধরে রাখতে পারে না। এই লেখা থাকবে জোড়ের দ্বিতীয় অংশটি নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Moved, or Blasted Away?",
+          "bn": "চালানো, নাকি উপড়ে ফেলা?"
+        },
+        "p": [
+          {
+            "en": "Suyyirat is a passive verb from the root s-y-r, to go or travel, and Ma'arif al-Qur'an renders it set in motion. It explains that the mountains, which are taken as the very example of firmness and strength, will be shifted from their positions and become like particles of dust flying in the air. Al-Baghawi gives the direction in a short phrase: moved from the face of the earth. As-Sa'di also keeps the verb of motion: the mountains move until they become like scattered dust.",
+            "bn": "সুয়্যিরাত ক্রিয়াটি এসেছে স-য়-র ধাতু থেকে, যার অর্থ চলা বা ভ্রমণ করা। কাজটা কে করছেন, ক্রিয়ার গঠনে তা বলা নেই। মাআরিফুল কুরআন এর অর্থ করে: গতিশীল করা হবে। তার ব্যাখ্যায়, যে পাহাড়কে দৃঢ়তা আর শক্তির উদাহরণ হিসেবে ধরা হয়, তাকে তার জায়গা থেকে সরিয়ে দেওয়া হবে, আর তা হয়ে যাবে বাতাসে উড়ে বেড়ানো ধূলিকণার মতো। বাগাভী অল্প কথায় দিক বলে দেন: পৃথিবীর বুক থেকে সরিয়ে নেওয়া হবে। সা'দীও চলার ক্রিয়াটাই ধরে রাখেন: পাহাড় চলতে থাকবে, শেষে হয়ে যাবে ছড়ানো ধুলোর মতো।"
+          },
+          {
+            "en": "At-Tabari reads the verb more violently. In his words the mountains were blasted, nusifat, and so torn out from their roots. Al-Muyassar uses the same verb and adds a clause that sharpens it: the mountains were blasted after they had stood firm. Al-Qurtubi records both lines without choosing between them. It is said, he writes, that suyyirat means blasted from their roots; and it is said that it means removed from their places. He names no authority for either view.",
+            "bn": "তাবারী ক্রিয়াটিকে পড়েন আরও প্রচণ্ড অর্থে। তাঁর ভাষায় পাহাড়গুলোকে নুসিফাত করা হলো, চূর্ণ করে উড়িয়ে দেওয়া হলো, আর এভাবে শিকড় থেকে উপড়ে ফেলা হলো। মুয়াসসার একই ক্রিয়া ব্যবহার করে, সঙ্গে জুড়ে দেয় একটা কথা, যাতে অর্থটা আরও ধারালো হয়: অটল থাকার পর পাহাড়গুলোকে চূর্ণ করে উড়িয়ে দেওয়া হলো। কুরতুবী দুটো মতই উল্লেখ করেন, কোনোটিকে বেছে নেন না। তিনি লেখেন, বলা হয়েছে, সুয়্যিরাত মানে শিকড়সহ চূর্ণ করে উড়িয়ে দেওয়া। আবার বলা হয়েছে, এর মানে নিজ নিজ জায়গা থেকে সরিয়ে দেওয়া। কোনো মতের সঙ্গেই তিনি কারও নাম জুড়ে দেননি।"
+          },
+          {
+            "en": "The two readings are close, but they are not the same. The first dwells on movement: mountains leaving the places where they stood. The second dwells on destruction: mountains pulled up and broken. The texts fetched for this verse set them side by side without arguing for either, and this article leaves them there. The verse, like 78:19, does not say who sets the mountains moving; in 18:47 the same verb is spoken by Allah in the first person: the Day We set the mountains moving.",
+            "bn": "দুটি ব্যাখ্যা কাছাকাছি, কিন্তু হুবহু এক নয়। প্রথমটির জোর চলার উপর: পাহাড় যেখানে দাঁড়িয়ে ছিল, সেখান থেকে সরে যাচ্ছে। দ্বিতীয়টির জোর ধ্বংসের উপর: পাহাড় উপড়ে ফেলে ভেঙে দেওয়া হচ্ছে। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলো মত দুটো পাশাপাশি রেখেছে, কোনোটির পক্ষে যুক্তি দেয়নি। এই লেখাও সেগুলোকে সেভাবেই রেখে দিচ্ছে। ৭৮:১৯ আয়াতের মতো এ আয়াতও বলে না পাহাড় কে চালাবেন। ১৮:৪৭ আয়াতে আল্লাহ নিজে 'আমি' বলে একই ক্রিয়া ব্যবহার করেছেন: যেদিন আমি পাহাড়গুলোকে চালিয়ে দেব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for Vanishing Water",
+          "bn": "মিলিয়ে যাওয়া পানির নাম"
+        },
+        "p": [
+          {
+            "en": "Then fa-kanat saraba. Ma'arif al-Qur'an, citing two classical dictionaries, the Sihah and ar-Raghib, says the word sarab literally means to disappear, and that it also names the mirage: the illusion of a sheet of water seen in a desert, which looks like water from a distance and disappears when a person comes near it. On that account the noun holds both halves of the picture in itself, the seeming from far away and the vanishing up close.",
+            "bn": "তারপর ফাকানাত সারাবা। মাআরিফুল কুরআন দুটি প্রাচীন অভিধান, সিহাহ আর রাগিবের বরাত দিয়ে বলে, সারাব শব্দের আক্ষরিক অর্থ অদৃশ্য হয়ে যাওয়া। আবার মরীচিকাকেও সারাব বলে। মরুভূমিতে দূর থেকে মনে হয় পানির চাদর বিছানো, কাছে গেলে তা মিলিয়ে যায়। এই ব্যাখ্যা মানলে একটি শব্দের মধ্যেই পুরো ছবিটা ধরা আছে: দূর থেকে দেখা দেওয়া, আর কাছে গেলে হারিয়ে যাওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi gives the plainest gloss: the mountains became nothing, as a mirage is nothing; whoever sees it thinks it water, and it is not water. Al-Muyassar says only that the mountains became like the mirage. As-Sa'di does not use the word mirage in his comment at all. He says the mountains become like scattered dust, and moves straight on to Allah deciding between His creatures by a judgement that does not wrong anyone.",
+            "bn": "কুরতুবীর ব্যাখ্যা সবচেয়ে সোজা: পাহাড়গুলো কিছুই রইল না, যেমন মরীচিকা কিছুই না। যে দেখে সে ভাবে পানি, অথচ তা পানি নয়। মুয়াসসার শুধু এটুকু বলে যে পাহাড়গুলো মরীচিকার মতো হয়ে গেল। সা'দী তাঁর ব্যাখ্যায় মরীচিকা শব্দটাই আনেননি। তিনি বলেন, পাহাড় হয়ে যাবে ছড়ানো ধুলোর মতো। তারপর সরাসরি চলে যান পরের কথায়: আল্লাহ তাঁর সৃষ্টির মধ্যে এমন ফয়সালা করবেন, যাতে কারও উপর জুলুম হবে না।"
+          },
+          {
+            "en": "A small difference between the verse and its explainers is worth noticing. The verse does not say the mountains became like a mirage; it says they became a mirage, with no word of comparison. At-Tabari, al-Baghawi, al-Qurtubi and al-Muyassar all unpack it as a likeness, with ka or kama, like. The Qur'an's own other use of the word sarab, which this article comes to below, does carry the ka of comparison.",
+            "bn": "আয়াত আর তার ব্যাখ্যাকারীদের মধ্যে ছোট্ট একটা তফাত লক্ষ করার মতো। আয়াত বলে না যে পাহাড় মরীচিকার মতো হয়ে গেল। বলে, পাহাড় মরীচিকা হয়ে গেল, তুলনার কোনো শব্দ ছাড়াই। তাবারী, বাগাভী, কুরতুবী আর মুয়াসসার সবাই একে খুলে বলেছেন উপমা হিসেবে, কা বা কামা, অর্থাৎ 'মতো' শব্দ দিয়ে। কুরআনে সারাব শব্দের আরেকটি ব্যবহার আছে, সামনে সে কথায় আসছি। সেখানে তুলনার কা শব্দটি আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dust to the Onlooker's Eye",
+          "bn": "দর্শকের চোখে ধুলোর মেঘ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari joins the two images in a single sentence. The blasted mountains, he says, were made haba'an munbaththan, scattered dust, to the eye of the onlooker, like the mirage that whoever sees it from afar thinks is water, while in truth it is dust. Al-Baghawi says almost the same in fewer words: scattered dust to the eye of the onlooker, like the mirage. For both of them, what the watcher takes for something is a haze of dust; the mirage names how it looks, the dust names what it is.",
+            "bn": "তাবারী দুটো ছবিকে এক বাক্যে জুড়ে দেন। তিনি বলেন, চূর্ণ করে উড়িয়ে দেওয়া পাহাড়গুলোকে বানানো হলো হাবাআন মুনবাসসান, ছড়ানো ধুলো, দর্শকের চোখে। যেন সেই মরীচিকা, দূর থেকে যে দেখে সে ভাবে পানি, অথচ আসলে তা ধুলো। বাগাভীও প্রায় একই কথা বলেন, আরও কম শব্দে: দর্শকের চোখে ছড়ানো ধুলো, মরীচিকার মতো। দুজনের কাছেই দর্শক যাকে কিছু একটা ভাবছে, তা আসলে ধুলোর ঝাপসা মেঘ। মরীচিকা বলে দেয় সেটা দেখতে কেমন, আর ধুলো বলে দেয় সেটা আসলে কী।"
+          },
+          {
+            "en": "The phrase haba'an munbaththan is word for word the Qur'an's own at 56:6. There, after the mountains are crumbled in 56:5, they become haba'an munbaththa, scattered dust, and that verse opens with the same fa-kanat as this one. As-Sa'di's al-haba' al-mabthuth is the same pair of words in another grammatical form. Setting the two verses side by side is the commentators' work, not a statement in either verse, and 56:6 is cited here as a parallel only.",
+            "bn": "হাবাআন মুনবাসসান কথাটা হুবহু কুরআনেরই, ৫৬:৬ আয়াতে। সেখানে ৫৬:৫ আয়াতে পাহাড় গুঁড়িয়ে দেওয়ার পর বলা হয়েছে, সেগুলো হয়ে যাবে হাবাআন মুনবাসসা, ছড়ানো ধুলো। আর সে আয়াতের শুরুও এ আয়াতের মতো ফাকানাত দিয়ে। সা'দীর আল-হাবাউল মাবসুস একই শব্দজোড়, শুধু রূপটা আলাদা। দুই আয়াতকে পাশাপাশি রাখা তাফসীরকারদের কাজ। কোনো আয়াত নিজে এ কথা বলে না। তাই ৫৬:৬ এখানে শুধু সমান্তরাল আয়াত হিসেবে উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Something, Then Nothing Left",
+          "bn": "আগে কিছু, পরে কিছুই না"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the verse two stages. First, fa-kanat saraba means that the mountains are made to seem to the onlooker as though they were something, when they are not anything. Then, after this, they go entirely, so that there is neither substance nor trace of them: fa-la 'ayna wa-la athar. On his reading the mirage is not the end of the mountains but a moment on the way to it, the last time anyone sees them as anything at all.",
+            "bn": "ইবন কাসীর আয়াতটিকে দুই ধাপে দেখেন। প্রথমে ফাকানাত সারাবা মানে, দর্শকের চোখে পাহাড়গুলোকে কিছু একটা মনে হবে, অথচ সেগুলো আর কিছুই নয়। তারপর, এর পরে, সেগুলো পুরোপুরি চলে যাবে। না থাকবে তাদের কোনো অস্তিত্ব, না কোনো চিহ্ন: ফালা আইনা ওয়ালা আসার। তাঁর ব্যাখ্যায় মরীচিকা পাহাড়ের শেষ নয়, শেষের পথে একটা মুহূর্ত। কেউ শেষবারের মতো সেগুলোকে কিছু একটা হিসেবে দেখছে, এই সেই মুহূর্ত।"
+          },
+          {
+            "en": "He frames the verse with four others, given here as references only: 27:88, where the mountains are thought solid yet pass as clouds pass; 101:5, where they are like carded wool; 20:105 to 20:107, where Allah blasts them and leaves a level plain with no dip or rise in it; and 18:47, the Day the mountains are set moving and the earth is seen laid bare. The stages that commentators build from verses like these are taken up under 20:105 and are not retold here.",
+            "bn": "তিনি আয়াতটির পাশে আরও চারটি আয়াত রাখেন, যেগুলো এখানে শুধু বরাত হিসেবে দেওয়া হলো। ২৭:৮৮, যেখানে পাহাড়কে অনড় ভাবা হয়, অথচ তা মেঘের মতো চলে যায়। ১০১:৫, যেখানে পাহাড় হবে ধুনা পশমের মতো। ২০:১০৫ থেকে ২০:১০৭, যেখানে আল্লাহ পাহাড়কে চূর্ণ করে উড়িয়ে দেবেন আর মাটিকে রেখে দেবেন এমন সমতল করে, যাতে কোনো খাদ বা উঁচু জায়গা থাকবে না। আর ১৮:৪৭, যেদিন পাহাড় চালিয়ে দেওয়া হবে আর পৃথিবীকে দেখা যাবে উন্মুক্ত। এমন আয়াত থেকে তাফসীরকারেরা যে ধাপগুলো সাজান, তার আলোচনা আছে ২০:১০৫ আয়াতের লেখায়। এখানে তা আর বলা হচ্ছে না।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it. The narration in Ibn Kathir's passage on these verses, about the interval between the two blowings of the Horn, belongs to 78:18 and is discussed there. Nor do the sources give a cause of revelation for this verse. It is read in its place in the sequence, as one of the sights of the appointed Day, and that is how this article reads it.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীরে এর সঙ্গে কোনো হাদীস যুক্ত নেই। এই আয়াতগুলো নিয়ে ইবন কাসীরের আলোচনায় শিঙ্গায় দুইবার ফুঁক দেওয়ার মাঝের সময় নিয়ে যে বর্ণনা আছে, তা ৭৮:১৮ আয়াতের সঙ্গে সম্পর্কিত, আর সেখানেই তার আলোচনা হয়েছে। এ আয়াতের কোনো শানে নুযূলও এসব উৎসে নেই। আয়াতটিকে তাই পড়া হয় ধারাবাহিকতার ভেতরে তার নিজের জায়গায়, নির্ধারিত দিনের দৃশ্যগুলোর একটি হিসেবে। এই লেখাও সেভাবেই পড়ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stakes Earlier, Moving Now",
+          "bn": "আগে কীলক, এখন চলমান"
+        },
+        "p": [
+          {
+            "en": "The verb of this verse returns elsewhere in the Qur'an. Wa idha al-jibalu suyyirat, and when the mountains are set moving, is 81:3, in the same passive form. In 18:47 Allah speaks in the first person: the Day We set the mountains moving. In 52:10 the mountains themselves are the subject: they move, a moving. So the doer this verse leaves unnamed is named in 18:47. In 13:31 the same passive appears in a different setting altogether, a supposition about a recitation by which mountains might be moved, and it does not belong with these scenes.",
+            "bn": "এ আয়াতের ক্রিয়াটি কুরআনের অন্য জায়গাতেও এসেছে। ওয়া ইযাল জিবালু সুয়্যিরাত, আর যখন পাহাড়গুলোকে চালিয়ে দেওয়া হবে: এটি ৮১:৩, ক্রিয়ার রূপও হুবহু এক। ১৮:৪৭ আয়াতে আল্লাহ নিজে বলেন: যেদিন আমি পাহাড়গুলোকে চালিয়ে দেব। ৫২:১০ আয়াতে পাহাড় নিজেই চলে, প্রবল চলা। ফলে এ আয়াত যাঁর নাম বলেনি, ১৮:৪৭ তাঁর নাম বলে দেয়। ১৩:৩১ আয়াতেও একই রূপ আছে, তবে প্রসঙ্গ একেবারে ভিন্ন। সেখানে কথা হচ্ছে এমন এক তিলাওয়াত নিয়ে, যা দিয়ে পাহাড় সরানো যেত বলে ধরে নেওয়া হচ্ছে। সে আয়াত এই দৃশ্যগুলোর সঙ্গে মেলে না।"
+          },
+          {
+            "en": "The surah itself sets up a contrast. In 78:7, among the things Allah lists as His making, the mountains are called awtad, stakes. Later in the same surah those mountains are set moving and become a mirage. The surah does not comment on the contrast; it puts the stakes and the mirage in a single recitation and lets the listener hold both. The commentaries fetched for this verse do not draw the line back to 78:7, so it is offered here as an observation on the text, not as anyone's reading.",
+            "bn": "সূরাটি নিজেই একটা বৈপরীত্য তৈরি করে রেখেছে। ৭৮:৭ আয়াতে আল্লাহ তাঁর সৃষ্টির যে তালিকা দেন, সেখানে পাহাড়কে বলা হয়েছে আওতাদ, কীলক। একই সূরার পরের দিকে সেই পাহাড়ই চালিয়ে দেওয়া হয়, আর তা হয়ে যায় মরীচিকা। সূরা এ বৈপরীত্য নিয়ে কোনো মন্তব্য করে না। কীলক আর মরীচিকা দুটোকেই এক তিলাওয়াতের ভেতরে রেখে দেয়, আর শ্রোতার হাতে ছেড়ে দেয় দুটোকে একসঙ্গে ধরে রাখার ভার। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলো ৭৮:৭ আয়াতের সঙ্গে এই যোগসূত্র টানেনি। তাই এটা এখানে রাখা হলো আয়াতের শব্দ নিয়ে একটা পর্যবেক্ষণ হিসেবে, কারও ব্যাখ্যা হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Thirsty Traveller's Mirage",
+          "bn": "তৃষ্ণার্ত পথিকের মরীচিকা"
+        },
+        "p": [
+          {
+            "en": "The noun sarab appears in only a single other verse of the Qur'an, 24:39. There it describes the deeds of those who disbelieved: like a mirage in a lowland, which the thirsty traveller takes for water, until he reaches it and finds it nothing, and finds Allah there, who pays him his account in full. That verse uses the comparison ka-sarabin, like a mirage. The commentaries fetched on 78:20 do not mention 24:39; what follows reads the two verses side by side, and is not attributed to any of them.",
+            "bn": "কুরআনে সারাব শব্দটি আর মাত্র একটি আয়াতে এসেছে, ২৪:৩৯। সেখানে কাফিরদের আমলের বর্ণনা: যেন নিচু প্রান্তরের মরীচিকা। তৃষ্ণার্ত পথিক তাকে পানি ভাবে। কাছে গিয়ে দেখে, তা কিছুই নয়। বরং সেখানে পায় আল্লাহকে, যিনি তার হিসাব পুরোপুরি চুকিয়ে দেন। সে আয়াতে আছে তুলনার শব্দ, কা-সারাবিন, মরীচিকার মতো। ৭৮:২০ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলো ২৪:৩৯ আয়াতের কথা তোলেনি। তাই নিচের কথাগুলো দুই আয়াত পাশাপাশি রেখে পড়া, এগুলো কোনো তাফসীরকারের নামে নয়।"
+          },
+          {
+            "en": "Placed together, the two verses use a single word for two things that look solid and are not. In 24:39 it is the deeds a person counted on; here it is the mountains. The wording of al-Qurtubi's gloss on this verse, that the onlooker thinks it water and it is not, comes close to the wording of 24:39, though he does not cite it. Ma'arif al-Qur'an calls the mountains the example of firmness and strength, and that is why the picture lands: if the firmest thing in sight can end as an appearance, so can anything a person leans on in place of Allah.",
+            "bn": "দুই আয়াত পাশাপাশি রাখলে দেখা যায়, একই শব্দ দিয়ে দুটো জিনিসের কথা বলা হয়েছে, যা দেখতে মজবুত অথচ আসলে তা নয়। ২৪:৩৯ আয়াতে তা মানুষের ভরসার আমল, এখানে পাহাড়। এ আয়াতে কুরতুবীর ব্যাখ্যার ভাষা, দর্শক ভাবে পানি অথচ তা পানি নয়, ২৪:৩৯ আয়াতের ভাষার খুব কাছাকাছি, যদিও তিনি সে আয়াতের বরাত দেননি। মাআরিফুল কুরআন পাহাড়কে বলে দৃঢ়তা আর শক্তির উদাহরণ। ছবিটা তাই গভীরে গিয়ে লাগে। চোখের সামনের সবচেয়ে মজবুত জিনিসও যদি শেষে চোখের ভুল হয়ে যায়, তাহলে আল্লাহকে বাদ দিয়ে মানুষ যার উপর ভর দেয়, তারও একই পরিণতি হতে পারে।"
+          },
+          {
+            "en": "Neither verse is a verdict on anyone alive. The verse in An-Nur describes the deeds of those it describes, as Allah judges them, and this verse describes the mountains on the Last Day. Neither gives a reader licence to call another living person's work a mirage, or to pronounce on any person or community. The deeds a reader is able to test against these verses are their own, and that is where the verses point.",
+            "bn": "কোনো আয়াতই জীবিত কোনো মানুষের ব্যাপারে রায় নয়। সূরা নূরের আয়াতটি বর্ণনা করে সে যাদের কথা বলে তাদের আমল, আল্লাহ যেভাবে তার বিচার করেন। আর এ আয়াত বর্ণনা করে শেষ দিনে পাহাড়ের অবস্থা। জীবিত কারও কাজকে মরীচিকা বলে দেওয়ার, কিংবা কোনো ব্যক্তি বা সম্প্রদায়ের ব্যাপারে রায় দেওয়ার অনুমতি কোনো আয়াতই পাঠককে দেয় না। পাঠক এই আয়াতের সামনে যাচাই করতে পারেন কেবল নিজের আমল, আর আয়াতগুলোর ইশারাও সেদিকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where to Rest Your Weight",
+          "bn": "ভর রাখবেন কোথায়"
+        },
+        "p": [
+          {
+            "en": "What the verse leaves with the listener is a question of weight. People lean on what looks immovable: a house, a salary, a name, a family's standing, health that has never failed them. The verse condemns none of these, and none is evil in itself. But it shows the most immovable thing on earth ending as something the eye takes for solid while there is nothing in it. Whatever a person has set on the same footing as the mountains will not outlast them.",
+            "bn": "আয়াতটি শ্রোতার কাছে রেখে যায় একটা প্রশ্ন: ভর রাখছেন কিসের উপর? মানুষ ভর দেয় সেসব জিনিসের উপর, যা অনড় মনে হয়। বাড়ি, বেতন, নাম, পরিবারের মর্যাদা, কখনো ভেঙে না পড়া স্বাস্থ্য। আয়াত এর কোনোটিকেই নিন্দা করে না, আর এগুলো নিজে থেকে খারাপও নয়। কিন্তু আয়াত দেখায়, পৃথিবীর সবচেয়ে অনড় জিনিসটিও শেষে এমন কিছু হয়ে যায়, যাকে চোখ মজবুত ভাবে অথচ ভেতরে কিছু নেই। পাহাড়ের সমান ভরসা যার উপর রাখা হয়েছে, তা পাহাড়ের চেয়ে বেশি দিন টিকবে না।"
+          },
+          {
+            "en": "The surah answers what does last within a few verses, and the answer is a record rather than a substance. 78:29 says that everything has been counted in writing, and 78:40 shows a person looking at what their own hands sent ahead. Those verses have their own places and are pointed to here only. Between them and this verse stands 78:21, the Fire lying in wait, so the mirage is no curiosity of landscape. It is the last view before the reckoning.",
+            "bn": "কী টিকে থাকে, সূরা কয়েক আয়াতের মধ্যেই তার জবাব দেয়, আর সে জবাব কোনো বস্তু নয়, একটা লিখিত হিসাব। ৭৮:২৯ বলে, সবকিছু লিখে গুনে রাখা হয়েছে। ৭৮:৪০ দেখায়, মানুষ তাকিয়ে আছে নিজের হাতে আগে পাঠানো আমলের দিকে। সেসব আয়াতের আলোচনা তাদের নিজ নিজ জায়গায়, এখানে শুধু ইশারা দেওয়া হলো। এদের আর এ আয়াতের মাঝখানে আছে ৭৮:২১, ওঁৎ পেতে থাকা জাহান্নাম। তাই মরীচিকা এখানে প্রকৃতির কোনো কৌতূহলী দৃশ্য নয়। হিসাবের আগে এটাই শেষ দৃশ্য।"
+          },
+          {
+            "en": "A practical way to carry the verse is to look once a week at what you are quietly counting on, and ask of each thing whether it would still be there when the mountains are set moving. A prayer offered, a debt paid, a wrong put right, a kindness nobody saw: these belong to what the surah says is counted in writing. The mountains are held in place by the One who will move them, and He is the One to lean on.",
+            "bn": "আয়াতটিকে সঙ্গে রাখার একটা সহজ উপায়: সপ্তাহে একবার দেখে নিন, চুপচাপ কিসের উপর ভরসা করে আছেন। প্রতিটি জিনিস নিয়ে নিজেকে জিজ্ঞেস করুন, পাহাড় যেদিন চালিয়ে দেওয়া হবে, সেদিন কি এটা থাকবে? আদায় করা নামাজ, শোধ করা ঋণ, শুধরে নেওয়া অন্যায়, কেউ দেখেনি এমন দয়া, এগুলো সেই সবকিছুর মধ্যে পড়ে, যা লিখে রাখা হচ্ছে বলে সূরা জানায়। পাহাড়কে যিনি জায়গায় ধরে রেখেছেন, তিনিই একদিন তা চালিয়ে দেবেন। ভর রাখার জায়গা তিনিই।"
+          }
+        ]
+      }
+    ]
+  },
   "78:23": {
     "sections": [
       {
