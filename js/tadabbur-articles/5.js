@@ -3843,6 +3843,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:65": {
+    "sections": [
+      {
+        "h": {
+          "en": "Wa Law After the Rebuke",
+          "bn": "তিরস্কারের পরে ওয়া লাও"
+        },
+        "p": [
+          {
+            "en": "The passage before this verse is a long rebuke of the People of the Book. Verse 5:59 asks whether they resent the believers for anything but faith, 5:60 answers a mockery, 5:62 and 5:63 describe hurrying into sin and the silence of their scholars, and 5:64 quotes a saying about Allah and answers it. Then, with no change of address and no pause, the Qur'an says wa law anna ahl al-kitab amanu wa-ttaqaw: and if only the People of the Book had believed and guarded themselves.",
+            "bn": "এ আয়াতের আগের অংশটা আহলে কিতাবের প্রতি দীর্ঘ তিরস্কার। ৫:৫৯ জিজ্ঞেস করে, ঈমান ছাড়া আর কোন কারণে তারা মুমিনদের উপর রুষ্ট? ৫:৬০ ঠাট্টার জবাব দেয়। ৫:৬২ ও ৫:৬৩ বলে গুনাহের দিকে তাদের ছুটে চলা আর তাদের আলেমদের নীরবতার কথা। ৫:৬৪ আল্লাহ সম্পর্কে তাদের একটা কথা উদ্ধৃত করে তার জবাব দেয়। এরপর সম্বোধন না বদলে, কোনো বিরতি ছাড়াই কুরআন বলে: ওয়া লাও আন্না আহলাল কিতাবি আমানূ ওয়াত্তাকাও, যদি আহলে কিতাব ঈমান আনত আর তাকওয়া অবলম্বন করত।"
+          },
+          {
+            "en": "As-Sa'di reads the turn as the point of the verse. This, he says, is from His generosity and bounty: having named the ugly deeds of the People of the Book, their faults and their false sayings, He invites them to repentance, and tells them that if they believed and guarded against sins He would expiate their misdeeds, whatever those misdeeds were. The rebuke was real. It was not the last word. The last word in this short run is an offer, and the offer names its terms.",
+            "bn": "সা'দী এই মোড়টাকেই আয়াতের মূল কথা হিসেবে দেখেন। তিনি বলেন, এ আল্লাহর দয়া ও দানশীলতা। আহলে কিতাবের মন্দ কাজ, দোষত্রুটি আর বাতিল কথাবার্তার উল্লেখ করার পর তিনি তাদের তওবার দিকে ডাকছেন। জানিয়ে দিচ্ছেন, তারা ঈমান আনলে আর গুনাহ থেকে বেঁচে চললে তিনি তাদের গুনাহ মোচন করে দেবেন, সে গুনাহ যেমনই হোক। তিরস্কারটা সত্যি ছিল, তবে সেটাই শেষ কথা নয়। এ ছোট অংশের শেষ কথা একটা প্রস্তাব, আর প্রস্তাবটা নিজের শর্তও জানিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Verbs, Two Answers",
+          "bn": "দুই শর্ত, দুই প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "The verse is twelve Arabic words, and it is built as one conditional. Law, if, introduces something that did not happen: had they believed. Al-Qurtubi notes the grammar: anna stands in the nominative position, and the same construction returns in the next verse, wa law annahum aqamu al-tawrat. The condition is two verbs in the past tense, amanu, they believed, and ittaqaw, they guarded themselves. Al-Qurtubi glosses amanu with saddaqu, they affirmed as true.",
+            "bn": "আয়াতটি আরবিতে বারোটি শব্দ, আর পুরোটা একটিমাত্র শর্তবাক্য। লাও শব্দটা এমন কিছুর কথা বলে যা ঘটেনি: যদি তারা ঈমান আনত। কুরতুবী ব্যাকরণের দিকটা দেখান। আন্না এখানে রফা অবস্থানে বসেছে, মানে বাক্যে কর্তার জায়গায়, আর পরের আয়াতে ওয়া লাও আন্নাহুম আকামুত তাওরাতা বাক্যে একই গঠন আবার ফিরে আসে। শর্তে দুটি অতীতকালের ক্রিয়া: আমানূ, তারা ঈমান আনল, আর ইত্তাকাও, তারা নিজেদের বাঁচিয়ে চলল। আমানূর অর্থ কুরতুবী করেন সাদ্দাকূ, অর্থাৎ তারা সত্য বলে মেনে নিল।"
+          },
+          {
+            "en": "The answer is two verbs as well, each opened by the lam that answers law, as al-Qurtubi points out: la-kaffarna, We would surely have covered their misdeeds, and la-adkhalnahum, We would surely have admitted them to jannat al-na'im, the Gardens of bliss. The speaker is We, Allah Himself, and the promise is His. The two halves match: two acts asked of them, two acts promised from Him, one removing what lies behind them and one opening what lies ahead.",
+            "bn": "জবাবেও দুটি ক্রিয়া, আর প্রতিটির শুরুতে সেই লাম যা লাও-এর জবাব দেয়, কুরতুবী তা উল্লেখ করেন। লাকাফফারনা: আমি অবশ্যই তাদের গুনাহ ঢেকে দিতাম। লাআদখালনাহুম: আমি অবশ্যই তাদের দাখিল করতাম জান্নাতুন নাঈমে, নিয়ামতে ভরা জান্নাতে। বক্তা স্বয়ং আল্লাহ, প্রতিশ্রুতিও তাঁর। দুই অংশ একে অপরের সঙ্গে মেলে। তাদের কাছে চাওয়া হয়েছে দুটি কাজ, আর আল্লাহর পক্ষ থেকে প্রতিশ্রুতিও দুটি। একটি পেছনের বোঝা সরিয়ে দেয়, অন্যটি সামনের পথ খুলে দেয়।"
+          },
+          {
+            "en": "The conditional should be read honestly. Law does not say that the People of the Book are forgiven; it says what would have followed had they met the terms. Nor does it offer the reward for a name or a lineage. The promise is attached to faith together with taqwa, and both verbs are needed. That is the shape of the offer, and it is the same shape whoever reads it.",
+            "bn": "শর্তবাক্যটা সৎভাবে পড়া দরকার। লাও বলে না যে আহলে কিতাবকে মাফ করে দেওয়া হয়েছে। বলে, শর্ত পূরণ করলে কী হতো। প্রতিদানটাও কোনো নাম বা বংশের জন্য নয়। প্রতিশ্রুতি বাঁধা ঈমান আর তাকওয়া দুটোর সঙ্গে, আর দুটো ক্রিয়াই লাগবে। প্রস্তাবের চেহারা এটাই, যে-ই পড়ুক না কেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believed in What, Guarded From What",
+          "bn": "কিসে ঈমান, কিসে থেকে বাঁচা"
+        },
+        "p": [
+          {
+            "en": "The commentators fill in the two verbs, and their glosses overlap more than they differ. At-Tabari names the People of the Book as the Jews and the Christians, and reads amanu as believing in Allah and in His Messenger Muhammad ﷺ, affirming him, following him and what was sent down to him. Ibn Kathir has believed in Allah and His Messenger. The Muyassar has affirmed Allah and His Messenger. Al-Baghawi is shortest: believed in Muhammad ﷺ.",
+            "bn": "তাফসীরকারেরা দুটি ক্রিয়ার ভেতরের কথা খুলে বলেন, আর তাঁদের ব্যাখ্যায় মিলই বেশি, অমিল কম। তাবারীর মতে আহলে কিতাব মানে ইয়াহূদী ও নাসারা। আমানূর অর্থ তিনি করেন আল্লাহ ও তাঁর রাসূল মুহাম্মাদ ﷺ-এর প্রতি ঈমান আনা, তাঁকে সত্য বলে মেনে নেওয়া, তাঁর অনুসরণ করা আর তাঁর প্রতি যা নাযিল হয়েছে তা মানা। ইবন কাসীর বলেন, আল্লাহ ও তাঁর রাসূলের প্রতি ঈমান। মুয়াসসার বলে, আল্লাহ ও তাঁর রাসূলকে সত্য বলে মানা। বাগাভী সবচেয়ে সংক্ষেপে বলেন: মুহাম্মাদ ﷺ-এর প্রতি ঈমান।"
+          },
+          {
+            "en": "As-Sa'di gives the widest list: belief in Allah, His angels, all of His Books and all of His messengers. At-Tabari also relays Qatada, who keeps to the verse's own vocabulary: they believed in what Allah sent down, and guarded against what Allah made unlawful. These are not rival readings. One names the Messenger the People of the Book were being called to, another names the whole of faith, another names the revelation, and each sentence is true of the others.",
+            "bn": "সবচেয়ে বড় তালিকা দেন সা'দী: আল্লাহ, তাঁর ফেরেশতা, তাঁর সব কিতাব আর তাঁর সব রাসূলের প্রতি ঈমান। তাবারী কাতাদার কথাও আনেন, যিনি আয়াতের নিজের শব্দের কাছাকাছি থাকেন: আল্লাহ যা নাযিল করেছেন তাতে তারা ঈমান আনত, আর আল্লাহ যা হারাম করেছেন তা থেকে বেঁচে চলত। এগুলো পরস্পরবিরোধী ব্যাখ্যা নয়। কেউ নাম নিয়েছেন সেই রাসূলের, যাঁর দিকে আহলে কিতাবকে ডাকা হচ্ছিল। কেউ নাম নিয়েছেন পুরো ঈমানের, কেউ ওহীর। একজনের কথা অন্যজনের কথার ভেতরেও সত্য।"
+          },
+          {
+            "en": "Ittaqaw gets the same treatment. At-Tabari: they guarded against what Allah forbade them, and kept away from it. Ibn Kathir: they guarded against the forbidden things and sins they used to commit. Al-Qurtubi: shirk and sins. Al-Baghawi: kufr. The Muyassar spells taqwa out in both directions, obeying Allah's commands and avoiding His prohibitions. The glosses are named here side by side, and none of them needs to be chosen over the others.",
+            "bn": "ইত্তাকাও শব্দেরও একই রকম ব্যাখ্যা। তাবারী বলেন: আল্লাহ যা নিষেধ করেছেন তা থেকে তারা বেঁচে চলত, দূরে থাকত। ইবন কাসীর বলেন: যে হারাম কাজ আর গুনাহে তারা লিপ্ত ছিল, তা থেকে বাঁচত। কুরতুবী বলেন: শিরক ও গুনাহ থেকে। বাগাভী বলেন: কুফর থেকে। মুয়াসসার তাকওয়াকে দুই দিক থেকেই খুলে বলে: আল্লাহর আদেশ মানা আর তাঁর নিষেধ এড়িয়ে চলা। ব্যাখ্যাগুলো এখানে পাশাপাশি রাখা হলো। একটিকে অন্যগুলোর উপরে বেছে নেওয়ার দরকার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Covered and Not Exposed",
+          "bn": "ঢাকা পড়ে, ফাঁস হয় না"
+        },
+        "p": [
+          {
+            "en": "Kaffarna is from the root k-f-r, whose basic sense is to cover. Al-Qurtubi glosses it with a single verb: ghattayna, We covered. At-Tabari draws out the whole picture: We would have effaced their sins, covered them over, and not exposed them by them. Three things are held in that sentence. The record is wiped, what remains is hidden, and the person is spared the disgrace of being shown up for what he did.",
+            "bn": "কাফফারনা এসেছে ক-ফ-র ধাতু থেকে, যার মূল অর্থ ঢেকে দেওয়া। কুরতুবী একটি ক্রিয়া দিয়ে এর অর্থ করেন: গাত্তাইনা, আমি ঢেকে দিতাম। তাবারী পুরো ছবিটা খুলে দেন: আমি তাদের গুনাহ মুছে দিতাম, সেগুলো ঢেকে রাখতাম, আর সেগুলোর কারণে তাদের লাঞ্ছিত করতাম না। এক বাক্যে তিনটি কথা। আমলনামা থেকে মুছে যায়, যা বাকি থাকে তা ঢাকা পড়ে, আর মানুষটা নিজের কাজের জন্য সবার সামনে অপমানিত হওয়া থেকে বেঁচে যায়।"
+          },
+          {
+            "en": "Ibn Kathir puts the two promises as a pair: We would have removed from them what they feared and brought them to what they sought. As-Sa'di adds the phrase that gives the verse its reach: He would expiate their misdeeds wa law kanat ma kanat, however great they were. Nothing in the verse limits the misdeeds to small ones, and the passage just before it has listed grave ones: resentment of faith, mockery, devouring what is unlawful, and a saying about Allah Himself.",
+            "bn": "ইবন কাসীর দুই প্রতিশ্রুতিকে জোড়া হিসেবে বলেন: যা তারা ভয় করত তা তাদের থেকে সরিয়ে দিতাম, আর যা তারা চাইত তা তাদের পাইয়ে দিতাম। সা'দী এমন একটা কথা যোগ করেন যা আয়াতের পরিধি দেখিয়ে দেয়: আল্লাহ তাদের গুনাহ মোচন করে দিতেন, ওয়া লাও কানাত মা কানাত, সে গুনাহ যেমনই হোক। আয়াতের কোথাও গুনাহকে ছোট গুনাহে সীমিত করা হয়নি। আর ঠিক আগের অংশেই বড় বড় গুনাহের তালিকা এসেছে: ঈমানের প্রতি আক্রোশ, ঠাট্টা, হারাম ভক্ষণ, এমনকি স্বয়ং আল্লাহ সম্পর্কে একটা কথা।"
+          },
+          {
+            "en": "Then the Gardens. At-Tabari explains jannat al-na'im as gardens in which they would live in bliss in the Hereafter, and the Muyassar also places them in the abode of the Hereafter. As-Sa'di describes them as the Gardens in which is whatever souls desire and eyes delight in, wording that echoes 43:71. The order matters: first what weighs on a person is lifted and hidden, and only then is he brought in.",
+            "bn": "তারপর জান্নাত। তাবারী জান্নাতুন নাঈমের ব্যাখ্যা করেন এমন বাগান হিসেবে, যেখানে তারা আখিরাতে সুখে থাকবে। মুয়াসসারও একে রাখে আখিরাতের আবাসে। সা'দী বলেন, এ সেই জান্নাত যেখানে আছে মন যা চায় আর চোখ যাতে তৃপ্তি পায়। এ ভাষা ৪৩:৭১ আয়াতের কথা মনে করিয়ে দেয়। ক্রমটাও লক্ষ করার মতো। প্রথমে মানুষের কাঁধের বোঝা নামিয়ে ঢেকে দেওয়া হয়, তারপর তাকে ভেতরে নেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Terms, Offered Before",
+          "bn": "একই শর্ত, আগেও দেওয়া"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith or an occasion of revelation to it; the occasion Ma'arif al-Qur'an reports concerns the saying quoted in 5:64. On 5:65 itself, Ma'arif reads the address as turned to the Jews of the passage, who had not drawn benefit from the guidance given to them, and says that even now, if they took to faith and godliness, Allah could forgive their past sins and admit them to Gardens full of bliss.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস বা নাযিলের প্রেক্ষাপট জুড়ে দেয়নি। মাআরিফুল কুরআন যে প্রেক্ষাপট বর্ণনা করে, তা ৫:৬৪ আয়াতে উদ্ধৃত কথাটি নিয়ে। ৫:৬৫ সম্পর্কে মাআরিফুল কুরআনের পাঠ হলো, এখানে সম্বোধন এ অংশের ইয়াহূদীদের প্রতি, যারা তাদের দেওয়া হিদায়াত থেকে উপকার নেয়নি। তবু এখনো যদি তারা ঈমান ও তাকওয়ার পথ ধরে, আল্লাহ তাদের আগের গুনাহ মাফ করে নিয়ামতে ভরা জান্নাতে দাখিল করতে পারেন।"
+          },
+          {
+            "en": "The pair of promises is not new in this surah. In 5:12 Allah takes a covenant from the Children of Israel and says that if they establish prayer, give zakah, believe in His messengers and support them, He will remove their misdeeds and admit them to gardens beneath which rivers flow. Verse 5:65 returns to those two promises, now framed with law: the terms had been given long before. The same pair is offered to the believers in 8:29: if you fear Allah, He will remove your misdeeds and forgive you.",
+            "bn": "প্রতিশ্রুতির এ জোড়া এই সূরায় নতুন নয়। ৫:১২ আয়াতে আল্লাহ বনী ইসরাঈলের কাছ থেকে অঙ্গীকার নেন। বলেন, তারা নামায কায়েম করলে, যাকাত দিলে, তাঁর রাসূলদের প্রতি ঈমান আনলে আর তাঁদের সাহায্য করলে তিনি তাদের গুনাহ মোচন করবেন আর এমন জান্নাতে দাখিল করবেন যার নিচে নদী বয়ে চলে। ৫:৬৫ সেই দুই প্রতিশ্রুতিতেই ফিরে আসে, এবার লাও দিয়ে: শর্তগুলো তো অনেক আগেই দেওয়া হয়েছিল। মুমিনদের সামনেও একই জোড়া রাখা হয়েছে ৮:২৯ আয়াতে: তোমরা আল্লাহকে ভয় করলে তিনি তোমাদের গুনাহ মোচন করবেন আর তোমাদের মাফ করবেন।"
+          },
+          {
+            "en": "When Ibn Kathir reaches the next verse, he sets beside it 7:96, where the same two verbs appear: had the people of the towns believed and feared Allah, We would have opened blessings from the heaven and the earth for them. That belongs to 5:66, whose subject is provision in this world, and it is not taken up here. Verse 5:65 speaks of the misdeeds and the Gardens; the verse after it speaks of the earth.",
+            "bn": "ইবন কাসীর পরের আয়াতে পৌঁছে তার পাশে রাখেন ৭:৯৬ আয়াতকে, যেখানে এই দুটি ক্রিয়াই আছে: জনপদের লোকেরা যদি ঈমান আনত আর আল্লাহকে ভয় করত, আমি আসমান ও যমীনের বরকত তাদের জন্য খুলে দিতাম। সে আলোচনা ৫:৬৬ আয়াতের, যার বিষয় দুনিয়ার রিযিক। এখানে তা তোলা হচ্ছে না। ৫:৬৫ কথা বলে গুনাহ আর জান্নাত নিয়ে, তার পরের আয়াত কথা বলে দুনিয়া নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Invitation, Never a Weapon",
+          "bn": "আহ্বান, কখনো অস্ত্র নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The passage describes what it describes: sayings and conduct among people who held the earlier Books in the time of the Messenger ﷺ, and the verse sets out what would have followed had they believed and guarded themselves. It licenses nothing against any living person or community: no contempt, no hostility, no harm, and no present-day political reading. As-Sa'di's word for the verse is an invitation to repentance, and an invitation is spoken with hope, not with a raised hand.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ অংশ যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: রাসূল ﷺ-এর যুগে আগের কিতাবধারী মানুষদের কিছু কথা ও আচরণ। আর আয়াতটি জানায়, তারা ঈমান আনলে ও তাকওয়া অবলম্বন করলে কী হতো। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। অবজ্ঞা নয়, শত্রুতা নয়, ক্ষতি নয়, আজকের রাজনীতিতে টেনে আনাও নয়। সা'দী আয়াতটিকে বলেছেন তওবার আহ্বান। আর আহ্বান জানানো হয় আশা নিয়ে, হাত তুলে নয়।"
+          },
+          {
+            "en": "The Qur'an itself refuses the easy generalisation. In 3:113 it says the People of the Book are not all alike, and in 3:199 it speaks of those among them who believe in Allah and what was revealed to the Muslims and to themselves. The door in 5:65 is also not addressed to them alone in its logic. A Muslim reader with a long run of his own faults stands before the same two terms, and has no seat as the keeper of anyone else's door.",
+            "bn": "সহজ ঢালাও কথা কুরআন নিজেই মেনে নেয় না। ৩:১১৩ আয়াতে বলা হয়েছে, আহলে কিতাব সবাই এক রকম নয়। ৩:১৯৯ আয়াত তাদের মধ্যে এমন লোকদের কথা বলে, যারা আল্লাহর প্রতি ঈমান আনে, মুসলমানদের প্রতি যা নাযিল হয়েছে তাতেও, তাদের নিজেদের প্রতি যা নাযিল হয়েছে তাতেও। ৫:৬৫ আয়াতের দরজার যুক্তিও শুধু তাদের জন্য নয়। নিজের দোষের লম্বা তালিকা নিয়ে একজন মুসলিম পাঠকও একই দুই শর্তের সামনে দাঁড়িয়ে। অন্য কারও দরজায় দারোয়ানের আসন তাঁর নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Door for My Own Record",
+          "bn": "আমার নিজের আমলনামার দরজা"
+        },
+        "p": [
+          {
+            "en": "Read this way, the verse speaks to a familiar state: the person who has heard himself described, fault by fault, and concludes that the description is final. The passage before 5:65 is as hard as any in the surah, and still the next sentence is law amanu wa-ttaqaw. If that door stands open at the end of such a rebuke, it stands open at the end of mine. Despair is the conclusion the verse does not allow.",
+            "bn": "এভাবে পড়লে আয়াতটি এক চেনা অবস্থার কথা বলে। কেউ নিজের দোষগুলো একে একে শুনেছে, আর ধরে নিয়েছে এটাই তার শেষ পরিচয়। ৫:৬৫ আয়াতের আগের অংশ এ সূরার যেকোনো অংশের মতোই কঠিন। তবু ঠিক পরের বাক্যটা হলো লাও আমানূ ওয়াত্তাকাও। এমন তিরস্কারের শেষেও যদি দরজা খোলা থাকে, তাহলে আমার দোষের তালিকার শেষেও খোলা আছে। আয়াত যে সিদ্ধান্তে পৌঁছাতে দেয় না, তা হলো হতাশা।"
+          },
+          {
+            "en": "But the door has terms, and both must be met. Belief that never reaches conduct is one verb without the other; so is careful conduct without belief behind it. In practice that may mean renewing what I affirm, about Allah, His Messenger ﷺ and what was sent down, and then naming one specific thing Allah has forbidden that I still do, and leaving it. Taqwa in the commentators' glosses is always concrete: sins, forbidden things, shirk, kufr.",
+            "bn": "তবে দরজার শর্ত আছে, আর দুটোই পূরণ করতে হবে। যে ঈমান আচরণে পৌঁছায় না, তাতে একটা ক্রিয়া আছে, অন্যটা নেই। ঈমান ছাড়া শুধু সাবধানী চালচলনেরও একই দশা। বাস্তবে এর মানে হতে পারে, আল্লাহ, তাঁর রাসূল ﷺ আর নাযিল হওয়া ওহী সম্পর্কে আমি যা মানি তা নতুন করে মনে বসানো। তারপর আল্লাহর নিষেধ করা এমন একটা নির্দিষ্ট কাজ চিহ্নিত করা যা আমি এখনো করি, আর তা ছেড়ে দেওয়া। তাফসীরকারদের ব্যাখ্যায় তাকওয়া সবসময় বাস্তব জিনিস: গুনাহ, হারাম, শিরক, কুফর।"
+          },
+          {
+            "en": "And the promise shapes how I treat others. At-Tabari's gloss on kaffarna includes not exposing them. If He who knows every misdeed offers to cover and not to shame, then the person who has been offered that covering has little ground for broadcasting someone else's past. What is covered for me, I can learn to leave covered for others.",
+            "bn": "প্রতিশ্রুতিটা অন্যের সঙ্গে আমার আচরণও গড়ে দেয়। কাফফারনার ব্যাখ্যায় তাবারী বলেছেন, তাদের লাঞ্ছিত না করা। যিনি প্রতিটি গুনাহ জানেন, তিনি যদি ঢেকে রাখার আর অপমান না করার প্রস্তাব দেন, তাহলে যাকে এ প্রস্তাব দেওয়া হয়েছে, অন্যের অতীত ঢাকঢোল পিটিয়ে বলে বেড়ানোর অধিকার তার কোথায়? আমার জন্য যা ঢেকে রাখা হয়, অন্যের বেলায়ও তা ঢাকা থাকতে দেওয়া আমি শিখতে পারি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questions at an Open Door",
+          "bn": "খোলা দরজার সামনে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Which fault of mine have I described to myself so often that I now treat it as a verdict, when the Qur'an follows even its hardest rebuke with law amanu wa-ttaqaw? When I read a verse that censures another people, do I stop at the censure, or do I read on to the terms, and then hold those terms up to my own life?",
+            "bn": "আমার কোন দোষের কথা নিজেকে এতবার বলেছি যে এখন সেটাকে রায় ধরে নিয়েছি, অথচ কুরআন তার কঠিনতম তিরস্কারের পরেও বলে লাও আমানূ ওয়াত্তাকাও? অন্য কোনো জাতির নিন্দার আয়াত পড়লে আমি কি নিন্দাতেই থেমে যাই? নাকি পড়তে থাকি শর্ত পর্যন্ত, তারপর সে শর্তগুলো নিজের জীবনের সামনে ধরি?"
+          },
+          {
+            "en": "Is my faith the kind that changes what I keep away from, or only the kind I would affirm if asked? What one forbidden thing would I have to leave this week for my taqwa to be more than a word? And when I learn of someone else's past, do I treat it the way I hope my own will be treated: covered, and not exposed?",
+            "bn": "আমার ঈমান কি আমাকে কোনো কিছু থেকে দূরে রাখে, নাকি জিজ্ঞেস করলে শুধু মুখে স্বীকার করার মতো ঈমান? এ সপ্তাহে কোন একটা হারাম ছাড়লে আমার তাকওয়া শুধু মুখের কথা থাকবে না? আর অন্য কারও অতীত জানতে পারলে আমি কি তার সঙ্গে তেমন আচরণ করি, যেমন আমি নিজের অতীতের বেলায় আশা করি: ঢাকা থাকবে, ফাঁস হবে না?"
+          }
+        ]
+      }
+    ]
+  },
   "5:68": {
     "sections": [
       {

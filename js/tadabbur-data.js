@@ -42763,6 +42763,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah sent light and a clear Book; do not hide what is true, do not chase what serves no purpose, and let that light in.",
     "lessonBn": "আল্লাহ আলো আর স্পষ্ট কিতাব পাঠিয়েছেন। সত্য লুকাবেন না, অকাজের পেছনে ছুটবেন না, আর সেই আলোকে ভেতরে আসতে দিন।"
+  },
+  "5:65": {
+    "reflectionEn": "The verses before this one name fault after fault: resentment of believers, mockery, hurrying into sin, a saying about Allah that is answered with a curse. Then, without a pause, comes wa law: and if only. If only they had believed and guarded themselves, We would have covered their misdeeds and brought them into Gardens of bliss. The censure does not end in a closed door. It ends in an open one, with the terms written on it: faith, and taqwa. I am not the people the verse names, and I have no right to stand at the door as its keeper. But I have my own run of faults. Do I believe the door is open for me, and will I walk through it on its terms?",
+    "reflectionBn": "এর আগের আয়াতগুলোতে একটার পর একটা দোষের কথা: মুমিনদের প্রতি আক্রোশ, ঠাট্টা, গুনাহের দিকে ছুটে যাওয়া, আল্লাহ সম্পর্কে এমন কথা যার জবাব এসেছে লানতে। তারপর কোনো বিরতি ছাড়াই আসে ওয়া লাও: যদি তারা ঈমান আনত আর তাকওয়া অবলম্বন করত, আমি তাদের গুনাহ ঢেকে দিতাম, তাদের দাখিল করতাম নিয়ামতে ভরা জান্নাতে। তিরস্কারের শেষে দরজা বন্ধ হয়নি। শেষ হয়েছে খোলা দরজায়, আর দরজার গায়ে শর্তও লেখা আছে: ঈমান আর তাকওয়া। আয়াত যাদের নাম নিয়েছে, আমি তাদের কেউ নই। দরজায় দারোয়ান হয়ে দাঁড়ানোর অধিকারও আমার নেই। কিন্তু আমারও তো দোষের লম্বা তালিকা আছে। আমি কি বিশ্বাস করি, দরজাটা আমার জন্যও খোলা? আর এর শর্ত মেনে কি ভেতরে ঢুকব?",
+    "pointsEn": [
+      "Which fault of mine have I come to treat as a closed door, when the Qur'an keeps writing an open one after the censure?",
+      "Is my faith the kind that changes what I guard against, or only the kind I would affirm if asked?",
+      "When I read verses that rebuke another people, do I read them as a verdict on them or as terms offered to me as well?",
+      "What would it mean this week for a misdeed of mine to be covered rather than exposed, and how should that change how I treat other people's faults?",
+      "Which one thing Allah has forbidden would I have to leave for my taqwa to be more than a word?"
+    ],
+    "pointsBn": [
+      "আমার কোন দোষটাকে আমি বন্ধ দরজা ধরে নিয়েছি, অথচ কুরআন তিরস্কারের পরেও বারবার খোলা দরজার কথা লিখে রাখে?",
+      "আমার ঈমান কি আমাকে কোনো কিছু থেকে বাঁচিয়ে চলতে শেখায়, নাকি জিজ্ঞেস করলে শুধু মুখে স্বীকার করার মতো ঈমান?",
+      "অন্য কোনো জাতিকে তিরস্কারের আয়াত পড়লে আমি কি সেটাকে তাদের উপর রায় হিসেবে পড়ি, নাকি আমার সামনেও রাখা শর্ত হিসেবে?",
+      "এ সপ্তাহে আমার কোনো গুনাহ প্রকাশ না পেয়ে ঢাকা পড়লে তার মানে কী দাঁড়ায়? আর তাতে অন্যের দোষের সঙ্গে আমার আচরণ কীভাবে বদলানো উচিত?",
+      "আল্লাহর নিষেধ করা কোন একটা জিনিস ছাড়লে আমার তাকওয়া শুধু মুখের কথা থাকবে না?"
+    ],
+    "lessonEn": "After every rebuke the Qur'an leaves a door open: believe and guard yourself, and Allah covers misdeeds, whatever they were, and admits to the Gardens of bliss.",
+    "lessonBn": "প্রতিটি তিরস্কারের পরেও কুরআন একটা দরজা খোলা রাখে: ঈমান আনুন আর তাকওয়া অবলম্বন করুন, গুনাহ যত বড়ই হোক আল্লাহ তা ঢেকে দেন আর নিয়ামতের জান্নাতে দাখিল করেন।"
   }
 };
 
