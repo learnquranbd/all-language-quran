@@ -40147,6 +40147,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Even the sky that has never failed you will one day be split open; get ready now for the Day it announces, and do not rest on shelters that only look unbreakable.",
     "lessonBn": "যে আকাশ কখনো আপনাকে নিরাশ করেনি, সেটাও একদিন বিদীর্ণ হবে। তাই যে দিনের খবর সে দেয়, তার প্রস্তুতি এখনই নিন, আর যে আশ্রয় শুধু দেখতে অভঙ্গুর, তার ওপর নিশ্চিন্ত হয়ে বসে থাকবেন না।"
+  },
+  "77:46": {
+    "reflectionEn": "Two meals are served in the same stretch of al-Mursalat. To the God-conscious it is said: eat and drink with ease, for what you used to do. A few lines later the same word reaches the deniers: eat and enjoy yourselves a little; you are criminals. It sounds like permission. It is a warning. Nothing is taken off the table at once. The meal goes on, the days go on, and that is what makes the sentence so heavy: a little is all that is left. The verse describes those who denied the Day and names no one living. So I turn it on myself. Is there a pleasure I keep enjoying only because nothing has stopped me yet?",
+    "reflectionBn": "আল-মুরসালাতের একই অংশে দুটি ভোজের কথা। মুত্তাকীদের বলা হয়: তৃপ্তির সঙ্গে খাও আর পান করো, তোমাদের আমলের বিনিময়ে। কয়েক আয়াত পরেই একই শব্দ পৌঁছায় অস্বীকারকারীদের কাছে: খাও আর অল্প কিছুদিন ভোগ করে নাও, তোমরা তো অপরাধী। শুনতে অনুমতির মতো, আসলে সতর্কবাণী। থালা এখনই সরিয়ে নেওয়া হচ্ছে না। খাওয়া চলছে, দিনও চলছে। ভারটা ঠিক এখানেই: যা বাকি আছে, তা অল্প। আয়াতটি সেই দিনকে যারা অস্বীকার করেছে তাদের বর্ণনা দেয়, আজকের কারও নাম নেয় না। তাই প্রশ্নটা নিজের দিকে ফেরাই। এমন কোনো ভোগ কি আছে, যা আমি চালিয়ে যাচ্ছি শুধু এ কারণে যে এখনো কিছু আমাকে থামায়নি?",
+    "pointsEn": [
+      "When a blessing keeps coming while I keep disobeying, do I read it as approval, or as time left to turn back?",
+      "Which pleasure in my day has quietly pushed out the deeds that would bring me nearer to Allah?",
+      "If everything I enjoy now were measured as 'a little', what would I want to have done with it?",
+      "Do I eat and enjoy like someone who hopes to hear 'with ease, for what you did', or like someone who has stopped thinking about that Day?",
+      "Have I been tempted to point this verse at other people, when it was meant first for my own heart?"
+    ],
+    "pointsBn": [
+      "অবাধ্যতার মধ্যেও যখন নিয়ামত আসতেই থাকে, আমি কি একে সম্মতি ভাবি, নাকি ফিরে আসার জন্য দেওয়া সময়?",
+      "আমার দিনের কোন ভোগটা চুপচাপ সেই আমলগুলোকে সরিয়ে দিয়েছে, যা আমাকে আল্লাহর কাছে নিয়ে যেত?",
+      "আজ যা কিছু ভোগ করছি, সবটাকে যদি 'অল্প' দিয়ে মাপা হয়, তবে তা দিয়ে আমি কী করে যেতে চাইতাম?",
+      "আমি কি এমনভাবে খাই আর উপভোগ করি, যেন একদিন শুনব 'তৃপ্তির সঙ্গে, তোমার আমলের বিনিময়ে'? নাকি সেই দিনের কথা ভাবা ছেড়ে দিয়েছি?",
+      "এ আয়াত প্রথমে আমার নিজের অন্তরের জন্য। তবু কি আমি একে অন্যদের দিকে তাক করতে চেয়েছি?"
+    ],
+    "lessonEn": "Ease that continues is not approval. The time to enjoy is short, so eat with gratitude, enjoy with remembrance, and turn back to Allah while the little remains.",
+    "lessonBn": "স্বাচ্ছন্দ্য চলতে থাকা মানেই সম্মতি নয়। ভোগের সময় অল্প, তাই শুকরিয়ার সঙ্গে খান, জিকিরের সঙ্গে উপভোগ করুন, আর এই অল্পটুকু থাকতে থাকতেই আল্লাহর দিকে ফিরে আসুন।"
   }
 };
 

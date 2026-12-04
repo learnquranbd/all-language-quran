@@ -1919,6 +1919,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "77:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words After the Feast",
+          "bn": "ভোজের পরে পাঁচটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Kulu wa tamatta'u qalilan innakum mujrimun: eat and enjoy yourselves a little; indeed, you are criminals. These are five Arabic words, and they come straight after the eighth of the surah's ten refrains, woe that day to the deniers, in 77:45. The verses before that refrain showed the God-conscious among shades, springs and fruit. Now the address swings back to the other party, and the ninth refrain follows at once in 77:47, so the verse stands boxed between two woes.",
+            "bn": "কুলূ ওয়া তামাত্তাউ কালীলান ইন্নাকুম মুজরিমূন: খাও আর অল্প কিছুদিন ভোগ করে নাও, তোমরা তো অপরাধী। আরবিতে মাত্র পাঁচটি শব্দ। এর ঠিক আগে ৭৭:৪৫ আয়াতে আসে সূরার দশটি ধুয়ার অষ্টমটি: সেদিন দুর্ভোগ মিথ্যারোপকারীদের জন্য। সেই ধুয়ার আগের আয়াতগুলো মুত্তাকীদের দেখিয়েছে ছায়া, ঝর্ণা আর ফলের মাঝে। এবার কথা আবার ফিরে যায় অপর দলের দিকে। পরক্ষণেই ৭৭:৪৭ আয়াতে আসে নবম ধুয়া। ফলে আয়াতটি দাঁড়িয়ে আছে দুই দুর্ভোগের মাঝখানে।"
+          },
+          {
+            "en": "The first word is the same command the God-conscious heard in 77:43: kulu, eat. There it was paired with drink and with hani'an, with ease, and it closed on a reason, for what you used to do. Here it is paired with tamatta'u, take your enjoyment, and with qalilan, a little, and it closes on a different reason: you are criminals. Setting the two verses side by side like this is the article's own reading, not a commentator's. The reward itself belongs to 77:41 to 77:44.",
+            "bn": "প্রথম শব্দটি সেই একই আদেশ, যা ৭৭:৪৩ আয়াতে মুত্তাকীরা শুনেছিল: কুলূ, খাও। সেখানে এর সঙ্গে ছিল পান করার কথা আর হানীআন, তৃপ্তির সঙ্গে। শেষে ছিল কারণ: তোমরা যা করতে তার বিনিময়ে। এখানে এর সঙ্গী তামাত্তাউ, ভোগ করে নাও, আর কালীলান, অল্প। শেষের কারণটিও আলাদা: তোমরা তো অপরাধী। দুই আয়াত এভাবে পাশাপাশি রাখা এ লেখারই পাঠ, কোনো তাফসীরকারের নয়। পুরস্কারের বিবরণ ৭৭:৪১ থেকে ৭৭:৪৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Command in Form, Threat in Force",
+          "bn": "রূপে আদেশ, ভেতরে হুমকি"
+        },
+        "p": [
+          {
+            "en": "Read alone, an order to eat sounds like an invitation. Five of the commentators fetched for this verse name it a threat instead. At-Tabari opens his note by saying that Allah speaks here tahaddudan wa wa'idan, as a threat and a warning from Him to those who deny the Resurrection. Ibn Kathir, in the abridged English of his commentary, calls it an address to the deniers of the Day of Judgement, commanding them with a command of threat and intimidation. Al-Qurtubi's words are wa'id wa tahdid, warning and menace, and as-Sa'di uses the same pair in the other order.",
+            "bn": "আলাদা করে পড়লে খাওয়ার আদেশকে দাওয়াত বলেই মনে হয়। এ আয়াতের জন্য সংগৃহীত তাফসীরকারদের পাঁচজন একে স্পষ্ট ভাষায় হুমকি বলেছেন। তাবারী তাঁর আলোচনা শুরু করেন এই বলে যে আল্লাহ এখানে কথা বলছেন তাহাদ্দুদান ওয়া ওয়াঈদান, অর্থাৎ পুনরুত্থান অস্বীকারকারীদের প্রতি তাঁর পক্ষ থেকে হুমকি ও সতর্কবাণী হিসেবে। ইবন কাসীরের তাফসীরের সংক্ষিপ্ত ইংরেজি রূপ বলে, সম্বোধনটি বিচারদিবস অস্বীকারকারীদের প্রতি, আর তাদের দেওয়া আদেশটি হুমকি ও ভয় দেখানোর আদেশ। কুরতুবীর ভাষায় ওয়াঈদ ওয়া তাহদীদ, সতর্কবাণী ও হুমকি। সা'দীও এই দুই শব্দই ব্যবহার করেন, শুধু উল্টো ক্রমে।"
+          },
+          {
+            "en": "Al-Muyassar puts the same judgement into a narrative frame: then Allah threatened the disbelievers, saying. So the form is a command and the force is a warning, and none of the fetched texts reads it as a licence. What follows is this article's reflection, not a commentator's. Nothing is taken from the deniers in the verse. Their food stays on the table and their days keep coming. The only things added are a measure, qalilan, a little, and a name for them, mujrimun. The weight lies in what is left unsaid about afterwards.",
+            "bn": "মুয়াসসার একই কথা বলে ঘটনার ধারায়: তারপর আল্লাহ কাফিরদের হুমকি দিলেন, বললেন। রূপে আদেশ, ভেতরে সতর্কবাণী। সংগৃহীত কোনো তাফসীর একে অনুমতি হিসেবে পড়েনি। এর পরের কথাগুলো এ লেখার নিজস্ব ভাবনা, কোনো তাফসীরকারের নয়। আয়াতে অস্বীকারকারীদের কাছ থেকে কিছুই কেড়ে নেওয়া হয়নি। খাবার রয়ে গেছে, দিনও আসছে একের পর এক। নতুন যোগ হয়েছে শুধু একটা মাপ, কালীলান, অল্প। আর যোগ হয়েছে তাদের একটা নাম, মুজরিমূন। এরপর কী আসবে, তা না বলে রাখাতেই কথাটার ভার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Whom the Words Turn",
+          "bn": "কথার মুখ কাদের দিকে"
+        },
+        "p": [
+          {
+            "en": "The verse names no addressee, and the commentators supply one, each in his own words. At-Tabari says those who deny the Resurrection, and then brings a report with his chain through Yunus and Ibn Wahb from Ibn Zayd, who said of this verse: the people of kufr are meant by it. Ibn Kathir's abridged English says the deniers of the Day of Judgement. As-Sa'di says simply al-mukadhdhibin, the deniers, which is the very word of the refrain on either side of the verse.",
+            "bn": "আয়াতে সম্বোধিতদের নাম নেই। তাফসীরকারেরা নিজ নিজ ভাষায় তা পূরণ করেন। তাবারী বলেন, যারা পুনরুত্থান অস্বীকার করে। তারপর নিজের সনদে ইউনুস ও ইবন ওয়াহবের সূত্রে তিনি ইবন যায়দের একটি উক্তি আনেন। এ আয়াত সম্পর্কে ইবন যায়দ বলেছেন: এর দ্বারা কুফরের লোকদের বোঝানো হয়েছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি রূপে আছে, বিচারদিবস অস্বীকারকারীরা। সা'দী সোজাসুজি বলেন আল-মুকাযযিবীন, মিথ্যারোপকারীরা। আয়াতের আগে ও পরে যে ধুয়া, তাতে ঠিক এই শব্দটিই আছে।"
+          },
+          {
+            "en": "Two commentators narrow it further. Al-Baghawi writes: then He said to the disbelievers of Makkah, and he adds fi al-dunya, in this world, to the eating. Ma'arif al-Qur'an, citing Abu Hayyan, says the verse addresses the disbelievers through the Prophet ﷺ: they may eat and drink and enjoy themselves in this world, but the span is short, and after it there will be nothing for them but punishment. Taken together, the readings agree that the hearers are those who rejected the Day the surah has been describing.",
+            "bn": "দুজন তাফসীরকার পরিধিটা আরও নির্দিষ্ট করেন। বাগাভী লেখেন: তারপর তিনি মক্কার কাফিরদের বললেন। খাওয়ার সঙ্গে তিনি জুড়ে দেন ফিদ-দুনইয়া, এই দুনিয়ায়। মাআরিফুল কুরআন আবু হাইয়ানের বরাতে বলে, আয়াতটি নবী ﷺ-এর মাধ্যমে কাফিরদের সম্বোধন করছে। দুনিয়ায় তারা খেতে, পান করতে, মজা করতে পারে, কিন্তু সময়টা অল্প। তারপর তাদের জন্য শাস্তি ছাড়া আর কিছুই থাকবে না। সব মিলিয়ে পাঠগুলো একমত: শ্রোতা তারা, যারা সূরায় বর্ণিত সেই দিনকে অস্বীকার করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Thread Back to the Deniers",
+          "bn": "অস্বীকারকারীদের প্রসঙ্গে ফেরা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a point of structure. He says the verse is mardud, referred back, to what came before the mention of the God-conscious. In the surah's order, that earlier passage runs up to the woe of 77:40. He then parses the words as a hal, describing the state of al-mukadhdhibin: the woe is fixed for them in the very state in which it is said to them, eat and enjoy a little. On his reading the threat and the woe belong to one sentence, joined across the verses of shade and fruit.",
+            "bn": "কুরতুবী গঠনের দিক থেকে একটি কথা যোগ করেন। তাঁর মতে আয়াতটি মারদূদ, অর্থাৎ ফিরে গিয়ে যুক্ত হয়েছে মুত্তাকীদের উল্লেখের আগের অংশের সঙ্গে। সূরার ক্রমে সেই অংশ শেষ হয় ৭৭:৪০ আয়াতের দুর্ভোগে। তারপর তিনি শব্দগুলোকে হাল হিসেবে ব্যাখ্যা করেন, যা আল-মুকাযযিবীনের অবস্থা জানায়। মানে, তাদের জন্য দুর্ভোগ স্থির হয়ে আছে ঠিক সেই অবস্থায়, যখন তাদের বলা হচ্ছে: খাও আর অল্প কিছুদিন ভোগ করে নাও। তাঁর পাঠে হুমকি আর দুর্ভোগ একই বাক্যের অংশ, মাঝখানের ছায়া আর ফলের আয়াতগুলো পেরিয়ে জোড়া।"
+          },
+          {
+            "en": "This is a grammatical view, and it should be held as his. Al-Qurtubi does not say when the words are spoken; his point is that the woe and the command describe the same people in the same state. Ibn Kathir's Arabic gloss places the enjoyment before the Fire: a little, near and short span, and then you will be driven to the Fire of Jahannam already mentioned. The article does not merge the two. One explains how the sentence hangs together; the other explains what the little leads to.",
+            "bn": "এটি একটি ব্যাকরণগত মত, আর তাঁর মত হিসেবেই একে ধরা উচিত। কথাগুলো কখন বলা হচ্ছে, কুরতুবী তা বলেন না। তাঁর বক্তব্য শুধু এটুকু: দুর্ভোগ আর আদেশ একই লোকদের, একই অবস্থার বর্ণনা। ইবন কাসীরের আরবি ব্যাখ্যা ভোগকে রাখে আগুনের আগে: অল্প, কাছের, ছোট একটি সময়, তারপর তোমাদের হাঁকিয়ে নেওয়া হবে জাহান্নামের সেই আগুনের দিকে, যার কথা আগে এসেছে। এ লেখা দুটিকে মিশিয়ে ফেলে না। একটি বোঝায় বাক্যটি কীভাবে গাঁথা, অন্যটি বোঝায় এই অল্পের শেষ কোথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Long Is a Little?",
+          "bn": "অল্প মানে কতটুকু?"
+        },
+        "p": [
+          {
+            "en": "Qalilan, a little, is the word the commentators dwell on most. Ibn Kathir's Arabic gloss gives three adjectives for one period: qalila, qariba, qasira, little, near and short. His abridged English renders them short, small and brief. Al-Muyassar gives it as zamanan qalilan, a little time, and Ma'arif al-Qur'an, through Abu Hayyan, as a span that is short. For all of them the little is first a measure of time. The enjoyment has an end, and the end is close.",
+            "bn": "কালীলান, অল্প, এই শব্দটির ওপরই তাফসীরকারেরা সবচেয়ে বেশি থামেন। ইবন কাসীরের আরবি ব্যাখ্যায় একটি সময়ের জন্য তিনটি বিশেষণ: কালীলা, কারীবা, কাসীরা, অর্থাৎ অল্প, কাছের, ছোট। তাঁর সংক্ষিপ্ত ইংরেজি রূপেও কাছাকাছি তিনটি শব্দ। মুয়াসসার বলে যামানান কালীলান, অল্প সময়। মাআরিফুল কুরআন আবু হাইয়ানের বরাতে বলে, সময়টা ছোট। সবার কাছেই এই অল্প প্রথমত সময়ের মাপ। ভোগের একটা শেষ আছে, আর সেই শেষ কাছেই।"
+          },
+          {
+            "en": "At-Tabari turns the measure inward. He glosses the two verbs separately: eat in the remainder of your terms, and enjoy yourselves in the remainder of your lives. The word he uses both times is baqiyya, what is left over. On his reading the little is not a life seen whole from outside. It is whatever is still to come for those addressed, counted from the moment they hear the words. However long that remainder looks to the one living it, it is a remainder, and remainders run out.",
+            "bn": "তাবারী মাপটাকে ভেতরের দিকে ঘুরিয়ে দেন। তিনি দুই ক্রিয়ার ব্যাখ্যা দেন আলাদা করে: তোমাদের বাকি মেয়াদে খাও, আর তোমাদের বাকি জীবনে ভোগ করে নাও। দুবারই তাঁর শব্দ বাকিয়্যা, যা অবশিষ্ট আছে। তাঁর পাঠে অল্প মানে বাইরে থেকে দেখা পুরো একটা জীবন নয়। কথাটা শোনার মুহূর্ত থেকে সম্বোধিতদের জীবনের যেটুকু এখনো বাকি, সেটুকুই। যে বেঁচে আছে, তার কাছে সেই বাকি অংশ যত লম্বাই মনে হোক, তা অবশিষ্টই। আর অবশিষ্ট জিনিস একদিন ফুরায়।"
+          },
+          {
+            "en": "As-Sa'di measures the little by what lasts after it. Even if the deniers ate and drank in this world and enjoyed its pleasures, he writes, and were heedless of the deeds that bring a servant near, they are criminals who deserve what criminals deserve: the pleasures will be cut off from them, and the consequences will remain on them. Al-Muyassar names the pleasures in the same spirit, as the delights of the world and its desires, which it calls fani, perishing. The meal ends; the account does not.",
+            "bn": "সা'দী অল্পকে মাপেন এর পরে যা টিকে থাকে তা দিয়ে। তিনি লেখেন, অস্বীকারকারীরা দুনিয়ায় খেলেও, পান করলেও, ভোগবিলাসে মজে থাকলেও, আর আল্লাহর নৈকট্য এনে দেয় এমন আমল থেকে গাফিল থাকলেও, তারা অপরাধী। অপরাধীর যা প্রাপ্য, তাদেরও তা-ই প্রাপ্য। ভোগ তাদের থেকে কেটে যাবে, আর দায় রয়ে যাবে তাদের ঘাড়ে। মুয়াসসারও একই সুরে ভোগের নাম নেয়: দুনিয়ার স্বাদ আর তার কামনা, যাকে সে বলে ফানী, ক্ষণস্থায়ী। খাওয়া শেষ হয়, হিসাব শেষ হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Makes Them Mujrimun",
+          "bn": "কেন তাদের নাম মুজরিম"
+        },
+        "p": [
+          {
+            "en": "The verse ends on innakum mujrimun, indeed you are criminals, and here the commentators give different grounds. Al-Qurtubi's first gloss is a single word: kafirun, disbelievers. Then, with qila, it has been said, he reports a wider reading: people earning deeds that will harm them in the Hereafter, of shirk and of sins. Al-Muyassar and al-Baghawi tie the word to shirk. Al-Muyassar says you are criminals by your associating partners with Allah; al-Baghawi says associators with Allah, Mighty and Majestic, deserving of the punishment.",
+            "bn": "আয়াত শেষ হয় ইন্নাকুম মুজরিমূন দিয়ে, তোমরা তো অপরাধী। এখানে তাফসীরকারেরা ভিন্ন ভিন্ন কারণ দেখান। কুরতুবীর প্রথম ব্যাখ্যা এক শব্দের: কাফিরূন, কাফির। তারপর কীলা, বলা হয়েছে, দিয়ে তিনি আরও ব্যাপক একটি পাঠ আনেন: যারা এমন কাজ কামাই করছে, যা আখিরাতে তাদের ক্ষতি করবে, যেমন শিরক ও গুনাহ। মুয়াসসার ও বাগাভী শব্দটিকে শিরকের সঙ্গে জোড়েন। মুয়াসসার বলে, আল্লাহর সঙ্গে শরিক করার কারণে তোমরা অপরাধী। বাগাভী বলেন, মহান আল্লাহর সঙ্গে শরিককারী, শাস্তির যোগ্য।"
+          },
+          {
+            "en": "At-Tabari reads the word through history. For him innakum mujrimun means that the way of those before you is laid down for you too: the criminals of the bygone nations, who were given the enjoyment of their lives until their written terms arrived, and then Allah took retribution on them for their disbelief and for denying their messengers. The enjoyment, on this reading, is no sign of safety. It is the first half of a pattern the earlier nations completed. The surah named that pattern in 77:16 to 77:18, closing on al-mujrimin; this article only points there.",
+            "bn": "তাবারী শব্দটিকে পড়েন ইতিহাসের আলোয়। তাঁর মতে ইন্নাকুম মুজরিমূন মানে, তোমাদের আগের লোকদের রীতি তোমাদের বেলায়ও চলবে। তারা ছিল বিগত জাতিগুলোর অপরাধীরা। লেখা মেয়াদ পূর্ণ হওয়া পর্যন্ত তাদের জীবন ভোগ করতে দেওয়া হয়েছিল। তারপর তাদের কুফর আর রাসূলদের মিথ্যা বলার কারণে আল্লাহ তাদের থেকে প্রতিশোধ নিলেন। এ পাঠে ভোগ নিরাপত্তার লক্ষণ নয়। এ এক ধারার প্রথম অর্ধেক, যা আগের জাতিগুলো পুরোটা পার করে গেছে। সূরা সেই ধারার কথা বলেছে ৭৭:১৬ থেকে ৭৭:১৮ আয়াতে, শেষ করেছে আল-মুজরিমীন শব্দে। এখানে শুধু সেদিকে ইঙ্গিত।"
+          },
+          {
+            "en": "The readings differ in how widely they draw the word, and this article does not rank them. Al-Qurtubi's main gloss is disbelief, with sins added only under qila; al-Muyassar and al-Baghawi name shirk; at-Tabari names the pattern of the ruined nations. As-Sa'di adds the inner side, heedlessness of the deeds that bring a servant near. In his sentence the eating is conceded with an even if. The charge rests on denial and heedlessness, not on food, which the God-conscious were also told to eat.",
+            "bn": "শব্দটিকে কে কতটা ব্যাপক অর্থে নেন, তাতে পাঠগুলো আলাদা। এ লেখা এগুলোর কোনোটিকে এগিয়ে রাখে না। কুরতুবীর মূল ব্যাখ্যা কুফর, গুনাহের কথা এসেছে শুধু কীলা দিয়ে। মুয়াসসার ও বাগাভী শিরকের নাম নেন। তাবারী দেখান ধ্বংস হয়ে যাওয়া জাতিগুলোর ধারা। সা'দী যোগ করেন ভেতরের দিকটা: আল্লাহর নৈকট্য এনে দেওয়া আমল থেকে গাফিলতি। তাঁর বাক্যে খাওয়াকে মেনে নেওয়া হয়েছে 'যদিও' দিয়ে। অভিযোগ অস্বীকার আর গাফিলতির, খাবারের নয়। খেতে তো মুত্তাকীদেরও বলা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brief Enjoyment, Then Return",
+          "bn": "ক্ষণিকের ভোগ, তারপর ফেরা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, in the abridged English, sets two passages beside this verse. The first is 31:24: We let them enjoy a little, then We will force them to a harsh punishment. The second is 10:69 and 10:70: those who invent a lie against Allah will not succeed; a brief enjoyment in this world, then to Us is their return, then We will make them taste the severe punishment for their disbelief. Both carry the two steps the commentators found here: an enjoyment with a limit, and what follows it.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি রূপে এ আয়াতের পাশে দুটি অংশ রাখা হয়েছে। প্রথমটি ৩১:২৪: আমি তাদের অল্প কিছুদিন ভোগ করতে দিই, তারপর তাদের বাধ্য করব কঠিন শাস্তির দিকে যেতে। দ্বিতীয়টি ১০:৬৯ ও ১০:৭০: যারা আল্লাহর নামে মিথ্যা রচনা করে, তারা সফল হবে না। দুনিয়ায় সামান্য ভোগ, তারপর আমার কাছেই তাদের ফেরা, তারপর তাদের কুফরের কারণে আমি তাদের কঠিন শাস্তির স্বাদ দেব। দুটিতেই সেই দুই ধাপ, যা তাফসীরকারেরা এখানে দেখেছেন: সীমিত ভোগ, আর তার পরে যা আসে।"
+          },
+          {
+            "en": "A detail is visible in the Arabic of those verses, and noting it is this article's observation. 31:24 has numatti'uhum qalilan, We let them enjoy a little, from the root of tamatta'u and with the same qalilan, and 10:70 opens on mata', enjoyment, from that root again. The verses after this one, 77:47 to 77:50, carry the ninth refrain, the refusal to bow, and the closing question about what they will believe after this. They have their own discussion and are only pointed to here.",
+            "bn": "ওই আয়াতগুলোর আরবিতে একটি জিনিস চোখে পড়ে, আর সেটি এ লেখার পর্যবেক্ষণ। ৩১:২৪ আয়াতে আছে নুমাত্তিউহুম কালীলান, আমি তাদের অল্প ভোগ করতে দিই। শব্দটি তামাত্তাউ-এর ধাতু থেকেই, সঙ্গে সেই একই কালীলান। আর ১০:৭০ আয়াত শুরু হয় মাতাউন দিয়ে, ভোগ, আবারও সেই ধাতু। এ আয়াতের পরের আয়াতগুলো, ৭৭:৪৭ থেকে ৭৭:৫০, বহন করে নবম ধুয়া, রুকু করতে অস্বীকৃতি, আর শেষ প্রশ্ন: এরপর তারা কোন কথায় ঈমান আনবে? সেগুলোর আলোচনা আলাদা, এখানে শুধু ইঙ্গিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Aimed at the Neighbour",
+          "bn": "প্রতিবেশীর দিকে নয়"
+        },
+        "p": [
+          {
+            "en": "This verse describes what the text describes: those who denied the Day, told in the voice of a threat that their time is short and that they are mujrimun. It names a condition, not a people living now, and it licenses nothing against any person or community today. It gives no one the right to look at a neighbour's meal, a nation's wealth or any way of life and call it the eat and enjoy a little of this verse. Who is a denier at the end is Allah's judgement, not the reader's.",
+            "bn": "এ আয়াত বর্ণনা করে ঠিক সেটুকুই, যা এর ভাষ্য বর্ণনা করে: যারা সেই দিনকে অস্বীকার করেছে, হুমকির সুরে তাদের বলা হচ্ছে যে সময় অল্প আর তারা অপরাধী। আয়াতটি একটি অবস্থার কথা বলে, আজকের কোনো জনগোষ্ঠীর নাম নেয় না। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। প্রতিবেশীর খাবার, কোনো জাতির সম্পদ বা কোনো জীবনধারা দেখিয়ে একে এ আয়াতের 'খাও আর অল্প ভোগ করে নাও' বলার অধিকারও কারও নেই। শেষ বিচারে কে অস্বীকারকারী, তা আল্লাহর ফয়সালা, পাঠকের নয়।"
+          },
+          {
+            "en": "Turned inward, which is this article's application rather than a commentator's, the verse asks something of the reader. As-Sa'di's phrase, heedless of the deeds that bring a servant near, names a drift that can begin long before any open denial. Food, comfort and the ordinary run of days can fill a life until nothing is left over for the purpose they were given to serve. The God-conscious in 77:43 eat as well. What differs is the reason attached at the end, and every reader is writing one.",
+            "bn": "নিজের দিকে ফেরালে আয়াতটি পাঠকের কাছে কিছু চায়। এ প্রয়োগ এ লেখার, কোনো তাফসীরকারের নয়। সা'দীর কথাটি, নৈকট্য এনে দেওয়া আমল থেকে গাফিল থাকা, এমন এক ধীর সরে যাওয়ার নাম, যা প্রকাশ্য অস্বীকারের অনেক আগেই শুরু হতে পারে। খাবার, আরাম আর রোজকার দিন একটা জীবনকে এমনভাবে ভরে ফেলতে পারে যে, এগুলো যে উদ্দেশ্যে দেওয়া, তার জন্য আর জায়গা থাকে না। ৭৭:৪৩ আয়াতে মুত্তাকীরাও খায়। তফাত শেষে জুড়ে দেওয়া কারণে, আর প্রত্যেক পাঠক নিজের কারণটা নিজেই লিখে চলেছেন।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, so this article quotes none. What the verse leaves the reader is a measure. However long the remainder at-Tabari spoke of may seem, it is still a remainder, and it can still be spent well. The deniers were told to eat and enjoy. The one who hears it now can eat and give thanks, enjoy and remember, and turn back to Allah while the little is still in hand.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এ লেখাও কোনো হাদীস উদ্ধৃত করছে না। আয়াতটি পাঠকের হাতে রেখে যায় একটা মাপ। তাবারী যে অবশিষ্ট সময়ের কথা বলেছেন, তা যত লম্বাই মনে হোক, অবশিষ্টই। আর সেটুকু এখনো ভালো কাজে খরচ করা যায়। অস্বীকারকারীদের বলা হয়েছিল খাও আর ভোগ করো। আজ যিনি কথাটা শুনছেন, তিনি খেতে পারেন শুকরিয়ার সঙ্গে, উপভোগ করতে পারেন জিকিরের সঙ্গে। আর এই অল্পটুকু হাতে থাকতে থাকতেই ফিরে আসতে পারেন আল্লাহর দিকে।"
+          }
+        ]
+      }
+    ]
+  },
   "77:48": {
     "sections": [
       {
