@@ -303,6 +303,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "57:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Answer to a Hard Question",
+          "bn": "কঠিন প্রশ্নের জবাব"
+        },
+        "p": [
+          {
+            "en": "Surah al-Hadid turns from praise to command at 57:7: believe in Allah and His Messenger, and spend from what He has made you successors in. 57:8 then presses the first half of that command with a question. What is the matter with you that you do not believe in Allah, when the Messenger is calling you to believe in your Lord and He has taken your covenant? Our verse answers without repeating the question. It opens with huwa alladhi, It is He who, and describes what Allah is doing for the very people being questioned.",
+            "bn": "সূরা হাদীদ প্রশংসা থেকে আদেশে আসে ৫৭:৭ আয়াতে: আল্লাহ ও তাঁর রাসূলের উপর ঈমান আনো, আর তিনি তোমাদের যাতে স্থলাভিষিক্ত করেছেন তা থেকে খরচ করো। ৫৭:৮ সেই আদেশের প্রথম অংশটা চেপে ধরে একটা প্রশ্ন দিয়ে। তোমাদের কী হলো যে আল্লাহর উপর ঈমান আনছ না? অথচ রাসূল তোমাদের রবের উপর ঈমান আনতে ডাকছেন, আর তিনি তোমাদের কাছ থেকে অঙ্গীকারও নিয়েছেন। আমাদের আয়াত প্রশ্নটা আর দোহরায় না, সরাসরি জবাবে যায়। শুরু হয় হুওয়াল্লাযী দিয়ে, তিনিই সেই সত্তা যিনি। তারপর বলে, যাদের প্রশ্ন করা হচ্ছে, ঠিক তাদের জন্যই আল্লাহ কী করে চলেছেন।"
+          },
+          {
+            "en": "Ibn Kathir reads the passage as a sequence, and his Arabic sets it out in one sentence. Allah first commanded them to believe and to spend; then He urged them on to faith and made clear that He had removed what stood in its way; then He urged them on to spending as well, which is 57:10. On this reading 57:9 is the removal of obstacles. The verse that asked why they did not believe is followed by a verse listing what has been put in their hands so that they can.",
+            "bn": "ইবন কাসীর পুরো অংশটাকে একটা ধারাবাহিকতা হিসেবে পড়েন, আর তাঁর আরবি এক বাক্যেই সেটা গুছিয়ে দেয়। আল্লাহ প্রথমে ঈমান আনতে ও খরচ করতে আদেশ দিলেন। তারপর ঈমানের দিকে উৎসাহ দিলেন এবং জানিয়ে দিলেন, এর পথে যা বাধা ছিল তা তিনি সরিয়ে দিয়েছেন। এরপর আবার খরচের দিকে উৎসাহ দিলেন, সেটাই ৫৭:১০। এ পাঠে ৫৭:৯ হলো বাধা সরিয়ে দেওয়ার আয়াত। যে আয়াত জিজ্ঞেস করল তারা কেন ঈমান আনছে না, তার পরের আয়াতই গুনে দেখায়, ঈমান আনার জন্য কী কী তাদের হাতে তুলে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "Who exactly was being reproached in 57:8 is a question for that verse; Ma'arif al-Qur'an, under it, reads the addressees as people who did not deny a Creator and claimed to believe in God. Whatever the answer, the reproach describes what the text describes, an audience at the time of revelation, and it licenses nothing against any living person or community. Our verse is addressed in the second person as well, and that 'you' is exactly who is being brought out into the light.",
+            "bn": "৫৭:৮ আয়াতে ঠিক কাদের তিরস্কার করা হয়েছে, সে প্রশ্ন ওই আয়াতের আলোচনার বিষয়। মাআরিফুল কুরআন সেখানে বলে, সম্বোধিত লোকেরা স্রষ্টাকে অস্বীকার করত না, বরং আল্লাহর উপর বিশ্বাসের দাবিই করত। উত্তর যা-ই হোক, তিরস্কারটি কেবল সেটুকুই বর্ণনা করে যা আয়াতে আছে, অর্থাৎ নাজিলের সময়ের শ্রোতাদের কথা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। আমাদের আয়াতও সম্বোধন করে 'তোমরা' বলে, আর সেই 'তোমরা'ই তারা, যাদের আলোর দিকে বের করে আনা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Servant Who Receives",
+          "bn": "যে বান্দার উপর নাজিল হয়"
+        },
+        "p": [
+          {
+            "en": "Yunazzilu 'ala 'abdihi: He sends down upon His servant. At-Tabari, the Muyassar and al-Baghawi all name the servant as Muhammad ﷺ. The verse does not call him messenger or prophet here, although 57:8 has just called him al-rasul, the Messenger who calls. Within two verses the same man is named first by his task, as the one who invites people to their Lord, and then by his relation to Allah, as the servant upon whom the verses are sent down.",
+            "bn": "ইউনায্যিলু আলা আবদিহী: তিনি তাঁর বান্দার উপর নাজিল করেন। তাবারী, মুয়াসসার ও বাগাভী তিনজনই বলেন, এই বান্দা মুহাম্মাদ ﷺ। এখানে আয়াত তাঁকে রাসূল বা নবী বলে ডাকেনি, যদিও ঠিক আগের আয়াত ৫৭:৮ তাঁকে বলেছে আর-রাসূল, যিনি ডাকছেন। দুই আয়াতের ব্যবধানে একই মানুষের দুটি পরিচয় আসে। প্রথমে তাঁর দায়িত্ব দিয়ে: তিনি মানুষকে তাদের রবের দিকে ডাকেন। তারপর আল্লাহর সঙ্গে তাঁর সম্পর্ক দিয়ে: তিনি সেই বান্দা, যাঁর উপর আয়াত নাজিল হয়।"
+          },
+          {
+            "en": "The verb is in the present tense, yunazzilu, and at-Tabari keeps it so in his paraphrase: Allah, who sends down upon His servant Muhammad clear verses. The tense fits the setting, since the people questioned in 57:8 were being questioned while revelation was still coming down. The Muyassar adds where the verses come from: min al-Qur'an, from the Qur'an. For those first addressed, then, the verses meant to bring them out were not a record from the past.",
+            "bn": "ক্রিয়াটি বর্তমান কালের, ইউনায্যিলু। তাবারীও তাঁর ব্যাখ্যায় কালটা বদলাননি: আল্লাহ, যিনি তাঁর বান্দা মুহাম্মাদের উপর সুস্পষ্ট আয়াত নাজিল করেন। কালটা পরিস্থিতির সঙ্গে মেলে। ৫৭:৮ আয়াতে যাদের প্রশ্ন করা হচ্ছিল, তখনো ওহি নাজিল হয়ে চলেছে। মুয়াসসার আয়াতগুলোর উৎসও বলে দেয়: মিনাল কুরআন, কুরআন থেকে। তাহলে প্রথম শ্রোতাদের কাছে যে আয়াত তাদের বের করে আনার জন্য, তা অতীতের কোনো দলিল ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clear Verses or Clear Proofs",
+          "bn": "স্পষ্ট আয়াত, নাকি স্পষ্ট প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "What are the ayat bayyinat, the clear verses? Al-Qurtubi's first answer is short: he means the Qur'an. Al-Baghawi points the same way, since he goes on to say that Allah brings them out by the Qur'an. At-Tabari explains bayyinat with a single word, mufassalat, set out in detail. The Muyassar joins the glosses: verses set out in detail and clear, from the Qur'an. On this line the clear verses are the revealed text itself, recited to the people who are being called to faith.",
+            "bn": "আয়াতিন বাইয়্যিনাত, সুস্পষ্ট আয়াত বলতে কী বোঝানো হয়েছে? কুরতুবীর প্রথম উত্তর ছোট: এর মানে কুরআন। বাগাভীও একই দিকে যান, কারণ পরে তিনি বলেন, আল্লাহ তাদের বের করে আনেন কুরআন দিয়ে। তাবারী বাইয়্যিনাত শব্দের ব্যাখ্যা দেন এক শব্দে: মুফাস্সালাত, বিস্তারিত করে খুলে বলা। মুয়াসসার দুটোকে মেলায়: বিস্তারিত ও স্পষ্ট আয়াত, কুরআন থেকে। এ ধারায় সুস্পষ্ট আয়াত মানে নাজিল হওয়া বাণী নিজেই, যা ঈমানের দিকে ডাকা মানুষগুলোর সামনে তিলাওয়াত করা হচ্ছে।"
+          },
+          {
+            "en": "Al-Qurtubi then records a second view under qila, it has been said: the ayat are the miracles. On that reading the sentence carries an argument. You are bound to believe in Muhammad ﷺ because of the miracles that are with him, and the Qur'an is the greatest and mightiest of them. In his presentation the two views stand close together, since the Qur'an is at the centre of both. They remain two views, however, and he gives the first without the qila.",
+            "bn": "এরপর কুরতুবী 'কীলা', অর্থাৎ 'বলা হয়েছে' দিয়ে দ্বিতীয় একটি মত আনেন: আয়াত মানে মুজিযা। এ পাঠে বাক্যটির ভেতরে একটা যুক্তি আছে। মুহাম্মাদ ﷺ-এর সঙ্গে যে মুজিযাগুলো আছে, সেগুলোর কারণে তাঁর উপর ঈমান আনা তোমাদের জন্য জরুরি হয়ে গেছে। আর কুরআন সেগুলোর মধ্যে সবচেয়ে বড়, সবচেয়ে মহান। তাঁর উপস্থাপনায় দুই মত কাছাকাছি দাঁড়ায়, কারণ দুটোরই কেন্দ্রে কুরআন। তবু মত দুটোই, এক নয়। আর প্রথমটি তিনি দেন 'কীলা' ছাড়া।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di gloss bayyinat by what the verses do rather than by what they are. Ibn Kathir stacks three phrases: clear proofs, dazzling evidences and decisive demonstrations. As-Sa'di calls them manifest, verses that show people of understanding the truthfulness of everything the Messenger brought, and that it is certain truth. Their emphasis falls on the verses as argument. That suits a passage which has just asked its listeners why they do not believe.",
+            "bn": "ইবন কাসীর ও সা'দী বাইয়্যিনাতের ব্যাখ্যা দেন আয়াতগুলো কী, তা দিয়ে নয়, আয়াতগুলো কী করে, তা দিয়ে। ইবন কাসীর পরপর তিনটি কথা সাজান: স্পষ্ট দলিল, চোখ ধাঁধানো প্রমাণ, আর অকাট্য যুক্তি। সা'দী বলেন, এগুলো প্রকাশ্য আয়াত, যা বুদ্ধিমানদের দেখিয়ে দেয় রাসূল যা কিছু এনেছেন তার সবই সত্য, আর তা নিশ্চিত সত্য। দুজনেরই জোর আয়াতের প্রমাণ-শক্তির উপর। এটা মানিয়ে যায়, কারণ এ অংশ শ্রোতাদের এইমাত্র জিজ্ঞেস করেছে তারা কেন ঈমান আনছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Out by What Means",
+          "bn": "কীসের মাধ্যমে বের করে আনা"
+        },
+        "p": [
+          {
+            "en": "Li-yukhrijakum: so that He may bring you out. Who does the bringing, and by what? Al-Baghawi reads it with Allah as the subject who brings them out and the Qur'an as His means. Then, under qila, he records a second reading in which the subject is the Messenger, who brings people out by his call. His two readings take the subject of the verb from the two figures the verse has just named, Allah and His servant, and he sets them down in sequence.",
+            "bn": "লিইউখরিজাকুম: যাতে তিনি তোমাদের বের করে আনেন। বের করে আনেন কে, আর কীসের মাধ্যমে? বাগাভীর প্রথম পাঠে বের করে আনেন আল্লাহ, আর মাধ্যম কুরআন। তারপর 'কীলা' দিয়ে তিনি আরেকটি পাঠ লেখেন, যেখানে কর্তা রাসূল, আর তিনি মানুষকে বের করে আনেন তাঁর দাওয়াত দিয়ে। আয়াত এইমাত্র দুজনের নাম নিয়েছে, আল্লাহ ও তাঁর বান্দা। বাগাভীর দুই পাঠ ক্রিয়ার কর্তা নেয় এই দুজন থেকেই, আর তিনি পাঠ দুটো পাশাপাশি রেখে দেন।"
+          },
+          {
+            "en": "Al-Qurtubi frames the difference as a question of means. His first gloss is that it is by the Qur'an. Then, under qila, it is by the Messenger; and under a further qila, by the call. As-Sa'di, without listing views, joins the elements together: Allah brings you out by sending the Messenger to you, and by what He sent down at the Messenger's hands of the Book and the Wisdom. Between them the commentators name the Qur'an, the Messenger, his call, and the Book together with the Wisdom.",
+            "bn": "কুরতুবী ভিন্নতাটাকে দেখেন মাধ্যমের প্রশ্ন হিসেবে। তাঁর প্রথম ব্যাখ্যা: কুরআন দিয়ে। তারপর 'কীলা' দিয়ে: রাসূলের মাধ্যমে। আরেকটি 'কীলা' দিয়ে: দাওয়াতের মাধ্যমে। সা'দী আলাদা আলাদা মত না গুনে সবগুলো এক জায়গায় জুড়ে দেন। আল্লাহ তোমাদের বের করে আনেন তোমাদের কাছে রাসূল পাঠিয়ে, আর রাসূলের হাতে কিতাব ও হিকমাহর যা কিছু নাজিল করেছেন তা দিয়ে। সব মিলিয়ে তাফসীরকারেরা যে মাধ্যমগুলোর নাম নেন: কুরআন, রাসূল, তাঁর দাওয়াত, আর কিতাবের সঙ্গে হিকমাহ।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi both put the Qur'an first and the alternatives under qila, and neither argues against them; this article leaves the readings side by side. For the listener they point the same way. Whatever means is named, it reaches a person as something to hear and answer: a recited verse, a messenger speaking, a call. 57:8 has already said the Messenger is calling. 57:9 places that call inside a larger act, Allah's sending down, and gives it a destination.",
+            "bn": "বাগাভী ও কুরতুবী দুজনেই কুরআনকে প্রথমে রাখেন আর বাকিগুলো আনেন 'কীলা' দিয়ে। কেউই বিকল্পগুলোর বিরুদ্ধে যুক্তি দেননি, তাই এ লেখাও পাঠগুলো পাশাপাশিই রাখছে। শ্রোতার কাছে সবগুলোর দিক একটাই। যে মাধ্যমের নামই নেওয়া হোক, মানুষের কাছে তা পৌঁছায় শোনার আর সাড়া দেওয়ার জিনিস হয়ে: তিলাওয়াত করা আয়াত, কথা বলা রাসূল, কিংবা একটা ডাক। ৫৭:৮ আগেই বলেছে, রাসূল ডাকছেন। ৫৭:৯ সেই ডাককে বসায় আরও বড় এক কাজের ভেতর, আল্লাহর নাজিল করার ভেতর, আর ডাকটার গন্তব্যও জানিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Darknesses Given Their Names",
+          "bn": "অন্ধকারগুলোর নাম-পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Mina z-zulumati ila n-nur: from the darknesses into the light. The commentators agree on the direction and differ in how they name the darkness. At-Tabari gives a double gloss: from the darkness of disbelief to the light of faith, and from misguidance to guidance. He then cites Mujahid, by his chain, for the second half: from misguidance to guidance. The Muyassar keeps to the first half, from the darkness of disbelief to the light of faith, which is where at-Tabari began.",
+            "bn": "মিনায যুলুমাতি ইলান নূর: অন্ধকারগুলো থেকে আলোর দিকে। কোন দিক থেকে কোন দিকে, তাতে তাফসীরকারেরা একমত। মতভেদ অন্ধকারের নাম দেওয়ায়। তাবারীর ব্যাখ্যা দুই ভাগে: কুফরের অন্ধকার থেকে ঈমানের আলোতে, আর গোমরাহি থেকে হিদায়াতে। দ্বিতীয় ভাগের পক্ষে তিনি সনদসহ মুজাহিদের কথা আনেন: গোমরাহি থেকে হিদায়াতে। মুয়াসসার প্রথম ভাগটাই রাখে, কুফরের অন্ধকার থেকে ঈমানের আলোতে, তাবারী যেখান থেকে শুরু করেছিলেন।"
+          },
+          {
+            "en": "Al-Qurtubi defines the darknesses as shirk and kufr, associating partners with Allah and disbelief, and the light as faith. Al-Baghawi names the darknesses of shirk and the light of faith. Ibn Kathir widens the list: from the darknesses of ignorance, disbelief and conflicting opinions to the light of guidance, certainty and faith. As-Sa'di, more briefly, has the darknesses of ignorance and disbelief giving way to the light of knowledge and faith.",
+            "bn": "কুরতুবীর সংজ্ঞায় অন্ধকারগুলো হলো শিরক ও কুফর, অর্থাৎ আল্লাহর সঙ্গে শরিক করা আর অবিশ্বাস। আলো হলো ঈমান। বাগাভী বলেন শিরকের অন্ধকারগুলো আর ঈমানের আলোর কথা। ইবন কাসীর তালিকাটা বড় করেন: অজ্ঞতা, কুফর আর পরস্পরবিরোধী মতের অন্ধকার থেকে হিদায়াত, ইয়াকীন আর ঈমানের আলোতে। সা'দী আরও সংক্ষেপে বলেন: অজ্ঞতা ও কুফরের অন্ধকার থেকে ইলম ও ঈমানের আলোতে।"
+          },
+          {
+            "en": "The verse uses a plural for the darknesses, zulumat, and a singular for the light, nur. None of the commentaries fetched for this verse comments on that contrast, so this article offers no explanation of it and can only report what they write. At-Tabari and the Muyassar paraphrase with the singular, the darkness of disbelief. Al-Qurtubi names two darknesses and one light. Ibn Kathir names three on each side. The listener is left to recognise which of the named darknesses are his own.",
+            "bn": "আয়াতে অন্ধকার এসেছে বহুবচনে, যুলুমাত, আর আলো একবচনে, নূর। এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এই পার্থক্য নিয়ে কিছু বলেনি। তাই এ লেখা এর কোনো ব্যাখ্যা দিচ্ছে না, শুধু তাঁরা কী লিখেছেন তা জানাচ্ছে। তাবারী ও মুয়াসসার ব্যাখ্যায় একবচন ব্যবহার করেন: কুফরের অন্ধকার। কুরতুবী নাম নেন দুটি অন্ধকার আর একটি আলোর। ইবন কাসীর দুই দিকেই তিনটি করে নাম দেন। নামগুলোর কোনটা নিজের অন্ধকার, তা চিনে নেওয়ার ভার শ্রোতার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kindness Inside the Sending",
+          "bn": "নাজিল করাতেই স্নেহ"
+        },
+        "p": [
+          {
+            "en": "Wa inna llaha bikum la-ra'ufun rahim: and Allah is, toward you, Kind and Merciful. At-Tabari reads these closing words as the reason for everything before them. By sending down upon His servant the clear verses for your guidance, and to make you see the right course, Allah is possessed of kindness and mercy toward you; it is out of His kindness and mercy toward you that He did this. On his reading the revelation is not merely followed by mercy. It is itself an instance of it.",
+            "bn": "ওয়া ইন্নাল্লাহা বিকুম লারাঊফুর রাহীম: আর আল্লাহ তোমাদের প্রতি বড়ই স্নেহশীল, পরম দয়ালু। তাবারী এই শেষ কথাগুলোকে পড়েন আগের সবকিছুর কারণ হিসেবে। তোমাদের হিদায়াতের জন্য, তোমাদের সঠিক পথ দেখানোর জন্য আল্লাহ তাঁর বান্দার উপর সুস্পষ্ট আয়াত নাজিল করেছেন। এতেই প্রমাণ, তিনি তোমাদের প্রতি স্নেহ ও রহমতের অধিকারী। তোমাদের প্রতি তাঁর স্নেহ আর রহমত থেকেই তিনি এ কাজ করেছেন। তাবারীর পাঠে রহমত ওহির পরে আসা আলাদা কিছু নয়। ওহি নিজেই সেই রহমতের একটি রূপ।"
+          },
+          {
+            "en": "Ibn Kathir locates the kindness in the same place, more broadly: in His sending down of the books and sending of the messengers to guide people, in removing their excuses and clearing away doubts. The phrase about excuses returns to his reading of the passage, since people asked why they do not believe now have the clear verses, the Messenger and his call in front of them. The Muyassar looks forward instead: Allah will show you wide mercy, now and in the life to come, and reward you with the best reward.",
+            "bn": "ইবন কাসীরও স্নেহটা খোঁজেন একই জায়গায়, তবে আরও বড় পরিসরে। মানুষকে পথ দেখাতে তিনি কিতাব নাজিল করেছেন, রাসূল পাঠিয়েছেন, তাদের অজুহাতগুলো সরিয়ে দিয়েছেন, সন্দেহগুলো দূর করেছেন। অজুহাতের কথাটা তাঁর পুরো অংশের পাঠের দিকেই ফিরে যায়। যাদের জিজ্ঞেস করা হলো কেন ঈমান আনছ না, তাদের সামনে এখন সুস্পষ্ট আয়াত আছে, রাসূল আছেন, তাঁর দাওয়াত আছে। মুয়াসসার তাকায় সামনের দিকে: আল্লাহ তোমাদের প্রতি প্রশস্ত রহমত করবেন, দুনিয়াতেও, আখিরাতেও, আর তোমাদের দেবেন সবচেয়ে উত্তম প্রতিদান।"
+          },
+          {
+            "en": "As-Sa'di places the kindness in the bringing out itself: this is from His mercy and kindness toward you, in that He is more merciful to His servants than a mother is to her child. He gives the comparison in his own words and cites no report for it here, so it stands as his. Al-Qurtubi quotes the closing words and adds nothing to them. The sentence itself is emphatic, with inna at its start and the la- prefixed to ra'uf, so the assurance is stated firmly.",
+            "bn": "সা'দী স্নেহটা দেখেন বের করে আনার কাজের ভেতরেই। এটা তোমাদের প্রতি তাঁর রহমত ও স্নেহ থেকে, কারণ মা তার সন্তানের প্রতি যতটা দয়ালু, তিনি তাঁর বান্দাদের প্রতি তার চেয়েও বেশি দয়ালু। তুলনাটা সা'দীর নিজের ভাষায়। এখানে তিনি এর পক্ষে কোনো বর্ণনা উল্লেখ করেননি, তাই কথাটা তাঁরই বলে ধরা হচ্ছে। কুরতুবী শেষ কথাগুলো উদ্ধৃত করেন, কিছু যোগ করেন না। বাক্যটি নিজেও জোরালো। শুরুতে আছে ইন্না, আর রাঊফ শব্দের আগে লা যুক্ত হয়েছে। আশ্বাসটা তাই দৃঢ়ভাবে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verse Without a Report",
+          "bn": "এ আয়াতে সংযুক্ত বর্ণনা নেই"
+        },
+        "p": [
+          {
+            "en": "No commentary fetched for this verse attaches a hadith to it, and none gives an occasion of revelation for it. That is a finding in its own right, and nothing has been brought in to fill the space. Under 57:8, the abridged English Ibn Kathir relays a report on the question of whose faith is most to be wondered at. It appears there with no collection number and no grading, it belongs to the previous verse, and it is not attached to this one, so this article does not quote it.",
+            "bn": "এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জোড়েনি, কোনো শানে নুযূলও দেয়নি। এটাও একটা ফলাফল, আর ফাঁকা জায়গা ভরাতে বাইরে থেকে কিছু আনা হয়নি। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে ৫৭:৮ আয়াতের নিচে একটি বর্ণনা আছে, কার ঈমান সবচেয়ে বিস্ময়কর, সেই প্রশ্ন নিয়ে। সেখানে এর কোনো সংকলন-নম্বর বা মান উল্লেখ নেই। বর্ণনাটি আগের আয়াতের, এ আয়াতের সঙ্গে যুক্ত নয়। তাই এ লেখা তা উদ্ধৃত করছে না।"
+          },
+          {
+            "en": "The neighbouring verses are close but separate. The covenant mentioned in 57:8 has its own readings: Ma'arif al-Qur'an gives two, the covenant of 7:172 and the pledge of 3:81, and Ibn Kathir compares it with 5:7. Those belong to that verse. Likewise 57:10 turns to spending and to those who spent before the conquest, and 57:11 to the goodly loan. On Ibn Kathir's reading, 57:9 sits between them, removing what stood in the way of faith before spending is urged again.",
+            "bn": "পাশের আয়াতগুলো কাছের, তবু আলাদা। ৫৭:৮ আয়াতে যে অঙ্গীকারের কথা, তার নিজস্ব ব্যাখ্যা আছে। মাআরিফুল কুরআন দুটি সম্ভাবনা দেয়: ৭:১৭২ আয়াতের অঙ্গীকার আর ৩:৮১ আয়াতের প্রতিশ্রুতি। ইবন কাসীর একে তুলনা করেন ৫:৭ আয়াতের সঙ্গে। এগুলো ওই আয়াতের আলোচনা। তেমনি ৫৭:১০ চলে যায় খরচের প্রসঙ্গে, বিজয়ের আগে যারা খরচ করেছে তাদের কথায়। আর ৫৭:১১ উত্তম ঋণের কথায়। ইবন কাসীরের পাঠে ৫৭:৯ এদের মাঝখানে দাঁড়িয়ে ঈমানের পথের বাধা সরায়, তারপর আবার খরচের ডাক আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Light Spoken of Before the Day",
+          "bn": "সেই দিনের আগেই আলোর কথা"
+        },
+        "p": [
+          {
+            "en": "The word nur returns a little later in the surah. 57:12 describes the believing men and women on the Day with their light running before them and on their right, and 57:13 has the hypocrites asking to take some of it. Whether the commentators connect the two lights is not in the texts fetched here, so no link is claimed. It is enough to notice the order: the surah speaks of this light first, given in this world through clear verses sent down.",
+            "bn": "নূর শব্দটি সূরায় একটু পরেই আবার আসে। ৫৭:১২ বর্ণনা করে সেই দিনের মুমিন নারী-পুরুষদের, যাদের আলো ছুটে চলে তাদের সামনে ও ডান পাশে। ৫৭:১৩ আয়াতে মুনাফিকরা সে আলো থেকে কিছু নিতে চায়। তাফসীরকারেরা দুই আলোকে এক সূত্রে বেঁধেছেন কি না, এখানে দেখা লেখাগুলোতে তা নেই। তাই কোনো যোগসূত্র দাবি করা হচ্ছে না। শুধু ক্রমটা লক্ষ করার মতো: সূরা আগে এই আলোর কথা বলে, যা দুনিয়াতেই দেওয়া হয় নাজিল হওয়া সুস্পষ্ট আয়াতের মাধ্যমে।"
+          },
+          {
+            "en": "For the reader, the verse works as a reply to a question about oneself. The question of 57:8, what is the matter with you, can be asked of anyone who has heard the clear verses and not moved. 57:9 does not answer it by adding pressure. It lists what has already been given: verses sent down, a purpose stated, a kindness named. Taking those seriously is the response the passage asks for, before the next verse turns to what lies in people's hands.",
+            "bn": "পাঠকের কাছে আয়াতটি নিজের সম্পর্কে করা এক প্রশ্নের জবাব। ৫৭:৮ আয়াতের প্রশ্ন, তোমাদের কী হলো, তা যে কাউকে করা যায়, যে সুস্পষ্ট আয়াত শুনেছে অথচ নড়েনি। ৫৭:৯ চাপ বাড়িয়ে এর জবাব দেয় না। যা আগেই দেওয়া হয়েছে, তার হিসাব সামনে রাখে: নাজিল হওয়া আয়াত, ঘোষিত উদ্দেশ্য, আর নাম ধরে বলা স্নেহ। এগুলোকে গুরুত্ব দিয়ে নেওয়াই এ অংশের চাওয়া সাড়া। তারপরই পরের আয়াত চলে যায় মানুষের হাতে যা আছে, সেই প্রসঙ্গে।"
+          }
+        ]
+      }
+    ]
+  },
   "57:12": {
     "sections": [
       {

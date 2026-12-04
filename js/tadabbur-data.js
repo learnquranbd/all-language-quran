@@ -39211,6 +39211,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an is guarded and honoured before it reaches you; come to it prepared, in body and in heart, as its honour deserves.",
     "lessonBn": "কুরআন আপনার কাছে পৌঁছানোর আগেই সুরক্ষিত ও সম্মানিত। তাই শরীর ও অন্তর দুটোই প্রস্তুত করে তার কাছে আসুন, যেমনটা তার মর্যাদার দাবি।"
+  },
+  "57:9": {
+    "reflectionEn": "The verse before this one asks a hard question: why do you not believe, when the Messenger is calling you to your Lord? This verse does not repeat the question. It turns to what Allah has already done. He keeps sending down clear verses upon His servant, and the purpose is stated plainly: to bring you out of the darknesses into the light. Then the sentence closes on kindness and mercy, not on a threat. The call to faith arrives inside an account of care. I am the 'you' in that sentence. So the real question is whether I treat the verses I hear as a way out that was opened for me, or as words meant for someone else.",
+    "reflectionBn": "আগের আয়াতে একটা কঠিন প্রশ্ন আছে: রাসূল যখন তোমাদের রবের দিকে ডাকছেন, তখন তোমরা ঈমান আনছ না কেন? এ আয়াত প্রশ্নটা আর দোহরায় না। সে দেখায়, আল্লাহ এরই মধ্যে কী করে চলেছেন। তিনি তাঁর বান্দার উপর একের পর এক সুস্পষ্ট আয়াত নাজিল করছেন, আর উদ্দেশ্যটাও খোলাখুলি বলা আছে: তোমাদের অন্ধকারগুলো থেকে বের করে আলোতে আনা। বাক্যটা শেষ হয় হুমকিতে নয়, স্নেহ আর রহমতের কথায়। ঈমানের ডাকটা আসে যত্নের এক বিবরণের ভেতর দিয়ে। সে বাক্যের 'তোমাদের' মানে আমিও। তাই আসল প্রশ্ন হলো, যে আয়াত আমি শুনি, তাকে কি আমার জন্য খুলে দেওয়া বেরোনোর পথ বলে ধরি, নাকি অন্য কারও উদ্দেশে বলা কথা ভেবে পাশ কাটিয়ে যাই?",
+    "pointsEn": [
+      "When I hear a verse recited, do I take it as sent down for me, or as something said to people long ago?",
+      "Which darkness am I still carrying: not knowing, a doubt I have never faced, or opinions pulling me in different directions?",
+      "Can I name a time I was brought out of a darkness I had not even noticed, and did I thank the One who brought me out?",
+      "When I call someone toward good after correcting them, do I also show them the care behind the call, as this verse does?",
+      "Which clear verse have I understood for years without yet walking out by it into the light it points to?"
+    ],
+    "pointsBn": [
+      "কোনো আয়াত তিলাওয়াত শুনলে আমি কি ভাবি এটা আমার জন্য নাজিল হয়েছে, নাকি মনে করি বহু আগের মানুষদের বলা কথা?",
+      "কোন অন্ধকার এখনো আমি বয়ে বেড়াচ্ছি: না-জানা, কোনো সন্দেহ যার মুখোমুখি কখনো হইনি, নাকি নানা মত যা আমাকে নানা দিকে টানে?",
+      "এমন কোনো সময়ের কথা কি মনে পড়ে, যখন যে অন্ধকার আমি টেরই পাইনি তা থেকে আমাকে বের করে আনা হয়েছিল? যিনি বের করে এনেছেন, তাঁর শোকর কি আদায় করেছি?",
+      "কাউকে শুধরে দেওয়ার পর ভালোর দিকে ডাকার সময় কি ডাকের পেছনের যত্নটুকুও তাকে দেখাই, যেমন এ আয়াত দেখায়?",
+      "কোন সুস্পষ্ট আয়াত বছরের পর বছর বুঝে আসছি, অথচ এখনো তার দেখানো আলোর দিকে পা বাড়াইনি?"
+    ],
+    "lessonEn": "Take the Qur'an's clear verses as Allah's kindness, sent to lead you out of your own darknesses, and follow them into the light.",
+    "lessonBn": "কুরআনের সুস্পষ্ট আয়াতগুলোকে আল্লাহর দয়া হিসেবে গ্রহণ করুন, যা আপনাকে নিজের অন্ধকারগুলো থেকে বের করে আনতে পাঠানো হয়েছে, আর সেগুলো ধরে আলোর দিকে এগিয়ে যান।"
   }
 };
 
