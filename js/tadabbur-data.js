@@ -42723,6 +42723,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah has sent everyone a proof and a clear light in His Messenger ﷺ and His Book; receive them as a gift from your Lord and walk by them.",
     "lessonBn": "আল্লাহ তাঁর রসূল ﷺ আর তাঁর কিতাবের মাধ্যমে সবার কাছে প্রমাণ ও সুস্পষ্ট আলো পাঠিয়েছেন; রবের উপহার হিসেবে তা গ্রহণ করুন আর সেই আলোয় পথ চলুন।"
+  },
+  "5:10": {
+    "reflectionEn": "Two short verses stand side by side. The first is a promise: forgiveness and a great reward for those who believe and do good. The second is seven words long and holds no promise at all, only a description: those who disbelieve and deny Our signs are the companions of Hellfire. Read together they make one balance, and the One who holds it wrongs no one. This verse is not handed to me so that I can sort other people into the Fire. Its question points closer to home. Which signs have already been made plain to me, and which of them am I still holding at arm's length? Denial does not always shout. Sometimes it is a truth I know well and keep putting off.",
+    "reflectionBn": "পাশাপাশি দুটি ছোট আয়াত। প্রথমটিতে প্রতিশ্রুতি: যারা ঈমান আনে আর নেক আমল করে, তাদের জন্য মাগফিরাত ও মহা পুরস্কার। দ্বিতীয়টি মাত্র সাত শব্দের। তাতে কোনো প্রতিশ্রুতি নেই, আছে শুধু পরিচয়: যারা কুফরী করে আর আমার নিদর্শনগুলোকে মিথ্যা বলে, তারাই জাহান্নামের অধিবাসী। দুটো মিলে এক দাঁড়িপাল্লা, আর যিনি তা ধরে আছেন, তিনি কারও উপর জুলুম করেন না। অন্যদের জাহান্নামে বাছাই করার জন্য এ আয়াত আমার হাতে দেওয়া হয়নি। এর প্রশ্নটা বরং আমার নিজের দিকে ফেরে। কোন কোন নিদর্শন আমার সামনে আগেই স্পষ্ট হয়ে গেছে, আর তার কোনগুলোকে আমি এখনো দূরে ঠেলে রেখেছি? অস্বীকার সব সময় চিৎকার করে আসে না। কখনো তা এমন এক সত্য, যা ভালো করে জেনেও আমি শুধু পিছিয়ে দিই।",
+    "pointsEn": [
+      "Which truth have I already understood, yet still treat as though it never reached me?",
+      "When I read a verse of warning, do my thoughts go first to other people or to myself?",
+      "To what did I once say 'we hear and we obey', and have I kept to it since?",
+      "Do I hope for His mercy while still taking my deeds seriously as the road towards it?",
+      "How can I hold firmly to the truth without making myself the judge of anyone's end?"
+    ],
+    "pointsBn": [
+      "কোন সত্যটা আমি আগেই বুঝে ফেলেছি, অথচ এমন আচরণ করি যেন তা আমার কাছে পৌঁছায়ইনি?",
+      "সতর্কবাণীর কোনো আয়াত পড়লে আমার মন আগে অন্যদের দিকে যায়, নাকি নিজের দিকে?",
+      "কোন কথায় একদিন আমি বলেছিলাম, শুনলাম ও মানলাম? তারপর থেকে কি সে কথায় টিকে আছি?",
+      "তাঁর রহমতের আশা করতে গিয়ে আমি কি আমলকে হালকা করে ফেলি, নাকি আমলকেই সেই রহমতের পথ বলে গুরুত্ব দিই?",
+      "কারও শেষ পরিণতির বিচারক না সেজে আমি কীভাবে সত্যকে শক্ত করে আঁকড়ে থাকতে পারি?"
+    ],
+    "lessonEn": "Promise and warning are weighed by a just Lord: hold to the signs already made plain to you, and leave the verdict on others to Him.",
+    "lessonBn": "প্রতিশ্রুতি আর সতর্কবাণী মাপেন ন্যায়বান রব। যে নিদর্শন আপনার সামনে স্পষ্ট হয়েছে তা আঁকড়ে ধরুন, আর অন্যদের রায় তাঁর হাতেই ছেড়ে দিন।"
   }
 };
 

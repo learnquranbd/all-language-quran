@@ -467,6 +467,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words After a Promise",
+          "bn": "প্রতিশ্রুতির পরে সাতটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-alladhina kafaru wa-kadhdhabu bi-ayatina ula'ika ashabu al-jahim: and those who disbelieve and deny Our signs, those are the companions of Hellfire. In Arabic it is seven words, and it does not stand alone. It closes a run of verses addressed to the believers: remember Allah's favour and the covenant He took when you said, we hear and we obey (5:7); stand firm for Allah as witnesses in justice, even towards a people you dislike (5:8); and then a promise of forgiveness and a great reward (5:9).",
+            "bn": "ওয়াল্লাযীনা কাফারূ ওয়া কাযযাবূ বিআয়াতিনা উলাইকা আসহাবুল জাহীম: আর যারা কুফরী করে এবং আমার নিদর্শনগুলোকে মিথ্যা বলে, তারাই জাহান্নামের অধিবাসী। আরবিতে মাত্র সাতটি শব্দ, তবে আয়াতটি একা দাঁড়িয়ে নেই। এর আগে মু'মিনদের উদ্দেশে পরপর কয়েকটি আয়াত এসেছে। ৫:৭ আয়াতে বলা হয়েছে আল্লাহর নিআমত আর সেই অঙ্গীকার স্মরণ করতে, যখন তারা বলেছিল: আমরা শুনলাম ও মানলাম। ৫:৮ আয়াতে হুকুম এসেছে আল্লাহর জন্য অবিচল থেকে ইনসাফের সাক্ষী হতে, অপছন্দের সম্প্রদায়ের বেলায়ও। তারপর ৫:৯ আয়াতে মাগফিরাত ও মহা পুরস্কারের প্রতিশ্রুতি।"
+          },
+          {
+            "en": "Ibn Kathir reads the link through the last words of 5:8, Allah is aware of what you do. He comments that Allah will therefore reward or punish according to deeds, good or evil, and hence the statement that follows: the promise of 5:9. Our verse completes the pair. Each half names its people with two verbs, believing and doing good on one side, disbelieving and denying on the other, and each closes on an outcome. Read together, they divide that last line of 5:8 into its two possible ends.",
+            "bn": "ইবন কাসীর যোগসূত্রটি খোঁজেন ৫:৮ আয়াতের শেষ কথায়: তোমরা যা কর, আল্লাহ সে সম্পর্কে পূর্ণ অবগত। তাঁর ব্যাখ্যায়, এ কারণেই আল্লাহ ভালো-মন্দ আমল অনুযায়ী প্রতিদান বা শাস্তি দেবেন, আর সে জন্যই পরে আসে ৫:৯ আয়াতের প্রতিশ্রুতি। আমাদের আয়াতটি সেই জোড়ার বাকি অর্ধেক। দুই অর্ধেকেই মানুষের পরিচয় দুটি ক্রিয়ায়: এক দিকে ঈমান আনা ও নেক আমল করা, অন্য দিকে কুফরী করা ও মিথ্যা বলা। দুটোই শেষ হয় একটি পরিণতিতে। পাশাপাশি পড়লে ৫:৮ আয়াতের শেষ বাক্যটি দুটি সম্ভাব্য পরিণতিতে ভাগ হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pledge on One Side Only",
+          "bn": "ওয়াদা কেবল এক পাশে"
+        },
+        "p": [
+          {
+            "en": "Look at how the two halves are worded. Verse 5:9 opens with a verb of promise, wa'ada Allah, Allah has promised, and names what He promises: forgiveness and a great reward. Our verse has no such verb. It points at a group with ula'ika, those, and says what they are: ashab al-jahim. The good end is introduced as a pledge Allah makes; the other as a description of where a path leads. None of the commentators fetched for this verse remarks on the difference, so nothing further is built on it here.",
+            "bn": "দুই অর্ধেকের শব্দচয়ন খেয়াল করুন। ৫:৯ আয়াত শুরু হয় প্রতিশ্রুতির ক্রিয়া দিয়ে: ওয়াআদাল্লাহ, আল্লাহ ওয়াদা করেছেন। তারপর বলে দেয় কী সেই ওয়াদা: মাগফিরাত ও মহা পুরস্কার। আমাদের আয়াতে এমন কোনো ক্রিয়া নেই। আয়াতটি উলাইকা, অর্থাৎ ওরাই, বলে একটি দলের দিকে আঙুল তোলে, তারপর জানায় তারা কী: আসহাবুল জাহীম। ভালো পরিণতি এসেছে আল্লাহর দেওয়া ওয়াদা হয়ে, অন্যটি এসেছে একটি পথ কোথায় গিয়ে থামে তার বিবরণ হয়ে। এ আয়াতের জন্য যে তাফসীরগুলো সংগ্রহ করা হয়েছে, তার কোনোটি এ পার্থক্য নিয়ে কিছু বলেনি। তাই এর উপর এখানে আর কিছু দাঁড় করাব না।"
+          },
+          {
+            "en": "Ibn Kathir's own remark on the verse is brief. In the Arabic of his tafsir it reads: this is of His justice, exalted is He, and of His wisdom and His judgment, in which He does not deal unjustly; rather He is the Judge, the Just, the Wise, the Able. The English abridgement renders it as showing Allah's perfect justice, wisdom and judgment, adding that He is never wrong. His point is that the warning is no outburst. It belongs to the same justice that 5:8 has just required of the believers.",
+            "bn": "এ আয়াতে ইবন কাসীরের নিজের মন্তব্য ছোট। তাঁর তাফসীরের আরবিতে কথাটি এমন: এটা মহান আল্লাহর ইনসাফ, তাঁর হিকমত ও তাঁর ফয়সালার অংশ, যাতে তিনি জুলুম করেন না; বরং তিনিই বিচারক, ন্যায়বান, প্রজ্ঞাময়, সর্বশক্তিমান। ইংরেজি সংক্ষেপণে কথাটি এসেছে এভাবে: এতে আল্লাহর পূর্ণ ইনসাফ, হিকমত ও ফয়সালা প্রকাশ পায়, তিনি কখনো ভুল করেন না। তাঁর বক্তব্য হলো, এ সতর্কবাণী কোনো রাগের বিস্ফোরণ নয়। ৫:৮ আয়াতে যে ইনসাফ মু'মিনদের কাছে চাওয়া হলো, এটি সেই একই ইনসাফের অংশ।"
+          },
+          {
+            "en": "That reading gives the verse its place in the passage. A promise with no other side would leave the call to justice without its full weight; a warning with no promise before it would leave fear with nothing to hope for. The surah sets the two one after the other, promise first. Ibn Kathir's comments treat them in the same way: the first as an outcome of Allah's mercy, the second as an outcome of His justice, both following from His knowledge of what people do.",
+            "bn": "এভাবে পড়লে অংশটির ভেতরে আয়াতটির জায়গা বোঝা যায়। উল্টো দিক না থাকলে শুধু প্রতিশ্রুতি ইনসাফের ডাককে পুরো ওজন দিত না। আবার আগে কোনো প্রতিশ্রুতি ছাড়া শুধু সতর্কবাণী থাকলে ভয়ের পাশে আশার কিছু থাকত না। সূরাটি দুটি আয়াতকে পরপর রেখেছে, প্রতিশ্রুতি আগে। ইবন কাসীরের ব্যাখ্যাও একই ধাঁচে চলে: প্রথমটি আল্লাহর রহমতের ফল, দ্বিতীয়টি তাঁর ইনসাফের প্রকাশ। আর দুটোরই মূলে আছে মানুষ কী করে, সে সম্পর্কে তাঁর জ্ঞান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Covenant Made, Then Undone",
+          "bn": "অঙ্গীকার দিয়ে তা ভাঙা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains alladhina kafaru as those who denied the oneness of Allah and broke His covenant and the pacts they had made with Him. The second half of that gloss reaches back three verses. In 5:7 the believers were told to remember Allah's mithaq, the covenant with which He bound them when they said, we hear and we obey. At-Tabari's gloss uses the same word, mithaq. On his wording, then, the disbelief of this verse is not only a refusal to believe; it is a pledge made and then broken.",
+            "bn": "তাবারী আল্লাযীনা কাফারূ-এর ব্যাখ্যা দেন এভাবে: যারা আল্লাহর একত্ব অস্বীকার করেছে, আর তাঁর অঙ্গীকার এবং তাঁর সঙ্গে করা চুক্তিগুলো ভেঙেছে। ব্যাখ্যার দ্বিতীয় অংশটি তিনটি আয়াত পেছনে ফিরে যায়। ৫:৭ আয়াতে মু'মিনদের বলা হয়েছিল আল্লাহর মীসাক স্মরণ করতে, সেই অঙ্গীকার যাতে তিনি তাদের বেঁধেছিলেন, যখন তারা বলেছিল: আমরা শুনলাম ও মানলাম। তাবারীর ব্যাখ্যাতেও সেই একই শব্দ, মীসাক। তাঁর ভাষা ধরলে এ আয়াতের কুফরী কেবল ঈমান না আনা নয়। এ হলো অঙ্গীকার দিয়ে তারপর তা ভেঙে ফেলা।"
+          },
+          {
+            "en": "Al-Muyassar keeps to the first half. It speaks of those who denied the oneness of Allah and belied His proofs that the messengers brought, and it does not mention the covenant. Ibn Kathir's English abridgement, on 5:7, explains that covenant as the pledge believers gave the Messenger ﷺ on entering Islam, to hear and obey. It adds, introduced with 'it was also said', a report from 'Ali ibn Abi Talhah from Ibn 'Abbas that 5:7 reminds the Jews of the pledges taken from them to follow Muhammad ﷺ. Both remarks belong to 5:7.",
+            "bn": "মুয়াসসার প্রথম অংশেই থেমে যায়। তার ভাষায় এরা আল্লাহর একত্ব অস্বীকার করেছে, আর রাসূলগণ যেসব প্রমাণ নিয়ে এসেছেন সেগুলোকে মিথ্যা বলেছে। অঙ্গীকারের কথা সেখানে নেই। ইবন কাসীরের ইংরেজি সংক্ষেপণ ৫:৭ আয়াতে সেই অঙ্গীকারের ব্যাখ্যা দেয় এভাবে: ইসলাম গ্রহণের সময় মু'মিনরা রাসূল ﷺ-এর কাছে শোনা ও মানার যে বাইআত দিতেন, এটি সেই বাইআত। সেখানে 'এ কথাও বলা হয়েছে' বলে আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনাও আছে: ৫:৭ আয়াত ইহুদিদের মনে করিয়ে দেয়, মুহাম্মাদ ﷺ-কে অনুসরণের যে অঙ্গীকার তাদের কাছ থেকে নেওয়া হয়েছিল। দুটো মন্তব্যই ৫:৭ আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denied After Being Shown",
+          "bn": "দেখানোর পরও অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "The second verb is kadhdhabu bi-ayatina, they called Our signs lies. At-Tabari explains the signs as Allah's proofs and arguments that point to His oneness, those the messengers brought and others besides. The last words, wa-ghayriha, keep his reading wide: the signs meant are not limited to what a messenger carried. Al-Muyassar names only the proofs the messengers brought. Both, then, gloss ayat here as proofs: things that make something plain to the one who looks at them.",
+            "bn": "দ্বিতীয় ক্রিয়াটি কাযযাবূ বিআয়াতিনা, তারা আমার নিদর্শনগুলোকে মিথ্যা বলেছে। তাবারীর ব্যাখ্যায় নিদর্শন মানে আল্লাহর সেসব দলিল ও প্রমাণ, যা তাঁর একত্ব চিনিয়ে দেয়। রাসূলগণ যা নিয়ে এসেছেন তা তো আছেই, এর বাইরের প্রমাণও আছে। শেষ শব্দ ওয়া গাইরিহা তাঁর ব্যাখ্যাকে প্রশস্ত রাখে: নিদর্শন কেবল রাসূলের আনা জিনিসে সীমাবদ্ধ নয়। মুয়াসসার শুধু রাসূলগণের আনা প্রমাণের কথা বলে। তাহলে দুটি তাফসীরই এখানে আয়াতকে দলিল অর্থে নিয়েছে, অর্থাৎ যা দেখলে কিছু একটা পরিষ্কার হয়ে যায়।"
+          },
+          {
+            "en": "As-Sa'di adds the point on which the verse turns for a reader. The signs, he says, point to the manifest truth, and they denied them after the realities had been made plain (ba'da ma abanat al-haqa'iq). On his reading the verse does not describe someone who never had the chance to see. It describes a refusal that comes after seeing. The verse joins two verbs, kufr and takdhib, and as-Sa'di ties the second of them to a moment when clarity has already arrived.",
+            "bn": "সা'দী এমন এক কথা যোগ করেন, পাঠকের জন্য যার উপর আয়াতটি ঘোরে। তাঁর মতে নিদর্শনগুলো সুস্পষ্ট সত্যের দিকে পথ দেখায়, আর সত্যগুলো খোলাসা হয়ে যাওয়ার পরও তারা সেগুলোকে মিথ্যা বলেছে (বা'দা মা আবানাতিল হাকাইক)। তাঁর পাঠে আয়াতটি এমন কারও কথা বলছে না, যে দেখার সুযোগই পায়নি। এ হলো দেখার পরের অস্বীকার। আয়াতে দুটি ক্রিয়া পাশাপাশি, কুফর আর তাকযীব। সা'দী দ্বিতীয়টিকে জুড়ে দেন সেই মুহূর্তের সঙ্গে, যখন সবকিছু পরিষ্কার হয়ে গেছে।"
+          },
+          {
+            "en": "This puts the weight of the verse where a believer can feel it too. A sign made plain to me might be a verse I have understood, a reminder I have heard, a ruling I already know. The verse speaks of those who disbelieve, and it does not turn every lapse into kufr. Yet the shape as-Sa'di names, knowing and still refusing, has smaller forms: hearing a plain truth and setting it aside for later. Every heart can test itself against that shape without passing judgment on anyone else.",
+            "bn": "এতে আয়াতের ভার এসে পড়ে এমন জায়গায়, যেখানে একজন মু'মিনও তা টের পান। আমার সামনে স্পষ্ট হওয়া নিদর্শন হতে পারে বুঝে ফেলা একটি আয়াত, শুনে ফেলা একটি নসিহত, আগে থেকেই জানা একটি হুকুম। আয়াতটি কাফিরদের কথা বলছে, আর প্রতিটি ত্রুটিকে কুফরী বানায় না। তবু সা'দী যে ধাঁচের কথা বলেন, জেনেও মুখ ফিরিয়ে নেওয়া, তার ছোট ছোট রূপ আছে। যেমন স্পষ্ট সত্য শুনে তা পরের জন্য তুলে রাখা। অন্য কারও বিচার না করেই প্রতিটি হৃদয় নিজেকে এ মাপে যাচাই করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Banu n-Nadir, or Every Denier",
+          "bn": "বনু নাদীর, নাকি সব কাফির"
+        },
+        "p": [
+          {
+            "en": "Who is meant? Al-Qurtubi gives two statements in a single line. He says plainly that it was revealed concerning the Banu n-Nadir, then adds, introduced with 'it is said', that it concerns all the disbelievers. He gives no chain or report for either. At-Tabari, al-Muyassar and as-Sa'di describe the people by their trait alone and name no group. The wording itself is general, and the same seven words return unchanged in 5:86, in a different setting.",
+            "bn": "কাদের কথা বলা হচ্ছে? কুরতুবী এক লাইনে দুটি কথা বলেন। প্রথমটি সরাসরি: আয়াতটি নাযিল হয়েছে বনু নাদীর সম্পর্কে। তারপর 'বলা হয়' কথাটি জুড়ে দিয়ে দ্বিতীয়টি: সব কাফির সম্পর্কে। কোনোটির জন্য তিনি কোনো সনদ বা বর্ণনা দেন না। তাবারী, মুয়াসসার ও সা'দী এদের পরিচয় দেন কেবল বৈশিষ্ট্য দিয়ে, কোনো দলের নাম নেন না। আয়াতের শব্দও ব্যাপক, আর হুবহু এই সাতটি শব্দ অন্য প্রসঙ্গে আবার এসেছে ৫:৮৬ আয়াতে।"
+          },
+          {
+            "en": "Readers who know the next verse will recognise the first name. Ibn Kathir's English abridgement, on 5:11, reports from Ibn Ishaq, Mujahid and 'Ikrimah that 5:11 came down about a plot by the Banu n-Nadir against the Prophet ﷺ. That account belongs to 5:11 and is left to that verse. Here it is enough to keep both of al-Qurtubi's statements on the record, one naming a particular people and one reaching every disbeliever, and to settle neither.",
+            "bn": "পরের আয়াত যাঁরা জানেন, তাঁরা প্রথম নামটি চিনবেন। ইবন কাসীরের ইংরেজি সংক্ষেপণ ৫:১১ আয়াতে ইবন ইসহাক, মুজাহিদ ও ইকরিমা থেকে বর্ণনা করে যে ৫:১১ আয়াত নাযিল হয়েছিল নবী ﷺ-এর বিরুদ্ধে বনু নাদীরের এক ষড়যন্ত্র নিয়ে। সে ঘটনা ৫:১১ আয়াতের, তাই সেখানেই থাকুক। এখানে এটুকুই যথেষ্ট যে কুরতুবীর দুটি কথাই লিপিবদ্ধ থাকবে। একটি নির্দিষ্ট এক সম্প্রদায়ের নাম নেয়, অন্যটি সব কাফিরকে শামিল করে। কোনোটির পক্ষে এখানে রায় দেওয়া হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Companions Who Do Not Part",
+          "bn": "যে সঙ্গ ছাড়ে না"
+        },
+        "p": [
+          {
+            "en": "Ashab al-jahim, the companions of Hellfire. At-Tabari explains it as the people of al-jahim, meaning the people of the Fire, who abide in it forever and never leave it. As-Sa'di dwells on the word ashab, companions: they are those who keep to it as a companion keeps to his companion. Al-Muyassar says the same in brief, calling them the people of the Fire who keep to it. On all three glosses the word speaks of an attachment that lasts, not of a visit.",
+            "bn": "আসহাবুল জাহীম, জাহান্নামের অধিবাসী। তাবারী বলেন, এরা জাহীমের বাসিন্দা, অর্থাৎ আগুনের বাসিন্দা, যারা সেখানে চিরকাল থাকবে আর কখনো বের হবে না। সা'দী থামেন আসহাব শব্দে, যার অর্থ সঙ্গী। তাঁর ব্যাখ্যায় এরা আগুনের সঙ্গে এমনভাবে লেগে থাকে, যেভাবে সঙ্গী তার সঙ্গীর সাথে লেগে থাকে। মুয়াসসারও সংক্ষেপে একই কথা বলে: আগুনের বাসিন্দা, যারা তা ছাড়ে না। তিনটি ব্যাখ্যাতেই শব্দটি বোঝায় স্থায়ী বন্ধন, ক্ষণিকের যাওয়া-আসা নয়।"
+          },
+          {
+            "en": "The phrase is not unique to this place. Surah al-Ma'idah repeats our verse word for word at 5:86. 57:19 closes on the same seven words after naming the believers, their reward and their light. 2:39 uses nearly the same sentence with ashab an-nar, companions of the Fire, and adds that they will abide in it forever. Al-Baghawi, for his part, sets this verse down in his tafsir without a word of comment, and Ma'arif al-Qur'an's discussion of the passage never reaches it.",
+            "bn": "শব্দগুচ্ছটি শুধু এখানেই নেই। সূরা মায়িদা ৫:৮৬ আয়াতে আমাদের আয়াতটি হুবহু আবার এনেছে। ৫৭:১৯ আয়াত মু'মিনদের, তাদের পুরস্কার ও তাদের নূরের কথা বলার পর ঠিক এই সাতটি শব্দেই শেষ হয়। ২:৩৯ আয়াতে প্রায় একই বাক্য, তবে সেখানে আছে আসহাবুন নার, আগুনের অধিবাসী, আর সঙ্গে যোগ হয়েছে যে তারা সেখানে চিরকাল থাকবে। বাগাভী তাঁর তাফসীরে আয়াতটি লিখে রেখেছেন, কোনো মন্তব্য ছাড়াই। আর মাআরিফুল কুরআনের এ অংশের আলোচনা এ আয়াত পর্যন্ত পৌঁছায়ই না।"
+          },
+          {
+            "en": "These places share an order. In 5:85, just before the repeated verse, the doers of good are rewarded with gardens beneath which rivers flow. In 57:19 the believers' reward is named first. In 2:38 those who follow guidance are told they will have no fear and no grief. In each, as in 5:9 and 5:10, the sentence about those who deny comes second. The fetched commentators do not point this out, so it is offered as something the text shows, not as anyone's interpretation.",
+            "bn": "এসব জায়গায় একটি ক্রম চোখে পড়ে। পুনরাবৃত্ত আয়াতটির ঠিক আগে ৫:৮৫ আয়াতে সৎকর্মশীলদের প্রতিদান দেওয়া হয়েছে এমন বাগান দিয়ে, যার নিচে নদী বয়ে চলে। ৫৭:১৯ আয়াতে মু'মিনদের পুরস্কারের কথা আসে আগে। ২:৩৮ আয়াতে হেদায়েতের অনুসারীদের বলা হয়েছে, তাদের কোনো ভয় নেই, তারা দুঃখও পাবে না। প্রতিটিতে, ৫:৯ ও ৫:১০ আয়াতের মতোই, অস্বীকারকারীদের বাক্য আসে পরে। সংগৃহীত তাফসীরগুলো এ দিকে দৃষ্টি দেয়নি। তাই এটি কারও ব্যাখ্যা হিসেবে নয়, কুরআনের পাঠে যা চোখে পড়ে কেবল সেটুকু হিসেবেই রাখলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saved by Mercy, Weighed Justly",
+          "bn": "রহমতে মুক্তি, ইনসাফে হিসাব"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's English abridgement adds a note on the promise of 5:9 that sheds light on our verse. The great reward, he says, is Paradise, and it is part of Allah's mercy to His servants. They will not earn it on account of their deeds but on account of His mercy and favour, though their good deeds qualify them for that mercy; Allah has made those deeds the cause and path that lead to His mercy, pardon and acceptance. All of it is from Allah alone, and the thanks are His.",
+            "bn": "৫:৯ আয়াতের প্রতিশ্রুতি নিয়ে ইবন কাসীরের ইংরেজি সংক্ষেপণে একটি কথা আছে, যা আমাদের আয়াতকেও আলো দেয়। তিনি বলেন, মহা পুরস্কার হলো জান্নাত, আর তা বান্দাদের প্রতি আল্লাহর রহমতেরই অংশ। তারা জান্নাত পাবে না নিজেদের আমলের জোরে, পাবে তাঁর রহমত ও অনুগ্রহে। তবে নেক আমলের কারণেই তারা সেই রহমতের যোগ্য হয়। আল্লাহ এই আমলগুলোকে বানিয়েছেন তাঁর রহমত, ক্ষমা ও কবুলিয়াতে পৌঁছানোর উপায় ও পথ। সবই একমাত্র আল্লাহর পক্ষ থেকে, আর সব প্রশংসা তাঁরই।"
+          },
+          {
+            "en": "Set beside his remark on 5:10, the pattern is plain in his own words. On one side of the scale he speaks of mercy and favour; on the other, of justice, wisdom and a judgment that wrongs no one. No tafsir fetched for 5:10 attaches a hadith to it, and Ibn Kathir quotes none for 5:9 either. A well-known narration on the theme of his note on 5:9 is given below as general teaching. No source fetched here ties it to this verse.",
+            "bn": "৫:১০ আয়াতে তাঁর মন্তব্যের পাশে রাখলে তাঁর নিজের ভাষাতেই ছবিটা পরিষ্কার। পাল্লার এক দিকে তিনি বলেন রহমত ও অনুগ্রহের কথা, অন্য দিকে ইনসাফ, হিকমত আর এমন ফয়সালার কথা, যাতে কারও উপর জুলুম নেই। ৫:১০ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস জোড়েনি, আর ইবন কাসীরও ৫:৯ আয়াতে কোনো হাদীস উদ্ধৃত করেননি। তাঁর ৫:৯ আয়াতের কথাটির বিষয়ে একটি সুপরিচিত বর্ণনা নিচে সাধারণ শিক্ষা হিসেবে দিলাম। এখানে সংগৃহীত কোনো সূত্র একে এ আয়াতের সঙ্গে যুক্ত করেনি।"
+          },
+          {
+            "en": "Al-Bukhari records in his Sahih (6463), from Abu Hurayrah, that Allah's Messenger ﷺ said: 'The deeds of none of you will save him.' They said: 'Not even you, O Messenger of Allah?' He said: 'Not even me, unless Allah covers me with mercy. Aim straight and draw near; go out in the morning and in the evening, and something of the late night. Moderation, moderation: you will arrive.' The hope it teaches rests on mercy, and the effort it asks for is steady and measured.",
+            "bn": "বুখারী তাঁর সহীহ গ্রন্থে (৬৪৬৩) আবূ হুরাইরা (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: তোমাদের কাউকেই তার আমল মুক্তি দেবে না। সাহাবিরা বললেন: আপনাকেও না, হে আল্লাহর রাসূল? তিনি বললেন: আমাকেও না, যদি না আল্লাহ আমাকে রহমতে ঢেকে নেন। তাই সঠিক পথে থাকো, কাছাকাছি থাকো; সকালে চলো, বিকেলে চলো, আর রাতের শেষ ভাগেরও কিছু অংশে। মধ্যপন্থা, মধ্যপন্থা, তাহলেই পৌঁছে যাবে। এ বর্ণনা যে আশা শেখায় তার ভিত্তি রহমত, আর যে চেষ্টা চায় তা নিয়মিত ও পরিমিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict for Us to Pass",
+          "bn": "এ রায় আমাদের দেওয়ার নয়"
+        },
+        "p": [
+          {
+            "en": "One thing must be said plainly. The verse describes what it describes: Allah's verdict on a stance, disbelief and the denial of His signs after they have been made plain. It names no living person and licenses nothing against any living person or community. It gives no reader the right to assign anyone to the Fire, to treat any people with contempt, or to carry the verse into present-day politics. Two verses earlier, 5:8 ordered justice even towards a people one dislikes, and that order still stands for the reader.",
+            "bn": "একটি কথা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, কেবল তা-ই বর্ণনা করে: একটি অবস্থানের উপর আল্লাহর রায়। সে অবস্থান হলো কুফরী, আর নিদর্শন স্পষ্ট হওয়ার পরও তা মিথ্যা বলা। আয়াতটি কোনো জীবিত মানুষের নাম নেয় না, আর কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। কাউকে জাহান্নামি ঘোষণা করার, কোনো জাতিকে তুচ্ছ করার, কিংবা আয়াতটিকে আজকের রাজনীতিতে টেনে আনার অধিকার এটি কোনো পাঠককে দেয় না। দুই আয়াত আগে ৫:৮ আয়াত অপছন্দের সম্প্রদায়ের বেলায়ও ইনসাফের হুকুম দিয়েছে, আর পাঠকের জন্য সে হুকুম এখনো বহাল।"
+          },
+          {
+            "en": "Ibn Kathir's remark points the same way. If the verse shows Allah's justice, wisdom and judgment, then the judgment is His, made with full knowledge of what lies in the breasts (5:7) and of what people do (5:8). A reader sees only the outside of another person's life, and knows little of what signs reached them, or how clearly. What a reader can know is what has reached himself, and what he has done with it.",
+            "bn": "ইবন কাসীরের মন্তব্যও একই দিকে ইশারা করে। আয়াতটি যদি আল্লাহর ইনসাফ, হিকমত ও ফয়সালার প্রকাশ হয়, তবে ফয়সালা তাঁরই। তিনি তা দেন অন্তরে যা আছে (৫:৭) আর মানুষ যা করে (৫:৮), দুটোরই পূর্ণ জ্ঞান নিয়ে। একজন পাঠক অন্যের জীবনের কেবল বাইরেরটুকু দেখে। কোন নিদর্শন তার কাছে পৌঁছেছে, কতটা স্পষ্টভাবে পৌঁছেছে, তার প্রায় কিছুই সে জানে না। সে যা জানতে পারে তা হলো, তার নিজের কাছে কী পৌঁছেছে, আর তা নিয়ে সে কী করেছে।"
+          },
+          {
+            "en": "So the seven words come back to the one reading them. They follow a promise and a call to justice, and they stand under the reminder of a pledge: we hear and we obey. As-Sa'di's phrase, denial after the realities have been made plain, is a measure a reader can apply honestly, and only to himself. Which signs have I been shown? Which have I left unanswered? The verse closes its account of the two parties. The reader's own account is still open.",
+            "bn": "তাই সাতটি শব্দ শেষে ফিরে আসে পাঠকের কাছেই। এর আগে এসেছে একটি প্রতিশ্রুতি আর ইনসাফের ডাক, আর সবকিছুর উপরে আছে এক অঙ্গীকারের স্মরণ: আমরা শুনলাম ও মানলাম। সা'দীর কথা, সত্যগুলো খোলাসা হওয়ার পরের অস্বীকার, এমন এক মাপকাঠি যা পাঠক সততার সঙ্গে প্রয়োগ করতে পারে, তবে কেবল নিজের উপর। কোন কোন নিদর্শন আমাকে দেখানো হয়েছে? কোনগুলোর জবাব আমি এখনো দিইনি? আয়াতটি দুই দলের হিসাব বন্ধ করে দেয়। পাঠকের নিজের হিসাব এখনো খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "5:12": {
     "sections": [
       {
