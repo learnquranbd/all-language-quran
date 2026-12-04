@@ -40585,6 +40585,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Watch what you carry home. A joke at a believer's expense does not stay where it was made, so let your evening talk be gratitude, not someone else's humiliation.",
     "lessonBn": "ঘরে কী বয়ে নিয়ে যাচ্ছেন, খেয়াল রাখুন। কোনো ঈমানদারকে নিয়ে করা ঠাট্টা যেখানে জন্মায় সেখানে থেমে থাকে না। তাই সন্ধ্যার আলাপ হোক শুকরিয়ার, অন্যকে অপমান করার নয়।"
+  },
+  "84:24": {
+    "reflectionEn": "The passage has asked what keeps them from believing, noted that they do not bow when the Qur'an is recited to them, and said that Allah knows best what they keep inside. Then comes a sentence of three words: so give them tidings of a painful punishment. The word for tidings is the one the Qur'an uses for good news, and here it carries the worst news there is. The verse does not hand me a list of people to warn. It reminds me that the news I am heading toward depends on how I meet the Qur'an. When it is read to me, does something in me bow, or do I keep a refusal hidden that only Allah sees? The next verse opens with an exception.",
+    "reflectionBn": "আগের আয়াতগুলো প্রশ্ন তুলেছে, তাদের ঈমান আনতে বাধা কোথায়। বলেছে, কুরআন পড়ে শোনালেও তারা মাথা নোয়ায় না। আর জানিয়েছে, ভেতরে তারা কী জমিয়ে রাখে, আল্লাহ তা ভালোই জানেন। এরপর তিন শব্দের এক বাক্য: কাজেই তাদের মর্মান্তিক আযাবের সুসংবাদ দাও। সুসংবাদের জন্য কুরআন যে শব্দ ব্যবহার করে, এখানে সেই শব্দই বয়ে আনছে সবচেয়ে খারাপ খবর। আয়াতটি আমার হাতে সতর্ক করার মতো লোকের কোনো তালিকা ধরিয়ে দেয় না। বরং মনে করিয়ে দেয়, আমার সামনে কোন খবর অপেক্ষা করছে, তা নির্ভর করে কুরআনের সঙ্গে আমার আচরণের উপর। কুরআন যখন আমাকে পড়ে শোনানো হয়, আমার ভেতরে কিছু কি নত হয়? নাকি এমন এক অস্বীকৃতি লুকিয়ে রাখি, যা কেবল আল্লাহই দেখেন? পরের আয়াত শুরু হয় একটি ব্যতিক্রম দিয়ে।",
+    "pointsEn": [
+      "When the Qur'an is recited near me, what do I do with it: listen, bow inwardly, or let it pass as background sound?",
+      "Is there something I know to be true that I still resist, keeping that resistance where only Allah can see it?",
+      "Do I hear the Qur'an's warnings as news about other people, or as news that could be about me?",
+      "Which of my habits would I be glad to have announced to me on the Day, and which would I dread to hear named?",
+      "When I warn someone, do I speak with a messenger's care, or with the satisfaction of a person passing sentence?"
+    ],
+    "pointsBn": [
+      "আশপাশে কুরআন তিলাওয়াত হলে আমি কী করি? মন দিয়ে শুনি, ভেতরে ভেতরে নত হই, নাকি পেছনের আওয়াজের মতো কানের পাশ দিয়ে চলে যেতে দিই?",
+      "এমন কিছু কি আছে, যা আমি সত্য বলে জানি অথচ এখনো মানতে চাই না, আর সেই না-মানাটা এমন জায়গায় রেখে দিই যেখানে কেবল আল্লাহ দেখেন?",
+      "কুরআনের সতর্কবাণী কি আমি অন্যদের খবর হিসেবে শুনি, নাকি এমন খবর হিসেবে, যা আমাকে নিয়েও হতে পারে?",
+      "আমার কোন অভ্যাসের কথা কিয়ামতের দিন শুনিয়ে দেওয়া হলে আমি খুশি হব, আর কোনটার নাম শুনতে আমি ভয় পাব?",
+      "কাউকে সতর্ক করার সময় আমি কি একজন বার্তাবাহকের মমতা নিয়ে কথা বলি, নাকি রায় শোনানোর তৃপ্তি নিয়ে?"
+    ],
+    "lessonEn": "Meet the Qur'an with a heart that bows, and hear its warnings as news that could concern you, not as a verdict to pass on others.",
+    "lessonBn": "কুরআনের সামনে এমন হৃদয় নিয়ে দাঁড়ান যা নত হয়, আর এর সতর্কবাণীকে অন্যের উপর রায় হিসেবে নয়, নিজের সম্ভাব্য খবর হিসেবে শুনুন।"
   }
 };
 

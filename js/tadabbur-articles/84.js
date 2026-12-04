@@ -766,5 +766,145 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "84:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words After a Question",
+          "bn": "এক প্রশ্নের পর তিন শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-bashshirhum bi-'adhabin alim: so give them tidings of a painful punishment. The verse is three Arabic words, and it closes a short run that began at 84:20 with a question: what is the matter with them that they do not believe? Then 84:21 adds that when the Qur'an is recited to them they do not prostrate, 84:22 answers that those who disbelieve deny, and 84:23 says that Allah knows best what they keep within. Only after all of that does the command come, and it opens with fa, so.",
+            "bn": "ফাবাশশিরহুম বিআযাবিন আলীম: কাজেই তাদের মর্মান্তিক আযাবের সুসংবাদ দাও। আরবিতে আয়াতটি মাত্র তিনটি শব্দের। এটি শেষ করে একটি ছোট ধারা, যার শুরু ৮৪:২০ আয়াতের এক প্রশ্ন দিয়ে: তাদের কী হলো যে তারা ঈমান আনে না? এরপর ৮৪:২১ জানায়, কুরআন পড়ে শোনালেও তারা সিজদা করে না। ৮৪:২২ জবাব দেয়, যারা কুফরি করেছে তারা বরং মিথ্যা বলে উড়িয়ে দেয়। আর ৮৪:২৩ বলে, ভেতরে তারা কী জমিয়ে রাখে, আল্লাহ তা ভালো জানেন। এত কিছুর পরেই আসে আদেশটি, আর তার শুরু ফা দিয়ে, অর্থাৎ কাজেই।"
+          },
+          {
+            "en": "Al-Muyassar reads those verses and this one as a single line of thought, and its wording makes the sequence plain. Nothing should keep them from believing in Allah and the Last Day once the signs have been made clear to them. When the Qur'an is recited, they neither prostrate to Allah nor accept what it brings. Denial and opposition to the truth are the settled disposition of those who disbelieve. Allah knows the obstinacy they hide in their chests. Then, addressed to the Messenger: give them tidings that Allah has prepared for them a punishment that causes pain.",
+            "bn": "মুয়াসসার আগের আয়াতগুলো আর এই আয়াতকে একটানা এক চিন্তা হিসেবে পড়ে, আর তার ভাষায় ধারাটা পরিষ্কার হয়ে যায়। নিদর্শনগুলো স্পষ্ট করে দেওয়ার পর আল্লাহ ও আখিরাতের উপর ঈমান আনতে তাদের আর কী বাধা থাকতে পারে? কুরআন পড়ে শোনানো হলে তারা আল্লাহকে সিজদাও করে না, এর বক্তব্যও মেনে নেয় না। মিথ্যা বলা আর সত্যের বিরোধিতা করাই কাফিরদের স্বভাব। নিজেদের বুকে তারা যে জেদ লুকিয়ে রাখে, আল্লাহ তা জানেন। এরপর রাসূলকে সম্বোধন করে বলা হয়: তাদের সুসংবাদ দিন, আল্লাহ তাদের জন্য যন্ত্রণাদায়ক আযাব তৈরি করে রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good News That Is Not",
+          "bn": "যে সুসংবাদ সুখবর নয়"
+        },
+        "p": [
+          {
+            "en": "Bashshir is the verb of good news, and elsewhere the Qur'an uses it that way. In 2:25 the Messenger is told to give glad tidings to those who believe and do righteous deeds that they will have gardens beneath which rivers flow; in 33:47, to give the believers glad tidings of a great bounty from Allah. Here the same imperative carries a painful punishment. A listener who knows the word hears the jolt before anything else, and two of the commentators read for this verse stop to explain it.",
+            "bn": "বাশশির হলো সুসংবাদ দেওয়ার ক্রিয়া, আর কুরআনের অন্য জায়গায় শব্দটি এই অর্থেই এসেছে। ২:২৫ আয়াতে রাসূলকে বলা হয়েছে, যারা ঈমান আনে ও সৎকাজ করে তাদের সুসংবাদ দিন যে তাদের জন্য আছে এমন বাগান, যার নিচ দিয়ে নদী বয়ে যায়। ৩৩:৪৭ আয়াতে বলা হয়েছে, মুমিনদের সুসংবাদ দিন যে আল্লাহর পক্ষ থেকে তাদের জন্য আছে বিরাট অনুগ্রহ। অথচ এখানে একই আদেশ বয়ে আনছে মর্মান্তিক আযাব। শব্দটির অর্থ যিনি জানেন, তাঁর কানে সবার আগে এই ধাক্কাটাই লাগে। এ আয়াতের যে তাফসীরগুলো পড়া হয়েছে, তার দুটি এখানে থেমে ব্যাখ্যা দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi's explanation is a single clause: ij'al dhalika bi-manzilat al-bisharah, make that stand in the place of glad tidings. On this reading the word keeps its ordinary meaning. What changes is the content set inside it. The punishment is placed where good news would normally go, so the form of the announcement and its substance pull against each other, and the listener feels the distance between what the word promises and what it actually delivers. The figure works only because bashshir still means good news.",
+            "bn": "কুরতুবীর ব্যাখ্যা এক বাক্যের: ইজআল যালিকা বিমানযিলাতিল বিশারাহ, অর্থাৎ এটাকে সুসংবাদের জায়গায় বসিয়ে দাও। এই পাঠে শব্দটির নিজের অর্থ বদলায় না। বদলায় তার ভেতরে রাখা খবরটা। যেখানে সাধারণত সুখবর বসে, আযাবকে সেখানে বসানো হয়েছে। ফলে ঘোষণার চেহারা এক দিকে টানে, আর তার ভেতরের কথা টানে উল্টো দিকে। শব্দটা যা দেওয়ার কথা আর আসলে যা দিচ্ছে, এই দুইয়ের ফারাক শ্রোতা টের পান। বাশশির শব্দের অর্থ এখনো সুসংবাদ বলেই এই ভঙ্গিটা কাজ করে।"
+          },
+          {
+            "en": "As-Sa'di explains it another way. Bisharah, he says, is so named because it leaves its mark on the bashara, the skin, with joy or with grief. On his account the word is not tied to good news in the first place: any report that shows on the face qualifies, and news of a painful punishment certainly shows. So there are two explanations. One keeps the word for good news and treats this use as a deliberate placement; the other widens the word itself. Neither commentator argues against the other, and this article settles nothing between them.",
+            "bn": "সা'দী ব্যাখ্যা করেন অন্যভাবে। তাঁর কথায়, বিশারাকে বিশারা বলা হয় কারণ এটি বাশারা, অর্থাৎ চামড়ার উপর ছাপ ফেলে, আনন্দের ছাপ কিংবা দুঃখের। এই হিসাবে শব্দটি গোড়া থেকেই শুধু সুখবরের জন্য বাঁধা নয়। যে খবরের ছাপ চেহারায় ফুটে ওঠে, তা-ই এর মধ্যে পড়ে, আর যন্ত্রণাদায়ক আযাবের খবরের ছাপ তো ফুটবেই। তাহলে ব্যাখ্যা দাঁড়াল দুটি। একটি শব্দকে সুখবরের জন্যই রাখে আর এই ব্যবহারকে সচেতনভাবে বসানো বলে ধরে। অন্যটি শব্দের অর্থকেই প্রশস্ত করে। দুই মুফাসসিরের কেউ অন্যজনের বিরুদ্ধে যুক্তি দেননি, আর এই লেখাও তাঁদের মধ্যে কোনো ফয়সালা করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried by the Messenger",
+          "bn": "খবর বহন করেন রাসূল"
+        },
+        "p": [
+          {
+            "en": "The command is singular, and the commentators agree on who receives it. At-Tabari: give tidings, O Muhammad, to these deniers of Allah's signs, of a painful punishment that is theirs with Allah. Ibn Kathir, in Arabic and in the abridged English, uses a plainer verb: inform them, O Muhammad, that Allah has prepared for them a painful punishment. Al-Muyassar addresses him as O Messenger. The tidings are Allah's; the Prophet ﷺ is told to deliver them, and at-Tabari's phrase 'with Allah' keeps the punishment where it belongs.",
+            "bn": "আদেশটি একবচনে, আর কাকে বলা হচ্ছে সে ব্যাপারে মুফাসসিররা একমত। তাবারী বলেন: হে মুহাম্মাদ, আল্লাহর আয়াত অস্বীকারকারী এই লোকদের সুসংবাদ দিন এমন যন্ত্রণাদায়ক আযাবের, যা আল্লাহর কাছে তাদের জন্য রাখা আছে। ইবন কাসীর, আরবি মূল আর সংক্ষিপ্ত ইংরেজি দুটিতেই, আরও সাদামাটা ক্রিয়া ব্যবহার করেন: হে মুহাম্মাদ, তাদের জানিয়ে দিন যে আল্লাহ তাদের জন্য যন্ত্রণাদায়ক আযাব তৈরি করে রেখেছেন। মুয়াসসার সম্বোধন করে 'হে রাসূল' বলে। খবরটা আল্লাহর। নবী ﷺ শুধু তা পৌঁছে দেওয়ার দায়িত্ব পেয়েছেন। তাবারীর 'আল্লাহর কাছে' কথাটি আযাবকে তার আসল জায়গায় রাখে।"
+          },
+          {
+            "en": "Ibn Kathir and al-Muyassar also share a tense. Both say Allah qad a'adda, has prepared, so the tidings report something already made ready rather than something still being weighed. And the bearer is the same one whom 33:45 describes as sent as a witness, a bringer of good tidings and a warner. In this verse he is told to carry the other kind of news. That is a messenger's work, done on command. The punishment stays Allah's, prepared by Him, and nothing in the passage hands those who recite the verse after him a role in pronouncing it on anyone.",
+            "bn": "ইবন কাসীর আর মুয়াসসার একটি কালও ভাগ করে নেন। দুজনেই বলেন, কাদ আআদ্দা, অর্থাৎ আল্লাহ তৈরি করে রেখেছেন। তাই এই খবর এমন কিছুর, যা আগেই প্রস্তুত, এমন কিছুর নয় যা এখনো ওজন করা হচ্ছে। খবরটা যিনি বহন করেন, ৩৩:৪৫ আয়াত তাঁর পরিচয় দেয় সাক্ষী, সুসংবাদদাতা আর সতর্ককারী হিসেবে। এখানে তাঁকে বলা হচ্ছে অন্য ধরনের খবরটা, অর্থাৎ সতর্কবাণী পৌঁছে দিতে। এ হলো একজন বার্তাবাহকের কাজ, যা তিনি করেন আদেশ পেয়ে। আযাব আল্লাহর, তিনিই তা প্রস্তুত করেছেন। তাঁর পরে যারা আয়াতটি তিলাওয়াত করে, কারও উপর সেই আযাব ঘোষণা করার কোনো ভূমিকা এ অংশ তাদের হাতে তুলে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refusal Kept Out of Sight",
+          "bn": "চোখের আড়ালে রাখা অস্বীকৃতি"
+        },
+        "p": [
+          {
+            "en": "Who are 'them'? At-Tabari names them in a phrase: these deniers of Allah's signs. The abridged Ibn Kathir fills in the verses just before. Of 84:22 he says that rejection, obstinacy and opposition to the truth are their manner. On 84:23 he reports that Mujahid and Qatadah both explained what they keep within as what they conceal in their chests. The pronoun in this verse points back to people the passage has already described from the outside, by what they do when the Qur'an is recited, and from the inside, by what they hide.",
+            "bn": "'তাদের' বলতে কারা? তাবারী এক কথায় তাদের পরিচয় দেন: আল্লাহর আয়াত অস্বীকারকারী এই লোকেরা। সংক্ষিপ্ত ইবন কাসীর ঠিক আগের আয়াতগুলো থেকে ছবিটা পূর্ণ করেন। ৮৪:২২ সম্পর্কে তিনি বলেন, প্রত্যাখ্যান, জেদ আর সত্যের বিরোধিতা তাদের স্বভাব। ৮৪:২৩ আয়াতে 'তারা যা জমিয়ে রাখে' কথাটির ব্যাখ্যায় তিনি জানান, মুজাহিদ ও কাতাদা দুজনেই বলেছেন: নিজেদের বুকে তারা যা লুকিয়ে রাখে। এ আয়াতের সর্বনামটি তাই ফিরে যায় এমন মানুষের দিকে, যাদের ছবি অংশটি আগেই এঁকেছে দুই দিক থেকে। বাইরে থেকে, কুরআন পড়ে শোনানো হলে তারা কী করে। আর ভেতর থেকে, তারা কী লুকিয়ে রাখে।"
+          },
+          {
+            "en": "Al-Muyassar supplies the sharpest detail. What they conceal, it says, is obstinacy, held together with their knowledge that what the Qur'an brought is true. On that reading the people meant here are not those who never understood the message. They understood it and kept a refusal where no one could see it, and the tidings follow directly on that hidden refusal, which only Allah knows. Verses 84:22 and 84:23 carry more than this article can open; here they matter as the description that tells the reader who 'them' are.",
+            "bn": "সবচেয়ে তীক্ষ্ণ কথাটা আসে মুয়াসসারের কাছ থেকে। তার ভাষায়, তারা যা লুকিয়ে রাখে তা হলো জেদ, আর সেই জেদের সঙ্গে আছে এই জ্ঞান যে কুরআন যা এনেছে তা সত্য। এই পাঠে এখানে যাদের কথা বলা হচ্ছে, তারা এমন লোক নয় যারা বার্তাটা কখনো বোঝেনি। তারা বুঝেছিল, তবু এমন জায়গায় এক অস্বীকৃতি জমিয়ে রেখেছিল যেখানে কারও চোখ পৌঁছায় না। আর সেই গোপন অস্বীকৃতির ঠিক পরেই আসে এই খবর, যে অস্বীকৃতির কথা কেবল আল্লাহ জানেন। ৮৪:২২ ও ৮৪:২৩ আয়াতে এই লেখার চেয়ে অনেক বেশি কথা আছে। এখানে আয়াত দুটির কাজ শুধু এটুকু: 'তাদের' বলতে কারা, পাঠককে তা জানিয়ে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Painful, With Allah, in Jahannam",
+          "bn": "যন্ত্রণা, আল্লাহর কাছে, জাহান্নামে"
+        },
+        "p": [
+          {
+            "en": "The punishment receives a single adjective, alim, painful. At-Tabari glosses it with muji', that which causes pain, and places it: a painful punishment that is theirs with Allah. Al-Muyassar uses the same gloss, 'adhaban muji'an, a punishment that causes pain. Al-Qurtubi adds two things in a short phrase, muji' fi Jahannam 'ala takdhibihim: painful in Jahannam, for their denial. He names where it falls and why. The place is Jahannam, and the cause is takdhib, the very denial that 84:22 reported in the verb yukadhdhibun.",
+            "bn": "আযাবের সঙ্গে একটিমাত্র বিশেষণ: আলীম, যন্ত্রণাদায়ক। তাবারী এর ব্যাখ্যা দেন মূজি' শব্দে, অর্থাৎ যা ব্যথা দেয়। সঙ্গে জায়গাটাও বলে দেন: যন্ত্রণাদায়ক আযাব, যা আল্লাহর কাছে তাদের জন্য রাখা। মুয়াসসারও একই অর্থ দেয়: আযাবান মূজিআন, ব্যথা দেয় এমন আযাব। কুরতুবী ছোট্ট এক বাক্যে দুটি কথা যোগ করেন: মূজি' ফী জাহান্নামা আলা তাকযীবিহিম, অর্থাৎ জাহান্নামে যন্ত্রণাদায়ক, তাদের মিথ্যা বলে উড়িয়ে দেওয়ার কারণে। কোথায় আর কেন, দুটোই তিনি বলে দেন। জায়গা জাহান্নাম। আর কারণ তাকযীব, ঠিক সেই অস্বীকার, যার কথা ৮৪:২২ আয়াত ইউকাযযিবূন ক্রিয়া দিয়ে জানিয়েছে।"
+          },
+          {
+            "en": "Beyond this the verse gives no detail, and the commentaries read for it add none: no description of the punishment, no length, no scene. The surah has already drawn its scenes earlier, the record given behind the back and the cry for destruction in 84:10 and 84:11. Here everything is held in one word. What the commentators do spell out is the link between the cause and the consequence. The punishment is tied to a denial, and that denial, on al-Muyassar's reading above, was held by people who knew the truth.",
+            "bn": "এর বেশি কোনো বিবরণ আয়াতে নেই, আর এ আয়াতের যে তাফসীরগুলো পড়া হয়েছে সেগুলোও কিছু যোগ করে না। আযাবের বর্ণনা নেই, মেয়াদের কথা নেই, কোনো দৃশ্য নেই। দৃশ্য এই সূরা আগেই এঁকেছে, ৮৪:১০ ও ৮৪:১১ আয়াতে: পিঠের পেছন দিক থেকে আমলনামা দেওয়া, আর ধ্বংস ডেকে আর্তনাদ। এখানে সবকিছু ধরে রাখা হয়েছে একটি শব্দে। মুফাসসিররা যা খুলে বলেন, তা হলো কারণ আর পরিণতির সম্পর্ক। আযাব বাঁধা আছে অস্বীকারের সঙ্গে। আর আগের অংশে মুয়াসসারের যে পাঠ দেখা গেল, সে অনুযায়ী সেই অস্বীকার ছিল সত্য জানা লোকদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Words Heard Before",
+          "bn": "আগেও শোনা তিন শব্দ"
+        },
+        "p": [
+          {
+            "en": "The exact words fa-bashshirhum bi-'adhabin alim appear in two other places. In 3:21 they close a verse about those who disbelieve in Allah's signs and kill the prophets without right, and kill those among people who enjoin justice. In 9:34 they close a verse about those who hoard gold and silver and do not spend it in the way of Allah. Two more verses use the verb with the same object in other wording: 9:3 tells the Messenger to give those who disbelieve tidings of a painful punishment, and 4:138 says the same of the hypocrites.",
+            "bn": "ফাবাশশিরহুম বিআযাবিন আলীম, হুবহু এই শব্দগুলো আরও দুই জায়গায় এসেছে। ৩:২১ আয়াত এই বাক্য দিয়ে শেষ হয়, যেখানে কথা হচ্ছে তাদের নিয়ে যারা আল্লাহর আয়াত অস্বীকার করে, অন্যায়ভাবে নবীদের হত্যা করে, আর মানুষের মধ্যে যারা ন্যায়ের আদেশ দেয় তাদেরও হত্যা করে। ৯:৩৪ আয়াতও এই বাক্যে শেষ হয়, যেখানে কথা হচ্ছে তাদের নিয়ে যারা সোনা-রুপা জমিয়ে রাখে আর আল্লাহর পথে খরচ করে না। আরও দুটি আয়াতে একই ক্রিয়া একই বিষয়ে এসেছে ভিন্ন গঠনে। ৯:৩ আয়াতে রাসূলকে বলা হয়েছে কাফিরদের যন্ত্রণাদায়ক আযাবের সুসংবাদ দিতে, আর ৪:১৩৮ আয়াতে একই কথা মুনাফিকদের সম্পর্কে।"
+          },
+          {
+            "en": "Two verses come closer still to this passage. In 31:7, when Our verses are recited to him, a man turns away in arrogance as if he had not heard them, as if there were deafness in his ears; in 45:8 he hears Allah's verses recited to him and then persists in arrogance as if he had not heard them. Both end fa-bashshirhu bi-'adhabin alim, the same sentence in the singular. The pattern matches the one here: the Qur'an is recited, the hearer refuses it, and the same tidings follow.",
+            "bn": "আরও দুটি আয়াত এই অংশের আরও কাছাকাছি। ৩১:৭ আয়াতে এক লোকের কথা আছে, আমাদের আয়াত তাকে পড়ে শোনানো হলে সে অহংকার করে মুখ ফিরিয়ে নেয়, যেন সে শুনতেই পায়নি, যেন তার দুই কানে বধিরতা। ৪৫:৮ আয়াতে সে আল্লাহর আয়াত শোনে, তারপরও অহংকারে অটল থাকে, যেন শোনেইনি। দুটি আয়াতই শেষ হয় ফাবাশশিরহু বিআযাবিন আলীম দিয়ে, অর্থাৎ একবচনে ঠিক এই বাক্যটাই। ছকটা এখানকার সঙ্গে মিলে যায়। কুরআন পড়ে শোনানো হয়, শ্রোতা তা প্রত্যাখ্যান করে, আর তারপরই আসে একই খবর।"
+          },
+          {
+            "en": "This comparison rests on the Qur'an's own wording, not on any commentator read for this verse, and it is offered as an observation, not as a ruling on how the verses relate. Still, it shows something about the formula. The Qur'an does not reserve fa-bashshirhum for one people or one era. It attaches the same three words to different deeds, killing those who call to justice, hoarding wealth, turning away from recited verses, so what draws the tidings in each place is a deed or a refusal that the verse itself names.",
+            "bn": "এই তুলনা দাঁড়িয়ে আছে কুরআনের নিজের শব্দের উপর, এ আয়াতের জন্য পড়া কোনো মুফাসসিরের কথার উপর নয়। আয়াতগুলোর পারস্পরিক সম্পর্ক নিয়ে এটা কোনো রায় নয়, শুধু একটা পর্যবেক্ষণ। তবু বাক্যটার একটা দিক এতে ধরা পড়ে। ফাবাশশিরহুম বাক্যটা কুরআন কোনো এক জাতি বা এক যুগের জন্য তুলে রাখেনি। ভিন্ন ভিন্ন কাজের সঙ্গে একই তিনটি শব্দ জুড়েছে: ন্যায়ের দিকে যারা ডাকে তাদের হত্যা, সম্পদ জমিয়ে রাখা, পড়ে শোনানো আয়াত থেকে মুখ ফেরানো। তাই প্রতিটি জায়গায় খবরটা টেনে আনে এমন কোনো কাজ বা প্রত্যাখ্যান, যার নাম আয়াত নিজেই বলে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Most People, in as-Sa'di's Words",
+          "bn": "সা'দীর ভাষায় বেশির ভাগ মানুষ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his short comment with a sentence of his own: this is the state of most people, denial of the Qur'an and not believing in it. That is his observation, and it is attributed to him here, not repeated as the verse's own words. It is a sober remark. It treats what the passage describes as a common human state rather than a rare state, which turns the reader's attention inward. As for narrations, none of the commentaries read for this verse attaches a hadith to it, and this article quotes none.",
+            "bn": "সা'দী তাঁর ছোট্ট ব্যাখ্যা শেষ করেন নিজের এক বাক্যে: বেশির ভাগ মানুষের অবস্থা এমনই, কুরআনকে মিথ্যা বলা আর এর উপর ঈমান না আনা। কথাটা তাঁর পর্যবেক্ষণ। তাই এখানে তা তাঁর নামেই বলা হলো, আয়াতের নিজের বক্তব্য হিসেবে নয়। মন্তব্যটা গম্ভীর। এই অংশ যা বর্ণনা করে, তিনি সেটাকে বিরল কিছু নয়, মানুষের সাধারণ এক অবস্থা হিসেবে দেখেন, আর তাতে পাঠকের চোখ ফেরে নিজের দিকে। হাদীসের কথা বললে, এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, আর এই লেখাও কোনো হাদীস উদ্ধৃত করছে না।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people who heard the Qur'an recited, refused it, and hid that refusal, and Allah's announcement to them through His Messenger. It licenses nothing against any living person or community. Neither the verse nor as-Sa'di's sentence names a present-day group, and 84:23 leaves the knowledge of what is concealed in chests with Allah, where no reader can claim it. Whoever uses this verse to pronounce punishment on others has taken up a task that the passage never gave them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা এর শব্দে আছে: কিছু মানুষ কুরআন তিলাওয়াত শুনেছিল, তা প্রত্যাখ্যান করেছিল, আর সেই প্রত্যাখ্যান লুকিয়ে রেখেছিল। সঙ্গে আছে রাসূলের মাধ্যমে তাদের প্রতি আল্লাহর ঘোষণা। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আয়াত বা সা'দীর বাক্য, কোনোটিই বর্তমানের কোনো দলের নাম নেয় না। আর বুকের ভেতর কী লুকানো, সে জ্ঞান ৮৪:২৩ আয়াত আল্লাহর কাছেই রেখেছে, কোনো পাঠক তা দাবি করতে পারে না। যে এই আয়াত দিয়ে অন্যের উপর আযাব ঘোষণা করে, সে এমন এক দায়িত্ব কাঁধে নিল, যা এই অংশ তাকে কখনো দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Warning Reaches Me",
+          "bn": "সতর্কবাণী যখন আমার কাছে আসে"
+        },
+        "p": [
+          {
+            "en": "For a reader reciting it today, the verse works the way the verses before it work, as a question turned back on the reader. When the Qur'an is recited to me, does anything in me bow? Is there something I know to be true and still resist, keeping that resistance where only Allah sees it? Al-Muyassar's phrase, obstinacy held together with knowledge, describes the people of this passage, but the shape of it is worth checking for in smaller matters too: a command I know and keep postponing, a truth I accept and quietly work around.",
+            "bn": "আজ যিনি আয়াতটি তিলাওয়াত করছেন, তাঁর কাছে এটি কাজ করে আগের আয়াতগুলোর মতোই, পাঠকের দিকে ফিরিয়ে দেওয়া এক প্রশ্ন হয়ে। কুরআন যখন আমাকে পড়ে শোনানো হয়, আমার ভেতরে কিছু কি নত হয়? এমন কিছু কি আছে, যা সত্য বলে জানি অথচ এখনো মানি না, আর সেই না-মানা রেখে দিই এমন জায়গায় যেখানে কেবল আল্লাহ দেখেন? মুয়াসসারের কথা, জ্ঞানের সঙ্গে জড়ানো জেদ, এই অংশের লোকদের বর্ণনা। তবু ছোট ছোট ব্যাপারেও এর ছায়া আছে কি না, খুঁজে দেখা ভালো: যে আদেশ জানি অথচ ফেলে রাখি, যে সত্য মানি অথচ চুপচাপ পাশ কাটিয়ে চলি।"
+          },
+          {
+            "en": "The passage does not stop here. The next verse, 84:25, opens with illa, which the abridged Ibn Kathir calls a clear exception, and promises those who believe and do righteous deeds a reward ghayr mamnun, which Ibn 'Abbas explained as not decreased and Mujahid and ad-Dahhak as without measure. The Messenger who carried these tidings was sent with the other kind as well, and the reader who hears the warning while the Qur'an is still being recited to him has not yet run out of time to answer it.",
+            "bn": "কথা এখানে থেমে যায় না। পরের আয়াত, ৮৪:২৫, শুরু হয় ইল্লা দিয়ে, সংক্ষিপ্ত ইবন কাসীর যাকে বলেন স্পষ্ট ব্যতিক্রম। আর যারা ঈমান আনে ও সৎকাজ করে, তাদের জন্য সেখানে প্রতিশ্রুতি আছে গাইরু মামনূন প্রতিদানের, ইবন আব্বাস (রাঃ) যার ব্যাখ্যা দিয়েছেন কমবে না, আর মুজাহিদ ও দাহহাক দিয়েছেন অপরিমিত। যে রাসূল এই খবর বহন করেছেন, তিনি অন্য খবরটা নিয়েও এসেছিলেন। আর যে পাঠক কুরআন তিলাওয়াত চলতে চলতেই সতর্কবাণীটা শুনতে পান, জবাব দেওয়ার সময় তাঁর এখনো ফুরিয়ে যায়নি।"
+          }
+        ]
+      }
+    ]
   }
 });
