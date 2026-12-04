@@ -11,6 +11,162 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "95:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Trees Before a Mountain",
+          "bn": "পাহাড়ের আগে দুটি গাছ"
+        },
+        "p": [
+          {
+            "en": "Wa-t-tini wa-z-zaytun: by the fig and the olive. Two Arabic words, each opened by the wa of oath, begin Surah at-Tin and the chain of oaths that runs through its first three verses. Ma'arif al-Qur'an counts four things sworn by: two trees, the fig and the olive, then Tur, the mount of Sinai, in 95:2, and the City of Makkah in 95:3. The surah takes its name from the first of them, and this article stays with the two trees.",
+            "bn": "ওয়াত্তীনি ওয়াযযাইতূন: শপথ তীন ও যাইতূনের। দুটি আরবি শব্দ, প্রতিটির শুরুতে শপথের ওয়াও। এ দিয়েই সূরা আত-তীন শুরু, আর শুরু হয় শপথের সেই সারি যা প্রথম তিনটি আয়াত জুড়ে চলে। মাআরিফুল কুরআন চারটি শপথের জিনিস গোনে। দুটি গাছ, ডুমুর ও জলপাই। তারপর ৯৫:২ আয়াতে তূর, অর্থাৎ সিনাই পাহাড়, আর ৯৫:৩ আয়াতে মক্কা নগরী। সূরার নাম এসেছে প্রথমটি থেকে। এ লেখা থাকবে ওই দুটি গাছের সঙ্গেই।"
+          },
+          {
+            "en": "Al-Qurtubi records that the surah is Makkan in the view of most, while Ibn 'Abbas and Qatadah said it is Madinan, and that it has eight verses. What the four oaths are sworn upon is answered in 95:4, which has its own article. The question here is narrower and older: when the Qur'an says the fig and the olive, what is meant? The early interpreters did not agree, and at-Tabari opens his comment with that disagreement.",
+            "bn": "কুরতুবী জানান, অধিকাংশের মতে সূরাটি মাক্কী, তবে ইবন আব্বাস (রাঃ) ও কাতাদা বলেছেন মাদানী। আয়াত আটটি। চারটি শপথ কোন কথার জন্য, তার জবাব আসে ৯৫:৪ আয়াতে, আর সে আয়াতের আলাদা লেখা আছে। এখানকার প্রশ্ন আরও সরু, আরও পুরোনো। কুরআন যখন বলে তীন ও যাইতূন, তখন কী বোঝায়? প্রথম যুগের ব্যাখ্যাকারেরা এতে একমত হননি। তাবারী তাঁর আলোচনা শুরুই করেন এই মতভেদ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Fig That You Eat",
+          "bn": "যে ডুমুর আপনি খান"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's first group takes the words at face value: the fig that is eaten and the olive that is pressed. Al-Hasan said: this fig of yours that is eaten, and this olive of yours that is pressed. 'Ikrimah, asked about the verse, said: the fig is your fig, and the olive is your olive. Mujahid, in one set of chains, said: the fig that is eaten and the olive that is pressed; in another: the fruit that people eat. Ibrahim said the same, and al-Kalbi: it is what you see.",
+            "bn": "তাবারীর প্রথম দল শব্দ দুটিকে সরল অর্থে নেয়: যে তীন খাওয়া হয় আর যে যাইতূন চিপে তেল বের করা হয়। হাসান বলেছেন: তোমাদের এই তীন যা খাওয়া হয়, আর তোমাদের এই যাইতূন যা চিপে নেওয়া হয়। ইকরিমাকে আয়াতটি সম্পর্কে জিজ্ঞেস করা হলে বলেন: তীন হল তোমাদের তীন, যাইতূন তোমাদের যাইতূন। মুজাহিদ এক গুচ্ছ সনদে বলেছেন: যে তীন খাওয়া হয় আর যে যাইতূন চিপে নেওয়া হয়। আরেক সনদে: যে ফল মানুষ খায়। ইবরাহীমও একই কথা বলেছেন। আর কালবী বলেছেন: যা তোমরা দেখতে পাও, সেটাই।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same reading a longer roll of names: Ibn 'Abbas, al-Hasan, Mujahid, 'Ikrimah, Ibrahim an-Nakha'i, 'Ata' ibn Abi Rabah, Jabir ibn Zayd, Muqatil and al-Kalbi, all saying it is your fig that you eat and your olive from which you press oil. Al-Baghawi's list is nearly the same, without 'Ikrimah and Jabir ibn Zayd. Al-Qurtubi sets 23:20 beside it, the tree that issues from Mount Sinai, growing with oil and a relish for those who eat, as if the olive's own verse elsewhere confirms the plain sense.",
+            "bn": "কুরতুবী একই মতের পক্ষে আরও লম্বা নামের তালিকা দেন: ইবন আব্বাস (রাঃ), হাসান, মুজাহিদ, ইকরিমা, ইবরাহীম নাখঈ, আতা ইবন আবী রাবাহ, জাবির ইবন যায়দ, মুকাতিল ও কালবী। তাঁদের সবার কথা: এ তোমাদের সেই তীন যা তোমরা খাও, আর সেই যাইতূন যা থেকে তোমরা তেল নিংড়াও। বাগাভীর তালিকাও প্রায় একই, শুধু ইকরিমা ও জাবির ইবন যায়দের নাম নেই। কুরতুবী এর পাশে রাখেন ২৩:২০ আয়াত, যেখানে সিনাই পাহাড় থেকে বেরোনো এক গাছের কথা আছে, যা তেল আর খাদ্যের ব্যঞ্জন নিয়ে জন্মায়। যেন অন্য জায়গায় জলপাইয়ের নিজের আয়াতই সরল অর্থের সাক্ষী।"
+          },
+          {
+            "en": "The later commentators keep to the same road. As-Sa'di writes that at-tin is the familiar fig, and likewise the olive. The Muyassar calls them two well-known fruits and moves straight on to the mountain and the city. Neither stops to mention the place readings; for both, the oath is on the trees and their fruit, as any reader in any market would take them.",
+            "bn": "পরের যুগের তাফসীরকারেরাও এই পথেই চলেন। সা'দী লেখেন, তীন হল পরিচিত ডুমুর, যাইতূনও তেমনি। মুয়াসসার এগুলোকে দুটি সুপরিচিত ফল বলে সোজা চলে যায় পাহাড় আর নগরীর কথায়। দুজনের কেউই স্থানের ব্যাখ্যার উল্লেখ করতে থামেন না। তাঁদের কাছে শপথ গাছ দুটি আর তাদের ফলের, বাজারের যে কোনো পাঠক যেমন বুঝবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mosques, Mountains and Lands",
+          "bn": "মসজিদ, পাহাড় আর জনপদ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's second group reads the two words as places. Ka'b said: the fig is the mosque of Damascus, and the olive is Bayt al-Maqdis. Qatadah, in two chains, spoke of mountains: the fig is the mountain on which Damascus stands, the olive the mountain on which Bayt al-Maqdis stands. Ibn Zayd, asked by Ibn Wahb, said: the fig is the mosque of Damascus, the olive the mosque of Iliya'. 'Ikrimah, in a chain through Abu Bakr, said only: they are two mountains.",
+            "bn": "তাবারীর দ্বিতীয় দল শব্দ দুটিকে স্থানের নাম হিসেবে পড়ে। কা'ব বলেছেন: তীন হল দামেস্কের মসজিদ, যাইতূন বায়তুল মাকদিস। কাতাদা দুটি সনদে পাহাড়ের কথা বলেছেন: তীন সেই পাহাড় যার উপর দামেস্ক, যাইতূন সেই পাহাড় যার উপর বায়তুল মাকদিস। ইবন ওয়াহব ইবন যায়দকে জিজ্ঞেস করলে তিনি বলেন: তীন দামেস্কের মসজিদ, যাইতূন ঈলিয়ার মসজিদ। আর আবূ বকরের সূত্রে ইকরিমা শুধু বলেছেন: এ দুটি দুই পাহাড়।"
+          },
+          {
+            "en": "'Ikrimah, then, stands in both camps: three chains in at-Tabari give him the fruit, one the two mountains. A third group, through al-'Awfi's chain from Ibn 'Abbas, pairs the fig with the mosque of Nuh (AS) built on al-Judi and the olive with Bayt al-Maqdis. The same report adds, under the words it is said, that the fig, the olive and Tur Sinin are three mosques in Sham, tying the first two oaths to the mountain of 95:2.",
+            "bn": "তাহলে ইকরিমা দুই দলেই আছেন। তাবারীর তিনটি সনদে তিনি ফলের কথা বলেন, আর একটিতে দুই পাহাড়ের কথা। তৃতীয় দলটি আওফীর সনদে ইবন আব্বাস (রাঃ) থেকে আনে: তীন হল জূদী পাহাড়ের উপর বানানো নূহ (আঃ)-এর মসজিদ, আর যাইতূন বায়তুল মাকদিস। একই বর্ণনায় 'বলা হয়' কথাটি দিয়ে যোগ করা হয়েছে: তীন, যাইতূন আর তূরে সীনীন শামের তিনটি মসজিদ। এ কথা প্রথম দুই শপথকে ৯৫:২ আয়াতের পাহাড়ের সঙ্গে বেঁধে দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi widens the list. Ad-Dahhak said: the fig is al-Masjid al-Haram and the olive al-Masjid al-Aqsa; al-Baghawi, though, reports him as saying they are two mosques in Sham. Muhammad ibn Ka'b said: the mosque of the Companions of the Cave, and the mosque of Iliya'. Al-Farra' heard a man of Sham say the fig is the mountains between Hulwan and Hamadhan, and the olive the mountains of Sham. And it is said: two mountains in Sham, called in Syriac Tur Zayta and Tur Tina, because they grow those trees.",
+            "bn": "কুরতুবী তালিকাটা আরও লম্বা করেন। দাহহাক বলেছেন: তীন মসজিদুল হারাম, যাইতূন মসজিদুল আকসা। তবে বাগাভী দাহহাকের কথা আনেন এভাবে: এ দুটি শামের দুই মসজিদ। মুহাম্মাদ ইবন কা'ব বলেছেন: আসহাবে কাহফের মসজিদ আর ঈলিয়ার মসজিদ। ফাররা শামের এক লোককে বলতে শুনেছেন: তীন হল হুলওয়ান থেকে হামাযান পর্যন্ত পাহাড়গুলো, যাইতূন শামের পাহাড়গুলো। আরও বলা হয়: শামের দুটি পাহাড়, সুরিয়ানি ভাষায় যাদের নাম তূরে যাইতা ও তূরে তীনা, কারণ সেখানে ওই দুই গাছ জন্মায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What at-Tabari Himself Chose",
+          "bn": "তাবারী নিজে যা বেছে নিলেন"
+        },
+        "p": [
+          {
+            "en": "After the chains, at-Tabari gives his own verdict in his usual formula: the correct view in our judgement is the view of those who said the fig is the fig that is eaten, and the olive is the olive from which oil is pressed. His reason is a matter of language. That is what is known among the Arabs, he writes, and no mountain is known that is called Tin, and none that is called Zaytun.",
+            "bn": "সনদগুলো শেষ করে তাবারী তাঁর চেনা ভঙ্গিতে নিজের রায় দেন: আমাদের কাছে সঠিক কথা তাঁদের, যাঁরা বলেছেন তীন হল খাওয়ার তীন, আর যাইতূন সেই যাইতূন যা থেকে তেল নিংড়ানো হয়। তাঁর যুক্তি ভাষার। তিনি লেখেন, আরবদের কাছে এটাই পরিচিত অর্থ। তীন নামে কোনো পাহাড় জানা নেই, যাইতূন নামেও নয়।"
+          },
+          {
+            "en": "He then leaves one door ajar. Someone might say that Allah swore by the fig and the olive meaning the places where they grow, and that would be a position one could hold, since Damascus is where figs grow and Bayt al-Maqdis where olives grow. But he adds at once that nothing in the outward wording of the revelation proves it, and nothing from anyone whose word may not be contradicted. So his choice is the fruit; the growing-places reading he records as possible, not as shown.",
+            "bn": "তারপর তিনি একটা দরজা সামান্য খোলা রাখেন। কেউ বলতে পারে, আল্লাহ তীন ও যাইতূনের শপথ করেছেন আর তাতে বোঝানো হয়েছে এগুলোর জন্মস্থান। এমন মত রাখা যায়, কারণ দামেস্কে ডুমুর জন্মায়, বায়তুল মাকদিসে জলপাই। কিন্তু সঙ্গে সঙ্গেই তিনি যোগ করেন, এর সপক্ষে ওহির বাহ্যিক শব্দে কোনো প্রমাণ নেই। এমন কারও কথাতেও নেই, যাঁর বিরোধিতা করা চলে না। তাই তাঁর পছন্দ ফল। জন্মস্থানের ব্যাখ্যাকে তিনি সম্ভব বলে রেখে দেন, প্রমাণিত বলে নয়।"
+          },
+          {
+            "en": "This matters because al-Qurtubi reports it differently. After listing Ka'b, Qatadah, 'Ikrimah and Ibn Zayd for the reading Damascus and Bayt al-Maqdis, he adds: this is at-Tabari's choice. At-Tabari's own commentary on this verse says otherwise. When a later book reports an earlier scholar's preference, the earlier scholar's own words decide, and here they choose the eaten fig and the pressed olive. Al-Qurtubi's own verdict, as it happens, lands in the same place.",
+            "bn": "কথাটা জরুরি, কারণ কুরতুবী বিষয়টা অন্যভাবে বর্ণনা করেন। দামেস্ক ও বায়তুল মাকদিসের মতের পক্ষে কা'ব, কাতাদা, ইকরিমা ও ইবন যায়দের নাম বলার পর তিনি যোগ করেন: এটাই তাবারীর পছন্দ। অথচ এ আয়াতের তাফসীরে তাবারীর নিজের লেখা উল্টো কথা বলে। পরের কোনো কিতাব আগের কোনো আলেমের পছন্দ বর্ণনা করলে, ফয়সালা দেয় আগের আলেমের নিজের কথা। আর এখানে তাঁর কথা বেছে নেয় খাওয়ার ডুমুর আর নিংড়ানোর জলপাই। মজার ব্যাপার, কুরতুবীর নিজের রায়ও একই জায়গায় গিয়ে থামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Leap From the Literal",
+          "bn": "আক্ষরিক অর্থ ছেড়ে লাফ নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the place reading its best evidence before he weighs it. He quotes a line by the poet an-Nabigha in which at-Tin is the name of a spot, and grants that the verse could carry an unspoken word, the growing places of the fig and the olive. Then he relays an-Nahhas: there is no proof for that in the outward wording of the revelation, nor from anyone whose word may not be contradicted. The wording closely matches at-Tabari's own caution, quoted above.",
+            "bn": "ওজন করার আগে কুরতুবী স্থানের ব্যাখ্যাকে তার সেরা প্রমাণটা দিয়ে দেন। তিনি কবি নাবিগার একটি পঙক্তি উদ্ধৃত করেন, যেখানে তীন একটি জায়গার নাম। মেনে নেন যে আয়াতে একটি শব্দ উহ্য থাকতে পারে: তীন ও যাইতূনের জন্মস্থান। তারপর আনেন নাহহাসের কথা: এর পক্ষে ওহির বাহ্যিক শব্দে কোনো প্রমাণ নেই, এমন কারও কথাতেও নেই যাঁর বিরোধিতা চলে না। শব্দচয়ন প্রায় হুবহু তাবারীর সেই সতর্কতার মতো, যা উপরে এসেছে।"
+          },
+          {
+            "en": "His own verdict follows. The soundest of these views, al-Qurtubi writes, is the first, because it is the literal meaning, and the literal is not left for the figurative except with proof. A plain word keeps its plain sense until something in the text or a binding authority moves it. The place readings are not thrown out; they are simply not allowed to displace the fruit without such a proof.",
+            "bn": "এরপর তাঁর নিজের রায়। কুরতুবী লেখেন, এসব মতের মধ্যে সবচেয়ে বিশুদ্ধ প্রথমটি, কারণ সেটাই আসল অর্থ। আর প্রমাণ ছাড়া আসল অর্থ ছেড়ে রূপক অর্থে যাওয়া হয় না। সরল শব্দ তার সরল অর্থেই থাকে, যতক্ষণ না পাঠের ভেতরের কিছু বা মানতে বাধ্য এমন কোনো দলিল তাকে সরায়। স্থানের ব্যাখ্যাগুলো ফেলে দেওয়া হয় না। শুধু এমন প্রমাণ ছাড়া সেগুলোকে ফলের জায়গা নিতে দেওয়া হয় না।"
+          },
+          {
+            "en": "The two readings also meet. Ma'arif al-Qur'an reports that some authorities take the fig and the olive to stand for the lands where these trees predominate, Palestine and Syria, where most of the prophets lived and preached, among them Ibrahim (AS), who was made to migrate from there to Makkah. As-Sa'di keeps the plain fruit yet names the land too: Allah swore by these two trees for the many benefits of tree and fruit, and because their domain is Sham, the place of the prophethood of 'Isa ibn Maryam (AS).",
+            "bn": "দুই ব্যাখ্যা একটা জায়গায় মিলেও যায়। মাআরিফুল কুরআন জানায়, কোনো কোনো আলেমের মতে তীন ও যাইতূন সেই দেশের প্রতীক যেখানে এ দুই গাছের প্রাচুর্য, অর্থাৎ ফিলিস্তিন ও সিরিয়া। অধিকাংশ নবী সেখানে বাস করেছেন, দাওয়াত দিয়েছেন। তাঁদের মধ্যে ইবরাহীম (আঃ)ও আছেন, যাঁকে সেখান থেকে হিজরত করিয়ে মক্কায় নেওয়া হয়েছিল। সা'দী সরল ফলের অর্থই রাখেন, তবু দেশের নামও আনেন। তাঁর মতে আল্লাহ এ দুই গাছের শপথ করেছেন গাছ ও ফলের অনেক উপকারের জন্য, আর এজন্য যে এদের রাজত্ব শামে, যা ঈসা ইবন মারইয়াম (আঃ)-এর নবুওয়াতের ভূমি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Leaf, a Lamp, a Meal",
+          "bn": "পাতা, প্রদীপ আর আহার"
+        },
+        "p": [
+          {
+            "en": "Why these two? Al-Qurtubi gives the fig first. Allah swore by it, he says, because it was the covering of Adam (AS) in the Garden, citing 7:22, where the two of them began to fasten over themselves leaves of the Garden; those leaves, he says, were fig leaves. A second view he gives under it is said: the oath shows the great favour in the fig, fine to look at, good to taste, fragrant, easy to pick, and the size of a mouthful.",
+            "bn": "এ দুটিই কেন? কুরতুবী প্রথমে ডুমুরের কথা বলেন। তাঁর মতে আল্লাহ এর শপথ করেছেন, কারণ জান্নাতে এটাই ছিল আদম (আঃ)-এর আবরণ। দলিল ৭:২২ আয়াত, যেখানে দুজনে জান্নাতের পাতা দিয়ে নিজেদের ঢাকতে শুরু করেন। কুরতুবী বলেন, সেই পাতা ছিল ডুমুরের পাতা। 'বলা হয়' কথাটি দিয়ে তিনি আরেকটি মত আনেন: শপথটা ডুমুরের মধ্যে রাখা বড় অনুগ্রহ দেখিয়ে দেয়। দেখতে সুন্দর, খেতে সুস্বাদু, ঘ্রাণে মিষ্টি, পাড়তে সহজ, আকারে এক লোকমা।"
+          },
+          {
+            "en": "Al-Baghawi, also under it is said, explains the choice another way: the fig is a pure fruit with no stone, like the fruits of Paradise. For the olive, al-Qurtubi points to 24:35, the lamp lit from a blessed olive tree. It is the commonest relish of the people of Sham and the Maghrib, he adds: they dip bread in it, cook and light lamps with it, and treat with it ailments of the belly, sores and wounds.",
+            "bn": "বাগাভীও 'বলা হয়' কথাটি দিয়ে বাছাইয়ের আরেক ব্যাখ্যা দেন: ডুমুর খাঁটি ফল, এতে কোনো বিচি নেই, ঠিক জান্নাতের ফলের মতো। জলপাইয়ের বেলায় কুরতুবী দেখান ২৪:৩৫ আয়াত, যেখানে প্রদীপ জ্বলে এক বরকতময় যাইতূন গাছ থেকে। তিনি যোগ করেন, শাম ও মাগরিবের মানুষের সবচেয়ে চালু ব্যঞ্জন এটাই। তারা এতে রুটি ডুবিয়ে খায়, এ দিয়ে রান্না করে, প্রদীপ জ্বালায়। পেটের রোগ, ঘা আর জখমের চিকিৎসাও করে এ দিয়ে।"
+          },
+          {
+            "en": "Al-Baghawi says the olive was singled out for its many benefits, a blessed tree whose fruit and oil serve both for dipping bread and for lighting lamps. Ma'arif al-Qur'an: the two trees are named because they carry abundant blessings and advantages, as Tur and Makkah carry theirs. The reasons differ in detail but share a direction: the oath begins with things that feed, heal and give light.",
+            "bn": "বাগাভী বলেন, জলপাইকে আলাদা করে বাছা হয়েছে এর অনেক উপকারের জন্য। এটি বরকতময় গাছ, এর ফল আর তেল রুটি ডুবিয়ে খেতেও কাজে লাগে, বাতি জ্বালাতেও। মাআরিফুল কুরআনের কথায়, গাছ দুটির নাম এসেছে কারণ এতে প্রচুর বরকত আর উপকার আছে, যেমন আছে তূর আর মক্কায়। কারণগুলো খুঁটিনাটিতে আলাদা, তবে দিক একটাই। শপথ শুরু হয় এমন জিনিস দিয়ে, যা খাওয়ায়, সারিয়ে তোলে, আলো দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports With and Without Sources",
+          "bn": "সূত্রসহ ও সূত্রহীন বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also relays, with no collection named and no grading, three sayings raised to the Prophet ﷺ: from Abu Dharr about a gift of figs and the fruit's benefits, from Mu'adh about an olive twig as a toothstick, and a command about eating olive oil and anointing with it. They are named here, not quoted, and nothing in this article rests on them. Al-Baghawi says only that hadith came about the olive as a blessed tree, quoting none.",
+            "bn": "কুরতুবী নবী ﷺ-এর নামে তিনটি কথাও আনেন, তবে কোনো হাদীসগ্রন্থের নাম বা মান উল্লেখ করেন না। একটি আবূ যর (রাঃ) থেকে, উপহার পাওয়া ডুমুর আর এ ফলের উপকার নিয়ে। একটি মুআয (রাঃ) থেকে, জলপাইয়ের ডাল দিয়ে মিসওয়াক করা নিয়ে। আরেকটি জলপাইয়ের তেল খাওয়া ও গায়ে মাখার আদেশ নিয়ে। এখানে শুধু এগুলোর নাম নেওয়া হল, উদ্ধৃত করা হল না। এ লেখার কিছুই এগুলোর উপর দাঁড়িয়ে নেই। বাগাভী শুধু বলেন, বরকতময় গাছ হিসেবে জলপাই নিয়ে হাদীস এসেছে, তবে কোনোটা উদ্ধৃত করেন না।"
+          },
+          {
+            "en": "No tafsir used here attaches a sound hadith to the meaning of this verse. The sound narration concerns the surah as a whole. In al-Bukhari's Sahih (767), al-Bara' narrated: the Prophet ﷺ was on a journey and recited in one of the first two rak'at of the 'Isha' prayer Wa t-teeni wa z-zaitun. Muslim records it as well (464), in three chains. In one, through Mis'ar, al-Bara' said: I heard the Messenger of Allah ﷺ reciting in the night prayer By the Fig and the Olive, and I have never heard anyone with a sweeter voice than he.",
+            "bn": "এখানে ব্যবহৃত কোনো তাফসীর এ আয়াতের অর্থের সঙ্গে কোনো সহীহ হাদীস জোড়েনি। সহীহ বর্ণনাটি পুরো সূরা নিয়ে। সহীহ বুখারীতে (৭৬৭) বারা (রাঃ) বর্ণনা করেছেন: নবী ﷺ এক সফরে ছিলেন, আর ইশার প্রথম দুই রাকাতের একটিতে পড়লেন ওয়াত্তীনি ওয়াযযাইতূন। মুসলিমও এটি এনেছেন (৪৬৪), তিনটি সনদে। মিস'আরের সূত্রে একটিতে বারা (রাঃ) বলেন: আমি আল্লাহর রাসূল ﷺ-কে রাতের নামাজে ওয়াত্তীনি ওয়াযযাইতূন পড়তে শুনেছি, আর তাঁর চেয়ে মধুর কণ্ঠ আমি কারও শুনিনি।"
+          },
+          {
+            "en": "Ibn Kathir opens his commentary on the surah with this narration and says the Group recorded it in their books. Its lesson is modest and solid. The surah that begins with the fig and the olive was among what the Prophet ﷺ recited in the night prayer, even on a journey, and those praying with him heard it. These eight short verses can travel with anyone who learns them, at home or on the road.",
+            "bn": "ইবন কাসীর সূরার তাফসীর শুরুই করেন এই বর্ণনা দিয়ে, আর বলেন, প্রধান হাদীস সংকলকদের দল, যাদের বলা হয় জামাআ, নিজেদের কিতাবে এটি এনেছেন। এর শিক্ষা ছোট, কিন্তু মজবুত। যে সূরা তীন ও যাইতূন দিয়ে শুরু, নবী ﷺ সফরের মধ্যেও রাতের নামাজে তা পড়েছেন, আর সঙ্গে নামাজ পড়া মানুষেরা তা শুনেছেন। এই আটটি ছোট আয়াত যে শিখে নেয়, ঘরে হোক বা পথে, আয়াতগুলো তার সঙ্গী হয়ে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Harvest That Owes Its Due",
+          "bn": "যে ফসলের হক আছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's last question is legal, and he gives it in the words of Ibn al-'Arabi. Because the Creator presents the fig as a favour, and because it is a staple that is stored, Ibn al-'Arabi held that zakat is due on it. Many scholars, he says, avoided saying so openly for fear of the injustice of governors, who took zakat wealth as a fine; the scholars did not want to open for them a way into yet more property.",
+            "bn": "কুরতুবীর শেষ প্রশ্নটি ফিকহের, আর তিনি তা আনেন ইবনুল আরাবীর ভাষায়। স্রষ্টা ডুমুরকে অনুগ্রহ হিসেবে তুলে ধরেছেন, আর ডুমুর এমন খাদ্য যা জমিয়ে রাখা যায়। এ দুই কারণে ইবনুল আরাবীর মত, এতে যাকাত ফরজ। তিনি বলেন, অনেক আলেম কথাটা খোলাখুলি বলা এড়িয়ে গেছেন শাসকদের জুলুমের ভয়ে। তারা যাকাতের মাল আদায় করত জরিমানার মতো করে। তাই আলেমরা চাননি আরও সম্পদে হাত দেওয়ার পথ তাদের জন্য খুলে দিতে।"
+          },
+          {
+            "en": "Yet a person, the passage goes on, should give his Lord's blessing its due. It notes that ash-Shafi'i, for this reason and others, said there is no zakat on olives, and closes by calling zakat on both the sound view. That is a disagreement among jurists, and it stays one here; the remark about governors describes the caution of scholars in their own age. For the reader of the verse the thread is simpler: provision carries a right.",
+            "bn": "তবু, লেখাটি বলে, মানুষের উচিত রবের নিয়ামতের হক আদায় করা। এতে আরও আছে, এই কারণ ও আরও কিছু কারণে শাফিঈ বলেছেন জলপাইয়ে যাকাত নেই। আর শেষে দুটিতেই যাকাতকে সঠিক মত বলা হয়েছে। এটা ফকীহদের মতভেদ, এখানেও মতভেদ হিসেবেই থাকল। শাসকদের নিয়ে মন্তব্যটি সে যুগের আলেমদের সতর্কতার বর্ণনা। আয়াতের পাঠকের জন্য সুতোটা সহজ: রিজিকের সঙ্গে একটা হকও জুড়ে থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "95:4": {
     "sections": [
       {

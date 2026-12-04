@@ -40965,6 +40965,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live in quiet awe of your Lord, in private as in public, and seek His pleasure above even the gardens He has promised.",
     "lessonBn": "লোকচক্ষুর সামনে যেমন, আড়ালেও তেমনি রবের প্রতি সম্ভ্রম নিয়ে চলুন, আর তাঁর প্রতিশ্রুত বাগানের চেয়েও বেশি করে তাঁর সন্তুষ্টি খুঁজুন।"
+  },
+  "95:1": {
+    "reflectionEn": "The surah opens with fruit. Wat-tini waz-zaytun: by the fig and by the olive. Before Sinai, before the secure city, before the best of shapings, Allah swears by two things a person can hold in one hand. The early interpreters differed over whether the words mean the fruits themselves or the lands and mosques where they grow, and both readings remain on record. Either way, the oath turns the eye towards what is ordinary. The fig, picked without effort and eaten whole; the olive, pressed into food, light and remedy. I handle gifts like these every day without a second look. An oath gives weight to what it names. When did I last stop over the food in front of me and remember who sent it?",
+    "reflectionBn": "সূরাটি শুরু হয় ফল দিয়ে। ওয়াত্তীনি ওয়াযযাইতূন: শপথ তীনের, শপথ যাইতূনের। সিনাই পাহাড়ের আগে, নিরাপদ নগরীর আগে, সুন্দরতম গড়নের কথার আগে আল্লাহ শপথ করছেন এমন দুটি জিনিসের, যা মানুষ এক হাতের মুঠোয় ধরতে পারে। শব্দ দুটি দিয়ে খোদ ফল বোঝানো হয়েছে, নাকি যে দেশ ও মসজিদে এগুলো জন্মায় সেগুলো, এ নিয়ে প্রথম যুগের ব্যাখ্যাকারদের মধ্যে মতভেদ ছিল। দুই মতই আজও সংরক্ষিত। যে মতই ধরি, শপথ চোখ ফেরায় সাধারণ জিনিসের দিকে। ডুমুর, যা পাড়তে কষ্ট নেই, খাওয়া যায় পুরোটাই। জলপাই, যা চিপে মেলে খাবার, আলো আর ওষুধ। এমন নিয়ামত আমি রোজ হাতে নিই, অথচ দ্বিতীয়বার ফিরেও তাকাই না। শপথ যাকে ছোঁয়, তাকে ভারী করে তোলে। শেষ কবে সামনের খাবারের দিকে থেমে তাকিয়ে মনে করেছি, কে এটা পাঠিয়েছেন?",
+    "pointsEn": [
+      "Which ordinary food on my table today did I eat without once thinking of where it came from?",
+      "If Allah swears by a fig, what does that say about the small things I dismiss as trivial?",
+      "When good scholars read a word in two ways, do I let both stand, or rush to make my favourite the only one?",
+      "What share of the harvest I am given, in money, time or food, have I set aside as its due?",
+      "Which land bound up with the prophets do I know only by name, and what would it take to learn its story?"
+    ],
+    "pointsBn": [
+      "আজ আমার দস্তরখানের কোন সাধারণ খাবারটা খেয়েছি একবারও না ভেবে যে এটা কোথা থেকে এল?",
+      "আল্লাহ যদি একটা ডুমুরের শপথ করেন, তবে যেসব ছোট জিনিসকে আমি তুচ্ছ বলে উড়িয়ে দিই, তাদের ব্যাপারে এতে কী বার্তা আছে?",
+      "নেককার আলেমরা যখন একটা শব্দ দুইভাবে বোঝেন, আমি কি দুটোকেই থাকতে দিই, নাকি নিজের পছন্দেরটাকেই একমাত্র বানাতে তাড়াহুড়া করি?",
+      "টাকা, সময় বা খাবার, যে ফসল আমাকে দেওয়া হয়েছে, তার কতটুকু আমি তার হক হিসেবে আলাদা করে রেখেছি?",
+      "নবীদের স্মৃতিঘেরা কোন দেশকে আমি কেবল নামে চিনি, আর তার কাহিনি জানতে আমার কী করা লাগবে?"
+    ],
+    "lessonEn": "Allah swears by the fig and the olive, so let the everyday food in your hand remind you of the One who provides it, and answer it with thanks.",
+    "lessonBn": "আল্লাহ তীন ও যাইতূনের শপথ করেছেন। তাই হাতের রোজকার খাবার যেন আপনাকে রিজিকদাতার কথা মনে করিয়ে দেয়, আর আপনি তার জবাব দেন শুকরিয়া দিয়ে।"
   }
 };
 
