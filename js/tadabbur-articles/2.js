@@ -11859,6 +11859,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:198": {
+    "sections": [
+      {
+        "h": {
+          "en": "Fairs of the Old Season",
+          "bn": "পুরোনো মৌসুমের মেলা"
+        },
+        "p": [
+          {
+            "en": "The preceding verse shuts out obscenity, wrongdoing and quarrelling in Hajj and names taqwa the best provision. Al-Qurtubi reads the next words as following straight on: having ordered Hajj kept clear of those three, Allah granted a concession in trade. As-Sa'di links it the other way. Once taqwa had been commanded, he says, Allah told the believers that seeking His bounty by earning, in the Hajj season and outside it, carries no blame.",
+            "bn": "আগের আয়াতটি হজে অশ্লীলতা, নাফরমানি আর ঝগড়ার পথ বন্ধ করে দেয়, আর তাকওয়াকে বলে সবচেয়ে উত্তম পাথেয়। কুরতুবী পরের কথাগুলোকে সেখান থেকেই টেনে আনেন। হজকে ওই তিনটি জিনিস থেকে মুক্ত রাখার হুকুম দেওয়ার পর আল্লাহ ব্যবসায় ছাড় দিলেন। সা'দী যোগসূত্রটা দেখেন অন্য দিক থেকে। তাঁর কথায়, তাকওয়ার আদেশ দেওয়ার পর আল্লাহ মুমিনদের জানিয়ে দিলেন: হজের মৌসুমে হোক বা অন্য সময়ে, উপার্জন করে তাঁর অনুগ্রহ খোঁজায় কোনো দোষ নেই।"
+          },
+          {
+            "en": "The background is a report from Ibn 'Abbas that al-Bukhari records (4519) and that Ibn Kathir, al-Qurtubi and al-Baghawi cite: \"'Ukaz, Majannah and Dhu l-Majaz were markets in the Jahiliyyah, and they held it sinful to trade in the seasons. So there was revealed: There is no blame upon you for seeking bounty from your Lord, in the seasons of Hajj.\" Other wordings place the unease after Islam came: people who had traded at those fairs now wondered whether a market could stand beside worship.",
+            "bn": "পটভূমি পাওয়া যায় ইবন আব্বাস (রাঃ)-এর একটি বর্ণনায়। বুখারী (৪৫১৯) এটি সংকলন করেছেন, আর ইবন কাসীর, কুরতুবী ও বাগাভী উদ্ধৃত করেছেন: \"উকায, মাজান্নাহ ও যুল-মাজায ছিল জাহিলি যুগের বাজার। লোকেরা মৌসুমের সময় সেখানে ব্যবসা করাকে গুনাহ মনে করল। তখন নাযিল হলো: তোমাদের রবের অনুগ্রহ খোঁজায় তোমাদের কোনো দোষ নেই, হজের মৌসুমগুলোতে।\" অন্য ভাষ্যে আছে, খটকাটা শুরু হয় ইসলাম আসার পর। যারা আগে ওই মেলায় বেচাকেনা করত, তারাই এবার ভাবতে লাগল, ইবাদতের পাশে বাজার চলতে পারে কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bounty Named, Skill Unnamed",
+          "bn": "অনুগ্রহের নাম, দক্ষতার নয়"
+        },
+        "p": [
+          {
+            "en": "The words \"in the seasons of Hajj\" are not part of the verse in the mushaf. Ibn Kathir records that Ibn 'Abbas recited it with them, as did Ibn az-Zubayr, and names Mujahid, Sa'id ibn Jubayr, 'Ikrimah, Qatadah and others as explaining the verse this way. The added words show how the permission was understood, not a different text. Ibn 'Abbas, in a report at-Tabari and Ibn Kathir carry, puts it plainly: no harm in buying and selling before ihram and after it.",
+            "bn": "\"হজের মৌসুমগুলোতে\" কথাটি মুসহাফের আয়াতের অংশ নয়। ইবন কাসীর জানান, ইবন আব্বাস (রাঃ) আয়াতটি এই কথা জুড়ে পড়তেন, ইবন যুবায়র (রাঃ)-ও তা-ই পড়তেন। এরপর তিনি মুজাহিদ, সাঈদ ইবন জুবায়র, ইকরিমা, কাতাদা প্রমুখের নাম নেন, যারা আয়াতের ব্যাখ্যা এভাবেই করেছেন। বাড়তি কথাটুকু তাই অনুমতিটা কীভাবে বোঝা হয়েছিল তার সাক্ষী, ভিন্ন কোনো পাঠ নয়। তাবারী ও ইবন কাসীরের আনা এক বর্ণনায় ইবন আব্বাস (রাঃ) একেবারে সোজা কথা বলেন: ইহরামের আগে ও পরে কেনাবেচায় কোনো অসুবিধা নেই।"
+          },
+          {
+            "en": "Fadl here means trade and its profit. Al-Qurtubi points to 62:10, where seeking Allah's bounty after the Friday prayer means returning to work; the Muyassar glosses it as provision through the profit of trade in the days of Hajj. Ibn Kathir adds that 'Umar, asked whether they used to trade during Hajj, answered: was their livelihood anywhere but in Hajj? Asked about a pilgrim travelling with goods to sell, Ibn 'Umar simply recited this verse; Ibn Kathir calls that report from him strong.",
+            "bn": "এখানে ফাদল মানে ব্যবসা ও তার মুনাফা। কুরতুবী দেখান ৬২:১০ আয়াত, যেখানে জুমার নামাযের পর আল্লাহর অনুগ্রহ খোঁজার মানে কাজে ফিরে যাওয়া। মুয়াসসারের ব্যাখ্যায় এ হলো হজের দিনগুলোতে ব্যবসার মুনাফার মাধ্যমে রিযিক খোঁজা। ইবন কাসীর আরও আনেন, উমর (রাঃ)-কে জিজ্ঞেস করা হয়েছিল, আপনারা কি হজের সময় ব্যবসা করতেন? তিনি বলেন: তাদের জীবিকা হজ ছাড়া আর কোথায় ছিল? বিক্রির মাল সঙ্গে নিয়ে হজে যাওয়া লোকের ব্যাপারে প্রশ্ন করা হলে ইবন উমর (রাঃ) শুধু এই আয়াতটি পড়ে শোনান। ইবন কাসীর তাঁর এই বর্ণনাকে মজবুত বলেছেন।"
+          },
+          {
+            "en": "In a fuller version, men who hired out camels to pilgrims asked Ibn 'Umar whether they had any Hajj at all. His own reply, in Ibn Kathir and al-Baghawi, was to ask whether they did not enter ihram, circle the House and stone the pillars like everyone else, and then to tell the man he was a pilgrim. The reports go on to an exchange raised to the Prophet ﷺ, relayed by Ahmad, at-Tabari and others; it carries no collector's grading in the sources read here, so it is only named.",
+            "bn": "আরেকটু পূর্ণ বর্ণনায় আছে, হাজীদের কাছে উট ভাড়া দেওয়া কিছু লোক ইবন উমর (রাঃ)-কে জিজ্ঞেস করল, আমাদের কি আদৌ হজ হয়? ইবন কাসীর ও বাগাভীর আনা বর্ণনায় তাঁর নিজের জবাব ছিল পাল্টা প্রশ্ন: তোমরা কি অন্যদের মতোই ইহরাম বাঁধো না, বায়তুল্লাহর তাওয়াফ করো না, জামরায় কংকর মারো না? তারপর তিনি লোকটিকে বললেন, তুমি হাজী। বর্ণনাগুলো এরপর নবী ﷺ পর্যন্ত পৌঁছানো একটি ঘটনায় যায়, যা আহমাদ, তাবারী প্রমুখ এনেছেন। এখানে পড়া উৎসগুলোতে কোনো সংকলকের মান নির্ধারণ মেলেনি, তাই শুধু উল্লেখটুকু করা হলো।"
+          },
+          {
+            "en": "Two commentators set the terms. As-Sa'di says there is no blame so long as the earning does not keep the pilgrim from what is obligatory, the gain is lawful, and it is credited to Allah's bounty, not to the servant's skill; leaning on the means and forgetting Him who provides through them is exactly where the blame lies. Al-Qurtubi says that intending trade does not breach the sincerity required of the pilgrim, against some ascetics who held otherwise, yet Hajj without trade is better, being free of worldly admixture.",
+            "bn": "অনুমতির শর্ত দুজন তাফসীরকার বেঁধে দেন। সা'দী বলেন, দোষ নেই যতক্ষণ উপার্জন হাজীকে ফরজ কাজ থেকে সরিয়ে না নেয়, উপার্জন হয় হালাল, আর লাভটাকে ধরা হয় আল্লাহর অনুগ্রহ হিসেবে, বান্দার দক্ষতার ফল হিসেবে নয়। উপায়ের উপর ভর করে যিনি উপায়ের ভেতর দিয়ে রিযিক দেন তাঁকে ভুলে যাওয়াই, তাঁর কথায়, আসল দোষ। কুরতুবী বলেন, ব্যবসার নিয়ত হাজীর উপর ফরজ ইখলাস নষ্ট করে না। কিছু দুনিয়াবিমুখ লোক এর উল্টো মত দিয়েছিলেন। তবু ব্যবসা ছাড়া হজই উত্তম, কারণ তাতে দুনিয়ার মিশ্রণ থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spilling Out at Sunset",
+          "bn": "সূর্যাস্তে নেমে আসা ঢল"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns to the rites: when you pour forth from 'Arafat. Al-Baghawi defines ifadah as moving off in great numbers, from the Arab phrase for pouring out water. Al-Qurtubi pictures a vessel so full that it spills over its sides, the root also of fayyad, the generous man. At-Tabari reads it plainly as returning to where you set out from. The Muyassar fixes the moment: after sunset, leaving 'Arafat, where pilgrims stand on the ninth of Dhu l-Hijjah.",
+            "bn": "এরপর আয়াত চলে যায় হজের আমলে: যখন তোমরা আরাফাত থেকে ঢলের মতো নেমে আসবে। বাগাভীর সংজ্ঞায় ইফাদা মানে দলে দলে বিপুল সংখ্যায় রওনা হওয়া। শব্দটা এসেছে পানি ঢেলে দেওয়ার আরবি বাগধারা থেকে। কুরতুবী ছবি আঁকেন এমন এক পাত্রের, যা এত ভরে গেছে যে কানা ছাপিয়ে উপচে পড়ছে। দানশীল মানুষকে যে ফাইয়াদ বলা হয়, সেটাও এই ধাতু থেকে। তাবারী সোজা অর্থ নেন: যেখান থেকে যাত্রা শুরু করেছিলে, সেখানে ফিরে আসা। মুয়াসসার সময়টা ঠিক করে দেয়: সূর্য ডোবার পর আরাফাত ছেড়ে আসা, যেখানে হাজীরা যিলহজের নয় তারিখে অবস্থান করেন।"
+          },
+          {
+            "en": "The verse takes the standing at 'Arafah for granted: moving off, as-Sa'di notes, can only follow a stay, so the standing was already known as a pillar. Ibn Kathir calls 'Arafah the mainstay of Hajj and says Ahmad and the Sunan carry the report of 'Abd ar-Rahman ibn Ya'mur with a sound chain. In at-Tirmidhi's wording (889), the Prophet ﷺ had a caller proclaim at 'Arafah: \"Hajj is 'Arafah. Whoever comes on the night of Jam' before dawn has caught the Hajj. The days of Mina are three; whoever hastens in two days, there is no sin on him, and whoever delays, there is no sin on him.\"",
+            "bn": "আরাফাতে অবস্থানটা আয়াত ধরে নিয়েছে। সা'দী বলেন, রওনা হওয়া তো থাকার পরেই সম্ভব, তাই অবস্থান যে রুকন, তা আগে থেকেই জানা ছিল। ইবন কাসীর আরাফাকে হজের মূল ভিত্তি বলেন। তাঁর কথায়, আবদুর রহমান ইবন ইয়া'মুর (রাঃ)-এর বর্ণনা আহমাদ ও সুনান-সংকলকেরা সহীহ সনদে এনেছেন। তিরমিযীর (৮৮৯) ভাষ্যে, নবী ﷺ আরাফায় একজন ঘোষককে দিয়ে ঘোষণা করালেন: \"হজ হলো আরাফা। জাম'-এর রাতে ফজরের আগে যে এসে পৌঁছল, সে হজ পেয়ে গেল। মিনার দিন তিনটি। যে দুই দিনে তাড়াতাড়ি চলে যায়, তার গুনাহ নেই, আর যে দেরি করে, তারও গুনাহ নেই।\""
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name With Many Stories",
+          "bn": "এক নামের পেছনে নানা বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Why is the plain called 'Arafah? The commentators bring reports and settle none. Ibn Kathir cites 'Ali, through 'Abd ar-Razzaq: Jibril took Ibrahim (AS) on Hajj, and at 'Arafah Ibrahim said 'araftu, I know it, having come there once before. From 'Ata', in Ibn Kathir and al-Baghawi, the word passed between them as Jibril showed him the rites. As-Suddi, in at-Tabari and al-Baghawi, has Ibrahim recognise the place from a description he had been given. Ad-Dahhak, in al-Baghawi and al-Qurtubi, says Adam and Hawwa' found each other there.",
+            "bn": "প্রান্তরটির নাম আরাফা কেন? তাফসীরকারেরা কয়েকটি বর্ণনা আনেন, কোনোটাকেই চূড়ান্ত বলেন না। ইবন কাসীর আবদুর রাযযাকের সূত্রে আলী (রাঃ)-এর কথা আনেন: জিবরীল (আঃ) ইবরাহীম (আঃ)-কে নিয়ে হজ করলেন। আরাফায় পৌঁছে ইবরাহীম (আঃ) বললেন, আরাফতু, চিনেছি, কারণ এর আগে একবার তিনি এখানে এসেছিলেন। ইবন কাসীর ও বাগাভীতে আতার বর্ণনায়, জিবরীল (আঃ) হজের আমল দেখানোর সময় কথাটা দুজনের মধ্যে চলছিল। তাবারী ও বাগাভীতে সুদ্দীর বর্ণনায়, ইবরাহীম (আঃ) আগে শোনা বিবরণ মিলিয়ে জায়গাটা চিনে নেন। বাগাভী ও কুরতুবীতে দাহহাক বলেন, আদম (আঃ) ও হাওয়া এখানেই একে অপরকে খুঁজে পান।"
+          },
+          {
+            "en": "Other explanations come without a named authority: people confess their sins there (al-Baghawi); people come to know one another there (al-Qurtubi); or the name is from 'arf, fragrance, the plain being free of the blood and dung of Mina (both). Al-Qurtubi adds 'arif, the patient and humble, for the pilgrims' lowliness in supplication, and cites Ibn 'Atiyyah, for whom it is most likely a place name like any other. Ibn Kathir, after his reports, writes: Allah knows best. The reader can hold them the same way.",
+            "bn": "আরও কিছু ব্যাখ্যা আছে, যেগুলোর পেছনে কারও নাম নেই। বাগাভীতে: মানুষ সেখানে নিজেদের গুনাহ স্বীকার করে। কুরতুবীতে: মানুষ সেখানে একে অপরকে চেনে। দুজনের কাছেই: নামটা এসেছে 'উরফ' বা সুগন্ধ থেকে, কারণ মিনার মতো রক্ত আর গোবর এ প্রান্তরে নেই। কুরতুবী আরও আনেন 'আরিফ' শব্দ, যার মানে ধৈর্যশীল ও বিনয়ী, দোয়ায় হাজীদের নত হয়ে থাকার কারণে। তিনি ইবন আতিয়্যার মতও আনেন: সম্ভবত এটি অন্য সব জায়গার মতোই একটা নাম মাত্র। ইবন কাসীর বর্ণনাগুলোর পর লেখেন: আল্লাহই ভালো জানেন। পাঠকও এগুলোকে সেভাবেই ধরে রাখতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Landmark Lies",
+          "bn": "নিদর্শনটি ঠিক কোথায়"
+        },
+        "p": [
+          {
+            "en": "Remember Allah at al-Mash'ar al-Haram. Mash'ar, says al-Qurtubi, is from shi'ar, a sign, for the place marks the Hajj, the prayer and the night spent there; at-Tabari calls it a landmark. It is haram, says Ibn Kathir, because it lies inside the sanctuary, and as-Sa'di reads a map in the adjective: Muzdalifah within the haram, 'Arafah outside it. Al-Baghawi notes its other name, Jam', for the two evening prayers joined there.",
+            "bn": "আল-মাশআরুল হারামের কাছে আল্লাহকে স্মরণ করো। কুরতুবী বলেন, মাশআর এসেছে শিআর থেকে, যার মানে চিহ্ন। কারণ জায়গাটা হজ, নামায আর রাত কাটানোর নিদর্শন। তাবারী একে বলেন চিহ্নিত স্থান। ইবন কাসীরের কথায়, একে হারাম বলা হয়, কারণ এটি হারামের সীমানার ভেতরে। সা'দী বিশেষণটি থেকে একটা মানচিত্র বের করেন: মুযদালিফা হারামের ভেতরে, আরাফা বাইরে। বাগাভী জানান, মুযদালিফার আরেক নাম জাম', কারণ সেখানে সন্ধ্যার দুই নামায একসঙ্গে পড়া হয়।"
+          },
+          {
+            "en": "How wide is the landmark? Ibn Kathir gathers the sides. Ibn 'Umar said it is all of Muzdalifah; in another report, the hill and what surrounds it; and seeing people crowd onto Quzah, he asked why they jostled, since everything here is a mash'ar. Ibn 'Abbas, Sa'id ibn Jubayr, Mujahid and others said what lies between the two mountains. At-Tabari sets the bounds from the passes of 'Arafah to Muhassir, yet prefers that the pilgrim stand on Quzah and around it.",
+            "bn": "নিদর্শনটির পরিসর কতখানি? ইবন কাসীর সব মত এক জায়গায় আনেন। ইবন উমর (রাঃ) বলেছেন, গোটা মুযদালিফাই। আরেক বর্ণনায় তিনি বলেছেন, পাহাড়টি আর তার আশপাশ। আবার কুযাহ পাহাড়ে লোকজনকে ঠেলাঠেলি করতে দেখে বলেছিলেন, এরা ভিড় করছে কেন? এখানকার সবই তো মাশআর। ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবায়র, মুজাহিদ প্রমুখ বলেছেন, দুই পাহাড়ের মাঝখানের জায়গাটুকু। তাবারী সীমা টানেন আরাফার গিরিপথ থেকে মুহাসসির পর্যন্ত। তবু তাঁর পছন্দ, হাজী যেন কুযাহ ও তার আশপাশে দাঁড়ান।"
+          },
+          {
+            "en": "What is the remembrance? At-Tabari says prayer and supplication; Sufyan ibn 'Uyaynah, in Ibn Kathir, says the two prayers joined; al-Qurtubi and al-Baghawi say supplication and talbiyah, and the Muyassar adds tasbih. As-Sa'di counts the obligatory and voluntary prayers performed there as part of it. Whether the stop at Muzdalifah is a pillar, an obligation made up with a sacrifice, or a recommended act, Ibn Kathir records as three views among the scholars; al-Qurtubi says the majority do not count the night there a pillar. That question belongs to the books of fiqh.",
+            "bn": "এখানে জিকির বলতে কী বোঝায়? তাবারী বলেন, নামায ও দোয়া। ইবন কাসীরে সুফিয়ান ইবন উয়ায়না বলেন, একসঙ্গে পড়া দুই নামায। কুরতুবী ও বাগাভী বলেন, দোয়া ও তালবিয়া, আর মুয়াসসার এর সঙ্গে তাসবীহ যোগ করে। সা'দী সেখানে আদায় করা ফরজ ও নফল নামাযকেও এর মধ্যে গণ্য করেন। মুযদালিফায় অবস্থান হজের রুকন, নাকি দম দিয়ে পূরণযোগ্য ওয়াজিব, নাকি মুস্তাহাব, ইবন কাসীর একে আলেমদের তিনটি মত হিসেবে উল্লেখ করেন। কুরতুবী বলেন, অধিকাংশ আলেম সেখানে রাত কাটানোকে রুকন গণ্য করেন না। এ প্রশ্নের জায়গা ফিকহের কিতাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Jabir Saw at Daybreak",
+          "bn": "ভোরবেলা জাবির (রাঃ) যা দেখলেন"
+        },
+        "p": [
+          {
+            "en": "Jabir's long account of the Farewell Hajj, recorded by Muslim (1218; our translation), cited by Ibn Kathir and al-Baghawi, shows the verse kept. The Prophet ﷺ left 'Arafah once the sun's disc had gone, reining his camel in and signalling with his right hand: \"O people, calmly, calmly.\" At Muzdalifah he joined Maghrib and 'Isha' and lay down until dawn. After Fajr: \"He mounted al-Qaswa' until he came to al-Mash'ar al-Haram. He faced the qiblah, called upon Him, declared His greatness, said there is no god but He and declared His oneness, and kept standing until it was very bright. Then he moved off before the sun rose.\"",
+            "bn": "আয়াতটি কীভাবে পালিত হয়েছিল, তা দেখা যায় বিদায় হজ নিয়ে জাবির (রাঃ)-এর দীর্ঘ বর্ণনায়। মুসলিম (১২১৮) (আরবি থেকে আমাদের অনুবাদে) এটি সংকলন করেছেন, ইবন কাসীর ও বাগাভী উদ্ধৃত করেছেন। সূর্যের গোলক ডুবে যাওয়ার পর নবী ﷺ আরাফা ছাড়েন। উটনীর লাগাম টেনে ধরে ডান হাতের ইশারায় বলছিলেন: \"হে লোকসকল, ধীরে, শান্তভাবে।\" মুযদালিফায় মাগরিব ও ইশা একসঙ্গে পড়ে ফজর পর্যন্ত শুয়ে থাকেন। ফজরের পর: \"তিনি কাসওয়ায় চড়ে আল-মাশআরুল হারামে এলেন। কিবলামুখী হয়ে আল্লাহকে ডাকলেন, তাকবীর বললেন, লা ইলাহা ইল্লাল্লাহ বললেন, তাঁর একত্ব ঘোষণা করলেন। চারদিক খুব ফর্সা হওয়া পর্যন্ত দাঁড়িয়েই থাকলেন। তারপর সূর্য ওঠার আগেই রওনা দিলেন।\""
+          },
+          {
+            "en": "The timing was not incidental. Tawus, a Successor quoted by al-Baghawi, says the people of the Jahiliyyah left 'Arafah before sunset and Muzdalifah after sunrise, and Allah put back the one and brought forward the other. Ibn Kathir also carries a report from Ibn 'Abbas and a sermon relayed by Ibn Mardawayh and al-Hakim on the same contrast; they are named here, not quoted. Jabir's account suffices. These reports describe a past custom; they license nothing against any living person or community.",
+            "bn": "সময়টা কাকতালীয় ছিল না। বাগাভী তাবিঈ তাউসের কথা আনেন: জাহিলি যুগের লোকেরা সূর্য ডোবার আগেই আরাফা ছাড়ত, আর মুযদালিফা ছাড়ত সূর্য ওঠার পরে। আল্লাহ প্রথমটাকে পিছিয়ে দিলেন, দ্বিতীয়টাকে এগিয়ে আনলেন। ইবন কাসীর একই পার্থক্য নিয়ে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা এবং ইবন মারদাওয়াইহ ও হাকিমের সূত্রে আসা একটি খুতবাও আনেন। এখানে সেগুলোর শুধু নাম নেওয়া হলো, উদ্ধৃতি নয়। জাবির (রাঃ)-এর বর্ণনাই যথেষ্ট। এসব বর্ণনা অতীতের এক রীতির কথা বলে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এগুলো কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remembered the Way He Taught",
+          "bn": "তাঁর শেখানো পথে স্মরণ"
+        },
+        "p": [
+          {
+            "en": "The command comes again: and remember Him as He guided you. Al-Qurtubi gives three readings of the repetition: emphasis, as in \"throw, throw\"; or the first command concerns the place and the second the manner, remembrance in sincerity; or the second counts out the favour, asks for thanks, and recalls their straying so that the size of the gift shows. At-Tabari reads it as praise, thanks and submission, answering His remembering them with guidance, which drew them back from the brink of the Fire, in words that echo 3:103.",
+            "bn": "হুকুমটা আবার আসে: আর তাঁকে স্মরণ করো, যেভাবে তিনি তোমাদের পথ দেখিয়েছেন। এই পুনরাবৃত্তির তিনটি ব্যাখ্যা দেন কুরতুবী। হতে পারে এটা জোর দেওয়ার জন্য, যেমন বলা হয়, ছোড়ো, ছোড়ো। অথবা প্রথম হুকুম জায়গা নিয়ে, আর দ্বিতীয়টা ধরন নিয়ে, অর্থাৎ ইখলাসের সঙ্গে জিকির। অথবা দ্বিতীয়টা নিয়ামত গুনে দেখিয়ে শুকরিয়া চায়, তারপর আগের পথভ্রষ্টতার কথা মনে করিয়ে দেয়, যাতে দানের বিশালতা চোখে পড়ে। তাবারীর পাঠে এ হলো প্রশংসা, শুকরিয়া আর আনুগত্যের জিকির। আল্লাহ হিদায়াত দিয়ে তাদের স্মরণ করেছেন, আগুনের কিনারা থেকে ফিরিয়ে এনেছেন, এ তারই জবাব। তাবারীর ভাষায় এখানে ৩:১০৩ আয়াতের প্রতিধ্বনি।"
+          },
+          {
+            "en": "The little word kama, as, is read two ways. Al-Qurtubi: remember Him well, as He guided you well; or remember Him as He taught you to, without turning from it. The Muyassar takes the second: remember Allah in the right way He guided you to. Ma'arif al-Qur'an offers a tentative example from that night. Reason alone would pray Maghrib at its own time, but here it is delayed and joined with 'Isha', so the believer remembers Allah as shown, adding nothing of his own.",
+            "bn": "ছোট্ট শব্দ 'কামা', অর্থাৎ যেভাবে, এর দুই রকম পাঠ আছে। কুরতুবী বলেন: তাঁকে সুন্দরভাবে স্মরণ করো, যেমন তিনি সুন্দরভাবে পথ দেখিয়েছেন। অথবা: তিনি যেভাবে স্মরণ করতে শিখিয়েছেন, সেভাবেই করো, তা থেকে সরে যেয়ো না। মুয়াসসার দ্বিতীয় অর্থটা নেয়: আল্লাহ যে সঠিক পদ্ধতি দেখিয়েছেন, সেভাবেই তাঁকে স্মরণ করো। মাআরিফুল কুরআন 'সম্ভবত' বলে সেই রাতেরই একটা উদাহরণ দেয়। নিজের বুদ্ধিতে চললে মাগরিব তার নিজের সময়েই পড়া হতো। কিন্তু এখানে তা পিছিয়ে ইশার সঙ্গে পড়া হয়। মুমিন তাই আল্লাহকে স্মরণ করে যেভাবে দেখানো হয়েছে, নিজের থেকে কিছু না জুড়ে।"
+          },
+          {
+            "en": "And you were, before it, among the astray. Al-Qurtubi lists three readings of in: for Sibawayh, the lightened inna, you were indeed; for al-Farra', a negative with the lam meaning except, you were nothing but astray; and a third, qad, you had been. At-Tabari gives the negative and qad readings without choosing; al-Baghawi cites 26:186 for the negative. Before what? Al-Qurtubi names the guidance, the Qur'an and the Prophet ﷺ, calling the first more apparent; Ibn Kathir names the same three and calls them all close, bound together and sound.",
+            "bn": "আর এর আগে তোমরা ছিলে পথহারাদের দলে। এখানে 'ইন' শব্দের তিনটি পাঠ দেন কুরতুবী। সীবাওয়াইহর মতে এটি 'ইন্না'-র হালকা রূপ, অর্থ: তোমরা অবশ্যই ছিলে। ফাররার মতে এটি না-বাচক, আর 'লাম' মানে 'ছাড়া', অর্থ: তোমরা পথহারা ছাড়া আর কিছুই ছিলে না। তৃতীয় মতে এর অর্থ 'কাদ', অর্থাৎ তোমরা ছিলে। তাবারী না-বাচক ও 'কাদ' দুই পাঠই আনেন, কোনোটা বেছে নেন না। বাগাভী না-বাচক পাঠের পক্ষে ২৬:১৮৬ আয়াত দেখান। কিসের আগে? কুরতুবী তিনটি নাম বলেন: হিদায়াত, কুরআন ও নবী ﷺ, আর প্রথমটিকে বেশি স্পষ্ট বলেন। ইবন কাসীরও এই তিনটির কথা বলেন: সবগুলো কাছাকাছি, একটি আরেকটির সঙ্গে জড়ানো, এবং সবই সঠিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gains, Crowds and Gratitude",
+          "bn": "লাভ, ভিড় আর শুকরিয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes on the favour: guidance after straying, and being taught what they did not know, is among the greatest blessings, owed thanks and answered by remembering the Giver with heart and tongue. Ma'arif al-Qur'an ties the opening permission to intention. A pilgrim who sets out for Hajj and earns a little out of need has not breached sincerity; a pilgrim whose real aim is trade, or who holds the two aims equal, loses some of the blessing of Hajj.",
+            "bn": "সা'দী শেষ করেন নিয়ামতের কথা দিয়ে। পথভ্রষ্টতার পর হিদায়াত, আর অজানা বিষয় শিখিয়ে দেওয়া, তাঁর মতে সবচেয়ে বড় নিয়ামতগুলোর একটি। এর শুকরিয়া আদায় করা জরুরি, আর তার জবাব হলো অন্তর ও জিহ্বা দিয়ে দাতাকে স্মরণ করা। মাআরিফুল কুরআন আয়াতের শুরুর অনুমতিটাকে নিয়তের সঙ্গে বাঁধে। যে হাজী হজের নিয়তে বের হয়ে প্রয়োজনের কারণে সামান্য উপার্জন করে, তার ইখলাসে ঘাটতি হয় না। কিন্তু যার আসল লক্ষ্য ব্যবসা, কিংবা যে দুই নিয়তকে সমান ধরে, সে হজের বরকতের কিছু অংশ হারায়।"
+          },
+          {
+            "en": "The verse ends a stage of the road, not the road. The next verse, 2:199, tells the pilgrims where to pour forth from, and 2:200 asks for remembrance once the rites are done; 22:28 and 22:36 pair benefits with the mention of Allah's name. Away from Hajj, the verse asks two things of an ordinary week: earn without shame, crediting the gain to its Giver, and keep worship in the shape it was taught. Whoever was lost and has been shown the way owes a debt no market can settle; remembrance is how it is answered.",
+            "bn": "আয়াতটি যাত্রার একটা ধাপ শেষ করে, পুরো যাত্রা নয়। পরের আয়াত ২:১৯৯ বলে দেয় হাজীরা কোথা থেকে ঢল হয়ে নামবে, আর ২:২০০ আমল শেষ হওয়ার পর জিকির চায়। ২২:২৮ ও ২২:৩৬ আয়াতেও উপকারের সঙ্গে আল্লাহর নাম নেওয়ার কথা জোড়া লাগানো। হজের বাইরেও আয়াতটি সাধারণ একটা সপ্তাহের কাছে দুটি জিনিস চায়। লজ্জা ছাড়াই উপার্জন করুন, আর লাভের কৃতিত্ব দিন তার দাতাকে। আর ইবাদতকে রাখুন ঠিক সেই রূপে, যেভাবে তা শেখানো হয়েছে। যে পথহারা ছিল, তারপর পথ পেয়েছে, তার এমন এক ঋণ আছে যা কোনো বাজার শোধ করতে পারে না। জিকিরই তার জবাব।"
+          }
+        ]
+      }
+    ]
+  },
   "2:200": {
     "sections": [
       {

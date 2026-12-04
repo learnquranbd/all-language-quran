@@ -41765,6 +41765,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give from what Allah has provided while giving can still buy something, because a Day is coming when no trade, friendship or plea will stand in for what you sent ahead.",
     "lessonBn": "আল্লাহর দেওয়া রিজিক থেকে এখনই দান করুন, যখন দানে কিছু কেনা যায়। এমন দিন আসছে, যেদিন কেনাবেচা, বন্ধুত্ব বা সুপারিশ আগে পাঠানো আমলের জায়গা নিতে পারবে না।"
+  },
+  "2:198": {
+    "reflectionEn": "The first believers to make the pilgrimage worried that buying and selling at the old Hajj fairs might spoil their worship. The verse lifts that worry in its opening words, and in the same breath names the profit a bounty from your Lord, not a prize for cleverness. Then it moves the crowd: out of 'Arafat after sunset, on to the sacred landmark at Muzdalifah, and to remembrance there. Remember Him, it says, as He guided you, for before this you were among the lost. The rites, the right way to praise Him, even where to stand and when to leave, all came as guidance. So I ask myself: whose name do I give my gains? And when the crowd surges, is my tongue still remembering?",
+    "reflectionBn": "প্রথম যুগের মুসলিম হাজীদের মনে খটকা ছিল: পুরোনো হজের মেলায় বেচাকেনা করলে ইবাদত নষ্ট হয়ে যাবে না তো? আয়াতের শুরুর কথাতেই সে খটকা দূর হয়ে যায়। সঙ্গে সঙ্গে লাভটার নামও দেওয়া হয়: তোমাদের রবের অনুগ্রহ। চালাকির পুরস্কার নয়। তারপর আয়াত ভিড়টাকে এগিয়ে নেয়। সূর্য ডোবার পর আরাফাত থেকে বেরিয়ে মুযদালিফার পবিত্র নিদর্শনের কাছে, সেখানে আল্লাহর জিকিরে। আয়াত বলে, তাঁকে স্মরণ করো যেভাবে তিনি তোমাদের পথ দেখিয়েছেন, কারণ এর আগে তোমরা ছিলে পথহারাদের দলে। হজের আমল, তাঁর প্রশংসার সঠিক ধরন, কোথায় দাঁড়াতে হবে আর কখন রওনা দিতে হবে, সবই এসেছে হিদায়াত হয়ে। তাই নিজেকে জিজ্ঞেস করি: আমার উপার্জনের কৃতিত্ব আমি কাকে দিই? আর ভিড় যখন উপচে পড়ে, তখনো কি আমার জিহ্বা জিকিরে থাকে?",
+    "pointsEn": [
+      "When something I earned turns out well, whose name comes to my mind first: my own skill, or my Lord's bounty?",
+      "Is there work or trade in my week that is crowding out a duty, and what would putting the duty first look like?",
+      "Where in my worship have I slipped in my own way of doing things in place of the way I was taught?",
+      "What was I like before guidance reached me, and when did I last thank Allah for that change, with my tongue and with my heart?",
+      "In a crowd that is pushing and rushing, can I stay calm and keep remembering Him?"
+    ],
+    "pointsBn": [
+      "আমার কোনো উপার্জন ভালোভাবে সফল হলে প্রথমে কার নাম মনে আসে: নিজের দক্ষতার, নাকি আমার রবের অনুগ্রহের?",
+      "এ সপ্তাহে কোনো কাজ বা ব্যবসা কি কোনো ফরজ দায়িত্বকে কোণঠাসা করে ফেলছে? দায়িত্বটাকে আগে রাখলে আমার দিনটা কেমন দাঁড়াবে?",
+      "আমার ইবাদতের কোন জায়গায় শেখানো পদ্ধতির বদলে নিজের মনগড়া ধরন ঢুকিয়ে দিয়েছি?",
+      "হিদায়াত পৌঁছার আগে আমি কেমন ছিলাম? সেই বদলের জন্য মুখে আর অন্তরে শেষ কবে আল্লাহর শুকরিয়া আদায় করেছি?",
+      "ঠেলাঠেলি আর তাড়াহুড়ার ভিড়ের মধ্যেও কি আমি শান্ত থেকে তাঁকে স্মরণ করে যেতে পারি?"
+    ],
+    "lessonEn": "Earn without guilt, but credit every gain to Allah's bounty, and remember Him in the way He taught, as one who was lost before He guided.",
+    "lessonBn": "নির্দ্বিধায় উপার্জন করুন, তবে প্রতিটি লাভকে আল্লাহর অনুগ্রহ বলে জানুন। আর তাঁকে স্মরণ করুন তাঁরই শেখানো পথে, এমন মানুষের মতো যে তাঁর হিদায়াতের আগে পথহারা ছিল।"
   }
 };
 
