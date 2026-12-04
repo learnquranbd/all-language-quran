@@ -8511,6 +8511,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:148": {
+    "sections": [
+      {
+        "h": {
+          "en": "From a Ruling to a Race",
+          "bn": "বিধান থেকে প্রতিযোগিতায়"
+        },
+        "p": [
+          {
+            "en": "Wa-li-kullin wijhatun huwa mulliha: and for each there is a direction he turns toward. The verse follows 2:144 to 2:147, where the qiblah has been turned toward al-Masjid al-Haram and the Prophet ﷺ is told never to be among the doubters. Here the address widens to the believers in the plural and moves from a ruling to a race: so race to good things; wherever you are, Allah will bring you all together; Allah has power over everything.",
+            "bn": "ওয়া লিকুল্লিন ওয়িজহাতুন হুয়া মুওয়াল্লীহা: প্রত্যেকের জন্য একটা দিক আছে, যেদিকে সে মুখ ফেরায়। আয়াতটি এসেছে ২:১৪৪ থেকে ২:১৪৭ আয়াতের ঠিক পরে। সেখানে ক্বিবলা মাসজিদুল হারামের দিকে ফেরানো হয়েছে, আর নবী ﷺ-কে বলা হয়েছে, কখনো সন্দেহকারীদের দলে যেয়ো না। এখানে সম্বোধন বহুবচনে সব মুমিনের দিকে ছড়িয়ে পড়ে, আর কথা বিধান থেকে সরে যায় প্রতিযোগিতায়: কাজেই কল্যাণের দিকে দৌড়াও। তোমরা যেখানেই থাকো, আল্লাহ তোমাদের সবাইকে একত্র করবেন। আল্লাহ সব কিছুর উপর ক্ষমতাবান।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the verse as a further answer to those who objected to the change. Every traditional community, it says, has had a religious orientation of its own, so why should anyone wonder that this community was given one? Once the command has come, the believers need not worry about the ridicule of others; they should leave fruitless controversy and give themselves to good deeds, because they must appear before Allah. The objection itself is voiced in 2:142.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে দেখে ক্বিবলা পরিবর্তনের আপত্তিকারীদের আরেকটি জবাব হিসেবে। তার কথা হলো, প্রত্যেক ধর্মীয় সম্প্রদায়ের নিজস্ব একটা দিক সব সময়ই ছিল। তাহলে এই উম্মাহকে একটা দিক দেওয়া হলে অবাক হওয়ার কী আছে? আদেশ যখন এসে গেছে, অন্যদের ঠাট্টা নিয়ে মুমিনদের মাথা ঘামানোর দরকার নেই। নিষ্ফল তর্ক ছেড়ে তাদের উচিত নেক আমলে মন দেওয়া, কারণ একদিন আল্লাহর সামনে হাজির হতে হবে। আপত্তিটা উঠেছে ২:১৪২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wijhah and the Word Each",
+          "bn": "ওয়িজহা আর 'প্রত্যেক' শব্দ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari treats wijhah as a verbal noun on the pattern of qi'dah and mishyah, from tawajjuh, turning to face; its sense is the place one turns his face toward in prayer. He quotes Mujahid and Ibn Zayd glossing it as qiblah, and ar-Rabi' as wajh. Al-Qurtubi says wijhah, jihah and wajh share one meaning, and the qiblah is what is meant. Ma'arif al-Qur'an adds that the reading of Ubayy ibn Ka'b has the word qiblah itself.",
+            "bn": "তাবারীর মতে ওয়িজহা ক্রিয়াবাচক বিশেষ্য, কি'দা ও মিশইয়ার ধাঁচে গড়া, এসেছে তাওয়াজ্জুহ থেকে, মানে মুখ করে ফেরা। অর্থ দাঁড়ায়: সলাতে মানুষ যেদিকে মুখ ফেরায়। তিনি মুজাহিদ ও ইবন যায়দ থেকে এনেছেন, ওয়িজহা মানে ক্বিবলা, আর রাবী' থেকে, ওয়াজহ বা দিক। কুরতুবী বলেন, ওয়িজহা, জিহা আর ওয়াজহ একই অর্থের শব্দ, আর উদ্দেশ্য ক্বিবলা। মাআরিফুল কুরআন যোগ করে, উবাই ইবন কা'ব (রাঃ)-এর কিরাআতে সরাসরি 'ক্বিবলা' শব্দটিই আছে।"
+          },
+          {
+            "en": "Who is 'each'? At-Tabari says it means every people of a religion. His reports agree: Mujahid, every follower of a religion; 'Ata', every people of a faith, the Jews and the Christians; Ibn Zayd, the Jews have a qiblah, the Christians a qiblah, and you have a qiblah; as-Suddi, every people has a qiblah they have turned to. Ar-Rabi' adds what the others leave implicit: Allah has guided you, O community, to the qiblah that is truly a qiblah.",
+            "bn": "'প্রত্যেক' বলতে কারা? তাবারী বলেন, প্রত্যেক ধর্মের অনুসারী। তাঁর আনা বর্ণনাগুলো এক সুরে কথা বলে। মুজাহিদ বলেন, প্রত্যেক ধর্মের লোক। আতা বলেন, প্রত্যেক দ্বীনের অনুসারী, ইহুদি ও খ্রিস্টান। ইবন যায়দ বলেন, ইহুদিদের এক ক্বিবলা, খ্রিস্টানদের এক ক্বিবলা, আর তোমাদের এক ক্বিবলা। সুদ্দী বলেন, প্রত্যেক জাতির একটা ক্বিবলা আছে, যেদিকে তারা মুখ ফিরিয়েছে। রাবী' সেই কথাটা খুলে বলেন যা অন্যরা উহ্য রেখেছেন: হে উম্মাহ, আল্লাহ তোমাদের পথ দেখিয়েছেন সেই ক্বিবলার দিকে, যা সত্যিকারের ক্বিবলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Peoples, or Two Qiblahs",
+          "bn": "বহু জাতি, নাকি দুই ক্বিবলা"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Abbas, in the report through al-'Awfi that at-Tabari and Ibn Kathir both carry, says the verse means the people of the religions: each has a qiblah they are pleased with, and the face of Allah is wherever the believers turn. At-Tabari's report links this to 2:115. Ibn Kathir gives the same view from Abu l-'Aliyah, lists Mujahid, 'Ata', ad-Dahhak, ar-Rabi' and as-Suddi with it, and notes another report from Mujahid: but every people was commanded to pray toward the Ka'bah.",
+            "bn": "আওফীর সূত্রে ইবন আব্বাস (রাঃ)-এর যে বর্ণনা তাবারী ও ইবন কাসীর দুজনেই এনেছেন, তাতে তিনি বলেন, আয়াতে বলা হচ্ছে বিভিন্ন ধর্মের অনুসারীদের কথা। প্রত্যেকের একটা ক্বিবলা আছে, যাতে তারা সন্তুষ্ট। আর মুমিনরা যেদিকে মুখ ফেরায়, সেদিকেই আল্লাহর চেহারা। তাবারীর বর্ণনা এ কথাকে ২:১১৫ আয়াতের সঙ্গে জুড়ে দেয়। ইবন কাসীর একই মত আনেন আবুল আলিয়া থেকে, আর মুজাহিদ, আতা, দাহহাক, রাবী' ও সুদ্দীকেও এ মতের সঙ্গে গণ্য করেন। মুজাহিদের আরেকটি বর্ণনাও তিনি উল্লেখ করেন: তবে প্রত্যেক জাতিকেই কা'বার দিকে সলাত আদায়ের আদেশ দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "Qatadah reads it differently, in a report at-Tabari gives: it is their prayer toward Bayt al-Maqdis and their prayer toward the Ka'bah. At-Tabari spells it out: for every side your Lord turned you toward, O Muhammad, there is a qiblah, and Allah turns His servants to it. Al-Qurtubi, on the first view, sums up the scene of 2:145: they will not follow your qiblah, nor you theirs, and each has a direction, either by truth or by desire.",
+            "bn": "কাতাদা পড়েন অন্যভাবে, তাবারী তাঁর বর্ণনা এনেছেন: এ হলো বাইতুল মাকদিসের দিকে তাদের সলাত আর কা'বার দিকে তাদের সলাত। তাবারী এ মতের অর্থ খুলে বলেন: হে মুহাম্মাদ, তোমার রব তোমাকে যে দিকেই ফিরিয়েছেন, প্রতিটিই এক ক্বিবলা, আর আল্লাহই তাঁর বান্দাদের সেদিকে ফেরান। কুরতুবী প্রথম মত ধরে ২:১৪৫ আয়াতের দৃশ্যটা এক কথায় গুটিয়ে আনেন: ওরা তোমার ক্বিবলা মানবে না, তুমিও ওদেরটা মানবে না। প্রত্যেকেরই একটা দিক আছে, হয় সত্যের ভিত্তিতে, নয়তো খেয়ালখুশির ভিত্তিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning, or Being Turned",
+          "bn": "নিজে ফেরা, নাকি ফেরানো"
+        },
+        "p": [
+          {
+            "en": "Huwa mulliha: he turns toward it. At-Tabari and al-Baghawi both explain tawliyah here as turning toward, as in wallaytu ilayhi, I turned to him. The pronoun huwa, at-Tabari says, refers to 'each', singular to match the word kull, so each of them turns his face toward his qiblah; Mujahid's gloss is simply, he faces it. Al-Qurtubi agrees that huwa follows the wording of kull rather than its meaning, and names ar-Rabi', 'Ata' and Ibn 'Abbas for it.",
+            "bn": "হুয়া মুওয়াল্লীহা: সে-ই সেদিকে মুখ ফেরায়। তাবারী ও বাগাভী দুজনেই বলেন, এখানে তাওলিয়া মানে কোনো কিছুর দিকে ফেরা, যেমন বলা হয় ওয়াল্লাইতু ইলাইহি, আমি তার দিকে ফিরলাম। তাবারীর মতে 'হুয়া' সর্বনামটি ফিরেছে 'কুল্ল' শব্দের দিকে, শব্দটা একবচন বলে সর্বনামও একবচন। অর্থাৎ প্রত্যেকে নিজের ক্বিবলার দিকে মুখ ফেরায়। মুজাহিদের ব্যাখ্যা আরও ছোট: সে সেদিকে মুখ করে। কুরতুবীও বলেন, 'হুয়া' কুল্লের অর্থ নয়, শব্দ অনুসরণ করেছে। এ মত তিনি রাবী', আতা ও ইবন আব্বাস (রাঃ)-এর বলে উল্লেখ করেন।"
+          },
+          {
+            "en": "Another reading makes Allah the turner. Al-Baghawi reports al-Akhfash: huwa refers to Allah, who turns the nations toward their qiblah. Al-Qurtubi allows it as possible on the common reading too, since Allah is known to be the doer. Then there is the variant huwa mullaha, he is turned toward it, which Ibn Kathir reports from Ibn 'Abbas, Abu Ja'far al-Baqir and Ibn 'Amir, and al-Qurtubi from Ibn 'Abbas and Ibn 'Amir. At-Tabari notes that on it the turner goes unnamed, and would be Allah.",
+            "bn": "আরেক পাঠে মুখ ফেরান আল্লাহ নিজে। বাগাভী আখফাশের মত আনেন: 'হুয়া' মানে আল্লাহ, যিনি জাতিগুলোকে তাদের ক্বিবলার দিকে ফেরান। কুরতুবী বলেন, প্রচলিত কিরাআতেও এ অর্থ হতে পারে, কারণ সবাই জানে কাজটা আল্লাহরই। এরপর আছে ভিন্ন কিরাআত 'হুয়া মুওয়াল্লাহা', অর্থাৎ তাকে সেদিকে ফেরানো হয়েছে। ইবন কাসীর এটি এনেছেন ইবন আব্বাস (রাঃ), আবু জা'ফর বাকির ও ইবন আমির থেকে, আর কুরতুবী ইবন আব্বাস (রাঃ) ও ইবন আমির থেকে। তাবারী বলেন, এ কিরাআতে যিনি ফেরান তাঁর নাম উহ্য, আর তিনি হবেন আল্লাহ।"
+          },
+          {
+            "en": "On yet another variant the commentators part openly. At-Tabari reports that some read li-kulli wijhatin, the two words joined without tanwin, and rejects it as a solecism that leaves the sentence incomplete; he holds to the common reading because the reciters agree on it. Al-Qurtubi relays Ibn 'Atiyyah, who says at-Tabari faulted it though it is sound, meaning: race to good things for every direction He has turned you to, and do not object between this and that; your duty is obedience in all.",
+            "bn": "তৃতীয় এক কিরাআতে মুফাসসিরদের মতভেদ খোলাখুলি। তাবারী জানান, কেউ কেউ পড়েছেন 'লিকুল্লি ওয়িজহাতিন', তানউইন ছাড়া দুই শব্দ জুড়ে। তিনি এটি নাকচ করেন: এ ভাষার ভুল, এতে বাক্যটাই অসম্পূর্ণ থেকে যায়। প্রচলিত কিরাআতটিই তিনি গ্রহণ করেন, কারণ কারীরা এতে একমত। কুরতুবী ইবন আতিয়্যার কথা আনেন: তাবারী একে ভুল বলেছেন, অথচ এর অর্থ ঠিকই দাঁড়ায়। অর্থ হলো, তিনি তোমাদের যে দিকেই ফেরান, সেজন্য কল্যাণের দিকে দৌড়াও, এটা আর ওটার মাঝে আপত্তি তুলো না, তোমাদের দায়িত্ব সবখানে আনুগত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Than Doing Good",
+          "bn": "শুধু করা নয়, আগে পৌঁছানো"
+        },
+        "p": [
+          {
+            "en": "Fa-stabiqu l-khayrat: so race to the good things. At-Tabari explains istibaq as hastening and speed, and quotes ar-Rabi': hasten in good things, and Ibn Zayd: righteous deeds. Al-Muyassar reads it as a call to the believers to rush, competing, to the righteous deeds Allah has legislated for them in Islam. Al-Baghawi glosses it as hastening in acts of obedience, the aim being to hasten toward acceptance.",
+            "bn": "ফাসতাবিকুল খাইরাত: কাজেই কল্যাণের দিকে দৌড়াও। তাবারী ইসতিবাকের ব্যাখ্যা দেন তাড়াতাড়ি করা ও দ্রুত এগোনো। রাবী' বলেন, ভালো কাজে দ্রুত এগোও। ইবন যায়দ বলেন, এর মানে নেক আমল। মুয়াসসারের পাঠে এ হলো মুমিনদের প্রতি ডাক: পাল্লা দিয়ে ছুটে যাও সেই নেক আমলের দিকে, যা আল্লাহ ইসলামে তোমাদের জন্য বিধিবদ্ধ করেছেন। বাগাভীর ব্যাখ্যা, আনুগত্যের কাজে তাড়াতাড়ি করো, আর উদ্দেশ্য হলো কবুলের দিকে এগিয়ে যাওয়া।"
+          },
+          {
+            "en": "At-Tabari ties the command to its setting. Allah has made the truth plain to the believers and guided them to the qiblah from which others strayed, so they should hasten to righteous deeds in gratitude to their Lord and take provision in this world for the next. They should also guard their qiblah and not lose it as earlier nations lost theirs. He cites Qatadah: do not let yourselves be overcome over your qiblah.",
+            "bn": "তাবারী আদেশটিকে তার প্রেক্ষাপটের সঙ্গে বাঁধেন। আল্লাহ মুমিনদের সামনে সত্য স্পষ্ট করেছেন, আর অন্যরা যে ক্বিবলা থেকে পথ হারিয়েছিল, সেদিকে তাদের পথ দেখিয়েছেন। তাই রবের শোকর হিসেবে তাদের উচিত নেক আমলে তাড়াতাড়ি করা, আর দুনিয়াতে থেকেই আখিরাতের পাথেয় জোগাড় করা। নিজেদের ক্বিবলাও তাদের আগলে রাখতে হবে, আগের জাতিগুলো যেমন নিজেদেরটা হারিয়েছিল, তেমন যেন না হয়। এখানে তিনি কাতাদার কথা আনেন: তোমাদের ক্বিবলার ব্যাপারে কেউ যেন তোমাদের হারিয়ে না দেয়।"
+          },
+          {
+            "en": "As-Sa'di draws the sharpest line. The command to race, he says, is more than the command to do: racing includes doing a deed, completing it, performing it in its most complete form, and being early to it. Whoever is first to good things in this world is first to the Gardens in the next. Good things here cover every obligation and every voluntary act: prayer, fasting, zakat, Hajj, 'umrah, jihad, and benefit that reaches others or stays with oneself.",
+            "bn": "সবচেয়ে স্পষ্ট রেখাটা টানেন সা'দী। তাঁর মতে দৌড়ানোর আদেশ শুধু করার আদেশের চেয়ে বেশি কিছু। দৌড়ের ভেতরে আছে কাজটা করা, পুরোপুরি শেষ করা, সবচেয়ে নিখুঁতভাবে আদায় করা, আর তাতে আগে আগে পৌঁছানো। দুনিয়াতে যে কল্যাণের দিকে আগে পৌঁছায়, আখিরাতে সে-ই জান্নাতে আগে পৌঁছাবে। আর কল্যাণ বলতে সব ফরজ ও নফল: সলাত, সিয়াম, যাকাত, হজ, উমরা, জিহাদ, আর এমন উপকার যা অন্যের কাছে পৌঁছায় কিংবা নিজের মধ্যেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Direction Is Not the Point",
+          "bn": "আসল প্রশ্ন দিক নিয়ে নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the opening clause in a way that frames the whole verse. Every people of a religion has a direction it turns to in worship, but the real matter is not facing a qiblah, which belongs to the laws that change with times and conditions and admit abrogation from one direction to another. The whole matter lies in obeying Allah, drawing near to Him and seeking closeness to Him. That, he says, is agreed in every revealed law, and whoever lacks it loses this world and the next.",
+            "bn": "সা'দী আয়াতের প্রথম বাক্যটা এমনভাবে পড়েন যে গোটা আয়াতের কাঠামো সেখান থেকেই বোঝা যায়। প্রত্যেক ধর্মের লোকের ইবাদতে একটা দিক আছে, যেদিকে তারা ফেরে। কিন্তু আসল ব্যাপার ক্বিবলার দিকে মুখ করা নয়। সেটা এমন বিধানের মধ্যে পড়ে, যা যুগ ও অবস্থার সঙ্গে বদলায়, আর যাতে এক দিক থেকে আরেক দিকে রহিত হওয়া চলে। আসল ব্যাপার পুরোটাই আল্লাহর আনুগত্যে, তাঁর নৈকট্য খোঁজায়। তিনি বলেন, এ বিষয়ে সব শরিয়ত একমত। আর যার মধ্যে এটা নেই, সে দুনিয়া ও আখিরাত দুটোই হারায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws a warning from the word 'race'. The ability to do a good deed is itself a favour from Allah, and to neglect it when the chance comes is a kind of ingratitude; it fears that whoever keeps putting good off may have the ability taken away, and cites 8:24, that Allah comes between a man and his heart. Needless disputes, it adds, make a person neglect the real task: preparing for death.",
+            "bn": "মাআরিফুল কুরআন 'দৌড়' শব্দ থেকে একটা সতর্কবার্তা বের করে। ভালো কাজ করার সামর্থ্যটাই আল্লাহর দান। সুযোগ এলে তা অবহেলা করা এক রকম নাশুকরি। তার আশঙ্কা, যে বারবার ভালো কাজ পিছিয়ে দেয়, তার কাছ থেকে সেই সামর্থ্যই কেড়ে নেওয়া হতে পারে। এর প্রমাণ হিসেবে সে ৮:২৪ আয়াত আনে: আল্লাহ মানুষ ও তার অন্তরের মাঝে আড়াল হয়ে দাঁড়ান। সে আরও বলে, অকারণ তর্কে মানুষ আসল কাজ ভুলে যায়: মৃত্যুর প্রস্তুতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At the Start of Its Time",
+          "bn": "ওয়াক্তের একেবারে শুরুতে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi narrows the verse by its context. The race, he says, is to what Allah commanded of facing the Sacred House, though the words also urge haste to all obedience in general; the meaning intended is hastening to prayer at the start of its time, and Allah knows best. As-Sa'di reaches a like application from the general wording: the verse is evidence for every merit a deed can carry, such as prayer at the start of its time, and discharging fasting, Hajj, 'umrah and zakat promptly.",
+            "bn": "কুরতুবী প্রসঙ্গ দিয়ে আয়াতের পরিধি সরু করে আনেন। তাঁর মতে দৌড়টা হলো আল্লাহ যে বাইতুল হারামের দিকে মুখ করার আদেশ দিয়েছেন সেদিকে, যদিও শব্দগুলো সাধারণভাবে সব আনুগত্যে তাড়াতাড়ি করার তাগিদও দেয়। উদ্দেশ্য হলো ওয়াক্তের শুরুতেই সলাতের দিকে ছুটে যাওয়া, আর আল্লাহই ভালো জানেন। সা'দী সাধারণ শব্দ থেকেই কাছাকাছি প্রয়োগে পৌঁছান। তাঁর মতে আমলের যত ফজিলত আছে, সবকিছুর পক্ষে এ আয়াত দলিল: ওয়াক্তের শুরুতে সলাত, আর সিয়াম, হজ, উমরা ও যাকাতের দায় দ্রুত মিটিয়ে ফেলা।"
+          },
+          {
+            "en": "Here al-Qurtubi brings a hadith that an-Nasa'i records (Sunan an-Nasa'i 864). Abu Hurayrah narrated that the Messenger of Allah ﷺ said: 'The likeness of the one who comes early to the prayer is that of one who offers a camel, then the one who comes after him is like one who offers a cow, then the one after him like one who offers a ram, then the one after him like one who offers a hen, then the one after him like one who offers an egg.' An-Nasa'i gives no grading, and the hadith is not narrated about this verse.",
+            "bn": "এখানে কুরতুবী একটি হাদীস আনেন, যা নাসাঈ বর্ণনা করেছেন (সুনানে নাসাঈ ৮৬৪)। আবু হুরায়রা (রাঃ) বর্ণনা করেন, আল্লাহর রসূল ﷺ বলেছেন: 'সলাতের জন্য যে আগেভাগে আসে, তার দৃষ্টান্ত সেই ব্যক্তির মতো যে একটি উট পেশ করে। তার পরে যে আসে, সে যেন একটি গরু পেশ করে। তার পরে যে আসে, সে যেন একটি দুম্বা পেশ করে। তার পরে যে আসে, সে যেন একটি মুরগি পেশ করে। তার পরে যে আসে, সে যেন একটি ডিম পেশ করে।' নাসাঈ এর কোনো মান উল্লেখ করেননি। আর হাদীসটি এ আয়াত প্রসঙ্গে বর্ণিত হয়নি।"
+          },
+          {
+            "en": "Al-Qurtubi also relays reports from ad-Daraqutni on the merit of the early time, without grading them; they are not quoted here. He and Ma'arif al-Qur'an record that the jurists differ over whether 'isha' and zuhr in great heat are better a little later, a question of fiqh rather than of this verse. Ma'arif al-Qur'an states the ground it reports the jurists share: once a prayer's time has come, it should not be delayed without a valid reason.",
+            "bn": "ওয়াক্তের শুরুর ফজিলত নিয়ে কুরতুবী দারাকুতনী থেকে আরও কিছু বর্ণনা আনেন, কিন্তু সেগুলোর মান বলেননি। তাই এখানে সেগুলো উদ্ধৃত করা হলো না। কুরতুবী ও মাআরিফুল কুরআন জানায়, এশা আর প্রচণ্ড গরমে যোহর একটু দেরিতে পড়া উত্তম কি না, তা নিয়ে ফকীহদের মতভেদ আছে। সে প্রশ্ন ফিকহের, এ আয়াতের নয়। মাআরিফুল কুরআন ফকীহদের যে অভিন্ন ভিত্তির কথা বলে তা হলো: সলাতের ওয়াক্ত এসে গেলে বৈধ কারণ ছাড়া তা পিছিয়ে দেওয়া উচিত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gathered From Every Place",
+          "bn": "যেখানেই থাকো, এক জায়গায়"
+        },
+        "p": [
+          {
+            "en": "Ayna ma takunu ya'ti bikumu llahu jami'a: wherever you are, Allah will bring you all together. At-Tabari reads 'wherever' as whatever place you perish in, and with ar-Rabi' and as-Suddi places the gathering on the Day of Resurrection. Ibn Kathir adds that He is able to gather you from the earth even if your bodies have scattered. Al-Baghawi names who is gathered: you and the People of the Book, and He repays you for your deeds.",
+            "bn": "আইনা মা তাকূনূ ইয়া'তি বিকুমুল্লাহু জামী'আ: তোমরা যেখানেই থাকো, আল্লাহ তোমাদের সবাইকে একত্র করবেন। তাবারী 'যেখানেই' বলতে বোঝেন, যে জায়গাতেই তোমাদের মৃত্যু হোক। রাবী' ও সুদ্দীর সঙ্গে তিনিও এই একত্র হওয়াকে কিয়ামতের দিনের কথা বলেন। ইবন কাসীর যোগ করেন, তোমাদের দেহ মাটিতে ছড়িয়ে-ছিটিয়ে গেলেও তিনি তোমাদের জড়ো করতে সক্ষম। বাগাভী বলে দেন কাদের একত্র করা হবে: তোমাদের আর কিতাবধারীদের, আর তিনি তোমাদের আমলের প্রতিদান দেবেন।"
+          },
+          {
+            "en": "At-Tabari explains why the gathering follows the race. Allah urged the believers to obey Him and to hold to the qiblah of Ibrahim (AS), His friend, because He will bring them, and those who differed from their qiblah, religion and law, together on the Day of Resurrection, to give the good-doer his reward and the wrongdoer his punishment, or to pardon out of His grace. As-Sa'di says the strongest spur to good is the reward Allah attaches to it, and quotes 53:31 on repaying each by his deeds.",
+            "bn": "দৌড়ের পরেই কেন একত্র হওয়ার কথা, তাবারী তা ব্যাখ্যা করেন। আল্লাহ মুমিনদের তাগিদ দিয়েছেন তাঁর আনুগত্যে লেগে থাকতে আর তাঁর বন্ধু ইবরাহীম (আঃ)-এর ক্বিবলা আঁকড়ে ধরতে। কারণ কিয়ামতের দিন তিনি তাদের এবং যারা তাদের ক্বিবলা, দ্বীন ও শরিয়তের বিরোধিতা করেছে তাদের, সবাইকে একত্র করবেন। তখন সৎকর্মশীলকে দেবেন তার প্রতিদান, মন্দকর্মীকে তার শাস্তি, কিংবা নিজ অনুগ্রহে ক্ষমা করে দেবেন। সা'দী বলেন, কল্যাণের দিকে মনকে সবচেয়ে বেশি টানে আল্লাহর ঘোষিত প্রতিদান। প্রত্যেককে তার আমলের প্রতিফল দেওয়ার কথায় তিনি ৫৩:৩১ আয়াত উদ্ধৃত করেন।"
+          },
+          {
+            "en": "The verse closes, inna llaha 'ala kulli shay'in qadir: Allah has power over everything. Al-Qurtubi says Allah describes Himself with power over all things here because it fits the return after death and decay. At-Tabari makes it a power to gather you from your graves, and draws the practical end: so hasten with righteous deeds before your souls depart, for the day you are raised and gathered.",
+            "bn": "আয়াত শেষ হয় এ কথায়: ইন্নাল্লাহা আলা কুল্লি শাইয়িন কাদীর, আল্লাহ সব কিছুর উপর ক্ষমতাবান। কুরতুবী বলেন, এখানে আল্লাহ নিজেকে সর্বশক্তিমান বলে বর্ণনা করেছেন, কারণ মৃত্যু আর মাটিতে মিশে যাওয়ার পর ফিরিয়ে আনার কথার সঙ্গে এ গুণটাই মানানসই। তাবারীর মতে এ ক্ষমতা হলো তোমাদের কবর থেকে জড়ো করার ক্ষমতা। এরপর তিনি কাজের কথাটা টানেন: তাই প্রাণ বেরিয়ে যাওয়ার আগেই নেক আমল নিয়ে এগিয়ে যাও, সেই দিনের জন্য, যেদিন তোমাদের ওঠানো হবে আর একত্র করা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Twin in al-Ma'idah",
+          "bn": "সূরা মায়িদায় এর জোড়া"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir names the verse's closest parallel, 5:48: to each of you We have appointed a law and a way; had Allah willed He would have made you a single community, but He tests you in what He has given you, so race to good things; to Allah is the return of you all. The same steps run through both places: each has its own, so race, and all return together.",
+            "bn": "ইবন কাসীর এ আয়াতের সবচেয়ে কাছের জোড়া হিসেবে ৫:৪৮ আয়াতের কথা বলেন: তোমাদের প্রত্যেকের জন্য আমি একটা শরিয়ত ও একটা পথ ঠিক করে দিয়েছি। আল্লাহ চাইলে তোমাদের এক উম্মাহ বানাতেন, কিন্তু তিনি তোমাদের যা দিয়েছেন তাতে পরীক্ষা করতে চান। কাজেই কল্যাণের দিকে দৌড়াও, তোমাদের সবার ফেরা আল্লাহরই কাছে। দুই জায়গাতেই একই ধাপ: প্রত্যেকের নিজস্ব আছে, তাই দৌড়াও, আর শেষে সবাই একসঙ্গে ফিরবে।"
+          },
+          {
+            "en": "The verse states a fact about other communities' directions of prayer, and the commentators add their own judgements on them, al-Qurtubi's 'by truth or by desire' among them. It licenses nothing against any living person or community, and it is no invitation to argue about other faiths. Its command is turned inward, on the believers: race to the good. What it asks of a reader is speed toward obedience while there is time, and a hope to be found among the first on the day everyone is gathered.",
+            "bn": "অন্য সম্প্রদায়গুলোর সলাতের দিক নিয়ে আয়াতটি একটা বাস্তব তথ্য জানায়। মুফাসসিররা তার সঙ্গে নিজেদের মূল্যায়ন যোগ করেছেন, কুরতুবীর 'সত্যের ভিত্তিতে, নয়তো খেয়ালখুশির ভিত্তিতে' কথাটি তারই একটি। কিন্তু আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। অন্য ধর্ম নিয়ে তর্কে নামার আহ্বানও এটা নয়। এর আদেশ ভেতরের দিকে, মুমিনদের নিজেদের প্রতি: কল্যাণের দিকে দৌড়াও। পাঠকের কাছে আয়াতটি চায়, সময় থাকতেই আনুগত্যের দিকে ছুটে যাওয়া, আর এই আশা রাখা যে সবাইকে যেদিন একত্র করা হবে, সেদিন যেন তাকে প্রথম সারিতে পাওয়া যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "2:150-151": {
     "sections": [
       {

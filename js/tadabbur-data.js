@@ -41645,6 +41645,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What we send ahead shapes how we face the meeting with Allah; rest your hope on deeds you would be glad to follow, not on a claim of belonging.",
     "lessonBn": "আমরা যা আগে পাঠাই, তা-ই ঠিক করে আল্লাহর সঙ্গে সাক্ষাতের মুখোমুখি আমরা কীভাবে হব। তাই আশা রাখুন এমন আমলের ওপর, যার পেছনে খুশি মনে যেতে পারবেন, কোনো দলের দাবির ওপর নয়।"
+  },
+  "2:148": {
+    "reflectionEn": "The verse opens on a plain fact: every community has a direction it turns its face to. The Jews had theirs, the Christians theirs, and the believers had just been turned to a new one. The next words do not ask anyone to win that argument. They say: so race to good things. Then they lift the eyes past every direction on earth: wherever you are, Allah will bring you all together. A direction is something you face; a race is something you run. The verse moves my attention from where I stand to how fast I move toward what is good. Which good thing is waiting on me right now, and am I only facing it, or running?",
+    "reflectionBn": "আয়াতটি শুরু হয় একটা সোজা বাস্তবতা দিয়ে: প্রত্যেক সম্প্রদায়েরই একটা দিক আছে, যেদিকে সে মুখ ফেরায়। ইহুদিদের নিজেদের দিক ছিল, খ্রিস্টানদেরও ছিল, আর মুমিনদের তখন সবে নতুন দিকে ফেরানো হয়েছে। পরের কথাগুলো কাউকে সেই তর্কে জিততে বলে না। বলে: কাজেই কল্যাণের দিকে দৌড়াও। তারপর দৃষ্টিকে তুলে নেয় দুনিয়ার সব দিকের ওপারে: তোমরা যেখানেই থাকো, আল্লাহ তোমাদের সবাইকে একত্র করবেন। দিকের দিকে মুখ করে দাঁড়াতে হয়, আর দৌড়ে ছুটতে হয়। আয়াতটি আমার মনোযোগ সরিয়ে আনে আমি কোথায় দাঁড়িয়ে আছি সেখান থেকে, ভালোর দিকে আমি কত তাড়াতাড়ি এগোচ্ছি সেদিকে। কোন ভালো কাজটা এই মুহূর্তে আমার অপেক্ষায় আছে? আমি কি শুধু সেদিকে মুখ করে আছি, নাকি ছুটছি?",
+    "pointsEn": [
+      "Which good deed have I been facing for weeks without starting it?",
+      "When the call to prayer comes, what usually decides how long I wait before I stand up?",
+      "How much of my energy goes into proving I am right, compared with doing what I already know is right?",
+      "If I were gathered today from wherever I am, what would I wish I had raced to first?",
+      "When I compete with someone in a good work, is the race pushing me toward Allah or toward being seen?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজের দিকে আমি সপ্তাহের পর সপ্তাহ মুখ করে আছি, অথচ শুরুই করিনি?",
+      "আজান শুনলে উঠে দাঁড়ানোর আগে আমি কতক্ষণ বসে থাকি, আর সেটা সাধারণত কী ঠিক করে দেয়?",
+      "নিজেকে সঠিক প্রমাণ করতে আমার কতটা শক্তি খরচ হয়, আর যা সঠিক বলে জানি তা করতে কতটা?",
+      "আজই যদি আমাকে যেখানে আছি সেখান থেকে একত্র করা হয়, কোন কাজের দিকে আগে দৌড়ালে ভালো হতো বলে মনে হবে?",
+      "কোনো ভালো কাজে কারও সঙ্গে পাল্লা দিলে সেই দৌড় কি আমাকে আল্লাহর দিকে ঠেলে দেয়, নাকি মানুষের চোখে পড়ার দিকে?"
+    ],
+    "lessonEn": "Spend less of yourself proving your direction and more of yourself racing to the good, for everyone will be gathered before Allah.",
+    "lessonBn": "নিজের দিক সঠিক প্রমাণ করায় কম শক্তি দিন, কল্যাণের দিকে দৌড়ানোয় বেশি দিন, কারণ সবাইকেই আল্লাহর সামনে একত্র করা হবে।"
   }
 };
 
