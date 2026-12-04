@@ -42463,6 +42463,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for every good as His gift, look first to your own deeds when hardship comes, and do not lay on others what your own hands earned.",
     "lessonBn": "প্রতিটি কল্যাণকে আল্লাহর দান বলে শোকর করুন, কষ্ট এলে আগে নিজের আমলের দিকে তাকান, আর নিজের হাতের কামাই অন্যের ঘাড়ে চাপাবেন না।"
+  },
+  "4:85": {
+    "reflectionEn": "Someone has a need and cannot carry it alone, so another person stands beside them and speaks. The verse calls that standing-beside an intercession, from a root that means making one into two. Whoever does it for good has a share in what comes of it, and whoever does it for harm carries a portion of the burden. Notice that the reward is tied to the asking, not to the answer: the one who pleads is not in charge of the outcome. And Allah, over every thing, is Muqit: able, watching, the One who sustains. Every introduction I make, every word I put in for someone, every name I quietly push forward, is a small partnership. Whose cause have I made myself the second voice of this week?",
+    "reflectionBn": "কারও একটা প্রয়োজন আছে, কিন্তু একা সে তা বয়ে নিতে পারছে না। তখন আরেকজন তার পাশে দাঁড়িয়ে কথা বলে। আয়াত এই পাশে দাঁড়ানোকে বলছে শাফাআত, যে শব্দের মূলে আছে একজনকে জোড়া বানানোর অর্থ। ভালো কাজে কেউ এমন করলে যা ভালো ফল আসে তাতে তার ভাগ থাকে। মন্দ কাজে করলে বোঝারও একটা অংশ তার ঘাড়ে চাপে। খেয়াল করুন, প্রতিদান বাঁধা চাওয়ার সঙ্গে, উত্তরের সঙ্গে নয়। যে সুপারিশ করে, ফলাফলের মালিক সে নয়। আর আল্লাহ সব কিছুর উপর মুকীত: সক্ষম, সব দেখেন, সবার রিজিক তিনিই জোগান। আমি যত পরিচয় করিয়ে দিই, কারও জন্য যত কথা বলি, যত নাম চুপিচুপি সামনে ঠেলে দিই, প্রতিটিই ছোট একেকটা অংশীদারি। এ সপ্তাহে আমি কার কাজের দ্বিতীয় কণ্ঠ হয়েছি?",
+    "pointsEn": [
+      "The last time I put in a word for someone, was their cause one I would defend before Allah, or was it simply someone I knew?",
+      "When my recommendation was turned down, did I accept it, or did I take it as a personal insult?",
+      "Is there someone near me who cannot explain their own need, and whom I could stand beside this week?",
+      "Have I ever lent my voice, a forwarded message or a quiet nod to something that harmed another person?",
+      "Whom could I pray for today in their absence, without them ever knowing?"
+    ],
+    "pointsBn": [
+      "শেষবার কারও জন্য সুপারিশ করার সময় তার দাবিটা কি এমন ছিল যার পক্ষে আল্লাহর সামনে দাঁড়াতে পারি, নাকি সে শুধু আমার চেনা লোক ছিল?",
+      "আমার সুপারিশ যখন রাখা হয়নি, আমি কি তা মেনে নিয়েছি, নাকি নিজের অপমান বলে ধরে নিয়েছি?",
+      "আমার কাছাকাছি কি এমন কেউ আছে, যে নিজের প্রয়োজনের কথা নিজে গুছিয়ে বলতে পারে না, আর এ সপ্তাহে আমি যার পাশে দাঁড়াতে পারি?",
+      "কোনো ফরোয়ার্ড করা বার্তা, একটা কথা বা নীরব সম্মতি দিয়ে আমি কি কখনো এমন কিছুর পক্ষ নিয়েছি, যাতে আরেকজনের ক্ষতি হয়েছে?",
+      "আজ কার জন্য তার অগোচরে দোয়া করতে পারি, যা সে কোনোদিন জানবেও না?"
+    ],
+    "lessonEn": "Put in a word for others only in what is right, leave the outcome to the one you asked, and know you share in whatever your words help bring about.",
+    "lessonBn": "অন্যের জন্য সুপারিশ করুন শুধু ন্যায্য বিষয়ে, ফলাফল ছেড়ে দিন যাঁর কাছে চাইলেন তাঁর হাতে, আর জেনে রাখুন, আপনার কথায় যা ঘটে তার ভাগ আপনারও।"
   }
 };
 

@@ -5339,6 +5339,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:85": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between Urging and Greeting",
+          "bn": "যুদ্ধের ডাক আর সালামের মাঝে"
+        },
+        "p": [
+          {
+            "en": "The verse stands between two others. Just before it, in 4:84, the Prophet ﷺ is told to fight in Allah's cause and to urge the believers on. Just after it, 4:86 turns to returning a greeting. Between them comes this: man yashfa' shafa'atan hasanatan yakun lahu nasibun minha, whoever intercedes with a good intercession will have a share of it, and whoever intercedes with an evil one will have a portion of it.",
+            "bn": "আয়াতটি দুটি আয়াতের মাঝখানে। ঠিক আগে ৪:৮৪ আয়াতে নবী ﷺ-কে আল্লাহর পথে লড়াই করতে আর মু'মিনদের উৎসাহ দিতে বলা হয়েছে। ঠিক পরে ৪:৮৬ আয়াত সালামের জবাব নিয়ে কথা বলে। এই দুইয়ের মাঝে আসে: মান ইয়াশফা' শাফাআতান হাসানাতান ইয়াকুন লাহু নাসীবুম মিনহা। যে ভালো সুপারিশ করে, তাতে তার ভাগ থাকে। আর যে মন্দ সুপারিশ করে, তাতেও তার একটা অংশ থাকে।"
+          },
+          {
+            "en": "The two halves mirror each other, and only the reward word changes: nasib for the good, kifl for the evil. A closing clause then covers both: wa-kana Allahu 'ala kulli shay'in muqita, and Allah is over every thing Muqit. Al-Muyassar keeps to the plain sense. Whoever strives so that another obtains good has, through his intercession, a share of the reward; whoever strives to bring evil to another has a share of the burden and the sin; and Allah is over every thing a witness and a keeper.",
+            "bn": "দুই অংশ যেন একে অপরের প্রতিচ্ছবি। বদলায় শুধু প্রতিফলের শব্দটা: ভালোর বেলায় নাসীব, মন্দের বেলায় কিফল। তারপর শেষ বাক্যটি দুটোকেই ঢেকে দেয়: ওয়া কানাল্লাহু আলা কুল্লি শাইয়িম মুকীতা, আর আল্লাহ সব কিছুর উপর মুকীত। মুয়াসসার সরল অর্থেই থাকে। কেউ যদি চেষ্টা করে যাতে অন্যজন কল্যাণ পায়, তবে সুপারিশের কারণে সওয়াবে তার ভাগ থাকে। কেউ যদি অন্যের কাছে অনিষ্ট পৌঁছাতে চেষ্টা করে, তবে বোঝা আর গুনাহে তার ভাগ থাকে। আর আল্লাহ সব কিছুর সাক্ষী ও রক্ষক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Made Into Two",
+          "bn": "একা থেকে জোড়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens with the root. Shafa'a and its relatives come from shaf', the even number, the pair. The intercessor is called shafi' because, alongside the person in need, he makes a pair. A she-camel is shafu' when she fills two milking vessels in a single milking. So, he concludes, intercession is joining someone else to your own standing and means: in truth it shows the intercessor's standing with the person asked, and carries benefit to the person interceded for.",
+            "bn": "কুরতুবী শুরু করেন শব্দের মূল থেকে। শাফাআত আর তার আত্মীয় শব্দগুলোর উৎস শাফ', মানে জোড় সংখ্যা, জোড়া। সুপারিশকারীকে শাফী' বলা হয়, কারণ প্রয়োজনগ্রস্ত মানুষের পাশে দাঁড়িয়ে সে তাকে জোড়া বানায়। যে উটনী এক দোহনে দুই পাত্র ভরে দেয়, তাকে বলে শাফূ'। তাই তাঁর সিদ্ধান্ত: শাফাআত হলো অন্যকে নিজের মর্যাদা ও মাধ্যমের সঙ্গে জুড়ে নেওয়া। আসলে এতে যার কাছে সুপারিশ, তার কাছে সুপারিশকারীর মর্যাদা প্রকাশ পায়, আর যার জন্য সুপারিশ, তার কাছে উপকার পৌঁছায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an builds a rule on the same root. Shaf' is the opposite of witr, the odd one; so shafa'a means coupling your strength with that of a weak person seeking his due, giving a lone, helpless man the strength of a pair. From this it draws a condition: the claim you support must itself be true and permissible. Pleading for what is not rightful, or forcing it through, falls under the evil intercession.",
+            "bn": "মাআরিফুল কুরআন একই মূলের উপর একটা নীতি দাঁড় করায়। শাফ'-এর বিপরীত বিতর, মানে বেজোড়। তাই শাফাআত মানে নিজের শক্তিকে এমন দুর্বল মানুষের শক্তির সঙ্গে জুড়ে দেওয়া, যে নিজের হক চাইছে। একা অসহায় মানুষটা তখন জোড়ার শক্তি পায়। এখান থেকে একটা শর্তও বেরিয়ে আসে: যার পক্ষে দাঁড়াচ্ছেন, তার দাবি নিজেই সত্য ও বৈধ হতে হবে। কিন্তু অন্যায্য কিছুর জন্য সুপারিশ, কিংবা জোর খাটিয়ে তা আদায় করা, পড়ে মন্দ সুপারিশের ঘরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Second Man in the Ranks",
+          "bn": "সারিতে আরেকজন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the verse from the verse before it. His own explanation: whoever becomes, O Muhammad, a pair to the odd number of your companions, joining them in fighting their enemy in Allah's cause, that is the good intercession, and he will have a share of Allah's reward and generous honour. Whoever makes a pair with those who disbelieve against the believers, and fights alongside them, that is the evil intercession, and he will have a portion of the burden and the sin.",
+            "bn": "তাবারী আয়াতটি পড়েন আগের আয়াতের আলোয়। তাঁর নিজের ব্যাখ্যা এরকম: হে মুহাম্মাদ, যে তোমার সাথিদের বেজোড় সংখ্যাকে জোড় বানায়, আল্লাহর পথে শত্রুর বিরুদ্ধে লড়াইয়ে তাদের সঙ্গী হয়, সেটাই ভালো শাফাআত। আল্লাহর সওয়াব আর তাঁর উদার সম্মানে তার ভাগ থাকবে। আর যে মু'মিনদের বিরুদ্ধে কাফিরদের সঙ্গে জোড় বাঁধে, তাদের পাশে থেকে লড়ে, সেটাই মন্দ শাফাআত। বোঝা আর গুনাহে তার অংশ থাকবে।"
+          },
+          {
+            "en": "He gives his reason. The verse sits in the context where Allah ordered His Prophet ﷺ to urge the believers to fight, so a promise to whoever answered and a threat to whoever refused fits better than a call to people's intercession for each other, which is mentioned neither before nor after. Yet he does not close the door: it is not unlikely, he says, that the verse came down about what he described and was then made general to every intercessor, for good or for evil.",
+            "bn": "কারণটাও তিনি বলেন। আয়াতটি এমন প্রসঙ্গে, যেখানে আল্লাহ তাঁর নবী ﷺ-কে মু'মিনদের লড়াইয়ে উৎসাহ দিতে বলেছেন। তাই যে সাড়া দিল তার জন্য প্রতিশ্রুতি, আর যে অস্বীকার করল তার জন্য সতর্কবাণী, এটাই এখানে বেশি মানানসই। মানুষের একে অপরের জন্য সুপারিশের কথা আগেও নেই, পরেও নেই। তবু তিনি দরজা বন্ধ করেন না। তাঁর ভাষায়, আয়াতটি তাঁর বলা বিষয়ে নাজিল হয়ে পরে ভালো বা মন্দ যেকোনো সুপারিশকারীর জন্য সাধারণ হয়ে যাওয়া অসম্ভব কিছু নয়।"
+          },
+          {
+            "en": "The other reading he records himself. Mujahid said, in two chains at-Tabari gives, that it is people's intercession for each other; Ibn Kathir carries Mujahid as saying the verse came down about that. Al-Qurtubi names Mujahid, al-Hasan and Ibn Zayd for it. At-Tabari's battlefield reading speaks of the ranks of its own day; it licenses nothing against any person or community now.",
+            "bn": "অন্য ব্যাখ্যাটিও তাবারী নিজেই লিপিবদ্ধ করেন। তাঁর দেওয়া দুটি সূত্রে মুজাহিদ বলেছেন, এটি মানুষের একে অপরের জন্য সুপারিশ। ইবন কাসীরের বর্ণনায় মুজাহিদ বলেন, আয়াতটি এ বিষয়েই নাজিল হয়েছে। কুরতুবী এ মতের জন্য মুজাহিদ, হাসান আর ইবন যায়দের নাম নেন। তাবারীর যুদ্ধক্ষেত্রের ব্যাখ্যা তার নিজের সময়ের সারির কথা বলে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mending, Speaking Well, Praying",
+          "bn": "মিটমাট, সুন্দর কথা, দোয়া"
+        },
+        "p": [
+          {
+            "en": "Others widen the word in different directions. Al-Baghawi reports Ibn Abbas: the good intercession is setting things right between people, and the evil one is going about among people with tale-bearing. He adds a view introduced with \"it is said\": the good intercession is speaking well of people, by which reward and good are gained, and the evil one is backbiting and speaking ill of them. Al-Qurtubi records a similar view, good in piety and obedience and evil in sins, and calls it close to the first.",
+            "bn": "অন্যরা শব্দটিকে নানা দিকে প্রসারিত করেন। বাগাভী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: ভালো শাফাআত হলো মানুষের মধ্যে মিটমাট করে দেওয়া, আর মন্দ শাফাআত হলো মানুষের মাঝে চোগলখুরি করে বেড়ানো। তারপর 'বলা হয়' দিয়ে আরেকটি মত আনেন: ভালো শাফাআত মানে মানুষের ব্যাপারে ভালো কথা বলা, যাতে সওয়াব ও কল্যাণ মেলে। আর মন্দটা হলো গিবত আর মানুষের নামে মন্দ কথা বলা, যাতে অনিষ্ট মেলে। কুরতুবীও কাছাকাছি একটি মত লিখেছেন: নেকি ও আনুগত্যে ভালো, গুনাহে মন্দ। তাঁর মতে এটি প্রথম মতের কাছাকাছি।"
+          },
+          {
+            "en": "Al-Qurtubi gives a further view: the good intercession is praying for the Muslims, and the evil one praying against them. He cites a report he calls sound; Sahih Muslim carries it from Abu ad-Darda' (2732): \"Whoever supplicates for his brother in his absence, the angel appointed over him says: Amin, and for you the like.\" That, says al-Qurtubi, is the share. He also records al-Hasan: the good is what the religion permits and the evil what it does not, and adds that this view seems the comprehensive one.",
+            "bn": "কুরতুবী আরও একটি মত দেন: ভালো শাফাআত হলো মুসলমানদের জন্য দোয়া, আর মন্দ হলো তাদের বিরুদ্ধে বদদোয়া। একটি বর্ণনাকে তিনি সহীহ বলে এর পক্ষে আনেন। সহীহ মুসলিম তা আবুদ দারদা (রাঃ) থেকে বর্ণনা করেছে (২৭৩২): \"যে তার ভাইয়ের জন্য তার অগোচরে দোয়া করে, তার উপর নিয়োজিত ফেরেশতা বলেন: আমীন, আর তোমার জন্যও অনুরূপ।\" কুরতুবী বলেন, এটাই সেই ভাগ। তিনি হাসানের মতও লেখেন: দ্বীন যা অনুমোদন করে তা ভালো, যা করে না তা মন্দ। সঙ্গে যোগ করেন, এই মতটিই যেন সবকিছু ধারণ করে।"
+          },
+          {
+            "en": "As-Sa'di takes intercession here to mean helping another in any matter. Whoever stands with someone in a good thing, including pleading for the wronged against whoever wronged them, has a share by the measure of his effort and the benefit he brought. Whoever helps another in evil carries a portion of the sin by the measure of what he did. Ibn Kathir's gloss is close: whoever strives in a matter from which good follows has a share in that good. These readings stand side by side here, unranked.",
+            "bn": "সা'দীর মতে এখানে শাফাআত মানে যেকোনো বিষয়ে অন্যকে সাহায্য করা। কেউ কোনো ভালো কাজে অন্যের পাশে দাঁড়ালে তার ভাগ থাকে, তার চেষ্টা আর উপকারের পরিমাণ অনুযায়ী। জালিমের কাছে মজলুমের পক্ষে সুপারিশও এর মধ্যে পড়ে। আর কেউ মন্দ কাজে অন্যকে সাহায্য করলে, যতটুকু করল সেই অনুপাতে গুনাহের অংশ তার উপর আসে। ইবন কাসীরের ব্যাখ্যাও কাছাকাছি: কেউ এমন কোনো বিষয়ে চেষ্টা করলে যা থেকে কল্যাণ আসে, সেই কল্যাণে তার ভাগ থাকে। এই ব্যাখ্যাগুলো এখানে পাশাপাশি রাখা হলো, কোনোটিকে অন্যটির উপরে না তুলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Share, a Saddle-Cloth",
+          "bn": "ভাগ আর উটের পিঠের চাদর"
+        },
+        "p": [
+          {
+            "en": "Why nasib for one side and kifl for the other? The commentators split. Qatada, in at-Tabari, says the nasib is a portion and the kifl is the sin; al-Qurtubi gives kifl as burden and sin from al-Hasan and Qatada. As-Suddi and Ibn Zayd say kifl simply means a share. Ibn Zayd, in at-Tabari, holds that kifl and nasib are one, and recites 57:28, \"He will give you two kifls of His mercy\". Ar-Rabi' takes the middle line: a share of it, and an evil share.",
+            "bn": "এক দিকে নাসীব, অন্য দিকে কিফল কেন? এখানে তাফসীরকারদের মত ভাগ হয়ে যায়। তাবারীর বর্ণনায় কাতাদা বলেন, নাসীব মানে অংশ, আর কিফল মানে গুনাহ। কুরতুবী হাসান ও কাতাদা থেকে কিফলের অর্থ দেন বোঝা ও গুনাহ। সুদ্দী আর ইবন যায়দ বলেন, কিফল মানে শুধুই অংশ। তাবারীর বর্ণনায় ইবন যায়দের মতে কিফল আর নাসীব একই জিনিস। প্রমাণে তিনি পড়েন ৫৭:২৮: \"তিনি তোমাদের তাঁর রহমত থেকে দুই কিফল দেবেন।\" রাবী' মাঝামাঝি পথ ধরেন: এটা তার একটা অংশ, তবে কত মন্দ অংশ!"
+          },
+          {
+            "en": "Both at-Tabari and al-Qurtubi trace kifl to riding. At-Tabari: it is the kifl of a camel or mount, a cloth or something like a saddle laid ready on it. Al-Qurtubi describes the cloth a camel rider wraps round the hump so as not to fall, named so because he uses not the whole back but a share of it. Ma'arif al-Qur'an notes that in usage nasib mostly names a good share and kifl more often a bad one.",
+            "bn": "তাবারী আর কুরতুবী দুজনেই কিফলের উৎস খোঁজেন সওয়ারির জগতে। তাবারী বলেন, এটি উট বা বাহনের কিফল: চাদর, কিংবা জিনের মতো কিছু, যা পিঠে বিছিয়ে তৈরি রাখা হয়। কুরতুবীর বর্ণনায় এটি সেই চাদর, যা উটের সওয়ার কুঁজের চারপাশে জড়িয়ে নেয় যাতে পড়ে না যায়। নামটা এসেছে এজন্য যে সে পুরো পিঠ ব্যবহার করে না, পিঠের একটা অংশই কাজে লাগায়। মাআরিফুল কুরআন বলে, প্রচলিত ব্যবহারে নাসীব বেশিরভাগ ভালো ভাগ বোঝায়, আর কিফল বেশির ভাগ সময় মন্দ ভাগ।"
+          },
+          {
+            "en": "As-Sa'di adds a careful clause on the size of the share: nothing is taken from the reward of the one who did the deed himself. The helper's share is a gift beside it, not a cut out of it. Ibn Zayd's word in at-Tabari points the same way on both sides: in the good, the intercessor and the one he spoke for are partners, and in the evil they are partners too, just as those who did it were.",
+            "bn": "ভাগের পরিমাণ নিয়ে সা'দী সাবধানী একটা কথা যোগ করেন: যে নিজে মূল কাজটা করল, তার সওয়াব থেকে কিছুই কমে না। সাহায্যকারীর ভাগ তার পাশে আলাদা দান, তার থেকে কেটে নেওয়া টুকরা নয়। তাবারীর বর্ণনায় ইবন যায়দের কথাও দুই দিকেই একই ইঙ্গিত দেয়। ভালোতে সুপারিশকারী আর যার জন্য সে বলল, দুজন অংশীদার। মন্দতেও তারা অংশীদার, ঠিক যেমন কাজটা যারা করেছে তারাও অংশীদার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rewarded Before the Answer",
+          "bn": "উত্তরের আগেই প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "The verb is yashfa', he intercedes, not yushaffa', his intercession is granted. Al-Hasan drew on this. In at-Tabari he says that whoever has his intercession granted has two rewards in it, because Allah says yashfa' and not yushaffa'. Al-Qurtubi draws a further point from the same wording, in his own voice: the intercessor is rewarded in what is permissible even if his plea is not granted.",
+            "bn": "ক্রিয়াটি ইয়াশফা', মানে সে সুপারিশ করে। ইউশাফফা' নয়, মানে তার সুপারিশ কবুল হয়। হাসান এ পার্থক্য থেকেই কথা বলেছেন। তাবারীর বর্ণনায় তিনি বলেন, যার সুপারিশ কবুল হয় তার জন্য তাতে দুটি সওয়াব, কারণ আল্লাহ বলেছেন ইয়াশফা', ইউশাফফা' বলেননি। একই শব্দ থেকে কুরতুবী নিজের ভাষায় আরেকটি কথা বের করেন: বৈধ বিষয়ে সুপারিশকারী সওয়াব পায়, তার সুপারিশ রাখা না হলেও।"
+          },
+          {
+            "en": "Al-Baghawi reports Mujahid to the same effect: the intercessor is rewarded for his intercession even if it is not granted. Ma'arif al-Qur'an relays the same from Mujahid through al-Mazhari. Al-Baghawi then brings, through al-Bukhari's own chain, the report of Abu Musa. Sahih al-Bukhari (1432) has it: whenever a beggar came or a need was brought to him, the Messenger of Allah ﷺ would say, \"Intercede and you will be rewarded, and Allah decrees on the tongue of His Prophet what He wills.\"",
+            "bn": "বাগাভী মুজাহিদ থেকে একই কথা বর্ণনা করেন: সুপারিশ কবুল না হলেও সুপারিশকারী তার সুপারিশের সওয়াব পায়। মাআরিফুল কুরআন মুজাহিদের এ কথা তাফসীরে মাযহারী থেকে উদ্ধৃত করে। এরপর বাগাভী বুখারীর নিজের সূত্রে আবু মূসা (রাঃ)-র বর্ণনা আনেন। সহীহ বুখারীতে (১৪৩২) আছে: কোনো সাহায্যপ্রার্থী এলে বা তাঁর কাছে কোনো প্রয়োজন আনা হলে রাসূলুল্লাহ ﷺ বলতেন, \"সুপারিশ করো, সওয়াব পাবে। আর আল্লাহ তাঁর নবীর মুখ দিয়ে যা চান তা-ই ফয়সালা করেন।\""
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the second half as the limit: speak, then leave the decision where it belongs. It illustrates with Barira, and Sahih al-Bukhari (5283) gives the account from Ibn Abbas. Her husband Mughith followed her weeping, his tears running onto his beard. The Prophet ﷺ said to her, \"If only you would go back to him.\" She asked, \"O Messenger of Allah, do you command me?\" He said, \"I am only interceding.\" She said, \"I have no need of him.\" The report ends there, with her answer standing.",
+            "bn": "মাআরিফুল কুরআন হাদীসের দ্বিতীয় অংশটিকে সীমা হিসেবে পড়ে: কথা বলুন, তারপর সিদ্ধান্ত যার হাতে, তার হাতেই ছেড়ে দিন। উদাহরণ হিসেবে আনে বারীরা (রাঃ)-র ঘটনা। সহীহ বুখারী (৫২৮৩) তা ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেছে। তাঁর স্বামী মুগীস কাঁদতে কাঁদতে তাঁর পেছনে ঘুরত, চোখের পানি দাড়ি বেয়ে পড়ত। নবী ﷺ বারীরাকে বললেন, \"যদি তুমি তার কাছে ফিরে যেতে!\" তিনি জিজ্ঞেস করলেন, \"হে আল্লাহর রাসূল, আপনি কি আমাকে আদেশ করছেন?\" তিনি বললেন, \"আমি কেবল সুপারিশ করছি।\" বারীরা বললেন, \"তাকে আমার কোনো প্রয়োজন নেই।\" বর্ণনা এখানেই শেষ, তাঁর উত্তরটাই বহাল থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Able, Watchful, Sustaining",
+          "bn": "সক্ষম, সজাগ, রিজিকদাতা"
+        },
+        "p": [
+          {
+            "en": "Muqit divided the early authorities. In at-Tabari, Ibn Abbas, through Ali ibn Abi Talha, says guardian; Mujahid says witness, and in other chains reckoner and guardian; Abdullah ibn Kathir says al-wasib, which at-Tabari files under the one who stands over every thing in managing it; as-Suddi and Ibn Zayd say able. At-Tabari chooses able, saying it is so in the speech of Quraysh, and cites a line recited as az-Zubayr ibn Abd al-Muttalib's: a man of rancour I held myself back from, though over harming him I was muqit.",
+            "bn": "মুকীত নিয়ে আগের যুগের আলেমদের মত ভাগ হয়েছে। তাবারীর বর্ণনায় আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, রক্ষক। মুজাহিদ বলেন সাক্ষী, অন্য সূত্রে হিসাবগ্রহণকারী ও রক্ষক। আবদুল্লাহ ইবন কাসীর বলেন আল-ওয়াসিব। তাবারী এ মতকে রাখেন 'যিনি প্রতিটি জিনিস পরিচালনায় তার উপর দাঁড়িয়ে থাকেন' শিরোনামে। সুদ্দী আর ইবন যায়দ বলেন, সক্ষম। তাবারী বেছে নেন সক্ষম অর্থটি। বলেন, কুরাইশের ভাষায় এমনটাই, আর একটি পঙ্‌ক্তি আনেন যা যুবায়র ইবন আবদুল মুত্তালিবের নামে আবৃত্তি করা হয়: বিদ্বেষী এক লোক থেকে নিজেকে সামলে রেখেছি, অথচ তার ক্ষতি করায় আমি ছিলাম মুকীত।"
+          },
+          {
+            "en": "The other carriers differ again. Ibn Kathir gives guardian from Ibn Abbas, Ata, Atiyya, Qatada and Matar al-Warraq, able from Sa'id ibn Jubayr, as-Suddi and Ibn Zayd, and from ad-Dahhak the Provider. Al-Baghawi, though, gives Ibn Abbas as \"able, requiting\", and Qatada as keeper. Al-Qurtubi reports Abu Ubayda's keeper, which an-Nahhas preferred because the word comes from qut, the measure that keeps a person alive, and al-Farra's \"He who gives every man his sustenance\". Each saying stays with whoever carried it.",
+            "bn": "অন্য বর্ণনাকারীদের কাছে আবার ভিন্ন চিত্র। ইবন কাসীর ইবন আব্বাস (রাঃ), আতা, আতিয়্যা, কাতাদা ও মাতার আল-ওয়াররাক থেকে দেন রক্ষক। সাঈদ ইবন জুবায়র, সুদ্দী ও ইবন যায়দ থেকে দেন সক্ষম। আর দাহহাক থেকে দেন রিজিকদাতা। কিন্তু বাগাভী ইবন আব্বাস (রাঃ)-এর মত দেন 'সক্ষম, প্রতিফলদাতা', আর কাতাদার মত দেন হেফাজতকারী। কুরতুবী আবু উবায়দার মত আনেন: হেফাজতকারী। নাহহাস এ মতকে প্রাধান্য দেন, কারণ শব্দটি এসেছে কূত থেকে, মানে যতটুকু খাবারে মানুষ টিকে থাকে। ফাররার মতও আনেন: 'যিনি প্রত্যেককে তার রিজিক দেন।' প্রতিটি কথা যে বর্ণনা করেছেন, তাঁর নামেই থাকুক।"
+          },
+          {
+            "en": "At-Tabari, introducing it with \"it has been said\", and al-Qurtubi both link a saying of the Prophet ﷺ to the word. Sunan Abu Dawud (1692) has it from Abdullah ibn Amr: \"It is enough of a sin for a man that he neglects those whose food he provides,\" with yaqut where they mention a variant yuqit; Abu Dawud gives no grading. As-Sa'di gathers the senses: witness, keeper and reckoner over these deeds, requiting each as he deserves.",
+            "bn": "তাবারী 'বলা হয়েছে' বলে, আর কুরতুবীও, নবী ﷺ-এর একটি বাণীকে এ শব্দের সঙ্গে যুক্ত করেন। সুনানে আবু দাউদ (১৬৯২) আবদুল্লাহ ইবন আমর (রাঃ) থেকে তা বর্ণনা করেছে: \"কোনো মানুষের গুনাহের জন্য এটুকুই যথেষ্ট যে, যাদের খাবার সে জোগায় তাদের সে অবহেলা করে।\" আবু দাউদের শব্দ ইয়াকূত, আর তাঁরা ইউকীত পাঠের কথা বলেন। আবু দাউদ এর কোনো মান উল্লেখ করেননি। সা'দী অর্থগুলো একসঙ্গে ধরেন: এসব আমলের সাক্ষী, রক্ষক ও হিসাবগ্রহণকারী, যিনি প্রত্যেককে তার প্রাপ্য প্রতিফল দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Put In, Not Forced",
+          "bn": "সুপারিশ, চাপ নয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an complains that in its own day the practice had been bent out of shape: connections and influence were cashed in with relentless pressure, and people grew angry when a recommendation was refused. Pressing someone to act against his conscience, it says, is coercion and a grave sin. Anything taken in return for a recommendation is a bribe and forbidden, whether money or a favour.",
+            "bn": "মাআরিফুল কুরআন আক্ষেপ করে, তার নিজের সময়েই এ কাজের চেহারা বিকৃত হয়ে গিয়েছিল। পরিচয় আর প্রভাব খাটিয়ে অবিরাম চাপ দিয়ে কাজ আদায় করা হতো। সুপারিশ না রাখলে মানুষ রেগে যেত। তার মতে, কাউকে নিজের বিবেকের বিরুদ্ধে কাজ করতে চাপ দেওয়া জবরদস্তি এবং বড় গুনাহ। সুপারিশের বিনিময়ে কিছু নিলে তা ঘুষ, আর হারাম। টাকা হোক বা অন্য কোনো সুবিধা।"
+          },
+          {
+            "en": "It then relays al-Kashshaf's description of a good intercession. It secures a Muslim's right, brings him a permissible benefit or shields him from harm; it is done for Allah's pleasure and not for worldly gain; nothing is taken for it; it is not for anything impermissible; and it does not seek to drop a proven crime's punishment fixed in the Qur'an. Ma'arif adds, from al-Bahr al-Muhit and al-Mazhari, that praying for a Muslim's need is also a good intercession.",
+            "bn": "এরপর মাআরিফুল কুরআন তাফসীরে কাশশাফ থেকে ভালো সুপারিশের বর্ণনা দেয়। এতে কোনো মুসলিমের হক আদায় হয়, তার বৈধ কোনো উপকার হয়, কিংবা সে ক্ষতি থেকে বাঁচে। কাজটা হয় আল্লাহর সন্তুষ্টির জন্য, দুনিয়ার স্বার্থে নয়। এর বদলে কিছু নেওয়া হয় না। নাজায়েজ কোনো বিষয়ে তা হয় না। আর কুরআনে নির্ধারিত শাস্তি আছে এমন প্রমাণিত অপরাধের শাস্তি মাফ করানোর জন্যও তা হয় না। আল-বাহরুল মুহীত আর মাযহারী থেকে মাআরিফ যোগ করে, কোনো মুসলিমের প্রয়োজন পূরণের জন্য দোয়া করাও ভালো সুপারিশ।"
+          },
+          {
+            "en": "Taken personally, the verse turns every reference, introduction and forwarded name into something I will answer for. Before I speak for someone I can ask: is the claim true, and is it permissible? When I have spoken, I can leave the outcome with the person I asked, as Barira's answer was left standing. And when I cannot speak for anyone at all, the prayer made in a brother's absence is still open, an intercession nobody has to grant for the share to be mine.",
+            "bn": "নিজের জীবনে নিলে আয়াতটি প্রতিটি সুপারিশপত্র, প্রতিটি পরিচয় করিয়ে দেওয়া, এগিয়ে দেওয়া প্রতিটি নামকে এমন জিনিস বানিয়ে দেয়, যার জবাব আমাকে দিতে হবে। কারও হয়ে কথা বলার আগে নিজেকে জিজ্ঞেস করতে পারি: দাবিটা কি সত্য, আর বৈধ? বলা হয়ে গেলে ফলাফল ছেড়ে দিতে পারি যার কাছে চেয়েছি তাঁর হাতে, যেমন বারীরার উত্তরটা বহাল রাখা হয়েছিল। আর কারও হয়ে কিছুই বলার সুযোগ না থাকলেও ভাইয়ের অগোচরে দোয়ার পথ খোলা থাকে। এমন সুপারিশ, যার ভাগ পেতে কারও অনুমোদন লাগে না।"
+          }
+        ]
+      }
+    ]
+  },
   "4:88-91": {
     "sections": [
       {
