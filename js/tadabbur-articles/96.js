@@ -595,6 +595,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "96:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Question to Warning",
+          "bn": "প্রশ্ন থেকে সতর্কবাণীতে"
+        },
+        "p": [
+          {
+            "en": "Al-'Alaq 96:14 ends on a question that answers itself: does he not know that Allah sees? The next verse is six words long, and it turns the voice from questioning to warning. Kalla, la-in lam yantahi, la-nasfa'an bi-n-nasiya: No! If he does not desist, We will surely seize him by the forelock. Ibn Kathir introduces it in two words, saying that Allah speaks here threatening and warning. As-Sa'di frames it the same way: then He threatened him, if he persisted in his state.",
+            "bn": "৯৬:১৪ আয়াত শেষ হয় এমন এক প্রশ্নে, যার জবাব প্রশ্নের ভেতরেই আছে: সে কি জানে না যে আল্লাহ দেখেন? পরের আয়াতটি মাত্র ছয়টি শব্দের। এখানে এসে কথার সুর প্রশ্ন থেকে সতর্কবাণীতে বদলে যায়। কাল্লা, লাইন লাম ইয়ানতাহি, লানাসফাআন বিন-নাসিয়াহ: না! সে যদি বিরত না হয়, আমি অবশ্যই তার কপালের চুল ধরে টানব। ইবন কাসীর দুই শব্দে আয়াতটির পরিচয় দেন: আল্লাহ এখানে কথা বলছেন হুমকি আর সতর্ক করার সুরে। সা'দীও একইভাবে শুরু করেন: তারপর তিনি তাকে হুমকি দিলেন, যদি সে নিজের অবস্থায় অটল থাকে।"
+          },
+          {
+            "en": "The verse has three parts, and each draws its own discussion. There is the word of rebuttal, kalla, which the commentators tie to different things. There is the condition, which leaves the threat waiting on what the man does next. And there is the answer, a verb from the root s-f-' that the commentators read in four ways. The scene behind it, from 96:9 on, has its own articles.",
+            "bn": "আয়াতটির তিনটি অংশ, আর প্রতিটি অংশ নিয়ে আলাদা আলোচনা আছে। প্রথমে খণ্ডনের শব্দ কাল্লা। তাফসীরকারেরা একে ভিন্ন ভিন্ন কথার সঙ্গে জোড়েন। তারপর শর্ত, যা হুমকিটাকে ঝুলিয়ে রাখে লোকটির পরের পদক্ষেপের উপর। শেষে জবাব, স-ফ-আ ধাতুর একটি ক্রিয়া, যার চারটি ব্যাখ্যা তাঁরা দিয়েছেন। এর পেছনের ঘটনা, ৯৬:৯ থেকে শুরু, আলাদা প্রবন্ধে আলোচিত হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No, Not as He Boasted",
+          "bn": "বড়াইয়ের জবাবে না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads kalla as a reply to a boast. It is not as he said, that he would tread on the neck of Muhammad ﷺ; he is not able to do that, and he will not reach him. Al-Muyassar, in a summary that runs across 96:14 to 96:19, puts it in nearly the same words: the matter is not as Abu Jahl claims.",
+            "bn": "তাবারী কাল্লাকে পড়েন একটা বড়াইয়ের জবাব হিসেবে। সে যা বলেছে, মুহাম্মাদ ﷺ-এর ঘাড় সে পায়ে মাড়াবে, ব্যাপারটা তেমন নয়। সে তা করতে পারবে না, তাঁর কাছ পর্যন্ত পৌঁছাতেই পারবে না। মুয়াসসার ৯৬:১৪ থেকে ৯৬:১৯ পর্যন্ত এক টানা সারসংক্ষেপে প্রায় একই কথা বলে: আবু জাহল যা দাবি করে, ব্যাপার তেমন নয়।"
+          },
+          {
+            "en": "Al-Baghawi ties the word to the verse before it instead. His whole gloss on kalla is a short clause: he does not know that. Read this way, kalla closes the question of 96:14. Does he not know that Allah sees? No, he does not know it, or he would not act as he does. The two readings point the word in different directions: at-Tabari and al-Muyassar aim it at the man's boast, al-Baghawi at his ignorance. This article leaves both standing.",
+            "bn": "বাগাভী শব্দটিকে জোড়েন আগের আয়াতের সঙ্গে। কাল্লা নিয়ে তাঁর পুরো ব্যাখ্যা ছোট্ট একটা কথা: সে তা জানে না। এভাবে পড়লে কাল্লা ৯৬:১৪ আয়াতের প্রশ্নটার ইতি টানে। সে কি জানে না যে আল্লাহ দেখেন? না, সে জানে না। জানলে এমন আচরণ করত না। দুই ব্যাখ্যা শব্দটিকে দুই দিকে তাক করে। তাবারী আর মুয়াসসার তা ছোড়েন লোকটির বড়াইয়ের দিকে, বাগাভী তার অজ্ঞতার দিকে। এ প্রবন্ধ দুটোকেই নিজের জায়গায় রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Must Turn Back From",
+          "bn": "যা থেকে তাকে ফিরতে হবে"
+        },
+        "p": [
+          {
+            "en": "La-in lam yantahi: if he does not desist. The verse leaves the object unsaid, and the commentators fill it in differently. At-Tabari: if Abu Jahl does not stop from Muhammad. Al-Qurtubi: from harming you, O Muhammad. Al-Baghawi: from harming His Prophet ﷺ and denying him. Ibn Kathir: if he does not turn back from what he is in, of discord and obstinacy. As-Sa'di keeps it widest, from what he says and does. Al-Muyassar names two things together, his hostility and the harm he causes.",
+            "bn": "লাইন লাম ইয়ানতাহি: সে যদি বিরত না হয়। কী থেকে বিরত, আয়াত তা বলে না। তাফসীরকারেরা ফাঁকটা ভরেছেন ভিন্ন ভিন্নভাবে। তাবারী: আবু জাহল যদি মুহাম্মাদ ﷺ থেকে বিরত না হয়। কুরতুবী: হে মুহাম্মাদ, তোমাকে কষ্ট দেওয়া থেকে। বাগাভী: তাঁর নবী ﷺ-কে কষ্ট দেওয়া আর তাঁকে মিথ্যাবাদী বলা থেকে। ইবন কাসীর: সে যে বিরোধিতা আর একগুঁয়েমিতে ডুবে আছে, তা থেকে যদি না ফেরে। সা'দী রাখেন সবচেয়ে প্রশস্ত করে: সে যা বলে আর যা করে, তা থেকে। মুয়াসসার একসঙ্গে দুটি জিনিসের নাম নেয়, তার শত্রুতা আর তার দেওয়া কষ্ট।"
+          },
+          {
+            "en": "At-Tabari's and al-Qurtubi's wording points at harm done to one person; Ibn Kathir's points at the obstinacy behind it; as-Sa'di's covers speech and deed alike. What all of them share is the shape of the sentence. The threat that follows is conditional. It hangs on a man not stopping, which means that, as the verse is phrased, stopping was still open to him. The Qur'an names the punishment and, in the same breath, the one thing that would keep it away.",
+            "bn": "তাবারী আর কুরতুবীর কথা একজন মানুষকে দেওয়া কষ্টের দিকে ইঙ্গিত করে। ইবন কাসীরের কথা তার পেছনের একগুঁয়েমির দিকে। সা'দীর কথায় কথা ও কাজ দুটোই ঢুকে যায়। তবে সবার মধ্যে মিল বাক্যের গড়নে। পরের হুমকিটা শর্তের উপর দাঁড়িয়ে। তা নির্ভর করছে লোকটির না থামার উপর। মানে আয়াতের ভাষা অনুযায়ী থেমে যাওয়ার পথ তখনো তার সামনে খোলা ছিল। কুরআন শাস্তির কথা বলে, আর একই নিঃশ্বাসে বলে দেয় কোন একটি জিনিস তা ঠেকিয়ে রাখত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb, Four Pictures",
+          "bn": "এক ক্রিয়া, চার ছবি"
+        },
+        "p": [
+          {
+            "en": "La-nasfa'an bi-n-nasiya. At-Tabari's first gloss is plain: We will surely take him by the front of his head, and abase him. Al-Qurtubi opens with the same sense, We will take him by the forelock and humble him. As-Sa'di adds an adverb, a violent seizing. Ma'arif al-Qur'an says the verb means to seize and drag, and notes that a man whose forelock is seized becomes helpless in the hands of the one who holds it.",
+            "bn": "লানাসফাআন বিন-নাসিয়াহ। তাবারীর প্রথম ব্যাখ্যা সোজা: আমি অবশ্যই তার মাথার সামনের অংশ ধরব আর তাকে লাঞ্ছিত করব। কুরতুবীও শুরু করেন একই অর্থে: আমি তাকে কপালের চুল ধরে অপদস্থ করব। সা'দী যোগ করেন একটি বিশেষণ, কঠোরভাবে ধরা। মাআরিফুল কুরআন বলে, ক্রিয়াটির অর্থ ধরে হেঁচড়ে টানা। সেখানে আরও বলা হয়েছে, কারও কপালের চুল মুঠোয় ধরা পড়লে সে ধরে রাখা লোকটির হাতে অসহায় হয়ে যায়।"
+          },
+          {
+            "en": "A second reading changes the picture from seizing to scorching. At-Tabari reports it with the words it is said: the meaning is We will blacken his face, and the forelock alone is named for the whole face because it sits at the front of it. Ibn Kathir takes this as his only gloss: We will brand it with blackness on the Day of Resurrection. Al-Qurtubi gives the root behind it: one says that fire or sun has safa'a someone when it has darkened his face.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় ছবিটা ধরা থেকে বদলে যায় পোড়ানোতে। তাবারী এটি আনেন 'বলা হয়' কথাটি দিয়ে: অর্থ হলো, আমি তার মুখ কালো করে দেব। গোটা মুখের বদলে শুধু কপালের চুলের নাম এসেছে, কারণ তা মুখের একেবারে সামনে থাকে। ইবন কাসীর এটিকেই তাঁর একমাত্র ব্যাখ্যা হিসেবে নেন: কিয়ামতের দিন আমি তাতে কালো দাগ লাগিয়ে দেব। কুরতুবী এর পেছনের ধাতুটা দেখান: আগুন বা রোদ কারও মুখের রং বদলে কালচে করে দিলে আরবরা বলে, তাকে সাফা'আ করেছে।"
+          },
+          {
+            "en": "A third reading carries the seizing into the Fire. At-Tabari gives it as a further it is said: We will take him by his forelock to the Fire, as Allah says in 55:41 that the guilty are seized by the forelocks and the feet. Al-Baghawi makes this his reading, We will drag him by it to the Fire, and al-Muyassar says he will be seized violently and thrown into the Fire. Al-Qurtubi relays al-Mubarrad, for whom safa' is a hard pull. A fourth reading, which al-Qurtubi gives as it is said, makes safa' a blow: We will slap his face.",
+            "bn": "তৃতীয় ব্যাখ্যা ধরাটাকে টেনে নিয়ে যায় জাহান্নাম পর্যন্ত। তাবারী এটিও আনেন 'বলা হয়' বলে: আমি তার কপালের চুল ধরে তাকে আগুনে নিয়ে যাব, যেমন আল্লাহ ৫৫:৪১ আয়াতে বলেছেন, অপরাধীদের ধরা হবে কপালের চুল আর পা ধরে। বাগাভী এটিকেই নিজের ব্যাখ্যা করেছেন: আমি তাকে তা ধরে আগুনের দিকে হেঁচড়ে নিয়ে যাব। মুয়াসসার বলে, তাকে কঠোরভাবে ধরে আগুনে ছুড়ে ফেলা হবে। কুরতুবী মুবাররাদের মত উদ্ধৃত করেন, তাঁর কাছে সাফ' মানে জোরে টান। চতুর্থ ব্যাখ্যা, যা কুরতুবী 'বলা হয়' দিয়ে আনেন, সাফ'কে বলে আঘাত: আমি তার মুখে চড় মারব।"
+          },
+          {
+            "en": "Al-Qurtubi does not choose between these. He says that all of it is close in meaning, and then joins the pictures into one: the blow is gathered on him at the seizing, and then he is dragged to Hell. The commentators agree on humiliation and differ on its image: a hand in the hair, a face darkened, a body dragged, a face struck. This article settles none of them.",
+            "bn": "কুরতুবী এগুলোর কোনো একটি বেছে নেন না। তিনি বলেন, সবগুলোর অর্থ কাছাকাছি। তারপর ছবিগুলো জুড়ে দেন এক জায়গায়: ধরার মুহূর্তে তার উপর আঘাতও এসে পড়বে, তারপর তাকে টেনে নেওয়া হবে জাহান্নামে। লাঞ্ছনার কথায় সবাই একমত। মতভেদ শুধু তার ছবিতে: চুলে মুঠো, কালো হয়ে যাওয়া মুখ, হেঁচড়ে টানা দেহ, চড় খাওয়া মুখ। এ প্রবন্ধ কোনোটির পক্ষে রায় দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hair Above the Brow",
+          "bn": "কপালের উপরের চুলগুচ্ছ"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi and al-Qurtubi define an-nasiya the same way: the hair at the front of the head. Al-Qurtubi then widens it. The word can stand for the whole person, as when one says this is a blessed nasiya, meaning the man himself. And he explains why the forelock is named at all: it was the custom of the Arabs, when they meant to abase and humiliate someone, to take him by his forelock.",
+            "bn": "বাগাভী আর কুরতুবী নাসিয়ার সংজ্ঞা দেন একইভাবে: মাথার সামনের দিকের চুল। কুরতুবী এরপর অর্থটা আরও বিস্তৃত করেন। শব্দটি পুরো মানুষটিকেও বোঝাতে পারে। যেমন বলা হয়, এ এক বরকতময় নাসিয়া, মানে মানুষটি নিজেই। কপালের চুলের কথাই কেন এল, তাও তিনি ব্যাখ্যা করেন। আরবদের রীতি ছিল, কাউকে অপদস্থ ও হেয় করতে চাইলে তারা তার কপালের চুল ধরত।"
+          },
+          {
+            "en": "He grounds the verb in the speech of the Arabs as well. The philologists, he says, use safa'tu bi-sh-shay' when one grips a thing and pulls it hard, and one says that a rider safa'a the forelock of his horse. He cites a line of poetry about men who, when the shouting rises, are seen either bridling their colts or gripping them. For the scorching reading he cites a second line, on hearthstones left blackened, suf', at an old camp.",
+            "bn": "ক্রিয়াটির শিকড়ও তিনি খোঁজেন আরবদের মুখের ভাষায়। তিনি বলেন, ভাষাবিদেরা কোনো জিনিস শক্ত করে ধরে জোরে টানলে বলেন, সাফা'তু বিশ-শাই'। ঘোড়সওয়ার তার ঘোড়ার কপালের চুল ধরলেও বলা হয়, সে সাফা'আ করেছে। এর প্রমাণে তিনি একটি কবিতার চরণ আনেন: এমন এক দল, শোরগোল বাড়লে দেখা যায় তাদের কেউ নিজের বাচ্চা ঘোড়ায় লাগাম পরাচ্ছে, কেউ তাকে মুঠোয় ধরছে। পোড়ানোর অর্থের জন্য আনেন আরেকটি চরণ, পুরনো এক তাঁবুর জায়গায় পড়ে থাকা কালো হয়ে যাওয়া চুলার পাথর নিয়ে।"
+          },
+          {
+            "en": "A small matter of script sits in the same word. The mushaf writes it with an alif and tanwin at the end, la-nasfa'an. As-Sa'di and al-Baghawi, in the texts fetched for this verse, print it with a written nun, which sounds the same; both record the light nun of emphasis. As-Sa'di ends his gloss with a short clause about the forelock: and it is worthy of that. Why it is worthy, the next verse, 96:16, says with two adjectives of its own, and that verse is left to its own article.",
+            "bn": "একই শব্দে লেখার একটা ছোট্ট বিষয়ও আছে। মুসহাফে শব্দটির শেষে লেখা হয় আলিফ আর তানবীন দিয়ে, লানাসফাআন। এ আয়াতের জন্য সংগৃহীত সা'দী আর বাগাভীর লেখায় তা ছাপা হয়েছে লিখিত নূন দিয়ে, উচ্চারণ একই। দুটোই জোর বোঝানোর হালকা নূনের দুই লিখনরূপ। সা'দী কপালের চুল নিয়ে তাঁর ব্যাখ্যা শেষ করেন ছোট্ট এক বাক্যে: আর তা এরই যোগ্য। কেন যোগ্য, তা পরের আয়াত ৯৬:১৬ নিজের দুটি বিশেষণে বলে দেয়। সে আয়াতের আলোচনা তার নিজের প্রবন্ধের জন্য রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Trench of Fire Between",
+          "bn": "মাঝখানে আগুনের খন্দক"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to its words alone. Ibn Kathir, in his comment on this passage, cites a report of Abu Hurayrah and says that Ahmad, Muslim, an-Nasa'i and Ibn Abi Hatim recorded it. The quranx page for Sahih Muslim (2797) confirms it. It has been named, though not quoted, in the articles on 96:7 and on 96:11 and 96:12. It is given whole here, translated from Muslim's Arabic.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর শুধু এর শব্দগুলোর সঙ্গে কোনো সহীহ হাদীস জোড়েনি। ইবন কাসীর এ অংশের ব্যাখ্যায় আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা আনেন। তিনি বলেন, আহমাদ, মুসলিম, নাসাঈ ও ইবন আবী হাতিম এটি বর্ণনা করেছেন। কুরআনএক্স-এ সহীহ মুসলিমের ২৭৯৭ নম্বরের পাতায় তা পাওয়া গেছে। ৯৬:৭ ও ৯৬:১১ ও ৯৬:১২ আয়াতের প্রবন্ধে এর নাম এসেছে, উদ্ধৃতি আসেনি। এখানে পুরোটা দেওয়া হলো, মুসলিমের আরবি থেকে অনুবাদ করে।"
+          },
+          {
+            "en": "Abu Hurayrah (RA) said: Abu Jahl said, \"Does Muhammad cover his face with dust among you?\" He was told yes. He said, \"By al-Lat and al-'Uzza, if I see him doing that, I will tread on his neck, or I will rub his face in the dust.\" He came to the Messenger of Allah ﷺ as he prayed, meaning to tread on his neck. Nothing startled them but that he was falling back on his heels, shielding himself with his hands. He was asked, \"What is wrong with you?\" He said, \"Between me and him is a trench of fire, and terror, and wings.\"",
+            "bn": "আবু হুরায়রা (রাঃ) বলেন: আবু জাহল বলল, \"মুহাম্মাদ কি তোমাদের সামনে মাটিতে মুখ লাগায়?\" তাকে বলা হলো, হ্যাঁ। সে বলল, \"লাত আর উযযার কসম, আমি যদি তাকে এমন করতে দেখি, তার ঘাড়ে পা দিয়ে মাড়াব, নয়তো তার মুখ মাটিতে ঘষে দেব।\" রাসূলুল্লাহ ﷺ তখন নামায পড়ছিলেন, সে এল তাঁর ঘাড়ে পা দেওয়ার মতলবে। হঠাৎ লোকেরা অবাক হয়ে দেখল, সে পেছনের দিকে পিছু হটছে আর দুই হাত দিয়ে নিজেকে আড়াল করছে। তাকে জিজ্ঞেস করা হলো, \"তোমার কী হলো?\" সে বলল, \"আমার আর তাঁর মাঝখানে আগুনের একটা খন্দক, আর ভয়ংকর কিছু, আর অনেক ডানা।\""
+          },
+          {
+            "en": "The Messenger of Allah ﷺ said, \"Had he come near me, the angels would have snatched him away limb by limb.\" Then Allah revealed, and the narrator says, we do not know whether it is in Abu Hurayrah's report or something that reached him, the passage from No, man surely transgresses to No, do not obey him, 96:6 to 96:19, with a gloss after 96:13 naming Abu Jahl. 'Ubaydullah adds in his narration: and He commanded him what He commanded him. Ibn 'Abd al-A'la adds: let him call his nadiyah, meaning his people.",
+            "bn": "রাসূলুল্লাহ ﷺ বললেন, \"সে যদি আমার কাছে আসত, ফেরেশতারা তাকে এক এক অঙ্গ করে ছিনিয়ে নিত।\" এরপর আল্লাহ নাযিল করলেন, \"না, মানুষ অবশ্যই সীমা ছাড়িয়ে যায়\" থেকে \"না, তুমি তার কথা মেনো না\" পর্যন্ত, অর্থাৎ ৯৬:৬ থেকে ৯৬:১৯। ৯৬:১৩ আয়াতের পরে একটি টীকা বলে দেয়, এখানে আবু জাহলের কথা। বর্ণনাকারী বলেন, এ অংশ আবু হুরায়রার বর্ণনারই, নাকি অন্য কোথাও থেকে তাঁর কাছে পৌঁছেছে, আমরা জানি না। উবাইদুল্লাহ তাঁর বর্ণনায় যোগ করেন: আর তিনি তাঁকে যা আদেশ করার করলেন। ইবন আব্দিল আ'লা যোগ করেন: সে তার নাদিয়াকে ডাকুক, মানে তার গোত্রকে।"
+          },
+          {
+            "en": "Muslim placed the report in his Sahih, and the page adds no further grading. The narrator's doubt belongs to the wording and is kept with it: the scene is reported firmly, its link to the revelation with hesitation. The shorter report of Ibn 'Abbas in al-Bukhari, on the same threat to tread on the Prophet's neck, is quoted in the article on 96:11 and 96:12 and is not repeated. Ibn Kathir's report of Abu Jahl boasting of his kinsmen at the Maqam belongs to 96:17 and 96:18.",
+            "bn": "মুসলিম বর্ণনাটি তাঁর সহীহ গ্রন্থে রেখেছেন। পাতায় এর বাইরে আর কোনো মান নির্ণয় নেই। বর্ণনাকারীর সংশয়টুকু বর্ণনারই অংশ, তাই এখানেও তা রাখা হলো। ঘটনাটি এসেছে দৃঢ়ভাবে, কিন্তু নাযিলের সঙ্গে তার সম্পর্কের কথা এসেছে দ্বিধা নিয়ে। ঘাড়ে পা দেওয়ার একই হুমকি নিয়ে বুখারীতে ইবন আব্বাস (রাঃ)-এর ছোট বর্ণনাটি ৯৬:১১ ও ৯৬:১২ আয়াতের প্রবন্ধে উদ্ধৃত হয়েছে, এখানে আর আনা হলো না। মাকামের কাছে আবু জাহলের নিজের আত্মীয়স্বজনের বড়াইয়ের যে বর্ণনা ইবন কাসীর আনেন, তা ৯৬:১৭ ও ৯৬:১৮ আয়াতের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Threat Turned Outward",
+          "bn": "সতর্কবাণী সবার দিকে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a sentence that widens the verse without lifting it off its man. The verse, even if it concerns Abu Jahl, is an admonition to people and a threat to whoever refrains from obedience or bars another from it. Two acts are named: holding back from obedience oneself, and standing in another's way. The second is what the man of 96:9 and 96:10 did, forbidding a servant when he prays. The first is quieter and more common, and al-Qurtubi places it under the same warning.",
+            "bn": "কুরতুবী একটি বাক্য যোগ করেন, যা আয়াতটিকে তার নির্দিষ্ট মানুষটি থেকে আলাদা না করেই প্রশস্ত করে দেয়। আয়াতটি আবু জাহলকে নিয়ে হলেও তা মানুষের জন্য উপদেশ, আর হুমকি তাদের জন্য, যারা নিজে আনুগত্য থেকে বিরত থাকে বা অন্যকে বিরত রাখে। দুটি কাজের নাম এখানে আছে। একটি নিজে আনুগত্য থেকে সরে থাকা, অন্যটি কারও পথে বাধা হয়ে দাঁড়ানো। দ্বিতীয়টিই করেছিল ৯৬:৯ ও ৯৬:১০ আয়াতের লোকটি, নামাযরত বান্দাকে নিষেধ করে। প্রথমটি নিঃশব্দ, অনেক বেশি চোখে পড়ে না, অথচ কুরতুবী সেটিকেও একই সতর্কবাণীর নিচে রেখেছেন।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what one man in Makkah did and what was threatened if he did not stop. It licenses nothing against any living person or community: it hands no one the forelock of anyone, and it makes no reader the hand that seizes. In every reading the seizing is Allah's own, We will seize, and where a commentator places it, it is on the Day of Resurrection or in the Fire. The warning al-Qurtubi turns outward lands first on the reader who holds back from obedience or holds another back.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি মক্কার একজন লোকের কাজের বর্ণনা দেয়, আর সে না থামলে কী হবে তার হুমকি। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কারও হাতে অন্য কারও কপালের চুল তুলে দেয় না, কোনো পাঠককে ধরার হাত বানায় না। সব ব্যাখ্যাতেই ধরবেন আল্লাহ নিজে: আমি ধরব। আর কোনো তাফসীরকার এর সময় বা স্থান বললে তা কিয়ামতের দিন বা জাহান্নাম। কুরতুবী যে সতর্কবাণী সবার দিকে ফিরিয়ে দেন, তা প্রথমে এসে পড়ে সেই পাঠকের উপর, যে নিজে আনুগত্য থেকে পিছিয়ে থাকে বা অন্যকে পিছিয়ে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the If Still Stands",
+          "bn": "যতক্ষণ যদি টিকে আছে"
+        },
+        "p": [
+          {
+            "en": "The verse holds its threat behind one small word, la-in, if. Whichever picture of the verb a reader follows, the grip, the darkening, the dragging or the blow, it is promised to a man who does not desist, and to no one else. The commentators fetched here say what he was to desist from; the sentence itself says that desisting was possible. A warning that names its condition is also a warning that leaves time, and the time is given so that it may be used.",
+            "bn": "আয়াতটি তার হুমকি আটকে রেখেছে ছোট্ট একটি শব্দের পেছনে, লাইন, যদি। পাঠক ক্রিয়াটির যে ছবিই নিন, চুলে মুঠো, মুখ কালো হওয়া, হেঁচড়ে টানা বা চড়, সবই প্রতিশ্রুত সেই লোকের জন্য, যে বিরত হয় না, আর কারও জন্য নয়। এখানে সংগৃহীত তাফসীরকারেরা বলে দেন কী থেকে তাকে বিরত হতে হতো। আর বাক্যটি নিজেই বলে, বিরত হওয়া সম্ভব ছিল। যে সতর্কবাণী নিজের শর্তের কথা বলে, তা সময়ও দেয়। আর সময় দেওয়া হয় কাজে লাগানোর জন্য।"
+          },
+          {
+            "en": "For the reader the question is practical. What have I been told, by the Qur'an or by my own conscience, to stop, and still not stopped? Whom have I discouraged from a prayer, a fast or a good habit, with a joke, a look or a word? The forelock is the part of a person that goes first, the part pride lifts. The surah's last verse, 96:19, shows where the same brow can go instead: down to the ground in prostration, freely, before any hand takes hold of it.",
+            "bn": "পাঠকের জন্য প্রশ্নটা একেবারে কাজের। কুরআন বা আমার নিজের বিবেক আমাকে কোন জিনিস ছাড়তে বলেছে, অথচ আমি এখনো ছাড়িনি? ঠাট্টা করে, চোখের ইশারায় বা একটা কথায় কাকে আমি নামায, রোযা বা কোনো ভালো অভ্যাস থেকে নিরুৎসাহিত করেছি? কপালের চুল মানুষের সেই অংশ, যা সবার আগে এগিয়ে থাকে, অহংকার যাকে উঁচু করে রাখে। সূরার শেষ আয়াত ৯৬:১৯ দেখিয়ে দেয়, সেই একই কপাল এর বদলে কোথায় যেতে পারে: মাটিতে, সিজদায়, নিজের ইচ্ছায়, কোনো হাত তাকে ধরার আগেই।"
+          }
+        ]
+      }
+    ]
+  },
   "96:19": {
     "sections": [
       {

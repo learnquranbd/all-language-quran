@@ -41005,6 +41005,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your ability to read and write is a teaching from the Most Generous; thank Him for it by writing only what is true and beneficial.",
     "lessonBn": "আপনার পড়তে ও লিখতে পারা সবচেয়ে দানশীল রবের শেখানো দান; শুধু সত্য ও উপকারী কথা লিখে এর শুকরিয়া আদায় করুন।"
+  },
+  "96:15": {
+    "reflectionEn": "A man has sworn to tread on the neck of a servant of Allah at prayer. The verse does not argue with him. It says one word, no, and then sets a condition: if he does not stop. Only after that comes the threat, to seize him by the forelock, the hair over the brow that a proud man carries high. The threat is real, but it waits on a single if, and while the if stands, the way to stopping is open. So I ask what I have been told to stop, by the Qur'an or by my own conscience, and still keep doing. Do I read warnings like this as meant for someone else? And am I still free to stop today?",
+    "reflectionBn": "এক লোক কসম খেয়েছে, নামাযে দাঁড়ানো আল্লাহর এক বান্দার ঘাড় সে পা দিয়ে মাড়িয়ে দেবে। আয়াতটি তার সঙ্গে তর্কে যায় না। একটি শব্দ বলে, না। তারপর একটা শর্ত রাখে: যদি সে বিরত না হয়। হুমকি আসে এরপরেই: তার কপালের উপরের চুল ধরে টানা হবে, সেই চুল যা অহংকারী মানুষ উঁচু করে রাখে। হুমকি সত্য, তবু তা ঝুলে আছে একটিমাত্র যদি-র উপর। যতক্ষণ সেই যদি আছে, থেমে যাওয়ার পথও খোলা। তাই নিজেকে জিজ্ঞেস করি: কুরআন বা আমার নিজের বিবেক আমাকে কোন জিনিস ছাড়তে বলেছে, অথচ আমি এখনো করে যাচ্ছি? এমন সতর্কবাণী পড়লে আমি কি ধরে নিই যে এটা অন্য কারও জন্য? আর আজ কি আমি এখনো থামতে পারি?",
+    "pointsEn": [
+      "What is the one thing I already know I should stop, and what am I waiting for before I stop it?",
+      "When I read a warning in the Qur'an, do I place it on someone else's head before my own?",
+      "Have I ever stood between someone and a good deed, even with a joke, a look or a word of discouragement?",
+      "Where does my pride hold its head high, and what would it take for me to lower it before it is lowered for me?",
+      "Do I treat the time Allah gives me as permission to carry on, or as time to turn back?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসটা ছাড়া উচিত, তা আমি আগে থেকেই জানি? সেটা ছাড়ার আগে আমি কিসের অপেক্ষায় বসে আছি?",
+      "কুরআনে কোনো সতর্কবাণী পড়লে আমি কি তা নিজের আগে অন্যের ঘাড়ে চাপিয়ে দিই?",
+      "ঠাট্টা করে, চোখের ইশারায় বা নিরুৎসাহের একটা কথায়, আমি কি কখনো কারও নেক আমলের পথে দাঁড়িয়েছি?",
+      "আমার অহংকার কোথায় মাথা উঁচু করে রাখে? জোর করে নামিয়ে দেওয়ার আগে নিজে থেকে তা নামাতে আমার কী লাগবে?",
+      "আল্লাহ আমাকে যে সময় দিচ্ছেন, তাকে কি আমি যা করছি তা চালিয়ে যাওয়ার অনুমতি ভাবি, নাকি ফিরে আসার সুযোগ?"
+    ],
+    "lessonEn": "The warning hangs on one condition, not stopping; while you still can, stop holding yourself or anyone else back from obeying Allah.",
+    "lessonBn": "সতর্কবাণী ঝুলে আছে একটিমাত্র শর্তে, বিরত না হওয়া। যতক্ষণ সুযোগ আছে, নিজেকে বা অন্য কাউকে আল্লাহর আনুগত্য থেকে আটকে রাখা বন্ধ করুন।"
   }
 };
 
