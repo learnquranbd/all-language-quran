@@ -40805,6 +40805,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah has shown you both roads plainly. Knowing good from evil is a gift that asks to be acted on, so choose the climb instead of waiting to be pushed.",
     "lessonBn": "আল্লাহ আপনাকে দুটো পথই স্পষ্ট করে দেখিয়েছেন। ভালো-মন্দের জ্ঞান এমন নিয়ামত, যা আমল দাবি করে। তাই কেউ ঠেলে দেবে, এই অপেক্ষায় না থেকে উপরে ওঠার পথটা বেছে নিন।"
+  },
+  "90:19": {
+    "reflectionEn": "The surah has just named one company by what it did: freeing a neck, feeding the hungry, believing, and urging one another to patience and mercy. Now it names the other company, and the description is shorter. There is no list of deeds, only this: they disbelieved in Our signs. Then comes a single label, the companions of the left. The verse names no one. It says what decides the company: how a person answers the signs set before them. So the question comes back to me. When a verse reaches my ears, or a reminder reaches my heart, do I take it up and let it change something, or do I set it aside for later and walk on?",
+    "reflectionBn": "সূরাটি এইমাত্র এক দলের পরিচয় দিয়েছে তাদের কাজ দিয়ে: তারা গলা মুক্ত করেছে, ক্ষুধার্তকে খাইয়েছে, ঈমান এনেছে, আর পরস্পরকে ধৈর্য ও দয়ার উপদেশ দিয়েছে। এবার অন্য দলের কথা, আর বর্ণনাটা ছোট। কাজের কোনো তালিকা নেই, আছে শুধু এটুকু: তারা আমার আয়াত অস্বীকার করেছে। তারপর একটিমাত্র নাম: বাম দিকের দল। আয়াতটি কারও নাম নেয় না। সে বলে দেয়, দল ঠিক হয় কীসে: সামনে রাখা নিদর্শনের জবাব মানুষ কীভাবে দেয়, তা দিয়ে। তাই প্রশ্নটা ঘুরে আসে আমার কাছেই। কোনো আয়াত যখন কানে আসে, কোনো উপদেশ যখন মনে এসে লাগে, আমি কি তা হাতে তুলে নিয়ে নিজের কিছু বদলাই? নাকি পরে দেখব বলে পাশে সরিয়ে রেখে হেঁটে চলে যাই?",
+    "pointsEn": [
+      "When a verse I already know is recited, do I let it ask something of me, or let it pass because it sounds familiar?",
+      "The company of the right is described by deeds and the other by refusal. Which of my habits quietly refuse what I already accept as true?",
+      "Do I read verses like this one to place other people, when they were sent to place me?",
+      "What reminder have I put behind my back, meaning to deal with it later?",
+      "If my life were summed up in one line, what would that line say I did with what Allah showed me?"
+    ],
+    "pointsBn": [
+      "যে আয়াত আমার আগে থেকেই জানা, তা তিলাওয়াত হলে আমি কি তাকে আমার কাছে কিছু চাইতে দিই? নাকি চেনা শোনায় বলে পাশ কাটিয়ে যাই?",
+      "ডান দিকের দলের পরিচয় এসেছে আমল দিয়ে, অন্য দলের পরিচয় অস্বীকার দিয়ে। যা সত্য বলে আমি মানি, আমার কোন কোন অভ্যাস চুপচাপ তাকেই অস্বীকার করে চলেছে?",
+      "এমন আয়াত পড়ে আমি কি অন্যদের কোন দলে ফেলব তা খুঁজি? অথচ আয়াত এসেছে আমাকে আমার জায়গা দেখাতে।",
+      "কোন উপদেশটা আমি পিঠের পেছনে ফেলে রেখেছি, পরে দেখব বলে?",
+      "আমার গোটা জীবন যদি এক লাইনে লেখা হয়, সেই লাইন কী বলবে: আল্লাহ আমাকে যা দেখিয়েছেন, তা নিয়ে আমি কী করেছি?"
+    ],
+    "lessonEn": "The verse sorts people by how they answer Allah's signs, not by name; read it as a question about your own answer, never as a verdict on someone else.",
+    "lessonBn": "আয়াতটি মানুষকে ভাগ করে নাম দিয়ে নয়, আল্লাহর নিদর্শনের জবাব তারা কীভাবে দেয় তা দিয়ে। একে নিজের জবাব নিয়ে প্রশ্ন হিসেবে পড়ুন, অন্য কারও উপর রায় হিসেবে কখনো নয়।"
   }
 };
 

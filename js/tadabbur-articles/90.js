@@ -1198,5 +1198,145 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "90:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words Against Three",
+          "bn": "তিন শব্দের পাশে ছয় শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina kafaru bi-ayatina hum ashab al-mash'amah: and those who disbelieved in Our signs, they are the companions of the left. The verse has six Arabic words and answers 90:18, which has three: those are the companions of the right. Together the pair closes the surah's account of the steep pass. The article on 90:17 has already set these verses side by side in its last section and gone on to the fire of 90:20. This article does not repeat that survey. It stays with what the commentaries on this verse add.",
+            "bn": "ওয়াল্লাযীনা কাফারূ বিআয়াতিনা হুম আসহাবুল মাশআমাহ: আর যারা আমার আয়াত অস্বীকার করেছে, তারাই বাম দিকের দল। আয়াতটিতে আরবি শব্দ ছয়টি। এর জোড়া ৯০:১৮ আয়াতে শব্দ মাত্র তিনটি: তারাই ডান দিকের দল। এই দুই আয়াত দিয়েই সূরাটি দুর্গম গিরিপথের আলোচনা শেষ করে। ৯০:১৭ আয়াতের প্রবন্ধ তার শেষ অংশে আয়াত দুটিকে পাশাপাশি রেখে ৯০:২০ আয়াতের আগুন পর্যন্ত পৌঁছে গেছে। সেই আলোচনা এখানে আর ফিরিয়ে আনা হবে না। এ প্রবন্ধ থাকবে শুধু সেটুকু নিয়ে, যা এই আয়াতের তাফসীরগুলো নতুন করে যোগ করে।"
+          },
+          {
+            "en": "The two sentences are built differently. 90:18 opens with ula'ika, those, a word that points back to someone already described: the one who freed a neck, fed the orphan and the needy, believed, and urged patience and mercy. 90:19 has no such list to point back to. Its subject is a clause, those who disbelieved in Our signs, and a second pronoun, hum, they, stands before the name. The right is reached through a chain of deeds; the left is named by one refusal. The word Our carries on the voice of 90:4, 90:8 and 90:10: We created, did We not make, We showed him.",
+            "bn": "দুটি বাক্যের গড়ন আলাদা। ৯০:১৮ শুরু হয় উলাইকা দিয়ে, মানে তারাই। শব্দটি ইশারা করে পেছনে, আগেই যার বর্ণনা এসেছে তার দিকে। সে গলা মুক্ত করেছে, ইয়াতীম ও মিসকীনকে খাইয়েছে, ঈমান এনেছে, ধৈর্য ও দয়ার উপদেশ দিয়েছে। ৯০:১৯ আয়াতে পেছনে ইশারা করার মতো এমন কোনো তালিকা নেই। এর কর্তা একটি বাক্যাংশ: যারা আমার আয়াত অস্বীকার করেছে। তারপর নামের আগে বসেছে আরেকটি সর্বনাম, হুম, তারাই। ডান দিকে পৌঁছানো হয় আমলের এক লম্বা শিকল বেয়ে। বাম দিকের নাম আসে একটিমাত্র অস্বীকার থেকে। আর আমার শব্দটি ধরে রাখে ৯০:৪, ৯০:৮ ও ৯০:১০ আয়াতের কণ্ঠস্বর: আমি সৃষ্টি করেছি, আমি কি দিইনি, আমি তাকে দেখিয়েছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Signs Were Refused",
+          "bn": "কোন আয়াত অস্বীকার করা হলো"
+        },
+        "p": [
+          {
+            "en": "What are the ayat, the signs, that these people disbelieved in? The commentators read the word at two different widths. At-Tabari reads it widely. Those who disbelieved in Our signs, he says, are those who disbelieved in Our proofs, Our marks and Our arguments, and he names where these are found: in the scriptures, in the messengers, and in other things besides. On his reading the word covers whatever Allah has set up as evidence, a landmark on the road or an argument, whether it reaches people as a book, as a messenger, or in some other form he leaves unnamed.",
+            "bn": "যে আয়াত এরা অস্বীকার করেছে, সেই আয়াত বলতে কী বোঝায়? তাফসীরকারেরা শব্দটিকে দুই মাপে পড়েন। তাবারী পড়েন প্রশস্ত অর্থে। তাঁর ভাষায়, যারা আমার আয়াত অস্বীকার করেছে মানে যারা আমার প্রমাণ, আমার নিশানা আর আমার যুক্তি অস্বীকার করেছে। এগুলো কোথায় পাওয়া যায়, তাও তিনি বলেন: কিতাবে, রাসূলদের মধ্যে, আর এর বাইরের আরও কিছুতে। তাঁর পাঠে শব্দটি ঢেকে নেয় আল্লাহ যা কিছু প্রমাণ হিসেবে দাঁড় করিয়েছেন, পথের নিশানা হোক বা যুক্তি। তা মানুষের কাছে আসতে পারে কিতাব হয়ে, রাসূল হয়ে, কিংবা এমন কোনো রূপে যার নাম তিনি আলাদা করে বলেননি।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Muyassar read the same word narrowly. Al-Qurtubi opens his note on the verse with a short gloss: they disbelieved in the Qur'an. Al-Muyassar begins the same way, those who disbelieved in the Qur'an, and then says where they are taken. On this reading the ayat are the verses of the Book in which this very sentence stands, and the people meant are those to whom the Qur'an was recited and who rejected it. The verse then speaks about the response to the message that was reaching its hearers at that moment.",
+            "bn": "কুরতুবী আর মুয়াসসার একই শব্দকে পড়েন সংকীর্ণ অর্থে। আয়াতটির আলোচনা কুরতুবী শুরু করেন ছোট্ট এক ব্যাখ্যা দিয়ে: তারা কুরআন অস্বীকার করেছে। মুয়াসসারও শুরু করে একইভাবে, যারা কুরআন অস্বীকার করেছে। তারপর বলে, তাদের কোথায় নিয়ে যাওয়া হবে। এই পাঠে আয়াত মানে সেই কিতাবের আয়াত, যার ভেতরে এ বাক্যটি নিজেই আছে। আর এখানে উদ্দেশ্য তারা, যাদের সামনে কুরআন তিলাওয়াত করা হয়েছিল আর তারা তা প্রত্যাখ্যান করেছিল। আয়াতটি তখন কথা বলে সেই বার্তার জবাব নিয়ে, যা ঠিক তখন শ্রোতাদের কাছে পৌঁছাচ্ছিল।"
+          },
+          {
+            "en": "The two readings are not set against each other in the texts fetched for this verse. At-Tabari does not argue that the word must be wide, and neither al-Qurtubi nor al-Muyassar argues that it must be narrow. This article keeps both and chooses neither. As-Sa'di, for his part, does not define the signs at all. He describes the act: they cast these matters behind their backs. What those matters were, the deeds and the faith of 90:17, has already been set out in the article on that verse.",
+            "bn": "এই আয়াতের জন্য সংগ্রহ করা লেখাগুলোতে দুই পাঠকে মুখোমুখি দাঁড় করানো হয়নি। শব্দটি প্রশস্ত হতেই হবে, তাবারী এমন যুক্তি দেন না। সংকীর্ণ হতেই হবে, এমন যুক্তি কুরতুবী বা মুয়াসসারও দেন না। এ প্রবন্ধ দুটোই রাখে, কোনোটিকে বেছে নেয় না। সা'দী আবার আয়াতের সংজ্ঞাই দেন না। তিনি বর্ণনা করেন কাজটা: তারা এসব বিষয় পিঠের পেছনে ছুড়ে ফেলেছে। এসব বিষয় বলতে কী, অর্থাৎ ৯০:১৭ আয়াতের ঈমান আর আমল, তা সেই আয়াতের প্রবন্ধে আগেই বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Left, Four Ways",
+          "bn": "বাম দিক, চার ব্যাখ্যায়"
+        },
+        "p": [
+          {
+            "en": "Why are they called ashab al-mash'amah? Al-Qurtubi gives four explanations, each under a name, and the article on 90:17 gave only their right-hand mirror. Here they are in their own terms. The first is from Muhammad ibn Ka'b: they take their books in their left hands. The name, on this view, comes from the hand that receives the record of deeds. The Qur'an pictures that hand in 69:25, where the one given his book in his left hand cries out that he wishes he had never been given it.",
+            "bn": "তাদের আসহাবুল মাশআমাহ বলা হয় কেন? কুরতুবী চারটি ব্যাখ্যা দেন, প্রতিটির সঙ্গে একজনের নাম। ৯০:১৭ আয়াতের প্রবন্ধে এসেছিল শুধু এগুলোর ডান দিকের রূপ। এখানে বাম দিকের রূপ, তাদের নিজেদের ভাষায়। প্রথমটি মুহাম্মাদ ইবন কা'বের: তারা নিজেদের আমলনামা নেয় বাম হাতে। এ মতে নামটি এসেছে সেই হাত থেকে, যে হাতে আমলের খাতা ধরা হয়। ৬৯:২৫ আয়াতে কুরআন সেই হাতের ছবি আঁকে। যাকে তার আমলনামা বাম হাতে দেওয়া হবে, সে আক্ষেপ করে বলবে, হায়, আমাকে যদি আমার আমলনামা দেওয়াই না হতো।"
+          },
+          {
+            "en": "The second is from Yahya ibn Sallam: because they are masha'im 'ala anfusihim, ill-omened upon themselves. His word masha'im is built from the same letters as mash'amah, so this explanation reads the name through ill omen rather than through a hand or a side. And the ill omen he describes falls on their own selves. On his wording, the harm of what they chose lands on the ones who chose it. Of the four, this is the only explanation that reads the name as a description of the people themselves.",
+            "bn": "দ্বিতীয়টি ইয়াহইয়া ইবন সাল্লামের: কারণ তারা মাশাইমু আলা আনফুসিহিম, নিজেদের জন্যই অশুভ। তাঁর শব্দ মাশাইম গড়া হয়েছে মাশআমাহ শব্দের অক্ষরগুলো দিয়েই। তাই এ ব্যাখ্যা নামটিকে পড়ে অশুভের অর্থে, হাত বা পাশের অর্থে নয়। আর যে অশুভের কথা তিনি বলেন, তা পড়ে তাদের নিজেদের উপরেই। তাঁর কথায়, নিজেরা যা বেছে নিয়েছে, তার ক্ষতি এসে পড়ে বেছে নেওয়া মানুষগুলোর উপরই। চারটি ব্যাখ্যার মধ্যে কেবল এটিই নামটিকে পড়ে মানুষগুলোর নিজেদের বর্ণনা হিসেবে।"
+          },
+          {
+            "en": "The third is from Ibn Zayd: because they were taken from the left side of Adam (AS). The fourth is from Maymun: because their station is on the left. Al-Qurtubi relays each in a single line, with no chain and no further detail, and he does not rank them or reject any of them. The article adds nothing to the third explanation beyond the words he gives, since the file for this verse carries nothing more. The four stand as he left them: a hand, an omen, an origin and a place.",
+            "bn": "তৃতীয়টি ইবন যায়দের: কারণ তাদের নেওয়া হয়েছিল আদম (আঃ)-এর বাম পাশ থেকে। চতুর্থটি মাইমূনের: কারণ তাদের অবস্থান বাম দিকে। কুরতুবী প্রতিটি কথা আনেন এক লাইনে, কোনো সনদ বা বাড়তি বিবরণ ছাড়া। তিনি এগুলোর মধ্যে কোনো ক্রম ঠিক করেন না, কোনোটিকে বাতিলও করেন না। তৃতীয় ব্যাখ্যার বেলায় তাঁর দেওয়া কথার বাইরে এ প্রবন্ধ কিছু যোগ করে না, কারণ এ আয়াতের জন্য সংগ্রহ করা লেখায় এর বেশি কিছু নেই। চারটি ব্যাখ্যা থাকে যেমন তিনি রেখে গেছেন: একটি হাত, একটি অশুভ, একটি উৎস আর একটি অবস্থান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Four Converge",
+          "bn": "চার ব্যাখ্যা যেখানে মেলে"
+        },
+        "p": [
+          {
+            "en": "After the four, al-Qurtubi speaks in his own voice, with qultu, I say. What gathers these sayings, he writes, is to say that the companions of the maymanah are the people of Paradise and the companions of the mash'amah are the people of the Fire. He supports it from Surah al-Waqi'ah: the companions of the right among thornless lote trees, in 56:27 and 56:28, and the companions of the left in scorching wind and scalding water, in 56:41 and 56:42, and, he adds, whatever is like these.",
+            "bn": "চারটি ব্যাখ্যার পর কুরতুবী কথা বলেন নিজের ভাষায়, কুলতু, অর্থাৎ আমি বলি, এই শব্দ দিয়ে। তিনি লেখেন, এসব কথাকে একসঙ্গে বাঁধে এই কথা: আসহাবুল মাইমানাহ জান্নাতবাসী, আর আসহাবুল মাশআমাহ জাহান্নামবাসী। এর সমর্থনে তিনি আনেন সূরা ওয়াকিআ। ৫৬:২৭ ও ৫৬:২৮ আয়াতে ডান দিকের দল কাঁটাহীন বরই গাছের মাঝে। ৫৬:৪১ ও ৫৬:৪২ আয়াতে বাম দিকের দল উত্তপ্ত হাওয়া আর ফুটন্ত পানির মধ্যে। সঙ্গে যোগ করেন, এবং এ ধরনের আরও যা আছে।"
+          },
+          {
+            "en": "Notice what his proof assumes. The verses he cites use other words, al-yamin and ash-shimal, not maymanah and mash'amah. His joining therefore treats the two pairs as names for the same two companies. Surah al-Waqi'ah itself uses both pairs: maymanah and mash'amah at 56:8 and 56:9, yamin and shimal at 56:27 and 56:41. The article on 56:41 left the link between those names open, because the notes it drew on did not make it. On the present verse the commentators do make it, as the next section shows.",
+            "bn": "তাঁর দলিলটি একটা কথা ধরে নেয়, সেটা খেয়াল করুন। যে আয়াতগুলো তিনি আনেন, সেখানে শব্দ আলাদা: আল-ইয়ামীন আর আশ-শিমাল, মাইমানাহ আর মাশআমাহ নয়। তাই তাঁর এক করার পদ্ধতি দুই জোড়া শব্দকে একই দুই দলের নাম হিসেবে ধরে। সূরা ওয়াকিআ নিজেও দুই জোড়াই ব্যবহার করে। ৫৬:৮ ও ৫৬:৯ আয়াতে মাইমানাহ ও মাশআমাহ, আর ৫৬:২৭ ও ৫৬:৪১ আয়াতে ইয়ামীন ও শিমাল। ৫৬:৪১ আয়াতের প্রবন্ধ এই দুই নামের সম্পর্ক খোলা রেখেছিল, কারণ সেখানকার উৎসগুলো তা বলেনি। বর্তমান আয়াতে তাফসীরকারেরা সম্পর্কটা টানেন, পরের অংশে তা দেখা যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Side, Two Names",
+          "bn": "এক দিক, দুই নাম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the name with the other word in a single clause: that is, ashab ash-shimal, the companions of the left. The English abridgment of his commentary heads the passage the companions of the left hand and their recompense, and runs this verse straight into the next. At-Tabari does the same at greater length. They are the companions of the shimal on the Day of Resurrection, he says, those who are taken toward the left. For both, the mash'amah of this verse means the shimal, the left.",
+            "bn": "ইবন কাসীর নামটির ব্যাখ্যা দেন অন্য শব্দটি দিয়ে, এক বাক্যাংশে: অর্থাৎ আসহাবুশ শিমাল, বাম দিকের দল। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এ অংশের শিরোনাম দেয় বাম হাতের দল ও তাদের প্রতিদান, আর এ আয়াতকে সরাসরি পরের আয়াতের সঙ্গে জুড়ে দেয়। তাবারীও একই কাজ করেন, একটু বিস্তারে। তিনি বলেন, তারা কিয়ামতের দিন শিমালের দল, যাদের নিয়ে যাওয়া হবে বাম দিকে। দুজনের কাছেই এ আয়াতের মাশআমাহ মানে শিমাল, বাম দিক।"
+          },
+          {
+            "en": "At-Tabari then adds that he has already explained the meaning of mash'amah, and why the left is called by that name, in an earlier place, so that he need not repeat it here. That earlier passage is not in the text fetched for this verse. This article therefore does not supply his explanation, since anything said in his name about it would be a guess. What the fetched line does give is enough for the point: he reads the word through the side of the left, and he places the scene on the Day of Resurrection.",
+            "bn": "তাবারী এরপর জানান, মাশআমাহ শব্দের অর্থ কী, আর বাম দিককে কেন এই নামে ডাকা হয়, তা তিনি আগেই এক জায়গায় ব্যাখ্যা করেছেন। তাই এখানে আর ফিরিয়ে বলার দরকার নেই। সেই আগের আলোচনা এ আয়াতের জন্য সংগ্রহ করা লেখায় নেই। তাই এ প্রবন্ধ তাঁর সেই ব্যাখ্যা নিজে থেকে বসিয়ে দেয় না। তাঁর নামে সে বিষয়ে কিছু বললে তা হতো অনুমান। সংগৃহীত লাইনটি যা দেয়, তা এই কথার জন্য যথেষ্ট: শব্দটিকে তিনি পড়েন বাম দিকের অর্থে, আর দৃশ্যটিকে রাখেন কিয়ামতের দিনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Led Away to the Left",
+          "bn": "বাম দিকে নিয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and al-Muyassar both describe the left as a movement. At-Tabari speaks of those who are taken toward the left on the Day of Resurrection. Al-Muyassar finishes the road: they are those who are taken, on the Day of Resurrection, toward the left, to the Fire. In these two readings the left is neither a hand nor an omen but a direction of travel, and the direction has an end. The name of the company is the name of the way it is led.",
+            "bn": "তাবারী আর মুয়াসসার দুজনেই বাম দিককে দেখান এক চলাচল হিসেবে। তাবারী বলেন তাদের কথা, যাদের কিয়ামতের দিন নিয়ে যাওয়া হবে বাম দিকে। মুয়াসসার পথটা শেষ পর্যন্ত টেনে নেয়: তারা সেই লোক, কিয়ামতের দিন যাদের নিয়ে যাওয়া হবে বাম দিকে, জাহান্নামের দিকে। এই দুই পাঠে বাম দিক কোনো হাত নয়, কোনো অশুভও নয়। এ এক চলার দিক, আর সেই দিকের একটা শেষ আছে। দলের নাম আসলে সেই পথের নাম, যে পথে তাদের নিয়ে যাওয়া হয়।"
+          },
+          {
+            "en": "The surah has spoken of roads before. In 90:10 Allah says, We showed him the two ways, and in 90:11, he has not attempted the steep pass; those verses have their own articles to come. Read together, the surah sets two journeys side by side. One is offered in this life and can be declined. The other is the way a person is led on that Day. The sentence then completes itself in 90:20: over them is a fire closed in. The article on 90:17 has treated that word.",
+            "bn": "এ সূরা আগেও পথের কথা বলেছে। ৯০:১০ আয়াতে আল্লাহ বলেন, আমি তাকে দুটি পথ দেখিয়েছি। ৯০:১১ আয়াতে বলেন, সে দুর্গম গিরিপথে ঢোকেনি। ওই আয়াতগুলোর আলোচনা আসবে তাদের নিজেদের প্রবন্ধে। একসঙ্গে পড়লে সূরাটি দুটি যাত্রা পাশাপাশি রাখে। একটির ডাক আসে এই জীবনে, আর তা ফিরিয়ে দেওয়া যায়। অন্যটি সেই পথ, যে পথে মানুষকে সেদিন নিয়ে যাওয়া হবে। তারপর ৯০:২০ আয়াতে বাক্যটি পূর্ণ হয়: তাদের উপর থাকবে অবরুদ্ধ আগুন। সে শব্দের আলোচনা ৯০:১৭ আয়াতের প্রবন্ধে এসে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Files Leave Out",
+          "bn": "যা উৎসে মেলে না"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it. The narrations Ibn Kathir brings in this passage belong to the verses before it, on freeing a slave, on giving to kin and on mercy, not to this verse. No occasion of revelation is given for the verse in these sources. Al-Baghawi's note repeats the verse and adds nothing. Ma'arif al-Qur'an closes its commentary on the surah after 90:17 and does not discuss this verse.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি। এ অংশে ইবন কাসীর যেসব বর্ণনা আনেন, তা আগের আয়াতগুলোর, এ আয়াতের নয়: দাস মুক্ত করা, আত্মীয়কে দান করা আর দয়া নিয়ে। এসব উৎসে আয়াতটির কোনো শানে নুযূলও নেই। বাগাভীর আলোচনায় শুধু আয়াতটি উদ্ধৃত, এর বেশি কিছু নেই। মাআরিফুল কুরআন সূরাটির তাফসীর শেষ করে ৯০:১৭ আয়াতের পরেই, এ আয়াত নিয়ে কিছু বলে না।"
+          },
+          {
+            "en": "That leaves the verse's own contribution narrow and exact. It names a company, gives the one thing that put them there, and gives their side a name. The commentators disagree about how wide the signs are and about why the left is called mash'amah, and al-Qurtubi and al-Muyassar name the end of this company plainly as the Fire, as 90:20 does in the Qur'an's own words. Everything beyond that, the description of the Fire, the fate of particular people and the reasons behind each refusal, the verse does not say, and this article does not supply.",
+            "bn": "তাহলে আয়াতটির নিজের অবদান সংকীর্ণ, কিন্তু নিখুঁত। এটি একটি দলের নাম বলে, কোন একটি জিনিস তাদের সেখানে পৌঁছে দিয়েছে তা বলে, আর তাদের দিকটার নাম দেয়। আয়াত কতটা প্রশস্ত অর্থে, আর বাম দিককে কেন মাশআমাহ বলা হয়, এ নিয়ে তাফসীরকারদের মত আলাদা। তবে কুরতুবী আর মুয়াসসার এ দলের শেষ ঠিকানা স্পষ্ট করে বলেন: জাহান্নাম। ৯০:২০ আয়াতও কুরআনের নিজের ভাষায় একই কথা বলে। এর বাইরের সব কথা, যেমন আগুনের বিবরণ, নির্দিষ্ট মানুষের পরিণতি, কিংবা প্রতিটি অস্বীকারের পেছনের কারণ, আয়াতটি বলে না। এ প্রবন্ধও তা নিজে থেকে যোগ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Description, Not a Sorting",
+          "bn": "বর্ণনা, বাছাইয়ের অধিকার নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a company in the Hereafter and the refusal that marks it. It names no person, tribe or community, and it licenses nothing against any living person or community. Who belongs to which company is known to Allah and settled on the Day the verse describes; the sorting is not handed to any reader. To use the verse as a label for a neighbour turns it upside down, since the surah around it asks its reader to make the climb himself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি আখিরাতের একটি দলের বর্ণনা দেয়, আর সেই অস্বীকারের কথা বলে যা তাদের চিহ্ন। এটি কোনো মানুষ, গোত্র বা সম্প্রদায়ের নাম নেয় না। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। কে কোন দলে, তা আল্লাহ জানেন, আর তার মীমাংসা হবে সেই দিনে, যার বর্ণনা আয়াতটি দেয়। এই বাছাইয়ের ভার কোনো পাঠকের হাতে দেওয়া হয়নি। প্রতিবেশীর গায়ে লেবেল লাগাতে আয়াতটি ব্যবহার করা মানে একে উল্টে দেওয়া। কারণ আশপাশের পুরো সূরা পাঠককে বলছে, গিরিপথে নিজে উঠুন।"
+          },
+          {
+            "en": "The surah opens with an oath in 90:1 and soon shows a man who thinks no one has power over him and no one has seen him, in 90:5 and 90:7. It ends with two companies. Read slowly, 90:19 is less a picture of others than a question about the signs that have reached me. On the wider reading they are proofs, marks and arguments in scriptures and messengers; on the narrower, the Qur'an itself. On either reading, the verse I am reading now is one of those signs.",
+            "bn": "সূরাটি শুরু হয় ৯০:১ আয়াতের এক শপথ দিয়ে। এরপর ৯০:৫ ও ৯০:৭ আয়াতে দেখা যায় এমন এক মানুষকে, যে ভাবে তার উপর কারও ক্ষমতা নেই, আর কেউ তাকে দেখেনি। শেষ হয় দুই দলের কথা দিয়ে। ধীরে পড়লে ৯০:১৯ অন্যদের ছবি যতটা, তার চেয়ে বেশি এক প্রশ্ন: যে আয়াতগুলো আমার কাছে পৌঁছেছে, সেগুলোর কী হলো? প্রশস্ত পাঠে তা কিতাব ও রাসূলদের মাধ্যমে আসা প্রমাণ, নিশানা আর যুক্তি। সংকীর্ণ পাঠে তা কুরআন নিজেই। যে পাঠই ধরি, এই মুহূর্তে যে আয়াত আমি পড়ছি, সেটিও ওই আয়াতগুলোরই একটি।"
+          }
+        ]
+      }
+    ]
   }
 });
