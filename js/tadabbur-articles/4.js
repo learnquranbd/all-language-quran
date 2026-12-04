@@ -327,6 +327,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "Those Who Stand Watching",
+          "bn": "যারা দাঁড়িয়ে দেখে"
+        },
+        "p": [
+          {
+            "en": "Wa-idha hadara al-qismata ulu al-qurba wa-l-yatama wa-l-masakin: and when relatives, orphans and the poor are present at the division. Thirteen Arabic words, set between 4:7, which gives men and women alike a share of what parents and close relatives leave, and 4:9, which tells guardians to fear for other people's weak children as for their own. The shares come in 4:11 and 4:12. Before any fraction is named, the Qur'an turns to those in the room who will receive none.",
+            "bn": "ওয়া ইযা হাদারাল কিসমাতা উলুল কুরবা ওয়াল ইয়াতামা ওয়াল মাসাকীন: আর বণ্টনের সময় যখন আত্মীয়, ইয়াতীম ও মিসকীন উপস্থিত হয়। আরবিতে তেরোটি শব্দ। আগের আয়াত ৪:৭ বলেছে, মা-বাবা ও নিকটাত্মীয়ের রেখে যাওয়া সম্পদে পুরুষেরও অংশ আছে, নারীরও। পরের আয়াত ৪:৯ অভিভাবকদের সতর্ক করে: নিজের দুর্বল সন্তানের জন্য যেমন ভয় হয়, অন্যের সন্তানের বেলায়ও যেন তেমন ভয় থাকে। অংশগুলোর হিসাব আসবে ৪:১১ ও ৪:১২ আয়াতে। কোনো ভগ্নাংশের নাম নেওয়ার আগেই কুরআন তাকায় ঘরের সেই মানুষগুলোর দিকে, যারা কিছুই পাবে না।"
+          },
+          {
+            "en": "Who are they? As-Sa'di reads ulu al-qurba as relatives who do not inherit, and draws it from the word al-qisma itself: the estate is divided among the heirs, so these relatives must be others. Al-Baghawi and Ibn Kathir say the same. Ma'arif al-Qur'an notes that the rule of nearer kin excluding the farther leaves exactly such people disappointed. The Muyassar describes the orphans as children whose fathers died before they came of age, and the poor as those without enough for their need.",
+            "bn": "এরা কারা? সা'দী বলেন, উলুল কুরবা মানে এমন আত্মীয়, যারা ওয়ারিশ নয়। প্রমাণ তিনি নেন 'আল-কিসমা' শব্দ থেকেই: ওয়ারিশদের মধ্যেই তো মাল ভাগ হচ্ছে, কাজেই এখানে যে আত্মীয়দের কথা, তারা অন্য কেউ। বাগাভী ও ইবন কাসীরও একই কথা বলেন। মাআরিফুল কুরআন মনে করিয়ে দেয়, কাছের আত্মীয় দূরের আত্মীয়কে বাদ দেয়, এই নিয়মেই এমন মানুষগুলো হতাশ হয়ে পড়ে। মুয়াসসারের ব্যাখ্যায় ইয়াতীম হলো সেই শিশু, যার বাবা তার বালেগ হওয়ার আগেই মারা গেছেন। আর মিসকীন সেই মানুষ, যার প্রয়োজন মেটানোর মতো সম্বল নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Give From It, Then Speak",
+          "bn": "সেখান থেকে দিন, তারপর বলুন"
+        },
+        "p": [
+          {
+            "en": "Fa-rzuquhum minhu: then provide for them from it. Al-Baghawi glosses the verb as irdakhu, give them a modest portion, and places it before the division, as does the Muyassar. At-Tabari records two ways of taking the word. Those who followed Ibn 'Abbas and Sa'id ibn Jubayr took it as give them from it. 'Abida as-Salmani and Ibn Sirin took it as feed them from it, and acted on that, as a later section shows.",
+            "bn": "ফারযুকূহুম মিনহু: তবে সেখান থেকে তাদের রিজিক দাও। বাগাভী ক্রিয়াটির অর্থ করেন 'ইরদাখূ', অর্থাৎ তাদের অল্প কিছু দিয়ে দাও, আর সময়টা ধরেন বণ্টনের আগে। মুয়াসসারও তাই বলে। শব্দটা দুইভাবে বোঝা হয়েছে, তাবারী দুটোই উল্লেখ করেন। যারা ইবন আব্বাস (রাঃ) ও সাঈদ ইবন জুবাইরের মত নিয়েছেন, তাদের কাছে এর অর্থ: সেখান থেকে তাদের কিছু দাও। আর আবীদা সালমানী ও ইবন সীরীন বুঝেছেন: সেখান থেকে তাদের খাওয়াও। নিজেরাও তাঁরা সেভাবে আমল করেছেন, পরের এক অংশে তা আসবে।"
+          },
+          {
+            "en": "Then: wa-qulu lahum qawlan ma'rufa, and speak to them a fitting word. Al-Qurtubi gathers what it might be. Sa'id ibn Jubayr: they are told, take, and may it be blessed for you. An unnamed view: say with the gift, I wish it were more. Another: a gift needs no apology, but if nothing is given, then at least a gracious word and some excuse. At-Tabari says it is to pray good for them; the Muyassar, a good word, neither coarse nor ugly.",
+            "bn": "তারপর: ওয়া কূলূ লাহুম কাওলাম মা'রূফা, আর তাদের সঙ্গে ভালো কথা বলো। কথাটা কেমন হতে পারে, কুরতুবী কয়েকটি মত একসঙ্গে আনেন। সাঈদ ইবন জুবাইর বলেন, তাদের বলা হবে: নিন, আল্লাহ এতে বরকত দিন। নামহীন এক মতে, দানের সঙ্গে বলা হবে: আরও বেশি দিতে পারলে ভালো লাগত। আরেক মত বলে, কিছু দিলে আর অজুহাতের দরকার নেই। কিন্তু কিছুই দেওয়া না গেলে অন্তত সুন্দর একটা কথা আর খানিকটা ওজর পেশ চাই। তাবারী বলেন, ভালো কথা মানে তাদের জন্য কল্যাণের দোয়া করা। মুয়াসসার বলে: ভালো কথা, যাতে রূঢ়তা নেই, কদর্যতা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still in Force, or Lifted?",
+          "bn": "এখনো বহাল, নাকি রহিত?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens his comment with the question that dominates this verse: is its ruling standing (muhkam) or abrogated (mansukh)? The first answer is that it stands. Ibn 'Abbas, through 'Ikrima, said it is muhkama and not abrogated; through Miqsam, that it is standing and acted upon. At-Tabari reports the same from Ibrahim an-Nakha'i and ash-Sha'bi, from az-Zuhri, and from al-Hasan, who added: it is firm, but people became miserly and grasping. Al-Baghawi lists Ibn 'Abbas, ash-Sha'bi, an-Nakha'i and az-Zuhri on this side.",
+            "bn": "তাবারী আলোচনা শুরু করেন সেই প্রশ্ন দিয়ে, যা এ আয়াতের পুরো আলোচনাজুড়ে ছড়িয়ে আছে: এর বিধান কি বহাল (মুহকাম), নাকি রহিত (মানসূখ)? প্রথম জবাব হলো, বহাল। ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) বলেছেন, আয়াতটি মুহকাম, মানসূখ নয়। মিকসামের সূত্রে বলেছেন, এটা প্রতিষ্ঠিত, এর ওপর আমল হয়। তাবারী একই কথা আনেন ইবরাহীম নাখঈ ও শা'বী থেকে, যুহরী থেকে, আর হাসান বসরী থেকে। হাসান সঙ্গে যোগ করেন: আয়াত তো বহাল, কিন্তু মানুষ কৃপণ আর লোভী হয়ে গেছে। বাগাভীও এই পক্ষে ইবন আব্বাস (রাঃ), শা'বী, নাখঈ ও যুহরীর নাম নেন।"
+          },
+          {
+            "en": "The second answer is that it was abrogated. Sa'id ibn al-Musayyib said it came before the fixed shares, and when they came it was abrogated; in Malik's report from him, by the inheritances and the bequest. Abu Malik said the inheritance verse abrogated it, ad-Dahhak that the inheritances did. Ibn 'Abbas is reported on this side too, through other chains; through al-'Awfi, in at-Tabari and Ibn Kathir: this was before the shares came down, and then Allah gave every rightful person his right.",
+            "bn": "দ্বিতীয় জবাব: আয়াতটি রহিত হয়ে গেছে। সাঈদ ইবনুল মুসাইয়্যিব বলেন, নির্ধারিত অংশ আর মিরাস বণ্টনের বিধান আসার আগে এটা ছিল। অংশগুলো আসার পর এটা রহিত হয়। ইমাম মালিক তাঁর থেকে যে বর্ণনা দেন, তাতে আছে: মিরাস আর অসিয়তের বিধান একে রহিত করেছে। আবু মালিক বলেন, মিরাসের আয়াত একে রহিত করেছে। দাহহাকও বলেন, মিরাসের বিধানই একে রহিত করেছে। ভিন্ন সূত্রে ইবন আব্বাস (রাঃ)-ও এই পক্ষে বর্ণিত। তাবারী ও ইবন কাসীরে আওফীর সূত্রে আছে: এটা ছিল ফারায়েয নাজিল হওয়ার আগে, তারপর আল্লাহ প্রত্যেক হকদারকে তার হক দিয়ে দিয়েছেন।"
+          },
+          {
+            "en": "Ibn Kathir names more on this side, among them 'Ikrima, al-Qasim ibn Muhammad and Zayd ibn Aslam, and calls it the position of the majority of jurists and of the four imams and their followers. Al-Qurtubi judges the first view sounder: the verse confirms the heirs' right to their shares while encouraging them to share with those present who have none. Both answers are early, both are traced to Ibn 'Abbas himself, and this article does not choose between them.",
+            "bn": "রহিত হওয়ার পক্ষে ইবন কাসীর আরও নাম আনেন, যেমন ইকরিমা, কাসিম ইবন মুহাম্মাদ ও যায়দ ইবন আসলাম। তিনি বলেন, অধিকাংশ ফকীহ, চারজন ইমাম ও তাঁদের অনুসারীদের মত এটাই। কুরতুবী প্রথম মতকে বেশি সঠিক বলেন। তাঁর যুক্তি: আয়াতটি ওয়ারিশদের অংশের হক মেনে নিয়েই উপস্থিত যাদের কোনো অংশ নেই, তাদের শরিক করতে উৎসাহ দেয়। দুটো মতই প্রথম যুগের, আর দুটোই খোদ ইবন আব্বাস (রাঃ)-এর দিকে সম্পৃক্ত। এ লেখা এর কোনোটির পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Kinds of Guardian",
+          "bn": "দুই রকম অভিভাবক"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari records Ibn 'Abbas's view twice. One report (4576), from 'Ikrima, is brief: it is muhkama and not abrogated. The other (2759), from Sa'id ibn Jubayr, is given here whole: 'Some people claim that this verse was abrogated. No, by Allah, it was not abrogated; but it is among what people have taken lightly. There are two guardians: a guardian who inherits, and that is the one who provides; and a guardian who does not inherit, and that is the one who speaks in a fitting way. He says: it is not in my power to give it to you.'",
+            "bn": "ইবন আব্বাস (রাঃ)-এর মত বুখারী দুই জায়গায় এনেছেন। ইকরিমার সূত্রে একটি বর্ণনা (৪৫৭৬) সংক্ষিপ্ত: আয়াতটি মুহকাম, মানসূখ নয়। সাঈদ ইবন জুবাইরের সূত্রে অন্যটি (২৭৫৯) পুরোটা এখানে দেওয়া হলো: 'কিছু লোক দাবি করে, এই আয়াত রহিত হয়ে গেছে। না, আল্লাহর কসম, রহিত হয়নি। বরং মানুষ এটাকে হালকাভাবে নিয়েছে। অভিভাবক দুই রকম। একজন অভিভাবক ওয়ারিশ, সে-ই রিজিক দেবে। আরেকজন অভিভাবক ওয়ারিশ নয়, সে ভালো কথা বলবে। সে বলবে: তোমাকে দেওয়ার এখতিয়ার আমার নেই।'"
+          },
+          {
+            "en": "These are the words of Ibn 'Abbas, a Companion's reading, not words of the Prophet ﷺ; al-Bukhari includes both in his Sahih. None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it. The reading splits the verse's two commands between two people. The one who owns a share gives from it. The one who only manages another's share, such as an orphan's guardian, cannot give, and owes a kind word instead. At-Tabari has the same from Sa'id ibn Jubayr.",
+            "bn": "এগুলো ইবন আব্বাস (রাঃ)-এর কথা, আয়াত সম্পর্কে একজন সাহাবীর বুঝ। নবী ﷺ-এর বাণী নয়। বুখারী দুটো বর্ণনাই তাঁর সহীহ গ্রন্থে রেখেছেন। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই নবী ﷺ-এর কোনো হাদীস আয়াতের সঙ্গে জোড়েনি। ইবন আব্বাসের (রাঃ) এই ব্যাখ্যা আয়াতের দুই আদেশকে দুজন মানুষের মধ্যে ভাগ করে দেয়। যার নিজের অংশ আছে, সে তা থেকে দেবে। আর যে শুধু অন্যের অংশ দেখাশোনা করে, যেমন ইয়াতীমের অভিভাবক, সে দিতে পারে না। তার দায় একটা সুন্দর কথা। তাবারী সাঈদ ইবন জুবাইরের নিজের ভাষাতেও একই ভাগ বর্ণনা করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read as a Last Will",
+          "bn": "অসিয়ত হিসেবে পড়া"
+        },
+        "p": [
+          {
+            "en": "A third view keeps the verse standing but turns it to the dying man dividing his wealth by bequest, not to the heirs. Al-Qasim ibn Muhammad reported that 'Abd Allah ibn 'Abd ar-Rahman ibn Abi Bakr divided his father's estate while 'A'isha was alive, left no poor person or relative in the house without a gift, and recited this verse. Ibn 'Abbas, told of it, said: he did not get it right; that is not his to do; this is for the bequest, meaning the dying man should bequeath to them.",
+            "bn": "তৃতীয় এক মত আয়াতকে বহাল রাখে, তবে এর লক্ষ্য বদলে দেয়। এ মতে আয়াতের সম্বোধন ওয়ারিশদের প্রতি নয়, মৃত্যুপথযাত্রী সেই মানুষের প্রতি, যে অসিয়তের মাধ্যমে নিজের সম্পদ ভাগ করছে। কাসিম ইবন মুহাম্মাদ বর্ণনা করেন, আয়েশা (রাঃ) তখনো জীবিত, এ সময় আবদুল্লাহ ইবন আবদুর রহমান ইবন আবী বকর তাঁর বাবার মিরাস ভাগ করেন। ঘরের কোনো মিসকীন বা আত্মীয়কে তিনি খালি হাতে ফেরাননি, আর এই আয়াত তিলাওয়াত করেন। কাসিম কথাটা ইবন আব্বাস (রাঃ)-কে জানালে তিনি বলেন: সে ঠিক করেনি, এটা তার কাজ নয়। এ আয়াত অসিয়তের ব্যাপারে, অর্থাৎ মৃত ব্যক্তি নিজেই তাদের জন্য অসিয়ত করে যাবে।"
+          },
+          {
+            "en": "Sa'id ibn al-Musayyib is also reported saying the man was told to bequeath from his third to his kin, and Ibn Zayd said the division here is the bequest. At-Tabari chooses this reading. The verse is not abrogated, he says; it means a bequest for the testator's non-inheriting kin, while the orphans and the poor are given a fitting word. He compares 2:180, where a bequest to parents and relatives is prescribed for whoever leaves wealth.",
+            "bn": "সাঈদ ইবনুল মুসাইয়্যিব থেকেও বর্ণিত আছে, মানুষটিকে আদেশ করা হয়েছে, নিজের এক-তৃতীয়াংশ থেকে আত্মীয়দের জন্য অসিয়ত করতে। ইবন যায়দ বলেন, এখানে বণ্টন মানে অসিয়ত। তাবারী এই ব্যাখ্যাই গ্রহণ করেন। তাঁর মতে আয়াতটি রহিত নয়। এর অর্থ, অসিয়তকারী তার সেই আত্মীয়দের জন্য অসিয়ত করবে, যারা ওয়ারিশ নয়। আর ইয়াতীম ও মিসকীনদের সঙ্গে বলবে ভালো কথা। তিনি তুলনা টানেন ২:১৮০ আয়াতের সঙ্গে, যেখানে সম্পদ রেখে যাওয়া ব্যক্তির ওপর মা-বাবা ও আত্মীয়দের জন্য অসিয়ত বিধিবদ্ধ করা হয়েছে।"
+          },
+          {
+            "en": "His reason is a rule he applies throughout: no ruling may be called abrogated unless the two rulings cancel each other and cannot stand together in any way, or a binding proof says so; here neither holds. Ibn Kathir calls this choice very strange and open to objection; the meaning, he says, is the division of an inheritance, as al-'Awfi reported from Ibn 'Abbas. Al-Qurtubi says the bequest reading fits a time when bequest was obligatory, before the inheritance verse, and keeps the first reading.",
+            "bn": "তাঁর যুক্তি এমন এক নীতি, যা তিনি সব জায়গায় খাটান: দুটি বিধান যদি একে অন্যকে নাকচ না করে, কোনোভাবেই একসঙ্গে টিকতে না পারে, কিংবা মেনে নিতেই হয় এমন কোনো দলিল না থাকে, তবে কোনো বিধানকে রহিত বলা যায় না। তাঁর বিচারে এখানে এর কোনোটাই নেই। ইবন কাসীর এই মতকে বলেন 'খুবই অদ্ভুত', আর বলেন, এতে আপত্তির জায়গা আছে। তাঁর মতে অর্থ হলো মিরাস বণ্টন, যেমনটা আওফী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেছেন। কুরতুবী বলেন, অসিয়তের এই ব্যাখ্যা খাটে সেই সময়ে, যখন অসিয়ত ফরজ ছিল আর মিরাসের আয়াত তখনো নাজিল হয়নি। তিনি প্রথম ব্যাখ্যাতেই থাকেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Binding Duty or Open Hand",
+          "bn": "বাধ্যতামূলক, নাকি খোলা হাতের দান"
+        },
+        "p": [
+          {
+            "en": "Those who hold the verse standing then divide again: duty or recommendation? Mujahid said it is a duty on the people of the inheritance, as far as their souls are willing. Ibn Kathir reports that it is obligatory from Ibn Mas'ud, Abu Musa, 'Abd ar-Rahman ibn Abi Bakr, ash-Sha'bi, al-Hasan, Ibn Sirin, Sa'id ibn Jubayr, an-Nakha'i, 'Ata', az-Zuhri and others. Al-Qurtubi notes that a group held it a binding obligation, a view relayed by Ibn 'Atiyya and al-Qushayri. Ma'arif al-Qur'an calls it a moral obligation, given voluntarily.",
+            "bn": "আয়াতকে যারা বহাল মানেন, তাঁরা আবার দুই ভাগ: এই দান কি ওয়াজিব, নাকি মুস্তাহাব? মুজাহিদ বলেন, মিরাসের মালিকদের ওপর এটা ওয়াজিব, যতটুকু তাদের মন খুশি হয়ে দেয়। ইবন কাসীর ওয়াজিব হওয়ার মত বর্ণনা করেন ইবন মাসঊদ, আবু মূসা, আবদুর রহমান ইবন আবী বকর, শা'বী, হাসান, ইবন সীরীন, সাঈদ ইবন জুবাইর, নাখঈ, আতা, যুহরী প্রমুখ থেকে। কুরতুবী জানান, একদল একে ফরজ পর্যায়ের দায় বলেছে, ইবন আতিয়্যা ও কুশাইরী এই মত উল্লেখ করেছেন। মাআরিফুল কুরআনের ভাষায় এটা নৈতিক দায়, যা দিতে হয় স্বেচ্ছায়।"
+          },
+          {
+            "en": "Others read it as recommended. An-Nahhas, quoted by al-Qurtubi, calls this the best said on the verse: an encouragement to do good and to thank Allah. Al-Baghawi calls it the most fitting view, and the Muyassar gives it as recommended. Al-Qurtubi calls it correct, with a reason: a duty would make it an entitlement in the estate, a share known for one side and unknown for the other, which runs against wisdom and breeds quarrels and broken ties. Both sides have their names; neither is settled here.",
+            "bn": "অন্যরা একে মুস্তাহাব ধরেন। কুরতুবী নাহহাসের কথা উদ্ধৃত করেন: আয়াত সম্পর্কে যত কথা বলা হয়েছে, এটাই সবচেয়ে উত্তম। অর্থাৎ এ হলো ভালো কাজে উৎসাহ আর আল্লাহর শোকর আদায়ের আহ্বান। বাগাভী বলেন, সবচেয়ে সংগত মত হলো এটা মুস্তাহাব, বাধ্যতামূলক নয়। মুয়াসসারও একে মুস্তাহাব হিসেবেই উল্লেখ করে। কুরতুবী এই মতকে সঠিক বলেন এবং কারণও দেখান। এটা ফরজ হলে মিরাসে তাদের একটা হক তৈরি হতো। এক পক্ষের অংশ জানা, অন্য পক্ষের অজানা। এটা হিকমতের পরিপন্থী, আর ঝগড়া ও সম্পর্কচ্ছেদের কারণ। দুই পক্ষেরই নাম আছে। এখানে কোনোটির মীমাংসা করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Heirs Are Small",
+          "bn": "ওয়ারিশ যখন ছোট"
+        },
+        "p": [
+          {
+            "en": "Suppose some heirs are children. At-Tabari records a split among those who held the gift due from heirs. One group said the guardian of a child's wealth may give nothing from it, since none of it is his. Sa'id ibn Jubayr: if the heirs are grown, they give; if small, their guardian says, I do not own this wealth, it is the children's. Al-Baghawi gives this from Ibn 'Abbas and others, and as-Suddi supplies the guardian's words: your right is a right, your kinship is kinship, and when they grow up they will know your right.",
+            "bn": "ধরা যাক, ওয়ারিশদের কেউ কেউ শিশু। ওয়ারিশদের ওপর দান জরুরি, এমন মত যারা পোষণ করেন, তাবারী জানান তাঁদের মধ্যেও এখানে মতভেদ আছে। একটি দল বলেন, শিশুর মালের অভিভাবক সেখান থেকে কিছুই দিতে পারেন না, কারণ এর কিছুই তাঁর নয়। সাঈদ ইবন জুবাইর সোজা ভাষায় বলেন: ওয়ারিশরা বড় হলে তারা দেবে। ছোট হলে অভিভাবক বলবেন, এ মালের মালিক আমি নই, এটা শিশুদের। বাগাভী এ মত আনেন ইবন আব্বাস (রাঃ) ও অন্যদের থেকে। আর সুদ্দী অভিভাবকের মুখের কথাটা পুরো দেন: আপনাদের হক সত্যিই হক, আত্মীয়তাও সত্যিই আত্মীয়তা। ওরা বড় হলে আপনাদের হক চিনবে।"
+          },
+          {
+            "en": "Others said the gift is owed from children's and adults' wealth alike, the guardian giving for the small. Ibn Sirin reports that 'Abida as-Salmani, in charge of a bequest, or in another wording dividing orphans' inheritance, had a sheep slaughtered and food made for the people of this verse, and said: were it not for this verse, this would have been from my own wealth. Ibn Sirin did the same. Ma'arif al-Qur'an takes the other line: gifts come from adult heirs' own shares, not minors' or absent heirs'.",
+            "bn": "অন্যরা বলেন, শিশু-বড় সবার মাল থেকেই এই দান প্রাপ্য। ওয়ারিশরা ছোট হলে তাদের অভিভাবকই দেবেন। ইবন সীরীন বর্ণনা করেন, আবীদা সালমানী একটি অসিয়তের দায়িত্বে ছিলেন, আরেক বর্ণনায় তিনি ইয়াতীমদের মিরাস ভাগ করছিলেন। তিনি একটা ছাগল জবাই করিয়ে 'এই আয়াতের লোকদের' জন্য খাবার তৈরি করান। তারপর বলেন: এই আয়াত না থাকলে এটা আমার নিজের মাল থেকে হতো। পরে ইবন সীরীনও তেমনটাই করেন। মাআরিফুল কুরআন অন্য পথ ধরে: দান আসবে প্রাপ্তবয়স্ক ওয়ারিশদের নিজেদের অংশ থেকে, নাবালেগ বা অনুপস্থিত ওয়ারিশের অংশ থেকে নয়।"
+          },
+          {
+            "en": "Reports show the verse practised. 'Urwa gave from Mus'ab's estate when it was divided. Abu Musa ordered relatives, orphans, the poor and needy neighbours given at a division. Al-Hasan said they used to give the chest, the vessels, worn clothes and things people are shy to divide. Yet the complaint came early. Sa'id ibn Jubayr said people had neglected this verse; Yahya ibn Ya'mar counted it among three standing verses people had left, with 24:58 and 49:13. Ma'arif adds that an orphaned grandson excluded from the inheritance falls within it.",
+            "bn": "বর্ণনাগুলো দেখায়, আয়াতের ওপর আমল হয়েছে। মুস'আবের মিরাস ভাগের সময় উরওয়া সেখান থেকে দান করেছিলেন। আবু মূসা আদেশ দিয়েছিলেন, মিরাস ভাগের সময় আত্মীয়, ইয়াতীম, মিসকীন আর গরিব প্রতিবেশীদের দিতে হবে। হাসান বলেন, লোকে দিত সিন্দুক, বাসনপত্র, পুরোনো কাপড়, আর এমন জিনিস যা ভাগ করতে সংকোচ লাগে। তবু অভিযোগও উঠেছে শুরুর দিকেই। সাঈদ ইবন জুবাইর বলেন, মানুষ এ আয়াত ভুলে বসেছে। ইয়াহইয়া ইবন ইয়া'মার বলেন, তিনটি বহাল আয়াত মানুষ ছেড়ে দিয়েছে: এটি, ২৪:৫৮ আর ৪৯:১৩। মাআরিফুল কুরআন যোগ করে, মিরাস থেকে বাদ পড়া ইয়াতীম নাতিও এর আওতায় পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearts That Watch the Sharing",
+          "bn": "ভাগের দিকে চেয়ে থাকা মন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di calls this one of Allah's fine rulings that mend hearts. The wealth came to the heirs without labour or strain, he says, while those present look at it and their hearts reach for it; so mend their feelings with what does not harm you and benefits them. Ibn Kathir draws the scene: they see this one take, and this one, and this one, while they despair of anything, so Allah, the Kind and Merciful, ordered something given them as kindness, charity and a setting of their brokenness.",
+            "bn": "সা'দী একে বলেন আল্লাহর সুন্দর ও মহান বিধানগুলোর একটি, যা ভাঙা মন জোড়া লাগায়। তিনি বলেন, এ সম্পদ ওয়ারিশদের হাতে এসেছে কোনো খাটুনি বা কষ্ট ছাড়াই। অথচ উপস্থিত মানুষগুলোর চোখ সেদিকে, মন সেদিকে টানছে। তাই যা আপনার ক্ষতি করে না অথচ তাদের উপকারে আসে, তা দিয়ে তাদের মন রক্ষা করুন। ইবন কাসীরও একই দৃশ্য আঁকেন: তারা দেখছে, এ নিচ্ছে, ও নিচ্ছে, সে-ও নিচ্ছে, আর নিজেরা কিছু পাওয়ার আশা ছেড়ে দিয়েছে। তাই দয়াময় ও পরম করুণাময় আল্লাহ তাদের কিছু দেওয়ার আদেশ দিয়েছেন, তাদের প্রতি সদাচার, সদকা আর ভাঙা মনের মেরামত হিসেবে।"
+          },
+          {
+            "en": "As-Sa'di widens it: whoever watches what has come into your hands should be given what is easy. He cites a hadith al-Bukhari records (5460) from Abu Hurayra, a general teaching not tied to this verse: 'When the servant of one of you brings him his food, if he does not seat him with him, let him hand him a mouthful or two, or a morsel or two, for he has borne its heat and its preparation.' Ibn Kathir points to 6:141, give its due on harvest day, and to the garden owners of 68:17 to 68:24, who set out in secret so that no poor person would enter.",
+            "bn": "সা'দী কথাটাকে আরও বড় পরিসরে নিয়ে যান: আপনার হাতে যা এসেছে, তার দিকে যে তাকিয়ে আছে, তাকে সহজে যা দেওয়া যায় দিন। এখানে তিনি একটি হাদীস আনেন, যা বুখারী (৫৪৬০) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেছেন। এটা সাধারণ শিক্ষা, এ আয়াতের সঙ্গে যুক্ত নয়: 'তোমাদের কারও খাদেম যখন তার খাবার নিয়ে আসে, সে যদি তাকে নিজের সঙ্গে না বসায়, তবে যেন তার হাতে এক-দুই গ্রাস বা এক-দুই লোকমা তুলে দেয়। কারণ এর তাপ আর রান্নার কষ্ট সে-ই সয়েছে।' ইবন কাসীর ৬:১৪১ আয়াতের দিকে ইঙ্গিত করেন, ফসল তোলার দিনে তার হক আদায় করো। আর ৬৮:১৭ থেকে ৬৮:২৪ আয়াতের সেই বাগানমালিকদের কথা আনেন, যারা চুপিসারে রওনা দিয়েছিল, যাতে কোনো মিসকীন ঢুকতে না পারে।"
+          },
+          {
+            "en": "Two items are mentioned only: a saying on charity and wealth with which Ibn Kathir closes, given without source or grading, and a custom of the Companions with first fruits that as-Sa'di relates without a source. Neither is quoted or built on here. And plainly: the verse names relatives, orphans and the poor to guard their dignity, not to make them a class to be pitied or spoken down to, and it licenses no one to treat them as lesser. The warning to those who consume orphans' wealth follows in 4:10.",
+            "bn": "দুটি বিষয় শুধু উল্লেখ করা হলো। ইবন কাসীর শেষে সদকা আর সম্পদ নিয়ে একটি উক্তি আনেন, কোনো সূত্র বা মান উল্লেখ না করে। সা'দীও কোনো সূত্র ছাড়া প্রথম ফল নিয়ে সাহাবীদের একটি রীতির কথা বলেন। এ দুটোর কোনোটি এখানে উদ্ধৃত হয়নি, এর ওপর কিছু দাঁড় করানোও হয়নি। আরেকটা কথা সোজাসুজি বলা দরকার। আয়াতটি আত্মীয়, ইয়াতীম ও মিসকীনের নাম নিয়েছে তাদের মর্যাদা রক্ষার জন্য। তাদের করুণার পাত্র বা হেয় করে কথা বলার মতো কোনো শ্রেণি বানানোর জন্য নয়। তাদের ছোট করে দেখার অনুমতি এ আয়াত কাউকে দেয় না। ইয়াতীমের মাল যারা গ্রাস করে, তাদের প্রতি সতর্কবাণী আসছে ৪:১০ আয়াতে।"
+          }
+        ]
+      }
+    ]
+  },
   "4:10": {
     "sections": [
       {

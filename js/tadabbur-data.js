@@ -42263,6 +42263,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "An orphan's wealth is a trust, not a supply; taking it unjustly is eating fire, so keep their share whole, divide estates fairly, and account for every coin.",
     "lessonBn": "এতিমের সম্পদ আমানত, ভোগের ভান্ডার নয়। অন্যায়ভাবে তা নেওয়া মানে আগুন খাওয়া। তাই তার অংশ অক্ষত রাখুন, মিরাস ন্যায্যভাবে ভাগ করুন, আর প্রতিটি পয়সার হিসাব দিন।"
+  },
+  "4:8": {
+    "reflectionEn": "An estate is being divided. The heirs know they have shares, appointed by Allah. But others have come into the room too: a relative who inherits nothing, a child whose father is gone, someone who has very little. They watch each heir take a portion, and they will leave with nothing unless someone thinks of them. The verse thinks of them first: give them something from it, and speak to them well. Where the heirs are children, some say the guardian cannot give what is not his, and then the kind word carries the whole weight. Either way, nobody should walk out of that room feeling invisible. What came to me without my own effort: did I share any of it, or count it behind a closed door?",
+    "reflectionBn": "একটা মিরাস ভাগ হচ্ছে। ওয়ারিশরা জানেন, তাদের প্রত্যেকের অংশ আল্লাহ নির্ধারিত করে দিয়েছেন। কিন্তু ঘরে আরও কিছু মানুষ এসেছে। এমন আত্মীয়, যে কিছুই পায় না। এমন শিশু, যার বাবা নেই। এমন কেউ, যার হাতে প্রায় কিছুই নেই। তারা দেখছে একে একে সবাই নিজের ভাগ নিয়ে যাচ্ছে। কেউ তাদের কথা না ভাবলে তারা খালি হাতে ফিরবে। আয়াতটি আগেই তাদের কথা ভেবেছে: সেখান থেকে তাদের কিছু দিন, আর তাদের সঙ্গে ভালো কথা বলুন। ওয়ারিশরা শিশু হলে, কারও কারও মতে, অভিভাবক পরের মাল থেকে দিতে পারেন না। তখন পুরো দায়টা বইতে হয় সুন্দর কথাকেই। যেভাবেই হোক, সে ঘর থেকে কেউ যেন এই অনুভূতি নিয়ে না বেরোয় যে তাকে কেউ দেখেনি। যা আমার কোনো খাটুনি ছাড়াই আমার হাতে এসেছে, তার কিছু কি আমি ভাগ করেছি, নাকি দরজা বন্ধ করে গুনেছি?",
+    "pointsEn": [
+      "When something came to me that I had not worked for, did I think about who else was in the room?",
+      "Who in my family or on my street watches others receive while they receive nothing, and have I ever really noticed them?",
+      "When I truly cannot give, do my words still leave the person their dignity, or only a refusal and a hurt?",
+      "Have I ever divided or moved something quietly so that people in need would not see it?",
+      "When I give to someone poorer than me, do I give as one doing a favour from above, or in a way that leaves them whole?"
+    ],
+    "pointsBn": [
+      "খাটুনি ছাড়া যখন কিছু আমার হাতে এসেছে, তখন কি ভেবেছি ঘরে আর কে কে আছে?",
+      "আমার পরিবারে বা পাড়ায় কে আছে, যে অন্যদের পেতে দেখে অথচ নিজে কিছু পায় না? তাকে কি কখনো সত্যিই খেয়াল করেছি?",
+      "সত্যিই যখন দিতে পারি না, তখন আমার কথা কি মানুষটার সম্মান বাঁচিয়ে রাখে, নাকি শুধু একটা না আর একটা কষ্ট নিয়ে সে ফেরে?",
+      "অভাবী মানুষ যেন দেখতে না পায়, সে জন্য কি কখনো চুপিচুপি কিছু ভাগ করেছি বা সরিয়ে ফেলেছি?",
+      "আমার চেয়ে গরিব কাউকে দেওয়ার সময় কি উপর থেকে দয়া দেখানোর ভঙ্গিতে দিই, নাকি এমনভাবে দিই যাতে তার মাথা উঁচু থাকে?"
+    ],
+    "lessonEn": "When wealth is shared out and people with no share are present, give them something from it, and if you cannot, send them away with words that honour them.",
+    "lessonBn": "সম্পদ ভাগের সময় যাদের কোনো অংশ নেই তারা উপস্থিত থাকলে তাদের কিছু দিন, আর দিতে না পারলে এমন কথায় বিদায় দিন যাতে তাদের সম্মান থাকে।"
   }
 };
 
