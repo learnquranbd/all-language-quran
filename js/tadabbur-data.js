@@ -42563,6 +42563,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Two promises call to you every day: Satan's, which ends in delusion, and Allah's, which is true. Let your deeds answer the One who never breaks His word.",
     "lessonBn": "প্রতিদিন দুটি প্রতিশ্রুতি আপনাকে ডাকে: শয়তানেরটা শেষ হয় ছলনায়, আর আল্লাহরটা সত্য। আপনার আমল যেন সাড়া দেয় তাঁকেই, যিনি কখনো ওয়াদা ভাঙেন না।"
+  },
+  "4:132": {
+    "reflectionEn": "One sentence comes three times in two verses: to Allah belongs whatever is in the heavens and whatever is on the earth. The third time it ends with a quiet line: and sufficient is Allah as the One to whom affairs are handed. A human trustee can fail in three ways: he does not know enough, he is not strong enough, or he does not judge well. None of these touches Allah. So the verse asks what I am still carrying as though it were mine alone: a child's future, a debt, a job, a fear about tomorrow. All of it already belongs to Him. Do I hand it over, and then do my part without the weight of pretending to own it?",
+    "reflectionBn": "দুই আয়াতের ভেতরে একই বাক্য তিনবার আসে: আসমানে যা আছে আর যমীনে যা আছে, সব আল্লাহরই। তৃতীয়বার বাক্যটা শেষ হয় শান্ত এক কথায়: কার্যনির্বাহক হিসেবে আল্লাহই যথেষ্ট। মানুষের মধ্যে যার হাতে দায়িত্ব দেওয়া হয়, সে তিনভাবে ব্যর্থ হতে পারে। হয় সে যথেষ্ট জানে না, নয়তো তার সামর্থ্যে কুলায় না, নয়তো সে ঠিক বিচার করতে পারে না। আল্লাহর বেলায় এর কোনোটাই খাটে না। তাই আয়াতটা জিজ্ঞেস করে, কোন বোঝা আমি এখনো একা নিজের ভেবে বয়ে বেড়াচ্ছি? সন্তানের ভবিষ্যৎ, কোনো ঋণ, চাকরি, কালকের দুশ্চিন্তা। সবই তো আগে থেকেই তাঁর। আমি কি তা তাঁর হাতে ছেড়ে দিই, তারপর মালিক সাজার ভার ছাড়াই নিজের কাজটুকু করে যাই?",
+    "pointsEn": [
+      "What am I carrying this week as though its outcome depended on me alone?",
+      "When I say my house, my children, my savings, do I remember first whose they are?",
+      "Whom do I lean on most when things go wrong, and has that reliance quietly taken the place of reliance on Allah?",
+      "Where am I someone else's trustee, and am I falling short in knowledge, in strength or in judgement?",
+      "Which worry could I hand to Allah tonight in a plain du'a, and then do my part without dread?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন বোঝা আমি এমনভাবে বইছি, যেন তার ফল শুধু আমার উপরেই নির্ভর করে?",
+      "আমার বাড়ি, আমার সন্তান, আমার সঞ্চয়, এ কথা বলার সময় কি আগে মনে পড়ে এগুলো আসলে কার?",
+      "বিপদে পড়লে আমি সবচেয়ে বেশি কার উপর ভর দিই? সেই ভরসা কি চুপিচুপি আল্লাহর উপর ভরসার জায়গা দখল করে নিয়েছে?",
+      "কোথায় আমি অন্যের আমানতের দায়িত্বে আছি? সেখানে জ্ঞানে, সামর্থ্যে নাকি বিচারে আমার ঘাটতি থেকে যাচ্ছে?",
+      "কোন দুশ্চিন্তাটা আজ রাতে সাদামাটা এক দোয়ায় আল্লাহর হাতে তুলে দিতে পারি, তারপর ভয় ছাড়া নিজের কাজটুকু করতে পারি?"
+    ],
+    "lessonEn": "Everything in the heavens and the earth is already Allah's; hand your affairs to Him as your Guardian, rely on no one in His place, and do your part without dread.",
+    "lessonBn": "আসমান ও যমীনের সবকিছু আগে থেকেই আল্লাহর। নিজের সব কাজ অভিভাবক হিসেবে তাঁর হাতে সঁপে দিন, তাঁর জায়গায় আর কারও উপর ভরসা করবেন না, আর ভয় ছাড়া নিজের দায়িত্বটুকু পালন করুন।"
   }
 };
 

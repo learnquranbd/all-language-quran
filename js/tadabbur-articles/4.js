@@ -8235,6 +8235,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:132": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Third Time It Is Said",
+          "bn": "একই ঘোষণা, তৃতীয়বার"
+        },
+        "p": [
+          {
+            "en": "Wa-lillahi ma fi as-samawati wa ma fi al-ard, wa kafa bi-llahi wakila: and to Allah belongs whatever is in the heavens and whatever is on the earth, and sufficient is Allah as Wakil, He to whom affairs are entrusted. The verse is ten Arabic words long. Its first half is a sentence the reader has just met twice in 4:131, once before the charge to fear Allah and once after the words if you disbelieve. Here it comes a third time, and now it closes on a different name.",
+            "bn": "ওয়া লিল্লাহি মা ফিস সামাওয়াতি ওয়া মা ফিল আরদ, ওয়া কাফা বিল্লাহি ওয়াকীলা: আসমানে যা আছে আর যমীনে যা আছে সব আল্লাহরই, আর ওয়াকীল হিসেবে আল্লাহই যথেষ্ট। ওয়াকীল মানে যাঁর হাতে কাজের ভার সঁপে দেওয়া হয়। আয়াতটি মাত্র দশটি আরবি শব্দের। এর প্রথম অংশ পাঠক একটু আগেই ৪:১৩১ আয়াতে দুবার শুনে এসেছেন। একবার আল্লাহকে ভয় করার আদেশের আগে, আরেকবার 'যদি তোমরা কুফরি কর' কথাটার পরে। এখানে বাক্যটা আসছে তৃতীয়বার, আর এবার শেষ হচ্ছে আল্লাহর ভিন্ন এক গুণবাচক নামে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the passage in sequence. After stating rules of conduct concerning women and orphans, it says, the text reminds of the reward promised to those who keep them and the warning for those who break them, which it calls the Qur'an's usual style. Those rules ran from 4:127 to 4:130, ending with spouses who part and the promise that Allah will enrich each from His plenty. The present verse stands just after them, and 4:133 follows with His power to replace one people with others.",
+            "bn": "মাআরিফুল কুরআন অংশটিকে পড়ে আগের-পরের ধারায়। তার ভাষায়, নারী ও ইয়াতীমদের সঙ্গে আচরণের বিধান দেওয়ার পর এখানে মনে করিয়ে দেওয়া হচ্ছে, যারা সেগুলো মানবে তাদের জন্য পুরস্কারের ওয়াদা আছে, আর যারা ভাঙবে তাদের জন্য সতর্কবাণী। এটাকেই সে কুরআনের চিরাচরিত রীতি বলে। বিধানগুলো চলেছে ৪:১২৭ থেকে ৪:১৩০ পর্যন্ত, শেষ হয়েছে স্বামী-স্ত্রীর বিচ্ছেদ আর আল্লাহ আপন প্রাচুর্য থেকে দুজনকেই অভাবমুক্ত করবেন, এই ওয়াদায়। আমাদের আয়াতটি ঠিক তার পরে। আর ৪:১৩৩ এসে বলে, তিনি চাইলে একটি জাতিকে সরিয়ে আরেকটি জাতি আনতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Say It Again?",
+          "bn": "আবার কেন বলা হলো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari first explains the verse itself. To Allah belongs the dominion of all that the heavens and the earth contain; He stands over all of it and keeps it all; knowledge of nothing in it escapes Him, and keeping and managing it does not weary Him. That verb for wearying, ya'uduhu, appears too in Ayat al-Kursi, 2:255. He then gives Qatada's explanation through his own chain, report 10675 in his commentary: sufficient is Allah as Wakil means as a guardian, hafiz.",
+            "bn": "তাবারী আগে আয়াতটির অর্থ খুলে বলেন। আসমান ও যমীন যা কিছু ধারণ করে আছে, তার সবকিছুর মালিকানা আল্লাহর। তিনিই সবকিছুর তত্ত্বাবধায়ক, সবকিছুর রক্ষক। এর কোনো কিছুর খবর তাঁর অজানা থাকে না, আর এসব রক্ষা করা ও পরিচালনা করা তাঁকে ক্লান্ত করে না। ক্লান্ত করার জন্য যে ক্রিয়াটি তিনি ব্যবহার করেন, ইয়াউদুহু, আয়াতুল কুরসিতেও (২:২৫৫) সেটিই আছে। এরপর তিনি নিজের সনদে কাতাদার ব্যাখ্যা আনেন, তাঁর তাফসীরে বর্ণনা নম্বর ১০৬৭৫: 'ওয়াকীল হিসেবে আল্লাহই যথেষ্ট' মানে রক্ষক হিসেবে, হাফীয।"
+          },
+          {
+            "en": "Then he raises the objection himself. Why repeat to Allah belongs whatever is in the heavens and the earth in two verses, one straight after the other? His answer is that the two reports differ in meaning. In one, the report concerns creation's need of its Maker and the Maker's freedom from need of it. In the other, it concerns the Maker keeping it, knowing it and managing it. The same words of ownership carry two different messages, and so they are said twice.",
+            "bn": "তারপর আপত্তিটা তিনি নিজেই তোলেন। পরপর দুই আয়াতে 'আসমান ও যমীনে যা আছে সব আল্লাহরই' কথাটা বারবার কেন? তাঁর জবাব, দুই জায়গার খবরের অর্থ আলাদা। এক আয়াতে কথা হচ্ছে সৃষ্টি তার স্রষ্টার কতটা মুখাপেক্ষী আর স্রষ্টা তার থেকে কতটা অমুখাপেক্ষী, তা নিয়ে। অন্য আয়াতে কথা হচ্ছে স্রষ্টা কীভাবে তাকে রক্ষা করেন, তার খবর রাখেন আর তাকে পরিচালনা করেন, তা নিয়ে। মালিকানার একই শব্দ দুটি ভিন্ন বার্তা বহন করছে, তাই দুবার বলা।"
+          },
+          {
+            "en": "He presses a second objection: why not end one verse with both names, and Allah is Free of need, Praiseworthy, and sufficient is Allah as Wakil? His reply is about fit. The verse that closes with Free of need and Praiseworthy contains what suits a closing of richness and praise, and nothing that suits a closing of keeping and management. So the sentence of ownership is said again, to give the second name a ground of its own. For at-Tabari each ending needs its own statement of ownership to stand on.",
+            "bn": "এরপর তিনি দ্বিতীয় আপত্তি তোলেন। একটি আয়াতেই দুটো নাম একসঙ্গে বলে দিলে কী হতো, 'আল্লাহ অভাবমুক্ত, প্রশংসিত, আর ওয়াকীল হিসেবে আল্লাহই যথেষ্ট'? তাঁর জবাব মানানসই হওয়া নিয়ে। যে আয়াত 'অভাবমুক্ত, প্রশংসিত' দিয়ে শেষ হয়েছে, তার ভেতরের কথাগুলো ঐশ্বর্য ও প্রশংসার সমাপ্তির সঙ্গেই মেলে। রক্ষা আর পরিচালনার সমাপ্তির সঙ্গে মেলে এমন কিছু সেখানে নেই। তাই মালিকানার বাক্যটা আবার বলা হয়েছে, যাতে দ্বিতীয় নামটা নিজের ভিত পায়। তাবারীর কাছে প্রতিটি সমাপ্তির নিচে মালিকানার আলাদা ঘোষণা দরকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Emphasis, or Three Lessons",
+          "bn": "জোর দেওয়া, নাকি তিন শিক্ষা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi asks the same question, what is the benefit of this repetition, and gives two answers without choosing between them. The first: it is repeated for emphasis, so that servants take notice and look at what is in His dominion and kingdom, and see that He is free of need of all the worlds. The second: it is repeated for distinct benefits. On that reading the three sentences are not one idea said more loudly but three ideas, each resting on the same fact.",
+            "bn": "কুরতুবীও একই প্রশ্ন করেন, এই পুনরাবৃত্তির ফায়দা কী? তিনি দুটি জবাব দেন, কোনোটিকে অন্যটির উপর প্রাধান্য দেন না। প্রথম জবাব: জোর দেওয়ার জন্য বারবার বলা, যাতে বান্দারা সজাগ হয়, তাঁর রাজত্ব ও মালিকানায় কী আছে তা চেয়ে দেখে, আর বোঝে যে তিনি গোটা জগতের অমুখাপেক্ষী। দ্বিতীয় জবাব: আলাদা আলাদা ফায়দার জন্য বলা। এ পাঠে তিনটি বাক্য একই কথা জোরে বলা নয়। তিনটি আলাদা কথা, যার প্রতিটি একই সত্যের উপর দাঁড়িয়ে।"
+          },
+          {
+            "en": "He spells the three out. The first tells that Allah enriches each from His plenty, the promise of 4:130, because to Him belongs what is in the heavens and the earth and His treasuries do not run out. The second follows the charge to fear Him: if you disbelieve, He is free of need of you, for the same reason. The third makes known His keeping of His creation and His management of them, in the words sufficient is Allah as Wakil, again because all of it is His.",
+            "bn": "তিনটি তিনি আলাদা করে দেখান। প্রথমটি জানায়, আল্লাহ আপন প্রাচুর্য থেকে প্রত্যেককে অভাবমুক্ত করেন, যা ৪:১৩০ আয়াতের ওয়াদা। কারণ আসমান ও যমীনের সব তাঁর, তাঁর ভান্ডার কখনো ফুরায় না। দ্বিতীয়টি আসে তাকওয়ার আদেশের পরে: তোমরা কুফরি করলে তিনি তোমাদের মুখাপেক্ষী নন, কারণ সেই একই। তৃতীয়টি জানিয়ে দেয়, তিনি নিজের সৃষ্টিকে রক্ষা করেন ও পরিচালনা করেন। সে কথাই আছে 'ওয়াকীল হিসেবে আল্লাহই যথেষ্ট' অংশে, আবারও এই কারণে যে সবকিছু তাঁরই।"
+          },
+          {
+            "en": "Al-Baghawi also gives each occurrence its own face, but reads them as three instructions. The first: all is His and He counsels you to fear Him, so accept His counsel. The second: all is His, He is the Free of need and the dominion is His, so ask of Him whatever you seek. The third: all is His, so take Him as your Wakil and rely on no one else. Ma'arif al-Qur'an speaks of three shades of meaning; the passage available here names two, His limitless power of creation and His freedom from need.",
+            "bn": "বাগাভীও প্রতিটি উচ্চারণকে আলাদা অর্থ দেন, তবে পড়েন তিনটি নির্দেশ হিসেবে। প্রথমটি: সব তাঁর, আর তিনি তোমাদের তাকওয়ার উপদেশ দিচ্ছেন, তাই তাঁর উপদেশ মেনে নাও। দ্বিতীয়টি: সব তাঁর, তিনিই অমুখাপেক্ষী, রাজত্ব তাঁরই, তাই যা চাওয়ার তাঁর কাছেই চাও। তৃতীয়টি: সব তাঁর, তাই তাঁকেই ওয়াকীল বানাও, আর কারও উপর ভরসা কোরো না। মাআরিফুল কুরআন তিন রকম অর্থের কথা বলে। এখানে পাওয়া অংশে দুটির নাম আছে: সৃষ্টিতে তাঁর সীমাহীন ক্ষমতা আর তাঁর অমুখাপেক্ষিতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guardian, Witness, Defender",
+          "bn": "রক্ষক, সাক্ষী, আশ্রয়দাতা"
+        },
+        "p": [
+          {
+            "en": "What does Wakil mean here? The commentators give several answers, and they are worth keeping apart. Qatada, as at-Tabari reports him, says hafiz: a guardian who keeps what is in his charge. Al-Baghawi relays from Ikrima, from Ibn Abbas, that it means a witness that within the heavens and the earth there are servants, 'abid. He then adds a second reading, introduced with the words it is said: a protector who wards off harm and grants refuge, dafi'an wa mujiran.",
+            "bn": "এখানে ওয়াকীল মানে কী? তাফসীরকারেরা একাধিক জবাব দেন, আর সেগুলো আলাদা করে রাখাই ভালো। তাবারীর বর্ণনায় কাতাদা বলেন হাফীয: যে রক্ষক তার দায়িত্বে থাকা জিনিস আগলে রাখে। বাগাভী ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন, এর অর্থ সাক্ষী, এ কথার সাক্ষী যে আসমান ও যমীনে আছে বান্দারা, আবীদ। তারপর 'বলা হয়' কথাটি দিয়ে তিনি আরেকটি অর্থ যোগ করেন: যিনি বিপদ ঠেকান এবং আশ্রয় দেন, দাফিআন ওয়া মুজীরান।"
+          },
+          {
+            "en": "Ibn Kathir explains the phrase this way: He is the One who stands over every soul with what it has earned, the Watcher and Witness over all things. The Muyassar, in its plain style, says that He is sufficient as the One who undertakes the affairs of His creation and keeps them. Al-Qurtubi points to a detail of wording: the verse says ma, whatever, and not man, whoever, because it speaks of all kinds together, and in the heavens and the earth are beings that reason and beings that do not.",
+            "bn": "ইবন কাসীর কথাটার ব্যাখ্যা দেন এভাবে: তিনি প্রত্যেক প্রাণের উপর তার উপার্জন নিয়ে দণ্ডায়মান, সবকিছুর উপর পাহারাদার ও সাক্ষী। মুয়াসসার সাদামাটা ভাষায় বলে, সৃষ্টির সব কাজের দায়িত্ব নেওয়া আর তা রক্ষা করার জন্য তিনিই যথেষ্ট। কুরতুবী শব্দচয়নের একটা দিকে নজর দেন। আয়াতে বলা হয়েছে 'মা', অর্থাৎ যা কিছু, 'মান' অর্থাৎ যে কেউ নয়। কারণ এখানে সব শ্রেণিকে একসঙ্গে ধরা হয়েছে, আর আসমান ও যমীনে বুদ্ধিসম্পন্ন সৃষ্টিও আছে, বুদ্ধিহীন সৃষ্টিও আছে।"
+          },
+          {
+            "en": "Read together, the answers face two ways. Keeping, defending and undertaking affairs face towards care: the one handed the matter keeps it safe. Witnessing, and standing over each soul with what it earned, face towards account: the one in charge also sees what is done. The verse does not make the reader choose. Whoever entrusts his affairs to Allah entrusts them to One who protects and who also sees, and that is at once a comfort and a call to care in what one does.",
+            "bn": "জবাবগুলো পাশাপাশি রাখলে দুই দিক দেখা যায়। রক্ষা করা, বিপদ ঠেকানো, কাজের দায়িত্ব নেওয়া, এগুলো যত্নের দিক। যাঁর হাতে বিষয়টা দেওয়া হলো, তিনি তা নিরাপদে রাখেন। সাক্ষী থাকা আর প্রত্যেক প্রাণের উপার্জনের উপর দাঁড়িয়ে থাকা হিসাবের দিক। যিনি দায়িত্বে আছেন, তিনি যা করা হয় তা দেখেনও। আয়াত পাঠককে এর একটা বেছে নিতে বলে না। যে নিজের কাজ আল্লাহর হাতে সঁপে দেয়, সে এমন সত্তার হাতে দেয় যিনি রক্ষাও করেন, দেখেনও। এতে সান্ত্বনা আছে, নিজের কাজে সাবধান হওয়ার ডাকও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Makes a Trustee Enough",
+          "bn": "যে অভিভাবক সত্যিই যথেষ্ট"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws out why the verse can say sufficient. Wakil, he explains, means the knower who carries out the management of things according to wisdom. That belongs to the completeness of trusteeship, because trusteeship requires knowledge of what is entrusted, the strength and power to carry it out and manage it, and that the management be done with wisdom and for the good. Whatever falls short in any of these is a shortcoming in the trustee, and Allah is free of every shortcoming.",
+            "bn": "আয়াত কেন 'যথেষ্ট' বলতে পারে, সা'দী তা খুলে দেখান। তাঁর ব্যাখ্যায় ওয়াকীল সেই সত্তা, যিনি জানেন এবং হিকমতের সঙ্গে সবকিছুর ব্যবস্থাপনা চালান। এটাই পূর্ণাঙ্গ দায়িত্বশীলতা। কারণ কারও হাতে ভার নিতে হলে তিনটি জিনিস লাগে। যে বিষয়ের ভার নেওয়া হলো তার জ্ঞান, তা বাস্তবায়ন ও পরিচালনার শক্তি ও সামর্থ্য, আর সে পরিচালনা হতে হবে প্রজ্ঞা ও কল্যাণের পথে। এর যেকোনোটিতে ঘাটতি মানে ভারপ্রাপ্তেরই ঘাটতি। আর আল্লাহ সব ধরনের ঘাটতি থেকে পবিত্র।"
+          },
+          {
+            "en": "This gives the reader a test for every other place where trust is put. A doctor may know the illness but lack the power to cure it. A strong patron may have power but not know what is truly needed. A loving parent may have both and still judge badly. Every human trustee falls short somewhere, which is why leaning on people always carries a quiet fear. The verse names the One in whom none of the three is missing, and so it can end with sufficient.",
+            "bn": "এ থেকে পাঠক হাতে একটা মাপকাঠি পান। যেখানেই আমরা ভরসা রাখি, সেটা এ দিয়ে মেপে দেখা যায়। ডাক্তার রোগ চিনতে পারেন, কিন্তু সারিয়ে তোলার ক্ষমতা তাঁর হাতে নেই। প্রভাবশালী কারও ক্ষমতা আছে, কিন্তু আসল প্রয়োজনটা কী, তিনি হয়তো জানেন না। স্নেহময় বাবা-মায়ের দুটোই থাকতে পারে, তবু সিদ্ধান্তে ভুল হয়। মানুষের মধ্যে যার উপরই ভার দিই, কোথাও না কোথাও তার কমতি থাকে। তাই মানুষের উপর ভরসার ভেতরে সবসময় একটা চাপা ভয় লুকিয়ে থাকে। আয়াত এমন এক সত্তার কথা বলে, যাঁর মধ্যে তিনটির কোনোটির ঘাটতি নেই। সে কারণেই শেষে বলতে পারে: যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owner Before Trustee",
+          "bn": "আগে মালিক, তারপর অভিভাবক"
+        },
+        "p": [
+          {
+            "en": "The order of the verse matters. It does not open with trust; it opens with ownership. The One to whom affairs are handed is the One to whom they already belong. A human agent manages what belongs to someone else, and his own interest may pull against it. Here the Wakil and the Owner are the same. When a believer hands Him a worry about health, children, money or work, he is not giving away something of his own. He is returning a matter to the One whose it always was.",
+            "bn": "আয়াতের ক্রমটা লক্ষ করার মতো। শুরু ভরসা দিয়ে নয়, মালিকানা দিয়ে। যাঁর হাতে কাজের ভার দেওয়া হচ্ছে, কাজটা আগে থেকেই তাঁর। মানুষের মধ্যে যে প্রতিনিধি কাজ চালায়, সে অন্যের জিনিস সামলায়, আর তার নিজের স্বার্থ অনেক সময় উল্টো দিকে টানে। এখানে ওয়াকীল আর মালিক একই সত্তা। মুমিন যখন স্বাস্থ্য, সন্তান, টাকাপয়সা বা চাকরির দুশ্চিন্তা তাঁর হাতে তুলে দেয়, তখন সে নিজের কিছু দিয়ে দিচ্ছে না। যাঁর জিনিস চিরকাল তাঁরই ছিল, তাঁর কাছেই ফিরিয়ে দিচ্ছে।"
+          },
+          {
+            "en": "Between the second and third occurrences stand the words of 4:131, if you disbelieve. They are an address, a warning set before the listener, not a label fixed on any person or group, and this verse itself condemns no one. Al-Qurtubi reads the clause as: He has no need of you. Al-Baghawi reads the ownership after it as: He is the Free of need, so ask of Him. Either way the reader is turned back to Allah. The same ownership that leaves Him needing no one makes Him enough for whoever relies on Him.",
+            "bn": "দ্বিতীয় ও তৃতীয় উচ্চারণের মাঝখানে আছে ৪:১৩১ আয়াতের কথা: 'যদি তোমরা কুফরি কর'। এটা শ্রোতার সামনে রাখা একটা সম্বোধন ও সতর্কবাণী। কোনো ব্যক্তি বা দলের গায়ে সেঁটে দেওয়ার তকমা নয়। আর আমাদের এ আয়াত নিজে কাউকে দোষী সাব্যস্ত করে না। কুরতুবী অংশটা পড়েন এভাবে: তোমাদের প্রতি তাঁর কোনো প্রয়োজন নেই। বাগাভী এর পরের মালিকানার কথাটা পড়েন: তিনিই অমুখাপেক্ষী, তাই তাঁর কাছেই চাও। দুই পাঠেই পাঠককে ফিরিয়ে আনা হয় আল্লাহর দিকে। যে মালিকানার কারণে তাঁর কারও দরকার নেই, সেই মালিকানার কারণেই যে তাঁর উপর ভরসা করে, তার জন্য তিনি যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Parallels Ibn Kathir Lays Beside",
+          "bn": "ইবন কাসীরের টানা মিল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir comments on 4:131 to 4:134 together. Beside 4:131's if you disbelieve he sets the words of Musa (AS) to his people in 14:8: if you disbelieve, you and everyone on earth together, Allah is Free of need, Praiseworthy. He adds 64:6: so they disbelieved and turned away, and Allah had no need of them. For 4:133, the power to take people away and bring others, he cites 47:38. These parallels belong to the neighbouring verses; the present verse adds the turn towards trust.",
+            "bn": "ইবন কাসীর ৪:১৩১ থেকে ৪:১৩৪ আয়াতকে একসঙ্গে ব্যাখ্যা করেন। ৪:১৩১ আয়াতের 'যদি তোমরা কুফরি কর' কথাটার পাশে তিনি রাখেন ১৪:৮ আয়াতে মূসা (আঃ)-এর কথা, যা তিনি নিজ কওমকে বলেছিলেন: তোমরা এবং পৃথিবীর সবাই মিলে কুফরি করলেও আল্লাহ অভাবমুক্ত, প্রশংসিত। সঙ্গে আনেন ৬৪:৬: তারা কুফরি করল ও মুখ ফিরিয়ে নিল, আর আল্লাহ তাদের পরোয়া করলেন না। ৪:১৩৩ আয়াতে মানুষকে সরিয়ে অন্যদের আনার যে ক্ষমতার কথা, তার পাশে তিনি উল্লেখ করেন ৪৭:৩৮। এসব মিল পাশের আয়াতগুলোর। আমাদের আয়াতটি তার সঙ্গে যোগ করে ভরসার দিকে মোড়।"
+          },
+          {
+            "en": "None of the commentaries consulted here attaches a hadith to this verse, and none is brought in. Nor do they report a particular occasion of revelation for it; its setting is its place in the passage. Within the surah, the next verse, 4:133, addresses all people with His power to take them away and bring others, and 4:134 turns to what people want and where it is to be found. The verse on trust sits between the reminder of His freedom from need and those that follow, like a hinge.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি, তাই এখানেও কোনো হাদীস আনা হয়নি। এর নাযিলের বিশেষ কোনো প্রেক্ষাপটও তারা উল্লেখ করেনি। আয়াতের প্রেক্ষাপট তাই অংশের ভেতরে তার অবস্থান। সূরার ভেতরে পরের আয়াত ৪:১৩৩ সব মানুষকে সম্বোধন করে বলে, তিনি চাইলে তাদের সরিয়ে অন্যদের আনতে পারেন। তারপর ৪:১৩৪ মানুষ কী চায় আর তা কোথায় পাওয়া যায়, সে কথায় যায়। আল্লাহর অমুখাপেক্ষিতার কথা আর পরের আয়াতগুলোর মাঝখানে ভরসার এ আয়াতটি যেন একটা কবজা, যার উপর দুই দিক ঘোরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Handing the Matter Back",
+          "bn": "ভার ফিরিয়ে দেওয়া মালিকের হাতে"
+        },
+        "p": [
+          {
+            "en": "How does a reader live with this verse? Al-Baghawi's third reading gives the practical line: take Him as your Wakil and rely on no one else. That is not a call to do nothing. The rules just before it, on settlement, fairness between wives and the rights of orphans, all ask for effort. Trust here is what lets the effort be made without the dread of being the last guard. The person still acts, but the outcome rests with Him who knows, is able and judges well.",
+            "bn": "পাঠক এ আয়াত নিয়ে কীভাবে বাঁচবেন? বাগাভীর তৃতীয় পাঠে বাস্তব নির্দেশটা আছে: তাঁকেই ওয়াকীল বানাও, আর কারও উপর ভরসা কোরো না। এর মানে হাত গুটিয়ে বসে থাকা নয়। ঠিক আগের বিধানগুলো, আপোষ, স্ত্রীদের মধ্যে ইনসাফ, ইয়াতীমের হক, সবই চেষ্টা দাবি করে। এখানে ভরসা হলো সেই জিনিস, যা থাকলে চেষ্টা করা যায় শেষ পাহারাদার হওয়ার আতঙ্ক ছাড়া। মানুষ কাজ ঠিকই করে, কিন্তু ফলাফল থাকে তাঁর হাতে, যিনি জানেন, পারেন, আর সঠিক বিচার করেন।"
+          },
+          {
+            "en": "A small habit follows from it. When a worry arrives, it can be met with two sentences from the verse: this too is in the heavens and the earth, so it is His; and sufficient is Allah as Wakil over it. The first removes the false sense of owning it; the second removes the false sense of being alone with it. Then comes the next right step, taken calmly. What follows is not a narrated supplication, only the verse turned into words of asking.",
+            "bn": "এ থেকে ছোট একটা অভ্যাস গড়ে ওঠে। কোনো দুশ্চিন্তা এলে আয়াতের দুটি কথা দিয়ে তার মুখোমুখি হওয়া যায়। এটাও আসমান ও যমীনের ভেতরেই, তাই এটা তাঁর। আর এর উপর ওয়াকীল হিসেবে আল্লাহই যথেষ্ট। প্রথম কথাটা মালিক হওয়ার ভুল ধারণা সরিয়ে দেয়। দ্বিতীয়টা সরায় একা পড়ে থাকার ভুল ধারণা। তারপর শান্ত মনে পরের সঠিক পদক্ষেপটা নেওয়া। নিচের কথাগুলো কোনো বর্ণিত দোয়া নয়, শুধু আয়াতটাকেই চাওয়ার ভাষায় সাজানো।"
+          },
+          {
+            "en": "O Allah, to You belongs whatever is in the heavens and whatever is on the earth, and what I hold in my hands is part of it. You know what I do not know, You are able where I am not, and You manage with a wisdom I cannot see. I hand You my affairs, and I rely on no one in Your place. Be sufficient for me as Guardian, and let me do my part without the fear of losing what was always Yours.",
+            "bn": "হে আল্লাহ, আসমানে যা আছে আর যমীনে যা আছে, সব তোমার। আমার হাতে যা আছে, তাও তারই অংশ। আমি যা জানি না, তুমি তা জানো। যেখানে আমি অক্ষম, সেখানে তুমি সক্ষম। আর তুমি এমন প্রজ্ঞায় সব চালাও, যা আমার চোখে পড়ে না। আমার সব কাজ তোমার হাতে সঁপে দিলাম, তোমার জায়গায় আর কারও উপর ভরসা করি না। অভিভাবক হিসেবে তুমিই আমার জন্য যথেষ্ট হয়ে যাও। আর যা চিরকাল তোমারই ছিল, তা হারানোর ভয় ছাড়াই আমাকে আমার দায়িত্বটুকু পালন করতে দাও।"
+          }
+        ]
+      }
+    ]
+  },
   "4:134": {
     "sections": [
       {
