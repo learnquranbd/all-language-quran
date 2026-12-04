@@ -3975,6 +3975,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:79": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Oath to the Touch",
+          "bn": "শপথ থেকে স্পর্শের প্রশ্নে"
+        },
+        "p": [
+          {
+            "en": "The verse belongs to the answer of an oath. In 56:75 and 56:76 Allah swears by the setting places of the stars, an oath He calls great, if you only knew. 56:77 gives what is sworn to: this is a noble Qur'an. 56:78 places it in a kitab maknun, a guarded Book. Then come four Arabic words, la yamassuhu illa al-mutahharun: none touches it except the purified. 56:80 completes the description: a revelation from the Lord of the worlds. The word karim has its own article; here the subject is the touch.",
+            "bn": "আয়াতটি এক শপথের জবাবের অংশ। ৫৬:৭৫ ও ৫৬:৭৬ আয়াতে আল্লাহ তারকারাজির অস্ত যাওয়ার স্থানের শপথ করেন, আর বলেন, তোমরা যদি জানতে, এ এক মহা শপথ। কীসের উপর শপথ, তা আসে ৫৬:৭৭ আয়াতে: এ এক সম্মানিত কুরআন। ৫৬:৭৮ বলে, তা আছে কিতাবিম মাকনূনে, এক সুরক্ষিত কিতাবে। তারপর চারটি আরবি শব্দ: লা ইয়ামাসসুহু ইল্লাল মুতাহহারূন, পবিত্ররা ছাড়া কেউ তা স্পর্শ করে না। ৫৬:৮০ বর্ণনাটি পূর্ণ করে: জগতসমূহের রবের পক্ষ থেকে অবতীর্ণ। কারীম শব্দ নিয়ে আলাদা প্রবন্ধ আছে। এখানে আলোচনা শুধু স্পর্শ নিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi opens by naming two disputes. Is the touch real, a touch by the hand, or a touch in meaning? And who are al-mutahharun? Ma'arif al-Qur'an traces the first to the grammar of 56:78 and 56:79: the clause can describe the guarded Book just named, or the Qur'an named before it. Ibn Kathir glosses kitab maknun as a Book glorified, guarded and revered. Al-Muyassar calls it shielded and hidden from the eyes of creation, the Book that is in the hands of the angels.",
+            "bn": "কুরতুবী শুরুতেই দুটি মতভেদের কথা বলেন। স্পর্শটা কি আক্ষরিক, হাত দিয়ে ছোঁয়া, নাকি অর্থগত? আর মুতাহহারূন কারা? মাআরিফুল কুরআন প্রথম প্রশ্নের উৎস খুঁজে পায় ৫৬:৭৮ ও ৫৬:৭৯ আয়াতের বাক্যগঠনে। বাক্যাংশটি সদ্য উল্লেখিত সুরক্ষিত কিতাবের বিশেষণ হতে পারে, আবার তার আগে উল্লেখিত কুরআনেরও হতে পারে। ইবন কাসীর কিতাবিম মাকনূনের অর্থ করেন মহিমান্বিত, সুরক্ষিত ও সম্মানিত কিতাব। মুয়াসসারের ভাষায় তা সৃষ্টির চোখ থেকে আড়াল করে রাখা সুরক্ষিত কিতাব, যা আছে ফেরেশতাদের হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Scribes Who Hold the Scrolls",
+          "bn": "লিপি যাঁদের হাতে"
+        },
+        "p": [
+          {
+            "en": "Most names stand behind this reading: the purified are the angels. At-Tabari relays, through al-'Awfi's chain from Ibn 'Abbas, that when Allah wills to send down a Book the safara copy it, and none touches it but the purified, meaning the angels. Ibn Kathir, quoting a chain he credits to at-Tabari, carries a second line from Ibn 'Abbas through Sa'id ibn Jubayr: it is the Book in heaven. Sa'id ibn Jubayr's own words reach at-Tabari by three chains: the angels, and in one of them, the angels who are in heaven.",
+            "bn": "সবচেয়ে বেশি নাম যে ব্যাখ্যার পেছনে, তা হলো: পবিত্ররা মানে ফেরেশতারা। তাবারী আওফীর সূত্রে ইবন আব্বাস থেকে বর্ণনা করেন, আল্লাহ যখন কোনো কিতাব নাযিল করতে চান, সাফারা তা লিখে নেন। পবিত্ররা ছাড়া কেউ তা ছোঁয় না, অর্থাৎ ফেরেশতারা। ইবন কাসীর তাবারীর নামে একটি সনদ উদ্ধৃত করে ইবন আব্বাস থেকে আরেকটি বর্ণনা আনেন, সাঈদ ইবন জুবাইরের সূত্রে: এ হলো আসমানে থাকা কিতাব। সাঈদ ইবন জুবাইরের নিজের কথা তাবারীর কাছে পৌঁছেছে তিনটি সূত্রে। তিনি বলেন, ফেরেশতারা। একটি বর্ণনায় আছে, আসমানে যে ফেরেশতারা আছেন।"
+          },
+          {
+            "en": "Ibn Kathir lists others who said the same: Anas, Mujahid, 'Ikrimah, Sa'id ibn Jubayr, ad-Dahhak, Abu ash-Sha'tha' Jabir ibn Zayd, Abu Nahik, as-Suddi and 'Abd ar-Rahman ibn Zayd ibn Aslam. At-Tabari's chains add Abu al-'Aliyah. Al-Baghawi describes the angels as those characterised by purity, relates it from Anas, and names Qatadah among those who held it. Al-Kalbi, in al-Baghawi and al-Qurtubi, calls them the safara, noble and dutiful. As-Sa'di and al-Muyassar both open with the noble angels, whom Allah purified from defects and sins.",
+            "bn": "একই কথা যাঁরা বলেছেন, ইবন কাসীর তাঁদের নাম গোনেন: আনাস, মুজাহিদ, ইকরিমা, সাঈদ ইবন জুবাইর, দাহহাক, আবুশ শা'সা জাবির ইবন যায়দ, আবু নাহীক, সুদ্দী এবং আবদুর রহমান ইবন যায়দ ইবন আসলাম। তাবারীর সূত্রগুলোতে এ তালিকায় আবুল আলিয়াও আছেন। বাগাভী বলেন, এঁরা পবিত্রতার গুণে বিশিষ্ট ফেরেশতা। মতটি তিনি আনাস থেকে বর্ণনা করেন, আর এর ধারকদের মধ্যে কাতাদার নামও নেন। বাগাভী ও কুরতুবী দুজনেই কালবীর কথা আনেন: এঁরা সাফারা, সম্মানিত ও পুণ্যবান লেখক। সা'দী ও মুয়াসসার দুজনেই শুরু করেন সম্মানিত ফেরেশতাদের দিয়ে, যাঁদের আল্লাহ দোষত্রুটি ও গুনাহ থেকে পবিত্র রেখেছেন।"
+          },
+          {
+            "en": "Malik joined this verse to another. Al-Qurtubi reports him saying that the best he had heard on it is that it stands like the verse in 'Abasa, 80:13 to 80:16: in honoured sheets, exalted and purified, in the hands of scribes, noble and dutiful. Al-Qurtubi explains that Malik meant the purified are the angels whom that surah describes with purity. He calls all these angel readings a single view, close to Malik's choice, and relays Ibn al-'Arabi that the scrolls in the angels' hands is a possible reading and the one Malik chose.",
+            "bn": "মালিক এ আয়াতকে আরেকটি আয়াতের সঙ্গে জুড়ে দেন। কুরতুবীর বর্ণনায় তিনি বলেন, এ আয়াত নিয়ে তিনি যা শুনেছেন তার মধ্যে সবচেয়ে ভালো কথা হলো, এটি সূরা আবাসার ৮০:১৩ থেকে ৮০:১৬ আয়াতের মতো: সম্মানিত সহীফায়, যা উচ্চ ও পবিত্র, এমন লেখকদের হাতে যাঁরা সম্মানিত ও পুণ্যবান। কুরতুবী ব্যাখ্যা দেন, মালিকের উদ্দেশ্য হলো পবিত্ররা সেই ফেরেশতা, সূরা আবাসা যাঁদের পবিত্রতার গুণে বর্ণনা করেছে। ফেরেশতা-কেন্দ্রিক সব ব্যাখ্যাকে তিনি একটিই মত বলেন, মালিকের পছন্দের কাছাকাছি। ইবনুল আরাবীর কথাও তিনি আনেন: ফেরেশতাদের হাতের সহীফা অর্থ নেওয়া সম্ভব, আর মালিক এটাই বেছে নিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Widening the Circle of Purity",
+          "bn": "পবিত্রদের পরিধি বাড়ে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave it there. He records 'Ikrimah twice: once saying the angels, and once, by another chain, saying the bearers of the Torah and the Injil, which at-Tabari files as a separate view. A third view takes the purified to be all who have been cleansed of sins, such as the angels and the messengers. For it he gives Abu al-'Aliyah, who said, not you, you people of sins. Ibn Kathir carries the same words from him. So Abu al-'Aliyah, too, stands under two headings.",
+            "bn": "তাবারী এখানেই থামেন না। ইকরিমার দুটি বর্ণনা তিনি আনেন। একটিতে ইকরিমা বলেন ফেরেশতারা, আরেক সূত্রে বলেন তাওরাত ও ইঞ্জিলের বাহকেরা। শেষেরটিকে তাবারী আলাদা মত হিসেবে রাখেন। তৃতীয় মত হলো, পবিত্র মানে যাঁরা গুনাহ থেকে পবিত্র হয়েছেন, যেমন ফেরেশতা ও রাসূলগণ। এর পক্ষে তিনি আনেন আবুল আলিয়ার কথা: তোমরা নও, তোমরা তো গুনাহগার। ইবন কাসীরও তাঁর এই কথা উদ্ধৃত করেন। ফলে আবুল আলিয়ার নামও দুই মতের তালিকায় পাওয়া যায়।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, spells the view out. The angels, prophets and messengers who bring it from Allah are purified: Jibril who descends with it, and the messengers to whom he brings it. Some bring it down, others recite it to people, and all are pure. He then recited 80:15 and 80:16 on the scribes. Ibn Kathir gives Ibn Zayd's reason: Quraysh claimed devils brought the Qur'an down, and Allah answered as in 26:210 to 26:212. Ibn Kathir calls this a good view that does not depart from those before it.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ মতটি খুলে বলেন। যে ফেরেশতা, নবী ও রাসূলগণ আল্লাহর কাছ থেকে তা নিয়ে আসেন, তাঁরা সবাই পবিত্র। জিবরীল যিনি তা নিয়ে নামেন, তিনি পবিত্র। যে রাসূলদের কাছে তিনি তা পৌঁছান, তাঁরাও পবিত্র। একদল নিয়ে নামেন, আরেক দল মানুষের সামনে তিলাওয়াত করেন, আর উভয় দলই পবিত্র। এরপর তিনি লেখকদের নিয়ে ৮০:১৫ ও ৮০:১৬ আয়াত পড়েন। ইবন কাসীর ইবন যায়দের কারণটিও জানান। কুরাইশের কাফিররা দাবি করত, শয়তানরা এ কুরআন নিয়ে নেমেছে। আল্লাহ তার জবাব দিয়েছেন, যেমন দিয়েছেন ২৬:২১০ থেকে ২৬:২১২ আয়াতে। ইবন কাসীরের মতে কথাটি ভালো, আর আগের মতগুলোর বাইরেও যায় না।"
+          },
+          {
+            "en": "Qatadah draws a line between two places. At-Tabari has him by two chains: with Allah none touches it but the purified, while in this world it is touched by the unclean idolater, or in the other chain the unclean Magian, and the foul hypocrite. Ibn Kathir carries the second wording. Both at-Tabari and Ibn Kathir add that Ibn Mas'ud read ma yamassuhu, with ma in place of la. Al-Qurtubi, however, reports Qatadah among those who said purified from ritual impurity and filth, so his name is attached to differing views.",
+            "bn": "কাতাদা দুই জায়গার মধ্যে পার্থক্য টানেন। তাবারী দুই সূত্রে তাঁর কথা আনেন: আল্লাহর কাছে পবিত্ররা ছাড়া কেউ একে ছোঁয় না। কিন্তু দুনিয়ায় একে ছোঁয় অপবিত্র মুশরিক, অন্য সূত্রে অপবিত্র অগ্নিপূজক, আর নোংরা মুনাফিক। ইবন কাসীর দ্বিতীয় শব্দরূপটি উদ্ধৃত করেন। তাবারী ও ইবন কাসীর দুজনেই যোগ করেন, ইবন মাসউদের কিরাআতে আছে মা ইয়ামাসসুহু, লা-এর জায়গায় মা। তবে কুরতুবী কাতাদাকে রাখেন তাঁদের দলে, যাঁরা বলেছেন অপবিত্রতা ও নাপাকি থেকে পবিত্র। ফলে তাঁর নাম ভিন্ন ভিন্ন মতের সঙ্গে জড়িয়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Purified Group Singled Out",
+          "bn": "তাবারী অর্থটি সাধারণ রাখেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens his comment with his own paraphrase: none touches that guarded Book except those whom Allah has purified from sins. After the reports he states his preference. Allah gave His report about the purified in general terms and did not single out some of them over others. The angels are among the purified, the messengers and prophets are among them, and everyone purified from sins is among those excepted.",
+            "bn": "তাবারী নিজের ভাষায় ব্যাখ্যা দিয়ে আলোচনা শুরু করেন: সেই সুরক্ষিত কিতাব কেউ ছোঁয় না, কেবল তাঁরা ছাড়া, যাঁদের আল্লাহ গুনাহ থেকে পবিত্র করেছেন। বর্ণনাগুলো আনার পর তিনি নিজের পছন্দ জানান। আল্লাহ পবিত্রদের সম্পর্কে খবরটি দিয়েছেন সাধারণভাবে, কাউকে বাদ দিয়ে কাউকে আলাদা করেননি। ফেরেশতারা পবিত্রদের মধ্যে আছেন, রাসূল ও নবীগণও আছেন। আর গুনাহ থেকে পবিত্র যে কেউ, সে-ও ব্যতিক্রমের আওতায় পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Copy in Our Hands",
+          "bn": "আমাদের হাতের মুসহাফ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi runs through further readings. Some take the touch to mean the bringing down, by angel messengers to prophet messengers. Some say only the purified angels touch the Preserved Tablet. Then: it is said that the Book meant is the mushaf in our hands, and in his text this is called the more apparent. On this sense, he says, Qatadah and others said purified from ritual impurities and filth. Al-Kalbi said purified from shirk, and ar-Rabi' ibn Anas said purified from sins and wrongdoing.",
+            "bn": "কুরতুবী আরও কয়েকটি ব্যাখ্যা গুনে যান। কারও মতে স্পর্শ মানে নিয়ে নামা: ফেরেশতা রাসূলরা তা নিয়ে আসেন নবী রাসূলদের কাছে। কারও মতে লাওহে মাহফূয কেবল পবিত্র ফেরেশতারাই ছোঁন। তারপর আসে এ মত: কিতাব বলতে আমাদের হাতের মুসহাফ বোঝানো হয়েছে। তাঁর লেখায় একেই বলা হয়েছে সবচেয়ে স্পষ্ট অর্থ। এ অর্থ ধরেই, তিনি বলেন, কাতাদা ও অন্যরা বলেছেন অপবিত্রতা ও নাপাকি থেকে পবিত্র। কালবী বলেছেন শিরক থেকে পবিত্র, আর রাবী ইবন আনাস বলেছেন গুনাহ ও ভুলত্রুটি থেকে পবিত্র।"
+          },
+          {
+            "en": "Ibn Kathir reports others who said purified from janabah and hadath, and who took the Qur'an here to mean the written copy. As support they cite what Muslim relates from 'Abdullah ibn 'Umar: \"The Messenger of Allah (ﷺ) used to forbid that one should travel to the land of the enemy taking the Qur'an (with him) lest it should fall into the hands of the enemy.\" It is in Sahih Muslim but is not about this verse; it is cited only to show that the word Qur'an can name the written pages, a point al-Baghawi also makes.",
+            "bn": "ইবন কাসীর আরেক দলের কথা জানান, যাঁরা বলেছেন জানাবাত ও হাদাস থেকে পবিত্র, আর এখানে কুরআন বলতে লিখিত মুসহাফ বুঝেছেন। তাঁদের দলিল সহীহ মুসলিমে আবদুল্লাহ ইবন উমর (রাঃ)-এর বর্ণনা: \"রাসূলুল্লাহ ﷺ কুরআন সঙ্গে নিয়ে শত্রুর দেশে সফর করতে নিষেধ করতেন, এই আশঙ্কায় যে তা শত্রুর হাতে পড়তে পারে।\" বর্ণনাটি সহীহ মুসলিমের, তবে এ আয়াত নিয়ে নয়। একে আনা হয়েছে শুধু এটুকু দেখাতে যে কুরআন শব্দটি লিখিত পাতাকেও বোঝাতে পারে। বাগাভীও একই কথা বলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an names 'Ata', Tawus, Salim and Muhammad al-Baqir as holding this reading; al-Baghawi lists the first three, with al-Qasim, for the ruling drawn from it. Al-Muyassar holds the two readings side by side: none touches it but the noble angels, and none touches it but those purified from shirk, janabah and hadath. Al-Qurtubi and Ma'arif al-Qur'an also recall the account of 'Umar's sister at the time of his acceptance of Islam, in which this verse is cited over a written sheet; neither gives it a chain here.",
+            "bn": "মাআরিফুল কুরআনের মতে এ ব্যাখ্যা আতা, তাউস, সালিম ও মুহাম্মাদ বাকিরের। বাগাভী প্রথম তিনজনের সঙ্গে কাসিমের নাম নেন, তবে এ ব্যাখ্যা থেকে আসা বিধানের প্রসঙ্গে। মুয়াসসার দুই অর্থকে পাশাপাশি রাখে। সম্মানিত ফেরেশতারা ছাড়া কেউ একে ছোঁয় না, আর শিরক, জানাবাত ও হাদাস থেকে পবিত্র মানুষ ছাড়াও কেউ একে ছোঁয় না। কুরতুবী ও মাআরিফুল কুরআন উমর (রাঃ)-এর ইসলাম গ্রহণের সময়কার তাঁর বোনের ঘটনাটিও স্মরণ করে, যেখানে লিখিত পাতার প্রসঙ্গে এ আয়াত পড়া হয়েছিল। তবে এখানে কেউই এর সনদ উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Statement or Prohibition",
+          "bn": "সংবাদ, নাকি নিষেধ"
+        },
+        "p": [
+          {
+            "en": "Read of the copy in our hands, the verse raises a question of grammar, since its form is a statement. Al-Baghawi reports those who said the outward form is a negation and the meaning a prohibition. As-Sa'di reasons from the angel reading: if only the purified touch it, and the impure and the devils have no power to reach it, then the verse alerts us that only a pure person may touch the Qur'an, as the hadith has come. For this reason, he says, it was said to be a statement meaning a prohibition.",
+            "bn": "আয়াতটি যদি আমাদের হাতের মুসহাফের কথা বলে, তবে বাক্যগঠনের একটি প্রশ্ন ওঠে, কারণ বাক্যটির রূপ সংবাদের। বাগাভী তাঁদের কথা জানান, যাঁরা বলেছেন বাহ্যিক রূপ না-বাচক বিবৃতি, কিন্তু অর্থ নিষেধ। সা'দী যুক্তি দেন ফেরেশতা-অর্থ থেকে। পবিত্ররা ছাড়া কেউ যদি একে না ছোঁয়, আর নাপাক লোক ও শয়তানদের যদি একে ছোঁয়ার কোনো ক্ষমতা না থাকে, তবে আয়াতটি ইঙ্গিতে জানিয়ে দেয় যে পবিত্র ব্যক্তি ছাড়া কারও কুরআন ছোঁয়া বৈধ নয়, যেমনটা হাদীসে এসেছে। তিনি বলেন, এ কারণেই বলা হয়েছে, আয়াতটি নিষেধের অর্থে সংবাদ।"
+          },
+          {
+            "en": "Ibn al-'Arabi, in al-Qurtubi, rejects that last step. For him the verse is a statement about the Law: none touches it, lawfully, except the purified, and anything found to the contrary lies outside the Law. He denies that a statement here carries the force of a command. Al-Mahdawi, also in al-Qurtubi, allows both parsings: the verb read as an ordinary statement, or read as a prohibition in the jussive. Ma'arif al-Qur'an adds that if the clause describes the Preserved Tablet, touch is not literal and means being aware of its contents.",
+            "bn": "কুরতুবীর বর্ণনায় ইবনুল আরাবী শেষ ধাপটি মানেন না। তাঁর কাছে আয়াতটি শরীআত সম্পর্কে একটি সংবাদ: শরীআতের দৃষ্টিতে পবিত্ররা ছাড়া কেউ একে ছোঁয় না। এর বিপরীত কিছু পাওয়া গেলে তা শরীআতের বাইরে। সংবাদের রূপে আদেশের অর্থ, এ ব্যাখ্যা তিনি বাতিল করেন। কুরতুবী মাহদাভীর মতও আনেন। তিনি দুটো বিশ্লেষণই সম্ভব মনে করেন: ক্রিয়াটি সাধারণ বিবৃতি হতে পারে, আবার জাযমযুক্ত নিষেধও হতে পারে। মাআরিফুল কুরআন যোগ করে, বাক্যাংশটি যদি লাওহে মাহফূযের বিশেষণ হয়, তবে স্পর্শ আক্ষরিক নয়। তখন এর অর্থ তার বিষয়বস্তু সম্পর্কে অবগত হওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Touching the Mushaf Without Wudu'",
+          "bn": "ওজু ছাড়া মুসহাফ ছোঁয়া"
+        },
+        "p": [
+          {
+            "en": "The jurists' question follows: may a person touch the mushaf without wudu'? This article reports the positions as the fetched commentaries give them and gives no ruling of its own. Al-Qurtubi says the majority forbid it, on the strength of the hadith of 'Amr ibn Hazm, and names 'Ali, Ibn Mas'ud, Sa'd ibn Abi Waqqas, Sa'id ibn Zayd, 'Ata', az-Zuhri, an-Nakha'i, al-Hakam and Hammad, and among the jurists Malik and ash-Shafi'i. Al-Baghawi credits the prohibition to most scholars, naming Malik and ash-Shafi'i, and calls it the view of most jurists.",
+            "bn": "এবার ফকীহদের প্রশ্ন: ওজু ছাড়া মুসহাফ ছোঁয়া যায় কি? এ প্রবন্ধ সংগৃহীত তাফসীরগুলোতে যেভাবে মতগুলো এসেছে, সেভাবেই জানাচ্ছে। নিজে থেকে কোনো ফতোয়া দিচ্ছে না। কুরতুবী বলেন, অধিকাংশ আলিম আমর ইবন হাযমের হাদীসের ভিত্তিতে তা নিষেধ করেন। তিনি নাম নেন আলী, ইবন মাসউদ, সা'দ ইবন আবী ওয়াক্কাস, সাঈদ ইবন যায়দ, আতা, যুহরী, নাখাঈ, হাকাম ও হাম্মাদের, আর ফকীহদের মধ্যে মালিক ও শাফেয়ীর। বাগাভী নিষেধকে বেশিরভাগ আলিমের মত বলেন, মালিক ও শাফেয়ীর নাম নেন, আর বলেন, অধিকাংশ ফকীহর মত এটাই।"
+          },
+          {
+            "en": "The hadith of 'Amr ibn Hazm is a letter the Prophet ﷺ had written for him, said to contain a line on purity for touching the Qur'an. Ibn Kathir gives it from Malik's Muwatta', and from Abu Dawud's Marasil through az-Zuhri, who read it on a sheet kept by Abu Bakr ibn Muhammad ibn 'Amr ibn Hazm. Ibn Kathir calls this a good wijada, a written find that az-Zuhri and others read, and says such a thing should be acted upon. He adds that ad-Daraqutni gave it chains from three Companions, and that each of those chains has a weakness.",
+            "bn": "আমর ইবন হাযমের হাদীস হলো নবী ﷺ-এর পক্ষ থেকে তাঁর জন্য লেখা একটি চিঠি। বলা হয়, তাতে কুরআন ছোঁয়ার জন্য পবিত্রতা নিয়ে একটি লাইন আছে। ইবন কাসীর এটি আনেন মালিকের মুওয়াত্তা থেকে, আর আবু দাউদের মারাসীল থেকে। মারাসীলের সূত্র যুহরী, যিনি তা পড়েছিলেন আবু বকর ইবন মুহাম্মাদ ইবন আমর ইবন হাযমের কাছে রাখা একটি পাতায়। ইবন কাসীর একে বলেন উত্তম ওয়িজাদা, অর্থাৎ লিখিত অবস্থায় পাওয়া বর্ণনা, যা যুহরী ও অন্যরা পড়েছেন। তাঁর মতে এমন বর্ণনা গ্রহণ করা উচিত। তিনি আরও বলেন, দারাকুতনী তিনজন সাহাবী থেকে এর সনদ এনেছেন, আর প্রতিটি সনদেই দুর্বলতা আছে।"
+          },
+          {
+            "en": "The other side is reported too. Al-Qurtubi says the reports from Abu Hanifa differ: by the first, a person without wudu' may touch it, a view also related from some of the early generations, among them Ibn 'Abbas and ash-Sha'bi; by a second, he may touch its outside and margins but not the writing. Al-Qurtubi also relays from al-Hakam, Hammad and Dawud ibn 'Ali that carrying and touching it is no harm, so al-Hakam and Hammad appear on both sides in his text. Al-Baghawi plainly lists al-Hakam, Hammad and Abu Hanifa as permitting it.",
+            "bn": "বিপরীত মতও উল্লেখ আছে। কুরতুবী বলেন, আবু হানীফা থেকে বর্ণনা ভিন্ন ভিন্ন। এক বর্ণনায় ওজুহীন ব্যক্তি তা ছুঁতে পারে, আর এ মত পূর্বসূরিদের একদল থেকেও বর্ণিত, তাঁদের মধ্যে ইবন আব্বাস ও শা'বী। আরেক বর্ণনায় মলাট ও কিনারা ছোঁয়া যায়, লেখা অংশ নয়। কুরতুবী হাকাম, হাম্মাদ ও দাউদ ইবন আলী থেকেও বর্ণনা করেন যে তা বহন করা ও ছোঁয়ায় দোষ নেই। ফলে তাঁর লেখায় হাকাম ও হাম্মাদের নাম দুই দিকেই পাওয়া যায়। বাগাভী সরাসরি হাকাম, হাম্মাদ ও আবু হানীফাকে অনুমতির পক্ষে রাখেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an locates the disagreement elsewhere. It says the great majority and the four schools agree that purity is a condition for touching the Qur'an, and that the difference is only over whether this verse is the proof. Because the Companions differed on what the verse means, some jurists rested the ruling on the hadith reports instead. Those who need a ruling for their own practice should take it from a qualified scholar; the commentaries above are reported, not weighed.",
+            "bn": "মাআরিফুল কুরআন মতভেদের জায়গাটা দেখায় অন্যখানে। তার ভাষ্যে উম্মাহর বিপুল অংশ ও চারটি মাযহাবই একমত যে কুরআন ছোঁয়ার জন্য পবিত্রতা শর্ত। মতভেদ শুধু এ নিয়ে যে এ আয়াত সেই বিধানের দলিল কি না। আয়াতের অর্থ নিয়ে সাহাবীদের মধ্যে মতভেদ ছিল, তাই কিছু ফকীহ বিধানটিকে দাঁড় করিয়েছেন হাদীসের বর্ণনাগুলোর উপর। নিজের আমলের জন্য যাঁর ফতোয়া দরকার, তিনি যোগ্য আলিমের কাছ থেকে নেবেন। উপরের তাফসীরগুলো এখানে শুধু উদ্ধৃত হয়েছে, বিচার করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Taste Only Belief Finds",
+          "bn": "যে স্বাদ ঈমানই পায়"
+        },
+        "p": [
+          {
+            "en": "Some glosses move from the hand to the heart. Al-Farra', in Ibn Kathir and al-Baghawi, says none finds its taste and benefit except whoever believes in it; al-Qurtubi's wording adds its blessing, and he relays Ibn al-'Arabi that this was al-Bukhari's choice. Muhammad ibn al-Fudayl relays from al-Kalbi that only those who affirm Allah's oneness read it. Al-Husayn ibn al-Fadl said only those whom Allah purified from shirk and hypocrisy know its meaning, and Abu Bakr al-Warraq that only the fortunate are enabled to act on it.",
+            "bn": "কিছু ব্যাখ্যা হাত থেকে সরে যায় অন্তরের দিকে। ইবন কাসীর ও বাগাভীর বর্ণনায় ফাররা বলেন, যে এতে ঈমান এনেছে, সে ছাড়া কেউ এর স্বাদ ও উপকার পায় না। কুরতুবীর শব্দে বরকতের কথাও আছে, আর তিনি ইবনুল আরাবী থেকে জানান যে বুখারী এ অর্থই বেছে নিয়েছিলেন। মুহাম্মাদ ইবনুল ফুদাইল কালবী থেকে বর্ণনা করেন, তাওহীদে বিশ্বাসীরাই কেবল তা পড়ে। হুসাইন ইবনুল ফাদল বলেন, আল্লাহ যাকে শিরক ও নিফাক থেকে পবিত্র করেছেন, সে-ই কেবল এর অর্থ জানে। আবু বকর ওয়াররাকের মতে, ভাগ্যবানরাই কেবল এর উপর আমল করার তাওফীক পায়।"
+          },
+          {
+            "en": "None of these glosses is a verdict on any person, and Qatadah's contrast with the idolater and the hypocrite concerns who can handle pages in this world; it licenses nothing against anyone living. What every reading shares is that the Qur'an is guarded before it reaches us, and 56:80 gives the reason: a revelation from the Lord of the worlds. Washed hands are one preparation for meeting it. A heart cleared enough to taste it is the other.",
+            "bn": "এ ব্যাখ্যাগুলোর কোনোটিই কোনো মানুষের ব্যাপারে রায় নয়। মুশরিক ও মুনাফিকের কথা তুলে কাতাদা যে তুলনা করেছেন, তা শুধু এটুকু বলে যে দুনিয়ায় পাতাগুলো কার হাতে যেতে পারে। জীবিত কারও বিরুদ্ধে তা কোনো কিছুর অনুমতি দেয় না। সব ব্যাখ্যায় যা অভিন্ন, তা হলো, কুরআন আমাদের কাছে পৌঁছানোর আগেই সুরক্ষিত। কারণটা বলে ৫৬:৮০ আয়াত: জগতসমূহের রবের পক্ষ থেকে অবতীর্ণ। ধোয়া হাত এর সঙ্গে সাক্ষাতের একটি প্রস্তুতি। আরেকটি প্রস্তুতি এমন অন্তর, যা এর স্বাদ পাওয়ার মতো পরিষ্কার।"
+          }
+        ]
+      }
+    ]
+  },
   "56:84-85": {
     "sections": [
       {

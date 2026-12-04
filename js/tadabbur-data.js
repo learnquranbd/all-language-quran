@@ -39191,6 +39191,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The verse pictures a drinking that never quenches as the end of denial; listen while there is time, seek what truly satisfies, and never place a living person in that scene.",
     "lessonBn": "আয়াতটি অস্বীকারের পরিণতি দেখায় এমন পানের ছবিতে, যাতে কখনো তৃপ্তি আসে না। সময় থাকতে কথাটা শুনুন, যা সত্যিই তৃপ্তি দেয় তা খুঁজুন, আর কোনো জীবিত মানুষকে সে দৃশ্যে বসাবেন না।"
+  },
+  "56:79": {
+    "reflectionEn": "The verse sits inside an oath about the Qur'an: it is noble, it is kept in a hidden Book, and none touches it except the purified. Some read this of the angels around the record in heaven, where nothing unclean can reach. Others read it of the copy in our own hands, and of the purity a believer brings to it. On every reading the Book is honoured before it is ever opened. That leaves a question for me. How do I reach for it: between other things, with half a mind, or as someone approaching what is guarded? And beyond washed hands, what would it take to come to its words with a heart clear enough to taste them?",
+    "reflectionBn": "আয়াতটি কুরআন নিয়ে এক শপথের ভেতরে বসানো। কুরআন সম্মানিত, তা রাখা আছে এক গোপন কিতাবে, আর পবিত্ররা ছাড়া কেউ তা ছোঁয় না। কেউ এর অর্থ করেছেন আসমানের সেই লিপির চারপাশের ফেরেশতা, যেখানে অপবিত্র কিছু পৌঁছাতে পারে না। কেউ অর্থ করেছেন আমাদের হাতের মুসহাফ, আর মুমিন যে পবিত্রতা নিয়ে তার কাছে আসে। যে অর্থই ধরি, খোলার আগেই কিতাবটি সম্মানিত। তাহলে প্রশ্নটা আমার দিকে ফেরে। আমি কীভাবে এর দিকে হাত বাড়াই? দশটা কাজের ফাঁকে, আধখানা মন নিয়ে, নাকি সুরক্ষিত কিছুর কাছে যাওয়ার মতো করে? আর ধোয়া হাতের বাইরে, এর বাণীর স্বাদ পেতে হলে অন্তরকে কতটা পরিষ্কার করে আনতে হবে?",
+    "pointsEn": [
+      "When did I last pick up the Qur'an aware that I was handling something honoured?",
+      "Do I prepare myself before I read it, or fit it into the gaps everything else leaves?",
+      "If its benefit is tasted by those whose hearts are clean, what in my heart is in the way today?",
+      "Is the respect I show the copy on my shelf matched by the time I spend with what is written in it?",
+      "Which habit would I most want to put down before I next open it?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কুরআন হাতে নিয়েছি এই বোধ নিয়ে যে সম্মানিত কিছু ধরছি?",
+      "পড়ার আগে কি নিজেকে প্রস্তুত করি, নাকি অন্য সব কাজের ফাঁকে যেটুকু সময় বাঁচে সেখানে তাকে গুঁজে দিই?",
+      "পরিষ্কার অন্তরই যদি এর উপকারের স্বাদ পায়, আজ আমার অন্তরে কোন জিনিস সে পথ আটকে রেখেছে?",
+      "তাকের উপর রাখা মুসহাফের প্রতি যে সম্মান দেখাই, তাতে লেখা বাণীর সঙ্গে কাটানো সময় কি তার সমান?",
+      "পরের বার খোলার আগে কোন অভ্যাসটা সবচেয়ে আগে ছাড়তে চাই?"
+    ],
+    "lessonEn": "The Qur'an is guarded and honoured before it reaches you; come to it prepared, in body and in heart, as its honour deserves.",
+    "lessonBn": "কুরআন আপনার কাছে পৌঁছানোর আগেই সুরক্ষিত ও সম্মানিত। তাই শরীর ও অন্তর দুটোই প্রস্তুত করে তার কাছে আসুন, যেমনটা তার মর্যাদার দাবি।"
   }
 };
 
