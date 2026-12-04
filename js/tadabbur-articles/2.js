@@ -14835,6 +14835,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:243": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question After the Laws",
+          "bn": "বিধানের পরে এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Alam tara ila lladhina kharaju min diyarihim: have you not considered those who left their homes? The verse comes straight after the long run of family law that closes with 2:240 to 2:242, and it opens the short passage that goes on to command fighting in 2:244 and a goodly loan in 2:245. Ma'arif al-Qur'an reads the three verses as one call to give life and wealth in Allah's way, and says this story is placed first because it shows that death and life follow His decree alone.",
+            "bn": "আলাম তারা ইলাল্লাযীনা খারাজূ মিন দিয়ারিহিম: তুমি কি তাদের কথা ভেবে দেখোনি, যারা নিজেদের ঘর ছেড়ে বেরিয়ে গিয়েছিল? পরিবার-সংক্রান্ত বিধানের দীর্ঘ ধারা শেষ হয়েছে ২:২৪০ থেকে ২:২৪২ আয়াতে। ঠিক তার পরেই এই আয়াত, আর এখান থেকে শুরু ছোট একটি অংশ, যেখানে ২:২৪৪ আয়াতে লড়াইয়ের হুকুম আর ২:২৪৫ আয়াতে উত্তম ঋণের ডাক আসে। মাআরিফুল কুরআন তিনটি আয়াতকে একসঙ্গে পড়ে: আল্লাহর পথে জান ও মাল দেওয়ার একটাই আহ্বান। তার মতে ঘটনাটা আগে আনা হয়েছে, যাতে বোঝা যায় মৃত্যু আর জীবন কেবল আল্লাহর তাকদিরের অধীন।"
+          },
+          {
+            "en": "No one in Madinah had watched these people leave. At-Tabari therefore reads alam tara as seeing with the heart, not with the eye: have you not come to know, O Muhammad, since the Prophet ﷺ never met those whom Allah describes. Al-Qurtubi gives the same sense and cites Sibawayh for it: take note of the matter of these people. Al-Baghawi reports that the scholars of meanings hear wonder in the phrase, as one says, have you seen what so-and-so is doing?",
+            "bn": "মদীনার কেউ এই মানুষদের বেরিয়ে যেতে দেখেনি। তাই তাবারী বলেন, আলাম তারা মানে চোখের দেখা নয়, অন্তরের দেখা: হে মুহাম্মাদ, তুমি কি জানোনি? কারণ আল্লাহ যাদের কথা বলছেন, নবী ﷺ তাদের পাননি। কুরতুবীও একই অর্থ নেন এবং সীবাওয়াইহর বরাতে বলেন: এদের ব্যাপারটায় মনোযোগ দাও। বাগাভী জানান, অর্থবিদেরা এখানে বিস্ময়ের সুর শোনেন। যেমন আমরা বলি, অমুক কী করছে, দেখেছ?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thousands, or One Heart",
+          "bn": "হাজারো মানুষ, নাকি এক মন"
+        },
+        "p": [
+          {
+            "en": "Wa hum uluf: and they were thousands. The reports on how many are scattered. Ibn Kathir lists four thousand and forty thousand, both from Ibn Abbas, nine thousand from Abu Salih, and thirty-odd thousand from Wahb ibn Munabbih and Abu Malik. Al-Baghawi's list runs from three thousand, from Ata al-Khurasani, up to seventy thousand, from Ata ibn Abi Rabah, and al-Qurtubi records one report of six hundred thousand. The verse itself fixes no figure.",
+            "bn": "ওয়া হুম উলূফ: আর তারা ছিল হাজারে হাজারে। সংখ্যা নিয়ে বর্ণনাগুলো ছড়ানো-ছিটানো। ইবন কাসীর ইবন আব্বাস (রাঃ)-এর সূত্রে ৪ হাজার আর ৪০ হাজার, দুটোই উল্লেখ করেন। আবূ সালিহ থেকে ৯ হাজার, ওয়াহব ইবন মুনাব্বিহ ও আবূ মালিক থেকে ৩০ হাজারের কিছু বেশি। বাগাভীর তালিকা আতা আল-খুরাসানীর ৩ হাজার থেকে আতা ইবন আবী রাবাহর ৭০ হাজার পর্যন্ত গেছে। কুরতুবী একটি বর্ণনায় ৬ লাখও লিখেছেন। আয়াত নিজে কোনো সংখ্যা ঠিক করে দেয়নি।"
+          },
+          {
+            "en": "What the word itself allows is another matter. At-Tabari explains that uluf is a plural of multitude; for fewer than ten thousand Arabic says alaf. So he prefers the view that they numbered more than ten thousand over those who said three, four or eight thousand. Al-Baghawi calls this the most fitting of the views and gives the same reason, and al-Qurtubi calls it the correct one. Ma'arif al-Qur'an, working from the same rule of grammar, concludes that they were not fewer than ten thousand.",
+            "bn": "শব্দটা নিজে কতটুকু বলে, সেটা আলাদা প্রশ্ন। তাবারী বুঝিয়ে বলেন, উলূফ হলো বেশি সংখ্যার বহুবচন। ১০ হাজারের কম হলে আরবিতে বলা হয় আলাফ। তাই ৩, ৪ বা ৮ হাজারের মতের চেয়ে তিনি সেই মতকে অগ্রাধিকার দেন, যা বলে তারা ১০ হাজারের বেশি ছিল। বাগাভী একই যুক্তিতে এ মতকে সবচেয়ে উপযুক্ত বলেন, আর কুরতুবী একে বলেন সঠিক মত। মাআরিফুল কুরআনও ব্যাকরণের একই নিয়ম ধরে সিদ্ধান্তে পৌঁছায়: তারা ১০ হাজারের কম ছিল না।"
+          },
+          {
+            "en": "One reading takes the word another way. Ibn Zayd, in at-Tabari, held that uluf means mu'talifun, of one heart: no split or quarrel among them drove them out, only flight. At-Tabari rejects it. The number is meant, he says, because the authorities agree on that reading, and a lone view is not set against what was widely transmitted from the Companions and the Followers. Al-Baghawi likewise records the view and then says the correct meaning is the number.",
+            "bn": "একটি মত শব্দটাকে অন্যভাবে নেয়। তাবারীর বর্ণনায় ইবন যায়দ বলতেন, উলূফ মানে মু'তালিফূন, এক মনের মানুষ। নিজেদের ভেতর ফাটল বা ঝগড়া তাদের বের করেনি, বের করেছিল শুধু পালানোর তাড়না। তাবারী মতটি গ্রহণ করেন না। তাঁর কথা, এখানে সংখ্যাই উদ্দেশ্য, কারণ প্রামাণ্য আলেমরা এ অর্থে একমত। আর সাহাবি ও তাবিয়িদের কাছ থেকে যা ব্যাপকভাবে এসেছে, তার বিপরীতে একক মত দাঁড় করানো যায় না। বাগাভীও মতটি উল্লেখ করে বলেন, সঠিক অর্থ সংখ্যা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Drove Them Out",
+          "bn": "কিসের ভয়ে ঘর ছাড়া"
+        },
+        "p": [
+          {
+            "en": "Hadhara l-mawt: in fear of death. Which death they feared, the commentators differ. The larger group says plague. At-Tabari carries it from Ibn Abbas through Sa'id ibn Jubayr: four thousand fled the plague, saying, we will go to a land where there is no death. He carries the same from al-Hasan, Amr ibn Dinar and Ibn Zayd. Al-Qurtubi judges this the soundest, clearest and best known of the views, and al-Baghawi gives it as the account of most commentators.",
+            "bn": "হাযারাল মাওত: মৃত্যুর ভয়ে। কোন মৃত্যুর ভয়, তা নিয়ে তাফসীরকারদের মতভেদ আছে। বড় দলটি বলেন, মহামারি। তাবারী সাঈদ ইবন জুবায়রের সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন: ৪ হাজার মানুষ প্লেগ থেকে পালিয়েছিল। তারা বলেছিল, আমরা এমন দেশে যাব, যেখানে মৃত্যু নেই। একই কথা তিনি হাসান, আমর ইবন দীনার ও ইবন যায়দ থেকেও আনেন। কুরতুবীর বিচারে মতগুলোর মধ্যে এটিই সবচেয়ে বিশুদ্ধ, সবচেয়ে স্পষ্ট এবং সবচেয়ে পরিচিত। বাগাভীও এটিকে বেশির ভাগ তাফসীরকারের বর্ণনা হিসেবে আনেন।"
+          },
+          {
+            "en": "A second group says they fled from fighting. At-Tabari has a report from Ibn Abbas, through another chain, that they ran from jihad in Allah's way, were made to die, and were then revived and told to fight their enemy, which the report ties to 2:244. Al-Qurtubi names ad-Dahhak for this view, and al-Baghawi names al-Kalbi, Muqatil and ad-Dahhak. An-Naqqash, in al-Qurtubi, says it was fever. Al-Muyassar keeps the two main causes side by side, plague or fighting, and at-Tabari, setting aside Ibn Zayd's reading, describes their flight as either from jihad or from plague.",
+            "bn": "দ্বিতীয় দলটি বলেন, তারা পালিয়েছিল লড়াই থেকে। তাবারী ভিন্ন এক সূত্রে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন: তারা আল্লাহর পথে জিহাদ থেকে পালিয়েছিল। আল্লাহ তাদের মৃত্যু দিলেন, তারপর জীবিত করে শত্রুর সঙ্গে লড়তে বললেন। বর্ণনাটি একে ২:২৪৪ আয়াতের সঙ্গে জুড়ে দেয়। কুরতুবী এ মতের জন্য দাহহাকের নাম নেন, আর বাগাভী নেন কালবী, মুকাতিল ও দাহহাকের নাম। কুরতুবীর বর্ণনায় নাক্কাশ বলেন, সেটা ছিল জ্বর। মুয়াসসার দুটি প্রধান কারণ পাশাপাশি রাখে: প্লেগ অথবা লড়াই। আর তাবারী ইবন যায়দের ব্যাখ্যা নাকচ করতে গিয়ে তাদের পালানোকে বলেন, হয় জিহাদ থেকে, নয় প্লেগ থেকে।"
+          },
+          {
+            "en": "Where it happened is left open too. Ibn Kathir reports from Ibn Abbas, as-Suddi and Abu Salih a village called Dawardan, which the reports place near Wasit in Iraq, while Sa'id ibn Abd al-Aziz said they were people of Adhri'at. Ibn Kathir also records, from Ata through Ibn Jurayj, a single sentence: hadha mathal, this is a parable. The verse itself names no town, no year and no prophet, and none of the commentaries read here brings a sound narration from the Prophet ﷺ that settles these details.",
+            "bn": "ঘটনাটা কোথায় ঘটেছিল, সেটাও খোলা প্রশ্ন। ইবন কাসীর ইবন আব্বাস (রাঃ), সুদ্দী ও আবূ সালিহ থেকে দাওয়ারদান নামের এক গ্রামের কথা আনেন। বর্ণনাগুলো গ্রামটিকে ইরাকের ওয়াসিতের কাছে বলে জানায়। অন্যদিকে সাঈদ ইবন আবদুল আযীয বলেছেন, তারা ছিল আযরিআতের অধিবাসী। ইবন কাসীর ইবন জুরায়জের সূত্রে আতা থেকে মাত্র একটি বাক্যও লিখে রাখেন: হাযা মাসাল, এটি একটি দৃষ্টান্ত। আয়াত নিজে কোনো শহর, কোনো সাল বা কোনো নবীর নাম বলে না। আর এখানে পড়া কোনো তাফসীর নবী ﷺ থেকে এমন কোনো সহীহ বর্ণনা আনে না, যা এসব খুঁটিনাটির মীমাংসা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Die, and Then Life",
+          "bn": "মরে যাও, তারপর জীবন"
+        },
+        "p": [
+          {
+            "en": "Fa-qala lahumu llahu mutu: and Allah said to them, Die. Al-Qurtubi calls it amr takwin, a command of bringing into being, not an instruction they could obey or refuse, and al-Baghawi calls it a command of transformation, comparing kunu qiradatan khasi'in in 2:65. Ma'arif al-Qur'an allows that the word came directly or through an angel, citing 36:82, and al-Qurtubi records a report that two angels cried out to them, Die.",
+            "bn": "ফাকালা লাহুমুল্লাহু মূতূ: আল্লাহ তাদের বললেন, মরে যাও। কুরতুবী একে বলেন আমরে তাকবীন, অস্তিত্বে আনার হুকুম। এটা এমন নির্দেশ নয় যা মানা বা না-মানার সুযোগ থাকে। বাগাভী একে বলেন রূপ বদলে দেওয়ার হুকুম, আর তুলনা করেন ২:৬৫ আয়াতের কূনূ কিরাদাতান খাসিঈন-এর সঙ্গে। মাআরিফুল কুরআন ৩৬:৮২ আয়াতের বরাতে বলে, কথাটা সরাসরিও আসতে পারে, ফেরেশতার মাধ্যমেও। আর কুরতুবী একটি বর্ণনা লিখে রাখেন যে দুজন ফেরেশতা তাদের উদ্দেশে চিৎকার করে বলেছিলেন, মরে যাও।"
+          },
+          {
+            "en": "Thumma ahyahum: then He gave them life. Why they died and returned is read in two ways. Al-Hasan and Qatadah, in at-Tabari, say Allah made them die before their terms as a punishment for their flight and then raised them to complete what remained; Qatadah adds that had their terms truly come, they would not have been raised. Ibn al-Arabi, in al-Qurtubi, states it as a rule: a death of punishment has life after it, and a death at the appointed term has none. Others, in al-Qurtubi, say it was done as a miracle for one of their prophets.",
+            "bn": "সুম্মা আহইয়াহুম: তারপর তিনি তাদের জীবন দিলেন। কেন এই মৃত্যু আর কেন ফিরে আসা, তার দুই রকম ব্যাখ্যা আছে। তাবারীর বর্ণনায় হাসান ও কাতাদা বলেন, পালানোর শাস্তি হিসেবে আল্লাহ তাদের নির্ধারিত মেয়াদের আগেই মৃত্যু দেন, তারপর বাকি মেয়াদ পূর্ণ করতে আবার ওঠান। কাতাদা আরও বলেন, সত্যিই যদি তাদের মেয়াদ ফুরিয়ে যেত, তবে আর ওঠানো হতো না। কুরতুবীর বর্ণনায় ইবনুল আরাবী বিষয়টাকে নিয়মের আকারে বলেন: শাস্তির মৃত্যুর পরে জীবন আছে, নির্ধারিত সময়ের মৃত্যুর পরে নেই। কুরতুবী আরেকটি মতও আনেন: তাদের একজন নবীর মুজিযা হিসেবে এমনটা করা হয়েছিল।"
+          },
+          {
+            "en": "As-Sa'di leaves the means open: Allah revived them through a prophet's du'a or otherwise, out of mercy, gentleness and forbearance toward them, and to show His creation a sign in the raising of the dead. Al-Muyassar gathers the purposes in one line: that they might complete their terms, take heed and repent. Ibn Kathir draws the widest conclusion. Their revival, he writes, is a lesson and a decisive proof that the bodily return will truly happen on the Day of Resurrection.",
+            "bn": "সা'দী মাধ্যমের প্রশ্নটা খোলা রাখেন: হয়তো কোনো নবীর দোয়ায়, হয়তো অন্য কোনোভাবে আল্লাহ তাদের জীবিত করেছিলেন। এর পেছনে ছিল তাদের প্রতি তাঁর রহমত, কোমলতা আর সহনশীলতা। সঙ্গে ছিল মৃতকে জীবিত করার মাধ্যমে সৃষ্টিকে নিজের নিদর্শন দেখানো। মুয়াসসার একটি বাক্যে উদ্দেশ্যগুলো গুছিয়ে দেয়: যাতে তারা নিজেদের মেয়াদ পূর্ণ করে, উপদেশ নেয় এবং তওবা করে। ইবন কাসীর সবচেয়ে বড় সিদ্ধান্তটা টানেন। তাঁর মতে তাদের জীবিত হওয়া এক শিক্ষা, আর কিয়ামতের দিন দেহসহ পুনরুত্থান যে ঘটবেই, তার অকাট্য প্রমাণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stories With Soft Chains",
+          "bn": "দুর্বল সূত্রের কাহিনি"
+        },
+        "p": [
+          {
+            "en": "Around this verse the commentaries gather long stories. In one, carried by at-Tabari from Wahb ibn Munabbih and by Ibn Kathir from more than one of the early scholars, a prophet named Hizqil, Ezekiel, passes their scattered bones and is told to call to them: the bones come together, flesh and skin cover them, the souls return, and the people stand glorifying Allah. Al-Qurtubi gives the prophet's name, in one report, as Shim'un, and al-Baghawi reports al-Hasan and Muqatil identifying Hizqil with Dhu l-Kifl.",
+            "bn": "এ আয়াত ঘিরে তাফসীরগুলোতে লম্বা লম্বা কাহিনি জমা হয়েছে। তাবারী ওয়াহব ইবন মুনাব্বিহ থেকে, আর ইবন কাসীর পূর্বসূরিদের একাধিক জনের কাছ থেকে একটি কাহিনি আনেন। হিযকীল (আঃ) নামে এক নবী তাদের ছড়িয়ে থাকা হাড়ের পাশ দিয়ে যাচ্ছিলেন। তাঁকে বলা হলো হাড়গুলোকে ডাকতে। হাড় জোড়া লাগল, তার উপর মাংস আর চামড়া এল, রুহ ফিরে এল, আর মানুষগুলো আল্লাহর তাসবীহ পড়তে পড়তে উঠে দাঁড়াল। কুরতুবীর এক বর্ণনায় সেই নবীর নাম শামঊন। বাগাভী জানান, হাসান ও মুকাতিলের মতে হিযকীলই যুল-কিফল।"
+          },
+          {
+            "en": "Mujahid adds that the pallor of death stayed on their faces, and other reports say more about their descendants. Al-Qurtubi quotes Ibn Atiyyah's verdict: all these stories have soft chains. What the verse binds us to, Ibn Atiyyah says, is only this: Allah told His Prophet ﷺ of people who left their homes fleeing death, He made them die and then revived them, so that they and everyone after them would see that causing death is in Allah's hand and no one else's. So there is no sense in a fearer's fear, nor in a deluded man's confidence.",
+            "bn": "মুজাহিদ যোগ করেন, ফিরে আসার পরেও তাদের চেহারায় মৃত্যুর ছাপ রয়ে গিয়েছিল। অন্য বর্ণনায় তাদের বংশধরদের নিয়েও কথা আছে। কুরতুবী ইবন আতিয়্যার রায় উদ্ধৃত করেন: এসব কাহিনির সবগুলোরই সনদ দুর্বল। ইবন আতিয়্যা বলেন, আয়াত থেকে আমাদের জন্য যা অবধারিত, তা কেবল এটুকু। আল্লাহ তাঁর নবী ﷺ-কে এমন কিছু মানুষের খবর দিয়েছেন, যারা মৃত্যুর ভয়ে ঘর ছেড়ে পালিয়েছিল। তিনি তাদের মৃত্যু দিলেন, তারপর জীবিত করলেন, যাতে তারা আর তাদের পরের সবাই দেখে নেয়, মৃত্যু দেওয়া কেবল আল্লাহরই হাতে, আর কারও হাতে নয়। তাই ভীতুর ভয়েরও কোনো অর্থ নেই, আত্মপ্রবঞ্চিতের নিশ্চিন্ততারও নয়।"
+          },
+          {
+            "en": "This article keeps to that framing, and one more thing follows from it. The verse describes one past people who fled, and what was done to them. It passes no verdict on any people living now, on anyone's descendants or on any community, and it licenses nothing against anyone. A related question about death and revival, raised over a ruined town, comes later at 2:259; it is only pointed to here.",
+            "bn": "এই লেখা সেই কাঠামোর ভেতরেই থাকে, আর তা থেকে আরেকটা কথা বেরিয়ে আসে। আয়াতটি অতীতের এক জনগোষ্ঠীর কথা বলে, যারা পালিয়েছিল, আর তাদের সঙ্গে কী করা হয়েছিল। আজকের কোনো জাতি, কারও বংশধর বা কোনো সম্প্রদায় সম্পর্কে আয়াতটি কোনো রায় দেয় না। কারও বিরুদ্ধে কিছু করার অনুমতিও দেয় না। মৃত্যু আর পুনর্জীবন নিয়ে একটি কাছাকাছি প্রশ্ন পরে ২:২৫৯ আয়াতে আসে, এক বিধ্বস্ত জনপদের ধারে। এখানে শুধু সেদিকে ইশারা করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Caution Against Decree",
+          "bn": "তাকদিরের সামনে সতর্কতা"
+        },
+        "p": [
+          {
+            "en": "What does the story teach? Ibn Kathir answers in one sentence: no caution avails against decree, and there is no refuge from Allah except in Him. They fled the epidemic seeking a long life, he notes, and were dealt the opposite of what they sought, since death came to them quickly and all at once. As-Sa'di uses nearly the same words, la yughni hadharun an qadar: they left hoping to be safe from death, but caution does not avail against decree.",
+            "bn": "কাহিনিটা কী শেখায়? ইবন কাসীর একটি বাক্যে উত্তর দেন: কোনো সতর্কতা তাকদিরের বিরুদ্ধে কাজে আসে না, আর আল্লাহর কাছ থেকে পালিয়ে আশ্রয় নেওয়ার জায়গা তিনি ছাড়া আর কেউ নয়। তিনি দেখান, তারা দীর্ঘ জীবনের আশায় মহামারি থেকে পালিয়েছিল। কিন্তু যা চেয়েছিল, পেল তার উল্টো। মৃত্যু এল দ্রুত, আর সবার কাছে একসঙ্গে। সা'দী প্রায় একই কথা বলেন, লা ইউগনী হাযারুন আন কাদার: তারা বেরিয়েছিল মৃত্যু থেকে বাঁচার আশায়, কিন্তু সতর্কতা তাকদির ঠেকাতে পারে না।"
+          },
+          {
+            "en": "At-Tabari reads the verse toward the command that follows it. Through it, he says, Allah urged His servants to keep at jihad and to be patient in fighting the enemies of His religion, reminding them that causing death and giving life are in His hand, and that running from battle into fortresses and houses saves no one from His decree, just as flight did not save those who ran from the plague. Al-Qurtubi relays the same from him: Allah made this sign a prelude to commanding the believers of Muhammad's ﷺ community to fight.",
+            "bn": "তাবারী আয়াতটিকে পড়েন পরের হুকুমের দিকে মুখ করে। তাঁর মতে আল্লাহ এর মাধ্যমে বান্দাদের জিহাদে অবিচল থাকতে আর দ্বীনের শত্রুদের সঙ্গে লড়াইয়ে সবর করতে উৎসাহ দিয়েছেন। মনে করিয়ে দিয়েছেন, মৃত্যু দেওয়া আর জীবন দেওয়া তাঁরই হাতে। যুদ্ধ ছেড়ে দুর্গে বা ঘরে লুকালে কেউ তাঁর ফয়সালা থেকে বাঁচে না, যেমন প্লেগ থেকে পালানো মানুষগুলো পালিয়েও বাঁচেনি। কুরতুবীও তাবারীর বরাতে একই কথা আনেন: মুহাম্মাদ ﷺ-এর উম্মতের মুমিনদের লড়াইয়ের হুকুম দেওয়ার আগে আল্লাহ এই নিদর্শনকে ভূমিকা হিসেবে রেখেছেন।"
+          },
+          {
+            "en": "Ibn Kathir, on the next verse, sets the same thought beside two passages: 3:168, where those who sat at home are told to avert death from themselves if they are truthful, and 4:77 to 4:78, wherever you are, death will overtake you, even in towers built high. Ma'arif al-Qur'an names the principle: divine decree prevails over human planning, and the appointed time of death comes neither earlier nor later.",
+            "bn": "ইবন কাসীর পরের আয়াতের আলোচনায় একই ভাবনা দুটি জায়গার পাশে রাখেন। ৩:১৬৮ আয়াতে ঘরে বসে থাকা লোকদের বলা হয়েছে, সত্যবাদী হলে নিজেদের থেকে মৃত্যু ঠেকিয়ে দেখাও। আর ৪:৭৭ ও ৪:৭৮ আয়াতে বলা হয়েছে, তোমরা যেখানেই থাকো, মৃত্যু তোমাদের ধরে ফেলবে, সুউচ্চ দুর্গে থাকলেও। মাআরিফুল কুরআন নীতিটার নাম দেয়: মানুষের পরিকল্পনার উপর আল্লাহর তাকদিরই প্রবল। মৃত্যুর নির্ধারিত সময় আগেও আসে না, পরেও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Decree to Decree",
+          "bn": "তাকদির থেকে তাকদিরে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Qurtubi both bring a sound hadith beside this verse, though it was not said about it. Umar set out for Syria, and at Sargh he learned that an epidemic had broken out there. Al-Bukhari (5730) records that Abd ar-Rahman ibn Awf told him that the Messenger of Allah ﷺ said: \"If you hear that it (plague) has broken out in a land, do not go to it; but if it breaks out in a land where you are present, do not go out escaping from it.\" Usama ibn Zayd's version, which at-Tirmidhi grades hasan sahih, gives the same instruction.",
+            "bn": "ইবন কাসীর ও কুরতুবী দুজনেই এ আয়াতের পাশে একটি সহীহ হাদীস আনেন, যদিও হাদীসটি এ আয়াত নিয়ে বলা হয়নি। উমর (রাঃ) শামের দিকে রওনা হয়েছিলেন। সারগে পৌঁছে খবর পেলেন, সেখানে মহামারি দেখা দিয়েছে। বুখারী (৫৭৩০) বর্ণনা করেন, আবদুর রহমান ইবন আওফ (রাঃ) তাঁকে জানালেন, আল্লাহর রাসূল ﷺ বলেছেন: \"কোনো দেশে তা (প্লেগ) ছড়িয়েছে শুনলে সেখানে যেয়ো না। আর তোমরা যে দেশে আছ, সেখানে তা দেখা দিলে তা থেকে পালানোর জন্য বের হয়ো না।\" উসামা ইবন যায়দ (রাঃ)-এর বর্ণনাতেও একই নির্দেশ আছে, আর তিরমিযী সেটিকে হাসান সহীহ বলেছেন।"
+          },
+          {
+            "en": "Al-Bukhari's longer account (5729) shows the reasoning. When Abu Ubaydah asked whether he was running from what Allah had decreed, Umar answered that they were running from Allah's decree to Allah's decree, as a herder grazes his camels on the green slope or the dry slope by Allah's decree either way. Al-Qurtubi calls this the correct position, and relays at-Tabari: guard against harm before it comes, and once it has come, be patient and leave panic aside. Al-Bukhari (5734) also records the promise of a martyr's reward for whoever stays patiently where plague strikes, knowing only what Allah has written will reach him.",
+            "bn": "বুখারীর দীর্ঘ বর্ণনা (৫৭২৯) ভেতরের যুক্তিটা দেখায়। আবূ উবায়দা (রাঃ) জিজ্ঞেস করলেন, আপনি কি আল্লাহর তাকদির থেকে পালাচ্ছেন? উমর (রাঃ) জবাব দিলেন, হ্যাঁ, আমরা আল্লাহর এক তাকদির থেকে আল্লাহরই আরেক তাকদিরের দিকে যাচ্ছি। রাখাল উট চরাক উপত্যকার সবুজ ঢালে কিংবা শুকনো ঢালে, দুটোই আল্লাহর তাকদিরে। কুরতুবী একেই সঠিক অবস্থান বলেন এবং তাবারীর কথা আনেন: বিপদ আসার আগে তা থেকে বাঁচার চেষ্টা করো, এসে গেলে সবর করো, অস্থিরতা ছাড়ো। বুখারী (৫৭৩৪) আরও বর্ণনা করেন: প্লেগ যেখানে নামে, সেখানে যে সবর করে থেকে যায় আর জানে যে আল্লাহ যা লিখেছেন তা ছাড়া কিছুই তাকে ছোঁবে না, তার জন্য আছে শহীদের সমান সওয়াব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bounty Most Leave Unthanked",
+          "bn": "অনুগ্রহ অঢেল, শোকর অল্প"
+        },
+        "p": [
+          {
+            "en": "Inna llaha la-dhu fadlin ala n-nas: Allah is full of bounty to people. At-Tabari explains the bounty as His showing them the way of guidance and warning them off the paths of ruin, among His other favours, as when He revived these people and made them a lesson for His creation. Ibn Kathir places it in the striking signs and decisive proofs that Allah shows them. Al-Baghawi records two readings: the bounty is general to all people in this world, or specific to the believers.",
+            "bn": "ইন্নাল্লাহা লাযূ ফাদলিন আলান নাস: মানুষের প্রতি আল্লাহ অনুগ্রহে পরিপূর্ণ। তাবারী অনুগ্রহের ব্যাখ্যা দেন এভাবে: তিনি মানুষকে হেদায়াতের পথ দেখান, ধ্বংসের পথ থেকে সাবধান করেন, আর এমন আরও অনেক নিয়ামত দেন। যেমন এই মানুষগুলোকে তিনি জীবিত করেছেন এবং সৃষ্টির জন্য শিক্ষা বানিয়েছেন। ইবন কাসীর অনুগ্রহটা দেখেন সেইসব চোখধাঁধানো নিদর্শন আর অকাট্য প্রমাণে, যা আল্লাহ মানুষকে দেখান। বাগাভী দুটি মত আনেন: এ অনুগ্রহ দুনিয়াতে সব মানুষের জন্য সাধারণ, অথবা কেবল মুমিনদের জন্য বিশেষ।"
+          },
+          {
+            "en": "Wa lakinna akthara n-nasi la yashkurun: but most people do not give thanks. Al-Baghawi divides it: the disbelievers gave no thanks, and the believers did not reach thanks in full. At-Tabari finds the ingratitude in turning hope and fear toward others besides Allah. As-Sa'di adds that blessing does not increase such people in thanks; they may even use Allah's favours to disobey Him. The grateful are few, he says: those who know the blessing, acknowledge it, and spend it in obeying the Giver.",
+            "bn": "ওয়া লাকিন্না আকসারান নাসি লা ইয়াশকুরূন: কিন্তু অধিকাংশ মানুষ শোকর করে না। বাগাভী কথাটা দুই ভাগ করেন: কাফিররা শোকর করেনি, আর মুমিনরা শোকরের পূর্ণ মাত্রায় পৌঁছায়নি। তাবারীর চোখে অকৃতজ্ঞতা হলো আশা আর ভয় আল্লাহকে ছেড়ে অন্যের দিকে ফিরিয়ে দেওয়া। সা'দী যোগ করেন, নিয়ামত এমন মানুষের শোকর বাড়ায় না। কখনো তারা আল্লাহর নিয়ামত দিয়েই তাঁর নাফরমানি করে। তাঁর মতে কৃতজ্ঞ বান্দা অল্প: যে নিয়ামত চেনে, মুখে স্বীকার করে, আর দাতার আনুগত্যে তা খরচ করে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:246-248": {
     "sections": [
       {

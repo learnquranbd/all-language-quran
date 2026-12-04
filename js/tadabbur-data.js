@@ -41825,6 +41825,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Use every right Allah gives you to do good, never to trap or harm: keep with kindness or part with kindness, and treat His rulings as serious.",
     "lessonBn": "আল্লাহ যে হক দিয়েছেন তা ভালো কাজে লাগান, কাউকে আটকে রাখতে বা কষ্ট দিতে নয়। রাখলে ভালোভাবে রাখুন, ছাড়লে ভালোভাবে ছাড়ুন, আর তাঁর বিধানকে কখনো হালকাভাবে নেবেন না।"
+  },
+  "2:243": {
+    "reflectionEn": "They left their homes in their thousands, and the verse names the reason in two words: fear of death. They went looking for a place where death could not reach them. Allah said to them, Die, and they died; then He gave them life again. This is no lesson against taking care. It is a lesson about whose hand holds life and death. Then the verse turns to the listener: Allah is full of bounty to people, yet most people do not give thanks. Every morning I wake is a small return to life. What am I running from that only Allah controls? And what am I doing with the life He keeps handing back to me?",
+    "reflectionBn": "হাজারে হাজারে মানুষ ঘর ছেড়ে বেরিয়ে পড়েছিল। কারণটা আয়াত বলে দেয় দুই শব্দে: মৃত্যুর ভয়। তারা এমন জায়গা খুঁজছিল, যেখানে মৃত্যু নাগাল পাবে না। আল্লাহ তাদের বললেন, মরে যাও। তারা মরে গেল। তারপর তিনিই আবার তাদের জীবন দিলেন। সাবধান হওয়ার বিরুদ্ধে এখানে কোনো শিক্ষা নেই। শিক্ষাটা হলো, জীবন আর মৃত্যু কার হাতে। এরপর আয়াত শ্রোতার দিকে ফেরে: মানুষের প্রতি আল্লাহর অনুগ্রহ অনেক, কিন্তু বেশির ভাগ মানুষ শোকর করে না। প্রতিদিন সকালে ঘুম ভাঙা মানে ছোট্ট করে আবার জীবন ফিরে পাওয়া। যা কেবল আল্লাহর হাতে, এমন কিসের ভয়ে আমি পালাচ্ছি? আর তিনি যে জীবন বারবার ফিরিয়ে দিচ্ছেন, তা দিয়ে আমি কী করছি?",
+    "pointsEn": [
+      "What fear is quietly making my decisions right now, and have I ever laid it before Allah in du'a?",
+      "When I take a sensible precaution, where does my trust rest: on the precaution, or on the One who decrees through it?",
+      "Is there a duty I keep putting off because I imagine it will cost me more than Allah has written for me?",
+      "If each morning is life given back, how have I been spending the first hour of it?",
+      "Which blessing have I enjoyed this week without once thanking Allah for it?"
+    ],
+    "pointsBn": [
+      "কোন ভয় এই মুহূর্তে চুপচাপ আমার সিদ্ধান্তগুলো নিয়ে নিচ্ছে? সেটা কি কখনো দোয়ায় আল্লাহর সামনে রেখেছি?",
+      "বুদ্ধিমানের মতো সাবধান হলে আমার ভরসা কোথায় থাকে: সাবধানতার উপর, নাকি যিনি তার ভেতর দিয়ে তাকদির চালান তাঁর উপর?",
+      "এমন কোনো দায়িত্ব কি আছে, যা আমি বারবার পিছিয়ে দিচ্ছি এই ভেবে যে আল্লাহ যা লিখে রেখেছেন তার চেয়ে বেশি দাম দিতে হবে?",
+      "প্রতিটি সকাল যদি ফিরিয়ে দেওয়া জীবন হয়, তবে তার প্রথম ঘণ্টাটা আমি কীভাবে কাটাচ্ছি?",
+      "এ সপ্তাহে কোন নিয়ামত উপভোগ করেছি, অথচ একবারও আল্লাহর শোকর আদায় করিনি?"
+    ],
+    "lessonEn": "Take sensible care, but never imagine any flight can outrun Allah's decree, and meet each day of life He gives back with gratitude.",
+    "lessonBn": "বুদ্ধিমানের মতো সাবধান হোন, কিন্তু কখনো ভাববেন না যে পালিয়ে আল্লাহর তাকদির এড়ানো যায়। আর তিনি যে জীবন প্রতিদিন ফিরিয়ে দেন, তা শোকরের সঙ্গে গ্রহণ করুন।"
   }
 };
 
