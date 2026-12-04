@@ -315,6 +315,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "74:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Six Commands, a Sound",
+          "bn": "ছয় আদেশের পরে একটি আওয়াজ"
+        },
+        "p": [
+          {
+            "en": "Fa-idha nuqira fi an-naqur: and when the Horn is sounded. Four Arabic words, and the surah changes direction. From 74:2 to 74:7 every verse has been a short command to the Prophet ﷺ: arise and warn, glorify your Lord, purify your garments, keep away from filth, do not give in order to gain more, and be patient for your Lord. The last of these is about patience, and the very next words name a Day. The listener is moved from the work of the present to the moment the present ends.",
+            "bn": "ফা-ইযা নুকিরা ফিন-নাকূর: আর যখন শিঙ্গায় ফুঁ দেওয়া হবে। আরবিতে মাত্র চারটি শব্দ, অথচ এতেই সূরার গতিপথ ঘুরে যায়। ৭৪:২ থেকে ৭৪:৭ পর্যন্ত প্রতিটি আয়াত নবী ﷺ-এর প্রতি একেকটি ছোট আদেশ। ওঠো আর সতর্ক করো, রবের বড়ত্ব ঘোষণা করো, পোশাক পবিত্র রাখো, নাপাকি থেকে দূরে থাকো, বেশি পাওয়ার আশায় দান করো না, আর রবের জন্য সবর করো। শেষ আদেশটা সবরের, আর ঠিক তার পরের শব্দগুলোই একটি দিনের কথা তোলে। শ্রোতাকে বর্তমানের দায়িত্ব থেকে নিয়ে যাওয়া হয় সেই মুহূর্তে, যখন বর্তমানটাই শেষ হয়ে যাবে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, reading 74:7 to 74:11 together, explains the order. The call to patience comes because the Prophet ﷺ, once he invites people to the faith and to leave shirk, will be opposed and persecuted, and must bear it. Having given these injunctions, it says, the verses turn to the Hereafter and its horrors. So the verse sits on a hinge. Behind it is a mission that will cost something; ahead of it is the Day that shows what the mission was for.",
+            "bn": "মাআরিফুল কুরআন ৭৪:৭ থেকে ৭৪:১১ একসঙ্গে পড়ে এই ক্রমের ব্যাখ্যা দেয়। নবী ﷺ যখন মানুষকে ঈমানের দিকে ডাকবেন আর শিরক ছাড়তে বলবেন, তখন বিরোধিতা আর নির্যাতন আসবেই। সেটা সহ্য করার জন্যই সবরের আদেশ। মাআরিফের ভাষায়, এই কয়টি নির্দেশ দেওয়ার পর আয়াতগুলো আখিরাত ও তার বিভীষিকার দিকে ফেরে। তাই আয়াতটা দাঁড়িয়ে আছে এক সন্ধিস্থলে। পেছনে এমন এক দাওয়াতের কাজ, যার দাম দিতে হবে। সামনে সেই দিন, যেদিন বোঝা যাবে কাজটা কিসের জন্য ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naqur, the Thing That Sounds",
+          "bn": "নাকূর: যা বাজার জন্যই তৈরি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi begins with the word. An-naqur is on the pattern fa'ul, from naqr, as though it were the thing whose nature is to be struck so that it gives out a sound. Naqr in the speech of the Arabs, he says, is sound itself, and he cites a line of Imru' al-Qays as a witness for that sense. He adds a usage: the Arabs say naqara bi-smi r-rajul when someone calls a man by name, singling him out with the call.",
+            "bn": "কুরতুবী শুরু করেন শব্দটা দিয়ে। আন-নাকূর ফাঊল ওজনের শব্দ, এসেছে নাকর থেকে। যেন এমন জিনিস, যার স্বভাবই হলো তাতে আঘাত বা ফুঁ পড়লে আওয়াজ বের হয়। তিনি বলেন, আরবদের ভাষায় নাকর মানে আওয়াজ। এ অর্থের সাক্ষী হিসেবে তিনি ইমরুল কায়সের একটি পঙক্তি আনেন। সঙ্গে একটি প্রচলিত ব্যবহারও জানান। কেউ কাউকে নাম ধরে আলাদা করে ডাকলে আরবরা বলে, নাকারা বিসমির-রাজুল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives the same picture in English: naqur means trumpet, and the verb nuqira means to blow into the trumpet so that it makes a loud, high sound. The verse does not use the common word for the Horn. It uses a word whose root is the sound itself, and a passive verb that names no blower. What reaches the listener first is not the instrument or the angel but the noise, sudden and unmistakable, the way a sound arrives before one turns to see where it came from.",
+            "bn": "মাআরিফুল কুরআনও একই ছবি দেয়। নাকূর মানে শিঙ্গা, আর নুকিরা ক্রিয়ার অর্থ শিঙ্গায় এমনভাবে ফুঁ দেওয়া, যাতে উঁচু, তীব্র আওয়াজ ওঠে। লক্ষ করুন, আয়াতটি শিঙ্গার প্রচলিত শব্দ ব্যবহার করেনি। বেছে নিয়েছে এমন শব্দ, যার মূলেই আছে আওয়াজ। ক্রিয়াটাও কর্মবাচ্য, কে ফুঁ দেবেন তার নাম নেই। শ্রোতার কাছে আগে পৌঁছায় যন্ত্র বা ফেরেশতা নয়, আওয়াজটা। হঠাৎ আসা, ভুল হওয়ার উপায় নেই এমন আওয়াজ, ঠিক যেমন কোনো শব্দ কানে আসে মাথা ঘুরিয়ে উৎস খোঁজার আগেই।"
+          },
+          {
+            "en": "Al-Qurtubi's second usage gives the word a further edge, though he does not draw it out himself. A call that singles a man out by name is not a general noise somewhere in the distance. For the reader, that is a useful way to hold the verse: not as a sound meant for crowds and other people, but as a call with your own name inside it, which no one can answer on your behalf.",
+            "bn": "কুরতুবীর দ্বিতীয় ব্যবহারটি শব্দটাকে আরও ধার দেয়, যদিও তিনি নিজে কথাটা টেনে বড় করেননি। নাম ধরে আলাদা করে ডাকা দূরের কোনো সাধারণ শোরগোল নয়। পাঠকের জন্য আয়াতটা ধরে রাখার এটা ভালো উপায়। একে ভিড়ের জন্য বা অন্যদের জন্য বাজানো আওয়াজ ভাববেন না। ভাবুন এমন এক ডাক, যার ভেতরে আপনার নিজের নাম আছে, আর যার জবাব অন্য কেউ আপনার হয়ে দিতে পারবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten Early Voices Agree",
+          "bn": "দশ পূর্বসূরির এক কথা"
+        },
+        "p": [
+          {
+            "en": "On what the naqur is, the early interpreters agree. Ibn Kathir lists them: Ibn 'Abbas (RA), Mujahid, ash-Sha'bi, Zayd ibn Aslam, al-Hasan, Qatada, ad-Dahhak, ar-Rabi' ibn Anas, as-Suddi and Ibn Zayd all said that an-naqur is as-sur, the Horn. At-Tabari gives each chain in turn, adding 'Ikrima, who said: when the Horn is blown into. He closes by saying that the people of interpretation said the same as he did.",
+            "bn": "নাকূর কী, এ প্রশ্নে প্রথম যুগের তাফসীরকারেরা এক কথা বলেন। ইবন কাসীর তাঁদের নাম গুনিয়ে দেন: ইবন আব্বাস (রাঃ), মুজাহিদ, শা'বী, যায়দ ইবন আসলাম, হাসান, কাতাদা, দাহহাক, রাবী' ইবন আনাস, সুদ্দী আর ইবন যায়দ। সবাই বলেছেন, আন-নাকূর মানে আস-সূর, অর্থাৎ শিঙ্গা। তাবারী একে একে প্রত্যেকের সনদ উল্লেখ করেন, সঙ্গে যোগ করেন ইকরিমাকে। ইকরিমা বলেছেন: যখন শিঙ্গায় ফুঁ দেওয়া হবে। তাবারী শেষে বলেন, তাফসীরের আলেমগণ এ বিষয়ে তাঁর মতোই বলেছেন।"
+          },
+          {
+            "en": "Mujahid adds a description of its shape, and the sources word it slightly differently. In Ibn Kathir he says it is in the form of a horn, qarn. In at-Tabari's chain from Ibn Abi Najih he says it is something in the form of a buq, a blowing horn or bugle, and al-Qurtubi reports the same from Mujahid and others. Al-Baghawi names the one who blows: it is the horn into which Israfil blows. That name is al-Baghawi's; the verse itself leaves the blower unnamed.",
+            "bn": "মুজাহিদ এর আকৃতির একটা বিবরণও দেন, তবে উৎসভেদে কথাটা একটু ভিন্নভাবে এসেছে। ইবন কাসীরের বর্ণনায় তিনি বলেন, এটা কারন অর্থাৎ শিঙের আকৃতির। তাবারীর বর্ণনায়, ইবন আবী নাজীহের সূত্রে, তিনি বলেন এটা বূক অর্থাৎ ফুঁ দিয়ে বাজানো শিঙা বা বিউগলের মতো কিছু। কুরতুবীও মুজাহিদ ও অন্যদের থেকে একই কথা আনেন। যিনি ফুঁ দেবেন, তাঁর নাম বলেন বাগাভী: এটা সেই শিঙ্গা, যাতে ইসরাফীল ফুঁ দেবেন। নামটা বাগাভীর দেওয়া। আয়াত নিজে ফুঁ-দাতার নাম বলেনি।"
+          },
+          {
+            "en": "A line in at-Tabari stands apart. Through Sa'id from Qatada he records: the naqur is the Horn, and the Horn is al-khalq, the creation. At-Tabari sets it down without comment, and none of the other commentators fetched here takes it up, so it is best left as Qatada's words, reported and not explained. What the whole list does settle is the main point. Nobody in these sources reads naqur as anything other than the Horn of the Last Day.",
+            "bn": "তাবারীর এক বর্ণনা আলাদা করে চোখে পড়ে। সাঈদের সূত্রে কাতাদা থেকে তিনি আনেন: নাকূর হলো শিঙ্গা, আর শিঙ্গা হলো আল-খালক, অর্থাৎ সৃষ্টি। তাবারী কোনো মন্তব্য ছাড়াই কথাটা রেখে দেন। এখানে দেখা অন্য কোনো তাফসীরও বিষয়টা তোলেনি। তাই একে কাতাদার কথা হিসেবেই রাখা ভালো, বর্ণিত কিন্তু ব্যাখ্যাহীন। তবে পুরো তালিকা থেকে মূল কথাটা নিশ্চিত হয়। এসব উৎসের কেউই নাকূরকে কিয়ামতের শিঙ্গা ছাড়া অন্য কিছু বোঝেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Blowing Opens the Day",
+          "bn": "কোন ফুঁ দিয়ে দিনের শুরু"
+        },
+        "p": [
+          {
+            "en": "The Qur'an speaks of the Horn being blown more than once. In 39:68 the Horn is blown and whoever is in the heavens and on the earth falls dead, except whom Allah wills; then it is blown again, and at once they stand, looking on. So which blowing is meant here? Al-Baghawi answers directly: it means the second blowing. Al-Qurtubi gives the same, and then records the other view under the words it is said: the first, because it is the beginning of the terrible hardship that falls on everyone.",
+            "bn": "কুরআনে শিঙ্গায় ফুঁ দেওয়ার কথা একবারের বেশি এসেছে। ৩৯:৬৮ আয়াতে শিঙ্গায় ফুঁ দেওয়া হয়, আর আকাশ ও পৃথিবীতে যারা আছে সবাই প্রাণহীন হয়ে লুটিয়ে পড়ে, আল্লাহ যাদের চান তারা ছাড়া। তারপর আবার ফুঁ দেওয়া হয়, আর সঙ্গে সঙ্গে তারা উঠে দাঁড়িয়ে তাকিয়ে থাকে। তাহলে এখানে কোন ফুঁ? বাগাভী সোজা উত্তর দেন: দ্বিতীয় ফুঁ। কুরতুবীও তা-ই বলেন। তারপর 'বলা হয়' কথাটি দিয়ে অন্য মতটিও আনেন: এটা প্রথম ফুঁ, কারণ সেটাই সবার উপর নেমে আসা ভয়াবহ কঠিন অবস্থার সূচনা।"
+          },
+          {
+            "en": "The two shorter commentaries lean the same way as al-Baghawi without naming the question. Al-Muyassar calls it the blowing of the raising and the resurrection. As-Sa'di says it is the blowing for rising from the graves and gathering all creation for the resurrection. Al-Qurtubi notes that he has discussed the matter fully under an-Naml and al-An'am, the surahs of 27:87 and 6:73, and in his book at-Tadhkira; that fuller discussion is not among the texts fetched for this verse.",
+            "bn": "ছোট দুই তাফসীর প্রশ্নটা না তুলেই বাগাভীর দিকে ঝোঁকে। মুয়াসসার একে বলে পুনরুত্থান ও হাশরের ফুঁ। সা'দী বলেন, এটা কবর থেকে ওঠার এবং পুনরুত্থানের জন্য সব সৃষ্টিকে একত্র করার ফুঁ। কুরতুবী জানান, এ বিষয়ে তিনি বিস্তারিত আলোচনা করেছেন সূরা নামল ও সূরা আনআমে, অর্থাৎ ২৭:৮৭ ও ৬:৭৩ আয়াতের প্রসঙ্গে, আর তাঁর আত-তাযকিরা গ্রন্থে। সেই বিস্তারিত আলোচনা এ আয়াতের জন্য সংগৃহীত লেখাগুলোর মধ্যে নেই।"
+          },
+          {
+            "en": "So the difference stays as the sources leave it. Al-Baghawi and al-Qurtubi hold the second blowing, with al-Muyassar and as-Sa'di reading it as the call to rise; the view al-Qurtubi relays as it is said holds the first. Either way the sentence reaches the same Day. On one reading the Horn opens the terror that ends the world; on the other it raises the dead to the reckoning. The verse does not ask the reader to time the blasts. It asks the reader to be ready for whichever one comes.",
+            "bn": "তাই মতভেদটা উৎসগুলো যেভাবে রেখেছে, সেভাবেই থাকে। বাগাভী ও কুরতুবীর মতে দ্বিতীয় ফুঁ, আর মুয়াসসার ও সা'দী একে পড়েন উঠে দাঁড়ানোর ডাক হিসেবে। কুরতুবী 'বলা হয়' দিয়ে যে মত আনেন, তাতে এটা প্রথম ফুঁ। যেভাবেই পড়া হোক, বাক্যটা পৌঁছায় একই দিনে। এক পাঠে শিঙ্গা খুলে দেয় সেই বিভীষিকা, যাতে দুনিয়া শেষ হয়। অন্য পাঠে তা মৃতদের তুলে আনে হিসাবের দিকে। ফুঁয়ের সময় মেপে বের করতে আয়াত বলে না। বলে, যেটাই আসুক, তার জন্য প্রস্তুত থাকতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sentence Finished Two Verses On",
+          "bn": "দুই আয়াত পরে বাক্যের শেষ"
+        },
+        "p": [
+          {
+            "en": "The verse opens with idha, when, and does not complete itself. The answer comes in 74:9 and 74:10: fa-dhalika yawma'idhin yawmun 'asir, 'ala l-kafirina ghayru yasir, then that, on that Day, will be a hard day, for the disbelievers not easy. Ibn Kathir and al-Muyassar both read the three verses together. The listener hears the condition, waits through the pause at the verse's end, and only then hears what the sound will mean.",
+            "bn": "আয়াতটা শুরু হয় ইযা, অর্থাৎ যখন দিয়ে, কিন্তু নিজে বাক্যটা শেষ করে না। জবাব আসে ৭৪:৯ ও ৭৪:১০ আয়াতে: ফা-যালিকা ইয়াওমাইযিন ইয়াওমুন আসীর, আলাল-কাফিরীনা গাইরু ইয়াসীর। সেদিনটি হবে কঠিন দিন, কাফিরদের জন্য মোটেই সহজ নয়। ইবন কাসীর ও মুয়াসসার দুজনেই তিনটি আয়াত একসঙ্গে পড়েন। শ্রোতা আগে শর্তটা শোনে, আয়াতের শেষে একটু থামে, তারপর জানতে পারে আওয়াজটার অর্থ কী।"
+          },
+          {
+            "en": "Ibn Kathir explains 'asir as severe, and ghayru yasir as not easy for them, and he places beside it 54:8, where the disbelievers themselves say: this is a hard day. Al-Muyassar spells out what the hardness is: it is not easy for them to get free of what they are in, the close questioning of the reckoning and the other terrors. The verses name the disbelievers as those for whom the Day is hard. What it will be for anyone else, these three verses do not stop to say.",
+            "bn": "ইবন কাসীর আসীর-এর অর্থ করেন কঠিন, আর গাইরু ইয়াসীর মানে তাদের জন্য সহজ নয়। পাশে রাখেন ৫৪:৮ আয়াত, যেখানে কাফিররা নিজেরাই বলবে: এ তো কঠিন দিন। মুয়াসসার খুলে বলে কাঠিন্যটা কী। তারা যে অবস্থায় পড়বে, অর্থাৎ হিসাবের খুঁটিনাটি জেরা আর অন্যান্য বিভীষিকা, তা থেকে ছাড়া পাওয়া তাদের জন্য সহজ হবে না। আয়াতগুলো নাম ধরে বলে, দিনটা কঠিন কাফিরদের জন্য। অন্যদের জন্য দিনটা কেমন হবে, এই তিনটি আয়াত সে কথায় থামে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reliance Taught Against Dread",
+          "bn": "ভয়ের সামনে ভরসার শিক্ষা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and at-Tabari both attach a narration to this verse from Ibn 'Abbas (RA), through 'Atiyya al-'Awfi. Ibn Kathir gives it from Ibn Abi Hatim and says Imam Ahmad and Ibn Jarir also recorded it; at-Tabari gives it through his own chain. Its topic is the bearer of the Horn standing ready, and words of reliance on Allah the Companions were taught. Neither commentator grades it, and its wording is not confirmed here in any of the six collections, so it is mentioned and not quoted.",
+            "bn": "ইবন কাসীর ও তাবারী দুজনেই এ আয়াতের সঙ্গে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা জুড়ে দেন, আতিয়্যা আল-আওফীর সূত্রে। ইবন কাসীর এটা আনেন ইবন আবী হাতিম থেকে, আর জানান যে ইমাম আহমাদ ও ইবন জারীরও এটা বর্ণনা করেছেন। তাবারী আনেন নিজের সনদে। বিষয়বস্তু হলো শিঙ্গাধারীর প্রস্তুত হয়ে থাকা, আর সাহাবিদের শেখানো আল্লাহর উপর ভরসার কিছু বাক্য। দুজনের কেউই এর মান উল্লেখ করেননি, আর ছয়টি হাদীসগ্রন্থের কোনোটিতে এই শব্দে এটা এখানে যাচাই হয়নি। তাই কেবল উল্লেখ করা হলো, উদ্ধৃতি নয়।"
+          },
+          {
+            "en": "At-Tirmidhi records a narration on the same subject from Abu Sa'id al-Khudri (RA), not attached to this verse by any commentary fetched here. In his wording (2431): the Messenger of Allah ﷺ said, How can I be at ease when the one with the Horn has put the Horn to his mouth and listens for the permission, for when he will be commanded to blow, so that he blows? It was as if that weighed heavily on the Companions, so he said to them: Say, Allah is sufficient for us and the best Guardian; upon Allah we rely. At-Tirmidhi grades it hasan.",
+            "bn": "একই বিষয়ে তিরমিযী আবু সাঈদ খুদরী (রাঃ) থেকে একটি বর্ণনা এনেছেন। এখানে দেখা কোনো তাফসীর অবশ্য একে এ আয়াতের সঙ্গে জোড়েনি। তাঁর শব্দে (২৪৩১): রাসূলুল্লাহ ﷺ বললেন, আমি কীভাবে নিশ্চিন্ত থাকি, যখন শিঙ্গাধারী শিঙ্গা মুখে তুলে নিয়েছেন আর অনুমতির অপেক্ষায় কান পেতে আছেন, কখন ফুঁ দেওয়ার আদেশ হবে আর তিনি ফুঁ দেবেন? কথাটা যেন সাহাবিদের উপর ভারী হয়ে চাপল। তখন তিনি তাঁদের বললেন: তোমরা বলো, হাসবুনাল্লাহু ওয়া নি'মাল ওয়াকীল, আলাল্লাহি তাওয়াক্কালনা। আল্লাহই আমাদের জন্য যথেষ্ট, তিনি কত উত্তম অভিভাবক; আল্লাহর উপরই আমরা ভরসা করি। তিরমিযী একে হাসান বলেছেন।"
+          },
+          {
+            "en": "The narration does not soften the verse. It takes the same sound seriously enough that the Prophet ﷺ speaks of it as already near. But it does not leave his Companions alone with the weight either. He gives them words to say, and the words are about Allah, not about the Horn. Fear of that Day is not met by looking away from it, nor by letting it paralyse; it is handed to Him who is sufficient.",
+            "bn": "বর্ণনাটা আয়াতকে নরম করে না। নবী ﷺ সেই আওয়াজকে এতটাই গুরুত্ব দেন যে তার কথা বলেন খুব কাছের কিছু হিসেবে। তবে সাহাবিদের তিনি সেই বোঝার সঙ্গে একা ফেলেও রাখেন না। বলার মতো কিছু বাক্য তাঁদের হাতে দেন, আর সে বাক্যগুলো আল্লাহকে নিয়ে, শিঙ্গাকে নিয়ে নয়। সেই দিনের ভয়ের জবাব চোখ ফিরিয়ে নেওয়া নয়, আবার ভয়ে অবশ হয়ে যাওয়াও নয়। ভয়টা তুলে দিতে হয় তাঁর হাতে, যিনি যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Judge of Basra at Prayer",
+          "bn": "নামাযে বসরার কাজী"
+        },
+        "p": [
+          {
+            "en": "Two commentators record what happened to one man who recited this verse. Al-Qurtubi relays it from Abu Hibban: Zurara ibn Awfa led us in prayer, and when he reached fa-idha nuqira fi an-naqur, he fell down dead. Ibn Kathir, in the abridged English edition, gives a fuller form under the words we have reported: Zurara ibn Awfa, the judge of Basra, led the people in the morning prayer and recited this surah; reaching these verses, he made a moaning sound and fell dead. Ibn Kathir adds: may Allah have mercy on him.",
+            "bn": "এ আয়াত তিলাওয়াত করতে গিয়ে এক ব্যক্তির কী হয়েছিল, দুই মুফাসসির তা লিখে রেখেছেন। কুরতুবী আবু হিব্বান থেকে আনেন: যুরারা ইবন আওফা আমাদের ইমামতি করছিলেন। যখন তিনি ফা-ইযা নুকিরা ফিন-নাকূর পর্যন্ত পৌঁছালেন, মরে লুটিয়ে পড়লেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে 'আমাদের কাছে বর্ণিত হয়েছে' বলে আরেকটু বিস্তারিত রূপ আছে। বসরার কাজী যুরারা ইবন আওফা ফজরের নামাযে লোকদের ইমামতি করছিলেন, আর এই সূরাটি পড়ছিলেন। এ আয়াতগুলোতে পৌঁছে তিনি একটা কাতর আওয়াজ করলেন, তারপর মরে পড়ে গেলেন। ইবন কাসীর যোগ করেন: আল্লাহ তাঁর উপর রহম করুন।"
+          },
+          {
+            "en": "This is a report about one pious man, not a practice set for others, and neither commentator presents it as one. What it shows is how a person who believed in the Day heard four words about it. The verse asks every reader for something more ordinary and lasting: to let the coming sound shape patience, speech and work now. The aim is a heart that stays alive to the warning, not a body that collapses under it.",
+            "bn": "এটা একজন নেককার মানুষের ঘটনা, অন্যদের জন্য অনুসরণীয় কোনো আমল নয়, আর দুই মুফাসসিরের কেউই একে সেভাবে উপস্থাপন করেননি। ঘটনাটা দেখায়, যে মানুষ সেই দিনে সত্যিই বিশ্বাস করত, সে ওই দিনের কথা বলা চারটি শব্দ কীভাবে শুনেছিল। আয়াত প্রত্যেক পাঠকের কাছে চায় আরও সাধারণ, আরও টেকসই কিছু। আসন্ন আওয়াজটা যেন এখনই, সময় থাকতেই, তার সবর, কথা আর কাজকে গড়ে দেয়। লক্ষ্য হলো এমন এক অন্তর, যা সতর্কবাণীর প্রতি জাগ্রত থাকে। এমন শরীর নয়, যা তার ভারে ভেঙে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patience Measured Against That Day",
+          "bn": "সেই দিনের মাপে সবর"
+        },
+        "p": [
+          {
+            "en": "Read in its place, the verse gives the command before it a horizon. Be patient for your Lord, says 74:7, and the next words name the Day when the Horn is sounded. Ma'arif al-Qur'an ties that patience to the opposition the Prophet ﷺ would face for his call. Whatever the call costs now is measured against a Day on which every account is opened. Patience that knows where it is going outlasts patience that only waits for things to improve.",
+            "bn": "নিজের জায়গায় পড়লে আয়াতটি আগের আদেশকে একটা দিগন্ত দেয়। ৭৪:৭ বলে, রবের জন্য সবর করো, আর পরের শব্দগুলোই সেই দিনের নাম নেয়, যেদিন শিঙ্গায় ফুঁ দেওয়া হবে। মাআরিফুল কুরআন সেই সবরকে জুড়ে দেয় দাওয়াতের কারণে নবী ﷺ যে বিরোধিতার মুখে পড়বেন, তার সঙ্গে। দাওয়াতের দাম আজ যা-ই হোক, তা মাপা হবে সেই দিনের সঙ্গে, যেদিন প্রত্যেক হিসাব খোলা হবে। যে সবর জানে সে কোথায় যাচ্ছে, তা ক্লান্ত হয় দেরিতে। যে সবর শুধু অবস্থা ভালো হওয়ার অপেক্ষায় থাকে, তা ফুরিয়ে যায় তাড়াতাড়ি।"
+          },
+          {
+            "en": "One more thing needs saying plainly. The verses describe what the text describes: a Day that will be hard, not easy, for the disbelievers. They license nothing against any living person or community, and give no one the right to decide who among the living will find that Day hard. The very next verse, 74:11, turns to one man who set himself against the message, and the surah leaves him to Allah: leave Me with the one I created alone. That too is a handing over, not a verdict for others to carry out.",
+            "bn": "আরেকটা কথা সোজাসুজি বলা দরকার। আয়াতগুলো তা-ই বর্ণনা করে, যা পাঠে আছে: এমন এক দিন, যা কাফিরদের জন্য কঠিন হবে, সহজ হবে না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। জীবিতদের মধ্যে কার জন্য দিনটা কঠিন হবে, সে রায় দেওয়ার অধিকারও কাউকে দেয় না। ঠিক পরের আয়াত, ৭৪:১১, ফেরে একজন ব্যক্তির দিকে, যে বাণীর বিরুদ্ধে দাঁড়িয়েছিল। আর সূরা তাকে ছেড়ে দেয় আল্লাহর হাতে: আমাকে ছেড়ে দাও তার সঙ্গে, যাকে আমি একা সৃষ্টি করেছি। সেটাও এক রকম সোপর্দ করা, অন্যদের হাতে কার্যকর করার মতো কোনো রায় নয়।"
+          },
+          {
+            "en": "For the reader, the verse is a sound to prepare for rather than a scene to watch. It names no blower, no date and no place. What it does give is certainty that the sound is coming, and a reason to spend the time before it well. The Prophet's ﷺ answer to the dread was a sentence of trust in Allah. The surah's answer, in the verses around it, is a life of warning, glorifying, purifying and patience.",
+            "bn": "পাঠকের কাছে আয়াতটা দেখার মতো দৃশ্য নয়, প্রস্তুতি নেওয়ার মতো একটি আওয়াজ। তাতে ফুঁ-দাতার নাম নেই, তারিখ নেই, জায়গার বিবরণ নেই। যা আছে তা হলো নিশ্চয়তা, আওয়াজটা আসছেই। আর তার আগের সময়টা ভালোভাবে কাটানোর একটা কারণ। ভয়ের জবাবে নবী ﷺ দিয়েছিলেন আল্লাহর উপর ভরসার একটি বাক্য। আর আশপাশের আয়াতে সূরার জবাব হলো এমন এক জীবন, যাতে আছে সতর্ক করা, রবের বড়ত্ব ঘোষণা, পবিত্রতা আর সবর।"
+          }
+        ]
+      }
+    ]
+  },
   "74:11": {
     "sections": [
       {

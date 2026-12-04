@@ -39909,6 +39909,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer the Messenger ﷺ with obedience while his message is still a reminder, before refusal becomes a seizure, as it did for Pharaoh.",
     "lessonBn": "রসূল ﷺ-এর বার্তা যতক্ষণ নসিহত হয়ে আছে, ততক্ষণেই আনুগত্য দিয়ে তাঁর ডাকে সাড়া দিন। নইলে ফেরাউনের মতো অস্বীকারই একদিন কঠিন ধরা হয়ে আসে।"
+  },
+  "74:8": {
+    "reflectionEn": "Six short verses of command come first: arise and warn, glorify your Lord, purify your garments, keep away from filth, do not give to gain more, and be patient for your Lord. Then the passage turns, in four words, to a single sound: and when the Horn is sounded. The next two verses finish the sentence: that Day will be a hard day, not easy for the disbelievers. Patience is asked for now, and the reason stands at the far end of it. A sound is coming that no one can stop their ears against. I can live as if that sound were a story, or as if it were the one appointment I cannot move.",
+    "reflectionBn": "এর আগে ছয়টি ছোট আয়াতে এসেছে কয়েকটি আদেশ: ওঠো, সতর্ক করো, রবের বড়ত্ব ঘোষণা করো, পোশাক পবিত্র রাখো, নাপাকি থেকে দূরে থাকো, বেশি পাওয়ার আশায় দান করো না, আর রবের জন্য সবর করো। তারপর মাত্র চারটি শব্দে কথা ঘুরে যায় একটি আওয়াজের দিকে: যখন শিঙ্গায় ফুঁ দেওয়া হবে। পরের দুই আয়াত বাক্যটা শেষ করে: সেদিন হবে কঠিন দিন, কাফিরদের জন্য মোটেই সহজ নয়। সবর চাওয়া হচ্ছে এখন, আর তার কারণ দাঁড়িয়ে আছে পথের শেষ মাথায়। এমন এক আওয়াজ আসছে, যার সামনে কেউ কান বন্ধ রাখতে পারবে না। আমি চাইলে সেটাকে একটা গল্প ভেবে বাঁচতে পারি, আবার চাইলে ভাবতে পারি এ এমন এক সাক্ষাৎ, যার সময় আমি একটুও সরাতে পারব না।",
+    "pointsEn": [
+      "If the Horn were sounded tonight, which of today's worries would still matter to me, and which would vanish?",
+      "Where am I being asked for patience right now, and do I remember the Day that gives that patience its meaning?",
+      "When I think about the Hour, do I turn the fear into reliance on Allah, or do I push the thought away?",
+      "What would change in how I speak and spend if I truly believed that Day is hard for those who reject Him?",
+      "How can I keep this verse as a warning to myself rather than a verdict I pass on others?"
+    ],
+    "pointsBn": [
+      "আজ রাতেই যদি শিঙ্গায় ফুঁ দেওয়া হয়, আজকের কোন দুশ্চিন্তাগুলো তখনো গুরুত্ব পাবে, আর কোনগুলো উবে যাবে?",
+      "এই মুহূর্তে কোথায় আমার কাছে সবর চাওয়া হচ্ছে? সেই সবরকে যে দিনটা অর্থ দেয়, তা কি আমার মনে আছে?",
+      "কিয়ামতের কথা ভাবলে আমি কি ভয়টাকে আল্লাহর উপর ভরসায় বদলে নিই, নাকি ভাবনাটাই সরিয়ে রাখি?",
+      "যারা তাঁকে অস্বীকার করে তাদের জন্য সেদিন কঠিন, এ কথা সত্যিই বিশ্বাস করলে আমার কথাবার্তা আর খরচের ধরনে কী বদলাত?",
+      "এ আয়াতকে অন্যের বিরুদ্ধে রায় না বানিয়ে নিজের জন্য সতর্কবাণী হিসেবে ধরে রাখব কীভাবে?"
+    ],
+    "lessonEn": "The Horn will be sounded at a time no one can move. Let that Day steady your patience now, and meet its fear by relying on Allah.",
+    "lessonBn": "শিঙ্গায় ফুঁ দেওয়া হবে এমন সময়ে, যা কেউ সরাতে পারবে না। সেই দিনের কথা মনে রেখে এখন সবরে অটল থাকুন, আর তার ভয়ের জবাব দিন আল্লাহর উপর ভরসা দিয়ে।"
   }
 };
 
