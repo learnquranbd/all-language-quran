@@ -42683,6 +42683,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Riba and wealth taken without right cost more than they bring; check your earnings for loopholes and unjust gain, and read the verse as a warning to yourself, not a verdict on others.",
     "lessonBn": "সুদ আর হক ছাড়া নেওয়া সম্পদ যা দেয়, কেড়ে নেয় তার চেয়ে বেশি। নিজের উপার্জনে ফাঁকফোকর আর অন্যায় লাভ খুঁজে দেখুন, আর আয়াতটাকে অন্যের বিরুদ্ধে রায় নয়, নিজের জন্য সতর্কবার্তা হিসেবে পড়ুন।"
+  },
+  "4:167": {
+    "reflectionEn": "The verse names two acts, not one. Some people refuse the truth and stop there; their loss is their own. Others refuse it and then stand in the doorway, telling whoever comes that there is nothing inside worth seeing. The verse says of them that they have strayed, and strayed far. A wrong kept to oneself is heavy enough; a wrong handed on keeps travelling after the one who handed it on. The verse is not a label for any people today. It is a question for me. Has a remark of mine, a sneer or a careless doubt, ever made someone else turn back from a good they were moving toward? And whom have I ever helped to walk in?",
+    "reflectionBn": "আয়াতটি একটি নয়, দুটি কাজের কথা বলে। কেউ সত্য মানে না, এবং সেখানেই থেমে যায়; ক্ষতিটা তার নিজের। আবার কেউ নিজে মানে না, তারপর দরজায় দাঁড়িয়ে যায়। যে-ই ভেতরে আসতে চায়, তাকে বলে দেয়, ভেতরে দেখার মতো কিছু নেই। এদের সম্পর্কে আয়াত বলে, তারা পথ হারিয়েছে, আর হারিয়েছে বহু দূরে। নিজের ভেতরে রাখা অন্যায়ই যথেষ্ট ভারী। কিন্তু যে অন্যায় অন্যের হাতে তুলে দেওয়া হয়, তা দাতার পিছু পিছু চলতেই থাকে। আয়াতটি আজকের কোনো জাতির গায়ে লাগানোর তকমা নয়। এ প্রশ্ন আমার নিজের কাছে। আমার কোনো মন্তব্য, কোনো বাঁকা হাসি বা অসতর্ক সন্দেহ কি কখনো কাউকে এমন কোনো ভালো কাজ থেকে ফিরিয়ে দিয়েছে, যার দিকে সে এগোচ্ছিল? আর কাকে আমি কখনো ভেতরে ঢুকতে সাহায্য করেছি?",
+    "pointsEn": [
+      "When I disagree with something true, do I keep my doubt to myself, or do I spread it to people who had not asked?",
+      "Who in my circle was moving toward prayer, the Qur'an or a good habit, and what did my words do to that movement?",
+      "Have I ever made religion look smaller or harder than it is, so that someone found it easier to walk away?",
+      "If my influence on others is counted along with my own deeds, which way has it pointed them this year?",
+      "What one thing can I do this week to open a door for someone instead of standing in it?"
+    ],
+    "pointsBn": [
+      "কোনো সত্য কথার সঙ্গে আমি একমত না হলে সন্দেহটা কি নিজের মধ্যে রাখি, নাকি যারা জানতে চায়নি তাদের মধ্যেও ছড়িয়ে দিই?",
+      "আমার আশেপাশে কে নামাজ, কুরআন বা কোনো ভালো অভ্যাসের দিকে এগোচ্ছিল? আমার কথা সেই এগোনোর উপর কী প্রভাব ফেলেছে?",
+      "দ্বীনকে কি আমি কখনো আসলের চেয়ে ছোট বা কঠিন করে দেখিয়েছি, যাতে কারও পক্ষে মুখ ফিরিয়ে নেওয়া সহজ হয়ে গেছে?",
+      "আমার নিজের আমলের সঙ্গে যদি অন্যদের উপর আমার প্রভাবও হিসাবে ধরা হয়, এ বছর সেই প্রভাব তাদের কোন দিকে ঠেলেছে?",
+      "দরজায় দাঁড়িয়ে না থেকে কারও জন্য দরজাটা খুলে দিতে এ সপ্তাহে আমি কোন একটি কাজ করতে পারি?"
+    ],
+    "lessonEn": "Refusing the truth harms the one who refuses; turning others away from it doubles the loss. Guard your words so they never stand between someone and Allah's way.",
+    "lessonBn": "সত্য না মানলে ক্ষতি নিজের। অন্যকে তা থেকে ফিরিয়ে দিলে ক্ষতি হয় দ্বিগুণ। নিজের কথাকে সামলে রাখুন, যেন তা কখনো কারও আর আল্লাহর পথের মাঝে দেয়াল হয়ে না দাঁড়ায়।"
   }
 };
 

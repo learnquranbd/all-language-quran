@@ -10611,6 +10611,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:167": {
+    "sections": [
+      {
+        "h": {
+          "en": "Right After the Witness",
+          "bn": "সাক্ষ্যের ঠিক পরেই"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina kafaru wa-saddu 'an sabil Allah, qad dallu dalalan ba'idan: indeed, those who disbelieve and avert others from the way of Allah have certainly gone far astray. Eleven Arabic words, at a turning point. The verses before them, in Ibn Kathir's summary, affirm the Prophet's ﷺ prophethood against those who denied him: 4:163 set the Prophet ﷺ in the line of revelation running from Nuh (AS), 4:165 said messengers were sent so that no one would have an excuse left, and 4:166 said Allah Himself bears witness to what He sent down, with the angels as witnesses too.",
+            "bn": "ইন্নাল্লাযীনা কাফারূ ওয়া সাদ্দূ আন সাবীলিল্লাহি, কাদ দাল্লূ দালালান বাঈদা: যারা কুফরি করে আর অন্যদের আল্লাহর পথ থেকে ফিরিয়ে রাখে, তারা নিশ্চয়ই বহু দূরের পথভ্রষ্টতায় হারিয়ে গেছে। আরবিতে মোট ১১টি শব্দ, আর এগুলো আসে আলোচনার এক মোড়ে। ইবন কাসীরের সারকথায়, আগের আয়াতগুলো নবী ﷺ-এর নবুওয়াতকে দৃঢ় করে, যারা তা অস্বীকার করেছিল তাদের জবাবে। ৪:১৬৩ নবী ﷺ-কে দাঁড় করায় নূহ (আঃ) থেকে চলে আসা ওয়াহির ধারায়। ৪:১৬৫ বলে, রাসূলদের পাঠানো হয়েছে যাতে কারও হাতে কোনো অজুহাত না থাকে। ৪:১৬৬ বলে, তিনি যা নাযিল করেছেন তার সাক্ষী আল্লাহ নিজে, আর ফেরেশতারাও সাক্ষী।"
+          },
+          {
+            "en": "As-Sa'di draws the line between the two halves. Once Allah had told of the mission of the messengers and of the mission of their Seal, Muhammad ﷺ, and had borne witness to it with His angels, what was witnessed stood established; believing them, having faith in them and following them became binding. Then, he says, Allah threatened whoever disbelieves in them, and this verse is that threat. The evidence has been laid out; now the passage turns to those who looked at it and refused.",
+            "bn": "দুই অংশের যোগসূত্রটা সা'দী দেখিয়ে দেন। আল্লাহ রাসূলদের রিসালাতের কথা জানালেন, তাঁদের শেষজন মুহাম্মাদ ﷺ-এর রিসালাতের কথাও জানালেন, আর ফেরেশতাদের সঙ্গে নিয়ে নিজে তার সাক্ষ্য দিলেন। তাতে যার সাক্ষ্য দেওয়া হলো, তা প্রতিষ্ঠিত হয়ে গেল। তাঁদের সত্য বলে মানা, তাঁদের উপর ঈমান আনা আর তাঁদের অনুসরণ করা তখন অপরিহার্য। এরপর, সা'দী বলেন, যে তাঁদের অস্বীকার করে আল্লাহ তাকে সতর্ক করলেন, আর এ আয়াতই সেই সতর্কবাণী। প্রমাণ সাজিয়ে রাখা হয়েছে। এবার কথা তাদের নিয়ে, যারা তা দেখেও মেনে নেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refusing, Then Blocking",
+          "bn": "অস্বীকার, তারপর বাধা"
+        },
+        "p": [
+          {
+            "en": "The verse pairs two verbs with a plain and. Kafaru: they disbelieved. Wa-saddu 'an sabil Allah: and they turned others away from the way of Allah. At-Tabari reads the first as a denial made after knowledge: they rejected the Prophet's ﷺ prophethood after they knew it, and refused that Allah had revealed His Book to him. The Muyassar keeps it short: those who denied your prophethood. The second verb reaches outward. What is blocked is not only the self but the road other people were about to walk.",
+            "bn": "আয়াতটি দুটি ক্রিয়াকে সাদামাটা একটা 'আর' দিয়ে জুড়ে দেয়। কাফারূ: তারা কুফরি করল। ওয়া সাদ্দূ আন সাবীলিল্লাহ: আর তারা অন্যদের আল্লাহর পথ থেকে ফিরিয়ে রাখল। তাবারী প্রথমটিকে পড়েন জেনেশুনে অস্বীকার হিসেবে। নবী ﷺ-এর নবুওয়াত জানার পরও তারা তা মানেনি, আর মানেনি যে আল্লাহ তাঁর কাছে নিজের কিতাব ওয়াহি করেছেন। মুয়াসসার সংক্ষেপে বলে: যারা আপনার নবুওয়াত অস্বীকার করেছে। দ্বিতীয় ক্রিয়াটি বাইরের দিকে হাত বাড়ায়। এখানে আটকানো হচ্ছে শুধু নিজেকে নয়, অন্য মানুষ যে পথে পা রাখতে যাচ্ছিল সেই পথটাকেও।"
+          },
+          {
+            "en": "What is the way of Allah here? At-Tabari answers directly: the religion with which Allah sent you to His creation, and that is Islam. The Muyassar says the same in its own words: they blocked people from Islam. Ibn Kathir describes the second act as effort: they strove to turn people away from following the truth and taking it as their model. So the verse is not describing a private doubt. It describes a person who has made up his own mind and then works to make up the minds of others in the same direction.",
+            "bn": "এখানে আল্লাহর পথ বলতে কী বোঝানো হয়েছে? তাবারী সরাসরি জবাব দেন: যে দ্বীন দিয়ে আল্লাহ আপনাকে তাঁর সৃষ্টির কাছে পাঠিয়েছেন, আর তা হলো ইসলাম। মুয়াসসারও নিজের ভাষায় একই কথা বলে: তারা মানুষকে ইসলাম থেকে আটকে রেখেছে। ইবন কাসীর দ্বিতীয় কাজটিকে বর্ণনা করেন চেষ্টা হিসেবে: সত্যের অনুসরণ আর তাকে আদর্শ হিসেবে গ্রহণ করা থেকে মানুষকে ফেরাতে তারা খেটে গেছে। তাই আয়াতটি কারও ব্যক্তিগত সংশয়ের ছবি নয়। এ এমন মানুষের ছবি, যে নিজের সিদ্ধান্ত নিয়ে ফেলেছে, আর এখন অন্যদেরও একই সিদ্ধান্তে পৌঁছে দিতে খাটছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Distance Without Measure",
+          "bn": "মাপহীন এক দূরত্ব"
+        },
+        "p": [
+          {
+            "en": "Qad dallu dalalan ba'idan. The verb is followed by its own noun, strayed a straying, and then the noun is given a size: far. At-Tabari explains it with a picture of a road. They have swerved from the straight line of the way, a severe swerving, and left al-mahajja, the clear beaten track. Then he says what the picture means: their straying is their missing the religion of Allah, the one He approved for His servants and sent His messengers with.",
+            "bn": "কাদ দাল্লূ দালালান বাঈদা। ক্রিয়ার পরে আবার এসেছে একই শব্দ, পথ হারাল এক পথ হারানো, আর তারপর সেই পথ হারানোর মাপ বলে দেওয়া হয়েছে: বহু দূরের। তাবারী একটা রাস্তার ছবি দিয়ে এর ব্যাখ্যা করেন। তারা পথের সোজা রেখা থেকে সরে গেছে, ভীষণভাবে সরে গেছে, আর ছেড়ে এসেছে আল-মাহাজ্জা, মানে চলাচলে স্পষ্ট হয়ে যাওয়া রাজপথ। তারপর তিনি বলে দেন ছবিটার মানে কী। তাদের পথ হারানো মানে আল্লাহর দ্বীনকে হারিয়ে ফেলা, যে দ্বীন তিনি বান্দাদের জন্য পছন্দ করেছেন আর যা দিয়ে রাসূলদের পাঠিয়েছেন।"
+          },
+          {
+            "en": "Ibn Kathir uses the language of distance: they went out from the truth and strayed from it, and grew far from it, a great and wide distance. The Muyassar says they became far from the road of truth, severely far. Nothing in these readings softens the word. A person who has merely taken a wrong turn can still see the road. The verse describes someone who has gone so far from it that the way back is long, and who has, in the same journey, taken others with him.",
+            "bn": "ইবন কাসীর দূরত্বের ভাষা ব্যবহার করেন। তারা সত্য থেকে বেরিয়ে গেছে, তা থেকে পথ হারিয়েছে, আর তা থেকে দূরে সরে গেছে বিশাল আর বিস্তৃত দূরত্বে। মুয়াসসার বলে, তারা সত্যের পথ থেকে অনেক দূরে চলে গেছে। এসব ব্যাখ্যার কোনোটিই শব্দটাকে নরম করে না। যে শুধু একটা ভুল মোড় নিয়েছে, সে এখনো রাস্তা দেখতে পায়। আয়াতটি এমন একজনের কথা বলে, যে রাস্তা থেকে এত দূরে চলে গেছে যে ফেরার পথ লম্বা হয়ে গেছে। আর এই একই যাত্রায় সে অন্যদেরও সঙ্গে টেনে নিয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Group or Open Door",
+          "bn": "নির্দিষ্ট দল, নাকি খোলা দরজা"
+        },
+        "p": [
+          {
+            "en": "The commentators differ on whom the verse has in view first. At-Tabari ties it to the passage: those of the People of the Book whose story Allah had just told His Prophet ﷺ, who denied his prophethood after knowing it. Al-Qurtubi is shorter still: it means the Jews, and he glosses kafaru as zalamu, they did wrong. At-Tabari's phrase, whose story was told, points back to the long account of the People of the Book in this part of the surah; 4:160 had already used the same phrase, averting from the way of Allah.",
+            "bn": "আয়াতটি প্রথমত কাদের দিকে ইঙ্গিত করছে, তা নিয়ে তাফসীরকারদের মধ্যে ভিন্নতা আছে। তাবারী একে আগের আলোচনার সঙ্গে বাঁধেন। তাঁর মতে এরা আহলে কিতাবের সেই লোকেরা, যাদের কাহিনি আল্লাহ এইমাত্র তাঁর নবী ﷺ-কে শুনিয়েছেন, যারা জেনেশুনে তাঁর নবুওয়াত অস্বীকার করেছে। কুরতুবী আরও সংক্ষেপে বলেন, এখানে উদ্দেশ্য ইহুদিরা, আর কাফারূ-র অর্থ করেন যালামূ, অর্থাৎ তারা অন্যায় করেছে। তাবারীর 'যাদের কাহিনি শোনানো হয়েছে' কথাটি ফিরে তাকায় সূরার এই অংশজুড়ে চলা আহলে কিতাবের দীর্ঘ বিবরণের দিকে। ৪:১৬০ আয়াতেও একই কথা এসেছে: আল্লাহর পথে বাধা দেওয়া।"
+          },
+          {
+            "en": "As-Sa'di and Ibn Kathir name no group. For as-Sa'di the verse threatens whoever disbelieves in the messengers after the witness has been given; for Ibn Kathir it describes those who disbelieved in themselves and worked to keep people from the truth. The Muyassar, addressing the Prophet ﷺ, says only: those who denied your prophethood. These readings sit side by side without contradiction, one pointing to the first audience and the other to the description that audience fitted. This article records both and does not choose between them.",
+            "bn": "সা'দী আর ইবন কাসীর কোনো দলের নাম নেন না। সা'দীর কাছে আয়াতটি তাদের প্রতি সতর্কবাণী, যারা সাক্ষ্য দেওয়ার পরও রাসূলদের অস্বীকার করে। ইবন কাসীরের কাছে এটি তাদের বর্ণনা, যারা নিজেরা কুফরি করেছে আর মানুষকে সত্য থেকে আটকাতে খেটেছে। মুয়াসসার নবী ﷺ-কে সম্বোধন করে শুধু বলে: যারা আপনার নবুওয়াত অস্বীকার করেছে। ব্যাখ্যাগুলো পাশাপাশি থাকে, একটি আরেকটিকে কাটে না। একটি দেখায় প্রথম শ্রোতাদের, অন্যটি দেখায় সেই বৈশিষ্ট্য, যা ওই শ্রোতাদের সঙ্গে মিলে গিয়েছিল। এ লেখা দুটোই তুলে ধরে, কোনোটিকে বেছে নেয় না।"
+          },
+          {
+            "en": "No hadith is attached to this verse in the commentaries read for it, and none of them gives an occasion of revelation for it. Ma'arif al-Qur'an relays a report from Ibn 'Abbas (RA) about a group of Jews who came to the Prophet ﷺ, but it gives no source or grading for it and attaches it to the verse before, 4:166, not to this one. It is mentioned here only so that a reader who meets it elsewhere knows where it belongs. Nothing in this article is built on it.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিতে এর সঙ্গে যুক্ত কোনো হাদীস নেই, নাযিলের কোনো উপলক্ষও কেউ উল্লেখ করেননি। মাআরিফুল কুরআন ইবন আব্বাস (রাঃ)-এর সূত্রে একদল ইহুদির নবী ﷺ-এর কাছে আসার একটি বর্ণনা আনে। কিন্তু এর কোনো সূত্র বা মান উল্লেখ করে না, আর বর্ণনাটি জুড়ে দেয় আগের আয়াত ৪:১৬৬-এর সঙ্গে, এ আয়াতের সঙ্গে নয়। কেউ অন্য কোথাও এটি পেলে যেন জানেন এর জায়গা কোথায়, শুধু সে জন্যই এখানে উল্লেখ করা হলো। এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Road Was Narrowed",
+          "bn": "পথ যেভাবে সরু করা হলো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari describes how, in his reading, the blocking was done. When people from among the idolaters asked them about Muhammad ﷺ, they would answer: we do not find the description of Muhammad in our Book. They also claimed that a covenant had been made with them that prophethood would come only among the descendants of Harun (AS) and the line of Dawud (AS). He adds, and similar things, by which they held people back from following the Messenger of Allah ﷺ and from believing him and what he brought.",
+            "bn": "তাবারী তাঁর ব্যাখ্যায় বলেন, বাধাটা কীভাবে দেওয়া হতো। মুশরিকদের মধ্য থেকে কেউ যখন তাদের কাছে মুহাম্মাদ ﷺ সম্পর্কে জানতে চাইত, তারা বলত: আমাদের কিতাবে আমরা মুহাম্মাদের বৈশিষ্ট্যের বর্ণনা পাই না। তারা এ দাবিও করত যে তাদের কাছ থেকে অঙ্গীকার নেওয়া হয়েছে, নবুওয়াত আসবে কেবল হারূন (আঃ)-এর সন্তানদের মধ্যে আর দাউদ (আঃ)-এর বংশে। তাবারী যোগ করেন, এমন আরও নানা কথা দিয়ে তারা মানুষকে আল্লাহর রাসূল ﷺ-এর অনুসরণ থেকে, তাঁকে আর তাঁর আনা বার্তাকে সত্য বলে মানা থেকে পিছিয়ে রাখত।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same two sayings and a third: that the Torah says the law of Musa (AS) is never abrogated. Al-Baghawi names a single method, the concealing of the description of Muhammad ﷺ. Ma'arif al-Qur'an, writing on the whole group of verses, speaks of concealing his traits and the signs of his coming present in the Torah, and of setting before others things that were not there, or that had been jumbled together, so that the truth was distorted. Each of these is the commentator's own report of what happened in that setting.",
+            "bn": "কুরতুবী ওই দুটি কথা আনেন, সঙ্গে তৃতীয় একটিও: তাওরাতে আছে, মূসা (আঃ)-এর শরীয়ত কখনো রহিত হবে না। বাগাভী একটিমাত্র পদ্ধতির কথা বলেন, মুহাম্মাদ ﷺ-এর বৈশিষ্ট্যের বর্ণনা গোপন করা। মাআরিফুল কুরআন পুরো আয়াতগুচ্ছের আলোচনায় বলে, তাওরাতে তাঁর যে গুণাবলি আর তাঁর আগমনের যে আলামত ছিল, তারা তা লুকিয়ে রাখত। আর অন্যদের সামনে এমন কথা হাজির করত, যা সেখানে ছিলই না, কিংবা যা জট পাকিয়ে সত্যকে বিকৃত করা হয়েছিল। এর প্রতিটি তাফসীরকারের নিজের বিবরণ, সেই সময়ের সেই পরিস্থিতিতে কী ঘটেছিল তার।"
+          },
+          {
+            "en": "What these reports share is a method, not an argument. None of the sayings they record answers the evidence; each one gives a listener a reason not to look at it. Notice too that, in at-Tabari's account, the people being turned away had come asking. The obstruction was a reply to an honest question. That detail sharpens the picture: a door was opened by someone else's curiosity, and the person standing at it chose to close it.",
+            "bn": "এই বিবরণগুলোর মধ্যে মিল একটা পদ্ধতিতে, কোনো যুক্তিতে নয়। যে কথাগুলোর উল্লেখ আছে, তার কোনোটি প্রমাণের জবাব দেয় না। প্রতিটি কেবল শ্রোতাকে প্রমাণের দিকে না তাকানোর একটা কারণ ধরিয়ে দেয়। খেয়াল করার মতো আরেকটি বিষয়: তাবারীর বিবরণে যাদের ফিরিয়ে দেওয়া হচ্ছিল, তারা নিজেরাই প্রশ্ন নিয়ে এসেছিল। বাধাটা ছিল একটি সৎ প্রশ্নের জবাব। এই খুঁটিনাটি ছবিটাকে আরও স্পষ্ট করে। অন্যের কৌতূহল একটা দরজা খুলে দিয়েছিল, আর দরজায় দাঁড়ানো লোকটি তা বন্ধ করে দেওয়া বেছে নিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Sins, Two Losses",
+          "bn": "দুই গুনাহ, দুই ক্ষতি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the far straying through the two verbs. They combined disbelief in themselves with turning people away from the way of Allah, and these, he says, are the leaders of disbelief and the callers to misguidance. Then he asks: what straying is greater than that of a person who strays himself and leads others astray? Such a person, in his words, comes back carrying both sins, returns with both losses, and has missed both guidances, his own and the guidance he kept from others.",
+            "bn": "সা'দী বহু দূরের পথ হারানোকে পড়েন দুই ক্রিয়ার ভেতর দিয়ে। তারা নিজেদের কুফরির সঙ্গে মানুষকে আল্লাহর পথ থেকে ফেরানোকে এক করেছে। তিনি বলেন, এরাই কুফরির নেতা, পথভ্রষ্টতার দিকে আহ্বানকারী। তারপর তিনি প্রশ্ন রাখেন: যে নিজে পথ হারায় আর অন্যকেও পথ হারা করে, তার চেয়ে বড় পথভ্রষ্টতা আর কার? তাঁর ভাষায়, এমন মানুষ দুই গুনাহের বোঝা নিয়ে ফেরে, দুই ক্ষতি নিয়ে ফেরে। আর দুই হিদায়াতই তার হাতছাড়া হয়, নিজের হিদায়াত আর যা থেকে সে অন্যদের আটকে রেখেছে সেটাও।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same reason in one line: they strayed far because they disbelieved and, on top of that, kept people from Islam. Ibn Kathir's wording has the same two parts: they disbelieved in themselves and did not follow the truth, and they strove to turn people from following it, and only then does he speak of the distance. Two commentators, then, give the doubling as the reason, and Ibn Kathir's order points the same way. At-Tabari, as seen above, puts the weight on what was lost: the religion of Allah itself. The two emphases fit together rather than compete.",
+            "bn": "কুরতুবী একই কারণ দেন এক বাক্যে: তারা বহু দূরে পথ হারিয়েছে, কারণ তারা কুফরি করেছে, আর তার উপর মানুষকে ইসলাম থেকে আটকেছে। ইবন কাসীরের ভাষাতেও একই দুটি অংশ: তারা নিজেরা কুফরি করেছে, সত্যের অনুসরণ করেনি, আর মানুষকে তার অনুসরণ থেকে ফেরাতে খেটেছে। এরপরই তিনি দূরত্বের কথা বলেন। তাহলে দুজন তাফসীরকার এই দ্বিগুণ হওয়াকেই কারণ হিসেবে দেখান, আর ইবন কাসীরের ক্রমও সেদিকেই ইঙ্গিত করে। তাবারী, আগেই দেখা গেছে, জোর দেন যা হারানো হলো তার উপর, অর্থাৎ খোদ আল্লাহর দ্বীন। দুটি জোর পরস্পরকে কাটে না, বরং মিলে যায়।"
+          },
+          {
+            "en": "The Qur'an states the same arithmetic elsewhere in its own words, though the commentaries read here do not cite these verses. In 16:25 those who mislead others bear their own burdens in full on the Day of Resurrection, and some of the burdens of those they misguided without knowledge. In 29:13 they carry their own burdens and other burdens along with them. Set beside 4:167, these verses show that a word which turns someone away does not stay behind when its speaker moves on.",
+            "bn": "কুরআন অন্য জায়গায় নিজের ভাষায় একই হিসাবের কথা বলে, যদিও এখানে পড়া তাফসীরগুলো এই আয়াতগুলোর উল্লেখ করেনি। ১৬:২৫ আয়াতে যারা অন্যদের বিভ্রান্ত করে, কিয়ামতের দিন তারা নিজেদের বোঝা পুরোপুরি বইবে, সঙ্গে তাদের বোঝারও কিছু অংশ, যাদের তারা না জেনে পথভ্রষ্ট করেছে। ২৯:১৩ আয়াতে তারা নিজেদের বোঝা বইবে, আর তার সঙ্গে আরও বোঝা। ৪:১৬৭-এর পাশে রাখলে এ আয়াতগুলো দেখায়, যে কথা কাউকে ফিরিয়ে দেয়, বক্তা সরে গেলেও সে কথা পেছনে পড়ে থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Verdict Goes Next",
+          "bn": "রায় এরপর যেদিকে যায়"
+        },
+        "p": [
+          {
+            "en": "This verse describes; the next two pronounce. Ibn Kathir, still within the Arabic of his comment on 4:167, moves straight on: Allah then tells of His judgment on those who disbelieve in His signs, His Book and His Messenger, who wrong themselves by that and by blocking His way, committing sins and violating what He made sacred, that He will not forgive them. That judgment belongs to 4:168 and 4:169, which deserve their own reading.",
+            "bn": "এই আয়াত বর্ণনা দেয়, পরের দুটি আয়াত রায় শোনায়। ইবন কাসীর ৪:১৬৭-এর আরবি ব্যাখ্যার ভেতরেই সোজা এগিয়ে যান। এরপর আল্লাহ জানান তাদের ব্যাপারে তাঁর বিধান, যারা তাঁর আয়াত, তাঁর কিতাব আর তাঁর রাসূলকে অস্বীকার করে, এর মাধ্যমে আর তাঁর পথে বাধা দিয়ে, গুনাহ করে আর তাঁর নিষেধের সীমা ভেঙে নিজেদের উপর জুলুম করে: তিনি তাদের ক্ষমা করবেন না। সেই রায় ৪:১৬৮ ও ৪:১৬৯ আয়াতের বিষয়, যার আলাদা পাঠ দরকার।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws a conclusion from the group of verses: guidance, the ability to find the straight path, depends on following the Prophet ﷺ. And immediately after the verdict, the passage opens again. 4:170 turns to all mankind with an invitation: the Messenger has come to you with the truth from your Lord, so believe. The verse about those who block the way is set between a divine witness and a renewed call, and the call is still being made.",
+            "bn": "মাআরিফুল কুরআন এই আয়াতগুচ্ছ থেকে একটি সিদ্ধান্ত টানে: হিদায়াত, অর্থাৎ সোজা পথ খুঁজে পাওয়ার সামর্থ্য, নির্ভর করে নবী ﷺ-এর অনুসরণের উপর। আর রায়ের ঠিক পরেই আলোচনা আবার খুলে যায়। ৪:১৭০ গোটা মানবজাতির দিকে ফিরে দাওয়াত দেয়: রাসূল তোমাদের রবের কাছ থেকে সত্য নিয়ে তোমাদের কাছে এসেছেন, তাই ঈমান আনো। যারা পথ আটকায় তাদের নিয়ে আয়াতটি বসানো আছে আল্লাহর সাক্ষ্য আর নতুন এক আহ্বানের মাঝখানে, আর সেই আহ্বান এখনো চলছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Stance, Not a Label",
+          "bn": "একটি অবস্থান, কোনো তকমা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a stance: disbelieving, and then working to keep others from the truth. The commentators connect it to people in the Prophet's ﷺ own time, and the sayings they report are their accounts of that setting. The verse is not a label for any people, faith community or nation living today, and it licenses no hostility, suspicion or political claim against anyone. Anyone, of any background, can take the stance it describes. That is exactly why the verse is worth reading as a warning rather than as a verdict on others.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটি অবস্থানের বর্ণনা দেয়: কুফরি করা, তারপর অন্যদের সত্য থেকে আটকে রাখতে খাটা। তাফসীরকারেরা একে নবী ﷺ-এর নিজের যুগের মানুষের সঙ্গে যুক্ত করেন, আর তাঁরা যেসব কথা উল্লেখ করেন, তা সেই পরিস্থিতিরই বিবরণ। আজকের কোনো জাতি, কোনো ধর্মীয় সম্প্রদায় বা কোনো দেশের গায়ে লাগানোর তকমা এ আয়াত নয়। কারও প্রতি শত্রুতা, সন্দেহ বা রাজনৈতিক দাবির কোনো অনুমতিও এটি দেয় না। যে কোনো পটভূমির যে কেউ এই অবস্থান নিতে পারে। ঠিক এ কারণেই আয়াতটিকে অন্যদের উপর রায় হিসেবে নয়, নিজের জন্য সতর্কবাণী হিসেবে পড়া দরকার।"
+          },
+          {
+            "en": "Read that way, the verse turns toward the reader. Blocking the way of Allah does not always take the form of a denial. It can be a mocking remark to someone who has just started praying, a habit of making the religion look harsher or smaller than it is, a doubt passed on to someone who never asked for it, or an example so careless that it makes others think faith changes nothing. None of these is what the verse names, but each walks a short distance down the same road.",
+            "bn": "এভাবে পড়লে আয়াতটি পাঠকের দিকেই ফিরে আসে। আল্লাহর পথে বাধা সবসময় অস্বীকারের চেহারায় আসে না। কেউ সবে নামাজ শুরু করেছে, তাকে নিয়ে ঠাট্টা করা হতে পারে সেই বাধা। দ্বীনকে আসলের চেয়ে কঠোর বা ছোট করে দেখানোর অভ্যাসও হতে পারে। যে জানতে চায়নি, তার মনে একটা সন্দেহ ঢুকিয়ে দেওয়াও হতে পারে। কিংবা নিজের এমন বেপরোয়া আচরণ, যা দেখে অন্যরা ভাবে ঈমানে কিছুই বদলায় না। এর কোনোটিই আয়াতে বলা সেই কাজ নয়। কিন্তু প্রতিটি সেই একই পথে খানিকটা হেঁটে যায়।"
+          },
+          {
+            "en": "As-Sa'di's line is about loss, but a reader may also hear its reverse as a hope. If turning someone away doubles a loss, then helping someone toward the way of Allah is never a private gain. The question the verse leaves is simple and personal: when people come near me asking, as they came asking in at-Tabari's account, do they leave closer to the truth or further from it?",
+            "bn": "সা'দীর কথাটা ক্ষতি নিয়ে, তবে পাঠক এর উল্টো দিকটা আশা হিসেবেও শুনতে পারেন। কাউকে ফিরিয়ে দিলে যদি ক্ষতি দ্বিগুণ হয়, তবে কাউকে আল্লাহর পথের দিকে এগিয়ে দেওয়াও কখনো শুধু নিজের লাভ থাকে না। আয়াতটি যে প্রশ্ন রেখে যায় তা সহজ, আর একান্ত নিজের। তাবারীর বিবরণে যেমন লোকেরা প্রশ্ন নিয়ে এসেছিল, তেমনি মানুষ যখন প্রশ্ন নিয়ে আমার কাছে আসে, তারা কি সত্যের আরও কাছে গিয়ে ফেরে, নাকি আরও দূরে?"
+          }
+        ]
+      }
+    ]
+  },
   "4:170": {
     "sections": [
       {
