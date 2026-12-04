@@ -11,6 +11,154 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "69:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Name Set Down Alone",
+          "bn": "একা দাঁড়ানো একটি নাম"
+        },
+        "p": [
+          {
+            "en": "Al-haqqa. The verse is one word, and the surah takes its name from it. No verb comes before it and nothing is said about it yet; it simply stands, the way a herald might call out a single word and wait. The next two verses only turn it into a question, what is al-haqqa, and what can make you know what al-haqqa is, before 69:4 turns to the peoples who denied it. Everything that follows hangs on this first word, so the commentators pause on it.",
+            "bn": "আল-হাক্কাহ। আয়াতটি একটিমাত্র শব্দ, আর সূরার নামও এসেছে এ থেকেই। আগে কোনো ক্রিয়া নেই, শব্দটি সম্পর্কে এখনো কিছু বলাও হয়নি। শব্দটি শুধু দাঁড়িয়ে আছে, যেন কোনো ঘোষক একটি শব্দ উচ্চারণ করে থেমে অপেক্ষা করছে। পরের দুটি আয়াত এটিকে শুধু প্রশ্নে রূপ দেয়: আল-হাক্কাহ কী? আর কিসে আপনাকে জানাবে আল-হাক্কাহ কী? তারপর ৬৯:৪ আয়াত চলে যায় সেই জাতিগুলোর দিকে, যারা একে মিথ্যা বলেছিল। পরের সবকিছু ঝুলে আছে এই প্রথম শব্দের উপর, তাই তাফসীরকারেরা এখানে থামেন।"
+          },
+          {
+            "en": "On what the word refers to there is no dispute. At-Tabari relays from Ibn Abbas (RA) that al-haqqa is one of the names of the Day of Resurrection, which Allah made great and warned His servants of. He relays from Ikrima and from ad-Dahhak the same identification in a single word: the Resurrection. Ibn Kathir, as-Sa'di and al-Baghawi all open the same way. The question the commentators answer differently is not which day is meant, but why this particular name was given to it.",
+            "bn": "শব্দটি কাকে বোঝায়, তা নিয়ে কোনো মতভেদ নেই। তাবারী ইবন আব্বাস (রাঃ) থেকে আনেন: আল-হাক্কাহ কিয়ামতের দিনের নামগুলোর একটি, আল্লাহ একে মহান করেছেন আর বান্দাদের এ সম্পর্কে সাবধান করেছেন। ইকরিমা ও দাহহাক থেকেও তিনি একই কথা আনেন এক শব্দে: কিয়ামত। ইবন কাসীর, সা'দী ও বাগাভীও শুরু করেন এভাবেই। তাফসীরকারেরা যে প্রশ্নে ভিন্ন ভিন্ন উত্তর দেন, তা হলো কোন দিনের কথা বলা হচ্ছে সেটা নয়, বরং দিনটির ঠিক এই নামটি কেন।"
+          },
+          {
+            "en": "The surah is Makkan. Al-Qurtubi says so in everyone's word and counts fifty-one verses; Ibn Kathir and al-Baghawi likewise call it Makkan. Ma'arif al-Qur'an describes it as almost wholly devoted to the certainty of the Resurrection, its terrors, and the end of those who denied and those who believed. That is the frame for this word: a surah that soon tells of peoples who called the Day a lie opens by naming it for the very thing they denied, that it would come true.",
+            "bn": "সূরাটি মাক্কী। কুরতুবী বলেন, এ ব্যাপারে সবাই একমত, আর আয়াত গোনেন একান্নটি। ইবন কাসীর ও বাগাভীও একে মাক্কী বলেন। মাআরিফুল কুরআনের ভাষায়, সূরাটির প্রায় পুরোটাই কিয়ামতের অনিবার্যতা, তার বিভীষিকা, আর অস্বীকারকারী ও মুমিনদের পরিণাম নিয়ে। এই শব্দকে বুঝতে হবে এই প্রেক্ষাপটে। যে সূরা একটু পরেই শোনাবে দিনটিকে মিথ্যা বলা জাতিগুলোর কথা, তা শুরু হচ্ছে দিনটিকে এমন নামে ডেকে, যা ঠিক তাদের অস্বীকারের জবাব: দিনটি সত্য হয়ে আসবেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Thing Falls Due",
+          "bn": "যখন কিছু পাওনা হয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "The word comes from the root h-q-q, the root of haqq, truth and due. At-Tabari and al-Baghawi both give the everyday Arabic usage that anchors it: haqqa 'alayhi ash-shay', said when a thing has become binding on someone, as a debt falls due. Al-Baghawi supports it with a verse from az-Zumar, where those driven to Hell admit that the messengers came, but the word of punishment came true against the disbelievers (39:71). The same verb, haqqat, there means a sentence that has become due and can no longer be turned aside.",
+            "bn": "শব্দটি এসেছে হ-ক-ক ধাতু থেকে, যে ধাতু থেকে এসেছে হক, অর্থাৎ সত্য ও প্রাপ্য। তাবারী ও বাগাভী দুজনেই আরবের রোজকার একটি ব্যবহার তুলে ধরেন, যার উপর অর্থটি দাঁড়িয়ে আছে: হাক্কা আলাইহিশ শাই'। কোনো কিছু কারও উপর অবশ্যপালনীয় হয়ে গেলে এ কথা বলা হয়, যেমন ঋণ শোধের সময় এসে গেলে। বাগাভী এর সমর্থনে সূরা যুমারের একটি আয়াত আনেন। সেখানে জাহান্নামের দিকে তাড়িয়ে নেওয়া লোকেরা স্বীকার করে, রাসূলেরা এসেছিলেন, কিন্তু কাফিরদের উপর শাস্তির বাণী সত্য হয়ে গেছে (৩৯:৭১)। সেখানে হাক্কাত ক্রিয়াটি বোঝায় এমন এক রায়, যা প্রাপ্য হয়ে গেছে, আর ফেরানো যায় না।"
+          },
+          {
+            "en": "Both at-Tabari and al-Qurtubi add that the Arabs used the word in more than one form, which they count as three dialects of a single meaning; al-Qurtubi names the third as al-haqq itself. He also quotes an Arab saying about a man who fled once he had come to know the haqqa from the speaker. The detail is small but it settles one thing: the word was ordinary Arabic for a right that has come due, not a term coined for this verse.",
+            "bn": "তাবারী ও কুরতুবী দুজনেই যোগ করেন, আরবরা শব্দটিকে একাধিক রূপে বলত, আর তাঁরা এগুলোকে একই অর্থের তিনটি আঞ্চলিক রূপ গণ্য করেন। কুরতুবীর তালিকায় তৃতীয় রূপটি খোদ আল-হাক্ক। আরবদের একটি প্রবাদও তিনি আনেন: এক লোক বক্তার কাছ থেকে হাক্কাহ টের পেয়েই পালিয়েছিল। খুঁটিনাটি হলেও এতে একটা বিষয় স্পষ্ট হয়। শব্দটি এ আয়াতের জন্য বানানো কোনো পরিভাষা নয়, বরং পাওনা হয়ে যাওয়া অধিকারের জন্য আরবদের চেনা শব্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Matters Come True",
+          "bn": "যখন সব বিষয় সত্য হয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own explanation is a single clause: al-haqqa is the Hour in which matters come true and in which recompense for deeds becomes due. Al-Baghawi gives the same reason among his readings: in it recompense for deeds becomes binding. Ibn Kathir puts it in terms of the two things Allah has announced: it is so named because in it the promise and the threat are realised. The Muyassar joins both ideas: the Resurrection that occurs in truth, in which the promise and the threat are realised.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা এক বাক্যের: আল-হাক্কাহ সেই প্রহর, যাতে সব বিষয় সত্য হয়ে ফলে, আর যাতে আমলের প্রতিদান অবধারিত হয়। বাগাভীও তাঁর ব্যাখ্যাগুলোর মধ্যে একই কারণ রাখেন: সেদিন আমলের প্রতিদান অবশ্যম্ভাবী হয়ে যায়। ইবন কাসীর কথাটা বলেন আল্লাহর ঘোষিত দুটি বিষয়ের ভাষায়। দিনটির এ নাম, কারণ সেদিন প্রতিশ্রুতি ও হুমকি দুটোই বাস্তব হবে। মুয়াসসার দুটো ভাবকে এক করে: সত্যি সত্যি সংঘটিত কিয়ামত, যাতে প্রতিশ্রুতি ও হুমকি বাস্তবায়িত হয়।"
+          },
+          {
+            "en": "Al-Qurtubi adds a grammatical remark on at-Tabari's reading. If al-haqqa means the time in which matters come true, then the Day itself is not what comes true; things come true in it. He says at-Tabari seems to have made it like the Arab phrase layl na'im, a sleeping night. The night does not sleep; people sleep in it, and the description passes to the time that holds the act. So too here: the Day is called the one that comes true because everything that was foretold comes true within it.",
+            "bn": "তাবারীর এ ব্যাখ্যার উপর কুরতুবী ব্যাকরণের একটি মন্তব্য যোগ করেন। আল-হাক্কাহ মানে যদি হয় সেই সময়, যাতে সব বিষয় সত্য হয়, তবে দিনটি নিজে সত্য হচ্ছে না, সত্য হচ্ছে তার ভেতরের বিষয়গুলো। কুরতুবী বলেন, তাবারী যেন একে আরবদের লাইলুন নাইম, অর্থাৎ ঘুমন্ত রাত, কথাটির মতো ধরেছেন। রাত তো ঘুমায় না, মানুষ রাতে ঘুমায়। কাজের বিশেষণটা গিয়ে বসে সেই সময়ের উপর, যার ভেতরে কাজটা ঘটে। এখানেও তেমনি। দিনটিকে সত্য হয়ে আসা দিন বলা হচ্ছে, কারণ যা কিছুর খবর দেওয়া হয়েছিল, সবই তার ভেতরে সত্য হয়ে ফলবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Worker Given His Deed",
+          "bn": "প্রত্যেকে পায় নিজের আমল"
+        },
+        "p": [
+          {
+            "en": "A second line of explanation looks at what the Day makes due to each person. At-Tabari relays from Qatada two wordings of one idea. In one, it is the Hour that made each worker's deed due to him; in the other, it made due to every people their deeds. The verb is ahaqqat, made binding, and what it binds is the deed itself to the one who did it. Nothing done is lost in transit, and nothing lands on the wrong person.",
+            "bn": "ব্যাখ্যার দ্বিতীয় একটি ধারা দেখে, দিনটি প্রত্যেক মানুষের জন্য কী প্রাপ্য করে দেয়। তাবারী কাতাদা থেকে একই ভাবের দুটি ভাষ্য আনেন। একটিতে আছে, এটি সেই প্রহর, যা প্রত্যেক আমলকারীর জন্য তার আমল অবধারিত করে দিয়েছে। অন্যটিতে আছে, এটি প্রত্যেক জাতির জন্য তাদের আমল অবধারিত করে দিয়েছে। ক্রিয়াটি আহাক্কাত, অর্থাৎ অবধারিত করেছে। আর যা অবধারিত হয়, তা হলো আমল নিজেই, তার কর্তার সঙ্গে বাঁধা। পথে কোনো আমল হারায় না, ভুল লোকের ঘাড়েও গিয়ে পড়ে না।"
+          },
+          {
+            "en": "Al-Qurtubi carries the same thought in two further explanations, each introduced only as it is said. One: it is called al-haqqa because it made the Garden due to some peoples and the Fire due to others. The other: on that Day every human being becomes deserving of the recompense of his own deed. Both readings move the weight from the Day to the person standing in it. The Day is certain, but what it makes certain for you was being written long before it arrived.",
+            "bn": "কুরতুবী একই চিন্তা আরও দুটি ব্যাখ্যায় আনেন, দুটিই কেবল 'বলা হয়' কথাটি দিয়ে। এক: এর নাম আল-হাক্কাহ, কারণ এটি কিছু জাতির জন্য জান্নাত আর কিছু জাতির জন্য জাহান্নাম অবধারিত করে দিয়েছে। দুই: সেদিন প্রত্যেক মানুষ নিজের আমলের প্রতিদানের যোগ্য হয়ে যায়। দুটো ব্যাখ্যাই ভারটা দিন থেকে সরিয়ে আনে দিনের সামনে দাঁড়ানো মানুষটির উপর। দিনটি নিশ্চিত, কিন্তু সে দিন আপনার জন্য কী নিশ্চিত করবে, তা লেখা হচ্ছিল দিনটি আসার অনেক আগে থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Denying Its Arrival",
+          "bn": "যার আগমন অস্বীকারের নয়"
+        },
+        "p": [
+          {
+            "en": "A third set of explanations reads the word as certainty itself. Al-Baghawi's first reason is that it has come true, so there is nothing to belie it. Al-Qurtubi records, as something said, that it is so named because it comes without any doubt. Al-Kisa'i, cited by both al-Baghawi and al-Qurtubi, and al-Mu'arrij, cited by al-Qurtubi, gloss it simply as the Day of Truth. On these readings the name answers the denier before the surah has even described him.",
+            "bn": "ব্যাখ্যার তৃতীয় একটি দল শব্দটিকে পড়ে খোদ নিশ্চয়তা হিসেবে। বাগাভীর প্রথম কারণ: দিনটি সত্য হয়ে গেছে, তাকে মিথ্যা বলার কিছু নেই। কুরতুবী 'বলা হয়' বলে উল্লেখ করেন, এর এ নাম কারণ এটি আসবে কোনো সন্দেহ ছাড়াই। কিসাঈ, যাঁর কথা বাগাভী ও কুরতুবী দুজনেই আনেন, আর মুআররিজ, যাঁর কথা কুরতুবী আনেন, শব্দটির সোজা অর্থ করেন: সত্যের দিন। এসব ব্যাখ্যায় সূরা অস্বীকারকারীর বর্ণনা দেওয়ার আগেই নামটি তার জবাব দিয়ে দেয়।"
+          },
+          {
+            "en": "As-Sa'di joins arrival and disclosure. The Day comes true and descends upon creation, and in it the realities of things and what is hidden in the breasts appear. Al-Baghawi has a related reading, introduced as it is said, that in it are the realities of matters. Here al-haqqa is not only the day that certainly comes but the day on which everything shows what it truly was: the intention behind the deed, the belief behind the words, the heart behind the face.",
+            "bn": "সা'দী আগমন আর উন্মোচন দুটোকে একসঙ্গে বাঁধেন। দিনটি সত্য হয়ে সৃষ্টিকুলের উপর নেমে আসে, আর তাতে প্রকাশ পায় সব বিষয়ের আসল রূপ ও বুকের ভেতরের লুকানো কথা। বাগাভীরও কাছাকাছি একটি ব্যাখ্যা আছে, 'বলা হয়' দিয়ে: সেদিন সব বিষয়ের হাকীকত প্রকাশিত। এখানে আল-হাক্কাহ শুধু নিশ্চিতভাবে আসা দিন নয়। এটি সেই দিন, যেদিন সবকিছু দেখিয়ে দেবে তার আসল চেহারা। আমলের পেছনের নিয়ত, কথার পেছনের বিশ্বাস, মুখের আড়ালের অন্তর।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives the word two senses and applies both. In the first, al-haqqa is an established fact, so the Day itself is a truth whose occurrence is certain. In the second, it is something that proves another thing true, so the Day will prove to the believers the reality of Paradise and to the unbelievers the reality of Hell. None of these readings cancels another. The commentators lay them side by side, and the reader may hold them together.",
+            "bn": "মাআরিফুল কুরআন শব্দটির দুটি অর্থ দেয় এবং দুটোই এখানে খাটায়। প্রথম অর্থে আল-হাক্কাহ এক প্রতিষ্ঠিত সত্য, অর্থাৎ দিনটি নিজেই এমন সত্য, যার সংঘটন নিশ্চিত। দ্বিতীয় অর্থে এটি এমন কিছু, যা অন্য কিছুকে সত্য প্রমাণ করে। সে অর্থে দিনটি মুমিনদের সামনে জান্নাতের বাস্তবতা আর কাফিরদের সামনে জাহান্নামের বাস্তবতা প্রমাণ করে দেবে। এসব ব্যাখ্যার কোনোটি অন্যটিকে বাতিল করে না। তাফসীরকারেরা এগুলো পাশাপাশি রাখেন, আর পাঠক সবগুলোকে একসঙ্গে ধরে রাখতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Overcoming Every Disputer",
+          "bn": "প্রত্যেক বিতর্ককারীর উপর বিজয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also brings a reading from the lexicographer al-Azhari that draws on another use of the root. The Arabs said haqaqtuhu, meaning I disputed with him and overcame him. On this sense, the Resurrection is al-haqqa because it overcomes everyone who disputed about the religion of Allah with falsehood, that is, every adversary. Al-Qurtubi supports the usage from the Sihah dictionary: haqqahu means he disputed with him, each claiming the right was his, and when one prevailed it was said that he had won the right.",
+            "bn": "কুরতুবী অভিধানবিদ আযহারী থেকে আরেকটি ব্যাখ্যা আনেন, যা ধাতুটির অন্য এক ব্যবহারের উপর দাঁড়ানো। আরবরা বলত হাকাকতুহু, অর্থাৎ আমি তার সঙ্গে বিবাদ করে তাকে হারিয়ে দিয়েছি। এই অর্থে কিয়ামত আল-হাক্কাহ, কারণ যে-ই আল্লাহর দ্বীন নিয়ে বাতিল দিয়ে বিবাদ করেছে, অর্থাৎ প্রত্যেক প্রতিপক্ষ, তাকে সে পরাস্ত করবে। কুরতুবী এ ব্যবহারের সমর্থন আনেন সিহাহ অভিধান থেকে। কেউ কারও সঙ্গে বিবাদ করলে আর দুজনেই হক নিজের বলে দাবি করলে বলা হতো হাক্কাহু। আর একজন জিতে গেলে বলা হতো, সে হক জিতে নিয়েছে।"
+          },
+          {
+            "en": "This reading gives the name an edge the others lack. Many arguments against faith are never answered in this world to the arguer's satisfaction; some are simply outlasted. Al-Azhari's sense says that the last word belongs to the Day itself. It does not claim that every debate will be won here, or that believers should treat every questioner as an enemy. It places the final settling of the matter beyond human argument, where falsehood has no voice left to dispute with.",
+            "bn": "এই ব্যাখ্যা নামটিকে এমন এক ধার দেয়, যা অন্যগুলোতে নেই। ঈমানের বিরুদ্ধে অনেক যুক্তির জবাব এ দুনিয়ায় যুক্তিদাতার মন মতো দেওয়া হয় না। কোনো কোনোটা কেবল সময়ের সঙ্গে ফুরিয়ে যায়। আযহারীর অর্থ বলে, শেষ কথাটা দিনটিরই। এর মানে এই নয় যে প্রতিটি তর্ক এখানেই জেতা যাবে, কিংবা প্রশ্ন করা প্রত্যেককে মুমিনেরা শত্রু ভাববে। এটি বিষয়টির চূড়ান্ত মীমাংসাকে মানুষের তর্কের বাইরে নিয়ে যায়, যেখানে বাতিলের আর তর্ক করার মতো কোনো কণ্ঠ থাকবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Zayd, and What a Zayd",
+          "bn": "যায়দ, আর কী সে যায়দ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the opening words as one sentence, al-haqqatu ma l-haqqa, and explains its grammar. The second al-haqqa stands in for the first, as a pronoun would, and the whole is an exclamation of wonder at it, as the Arabs say Zayd, ma Zayd: Zayd, and what a Zayd he is. The question ma l-haqqa, which Hour is al-haqqa, is the predicate of the first word. He cites two Qur'anic parallels of the same build: the companions of the right, what are the companions of the right (56:27), and al-qari'a, ma l-qari'a (101:1 and 101:2).",
+            "bn": "তাবারী শুরুর শব্দগুলোকে একটি বাক্য হিসেবে পড়েন, আল-হাক্কাতু মাল-হাক্কাহ, আর এর ব্যাকরণ খুলে বলেন। দ্বিতীয় আল-হাক্কাহ প্রথমটির জায়গায় বসেছে, সর্বনাম যেমন বসে। পুরো কথাটা তাকে নিয়ে বিস্ময়ের প্রকাশ, যেমন আরবরা বলে, যায়দ, মা যায়দ: যায়দ, আর কী সে যায়দ! মাল-হাক্কাহ প্রশ্নটি, অর্থাৎ কোন সে প্রহর আল-হাক্কাহ, প্রথম শব্দটির বিধেয়। তিনি একই গড়নের দুটি কুরআনি দৃষ্টান্ত দেন: আর ডান দিকের লোকেরা, কী সেই ডান দিকের লোকেরা (৫৬:২৭)। আর আল-কারিআহ, মাল-কারিআহ (১০১:১ ও ১০১:২)।"
+          },
+          {
+            "en": "Why ask a question at all, about something already named? As-Sa'di answers that Allah magnified the matter of the Day and made it weighty by repeating it in these words, because it has a great standing and an immense terror. Ibn Kathir likewise says that Allah thereby declared the greatness of the matter. Ma'arif al-Qur'an says the questions are put so the reader realises how horrifying the experience will be, beyond ordinary experience or even imagination. The question is not a request for information; it is a pause in which the listener is made to feel how little he knows.",
+            "bn": "যার নাম আগেই বলা হয়েছে, তাকে নিয়ে আবার প্রশ্ন কেন? সা'দীর উত্তর: এভাবে বারবার বলে আল্লাহ দিনটির ব্যাপারকে বড় ও ভারী করে তুলেছেন, কারণ এর মর্যাদা বিশাল আর ভয়াবহতা প্রচণ্ড। ইবন কাসীরও বলেন, এভাবে আল্লাহ বিষয়টির মাহাত্ম্য ঘোষণা করেছেন। মাআরিফুল কুরআন বলে, প্রশ্নগুলো রাখা হয়েছে যাতে পাঠক বোঝেন অভিজ্ঞতাটা কত ভয়ংকর হবে, সাধারণ অভিজ্ঞতা এমনকি কল্পনারও বাইরে। প্রশ্নটা তথ্য জানতে চাওয়া নয়। এটি এক বিরতি, যাতে শ্রোতা টের পান তিনি কত কম জানেন।"
+          },
+          {
+            "en": "The name will not be the surah's last word for that Day. Ma'arif al-Qur'an notes that this surah uses three names for it: al-haqqa here, al-qari'a, the Striking Calamity, in 69:4, and al-waqi'a, the Event, in 69:15. Each names it from a different side: what comes true, what strikes, what befalls. The answer to the opening question, when it comes in 69:4, begins not with a description of the Day but with peoples who called it false, and that account belongs to those verses. Those verses describe what they describe, and license nothing against any living person or community.",
+            "bn": "সেদিনের জন্য এই নামটিই সূরার শেষ কথা নয়। মাআরিফুল কুরআন জানায়, এ সূরায় দিনটির তিনটি নাম এসেছে: এখানে আল-হাক্কাহ, ৬৯:৪ আয়াতে আল-কারিআহ, অর্থাৎ আঘাতকারী মহাবিপদ, আর ৬৯:১৫ আয়াতে আল-ওয়াকিআহ, অর্থাৎ যা ঘটবেই। প্রতিটি নাম দিনটিকে দেখায় ভিন্ন দিক থেকে: যা সত্য হয়, যা আঘাত করে, যা ঘটে যায়। শুরুর প্রশ্নের উত্তর যখন ৬৯:৪ আয়াতে আসে, তা শুরু হয় দিনটির বর্ণনা দিয়ে নয়, বরং যারা একে মিথ্যা বলেছিল সেই জাতিগুলোর কথা দিয়ে। সে কাহিনি ওই আয়াতগুলোরই। সেগুলো যা বর্ণনা করে তা-ই বর্ণনা করে, আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settling Accounts Before the Day",
+          "bn": "দিন আসার আগেই হিসাব মেটানো"
+        },
+        "p": [
+          {
+            "en": "On reports, the sources are thin. None of the commentaries fetched for this verse attaches a sound hadith to it. Al-Qurtubi relays, through Abu z-Zahiriyya from Abu Hurayra (RA), a report raised to the Prophet ﷺ about a merit of reciting part of this surah; he names no collection and gives no grading, so this article leaves its content aside. What the verse teaches stands on the word itself and on what the commentators drew from it, not on any narration.",
+            "bn": "বর্ণনার দিক থেকে উৎস খুবই কম। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। কুরতুবী আবুয যাহিরিয়্যাহর সূত্রে আবু হুরায়রা (রাঃ) থেকে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা আনেন, বিষয় এ সূরার কিছু অংশ তিলাওয়াতের ফজিলত। তিনি কোনো হাদীসগ্রন্থের নাম বলেননি, কোনো মানও উল্লেখ করেননি। তাই এ লেখা বর্ণনাটির বক্তব্য পাশে সরিয়ে রাখছে। আয়াতের শিক্ষা দাঁড়িয়ে আছে শব্দটির উপর, আর তাফসীরকারেরা তা থেকে যা বের করেছেন তার উপর, কোনো বর্ণনার উপর নয়।"
+          },
+          {
+            "en": "Put the readings together and the word becomes a ledger. The Day comes true; the promise and the threat are realised in it; each deed is made due to its doer; what was hidden in the breast appears; and every dispute against the truth is closed. Most of us live as if our deeds were drafts, open to revision whenever we choose. Al-haqqa says that every draft has a date on which it falls due, and that the date is certain even if it is unknown.",
+            "bn": "ব্যাখ্যাগুলো একসঙ্গে রাখলে শব্দটি হয়ে ওঠে এক হিসাবের খাতা। দিনটি সত্য হয়ে আসে। তাতে প্রতিশ্রুতি ও হুমকি বাস্তব হয়। প্রত্যেক আমল তার কর্তার জন্য অবধারিত হয়। বুকের ভেতরে যা লুকানো ছিল, তা প্রকাশ পায়। আর সত্যের বিরুদ্ধে প্রতিটি বিবাদের ইতি ঘটে। আমরা অনেকেই এমনভাবে বাঁচি, যেন আমাদের আমল কেবল খসড়া, যখন খুশি বদলে নেওয়া যাবে। আল-হাক্কাহ বলে, প্রতিটি খসড়ার পাওনা মেটানোর একটা তারিখ আছে। তারিখটা অজানা হলেও নিশ্চিত।"
+          },
+          {
+            "en": "That is not a reason for despair but for settling accounts early. A debt that is known to be coming can be paid in instalments: a wrong put right this week, a prayer kept, a promise honoured, a quarrel ended where one was in the wrong. The one who has done this meets al-haqqa as the day his deeds are made due to him, still hoping in the mercy of Allah. The one who has not meets the same word as a sentence.",
+            "bn": "এটা হতাশ হওয়ার কারণ নয়, বরং আগেভাগে হিসাব মিটিয়ে নেওয়ার কারণ। যে ঋণ আসছে বলে জানা, তা কিস্তিতে শোধ করা যায়। এ সপ্তাহেই একটা অন্যায় শুধরে নেওয়া, একটা নামায ঠিক রাখা, একটা প্রতিশ্রুতি রক্ষা করা, আর যে ঝগড়ায় নিজের দোষ ছিল তা মিটিয়ে ফেলা। যে এভাবে প্রস্তুতি নিয়েছে, সে আল-হাক্কাহকে পাবে সেই দিন হিসেবে, যেদিন তার আমল তাকে বুঝিয়ে দেওয়া হবে, আর তখনো তার ভরসা থাকবে আল্লাহর রহমতের উপর। যে নেয়নি, তার কাছে একই শব্দ আসবে রায় হয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "69:4": {
     "sections": [
       {

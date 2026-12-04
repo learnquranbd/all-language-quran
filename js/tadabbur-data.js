@@ -39631,6 +39631,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Rest your hope on Allah alone; no partner, patron or witness besides Him can stand behind a claim about your place with Him.",
     "lessonBn": "আশা রাখুন শুধু আল্লাহর উপর; তাঁর কাছে আপনার অবস্থান নিয়ে কোনো দাবির পেছনে তিনি ছাড়া আর কোনো শরীক, পৃষ্ঠপোষক বা সাক্ষী দাঁড়াতে পারে না।"
+  },
+  "69:1": {
+    "reflectionEn": "The surah opens on a single word and lets it stand alone: al-Haqqa, the Day that comes true. It names no date and paints no scene yet. It says that something is coming which will not fail to arrive, and in which every matter falls due. Promises made and warnings given will be met in full. Each deed will be paid to the one who did it. Every dispute that tried to wear down the truth will be settled. We live as though most of what we do is provisional, a draft we can fix later. This word says there is a day of settlement for every draft. What in my life am I treating as a loose end, when it is really a debt that will be called in?",
+    "reflectionBn": "সূরাটি শুরু হয় একটিমাত্র শব্দে, আর শব্দটাকে একা দাঁড় করিয়ে রাখে: আল-হাক্কাহ, যে দিন সত্য হয়ে আসবেই। এখনো কোনো তারিখ নেই, কোনো দৃশ্যও আঁকা হয়নি। শুধু বলা হলো, এমন কিছু আসছে যা আসতে ভুল করবে না, আর যেদিন প্রতিটি বিষয়ের পাওনা মিটবে। যে প্রতিশ্রুতি দেওয়া হয়েছিল আর যে সতর্কবাণী শোনানো হয়েছিল, সবই পুরোপুরি ফলবে। যার আমল, সে-ই তার প্রতিদান পাবে। সত্যকে ক্ষইয়ে দিতে যত তর্ক হয়েছে, সবকটার মীমাংসা হবে। আমরা বাঁচি এমনভাবে যেন বেশির ভাগ কাজই খসড়া, পরে শুধরে নেওয়া যাবে। এই একটি শব্দ জানিয়ে দেয়, প্রতিটি খসড়ারই হিসাব মেলানোর একটা দিন আছে। আমার জীবনের কোন জিনিসকে আমি ঝুলে থাকা কাজ ভাবছি, অথচ আসলে তা এমন এক ঋণ, যা একদিন আদায় করা হবে?",
+    "pointsEn": [
+      "If I truly believed that every matter falls due on that Day, which unfinished business would I settle this week?",
+      "Which promise of Allah do I read as if it were only a hope, and which warning as if it were only a figure of speech?",
+      "Is there an argument I keep winning with words, though I know the truth is not on my side?",
+      "When I picture the Day of Resurrection, do I feel its weight, or has the familiar name stopped reaching my heart?",
+      "Which of my deeds would I be glad to have paid back to me in full, and which would I rather not see again?"
+    ],
+    "pointsBn": [
+      "সেদিন প্রতিটি বিষয়ের পাওনা মিটবে, এ কথা সত্যিই বিশ্বাস করলে এ সপ্তাহে আমার কোন অসমাপ্ত দেনাপাওনা মিটিয়ে ফেলতাম?",
+      "আল্লাহর কোন প্রতিশ্রুতিকে আমি নিছক আশা হিসেবে পড়ি? আর কোন সতর্কবাণীকে কেবল কথার কথা মনে করি?",
+      "এমন কোনো তর্ক কি আছে যা আমি কথার জোরে জিতে চলেছি, অথচ জানি সত্য আমার পক্ষে নেই?",
+      "কিয়ামতের দিনের কথা ভাবলে কি তার ভার টের পাই? নাকি নামটা এত চেনা হয়ে গেছে যে আর অন্তরে পৌঁছায় না?",
+      "আমার কোন আমল পুরোপুরি ফেরত পেলে খুশি হব, আর কোনটা আর কখনো দেখতে চাই না?"
+    ],
+    "lessonEn": "The Day is named for what comes true in it: every promise, every warning, every deed's due. Settle your accounts now, before they are settled for you.",
+    "lessonBn": "দিনটির নাম রাখা হয়েছে যা তাতে সত্য হয়ে ফলবে তা দিয়ে: প্রতিটি প্রতিশ্রুতি, প্রতিটি সতর্কবাণী, প্রতিটি আমলের পাওনা। সেদিন হিসাব নেওয়ার আগেই আজ নিজের হিসাব নিজে মিটিয়ে নিন।"
   }
 };
 
