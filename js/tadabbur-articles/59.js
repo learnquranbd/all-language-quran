@@ -619,6 +619,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "59:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Third Company Named",
+          "bn": "নাম এল তৃতীয় দলের"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina ja'u min ba'dihim yaquluna: and those who came after them, saying. 59:8 has named the poor emigrants and 59:9 the people of Madinah who received them; now a third group enters. Ibn Kathir calls it the third class of those whose poor deserve a share of the fay': the emigrants, then the Ansar, then those who followed them in excellence, and he sets 9:100 beside it. Those followers, he says, are the ones who follow the emigrants' and Ansar's good traces and fine qualities and pray for them in secret and in public.",
+            "bn": "ওয়াল্লাযীনা জাউ মিন বা'দিহিম ইয়াকূলূনা: আর যারা তাদের পরে এসেছে, এই বলে। ৫৯:৮ আয়াতে এসেছে দরিদ্র মুহাজিরদের কথা, ৫৯:৯ আয়াতে মাদীনার সেই মানুষদের কথা, যারা তাদের আশ্রয় দিয়েছিলেন। এবার ঢুকছে তৃতীয় একটি দল। ইবন কাসীর একে বলেন ফায়-এর হকদারদের তৃতীয় শ্রেণি: প্রথমে মুহাজির, তারপর আনসার, তারপর যারা সুন্দরভাবে তাদের অনুসরণ করেছে। পাশে তিনি রাখেন ৯:১০০ আয়াত। তাঁর ব্যাখ্যায় এই অনুসারীরা মুহাজির ও আনসারের ভালো পদচিহ্ন আর সুন্দর গুণ ধরে চলে, আর গোপনে ও প্রকাশ্যে তাদের জন্য দোয়া করে।"
+          },
+          {
+            "en": "Notice what identifies this group. The first two were described by deeds: leaving home, sheltering, preferring others. This one is described by a sentence in its mouth. Al-Qurtubi reads yaquluna as a circumstantial clause, saying, so the prayer is the very state in which they arrive. As-Sa'di puts the point gently: it is virtue enough for those who come after to walk behind the first ones and follow their guidance, and so Allah named, among the latecomers, those who take them as leaders.",
+            "bn": "দলটিকে কী দিয়ে চেনানো হলো, খেয়াল করুন। প্রথম দুই দলের পরিচয় ছিল কাজে: ঘর ছাড়া, আশ্রয় দেওয়া, অন্যকে নিজের উপর প্রাধান্য দেওয়া। এ দলের পরিচয় তাদের মুখের একটি বাক্যে। কুরতুবী ইয়াকূলূনা শব্দটিকে হাল ধরে পড়েন, মানে 'এই বলতে বলতে'। দোয়াটাই তাহলে তাদের আগমনের অবস্থা। সা'দী কথাটা বলেন কোমলভাবে। পরে যারা আসে, তাদের মর্যাদার জন্য এটুকুই যথেষ্ট যে তারা প্রথমদের পেছনে হাঁটে আর তাদের পথ ধরে চলে। তাই পরে আসাদের মধ্যে আল্লাহ উল্লেখ করেছেন তাদের, যারা ওঁদের অনুসরণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After Whom, Exactly?",
+          "bn": "ঠিক কাদের পরে?"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators read the phrase as wide open. Al-Baghawi: the Tabi'un, those who come after the emigrants and the Ansar until the Day of Resurrection. Al-Qurtubi: the Tabi'un and whoever enters Islam until the Day of Resurrection. The Muyassar: the believers who came after the Ansar and the first emigrants. On this reading every believer born since, whoever recites the verse today included, is inside its sentence.",
+            "bn": "বেশিরভাগ মুফাসসির শব্দগুচ্ছটিকে পড়েন সবার জন্য খোলা হিসেবে। বাগাভী বলেন: তাবিঈন, অর্থাৎ মুহাজির ও আনসারের পরে কিয়ামত পর্যন্ত যারা আসবে। কুরতুবী বলেন: তাবিঈন এবং কিয়ামত পর্যন্ত যে-ই ইসলামে প্রবেশ করবে। মুয়াসসারের ভাষায়: আনসার ও প্রথম মুহাজিরদের পরে আসা মুমিনরা। এই পাঠে তারপর থেকে জন্ম নেওয়া প্রত্যেক মুমিন আয়াতের ভেতরে আছেন, আজ যিনি আয়াতটি পড়ছেন তিনিও।"
+          },
+          {
+            "en": "At-Tabari's lead reading is different. He takes them as those who came after the people who had settled the abode and faith, meaning the emigrants, who ask forgiveness for their brothers among the Ansar who preceded them in faith. Then, with the words it was said, he gives a second reading: those who accepted Islam after the people of the abode. From Mujahid he relays the short gloss: those who accepted Islam. So at-Tabari's first view keeps the verse inside the first generation, as one group of Companions praying for another.",
+            "bn": "তাবারীর প্রধান পাঠ ভিন্ন। তাঁর মতে এরা হলো যারা দারুল হিজরতে ঈমান নিয়ে আগে থেকে বসবাসকারীদের পরে এসেছে, অর্থাৎ মুহাজিররা। তারা আনসারদের মধ্যে তাদের সেই ভাইদের জন্য মাগফিরাত চায়, যারা ঈমানে তাদের আগে ছিলেন। এরপর 'বলা হয়েছে' কথাটি জুড়ে তিনি দ্বিতীয় একটি পাঠ আনেন: যারা মাদীনাবাসীদের পরে ইসলাম গ্রহণ করেছে। মুজাহিদ থেকে তিনি আনেন সংক্ষিপ্ত ব্যাখ্যা: যারা ইসলাম গ্রহণ করেছে। ফলে তাবারীর প্রথম মত আয়াতটিকে প্রথম প্রজন্মের ভেতরেই রাখে। সাহাবীদের এক দল দোয়া করছেন আরেক দলের জন্য।"
+          },
+          {
+            "en": "Al-Qurtubi records two narrower readings as well. As-Suddi and al-Kalbi said they are those who emigrated later, and al-Hasan said they are those who made their way to the Prophet ﷺ in Madinah after the hijra had ended. Al-Qurtubi rejects the reading of as-Suddi and al-Kalbi on the strength of a hadith taken up below. The views stand side by side: the first generation praying for itself, the later emigrants, or every believer to the end of time. The commentators did not settle on one.",
+            "bn": "কুরতুবী আরও দুটি সংকীর্ণ পাঠ উল্লেখ করেন। সুদ্দী ও কালবী বলেছেন, এরা পরে হিজরতকারী লোকেরা। আর হাসান বলেছেন, এরা তারা, যারা হিজরতের পালা শেষ হওয়ার পর মাদীনায় নবী ﷺ-এর কাছে এসেছিল। সুদ্দী ও কালবীর পাঠ কুরতুবী প্রত্যাখ্যান করেন একটি হাদীসের ভিত্তিতে, যা সামনে আসছে। মতগুলো তাই পাশাপাশি দাঁড়িয়ে: প্রথম প্রজন্ম নিজেদের জন্য দোয়া করছে, অথবা পরে হিজরতকারীরা, অথবা কিয়ামত পর্যন্ত প্রতিটি মুমিন। মুফাসসিররা কোনো একটিতে একমত হননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Went Ahead in Faith",
+          "bn": "ঈমানে যারা এগিয়ে গেছেন"
+        },
+        "p": [
+          {
+            "en": "Who, then, are the brothers who preceded us in faith? Al-Qurtubi gives two aspects. In the first, the believers were told to ask forgiveness for the believers of the People of the Book who came before this ummah. In the second, they were told to ask forgiveness for the foremost of the emigrants and the Ansar. For the second he cites Ibn 'Abbas (RA): Allah commanded seeking forgiveness for the Companions of Muhammad ﷺ while knowing that they would be put to trials.",
+            "bn": "তাহলে ঈমানে আমাদের অগ্রবর্তী ভাই কারা? কুরতুবী দুটি দিক উল্লেখ করেন। প্রথমটিতে মুমিনদের বলা হয়েছে এই উম্মতের আগে আসা আহলে কিতাবের মুমিনদের জন্য মাগফিরাত চাইতে। দ্বিতীয়টিতে বলা হয়েছে অগ্রগামী মুহাজির ও আনসারদের জন্য মাগফিরাত চাইতে। দ্বিতীয় মতের পক্ষে তিনি আনেন ইবন আব্বাস (রাঃ)-এর কথা: আল্লাহ মুহাম্মাদ ﷺ-এর সাহাবীদের জন্য মাগফিরাত চাওয়ার আদেশ দিয়েছেন, অথচ তিনি জানতেন তাঁরা নানা পরীক্ষায় পড়বেন।"
+          },
+          {
+            "en": "As-Sa'di widens it further: this is a prayer that takes in all the believers, the foremost Companions, those before them and those after. He counts it among the virtues of faith that believers benefit one another and pray for one another, because shared faith ties a brotherhood whose branches include praying for each other and loving each other. He reads in it, too, that they admit their sins and ask forgiveness for them, and ask it for one another. The verse's own order carries that: forgive us comes first, and only then our brothers.",
+            "bn": "সা'দী পরিধি আরও বড় করেন। তাঁর মতে এ দোয়া সব মুমিনকে ধারণ করে: অগ্রগামী সাহাবী, তাদের আগের মানুষ, তাদের পরের মানুষ। ঈমানের একটি ফযীলত তিনি এখানে দেখেন। মুমিনরা একে অন্যের দ্বারা উপকৃত হয়, একে অন্যের জন্য দোয়া করে। কারণ অভিন্ন ঈমান ভ্রাতৃত্বের বাঁধন তৈরি করে, আর সে বাঁধনের শাখা হলো পরস্পরের জন্য দোয়া আর পরস্পরকে ভালোবাসা। তিনি এতে আরও দেখেন, তারা নিজেদের গুনাহ স্বীকার করে মাফ চায়, আর একে অন্যের জন্যও মাফ চায়। আয়াতের নিজের ক্রমেও কথাটা আছে: আগে 'আমাদের মাফ করুন', তারপর 'আমাদের ভাইদের'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brothers Not Yet Come",
+          "bn": "যে ভাইয়েরা এখনো আসেনি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi cites a hadith he calls sahih, and it is in Sahih Muslim (249), from Abu Hurayra (RA): the Messenger of Allah ﷺ came to the graveyard and said, \"Peace be upon you, abode of a believing people, and we, if Allah wills, will join you. I wish we had seen our brothers.\" They said: are we not your brothers, O Messenger of Allah? He said: \"You are my Companions, and our brothers are those who have not yet come.\" The hadith goes on to say he will know them by the marks of wudu and will reach the Basin ahead of them.",
+            "bn": "কুরতুবী একটি হাদীস আনেন, যাকে তিনি সহীহ বলেন। হাদীসটি সহীহ মুসলিমে (২৪৯) আবূ হুরাইরা (রাঃ) থেকে আছে: আল্লাহর রসূল ﷺ কবরস্থানে এলেন এবং বললেন, \"তোমাদের প্রতি সালাম, হে মুমিন সম্প্রদায়ের আবাস। আল্লাহ চাইলে আমরাও তোমাদের সঙ্গে মিলিত হব। আমার ইচ্ছা হয়, আমরা যদি আমাদের ভাইদের দেখতে পেতাম।\" সাহাবীরা বললেন, হে আল্লাহর রসূল, আমরা কি আপনার ভাই নই? তিনি বললেন, \"তোমরা আমার সাহাবী। আর আমাদের ভাই তারা, যারা এখনো আসেনি।\" হাদীসের বাকি অংশে আছে, ওযূর চিহ্ন দেখে তিনি তাদের চিনবেন, আর হাওযে তিনি তাদের আগে পৌঁছে যাবেন।"
+          },
+          {
+            "en": "Al-Qurtubi draws his conclusion directly: the Prophet ﷺ made clear that their brothers are everyone who comes after them, not, as as-Suddi and al-Kalbi said, the later emigrants. Set beside the verse, the hadith shows the bond running both ways. The Messenger ﷺ, standing among the graves, longed for believers he had never met; the verse teaches those believers to turn back and pray for the ones who went before.",
+            "bn": "কুরতুবী সরাসরি সিদ্ধান্ত টানেন। নবী ﷺ স্পষ্ট করে দিয়েছেন, তাদের ভাই হলো তাদের পরে আসা প্রত্যেকে। সুদ্দী ও কালবী যেমন বলেছেন, শুধু পরে হিজরতকারীরা নয়। আয়াতের পাশে হাদীসটি রাখলে দেখা যায়, বন্ধনটা দুই দিক থেকেই চলে। কবরের মাঝে দাঁড়িয়ে আল্লাহর রসূল ﷺ এমন মুমিনদের দেখার আকাঙ্ক্ষা করেছেন, যাদের সঙ্গে তাঁর কখনো দেখা হয়নি। আর আয়াত সেই মুমিনদের শেখায় পেছনে ফিরে আগে চলে যাওয়াদের জন্য দোয়া করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Little or Much of It",
+          "bn": "অল্প হোক বা বেশি"
+        },
+        "p": [
+          {
+            "en": "Wa-la taj'al fi qulubina ghillan lilladhina amanu: and put not in our hearts ghill towards those who have believed. At-Tabari: rancour and malice. Ibn Kathir: hatred and envy. Al-Baghawi: deceit, envy and hatred. Al-Qurtubi and the Muyassar: spite and envy. Ibn Zayd, in at-Tabari, phrases the request as do not let our hearts inherit ghill towards anyone of the people of Your religion, and at-Tabari himself explains those who have believed as anyone of the people of faith in You.",
+            "bn": "ওয়ালা তাজআল ফী কুলূবিনা গিল্লাল লিল্লাযীনা আমানূ: আর যারা ঈমান এনেছে তাদের প্রতি আমাদের অন্তরে গিল রাখবেন না। তাবারী: চাপা ক্ষোভ ও বিদ্বেষ। ইবন কাসীর: ঘৃণা ও হিংসা। বাগাভী: কপটতা, হিংসা ও ঘৃণা। কুরতুবী ও মুয়াসসার: আক্রোশ ও হিংসা। তাবারীতে ইবন যায়দ চাওয়াটাকে বলেন এভাবে: আপনার দ্বীনের কোনো একজন মানুষের প্রতিও আমাদের অন্তরে গিলের উত্তরাধিকার রাখবেন না। আর তাবারী নিজে 'যারা ঈমান এনেছে' কথাটির ব্যাখ্যা দেন: আপনার প্রতি ঈমান আনা যে-কেউ।"
+          },
+          {
+            "en": "As-Sa'di adds two things. The negation covers ghill little or much, and when it is gone its opposite takes its place: love among the believers, loyalty, sincere goodwill, which are among the rights believers have on one another. And the prayer carries a whole conduct with it: loving one another, wanting for a brother what one wants for oneself, and wishing him well whether he is present or absent, alive or dead. The Muyassar draws the plainest lesson: a Muslim should speak well of those who went before him and pray for them.",
+            "bn": "সা'দী দুটি কথা যোগ করেন। এখানে গিলকে নাকচ করা হয়েছে অল্প-বেশি সব মিলিয়ে। আর গিল সরে গেলে তার জায়গা নেয় তার উল্টোটা: মুমিনদের মধ্যে ভালোবাসা, আপনত্ব, আন্তরিক কল্যাণকামনা। এগুলো মুমিনদের পরস্পরের উপর হক। দ্বিতীয় কথা, এ দোয়ার সঙ্গে আসে পুরো একটা আচরণ। একে অন্যকে ভালোবাসা, নিজের জন্য যা চাই ভাইয়ের জন্যও তা চাওয়া, আর সে সামনে থাকুক বা আড়ালে, জীবিত থাকুক বা মৃত, তার কল্যাণ চাওয়া। মুয়াসসার সবচেয়ে সহজ শিক্ষাটা টানে: মুসলিম তার পূর্বসূরিদের কথা ভালোভাবে বলবে আর তাদের জন্য দোয়া করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told to Ask Forgiveness for Them",
+          "bn": "তাদের জন্য মাফ চাওয়ার আদেশ"
+        },
+        "p": [
+          {
+            "en": "Qatada, in at-Tabari, reads the verse as a command with a boundary: they were told only to ask forgiveness for the Companions of the Prophet ﷺ, and they were not told to revile them. 'A'isha (RA) said the same with sorrow. In Sahih Muslim (3022) her nephew 'Urwa reports that she said to him: \"O son of my sister, they were commanded to seek forgiveness for the Companions of the Prophet ﷺ, and they reviled them.\" Muslim's wording does not name the verse; Ibn Kathir, from Ibn Abi Hatim, adds that she then recited it.",
+            "bn": "তাবারীতে কাতাদা আয়াতটিকে পড়েন একটি সীমারেখাসহ আদেশ হিসেবে: তাদের শুধু নবী ﷺ-এর সাহাবীদের জন্য মাগফিরাত চাইতে বলা হয়েছিল, তাদের গালি দিতে বলা হয়নি। আয়েশা (রাঃ) একই কথা বলেছেন বেদনার সঙ্গে। সহীহ মুসলিমে (৩০২২) তাঁর বোনপো উরওয়া বর্ণনা করেন, তিনি তাকে বলেছিলেন: \"হে আমার বোনের ছেলে, তাদের আদেশ দেওয়া হয়েছিল নবী ﷺ-এর সাহাবীদের জন্য মাগফিরাত চাইতে, আর তারা তাঁদের গালি দিয়েছে।\" মুসলিমের বর্ণনায় আয়াতটির নাম নেই। ইবন কাসীর ইবন আবী হাতিম থেকে যোগ করেন, এরপর তিনি এ আয়াত তিলাওয়াত করেন।"
+          },
+          {
+            "en": "Al-Baghawi, with his own chain, and al-Qurtubi carry a longer form in which 'A'isha adds a saying she raises to the Prophet ﷺ about this ummah's later generations; Ibn Kathir relays it from al-Baghawi. No collector's grading accompanies it in these texts, so it is only mentioned here. Al-Qurtubi also gives the counsel of al-'Awwam ibn Hawshab: I found the first part of this ummah saying, mention the good qualities of the Companions so that hearts are drawn to them, and do not mention what arose between them, lest you make people bold against them.",
+            "bn": "বাগাভী নিজের সনদে এবং কুরতুবী আরেকটু দীর্ঘ রূপ আনেন। তাতে আয়েশা (রাঃ) এই উম্মতের পরের প্রজন্মগুলো নিয়ে একটি কথা যোগ করেন, যা তিনি নবী ﷺ-এর দিকে সম্পৃক্ত করেন। ইবন কাসীর এটি বাগাভী থেকে উদ্ধৃত করেন। এসব গ্রন্থে এর সঙ্গে কোনো সংকলকের মান-নির্ধারণ নেই, তাই এখানে শুধু উল্লেখ করা হলো। কুরতুবী আওয়াম ইবন হাওশাবের উপদেশও আনেন: এই উম্মতের প্রথম যুগের মানুষদের আমি বলতে শুনেছি, সাহাবীদের ভালো গুণগুলোর কথা বলো, যাতে মানুষের মন তাঁদের দিকে টানে। তাঁদের মধ্যে যা ঘটেছিল তা আলোচনা কোরো না, তাতে মানুষ তাঁদের ব্যাপারে দুঃসাহসী হয়ে উঠবে।"
+          },
+          {
+            "en": "Qatada, in at-Tabari, also relays two reports with the words it was mentioned to us. One is confirmed in Sahih Muslim (2495), from Jabir (RA): a slave of Hatib came to the Messenger of Allah ﷺ complaining about Hatib and said, Hatib will surely enter the Fire. The Messenger of Allah ﷺ said: \"You have lied. He will not enter it, for he was present at Badr and al-Hudaybiya.\" This is a general narration, not attached to the verse; at-Tabari places it here through Qatada. The second, about the people of Badr, is only mentioned.",
+            "bn": "তাবারীতে কাতাদা 'আমাদের কাছে বলা হয়েছে' কথাটি দিয়ে আরও দুটি বর্ণনা আনেন। একটি সহীহ মুসলিমে (২৪৯৫) জাবির (রাঃ) থেকে পাওয়া যায়: হাতিবের এক গোলাম আল্লাহর রসূল ﷺ-এর কাছে হাতিবের বিরুদ্ধে অভিযোগ নিয়ে এসে বলল, হাতিব নিশ্চয়ই জাহান্নামে যাবে। আল্লাহর রসূল ﷺ বললেন: \"তুমি মিথ্যা বলেছ। সে সেখানে যাবে না, কারণ সে বদর ও হুদাইবিয়ায় উপস্থিত ছিল।\" এটি একটি সাধারণ বর্ণনা, এ আয়াতের সঙ্গে সরাসরি যুক্ত নয়। তাবারী কাতাদার মাধ্যমে এটি এখানে রেখেছেন। দ্বিতীয় বর্ণনাটি বদরের সাহাবীদের নিয়ে, সেটি এখানে শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Station Still Open",
+          "bn": "যে স্তর এখনো খোলা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi and al-Qurtubi relate from Ibn Abi Layla: people are in three stations, the emigrants, those who settled the abode and faith, and those who came after them, so strive not to fall outside these stations. At-Tabari's shorter version names the first emigrants, recites this verse, and ends: the best one can be is in this station. Al-Qurtubi adds Mus'ab ibn Sa'd, and Ma'arif al-Qur'an repeats him: people are in three stations, two have passed and one remains, and the best you can be is in the station that remains.",
+            "bn": "বাগাভী ও কুরতুবী ইবন আবী লায়লা থেকে বর্ণনা করেন: মানুষ তিনটি স্তরে বিভক্ত। মুহাজির, যারা দারুল হিজরতে ঈমান নিয়ে বসবাস করত, আর যারা তাদের পরে এসেছে। তাই চেষ্টা করো যেন এই স্তরগুলোর বাইরে পড়ে না যাও। তাবারীর সংক্ষিপ্ত রূপে তিনি প্রথম মুহাজিরদের নাম নেন, এ আয়াত পড়েন, তারপর বলেন: মানুষ সবচেয়ে ভালো থাকে এই স্তরে থাকলে। কুরতুবী মুসআব ইবন সা'দের কথাও আনেন, মাআরিফুল কুরআনও তা উদ্ধৃত করে: মানুষ তিনটি স্তরে। দুটি স্তর পেরিয়ে গেছে, একটি বাকি। তোমাদের জন্য সবচেয়ে ভালো হলো বাকি থাকা স্তরটিতে থাকা।"
+          },
+          {
+            "en": "Al-Qurtubi then relays from some of the scholars a picture of light: be a sun; if you cannot, a moon; if you cannot, a shining star; if you cannot, a small star; and do not be cut off from the side of light. He explains it: be an emigrant; if you say you cannot, be one of the Ansar; if you cannot, act as they acted; and if you cannot, love them and ask forgiveness for them as Allah commanded you. The last rung needs no journey and no wealth, only a heart and a tongue.",
+            "bn": "এরপর কুরতুবী কোনো কোনো আলেম থেকে আলোর একটি উপমা আনেন: সূর্য হও। না পারলে চাঁদ হও। তাও না পারলে উজ্জ্বল তারা হও। তাও না পারলে ছোট্ট একটি তারা হও। কিন্তু আলোর দিক থেকে বিচ্ছিন্ন হয়ো না। তিনি এর ব্যাখ্যা দেন: মুহাজির হও। যদি বলো পারি না, তবে আনসার হও। তাও না পারলে তাদের মতো আমল করো। তাও না পারলে তাদের ভালোবাসো আর তাদের জন্য মাগফিরাত চাও, যেমন আল্লাহ তোমাকে আদেশ করেছেন। শেষ ধাপে কোনো সফর লাগে না, সম্পদও লাগে না। লাগে শুধু একটি অন্তর আর একটি জিহ্বা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Share Kept for the Unborn",
+          "bn": "অনাগতদের জন্য রাখা অংশ"
+        },
+        "p": [
+          {
+            "en": "The verse stands inside the passage on the fay', and 'Umar (RA) read it that way. Ibn Kathir cites from Ibn Jarir, through Malik ibn Aws, that 'Umar recited 9:60 and said this is for these, then 8:41 and said this is for these, then 59:7 on through this verse, and said: this verse has taken in the Muslims generally, and there is no one but has a right in it. Then: if I live, the shepherd in Sarw Himyar will surely receive his share of it without his brow sweating for it.",
+            "bn": "আয়াতটি ফায় সংক্রান্ত অংশের ভেতরে, আর উমার (রাঃ) একে সেভাবেই পড়েছেন। ইবন কাসীর ইবন জারীর থেকে মালিক ইবন আওসের সূত্রে উদ্ধৃত করেন: উমার ৯:৬০ পড়ে বললেন, এটা এদের জন্য। তারপর ৮:৪১ পড়ে বললেন, এটা এদের জন্য। তারপর ৫৯:৭ থেকে পড়তে পড়তে এই আয়াত পর্যন্ত এসে বললেন: এ আয়াত মুসলিমদের সবাইকে ধারণ করেছে, এতে হক নেই এমন কেউ নেই। এরপর বললেন: আমি বেঁচে থাকলে সারও হিমইয়ারে থাকা রাখালও এতে তার অংশ পাবে, অথচ এর জন্য তার কপালে ঘামও ঝরবে না।"
+          },
+          {
+            "en": "Ibn Kathir also gives Abu Dawud's report of this from az-Zuhri, and notes a break in its chain; it is only mentioned here. Al-Qurtubi reads the verse as support for dividing movable spoils while keeping land as a common holding for all Muslims, as 'Umar did. His reason: Allah assigned the fay' to three groups, the emigrants and the Ansar, who are known, and those who came after them, so the verse is general for all who follow and come after them until the Day of Judgment. He allows that a ruler may judge otherwise, and then his decision stands.",
+            "bn": "ইবন কাসীর এ বিষয়ে যুহরী থেকে আবূ দাঊদের একটি বর্ণনাও আনেন, এবং জানিয়ে দেন যে এর সনদে বিচ্ছিন্নতা আছে। তাই এখানে শুধু উল্লেখ করা হলো। কুরতুবীর মতে আয়াতটি এ মতের পক্ষে দলিল যে অস্থাবর সম্পদ বণ্টন হবে, আর জমি থাকবে সব মুসলিমের যৌথ সম্পদ হয়ে, যেমন উমার (রাঃ) করেছিলেন। তাঁর যুক্তি: আল্লাহ ফায়-এর হকদার করেছেন তিনটি দলকে। মুহাজির ও আনসার, যাঁরা সবার চেনা, আর তাদের পরে আসা মানুষেরা। তাই আয়াতটি কিয়ামত পর্যন্ত তাদের অনুসারী ও পরে আসা সবার জন্য ব্যাপক। তবে তিনি এ সুযোগও রাখেন যে শাসক ইজতিহাদ করে ভিন্ন সিদ্ধান্ত নিলে তাঁর সিদ্ধান্তই বহাল থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kind, Merciful, and a Mirror",
+          "bn": "দয়াময়, পরম দয়ালু, আর একটি আয়না"
+        },
+        "p": [
+          {
+            "en": "Rabbana innaka Ra'ufun Rahim: our Lord, You are Kind and Merciful. At-Tabari explains the pair: You are possessed of kindness towards Your creation and of mercy towards whoever repents and seeks forgiveness for his sins. The Muyassar: You show Your servants a wide mercy, now and later. As-Sa'di says the prayer is sealed with two names that point to the fullness of Allah's mercy and the depth of His kindness, and that among its fruits, indeed its very purpose, is that He enables them to fulfil the rights of Allah and of His servants.",
+            "bn": "রব্বানা ইন্নাকা রাউফুর রাহীম: হে আমাদের রব, আপনি দয়াময়, পরম দয়ালু। তাবারী নাম দুটির ব্যাখ্যা দেন: আপনি আপনার সৃষ্টির প্রতি স্নেহশীল, আর যে তওবা করে নিজের গুনাহের মাফ চায় তার প্রতি দয়ালু। মুয়াসসার বলে: আপনি আপনার বান্দাদের দুনিয়া ও আখিরাতে প্রশস্ত রহমত দেন। সা'দীর মতে দোয়াটি শেষ হয়েছে এমন দুটি নামে, যা আল্লাহর রহমতের পূর্ণতা আর তাঁর স্নেহের গভীরতা বোঝায়। এর একটি ফল, বরং এর মূল উদ্দেশ্যই হলো, তিনি তাদের আল্লাহর হক ও বান্দার হক আদায়ের তাওফীক দেন।"
+          },
+          {
+            "en": "The verse describes a prayer and the people who make it. It does not hand anyone a list of who is outside it, and it licenses no verdict against any living person or community. Its test runs inward: is there a believer, before me or beside me, alive or dead, towards whom my heart is not clean? The practice is simple. Take the verse's own words into your du'a, after the prayer or at night: forgive me, forgive my brothers who went before me in faith, and leave no rancour in my heart towards any believer.",
+            "bn": "আয়াতটি একটি দোয়া আর সেই দোয়াকারীদের বর্ণনা দেয়। কে এর বাইরে, এমন কোনো তালিকা আয়াতটি কারও হাতে দেয় না। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে রায় দেওয়ার অনুমতিও দেয় না। এর পরীক্ষা চলে ভেতরের দিকে। আমার আগের বা আমার পাশের, জীবিত বা মৃত, এমন কোনো মুমিন কি আছেন, যার প্রতি আমার অন্তর পরিষ্কার নয়? আমলটা সহজ। নামাযের পরে বা রাতে আয়াতের শব্দগুলোই দোয়ায় নিয়ে আসুন: আমাকে মাফ করুন, ঈমানে আমার আগে যাওয়া ভাইদের মাফ করুন, আর কোনো মুমিনের প্রতি আমার অন্তরে বিদ্বেষ রাখবেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "59:14": {
     "sections": [
       {

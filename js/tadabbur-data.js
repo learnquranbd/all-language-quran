@@ -39431,6 +39431,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your words become deeds that hold their place: stand steady and even beside others, like stones set firmly in one wall.",
     "lessonBn": "আপনার কথাকে এমন আমলে পরিণত করুন যা নিজের জায়গা ধরে রাখে: অন্যদের পাশে অবিচল আর সমান হয়ে দাঁড়ান, এক দেয়ালে শক্ত করে গাঁথা ইটের মতো।"
+  },
+  "59:10": {
+    "reflectionEn": "Two groups have been praised: those who left their homes, and those who opened theirs. Then the verse turns to everyone else, and it describes them by a prayer. They come later, they missed the first days, and what marks them is what they ask: forgive us, and forgive our brothers who went ahead of us in faith, and leave in our hearts no rancour towards those who believe. The later believer begins with himself, then remembers those before him, then asks for a clean heart. That is a whole posture towards the past. Rancour does not need a reason to grow; it only needs to be left alone. Is there a believer, living or dead, near or far, about whom my heart is not clean?",
+    "reflectionBn": "দুটি দলের প্রশংসা হয়ে গেছে। একদল নিজেদের ঘরবাড়ি ছেড়ে এসেছেন, আরেকদল নিজেদের ঘরের দরজা খুলে দিয়েছেন। এরপর আয়াত ফিরে তাকায় বাকি সবার দিকে, আর তাদের চেনায় একটি দোয়া দিয়ে। তারা পরে এসেছে, প্রথম দিনগুলো তারা দেখেনি। তাদের পরিচয় তাদের চাওয়ায়: আমাদের মাফ করুন, আর মাফ করুন আমাদের সেই ভাইদের, যারা ঈমানে আমাদের আগে গেছেন। আর ঈমানদারদের ব্যাপারে আমাদের অন্তরে কোনো বিদ্বেষ রাখবেন না। পরে আসা মুমিন শুরু করে নিজেকে দিয়ে, তারপর মনে করে আগের মানুষদের, তারপর চায় পরিষ্কার একটি অন্তর। অতীতের প্রতি এ এক পূর্ণ মনোভাব। বিদ্বেষ জন্মাতে কারণ লাগে না, শুধু তাকে ফেলে রাখলেই চলে। জীবিত বা মৃত, কাছের বা দূরের, এমন কোনো মুমিন কি আছেন, যার ব্যাপারে আমার মন পরিষ্কার নয়?",
+    "pointsEn": [
+      "When I make du'a, do the believers who came before me ever enter it by name or in general?",
+      "Is there someone among the believers, alive or dead, whom I find hard to pray for, and why?",
+      "Do I speak of the early generations in a way that draws hearts to them, or in a way that makes people bold against them?",
+      "Which small resentment have I let sit so long that it now feels like part of me?",
+      "Do I ask Allah to clean my heart, or do I wait for the other person to change first?"
+    ],
+    "pointsBn": [
+      "দোয়া করার সময় আমার আগের মুমিনরা কি কখনো তাতে জায়গা পান, নাম ধরে হোক বা সবাইকে মিলিয়ে?",
+      "মুমিনদের মধ্যে, জীবিত বা মৃত, এমন কেউ কি আছেন যার জন্য দোয়া করতে আমার কষ্ট হয়? কেন হয়?",
+      "আগের প্রজন্মের কথা আমি কি এমনভাবে বলি যাতে মানুষের মন তাদের দিকে টানে, নাকি এমনভাবে যাতে মানুষ তাদের ব্যাপারে দুঃসাহসী হয়ে ওঠে?",
+      "কোন ছোট্ট ক্ষোভ এত দিন মনে পুষে রেখেছি যে এখন সেটাকে আমার স্বভাবের অংশ মনে হয়?",
+      "অন্তর পরিষ্কার করে দিতে আমি কি আল্লাহর কাছে চাই, নাকি অপেক্ষা করি অন্য মানুষটা আগে বদলাক?"
+    ],
+    "lessonEn": "Pray for yourself and for the believers who went before you, and ask Allah to leave no rancour in your heart towards any believer.",
+    "lessonBn": "নিজের জন্য আর আপনার আগে চলে যাওয়া মুমিনদের জন্য দোয়া করুন, আর আল্লাহর কাছে চান যেন কোনো মুমিনের প্রতি আপনার অন্তরে বিদ্বেষ না থাকে।"
   }
 };
 
