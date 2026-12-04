@@ -2071,6 +2071,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:41": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question After the Atom",
+          "bn": "অণুর পরে একটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "4:36 commands the worship of Allah alone and kindness to a long circle of people. 4:37 to 4:39 then describe those who withhold, and those who spend only to be seen, and 4:40 closes that passage by saying that Allah does not wrong anyone by an atom's weight. 4:41 opens with fa, so: fa-kayfa, so how will it be? At-Tabari reads the link directly. Allah does not wrong His servants by an atom's weight, he says, so how will it be with them when this Day comes?",
+            "bn": "৪:৩৬ আয়াত আদেশ দেয় শুধু আল্লাহর ইবাদতের, আর অনেক মানুষের সঙ্গে সদ্ব্যবহারের। ৪:৩৭ থেকে ৪:৩৯ পর্যন্ত আসে তাদের কথা, যারা হাত গুটিয়ে রাখে, আর যারা খরচ করে শুধু লোক দেখাতে। ৪:৪০ সেই আলোচনা শেষ করে এই কথায়: আল্লাহ অণু পরিমাণও কারও প্রতি জুলুম করেন না। এরপর ৪:৪১ শুরু হয় ফা দিয়ে, অর্থাৎ সুতরাং: ফাকাইফা, তাহলে কেমন হবে? তাবারী যোগসূত্রটা সরাসরি ধরেন। তাঁর ব্যাখ্যায়, আল্লাহ বান্দাদের প্রতি অণু পরিমাণও জুলুম করেন না, তাহলে সেদিন তাদের কী দশা হবে?"
+          },
+          {
+            "en": "The verse is twelve Arabic words, and it asks rather than tells. The next verse, 4:42, says that on that Day those who disbelieved and disobeyed the Messenger will wish the earth were levelled over them, and they will hide no statement from Allah. Ibn Kathir, under 4:42, relays Ibn 'Abbas reconciling it with 6:23, where the idolaters swear they never associated partners with Allah; that belongs to its own verse and is only pointed to here. This article stays with the question, the two kinds of witness it names, and a recitation that stopped at it.",
+            "bn": "আয়াতটি আরবিতে বারোটি শব্দ। সে কিছু জানায় না, প্রশ্ন করে। পরের আয়াত ৪:৪২ বলে, সেদিন যারা কুফরি করেছে আর রাসূলের নাফরমানি করেছে, তারা চাইবে মাটি যদি তাদের উপর সমান করে দেওয়া হতো। আল্লাহর কাছে তারা একটা কথাও গোপন রাখতে পারবে না। ইবন কাসীর ৪:৪২-এর আলোচনায় ইবন আব্বাস (রাঃ)-এর একটি ব্যাখ্যা আনেন, যেখানে তিনি এ আয়াতের সঙ্গে ৬:২৩ আয়াতের মিল দেখান। সেখানে মুশরিকরা কসম খেয়ে বলে, তারা শিরক করেনি। সে আলোচনা ওই আয়াতের, এখানে শুধু ইঙ্গিত রইল। এ লেখা থাকবে প্রশ্নটার সঙ্গে, আয়াতে বলা দুই ধরনের সাক্ষীর সঙ্গে, আর এমন এক তিলাওয়াতের সঙ্গে, যা এই আয়াতে এসে থেমে গিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How, When, and Over Whom",
+          "bn": "কেমন, কখন, কার উপর"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi parses the opening. Kayfa stands in the accusative by an unstated verb, so the full sense is: how will their state be? Idha is an adverb of time, governed by ji'na, We bring, and shahidan at the end is a hal, a word describing the state in which the Prophet ﷺ is brought. Al-Muyassar and al-Baghawi fill the gap the same way, how will the state be, and al-Baghawi adds a second phrase: how will they act? The verse supplies the scene and leaves the answer unsaid.",
+            "bn": "কুরতুবী শুরুর অংশটার ব্যাকরণ খুলে দেখান। কাইফা শব্দটি যবর পেয়েছে একটি না-বলা ক্রিয়ার কারণে, তাই পুরো অর্থ দাঁড়ায়: তাদের অবস্থা কেমন হবে? ইযা সময়বাচক শব্দ, তাকে নিয়ন্ত্রণ করে জি'না, অর্থাৎ আমরা আনব। আর শেষের শাহীদান হলো হাল, যা বলে দেয় নবী ﷺ-কে কোন অবস্থায় আনা হবে। মুয়াসসার আর বাগাভী ফাঁকটা একইভাবে পূরণ করেন: অবস্থা কেমন হবে? বাগাভী আরেকটি কথা যোগ করেন: তারা তখন কী করবে? আয়াত দৃশ্যটা সামনে রাখে, উত্তরটা মুখে আনে না।"
+          },
+          {
+            "en": "The verb ji'na comes twice. We bring from every nation bi-shahid, a witness, indefinite, one for each; and We bring you, bika, the Prophet ﷺ addressed directly. Then 'ala ha'ula'i: over these, or against these, since 'ala lays the testimony upon someone. Ibn Kathir reads the whole verse as Allah telling of the terror of the Day of Resurrection and the severity of its matter: how will the matter and the state be on that Day? The word ha'ula'i points, and the commentators do not agree on where it points.",
+            "bn": "জি'না ক্রিয়াটি এসেছে দুবার। প্রত্যেক উম্মত থেকে আমরা আনব বিশাহীদ, একজন সাক্ষী। শব্দটি অনির্দিষ্ট, প্রত্যেক উম্মতের জন্য একজন। আর আমরা আনব তোমাকে, বিকা, এখানে নবী ﷺ-কে সরাসরি সম্বোধন করা হয়েছে। তারপর আলা হা-উলা-ই: এদের উপর, বা এদের বিরুদ্ধে। আলা অব্যয়টি সাক্ষ্যকে কারও উপর চাপিয়ে দেয়। ইবন কাসীরের পাঠে পুরো আয়াতে আল্লাহ জানাচ্ছেন কিয়ামত দিবসের ভয়াবহতা আর তার কঠিনতার কথা: সেদিন ব্যাপারটা কেমন হবে, অবস্থা কেমন হবে? হা-উলা-ই শব্দটি কোনো দিকে ইশারা করে। কোন দিকে, তা নিয়ে তাফসীরকারেরা একমত নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Nation's Witness, and These",
+          "bn": "প্রত্যেক উম্মতের সাক্ষী, আর এরা"
+        },
+        "p": [
+          {
+            "en": "On the first witness the commentators agree. Ibn Kathir says it means the prophets. Al-Baghawi says it is each nation's prophet, testifying against them with what they did, and al-Muyassar says each nation's messenger, testifying against it with what it did. At-Tabari describes the witness as someone who testifies against a nation with its deeds, and with its affirming or denying its messengers. Ibn Jurayj, in at-Tabari, says the witness is its messenger, who testifies that he conveyed to them what Allah sent him with.",
+            "bn": "প্রথম সাক্ষীর ব্যাপারে তাফসীরকারদের কথা এক। ইবন কাসীর বলেন, এরা নবীগণ। বাগাভীর মতে প্রত্যেক উম্মতের নবী, যিনি তাদের আমলের ব্যাপারে তাদের বিরুদ্ধে সাক্ষ্য দেবেন। মুয়াসসার বলেন, প্রত্যেক উম্মতের রাসূল, উম্মতের আমল নিয়ে যিনি সাক্ষ্য দেবেন। তাবারীর ভাষায়, এই সাক্ষী উম্মতের আমলের সাক্ষ্য দেবেন, আর সাক্ষ্য দেবেন উম্মত তার রাসূলদের সত্য বলে মেনেছিল নাকি মিথ্যা বলেছিল। তাবারীর বর্ণনায় ইবন জুরাইজ বলেন, সাক্ষী হলেন সেই উম্মতের রাসূল। তিনি সাক্ষ্য দেবেন, আল্লাহ তাঁকে যা দিয়ে পাঠিয়েছিলেন, তা তিনি তাদের কাছে পৌঁছে দিয়েছেন।"
+          },
+          {
+            "en": "On ha'ula'i, these, they part. At-Tabari says over these means over your Umma, and al-Muyassar says a witness over your Umma that you conveyed your Lord's message to them. Al-Qurtubi, giving the view of \"our scholars\", says the word points to the disbelievers of Quraysh and other disbelievers. Quraysh are named, he explains, because the punishment weighs on them more heavily, for their obstinacy after seeing the miracles. The question is then a rebuke: how will these fare, punished or favoured? He adds, as \"it was said\", that it points to his whole Umma.",
+            "bn": "হা-উলা-ই, অর্থাৎ এরা, এখানে এসে পথ আলাদা হয়ে যায়। তাবারী বলেন, এদের উপর মানে তোমার উম্মতের উপর। মুয়াসসার বলেন, তোমার উম্মতের উপর সাক্ষী, যে তুমি তাদের কাছে রবের বার্তা পৌঁছে দিয়েছ। কুরতুবী \"আমাদের আলেমগণ\"-এর মত তুলে ধরে বলেন, শব্দটি ইশারা করে কুরাইশের কাফির আর অন্য কাফিরদের দিকে। কুরাইশের নাম আলাদা করে আসার কারণ, তাঁর ব্যাখ্যায়, মুজিযা দেখার পরও তাদের জেদ। তাই শাস্তির ভার তাদের উপর বেশি। প্রশ্নটা তখন ভর্ৎসনা: এদের কী হবে, শাস্তি না নিয়ামত? এরপর তিনি \"বলা হয়েছে\" বলে আরেকটি মত আনেন: ইশারা তাঁর গোটা উম্মতের দিকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an opens by calling the verse an admonition to the disbelievers of Quraysh, then gives both views in a note: some say the disbelievers and hypocrites of the Prophet's own time, others the whole community until the Last Day. Al-Baghawi widens it further, to a witness over all the nations, over those who saw him and those who did not. The sides are left as they stand. Where the reading against disbelievers is given, the verse describes what it describes about that Day, and licenses nothing against any living person or community.",
+            "bn": "মাআরিফুল কুরআন শুরুতেই আয়াতটিকে বলে কুরাইশের কাফিরদের জন্য সতর্কবাণী। তারপর এক টীকায় দুটো মতই আনে। কারও মতে এরা নবী ﷺ-এর যুগের কাফির ও মুনাফিক, কারও মতে কিয়ামত পর্যন্ত গোটা উম্মত। বাগাভী পরিধি আরও বাড়ান: সব উম্মতের উপর সাক্ষী, যারা তাঁকে দেখেছে তাদের উপর, যারা দেখেনি তাদের উপরও। কোনো পক্ষকে এখানে চূড়ান্ত বলা হচ্ছে না। আর কাফিরদের বিরুদ্ধে সাক্ষ্যের যে ব্যাখ্যা এসেছে, তা সেই দিনের যে বর্ণনা আয়াত দেয়, সেটুকুই। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Mas'ud Reads an-Nisa'",
+          "bn": "ইবন মাসউদের কণ্ঠে সূরা নিসা"
+        },
+        "p": [
+          {
+            "en": "Muslim records from 'Abdullah ibn Mas'ud (RA): \"The Messenger of Allah ﷺ said to me: Recite the Qur'an to me. I said: Messenger of Allah, shall I recite it to you when it was sent down to you? He said: I long to hear it from someone else. So I recited an-Nisa' until I reached: So how will it be when We bring from every nation a witness, and bring you as a witness over these? I raised my head, or a man beside me nudged me, and I raised my head and saw his tears flowing.\"",
+            "bn": "মুসলিম আবদুল্লাহ ইবন মাসউদ (রাঃ) থেকে বর্ণনা করেন: \"রাসূলুল্লাহ ﷺ আমাকে বললেন, আমাকে কুরআন পড়ে শোনাও। আমি বললাম, হে আল্লাহর রাসূল, আপনাকে পড়ে শোনাব, অথচ তা আপনার উপরই নাযিল হয়েছে? তিনি বললেন, আমার মন চায় অন্য কারও মুখে তা শুনি। আমি সূরা নিসা পড়তে লাগলাম। যখন এই আয়াতে পৌঁছলাম: তখন কেমন হবে, যখন প্রত্যেক উম্মত থেকে আমরা একজন সাক্ষী আনব, আর তোমাকে আনব এদের উপর সাক্ষী করে? তখন আমি মাথা তুললাম, অথবা আমার পাশের একজন আমাকে খোঁচা দিল। আমি মাথা তুলে দেখলাম, তাঁর চোখের পানি গড়িয়ে পড়ছে।\""
+          },
+          {
+            "en": "Al-Bukhari records the same from Ibn Mas'ud (4582). There the Prophet ﷺ says amsik, hold, and his eyes were overflowing. Ibn Kathir, after quoting al-Bukhari, says the report has come by many routes from Ibn Mas'ud and is certain from him. In one of Muslim's chains, Hannad adds that the Prophet ﷺ was on the pulpit when he asked. Al-Qurtubi draws a point of law from the scene: a student may recite to a teacher and present his reading to him, and the reverse is allowed too.",
+            "bn": "বুখারীও ইবন মাসউদ (রাঃ) থেকে একই ঘটনা বর্ণনা করেন (৪৫৮২)। সেখানে নবী ﷺ বলেন, আমসিক, থামো। আর তাঁর দুচোখ দিয়ে পানি ঝরছিল। ইবন কাসীর বুখারীর বর্ণনা উদ্ধৃত করে বলেন, ইবন মাসউদ থেকে এটি বহু সূত্রে এসেছে, তাঁর থেকে এর বর্ণনা নিশ্চিত। মুসলিমের এক সনদে হান্নাদ যোগ করেন, নবী ﷺ তখন মিম্বারে ছিলেন, সেখান থেকেই পড়তে বলেছিলেন। কুরতুবী ঘটনাটি থেকে একটি মাসআলা বের করেন। ছাত্র শিক্ষকের সামনে পড়ে নিজের পাঠ যাচাই করাতে পারে, আর উল্টোটাও জায়েয।"
+          },
+          {
+            "en": "Muslim adds one more chain, from Mis'ar through Ma'n, Ja'far ibn 'Amr ibn Hurayth and his father, from Ibn Mas'ud: the Prophet ﷺ said, \"A witness over them as long as I remained among them,\" or \"as long as I was among them\"; Mis'ar was unsure which. At-Tabari carries the same words through al-Mas'udi and Ja'far. They are close to the words of 'Isa (AS) in 5:117: I was a witness over them as long as I remained among them, and when You took me, You were the Watcher over them.",
+            "bn": "মুসলিম আরও একটি সনদ আনেন: মিসআর থেকে মা'ন, জাফর ইবন আমর ইবন হুরাইস ও তাঁর পিতার সূত্রে, ইবন মাসউদ (রাঃ) থেকে। নবী ﷺ বলেছেন: \"যতদিন তাদের মাঝে ছিলাম, তাদের উপর সাক্ষী ছিলাম।\" শব্দটা মা দুমতু ছিল নাকি মা কুনতু, মিসআর নিশ্চিত ছিলেন না। তাবারীও আল-মাসঊদী ও জাফরের সূত্রে একই কথা আনেন। কথাগুলো ৫:১১৭ আয়াতে ঈসা (আঃ)-এর কথার খুব কাছাকাছি: যতদিন আমি তাদের মাঝে ছিলাম, তাদের উপর সাক্ষী ছিলাম। তারপর যখন আপনি আমাকে তুলে নিলেন, তখন আপনিই ছিলেন তাদের তত্ত্বাবধায়ক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Tears Came",
+          "bn": "চোখে পানি এল কেন"
+        },
+        "p": [
+          {
+            "en": "The commentators give reasons, each attributed. Al-Qurtubi relays from \"our scholars\" that he ﷺ wept at the magnitude of what the verse holds: the terror of the place of rising and the gravity of the matter, when the prophets are brought as witnesses over their nations, for affirming and for denying, and he ﷺ is brought as a witness on the Day of Resurrection. Ma'arif relays al-Qastallani: the verse set the Hereafter fully before his eyes, and he thought of those of his community who were short of good deeds.",
+            "bn": "কান্নার কারণ তাফসীরকারেরা বলেছেন, প্রত্যেকে নিজের সূত্র ধরে। কুরতুবী \"আমাদের আলেমগণ\"-এর কথা আনেন: আয়াতটি যা ধারণ করে, তার বিশালতাই তাঁকে ﷺ কাঁদিয়েছিল। পুনরুত্থানের জায়গার ভয়াবহতা আর বিষয়ের কঠোরতা। সেদিন নবীদের আনা হবে নিজ নিজ উম্মতের উপর সাক্ষী করে, কে মেনেছিল আর কে মিথ্যা বলেছিল তার সাক্ষ্য দিতে। আর কিয়ামত দিবসে তাঁকেও ﷺ আনা হবে সাক্ষী করে। মাআরিফুল কুরআন কাসতাল্লানীর কথা আনে: আয়াতটি আখিরাতকে পুরোপুরি তাঁর চোখের সামনে এনে দিয়েছিল। তখন তাঁর মনে পড়েছিল উম্মতের সেইসব মানুষের কথা, নেক আমলে যারা পিছিয়ে।"
+          },
+          {
+            "en": "Ibn Jurayj, in at-Tabari, says simply that whenever the Prophet ﷺ came to this verse his eyes overflowed. Two further reports are mentioned only. Ibn Kathir through Ibn Abi Hatim, and al-Qurtubi through Abu l-Layth as-Samarqandi, relay from Fadala al-Ansari a recitation at the rock of Banu Zafar, with words spoken to his Lord; neither grades it. Ibn al-Mubarak relays, through an unnamed man of the Ansar, a saying of Sa'id ibn al-Musayyib about the community being shown to him. Ibn Kathir calls it broken and Sa'id's own words; al-Qurtubi accepted it.",
+            "bn": "তাবারীর বর্ণনায় ইবন জুরাইজ শুধু এটুকু বলেন: নবী ﷺ যখনই এ আয়াতে পৌঁছতেন, তাঁর চোখ ভরে পানি ঝরত। আরও দুটি বর্ণনার শুধু উল্লেখ থাকছে। ইবন কাসীর ইবন আবী হাতিমের সূত্রে, আর কুরতুবী আবুল লাইস সামারকান্দীর সূত্রে, ফাদালা আনসারী থেকে বনু যাফারের পাথরের কাছে এক তিলাওয়াতের ঘটনা আনেন, তাতে রবের উদ্দেশে কিছু কথাও আছে। কেউই এর মান উল্লেখ করেননি। ইবনুল মুবারক আনসারের এক নাম-না-জানা লোকের সূত্রে সাঈদ ইবনুল মুসাইয়িবের একটি কথা আনেন, উম্মতকে তাঁর সামনে পেশ করা নিয়ে। ইবন কাসীর বলেন, এর সনদ বিচ্ছিন্ন, আর কথাটা সাঈদের নিজের। কুরতুবী অবশ্য এটি গ্রহণ করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Witness Upon Witness",
+          "bn": "সাক্ষীর পরে সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relays a scene from as-Suddi, in as-Suddi's own words. The prophets come on the Day of Resurrection, some with one, two or ten of their people who believed, some with more or fewer, until the people of Lut (AS) are brought, among whom only his two daughters believed with him. They are asked whether they conveyed, and say yes. Asked who will testify, they name the community of Muhammad ﷺ, which testifies; then Muhammad ﷺ is called and testifies that his community affirmed the truth and that the messengers conveyed. At-Tabari closes it with 2:143, which has its own article.",
+            "bn": "তাবারী সুদ্দীর বর্ণনায় একটি দৃশ্য আনেন, কথাগুলো সুদ্দীর নিজের। কিয়ামত দিবসে নবীগণ আসবেন। কারও সঙ্গে কওমের এক, দুই বা দশজন মুমিন, কারও সঙ্গে আরও বেশি বা কম। শেষে আনা হবে লূত (আঃ)-এর কওমকে, যাদের মধ্যে তাঁর দুই মেয়ে ছাড়া কেউ ঈমান আনেনি। তাঁদের জিজ্ঞেস করা হবে, তোমরা কি পৌঁছে দিয়েছিলে? তাঁরা বলবেন, হ্যাঁ। সাক্ষী কে? তাঁরা বলবেন, মুহাম্মাদ ﷺ-এর উম্মত। উম্মত সাক্ষ্য দেবে। তারপর মুহাম্মাদ ﷺ-কে ডাকা হবে। তিনি সাক্ষ্য দেবেন, তাঁর উম্মত সত্যকে সত্য বলে মেনেছে, আর রাসূলগণ পৌঁছে দিয়েছেন। তাবারী বর্ণনাটি শেষ করেন ২:১৪৩ দিয়ে, যার আলাদা প্রবন্ধ আছে।"
+          },
+          {
+            "en": "As-Sa'di reads the question as pointing to a judgment. How will those states be, he asks, and that tremendous ruling, in which the Judge is perfect in knowledge, in justice and in wisdom, with the testimony of the purest of creation, the messengers over their nations, together with the admission of those judged? This, he says with an oath, is the most comprehensive and just of rulings, and those judged will remain acknowledging it. There some will be made happy with success and honour, and others wretched with disgrace and a humiliating punishment.",
+            "bn": "সা'দী প্রশ্নটাকে পড়েন এক বিচারের দিকে ইশারা হিসেবে। তিনি জিজ্ঞেস করেন, সে অবস্থাগুলো কেমন হবে, কেমন হবে সেই মহা ফয়সালা? সেখানে বিচারক জ্ঞানে পূর্ণ, ইনসাফে পূর্ণ, হিকমতে পূর্ণ। সাক্ষ্য দেবেন সৃষ্টির সবচেয়ে পবিত্র মানুষেরা, রাসূলগণ, নিজ নিজ উম্মতের উপর। আর যার বিচার হচ্ছে, সে নিজেও স্বীকার করবে। আল্লাহর কসম খেয়ে তিনি বলেন, এটাই সবচেয়ে ব্যাপক আর সবচেয়ে ন্যায্য ফয়সালা, যাদের বিচার হবে তারাও তা মেনে নেবে। সেখানে কিছু মানুষ সফলতা আর সম্মান পেয়ে সুখী হবে, আর কিছু মানুষ লাঞ্ছনা আর অপমানজনক শাস্তিতে হতভাগা হবে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws a further inference. The verse names the prophets of past nations as witnesses over their communities, and the Prophet ﷺ as witness over his, and it names no later prophet with a community of his own. Had there been one, Ma'arif reasons, the Qur'an would have mentioned him, his community and his testimony. Seen from that angle, it says, the verse is also a proof of the finality of prophethood. The inference is Ma'arif's, and it is reported here as its own reading of the verse's shape.",
+            "bn": "মাআরিফুল কুরআন এখান থেকে আরেকটি সিদ্ধান্ত টানে। আয়াতে আগের উম্মতগুলোর নবীদের তাদের উম্মতের সাক্ষী বলা হয়েছে, আর নবী ﷺ-কে তাঁর উম্মতের সাক্ষী। এর পরে নিজের উম্মত নিয়ে আসা আর কোনো নবীর উল্লেখ নেই। মাআরিফের যুক্তি, তেমন কেউ থাকলে কুরআন তাঁর কথা, তাঁর উম্মতের কথা আর তাঁর সাক্ষ্যের কথা বলত। এই দিক থেকে দেখলে, তার ভাষায়, আয়াতটি খতমে নবুওয়াতেরও একটি দলিল। সিদ্ধান্তটা মাআরিফের নিজের, আয়াতের গঠন থেকে তার পাঠ হিসেবেই এখানে তা রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Scene in Other Surahs",
+          "bn": "অন্য সূরায় একই দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets two verses beside this one. In 39:69 the earth shines with the light of its Lord, the record is laid down, the prophets and the witnesses are brought, and judgment is made between them with truth, and they are not wronged. In 16:89, on the day We raise in every nation a witness over them from among themselves, We bring you as a witness over these. The phrase wa ji'na bika comes in both 4:41 and 16:89; in 16:89 the word shahidan stands before 'ala ha'ula'i, and here it stands after it.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে আরও দুটি আয়াত রাখেন। ৩৯:৬৯ আয়াতে জমিন তার রবের নূরে আলোকিত হবে, আমলনামা রাখা হবে, নবী ও সাক্ষীদের আনা হবে, তাদের মাঝে ন্যায়ের সঙ্গে ফয়সালা হবে, তাদের প্রতি জুলুম করা হবে না। ১৬:৮৯ আয়াতে আছে, যেদিন আমরা প্রত্যেক উম্মতে তাদের নিজেদের মধ্য থেকে তাদের উপর একজন সাক্ষী দাঁড় করাব, আর তোমাকে আনব এদের উপর সাক্ষী করে। ওয়া জি'না বিকা কথাটি ৪:৪১ আর ১৬:৮৯ দুই জায়গাতেই আছে। ১৬:৮৯ আয়াতে শাহীদান শব্দটি আলা হা-উলা-ই-এর আগে, আর এখানে পরে।"
+          },
+          {
+            "en": "At-Tabari adds another thread. 'Ikrimah, on 85:3, by the witness and the witnessed, says the witness is Muhammad ﷺ and the witnessed is Friday, and ties that to this verse. Read together, these passages draw one picture: a gathering in which nothing is decided by rumour, every nation hears from the one who brought it the message, and the record and the witnesses are laid out before the verdict. 4:42 then turns to those who, on that Day, will wish the earth were levelled over them.",
+            "bn": "তাবারী আরেকটি সূত্র যোগ করেন। ইকরিমা ৮৫:৩ আয়াতের ব্যাখ্যায়, শপথ সাক্ষীর আর যার সাক্ষ্য দেওয়া হয় তার, বলেন: সাক্ষী হলেন মুহাম্মাদ ﷺ, আর যার সাক্ষ্য দেওয়া হয় তা জুমার দিন। তিনি এ কথাকে এই আয়াতের সঙ্গে জুড়ে দেন। আয়াতগুলো পাশাপাশি পড়লে একটা ছবিই ফুটে ওঠে। সেই সমাবেশে কোনো কিছুর ফয়সালা গুজবে হবে না। প্রত্যেক উম্মত শুনবে, যিনি তাদের কাছে বার্তা এনেছিলেন তাঁর মুখ থেকে। রায়ের আগে আমলনামা আর সাক্ষীদের সামনে রাখা হবে। এরপর ৪:৪২ আসে তাদের কথায়, যারা সেদিন চাইবে মাটি যদি তাদের উপর সমান করে দেওয়া হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Has Reached Me",
+          "bn": "যা আমার কাছে পৌঁছেছে"
+        },
+        "p": [
+          {
+            "en": "For the reader, the verse turns on the testimony itself. In the readings of Ibn Jurayj and al-Muyassar, a messenger's witness is that he conveyed, and that part is settled; what stays open is the answer of those it reached. Kayfa here asks for no information. It leaves room for the listener to finish the sentence. One honest way to answer it this week is to take a single command I already know, one I have read many times and not yet acted on, and act on it before reading further.",
+            "bn": "পাঠকের জন্য আয়াতের কেন্দ্র হলো সাক্ষ্যটা নিজেই। ইবন জুরাইজ আর মুয়াসসারের পাঠে রাসূলের সাক্ষ্য হলো, তিনি পৌঁছে দিয়েছেন। এ দিকটা মীমাংসিত। খোলা থাকে শুধু তাদের জবাব, যাদের কাছে বার্তা পৌঁছেছে। এখানে কাইফা কোনো তথ্য জানতে চায় না। বাক্যটা শেষ করার জায়গা সে ছেড়ে দেয় শ্রোতার জন্য। এ সপ্তাহে তার একটা সৎ জবাব হতে পারে এমন: এমন একটি আদেশ বেছে নিন, যা আপনি জানেন, বহুবার পড়েছেন, কিন্তু এখনো আমলে আনেননি। সামনে আরও পড়ার আগে সেটুকু করে ফেলুন।"
+          },
+          {
+            "en": "The hadith also teaches a way of listening. The Prophet ﷺ, to whom the Qur'an came down, asked to hear it from someone else. Ask someone whose recitation reaches you to recite to you, or listen once without the text, and stop where a verse stops you. The tears in the report were his ﷺ, and no one is asked to produce them. What is asked is that a verse be allowed to arrive. When I read so how will it be, do I hear it as a question about other people, or about me?",
+            "bn": "হাদীসটি শোনার একটা ধরনও শেখায়। যাঁর উপর কুরআন নাযিল হয়েছে, সেই নবী ﷺ অন্যের মুখে তা শুনতে চেয়েছিলেন। যার তিলাওয়াত আপনার মনে পৌঁছায়, তাকে বলুন আপনাকে পড়ে শোনাতে। কিংবা একবার লেখা না দেখে শুধু শুনুন, আর যে আয়াত আপনাকে থামিয়ে দেয়, সেখানে থামুন। বর্ণনায় যে অশ্রুর কথা, তা তাঁর ﷺ, কাউকে তা বানিয়ে আনতে বলা হয়নি। চাওয়া শুধু এটুকু, আয়াতটা যেন মনে এসে পৌঁছাতে পারে। তখন কেমন হবে, এ কথা পড়ার সময় আমি কি একে অন্যদের নিয়ে প্রশ্ন ভাবি, নাকি আমাকে নিয়ে?"
+          }
+        ]
+      }
+    ]
+  },
   "4:43": {
     "sections": [
       {

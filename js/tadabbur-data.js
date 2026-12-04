@@ -42283,6 +42283,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When wealth is shared out and people with no share are present, give them something from it, and if you cannot, send them away with words that honour them.",
     "lessonBn": "সম্পদ ভাগের সময় যাদের কোনো অংশ নেই তারা উপস্থিত থাকলে তাদের কিছু দিন, আর দিতে না পারলে এমন কথায় বিদায় দিন যাতে তাদের সম্মান থাকে।"
+  },
+  "4:41": {
+    "reflectionEn": "The verse asks a question and never answers it: so how will it be? Every nation stands with its own witness, and then the last Messenger ﷺ is brought as a witness over these. A Companion once recited it to him, was told to stop, and looked up to see tears. The one who wept had delivered everything he was given. The rest of the question is left for the listener to finish. A message has reached me, whole and clear, and on that Day there will be a witness that it arrived. What will the record show I did with it? And can I still hear a verse like this one without hurrying on to the next?",
+    "reflectionBn": "আয়াতটি একটা প্রশ্ন করে, তারপর আর উত্তর দেয় না: তখন কেমন হবে? প্রত্যেক উম্মত দাঁড়িয়ে আছে নিজের সাক্ষী নিয়ে। তারপর শেষ রাসূল ﷺ-কে আনা হয় এদের উপর সাক্ষী করে। একবার এক সাহাবী তাঁকে এ আয়াত পর্যন্ত পড়ে শোনালেন। তাঁকে থামতে বলা হলো, মাথা তুলে তিনি দেখলেন চোখে পানি। যিনি কাঁদলেন, তিনি তো যা পেয়েছিলেন তার সবটুকুই পৌঁছে দিয়েছিলেন। প্রশ্নের বাকিটা রেখে দেওয়া হয়েছে শ্রোতার জন্য। বার্তা আমার কাছে পৌঁছেছে, পুরোটা, স্পষ্ট করে। সেদিন একজন সাক্ষী থাকবেন যে তা পৌঁছেছিল। হিসাবের খাতায় তখন কী দেখা যাবে, আমি তা নিয়ে কী করেছি? আর এমন একটা আয়াত কি এখনো আমি থেমে শুনতে পারি, পরের আয়াতে তাড়াহুড়ো করে না গিয়ে?",
+    "pointsEn": [
+      "When I read the words so how will it be, do I let the question land on me, or do I read it as being about other people?",
+      "A messenger will testify that he conveyed the message. Which part of what has reached me am I still holding without acting on it?",
+      "When did a verse last stop me in the middle of reading, and what keeps the next one from doing the same?",
+      "Do I ever ask someone to recite to me, so that I listen instead of only reading on my own?",
+      "If a witness who knew my days were called about me, which of my deeds would I most want to explain?"
+    ],
+    "pointsBn": [
+      "তখন কেমন হবে, এই কথাগুলো পড়ার সময় প্রশ্নটা কি আমার গায়ে এসে লাগে, নাকি মনে করি এটা অন্যদের নিয়ে বলা?",
+      "একজন রাসূল সাক্ষ্য দেবেন যে তিনি বার্তা পৌঁছে দিয়েছেন। আমার কাছে যা পৌঁছেছে, তার কোন অংশ আমি এখনো আমল ছাড়া ধরে রেখেছি?",
+      "শেষ কবে পড়ার মাঝখানে কোনো আয়াত আমাকে থামিয়ে দিয়েছিল? পরের আয়াতটা কেন একই কাজ করতে পারে না?",
+      "আমি কি কখনো কাউকে বলি আমাকে পড়ে শোনাতে, যাতে একা পড়ে যাওয়ার বদলে মন দিয়ে শুনতে পারি?",
+      "আমার দিনগুলো যিনি জানেন, এমন কোনো সাক্ষীকে যদি আমার ব্যাপারে ডাকা হয়, কোন আমলের ব্যাখ্যা দিতে আমি সবচেয়ে বেশি চাইব?"
+    ],
+    "lessonEn": "The message has been delivered in full, and on that Day every messenger will witness to it; let what has reached you become something you act on.",
+    "lessonBn": "বার্তা পুরোপুরি পৌঁছে দেওয়া হয়েছে, আর সেদিন প্রত্যেক রাসূল তার সাক্ষ্য দেবেন। আপনার কাছে যা পৌঁছেছে, তাকে আমলে পরিণত করুন।"
   }
 };
 
