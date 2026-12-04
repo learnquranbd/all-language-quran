@@ -879,6 +879,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "80:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Straight After the Honoured Pages",
+          "bn": "সম্মানিত লিপির ঠিক পরেই"
+        },
+        "p": [
+          {
+            "en": "Qutila al-insanu ma akfarah: cursed is man; how disbelieving is he. Four Arabic words, and they arrive with no joining particle, no and or so. The verses just before them place the reminder in honoured sheets, exalted and purified, in the hands of noble and dutiful scribes (80:13 to 80:16). Then the surah turns without warning from the pages to the man who turns away from them. The next verse asks what he was created from (80:18), and 80:19 answers.",
+            "bn": "কুতিলাল ইনসানু মা আকফারাহ: মানুষ ধ্বংস হোক, সে কত বড় অকৃতজ্ঞ! আরবিতে মাত্র চারটি শব্দ, আর আগের কথার সঙ্গে জোড়া লাগানোর কোনো অব্যয় নেই, না 'ওয়া', না 'ফা'। ঠিক আগের আয়াতগুলোতে উপদেশ বাণীর ঠিকানা বলা হয়েছে: সম্মানিত লিপি, সমুন্নত ও পবিত্র, মহান ও পুণ্যবান লেখকদের হাতে (৮০:১৩ থেকে ৮০:১৬)। তারপর হঠাৎ সূরা লিপি থেকে চোখ ফেরায় সেই মানুষের দিকে, যে এই লিপি থেকে মুখ ফিরিয়ে নেয়। পরের আয়াত জিজ্ঞেস করে, তাকে কী থেকে সৃষ্টি করা হয়েছে (৮০:১৮)। উত্তর আসে ৮০:১৯-এ।"
+          },
+          {
+            "en": "Ibn Kathir opens with the verse's target: Allah says this in censure of those of the children of Adam who deny the Resurrection and the Gathering. The Muyassar reads 80:17 straight into what follows. Cursed and punished is the disbelieving man, how severe his disbelief in his Lord! Has he not seen from what thing Allah created him the first time? It then runs on through the drop of fluid, the stages, death, the grave and the raising. For both, these four words are the head of an argument.",
+            "bn": "ইবন কাসীর শুরুতেই বলে দেন আয়াতটি কাদের দিকে: আদম সন্তানদের মধ্যে যারা পুনরুত্থান ও হাশরকে অস্বীকার করে, তাদের নিন্দা করেই আল্লাহ এ কথা বলছেন। মুয়াসসার ৮০:১৭-কে সরাসরি পরের আয়াতগুলোর সঙ্গে মিলিয়ে পড়ে। কাফির মানুষ অভিশপ্ত হোক, শাস্তি পাক, রবের প্রতি তার কুফর কত কঠিন! সে কি দেখেনি, আল্লাহ তাকে প্রথমবার কোন জিনিস থেকে সৃষ্টি করেছেন? এরপর মুয়াসসার একে একে বলে যায় শুক্রবিন্দু, ধাপে ধাপে গড়ন, মৃত্যু, কবর আর পুনরুত্থানের কথা। দুজনের কাছেই এই চারটি শব্দ একটি যুক্তির সূচনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb of Killing, Glossed",
+          "bn": "হত্যার ক্রিয়া, অভিশাপের অর্থে"
+        },
+        "p": [
+          {
+            "en": "The first word, qutila, is a passive verb from the root q-t-l, to kill. The app's English renders it destroyed and adds cursed in brackets; the Bengali says may man be destroyed. None of the commentators fetched here reads it as a report of a killing. Ibn Kathir relays from ad-Dahhak from Ibn 'Abbas (RA) that qutila al-insan means lu'ina al-insan, cursed is man, and says Abu Malik said the same. At-Tabari glosses it as cursed is the disbelieving man; al-Baghawi, cursed is the disbeliever.",
+            "bn": "প্রথম শব্দ কুতিলা। ক্রিয়াটি কর্মবাচ্য, ক-ত-ল ধাতু থেকে, যার মানে হত্যা করা। অ্যাপের ইংরেজি অনুবাদে আছে destroyed, সঙ্গে বন্ধনীতে cursed; বাংলায় আছে 'মানুষ ধ্বংস হোক'। এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই একে কোনো হত্যার খবর হিসেবে পড়েনি। ইবন কাসীর দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: কুতিলাল ইনসান মানে লুইনাল ইনসান, মানুষ অভিশপ্ত হোক। তিনি জানান, আবু মালিকও একই কথা বলেছেন। তাবারীর ব্যাখ্যা: কাফির মানুষ অভিশপ্ত হোক। বাগাভীর ব্যাখ্যা: কাফির অভিশপ্ত হোক।"
+          },
+          {
+            "en": "Al-Qurtubi gives cursed first, then a second gloss under it is said, with no name attached: 'udhdhiba, punished. The Muyassar does not choose between them and holds both together: cursed and punished is the disbelieving man. So the verse opens with a sentence pronounced against the denier, and the commentators differ only in which side of that sentence they name first. None of them softens it, and none of them treats the word as a mere figure of speech with nothing behind it.",
+            "bn": "কুরতুবী আগে বলেন অভিশপ্ত। তারপর কারও নাম না নিয়ে 'বলা হয়' বলে দ্বিতীয় একটি অর্থ আনেন: উযযিবা, শাস্তি দেওয়া হোক। মুয়াসসার এ দুইয়ের মধ্যে বাছাই করে না, দুটোকেই একসঙ্গে রাখে: কাফির মানুষ অভিশপ্ত হোক, শাস্তি পাক। অর্থাৎ আয়াত শুরু হয় অস্বীকারকারীর বিরুদ্ধে ঘোষিত এক রায় দিয়ে। তাফসীরকারদের পার্থক্য কেবল এতটুকু যে রায়ের কোন দিকটার নাম তাঁরা আগে নেন। কেউ রায়টাকে হালকা করেননি। কেউ শব্দটাকে নিছক কথার কথা বলেও ধরেননি।"
+          },
+          {
+            "en": "Al-Qurtubi adds a note on Arabic usage, and he attaches it to the wonder reading of the next two words. When the Arabs marvel at something, he says, they say qatalahu Allah, ma ahsanahu, may Allah fight him, how fine he is, and akhzahu Allah, ma azlamahu, may Allah disgrace him, how unjust he is. In ordinary speech, then, the curse formula and the exclamation travel together. He uses the idiom to explain the shape of the phrase, not to empty the first word of its weight.",
+            "bn": "কুরতুবী আরবি বাকরীতি নিয়ে একটা কথা যোগ করেন, আর সেটা জুড়ে দেন পরের দুই শব্দকে বিস্ময়সূচক হিসেবে পড়ার সঙ্গে। তিনি বলেন, আরবরা কোনো কিছুতে অবাক হলে বলে: কাতালাহুল্লাহ, মা আহসানাহু! আল্লাহ তাকে ধ্বংস করুন, কী সুন্দর সে! কিংবা: আখযাহুল্লাহ, মা আযলামাহু! আল্লাহ তাকে লাঞ্ছিত করুন, কী জালিম সে! তার মানে, প্রচলিত কথায় অভিশাপের বুলি আর বিস্ময়ের উচ্চারণ পাশাপাশি চলে। কুরতুবী এই বাকরীতি দিয়ে বাক্যের গড়ন বোঝান। প্রথম শব্দটার ভার কমানো তাঁর উদ্দেশ্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Denier, Says Mujahid",
+          "bn": "মুজাহিদের মতে অস্বীকারকারী"
+        },
+        "p": [
+          {
+            "en": "Al-insan, man, is a general noun, and at-Tabari narrows it at once: cursed is the disbelieving man. He then cites Mujahid, through al-A'mash: whatever in the Qur'an says qutila al-insan or fu'ila bil-insan, such was done to man, means only the disbeliever. He adds a line from Sufyan: it reached me that it is the disbeliever. Al-Qurtubi relays the Mujahid statement through al-A'mash as well, in a shorter form that names only qutila al-insan, and he too glosses al-insan as the disbeliever.",
+            "bn": "আল-ইনসান, মানুষ, শব্দটা ব্যাপক। তাবারী সঙ্গে সঙ্গে একে সীমিত করে দেন: কাফির মানুষ অভিশপ্ত হোক। এরপর আ'মাশের সূত্রে মুজাহিদের কথা আনেন: কুরআনে যেখানেই 'কুতিলাল ইনসান' বা 'ফুইলা বিল ইনসান' (মানুষের সঙ্গে এমন করা হলো) এসেছে, সেখানে উদ্দেশ্য কেবল কাফির। সঙ্গে সুফিয়ানের একটি কথাও আনেন: আমার কাছে খবর পৌঁছেছে যে এটা কাফির। কুরতুবীও আ'মাশের সূত্রে মুজাহিদের কথাটা বর্ণনা করেন, তবে ছোট আকারে, যেখানে শুধু 'কুতিলাল ইনসান'-এর উল্লেখ আছে। তিনিও আল-ইনসান মানে করেন কাফির।"
+          },
+          {
+            "en": "Ibn Kathir describes the man by what he does rather than by a label. The verse, he says, concerns the denying kind of man, because of how much he denies with no support for it, only from thinking the thing far-fetched and from lack of knowledge. That is a precise charge: the denial has no argument under it, only distance and ignorance. The same narrowing of al-insan returns a few verses later, at 80:24, where the man is told to look at his food.",
+            "bn": "ইবন কাসীর মানুষটাকে চেনান কোনো তকমা দিয়ে নয়, তার কাজ দিয়ে। তাঁর ভাষায়, আয়াতটি মিথ্যারোপকারী শ্রেণির মানুষের কথা বলছে। কারণ সে প্রচুর অস্বীকার করে, অথচ তার পেছনে কোনো দলিল নেই। আছে শুধু বিষয়টাকে অসম্ভব মনে করা আর না জানা। অভিযোগটা খুব নির্দিষ্ট। অস্বীকারের নিচে কোনো যুক্তি নেই, আছে কেবল দূরত্বের অনুভূতি আর অজ্ঞতা। আল-ইনসানকে এভাবে সীমিত করে পড়ার ধারা কয়েক আয়াত পরে ৮০:২৪-এ আবার ফেরে, যেখানে মানুষকে তার খাবারের দিকে তাকাতে বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ma Akfarah, Heard as Wonder",
+          "bn": "মা আকফারাহ: বিস্ময়ের সুরে"
+        },
+        "p": [
+          {
+            "en": "Then ma akfarah. The little word ma can open an exclamation or a question, and al-Qurtubi says so in as many words: ma can bear wonder, and it can bear the sense of ayy, which, which makes it a question. The commentators divide along exactly this line. At-Tabari, who says that the phrase has two faces, lists both and does not choose between them. This is the real disagreement over the verse, and it is worth following each side in its own words.",
+            "bn": "এরপর মা আকফারাহ। ছোট্ট 'মা' শব্দটি দিয়ে বিস্ময়ও প্রকাশ করা যায়, প্রশ্নও করা যায়। কুরতুবী কথাটা সরাসরিই বলেন: 'মা' বিস্ময়ের অর্থ বহন করতে পারে, আবার 'আইয়ু' অর্থাৎ 'কোনটি'-র অর্থও বহন করতে পারে, তখন সেটা প্রশ্ন। তাফসীরকারেরা ঠিক এই রেখা ধরেই দুই ভাগ হয়েছেন। তাবারী বলেন বাক্যটির দুটি দিক আছে, দুটোই উল্লেখ করেন, কোনোটাকে বেছে নেন না। আয়াতটি নিয়ে আসল মতভেদ এটাই। তাই প্রতিটি পক্ষকে তার নিজের ভাষায় অনুসরণ করা দরকার।"
+          },
+          {
+            "en": "On the side of wonder, at-Tabari's first face is amazement at his disbelief despite Allah's kindness to him and His favours with him. Ibn Kathir relays from Ibn Jarir the gloss ma ashadda kufrah, how severe his disbelief is. Al-Qurtubi gives Ibn Jurayj the same words as an exclamation, and adds an unnamed line: how ungrateful he is to Allah and His blessings, though he knows how much good He has done him, this too as wonder.",
+            "bn": "বিস্ময়ের পক্ষে তাবারীর প্রথম দিকটি হলো: তার প্রতি আল্লাহর এত অনুগ্রহ আর এত দান থাকা সত্ত্বেও তার কুফরে অবাক হওয়া। ইবন কাসীর ইবন জারীর থেকে ব্যাখ্যাটি আনেন: মা আশাদ্দা কুফরাহ, তার কুফর কত কঠিন! কুরতুবী একই কথা ইবন জুরাইজের নামে বিস্ময়সূচক বাক্য হিসেবে আনেন। সঙ্গে নামহীন আরেকটি ব্যাখ্যাও দেন: আল্লাহ তার প্রতি কত অনুগ্রহ করেছেন তা জেনেও আল্লাহ ও তাঁর নিয়ামতের প্রতি সে কত অকৃতজ্ঞ! এটাও বিস্ময়ের অর্থে।"
+          },
+          {
+            "en": "Al-Baghawi reads it the same way: how severe his disbelief in Allah, given His great kindness to him and His favours with him, by way of wonder. He then cites az-Zajjaj, whose wording turns the wonder outward: its meaning is, you, marvel at his disbelief. Al-Qurtubi points the marvel forward: wonder at man's disbelief, given all that we mention after this. The Muyassar closes its own sentence with two exclamation marks: how severe his disbelief in his Lord!",
+            "bn": "বাগাভীও একইভাবে পড়েন: তার প্রতি আল্লাহর অঢেল অনুগ্রহ আর দান থাকা সত্ত্বেও আল্লাহর প্রতি তার কুফর কত কঠিন! এটা বিস্ময় প্রকাশের ধরন। এরপর তিনি যাজ্জাজের কথা আনেন, যার ভাষায় বিস্ময়টা শ্রোতার দিকে ঘুরে যায়: এর অর্থ, তোমরা তার কুফরে অবাক হও। কুরতুবী বিস্ময়টাকে সামনের দিকে নির্দেশ করেন: এরপর আমরা যা কিছু উল্লেখ করেছি, সেসবের আলোকে মানুষের কুফরে অবাক হও। মুয়াসসার তার নিজের বাক্যটা শেষ করে দুটি বিস্ময়চিহ্ন দিয়ে: রবের প্রতি তার কুফর কত কঠিন!!"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Heard as a Rebuke",
+          "bn": "নাকি ভর্ৎসনার প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "On the side of the question, at-Tabari's second face is ma alladhi akfarah: what made him disbelieve, that is, what thing did. Al-Qurtubi relays from Abu Salih from Ibn 'Abbas (RA): ayyu shay'in akfarah, what thing made him disbelieve? Under it is said he gives the grammar of it: ma is interrogative, what called him to disbelief, and it is a question of rebuke. Al-Baghawi gives the question to al-Kalbi and Muqatil: what carried him to disbelief? Ibn Kathir has Ibn Jarir allowing it too: what led him to deny the Return?",
+            "bn": "প্রশ্নের পক্ষে তাবারীর দ্বিতীয় দিকটি হলো: মাল্লাযী আকফারাহ, কিসে তাকে কাফির বানাল, অর্থাৎ কোন জিনিস। কুরতুবী আবু সালিহের সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: আইয়ু শাইয়িন আকফারাহ, কোন জিনিস তাকে কুফরে নিয়ে গেল? 'বলা হয়' বলে তিনি এর ব্যাকরণও দেন: 'মা' এখানে প্রশ্নবোধক, কিসে তাকে কুফরের দিকে ডাকল, আর এটা ভর্ৎসনার প্রশ্ন। বাগাভী প্রশ্নের অর্থটা দেন কালবী ও মুকাতিলের নামে: কোন জিনিস তাকে কুফরে টেনে নিল? ইবন কাসীরের বর্ণনায় ইবন জারীরও এ সম্ভাবনা মেনে নেন: কিসে তাকে আখিরাতে ফিরে যাওয়াকে মিথ্যা বলতে প্ররোচিত করল?"
+          },
+          {
+            "en": "A question of rebuke, in al-Qurtubi's term, is not asked for information. It presses the denier for a reason he does not have. One further gloss sits beside the two readings. Ibn Kathir gives Qatadah's ma al'anah, how cursed he is, and says that al-Baghawi relays it from Muqatil and al-Kalbi. The al-Baghawi text fetched for this verse gives those two the question reading instead. The mismatch is noted here as it stands; neither text explains it.",
+            "bn": "কুরতুবীর পরিভাষায় ভর্ৎসনার প্রশ্ন কোনো তথ্য জানার জন্য করা হয় না। এটা অস্বীকারকারীকে এমন এক কারণের জন্য চেপে ধরে, যা তার কাছে নেই। এ দুই পাঠের পাশে আরও একটি ব্যাখ্যা আছে। ইবন কাসীর কাতাদার ব্যাখ্যা আনেন: মা আলআনাহ, সে কত অভিশপ্ত! তিনি এও বলেন যে বাগাভী এটি মুকাতিল ও কালবী থেকে বর্ণনা করেছেন। অথচ এ আয়াতের জন্য বাগাভীর যে পাঠ দেখা হয়েছে, সেখানে এই দুজনের নামে প্রশ্নবোধক অর্থটাই আছে। গরমিলটা যেমন আছে তেমনই এখানে উল্লেখ করা হলো। কোনো পাঠেই এর ব্যাখ্যা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Translations, Two Faces",
+          "bn": "দুই অনুবাদ, দুই দিক"
+        },
+        "p": [
+          {
+            "en": "The app's own translations take different sides. The English, how disbelieving is he, follows the reading of wonder. The Bengali, what moved him to reject the truth?, follows the question. A reader in one language meets one face of the Arabic, and a reader in the other meets the second. Neither has been given a mistranslation. At-Tabari names both faces, al-Baghawi lists both, and al-Qurtubi says outright that ma can bear either. The disagreement is old, and this page leaves it where the commentators left it.",
+            "bn": "অ্যাপের নিজের দুই অনুবাদ দুই পক্ষ নিয়েছে। ইংরেজি how disbelieving is he বিস্ময়ের পাঠ অনুসরণ করে। আর বাংলা 'কোন্ জিনিস তাকে সত্য প্রত্যাখ্যানে উদ্বুদ্ধ করল?' অনুসরণ করে প্রশ্নের পাঠ। এক ভাষার পাঠক আরবির একটি দিক দেখেন, অন্য ভাষার পাঠক দেখেন আরেকটি। কাউকেই ভুল অনুবাদ দেওয়া হয়নি। তাবারী দুটি দিকেরই নাম নেন, বাগাভী দুটোই উল্লেখ করেন, আর কুরতুবী সোজাসুজি বলেন যে 'মা' দুটো অর্থই বহন করতে পারে। মতভেদটা পুরোনো। তাফসীরকারেরা যেখানে রেখে গেছেন, এ লেখাও সেখানেই রাখছে।"
+          },
+          {
+            "en": "What changes between them is the stance of the sentence. Read as wonder, it looks at the man from outside and marvels at his ingratitude, and al-Qurtubi ties the marvel to the verses that follow. Read as a question, it turns to him and asks for his reason, and Ibn Jarir, in Ibn Kathir, names what is being denied: the Return. What does not change is the verdict. Either way the denial is blamed, and either way the very next verse is itself a question: from what thing did He create him?",
+            "bn": "দুই পাঠে বদলায় বাক্যের ভঙ্গি। বিস্ময় হিসেবে পড়লে বাক্যটি বাইরে থেকে মানুষটার দিকে তাকায়, তার অকৃতজ্ঞতায় অবাক হয়। কুরতুবী এই বিস্ময়কে পরের আয়াতগুলোর সঙ্গে জুড়ে দেন। প্রশ্ন হিসেবে পড়লে বাক্যটি তার দিকে ফিরে কারণ জানতে চায়। ইবন কাসীরের বর্ণনায় ইবন জারীর বলে দেন কোন জিনিস অস্বীকার করা হচ্ছে: আখিরাতে ফিরে যাওয়া। যা বদলায় না, তা হলো রায়। দুই পাঠেই অস্বীকারের নিন্দা। আর দুই পাঠেই ঠিক পরের আয়াতটি নিজেও একটি প্রশ্ন: তিনি তাকে কোন জিনিস থেকে সৃষ্টি করেছেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Favour Answered With Denial",
+          "bn": "দানের বদলে অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the kufr of the verse in two directions at once. How ungrateful he is for Allah's favour, he says, and how severe his obstinacy against the truth after it has become clear. He then ends with a short phrase of his own, wa huwa ma huwa: and he, what is he? The verses that follow take up that very question, asking what man was made from and tracing him from a drop of fluid to the grave and the raising.",
+            "bn": "সা'দী আয়াতের কুফরকে একসঙ্গে দুই দিকে পড়েন। আল্লাহর নিয়ামতের প্রতি সে কত অকৃতজ্ঞ, আর সত্য স্পষ্ট হয়ে যাওয়ার পরও তার বিরুদ্ধে তার জেদ কত কঠিন! এরপর তিনি নিজের ছোট্ট একটি বাক্যে শেষ করেন: ওয়া হুয়া মা হুয়া, আর সে নিজে কী-ই বা? পরের আয়াতগুলো ঠিক এই প্রশ্নটাই হাতে নেয়। মানুষ কী থেকে তৈরি, তা জিজ্ঞেস করে, তারপর তাকে শুক্রবিন্দু থেকে কবর আর পুনরুত্থান পর্যন্ত অনুসরণ করে।"
+          },
+          {
+            "en": "The other glosses fill in both halves of as-Sa'di's line. At-Tabari and al-Baghawi tie the disbelief to its setting, despite Allah's kindness to him and His favours with him; that is the ingratitude. Ibn Kathir names what the obstinacy stands on: no supporting argument, only thinking the thing far-fetched and not knowing. Put together, the verse blames a man who has received much, has been shown much, and refuses both, not because anything has refuted them but because the truth feels distant to him.",
+            "bn": "অন্য ব্যাখ্যাগুলো সা'দীর কথার দুই অংশই ভরাট করে। তাবারী ও বাগাভী কুফরকে বসান তার প্রেক্ষাপটে: তার প্রতি আল্লাহর অনুগ্রহ আর দান থাকা সত্ত্বেও। এটাই অকৃতজ্ঞতার দিক। জেদ কিসের উপর দাঁড়িয়ে, ইবন কাসীর তা বলে দেন: কোনো দলিল নেই, আছে কেবল বিষয়টাকে অসম্ভব ভাবা আর না জানা। সব মিলিয়ে আয়াত এমন মানুষের নিন্দা করে, যে অনেক পেয়েছে, অনেক কিছু তাকে দেখানো হয়েছে, তবু দুটোই সে প্রত্যাখ্যান করে। কোনো কিছু এগুলোকে খণ্ডন করেছে বলে নয়। সত্যটা তার কাছে দূরের মনে হয়, তাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report That Names Utbah",
+          "bn": "উতবার নাম নেওয়া বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays from ad-Dahhak from Ibn 'Abbas (RA) that the verse came down about Utbah ibn Abi Lahab, and al-Baghawi says the same from Muqatil. Al-Qurtubi then tells a long story: that Utbah had believed, turned back when Surat an-Najm came down, and later met his death on a trade journey towards Syria. The story includes a supplication against him attributed to the Prophet ﷺ. Neither commentator gives a chain, a grading or a collection for any of it, and the texts fetched here attach no sound hadith to this verse.",
+            "bn": "কুরতুবী দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন যে আয়াতটি উতবা ইবন আবী লাহাবের ব্যাপারে নাযিল হয়েছে। বাগাভীও মুকাতিল থেকে একই কথা বলেন। এরপর কুরতুবী একটি দীর্ঘ কাহিনি শোনান: উতবা ঈমান এনেছিল, সূরা নাজম নাযিল হলে ফিরে যায়, পরে শামের পথে এক বাণিজ্য সফরে তার মৃত্যু হয়। কাহিনিতে নবী ﷺ-এর নামে তার বিরুদ্ধে একটি বদদোয়ার কথাও আছে। দুই তাফসীরকারের কেউই এর কোনো সনদ, মান বা হাদীসগ্রন্থের উল্লেখ দেননি। আর এখানে দেখা কোনো পাঠ এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না।"
+          },
+          {
+            "en": "So the report is mentioned here and nothing is built on it. The verse itself says al-insan, man, not a name, and Mujahid's rule in at-Tabari reads every qutila al-insan in the Qur'an as aimed at the disbeliever as a type. That is the verse's reach: a stance, described from inside. The curse falls on the stance the verse describes. It licenses no one to curse any living person or community, whatever their faith, their family or their past.",
+            "bn": "তাই বর্ণনাটির কথা শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। আয়াত নিজে বলছে আল-ইনসান, মানুষ। কোনো নাম নেয়নি। আর তাবারীতে উদ্ধৃত মুজাহিদের নিয়ম অনুযায়ী কুরআনের প্রতিটি 'কুতিলাল ইনসান' কাফিরকে একটি ধরন হিসেবে লক্ষ্য করে। আয়াতের পরিধি এটুকুই: একটি মনোভাব, ভেতর থেকে বর্ণিত। অভিশাপ পড়ে আয়াতে বর্ণিত সেই মনোভাবের উপর। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়কে অভিশাপ দেওয়ার অনুমতি এ আয়াত কাউকে দেয় না, তার ধর্ম, বংশ বা অতীত যা-ই হোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Putting the Question to Myself",
+          "bn": "কারণটা নিজের কাছে জানতে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "The glosses describe the denier, yet the two faults they name, ingratitude after favour and resistance to a truth once it is clear, are ones any heart can drift toward in small ways. A believer does not deny the Return, but he can live for long stretches as if it were far off. He does not reject Allah's favours, but he can take them so much for granted that thanks never reaches his tongue. The verse does not accuse him of kufr. It shows him the end of a road.",
+            "bn": "ব্যাখ্যাগুলো অস্বীকারকারীর ছবি আঁকে। কিন্তু যে দুটি দোষের নাম তারা নেয়, নিয়ামত পেয়ে অকৃতজ্ঞতা আর স্পষ্ট সত্যের বিরুদ্ধে জেদ, ছোট ছোট আকারে যে কোনো মনই সেদিকে গড়িয়ে যেতে পারে। মুমিন আখিরাতে ফিরে যাওয়াকে অস্বীকার করে না। তবু দীর্ঘ সময় সে এমনভাবে কাটাতে পারে, যেন সেটা বহু দূরের ব্যাপার। আল্লাহর নিয়ামতও সে প্রত্যাখ্যান করে না। তবু সেগুলোকে এতটা স্বাভাবিক ধরে নিতে পারে যে শুকরিয়া আর মুখে আসে না। আয়াত তাকে কুফরের অভিযোগ দেয় না। তাকে দেখায় একটা পথ কোথায় গিয়ে শেষ হয়।"
+          },
+          {
+            "en": "Both readings of ma akfarah can be turned into practice. The wonder asks me to count what I have been given until the size of it is plain. The rebuking question asks me, when I find myself resisting something I already know to be true, to name my reason and see whether it is an argument or only a feeling that the thing is far-fetched. If it is the second, the verse has already said what it is worth.",
+            "bn": "মা আকফারাহর দুই পাঠই কাজে লাগানো যায়। বিস্ময়ের পাঠ বলে, যা পেয়েছি তা গুনতে থাকি, যতক্ষণ না তার বিশালতা চোখে পড়ে। ভর্ৎসনার প্রশ্ন বলে, যে কথাটা সত্য বলে আগেই জানি, তা মানতে নিজের ভেতর বাধা টের পেলে কারণটার নাম দিই। তারপর দেখি, সেটা কি সত্যিকারের যুক্তি, নাকি শুধু বিষয়টাকে অসম্ভব মনে হওয়ার অনুভূতি। যদি দ্বিতীয়টা হয়, তবে তার দাম কত, আয়াত আগেই বলে দিয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "80:19-20": {
     "sections": [
       {

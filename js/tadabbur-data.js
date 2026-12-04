@@ -40347,6 +40347,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the Qur'an says no to how you treat people, stop there; its correction is a reminder for every reader, and it is meant for you before anyone else.",
     "lessonBn": "মানুষের সঙ্গে আপনার আচরণে কুরআন যখন না বলে, সেখানেই থামুন। তার সংশোধন প্রত্যেক পাঠকের জন্য উপদেশ, আর অন্য কারও আগে তা আপনার জন্য।"
+  },
+  "80:17": {
+    "reflectionEn": "Straight after the honoured pages come four words: qutila al-insanu ma akfarah. Cursed is man; how great his denial! Or, as the last two words can also be read: what made him deny? Heard as wonder or as a question, the verse lands on me either way. Everything man has came as a gift: his making, his provision, the way eased before him. Denying all that needs no proof. It only needs the truth to seem far-fetched and the heart to stop asking. The curse falls on that stance, not on any person I might point at. So the honest use of the verse is to put its question to myself. Where have I met a favour with forgetting, or a clear truth with excuses?",
+    "reflectionBn": "সম্মানিত লিপিগুলোর কথা শেষ হতেই চারটি শব্দ: কুতিলাল ইনসানু মা আকফারাহ। মানুষ ধ্বংস হোক, সে কত বড় অকৃতজ্ঞ! শেষ দুটি শব্দ আবার এভাবেও পড়া যায়: কিসে তাকে অস্বীকারে টেনে নিল? বিস্ময় হিসেবে শুনি বা প্রশ্ন হিসেবে, আয়াতটা এসে পড়ে আমার উপরেই। মানুষের যা কিছু আছে, সবই দান: তার সৃষ্টি, তার রিজিক, তার সামনে সহজ করে দেওয়া পথ। এসব অস্বীকার করতে কোনো দলিল লাগে না। লাগে শুধু সত্যটাকে অসম্ভব মনে করা, আর মনের প্রশ্ন করা থামিয়ে দেওয়া। অভিশাপ পড়ে এই মনোভাবের উপর, আঙুল তুলে দেখানো যায় এমন কোনো মানুষের উপর নয়। তাই আয়াতের সৎ ব্যবহার হলো প্রশ্নটা নিজেকে করা। কোন নিয়ামতের জবাব আমি ভুলে যাওয়া দিয়ে দিয়েছি? কোন স্পষ্ট সত্যের সামনে অজুহাত খাড়া করেছি?",
+    "pointsEn": [
+      "Which favour have I enjoyed for so long that I no longer think of it as a gift at all?",
+      "When I resist a truth that is already clear to me, what is the real reason, and would it survive being said aloud?",
+      "Do I read verses of warning as if they were about other people, and what would change if I read this one about myself?",
+      "What have I waved away as far-fetched simply because I never took the trouble to learn about it?",
+      "Before my next request to Allah, which of His favours could I thank Him for by name?"
+    ],
+    "pointsBn": [
+      "কোন নিয়ামত এত দিন ধরে ভোগ করছি যে সেটাকে আর দান বলে মনেই হয় না?",
+      "যে সত্য আমার কাছে আগেই পরিষ্কার, তা মানতে যখন বাধে, আসল কারণটা কী? মুখে উচ্চারণ করলে কারণটা কি টিকবে?",
+      "সতর্কবাণীর আয়াতগুলো কি আমি অন্যদের কথা ভেবে পড়ি? এই আয়াতটা নিজের কথা ভেবে পড়লে কী বদলাবে?",
+      "কোন বিষয়কে আমি অসম্ভব বলে উড়িয়ে দিয়েছি, শুধু এ কারণে যে সেটা জানার কষ্ট কখনো করিনি?",
+      "আল্লাহর কাছে পরের বার কিছু চাওয়ার আগে তাঁর কোন নিয়ামতের নাম ধরে শুকরিয়া আদায় করতে পারি?"
+    ],
+    "lessonEn": "Meet Allah's favours with thanks, and when you catch yourself resisting a truth already clear, ask honestly what is moving you to deny it.",
+    "lessonBn": "আল্লাহর নিয়ামতের জবাব দিন শুকরিয়া দিয়ে। আর স্পষ্ট হয়ে যাওয়া কোনো সত্য মানতে নিজের ভেতর বাধা টের পেলে সৎভাবে জিজ্ঞেস করুন, কিসে আপনাকে অস্বীকারের দিকে ঠেলছে।"
   }
 };
 
