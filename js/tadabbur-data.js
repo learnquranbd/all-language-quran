@@ -41943,6 +41943,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Knowledge and influence are a trust that should lead people to Allah, never to yourself: learn, teach and live by what you teach.",
     "lessonBn": "জ্ঞান আর প্রভাব এক আমানত, যা মানুষকে আল্লাহর দিকে নিয়ে যাবে, কখনো নিজের দিকে নয়। শিখুন, শেখান, আর যা শেখান তা নিজে মেনে চলুন।"
+  },
+  "3:65": {
+    "reflectionEn": "Two communities stand before the Prophet ﷺ, and each claims the same forefather: Ibrahim was one of us. The verse does not trade labels with them. It asks a question about time. The Torah and the Gospel came down after him, and the names each side carried grew up after those books. How can a man belong to a following that began long after his death? Then a second question: will you not reason? The rebuke falls on a claim and the way it was argued, not on a people. I make claims too, about my school, my teachers, my past, and the great names I set on my side. Before I speak, do I check the dates, or only my pride?",
+    "reflectionBn": "দুই সম্প্রদায় নবী ﷺ-এর সামনে দাঁড়িয়ে, আর দুই দলই একই পূর্বপুরুষকে নিজেদের বলে দাবি করছে: ইবরাহীম আমাদের লোক ছিলেন। আয়াতটি তাদের সঙ্গে নাম নিয়ে টানাটানিতে যায় না। সে সময় নিয়ে একটি প্রশ্ন করে। তাওরাত আর ইঞ্জিল নাযিল হয়েছে তাঁর পরে, আর দুই দলের পরিচয়ের নাম গড়ে উঠেছে সেই কিতাবগুলোরও পরে। যে মানুষ মারা গেছেন বহু আগে, তিনি কী করে এমন দলের লোক হন, যার শুরুই তাঁর মৃত্যুর অনেক পরে? তারপর দ্বিতীয় প্রশ্ন: তোমরা কি বুঝবে না? তিরস্কারটা পড়েছে একটি দাবি আর সেই দাবির পক্ষে তর্কের ধরনের উপর, কোনো জাতির উপর নয়। আমিও তো দাবি করি। নিজের মত, নিজের উস্তাদ, নিজের ইতিহাস নিয়ে, আর বড় বড় নাম নিজের পক্ষে টেনে এনে। মুখ খোলার আগে আমি কি তারিখগুলো যাচাই করি, নাকি শুধু নিজের অহংকার?",
+    "pointsEn": [
+      "Which great name do I most often claim for my side, and have I asked whether he would recognise what I claim for him?",
+      "When I argue, do I begin from what I know, or from what I need to be true?",
+      "Have I repeated a story about the past this month without checking when it happened, or whether it happened at all?",
+      "When one of my arguments falls apart on a plain fact, can I say I was wrong, or do I reach for another argument?",
+      "When I reject someone's claim, do I keep my words on the claim, or let them slide into contempt for the people who made it?"
+    ],
+    "pointsBn": [
+      "কোন বড় নামটিকে আমি সবচেয়ে বেশি নিজের পক্ষের বলে দাবি করি? তাঁর নামে আমি যা বলি, তিনি নিজে তা মেনে নিতেন কি না, কখনো ভেবেছি?",
+      "তর্ক করার সময় আমি কি শুরু করি যা জানি তা থেকে, নাকি যা সত্য হলে আমার সুবিধা, তা থেকে?",
+      "এ মাসে কি অতীতের এমন কোনো ঘটনা বলে বেড়িয়েছি, যা কবে ঘটেছে, বা আদৌ ঘটেছে কি না, যাচাই করিনি?",
+      "একটা সাদামাটা তথ্যের সামনে আমার যুক্তি ভেঙে পড়লে আমি কি বলতে পারি যে ভুল করেছিলাম, নাকি আরেকটা যুক্তি খুঁজতে থাকি?",
+      "কারও দাবি প্রত্যাখ্যান করার সময় আমার কথা কি দাবির উপরেই থাকে, নাকি যারা দাবি করেছে তাদের প্রতি অবজ্ঞায় গড়িয়ে যায়?"
+    ],
+    "lessonEn": "Before claiming a great name for your side, check the facts and the dates; a claim that plain history contradicts cannot stand, however dear it is.",
+    "lessonBn": "কোনো বড় নামকে নিজের পক্ষের বলে দাবি করার আগে তথ্য আর সময়টা যাচাই করুন। যে দাবির বিপক্ষে সাদামাটা ইতিহাস দাঁড়িয়ে, তা যত প্রিয়ই হোক, টেকে না।"
   }
 };
 

@@ -3747,6 +3747,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:65": {
+    "sections": [
+      {
+        "h": {
+          "en": "Why Argue Over Ibrahim?",
+          "bn": "ইবরাহীমকে নিয়ে কেন বিতর্ক?"
+        },
+        "p": [
+          {
+            "en": "Ya ahla al-kitabi lima tuhajjuna fi Ibrahim: O People of the Scripture, why do you argue about Ibrahim? The verse is fifteen Arabic words, built as a question, a fact and a second question. The fact sits in the middle: wa ma unzilat at-tawratu wal-injilu illa min ba'dih, and the Torah and the Gospel were not sent down until after him. The closing question, afala ta'qilun, will you not reason, leaves the listeners to put the first two together for themselves.",
+            "bn": "ইয়া আহলাল কিতাবি লিমা তুহাজ্জূনা ফী ইবরাহীম: হে আহলে কিতাব, তোমরা ইবরাহীমকে নিয়ে কেন তর্ক করো? আরবিতে আয়াতটি পনেরো শব্দের। গঠনটা এমন: একটি প্রশ্ন, একটি তথ্য, তারপর আরেকটি প্রশ্ন। তথ্যটা মাঝখানে: ওয়া মা উনযিলাতিত তাওরাতু ওয়াল ইনজীলু ইল্লা মিন বা'দিহ, তাওরাত আর ইঞ্জিল তো নাযিলই হয়েছে তাঁর পরে। শেষ প্রশ্ন আফালা তা'কিলূন, তোমরা কি বুঝবে না? প্রথম দুটি কথা মিলিয়ে সিদ্ধান্তে পৌঁছানোর ভার শ্রোতার হাতেই ছেড়ে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "The verse comes straight after 3:64, where the Prophet ﷺ was told to invite the People of the Scripture to a word equitable between both sides, and it keeps the same address. At-Tabari explains the address as the people of the Torah and the Gospel, and explains tuhajjuna as you dispute and you contend about him. The next verse, 3:66, presses from another side: why argue about what you have no knowledge of? Then 3:67 gives the verdict on Ibrahim (AS) himself.",
+            "bn": "আয়াতটি এসেছে ৩:৬৪-এর ঠিক পরে। সেখানে নবী ﷺ-কে বলা হয়েছিল আহলে কিতাবকে এমন এক কথার দিকে ডাকতে, যা দুই পক্ষের মধ্যে সমান। এখানেও সম্বোধন একই। তাবারী বলেন, আহলে কিতাব মানে তাওরাত ও ইঞ্জিলের অনুসারীরা, আর তুহাজ্জূনা মানে তোমরা তাঁকে নিয়ে বিবাদ ও ঝগড়া করছ। পরের আয়াত ৩:৬৬ অন্য দিক থেকে চাপ দেয়: যে বিষয়ে তোমাদের জ্ঞানই নেই, তা নিয়ে কেন তর্ক? তারপর ৩:৬৭ ইবরাহীম (আঃ) সম্পর্কে চূড়ান্ত কথা জানায়।"
+          },
+          {
+            "en": "What was the dispute? At-Tabari defines it exactly: each party among the people of these two books claimed that Ibrahim had been one of them and had followed the religion of their own community. Al-Qurtubi and as-Sa'di describe it the same way: the Jews said he was a Jew, and the Christians said he was a Christian. Ibn Kathir opens by saying that Allah here censures both communities for their disputing over Ibrahim al-Khalil, each group claiming him as its own.",
+            "bn": "বিতর্কটা কী নিয়ে ছিল? তাবারী একেবারে স্পষ্ট করে বলেন: এই দুই কিতাবের অনুসারীদের প্রত্যেক দল দাবি করত, ইবরাহীম তাদেরই একজন ছিলেন এবং তাদের সম্প্রদায়ের ধর্ম মেনে চলতেন। কুরতুবী ও সা'দীও একই কথা বলেন: ইয়াহূদীরা বলত তিনি ইয়াহূদী, খ্রিস্টানরা বলত তিনি খ্রিস্টান। ইবন কাসীর শুরুতেই বলেন, ইবরাহীম খলীলকে নিয়ে বিবাদ আর প্রত্যেক দলের তাঁকে নিজের বলে দাবি করার জন্য আল্লাহ এখানে দুই সম্প্রদায়কেই তিরস্কার করছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Communities, or One?",
+          "bn": "দুই সম্প্রদায়, নাকি একটি?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records two accounts of why the verse came down and sets them side by side without choosing. The first he introduces with it is said: the verse came down about the quarrel of the Jews and the Christians over Ibrahim. He relays it through Ibn Ishaq, with a chain to Ibn 'Abbas (RA): the Christians of Najran and the Jewish rabbis gathered before the Messenger of Allah ﷺ and quarrelled in his presence. The rabbis said Ibrahim was nothing but a Jew, the Christians that he was nothing but a Christian, and Allah sent this verse down about them.",
+            "bn": "আয়াতটি কেন নাযিল হলো, এ নিয়ে তাবারী দুটি বর্ণনা পাশাপাশি রেখেছেন, কোনোটিকে বেছে নেননি। প্রথমটি তিনি শুরু করেন 'বলা হয়' দিয়ে: ইবরাহীমকে নিয়ে ইয়াহূদী ও খ্রিস্টানদের ঝগড়ার প্রসঙ্গে আয়াতটি নাযিল হয়। ইবন ইসহাকের সূত্রে, ইবন আব্বাস (রাঃ) পর্যন্ত সনদসহ, তিনি ঘটনাটি আনেন। নাজরানের খ্রিস্টানরা আর ইয়াহূদী পণ্ডিতরা আল্লাহর রাসূল ﷺ-এর কাছে একত্র হয়ে তাঁর সামনেই বিবাদে জড়ায়। পণ্ডিতরা বলল, ইবরাহীম ইয়াহূদী ছাড়া আর কিছু ছিলেন না। খ্রিস্টানরা বলল, তিনি খ্রিস্টান ছাড়া আর কিছু ছিলেন না। তখন আল্লাহ তাদের ব্যাপারে এ আয়াত নাযিল করেন।"
+          },
+          {
+            "en": "Ibn Kathir quotes the same report of Ibn 'Abbas at this verse. Under the first account at-Tabari also places a short comment of Qatada, that Judaism came after the Torah and Christianity after the Gospel, and a saying of Mujahid: the verse is about the Jews and the Christians; Allah declared Ibrahim free of them when each community claimed him, and joined to him the believers who were people of the hanifiyya, the pure and upright faith.",
+            "bn": "ইবন কাসীরও এ আয়াতে ইবন আব্বাস (রাঃ)-এর একই বর্ণনা উদ্ধৃত করেছেন। প্রথম বর্ণনার অধীনে তাবারী কাতাদার একটি ছোট মন্তব্যও রেখেছেন: ইয়াহূদী ধর্ম এসেছে তাওরাতের পরে, খ্রিস্টধর্ম ইঞ্জিলের পরে। সঙ্গে আছে মুজাহিদের কথা: আয়াতটি ইয়াহূদী ও খ্রিস্টানদের নিয়ে। প্রত্যেক উম্মত যখন ইবরাহীমকে নিজের বলে দাবি করল, আল্লাহ তাঁকে তাদের থেকে মুক্ত ঘোষণা করলেন, আর হানীফিয়্যার অনুসারী মুমিনদের তাঁর সঙ্গে যুক্ত করে দিলেন। হানীফিয়্যা মানে খাঁটি, সোজা পথের দ্বীন।"
+          },
+          {
+            "en": "The second account at-Tabari introduces with others said: the verse came down about the Jews' claim alone. Qatada says it was mentioned to us that the Prophet ﷺ invited the Jews of Madinah to the equitable word, that they were the ones who argued about Ibrahim and claimed he had died a Jew, and that Allah gave them the lie. Ar-Rabi', at-Tabari adds, said the same. These are reports he carries with his own chains, not words of the Prophet ﷺ, and he leaves both accounts standing.",
+            "bn": "দ্বিতীয় বর্ণনা তাবারী শুরু করেন 'অন্যরা বলেছেন' দিয়ে: আয়াতটি শুধু ইয়াহূদীদের দাবি নিয়ে নাযিল হয়েছে। কাতাদা বলেন, আমাদের কাছে উল্লেখ করা হয়েছে যে নবী ﷺ মদীনার ইয়াহূদীদের সেই সমান কথার দিকে ডেকেছিলেন। তারাই ইবরাহীমকে নিয়ে তর্ক করেছিল আর দাবি করেছিল, তিনি ইয়াহূদী অবস্থায় মারা গেছেন। আল্লাহ তাদের মিথ্যাবাদী সাব্যস্ত করলেন। তাবারী জানান, রাবী'ও একই কথা বলেছেন। এগুলো তাবারী নিজের সনদে আনা বর্ণনা, নবী ﷺ-এর বাণী নয়। দুই বর্ণনাই তিনি যেমন ছিল তেমন রেখে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Older Than Both Books",
+          "bn": "দুই কিতাবেরও আগের মানুষ"
+        },
+        "p": [
+          {
+            "en": "The middle clause carries the whole argument, and at-Tabari spells it out in the voice of the reply. Your religion is either Judaism or Christianity. The Jew among you holds that his religion is upholding the Torah and acting on it; the Christian holds that his is upholding the Gospel. Yet these two books came down only some time after Ibrahim's death. So how could he be one of you, and on what ground do you quarrel over him, when the matter is as you yourselves know it?",
+            "bn": "পুরো যুক্তিটা বহন করছে মাঝের বাক্যটি। তাবারী সেটা খুলে বলেন জবাবের ভঙ্গিতে। তোমাদের ধর্ম হয় ইয়াহূদী, নয় খ্রিস্টান। তোমাদের ইয়াহূদী বলে, তার ধর্ম মানে তাওরাত কায়েম করা আর তাতে যা আছে তার উপর আমল করা। খ্রিস্টান বলে, তার ধর্ম ইঞ্জিল কায়েম করা। অথচ এ দুটি কিতাব নাযিল হয়েছে ইবরাহীমের মৃত্যুর বেশ কিছুকাল পরে। তাহলে তিনি তোমাদের একজন হন কী করে? ব্যাপারটা তো তোমরা নিজেরাই জানো। তবু তাঁকে নিয়ে ঝগড়ার ভিত্তিটা কী?"
+          },
+          {
+            "en": "The others say the same in fewer words. Qatada: Judaism came after the Torah, and Christianity after the Gospel. Al-Baghawi: both books came long after Ibrahim. Ibn Kathir turns it into two questions, one to each side: how do you, Jews, claim he was a Jew when his time was before Allah sent the Torah down to Musa (AS), and how do you, Christians, claim he was a Christian when Christianity arose an age after him? Ma'arif al-Qur'an adds that neither way of religion existed before those scriptures.",
+            "bn": "অন্যরাও একই কথা বলেন, আরও সংক্ষেপে। কাতাদা: ইয়াহূদী ধর্ম তাওরাতের পরে, খ্রিস্টধর্ম ইঞ্জিলের পরে। বাগাভী: দুটো কিতাবই ইবরাহীমের অনেক পরে নাযিল হয়েছে। ইবন কাসীর কথাটাকে দুই প্রশ্নে ভাগ করেন, প্রত্যেক পক্ষের জন্য একটি। হে ইয়াহূদীরা, তোমরা কী করে বলো তিনি ইয়াহূদী ছিলেন, যখন মূসা (আঃ)-এর উপর আল্লাহর তাওরাত নাযিলের আগেই তাঁর যুগ? হে খ্রিস্টানরা, তোমরা কী করে বলো তিনি খ্রিস্টান ছিলেন, যখন খ্রিস্টধর্মের উদ্ভব তাঁর যুগের দীর্ঘকাল পরে? মাআরিফুল কুরআন যোগ করে, ওই কিতাবগুলোর আগে এ দুই ধর্মপথের অস্তিত্বই ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Az-Zajjaj's Clearest Proof",
+          "bn": "যাজ্জাজের চোখে স্পষ্টতম প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi quotes az-Zajjaj, who calls this verse the clearest proof against the Jews and the Christians. His reason has two parts. The Torah and the Gospel came down after Ibrahim, and in neither of them is the name of either of these religions. The name of Islam, he adds, is in every book. Al-Qurtubi relays the remark without expanding it, and it is az-Zajjaj's argument about the scriptures, not words of the verse itself.",
+            "bn": "কুরতুবী যাজ্জাজের কথা উদ্ধৃত করেন। যাজ্জাজের মতে ইয়াহূদী ও খ্রিস্টানদের বিরুদ্ধে এ আয়াতই সবচেয়ে স্পষ্ট প্রমাণ। তাঁর কারণের দুটি অংশ। তাওরাত ও ইঞ্জিল নাযিল হয়েছে ইবরাহীমের পরে, আর এর কোনোটিতেই এ দুই ধর্মের কোনো একটির নামও নেই। অন্যদিকে ইসলামের নাম আছে প্রতিটি কিতাবে। কুরতুবী কথাটা উদ্ধৃত করেই থেমে যান, ব্যাখ্যা বাড়াননি। আর মনে রাখা দরকার, এটা কিতাবগুলো নিয়ে যাজ্জাজের যুক্তি, আয়াতের নিজের ভাষা নয়।"
+          },
+          {
+            "en": "A reader may already feel an objection: if Ibrahim (AS) cannot be called a Jew because the Torah came later, why is he called a Muslim when the Qur'an came later still? The next verses take that up when they call him hanif and muslim, and the reflection on 3:67 and 3:68 discusses it, so it is only pointed to here. Az-Zajjaj's remark leans the same way: by his account the name Islam is found in every book, while the other two names are found in neither of theirs.",
+            "bn": "পাঠকের মনে হয়তো একটা আপত্তি জাগছে। তাওরাত পরে এসেছে বলে ইবরাহীম (আঃ)-কে ইয়াহূদী বলা না গেলে, কুরআন তো আরও পরে এসেছে, তবে তাঁকে মুসলিম বলা হয় কীভাবে? পরের আয়াতগুলো তাঁকে হানীফ ও মুসলিম বলে এ প্রশ্নের জবাব দেয়, আর ৩:৬৭ ও ৩:৬৮-এর আলোচনায় তা বিস্তারিত এসেছে। তাই এখানে শুধু ইঙ্গিত রইল। যাজ্জাজের মন্তব্যও একই দিকে ঝোঁকে: তাঁর বর্ণনায় ইসলামের নাম প্রতিটি কিতাবে আছে, অথচ বাকি দুই নাম ওদের নিজেদের দুই কিতাবের কোনোটিতেই নেই।"
+          },
+          {
+            "en": "How long after Ibrahim did the books come? The verse gives no figure, and the commentators who give a figure do not agree. Al-Qurtubi, introducing it with it is said, puts a thousand years between Ibrahim and Musa and another thousand between Musa and 'Isa. Al-Baghawi gives a thousand between Ibrahim and Musa and two thousand between Musa and 'Isa, naming no source. The argument needs none of these numbers. It needs only the order: Ibrahim first, then the Torah, then the Gospel, and the two names after the books.",
+            "bn": "ইবরাহীমের কত পরে কিতাবগুলো এল? আয়াত কোনো সংখ্যা দেয় না, আর যে তাফসীরকারেরা সংখ্যা দেন, তাঁরা একমত নন। কুরতুবী 'বলা হয়' কথাটি জুড়ে বলেন, ইবরাহীম ও মূসার মাঝে এক হাজার বছর, মূসা ও ঈসার মাঝেও এক হাজার। বাগাভী কোনো সূত্রের নাম না নিয়ে বলেন, ইবরাহীম ও মূসার মাঝে এক হাজার, আর মূসা ও ঈসার মাঝে দুই হাজার বছর। যুক্তির জন্য এসব সংখ্যার কোনোটিই লাগে না। লাগে শুধু ক্রম: আগে ইবরাহীম, তারপর তাওরাত, তারপর ইঞ্জিল, আর কিতাবগুলোর পরে ওই দুই নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked to Think It Through",
+          "bn": "ভেবে দেখার আহ্বান"
+        },
+        "p": [
+          {
+            "en": "The verse ends on a question rather than a verdict: afala ta'qilun, will you not reason? The commentators fill in what reason should have shown. At-Tabari: do you not understand the error of your saying that Ibrahim was a Jew or a Christian, when you know that Judaism and Christianity arose some time after his death? The Muyassar uses almost the same words. Al-Baghawi: the falsity of your saying. Al-Qurtubi: the collapse of your argument and the falsity of your claim.",
+            "bn": "আয়াত শেষ হয় রায় দিয়ে নয়, প্রশ্ন দিয়ে: আফালা তা'কিলূন, তোমরা কি বুঝবে না? বুদ্ধি খাটালে কী ধরা পড়ত, তাফসীরকারেরা তা খুলে বলেন। তাবারী: ইবরাহীম ইয়াহূদী বা খ্রিস্টান ছিলেন, তোমাদের এ কথার ভুলটা কি তোমরা ধরতে পারো না? তোমরা তো জানো, ইয়াহূদী ও খ্রিস্টধর্মের উদ্ভব তাঁর মৃত্যুর বেশ কিছুকাল পরে। মুয়াসসারও প্রায় একই ভাষায় বলে। বাগাভী: তোমাদের কথাটা যে বাতিল, তা কি বোঝো না? কুরতুবী: তোমাদের যুক্তি যে ধসে পড়েছে আর দাবি যে অসার, তা কি বোঝো না?"
+          },
+          {
+            "en": "As-Sa'di reads the question as a challenge: is this something a mind can accept? Had you understood what you were saying, he says, you would not have said it. Both parties knew their books came after Ibrahim; what was missing was the step from what they knew to what it meant. Al-Qurtubi adds a note on the first word: lima, why, was originally li-ma, and its alif was dropped to mark a question rather than a statement. The same why returns in 3:66, 3:70 and 3:71.",
+            "bn": "সা'দী প্রশ্নটাকে পড়েন একটা চ্যালেঞ্জ হিসেবে: এ কথা কি কোনো বুদ্ধি মেনে নিতে পারে? তাঁর ভাষায়, তোমরা যা বলছ তা যদি বুঝতে, তবে এ কথা বলতে না। দুই দলই জানত, তাদের কিতাব এসেছে ইবরাহীমের পরে। ঘাটতি ছিল জানা কথা থেকে তার অর্থ পর্যন্ত পৌঁছানোর ধাপটিতে। প্রথম শব্দ নিয়ে কুরতুবীর একটি ছোট টীকা আছে: লিমা, অর্থাৎ কেন, মূলে ছিল আলিফসহ লিমা। প্রশ্ন আর সাধারণ বিবৃতির পার্থক্য বোঝাতে আলিফটি বাদ পড়েছে। এই 'কেন' আবার ফিরে আসে ৩:৬৬, ৩:৭০ ও ৩:৭১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Replies, One Verse",
+          "bn": "তিন জবাব, এক আয়াত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads 3:65 to 3:68 together and finds three replies to the dispute. The first is that they argued about a matter of which they had no knowledge, the point of 3:66: they had argued about the rulings of the Torah and the Gospel, rightly or wrongly, but Ibrahim lay outside what they could speak to. The second is this verse's own: Jews trace themselves to the Torah and Christians to the Gospel, both sent down after Ibrahim, so how can he be traced to them when he came first?",
+            "bn": "সা'দী ৩:৬৫ থেকে ৩:৬৮ পর্যন্ত একসঙ্গে পড়েন এবং বিতর্কের তিনটি জবাব দেখান। প্রথম জবাব: তারা এমন বিষয়ে তর্ক করেছে, যে বিষয়ে তাদের কোনো জ্ঞান নেই। এটাই ৩:৬৬-এর কথা। তাওরাত ও ইঞ্জিলের বিধান নিয়ে তারা তর্ক করেছে, ঠিক হোক বা ভুল। কিন্তু ইবরাহীম ছিলেন তাদের কথা বলার এখতিয়ারের বাইরে। দ্বিতীয় জবাব এ আয়াতের নিজের: ইয়াহূদীরা নিজেদের সম্পর্ক টানে তাওরাতের সঙ্গে, খ্রিস্টানরা ইঞ্জিলের সঙ্গে। দুটোই নাযিল হয়েছে ইবরাহীমের পরে। যিনি আগে এসেছেন, তাঁকে পরের লোকদের দলে টানা যায় কীভাবে?"
+          },
+          {
+            "en": "The third reply comes from the verses after: Allah declared His Khalil free of the Jews, the Christians and the polytheists, made him hanif and muslim, and made the believers the nearest people to him. As-Sa'di adds that mere affiliation, empty of what is right, benefits no one. Since 3:67 and 3:68 are treated on their own, the third reply is only named here. Then he draws two lessons. The verses forbid arguing and disputing without knowledge, and whoever does so speaks on a matter he has no right to speak on.",
+            "bn": "তৃতীয় জবাব আসে পরের আয়াতগুলো থেকে: আল্লাহ তাঁর খলীলকে ইয়াহূদী, খ্রিস্টান ও মুশরিকদের থেকে মুক্ত ঘোষণা করেছেন, তাঁকে হানীফ ও মুসলিম বানিয়েছেন, আর মুমিনদের বানিয়েছেন তাঁর সবচেয়ে কাছের মানুষ। সা'দী যোগ করেন, সঠিক পথবিহীন শুধু বংশ বা দলের পরিচয় কারও কোনো কাজে আসে না। ৩:৬৭ ও ৩:৬৮ আলাদাভাবে আলোচিত হয়েছে বলে তৃতীয় জবাবের শুধু নামটা এখানে থাকল। এরপর তিনি দুটি শিক্ষা টানেন। প্রথমটি: এ আয়াতগুলো জ্ঞান ছাড়া তর্ক-বিতর্ক নিষেধ করে। যে এমন করে, সে এমন বিষয়ে কথা বলে, যেখানে কথা বলার অধিকার তার নেই।"
+          },
+          {
+            "en": "The second lesson is what this verse makes most vivid. As-Sa'di says the verses urge the study of history, and he calls it a way of refuting many false sayings and claims that go against what history has established. It is a fitting lesson from a verse whose whole proof is a matter of dates. A claim about the past can be tested against the past, and the test does not need anger. It needs knowing what came first, and the honesty to accept what that shows.",
+            "bn": "দ্বিতীয় শিক্ষাটা এ আয়াতে সবচেয়ে জীবন্ত হয়ে ওঠে। সা'দী বলেন, আয়াতগুলো ইতিহাসের জ্ঞান অর্জনে উৎসাহ দেয়। তাঁর মতে, ইতিহাস থেকে যা জানা, তার বিপরীত অনেক বাতিল কথা আর দাবি খণ্ডনের এটা এক পথ। যে আয়াতের পুরো প্রমাণটাই সময়ের হিসাব, তার কাছ থেকে এ শিক্ষা খুবই মানানসই। অতীত নিয়ে দাবিকে অতীত দিয়েই যাচাই করা যায়। সে যাচাইয়ে রাগের দরকার নেই। দরকার শুধু জানা, কোনটা আগে এসেছে, আর তা যা দেখায় তা মেনে নেওয়ার সততা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Claim Answered, Not a People",
+          "bn": "জবাব দাবির, কোনো জাতির নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse answers a claim made by particular disputants in the Prophet's time ﷺ, and it answers with an argument. What it reproaches is a claim and the way it was argued, not Jews or Christians as people. It licenses no contempt and no hostility toward any community living today, and it is not a script for present-day quarrels between faiths. Its own manner is the lesson: a question, a fact both sides already accepted, and a call to reason.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগের নির্দিষ্ট কিছু বিতর্ককারীর একটি দাবির জবাব দেয়, আর জবাব দেয় যুক্তি দিয়ে। তিরস্কার একটি দাবি আর তার পক্ষে তর্কের ধরনের উপর, মানুষ হিসেবে ইয়াহূদী বা খ্রিস্টানদের উপর নয়। আজকের কোনো সম্প্রদায়ের প্রতি অবজ্ঞা বা শত্রুতার কোনো অনুমতি এ আয়াত দেয় না। বর্তমান কালের ধর্মীয় বিবাদের জন্য তৈরি কোনো চিত্রনাট্যও এটা নয়। আয়াতের নিজের ভঙ্গিটাই শিক্ষা: একটি প্রশ্ন, দুই পক্ষেরই মেনে নেওয়া একটি তথ্য, আর ভেবে দেখার ডাক।"
+          },
+          {
+            "en": "The Qur'an meets the same claim elsewhere. At 2:135 they say, be Jews or Christians and you will be guided, and the answer is the religion of Ibrahim, inclining to the truth. At 2:140 the question widens to Ibrahim, Isma'il, Ishaq, Ya'qub and the Tribes: do you say they were Jews or Christians? Say: are you more knowing, or is Allah? And 3:23, on those given a portion of the Scripture who turn away when invited to let it judge, is treated at its own place.",
+            "bn": "কুরআনের অন্য জায়গাতেও এ দাবির মুখোমুখি হওয়া যায়। ২:১৩৫ আয়াতে তারা বলে, ইয়াহূদী বা খ্রিস্টান হয়ে যাও, হিদায়াত পাবে। জবাব আসে: বরং ইবরাহীমের দ্বীন, যিনি ছিলেন সত্যের দিকে একনিষ্ঠ। ২:১৪০ আয়াতে প্রশ্নটা আরও বড় হয়, ইবরাহীম, ইসমাঈল, ইসহাক, ইয়াকূব ও তাঁদের বংশধরদের পর্যন্ত: তোমরা কি বলো, তাঁরা ইয়াহূদী বা খ্রিস্টান ছিলেন? বলো, তোমরা বেশি জানো, নাকি আল্লাহ? আর ৩:২৩ আয়াত, যেখানে কিতাবের একাংশ পাওয়া লোকেরা কিতাবের ফয়সালার দিকে ডাক পেয়েও মুখ ফিরিয়ে নেয়, তার আলোচনা হবে নিজের জায়গায়।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a sound hadith of the Prophet ﷺ to it. The account of Ibn 'Abbas (RA) above is a report of the occasion, relayed by Ibn Ishaq and carried by at-Tabari and Ibn Kathir, not a saying of the Prophet ﷺ. The narration that Ibn Kathir's abridged commentary cites in this passage belongs to 3:68 and is not used here. The verse does its work by its own argument, resting on the order of events.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো সহীহ হাদীস যুক্ত করেনি। উপরে ইবন আব্বাস (রাঃ)-এর যে বর্ণনা এসেছে, তা নাযিলের প্রেক্ষাপটের বিবরণ। ইবন ইসহাক তা বর্ণনা করেছেন, তাবারী ও ইবন কাসীর এনেছেন। এটা নবী ﷺ-এর বাণী নয়। ইবন কাসীরের সংক্ষিপ্ত তাফসীর এ অংশে যে বর্ণনাটি আনে, তা ৩:৬৮-এর সঙ্গে সম্পর্কিত, তাই এখানে নেওয়া হয়নি। আয়াতটি কাজ করে নিজের যুক্তিতেই, যার ভিত্তি ঘটনার ক্রম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Checking the Names I Claim",
+          "bn": "যে নামগুলো আমি দাবি করি"
+        },
+        "p": [
+          {
+            "en": "The verse's question can be turned on its reader. Every community has great names it likes to claim, and most of us carry a few: a scholar, a teacher, a founder, a figure from history whose approval we simply assume. The test the verse applies is plain and fair. Does the claim fit facts both sides already know? A claim that plain chronology contradicts does not become true because it is dear to us, or because many people repeat it.",
+            "bn": "আয়াতের প্রশ্নটা পাঠকের দিকেও ঘুরিয়ে দেওয়া যায়। প্রত্যেক সম্প্রদায়েরই কিছু বড় নাম থাকে, যাদের সে নিজের বলে দাবি করতে ভালোবাসে। আমাদের প্রায় সবার কাছেও এমন কয়েকটা নাম আছে: কোনো আলেম, কোনো উস্তাদ, কোনো প্রতিষ্ঠাতা, ইতিহাসের কোনো ব্যক্তি, যাঁর সমর্থন আমরা ধরেই নিই। আয়াত যে পরীক্ষাটা করে, তা সহজ এবং ন্যায্য। দুই পক্ষেরই জানা তথ্যের সঙ্গে দাবিটা মেলে কি? সাদামাটা সময়ের হিসাব যে দাবির বিপক্ষে, তা আমাদের প্রিয় বলে সত্য হয়ে যায় না। অনেকে বারবার বললেও না।"
+          },
+          {
+            "en": "As-Sa'di's lesson about history asks for some homework. Before repeating a story about the past, check when it happened and who reports it. Before setting a famous name beside an opinion, ask whether that person ever said it. When an argument of mine falls on one plain fact, the closing question is addressed to me as well: will you not reason? The honest answer is to let the argument go, not to hunt for another, and to keep my reply aimed at the claim, never at the people who made it.",
+            "bn": "ইতিহাস নিয়ে সা'দীর শিক্ষাটা কিছু বাড়ির কাজ দাবি করে। অতীতের কোনো ঘটনা আবার বলার আগে দেখে নিন, সেটা কবে ঘটেছে আর কে বর্ণনা করছে। কোনো মতের পাশে বিখ্যাত কারও নাম বসানোর আগে জেনে নিন, তিনি আদৌ সে কথা বলেছিলেন কি না। একটিমাত্র সাদামাটা তথ্যে আমার যুক্তি ভেঙে পড়লে আয়াতের শেষ প্রশ্নটা আমাকেও করা হচ্ছে: তুমি কি বুঝবে না? সৎ জবাব হলো যুক্তিটা ছেড়ে দেওয়া, আরেকটা খুঁজতে না বসা। আর জবাব দিতে হলে কথা রাখা দাবির উপর, যারা দাবি করেছে তাদের উপর কখনো নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "3:67-68": {
     "sections": [
       {
