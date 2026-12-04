@@ -40625,6 +40625,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Plotting against the truth is real but never final; stand with the truth patiently, and never plot your way around it when it stands against what you want.",
     "lessonBn": "সত্যের বিরুদ্ধে চক্রান্ত বাস্তব, কিন্তু তা কখনো শেষ কথা নয়। ধৈর্য নিয়ে সত্যের পাশে থাকুন, আর সত্য আপনার চাওয়ার বিপক্ষে গেলে তাকে পাশ কাটানোর ফন্দি করবেন না।"
+  },
+  "83:22": {
+    "reflectionEn": "The passage has just shown a record kept high, in 'Illiyyun, and witnessed by those brought near. Now it turns from the page to the people: the righteous will be in bliss. Four words, and the bliss is not yet described; the couches, the bright faces and the sealed drink come in the verses after. Na'im shares its root with ni'ma, a blessing, and here it is something to be inside, not something to hold. A few verses earlier the same sentence shape placed the record of the wicked in Sijjin. The verse does not say which of us will be among the righteous. It names a way of living that leads there, and leaves me with the question: am I living it?",
+    "reflectionBn": "এর আগের আয়াতগুলো দেখিয়েছে এক আমলনামা, যা রাখা আছে উঁচুতে, ইল্লিয়্যীনে, আর আল্লাহর নৈকট্যপ্রাপ্তরা তার সাক্ষী। এবার দৃষ্টি খাতা থেকে মানুষের দিকে ফেরে: পুণ্যবানরা থাকবে নাঈমে, অফুরন্ত সুখে। মাত্র চারটি শব্দ। সুখের বিবরণ এখনো আসেনি; আসন, উজ্জ্বল মুখ আর সীলমোহর-আঁটা পানীয় আসবে পরের আয়াতগুলোতে। নাঈম আর নিয়ামত একই ধাতুর শব্দ। তবে এখানে তা হাতে ধরার কোনো জিনিস নয়, এমন এক অবস্থা যার ভেতরে মানুষ থাকে। কয়েক আয়াত আগে ঠিক এই বাক্যগঠনেই পাপাচারীদের আমলনামাকে সিজ্জীনে রাখা হয়েছিল। আমাদের মধ্যে কে পুণ্যবানদের দলে থাকবে, আয়াত তা বলে না। সে শুধু সেই জীবনের নাম বলে, যা ওখানে পৌঁছে দেয়। প্রশ্নটা থেকে যায় আমার কাছে: আমি কি সেভাবে বাঁচছি?",
+    "pointsEn": [
+      "The righteous are named before their reward is described. Which duty that belongs to that name have I been putting off?",
+      "Do I picture Paradise as a prize meant for other, better people, or as a place I am actually walking towards?",
+      "The sentence that promises bliss here was shaped like the one that placed the wicked record in Sijjin. Do I read both as addressed to me?",
+      "Where in my week does truthfulness or obedience cost me something, and am I still paying that cost?",
+      "When I think of the bliss to come, does it make me more patient with what is hard today, or only more impatient for it?"
+    ],
+    "pointsBn": [
+      "পুরস্কারের বিবরণের আগেই পুণ্যবানদের নাম এসেছে। এই নামের সঙ্গে জড়িত কোন দায়িত্বটা আমি দিনের পর দিন পিছিয়ে রাখছি?",
+      "জান্নাতকে কি আমি অন্য কোনো ভালো মানুষদের পুরস্কার ভাবি, নাকি এমন জায়গা, যার দিকে আমি সত্যিই হাঁটছি?",
+      "এখানে সুখের প্রতিশ্রুতি যে বাক্যে, সেটার গঠন সেই বাক্যের মতোই, যা পাপাচারীদের আমলনামা সিজ্জীনে রেখেছিল। দুটোকেই কি আমি নিজের উদ্দেশে বলা কথা হিসেবে পড়ি?",
+      "এ সপ্তাহে কোথায় সত্যবাদিতা বা আনুগত্যের জন্য আমাকে কিছু ছাড়তে হচ্ছে, আর আমি কি এখনো সেটা ছেড়ে চলেছি?",
+      "সামনের সুখের কথা ভাবলে আজকের কষ্টে কি আমি আরও ধৈর্যশীল হই, নাকি শুধু সেটা পাওয়ার জন্য অস্থির হয়ে উঠি?"
+    ],
+    "lessonEn": "The righteous will be in lasting bliss. Let that promise shape today's choices: be truthful and obedient now, and leave the final judgement of anyone, yourself included, to Allah.",
+    "lessonBn": "পুণ্যবানরা থাকবে চিরস্থায়ী সুখে। এই প্রতিশ্রুতি আজকের সিদ্ধান্তগুলোকে গড়ে তুলুক: এখনই সত্যবাদী ও অনুগত হোন, আর কারও শেষ পরিণতির বিচার, নিজের হলেও, আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 

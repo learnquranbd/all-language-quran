@@ -1199,6 +1199,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "83:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Register to Its Owners",
+          "bn": "খাতা থেকে খাতার মালিকের দিকে"
+        },
+        "p": [
+          {
+            "en": "Inna al-abrara lafi na'im: indeed, the righteous will be in bliss. Four Arabic words, and the passage turns on them. Since 83:18 the surah has been speaking about a document: the record of the righteous is in 'Illiyyun, a register inscribed, witnessed by those brought near. This verse no longer mentions a record. The subject is now the people themselves, al-abrar, and the predicate is not a place where a book is kept but a state in which they live.",
+            "bn": "ইন্নাল আবরারা লাফী নাঈম: নিশ্চয়ই পুণ্যবানরা থাকবে অফুরন্ত সুখে। আরবিতে মাত্র চারটি শব্দ, অথচ গোটা অংশটা এখানে এসে মোড় নেয়। ৮৩:১৮ থেকে সূরাটি কথা বলছিল একটি দলিল নিয়ে: পুণ্যবানদের আমলনামা ইল্লিয়্যীনে, এক লিখিত খাতা, আল্লাহর নৈকট্যপ্রাপ্তরা যার সাক্ষী। এই আয়াতে আমলনামার কথা আর নেই। এবার বাক্যের কেন্দ্রে মানুষগুলো নিজেরাই, আল-আবরার। আর তাদের সম্পর্কে যা বলা হলো, তা কোনো খাতা রাখার জায়গা নয়। তা এমন এক অবস্থা, যার ভেতরে তারা বাস করবে।"
+          },
+          {
+            "en": "As-Sa'di names the move in a single clause: once He had mentioned their book, He mentioned that they are in na'im. The order he notices is worth keeping. First the account is settled and set high; then those it belongs to are shown at ease. A reader who has just been told that every deed is written down is told, in the next breath, where a good record leads. The reflection on 83:21 dwells on the witnesses; this page stays with the bliss.",
+            "bn": "সা'দী এই মোড়টা এক বাক্যেই ধরিয়ে দেন: তাদের কিতাবের কথা বলার পর আল্লাহ বললেন, তারা নাঈমে থাকবে। তিনি যে ক্রমটা লক্ষ করেছেন, সেটা মনে রাখার মতো। আগে হিসাবটা চূড়ান্ত হয়ে উঁচুতে রাখা হলো, তারপর দেখানো হলো সেই হিসাবের মালিকদের, যারা আছে আরামে। পাঠক এইমাত্র জেনেছেন, প্রতিটি আমল লিখে রাখা হয়। পরের নিঃশ্বাসেই তাঁকে জানানো হচ্ছে, ভালো আমলনামা কোথায় নিয়ে যায়। ৮৩:২১ আয়াতের আলোচনা সাক্ষীদের নিয়ে; এখানে কথা শুধু সেই সুখ নিয়ে।"
+          },
+          {
+            "en": "The verse also works as a heading. What na'im holds is unfolded over the next six verses: couches and looking in 83:23, a brightness on their faces in 83:24, a sealed drink in 83:25 and 83:26, and the spring of Tasnim in 83:27 and 83:28. Each of those verses carries its own detail and its own questions. This page stays with the four words in front of it, and points ahead to the rest only where the four words need it.",
+            "bn": "আয়াতটি একটা শিরোনামের কাজও করে। নাঈমের ভেতরে কী আছে, তা খুলে বলা হয়েছে পরের ছয়টি আয়াতে: ৮৩:২৩ আয়াতে আসন আর তাকিয়ে দেখা, ৮৩:২৪ আয়াতে মুখের উজ্জ্বলতা, ৮৩:২৫ ও ৮৩:২৬ আয়াতে সীলমোহর-আঁটা পানীয়, আর ৮৩:২৭ ও ৮৩:২৮ আয়াতে তাসনীমের ঝরনা। ওই আয়াতগুলোর প্রতিটির নিজস্ব খুঁটিনাটি আছে, নিজস্ব প্রশ্নও আছে। এই লেখা থাকবে সামনের চারটি শব্দের সঙ্গেই। পরের অংশের দিকে ইঙ্গিত করবে শুধু তখন, যখন এই চার শব্দ বুঝতে তা দরকার হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Marks of Assurance",
+          "bn": "নিশ্চয়তার দুই চিহ্ন"
+        },
+        "p": [
+          {
+            "en": "The sentence is built for assurance. It opens with inna, indeed, and its predicate carries a second marker of emphasis, the la- fused to fi in lafi. Those first addressed by this surah include, as 83:10 to 83:13 describe, people who denied the Day of Judgement and called the verses recited to them tales of the ancients. The promise is pressed on such listeners as firmly as the warnings were.",
+            "bn": "বাক্যটির গড়নেই নিশ্চয়তা। শুরুতে আছে ইন্না, নিশ্চয়ই। আর বিধেয়ের গায়ে আছে জোর দেওয়ার দ্বিতীয় চিহ্ন, লাফী শব্দের ভেতরে ফী-র সঙ্গে জুড়ে থাকা লা। এই সূরার প্রথম শ্রোতাদের মধ্যে এমন লোকও ছিল, যাদের কথা ৮৩:১০ থেকে ৮৩:১৩ আয়াতে এসেছে: তারা বিচারদিবসকে মিথ্যা বলত, আর তাদের সামনে আয়াত পড়া হলে বলত, এগুলো আগের লোকদের কিসসা। সতর্কবাণী যতটা দৃঢ়ভাবে তাদের সামনে রাখা হয়েছিল, প্রতিশ্রুতিও রাখা হলো ঠিক ততটাই দৃঢ়ভাবে।"
+          },
+          {
+            "en": "The preposition is fi, in. The righteous are not said to own na'im, or merely to receive it, but to be in it, as a person is inside a garden or a house. Al-Qurtubi and the Muyassar both read it so, placing the righteous in the gardens, or the Garden, as they enjoy it. The same fi placed the record of the wicked in Sijjin at 83:7 and that of the righteous in 'Illiyyun at 83:18. Na'im is also indefinite here: the verse names the bliss before saying anything of what it contains.",
+            "bn": "অব্যয়টি হলো ফী, অর্থাৎ ভেতরে। বলা হয়নি যে পুণ্যবানরা নাঈমের মালিক হবে, কিংবা শুধু তা হাতে পাবে। বলা হয়েছে, তারা থাকবে তার ভেতরে, যেমন মানুষ থাকে বাগানের ভেতরে বা ঘরের ভেতরে। কুরতুবী ও মুয়াসসার দুজনেই এভাবে পড়েছেন: পুণ্যবানরা জান্নাতে, সেখানে তারা সুখ ভোগ করছে। এই ফী দিয়েই ৮৩:৭ আয়াতে পাপাচারীদের আমলনামা রাখা হয়েছিল সিজ্জীনে, আর ৮৩:১৮ আয়াতে পুণ্যবানদেরটা ইল্লিয়্যীনে। নাঈম শব্দটি এখানে অনির্দিষ্টও। ভেতরে কী আছে তার কিছু বলার আগেই আয়াত সুখটার নাম বলে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Root, Two Vowels",
+          "bn": "এক ধাতু, দুই উচ্চারণ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi explains the word through its family. Lafi na'im, he writes, means in ni'ma, a blessing. He then adds a note on a near relative: na'ma, with the a-vowel, means tan'im, being given a soft and pleasant life. People say na''amahu llah and na'amahu, Allah granted him ease, and then tana''ama, he lived in that ease; a woman kept in comfort is called muna''ama or muna'ama, both with one meaning. His gloss then closes: the righteous are in the gardens, yatana''amun, living at ease.",
+            "bn": "কুরতুবী শব্দটি বুঝিয়েছেন তার পরিবার ধরে। তিনি লেখেন, লাফী নাঈম মানে নিয়ামতের মধ্যে, অর্থাৎ অনুগ্রহের মধ্যে। তারপর পাশের এক শব্দের কথা জুড়ে দেন: প্রথম অক্ষরে আ-কার দিয়ে উচ্চারিত না'মা মানে তান'ঈম, কাউকে কোমল ও আরামের জীবন দেওয়া। আরবরা বলে, না''আমাহুল্লাহ বা না'আমাহু, আল্লাহ তাকে আরাম দিলেন; তারপর তানা''আমা, সে সেই আরামে জীবন কাটাল। যে নারীকে স্বাচ্ছন্দ্যে রাখা হয়, তাকে বলা হয় মুনা''আমা বা মুনা'আমা, দুটোর অর্থ একই। শেষে তাঁর ব্যাখ্যা দাঁড়ায় এই: পুণ্যবানরা জান্নাতে থাকবে, ইয়াতানা''আমূন, অর্থাৎ সুখে-আরামে।"
+          },
+          {
+            "en": "The Muyassar reaches for the same verb. The people of truthfulness and obedience, it says, are in the Garden, yatana''amun, enjoying its bliss. So one of the longest commentaries and one of the shortest both turn the noun into a verb of living. On their reading na'im is not a single gift handed over at a gate. It is the ease in which a person goes on living, day after day. Blessing, ease and delight in this family of words all grow from one root, n-'-m.",
+            "bn": "মুয়াসসারও একই ক্রিয়াপদ বেছে নিয়েছে। সেখানে বলা হয়েছে, সত্যবাদিতা ও আনুগত্যের মানুষেরা জান্নাতে থাকবে, ইয়াতানা''আমূন, তার সুখ উপভোগ করবে। অর্থাৎ সবচেয়ে দীর্ঘ তাফসীরগুলোর একটি আর সবচেয়ে সংক্ষিপ্তগুলোর একটি, দুটোই বিশেষ্যটাকে বেঁচে থাকার ক্রিয়ায় রূপ দিয়েছে। তাদের পড়ায় নাঈম কোনো দরজায় দাঁড়িয়ে হাতে তুলে দেওয়া একটিমাত্র উপহার নয়। এ এমন এক আরাম, যার মধ্যে মানুষ দিনের পর দিন বেঁচে থাকে। এই শব্দপরিবারের অনুগ্রহ, আরাম আর আনন্দ, সবই জন্মেছে একই ধাতু নূন-আইন-মীম থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When, How Long, How Wide",
+          "bn": "কখন, কতদিন, কতটা জুড়ে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir adds what the other glosses leave implicit. In his Arabic note, the verse means that on the Day of Resurrection they are in na'im muqim, a bliss that stays, and in gardens holding fadl 'amim, a favour that reaches everywhere. The English abridgement of his commentary renders this as eternal pleasure and gardens that contain comprehensive bounties, and also sets it on the Day of Judgement. Three things are fixed in one short sentence: a time, a duration and a breadth.",
+            "bn": "অন্যরা যা উহ্য রেখেছেন, ইবনু কাসীর তা খুলে বলেন। তাঁর আরবি ব্যাখ্যায় আয়াতের অর্থ: কিয়ামতের দিন তারা থাকবে নাঈমে মুকীমে, এমন সুখে যা স্থায়ী, আর এমন জান্নাতে, যেখানে আছে ফাদলুন আমীম, সবদিক ছেয়ে থাকা অনুগ্রহ। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও একে বলেছে চিরস্থায়ী সুখ আর সর্বব্যাপী নিয়ামতে ভরা বাগান, এবং সেটিকেও রেখেছে বিচারদিবসে। ছোট্ট একটি বাক্যে তিনটি জিনিস স্থির হয়ে গেল: সময়, স্থায়িত্ব আর বিস্তার।"
+          },
+          {
+            "en": "The time matters for how the verse is heard. The bliss is placed on the Day of Resurrection, the very Day the deniers of 83:11 rejected. The duration answers a worry that every pleasure in this life carries, the knowledge that it will end. Muqim, from the family of iqama, staying, describes a bliss that does not pack up and leave. At-Tabari says the same in his own words: na'im da'im, a lasting bliss that does not pass away on the Day of Resurrection, and that is their bliss in the gardens.",
+            "bn": "শ্রোতা আয়াতটা কীভাবে শুনবে, তাতে সময়ের কথাটা গুরুত্বপূর্ণ। সুখটা রাখা হয়েছে কিয়ামতের দিনে, ঠিক সেই দিনে, যাকে ৮৩:১১ আয়াতের অস্বীকারকারীরা মিথ্যা বলেছিল। স্থায়িত্বের কথাটা জবাব দেয় এমন এক দুশ্চিন্তার, যা দুনিয়ার প্রতিটি আনন্দের সঙ্গে লেগে থাকে: একদিন এটা শেষ হয়ে যাবে। মুকীম শব্দটি ইকামা, অর্থাৎ থেকে যাওয়া, এই পরিবারের। এমন সুখ, যা গাঁটরি বেঁধে চলে যায় না। তাবারীও নিজের ভাষায় একই কথা বলেন: নাঈমুন দাইম, কিয়ামতের দিন এমন স্থায়ী সুখ, যা কখনো ফুরোয় না; আর সেটাই জান্নাতে তাদের সুখ।"
+          },
+          {
+            "en": "As-Sa'di supplies the breadth of the person. Na'im, he says, is a comprehensive name, ism jami', for the bliss of the heart, of the spirit and of the body. The same three words return in the reflection on 52:17, which follows them further. Here it is enough to set his line beside Ibn Kathir's. One measures how long the bliss lasts and how far its favour spreads; the other, how much of a person it reaches. They do not disagree. They measure the same word along different lines.",
+            "bn": "মানুষের কতটা জুড়ে এই সুখ, সেটা বলেন সা'দী। তাঁর মতে নাঈম এক ব্যাপক নাম, ইসমুন জামি', যা অন্তরের সুখ, রূহের সুখ আর দেহের সুখ, তিনটিকেই ধারণ করে। এই তিনটি শব্দ ৫২:১৭ আয়াতের আলোচনাতেও এসেছে, সেখানে বিষয়টা আরও এগিয়েছে। এখানে শুধু তাঁর কথাটা ইবনু কাসীরের পাশে রাখাই যথেষ্ট। একজন মাপছেন সুখটা কতকাল টিকবে আর অনুগ্রহ কতদূর ছড়াবে। অন্যজন মাপছেন, তা মানুষের কতখানি ছুঁয়ে যাবে। তাঁদের মধ্যে কোনো বিরোধ নেই। একই শব্দকে তাঁরা মেপেছেন ভিন্ন ভিন্ন দিক থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truthful and Obedient",
+          "bn": "সত্যবাদী ও অনুগত"
+        },
+        "p": [
+          {
+            "en": "Who are al-abrar? Al-Qurtubi and the Muyassar give the same answer in the same words: ahl as-sidq wa at-ta'a, the people of truthfulness and obedience. The reflection on 83:18 sets out other definitions, among them al-Hasan's saying that the abrar harm nothing, not even the smallest ants. Here the two commentators settle on a pair, and the pair is telling. Truthfulness lives first in the heart and on the tongue; obedience shows in the hands and in how the hours of a day are spent.",
+            "bn": "আল-আবরার কারা? কুরতুবী আর মুয়াসসার একই উত্তর দিয়েছেন, একই শব্দে: আহলুস সিদকি ওয়াত তা'আহ, সত্যবাদিতা ও আনুগত্যের মানুষ। ৮৩:১৮ আয়াতের আলোচনায় আরও কিছু সংজ্ঞা এসেছে, তার একটি হাসানের কথা: আবরার তারা, যারা কোনো কিছুকে কষ্ট দেয় না, ছোট্ট পিঁপড়াকেও না। এখানে দুই মুফাসসির একটি জোড়ায় এসে থেমেছেন, আর জোড়াটা অনেক কিছু বলে। সত্যবাদিতার প্রথম ঠিকানা অন্তর আর জবান। আনুগত্য দেখা যায় হাতের কাজে, আর দিনের সময়গুলো কীভাবে কাটে তাতে।"
+          },
+          {
+            "en": "The pairing asks for both halves. A person can be honest in speech and careless of duty, or careful in outward duty while false within. The name the two commentators give belongs to those in whom both hold together. The verse itself does not reduce the name to a checklist, and it does not say how many people bear it. It describes a kind of person and promises that kind a bliss, which leaves each reader with a question about himself rather than about anyone else.",
+            "bn": "জোড়াটা দুটো অংশই চায়। কেউ কথায় সৎ অথচ দায়িত্বে উদাসীন হতে পারে। আবার কেউ বাইরের দায়িত্বে যত্নশীল, অথচ ভেতরে অসৎ। দুই মুফাসসির যে নাম দিয়েছেন, তা তাদের, যাদের মধ্যে দুটোই একসঙ্গে টিকে থাকে। আয়াত নিজে এই নামকে কোনো তালিকায় নামিয়ে আনেনি, কতজন এ নামের যোগ্য তাও বলেনি। সে এক ধরনের মানুষের বর্ণনা দেয়, আর সেই ধরনের মানুষকে সুখের প্রতিশ্রুতি দেয়। ফলে প্রত্যেক পাঠকের সামনে প্রশ্ন দাঁড়ায় তার নিজেকে নিয়ে, অন্য কাউকে নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard Before in al-Infitar",
+          "bn": "ইনফিতারে আগেই শোনা"
+        },
+        "p": [
+          {
+            "en": "The four words are not new to a reader of the last part of the Qur'an. Surah al-Infitar, which stands just before this surah, contains them exactly: inna al-abrara lafi na'im, at 82:13. There the next verse answers at once, wa inna al-fujjara lafi jahim, and indeed the wicked will be in a blaze, at 82:14. The two fates stand in adjacent verses, one sentence each. Al-Mutaffifin repeats the first sentence word for word but builds a longer structure around it.",
+            "bn": "কুরআনের শেষ অংশ যিনি পড়েন, তাঁর কাছে এই চারটি শব্দ নতুন নয়। এ সূরার ঠিক আগের সূরা আল-ইনফিতারে হুবহু এই বাক্য আছে, ৮২:১৩ আয়াতে: ইন্নাল আবরারা লাফী নাঈম। সেখানে পরের আয়াতই সঙ্গে সঙ্গে জবাব দেয়: ওয়া ইন্নাল ফুজ্জারা লাফী জাহীম, আর নিশ্চয়ই পাপাচারীরা থাকবে জ্বলন্ত আগুনে (৮২:১৪)। দুই পরিণতি সেখানে পাশাপাশি দুই আয়াতে, প্রতিটি একটি বাক্যে। আল-মুতাফফিফীন প্রথম বাক্যটা শব্দে শব্দে আবার বলে, তবে তার চারপাশে গড়ে তোলে আরও দীর্ঘ এক কাঠামো।"
+          },
+          {
+            "en": "Here the wicked come first. At 83:7 their record is in Sijjin; at 83:15 they are veiled from their Lord that Day; at 83:16 they will enter and burn in al-jahim. Then the surah turns with kalla at 83:18 and runs the same course for the other side: the record of the righteous in 'Illiyyun, then the righteous themselves in na'im. Ibn Kathir, opening his note on that passage, says plainly that these are in a state opposite to that of the wicked.",
+            "bn": "এখানে পাপাচারীদের কথা আসে আগে। ৮৩:৭ আয়াতে তাদের আমলনামা সিজ্জীনে; ৮৩:১৫ আয়াতে সেদিন তারা তাদের রব থেকে আড়ালে থাকবে; ৮৩:১৬ আয়াতে তারা প্রবেশ করবে জাহীমে, জ্বলবে তার আগুনে। তারপর ৮৩:১৮ আয়াতে কাল্লা দিয়ে সূরাটি মোড় নেয়, আর অন্য পক্ষের জন্য একই পথ ধরে এগোয়: পুণ্যবানদের আমলনামা ইল্লিয়্যীনে, তারপর পুণ্যবানরা নিজেরাই নাঈমে। ওই অংশের আলোচনা শুরু করতে গিয়ে ইবনু কাসীর সোজাসুজি বলেন, এদের অবস্থা পাপাচারীদের ঠিক বিপরীত।"
+          },
+          {
+            "en": "The verbal echo is close. 83:16 reads thumma innahum lasalu al-jahim, then they will burn in the Fire; 83:22 reads inna al-abrara lafi na'im. Both open with inna and carry the la- of emphasis, and one ends in jahim, the other in na'im, two nouns of the same pattern. The verse describes what the text describes of the wicked and licenses nothing against any living person or community. The contrast is drawn so that each reader asks which course he is on, not to sort anyone else.",
+            "bn": "শব্দের প্রতিধ্বনিটাও কাছাকাছি। ৮৩:১৬ আয়াত: সুম্মা ইন্নাহুম লাসালুল জাহীম, তারপর তারা আগুনে জ্বলবে। ৮৩:২২ আয়াত: ইন্নাল আবরারা লাফী নাঈম। দুটোই শুরু হয় ইন্না দিয়ে, দুটোতেই জোর দেওয়ার লা আছে। একটির শেষে জাহীম, অন্যটির শেষে নাঈম, দুটি শব্দই একই ওজনের। পাপাচারীদের বিষয়ে আয়াত শুধু তা-ই বর্ণনা করে, যা পাঠে আছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে সে কোনো অনুমতি দেয় না। বৈপরীত্যটা আঁকা হয়েছে, যাতে প্রত্যেক পাঠক নিজেকে জিজ্ঞেস করেন তিনি কোন পথে আছেন, অন্যদের ভাগ করে ফেলার জন্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bliss That Reaches the Face",
+          "bn": "যে সুখ মুখে ফুটে ওঠে"
+        },
+        "p": [
+          {
+            "en": "After the heading comes the detail. At 83:23 the righteous are on couches, looking. What they look upon is one of the questions of that verse; the commentators give more than one answer there, and it is left to that verse to weigh them. What can be said from the text alone is that the next picture is of rest and attention together: they are seated, and their eyes are open to what they have been given.",
+            "bn": "শিরোনামের পর আসে বিস্তারিত। ৮৩:২৩ আয়াতে পুণ্যবানরা আসনে বসে তাকিয়ে দেখছে। তারা কী দেখছে, সেটা ওই আয়াতের একটা প্রশ্ন। মুফাসসিররা সেখানে একাধিক উত্তর দিয়েছেন, আর সেগুলো যাচাইয়ের ভার ওই আয়াতেরই। শুধু পাঠ থেকেই এটুকু বলা যায়: পরের ছবিটা বিশ্রাম আর মনোযোগের, দুটো একসঙ্গে। তারা বসে আছে, আর তাদের চোখ খোলা, যা তাদের দেওয়া হয়েছে তার দিকে।"
+          },
+          {
+            "en": "At 83:24 the word comes back, this time with the article: you will recognise in their faces nadrat an-na'im, the radiance of the bliss. The bliss named in four words here becomes visible on faces two verses later, now a bliss already introduced. Then come the sealed drink, already the subject of the reflection on 83:25, and the call of 83:26, for this let the competitors compete. The verse at hand stands at the door of all this, naming in one word what the rest of the passage describes.",
+            "bn": "৮৩:২৪ আয়াতে শব্দটি ফিরে আসে, এবার নির্দিষ্টবাচক আল সহ: তুমি তাদের মুখে চিনতে পারবে নাদরাতান নাঈম, সুখের উজ্জ্বলতা। এখানে চারটি শব্দে যে সুখের নাম বলা হলো, দুই আয়াত পরে তা মুখের ওপর দেখা যায়। ততক্ষণে সুখটা আর অপরিচিত নয়। তারপর আসে সীলমোহর-আঁটা পানীয়, যা নিয়ে ৮৩:২৫ আয়াতের আলোচনা আছে, আর ৮৩:২৬ আয়াতের আহ্বান: প্রতিযোগীরা এর জন্যই প্রতিযোগিতা করুক। সামনের আয়াতটি দাঁড়িয়ে আছে এই সবকিছুর দরজায়। পরের অংশ যা বর্ণনা করবে, এ আয়াত তার নাম বলে দেয় একটি শব্দে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Caller Promising Ease",
+          "bn": "আরামের ঘোষণা দেওয়া আহ্বানকারী"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted for this verse attaches a hadith to it. A general narration in Sahih Muslim, not tied to this verse, uses the same root. Abu Sa'id al-Khudri and Abu Hurayra (RA) report that the Prophet ﷺ said: \"A caller will call out: it is yours to be healthy and never fall ill, and it is yours to live and never die, and it is yours to be young and never grow old, and it is yours to live in ease and never fall into hardship.\" Muslim records it in his Sahih (2837).",
+            "bn": "এই আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদিস যুক্ত করেনি। সহীহ মুসলিমে একটি সাধারণ বর্ণনা আছে, যা এই আয়াতের সঙ্গে বাঁধা নয়, তবে তাতে একই ধাতুর শব্দ এসেছে। আবূ সাঈদ খুদরী (রাঃ) ও আবূ হুরায়রা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"একজন ঘোষক ঘোষণা দেবে: তোমাদের জন্য রইল সুস্থ থাকা, আর কখনো অসুস্থ হবে না; তোমাদের জন্য রইল বেঁচে থাকা, আর কখনো মরবে না; তোমাদের জন্য রইল যৌবন, আর কখনো বুড়ো হবে না; তোমাদের জন্য রইল আরামে থাকা, আর কখনো কষ্টে পড়বে না।\" মুসলিম এটি তাঁর সহীহ গ্রন্থে এনেছেন (২৮৩৭)।"
+          },
+          {
+            "en": "The last pair uses tan'amu, a verb from na'im's own family, and sets it against hardship. The narration then cites 7:43, where the people of the Garden are told that it was given them as an inheritance for what they used to do. Read beside 83:22, it shows the word muqim from the other side: the ease is promised with its opposite removed for good. The hadith is quoted here as a general description of the Garden, not as an explanation of this verse.",
+            "bn": "শেষ জোড়ায় এসেছে তান'আমূ, নাঈমের নিজের পরিবারের ক্রিয়া, আর তাকে দাঁড় করানো হয়েছে কষ্টের বিপরীতে। এরপর বর্ণনায় ৭:৪৩ আয়াত উল্লেখ করা হয়েছে, যেখানে জান্নাতবাসীদের বলা হয়: তোমরা যা করতে, তার বিনিময়ে এ জান্নাতের উত্তরাধিকারী তোমাদের বানানো হলো। ৮৩:২২ আয়াতের পাশে রাখলে মুকীম শব্দটিকে অন্য দিক থেকে দেখা যায়: আরামের প্রতিশ্রুতি এসেছে তার বিপরীতকে চিরতরে সরিয়ে দিয়ে। হাদিসটি এখানে উদ্ধৃত হয়েছে জান্নাতের সাধারণ বর্ণনা হিসেবে, এই আয়াতের ব্যাখ্যা হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name Earned by Living",
+          "bn": "জীবনযাপনে অর্জিত নাম"
+        },
+        "p": [
+          {
+            "en": "The surah began with those who give short measure, at 83:1 to 83:3, and asked at 83:4 whether they do not think they will be raised. Its righteous are their opposite in kind: people of truthfulness and of obedience. The verse names no individual, living or dead, as one of the abrar, and gives no one the right to name others as outside them. It sets out a description and attaches a promise to it, and the description is open to anyone who will live by it.",
+            "bn": "সূরাটি শুরু হয়েছিল মাপে কম দেওয়া লোকদের কথা দিয়ে, ৮৩:১ থেকে ৮৩:৩ আয়াতে, আর ৮৩:৪ আয়াতে প্রশ্ন করেছিল, তারা কি ভাবে না যে তাদের আবার ওঠানো হবে? এ সূরার পুণ্যবানরা স্বভাবে তাদের বিপরীত: সত্যবাদিতা আর আনুগত্যের মানুষ। আয়াতটি জীবিত বা মৃত কোনো নির্দিষ্ট ব্যক্তিকে আবরারদের একজন বলে ঘোষণা করে না। অন্যদের তাদের বাইরে বলে দেওয়ার অধিকারও কাউকে দেয় না। সে একটি বর্ণনা দেয়, তার সঙ্গে একটি প্রতিশ্রুতি জুড়ে দেয়। আর যে সেভাবে বাঁচবে, তার জন্য সেই বর্ণনার দরজা খোলা।"
+          },
+          {
+            "en": "So the reader's use of the verse is inward. The bliss is promised to a way of living, and the way is open: truthful speech, duties done, and, as 83:26 will urge, a competition worth entering. Hope and work arrive together. Read after the warnings of 83:7 to 83:17, the four words do not let a believer settle into certainty about himself, and they do not let him despair either. They tell him where the road ends, and ask him to walk it today.",
+            "bn": "তাই আয়াতটির ব্যবহার পাঠকের নিজের ভেতরে। সুখের প্রতিশ্রুতি এক জীবনধারার জন্য, আর সে পথ খোলা: সত্য কথা, পালন করা দায়িত্ব, আর ৮৩:২৬ আয়াত যেমন ডাকবে, এমন এক প্রতিযোগিতা, যাতে নামা সার্থক। আশা আর আমল এখানে একসঙ্গে আসে। ৮৩:৭ থেকে ৮৩:১৭ আয়াতের সতর্কবাণীর পর এই চারটি শব্দ মুমিনকে নিজের ব্যাপারে নিশ্চিন্ত হয়ে বসে থাকতে দেয় না। আবার নিরাশ হতেও দেয় না। পথটা কোথায় গিয়ে শেষ হয়, তা বলে দেয়, আর আজই সে পথে হাঁটতে বলে।"
+          }
+        ]
+      }
+    ]
+  },
   "83:25": {
     "sections": [
       {
