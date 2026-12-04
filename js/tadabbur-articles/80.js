@@ -1783,6 +1783,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "80:34": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words, Then a Flight",
+          "bn": "পাঁচ শব্দে এক পলায়ন"
+        },
+        "p": [
+          {
+            "en": "Yawma yafirru al-mar'u min akhihi: on the Day a man will flee from his brother. The verse is five Arabic words, and its first word, yawma, binds it to the verse before. At-Tabari reads the two as one sentence: when the Sakhkhah comes, on this Day in which a man flees from his brother. So the Deafening Blast of 80:33 is not left hanging. The first thing the surah shows after it is a person turning his back on someone from his own household.",
+            "bn": "ইয়াওমা ইয়াফিররুল মারউ মিন আখীহ: সেদিন মানুষ পালিয়ে যাবে তার ভাইয়ের কাছ থেকে। আয়াতটি আরবিতে পাঁচ শব্দের, আর প্রথম শব্দ ইয়াওমা একে আগের আয়াতের সঙ্গে বেঁধে দেয়। তাবারী দুটিকে এক বাক্য হিসেবে পড়েন: যখন সাখখাহ আসবে, সেই দিনে, যেদিন মানুষ তার ভাইয়ের কাছ থেকে পালাবে। ফলে ৮০:৩৩ আয়াতের কান-ফাটানো শব্দ ঝুলে থাকে না। তার পরেই সূরা প্রথম যে দৃশ্য দেখায়, তা হলো একজন মানুষ নিজের ঘরের লোকের দিক থেকে মুখ ফিরিয়ে নিচ্ছে।"
+          },
+          {
+            "en": "The list does not stop at the brother. 80:35 and 80:36 add mother and father, then wife and children, and 80:37 gives the reason. Al-mar'u is the plain word for a person, and the same root returns in 80:37 as li-kulli imri'in, for every man. The verse names no believer or unbeliever, no rich or poor. Al-Muyassar, which explains 80:34 to 80:37 in one sentence, puts the cause in a phrase: a man flees from his brother li-hawli dhalika al-yawm, for the terror of that Day.",
+            "bn": "তালিকা ভাইয়ে এসে থামে না। ৮০:৩৫ ও ৮০:৩৬ আয়াতে আসে মা ও বাবা, তারপর স্ত্রী ও সন্তান, আর ৮০:৩৭ আয়াত দেয় কারণ। আল-মারউ মানে সাধারণভাবে মানুষ, আর একই ধাতু ৮০:৩৭ আয়াতে আবার আসে লিকুল্লিম রিইন কথাটিতে, অর্থাৎ প্রত্যেক মানুষের জন্য। আয়াতে মুমিন বা কাফির, ধনী বা গরিব, কারও নাম নেই। মুয়াসসার ৮০:৩৪ থেকে ৮০:৩৭ পর্যন্ত এক বাক্যে ব্যাখ্যা করে, আর কারণটা বলে ছোট্ট এক কথায়: লিহাওলি যালিকাল ইয়াওম, সেই দিনের আতঙ্কে মানুষ ভাইয়ের কাছ থেকে পালাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Away From the Bond Itself",
+          "bn": "সম্পর্ক থেকেই সরে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari adds only one note on the wording: yafirru min akhihi means yafirru 'an akhihi. He sets the preposition 'an, away from, in place of min, from, and says nothing further about it. Al-Qurtubi starts with the verb itself: yafirru means yahrubu, he runs away. Then he narrows what the man runs from: min muwalati akhihi wa mukalamatihi, from the close bond of his brother and from speaking with him. In this reading the man is not only stepping away from a body in the crowd.",
+            "bn": "শব্দের ব্যাপারে তাবারী একটিমাত্র টীকা যোগ করেন: ইয়াফিররু মিন আখীহ মানে ইয়াফিররু আন আখীহ। তিনি 'মিন' অব্যয়ের জায়গায় 'আন' বসান, যার অর্থ কারও থেকে সরে যাওয়া, এরপর আর কিছু বলেন না। কুরতুবী শুরু করেন ক্রিয়াটি দিয়ে: ইয়াফিররু মানে ইয়াহরুবু, অর্থাৎ পালিয়ে যায়। তারপর তিনি সীমা টেনে দেন, মানুষটা আসলে কী থেকে পালায়: মিন মুওয়ালাতি আখীহি ওয়া মুকালামাতিহ, ভাইয়ের ঘনিষ্ঠ বন্ধন থেকে আর তার সঙ্গে কথা বলা থেকে। এই পাঠে মানুষটা শুধু ভিড়ের মধ্যে একটা শরীর থেকে সরে যাচ্ছে না।"
+          },
+          {
+            "en": "He is stepping out of the friendship and the conversation he once had with his brother. In this world you call your brother before others and talk with him longest; on that Day, by al-Qurtubi's gloss, those are exactly what the man runs from. Al-Baghawi, in the text fetched for this verse, repeats the words of the verse and adds no gloss of his own, so his name stays out of the readings that follow.",
+            "bn": "ভাইয়ের সঙ্গে একসময় যে বন্ধুত্ব আর যে কথাবার্তা ছিল, সে তা থেকেই বেরিয়ে যাচ্ছে। দুনিয়াতে ভাই হলো সেই মানুষ, যাকে আপনি অন্যদের আগে ডাকেন, যার সঙ্গে সবচেয়ে বেশি সময় কথা বলেন। কুরতুবীর ব্যাখ্যা অনুযায়ী সেদিন মানুষ ঠিক এগুলো থেকেই পালাবে। এ আয়াতের জন্য আনা পাঠে বাগাভী শুধু আয়াতের শব্দগুলো উদ্ধৃত করেছেন, নিজের কোনো ব্যাখ্যা যোগ করেননি। তাই পরের আলোচনায় তাঁর নাম আসবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Sees Him, and Runs",
+          "bn": "দেখেও মুখ ফিরিয়ে দৌড়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's Arabic is brief and visual: yarahu wa yafirru minhu wa yabta'idu minhu, he sees him, flees from him and keeps far from him, li-anna al-hawla 'azimun wa-l-khatba jalil, because the terror is great and the matter weighty. The abridged English version says the same: he will see them, then flee from them and seek to get away, because the horror will be so great. The brother is not lost in the crowd. He is seen, recognised, and left.",
+            "bn": "ইবন কাসীরের আরবি সংক্ষিপ্ত, কিন্তু চোখে দেখার মতো: ইয়ারাহু ওয়া ইয়াফিররু মিনহু ওয়া ইয়াবতাইদু মিনহ। সে তাকে দেখবে, তার কাছ থেকে পালাবে, দূরে সরে থাকবে। কারণ, আল-হাওলু আযীম ওয়াল খাতবু জালীল: আতঙ্ক ভয়ংকর, ব্যাপারটা গুরুতর। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও একই কথা: সে তাদের দেখবে, তারপর তাদের কাছ থেকে পালাবে, সরে যেতে চাইবে, কারণ আতঙ্ক হবে বিরাট। ভাই ভিড়ে হারিয়ে যায়নি। তাকে দেখা হয়েছে, চেনা হয়েছে, তারপর ছেড়ে যাওয়া হয়েছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an measures the flight against what came before. In this world, it says, there are relationships for which one person would lay down his life for another; on that Day the horror and chaos will leave people unable to look after anyone, and even if one sees the other in front of him, he will turn away. They will not be able to help any of them, it adds, despite the natural attachment they had in the world.",
+            "bn": "মাআরিফুল কুরআন এই পলায়নকে মাপে আগের সম্পর্কের সঙ্গে তুলনা করে। দুনিয়াতে এমন সম্পর্ক আছে, যার জন্য একজন অন্যজনের জন্য জান দিতেও রাজি। অথচ সেদিনের আতঙ্ক আর বিশৃঙ্খলা এমন হবে যে কেউ কারও খোঁজ নিতে পারবে না। চোখের সামনে দেখলেও মুখ ফিরিয়ে নেবে। দুনিয়ায় স্বভাবগত যে টান ছিল, তা সত্ত্বেও কেউ কাউকে সাহায্য করতে পারবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why He Runs: Four Answers",
+          "bn": "কেন পালায়: চারটি উত্তর"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi asks why the man flees and gives more than one answer. His own first gloss is that he has no room for his brother, li-shtighalihi bi-nafsihi, being occupied with himself. He supports it from the verses that follow: li-kulli imri'in minhum yawma'idhin sha'nun yughnihi, which he explains as an affair that keeps him busy away from anyone else. That is the reason 80:37 itself states, and al-Muyassar, explaining 80:34 to 80:37 together, ends on the same point: each has an affair that occupies him.",
+            "bn": "মানুষটা কেন পালায়, কুরতুবী এ প্রশ্ন তুলে একাধিক উত্তর দেন। তাঁর নিজের প্রথম ব্যাখ্যা হলো, ভাইয়ের জন্য তার কোনো অবসর নেই, লিশতিগালিহী বিনাফসিহ, কারণ সে নিজেকে নিয়েই ব্যস্ত। এর পক্ষে তিনি পরের আয়াত আনেন: লিকুল্লিম রিইম মিনহুম ইয়াওমাইযিন শা'নুই ইউগনীহ। এর ব্যাখ্যা তিনি করেন এভাবে: এমন এক ব্যাপার, যা তাকে অন্য সবার থেকে ব্যস্ত করে রাখবে। ৮০:৩৭ আয়াত নিজেই এই কারণটা বলে। মুয়াসসারও ৮০:৩৪ থেকে ৮০:৩৭ একসঙ্গে ব্যাখ্যা করে একই কথায় শেষ করে: প্রত্যেকের এমন এক ব্যাপার থাকবে, যা তাকে ব্যস্ত রাখবে।"
+          },
+          {
+            "en": "Then he adds three more, each introduced with qila, it is said. The second: he flees hadharan min mutalabatihim iyyahu, wary of their demanding things from him, lima baynahum min at-tabi'at, because of the dues still outstanding between them. The third: li-alla yaraw ma huwa fihi min ash-shidda, so that they will not see the hardship he is in. One reading points to unpaid claims, the other to shame.",
+            "bn": "তারপর তিনি আরও তিনটি মত আনেন, প্রতিটির শুরুতে 'কীলা', অর্থাৎ বলা হয়। দ্বিতীয় মত: সে পালায় হাযারাম মিম মুতালাবাতিহিম ইয়্যাহ, এই ভয়ে যে তারা তার কাছে দাবি তুলবে, লিমা বাইনাহুম মিনাত তাবিআত, কারণ তাদের মধ্যে পাওনা-দেনা এখনো বাকি রয়ে গেছে। তৃতীয় মত: লিআল্লা ইয়ারাও মা হুয়া ফীহি মিনাশ শিদ্দাহ, যাতে সে যে কষ্টে আছে তা তারা দেখতে না পায়। একটা মত ইঙ্গিত করে অনাদায়ী হকের দিকে, আরেকটা লজ্জার দিকে।"
+          },
+          {
+            "en": "The fourth: he flees knowing they cannot benefit him or avail him anything, and here al-Qurtubi cites 44:41, yawma la yughni mawlan 'an mawlan shay'an, a Day when no patron will avail a patron at all. He lists the four side by side and does not choose among them, and this article does not choose either. Taken together they name four different things a person may carry into that Day: a self that fills him, debts, shame, and the discovery that his nearest people are as helpless as he is.",
+            "bn": "চতুর্থ মত: সে পালায় এ কথা জেনে যে তারা তার কোনো উপকার করতে পারবে না, কোনো কাজে আসবে না। এখানে কুরতুবী ৪৪:৪১ আয়াত উদ্ধৃত করেন: ইয়াওমা লা ইউগনী মাওলান আম মাওলান শাইআ, সেদিন কোনো অভিভাবক কোনো অভিভাবকের কিছুমাত্র কাজে আসবে না। চারটি মত তিনি পাশাপাশি রাখেন, কোনোটাকে বেছে নেন না, এ লেখাও বেছে নেয় না। একসঙ্গে দেখলে এরা চারটি আলাদা জিনিসের নাম বলে, যা মানুষ সেদিন সঙ্গে নিয়ে যেতে পারে: নিজের চিন্তায় ভরা মন, দেনা, লজ্জা, আর এই আবিষ্কার যে সবচেয়ে কাছের মানুষগুলোও তারই মতো অসহায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Toward the One Who Can",
+          "bn": "যিনি পারেন, তাঁর দিকে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then quotes 'Abdullah ibn Tahir al-Abhari, who gives the flight a direction. He flees from them, al-Abhari says, because their helplessness and their lack of any means have become clear to him, and he flees toward the One who owns the lifting of those distresses and cares from him. Then comes his final clause: had that been made clear to him in this world, he would not have relied on anything besides his Lord, exalted is He.",
+            "bn": "এরপর কুরতুবী আবদুল্লাহ ইবন তাহির আবহারীর কথা উদ্ধৃত করেন, যিনি এই পলায়নকে একটা দিক দেন। আবহারী বলেন, সে তাদের কাছ থেকে পালায়, কারণ তাদের অক্ষমতা আর উপায়হীনতা তার সামনে স্পষ্ট হয়ে গেছে। আর পালায় তাঁর দিকে, যিনি সেই সব বিপদ আর দুশ্চিন্তা তার উপর থেকে সরিয়ে দেওয়ার মালিক। তারপর তাঁর শেষ কথা: দুনিয়াতেই যদি এটা তার কাছে স্পষ্ট হতো, তাহলে সে তার রব ছাড়া আর কিছুর উপর ভরসা করত না।"
+          },
+          {
+            "en": "This turns the scene from loss into a lesson that can be learnt early. The fact that will be obvious then is true now as well: a brother, a parent or a child can help only as far as Allah lets them. Al-Abhari's last clause is not a call to care less for family. It asks where reliance rests, and it points out that the person who learns this only on that Day has learnt it too late to act on it.",
+            "bn": "এতে দৃশ্যটা শুধু হারানোর ছবি থাকে না, আগেভাগে শেখার একটা শিক্ষা হয়ে যায়। সেদিন যে সত্য চোখের সামনে খোলা হবে, তা আজও সত্য: ভাই, বাবা-মা বা সন্তান ততটুকুই সাহায্য করতে পারে, যতটুকু আল্লাহ তাদের সুযোগ দেন। আবহারীর শেষ কথা পরিবারকে কম ভালোবাসার ডাক নয়। প্রশ্নটা হলো, ভরসা কোথায় রাখা আছে। আর যে এটা শুধু সেদিনই বুঝবে, সে বুঝবে এমন সময়ে, যখন সেই বুঝ নিয়ে কিছু করার উপায় থাকবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Named First",
+          "bn": "তালিকায় প্রথম নাম কার"
+        },
+        "p": [
+          {
+            "en": "The verse names the brother, and 80:35 and 80:36 go on to mother and father, then wife and children. Ma'arif al-Qur'an reads an order in this. Normally, it says, a person is more anxious in this world about his parents than about his brothers, and more anxious about his wife and children than about his parents. With that in view, it concludes, the relationships are arranged from lower order to higher order, so that each name in the list is closer to the heart than the one before.",
+            "bn": "আয়াতে ভাইয়ের নাম, আর ৮০:৩৫ ও ৮০:৩৬ আয়াতে এরপর মা ও বাবা, তারপর স্ত্রী ও সন্তান। মাআরিফুল কুরআন এখানে একটা ক্রম দেখে। সেখানে বলা হয়েছে, দুনিয়াতে মানুষ সাধারণত ভাইয়ের চেয়ে বাবা-মাকে নিয়ে বেশি চিন্তা করে, আর বাবা-মায়ের চেয়ে স্ত্রী-সন্তানকে নিয়ে আরও বেশি। এ কথা মাথায় রেখে তার সিদ্ধান্ত: সম্পর্কগুলো সাজানো হয়েছে নিচের স্তর থেকে উপরের স্তরে। ফলে তালিকার প্রতিটি নাম আগেরটির চেয়ে মনের আরও কাছের।"
+          },
+          {
+            "en": "Ibn Kathir's English relays a different wording from Qatadah: the most beloved and then the next most beloved, and the closest of kin and then the next closest of kin, due to the terror of that Day. As-Sa'di does not rank the names at all. He says the man flees min a'azzi an-nasi ilayhi wa ashfaqihim ladayhi, from the people dearest to him and most tender toward him, and then simply lists brother, mother, father, wife and sons.",
+            "bn": "ইবন কাসীরের ইংরেজি সংস্করণ কাতাদা থেকে ভিন্ন এক ভাষ্য আনে: সবচেয়ে প্রিয়, তারপর তার পরের প্রিয়; সবচেয়ে নিকট আত্মীয়, তারপর তার পরের নিকট আত্মীয়, সেদিনের আতঙ্কের কারণে। সা'দী নামগুলোর কোনো ক্রম দেখান না। তিনি বলেন, মানুষ পালাবে মিন আআযযিন নাসি ইলাইহি ওয়া আশফাকিহিম লাদাইহ, অর্থাৎ যারা তার কাছে সবচেয়ে প্রিয় আর যারা তার প্রতি সবচেয়ে মমতাময়, তাদের কাছ থেকে। তারপর তিনি সোজা গুনে যান: ভাই, মা, বাবা, স্ত্রী আর ছেলেরা।"
+          },
+          {
+            "en": "So the sources agree that the list is made of the closest people, but they do not read its direction the same way. Ma'arif sees it rising toward the dearest; Qatadah's words, read as the English gives them, begin from the most beloved; as-Sa'di treats the whole list as the dearest without ranking it. What none of them disputes is the point that matters most: the flight runs through every circle of love a person has.",
+            "bn": "তাহলে সূত্রগুলো একমত যে তালিকাটা সবচেয়ে কাছের মানুষদের নিয়ে, কিন্তু এর দিক তারা একভাবে পড়েন না। মাআরিফ দেখে তালিকা ক্রমে প্রিয়তমের দিকে উঠছে। কাতাদার কথা ইংরেজি ভাষ্যে যেভাবে এসেছে, তা শুরু হয় সবচেয়ে প্রিয়জন থেকে। আর সা'দী গোটা তালিকাকেই প্রিয়তমদের তালিকা বলেন, কোনো ক্রম ছাড়া। তবে সবচেয়ে জরুরি কথাটায় কারও দ্বিমত নেই: এই পলায়ন মানুষের ভালোবাসার প্রতিটি বৃত্ত পেরিয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names Set Beside the Verse",
+          "bn": "আয়াতের পাশে কয়েকটি নাম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a report that ad-Dahhak gave from Ibn Abbas (RA) which pairs this verse with particular named figures from the stories of earlier generations and their families. Al-Qurtubi gives no chain beyond those two names and no grading. So the report is only mentioned here: the figures it names are not repeated, its list is not reproduced, and nothing in this article is built on it.",
+            "bn": "কুরতুবী একটি বর্ণনা উল্লেখ করেন, যা যাহহাক ইবন আব্বাস (রাঃ) থেকে এনেছেন। তাতে আয়াতটিকে আগের প্রজন্মের কাহিনির কয়েকজন নির্দিষ্ট ব্যক্তি ও তাঁদের পরিবারের সঙ্গে মেলানো হয়েছে। এই দুই নামের বাইরে কুরতুবী কোনো সনদ দেন না, কোনো মানও বলেন না। তাই এখানে বর্ণনাটির শুধু উল্লেখ থাকল: তাতে যাঁদের নাম আছে, তা আর বলা হলো না, তালিকাটিও তুলে দেওয়া হলো না, আর এই লেখার কোনো কিছু এর উপর দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "He then cites al-Hasan: the first to flee from his father on the Day of Resurrection will be Ibrahim, the first to flee from his son Nuh, and the first to flee from his wife Lut. Al-Hasan adds that people hold this verse was revealed about them, and calls it firar at-tabarru', a flight of disavowal, a different kind from the flight of terror the other commentators describe. That remark about revelation is his view as al-Qurtubi relays it, not an established occasion of revelation, and the article treats it only as a report.",
+            "bn": "এরপর তিনি হাসানের কথা আনেন: কিয়ামতের দিন পিতার কাছ থেকে প্রথম পালাবেন ইবরাহীম, ছেলের কাছ থেকে প্রথম পালাবেন নূহ, আর স্ত্রীর কাছ থেকে প্রথম পালাবেন লূত (আঃ)। হাসান আরও বলেন, লোকেরা মনে করে আয়াতটি তাঁদের সম্পর্কেই নাযিল হয়েছে। আর এটাকে তিনি বলেন ফিরারুত তাবাররু, সম্পর্ক অস্বীকারের পলায়ন, যা অন্য তাফসীরকারদের বর্ণিত আতঙ্কের পলায়ন থেকে আলাদা জাতের। নাযিলের ব্যাপারে এই মন্তব্য কুরতুবীর বর্ণনায় হাসানের মত মাত্র, প্রতিষ্ঠিত শানে নুযূল নয়। এ লেখা একে কেবল একটি বর্ণনা হিসেবেই দেখে।"
+          },
+          {
+            "en": "One thing must be said plainly about these reports. They place named figures from earlier narratives beside the verse and describe only what they describe. They license nothing against any living person, family or community, and they give no one grounds to judge a relative today or to read this verse as a verdict on someone in his own house. The verse itself speaks of al-mar'u, every person.",
+            "bn": "এ বর্ণনাগুলো নিয়ে একটা কথা সোজাসুজি বলা দরকার। এগুলো আগের কাহিনির কয়েকজন পরিচিত ব্যক্তিকে আয়াতের পাশে রাখে, আর যা বর্ণনা করে শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ, পরিবার বা সম্প্রদায়ের বিরুদ্ধে এগুলো কোনো অনুমতি দেয় না। কোনো আত্মীয়কে বিচার করার, কিংবা এ আয়াতকে নিজের ঘরের কারও উপর রায় হিসেবে পড়ার কোনো সুযোগও এতে নেই। আয়াত নিজে বলে আল-মারউ, অর্থাৎ প্রত্যেক মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Myself, Myself, Myself",
+          "bn": "নাফসী, নাফসী, নাফসী"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's English brings in what it calls an authentic hadith about the intercession, without naming a collection or a number. A long version is in Sahih al-Bukhari (4712, Dar-us-Salam) from Abu Hurayrah (RA): people of every generation are gathered on one plain, the sun comes near, and the distress grows past bearing. They go to Adam, then Nuh, Ibrahim, Musa and 'Isa (AS), and each sends them on with the words: \"Myself! Myself! Myself! Go to someone else.\" Al-Bukhari includes it in his Sahih and adds no grading of his own.",
+            "bn": "ইবন কাসীরের ইংরেজি সংস্করণ শাফাআত নিয়ে একটি হাদীস আনে, যাকে সেখানে সহীহ বলা হয়েছে, তবে কোনো গ্রন্থ বা নম্বরের উল্লেখ নেই। এর একটি দীর্ঘ ভাষ্য আছে সহীহ বুখারীতে (৪৭১২, দারুস সালাম), আবু হুরায়রা (রাঃ) থেকে। আগের-পরের সব প্রজন্মের মানুষ এক ময়দানে জড়ো হবে, সূর্য কাছে চলে আসবে, কষ্ট সহ্যের বাইরে চলে যাবে। তারা যাবে আদম, তারপর নূহ, ইবরাহীম, মূসা ও ঈসা (আঃ)-এর কাছে। প্রত্যেকে একই কথায় তাদের অন্যত্র পাঠাবেন: \"নাফসী! নাফসী! নাফসী! তোমরা অন্য কারও কাছে যাও।\" বুখারী হাদীসটি তাঁর সহীহ গ্রন্থে এনেছেন, আলাদা কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "In al-Bukhari's wording the people finally come to Muhammad ﷺ, who goes beneath the Throne and falls in prostration before his Lord. Ibn Kathir's English adds a line in which 'Isa (AS) says he will not even ask about Maryam, who gave birth to him. That line is not in the wording fetched from al-Bukhari, so here it stays Ibn Kathir's paraphrase, not hadith text. The hadith also does not recite 80:34; Ibn Kathir is the one who sets it beside the verse, as a picture of the same preoccupation.",
+            "bn": "বুখারীর ভাষ্যে মানুষ শেষে আসে মুহাম্মাদ ﷺ-এর কাছে। তিনি আরশের নিচে গিয়ে তাঁর রবের সামনে সিজদায় লুটিয়ে পড়েন। ইবন কাসীরের ইংরেজি সংস্করণে আরেকটি কথা আছে, যেখানে ঈসা (আঃ) বলেন, তিনি তাঁর জন্মদাত্রী মারইয়ামের ব্যাপারেও কিছু চাইবেন না। বুখারী থেকে আনা ভাষ্যে এ কথা নেই। তাই এখানে এটা ইবন কাসীরের নিজের বর্ণনা হিসেবেই থাকল, হাদীসের শব্দ হিসেবে নয়। হাদীসে ৮০:৩৪ আয়াতের তিলাওয়াতও নেই। একই ব্যস্ততার ছবি হিসেবে ইবন কাসীরই একে আয়াতের পাশে রেখেছেন।"
+          },
+          {
+            "en": "So this is a general narration about the Day, not one attached to this verse. Read beside it, though, it shows that the flight is not only for the careless: in the hadith, every one of the prophets the people turn to, from Adam to 'Isa (AS), answers with the same word, nafsi. The barefoot, naked gathering and the woman's question that follows it belong to 80:37 and are discussed there.",
+            "bn": "অর্থাৎ এটি কিয়ামত দিবস নিয়ে একটি সাধারণ বর্ণনা, এ আয়াতের সঙ্গে সরাসরি যুক্ত নয়। তবু পাশাপাশি পড়লে বোঝা যায়, এই ব্যস্ততা কেবল উদাসীনদের নয়। হাদীসে মানুষ যাঁদের কাছে যায়, আদম থেকে ঈসা (আঃ) পর্যন্ত, তাঁদের প্রত্যেকে একই শব্দে জবাব দেন: নাফসী। খালি পায়ে, বস্ত্রহীন অবস্থায় হাশরের হাদীস আর তার পরে এক মহিলার প্রশ্ন, এগুলো ৮০:৩৭ আয়াতের আলোচনায় এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settling Up While Still Near",
+          "bn": "কাছে থাকতেই হিসাব মেটানো"
+        },
+        "p": [
+          {
+            "en": "Every reason the commentators give for the flight has a root in this life. If one reason is the dues between relatives, then a debt repaid, a share of inheritance handed over, or an apology made today is one less claim to run from. If another is shame at being seen, the time to change what one would be ashamed of is now. And if the deepest reason is that no relative can help, al-Abhari's lesson is to place reliance on Allah while that still counts.",
+            "bn": "তাফসীরকারেরা পলায়নের যে কারণগুলো দেখান, তার প্রতিটির শিকড় এই দুনিয়ায়। যদি একটা কারণ হয় আত্মীয়দের মধ্যে পাওনা-দেনা, তাহলে আজ শোধ করা একটা ঋণ, বুঝিয়ে দেওয়া মিরাসের একটা অংশ, কিংবা চেয়ে নেওয়া একটা মাফ সেদিনের একটা দাবি কমিয়ে দেয়। যদি আরেকটা কারণ হয় নিজের অবস্থা দেখানোর লজ্জা, তাহলে যে জিনিসের জন্য লজ্জা পেতে হবে তা বদলানোর সময় এখনই। আর সবচেয়ে গভীর কারণ যদি হয় কোনো আত্মীয়ের সাহায্য করতে না পারা, তাহলে আবহারীর শিক্ষা হলো, ভরসা আল্লাহর উপর রাখুন, যতক্ষণ সেই ভরসার মূল্য আছে।"
+          },
+          {
+            "en": "None of this asks for love of family to shrink. What the verse leaves for the reader is a question about the ties he keeps now: whether they are kept clean of unpaid rights, and whether they are leaned on in place of Allah. The faces that follow in 80:38 to 80:40, some bright and some dust-stained, are the two ends of that answer.",
+            "bn": "এর কোনোটাই পরিবারের প্রতি ভালোবাসা কমাতে বলে না। আয়াত পাঠকের জন্য যা রেখে যায়, তা হলো আজকের সম্পর্কগুলো নিয়ে একটা প্রশ্ন। এগুলো কি অনাদায়ী হক থেকে পরিষ্কার রাখা হচ্ছে? আর এদের উপর কি আল্লাহর জায়গায় ভর দেওয়া হচ্ছে? এরপর ৮০:৩৮ থেকে ৮০:৪০ আয়াতে যে চেহারাগুলো আসে, কিছু উজ্জ্বল আর কিছু ধূলিমলিন, সেগুলোই সেই উত্তরের দুই প্রান্ত।"
+          }
+        ]
+      }
+    ]
+  },
   "80:37": {
     "sections": [
       {

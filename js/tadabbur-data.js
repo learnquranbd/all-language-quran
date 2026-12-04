@@ -40367,6 +40367,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Meet Allah's favours with thanks, and when you catch yourself resisting a truth already clear, ask honestly what is moving you to deny it.",
     "lessonBn": "আল্লাহর নিয়ামতের জবাব দিন শুকরিয়া দিয়ে। আর স্পষ্ট হয়ে যাওয়া কোনো সত্য মানতে নিজের ভেতর বাধা টের পেলে সৎভাবে জিজ্ঞেস করুন, কিসে আপনাকে অস্বীকারের দিকে ঠেলছে।"
+  },
+  "80:34": {
+    "reflectionEn": "The blast has come, and the first picture the surah gives is a man running from his own brother. Not from an enemy, but from the one who shared his home and his name. The verse does not say he hates him. The commentators suggest he is too taken up with himself, or afraid of what is owed between them, or ashamed to be seen in that state, or certain that no brother can help him now. Each of those reasons begins in this life. The debts I leave unsettled, the help I lean on instead of Allah, the ties I keep only for what they give me: all of them are being shaped today, while my brother is still within reach.",
+    "reflectionBn": "প্রচণ্ড শব্দটা এসে গেছে। সূরা তারপর প্রথম যে ছবিটা দেখায়, তা হলো একজন মানুষ নিজের ভাইয়ের কাছ থেকে পালাচ্ছে। শত্রুর কাছ থেকে নয়, যার সঙ্গে এক ঘরে বড় হয়েছে, এক নামে পরিচিত হয়েছে, তার কাছ থেকে। আয়াত বলে না যে সে ভাইকে ঘৃণা করে। তাফসীরকারেরা কয়েকটি কারণ দেখান: নিজেকে নিয়েই সে এত ব্যস্ত, কিংবা দুজনের মধ্যে যে পাওনা রয়ে গেছে তার ভয়, কিংবা নিজের দুরবস্থা কাউকে দেখাতে লজ্জা, কিংবা এই বুঝ যে কোনো ভাই আজ তার কোনো কাজে আসবে না। প্রতিটি কারণের শুরু এই দুনিয়াতেই। যে পাওনা আমি মিটাইনি, আল্লাহকে ছেড়ে যার উপর ভরসা করি, যে সম্পর্ক শুধু স্বার্থের জন্য টিকিয়ে রাখি, সবই আজ তৈরি হচ্ছে। ভাই এখনো হাতের নাগালে আছে।",
+    "pointsEn": [
+      "Is there anything I owe a brother, a parent, my spouse or my children, in money, in rights or in an apology, that I would dread being asked for on that Day?",
+      "Which of my close relationships rests mostly on what the other person can do for me?",
+      "When trouble comes, whose help do I reach for first, and where does Allah come in that order?",
+      "If the people dearest to me will not be able to help me then, what am I doing now that will help me?",
+      "What one wrong between me and a relative can I set right this week, while we can still face each other?"
+    ],
+    "pointsBn": [
+      "ভাই, বাবা-মা, স্ত্রী বা সন্তানের কাছে টাকা, হক বা একটা মাফ চাওয়ার মতো এমন কিছু কি আমার বাকি আছে, সেদিন যার দাবি উঠলে আমি ভয় পাব?",
+      "আমার কাছের সম্পর্কগুলোর কোনটা মূলত টিকে আছে অন্যজন আমার জন্য কী করতে পারে, শুধু সেই হিসাবে?",
+      "বিপদ এলে আমি প্রথমে কার সাহায্যের দিকে হাত বাড়াই? সেই তালিকায় আল্লাহ কোথায় থাকেন?",
+      "সবচেয়ে প্রিয় মানুষগুলো যদি সেদিন কোনো কাজে না আসে, তাহলে আজ আমি এমন কী করছি যা সেদিন কাজে আসবে?",
+      "কোনো আত্মীয়ের সঙ্গে এমন কোন একটা অন্যায় আছে যা এ সপ্তাহেই মিটিয়ে নিতে পারি, এখনো তো মুখোমুখি হওয়া যায়?"
+    ],
+    "lessonEn": "Settle what you owe your family and rely on Allah before anyone else, because on that Day a man will flee even from his own brother.",
+    "lessonBn": "পরিবারের কাছে যা পাওনা আছে তা আজই মিটিয়ে দিন, আর ভরসা রাখুন সবার আগে আল্লাহর উপর, কারণ সেদিন মানুষ নিজের ভাইয়ের কাছ থেকেও পালাবে।"
   }
 };
 
