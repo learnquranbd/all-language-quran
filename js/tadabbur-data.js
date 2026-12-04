@@ -40167,6 +40167,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ease that continues is not approval. The time to enjoy is short, so eat with gratitude, enjoy with remembrance, and turn back to Allah while the little remains.",
     "lessonBn": "স্বাচ্ছন্দ্য চলতে থাকা মানেই সম্মতি নয়। ভোগের সময় অল্প, তাই শুকরিয়ার সঙ্গে খান, জিকিরের সঙ্গে উপভোগ করুন, আর এই অল্পটুকু থাকতে থাকতেই আল্লাহর দিকে ফিরে আসুন।"
+  },
+  "77:33": {
+    "reflectionEn": "Three words finish a picture of the Fire: ka-annahu jimalatun sufr, as if they were sufr camels. The verse before gave the sparks their size; this one gives them a colour, and perhaps a motion. Many early explainers saw dark camels with a yellow cast, animals the first hearers had seen with their own eyes. Others saw thick ship ropes bundled together, or pieces of copper, and the word sufr itself was taken as yellow by some and black by others. Whichever picture is right, it is drawn from ordinary life, so that the warning is seen and not only heard. What do I pass every day that could remind me of that Day, if I let it?",
+    "reflectionBn": "তিনটি শব্দে আগুনের ছবিটা পূর্ণ হয়: কাআন্নাহু জিমালাতুন সুফর, যেন সেগুলো সুফর রঙের উট। আগের আয়াত স্ফুলিঙ্গের আকার বলেছে। এ আয়াত দেয় তার রং, হয়তো তার ছুটে চলাও। আগের যুগের অনেক ব্যাখ্যাকার এখানে দেখেছেন হলদে আভার কালো উট, যে প্রাণী প্রথম শ্রোতারা নিজের চোখে দেখতেন। কেউ দেখেছেন জাহাজের মোটা রশি, একটার উপর আরেকটা পেঁচানো, কেউ দেখেছেন তামার টুকরো। সুফর শব্দটাকেও কেউ হলুদ ধরেছেন, কেউ কালো। ছবি যেটাই হোক, তা নেওয়া হয়েছে চেনা জীবন থেকে, যাতে সতর্কবাণী শুধু কানে না পৌঁছে চোখেও ভাসে। রোজ যেসব জিনিসের পাশ দিয়ে আমি হেঁটে যাই, তার কোনটা আমাকে সেই দিনের কথা মনে করাতে পারত, যদি আমি তাকে সুযোগ দিতাম?",
+    "pointsEn": [
+      "When I recite a verse about the Fire, do I let its picture settle in my mind, or hurry on to the next page?",
+      "Which ordinary sight in my day could carry a reminder of the Hereafter, if I stopped to look at it properly?",
+      "When careful scholars read one word in different ways, can I hold more than one picture without forcing a winner?",
+      "The verse after this names the deniers: is there a truth I accept with my tongue but deny in how I live?",
+      "Have I asked Allah today for safety from the Fire, and from the deeds that lead toward it?"
+    ],
+    "pointsBn": [
+      "আগুনের কথা আছে এমন আয়াত পড়ার সময় আমি কি ছবিটাকে মনে বসতে দিই, নাকি তাড়াহুড়া করে পরের পাতায় চলে যাই?",
+      "আমার দিনের কোন সাধারণ দৃশ্যটা আখিরাতের কথা মনে করিয়ে দিতে পারত, যদি একটু থেমে ভালো করে তাকাতাম?",
+      "নিষ্ঠাবান আলিমরা যখন একই শব্দ ভিন্ন ভিন্নভাবে বোঝেন, তখন কি আমি জোর করে একটাকে জিতিয়ে না দিয়ে একাধিক ছবি মনে রাখতে পারি?",
+      "পরের আয়াত মিথ্যারোপকারীদের নাম নেয়। এমন কোনো সত্য কি আছে, যা আমি মুখে মানি অথচ চলাফেরায় অস্বীকার করি?",
+      "আজ কি আমি আল্লাহর কাছে আগুন থেকে নিরাপত্তা চেয়েছি, আর সেই আমল থেকেও, যা মানুষকে আগুনের দিকে টেনে নেয়?"
+    ],
+    "lessonEn": "The Qur'an draws the Fire with sights people knew; let the picture move you to fear it and to ask Allah for safety from it while there is time.",
+    "lessonBn": "কুরআন আগুনের ছবি আঁকে মানুষের চেনা দৃশ্য দিয়ে। সেই ছবি যেন আপনাকে আগুনের ভয় জাগায়, আর সময় থাকতেই আল্লাহর কাছে তা থেকে নিরাপত্তা চাইতে শেখায়।"
   }
 };
 

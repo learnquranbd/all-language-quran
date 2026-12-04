@@ -1475,6 +1475,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "77:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "Size First, Then Colour",
+          "bn": "আগে আকার, পরে রং"
+        },
+        "p": [
+          {
+            "en": "Ka-annahu jimalatun sufr: as if they were sufr camels. In Arabic the verse is three words, and it finishes the sentence begun in 77:32, where the Fire throws sparks like al-qasr. Al-Qurtubi treats the two verses as one comparison drawn in two strokes. Under a view he records, that al-qasr is a mountain, he says the sparks were first likened to al-qasr in their size, and then likened in their colour to the sufr camels. The first verse gives bulk; this one adds colour and, in some readings, movement.",
+            "bn": "কাআন্নাহু জিমালাতুন সুফর: যেন সেগুলো সুফর উট। আরবিতে আয়াতটি মাত্র তিনটি শব্দ। ৭৭:৩২ আয়াতে যে বাক্য শুরু হয়েছিল, এখানে এসে তা শেষ হয়। সেখানে বলা হয়েছে, আগুন কাসরের মতো স্ফুলিঙ্গ ছোড়ে। কুরতুবী দুই আয়াতকে পড়েন একই উপমার দুই টান হিসেবে। কাসর মানে পাহাড়, এমন একটি মত উল্লেখ করে তিনি বলেন: স্ফুলিঙ্গকে আগে আকারে কাসরের সঙ্গে তুলনা করা হয়েছে, তারপর রঙে সুফর উটের সঙ্গে। আগের আয়াত দেয় বিশালতা। এ আয়াত তাতে যোগ করে রং, আর কোনো কোনো ব্যাখ্যায় গতিও।"
+          },
+          {
+            "en": "Al-Baghawi notes a point of grammar. Ka-annahu, as if it, uses a singular pronoun, though it points back to the sparks of 77:32. He says the pronoun is returned to the word, al-lafz: it follows the form of sharar rather than the many sparks it names. The study of 77:31 and 77:32 on this site has already summarised the main glosses of this verse. This article takes up what that study left aside: at-Tabari's chains and his choice, the dispute over the first vowel, and the argument over the colour.",
+            "bn": "বাগাভী একটি ব্যাকরণের দিক দেখান। কাআন্নাহু, অর্থাৎ যেন তা। সর্বনামটি একবচন, অথচ তা ফিরছে ৭৭:৩২ আয়াতের স্ফুলিঙ্গগুলোর দিকে। তাঁর ব্যাখ্যা হলো, সর্বনাম ফিরেছে শব্দের দিকে, যাকে বলে আল-লাফজ। অর্থাৎ অনেকগুলো স্ফুলিঙ্গ নয়, শারার শব্দের গঠন দেখেই সর্বনাম এসেছে। এই সাইটে ৭৭:৩১ ও ৭৭:৩২ আয়াতের আলোচনায় এ আয়াতের প্রধান ব্যাখ্যাগুলোর সারকথা আগেই এসেছে। এ লেখা হাতে নিচ্ছে সেখানে যা বাকি ছিল: তাবারীর সনদ আর তাঁর বাছাই, প্রথম অক্ষরের স্বরচিহ্ন নিয়ে মতভেদ, আর রং নিয়ে বিতর্ক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Camels the Hearers Had Seen",
+          "bn": "শ্রোতাদের চোখে দেখা উট"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out three explanations and gives chains for each. The first is camels. Through Dawud ibn Abi Hind, al-Hasan said: al-aynuq as-sud, the black she-camels. Qatadah is reported three times, twice through Sa'id and once through Ma'mar. Through Ma'mar the words are nuq sud, black she-camels; through Sa'id they are fuller: like the black she-camels which you have seen. Through Khusayf, Mujahid said simply: they are camels. These names carry the camel side in his list.",
+            "bn": "তাবারী তিনটি ব্যাখ্যা সাজিয়েছেন, প্রতিটির সঙ্গে সনদ দিয়ে। প্রথমটি উট। দাউদ ইবন আবী হিন্দের সূত্রে হাসান বলেন: আল-আয়নুক আস-সূদ, কালো উটনীর দল। কাতাদা থেকে বর্ণনা এসেছে তিনবার, দুবার সাঈদের সূত্রে, একবার মা'মারের সূত্রে। মা'মারের বর্ণনায় আছে নূক সূদ, কালো উটনী। সাঈদের বর্ণনায় কথাটা আরেকটু পূর্ণ: তোমরা যে কালো উটনীগুলো দেখেছ, সেগুলোর মতো। খুসাইফের সূত্রে মুজাহিদ ছোট্ট করে বলেন: এগুলো উট। তাবারীর তালিকায় উটের পক্ষ দাঁড়িয়ে আছে এই নামগুলোর উপর।"
+          },
+          {
+            "en": "Qatadah's phrase deserves a second look. Alladhi ra'aytum, which you have seen: he points the hearers to animals they knew with their own eyes. On his gloss, a warning about the unseen is drawn with something already familiar, so the listener need not imagine a new thing, only remember an old one. The likeness brings the Fire nearer without making it ordinary. A sight they had met many times becomes, through three words, a reminder of what lies ahead for those who deny.",
+            "bn": "কাতাদার কথাটা আরেকবার পড়ার মতো। আল্লাযী রাআইতুম, যা তোমরা দেখেছ। তিনি শ্রোতাদের নজর ফেরান এমন প্রাণীর দিকে, যা তারা নিজের চোখে চিনত। তাঁর ব্যাখ্যায় অদেখা জগতের সতর্কবাণী আঁকা হয়েছে চেনা জিনিস দিয়ে। শ্রোতাকে নতুন কিছু কল্পনা করতে হয় না, শুধু পুরোনো একটা দৃশ্য মনে আনতে হয়। এই উপমা আগুনকে কাছে টেনে আনে, কিন্তু সাধারণ বানিয়ে দেয় না। বহুবার দেখা একটি দৃশ্য তিনটি শব্দে হয়ে ওঠে মিথ্যারোপকারীদের সামনের পরিণতির স্মারক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ropes, Bridges and Copper",
+          "bn": "রশি, সেতু আর তামা"
+        },
+        "p": [
+          {
+            "en": "The second explanation, at-Tabari says, is qulus as-sufun, the thick ropes of ships, to which the sparks were likened. He gives it from Ibn Abbas by several routes. In one, the yellow jimalat are ship ropes that are gathered and used to make the ships fast. Through Abd al-Rahman ibn Abis, Ibn Abbas, asked about the phrase, spoke of ropes bundled one on another until they are like the middles of men. Through Sulayman ibn Abdullah the words are shorter: ropes of the ships of the sea.",
+            "bn": "দ্বিতীয় ব্যাখ্যা, তাবারী বলেন, কুলূস আস-সুফুন: জাহাজের মোটা রশি, যার সঙ্গে স্ফুলিঙ্গের তুলনা করা হয়েছে। এটি তিনি ইবন আব্বাস (রাঃ) থেকে কয়েকটি সূত্রে এনেছেন। একটিতে আছে, হলুদ জিমালাত হলো জাহাজের সেই রশি, যা জড়ো করে জাহাজ বেঁধে রাখা হয়। আবদুর রহমান ইবন আবিসের সূত্রে আছে, ইবন আব্বাস (রাঃ)-কে শব্দটি সম্পর্কে জিজ্ঞেস করা হলে তিনি এমন রশির কথা বলেন, যা একটার উপর আরেকটা জড়িয়ে মানুষের কোমরের মতো মোটা হয়ে যায়। সুলাইমান ইবন আবদুল্লাহর সূত্রে কথাটা আরও ছোট: সমুদ্রগামী জাহাজের রশি।"
+          },
+          {
+            "en": "Others carry the same side in a different setting. Sa'id ibn Jubayr is reported, through Hilal ibn Khabbab, as saying qulus al-jisr, the ropes of the bridge, and through Abu Bishr simply: the ropes. Mujahid, through Ibn Abi Najih, says hibal al-jusur, the ropes of the bridges. So Mujahid appears on two sides of at-Tabari's list: camels through Khusayf, the ropes of bridges through Ibn Abi Najih. The difference lies in the routes, and at-Tabari sets both down.",
+            "bn": "একই পক্ষ অন্যরা বহন করেন ভিন্ন প্রেক্ষাপটে। হিলাল ইবন খাব্বাবের সূত্রে সাঈদ ইবন জুবাইর বলেন কুলূস আল-জিসর, সেতুর রশি। আবু বিশরের সূত্রে তাঁর কথা শুধু এটুকু: রশি। ইবন আবী নাজীহের সূত্রে মুজাহিদ বলেন হিবাল আল-জুসূর, সেতুগুলোর রশি। ফলে তাবারীর তালিকায় মুজাহিদ আছেন দুই পক্ষেই: খুসাইফের সূত্রে উট, ইবন আবী নাজীহের সূত্রে সেতুর রশি। পার্থক্যটা সূত্রের, আর তাবারী দুটোই লিখে রেখেছেন।"
+          },
+          {
+            "en": "The third explanation is the shortest. Through Ali, from Ibn Abbas, at-Tabari gives qita' an-nuhas, pieces of copper. So Ibn Abbas, too, stands on two sides, ropes and copper, by different routes. Each gloss pictures the sparks differently: dark animals moving together, heavy coils of rope, or lumps of metal. In the reports as at-Tabari gives them, no narrator argues against the others. The choosing is his own, and he gives his reasons for it.",
+            "bn": "তৃতীয় ব্যাখ্যাটি সবচেয়ে ছোট। আলীর সূত্রে ইবন আব্বাস (রাঃ) থেকে তাবারী আনেন কিতা আন-নুহাস, তামার টুকরো। অর্থাৎ ভিন্ন ভিন্ন সূত্রে ইবন আব্বাস (রাঃ)-ও দুই পক্ষে আছেন, রশি আর তামা। প্রতিটি ব্যাখ্যা স্ফুলিঙ্গের আলাদা ছবি আঁকে: একসঙ্গে চলা কালো প্রাণী, মোটা রশির পাক, কিংবা ধাতুর দলা। তাবারী যেভাবে বর্ণনাগুলো সাজিয়েছেন, তাতে কোনো বর্ণনাকারী অন্যদের খণ্ডন করেননি। বাছাইটা তাবারীর নিজের, আর কেন বাছলেন, সে কারণও তিনি জানিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why at-Tabari Chose Camels",
+          "bn": "তাবারী কেন উট বেছে নিলেন"
+        },
+        "p": [
+          {
+            "en": "His words are: the most fitting of the views to be right, in my judgement, is the view of those who said the yellow jimalat meant black camels. He gives two reasons. That is what is known from the speech of the Arabs. And jimalat is the plural of jimal, camels, in the way rijal, men, gives rijalat, and buyut, houses, gives buyutat. On this reading the word is a camel word in its very shape, formed by a pattern the language already uses for other words.",
+            "bn": "তাবারীর ভাষায়: আমার বিবেচনায় সঠিকতার সবচেয়ে কাছের মত সেটাই, যা বলে হলুদ জিমালাত মানে কালো উট। এর পক্ষে তিনি দুটি কারণ দেন। এক, আরবদের কথাবার্তায় এ অর্থই পরিচিত। দুই, জিমালাত হলো জিমাল, অর্থাৎ উটের বহুবচন, ঠিক যেমন রিজাল, মানুষ, থেকে হয় রিজালাত, আর বুয়ূত, ঘর, থেকে হয় বুয়ূতাত। এই পাঠে শব্দটার গঠনেই উট রয়ে গেছে। ভাষা অন্য শব্দের বেলায় যে ছাঁচ ব্যবহার করে, এটাও সেই ছাঁচে গড়া।"
+          },
+          {
+            "en": "Al-Qurtubi records the same grammar from al-Farra': jimalat may be the plural of jimal, as one says rajul, rijal and rijalat. After the rope reports he adds a note on the word itself: what is known in Arabic for a thick rope is jummal, with a doubled mim, and he points back to his discussion in al-A'raf. In his account the rope sense goes with reading the jim with a dammah, which brings the discussion to the dispute over how the word is voiced.",
+            "bn": "কুরতুবী একই ব্যাকরণ আনেন ফাররা থেকে: জিমালাত হতে পারে জিমালের বহুবচন, যেমন বলা হয় রাজুল, রিজাল, রিজালাত। রশির বর্ণনাগুলোর পর তিনি শব্দটা নিয়ে একটা টীকা যোগ করেন। আরবিতে মোটা রশির পরিচিত শব্দ হলো জুম্মাল, মীমে তাশদীদ দিয়ে। এ বিষয়ে সূরা আ'রাফে তাঁর আগের আলোচনার দিকে তিনি ইঙ্গিত করেন। তাঁর বর্ণনায় রশির অর্থ জুড়ে আছে জীমে পেশ দিয়ে পড়ার সঙ্গে। এখান থেকেই আসে শব্দটা কীভাবে উচ্চারিত হবে, সেই মতভেদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kasrah or Dammah on the Jim",
+          "bn": "জীমে যের, নাকি পেশ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports that the generality of the readers of Madinah and Basrah, with some Kufans, read jimalatin, with a kasrah on the jim and with the ta, as the plural of jimal; it may also, he adds, be meant as the plural of jimalah. The generality of the Kufan readers read jimalah, with a kasrah, as the plural of jamal, the way hijarah is the plural of hajar, a stone, and dhikarah of dhakar. Ibn Abbas is reported to have read jumalat, with a dammah, as if from al-mujmal, a thing gathered together.",
+            "bn": "তাবারী জানান, মদীনা ও বসরার সাধারণ কারীরা এবং কুফার কিছু কারী পড়েছেন জিমালাতিন, জীমে যের আর শেষে তা দিয়ে, জিমালের বহুবচন হিসেবে। তিনি যোগ করেন, একে জিমালাহর বহুবচন হিসেবেও ধরা যায়। কুফার সাধারণ কারীরা পড়েছেন জিমালাহ, জীমে যের দিয়ে, জামালের বহুবচন হিসেবে, যেভাবে হাজার, অর্থাৎ পাথর, থেকে হয় হিজারাহ, আর যাকার থেকে যিকারাহ। ইবন আব্বাস (রাঃ) থেকে বর্ণিত, তিনি পড়তেন জুমালাত, জীমে পেশ দিয়ে, যেন শব্দটা এসেছে আল-মুজমাল থেকে, অর্থাৎ একত্র করা জিনিস।"
+          },
+          {
+            "en": "His verdict has two parts. The reader may choose either of the two kasrah readings, with the ta, or with the ha that becomes ta when the word is joined to what follows, because both are the known readings among the readers of the cities. The dammah he will not allow, because the authoritative body of readers agree against it. Al-Baghawi, by contrast, records without objection that Ya'qub read the word with a dammah, meaning the great things gathered together.",
+            "bn": "তাবারীর রায় দুই ভাগে। পাঠক জীমে যেরের দুটি পাঠের যেকোনোটা বেছে নিতে পারেন: শেষে তা দিয়ে, অথবা এমন হা দিয়ে, যা পরের শব্দের সঙ্গে মিলিয়ে পড়লে তা হয়ে যায়। কারণ শহরগুলোর কারীদের মধ্যে এ দুটিই পরিচিত পাঠ। কিন্তু পেশের পাঠ তিনি অনুমোদন করেন না, কারণ প্রামাণ্য কারীরা একযোগে এর বিপক্ষে। বাগাভী অবশ্য কোনো আপত্তি ছাড়াই উল্লেখ করেন যে ইয়াকূব জীমে পেশ দিয়ে পড়েছেন, আর তার অর্থ একত্র করা বিশাল বস্তুগুলো।"
+          },
+          {
+            "en": "Al-Qurtubi gives a longer list. Besides Ibn Abbas, he names Mujahid and Humayd for jumalat, the thick ropes, and Ya'qub, Ibn Abi Ishaq, Isa and al-Jahdari for jumalah in the singular, the great thing gathered piece to piece. So at-Tabari rejects the dammah outright, while al-Qurtubi and al-Baghawi record it with names and a meaning and do not reject it. This article reports both positions and settles neither.",
+            "bn": "কুরতুবীর তালিকা আরও লম্বা। ইবন আব্বাস (রাঃ) ছাড়াও তিনি জুমালাত পাঠের জন্য মুজাহিদ ও হুমাইদের নাম নেন, যার অর্থ মোটা রশি। আর একবচনে জুমালাহ পাঠের জন্য নাম নেন ইয়াকূব, ইবন আবী ইসহাক, ঈসা ও জাহদারীর, যার অর্থ টুকরো টুকরো জুড়ে তৈরি বিশাল বস্তু। তাহলে তাবারী পেশের পাঠ সরাসরি নাকচ করেন, আর কুরতুবী ও বাগাভী নাম ও অর্থসহ তা উল্লেখ করেন, নাকচ করেন না। এ লেখা দুই অবস্থানই তুলে ধরছে, কোনোটির পক্ষে রায় দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yellow, or Black With a Cast",
+          "bn": "হলুদ, নাকি হলদে আভার কালো"
+        },
+        "p": [
+          {
+            "en": "Then there is sufr. Al-Baghawi first gives it its plain sense: the plural of asfar, yellow, meaning the colour of fire. Then, under the words it is said, he gives the other sense, black, and supports it with what he calls a hadith about the colour of Hell's sparks. He names no collection and gives no grading, so this article does not quote it or build on it. His second support is usage: the Arabs call black camels sufr because a touch of yellow mixes with their black, as white gazelles are called udm because a dullness lies over their white.",
+            "bn": "এরপর সুফর শব্দ। বাগাভী প্রথমে দেন এর সরল অর্থ: আসফারের বহুবচন, হলুদ, অর্থাৎ আগুনের রং। তারপর 'বলা হয়' কথাটি দিয়ে আনেন অন্য অর্থ, কালো। এর পক্ষে তিনি জাহান্নামের স্ফুলিঙ্গের রং নিয়ে একটি বর্ণনার কথা বলেন, যাকে তিনি হাদীস বলেছেন। কিন্তু কোনো গ্রন্থের নাম বা মান তিনি জানাননি, তাই এ লেখা তা উদ্ধৃত করছে না, তার উপর কিছু দাঁড় করাচ্ছেও না। তাঁর আরেকটি যুক্তি ভাষার ব্যবহার। আরবরা কালো উটকে সুফর বলে, কারণ তার কালোর মধ্যে খানিকটা হলুদ মিশে থাকে। যেমন সাদা হরিণকে বলা হয় উদম, কারণ তার সাদার উপর একটা ম্লান আভা থাকে।"
+          },
+          {
+            "en": "Al-Qurtubi argues for black from poetry. He quotes a poet on his own horses and riding camels: hunna sufrun awladuha ka-z-zabib, they are sufr, their young like raisins, and explains: that is, they are black. He gives the same reason as al-Baghawi, the yellow mixed into the black, and adds a picture. Sparks, when they fly up and fall with something of the fire's colour still in them, look more like black camels than like anything else, because of the yellow that mixes into the camels' black.",
+            "bn": "কুরতুবী কালো অর্থের পক্ষে কবিতা আনেন। এক কবি নিজের ঘোড়া আর সওয়ারি উটের বর্ণনায় বলেছেন: হুন্না সুফরুন আওলাদুহা কায-যাবীব, ওরা সুফর, ওদের বাচ্চাগুলো কিশমিশের মতো। কুরতুবীর ব্যাখ্যা: অর্থাৎ ওরা কালো। কারণ হিসেবে তিনি বাগাভীর মতোই কালোর মধ্যে মেশানো হলুদের কথা বলেন, আর একটি ছবি যোগ করেন। স্ফুলিঙ্গ যখন উড়ে উঠে নিচে পড়ে, তখনো তাতে আগুনের রঙের কিছুটা লেগে থাকে। সেই অবস্থায় তা সবচেয়ে বেশি মেলে কালো উটের সঙ্গে, কারণ উটের কালো গায়েও হলুদের আভা মিশে থাকে।"
+          },
+          {
+            "en": "He also cites a line from Imran ibn Hittan: she called them at the top of her voice, and threw at them the like of yellow camels, nazza'atan li-sh-shawa, stripping away the skin, the very words the Qur'an uses of the Fire in 70:16. The line is given here only as evidence of how poetry used the phrase. Neither al-Baghawi nor al-Qurtubi treats the colour as closed, and the next section shows al-Qurtubi keeping a sharp objection to the argument he has just made.",
+            "bn": "তিনি ইমরান ইবন হিত্তানের একটি পঙক্তিও উদ্ধৃত করেন: সে উঁচু গলায় তাদের ডাকল, আর তাদের দিকে ছুড়ল হলুদ উটের মতো কিছু, নাযযাআতান লিশ-শাওয়া, যা চামড়া খুলে নেয়। শেষ শব্দগুলো হুবহু সেই কথা, যা কুরআন ৭০:১৬ আয়াতে আগুন সম্পর্কে বলেছে। পঙক্তিটি এখানে আনা হলো শুধু এটুকু দেখাতে যে কবিতায় শব্দবন্ধটি কীভাবে ব্যবহৃত হতো। বাগাভী বা কুরতুবী কেউই রঙের প্রশ্নটা মীমাংসিত বলে ধরেননি। পরের অংশে দেখা যাবে, সদ্য দেওয়া যুক্তির বিরুদ্ধেই এক কড়া আপত্তি কুরতুবী রেখে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Objection al-Qurtubi Keeps",
+          "bn": "কুরতুবীর রেখে দেওয়া আপত্তি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records that at-Tirmidhi weakened this view; he names him only so, with no further detail. In the words al-Qurtubi quotes, the view is impossible in the language: that a thing touched by a small admixture should be named wholly after that admixture. He wonders at whoever said it, when Allah Himself said jimalatun sufr, and says nothing of the kind is known in the language. It strikes at the reasoning al-Qurtubi and al-Baghawi share.",
+            "bn": "কুরতুবী জানান, তিরমিযী এই মতকে দুর্বল বলেছেন। নামটা তিনি এটুকুই দেন, আর কোনো পরিচয় দেন না। কুরতুবী তাঁর যে কথা উদ্ধৃত করেন, তাতে আছে: ভাষার দিক থেকে এ মত অসম্ভব। কোনো জিনিসে সামান্য কিছু মিশে থাকলে গোটা জিনিসটাকে সেই মিশ্রণের নামে ডাকা হবে, এমন হয় না। যে এ কথা বলেছে, তার ব্যাপারে তিনি বিস্ময় প্রকাশ করেন, যখন আল্লাহ নিজে বলেছেন জিমালাতুন সুফর। তাঁর মতে ভাষায় এমন কিছুর নজির জানা নেই। আপত্তিটা সরাসরি আঘাত করে উপরে কুরতুবী ও বাগাভীর অভিন্ন যুক্তিতে।"
+          },
+          {
+            "en": "He then gives his own account. Fire, he says, was created from light, so it is a shining fire. When Allah created Jahannam, the place of the fire, He filled that place with it and sent His power and His wrath into it, and it turned black, blacker than fire and than every black thing. On the Day of Resurrection, when Jahannam is brought to the place of standing, it throws its sparks at the people gathered there, angry at Allah's anger, and the sparks are black because they come from a black fire.",
+            "bn": "এরপর তিনি নিজের ব্যাখ্যা দেন। তাঁর কথায়, আগুন সৃষ্টি হয়েছে নূর থেকে, তাই তা উজ্জ্বল আগুন। আল্লাহ যখন জাহান্নাম সৃষ্টি করলেন, যা আগুনের স্থান, তখন সেই স্থান ওই আগুনে ভরে দিলেন এবং তাতে নিজের প্রতাপ ও ক্রোধ পাঠালেন। তাতে আগুন কালো হয়ে গেল, আগুনের চেয়ে এবং যেকোনো কালো জিনিসের চেয়েও বেশি কালো। কিয়ামতের দিন জাহান্নামকে যখন হাশরের ময়দানে আনা হবে, তখন আল্লাহর ক্রোধের সঙ্গে ক্রুদ্ধ হয়ে সে সমবেত মানুষের দিকে স্ফুলিঙ্গ ছুড়বে। স্ফুলিঙ্গগুলো কালো, কারণ সেগুলো আসে কালো আগুন থেকে।"
+          },
+          {
+            "en": "In his account these sparks are thrown at the enemies and do not reach the people of tawhid, who stand inside a pavilion of mercy, the clouds in which the Lord comes. They see the throwing, and Allah removes that power and wrath from it in their sight, so that they see it yellow and know they are in His mercy, not His wrath. This is one scholar's explanation, carried by al-Qurtubi. This article reports it and does not adopt it.",
+            "bn": "তাঁর বর্ণনায় এই স্ফুলিঙ্গ ছোড়া হয় শত্রুদের দিকে। তাওহীদের অনুসারীদের কাছে তা পৌঁছায় না, কারণ তাঁরা রহমতের এক তাঁবুর ভেতরে থাকেন। তাঁর ভাষায় সেটা সেই মেঘমালা, যার মধ্যে রব আগমন করবেন। তাঁরা ছোড়াটা দেখেন, আর আল্লাহ তাঁদের চোখে সেই প্রতাপ ও ক্রোধ সরিয়ে নেন, ফলে তাঁরা তা হলুদ দেখেন। এভাবে তাঁরা বুঝতে পারেন যে তাঁরা আল্লাহর রহমতের মধ্যে আছেন, তাঁর ক্রোধের মধ্যে নয়। এটি একজন আলিমের ব্যাখ্যা, কুরতুবী যা বহন করেছেন। এ লেখা তা উল্লেখ করছে, গ্রহণ করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Swift, and One After Another",
+          "bn": "দ্রুত, আর একের পর এক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes with two more reasons for the camel image, both under the words it was said. The sparks were likened to camels for the speed of their going. Or for the way they follow one another. Neither reason is tied to a name, and he does not choose between them. Taken together, the verse gives the sparks a size, a colour and a motion, and the commentators differ on each.",
+            "bn": "শেষে কুরতুবী উটের উপমার আরও দুটি কারণ উল্লেখ করেন, দুটিই 'বলা হয়' কথা দিয়ে। এক, স্ফুলিঙ্গকে উটের সঙ্গে তুলনা করা হয়েছে চলার গতির কারণে। দুই, একটার পর আরেকটা আসার কারণে। কোনো কারণের সঙ্গে কারও নাম জোড়া নেই, আর তিনি এদের মধ্যে কোনোটাকে বেছেও নেন না। আগের সব কথা মিলিয়ে আয়াতটি স্ফুলিঙ্গকে দেয় আকার, রং আর গতি, আর এই তিনটির প্রতিটি নিয়েই তাফসীরকারদের মধ্যে মতভেদ আছে।"
+          },
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith of the Prophet ﷺ to it. The report in al-Bukhari that al-Qurtubi and Ibn Kathir cite is Ibn Abbas explaining the word as ship ropes; it is a Companion's explanation, discussed with the previous verses, and not a saying of the Prophet ﷺ. The report al-Baghawi cites on the colour of the sparks is mentioned above only. What is said here rests on the Qur'an's own words and on how the commentators read them.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো সহীহ হাদীস যুক্ত করেনি। কুরতুবী ও ইবন কাসীর বুখারীর যে বর্ণনা আনেন, তাতে ইবন আব্বাস (রাঃ) শব্দটিকে জাহাজের রশি বলে ব্যাখ্যা করেছেন। সেটা একজন সাহাবীর ব্যাখ্যা, আগের আয়াতগুলোর আলোচনায় এসেছে, নবী ﷺ-এর বাণী নয়। স্ফুলিঙ্গের রং নিয়ে বাগাভী যে বর্ণনার কথা বলেন, তা উপরে শুধু উল্লেখ করা হয়েছে। এখানে যা বলা হলো, তা দাঁড়িয়ে আছে কুরআনের নিজের শব্দ আর তাফসীরকারদের পাঠের উপর।"
+          },
+          {
+            "en": "The sparks are thrown at those the next verse names: woe that Day to the deniers, in 77:34, followed in 77:35 and 77:36 by a Day on which they do not speak and are given no leave to make excuses. The verse describes their fate as the text describes it and licenses nothing against any living person or community. The image of dark camels on the move is not held up for pointing at others. It is held up so that the reader, seeing it, asks Allah for safety from the Fire while there is still time.",
+            "bn": "স্ফুলিঙ্গ ছোড়া হয় তাদের দিকে, পরের আয়াত যাদের নাম নেয়: সেদিন দুর্ভোগ মিথ্যারোপকারীদের জন্য, ৭৭:৩৪ আয়াতে। তারপর ৭৭:৩৫ ও ৭৭:৩৬ আয়াতে আসে এমন এক দিনের কথা, যেদিন তারা কথা বলবে না, আর ওজর পেশের অনুমতিও পাবে না। আয়াতটি তাদের পরিণতি বর্ণনা করে ঠিক ততটুকু, যতটুকু পাঠে আছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। ছুটে চলা কালো উটের ছবি অন্যের দিকে আঙুল তোলার জন্য নয়। ছবিটা তুলে ধরা হয়েছে, যাতে পাঠক তা দেখে সময় থাকতেই আল্লাহর কাছে আগুন থেকে নিরাপত্তা চান।"
+          }
+        ]
+      }
+    ]
+  },
   "77:38": {
     "sections": [
       {
