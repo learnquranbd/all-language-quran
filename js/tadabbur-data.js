@@ -41963,6 +41963,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before claiming a great name for your side, check the facts and the dates; a claim that plain history contradicts cannot stand, however dear it is.",
     "lessonBn": "কোনো বড় নামকে নিজের পক্ষের বলে দাবি করার আগে তথ্য আর সময়টা যাচাই করুন। যে দাবির বিপক্ষে সাদামাটা ইতিহাস দাঁড়িয়ে, তা যত প্রিয়ই হোক, টেকে না।"
+  },
+  "2:259": {
+    "reflectionEn": "A man stands over a town whose roofs have caved in and whose walls lie on top of them. No one is left. He asks how Allah could ever bring this back to life after its death. The answer comes as an experience, not an argument. Allah causes him to die for a hundred years and then raises him. He thinks he slept a day. His food has not spoiled, and before his eyes the bones are lifted, fitted and clothed in flesh. Then he says: I know that Allah has power over all things. Most of us carry a place like that town, something long written off. Do I measure Allah's power by what I can see from where I stand?",
+    "reflectionBn": "এক লোক দাঁড়িয়ে আছে এমন এক জনপদের সামনে, যার ছাদ ধসে পড়েছে আর দেয়ালগুলো ভেঙে পড়েছে সেই ছাদের ওপর। একটা মানুষও বেঁচে নেই। সে বলে ওঠে: মরে যাওয়ার পর আল্লাহ একে আবার কীভাবে জীবিত করবেন? উত্তরটা আসে যুক্তি হয়ে নয়, অভিজ্ঞতা হয়ে। আল্লাহ তাকে একশো বছর মৃত রাখেন, তারপর জীবিত করেন। তার মনে হয়, একটা দিন বা দিনের কিছু অংশ কেটেছে। খাবার নষ্ট হয়নি। আর চোখের সামনে হাড়গুলো উঠে আসে, জোড়া লাগে, তারপর তাতে গোশত চড়ে। তখন সে বলে: আমি জানি, আল্লাহ সবকিছুর ওপর ক্ষমতাবান। আমাদের প্রায় সবার ভেতরেই এমন একটা জনপদ আছে, যার আশা অনেক আগেই ছেড়ে দিয়েছি। আমি কি আল্লাহর ক্ষমতা মাপি আমার দাঁড়ানোর জায়গা থেকে যতটুকু চোখে পড়ে, ততটুকু দিয়ে?",
+    "pointsEn": [
+      "What in my life have I already declared dead: a relationship, a habit I could not break, a hope I stopped praying for?",
+      "When I ask how something could ever be mended, am I asking in wonder, in grief, or in quiet disbelief?",
+      "The man felt a century as half a day. How much of my own time am I misjudging in the same way?",
+      "Allah showed him the answer in his own food, his own donkey and his own bones. What has He already shown me in my own life that I keep overlooking?",
+      "When something I had given up on comes back to life, do I say, I know that Allah has power over all things, or do I simply move on?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন জিনিসকে আমি মরা বলে ঘোষণা করে দিয়েছি? কোনো সম্পর্ক, ছাড়তে না পারা কোনো অভ্যাস, নাকি এমন কোনো আশা, যার জন্য দুআ করাই ছেড়ে দিয়েছি?",
+      "কোনো কিছু আবার কীভাবে ঠিক হবে, এ প্রশ্ন যখন করি, তখন কি বিস্ময় থেকে করি, দুঃখ থেকে, নাকি মনের ভেতরের চাপা অবিশ্বাস থেকে?",
+      "লোকটির কাছে একশো বছরকে মনে হয়েছিল আধা দিন। আমার নিজের সময়ের কতখানি আমি এভাবেই ভুল মাপছি?",
+      "আল্লাহ তাকে উত্তর দেখিয়েছেন তার নিজের খাবারে, নিজের গাধায়, নিজের হাড়ে। আমার নিজের জীবনে তিনি এরই মধ্যে কী দেখিয়েছেন, যা আমি বারবার এড়িয়ে যাই?",
+      "যে জিনিসের আশা ছেড়ে দিয়েছিলাম, তা যখন আবার প্রাণ ফিরে পায়, আমি কি বলি, আমি জানি আল্লাহ সবকিছুর ওপর ক্ষমতাবান, নাকি চুপচাপ পরের কাজে চলে যাই?"
+    ],
+    "lessonEn": "When something looks too ruined ever to live again, remember who gives life after death, and let what He shows you become certainty.",
+    "lessonBn": "কোনো কিছু যখন এতটাই ধ্বংস মনে হয় যে আর কখনো প্রাণ ফিরবে না, তখন মনে রাখুন, মৃত্যুর পর জীবন দেন কে। আর তিনি যা দেখান, তাকে নিশ্চিত বিশ্বাসে পরিণত হতে দিন।"
   }
 };
 

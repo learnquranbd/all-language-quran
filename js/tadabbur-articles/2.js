@@ -15919,6 +15919,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:259": {
+    "sections": [
+      {
+        "h": {
+          "en": "Or Like the One Who Passed",
+          "bn": "অথবা সেই পথিকের মতো"
+        },
+        "p": [
+          {
+            "en": "Aw ka-lladhi marra 'ala qaryatin: or like the one who passed by a town. The verse opens on a conjunction and a comparison, and both reach back to 2:258, where a king disputes with Ibrahim (AS) about his Lord. At-Tabari explains the join: have you not seen the one who disputed carries the sense have you ever seen anyone like him, so a second case can be joined to it by meaning, though the wording differs. Ibn Kathir and al-Baghawi read the link the same way.",
+            "bn": "আও কাল্লাযী মাররা আলা কারইয়াহ: অথবা সেই লোকের মতো, যে এক জনপদের পাশ দিয়ে যাচ্ছিল। আয়াত শুরু হয় একটা সংযোজক আর একটা তুলনা দিয়ে। দুটোই ফিরে যায় ২:২৫৮ আয়াতে, যেখানে এক রাজা ইবরাহীম (আঃ)-এর সঙ্গে তাঁর রব নিয়ে তর্ক করে। তাবারী জোড়টা বুঝিয়ে দেন। তুমি কি দেখোনি তাকে, যে তর্ক করেছিল, এ কথার ভেতরে আছে আরেকটা অর্থ: তার মতো কাউকে কি কখনো দেখেছ? তাই শব্দ আলাদা হলেও অর্থের দিক থেকে দ্বিতীয় একটা দৃষ্টান্ত এর সঙ্গে জোড়া যায়। ইবন কাসীর আর বাগাভীও সংযোগটা এভাবেই পড়েন।"
+          },
+          {
+            "en": "Al-Qurtubi relays the same reading from al-Kisa'i and al-Farra'. At-Tabari rejects a Basran grammarian's claim that the ka of ka-lladhi is redundant: nothing in Allah's Book, he holds, is without meaning. As-Sa'di calls the verse another proof that Allah alone creates, governs, gives death and gives life. Then 2:260 brings Ibrahim (AS) asking to be shown how the dead are revived. This article keeps to the middle scene.",
+            "bn": "কুরতুবী একই ব্যাখ্যা আনেন কিসাঈ আর ফাররার সূত্রে। এক বসরী ব্যাকরণবিদ দাবি করেছিলেন, কাল্লাযীর 'কা' অক্ষরটি বাড়তি। তাবারী সে দাবি নাকচ করেন। তাঁর কথা, আল্লাহর কিতাবে অর্থহীন কিছু নেই। সা'দী বলেন, এ আয়াত আরেকটি দলিল যে সৃষ্টি, পরিচালনা, মৃত্যু দেওয়া আর জীবন দেওয়া একমাত্র আল্লাহরই কাজ। এরপর ২:২৬০ আয়াতে ইবরাহীম (আঃ) চান, মৃতকে কীভাবে জীবিত করা হয় তা তাঁকে দেখানো হোক। এ লেখা থাকবে মাঝের দৃশ্যটি নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Traveller the Verse Leaves Unnamed",
+          "bn": "যে পথিকের নাম আয়াতে নেই"
+        },
+        "p": [
+          {
+            "en": "Who was he? Ibn Kathir opens with the words they differed. 'Ali, through Najiya ibn Ka'b, said he was 'Uzayr, and the same name is reported from Ibn 'Abbas, al-Hasan, Qatada, as-Suddi and Sulayman ibn Burayda; Ibn Kathir calls this the well-known view. At-Tabari's chains add 'Ikrima, ar-Rabi' and ad-Dahhak. It is the commonest answer, but not the only one.",
+            "bn": "লোকটি কে ছিলেন? ইবন কাসীর শুরুই করেন এ কথা দিয়ে: এ নিয়ে মতভেদ আছে। আলী (রাঃ) নাজিয়া ইবন কা'বের সূত্রে বলেছেন, তিনি উযাইর। একই নাম বর্ণিত আছে ইবন আব্বাস (রাঃ), হাসান, কাতাদা, সুদ্দী আর সুলায়মান ইবন বুরায়দা থেকে। ইবন কাসীর একে প্রসিদ্ধ মত বলেন। তাবারীর সনদগুলোতে এ নামের পক্ষে আরও আছেন ইকরিমা, রাবী' আর দাহহাক। সবচেয়ে বেশি এ উত্তরই এসেছে, তবে এটাই একমাত্র উত্তর নয়।"
+          },
+          {
+            "en": "Wahb ibn Munabbih and 'Abd Allah ibn 'Ubayd ibn 'Umayr named him Armiya, Jeremiah; in at-Tabari, 'Abd Allah says he was a prophet. Ibn Ishaq, relaying Wahb, held that Armiya was al-Khidr; Ibn 'Atiyya, in al-Qurtubi, finds that hard, since al-Khidr lived in the time of Musa (AS). Mujahid, in Ibn Kathir and al-Qurtubi, called him an unnamed man of the Children of Israel, yet al-Baghawi relays from Mujahid that he was a disbeliever who doubted the resurrection. Ibn Kathir also records a Syrian's claim that he was Hizqil.",
+            "bn": "ওয়াহব ইবন মুনাব্বিহ আর আবদুল্লাহ ইবন উবাইদ ইবন উমাইর তাঁর নাম বলেছেন আরমিয়া। তাবারীর বর্ণনায় আবদুল্লাহ বলেন, তিনি নবী ছিলেন। ইবন ইসহাক ওয়াহবের সূত্রে বলেছেন, আরমিয়াই খিযির। কুরতুবীর উদ্ধৃতিতে ইবন আতিয়্যার কাছে এ মত কঠিন ঠেকে, কারণ খিযির ছিলেন মূসা (আঃ)-এর সময়ের মানুষ। ইবন কাসীর ও কুরতুবীর বর্ণনায় মুজাহিদ বলেছেন, তিনি বনী ইসরাঈলের এক অনামা লোক। অথচ বাগাভী মুজাহিদ থেকেই আনেন, তিনি ছিলেন পুনরুত্থানে সন্দেহ পোষণকারী এক কাফির। ইবন কাসীর এক শামী লোকের দাবিও লিখে রাখেন যে তাঁর নাম হিযকীল।"
+          },
+          {
+            "en": "At-Tabari closes the question without closing it. We have no clear proof of the speaker's name, he writes; it may have been 'Uzayr or Armiya, and we have no need to know it, since the verse was not sent to teach his name. Its aim was to answer those who denied that Allah raises the dead, and to show the People of the Book in Madinah that the Prophet ﷺ knew this account only by revelation.",
+            "bn": "তাবারী প্রশ্নটার ইতি টানেন, কিন্তু মীমাংসা করেন না। তিনি লেখেন, কথাটা যিনি বলেছিলেন তাঁর নামের ব্যাপারে আমাদের কাছে স্পষ্ট প্রমাণ নেই। হতে পারে উযাইর, হতে পারে আরমিয়া। নামটা জানার আমাদের দরকারও নেই, কারণ নাম জানানোর জন্য আয়াত নাযিল হয়নি। তাঁর মতে উদ্দেশ্য ছিল দুটো। আল্লাহ যে মৃতকে জীবিত করেন, যারা তা অস্বীকার করত, তাদের জবাব দেওয়া। আর মদীনার আহলে কিতাবকে দেখানো যে এ কাহিনি নবী ﷺ জেনেছেন কেবল ওহীর মাধ্যমে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walls Lying on Fallen Roofs",
+          "bn": "ধসা ছাদের ওপর দেয়াল"
+        },
+        "p": [
+          {
+            "en": "Wa-hiya khawiyatun 'ala 'urushiha: and it had fallen in on its roofs. At-Tabari takes khawiya as empty of its people and dwellers, and the 'urush as its buildings. As-Suddi, in his chain, says fallen onto its roofs. Al-Baghawi pictures the roofs collapsing first and the walls then falling on top of them; Ibn Kathir has roofs and walls lying on the open ground. As-Sa'di adds the silence: its people had perished, no one was left to keep it company, and it stood desolate.",
+            "bn": "ওয়া হিয়া খাওয়িয়াতুন আলা উরুশিহা: আর জনপদটা ধসে পড়ে ছিল নিজের ছাদের ওপর। তাবারী খাওয়িয়া মানে করেন বাসিন্দা আর অধিবাসী শূন্য, আর উরুশ মানে তার ঘরবাড়ি। তাঁর সনদে সুদ্দী বলেন, ছাদের ওপর ভেঙে পড়া। বাগাভীর ছবিতে আগে ছাদ ধসে পড়ে, তারপর দেয়াল এসে পড়ে সেই ছাদের ওপর। ইবন কাসীর বলেন, ছাদ আর দেয়াল দুটোই পড়ে ছিল খোলা আঙিনায়। সা'দী যোগ করেন নীরবতাটুকু। বাসিন্দারা সবাই শেষ, সঙ্গ দেওয়ার মতো কেউ নেই, জায়গাটা খাঁ খাঁ করছে।"
+          },
+          {
+            "en": "Which town? Wahb, Qatada and ar-Rabi', in al-Qurtubi, say Bayt al-Maqdis after Nebuchadnezzar laid it waste; Ibn Kathir calls that the well-known view. Ibn Zayd, in at-Tabari and al-Qurtubi, says it was the town of the thousands in 2:243. Ibn 'Atiyya replies that this contradicts the wording, which speaks of an empty town. Al-Baghawi lists still other places, and at-Tabari leaves the town as open as the name.",
+            "bn": "কোন জনপদ? কুরতুবীর বর্ণনায় ওয়াহব, কাতাদা আর রাবী' বলেন, বুখতনাসর ধ্বংস করে দেওয়ার পরের বাইতুল মাকদিস। ইবন কাসীর একে প্রসিদ্ধ মত বলেন। তাবারী ও কুরতুবীর বর্ণনায় ইবন যায়দ বলেন, এ সেই হাজার হাজার মানুষের জনপদ, যাদের কথা ২:২৪৩ আয়াতে। ইবন আতিয়্যা জবাব দেন, এ মত আয়াতের শব্দের সঙ্গে মেলে না, কারণ আয়াত বলছে এক জনশূন্য জনপদের কথা। বাগাভী আরও কয়েকটি জায়গার নাম আনেন। আর তাবারী জনপদের প্রশ্নটাও খোলা রাখেন, ঠিক যেমন নামের প্রশ্নটা।"
+          },
+          {
+            "en": "At-Tabari and al-Baghawi also relay, through Ibn Ishaq and Wahb, a long Israelite account of Armiya's warnings, Nebuchadnezzar's siege and a Persian king sent to rebuild the city; al-Baghawi adds, from as-Suddi and al-Kalbi, a story of 'Uzayr restoring the Torah from memory. Nothing here is built on these reports. The verse describes one ruined town and one man; it licenses nothing against any living person or community, and no claim about who should hold any city today.",
+            "bn": "তাবারী আর বাগাভী ইবন ইসহাক ও ওয়াহবের সূত্রে বনী ইসরাঈলের একটা দীর্ঘ কাহিনিও আনেন। তাতে আছে আরমিয়ার সতর্কবাণী, বুখতনাসরের অবরোধ, আর এক পারস্য রাজার কথা, যাকে পাঠানো হয় শহরটা আবার গড়ে তুলতে। বাগাভী সুদ্দী ও কালবী থেকে আরও আনেন, উযাইর মুখস্থ থেকে তাওরাত আবার লিখিয়ে দিয়েছিলেন। এ লেখায় এসব বর্ণনার ওপর কিছুই দাঁড় করানো হয়নি। আয়াত বর্ণনা করছে একটা বিধ্বস্ত জনপদ আর একজন মানুষের কথা। জীবিত কোনো মানুষ বা জাতির বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজ কোন শহর কার হাতে থাকা উচিত, সে দাবিরও কোনো ভিত্তি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wonder, Grief or Denial",
+          "bn": "বিস্ময়, শোক, না অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "Qala anna yuhyi hadhihi llahu ba'da mawtiha: he said, how will Allah give this life after its death? Al-Qurtubi glosses anna as by what way and by what means, notes that the words on their surface ask about the town being lived in again, and hears in them the anguish of a man over the city where he had known his family and loved ones. Ibn Jurayj, in at-Tabari, has him lament the holiness, fighting men and wealth it once had, and grieve.",
+            "bn": "কালা আন্না ইউহয়ী হাযিহিল্লাহু বা'দা মাওতিহা: সে বলল, মরে যাওয়ার পর আল্লাহ একে কীভাবে জীবিত করবেন? কুরতুবী আন্না মানে করেন কোন পথে, কোন উপায়ে। তিনি বলেন, বাহ্যিক শব্দে প্রশ্নটা জনপদে আবার মানুষের বসতি ফেরা নিয়ে। এ কথার ভেতরে তিনি শোনেন এক মানুষের আক্ষেপ, যে দাঁড়িয়ে আছে সেই শহরের সামনে, যেখানে সে চিনত নিজের পরিবার আর প্রিয়জনদের। তাবারীর বর্ণনায় ইবন জুরাইজ বলেন, জায়গাটার একসময় কত পবিত্রতা, কত যোদ্ধা, কত সম্পদ ছিল, তা মনে করে তিনি আফসোস করলেন এবং দুঃখে ভেঙে পড়লেন।"
+          },
+          {
+            "en": "Several read it as wonder. Qatada, in at-Tabari, says he passed a town and marvelled. Al-Baghawi, in the account that names 'Uzayr, says he spoke in wonder, not in doubt about the resurrection. Ibn Kathir has him stand reflecting on what the place had come to after its great days. Ibn 'Atiyya, quoted by al-Qurtubi, argues that no doubt enters into Allah's power to bring people back to a town, and concludes that the right course is not to read doubt into the verse at all.",
+            "bn": "অনেকে এটাকে বিস্ময় হিসেবে পড়েন। তাবারীর বর্ণনায় কাতাদা বলেন, তিনি এক জনপদ পেরোচ্ছিলেন আর অবাক হলেন। বাগাভী যে বর্ণনায় উযাইরের নাম আছে, সেখানে বলেন, কথাটা তিনি বলেছিলেন বিস্ময় থেকে, পুনরুত্থানে সন্দেহ থেকে নয়। ইবন কাসীরের বর্ণনায় তিনি দাঁড়িয়ে ভাবছিলেন, একসময়ের জমজমাট জায়গাটার এ কী পরিণতি হলো। কুরতুবী ইবন আতিয়্যার যুক্তি উদ্ধৃত করেন। কোনো জনপদে আবার মানুষ ফিরিয়ে আনার ব্যাপারে আল্লাহর ক্ষমতা নিয়ে সন্দেহের প্রশ্নই ওঠে না। তাঁর সিদ্ধান্ত, সঠিক পথ হলো আয়াতের ভেতরে সন্দেহের অর্থ না টানা।"
+          },
+          {
+            "en": "Others read it more severely. At-Tabari records some who called it doubt; his own reading is that the Prophet ﷺ is made to marvel at a man who knew Allah began creation from nothing yet was not content with that, and that the verse faults the saying. As-Sa'di sees a denier of the resurrection for whom Allah intended good: a prophet or righteous servant would not say this, the signs were shown so he would affirm what he denied, and became clear implies something unknown before. This article keeps both readings.",
+            "bn": "অন্যরা কথাটাকে আরও কঠোরভাবে পড়েন। তাবারী কিছু লোকের মত লিখে রাখেন, যারা একে সন্দেহ বলেছেন। তাঁর নিজের ব্যাখ্যা হলো, নবী ﷺ-কে অবাক করা হচ্ছে এমন এক লোকের কথায়, যে জানত আল্লাহ শূন্য থেকে সৃষ্টির শুরু করেছেন, তবু তাতে তার মন ভরেনি। আর আয়াত কথাটার নিন্দা করছে। সা'দী দেখেন পুনরুত্থান অস্বীকারকারী এক লোককে, যার কল্যাণ আল্লাহ চেয়েছিলেন। কারণ, নবী বা নেক বান্দা এমন কথা বলতেন না; নিদর্শন দেখানো হয়েছিল যাতে সে অস্বীকার করা জিনিসটা মেনে নেয়; আর 'স্পষ্ট হলো' কথাটা বোঝায় আগে অজানা কিছু। এ লেখা দুটো পাঠই রাখছে, কোনো পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Century, or Half a Day",
+          "bn": "একশো বছর, না আধা দিন"
+        },
+        "p": [
+          {
+            "en": "Fa-amatahu llahu mi'ata 'amin thumma ba'athahu: so Allah caused him to die for a hundred years, then raised him. Al-Qurtubi takes the plain sense to be a real death, the soul leaving the body. Ibn Kathir notes that the town was rebuilt seventy years into that death and its people returned, and that the first thing revived in him was his eyes, so that he could watch his own body being brought back.",
+            "bn": "ফা আমাতাহুল্লাহু মিআতা আমিন সুম্মা বা'আসাহ: তখন আল্লাহ তাকে একশো বছর মৃত রাখলেন, তারপর জীবিত করলেন। কুরতুবী সোজা অর্থটাই নেন: সত্যিকারের মৃত্যু, দেহ থেকে রূহ বেরিয়ে যাওয়া। ইবন কাসীর জানান, সেই মৃত্যুর সত্তর বছরের মাথায় জনপদ আবার গড়ে ওঠে, মানুষ ফিরে আসে। আর তাঁর দেহে প্রথম জীবন পায় চোখ দুটো, যাতে নিজের শরীর কীভাবে ফিরে আসছে তা তিনি দেখতে পান।"
+          },
+          {
+            "en": "Qala kam labithta: he said, how long have you stayed? Who asked? Al-Qurtubi lists the answers: Allah Himself, a voice from heaven, Jibril, a prophet, or an old believer who had seen him die and lived to see him raised. He judges it most likely that the speaker was Allah, because of the words how We raise them that follow. Ibn Kathir says Allah, through the angel; al-Baghawi says an angel was sent to ask him.",
+            "bn": "কালা কাম লাবিসতা: তিনি বললেন, তুমি কতকাল ছিলে? প্রশ্নটা কে করেছিলেন? কুরতুবী কয়েকটা উত্তর গুনে দেখান। স্বয়ং আল্লাহ, আসমান থেকে আসা এক আওয়াজ, জিবরাঈল, কোনো নবী, অথবা তাঁর সম্প্রদায়ের এক মুমিন, যে তাঁর মৃত্যু দেখেছিল আর বেঁচে ছিল তাঁর জীবিত হওয়া পর্যন্ত। কুরতুবীর বিচারে সবচেয়ে স্পষ্ট হলো, প্রশ্নকারী আল্লাহ। কারণ পরেই আছে, আমি কীভাবে সেগুলো জুড়ে দিই। ইবন কাসীর বলেন, আল্লাহ, ফেরেশতার মাধ্যমে। বাগাভী বলেন, প্রশ্ন করতে একজন ফেরেশতা পাঠানো হয়েছিল।"
+          },
+          {
+            "en": "Qala labithtu yawman aw ba'da yawm: a day, or part of a day. Qatada and Ibn Jurayj, in at-Tabari, explain the hesitation: he died in the forenoon and was raised before sunset, so he said a day; then he saw the sun still up and added, or part of a day. At-Tabari reads that aw as rather, as in 37:147. As-Sa'di says he felt the time short because his awareness and senses had gone, and he remembered only the moment before death.",
+            "bn": "কালা লাবিসতু ইয়াওমান আও বা'দা ইয়াওম: একদিন, বা দিনের কিছু অংশ। তাবারীর বর্ণনায় কাতাদা আর ইবন জুরাইজ দ্বিধাটা খুলে বলেন। তিনি মারা গিয়েছিলেন দিনের প্রথম ভাগে, আর জীবিত হন সূর্য ডোবার আগে। তাই বললেন, একদিন। তারপর দেখলেন সূর্য তখনো আকাশে, তাই যোগ করলেন, বা দিনের কিছু অংশ। তাবারী এখানে 'আও' শব্দটা পড়েন 'বরং' অর্থে, যেমন ৩৭:১৪৭ আয়াতে। সা'দী বলেন, সময়টা তাঁর কাছে অল্প মনে হয়েছিল, কারণ তাঁর চেতনা আর অনুভূতি চলে গিয়েছিল। মনে ছিল শুধু মৃত্যুর আগের মুহূর্তটুকু।"
+          },
+          {
+            "en": "Was it untrue, then? Al-Qurtubi says no: he spoke from what he had and what he thought, like the companions of the Cave, who said the same words, labithna yawman aw ba'da yawm, in 18:19 after a far longer sleep. Some, he notes, called such a statement a falsehood that carries no blame; he holds the first view the sounder. An honest estimate that proves wrong is not a lie.",
+            "bn": "তাহলে কথাটা কি অসত্য ছিল? কুরতুবী বলেন, না। তাঁর কাছে যা ছিল আর তিনি যা ধারণা করেছিলেন, সেটাই তিনি বলেছেন। যেমন গুহার সাথীরা ১৮:১৯ আয়াতে এর চেয়ে অনেক লম্বা ঘুমের পর ঠিক এ কথাই বলেছিলেন: লাবিসনা ইয়াওমান আও বা'দা ইয়াওম। কুরতুবী জানান, কেউ কেউ এমন কথাকে অসত্য বলেছেন, তবে তাতে কোনো দায় নেই। তিনি প্রথম মতটাকেই বেশি সঠিক মনে করেন। সৎ অনুমান ভুল প্রমাণিত হলে তা মিথ্যা হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Figs Unspoiled, Bones Lifted",
+          "bn": "টাটকা খাবার, জোড়া লাগা হাড়"
+        },
+        "p": [
+          {
+            "en": "Fa-nzur ila ta'amika wa-sharabika lam yatasannah: look at your food and your drink; they have not changed with the years. At-Tabari glosses it as untouched by the years that passed over it; Mujahid, in his chain, says it has not gone foul; an-Nahhas, in al-Qurtubi, judges the link to sana, a year, the soundest. Ibn Kathir names figs, grapes and pressed juice: the juice had not turned, the figs had not soured and the grapes had not rotted.",
+            "bn": "ফানযুর ইলা তা'আমিকা ওয়া শারাবিকা লাম ইয়াতাসান্নাহ: তোমার খাবার আর পানীয়র দিকে তাকাও, বছরের পর বছরে তা বদলায়নি। তাবারী এর মানে করেন, যে বছরগুলো তার ওপর দিয়ে গেছে, তা তাকে ছুঁতেও পারেনি। তাঁর সনদে মুজাহিদ বলেন, পচে দুর্গন্ধ হয়নি। কুরতুবীর বর্ণনায় নাহহাস বলেন, শব্দটাকে 'সানা' অর্থাৎ বছরের সঙ্গে যুক্ত করাই সবচেয়ে সঠিক। ইবন কাসীর জিনিসগুলোর নাম বলেন: ডুমুর, আঙুর আর আঙুরের রস। রস নষ্ট হয়নি, ডুমুর টক হয়নি, আঙুরও পচেনি।"
+          },
+          {
+            "en": "As-Sa'di draws the lesson from the food itself. Food and drink are among the quickest things to spoil, so keeping them fresh for a century is among the clearest proofs of Allah's power. Then wa-nzur ila himarika: look at your donkey. Most commentators, according to al-Qurtubi and al-Baghawi, say the donkey had died, its bones scattered and white, and he watched them gathered, fitted, covered with flesh and given life.",
+            "bn": "সা'দী শিক্ষাটা নেন খাবার থেকেই। খাবার আর পানীয় সবচেয়ে দ্রুত নষ্ট হয়ে যাওয়া জিনিসগুলোর মধ্যে পড়ে। তাই একশো বছর সেগুলো টাটকা রাখা আল্লাহর ক্ষমতার সবচেয়ে স্পষ্ট প্রমাণগুলোর একটি। তারপর ওয়ানযুর ইলা হিমারিক: তোমার গাধার দিকে তাকাও। কুরতুবী ও বাগাভী জানান, বেশির ভাগ মুফাসসিরের মতে গাধাটা মরে গিয়েছিল, হাড়গুলো সাদা হয়ে ছড়িয়ে ছিল। তিনি দেখলেন, সেগুলো জড়ো হলো, জোড়া লাগল, তাতে গোশত চড়ল, তারপর প্রাণ এল।"
+          },
+          {
+            "en": "Not everyone agrees whose bones they were. Ad-Dahhak and Wahb, in al-Qurtubi, say the donkey stood alive in its tether, untouched for a hundred years, and the bones he watched were his own, after his eyes and head had been revived. At-Tabari refuses to choose between the two: decay had reached both the man and the donkey, so the command to look covers every decayed thing his eyes could see, all of it a proof against him and a lesson for him.",
+            "bn": "হাড়গুলো কার, তা নিয়ে সবাই একমত নন। কুরতুবীর বর্ণনায় দাহহাক ও ওয়াহব বলেন, গাধাটা জীবিত অবস্থায় নিজের বাঁধনে দাঁড়িয়ে ছিল, একশো বছরেও তার কিছু হয়নি। আর যে হাড়গুলো তিনি দেখছিলেন, তা তাঁর নিজের, চোখ আর মাথা জীবিত হওয়ার পরে। তাবারী দুটোর কোনো একটাকে বেছে নিতে রাজি নন। ক্ষয় পৌঁছেছিল মানুষ আর গাধা দুজনের হাড়েই। তাই তাকাতে বলার আদেশ সেই সব ক্ষয়ে যাওয়া জিনিসের জন্য, যা তাঁর চোখে পড়ছিল। সবটাই তাঁর বিরুদ্ধে প্রমাণ, আবার তাঁর জন্য শিক্ষা।"
+          },
+          {
+            "en": "Kayfa nunshizuha: how We raise them. Al-Qurtubi gives this reading, with z, to the Kufans and Ibn 'Amir: lifting the bones and setting each on the next. The rest read nunshiruha, with r, to bring them to life, and al-Qurtubi and al-Baghawi cite 80:22 for it. Makki, in al-Qurtubi, prefers z, since bones do not live on their own. Ibn Kathir relays from al-Hakim a report on the Prophet's ﷺ reading of the word; unchecked on a hadith page, it carries nothing here.",
+            "bn": "কাইফা নুনশিযুহা: আমি কীভাবে সেগুলো তুলে জুড়ে দিই। কুরতুবী জানান, 'য' দিয়ে এ পাঠ কুফার কারীদের আর ইবন আমিরের। এর মানে হাড়গুলো তুলে একটার ওপর আরেকটা বসানো। বাকিরা পড়েন 'র' দিয়ে, নুনশিরুহা, মানে সেগুলোকে জীবিত করা। কুরতুবী আর বাগাভী এ অর্থের পক্ষে ৮০:২২ আয়াত আনেন। কুরতুবীর বর্ণনায় মাক্কী 'য' পাঠটাকে বেশি উপযুক্ত মনে করেন, কারণ আলাদা হাড় নিজে জীবিত হয় না। ইবন কাসীর হাকিমের সূত্রে এ শব্দে নবী ﷺ-এর পাঠ নিয়ে একটি বর্ণনা আনেন। কোনো হাদীসের পাতায় তা যাচাই হয়নি, তাই এখানে এর ওপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Grandfather Younger Than His Son",
+          "bn": "ছেলের চেয়ে কমবয়সী বাবা"
+        },
+        "p": [
+          {
+            "en": "Wa-li-naj'alaka ayatan li-n-nas: and to make you a sign for people. At-Tabari reads sign as a proof against whoever is ignorant of Allah's power. Al-A'mash, in at-Tabari and al-Qurtubi, says he came back young to find his children old men; 'Ikrima, in al-Qurtubi, puts his age at death at forty. Ibn Kathir, citing several who reported it, quotes a poet's lines on a black-haired grandfather beside an aged son and grandson.",
+            "bn": "ওয়া লিনাজ'আলাকা আয়াতাল লিন্নাস: আর যাতে আমি তোমাকে মানুষের জন্য নিদর্শন বানাই। তাবারী নিদর্শন মানে করেন, আল্লাহর ক্ষমতা সম্পর্কে যে অজ্ঞ, তার বিরুদ্ধে প্রমাণ। তাবারী ও কুরতুবীর বর্ণনায় আ'মাশ বলেন, তিনি ফিরে এলেন যুবক অবস্থায়, আর দেখলেন তাঁর সন্তানেরা বুড়ো হয়ে গেছে। কুরতুবীর বর্ণনায় ইকরিমা বলেন, মৃত্যুর সময় তাঁর বয়স ছিল চল্লিশ। ইবন কাসীর বলেন, একাধিক জন এ কথা উল্লেখ করেছেন। তিনি এক কবির কয়েকটি পঙ্ক্তিও আনেন: কালো চুলের দাদা, পাশে বার্ধক্যে নুয়ে পড়া ছেলে আর নাতি।"
+          },
+          {
+            "en": "As-Suddi, in at-Tabari, says rather that he came home to find his house sold and everyone who knew him dead. At-Tabari makes him a proof for those of his children and people who knew of his death. Ibn 'Atiyya, in al-Qurtubi, says the whole affair is a sign, with no need to single out one part of it. No tafsir read for this verse attaches a sound hadith to it.",
+            "bn": "তাবারীর বর্ণনায় সুদ্দী অবশ্য অন্য কথা বলেন। বাড়ি ফিরে তিনি দেখলেন, ঘরটা বিক্রি হয়ে গেছে, আর তাঁকে যারা চিনত, তারা সবাই মারা গেছে। তাবারী তাঁকে প্রমাণ বানান তাঁর সন্তান আর সম্প্রদায়ের সেই লোকদের জন্য, যারা তাঁর মৃত্যুর কথা জানত। কুরতুবীর উদ্ধৃতিতে ইবন আতিয়্যা বলেন, পুরো ঘটনাটাই নিদর্শন, এর কোনো একটা অংশকে আলাদা করার দরকার নেই। এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "I Know, or Know",
+          "bn": "আমি জানি, নাকি জেনে রাখো"
+        },
+        "p": [
+          {
+            "en": "Qala a'lamu anna llaha 'ala kulli shay'in qadir: he said, I know that Allah has power over all things. Ibn Kathir paraphrases: I know this, having seen it with my own eyes. Al-Qurtubi relays at-Tabari's reading, that he now accepted what he had found far-fetched before seeing it, and Ibn 'Atiyya's reply that this reads too much into the words: it is what a believer says on seeing a marvel of Allah's power, like saying la ilaha illa llah.",
+            "bn": "কালা আ'লামু আন্নাল্লাহা আলা কুল্লি শাইয়িন কাদীর: সে বলল, আমি জানি, আল্লাহ সবকিছুর ওপর ক্ষমতাবান। ইবন কাসীর এর ব্যাখ্যা করেন এভাবে: আমি এটা জানি, নিজের চোখে দেখেছি। কুরতুবী তাবারীর ব্যাখ্যাটা আনেন: দেখার আগে যা তার কাছে অবিশ্বাস্য ঠেকেছিল, এখন সে তা মেনে নিল। সঙ্গে আনেন ইবন আতিয়্যার জবাবও। তাঁর মতে এ ব্যাখ্যা শব্দের ওপর বাড়তি বোঝা চাপায়। এ বরং সেই কথা, যা একজন মুমিন আল্লাহর ক্ষমতার কোনো আশ্চর্য নিদর্শন দেখলে বলে ওঠেন, যেমন লা ইলাহা ইল্লাল্লাহ।"
+          },
+          {
+            "en": "Hamza and al-Kisa'i read i'lam, a command: know. Al-Qurtubi gives it two senses: the angel telling him to know, or the man speaking to his own soul; Ibn Kathir notes only that others read it so. Ibn 'Abbas, in al-Qurtubi, read it as it was said: know, and compared it with 2:260, where Ibrahim (AS) is also told to know. Either way the verse ends on certainty reached by seeing.",
+            "bn": "হামযা আর কিসাঈ পড়েছেন ই'লাম, আদেশসূচক: জেনে রাখো। কুরতুবী এর দুটি অর্থ দেন। ফেরেশতা তাঁকে বলছেন, জেনে রাখো। অথবা লোকটি নিজের মনকেই বলছেন। ইবন কাসীর শুধু জানান, অন্যরা এভাবে পড়েছেন। কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) পড়তেন, তাকে বলা হলো: জেনে রাখো। আর তুলনা টানতেন ২:২৬০ আয়াতের সঙ্গে, যেখানে ইবরাহীম (আঃ)-কেও বলা হয়েছে, জেনে রাখো। যে পাঠই ধরা হোক, আয়াত শেষ হয় চোখে দেখে পাওয়া নিশ্চিত বিশ্বাসে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:261": {
     "sections": [
       {
