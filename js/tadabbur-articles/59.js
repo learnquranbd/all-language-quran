@@ -159,6 +159,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "59:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "Returned to Rightful Hands",
+          "bn": "হকদারের কাছে ফিরে আসা"
+        },
+        "p": [
+          {
+            "en": "Wa ma afa'a Allahu 'ala rasulihi minhum: and what Allah returned to His Messenger from them. At-Tabari glosses afa'a as radda, gave back, and supports it from ordinary usage: fa'a ash-shay'u 'ala fulan is said when a thing returns to someone, and afa'tuhu 'alayhi when I return it to him. Al-Baghawi and al-Qurtubi give the same sense, radda, and al-Baghawi adds that the verb means it returned.",
+            "bn": "ওয়া মা আফাআল্লাহু আলা রাসূলিহি মিনহুম: আর আল্লাহ তাদের কাছ থেকে যা তাঁর রাসূলের দিকে ফিরিয়ে দিয়েছেন। তাবারী আফাআ-র অর্থ করেন রাদ্দা, অর্থাৎ ফিরিয়ে দিলেন। প্রমাণ দেন আরবদের সাধারণ বুলি থেকে: কোনো জিনিস কারও কাছে ফিরে এলে বলা হয় ফাআশ শাইউ আলা ফুলান, আর আমি তা তার কাছে ফিরিয়ে দিলে বলা হয় আফা'তুহু আলাইহি। বাগাভী ও কুরতুবীও একই অর্থ দেন, রাদ্দা। বাগাভী যোগ করেন, ক্রিয়াটির মানে ফিরে আসা।"
+          },
+          {
+            "en": "Why call wealth a return? As-Sa'di answers from the jurists. In their usage, he writes, fai' is wealth taken from disbelievers rightfully, without fighting, like this wealth its owners fled and left in fear of the Muslims. It was named fai' because it returned from those who had no right to it to those with the fuller right in it. Ibn Kathir's definition is close: all wealth taken from disbelievers without fighting, without spurring horse or camel, like the wealth of Banu an-Nadir. Al-Muyassar adds one word to the same definition: rightfully.",
+            "bn": "সম্পদকে ফেরত আসা বলা হলো কেন? সা'দী উত্তর দেন ফকীহদের পরিভাষা থেকে। তাঁদের ভাষায় ফাই হলো কাফিরদের এমন সম্পদ, যা যুদ্ধ ছাড়াই ন্যায়সংগতভাবে নেওয়া হয়েছে। যেমন এই সম্পদ, যা মুসলিমদের ভয়ে মালিকেরা ফেলে পালিয়ে গিয়েছিল। এর নাম ফাই, কারণ যাদের এতে হক ছিল না, তাদের কাছ থেকে তা ফিরে এসেছে তাদের কাছে, যাদের হক এতে বেশি। ইবন কাসীরের সংজ্ঞাও কাছাকাছি: কাফিরদের যে সম্পদ যুদ্ধ ছাড়া, ঘোড়া বা উট না ছুটিয়ে নেওয়া হয়, যেমন বনু নাযীরের সম্পদ। মুয়াসসার একই সংজ্ঞায় একটি শব্দ জোড়ে: ন্যায়সংগতভাবে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, in a note by Muhammad Taqi Usmani, draws the line the whole passage depends on. Fai' is property that comes into Muslim hands without fighting; ghanimah, booty, is property taken by fighting. Banu an-Nadir's property came without fighting, he writes, which is why the word is not rendered as booty. The next verse, 59:7, opens with the same verb and names who has a right in such wealth, and the list runs on to 59:10.",
+            "bn": "মাআরিফুল কুরআনে মুহাম্মাদ তাকী উসমানীর একটি টীকা সেই সীমারেখা টেনে দেয়, যার উপর পুরো অংশটা দাঁড়িয়ে আছে। যুদ্ধ ছাড়া যে সম্পদ মুসলিমদের হাতে আসে, তা ফাই। আর যুদ্ধ করে যা নেওয়া হয়, তা গনীমত। বনু নাযীরের সম্পদ এসেছিল যুদ্ধ ছাড়াই, তাই তিনি শব্দটির অনুবাদ গনীমত করেননি। পরের আয়াত, ৫৯:৭, একই ক্রিয়া দিয়ে শুরু হয় এবং জানায় এমন সম্পদে কাদের হক আছে। সেই তালিকা চলে ৫৯:১০ পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Mount Was Spurred",
+          "bn": "কোনো বাহন ছোটাতে হয়নি"
+        },
+        "p": [
+          {
+            "en": "Fa-ma awjaftum 'alayhi min khaylin wa la rikab: for it you spurred neither horse nor camel. At-Tabari explains awjaftum as awda'tum, you drove your mounts at speed. Al-Qurtubi defines al-ijaf as haste in travel and gives the usage: wajafa al-faras, the horse hastened, and awjaftuhu, I set it going and tired it. He cites a line of Tamim ibn Muqbil for it. Al-Baghawi agrees: wajif is speed of travel, in horse and camel alike.",
+            "bn": "ফামা আওজাফতুম আলাইহি মিন খাইলিন ওয়ালা রিকাব: এর জন্য তোমরা না ঘোড়া ছুটিয়েছ, না উট। তাবারী আওজাফতুম-এর ব্যাখ্যা করেন আওদা'তুম দিয়ে, অর্থাৎ তোমরা বাহন জোরে হাঁকিয়েছ। কুরতুবী ঈজাফের সংজ্ঞা দেন চলার পথে তাড়াহুড়া। তিনি ব্যবহারটাও দেখান: ঘোড়া দ্রুত ছুটলে বলা হয় ওয়াজাফাল ফারাস, আর আমি তাকে ছুটিয়ে ক্লান্ত করলে আওজাফতুহু। প্রমাণ হিসেবে তামীম ইবন মুকবিলের একটি পঙক্তিও আনেন। বাগাভীও একমত: ওয়াজীফ মানে দ্রুত চলা, ঘোড়া ও উট দুটোর বেলাতেই।"
+          },
+          {
+            "en": "Rikab are camels. At-Tabari says so plainly, Ibn Kathir glosses the word the same way, and al-Qurtubi adds that its singular is rahila; al-Baghawi specifies the camels that carry the riders. As-Sa'di widens the verb into a picture: you did not muster, hurry or gather in force. You did not tire yourselves to obtain it, he says, neither in your own persons nor in your animals. Instead Allah cast terror into their hearts, and the wealth came to you clean and without toil.",
+            "bn": "রিকাব মানে উট। তাবারী কথাটা সোজাসুজি বলেন, ইবন কাসীরও শব্দটির একই অর্থ দেন। কুরতুবী যোগ করেন, এর একবচন রাহিলা। বাগাভী নির্দিষ্ট করে বলেন, সেই উট যা লোকজনকে বয়ে নেয়। সা'দী ক্রিয়াটিকে একটা ছবিতে মেলে ধরেন: তোমরা লোক জড়ো করোনি, তাড়াহুড়া করোনি, দলবল নিয়ে চড়াও হওনি। তাঁর কথায়, এ সম্পদ পেতে তোমাদের কষ্ট করতে হয়নি, না নিজেদের শরীরে, না পশুর পিঠে। বরং আল্লাহ তাদের অন্তরে ত্রাস ঢেলে দিলেন, আর সম্পদটা তোমাদের হাতে এল নির্ঝঞ্ঝাট, বিনা খাটুনিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Minhum: Which People?",
+          "bn": "মিনহুম: কোন লোকেরা?"
+        },
+        "p": [
+          {
+            "en": "Minhum, from them: who are they? Most of the commentators answer Banu an-Nadir. At-Tabari gives it as his own explanation, from the wealth of Banu an-Nadir, and reports the same from Yazid ibn Ruman through Ibn Ishaq. Ibn Kathir, al-Baghawi, al-Qurtubi, al-Muyassar and as-Sa'di say the same. On this reading the verse follows straight on from the expulsion told in 59:2. The verses between, 59:3 to 59:5, have their own place.",
+            "bn": "মিনহুম, তাদের কাছ থেকে: কারা তারা? বেশিরভাগ মুফাসসিরের উত্তর, বনু নাযীর। তাবারী এটাকে নিজের ব্যাখ্যা হিসেবে দেন, অর্থাৎ বনু নাযীরের সম্পদ থেকে। ইবন ইসহাকের সূত্রে ইয়াযীদ ইবন রূমান থেকেও একই কথা বর্ণনা করেন। ইবন কাসীর, বাগাভী, কুরতুবী, মুয়াসসার ও সা'দীও তা-ই বলেন। এ পাঠে আয়াতটি ৫৯:২-এ বলা বহিষ্কারের কাহিনির সোজা পরের ধাপ। মাঝের ৫৯:৩ থেকে ৫৯:৫ আয়াতগুলোর আলোচনা সেগুলোর জায়গাতেই।"
+          },
+          {
+            "en": "At-Tabari also records, under wa qad qila, it has been said, that the wealth of Qurayza is meant. Ad-Dahhak says the words about horses and camels mean the day of Qurayza. Mujahid says Allah reminds them that He helped them without mounts or equipment at Qurayza and Khaybar, and that what Allah returned to His Messenger from Qurayza was assigned to the emigrants of Quraysh. A report from Ibn 'Abbas in at-Tabari has Allah command His Prophet ﷺ to march on Qurayza and an-Nadir, and counts Khaybar, Fadak and Arab villages in this wealth, with Yanbu' after them.",
+            "bn": "তাবারী 'বলা হয়েছে' কথাটি দিয়ে আরেকটি মতও আনেন: এখানে কুরাইযার সম্পদ বোঝানো হয়েছে। দাহহাক বলেন, ঘোড়া আর উটের কথাটা কুরাইযার দিনের কথা। মুজাহিদ বলেন, আল্লাহ তাদের মনে করিয়ে দিচ্ছেন যে কুরাইযা ও খাইবারে তিনি বাহন ও অস্ত্রশস্ত্র ছাড়াই তাদের সাহায্য করেছেন। আর কুরাইযা থেকে আল্লাহ তাঁর রাসূলকে যা ফিরিয়ে দিয়েছেন, তা নির্ধারিত হয়েছিল কুরাইশের মুহাজিরদের জন্য। তাবারীতে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনায় আছে, আল্লাহ তাঁর নবী ﷺ-কে কুরাইযা ও নাযীরের দিকে যাত্রার আদেশ দেন। সেই বর্ণনা এ সম্পদের মধ্যে গণ্য করে খাইবার, ফাদাক আর আরবদের কিছু জনপদ, তারপর ইয়াম্বু।"
+          },
+          {
+            "en": "Az-Zuhri, in at-Tabari, points elsewhere again: the Prophet ﷺ made terms with the people of Fadak and other villages, which he named but az-Zuhri says he did not retain, while he was besieging another people, and they sent to him asking for terms. So the commentators give Banu an-Nadir as the verse's plain meaning, while some reports reach to Qurayza, Khaybar and Fadak. The verse itself says only minhum, from them.",
+            "bn": "তাবারীতে যুহরী আবার অন্য দিকে ইশারা করেন। নবী ﷺ তখন আরেক গোত্রকে অবরোধ করে রেখেছিলেন। সে সময় ফাদাকবাসী আর আরও কিছু জনপদের লোকেরা তাঁর কাছে সন্ধির প্রস্তাব পাঠায়, আর তিনি তাদের সঙ্গে সন্ধি করেন। জনপদগুলোর নাম তিনি বলেছিলেন, কিন্তু যুহরী জানান, সেগুলো তাঁর মনে নেই। মোটকথা, মুফাসসিরেরা আয়াতের সরল অর্থ হিসেবে বনু নাযীরকেই ধরেন, আর কিছু বর্ণনা কুরাইযা, খাইবার ও ফাদাক পর্যন্ত গড়ায়। আয়াত নিজে শুধু বলে মিনহুম, তাদের কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Miles on Foot",
+          "bn": "পায়ে হেঁটে দুই মাইল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains that the Muslims met no war in it and bore no expense, for the people were right beside them, in their own town. Al-Qurtubi reports from al-Farra' that the place lay two miles from Madinah, so they walked there and rode neither horse nor camel, except the Prophet ﷺ, who rode a camel, or, as is also said, a donkey led by a halter of palm fibre. He took it by terms, al-Qurtubi adds.",
+            "bn": "তাবারী ব্যাখ্যা করেন, এতে মুসলিমদের কোনো যুদ্ধের মুখোমুখি হতে হয়নি, কোনো খরচও বইতে হয়নি। লোকগুলো ছিল তাদের পাশেই, তাদের নিজেদের শহরে। কুরতুবী ফাররা থেকে বর্ণনা করেন, জায়গাটা ছিল মদীনা থেকে দুই মাইল দূরে। তাই সবাই পায়ে হেঁটে গিয়েছিলেন, কেউ ঘোড়া বা উটে চড়েননি। শুধু নবী ﷺ একটি উটে চড়েছিলেন। অন্য বর্ণনায়, খেজুরের আঁশের লাগাম পরানো একটি গাধায়। কুরতুবী আরও বলেন, জায়গাটা তিনি হাতে নেন সন্ধির মাধ্যমে।"
+          },
+          {
+            "en": "Qatada, in at-Tabari, puts it in a sentence: you crossed no valley to reach it and made no march to it; they were orchards of Banu an-Nadir, a provision with which Allah fed His Messenger. The report from Ibn 'Abbas adds that the Muslims had few horses or riding camels in those days. Ibn Kathir says the Muslims did not meet the enemy in single combat or assault; Banu an-Nadir came down from the terror Allah put in their hearts, out of awe of the Messenger ﷺ.",
+            "bn": "তাবারীতে কাতাদা কথাটা এক বাক্যে বলেন: সেখানে পৌঁছাতে তোমাদের কোনো উপত্যকা পার হতে হয়নি, কোনো সফরও করতে হয়নি। সেগুলো ছিল বনু নাযীরের বাগান, আল্লাহ তাঁর রাসূলকে খাওয়ানোর জন্য যা দিয়েছিলেন। ইবন আব্বাস (রাঃ)-এর বর্ণনা যোগ করে, সে সময় মুসলিমদের ঘোড়া আর সওয়ারির উট ছিল খুব কম। ইবন কাসীর বলেন, মুসলিমরা শত্রুর সঙ্গে দ্বন্দ্বযুদ্ধে বা হামলায় নামেননি। রাসূল ﷺ-এর প্রতাপে আল্লাহ বনু নাযীরের অন্তরে যে ত্রাস ঢেলে দিয়েছিলেন, তার চাপেই তারা দুর্গ থেকে নেমে আসে।"
+          },
+          {
+            "en": "Al-Qurtubi also records a different account, introduced with qila, it is said. On this account they were besieged for some days and there was fighting, and then they made terms to leave. Yet al-Qurtubi adds that there was no fighting in the true sense, only its beginnings and the siege, and Allah assigned the wealth to His Messenger ﷺ. The two accounts differ over whether blows were exchanged at all. Both agree that the wealth came by terms of departure, not by a battle won.",
+            "bn": "কুরতুবী 'বলা হয়' দিয়ে ভিন্ন একটি বর্ণনাও আনেন। সে বর্ণনামতে তারা কয়েক দিন অবরুদ্ধ ছিল, লড়াইও হয়েছিল, তারপর তারা চলে যাওয়ার শর্তে সন্ধি করে। তবু কুরতুবী যোগ করেন, প্রকৃত অর্থে কোনো যুদ্ধ হয়নি। হয়েছিল কেবল অবরোধ আর যুদ্ধের সূচনামাত্র, আর আল্লাহ সম্পদটা তাঁর রাসূল ﷺ-এর জন্য নির্দিষ্ট করে দেন। দুই বর্ণনার অমিল এখানে যে আদৌ হাতাহাতি হয়েছিল কি না। তবে দুটোই একমত, সম্পদটা এসেছিল চলে যাওয়ার শর্তে করা সন্ধি থেকে, কোনো যুদ্ধজয় থেকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked to Share It Out",
+          "bn": "ভাগ করে দেওয়ার আবেদন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi give the occasion. When Banu an-Nadir left, the Muslims asked the Prophet ﷺ to divide the wealth among them. In al-Baghawi's words, they asked him to divide it among them as he did with the spoils of Khaybar. Allah made clear in this verse, al-Baghawi says, that it is fai', for which they had spurred neither horse nor camel, crossed no distance, suffered no hardship and met no war.",
+            "bn": "কুরতুবী ও বাগাভী আয়াতটির প্রেক্ষাপট জানান। বনু নাযীর চলে যাওয়ার পর মুসলিমরা নবী ﷺ-এর কাছে আবেদন করেন, সম্পদটা যেন তাঁদের মধ্যে ভাগ করে দেওয়া হয়। বাগাভীর ভাষায়, তাঁরা চেয়েছিলেন, খাইবারের গনীমত যেভাবে ভাগ করেছিলেন, এটাও যেন সেভাবে ভাগ করেন। বাগাভী বলেন, এ আয়াতে আল্লাহ স্পষ্ট করে দিলেন যে এটা ফাই। এর জন্য তাঁরা ঘোড়া বা উট ছোটাননি, দীর্ঘ পথ পাড়ি দেননি, কষ্ট সহেননি, যুদ্ধের মুখেও পড়েননি।"
+          },
+          {
+            "en": "The verse then says where the wealth went. Al-Baghawi and al-Qurtubi both conclude that Allah made Banu an-Nadir's wealth the Prophet's ﷺ alone, to place where he wished. At-Tabari draws it from the closing clause: as Allah gave Muhammad ﷺ power over Banu an-Nadir, what came to him by terms, without horse or camel, was his alone, to deal with as he saw fit. It reached him by treaty, at-Tabari says, not by force, which would have brought division.",
+            "bn": "এরপর আয়াত জানায়, সম্পদটা কোথায় গেল। বাগাভী ও কুরতুবী দুজনেই এই সিদ্ধান্তে পৌঁছান: আল্লাহ বনু নাযীরের সম্পদ একান্তভাবে নবী ﷺ-এর জন্য রেখেছিলেন, তিনি যেখানে চান সেখানে রাখার জন্য। তাবারী এ কথা বের করেন আয়াতের শেষাংশ থেকে। আল্লাহ যেমন মুহাম্মাদ ﷺ-কে বনু নাযীরের উপর আধিপত্য দিলেন, তেমনি সন্ধির মাধ্যমে, ঘোড়া বা উট ছাড়া যা তাঁর হাতে এল, তা কেবল তাঁরই, যেভাবে ভালো মনে করেন সেভাবে কাজে লাগানোর জন্য। তাবারী বলেন, তা তাঁর কাছে এসেছিল চুক্তির মাধ্যমে, শক্তি খাটিয়ে নয়। শক্তি খাটিয়ে নিলে তা ভাগ করতে হতো।"
+          },
+          {
+            "en": "Being his did not mean it stayed with him. Ibn Kathir says the Prophet ﷺ disposed of it as he wished and returned it to the Muslims in works of righteousness and the public good. How it was divided among the emigrants is taken up at 59:9, and who has a right in fai' generally is the work of 59:7. Al-Qurtubi adds two side details: a sword given, it is said, to Sa'd ibn Mu'adh, and two men of Banu an-Nadir who accepted Islam and so kept their wealth.",
+            "bn": "তাঁর হওয়া মানে তাঁর কাছেই আটকে থাকা নয়। ইবন কাসীর বলেন, নবী ﷺ নিজের ইচ্ছামতো তা ব্যবহার করেছেন এবং নেকির কাজে ও জনকল্যাণে তা মুসলিমদের কাছেই ফিরিয়ে দিয়েছেন। মুহাজিরদের মধ্যে তা কীভাবে ভাগ হয়েছিল, সে আলোচনা ৫৯:৯-এ। আর সাধারণভাবে ফাইয়ে কাদের হক, তা ৫৯:৭-এর বিষয়। কুরতুবী পাশাপাশি দুটি খুঁটিনাটি জানান। একটি তলোয়ার, বলা হয়, সা'দ ইবন মুআয (রাঃ)-কে দেওয়া হয়েছিল। আর বনু নাযীরের দুজন লোক ইসলাম গ্রহণ করায় নিজেদের সম্পদ রেখে দিতে পেরেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Year's Provision, Then Arms",
+          "bn": "বছরের খরচ, বাকিটা প্রস্তুতিতে"
+        },
+        "p": [
+          {
+            "en": "The clearest witness to how the Prophet ﷺ used this wealth is a report from 'Umar. Al-Qurtubi cites it from Sahih Muslim; Ibn Kathir says the Group, apart from Ibn Majah, collected it; al-Baghawi brings the longer form through al-Bukhari's chain. The article on 59:7 gives at-Tabari's summary of it. Here it is whole, in Muslim's wording (1757): 'Umar said, “The properties abandoned by Banu Nadir were the ones which Allah bestowed upon His Apostle for which no expedition was undertaken either with cavalry or camelry.”",
+            "bn": "এ সম্পদ নবী ﷺ কীভাবে ব্যবহার করেছিলেন, তার সবচেয়ে স্পষ্ট সাক্ষ্য উমর (রাঃ)-এর একটি বর্ণনা। কুরতুবী এটা উদ্ধৃত করেন সহীহ মুসলিম থেকে। ইবন কাসীর বলেন, ইবন মাজাহ ছাড়া সিহাহ সংকলকেরা সবাই এটা এনেছেন। আর বাগাভী এর দীর্ঘ রূপটি আনেন বুখারীর সনদে। ৫৯:৭-এর প্রবন্ধে তাবারীর দেওয়া এর সারকথা আছে। এখানে পুরোটা মুসলিমের ভাষায় (১৭৫৭): উমর (রাঃ) বলেন, “বনু নাযীর যে সম্পদ ফেলে গিয়েছিল, তা ছিল সেই সম্পদ যা আল্লাহ তাঁর রাসূলকে দিয়েছিলেন, যার জন্য ঘোড়া বা উট নিয়ে কোনো অভিযান চালানো হয়নি।”"
+          },
+          {
+            "en": "“These properties were particularly meant for the Prophet (ﷺ). He would meet the annual expenditure of his family from the income thereof, and would spend what remained for purchasing horses and weapons as preparation for Jihad.” In the Arabic, 'Umar repeats the verse's own phrase. What was the Prophet's alone was not hoarded: after a year's provision for his household, the rest went to readiness in Allah's cause.",
+            "bn": "“এ সম্পদ বিশেষভাবে নবী ﷺ-এর জন্য নির্দিষ্ট ছিল। এর আয় থেকে তিনি পরিবারের সারা বছরের খরচ মেটাতেন, আর যা বাকি থাকত, তা দিয়ে জিহাদের প্রস্তুতির জন্য ঘোড়া ও অস্ত্র কিনতেন।” আরবি পাঠে উমর (রাঃ) আয়াতের শব্দগুলোই হুবহু ফিরিয়ে আনেন। যা একান্ত নবী ﷺ-এর ছিল, তা তিনি জমিয়ে রাখেননি। পরিবারের এক বছরের খরচ রেখে বাকিটা গেছে আল্লাহর পথে প্রস্তুতির কাজে।"
+          },
+          {
+            "en": "The same wealth was later the subject of a long hearing before 'Umar, which al-Baghawi and Ibn Kathir report at length; it is not taken up here. Qatada, in at-Tabari, also relays a saying attributed to the Prophet ﷺ on how the wealth of towns is ruled, introduced only with the words it was mentioned to us. It comes without a connected chain and with no grading, so it is noted here and nothing is built on it.",
+            "bn": "পরে এই সম্পদ নিয়েই উমর (রাঃ)-এর সামনে দীর্ঘ এক শুনানি হয়েছিল, বাগাভী ও ইবন কাসীর যা বিস্তারিত বর্ণনা করেন। এখানে তা তোলা হচ্ছে না। তাবারীতে কাতাদাও নবী ﷺ-এর নামে একটি কথা বর্ণনা করেন, জনপদের সম্পদের বিধান নিয়ে। তবে তা শুরু হয় শুধু 'আমাদের কাছে উল্লেখ করা হয়েছে' কথাটি দিয়ে। এর কোনো অবিচ্ছিন্ন সনদ নেই, কোনো মানও নির্ধারিত নেই। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Power Over Whom He Wills",
+          "bn": "যার উপর চান, আধিপত্য দেন"
+        },
+        "p": [
+          {
+            "en": "Wa lakinna Allaha yusallitu rusulahu 'ala man yasha': but Allah gives His messengers power over whom He wills. The verse began with His Messenger, singular, and here says His messengers, plural, so the sentence reaches beyond this one event. Al-Muyassar reads it as power over whom He wills of His enemies, who then yield to them without fighting. Al-Qurtubi likewise glosses whom He wills as of His enemies.",
+            "bn": "ওয়ালাকিন্নাল্লাহা ইউসাল্লিতু রুসুলাহু আলা মাই ইয়াশা: বরং আল্লাহ তাঁর রাসূলদের যার উপর চান আধিপত্য দেন। আয়াত শুরু হয়েছিল একবচনে, তাঁর রাসূল। এখানে এসে বলা হলো বহুবচনে, তাঁর রাসূলগণ। ফলে বাক্যটি এই একটি ঘটনার গণ্ডি ছাড়িয়ে যায়। মুয়াসসার এর অর্থ করেন, তাঁর শত্রুদের মধ্যে যার উপর তিনি চান, আর তারা যুদ্ধ ছাড়াই রাসূলদের কাছে নতি স্বীকার করে। কুরতুবীও 'যার উপর চান' কথাটির ব্যাখ্যা দেন, তাঁর শত্রুদের মধ্যে।"
+          },
+          {
+            "en": "Mujahid, as at-Tabari and al-Qurtubi report him, hears in the verse a reminder: Allah tells them that He helped them without mounts and without equipment. As-Sa'di links the two halves of the verse. The wealth came because Allah cast terror into their hearts, he says, and that is why the verse goes on to say that Allah gives His messengers power. The believers' part was to walk a short way. The outcome was in Allah's hand.",
+            "bn": "তাবারী ও কুরতুবী মুজাহিদের যে কথা বর্ণনা করেন, তাতে তিনি আয়াতের মধ্যে একটা স্মরণ করিয়ে দেওয়া শুনতে পান: আল্লাহ তাদের জানাচ্ছেন, বাহন আর অস্ত্রশস্ত্র ছাড়াই তিনি তাদের সাহায্য করেছেন। সা'দী আয়াতের দুই অংশকে জুড়ে দেন। তাঁর কথায়, সম্পদটা এসেছিল কারণ আল্লাহ তাদের অন্তরে ত্রাস ঢেলে দিয়েছিলেন, আর সে কারণেই আয়াত এরপর বলে যে আল্লাহ তাঁর রাসূলদের আধিপত্য দেন। মুমিনদের ভাগে ছিল অল্প একটু পথ হাঁটা। পরিণামটা ছিল আল্লাহর হাতে।"
+          },
+          {
+            "en": "Wa Allahu 'ala kulli shay'in qadir: and Allah has power over all things. Ibn Kathir: He is all-powerful, not overcome and not resisted; He is the Subduer of everything. As-Sa'di: it belongs to the completeness of His power that nothing which would hold out against Him can do so, and nothing strong can be mighty apart from Him. At-Tabari closes his reading with the same clause: nothing He wills is beyond Him, and by that power He gave His Prophet ﷺ authority over Banu an-Nadir's wealth.",
+            "bn": "ওয়াল্লাহু আলা কুল্লি শাইয়িন কাদীর: আর আল্লাহ সব কিছুর উপর ক্ষমতাবান। ইবন কাসীর বলেন, তিনি সর্বশক্তিমান। কেউ তাঁকে পরাস্ত করতে পারে না, কেউ তাঁকে ঠেকাতেও পারে না। তিনি সব কিছুর উপর প্রবল। সা'দী বলেন, তাঁর ক্ষমতা পূর্ণ বলেই কেউ তাঁকে রুখে দাঁড়াতে পারে না, আর তাঁকে বাদ দিয়ে কোনো শক্তিধর নিজের জোরে টিকে থাকতে পারে না। তাবারী আয়াতের ব্যাখ্যা শেষ করেন এই অংশ দিয়েই: তিনি যা চান, তার কোনোটাই তাঁর সাধ্যের বাইরে নয়। সেই ক্ষমতাতেই তিনি তাঁর নবী ﷺ-কে বনু নাযীরের সম্পদের উপর আধিপত্য দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Never Ridden For",
+          "bn": "যার জন্য ঘোড়া ছোটাতে হয়নি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what befell one tribe, Banu an-Nadir, in Madinah, as the sources report it, and the ruling on one kind of wealth in the Prophet's ﷺ lifetime. It licenses nothing against Jews as a people or against any living person or community, as the reflection on 59:2 already says. Nor is it a charter for any present-day claim on land, property or a state's treasury.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে মদীনার একটি গোত্র, বনু নাযীরের উপর যা ঘটেছিল, সূত্রগুলো যেভাবে বর্ণনা করে। আর বর্ণনা করে নবী ﷺ-এর জীবদ্দশায় এক ধরনের সম্পদের বিধান। ইহুদিদের একটি জাতি হিসেবে, কিংবা আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে, এ আয়াত কোনো কিছুর অনুমতি দেয় না। ৫৯:২-এর আলোচনায় কথাটা আগেই বলা হয়েছে। আজকের দিনে কোনো ভূমি, সম্পত্তি বা রাষ্ট্রীয় কোষাগারের উপর দাবি তোলার সনদও এটা নয়।"
+          },
+          {
+            "en": "What a reader can carry is nearer home. The verse separates what was won by effort from what was simply given, and the believers who asked for a share are told which kind this was. Most of what any of us holds was never ridden for: the body we woke in, the faith we were raised on, a door that opened before we reached it. The question the verse leaves is whether we count such things as our earnings, and whether we spend them where the Giver directs.",
+            "bn": "পাঠকের জন্য আসল শিক্ষাটা নিজের ঘরের কাছেই। আয়াতটি আলাদা করে দেয় খেটে অর্জন করা জিনিস আর এমনি দেওয়া জিনিসকে। যাঁরা ভাগ চেয়েছিলেন, তাঁদের জানিয়ে দেওয়া হলো, এটা দ্বিতীয় ধরনের। আমাদের প্রত্যেকের হাতে যা আছে, তার বেশিরভাগের জন্যই কখনো ঘোড়া ছোটাতে হয়নি। যে শরীরে আজ সকালে জেগে উঠেছি, যে ঈমানের মধ্যে বড় হয়েছি, পৌঁছানোর আগেই খুলে যাওয়া কোনো দরজা। আয়াত প্রশ্ন রেখে যায়: এগুলোকে কি আমরা নিজের রোজগার বলে ধরি? আর যিনি দিয়েছেন, তাঁর দেখানো পথে কি খরচ করি?"
+          }
+        ]
+      }
+    ]
+  },
   "59:7": {
     "sections": [
       {

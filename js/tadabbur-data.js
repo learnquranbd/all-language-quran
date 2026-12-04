@@ -39351,6 +39351,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Words spoken in anger can carry a heavy price; when you wrong someone close, take the way back Allah has set, as far as you are able, and count keeping it as faith.",
     "lessonBn": "রাগের মাথায় বলা কথার দাম অনেক ভারী হতে পারে। কাছের কারও উপর অন্যায় করলে সাধ্যমতো আল্লাহর ঠিক করে দেওয়া পথে ফিরে আসুন, আর সেই পথ মেনে চলাকে ঈমানের অংশ বলে জানুন।"
+  },
+  "59:6": {
+    "reflectionEn": "Some wealth reaches the believers through marching, effort and risk. This verse speaks of wealth that did not. Allah says He returned it to His Messenger from them, and you spurred for it neither horse nor camel. The verb chosen is one of return, as if the property had come back to where it belonged. Then the reason is named: Allah gives His messengers power over whom He wills, and He has power over all things. No one could claim it by his own exertion, so it was placed where Allah directed. The verse leaves me a question. How much of what I hold did I ever ride out for? My health, my faith, a door that opened before I knocked. Do I count these as earnings, or as gifts?",
+    "reflectionBn": "কিছু সম্পদ মুমিনদের হাতে আসে অভিযান, পরিশ্রম আর ঝুঁকির পথ ধরে। এ আয়াত বলছে এমন সম্পদের কথা, যা সেভাবে আসেনি। আল্লাহ বলছেন, তিনি তা তাদের কাছ থেকে তাঁর রাসূলের দিকে ফিরিয়ে দিয়েছেন, আর তোমরা এর জন্য না ঘোড়া ছুটিয়েছ, না উট। এখানে বেছে নেওয়া ক্রিয়াটির মানে ফেরত আসা, যেন সম্পদটা নিজের আসল জায়গায় ফিরে গেল। তারপর কারণটাও বলে দেওয়া হলো: আল্লাহ তাঁর রাসূলদের যার উপর চান আধিপত্য দেন, আর তিনি সব কিছুর উপর ক্ষমতাবান। নিজের খাটুনির জোরে কেউ এর দাবি করতে পারত না, তাই তা গেল আল্লাহ যেখানে রাখতে বললেন সেখানে। আয়াতটি আমার সামনে একটা প্রশ্ন রেখে যায়। আমার হাতে যা আছে, তার কতটুকুর জন্য আমি সত্যিই ঘোড়া ছুটিয়েছি? আমার সুস্থতা, আমার ঈমান, কড়া নাড়ার আগেই খুলে যাওয়া কোনো দরজা। এগুলোকে আমি নিজের রোজগার ভাবি, নাকি দান?",
+    "pointsEn": [
+      "What in my life came to me without my riding out for it, and when did I last thank Allah for it by name?",
+      "When something comes easily, do I credit my own cleverness before I credit the One who gives power over whom He wills?",
+      "Have I ever demanded a share in something I did not labour for, only because others were receiving theirs?",
+      "If Allah has placed something in my hands without effort of mine, do I spend it where He directs, or only where I like?",
+      "Which obstacle have I been treating as unbeatable, as if Allah did not have power over all things?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে কোন জিনিসটা এসেছে আমার কোনো দৌড়ঝাঁপ ছাড়াই? শেষ কবে আমি নাম ধরে সেটার জন্য আল্লাহর শুকরিয়া আদায় করেছি?",
+      "কোনো কিছু সহজে হাতে এলে আমি কি আগে নিজের বুদ্ধির বাহবা দিই, তারপর মনে পড়ে তাঁকে, যিনি যার উপর চান আধিপত্য দেন?",
+      "যার জন্য আমি খাটিনি, শুধু অন্যরা ভাগ পাচ্ছে বলে তাতে কি কখনো নিজের ভাগ দাবি করেছি?",
+      "আমার কোনো চেষ্টা ছাড়াই আল্লাহ যা আমার হাতে দিয়েছেন, তা কি আমি তাঁর দেখানো পথে খরচ করি, নাকি শুধু নিজের পছন্দমতো?",
+      "কোন বাধাকে আমি অজেয় ভেবে বসে আছি, যেন আল্লাহ সব কিছুর উপর ক্ষমতাবান নন?"
+    ],
+    "lessonEn": "Count what reached you without your striving as Allah's gift, not your own earnings, and spend it where He directs rather than where your wants lead.",
+    "lessonBn": "নিজের চেষ্টা ছাড়া যা আপনার হাতে এসেছে, তাকে নিজের রোজগার নয়, আল্লাহর দান বলে গণ্য করুন, আর তা খরচ করুন তাঁর দেখানো পথে, নিজের খেয়ালখুশিমতো নয়।"
   }
 };
 
