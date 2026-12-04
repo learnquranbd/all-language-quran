@@ -42243,6 +42243,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The shares of inheritance are Allah's own limits: keep them whole, without trick or quiet adjustment, and the promise is lasting gardens and the great winning.",
     "lessonBn": "মীরাসের অংশগুলো আল্লাহর নিজের টানা সীমা। কোনো কৌশল বা চুপিচুপি রদবদল ছাড়া সেগুলো পুরোপুরি মেনে চলুন, তার ওয়াদা চিরস্থায়ী বাগান আর মহাসাফল্য।"
+  },
+  "4:10": {
+    "reflectionEn": "The verse speaks in the present tense: they are eating fire into their bellies. The meal looks like comfort, a roof, a little extra at the table. In many families the wealth of a child who has lost a parent sits undivided and unwritten, spent a little here and a little there, and nobody objects, because the owner is too young to know what is his. The orphan cannot check the accounts. Allah can, and the verse sets that silence against a Blaze. It also leaves the honest guardian's fair use outside the threat, for the word is unjustly. So the question is not whether I ever touch what I hold in trust. It is whether I could open every line of it to that child once they are grown.",
+    "reflectionBn": "আয়াতটি কথা বলে বর্তমান কালে: তারা নিজেদের পেটে আগুন খাচ্ছে। খাবারটা দেখতে আরামের মতো, মাথার উপর ছাদ, দস্তরখানে একটু বাড়তি কিছু। অনেক পরিবারে বাবা বা মা হারানো শিশুর সম্পদ পড়ে থাকে, ভাগ হয় না, কোথাও লেখাও থাকে না। এখান থেকে একটু, ওখান থেকে একটু খরচ হয়ে যায়। কেউ আপত্তি তোলে না, কারণ মালিক এখনো এত ছোট যে নিজের পাওনাই বোঝে না। এতিম হিসাব মিলিয়ে দেখতে পারে না, কিন্তু আল্লাহ পারেন। এই নীরবতার উল্টো দিকে আয়াত দাঁড় করিয়েছে জ্বলন্ত আগুন। আবার সৎ অভিভাবকের ন্যায্য ব্যবহারকে আয়াত এই হুমকির বাইরে রেখেছে, কারণ শব্দটা হলো ‘অন্যায়ভাবে’। তাই প্রশ্নটা এই নয় যে আমানতের কিছু আমি কখনো ছুঁই কি না। প্রশ্ন হলো, শিশুটি বড় হলে তার সামনে প্রতিটি হিসাবের পাতা খুলে দিতে পারব তো?",
+    "pointsEn": [
+      "Is anything in my care, money, land or a share of an estate, owned by someone too young or too weak to ask for it?",
+      "If an estate in my family is still waiting to be divided, what exactly am I waiting for?",
+      "Could I hand every account I keep for another person to them and let them read each line?",
+      "When shared family wealth pays for a custom or a gathering, have I asked whose share it is coming out of?",
+      "Who around me has lost a parent, and what would being fair to them look like this month?"
+    ],
+    "pointsBn": [
+      "আমার দায়িত্বে কি এমন কিছু আছে, টাকা, জমি বা মিরাসের অংশ, যার মালিক এত ছোট বা এত দুর্বল যে নিজে চাইতেও পারে না?",
+      "আমাদের পরিবারে কোনো মিরাস যদি এখনো ভাগের অপেক্ষায় থাকে, তবে আমি আসলে কিসের অপেক্ষা করছি?",
+      "অন্যের হয়ে যে হিসাব রাখি, তার পুরোটা কি তার হাতে তুলে দিয়ে প্রতিটি লাইন পড়তে দিতে পারব?",
+      "পরিবারের যৌথ সম্পদ থেকে যখন কোনো রসম বা অনুষ্ঠানের খরচ হয়, আমি কি জিজ্ঞেস করেছি টাকাটা কার ভাগ থেকে যাচ্ছে?",
+      "আমার আশপাশে কে বাবা বা মাকে হারিয়েছে? এ মাসে তার প্রতি ইনসাফ করা দেখতে কেমন হবে?"
+    ],
+    "lessonEn": "An orphan's wealth is a trust, not a supply; taking it unjustly is eating fire, so keep their share whole, divide estates fairly, and account for every coin.",
+    "lessonBn": "এতিমের সম্পদ আমানত, ভোগের ভান্ডার নয়। অন্যায়ভাবে তা নেওয়া মানে আগুন খাওয়া। তাই তার অংশ অক্ষত রাখুন, মিরাস ন্যায্যভাবে ভাগ করুন, আর প্রতিটি পয়সার হিসাব দিন।"
   }
 };
 

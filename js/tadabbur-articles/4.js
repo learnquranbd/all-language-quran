@@ -327,6 +327,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Orphan Laws Turn",
+          "bn": "এতিমের বিধানে মোড় বদল"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina ya'kuluna amwala al-yatama zulman innama ya'kuluna fi butunihim naran wa-sa-yaslawna sa'ira: those who consume the wealth of orphans unjustly are only eating fire into their bellies, and they will roast in a Blaze. The opening of Surah an-Nisa has been giving instructions: hand orphans their property, test them before releasing it, give men and women their shares, provide for relatives at the division, and in 4:9 let guardians fear for other people's children as they would for their own. Here instruction turns into warning.",
+            "bn": "ইন্নাল্লাযীনা ইয়া'কুলূনা আমওয়ালাল ইয়াতামা যুলমান ইন্নামা ইয়া'কুলূনা ফী বুতূনিহিম নারান ওয়া সাইয়াসলাওনা সাঈরা: যারা অন্যায়ভাবে এতিমদের সম্পদ খায়, তারা আসলে নিজেদের পেটে আগুনই খায়, আর অচিরেই তারা জ্বলন্ত আগুনে দগ্ধ হবে। সূরা নিসার শুরু থেকে একের পর এক নির্দেশ আসছিল। এতিমদের সম্পদ তাদের হাতে দাও, দেওয়ার আগে তাদের যাচাই করো, পুরুষ ও নারী দুজনকেই তাদের অংশ দাও, বণ্টনের সময় আত্মীয়দের কিছু দাও। ৪:৯ আয়াতে অভিভাবকদের বলা হয়েছে, নিজের সন্তানের জন্য যেমন ভয় হয়, অন্যের সন্তানের জন্যও তেমন ভয় রাখো। এখানে এসে নির্দেশ বদলে যায় সতর্কবাণীতে।"
+          },
+          {
+            "en": "As-Sa'di names the turn: having commanded them, Allah rebuked them for consuming orphans' wealth and threatened it with the severest punishment. Ibn Kathir opens the verse with the words 'then He informed them' that whoever eats an orphan's wealth unjustly eats fire into his belly. Ma'arif al-Qur'an steps back to note that the whole first section of the surah concerns orphans: guarding their property, giving their inherited shares, and forbidding its hasty use or the lowering of orphan girls' dowers. In this verse the section reaches its sharpest sentence.",
+            "bn": "সা'দী এই মোড়টা চিনিয়ে দেন। নির্দেশ দেওয়ার পর আল্লাহ এতিমের সম্পদ খাওয়া থেকে তাদের ধমক দিলেন, আর এর জন্য কঠিনতম শাস্তির হুমকি দিলেন। ইবন কাসীর আয়াতটি শুরু করেন এই কথায়: তারপর আল্লাহ তাদের জানিয়ে দিলেন, যে অন্যায়ভাবে এতিমের সম্পদ খায়, সে নিজের পেটে আগুন খায়। মাআরিফুল কুরআন একটু দূর থেকে দেখে বলে, সূরার পুরো প্রথম অংশটাই এতিমদের নিয়ে। তাদের সম্পদ রক্ষা করা, মিরাসে তাদের অংশ বুঝিয়ে দেওয়া, তাড়াহুড়ো করে তা খরচ করা নিষেধ, এতিম মেয়েদের মোহর কমিয়ে দেওয়াও নিষেধ। এই আয়াতে এসে অংশটি তার সবচেয়ে কঠিন বাক্যে পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unjustly, and Who Is Meant",
+          "bn": "অন্যায়ভাবে: কারা উদ্দেশ্য"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reports that the majority take the verse to mean executors and guardians who consume from an orphan's wealth what was not permitted to them. He and al-Baghawi also relay from Muqatil b. Hayyan, without a chain, that it came down about a man of Ghatafan, Marthad b. Zayd, who had charge of his young orphaned nephew's wealth; al-Qurtubi opens it with 'it is reported', and nothing here rests on it. A second view comes from Ibn Zayd: at-Tabari records him quoting his father that the verse is about the idolaters, who gave orphans no inheritance and consumed their wealth.",
+            "bn": "কুরতুবী জানান, অধিকাংশ আলেমের মতে আয়াতের লক্ষ্য সেই অসি আর অভিভাবকেরা, যারা এতিমের সম্পদ থেকে এমন কিছু খায় যা তাদের জন্য বৈধ করা হয়নি। তিনি এবং বাগাভী মুকাতিল ইবন হাইয়ানের সূত্রে, কোনো সনদ ছাড়া, আরেকটি কথা আনেন। গাতফান গোত্রের মারসাদ ইবন যায়দ নামের এক লোক তার ছোট এতিম ভাতিজার সম্পদের দায়িত্বে ছিল, আয়াতটি নাকি তাকে নিয়ে নাযিল হয়। কুরতুবী বর্ণনাটি শুরু করেন 'বর্ণিত আছে' বলে, আর এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। দ্বিতীয় মতটি ইবন যায়দের। তাবারী লিখেছেন, ইবন যায়দ তাঁর বাবার কথা উদ্ধৃত করেছেন: আয়াতটি মুশরিকদের নিয়ে, যারা এতিমদের মিরাস দিত না এবং তাদের সম্পদ খেয়ে ফেলত।"
+          },
+          {
+            "en": "Al-Qurtubi gives Ibn Zayd's view in a slightly different form: the disbelievers who gave no inheritance to women or to the young. So the two views differ over whom the verse first faced: guardians holding an orphan's wealth in trust, or a custom of shutting women and children out of inheritance, the custom that 4:7 sets aside with a share for both men and women. Al-Qurtubi gives both, and the article leaves them side by side. Either way, the charge rests on one word, zulman. At-Tabari glosses it 'without right', and al-Baghawi 'unlawfully, without right'.",
+            "bn": "কুরতুবী ইবন যায়দের মতটি একটু ভিন্নভাবে আনেন: সেই কাফেরেরা, যারা নারী আর শিশুদের মিরাস দিত না। তাহলে দুই মতের পার্থক্য এখানে: আয়াতটি প্রথমে কাদের সামনে দাঁড়িয়েছিল? আমানত হিসেবে এতিমের সম্পদ হাতে রাখা অভিভাবকদের সামনে, নাকি নারী ও শিশুকে মিরাস থেকে বাদ দেওয়ার সেই প্রথার সামনে, যা ৪:৭ আয়াত পুরুষ ও নারী দুজনের জন্য অংশ নির্ধারণ করে বাতিল করেছে? কুরতুবী দুটোই এনেছেন, এ লেখাও দুটোকে পাশাপাশি রেখে দেয়। যেভাবেই পড়ুন, অভিযোগের ভার একটি শব্দের উপর: যুলমান। তাবারী এর ব্যাখ্যা করেন 'অধিকার ছাড়া', আর বাগাভী বলেন 'হারামভাবে, অধিকার ছাড়া'।"
+          },
+          {
+            "en": "As-Sa'di draws out what the word leaves outside. With 'unjustly', he says, the verse excludes what came before: the permission for a poor guardian to eat according to what is fitting, given in 4:6, and the permission to mix the orphans' food with one's own, given in 2:220. The threat is not aimed at the household that feeds an orphan from one shared pot, nor at the needy guardian who takes a fair due. The Muyassar names its target plainly: those who transgress against orphans' wealth and take it without right.",
+            "bn": "সা'দী দেখান, এই শব্দ কোন জিনিসকে হুমকির বাইরে রাখে। তাঁর মতে 'অন্যায়ভাবে' শর্তটি আগে আসা দুটি অনুমতিকে আলাদা করে দেয়। একটি ৪:৬ আয়াতের, যেখানে গরিব অভিভাবককে ন্যায়সঙ্গতভাবে খাওয়ার অনুমতি দেওয়া হয়েছে। অন্যটি ২:২২০ আয়াতের, যেখানে এতিমদের খাবার নিজেদের খাবারের সঙ্গে মিলিয়ে নেওয়ার অনুমতি আছে। তাই যে পরিবার এক হাঁড়ি থেকে এতিমকেও খাওয়ায়, কিংবা যে অভাবী অভিভাবক ন্যায্য পারিশ্রমিক নেয়, হুমকিটা তাদের দিকে নয়। মুয়াসসার লক্ষ্যটা সোজা ভাষায় বলে দেয়: যারা এতিমদের সম্পদে সীমা লঙ্ঘন করে আর অধিকার ছাড়াই তা নিয়ে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Eating, Why Bellies",
+          "bn": "খাওয়া কেন, পেট কেন"
+        },
+        "p": [
+          {
+            "en": "The verb is ya'kuluna, they eat. Al-Qurtubi explains that taking wealth in every form is called eating because eating is the purpose behind it, and most things are used up through it. Ma'arif al-Qur'an makes the same point for practice: using an orphan's property in any manner, eating, drinking, spending or putting it to use, falls under the word. It adds that donations given for orphans to religious schools and orphanages must be spent on them, and that failing to spend them so is itself a form of eating an orphan's wealth.",
+            "bn": "ক্রিয়াটি ইয়া'কুলূন, তারা খায়। কুরতুবী বলেন, যেকোনো উপায়ে সম্পদ নেওয়াকেই 'খাওয়া' বলা হয়েছে, কারণ সম্পদ নেওয়ার আসল উদ্দেশ্য খাওয়া, আর বেশির ভাগ জিনিস খাওয়ার মধ্য দিয়েই শেষ হয়। মাআরিফুল কুরআন কথাটা বাস্তব জীবনে নামিয়ে আনে। এতিমের সম্পদ যেভাবেই ব্যবহার করা হোক, খাওয়া, পান করা, খরচ করা বা কাজে লাগানো, সবই এ শব্দের ভেতরে পড়ে। সে আরও বলে, মাদরাসা আর এতিমখানায় এতিমদের জন্য যে দান আসে, তা তাদের পেছনেই খরচ করতে হবে। তা না করাও এক ধরনের এতিমের সম্পদ খাওয়া।"
+          },
+          {
+            "en": "Then the verse names the belly. Al-Qurtubi says bellies are singled out to lay bare these people's deficiency and to shame them with the opposite of noble character. A person who would never steal in the open may still let a child's share drift into the household budget, and the verse names where it ends. The same verb also returns inside one sentence: ya'kuluna amwala, they eat wealth, then innama ya'kuluna naran, they eat only fire. One verb holds the meal and the fire together.",
+            "bn": "তারপর আয়াত পেটের কথা বলে। কুরতুবী বলেন, পেটকে আলাদা করে উল্লেখ করা হয়েছে তাদের হীনতা খুলে দেখাতে, আর উত্তম চরিত্রের ঠিক উল্টোটা দিয়ে তাদের লজ্জা দিতে। যে লোক প্রকাশ্যে কখনো চুরি করবে না, সে-ও হয়তো শিশুর পাওনাটা আস্তে আস্তে সংসারের খরচে মিশে যেতে দেয়। সম্পদটা শেষে কোথায় গিয়ে পৌঁছায়, আয়াত সেই জায়গার নাম নেয়। একই বাক্যে ক্রিয়াটি দুবার আসে। ইয়া'কুলূনা আমওয়াল, তারা সম্পদ খায়। তারপর ইন্নামা ইয়া'কুলূনা নারা, তারা আগুন ছাড়া কিছুই খায় না। একটি শব্দই খাবার আর আগুনকে এক সুতায় বেঁধে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fire in Name or in Fact",
+          "bn": "আগুন: নামে, না বাস্তবে"
+        },
+        "p": [
+          {
+            "en": "What does it mean to eat fire? At-Tabari answers that they eat the fire of Jahannam on the Day of Resurrection, because they ate the orphans' wealth unjustly in this world. Ibn Kathir says the same: when they consume an orphan's wealth without cause, they are consuming fire that will blaze in their bellies on the Day of Resurrection. The Muyassar agrees. Al-Baghawi frames it as news of the outcome: the verse tells what their eating leads to, its end being exactly so.",
+            "bn": "আগুন খাওয়ার মানে কী? তাবারীর উত্তর: দুনিয়ায় তারা অন্যায়ভাবে এতিমদের সম্পদ খেয়েছে, তাই কিয়ামতের দিন তারা জাহান্নামের আগুন খাবে। ইবন কাসীরও একই কথা বলেন। কোনো কারণ ছাড়া এতিমের সম্পদ খাওয়া মানে এমন আগুন খাওয়া, যা কিয়ামতের দিন তাদের পেটে দাউদাউ করে জ্বলবে। মুয়াসসারও একমত। বাগাভী বিষয়টি দেখেন পরিণামের খবর হিসেবে। আয়াত জানিয়ে দিচ্ছে তাদের এই খাওয়া শেষে কোথায় গিয়ে দাঁড়াবে, তার পরিণতি ঠিক এমনই হবে।"
+          },
+          {
+            "en": "Al-Qurtubi gives a reason from language. The eaten thing is called fire after what it turns into, as when the young man in prison says in 12:36, 'I saw myself pressing wine', meaning grapes. He then records a second reading under 'it is said': fire here means the unlawful, because the unlawful makes the Fire due, so Allah called it by that name. As-Sa'di reads the words more directly: what they consumed is a fire blazing in their insides, and they are the ones who put it into their own bellies.",
+            "bn": "কুরতুবী ভাষার দিক থেকে একটা কারণ দেখান। যে জিনিস খাওয়া হচ্ছে, তা শেষে যা হয়ে দাঁড়াবে সেই নামে তাকে ডাকা হয়েছে। যেমন ১২:৩৬ আয়াতে কারাগারের যুবক বলে, 'আমি দেখলাম আমি মদ নিংড়াচ্ছি', অথচ সে নিংড়াচ্ছিল আঙুর। এরপর তিনি 'বলা হয়' কথাটি দিয়ে আরেকটি ব্যাখ্যা আনেন: এখানে আগুন মানে হারাম। হারাম আগুনকে অবধারিত করে, তাই আল্লাহ হারামকে আগুনের নামেই ডেকেছেন। সা'দী কথাটা আরও সরাসরি পড়েন। তারা যা খেয়েছে তা-ই আগুন, যা তাদের ভেতরে জ্বলছে, আর নিজেদের পেটে সেই আগুন তারা নিজেরাই ঢুকিয়েছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets out the difference openly. Many commentators, it says, take the words as a metaphor: eating the orphan's wealth is like stuffing the stomach with fire, because that is where it leads. Others, whom it calls people of deeper insight, deny any figure of speech: what is eaten unjustly is in reality fire, though it does not look like fire now. Its illustration is a matchbox, harmless in the hand until struck, or arsenic, harmless to handle until swallowed. It points to 18:49, where people find what they did present before them.",
+            "bn": "মাআরিফুল কুরআন মতপার্থক্যটা খোলাখুলি সামনে আনে। তার ভাষ্যে, অনেক তাফসীরকার কথাটাকে রূপক ধরেন: এতিমের সম্পদ খাওয়া যেন পেটে আগুন ঠাসা, কারণ শেষ পর্যন্ত এর পরিণতি সেটাই। আরেক দল, যাদের সে গভীর অন্তর্দৃষ্টির মানুষ বলে, এখানে কোনো রূপক মানেন না। তাঁদের মতে অন্যায়ভাবে খাওয়া সম্পদ বাস্তবেই আগুন, যদিও এখন তা আগুনের মতো দেখায় না। এর উদাহরণ সে দেয় দিয়াশলাইয়ের বাক্স দিয়ে, যা ঘষা না দেওয়া পর্যন্ত হাতে নিরীহ। কিংবা সেঁকো বিষ, যা গিলে না ফেলা পর্যন্ত ছুঁলেও ক্ষতি করে না। সে ১৮:৪৯ আয়াতের দিকে ইঙ্গিত করে, যেখানে মানুষ নিজেদের কৃতকর্ম সামনে হাজির পাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Roasting in a Kindled Blaze",
+          "bn": "উসকে দেওয়া আগুনে দগ্ধ"
+        },
+        "p": [
+          {
+            "en": "Wa-sa-yaslawna sa'ira. At-Tabari derives the verb from sala, warming oneself at a fire, and notes that Arabic then stretched it to anyone who takes on something hard directly, such as war or a quarrel, citing a poet who did not light a war yet roasts in its heat today. Sa'ir, he says, is the fierce heat of Jahannam; the word means kindled, and his proof is 81:12, wa-idha al-jahimu su''irat, when Hell is set ablaze. Al-Qurtubi defines the sa'ir as blazing embers, and as-Sa'di calls it a burning fire that is kept alight.",
+            "bn": "ওয়া সাইয়াসলাওনা সাঈরা। তাবারী ক্রিয়াটির মূল দেখান 'সালা' শব্দে, যার অর্থ আগুনের পাশে বসে গা গরম করা। পরে আরবরা শব্দটা ব্যবহার করতে শুরু করে এমন যেকোনো লোকের বেলায়, যে নিজে কোনো কঠিন বিষয়ে জড়িয়ে পড়ে, যেমন যুদ্ধ বা ঝগড়া। এর সাক্ষী হিসেবে তিনি এক কবির পঙ্‌ক্তি আনেন, যে যুদ্ধের আগুন জ্বালায়নি, অথচ আজ তার আঁচে পুড়ছে। তাবারীর মতে সাঈর হলো জাহান্নামের প্রচণ্ড তাপ, শব্দটির অর্থ উসকে দেওয়া আগুন। তাঁর প্রমাণ ৮১:১২ আয়াত: ওয়া ইযাল জাহীমু সুইরাত, যখন জাহান্নামকে প্রজ্বলিত করা হবে। কুরতুবী সাঈরের অর্থ বলেন জ্বলন্ত অঙ্গার, আর সা'দী বলেন দহনকারী আগুন, যা জ্বালিয়ে রাখা হয়।"
+          },
+          {
+            "en": "The readers differ over the first letter. At-Tabari reports that most readers of Medina and Iraq read wa-sa-yaslawna, they will roast, while some of Mecca and Kufa read wa-sa-yuslawna, they will be burned, from the phrase for a roasted sheep. Al-Baghawi names Ibn 'Amir and Abu Bakr for the second reading; al-Qurtubi names Ibn 'Amir and 'Asim in one transmission, and adds Abu Haywa's yusallawna, for being burned again and again, pointing to 69:31. At-Tabari prefers the first reading, since all readers open the letter in 92:15, and 37:163 points the same way.",
+            "bn": "প্রথম অক্ষরটি নিয়ে কারীদের মধ্যে ভিন্নতা আছে। তাবারী জানান, মদীনা ও ইরাকের অধিকাংশ কারী পড়েছেন ওয়া সাইয়াসলাওনা, অর্থাৎ তারা দগ্ধ হবে। মক্কা ও কূফার কয়েকজন পড়েছেন ওয়া সাইউসলাওনা, অর্থাৎ তাদের পোড়ানো হবে। এটা এসেছে ঝলসানো ছাগলের আরবি নাম থেকে। বাগাভী দ্বিতীয় পাঠের জন্য ইবন আমির ও আবূ বকরের নাম নেন। কুরতুবী নাম নেন ইবন আমির এবং এক বর্ণনায় আসিমের। তিনি আবূ হাইওয়ার পাঠ ইউসাল্লাওনাও আনেন, যার অর্থ বারবার পোড়ানো, আর ৬৯:৩১ আয়াতের দিকে ইঙ্গিত করেন। তাবারী প্রথম পাঠটিকে অগ্রাধিকার দেন। কারণ ৯২:১৫ আয়াতে সব কারীই অক্ষরটি যবর দিয়ে পড়েছেন, আর ৩৭:১৬৩ আয়াতও একই দিকে ইঙ্গিত দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Among the Seven Ruinous Sins",
+          "bn": "সাত ধ্বংসকারী গুনাহের একটি"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari (2766) records from Abu Hurayra that the Prophet ﷺ said, \"Avoid the seven great destructive sins.\" The people enquire, \"O Allah's Messenger! What are they?\" He said, \"To join others in worship along with Allah, to practice sorcery, to kill the life which Allah has forbidden except for a just cause, (according to Islamic law), to eat up Riba (usury), to eat up an orphan's wealth, to give back to the enemy and fleeing from the battlefield at the time of fighting, and to accuse chaste women, who never even think of anything touching chastity and are good believers.\" Muslim records it too (89).",
+            "bn": "বুখারী (২৭৬৬) আবূ হুরাইরা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"তোমরা সাতটি ধ্বংসকারী গুনাহ থেকে বেঁচে থাকো।\" সাহাবিরা জিজ্ঞেস করলেন, \"হে আল্লাহর রাসূল, সেগুলো কী?\" তিনি বললেন: \"আল্লাহর সঙ্গে শিরক করা, জাদু করা, আল্লাহ যে প্রাণ হারাম করেছেন ন্যায্য কারণ ছাড়া তাকে হত্যা করা, সুদ খাওয়া, এতিমের সম্পদ খাওয়া, যুদ্ধের দিন পিঠ দেখিয়ে পালানো, আর সতী, সরলমনা, মুমিন নারীদের নামে অপবাদ দেওয়া।\" মুসলিমও (৮৯) হাদীসটি বর্ণনা করেছেন।"
+          },
+          {
+            "en": "The narration is general and is not attached to this verse, but Ibn Kathir places it here, and al-Qurtubi joins them. The Book and the Sunnah together, he concludes, show that consuming an orphan's wealth is one of the major sins. As-Sa'di goes further: this, he says, is the greatest threat that has come concerning any sin. It shows how ugly and shameful the deed is, that it makes entry into the Fire due, and so that it is among the greatest of the major sins.",
+            "bn": "হাদীসটি সাধারণ, এ আয়াতের সঙ্গে সরাসরি যুক্ত নয়। তবু ইবন কাসীর এটি এখানে এনেছেন, আর কুরতুবী দুটোকে একসঙ্গে মিলিয়েছেন। তাঁর সিদ্ধান্ত: কুরআন ও সুন্নাহ মিলে দেখায় যে এতিমের সম্পদ খাওয়া কবীরা গুনাহগুলোর একটি। সা'দী আরও এক ধাপ এগিয়ে যান। তাঁর মতে গুনাহের ব্যাপারে যত হুমকি এসেছে, এটি তার মধ্যে সবচেয়ে কঠিন। এতে বোঝা যায় কাজটা কত জঘন্য আর কুৎসিত, এটা জাহান্নামে প্রবেশকে অবধারিত করে, তাই এটি সবচেয়ে বড় কবীরা গুনাহগুলোর একটি।"
+          },
+          {
+            "en": "Other reports gather around the verse; they are only mentioned here. At-Tabari, al-Qurtubi, al-Baghawi and Ibn Kathir relay a narration from Abu Sa'id al-Khudri set on the Night Journey and naming those who consume orphans' wealth; the commentators give it no grading. Ibn Kathir also relays, through Ibn Marduwayh and others, one from Abu Barza about the Day of Resurrection, and one from Abu Hurayra about the wealth of women and orphans, both ungraded there. The early commentator as-Suddi, in at-Tabari and Ibn Kathir, speaks of flames that will mark such a person on that Day.",
+            "bn": "আয়াতকে ঘিরে আরও কিছু বর্ণনা আছে। এখানে সেগুলোর শুধু উল্লেখ করা হলো, কোনো কথা সেগুলোর উপর দাঁড় করানো হয়নি। তাবারী, কুরতুবী, বাগাভী ও ইবন কাসীর আবূ সাঈদ খুদরী (রাঃ) থেকে মিরাজের রাতের প্রেক্ষাপটে একটি বর্ণনা আনেন, যাতে এতিমের সম্পদ যারা খায় তাদের কথা আছে। তাফসীরকারেরা এর কোনো মান নির্ধারণ করেননি। ইবন কাসীর ইবন মারদুওয়াইহসহ অন্যদের সূত্রে আরও দুটি বর্ণনা আনেন: আবূ বারযা (রাঃ) থেকে কিয়ামতের দিন নিয়ে একটি, আর আবূ হুরাইরা (রাঃ) থেকে নারী ও এতিমের সম্পদ নিয়ে একটি। সেখানে দুটোরই মান উল্লেখ নেই। প্রাথমিক যুগের তাফসীরকার সুদ্দী, তাবারী ও ইবন কাসীরের বর্ণনায়, সেদিন এমন লোকের গায়ে আগুনের শিখার চিহ্নের কথা বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Threat, and Room for Mercy",
+          "bn": "হুমকির পরও রহমতের জায়গা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives a third question to what the verse does not prove. It is a verse of threat, he says, and it offers no argument to those who declare people disbelievers for their sins. His position is that the threat may be carried out on some sinners, who enter the Fire, burn and die there, unlike its permanent people, who neither die nor live; and it may be dropped for others by Allah's will, because of 4:48, where Allah forgives what is less than associating partners with Him, for whom He wills.",
+            "bn": "কুরতুবী তৃতীয় একটি আলোচনা রেখেছেন এ নিয়ে যে আয়াতটি কী প্রমাণ করে না। তিনি বলেন, এটি হুমকির আয়াত, আর যারা গুনাহের কারণে মানুষকে কাফের বলে, তাদের পক্ষে এতে কোনো দলিল নেই। তাঁর অবস্থান হলো, এই হুমকি কিছু গুনাহগারের উপর কার্যকর হতে পারে। তারা জাহান্নামে ঢুকবে, পুড়বে, সেখানে মারা যাবে, জাহান্নামের স্থায়ী বাসিন্দাদের মতো নয়, যারা সেখানে মরেও না, বাঁচেও না। আবার আল্লাহর ইচ্ছায় কারও কারও উপর থেকে তা উঠেও যেতে পারে। এর দলিল ৪:৪৮ আয়াত, যেখানে আল্লাহ শিরকের চেয়ে ছোট গুনাহ যাকে ইচ্ছা ক্ষমা করেন।"
+          },
+          {
+            "en": "He supports this with a hadith that Muslim records (185) from Abu Sa'id al-Khudri. In it the Prophet ﷺ distinguishes the Fire's own people, who neither die in it nor live, from people the Fire strikes for their sins: Allah causes them to die until they are charcoal, then intercession is permitted, and they are brought in groups to the rivers of Paradise, where water is poured over them and they sprout like seeds in a flood's silt. Placed after this verse, it is hope after the warning, not a softening of it.",
+            "bn": "এ কথার সমর্থনে তিনি আনেন মুসলিমের (১৮৫) একটি হাদীস, আবূ সাঈদ খুদরী (রাঃ) থেকে। সেখানে নবী ﷺ দুই দল মানুষকে আলাদা করেছেন। এক দল জাহান্নামের আসল বাসিন্দা, তারা সেখানে মরেও না, বাঁচেও না। আরেক দলকে তাদের গুনাহের কারণে আগুন স্পর্শ করবে। আল্লাহ তাদের মৃত্যু দেবেন, এমনকি তারা কয়লা হয়ে যাবে। তারপর সুপারিশের অনুমতি আসবে, তাদের দলে দলে এনে জান্নাতের নহরের উপর রাখা হবে, তাদের উপর পানি ঢালা হবে, আর তারা বন্যার পলিতে বীজের মতো গজিয়ে উঠবে। এ আয়াতের পরে হাদীসটি রাখা হলো সতর্কবাণীর পরের আশা হিসেবে, হুমকিকে হালকা করতে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Estate Is Left Waiting",
+          "bn": "মিরাস যখন ভাগের অপেক্ষায়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an brings the verse into the ordinary home. When a father dies, it observes, whoever takes control, an uncle, an elder brother, a mother or a guardian, often postpones the division for years, then spends the joint property on customs and on themselves. Its rulings follow, and they are its own. Giving charity or feeding guests from the undivided estate is not permitted, since a minor's permission is not valid; the same holds for a bier sheet bought from it, or new washing pots broken after the bath. Divide first, it says, then let heirs give from their own shares.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে সাধারণ ঘরের ভেতরে নিয়ে আসে। তার পর্যবেক্ষণ, বাবা মারা গেলে যে-ই সম্পদের ভার নেয়, চাচা, বড় ভাই, মা বা কোনো অভিভাবক, সে প্রায়ই বছরের পর বছর বণ্টন ঝুলিয়ে রাখে। তারপর যৌথ সম্পদ খরচ হতে থাকে নানা রসম-রেওয়াজে আর নিজের পেছনে। এরপর সে কিছু মাসআলা দেয়, যেগুলো তারই মত। অবণ্টিত মিরাস থেকে দান-খয়রাত করা বা মেহমান খাওয়ানো জায়েজ নয়, কারণ নাবালেগের অনুমতি গ্রহণযোগ্য নয়। একই কথা খাটে মিরাস থেকে কেনা খাটিয়ার চাদর কিংবা গোসলের পর ভেঙে ফেলা নতুন পাত্রের বেলায়। আগে ভাগ করুন, তারপর ওয়ারিসরা চাইলে নিজের অংশ থেকে দান করুক।"
+          },
+          {
+            "en": "The verse describes those who consume orphans' wealth unjustly, and it licenses nothing against any living person. No one may point at a particular uncle, guardian or family and name them the people of this verse; suspicion is not proof, and the reckoning is Allah's. What it asks of each reader is this: keep a child's share recognisable as the child's, written down, divided on time and handed over whole. The next verse, 4:8, turns to the relatives, orphans and needy who are present at the division.",
+            "bn": "আয়াতটি তাদের বর্ণনা দেয় যারা অন্যায়ভাবে এতিমদের সম্পদ খায়। কোনো জীবিত মানুষের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। নির্দিষ্ট কোনো চাচা, অভিভাবক বা পরিবারের দিকে আঙুল তুলে কেউ বলতে পারে না যে এরাই এ আয়াতের লোক। সন্দেহ প্রমাণ নয়, আর হিসাব নেওয়ার মালিক আল্লাহ। প্রত্যেক পাঠকের কাছে আয়াতের দাবি বরং এটুকু। শিশুর অংশটা যেন শিশুরই থাকে, লেখা থাকে, সময়মতো ভাগ হয়, আর পুরোটা তার হাতে তুলে দেওয়া হয়। পরের আয়াত, ৪:৮, বণ্টনের সময় উপস্থিত আত্মীয়, এতিম আর অভাবীদের দিকে ফেরে।"
+          }
+        ]
+      }
+    ]
+  },
   "4:11": {
     "sections": [
       {
