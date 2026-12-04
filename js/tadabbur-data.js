@@ -39511,6 +39511,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Wherever Allah has placed you on the earth, live there as one who will be gathered back to Him, and see every people as His making.",
     "lessonBn": "আল্লাহ পৃথিবীর যেখানেই আপনাকে রেখেছেন, সেখানে এমনভাবে বাঁচুন যেন তাঁরই কাছে আপনাকে জড়ো করা হবে, আর প্রতিটি জাতিকে দেখুন তাঁর সৃষ্টি হিসেবে।"
+  },
+  "68:2": {
+    "reflectionEn": "The pen is sworn by, and what is written with it, and then the oath arrives at its point: you are not, by the favour of your Lord, a madman. The charge was aimed at what a messenger cannot do without: a sound mind. Yet the answer does not praise his intelligence as his own. It places the words 'the favour of your Lord' between the denial and the charge, as if to say his clarity was given. A steady mind, a fair judgement, words that come out straight: each is a gift before it is a skill. When I am called foolish for holding to what is right, do I answer with pride in myself, or with thanks to the One who gave me whatever sense I have?",
+    "reflectionBn": "কলমের শপথ, আর কলম দিয়ে যা লেখা হয় তার শপথ। তারপর শপথটি পৌঁছায় তার আসল কথায়: তোমার প্রতিপালকের অনুগ্রহে তুমি পাগল নও। অভিযোগটা তাক করা হয়েছিল ঠিক সেই জিনিসের দিকে, যা ছাড়া কোনো রাসূল চলতে পারেন না: সুস্থ বুদ্ধি। অথচ জবাবে তাঁর বুদ্ধির প্রশংসা তাঁর নিজের কৃতিত্ব হিসেবে করা হয়নি। অস্বীকার আর অভিযোগের মাঝখানে বসানো হয়েছে 'তোমার প্রতিপালকের অনুগ্রহে' কথাটি। যেন বলা হচ্ছে, তাঁর এই স্বচ্ছ চিন্তা দেওয়া জিনিস। স্থির মন, ন্যায্য বিচার, সোজা কথা, এগুলো দক্ষতা হওয়ার আগে দান। সঠিক জিনিস আঁকড়ে থাকার জন্য কেউ যখন আমাকে বোকা বলে, আমি কি নিজের অহংকার দিয়ে জবাব দিই, নাকি যিনি আমাকে যতটুকু বুঝ দিয়েছেন তাঁর শুকরিয়া দিয়ে?",
+    "pointsEn": [
+      "Which ability of mine do I quietly treat as my own achievement rather than as a favour from my Lord?",
+      "When someone dismisses me as foolish for holding to what is right, what is my first reply, and is there any thanks in it?",
+      "Have I ever called a person mad or naive simply because they stood alone against what everyone around them accepted?",
+      "How am I using the clarity of mind I have been given: to understand the truth, or only to win arguments?",
+      "When I am accused, do I let my conduct carry the proof, or do I lean on words alone?"
+    ],
+    "pointsBn": [
+      "আমার কোন যোগ্যতাকে আমি মনে মনে নিজের অর্জন ধরে নিই, অথচ সেটা আমার প্রতিপালকের অনুগ্রহ?",
+      "সঠিক কথায় অটল থাকার জন্য কেউ আমাকে বোকা বলে উড়িয়ে দিলে আমার প্রথম জবাব কী হয়? তাতে কি শুকরিয়ার কোনো ছোঁয়া থাকে?",
+      "চারপাশের সবাই যা মেনে নিয়েছে তার বিরুদ্ধে কেউ একা দাঁড়িয়েছে বলেই কি আমি কখনো তাকে পাগল বা সরল বলে ফেলেছি?",
+      "যে স্বচ্ছ বুদ্ধি আমাকে দেওয়া হয়েছে, তা কি সত্য বোঝার কাজে লাগাই, নাকি শুধু তর্কে জেতার কাজে?",
+      "আমার বিরুদ্ধে অভিযোগ উঠলে আমি কি আমার আচরণকে প্রমাণ হতে দিই, নাকি শুধু কথার উপর ভর করি?"
+    ],
+    "lessonEn": "Count your sound mind and judgement as your Lord's favour, and when you are called a fool for holding to the truth, answer with thanks rather than pride.",
+    "lessonBn": "নিজের সুস্থ বুদ্ধি আর বিচারশক্তিকে প্রতিপালকের অনুগ্রহ বলে গণ্য করুন। সত্য আঁকড়ে থাকার জন্য কেউ বোকা বললে অহংকারে নয়, শুকরিয়ায় জবাব দিন।"
   }
 };
 

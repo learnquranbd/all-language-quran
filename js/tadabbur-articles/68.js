@@ -11,6 +11,158 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "68:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Oath Comes to Its Point",
+          "bn": "শপথ পৌঁছাল মূল কথায়"
+        },
+        "p": [
+          {
+            "en": "Ma anta bi-ni'mati rabbika bi-majnun: you are not, by the favour of your Lord, a madman. The verse is five words long in Arabic, and it does not stand alone. Surah al-Qalam opens with the letter Nun and an oath by the pen and what they inscribe (68:1), and an oath in Arabic waits for its answer. Al-Qurtubi names this verse as that answer, the jawab al-qasam, and notes that it is a negation. The oath is sworn, then, not to assert something new about the Prophet ﷺ but to deny something that had been said about him.",
+            "bn": "মা আনতা বিনি'মাতি রাব্বিকা বিমাজনূন: তোমার প্রতিপালকের অনুগ্রহে তুমি পাগল নও। আরবিতে আয়াতটি পাঁচ শব্দের, আর নিজে নিজে দাঁড়ায় না। সূরা কলম শুরু হয় নূন অক্ষর দিয়ে, তারপর কলমের শপথ আর লেখকেরা যা লেখে তার শপথ (৬৮:১)। আরবিতে শপথ উচ্চারিত হলে তার জবাবের অপেক্ষা থাকে। কুরতুবী এ আয়াতকেই সেই জবাব বলেছেন, জাওয়াবুল কাসাম, আর জানিয়েছেন যে বাক্যটি নাকচসূচক। তাহলে শপথটা নবী ﷺ সম্পর্কে নতুন কিছু প্রতিষ্ঠার জন্য নয়। তাঁর সম্পর্কে যা বলা হচ্ছিল, সেটা নাকচ করাই এর কাজ।"
+          },
+          {
+            "en": "As-Sa'di draws the two verses together. The pen and the many kinds of speech written with it, he says, are among Allah's great signs, worthy of having Allah swear by them, and the oath is sworn on the innocence of His Prophet Muhammad ﷺ from the madness his enemies attributed to him. The instrument of writing and the record it leaves are called as witnesses to the soundness of a man. What the surah says about the pen itself belongs to 68:1; here the point is where the oath comes down.",
+            "bn": "সা'দী দুই আয়াতকে এক সূত্রে বাঁধেন। তাঁর ভাষায়, কলম আর কলম দিয়ে লেখা নানা রকম কথা আল্লাহর মহান নিদর্শনের অন্তর্ভুক্ত, এগুলোর নামে আল্লাহর শপথ করাই সাজে। আর শপথটা করা হয়েছে তাঁর নবী মুহাম্মাদ ﷺ-এর নির্দোষিতার উপর, শত্রুরা তাঁর দিকে যে পাগলামির অপবাদ জুড়ে দিয়েছিল তা থেকে। লেখার যন্ত্র আর তার রেখে যাওয়া লেখা, দুটোকেই ডাকা হচ্ছে একজন মানুষের সুস্থতার সাক্ষী হিসেবে। কলম নিয়ে সূরার নিজস্ব আলোচনা ৬৮:১ আয়াতের বিষয়। এখানে দেখার বিষয় হলো, শপথটা গিয়ে কোথায় পড়ল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Charge Behind the Denial",
+          "bn": "নাকচের পেছনের অভিযোগ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the verse as Allah addressing His Prophet Muhammad ﷺ and, by it, giving the lie to the idolaters of Quraysh who had told him: you are mad. Al-Qurtubi gives the charge in fuller form. The idolaters used to say of the Prophet ﷺ that he was mad, that a devil was in him, and al-Qurtubi identifies this with their words recorded in 15:6: O you to whom the Reminder has been sent down, you are surely mad. Allah, he says, sent down this verse as a rebuttal of them and a denial of their claim.",
+            "bn": "তাবারীর ব্যাখ্যায় আল্লাহ এখানে তাঁর নবী মুহাম্মাদ ﷺ-কে সম্বোধন করছেন, আর এর মাধ্যমে কুরাইশের মুশরিকদের মিথ্যাবাদী সাব্যস্ত করছেন, যারা তাঁকে বলেছিল: তুমি পাগল। কুরতুবী অভিযোগটা আরও খুলে বলেন। মুশরিকরা নবী ﷺ সম্পর্কে বলত, সে পাগল, তার উপর শয়তান ভর করেছে। কুরতুবী এ কথাকে মিলিয়েছেন ১৫:৬ আয়াতে উদ্ধৃত তাদের উক্তির সঙ্গে: হে ওই ব্যক্তি, যার উপর জিকির নাজিল হয়েছে, তুমি তো নিশ্চয়ই পাগল। তাঁর মতে আল্লাহ এ আয়াত নাজিল করেছেন তাদের কথার জবাব দিতে আর তাদের দাবি মিথ্যা প্রমাণ করতে।"
+          },
+          {
+            "en": "Al-Baghawi likewise calls the verse an answer to that saying of theirs in 15:6. Ibn Kathir, without naming a tribe, describes the accusers by what they did: the ignorant among his people, who denied the guidance and the clear truth he had brought and, because of it, ascribed madness to him. On his reading the charge was less a judgement on a man's behaviour than a reaction to his message. The word was aimed at the messenger, but what it was meant to discredit was what he had been sent with.",
+            "bn": "বাগাভীও আয়াতটিকে ১৫:৬ আয়াতে বর্ণিত তাদের সেই কথার জবাব বলেছেন। ইবন কাসীর কোনো গোত্রের নাম নেননি। অভিযোগকারীদের তিনি চিনিয়েছেন তাদের কাজ দিয়ে: তাঁর কওমের অজ্ঞ লোকেরা, যারা তাঁর আনা হিদায়াত আর সুস্পষ্ট সত্যকে মিথ্যা বলেছিল, আর সে কারণেই তাঁর দিকে পাগলামির অপবাদ দিয়েছিল। তাঁর পাঠে অভিযোগটা যতটা না কারও আচরণ নিয়ে রায়, তার চেয়ে বেশি দাওয়াতের প্রতি প্রতিক্রিয়া। শব্দটা ছোড়া হয়েছিল রাসূলের দিকে, কিন্তু তা দিয়ে খাটো করতে চাওয়া হয়েছিল তাঁর আনা বার্তাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Word Was Madness",
+          "bn": "অপবাদের জন্য পাগল শব্দই কেন"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an suggests, with a cautious 'probably', why the charge took this particular shape. When revelation came to him, a visible change came over him: the colour of his face would change, he might appear to be in grief, or he would bow his head, and when the state had passed he would recite to the people what had been revealed. This lay beyond the understanding of the pagans, Ma'arif says, and so they took the experience of receiving revelation for insanity. What they could not account for, they named with the nearest word they had.",
+            "bn": "অপবাদটা ঠিক এই চেহারা কেন নিল, মাআরিফুল কুরআন তার সম্ভাব্য কারণ দেখায়, সাবধানে 'সম্ভবত' বলে। ওহি নাজিলের সময় তাঁর মধ্যে বাইরে থেকে দেখা যায় এমন পরিবর্তন আসত। চেহারার রং বদলে যেত, কখনো তাঁকে বিষণ্ণ মনে হতো, কখনো মাথা নিচু করে রাখতেন। অবস্থাটা কেটে গেলে যা নাজিল হয়েছে তা লোকদের পড়ে শোনাতেন। মাআরিফের কথায়, ব্যাপারটা মুশরিকদের বোঝার বাইরে ছিল, তাই ওহি গ্রহণের এ অভিজ্ঞতাকে তারা পাগলামি ধরে নিল। যার ব্যাখ্যা তাদের জানা ছিল না, তাকে তারা হাতের কাছের শব্দটা দিয়েই ডাকল।"
+          },
+          {
+            "en": "Its second suggestion, marked 'presumably', concerns the message itself. He told his people and the whole world that nothing is worthy of worship except Allah, and that idols carved by their own hands could neither benefit nor harm anyone. His voice of truth sounded alone, without apparent means or support, against everyone, and people without foresight could not imagine him reaching his goal, so they called it insanity. Some, Ma'arif adds, called him insane for the sake of it, without any reason. Having no way to refute his teaching, the label was all they had left.",
+            "bn": "মাআরিফের দ্বিতীয় অনুমান, যার সঙ্গে আছে 'সম্ভবত' কথাটি, দাওয়াতকে ঘিরে। তিনি নিজের কওম আর গোটা দুনিয়াকে জানালেন, আল্লাহ ছাড়া ইবাদতের যোগ্য কেউ নেই। নিজেদের হাতে খোদাই করা মূর্তি কারও কোনো উপকারও করতে পারে না, ক্ষতিও না। চোখে পড়ার মতো কোনো উপায় বা সহায় ছাড়াই সত্যের এই কণ্ঠ একা দাঁড়িয়েছিল সবার বিরুদ্ধে। দূরদৃষ্টিহীন লোকেরা ভাবতেই পারেনি যে তিনি লক্ষ্যে পৌঁছাবেন, তাই এর নাম দিল পাগলামি। মাআরিফ যোগ করে, কেউ কেউ কোনো কারণ ছাড়া শুধু বলার জন্যই তাঁকে পাগল বলত। তাঁর শিক্ষা খণ্ডন করার কোনো পথ না পেয়ে তকমা লাগানোই ছিল তাদের শেষ সম্বল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy, Prophethood or Protection",
+          "bn": "রহমত, নবুওয়াত নাকি হেফাজত"
+        },
+        "p": [
+          {
+            "en": "The phrase that sits in the middle of the verse, bi-ni'mati rabbika, by the favour of your Lord, carries more than a single reading, and the commentators lay them side by side. Al-Qurtubi gives first: by the mercy of your Lord, and he says outright that ni'ma here means rahma. On this reading the Prophet ﷺ is not mad because his Lord's mercy is upon him, and the denial rests on what Allah has done for him rather than on any claim he makes for himself.",
+            "bn": "আয়াতের ঠিক মাঝখানে বসা কথাটি, বিনি'মাতি রাব্বিকা, তোমার প্রতিপালকের অনুগ্রহে, এর একাধিক পাঠ আছে, আর তাফসীরকারেরা সেগুলো পাশাপাশি রেখেছেন। কুরতুবী প্রথমে বলেন: তোমার প্রতিপালকের রহমতে। তিনি স্পষ্ট জানান, এখানে নি'মা মানে রহমত। এ পাঠে নবী ﷺ পাগল নন, কারণ তাঁর উপর আছে তাঁর প্রতিপালকের রহমত। অর্থাৎ নাকচটা দাঁড়িয়ে আছে আল্লাহ তাঁর জন্য যা করেছেন তার উপর, তিনি নিজের সম্পর্কে কোনো দাবি করেছেন বলে নয়।"
+          },
+          {
+            "en": "Al-Baghawi glosses it as by your Lord's prophethood: you could not be mad when Allah has favoured you with prophethood and wisdom. The Muyassar stands close to him: because of Allah's favour upon you of prophethood and the message, you are not weak of mind or foolish of judgement. Al-Baghawi then records, under 'it is said', a further reading: by your Lord's protection, 'isma. Mercy, prophethood, protection: each names a different gift, and each makes the same point, that the soundness the accusers denied came from the Lord who sent him.",
+            "bn": "বাগাভী এর ব্যাখ্যা দেন তোমার প্রতিপালকের নবুওয়াত দিয়ে: আল্লাহ যখন তোমাকে নবুওয়াত আর হিকমত দিয়ে অনুগ্রহ করেছেন, তখন তুমি পাগল হতে পারো না। মুয়াসসারের কথাও কাছাকাছি: তোমার উপর আল্লাহর নবুওয়াত ও রিসালাতের অনুগ্রহের কারণে তুমি দুর্বল বুদ্ধির নও, নির্বোধ মতেরও নও। এরপর বাগাভী 'বলা হয়' বলে আরেকটি পাঠ উল্লেখ করেন: তোমার প্রতিপালকের হেফাজতে, অর্থাৎ ইসমা। রহমত, নবুওয়াত, হেফাজত: প্রতিটি আলাদা দানের নাম। তবু সবগুলোর কথা এক। অভিযোগকারীরা যে সুস্থতা অস্বীকার করেছিল, তা এসেছিল তাঁকে যিনি পাঠিয়েছেন সেই প্রতিপালকের কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Oath, or Words of Praise",
+          "bn": "শপথ, নাকি হামদের বাক্য"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi raises a second possibility. The favour may itself be an oath, so that the sense is: you are not, by your Lord's favour, mad, with the ba' doing the work of an oath particle, since in Arabic the waw and the ba' are both particles of oath. He spells it out as ma anta wa ni'mati rabbika bi-majnun. The verse would then hold an oath inside the answer to an oath: the pen sworn by in 68:1, and the Lord's favour sworn by within 68:2, both bearing on the same denial.",
+            "bn": "কুরতুবী দ্বিতীয় আরেকটি সম্ভাবনার কথা তোলেন। অনুগ্রহের উল্লেখটাই হতে পারে শপথ। তখন অর্থ দাঁড়ায়: তোমার প্রতিপালকের অনুগ্রহের শপথ, তুমি পাগল নও। এখানে বা অক্ষরটি শপথের অক্ষরের কাজ করছে, কারণ আরবিতে ওয়াও আর বা দুটোই শপথের অক্ষর। তিনি বাক্যটি খুলে লেখেন এভাবে: মা আনতা ওয়া নি'মাতি রাব্বিকা বিমাজনূন। তাহলে আয়াতের ভেতরে শপথের জবাবের মধ্যেই আরেকটি শপথ থাকে। ৬৮:১ আয়াতে কলমের শপথ, আর ৬৮:২ আয়াতের ভেতরে প্রতিপালকের অনুগ্রহের শপথ, দুটোই একই নাকচের পক্ষে।"
+          },
+          {
+            "en": "Two more readings appear in both al-Qurtubi and al-Baghawi, each under 'it is said'. The first takes the phrase as an aside, the way a speaker says: you are not mad, praise be to Allah. The other reads: you are not mad, and the favour belongs to your Lord, comparing the familiar words subhanaka llahumma wa bi-hamdik, glory be to You, O Allah, and with Your praise, meaning, and the praise is Yours. Al-Qurtubi supports the construction with lines from Labid and an-Nabigha. Ibn Kathir's own paraphrase places 'and to Allah is the praise' at just this point in the sentence.",
+            "bn": "আরও দুই পাঠ পাওয়া যায় কুরতুবী আর বাগাভী দুজনের কাছেই, দুটোই 'বলা হয়' বলে আনা। প্রথমটিতে কথাটি বাক্যের মাঝের এক টুকরো মন্তব্য, যেমন কেউ বলে: তুমি পাগল নও, আলহামদুলিল্লাহ। দ্বিতীয়টিতে অর্থ: তুমি পাগল নও, আর অনুগ্রহ তোমার প্রতিপালকেরই। এর তুলনা দেওয়া হয়েছে পরিচিত বাক্য সুবহানাকাল্লাহুম্মা ওয়া বিহামদিকা দিয়ে, যার মানে: হে আল্লাহ, তোমার পবিত্রতা ঘোষণা করি, আর প্রশংসা তোমারই। কুরতুবী এ গঠনের পক্ষে লাবীদ ও নাবিগার কবিতার পঙ্‌ক্তি আনেন। ইবন কাসীরও নিজের ব্যাখ্যায় বাক্যের ঠিক এই জায়গায় বসিয়েছেন 'আর সব প্রশংসা আল্লাহর'।"
+          },
+          {
+            "en": "Al-Qurtubi also gives the grammar. The ba' of bi-ni'mati attaches to majnun under the negation, just as it would attach to ghafil, heedless, in an affirmative sentence such as: you, by your Lord's favour, are heedless. Its position is that of a hal, a circumstantial phrase, as if the verse said: you are not mad, favoured as you are by Him. Mercy or prophethood, protection, an oath, an aside of praise: these are the readings the commentators fetched here record, and this article names them without choosing among them.",
+            "bn": "কুরতুবী ব্যাকরণের দিকটাও দেখান। বিনি'মাতির বা যুক্ত হয়েছে নাকচ করা মাজনূন শব্দের সঙ্গে, ঠিক যেমন হ্যাঁ-বাচক বাক্যে তা যুক্ত হতো গাফিল শব্দের সঙ্গে: তুমি তোমার প্রতিপালকের অনুগ্রহে গাফিল। বাক্যে এর অবস্থান হাল হিসেবে, অর্থাৎ অবস্থা বোঝানো অংশ। যেন আয়াত বলছে: তুমি পাগল নও, তিনি যে তোমাকে অনুগ্রহে ঘিরে রেখেছেন সেই অবস্থায়। রহমত বা নবুওয়াত, হেফাজত, শপথ, প্রশংসার মন্তব্য: এখানে সংগৃহীত তাফসীরগুলো এই পাঠগুলোই দেয়। এ লেখা সবগুলোর নাম বলে, কোনোটিকে বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Complete Mind, a Decisive Word",
+          "bn": "পূর্ণ বুদ্ধি, মীমাংসার কথা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives the favour its fullest content. Allah negated madness from His Prophet ﷺ by His favour and kindness to him, he says, in that He blessed him with a complete mind, weighty judgement, and decisive speech, the best of what pens have ever run with and people have ever set down in lines. The phrase looks back to the oath. The pen and what they write are sworn by, and on as-Sa'di's account the finest of all that is written is the speech granted to the very man his enemies called mad.",
+            "bn": "সা'দী অনুগ্রহটির সবচেয়ে পূর্ণ ব্যাখ্যা দেন। তাঁর ভাষায়, আল্লাহ তাঁর নবী ﷺ থেকে পাগলামি নাকচ করেছেন নিজের অনুগ্রহ ও দয়ার মাধ্যমে, কারণ তিনি তাঁকে দিয়েছেন পূর্ণ বুদ্ধি, ভারী ও সুচিন্তিত মত, আর মীমাংসা করে দেওয়ার মতো কথা। সেই কথাই কলম যা কিছু লিখেছে আর মানুষ যা কিছু সারিবদ্ধ করেছে, তার মধ্যে সেরা। বাক্যটা ফিরে তাকায় শপথের দিকে। কলম আর লেখার শপথ করা হয়েছে, আর সা'দীর বর্ণনায় সব লেখার মধ্যে শ্রেষ্ঠ হলো সেই কথা, যা দেওয়া হয়েছিল ঠিক সেই মানুষকে, যাঁকে শত্রুরা পাগল বলেছিল।"
+          },
+          {
+            "en": "As-Sa'di then marks the turn of the passage. This, he says, is his happiness in this world; then Allah mentions his happiness in the Hereafter, saying in 68:3: and indeed, for you is a reward. The answer to the charge comes as a pair: a sound mind given now, and a reward uninterrupted waiting later. The great character of 68:4 continues the same answer in the verse after that, and it is treated in its own article. Here the weight falls on the first gift, the mind itself, named as a favour and not as an achievement.",
+            "bn": "এরপর সা'দী অংশটির মোড় ঘোরা চিহ্নিত করেন। তাঁর কথায়, এ হলো দুনিয়াতে তাঁর সৌভাগ্য। তারপর আল্লাহ আখিরাতে তাঁর সৌভাগ্যের কথা বলেছেন ৬৮:৩ আয়াতে: তোমার জন্য অবশ্যই আছে পুরস্কার। তাই অভিযোগের জবাব আসে জোড়ায়: এখনই দেওয়া সুস্থ বুদ্ধি, আর পরে অপেক্ষা করা অফুরন্ত পুরস্কার। পরের আয়াত ৬৮:৪-এর মহান চরিত্রের কথা সেই জবাবকেই এগিয়ে নেয়, তার আলোচনা আলাদা লেখায় আছে। এখানে জোর প্রথম দানটির উপর, অর্থাৎ বুদ্ধির উপর, যাকে অর্জন নয়, অনুগ্রহ বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Proof Inside the Claim",
+          "bn": "দাবির ভেতরেই প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an makes an observation about the shape of the sentence. The words bi-ni'mati rabbik, it says, state not only the claim but also the evidence that supports and substantiates it. Whoever turns the pages of history, it continues, will realise that a man as great as the Messenger of Allah ﷺ, on whom Allah conferred such blessings and grace, cannot be insane, and that calling such a sane person insane is itself insanity. The favour named in the middle of the verse is the ground for the denial that surrounds it.",
+            "bn": "বাক্যের গঠন নিয়ে মাআরিফুল কুরআন একটা পর্যবেক্ষণ দেয়। তার মতে বিনি'মাতি রাব্বিক কথাটি শুধু দাবি বলে না, দাবিকে সমর্থন ও প্রতিষ্ঠা করার প্রমাণও সঙ্গে দেয়। মাআরিফ আরও বলে, ইতিহাসের পাতা যে উল্টাবে সে বুঝবে, আল্লাহ যাঁকে এত নিয়ামত আর অনুগ্রহ দিয়েছেন, আল্লাহর রাসূল ﷺ-এর মতো এমন মহান মানুষ পাগল হতে পারেন না। এমন সুস্থ মানুষকে পাগল বলাটাই পাগলামি। আয়াতের মাঝখানে যে অনুগ্রহের নাম এসেছে, চারপাশের নাকচটা দাঁড়িয়ে আছে তারই উপর।"
+          },
+          {
+            "en": "Its special note carries the point back to the oath. Scholars have explained, Ma'arif says, that wherever Allah swears by an object or a phenomenon, the thing sworn by is cited as evidence or testimony for the claim. Here what they write is the proof: world history is called as witness, and critics are invited to search its pages for anyone of such lofty calibre and such high morals who was insane. He, Ma'arif adds, was the one who took care of other people's sanity. The next verse, it says, reinforces the same subject.",
+            "bn": "মাআরিফের বিশেষ টীকা কথাটিকে আবার শপথের কাছে নিয়ে যায়। মাআরিফ বলে, আলেমরা ব্যাখ্যা করেছেন, আল্লাহ যেখানেই কোনো বস্তু বা ঘটনার শপথ করেন, শপথের সেই বিষয়টিকে দাবির পক্ষে প্রমাণ বা সাক্ষ্য হিসেবে আনা হয়। এখানে লেখকেরা যা লেখে, সেটাই প্রমাণ। দুনিয়ার ইতিহাসকে সাক্ষী ডাকা হচ্ছে, আর সমালোচকদের আহ্বান জানানো হচ্ছে: এর পাতায় খুঁজে দেখো, এমন উঁচু মাপের, এমন উন্নত চরিত্রের কেউ পাগল ছিল কি না। মাআরিফ যোগ করে, তিনিই তো অন্যদের সুস্থ বুদ্ধির যত্ন নিতেন। পরের আয়াত, তার ভাষায়, একই বিষয়কে আরও মজবুত করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither a Narration Nor a Licence",
+          "bn": "হাদীসও নেই, অনুমতিও নেই"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a hadith to it, so none is offered here. The narration about the Pen that Ibn Kathir and Ma'arif al-Qur'an bring in this passage concerns 68:1, not this verse, and the reports describing the Prophet's character are gathered under 68:4. What al-Qurtubi and al-Baghawi do add is the parallel of 15:6, where the Qur'an records the same charge, and in both places the charge is recorded only so that it may be answered. The words of the accusers are never left standing on their own.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস দেওয়া হলো না। ইবন কাসীর আর মাআরিফুল কুরআন এ অংশে কলম সম্পর্কে যে বর্ণনা আনেন, তা ৬৮:১ আয়াতের বিষয়, এ আয়াতের নয়। আর নবী ﷺ-এর চরিত্রের বর্ণনাগুলো রাখা আছে ৬৮:৪ আয়াতের আলোচনায়। কুরতুবী আর বাগাভী যা যোগ করেন তা হলো ১৫:৬ আয়াতের সমান্তরাল, যেখানে কুরআন একই অভিযোগের কথা জানায়। দুই জায়গাতেই অভিযোগটা উদ্ধৃত হয়েছে কেবল জবাব দেওয়ার জন্য। অভিযোগকারীদের কথা কোথাও জবাব ছাড়া পড়ে থাকেনি।"
+          },
+          {
+            "en": "This verse describes what the text describes: a slander that the idolaters of Makkah made against the Prophet ﷺ, and Allah's answer to it. It licenses nothing against any living person or community, and it hands no reader a label to fasten on anyone today. If anything it points the other way. The charge was a label; the reply was a denial resting on what Allah had given. A reader who learns from it answers labels with conduct, and leaves it to time to show which side was sound, as 68:5 and 68:6 go on to say.",
+            "bn": "আয়াতটি তা-ই বর্ণনা করে যা পাঠে আছে: মক্কার মুশরিকরা নবী ﷺ-এর বিরুদ্ধে যে অপবাদ রটিয়েছিল, আর তার জবাবে আল্লাহর কথা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। আজ কারও গায়ে তকমা সাঁটার জন্য কোনো পাঠকের হাতে কোনো লেবেলও তুলে দেয় না। বরং আয়াতের ইঙ্গিত উল্টো দিকে। অভিযোগ ছিল একটা তকমা, আর জবাব ছিল আল্লাহর দেওয়া জিনিসের উপর দাঁড়ানো এক নাকচ। এ থেকে যে পাঠক শেখে, সে তকমার জবাব দেয় আচরণ দিয়ে। কোন পক্ষ সুস্থ ছিল, তা দেখানোর ভার সে সময়ের হাতে ছেড়ে দেয়, যেমন ৬৮:৫ ও ৬৮:৬ আয়াত বলে চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks Where Pride Would Be",
+          "bn": "অহংকারের জায়গায় শুকরিয়া"
+        },
+        "p": [
+          {
+            "en": "For the reader, the verse first teaches how to hold the gifts a person has. The denial that cleared the Messenger ﷺ was not phrased as praise of his intellect but through the favour of his Lord, and on the readings above that favour is mercy, prophethood, protection, or an aside of praise to Allah. If his clarity is described that way, then ordinary clarity of mind, fairness of judgement and straightness of speech are all the more gifts, to be thanked for before they are shown off.",
+            "bn": "পাঠকের জন্য আয়াতের প্রথম শিক্ষা হলো, নিজের পাওয়া গুণগুলো কীভাবে ধরে রাখতে হয়। যে নাকচ রাসূল ﷺ-কে নির্দোষ ঘোষণা করল, তা তাঁর মেধার প্রশংসা দিয়ে বলা হয়নি, বলা হয়েছে তাঁর প্রতিপালকের অনুগ্রহের কথা দিয়ে। আর ওপরের পাঠগুলো অনুযায়ী সেই অনুগ্রহ হলো রহমত, নবুওয়াত, হেফাজত, কিংবা আল্লাহর প্রশংসার মন্তব্য। তাঁর স্বচ্ছ চিন্তার বর্ণনা যদি এভাবে হয়, তাহলে আমাদের সাধারণ বুদ্ধি, ন্যায্য বিচার আর সোজা কথা তো আরও বেশি করে দান। দেখানোর আগে এগুলোর জন্য শুকরিয়া আদায় করা চাই।"
+          },
+          {
+            "en": "It also teaches caution in the other direction. On Ma'arif's account, people called a lone voice of truth mad because they could not imagine it succeeding. Before dismissing someone as foolish or unbalanced because they stand apart from what everyone around them accepts, a reader can ask whether the word is a judgement or merely an escape from an argument. And whoever is handed such a name for holding to what is right has, in this verse, a reply worth keeping: not pride in a sharp mind, but thanks to the Lord who gave it.",
+            "bn": "আয়াতটি উল্টো দিক থেকেও সাবধান করে। মাআরিফের ব্যাখ্যায়, সত্যের একা কণ্ঠকে লোকে পাগল বলেছিল, কারণ সেটা সফল হবে এমন কল্পনাও তারা করতে পারেনি। চারপাশের সবাই যা মেনে নিয়েছে তা থেকে কেউ আলাদা দাঁড়ালে তাকে বোকা বা ভারসাম্যহীন বলে উড়িয়ে দেওয়ার আগে পাঠক নিজেকে জিজ্ঞেস করতে পারেন: শব্দটা কি সত্যিই রায়, নাকি যুক্তি এড়িয়ে যাওয়ার উপায়? আর সঠিক কথায় অটল থাকার জন্য যাকে এমন নাম দেওয়া হয়, তার জন্য এ আয়াতে রাখার মতো এক জবাব আছে: তীক্ষ্ণ বুদ্ধির অহংকার নয়, যিনি সে বুদ্ধি দিয়েছেন সেই প্রতিপালকের শুকরিয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "68:4": {
     "sections": [
       {
