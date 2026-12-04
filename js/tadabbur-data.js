@@ -42643,6 +42643,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your right to answer a wrong remains, but pardon is the better road: Allah pardons while fully able to punish, so pardon from strength, not weakness.",
     "lessonBn": "অন্যায়ের জবাব দেওয়ার হক আপনার থেকেই যায়, তবু মাফ করাই উত্তম পথ। আল্লাহ শাস্তি দেওয়ার পূর্ণ ক্ষমতা রেখেও মাফ করেন, তাই দুর্বলতা থেকে নয়, সামর্থ্য থেকে মাফ করুন।"
+  },
+  "4:156": {
+    "reflectionEn": "Six words, and one of them is a woman's name. In a long list of what some people did, this verse stops on what they said about Maryam: a charge against her honour that the Qur'an calls a great slander. She had done nothing. Elsewhere the Qur'an says Allah chose her and purified her, and that she guarded her chastity. Still the charge was spoken, and the Qur'an kept a record of it, not to repeat it but to name it for what it was. So I think about the reputations that pass through my own mouth. When I hear something said about a person's honour, do I ask what proof there is, or do I pass it along? Whose good name have I treated as cheap?",
+    "reflectionBn": "ছয়টি শব্দ, তার একটি এক নারীর নাম। কিছু মানুষের কাজের লম্বা তালিকার মাঝে এসে আয়াতটি থামে মারইয়ামকে নিয়ে তাদের কথায়। সেটা ছিল তাঁর সম্মানের বিরুদ্ধে এক অভিযোগ, কুরআন যাকে বলে গুরুতর অপবাদ। তিনি কিছুই করেননি। কুরআন অন্য জায়গায় বলে, আল্লাহ তাঁকে বেছে নিয়েছেন, পবিত্র করেছেন, আর তিনি নিজের সতীত্ব রক্ষা করেছিলেন। তবু কথাটা রটানো হয়েছিল। কুরআন সেটা লিখে রেখেছে, অভিযোগটা আবার শোনাতে নয়, বরং তার আসল নাম ধরে ডাকতে। তাই নিজের কথা ভাবি। কত মানুষের সুনাম আমার মুখ দিয়ে আসা-যাওয়া করে! কারও সম্মান নিয়ে কিছু কানে এলে আমি কি জিজ্ঞেস করি প্রমাণ কোথায়, নাকি কথাটা আরেকজনের কানে তুলে দিই? কার সুনামকে আমি সস্তা জিনিস মনে করেছি?",
+    "pointsEn": [
+      "When a story about someone's private life reaches me, what do I do with it before the day is over?",
+      "Do I hold back from repeating a charge I cannot prove, even when it is about someone I dislike?",
+      "How much of Maryam's story do I know from the Qur'an itself, and when will I read it properly?",
+      "Has a rumour ever cost someone I know their good name, and did I do anything to stop it?",
+      "When I hear a charge with no proof behind it, am I ready to say what the believers were taught to say: this is a great slander?"
+    ],
+    "pointsBn": [
+      "কারও ব্যক্তিগত জীবন নিয়ে কোনো গল্প যখন আমার কাছে পৌঁছায়, দিন শেষ হওয়ার আগে আমি সেটা দিয়ে কী করি?",
+      "যে অভিযোগ প্রমাণ করতে পারব না, তা মুখে আনা থেকে কি আমি বিরত থাকি, এমনকি যাকে অপছন্দ করি তার বেলায়ও?",
+      "মারইয়ামের কাহিনির কতটুকু আমি সরাসরি কুরআন থেকে জানি? কবে সেটা মন দিয়ে পড়ব?",
+      "কোনো গুজবের কারণে কি আমার চেনা কারও সুনাম নষ্ট হয়েছে? তখন সেটা থামাতে আমি কি কিছু করেছিলাম?",
+      "প্রমাণ ছাড়া কোনো অভিযোগ শুনলে মু'মিনদের যে কথা বলতে শেখানো হয়েছে, এটা তো গুরুতর অপবাদ, সে কথা বলতে কি আমি প্রস্তুত?"
+    ],
+    "lessonEn": "Guard the honour of the innocent: never speak or pass on a charge you cannot prove, and call a slander what the Qur'an calls it.",
+    "lessonBn": "নির্দোষ মানুষের সম্মান রক্ষা করুন। যে অভিযোগ প্রমাণ করতে পারবেন না, তা মুখে আনবেন না, ছড়াবেন না। অপবাদকে সেই নামেই ডাকুন, যে নামে কুরআন ডাকে।"
   }
 };
 

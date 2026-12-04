@@ -9875,6 +9875,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:156": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words in a Long Chain",
+          "bn": "লম্বা শিকলের ছয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-bi-kufrihim wa-qawlihim 'ala Maryama buhtanan 'aziman: and for their disbelief, and their saying against Maryam a great slander. In Arabic the verse is six words long, and it cannot stand by itself. It carries on a sentence that opened in 4:155 with fa-bima naqdihim mithaqahum, for their breaking of their covenant. That sentence lists cause after cause, each joined to the last by wa, and. The list runs on into 4:157, and the same way of reckoning is taken up again in 4:160 and 4:161.",
+            "bn": "ওয়া বিকুফরিহিম ওয়া কাওলিহিম আলা মারইয়ামা বুহতানান আযীমা: আর তাদের কুফরের কারণে, আর মারইয়ামের বিরুদ্ধে তাদের গুরুতর অপবাদ রটানোর কারণে। আরবিতে আয়াতটি মাত্র ছয়টি শব্দের, একা দাঁড়াতে পারে না। ৪:১৫৫ আয়াতে একটি বাক্য শুরু হয়েছিল ফাবিমা নাকদিহিম মীসাকাহুম দিয়ে, অর্থাৎ তাদের অঙ্গীকার ভাঙার কারণে। এ আয়াত সেই বাক্যেরই ধারাবাহিকতা। বাক্যটি একের পর এক কারণ গুনে যায়, প্রতিটি আগেরটির সঙ্গে জোড়া লাগে ওয়া, অর্থাৎ আর, দিয়ে। তালিকাটি গড়িয়ে যায় ৪:১৫৭ পর্যন্ত। পরে ৪:১৬০ ও ৪:১৬১ আয়াতে একই ধাঁচের হিসাব আবার শুরু হয়।"
+          },
+          {
+            "en": "Why a list here at all? The passage began in 4:153, with the People of the Scripture asking the Prophet ﷺ to bring a book down to them from the sky. As-Sa'di, writing on this run of verses, says that people who had done such things should not be wondered at for making such a demand, and that setting an opponent's own record beside his objection is among the best ways of answering it. He adds that Allah only points to these deeds here, and sets them out at length in the places that suit them.",
+            "bn": "এখানে তালিকা কেন? আলোচনাটি শুরু হয়েছিল ৪:১৫৩ আয়াতে। কিতাবধারীরা নবী ﷺ-এর কাছে দাবি করেছিল, আসমান থেকে তাদের জন্য একটা কিতাব নামিয়ে আনা হোক। এ আয়াতগুলোর আলোচনায় সা'দী বলেন, যারা এসব কাজ করেছে, তারা এমন দাবি তুললে অবাক হওয়ার কিছু নেই। তাঁর মতে, বিরোধীর আপত্তির পাশে তার নিজের কাজের খতিয়ান রেখে দেওয়া জবাব দেওয়ার সবচেয়ে ভালো পথগুলোর একটি। তিনি আরও বলেন, আল্লাহ এখানে কাজগুলোর দিকে শুধু ইশারা করেছেন। বিস্তারিত বলেছেন অন্য জায়গায়, যেখানে বিস্তারিত বলাই মানানসই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Disbelief Named Once More",
+          "bn": "কুফরের কথা আরেকবার"
+        },
+        "p": [
+          {
+            "en": "Disbelief has already been named in 4:155: their disbelief in the signs of Allah, and the sealing of their hearts for their disbelief. Why name it again? Al-Qurtubi gives two answers. First, it is repeated to tell us that they disbelieved, disbelief upon disbelief. Then, introduced with the words it is said, a second reading: the meaning is their disbelief in the Messiah, left unstated because what follows points to it, since 4:157 turns at once to their claim about Isa (AS). He records both without choosing.",
+            "bn": "কুফরের কথা ৪:১৫৫ আয়াতেই এসেছে: আল্লাহর আয়াতের প্রতি তাদের কুফর, আর সেই কুফরের কারণে তাদের অন্তরে মোহর পড়া। তাহলে আবার কেন? কুরতুবী দুটি জবাব দেন। প্রথমটি হলো, কথাটা ফিরিয়ে আনা হয়েছে এ খবর দিতে যে তারা কুফরের পর আবার কুফর করেছে। এরপর 'বলা হয়' কথাটি দিয়ে তিনি দ্বিতীয় পাঠ আনেন: এখানে উদ্দেশ্য মাসীহের প্রতি তাদের কুফর। শব্দটা উহ্য রাখা হয়েছে, কারণ পরের অংশই সেদিকে ইঙ্গিত করে। ৪:১৫৭ আয়াত তো সঙ্গে সঙ্গে ঈসা (আঃ)-কে নিয়ে তাদের দাবির কথায় চলে যায়। কুরতুবী দুটোই উল্লেখ করেন, কোনোটিকে বেছে নেন না।"
+          },
+          {
+            "en": "He also settles a point of grammar that shapes the meaning. The word that governs bi-kufrihim, he says, is the same one that governs bi-naqdihim in 4:155, because the one is joined to the other, and it cannot be the verb taba'a, sealed. That governing word is never spoken in the verses. Al-Muyassar supplies it in its paraphrase: likewise We cursed them because of their disbelief and their fabrication against Maryam. So the slander stands among the causes of a curse, not among the causes of the sealing.",
+            "bn": "ব্যাকরণের একটা প্রশ্নেরও তিনি মীমাংসা করেন, যার ওপর অর্থ নির্ভর করে। তাঁর মতে, বিকুফরিহিম শব্দকে যে শব্দটি নিয়ন্ত্রণ করছে, ৪:১৫৫ আয়াতে বিনাকদিহিম শব্দকেও সেটিই নিয়ন্ত্রণ করছে, কারণ একটিকে অন্যটির সঙ্গে জোড়া হয়েছে। আর সেটি তাবাআ, অর্থাৎ মোহর মেরেছেন, ক্রিয়াটি হতে পারে না। নিয়ন্ত্রক শব্দটি আয়াতগুলোতে কোথাও উচ্চারিত হয়নি। আল-মুয়াসসার তার ব্যাখ্যায় সেটি বসিয়ে দেয়: এভাবেই আমি তাদের লানত করেছি তাদের কুফরের কারণে, আর মারইয়ামের বিরুদ্ধে তাদের মিথ্যা রটনার কারণে। অতএব অপবাদটি লানতের কারণগুলোর মধ্যে পড়ে, মোহর পড়ার কারণগুলোর মধ্যে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Charge Laid Against Her",
+          "bn": "তাঁর ওপর চাপানো অভিযোগ"
+        },
+        "p": [
+          {
+            "en": "What was the slander? At-Tabari explains the clause as their fabrication against her and their accusing her of zina, unlawful intercourse, and says the people of interpretation said the same. He gives three reports. From Ibn Abbas, through Ali ibn Abi Talha: they accused her of zina. From as-Suddi: when they charged her with zina. From Juwaybir: they said, she committed zina. Al-Baghawi says it in one line, when they accused her of zina, and al-Muyassar adds the words that matter most: and she is innocent of it.",
+            "bn": "অপবাদটা কী ছিল? তাবারী অংশটির ব্যাখ্যা করেন এভাবে: মারইয়ামের বিরুদ্ধে তাদের মিথ্যা রটনা, আর তাঁকে যিনা, অর্থাৎ অবৈধ সম্পর্কের অভিযোগে অভিযুক্ত করা। তিনি বলেন, তাফসীরকারেরাও একই কথা বলেছেন। এরপর তিনটি বর্ণনা আনেন। ইবন আব্বাস থেকে, আলী ইবন আবী তালহার সূত্রে: তারা তাঁকে যিনার অপবাদ দিয়েছিল। সুদ্দী থেকে: যখন তারা তাঁর ওপর যিনার অভিযোগ চাপাল। জুওয়াইবির থেকে: তারা বলেছিল, সে যিনা করেছে। বাগাভী কথাটা এক লাইনে বলেন: যখন তারা তাঁকে যিনার অপবাদ দিল। আর আল-মুয়াসসার যোগ করে সবচেয়ে জরুরি কথাটি: অথচ তিনি এ থেকে সম্পূর্ণ নির্দোষ।"
+          },
+          {
+            "en": "Ibn Kathir brings the same report from Ibn Abbas through Ali ibn Abi Talha, and names as-Suddi, Juwaybir, Muhammad ibn Ishaq and more than one other as saying it. He adds that this is plain from the verse itself: they threw grave charges at her and at her son, making her out to be an adulteress who had conceived her child that way. So the slander did not stop with her. A charge against the mother was also a charge against the birth of Isa (AS), the sign that Allah Himself had announced to her.",
+            "bn": "ইবন কাসীরও ইবন আব্বাস থেকে আলী ইবন আবী তালহার সূত্রে একই বর্ণনা আনেন। তিনি জানান, সুদ্দী, জুওয়াইবির, মুহাম্মাদ ইবন ইসহাক এবং আরও একাধিক জন একই কথা বলেছেন। তাঁর মতে, আয়াত থেকেই কথাটা স্পষ্ট। তারা মারইয়াম ও তাঁর পুত্র দুজনের ওপরই ভয়ংকর অভিযোগ ছুড়েছিল। তাঁকে বানিয়েছিল ব্যভিচারিণী, যিনি সেভাবেই সন্তান গর্ভে ধরেছেন। ফলে অপবাদ তাঁর একার ওপর থামেনি। মায়ের বিরুদ্ধে অভিযোগ মানে ঈসা (আঃ)-এর জন্মের বিরুদ্ধেও অভিযোগ, অথচ সেই জন্মকে আল্লাহ নিজেই নিদর্শন বলে তাঁকে আগাম খবর দিয়েছিলেন।"
+          },
+          {
+            "en": "Al-Qurtubi gives a sharper detail: the great slander was their accusing her with Yusuf the carpenter, who, he says, was one of the righteous among them. That is his report, and the verse itself names no one. On one point the commentators fetched for this verse all agree: the charge was zina, and it was false. None of them attaches a hadith to this verse, and none is needed to read it. The verse is about what was said, and about the woman it was said against.",
+            "bn": "কুরতুবী আরও নির্দিষ্ট একটি তথ্য দেন: গুরুতর অপবাদটি ছিল ইউসুফ নাজ্জার, অর্থাৎ ছুতার ইউসুফকে জড়িয়ে তাঁকে অভিযুক্ত করা। কুরতুবীর ভাষায়, এই লোক ছিলেন তাদের মধ্যকার নেককারদের একজন। এটা তাঁর বর্ণনা, আয়াত নিজে কারও নাম নেয় না। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, সবগুলো এক জায়গায় একমত: অভিযোগটি ছিল যিনার, আর তা ছিল মিথ্যা। তাদের কেউ এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেননি, আর আয়াতটি বুঝতে কোনো হাদীসের দরকারও পড়ে না। আয়াতের বিষয় হলো কী বলা হয়েছিল, আর কার বিরুদ্ধে বলা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Proof, and No Guilt",
+          "bn": "প্রমাণও নেই, দোষও নেই"
+        },
+        "p": [
+          {
+            "en": "What made it great? At-Tabari answers in one sentence. It is the great slander because they accused her of this while she was innocent of what they accused her of, with no established proof and no evidence, and so they slandered her with false speech. Two things sit inside his answer. The woman was innocent, and the accusers had nothing in their hands. Either alone would condemn the charge. Together they make it, in the verse's own word, 'azim, great: a weight out of all proportion to the breath it took to say it.",
+            "bn": "অপবাদটা গুরুতর কেন? তাবারী এক বাক্যে জবাব দেন। এটাই সেই গুরুতর অপবাদ, কারণ তারা তাঁকে এমন বিষয়ে অভিযুক্ত করেছিল যা থেকে তিনি নির্দোষ ছিলেন, আর তাদের হাতে কোনো প্রতিষ্ঠিত প্রমাণ ছিল না, কোনো দলিলও ছিল না। এভাবে মিথ্যা কথা দিয়ে তারা তাঁর ওপর অপবাদ চাপিয়েছিল। তাঁর জবাবের ভেতরে দুটি কথা আছে। নারীটি নির্দোষ ছিলেন, আর অভিযোগকারীদের হাতে কিছুই ছিল না। একটিই অভিযোগকে বাতিল করার জন্য যথেষ্ট। দুটো একসঙ্গে মিলে তাকে বানায় আয়াতের ভাষায় আযীম, গুরুতর। মুখে বলতে এক নিঃশ্বাস লাগে, অথচ ভার তার চেয়ে বহুগুণ বেশি।"
+          },
+          {
+            "en": "Al-Qurtubi defines the word itself: buhtan is a lie so excessive that it astonishes the one who hears it. A reader may also notice the word at-Tabari reaches for, firya, a fabrication. It comes from the same root as fariyya, the word Maryam's people threw at her in 19:27 when she came carrying her son: you have brought a thing unheard of. They called her deed a monstrous invention. The commentator, using the same letters, gives that name back to the charge they made.",
+            "bn": "কুরতুবী শব্দটির সংজ্ঞা দেন: বুহতান হলো এমন মাত্রাছাড়া মিথ্যা, যা শুনে শ্রোতা হতভম্ব হয়ে যায়। পাঠক আরেকটি জিনিস খেয়াল করতে পারেন। তাবারী এখানে যে শব্দটি বেছে নেন, তা হলো ফিরয়া, অর্থাৎ বানানো মিথ্যা। এর ধাতু আর ফারিয়্যা শব্দের ধাতু একই। ১৯:২৭ আয়াতে মারইয়াম যখন সন্তান কোলে নিয়ে তাঁর সম্প্রদায়ের কাছে এলেন, তারা তাঁকে এই শব্দটিই ছুড়ে দিয়েছিল: তুমি তো এক অদ্ভুত কাণ্ড নিয়ে এসেছ। তারা তাঁর কাজকে বলেছিল ভয়ংকর বানোয়াট কিছু। তাফসীরকার একই অক্ষরগুলো দিয়ে সেই নাম ফিরিয়ে দেন তাদের নিজেদের অভিযোগের গায়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Qur'an Says of Her",
+          "bn": "কুরআন তাঁর সম্পর্কে যা বলে"
+        },
+        "p": [
+          {
+            "en": "The Qur'an answers the charge with its own testimony, and it does so more than once. In 3:42 the angels tell her that Allah has chosen her, purified her, and chosen her above the women of the worlds. In 21:91 and again in 66:12 she is the one who guarded her chastity, and 66:12 adds that she believed in the words of her Lord and His books and was among the devoutly obedient. In 5:75 her son is a messenger, and she is called siddiqa, a woman of truth.",
+            "bn": "অভিযোগের জবাব কুরআন নিজের সাক্ষ্য দিয়ে দেয়, আর তা একবার নয়। ৩:৪২ আয়াতে ফেরেশতারা তাঁকে বলেন, আল্লাহ তাঁকে বেছে নিয়েছেন, পবিত্র করেছেন, আর জগতের সব নারীর ওপর তাঁকে মনোনীত করেছেন। ২১:৯১ আয়াতে, আবার ৬৬:১২ আয়াতে তিনি সেই নারী, যিনি নিজের সতীত্ব রক্ষা করেছিলেন। ৬৬:১২ আরও বলে, তিনি তাঁর রবের বাণী ও কিতাবসমূহকে সত্য বলে মেনেছিলেন, আর ছিলেন একান্ত অনুগতদের একজন। ৫:৭৫ আয়াতে তাঁর পুত্রকে বলা হয়েছে রাসূল, আর তাঁকে বলা হয়েছে সিদ্দীকা, সত্যনিষ্ঠ নারী।"
+          },
+          {
+            "en": "Her own words are on record too. In 19:20, told she would have a son, she asks how that can be when no man has touched her and she has not been unchaste, wa-lam aku baghiyya. In 19:28 her people say: sister of Harun, your father was not a man of evil, and your mother was not unchaste, wa-ma kanat ummuki baghiyya. The word she had used to clear herself before the angel is the very word they turned against her, as if to say that she alone had fallen from a clean family.",
+            "bn": "তাঁর নিজের কথাও লেখা আছে। ১৯:২০ আয়াতে পুত্রের সুসংবাদ শুনে তিনি জানতে চান, এটা কীভাবে হবে, যখন কোনো পুরুষ তাঁকে স্পর্শ করেনি, আর তিনি অসতীও নন: ওয়া লাম আকু বাগিয়্যা। ১৯:২৮ আয়াতে তাঁর সম্প্রদায় বলে: হে হারূনের বোন, তোমার বাবা খারাপ লোক ছিলেন না, তোমার মা-ও অসতী ছিলেন না: ওয়া মা কানাত উম্মুকি বাগিয়্যা। ফেরেশতার সামনে নিজেকে নির্দোষ বলতে তিনি যে শব্দটি ব্যবহার করেছিলেন, ঠিক সেই শব্দটিই তারা তাঁর বিরুদ্ধে ঘুরিয়ে দেয়। যেন বলতে চায়, এমন পরিষ্কার পরিবারে কেবল তুমিই পড়ে গেছ।"
+          },
+          {
+            "en": "Then 19:29 and 19:30: she pointed to the child, they asked how they could speak to an infant in the cradle, and he spoke: indeed, I am the servant of Allah. The defence of her honour did not come from her own pleading. It came from her Lord, through the very son whose birth they held against her. The verse that records the charge is six words long. Her standing is told in Al Imran, Maryam, al-Anbiya, al-Ma'ida and at-Tahrim, and one surah of the Qur'an carries her name.",
+            "bn": "এরপর ১৯:২৯ ও ১৯:৩০ আয়াত। তিনি শিশুর দিকে ইশারা করলেন। তারা বলল, দোলনার শিশুর সঙ্গে আমরা কীভাবে কথা বলব? তখন শিশুটি বলে উঠল: আমি তো আল্লাহর বান্দা। তাঁর সম্মানের পক্ষে সাফাই আসেনি তাঁর নিজের অনুনয় থেকে। এসেছিল তাঁর রবের কাছ থেকে, সেই সন্তানের মুখ দিয়ে, যার জন্মকেই তারা তাঁর দোষ বানিয়েছিল। সূরা নিসায় অভিযোগের কথা যে আয়াতে, তা মাত্র ছয়টি শব্দের। অথচ তাঁর মর্যাদার কথা এসেছে আলে ইমরান, মারইয়াম, আম্বিয়া, মায়িদা ও তাহরীমে, আর কুরআনের একটি পুরো সূরা তাঁর নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Buhtan Appears Again",
+          "bn": "বুহতান শব্দ আর কোথায়"
+        },
+        "p": [
+          {
+            "en": "The same two words, buhtanun 'azim, come back in 24:16, in a passage about a falsehood spread among the believers themselves. There the Qur'an tells them what they should have said the moment they heard it: it is not for us to speak of this; glory be to You, this is a great slander. The verse before it, 24:15, describes how the rumour moved, taken up on tongues and repeated by mouths without knowledge, thought light when it was, in the sight of Allah, 'azim, tremendous.",
+            "bn": "একই দুটি শব্দ, বুহতানুন আযীম, আবার আসে ২৪:১৬ আয়াতে। সেখানে প্রসঙ্গ মু'মিনদের নিজেদের মধ্যে ছড়ানো এক মিথ্যা কথা। কুরআন তাদের জানিয়ে দেয়, শোনামাত্র তাদের কী বলা উচিত ছিল: এ নিয়ে কথা বলা আমাদের সাজে না। সুবহানাকা, এটা তো এক গুরুতর অপবাদ। তার আগের আয়াত, ২৪:১৫, দেখায় গুজবটা কীভাবে চলেছিল। জিভে জিভে লুফে নেওয়া হয়েছিল, না জেনে মুখে মুখে বলা হয়েছিল। লোকেরা একে হালকা ভেবেছিল, অথচ আল্লাহর কাছে তা ছিল আযীম, অতি গুরুতর।"
+          },
+          {
+            "en": "The same chapter sets the law for such a charge. In 24:4, those who accuse chaste women and do not bring four witnesses are to be lashed, and their testimony is never to be accepted again. In 24:23, those who accuse chaste, unaware, believing women are cursed in this world and the Hereafter. The verb there is yarmuna, they throw, the very verb the commentators used for what was done to Maryam: ramawha bil-zina, they threw the charge of zina at her.",
+            "bn": "একই সূরায় এমন অভিযোগের আইনও দেওয়া আছে। ২৪:৪ আয়াতে বলা হয়েছে, যারা সতী নারীদের অপবাদ দেয়, তারপর চারজন সাক্ষী হাজির করতে পারে না, তাদের বেত্রাঘাত করতে হবে, আর কখনো তাদের সাক্ষ্য গ্রহণ করা হবে না। ২৪:২৩ আয়াতে বলা হয়েছে, যারা সতী, সরলমনা, মু'মিন নারীদের অপবাদ দেয়, তারা দুনিয়া ও আখিরাতে লানতপ্রাপ্ত। সেখানে ক্রিয়াটি ইয়ারমূনা, অর্থাৎ ছুড়ে মারে। মারইয়ামের সঙ্গে যা করা হয়েছিল, তাফসীরকারেরাও ঠিক এই ক্রিয়াই ব্যবহার করেছেন: রামাওহা বিয্যিনা, তারা তাঁর দিকে যিনার অভিযোগ ছুড়ে মেরেছিল।"
+          },
+          {
+            "en": "Surat an-Nisa itself gives the measure earlier on. In 4:112, whoever earns a fault or a sin and then throws it at an innocent person, yarmi bihi bari'an, has taken on himself buhtan and a manifest sin. In 33:58, those who harm believing men and women for what they did not earn have borne buhtan and manifest sin. Across these verses buhtan is not simply a lie. It is a false charge laid on someone who did not deserve it, and the innocence of the target is what makes it heavy.",
+            "bn": "সূরা নিসা নিজেই আগের দিকে মাপকাঠিটা দিয়ে রেখেছে। ৪:১১২ আয়াতে বলা হয়েছে, যে কোনো ভুল বা গুনাহ করে তারপর তা কোনো নির্দোষ মানুষের দিকে ছুড়ে দেয়, ইয়ারমি বিহী বারীআন, সে নিজের কাঁধে তুলে নেয় বুহতান আর স্পষ্ট গুনাহ। ৩৩:৫৮ আয়াতে বলা হয়েছে, যারা মু'মিন নারী-পুরুষকে এমন কিছুর জন্য কষ্ট দেয় যা তারা করেনি, তারা বুহতান আর স্পষ্ট গুনাহর বোঝা বহন করে। এসব আয়াতে বুহতান শুধু মিথ্যা নয়। এ হলো এমন মানুষের ঘাড়ে চাপানো মিথ্যা অভিযোগ, যে তার যোগ্য নয়। যার ওপর চাপানো হলো, তার নির্দোষ হওয়াই অভিযোগটাকে এত ভারী করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Sentence on a People",
+          "bn": "গোটা জাতির ওপর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "Plainly, then. The verse names a slander that some people of that time spoke against Maryam. It describes what the text describes, and nothing more. It is not a verdict on Jews as a people, then or now, and it licenses nothing against any person or community living today: no insult, no hostility, and no present-day political use. The passage keeps that line itself. In 4:155 it says only a few of them believe, and 4:162 opens with those firm in knowledge among them, who believe and are promised a great reward.",
+            "bn": "তাহলে সোজা কথা। আয়াতটি এমন এক অপবাদের কথা বলে, যা সে যুগের কিছু মানুষ মারইয়ামের বিরুদ্ধে রটিয়েছিল। আয়াত যা বর্ণনা করে, শুধু সেটুকুই বর্ণনা করে, এর বেশি কিছু নয়। এটা ইহুদিদের গোটা জাতির ওপর কোনো রায় নয়, না সেকালের, না আজকের। আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। গালি নয়, শত্রুতা নয়, আজকের কোনো রাজনৈতিক কাজে ব্যবহারও নয়। আলোচনাটি নিজেই এ সীমা টেনে রেখেছে। ৪:১৫৫ আয়াতে বলা হয়েছে, তাদের অল্প কিছু মানুষ ঈমান আনে। আর ৪:১৬২ শুরু হয় তাদের মধ্যকার জ্ঞানে পাকা মানুষদের কথা দিয়ে, যারা ঈমান আনে এবং যাদের জন্য মহাপুরস্কারের ওয়াদা আছে।"
+          },
+          {
+            "en": "There is a second caution, for Muslims. Some reports add further detail to what was said against her. This article leaves those details out. They add nothing to the verse's lesson, and repeating a slander at length, even in order to condemn it, keeps it alive on the tongue. The Qur'an itself records the charge in a single phrase and spends its words on her innocence. A reader who honours Maryam follows that proportion: name the lie once, briefly, and then speak of who she really was.",
+            "bn": "দ্বিতীয় সতর্কতাটা মুসলমানদের জন্য। কিছু বর্ণনা তাঁর বিরুদ্ধে বলা কথাগুলোর আরও খুঁটিনাটি যোগ করে। এ লেখায় সেগুলো রাখা হয়নি। আয়াতের শিক্ষায় সেগুলো কিছুই যোগ করে না। তা ছাড়া কোনো অপবাদ নিন্দা করার জন্যও যদি বারবার বিস্তারিত বলা হয়, তবু তা জিভের ডগায় বেঁচে থাকে। কুরআন নিজে অভিযোগটি লিখেছে এক টুকরো কথায়, আর তার শব্দ খরচ করেছে তাঁর নির্দোষ হওয়ার বর্ণনায়। যে পাঠক মারইয়ামকে সম্মান করেন, তিনি এই অনুপাতটাই মেনে চলেন। মিথ্যাটার নাম একবার নিন, সংক্ষেপে। তারপর বলুন তিনি আসলে কে ছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping a Good Name Safe",
+          "bn": "সুনাম নিরাপদ রাখা"
+        },
+        "p": [
+          {
+            "en": "Few readers will ever accuse anyone of what was said about Maryam. But the habit behind it is common, and at-Tabari has named it in two words: no thabat and no burhan, nothing established and no evidence. Talk about a person's honour often moves on less than that, on a hint, a forwarded message, a story told with a knowing look. Before passing anything on about someone's private life, the verse leaves one question to ask: what proof is there? If there is none, the Qur'an has already given the thing its name.",
+            "bn": "মারইয়ামের বিরুদ্ধে যে কথা বলা হয়েছিল, তেমন অভিযোগ খুব কম পাঠকই কখনো কারও বিরুদ্ধে তুলবেন। কিন্তু এর পেছনের অভ্যাসটা খুবই সাধারণ। তাবারী দুই শব্দে তার নাম দিয়েছেন: সাবাত নেই, বুরহান নেই, প্রতিষ্ঠিত কিছু নেই, কোনো প্রমাণ নেই। কারও সম্মান নিয়ে কথা প্রায়ই এর চেয়েও কম পুঁজিতে চলে। একটা ইঙ্গিত, একটা ফরোয়ার্ড করা মেসেজ, অর্থপূর্ণ চাহনি দিয়ে বলা একটা গল্প। কারও ব্যক্তিগত জীবন নিয়ে কিছু ছড়ানোর আগে আয়াতটি একটি প্রশ্ন হাতে ধরিয়ে দেয়: প্রমাণ কোথায়? প্রমাণ না থাকলে কুরআন জিনিসটার নাম আগেই দিয়ে রেখেছে।"
+          },
+          {
+            "en": "The words taught in 24:16 are short enough to remember: it is not for us to speak of this; glory be to You, this is a great slander. They begin with silence, not with argument. The first duty when a rumour reaches us is to stop it there, and the second is to think well of the one it is about, as 24:12 asks the believers to do. Silence while a friend's name is torn apart is also a choice.",
+            "bn": "২৪:১৬ আয়াতে শেখানো কথাগুলো মনে রাখার মতো ছোট: এ নিয়ে কথা বলা আমাদের সাজে না। সুবহানাকা, এটা তো এক গুরুতর অপবাদ। শুরুটা তর্ক দিয়ে নয়, চুপ থাকা দিয়ে। গুজব কানে এলে প্রথম দায়িত্ব সেটাকে সেখানেই থামিয়ে দেওয়া। দ্বিতীয় দায়িত্ব, যাকে নিয়ে কথা, তার সম্পর্কে ভালো ধারণা রাখা, যেমনটা ২৪:১২ আয়াত মু'মিনদের কাছে চায়। চোখের সামনে বন্ধুর সুনাম ছিঁড়ে-খুঁড়ে যেতে দেখেও চুপ থাকা, সেটাও একটা সিদ্ধান্ত।"
+          },
+          {
+            "en": "And there is comfort here for anyone who has been falsely accused. Maryam was slandered by her own people, and she did not answer them herself; she had vowed silence for that day (19:26), and she pointed to the child. Allah answered for her, in the cradle and in the Book, and her name is recited today with honour wherever the Qur'an is read. A false charge can stick for a while in people's mouths. The record that lasts is Allah's, and He keeps it with justice.",
+            "bn": "যাঁকে কখনো মিথ্যা অভিযোগে অভিযুক্ত করা হয়েছে, তাঁর জন্য এখানে সান্ত্বনাও আছে। মারইয়ামকে অপবাদ দিয়েছিল তাঁর নিজের সম্প্রদায়। তিনি নিজে তাদের জবাব দেননি। সেদিন তিনি চুপ থাকার মানত করেছিলেন (১৯:২৬), তাই শুধু শিশুটির দিকে ইশারা করেছিলেন। আল্লাহ তাঁর হয়ে জবাব দিয়েছেন, দোলনায় এবং কিতাবে। আজ যেখানেই কুরআন পড়া হয়, সেখানেই তাঁর নাম সম্মানের সঙ্গে তিলাওয়াত হয়। মিথ্যা অভিযোগ কিছুদিন মানুষের মুখে লেগে থাকতে পারে। কিন্তু যে খাতা টিকে থাকে, তা আল্লাহর খাতা, আর তিনি তা রাখেন ন্যায়ের সঙ্গে।"
+          }
+        ]
+      }
+    ]
+  },
   "4:157-159": {
     "sections": [
       {
