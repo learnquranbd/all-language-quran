@@ -41245,6 +41245,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When warned that you are causing harm, examine the act before defending it; calling something reform does not make it reform.",
     "lessonBn": "কেউ যদি বলে আপনার কাজে ক্ষতি হচ্ছে, সাফাই দেওয়ার আগে কাজটা যাচাই করুন। কোনো কিছুকে সংশোধন বলে ডাকলেই তা সংশোধন হয়ে যায় না।"
+  },
+  "2:81": {
+    "reflectionEn": "Some people had told themselves the Fire would touch them for a few counted days at most. The answer is one word, bala: not so. Then comes a rule for everyone. Whoever earns evil, and is surrounded by his sin, belongs to the Fire and stays in it. The picture is of a wall closing in. A single wrong does not build it. It rises as sin is laid on sin, with no turning back, until no way out is left and nothing good remains inside. Faith itself keeps a gap in that wall. Still the verse turns to every reader. Which wrongs am I stacking up while I tell myself the cost will be small? And when did I last turn back?",
+    "reflectionBn": "কিছু লোক নিজেদের বুঝিয়ে রেখেছিল, আগুন তাদের ছোঁবে বড়জোর গোনা কয়েক দিন। জবাব এসেছে এক শব্দে, বালা: তা নয়। তারপর এসেছে সবার জন্য এক নিয়ম। যে মন্দ উপার্জন করে আর তার গুনাহ তাকে ঘিরে ফেলে, সে আগুনের লোক, সেখানেই সে থাকবে। ছবিটা চারদিক থেকে এগিয়ে আসা এক দেয়ালের। একটা ভুলে এ দেয়াল ওঠে না। ওঠে তখন, যখন গুনাহের উপর গুনাহ চাপে, ফিরে আসা হয় না, শেষে বেরোনোর কোনো পথ থাকে না, ভেতরে ভালো কিছুও আর বাকি থাকে না। ঈমান নিজেই সেই দেয়ালে একটা ফাঁক রেখে দেয়। তবু আয়াতটি প্রত্যেক পাঠকের দিকে ফেরে। কোন কোন অন্যায় আমি জমিয়ে চলেছি, আর মনকে বলছি দাম তো সামান্যই? আর শেষ কবে আমি ফিরে এসেছি?",
+    "pointsEn": [
+      "Which comfortable sentence about my own end do I repeat to myself with no promise from Allah behind it?",
+      "Is there a wrong I keep going back to because each single time looks too small to matter?",
+      "Where has a habit already closed one side of the wall around me, and what would turning back from it look like today?",
+      "Do I treat my faith as permission to keep sinning, or as the gap through which I return?",
+      "When I read 'they will abide therein eternally', do I think only of other people, or let it hurry my own repentance?"
+    ],
+    "pointsBn": [
+      "নিজের পরিণাম নিয়ে কোন আরামদায়ক কথাটা আমি বারবার নিজেকে শোনাই, অথচ তার পেছনে আল্লাহর কোনো প্রতিশ্রুতি নেই?",
+      "এমন কোনো অন্যায় কি আছে, যেখানে আমি বারবার ফিরে যাই, কারণ প্রতিবারেরটা আলাদা করে খুব ছোট মনে হয়?",
+      "কোন অভ্যাস আমার চারপাশের দেয়ালের একটা দিক এরই মধ্যে বন্ধ করে দিয়েছে? আজ সেখান থেকে ফিরে আসা দেখতে কেমন হবে?",
+      "আমার ঈমানকে কি আমি গুনাহ চালিয়ে যাওয়ার ছাড়পত্র বানিয়েছি, নাকি সেই ফাঁক, যা দিয়ে আমি ফিরে আসি?",
+      "'সেখানে তারা চিরকাল থাকবে' পড়ার সময় কি শুধু অন্যদের কথা ভাবি, নাকি কথাটা আমার নিজের তওবাকে তাড়া দেয়?"
+    ],
+    "lessonEn": "Hope is not a promise you can write for yourself; turn back before sins gather around you and leave no way out.",
+    "lessonBn": "আশা এমন প্রতিশ্রুতি নয় যা নিজে নিজে লিখে নেওয়া যায়। গুনাহ চারদিক থেকে ঘিরে ধরে বেরোনোর পথ বন্ধ করার আগেই ফিরে আসুন।"
   }
 };
 

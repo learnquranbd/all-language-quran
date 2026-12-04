@@ -3319,6 +3319,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:81": {
+    "sections": [
+      {
+        "h": {
+          "en": "Answered in a Single Word",
+          "bn": "এক শব্দের জবাব"
+        },
+        "p": [
+          {
+            "en": "The verse before this one records a claim. Some said, in 2:80, never will the Fire touch us except for a few numbered days, and the Prophet ﷺ was told to ask whether they had taken a covenant from Allah or were saying about Allah what they did not know. Verse 2:81 does not wait for their reply. It opens with bala, one word that overturns the claim, and then states the rule that settles it. At-Tabari calls the verse Allah's denial of those among the Jews who said it.",
+            "bn": "আগের আয়াতে একটা দাবির কথা আছে। ২:৮০ আয়াতে কিছু লোক বলেছিল, গোনা কয়েক দিন ছাড়া আগুন আমাদের কখনো ছোঁবে না। নবী ﷺ-কে বলা হয়েছিল তাদের জিজ্ঞেস করতে: তোমরা কি আল্লাহর কাছ থেকে কোনো অঙ্গীকার নিয়ে রেখেছ, নাকি আল্লাহর নামে এমন কথা বলছ যা তোমরা জানো না? ২:৮১ আয়াত তাদের উত্তরের অপেক্ষা করে না। শুরুতেই আসে বালা, এক শব্দে দাবিটা উল্টে যায়। তারপর আসে সেই নিয়ম, যা বিষয়টার মীমাংসা করে দেয়। তাবারী বলেন, যে ইহুদিরা এ কথা বলেছিল, এ আয়াত তাদের কথাকে আল্লাহর পক্ষ থেকে মিথ্যা সাব্যস্ত করা।"
+          },
+          {
+            "en": "As-Sa'di widens the frame. What follows bala, he says, is a general ruling for everyone, taking in the Children of Israel and others alike: the one ruling there is, set against their wishes and their claims about who is ruined and who is saved. Ibn Kathir's paraphrase runs the same way: the matter is not as you wished and hoped. The next verse, 2:82, gives the other side of the rule: those who believe and do righteous deeds are the companions of Paradise, abiding in it eternally.",
+            "bn": "সা'দী দৃষ্টিটা আরও প্রশস্ত করেন। তাঁর মতে বালার পরে যা আসে, তা সবার জন্য এক সাধারণ বিধান। বনী ইসরাঈল যেমন এর মধ্যে পড়ে, অন্যরাও তেমনি পড়ে। কে ধ্বংস হবে আর কে নাজাত পাবে, এ নিয়ে তাদের আশা আর দাবির বিপরীতে এটাই একমাত্র বিধান। ইবন কাসীরের ব্যাখ্যাও একই দিকে যায়: ব্যাপারটা তোমাদের ইচ্ছা আর আশার মতো নয়। পরের আয়াত, ২:৮২, একই নিয়মের অন্য দিকটা দেখায়: যারা ঈমান আনে আর নেক আমল করে, তারাই জান্নাতের অধিবাসী, সেখানে তারা চিরকাল থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bala Where Na'am Would Agree",
+          "bn": "যেখানে নাআম মানে সম্মতি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the word. Bala, he says, affirms in any speech that opens with a denial, just as na'am, yes, affirms in a question with no denial in it. Its root is bal, the word that turns away from a flat denial, as in 'Amr did not stand, rather Zayd'. A ya was added so that a speaker could stop on it, since bal cannot end a sentence. Al-Baghawi calls bal and bala particles of correction: they negate the earlier report and affirm the one that follows.",
+            "bn": "শব্দটার ব্যাখ্যা দেন তাবারী। তাঁর মতে, যে কথার শুরুতে অস্বীকৃতি থাকে, সেখানে বালা মানে স্বীকার করা। ঠিক যেমন যে প্রশ্নে অস্বীকৃতি নেই, সেখানে নাআম, অর্থাৎ হ্যাঁ, মানে স্বীকার করা। এর মূল হলো বাল, যা নিরেট অস্বীকৃতি থেকে সরে আসে, যেমন: আমর দাঁড়ায়নি, বরং যায়দ। বাল দিয়ে বাক্য শেষ করা যায় না, তাই শেষে একটা ইয়া জুড়ে দেওয়া হয়েছে, যাতে বক্তা এর উপর থামতে পারে। বাগাভী বাল আর বালাকে বলেন সংশোধনের অব্যয়: আগের খবরকে নাকচ করে, পরের খবরকে প্রতিষ্ঠা করে।"
+          },
+          {
+            "en": "Al-Qurtubi gives two grammatical accounts. Sibawayh held that bala and na'am are not nouns but particles, like bal, and that bala here rebuts their saying that the Fire would not touch them. The Kufan grammarians held that its origin is bal, with a ya added so that one can stop on it, the ya carrying the sense of affirming. Their example: asked 'Did you not take a dinar?', answer na'am and you have confirmed you did not; answer bala and you have said you did.",
+            "bn": "কুরতুবী ব্যাকরণের দুটি ব্যাখ্যা দেন। সীবাওয়াইহের মতে বালা আর নাআম বিশেষ্য নয়, বালের মতোই অব্যয়। আর এখানে বালা তাদের এই কথার জবাব যে আগুন তাদের ছোঁবে না। কূফার ব্যাকরণবিদদের মতে এর মূল বাল। থামার সুবিধার জন্য শেষে ইয়া যোগ হয়েছে, আর সেই ইয়া বহন করে স্বীকারের অর্থ। তাঁদের দেওয়া উদাহরণটি এমন। কেউ জিজ্ঞেস করল, তুমি কি একটা দীনার নাওনি? আপনি নাআম বললে মানে দাঁড়ায়, হ্যাঁ, নিইনি। বালা বললে মানে দাঁড়ায়, নিয়েছি।"
+          },
+          {
+            "en": "He then cites al-Farra': if a man tells his companion 'you have no claim on me' and the other says na'am, he has agreed; if he says bala, he has rejected it, meaning 'I do have a claim on you'. The passage ends with 7:172, where the children of Adam are asked 'Am I not your Lord?' and answer bala, adding that had they said na'am they would have disbelieved. One small word separates assent from denial, and in 2:81 it is aimed at a comfortable belief.",
+            "bn": "এরপর তিনি ফাররার কথা আনেন। কেউ সঙ্গীকে বলল, তোমার কোনো পাওনা আমার কাছে নেই। সঙ্গী নাআম বললে কথাটা মেনে নিল। বালা বললে প্রত্যাখ্যান করল, অর্থাৎ আমার পাওনা তোমার কাছে আছে। আলোচনাটা শেষ হয় ৭:১৭২ আয়াতে গিয়ে। সেখানে আদম সন্তানদের জিজ্ঞেস করা হয়, আমি কি তোমাদের রব নই? তারা বলে বালা। সঙ্গে বলা হয়েছে, তারা নাআম বললে কাফির হয়ে যেত। সম্মতি আর অস্বীকারের মাঝে ফারাক একটিমাত্র ছোট শব্দের। আর ২:৮১ আয়াতে সেই শব্দ তাক করা এক আরামদায়ক বিশ্বাসের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wall Around the House",
+          "bn": "বাড়ির চারপাশের দেয়াল"
+        },
+        "p": [
+          {
+            "en": "Kasaba sayyi'atan: he earned an evil deed. Then wa-ahatat bihi khati'atuhu: and his sin surrounded him. At-Tabari gives the root sense of ihatah as encircling a thing, like the ha'it, the wall that runs around a house and encloses it, and he cites 18:29, a Fire whose walls surround them. Al-Baghawi defines it the same way, as enclosing a thing from all its sides. Al-Kalbi, in al-Baghawi, reads it as 'his sins ruined him', citing 12:66, 'unless you are surrounded', which he glosses as 'unless you perish'.",
+            "bn": "কাসাবা সাইয়িআতান: সে একটা মন্দ কাজ উপার্জন করল। তারপর ওয়া আহাতাত বিহী খাতীআতুহু: আর তার গুনাহ তাকে ঘিরে ফেলল। তাবারী ইহাতার মূল অর্থ বলেন কোনো কিছুকে চারদিক থেকে বেষ্টন করা। যেমন হাইত, অর্থাৎ যে দেয়াল বাড়ির চারপাশ ঘিরে রাখে। এর প্রমাণে তিনি ১৮:২৯ আয়াত আনেন, যেখানে আগুনের প্রাচীর তাদের ঘিরে রাখবে। বাগাভীও একই সংজ্ঞা দেন: কোনো কিছুকে সব দিক থেকে ঘিরে ধরা। বাগাভীর বর্ণনায় কালবী এর অর্থ করেন, তার গুনাহ তাকে ধ্বংস করে দিল। দলিল হিসেবে আনেন ১২:৬৬ আয়াতের 'যদি না তোমরা ঘেরাও হয়ে পড়', যার ব্যাখ্যা তিনি দেন, যদি না তোমরা ধ্বংস হয়ে যাও।"
+          },
+          {
+            "en": "The word for sin is read two ways. Al-Qurtubi reports that Nafi' read khati'atuhu in the plural, his sins, and the other readers in the singular, the singular still carrying the sense of many, as in 'if you count the favour of Allah you could not number it'. Al-Baghawi says the people of Madinah read the plural. Either way the picture is not a single slip but a gathering. Ibn Kathir describes such a person as coming on the Day of Resurrection with no good deed, all of his work evil.",
+            "bn": "গুনাহ শব্দটি দুইভাবে পড়া হয়েছে। কুরতুবী জানান, নাফি' পড়েছেন বহুবচনে, অর্থাৎ তার গুনাহসমূহ। বাকি কারীরা পড়েছেন একবচনে। তবে একবচনেও অর্থ অনেক, যেমন অন্য আয়াতে আছে: আল্লাহর নিয়ামত গুনতে চাইলে তোমরা গুনে শেষ করতে পারবে না। বাগাভী বলেন, মদীনার লোকেরা বহুবচনে পড়েছেন। যেভাবেই পড়া হোক, ছবিটা একবারের পা পিছলানোর নয়, জমে ওঠার। ইবন কাসীর এমন লোকের বর্ণনা দেন এভাবে: কিয়ামতের দিন সে আসবে কোনো নেকি ছাড়া, তার সব আমলই মন্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shirk, Major Sins, or No Return",
+          "bn": "শিরক, কবীরা, না তওবাহীন মৃত্যু"
+        },
+        "p": [
+          {
+            "en": "What is the evil deed, and what is the sin that surrounds? The early answers fall into groups. Many said the evil deed is shirk. At-Tabari narrates it from Abu Wa'il, Mujahid, Qatadah, 'Ata' and ar-Rabi'; 'Ata', asked by Ibn Jurayj, answered 'shirk' and recited 27:90, on those who come with evil being flung on their faces into the Fire. At-Tabari also carries a report from Ibn 'Abbas (RA): whoever acts as you act and disbelieves as you disbelieve, until his disbelief surrounds whatever good he had.",
+            "bn": "মন্দ কাজটা কী, আর ঘিরে ধরা গুনাহই বা কী? প্রথম যুগের উত্তরগুলো কয়েকটা দলে ভাগ হয়। অনেকে বলেছেন, মন্দ কাজ মানে শিরক। তাবারী এ মত বর্ণনা করেন আবূ ওয়াইল, মুজাহিদ, কাতাদা, আতা ও রাবী থেকে। ইবন জুরাইজ আতাকে জিজ্ঞেস করলে তিনি বলেন, শিরক। তারপর তিলাওয়াত করেন ২৭:৯০ আয়াত, যারা মন্দ নিয়ে আসবে তাদের উপুড় করে আগুনে ফেলা হবে। তাবারী ইবন আব্বাস (রাঃ) থেকেও একটি বর্ণনা আনেন: যে তোমাদের মতো কাজ করে, তোমাদের মতো কুফরি করে, শেষে তার কুফর তার যা কিছু নেকি ছিল সব ঘিরে ফেলে।"
+          },
+          {
+            "en": "Others read it more widely. As-Suddi, in at-Tabari, said the evil deeds are the sins for which Allah has promised the Fire, and Ibn Kathir reports al-Hasan and as-Suddi saying the evil deed is one of the major sins. Some split the two words: al-Qurtubi reports al-Hasan and Qatadah saying the sayyi'ah is shirk and the khati'ah a major sin. When a man asked al-Hasan about the surrounding sin, at-Tabari records his reply: we do not know what the khati'ah is; my son, recite the Quran, and every verse in which Allah promised the Fire, that is the khati'ah.",
+            "bn": "অন্যরা অর্থটা আরও বিস্তৃত করেছেন। তাবারীর বর্ণনায় সুদ্দী বলেন, মন্দ কাজ মানে সেসব গুনাহ, যার জন্য আল্লাহ আগুনের প্রতিশ্রুতি দিয়েছেন। ইবন কাসীর জানান, হাসান ও সুদ্দীর মতে মন্দ কাজ মানে কবীরা গুনাহগুলোর কোনো একটি। কেউ কেউ শব্দ দুটিকে আলাদা করেছেন। কুরতুবী জানান, হাসান ও কাতাদার মতে সাইয়িআ হলো শিরক, আর খাতীআ কবীরা গুনাহ। এক লোক হাসানকে ঘিরে ধরা গুনাহ সম্পর্কে জিজ্ঞেস করেছিল। তাবারী তাঁর উত্তরটা লিখে রেখেছেন: খাতীআ কী, আমরা জানি না। বাছা, কুরআন তিলাওয়াত করো। যে আয়াতেই আল্লাহ আগুনের প্রতিশ্রুতি দিয়েছেন, সেটাই খাতীআ।"
+          },
+          {
+            "en": "A third group put the weight on how a life ends. Ar-Rabi' ibn Khuthaym said it is the one who dies on his sin before he repents; at-Tabari has the same sense from Abu Razin, ad-Dahhak, al-A'mash and as-Suddi, and al-Baghawi has it from 'Ikrimah. Al-Baghawi also gives Mujahid's picture: sins that surround the heart, rising with each new sin until they cover it, and that is the rayn. Al-Baghawi, though, lists ad-Dahhak among those who said shirk. Ibn Kathir closes his survey: all these sayings are close in meaning, and Allah knows best.",
+            "bn": "তৃতীয় একদল জোর দিয়েছেন জীবনের শেষটার উপর। রাবী ইবন খুসাইম বলেন, এ সেই লোক, যে তওবা করার আগেই নিজের গুনাহের উপর মারা যায়। তাবারী একই অর্থ আনেন আবূ রাযীন, যাহহাক, আ'মাশ ও সুদ্দী থেকে, আর বাগাভী আনেন ইকরিমা থেকে। বাগাভী মুজাহিদের একটা ছবিও তুলে ধরেন: গুনাহ অন্তরকে ঘিরে ধরে, প্রতিটি নতুন গুনাহে উঁচু হতে হতে শেষে অন্তরটা ঢেকে ফেলে, আর এটাই রাইন। তবে বাগাভী যাহহাককে গুনেছেন শিরকের মত যাঁরা দিয়েছেন তাঁদের দলে। ইবন কাসীর তাঁর আলোচনা শেষ করেন এই বলে: এসব মত অর্থের দিক থেকে কাছাকাছি, আর আল্লাহই ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Faith Leaves a Gap",
+          "bn": "ঈমান কেন ফাঁক রেখে দেয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes a position and argues it. The evil deed here, he says, is one kind among many, though the wording looks general, because Allah decreed eternity in the Fire for its people, and that eternity belongs to those who disbelieve in Allah, not to the people of faith; on this, he says, the reports from the Prophet ﷺ are many and agree, though he quotes none here. He also points to 2:82, which promises eternity in Paradise to those who believe, so the two groups cannot be the same people.",
+            "bn": "তাবারী একটা অবস্থান নেন এবং তার পক্ষে যুক্তি দেন। তাঁর মতে শব্দটা সাধারণ দেখালেও এখানে মন্দ কাজ বলতে বিশেষ এক ধরনের মন্দ কাজ বোঝানো হয়েছে। কারণ আল্লাহ এর লোকদের জন্য আগুনে চিরকাল থাকার ফয়সালা দিয়েছেন। আর সেই চিরস্থায়িত্ব কাফিরদের জন্য, ঈমানদারদের জন্য নয়। তিনি বলেন, এ বিষয়ে নবী ﷺ থেকে বহু বর্ণনা এসেছে এবং সবগুলো একই কথা বলে, যদিও এখানে তিনি কোনোটি উদ্ধৃত করেননি। তিনি ২:৮২ আয়াতের দিকেও ইঙ্গিত করেন। সেখানে ঈমানদারদের জন্য জান্নাতে চিরকাল থাকার প্রতিশ্রুতি। তাই দুই দল একই লোক হতে পারে না।"
+          },
+          {
+            "en": "He adds the promise of 4:31, that Allah expiates the evil deeds of those who avoid the major sins and admits them to a noble entrance, which shows that small sins are not meant. As for major sins, the reports that their people are not meant have reached him, he says, in a form that leaves no excuse. Whoever rejects those reports, he says, should at least stop declaring, on the strength of this verse and its like, that such people stay in the Fire forever. His summary: whoever associates others with Allah, commits many sins and dies on them before turning back in repentance.",
+            "bn": "এর সঙ্গে তিনি ৪:৩১ আয়াতের প্রতিশ্রুতি যোগ করেন: যারা কবীরা গুনাহ থেকে বেঁচে থাকে, আল্লাহ তাদের মন্দ কাজগুলো মুছে দেন আর সম্মানের জায়গায় প্রবেশ করান। এতে বোঝা যায়, ছোট গুনাহ এখানে উদ্দেশ্য নয়। আর কবীরা গুনাহগারদের ব্যাপারে তিনি বলেন, তারা যে এ আয়াতের উদ্দেশ্য নয়, সে বিষয়ে তাঁর কাছে এমন বর্ণনা পৌঁছেছে, যার পর আর কোনো অজুহাত চলে না। তিনি বলেন, কেউ সেই বর্ণনাগুলো না মানলেও অন্তত এ আয়াত আর এর মতো আয়াত দিয়ে নিশ্চিত রায় দেওয়া থেকে বিরত থাকুক যে এমন লোকেরা চিরকাল আগুনে থাকবে। তাঁর সারকথা: যে আল্লাহর সঙ্গে শরিক করে, অনেক গুনাহ করে, আর ফিরে এসে তওবা করার আগেই সেগুলোর উপর মারা যায়।"
+          },
+          {
+            "en": "As-Sa'di reaches the same place by another road. Sayyi'ah is indefinite inside a condition, so it could cover shirk and everything below it, but here it means shirk, because his sin surrounded him means it closed around the doer and left him no way out, and that, he says, happens only with shirk, since one who has faith is never surrounded by his sin. A group used the verse to call a sinner a disbeliever, he notes, and it is plainly against them. Ma'arif al-Qur'an adds that faith is itself the highest good deed, so a believer is never left with no good at all.",
+            "bn": "সা'দী অন্য পথ ধরে একই জায়গায় পৌঁছান। শর্তবাক্যের ভেতরে সাইয়িআ শব্দটা অনির্দিষ্ট, তাই এতে শিরক থেকে শুরু করে তার নিচের সব কিছুই পড়তে পারত। কিন্তু এখানে উদ্দেশ্য শিরক, কারণ 'তার গুনাহ তাকে ঘিরে ফেলল' মানে গুনাহ কর্তাকে এমনভাবে ঘিরে ধরল যে বেরোনোর কোনো পথ রাখল না। তাঁর মতে এমন হয় কেবল শিরকে, কেননা যার সঙ্গে ঈমান আছে, তার গুনাহ তাকে পুরোপুরি ঘিরে ফেলে না। তিনি উল্লেখ করেন, একদল লোক এ আয়াত দিয়ে গুনাহগারকে কাফির বলেছিল, অথচ আয়াতটি স্পষ্টতই তাদের বিপক্ষে। মাআরিফুল কুরআন যোগ করে, ঈমান নিজেই সবচেয়ে বড় নেক আমল। তাই ঈমানদার কখনো একেবারে নেকিশূন্য হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Conditions, Not One",
+          "bn": "এক শর্ত নয়, দুই শর্ত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a further point from the wording. Because the verse says whoever earns evil and is surrounded by his sin, it shows, he says, that what hangs on two conditions is not complete with the lesser of them. Earning an evil deed alone does not make a person one of the Fire's companions forever; the surrounding must come too. He gives a parallel in 41:30, those who said 'Our Lord is Allah' and then stood firm, where a statement is joined to steadfastness.",
+            "bn": "কুরতুবী আয়াতের গঠন থেকে আরেকটা কথা বের করেন। আয়াত বলছে, যে মন্দ উপার্জন করে এবং যাকে তার গুনাহ ঘিরে ফেলে। তাঁর মতে এ থেকে বোঝা যায়, যে বিধান দুই শর্তের সঙ্গে বাঁধা, তা ছোট শর্তটা পূরণ হলেই পূর্ণ হয় না। শুধু একটা মন্দ কাজ উপার্জন করলেই কেউ চিরকালের জন্য আগুনের অধিবাসী হয়ে যায় না। সঙ্গে ঘিরে ধরাটাও লাগে। এর নজির হিসেবে তিনি আনেন ৪১:৩০ আয়াত: যারা বলেছে আমাদের রব আল্লাহ, তারপর অবিচল থেকেছে। সেখানেও একটি ঘোষণার সঙ্গে জোড়া লেগেছে অবিচলতা।"
+          },
+          {
+            "en": "He also brings a hadith that concerns steadfastness in general, not this verse. Muslim records it in his Sahih (no. 38) from Sufyan ibn 'Abdullah ath-Thaqafi (RA): 'I said: Messenger of Allah, tell me something about Islam that I will not need to ask anyone about after you.' He said: 'Say: I believe in Allah, then be steadfast.' None of the commentators fetched here attaches a sound hadith to 2:81 itself. The narration mirrors the verse in reverse: there, earning and being surrounded together bring ruin; here, believing and holding firm together are the whole advice.",
+            "bn": "তিনি একটি হাদীসও আনেন, যা সাধারণভাবে অবিচলতা নিয়ে, এ আয়াত নিয়ে নয়। মুসলিম তাঁর সহীহ গ্রন্থে (নং ৩৮) সুফিয়ান ইবন আব্দুল্লাহ সাকাফী (রাঃ) থেকে এটি বর্ণনা করেছেন: আমি বললাম, হে আল্লাহর রাসূল, ইসলাম সম্পর্কে আমাকে এমন একটা কথা বলে দিন, যার ব্যাপারে আপনার পরে আর কাউকে জিজ্ঞেস করতে হবে না। তিনি বললেন: বলো, আমি আল্লাহর উপর ঈমান আনলাম, তারপর অবিচল থাকো। এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই ২:৮১ আয়াতের সঙ্গে সরাসরি কোনো সহীহ হাদীস জোড়েনি। বর্ণনাটি যেন আয়াতের উল্টো ছবি। আয়াতে উপার্জন আর ঘিরে ধরা মিলে ধ্বংস আনে। হাদীসে ঈমান আর অবিচলতা মিলে পুরো উপদেশটাই হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Companions by Their Own Preference",
+          "bn": "নিজের পছন্দে আগুনের সঙ্গী"
+        },
+        "p": [
+          {
+            "en": "Why are they called ashab an-nar, the Fire's companions? At-Tabari answers that Allah made them its companions because in their worldly life they preferred what would bring them to it over the deeds that would bring them to Paradise, like a man's companion who prefers his company to anyone else's until he is known by him. Khalidun, he says, means remaining; in his report from Ibn 'Abbas (RA) it is 'abiding forever', and from as-Suddi, 'they will never leave it'.",
+            "bn": "তাদের আসহাবুন নার, আগুনের সঙ্গী বলা হলো কেন? তাবারী উত্তর দেন, দুনিয়ার জীবনে তারা জান্নাতে নিয়ে যাওয়ার আমলের চেয়ে সেই জিনিসকেই বেশি পছন্দ করেছিল, যা তাদের আগুনে নিয়ে যায়। তাই আল্লাহ তাদের আগুনের সঙ্গী বানিয়েছেন। যেমন কারও সঙ্গী, যে অন্য সবার চেয়ে তার সঙ্গকে বেশি পছন্দ করে, শেষে তার নামেই পরিচিত হয়ে যায়। তাবারী বলেন, খালিদূন মানে স্থায়ীভাবে থাকা। ইবন আব্বাস (রাঃ) থেকে তাঁর বর্ণনায় এর অর্থ চিরকাল থাকা, আর সুদ্দী থেকে: তারা কখনো সেখান থেকে বের হবে না।"
+          },
+          {
+            "en": "Ibn Kathir pairs the verse with 4:123 and 4:124: it will not be by your wishes nor the wishes of the People of the Book; whoever does evil will be recompensed for it, and whoever does righteous deeds, male or female, while a believer, will enter Paradise. Wishes stand on both sides of that comparison, so no group is exempt from the rule. Ibn Kathir also relays from Imam Ahmad a narration from Ibn Mas'ud (RA) on belittled sins, with a parable; he gives it no grading, so it is only mentioned here and nothing is built on it.",
+            "bn": "ইবন কাসীর এ আয়াতকে ৪:১২৩ ও ৪:১২৪ আয়াতের পাশে রাখেন: তোমাদের আশা বা আহলে কিতাবের আশা অনুযায়ী কিছু হবে না। যে মন্দ কাজ করবে, তার প্রতিফল পাবে। আর পুরুষ হোক বা নারী, যে ঈমানদার অবস্থায় নেক আমল করবে, সে জান্নাতে প্রবেশ করবে। সেখানে দুই পক্ষের আশার কথাই এসেছে, তাই এ নিয়মের বাইরে কোনো দল নেই। ইবন কাসীর ইমাম আহমাদ থেকে ইবন মাসউদ (রাঃ)-এর একটি বর্ণনাও আনেন, যা তুচ্ছ মনে করা গুনাহ নিয়ে, সঙ্গে একটি উপমা। তিনি এর কোনো মান উল্লেখ করেননি। তাই এখানে কেবল এর উল্লেখটুকু থাকল, এর উপর কিছু দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Small Sins and a Soothing Estimate",
+          "bn": "ছোট গুনাহ, আরামের হিসাব"
+        },
+        "p": [
+          {
+            "en": "A word on scope. At-Tabari and Ma'arif al-Qur'an read the verse as an answer to a claim made by some Jews at the time it was revealed, and as-Sa'di reads its ruling as general for everyone. The verse describes what the text describes: a claim, its refutation, and a rule about the next life that belongs to Allah alone to apply. It licenses nothing against any living person or community, and gives no reader the right to name anyone a companion of the Fire. Its work is on the one reading it.",
+            "bn": "পরিসর নিয়ে একটা কথা। তাবারী ও মাআরিফুল কুরআন আয়াতটিকে পড়েন নাযিলের সময়ের কিছু ইহুদির একটা দাবির জবাব হিসেবে। আর সা'দী এর বিধানকে সবার জন্য সাধারণ মনে করেন। আয়াতে যা আছে, আয়াত শুধু তা-ই বলে: একটা দাবি, তার খণ্ডন, আর আখিরাতের এক নিয়ম, যা প্রয়োগ করার মালিক একমাত্র আল্লাহ। আজকের কোনো ব্যক্তি বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কাউকে আগুনের সঙ্গী বলে চিহ্নিত করার অধিকারও কোনো পাঠককে দেয় না। এর কাজ চলে যে পড়ছে, তার নিজের উপর।"
+          },
+          {
+            "en": "That is where it presses hardest. The claim in 2:80 was not loud defiance; it was a soothing estimate, a few days and then release. Many believers carry a smaller version of it: a habit kept because each single time looks light. The commentators' own readings point to the remedy. If the surrounding means dying on a sin before repenting, repentance breaks the circle. If it means sins rising over the heart until they cover it, every turning back lowers the wall. Faith keeps the gap open; tawbah is walking through it.",
+            "bn": "চাপটা সবচেয়ে বেশি পড়ে ঠিক সেখানেই। ২:৮০ আয়াতের দাবিটা উচ্চকণ্ঠ ঔদ্ধত্য ছিল না। ছিল এক আরামের হিসাব: কয়েকটা দিন, তারপর মুক্তি। অনেক ঈমানদারও এর ছোট একটা সংস্করণ বয়ে বেড়ায়। কোনো অভ্যাস রেখে দেয়, কারণ প্রতিবারেরটা আলাদা করে হালকা মনে হয়। তাফসীরকারদের নিজেদের ব্যাখ্যাতেই প্রতিকারের ইঙ্গিত আছে। ঘিরে ধরা মানে যদি তওবার আগেই গুনাহের উপর মৃত্যু হয়, তবে তওবা সেই বৃত্ত ভেঙে দেয়। আর যদি এর মানে হয় গুনাহ অন্তরের উপর জমতে জমতে তাকে ঢেকে ফেলা, তবে প্রতিবার ফিরে আসা দেয়ালটা একটু নিচু করে। ঈমান ফাঁকটা খোলা রাখে, আর তওবা মানে সেই ফাঁক দিয়ে বেরিয়ে আসা।"
+          }
+        ]
+      }
+    ]
+  },
   "2:83": {
     "sections": [
       {
