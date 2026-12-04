@@ -159,6 +159,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "60:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Model Set After a Warning",
+          "bn": "সতর্কবাণীর পরে এক আদর্শ"
+        },
+        "p": [
+          {
+            "en": "Qad kanat lakum uswatun hasanatun fi Ibrahim: there has already been for you an excellent model in Ibrahim. Al-Qurtubi ties it to the surah's opening ban: when Allah forbade alliance with the disbelievers, He told the story of Ibrahim (AS), part of whose way was to declare himself free of the disbelievers. Ibn Kathir: it is addressed to believers commanded to break with the disbelievers. Al-Baghawi names the addressees: Hatib and the believers.",
+            "bn": "কাদ কানাত লাকুম উসওয়াতুন হাসানাতুন ফী ইবরাহীম: ইবরাহীমের মধ্যে তোমাদের জন্য আগেই এক উত্তম আদর্শ রয়েছে। কুরতুবী একে জুড়ে দেন সূরার শুরুর নিষেধের সঙ্গে। কাফিরদের সঙ্গে মিত্রতা নিষেধ করার পর আল্লাহ ইবরাহীম (আঃ)-এর কাহিনি আনলেন, কারণ কাফিরদের থেকে সম্পর্কচ্ছেদ ঘোষণা ছিল তাঁর চলার পথের অংশ। ইবন কাসীরের মতে সম্বোধন সেই ঈমানদারদের প্রতি, যাদের কাফিরদের সঙ্গে সম্পর্ক ছিন্ন করার আদেশ দেওয়া হয়েছিল। বাগাভী নাম ধরে বলেন: হাতিব আর অন্য ঈমানদাররা।"
+          },
+          {
+            "en": "Uswa is what a person takes as a pattern to follow. Al-Qurtubi likens it to qudwa, an example, and notes that it is read both iswa and uswa, two dialect forms, with 'Asim reading the damma. As-Sa'di adds why Ibrahim in particular: the believers had already been commanded to follow the way of Ibrahim, upright in faith. He calls it a sound example whose following benefits you.",
+            "bn": "উসওয়া হলো এমন কিছু, যাকে মানুষ অনুসরণের নমুনা হিসেবে নেয়। কুরতুবী একে কুদওয়া, অর্থাৎ আদর্শের সঙ্গে তুলনা করেন। তিনি জানান, শব্দটি ইসওয়া ও উসওয়া দুভাবেই পড়া হয়, দুটোই আরবদের দুই উপভাষা, আর আসিম পড়েছেন পেশ দিয়ে। সা'দী বলেন, বিশেষ করে ইবরাহীম কেন। ঈমানদারদের আগেই আদেশ দেওয়া হয়েছিল একনিষ্ঠ ইবরাহীমের মিল্লাত অনুসরণ করতে। তাঁর ভাষায় এ এক নেক আদর্শ, যার অনুসরণ তোমাদের উপকারে আসবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Were Those With Him?",
+          "bn": "তাঁর সঙ্গে ছিলেন কারা?"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina ma'ahu: and those with him. Most of the commentators fetched here take them to be the believers who followed Ibrahim. Ibn Kathir says his followers who believed with him; al-Baghawi says the people of faith; al-Muyassar and as-Sa'di say those with him from the believers; and al-Qurtubi, giving it as the meaning, says the companions of Ibrahim from among the believers. On this reading the model is a small community, not one man alone.",
+            "bn": "ওয়াল্লাযীনা মাআহু: আর যারা তাঁর সঙ্গে ছিল। এখানে যেসব তাফসীর দেখা হয়েছে, তার বেশিরভাগ বলে, এরা ইবরাহীম (আঃ)-এর অনুসারী ঈমানদাররা। ইবন কাসীর বলেন, তাঁর সেই অনুসারীরা যারা তাঁর সঙ্গে ঈমান এনেছিল। বাগাভী বলেন, ঈমানওয়ালা লোকেরা। মুয়াসসার আর সা'দী বলেন, তাঁর সঙ্গী মুমিনরা। কুরতুবীও অর্থ হিসেবে এটাই দেন: ইবরাহীমের ঈমানদার সাথীরা। এ পাঠে আদর্শটা একা একজন মানুষ নয়, ছোট্ট এক জামাআত।"
+          },
+          {
+            "en": "Ibn Zayd read it differently: those with him were the prophets. At-Tabari relays his words and writes his own gloss in the same line, \"and those with him of the prophets of Allah\", and he later describes the closing prayer as said by Ibrahim and His prophets. Al-Qurtubi records Ibn Zayd's view after the first. So there are two readings on the record, the believers who followed him and the prophets, and the fetched texts give no way to settle between them.",
+            "bn": "ইবন যায়দ অন্যভাবে পড়েছেন: তাঁর সঙ্গে যারা, তারা নবীগণ। তাবারী তাঁর কথা উদ্ধৃত করেন, আর নিজের ব্যাখ্যাও লেখেন একই সুরে: আর তাঁর সঙ্গে থাকা আল্লাহর নবীগণ। শেষের দোয়াটিকেও তিনি পরে বলেন ইবরাহীম ও আল্লাহর নবীদের কথা। কুরতুবী প্রথম মতের পর ইবন যায়দের মতটিও উল্লেখ করেন। ফলে দুটি পাঠ রয়ে গেল: তাঁর অনুসারী মুমিনরা, অথবা নবীগণ। যে লেখাগুলো দেখা হয়েছে, তাতে এর কোনোটিকে চূড়ান্ত করার উপায় নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Free of You and Your Gods",
+          "bn": "তোমাদের ও তোমাদের উপাস্যদের থেকে মুক্ত"
+        },
+        "p": [
+          {
+            "en": "Idh qalu li-qawmihim inna bura'u minkum: when they said to their people, we are free of you. Bura'u is the plural of bari', clear of something, as al-Qurtubi and al-Baghawi both note; al-Qurtubi also lists several variant readings of the word's form. Ibn Kathir puts it as we have disowned you. The disowning has two objects, the people and wa-mimma ta'buduna min duni-llah, what they worship besides Allah. At-Tabari names these as the gods and rivals they set up; al-Qurtubi says the idols.",
+            "bn": "ইয কালূ লিকাওমিহিম ইন্না বুরাআউ মিনকুম: যখন তাঁরা তাঁদের কওমকে বললেন, তোমাদের থেকে আমরা মুক্ত। কুরতুবী ও বাগাভী দুজনেই জানান, বুরাআ শব্দটি বারী-এর বহুবচন, যার অর্থ কোনো কিছু থেকে দায়মুক্ত। শব্দটির গঠনে আরও কয়েকটি ভিন্ন কিরাআতও কুরতুবী উল্লেখ করেন। ইবন কাসীর বলেন, আমরা তোমাদের থেকে সম্পর্ক ছিন্ন করলাম। এ ঘোষণার লক্ষ্য দুটি: কওম নিজে, আর ওয়া মিম্মা তা'বুদূনা মিন দূনিল্লাহ, আল্লাহকে ছেড়ে তারা যাদের ইবাদত করে। তাবারী এদের বলেন উপাস্য আর শরিক, কুরতুবী বলেন মূর্তি।"
+          },
+          {
+            "en": "Kafarna bikum: we have disbelieved in you, or we reject you. The commentators unpack it in different ways. Ibn Kathir says we reject your religion and your way. Al-Qurtubi gives two glosses: what you believe in of idols, and, introduced as \"it is said\", your deeds, which we call false and deny that you are on the truth. At-Tabari says we deny what you were upon of disbelief in Allah and deny that your worship of others is true; al-Baghawi says we deny your religion.",
+            "bn": "কাফারনা বিকুম: আমরা তোমাদের অস্বীকার করলাম। তাফসীরকারেরা কথাটি খুলে বলেন ভিন্ন ভিন্নভাবে। ইবন কাসীর বলেন, তোমাদের দ্বীন আর তোমাদের পথ আমরা প্রত্যাখ্যান করলাম। কুরতুবী দুটি ব্যাখ্যা দেন। একটি হলো, তোমরা যে মূর্তিগুলোর উপর ঈমান এনেছ। আরেকটি তিনি আনেন 'বলা হয়' দিয়ে: তোমাদের কাজকর্ম, যা আমরা মিথ্যা বলি, আর তোমরা সত্যের উপর আছ এ দাবি মানি না। তাবারী বলেন, আল্লাহর সঙ্গে তোমাদের কুফর আমরা মানি না, আর তোমাদের অন্যের ইবাদত সত্য বলে স্বীকার করি না। বাগাভী বলেন, তোমাদের দ্বীন আমরা অস্বীকার করি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forever, Until You Believe",
+          "bn": "চিরকাল, যতক্ষণ না ঈমান আনো"
+        },
+        "p": [
+          {
+            "en": "Wa-bada baynana wa-baynakumu l-'adawatu wa-l-baghda'u: and there has appeared between us and you enmity and hatred. As-Sa'di separates the two words. Baghda' is hatred in the hearts and the loss of affection there; 'adawa is enmity shown in the body, in action. Bada means it became plain and open, and as-Sa'di calls this the fullest possible declaration of their enmity. At-Tabari adds that there was now no reconciliation between them and no truce. This is a line drawn in public.",
+            "bn": "ওয়া বাদা বাইনানা ওয়া বাইনাকুমুল আদাওয়াতু ওয়াল বাগদাউ: আমাদের আর তোমাদের মাঝে প্রকাশ পেল শত্রুতা ও বিদ্বেষ। সা'দী শব্দ দুটিকে আলাদা করেন। বাগদা হলো অন্তরের বিদ্বেষ, যেখানে ভালোবাসা আর অবশিষ্ট থাকে না। আদাওয়া হলো দেহে, অর্থাৎ কাজে প্রকাশিত শত্রুতা। বাদা মানে স্পষ্ট হয়ে প্রকাশ পেল, আর সা'দীর ভাষায় এটা ছিল শত্রুতার চূড়ান্ত খোলাখুলি ঘোষণা। তাবারী যোগ করেন, এখন তাদের মাঝে না আছে সন্ধি, না কোনো ছাড়। এ এক প্রকাশ্যে টানা সীমারেখা।"
+          },
+          {
+            "en": "Then comes abadan, forever, and at once hatta tu'minu bi-llahi wahdah, until you believe in Allah alone. The commentators read the forever through the until. Ibn Kathir: from now on, and as long as you remain on your disbelief, we disown you. Al-Muyassar and al-Qurtubi: as long as you remain on your disbelief. As-Sa'di says the enmity has no fixed term only so long as they persist in their disbelief. Forever here is the length of a condition, not of a person's life.",
+            "bn": "তারপর আসে আবাদান, চিরকাল, আর সঙ্গে সঙ্গেই হাত্তা তু'মিনূ বিল্লাহি ওয়াহদাহ, যতক্ষণ না তোমরা এক আল্লাহর উপর ঈমান আনো। তাফসীরকারেরা চিরকাল শব্দটিকে পড়েন এই যতক্ষণ না-র আলোয়। ইবন কাসীর বলেন, এখন থেকে, আর যতদিন তোমরা কুফরের উপর থাকবে, আমরা তোমাদের থেকে সম্পর্কহীন। মুয়াসসার ও কুরতুবীও বলেন, যতদিন তোমরা কুফরে অটল থাকো। সা'দী বলেন, এ শত্রুতার কোনো সময়সীমা নেই, তবে কেবল ততদিন, যতদিন তারা কুফরে লেগে থাকে। এখানে চিরকাল মানে একটি অবস্থার মেয়াদ, কোনো মানুষের আয়ুর নয়।"
+          },
+          {
+            "en": "And when the condition ends, the enmity ends with it. Al-Qurtubi says that then the hostility turns into walaya, loyal friendship. As-Sa'di says that if they believe in Allah alone, the enmity and hatred disappear and turn into affection and walaya. Ibn Kathir spells out what believing means here: to single Allah out, worship Him alone and cast off the idols and rivals worshipped beside Him. The door is never closed. The surah itself, at 60:7, will speak of the hope that Allah may yet place affection where there was enmity.",
+            "bn": "আর অবস্থাটা শেষ হলে শত্রুতাও শেষ। কুরতুবী বলেন, তখন বৈরিতা বদলে যায় ওয়ালায়, অর্থাৎ আন্তরিক বন্ধুত্বে। সা'দী বলেন, তারা যদি এক আল্লাহর উপর ঈমান আনে, শত্রুতা ও বিদ্বেষ মুছে যায়, তার জায়গা নেয় ভালোবাসা আর ওয়ালা। এখানে ঈমান আনা মানে কী, ইবন কাসীর খুলে বলেন: আল্লাহকে এক বলে মানা, শুধু তাঁরই ইবাদত করা, আর তাঁর পাশে যেসব মূর্তি ও শরিকের পূজা হয় সেগুলো ছুড়ে ফেলা। দরজা কখনো বন্ধ নয়। সূরাটি নিজেই ৬০:৭ আয়াতে আশার কথা বলবে, হয়তো আল্লাহ শত্রুতার জায়গায় ভালোবাসা বসিয়ে দেবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Word Not Copied",
+          "bn": "যে একটি কথা অনুসরণের নয়"
+        },
+        "p": [
+          {
+            "en": "Illa qawla Ibrahima li-abihi la-astaghfiranna lak: except the saying of Ibrahim to his father, I will surely ask forgiveness for you. Every commentator fetched here gives the same first reading of what it means for the reader: do not take his asking forgiveness for his father as a precedent for asking forgiveness for idolaters. Ibn Kathir reports this from Ibn 'Abbas, Mujahid, Qatada, Muqatil, ad-Dahhak and others. At-Tabari gives it as his own reading, and al-Muyassar says the asking of forgiveness is not part of what is to be followed.",
+            "bn": "ইল্লা কাওলা ইবরাহীমা লিআবীহি লাআসতাগফিরান্না লাক: তবে পিতাকে বলা ইবরাহীমের এ কথা বাদে যে, আমি অবশ্যই তোমার জন্য ক্ষমা চাইব। পাঠকের জন্য এর অর্থ কী, এখানে দেখা প্রত্যেক তাফসীর প্রথমে একই কথা বলে: পিতার জন্য তাঁর ক্ষমা চাওয়াকে মুশরিকদের জন্য ক্ষমা চাওয়ার নজির বানিও না। ইবন কাসীর এ কথা বর্ণনা করেন ইবন আব্বাস, মুজাহিদ, কাতাদা, মুকাতিল, দাহহাক ও আরও অনেকের সূত্রে। তাবারী একে নিজের ব্যাখ্যা হিসেবেই দেন। মুয়াসসার বলেন, ক্ষমা চাওয়ার ব্যাপারটি অনুসরণের আওতায় পড়ে না।"
+          },
+          {
+            "en": "At-Tabari brings the early voices by name. Mujahid: they were forbidden to follow Ibrahim's asking forgiveness for his father and so ask forgiveness for the idolaters; and in another chain, there is a model in all his affairs except the asking of forgiveness for his father. Qatada: follow him in everything except his saying to his father, I will ask forgiveness for you, for that came from a promise he had made him. Ibn Zayd: you have no model in this. Everything else in his stand remains a model.",
+            "bn": "প্রথম যুগের কণ্ঠগুলো তাবারী নাম ধরে আনেন। মুজাহিদ বলেন, পিতার জন্য ইবরাহীমের ক্ষমা চাওয়ার অনুসরণ করে মুশরিকদের জন্য ক্ষমা চাইতে তাদের নিষেধ করা হয়েছে। আরেক সনদে তিনিই বলেন, তাঁর সব কাজে আদর্শ আছে, কেবল পিতার জন্য ক্ষমা চাওয়া ছাড়া। কাতাদা বলেন, সবকিছুতে তাঁর অনুসরণ কর, শুধু পিতাকে বলা এ কথাটি ছাড়া, কারণ তা ছিল তাঁর দেওয়া এক প্রতিশ্রুতি থেকে। ইবন যায়দ বলেন, এতে তোমাদের জন্য কোনো আদর্শ নেই। ইবরাহীম (আঃ)-এর অবস্থানের বাকি সবটুকু আদর্শই থেকে যায়।"
+          },
+          {
+            "en": "At-Tabari, al-Muyassar and Ibn Kathir give the same reason: it came from a promise Ibrahim had made his father, before it became clear to him that his father was an enemy of Allah; once it became clear, he declared himself free of him. That is the wording of 9:114. Ibn Kathir adds the occasion as he reports it: some believers were praying for fathers who had died as idolaters, saying that Ibrahim used to ask forgiveness for his father, and Allah sent down 9:113 and 9:114. As-Sa'di adds that Allah Himself stated Ibrahim's excuse in that passage.",
+            "bn": "তাবারী, মুয়াসসার ও ইবন কাসীর একই কারণ বলেন। এটা ছিল পিতাকে দেওয়া ইবরাহীম (আঃ)-এর এক প্রতিশ্রুতি থেকে, যখনও তাঁর কাছে স্পষ্ট হয়নি যে পিতা আল্লাহর শত্রু। স্পষ্ট হওয়ার পর তিনি তার থেকে সম্পর্কমুক্ত হলেন। ৯:১১৪ আয়াতের ভাষাও এটাই। ইবন কাসীর এর প্রেক্ষাপটও জানান। কিছু ঈমানদার মুশরিক অবস্থায় মারা যাওয়া পিতাদের জন্য দোয়া করতেন, আর বলতেন, ইবরাহীমও তো পিতার জন্য ক্ষমা চাইতেন। তখন আল্লাহ নাযিল করলেন ৯:১১৩ ও ৯:১১৪। সা'দী যোগ করেন, ইবরাহীমের ওযর আল্লাহ নিজেই সেখানে বলে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Exception Is Built",
+          "bn": "ব্যতিক্রমের গঠন কেমন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records two further ways of reading the exception, each introduced as \"it is said\". In the first, Ibrahim cut himself off from his people except in asking forgiveness for his father, and Allah then made his excuse plain in Surat at-Tawba. In the second, the exception is disconnected, meaning but: Ibrahim said it only because he thought his father had become Muslim, and when it became clear that he had not, he declared himself free of him. On this reading, al-Qurtubi says, it is permitted to ask forgiveness for someone thought to have become Muslim.",
+            "bn": "ব্যতিক্রমটিকে পড়ার আরও দুটি ধরন কুরতুবী উল্লেখ করেন, দুটোই 'বলা হয়' দিয়ে। প্রথমটিতে, ইবরাহীম (আঃ) নিজের কওম থেকে বিচ্ছিন্ন হয়ে দূরে সরে গিয়েছিলেন, কেবল পিতার জন্য ক্ষমা চাওয়ার ব্যাপারটি বাদে। পরে সূরা তাওবায় আল্লাহ তাঁর ওযর স্পষ্ট করে দেন। দ্বিতীয়টিতে ব্যতিক্রমটি বিচ্ছিন্ন, অর্থাৎ 'তবে' অর্থে। ইবরাহীম কথাটি বলেছিলেন শুধু এ কারণে যে তিনি ভেবেছিলেন পিতা মুসলিম হয়েছে। যখন স্পষ্ট হলো যে হয়নি, তিনি তার থেকে সম্পর্কমুক্ত হলেন। কুরতুবী বলেন, এ পাঠ অনুযায়ী যাকে মুসলিম হয়েছে বলে ধারণা হয়, তার জন্য ক্ষমা চাওয়া জায়েয।"
+          },
+          {
+            "en": "He then turns it back on the reader: you have found no such ground, so why take them as allies? Ma'arif al-Qur'an reproduces this disconnected reading from al-Qurtubi and gives, alongside it, the reading that the prayer came before the prohibition was revealed. Al-Qurtubi also draws two wider points. The verse is a text commanding the believers to follow Ibrahim in his conduct, which he takes to support the principle that the law of those before us is law for us in what Allah and His Messenger have reported. And it shows the rank of our Prophet ﷺ.",
+            "bn": "তারপর তিনি কথাটা পাঠকের দিকে ফেরান: তোমরা তো এমন কোনো ধারণার ভিত্তি পাওনি, তবে কেন তাদের বন্ধু বানাও? মাআরিফুল কুরআন কুরতুবী থেকে এই বিচ্ছিন্ন-ব্যতিক্রমের পাঠটি নেয়, আর পাশাপাশি আরেকটি ব্যাখ্যা দেয়: নিষেধাজ্ঞা নাযিল হওয়ার আগেই তিনি দোয়া করেছিলেন। কুরতুবী আরও দুটি বড় কথা টানেন। আয়াতটি ইবরাহীম (আঃ)-এর কাজের অনুসরণের স্পষ্ট আদেশ। তাঁর মতে এটা সেই নীতিকে সমর্থন করে যে, আল্লাহ ও তাঁর রসূল যা জানিয়েছেন, সে ব্যাপারে আগের উম্মতদের শরীয়ত আমাদেরও শরীয়ত। আর এতে ফুটে ওঠে আমাদের নবী ﷺ-এর মর্যাদা।"
+          },
+          {
+            "en": "When Allah commanded following our Prophet ﷺ, al-Qurtubi says, the command was unrestricted, as in 59:7, what the Messenger gives you, take it; when He commanded following Ibrahim (AS), He made an exception of some of his acts. The verse goes on, in Ibrahim's words: wa ma amliku laka mina-llahi min shay', and I have no power to do anything for you against Allah. At-Tabari, al-Baghawi and al-Qurtubi read it the same way: I cannot avert from you anything of Allah's punishment, which at-Tabari ties to the father's disbelief and the other two to his associating others with Allah.",
+            "bn": "কুরতুবী বলেন, আমাদের নবী ﷺ-এর অনুসরণের আদেশ আল্লাহ দিয়েছেন শর্তহীনভাবে, যেমন ৫৯:৭ আয়াতে: রসূল তোমাদের যা দেন তা গ্রহণ কর। আর ইবরাহীম (আঃ)-এর অনুসরণের আদেশ দেওয়ার সময় তাঁর কিছু কাজকে ব্যতিক্রম রেখেছেন। আয়াত এগিয়ে চলে, তখনও পিতার প্রতি ইবরাহীমের কথায়: ওয়া মা আমলিকু লাকা মিনাল্লাহি মিন শাই, আল্লাহর কাছ থেকে তোমার জন্য কিছুই করার ক্ষমতা আমার নেই। তাবারী, বাগাভী ও কুরতুবী একইভাবে পড়েন: আল্লাহর শাস্তির কিছুই আমি তোমার থেকে ঠেকাতে পারব না। তাবারী এ শাস্তিকে বাঁধেন পিতার কুফরের সঙ্গে, অন্য দুজন আল্লাহর সঙ্গে তার শরিক করার সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reliance, Return, Destination",
+          "bn": "ভরসা, ফেরা, গন্তব্য"
+        },
+        "p": [
+          {
+            "en": "Rabbana 'alayka tawakkalna wa ilayka anabna wa ilayka l-masir: our Lord, upon You we have relied, to You we have turned, and to You is the destination. Al-Baghawi says Ibrahim and the believers with him say it; al-Qurtubi calls it the prayer of Ibrahim and his companions; Ibn Kathir says they said it when they parted from their people, turning to Allah in humble entreaty; at-Tabari reports it as the words of Ibrahim and His prophets. Al-Qurtubi also records, as \"it is said\", that Allah taught the believers to say it.",
+            "bn": "রাব্বানা আলাইকা তাওয়াক্কালনা ওয়া ইলাইকা আনাবনা ওয়া ইলাইকাল মাসীর: হে আমাদের রব, তোমারই উপর আমরা ভরসা করেছি, তোমারই দিকে ফিরেছি, আর তোমারই কাছে প্রত্যাবর্তন। বাগাভী বলেন, ইবরাহীম (আঃ) আর তাঁর সঙ্গী মুমিনরা এ কথা বলেন। কুরতুবী একে বলেন ইবরাহীম ও তাঁর সাথীদের দোয়া। ইবন কাসীর বলেন, কওম থেকে আলাদা হওয়ার সময় বিনয়ের সঙ্গে আল্লাহর দিকে ফিরে তাঁরা এ কথা বলেছিলেন। তাবারী বলেন, এটা ইবরাহীম ও আল্লাহর নবীদের কথা। কুরতুবী 'বলা হয়' দিয়ে আরেকটি মতও আনেন: আল্লাহ ঈমানদারদের এ কথা বলতে শিখিয়েছেন।"
+          },
+          {
+            "en": "On that second reading, al-Qurtubi says, the sense is: declare yourselves free of the disbelievers, rely on Allah, and say, our Lord, upon You we have relied. Tawakkalna: Ibn Kathir says we have relied on You in every matter and handed our affairs over to You; al-Qurtubi and al-Muyassar say we have depended on You; as-Sa'di says relying on Him to bring what benefits us and to keep away what harms us. A break with one's people leaves a gap, and the prayer names the only one who can fill it.",
+            "bn": "কুরতুবী বলেন, এ দ্বিতীয় পাঠে অর্থ দাঁড়ায়: কাফিরদের থেকে সম্পর্কমুক্ত হও, আল্লাহর উপর ভরসা কর, আর বলো, হে আমাদের রব, তোমারই উপর আমরা ভরসা করেছি। তাওয়াক্কালনা প্রসঙ্গে ইবন কাসীর বলেন, সব বিষয়ে তোমার উপর ভরসা করেছি, আমাদের সব কাজ তোমার হাতে সঁপে দিয়েছি। কুরতুবী ও মুয়াসসার বলেন, তোমার উপর নির্ভর করেছি। সা'দী বলেন, উপকার আনা আর ক্ষতি ঠেকানো, দুটোতেই তাঁর উপর নির্ভর করা। নিজের লোকদের ছেড়ে আসা একটা শূন্যতা রেখে যায়। দোয়াটি জানিয়ে দেয়, সে শূন্যতা কে পূরণ করতে পারেন।"
+          },
+          {
+            "en": "Anabna, we have turned: at-Tabari says we have returned in repentance from what You dislike to what You love and are pleased with; al-Muyassar says we have returned in repentance; as-Sa'di says we have returned to Your obedience and good pleasure. Al-masir, the destination, is the return to Allah in the Hereafter, which at-Tabari describes as the Day He raises us from our graves. As-Sa'di notes that in this prayer they also admitted their weakness and shortcoming. The prayer continues in 60:5, and 60:6 repeats that there is an excellent model in them.",
+            "bn": "আনাবনা, আমরা ফিরেছি। তাবারী বলেন, তুমি যা অপছন্দ কর তা থেকে তওবা করে ফিরে এসেছি তোমার পছন্দ আর সন্তুষ্টির দিকে। মুয়াসসার বলেন, তওবা করে তোমার দিকে ফিরেছি। সা'দী বলেন, তোমার আনুগত্য আর সন্তুষ্টির দিকে ফিরেছি। আল মাসীর, অর্থাৎ গন্তব্য, হলো আখিরাতে আল্লাহর কাছে ফিরে যাওয়া। তাবারীর ভাষায়, সেই দিন যখন তিনি আমাদের কবর থেকে ওঠাবেন। সা'দী লক্ষ করেন, এ দোয়ায় তাঁরা নিজেদের অক্ষমতা আর ত্রুটিও স্বীকার করেছেন। দোয়াটি চলতে থাকে ৬০:৫ আয়াতে, আর ৬০:৬ আয়াত আবার বলে, তাঁদের মধ্যে রয়েছে উত্তম আদর্শ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where This Verse Stops",
+          "bn": "আয়াতের সীমানা কোথায়"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a hadith to it. Two limits need saying plainly. First, the verse describes what Ibrahim (AS) and those with him said to their own idol-worshipping people, in their time. It is not a label to be fixed on anyone's neighbours today, and it licenses nothing against any living person or community. Second, Ibn Kathir, at-Tabari, al-Qurtubi, al-Muyassar and as-Sa'di all tie the enmity to a condition: as long as they remain on shirk, and until they believe. A reading that drops the condition is not the verse's reading.",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীরই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। দুটি সীমা সোজাসুজি বলা দরকার। প্রথমত, আয়াতটি বর্ণনা করে ইবরাহীম (আঃ) ও তাঁর সঙ্গীরা নিজেদের যুগে নিজেদের মূর্তিপূজারী কওমকে কী বলেছিলেন। আজকের কারও প্রতিবেশীর গায়ে লাগানোর মতো কোনো তকমা এটা নয়, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। দ্বিতীয়ত, ইবন কাসীর, তাবারী, কুরতুবী, মুয়াসসার ও সা'দী সবাই শত্রুতাকে একটি শর্তে বেঁধেছেন: যতদিন তারা শিরকে থাকে, যতক্ষণ না ঈমান আনে। শর্ত বাদ দিয়ে পড়লে সেটা আর আয়াতের পাঠ থাকে না।"
+          },
+          {
+            "en": "The surah itself draws the boundary a few verses later. At 60:8 it says that Allah does not forbid kindness and justice toward those who have not fought the believers over religion or driven them from their homes, so the declaration here cannot be read as hostility toward everyone outside the faith. What the verse asks of a believer is clarity about worship, a heart that would welcome the other's turning, and a reliance placed in Allah alone. Ibrahim's firmness and his prayer belong together, and the model is both.",
+            "bn": "সূরাটি নিজেই কয়েক আয়াত পরে সীমারেখা টেনে দেয়। ৬০:৮ আয়াত বলে, দ্বীনের কারণে যারা ঈমানদারদের সঙ্গে যুদ্ধ করেনি আর তাদের ঘর থেকে বের করে দেয়নি, তাদের প্রতি সদ্ব্যবহার আর ইনসাফ করতে আল্লাহ নিষেধ করেন না। তাই এখানকার ঘোষণাকে দ্বীনের বাইরের সবার প্রতি বৈরিতা হিসেবে পড়া যায় না। আয়াতটি একজন মুমিনের কাছে চায় ইবাদতের ব্যাপারে স্পষ্টতা, অন্যের ফিরে আসাকে স্বাগত জানানোর মতো হৃদয়, আর শুধু আল্লাহর উপর ভরসা। ইবরাহীম (আঃ)-এর দৃঢ়তা আর তাঁর দোয়া একসঙ্গে চলে। আদর্শ দুটোই।"
+          }
+        ]
+      }
+    ]
+  },
   "60:8": {
     "sections": [
       {

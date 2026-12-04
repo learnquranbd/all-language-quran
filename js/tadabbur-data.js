@@ -39371,6 +39371,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count what reached you without your striving as Allah's gift, not your own earnings, and spend it where He directs rather than where your wants lead.",
     "lessonBn": "নিজের চেষ্টা ছাড়া যা আপনার হাতে এসেছে, তাকে নিজের রোজগার নয়, আল্লাহর দান বলে গণ্য করুন, আর তা খরচ করুন তাঁর দেখানো পথে, নিজের খেয়ালখুশিমতো নয়।"
+  },
+  "60:4": {
+    "reflectionEn": "After a warning against secret loyalty to those at war with the believers, the Qur'an points to a man and his companions: Ibrahim, standing before his own people. They said they were free of them and of what they worshipped besides Allah, and that the enmity between them would last until those people believed in Allah alone. The door stays open in the same breath. Then the verse marks the one thing not to copy: his promise to ask forgiveness for his father. It closes on a prayer: upon You we rely, to You we turn, to You is the return. What do I hold on to only because my people do? And is my firmness ever cut off from hope that they turn?",
+    "reflectionBn": "যারা ঈমানদারদের বিরুদ্ধে লড়ছিল, তাদের সঙ্গে গোপন বন্ধুত্বের ব্যাপারে সতর্ক করার পর কুরআন দেখায় একজন মানুষ আর তাঁর সঙ্গীদের: নিজের কওমের সামনে দাঁড়ানো ইবরাহীম (আঃ)। তাঁরা বললেন, তোমাদের সঙ্গে আর আল্লাহকে ছেড়ে তোমরা যাদের ইবাদত কর তাদের সঙ্গে আমাদের কোনো সম্পর্ক নেই। শত্রুতা থাকবে, যতদিন না তোমরা এক আল্লাহর উপর ঈমান আনো। একই নিঃশ্বাসে দরজাটা খোলা রইল। তারপর আয়াত একটি জিনিস আলাদা করে দেয়, যা অনুসরণের নয়: পিতার জন্য ক্ষমা চাওয়ার প্রতিশ্রুতি। শেষ হয় দোয়ায়: তোমারই উপর ভরসা, তোমারই দিকে ফেরা, তোমারই কাছে প্রত্যাবর্তন। কোন জিনিস আমি আঁকড়ে আছি শুধু এ কারণে যে আমার লোকেরা আঁকড়ে আছে? আর আমার দৃঢ়তা কি কখনো তাদের ফিরে আসার আশা থেকে বিচ্ছিন্ন হয়ে যায়?",
+    "pointsEn": [
+      "What do I do or believe mainly because the people around me do, and would I still hold it if I stood alone?",
+      "When I distance myself from a wrong, do I keep in mind that the person can still change, and do I want that for them?",
+      "The verse sets one act of a great prophet apart as not to be copied. Do I follow the people I admire with that kind of care?",
+      "Ibrahim told his father plainly that he could avert nothing from him before Allah. Do I promise people more than I can give?",
+      "Upon You we rely, to You we turn: which of the two have I neglected this week?"
+    ],
+    "pointsBn": [
+      "কোন কাজ বা কোন বিশ্বাস আমি মূলত এ কারণে ধরে আছি যে আশপাশের সবাই ধরে আছে? একা দাঁড়ালেও কি তা ধরে রাখতাম?",
+      "কোনো অন্যায় থেকে যখন নিজেকে দূরে রাখি, তখন কি মনে রাখি যে মানুষটা এখনো বদলাতে পারে? আমি কি তার জন্য সেটা চাই?",
+      "আয়াতটি এক মহান নবীর একটি কাজকে আলাদা করে বলে দেয়, এটা অনুসরণের নয়। যাদের আমি শ্রদ্ধা করি, তাদের অনুসরণে কি আমি এমন যত্ন রাখি?",
+      "ইবরাহীম (আঃ) পিতাকে সোজাসুজি বলেছিলেন, আল্লাহর কাছ থেকে আমি তোমার কিছুই ঠেকাতে পারব না। আমি কি মানুষকে এমন কিছুর কথা দিই, যা দেওয়ার সাধ্য আমার নেই?",
+      "তোমারই উপর ভরসা, তোমারই দিকে ফেরা: এ সপ্তাহে এ দুটির কোনটিতে আমি অবহেলা করেছি?"
+    ],
+    "lessonEn": "Stand clear of worshipping anything besides Allah even when your own people do, keep the door open for them to believe, and rely on Him alone.",
+    "lessonBn": "নিজের লোকেরা করলেও আল্লাহ ছাড়া অন্য কিছুর ইবাদত থেকে দূরে থাকুন, তাদের ঈমান আনার দরজা খোলা রাখুন, আর ভরসা করুন শুধু তাঁরই উপর।"
   }
 };
 
