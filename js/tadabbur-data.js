@@ -41545,6 +41545,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Understanding a word of Allah is not the end of the test; the test is letting it stand when it cuts against you, rather than bending it to fit.",
     "lessonBn": "আল্লাহর বাণী বুঝে ফেলাতেই পরীক্ষা শেষ হয় না। আসল পরীক্ষা হলো, সে বাণী নিজের বিরুদ্ধে গেলেও তাকে বাঁকিয়ে মানানসই না করে যেমন আছে তেমনই মেনে নেওয়া।"
+  },
+  "2:111": {
+    "reflectionEn": "A claim to Paradise is made in one breath: none will enter except those who belong to us. The Quran does not answer it with a counter-boast. It names the claim for what it is, a wish, and then asks for one thing: bring your proof, if you are truthful. The next verse sets the measure that no label can meet on its own: whoever submits himself wholly to Allah while doing good has his reward with his Lord. It is easy to read this as a verse about other people. Yet a name, a family, a masjid or a group can be leaned on in exactly the same way. What proof would I bring, if only my deeds and my sincerity were allowed to speak?",
+    "reflectionBn": "জান্নাতের দাবিটা এক নিঃশ্বাসে করা হয়: আমাদের দলের লোক ছাড়া কেউ সেখানে ঢুকবে না। কুরআন পাল্টা অহংকার দিয়ে এর জবাব দেয় না। দাবিটাকে তার আসল নামে ডাকে, এটা নিছক আশা। তারপর একটাই জিনিস চায়: সত্যবাদী হলে দলীল আনো। পরের আয়াত এমন এক মানদণ্ড দেয়, যা কোনো পরিচয় নিজের জোরে পূরণ করতে পারে না: যে নিজেকে পুরোপুরি আল্লাহর কাছে সঁপে দেয় এবং সৎকর্ম করে, তার প্রতিদান তার রবের কাছে। আয়াতটা অন্যদের নিয়ে, এভাবে পড়ে পার পাওয়া সহজ। অথচ নাম, বংশ, মসজিদ বা দলের ওপরও ঠিক একইভাবে ভর দেওয়া যায়। শুধু আমার আমল আর আমার ইখলাসকে যদি কথা বলতে দেওয়া হয়, তাহলে আমি কোন দলীল নিয়ে দাঁড়াব?",
+    "pointsEn": [
+      "When I picture myself safe on the Last Day, what am I leaning on: what I have done for Allah, or which people I belong to?",
+      "Is there a hope I hold about Allah that I have never checked against anything He actually said?",
+      "When I claim that I am right, could I bring proof for it, or only loyalty?",
+      "Which of my deeds this week was done for Allah alone and in the way His Messenger ﷺ taught, and which only looked that way?",
+      "When someone else's claim has no ground, do I answer it with proof and fairness, or with a boast of my own?"
+    ],
+    "pointsBn": [
+      "শেষ দিনে নিজেকে নিরাপদ কল্পনা করার সময় আমি কিসের ওপর ভর দিই: আল্লাহর জন্য যা করেছি তার ওপর, নাকি কোন দলের লোক, তার ওপর?",
+      "আল্লাহকে নিয়ে এমন কোনো আশা কি মনে পুষে রেখেছি, যা তিনি আসলে কী বলেছেন তার সঙ্গে কখনো মিলিয়ে দেখিনি?",
+      "আমি ঠিক, এ দাবি করার সময় আমার হাতে কি দলীল থাকে, নাকি শুধু দলের প্রতি টান?",
+      "এ সপ্তাহের কোন আমলটা শুধু আল্লাহর জন্য আর তাঁর রাসূল ﷺ যেভাবে শিখিয়েছেন সেভাবে করেছি, আর কোনটা শুধু বাইরে থেকে সে রকম দেখাচ্ছিল?",
+      "অন্যের দাবির কোনো ভিত্তি না থাকলে আমি কি দলীল আর ইনসাফ দিয়ে জবাব দিই, নাকি নিজের একটা পাল্টা অহংকার দিয়ে?"
+    ],
+    "lessonEn": "Hope of Paradise rests on submitting to Allah and doing good, not on belonging to a group; test your own hopes against proof before you test anyone else's.",
+    "lessonBn": "জান্নাতের আশা দাঁড়িয়ে থাকে আল্লাহর কাছে আত্মসমর্পণ আর সৎকর্মের ওপর, কোনো দলের সদস্য হওয়ার ওপর নয়। অন্যের আশা যাচাইয়ের আগে নিজের আশাকে দলীলের সামনে দাঁড় করান।"
   }
 };
 

@@ -6231,6 +6231,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:111": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Claims Folded Into One",
+          "bn": "দুই দাবি, এক বাক্যে"
+        },
+        "p": [
+          {
+            "en": "Wa-qalu lan yadkhula l-jannata illa man kana hudan aw nasara: and they say, none will enter Paradise except one who is a Jew or a Christian. The verse comes straight after 2:109 and 2:110, where many of the People of the Scripture are said to wish the believers back into disbelief, and the believers are told to pardon, to pray and to send good ahead. Now a claim is quoted and answered in three short moves: the claim, a name for it, and a demand. The answer is completed in 2:112, which opens with bala.",
+            "bn": "ওয়া কালূ লান ইয়াদখুলাল জান্নাতা ইল্লা মান কানা হূদান আও নাসারা: তারা বলে, ইহুদি বা খ্রিস্টান ছাড়া কেউ জান্নাতে ঢুকবে না। আয়াতটি আসে ২:১০৯ ও ২:১১০-এর ঠিক পরে। সেখানে বলা হয়েছে, আহলে কিতাবের অনেকে চায় মুমিনরা ঈমান ছেড়ে আবার কুফরে ফিরে যাক, আর মুমিনদের বলা হয়েছে ক্ষমা করতে, নামায কায়েম করতে, আগেভাগে নেক আমল পাঠিয়ে রাখতে। এবার একটি দাবি উদ্ধৃত হয়, আর তিনটি ছোট ধাপে তার জবাব আসে: দাবিটা, তার একটা নাম, আর একটা চাওয়া। জবাব পূর্ণ হয় ২:১১২-তে, যা শুরু হয় 'বালা' দিয়ে।"
+          },
+          {
+            "en": "At-Tabari raises an objection himself. How can the two groups be joined in one report, when the Jews deny the Christians any share in Allah's reward and the Christians deny the Jews the same? His answer is that the sentence holds two separate claims: the Jews said none would enter but a Jew, and the Christians said none would enter but a Christian. Because those addressed understood the meaning, the two were gathered into one report. Al-Qurtubi gives the same two sentences, al-Baghawi adds that each said there is no religion but its own, and al-Muyassar has each claiming Paradise for its own group alone.",
+            "bn": "তাবারী নিজেই একটা আপত্তি তোলেন। ইহুদিরা খ্রিস্টানদের আল্লাহর প্রতিদানে কোনো ভাগ দিতে রাজি নয়, খ্রিস্টানরাও ইহুদিদের দিতে রাজি নয়। তাহলে দুই দলকে এক খবরে জোড়া হলো কীভাবে? তাঁর জবাব: বাক্যটার ভেতরে আসলে দুটো আলাদা দাবি। ইহুদিরা বলেছিল, ইহুদি ছাড়া কেউ ঢুকবে না। খ্রিস্টানরা বলেছিল, খ্রিস্টান ছাড়া কেউ ঢুকবে না। যাদের উদ্দেশে কথা, তারা অর্থটা বুঝত, তাই দুটোকে এক খবরে আনা হয়েছে। কুরতুবীও এই দুই বাক্যই দেন। বাগাভী যোগ করেন, প্রত্যেকে বলত তার ধর্ম ছাড়া আর কোনো ধর্ম নেই। আর মুয়াসসার বলে, প্রত্যেক দল জান্নাতকে শুধু নিজের দলের জন্য দাবি করত।"
+          },
+          {
+            "en": "Al-Baghawi also records, introducing it with it is said, that the verse came down about the Christian delegation of Najran, who met the Jews in the gathering of the Messenger of Allah ﷺ, where each side called the other false. Ibn Kathir's abridged English tafsir carries a fuller report of that meeting, through Ibn Ishaq, under 2:113, and the article on that verse tells it. Here the occasion is only noted, with al-Baghawi's own hesitation kept.",
+            "bn": "বাগাভী 'বলা হয়' কথাটি দিয়ে আরেকটি বর্ণনাও আনেন: আয়াতটি নাজরানের খ্রিস্টান প্রতিনিধিদল নিয়ে নেমেছিল। তারা রাসূলুল্লাহ ﷺ-এর মজলিসে ইহুদিদের সঙ্গে মিলিত হয়, আর এক পক্ষ অন্য পক্ষকে মিথ্যাবাদী বলে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর ইবন ইসহাকের সূত্রে সেই মজলিসের আরও বিস্তারিত বর্ণনা রেখেছে ২:১১৩-এর অধীনে, আর সে আয়াতের প্রবন্ধে ঘটনাটি বলা আছে। এখানে শুধু উল্লেখটুকু থাকল, বাগাভীর নিজের দ্বিধাসহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hud, and Where It Comes From",
+          "bn": "হূদ শব্দটা এল কোথা থেকে"
+        },
+        "p": [
+          {
+            "en": "The word hud has a short history of its own. At-Tabari gives two views. In the first it is the plural of ha'id, as 'ut is the plural of 'a'it and hul of ha'il, one form for men and women alike; and the ha'id, he says, is one who repents and returns to the truth. In the second it is a verbal noun used for a whole group, the way Arabic calls one man sawm, fasting, and a whole people sawm too. He then adds, with it is said, a third: that hud is yahud with the extra ya' dropped.",
+            "bn": "হূদ শব্দটার নিজেরই একটা ছোট ইতিহাস আছে। তাবারী দুটি মত দেন। প্রথম মতে এটি হাইদ-এর বহুবচন, যেমন আইত থেকে ঊত, হাইল থেকে হূল। পুরুষ-নারী দুইয়ের জন্য একই রূপ। আর হাইদ মানে, তিনি বলেন, যে তওবা করে হকের দিকে ফিরে আসে। দ্বিতীয় মতে এটি মাসদার, গোটা দলের জন্য ব্যবহৃত। আরবিতে যেমন রোজাদার একজনকেও সাওম বলা হয়, গোটা দলকেও সাওম। এরপর তিনি 'বলা হয়' দিয়ে তৃতীয় একটি মত আনেন: হূদ আসলে ইয়াহূদ, বাড়তি ইয়া বাদ পড়েছে।"
+          },
+          {
+            "en": "Al-Baghawi names two grammarians behind these views. Al-Farra' said the extra ya' was dropped and the word went back to the verb behind yahudiyyah; al-Akhfash said hud is the plural of ha'id, like 'ud from 'a'id. Al-Qurtubi reports that al-Farra' allowed both, and adds a grammatical point from al-Akhfash: kana is singular to match the form of man, whoever, while hudan is plural because the meaning of man is plural. At-Tabari notes that in the reading of Ubayy (RA), it is said, the words were illa man kana yahudiyyan aw nasraniyyan. None of them presses one view over the others.",
+            "bn": "এই মতগুলোর পেছনে দুজন ব্যাকরণবিদের নাম দেন বাগাভী। ফাররা বলেছেন, বাড়তি ইয়া বাদ দিয়ে শব্দটা ইয়াহূদিয়্যাহর মূল ক্রিয়ায় ফিরে গেছে। আখফাশ বলেছেন, হূদ হলো হাইদ-এর বহুবচন, যেমন আইদ থেকে ঊদ। কুরতুবী জানান, ফাররা দুটোকেই বৈধ মনে করতেন। সঙ্গে আখফাশের একটা ব্যাকরণগত কথাও আনেন: 'মান' শব্দের রূপ একবচন, তাই কানা একবচন। কিন্তু 'মান'-এর অর্থ বহুবচন, তাই হূদান বহুবচন। তাবারী বলেন, 'বলা হয়' উবাই (রাঃ)-এর কিরাআতে ছিল ইল্লা মান কানা ইয়াহূদিয়্যান আও নাসরানিয়্যান। তাঁদের কেউই একটি মতকে অন্যগুলোর ওপর চাপিয়ে দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wishes Pinned on Allah",
+          "bn": "আল্লাহর নামে বাঁধা আশা"
+        },
+        "p": [
+          {
+            "en": "Tilka amaniyyuhum: that is their wishful thinking. At-Tabari reads it as Allah's own report on the claim: wishes they pinned on Allah without right, without argument, without proof and without certain knowledge that what they claim is sound, held only by asserting falsehoods and by the lying wishes of the self. He brings it from Qatadah, wishes they wish upon Allah, false ones, and from ar-Rabi', wishes they wished upon Allah without right. Ibn Kathir gives the same gloss from Abu l-'Aliyah and says that Qatadah and ar-Rabi' ibn Anas said the like.",
+            "bn": "তিলকা আমানিয়্যুহুম: এ তাদের মনগড়া আশা। তাবারীর পাঠে এটি দাবিটা সম্পর্কে আল্লাহর নিজের দেওয়া খবর। তারা আল্লাহর ওপর এমন আশা চাপিয়েছে, যার পেছনে কোনো হক নেই, যুক্তি নেই, দলীল নেই, দাবিটা সঠিক হওয়ার নিশ্চিত জ্ঞানও নেই। আছে শুধু বাতিল দাবি আর নফসের মিথ্যা বাসনা। তিনি কাতাদা থেকে আনেন: আল্লাহর ওপর তারা যে আশা করে, তা মিথ্যা। আর রাবী থেকে: আল্লাহর ওপর তারা হক ছাড়াই আশা করেছে। ইবন কাসীর আবুল আলিয়া থেকে একই ব্যাখ্যা দেন, আর বলেন কাতাদা ও রাবী ইবন আনাসও এমনই বলেছেন।"
+          },
+          {
+            "en": "Al-Baghawi calls them their false desires, which they wished upon Allah without right, and al-Muyassar calls them their corrupt fancies. Ibn Kathir says the claim was made without evidence, argument or clear proof. The word does not mock hope as such. What the verse names is a hope fastened to a promise Allah never made, and then held as though it were certain.",
+            "bn": "বাগাভী এগুলোকে বলেন তাদের বাতিল খায়েশ, যা তারা হক ছাড়া আল্লাহর ওপর আশা করেছে। মুয়াসসার বলে তাদের ভ্রান্ত কল্পনা। ইবন কাসীর বলেন, দাবিটা করা হয়েছিল প্রমাণ, যুক্তি বা স্পষ্ট দলীল কিছুই ছাড়া। শব্দটা আশাকেই বিদ্রূপ করছে না। আয়াত যাকে চিহ্নিত করে, তা এমন আশা, যা আল্লাহর এমন এক ওয়াদার সঙ্গে বাঁধা যা তিনি কখনো দেননি, তবু তাকে নিশ্চিত বলে আঁকড়ে রাখা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Counts as Burhan",
+          "bn": "বুরহান কাকে বলে"
+        },
+        "p": [
+          {
+            "en": "Qul hatu burhanakum in kuntum sadiqin: say, bring your proof, if you are truthful. Hatu is a command to bring; at-Tabari glosses it as produce it and come with it, and al-Baghawi says its root is atu. On burhan at-Tabari gives three words at once: clear statement, argument and evidence. He relays bring your evidence from Qatadah, and your argument from as-Suddi, Mujahid and ar-Rabi'. Ibn Kathir lists Abu l-'Aliyah with these three for argument, and Qatadah for evidence in support of the statement.",
+            "bn": "কুল হাতূ বুরহানাকুম ইন কুনতুম সাদিকীন: বলো, সত্যবাদী হলে তোমাদের দলীল আনো। হাতূ মানে নিয়ে এসো। তাবারীর ব্যাখ্যায়, হাজির করো, সঙ্গে নিয়ে এসো। বাগাভী বলেন, এর মূল হলো আতূ। বুরহান বোঝাতে তাবারী একসঙ্গে তিনটি শব্দ দেন: বায়ান, হুজ্জাহ, বায়্যিনাহ, অর্থাৎ স্পষ্ট বক্তব্য, যুক্তি আর প্রমাণ। কাতাদা থেকে তিনি আনেন, তোমাদের প্রমাণ আনো। সুদ্দী, মুজাহিদ ও রাবী থেকে আনেন, তোমাদের যুক্তি। ইবন কাসীর এই তিনজনের সঙ্গে আবুল আলিয়াকেও যুক্তির অর্থে গুনেছেন, আর কাতাদাকে কথার পক্ষে প্রমাণের অর্থে।"
+          },
+          {
+            "en": "Al-Qurtubi sharpens the word: burhan is the evidence that brings certainty, and its plural is barahin. On if you are truthful he offers two readings, truthful in your faith or in your saying that you will enter Paradise, and in either case: make plain what you said with a proof. Al-Muyassar keeps to the plain line, bring your evidence for the soundness of what you claim. So the demand is not for louder insistence or a longer list of ancestors. It is for the kind of thing that settles a question for anyone who looks at it.",
+            "bn": "কুরতুবী শব্দটাকে আরও ধারালো করেন: বুরহান হলো এমন দলীল, যা নিশ্চিত বিশ্বাস এনে দেয়, বহুবচনে বারাহীন। 'যদি তোমরা সত্যবাদী হও' কথাটির তিনি দুটি পাঠ দেন: তোমাদের ঈমানে সত্যবাদী, কিংবা জান্নাতে ঢুকবে এই কথায় সত্যবাদী। যেটাই হোক, যা বলেছ তা দলীল দিয়ে স্পষ্ট করো। মুয়াসসার সাদা কথায় থাকে: যা দাবি করছ, তা সঠিক হওয়ার দলীল হাজির করো। অর্থাৎ চাওয়া হচ্ছে না আরও জোর গলা, বা পূর্বপুরুষের লম্বা তালিকা। চাওয়া হচ্ছে এমন কিছু, যা যে-ই দেখুক, তার কাছে প্রশ্নটার মীমাংসা করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Rule for Every Party",
+          "bn": "সব পক্ষের জন্য এক নিয়ম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the command first by its surface. Allah tells His Prophet ﷺ to call those who made the claim to a matter that is just between all the parties, Muslim, Jew and Christian alike: that a claim be backed by proof. In his paraphrase the Prophet ﷺ says to those who assert that only Jews or Christians will enter Paradise, to the exclusion of all other people: bring your proof, and we will grant you your claim, if you are in the right. The Muslims are named among the parties, so the rule binds them as well.",
+            "bn": "তাবারী আদেশটা প্রথমে তার বাহ্যিক রূপে পড়েন। আল্লাহ তাঁর নবী ﷺ-কে বলছেন, দাবিদারদের এমন এক বিষয়ের দিকে ডাকতে, যা সব পক্ষের মধ্যে ন্যায্য, মুসলিম, ইহুদি, খ্রিস্টান সবার জন্য সমান: দাবি করলে তার পক্ষে দলীল কায়েম করতে হবে। তাঁর ভাষ্যে নবী ﷺ বলছেন, যারা দাবি করে বাকি সব মানুষ বাদ দিয়ে শুধু ইহুদি বা খ্রিস্টানরাই জান্নাতে ঢুকবে, তাদের: তোমাদের দলীল আনো, তোমরা হকের ওপর থাকলে তোমাদের দাবি আমরা মেনে নেব। পক্ষগুলোর মধ্যে মুসলিমদের নামও আছে। তাই নিয়মটা তাদের ওপরও খাটে।"
+          },
+          {
+            "en": "Then he turns to the meaning beneath. Although the words outwardly invite them to produce an argument, he says, they are in fact Allah declaring them false, because they were never able to bring a proof for that claim. The next verse, he adds, makes this plain: bala, man aslama wajhahu lillahi wa huwa muhsin. Al-Qurtubi draws a further point and quotes at-Tabari for it: asking for evidence here affirms reasoned inquiry and answers whoever denies it. Faith is not told to stop thinking here; it is the claim that is asked to show its grounds.",
+            "bn": "তারপর তিনি ভেতরের অর্থে যান। বাহ্যত কথাটা তাদের যুক্তি হাজির করার আহ্বান, কিন্তু আসলে এ হলো তাদের দাবিকে আল্লাহর পক্ষ থেকে মিথ্যা ঘোষণা। কারণ ওই দাবির পক্ষে দলীল আনার সাধ্য তাদের কখনোই ছিল না। পরের আয়াত, তিনি বলেন, এটা স্পষ্ট করে দেয়: বালা মান আসলামা ওয়াজহাহু লিল্লাহি ওয়া হুয়া মুহসিন। কুরতুবী এখান থেকে আরেকটা কথা বের করেন, আর তাবারীর উদ্ধৃতি দিয়েই করেন: এখানে দলীল চাওয়া চিন্তা ও বিচার-বিবেচনাকে প্রতিষ্ঠিত করে, আর যে তা অস্বীকার করে তাকে খণ্ডন করে। এখানে ঈমানকে ভাবনা থামাতে বলা হচ্ছে না। ভিত্তি দেখাতে বলা হচ্ছে দাবিটাকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bala, and Who Does Enter",
+          "bn": "বালা: তাহলে কে ঢুকবে"
+        },
+        "p": [
+          {
+            "en": "The answer the claim never received from those who made it comes in the next verse: bala, yes indeed, whoever submits his face to Allah while being a doer of good will have his reward with his Lord, and no fear will there be concerning them, nor will they grieve. 2:112 is a verse in its own right, quoted here only because it completes the verse at hand. Ibn Kathir moves straight from the demand to it, and at-Tabari, as above, reads it as the sign that the demand was a refutation.",
+            "bn": "দাবিদারদের কাছ থেকে যে জবাব কখনো আসেনি, তা আসে পরের আয়াতে: বালা, হ্যাঁ, যে নিজের চেহারা আল্লাহর কাছে সঁপে দেয় আর সৎকর্মশীল হয়, তার প্রতিদান তার রবের কাছে, তাদের কোনো ভয় নেই, তারা দুঃখও পাবে না। ২:১১২ আলাদা আয়াত। এখানে তা আনা হলো শুধু এ কারণে যে, এ আয়াতের কথা সে-ই পূর্ণ করে। ইবন কাসীর দলীল চাওয়া থেকে সোজা এ আয়াতে চলে যান। আর তাবারী, আগেই যেমন বলা হলো, একে প্রমাণ হিসেবে পড়েন যে দলীলের দাবিটা আসলে খণ্ডন।"
+          },
+          {
+            "en": "Ibn Kathir glosses the phrase as doing deeds sincerely for Allah alone, without partners, and relays Sa'id ibn Jubayr reading muhsin as following the Messenger ﷺ. From this he draws two conditions for a deed to be accepted: that it be for Allah alone, and that it conform to the Shari'ah. Ma'arif al-Qur'an gives the same pair in its own words: aslama is total submission to Allah, and a muhsin is one who does good deeds as the Shari'ah lays them down. Since the revelation of the Quran, it adds, that means following the Shari'ah brought by the last Prophet ﷺ.",
+            "bn": "ইবন কাসীর কথাটার ব্যাখ্যা দেন এভাবে: শরিক ছাড়া শুধু আল্লাহর জন্য খাঁটি মনে আমল করা। আর সাঈদ ইবন জুবায়রের সূত্রে আনেন, মুহসিন মানে রাসূল ﷺ-এর অনুসরণকারী। এখান থেকে তিনি কোনো আমল কবুল হওয়ার দুটি শর্ত বের করেন: আমলটা শুধু আল্লাহর জন্য হবে, আর শরীআত মোতাবেক হবে। মাআরিফুল কুরআন নিজের ভাষায় একই জোড়া দেয়: আসলামা মানে আল্লাহর কাছে পুরোপুরি আত্মসমর্পণ, আর মুহসিন সে, যে শরীআতের দেখানো পথে নেক আমল করে। কুরআন নাযিলের পর থেকে, সে যোগ করে, এর অর্থ শেষ নবী ﷺ-এর আনা শরীআত মেনে চলা।"
+          },
+          {
+            "en": "The measure is therefore a description, not a membership. It names what a person does and how, and asks for sincerity and following together, neither one enough alone. That is why it answers the claim without making a counter-claim of the same shape. It does not say Paradise belongs to one name in place of another; it says who it is for, and leaves every reader to measure himself against that description before measuring anyone else.",
+            "bn": "মানদণ্ডটা তাই একটা বর্ণনা, কোনো সদস্যপদ নয়। মানুষ কী করে আর কীভাবে করে, সেটাই এতে বলা। ইখলাস আর অনুসরণ দুটোই একসঙ্গে চাওয়া হয়, কোনোটা একা যথেষ্ট নয়। এ কারণেই আয়াতটি একই ছাঁচের পাল্টা দাবি না তুলে দাবিটার জবাব দেয়। এক নামের বদলে আরেক নামকে জান্নাতের মালিক বানায় না। বলে দেয় জান্নাত কাদের জন্য। তারপর প্রত্যেক পাঠককে ছেড়ে দেয়, অন্যকে মাপার আগে নিজেকে ওই বর্ণনার সামনে দাঁড় করাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Claim, Other Words",
+          "bn": "একই দাবি, ভিন্ন শব্দে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens on this verse by saying that Allah lays bare how the Jews and the Christians were deluded by what they were on. He sets beside it 5:18, where they say, we are the children of Allah and His beloved, and notes that Allah belied them by telling them He would punish them for their sins, which could not be if they were what they claimed. He recalls too the claim answered in 2:80, that the Fire would touch them only for numbered days. 2:94 puts a claim to the Hereafter to a different test, and 2:95 gives its result.",
+            "bn": "এ আয়াতের শুরুতেই ইবন কাসীর বলেন, ইহুদি ও খ্রিস্টানরা নিজেদের অবস্থান নিয়ে যে ধোঁকায় পড়েছিল, আল্লাহ তা খুলে দেখাচ্ছেন। পাশে রাখেন ৫:১৮, যেখানে তারা বলে, আমরা আল্লাহর সন্তান ও তাঁর প্রিয়পাত্র। তিনি বলেন, আল্লাহ জানিয়ে দিয়ে তাদের মিথ্যা প্রমাণ করেছেন যে, তিনি তাদের গুনাহের জন্য শাস্তি দেবেন। দাবি সত্য হলে তা হতো না। ২:৮০-তে যে দাবির জবাব দেওয়া হয়েছে, সেটাও তিনি মনে করিয়ে দেন: গোনা কয়েক দিন ছাড়া আগুন তাদের ছোঁবে না। আখিরাতের এমন এক দাবিকে ২:৯৪ ভিন্ন এক পরীক্ষায় ফেলে, আর ২:৯৫ তার ফল জানায়।"
+          },
+          {
+            "en": "Another verse closes the same door from both sides. 4:123 says that it is not by your wishes nor by the wishes of the People of the Scripture: whoever does wrong will be recompensed for it, and will find no protector or helper besides Allah. The word there is the same, amani, and the your is set beside the People of the Scripture, so it cannot mean them alone. Read together, the two verses show that wishful thinking about Paradise is not the fault of one community. Any community can fall into it once it treats its name as a guarantee.",
+            "bn": "আরেকটি আয়াত একই দরজা দুই দিক থেকেই বন্ধ করে। ৪:১২৩ বলে, ব্যাপারটা তোমাদের আশার ওপরও নয়, আহলে কিতাবের আশার ওপরও নয়। যে মন্দ কাজ করবে, তার প্রতিফল পাবে, আর আল্লাহ ছাড়া কোনো অভিভাবক বা সাহায্যকারী পাবে না। শব্দটা সেখানেও একই, আমানী। আর 'তোমাদের' শব্দটা আহলে কিতাবের পাশাপাশি এসেছে, তাই তা শুধু তাদের বোঝাতে পারে না। দুটো আয়াত একসঙ্গে পড়লে বোঝা যায়, জান্নাত নিয়ে মনগড়া আশা কোনো এক সম্প্রদায়ের দোষ নয়। যে কোনো সম্প্রদায় নিজের নামকে গ্যারান্টি ভাবতে শুরু করলেই এতে পড়ে যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Belonging Is Not a Proof",
+          "bn": "দলভুক্তি কোনো দলীল নয়"
+        },
+        "p": [
+          {
+            "en": "Two things need saying plainly. First, the verse quotes and answers a claim made by Jews and Christians of the Prophet's ﷺ time, as the commentators frame it; it describes what it describes and licenses nothing against any living person or community. Second, Ma'arif al-Qur'an turns the verse back on its readers. These verses warn Muslims too, it says, lest they delude themselves in the same way, supposing that because they belong to the community of Muslims they can dispense with obeying Allah and following the Shari'ah and still receive what is promised to true Muslims.",
+            "bn": "দুটি কথা সোজাসুজি বলা দরকার। প্রথমত, তাফসীরকারদের বর্ণনামতে আয়াতটি নবী ﷺ-এর যুগের ইহুদি ও খ্রিস্টানদের একটি দাবি উদ্ধৃত করে তার জবাব দেয়। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। দ্বিতীয়ত, মাআরিফুল কুরআন আয়াতটিকে তার পাঠকদের দিকেই ঘুরিয়ে দেয়। সে বলে, এ আয়াতগুলো মুসলিমদেরও সতর্ক করে, যেন তারাও একইভাবে নিজেদের ধোঁকা না দেয়। মুসলিম সমাজের সদস্য বলেই আল্লাহর আনুগত্য আর শরীআত মানা ছাড়াই খাঁটি মুসলিমদের জন্য ওয়াদা করা প্রতিদান পেয়ে যাবে, এমন ভাবনা যেন না আসে।"
+          },
+          {
+            "en": "Ma'arif ends the thought without softening it: even Muslims have no right to hope for those rewards until they submit, in thought and deed both, to the commands of Allah and His Prophet ﷺ. Read this way, the verse is less a weapon than a mirror. The sentence it quotes can be spoken inside any community: only our people, only our circle, only our family's way. Each time the reply is the same. Bring your proof, and the proof that counts is the one 2:112 describes.",
+            "bn": "মাআরিফ কথাটা নরম না করেই শেষ করে: চিন্তা আর কাজ দুই দিক থেকে আল্লাহ ও তাঁর নবী ﷺ-এর হুকুমের কাছে পুরোপুরি নত না হওয়া পর্যন্ত মুসলিমদেরও ওই প্রতিদানের আশা করার অধিকার নেই। এভাবে পড়লে আয়াতটা অস্ত্রের চেয়ে বেশি আয়না। যে বাক্য এতে উদ্ধৃত, তা যে কোনো সম্প্রদায়ের ভেতরেই উচ্চারিত হতে পারে: শুধু আমাদের লোক, শুধু আমাদের মহল, শুধু আমাদের পরিবারের ধারা। প্রতিবার জবাব একই। দলীল আনো। আর যে দলীল গণ্য হয়, ২:১১২ তার বর্ণনা দিয়েছে।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, so the practice here is drawn from the verse itself. Hope in Allah is not what the verse faults; what it questions is what the hope rests on. Before a claim about who is saved, ask what you would bring if you were asked. Before trusting a name, look for the deed it is meant to stand for. And when another group's claim has no ground, answer it as the Quran does here: plainly, without insult, with a request for proof and a statement of the measure.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জোড়েনি। তাই এখানকার আমলের কথা আয়াত থেকেই নেওয়া। আল্লাহর কাছে আশা রাখাকে আয়াত দোষ দেয় না। প্রশ্ন তোলে আশাটা কিসের ওপর দাঁড়িয়ে, তা নিয়ে। কে নাজাত পাবে, এমন দাবি করার আগে ভাবুন, জিজ্ঞেস করা হলে কী হাজির করবেন। কোনো নামের ওপর ভরসা করার আগে খুঁজুন, যে আমলের প্রতীক হওয়ার কথা নামটার, সেটা আছে কি না। আর অন্য দলের দাবি ভিত্তিহীন হলে কুরআন এখানে যেভাবে জবাব দিয়েছে, সেভাবে দিন: সোজা কথায়, অপমান ছাড়া, দলীল চেয়ে আর মানদণ্ডটা জানিয়ে দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:113-114": {
     "sections": [
       {
