@@ -14699,6 +14699,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:254": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Fighting, Now Spending",
+          "bn": "লড়াইয়ের পরে এবার খরচ"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha alladhina amanu anfiqu mimma razaqnakum: O you who believe, spend from what We have provided you, before a Day comes in which there is no trade, no friendship and no intercession; and the disbelievers, they are the wrongdoers. Ma'arif al-Qur'an maps the run of verses. Two commands came together, fight in the way of Allah in 2:244 and the goodly loan in 2:245. The first was pressed home by the story of Talut. Here the second is pressed home, and most of what follows is about spending.",
+            "bn": "ইয়া আইয়ুহাল্লাযীনা আমানু আনফিকু মিম্মা রাযাকনাকুম: হে ঈমানদারগণ, আমি তোমাদের যে রিজিক দিয়েছি তা থেকে খরচ কর, এমন দিন আসার আগে যেদিন কেনাবেচা নেই, বন্ধুত্ব নেই, সুপারিশও নেই। আর কাফিররাই জালিম। আয়াতগুলোর ধারাবাহিকতা মাআরিফুল কুরআন সাজিয়ে দেখায়। দুটি আদেশ পাশাপাশি এসেছিল: ২:২৪৪ আয়াতে আল্লাহর পথে লড়াই, আর ২:২৪৫ আয়াতে উত্তম ঋণ। প্রথমটিকে জোরালো করেছে তালুতের কাহিনি। এখানে জোর পড়ছে দ্বিতীয়টির ওপর, আর সামনের আলোচনার বেশিরভাগই খরচ নিয়ে।"
+          },
+          {
+            "en": "Ma'arif also gives a reason for the pairing. Of all that is asked of a person, the hardest is to spend one's life and one's wealth, and most divine commands touch one or the other. When people fall into sin, the cause is usually love of life or the convenience of possessions. Love of these two is therefore the root of sins, and every act of obedience is a defence against it. So after worship and dealings come fighting and spending.",
+            "bn": "এ দুটিকে জোড়া বাঁধার কারণও মাআরিফ বলে দেয়। মানুষের কাছে যা কিছু চাওয়া হয়, তার মধ্যে সবচেয়ে কঠিন হলো জান আর মাল খরচ করা। আল্লাহর বেশিরভাগ বিধান এ দুটির কোনো একটিকে ছুঁয়ে যায়। মানুষ যখন গুনাহে জড়ায়, কারণটা সাধারণত জীবনের মায়া অথবা সম্পদের সুবিধা। তাই এ দুইয়ের ভালোবাসাই গুনাহের মূল, আর প্রতিটি আনুগত্য তার বিরুদ্ধে এক প্রতিরক্ষা। সে জন্যই ইবাদত আর লেনদেনের বিধানের পরে এসেছে লড়াই আর খরচের কথা।"
+          },
+          {
+            "en": "At-Tabari reads the placement from the verse just before. 2:253 ends with the followers of the messengers differing, some believing and some disbelieving. The call then turns to the believers, urging them to spend in His obedience and in striving against those who reject Him, since the disbelievers were spending to bar people from His path. In his paraphrase the command runs: you spend from what We provided you in obedience to Me, since the people of disbelief spend in disobedience to Me.",
+            "bn": "তাবারী আয়াতটির অবস্থান বোঝেন ঠিক আগের আয়াত থেকে। ২:২৫৩ শেষ হয়েছে রাসূলদের অনুসারীদের মতভেদ দিয়ে: কেউ ঈমান এনেছে, কেউ কুফরি করেছে। এরপর ডাকটা যায় মুমিনদের দিকে। তাদের উৎসাহ দেওয়া হচ্ছে আল্লাহর আনুগত্যে আর তাঁকে অস্বীকারকারীদের বিরুদ্ধে সংগ্রামে খরচ করতে, কারণ কাফিররা খরচ করছিল মানুষকে তাঁর পথ থেকে ফেরাতে। তাবারীর ভাষ্যে আদেশটি দাঁড়ায় এমন: তোমরা আমার দেওয়া রিজিক থেকে আমার আনুগত্যে খরচ কর, কেননা কুফরির লোকেরা খরচ করে আমার নাফরমানিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Zakat, Charity, or Both",
+          "bn": "যাকাত, সাদাকা, নাকি দুটোই"
+        },
+        "p": [
+          {
+            "en": "Which spending is meant? The commentators answer in three ways. Al-Qurtubi reports al-Hasan saying it is the obligatory zakat, and al-Baghawi reports the same from as-Suddi. Al-Baghawi then gives the view of others: it means voluntary charity and spending on good causes. A third group joins them. Al-Qurtubi reports Ibn Jurayj and Sa'id ibn Jubayr saying the verse gathers obligatory zakat and voluntary giving together, and at-Tabari cites Ibn Jurayj with his own chain: of the zakat and of the voluntary.",
+            "bn": "কোন খরচের কথা বলা হচ্ছে? তাফসীরকারদের উত্তর এসেছে তিনটি ধারায়। কুরতুবী হাসানের বক্তব্য উদ্ধৃত করেন: এটি ফরজ যাকাত। বাগাভী একই কথা আনেন সুদ্দী থেকে। এরপর বাগাভী অন্যদের মত জানান: এর অর্থ নফল সাদাকা আর ভালো কাজে খরচ। তৃতীয় দল দুটোকে একসঙ্গে ধরেন। কুরতুবী জানান, ইবন জুরাইজ ও সাঈদ ইবন জুবাইর বলেছেন, আয়াতটি ফরজ যাকাত আর নফল দান দুটোকেই শামিল করে। তাবারী ইবন জুরাইজের কথাটি নিজের সনদে এনেছেন: যাকাত থেকে এবং নফল থেকে।"
+          },
+          {
+            "en": "At-Tabari's own paraphrase keeps both in view: spend in the way of Allah from your wealth, give charity from it, and pay from it the rights We have made obligatory on you. As-Sa'di speaks of charity both obligatory and recommended. The Muyassar puts it as two commands: pay the obligatory zakat, and give charity from what Allah has given you. These commentators do not narrow the verb; for them anfiqu covers the due and the extra alike.",
+            "bn": "তাবারীর নিজের ব্যাখ্যাতেও দুটোই আছে: নিজের সম্পদ থেকে আল্লাহর পথে খরচ কর, তা থেকে সাদাকা দাও, আর তা থেকে সেই হকগুলো আদায় কর যা আমি তোমাদের ওপর ফরজ করেছি। সা'দী বলেন ওয়াজিব ও মুস্তাহাব দুই রকম সাদাকার কথা। মুয়াসসার কথাটা দুটি আদেশে ভাগ করে: ফরজ যাকাত আদায় কর, আর আল্লাহ যা দিয়েছেন তা থেকে সাদাকা কর। এই তাফসীরকারেরা ক্রিয়াটিকে সংকীর্ণ করেন না। তাঁদের কাছে আনফিকু শব্দে পাওনা আর অতিরিক্ত, দুটোই পড়ে।"
+          },
+          {
+            "en": "Ibn 'Atiyya, as al-Qurtubi relays him, accepts that combining them is correct, but finds that the verses before it, on fighting and on Allah repelling the disbelievers by the believers, tip the call towards spending in the way of Allah. The verse's closing words strengthen this, he says: so contend with them by fighting with yourselves and spending your wealth. Al-Qurtubi adds that on this reading spending is sometimes obligatory and sometimes recommended, depending on whether jihad has become binding. These are the readings; none of them is settled here.",
+            "bn": "কুরতুবী ইবন আতিয়্যার মত উদ্ধৃত করেন। তিনি মানেন, দুটোকে একসঙ্গে ধরা ঠিক। তবে আগের আয়াতগুলোতে লড়াইয়ের কথা আছে, আছে মুমিনদের দিয়ে কাফিরদের প্রতিহত করার কথা। এতে পাল্লা ঝোঁকে আল্লাহর পথে খরচের দিকে। তাঁর মতে আয়াতের শেষ কথাটাও একে জোর দেয়: অর্থাৎ জান দিয়ে লড়ে আর মাল খরচ করে তাদের মোকাবিলা কর। কুরতুবী যোগ করেন, এ ব্যাখ্যায় খরচ কখনো ফরজ, কখনো মুস্তাহাব, জিহাদ নির্দিষ্টভাবে ফরজ হয়েছে কি না তার ওপর নির্ভর করে। এগুলো ভিন্ন ভিন্ন ব্যাখ্যা; এখানে কোনোটির পক্ষে রায় দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Market That Closes",
+          "bn": "যে বাজার বন্ধ হয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "La bay'un fihi: no trade in it. Al-Baghawi says the trade meant is ransom, and that ransom is called a sale because ransoming is buying oneself back. Ibn Kathir: no one will be sold free of himself, nor ransomed with wealth he offers, even if he brought the earth's fill of gold. As-Sa'di uses the same image: even if a person offered the earth's fill of gold to ransom himself from that Day's punishment, it would not be accepted. The Muyassar: no trade bringing profit, no wealth to ransom yourselves with.",
+            "bn": "লা বাইউন ফীহি: সেদিন কোনো কেনাবেচা নেই। বাগাভী বলেন, এখানে কেনাবেচা মানে মুক্তিপণ। মুক্তিপণকে বিক্রি বলা হয়েছে, কারণ মুক্তিপণ দেওয়া মানে নিজেকে কিনে ছাড়িয়ে আনা। ইবন কাসীর বলেন, কেউ নিজেকে বিক্রি করে ছাড়া পাবে না, সম্পদ দিয়ে মুক্তিপণও দিতে পারবে না, পৃথিবীভরা সোনা আনলেও না। সা'দী একই ছবি আনেন: কেউ যদি সেদিনের শাস্তি থেকে বাঁচতে পৃথিবীভরা সোনা মুক্তিপণ দিতে চায়, তা গ্রহণ করা হবে না। মুয়াসসার বলে: লাভ আনার মতো কেনাবেচা নেই, নিজেকে ছাড়ানোর মতো সম্পদও নেই।"
+          },
+          {
+            "en": "At-Tabari turns the image round. Today the market is open: store up for yourselves with Allah, in your worldly life, by spending, and buy with it the honour He has prepared for His friends while the way to buy it is still yours. On that Day you will not be able to buy what you could buy here, because it is a day of recompense, reward and punishment, not a day of work, earning, obedience and disobedience. The purchase has to be made now or not at all.",
+            "bn": "তাবারী ছবিটাকে উল্টো দিক থেকে দেখান। আজ বাজার খোলা। দুনিয়ার জীবনে খরচ করে আল্লাহর কাছে নিজের জন্য সঞ্চয় কর, আর তিনি তাঁর বন্ধুদের জন্য যে সম্মান তৈরি করে রেখেছেন, তা কিনে নাও, যতক্ষণ কেনার পথ তোমার হাতে আছে। সেদিন এখানকার মতো কিছুই কিনতে পারবে না। কারণ সেদিন প্রতিদান, পুরস্কার আর শাস্তির দিন। আমল, উপার্জন, আনুগত্য বা নাফরমানির দিন নয়। কেনাকাটা তাই করতে হবে এখনই, নইলে আর কখনো নয়।"
+          },
+          {
+            "en": "Al-Qurtubi adds the voice of someone who waited too long. Allah warned them against holding back until a day when no selling, no buying and no making up of missed spending is possible, as in 63:10: my Lord, if only You would delay me a little while, I would give charity. Ma'arif al-Qur'an sums it up: the time to act is still there; in the Hereafter, deeds are not on sale.",
+            "bn": "কুরতুবী শোনান তার কণ্ঠ, যে বেশি দেরি করে ফেলেছে। আল্লাহ তাদের সতর্ক করেছেন হাত গুটিয়ে রাখার ব্যাপারে, এমন দিন আসা পর্যন্ত, যেদিন বেচা, কেনা বা ছুটে যাওয়া খরচ পুষিয়ে নেওয়ার কোনো সুযোগ নেই। যেমন ৬৩:১০ আয়াতে আছে: হে আমার রব, আমাকে যদি আরেকটু সময় দিতেন, তাহলে আমি সাদাকা করতাম। মাআরিফুল কুরআন সারকথা বলে দেয়: কাজের সময় এখনো আছে। আখিরাতে আমল বিক্রি হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Friends Can Do Nothing",
+          "bn": "বন্ধু যখন কিছুই করতে পারে না"
+        },
+        "p": [
+          {
+            "en": "Wa la khullatun: and no friendship. Al-Qurtubi defines khulla as pure, sincere affection, taken from the way secrets pass between two close friends, and then lists the other senses the same letters carry, among them khalla, need and poverty. Ibn Kathir: no one's friendship will benefit him that Day, nor even his kinship, and he cites 23:101, when the Trumpet is blown there will be no lineage between them that Day, nor will they ask after one another.",
+            "bn": "ওয়া লা খুল্লাতুন: আর কোনো বন্ধুত্ব নেই। কুরতুবী খুল্লার অর্থ করেন খাঁটি, আন্তরিক ভালোবাসা। শব্দটি এসেছে দুই অন্তরঙ্গ বন্ধুর মধ্যে গোপন কথা আসা-যাওয়ার ভাব থেকে। এরপর তিনি একই অক্ষরের অন্য অর্থগুলো গোনান, তার একটি খাল্লা, মানে অভাব আর দারিদ্র্য। ইবন কাসীর বলেন, সেদিন কারও বন্ধুত্ব তার কাজে আসবে না, এমনকি আত্মীয়তাও না। তিনি ২৩:১০১ আয়াত আনেন: যখন শিঙায় ফুঁ দেওয়া হবে, সেদিন তাদের মধ্যে বংশের বাঁধন থাকবে না, কেউ কারও খোঁজও নেবে না।"
+          },
+          {
+            "en": "At-Tabari explains what is being taken away. In this world a man's friend helped him, standing with him against anyone who meant him harm. Allah cut off that hope too, because on the Day of Resurrection no one will help anyone against Allah. Rather, as 43:67 says, friends on that Day will be enemies to each other, except the God-fearing. He also cites the people of the Fire in 26:100 and 26:101: we have no intercessors, and no devoted friend.",
+            "bn": "কী কেড়ে নেওয়া হচ্ছে, তাবারী তা খুলে বলেন। দুনিয়ায় মানুষের বন্ধু তাকে সাহায্য করত, কেউ ক্ষতি করতে চাইলে পাশে দাঁড়াত। আল্লাহ সে আশাও শেষ করে দিলেন, কারণ কিয়ামতের দিন কেউ কাউকে আল্লাহর বিরুদ্ধে সাহায্য করতে পারবে না। বরং ৪৩:৬৭ আয়াত যেমন বলে, সেদিন বন্ধুরা একে অপরের শত্রু হবে, মুত্তাকীরা ছাড়া। তিনি ২৬:১০০ ও ২৬:১০১ আয়াতে জাহান্নামবাসীদের কথাও আনেন: আমাদের কোনো সুপারিশকারী নেই, কোনো অন্তরঙ্গ বন্ধুও নেই।"
+          },
+          {
+            "en": "At-Tabari then records Qatada's reading with its chain: Allah knew that people love one another in this world and intercede for one another, but on the Day of Resurrection there is no friendship except the friendship of the God-fearing. Qatada's exception leaves something to work on. A friendship built around Allah is the kind the verse does not cancel, and choosing such friends is something done here, in the same window as spending.",
+            "bn": "এরপর তাবারী সনদসহ কাতাদার ব্যাখ্যা উল্লেখ করেন: আল্লাহ জানতেন, মানুষ দুনিয়ায় একে অপরকে ভালোবাসে, একে অপরের জন্য সুপারিশ করে। কিন্তু কিয়ামতের দিন মুত্তাকীদের বন্ধুত্ব ছাড়া আর কোনো বন্ধুত্ব থাকবে না। কাতাদার এই ব্যতিক্রমটুকু আমাদের হাতে একটা কাজ তুলে দেয়। আল্লাহকে ঘিরে গড়ে ওঠা বন্ধুত্ব আয়াতটি বাতিল করে না। আর এমন বন্ধু বেছে নেওয়ার কাজটাও এখানেই করতে হয়, খরচের মতো একই সময়ের মধ্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Intercession Is Denied",
+          "bn": "কার সুপারিশ অস্বীকার করা হলো"
+        },
+        "p": [
+          {
+            "en": "Wa la shafa'atun: and no intercession. At-Tabari says the wording is general but the meaning is specific: it is said of the people of disbelief, because those who have faith and are under Allah's protection will intercede for each other. In the world, he notes, people interceded for each other through kinship, neighbourliness and friendship, and all of that is void for them on that Day. He takes the verse's last clause as the proof of his reading, as the next section shows.",
+            "bn": "ওয়া লা শাফাআতুন: আর কোনো সুপারিশ নেই। তাবারী বলেন, শব্দটা সাধারণ, কিন্তু অর্থটা নির্দিষ্ট। কথাটা বলা হয়েছে কুফরির লোকদের সম্পর্কে, কারণ যারা ঈমান এনেছে আর আল্লাহর অভিভাবকত্বে আছে, তারা একে অপরের জন্য সুপারিশ করবে। তিনি দেখান, দুনিয়ায় মানুষ আত্মীয়তা, প্রতিবেশিতা আর বন্ধুত্বের সূত্রে একে অপরের জন্য সুপারিশ করত। সেদিন তাদের বেলায় এর সবই বাতিল। নিজের এই ব্যাখ্যার প্রমাণ তিনি নেন আয়াতের শেষ অংশ থেকে, যা পরের অংশে আসছে।"
+          },
+          {
+            "en": "Al-Baghawi glosses the phrase with a qualifier: no intercession except by Allah's permission. Al-Qurtubi says the same, that there is no friendship in the Hereafter and no intercession except by His permission, and adds that intercession is in reality a mercy from Allah by which He honours the one He permits to intercede. The Muyassar: no intercessor with the power to lighten the punishment. Ma'arif al-Qur'an: once caught by punishment, no one is released on someone's intercession, unless Allah Himself forgives.",
+            "bn": "বাগাভী কথাটির সঙ্গে একটি শর্ত জুড়ে দেন: আল্লাহর অনুমতি ছাড়া কোনো সুপারিশ নেই। কুরতুবীও একই কথা বলেন: আখিরাতে বন্ধুত্ব নেই, তাঁর অনুমতি ছাড়া সুপারিশও নেই। তিনি আরও বলেন, সুপারিশ আসলে আল্লাহর রহমত। এর মাধ্যমে তিনি সম্মানিত করেন সেই ব্যক্তিকে, যাকে সুপারিশের অনুমতি দেন। মুয়াসসার বলে: শাস্তি হালকা করার ক্ষমতা রাখে, এমন কোনো সুপারিশকারী নেই। মাআরিফুল কুরআনের ভাষায়: একবার শাস্তিতে ধরা পড়লে কারও সুপারিশে ছাড়া পাওয়া যাবে না, যদি না আল্লাহ নিজে ক্ষমা করেন।"
+          },
+          {
+            "en": "So the commentators read the same three words from two directions. At-Tabari asks for whom intercession is cut off; al-Baghawi and al-Qurtubi ask on what condition it is ever given. This article names both readings and goes no further than they go. The very next verse, Ayat al-Kursi, asks who could intercede with Him except by His permission, and that question is taken up in the article on 2:255.",
+            "bn": "অর্থাৎ একই তিনটি শব্দ তাফসীরকারেরা পড়েন দুই দিক থেকে। তাবারীর প্রশ্ন: কার জন্য সুপারিশের পথ বন্ধ? বাগাভী আর কুরতুবীর প্রশ্ন: কোন শর্তে আদৌ সুপারিশ মেলে? এই লেখা দুটি ব্যাখ্যাই উল্লেখ করছে, আর তাঁরা যতদূর গেছেন তার বেশি যাচ্ছে না। ঠিক পরের আয়াত, আয়াতুল কুরসী, প্রশ্ন তোলে: তাঁর অনুমতি ছাড়া কে তাঁর কাছে সুপারিশ করতে পারে? সে প্রশ্নের আলোচনা আছে ২:২৫৫ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Wrong Made Complete",
+          "bn": "যে জুলুম পূর্ণতা পায়"
+        },
+        "p": [
+          {
+            "en": "Wa l-kafiruna humu z-zalimun: and the disbelievers, they are the wrongdoers. Ibn Kathir calls it a subject confined within its predicate: no wrongdoer is worse than whoever meets Allah on that Day a disbeliever. As-Sa'di also calls it confinement: those in whom wrong is complete. On zulm, he says the wrongdoers put things where they do not belong, abandoning what they owe Allah and His servants. Its greatest form is disbelief: directing worship, which must belong to Allah, to a created being, as 31:13 says.",
+            "bn": "ওয়াল কাফিরূনা হুমুয যালিমূন: আর কাফিররাই জালিম। ইবন কাসীর বলেন, এখানে উদ্দেশ্যকে বিধেয়ের মধ্যে সীমিত করা হয়েছে। অর্থাৎ যে সেদিন কাফির অবস্থায় আল্লাহর সামনে হাজির হবে, তার চেয়ে বড় জালিম আর কেউ নেই। সা'দীও একে সীমিতকরণ বলেন: পূর্ণ জুলুম যাদের মধ্যে সাব্যস্ত, তারাই। জুলুমের ব্যাখ্যায় তিনি বলেন, জালিমরা কোনো জিনিসকে তার জায়গা থেকে সরিয়ে রাখে, আল্লাহর হক আর বান্দার হক ছেড়ে দেয়। এর সবচেয়ে বড় রূপ কুফরি: যে ইবাদত কেবল আল্লাহর প্রাপ্য, তা কোনো সৃষ্টির দিকে ফিরিয়ে দেওয়া, যেমন ৩১:১৩ আয়াতে আছে।"
+          },
+          {
+            "en": "Al-Baghawi says the same in one line: they put worship where it does not belong. At-Tabari: they put their denial where it has no place, do what is not theirs to do and say what is not theirs to say. He then reads the clause as his proof that the denial of friendship and intercession is aimed at the disbelievers. Allah withheld those things from them as a recompense, and in doing so did them no wrong; they are the ones who wronged themselves.",
+            "bn": "বাগাভী একই কথা বলেন এক লাইনে: তারা ইবাদতকে তার জায়গা থেকে সরিয়ে অন্য জায়গায় রেখেছে। তাবারীর ভাষায়: তারা নিজেদের অস্বীকারকে এমন জায়গায় রেখেছে, যেখানে তার স্থান নেই। যা করার অধিকার তাদের নেই তা করেছে, যা বলার অধিকার নেই তা বলেছে। এরপর তিনি এই বাক্যটিকেই প্রমাণ হিসেবে নেন যে বন্ধুত্ব আর সুপারিশ না থাকার কথাটা কাফিরদের লক্ষ্য করেই বলা। প্রতিদান হিসেবে আল্লাহ তাদের এগুলো থেকে বঞ্চিত করেছেন, আর এতে তাদের ওপর কোনো জুলুম করেননি। জুলুম তারা নিজেরাই নিজেদের ওপর করেছে।"
+          },
+          {
+            "en": "Ibn Kathir reports from Ibn Abi Hatim, at-Tabari narrates with his own chain, and al-Qurtubi also records the remark of 'Ata' ibn Dinar: praise be to Allah, who said the disbelievers are the wrongdoers, and did not say the wrongdoers are the disbelievers. The order of the words matters: every disbeliever is named a wrongdoer, but not every wrongdoer is named a disbeliever. The clause describes what the text describes, and it licenses nothing against any living person or community.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিম থেকে, তাবারী নিজের সনদে, আর কুরতুবীও আতা ইবন দীনারের একটি উক্তি উল্লেখ করেছেন: সমস্ত প্রশংসা আল্লাহর, যিনি বলেছেন কাফিররাই জালিম, কিন্তু বলেননি জালিমরাই কাফির। শব্দের ক্রমটাই এখানে আসল কথা। প্রত্যেক কাফিরকে জালিম বলা হয়েছে, কিন্তু প্রত্যেক জালিমকে কাফির বলা হয়নি। আয়াতের এ অংশ কেবল সেটুকুই বর্ণনা করে যা পাঠে আছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Nouns, Two Recitations",
+          "bn": "তিন বিশেষ্য, দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "The three negated nouns are recited in two ways. Al-Qurtubi names Ibn Kathir the reciter and Abu 'Amr for la bay'a fihi wa la khullata wa la shafa'ata, with a fatha and no tanwin; al-Baghawi lists Ibn Kathir, Nafi' and the reciters of Basra. The rest read bay'un, khullatun, shafa'atun with tanwin. Both commentators note the same split in 14:31 and 52:23. Al-Qurtubi relays Makki's preference for the tanwin reading, because most reciters follow it.",
+            "bn": "অস্বীকার করা তিনটি বিশেষ্য দুইভাবে পড়া হয়। কুরতুবী জানান, কারী ইবন কাসীর ও আবু আমর পড়েছেন লা বাইআ ফীহি ওয়া লা খুল্লাতা ওয়া লা শাফাআতা, যবর দিয়ে, তানবীন ছাড়া। বাগাভীর তালিকায় আছেন ইবন কাসীর, নাফি' আর বসরার কারীরা। বাকিরা পড়েছেন বাইউন, খুল্লাতুন, শাফাআতুন, তানবীনসহ। দুজনেই বলেন, ১৪:৩১ ও ৫২:২৩ আয়াতেও একই ভাগ আছে। কুরতুবী মাক্কীর মত উদ্ধৃত করেন: তানবীনের কিরাআতই পছন্দনীয়, কারণ বেশিরভাগ কারী তা-ই পড়েন।"
+          },
+          {
+            "en": "Al-Qurtubi explains the grammar behind the difference. The fatha gives a sweeping negation of the whole kind, as if answering someone who asked whether there is any trade at all in it. With tanwin, la works like laysa and answers a plainer question. Both readings are recited, and on either of them the three supports a person might reach for that Day are all denied.",
+            "bn": "এই পার্থক্যের পেছনের ব্যাকরণ কুরতুবী বুঝিয়ে দেন। যবর দিলে অস্বীকারটা পুরো জাতকে ঢেকে ফেলে, যেন কেউ জিজ্ঞেস করেছে: সেখানে কি আদৌ কোনো কেনাবেচা আছে? আর তানবীনসহ পড়লে লা কাজ করে লাইসার মতো, উত্তর দেয় আরেকটু সাধারণ প্রশ্নের। দুটো কিরাআতই পড়া হয়। যেটাই পড়ুন, সেদিন মানুষ যে তিনটি অবলম্বনের দিকে হাত বাড়াতে পারে, তিনটিই অস্বীকার করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sending It Ahead Today",
+          "bn": "আজই আগে পাঠিয়ে রাখা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di calls the command itself a kindness from Allah to His servants: He told them to send ahead something of what He provided, so that it would be a store and a full reward for them on a Day when those who worked will need even an atom's weight of good. Ibn Kathir says the same in other words: let them hurry to it in this life. The word is mimma, from what, so the call asks for a share, not everything.",
+            "bn": "সা'দী বলেন, আদেশটাই বান্দাদের প্রতি আল্লাহর এক দয়া। তিনি তাদের বলেছেন, তাঁর দেওয়া রিজিকের কিছু অংশ আগে পাঠিয়ে রাখতে, যাতে তা তাদের জন্য সঞ্চয় আর পূর্ণ প্রতিদান হয় এমন দিনে, যেদিন আমলকারীরা এক অণু পরিমাণ নেকিরও মুখাপেক্ষী হবে। ইবন কাসীর অন্য ভাষায় একই কথা বলেন: দুনিয়ার এই জীবনেই তারা যেন সেদিকে ছুটে যায়। আয়াতে আছে মিম্মা, অর্থাৎ যা দিয়েছি তার থেকে। তাই ডাকটা একটা অংশের জন্য, সবকিছুর জন্য নয়।"
+          },
+          {
+            "en": "The three things the verse denies are the three things people lean on here: money that can buy, friends who will stand with them, and connections who will speak for them. The verse does not ask anyone to despise these. It asks that they be turned now into what will last: wealth given, friendships built on fear of Allah, and dues paid while the time to pay remains. None of the commentaries read for this verse attaches a hadith to it.",
+            "bn": "আয়াতটি যে তিনটি জিনিস অস্বীকার করে, দুনিয়ায় মানুষ ঠিক সে তিনটির ওপরই ভর দেয়: কেনার মতো টাকা, পাশে দাঁড়ানোর মতো বন্ধু, আর হয়ে কথা বলার মতো পরিচিত মানুষ। আয়াত এগুলোকে তুচ্ছ করতে বলে না। বলে, এখনই এগুলোকে টেকসই কিছুতে বদলে নিতে: দান করা সম্পদ, তাকওয়ার ওপর গড়া বন্ধুত্ব, আর সময় থাকতে আদায় করা হক। এ আয়াতের জন্য পড়া তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      }
+    ]
+  },
   "2:255": {
     "sections": [
       {

@@ -41745,6 +41745,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When an act of worship is done, keep remembering Allah more than you remember anyone else, and let your prayers ask for the Hereafter as well as this world.",
     "lessonBn": "ইবাদত শেষ হলেও আল্লাহকে স্মরণ করতে থাকুন, অন্য যে কারও চেয়ে বেশি। আর আপনার দোয়ায় দুনিয়ার পাশাপাশি আখিরাতও যেন থাকে।"
+  },
+  "2:254": {
+    "reflectionEn": "Spend from what We have provided you. The wealth is named as His gift before it is named as my outlay, and the call comes with a deadline: before a Day in which there is no trade, no friendship and no intercession. Nothing will be bought there, no friend will step in, and no plea will be heard without His leave. Everything I might hope to lean on then must be sent ahead now, while buying is still possible. The verse closes by naming the deepest wrong of all: to refuse the One who gave. So what am I holding back, and for what day?",
+    "reflectionBn": "আমি তোমাদের যে রিজিক দিয়েছি, তা থেকে খরচ কর। সম্পদটা আমার খরচের খাতায় ওঠার আগেই তাঁর দান বলে পরিচয় পেয়েছে। ডাকের সঙ্গে আছে একটা সময়সীমাও: এমন দিন আসার আগে, যেদিন কেনাবেচা নেই, বন্ধুত্ব নেই, সুপারিশও নেই। সেদিন কিছুই কেনা যাবে না, কোনো বন্ধু এগিয়ে আসবে না, তাঁর অনুমতি ছাড়া কারও আবেদন শোনা হবে না। সেদিন যার ওপর ভরসা করতে চাই, তা পাঠাতে হবে আজই, যতক্ষণ কেনার সুযোগ খোলা আছে। আয়াতটি শেষ হয় সবচেয়ে বড় অন্যায়ের নাম নিয়ে: যিনি দিয়েছেন, তাঁকেই অস্বীকার করা। তাহলে আমি কী আটকে রাখছি, আর কোন দিনের জন্য?",
+    "pointsEn": [
+      "If I looked at my money as something Allah provided rather than something I earned, what would I give this week that I have been putting off?",
+      "What have I sent ahead for a Day when nothing can be bought, and what am I still keeping only for this one?",
+      "Which friendship in my life would still be a blessing on that Day, and which one is pulling me away from it?",
+      "Am I quietly counting on someone else's standing to save me, instead of asking Allah directly and doing the work He asked of me?",
+      "Is there a right I owe, to Allah or to people, that I have left unpaid as if the time to pay it will never run out?"
+    ],
+    "pointsBn": [
+      "টাকাটাকে যদি নিজের উপার্জন না ভেবে আল্লাহর দেওয়া রিজিক ভাবতাম, তাহলে এ সপ্তাহে কোন দানটা আর পিছিয়ে রাখতাম না?",
+      "যেদিন কিছুই কেনা যাবে না, সেদিনের জন্য আমি আগে কী পাঠিয়েছি? আর কী কেবল এ দুনিয়ার জন্যই জমিয়ে রাখছি?",
+      "আমার জীবনের কোন বন্ধুত্ব সেদিনও বরকত হয়ে থাকবে, আর কোনটা আমাকে সেদিক থেকে দূরে টেনে নিচ্ছে?",
+      "আল্লাহর কাছে সরাসরি চাওয়া আর তাঁর দেওয়া কাজটা করার বদলে আমি কি চুপচাপ অন্য কারও মর্যাদার ওপর ভরসা করে বসে আছি?",
+      "আল্লাহর বা মানুষের এমন কোনো হক কি আমার ঘাড়ে আছে, যা এমনভাবে ফেলে রেখেছি যেন শোধ করার সময় কখনো ফুরাবে না?"
+    ],
+    "lessonEn": "Give from what Allah has provided while giving can still buy something, because a Day is coming when no trade, friendship or plea will stand in for what you sent ahead.",
+    "lessonBn": "আল্লাহর দেওয়া রিজিক থেকে এখনই দান করুন, যখন দানে কিছু কেনা যায়। এমন দিন আসছে, যেদিন কেনাবেচা, বন্ধুত্ব বা সুপারিশ আগে পাঠানো আমলের জায়গা নিতে পারবে না।"
   }
 };
 
