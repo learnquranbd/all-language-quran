@@ -40525,6 +40525,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your form was assembled by Allah's will, not chosen by you; meet it with thanks and obedience, and never mock a form He assembled in someone else.",
     "lessonBn": "আপনার আকৃতি আপনি বেছে নেননি, আল্লাহ নিজের ইচ্ছায় তা গড়েছেন। এর জবাব দিন শোকর আর আনুগত্য দিয়ে, আর অন্যের যে আকৃতি তিনি গড়েছেন, তা নিয়ে কখনো ঠাট্টা করবেন না।"
+  },
+  "83:1": {
+    "reflectionEn": "The surah opens with two words: woe to the mutaffifin, those who give short. Their name comes from something slight. A handful held back, a measure not quite filled, a weight that stops just below the line. Nobody is robbed outright. The loss is small enough to pass unnoticed, and that is exactly what makes it tempting. The next verses describe people who take in full and hand back short, and the first generations carried the word further, to prayer and to everything that has a full measure and a short one. I need not look for anyone else in it. Where do I take my own portion in full and hand back someone else's a little short, trusting that nobody will count?",
+    "reflectionBn": "সূরাটি শুরু হয় দুটি শব্দে: দুর্ভোগ মুতাফফিফীনদের জন্য, যারা মাপে কম দেয়। নামটা এসেছে খুব সামান্য কিছু থেকে। এক মুঠো আটকে রাখা, পাত্রটা পুরো না ভরা, পাল্লাটা দাগের ঠিক একটু নিচে থামিয়ে দেওয়া। কাউকে প্রকাশ্যে লুট করা হয় না। ক্ষতিটা এত ছোট যে চোখে পড়ে না, আর লোভটা জন্মায় ঠিক সেখান থেকেই। পরের আয়াতগুলো এমন লোকের কথা বলে, যারা নেওয়ার সময় পুরো নেয় আর দেওয়ার সময় কম দেয়। আগের যুগের মুসলিমরা শব্দটাকে আরও দূরে নিয়ে গেছেন, নামাজ পর্যন্ত, এমন সবকিছু পর্যন্ত যার পুরো মাপও আছে, কম মাপও আছে। এখানে অন্য কাউকে খোঁজার দরকার আমার নেই। কোথায় আমি নিজের ভাগটা পুরো বুঝে নিই, আর অন্যের ভাগটা একটু কম ফেরত দিই, এই ভরসায় যে কেউ গুনে দেখবে না?",
+    "pointsEn": [
+      "Where in my dealings do I take in full but hand back just under, trusting that the difference is too small to notice?",
+      "When I receive, how closely do I check the measure, and do I check as closely when I am the one giving?",
+      "Is there a prayer, a promise or a piece of work that I regularly finish a little short of full?",
+      "Whose right have I treated as slight only because its owner would never find out?",
+      "Do I hear this woe as a word about traders and other people, or as a question about my own measure?"
+    ],
+    "pointsBn": [
+      "লেনদেনের কোথায় আমি পুরোটা নিই, কিন্তু ফেরত দিই সামান্য কম, এই ভেবে যে এত অল্প পার্থক্য কারও চোখে পড়বে না?",
+      "নেওয়ার সময় মাপটা আমি কত খুঁটিয়ে দেখি? দেওয়ার সময়ও কি ততটাই খুঁটিয়ে দেখি?",
+      "এমন কোনো নামাজ, কোনো কথা দেওয়া বা কোনো কাজ কি আছে, যা আমি প্রায়ই পুরোটা না করে একটু আগেই থামিয়ে দিই?",
+      "কার হককে আমি তুচ্ছ ধরে নিয়েছি শুধু এই কারণে যে হকদার কোনোদিন টের পাবে না?",
+      "এই দুর্ভোগের কথা কি আমি শুনি ব্যবসায়ী আর অন্য লোকদের ব্যাপার হিসেবে, নাকি আমার নিজের মাপ নিয়ে প্রশ্ন হিসেবে?"
+    ],
+    "lessonEn": "Woe opens on something slight: give every measure in full, in trade, in work and in prayer, even where the shortfall is too small for anyone to notice.",
+    "lessonBn": "দুর্ভোগের কথা শুরু হয় সামান্য জিনিস দিয়ে। লেনদেনে, কাজে, নামাজে প্রতিটি মাপ পুরো দিন, কমতিটা কারও চোখে পড়ার মতো না হলেও।"
   }
 };
 

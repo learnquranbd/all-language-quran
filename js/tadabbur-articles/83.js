@@ -11,6 +11,162 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "83:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words, No Preface",
+          "bn": "ভূমিকা ছাড়াই দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Waylun li-l-mutaffifin: woe to those who give short. The verse is two Arabic words. No oath comes before it, no call to the listener, no scene. The first word is a threat, and the second names the people it falls on by a participle built on their act. Only the next two verses, 83:2 and 83:3, say what that act is: taking in full when they receive by measure, and giving short when they measure or weigh for others.",
+            "bn": "ওয়াইলুল লিল মুতাফফিফীন: দুর্ভোগ তাদের জন্য, যারা মাপে কম দেয়। আয়াতটি আরবিতে দুটি শব্দ। আগে কোনো শপথ নেই, শ্রোতাকে কোনো ডাক নেই, কোনো দৃশ্যও নেই। প্রথম শব্দটি হুমকি। দ্বিতীয়টি জানিয়ে দেয় হুমকিটা কাদের উপর, আর তাদের নাম দেয় তাদের কাজ থেকেই গড়া একটি শব্দে। কাজটা আসলে কী, তা বলে পরের দুই আয়াত, ৮৩:২ ও ৮৩:৩: অন্যের কাছ থেকে মেপে নেওয়ার সময় পুরো নেওয়া, আর অন্যকে মেপে বা ওজন করে দেওয়ার সময় কম দেওয়া।"
+          },
+          {
+            "en": "Those two verses are their own entries, as is 83:4, which asks whether such people do not think they will be raised. Here the listener hears the woe and the name before the deed. The commentators fill that pause in two ways: some explain wayl, the woe itself; others take apart mutaffif, the name for whoever gives short. Both follow below, with the old dispute over where the surah came down.",
+            "bn": "ওই দুই আয়াত আলাদা আলোচনার বিষয়। ৮৩:৪ আয়াতও তাই, যেখানে প্রশ্ন ওঠে, এরা কি ভাবে না যে এদের আবার ওঠানো হবে? এখানে শ্রোতা কাজের কথা শোনার আগেই শোনে দুর্ভোগের কথা আর নামটা। তাফসীরকারেরা এই ফাঁকটা ভরেন দুইভাবে। কেউ বোঝান ওয়াইল, অর্থাৎ দুর্ভোগ শব্দটি। কেউ খুলে দেখান মুতাফফিফ শব্দটি, যে কম দেয় তার নাম। নিচে দুটোই আসছে, সঙ্গে সূরাটি কোথায় নাযিল হয়েছে সে নিয়ে পুরোনো মতভেদও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Valley, or a Threat",
+          "bn": "উপত্যকা, নাকি হুমকির শব্দ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's paraphrase puts a place where the word stands. Allah is saying, in his restatement: the valley that flows with the pus of the people of Jahannam, at its bottom, is for those who give short. He attaches no chain or hadith to it here. Al-Qurtubi reports the same picture from Ibn 'Abbas (RA): wayl is a valley in Jahannam in which the pus of the people of the Fire flows.",
+            "bn": "তাবারী শব্দটির জায়গায় একটি স্থানের নাম বসিয়ে আয়াতের অর্থ বলেন। তাঁর ভাষায় আল্লাহ বলছেন: জাহান্নামের তলদেশে যে উপত্যকা দিয়ে জাহান্নামীদের পুঁজ বয়ে যায়, তা তাদের জন্য, যারা মাপে কম দেয়। এ জায়গায় এর সঙ্গে কোনো সনদ বা হাদীস তিনি জোড়েন না। কুরতুবী একই ছবি বর্ণনা করেন ইবন আব্বাস (রাঃ) থেকে: ওয়াইল জাহান্নামের এক উপত্যকা, যেখানে আগুনের বাসিন্দাদের পুঁজ বয়ে চলে।"
+          },
+          {
+            "en": "Al-Qurtubi's own first gloss is more general: wayl means severity of punishment in the Hereafter. As-Sa'di calls it a word of punishment and threat, kalimat 'adhab wa wa'id, and says no more. Al-Muyassar opens its paraphrase with 'adhabun shadid, a severe punishment, for those who give short in the measure and the scale. Ibn Kathir's English abridgement speaks of the mutaffifin as those to whom Allah has promised loss and destruction, the ones meant by woe.",
+            "bn": "কুরতুবীর নিজের প্রথম ব্যাখ্যাটি আরও সাধারণ: ওয়াইল মানে আখিরাতে কঠিন আযাব। সা'দী একে বলেন আযাব ও হুমকির শব্দ, কালিমাতু আযাবিন ওয়া ওয়াঈদ, এর বেশি কিছু বলেন না। মুয়াসসার আয়াতের ব্যাখ্যা শুরু করে আযাবুন শাদীদ দিয়ে: মাপে আর ওজনে যারা কম দেয় তাদের জন্য কঠিন শাস্তি। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ মুতাফফিফীনদের কথা বলে এভাবে: আল্লাহ তাদের ক্ষতি আর ধ্বংসের সতর্কবাণী দিয়েছেন, দুর্ভোগ বলতে তাদেরকেই বোঝানো হয়েছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the word for its legal force: the expression woe to the curtailers, it says, indicates that the practice is prohibited. The texts consulted here thus give wayl three senses. It is a named place in Jahannam, in at-Tabari and in the report from Ibn 'Abbas (RA); a severe punishment or a threat, in al-Qurtubi, as-Sa'di and al-Muyassar; and a sign of prohibition, in Ma'arif. The valley is their report of the word's meaning, not a hadith.",
+            "bn": "মাআরিফুল কুরআন শব্দটির মধ্যে বিধানের দিকটা দেখে। তার মতে, কম মাপকারীদের জন্য দুর্ভোগ, এ কথা ইঙ্গিত দেয় যে কাজটি হারাম। তাহলে এখানে দেখা তাফসীরগুলোতে ওয়াইল শব্দের তিনটি অর্থ পাওয়া যায়। তাবারী আর ইবন আব্বাস (রাঃ)-এর বর্ণনায় এটি জাহান্নামের এক নির্দিষ্ট জায়গা। কুরতুবী, সা'দী আর মুয়াসসারে এটি কঠিন শাস্তি বা হুমকি। মাআরিফে এটি নিষেধের আলামত। উপত্যকার কথাটা শব্দটির অর্থ নিয়ে তাঁদের বর্ণনা, কোনো হাদীস নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stopping Just Below the Brim",
+          "bn": "কানার ঠিক নিচে থেমে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari traces mutaffif to al-shay' al-tafif, the slight thing, which he defines as the little and the scant. The mutaffif, he writes, is the one who lessens what is owed to the rightful owner, short of the full and complete amount, in measure or in weight. He adds a turn of speech: of people who are level in lineage or number, it is said that they are alike ka-taff al-sa', like a sa' measure that has come close to full and still falls short of it.",
+            "bn": "তাবারী মুতাফফিফ শব্দটিকে ফিরিয়ে নেন আশ-শাইউত তাফীফ পর্যন্ত, অর্থাৎ সামান্য জিনিস, যাকে তিনি বলেন অল্প ও নগণ্য। তাঁর কথায় মুতাফফিফ সেই লোক, যে মাপে বা ওজনে হকদারের পাওনা কমিয়ে দেয়, পুরো ও পূর্ণ পরিমাণে পৌঁছাতে দেয় না। সঙ্গে তিনি একটি বাগধারাও আনেন। বংশে বা সংখ্যায় যারা সমান, তাদের সম্পর্কে বলা হয়, তারা কাতাফফিস সা', অর্থাৎ এমন সা' মাপের মতো, যা ভরতে ভরতে প্রায় পূর্ণ হয়েছে, তবু পূর্ণ হয়নি।"
+          },
+          {
+            "en": "Az-Zajjaj explains why the word fits, and both al-Qurtubi and al-Baghawi quote him: whoever does this is called mutaffif because he can hardly steal from the measure and the scale anything but a slight, light thing. Al-Qurtubi's passage also derives the word from taff, the side of a thing. Tifaf, he explains, is what fills a measuring vessel to its edges, and tatfif is reducing the measure by not filling it up to them.",
+            "bn": "শব্দটি কেন মানানসই, তা বুঝিয়েছেন যাজ্জাজ, আর কুরতুবী ও বাগাভী দুজনেই তাঁর কথা উদ্ধৃত করেন। এমন লোককে মুতাফফিফ বলা হয়, কারণ মাপের পাত্র আর দাঁড়িপাল্লা থেকে সে সামান্য আর হালকা জিনিস ছাড়া প্রায় কিছুই চুরি করতে পারে না। কুরতুবীর আলোচনায় শব্দটির আরেকটি উৎসও আছে: তাফফ, মানে কোনো জিনিসের কিনারা। তিনি বোঝান, তিফাফ হলো যতটুকু দিয়ে মাপের পাত্র কিনারা পর্যন্ত ভরে। আর তাতফীফ মানে কিনারা পর্যন্ত না ভরে মাপ কমিয়ে দেওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi also records a saying built on the same image of a measure not quite filled, which he introduces only as wa-fi l-hadith, and in the hadith. He gives it no source and no grading, so it is mentioned here and not quoted. Without it, the lexicon's point stands: the mutaffif stops a little short of the brim, and on az-Zajjaj's account his very name records how small the gap is.",
+            "bn": "কুরতুবী আরেকটি কথাও উল্লেখ করেন, যা না-ভরা মাপের একই ছবির উপর দাঁড়ানো। তিনি সেটি আনেন শুধু ওয়া ফিল হাদীস, অর্থাৎ হাদীসে আছে, এটুকু বলে। কোনো উৎস বা মান তিনি দেন না, তাই এখানে কথাটির শুধু উল্লেখ থাকল, উদ্ধৃতি নয়। ওটা ছাড়াই অভিধানের কথা স্পষ্ট: মুতাফফিফ কানার একটু নিচে থেমে যায়। যাজ্জাজের ব্যাখ্যা অনুযায়ী তার নামটাই জানিয়ে দেয়, ফাঁকটুকু কত ছোট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More In, Less Out",
+          "bn": "নেওয়ায় বেশি, দেওয়ায় কম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir defines the word as it stands in this verse. Tatfif here, he writes in his Arabic, is al-bakhs, cheating, in the measure and the scale, either by increase when a man takes his due from people or by decrease when he pays them theirs. The English abridgement agrees. The fault runs both ways, which 83:2 and 83:3 then spell out.",
+            "bn": "ইবন কাসীর শব্দটির সংজ্ঞা দেন এ আয়াতের প্রসঙ্গেই। তাঁর আরবি তাফসীরে আছে: এখানে তাতফীফ মানে মাপে আর ওজনে আল-বাখস, অর্থাৎ ঠকানো। মানুষের কাছ থেকে পাওনা নেওয়ার সময় বাড়িয়ে নিয়ে, অথবা তাদের পাওনা দেওয়ার সময় কমিয়ে দিয়ে। সংক্ষিপ্ত ইংরেজি সংস্করণও একই কথা বলে। দোষটা দুদিকেই চলে, যা ৮৩:২ ও ৮৩:৩ আয়াত খুলে বলে।"
+          },
+          {
+            "en": "At-Tabari's paraphrase names who loses: those who give people less, cheating them of their rights in their measures when they measure for them, or in their weights when they weigh for them, below the full amount owed. Al-Baghawi: those who reduce the measure and the scale and cheat people of their rights. In each, the word concerns somebody else's haqq, their right, and not only grain or goods.",
+            "bn": "কে ক্ষতিগ্রস্ত হয়, তাবারীর ব্যাখ্যায় তা স্পষ্ট: যারা মানুষকে কম দেয়, মেপে দেওয়ার সময় মাপে আর ওজন করে দেওয়ার সময় ওজনে তাদের হক মেরে দেয়, যতটুকু পুরো পাওনা তার চেয়ে কম দেয়। বাগাভীর কথায়: যারা মাপ আর ওজন কমিয়ে দেয়, মানুষকে তাদের হক থেকে ঠকায়। দুজনের ব্যাখ্যাতেই শব্দটির বিষয় অন্যের হক, শুধু শস্য বা পণ্য নয়।"
+          },
+          {
+            "en": "Al-Qurtubi records from Ibn al-Qasim that Malik, reciting woe to the mutaffifin, turned it into an instruction for whoever measures: do not give short and do not cheat, but let it run and pour it freely until the measure is full, then release your hand and do not hold it back. He also relays, with the word ruwiya, it is reported, a saying from Ibn 'Umar (RA): the mutaffif is a man who hires the measure knowing he is unjust in his measuring, and the burden of it is on him.",
+            "bn": "কুরতুবী ইবনুল কাসিম থেকে বর্ণনা করেন, ইমাম মালিক কম মাপকারীদের জন্য দুর্ভোগ আয়াতটি পড়ে মাপকারীর জন্য একটি নির্দেশ বানিয়ে দেন: কম দিয়ো না, ঠকিয়ো না। ছেড়ে দাও, মাপ পূর্ণ না হওয়া পর্যন্ত খোলা হাতে ঢালো। পূর্ণ হলে হাত ছেড়ে দাও, আটকে রেখো না। রুবিয়া, অর্থাৎ বর্ণিত আছে, এ শব্দে তিনি ইবন উমার (রাঃ)-এর একটি কথাও আনেন: মুতাফফিফ সেই লোক, যে মাপটা ভাড়া নেয় এটা জেনেও যে সে মাপে অন্যায় করে, আর এর গুনাহ তার নিজের ঘাড়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Makkah, Madinah, or Between",
+          "bn": "মক্কা, মদীনা, নাকি মাঝপথে"
+        },
+        "p": [
+          {
+            "en": "Where the surah came down is disputed, and al-Qurtubi sets out the dispute at its head. It is Makkan, he writes, in the view of Ibn Mas'ud (RA), ad-Dahhak and Muqatil, and Madinan in the view of al-Hasan and 'Ikrimah; it has thirty-six verses. He then adds that Muqatil said it was the first surah revealed in Madinah, and that Ibn 'Abbas (RA) and Qatadah held it Madinan except for eight verses, from inna alladhina ajramu in 83:29 to its end, which are Makkan.",
+            "bn": "সূরাটি কোথায় নাযিল হয়েছে তা নিয়ে মতভেদ আছে, আর কুরতুবী সূরার শুরুতেই মতভেদটা সাজিয়ে দেন। তাঁর ভাষায়, ইবন মাসউদ (রাঃ), দাহহাক ও মুকাতিলের মতে এটি মাক্কী, আর হাসান ও ইকরিমার মতে মাদানী। আয়াত ছত্রিশটি। এরপর তিনি যোগ করেন, মুকাতিল বলেছেন এটি মদীনায় নাযিল হওয়া প্রথম সূরা। আর ইবন আব্বাস (রাঃ) ও কাতাদার মতে সূরাটি মাদানী, শুধু ৮৩:২৯ আয়াতের ইন্নাল্লাযীনা আজরামূ থেকে শেষ পর্যন্ত আটটি আয়াত মাক্কী।"
+          },
+          {
+            "en": "Al-Qurtubi gives one more view: al-Kalbi and Jabir ibn Zayd said it came down between Makkah and Madinah. Muqatil's name appears in his passage on both sides, in the Makkan list and for the first surah revealed in Madinah, and al-Qurtubi does not reconcile them. Ma'arif al-Qur'an groups the names differently. It reports Ibn Mas'ud (RA) calling it Makkan, adding that most copies of the Qur'an label it so, and Ibn 'Abbas (RA), Qatadah, Muqatil and ad-Dahhak calling it Madinan with about eight Makkan verses.",
+            "bn": "কুরতুবী আরও একটি মত দেন: কালবী আর জাবির ইবন যায়দ বলেছেন, সূরাটি নাযিল হয়েছে মক্কা ও মদীনার মাঝপথে। তাঁর আলোচনায় মুকাতিলের নাম দুদিকেই আছে, একবার মাক্কী মতের তালিকায়, আরেকবার মদীনার প্রথম সূরার কথায়। এ দুটি কথার মিল তিনি দেখান না। মাআরিফুল কুরআন নামগুলো সাজায় অন্যভাবে। তার বর্ণনায় ইবন মাসউদ (রাঃ) একে মাক্কী বলেছেন, আর কুরআনের বেশির ভাগ কপিতে একে মাক্কী লেখা হয়। অন্যদিকে ইবন আব্বাস (রাঃ), কাতাদা, মুকাতিল ও দাহহাক একে মাদানী বলেছেন, তবে প্রায় আটটি আয়াত মাক্কী।"
+          },
+          {
+            "en": "Ibn Kathir and al-Baghawi head the surah as Madinan. Al-Qurtubi also relays from Ibn 'Abbas (RA) that it was the first surah revealed to the Prophet ﷺ the moment he arrived in Madinah, and he quotes al-Farra' that its people are among the fullest in measure to this day. The narration from Ibn 'Abbas (RA) on the verse coming down about the people of Madinah is quoted and discussed under 83:4. Each list here is given as its own tafsir gives it, and none is settled.",
+            "bn": "ইবন কাসীর আর বাগাভী সূরার শিরোনামেই একে মাদানী বলে দেন। কুরতুবী ইবন আব্বাস (রাঃ) থেকে এটাও বর্ণনা করেন যে, নবী ﷺ মদীনায় পৌঁছানোর সঙ্গে সঙ্গে তাঁর উপর নাযিল হওয়া প্রথম সূরা এটি। সঙ্গে তিনি ফাররার কথা আনেন, মদীনার লোকেরা আজও মাপে সবচেয়ে পুরো দেওয়া মানুষদের মধ্যে আছে। মদীনার লোকদের নিয়ে আয়াতটি নাযিল হওয়ার যে বর্ণনা ইবন আব্বাস (রাঃ) থেকে এসেছে, তা ৮৩:৪ আয়াতের আলোচনায় উদ্ধৃত হয়েছে। প্রতিটি তালিকা এখানে দেওয়া হলো যার যার তাফসীরে যেমন আছে, কোনোটির পক্ষে রায় দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Man With Two Measures",
+          "bn": "দুই মাপের এক লোক"
+        },
+        "p": [
+          {
+            "en": "Some reports attach a name to the verse. Al-Qurtubi says a group held that it came down about a man known as Abu Juhaynah, named 'Amr, who kept two sa' measures, taking with the first and giving with the second, and he names Abu Hurayrah (RA) for it. Al-Baghawi has the same figure from as-Suddi: when the Prophet ﷺ came to Madinah, a man there called Abu Juhaynah measured out with one sa' and took in with the other. Neither gives a chain or a grading.",
+            "bn": "কিছু বর্ণনা আয়াতটির সঙ্গে একটি নাম জুড়ে দেয়। কুরতুবী বলেন, একদল মনে করেন আয়াতটি নাযিল হয়েছে আবু জুহাইনা নামে পরিচিত এক লোককে নিয়ে, যার নাম আমর। তার কাছে দুটি সা' মাপ ছিল, একটা দিয়ে নিত, আরেকটা দিয়ে দিত। এ কথার জন্য তিনি আবু হুরায়রা (রাঃ)-এর নাম বলেন। বাগাভী একই লোকের কথা আনেন সুদ্দী থেকে: নবী ﷺ মদীনায় এলেন, সেখানে আবু জুহাইনা নামে একজন ছিল, যে একটি সা' দিয়ে মেপে দিত আর অন্যটি দিয়ে মেপে নিত। দুজনের কেউই কোনো সনদ বা মান উল্লেখ করেন না।"
+          },
+          {
+            "en": "Other reports show the verse in use. At-Tabari, and Ibn Kathir after him, carry a report in which a man told 'Abdullah, addressed as Abu 'Abd ar-Rahman, that the people of Madinah give full measure, and he replied that nothing should stop them, since Allah had said this, reciting on to 83:6; Ibn Kathir's chain has an unnamed man in it. Ibn Kathir also relays from Ibn Abi Hatim that Hilal ibn Talq asked Ibn 'Umar (RA) which city measured more fully, and Ibn 'Umar pointed to this verse.",
+            "bn": "অন্য কিছু বর্ণনায় দেখা যায় আয়াতটি কীভাবে ব্যবহৃত হয়েছে। তাবারী, আর তাঁর সূত্রে ইবন কাসীর, একটি বর্ণনা আনেন: এক লোক আবু আব্দির রহমান বলে সম্বোধন করে আব্দুল্লাহকে জানাল, মদীনার লোকেরা তো পুরো মাপ দেয়। তিনি বললেন, তাদের পুরো না দেওয়ার কী কারণ থাকতে পারে, আল্লাহ তো এ কথা বলেছেন। তারপর তিনি ৮৩:৬ পর্যন্ত পড়ে শোনালেন। ইবন কাসীরের সনদে একজন নামহীন লোক আছে। ইবন কাসীর ইবন আবী হাতিম থেকেও আনেন, হিলাল ইবন তালক ইবন উমার (রাঃ)-কে জিজ্ঞেস করেছিলেন কোন শহরের লোক মাপে বেশি পুরো দেয়, আর ইবন উমার এ আয়াতের দিকে ইঙ্গিত করেছিলেন।"
+          },
+          {
+            "en": "At-Tabari also relays from 'Ikrimah a sweeping sentence: that every measurer and weigher is in the Fire. Asked about it, 'Ikrimah explained that none of them weighs for others as he weighs for himself, nor measures as he measures for himself. Read with its explanation, the remark is aimed at the double standard of 83:2 and 83:3, not at a trade. It is 'Ikrimah's own saying, relayed without a grading, and it is no verdict on anyone who works a scale honestly.",
+            "bn": "তাবারী ইকরিমা থেকে একটি ঢালাও কথাও বর্ণনা করেন: প্রত্যেক মাপকারী আর ওজনকারী আগুনে যাবে। এ নিয়ে প্রশ্ন করা হলে ইকরিমা বুঝিয়ে বলেন, তাদের কেউই অন্যের জন্য সেভাবে ওজন করে না যেভাবে নিজের জন্য করে, আর সেভাবে মাপে না যেভাবে নিজের জন্য মাপে। ব্যাখ্যাসহ পড়লে কথাটির লক্ষ্য ৮৩:২ ও ৮৩:৩ আয়াতের দ্বিমুখী মাপ, কোনো পেশা নয়। এটি ইকরিমার নিজের কথা, কোনো মান ছাড়াই বর্ণিত। যে সৎভাবে দাঁড়িপাল্লা চালায়, তার বিরুদ্ধে এ কথা কোনো রায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prayer Has a Measure Too",
+          "bn": "নামাজেরও মাপ আছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records that others widened the word: tatfif, they said, can occur in measure and weight, in wudu and in prayer, and he adds wa-l-hadith fi l-Muwatta', the report is in the Muwatta'. Ma'arif al-Qur'an supplies a report from there. 'Umar ibn al-Khattab (RA), it says, saw a man cutting short his bowing and prostration and told him, laqad taffafta, you have given short measure. It is a remark of 'Umar (RA), not a hadith of the Prophet ﷺ.",
+            "bn": "কুরতুবী জানান, অন্য কেউ কেউ শব্দটিকে আরও প্রশস্ত করেছেন। তাঁদের মতে তাতফীফ হতে পারে মাপে, ওজনে, ওযুতে আর নামাজে। সঙ্গে তিনি যোগ করেন, ওয়াল হাদীসু ফিল মুওয়াত্তা, অর্থাৎ বর্ণনাটি মুওয়াত্তায় আছে। মাআরিফুল কুরআন সেখান থেকে একটি বর্ণনা আনে। উমার ইবনুল খাত্তাব (রাঃ) এক লোককে রুকু-সিজদা ছোট করতে দেখে বলেছিলেন, লাকাদ তাফফাফতা, তুমি মাপে কম দিয়েছ। এটি উমার (রাঃ)-এর মন্তব্য, নবী ﷺ-এর হাদীস নয়।"
+          },
+          {
+            "en": "Malik adds a rule, which al-Qurtubi gives as something said and Ma'arif as Malik's own: everything has a full measure and a short one, li-kulli shay'in wafa' wa tatfif. Al-Qurtubi relays a similar saying from Salim ibn Abi l-Ja'd: prayer is by a measure, so whoever gives it in full is given in full, and of whoever gives short, you know what Allah said: woe to the mutaffifin. Ma'arif carries the rule on to wudu, cleanliness and every act of worship, and to every duty owed to people.",
+            "bn": "ইমাম মালিক এর সঙ্গে একটি নীতি যোগ করেন। কুরতুবী তা আনেন প্রচলিত কথা হিসেবে, মাআরিফ আনে মালিকের নিজের কথা হিসেবে: প্রত্যেক জিনিসের পুরো মাপও আছে, কম মাপও আছে, লিকুল্লি শাইয়িন ওয়াফাউন ওয়া তাতফীফ। কুরতুবী সালিম ইবন আবিল জা'দ থেকে প্রায় একই রকম কথা আনেন: নামাজ দেওয়া হয় মেপে। যে পুরো দেয়, সে পুরো পায়। আর যে কম দেয়, তার ব্যাপারে আল্লাহ কী বলেছেন তা তো তোমরা জানো: কম মাপকারীদের জন্য দুর্ভোগ। মাআরিফ এ নীতিকে টেনে নেয় ওযু, পবিত্রতা আর সব ইবাদত পর্যন্ত, আর মানুষের প্রতি প্রত্যেক দায়িত্ব পর্যন্ত।"
+          },
+          {
+            "en": "Ma'arif also cites two narrations pairing sins with punishments, short measure among them, one through al-Qurtubi and al-Bazzar and one from at-Tabarani, and notes that Malik transmits the second as the saying of Ibn 'Abbas (RA). The text consulted here grades neither, so their wording is not quoted and nothing is built on them. The widening asks something quieter: whether a prayer, a promise or a debt is being handed over just under full.",
+            "bn": "মাআরিফ আরও দুটি বর্ণনা আনে, যেখানে বিভিন্ন গুনাহর সঙ্গে শাস্তি জোড়া হয়েছে, তার মধ্যে কম মাপও আছে। একটি কুরতুবী ও বাযযারের সূত্রে, অন্যটি তাবারানী থেকে। মাআরিফ জানায়, দ্বিতীয়টি ইমাম মালিক ইবন আব্বাস (রাঃ)-এর নিজের কথা হিসেবে বর্ণনা করেছেন। এখানে দেখা লেখায় কোনোটিরই মান দেওয়া নেই, তাই এদের ভাষা উদ্ধৃত করা হয়নি, এদের উপর কিছু দাঁড় করানোও হয়নি। এই প্রশস্ত পাঠ জানতে চায় আরও নীরব একটি কথা: কোনো নামাজ, কোনো ওয়াদা বা কোনো ঋণ কি পুরোটার একটু কম দিয়ে শোধ হচ্ছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Woe Turned Inward",
+          "bn": "নিজের দিকে ফেরানো দুর্ভোগ"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse pronounces woe on the people it describes, those who take in full and give short, and it licenses nothing against any living person or community. It names no trade and no town of today. The reports around it name a man of Madinah and the people of Madinah of that time, and the same reports end with those people measuring fully. Whoever uses the verse to brand a seller, a market or a nation has made from a warning an accusation the text does not make.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি দুর্ভোগের কথা বলে তাদের জন্য, যাদের বর্ণনা সে নিজেই দেয়: যারা পুরো নেয় আর কম দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আজকের কোনো পেশা বা শহরের নাম এতে নেই। আশপাশের বর্ণনাগুলো মদীনার এক লোকের আর সে সময়ের মদীনাবাসীর নাম নেয়, আর সেই বর্ণনাগুলোই শেষ হয় তাদের পুরো মাপ দেওয়ার কথায়। কেউ যদি এ আয়াত দিয়ে কোনো বিক্রেতা, বাজার বা জাতির গায়ে দাগ লাগায়, তবে সে একটি সতর্কবাণীকে এমন অভিযোগ বানিয়ে ফেলল, যা আয়াত নিজে করে না।"
+          },
+          {
+            "en": "Apart from the narration from Ibn 'Abbas (RA) on the surah's revelation, quoted under 83:4, the texts consulted here attach no confirmed hadith of the Prophet ﷺ to this verse, and the sayings some of them relay are left unquoted. A mutaffif, on the commentators' account, takes only the slight thing, from just below the brim. The surah opens on that little thing with woe, and leaves one question: is anything in my hands, in trade, in worship or in what I owe, handed over slightly short?",
+            "bn": "সূরা নাযিলের বিষয়ে ইবন আব্বাস (রাঃ)-এর বর্ণনাটি ৮৩:৪ আয়াতের আলোচনায় এসেছে। সেটি বাদ দিলে এখানে দেখা তাফসীরগুলো এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো নিশ্চিত হাদীস জোড়ে না, আর কেউ কেউ যে কথাগুলো বর্ণনা করেন সেগুলো উদ্ধৃত করা হয়নি। তাফসীরকারদের ব্যাখ্যায় মুতাফফিফ নেয় শুধু সামান্যটুকু, কানার ঠিক নিচ থেকে। সূরাটি শুরু হয় সেই সামান্য জিনিসের উপর দুর্ভোগ দিয়ে, আর রেখে যায় একটি প্রশ্ন: লেনদেনে, ইবাদতে বা দেনায় আমার হাত দিয়ে কি কিছু একটু কম হয়ে চলে যাচ্ছে?"
+          }
+        ]
+      }
+    ]
+  },
   "83:4": {
     "sections": [
       {
