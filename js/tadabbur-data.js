@@ -40067,6 +40067,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The legs that carry you today will one day lie still side by side, so walk them now towards what you will be glad to meet beyond that bed.",
     "lessonBn": "আজ যে পা দুটো আপনাকে বইছে, একদিন তারা পাশাপাশি নিথর পড়ে থাকবে। তাই এখনই তাদের সেই পথে চালান, যার শেষে যা পাবেন তাতে আপনি খুশি হবেন।"
+  },
+  "75:17": {
+    "reflectionEn": "In the middle of a surah about the Day of Resurrection, the Qur'an turns to the Prophet ﷺ as revelation is reaching him. He was moving his tongue to hold on to every word as it came, eager not to lose any of it. Allah answers that eagerness with a promise: upon Us is its gathering and its recitation. Gathering it in his heart, and enabling him to recite it, are Allah's work; his part is to listen until the angel has finished. The care was real, and the promise lifts its weight. Where am I straining to hold on to something that is not mine to keep? And have I done my own part, which is to listen first?",
+    "reflectionBn": "সূরাটি চলছে কিয়ামতের দিনের কথা নিয়ে। হঠাৎ কুরআন ফিরে তাকায় নবী ﷺ-এর দিকে, ঠিক যখন ওহী তাঁর কাছে নামছে। প্রতিটি শব্দ আঁকড়ে রাখতে তিনি জিভ নাড়াচ্ছিলেন, একটি শব্দও যেন হারিয়ে না যায়। এই আগ্রহের জবাবে আল্লাহ দেন একটি প্রতিশ্রুতি: এর সংরক্ষণ ও পাঠ আমার দায়িত্ব। তাঁর অন্তরে কুরআন জমা করা আর তাঁকে তা পড়তে সক্ষম করা আল্লাহর কাজ। তাঁর কাজ শুধু ফেরেশতার পড়া শেষ হওয়া পর্যন্ত শোনা। যত্নটা ছিল খাঁটি, আর প্রতিশ্রুতি তার ভার নামিয়ে দিল। আমি কোথায় এমন কিছু আঁকড়ে রাখতে প্রাণপণ খাটছি, যা ধরে রাখা আমার কাজ নয়? আর আমার ভাগের কাজটুকু, আগে মন দিয়ে শোনা, তা কি আমি করেছি?",
+    "pointsEn": [
+      "When I sit with the Qur'an, do I let a verse finish before I hurry on to the next?",
+      "What am I anxious about losing that Allah has already taken upon Himself to keep?",
+      "Is my effort aimed at my own share of the work, or at the share that belongs to Allah?",
+      "How often do I listen to a recitation in silence, without reaching for my own voice?",
+      "Where has my eagerness for something good turned into strain, and what would trusting the promise change?"
+    ],
+    "pointsBn": [
+      "কুরআন নিয়ে বসলে আমি কি একটি আয়াত শেষ হতে দিই, নাকি তাড়াহুড়ো করে পরেরটায় চলে যাই?",
+      "কোন জিনিস হারানোর দুশ্চিন্তায় আছি, যার হেফাজতের দায়িত্ব আল্লাহ আগেই নিজের কাঁধে নিয়েছেন?",
+      "আমার চেষ্টা কি আমার নিজের ভাগের কাজে, নাকি সেই ভাগে, যা আল্লাহর?",
+      "কতবার আমি চুপ থেকে তিলাওয়াত শুনি, নিজের গলা না মিলিয়ে?",
+      "ভালো কিছুর প্রতি আমার আগ্রহ কোথায় চাপে পরিণত হয়েছে? প্রতিশ্রুতির উপর ভরসা করলে সেখানে কী বদলাত?"
+    ],
+    "lessonEn": "Do your part with the Qur'an, which is to listen fully and then recite, and trust Allah with what He has promised to keep.",
+    "lessonBn": "কুরআনের সঙ্গে নিজের কাজটুকু করুন, আগে পুরোটা মন দিয়ে শুনুন, তারপর পড়ুন। আর যা আল্লাহ হেফাজতের প্রতিশ্রুতি দিয়েছেন, তা তাঁর উপর ছেড়ে দিন।"
   }
 };
 

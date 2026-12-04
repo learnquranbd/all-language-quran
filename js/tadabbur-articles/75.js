@@ -887,6 +887,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "75:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Promise Amid the Reckoning",
+          "bn": "হিসাবের মাঝে এক প্রতিশ্রুতি"
+        },
+        "p": [
+          {
+            "en": "Inna 'alayna jam'ahu wa-qur'anahu: indeed, upon Us is its gathering and its recitation. Four Arabic words, set in a surah that has been describing the Day of Resurrection, man as witness against himself and the excuses he will offer. Ma'arif al-Qur'an marks the turn that comes here: thus far the surah described the conditions and horrors of that Day, and the next four verses are a special guidance for the Messenger of Allah ﷺ, to be followed at the time of revelation.",
+            "bn": "ইন্না আলাইনা জামআহু ওয়া কুরআনাহু: নিশ্চয়ই এর সংরক্ষণ ও পাঠ আমারই দায়িত্ব। আরবিতে মাত্র চারটি শব্দ। সূরাটি এতক্ষণ কিয়ামতের দিনের ছবি আঁকছিল: মানুষ নিজেই নিজের বিরুদ্ধে সাক্ষী, আর সে নানা অজুহাত সামনে আনবে। ঠিক এখানে প্রসঙ্গ বদলায়, মাআরিফুল কুরআন সেটা চিহ্নিত করে দেয়। এ পর্যন্ত বলা হয়েছে সেদিনের অবস্থা আর ভয়াবহতার কথা। পরের চারটি আয়াত আল্লাহর রসূল ﷺ-এর জন্য বিশেষ নির্দেশনা, ওহী নামার সময় যা তিনি মেনে চলবেন।"
+          },
+          {
+            "en": "The four verses form one sentence of instruction. 75:16 forbids: do not move your tongue with it to hasten with it. 75:17 gives the reason. Al-Muyassar runs them together: do not move your tongue with the Qur'an while revelation is descending, hurrying to memorise it for fear it will slip from you. Upon Us is gathering it in your chest, then your reciting it with your tongue whenever you wish.",
+            "bn": "চারটি আয়াত মিলে নির্দেশনার একটিই বাক্য। ৭৫:১৬ নিষেধ করে: তাড়াতাড়ি আয়ত্ত করতে এর সঙ্গে জিভ নাড়াবেন না। ৭৫:১৭ দেয় তার কারণ। মুয়াসসার দুটিকে এক সুতোয় গেঁথে বলে, ওহী নামার সময় কুরআন নিয়ে জিভ নাড়াবেন না, হারিয়ে যাওয়ার ভয়ে মুখস্থ করতে তাড়াহুড়ো করবেন না। আপনার বুকে তা জমা করা আমার দায়িত্ব, তারপর যখন ইচ্ছা আপনি মুখে তা পড়বেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Upon Us, Not Upon You",
+          "bn": "দায় আমার, আপনার নয়"
+        },
+        "p": [
+          {
+            "en": "The verse opens with inna 'alayna, indeed upon Us: Allah names a task and takes it on Himself. As-Sa'di draws out what that does for the one addressed. The eagerness in your mind, he says, was driven only by wariness of missing it and of forgetting; once Allah has guaranteed it for you, there is no cause for it.",
+            "bn": "আয়াতটি শুরু হয় ইন্না আলাইনা দিয়ে, নিশ্চয়ই আমার উপর। আল্লাহ একটি কাজের নাম নেন এবং তার দায় নিজের কাঁধে তুলে নেন। যাঁকে বলা হচ্ছে, তাঁর জন্য এর অর্থ কী, সা'দী তা খুলে দেখান। তাঁর কথায়, আপনার মনে যে ব্যাকুলতা, তার পেছনে ছিল কেবল ছুটে যাওয়া আর ভুলে যাওয়ার আশঙ্কা। আল্লাহ যখন নিজেই তার জামিন হলেন, তখন সেই ব্যাকুলতার আর কোনো কারণ রইল না।"
+          },
+          {
+            "en": "At-Tabari's reports under 75:16 answer the same way. In his summary of one view, it was said to him: do not hasten with it, for We will preserve it for you. Al-Hasan's report ends with the same promise, We will preserve it for you, and Mujahid's with We have taken care of it for you, O Muhammad. Ma'arif al-Qur'an says he was advised not to exert himself so strenuously, because the matter had been made easy for him. In each, the answer to his care is relief.",
+            "bn": "৭৫:১৬-এর অধীনে তাবারী পূর্বসূরিদের যে বর্ণনাগুলো জড়ো করেছেন, সেগুলোও জবাবটা একইভাবে দেয়। এক মতের সারকথায় তিনি লেখেন, তাঁকে বলা হলো: তাড়াহুড়ো করবেন না, আমি আপনার জন্য একে হেফাজত করব। হাসানের বর্ণনাও শেষ হয় এই একই প্রতিশ্রুতিতে, আর মুজাহিদের বর্ণনা শেষ হয় এ কথায়: হে মুহাম্মাদ, এ কাজে আমিই আপনার জন্য যথেষ্ট। মাআরিফুল কুরআন বলে, তাঁকে এত কষ্ট না করার পরামর্শ দেওয়া হলো, কারণ বিষয়টি তাঁর জন্য সহজ করে দেওয়া হয়েছে। প্রতিটি বর্ণনায় তাঁর যত্নের জবাব হলো স্বস্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gathered Into His Chest",
+          "bn": "বুকের ভেতরে জমা"
+        },
+        "p": [
+          {
+            "en": "Jam'ahu, its gathering: on the first noun the commentators nearly agree, and the place they name is the chest. Ibn Kathir: that is, in your chest. Al-Baghawi: upon Us is that We gather it in your chest. Al-Qurtubi gives Muslim's wording of Ibn 'Abbas: its gathering in your chest. Al-Muyassar: upon Us is gathering it in your chest. The gathering here is not of pages into a book. It is of words into a memory, while the angel is still speaking them.",
+            "bn": "জামআহু, এর সংরক্ষণ। প্রথম শব্দটির ব্যাখ্যায় তাফসীরকারেরা প্রায় এক সুরে কথা বলেন, আর যে জায়গার নাম নেন, তা হলো বুক। ইবন কাসীর বলেন: অর্থাৎ আপনার বুকে। বাগাভী বলেন: আপনার বুকে তা জমা করে দেওয়া আমার দায়িত্ব। কুরতুবী ইবন আব্বাস (রাঃ)-এর কথা আনেন মুসলিমের ভাষ্যে: আপনার বুকে তা জমা করা। মুয়াসসারও বলে: আপনার বুকে তা জমা করা আমার দায়িত্ব। কাজেই এখানে জমা করা মানে পাতা জুড়ে বই বানানো নয়। ফেরেশতা যখনও পড়ে চলেছেন, তখনই শব্দগুলো স্মৃতিতে বসিয়ে দেওয়া।"
+          },
+          {
+            "en": "At-Tabari, whose comment on this verse the online edition files under 75:18, adds the purpose: upon Us is the gathering of this Qur'an in your chest, O Muhammad, until We make it firm there. He supports it with Ibn 'Abbas through Sa'id ibn Jubayr, in your chest, and with ad-Dahhak, until We make it firm in your heart. The point of the noun, on all these readings, is that the retaining is done by Allah.",
+            "bn": "এ আয়াতে তাবারীর ব্যাখ্যা অনলাইন সংস্করণে রাখা আছে ৭৫:১৮-এর ঘরে। তিনি উদ্দেশ্যটাও যোগ করেন: হে মুহাম্মাদ, এই কুরআনকে আপনার বুকে জমা করা আমার দায়িত্ব, যতক্ষণ না আমি একে সেখানে দৃঢ়ভাবে বসিয়ে দিই। এর সমর্থনে তিনি আনেন সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ)-এর কথা, আপনার বুকে, আর দাহহাকের কথা, যতক্ষণ না আমি একে আপনার অন্তরে স্থির করে দিই। সব ব্যাখ্যাতেই শব্দটির মূল কথা এক: ধরে রাখার কাজটা আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recited, or Held Together",
+          "bn": "পাঠ, নাকি গেঁথে রাখা"
+        },
+        "p": [
+          {
+            "en": "Wa-qur'anahu, and its qur'an: on the second noun the readings divide. Most take it as recitation. Ibn Kathir glosses it as that you recite it. Al-Muyassar has then your reciting it with your tongue whenever you wish. At-Tabari's own gloss reads: and its recitation, until you recite it after We have gathered it in your chest. Ibn 'Abbas through Sa'id ibn Jubayr says simply, you recite it afterwards. The order matters to them: first the words are settled inside, then they come out on the tongue.",
+            "bn": "ওয়া কুরআনাহু, এবং এর কুরআন। দ্বিতীয় শব্দটিতে এসে ব্যাখ্যা দুই ভাগ হয়। বেশিরভাগ একে পাঠ অর্থে নেন। ইবন কাসীর বলেন: যেন আপনি তা পড়েন। মুয়াসসারের ভাষায়: তারপর যখন ইচ্ছা আপনি মুখে তা পড়বেন। তাবারীর নিজের ব্যাখ্যা: এবং এর পাঠ, যাতে আপনার বুকে জমা করার পর আপনি তা পড়তে পারেন। সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ) সংক্ষেপে বলেন: পরে আপনি তা পড়বেন। তাঁদের কাছে ক্রমটা গুরুত্বপূর্ণ। আগে শব্দগুলো ভেতরে বসে যায়, তারপর মুখে আসে।"
+          },
+          {
+            "en": "Ibn 'Abbas through al-'Awfi, in at-Tabari, shifts the emphasis: upon Us is that We gather it for you, and its qur'an means that We make you recite, so that you do not forget. The recitation here is something Allah causes rather than something the Prophet ﷺ achieves. The meaning sits close to the first, but it answers more directly the worry about forgetting that the reports on 75:16 describe.",
+            "bn": "তাবারীর গ্রন্থে আওফীর সূত্রে ইবন আব্বাস (রাঃ)-এর কথায় জোরটা একটু সরে যায়: আপনার জন্য তা জমা করা আমার দায়িত্ব, আর এর কুরআন মানে আমি আপনাকে পড়িয়ে দেব, ফলে আপনি ভুলবেন না। এখানে পাঠ এমন কিছু, যা আল্লাহ ঘটান, নবী ﷺ নিজে অর্জন করেন না। অর্থ প্রথমটির খুব কাছাকাছি। তবে ৭৫:১৬-এর বর্ণনাগুলোতে যে ভুলে যাওয়ার দুশ্চিন্তার কথা আছে, এটি তার জবাব দেয় আরও সরাসরি।"
+          },
+          {
+            "en": "Qatada reads it otherwise. In at-Tabari's reports from him, jam'ahu wa-qur'anahu means its preservation and its composition. At-Tabari explains that Qatada took qur'an as a verbal noun from the Arab saying that a she-camel qara'at a foetus, when her womb closed around it, and cites 'Amr ibn Kulthum's line about a camel that lam taqra' janinan, never held a foetus. Ibn 'Abbas and ad-Dahhak, he says, took it from qara'a, to recite. He records both derivations, and his own gloss follows recitation.",
+            "bn": "কাতাদা পড়েন অন্যভাবে। তাবারী তাঁর থেকে যে বর্ণনা আনেন, তাতে জামআহু ওয়া কুরআনাহু মানে এর হেফাজত আর এর বিন্যাস, অর্থাৎ অংশগুলো জুড়ে সাজিয়ে রাখা। তাবারী বুঝিয়ে বলেন, কাতাদা কুরআন শব্দটি নিয়েছেন আরবদের একটি কথা থেকে: উটনী গর্ভে বাচ্চা ধারণ করলে বলা হয়, সে কারাআত করেছে, অর্থাৎ জরায়ু তাকে ঘিরে ধরেছে। প্রমাণে তিনি আমর ইবন কুলসুমের কবিতার পঙ্ক্তি আনেন, এমন উটনীর কথা যে লাম তাকরা জানীনা, কখনো গর্ভ ধারণ করেনি। আর ইবন আব্বাস (রাঃ) ও দাহহাক শব্দটি নিয়েছেন কারাআ থেকে, যার অর্থ পড়া। তাবারী দুটি উৎসই উল্লেখ করেন, তবে তাঁর নিজের ব্যাখ্যা পাঠের অর্থকেই অনুসরণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Accounts of the Hurry",
+          "bn": "তাড়াহুড়োর দুই ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "What exactly was the hurry that this promise answers? At-Tabari says the people of interpretation differed over the cause. A first group says that whenever something of the Qur'an came down he hastened with it, wanting to retain it, out of his love for it. Ibn 'Abbas through Sa'id ibn Jubayr: he would hasten, wanting to memorise it. Ash-Sha'bi: he would hurry to speak it, from his love of it. Ad-Dahhak: he moved his tongue with it for fear of forgetting it.",
+            "bn": "যে তাড়াহুড়োর জবাবে এই প্রতিশ্রুতি, সেটা আসলে কী ছিল? তাবারী বলেন, এর কারণ নিয়ে ব্যাখ্যাকারদের মধ্যে মতভেদ আছে। এক দলের মতে, কুরআনের কিছু অংশ নামলেই তিনি তা ধরে রাখতে তাড়াতাড়ি করতেন, আর এর মূলে ছিল কুরআনের প্রতি তাঁর ভালোবাসা। সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ) বলেন: মুখস্থ করার আগ্রহে তিনি তাড়াহুড়ো করতেন। শা'বী বলেন: ভালোবাসার টানে তিনি তা তাড়াতাড়ি উচ্চারণ করতে চাইতেন। দাহহাক বলেন: ভুলে যাওয়ার ভয়ে তিনি এর সঙ্গে জিভ নাড়াতেন।"
+          },
+          {
+            "en": "Ibn Zayd, on the same side, words the instruction itself: do not speak what We have revealed to you until its revelation is completed to you, and once it is completed, speak it. The other side, in at-Tabari, places the hurry outside the moment of revelation: he recited the Qur'an a great deal for fear of forgetting it. Ibn 'Abbas through al-'Awfi says he never slackened from the Qur'an for that fear. Mujahid, al-Hasan and Qatada each describe him going over it to keep it in mind.",
+            "bn": "এই দলেরই ইবন যায়দ নির্দেশটিকে নিজের ভাষায় বলেন: আপনার কাছে যা ওহী করেছি, তার নাজিল শেষ না হওয়া পর্যন্ত তা মুখে আনবেন না। শেষ হলে তখন বলুন। তাবারীর গ্রন্থে অন্য দলটি তাড়াহুড়োকে ওহী নামার মুহূর্তের বাইরে রাখে। তাঁদের মতে, ভুলে যাওয়ার ভয়ে তিনি খুব বেশি কুরআন পড়তেন। আওফীর সূত্রে ইবন আব্বাস (রাঃ) বলেন, এই ভয়ে তিনি কুরআন থেকে কখনো বিরতি নিতেন না। মুজাহিদ, হাসান আর কাতাদা প্রত্যেকেই বলেন, মনে রাখার জন্য তিনি বারবার তা আওড়াতেন।"
+          },
+          {
+            "en": "At-Tabari then weighs them himself. The view nearer to what the outward text indicates, he says, is the one from Sa'id ibn Jubayr from Ibn 'Abbas, because upon Us is its gathering and its recitation shows that he was told not to move his tongue with it in haste before it was gathered; and his going over it to remember could only come after Allah had gathered it for him. That is at-Tabari's judgement, made from this very verse. Both sides describe the same thing: care for the revelation.",
+            "bn": "এরপর তাবারী নিজে দুটি মত যাচাই করেন। তাঁর মতে, আয়াতের বাহ্যিক ভাষা যেদিকে ইঙ্গিত করে, তার বেশি কাছাকাছি সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ)-এর মতটি। কারণ ইন্না আলাইনা জামআহু ওয়া কুরআনাহু বুঝিয়ে দেয়, নিষেধটা ছিল জমা হওয়ার আগেই তাড়াহুড়ো করে জিভ নাড়ানো নিয়ে। আর মনে রাখার জন্য আওড়ানো তো আসবে আল্লাহ তা জমা করে দেওয়ার পরে। এটি তাবারীর সিদ্ধান্ত, আর তিনি তা টেনেছেন এই আয়াত থেকেই। তবে একটা কথা বলা দরকার: দুই দলই আসলে একই জিনিসের বর্ণনা দেয়, ওহীর প্রতি তাঁর যত্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lips Moving Down a Chain",
+          "bn": "ঠোঁট থেকে ঠোঁটে বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari records the account in his Sahih, number 5, through Sa'id ibn Jubayr. In its English rendering: Ibn 'Abbas in the explanation of the statement of Allah \"Move not your tongue concerning (the Quran) to make haste therewith.\" (75:16) said \"Allah's Messenger (ﷺ) used to bear the revelation with great trouble and used to move his lips (quickly) with the Inspiration.\" Ibn 'Abbas moved his lips saying, \"I am moving my lips in front of you as Allah's Messenger (ﷺ) used to move his.\" Said moved his lips saying: \"I am moving my lips, as I saw Ibn 'Abbas moving his.\"",
+            "bn": "বুখারী তাঁর সহীহ গ্রন্থে, ৫ নম্বরে, সাঈদ ইবন জুবাইরের সূত্রে ঘটনাটি এনেছেন। আরবি ভাষ্যের অর্থ এমন: লা তুহাররিক বিহী লিসানাকা লিতা'জালা বিহ (৭৫:১৬), এ আয়াতের ব্যাখ্যায় ইবন আব্বাস (রাঃ) বলেন, ওহী নামার সময় আল্লাহর রসূল ﷺ বেশ কষ্ট সহ্য করতেন, আর তাঁর একটা অভ্যাস ছিল ঠোঁট নাড়ানো। ইবন আব্বাস (রাঃ) বললেন, আল্লাহর রসূল ﷺ যেভাবে ঠোঁট নাড়াতেন, আমি তোমাদের জন্য সেভাবে নাড়াচ্ছি। সাঈদ বললেন, ইবন আব্বাস (রাঃ)-কে যেভাবে ঠোঁট নাড়াতে দেখেছি, আমিও সেভাবে নাড়াচ্ছি। এই বলে তিনি ঠোঁট নাড়ালেন।"
+          },
+          {
+            "en": "The report continues: Ibn 'Abbas added, \"So Allah revealed 'Move not your tongue concerning (the Qur'an) to make haste therewith. It is for Us to collect it and to give you (O Muhammad) the ability to recite it (the Quran)' (75:16 and 75:17) which means that Allah will make him (the Prophet) remember the portion of the Qur'an which was revealed at that time by heart and recite it. The statement of Allah: 'And when we have recited it to you (O Muhammad through Gabriel) then you follow its (Quran) recital' (75:18) means 'listen to it and be silent.'",
+            "bn": "বর্ণনা চলতে থাকে: তখন আল্লাহ নাজিল করলেন, তাড়াতাড়ি আয়ত্ত করতে এর সঙ্গে জিভ নাড়াবেন না, এর সংরক্ষণ ও পাঠ আমারই দায়িত্ব (৭৫:১৬ ও ৭৫:১৭)। ইবন আব্বাস (রাঃ) বলেন, অর্থাৎ আপনার বুকে তা জমা করে দেওয়া, আর আপনি তা পড়বেন। তারপর আল্লাহর বাণী, আমি যখন তা পাঠ করি, তখন সে পাঠের অনুসরণ করুন (৭৫:১৮)। তিনি বলেন, এর মানে মন দিয়ে শুনুন আর চুপ থাকুন।"
+          },
+          {
+            "en": "And it closes: \"Then it is for Us (Allah) to make it clear to you' (75:19) means 'Then it is (for Allah) to make you recite it (and its meaning will be clear by itself through your tongue). Afterwards, Allah's Messenger (ﷺ) used to listen to Gabriel whenever he came and after his departure he used to recite it as Gabriel had recited it.\" Al-Bukhari placed it in his Sahih and adds no separate grading. Muslim records it too, number 448, through two routes from Musa ibn Abi 'A'isha.",
+            "bn": "আর বর্ণনাটি শেষ হয় এভাবে: তারপর এর ব্যাখ্যা আমারই দায়িত্ব (৭৫:১৯), অর্থাৎ আপনি যেন তা পড়তে পারেন, সে দায়িত্বও আমার। এরপর থেকে জিবরীল (আঃ) এলে আল্লাহর রসূল ﷺ মন দিয়ে শুনতেন। আর জিবরীল (আঃ) চলে গেলে, তিনি যেভাবে পড়েছিলেন, নবী ﷺ ঠিক সেভাবে পড়তেন। বুখারী বর্ণনাটি তাঁর সহীহ গ্রন্থে রেখেছেন, আলাদা কোনো মান উল্লেখ করেননি। মুসলিমও এটি এনেছেন, ৪৪৮ নম্বরে, মূসা ইবন আবী আয়িশার দুটি সূত্রে।"
+          },
+          {
+            "en": "Al-Qurtubi quotes Muslim's wording, ending with its gloss: its gathering in your chest, then you recite it. Ibn Kathir names Ahmad, al-Bukhari and Muslim, and gives al-Bukhari's close. What the report preserves, beyond the words, is a gesture. Ibn 'Abbas shows the moving lips to Sa'id, and Sa'id shows them to the next listener, so that the eagerness the verse answers was handed down as something seen. It is the one sound hadith the tafsirs consulted here attach to the passage.",
+            "bn": "কুরতুবী মুসলিমের ভাষ্য উদ্ধৃত করেন, যার শেষে আছে এই ব্যাখ্যা: আপনার বুকে তা জমা করা, তারপর আপনি তা পড়বেন। ইবন কাসীর আহমাদ, বুখারী ও মুসলিমের নাম নেন, আর বুখারীর শেষ অংশটি আনেন। শব্দের বাইরেও বর্ণনাটি একটা জিনিস ধরে রেখেছে, একটি ভঙ্গি। ইবন আব্বাস (রাঃ) ঠোঁট নেড়ে দেখান সাঈদকে, সাঈদ দেখান পরের শ্রোতাকে। ফলে যে আগ্রহের জবাব এ আয়াত, তা পরের প্রজন্মে পৌঁছেছে চোখে দেখা ছবি হয়ে। এখানে যেসব তাফসীর দেখা হয়েছে, তাতে এ অংশের সঙ্গে যুক্ত সহীহ হাদীস এই একটিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gathering, Reciting, Then Clarity",
+          "bn": "জমা, পাঠ, তারপর ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the passage as a sequence. Allah would collect it in his chest and make it easy for him to recite it the way it was revealed. So the first phase, he says, was gathering it in his chest, the second was recitation, and the third was its explanation and the clarification of its meaning. This verse holds the first two; the third arrives two verses later, in 75:19, then upon Us is its clarification. As a parallel he cites 20:114.",
+            "bn": "ইবন কাসীর পুরো অংশটিকে একটি ধারাবাহিকতা হিসেবে পড়েন। আল্লাহ তাঁর বুকে তা জমা করবেন আর যেভাবে নাজিল হয়েছে সেভাবে পড়া তাঁর জন্য সহজ করবেন। তাই তাঁর ভাষায়, প্রথম ধাপ বুকে জমা করা, দ্বিতীয় ধাপ পাঠ, আর তৃতীয় ধাপ ব্যাখ্যা ও অর্থ স্পষ্ট করা। প্রথম দুটি এ আয়াতে। তৃতীয়টি আসে দুই আয়াত পরে, ৭৫:১৯-এ: তারপর এর ব্যাখ্যা আমারই দায়িত্ব। এর সমান্তরাল আয়াত হিসেবে তিনি ২০:১১৪ উল্লেখ করেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an also counts three, but its third is different: Allah took upon Himself collecting it in his heart, making him recite it, and conveying it to the people. The sources differ on what the third stage means. In al-Bukhari's report, its clarification is glossed as that you recite it; in Muslim's first route, as making it clear by your tongue; al-Muyassar speaks of clarifying what was hard to grasp of its meanings and rulings. That question belongs to 75:19.",
+            "bn": "মাআরিফুল কুরআনও তিনটি ধাপ গোনে, তবে তার তৃতীয়টি আলাদা। সেখানে আল্লাহ যে দায়িত্ব নিজের উপর নিয়েছেন, তা হলো তাঁর অন্তরে জমা করা, তাঁকে দিয়ে পড়ানো, আর মানুষের কাছে পৌঁছে দেওয়া। তৃতীয় ধাপের অর্থ নিয়ে সব সূত্র এক কথা বলে না। বুখারীর বর্ণনায় এর ব্যাখ্যা হলো, আপনি যেন তা পড়েন। মুসলিমের প্রথম সূত্রে, আপনার মুখ দিয়ে তা স্পষ্ট করে দেওয়া। মুয়াসসার বলে, এর অর্থ ও বিধানের যা বুঝতে কঠিন, তা খুলে বলা। এ প্রশ্নের আলোচনা ৭৫:১৯-এর।"
+          },
+          {
+            "en": "For this verse, the shape is what counts. The gathering and the recitation here stand under inna 'alayna, and the clarity in 75:19 under the same words again. Between them stands the one thing asked of the Prophet ﷺ in 75:18: when We have recited it, follow its recitation, which al-Bukhari's report explains as listen to it and be silent. Every stage that could have weighed on him is claimed by Allah; what is left to him is attention, and then recitation once the angel has gone.",
+            "bn": "এ আয়াতের জন্য আসল কথা হলো কাঠামোটা। এখানে জমা আর পাঠ দুটিই ইন্না আলাইনার অধীনে, আর ৭৫:১৯-এ ব্যাখ্যাও আসে ঠিক এই শব্দগুলো দিয়ে। এর মাঝখানে ৭৫:১৮-এ নবী ﷺ-এর কাছে চাওয়া হয়েছে কেবল একটি কাজ: আমি যখন তা পাঠ করি, তখন সে পাঠের অনুসরণ করুন। বুখারীর বর্ণনা এর ব্যাখ্যা দেয়: মন দিয়ে শুনুন আর চুপ থাকুন। যে ধাপগুলো তাঁর উপর বোঝা হয়ে উঠতে পারত, আল্লাহ সবগুলোর দায় নিজের বলে ঘোষণা করেছেন। তাঁর ভাগে রইল মনোযোগ, আর ফেরেশতা চলে যাওয়ার পর পাঠ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eagerness Met by a Guarantee",
+          "bn": "আগ্রহের জবাবে জামিন"
+        },
+        "p": [
+          {
+            "en": "One thing should be kept straight. The hurry these sources describe came from love of the revelation and fear of losing any of it. Ash-Sha'bi names love; as-Sa'di names the fear of missing it and forgetting. None of them presents it as a fault, and neither does this article. The verse answers care with a guarantee. What changes after it is not his devotion but its burden, which Allah takes on Himself.",
+            "bn": "একটি কথা পরিষ্কার রাখা দরকার। এই সূত্রগুলো যে তাড়াহুড়োর কথা বলে, তার উৎস ছিল ওহীর প্রতি ভালোবাসা, আর এর কোনো অংশ হারিয়ে যাওয়ার ভয়। শা'বী বলেন ভালোবাসার কথা। সা'দী বলেন ছুটে যাওয়া আর ভুলে যাওয়ার আশঙ্কার কথা। কেউই একে দোষ হিসেবে দেখান না, এ লেখাও দেখায় না। আয়াতটি যত্নের জবাব দেয় জামিন হয়ে। এরপর তাঁর নিষ্ঠা বদলায়নি, বদলেছে কেবল তার ভার। সেই ভার আল্লাহ নিজের কাঁধে তুলে নিয়েছেন।"
+          },
+          {
+            "en": "The guarantee in this verse was made to the Prophet ﷺ, about the revelation he was receiving; no reader is promised a memory that needs no effort. But the order the verse sets out can still shape how anyone sits with the Qur'an. Hear it through before reaching for your own voice. Let a teacher or a reciter finish the verse, then recite after, as the end of al-Bukhari's report describes.",
+            "bn": "এ আয়াতের জামিন ছিল নবী ﷺ-এর জন্য, যে ওহী তাঁর কাছে আসছিল সে বিষয়ে। কোনো পাঠককে বিনা পরিশ্রমে মুখস্থ হয়ে যাওয়ার প্রতিশ্রুতি দেওয়া হয়নি। তবু আয়াত যে ক্রম বেঁধে দেয়, তা যে কারও কুরআন পড়ার ধরন গড়ে দিতে পারে। নিজের গলা মেলানোর আগে পুরোটা শুনুন। শিক্ষক বা কারী আয়াতটি শেষ করুন, তারপর আপনি পড়ুন, যেমনটা বুখারীর বর্ণনার শেষে আছে।"
+          },
+          {
+            "en": "There is also a lesson about where to put effort and where to set anxiety down. The Prophet ﷺ was not told to care less; he was told what was his to do and what was not. A reader who frets over every word that slips can take from this verse the same division: do the listening, the repeating and the following, and leave the keeping of the revelation with the One who said upon Us.",
+            "bn": "আরেকটি শিক্ষা আছে: চেষ্টা কোথায় ঢালতে হবে, আর দুশ্চিন্তা কোথায় নামিয়ে রাখতে হবে। নবী ﷺ-কে কম যত্ন নিতে বলা হয়নি। তাঁকে বলা হয়েছে কোন কাজ তাঁর, আর কোনটা তাঁর নয়। প্রতিটি শব্দ ফসকে গেলে যে পাঠক অস্থির হয়ে পড়েন, তিনিও এ আয়াত থেকে একই ভাগ শিখতে পারেন। শোনা, আওড়ানো আর অনুসরণ করা আপনার কাজ। ওহীর হেফাজত ছেড়ে দিন তাঁর হাতে, যিনি বলেছেন: দায়িত্ব আমার।"
+          }
+        ]
+      }
+    ]
+  },
   "75:20": {
     "sections": [
       {
