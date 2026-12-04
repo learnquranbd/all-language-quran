@@ -463,6 +463,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "58:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Charity Ahead of the Word",
+          "bn": "কথার আগে সদাকা"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha alladhina amanu idha najaytumu ar-rasula fa-qaddimu bayna yaday najwakum sadaqah: O you who believe, when you speak privately with the Messenger, present a charity before your private talk. Al-Qurtubi glosses najaytum as sarartum, you confided in him. Ibn Kathir explains it as speaking to him in confidence, between oneself and him, and the Muyassar as talking with the Messenger of Allah ﷺ in secret, between you and him. Bayna yaday, literally between the two hands, means ahead of: at-Tabari and al-Baghawi both render it amama, in front of your consultation.",
+            "bn": "ইয়া আইয়ুহাল্লাযীনা আমানূ ইযা নাজাইতুমুর রাসূলা ফাকাদ্দিমূ বাইনা ইয়াদাই নাজওয়াকুম সাদাকাহ: হে মুমিনগণ, তোমরা যখন রাসূলের সঙ্গে একান্তে কথা বলো, তখন সেই গোপন কথার আগে কিছু সদাকা দাও। কুরতুবী নাজাইতুম শব্দের অর্থ বলেন সারারতুম, অর্থাৎ তাঁকে চুপিচুপি মনের কথা বললে। ইবন কাসীরের ব্যাখ্যায় এর মানে তাঁর সঙ্গে নিজের আর তাঁর মাঝে গোপনে কথা বলা। মুয়াসসারও বলে, আল্লাহর রাসূল ﷺ-এর সঙ্গে তোমাদের আর তাঁর মাঝে গোপনে আলাপ। বাইনা ইয়াদাই শব্দের আক্ষরিক অর্থ দুই হাতের মাঝে, আসল মানে আগে। তাবারী ও বাগাভী দুজনেই একে বলেন আমামা, অর্থাৎ পরামর্শের সামনে।"
+          },
+          {
+            "en": "The verse closes a passage about najwa, private talk. In 58:7 no three confer without Allah as their fourth; 58:8 condemns those who went back to the najwa they had been forbidden; 58:9 tells the believers what their own private talk should carry; and 58:10 calls najwa a work of Shaytan meant to grieve the believers. Then 58:11 turns to the gatherings themselves and the making of room in them. Here the private talk is with the Messenger ﷺ himself, the believers are the ones addressed, and the talk now has a cost set in front of it.",
+            "bn": "আয়াতটি এসেছে নাজওয়া, মানে গোপন আলাপ নিয়ে একটি ধারাবাহিক আলোচনার শেষে। ৫৮:৭ বলে, তিনজন গোপনে কথা বললে আল্লাহ তাদের চতুর্থজন। ৫৮:৮ নিন্দা করে তাদের, যারা নিষেধের পরও আবার সেই নাজওয়ায় ফিরে গেছে। ৫৮:৯ মুমিনদের বলে দেয়, তাদের নিজেদের গোপন আলাপে কী থাকা উচিত। ৫৮:১০ নাজওয়াকে বলে শয়তানের কাজ, যার উদ্দেশ্য মুমিনদের দুঃখ দেওয়া। তারপর ৫৮:১১ আসে মজলিসের কথায়, সেখানে জায়গা করে দেওয়ার কথায়। আর এখানে গোপন আলাপটা স্বয়ং রাসূল ﷺ-এর সঙ্গে। সম্বোধন মুমিনদের প্রতি, আর সেই আলাপের সামনে এবার একটা দাম বসানো হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questions Until He Tired",
+          "bn": "প্রশ্নে প্রশ্নে ক্লান্তি"
+        },
+        "p": [
+          {
+            "en": "Why did the command come? The commentaries give several reports, each under its own name, and none is settled here. At-Tabari carries one from Qatadah: people kept asking the Messenger of Allah ﷺ until they wore him out with questions, and Allah admonished them with this verse. A man would have some need with the Prophet ﷺ and could not get it seen to until he had presented a charity before him. That became hard on them, Qatadah says, and Allah afterwards sent down the concession: if you find nothing, Allah is Forgiving, Merciful.",
+            "bn": "হুকুমটা কেন এল? তাফসীরগুলো কয়েকটি বর্ণনা আনে, প্রতিটি আলাদা নামে। এখানে কোনোটিকে চূড়ান্ত ধরা হচ্ছে না। তাবারী কাতাদার একটি বর্ণনা আনেন। লোকেরা রাসূলুল্লাহ ﷺ-কে এত প্রশ্ন করত যে প্রশ্নে প্রশ্নে তাঁকে ক্লান্ত করে ফেলেছিল। আল্লাহ তখন এই আয়াত দিয়ে তাদের উপদেশ দিলেন। এরপর কারও নবী ﷺ-এর কাছে কোনো প্রয়োজন থাকলে, আগে সদাকা না দিয়ে সে তা মেটাতে পারত না। কাতাদা বলেন, ব্যাপারটা তাদের জন্য কঠিন হয়ে দাঁড়াল। তখন আল্লাহ ছাড় নাজিল করলেন: যদি কিছু না পাও, তবে আল্লাহ ক্ষমাশীল, দয়ালু।"
+          },
+          {
+            "en": "Ibn Kathir has the same account through Sa'id ibn Abi 'Arubah, from Qatadah and Muqatil ibn Hayyan together: people questioned the Messenger ﷺ until they made things hard for him, and Allah used this verse to stop them. One of them would need to speak to the Prophet ﷺ about a real matter and could not until he gave in charity. In this report the relief lies in the verse's own last words. Ibn 'Abbas's report that the questions became burdensome on the Prophet ﷺ, through 'Ali ibn Abi Talhah, is given in the article on 58:13.",
+            "bn": "ইবন কাসীর একই বিবরণ আনেন সাঈদ ইবন আবী আরূবার সূত্রে, কাতাদা ও মুকাতিল ইবন হাইয়ান দুজনের নামে একসঙ্গে। লোকেরা রাসূল ﷺ-কে প্রশ্ন করতে করতে তাঁর জন্য ব্যাপারটা কঠিন করে তুলেছিল, আর আল্লাহ এই আয়াত দিয়ে তাদের থামালেন। কারও হয়তো সত্যিকারের কোনো কাজে নবী ﷺ-এর সঙ্গে কথা বলা দরকার, অথচ সদাকা না দিয়ে সে তা পারত না। এই বর্ণনায় ছাড়টা আছে আয়াতের শেষ কথাগুলোতেই। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর বর্ণনা, যে প্রশ্নগুলো নবী ﷺ-এর জন্য কষ্টকর হয়ে উঠেছিল, তা ৫৮:১৩ আয়াতের প্রবন্ধে আনা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Crowded Sittings, Uneasy Onlookers",
+          "bn": "ভিড়ের মজলিস, অস্বস্তির চোখ"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi gives a different picture from Muqatil ibn Hayyan: the verse came down about the wealthy. They would come to the Prophet ﷺ, speak with him privately at length, and crowd the poor out of the sittings, until the Prophet ﷺ came to dislike how long they sat and how long they confided. In this account the burden falls not only on the Messenger ﷺ: the poor, too, lost their place in the sittings to those who could afford to linger. What happened after the command came belongs with 58:13.",
+            "bn": "বাগাভী মুকাতিল ইবন হাইয়ান থেকে ভিন্ন এক ছবি আনেন: আয়াতটি নাজিল হয়েছিল ধনীদের সম্পর্কে। তারা নবী ﷺ-এর কাছে এসে অনেকক্ষণ ধরে একান্তে কথা বলত, আর মজলিসে গরিবদের ঠেলে সরিয়ে জায়গা দখল করত। শেষে তাদের এই লম্বা বসা আর লম্বা গোপন আলাপ নবী ﷺ-এর অপছন্দ হতে লাগল। এই বর্ণনায় বোঝাটা শুধু রাসূল ﷺ-এর উপর পড়ে না। যারা বসে থাকার সামর্থ্য রাখত, তাদের কারণে গরিবেরাও মজলিসে নিজেদের জায়গা হারাত। হুকুম আসার পর কী ঘটেছিল, তা ৫৮:১৩ আয়াতের আলোচনার বিষয়।"
+          },
+          {
+            "en": "Al-Qurtubi adds a report from al-Hasan that turns to those outside the conversation. Some Muslims used to seek the Prophet ﷺ alone and talk with him privately, and other Muslims suspected that they were disparaging them in that najwa. It weighed on them, so Allah commanded charity at the najwa, to cut the first group off from seeking him alone. In this account the trouble was suspicion between believers, born of private talk they could see but not hear. The commentators keep these reports side by side, and so does this article.",
+            "bn": "কুরতুবী হাসানের একটি বর্ণনা আনেন, যার নজর আলাপের বাইরে থাকা মানুষদের দিকে। কিছু মুসলমান নবী ﷺ-কে একা পেতে চাইতেন, তাঁর সঙ্গে গোপনে কথা বলতেন। অন্য কিছু মুসলমানের মনে সন্দেহ জাগত, হয়তো সেই নাজওয়ায় তাদের নিন্দা করা হচ্ছে। এতে তারা কষ্ট পেতেন। তাই আল্লাহ নাজওয়ার সময় সদাকার হুকুম দিলেন, যাতে প্রথম দলের একান্ত সাক্ষাৎ খোঁজা বন্ধ হয়। এই বর্ণনায় সমস্যাটা ছিল মুমিনদের পরস্পরের প্রতি সন্দেহ, যার জন্ম এমন গোপন আলাপ থেকে, যা চোখে দেখা যায় কিন্তু কানে শোনা যায় না। তাফসীরকারেরা এই বর্ণনাগুলো পাশাপাশি রাখেন, এই প্রবন্ধও তাই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Falsehood Wanted an Audience",
+          "bn": "বাতিলপন্থীদের একান্ত সাক্ষাৎ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari carries a third reason from Ibn Zayd: the charity was set so that the people of falsehood would not confide in the Messenger of Allah ﷺ, which weighed on the people of truth. Ibn Zayd ties it to 4:114, there is no good in much of their private talk except for whoever enjoins charity, kindness or reconciliation between people. His gloss on that: whoever comes to confide in you about these, accept it, and whoever comes about anything else, cut it off. The hypocrites, he adds, sometimes conferred over things they had no need of.",
+            "bn": "তাবারী ইবন যায়দ থেকে তৃতীয় এক কারণ আনেন। সদাকার শর্ত দেওয়া হয়েছিল, যাতে বাতিলপন্থীরা রাসূলুল্লাহ ﷺ-এর সঙ্গে গোপন আলাপ করতে না পারে, কারণ তাতে সত্যপন্থীদের কষ্ট হতো। ইবন যায়দ একে ৪:১১৪ আয়াতের সঙ্গে জুড়ে দেন: তাদের বেশিরভাগ গোপন আলাপে কোনো কল্যাণ নেই, তবে যে সদাকা, ভালো কাজ বা মানুষের মধ্যে মীমাংসার কথা বলে, তার কথা আলাদা। এর ব্যাখ্যায় তিনি বলেন, এসব নিয়ে কেউ গোপনে কথা বলতে এলে তা গ্রহণ করো, আর অন্য কিছু নিয়ে এলে নিজেই তা থামিয়ে দাও। তিনি আরও বলেন, মুনাফিকরা কখনো কখনো এমন বিষয়ে গোপন আলাপ করত, যার কোনো প্রয়োজনই তাদের ছিল না।"
+          },
+          {
+            "en": "Al-Qurtubi gives a fuller version from Zayd ibn Aslam. Hypocrites and Jews would confide in the Prophet ﷺ, saying he is all ears, hearing everything said to him, and he turned no one away. This weighed on the Muslims, because Shaytan put it into their minds that those visitors were telling him armies had gathered to fight him. When 58:9 did not stop them, this verse came, and the people of falsehood gave up their najwa rather than pay. A remark al-Qurtubi quotes from Ibn al-'Arabi notes that the narrator from Zayd is his son 'Abd ar-Rahman, whom the scholars weakened.",
+            "bn": "কুরতুবী যায়দ ইবন আসলাম থেকে আরও বিস্তারিত বর্ণনা আনেন। মুনাফিক আর ইহুদিরা নবী ﷺ-এর সঙ্গে গোপনে কথা বলত, আর বলত, তিনি তো কান-সর্বস্ব, তাঁকে যা বলা হয় সবই শোনেন। তিনিও কাউকে ফিরিয়ে দিতেন না। এতে মুসলমানদের কষ্ট হতো, কারণ শয়তান তাদের মনে ঢুকিয়ে দিত যে ওরা গিয়ে তাঁকে খবর দিচ্ছে, তাঁর সঙ্গে লড়তে বাহিনী জড়ো হয়েছে। ৫৮:৯ নাজিলের পরও তারা থামল না, তখন এই আয়াত এল। বাতিলপন্থীরা সদাকা না দিয়ে নাজওয়াই ছেড়ে দিল। তবে কুরতুবী ইবনুল আরাবী থেকে একটি মন্তব্য উদ্ধৃত করেন: যায়দ থেকে এর বর্ণনাকারী তাঁর ছেলে আব্দুর রহমান, যাঁকে আলিমরা দুর্বল বলেছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, discussing 58:12 and 58:13 together, adds that besides the hypocrites some unlettered Muslims also held private audiences longer than was normal or necessary, which made things difficult for the Prophet ﷺ. These reports describe particular people in Madinah in his lifetime, and the verse describes what the text describes. It licenses nothing against any living person or community, Jewish or otherwise. Al-Hasan's report is a reminder that suspicion was itself part of the trouble: no one gains leave from this verse to read a fellow believer's quiet word as a plot.",
+            "bn": "মাআরিফুল কুরআন ৫৮:১২ ও ৫৮:১৩ একসঙ্গে আলোচনা করতে গিয়ে আরও বলে, মুনাফিকদের পাশাপাশি কিছু অশিক্ষিত মুসলমানও স্বাভাবিক বা প্রয়োজনের চেয়ে বেশি সময় ধরে একান্ত সাক্ষাৎ করতেন, আর এতে নবী ﷺ-এর কষ্ট হতো। এই বর্ণনাগুলো তাঁর জীবদ্দশায় মদীনার নির্দিষ্ট কিছু মানুষের কথা বলে। আয়াত শুধু ততটুকুই বর্ণনা করে, যতটুকু তার ভাষায় আছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে, ইহুদি হোক বা অন্য কেউ, এ আয়াত কোনো অনুমতি দেয় না। হাসানের বর্ণনা মনে করিয়ে দেয়, সন্দেহ নিজেই ছিল সমস্যার অংশ। তাই এ আয়াত দেখিয়ে কোনো মুমিন ভাইয়ের নিচু গলার কথাকে ষড়যন্ত্র ভাবার সুযোগ কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better With Allah, Purer Within",
+          "bn": "আল্লাহর কাছে উত্তম, ভেতরে পবিত্র"
+        },
+        "p": [
+          {
+            "en": "Dhalika khayrun lakum wa athar: that is better for you and purer. At-Tabari reads it as: your presenting the charity before consulting the Messenger ﷺ is better for you with Allah, and purer for your hearts from sins. The Muyassar gives the same pair with a reason for the first: better because of the reward in it, and cleaner for your hearts from sins. Al-Qurtubi makes the comparison explicit. Better, he says, than holding the charity back, and purer for your hearts from acts of disobedience.",
+            "bn": "যালিকা খাইরুল লাকুম ওয়া আতহার: এটা তোমাদের জন্য উত্তম ও অধিক পবিত্র। তাবারীর ব্যাখ্যায়: রাসূল ﷺ-এর সঙ্গে পরামর্শের আগে তোমাদের সদাকা দেওয়া আল্লাহর কাছে তোমাদের জন্য উত্তম, আর তোমাদের অন্তরকে গুনাহ থেকে বেশি পবিত্র রাখে। মুয়াসসার একই জোড়া কথা বলে, প্রথমটির কারণসহ: উত্তম, কারণ এতে সওয়াব আছে। আর গুনাহ থেকে অন্তরের জন্য অধিক পরিচ্ছন্ন। কুরতুবী তুলনাটা স্পষ্ট করে দেন। তাঁর কথায়, সদাকা আটকে রাখার চেয়ে দিয়ে দেওয়াই উত্তম, আর নাফরমানি থেকে অন্তরের জন্য তা অধিক পবিত্র।"
+          },
+          {
+            "en": "Ibn Kathir places the purity in the one who comes forward. The charity, he says, purifies him, cleanses him and makes him fit for that station, the place of confiding in the Messenger ﷺ; and that, he adds, is why Allah said: that is better for you and purer. For at-Tabari, the Muyassar and al-Qurtubi the cleansing is of the heart from its sins; for Ibn Kathir it is a readying of the person for the meeting itself. The two readings sit side by side, and neither needs to push the other out.",
+            "bn": "ইবন কাসীর পবিত্রতাকে রাখেন সেই মানুষটির মধ্যে, যে এগিয়ে আসে। তাঁর কথায়, সদাকা তাকে পবিত্র করে, পরিশুদ্ধ করে, আর সেই মর্যাদার যোগ্য করে তোলে, মানে রাসূল ﷺ-এর সঙ্গে একান্তে কথা বলার মর্যাদা। তিনি বলেন, এ কারণেই আল্লাহ বলেছেন: এটা তোমাদের জন্য উত্তম ও অধিক পবিত্র। তাবারী, মুয়াসসার আর কুরতুবীর কাছে এই পরিশুদ্ধি অন্তরের, গুনাহ থেকে। ইবন কাসীরের কাছে তা মানুষটিকে সাক্ষাতের জন্য তৈরি করে নেওয়া। দুটি ব্যাখ্যা পাশাপাশি থাকে, একটি অন্যটিকে সরিয়ে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Measure of the Seeker",
+          "bn": "যে চায়, তার মাপকাঠি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the command as an education. Allah ordered the charity, he says, to train the believers in courtesy, to teach them, and to honour the Messenger ﷺ, and this honouring is what is better and purer. Through it their good and their reward increase, and they are cleansed of defilements. Among those defilements he names one directly: dropping respect and good manners with the Messenger ﷺ by a great deal of private talk that bears no fruit. The fault he names is not wanting to speak to the Prophet ﷺ, but speaking to him for nothing.",
+            "bn": "সা'দী হুকুমটিকে দেখেন এক শিক্ষা হিসেবে। তাঁর কথায়, আল্লাহ সদাকার হুকুম দিয়েছেন মুমিনদের আদব শেখাতে, তাদের শিক্ষা দিতে, আর রাসূল ﷺ-কে সম্মান দেখাতে। এই সম্মানই উত্তম ও অধিক পবিত্র। এতে তাদের কল্যাণ ও সওয়াব বাড়ে, আর তারা নানা মলিনতা থেকে পবিত্র হয়। সেই মলিনতার একটির নাম তিনি সরাসরি বলেন: এমন অনেক গোপন আলাপ করা, যার ভেতরে কোনো ফল নেই, আর এভাবে রাসূল ﷺ-এর প্রতি সম্মান ও আদব ছেড়ে দেওয়া। তাঁর ধরা দোষটা নবী ﷺ-এর সঙ্গে কথা বলতে চাওয়া নয়, অকারণে কথা বলা।"
+          },
+          {
+            "en": "Then he calls the charity a mizan, a scale. Once it was required before a private word, it sorted people. Whoever was eager for good and for knowledge would not mind the charity. Whoever had no such eagerness, and wanted only a great deal of talk, would hold back, and so the Messenger ﷺ was spared what burdened him. As-Sa'di limits this to whoever could find something to give; whoever could not is treated below. On 58:13 he adds that the courtesy behind the charity was never lifted; that article sets it out.",
+            "bn": "এরপর তিনি সদাকাকে বলেন মীযান, এক দাঁড়িপাল্লা। গোপন কথার আগে সদাকা শর্ত হওয়ায় মানুষ আলাদা হয়ে গেল। যে কল্যাণ ও জ্ঞানের জন্য আগ্রহী, সদাকা নিয়ে সে মাথা ঘামায় না। আর যার এমন আগ্রহ নেই, শুধু বেশি কথা বলাই যার উদ্দেশ্য, সে পিছিয়ে যায়। এভাবে রাসূল ﷺ যে কষ্ট পাচ্ছিলেন, তা থেকে রেহাই পেলেন। সা'দী কথাটা সীমিত রাখেন তার জন্য, যার দেওয়ার মতো কিছু আছে। যার নেই, তার কথা নিচে আসছে। ৫৮:১৩ আয়াতে তিনি আরও বলেন, সদাকার পেছনের আদবটুকু কখনো তুলে নেওয়া হয়নি। সে প্রবন্ধে বিষয়টি বিস্তারিত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Duty, or a Freewill Gift?",
+          "bn": "ফরজ, নাকি স্বেচ্ছার দান?"
+        },
+        "p": [
+          {
+            "en": "Where did the charity go? At-Tabari says it was given to the people of poverty and need, and the Muyassar likewise says to those in need. How much? Ma'arif al-Qur'an notes that the Qur'an does not specify the amount or measure. So the same command that guarded the Messenger's ﷺ time also reached the needy, and it named no sum. Ibn Kathir frames it as a command to believers who wished to confide in the Messenger ﷺ, and adds a limit at the end of the verse: He commanded it only of those able to give.",
+            "bn": "সদাকা যেত কোথায়? তাবারী বলেন, অভাবী ও দরিদ্র মানুষদের হাতে। মুয়াসসারও বলে, প্রয়োজনগ্রস্তদের জন্য। পরিমাণ কত? মাআরিফুল কুরআন বলে, কুরআন এর পরিমাণ বা মাপ নির্দিষ্ট করেনি। অর্থাৎ যে হুকুম রাসূল ﷺ-এর সময় রক্ষা করছিল, সেটাই আবার অভাবীদের কাছেও কিছু পৌঁছে দিচ্ছিল, আর কোনো অঙ্ক বেঁধে দেয়নি। ইবন কাসীর একে দেখেন মুমিনদের প্রতি হুকুম হিসেবে, যারা রাসূল ﷺ-এর সঙ্গে একান্তে কথা বলতে চায়। আয়াতের শেষে এসে তিনি একটি সীমাও বলে দেন: যারা দিতে সক্ষম, কেবল তাদেরই এ হুকুম দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "On the charity's standing the sources use different words. Mujahid, in at-Tabari, says they were forbidden to consult the Prophet ﷺ privately until they gave in charity, and through Layth from Mujahid, 'Ali says of this verse: furidat thumma nusikhat, it was made obligatory, then abrogated. Ma'arif al-Qur'an, by contrast, describes what the verse required as a freewill charity. The two descriptions are reported here as each source gives them, and this article does not decide between them.",
+            "bn": "সদাকাটির মর্যাদা নিয়ে উৎসগুলোর ভাষা এক নয়। তাবারীতে মুজাহিদ বলেন, সদাকা না দেওয়া পর্যন্ত নবী ﷺ-এর সঙ্গে একান্তে কথা বলতে তাদের নিষেধ করা হয়েছিল। আর লাইসের সূত্রে মুজাহিদ থেকে আলী (রাঃ) এ আয়াত সম্পর্কে বলেন: ফুরিদাত সুম্মা নুসিখাত, ফরজ করা হয়েছিল, তারপর রহিত হলো। অন্যদিকে মাআরিফুল কুরআন আয়াতের দাবিটিকে বলে স্বেচ্ছার সদাকা। দুটি বিবরণ এখানে উৎস যেভাবে দিয়েছে সেভাবেই রাখা হলো, কোনোটির পক্ষে রায় দেওয়া হচ্ছে না।"
+          },
+          {
+            "en": "Much else that the commentaries tell beside this verse is taken up on 58:13: who acted on the command, the dinar changed into ten dirhams, how long the rule stood and what lifted it. That is also where the one narration the commentaries attach here with a collector's grading, at-Tirmidhi's report from 'Ali, is quoted with that grading, hasan gharib. Ma'arif al-Qur'an says there that most of the Companions could not act on the verse for want of means, and 58:13 itself says that Allah turned to them.",
+            "bn": "এ আয়াতের পাশে তাফসীরগুলো আরও যা বলে, তার অনেকটাই ৫৮:১৩ আয়াতের আলোচনায় আছে: হুকুমের উপর কে আমল করেছিলেন, দশটি দিরহামে ভাঙানো দীনারের কথা, বিধানটি কতদিন ছিল আর কিসে উঠে গেল। সংকলকের মানসহ যে একটি বর্ণনা তাফসীরগুলো এখানে আনে, আলী (রাঃ) থেকে তিরমিযীর সেই বর্ণনাও সেখানে তাঁর দেওয়া মান, হাসান গরীব, সহ উদ্ধৃত হয়েছে। মাআরিফুল কুরআন সেখানে বলে, অর্থাভাবে বেশিরভাগ সাহাবী এ আয়াতের উপর আমল করতে পারেননি। আর ৫৮:১৩ আয়াত নিজেই বলে, আল্লাহ তাদের দিকে ফিরেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing in Hand, No Door Shut",
+          "bn": "হাত খালি, দরজা খোলা"
+        },
+        "p": [
+          {
+            "en": "Fa-in lam tajidu fa-inna Allaha ghafurun rahim: but if you find nothing, then Allah is Forgiving, Merciful. Al-Baghawi names those meant: the poor who find nothing to give are pardoned. The Muyassar says there is no blame on them. As-Sa'di puts it most warmly: for whoever could not find the charity, Allah did not make the matter narrow; He pardoned him, overlooked it, and permitted him to speak privately without presenting a charity he could not afford. Ibn Kathir reads the clause as an exception for whoever was unable because he lacked it.",
+            "bn": "ফাইন লাম তাজিদূ ফাইন্নাল্লাহা গাফূরুর রাহীম: আর যদি কিছু না পাও, তবে আল্লাহ ক্ষমাশীল, দয়ালু। বাগাভী বলে দেন কাদের কথা হচ্ছে: যে গরিবদের দান করার মতো কিছু নেই, তাদের মাফ করা হয়েছে। মুয়াসসার বলে, তাদের কোনো দোষ নেই। সা'দী কথাটা বলেন সবচেয়ে কোমল ভাষায়। যে সদাকা জোগাড় করতে পারেনি, আল্লাহ তার জন্য ব্যাপারটা সংকীর্ণ করেননি। তাকে মাফ করেছেন, ছাড় দিয়েছেন, আর যে সদাকা দেওয়ার সামর্থ্য তার নেই, তা ছাড়াই তাকে একান্তে কথা বলার অনুমতি দিয়েছেন। ইবন কাসীর এই অংশকে পড়েন ব্যতিক্রম হিসেবে, তাদের জন্য যারা অভাবের কারণে দিতে অক্ষম।"
+          },
+          {
+            "en": "At-Tabari reads the two divine names closely. Ghafur: He who pardons your sins when you repent of them. Rahim: merciful toward you, so that He does not punish you for them after repentance, and does not take you to task for speaking privately with the Messenger ﷺ before presenting a charity. On these readings the way to the Prophet ﷺ was not closed to the poor. The cost fell on those who could bear it, and the verse that set it also named the mercy for those who could not.",
+            "bn": "তাবারী আল্লাহর দুটি নাম খুঁটিয়ে ব্যাখ্যা করেন। গাফূর: তোমরা তওবা করলে যিনি তোমাদের গুনাহ মাফ করেন। রাহীম: তোমাদের প্রতি দয়ালু, তাই তওবার পর সেই গুনাহর জন্য শাস্তি দেন না। আর সদাকা না দিয়ে রাসূল ﷺ-এর সঙ্গে একান্তে কথা বললে সে জন্য তোমাদের পাকড়াও করেন না। এসব ব্যাখ্যায় নবী ﷺ-এর কাছে যাওয়ার পথ গরিবদের জন্য বন্ধ হয়নি। খরচের ভার পড়েছিল তাদের উপর, যারা তা বইতে পারত। আর যে আয়াত দাম বেঁধে দিল, সেই আয়াতই যারা পারে না তাদের জন্য রহমতের কথাও বলে দিল।"
+          },
+          {
+            "en": "The rule itself was lifted, as 58:13 shows, but the reasons the commentators give for it still read clearly: a teacher's time is a trust, a crowded room should not belong to those who can linger longest, and private talk can breed suspicion among those left outside. No charity is required today before a question to a scholar. The verse still asks whoever seeks counsel what he brings, how much he takes, and whether he remembers those who have nothing in hand.",
+            "bn": "হুকুমটি নিজে উঠে গেছে, ৫৮:১৩ আয়াত তা দেখায়। কিন্তু তাফসীরকারেরা এর যে কারণগুলো বলেছেন, তা আজও পরিষ্কার পড়া যায়। শিক্ষকের সময় এক আমানত। ভিড়ের মজলিস তাদের দখলে যাওয়া উচিত নয়, যারা সবচেয়ে বেশিক্ষণ বসে থাকতে পারে। আর গোপন আলাপ বাইরে থাকা মানুষের মনে সন্দেহ জন্মাতে পারে। আজ কোনো আলিমকে প্রশ্ন করার আগে সদাকার শর্ত নেই। তবু আয়াতটি পরামর্শ চাইতে আসা মানুষকে জিজ্ঞেস করে: সে কী নিয়ে আসে, কতটা সময় নেয়, আর যাদের হাত খালি, তাদের কথা তার মনে থাকে কি না।"
+          }
+        ]
+      }
+    ]
+  },
   "58:13": {
     "sections": [
       {

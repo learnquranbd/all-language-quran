@@ -39271,6 +39271,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an names the denier's end in two words: a burning in Hellfire. Take the warning for yourself, judge no one by it, and turn while the way is open.",
     "lessonBn": "কুরআন অস্বীকারকারীর পরিণতি বলেছে দুই শব্দে: জাহান্নামের আগুনে দহন। সতর্কবাণীটা নিজের জন্য নিন, এ দিয়ে কারও বিচার করবেন না, আর পথ খোলা থাকতেই ফিরে আসুন।"
+  },
+  "58:12": {
+    "reflectionEn": "Before you speak to him alone, give something away. For a short while the believers were told to set a charity in front of every private word with the Messenger ﷺ. The command did not stay long, but its point did. His time was a trust, and everyone who sought it, the sincere, the merely talkative and the ill-meaning alike, now had to weigh how much they really wanted it. Those with nothing to give were not shut out, for Allah is Forgiving, Merciful. I am rarely asked to pay before I take someone's time, attention or counsel. Do I still treat these as gifts, and come with something to offer, or only with something to ask?",
+    "reflectionBn": "একান্তে কথা বলার আগে কিছু দান। অল্প কিছু সময়ের জন্য মুমিনদের বলা হয়েছিল, রাসূল ﷺ-এর সঙ্গে প্রতিটি গোপন কথার আগে সদাকা রাখতে হবে। হুকুমটা বেশিদিন থাকেনি, কিন্তু তার শিক্ষাটা থেকে গেছে। তাঁর সময় ছিল এক আমানত। খাঁটি মানুষ, শুধু গল্প করতে আসা মানুষ, আর মন্দ মতলবের মানুষ, সবাইকে তখন মেপে দেখতে হলো, এই সাক্ষাৎ তারা আসলে কতটা চায়। যাদের দেওয়ার মতো কিছু ছিল না, তাদের জন্য দরজা বন্ধ হয়নি, কারণ আল্লাহ ক্ষমাশীল, দয়ালু। আমার কাছে কারও সময়, মনোযোগ বা পরামর্শ নেওয়ার আগে কেউ দাম চায় না। তবু কি আমি এগুলোকে উপহার বলে মানি? কারও কাছে গেলে কি দেওয়ার মতো কিছু নিয়ে যাই, নাকি শুধু চাওয়ার তালিকা নিয়ে?",
+    "pointsEn": [
+      "When I go to a teacher, a scholar or an elder, do I first ask myself whether my question is worth their time?",
+      "Is there a charity I could set before my requests, to Allah or to people, as a sign that I value what I am asking for?",
+      "Do I talk at length because I need an answer, or because I enjoy being heard by someone people look up to?",
+      "In a crowded gathering, do I take more than my share of attention while those with a quieter voice wait?",
+      "When I have nothing to give, do I hold back in shame, or remember that the verse itself left the way open?"
+    ],
+    "pointsBn": [
+      "কোনো শিক্ষক, আলিম বা মুরুব্বির কাছে যাওয়ার আগে কি নিজেকে জিজ্ঞেস করি, আমার প্রশ্নটা তাঁর সময় নেওয়ার মতো কি না?",
+      "আল্লাহর কাছে হোক বা মানুষের কাছে, আমার চাওয়ার আগে কি কোনো দান রাখা যায়, যাতে বোঝা যায় যা চাইছি তার মূল্য আমি বুঝি?",
+      "আমি কি লম্বা কথা বলি উত্তর দরকার বলে, নাকি সম্মানিত কেউ আমার কথা শুনছেন, সেই আনন্দে?",
+      "ভিড়ের মজলিসে আমি কি নিজের ভাগের চেয়ে বেশি মনোযোগ টেনে নিই, আর যাদের গলা নিচু তারা অপেক্ষায় বসে থাকে?",
+      "দেওয়ার মতো কিছু না থাকলে কি লজ্জায় পিছিয়ে যাই, নাকি মনে রাখি, আয়াতটি নিজেই সে পথ খোলা রেখেছে?"
+    ],
+    "lessonEn": "Value the time of those who guide you: come with something to give, ask for what you truly need, and remember that Allah does not shut out the one who has nothing.",
+    "lessonBn": "যাঁরা আপনাকে পথ দেখান, তাঁদের সময়ের কদর করুন। দেওয়ার মতো কিছু নিয়ে যান, যা সত্যিই দরকার তা-ই চান, আর মনে রাখুন, যার কিছু নেই আল্লাহ তাকে ফিরিয়ে দেন না।"
   }
 };
 
