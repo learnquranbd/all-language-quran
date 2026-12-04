@@ -42003,6 +42003,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give from the best of what you have, never what you yourself would only accept with your eyes half shut, because Allah has no need of the gift.",
     "lessonBn": "যা আছে তার সবচেয়ে ভালো অংশ থেকে দান করুন। যা আপনি নিজে চোখ বুজে ছাড়া নিতেন না, তা কখনো দেবেন না, কারণ আল্লাহর এ দানের কোনো প্রয়োজন নেই।"
+  },
+  "3:89": {
+    "reflectionEn": "Three verses of verdict, and then one small word: except. People who had believed, who had borne witness that the Messenger is true and then turned away, have just heard of a curse and a punishment that will not be lightened. Then the way back is named: those who repent after that and set things right. The verse does not ask them to undo the past or to prove they never fell. It asks for two things, a turning back and a mending, and it closes on two names, Forgiving and Merciful. If that way stood open for people who had turned from faith itself, what am I keeping outside it? And when I say I have repented, what have I actually set right?",
+    "reflectionBn": "পরপর তিন আয়াত জুড়ে কঠিন রায়, তারপর ছোট্ট একটি শব্দ: তবে। যারা ঈমান এনেছিল, রাসূলকে সত্য বলে সাক্ষ্য দিয়েছিল, তারপর মুখ ফিরিয়ে নিয়েছিল, তারা এইমাত্র শুনেছে লানতের কথা, এমন শাস্তির কথা যা হালকা হবে না। ঠিক তখনই ফেরার পথের নাম বলা হলো: যারা এরপর তওবা করে এবং নিজেদের শুধরে নেয়। আয়াত তাদের অতীত মুছে ফেলতে বলে না, কখনো পা পিছলায়নি তা প্রমাণ করতেও বলে না। চায় দুটি জিনিস: ফিরে আসা আর শুধরে নেওয়া। শেষ হয় আল্লাহর দুটি নামে, গাফূর ও রাহীম। যারা খোদ ঈমান থেকে সরে গিয়েছিল, তাদের জন্যও যদি এ পথ খোলা থাকে, আমি তবে কোন জিনিসকে এর বাইরে আটকে রেখেছি? আর আমি যখন বলি তওবা করেছি, আসলে কী শুধরেছি?",
+    "pointsEn": [
+      "Is there a turning away in my life, small or large, that I have treated as a closed file rather than a road I can still walk back along?",
+      "When I repent, do I stop at regret, or do I go on to set right what my wrong spoiled?",
+      "For one thing I have already asked forgiveness for, what would mending it look like this week?",
+      "Do I ever count someone as beyond return, when the verse after the curse makes room for an exception?",
+      "When I slip, which do I reach for first: His names the Forgiving and the Merciful, or my own excuses?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে ছোট বা বড় এমন কোনো মুখ ফিরিয়ে নেওয়া কি আছে, যাকে আমি বন্ধ খাতা ধরে নিয়েছি, অথচ সে পথ ধরে এখনো ফিরে আসা যায়?",
+      "তওবা করার সময় আমি কি শুধু আফসোসে থেমে যাই, নাকি আমার অন্যায় যা নষ্ট করেছে তা শুধরে নিতেও এগিয়ে যাই?",
+      "যে একটি কাজের জন্য আমি ইতিমধ্যে মাফ চেয়েছি, এ সপ্তাহে তা শুধরে নেওয়ার চেহারা কেমন হবে?",
+      "লানতের পরের আয়াতেই যখন ব্যতিক্রমের জায়গা রাখা আছে, তখনো কি আমি কাউকে ফেরার অযোগ্য বলে ধরে নিই?",
+      "পা পিছলে গেলে আমি আগে কী আঁকড়ে ধরি: তাঁর গাফূর ও রাহীম নাম, নাকি নিজের অজুহাত?"
+    ],
+    "lessonEn": "Repentance is a turning back joined to a mending: return to Allah and set right what was spoiled, for He is Forgiving and Merciful.",
+    "lessonBn": "তওবা মানে ফিরে আসা, সঙ্গে শুধরে নেওয়া: আল্লাহর দিকে ফিরে আসুন আর যা নষ্ট হয়েছে তা ঠিক করে নিন, কারণ তিনি ক্ষমাশীল, পরম দয়ালু।"
   }
 };
 

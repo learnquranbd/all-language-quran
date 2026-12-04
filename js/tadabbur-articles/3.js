@@ -5231,6 +5231,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:89": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Word That Follows the Curse",
+          "bn": "লানতের পরের শব্দটি"
+        },
+        "p": [
+          {
+            "en": "Illa alladhina tabu min ba'di dhalika wa-aslahu, fa-inna Allaha ghafurun rahim: except those who repent after that and set things right, for Allah is Forgiving, Merciful. The verse has eleven Arabic words. Since 3:86 the passage has spoken of people who disbelieved after their belief, after bearing witness that the Messenger is true and after clear proofs had reached them. 3:87 gave their recompense, the curse of Allah, the angels and the people all together, and 3:88 added that they remain in it, with no lightening and no respite.",
+            "bn": "ইল্লাল্লাযীনা তাবূ মিন বা'দি যালিকা ওয়া আসলাহূ, ফাইন্নাল্লাহা গাফূরুর রাহীম: তবে যারা এরপর তওবা করে এবং নিজেদের শুধরে নেয়, তারা ছাড়া, কারণ আল্লাহ ক্ষমাশীল, পরম দয়ালু। আরবিতে আয়াতটি ১১টি শব্দের। ৩:৮৬ থেকে আলোচনা চলছিল এমন লোকদের নিয়ে, যারা ঈমান আনার পর কুফরী করেছে। অথচ তারা রাসূলকে সত্য বলে সাক্ষ্য দিয়েছিল, তাদের কাছে সুস্পষ্ট প্রমাণও পৌঁছেছিল। ৩:৮৭ জানাল তাদের প্রতিফল: আল্লাহর, ফেরেশতাদের ও সব মানুষের লানত। ৩:৮৮ যোগ করল, তারা তাতেই থাকবে, শাস্তি হালকা হবে না, অবকাশও মিলবে না।"
+          },
+          {
+            "en": "Then comes illa, except. At-Tabari reads it as an exception Allah makes from those very people: having described the ones who disbelieved after their faith, He excepts from among them those who repented. As-Sa'di says the same from the other side: Allah excepted from this threat those who repent. So the verse does not stand on its own. It is the last word of a verdict, and whoever reads 3:87 and 3:88 without it has heard only part of what the Qur'an says about these people.",
+            "bn": "এরপর আসে ইল্লা, অর্থাৎ তবে। তাবারীর ব্যাখ্যায় এটি ঠিক ওই লোকদের মধ্য থেকেই আল্লাহর করা ব্যতিক্রম। ঈমানের পর যারা কুফরী করেছে, তাদের বর্ণনা দেওয়ার পর তিনি তাদের মধ্যে যারা তওবা করেছে তাদের আলাদা করে নিলেন। সা'দী একই কথা বলেন অন্য দিক থেকে: এই হুঁশিয়ারি থেকে আল্লাহ তওবাকারীদের বাদ রেখেছেন। তাই আয়াতটি একা দাঁড়িয়ে নেই। এটি এক রায়ের শেষ কথা। কেউ যদি এ আয়াত বাদ দিয়ে শুধু ৩:৮৭ ও ৩:৮৮ পড়ে, তবে এই লোকদের সম্পর্কে কুরআনের কথার একটা অংশই সে শুনল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked by One Man, Then Answered",
+          "bn": "একজনের প্রশ্ন, আয়াতে জবাব"
+        },
+        "p": [
+          {
+            "en": "The exception was first heard as an answer, not as a principle. An-Nasa'i records from Ibn 'Abbas (no. 4068) that a man of the Ansar who had left Islam came to regret it and sent his people to ask the Messenger of Allah ﷺ whether there was any repentance for him. The passage then came down, from 3:86 up to the words Forgiving, Merciful. An-Nasa'i gives no grading of his own. The article on 3:87 gives the report whole; here it is enough that the answer ends where this verse ends.",
+            "bn": "ব্যতিক্রমটি প্রথম শোনা গিয়েছিল জবাব হিসেবে, কোনো মূলনীতি হিসেবে নয়। সুনানে নাসাঈর ৪০৬৮ নম্বর হাদিসে ইবন আব্বাস (রাঃ) থেকে বর্ণিত: আনসারদের এক ব্যক্তি ইসলাম ছেড়ে দিয়ে পরে অনুতপ্ত হয়। সে নিজের লোকদের পাঠায় আল্লাহর রাসূল ﷺ-কে জিজ্ঞেস করতে, তার জন্য কি তওবার কোনো সুযোগ আছে। তখন ৩:৮৬ থেকে গাফূরুর রাহীম পর্যন্ত আয়াতগুলো নাযিল হয়। নাসাঈ নিজে এর কোনো মান উল্লেখ করেননি। পুরো বর্ণনাটি আছে ৩:৮৭ আয়াতের প্রবন্ধে। এখানে এটুকুই যথেষ্ট যে জবাবটা শেষ হয়েছে ঠিক এই আয়াতের শেষে এসে।"
+          },
+          {
+            "en": "Al-Qurtubi names the man in a single line: it is al-Harith ibn Suwayd, as was said before. Al-Baghawi's comment on this verse carries the close of al-Harith's story: a man of his people brought him the verses and recited them, al-Harith answered by weighing which of those who had spoken was the most truthful, then went back to Madinah, accepted Islam, and his Islam was good. Ibn Kathir, in the English abridgement covering 3:86 to 3:89, gives the Ibn 'Abbas report through Ibn Jarir and ends it the same way: he came back to Islam.",
+            "bn": "কুরতুবী এক লাইনে লোকটির নাম বলেন: সে হারিস ইবন সুওয়াইদ, যেমনটা আগে বলা হয়েছে। এ আয়াতের আলোচনায় বাগাভী হারিসের কাহিনির শেষটুকু আনেন। তার গোত্রের এক লোক আয়াতগুলো নিয়ে গিয়ে তাকে পড়ে শোনায়। হারিস তিন সত্যবাদীর কথা পাশাপাশি রেখে জবাব দেয়, তারপর মদীনায় ফিরে আসে, ইসলাম গ্রহণ করে, আর তার ইসলাম সুন্দর হয়। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণে ৩:৮৬ থেকে ৩:৮৯ পর্যন্ত একসঙ্গে আলোচনা আছে। সেখানে তিনি ইবন জারীরের সূত্রে ইবন আব্বাসের বর্ণনাটি আনেন, আর শেষটাও একই: লোকটি আবার ইসলামে ফিরে আসে।"
+          },
+          {
+            "en": "Al-Qurtubi's next sentence is the one this article follows: by its meaning, the verse takes in everyone who returns to Islam and is sincere. The occasion was one man, but the words are general, illa alladhina, except those who. The way out is described by what a person does, repenting and setting right, and not by who he is or what he did before. Whether people who turned away can be guided at all is the doubt raised by 3:86, and it belongs to that verse.",
+            "bn": "কুরতুবীর পরের বাক্যটিই এ প্রবন্ধের পথ ঠিক করে দেয়: অর্থের দিক থেকে, যে-ই ইসলামে ফিরে আসে এবং ইখলাস রাখে, সে-ই এ আয়াতের আওতায় পড়ে। উপলক্ষ ছিল একজন মানুষ, কিন্তু শব্দগুলো সাধারণ: ইল্লাল্লাযীনা, তবে যারা। বেরোনোর পথটির পরিচয় দেওয়া হয়েছে মানুষের কাজ দিয়ে, অর্থাৎ তওবা করা আর শুধরে নেওয়া। সে কে, বা আগে কী করেছে, তা দিয়ে নয়। মুখ ফিরিয়ে নেওয়া লোকেরা আদৌ হিদায়াত পেতে পারে কি না, সে সংশয় ওঠে ৩:৮৬ আয়াতে, আর সেটা ওই আয়াতেরই আলোচ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning Back After That",
+          "bn": "এরপর ফিরে আসা"
+        },
+        "p": [
+          {
+            "en": "Tabu min ba'di dhalika: they repented after that. At-Tabari fills in what that is: after their apostasy from their faith. Then he spells out what the repentance consisted of. They went back to faith in Allah and His Messenger, and they believed what their Prophet ﷺ had brought them from their Lord. In his reading the tawbah of this verse is more than a mood of regret. It is a return to a definite place, the belief they had once held and then left behind.",
+            "bn": "তাবূ মিন বা'দি যালিকা: এরপর তারা তওবা করল। এরপর মানে কিসের পর, তাবারী তা খুলে বলেন: ঈমান থেকে মুরতাদ হয়ে যাওয়ার পর। তারপর তিনি বলেন তওবাটা আসলে কী ছিল। তারা আবার আল্লাহ ও তাঁর রাসূলের প্রতি ঈমানে ফিরে এল, আর তাদের নবী ﷺ রবের কাছ থেকে যা এনেছিলেন তা সত্য বলে মেনে নিল। তাঁর ব্যাখ্যায় এ আয়াতের তওবা শুধু আফসোসের একটা অনুভূতি নয়। এ হলো নির্দিষ্ট এক জায়গায় ফিরে যাওয়া, সেই ঈমানে, যা একসময় তাদের ছিল আর পরে তারা ছেড়ে এসেছিল।"
+          },
+          {
+            "en": "The Muyassar words it as a journey back to a Person: they returned to their Lord with tawbah nasuh, a sincere repentance, after their disbelief and their wrongdoing. Its after that therefore gathers two things, the kufr and the zulm. As-Sa'di widens the scope again: those who repent of their disbelief and their sins. The three agree on the turning itself. They differ on how much it gathers up, from the apostasy that at-Tabari names to the sins of every kind that as-Sa'di adds.",
+            "bn": "মুয়াসসার কথাটা বলে এক সত্তার দিকে ফেরার ভাষায়: তারা খাঁটি তওবা, তওবায়ে নাসূহ নিয়ে নিজেদের রবের দিকে ফিরে এল, তাদের কুফরী ও জুলুমের পর। তাই তার কাছে এরপর শব্দটি দুটি জিনিসকে ধরে: কুফর আর জুলুম। সা'দী পরিধি আরও বাড়ান: যারা নিজেদের কুফরী ও গুনাহ থেকে তওবা করে। ফিরে আসার ব্যাপারে তিনজনই একমত। পার্থক্য হলো তওবা কতটা জুড়ে থাকে তা নিয়ে। তাবারী নাম নেন মুরতাদ হওয়ার, আর সা'দী তার সঙ্গে যোগ করেন সব ধরনের গুনাহ।"
+          },
+          {
+            "en": "Min ba'di dhalika also concedes something. The verse does not pretend the turning away never happened: the repentance comes after it, and the past stays in the sentence. Al-Qurtubi's word for the one who returns, akhlasa, he was sincere, and the Muyassar's nasuh press the same demand from two sides: the return has to be real. Neither asks the returner to have been blameless before. What they ask is that the coming back be genuine, and the verse's next word says what genuine looks like.",
+            "bn": "মিন বা'দি যালিকা কথাটা একটা জিনিস মেনেও নেয়। মুখ ফিরিয়ে নেওয়ার ঘটনা যেন ঘটেইনি, আয়াত এমন ভান করে না। তওবা আসে তার পরে, আর অতীতটা বাক্যের ভেতরেই থেকে যায়। ফিরে আসা মানুষের জন্য কুরতুবীর শব্দ আখলাসা, অর্থাৎ সে ইখলাস রাখল। মুয়াসসারের শব্দ নাসূহ, খাঁটি। দুই দিক থেকে একই দাবি: ফেরাটা সত্যিকারের হতে হবে। কেউই বলেন না যে ফিরে আসা লোকটিকে আগে নির্দোষ হতে হবে। তাঁরা চান ফেরাটা খাঁটি হোক। আর খাঁটি ফেরার চেহারা কেমন, আয়াতের পরের শব্দটিই তা বলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Setting Right Adds",
+          "bn": "শুধরে নেওয়া যা যোগ করে"
+        },
+        "p": [
+          {
+            "en": "Wa-aslahu: and they set things right. The verb comes from the root s-l-h, and the verse gives it a place of its own beside tabu, joined by a simple and. Here the commentators part company in their wording. At-Tabari glosses it briefly: they did righteous deeds. Ibn Kathir's English abridgement renders the verse the same way, except those who repent after that and do righteous deeds. On this reading, islah is what follows the return: a life of good actions that shows the return was real.",
+            "bn": "ওয়া আসলাহূ: আর তারা শুধরে নিল। ক্রিয়াটি স-ল-হ ধাতু থেকে। আয়াত একে তাবূ-র পাশে আলাদা জায়গা দিয়েছে, মাঝখানে শুধু একটি ওয়া, অর্থাৎ এবং। এখানে এসে তাফসীরকারদের ভাষা আলাদা হয়ে যায়। তাবারী সংক্ষেপে বলেন: তারা নেক আমল করল। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণও আয়াতটির অনুবাদ করে একইভাবে: তবে যারা এরপর তওবা করে এবং নেক আমল করে। এই ব্যাখ্যায় ইসলাহ হলো ফিরে আসার পরের ধাপ। ভালো কাজে ভরা এক জীবন, যা দেখিয়ে দেয় ফেরাটা সত্যি ছিল।"
+          },
+          {
+            "en": "The Muyassar reads it as repair: they set right what they had spoiled, and Allah accepts it. Here the weight falls backward, on damage already done that now has to be mended. As-Sa'di turns it inward: al-muslihina li-'uyubihim, those who mend their own faults. On his wording islah is work on the self, on the flaws that the turning away exposed. That makes three wordings: righteous deeds that follow, damage repaired, faults corrected. The texts give no ruling between them, and none is offered here.",
+            "bn": "মুয়াসসারের কাছে এর মানে মেরামত: তারা যা নষ্ট করেছিল তা ঠিক করে নিল, আর আল্লাহ তা কবুল করেন। এখানে জোর পড়ে পেছনের দিকে, আগেই হয়ে যাওয়া ক্ষতির উপর, যা এখন সারাতে হবে। সা'দী দৃষ্টি ফেরান ভেতরের দিকে: আল-মুসলিহীনা লি-উয়ূবিহিম, যারা নিজেদের দোষ শুধরে নেয়। তাঁর ভাষায় ইসলাহ নিজের উপর কাজ, সেই দুর্বলতাগুলোর উপর, যা মুখ ফিরিয়ে নেওয়ার ঘটনায় বেরিয়ে পড়েছিল। তাহলে তিনটি ভাষ্য দাঁড়াল: পরে আসা নেক আমল, ক্ষতির মেরামত, আর দোষ সংশোধন। এদের মধ্যে কোনটি ঠিক, তাফসীরগুলো সে রায় দেয় না, এখানেও দেওয়া হচ্ছে না।"
+          },
+          {
+            "en": "What the three share is the verse's own structure. Tawbah is named, and then something more is named beside it. A reading of this verse that stops at tabu has dropped a word the Qur'an chose to keep. Read together, the three wordings describe a repentance that does not stay hidden in the heart. It shows, whether in new deeds, in repairs to what was broken, or in a character that has changed. The turning is inward; the setting right is where others can see it.",
+            "bn": "তিনটির মধ্যে মিল আয়াতের নিজের গঠনে। তওবার কথা বলা হলো, তারপর পাশে আরও একটা জিনিসের নাম এল। যে পাঠ তাবূ-তে এসে থেমে যায়, সে কুরআনের রেখে দেওয়া একটা শব্দ ফেলে দিল। তিনটি ভাষ্য একসঙ্গে পড়লে এমন এক তওবার ছবি পাওয়া যায়, যা মনের ভেতরে লুকিয়ে থাকে না। তা চোখে পড়ে: নতুন আমলে, ভাঙা জিনিসের মেরামতে, কিংবা বদলে যাওয়া স্বভাবে। ফিরে আসাটা ঘটে ভেতরে। আর শুধরে নেওয়াটা থাকে এমন জায়গায়, যেখানে অন্যরাও তা দেখতে পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Covering, Then Bending Near",
+          "bn": "ঢেকে দেওয়া, তারপর কাছে টানা"
+        },
+        "p": [
+          {
+            "en": "Fa-inna Allaha ghafurun rahim: for Allah is Forgiving, Merciful. The verse does not close with a verb saying what will be done to them. It closes with who Allah is, and at-Tabari supplies the link: Allah is, to whoever does that after his disbelief, Ghafur. He then takes the two names separately and gives each its own work. The first concerns the sin that was committed. The second concerns the person who committed it and now stands repentant.",
+            "bn": "ফাইন্নাল্লাহা গাফূরুর রাহীম: কারণ আল্লাহ ক্ষমাশীল, পরম দয়ালু। আয়াত শেষ হয়নি এমন কোনো ক্রিয়া দিয়ে, যা বলে তাদের সঙ্গে কী করা হবে। শেষ হয়েছে আল্লাহ কে, সেই কথা দিয়ে। যোগসূত্রটা তাবারী জুড়ে দেন: কুফরীর পর যে এমনটি করে, আল্লাহ তার প্রতি গাফূর। তারপর তিনি নাম দুটি আলাদা করে ধরেন, প্রত্যেকটিকে দেন নিজস্ব কাজ। প্রথমটি সেই গুনাহ নিয়ে, যা ঘটে গেছে। দ্বিতীয়টি সেই মানুষটিকে নিয়ে, যে গুনাহটা করেছিল আর এখন তওবা করে দাঁড়িয়ে আছে।"
+          },
+          {
+            "en": "Ghafur, he says, means covering over his sin, the apostasy that came from him, and so leaving aside its punishment and his exposure by it on the Day of Resurrection, not taking him to account for it if he dies in repentance from it. Rahim means bending toward him with mercy, muta'attif. The first name closes an old account; the second turns toward the man who stands there now. The Muyassar puts both in a line: Forgiving of the sins of His servants, Merciful to them.",
+            "bn": "তাবারী বলেন, গাফূর মানে তার গুনাহ, অর্থাৎ তার মুরতাদ হওয়ার ঘটনা, ঢেকে দেওয়া। ফলে তার শাস্তিও ছেড়ে দেওয়া হয়, কিয়ামতের দিন সে জন্য তার লাঞ্ছনাও ছেড়ে দেওয়া হয়। সেই তওবার উপর মৃত্যু হলে এ জন্য তাকে আর পাকড়াও করা হবে না। আর রাহীম মানে রহমত নিয়ে তার দিকে ঝুঁকে পড়া, মুতাআত্তিফ। প্রথম নামটি পুরনো হিসাব বন্ধ করে। দ্বিতীয়টি ফেরে সেই মানুষটির দিকে, যে এখন সামনে দাঁড়িয়ে। মুয়াসসার দুটিকে এক লাইনে বলে: বান্দাদের গুনাহর প্রতি ক্ষমাশীল, তাদের প্রতি দয়ালু।"
+          },
+          {
+            "en": "Ibn Kathir, in Arabic, gathers five words around the verse: this is from His gentleness, His kindness, His tenderness, His mercy and His favour towards His creation, that whoever repents to Him, He turns to him. As-Sa'di uses two verbs: He forgives them what they sent ahead and pardons them what they did before. In Ibn Kathir's phrase repentance is a turning on both sides. The servant turns to Allah, and Allah turns to the servant, and the verse's closing names are where that second turning is announced.",
+            "bn": "ইবন কাসীর আরবি তাফসীরে আয়াতটিকে ঘিরে পাঁচটি শব্দ জড়ো করেন: এ হলো সৃষ্টির প্রতি তাঁর কোমলতা, সদাচার, মমতা, রহমত ও অনুগ্রহ, যে কেউ তাঁর দিকে তওবা করে ফিরলে তিনিও তার দিকে ফেরেন। সা'দী ব্যবহার করেন দুটি ক্রিয়া: তারা যা আগে পাঠিয়েছে আল্লাহ তা মাফ করেন, আর যা আগে করে ফেলেছে তা থেকে তাদের অব্যাহতি দেন। ইবন কাসীরের কথায় তওবা দুই দিক থেকে ফেরা। বান্দা ফেরে আল্লাহর দিকে, আল্লাহ ফেরেন বান্দার দিকে। আয়াতের শেষ দুটি নাম সেই দ্বিতীয় ফেরারই ঘোষণা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Pair in Other Surahs",
+          "bn": "অন্য সূরায় একই জোড়া"
+        },
+        "p": [
+          {
+            "en": "The exact words of this verse return in Surat an-Nur. 24:5 reads, word for word, illa alladhina tabu min ba'di dhalika wa-aslahu fa-inna Allaha ghafurun rahim, and there it follows 24:4, on those who accuse chaste women and do not bring four witnesses. 16:119 comes close: your Lord, to those who did evil in ignorance, then repented after that and set things right, your Lord after it is Forgiving, Merciful. 6:54 says it of a single person: whoever of you does evil in ignorance, then repents after it and sets right.",
+            "bn": "এ আয়াতের হুবহু শব্দগুলো আবার আসে সূরা আন-নূরে। ২৪:৫ শব্দে শব্দে একই: ইল্লাল্লাযীনা তাবূ মিন বা'দি যালিকা ওয়া আসলাহূ ফাইন্নাল্লাহা গাফূরুর রাহীম। সেখানে এর আগে আছে ২৪:৪, যারা সতী নারীদের অপবাদ দেয় অথচ চারজন সাক্ষী আনে না, তাদের কথা। ১৬:১১৯ খুব কাছাকাছি: যারা অজ্ঞতাবশত মন্দ কাজ করে, তারপর এরপর তওবা করে ও শুধরে নেয়, তাদের জন্য তোমার রব এরপর অবশ্যই ক্ষমাশীল, পরম দয়ালু। ৬:৫৪ কথাটা বলে একজন মানুষের ব্যাপারে: তোমাদের যে কেউ অজ্ঞতাবশত মন্দ কাজ করে, তারপর তওবা করে ও শুধরে নেয়।"
+          },
+          {
+            "en": "Elsewhere the pair carries more beside it. 2:160, which follows a curse in 2:159 on those who hide what Allah sent down, adds a third verb, wa-bayyanu, and made clear, and ends: those, I turn to them. There the addition answers the wrong just named, since those who hid must now make plain. 4:146 adds holding fast to Allah and making their religion sincere for Him. 5:39 has whoever repents after his wrongdoing and sets right. Across these places, tabu and aslahu travel together almost as one phrase.",
+            "bn": "অন্য জায়গায় এই জোড়ার সঙ্গে আরও কিছু যুক্ত হয়েছে। ২:১৫৯ আয়াতে লানত এসেছে তাদের উপর, যারা আল্লাহর নাযিল করা বিষয় গোপন করে। তার পরের আয়াত ২:১৬০ তৃতীয় একটি ক্রিয়া যোগ করে, ওয়া বাইয়ানূ, আর তারা স্পষ্ট করে বলল। শেষ হয় এভাবে: ওদের দিকেই আমি ফিরি। সেখানে যোগ হওয়া শব্দটি ঠিক আগের অন্যায়ের জবাব। যারা গোপন করেছিল, এখন তাদের খুলে বলতে হবে। ৪:১৪৬ যোগ করে আল্লাহকে আঁকড়ে ধরা আর দ্বীনকে তাঁর জন্য খাঁটি করার কথা। ৫:৩৯ বলে: যে নিজের জুলুমের পর তওবা করে ও শুধরে নেয়। এসব জায়গায় তাবূ আর আসলাহূ প্রায় একটি কথার মতো একসঙ্গে চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Way Back Inside a Lifetime",
+          "bn": "জীবদ্দশার ভেতরেই ফেরার পথ"
+        },
+        "p": [
+          {
+            "en": "The two verses that follow draw the exception's edges, and they are given here as text only, since 3:90 and 3:91 belong to their own commentary. 3:90 speaks of those who disbelieved after their belief and then increased in disbelief: their repentance will never be accepted. 3:91 speaks of those who disbelieved and died as disbelievers: not even the earth's fill of gold would be accepted from any of them as ransom. How 3:90 sits beside 3:89 is a question for that verse's commentators, and this article does not settle it.",
+            "bn": "এ আয়াতের পরের দুটি আয়াত ব্যতিক্রমটির সীমানা টানে। ৩:৯০ ও ৩:৯১ আয়াতের নিজস্ব ব্যাখ্যা আছে, তাই এখানে শুধু তাদের পাঠটুকু দেওয়া হলো। ৩:৯০ বলে তাদের কথা, যারা ঈমান আনার পর কুফরী করেছে, তারপর কুফরীতে আরও বেড়ে গেছে: তাদের তওবা কখনো কবুল হবে না। ৩:৯১ বলে তাদের কথা, যারা কুফরী করেছে এবং কাফির অবস্থায় মারা গেছে: তাদের কারও কাছ থেকে মুক্তিপণ হিসেবে পৃথিবী-ভরা সোনাও নেওয়া হবে না। ৩:৮৯-এর পাশে ৩:৯০ কীভাবে মেলে, সে প্রশ্ন ওই আয়াতের তাফসীরকারদের। এ প্রবন্ধ তার মীমাংসা করে না।"
+          },
+          {
+            "en": "At-Tabari's gloss on Ghafur already holds a time inside it: the returner is not taken to account for the apostasy if he dies in repentance from it. And 3:91 names the other ending, death in disbelief. Between the two runs a life in which tabu and aslahu can still be done. The way back is real, but it lies inside a lifetime. The verse promises no later. Everything in it speaks of a present in which a person can still turn and still set right.",
+            "bn": "গাফূর নামের যে ব্যাখ্যা তাবারী দেন, তার ভেতরেই একটা সময়ের কথা আছে: তওবার উপর মৃত্যু হলে মুরতাদ হওয়ার জন্য তাকে আর পাকড়াও করা হবে না। আর ৩:৯১ বলে অন্য পরিণতির কথা, কুফরী অবস্থায় মৃত্যু। এ দুইয়ের মাঝখানে বিছিয়ে আছে একটা জীবন, যার ভেতরে তওবা আর ইসলাহ এখনো করা যায়। ফেরার পথ সত্যিই খোলা, তবে তা জীবদ্দশার ভেতরে। আয়াত পরে কোনো সময়ের প্রতিশ্রুতি দেয় না। এর সব কথা বর্তমান নিয়ে, যখন মানুষ এখনো ফিরতে পারে, এখনো শুধরে নিতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Open Way, Not a Label",
+          "bn": "খোলা পথ, তকমা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: a group in the time of the Prophet ﷺ who believed, turned away, and were shown a way back through repenting and setting right. It licenses nothing against any living person or community, and it is not a label to fix on anyone today. The tafsirs read for this verse give no legal ruling on apostasy, and this article draws none. What it hands a reader is the opposite of a label: a description of how anyone comes back.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত সেটুকুই বর্ণনা করে, যা পাঠে আছে: নবী ﷺ-এর যুগের একদল মানুষ, যারা ঈমান এনেছিল, মুখ ফিরিয়ে নিয়েছিল, আর যাদের তওবা ও শুধরে নেওয়ার মাধ্যমে ফেরার পথ দেখানো হয়েছিল। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। আজ কারও গায়ে সেঁটে দেওয়ার তকমাও এটি নয়। এ আয়াতের জন্য পড়া তাফসীরগুলো মুরতাদ সম্পর্কে কোনো ফিকহি বিধান দেয় না, এ প্রবন্ধও দেয় না। পাঠকের হাতে এটি যা দেয় তা তকমার উল্টো: যে কেউ কীভাবে ফিরে আসে, তার বিবরণ।"
+          },
+          {
+            "en": "Turned on the self, the verse asks two questions rather than one. Have I turned back? And have I set right what my straying spoiled, whether that means new good deeds, a repair owed to someone, or a fault in myself that needs work? The man in the report sent his people to ask whether there was any repentance for him. The answer was more than yes. It named what repentance is, and then named Allah as Forgiving and Merciful to whoever does it.",
+            "bn": "নিজের দিকে ফেরালে আয়াতটি একটি নয়, দুটি প্রশ্ন করে। আমি কি ফিরে এসেছি? আর পথ হারিয়ে আমি যা নষ্ট করেছি, তা কি শুধরে নিয়েছি? সেটা হতে পারে নতুন নেক আমল, কারও কাছে পাওনা কোনো মেরামত, কিংবা নিজের ভেতরের কোনো দোষ, যার উপর কাজ করা দরকার। বর্ণনার সেই লোকটি নিজের লোকদের পাঠিয়েছিল জানতে, তার জন্য কি তওবার কোনো সুযোগ আছে। জবাবটা শুধু হ্যাঁ ছিল না। তওবা কী, জবাবে তা বলে দেওয়া হলো, তারপর জানানো হলো, যে তা করে আল্লাহ তার প্রতি ক্ষমাশীল, পরম দয়ালু।"
+          }
+        ]
+      }
+    ]
+  },
   "3:92": {
     "sections": [
       {
