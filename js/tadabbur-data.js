@@ -40665,6 +40665,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live so that your record can be presented rather than pursued: admit your faults now, and hope in the ease Allah promised to those given their book in the right hand.",
     "lessonBn": "এমনভাবে জীবন কাটান যেন আপনার আমলনামা কেবল পেশ করা হয়, জেরা করা না হয়: নিজের দোষ আজই স্বীকার করুন, আর ডান হাতে আমলনামা পাওয়াদের জন্য আল্লাহর প্রতিশ্রুত সহজ হিসাবের আশা রাখুন।"
+  },
+  "87:4": {
+    "reflectionEn": "After creation and guidance, the surah points at a field: and who brings out the pasture. Grass, plants and crops, whatever people and animals feed on, come up out of bare ground, green and then yellow, red and white. The next verse says where it all goes: dry, darkened stubble. So the pasture is two things at once: a gift laid out for the animals He guided to it and the people who live from them, and a short life told in a single season. I walk past green things every day without asking who brought them out. Do I see His care in the most ordinary food? And when I look at something fresh and strong, my own body included, do I remember that it too has a season?",
+    "reflectionBn": "সৃষ্টি আর পথনির্দেশের কথা বলার পর সূরাটি আঙুল তোলে একটা মাঠের দিকে: আর যিনি চারণভূমি বের করেছেন। ঘাস, লতাপাতা, ফসল, মানুষ আর পশু যা খেয়ে বাঁচে, সবই ওঠে ন্যাড়া মাটি ফুঁড়ে। প্রথমে সবুজ, তারপর হলুদ, লাল আর সাদা। পরের আয়াত বলে দেয় শেষে কী দাঁড়ায়: শুকনো, কালচে খড়কুটো। তাই চারণভূমি একসঙ্গে দুটো জিনিস। এটা দান, সেই পশুদের জন্য বিছিয়ে রাখা যাদের তিনি এর পথ দেখিয়েছেন, আর সেই মানুষদের জন্যও যারা ওই পশুর উপর বাঁচে। আবার এটা এক ছোট্ট জীবন, এক মৌসুমেই যার পুরো গল্প বলা হয়ে যায়। রোজ কত সবুজের পাশ দিয়ে হেঁটে যাই, কে এগুলো বের করেছেন সে প্রশ্ন মনেই আসে না। সবচেয়ে সাধারণ খাবারেও কি আমি তাঁর যত্ন দেখতে পাই? আর তাজা, তাগড়া কিছু দেখলে, নিজের শরীরটাও যার মধ্যে পড়ে, আমার কি মনে পড়ে যে তারও একটা মৌসুম আছে?",
+    "pointsEn": [
+      "When did I last look at a field, a patch of grass or a plate of vegetables and think of the One who brought it out of the ground?",
+      "What reaches me every day through plants and animals that I have never once thanked Allah for?",
+      "The pasture is green now and stubble later: what fresh thing in my life am I treating as if it had no season?",
+      "If He guides even grazing animals to what feeds them, why do I worry as though my own provision had no one looking after it?",
+      "How would my glorifying of my Lord change if I counted the ordinary blessings as His, and not only the rare ones?"
+    ],
+    "pointsBn": [
+      "শেষ কবে একটা মাঠ, এক টুকরো ঘাস বা এক থালা সবজির দিকে তাকিয়ে আমি সেই সত্তার কথা ভেবেছি, যিনি এগুলো মাটি থেকে বের করেছেন?",
+      "গাছপালা আর পশুর মাধ্যমে রোজ আমার কাছে কী কী পৌঁছায়, যার জন্য আমি একবারও আল্লাহর শুকরিয়া আদায় করিনি?",
+      "চারণভূমি আজ সবুজ, কাল খড়কুটো। আমার জীবনের কোন তাজা জিনিসটাকে আমি এমনভাবে আঁকড়ে আছি, যেন তার কোনো মৌসুম নেই?",
+      "চরে খাওয়া পশুকেও যিনি খাবারের পথ দেখান, তবু আমি কেন এমন দুশ্চিন্তা করি, যেন আমার রিজিকের খোঁজ রাখার কেউ নেই?",
+      "শুধু বিরল নিয়ামত নয়, সাধারণ নিয়ামতগুলোকেও যদি তাঁর দান বলে গুনতাম, তাহলে রবের পবিত্রতা ঘোষণা আমার কাছে কেমন বদলে যেত?"
+    ],
+    "lessonEn": "See your Lord's care in the ordinary green things that feed people and animals, thank Him for them, and remember that every freshness, your own included, has its season.",
+    "lessonBn": "মানুষ আর পশুর খাবার জোগানো সাধারণ সবুজের মধ্যেও আপনার রবের যত্ন দেখুন, এর জন্য তাঁর শুকরিয়া আদায় করুন, আর মনে রাখুন, আপনার নিজেরটা সহ প্রতিটি সতেজতারই একটা মৌসুম আছে।"
   }
 };
 

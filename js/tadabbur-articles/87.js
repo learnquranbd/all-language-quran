@@ -159,6 +159,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "87:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Third Clause of Praise",
+          "bn": "প্রশংসার তৃতীয় বাক্য"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhi akhraja al-mar'a: and who brings out the pasture. Three Arabic words, and the third time the surah opens a clause with alladhi, the One who. The command in 87:1 was to glorify the name of your Lord, the Most High, and the clauses that follow say who that Lord is. He created and proportioned (87:2), He measured out and guided (87:3), and now He brings out the pasture. The line moves from the making of every creature to the food laid out for it, and every step of it describes Allah.",
+            "bn": "ওয়াল্লাযী আখরাজাল মারআ: আর যিনি চারণভূমি বের করেছেন। আরবিতে মাত্র তিনটি শব্দ। সূরাটি এ নিয়ে তৃতীয়বার একটি বাক্য শুরু করল আল্লাযী দিয়ে, অর্থাৎ যিনি। ৮৭:১ আয়াতের হুকুম ছিল আপনার মহান রবের নামের পবিত্রতা ঘোষণা করা। এর পরের বাক্যগুলো জানিয়ে দেয়, সেই রব কে। তিনি সৃষ্টি করেছেন ও সুঠাম করেছেন (৮৭:২), তিনি পরিমাপ ঠিক করেছেন ও পথ দেখিয়েছেন (৮৭:৩), আর এখন তিনি চারণভূমি বের করেন। কথার ধারা এগোয় প্রতিটি সৃষ্টিকে বানানো থেকে তার জন্য সাজিয়ে রাখা খাবারের দিকে। আর এর প্রতিটি ধাপই আল্লাহর পরিচয়।"
+          },
+          {
+            "en": "The noun al-mar'a comes from the root r-'-y, the root of grazing and tending flocks. Ma'arif al-Qur'an explains it as pasturage: land with grass growing on it, used for animals to graze. The same root gives the command in 20:54, kulu wa-r'aw an'amakum, eat and pasture your livestock. The verb and the noun of our verse stand together again in 79:31, akhraja minha ma'aha wa mar'aha, where the earth's water and its pasture are both said to be brought out of it. Here the word carries the article: the pasture, something every listener already knows.",
+            "bn": "আল-মারআ শব্দের ধাতু র-আ-ই, যার সঙ্গে জড়িয়ে আছে পশু চরানো আর দেখাশোনার অর্থ। মাআরিফুল কুরআন এর ব্যাখ্যা দেয় চারণভূমি হিসেবে: যে জমিতে ঘাস গজায় আর পশুরা সেখানে চরে খায়। একই ধাতু থেকে এসেছে ২০:৫৪ আয়াতের হুকুম, কুলূ ওয়ারআও আনআমাকুম: তোমরা খাও আর তোমাদের পশু চরাও। আমাদের আয়াতের ক্রিয়া আর বিশেষ্য দুটো আবার একসঙ্গে এসেছে ৭৯:৩১ আয়াতে, আখরাজা মিনহা মাআহা ওয়া মারআহা। সেখানে বলা হয়েছে, পৃথিবী থেকে তার পানি আর তার চারণভূমি দুটোই বের করা হয়েছে। এখানে শব্দটি এসেছে নির্দিষ্ট রূপে: সেই চারণভূমি, যা প্রত্যেক শ্রোতার চেনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far the Pasture Reaches",
+          "bn": "চারণভূমির সীমা কতদূর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the verse with the herd in view: and who brought out of the earth the pasture of livestock, of the kinds of plants and the varieties of grasses. He says the people of interpretation said the same, and gives two early voices. Abu Razin answered with a single word: plants. Qatada said: plants, as you have seen, between yellow, red and white. Al-Baghawi keeps the grazing animals in his gloss as well: He grew the herbage and whatever the livestock graze on, green, yellow, red and white.",
+            "bn": "তাবারী আয়াতটি পড়েন পশুর পালকে সামনে রেখে: আর যিনি মাটি থেকে বের করেছেন গবাদি পশুর চারণ, নানা জাতের উদ্ভিদ আর নানা রকমের ঘাস। তিনি বলেন, তাফসীরকারেরাও এ কথাই বলেছেন, আর প্রমাণ হিসেবে আনেন প্রথম যুগের দুজনের কথা। আবু রাযীন উত্তর দিয়েছিলেন এক শব্দে: উদ্ভিদ। কাতাদা বলেছিলেন: উদ্ভিদ, যেমনটা তোমরা দেখেছ, হলুদ, লাল আর সাদায় মেশানো। বাগাভীর ব্যাখ্যাতেও চরে খাওয়া পশুরা আছে: তিনি উদ্গত করেছেন ঘাস আর গবাদি পশু যা কিছু চরে খায়, সবুজ, হলুদ, লাল আর সাদা।"
+          },
+          {
+            "en": "Other commentators draw the circle wider. Ibn Kathir, in his Arabic tafsir, gives a single line: from all kinds of plants and crops, so the fields that people sow fall within the word too. Al-Qurtubi says: the plants and green herbage. As-Sa'di widens it furthest. Allah sent down water from the sky, he writes, and grew with it many kinds of plants and abundant herbage, and people, beasts and every animal grazed in it. The Muyassar, reading 87:2 to 87:5 together, says simply: who grew the green pasture.",
+            "bn": "অন্য তাফসীরকারেরা বৃত্তটা আরও বড় করে আঁকেন। ইবন কাসীর তাঁর আরবি তাফসীরে এক লাইনে বলেন: সব রকমের উদ্ভিদ আর ফসল থেকে। তাহলে মানুষের বোনা খেতও এ শব্দের ভেতরে পড়ে। কুরতুবী বলেন: উদ্ভিদ আর সবুজ ঘাস। সবচেয়ে বড় করে দেখেন সা'দী। তিনি লেখেন, আল্লাহ আকাশ থেকে পানি নামিয়েছেন, তা দিয়ে নানা জাতের উদ্ভিদ আর প্রচুর ঘাস জন্মিয়েছেন, আর তাতে চরে খেয়েছে মানুষ, পশু আর প্রতিটি প্রাণী। মুয়াসসার ৮৭:২ থেকে ৮৭:৫ একসঙ্গে পড়ে সংক্ষেপে বলে: যিনি জন্মিয়েছেন সবুজ চারণ।"
+          },
+          {
+            "en": "So the same word is drawn at different widths. For at-Tabari and al-Baghawi it is what livestock graze; for Ibn Kathir it takes in every plant and crop; for as-Sa'di people as well as every animal feed from it. The fetched texts do not argue the point with one another. Each simply sets the line in a different place, and this article leaves each line where its author drew it. What all of them share is the verb: whatever the pasture includes, it is Allah who brings it out.",
+            "bn": "একই শব্দের সীমা তাই একেকজনের কাছে একেক রকম। তাবারী আর বাগাভীর কাছে এটা গবাদি পশুর চারণ। ইবন কাসীরের কাছে এতে আছে সব উদ্ভিদ আর ফসল। সা'দীর কাছে এখান থেকে খায় মানুষও, প্রতিটি প্রাণীও। যে লেখাগুলো আমরা পড়েছি, সেখানে তাঁরা এ নিয়ে একে অপরের সঙ্গে তর্ক করেননি। প্রত্যেকে কেবল সীমারেখাটা টেনেছেন ভিন্ন জায়গায়, আর এই প্রবন্ধ প্রত্যেকের রেখা সেখানেই রেখে দিচ্ছে, যেখানে তিনি টেনেছেন। তবে সবার মধ্যে মিল ক্রিয়াটিতে। চারণভূমির ভেতরে যা-ই থাকুক, তা বের করে আনেন আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As You Have Seen",
+          "bn": "যেমনটা তোমরা দেখেছ"
+        },
+        "p": [
+          {
+            "en": "Qatada's gloss carries a small appeal inside it: kama ra'aytum, as you have seen. He does not so much define the pasture as send the listener to his own eyes. Plants between yellow, red and white are not a claim to be taken on trust; they are a hillside anyone can go and look at. That is how this part of the surah works. The glory owed to the Most High is tied, clause by clause, to things in plain view: a proportioned body, a creature finding its way, and a field.",
+            "bn": "কাতাদার ব্যাখ্যার ভেতরে ছোট্ট একটা আহ্বান লুকিয়ে আছে: কামা রাআইতুম, যেমনটা তোমরা দেখেছ। তিনি চারণভূমির সংজ্ঞা দিতে বসেননি, বরং শ্রোতাকে পাঠিয়ে দিয়েছেন তার নিজের চোখের কাছে। হলুদ, লাল আর সাদায় মেশানো উদ্ভিদ এমন কোনো দাবি নয় যা না দেখে মেনে নিতে হয়। যে কেউ গিয়ে পাহাড়ের ঢালে তাকালেই দেখতে পায়। সূরার এ অংশটা এভাবেই কথা বলে। মহান রবের যে পবিত্রতা ঘোষণা করতে বলা হয়েছে, তা একটার পর একটা বাক্যে বাঁধা পড়েছে চোখের সামনের জিনিসের সঙ্গে: সুঠাম দেহ, পথ খুঁজে নেওয়া প্রাণী, আর একটা মাঠ।"
+          },
+          {
+            "en": "The word was at home in the speech of the Arabs. Al-Qurtubi, after glossing it as plants and green herbage, quotes a line of verse in which it appears: pasture may grow over the dung-heaps of the soil, while the rancours of souls remain just as they were. The line is a witness to the word in use, the pasture as what springs up over old ground. It is quoted here for that alone. The verse of 87:4 speaks of a field, and nothing in this article is built on the poet's comparison with the heart.",
+            "bn": "আরবদের মুখের ভাষায় শব্দটি খুব চেনা ছিল। কুরতুবী একে উদ্ভিদ আর সবুজ ঘাস বলে ব্যাখ্যা করার পর এক কবির একটি পঙক্তি উদ্ধৃত করেন, যেখানে শব্দটি এসেছে। তার ভাব এরকম: মাটির পুরোনো আবর্জনার স্তূপের উপরেও চারণ গজিয়ে ওঠে, অথচ মনের ভেতরের বিদ্বেষ যেমন ছিল তেমনই থেকে যায়। পঙক্তিটি সাক্ষ্য দেয়, শব্দটি ব্যবহার হতো পুরোনো মাটির উপর গজিয়ে ওঠা চারণ বোঝাতে। এখানে এটি আনা হয়েছে শুধু সেই কারণেই। ৮৭:৪ আয়াত কথা বলছে একটা মাঠের, আর কবির ওই মনের তুলনার উপর এই প্রবন্ধ কিছুই দাঁড় করায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Guidance That Feeds",
+          "bn": "যে হিদায়াত মুখে খাবার তোলে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains why a field follows a verse about guidance. On 87:3 he writes that Allah measured out a measuring which every measured thing follows, and guided all creatures to it. His comment on 87:4 then opens: this is the general guidance, whose content is that He guided every creature to what is good for it, and in it His worldly blessings are mentioned. That, he says, is why the verse goes on: and who brings out the pasture. The pasture is the first worldly blessing the guidance reaches.",
+            "bn": "মাঠের কথা কেন হিদায়াতের আয়াতের পরেই এল, সা'দী তা বুঝিয়ে দেন। ৮৭:৩ আয়াতে তিনি লেখেন, আল্লাহ এমন এক পরিমাপ ঠিক করেছেন যা মেনে চলে প্রতিটি পরিমিত বস্তু, আর সব সৃষ্টিকে তিনি সেই পথ দেখিয়েছেন। ৮৭:৪ আয়াতে তাঁর ব্যাখ্যা শুরু হয় এভাবে: এ হলো সাধারণ হিদায়াত, যার সারকথা হলো, তিনি প্রতিটি সৃষ্টিকে তার কল্যাণের পথ দেখিয়েছেন। আর এখানে তাঁর দুনিয়াবি নিয়ামতের কথা আসে। সা'দী বলেন, এ কারণেই আয়াতটি বলে: আর যিনি চারণভূমি বের করেছেন। হিদায়াত প্রথম যে দুনিয়াবি নিয়ামতে গিয়ে পৌঁছায়, তা এই চারণভূমি।"
+          },
+          {
+            "en": "Ibn Kathir's English abridgement, on 87:3, gives Mujahid's words: He guided man to distress and happiness, and He guided the cattle to their pastures. Ibn Kathir sets beside that verse the words of Musa (AS) to Fir'awn in 20:50: our Lord is He who gave each thing its form and then guided it. Read in this order, 87:4 completes the picture from the other side. The animal is guided towards its grazing, and the grazing is brought out of the ground to meet it. Neither half is left to chance.",
+            "bn": "ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণে ৮৭:৩ আয়াতের ব্যাখ্যায় মুজাহিদের কথা আছে: তিনি মানুষকে দেখিয়েছেন দুর্ভাগ্য আর সৌভাগ্যের পথ, আর গবাদি পশুকে দেখিয়েছেন তাদের চারণভূমির পথ। ইবন কাসীর ওই আয়াতের পাশে রাখেন ফিরআউনের প্রতি মূসা (আঃ)-এর কথা, ২০:৫০ আয়াতে: আমাদের রব তিনি, যিনি প্রতিটি বস্তুকে তার আকৃতি দিয়েছেন, তারপর পথ দেখিয়েছেন। এই ক্রমে পড়লে ৮৭:৪ আয়াত ছবিটা অন্য দিক থেকে পূর্ণ করে। পশুকে পথ দেখানো হয় তার চারণের দিকে, আর চারণকে মাটি থেকে বের করে আনা হয় তার সামনে। দুটোর কোনোটাই দৈবের হাতে ছাড়া নয়।"
+          },
+          {
+            "en": "The Muyassar, reading the four verses as one passage, keeps the same chain in a single breath. He created the creatures and perfected their making, He measured out all that is measured and guided every creature to what suits it, and He grew the green pasture. Seen this way, provision is not a new subject that interrupts talk of guidance. It is guidance made visible. The bread, the milk and the vegetables on an ordinary table stand at the far end of that chain, however many hands they pass through.",
+            "bn": "মুয়াসসার চারটি আয়াত এক অংশ হিসেবে পড়ে আর একই শিকল এক নিঃশ্বাসে ধরে রাখে। তিনি সৃষ্টিকুল বানিয়েছেন আর সুন্দর করে গড়েছেন, তিনি সব পরিমিত বস্তুর পরিমাপ ঠিক করেছেন আর প্রতিটি সৃষ্টিকে তার উপযোগী পথ দেখিয়েছেন, আর তিনি জন্মিয়েছেন সবুজ চারণ। এভাবে দেখলে রিজিক নতুন কোনো প্রসঙ্গ নয়, যা হিদায়াতের কথার মাঝে ঢুকে পড়েছে। রিজিক হলো চোখে দেখা হিদায়াত। সাধারণ এক দস্তরখানের রুটি, দুধ আর সবজি সেই শিকলেরই শেষ মাথায় দাঁড়িয়ে আছে, মাঝখানে যত হাত ঘুরেই আসুক না কেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Youth Measured Out",
+          "bn": "মেপে দেওয়া যৌবন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not stop at the green. In the same comment on 87:4 he goes on: then, after it had completed the youth that was measured for it, its plants withered and its herbage dried. The word measured reaches back to 87:3. Even the length of the pasture's freshness belongs to the measuring with which this passage began. The Muyassar gives the whole arc in one line: He grew the green pasture, then afterwards made it dry, altered, broken stubble. The field is a gift, and it is also a lifetime.",
+            "bn": "সা'দী সবুজে এসে থামেন না। ৮৭:৪ আয়াতের একই ব্যাখ্যায় তিনি আরও বলেন: তারপর তার জন্য যে যৌবন মেপে দেওয়া হয়েছিল তা পূর্ণ হলে তার গাছ নুয়ে পড়ে, ঘাস শুকিয়ে যায়। মেপে দেওয়া কথাটা ফিরে যায় ৮৭:৩ আয়াতের দিকে। চারণভূমি কতদিন তাজা থাকবে, সেটাও সেই পরিমাপেরই অংশ, যা দিয়ে এ অংশের শুরু। মুয়াসসার পুরো বৃত্তটা এক লাইনে বলে: তিনি সবুজ চারণ জন্মিয়েছেন, তারপর একে বানিয়েছেন শুকনো, বিবর্ণ, ভাঙা খড়কুটো। মাঠ তাই একটা দান, আবার একটা গোটা জীবনকালও।"
+          },
+          {
+            "en": "The next verse, 87:5, completes the sentence: fa-ja'alahu ghutha'an ahwa, then makes it dark stubble. At-Tabari defines ghutha' as plants that have dried and withered so that the wind carries them off, and ahwa as a blackness after whiteness or green, from extreme dryness. Ibn 'Abbas said, in at-Tabari and Ibn Kathir: dry and altered. Mujahid said: black. Qatada said: it turns dry after being green. Al-Qurtubi adds that ghutha' is what a torrent throws up on the sides of a valley, and his comment closes: a parable Allah struck for the disbelievers, of this world passing after its bloom.",
+            "bn": "পরের আয়াত ৮৭:৫ বাক্যটি শেষ করে: ফাজাআলাহু গুসাআন আহওয়া, তারপর তাকে বানান কালচে খড়কুটো। তাবারীর সংজ্ঞায় গুসা হলো সেই উদ্ভিদ যা শুকিয়ে মরে গেছে, ফলে বাতাস তাকে উড়িয়ে নেয়। আর আহওয়া হলো সাদা বা সবুজের পরে আসা কালচে রং, যা আসে প্রচণ্ড শুকিয়ে যাওয়া থেকে। ইবন আব্বাস বলেছেন, তাবারী ও ইবন কাসীরের বর্ণনায়: শুকনো, বদলে যাওয়া। মুজাহিদ বলেছেন: কালো। কাতাদা বলেছেন: সবুজের পর তা শুকনো হয়ে যায়। কুরতুবী যোগ করেন, গুসা হলো বানের পানি উপত্যকার দুই পাশে যা ছুড়ে ফেলে। তাঁর ব্যাখ্যা শেষ হয় এ কথায়: এটা আল্লাহর দেওয়া এক দৃষ্টান্ত, কাফিরদের জন্য, যে দুনিয়া তার সজীবতার পরে বিদায় নেয়।"
+          },
+          {
+            "en": "One reading carries a word of 87:5 back into 87:4. At-Tabari reports that some scholars of Arabic took ahwa to describe the pasture as it is brought out: who brought out the pasture dark green, then made it stubble. They cited a line of Dhu r-Rumma in which a meadow is called hawwa'. At-Tabari rejects this, since the words make sound sense where they stand and the interpreters read them otherwise; Ibn Kathir relays his verdict. Al-Qurtubi records both without choosing: ahwa may describe the pasture, dark from its greenness, or the stubble after it. The disagreement stands.",
+            "bn": "একটি পাঠ ৮৭:৫ আয়াতের একটি শব্দকে ৮৭:৪ আয়াতে টেনে আনে। তাবারী জানান, আরবি ভাষার কিছু পণ্ডিত মনে করতেন, আহওয়া শব্দটি বের হওয়ার মুহূর্তের চারণভূমির বর্ণনা। তখন অর্থ দাঁড়ায়: যিনি চারণভূমি বের করেছেন গাঢ় সবুজ রূপে, তারপর তাকে খড়কুটো বানিয়েছেন। তাঁরা প্রমাণ দিতেন যুর রুম্মার এক পঙক্তি থেকে, যেখানে একটি সবুজ বাগিচাকে বলা হয়েছে হাওয়া। তাবারী এ মত গ্রহণ করেননি। তাঁর যুক্তি, শব্দগুলো যেখানে আছে সেখানেই সঠিক অর্থ দেয়, আর তাফসীরকারেরা অন্যভাবে পড়েছেন। ইবন কাসীর তাঁর এ রায় উদ্ধৃত করেন। কুরতুবী কোনোটি বেছে না নিয়ে দুটোই উল্লেখ করেন: আহওয়া হতে পারে চারণের বর্ণনা, সবুজের গাঢ়তায় যা কালচে, অথবা পরের খড়কুটোর। মতভেদটি মতভেদ হিসেবেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Own Body in the Field",
+          "bn": "মাঠের ভেতরে নিজের শরীর"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an reads the two verses as a picture of divine power and wisdom in vegetation. He grows the green growth, then gradually turns it dark, and it loses its freshness. Then it turns the reader towards himself: this directs man's attention also to his own end. The body that radiates health, beauty, smartness and alertness is a gift from Allah, it says, but its term of life is limited, and in the end it will be over. The field becomes a mirror held up to whoever is looking at it.",
+            "bn": "মাআরিফুল কুরআন আয়াত দুটিকে দেখে উদ্ভিদজগতে আল্লাহর কুদরত আর হিকমতের ছবি হিসেবে। তিনি সবুজ গাছপালা জন্মান, তারপর ধীরে ধীরে তাকে কালচে করে দেন, আর তার সজীবতা চলে যায়। এরপর মাআরিফুল কুরআন পাঠককে ফিরিয়ে আনে তার নিজের দিকে। এ আয়াত মানুষের চোখ ঘুরিয়ে দেয় তার নিজের পরিণতির দিকেও। সুস্বাস্থ্য, সৌন্দর্য, চটপটে ভাব আর সজাগ মন নিয়ে ঝলমলে যে শরীর, তা আল্লাহর দান। কিন্তু তার আয়ু বাঁধা, একদিন তা শেষ হবেই। যে মাঠের দিকে তাকায়, মাঠটা তার সামনেই আয়না হয়ে দাঁড়ায়।"
+          },
+          {
+            "en": "The Qur'an draws the same picture at greater length elsewhere. In 18:45 the life of this world is like rain sent down from the sky; the plants of the earth mingle with it, and then it becomes hashim, dry fragments that the winds scatter. Hashim is the very word at-Tabari and the Muyassar use to explain the stubble of 87:5. In 57:20 and 39:21 the growth turns yellow and then becomes debris. Surat al-A'la gives the shortest form of the image: two verses, three words each, a whole season.",
+            "bn": "কুরআন অন্য জায়গায় একই ছবি আরও বিস্তারে এঁকেছে। ১৮:৪৫ আয়াতে দুনিয়ার জীবন যেন আকাশ থেকে নামা বৃষ্টি। জমিনের গাছপালা তার সঙ্গে মিশে ঘন হয়ে ওঠে, তারপর হয়ে যায় হাশীম, শুকনো ভাঙা টুকরো, যা বাতাস উড়িয়ে নেয়। ৮৭:৫ আয়াতের খড়কুটো বোঝাতে তাবারী আর মুয়াসসার ঠিক এই হাশীম শব্দটিই ব্যবহার করেছেন। ৫৭:২০ ও ৩৯:২১ আয়াতে ফসল হলুদ হয়ে যায়, তারপর খড়কুটোয় পরিণত হয়। সূরা আল-আ'লা দিয়েছে এই ছবির সবচেয়ে ছোট রূপ: দুটি আয়াত, প্রতিটিতে তিনটি শব্দ, আর তাতেই একটা গোটা মৌসুম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks With an Address",
+          "bn": "শুকরিয়ার ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs fetched for this verse attaches a hadith to it, so it is read here from its own words, its neighbours and its commentators. Its first demand is simple: to notice. The pasture is among the most ordinary things in the world, and for that very reason it is easy to stop seeing it. The milk, meat and bread that reach a home come, one way or another, from grazing land and sown fields. The verse names the One who brings them out, so that thanks has somewhere to go.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই এখানে আয়াতটি পড়া হচ্ছে তার নিজের শব্দ, আশপাশের আয়াত আর তাফসীরকারদের কথা দিয়ে। এর প্রথম দাবিটা সহজ: খেয়াল করা। চারণভূমি দুনিয়ার সবচেয়ে সাধারণ জিনিসগুলোর একটি, আর ঠিক এ কারণেই একসময় তা আর চোখে পড়ে না। ঘরে যে দুধ, গোশত আর রুটি আসে, কোনো না কোনো পথে তা আসে চারণভূমি আর বোনা খেত থেকে। আয়াতটি নাম নিচ্ছে তাঁর, যিনি এগুলো বের করেন, যাতে শুকরিয়া তার ঠিকানা খুঁজে পায়।"
+          },
+          {
+            "en": "That noticing can take a practical shape. Before a meal, the food can be traced back a step at a time to the ground, and from the ground to the One who brought it out. Walking past grass after rain, a believer can recognise one of the reasons the surah gives for glorifying his Lord. And since as-Sa'di's reading has people, beasts and every animal grazing in the pasture, the verse also widens the circle of mercy: the animals that feed us are themselves fed, by the same Lord.",
+            "bn": "এই খেয়াল করার একটা বাস্তব রূপ আছে। খাওয়ার আগে খাবারটাকে ধাপে ধাপে পেছনে নিয়ে যাওয়া যায় মাটি পর্যন্ত, আর মাটি থেকে তাঁর কাছে, যিনি একে বের করে এনেছেন। বৃষ্টির পরে ঘাসের পাশ দিয়ে হাঁটার সময় একজন মুমিন চিনে নিতে পারেন, রবের পবিত্রতা ঘোষণার পেছনে সূরাটি যে কারণগুলো দিয়েছে, এ তার একটি। আর সা'দীর পাঠে যেহেতু মানুষ, পশু আর প্রতিটি প্রাণী এ চারণভূমিতে খায়, আয়াতটি রহমতের বৃত্তটাও বড় করে দেয়। যে পশুরা আমাদের খাওয়ায়, তাদেরও খাওয়ান সেই একই রব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glory Spoken Over Grass",
+          "bn": "ঘাসের উপর উচ্চারিত তাসবীহ"
+        },
+        "p": [
+          {
+            "en": "The passage began with a command to glorify the name of the Most High, and the Muyassar, reading the passage, explains the glorifying as declaring His name free of any partner and any shortcoming, in a way that befits His greatness. The pasture serves that command well. It has a youth that is measured and an end that arrives on time. The One who brings it out is described by neither. Every field that greens and fades is a small lesson in the difference between the gift and the Giver.",
+            "bn": "অংশটি শুরু হয়েছিল মহান রবের নামের পবিত্রতা ঘোষণার হুকুম দিয়ে। মুয়াসসার এর ব্যাখ্যা দেয় এভাবে: তাঁর নামকে সব শরিক আর সব ত্রুটি থেকে পবিত্র ঘোষণা করা, তাঁর মহত্ত্বের উপযোগী করে। চারণভূমি এ হুকুমের খুব ভালো সহায়। তার একটা যৌবন আছে, যা মেপে দেওয়া, আর একটা শেষ আছে, যা ঠিক সময়ে আসে। যিনি একে বের করেন, তাঁর বেলায় এর কোনোটিই খাটে না। যে মাঠই সবুজ হয়ে আবার মলিন হয়, সেটাই দান আর দাতার পার্থক্যের এক ছোট্ট পাঠ।"
+          },
+          {
+            "en": "As-Sa'di's note on 87:5 ends by pointing to His religious blessings, and 87:6 speaks of the recitation the Prophet ﷺ is taught. The order is worth keeping. The field feeds the body for a season; what follows feeds something that is not meant to wither. A reader can hold both truths at once: receive the green things gratefully, as His care, and hold them lightly, because the next verse has already said where they go. Gratitude without attachment is one way to answer it.",
+            "bn": "৮৭:৫ আয়াতে সা'দীর ব্যাখ্যা শেষ হয় তাঁর দ্বীনি নিয়ামতের দিকে ইঙ্গিত করে। আর ৮৭:৬ আয়াত বলে সেই তিলাওয়াতের কথা, যা নবী ﷺ-কে শেখানো হয়। ক্রমটা মনে রাখার মতো। মাঠ শরীরকে খাওয়ায় এক মৌসুমের জন্য। এরপর যা আসে, তা খাওয়ায় এমন কিছুকে যার শুকিয়ে যাওয়ার কথা নয়। পাঠক দুটো সত্য একসঙ্গে ধরে রাখতে পারেন। সবুজ জিনিসগুলো গ্রহণ করুন কৃতজ্ঞ মনে, তাঁর যত্ন হিসেবে। আবার আঁকড়েও ধরবেন না, কারণ পরের আয়াত আগেই বলে দিয়েছে এগুলো কোথায় যায়। আসক্তি ছাড়া শুকরিয়া, এ আয়াতের জবাব দেওয়ার এটা একটা উপায়।"
+          }
+        ]
+      }
+    ]
+  },
   "87:7": {
     "sections": [
       {
