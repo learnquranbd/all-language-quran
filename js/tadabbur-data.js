@@ -41025,6 +41025,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The warning hangs on one condition, not stopping; while you still can, stop holding yourself or anyone else back from obeying Allah.",
     "lessonBn": "সতর্কবাণী ঝুলে আছে একটিমাত্র শর্তে, বিরত না হওয়া। যতক্ষণ সুযোগ আছে, নিজেকে বা অন্য কাউকে আল্লাহর আনুগত্য থেকে আটকে রাখা বন্ধ করুন।"
+  },
+  "100:4": {
+    "reflectionEn": "Three Arabic words: then they raised thereby a cloud of dust. The runners of the opening oaths have panted, struck sparks and charged at dawn, and now the ground rises up behind them. The dust is not the aim of the run. It is what the run leaves hanging in the air, the sign that something passed this way with force. Some read the runners as horses in a raid, others as the camels of the pilgrims moving between the sacred stations. Either way, the dust is a trace. And the surah is heading for its verdict: man is ungrateful to his Lord. So I ask what my own hurry stirs up. After a day spent at full speed, what hangs in the air behind me?",
+    "reflectionBn": "আরবিতে মাত্র তিনটি শব্দ: অতঃপর তারা তাতে ধুলোর মেঘ উড়িয়ে দিল। সূরার শুরুর শপথগুলোতে দৌড়বিদেরা হাঁপিয়েছে, ক্ষুরে আগুনের ফুলকি তুলেছে, ভোরে হামলা চালিয়েছে। এবার তাদের পেছনে মাটি উঠে আসছে বাতাসে। ধুলো দৌড়ের লক্ষ্য নয়। দৌড় পেছনে যা রেখে যায়, এ তা-ই, প্রমাণ যে জোর নিয়ে কিছু একটা এ পথ দিয়ে গেছে। কেউ এ দৌড়বিদদের ধরেছেন অভিযানের ঘোড়া, কেউ ধরেছেন হজের উট, যারা পবিত্র স্থানগুলোর মাঝে ছুটে চলে। যেভাবেই ধরা হোক, ধুলো একটা চিহ্ন। আর সূরা এগোচ্ছে তার রায়ের দিকে: মানুষ তার রবের প্রতি বড়ই অকৃতজ্ঞ। তাই নিজেকে জিজ্ঞেস করি, আমার তাড়াহুড়া কী উড়িয়ে দেয়? পুরো দিন ছুটে বেড়ানোর পর আমার পেছনে বাতাসে কী ঝুলে থাকে?",
+    "pointsEn": [
+      "Looking back over this week, what did my rushing stir up in the people around me: help, or a cloud they had to wait out?",
+      "Which of my efforts would I be glad to have traced back to me by the dust they raised, and which would I rather nobody followed?",
+      "Do I spend the strength Allah gave me, in body, wealth and time, on running towards Him, or only towards what I want?",
+      "If the dust of a single run is named in an oath, do I take the traces of my small daily deeds seriously?",
+      "Before I start my next hurried task, have I asked where the running is heading?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহের দিকে ফিরে তাকালে দেখি, আমার তাড়াহুড়া আশপাশের মানুষের মাঝে কী তুলেছে: সাহায্য, নাকি এমন ধুলো যা থিতিয়ে আসার অপেক্ষায় তাদের বসে থাকতে হয়েছে?",
+      "আমার কোন কাজের ধুলো ধরে কেউ আমার কাছে পৌঁছালে আমি খুশি হব? আর কোন কাজের চিহ্ন আমি চাই কেউ যেন অনুসরণ না করে?",
+      "আল্লাহ আমাকে শরীর, সম্পদ আর সময়ে যে শক্তি দিয়েছেন, তা কি তাঁর দিকে দৌড়াতে খরচ করি, নাকি শুধু নিজের চাওয়ার দিকে?",
+      "একটিমাত্র দৌড়ের ধুলোর কথা যদি শপথে উঠে আসে, তবে প্রতিদিনের ছোট ছোট আমলের চিহ্নকে আমি কি গুরুত্ব দিই?",
+      "পরের তাড়াহুড়ার কাজটা শুরুর আগে আমি কি একবার জিজ্ঞেস করেছি, এ দৌড় কোথায় গিয়ে থামবে?"
+    ],
+    "lessonEn": "Every effort raises something behind it; aim your running at what pleases Allah, so that what it stirs up is good and not harm.",
+    "lessonBn": "প্রতিটি চেষ্টা পেছনে কিছু না কিছু উড়িয়ে যায়। তাই দৌড়ের লক্ষ্য রাখুন আল্লাহর সন্তুষ্টি, যাতে তা কল্যাণ ওড়ায়, ক্ষতি নয়।"
   }
 };
 

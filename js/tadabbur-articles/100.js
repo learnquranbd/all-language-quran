@@ -163,6 +163,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "100:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Dust Behind the Dawn Charge",
+          "bn": "ভোরের হামলার পেছনে ধুলো"
+        },
+        "p": [
+          {
+            "en": "Fa-atharna bihi naq'a: then they raised thereby dust. In Arabic it is three words, the fourth of the five short verses that open Surat al-'Adiyat before its verdict. It follows 100:3, the oath by those that raid at dawn, and is followed by 100:5, then they cut thereby into the midst of a gathering, which repeats the same small word bihi. The particle fa that opens the verse ties it to what came before, so the dust rises after the running, the sparks and the charge.",
+            "bn": "ফা-আসারনা বিহী নাক'আ: অতঃপর তারা তাতে ধুলো উড়িয়ে দিল। আরবিতে মাত্র তিনটি শব্দ। সূরা আল-আদিয়াত রায় শোনানোর আগে যে পাঁচটি ছোট আয়াত দিয়ে শুরু হয়, এটি তার চতুর্থ। এর আগে ১০০:৩, ভোরে হামলাকারীদের শপথ। পরে ১০০:৫, অতঃপর তারা তাতে একটি দলের মাঝখানে ঢুকে পড়ল, যেখানে বিহী শব্দটি আবার আসে। আয়াতের শুরুর ফা অব্যয়টি একে আগের কথার সঙ্গে বেঁধে দেয়। তাই ধুলো ওঠে দৌড়, ফুলকি আর হামলার পরে।"
+          },
+          {
+            "en": "At-Tabari restates the verse in one line: they raised up dust in the valley. Naq', he says, is dust, and it is said that it is soil. He adds that the people of interpretation said the same as he did, and lists them. Ibn Kathir's Arabic text glosses the verse as dust at the place where the horses do battle, and his English abridgement as dust at the place of the battle with the horses. The Muyassar keeps to a single clause: they stirred up dust by this running.",
+            "bn": "তাবারী পুরো আয়াতকে এক লাইনে বলে দেন: তারা উপত্যকায় ধুলো উড়িয়ে দিল। তাঁর মতে নাক' মানে ধুলো, আর বলা হয়, এর অর্থ মাটি। তিনি জানান, তাফসীরকারেরাও তাঁর মতোই বলেছেন, তারপর তাঁদের নাম ধরে বর্ণনা আনেন। ইবন কাসীরের আরবি পাঠে আয়াতের ব্যাখ্যা: ঘোড়াগুলো যেখানে লড়াই করে, সে জায়গার ধুলো। তাঁর ইংরেজি সংক্ষেপেও একই কথা, যুদ্ধক্ষেত্রে ঘোড়ার তোলা ধুলো। মুয়াসসার থামে একটি বাক্যে: এ দৌড়ের ফলে তারা ধুলো উড়িয়ে দিল।"
+          },
+          {
+            "en": "Each of these glosses answers three small questions the verse leaves open: what bihi, thereby, points back to, what naq' is, and who raises it. The commentators answer them differently, and the sections below take them one at a time, together with the verb athara itself and a variant reading of it. The larger dispute over whether the runners are horses or camels already has its own place in this module, in the article on 100:2, and is only pointed to here.",
+            "bn": "এসব ব্যাখ্যা আসলে তিনটি ছোট প্রশ্নের উত্তর, যেগুলো আয়াত খোলা রেখে দিয়েছে। বিহী, অর্থাৎ তাতে, শব্দটি কীসের দিকে ফেরে? নাক' জিনিসটা কী? আর ধুলো ওড়ায় কারা? তাফসীরকারেরা এর উত্তর দেন ভিন্ন ভিন্নভাবে। নিচের অংশগুলো একটি একটি করে প্রশ্ন ধরে এগোবে, সঙ্গে থাকবে আসারা ক্রিয়াটি আর তার একটি ভিন্ন কিরাআত। দৌড়বিদেরা ঘোড়া না উট, সে বড় বিতর্কের জায়গা এ মডিউলে আগেই হয়েছে, ১০০:২ আয়াতের প্রবন্ধে। এখানে শুধু সেদিকে ইশারা করা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pronoun Pointing to Ground",
+          "bn": "মাটির দিকে ফেরা সর্বনাম"
+        },
+        "p": [
+          {
+            "en": "The ha in bihi, at-Tabari says, stands for the name of the place. Allah alluded to it although it had not been mentioned, because it is known that dust is raised only from a place, so the listeners' understanding of the meaning made naming it unnecessary. That is why his own gloss supplies a word: they raised dust in the valley. The verse never says valley; at-Tabari draws it from what any listener would picture on hearing that dust was raised.",
+            "bn": "তাবারী বলেন, বিহী শব্দের হা সর্বনামটি একটি স্থানের নামের বদলে বসেছে। স্থানটির কথা আগে কোথাও আসেনি, তবু আল্লাহ সেদিকে ইঙ্গিত করেছেন। কারণ সবাই জানে, ধুলো কোনো না কোনো জায়গা থেকেই ওড়ে। শ্রোতারা অর্থটা বুঝে নেবেন, তাই নাম বলার দরকার পড়েনি। এ কারণেই তাঁর ব্যাখ্যায় একটি শব্দ যোগ হয়েছে: তারা উপত্যকায় ধুলো ওড়াল। আয়াতে উপত্যকা শব্দটি নেই। ধুলো উড়ল শুনলে যে কোনো শ্রোতার চোখে যে ছবি ভাসে, তাবারী সেখান থেকেই শব্দটি এনেছেন।"
+          },
+          {
+            "en": "Al-Baghawi says the same in fewer words: they stirred it up at the place of their going, the pronoun alluding to something not mentioned, because the meaning is understood. Ibn Kathir's Arabic text goes further and reports that all of them said of the verse that it is the place in which, when they come to it, they raise dust, whether in Hajj or in a raid. His wording keeps both pictures of the runners, the pilgrims' mounts and the horses of war, inside a single gloss.",
+            "bn": "বাগাভী কথাটা বলেন আরও কম শব্দে: তারা যে জায়গা দিয়ে চলেছে, সেখানে ধুলো ওড়াল। সর্বনামটি এমন কিছুর দিকে ইঙ্গিত করে যার উল্লেখ নেই, কারণ অর্থ বোঝা যায়। ইবন কাসীরের আরবি পাঠ আরও এক ধাপ এগোয়। তিনি জানান, সবাই এ আয়াত সম্পর্কে বলেছেন, এটি সেই জায়গা যেখানে পৌঁছালে তারা ধুলো ওড়ায়, হজে হোক বা অভিযানে। তাঁর এই বাক্য দৌড়বিদদের দুটি ছবিই এক ব্যাখ্যার ভেতরে ধরে রাখে: হাজীদের বাহন আর যুদ্ধের ঘোড়া।"
+          },
+          {
+            "en": "Al-Qurtubi gives this reading first. The allusion in bihi, he says, goes back to the place, or to the spot where the raid falls. When the meaning is known, it is allowed to allude to something that has not been mentioned outright, and he cites as a like case 38:32, hatta tawarat bi-l-hijab, until it was hidden behind the veil. His own gloss of the verse puts it plainly: the horses raise the dust by the force of their running, in the place where they raided.",
+            "bn": "কুরতুবীও প্রথমে এ ব্যাখ্যাই আনেন। তাঁর মতে বিহী শব্দের ইঙ্গিত ফেরে স্থানের দিকে, অর্থাৎ যে জায়গায় হামলা হয়। অর্থ জানা থাকলে স্পষ্ট উল্লেখ ছাড়াও কোনো কিছুর দিকে ইঙ্গিত করা চলে। এর একটি নজির হিসেবে তিনি আনেন ৩৮:৩২, হাত্তা তাওয়ারাত বিল-হিজাব, শেষে তা পর্দার আড়ালে চলে গেল। আয়াতের অর্থ তিনি নিজে সোজাসুজি বলেন: ঘোড়াগুলো যে জায়গায় হামলা চালিয়েছে, সেখানে প্রচণ্ড বেগে দৌড়ানোর ফলে ধুলো ওড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised by the Running Itself",
+          "bn": "দৌড় নিজেই ধুলো তোলে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then records a second reading with the words it is said: fa-atharna bihi means by the running, naq'a. The running, he notes, has already been mentioned, in the surah's first word, al-'adiyat, the runners. On this reading the pronoun has an antecedent after all. It is not a noun the verse has to borrow from the listener's imagination, but the act named at the very start of the surah, and the dust is raised by the run itself.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' কথাটি দিয়ে দ্বিতীয় একটি ব্যাখ্যা আনেন: ফা-আসারনা বিহী মানে দৌড়ের মাধ্যমে ধুলো ওড়াল। তিনি মনে করিয়ে দেন, দৌড়ের কথা তো আগেই এসেছে, সূরার প্রথম শব্দেই, আল-আদিয়াত, দৌড়বিদেরা। এ ব্যাখ্যায় সর্বনামের পেছনে একটা উল্লিখিত জিনিস পাওয়া যায়। শ্রোতার কল্পনা থেকে কোনো শব্দ ধার করতে হয় না। সূরার একেবারে শুরুতে যে কাজের নাম এসেছে, সর্বনাম ফেরে সেদিকেই। ধুলো ওঠে দৌড় থেকেই।"
+          },
+          {
+            "en": "Two of the shorter commentaries take this line. As-Sa'di glosses bihi as by their running and their raiding, and naq'a as dust. The Muyassar's single sentence reads: they stirred up dust by this running. Neither mentions a place. The texts therefore keep two readings side by side: at-Tabari, al-Baghawi and Ibn Kathir point the pronoun to the place, as-Sa'di and the Muyassar point it to the running, and al-Qurtubi gives both, with the place first.",
+            "bn": "ছোট তাফসীরগুলোর দুটি এ পথ ধরেছে। সা'দী বিহী শব্দের ব্যাখ্যা করেন: তাদের দৌড় আর হামলার মাধ্যমে, আর নাক'আ মানে ধুলো। মুয়াসসারের একমাত্র বাক্য: এ দৌড়ের ফলে তারা ধুলো উড়িয়ে দিল। দুজনের কেউই কোনো জায়গার কথা বলেননি। ফলে পাশাপাশি দুটি মত দাঁড়ায়। তাবারী, বাগাভী আর ইবন কাসীর সর্বনামকে ফেরান স্থানের দিকে। সা'দী আর মুয়াসসার ফেরান দৌড়ের দিকে। আর কুরতুবী দুটিই আনেন, স্থানের মতটা আগে।"
+          },
+          {
+            "en": "For a reader the difference is one of focus more than of picture. On the first reading the verse looks at the ground, the valley, the battlefield or the pilgrims' road that gives up its dust. On the second it looks at the runners, whose speed alone is enough to fill the air. Either way, the dust is there only because something ran. This article leaves the choice between the two readings where the commentators left it, with each named for his own.",
+            "bn": "পাঠকের কাছে পার্থক্যটা ছবির চেয়ে বেশি দৃষ্টির। প্রথম ব্যাখ্যায় আয়াত তাকায় মাটির দিকে: উপত্যকা, যুদ্ধের ময়দান বা হাজীদের পথ, যেখান থেকে ধুলো ওঠে। দ্বিতীয় ব্যাখ্যায় চোখ দৌড়বিদদের দিকে, যাদের গতিই বাতাস ভরে দেওয়ার জন্য যথেষ্ট। যেভাবেই দেখা হোক, ধুলো আছে কারণ কিছু একটা দৌড়েছে। দুই মতের মধ্যে এ প্রবন্ধ কোনোটি বেছে নেয় না। প্রত্যেক তাফসীরকারের মত তাঁর নামেই থাকুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dust, Soil or a Road",
+          "bn": "ধুলো, মাটি নাকি পথ"
+        },
+        "p": [
+          {
+            "en": "What is naq'? For almost every authority in these texts it is dust. At-Tabari reports through Waki' that 'Ata' and Ibn Zayd said: an-naq' is dust. Al-Qurtubi, al-Baghawi, as-Sa'di, the Muyassar and Ibn Kathir gloss it the same way. At-Tabari adds one more gloss with the words it is said: it is soil, turab. Several of the early reports he collects use that word too, saying that the runners raised the soil with their hooves.",
+            "bn": "নাক' জিনিসটা কী? এসব পাঠে প্রায় সবার কাছে এর অর্থ ধুলো। তাবারী ওয়াকী'র সূত্রে বর্ণনা করেন, আতা আর ইবন যায়দ বলেছেন: নাক' মানে ধুলো। কুরতুবী, বাগাভী, সা'দী, মুয়াসসার আর ইবন কাসীরও একই অর্থ করেন। তাবারী 'বলা হয়' কথাটি দিয়ে আরেকটি অর্থ যোগ করেন: এ হলো মাটি, তুরাব। তাঁর সংগ্রহ করা আগের যুগের কয়েকটি বর্ণনাতেও এ শব্দ এসেছে, যেখানে বলা হয়েছে দৌড়বিদেরা ক্ষুর দিয়ে মাটি উড়িয়েছে।"
+          },
+          {
+            "en": "Two further readings tie the word to a particular stretch of ground. Al-Qurtubi reports from Muhammad ibn Ka'b al-Qurazi that an-naq' is what lies between Muzdalifah and Mina, a reading that fits the view of the runners as the camels of Hajj. He then records that it is said to be the road of the valley, and comments himself: perhaps this goes back to the dust raised from this place. On that comment, the road reading need not depart from the common reading.",
+            "bn": "আরও দুটি ব্যাখ্যা শব্দটিকে নির্দিষ্ট এক টুকরো জমির সঙ্গে জুড়ে দেয়। কুরতুবী মুহাম্মাদ ইবন কা'ব আল-কুরাযী থেকে বর্ণনা করেন, নাক' হলো মুযদালিফা থেকে মিনা পর্যন্ত মাঝের জায়গা। দৌড়বিদদের হজের উট ধরার মতের সঙ্গে এ ব্যাখ্যা খাপ খায়। এরপর তিনি আনেন, বলা হয়, এটি উপত্যকার পথ। সঙ্গে নিজের মন্তব্য: হয়তো এর মূলেও সে ধুলোই, যা এ জায়গা থেকে ওড়ে। এ মন্তব্য মানলে পথের ব্যাখ্যা সাধারণ অর্থ থেকে খুব দূরে সরে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Many Uses",
+          "bn": "এক শব্দের বহু ব্যবহার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also opens the dictionary. Citing as-Sihah, he gives naq' as dust, with the plural niqa'. The same word, as-Sihah says, names a place where water is held back, and likewise what collects of it in a well, and al-Qurtubi notes that it occurs in this sense in a narration about a well's water. He gives that narration no chain or grading, and no tafsir here attaches it to this verse. Naq' is also land of pure clay in which water pools.",
+            "bn": "কুরতুবী অভিধানও খুলে দেখান। আস-সিহাহ থেকে তিনি আনেন, নাক' মানে ধুলো, বহুবচন নিকা'। আস-সিহাহ বলে, একই শব্দে বোঝায় এমন জায়গা যেখানে পানি আটকে থাকে, তেমনি কূপে জমে থাকা পানিও। কুরতুবী জানান, কূপের পানি নিয়ে একটি বর্ণনায় শব্দটি এ অর্থে এসেছে। সে বর্ণনার কোনো সনদ বা মান তিনি উল্লেখ করেননি, আর এখানকার কোনো তাফসীর তাকে এ আয়াতের সঙ্গে জোড়েনি। নাক' বলতে আরও বোঝায় খাঁটি এঁটেল মাটির জমি, যেখানে পানি জমে থাকে।"
+          },
+          {
+            "en": "Then al-Qurtubi adds, in his own voice, that naq' can also mean raising the voice. He cites a saying of 'Umar about the women who gathered to weep for Khalid ibn al-Walid, in which the word naq' is paired with laqlaqah. Abu 'Ubayd, as al-Qurtubi reports him, took naq' there to mean raising the voice, called this the view of most scholars, and cited a line of Labid in which a cry yanqa', rises, to rally men for war.",
+            "bn": "এরপর কুরতুবী নিজের কথা হিসেবে যোগ করেন, নাক' মানে আওয়াজ উঁচু করাও হতে পারে। প্রমাণ হিসেবে তিনি আনেন উমার (রাঃ)-এর একটি কথা। খালিদ ইবন ওয়ালীদ (রাঃ)-এর জন্য নারীরা একত্র হয়ে কাঁদছিলেন, সে প্রসঙ্গে উমার (রাঃ) নাক' শব্দটি লাকলাকা শব্দের পাশাপাশি বলেছিলেন। কুরতুবীর বর্ণনায়, আবু উবাইদ সেখানে নাক' মানে করেছেন আওয়াজ উঁচু করা। তাঁর মতে বেশির ভাগ আলিমের মত এটাই। প্রমাণ হিসেবে তিনি লাবীদের একটি পঙ্‌ক্তি আনেন, যেখানে চিৎকার ইয়ানকা', অর্থাৎ উঁচু হয়, আর লোকেরা যুদ্ধের জন্য জড়ো হয়।"
+          },
+          {
+            "en": "Others read 'Umar's word differently, and al-Qurtubi lists them. Al-Kisa'i took naq' there as the preparing of food at a gathering of mourning; Abu 'Ubayd replied that this mixes it up with naqi'ah, which other scholars define as food prepared on returning from a journey. Some said it meant putting dust on the head, others tearing the collars of garments; the discussion al-Qurtubi relays doubts both. This article keeps to the word and draws no ruling about mourning from it.",
+            "bn": "উমার (রাঃ)-এর শব্দটিকে অন্যরা অন্যভাবে বুঝেছেন, কুরতুবী তাঁদের মতও তুলে ধরেন। কিসাঈর মতে সেখানে নাক' মানে শোকের মজলিসে খাবার তৈরি। আবু উবাইদ জবাব দেন, এতে শব্দটিকে নাকী'আর সঙ্গে গুলিয়ে ফেলা হয়েছে। অন্য আলিমদের কাছে নাকী'আ হলো সফর থেকে ফেরার পর তৈরি খাবার। কেউ বলেছেন, এর মানে মাথায় ধুলো দেওয়া। কেউ বলেছেন, জামার গলা ছিঁড়ে ফেলা। কুরতুবী যে আলোচনা আনেন, তাতে দুটি মতকেই সন্দেহের চোখে দেখা হয়েছে। এ প্রবন্ধ শব্দের অর্থেই থামে, শোক নিয়ে কোনো বিধান টানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hooves on the Valley Floor",
+          "bn": "উপত্যকার মাটিতে ক্ষুরের আঘাত"
+        },
+        "p": [
+          {
+            "en": "Who raises the dust? The verse says only they, a plural verb that carries on from the runners of 100:1. Mujahid, at-Tabari reports, said: the horses. 'Ikrimah, in a report, said: they raised the dust, meaning the horses, and when asked about the verse on another occasion: they raised the soil with their hooves. Qatadah, in two of at-Tabari's chains, said: they raised with their hooves the naq' of the soil, and in a third: they raised thereby dust.",
+            "bn": "ধুলো ওড়ায় কারা? আয়াত শুধু বলে, তারা। বহুবচনের ক্রিয়াটি ১০০:১ আয়াতের দৌড়বিদদের কথাই টেনে আনে। তাবারীর বর্ণনায় মুজাহিদ বলেছেন: ঘোড়াগুলো। ইকরিমা এক বর্ণনায় বলেছেন: তারা ধুলো উড়িয়েছে, মানে ঘোড়াগুলো। আরেকবার আয়াতটি সম্পর্কে জিজ্ঞেস করা হলে বলেছেন: তারা ক্ষুর দিয়ে মাটি উড়িয়েছে। তাবারীর দুটি সনদে কাতাদা বলেছেন: তারা ক্ষুর দিয়ে মাটির নাক' উড়িয়েছে। তৃতীয় সনদে তাঁর কথা: তারা তাতে ধুলো উড়িয়েছে।"
+          },
+          {
+            "en": "Two reports in at-Tabari name no horses. From 'Abdullah, that is Ibn Mas'ud, through Ibrahim: when they travel, they raise the soil. And from 'Ali, through Sa'id ibn Jubayr from Ibn 'Abbas, who said that 'Ali told him al-'adiyat dabha run from 'Arafah to Muzdalifah and from Muzdalifah to Mina: fa-atharna bihi naq'a is the ground when they tread it with their pads and their hooves. In 'Ali's reading the dust rises under the pilgrims' mounts moving between the stations of Hajj.",
+            "bn": "তাবারীর দুটি বর্ণনায় ঘোড়ার নাম নেই। ইবরাহীমের সূত্রে আবদুল্লাহ, অর্থাৎ ইবন মাসঊদ (রাঃ) বলেছেন: তারা যখন চলে, মাটি উড়িয়ে দেয়। আর সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ) জানান, আলী (রাঃ) তাঁকে বলেছিলেন, আল-আদিয়াতু দাবহা হলো আরাফা থেকে মুযদালিফা আর মুযদালিফা থেকে মিনার দৌড়। আর ফা-আসারনা বিহী নাক'আ মানে সেই মাটি, যা তারা পায়ের তলা আর ক্ষুর দিয়ে মাড়িয়ে যায়। আলী (রাঃ)-এর ব্যাখ্যায় তাই ধুলো ওঠে হজের স্থানগুলোর মাঝে চলা হাজীদের বাহনের নিচ থেকে।"
+          },
+          {
+            "en": "That dispute, horses or the camels of Hajj, together with 'Ali's objection from Badr, is told in full in the article on 100:2, which also records al-Qurtubi's report of Ibn 'Abbas arguing from this very verse. It is not retold here. Al-Qurtubi's own gloss pictures horses, and he supports it with a line of verse by 'Abdullah ibn Rawahah that speaks of seeing them raise an-naq' from the two sides of Kada'.",
+            "bn": "ঘোড়া নাকি হজের উট, এ বিতর্ক আর বদরের কথা তুলে আলী (রাঃ)-এর আপত্তির পুরো কাহিনি আছে ১০০:২ আয়াতের প্রবন্ধে। ইবন আব্বাস (রাঃ) যে এই আয়াত দিয়েই যুক্তি দিয়েছিলেন, কুরতুবীর সে বর্ণনাও সেখানে আছে। তাই এখানে আবার বলা হচ্ছে না। কুরতুবীর নিজের ব্যাখ্যায় ঘোড়ার ছবি। এর সমর্থনে তিনি আবদুল্লাহ ইবন রাওয়াহা (রাঃ)-এর একটি পঙ্‌ক্তি আনেন, যেখানে কাদা'-র দুই পাশ থেকে তাদের নাক' ওড়াতে দেখার কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stirring Up or Leaving Traces",
+          "bn": "নাড়া দেওয়া, নাকি চিহ্ন রাখা"
+        },
+        "p": [
+          {
+            "en": "The verb has its own point to make. Read as the text has it, atharna comes from athara, al-Qurtubi says, which is used when something is moved or stirred, and he points to 30:9, where earlier peoples wa-atharu al-ard, stirred up the earth, and cultivated it more than those who came after them. Al-Baghawi's and the Muyassar's glosses use a close verb, hayyajna, they roused it, which carries the same sense of disturbing what had settled.",
+            "bn": "ক্রিয়াটিরও নিজস্ব কথা আছে। প্রচলিত পাঠে আসারনা এসেছে আসারা থেকে। কুরতুবী বলেন, কোনো কিছু নাড়ানো বা আলোড়িত করা বোঝাতে এ ক্রিয়া ব্যবহার হয়। তিনি দেখান ৩০:৯ আয়াত, যেখানে আগের জাতিগুলো ওয়া আসারুল আরদ, জমিন চষে আলোড়িত করেছিল, আর পরের লোকদের চেয়ে বেশি আবাদ করেছিল। বাগাভী আর মুয়াসসারের ব্যাখ্যায় কাছাকাছি আরেকটি ক্রিয়া, হাইয়াজনা, তারা জাগিয়ে তুলল। থিতিয়ে থাকা কিছুকে নাড়িয়ে দেওয়ার অর্থ তাতেও আছে।"
+          },
+          {
+            "en": "Al-Qurtubi also records a variant reading. Abu Haywah read fa-aththarna, with the middle consonant doubled. On that reading, al-Qurtubi explains, the meaning is that they showed the traces of that, athar being the word for traces. Those who read it without the doubling take it from athara, to stir. The two readings give two sides of the same moment, dust lifted into the air and traces left to be seen, and both keep the runners' passage visible after they have gone.",
+            "bn": "কুরতুবী একটি ভিন্ন কিরাআতও উল্লেখ করেন। আবু হাইওয়া পড়েছেন ফা-আসসারনা, মাঝের বর্ণে তাশদীদ দিয়ে। কুরতুবীর ব্যাখ্যায়, এ পাঠে অর্থ দাঁড়ায়: তারা তার চিহ্ন দেখিয়ে দিল। আসার শব্দের অর্থই চিহ্ন। আর যাঁরা তাশদীদ ছাড়া পড়েন, তাঁরা একে নেন আসারা থেকে, যার অর্থ নাড়া দেওয়া। দুই পাঠে একই মুহূর্তের দুটি দিক ধরা পড়ে। একদিকে বাতাসে ওঠা ধুলো, অন্যদিকে চোখে পড়ার মতো চিহ্ন। দুটিই দৌড়বিদেরা চলে যাওয়ার পরও তাদের যাওয়ার কথা জানিয়ে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Our Running Leaves Behind",
+          "bn": "আমাদের দৌড় পেছনে কী রাখে"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs consulted for this verse attaches a Prophetic hadith to it, and the one narration in al-Qurtubi's word-study concerns the word, not the verse. What the commentators give instead is the verse's place in a chain. Ibn Kathir's English abridgement calls 100:6, man is ungrateful to his Lord, the subject of what is sworn about. The dust of 100:4 is one of the images sworn by before that verdict, and the surah later turns, in 100:9, to the day the graves are overturned.",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি। কুরতুবীর শব্দ-আলোচনায় যে একটি বর্ণনা এসেছে, তা শব্দ নিয়ে, আয়াত নিয়ে নয়। তাফসীরকারেরা বরং দেখান, শপথের শিকলে আয়াতটির জায়গা কোথায়। ইবন কাসীরের ইংরেজি সংক্ষেপে ১০০:৬ আয়াত, মানুষ তার রবের প্রতি বড়ই অকৃতজ্ঞ, হলো শপথের মূল বক্তব্য। ১০০:৪ আয়াতের ধুলো সে রায়ের আগে শপথে আনা ছবিগুলোর একটি। পরে ১০০:৯ আয়াতে সূরা চলে যায় সেই দিনের দিকে, যেদিন কবর উল্টে দেওয়া হবে।"
+          },
+          {
+            "en": "Whatever the runners are, their dust is the trace of strength spent towards a goal: horses carrying riders in most of the reports here, or the mounts carrying pilgrims between the stations of Hajj in 'Ali's. A person also runs, at work, in an argument, in the love of wealth that 100:8 calls intense, and something always rises behind the run. The question the verse leaves with its reader is whether that dust will show strength spent in thanks to the Giver of that strength.",
+            "bn": "দৌড়বিদেরা যা-ই হোক, তাদের ধুলো কোনো লক্ষ্যের দিকে খরচ হওয়া শক্তির চিহ্ন। এখানকার বেশির ভাগ বর্ণনায় তারা আরোহী বয়ে নেওয়া ঘোড়া, আলী (রাঃ)-এর ব্যাখ্যায় হজের স্থানগুলোর মাঝে হাজী বয়ে নেওয়া বাহন। মানুষও দৌড়ায়: কাজে, তর্কে, আর সম্পদের সেই ভালোবাসায়, যাকে ১০০:৮ আয়াত বলে প্রবল। প্রতিটি দৌড়ের পেছনে কিছু না কিছু ওড়েই। আয়াত পাঠকের হাতে প্রশ্নটা রেখে যায়: সে ধুলো কি দেখাবে, শক্তিদাতার শোকর আদায়ে শক্তি খরচ হয়েছে?"
+          }
+        ]
+      }
+    ]
+  },
   "100:6": {
     "sections": [
       {
