@@ -40545,6 +40545,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Woe opens on something slight: give every measure in full, in trade, in work and in prayer, even where the shortfall is too small for anyone to notice.",
     "lessonBn": "দুর্ভোগের কথা শুরু হয় সামান্য জিনিস দিয়ে। লেনদেনে, কাজে, নামাজে প্রতিটি মাপ পুরো দিন, কমতিটা কারও চোখে পড়ার মতো না হলেও।"
+  },
+  "85:8": {
+    "reflectionEn": "Nine Arabic words name the one charge the persecutors at the trench held against the believers: that they believed in Allah, the Mighty, the Praiseworthy. Nothing else is listed. No theft, no plot, no harm done to anyone. What was counted against them is the very trait they are praised for, and the two names that close the verse tell who that faith was placed in: One whom no one overcomes, praised in all He does, even when the reason for what He decrees is hidden from us. The verse describes a people of the past and licenses nothing against anyone living. It turns my eyes inward. If faith were the one thing people saw in me, would they see it?",
+    "reflectionBn": "নয়টি আরবি শব্দে গর্তওয়ালাদের একটিমাত্র অভিযোগের কথা: মুমিনরা মহাপরাক্রান্ত, প্রশংসিত আল্লাহর উপর ঈমান এনেছিল। তালিকায় আর কিছু নেই। চুরি নেই, ষড়যন্ত্র নেই, কারও ক্ষতি করার কথাও নেই। যে গুণের জন্য তাঁরা প্রশংসা পাওয়ার যোগ্য, সেটাই তাঁদের বিরুদ্ধে গোনা হলো। আয়াতের শেষে আল্লাহর দুটি নাম জানিয়ে দেয়, সেই ঈমান কার উপর ছিল। তাঁকে কেউ হারাতে পারে না, তিনি তাঁর সব কাজে প্রশংসিত, তাঁর ফয়সালার কারণ আমাদের চোখে আড়াল থাকলেও। আয়াতটি অতীতের এক দলের কথা বলে, আজকের কোনো মানুষের বিরুদ্ধে কিছুর অনুমতি দেয় না। বরং চোখটা ফেরায় নিজের দিকে। মানুষ যদি আমার মধ্যে একটাই জিনিস দেখত, সেটা কি ঈমান হতো?",
+    "pointsEn": [
+      "If someone who knows me well listed what marks my life, would faith be on the list, or would they have to search for it?",
+      "Which part of my practice do I keep out of sight only because someone might hold it against me?",
+      "When a hardship comes whose reason I cannot see, do I still call Allah the Praiseworthy, in my words and in my heart?",
+      "When I hear a person's good trait turned into a complaint against them, do I correct it or let it pass?",
+      "What do I resent in others that, looked at honestly, is something they deserve praise for?"
+    ],
+    "pointsBn": [
+      "যে আমাকে ভালো করে চেনে, সে যদি আমার জীবনের পরিচয়গুলো লিখতে বসে, তালিকায় কি ঈমান থাকবে, নাকি তাকে খুঁজে বের করতে হবে?",
+      "আমার কোন আমলটা আমি লুকিয়ে রাখি শুধু এই ভয়ে যে কেউ সেটা নিয়ে আমাকে দোষ দেবে?",
+      "যে বিপদের কারণ আমি দেখতে পাই না, সে বিপদে কি আমি মুখে আর মনে আল্লাহকে তখনও প্রশংসিত বলে মানি?",
+      "কারও ভালো গুণকে যখন তার বিরুদ্ধে অভিযোগ বানানো হয়, আমি কি সেটা শুধরে দিই, নাকি চুপ করে থাকি?",
+      "অন্যের কোন জিনিস আমার গায়ে লাগে, যা খোলা চোখে দেখলে আসলে তার প্রশংসার যোগ্য?"
+    ],
+    "lessonEn": "The believers' only charge was their faith, and Allah stays the Mighty, the Praiseworthy even when His reasons are hidden; hold to faith without shame.",
+    "lessonBn": "মুমিনদের বিরুদ্ধে একমাত্র অভিযোগ ছিল তাঁদের ঈমান। আল্লাহর ফয়সালার কারণ আড়ালে থাকলেও তিনি মহাপরাক্রান্ত ও প্রশংসিত। তাই লজ্জা না করে ঈমান আঁকড়ে থাকুন।"
   }
 };
 

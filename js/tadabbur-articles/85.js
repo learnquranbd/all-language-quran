@@ -307,6 +307,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "85:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words, Four, Then Two",
+          "bn": "তিন শব্দ, চার শব্দ, তারপর দুই"
+        },
+        "p": [
+          {
+            "en": "Wa-ma naqamu minhum illa an yu'minu bi-llahi al-'azizi al-hamid: and they resented nothing in them except that they believed in Allah, the Mighty, the Praiseworthy. The verse is nine Arabic words, and they fall into three steps. Three words state a grievance, wa-ma naqamu minhum, only to deny it: they held nothing against them. Four words give the single exception, illa an yu'minu bi-llah, except that they believed in Allah. The last two are names of Allah, al-'Aziz and al-Hamid, and they describe the One in whom that faith was placed.",
+            "bn": "ওয়া মা নাকামূ মিনহুম ইল্লা আঁই ইউ'মিনূ বিল্লাহিল আযীযিল হামীদ: তারা তাদের কোনো কিছুতেই আপত্তি তোলেনি, শুধু এটুকু ছাড়া যে তারা মহাপরাক্রান্ত, প্রশংসিত আল্লাহর উপর ঈমান এনেছিল। আয়াতটি নয়টি আরবি শব্দের, আর শব্দগুলো তিন ধাপে সাজানো। প্রথম তিনটি শব্দ, ওয়া মা নাকামূ মিনহুম, একটা অভিযোগের কথা তোলে, তাও কেবল অস্বীকার করার জন্য: তাদের বিরুদ্ধে কিছুই ছিল না। পরের চারটি শব্দে একমাত্র ব্যতিক্রম, ইল্লা আঁই ইউ'মিনূ বিল্লাহ: তারা আল্লাহর উপর ঈমান এনেছিল। শেষের দুই শব্দ আল্লাহর দুটি নাম, আল-আযীয ও আল-হামীদ। সেই ঈমান যাঁর উপর, নাম দুটি তাঁরই পরিচয় দেয়।"
+          },
+          {
+            "en": "The verse sits inside the passage on the companions of the trench. Verse 85:4 curses them; 85:5 to 85:7 show the fire, the persecutors seated at its edge, and their watching of what they did to the believers; 85:8 gives their motive. The sentence does not end here. Verse 85:9 completes it with a clause about the same Allah: alladhi lahu mulku as-samawati wa-l-ard, to whom belongs the dominion of the heavens and the earth, and Allah is witness over all things. The story of the trench belongs to the entry on 85:4 and is not retold here.",
+            "bn": "আয়াতটি গর্তওয়ালাদের আলোচনার ভেতরে। ৮৫:৪ আয়াতে তাদের উপর লানত। ৮৫:৫ থেকে ৮৫:৭ আয়াতে আগুন, তার কিনারায় বসে থাকা নির্যাতনকারীরা, আর মুমিনদের সঙ্গে তারা যা করছিল তা চেয়ে চেয়ে দেখা। ৮৫:৮ আয়াত জানায় তাদের আসল উদ্দেশ্য। বাক্যটা এখানেই শেষ হয় না। ৮৫:৯ আয়াত সেই আল্লাহর পরিচয় দিয়ে বাক্যটা পূর্ণ করে: আল্লাযী লাহূ মুলকুস সামাওয়াতি ওয়াল আরদ, আসমান ও জমিনের রাজত্ব যাঁর, আর আল্লাহ সব কিছুর সাক্ষী। গর্তের কাহিনি ৮৫:৪ আয়াতের আলোচনায় আছে, এখানে তা আবার বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Disliked, Faulted, Denounced",
+          "bn": "অপছন্দ, নিন্দা, অভিযোগ"
+        },
+        "p": [
+          {
+            "en": "What does naqamu mean? Al-Baghawi gathers four glosses, each a little different. From Ibn 'Abbas: ma karihu minhum, they disliked nothing in them. From Muqatil: ma 'abu minhum, they found nothing in them to reproach. Then, under the words it was said: ma 'alimu fihim 'ayban, they knew of no defect in them. Last, from az-Zajjaj: ma ankaru 'alayhim dhanban illa imanahum bi-llah, they denounced no sin of theirs except their faith in Allah. The glosses move from a feeling, to a reproach, to knowledge, to an accusation.",
+            "bn": "নাকামূ শব্দের অর্থ কী? বাগাভী চারটি ব্যাখ্যা জড়ো করেছেন, প্রতিটি একটু আলাদা। ইবন আব্বাস (রাঃ) থেকে: মা কারিহূ মিনহুম, তাদের কোনো কিছুই তারা অপছন্দ করেনি। মুকাতিল থেকে: মা আবূ মিনহুম, তাদের মধ্যে নিন্দা করার মতো কিছু পায়নি। তারপর 'বলা হয়েছে' বলে আরেকটি: মা আলিমূ ফীহিম আইবান, তাদের মধ্যে কোনো খুঁত তারা জানত না। শেষে যাজ্জাজ থেকে: মা আনকারূ আলাইহিম যাম্বান ইল্লা ঈমানাহুম বিল্লাহ, আল্লাহর উপর ঈমান ছাড়া তাদের আর কোনো গুনাহকে তারা দোষ বলে ধরেনি। ব্যাখ্যাগুলো এগোয় মনের অপছন্দ থেকে নিন্দায়, নিন্দা থেকে জানায়, জানা থেকে অভিযোগে।"
+          },
+          {
+            "en": "Ibn Kathir's paraphrase stands close to az-Zajjaj's: they had no sin in their eyes except their faith in Allah. At-Tabari spells it out at more length. These disbelievers, who tried the believing men and women with fire, found nothing in them to hold against them, and did what they did to them for no cause, except that they believed in Allah. The Muyassar frames it as punishment without grounds: they did not seize them with this severe punishment for anything except that they were believers in Allah.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা যাজ্জাজের কাছাকাছি: তাদের চোখে মুমিনদের একটাই গুনাহ ছিল, আল্লাহর উপর ঈমান। তাবারী কথাটা আরেকটু খুলে বলেন। যে কাফিররা মুমিন নারী-পুরুষকে আগুনে ফেলে পরীক্ষায় ফেলেছিল, তারা মুমিনদের মধ্যে ধরার মতো কিছুই পায়নি। যা করেছে, কোনো কারণ ছাড়াই করেছে, শুধু এ জন্য যে তাঁরা আল্লাহর উপর ঈমান এনেছিলেন। মুয়াসসার একে দেখে বিনা অপরাধের শাস্তি হিসেবে: এমন কঠিন শাস্তি তারা তাঁদের দিয়েছিল আর কোনো কারণে নয়, শুধু তাঁরা আল্লাহর উপর ঈমানদার ছিলেন বলে।"
+          },
+          {
+            "en": "Read together, the commentators agree on the shape even where their words differ. A grievance is named only to be emptied. Each gloss uses a word that in ordinary life would point to a real wrong: dislike, reproach, defect, sin. Each is then answered by the same exception. Nothing in the texts consulted here gives the persecutors any other reason, and none of the commentators suggests one. The verse leaves faith standing alone as the charge, and the rest of the sentence turns to the One in whom it was placed.",
+            "bn": "একসঙ্গে পড়লে দেখা যায়, শব্দ আলাদা হলেও তাফসীরকারদের কথার কাঠামো এক। অভিযোগের কথা তোলা হয় কেবল তাকে ফাঁপা প্রমাণ করতে। প্রতিটি ব্যাখ্যায় এমন একটা শব্দ আছে যা সাধারণ জীবনে সত্যিকারের অন্যায় বোঝায়: অপছন্দ, নিন্দা, খুঁত, গুনাহ। আর প্রতিটির জবাব একই ব্যতিক্রম। এখানে দেখা কোনো তাফসীরে নির্যাতনকারীদের অন্য কোনো কারণ নেই, কোনো তাফসীরকার তেমন কিছু অনুমানও করেননি। আয়াত ঈমানকেই একমাত্র অভিযোগ হিসেবে দাঁড় করিয়ে রাখে। বাক্যের বাকিটা ফেরে তাঁর দিকে, যাঁর উপর সেই ঈমান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Kasra From Abu Haywa",
+          "bn": "আবু হাইওয়ার যের"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens his comment with a reading. Abu Haywa read naqimu, with a kasra on the qaf, where the common reading has naqamu, with a fatha. Al-Qurtubi's judgement is short: the eloquent form is the fatha. He adds that the word was already discussed in Bara'a, the surah also called at-Tawba, and leaves the fuller treatment there. This article goes no further than he does here. It records the variant, his preference and his pointer back to Bara'a, and draws nothing from the difference.",
+            "bn": "কুরতুবী তাঁর আলোচনা শুরু করেন এক কিরাআত দিয়ে। প্রচলিত পাঠ নাকামূ, কাফে যবর দিয়ে। আবু হাইওয়া পড়েছেন নাকিমূ, কাফে যের দিয়ে। কুরতুবীর রায় ছোট: বিশুদ্ধ ও প্রাঞ্জল রূপ হলো যবর। তিনি আরও জানান, শব্দটি নিয়ে কথা আগেই হয়েছে সূরা বারাআয়, যার আরেক নাম সূরা তাওবা। বিস্তারিত আলোচনা তিনি সেখানেই রেখে দেন। এ লেখা এখানে তাঁর চেয়ে এক পা-ও বেশি এগোয় না। ভিন্ন পাঠ, তাঁর পছন্দ আর সূরা বারাআর দিকে তাঁর ইঙ্গিত, এটুকুই উল্লেখ করা হলো। পার্থক্য থেকে কোনো সিদ্ধান্ত টানা হলো না।"
+          },
+          {
+            "en": "Al-Qurtubi also names the parties. In his gloss the ones who resented are the king and his companions, and the ones resented are those the king burned. That ties the verse to the story of the boy and the king, which the commentators treat at 85:4. At-Tabari names them by their deed rather than by a person: the disbelievers who tried the believers with fire. Ma'arif al-Qur'an, speaking of the passage as a whole, says it curses the infidels who burned the Muslims on account of their faith.",
+            "bn": "কুরতুবী দুই পক্ষের পরিচয়ও দেন। তাঁর ব্যাখ্যায় যারা আপত্তি তুলেছিল তারা রাজা ও তার সঙ্গীরা, আর যাদের বিরুদ্ধে আপত্তি, তাঁরা সেই লোকেরা যাঁদের রাজা আগুনে পুড়িয়েছিল। এতে আয়াতটি বালক ও রাজার কাহিনির সঙ্গে জুড়ে যায়, যা তাফসীরকারেরা ৮৫:৪ আয়াতে আলোচনা করেন। তাবারী কোনো ব্যক্তির নাম না নিয়ে তাদের চেনান কাজ দিয়ে: যে কাফিররা আগুন দিয়ে মুমিনদের পরীক্ষায় ফেলেছিল। মাআরিফুল কুরআন পুরো অংশটির কথা বলতে গিয়ে জানায়, এখানে লানত সেই কাফিরদের উপর যারা মুসলিমদের শুধু তাঁদের ঈমানের কারণে পুড়িয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Charge That Was Praise",
+          "bn": "যে অভিযোগ আসলে প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "The exception uses a verb, an yu'minu, that they believe, in the imperfect, where a reader might expect a noun. At-Tabari explains why. The meaning, he says, is illa imanahum bi-llah, except their faith in Allah, and the verb sits well in its place because faith was for them a sifa, a standing attribute. On his reading the grievance was not one act of believing on one day but what they were. Al-Qurtubi glosses the verb more plainly: illa an yusaddiqu, except that they affirmed the truth.",
+            "bn": "ব্যতিক্রমের অংশে আছে একটি ক্রিয়া, আঁই ইউ'মিনূ, যে তারা ঈমান আনে। ক্রিয়াটি অসমাপ্ত কালের, যেখানে পাঠক হয়তো একটি বিশেষ্য আশা করতেন। তাবারী এর কারণ বলেন। তাঁর মতে অর্থ হলো ইল্লা ঈমানাহুম বিল্লাহ, আল্লাহর উপর তাঁদের ঈমান ছাড়া। ক্রিয়াটি এখানে মানানসই, কারণ ঈমান ছিল তাঁদের সিফাত, স্থায়ী গুণ। তাঁর পাঠে অভিযোগটা কোনো এক দিনের এক বারের ঈমান আনা নিয়ে নয়, তাঁরা যা ছিলেন তা নিয়ে। কুরতুবী ক্রিয়াটির সাদামাটা ব্যাখ্যা দেন: ইল্লা আঁই ইউসাদ্দিকূ, শুধু এটুকু যে তাঁরা সত্যকে সত্য বলে মেনেছিলেন।"
+          },
+          {
+            "en": "As-Sa'di reads the passage as a picture of tyranny. Of the persecutors in 85:5 to 85:7 he says this is among the greatest arrogance and hardness of heart there can be. They joined disbelief in Allah's signs and stubborn opposition to them with war on the people who held to them, tormented them with a punishment at which hearts split, and were present when they were thrown in. Then, in the same sentence, he turns to this verse and to the one thing the persecutors held against them.",
+            "bn": "সা'দী পুরো অংশটিকে দেখেন জুলুমের এক ছবি হিসেবে। ৮৫:৫ থেকে ৮৫:৭ আয়াতের নির্যাতনকারীদের সম্পর্কে তিনি বলেন, অহংকার আর হৃদয়ের কাঠিন্যের এর চেয়ে বড় নমুনা খুব কমই হয়। তারা আল্লাহর আয়াত অস্বীকার করেছে, জেদ ধরে তার বিরোধিতা করেছে। যাঁরা সেই আয়াত আঁকড়ে ধরেছিলেন, তাঁদের বিরুদ্ধে লড়েছে। এমন শাস্তি দিয়েছে যাতে হৃদয় ফেটে যায়। আর তাঁদের আগুনে ফেলার সময় নিজেরা উপস্থিত থেকেছে। তারপর একই বাক্যে তিনি এ আয়াতে আসেন, নির্যাতনকারীদের সেই একমাত্র অভিযোগের কথায়।"
+          },
+          {
+            "en": "In as-Sa'di's words, they resented in the believers nothing but a trait for which they are praised, and in which their happiness lies: that they believed in Allah, the Mighty, the Praiseworthy. The point is quiet but sharp. The one thing counted against them is the very thing they are praised for, and the very thing on which their happiness rests. Read honestly, the persecutors' charge sheet is a tribute, and the verse lets it stand that way, without a word of defence for the accused.",
+            "bn": "সা'দীর ভাষায়, তারা মুমিনদের মধ্যে এমন একটি গুণ ছাড়া আর কিছুতে আপত্তি তোলেনি, যে গুণের জন্য তাঁরা প্রশংসা পান এবং যার মধ্যেই তাঁদের সৌভাগ্য: তাঁরা মহাপরাক্রান্ত, প্রশংসিত আল্লাহর উপর ঈমান এনেছিলেন। কথাটা শান্ত, কিন্তু ধারালো। যে জিনিসটি তাঁদের বিরুদ্ধে গোনা হলো, ঠিক সেটার জন্যই তাঁরা প্রশংসিত, সেটার উপরই তাঁদের সৌভাগ্য দাঁড়িয়ে। নির্যাতনকারীদের অভিযোগনামা সৎভাবে পড়লে তা আসলে প্রশংসাপত্র। আয়াতটিও তাকে সেভাবেই রেখে দেয়, অভিযুক্তদের পক্ষে আলাদা কোনো সাফাই না দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mighty and Praised, Five Ways",
+          "bn": "পরাক্রান্ত ও প্রশংসিত: পাঁচ ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The verse closes on two names, al-'Aziz and al-Hamid, and each commentator glosses them in his own way. At-Tabari reads al-'Aziz as the One severe in His retribution on whomever He takes retribution from, and al-Hamid as the One praised for His goodness to His creation. Al-Qurtubi has al-'Aziz as al-ghalib al-mani', the overpowering and unassailable, and al-Hamid as the One praised in every state. The two glosses of al-'Aziz differ in emphasis: one looks to retribution, the other to power that cannot be breached.",
+            "bn": "আয়াত শেষ হয় দুটি নামে, আল-আযীয ও আল-হামীদ। প্রত্যেক তাফসীরকার নিজের মতো করে এর ব্যাখ্যা দেন। তাবারীর কাছে আল-আযীয তিনি, যিনি যার থেকে প্রতিশোধ নেন তার উপর কঠোর। আর আল-হামীদ তিনি, সৃষ্টির প্রতি অনুগ্রহের জন্য যাঁর প্রশংসা করা হয়। কুরতুবীর কাছে আল-আযীয মানে আল-গালিব আল-মানী', সবার উপর বিজয়ী, যাঁর নাগাল কেউ পায় না। আর আল-হামীদ তিনি, সব অবস্থায় যিনি প্রশংসিত। আল-আযীযের এই দুই ব্যাখ্যার ঝোঁক আলাদা: একটির চোখ প্রতিশোধে, অন্যটির চোখ এমন শক্তিতে যা কেউ ভাঙতে পারে না।"
+          },
+          {
+            "en": "Ibn Kathir gives al-'Aziz a sense that fits the scene: the One who lets no one be wronged who takes refuge in His unassailable side. He calls al-Hamid the One praised in all His acts, words, law and decree. As-Sa'di takes al-'Aziz as the One whose might has overpowered all things, and al-Hamid as praised in His words, attributes and acts. The Muyassar is closest to al-Qurtubi: the Mighty who is not overcome, praised in His words, acts and attributes. That makes five readings of the same two names.",
+            "bn": "ইবন কাসীর আল-আযীযের এমন এক অর্থ দেন যা দৃশ্যটির সঙ্গে মেলে: যে তাঁর দুর্ভেদ্য আশ্রয়ে আশ্রয় নেয়, তাঁর কাছে তার উপর জুলুম হতে দেওয়া হয় না। আল-হামীদকে তিনি বলেন সেই সত্তা, যিনি তাঁর সব কাজ, কথা, বিধান ও তাকদীরে প্রশংসিত। সা'দীর কাছে আল-আযীয তিনি, যাঁর ইজ্জত ও শক্তি সব কিছুকে বশ করেছে। আর আল-হামীদ তাঁর কথা, গুণ ও কাজে প্রশংসিত। মুয়াসসার কুরতুবীর সবচেয়ে কাছে: এমন পরাক্রান্ত যাঁকে হারানো যায় না, কথা, কাজ ও গুণে প্রশংসিত। একই দুটি নামের এভাবে পাঁচটি ব্যাখ্যা পাওয়া গেল।"
+          },
+          {
+            "en": "The glosses overlap more than they clash, and none is set against another here. Al-'Aziz is read as severity in retribution, as power that cannot be breached, as protection for the one who seeks refuge, and as might over all things. Al-Hamid is praise for goodness to creation, praise in every state, and praise in acts, words, law and decree. Placed straight after a scene of believers burned at a trench, the two names describe the One the believers trusted, and the One their persecutors could not reach.",
+            "bn": "ব্যাখ্যাগুলো একে অন্যের বিরোধী নয়, বরং অনেকটাই একে অন্যের সঙ্গে মিশে যায়। এখানে কোনো একটিকে অন্যটির উপর প্রাধান্য দেওয়া হচ্ছে না। আল-আযীয পড়া হয়েছে প্রতিশোধে কঠোরতা হিসেবে, দুর্ভেদ্য শক্তি হিসেবে, আশ্রয়প্রার্থীর রক্ষাকবচ হিসেবে, আর সব কিছুর উপর ক্ষমতা হিসেবে। আল-হামীদ মানে সৃষ্টির প্রতি অনুগ্রহের জন্য প্রশংসা, সব অবস্থায় প্রশংসা, আর কাজ, কথা, বিধান ও তাকদীরে প্রশংসা। গর্তের পাশে মুমিনদের পুড়িয়ে মারার দৃশ্যের ঠিক পরেই নাম দুটি আসে। মুমিনরা যাঁর উপর ভরসা করেছিলেন, নাম দুটি তাঁর পরিচয়। নির্যাতনকারীরা তাঁর নাগাল কোনোদিন পায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Reason Stays Hidden",
+          "bn": "কারণ যখন আড়ালে থাকে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir adds a sentence that meets the hardest question in the passage directly. Even though Allah decreed for these servants of His what befell them at the hands of those who disbelieved in Him, He is al-'Aziz al-Hamid, even if the reason for that is hidden from many people. He does not say what the reason is, and this article does not try to supply one on his behalf. What he affirms is that the two names stay true when the decree is hard and its purpose unseen.",
+            "bn": "ইবন কাসীর এমন একটি বাক্য যোগ করেন যা এ অংশের সবচেয়ে কঠিন প্রশ্নের মুখোমুখি দাঁড়ায়। আল্লাহ তাঁর এই বান্দাদের জন্য তাকদীরে রেখেছিলেন যে তাঁর অবিশ্বাসীদের হাতে তাঁদের উপর এমন বিপদ নেমে আসবে। তবুও তিনি আল-আযীয, আল-হামীদ, যদিও এর কারণ অনেক মানুষের কাছে গোপন থাকে। কারণটা কী, ইবন কাসীর তা বলেন না। এ লেখাও তাঁর হয়ে কোনো কারণ বানিয়ে দেবে না। তিনি শুধু এটুকু নিশ্চিত করেন: তাকদীর কঠিন হলেও, তার উদ্দেশ্য চোখে না পড়লেও, নাম দুটি সত্যই থাকে।"
+          },
+          {
+            "en": "The next verse, 85:9, carries the sentence on. Ibn Kathir explains it: among His attributes is that He owns the heavens and the earth, what is in them and what is between them, and nothing in them is hidden from Him. The Muyassar says the same in brief: He is witness over everything, and nothing is hidden from Him. One detail sits in the wording itself, though none of the commentators consulted points it out. In 85:7 the persecutors are shuhud, witnesses of what they did; in 85:9 Allah is shahid over all things.",
+            "bn": "পরের আয়াত, ৮৫:৯, বাক্যটাকে সামনে নিয়ে যায়। ইবন কাসীর এর ব্যাখ্যায় বলেন, তাঁর গুণের মধ্যে আছে এই যে আসমান, জমিন, এদের ভেতরে ও মাঝে যা কিছু আছে, সবই তাঁর মালিকানায়, আর এর কোনো কিছুই তাঁর কাছে লুকানো নয়। মুয়াসসার ছোট করে একই কথা বলে: তিনি সব কিছুর সাক্ষী, কিছুই তাঁর কাছে গোপন থাকে না। শব্দচয়নে একটা জিনিস চোখে পড়ে, যদিও এখানে দেখা কোনো তাফসীরকার তা উল্লেখ করেননি। ৮৫:৭ আয়াতে নির্যাতনকারীরা শুহূদ, নিজেদের কাজের দর্শক। আর ৮৫:৯ আয়াতে আল্লাহ সব কিছুর উপর শাহীদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the King Feared",
+          "bn": "রাজা যা ভয় করত"
+        },
+        "p": [
+          {
+            "en": "On this passage Ibn Kathir brings the long narration from Suhayb of the king, the magician, the monk and the boy, recorded by Ahmad, and notes that Muslim also recorded it at the end of his Sahih. It is in Sahih Muslim, number 3005 on quranx.com. The entry on 85:4 summarises it, and it is not retold here. One moment in Muslim's wording bears on this verse. After the boy was killed, the people said, three times: amanna bi-rabbi al-ghulam, we believe in the Lord of the boy.",
+            "bn": "এ অংশে ইবন কাসীর সুহাইব (রাঃ) থেকে রাজা, জাদুকর, পাদ্রি আর বালকের দীর্ঘ বর্ণনাটি আনেন, যা আহমাদ বর্ণনা করেছেন। তিনি জানান, মুসলিমও তাঁর সহীহের শেষ দিকে এটি এনেছেন। quranx.com-এ এটি সহীহ মুসলিমের ৩০০৫ নম্বর হাদীস। ৮৫:৪ আয়াতের আলোচনায় এর সারসংক্ষেপ আছে, এখানে আবার বলা হচ্ছে না। তবে মুসলিমের ভাষ্যের একটি মুহূর্ত এ আয়াতের সঙ্গে সরাসরি যুক্ত। বালক নিহত হওয়ার পর লোকেরা তিনবার বলে উঠল: আমান্না বিরাব্বিল গুলাম, আমরা বালকের রবের উপর ঈমান আনলাম।"
+          },
+          {
+            "en": "Then, in Muslim's wording, the king was told: have you seen what you were guarding against? By Allah, what you feared has come down on you: the people have believed. The ditches followed. The narration does not quote 85:8, but in it the thing the king feared, and the thing he punished, is faith itself. Ibn Kathir also summarises Ibn Ishaq's Sira, which quotes 85:4 to 85:9 as revealed about a different account of a king and his army; that account is set out under 85:4.",
+            "bn": "তারপর মুসলিমের ভাষ্যে রাজাকে বলা হলো: আপনি যা ঠেকাতে চাইছিলেন, দেখলেন তো? আল্লাহর কসম, আপনার সেই ভয়ই আপনার উপর নেমে এসেছে: লোকেরা ঈমান এনেছে। এরপরই গর্ত খোঁড়া হলো। বর্ণনাটি ৮৫:৮ আয়াত উদ্ধৃত করে না। তবে সেখানে রাজা যা ভয় পেয়েছিল আর যার জন্য শাস্তি দিয়েছিল, তা ঈমান নিজেই। ইবন কাসীর ইবন ইসহাকের সীরাতেরও সারকথা দেন। সেখানে ৮৫:৪ থেকে ৮৫:৯ আয়াত এক রাজা ও তার সেনাবাহিনী নিয়ে ভিন্ন এক বর্ণনা প্রসঙ্গে নাযিল হয়েছে বলে উদ্ধৃত। সেই বর্ণনা ৮৫:৪ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "These reports describe rulers and soldiers of a distant age, and the verse itself names neither them nor any people. It describes what its text describes, a condemned group who burned believers for their faith, and licenses nothing against any living person or community. It is not a key for reading any present conflict, and it gives no one a warrant to cast their own opponents as the companions of the trench. Its lesson is turned on the reader, not on anyone else.",
+            "bn": "এসব বর্ণনা বহু দূরের এক যুগের শাসক আর সৈন্যদের কথা। আয়াতটি নিজে তাদের কারও নাম নেয় না, কোনো জাতিরও না। আয়াত শুধু তা-ই বর্ণনা করে যা তার ভাষায় আছে: এক অভিশপ্ত দল, যারা মুমিনদের ঈমানের কারণে পুড়িয়েছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। বর্তমানের কোনো সংঘাত বোঝার চাবিকাঠিও এটি নয়। নিজের প্রতিপক্ষকে গর্তওয়ালা বলে দাগিয়ে দেওয়ার অধিকারও কাউকে দেয় না। এর শিক্ষা পাঠকের নিজের দিকে ফেরানো, অন্য কারও দিকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith as a Standing Mark",
+          "bn": "ঈমান যখন স্থায়ী পরিচয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's small note on grammar opens a large question. The believers at the trench were resented for a faith that was their standing attribute, not an occasional act. A reader can ask how visible faith is in their own life: whether someone who knew them well would name it as the thing that marked them. As-Sa'di's line gives the measure from the other side. The trait that drew the resentment was also the trait in which the believers' happiness lay, and it was never something to hide.",
+            "bn": "ব্যাকরণ নিয়ে তাবারীর ছোট্ট মন্তব্যটি বড় একটা প্রশ্ন সামনে আনে। গর্তের পাশের মুমিনদের বিরুদ্ধে আপত্তি ছিল এমন ঈমান নিয়ে, যা তাঁদের স্থায়ী গুণ, মাঝে মাঝে করা কোনো কাজ নয়। পাঠক নিজেকে জিজ্ঞেস করতে পারেন, তাঁর জীবনে ঈমান কতটা চোখে পড়ে। যে তাঁকে ভালো করে চেনে, সে কি ঈমানকেই তাঁর আসল পরিচয় বলবে? সা'দীর কথা উল্টো দিক থেকে মাপকাঠিটা দেয়। যে গুণ আপত্তি টেনে এনেছিল, সেই গুণেই ছিল মুমিনদের সৌভাগ্য। লুকিয়ে রাখার জিনিস সেটা কখনো ছিল না।"
+          },
+          {
+            "en": "Ibn Kathir's sentence offers a second lesson, for times when what Allah has decreed is hard and its reason cannot be seen. The verse does not explain the burning. It names the One the burned believed in, the Mighty and the Praiseworthy, and the next verse adds that He owns all things and witnesses all things. Holding to those names when the reason is hidden is the posture this verse invites. It asks nothing of the reader against anyone else; what it asks for is trust.",
+            "bn": "ইবন কাসীরের বাক্যটি দ্বিতীয় একটি শিক্ষা দেয়, সেই সময়ের জন্য যখন আল্লাহর ফয়সালা কঠিন আর তার কারণ চোখে পড়ে না। আয়াতটি আগুনে পোড়ানোর ব্যাখ্যা দেয় না। যাঁরা পুড়েছিলেন, তাঁরা যাঁর উপর ঈমান এনেছিলেন, আয়াত শুধু তাঁর নাম বলে: মহাপরাক্রান্ত, প্রশংসিত। পরের আয়াত যোগ করে, সব কিছুর মালিক তিনি, সব কিছুর সাক্ষীও তিনি। কারণ আড়ালে থাকলেও এই নামগুলো আঁকড়ে থাকা, এ আয়াত সেই অবস্থানের দিকেই ডাকে। অন্য কারও বিরুদ্ধে পাঠকের কাছে সে কিছু চায় না। চায় শুধু ভরসা।"
+          }
+        ]
+      }
+    ]
+  },
   "85:10": {
     "sections": [
       {
