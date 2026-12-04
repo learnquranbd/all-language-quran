@@ -10183,6 +10183,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:161": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two More Links in the Chain",
+          "bn": "শিকলে আরও দুটি কড়া"
+        },
+        "p": [
+          {
+            "en": "The verse opens in the middle of a sentence. In 4:160 Allah says that for wrongdoing on the part of the Jews He made unlawful to them good things that had been lawful, and for their turning many from His way. Wa-akhdhihimu r-riba carries the same list on: and for their taking of riba. Al-Muyassar makes the link explicit with wa-bi-sababi, and because of, and as-Sa'di repeats the preposition outright, wa-bi-akhdhihim. So the reasons stand in one row: wrongdoing, obstruction, riba, and wealth taken without right.",
+            "bn": "আয়াতটা শুরু হয় একটা বাক্যের মাঝখান থেকে। ৪:১৬০ আয়াতে আল্লাহ বলেছেন, ইয়াহুদিদের জুলুমের কারণে আর বহু মানুষকে তাঁর পথ থেকে ফিরিয়ে রাখার কারণে তিনি তাদের জন্য এমন কিছু পবিত্র জিনিস হারাম করেছেন, যা আগে হালাল ছিল। ওয়া আখযিহিমুর রিবা সেই তালিকাই এগিয়ে নেয়: আর তাদের সুদ নেওয়ার কারণে। মুয়াসসার যোগসূত্রটা খুলে বলে 'ওয়া বিসাবাবি', অর্থাৎ আর এই কারণে। সা'দী তো অব্যয়টাই আবার বসিয়ে দেন: 'ওয়া বিআখযিহিম'। ফলে কারণগুলো এক সারিতে দাঁড়ায়: জুলুম, পথ আটকানো, সুদ, আর হক ছাড়া নেওয়া সম্পদ।"
+          },
+          {
+            "en": "The surah has built a chain like this once already. From 4:155 a run of reasons opens with fa-bima naqdihim, for their breaking of the covenant, and continues through the slander against Maryam and the claim about the Messiah. That denial is taken up in 4:157 to 4:159, which ship on their own, and is not retold here. This verse belongs to the second chain, which starts at 4:160 and ends in a penalty in this world: good things withheld. It names two sins of money, then turns to a penalty of another kind, prepared for the disbelievers among them.",
+            "bn": "এমন শিকল এই সূরা আগেও একবার গেঁথেছে। ৪:১৫৫ আয়াত থেকে কারণের একটা ধারা শুরু হয় 'ফাবিমা নাকদিহিম' দিয়ে, মানে অঙ্গীকার ভাঙার কারণে। সেই ধারা গড়িয়ে যায় মারইয়ামের প্রতি অপবাদ আর মাসীহকে নিয়ে তাদের দাবি পর্যন্ত। ওই অস্বীকারের আলোচনা আছে ৪:১৫৭ থেকে ৪:১৫৯ আয়াতের আলাদা লেখায়, এখানে আর তা বলা হবে না। আমাদের আয়াতটা দ্বিতীয় শিকলের অংশ। সেটা শুরু ৪:১৬০ থেকে, আর তার শেষে দুনিয়ার একটা শাস্তি: পবিত্র জিনিস থেকে বঞ্চিত করা। আয়াতটা টাকাপয়সার দুটি গুনাহের নাম নেয়, তারপর অন্য ধরনের এক শাস্তির কথায় যায়, যা তাদের মধ্যকার কাফিরদের জন্য প্রস্তুত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taken Though It Was Forbidden",
+          "bn": "নিষেধ জেনেও নেওয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari defines what they took: whatever they charged over and above their capital in return for extending the term after the debt had fallen due. Then wa-qad nuhu 'anhu, though they had been forbidden it, which he glosses simply as forbidden the taking of riba. The clause carries the weight. The verse does not fault them for a practice nobody had warned them about; it faults them for doing what they had been told not to do.",
+            "bn": "তারা কী নিত, তাবারী তার সংজ্ঞা দেন: ঋণ পরিশোধের সময় পেরিয়ে যাওয়ার পর মেয়াদ বাড়িয়ে দেওয়ার বিনিময়ে আসল মূলধনের উপর যা বাড়তি আদায় করত। এরপর 'ওয়া কাদ নুহু আনহু', অথচ তাদের এ থেকে নিষেধ করা হয়েছিল। তাবারীর ব্যাখ্যা সাদামাটা: সুদ নিতে নিষেধ করা হয়েছিল। আসল ভার এই অংশটুকুতেই। কেউ সাবধান করেনি এমন কোনো প্রথার জন্য আয়াত তাদের দোষ দিচ্ছে না। দোষ দিচ্ছে, যা করতে মানা করা হয়েছিল, ঠিক তা-ই করার জন্য।"
+          },
+          {
+            "en": "Forbidden where? Al-Baghawi answers in two words: fi t-Tawrah, in the Tawrah. Al-Qurtubi, quoting Ibn al-Arabi, keeps both possibilities open. If the verse reports what came down to Muhammad ﷺ in the Qur'an, and they fall within its address, well and good. If it reports what Allah sent down to Musa (AS) in the Tawrah, which they then altered and disobeyed, a further question follows about whether Muslims may deal with them at all, taken up below. Al-Baghawi names the place; Ibn al-Arabi leaves the place open and builds a ruling on either case.",
+            "bn": "নিষেধটা এসেছিল কোথায়? বাগাভী উত্তর দেন দুই শব্দে: 'ফিত তাওরাহ', তাওরাতে। কুরতুবী ইবনুল আরাবীর বরাতে দুটি সম্ভাবনাই খোলা রাখেন। আয়াত যদি মুহাম্মাদ ﷺ-এর উপর কুরআনে যা নাজিল হয়েছে তার খবর দেয়, আর তারাও সেই সম্বোধনের ভেতরে পড়ে, তাহলে তো কথা পরিষ্কার। আর যদি মূসা (আঃ)-এর উপর তাওরাতে নাজিল হওয়া বিধানের খবর দেয়, যা তারা পরে বদলে ফেলেছে আর অমান্য করেছে, তাহলে আরেকটা প্রশ্ন ওঠে: মুসলিমরা কি আদৌ তাদের সঙ্গে লেনদেন করতে পারে? সে আলোচনা সামনে আসছে। বাগাভী জায়গার নাম বলে দেন। ইবনুল আরাবী জায়গাটা খোলা রেখে দুই অবস্থার উপরই বিধান দাঁড় করান।"
+          },
+          {
+            "en": "Ibn Kathir adds how they took it. Allah had forbidden them riba, he writes, yet they helped themselves to it and got round the ban with various kinds of tricks and sorts of specious argument, anwa' min al-hiyal wa-sunuf min ash-shubah. The abridged English version keeps the point: tricks, ploys and cons. The detail changes the picture. This is not only open defiance; it is keeping the outward form of obedience while emptying it of its purpose.",
+            "bn": "তারা কীভাবে নিত, ইবন কাসীর সেটা যোগ করেন। আল্লাহ তাদের সুদ নিষেধ করেছিলেন, তবু তারা তা নিয়েছে, আর নানা রকম কৌশল ও হরেক রকম বিভ্রান্তিকর যুক্তি দিয়ে নিষেধের পাশ কাটিয়েছে: 'আনওয়া' মিনাল হিয়াল ওয়া সুনূফ মিনাশ শুবাহ'। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণেও কথাটা আছে: কৌশল, ফন্দি আর ধোঁকা। এই খুঁটিনাটি ছবিটা বদলে দেয়। এটা শুধু খোলাখুলি অবাধ্যতা নয়। বাইরে আনুগত্যের চেহারা ঠিক রেখে ভেতর থেকে তার উদ্দেশ্যটাই ফাঁপা করে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wealth Eaten Without Right",
+          "bn": "হক ছাড়া খাওয়া সম্পদ"
+        },
+        "p": [
+          {
+            "en": "Then wa-aklihim amwala n-nasi bil-batil, and their eating of people's wealth through falsehood. At-Tabari gives two examples. The first is the bribes they took for judgements, and he ties it to 5:62, where many of them are seen hastening into sin and aggression and the devouring of what is unlawful. The second is the price they took for books they wrote with their own hands and then said, this is from Allah, the words of 2:79. He adds and the like of these base, foul earnings, so his examples are samples, not a closed list.",
+            "bn": "এরপর 'ওয়া আকলিহিম আমওয়ালান নাসি বিল বাতিল', আর অন্যায়ভাবে মানুষের সম্পদ খাওয়ার কারণে। তাবারী দুটি দৃষ্টান্ত দেন। প্রথমটি বিচারের রায়ের বিনিময়ে নেওয়া ঘুষ। এর সঙ্গে তিনি জুড়ে দেন ৫:৬২ আয়াত, যেখানে তাদের অনেককে দেখা যায় গুনাহ, সীমালঙ্ঘন আর হারাম খাওয়ার দিকে ছুটে যেতে। দ্বিতীয়টি নিজের হাতে লেখা কিতাবের দাম, যা লিখে তারা বলত, এটা আল্লাহর পক্ষ থেকে। কথাটা ২:৭৯ আয়াতেরই ভাষা। এরপর তিনি যোগ করেন, আর এ ধরনের আরও যত নীচ ও নোংরা উপার্জন। অর্থাৎ তাঁর দৃষ্টান্তগুলো নমুনা মাত্র, পূর্ণ তালিকা নয়।"
+          },
+          {
+            "en": "Why call it batil? At-Tabari answers that they ate it without entitlement and took people's wealth from them without its being owed. Al-Baghawi gives a similar pair: bribes in judgement, and the earnings they drew from their own common people, 'awammihim. Al-Muyassar renders the phrase as treating people's wealth as lawful without right. The abridged English Ibn Kathir runs the two halves of the verse together: the tricks used for riba were themselves a way of devouring people's property unjustly. These glosses overlap rather than compete; each names a door through which unearned money came in.",
+            "bn": "একে 'বাতিল' বলা হলো কেন? তাবারীর উত্তর: তারা তা খেয়েছে কোনো অধিকার ছাড়া, মানুষের কাছ থেকে এমন সম্পদ নিয়েছে যা তাদের পাওনা ছিল না। বাগাভীও প্রায় একই জোড়া দেন: বিচারে ঘুষ, আর নিজেদের সাধারণ লোকজনের কাছ থেকে আদায় করা উপার্জন। মুয়াসসারের ভাষায়, হক ছাড়া মানুষের সম্পদকে নিজের জন্য হালাল করে নেওয়া। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ আয়াতের দুই অংশকে এক সুতোয় বাঁধে: সুদের জন্য যে কৌশল, সেটাই ছিল অন্যায়ভাবে মানুষের সম্পদ গ্রাস করার পথ। ব্যাখ্যাগুলো একে অন্যের বিরোধী নয়, বরং একটার উপর আরেকটা পড়ে। প্রতিটি এমন একেকটা দরজা দেখায়, যা দিয়ে অনুপার্জিত টাকা ঢুকেছে।"
+          },
+          {
+            "en": "The Qur'an uses nearly the same words for Muslims. 2:188 tells the believers not to consume one another's wealth unjustly, nor to pass it to rulers so as to eat a share of people's wealth in sin, and 4:29 repeats the first command. These are parallels, cited only to show that the phrase is not a label for one people. The same sin, in the same vocabulary, is forbidden to the community that recites this verse.",
+            "bn": "প্রায় একই শব্দে কুরআন মুসলিমদেরও সতর্ক করেছে। ২:১৮৮ আয়াতে মুমিনদের বলা হয়েছে, একে অন্যের সম্পদ অন্যায়ভাবে খেয়ো না, আর শাসকের কাছে তা পৌঁছে দিয়ো না যাতে মানুষের সম্পদের একটা অংশ গুনাহের পথে খেয়ে ফেলতে পারো। ৪:২৯ আয়াত প্রথম আদেশটা আবার দেয়। এগুলো এখানে শুধু সমান্তরাল আয়াত হিসেবে আনা হলো, এটা দেখাতে যে কথাটা কোনো এক জাতির গায়ে সাঁটা তকমা নয়। যে সম্প্রদায় এই আয়াত তিলাওয়াত করে, একই গুনাহ একই ভাষায় তাদের উপরও হারাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Penalty Cut to Fit",
+          "bn": "অপরাধের মাপে শাস্তি"
+        },
+        "p": [
+          {
+            "en": "What did these sins bring? At-Tabari says that Allah punished them for all of it by forbidding them good things that had been lawful to them before. The penalty named in 4:160 answers the four reasons together. Al-Baghawi describes how it unfolded over time: whenever they committed a major sin, something from the good things that had been lawful was forbidden to them. He cites 6:146, which ends: that is how We recompensed them for their transgression, and We are truthful.",
+            "bn": "এই গুনাহগুলো কী ডেকে আনল? তাবারী বলেন, এ সবকিছুর জন্য আল্লাহ তাদের শাস্তি দিয়েছেন এভাবে: আগে যেসব পবিত্র জিনিস হালাল ছিল, তা হারাম করে দিয়েছেন। ৪:১৬০ আয়াতে যে শাস্তির কথা, তা চারটি কারণেরই একসঙ্গে জবাব। বাগাভী দেখান, এটা ঘটেছে ধাপে ধাপে। যখনই তারা কোনো কবিরা গুনাহ করত, আগের হালাল পবিত্র জিনিসের কোনো একটা তাদের জন্য হারাম হয়ে যেত। তিনি দলিল আনেন ৬:১৪৬ আয়াত থেকে। সেই আয়াতের শেষ কথা: এভাবেই আমি তাদের অবাধ্যতার প্রতিফল দিয়েছি, আর আমি অবশ্যই সত্যবাদী।"
+          },
+          {
+            "en": "As-Sa'di sees a fit between the sin and its penalty. In taking riba though forbidden, he writes, they withheld justice from the needy who dealt with them; so Allah punished them in kind, min jinsi fi'lihim, and withheld from them many good things that were otherwise on course to be lawful, being good in themselves. Those who kept from others what was due were kept from what would have been theirs. He then draws a contrast: the prohibitions laid on this Ummah are of another nature, a protection from foul things that harm it in its religion and its world.",
+            "bn": "সা'দী গুনাহ আর শাস্তির মধ্যে একটা মিল দেখেন। তাঁর ব্যাখ্যায়, নিষেধ সত্ত্বেও সুদ নিয়ে তারা তাদের সঙ্গে লেনদেন করা অভাবী মানুষদের ইনসাফ থেকে বঞ্চিত করেছে। তাই আল্লাহ তাদের শাস্তি দিয়েছেন তাদের কাজের জাতেরই, 'মিন জিনসি ফি'লিহিম'। অনেক পবিত্র জিনিস, যা ভালো বলেই হালাল হওয়ার পথে ছিল, তা থেকে তাদের বঞ্চিত করেছেন। অন্যের পাওনা যারা আটকে রেখেছে, নিজেদের পাওনাও তাদের কাছ থেকে আটকে গেছে। এরপর তিনি একটা পার্থক্য টানেন। এই উম্মতের উপর যেসব জিনিস হারাম, তা ভিন্ন প্রকৃতির। তা এমন নোংরা জিনিস থেকে হেফাজত, যা দ্বীন ও দুনিয়া দুটোরই ক্ষতি করে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes the same contrast: what the Shari'ah of the Prophet ﷺ forbids is forbidden for some physical or spiritual harm, while the good things forbidden to them carried no such harm and were withheld as a penalty. Ibn Kathir, in the abridged English, offers two readings of the prohibition. It may be of decree: Allah let them misread their Book, and out of excess they forbade things to themselves. Or it may be legislation in the Tawrah, and he cites 3:93 and 6:146. He sets out both, and both are left standing here.",
+            "bn": "মাআরিফুল কুরআনও একই পার্থক্য টানে। নবী ﷺ-এর শরীয়তে যা হারাম, তা হারাম কোনো না কোনো শারীরিক বা আত্মিক ক্ষতির কারণে। কিন্তু তাদের জন্য যে পবিত্র জিনিসগুলো হারাম হয়েছিল, তাতে এমন কোনো ক্ষতি ছিল না। সেগুলো আটকে রাখা হয়েছিল শাস্তি হিসেবে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এই হারাম করার দুটি ব্যাখ্যা দেয়। হতে পারে এটা তাকদীরের ব্যাপার: আল্লাহ তাদের নিজের কিতাব ভুল ব্যাখ্যা করতে ছেড়ে দিয়েছিলেন, আর বাড়াবাড়ি করে তারা নিজেরাই নিজেদের উপর অনেক কিছু হারাম করে নিয়েছিল। আবার হতে পারে এটা তাওরাতের বিধান। এর পক্ষে তিনি ৩:৯৩ ও ৬:১৪৬ আয়াত আনেন। তিনি দুটিই রেখেছেন, এখানেও দুটিই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Among Them, Not All of Them",
+          "bn": "তাদের মধ্যে কেউ, সবাই নয়"
+        },
+        "p": [
+          {
+            "en": "The verse closes on a second penalty: wa-a'tadna lil-kafirina minhum 'adhaban alima, and We have prepared for the disbelievers among them a painful punishment. At-Tabari specifies who is meant: those of these Jews who disbelieve in Allah and in His Messenger Muhammad ﷺ. Painful, alim, he explains as al-mu'ji', that which hurts, the punishment of Jahannam they will enter in the Hereafter when they come before their Lord. Al-Muyassar gives the same reading in a line. Ma'arif sets the two penalties side by side: good things withheld in this world, and this one on the Day of Judgement.",
+            "bn": "আয়াতের শেষে আরেকটি শাস্তি: 'ওয়া আ'তাদনা লিলকাফিরীনা মিনহুম আযাবান আলীমা', আর তাদের মধ্যে যারা কাফির, তাদের জন্য আমি যন্ত্রণাদায়ক শাস্তি প্রস্তুত রেখেছি। কারা উদ্দেশ্য, তাবারী তা নির্দিষ্ট করে দেন: এই ইয়াহুদিদের মধ্যে যারা আল্লাহ ও তাঁর রাসূল মুহাম্মাদ ﷺ-কে অস্বীকার করে। 'আলীম' শব্দের অর্থ তিনি বলেন 'মূজি', যা কষ্ট দেয়। সেটা জাহান্নামের আযাব, যাতে তারা প্রবেশ করবে আখিরাতে, যখন রবের সামনে হাজির হবে। মুয়াসসারও এক লাইনে একই কথা বলে। মাআরিফুল কুরআন দুই শাস্তিকে পাশাপাশি রাখে: দুনিয়ায় পবিত্র জিনিস থেকে বঞ্চনা, আর এটি কিয়ামতের দিন।"
+          },
+          {
+            "en": "The word minhum, among them, sets a limit. The threat does not fall on every member of the community the passage describes, only on those of them who disbelieve, and the very next verse, 4:162, opens with lakin, but: those firm in knowledge among them, and the believers. The abridged English Ibn Kathir relays from Ibn Abbas (RA) that 4:162 concerns Abdullah ibn Salam (RA) and others who accepted Islam; that belongs to the next verse and is only pointed to here.",
+            "bn": "'মিনহুম', তাদের মধ্যে, শব্দটা একটা সীমা টেনে দেয়। হুমকিটা এই আলোচনায় যে সম্প্রদায়ের কথা, তার প্রত্যেক সদস্যের উপর পড়ে না, পড়ে শুধু তাদের মধ্যে যারা কুফরি করে তাদের উপর। আর ঠিক পরের আয়াত, ৪:১৬২, শুরুই হয় 'লাকিন' দিয়ে, অর্থাৎ কিন্তু: তাদের মধ্যে যারা জ্ঞানে পাকা, আর মুমিনরা। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ইবন আব্বাস (রাঃ)-এর বরাতে জানায়, ৪:১৬২ আয়াত আব্দুল্লাহ ইবন সালাম (রাঃ) ও ইসলাম গ্রহণকারী আরও কয়েকজনকে নিয়ে। সে কথা পরের আয়াতের, এখানে শুধু ইশারা করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Wealth and Our Dealings",
+          "bn": "তাদের সম্পদ, আমাদের লেনদেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records from Ibn al-Arabi a legal question the verse raised. Ibn al-Arabi reports no disagreement in Malik's school that disbelievers are addressed by the law, and says this verse shows they were forbidden riba and unjust gain. If their wealth is mixed with what was forbidden to them, may Muslims deal with them at all? A group thought not, because of the corruption in their wealth. The correct view, he says, is that dealing with them is permitted, riba and all, and he calls the proof decisive, from both the Qur'an and the Sunnah.",
+            "bn": "কুরতুবী ইবনুল আরাবীর বরাতে এ আয়াত থেকে ওঠা একটা ফিকহি প্রশ্ন তুলে আনেন। ইবনুল আরাবী জানান, ইমাম মালিকের মাযহাবে এ নিয়ে কোনো মতভেদ নেই যে কাফিররাও শরীয়তের সম্বোধনের আওতায়। তিনি বলেন, এ আয়াত দেখায় যে তাদের সুদ ও অন্যায় উপার্জন থেকে নিষেধ করা হয়েছিল। তাহলে যাদের সম্পদে নিষিদ্ধ জিনিস মিশে আছে, মুসলিমরা কি তাদের সঙ্গে লেনদেন করতে পারে? একদল মনে করেছিল, পারে না, কারণ তাদের সম্পদে এই গলদ আছে। তিনি বলেন, সঠিক মত হলো তাদের সঙ্গে লেনদেন বৈধ, তাদের সুদ থাকা সত্ত্বেও। এর দলিলকে তিনি অকাট্য বলেন, কুরআন আর সুন্নাহ দুটো থেকেই।"
+          },
+          {
+            "en": "First, 5:5: the food of those given the Scripture is lawful to you, which he calls an explicit text. Second, the Prophet ﷺ dealt with the Jews, and died with his armour pledged to a Jew for barley he had taken for his family. Third, the Ummah agrees that trade is permitted even with people of a land at war, and the Prophet ﷺ himself travelled to them as a trader. To the objection that this was before prophethood, he answers that he was never stained by anything unlawful before it, and never forbade it after.",
+            "bn": "প্রথমত ৫:৫ আয়াত: কিতাবপ্রাপ্তদের খাবার তোমাদের জন্য হালাল। একে তিনি স্পষ্ট নস বলেন। দ্বিতীয়ত, নবী ﷺ ইয়াহুদিদের সঙ্গে লেনদেন করেছেন, আর যখন ইন্তেকাল করেন, তখন তাঁর বর্ম এক ইয়াহুদির কাছে বন্ধক ছিল, পরিবারের জন্য নেওয়া যবের বিনিময়ে। তৃতীয়ত, যুদ্ধরত দেশের লোকদের সঙ্গেও ব্যবসা বৈধ হওয়ার ব্যাপারে উম্মত একমত, আর নবী ﷺ নিজেও ব্যবসায়ী হিসেবে তাদের দেশে সফর করেছেন। কেউ যদি বলে, সেটা তো নবুওয়াতের আগের কথা, তিনি জবাব দেন: নবুওয়াতের আগেও তিনি কোনো হারামে কলুষিত হননি, আর নবুওয়াতের পরেও এ কাজ নিষেধ করেননি।"
+          },
+          {
+            "en": "The armour report is in Sahih al-Bukhari (2916), from 'A'isha (RA): \"Allah's Messenger (ﷺ) died while his (iron) armor was mortgaged to a Jew for thirty Sas of barley.\" Al-Bukhari includes it in his Sahih. It is not narrated about this verse; al-Qurtubi brings it in only for the legal question, and no tafsir fetched for this verse attaches a sound hadith to the verse itself. What the report leaves is a note of fairness: a verse that condemns certain gains does not make every dealing with that community unlawful.",
+            "bn": "বর্মের বর্ণনাটি সহীহ বুখারীতে আছে (২৯১৬), আয়েশা (রাঃ) থেকে: \"আল্লাহর রাসূল ﷺ যখন ইন্তেকাল করেন, তখন তাঁর (লোহার) বর্ম ত্রিশ সা' যবের বিনিময়ে এক ইয়াহুদির কাছে বন্ধক ছিল।\" বুখারী এটি তাঁর সহীহ গ্রন্থে এনেছেন। তবে এ বর্ণনা এই আয়াত প্রসঙ্গে নয়। কুরতুবী একে এনেছেন শুধু ফিকহি প্রশ্নটার জন্য। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে সরাসরি কোনো সহীহ হাদীস যুক্ত করেনি। বর্ণনাটা যা রেখে যায়, তা ইনসাফের শিক্ষা। কিছু উপার্জনকে নিন্দা করে এমন আয়াত ওই সম্প্রদায়ের সঙ্গে সব লেনদেনকে হারাম করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deeds Named, Not a Verdict",
+          "bn": "কাজের নাম, জাতির রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: particular deeds by particular people in a particular time, a penalty that fell on them, and a punishment prepared for the disbelievers among them. It licenses nothing against any living person or community. It is not a verdict on Jews today, and it has no present-day political use. The two sins it names, riba and wealth taken without right, are sins any community can fall into, Muslims included, and the Qur'an says so to Muslims directly.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ঠিক ততটুকুই বর্ণনা করে, যতটুকু তার শব্দে আছে: নির্দিষ্ট সময়ে নির্দিষ্ট কিছু মানুষের নির্দিষ্ট কিছু কাজ, তাদের উপর নেমে আসা এক শাস্তি, আর তাদের মধ্যকার কাফিরদের জন্য প্রস্তুত আযাব। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এটা আজকের ইয়াহুদিদের সম্পর্কে কোনো রায় নয়, আর এর কোনো সমকালীন রাজনৈতিক ব্যবহারও নেই। আয়াত যে দুটি গুনাহের নাম নেয়, সুদ আর হক ছাড়া নেওয়া সম্পদ, তাতে যেকোনো সম্প্রদায় জড়াতে পারে, মুসলিমরাও। কুরআন মুসলিমদের সরাসরি সে কথা বলেছে।"
+          },
+          {
+            "en": "That is why the parallels matter. 2:275 to 2:279 forbid riba to the believers in some of the Qur'an's sternest words about money, ending with war from Allah and His Messenger for those who will not stop, and 3:130 tells the believers not to consume riba, doubled and multiplied. A reader who comes away from 4:161 thinking only about others has missed why it was recited to him.",
+            "bn": "এ কারণেই সমান্তরাল আয়াতগুলো গুরুত্বপূর্ণ। ২:২৭৫ থেকে ২:২৭৯ আয়াতে টাকাপয়সা নিয়ে কুরআনের সবচেয়ে কঠোর কিছু কথায় মুমিনদের জন্য সুদ হারাম করা হয়েছে। যারা থামবে না, তাদের জন্য সেখানে আল্লাহ ও তাঁর রাসূলের পক্ষ থেকে যুদ্ধের ঘোষণা। ৩:১৩০ আয়াতেও মুমিনদের বলা হয়েছে, চক্রবৃদ্ধি হারে সুদ খেয়ো না। ৪:১৬১ পড়ে কেউ যদি শুধু অন্যদের কথা ভাবে, তবে আয়াতটা কেন তাকে শোনানো হলো, সেটাই সে ধরতে পারেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking Into My Own Earnings",
+          "bn": "নিজের উপার্জনের হিসাব"
+        },
+        "p": [
+          {
+            "en": "Read as a mirror, the verse puts three questions to the reader's money. Ibn Kathir's word hiyal asks whether any of it reaches me through a device that keeps the outward form of the law while defeating its purpose. At-Tabari's bribes ask whether I have ever paid, or been paid, to bend a decision that should have gone on its merits. His books sold as if from Allah ask whether I have used religion itself to earn: a ruling shaded for a fee, or a name for piety spent at the market.",
+            "bn": "আয়নার মতো করে পড়লে আয়াতটা পাঠকের টাকাপয়সার সামনে তিনটি প্রশ্ন রাখে। ইবন কাসীরের 'হিয়াল' শব্দ জিজ্ঞেস করে, আমার আয়ের কোনো অংশ কি এমন কৌশলে আসে, যা বাইরে থেকে শরীয়তের চেহারা রাখে কিন্তু তার উদ্দেশ্যটাই নষ্ট করে? তাবারীর ঘুষের দৃষ্টান্ত জিজ্ঞেস করে, যে সিদ্ধান্ত ন্যায্যতার ভিত্তিতে হওয়ার কথা, তা ঘোরাতে আমি কি কখনো টাকা দিয়েছি বা নিয়েছি? আর আল্লাহর নামে বিকানো কিতাবের দৃষ্টান্ত জিজ্ঞেস করে, আমি কি খোদ দ্বীনকেই রোজগারের উপায় বানিয়েছি? যেমন পয়সার বিনিময়ে একটু ঘুরিয়ে দেওয়া কোনো মাসআলা, কিংবা বাজারে খরচ করা দ্বীনদারির সুনাম।"
+          },
+          {
+            "en": "As-Sa'di's reading adds a fourth question, about the person on the other side of the deal. Riba, as he describes it, was a refusal of justice to the needy. Whoever deals with someone who has no room to refuse holds a power that can be used fairly or unfairly. One more lesson can be drawn from the penalty itself: when something good is taken from me, a first thought might be to look at what I have been taking from others. And the door that 4:162 opens stays open.",
+            "bn": "সা'দীর ব্যাখ্যা চতুর্থ একটা প্রশ্ন যোগ করে, লেনদেনের অপর পাশের মানুষটিকে নিয়ে। তাঁর বর্ণনায় সুদ ছিল অভাবী মানুষকে ইনসাফ না দেওয়া। যার না বলার উপায় নেই, তার সঙ্গে যে লেনদেন করে, তার হাতে একটা ক্ষমতা থাকে। সে ক্ষমতা ন্যায়ভাবেও খাটানো যায়, অন্যায়ভাবেও। শাস্তির ধরন থেকেও একটা শিক্ষা নেওয়া যায়। কোনো ভালো জিনিস যখন আমার হাত থেকে চলে যায়, প্রথমেই হয়তো দেখা দরকার, অন্যদের কাছ থেকে আমি কী কেড়ে নিচ্ছিলাম। আর ৪:১৬২ আয়াত যে দরজা খুলে দেয়, তা খোলাই থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "4:163": {
     "sections": [
       {

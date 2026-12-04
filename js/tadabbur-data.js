@@ -42663,6 +42663,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Guard the honour of the innocent: never speak or pass on a charge you cannot prove, and call a slander what the Qur'an calls it.",
     "lessonBn": "নির্দোষ মানুষের সম্মান রক্ষা করুন। যে অভিযোগ প্রমাণ করতে পারবেন না, তা মুখে আনবেন না, ছড়াবেন না। অপবাদকে সেই নামেই ডাকুন, যে নামে কুরআন ডাকে।"
+  },
+  "4:161": {
+    "reflectionEn": "The list of reasons keeps going. Good things were forbidden to them, the passage says, for wrongdoing and for turning people from Allah's way, and now for two more: taking riba though they had been forbidden it, and eating people's wealth through falsehood. Neither sin is exotic. Both happen in ordinary rooms, over a contract, a loan, a favour quietly paid for. The verse is not handing me a verdict on someone else. It shows how gain that slips round the law, or takes without right, can cost a person far more than it brings. So I have to ask about my own money. Is there anything in it I took because the rule had a loophole, or because the other side could not refuse?",
+    "reflectionBn": "কারণের তালিকা থামছে না। আগের আয়াতে বলা হয়েছে, জুলুম আর মানুষকে আল্লাহর পথ থেকে ফেরানোর কারণে তাদের জন্য কিছু পবিত্র জিনিস হারাম হয়েছিল। এবার আরও দুটি কারণ: নিষেধ সত্ত্বেও সুদ নেওয়া, আর অন্যায়ভাবে মানুষের সম্পদ খাওয়া। এ দুটো কোনো অদ্ভুত গুনাহ নয়। রোজকার জীবনেই ঘটে, একটা চুক্তিতে, একটা ঋণে, চুপিচুপি টাকা দিয়ে আদায় করা কোনো সুবিধায়। আয়াতটা অন্য কারও বিরুদ্ধে রায় শোনাচ্ছে না। দেখাচ্ছে, আইনের ফাঁক গলে বা হক ছাড়া যে লাভ আসে, তার দাম অনেক সময় লাভের চেয়ে ঢের বেশি। তাই প্রশ্নটা আমার নিজের টাকা নিয়েই। এর মধ্যে কি এমন কিছু আছে, যা নিয়েছি নিয়মে ফাঁক ছিল বলে, কিংবা অপর পক্ষের না বলার উপায় ছিল না বলে?",
+    "pointsEn": [
+      "Is any part of my income built on a loophole I would be embarrassed to explain plainly to someone I respect?",
+      "Have I ever paid or accepted something to tilt a decision that should have been made on its merits?",
+      "When someone in need deals with me, do I give them fairness, or take advantage of the fact that they cannot walk away?",
+      "If a lawful comfort were taken from me, would I think first of what I had been doing to others?",
+      "Do I read verses about another community's sins as news about them, or as a warning addressed to me?"
+    ],
+    "pointsBn": [
+      "আমার আয়ের কোনো অংশ কি এমন ফাঁকফোকরের উপর দাঁড়িয়ে আছে, যা শ্রদ্ধার কোনো মানুষকে খোলাখুলি বোঝাতে আমার লজ্জা লাগবে?",
+      "যে সিদ্ধান্ত হওয়ার কথা ছিল ন্যায্যতার ভিত্তিতে, তাকে নিজের দিকে টানতে আমি কি কখনো কিছু দিয়েছি বা নিয়েছি?",
+      "অভাবী কেউ আমার সঙ্গে লেনদেন করলে আমি কি তার সঙ্গে ইনসাফ করি, নাকি সে যে উঠে যেতে পারবে না, সেই সুযোগটা নিই?",
+      "কোনো হালাল আরাম যদি আমার হাত থেকে চলে যায়, আমি কি সবার আগে ভাবব, অন্যদের সঙ্গে আমি কেমন আচরণ করছিলাম?",
+      "অন্য কোনো সম্প্রদায়ের গুনাহের বিবরণ পড়লে আমি কি সেটাকে শুধু তাদের খবর ভাবি, নাকি নিজের জন্য সতর্কবার্তা?"
+    ],
+    "lessonEn": "Riba and wealth taken without right cost more than they bring; check your earnings for loopholes and unjust gain, and read the verse as a warning to yourself, not a verdict on others.",
+    "lessonBn": "সুদ আর হক ছাড়া নেওয়া সম্পদ যা দেয়, কেড়ে নেয় তার চেয়ে বেশি। নিজের উপার্জনে ফাঁকফোকর আর অন্যায় লাভ খুঁজে দেখুন, আর আয়াতটাকে অন্যের বিরুদ্ধে রায় নয়, নিজের জন্য সতর্কবার্তা হিসেবে পড়ুন।"
   }
 };
 
