@@ -43181,6 +43181,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A false oath can still be found out, and then the wronged may swear; but even they must swear that they have taken nothing beyond their right.",
     "lessonBn": "মিথ্যা শপথও একদিন ধরা পড়তে পারে, তখন ক্ষতিগ্রস্তরা শপথ করার সুযোগ পায়; তবে তাদেরও শপথ করতে হয় যে নিজের হকের বাইরে তারা কিছুই নেয়নি।"
+  },
+  "6:45": {
+    "reflectionEn": "Nine words close a long story. The people who were warned with hardship, then given everything, are cut off to the last of them, and the verse does not linger over the ruin. It turns at once to praise: and praise belongs to Allah, Lord of the worlds. That praise is not delight in anyone's end. It is praise for a Lord who keeps His word, who does not let His messengers' warning fall empty, and who does not leave wrong standing forever. Read this way, the verse asks something of me. Do I want justice only when it lands on others? And is my al-hamdu lillah a habit of the tongue, or trust that He is just even before I can see it?",
+    "reflectionBn": "নয়টি শব্দে একটা দীর্ঘ কাহিনির শেষ। যাদের প্রথমে কষ্ট দিয়ে সতর্ক করা হয়েছিল, পরে সবকিছু দেওয়া হয়েছিল, তাদের শেষ মানুষটি পর্যন্ত কেটে ফেলা হলো। ধ্বংসের ছবিতে আয়াতটি থামে না। সঙ্গে সঙ্গে প্রশংসায় চলে যায়: সমস্ত প্রশংসা আল্লাহর, যিনি জগৎসমূহের রব। কারও সর্বনাশে খুশি হওয়া এ প্রশংসার অর্থ নয়। প্রশংসা সেই রবের, যিনি কথা রাখেন, রাসূলদের সতর্কবাণী বৃথা যেতে দেন না, আর জুলুমকে চিরকাল দাঁড়িয়ে থাকতে দেন না। এভাবে পড়লে আয়াতটি আমার কাছেও কিছু চায়। ইনসাফ কি আমি কেবল অন্যের বেলায় চাই? আর আমার আলহামদু লিল্লাহ কি শুধু মুখের অভ্যাস, নাকি এই ভরসা যে শেষটা দেখার আগেও তিনি ন্যায়বান?",
+    "pointsEn": [
+      "When I say al-hamdu lillah, what am I praising Him for, and does my praise ever include His justice as well as His gifts?",
+      "Is there a wrong in my own life that I keep only because no consequence has reached me yet?",
+      "When I hear of someone's downfall, is my first response a look at myself, or a satisfaction I would be ashamed to name?",
+      "Which warning have I filed away as finished business simply because time has passed since I heard it?",
+      "Do I trust that the Lord of the worlds will not leave wrong standing, even when I cannot see how it ends?"
+    ],
+    "pointsBn": [
+      "আলহামদু লিল্লাহ বলার সময় আমি আসলে কিসের জন্য তাঁর প্রশংসা করি? তাঁর দানের পাশাপাশি তাঁর ইনসাফের জন্যও কি কখনো করি?",
+      "আমার জীবনে এমন কোনো অন্যায় কি আছে, যা আমি ধরে রেখেছি শুধু এ কারণে যে এখনো কোনো পরিণতি আমার কাছে পৌঁছায়নি?",
+      "কারও পতনের খবর শুনলে আমার প্রথম প্রতিক্রিয়া কী হয়: নিজের দিকে তাকানো, নাকি এমন এক তৃপ্তি যার নাম মুখে আনতে লজ্জা লাগবে?",
+      "কোন সতর্কবাণীকে আমি চুকেবুকে যাওয়া ব্যাপার ধরে নিয়েছি, কেবল এজন্য যে শোনার পর অনেক দিন কেটে গেছে?",
+      "জগৎসমূহের রব জুলুমকে টিকে থাকতে দেবেন না, শেষটা কোথায় তা না দেখেও কি আমি এ ভরসা রাখি?"
+    ],
+    "lessonEn": "Praise Allah for His justice and His kept word, never for anyone's ruin, and leave wrongdoing while a warning is still only a warning.",
+    "lessonBn": "আল্লাহর প্রশংসা করুন তাঁর ইনসাফ আর রক্ষা করা ওয়াদার জন্য, কারও সর্বনাশের জন্য নয়। আর সতর্কবাণী যতক্ষণ কেবল সতর্কবাণী, ততক্ষণেই জুলুম ছেড়ে দিন।"
   }
 };
 

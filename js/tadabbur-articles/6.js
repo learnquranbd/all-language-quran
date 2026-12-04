@@ -3223,6 +3223,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:45": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words After the Seizure",
+          "bn": "আকস্মিক পাকড়াওয়ের পর নয় শব্দ"
+        },
+        "p": [
+          {
+            "en": "This is the closing verse of a short passage that begins at 6:42: nations before the Prophet ﷺ seized with poverty and hardship so that they might humble themselves, then a refusal, then doors opened, then a sudden seizure. The shipped reflection on 6:43 already walks that sequence. This verse adds where it ends, in nine Arabic words: fa-qutti'a dabiru l-qawmi lladhina zalamu, wa-l-hamdu lillahi rabbi l-'alamin. So the last of the people who did wrong was cut off; and praise belongs to Allah, Lord of the worlds.",
+            "bn": "৬:৪২ থেকে শুরু হওয়া ছোট একটি অনুচ্ছেদের শেষ আয়াত এটি। নবী ﷺ-এর আগের জাতিগুলোকে অভাব আর দুঃখ-কষ্ট দিয়ে ধরা হয়েছিল, যেন তারা বিনীত হয়। এরপর এলো তাদের অস্বীকার, তারপর খুলে দেওয়া দরজা, শেষে হঠাৎ পাকড়াও। ৬:৪৩ আয়াতের আলোচনায় এ ধারা আগেই দেখানো হয়েছে। এ আয়াত জানায় ধারাটি কোথায় গিয়ে থামল, আর তা বলে আরবি নয়টি শব্দে: ফাকুত্তিআ দাবিরুল কাওমিল্লাযীনা যালামূ, ওয়াল হামদু লিল্লাহি রাব্বিল আলামীন। অর্থাৎ যারা জুলুম করেছিল, সেই সম্প্রদায়ের শেষজনকেও কেটে ফেলা হলো। আর সমস্ত প্রশংসা আল্লাহর, যিনি জগৎসমূহের রব।"
+          },
+          {
+            "en": "The two halves are joined by wa, and they do different work. The first is a report in a passive verb that names no agent and lingers on no detail. The second is a sentence of praise that names Allah as Lord of all the worlds. Ibn Kathir's Arabic, in the text filed under this verse, is a single line: it quotes the sudden seizure of 6:44 and follows it with the words as He said, and then this verse, setting the two as event and outcome. The article takes the halves in turn.",
+            "bn": "দুই অংশকে জুড়েছে একটি ওয়া, কিন্তু দুই অংশের কাজ আলাদা। প্রথমটি একটি খবর। ক্রিয়াটি কর্মবাচ্যে, কে কাটল তার নাম নেই, কোনো খুঁটিনাটিতেও আয়াত দাঁড়ায় না। দ্বিতীয়টি প্রশংসার বাক্য, যেখানে আল্লাহকে জগৎসমূহের রব বলে ডাকা হয়েছে। এ আয়াতের নিচে রাখা ইবন কাসীরের আরবি পাঠ মাত্র এক লাইন। তিনি ৬:৪৪-এর আকস্মিক পাকড়াওয়ের অংশটি উদ্ধৃত করেন, তারপর বলেন, যেমন আল্লাহ বলেছেন, আর এনে দেন এ আয়াত। ফলে দুই আয়াত দাঁড়ায় ঘটনা আর পরিণতি হিসেবে। এ লেখা দুই অংশকে একে একে দেখবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One at the Rear",
+          "bn": "যে থাকে সবার পেছনে"
+        },
+        "p": [
+          {
+            "en": "Dabir is the key word of the first half. At-Tabari defines dabir al-qawm as the one who comes behind a people, the one at their rear and the last of them, and cites the usage: dabara l-qawma fulanun yadburuhum dabran wa duburan, said when someone is the last of them. Al-Baghawi gives the same gloss, akhiruhum, the last of them, with the same verb forms. Al-Qurtubi defines al-dabir as al-akhir, and adds that one is said to dabara a people when he is last of them in arriving.",
+            "bn": "প্রথম অংশের মূল শব্দ দাবির। তাবারী বলেন, কোনো সম্প্রদায়ের দাবির হলো সে, যে তাদের পেছনে আসে, তাদের পেছনের সারিতে থাকে, তাদের মধ্যে সবার শেষে। আরবদের মুখের ব্যবহারও তিনি দেখান: কেউ যখন দলের সবার শেষে থাকে, তখন বলা হয়, অমুক দলটির দাবির হয়েছে। বাগাভীও একই অর্থ দেন, আখিরুহুম, তাদের শেষজন, আর একই ক্রিয়ারূপ উল্লেখ করেন। কুরতুবীর সংজ্ঞায় আদ-দাবির মানে আল-আখির। তিনি যোগ করেন, আসার বেলায় যে দলের সবার শেষে পৌঁছায়, তার ক্ষেত্রেই এ ক্রিয়া বলা হয়।"
+          },
+          {
+            "en": "At-Tabari and al-Qurtubi both bring a line of Umayya ibn Abi s-Salt as a witness to the usage: fa-uhliku bi-'adhabin hassa dabirahum, fa-ma stata'u lahu sarfan wa la ntasaru. They were destroyed by a punishment that stripped away their last, and they could neither turn it aside nor help themselves. Al-Qurtubi then states what the word means in this verse: their successors were cut off, their offspring and others, so that no remnant of them remained. The rear guard was taken along with the rest.",
+            "bn": "শব্দটির এ ব্যবহারের সাক্ষী হিসেবে তাবারী ও কুরতুবী দুজনেই উমাইয়া ইবন আবিস সালতের একটি পঙ্‌ক্তি আনেন: ফাউহলিকূ বিআযাবিন হাসসা দাবিরাহুম, ফামাসতাতাউ লাহু সারফান ওয়ালান তাসারূ। তাদের ধ্বংস করা হলো এমন শাস্তিতে, যা তাদের শেষজনকেও মুছে দিল। সে শাস্তি তারা ফেরাতেও পারল না, নিজেদের রক্ষাও করতে পারল না। এরপর কুরতুবী বলেন, এ আয়াতে শব্দটির অর্থ কী। তাদের পরে যারা আসত, তাদের বংশধর ও অন্যরা, সবাই কেটে গেল। তাদের কোনো অবশিষ্টই রইল না। পেছনের সারিও বাকিদের সঙ্গেই চলে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Root, Rear, Every Last One",
+          "bn": "শিকড়, পেছন, শেষজন পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own paraphrase is istu'sila: the people who were insolent toward their Lord were extirpated to the last of them, and not one was left who was not destroyed suddenly when Allah's punishment came. He then cites two early readings by their chains. As-Suddi: the asl, the root, of those who did wrong was cut. Ibn Zayd: istu'silu, they were uprooted. Al-Qurtubi relays Qutrub in nearly the same words, that they were uprooted and destroyed. Root and rear are two pictures of one result.",
+            "bn": "তাবারী নিজের ভাষায় বলেন, ইস্তু'সিলা: যারা রবের বিরুদ্ধে ঔদ্ধত্য দেখিয়েছিল, তাদের শেষজন পর্যন্ত মূলসহ উপড়ে ফেলা হলো। আল্লাহর শাস্তি যখন এলো, হঠাৎ ধ্বংস হয়নি এমন একজনও বাকি থাকল না। এরপর তিনি সনদসহ দুটি প্রাচীন ব্যাখ্যা আনেন। সুদ্দী বলেন, যারা জুলুম করেছিল তাদের আসল, অর্থাৎ শিকড় কেটে দেওয়া হলো। ইবন যায়দ বলেন, ইস্তু'সিলূ, তাদের সমূলে উৎখাত করা হলো। কুরতুবী কুতরুব থেকে প্রায় একই কথা আনেন: তাদের উপড়ে ফেলা হলো, ধ্বংস করা হলো। শিকড় আর পেছনের সারি, একই পরিণতির দুটি ছবি।"
+          },
+          {
+            "en": "The shorter commentaries agree on that result. Al-Muyassar: they were extirpated and destroyed, and not one of them remained. Al-Baghawi: they were rooted out by the punishment, with no remnant left. As-Sa'di uses another verb, istulimu bil-'adhab, they were cut down by the punishment, and adds that every tie and means they had was severed with them. Al-Qurtubi also relays, without a grading, a report from Ibn Mas'ud (RA) that uses the word for coming late to prayer, and notes that tadbir, planning, shares the root. Both are mentioned only for the word.",
+            "bn": "সংক্ষিপ্ত তাফসীরগুলোও এ পরিণতির কথাই বলে। মুয়াসসার বলে, তাদের সমূলে ধ্বংস করা হলো, একজনও টিকে রইল না। বাগাভীর ভাষায়, শাস্তি দিয়ে তাদের উপড়ে ফেলা হলো, কোনো অবশিষ্ট থাকল না। সা'দী আনেন ভিন্ন এক ক্রিয়া, ইসতুলিমূ বিল আযাব: শাস্তি তাদের কেটে নামিয়ে দিল। তিনি যোগ করেন, তাদের সব বন্ধন আর অবলম্বনও তাদের সঙ্গে ছিন্ন হয়ে গেল। কুরতুবী কোনো মান উল্লেখ না করে ইবন মাসউদ (রাঃ)-এর একটি বর্ণনা আনেন, যেখানে শব্দটি নামাজে দেরিতে আসার অর্থে এসেছে। তিনি এও বলেন, তাদবীর বা পরিকল্পনা একই ধাতু থেকে। দুটোই এখানে শুধু শব্দের খাতিরে উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Verse Calls Wrongdoers",
+          "bn": "আয়াত কাদের যালিম বলে"
+        },
+        "p": [
+          {
+            "en": "Al-ladhina zalamu, those who did wrong. The verse does not leave the phrase open, because the passage has already described these people. At-Tabari glosses them as those who were insolent toward their Lord, denied His messengers and went against His command. Al-Muyassar says they were destroyed when they disbelieved in Allah and denied His messengers. Both readings tie the wrong to the passage itself: nations to whom messengers were sent, who were warned with hardship, given ease, and still refused.",
+            "bn": "আল্লাযীনা যালামূ, যারা জুলুম করেছিল। শব্দটিকে আয়াত খোলা রেখে দেয়নি, কারণ এ লোকদের পরিচয় অনুচ্ছেদ আগেই দিয়েছে। তাবারীর ব্যাখ্যায় তারা সেই লোক, যারা রবের বিরুদ্ধে ঔদ্ধত্য দেখিয়েছিল, তাঁর রাসূলদের মিথ্যাবাদী বলেছিল আর তাঁর আদেশের বিরোধিতা করেছিল। মুয়াসসার বলে, আল্লাহকে অস্বীকার করা আর তাঁর রাসূলদের মিথ্যাবাদী বলার কারণেই তারা ধ্বংস হয়েছিল। দুই ব্যাখ্যাই জুলুমকে বেঁধে রাখে অনুচ্ছেদের ভেতরে। কথা সেই জাতিগুলোর, যাদের কাছে রাসূল এসেছিলেন, যাদের কষ্ট দিয়ে সতর্ক করা হয়েছিল, স্বাচ্ছন্দ্য দেওয়া হয়েছিল, তবু তারা মুখ ফিরিয়ে নিয়েছিল।"
+          },
+          {
+            "en": "That matters for how the verse is read. It is not a statement that every sinner is cut off in this world, and neither commentary widens it so. 6:47, two verses on, asks whether any but the wrongdoing people will be destroyed; it is pointed to here, not opened. No fetched commentary attaches a hadith to this verse, and none is offered here. What the verse gives is a report about peoples the Qur'an has just described, followed at once by praise.",
+            "bn": "আয়াত কীভাবে পড়া হবে, সেখানে এ কথার গুরুত্ব আছে। প্রত্যেক গুনাহগারকে দুনিয়াতেই কেটে ফেলা হয়, আয়াত এমন কথা বলে না। কোনো তাফসীরও একে এতদূর টেনে নেয় না। দুই আয়াত পরে ৬:৪৭ প্রশ্ন করে, যালিম সম্প্রদায় ছাড়া আর কে ধ্বংস হবে। এখানে শুধু সেদিকে ইশারা রইল, আলোচনা নয়। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস আনা হলো না। আয়াত যা দেয় তা হলো, কুরআন এইমাত্র যাদের বর্ণনা দিল তাদের খবর, আর তার পরপরই প্রশংসা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise for a Promise Kept",
+          "bn": "রক্ষিত ওয়াদার প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "Wa-l-hamdu lillahi rabbi l-'alamin. At-Tabari explains al-hamd here as complete praise and full thanks, belonging to Allah, Lord of the worlds, and he states its object precisely. It is for His favour to His messengers and to the people who obey Him: making their proofs prevail over the disbelievers who opposed them, and making true what the messengers had warned of for disbelief and denial, namely Allah's vengeance and His swift punishment. In his reading the praise is for a promise kept and a proof upheld.",
+            "bn": "ওয়াল হামদু লিল্লাহি রাব্বিল আলামীন। তাবারী বলেন, এখানে হামদ মানে পূর্ণ প্রশংসা আর পূর্ণ কৃতজ্ঞতা, যা জগৎসমূহের রব আল্লাহর প্রাপ্য। কিসের জন্য, সেটাও তিনি নির্দিষ্ট করে বলেন। তাঁর রাসূল আর তাঁর আনুগত্যকারীদের প্রতি তাঁর অনুগ্রহের জন্য। বিরোধী কাফিরদের সামনে তিনি রাসূলদের প্রমাণকে বিজয়ী করেছেন। কুফর আর মিথ্যারোপের পরিণাম হিসেবে রাসূলরা যে সতর্কবাণী দিয়েছিলেন, অর্থাৎ আল্লাহর প্রতিশোধ ও তাঁর দ্রুত শাস্তি, তাও সত্য করে দেখিয়েছেন। তাবারীর পাঠে প্রশংসাটা রক্ষিত ওয়াদা আর টিকে থাকা প্রমাণের।"
+          },
+          {
+            "en": "Al-Baghawi frames it as Allah praising Himself for cutting off their last, because that was a favour to the messengers. He mentions the praise, al-Baghawi says, to teach the messengers and those who believed in them to praise Allah for sparing them the harm of the wrongdoers, and so that Muhammad ﷺ and his Companions would praise their Lord when He destroyed those who denied. Al-Muyassar gives the same thanks in one phrase: for His help to His allies and the destruction of His enemies.",
+            "bn": "বাগাভীর ব্যাখ্যায় আল্লাহ এখানে নিজেই নিজের প্রশংসা করছেন তাদের শেষজনকে কেটে ফেলার জন্য, কারণ সেটি ছিল রাসূলদের প্রতি অনুগ্রহ। বাগাভী বলেন, প্রশংসার কথা এসেছে শেখানোর জন্য। রাসূলগণ আর তাঁদের উপর যারা ঈমান এনেছে, তারা যেন যালিমদের অনিষ্ট থেকে রক্ষা পাওয়ায় আল্লাহর প্রশংসা করে। আর মুহাম্মাদ ﷺ ও তাঁর সাহাবীগণ যেন তাঁদের রবের প্রশংসা করেন, যখন তিনি মিথ্যারোপকারীদের ধ্বংস করেন। মুয়াসসার একই কৃতজ্ঞতা বলে এক বাক্যে: তাঁর বন্ধুদের সাহায্য আর তাঁর শত্রুদের ধ্বংসের জন্য।"
+          },
+          {
+            "en": "As-Sa'di places the praise on what Allah decreed and ordained, the destruction of those who denied, and gives his reason: by it His signs become clear, His honouring of His allies and His abasing of His enemies are seen, and the truth of what the messengers brought is shown. In his reading the praise is for things made manifest. Across these readings, the object of praise is never the suffering as such. It is the Lord who decreed, and what His decree made plain.",
+            "bn": "সা'দী প্রশংসাকে রাখেন আল্লাহর ফয়সালা আর তাকদীরের উপর, অর্থাৎ মিথ্যারোপকারীদের ধ্বংসের উপর। কারণও তিনি জানান। এর মাধ্যমে তাঁর নিদর্শন স্পষ্ট হয়, তাঁর বন্ধুদের সম্মান আর তাঁর শত্রুদের লাঞ্ছনা চোখে পড়ে, আর রাসূলরা যা এনেছিলেন তার সত্যতা প্রকাশ পায়। সা'দীর পাঠে প্রশংসা সেই বিষয়গুলোর জন্য, যা প্রকাশ্য হয়ে উঠল। এ ব্যাখ্যাগুলোর কোথাও প্রশংসার বিষয় দুর্ভোগ নিজে নয়। প্রশংসা সেই রবের, যিনি ফয়সালা করেছেন, আর তাঁর ফয়সালা যা স্পষ্ট করে দিল তার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Answers, Neither Chosen",
+          "bn": "দুই উত্তর, কোনোটি বাছাই নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi keeps two answers to the question of what the praise is for, each introduced with qila, it is said. One: it is for their destruction. The other: it is instruction to the believers in how to praise Him. He does not choose between them, and neither does this article. The other commentators lean in different directions: at-Tabari toward the favour to the messengers and the warning fulfilled, al-Baghawi toward teaching, as-Sa'di toward signs made clear. These can sit together, but they are not the same claim.",
+            "bn": "প্রশংসা কিসের জন্য, এ প্রশ্নে কুরতুবী দুটি উত্তর রাখেন, দুটিই কীলা, বলা হয়, দিয়ে শুরু। একটি: তাদের ধ্বংসের জন্য। অন্যটি: মুমিনদের শেখানো, কীভাবে তাঁর প্রশংসা করতে হয়। তিনি কোনোটিকে বেছে নেন না, এ লেখাও নেবে না। অন্য তাফসীরকারেরা ঝুঁকেছেন ভিন্ন ভিন্ন দিকে। তাবারী রাসূলদের প্রতি অনুগ্রহ আর পূর্ণ হওয়া সতর্কবাণীর দিকে, বাগাভী শিক্ষার দিকে, সা'দী স্পষ্ট হওয়া নিদর্শনের দিকে। কথাগুলো একসঙ্গে থাকতে পারে, তবে তিনটি একই দাবি নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads a hint in the order of the words: whenever the wrongdoers and the unjust are visited by some punishment or calamity, that is a blessing for the whole world, for which people should be grateful. That is Ma'arif's reading of a divine punishment as the Qur'an itself reports one. It gives no one the standing to declare which present calamity is such a punishment, or to celebrate a disaster that has fallen on people. The verse reports; it does not appoint judges.",
+            "bn": "মাআরিফুল কুরআন শব্দের বিন্যাসে একটি ইঙ্গিত দেখে। যালিম আর অন্যায়কারীদের উপর যখনই কোনো শাস্তি বা বিপদ আসে, তা গোটা দুনিয়ার জন্য নিয়ামত, যার জন্য মানুষের শোকর করা উচিত। এ হলো আল্লাহর এমন শাস্তি সম্পর্কে মাআরিফের পাঠ, যার খবর কুরআন নিজে দিয়েছে। আজকের কোন বিপদ সেই শাস্তি, তা ঘোষণা করার অধিকার এ কথা কাউকে দেয় না। মানুষের উপর নেমে আসা কোনো দুর্যোগ নিয়ে উৎসব করার অনুমতিও দেয় না। আয়াত খবর দেয়, বিচারক নিয়োগ করে না।"
+          },
+          {
+            "en": "Al-Qurtubi ends with a conclusion of his own: the verse contains the proof that wrongdoing must be left, because of what follows it, the cutting off of the remnant leading on to lasting punishment, while He who cuts off deserves praise from everyone who praises. His conclusion turns the verse inward. The reader is not asked to watch for the ruin of others but to give up his own wrongdoing while it can still be given up.",
+            "bn": "কুরতুবী শেষ করেন নিজের এক সিদ্ধান্তে। এ আয়াতে প্রমাণ আছে যে জুলুম ছেড়ে দেওয়া অবশ্যকর্তব্য। কারণ জুলুমের পেছনে আসে অবশিষ্টদের কেটে ফেলা, আর সেখান থেকে স্থায়ী শাস্তি। আর যিনি কেটে ফেলেন, তিনি প্রত্যেক প্রশংসাকারীর প্রশংসার যোগ্য। কুরতুবীর এ সিদ্ধান্ত আয়াতের মুখ পাঠকের নিজের দিকে ঘুরিয়ে দেয়। অন্যের সর্বনাশের অপেক্ষায় থাকতে পাঠককে বলা হচ্ছে না। বলা হচ্ছে, নিজের জুলুম ছেড়ে দিতে, ছাড়ার সময় থাকতে থাকতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Else the Words Return",
+          "bn": "শব্দগুলো আর কোথায় ফেরে"
+        },
+        "p": [
+          {
+            "en": "The phrase about cutting the dabir recurs. 7:72 says it of Hud's people, 'Ad, after 7:65 names them: We saved him and those with him by a mercy from Us, and cut off the last of those who denied Our signs. 15:66 says it of the people of Lut: the decree was conveyed to him that the last of these would be cut off by morning. 8:7 speaks to believers of two parties and says Allah willed to establish the truth by His words and cut off the last of the disbelievers. Each time it falls on people the text names as deniers or disbelievers.",
+            "bn": "দাবির কেটে ফেলার কথা কুরআনে আবারও এসেছে। ৭:৬৫ আয়াতে আদ জাতি আর হূদ (আঃ)-এর নাম আসার পর ৭:৭২ বলে: আমি তাঁকে ও তাঁর সঙ্গীদের নিজ রহমতে রক্ষা করলাম, আর যারা আমার আয়াতকে মিথ্যা বলেছিল তাদের শেষজনকেও কেটে দিলাম। ১৫:৬৬ বলে লূত (আঃ)-এর সম্প্রদায়ের কথা: তাঁকে জানিয়ে দেওয়া হলো, ভোর হতেই এদের শেষজনকেও কেটে ফেলা হবে। ৮:৭ মুমিনদের দুই দলের কথা বলে, আর জানায় আল্লাহ চেয়েছিলেন নিজের বাণী দিয়ে সত্যকে প্রতিষ্ঠা করতে আর কাফিরদের শেষজনকেও কেটে দিতে। প্রতিবারই কথাটি পড়েছে তাদের উপর, যাদের আয়াত নিজেই মিথ্যারোপকারী বা কাফির বলেছে।"
+          },
+          {
+            "en": "The praise formula has company too. It is 1:2, the second verse of al-Fatiha. 10:10 makes it the last of the call of the people of Paradise. 37:182 closes Surat as-Saffat with it, right after peace upon the messengers in 37:181. 39:75 places it after judgment has been made between them in truth, as what is said. 40:65 joins it to the command to call on Him with sincere devotion. In that company the sentence reads as what the Qur'an says when a matter has been settled with truth.",
+            "bn": "প্রশংসার এ বাক্যেরও সঙ্গী আছে। এটিই ১:২, সূরা ফাতিহার দ্বিতীয় আয়াত। ১০:১০ একে জান্নাতবাসীদের দু'আর শেষ কথা বানায়। ৩৭:১৮২ এ বাক্য দিয়েই সূরা সাফফাত শেষ করে, ৩৭:১৮১-এ রাসূলদের প্রতি সালামের ঠিক পরে। ৩৯:৭৫ এটিকে রাখে তাদের মাঝে ন্যায়ের সঙ্গে ফয়সালা হয়ে যাওয়ার পর, যে কথা তখন বলা হবে। ৪০:৬৫ একে জুড়ে দেয় একনিষ্ঠভাবে তাঁকে ডাকার আদেশের সঙ্গে। এ সঙ্গীদের পাশে রাখলে বাক্যটিকে মনে হয় সেই কথা, যা কুরআন বলে কোনো বিষয় সত্যের সঙ্গে মীমাংসা হয়ে গেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise Without Gloating",
+          "bn": "উল্লাস নয়, প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "The verse is easy to misuse. Its praise is addressed to Allah. Even in the readings that tie it to the destruction itself, as one of al-Qurtubi's two readings and al-Muyassar do, the One praised is the One who decreed it and kept His messengers' word. None of the commentators fetched for this verse asks the reader to take pleasure in anyone's suffering. Whoever reads it as permission to gloat over a fallen people has read his own appetite into a sentence about his Lord.",
+            "bn": "এ আয়াতের অপব্যবহার সহজ। এর প্রশংসা আল্লাহর দিকে। যে ব্যাখ্যাগুলো প্রশংসাকে ধ্বংসের সঙ্গেই বাঁধে, যেমন কুরতুবীর দুই ব্যাখ্যার একটি আর মুয়াসসার, সেখানেও প্রশংসিত তিনিই, যিনি ফয়সালা করেছেন আর রাসূলদের দেওয়া কথা রেখেছেন। এ আয়াতের জন্য দেখা কোনো তাফসীরকার পাঠককে কারও দুর্ভোগে আনন্দ পেতে বলেননি। কেউ যদি একে কোনো পতিত জাতিকে নিয়ে উল্লাসের অনুমতি বানায়, তবে রবের সম্পর্কে বলা এক বাক্যে সে নিজের লালসাই ঢুকিয়ে দিল।"
+          },
+          {
+            "en": "So it needs saying plainly. This verse describes what befell those nations as the text describes it. It licenses nothing against any living person or community, and it is no key for reading today's disasters, wars or deaths as verdicts on the people who suffer them. Whoever uses it that way claims a knowledge the verse keeps for the Lord of the worlds. The commentators kept the word wrongdoers tied to the peoples the passage describes, and the reader should keep it there too.",
+            "bn": "তাই কথাটা সোজাসুজি বলা দরকার। এ আয়াত সেই জাতিগুলোর পরিণতির বর্ণনা দেয়, ঠিক যেভাবে কুরআন বর্ণনা করেছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের কোনো দুর্যোগ, যুদ্ধ বা মৃত্যুকে ভুক্তভোগীদের উপর রায় হিসেবে পড়ার চাবিও এটি নয়। যে এভাবে ব্যবহার করে, সে এমন জ্ঞানের দাবি করে যা আয়াত জগৎসমূহের রবের জন্যই রেখেছে। তাফসীরকারেরা যালিম শব্দটিকে অনুচ্ছেদে বর্ণিত জাতিগুলোর সঙ্গেই বেঁধে রেখেছেন। পাঠকেরও উচিত সেখানেই রাখা।"
+          },
+          {
+            "en": "What the verse does ask of a reader is quieter. Al-Qurtubi named the first part: leave wrongdoing. A warning that is ignored does not stay a warning for ever. The second is in the praise itself. To say al-hamdu lillahi rabbi l-'alamin and mean it is to trust that the Lord of all the worlds will not let wrong stand, and to carry that trust into the wrongs a person has suffered without turning it into contempt for anyone.",
+            "bn": "পাঠকের কাছে আয়াত যা চায়, তা অনেক নীরব। প্রথম অংশটির নাম কুরতুবী নিজেই বলে দিয়েছেন: জুলুম ছেড়ে দিন। অবহেলা করা সতর্কবাণী চিরকাল শুধু সতর্কবাণী হয়ে থাকে না। দ্বিতীয় অংশটি প্রশংসার ভেতরেই। মন থেকে আলহামদু লিল্লাহি রাব্বিল আলামীন বলার অর্থ এই ভরসা রাখা যে, সমস্ত জগতের রব জুলুমকে টিকে থাকতে দেবেন না। নিজের উপর হওয়া অন্যায়ের বেলাতেও এ ভরসা নিয়ে চলা, অথচ তাকে কারও প্রতি অবজ্ঞায় পরিণত না করা।"
+          }
+        ]
+      }
+    ]
+  },
   "6:48": {
     "sections": [
       {
