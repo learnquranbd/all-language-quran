@@ -16523,6 +16523,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:267": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Manner to the Thing",
+          "bn": "দেওয়ার ধরন থেকে দেওয়ার জিনিসে"
+        },
+        "p": [
+          {
+            "en": "The preceding verses guard the act of giving: reminders and hurt can undo it (2:264), and it can be lost exactly when it is needed (2:266). Now the passage turns from how a gift is given to what is given. The call opens again with O you who believe, and the command is anfiqu, spend. At-Tabari glosses it as pay zakat and give charity, and relays from Ibn Abbas, through Ali ibn Abi Talha, a single word: give in charity.",
+            "bn": "এর ঠিক আগের আয়াতগুলো দানকে পাহারা দেয়। খোঁটা আর কষ্ট দান নষ্ট করে দেয় (২:২৬৪), আর ঠিক প্রয়োজনের মুহূর্তেই তা হারিয়ে যেতে পারে (২:২৬৬)। এবার আলোচনা মোড় নেয়। কীভাবে দেওয়া হচ্ছে, সে প্রশ্ন থেকে আসে কী দেওয়া হচ্ছে, সেই প্রশ্নে। ডাক আবার শুরু হয় হে মুমিনগণ বলে, আর আদেশটি হলো আনফিকূ, ব্যয় করো। তাবারী এর ব্যাখ্যা করেন: যাকাত দাও, সদকা করো। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে তিনি আনেন এক শব্দের ব্যাখ্যা: সদকা করো।"
+          },
+          {
+            "en": "The verse moves in three steps. A command: spend from the tayyibat, the good things, of what you have earned and of what We brought out of the earth for you. A prohibition: do not aim for the khabith, the bad, to spend from it, when you would not take it yourselves except by closing your eyes to it. A reminder: know that Allah is ghani, free of need, and hamid, praised. Almost every phrase carried several readings among the early commentators, and those readings are kept side by side below.",
+            "bn": "আয়াতটি এগোয় তিনটি ধাপে। প্রথমে আদেশ: তোমাদের উপার্জনের তাইয়িবাত, অর্থাৎ ভালো জিনিস থেকে ব্যয় করো, আর জমিন থেকে তোমাদের জন্য যা বের করেছি তা থেকেও। তারপর নিষেধ: খাবীস, অর্থাৎ মন্দটা বেছে নিয়ে তা থেকে ব্যয় করার ইচ্ছা করো না, অথচ চোখ বুজে না নিলে তোমরা নিজেরা তা নিতে না। শেষে স্মরণ: জেনে রাখো, আল্লাহ গনী, অভাবমুক্ত, আর হামীদ, প্রশংসিত। প্রায় প্রতিটি অংশের একাধিক ব্যাখ্যা পাওয়া যায় প্রথম যুগের তাফসীরকারদের কাছে। নিচে সেগুলো পাশাপাশি রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owed Due or Freewill Gift",
+          "bn": "পাওনা আদায়, নাকি স্বেচ্ছার দান"
+        },
+        "p": [
+          {
+            "en": "Which spending is meant? Al-Qurtubi records the disagreement. Ali ibn Abi Talib, Ubayda as-Salmani and Ibn Sirin said it is the obligatory zakat, and that the verse forbids paying it in poor goods in place of good. At-Tabari gives Ali's account through Ubayda: a man would cut his dates, set the good ones aside, and hand the collector the inferior. Ubayda told Ibn Sirin the verse concerns what is obligatory, and that there is no harm in a man giving a single date voluntarily.",
+            "bn": "কোন ব্যয়ের কথা বলা হচ্ছে? কুরতুবী মতভেদটি লিখে রেখেছেন। আলী ইবন আবী তালিব (রাঃ), উবাইদা আস-সালমানী আর ইবন সীরীনের মতে এটি ফরজ যাকাত। ভালোর বদলে খারাপ জিনিস দিয়ে যাকাত আদায় করতে আয়াত নিষেধ করছে। তাবারী উবাইদার সূত্রে আলী (রাঃ)-এর বর্ণনা আনেন: কেউ খেজুর কেটে ভালোগুলো আলাদা করে রাখত, আর যাকাত আদায়কারী এলে তার হাতে দিত নিকৃষ্টগুলো। উবাইদা ইবন সীরীনকে বলেছিলেন, আয়াতটি ফরজের ব্যাপারে। নফল হিসেবে কেউ একটিমাত্র খেজুর দিলেও তাতে দোষ নেই।"
+          },
+          {
+            "en": "Ibn Atiyya, quoted by al-Qurtubi, reads the words of al-Bara' ibn Azib, al-Hasan and Qatada the other way: the verse urges people to volunteer only what is chosen and good. Ibn Kathir calls the spending here sadaqa, on the word of Ibn Abbas. The first side argues that a command binds; the second, that the form can also urge, and that Allah most deserves the best. Ibn Atiyya says the verse covers both. Ibn al-Arabi argues that a defective item may never be taken in the obligatory due, overlooked or not, so the clause about overlooking fits voluntary giving.",
+            "bn": "অন্যদিকে কুরতুবী ইবন আতিয়্যার কথা উদ্ধৃত করেন। তাঁর মতে বারা ইবন আযিব (রাঃ), হাসান ও কাতাদার কথার বাহ্যিক অর্থ হলো, আয়াতটি নফল দান নিয়ে। মানুষকে উৎসাহ দেওয়া হচ্ছে, নফল দিলে যেন বাছাই করা ভালো জিনিসটাই দেয়। ইবন কাসীর ইবন আব্বাস (রাঃ)-এর কথার ভিত্তিতে এখানকার ব্যয়কে বলেন সদকা। প্রথম পক্ষের যুক্তি, আদেশ মানেই বাধ্যবাধকতা। দ্বিতীয় পক্ষ বলে, আদেশের রূপ উৎসাহ বোঝাতেও আসে, আর সেরাটা পাওয়ার সবচেয়ে বড় হকদার আল্লাহ। ইবন আতিয়্যা বলেন, আয়াত দুটোকেই শামিল করে। ইবনুল আরাবীর যুক্তি: ফরজ যাকাতে ত্রুটিযুক্ত জিনিস কোনো অবস্থাতেই নেওয়া যায় না, চোখ বুজলেও না। তাই চোখ বুজে নেওয়ার কথাটা নফলের সঙ্গেই মেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Choicest, or the Lawful?",
+          "bn": "বাছাই করা সেরা, নাকি হালাল?"
+        },
+        "p": [
+          {
+            "en": "Tayyibat is read two ways. Most commentators, al-Qurtubi reports, take it as the good and chosen; at-Tabari reads it as sound gold and silver rather than the poor, and relays Ibn Abbas: from the best and most precious of your wealth. Al-Baghawi glosses it as the choicest, then records that Ibn Mas'ud and Mujahid said: from the lawful. Al-Qurtubi gives the lawful reading to Ibn Zayd. Ma'arif al-Qur'an notes that the occasion of revelation favours good, while the word's generality lets some read lawful, since a thing is fully good only when it is lawful.",
+            "bn": "তাইয়িবাত শব্দের দুই রকম ব্যাখ্যা আছে। কুরতুবী জানান, অধিকাংশ তাফসীরকার এর অর্থ নেন ভালো ও বাছাই করা জিনিস। তাবারীর ব্যাখ্যায় এ হলো খাঁটি সোনা-রূপা, নিকৃষ্টগুলো নয়। তিনি ইবন আব্বাস (রাঃ)-এর কথা আনেন: তোমাদের সম্পদের সবচেয়ে উত্তম ও মূল্যবান অংশ থেকে। বাগাভী অর্থ করেন সেরাগুলো, তারপর লেখেন, ইবন মাসউদ (রাঃ) ও মুজাহিদ বলেছেন: হালাল থেকে। কুরতুবী হালাল অর্থটি দেন ইবন যায়দের নামে। মাআরিফুল কুরআন বলে, আয়াত নাযিলের প্রেক্ষাপট ভালো অর্থের দিকে ইঙ্গিত করে। তবে শব্দের ব্যাপকতা দেখে কেউ কেউ হালাল অর্থ নিয়েছেন, কারণ হালাল না হলে কোনো জিনিস পুরোপুরি ভালো হয় না।"
+          },
+          {
+            "en": "What you have earned is explained too. Mujahid said: trade, or lawful trade; Ali and as-Suddi said: gold and silver. Al-Baghawi says the phrase shows that earning divides into good and bad. Abd Allah ibn Ma'qil, in Ibn Kathir, said the Muslim's earning is not khabith, but he should not give shrivelled dates, a debased dirham, or what has no good in it. Al-Baghawi also brings al-Miqdam's hadith, in al-Bukhari (2072) and not tied to this verse: Nobody has ever eaten a better meal than that which one has earned by working with one's own hands.",
+            "bn": "তোমাদের উপার্জন, এ কথারও ব্যাখ্যা আছে। মুজাহিদ বলেছেন: ব্যবসা, বা হালাল ব্যবসা। আলী (রাঃ) ও সুদ্দী বলেছেন: সোনা ও রূপা। বাগাভী বলেন, এ কথা থেকেই বোঝা যায় উপার্জন দুই রকম, ভালো ও মন্দ। ইবন কাসীর আবদুল্লাহ ইবন মা'কিলের কথা আনেন: মুসলিমের উপার্জন খাবীস নয়, তবে সে যেন শুকনো নষ্ট খেজুর, অচল দিরহাম আর অকেজো জিনিস দান না করে। বাগাভী মিকদাম (রাঃ)-এর হাদীসও আনেন, যা বুখারীতে আছে (২০৭২)। হাদীসটি এ আয়াতের সঙ্গে যুক্ত নয়। নবী ﷺ বলেছেন, একজন মানুষ নিজ হাতের পরিশ্রমে যা উপার্জন করে, তার চেয়ে উত্তম খাবার কেউ কখনো খায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grain, Fruit and Buried Ore",
+          "bn": "শস্য, ফল আর মাটির নিচের ধন"
+        },
+        "p": [
+          {
+            "en": "And from what We brought out of the earth for you. Ali, in at-Tabari, said: from grain and fruit and everything on which zakat is due; Mujahid said: from the fruit of the palms. At-Tabari names palms, vines, wheat and barley. Al-Qurtubi widens it to three categories, crops, minerals and rikaz, buried treasure, and treats each at length. Al-Baghawi reads the clause as the tenth taken from fruits and grains, and cites Ibn Umar's hadith, which al-Bukhari records (1483): a tenth on what rain, springs or ground water irrigate, and half a tenth on what is watered by drawing.",
+            "bn": "আর জমিন থেকে তোমাদের জন্য যা বের করেছি। তাবারীর বর্ণনায় আলী (রাঃ) বলেছেন: শস্য, ফল আর যেসব জিনিসে যাকাত আছে। মুজাহিদ বলেছেন: খেজুর গাছের ফল। তাবারী নাম ধরে বলেন খেজুর, আঙুর, গম ও যব। কুরতুবী একে তিনটি ভাগে ছড়িয়ে দেন: ফসল, খনিজ আর রিকায, অর্থাৎ মাটির নিচে পোঁতা ধন। প্রতিটি নিয়ে তিনি বিস্তারিত আলোচনা করেন। বাগাভীর মতে এখানে ফল ও শস্যের উশরের কথা। তিনি ইবন উমার (রাঃ)-এর হাদীস আনেন, যা বুখারীতে আছে (১৪৮৩): বৃষ্টি, ঝর্ণা বা মাটির রসে যে ফসল ভেজে তাতে দশ ভাগের এক ভাগ, আর পানি তুলে সেচ দেওয়া ফসলে তার অর্ধেক।"
+          },
+          {
+            "en": "On thresholds, al-Baghawi notes that most scholars require five awsuq before the tenth is due, while Abu Hanifa held it due on any quantity. He also brings Anas's hadith, in al-Bukhari (2320), general and not tied to this verse: There is none amongst the Muslims who plants a tree or sows seeds, and then a bird, or a person or an animal eats from it, but is regarded as a charitable gift for him. As-Sa'di gives the reason to spend: He made these easy to obtain, so give in thanks, meet part of your brothers' rights and purify your wealth.",
+            "bn": "পরিমাণের সীমা নিয়ে বাগাভী জানান, অধিকাংশ আলেমের মতে পাঁচ ওয়াসক না হলে উশর ওয়াজিব হয় না, আর আবু হানীফার মতে অল্প-বেশি সব পরিমাণেই ওয়াজিব। তিনি আনাস (রাঃ)-এর হাদীসও আনেন, যা বুখারীতে আছে (২৩২০)। এটিও সাধারণ বর্ণনা, এ আয়াতের সঙ্গে যুক্ত নয়। নবী ﷺ বলেছেন, কোনো মুসলিম গাছ লাগালে বা ফসল বুনলে তা থেকে পাখি, মানুষ বা পশু যা খায়, তা তার জন্য সদকা হয়ে যায়। সা'দী ব্যয়ের কারণটাও বলে দেন: তিনি এসব পাওয়া সহজ করে দিয়েছেন। তাই শোকর হিসেবে দাও, ভাইদের কিছু হক আদায় করো, নিজের সম্পদ পবিত্র করো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Date Clusters Between Two Pillars",
+          "bn": "দুই খুঁটির মাঝে খেজুরের কাঁদি"
+        },
+        "p": [
+          {
+            "en": "The verse came with a setting, reported by al-Bara' ibn Azib of the Ansar. At-Tirmidhi records it (2987) through Abu Malik: they owned palms, and each man brought clusters in proportion to his harvest and hung them in the Mosque. The people of the Suffa had no food; a hungry man would strike a cluster with his stick and eat what fell. Some who had no desire for good brought clusters of shrivelled, hard dates, or a broken cluster, and hung them, and the verse came down. Al-Bara' ends: So after that, one of us would bring the best that we had.",
+            "bn": "আয়াত নাযিলের একটি প্রেক্ষাপট আছে। আনসারী সাহাবী বারা ইবন আযিব (রাঃ) তা বর্ণনা করেছেন, আর আবু মালিকের সূত্রে তিরমিযী তা লিপিবদ্ধ করেছেন (২৯৮৭)। আনসাররা ছিলেন খেজুর বাগানের মালিক। প্রত্যেকে নিজ ফলনের কম-বেশি অনুযায়ী কাঁদি এনে মসজিদে ঝুলিয়ে দিতেন। সুফফার লোকদের কোনো খাবার ছিল না। কারও খিদে পেলে লাঠি দিয়ে কাঁদিতে বাড়ি দিত, আর যা ঝরে পড়ত তা খেত। ভালো কাজে যাদের আগ্রহ ছিল না, এমন কিছু লোক শুকনো শক্ত খেজুরের কাঁদি বা ভাঙা কাঁদি এনে ঝুলিয়ে দিত। তখন এ আয়াত নাযিল হয়। বারা (রাঃ) শেষে বলেন: এরপর আমাদের প্রত্যেকে নিজের কাছে থাকা সবচেয়ে ভালোটা নিয়ে আসত।"
+          },
+          {
+            "en": "At-Tirmidhi's grading, on the page fetched, reads hasan gharib sahih; Ibn Kathir quotes it as hasan gharib. A second chain from al-Bara', through Adi ibn Thabit, is in at-Tabari, Ibn Kathir and Ibn Majah (1822), whose page shows no grading: a rope between two pillars, the poor of the Muhajirun eating from it, and a man who slipped in a cluster of dried-out dates, thinking it acceptable among so many. Abu Dawud (1607), without grading it, records from Sahl ibn Hunayf: The Messenger of Allah (ﷺ) prohibited to accept ja'rur and habiq dates as zakat.",
+            "bn": "যে পাতাটি দেখা হয়েছে, সেখানে তিরমিযীর মান-নির্ণয় হলো হাসান গারীব সহীহ। ইবন কাসীর তা উদ্ধৃত করেছেন হাসান গারীব বলে। আদী ইবন সাবিতের সূত্রে বারা (রাঃ) থেকে দ্বিতীয় একটি বর্ণনা আছে তাবারী, ইবন কাসীর ও ইবন মাজাহতে (১৮২২)। ইবন মাজাহর পাতায় কোনো মান উল্লেখ নেই। সেখানে আছে দুই খুঁটির মাঝে টানানো রশি, যা থেকে গরীব মুহাজিররা খেতেন। আর আছে এক ব্যক্তির কথা, যে এত কাঁদির ভিড়ে চলে যাবে ভেবে শুকিয়ে যাওয়া খেজুরের একটি কাঁদি ঢুকিয়ে দিয়েছিল। আবু দাউদ (১৬০৭) কোনো মান উল্লেখ না করে সাহল ইবন হুনাইফ (রাঃ) থেকে বর্ণনা করেছেন: রাসূলুল্লাহ ﷺ জু'রূর ও হুবাইক জাতের খেজুর যাকাত হিসেবে নিতে নিষেধ করেছেন।"
+          },
+          {
+            "en": "This needs saying plainly. The reports name no one, and al-Bara' himself says those who brought poor clusters were some people with no desire for good, while the rest brought what their harvest allowed and, afterwards, the best they had. The verse describes what the reports describe. It licenses nothing against the Ansar, and nothing against any living person or community. What it targets is a habit any giver can slip into: sorting first, and giving what is left.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। বর্ণনাগুলোতে কারও নাম নেই। বারা (রাঃ) নিজেই বলেছেন, খারাপ কাঁদি এনেছিল ভালো কাজে অনাগ্রহী কিছু লোক। বাকিরা ফলন অনুযায়ী এনেছিলেন, আর আয়াত নাযিলের পর এনেছিলেন সবচেয়ে ভালোটা। বর্ণনায় যা আছে, আয়াত শুধু তা-ই তুলে ধরে। আনসারদের বিরুদ্ধে, কিংবা আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। এর লক্ষ্য এমন এক অভ্যাস, যাতে যেকোনো দাতা পড়ে যেতে পারেন: আগে বাছাই, তারপর যা বাকি থাকে তা দান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only With Eyes Half Closed",
+          "bn": "চোখ আধবোজা না করলে নয়"
+        },
+        "p": [
+          {
+            "en": "And you would not take it except that you tughmidu concerning it. Al-Baghawi says ighmad is lowering the eyes, meant here as leniency, letting a fault pass. At-Tabari explains it as passing over part of what is owed to you, and cites at-Tirimmah's verse on men content to overlook. Al-Qurtubi allows that it may come from shutting the eyes, as people do when enduring something unpleasant. The commentators then differ over the scene the clause pictures, and at-Tabari lists the answers by name.",
+            "bn": "আর তোমরা তা নিতে না, যদি না তাতে চোখ বুজে থাকো। বাগাভী বলেন, ইগমাদ মানে দৃষ্টি নামিয়ে নেওয়া। এখানে এর অর্থ শিথিলতা, দোষ দেখেও ছেড়ে দেওয়া। তাবারী এর ব্যাখ্যা করেন নিজের পাওনার কিছু অংশ ছেড়ে দেওয়া বলে, আর প্রমাণে আনেন তিরিম্মাহর কবিতা, যেখানে আছে ছাড় দিয়ে সন্তুষ্ট থাকা লোকদের কথা। কুরতুবী বলেন, শব্দটি চোখ বন্ধ করা থেকেও আসতে পারে, যেমন অপ্রিয় কিছু সহ্য করার সময় মানুষ চোখ বুজে ফেলে। এরপর তাফসীরকারেরা ভিন্ন ভিন্ন দৃশ্যের কথা বলেন। তাবারী নাম ধরে ধরে মতগুলো সাজিয়ে দেন।"
+          },
+          {
+            "en": "First, a debt repaid in poor goods: you would accept it only by giving up part of your due. At-Tabari relays this from Ali, from al-Bara' through Abu Malik, and from Ibn Abbas, ar-Rabi' and ad-Dahhak. Second, the market: you would not buy it at the price of good stock unless the price were cut for you, said al-Hasan and Qatada, and al-Qurtubi notes something similar narrated from Ali. Third, a gift: al-Bara', through Adi ibn Thabit, said you would accept it only out of embarrassment before the giver, annoyed that he sent what he had no use for.",
+            "bn": "প্রথম মত, খারাপ জিনিস দিয়ে ঋণ শোধ। নিজের পাওনার কিছুটা ছেড়ে না দিলে তোমরা তা নিতে না। তাবারী এ মত আনেন আলী (রাঃ), আবু মালিকের সূত্রে বারা (রাঃ), ইবন আব্বাস (রাঃ), রাবী' ও দাহহাক থেকে। দ্বিতীয় মত, বাজার। দাম কমিয়ে না দিলে ভালো মালের দামে তোমরা তা কিনতে না, বলেছেন হাসান ও কাতাদা। কুরতুবী জানান, আলী (রাঃ) থেকেও এর কাছাকাছি কথা বর্ণিত। তৃতীয় মত, উপহার। আদী ইবন সাবিতের সূত্রে বারা (রাঃ) বলেন, কেউ এমন জিনিস উপহার দিলে তোমরা তা নিতে শুধু দাতার লজ্জায়। মনে মনে বিরক্তও হতে, কারণ তার নিজের যা দরকার নেই, সে তা-ই পাঠিয়েছে।"
+          },
+          {
+            "en": "Fourth, Ibn Zayd: you would not take the unlawful except by shutting your eyes to the sin in it; at-Tabari sets his reading aside for what the Companions said. Ibn Atiyya, in al-Qurtubi, links the debt and market readings to zakat and the gift reading to voluntary charity. At-Tabari's own conclusion: once zakat is due, its recipients are partners in the owner's wealth, and no partner may keep the good share and pay the other from inferior goods. A voluntary gift of less than the best he dislikes but does not forbid, since a lesser thing may help the poor more by its quantity.",
+            "bn": "চতুর্থ মত ইবন যায়দের: হারামের গুনাহের দিকে চোখ বুজে না থাকলে তোমরা তা নিতে না। তবে তাবারী সাহাবীদের ব্যাখ্যা গ্রহণ করে এ মত পাশে সরিয়ে রাখেন। কুরতুবীর উদ্ধৃতিতে ইবন আতিয়্যা ঋণ ও বাজারের মতকে যাকাতের সঙ্গে, আর উপহারের মতকে নফল দানের সঙ্গে মেলান। তাবারীর নিজের সিদ্ধান্ত: যাকাত ওয়াজিব হলে তার হকদাররা মালিকের সম্পদে শরিক হয়ে যায়। কোনো শরিক ভালো অংশ নিজে রেখে অপর শরিককে নিকৃষ্ট জিনিস দিতে পারে না। নফলে সেরাটার চেয়ে কম কিছু দেওয়া তিনি অপছন্দ করেন, তবে হারাম বলেন না, কারণ কম দামি জিনিস পরিমাণে বেশি হলে গরীবের বেশি কাজে আসতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What You Would Not Accept Yourselves",
+          "bn": "নিজেরা যা মেনে নিতেন না"
+        },
+        "p": [
+          {
+            "en": "Ibn Abbas, through Ali ibn Abi Talha, draws the line that holds the clause together. If someone owed you a right and paid you with less, you would not take it at the value of the good until you had discounted it. Then, as at-Tabari and Ibn Kathir carry it: so how can you accept for Me what you do not accept for yourselves, when My right over you is from the best and most precious of your wealth? At-Tabari's version joins it to 3:92: you will not attain righteousness until you spend from what you love.",
+            "bn": "আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) এমন এক কথা বলেন, যা পুরো অংশটাকে এক সুতোয় গেঁথে দেয়। কারও কাছে তোমার পাওনা থাকলে আর সে কম মানের জিনিস দিয়ে শোধ করলে, দাম না কমিয়ে ভালো জিনিসের হিসাবে তোমরা তা নিতে না। তাবারী ও ইবন কাসীরের বর্ণনায় এরপর আছে: তাহলে নিজের জন্য যা মেনে নাও না, আমার জন্য তা কীভাবে মেনে নাও, অথচ তোমাদের উপর আমার হক তোমাদের সম্পদের সবচেয়ে উত্তম ও মূল্যবান অংশে? তাবারীর বর্ণনায় এর সঙ্গে জুড়ে আছে ৩:৯২: যা ভালোবাসো তা থেকে ব্যয় না করা পর্যন্ত তোমরা কখনো প্রকৃত কল্যাণে পৌঁছাবে না।"
+          },
+          {
+            "en": "Ad-Dahhak, in at-Tabari, says the same: do not accept for Me what you would not accept for yourselves, and al-Muyassar asks the question in its plain gloss. Ibn Kathir's paraphrase of Ibn Abbas adds: for Allah is good and accepts only what is good. Those words open a hadith of Abu Hurayra in Sahih Muslim (1015): O people, Allah is Good and He therefore, accepts only that which is good. That narration is general, about lawful food and supplication, and is not attached to this verse.",
+            "bn": "তাবারীর বর্ণনায় দাহহাকও একই কথা বলেন: নিজের জন্য যা মেনে নাও না, আমার জন্য তা মেনে নিয়ো না। মুয়াসসারও তার সরল ব্যাখ্যায় এ প্রশ্নটাই তোলে। ইবন কাসীর ইবন আব্বাস (রাঃ)-এর কথার সারাংশে যোগ করেন: কারণ আল্লাহ পবিত্র, তিনি পবিত্র ছাড়া কিছু কবুল করেন না। এ কথা দিয়েই শুরু হয়েছে সহীহ মুসলিমে আবু হুরায়রা (রাঃ)-এর একটি হাদীস (১০১৫): হে লোকসকল, আল্লাহ পবিত্র, তিনি পবিত্র ছাড়া কিছু কবুল করেন না। হাদীসটি সাধারণ, হালাল খাবার ও দোয়া নিয়ে। এ আয়াতের সঙ্গে তা যুক্ত নয়।"
+          },
+          {
+            "en": "Ibn Kathir also records a minority reading: do not turn from lawful wealth to the unlawful and give from that. He relays with it a narration from Ahmad, through Ibn Mas'ud, on unlawful earnings, and later one from Aisha, also from Ahmad, on feeding the poor; neither is graded in the text fetched, and nothing here rests on them. Then he says the correct view is the first. One limit is noted too: al-Baghawi and at-Tabari say that if all of a man's wealth is poor, he may give from it, and Ma'arif al-Qur'an says one who has nothing better is outside the prohibition.",
+            "bn": "ইবন কাসীর একটি সংখ্যালঘু ব্যাখ্যাও আনেন: হালাল সম্পদ ছেড়ে হারামের দিকে ঝুঁকে তা থেকে দান করো না। এর সঙ্গে তিনি আহমাদ থেকে ইবন মাসউদ (রাঃ)-এর সূত্রে হারাম উপার্জন নিয়ে একটি বর্ণনা আনেন, পরে আহমাদ থেকেই আয়েশা (রাঃ)-এর সূত্রে গরীবদের খাওয়ানো নিয়ে আরেকটি। যে পাঠ দেখা হয়েছে, তাতে দুটির কোনোটির মান উল্লেখ নেই। তাই এখানে এগুলোর উপর কিছু দাঁড় করানো হয়নি। এরপর তিনি বলেন, প্রথম মতটিই সঠিক। একটি সীমাও উল্লেখ আছে। বাগাভী ও তাবারী বলেন, কারও পুরো সম্পদই নিকৃষ্ট হলে সে তা থেকেই দিতে পারে। মাআরিফুল কুরআন বলে, যার কাছে এর চেয়ে ভালো কিছু নেই, সে এ নিষেধের আওতায় পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rich Beyond Your Gift",
+          "bn": "আপনার দানের অমুখাপেক্ষী"
+        },
+        "p": [
+          {
+            "en": "And know that Allah is ghani, hamid. At-Tabari: free of need of your charity and of all else; He commanded it as a mercy, to enrich your poor, strengthen your weak and enlarge your reward. Ibn Kathir: He commands charity, and the good of it, while free of it, only so that the rich and the poor are brought level, and he cites 22:37: neither the flesh nor the blood of the sacrifice reaches Allah, but the piety from you reaches Him. He is hamid, Ibn Kathir adds, praised in all His acts, words, law and decree.",
+            "bn": "আর জেনে রাখো, আল্লাহ গনী, হামীদ। তাবারী বলেন, তোমাদের সদকা কিংবা অন্য কিছুরই তাঁর প্রয়োজন নেই। তিনি এর আদেশ দিয়েছেন রহমত হিসেবে, যাতে তোমাদের গরীবরা সচ্ছল হয়, দুর্বলরা শক্তি পায়, আর আখিরাতে তোমাদের প্রতিদান বাড়ে। ইবন কাসীর বলেন, সদকার আদেশ, তাও ভালোটা থেকে, তিনি দিয়েছেন নিজে অমুখাপেক্ষী থেকেও, যাতে ধনী আর গরীবের ব্যবধান ঘোচে। প্রমাণে তিনি আনেন ২২:৩৭: কুরবানির গোশত বা রক্ত আল্লাহর কাছে পৌঁছায় না, পৌঁছায় তোমাদের তাকওয়া। ইবন কাসীর যোগ করেন, তিনি হামীদ, তাঁর সব কাজ, কথা, শরীয়ত ও তাকদীরে তিনি প্রশংসিত।"
+          },
+          {
+            "en": "As-Sa'di turns the names toward the giver: He is free of need of you, and the benefit of your charity and your deeds returns to you; He is praised for the good commands He gives. Al-Qurtubi draws the practical line: whoever seeks reward should give something of worth, since he is sending it ahead for himself. The next verse, 2:268, names what pulls the hand back, Satan's promise of poverty. Before the sorting begins, this verse leaves one question: would I take this, if it were handed to me?",
+            "bn": "সা'দী নাম দুটিকে দাতার দিকে ফিরিয়ে দেন। তিনি তোমাদের অমুখাপেক্ষী, তোমাদের সদকা আর আমলের লাভ তোমাদের কাছেই ফেরে। আর যে উত্তম আদেশগুলো তিনি দেন, তার জন্য তিনি প্রশংসিত। কুরতুবী কাজের কথাটা বলে দেন: যে সওয়াব চায়, সে যেন মূল্যবান কিছু দেয়, কারণ সে আসলে নিজের জন্যই আগে পাঠাচ্ছে। পরের আয়াত, ২:২৬৮, বলে দেয় কী হাত টেনে ধরে: শয়তান অভাবের ভয় দেখায়। বাছাই শুরুর আগে এ আয়াত একটি প্রশ্ন রেখে যায়: এটা যদি কেউ আমার হাতে তুলে দিত, আমি কি নিতাম?"
+          }
+        ]
+      }
+    ]
+  },
   "2:270-271": {
     "sections": [
       {

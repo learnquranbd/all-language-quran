@@ -41983,6 +41983,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When something looks too ruined ever to live again, remember who gives life after death, and let what He shows you become certainty.",
     "lessonBn": "কোনো কিছু যখন এতটাই ধ্বংস মনে হয় যে আর কখনো প্রাণ ফিরবে না, তখন মনে রাখুন, মৃত্যুর পর জীবন দেন কে। আর তিনি যা দেখান, তাকে নিশ্চিত বিশ্বাসে পরিণত হতে দিন।"
+  },
+  "2:267": {
+    "reflectionEn": "Before giving, most of us sort. The good goes on one side, the rest on the other, and it is easy to let the rest become the gift. This verse speaks to that moment of sorting. Spend from the good things you have earned and from what We brought out of the earth for you, it says, and do not aim for the bad to give it away, when you would never take it yourself unless you closed your eyes to its faults. Then it reminds us that Allah is free of need and worthy of praise. He does not need my gift; I need to give it well. So I ask: would I gladly accept what I am about to hand over?",
+    "reflectionBn": "দান করার আগে আমরা প্রায় সবাই বাছাই করি। ভালোটা এক পাশে রাখি, বাকিটা আরেক পাশে। তারপর খুব সহজেই ওই বাকিটাই দান হয়ে যায়। এ আয়াত কথা বলে ঠিক সেই বাছাইয়ের মুহূর্তটা নিয়ে। তোমরা যা উপার্জন করেছ তার উত্তম অংশ থেকে ব্যয় করো, আর আমি জমিন থেকে তোমাদের জন্য যা বের করেছি তা থেকেও। খারাপটা বেছে নিয়ে দান করার ইচ্ছা করো না, অথচ চোখ বুজে দোষ উপেক্ষা না করলে তোমরা নিজেরাই তা নিতে না। এরপর আয়াত মনে করিয়ে দেয়, আল্লাহ অভাবমুক্ত, প্রশংসিত। আমার দানে তাঁর কোনো প্রয়োজন নেই। প্রয়োজন আমার, দানটা ভালোভাবে দেওয়ার। তাই নিজেকে জিজ্ঞেস করি: যা দিতে যাচ্ছি, কেউ আমাকে তা দিলে আমি কি খুশি মনে নিতাম?",
+    "pointsEn": [
+      "The last time I gave away food, clothes or money, did I choose it for what it would be worth to the one receiving it, or because it was the easiest thing to spare?",
+      "Is there something I give regularly that I would feel embarrassed to receive myself?",
+      "How clean is the money I give from: is there any part of my earning I would rather not look at closely?",
+      "If someone repaid a debt to me in the same quality I give to Allah, would I accept it without a second look?",
+      "What would change if I set my gift aside first, from the best, before sorting the rest for myself?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন খাবার, কাপড় বা টাকা দান করেছি, তখন কি ভেবেছি যে পাবে তার কাছে জিনিসটার মূল্য কতটা? নাকি বেছে নিয়েছি যা ছাড়তে সবচেয়ে কম কষ্ট হয়?",
+      "নিয়মিত এমন কিছু কি দান করি, যা কেউ আমাকে দিলে নিতে আমার লজ্জা লাগত?",
+      "যে টাকা থেকে দান করি, তা কতটা পরিষ্কার? আমার উপার্জনের কোনো অংশ কি আছে, যার দিকে খুঁটিয়ে তাকাতে আমি চাই না?",
+      "আমি আল্লাহর জন্য যে মানের জিনিস দিই, কেউ যদি সেই মানের জিনিস দিয়ে আমার পাওনা শোধ করত, আমি কি দ্বিতীয়বার না তাকিয়েই নিয়ে নিতাম?",
+      "যদি বাকিটা নিজের জন্য বাছার আগেই সবচেয়ে ভালো অংশ থেকে দানটা আলাদা করে রাখি, তাহলে কী বদলাবে?"
+    ],
+    "lessonEn": "Give from the best of what you have, never what you yourself would only accept with your eyes half shut, because Allah has no need of the gift.",
+    "lessonBn": "যা আছে তার সবচেয়ে ভালো অংশ থেকে দান করুন। যা আপনি নিজে চোখ বুজে ছাড়া নিতেন না, তা কখনো দেবেন না, কারণ আল্লাহর এ দানের কোনো প্রয়োজন নেই।"
   }
 };
 
