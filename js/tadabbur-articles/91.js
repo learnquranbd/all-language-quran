@@ -599,6 +599,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "91:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words After the Verdict",
+          "bn": "রায়ের পরে তিনটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Kadhdhabat Thamudu bi-taghwaha: Thamud denied, in their taghwa. The verse is three Arabic words long, and it comes straight after the verdict of 91:9 and 91:10, success for the one who purifies the soul and failure for the one who buries it. Ma'arif al-Qur'an, commenting on 91:9 to 91:13 together, says the surah here cites an example of the failing group, and points to the fuller telling of Thamud's story elsewhere, as in 69:4 and 69:5. The neighbouring article on 91:9 has already traced that link, so this one stays with the three words.",
+            "bn": "কাযযাবাত সামূদু বিতাগওয়াহা: সামূদ অস্বীকার করেছিল, তাদের তাগওয়ায়। আরবিতে আয়াতটি মাত্র তিন শব্দের। এটি আসে ৯১:৯ ও ৯১:১০ আয়াতের রায়ের ঠিক পরে: যে আত্মাকে পবিত্র করে সে সফল, যে তাকে চাপা দেয় সে ব্যর্থ। মাআরিফুল কুরআন ৯১:৯ থেকে ৯১:১৩ একসঙ্গে আলোচনা করে বলে, সূরা এখানে ব্যর্থ দলের একটি উদাহরণ টেনেছে। সামূদের পুরো কাহিনির জন্য সে অন্য জায়গার দিকে ইঙ্গিত করে, যেমন ৬৯:৪ ও ৬৯:৫। ৯১:৯-এর প্রতিবেশী প্রবন্ধ এই যোগসূত্র আগেই দেখিয়েছে। তাই এ প্রবন্ধ থাকবে এই তিনটি শব্দের সঙ্গেই।"
+          },
+          {
+            "en": "The verb kadhdhabat carries no stated object. Who or what did Thamud deny? Ibn Kathir supplies it in his first sentence: Thamud denied their messenger. Al-Muyassar says the same with a different noun: Thamud denied their prophet. The English translation shown with the verse adds the words in brackets for the same reason. But the third word, taghwaha, turns out to be the place where the commentators part ways, and how it is read changes what the denial was about. At-Tabari says it outright: the people of interpretation differed over this verse.",
+            "bn": "কাযযাবাত ক্রিয়ার কোনো কর্ম আয়াতে বলা নেই। সামূদ কাকে বা কী অস্বীকার করেছিল? ইবন কাসীর প্রথম বাক্যেই তা পূরণ করে দেন: সামূদ তাদের রাসূলকে অস্বীকার করেছিল। মুয়াসসার একই কথা বলে অন্য শব্দে: তারা তাদের নবীকে অস্বীকার করেছিল। আয়াতের সঙ্গে দেওয়া অনুবাদও এ কারণেই বন্ধনীতে কথাটা যোগ করেছে। কিন্তু তৃতীয় শব্দ তাগওয়াহা-তে এসেই তাফসীরকারদের পথ আলাদা হয়ে যায়। আর শব্দটা কীভাবে পড়া হবে, তার উপর নির্ভর করে অস্বীকারটা আসলে কীসের ছিল। তাবারী খোলাখুলি বলেন, এ আয়াতের ব্যাখ্যায় ব্যাখ্যাকারদের মধ্যে মতভেদ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Going Past the Bound",
+          "bn": "সীমা ছাড়িয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "The first reading takes taghwa as tughyan, transgression. Al-Qurtubi defines it as going out beyond the limit in disobedience, and attributes this to Mujahid, Qatada and others. At-Tabari's chains give the early wording. From Mujahid, through Ibn Abi Najih: its disobedience. From Ibn Zayd: their wrongdoing and their disobedience. On this reading the verse names the state Thamud were in when they denied. They had already made a practice of overstepping, and the denial grew out of that practice rather than out of any lack of a message.",
+            "bn": "প্রথম ব্যাখ্যায় তাগওয়া মানে তুগইয়ান, অর্থাৎ সীমালঙ্ঘন। কুরতুবী এর সংজ্ঞা দেন: নাফরমানিতে সীমার বাইরে চলে যাওয়া। এই মত তিনি মুজাহিদ, কাতাদা ও অন্যদের বলে উল্লেখ করেন। পুরোনো যুগের শব্দগুলো পাওয়া যায় তাবারীর সনদে। ইবন আবী নাজীহের সূত্রে মুজাহিদ বলেন: তার নাফরমানি। ইবন যায়দ বলেন: তাদের জুলুম আর তাদের নাফরমানি। এ ব্যাখ্যায় আয়াতটি জানায়, অস্বীকারের সময় সামূদ কোন অবস্থায় ছিল। সীমা ডিঙানো তাদের আগেই অভ্যাসে পরিণত হয়েছিল। বার্তার অভাব থেকে নয়, সেই অভ্যাস থেকেই অস্বীকার জন্ম নিয়েছিল।"
+          },
+          {
+            "en": "The later commentators who take this reading each add a shade. Al-Baghawi pairs tughyan with 'udwan, aggression. As-Sa'di widens it to three things: their transgression, their holding themselves above the truth, and their insolence toward the messengers of Allah. Al-Muyassar puts it as Thamud reaching the furthest point in disobedience. Ibn Kathir opens with the same idea: they denied their messenger because of the transgression and wrongdoing they were living in. Across all four, the cause of the denial lies inside Thamud themselves, in what they had become, not in anything missing from the call.",
+            "bn": "পরের যুগের যাঁরা এই ব্যাখ্যা নিয়েছেন, তাঁরা প্রত্যেকে একটু করে রং যোগ করেন। বাগাভী তুগইয়ানের সঙ্গে জুড়ে দেন উদওয়ান, মানে আগ্রাসন। সাদী একে তিনটি দিকে ছড়িয়ে দেন: তাদের সীমালঙ্ঘন, সত্যের ঊর্ধ্বে নিজেদের তুলে ধরা, আর আল্লাহর রাসূলদের প্রতি ঔদ্ধত্য। মুয়াসসারের ভাষায়, নাফরমানিতে সামূদ শেষ সীমায় পৌঁছে গিয়েছিল। ইবন কাসীরও শুরু করেন একই ভাবনা দিয়ে: যে সীমালঙ্ঘন ও জুলুমের মধ্যে তারা ডুবে ছিল, তার কারণেই তারা রাসূলকে অস্বীকার করেছিল। চারজনের কাছেই অস্বীকারের কারণ সামূদের নিজেদের ভেতরে, তারা যা হয়ে উঠেছিল তাতে। দাওয়াতে কোনো ঘাটতি ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Punishment That Overwhelmed",
+          "bn": "যে আজাব তাদের ছাপিয়ে গেল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the verse another way, and he puts this reading first, as his own. Thamud denied bi-tughyaniha, he writes, meaning their punishment, which Salih (AS) had promised them. That punishment was itself taghi: it overstepped all bounds upon them. He supports it from 69:5, fa-amma Thamudu fa-uhliku bi-t-taghiya, as for Thamud, they were destroyed by at-taghiya, the overwhelming. On this reading, what Thamud denied was the warning itself: they were told what was coming, and they called it a lie.",
+            "bn": "তাবারী আয়াতটিকে অন্যভাবে পড়েন, আর নিজের মত হিসেবে এই ব্যাখ্যাই আগে রাখেন। তিনি লেখেন, সামূদ অস্বীকার করেছিল বিতুগইয়ানিহা, মানে তাদের আজাবকে, যার প্রতিশ্রুতি সালিহ (আঃ) তাদের দিয়েছিলেন। সেই আজাব নিজেই ছিল তাগী: তাদের উপর তা সব সীমা ছাড়িয়ে গিয়েছিল। এর পক্ষে তিনি আনেন ৬৯:৫ আয়াত: ফাআম্মা সামূদু ফাউহলিকূ বিত্তাগিয়াহ, সামূদকে ধ্বংস করা হয়েছিল সীমা ছাড়ানো সেই আজাবে। এ ব্যাখ্যায় সামূদ যা অস্বীকার করেছিল তা হলো সতর্কবাণীটাই। কী আসছে, তা তাদের জানানো হয়েছিল, আর তারা তাকে মিথ্যা বলে উড়িয়ে দিয়েছিল।"
+          },
+          {
+            "en": "His evidence is a report through 'Ata' al-Khurasani from Ibn 'Abbas (RA): at-taghwa was the name of the punishment that came to them, so the verse means Thamud denied their punishment. Al-Qurtubi relays the same from Ibn 'Abbas, adding the reason for the name: the punishment was called at-taghwa because it overwhelmed them. At-Tabari gives the chain without grading it, and al-Qurtubi gives the words without a chain. What can be said is where each places the report. At-Tabari makes it his headline; al-Qurtubi lists it second, after Mujahid and Qatada.",
+            "bn": "তাঁর দলিল আতা আল-খুরাসানীর সূত্রে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা: তাগওয়া ছিল সেই আজাবের নাম, যা তাদের উপর এসেছিল। তাই আয়াতের অর্থ, সামূদ তাদের আজাবকে অস্বীকার করেছিল। কুরতুবীও ইবন আব্বাস থেকে একই কথা আনেন, সঙ্গে নামের কারণটাও: আজাবটির নাম তাগওয়া, কারণ তা তাদের উপর ছাপিয়ে পড়েছিল। তাবারী সনদ দেন, কিন্তু তার মান নিয়ে কিছু বলেন না। কুরতুবী কথাটা আনেন সনদ ছাড়াই। বলা যায় শুধু, কে বর্ণনাটিকে কোথায় রেখেছেন। তাবারীর কাছে এটাই প্রধান ব্যাখ্যা। কুরতুবী এটাকে রাখেন দ্বিতীয় স্থানে, মুজাহিদ ও কাতাদার পরে।"
+          },
+          {
+            "en": "One detail in at-Tabari's arrangement deserves notice. Among those who agree with him he lists Qatada, whose gloss is only two words: ay at-tughyan, that is, the transgression. He then introduces Mujahid and Ibn Zayd with the words: others said, Thamud denied by their disobedience to Allah. Al-Qurtubi and Ibn Kathir, by contrast, name Qatada beside Mujahid for the first reading. The same short gloss is counted on both sides, which is a reminder of how much a single word can be asked to carry.",
+            "bn": "তাবারীর সাজানোয় একটি খুঁটিনাটি লক্ষ করার মতো। যাঁরা তাঁর সঙ্গে একমত, তাঁদের তালিকায় তিনি রাখেন কাতাদাকে। কাতাদার ব্যাখ্যা মাত্র দুই শব্দের: আই আত্তুগইয়ান, মানে সীমালঙ্ঘন। এরপর মুজাহিদ ও ইবন যায়দকে তিনি পরিচয় করান এই বলে: অন্যরা বলেছেন, সামূদ আল্লাহর নাফরমানি করে অস্বীকার করেছিল। অথচ কুরতুবী ও ইবন কাসীর প্রথম ব্যাখ্যার পক্ষে কাতাদার নাম নেন মুজাহিদের পাশেই। একই ছোট্ট ব্যাখ্যা দুই পক্ষেই গোনা হয়েছে। একটিমাত্র শব্দের উপর কতটা ভার চাপানো যায়, এ তারই এক নমুনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All of Them Together",
+          "bn": "সবাই মিলে একজোট"
+        },
+        "p": [
+          {
+            "en": "A third reading is short and stands apart. Muhammad ibn Ka'b al-Qurazi said bi-taghwaha means bi-ajma'iha: all of it, the whole of Thamud. At-Tabari records it through two chains, both by way of 'Umara ibn Ghaziyya and Muhammad ibn Rifa'a, and introduces it as: others said, rather the meaning is all of them. Al-Qurtubi and Ibn Kathir both mention it. On this reading the word tells us not why Thamud denied, nor what they denied, but how many of them did: the denial was the whole people's.",
+            "bn": "তৃতীয় ব্যাখ্যাটি ছোট, আর আলাদা ধাঁচের। মুহাম্মাদ ইবন কা'ব আল-কুরাযী বলেছেন, বিতাগওয়াহা মানে বিআজমাইহা: পুরোটা মিলে, গোটা সামূদ জাতি। তাবারী এটি এনেছেন দুটি সনদে, দুটিই উমারা ইবন গাযিয়্যা ও মুহাম্মাদ ইবন রিফাআর পথ ধরে। শুরুতে তিনি বলেন: অন্যরা বলেছেন, বরং এর অর্থ তাদের সবাই। কুরতুবী ও ইবন কাসীরও মতটি উল্লেখ করেন। এ ব্যাখ্যায় শব্দটি জানায় না সামূদ কেন অস্বীকার করল বা কী অস্বীকার করল। জানায়, কতজন করল: অস্বীকারটা ছিল গোটা জাতির।"
+          },
+          {
+            "en": "Ibn Kathir weighs it directly. After quoting Muhammad ibn Ka'b, he writes: the first is more fitting, and it is what Mujahid, Qatada and others said. His preference is for transgression over all of them. He does not take up Ibn 'Abbas's report about a punishment named taghwa at all. So the two great commentators lead with different readings, at-Tabari with the punishment and Ibn Kathir with the transgression, and neither engages the other's choice head on. This article does not settle between them; the three readings are laid out as they stand.",
+            "bn": "ইবন কাসীর মতটিকে সরাসরি মেপে দেখেন। মুহাম্মাদ ইবন কা'বের কথা উদ্ধৃত করার পর তিনি লেখেন: প্রথম মতটিই বেশি উপযুক্ত, আর এটাই মুজাহিদ, কাতাদা ও অন্যদের কথা। অর্থাৎ 'সবাই মিলে'-র চেয়ে তিনি সীমালঙ্ঘনকেই অগ্রাধিকার দেন। তাগওয়া নামের আজাব নিয়ে ইবন আব্বাসের বর্ণনাটি তিনি আলোচনাতেই আনেন না। ফলে দুই বড় তাফসীরকার দুই ভিন্ন ব্যাখ্যাকে সামনে রাখেন: তাবারী আজাবকে, ইবন কাসীর সীমালঙ্ঘনকে। কেউই অন্যজনের পছন্দের সঙ্গে সরাসরি তর্কে নামেন না। এ প্রবন্ধ তাঁদের মধ্যে ফয়সালা করছে না। তিনটি ব্যাখ্যা যেমন আছে, তেমনই রাখা হলো।"
+          },
+          {
+            "en": "Laid side by side, the three readings change what the short verse reports. On the first, Thamud denied their messenger, and their transgression is the cause. On at-Tabari's, they denied the punishment Salih (AS) warned them of, and taghwa is the name of that punishment. On Muhammad ibn Ka'b's, the word tells us that they denied as one body. The Arabic carries all three without strain, which is why the commentators could hold them at once. Each also opens a different question for the reader to put to himself.",
+            "bn": "তিনটি ব্যাখ্যা পাশাপাশি রাখলে ছোট্ট আয়াতটির খবরই বদলে যায়। প্রথমটিতে সামূদ তাদের রাসূলকে অস্বীকার করেছিল, আর কারণ ছিল তাদের সীমালঙ্ঘন। তাবারীর ব্যাখ্যায় তারা অস্বীকার করেছিল সেই আজাবকে, যার ব্যাপারে সালিহ (আঃ) তাদের সতর্ক করেছিলেন। তাগওয়া সেখানে ওই আজাবেরই নাম। মুহাম্মাদ ইবন কা'বের ব্যাখ্যায় শব্দটি জানায়, তারা অস্বীকার করেছিল একজোট হয়ে। আরবি শব্দটি টানাটানি ছাড়াই তিনটি অর্থই বহন করতে পারে। তাই তাফসীরকারেরা তিনটিকে একসঙ্গে উল্লেখ করতে পেরেছেন। প্রতিটি ব্যাখ্যা পাঠকের সামনে নিজেকে করার মতো আলাদা একটি প্রশ্নও খুলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Small Ba' Carries",
+          "bn": "ছোট্ট বা অক্ষরের ভার"
+        },
+        "p": [
+          {
+            "en": "On the reading most of the commentators adopt, the little preposition bi- at the front of taghwaha does the main work. Al-Baghawi spells it out: transgression carried them to denial. As-Sa'di opens with bi-sababi, because of. In both, transgression is not a description added beside the denial; it is the force that pushed Thamud into it. On this reading, the order matters. They did not first weigh Salih's (AS) message, find it wanting, and then turn rebellious. The rebellion came first, and the denial was where it led.",
+            "bn": "বেশির ভাগ তাফসীরকার যে ব্যাখ্যা নিয়েছেন, তাতে তাগওয়াহা-র শুরুর ছোট্ট অব্যয় 'বি' আসল কাজটা করে। বাগাভী খুলে বলেন: সীমালঙ্ঘনই তাদের অস্বীকারের দিকে ঠেলে নিয়ে গিয়েছিল। সাদী শুরু করেন 'বিসাবাবি' দিয়ে, মানে কারণে। দুজনের কাছেই সীমালঙ্ঘন অস্বীকারের পাশে বসানো কোনো বিশেষণ নয়। এটাই সেই শক্তি, যা সামূদকে অস্বীকারের মধ্যে ঠেলে দিয়েছিল। এ ব্যাখ্যায় ক্রমটা গুরুত্বপূর্ণ। তারা আগে সালিহ (আঃ)-এর বার্তা যাচাই করে ত্রুটি খুঁজে পেয়ে তারপর বিদ্রোহী হয়নি। বিদ্রোহ এসেছিল আগে, আর অস্বীকার ছিল তার গন্তব্য।"
+          },
+          {
+            "en": "Ibn Kathir adds a further step. Their transgression, he says, left behind in their hearts a denial of the guidance and certainty that their messenger had brought them. The Arabic verb a'qabahum suggests something that follows on as a consequence. Read beside 91:10, where failure belongs to whoever buries his soul, the picture is consistent: a soul pushed down under its own wrongdoing loses the ability to take in what would lift it. The message was guidance and certainty; what failed was the place where it had to land.",
+            "bn": "ইবন কাসীর আরও এক ধাপ যোগ করেন। তাঁর ভাষায়, এই সীমালঙ্ঘনের পরিণামে তাদের অন্তরে জন্ম নিল অস্বীকার, সেই হিদায়াত ও ইয়াকীনের প্রতি, যা তাদের রাসূল নিয়ে এসেছিলেন। আরবি ক্রিয়া আকাবাহুম এমন কিছু বোঝায়, যা পরিণাম হিসেবে পেছনে পেছনে আসে। ৯১:১০ আয়াতের পাশে রেখে পড়লে ছবিটা মিলে যায়। সেখানে ব্যর্থতা তার, যে নিজের আত্মাকে চাপা দেয়। নিজের অন্যায়ের নিচে চাপা পড়া আত্মা আর সেই জিনিস গ্রহণ করতে পারে না, যা তাকে টেনে তুলত। বার্তায় ছিল হিদায়াত আর ইয়াকীন। ব্যর্থ হয়েছিল সেই জমিন, যেখানে বার্তাটার পৌঁছানোর কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Shaped to the Rhyme",
+          "bn": "ছন্দের মাপে গড়া শব্দ"
+        },
+        "p": [
+          {
+            "en": "Why taghwa and not the commoner tughyan? Every verse of the surah so far has closed on the same long vowel and the suffix -ha: duhaha, talaha, jallaha, and on to dassaha. At-Tabari and al-Qurtubi both report, under the words it was said, that taghwa is a verbal noun given this form so that it matches the verse-endings. At-Tabari offers a parallel from elsewhere in the Qur'an, wa akhiru da'wahum in 10:10, where da'wa stands for du'a', their supplication. On this account the meaning is ordinary transgression, and the shape is the surah's.",
+            "bn": "সাধারণ শব্দ তুগইয়ান না এসে তাগওয়া কেন? সূরার এ পর্যন্ত প্রতিটি আয়াত শেষ হয়েছে একই দীর্ঘ স্বর আর 'হা' প্রত্যয়ে: দুহাহা, তালাহা, জাল্লাহা, এভাবে দাসসাহা পর্যন্ত। তাবারী ও কুরতুবী দুজনেই 'বলা হয়েছে' কথাটি দিয়ে একটি মত উল্লেখ করেন। মতটি হলো, তাগওয়া একটি ক্রিয়াবাচক বিশেষ্য, যাকে এই রূপ দেওয়া হয়েছে আয়াতের শেষাংশগুলোর সঙ্গে মেলানোর জন্য। তাবারী কুরআনের অন্য জায়গা থেকে একটি তুলনা দেন: ১০:১০ আয়াতে ওয়া আখিরু দা'ওয়াহুম, যেখানে দা'ওয়া মানে দুআ। এ ব্যাখ্যায় অর্থটা সাধারণ সীমালঙ্ঘনই, রূপটা সূরার।"
+          },
+          {
+            "en": "Al-Qurtubi adds two more points of grammar and reading, again without choosing. Some held that the original was taghya, and that in nouns of this pattern built on the letter ya', the ya' is turned into a waw to keep the noun distinct from the adjective. As for recitation, the general reading has fatha on the ta', taghwa; al-Hasan, al-Jahdari and Hammad ibn Salama read tughwa, with damma, as a verbal noun like ruj'a and husna. Al-Qurtubi closes by noting a view that the two are simply two dialect forms.",
+            "bn": "কুরতুবী ব্যাকরণ ও কিরাআত নিয়ে আরও দুটি কথা যোগ করেন, এবারও কোনো পক্ষ না নিয়ে। কারও মতে মূল শব্দ ছিল তাগইয়া। এই ওযনের যেসব বিশেষ্যের মূলে 'ইয়া' অক্ষর থাকে, সেখানে বিশেষ্যকে বিশেষণ থেকে আলাদা রাখতে 'ইয়া' বদলে 'ওয়াও' করা হয়। আর তিলাওয়াতের দিক থেকে, সাধারণ কিরাআতে 'তা' অক্ষরে যবর: তাগওয়া। হাসান, জাহদারী ও হাম্মাদ ইবন সালামা পড়েছেন পেশ দিয়ে, তুগওয়া, রুজআ ও হুসনার মতো ক্রিয়াবাচক বিশেষ্য হিসেবে। শেষে কুরতুবী একটি মত উল্লেখ করেন: এ দুটি আসলে একই শব্দের দুটি আঞ্চলিক রূপ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sermon Belongs Next Door",
+          "bn": "খুতবাটি পরের আয়াতের"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to 91:11 itself. The one narration Ibn Kathir brings in this passage belongs to the next verse. He relays, from 'Abd Allah ibn Zam'a (RA), a sermon in which the Prophet ﷺ recited 91:12 and spoke of the man who went forth against the she-camel, and he names its sources as Ahmad, al-Bukhari, Muslim, at-Tirmidhi and an-Nasa'i. It appears in Sahih al-Bukhari as number 4942, where the Prophet ﷺ recites 91:12, and it is left for that verse. Ibn Kathir also names the man Qudar ibn Salif, a name that comes from him and not from the hadith.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই ৯১:১১ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। এই অংশে ইবন কাসীর যে একটিমাত্র বর্ণনা আনেন, তা পরের আয়াতের। আবদুল্লাহ ইবন যাম'আ (রাঃ) থেকে তিনি একটি খুতবার কথা আনেন, যেখানে নবী ﷺ ৯১:১২ আয়াত তিলাওয়াত করে উটনির বিরুদ্ধে বেরিয়ে পড়া লোকটির কথা বলেছিলেন। এর উৎস হিসেবে তিনি আহমাদ, বুখারী, মুসলিম, তিরমিযী ও নাসাঈর নাম দেন। সহীহ বুখারীতে এটি আছে ৪৯৪২ নম্বরে, যেখানে নবী ﷺ ৯১:১২ আয়াত তিলাওয়াত করছেন। তাই হাদীসটি সেই আয়াতের জন্য রেখে দেওয়া হলো। ইবন কাসীর লোকটির নামও বলেন, কুদার ইবন সালিফ। নামটি তাঁর দেওয়া, হাদীসে নেই।"
+          },
+          {
+            "en": "This verse describes what it describes: one people of the past who denied a messenger of Allah, and a judgement that belonged to Allah alone. It licenses nothing against any living person or community, and it gives no one the right to name another people as today's Thamud. Nor does it reflect on Salih (AS), who delivered the message in full; the failure the verse names is Thamud's own, and at-Tabari's reading even has them denying a warning he had given them. The only soul the surah asks each listener to examine is his own.",
+            "bn": "আয়াতটি যা বলে, শুধু তা-ই বলে: অতীতের একটি জাতি আল্লাহর এক রাসূলকে অস্বীকার করেছিল, আর বিচারটা ছিল একমাত্র আল্লাহর। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো জাতিকে সামূদ বলে দাগিয়ে দেওয়ার অধিকারও কাউকে দেয় না। সালিহ (আঃ)-এর ব্যাপারেও এতে কোনো কথা নেই। তিনি বার্তা পুরোপুরি পৌঁছে দিয়েছিলেন। আয়াত যে ব্যর্থতার কথা বলে, তা সামূদের নিজের। তাবারীর ব্যাখ্যায় তো তারা এমন এক সতর্কবাণীকেই অস্বীকার করেছিল, যা তিনি তাদের দিয়েছিলেন। সূরা প্রত্যেক শ্রোতাকে একটি আত্মাই পরীক্ষা করতে বলে, তার নিজেরটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Denial, the Drift",
+          "bn": "অস্বীকারের আগে ধীরে সরে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "On the two readings that most occupy the commentators, the verse sets denial beside taghwa, and taghwa is about bounds. On the first reading the bounds were crossed in conduct before they were rejected in belief. On at-Tabari's reading, the punishment they had refused to believe in came and overstepped every bound upon them. Either way, a limit stands at the centre. For a listener today the question the verse leaves is a modest one: which limits do I keep loosely now, and what would it take for that looseness to become an argument against the reminder?",
+            "bn": "তাফসীরকারেরা যে দুটি ব্যাখ্যা নিয়ে সবচেয়ে বেশি কথা বলেছেন, দুটিতেই আয়াত অস্বীকারকে রাখে তাগওয়ার পাশে, আর তাগওয়া মানেই সীমার প্রশ্ন। প্রথম ব্যাখ্যায় বিশ্বাসে প্রত্যাখ্যানের আগে আচরণে সীমা ডিঙানো হয়েছিল। তাবারীর ব্যাখ্যায়, যে আজাবকে তারা বিশ্বাসই করেনি, সেটাই এসে তাদের উপর সব সীমা ছাড়িয়ে গিয়েছিল। দুই পথেই কেন্দ্রে দাঁড়িয়ে আছে একটি সীমা। আজকের শ্রোতার জন্য আয়াত একটি সাদামাটা প্রশ্ন রেখে যায়। কোন সীমাগুলো আমি এখন ঢিলেঢালাভাবে মানছি? আর সেই ঢিলেমি কতদূর গেলে উপদেশের বিরুদ্ধেই যুক্তি হয়ে দাঁড়াবে?"
+          },
+          {
+            "en": "The surah has just named the two roads in 91:9 and 91:10, and here it shows what the second road looked like in a whole people, in three words. The remedy it pointed to was tazkiya, purifying the soul, and the commentators' own glosses suggest where that work begins: with disobedience, wrongdoing and the habit of holding oneself above the truth. To keep small limits faithfully is to keep the heart able to hear. That is the lesson a listener can take from Thamud without judging anyone but himself.",
+            "bn": "৯১:৯ ও ৯১:১০ আয়াতে সূরা এইমাত্র দুটি পথের কথা বলেছে। আর এখানে তিনটি শব্দে দেখিয়ে দিল, দ্বিতীয় পথটা গোটা একটি জাতির জীবনে কেমন চেহারা নিয়েছিল। সূরা যে প্রতিকারের দিকে ইঙ্গিত করেছিল, তা তাযকিয়া, আত্মাকে পবিত্র করা। কাজটা কোথা থেকে শুরু, তাফসীরকারদের নিজেদের ব্যাখ্যাই তা দেখিয়ে দেয়: নাফরমানি, জুলুম আর সত্যের ঊর্ধ্বে নিজেকে তুলে ধরার অভ্যাস থেকে। ছোট ছোট সীমা যত্নে মেনে চলা মানে অন্তরকে শোনার উপযোগী রাখা। নিজেকে ছাড়া আর কাউকে বিচার না করে সামূদের কাছ থেকে শ্রোতা এই শিক্ষাটুকুই নিতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "91:13": {
     "sections": [
       {

@@ -40845,6 +40845,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The ground you walk on was spread out for you by Allah; notice it, thank Him for it, and let that gratitude lead you to look after your own soul.",
     "lessonBn": "যে মাটিতে আপনি হাঁটেন, আল্লাহ তা আপনার জন্য বিছিয়ে দিয়েছেন। একে খেয়াল করুন, এর জন্য তাঁর শুকরিয়া আদায় করুন, আর সেই কৃতজ্ঞতা আপনাকে নিজের প্রাণের যত্ন নিতে শেখাক।"
+  },
+  "91:11": {
+    "reflectionEn": "Right after the verdict on the soul, success for the one who purifies it and failure for the one who buries it, the surah turns to a people. Thamud denied, and the verse says how: bi-taghwaha, in their transgression. They had a messenger, and later in the passage a sign walking among them. What stood between them and the truth was not missing proof but a habit of going past every limit. A heart used to crossing lines can no longer hear what calls it back. So the question is not about Thamud. Where in my own life have I grown used to stepping over a line? And has that habit already begun to argue against the reminders I hear?",
+    "reflectionBn": "আত্মা নিয়ে রায় ঘোষণা হয়ে গেছে: যে তাকে পবিত্র করে সে সফল, যে তাকে চাপা দেয় সে ব্যর্থ। ঠিক তারপরই সূরা একটি জাতির দিকে ফেরে। সামূদ অস্বীকার করেছিল, আর আয়াত জানিয়ে দেয় কীভাবে: বিতাগওয়াহা, নিজেদের সীমালঙ্ঘনের কারণে। তাদের কাছে রাসূল ছিলেন, একটু পরে তাদের মাঝে এক নিদর্শনও হেঁটে বেড়াবে। প্রমাণের অভাব তাদের আটকায়নি। আটকেছিল সীমা পেরোনোর অভ্যাস। যে মন বারবার সীমা ডিঙোয়, ফিরে আসার ডাক সে আর শুনতে পায় না। তাই প্রশ্নটা সামূদকে নিয়ে নয়। আমার জীবনের কোন জায়গায় সীমা ডিঙোনো আমার কাছে স্বাভাবিক হয়ে গেছে? আর সেই অভ্যাস কি এরই মধ্যে শোনা উপদেশগুলোর বিরুদ্ধে যুক্তি সাজাতে শুরু করেছে?",
+    "pointsEn": [
+      "Which line do I now cross so often that I no longer notice I am crossing it?",
+      "When a reminder unsettles me, do I weigh it, or do I look for a reason to set it aside?",
+      "Is there a truth I already accept in my head but deny with my conduct?",
+      "Who in my life tells me plainly when I have gone too far, and how do I treat them when they do?",
+      "What one small limit could I keep this week, so that the habit of keeping limits grows again?"
+    ],
+    "pointsBn": [
+      "কোন সীমা আমি এত বেশি ডিঙাই যে ডিঙানোর কথা এখন আর টেরই পাই না?",
+      "কোনো উপদেশ মনে অস্বস্তি জাগালে আমি কি তা ভেবে দেখি, নাকি সরিয়ে রাখার অজুহাত খুঁজি?",
+      "এমন কোনো সত্য কি আছে, যা মাথায় মেনে নিয়েছি অথচ কাজে অস্বীকার করছি?",
+      "আমি বেশি দূর চলে গেলে আমার জীবনে কে সোজাসুজি তা বলে দেয়? বললে আমি তার সঙ্গে কেমন আচরণ করি?",
+      "এ সপ্তাহে ছোট কোন সীমাটা আমি মেনে চলতে পারি, যাতে সীমা মানার অভ্যাস আবার গড়ে ওঠে?"
+    ],
+    "lessonEn": "Denial of the truth often begins as a habit of crossing limits; guard the small limits, and the heart stays able to hear.",
+    "lessonBn": "সত্য অস্বীকার অনেক সময় শুরু হয় সীমা ডিঙানোর অভ্যাস থেকে। ছোট সীমাগুলো রক্ষা করুন, তাহলে মন সত্য শোনার ক্ষমতা হারাবে না।"
   }
 };
 
