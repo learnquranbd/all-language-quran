@@ -39591,6 +39591,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Guard yourself against Allah's punishment by doing what He commands and leaving what He forbids; the gardens kept with your Lord do not wither or run out.",
     "lessonBn": "আল্লাহর হুকুম পালন করে আর তাঁর নিষেধ ছেড়ে দিয়ে তাঁর শাস্তি থেকে নিজেকে বাঁচান; রবের কাছে জমা থাকা বাগান শুকিয়ে যায় না, ফুরিয়েও যায় না।"
+  },
+  "64:17": {
+    "reflectionEn": "The verse before this one tells us to spend and warns against the tightness of the soul. Then the word changes. Spending becomes a loan, and the One who is lent to is Allah. He needs nothing from anyone. The word is chosen so that we grasp it: what is given is not lost, it is owed back, multiplied, with forgiveness added on top. Two names then close the verse. He is Shakur, who answers a little with much, and Halim, who does not rush to punish. So the coin I hold back is not safer in my hand. Whatever I give for His sake goes to the One who repays best and waits longest for me to turn.",
+    "reflectionBn": "আগের আয়াত বলেছে খরচ করতে, আর সাবধান করেছে মনের কৃপণতা থেকে। এবার শব্দটাই বদলে যায়। খরচ হয়ে যায় ঋণ, আর যাঁকে ঋণ দেওয়া হচ্ছে তিনি আল্লাহ। অথচ কারও কাছে তাঁর কোনো প্রয়োজন নেই। শব্দটা বেছে নেওয়া হয়েছে আমাদের বোঝার সুবিধার জন্য: যা দেওয়া হলো তা হারায়নি, তা পাওনা হয়ে রইল। ফেরত আসবে বহুগুণ হয়ে, সঙ্গে মাগফিরাতও। আয়াতের শেষে দুটি নাম। তিনি শাকূর, অল্পের বদলে অনেক দেন। তিনি হালীম, শাস্তি দিতে তাড়াহুড়া করেন না। তাহলে যে টাকাটা আমি আটকে রাখছি, তা আমার হাতে বেশি নিরাপদ নয়। তাঁর জন্য যা দিই, তা যায় এমন একজনের কাছে, যিনি সবচেয়ে ভালো শোধ করেন, আর আমার ফিরে আসার জন্য সবচেয়ে বেশি সময় দেন।",
+    "pointsEn": [
+      "When I give, do I feel it as money gone, or as a loan placed with One who repays?",
+      "Is there something I gave this year that I still remind people of, in words or in looks?",
+      "Is what I spend taken from earnings I would be content for Allah to look at?",
+      "Which small good deed have I skipped because it seemed too little to count, forgetting that He answers little with much?",
+      "Since He has not rushed to hold me to account, what am I doing with the time He has given me?"
+    ],
+    "pointsBn": [
+      "দান করার সময় কি মনে হয় টাকাটা চলে গেল, নাকি মনে হয় এমন একজনের কাছে ঋণ রাখলাম যিনি শোধ করবেনই?",
+      "এ বছর এমন কিছু কি দিয়েছি, যার কথা মুখে বা চাহনিতে এখনো মানুষকে মনে করিয়ে দিই?",
+      "যা থেকে খরচ করি, সে উপার্জনের দিকে আল্লাহ তাকালে কি আমি স্বস্তি পাব?",
+      "কোন ছোট নেক কাজটা খুব সামান্য ভেবে বাদ দিয়েছি, অথচ তিনি অল্পের বদলে অনেক দেন?",
+      "তিনি তো আমাকে ধরতে তাড়াহুড়া করেননি। যে সময়টা তিনি দিয়েছেন, তা দিয়ে আমি কী করছি?"
+    ],
+    "lessonEn": "Give from what is lawful, for Allah's sake and without reminding anyone of it, trusting the One who multiplies the little and forgives.",
+    "lessonBn": "হালাল সম্পদ থেকে, আল্লাহর সন্তুষ্টির জন্য দান করুন, কাউকে খোঁটা না দিয়ে। ভরসা রাখুন তাঁর উপর, যিনি অল্পকে বহুগুণ করেন আর গুনাহ মাফ করেন।"
   }
 };
 
