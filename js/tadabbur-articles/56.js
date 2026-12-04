@@ -2811,6 +2811,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:55": {
+    "sections": [
+      {
+        "h": {
+          "en": "Drinking Named a Second Time",
+          "bn": "পানের কথা দ্বিতীয়বার"
+        },
+        "p": [
+          {
+            "en": "Fa-sharibuna shurba al-him: and drinking as al-him drink. These three Arabic words close a run of verses addressed to those astray who deny, the address that opens in 56:51. Two of those verses, on eating from the trees of zaqqum and filling bellies with it, have their own studies. The verse just before this one, 56:54, names the drink itself: and drinking on top of it from the hamim, the scalding water. Then the same participle comes again, fa-sharibuna, and this time the verse names not what is drunk but how it is drunk.",
+            "bn": "ফাশারিবূনা শুরবাল হীম: আর তারা পান করবে হীম যেভাবে পান করে। আরবিতে মাত্র তিনটি শব্দ। এগুলো দিয়ে শেষ হচ্ছে সেই আয়াতগুলো, যার সম্বোধন শুরু হয়েছে ৫৬:৫১-এ, পথভ্রষ্ট অস্বীকারকারীদের উদ্দেশে। জাক্কুম গাছ থেকে খাওয়া আর তা দিয়ে পেট ভরানোর আয়াত দুটি নিয়ে আলাদা আলোচনা আছে। ঠিক আগের আয়াত, ৫৬:৫৪, পানীয়টার নাম বলে দেয়: তার উপর তারা পান করবে হামীম, অর্থাৎ ফুটন্ত পানি। এরপর একই শব্দ আবার আসে, ফাশারিবূনা। এবার আয়াত জানায় না কী পান করা হবে, জানায় কীভাবে পান করা হবে।"
+          },
+          {
+            "en": "The commentators read the two verses together. The Muyassar, which glosses 56:52 to 56:55 as one passage, says they drink on top of the zaqqum water at the utmost of heat, water that does not quench thirst, and then drink of it in quantity, like thirsty camels that are not quenched because of a disease that strikes them. As-Sa'di calls it the worst of drinks: water of hamim that boils in the bellies, drunk on top of that food as al-him drink. Ibn Kathir quotes the two verses as a pair before he glosses the last word.",
+            "bn": "তাফসীরকারেরা আয়াত দুটি একসঙ্গে পড়েন। মুয়াসসার ৫৬:৫২ থেকে ৫৬:৫৫ পর্যন্ত একটি অংশ হিসেবে ব্যাখ্যা করে। সেখানে বলা হয়েছে, জাক্কুমের উপর তারা পান করবে চরম উত্তপ্ত পানি, যা পিপাসা মেটায় না। তারপর তা পান করবে প্রচুর পরিমাণে, সেই তৃষ্ণার্ত উটের মতো, যার তৃষ্ণা কোনো রোগের কারণে মেটে না। সা'দী একে বলেন সবচেয়ে নিকৃষ্ট পানীয়। পেটের ভেতর টগবগ করে ফোটা হামীমের পানি, যা ওই খাবারের উপর হীমের মতো পান করা হবে। ইবন কাসীরও শেষ শব্দটির ব্যাখ্যায় যাওয়ার আগে দুই আয়াত জোড়া ধরে উদ্ধৃত করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shurb With Either Vowel",
+          "bn": "পেশ দিয়ে, না যবর দিয়ে"
+        },
+        "p": [
+          {
+            "en": "The second word has two readings. Al-Qurtubi reports that Nafi', 'Asim and Hamzah read shurb, with a dammah on the shin, and the rest read sharb, with a fathah. Al-Baghawi gives the dammah to the people of Madinah, 'Asim and Hamzah, and the fathah to the rest. Al-Qurtubi calls them two good usages: the Arabs, he says, say sharb, shurb and shirb, and shurub with two dammahs as well. The text printed on this site carries the dammah, shurb, and the fathah stands beside it as a recognised reading of equal standing.",
+            "bn": "দ্বিতীয় শব্দটির দুই রকম কিরাআত আছে। কুরতুবী জানান, নাফি', আসিম ও হামযা পড়েছেন শুরব, শীন অক্ষরে পেশ দিয়ে। বাকিরা পড়েছেন শারব, যবর দিয়ে। বাগাভী পেশের কিরাআত দেন মদীনাবাসী, আসিম ও হামযাকে, আর যবরের কিরাআত বাকিদের। কুরতুবীর মতে দুটোই আরবদের উত্তম ব্যবহার। তিনি বলেন, আরবরা শারব, শুরব, শিরব বলে, দুই পেশ দিয়ে শুরুবও বলে। এই সাইটে ছাপা পাঠে আছে পেশ, অর্থাৎ শুরব। যবরের পাঠও স্বীকৃত কিরাআত, মর্যাদায় সমান।"
+          },
+          {
+            "en": "Then comes the grammar. Al-Qurtubi quotes Abu Zayd: he heard the Arabs say the word with dammah, fathah and kasrah, and the fathah is the true verbal noun, because every verbal noun of a three-letter verb is at base fa'l, as the single instance shows: sharba, one drink. With the dammah it is the noun. Others, al-Qurtubi adds, treat both as verbal nouns, sharb like akl and shurb like dhikr, while shirb with a kasrah is the thing drunk. Al-Baghawi draws the same line briefly: the fathah is the verbal noun, the dammah a noun carrying its sense.",
+            "bn": "এরপর ব্যাকরণের কথা। কুরতুবী আবু যায়দের কথা উদ্ধৃত করেন। তিনি আরবদের মুখে শব্দটি পেশ, যবর, যের তিনভাবেই শুনেছেন। তবে আসল মাসদার যবরওয়ালা রূপ। কারণ তিন অক্ষরের ক্রিয়ার প্রতিটি মাসদারের মূল রূপ ফা'ল, আর একবারের কাজ বোঝাতে গেলেই তা ধরা পড়ে: শারবা, একবার পান। পেশ দিলে শব্দটি হয় ইসম। কুরতুবী আরও জানান, কেউ কেউ দুটোকেই মাসদার ধরেন: শারব যেমন আকল, শুরব যেমন যিকর। আর যের দিয়ে শিরব মানে যা পান করা হয়। বাগাভীও সংক্ষেপে একই ভাগ করেন: যবরে মাসদার, পেশে মাসদারের অর্থবাহী ইসম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Reader Mistaken",
+          "bn": "কোনো কারীই ভুল পড়েননি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari maps the difference by city. The generality of the readers of Madinah and Kufa read with the dammah, he says, and some readers of Makkah, Basra and Sham read it otherwise; al-Qurtubi and al-Baghawi identify that other reading as the fathah. The second group, at-Tabari reports, argued from the Prophet's ﷺ saying about the days of Mina, that they are days of eating and drinking. Muslim records a saying in this sense from Nubaysha al-Hudhali (RA): 'The days of Tashriq are the days of eating and drinking' (1141). At-Tabari cites it only as one side's argument over the vowel.",
+            "bn": "তাবারী মতভেদটা সাজান শহর ধরে। তাঁর ভাষায়, মদীনা ও কূফার অধিকাংশ কারী পড়েছেন পেশ দিয়ে, আর মক্কা, বসরা ও শামের কিছু কারী পড়েছেন অন্যভাবে। কুরতুবী ও বাগাভীর বর্ণনা থেকে বোঝা যায়, সেই অন্য পাঠটি যবরের। তাবারী জানান, এই দ্বিতীয় দল দলিল নিয়েছিলেন মিনার দিনগুলো সম্পর্কে নবী ﷺ-এর একটি কথা থেকে: সেগুলো খাওয়া আর পান করার দিন। মুসলিম নুবাইশা আল-হুযালী (রাঃ) থেকে এই অর্থের একটি বাণী বর্ণনা করেছেন: \"আইয়ামে তাশরীক খাওয়া আর পান করার দিন\" (১১৪১)। তাবারী কথাটি এনেছেন শুধু হরকত নিয়ে এক পক্ষের যুক্তি হিসেবে।"
+          },
+          {
+            "en": "His own verdict is even-handed. These are two readings, he says, each read by learned readers, and their meanings are close, so whichever one a reader recites, he is correct. He gives a parallel from ordinary Arabic: the fathah and dammah here are like da'f and du'f, weakness said with either vowel. Al-Baghawi uses the same pair. So the readings change a vowel and, on Abu Zayd's account, the grammatical label of the word, but none of the commentators read for this verse draws a different picture of the drinking from either one.",
+            "bn": "তাবারীর নিজের রায় দুই দিকেই সমান। তিনি বলেন, এ দুটি আলাদা কিরাআত, প্রতিটিই বিজ্ঞ কারীরা পড়েছেন, আর দুটোর অর্থ কাছাকাছি। তাই যে কারী যেটাই পড়ুন, তিনি সঠিক পড়লেন। সাধারণ আরবি থেকে তিনি একটা তুলনাও দেন। এখানকার যবর আর পেশ হলো দা'ফ আর দু'ফের মতো, দুর্বলতা বোঝাতে যে শব্দ দুই হরকতেই বলা যায়। বাগাভীও এই জোড়াটাই আনেন। ফলে কিরাআতের ফারাকে বদলায় একটা হরকত, আর আবু যায়দের হিসাবে শব্দের ব্যাকরণগত পরিচয়। কিন্তু এ আয়াতের জন্য পড়া কোনো তাফসীরকারই কোনো পাঠ থেকে পানের ভিন্ন কোনো ছবি আঁকেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Camels Parched by Thirst",
+          "bn": "পিপাসায় কাতর উট"
+        },
+        "p": [
+          {
+            "en": "What are al-him? Ibn Kathir begins with the plain answer: thirsty camels. The singular is ahyam, the feminine hayma', and one may also say ha'im and ha'ima. He then names Ibn 'Abbas (RA), Mujahid, Sa'id ibn Jubayr and 'Ikrimah for the gloss: al-him are thirsty, parched camels. At-Tabari gives the same grammar, adding that some Arabs gather ha'im into him just as they gather 'a'it into 'it and ha'il into hul, and he sets out his reports under the heading of those who said that thirsty camels were meant.",
+            "bn": "হীম কারা? ইবন কাসীর শুরু করেন সহজ উত্তর দিয়ে: তৃষ্ণার্ত উট। একবচনে আহইয়াম, স্ত্রীলিঙ্গে হাইমা। হাইম ও হাইমাও বলা যায়। তারপর তিনি এ ব্যাখ্যার জন্য নাম নেন ইবন আব্বাস (রাঃ), মুজাহিদ, সাঈদ ইবন জুবাইর ও ইকরিমার: হীম মানে তৃষ্ণার্ত, পিপাসায় শুকিয়ে যাওয়া উট। তাবারীও একই ব্যাকরণ দেন। সঙ্গে যোগ করেন, কিছু আরব হাইমের বহুবচন করে হীম, ঠিক যেমন আইতের বহুবচন ঈত আর হাইলের বহুবচন হূল। এরপর যাঁরা বলেছেন এখানে তৃষ্ণার্ত উট উদ্দেশ্য, তাঁদের বর্ণনাগুলো তিনি এক শিরোনামের নিচে সাজান।"
+          },
+          {
+            "en": "His reports are short. From Ibn 'Abbas (RA), by two chains: the drinking of thirsty camels, and parched camels. From 'Ikrimah, through Khusayf: camels that thirst has seized. From Mujahid: the camels called al-him, which only repeats the word. As-Sa'di also starts here, glossing al-him as thirsty camels whose thirst has grown intense, before he offers the second meaning as an alternative. On this first reading the likeness lies in the thirst itself, pictured at its most intense, and the scalding water is drunk with the urgency of that thirst.",
+            "bn": "বর্ণনাগুলো সংক্ষিপ্ত। ইবন আব্বাস (রাঃ) থেকে দুই সনদে: তৃষ্ণার্ত উটের পান, আর পিপাসায় শুকিয়ে যাওয়া উট। খুসাইফের সূত্রে ইকরিমা থেকে: যে উটকে তৃষ্ণা পেয়ে বসেছে। মুজাহিদ থেকে: হীম নামের উট, যা শব্দটারই পুনরাবৃত্তি। সা'দীও এখান থেকেই শুরু করেন। তাঁর ব্যাখ্যায় হীম সেই তৃষ্ণার্ত উট, যার তৃষ্ণা তীব্র হয়ে উঠেছে। এরপর তিনি দ্বিতীয় অর্থটি বিকল্প হিসেবে রাখেন। প্রথম ব্যাখ্যায় তুলনার জোর তৃষ্ণার উপরেই, তার চরম রূপে। ফুটন্ত পানি পান করা হবে সেই তৃষ্ণার তাড়নায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sickness Called Huyam",
+          "bn": "হুয়াম নামের রোগ"
+        },
+        "p": [
+          {
+            "en": "A second group sees more than thirst. 'Ikrimah, in a report given by both Ibn Kathir and at-Tabari, said that al-him are sick camels that suck the water in and are not quenched. In another report at-Tabari gives from him, they are camels seized by thirst that keep drinking until they perish. Qatadah, in at-Tabari, says it is a disease in camels with which they are not quenched. Ad-Dahhak, in at-Tabari, joins the two glosses: thirsty camels that drink and are not quenched, seized by a disease called al-huyam.",
+            "bn": "আরেক দল এখানে শুধু তৃষ্ণা দেখেন না। ইবন কাসীর ও তাবারী দুজনেই ইকরিমার একটি বর্ণনা আনেন: হীম হলো অসুস্থ উট, যা পানি চুষে চুষে খায়, তবু তৃপ্ত হয় না। তাবারীর আনা ইকরিমার আরেক বর্ণনায় আছে, এমন উট যাকে তৃষ্ণা পেয়ে বসে, আর সে পান করতেই থাকে যতক্ষণ না মারা যায়। তাবারীর বর্ণনায় কাতাদা বলেন, এ উটের এক রোগ, যা থাকলে তৃপ্তি আসে না। তাবারীর বর্ণনায় দাহহাক দুই ব্যাখ্যা মিলিয়ে দেন: তৃষ্ণার্ত উট, পান করে কিন্তু তৃপ্ত হয় না, কারণ তাকে হুয়াম নামের রোগে ধরেছে।"
+          },
+          {
+            "en": "As-Suddi, in Ibn Kathir, takes the image to its end: a disease that takes the camels so that they are never quenched until they die, and in the same way the people of Hell are never quenched by the hamim. At-Tabari's own definition, before he lists anyone, is of this kind: camels struck by a disease so that they are not quenched by water. Al-Qurtubi gives thirsty camels not quenched because of a disease from Ibn 'Abbas (RA), 'Ikrimah, Qatadah, as-Suddi and others, and al-Baghawi gives the disease from 'Ikrimah and Qatadah.",
+            "bn": "ইবন কাসীরের বর্ণনায় সুদ্দী ছবিটাকে শেষ পর্যন্ত নিয়ে যান। এক রোগ উটকে ধরে, ফলে মৃত্যু পর্যন্ত তার আর কখনো তৃপ্তি আসে না। জাহান্নামবাসীরাও তেমনি হামীম পান করে কখনো তৃপ্ত হবে না। কারও নাম আনার আগে তাবারী নিজে যে সংজ্ঞা দেন, তাও এই ধরনের: যে উটকে রোগে ধরেছে, ফলে পানিতে তার তৃপ্তি আসে না। কুরতুবী রোগের কারণে তৃপ্ত না হওয়া তৃষ্ণার্ত উটের ব্যাখ্যাটি আনেন ইবন আব্বাস (রাঃ), ইকরিমা, কাতাদা, সুদ্দী ও অন্যদের থেকে। বাগাভী রোগের কথাটি আনেন ইকরিমা ও কাতাদা থেকে।"
+          },
+          {
+            "en": "On this reading the weight of the likeness moves. The drinker is not short of water; he drinks and keeps drinking, and the drinking does nothing for him. Al-Qurtubi shows the disease's name in use with a line from Qays ibn al-Mulawwah: 'It is said of him, the disease of huyam has struck him, though my own soul knew where its cure lay.' He later records from al-Sihah that al-huyam also names a madness-like state brought on by love. In the word itself, then, lies a craving that more of the same does not end.",
+            "bn": "এ ব্যাখ্যায় তুলনার ভার সরে যায় অন্য জায়গায়। পানের লোকের পানির অভাব নেই। সে পান করে, আরও পান করে, কিন্তু তাতে তার কোনো লাভ হয় না। রোগের নামটা ভাষায় কীভাবে চলত, কুরতুবী তা দেখান কায়স ইবন মুলাওয়াহর একটি পঙক্তি দিয়ে: \"লোকে বলে, তাকে হুয়াম রোগে ধরেছে, অথচ আমার মন ঠিকই জানত তার আরোগ্য কোথায়।\" পরে তিনি সিহাহ থেকে আরও উল্লেখ করেন, প্রেমের তাড়নায় পাগলপ্রায় অবস্থাকেও হুয়াম বলা হয়। শব্দটার ভেতরেই তাই এমন এক আকাঙ্ক্ষা লুকিয়ে আছে, যা আরও পেলেও মেটে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sand That Never Fills",
+          "bn": "যে বালু কখনো ভেজে না"
+        },
+        "p": [
+          {
+            "en": "A third answer leaves the camels behind. At-Tabari notes, under the words it is said, that al-him is sand, meaning that the people of the Fire drink the hamim as sand drinks water. He gives one report for it, from Sufyan: as-sahla, soft sandy ground. Al-Qurtubi names ad-Dahhak, al-Akhfash, Ibn 'Uyaynah and Ibn Kaysan for al-him as soft land of sand, and adds that a report is also related from Ibn 'Abbas (RA): they drink as the sands drink that are not quenched by water. Al-Baghawi names ad-Dahhak and Ibn 'Uyaynah for the same.",
+            "bn": "তৃতীয় এক উত্তর উটকে পেছনে ফেলে যায়। তাবারী 'বলা হয়' কথাটি দিয়ে উল্লেখ করেন, হীম মানে বালু। অর্থাৎ বালু যেভাবে পানি টেনে নেয়, জাহান্নামবাসীরা সেভাবে হামীম পান করবে। এর পক্ষে তিনি একটি বর্ণনা আনেন, সুফিয়ান থেকে: আস-সাহলা, নরম বালুময় মাটি। কুরতুবী এই অর্থের জন্য নাম নেন দাহহাক, আখফাশ, ইবন উয়াইনা ও ইবন কাইসানের: হীম হলো বালুভরা নরম জমি। সঙ্গে জানান, ইবন আব্বাস (রাঃ) থেকেও একটি বর্ণনা আছে: তারা পান করবে সেই বালুর মতো, পানিতে যার তৃপ্তি আসে না। বাগাভীও একই অর্থের জন্য দাহহাক ও ইবন উয়াইনার নাম নেন।"
+          },
+          {
+            "en": "Ad-Dahhak therefore stands on both sides: at-Tabari has him on diseased camels, al-Qurtubi and al-Baghawi have him on sand. The lexicon shows how one word could hold both. Al-Qurtubi cites al-Mahdawi: whatever is not quenched, whether camels or sand, is called ahyam and hayma'. From al-Sihah he adds that hayam, with a fathah, is sand too loose to hold together, running out of the hand, and that al-hayma' is a waterless desert. The commentators record these answers side by side, and the question of which one the verse intends is left where they leave it.",
+            "bn": "দাহহাক তাই দুই দিকেই আছেন। তাবারীর বর্ণনায় তিনি রোগাক্রান্ত উটের পক্ষে, কুরতুবী ও বাগাভীর বর্ণনায় বালুর পক্ষে। একই শব্দে দুটো অর্থ কীভাবে ধরে, অভিধান তা দেখিয়ে দেয়। কুরতুবী মাহদাবীর কথা আনেন: উট হোক বা বালু, যার তৃপ্তি আসে না তাকেই আহইয়াম ও হাইমা বলা হয়। সিহাহ থেকে তিনি যোগ করেন, যবর দিয়ে হায়াম মানে এমন ঝুরঝুরে বালু, যা জমাট বাঁধে না, হাত গলে ঝরে পড়ে। আর হাইমা মানে পানিহীন মরুভূমি। তাফসীরকারেরা এ উত্তরগুলো পাশাপাশি রেখেছেন। আয়াতে কোনটি উদ্দেশ্য, সে প্রশ্নও এখানে তাঁরা যেখানে রেখেছেন সেখানেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Poetry to the Cup",
+          "bn": "কবিতা থেকে পেয়ালায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also brings Labid as a witness for the plural. Some Arabs, he says, call the camel ha'im and ha'ima and gather them as him, and he quotes: 'I crossed to its landmarks with dishevelled ones and worn-out camels of al-'Idi, him.' In the line, al-him describes the exhausted camels themselves. Al-Qurtubi also records from al-Sihah that al-huyam with a dammah is the most intense thirst, and that the camel disease of that name sends camels roaming the land without grazing. Thirst, illness and restlessness all sit inside one root.",
+            "bn": "বহুবচনের সাক্ষী হিসেবে কুরতুবী লাবীদকেও আনেন। তিনি বলেন, কিছু আরব উটকে হাইম ও হাইমা বলে, আর বহুবচনে বলে হীম। তারপর উদ্ধৃত করেন: \"এলোমেলো চুলের সঙ্গীদের আর আল-ঈদী জাতের হীম, ক্লান্ত উটদের নিয়ে আমি তার চিহ্নগুলো পর্যন্ত পার হয়ে গেলাম।\" পঙক্তিটিতে হীম বলতে সেই ক্লান্ত উটগুলোকেই বোঝানো হয়েছে। কুরতুবী সিহাহ থেকে আরও জানান, পেশ দিয়ে হুয়াম মানে সবচেয়ে তীব্র তৃষ্ণা। আর ওই নামের উটের রোগটি উটকে চরতে না দিয়ে দিগ্বিদিক ঘুরিয়ে বেড়ায়। তৃষ্ণা, রোগ আর অস্থিরতা, তিনটিই একই ধাতুর ভেতরে।"
+          },
+          {
+            "en": "Ibn Kathir closes his note with Khalid ibn Ma'dan, who disliked drinking in the manner of al-him, in a single gulp. It is Khalid's own preference, reported without a chain, and nothing in this article is built on it; it shows only how the image was heard. No tafsir read for this verse attaches a hadith to the meaning of al-him. The one narration that appears, on the days of Tashriq, belongs to the dispute over the vowel and says nothing about the meaning of al-him. The verse's meaning rests on the language and on the glosses of the early generations.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শেষ করেন খালিদ ইবন মা'দানের কথা দিয়ে। তিনি হীমের মতো এক চুমুকে পান করা অপছন্দ করতেন। এটা খালিদের নিজের পছন্দ-অপছন্দ, সনদ ছাড়াই বর্ণিত। এ লেখায় এর উপর কিছু দাঁড় করানো হয়নি। এতে শুধু বোঝা যায়, ছবিটা মানুষ কীভাবে শুনেছিল। এ আয়াতের জন্য পড়া কোনো তাফসীর হীমের অর্থের সঙ্গে কোনো হাদীস যুক্ত করেনি। যে একটি বর্ণনা এসেছে, আইয়ামে তাশরীক নিয়ে, তা হরকতের বিতর্কের অংশ। হীমের অর্থ নিয়ে তা কিছু বলে না। আয়াতের অর্থ দাঁড়িয়ে আছে ভাষার উপর আর প্রথম যুগের আলেমদের ব্যাখ্যার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Drink That Brings No Relief",
+          "bn": "যে পানে তৃপ্তি নেই"
+        },
+        "p": [
+          {
+            "en": "The scene belongs to those whom 56:51 addresses as astray and denying. The verse describes what the text describes: a drink in the Fire and the manner of its drinking. It licenses nothing against any living person or community. No reader is given the right to place a neighbour, a relative or a rival among the drinkers of hamim, and the commentators read here speak of the people of the Fire, not of anyone still able to answer the call. The next verse, 56:56, names all of this their nuzul, their hospitality, on the Day of Recompense.",
+            "bn": "দৃশ্যটি তাদের, ৫৬:৫১ যাদের সম্বোধন করেছে পথভ্রষ্ট অস্বীকারকারী বলে। পাঠ যা বর্ণনা করে, আয়াতও তা-ই বর্ণনা করে: জাহান্নামের এক পানীয় আর তা পান করার ধরন। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী, আত্মীয় বা প্রতিদ্বন্দ্বী, কাউকেই হামীম পানকারীদের দলে বসানোর অধিকার কোনো পাঠককে দেওয়া হয়নি। এখানে পড়া তাফসীরকারেরা কথা বলেছেন জাহান্নামবাসীদের নিয়ে, তাদের নিয়ে নয় যারা এখনো ডাকে সাড়া দিতে পারে। পরের আয়াত, ৫৬:৫৬, এ সবকিছুকে বলে প্রতিদান দিবসে তাদের নুযুল, অর্থাৎ আপ্যায়ন।"
+          },
+          {
+            "en": "What the reader keeps is the shape of the image, whichever gloss is taken. Camels whose thirst outlasts their drinking, or sand that swallows water and stays dry: in each, more of the same brings no relief. The verse names that as the end of denial, and it names it while there is still time to listen. Its warning is best heard as addressed to one's own heart, and the question it leaves is a personal one: where am I seeking relief in what cannot give it?",
+            "bn": "যে ব্যাখ্যাই নেওয়া হোক, পাঠকের কাছে থেকে যায় ছবিটার গড়ন। পান করেও যে উটের তৃষ্ণা থেকে যায়, কিংবা পানি শুষে নিয়েও যে বালু শুকনো থাকে, দুটোতেই একই কথা: আরও পেলেও স্বস্তি আসে না। আয়াত একে অস্বীকারের পরিণতি বলে জানায়, আর জানায় এমন সময়ে, যখন শোনার সুযোগ আছে। তাই সতর্কবাণীটা শোনা ভালো নিজের অন্তরের উদ্দেশে বলা কথা হিসেবে। প্রশ্নটাও থাকে একান্ত নিজের: যা স্বস্তি দিতে পারে না, তার মধ্যে আমি কোথায় স্বস্তি খুঁজছি?"
+          },
+          {
+            "en": "There is also a plainer lesson in the details. The care the commentators gave to a single vowel, recorded city by city and settled with the words whichever he reads is correct, is part of how this verse has been handed on to its readers. And thirst itself, met every day, can recall the verse. A cup of water that ends thirst is a mercy the people of this scene are denied; to drink it with thanks to Allah is to keep that mercy in mind, and to ask Him for refuge from a thirst that nothing ends.",
+            "bn": "খুঁটিনাটির মধ্যে আরও সহজ একটা শিক্ষা আছে। একটিমাত্র হরকত নিয়ে তাফসীরকারেরা যে যত্ন নিয়েছেন, শহর ধরে ধরে লিখে রেখেছেন, আর শেষে বলেছেন যেটাই পড়ুন সঠিক, সেটাও এই আয়াত পাঠকের হাতে তুলে দেওয়ার কাজেরই অংশ। আর রোজকার তৃষ্ণাও আয়াতটি মনে করিয়ে দিতে পারে। যে এক পেয়ালা পানিতে তৃষ্ণা মেটে, সেটা এমন এক রহমত, যা থেকে এ দৃশ্যের লোকেরা বঞ্চিত। আল্লাহর শুকরিয়া জানিয়ে তা পান করা মানে সেই রহমতকে মনে রাখা, আর এমন তৃষ্ণা থেকে তাঁর কাছে আশ্রয় চাওয়া, যা কিছুতেই মেটে না।"
+          }
+        ]
+      }
+    ]
+  },
   "56:60": {
     "sections": [
       {

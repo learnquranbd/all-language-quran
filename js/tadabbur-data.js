@@ -39171,6 +39171,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an turns to address the astray who deny while there is still time to turn; hear it as a warning about your own drift, never as a verdict on others.",
     "lessonBn": "ফেরার সময় থাকতেই কুরআন পথভ্রষ্ট অস্বীকারকারীদের সরাসরি সম্বোধন করে; একে নিজের বিচ্যুতির ব্যাপারে সতর্কবাণী হিসেবে শুনুন, অন্যের বিরুদ্ধে রায় হিসেবে কখনো নয়।"
+  },
+  "56:55": {
+    "reflectionEn": "Scalding water is poured over a meal of zaqqum, and then the verse adds how it is drunk: as al-him drink. The word names camels whose thirst will not break, or, some say, sand that swallows water and stays dry. Either way the picture is drinking that brings no relief, gulp after gulp of what only burns. The scene is told about those who deny the Day, and it is told now, while there is still time to listen. It is not a verdict on anyone I know. It is a question about my own thirsts. What do I keep reaching for that leaves me drier each time, and where would real relief come from?",
+    "reflectionBn": "জাক্কুমের আহারের উপর ঢালা হবে ফুটন্ত পানি। তারপর আয়াত জানিয়ে দেয়, সে পানি পান করা হবে কেমন করে: হীম যেভাবে পান করে। হীম বলতে এমন উট বোঝায়, যার পিপাসা কিছুতেই মেটে না। কারও মতে এমন বালু, যা পানি শুষে নেয় অথচ শুকনোই থেকে যায়। যেটাই হোক, ছবি একটাই: চুমুকের পর চুমুক, তৃপ্তি নেই, আছে শুধু জ্বালা। দৃশ্যটা প্রতিদান দিবস অস্বীকারকারীদের, আর তা শোনানো হচ্ছে এখনই, যখন শোনার সময় আছে। আমার চেনা কারও উপর এ কোনো রায় নয়। প্রশ্নটা বরং আমার নিজের পিপাসা নিয়ে। কোন জিনিসের দিকে আমি বারবার হাত বাড়াই, যা প্রতিবার আমাকে আরও শুকনো করে রেখে যায়? সত্যিকারের তৃপ্তি তাহলে আসবে কোথা থেকে?",
+    "pointsEn": [
+      "What do I keep going back to, a habit, a screen or a grievance, that leaves me thirstier each time I return?",
+      "When the Qur'an describes the end of those who deny, do I hear it as a warning to me or as news about other people?",
+      "Do I take the water, food and rest Allah gives me with a pause and a word of thanks, or gulp them without remembering the Giver?",
+      "What is one step I can take this week away from what never satisfies and toward what does?",
+      "Have I ever quietly placed someone I know in a scene like this one, and what right did I have to put them there?"
+    ],
+    "pointsBn": [
+      "অভ্যাস হোক, পর্দা হোক বা কোনো ক্ষোভ, কোন জিনিসের কাছে আমি বারবার ফিরে যাই, আর প্রতিবার আরও তৃষ্ণার্ত হয়ে ফিরি?",
+      "অস্বীকারকারীদের পরিণতির কথা কুরআন যখন শোনায়, আমি কি তা নিজের জন্য সতর্কবাণী হিসেবে শুনি, নাকি অন্যদের খবর হিসেবে?",
+      "আল্লাহর দেওয়া পানি, খাবার আর বিশ্রাম কি আমি একটু থেমে, শুকরিয়া জানিয়ে গ্রহণ করি, নাকি দাতাকে ভুলে গোগ্রাসে গিলে ফেলি?",
+      "যা কখনো তৃপ্তি দেয় না তা থেকে সরে, যা সত্যিই তৃপ্তি দেয় তার দিকে এ সপ্তাহে কোন একটা পা বাড়াতে পারি?",
+      "চেনা কাউকে কি আমি মনে মনে এমন কোনো দৃশ্যে বসিয়ে দিয়েছি? সে অধিকার আমাকে কে দিল?"
+    ],
+    "lessonEn": "The verse pictures a drinking that never quenches as the end of denial; listen while there is time, seek what truly satisfies, and never place a living person in that scene.",
+    "lessonBn": "আয়াতটি অস্বীকারের পরিণতি দেখায় এমন পানের ছবিতে, যাতে কখনো তৃপ্তি আসে না। সময় থাকতে কথাটা শুনুন, যা সত্যিই তৃপ্তি দেয় তা খুঁজুন, আর কোনো জীবিত মানুষকে সে দৃশ্যে বসাবেন না।"
   }
 };
 
