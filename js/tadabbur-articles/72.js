@@ -899,6 +899,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "72:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Second of Three Commands",
+          "bn": "তিন আদেশের দ্বিতীয়টি"
+        },
+        "p": [
+          {
+            "en": "Surah al-Jinn opens with what the jinn said when they heard the Qur'an, and much of its first half reports their words. Then the voice changes. Three verses in a row begin with qul, say, and each has the Prophet ﷺ state something about himself. In 72:20 he calls only on his Lord and associates no one with Him. In 72:21, this verse, he does not own for them harm or right guidance. In 72:22 no one can protect him from Allah, and he will find no refuge apart from Him.",
+            "bn": "সূরা জিনের শুরুতে আছে কুরআন শুনে জিনেরা কী বলেছিল, আর সূরার প্রথম দিকের বড় অংশ জুড়ে তাদেরই কথা। তারপর কণ্ঠ বদলে যায়। পরপর তিনটি আয়াত শুরু হয় কুল দিয়ে, মানে 'বলুন', আর প্রতিটিতে নবী ﷺ নিজের সম্পর্কে কিছু একটা ঘোষণা করেন। ৭২:২০-এ তিনি কেবল নিজের রবকে ডাকেন, তাঁর সঙ্গে কাউকে শরিক করেন না। ৭২:২১-এ, অর্থাৎ এই আয়াতে, তিনি বলেন: তোমাদের ক্ষতি বা সঠিক পথ, কোনোটারই মালিক আমি নই। ৭২:২২-এ আল্লাহর হাত থেকে কেউ তাঁকে রক্ষা করতে পারবে না, আর তাঁকে ছাড়া কোনো আশ্রয়ও তিনি পাবেন না।"
+          },
+          {
+            "en": "At-Tabari names who is being spoken to. Allah tells His Prophet Muhammad ﷺ: say, O Muhammad, to the polytheists of the Arabs who turned back on you the sincere counsel you brought them. The sentence is spoken, then, into a moment of rejection. The Prophet ﷺ had advised and they had refused, and the reply he is given is not a threat of what he will do to them. It is a plain statement of what he does not own. In Arabic it is eight words: qul inni la amliku lakum darran wa la rashada.",
+            "bn": "কাদের উদ্দেশে বলা হচ্ছে, তাবারী তা স্পষ্ট করে দেন। আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে বলছেন: হে মুহাম্মাদ, আরবের সেই মুশরিকদের বলুন, যারা আপনার আনা আন্তরিক নসিহত আপনাকেই ফিরিয়ে দিয়েছে। কথাটা তাই বলা হচ্ছে প্রত্যাখ্যানের মুহূর্তে। নবী ﷺ উপদেশ দিয়েছিলেন, তারা মানেনি। তবু তাঁকে যে জবাব শেখানো হলো, তাতে তিনি তাদের কী করবেন সেই হুমকি নেই। আছে শুধু এক সোজা ঘোষণা: কোন জিনিসের মালিক তিনি নন। আরবিতে আয়াতটি ৮ শব্দের: কুল ইন্নী লা আমলিকু লাকুম দাররান ওয়া লা রাশাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verb of Ownership",
+          "bn": "মালিকানার ক্রিয়াপদ"
+        },
+        "p": [
+          {
+            "en": "The verb is amliku, I own, from the root m-l-k that also gives mulk, dominion. The Prophet ﷺ is not made to say I will not, but I do not own: the matter is put as a question of possession. At-Tabari draws his reason from the same root. I do not own for you harm or right guidance, he paraphrases, because the One who owns that is Allah, alladhi lahu mulku kulli shay', to whom belongs the dominion of all things. The denial points past the speaker to the Owner.",
+            "bn": "ক্রিয়াপদটি আমলিকু, আমি মালিক, এসেছে ম-ল-ক ধাতু থেকে। এই ধাতু থেকেই মুলক, অর্থাৎ রাজত্ব ও কর্তৃত্ব। নবী ﷺ-কে দিয়ে বলানো হয়নি 'আমি করব না'। বলানো হয়েছে 'আমি মালিক নই'। মানে প্রশ্নটা ইচ্ছার নয়, মালিকানার। তাবারী কারণটাও টানেন একই ধাতু থেকে। তাঁর ব্যাখ্যায়: তোমাদের ক্ষতি বা হিদায়াতের মালিক আমি নই, কারণ এর মালিক আল্লাহ, আল্লাযী লাহু মুলকু কুল্লি শাই, সবকিছুর রাজত্ব যাঁর। অস্বীকারটা তাই বক্তাকে ছাড়িয়ে আসল মালিকের দিকে ইশারা করে।"
+          },
+          {
+            "en": "Al-Baghawi closes his short note on the same turn: ya'ni anna Allaha yamlikuhu, meaning that Allah owns it. So two of the commentators read the verse as saying two things at once. The denial is about the Prophet ﷺ, and the ownership it leaves behind belongs to Allah. Al-Qurtubi in his first reading, al-Baghawi and al-Muyassar all explain la amliku with la aqdiru, I am not able. The two senses meet: what a person does not own, he cannot dispose of, however much he may wish to.",
+            "bn": "বাগাভীও তাঁর ছোট্ট টীকা শেষ করেন একই কথায়: ইয়া'নী আন্নাল্লাহা ইয়ামলিকুহু, অর্থাৎ এর মালিক আল্লাহ। ফলে দুজন মুফাসসিরের পাঠে আয়াতটি একসঙ্গে দুটি কথা বলে। না-বাচক অংশটা নবী ﷺ-এর সম্পর্কে, আর যে মালিকানা বাকি থাকে তা আল্লাহর। কুরতুবী তাঁর প্রথম ব্যাখ্যায়, আর বাগাভী ও মুয়াসসার, তিনজনই লা আমলিকুর অর্থ করেন লা আকদিরু দিয়ে, মানে 'আমি সক্ষম নই'। দুই অর্থ এখানে মিলে যায়। যার মালিক কেউ নয়, মন যত চাক, তার উপর সে হাত চালাতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Harm Paired With Right Direction",
+          "bn": "ক্ষতির পাশে সঠিক পথ"
+        },
+        "p": [
+          {
+            "en": "Harm is normally set against benefit, and twice elsewhere the Qur'an does exactly that, as a later section shows. Here harm is paired instead with rashad, right direction, the word for hitting upon the correct course. The commentators fetched for this verse hear that pairing in two ways. Al-Qurtubi's first explanation treats it as harm and its opposite in effect: I am not able to repel harm from you, wa la asuqu lakum khayran, nor to drive any good your way. Rashad, on this reading, is simply good.",
+            "bn": "সাধারণত ক্ষতির বিপরীতে রাখা হয় উপকার, আর কুরআনের অন্য দুটি আয়াতে ঠিক তা-ই হয়েছে। সেটা পরের এক অংশে আসছে। এখানে কিন্তু ক্ষতির জোড়া রাশাদ, মানে সঠিক পথ, ঠিক রাস্তাটা খুঁজে পাওয়া। এই জোড়াটাকে মুফাসসিরেরা দুইভাবে শুনেছেন। কুরতুবীর প্রথম ব্যাখ্যায় এটি ক্ষতি আর তার বিপরীত, ফল বিচারে: তোমাদের থেকে ক্ষতি ঠেকানোর সাধ্য আমার নেই, ওয়া লা আসূকু লাকুম খাইরান, তোমাদের দিকে কোনো কল্যাণ টেনে আনারও না। এই পাঠে রাশাদ মানে সোজা কথায় কল্যাণ।"
+          },
+          {
+            "en": "Al-Baghawi says the same in fewer words: wa la rashada, I do not drive right direction to you, meaning good. Al-Muyassar renders the second half with naf', benefit: I am not able to repel harm from you, nor to bring you benefit. For these three readings the pair is harm and its opposite, and rashad is the good one person might hope another could bring him. The verse, heard this way, takes from the Prophet ﷺ any claim to deal out either fortune.",
+            "bn": "বাগাভী একই কথা বলেন আরও কম শব্দে: ওয়া লা রাশাদা, তোমাদের দিকে সঠিক পথ টেনে আনতে পারি না, অর্থাৎ কল্যাণ। মুয়াসসার দ্বিতীয় অংশটির অর্থ করে নাফ' দিয়ে, মানে উপকার: তোমাদের থেকে ক্ষতি ঠেকাতে পারি না, তোমাদের উপকারও এনে দিতে পারি না। এই তিনটি পাঠে জোড়াটা ক্ষতি আর তার উল্টো। রাশাদ সেই কল্যাণ, যা মানুষ অন্যের হাত দিয়ে পাওয়ার আশা করে। এভাবে শুনলে আয়াতটি নবী ﷺ-এর দিক থেকে ভালো-মন্দ বণ্টনের যেকোনো দাবি সরিয়ে দেয়।"
+          },
+          {
+            "en": "At-Tabari keeps the word's own sense. I do not own for you harm in your religion or in your world, wa la rashadan urshidukum, nor right guidance by which I would guide you. Harm, for him, spans both faith and worldly life, and the second half is guidance itself. Ibn Kathir also takes the pair as guidance and its loss: nothing of your being guided or your going astray, he says, is in my hands. These are two hearings of the same eight words, and none of the commentators fetched argues the point against the other.",
+            "bn": "তাবারী শব্দটির নিজস্ব অর্থ ধরে রাখেন। তাঁর ব্যাখ্যায়: তোমাদের দ্বীনে বা দুনিয়ায় কোনো ক্ষতির মালিক আমি নই, ওয়া লা রাশাদান উরশিদুকুম, এমন হিদায়াতেরও নই যা দিয়ে আমি তোমাদের পথ দেখাব। তাঁর কাছে ক্ষতি দ্বীন আর দুনিয়া দুটোকেই ছুঁয়ে যায়, আর দ্বিতীয় অংশটা খোদ হিদায়াত। ইবন কাসীরও জোড়াটিকে পড়েন হিদায়াত আর পথভ্রষ্টতা হিসেবে: তোমাদের হিদায়াত বা গোমরাহি, এর কিছুই আমার হাতে নেই। একই ৮ শব্দের এ দুই রকম শোনা। যে মুফাসসিরদের লেখা আনা হয়েছে, তাঁদের কেউ অন্য পাঠের বিরুদ্ধে যুক্তি দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Qurtubi Lists the Pairings",
+          "bn": "কুরতুবীর জোড়ার তালিকা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets out the options most fully. After his first explanation, repelling harm and driving good, he adds three more, each introduced with qila, it has been said, and none assigned to a named authority. In the second, darr is kufr, disbelief, and rashad is huda, guidance, followed by a short clause: innama 'alayya at-tabligh, mine is only the conveying. In the third, harm is punishment and rashad is bliss. In the fourth, harm is death and rashad is life.",
+            "bn": "সম্ভাব্য অর্থগুলো সবচেয়ে বিস্তারিত সাজিয়েছেন কুরতুবী। প্রথম ব্যাখ্যা, অর্থাৎ ক্ষতি ঠেকানো আর কল্যাণ টেনে আনা, তার পরে তিনি আরও তিনটি মত আনেন। প্রতিটির শুরুতে কীলা, মানে 'বলা হয়েছে', আর কোনোটিই কোনো নির্দিষ্ট আলেমের নামে নয়। দ্বিতীয় মতে দার মানে কুফর, আর রাশাদ মানে হুদা বা হিদায়াত। এর পরে ছোট্ট একটি বাক্য: ইন্নামা আলাইয়াত তাবলীগ, আমার দায়িত্ব কেবল পৌঁছে দেওয়া। তৃতীয় মতে ক্ষতি মানে আযাব, আর রাশাদ মানে নিয়ামত। চতুর্থ মতে ক্ষতি মানে মৃত্যু, আর রাশাদ মানে জীবন।"
+          },
+          {
+            "en": "He does not let the third reading stand on its own. Of punishment and bliss he says, wa huwa al-awwalu bi-'aynihi, it is the first itself, harm and good named by their final forms. That leaves three distinct pairings: harm against good, disbelief against guidance, death against life. He records them without choosing between them, and this article follows him in that, naming each side and settling none.",
+            "bn": "তৃতীয় মতটিকে তিনি আলাদা দাঁড়াতে দেন না। আযাব আর নিয়ামত সম্পর্কে তিনি বলেন, ওয়া হুয়াল আউওয়ালু বি-আইনিহী, এটা হুবহু প্রথম মতই। ক্ষতি আর কল্যাণকেই এখানে তাদের শেষ পরিণতির নামে ডাকা হয়েছে। তাহলে আলাদা জোড়া থাকে তিনটি: ক্ষতি বনাম কল্যাণ, কুফর বনাম হিদায়াত, মৃত্যু বনাম জীবন। তিনি এগুলো লিখে রাখেন, কোনোটিকে বেছে নেন না। এই লেখাও সেখানে তাঁকেই অনুসরণ করে। প্রতিটি মত উল্লেখ করা হলো, কোনোটির পক্ষে রায় দেওয়া হলো না।"
+          },
+          {
+            "en": "The second pairing sits close to Ibn Kathir's wording, which speaks of guidance and misguidance and refers all of it back to Allah. Its short clause about conveying is the ground of 72:23, which turns the point into a verse of its own, and the article on that verse takes it up. Al-Muyassar, which runs 72:21 to 72:23 together as one gloss, reaches the same place with the same verb: lakin amliku an uballighakum, but what I do own is to convey to you from Allah what He commanded me to convey.",
+            "bn": "দ্বিতীয় জোড়াটি ইবন কাসীরের ভাষার কাছাকাছি। তিনিও বলেন হিদায়াত আর গোমরাহির কথা, আর সবটার ফয়সালা ফিরিয়ে দেন আল্লাহর কাছে। পৌঁছে দেওয়ার ছোট্ট বাক্যটি আসলে ৭২:২৩-এর বিষয়। সেখানে কথাটি পুরো এক আয়াত হয়ে এসেছে, আর সেই আয়াতের লেখায় এর আলোচনা আছে। মুয়াসসার ৭২:২১ থেকে ৭২:২৩ একটানা এক ব্যাখ্যায় পড়ে, আর পৌঁছায় একই জায়গায়। সেখানে ক্রিয়াপদও সেই একই: লাকিন আমলিকু আন উবাল্লিগাকুম, তবে আমি যার মালিক তা হলো, আল্লাহ যা পৌঁছাতে আদেশ করেছেন, তাঁর পক্ষ থেকে তা তোমাদের কাছে পৌঁছে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Man Receiving Revelation",
+          "bn": "ওহীপ্রাপ্ত এক মানুষ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the verse as the Prophet's ﷺ description of himself: I am only a man like you, to whom revelation comes, and a servant from among the servants of Allah. Nothing of the matter of your guidance or your misguidance is mine; rather, the return of all of it is to Allah, Mighty and Majestic. The opening of his gloss repeats words the Qur'an itself gives the Prophet ﷺ to say, in 18:110 and again in 41:6: qul innama ana basharun mithlukum yuha ilayya.",
+            "bn": "ইবন কাসীর আয়াতটিকে পড়েন নবী ﷺ-এর নিজের পরিচয় হিসেবে: আমি তো তোমাদের মতোই একজন মানুষ, যার কাছে ওহী আসে, আর আল্লাহর বান্দাদের মধ্যে একজন বান্দা। তোমাদের হিদায়াত বা গোমরাহির কোনো কিছুই আমার এখতিয়ারে নেই। এর সবকিছুর ফয়সালা মহিমাময় আল্লাহর কাছে। তাঁর ব্যাখ্যার শুরুর অংশে আছে সেই কথাগুলো, যা কুরআন নিজেই নবী ﷺ-কে বলতে শিখিয়েছে ১৮:১১০ ও ৪১:৬ আয়াতে: কুল ইন্নামা আনা বাশারুম মিসলুকুম ইউহা ইলাইয়া।"
+          },
+          {
+            "en": "As-Sa'di's note is a single clause: for I am a servant, with nothing of the command and nothing of the disposing. He and Ibn Kathir both use the phrase min al-amri shay', anything of the matter, which is the wording of 3:128, laysa laka min al-amri shay'. Neither says he has that verse in mind, so the echo is offered here as a reader's observation, not as their claim. What the two do say is enough: the speaker is a servant, and the command is his Lord's.",
+            "bn": "সা'দীর টীকা মাত্র একটি বাক্য: কেননা আমি একজন বান্দা, হুকুমেও আমার কোনো অংশ নেই, কিছু ঘটানোর এখতিয়ারেও নেই। তিনি আর ইবন কাসীর দুজনেই ব্যবহার করেন মিনাল আমরি শাই কথাটি, মানে 'বিষয়টির কিছুই'। এটা ৩:১২৮ আয়াতের ভাষা: লাইসা লাকা মিনাল আমরি শাই। তবে দুজনের কেউই বলেননি যে ওই আয়াত তাঁদের মাথায় ছিল। তাই মিলটা এখানে পাঠকের চোখে পড়া একটা বিষয় হিসেবেই রইল, তাঁদের দাবি হিসেবে নয়। তাঁরা যা বলেছেন সেটুকুই যথেষ্ট: বক্তা একজন বান্দা, আর হুকুম তাঁর রবের।"
+          },
+          {
+            "en": "None of this is a lack in the Prophet ﷺ. A servant whom Allah chose to carry His message is described by his station: he receives, he conveys, he worships, and the hearts he speaks to are in his Lord's hand. The commentators fetched for this verse stop there, and so does this article. Wider questions about what Allah grants His Messenger ﷺ beyond this, in this world or the next, are not the verse's subject, and nothing written here takes a side on them.",
+            "bn": "এর কোনোটাই নবী ﷺ-এর কোনো ঘাটতি নয়। আল্লাহ যে বান্দাকে নিজের বাণী বহনের জন্য বেছে নিয়েছেন, তাঁর পরিচয় তাঁর মর্যাদায়। তিনি ওহী গ্রহণ করেন, পৌঁছে দেন, ইবাদত করেন। আর যাদের তিনি ডাকেন, তাদের হৃদয় থাকে তাঁর রবের হাতে। এই আয়াতের ব্যাখ্যায় মুফাসসিরেরা এখানেই থেমেছেন, এই লেখাও এখানেই থামছে। দুনিয়ায় বা আখিরাতে আল্লাহ তাঁর রাসূল ﷺ-কে এর বাইরে কী দান করেছেন, সেই বড় প্রশ্নগুলো এ আয়াতের বিষয় নয়। এখানে সে বিষয়ে কোনো পক্ষ নেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Myself, and for You",
+          "bn": "নিজের জন্য, তোমাদের জন্য"
+        },
+        "p": [
+          {
+            "en": "Twice elsewhere the Qur'an gives the Prophet ﷺ a sentence of the same build. In 7:188: qul la amliku li-nafsi naf'an wa la darran illa ma sha'a Allah, say, I do not own for myself benefit or harm, except what Allah wills. In 10:49 the same words come with harm placed first. In both, the one he owns nothing for is himself, the pair is harm and benefit, and an exception follows for what Allah wills. The three verses share the verb, the denial and the word darr.",
+            "bn": "কুরআনের আরও দুই জায়গায় নবী ﷺ-কে একই গড়নের বাক্য বলতে শেখানো হয়েছে। ৭:১৮৮-এ: কুল লা আমলিকু লি-নাফসী নাফআন ওয়া লা দাররান ইল্লা মা শাআল্লাহ, বলুন, আল্লাহ যা চান তা ছাড়া নিজের কোনো উপকার বা ক্ষতিরও মালিক আমি নই। ১০:৪৯-এ একই কথা, শুধু ক্ষতিটা আগে। দুই জায়গাতেই যার জন্য তিনি কিছুর মালিক নন, সে তিনি নিজে। জোড়াটা ক্ষতি আর উপকার, আর সঙ্গে আছে আল্লাহর ইচ্ছার ব্যতিক্রম। তিনটি আয়াতেই একই ক্রিয়াপদ, একই অস্বীকার, একই শব্দ দার।"
+          },
+          {
+            "en": "Set beside them, 72:21 differs in three ways. The object is lakum, for you, not for myself. The partner of harm is rashad, not naf'. And no exception follows inside the verse itself; 72:23, which opens with illa, has its own article. No commentator fetched for this verse draws the comparison, so these are observations from the text, not a tafsir reading. What they bring out is that the claim here concerns other people: their harm and their guidance, the two things a caller might be tempted to think he controls.",
+            "bn": "ওই দুটির পাশে রাখলে ৭২:২১-এ তিনটি পার্থক্য চোখে পড়ে। এখানে বলা হয়েছে লাকুম, তোমাদের জন্য, নিজের জন্য নয়। ক্ষতির জোড়া এখানে রাশাদ, নাফ' নয়। আর আয়াতের ভেতরে কোনো ব্যতিক্রম নেই। ইল্লা দিয়ে শুরু হয়েছে ৭২:২৩, তার আলোচনা সেই আয়াতের লেখায়। এ আয়াতের কোনো মুফাসসির এই তুলনা টানেননি। তাই এগুলো মূল পাঠ থেকে করা পর্যবেক্ষণ, তাফসীরের মত নয়। এতে যা ফুটে ওঠে তা হলো, এখানকার কথা অন্য মানুষদের নিয়ে: তাদের ক্ষতি আর তাদের হিদায়াত। দাওয়াত দিতে গিয়ে মানুষ ঠিক এই দুটিকেই নিজের হাতে ভাবার প্রলোভনে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Root Through the Surah",
+          "bn": "সূরাজুড়ে এক ধাতু"
+        },
+        "p": [
+          {
+            "en": "The root r-sh-d runs through this surah. In 72:2 the jinn say the Qur'an they heard yahdi ila ar-rushd, guides to right direction. In 72:10 they admit they do not know whether sharr, evil, is intended for those on earth, or whether their Lord intends rashad for them. In 72:14, those who submitted taharraw rashada, sought out right direction; the article on 72:15 dwells on that phrase. And here, in 72:21, the Prophet ﷺ says that rashad is not his to give.",
+            "bn": "র-শ-দ ধাতুটি এ সূরার ভেতর দিয়ে বারবার এসেছে। ৭২:২-এ জিনেরা বলে, তারা যে কুরআন শুনেছে তা ইয়াহদী ইলার রুশদ, সঠিক পথের দিকে নিয়ে যায়। ৭২:১০-এ তারা স্বীকার করে, তারা জানে না পৃথিবীবাসীর জন্য শার, অর্থাৎ অমঙ্গল চাওয়া হয়েছে, নাকি তাদের রব তাদের জন্য রাশাদ চেয়েছেন। ৭২:১৪-এ যারা ইসলাম গ্রহণ করেছে, তারা তাহাররাও রাশাদা, সঠিক পথ খুঁজে নিয়েছে। ৭২:১৫-এর লেখায় এই কথাটির বিস্তারিত আলোচনা আছে। আর এখানে, ৭২:২১-এ, নবী ﷺ বলেন, রাশাদ দেওয়া তাঁর এখতিয়ারে নেই।"
+          },
+          {
+            "en": "Two of these set rashad beside a word for evil or harm: sharr in 72:10, darr in 72:21. No commentator fetched for this verse makes the link, and it is offered only as a reader's observation. It is a telling one all the same. The jinn did not know which of the two their Lord intended for the people of the earth. The Messenger ﷺ, who recited the Qur'an that guides to rushd, says that neither of the two is his to deal out.",
+            "bn": "এর দুটিতে রাশাদের পাশে বসেছে অমঙ্গল বা ক্ষতির শব্দ: ৭২:১০-এ শার, ৭২:২১-এ দার। এ আয়াতের কোনো মুফাসসির এই যোগসূত্র দেখাননি। তাই এটা কেবল পাঠকের একটা পর্যবেক্ষণ। তবু কথাটা ভাবার মতো। পৃথিবীবাসীর জন্য তাদের রব এ দুয়ের কোনটি চেয়েছেন, জিনেরা তা জানত না। আর যে রাসূল ﷺ সেই কুরআন তিলাওয়াত করেছেন, যা রুশদের পথ দেখায়, তিনি বলছেন: এ দুয়ের কোনোটিই বণ্টন করা আমার হাতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling Without Owning Hearts",
+          "bn": "হৃদয়ের মালিক না হয়েও ডাকা"
+        },
+        "p": [
+          {
+            "en": "No hadith is attached to this verse in the tafsir files fetched for it, and none is brought here. A word, too, on the people addressed. At-Tabari names them as the polytheists of the Arabs who rejected the Prophet's ﷺ counsel. The verse describes what it describes, a reply spoken to them in their moment. It is not a label to fasten on anyone living today, and it licenses nothing against any person or community. Its weight falls on the speaker's station, not on the listeners' fate.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিতে আয়াতটির সঙ্গে যুক্ত কোনো হাদীস নেই, তাই এখানেও কোনো হাদীস আনা হয়নি। যাদের সম্বোধন করা হয়েছে, তাদের নিয়েও একটা কথা। তাবারী বলেন, তারা আরবের সেই মুশরিক, যারা নবী ﷺ-এর নসিহত ফিরিয়ে দিয়েছিল। আয়াত শুধু ততটুকুই বলে: সেই সময়ে তাদের উদ্দেশে দেওয়া একটি জবাব। আজকের কোনো জীবিত মানুষের গায়ে এটা লাগানোর তকমা নয়। কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। এর ভার বক্তার মর্যাদার উপর, শ্রোতাদের পরিণতির উপর নয়।"
+          },
+          {
+            "en": "For anyone who carries the truth to others, the verse lifts a burden that was never theirs. A parent cannot install guidance in a child, nor a teacher in a student, nor a friend in a friend. If the one who received revelation did not own it for those he called, no one else does. What remains is the work itself: to speak clearly and with sincere counsel, the word at-Tabari uses for what the Prophet ﷺ brought, and then to leave the outcome with the One who owns all things.",
+            "bn": "যে মানুষ অন্যের কাছে সত্য পৌঁছে দেয়, এ আয়াত তার কাঁধ থেকে এমন এক বোঝা নামিয়ে দেয়, যা কখনো তার ছিলই না। বাবা-মা সন্তানের ভেতরে হিদায়াত বসিয়ে দিতে পারেন না, শিক্ষক ছাত্রের ভেতরে পারেন না, বন্ধু বন্ধুর ভেতরে পারে না। যাঁর কাছে ওহী এসেছে, তিনিই যখন যাদের ডেকেছেন তাদের হিদায়াতের মালিক নন, তখন আর কেউ মালিক নয়। বাকি থাকে কেবল কাজটুকু: পরিষ্কার করে বলা, আন্তরিক নসিহতের সঙ্গে বলা। নবী ﷺ যা এনেছিলেন, তাবারী তাকে এই নসিহত নামেই ডাকেন। তারপর ফলাফল ছেড়ে দেওয়া সেই একজনের হাতে, যিনি সবকিছুর মালিক।"
+          },
+          {
+            "en": "The verse also closes a door. If no human being owns another's rashad, then no one can be handed his own guidance by a person either. A teacher may help and a community may support, but guidance is asked of Allah, and the Qur'an the jinn heard is the guide to it. A sentence that began as a reply to people who refused the message ends, for the one who reads it now, as a reminder of where to turn when one's own direction is in doubt.",
+            "bn": "আয়াতটি একটা দরজাও বন্ধ করে দেয়। কোনো মানুষ যখন অন্যের রাশাদের মালিক নয়, তখন কোনো মানুষের হাত থেকে নিজের হিদায়াত বুঝে নেওয়ারও উপায় নেই। শিক্ষক সাহায্য করতে পারেন, সমাজ পাশে দাঁড়াতে পারে। কিন্তু হিদায়াত চাইতে হয় আল্লাহর কাছে, আর জিনেরা যে কুরআন শুনেছিল, সেটাই সেই পথের দিশারি। যে বাক্য শুরু হয়েছিল বার্তা প্রত্যাখ্যানকারীদের প্রতি জবাব হিসেবে, আজকের পাঠকের কাছে তা হয়ে ওঠে এক স্মরণিকা: নিজের পথ নিয়ে যখন সংশয় জাগে, তখন কার দিকে ফিরতে হবে।"
+          }
+        ]
+      }
+    ]
+  },
   "72:23": {
     "sections": [
       {

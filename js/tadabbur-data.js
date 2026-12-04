@@ -39869,6 +39869,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Seek refuge with Allah alone; shelter sought in a creature instead of Him only adds to the burden, in fear, in sin, or in the pride of the one you asked.",
     "lessonBn": "আশ্রয় চান শুধু আল্লাহর কাছে। তাঁকে ছেড়ে কোনো সৃষ্টির কাছে আশ্রয় চাইলে বোঝা শুধু বাড়ে: ভয়ে, গুনাহে, কিংবা যার কাছে চাইলেন তার অহংকারে।"
+  },
+  "72:21": {
+    "reflectionEn": "When the jinn finish their account, the surah turns to commands, and this one has the Prophet ﷺ say plainly to those who turned him away: I do not own for you harm, nor right guidance. The one sent with guidance could not set it inside a single heart. That is no shortfall in him; it is his station as a servant and a messenger. It also sets us free. We cannot force guidance into a child, a friend or even ourselves, and we were never asked to. We are asked to speak the truth clearly and to ask the One who owns hearts. And it warns: if no one else holds my guidance, I cannot hand it over to any person.",
+    "reflectionBn": "জিনদের কথা শেষ হলে সূরাটি আদেশের দিকে মোড় নেয়। এই আদেশে নবী ﷺ-কে বলতে বলা হয়, যারা তাঁকে ফিরিয়ে দিয়েছে তাদের সামনে সোজা কথায়: তোমাদের ক্ষতি করার মালিক আমি নই, সঠিক পথে তুলে দেওয়ারও নই। যাঁকে হিদায়াত দিয়ে পাঠানো হয়েছে, তিনিও একটা হৃদয়ের ভেতরে তা বসিয়ে দিতে পারতেন না। এতে তাঁর কোনো কমতি নেই। এটাই তাঁর মর্যাদা: তিনি বান্দা, তিনি রাসূল। কথাটা আমাদের মুক্তিও দেয়। সন্তান, বন্ধু, এমনকি নিজের ভেতরেও জোর করে হিদায়াত ঢোকানো আমাদের সাধ্যে নেই, আর সে দায় আমাদের দেওয়াও হয়নি। আমাদের কাজ সত্যটা পরিষ্কার করে বলা, আর হৃদয়ের মালিকের কাছে চাওয়া। সঙ্গে একটা সতর্কতাও আছে: আমার হিদায়াত যখন অন্য কারও হাতে নেই, তখন তা কোনো মানুষের হাতে সঁপে দেওয়ার উপায়ও আমার নেই।",
+    "pointsEn": [
+      "Whose guidance have I been trying to force, and have I asked Allah for it as often as I have argued for it?",
+      "When someone turns down the truth I shared, do I carry it as my own failure, or leave the outcome with the One who owns it?",
+      "Have I tied my own guidance to a person, so that if they fell I would fall with them?",
+      "If the Messenger ﷺ was told to say he owned neither harm nor right guidance for others, what control over other people's hearts do I need to let go of?",
+      "In my own decisions this week, did I ask Allah for right direction, or only for the result I wanted?"
+    ],
+    "pointsBn": [
+      "কার হিদায়াতের জন্য আমি জোরাজুরি করছি? যত তর্ক করেছি, তার জন্য আল্লাহর কাছে কি ততবার দুআ করেছি?",
+      "আমার বলা সত্য কেউ ফিরিয়ে দিলে আমি কি সেটাকে নিজের ব্যর্থতা বলে বয়ে বেড়াই, নাকি ফলাফল তাঁর হাতে ছেড়ে দিই যিনি এর মালিক?",
+      "নিজের হিদায়াত কি আমি কোনো মানুষের সঙ্গে এমনভাবে বেঁধে রেখেছি যে সে পড়ে গেলে আমিও পড়ে যাব?",
+      "রাসূল ﷺ-কে যদি বলতে বলা হয় যে অন্যের ক্ষতি বা হিদায়াত কোনোটারই মালিক তিনি নন, তাহলে মানুষের হৃদয়ের উপর কোন দখলের দাবি আমার ছেড়ে দেওয়া দরকার?",
+      "এ সপ্তাহে নিজের সিদ্ধান্তগুলোতে আমি কি আল্লাহর কাছে সঠিক পথ চেয়েছি, নাকি শুধু মনের মতো ফলটা চেয়েছি?"
+    ],
+    "lessonEn": "Right guidance is Allah's to give, not any person's to hand over; speak the truth plainly, ask Him for the hearts you love, and seek your own guidance from Him alone.",
+    "lessonBn": "সঠিক পথ দেওয়ার মালিক আল্লাহ, কোনো মানুষ তা কারও হাতে তুলে দিতে পারে না। সত্য পরিষ্কার করে বলুন, প্রিয় মানুষদের হৃদয়ের জন্য তাঁর কাছে চান, আর নিজের হিদায়াতও কেবল তাঁর কাছেই খুঁজুন।"
   }
 };
 
