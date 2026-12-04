@@ -5059,6 +5059,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:69": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Names, One Condition",
+          "bn": "চার নাম, এক শর্ত"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina amanu wa-lladhina hadu wa-s-sabi'una wa-n-nasara: indeed, those who believed, and those who became Jews, and the Sabians, and the Christians. The verse follows 5:68, which told the People of the Book that they stand on nothing until they uphold what was sent down to them. Having said who is not on firm ground, the surah now says who is, in a single sentence: four groups named, one condition laid across all of them, and one promise for whoever meets it.",
+            "bn": "ইন্নাল্লাযীনা আমানূ ওয়াল্লাযীনা হাদূ ওয়াস-সাবিউনা ওয়ান-নাসারা: নিশ্চয়ই যারা ঈমান এনেছে, যারা ইয়াহূদী হয়েছে, সাবিয়ীরা আর নাসারারা। ঠিক আগের আয়াত ৫:৬৮ গ্রন্থধারীদের বলে দিয়েছে, তাদের প্রতি যা নাযিল হয়েছে তা প্রতিষ্ঠা না করা পর্যন্ত তারা কোনো ভিত্তির উপর নেই। কে শক্ত মাটিতে নেই, সেটা বলার পর সূরা এবার বলছে কে আছে। কথাটা আসে একটিমাত্র বাক্যে, যার তিনটি অংশ। প্রথমে চারটি দলের নাম। তারপর সবার উপর একই শর্ত। শেষে যে শর্ত পূরণ করে তার জন্য একটি ওয়াদা।"
+          },
+          {
+            "en": "Its near twin is 2:62, and both Ibn Kathir and Ma'arif al-Qur'an send the reader back there. Ma'arif sets the two side by side and finds no difference beyond the placing of some words: 2:62 names the Christians before the Sabians, has the Sabians in the accusative, and adds that their reward is with their Lord. Ibn Kathir and al-Qurtubi each say the matter was discussed at the parallel in al-Baqarah, and at-Tabari that he has explained it earlier, so what they give here is brief.",
+            "bn": "এ আয়াতের প্রায় হুবহু জোড়া ২:৬২, আর ইবন কাসীর ও মাআরিফুল কুরআন দুটোই পাঠককে সেখানে ফেরত পাঠায়। মাআরিফ দুটি আয়াত পাশাপাশি রেখে দেখায়, কয়েকটি শব্দের জায়গা বদল ছাড়া কোনো তফাত নেই। ২:৬২ নাসারাদের নাম আগে আনে, সাবিয়ীদের শব্দটা সেখানে ওয়াস-সাবিঈনা রূপে, আর সেখানে বাড়তি আছে যে তাদের প্রতিদান তাদের রবের কাছে। ইবন কাসীর ও কুরতুবী বলেন, সূরা বাকারার সমান্তরাল আয়াতে এ নিয়ে আলোচনা হয়ে গেছে। তাবারী বলেন, তিনি আগেই ব্যাখ্যা করেছেন। তাই এখানে তাঁদের কথা সংক্ষিপ্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Fear Ahead, No Grief Behind",
+          "bn": "সামনে ভয় নয়, পেছনে দুঃখ নয়"
+        },
+        "p": [
+          {
+            "en": "The commentators gloss the four names briefly. Those who believed are the Muslims for Ibn Kathir and the Muyassar; at-Tabari words it as those who affirmed the truth of Allah and His Messenger, the people of Islam. Those who became Jews are, for Ibn Kathir, the bearers of the Torah. The Christians, he says, are well known, the bearers of the Injil, and the Muyassar calls them the followers of the Messiah. Only the Sabians need a longer discussion, which follows.",
+            "bn": "চারটি নামের ব্যাখ্যা তাফসীরকারেরা সংক্ষেপে দেন। ইবন কাসীর ও মুয়াসসারের কাছে 'যারা ঈমান এনেছে' মানে মুসলিমরা। তাবারী একে বলেন, যারা আল্লাহ ও তাঁর রাসূলকে সত্য বলে মেনেছে, অর্থাৎ ইসলামের অনুসারীরা। 'যারা ইয়াহূদী হয়েছে', ইবন কাসীরের ভাষায় তারা তাওরাতের বাহক। নাসারাদের তিনি বলেন সুপরিচিত, ইঞ্জিলের বাহক। মুয়াসসার তাদের বলে মাসীহের অনুসারী। কেবল সাবিয়ীদের নিয়ে দীর্ঘ আলোচনা দরকার, তা সামনে আসছে।"
+          },
+          {
+            "en": "The condition has three strands. On belief in the Last Day, at-Tabari says it means affirming the raising after death, and he reads the righteous deed as work done for the return. Ibn Kathir defines the Last Day as the return and the recompense on the Day of Judgement. Then the promise, made of two negations: fa-la khawfun 'alayhim wa-la hum yahzanun, no fear upon them, nor will they grieve. Ibn Kathir divides them by the direction of time: no fear over what they are heading toward, no grief over what they left behind them.",
+            "bn": "শর্তটির তিনটি সুতো। শেষ দিনের প্রতি ঈমান প্রসঙ্গে তাবারী বলেন, এর মানে মৃত্যুর পর পুনরুত্থানকে সত্য বলে মানা। আর নেক আমলকে তিনি বোঝেন এমন কাজ হিসেবে, যা করা হয় নিজের ফিরে যাওয়ার দিনের জন্য। ইবন কাসীরের সংজ্ঞায় শেষ দিন হলো ফিরে যাওয়া আর বিচারের দিনের প্রতিফল। তারপর ওয়াদা, দুটি 'না' দিয়ে গড়া: ফালা খাওফুন আলাইহিম ওয়ালা হুম ইয়াহযানূন, তাদের কোনো ভয় নেই, তারা দুঃখও করবে না। ইবন কাসীর দুটোকে ভাগ করেন সময়ের দিক ধরে। সামনে যার দিকে যাচ্ছে তা নিয়ে ভয় নেই, পেছনে যা ফেলে এসেছে তা নিয়ে দুঃখ নেই।"
+          },
+          {
+            "en": "At-Tabari makes both halves concrete. The fear removed is fear of the terrors of the Resurrection they come upon; the grief removed is grief over the world and its living, left behind, once they have seen the abundant reward with which Allah honoured them. The Muyassar keeps the same pair: no fear of the terrors of the Day of Resurrection, no grief over what they left in this world.",
+            "bn": "তাবারী দুটো অংশকেই চোখে দেখার মতো করে বলেন। যে ভয় সরিয়ে নেওয়া হয়, তা কিয়ামতের সেই বিভীষিকার ভয়, যার সামনে তারা গিয়ে পৌঁছায়। যে দুঃখ সরিয়ে নেওয়া হয়, তা পেছনে ফেলে আসা দুনিয়া আর তার জীবনযাপনের জন্য দুঃখ। আল্লাহ তাদের যে বিপুল সওয়াব দিয়ে সম্মানিত করেছেন, তা দেখার পর সে দুঃখ আর থাকে না। মুয়াসসারও একই জোড়া রাখে: কিয়ামতের বিভীষিকার ভয় নেই, দুনিয়ায় ফেলে আসা জিনিসের জন্য দুঃখ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who the Sabi'un Were",
+          "bn": "সাবিয়ীরা কারা ছিল"
+        },
+        "p": [
+          {
+            "en": "The Sabians are the one name the commentators cannot simply gloss, and Ibn Kathir lays out the disagreement without settling it. From Mujahid: a group between the Christians and the Magians, with no religion; and also from him, between the Jews and the Magians. Sa'id ibn Jubayr: between the Jews and the Christians. Al-Hasan, with al-Hakam: they are like the Magians. Qatadah: a people who worship the angels, pray toward other than the qiblah, and read the Zabur.",
+            "bn": "চারটি নামের মধ্যে কেবল সাবিয়ীদের সহজ এক কথায় ব্যাখ্যা করা যায় না। ইবন কাসীর মতভেদটা সাজিয়ে দেন, কোনো মীমাংসা করেন না। মুজাহিদ থেকে: নাসারা আর অগ্নিপূজকদের মাঝামাঝি একটি দল, যাদের কোনো ধর্ম নেই। তাঁর থেকেই আরেক বর্ণনা: ইয়াহূদী আর অগ্নিপূজকদের মাঝামাঝি। সাঈদ ইবন জুবাইর বলেন, ইয়াহূদী আর নাসারাদের মাঝামাঝি। হাসান, সঙ্গে হাকাম, বলেন, তারা অগ্নিপূজকদের মতো। কাতাদার মতে তারা এমন এক সম্প্রদায়, যারা ফেরেশতাদের ইবাদত করে, কিবলা ছাড়া অন্য দিকে নামায পড়ে আর যাবূর পাঠ করে।"
+          },
+          {
+            "en": "Wahb ibn Munabbih: a people who know Allah alone, have no law they act on, and have introduced no disbelief. Ibn Wahb reports from Ibn Abi z-Zinad, from his father, that they were a people near Iraq, at Kutha, who believe in all the prophets, fast thirty days each year, and pray five prayers a day toward Yemen. Ibn Kathir then adds that other things were said. The Muyassar gives its own short gloss: a people remaining on their original nature, with no settled religion that they follow.",
+            "bn": "ওয়াহব ইবন মুনাব্বিহের মতে তারা এমন লোক, যারা কেবল এক আল্লাহকে চেনে, তাদের কোনো শরীয়ত নেই যার উপর তারা আমল করে, আর তারা নতুন কোনো কুফরিও তৈরি করেনি। ইবন ওয়াহব বর্ণনা করেন ইবন আবিয যিনাদ থেকে, তিনি তাঁর পিতা থেকে: তারা ইরাকের কাছে কূসা অঞ্চলের এক সম্প্রদায়। তারা সব নবীর প্রতি ঈমান রাখে, প্রতি বছর ত্রিশ দিন রোযা রাখে, আর দিনে পাঁচ ওয়াক্ত নামায পড়ে ইয়েমেনের দিকে মুখ করে। ইবন কাসীর এরপর জুড়ে দেন, আরও নানা কথা বলা হয়েছে। মুয়াসসার নিজের মতো ছোট্ট ব্যাখ্যা দেয়: এরা এমন লোক, যারা নিজেদের সহজাত ফিতরাতের উপর রয়ে গেছে, অনুসরণ করার মতো কোনো নির্দিষ্ট ধর্ম তাদের নেই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an notes that no community bearing the name exists today, which is why opinion on them varies. It leans toward Qatadah's report, reasoning that the Quran names four scriptures, the Torah, the Zabur, the Injil and the Quran, so the verse would name the people of all four. That is Ma'arif's own inference; others in Ibn Kathir's list describe a people with no law of their own. The question stays open here, as the sources leave it.",
+            "bn": "মাআরিফুল কুরআন জানায়, এ নামের কোনো সম্প্রদায় আজ আর নেই, তাই তাদের পরিচয় নিয়ে মত ভিন্ন ভিন্ন। মাআরিফ ঝোঁকে কাতাদার বর্ণনার দিকে। তার যুক্তি, কুরআন চারটি কিতাবের নাম নেয়: তাওরাত, যাবূর, ইঞ্জিল আর কুরআন। তাহলে আয়াতটি এই চার কিতাবের অনুসারীদেরই নাম নিচ্ছে। এটা মাআরিফের নিজের অনুমান। ইবন কাসীরের তালিকায় অন্যরা এমন এক দলের কথা বলেন, যাদের নিজস্ব কোনো শরীয়ত নেই। সূত্রগুলো প্রশ্নটা যেখানে খোলা রেখেছে, এখানেও তা খোলাই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believed, and Whoever Believes",
+          "bn": "ঈমান এনেছে, আর যে ঈমান আনে"
+        },
+        "p": [
+          {
+            "en": "One small oddity draws the grammarians. After inna, al-Baghawi notes, the word should have been wa-s-sabi'ina, as 2:62 has it; here it is wa-s-sabi'una. Sibawayh, joined by al-Khalil in al-Qurtubi, reads a displacement: the sentence runs to its end and 'the Sabians likewise' is understood after it. Al-Kisa'i and al-Akhfash attached it to the pronoun in hadu, which an-Nahhas heard az-Zajjaj call wrong on two counts. Al-Farra' held that inna is weak, and others that inna here means yes. Ibn Kathir says only that the long separation made the nominative fitting.",
+            "bn": "ছোট্ট একটা ব্যতিক্রম ব্যাকরণবিদদের নজর কাড়ে। বাগাভী বলেন, ইন্না-র পরে শব্দটা হওয়ার কথা ছিল ওয়াস-সাবিঈনা, যেমন আছে ২:৬২-তে। এখানে এসেছে ওয়াস-সাবিউনা। সিবাওয়াইহ, আর কুরতুবীর বর্ণনায় তাঁর সঙ্গে খলীলও, একে আগে-পরে সরানো বলে পড়েন: বাক্যটা শেষ পর্যন্ত চলে, তারপর 'সাবিয়ীরাও তেমনি' কথাটা উহ্য থাকে। কিসাঈ ও আখফাশ শব্দটাকে হাদূ-র ভেতরের সর্বনামের সঙ্গে জুড়েছেন। নাহহাস শুনেছেন, যাজ্জাজ এ মতকে দুই কারণে ভুল বলেছেন। ফাররার মতে ইন্না এখানে দুর্বল। আবার কেউ বলেন, এখানে ইন্না মানে 'হ্যাঁ'। ইবন কাসীর শুধু বলেন, ব্যবধান দীর্ঘ হওয়ায় এ রূপটাই মানানসই হয়েছে।"
+          },
+          {
+            "en": "A second question is why belief is mentioned twice: those who believed at the start, and whoever believes inside the condition. Al-Baghawi gives two answers without choosing between them. In the first, those who believed did so with the tongue, and whoever believes means with the heart. In the second, those who believed are believers in truth, and whoever believes means whoever stays firm on that belief. On either reading, the first group named is itself placed under the condition.",
+            "bn": "দ্বিতীয় প্রশ্ন, ঈমানের কথা দুবার কেন। শুরুতে 'যারা ঈমান এনেছে', আবার শর্তের ভেতরে 'যে ঈমান আনে'। বাগাভী দুটি উত্তর দেন, কোনোটিকে বেছে নেন না। এক উত্তরে, প্রথমবার মুখের ঈমান, দ্বিতীয়বার অন্তরের ঈমান। অন্য উত্তরে, প্রথমবার যারা সত্যিকারের মুমিন, আর দ্বিতীয়বারের অর্থ যে সেই ঈমানের উপর অটল থাকে। যেভাবেই পড়া হোক, নামের তালিকার প্রথম দলটিও নামগুলোর পরে আসা শর্তের আওতায় পড়ে যায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an asks the same thing from another side: why name the Muslims at all, when the call seems aimed at those still to be persuaded? It compares the verse to a law announced to everyone, though the obedient already keep it. Naming them tells them they are valued not for any excellence of person or group but for obedience to their Creator, and that anyone who takes the same path will receive the same grace.",
+            "bn": "মাআরিফুল কুরআন একই প্রশ্ন অন্য দিক থেকে তোলে। ডাকটা তো তাদের উদ্দেশে বলে মনে হয়, যাদের এখনো রাজি করানো বাকি। তাহলে মুসলিমদের নাম আসছে কেন? মাআরিফ তুলনা দেয় এমন এক আইনের সঙ্গে, যা সবার জন্য ঘোষণা করা হয়, যদিও অনুগতরা আগে থেকেই তা মেনে চলছে। তাদের নাম নিয়ে জানিয়ে দেওয়া হচ্ছে, তাদের কদর ব্যক্তিগত বা দলগত কোনো শ্রেষ্ঠত্বের জন্য নয়, স্রষ্টার আনুগত্যের জন্য। আর যে-ই এই পথ ধরবে, সে-ও একই অনুগ্রহ পাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Belief That Takes In the Messenger",
+          "bn": "যে ঈমানে রাসূলও আছেন"
+        },
+        "p": [
+          {
+            "en": "The condition names belief in Allah, belief in the Last Day and righteous action, and says nothing explicit about the Messenger. The commentators fill this in from different directions. Ibn Kathir, in the Arabic and in the abridged English alike, says the deed is not righteous until it conforms to the law of Muhammad ﷺ, after his sending to mankind and the jinn. The Muyassar defines the belief meant as complete belief: the oneness of Allah, and affirming Muhammad ﷺ and what he brought.",
+            "bn": "শর্তে আছে আল্লাহর প্রতি ঈমান, শেষ দিনের প্রতি ঈমান আর নেক আমল। রাসূলের কথা স্পষ্ট করে বলা নেই। তাফসীরকারেরা এ ফাঁক ভরেন ভিন্ন ভিন্ন দিক থেকে। ইবন কাসীর, আরবি মূল ও ইংরেজি সংক্ষেপ দুটোতেই, বলেন: মানুষ ও জিন উভয়ের কাছে মুহাম্মাদ ﷺ প্রেরিত হওয়ার পর কোনো আমল নেক হয় না, যতক্ষণ না তা তাঁর শরীয়তের সঙ্গে মেলে। মুয়াসসার এখানকার ঈমানকে বলে পূর্ণ ঈমান। তার ভেতরে আছে আল্লাহর একত্ব, আর মুহাম্মাদ ﷺ ও তাঁর আনা সবকিছুকে সত্য বলে মানা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an argues the point at length. Naming some articles of faith points to all of them, it says, and the Quran sets out faith in full at 2:285: belief in Allah, His angels, His Books and His Messengers, distinguishing between none of them. It cites 4:150 and 4:151, which call those who accept some messengers and reject others the disbelievers in truth. And it reads 2:137, if they believe in the like of what you believe in, as showing that the phrase belief in Allah already carries belief in the Messenger.",
+            "bn": "মাআরিফুল কুরআন বিষয়টি নিয়ে লম্বা যুক্তি দেয়। তার কথা, ঈমানের কয়েকটি বিষয়ের নাম নেওয়া মানে সবগুলোর দিকেই ইশারা। ঈমানের পুরো বিবরণ কুরআন অন্য জায়গায় দিয়েছে: আল্লাহ, তাঁর ফেরেশতা, তাঁর কিতাব ও তাঁর রাসূলদের প্রতি ঈমান, রাসূলদের কারও মধ্যে পার্থক্য না করে (২:২৮৫)। মাআরিফ আরও আনে ৪:১৫০ ও ৪:১৫১, যেখানে কিছু রাসূলকে মেনে অন্যদের অস্বীকারকারীদের বলা হয়েছে প্রকৃত কাফির। আর ২:১৩৭, 'তারা যদি তোমাদের মতো ঈমান আনে', এ আয়াতকে সে পড়ে আল্লাহর প্রতি ঈমানের মাপকাঠি হিসেবে। তাই তার মতে 'যে আল্লাহর প্রতি ঈমান আনে' কথাটার ভেতরেই রাসূলের প্রতি ঈমান আছে।"
+          },
+          {
+            "en": "Ma'arif also answers a view held by some, that anyone of any religion may be saved by belief in Allah and the Last Day and good deeds alone, without entering Islam. It calls this contrary to many plain statements of the Quran and Sunnah, and adds that Iblis believed in Allah and affirmed the Last Day when he asked for respite until the Day they are raised (38:79), yet is cursed. As-Sa'di says salvation for the people of the books lies on one path, and the ruling covers every age.",
+            "bn": "কিছু লোকের একটি মতেরও জবাব দেয় মাআরিফ। মতটি হলো, যেকোনো ধর্মের মানুষ শুধু আল্লাহ ও শেষ দিনের প্রতি ঈমান আর নেক কাজের জোরে, ইসলামে না এসেই, নাজাত পেতে পারে। মাআরিফ বলে, এ মত কুরআন ও সুন্নাহর বহু স্পষ্ট বক্তব্যের বিপরীত। সঙ্গে একটি যুক্তি যোগ করে: ইবলিসও আল্লাহকে বিশ্বাস করত, আর পুনরুত্থান দিবস পর্যন্ত অবকাশ চেয়ে শেষ দিনকেও স্বীকার করেছিল (৩৮:৭৯)। তবু সে অভিশপ্ত। সা'দী অন্যদিকে বলেন, কিতাবধারীদের সৌভাগ্য আর নাজাত একই পথে, আর এ বিধান সব যুগের জন্য প্রযোজ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sound, but Not Tied Here",
+          "bn": "সহীহ, তবে এখানে বাঁধা নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read for this verse attaches a hadith to it, and none gives an occasion of revelation. Ma'arif al-Qur'an, in the course of its argument, relays a saying of the Prophet ﷺ concerning Musa (AS), but it names no collection and gives no grading, so it is only mentioned here, and nothing in this article is built on it. The commentators' own reasoning, from the verses they cite, carries the point without it.",
+            "bn": "এ আয়াতের জন্য পড়া তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস জোড়েনি, নাযিলের কোনো উপলক্ষও কেউ দেয়নি। মাআরিফুল কুরআন নিজের যুক্তির মাঝখানে মূসা (আঃ) প্রসঙ্গে নবী ﷺ-এর একটি বাণী উল্লেখ করে। কিন্তু কোন হাদীসগ্রন্থে আছে তা বলে না, মানও জানায় না। তাই এখানে শুধু তার উল্লেখটুকু রইল, এ লেখার কোনো কথা তার উপর দাঁড় করানো হয়নি। তাফসীরকারেরা যে আয়াতগুলো দেখিয়েছেন, তাঁদের যুক্তি সেগুলো থেকেই দাঁড়িয়ে যায়, ওই বর্ণনার দরকার পড়ে না।"
+          },
+          {
+            "en": "A sound narration does bear on the condition, though it is general and none of these commentators attaches it to this verse. Muslim records in his Sahih, from Abu Hurayrah (RA), that the Messenger of Allah ﷺ said: By Him in Whose hand is the life of Muhammad, he who amongst the community of Jews or Christians hears about me, but does not affirm his belief in that with which I have been sent and dies in this state (of disbelief), he shall be but one of the denizens of Hell-Fire. (Muslim 153)",
+            "bn": "একটি সহীহ হাদীস অবশ্য শর্তটির সঙ্গে সম্পর্ক রাখে, যদিও তা সাধারণ বক্তব্য, আর এ তাফসীরকারদের কেউই একে এ আয়াতের সঙ্গে জোড়েননি। মুসলিম তাঁর সহীহ গ্রন্থে আবু হুরাইরা (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: যাঁর হাতে মুহাম্মাদের প্রাণ, তাঁর শপথ! এই উম্মাতের কোনো ইয়াহূদী বা নাসারা আমার কথা শুনবে, তারপর আমাকে যা দিয়ে পাঠানো হয়েছে তার প্রতি ঈমান না এনেই মারা যাবে, সে অবশ্যই জাহান্নামের অধিবাসীদের একজন হবে। (মুসলিম ১৫৩)"
+          },
+          {
+            "en": "Notice what the narration makes decisive: hearing of him, and dying without believing in what he brought. It is the Prophet's ﷺ sworn statement about the Hereafter. It hands no reader a verdict to pronounce on a neighbour or a stranger, whose hearing, understanding and final state Allah alone knows. It sharpens the verse's condition; it does not turn the verse into a list.",
+            "bn": "খেয়াল করার মতো, হাদীসটি কোন জিনিসকে চূড়ান্ত করে দেয়: তাঁর কথা শোনা, তারপর তাঁর আনা দ্বীনের প্রতি ঈমান না এনে মারা যাওয়া। এটি আখিরাত নিয়ে নবী ﷺ-এর কসম খেয়ে বলা কথা। এ কথা কোনো পাঠকের হাতে এমন রায় তুলে দেয় না, যা সে প্রতিবেশী বা অচেনা কারও উপর ঘোষণা করবে। কে কী শুনেছে, কতটা বুঝেছে, শেষটা কেমন হলো, তা কেবল আল্লাহ জানেন। হাদীসটি আয়াতের শর্তকে আরও ধারালো করে, আয়াতকে কোনো তালিকায় বদলে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Condition, Not a Verdict",
+          "bn": "শর্ত, কারও উপর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse names Jews, Sabians and Christians in order to state the condition on which Allah's promise rests. It describes what it describes: a condition and a promise concerning the Hereafter. It licenses nothing against any living person or community, no contempt, no harm, no withholding of justice or kindness. Nor is it a text to be enlisted for or against any present-day arrangement between faiths. It speaks of what Allah will do with those who meet His condition.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ইয়াহূদী, সাবিয়ী আর নাসারাদের নাম নিয়েছে সেই শর্ত জানাতে, যার উপর আল্লাহর ওয়াদা দাঁড়িয়ে আছে। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে: আখিরাত নিয়ে একটি শর্ত আর একটি ওয়াদা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। তাচ্ছিল্য নয়, ক্ষতি নয়, ইনসাফ বা সদাচরণ আটকে রাখা নয়। আজকের দিনে বিভিন্ন ধর্মের মধ্যে কোনো বোঝাপড়ার পক্ষে বা বিপক্ষে একে হাতিয়ার বানানোরও সুযোগ নেই। আয়াতটি বলে, যারা আল্লাহর শর্ত পূরণ করে তাদের সঙ্গে তিনি কী করবেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, for all the firmness of its argument, says the same about conduct. The Quran, it writes, has said openly that relations with non-Muslims should rest on tolerance, sympathy, favour, charity and mercy, while the limits of religion are kept. It also draws from the verse and its twin that lineage, homeland and nationality count for nothing in Allah's sight, and that whoever takes up obedience, faith and good deeds, whatever he was before, will find acceptance.",
+            "bn": "মাআরিফুল কুরআন তার যুক্তিতে যতটা দৃঢ়, আচরণের প্রশ্নে ঠিক ততটাই স্পষ্ট। তার ভাষায়, কুরআন খোলাখুলি বলেছে, অমুসলিমদের সঙ্গে সম্পর্ক হবে সহনশীলতা, সহমর্মিতা, উপকার, দান আর দয়ার উপর, তবে দ্বীনের সীমা রক্ষা করে। এ আয়াত আর তার জোড়া আয়াত থেকে মাআরিফ আরও বের করে, বংশ, জন্মভূমি আর জাতীয়তার ভেদাভেদ আল্লাহর কাছে কিছুই নয়। আগে সে যা-ই থাকুক, যে আনুগত্য, ঈমান আর নেক আমলকে জীবনের পথ বানায়, সে আল্লাহর কাছে কবুল হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What My Label Rests On",
+          "bn": "আমার পরিচয় কিসের উপর দাঁড়িয়ে"
+        },
+        "p": [
+          {
+            "en": "The first group in the list is the reader's own, and that is where the verse presses hardest. Being counted among those who believed is not the condition; the condition comes after the names. Al-Baghawi's second reading asks whether I have stayed firm on belief. Ibn Kathir's gloss asks whether my good deeds follow the law the Prophet ﷺ brought. These are questions about this week, not about the family I was born into or the name on my papers.",
+            "bn": "তালিকার প্রথম দলটি পাঠকের নিজের দল, আর আয়াতের চাপটা সবচেয়ে বেশি পড়ে সেখানেই। 'যারা ঈমান এনেছে' দলে গোনা হওয়া শর্ত নয়। শর্ত আসে নামগুলোর পরে। বাগাভীর দ্বিতীয় ব্যাখ্যা আমাকে জিজ্ঞেস করে, আমি কি ঈমানের উপর অটল আছি? ইবন কাসীরের ব্যাখ্যা জিজ্ঞেস করে, আমার নেক কাজগুলো কি নবী ﷺ-এর আনা শরীয়ত মেনে চলে? এগুলো এ সপ্তাহের প্রশ্ন। কোন পরিবারে জন্মেছি বা কাগজে আমার নাম কী লেখা, সে প্রশ্ন নয়।"
+          },
+          {
+            "en": "Two practices follow. The first is to let the Last Day into ordinary decisions: at-Tabari reads the righteous deed here as work done for the return, and a choice made with the return in view weighs differently from a choice made for the moment. The second is to measure deeds against the Sunnah rather than against habit or local custom. The promise at the end is the reason for both: no fear of what is coming, no grief for what was left.",
+            "bn": "এ থেকে দুটি অভ্যাস বেরিয়ে আসে। প্রথমটি, প্রতিদিনের সিদ্ধান্তে শেষ দিনকে জায়গা দেওয়া। তাবারী এখানকার নেক আমলকে বোঝেন ফিরে যাওয়ার দিনের জন্য করা কাজ হিসেবে। সেই দিনের কথা মাথায় রেখে নেওয়া সিদ্ধান্ত আর মুহূর্তের জন্য নেওয়া সিদ্ধান্ত এক পাল্লায় মাপা হয় না। দ্বিতীয়টি, নিজের আমল মাপা সুন্নাহর সঙ্গে, অভ্যাস বা আশপাশের লোকের রেওয়াজের সঙ্গে নয়। দুটোরই কারণ শেষের ওয়াদাটি: সামনে যা আসছে তার ভয় নেই, পেছনে যা রইল তার দুঃখ নেই।"
+          },
+          {
+            "en": "Some questions to sit with. If my label were taken off, which belief and which deeds would still speak for me? Which good deed of mine is done with the return in mind, and which out of habit? Do I speak of people of other faiths with the care of a verse that names them precisely? And what do I fear ahead of me, and grieve over behind me?",
+            "bn": "কয়েকটি প্রশ্ন নিয়ে একটু বসা যাক। আমার পরিচয়ের তকমা খুলে নিলে কোন ঈমান আর কোন আমল তখনো আমার হয়ে কথা বলবে? আমার কোন নেক কাজ ফিরে যাওয়ার দিনের কথা ভেবে করা, আর কোনটা শুধু অভ্যাসে? অন্য ধর্মের মানুষদের কথা বলার সময় আমি কি সেই আয়াতের যত্ন ধরে রাখি, যা তাদের নাম নেয় এত সতর্কভাবে? আর সামনে কিসের ভয় আমার, পেছনে কিসের দুঃখ?"
+          }
+        ]
+      }
+    ]
+  },
   "5:72": {
     "sections": [
       {

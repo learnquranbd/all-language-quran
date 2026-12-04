@@ -42981,6 +42981,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you know of Allah's Book is a trust: fear Him more than people, never trade it for a small gain, and apply its warnings to yourself first.",
     "lessonBn": "আল্লাহর কিতাবের যা জানেন তা আমানত: মানুষের চেয়ে তাঁকে বেশি ভয় করুন, তুচ্ছ লাভের বিনিময়ে তা বেচবেন না, আর এর সতর্কবাণী আগে নিজের উপর খাটান।"
+  },
+  "5:69": {
+    "reflectionEn": "The verse opens with four names: those who believed, the Jews, the Sabians and the Christians. One condition then runs through all four: whoever believes in Allah and the Last Day and does righteous deeds. And one promise answers it: no fear over what lies ahead, no grief over what was left behind. The names are not what is weighed. The commentators read the belief meant here as complete belief, which after the Prophet ﷺ was sent takes in belief in him, and the believers are named first so that they too know their label does not carry them. So the verse asks me what my own name is resting on. Take the label away, and what belief and which deeds are left to answer for me?",
+    "reflectionBn": "আয়াতের শুরুতে চারটি নাম: যারা ঈমান এনেছে, ইয়াহূদী, সাবিয়ী আর নাসারা। তারপর চারটির উপর দিয়েই একটি শর্ত চলে গেছে: যে আল্লাহ ও শেষ দিনের প্রতি ঈমান আনে আর নেক আমল করে। আর তার জবাবে একটিই ওয়াদা: সামনে যা আসছে তা নিয়ে ভয় নেই, পেছনে যা রেখে এসেছে তা নিয়ে দুঃখ নেই। মাপা হচ্ছে না নামগুলো। তাফসীরকারেরা এখানকার ঈমানকে পূর্ণ ঈমান বলে বোঝেন, আর নবী ﷺ প্রেরিত হওয়ার পর সেই ঈমানের ভেতরে তাঁর প্রতি ঈমানও আছে। মুমিনদের নাম সবার আগে এসেছে, যাতে তারাও জানে, শুধু পরিচয় তাদের পার করে দেবে না। তাই আয়াতটি আমাকে জিজ্ঞেস করে, আমার নিজের নামটা কিসের উপর ভর দিয়ে আছে? পরিচয়টা সরিয়ে নিলে কোন ঈমান আর কোন আমল আমার পক্ষে জবাব দিতে বাকি থাকে?",
+    "pointsEn": [
+      "If the name I carry were taken off me, which belief and which deeds from this week would still speak for me?",
+      "Is my belief in the Last Day something that shapes my decisions, or only something I would affirm if someone asked?",
+      "Which good deed do I count on without ever checking whether it follows what the Prophet ﷺ taught?",
+      "When I speak about people of other faiths, do I keep the care the verse shows in naming them, or slip into a contempt it never allows?",
+      "What do I fear most about what lies ahead, and what do I still grieve over that I left behind?"
+    ],
+    "pointsBn": [
+      "যে নাম আমি বহন করি তা যদি খুলে নেওয়া হয়, এ সপ্তাহের কোন ঈমান আর কোন আমল তখনো আমার হয়ে কথা বলবে?",
+      "শেষ দিনের প্রতি আমার ঈমান কি আমার সিদ্ধান্তগুলো গড়ে দেয়, নাকি কেউ জিজ্ঞেস করলে শুধু মুখে স্বীকার করার জিনিস?",
+      "কোন নেক কাজের উপর আমি ভরসা করে বসে আছি, অথচ কখনো যাচাই করিনি তা নবী ﷺ-এর শেখানো পথে হচ্ছে কি না?",
+      "অন্য ধর্মের মানুষদের নিয়ে কথা বলার সময় আয়াতটি তাদের নাম নিতে যে সংযম দেখায়, আমি কি তা ধরে রাখি? নাকি এমন তাচ্ছিল্যে নেমে যাই, যার অনুমতি আয়াত কখনো দেয়নি?",
+      "সামনে যা আসছে তার কোনটা নিয়ে আমার ভয় সবচেয়ে বেশি, আর পেছনে ফেলে আসা কোন জিনিসের জন্য আমি এখনো দুঃখ করি?"
+    ],
+    "lessonEn": "A name does not save: belief in Allah and the Last Day with righteous deeds does, and since the Prophet ﷺ came, that belief takes in belief in him.",
+    "lessonBn": "নাম কাউকে বাঁচায় না। বাঁচায় আল্লাহ ও শেষ দিনের প্রতি ঈমান আর নেক আমল, আর নবী ﷺ আসার পর সেই ঈমানের ভেতরে তাঁর প্রতি ঈমানও আছে।"
   }
 };
 
