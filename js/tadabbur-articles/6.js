@@ -2039,6 +2039,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Those Who Hold Back",
+          "bn": "যারা আটকাত, তাদের পরে"
+        },
+        "p": [
+          {
+            "en": "Wa-law tara idh wuqifu 'ala n-nar: and if you could see when they are held over the Fire. It follows a run describing the deniers in this world: those who forge a lie about Allah or belie His signs (6:21), who will be asked on the Day of gathering where their partners are (6:22), who listen with covered hearts and call the revelation tales of the ancients (6:25), and who keep others from it while staying away from it themselves (6:26). Now the scene jumps forward to where that road ends.",
+            "bn": "ওয়া লাও তারা ইয উকিফূ আলান নার: যদি তুমি দেখতে, যখন তাদের আগুনের উপর আটকে রাখা হবে। এর ঠিক আগের আয়াতগুলো দুনিয়ায় অস্বীকারকারীদের চেহারা দেখিয়েছে। তারা আল্লাহর নামে মিথ্যা রচনা করে বা তাঁর নিদর্শনকে মিথ্যা বলে (৬:২১)। সমবেত হওয়ার দিনে তাদের জিজ্ঞেস করা হবে, তোমাদের শরীকরা কোথায় (৬:২২)। তারা কান পেতে শোনে, অথচ অন্তর ঢাকা, আর ওহীকে বলে আগের লোকদের গল্প (৬:২৫)। অন্যদের তা থেকে বিরত রাখে, নিজেরাও দূরে থাকে (৬:২৬)। এবার দৃশ্যটা লাফিয়ে চলে যায় সেই পথের শেষ মাথায়।"
+          },
+          {
+            "en": "At-Tabari names both the one addressed and the ones seen. Allah says to His Prophet ﷺ: if you could see, O Muhammad, these who set idols and images level with their Lord, who deny your prophethood, whose description I have given you. Ma'arif al-Qur'an reads the passage as a turn in emphasis. Of the three foundations of faith, it says belief in the Hereafter has the most practical effect, since it channels every deed in a particular direction, and these verses lay special stress on its reckoning, rewards and punishments.",
+            "bn": "কাকে বলা হচ্ছে আর কাদের দেখানো হচ্ছে, তাবারী দুটোই স্পষ্ট করেন। আল্লাহ তাঁর নবী ﷺ-কে বলছেন: হে মুহাম্মাদ, যদি তুমি দেখতে এদের, যারা মূর্তি আর প্রতিমাকে তাদের রবের সমান করে, তোমার নবুওয়াতকে অস্বীকার করে, যাদের পরিচয় আমি তোমাকে আগেই দিয়েছি। মাআরিফুল কুরআন এখানে আলোচনার মোড় ঘোরা দেখে। ঈমানের তিনটি ভিত্তি হলো তাওহীদ, রিসালাত আর আখিরাত। এর মধ্যে হিসাব-নিকাশের বিশ্বাসের প্রভাব বাস্তব জীবনে সবচেয়ে বেশি, কারণ তা মানুষের প্রতিটি কাজকে একটা নির্দিষ্ট দিকে চালিত করে। এই আয়াতগুলোতে সেই হিসাব, তার পুরস্কার আর শাস্তির উপরই বিশেষ জোর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held, Not Merely Standing",
+          "bn": "দাঁড়ানো নয়, আটকে রাখা"
+        },
+        "p": [
+          {
+            "en": "Wuqifu is passive: they were made to stand, or more exactly, they were held. At-Tabari glosses it hubisu, they were detained, and al-Qurtubi gives the same word. At-Tabari adds a note on usage: the eloquent Arabic is waqaftu, without the alif, for stopping an animal or anything else, the same verb used for land set aside as a permanent endowment. He relays from Abu 'Amr that he never heard an Arab say awqaftu, with the alif. Al-Qurtubi records that Ibn as-Samayqa' read waqafu, in the active: they stood.",
+            "bn": "উকিফূ কর্মবাচ্য ক্রিয়া: তাদের দাঁড় করানো হলো, আরও ঠিক করে বললে আটকে রাখা হলো। তাবারী এর অর্থ করেন হুবিসূ, তাদের আটকানো হলো। কুরতুবীও একই শব্দ দেন। ভাষার ব্যবহার নিয়ে তাবারী একটা টীকা জুড়ে দেন। শুদ্ধ আরবি হলো আলিফ ছাড়া ওয়াকাফতু, পশু বা অন্য কিছুকে থামিয়ে রাখার অর্থে। যে জমি স্থায়ীভাবে দান করে আটকে রাখা হয়, সেখানেও এই ক্রিয়া। আবু আমর থেকে তিনি বর্ণনা করেন, কোনো আরবকে তিনি আলিফসহ আওকাফতু বলতে শোনেননি। কুরতুবী জানান, ইবনুস সামাইকা পড়েছেন কর্তৃবাচ্যে ওয়াকাফূ: তারা দাঁড়াল।"
+          },
+          {
+            "en": "The preposition is where the commentators begin to part. At-Tabari reads 'ala as fi, in the Fire, and supports it from 2:102, where the devils recited 'ala mulki Sulayman, meaning in the reign of Sulayman (AS). Al-Baghawi gives the same reading with the same verse, then a second one, introduced with 'it was said': they were presented to the Fire. Ibn Kathir and al-Muyassar describe the scene rather than the word. On the Day of Resurrection they see the chains and fetters in it, and look with their own eyes at its great and terrible matters.",
+            "bn": "অব্যয়টাতে এসে তাফসীরকারদের পথ আলাদা হতে শুরু করে। তাবারী 'আলা'-কে পড়েন 'ফী' অর্থে, অর্থাৎ আগুনের ভেতরে। দলিল দেন ২:১০২ থেকে, যেখানে শয়তানরা 'আলা মুলকি সুলাইমান' আবৃত্তি করত, মানে সুলাইমান (আঃ)-এর রাজত্বকালে। বাগাভীও একই অর্থ নেন, একই আয়াত দিয়ে। তারপর 'বলা হয়েছে' বলে দ্বিতীয় একটা মত আনেন: তাদের আগুনের সামনে পেশ করা হলো। ইবন কাসীর আর মুয়াসসার শব্দের চেয়ে দৃশ্যের কথা বেশি বলেন। কিয়ামাতের দিন তারা আগুনের ভেতরের শিকল আর বেড়ি দেখবে, তার ভয়ংকর বিশাল ব্যাপারগুলো নিজের চোখে দেখবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Over It, Near It, In It",
+          "bn": "উপরে, পাশে, নাকি ভেতরে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi lays out the most possibilities. They stand above it on the Sirat, with the Fire beneath them. Or 'ala carries the sense of bi: they are held near it, looking at it. Ad-Dahhak said they were gathered, meaning at its gates. It is also said they are held on the back of Jahannam, with the Fire below. And it was said they entered it, so that 'ala means fi, as at-Tabari took it. Al-Qurtubi also relays an unattributed report about all people being stood on the back of Jahannam; he gives it no chain and no grading, so it is only noted here.",
+            "bn": "সবচেয়ে বেশি সম্ভাবনা সাজিয়ে দেন কুরতুবী। এক, তারা সিরাতের উপর দাঁড়িয়ে, আগুন তাদের নিচে। দুই, 'আলা' এখানে 'বি'-র অর্থে: তাদের আগুনের কাছে আটকে রাখা হয়েছে, তারা তা চোখের সামনে দেখছে। দাহহাক বলেছেন, তাদের জড়ো করা হয়েছে, অর্থাৎ তার দরজাগুলোর কাছে। আরেক মতে, তাদের দাঁড় করানো হয় জাহান্নামের পিঠের উপর, আগুন নিচে। আরেক মতে, তারা তাতে ঢুকেই পড়েছে, তখন 'আলা' মানে 'ফী', যেমন তাবারী নিয়েছেন। সব মানুষকে জাহান্নামের পিঠে দাঁড় করানো নিয়ে কুরতুবী একটি বর্ণনাও আনেন, কিন্তু তার সূত্র বা মান কিছুই বলেন না। তাই এখানে শুধু তার উল্লেখটুকু থাকল।"
+          },
+          {
+            "en": "The commentators do not settle the question, and this article does not either. What the views share matters more. Above, beside, at the gates or within, they face the Fire from a place they cannot leave, at the moment the sight can no longer be denied. They now see with their eyes what they had been told of in words, and the wish that follows is spoken from there.",
+            "bn": "তাফসীরকারেরা প্রশ্নটার নিষ্পত্তি করেননি, এই লেখাও করবে না। মতগুলো কোথায় মেলে, সেটাই বেশি জরুরি। উপরে হোক, পাশে হোক, দরজায় হোক বা ভেতরে, এ আয়াতের লোকেরা আগুনের মুখোমুখি এমন জায়গায়, যেখান থেকে সরে যাওয়ার উপায় নেই। আয়াত তাদের ধরে সেই মুহূর্তে, যখন দৃশ্যটা আর অস্বীকার করা যায় না। অব্যয়ের অর্থ যা-ই হোক, যে কথা এতদিন শুধু শুনেছে, এখন তা নিজের চোখে দেখছে। এরপর যে আকাঙ্ক্ষা তারা জানায়, তা বলা হয় সেখান থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sentence That Breaks Off",
+          "bn": "যে জবাব বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Law needs an answer: if you could see, then you would see something. Here the answer never comes. Al-Qurtubi says it is left out so that the mind goes to every possibility, which makes it more effective as a warning, and he supplies sample completions: you would see the worst of states, a frightening sight, a wondrous matter. Al-Baghawi supplies 'you would see a wonder'. Al-Muyassar has 'you would see a tremendous thing', and as-Sa'di 'a terrifying matter and a hideous state', adding that they are stood there to be rebuked and reproached.",
+            "bn": "'লাও' মানে যদি, আর যদির পরে একটা জবাব লাগে: যদি দেখতে, তবে এটা দেখতে। এখানে সেই জবাব আর আসে না। কুরতুবী বলেন, জবাবটা বাদ দেওয়া হয়েছে যাতে মন সম্ভাব্য সব কিছুর দিকে ছুটে যায়, আর তাতে ভয় দেখানো আরও জোরালো হয়। তিনি কয়েকটা নমুনাও দেন: তুমি দেখতে সবচেয়ে খারাপ অবস্থা, ভয়ংকর এক দৃশ্য, বিস্ময়কর এক ব্যাপার। বাগাভী পূরণ করেন এভাবে: তুমি এক আশ্চর্য জিনিস দেখতে। মুয়াসসারে আছে, তুমি বিরাট এক ব্যাপার দেখতে। সা'দী বলেন, ভয়াবহ এক ব্যাপার আর বীভৎস এক অবস্থা। তিনি যোগ করেন, তিরস্কার আর ভর্ৎসনা শোনানোর জন্যই তাদের সেখানে দাঁড় করানো হয়।"
+          },
+          {
+            "en": "The tense is a second device. Idh normally goes with what has already happened, and wuqifu is a past verb, yet the scene is still to come. At-Tabari explains that the Arabs sometimes put idh in the place of idha, the word for what has not yet happened, citing a line of rajaz by Abu an-Najm. Al-Qurtubi gives the reason behind the usage here: what will be is told as though it had already been, because Allah's report is true and certain, so the past tense is used. The reader is shown a settled future.",
+            "bn": "কালের ব্যবহারও এখানে একটা কৌশল। 'ইয' সাধারণত যা ঘটে গেছে তার সঙ্গে বসে, আর উকিফূ অতীতকালের ক্রিয়া। অথচ দৃশ্যটা এখনো ঘটেনি। তাবারী ব্যাখ্যা করেন, আরবরা কখনো কখনো 'ইযা'-র জায়গায় 'ইয' বসায়, অথচ 'ইযা' আসে যা এখনো ঘটেনি তার জন্য। প্রমাণে তিনি আবুন নাজমের রাজায ছন্দের একটি পঙক্তি আনেন, যেখানে একই কাজ করা হয়েছে। এখানে কেন এমন, তার কারণ দেন কুরতুবী। যা ঘটবে তা এমনভাবে বলা হয়েছে যেন ঘটেই গেছে, কারণ আল্লাহর দেওয়া খবর সত্য ও নিশ্চিত। তাই অতীতকাল। পাঠককে দেখানো হচ্ছে এমন এক ভবিষ্যৎ, যা আগেই স্থির হয়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wish, or Promise",
+          "bn": "আকাঙ্ক্ষা, নাকি প্রতিশ্রুতি"
+        },
+        "p": [
+          {
+            "en": "The three verbs of the wish, nuraddu, nukadhdhibu and nakunu, are read in several ways, and here the difference touches the meaning. Al-Qurtubi gives all three with a final u as the reading of Madina, al-Kisa'i, Abu 'Amr, and Abu Bakr from 'Asim. Hamza and Hafs read nukadhdhiba and nakuna with a final a; al-Baghawi adds Ya'qub. This is the reading in the mushaf this app shows. Ibn 'Amir reads the first of the two with u and the second with a. Al-Qurtubi also records that Ubayy read abadan, never, after the signs of our Lord, and that he and Ibn Mas'ud read fa-la nukadhdhiba, with fa'.",
+            "bn": "আকাঙ্ক্ষার তিনটি ক্রিয়া, নুরাদ্দু, নুকাযযিবু আর নাকূনু, কয়েকভাবে পড়া হয়েছে, আর এখানে পার্থক্যটা অর্থকেও ছোঁয়। কুরতুবী জানান, তিনটিরই শেষে পেশ দিয়ে পড়েছেন মদীনার কারীগণ, কিসাঈ, আবু আমর, আর আসিম থেকে আবু বকর। হামযা ও হাফস পড়েছেন নুকাযযিবা আর নাকূনা, শেষে যবর দিয়ে। বাগাভী এঁদের সঙ্গে ইয়াকুবকেও যোগ করেন। এই অ্যাপে যে মুসহাফ দেখানো হয়, তাতে এই পাঠই আছে। ইবন আমির ওই দুটির প্রথমটি পেশ দিয়ে আর দ্বিতীয়টি যবর দিয়ে পড়েন। কুরতুবী আরও জানান, উবাই (রাঃ) 'আমাদের রবের নিদর্শন'-এর পরে 'আবাদান', কখনো, যোগ করে পড়েছেন। আর তিনি ও ইবন মাসঊদ (রাঃ) ফা দিয়ে পড়েছেন 'ফালা নুকাযযিবা'।"
+          },
+          {
+            "en": "With the final a, al-Baghawi explains, the two verbs answer the wish: would that our return took place, and that we not deny, and that we be among the believers, so all three sit inside the wish. With the final u he glosses: would that we were returned, and we do not deny. Al-Qurtubi relays that Sibawayh preferred to cut 'we do not deny' off from the wish as a firm statement, like 'let me go and I will not do it again', which holds whether or not he is let go. Al-Baghawi's reading of Ibn 'Amir puts belief inside the wish and the promise outside it.",
+            "bn": "বাগাভী ব্যাখ্যা করেন, শেষে যবর থাকলে ক্রিয়া দুটি আকাঙ্ক্ষার জবাব। অর্থ দাঁড়ায়: হায়, আমাদের ফেরা যদি ঘটত, আর আমরা যদি মিথ্যা না বলতাম, আর মুমিনদের দলে থাকতাম। তিনটিই তখন আকাঙ্ক্ষার ভেতরে। শেষে পেশ থাকলে তাঁর ব্যাখ্যা: হায়, যদি ফেরত পাঠানো হতো, আর আমরা তো মিথ্যা বলি না। কুরতুবী জানান, সিবাওয়াইহ 'আমরা মিথ্যা বলি না' অংশটিকে আকাঙ্ক্ষা থেকে আলাদা করে দৃঢ় এক ঘোষণা হিসেবে নেওয়া পছন্দ করেছেন। যেমন কেউ বলে, আমাকে ছেড়ে দিন, আর আমি এমন করব না। ছাড়া হোক বা না হোক, কথাটা তার নিজের জায়গায় থাকে। বাগাভীর ব্যাখ্যায়, ইবন আমিরের পাঠে মুমিন হওয়াটা আকাঙ্ক্ষার ভেতরে, আর অঙ্গীকারটা বাইরে।"
+          },
+          {
+            "en": "This is where the verse's real argument sits. At-Tabari chooses the final u in both verbs and says he would choose no other: it is their report of what they would do if returned, not a wish, because in 6:28 Allah calls them liars, and a wish cannot be belied; only a statement can. Al-Qurtubi says Abu 'Amr argued the same way. He then relays the reply of those who keep the clause inside the wish: they are liars in the world, in denying the resurrection and belying the messengers. Both readings are carried by named readers, and the charge of lying belongs to 6:28.",
+            "bn": "আয়াতের আসল বিতর্কটা এখানেই। তাবারী দুটি ক্রিয়াতেই পেশ বেছে নেন, বলেন এর বাইরে তিনি অন্য কিছু নেবেন না। তাঁর মতে এটা আকাঙ্ক্ষা নয়, বরং ফেরত পাঠালে তারা কী করবে তার ঘোষণা। কারণ ৬:২৮ আয়াতে আল্লাহ তাদের মিথ্যাবাদী বলেছেন, আর আকাঙ্ক্ষাকে মিথ্যা বলা যায় না, মিথ্যা হয় কেবল খবর বা ঘোষণা। কুরতুবী জানান, আবু আমরও একই যুক্তি দিয়েছেন। তারপর তিনি তুলে ধরেন তাঁদের জবাব, যাঁরা অংশটিকে আকাঙ্ক্ষার ভেতরেই রাখেন: তারা মিথ্যাবাদী ছিল দুনিয়াতে, পুনরুত্থান অস্বীকার করে আর রাসূলদের মিথ্যা বলে। দুই পাঠই নাম-জানা কারীদের মাধ্যমে এসেছে। মিথ্যার অভিযোগের আলোচনা ৬:২৮ আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Things They Ask",
+          "bn": "তিনটি জিনিসের আবদার"
+        },
+        "p": [
+          {
+            "en": "Set the grammar aside and the wish is plain. At-Tabari: would that we were returned to the world, so that we repent and come back to obeying Allah; that we not belie the proofs of our Lord nor deny them; and that we be among those who affirm Allah, His proofs and His messengers, following His command and His prohibition. Ibn Kathir: they wish to be sent back to the world to do righteous deeds. Al-Muyassar: to be given the worldly life again, to affirm Allah's signs and act on them.",
+            "bn": "ব্যাকরণ সরিয়ে রাখলে আকাঙ্ক্ষার বিষয়বস্তু পরিষ্কার। তাবারীর ভাষায়: হায়, যদি দুনিয়ায় ফেরত পাঠানো হতো, তাহলে তওবা করতাম, আল্লাহর আনুগত্যে ফিরে আসতাম। রবের প্রমাণগুলোকে মিথ্যা বলতাম না, অস্বীকারও করতাম না। আর তাদের দলে থাকতাম, যারা আল্লাহ, তাঁর প্রমাণ আর তাঁর রাসূলদের সত্য বলে মানে, তাঁর আদেশ-নিষেধ মেনে চলে। ইবন কাসীর বলেন, তারা চাইবে দুনিয়ার জীবনে ফিরে গিয়ে নেক আমল করতে। মুয়াসসারের কথায়: দুনিয়ার জীবন আবার দেওয়া হোক, তাহলে তারা আল্লাহর নিদর্শনকে সত্য বলে মানবে, সে অনুযায়ী আমল করবে।"
+          },
+          {
+            "en": "As-Sa'di notices what the wish gives away. Had you seen them, he says, you would have seen how they confessed against themselves to disbelief and transgression, and wished they could be returned to the world. The request is itself an admission. Whoever asks to stop denying has granted that he was denying. Set this beside 6:23, where the same people speak at the gathering. The next verse, 6:28, says what lay behind it and answers the wish; this article leaves that answer to its own verse.",
+            "bn": "আকাঙ্ক্ষার ভেতর দিয়ে তারা কী মেনে নিচ্ছে, সা'দী সেদিকে চোখ দেন। তিনি বলেন, তুমি যদি দেখতে, তাহলে দেখতে কীভাবে তারা নিজেদের কুফরি আর নাফরমানির কথা নিজেরাই স্বীকার করছে, আর দুনিয়ায় ফেরার আশা করছে। চাওয়াটাই আসলে একটা স্বীকারোক্তি। যে বলে আর মিথ্যা বলব না, সে তো মেনেই নিল যে এতদিন বলছিল। এর পাশে রাখুন ৬:২৩, যেখানে সমবেত হওয়ার সময় এই লোকেরাই কথা বলে। এর পেছনে কী ছিল, আর এই আকাঙ্ক্ষার জবাব কী, তা বলে পরের আয়াত ৬:২৮। সে জবাব তার নিজের আয়াতের জন্যই রইল।"
+          },
+          {
+            "en": "The same frame returns soon after. 6:30 opens with nearly the same words, wa-law tara idh wuqifu, but there they are held before their Lord, and asked whether this is not the truth. 6:31 gives the cry of regret of those who denied the meeting with Allah, over what they neglected. Ibn Kathir, on the group from 6:27 to 6:30, sets beside it 17:102, 27:14 and 52:15. Read together, they show the same people at the Fire, before their Lord, and in regret.",
+            "bn": "একটু পরেই একই কাঠামো ফিরে আসে। ৬:৩০ আয়াত শুরু হয় প্রায় একই শব্দে, ওয়া লাও তারা ইয উকিফূ। তবে সেখানে তাদের দাঁড় করানো হয় তাদের রবের সামনে, আর জিজ্ঞেস করা হয়, এটা কি সত্য নয়? ৬:৩১ আয়াতে আছে আল্লাহর সাক্ষাৎ অস্বীকারকারীদের আক্ষেপের চিৎকার, তারা যা অবহেলা করেছিল তার জন্য। ইবন কাসীর ৬:২৭ থেকে ৬:৩০ আয়াতের আলোচনায় এর পাশে রাখেন ১৭:১০২, ২৭:১৪ ও ৫২:১৫। একসঙ্গে পড়লে একই লোকদের দেখা যায় আগুনের সামনে, রবের সামনে, আর আক্ষেপে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Seat Shown Too Late",
+          "bn": "দেরিতে দেখানো আসন"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs fetched for this verse attaches a hadith to it. A general narration, not attached to this verse, speaks to the regret it describes. Al-Bukhari records it in his Sahih (6569), from Abu Hurayra: The Prophet ﷺ said, 'None will enter Paradise but will be shown the place he would have occupied in the (Hell) Fire if he had rejected faith, so that he may be more thankful; and none will enter the (Hell) Fire but will be shown the place he would have occupied in Paradise if he had faith, so that may be a cause of sorrow for him.'",
+            "bn": "এই আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। তবে একটি সাধারণ বর্ণনা, যা এই আয়াতের সঙ্গে যুক্ত নয়, আয়াতে বর্ণিত আক্ষেপের কথাই বলে। বুখারী তাঁর সহীহ গ্রন্থে তা লিপিবদ্ধ করেছেন (৬৫৬৯), আবু হুরায়রা (রাঃ) থেকে: নবী ﷺ বলেছেন, 'যে-ই জান্নাতে প্রবেশ করবে, তাকে জাহান্নামে তার সেই জায়গা দেখানো হবে, যা সে ঈমান প্রত্যাখ্যান করলে পেত, যাতে তার কৃতজ্ঞতা আরও বাড়ে। আর যে-ই জাহান্নামে প্রবেশ করবে, তাকে জান্নাতে তার সেই জায়গা দেখানো হবে, যা সে ঈমান আনলে পেত, যাতে তা তার জন্য আক্ষেপের কারণ হয়।'"
+          },
+          {
+            "en": "In at-Tabari's words, this verse describes those who set idols level with their Lord and denied the Prophet ﷺ, as they will be on the Day. It describes what the text describes. It licenses nothing against any living person or community, gives no one a list of who will stand there, and hands no reader a verdict on a neighbour. Its address is to whoever can still see the scene in advance. What the narration calls a cause of sorrow is a place once within reach. For whoever reads this, it still is.",
+            "bn": "তাবারীর ভাষায়, এ আয়াত বর্ণনা করে তাদের, যারা মূর্তিকে তাদের রবের সমান করেছিল আর নবী ﷺ-কে অস্বীকার করেছিল, কিয়ামাতের দিন তারা যেমন হবে। আয়াত শুধু সেটুকুই বলে, যা তার শব্দে আছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। সেখানে কারা দাঁড়াবে তার তালিকা কারও হাতে তুলে দেয় না, প্রতিবেশীর ব্যাপারে রায় দেওয়ার অধিকারও কোনো পাঠককে দেয় না। এর সম্বোধন তার প্রতি, যে দৃশ্যটা এখনো আগেভাগে দেখে নিতে পারে। বর্ণনাটি যাকে আক্ষেপের কারণ বলে, তা এমন এক জায়গা যা একসময় হাতের নাগালে ছিল। যিনি এখন পড়ছেন, তাঁর জন্য তা এখনো নাগালেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seeing It From Here",
+          "bn": "এখান থেকেই দেখে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "The verse begins wa-law tara, if you could see, and in a sense the reader is being let see. The deniers will see the Fire when seeing no longer changes anything; the reader is shown it in words while seeing still can. That is the effect Ma'arif al-Qur'an ascribes to belief in the reckoning, that it channels every deed in a particular direction. It is not held up so that anyone can watch others suffer, but so that its hearer does not end up saying the same words there.",
+            "bn": "আয়াত শুরু হয় ওয়া লাও তারা দিয়ে, যদি তুমি দেখতে। এক অর্থে পাঠককে দেখতে দেওয়া হচ্ছে। অস্বীকারকারীরা আগুন দেখবে এমন সময়, যখন দেখে আর কিছু বদলায় না। পাঠককে তা দেখানো হচ্ছে কথায়, যখন দেখে এখনো বদলানো যায়। মাআরিফুল কুরআন হিসাবের বিশ্বাসের এই প্রভাবের কথাই বলে: তা প্রতিটি কাজকে একটা নির্দিষ্ট দিকে চালিত করে। অন্যের কষ্ট দেখে মজা নেওয়ার জন্য দৃশ্যটা সামনে আনা হয়নি। আনা হয়েছে যাতে শ্রোতা নিজে একদিন সেই জায়গায় দাঁড়িয়ে একই কথা না বলে।"
+          },
+          {
+            "en": "Look again at the three things they ask for. To be returned: the reader has not left. Not to deny the signs of their Lord: the signs are still in front of the reader, in the Book and in the world. To be among the believers: no one stands between a person and that. At-Tabari's gloss gives it practical content: repentance, a return to obedience, affirming Allah and His messengers, following His command. Every part of it is possible this evening, without first being held at an edge.",
+            "bn": "তারা যে তিনটি জিনিস চাইবে, আরেকবার দেখুন। ফেরত যাওয়া: পাঠক তো এখনো চলেই যাননি। রবের নিদর্শনকে মিথ্যা না বলা: নিদর্শনগুলো এখনো তাঁর সামনে, কিতাবে আর চারপাশের দুনিয়ায়। মুমিনদের দলে থাকা: এর মাঝে কেউ দাঁড়িয়ে নেই। তাবারীর ব্যাখ্যা এই আকাঙ্ক্ষাকে বাস্তব রূপ দেয়: তওবা, আনুগত্যে ফিরে আসা, আল্লাহ আর তাঁর রাসূলদের সত্য বলে মানা, তাঁর আদেশ মেনে চলা। এর প্রতিটি অংশ আজ সন্ধ্যাতেই সম্ভব। কোনোটার জন্যই আগে কোনো কিনারায় আটকে থাকতে হয় না।"
+          },
+          {
+            "en": "Al-Qurtubi said the answer of 'if you could see' was left out so the mind would reach for every horror. The reader can let it reach the other way too: if one could truly see, one would not delay. So ask what, if shown that scene tonight, one would most wish to have done differently, and start on it tomorrow. The wish at the Fire comes too late to be granted. The same wish made today has a name, tawbah, and its door is the life still in hand.",
+            "bn": "কুরতুবী বলেছিলেন, 'যদি দেখতে'-র জবাব বাদ রাখা হয়েছে যাতে মন সব রকম বিভীষিকার দিকে ছুটে যায়। পাঠক মনকে উল্টো দিকেও ছুটতে দিতে পারেন: সত্যিই যদি দেখা যেত, তাহলে আর দেরি করা হতো না। আয়াতটা কাজে লাগানোর একটা উপায় হলো নিজেকে জিজ্ঞেস করা, আজ রাতে সেই দৃশ্য দেখানো হলে কোন কাজটা ভিন্নভাবে করে আসার জন্য সবচেয়ে বেশি আফসোস হতো। তারপর কাল থেকেই সেটা শুরু করা। আগুনের সামনে করা আকাঙ্ক্ষা পূরণ হওয়ার সময় পেরিয়ে গেছে। আজ একই আকাঙ্ক্ষার একটা নাম আছে, তওবা, আর তার দরজা হলো হাতে থাকা এই জীবন।"
+          }
+        ]
+      }
+    ]
+  },
   "6:28": {
     "sections": [
       {

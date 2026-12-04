@@ -43141,6 +43141,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hear the call with your heart and act on it, leave the verdict on who is spiritually dead to Allah, and remember that you too are returning to Him.",
     "lessonBn": "ডাক শুনুন অন্তর দিয়ে আর সে অনুযায়ী আমল করুন। কে অন্তরে মৃত, সে রায় আল্লাহর হাতে ছেড়ে দিন, আর মনে রাখুন, আপনিও তাঁর কাছেই ফিরে যাচ্ছেন।"
+  },
+  "6:27": {
+    "reflectionEn": "The verse never finishes its first sentence. If you could but see them, when they are held over the Fire... and then it stops, and the reader is left to fill in what would be seen. What it does give is their wish, in three parts: to be sent back, not to deny the signs of their Lord, and to be among the believers. Every part of that list is something I can do today without asking anyone's leave. Nobody is holding me at any edge. The signs are still in front of me, and the way to belief has no guard on it. The wish at the Fire is a request for an ordinary morning. I have one. What am I doing with it?",
+    "reflectionBn": "আয়াতের প্রথম বাক্যটাই শেষ হয় না। যদি তুমি দেখতে, যখন তাদের আগুনের উপর আটকে রাখা হবে... এখানেই থেমে যায়। কী দেখা যেত, তা পাঠকের কল্পনার উপর ছেড়ে দেওয়া হয়। আয়াত যা জানায় তা হলো তাদের আকাঙ্ক্ষা, তিন ভাগে: ফিরে যাওয়া, রবের নিদর্শনকে আর মিথ্যা না বলা, আর মুমিনদের দলে থাকা। এই তালিকার প্রতিটি জিনিস আমি আজই করতে পারি, কারও অনুমতি লাগে না। কোনো কিনারায় কেউ আমাকে আটকে রাখেনি। নিদর্শনগুলো এখনো চোখের সামনে, ঈমানের পথে কোনো পাহারাদার দাঁড়িয়ে নেই। আগুনের সামনে তাদের আবদার আসলে একটা সাধারণ সকালের আবদার। সেই সকাল আমার হাতে আছে। আমি তা দিয়ে কী করছি?",
+    "pointsEn": [
+      "If I were shown tonight what they will be shown, what is the first thing I would want to go back and change?",
+      "Which of Allah's signs in my own life have I explained away instead of answering?",
+      "Is my faith a settled way of living, or a resolution I keep putting off to a better time?",
+      "What good deed have I been saving for later, as though later were guaranteed to me?",
+      "When I picture that Day, do I ever picture myself among those standing there, or only other people?"
+    ],
+    "pointsBn": [
+      "আজ রাতে যদি আমাকে সেই দৃশ্য দেখানো হতো যা তাদের দেখানো হবে, ফিরে গিয়ে প্রথম কোন জিনিসটা বদলাতে চাইতাম?",
+      "আমার নিজের জীবনে আল্লাহর কোন নিদর্শনকে আমি সাড়া না দিয়ে ব্যাখ্যা করে উড়িয়ে দিয়েছি?",
+      "আমার ঈমান কি জীবনের স্থির ধারা, নাকি এমন এক সংকল্প যা ভালো সময়ের অপেক্ষায় পিছিয়েই যাচ্ছি?",
+      "কোন নেক আমল আমি 'পরে করব' বলে রেখে দিয়েছি, যেন পরের সময়টা আমার জন্য নিশ্চিত?",
+      "সেই দিনের ছবি যখন ভাবি, সেখানে দাঁড়ানো লোকদের মধ্যে নিজেকে কি কখনো দেখি, নাকি শুধু অন্যদের?"
+    ],
+    "lessonEn": "Picture the edge of the Fire now, while the picture can still change your deeds; all three things they beg for there are within your reach today.",
+    "lessonBn": "আগুনের কিনারার ছবিটা এখনই ভাবুন, যখন সে ছবি আপনার আমল বদলাতে পারে; সেখানে তারা যে তিনটি জিনিস চাইবে, তার সবই আজ আপনার নাগালে।"
   }
 };
 
