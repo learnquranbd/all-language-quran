@@ -467,6 +467,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "68:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words After a Reassurance",
+          "bn": "আশ্বাসের পরে তিনটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-la tuti'i al-mukadhdhibin: so do not obey the deniers. In Arabic the verse is three words, a particle of prohibition joined to a verb, and one plural noun. It comes directly after 68:7, where the Prophet ﷺ is told that his Lord knows best who has strayed from His way and knows best those who are guided. The small fa at the front, so or then, makes the command follow from what was just said. Read beside 68:7, the logic is plain: the verdict on guidance belongs to Allah, so the deniers' verdict is no standard to follow.",
+            "bn": "ফালা তুতি'ইল মুকাযযিবীন: কাজেই মিথ্যারোপকারীদের কথা মেনো না। আরবিতে আয়াতটি মোটে তিনটি শব্দের। নিষেধের একটি অব্যয় জুড়ে আছে ক্রিয়ার সঙ্গে, তারপর একটি বহুবচন বিশেষ্য। আয়াতটি এসেছে ঠিক ৬৮:৭-এর পরে, যেখানে নবী ﷺ-কে বলা হয়েছে, কে তাঁর পথ থেকে বিচ্যুত হয়েছে তা তাঁর রব ভালো জানেন, আর হিদায়াতপ্রাপ্তদেরও তিনিই ভালো জানেন। শুরুর ছোট্ট 'ফা' মানে 'কাজেই'। এটি আদেশটিকে আগের কথার ফল বানিয়ে দেয়। ৬৮:৭-এর পাশে রেখে পড়লে যুক্তিটা সহজ। হিদায়াতের রায় আল্লাহর হাতে, তাই মিথ্যারোপকারীদের রায় মেনে চলার মাপকাঠি হতে পারে না।"
+          },
+          {
+            "en": "Ibn Kathir reads the fa as reaching further back. His Arabic tafsir opens the verse with one sentence: Allah says, just as We have favoured you and given you the upright law and the great character, so do not obey the deniers. The favour and the character recall the surah's opening, where the Prophet ﷺ is told that by the favour of his Lord he is not a madman (68:2) and that he stands upon a great character (68:4). On this reading the prohibition guards a gift already given, rather than demanding something new.",
+            "bn": "ইবন কাসীর 'ফা'-কে আরও পেছনের সঙ্গে যুক্ত করে পড়েন। তাঁর আরবি তাফসীরে এ আয়াতের ব্যাখ্যা একটিমাত্র বাক্য: আল্লাহ বলছেন, যেমন আমি তোমাকে অনুগ্রহ করেছি, তোমাকে দিয়েছি সরল শরীয়ত আর মহান চরিত্র, তেমনি তুমি মিথ্যারোপকারীদের আনুগত্য কোরো না। অনুগ্রহ আর চরিত্রের কথা মনে করিয়ে দেয় সূরার শুরুকে। সেখানে নবী ﷺ-কে বলা হয়েছে, রবের অনুগ্রহে তিনি পাগল নন (৬৮:২), আর তিনি মহান চরিত্রের উপর প্রতিষ্ঠিত (৬৮:৪)। এই পাঠে নিষেধটা নতুন কিছু চাইছে না। আগেই দেওয়া এক উপহারকে সে পাহারা দিচ্ছে।"
+          },
+          {
+            "en": "Al-Muyassar turns the prohibition into a positive instruction: stand firm, O Messenger, on what you are upon in opposing the deniers, and do not obey them. The command, on this gloss, is not to begin something but to keep standing where he already stood. That matters for everything that follows. The verse is addressed to someone who had not given way, and it tells him to remain as he was while the pressure around him continued.",
+            "bn": "মুয়াসসার নিষেধটিকে একটি ইতিবাচক নির্দেশে রূপ দেয়: হে রাসূল, মিথ্যারোপকারীদের বিরোধিতায় আপনি যে অবস্থানে আছেন তাতে অটল থাকুন, তাদের আনুগত্য করবেন না। এই ব্যাখ্যায় আদেশটা নতুন কিছু শুরু করার জন্য নয়। তিনি যেখানে দাঁড়িয়ে ছিলেন, সেখানেই দাঁড়িয়ে থাকার জন্য। পরের সব আলোচনায় কথাটা গুরুত্বপূর্ণ। আয়াতটির সম্বোধন এমন একজনকে, যিনি এক চুলও নড়েননি। চারপাশে চাপ যখন চলছেই, তখন তাঁকে বলা হচ্ছে, যেমন আছেন তেমনই থাকুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Verse Calls Deniers",
+          "bn": "মুকাযযিবীন বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "Al-mukadhdhibin is a participle from the root k-dh-b, the root of lying; in this form it names those who call something a lie and reject it as false. At-Tabari supplies the object: do not obey, O Muhammad, those who deny the signs of Allah and His Messenger. As-Sa'di describes them as those who denied you and stubbornly resisted the truth. Both definitions turn on a stance taken toward the message. Neither speaks of birth, tribe or ordinary dealings.",
+            "bn": "আল-মুকাযযিবীন শব্দটি ক-য-ব ধাতু থেকে, যে ধাতুর মূল অর্থ মিথ্যা। এই রূপে শব্দটি বোঝায় তাদের, যারা কোনো কথাকে মিথ্যা বলে উড়িয়ে দেয়। তাবারী বাক্যের কর্মটা জুড়ে দেন: হে মুহাম্মাদ, যারা আল্লাহর আয়াত আর তাঁর রাসূলকে মিথ্যা বলে, তাদের আনুগত্য কোরো না। সা'দী তাদের পরিচয় দেন এভাবে: যারা আপনাকে মিথ্যাবাদী বলেছে আর জেদ ধরে সত্যের বিরোধিতা করেছে। দুটো সংজ্ঞাই দাঁড়িয়ে আছে বার্তার প্রতি একটি অবস্থানের উপর। বংশ, গোত্র বা দৈনন্দিন লেনদেনের কথা কোনোটিতেই নেই।"
+          },
+          {
+            "en": "Two commentators name the people on the ground. Al-Baghawi says the verse means the idolaters of Makkah, who used to call him to the religion of his forefathers, and so He forbade him to obey them. Al-Qurtubi, in a reading he introduces with the words it is said, has it revealed about the idolaters of Quraysh when they called him to the religion of his forefathers. Neither gives a chain or a named report, so this is the setting as the commentators describe it, not a confirmed occasion of revelation. None of the tafsirs read for this verse attaches a hadith to it.",
+            "bn": "দুজন তাফসীরকার মাঠের মানুষগুলোর নাম বলেন। বাগাভী বলেন, এখানে উদ্দেশ্য মক্কার মুশরিকরা। তারা তাঁকে বাপদাদার ধর্মের দিকে ডাকত, তাই আল্লাহ তাঁকে তাদের আনুগত্য করতে নিষেধ করলেন। কুরতুবী 'বলা হয়' কথাটি দিয়ে একটি মত আনেন: আয়াতটি নাযিল হয়েছে কুরাইশের মুশরিকদের ব্যাপারে, যখন তারা তাঁকে বাপদাদার ধর্মের দিকে ডেকেছিল। দুজনের কেউই কোনো সনদ বা নির্দিষ্ট বর্ণনা দেননি। তাই এটা তাফসীরকারদের বর্ণিত প্রেক্ষাপট, প্রমাণিত শানে নুযূল নয়। এ আয়াতের জন্য পড়া তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Offer in Two Versions",
+          "bn": "এক প্রস্তাবের দুই বয়ান"
+        },
+        "p": [
+          {
+            "en": "What were the deniers asking him to do? The sources give two answers, and they are not the same answer. Al-Baghawi, and the reading al-Qurtubi relays with it is said, describe an invitation to return to the religion of his forefathers, which would have meant leaving his call altogether. Al-Qurtubi's own opening explanation is quieter. Allah, he says, forbade the Prophet ﷺ from inclining toward the idolaters, who were calling on him to hold back from them so that they would hold back from him.",
+            "bn": "মিথ্যারোপকারীরা আসলে তাঁর কাছে কী চাইছিল? সূত্রগুলো দুটি উত্তর দেয়, আর দুটো এক কথা নয়। বাগাভী এবং কুরতুবীর 'বলা হয়' দিয়ে আনা মতটি বলে, তারা তাঁকে বাপদাদার ধর্মে ফিরে যাওয়ার আহ্বান জানাচ্ছিল। তার মানে দাঁড়াত দাওয়াত পুরোপুরি ছেড়ে দেওয়া। কুরতুবীর নিজের প্রথম ব্যাখ্যাটি অপেক্ষাকৃত নরম। তিনি বলেন, আল্লাহ নবী ﷺ-কে মুশরিকদের দিকে ঝুঁকতে নিষেধ করেছেন। তারা তাঁকে ডাকছিল এই শর্তে যে তিনি তাদের থেকে বিরত থাকবেন, তাহলে তারাও তাঁর থেকে বিরত থাকবে।"
+          },
+          {
+            "en": "As-Sa'di gives the second account in more detail. The context, he says, concerns a specific matter: the idolaters asked the Prophet ﷺ to keep silent about the faults of their gods and their religion, and they in turn would keep silent about him. So one account describes a demand to change religion, and the other only a truce of mutual silence. Al-Baghawi stands with the first, as-Sa'di with the second, and al-Qurtubi records both. Nothing in the texts read here settles which was meant, and this article leaves the two side by side.",
+            "bn": "সা'দী দ্বিতীয় বয়ানটি আরও খুলে বলেন। তাঁর মতে প্রেক্ষাপট একটি নির্দিষ্ট ব্যাপার। মুশরিকরা নবী ﷺ-কে বলেছিল, আমাদের দেবতা আর আমাদের ধর্মের দোষ নিয়ে চুপ থাকুন, আমরাও আপনার ব্যাপারে চুপ থাকব। তাহলে এক বয়ানে আছে ধর্ম বদলানোর দাবি, অন্যটিতে শুধু পারস্পরিক নীরবতার একটা সন্ধি। বাগাভী প্রথম বয়ানের পক্ষে, সা'দী দ্বিতীয়টির, আর কুরতুবী দুটোই উল্লেখ করেন। এখানে পড়া লেখাগুলোর কোনোটি বলে দেয় না কোনটি উদ্দেশ্য ছিল। তাই এই প্রবন্ধও দুটিকে পাশাপাশি রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Commands Shaped by Desire",
+          "bn": "খেয়ালখুশির হুকুম"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains why the deniers are not to be obeyed, and his reason concerns the source of their commands. They are not fit to be obeyed, he says, because they command only what agrees with their desires, and they want nothing but falsehood. So whoever obeys them is stepping forward into what harms him. The judgement is about instruction, about what such people ask others to do, in the very matter on which they have set themselves against the truth. Their desire, not the truth, is what shapes the request.",
+            "bn": "মিথ্যারোপকারীদের আনুগত্য কেন চলবে না, সা'দী তার কারণ বলেন। কারণটা তাদের হুকুমের উৎস নিয়ে। তিনি বলেন, তারা আনুগত্য পাওয়ার যোগ্যই নয়। কারণ তারা কেবল সেটাই হুকুম করে যা তাদের খেয়ালখুশির সঙ্গে মেলে, আর বাতিল ছাড়া তারা কিছুই চায় না। তাই যে তাদের মেনে চলে, সে নিজেই নিজের ক্ষতির দিকে পা বাড়ায়। রায়টা নির্দেশ নিয়ে, অর্থাৎ এমন লোকেরা অন্যদের কী করতে বলে তা নিয়ে। আর সেটা ঠিক সেই বিষয়ে, যেখানে তারা সত্যের বিরুদ্ধে দাঁড়িয়েছে। সেখানে অনুরোধের আকার ঠিক করে তাদের প্রবৃত্তি, সত্য নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an treats 68:8 and 68:9 together, and says that the interpretation adopted in its translation follows Ibn 'Abbas as reported by al-Qurtubi. It then adds a ruling taken from Tafsir Mazhari. Any such compromise with the unbelievers, it says, amounts to mudahanah fid-din, flexibility in religion, and that is forbidden. A pact of leniency in matters of religion is not permissible, it continues, unless one is compelled by necessity. The ruling is stated firmly, and the exception is stated alongside it.",
+            "bn": "মাআরিফুল কুরআন ৬৮:৮ ও ৬৮:৯ একসঙ্গে আলোচনা করে। সেখানে বলা হয়েছে, তার অনুবাদে যে ব্যাখ্যা নেওয়া হয়েছে তা কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ)-এর ব্যাখ্যার উপর ভিত্তি করে। এরপর তাফসীরে মাযহারী থেকে একটি বিধান যোগ করা হয়েছে। কাফিরদের সঙ্গে এ ধরনের যেকোনো আপস হলো মুদাহানা ফিদ-দ্বীন, অর্থাৎ দ্বীনের ব্যাপারে ঢিলেমি, আর তা নিষিদ্ধ। দ্বীনের বিষয়ে এমন নমনীয়তার চুক্তি জায়েজ নয়, যদি না কেউ নিরুপায় হয়ে বাধ্য হয়। বিধানটা দৃঢ় ভাষায় বলা, আর ব্যতিক্রমটাও তার পাশেই বলা।"
+          },
+          {
+            "en": "The two explanations meet at one point from opposite sides. As-Sa'di looks at the deniers and finds desire behind their commands. Ma'arif looks at the believer and names what obedience would cost him: his religion, bent to fit someone else's terms. One asks whose command this is; the other asks what is being handed over. A person is told not to follow those who want falsehood, in the very matter where following them means giving up the truth.",
+            "bn": "দুটো ব্যাখ্যা দুই দিক থেকে এসে এক জায়গায় মেলে। সা'দী তাকান মিথ্যারোপকারীদের দিকে, আর তাদের হুকুমের পেছনে দেখেন খেয়ালখুশি। মাআরিফুল কুরআন তাকায় মুমিনের দিকে, আর বলে দেয় আনুগত্যের দাম কী হবে: অন্যের শর্তমতো বাঁকানো নিজের দ্বীন। একজন প্রশ্ন করেন, হুকুমটা কার। অন্যজন প্রশ্ন করেন, হাতছাড়া হচ্ছে কী। যারা বাতিল চায়, তাদের অনুসরণ করতে মানা করা হচ্ছে ঠিক সেই বিষয়ে, যেখানে অনুসরণ মানেই সত্য ছেড়ে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prohibition That Steadies",
+          "bn": "যে নিষেধ অবিচল রাখে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi uses strong words. Allah, he says, forbade the Prophet ﷺ from inclining toward the idolaters, and made clear that inclining toward them is disbelief. He then cites 17:74: had We not made you firm, you would almost have inclined to them a little. The weight of that verse falls on Allah's making firm. It describes what would have happened without that firmness, and the firmness was given. Al-Qurtubi's word disbelief measures how serious the forbidden thing is; it is a statement about the act, not an account of anything the Prophet ﷺ did.",
+            "bn": "কুরতুবী কঠিন ভাষা ব্যবহার করেন। তিনি বলেন, আল্লাহ নবী ﷺ-কে মুশরিকদের দিকে ঝুঁকতে নিষেধ করেছেন, আর স্পষ্ট করে দিয়েছেন যে তাদের দিকে ঝোঁকা কুফর। এরপর তিনি ১৭:৭৪ উদ্ধৃত করেন: আমি যদি তোমাকে অবিচল না রাখতাম, তবে তুমি তাদের দিকে সামান্য ঝুঁকেই পড়ার উপক্রম হতে। ওই আয়াতের ভার পড়েছে আল্লাহর অবিচল রাখার উপর। অবিচলতা না থাকলে কী হতো, আয়াতটি তা বলে, আর অবিচলতা দেওয়াই হয়েছিল। কুরতুবীর 'কুফর' শব্দটি নিষিদ্ধ কাজটি কত গুরুতর তা মাপে। এটা কাজটির বিধান, নবী ﷺ কিছু করেছেন তার বিবরণ নয়।"
+          },
+          {
+            "en": "That is how the prohibition should be read. Al-Muyassar, as seen above, glosses it as stand firm on what you are upon. A command addressed to the Prophet ﷺ in this form is a strengthening given while the pressure was real, and a teaching for everyone who follows him. Nothing in the texts read for this verse says that he obeyed the deniers or leaned toward them. The verse forbids; the surah, a few verses earlier, has already praised the one it addresses for a great character (68:4).",
+            "bn": "নিষেধটা তাই এভাবেই পড়তে হবে। আগেই দেখা গেছে, মুয়াসসার এর ব্যাখ্যা করে: আপনি যে অবস্থানে আছেন তাতে অটল থাকুন। নবী ﷺ-কে এমন ভঙ্গিতে দেওয়া আদেশ আসলে শক্তি জোগানো, যখন চাপটা সত্যিই ছিল। আর তাঁর অনুসারী সবার জন্য এটা একটা শিক্ষা। এ আয়াতের জন্য পড়া কোনো লেখায় নেই যে তিনি মিথ্যারোপকারীদের কথা মেনেছেন বা তাদের দিকে ঝুঁকেছেন। আয়াতটি নিষেধ করে। আর কয়েক আয়াত আগেই সূরাটি যাঁকে সম্বোধন করছে, মহান চরিত্রের জন্য তাঁর প্রশংসা করে রেখেছে (৬৮:৪)।"
+          },
+          {
+            "en": "The Qur'an gives him the same instruction in other places, which shows it is a standing part of his charge. So do not obey the disbelievers, and strive against them with it a great striving (25:52). O Prophet, fear Allah and do not obey the disbelievers and the hypocrites (33:1). So be patient for the decision of your Lord, and do not obey from among them a sinner or an ungrateful one (76:24). Each time the refusal stands beside something positive: striving with the Qur'an, fearing Allah, patience.",
+            "bn": "কুরআন অন্য জায়গাতেও তাঁকে একই নির্দেশ দিয়েছে। এতে বোঝা যায়, এটা তাঁর দায়িত্বের স্থায়ী একটা অংশ। কাজেই তুমি কাফিরদের আনুগত্য কোরো না, আর কুরআন দিয়ে তাদের বিরুদ্ধে বড় সংগ্রাম চালাও (২৫:৫২)। হে নবী, আল্লাহকে ভয় করো, আর কাফির ও মুনাফিকদের আনুগত্য কোরো না (৩৩:১)। তোমার রবের ফয়সালার জন্য ধৈর্য ধরো, আর তাদের মধ্যকার কোনো পাপী বা অকৃতজ্ঞের আনুগত্য কোরো না (৭৬:২৪)। প্রতিবারই অস্বীকারের পাশে দাঁড়িয়ে আছে ইতিবাচক কিছু: কুরআন দিয়ে সংগ্রাম, আল্লাহর ভয়, ধৈর্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Particular Context, a General Rule",
+          "bn": "প্রেক্ষাপট বিশেষ, বিধান সাধারণ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a sentence that carries the verse beyond Makkah. The prohibition, he says, is general: it covers every denier, and every obedience that grows out of denial, even though the context concerns something particular. The phrase every obedience that grows out of denial is carefully drawn. Read as he words it, it does not forbid every kind of agreement with a person who rejects the faith. It forbids following him in what his rejection asks for, the obedience whose root is the denial itself.",
+            "bn": "সা'দী একটি বাক্য যোগ করেন, যা আয়াতটিকে মক্কার বাইরে নিয়ে যায়। তিনি বলেন, নিষেধটা সাধারণ। এর আওতায় পড়ে প্রত্যেক মিথ্যারোপকারী, আর মিথ্যারোপ থেকে জন্ম নেওয়া প্রতিটি আনুগত্য, যদিও প্রেক্ষাপট একটা নির্দিষ্ট ঘটনা। 'মিথ্যারোপ থেকে জন্ম নেওয়া আনুগত্য' কথাটা মেপে বলা। তাঁর ভাষা অনুযায়ী পড়লে, দ্বীন অস্বীকারকারী কারও সঙ্গে সব রকম সম্মতিই নিষিদ্ধ নয়। নিষিদ্ধ হলো সেই অস্বীকার যা দাবি করে, তাতে তার অনুসরণ করা। অর্থাৎ যে আনুগত্যের শিকড় ওই অস্বীকারের ভেতরেই।"
+          },
+          {
+            "en": "In practice the line falls where religion is the price. Keeping quiet about falsehood in order to be left alone, taking up a practice of denial in order to belong, softening what Allah revealed in order to win approval: these are the kinds of obedience the verse has in view. Buying and selling, keeping a promise, helping a neighbour and dealing fairly are not obedience born of denial, and nothing in the sources read here places them under this verse.",
+            "bn": "বাস্তবে সীমারেখাটা পড়ে সেখানে, যেখানে দাম হিসেবে চাওয়া হয় দ্বীন। ঝামেলা এড়াতে বাতিলের ব্যাপারে চুপ থাকা, দলে ভিড়তে অস্বীকারের কোনো রীতি গ্রহণ করা, কারও সন্তুষ্টি পেতে আল্লাহর নাযিল করা কথাকে নরম করে বলা: আয়াতের নজরে আছে এ ধরনের আনুগত্য। কেনাবেচা, কথা রাখা, প্রতিবেশীকে সাহায্য করা, ন্যায্য লেনদেন, এগুলো মিথ্যারোপ থেকে জন্ম নেওয়া আনুগত্য নয়। এখানে পড়া সূত্রগুলোর কোনোটিই এগুলোকে এ আয়াতের আওতায় ফেলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Rule Before the Portrait",
+          "bn": "ছবির আগে মূলনীতি"
+        },
+        "p": [
+          {
+            "en": "The verse also opens a sequence. The next verse, 68:9, names what the deniers wished for: that he would soften, so that they would soften. How the commentators explain that softening belongs to that verse rather than this one. Then 68:10 repeats the prohibition with a sharper object, and do not obey every habitual swearer, worthless, and the verses after it build a long portrait of one kind of man, from 68:10 to 68:14. The same verb, do not obey, ties the general verse to the detailed ones.",
+            "bn": "আয়াতটি একটা ধারাবাহিকতারও সূচনা করে। পরের আয়াত ৬৮:৯ বলে দেয় মিথ্যারোপকারীরা কী চাইছিল: তিনি নমনীয় হলে তারাও নমনীয় হবে। সেই নমনীয়তার ব্যাখ্যা তাফসীরকারেরা কীভাবে করেন, তা ওই আয়াতের আলোচনা, এটার নয়। এরপর ৬৮:১০ নিষেধটা আবার বলে, এবার আরও নির্দিষ্ট করে: যে বেশি বেশি কসম খায় আর লাঞ্ছিত, তার আনুগত্য কোরো না। তারপর ৬৮:১০ থেকে ৬৮:১৪ পর্যন্ত আয়াতগুলো এক ধরনের মানুষের লম্বা একটা ছবি আঁকে। 'আনুগত্য কোরো না', এই একই ক্রিয়া সাধারণ আয়াতটিকে বিস্তারিত আয়াতগুলোর সঙ্গে বেঁধে দেয়।"
+          },
+          {
+            "en": "So 68:8 states the principle, and the verses from 68:10 show a face it can wear. The general verse names a stance, denial; the later verses name traits, such as swearing much, scorning, carrying tales and blocking good, which the reflections on 68:11 and 68:14 take up. The abridged English Ibn Kathir gives the whole passage a title about not giving in to the pressure of the disbelievers and their suggestions, and about their liking to meet in the middle of the path.",
+            "bn": "তাহলে ৬৮:৮ মূলনীতিটা জানায়, আর ৬৮:১০ থেকে আয়াতগুলো দেখায় সেটা কোন চেহারা নিতে পারে। সাধারণ আয়াতটি একটি অবস্থানের নাম বলে, মিথ্যারোপ। পরের আয়াতগুলো বলে কিছু স্বভাবের কথা: বেশি কসম খাওয়া, খোঁটা দেওয়া, চোগলখুরি, ভালো কাজে বাধা দেওয়া। ৬৮:১১ ও ৬৮:১৪-এর আলোচনায় এগুলো এসেছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ পুরো অংশটির একটি শিরোনাম দিয়েছে। তার বিষয়: কাফিরদের চাপ আর প্রস্তাবের কাছে নতি স্বীকার না করা, আর তারা যে মাঝপথে মিলতে পছন্দ করে সে কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Firm Without Being Harsh",
+          "bn": "কঠোর না হয়েও অটল"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse names the deniers of Makkah who pressed the Prophet ﷺ to return to their religion or to fall silent about it. It describes what the text describes, and it licenses nothing against any living person or community. A reader takes from it firmness in his own religion, not permission to brand people as deniers, to refuse ordinary dealings with them, or to treat neighbours of another faith with contempt. Nor is the word compromise here a key to modern politics; the verse concerns religion bargained away.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি মক্কার সেই মিথ্যারোপকারীদের কথা বলে, যারা নবী ﷺ-কে চাপ দিয়েছিল তাদের ধর্মে ফিরে যেতে, নয়তো সে ব্যাপারে চুপ থাকতে। আয়াতে যা বর্ণিত, আয়াত কেবল সেটুকুই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। পাঠক এখান থেকে নেবেন নিজের দ্বীনে দৃঢ়তা। মানুষকে মিথ্যারোপকারী বলে দাগিয়ে দেওয়া, তাদের সঙ্গে স্বাভাবিক লেনদেন বন্ধ করা, বা ভিন্ন ধর্মের প্রতিবেশীকে তুচ্ছ করার অনুমতি নয়। আর এখানকার 'আপস' শব্দটি আধুনিক রাজনীতির চাবিও নয়। আয়াতের বিষয় হলো দ্বীনকে দরদাম করে বিকিয়ে দেওয়া।"
+          },
+          {
+            "en": "The surah itself holds the balance. The man told here not to obey is the man praised a few verses earlier for a great character (68:4). Firmness and gentleness are not rivals in that portrait. In both versions the commentators record, the pressure came as an offer, not a threat: come back, or simply say nothing. That is often how it still comes. A request to stay quiet, to laugh along, to let something pass so that everyone can stay comfortable, rarely announces itself as a demand to give up one's faith.",
+            "bn": "সূরাটি নিজেই ভারসাম্যটা ধরে রাখে। এখানে যাঁকে আনুগত্য করতে মানা করা হচ্ছে, কয়েক আয়াত আগেই মহান চরিত্রের জন্য তাঁর প্রশংসা করা হয়েছে (৬৮:৪)। সেই ছবিতে দৃঢ়তা আর কোমলতা একে অন্যের প্রতিদ্বন্দ্বী নয়। তাফসীরকারেরা যে দুটি বয়ান লিখে রেখেছেন, দুটোতেই চাপটা এসেছিল প্রস্তাব হয়ে, হুমকি হয়ে নয়: ফিরে এসো, নয়তো শুধু চুপ থাকো। আজও চাপ প্রায়ই এভাবেই আসে। চুপ থাকতে বলা, সবার সঙ্গে হাসিতে গলা মেলাতে বলা, সবাই যেন স্বস্তিতে থাকে তাই কিছু একটা এড়িয়ে যেতে বলা। এমন অনুরোধ কখনো নিজেকে ঈমান ছেড়ে দেওয়ার দাবি বলে পরিচয় দেয় না।"
+          },
+          {
+            "en": "The question the verse leaves with a reader is where his own silences are bought, and by whom. As-Sa'di's warning, that whoever obeys the deniers steps into what harms him, applies to small bargains as much as to large ones. And 68:7, just before, supplies the steadying fact: your Lord knows best who has strayed from His way and who is guided. Someone who believes that does not need the approval of those who reject the truth to know where he stands, and he can stay courteous to them without bending.",
+            "bn": "আয়াতটি পাঠকের হাতে যে প্রশ্ন রেখে যায় তা হলো, তার নিজের নীরবতাগুলো কোথায় বিক্রি হচ্ছে, আর কে কিনছে। সা'দীর সতর্কবাণী, যে মিথ্যারোপকারীদের মানে সে নিজের ক্ষতির দিকে পা বাড়ায়, বড় দরদামের মতো ছোট দরদামেও খাটে। আর ঠিক আগের আয়াত ৬৮:৭ স্থির থাকার আসল কথাটা দিয়ে রাখে: কে তাঁর পথ থেকে সরে গেছে আর কে হিদায়াত পেয়েছে, তোমার রবই তা ভালো জানেন। যে এ কথা বিশ্বাস করে, নিজের অবস্থান বুঝতে তার সত্য প্রত্যাখ্যানকারীদের সমর্থন লাগে না। আর না বেঁকেও সে তাদের সঙ্গে ভদ্র থাকতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "68:11": {
     "sections": [
       {

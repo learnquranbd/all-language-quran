@@ -39531,6 +39531,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count your sound mind and judgement as your Lord's favour, and when you are called a fool for holding to the truth, answer with thanks rather than pride.",
     "lessonBn": "নিজের সুস্থ বুদ্ধি আর বিচারশক্তিকে প্রতিপালকের অনুগ্রহ বলে গণ্য করুন। সত্য আঁকড়ে থাকার জন্য কেউ বোকা বললে অহংকারে নয়, শুকরিয়ায় জবাব দিন।"
+  },
+  "68:8": {
+    "reflectionEn": "Three words, and they come straight after a reassurance: your Lord knows best who has strayed from His way and who is guided. So do not obey the deniers. The pressure on the Prophet ﷺ in Makkah did not always arrive as a demand to give everything up. The commentators record two shapes it took: come back to your forefathers' religion, or keep quiet about our gods and we will keep quiet about you. The second sounds reasonable, almost polite. Yet the verse treats both as obedience to people who have already rejected the truth. Firmness here is not harshness, since the same surah praises his great character. It is refusing to let anyone else set your faith as the price of peace.",
+    "reflectionBn": "মাত্র তিনটি শব্দ, আর তা আসে একটি আশ্বাসের ঠিক পরে: তোমার রব ভালো করেই জানেন কে তাঁর পথ থেকে সরে গেছে আর কে হিদায়াত পেয়েছে। কাজেই মিথ্যারোপকারীদের কথা মেনো না। মক্কায় নবী ﷺ-এর উপর চাপ সবসময় সব ছেড়ে দেওয়ার দাবি হয়ে আসেনি। তাফসীরকারেরা এর দুটি চেহারা লিখে রেখেছেন। এক, বাপদাদার ধর্মে ফিরে এসো। দুই, আমাদের দেবতাদের নিয়ে চুপ থাকো, আমরাও তোমাকে নিয়ে চুপ থাকব। দ্বিতীয়টা শুনতে যুক্তিসংগত, প্রায় ভদ্র প্রস্তাব। তবু আয়াতটি দুটিকেই দেখে সত্য প্রত্যাখ্যানকারীদের আনুগত্য হিসেবে। এই দৃঢ়তা রূঢ়তা নয়, কারণ একই সূরা তাঁর মহান চরিত্রের প্রশংসা করে। এ হলো শান্তির দাম হিসেবে নিজের ঈমান অন্যের হাতে তুলে না দেওয়া।",
+    "pointsEn": [
+      "Where do I stay silent about something I know is wrong, only so that others will leave me alone?",
+      "Whose approval do I want so much that I would soften what I believe to keep it?",
+      "When someone offers me a quiet deal, my silence for theirs, do I stop to ask what that silence would cost my faith?",
+      "Can I hold firm in my religion and still treat people who reject it with kindness and fairness?",
+      "Does knowing that my Lord knows who is guided steady me when the people around me say otherwise?"
+    ],
+    "pointsBn": [
+      "কোথায় আমি জেনেশুনে ভুলের ব্যাপারে চুপ থাকি, শুধু এজন্য যে লোকে আমাকে ঝামেলায় ফেলবে না?",
+      "কার সন্তুষ্টি আমার কাছে এত দামি যে তা ধরে রাখতে নিজের বিশ্বাসকে নরম করে ফেলি?",
+      "কেউ যখন চুপচাপ একটা লেনদেনের প্রস্তাব দেয়, আমার নীরবতার বদলে তার নীরবতা, তখন কি ভেবে দেখি সেই নীরবতার দাম আমার ঈমান থেকে কতটা যাবে?",
+      "দ্বীনের ব্যাপারে দৃঢ় থেকেও কি যারা তা মানে না তাদের সঙ্গে আমি সদয় ও ন্যায্য আচরণ করতে পারি?",
+      "আশপাশের মানুষ যখন উল্টো কথা বলে, তখন কি এই কথাটা আমাকে স্থির রাখে যে কে হিদায়াতপ্রাপ্ত তা আমার রবই জানেন?"
+    ],
+    "lessonEn": "Hold to the truth you have been given without bargaining it away for comfort, and stay just and gentle with people while refusing to follow them in what their denial demands.",
+    "lessonBn": "আরামের বিনিময়ে নিজের পাওয়া সত্যকে বিকিয়ে দেবেন না। মানুষের সঙ্গে ন্যায্য ও কোমল থাকুন, তবে তাদের অস্বীকার যা দাবি করে, সে ব্যাপারে তাদের অনুসরণ করবেন না।"
   }
 };
 
