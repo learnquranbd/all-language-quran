@@ -40605,6 +40605,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Meet the Qur'an with a heart that bows, and hear its warnings as news that could concern you, not as a verdict to pass on others.",
     "lessonBn": "কুরআনের সামনে এমন হৃদয় নিয়ে দাঁড়ান যা নত হয়, আর এর সতর্কবাণীকে অন্যের উপর রায় হিসেবে নয়, নিজের সম্ভাব্য খবর হিসেবে শুনুন।"
+  },
+  "86:15": {
+    "reflectionEn": "Three Arabic words follow the oath that the Qur'an is a decisive word and no jest: indeed, they are plotting a plot. Those who rejected the message did not only turn away from it; they worked against it, to push the truth back and keep falsehood standing. The next verse answers in two words: and I plot a plot. Their plot is named first, but it does not have the last word. Two mirrors sit in this short line. When I see the truth opposed, do I lose heart, as if its opponents held the final move? And when the truth stands against something I want, do I quietly plan my way around it instead of giving in to it?",
+    "reflectionBn": "কুরআন চূড়ান্ত ফয়সালার বাণী, ঠাট্টার কথা নয়: এই শপথের পরেই আরবিতে তিনটি শব্দ আসে। নিশ্চয়ই তারা ষড়যন্ত্র করছে। যারা এই বাণী প্রত্যাখ্যান করেছিল, তারা শুধু মুখ ফিরিয়ে নেয়নি। তারা এর বিরুদ্ধে কাজে নেমেছিল, যাতে সত্যকে ঠেলে সরানো যায় আর মিথ্যাকে দাঁড় করিয়ে রাখা যায়। পরের আয়াত দুই শব্দে জবাব দেয়: আর আমিও কৌশল করছি। তাদের চক্রান্তের কথা আগে এসেছে, কিন্তু শেষ কথা তাদের নয়। এই ছোট্ট বাক্যে দুটি আয়না আছে। সত্যের বিরোধিতা দেখলে আমি কি ভেঙে পড়ি, যেন শেষ চালটা বিরোধীদের হাতে? আর সত্য যখন আমার কোনো চাওয়ার পথে দাঁড়ায়, তখন কি আমি মেনে না নিয়ে চুপিচুপি তাকে পাশ কাটানোর ফন্দি আঁটি?",
+    "pointsEn": [
+      "When I watch the truth being opposed, do I talk as if the opposition has already won?",
+      "Is there a ruling of the Qur'an that I have been quietly working around instead of obeying?",
+      "Do I ever argue only to win, pushing back a truth I can see because accepting it would cost me?",
+      "Does the scheming of others make me hasty and bitter, or steady and patient?",
+      "Where in my life do I show one thing on the outside while holding something else inside?"
+    ],
+    "pointsBn": [
+      "সত্যের বিরোধিতা দেখলে আমি কি এমনভাবে কথা বলি, যেন বিরোধীরা জিতেই গেছে?",
+      "কুরআনের এমন কোনো বিধান কি আছে, যা আমি মানার বদলে চুপিচুপি পাশ কাটিয়ে চলছি?",
+      "শুধু জেতার জন্য কি কখনো তর্ক করি, চোখের সামনের সত্যকে ঠেলে দিই কারণ মানলে আমার ক্ষতি?",
+      "অন্যের চক্রান্ত কি আমাকে অস্থির আর তিক্ত করে তোলে, নাকি অবিচল আর ধৈর্যশীল রাখে?",
+      "জীবনের কোথায় আমি বাইরে এক জিনিস দেখাই, অথচ ভেতরে লালন করি আরেক জিনিস?"
+    ],
+    "lessonEn": "Plotting against the truth is real but never final; stand with the truth patiently, and never plot your way around it when it stands against what you want.",
+    "lessonBn": "সত্যের বিরুদ্ধে চক্রান্ত বাস্তব, কিন্তু তা কখনো শেষ কথা নয়। ধৈর্য নিয়ে সত্যের পাশে থাকুন, আর সত্য আপনার চাওয়ার বিপক্ষে গেলে তাকে পাশ কাটানোর ফন্দি করবেন না।"
   }
 };
 

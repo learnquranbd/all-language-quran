@@ -746,5 +746,149 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "86:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "Straight After the Second Oath",
+          "bn": "দ্বিতীয় শপথের ঠিক পরে"
+        },
+        "p": [
+          {
+            "en": "Innahum yakiduna kaydan: indeed, they are plotting a plot. The verse is three words in the Arabic text, and it follows straight on from the surah's second oath. 86:11 and 86:12 swear by the sky and by the earth, 86:13 gives what is sworn to, that the Qur'an is a decisive word, and 86:14 adds that it is not jest. The surah has just said what the Book is. Now, with no joining word at all, it turns to what the Book's opponents are doing.",
+            "bn": "ইন্নাহুম ইয়াকীদূনা কাইদা: নিশ্চয়ই তারা চক্রান্ত করছে, এক চক্রান্ত। আরবি পাঠে আয়াতটি মাত্র তিনটি শব্দের। সূরার দ্বিতীয় শপথের ঠিক পরেই এর জায়গা। ৮৬:১১ ও ৮৬:১২ আয়াতে আকাশ আর জমিনের শপথ, ৮৬:১৩ আয়াতে শপথের বিষয়: কুরআন চূড়ান্ত ফয়সালার বাণী। ৮৬:১৪ আয়াত যোগ করে, এটা কোনো ঠাট্টা নয়। কিতাবটা কী, সূরা এইমাত্র তা বলে দিল। এবার কোনো সংযোগ-শব্দ ছাড়াই সে চলে যায় অন্য প্রসঙ্গে: কিতাবের বিরোধীরা কী করছে।"
+          },
+          {
+            "en": "The abridged English Ibn Kathir sets 86:11 to 86:17 under one title: swearing to the truthfulness of the Qur'an and the failure of those who oppose it. The title holds the passage together. The Book is sworn to be true, its opponents are said to plot, and the plot is said to fail. Between 86:15 and 86:16 the whole contest takes five Arabic words, three for their side and two for the answer that comes from Allah. This article stays with the first three, and turns to the answer only as far as it explains them.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৮৬:১১ থেকে ৮৬:১৭ পর্যন্ত আয়াতগুলোকে একটি শিরোনামের নিচে রাখে: কুরআনের সত্যতার শপথ, আর এর বিরোধীদের ব্যর্থতা। এই শিরোনামই অংশটিকে এক সুতোয় বাঁধে। কিতাব সত্য বলে শপথ করা হয়েছে, বিরোধীরা চক্রান্ত করে, আর সেই চক্রান্ত ব্যর্থ হয়। ৮৬:১৫ ও ৮৬:১৬ আয়াত মিলিয়ে গোটা লড়াইটা আরবিতে পাঁচ শব্দে বলা। তিনটি শব্দ তাদের দিকের, দুই শব্দ আল্লাহর জবাব। এই লেখা প্রথম তিনটি শব্দ নিয়েই। জবাবের কথা আসবে ততটুকু, যতটুকু ওই তিনটি শব্দ বুঝতে লাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The People Behind the Pronoun",
+          "bn": "সর্বনামের আড়ালে যারা"
+        },
+        "p": [
+          {
+            "en": "Innahum, indeed they. Before this point the surah has named no group of people. 86:10 spoke of man in the singular, standing with no power and no helper on the Day secrets are tested. The plural arrives here without a name, and the surah supplies the name two verses later: fa-mahhil al-kafirin, so give respite to the disbelievers. The people behind the pronoun are named by the command given about them. The commentators then fill in the picture from different sides, and each description adds a little.",
+            "bn": "ইন্নাহুম, নিশ্চয়ই তারা। এর আগে সূরা কোনো দলের নাম নেয়নি। ৮৬:১০ আয়াতে কথা হয়েছে একবচনে, মানুষকে নিয়ে: যেদিন গোপন বিষয় যাচাই হবে, সেদিন তার না থাকবে শক্তি, না কোনো সাহায্যকারী। এখানে বহুবচন এসেছে নাম ছাড়াই। নামটা সূরা দেয় দুই আয়াত পরে: ফামাহহিলিল কাফিরীন, কাজেই কাফিরদের অবকাশ দাও। সর্বনামের পেছনের লোকদের চেনা যায় তাদের ব্যাপারে দেওয়া আদেশ থেকেই। তাফসীরকারেরা তারপর নানা দিক থেকে ছবিটা পূর্ণ করেন, প্রত্যেকের বর্ণনা কিছু না কিছু যোগ করে।"
+          },
+          {
+            "en": "At-Tabari: these who deny Allah and His Messenger, and the promise and the threat. Al-Qurtubi glosses innahum as the enemies of Allah. Al-Baghawi says that here Allah gives news about the mushrikun of Makkah. Al-Muyassar names them as those who deny the Messenger ﷺ and the Qur'an. The abridged Ibn Kathir says Allah now tells of the disbelievers, that they reject Him and hinder others from His path. The descriptions overlap rather than compete. Al-Baghawi alone names a place, and at-Tabari alone lists the promise and the threat among the things denied.",
+            "bn": "তাবারী বলেন: এরা সেই লোক, যারা আল্লাহ, তাঁর রাসূল, প্রতিশ্রুতি ও শাস্তির হুঁশিয়ারি, সবকিছুকে মিথ্যা বলে। কুরতুবী ইন্নাহুম-এর ব্যাখ্যা করেন আল্লাহর শত্রু বলে। বাগাভী বলেন, এখানে আল্লাহ মক্কার মুশরিকদের খবর দিচ্ছেন। মুয়াসসারের ভাষায় তারা রাসূল ﷺ ও কুরআনকে অস্বীকারকারী। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বলে, আল্লাহ এখন কাফিরদের কথা জানাচ্ছেন: তারা তাঁকে অস্বীকার করে আর অন্যদের তাঁর পথ থেকে আটকায়। বর্ণনাগুলো একে অন্যের বিরোধী নয়, বরং একটার উপর আরেকটা পড়ে। জায়গার নাম নেন শুধু বাগাভী। আর অস্বীকৃত বিষয়ের তালিকায় প্রতিশ্রুতি ও হুঁশিয়ারি রাখেন শুধু তাবারী।"
+          },
+          {
+            "en": "At-Tabari's list deserves a second look. To deny the promise and the threat is to deny what this surah has been saying from its start. It set a guardian over every soul in 86:4, argued from the fluid of creation to Allah's power to bring man back in 86:8, and named the Day secrets are tested in 86:9. Whoever denies the promise and the threat has turned away from all of that. In 86:15 the same denial is no longer only a belief held in silence; it has become work.",
+            "bn": "তাবারীর তালিকাটা আরেকবার দেখার মতো। প্রতিশ্রুতি আর হুঁশিয়ারিকে অস্বীকার করা মানে সূরার শুরু থেকে বলা কথাগুলোকেই অস্বীকার করা। ৮৬:৪ আয়াতে প্রতিটি প্রাণের উপর একজন রক্ষক নিযুক্ত। ৮৬:৮ আয়াতে সৃষ্টির পানির কথা থেকে যুক্তি টানা হয়েছে যে আল্লাহ মানুষকে আবার ফিরিয়ে আনতে সক্ষম। ৮৬:৯ আয়াতে এসেছে সেই দিনের কথা, যেদিন গোপন বিষয় যাচাই হবে। যে প্রতিশ্রুতি আর হুঁশিয়ারি মানে না, সে এ সবকিছু থেকেই মুখ ফিরিয়েছে। ৮৬:১৫ আয়াতে সেই অস্বীকার আর মনের ভেতরের চুপচাপ বিশ্বাস হয়ে থাকেনি, তা রীতিমতো কাজে নেমেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kayd Restated as Makr",
+          "bn": "কাইদের ব্যাখ্যায় মাকর"
+        },
+        "p": [
+          {
+            "en": "Yakiduna kaydan: they plot a plot. The verb and the noun after it come from the same root, k-y-d, so the act is named twice within three words. 86:16 repeats the shape from the other side, akidu kaydan, I plot a plot. The two verses mirror each other almost word for word, with only the speaker changed. The commentators explain kayd with a near word. At-Tabari restates the verse as yamkuruna makran, they scheme a scheme, keeping the doubled shape but changing the root, and al-Qurtubi uses the same verb and noun.",
+            "bn": "ইয়াকীদূনা কাইদা: তারা চক্রান্ত করছে, এক চক্রান্ত। ক্রিয়া আর তার পরের বিশেষ্য, দুটোই এসেছে একই ধাতু ক-ই-দ থেকে। ফলে তিনটি শব্দের ভেতরে কাজটার নাম আসে দুবার। ৮৬:১৬ আয়াত উল্টো দিক থেকে একই গড়ন ফিরিয়ে আনে: আকীদু কাইদা, আমিও কৌশল করছি। দুই আয়াত প্রায় শব্দে শব্দে একে অন্যের প্রতিচ্ছবি, বদলেছে শুধু বক্তা। তাফসীরকারেরা কাইদ বোঝান কাছাকাছি অর্থের আরেকটি শব্দ দিয়ে। তাবারী আয়াতটা নতুন করে বলেন ইয়ামকুরূনা মাকরা, তারা ফন্দি আঁটে। দ্বিগুণ গড়নটা থাকে, ধাতু বদলায়। কুরতুবীও ঠিক এই ক্রিয়া আর বিশেষ্যই ব্যবহার করেন।"
+          },
+          {
+            "en": "Ibn Kathir, in the Arabic, also reaches for makr: yamkuruna bi-n-nas, they scheme against people. Al-Muyassar pairs two verbs, yakiduna wa-yudabbiruna, they plot and they arrange, and the second word is about ordering affairs ahead of time. So the verse is not describing a passing burst of anger or mockery, even though the surah has just said that the Qur'an itself is no jest. It describes an effort that is planned and carried out. The opponents appear here not as people who misunderstood, but as people at work.",
+            "bn": "আরবি তাফসীরে ইবন কাসীরও মাকর শব্দটাই নেন: ইয়ামকুরূনা বিন্নাস, তারা মানুষের বিরুদ্ধে ফন্দি আঁটে। মুয়াসসার দুটি ক্রিয়া পাশাপাশি রাখে: ইয়াকীদূনা ওয়া ইউদাব্বিরূনা, তারা চক্রান্ত করে আর পরিকল্পনা সাজায়। দ্বিতীয় শব্দটা আগেভাগে কাজ গুছিয়ে রাখার কথা বলে। তাই আয়াতটা ক্ষণিকের রাগ বা উপহাসের বর্ণনা নয়, যদিও সূরা এইমাত্র বলেছে কুরআন নিজে কোনো ঠাট্টা নয়। এখানে বর্ণনা ভেবেচিন্তে সাজানো আর বাস্তবায়িত এক প্রচেষ্টার। বিরোধীরা এখানে ভুল-বোঝা মানুষ হিসেবে আসেনি, এসেছে কাজে নামা মানুষ হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Aimed at People, Prophet, Truth",
+          "bn": "নিশানা মানুষ, নবী, না সত্য"
+        },
+        "p": [
+          {
+            "en": "Against whom is the plot aimed? The commentators give three answers. Ibn Kathir's Arabic says they scheme against people, in calling them to oppose the Qur'an. The plot on this reading is a campaign aimed at listeners, an effort to turn others away from the Book. The abridged English version keeps that sense and sets it beside the line about hindering others from Allah's path. Here the plot works through persuasion, and those it harms are the people it reaches and turns.",
+            "bn": "চক্রান্তের নিশানা কে? তাফসীরকারেরা তিনটি উত্তর দেন। ইবন কাসীরের আরবি তাফসীর বলে, তারা মানুষকে কুরআনের বিরোধিতার দিকে ডেকে তাদের বিরুদ্ধে ফন্দি আঁটে। এই পাঠে চক্রান্ত হলো শ্রোতাদের লক্ষ্য করে চালানো এক অভিযান, অন্যদের কিতাব থেকে ফিরিয়ে নেওয়ার চেষ্টা। সংক্ষিপ্ত ইংরেজি সংস্করণও এই অর্থ রাখে, আর পাশে বসায় আল্লাহর পথ থেকে অন্যদের আটকানোর কথা। এখানে চক্রান্ত চলে কথা দিয়ে, প্ররোচনা দিয়ে। আর ক্ষতি হয় তাদের, যাদের কাছে তা পৌঁছায় আর যাদের তা ফিরিয়ে নেয়।"
+          },
+          {
+            "en": "Al-Qurtubi names a different target: the enemies of Allah scheme against Muhammad ﷺ and his Companions. Here the plot is aimed at persons, the Messenger and those with him. As-Sa'di names neither listeners nor persons but the truth itself. They plot, he says, to push back the truth by their plotting and to prop up falsehood. Al-Muyassar gives the same purpose in nearly the same words, after naming the deniers of the Messenger ﷺ and the Qur'an as the ones who plot.",
+            "bn": "কুরতুবী অন্য এক নিশানার কথা বলেন: আল্লাহর শত্রুরা মুহাম্মাদ ﷺ ও তাঁর সাহাবিদের বিরুদ্ধে ফন্দি আঁটে। এখানে চক্রান্তের লক্ষ্য কয়েকজন মানুষ, রাসূল আর তাঁর সঙ্গীরা। সা'দী শ্রোতা বা ব্যক্তি কারও নাম নেন না। তিনি নাম নেন খোদ সত্যের। তাঁর কথায়, তারা চক্রান্ত করে যাতে চক্রান্ত দিয়ে সত্যকে ঠেকানো যায় আর মিথ্যাকে মজবুত করা যায়। মুয়াসসারও প্রায় একই ভাষায় একই উদ্দেশ্যের কথা বলে। তার আগে সে চক্রান্তকারী হিসেবে চিহ্নিত করে রাসূল ﷺ ও কুরআনকে অস্বীকারকারীদের।"
+          },
+          {
+            "en": "The three readings overlap, and this article does not choose between them. A campaign to turn people away from the Qur'an is also a move against the one who brings it, and both reach in the end towards the truth the Qur'an carries. Each commentator puts forward the face of the plot that he sees first. What they share is that the plot is aimed at what Allah sent down and at those who carry it, and that is enough to read the verse by.",
+            "bn": "তিনটি পাঠ একটার সঙ্গে আরেকটা মিশে যায়, আর এই লেখা তাদের মধ্যে কোনোটাকে বেছে নেয় না। মানুষকে কুরআন থেকে ফেরানোর অভিযান একই সঙ্গে কুরআনের বাহকের বিরুদ্ধেও এক চাল। আর শেষ পর্যন্ত দুটোই গিয়ে ঠেকে কুরআনের বয়ে আনা সত্যে। প্রত্যেক তাফসীরকার চক্রান্তের সেই দিকটাই সামনে আনেন, যা তাঁর চোখে প্রথম পড়ে। তাঁদের সবার কথায় যা মেলে তা হলো, চক্রান্তের নিশানা আল্লাহর নাজিল করা বাণী আর তার বাহকেরা। আয়াতটা পড়ার জন্য এটুকুই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear Under a Different Face",
+          "bn": "উল্টো চেহারার নিচে ভয়"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi adds a detail none of the others gives. After saying that Allah now gives news about the mushrikun of Makkah, he explains the plot in two clauses: they fear the Prophet ﷺ, and they show the opposite of what they hold. In his gloss the plot has two layers, what the plotters feel and hold inside and what they put on display outside. What is shown is not what is held, and on his reading the plotting lives in the gap between the two.",
+            "bn": "বাগাভী এমন একটা খুঁটিনাটি যোগ করেন, যা অন্যদের কাছে নেই। আল্লাহ এখানে মক্কার মুশরিকদের খবর দিচ্ছেন, এ কথা বলার পর তিনি চক্রান্তের ব্যাখ্যা দেন দুই বাক্যাংশে: তারা নবী ﷺ-কে ভয় পায়, আর ভেতরে যা ধারণ করে, বাইরে দেখায় তার উল্টো। তাঁর ব্যাখ্যায় চক্রান্তের দুটো স্তর। একটা ভেতরের, চক্রান্তকারীরা যা অনুভব করে আর মনে পোষে। আরেকটা বাইরের, যা তারা লোকের সামনে তুলে ধরে। যা দেখানো হয়, তা ভেতরের জিনিস নয়। তাঁর পাঠে চক্রান্তের বাস এই দুইয়ের মাঝের ফাঁকটুকুতে।"
+          },
+          {
+            "en": "Read beside the surah's earlier verses, the gloss gains weight. 86:9 has already announced yawma tubla as-sara'ir, the Day when secrets are put on trial, and 86:10 says that on that Day there is no power and no helper. The plotters work by keeping what is inside them hidden. The surah has already said that what is inside will be examined. These are the surah's own verses set side by side; al-Baghawi does not draw the link himself, and it is offered here only as a reading of the surah's order.",
+            "bn": "সূরার আগের আয়াতগুলোর পাশে রাখলে এই ব্যাখ্যার ওজন বাড়ে। ৮৬:৯ আয়াত আগেই ঘোষণা দিয়েছে: ইয়াওমা তুবলাস সারাইর, যেদিন গোপন বিষয় যাচাই করা হবে। ৮৬:১০ আয়াত বলেছে, সেদিন না থাকবে শক্তি, না কোনো সাহায্যকারী। চক্রান্তকারীদের কাজ চলে ভেতরের কথা লুকিয়ে রেখে। আর সূরা আগেই জানিয়ে দিয়েছে, ভেতরের কথাই পরীক্ষা হবে। এখানে শুধু সূরার নিজের আয়াতগুলো পাশাপাশি রাখা হলো। বাগাভী নিজে এই যোগসূত্র টানেননি। এটা কেবল সূরার আয়াতের ক্রম থেকে একটা পাঠ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answered in Two Words",
+          "bn": "দুই শব্দেই জবাব"
+        },
+        "p": [
+          {
+            "en": "86:16 is not the subject of this article, but it completes the verse and cannot be left out: wa-akidu kaydan, and I plot a plot. Two words answer three. The commentators explain Allah's kayd by its outcome, and this article keeps to their words. Ibn Kathir: I plan such that every plot of the disbelievers fails and success is attained by the believers. Al-Muyassar: I plot to make the truth manifest, even though the disbelievers dislike it. Neither turns the word into a debate.",
+            "bn": "৮৬:১৬ আয়াত এই লেখার বিষয় নয়, তবু এটা বাদ দিলে আলোচ্য আয়াত অসম্পূর্ণ থাকে: ওয়া আকীদু কাইদা, আর আমিও কৌশল করছি। তিনটি শব্দের জবাব দুই শব্দে। তাফসীরকারেরা আল্লাহর কাইদ ব্যাখ্যা করেন তার পরিণাম দিয়ে, আর এই লেখা তাঁদের কথার বাইরে যায় না। ইবন কাসীর বলেন, আমি এমন কৌশল করি যাতে কাফিরদের সব চক্রান্ত ব্যর্থ হয় আর সফলতা পায় মুমিনরা। মুয়াসসার বলে, আমি কৌশল করি সত্যকে প্রকাশ করার জন্য, কাফিররা তা যতই অপছন্দ করুক। কেউই শব্দটাকে তর্কের বিষয় বানান না।"
+          },
+          {
+            "en": "The two glosses answer the two aims named for the human plot. As-Sa'di and al-Muyassar said the plotters work to push back the truth and prop up falsehood; al-Muyassar's gloss on 86:16 says the truth will be made manifest. Ibn Kathir said the plotters work on people, calling them away from the Qur'an; his gloss on the reply says the believers succeed. Their plot is named first and in more words, but it does not have the last say. 86:17 then adds one instruction to the Prophet ﷺ, which al-Muyassar reads as: do not hasten their punishment.",
+            "bn": "মানুষের চক্রান্তের যে দুটি লক্ষ্যের কথা এসেছিল, এই দুই ব্যাখ্যা ঠিক সেগুলোরই জবাব। সা'দী ও মুয়াসসার বলেছিলেন, চক্রান্তকারীরা সত্যকে ঠেকাতে আর মিথ্যাকে মজবুত করতে চায়। ৮৬:১৬ আয়াতের ব্যাখ্যায় মুয়াসসার বলে, সত্য প্রকাশিত হবেই। ইবন কাসীর বলেছিলেন, চক্রান্তকারীরা মানুষকে কুরআন থেকে সরিয়ে নিতে কাজ করে। জবাবের ব্যাখ্যায় তিনি বলেন, সফল হবে মুমিনরা। তাদের চক্রান্তের কথা আগে এসেছে, বেশি শব্দেও এসেছে, কিন্তু শেষ কথা তাদের নয়। এরপর ৮৬:১৭ আয়াত নবী ﷺ-কে একটি নির্দেশ দেয়। মুয়াসসার তার অর্থ করে: তাদের শাস্তির জন্য তাড়াহুড়া কোরো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report, Not a Warrant",
+          "bn": "বিবরণ, ছাড়পত্র নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes those who opposed the Messenger ﷺ and the Qur'an he brought: in the commentators' words, deniers of Allah and His Messenger, enemies of Allah, the mushrikun of Makkah. It reports what they did and what Allah answers. It licenses nothing against any living person or community. It is not a key for naming some present-day group as the plotters of 86:15, and it gives no reader the role that 86:16 gives to Allah alone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তাদের বর্ণনা দেয়, যারা রাসূল ﷺ আর তাঁর আনা কুরআনের বিরোধিতা করেছিল। তাফসীরকারদের ভাষায় তারা আল্লাহ ও তাঁর রাসূলকে অস্বীকারকারী, আল্লাহর শত্রু, মক্কার মুশরিক। আয়াত জানায় তারা কী করেছিল আর আল্লাহ কী জবাব দেন। কোনো জীবিত মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো দলকে ৮৬:১৫ আয়াতের চক্রান্তকারী বলে দাগিয়ে দেওয়ার চাবিও এটা নয়। আর ৮৬:১৬ আয়াত যে ভূমিকা শুধু আল্লাহর জন্য রেখেছে, কোনো পাঠককে তা দেয় না।"
+          },
+          {
+            "en": "Two further limits. None of the commentaries consulted here attaches a hadith or an occasion of revelation to this verse, so this article cites neither. And none of them turns the verse into a general theory of hidden conspiracies. They keep to the plotters the surah means and to the truth those plotters opposed. A reader who takes the verse as a reason to see plots behind every event has moved away from what it says, which is about opposition to the Book and nothing wider.",
+            "bn": "আরও দুটি সীমা আছে। এখানে যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস বা নাজিলের প্রেক্ষাপট যুক্ত করেনি। তাই এই লেখাও কোনোটি উল্লেখ করছে না। তাছাড়া কোনো তাফসীরকারই আয়াতটাকে গোপন ষড়যন্ত্রের কোনো সাধারণ তত্ত্ব বানাননি। সূরা যাদের কথা বলছে, তাঁরা সেই চক্রান্তকারীদের মধ্যেই থাকেন, আর থাকেন সেই সত্যের প্রসঙ্গে, যার বিরোধিতা তারা করেছিল। যে পাঠক এ আয়াত দেখে প্রতিটি ঘটনার পেছনে চক্রান্ত খোঁজেন, তিনি আয়াতের কথা থেকে সরে গেছেন। আয়াতের কথা কিতাবের বিরোধিতা নিয়ে, এর চেয়ে বড় কিছু নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping Inside and Outside One",
+          "bn": "ভেতর আর বাইরে এক রাখা"
+        },
+        "p": [
+          {
+            "en": "What does a believer take from three words about other people's plotting? First, a steadiness that comes from the order of the two verses. The plot is real; the Qur'an does not pretend the truth goes unopposed. But the plot is named and answered at once. The believer who watches the truth being pushed back is not told to despair or to match scheme with scheme. He is told that the opposition is seen and answered, and, two verses later, to wait.",
+            "bn": "অন্যদের চক্রান্ত নিয়ে তিনটি শব্দ থেকে একজন মুমিন কী নেবেন? প্রথমত, দুই আয়াতের ক্রম থেকে আসা এক ধরনের স্থিরতা। চক্রান্ত বাস্তব। সত্যের কোনো বিরোধী নেই, কুরআন এমন ভান করে না। কিন্তু চক্রান্তের নাম নেওয়া আর জবাব দেওয়া, দুটোই ঘটে একসঙ্গে। যে মুমিন দেখছেন সত্যকে ঠেলে সরানো হচ্ছে, তাঁকে হতাশ হতে বলা হয়নি। চক্রান্তের পাল্টা চক্রান্ত করতেও বলা হয়নি। তাঁকে জানানো হয়েছে, বিরোধিতা আল্লাহর চোখের সামনে, আর তার জবাব দেওয়া হয়েছে। দুই আয়াত পরে তাঁকে বলা হয়েছে অপেক্ষা করতে।"
+          },
+          {
+            "en": "Second, a mirror. As-Sa'di and al-Muyassar define the plot by its aim: to push back the truth and prop up falsehood. That aim is not reserved for the opponents of the first generation. Any of us can argue against a ruling we know is right because it costs us, or arrange matters so that what we prefer stands and what is true is quietly set aside. The verse is not describing us. It gives us a measure to check ourselves by.",
+            "bn": "দ্বিতীয়ত, একটা আয়না। সা'দী ও মুয়াসসার চক্রান্তকে চিনিয়ে দেন তার উদ্দেশ্য দিয়ে: সত্যকে ঠেকানো আর মিথ্যাকে মজবুত করা। এই উদ্দেশ্য শুধু প্রথম যুগের বিরোধীদের জন্য তোলা নেই। আমরা যে কেউ এমন বিধানের বিরুদ্ধে তর্ক করতে পারি, যা ঠিক বলে জানি, কিন্তু মানলে নিজের ক্ষতি। অথবা এমনভাবে সব গুছিয়ে নিতে পারি, যাতে নিজের পছন্দটা টিকে যায় আর সত্যটা নিঃশব্দে একপাশে সরে যায়। আয়াতটি আমাদের বর্ণনা দিচ্ছে না। তবে নিজেকে মেপে দেখার একটা মাপকাঠি দিচ্ছে।"
+          },
+          {
+            "en": "Third, a caution drawn from al-Baghawi's gloss and the surah's own 86:9. Showing one thing while holding another is the plotter's method, and the Day secrets are tested leaves no room for it. The best answer a reader can give is to keep inside and outside the same: to accept the decisive word of 86:13 openly and in private alike, and to leave the plots of others to the One who has already said that He, too, plans.",
+            "bn": "তৃতীয়ত, বাগাভীর ব্যাখ্যা আর সূরার নিজের ৮৬:৯ আয়াত থেকে নেওয়া একটা সতর্কতা। ভেতরে এক জিনিস রেখে বাইরে আরেক জিনিস দেখানো চক্রান্তকারীর কৌশল। আর যেদিন গোপন বিষয় যাচাই হবে, সেদিন এই কৌশলের কোনো জায়গা থাকবে না। পাঠকের সবচেয়ে ভালো জবাব হলো ভেতর আর বাইরে এক রাখা। ৮৬:১৩ আয়াতের চূড়ান্ত বাণীকে প্রকাশ্যে আর গোপনে সমানভাবে মেনে নেওয়া। আর অন্যদের চক্রান্তের ভার ছেড়ে দেওয়া তাঁর হাতে, যিনি আগেই জানিয়ে দিয়েছেন, তিনিও কৌশল করছেন।"
+          }
+        ]
+      }
+    ]
   }
 });
