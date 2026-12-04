@@ -7391,6 +7391,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:107": {
+    "sections": [
+      {
+        "h": {
+          "en": "If the Oath Is Found Out",
+          "bn": "শপথ যদি ধরা পড়ে"
+        },
+        "p": [
+          {
+            "en": "5:106 ended with two executors held back after the prayer and made to swear that they would not sell their oath for any price nor conceal the testimony of Allah. This verse opens on the day that oath fails: fa-in 'uthira, then if it is stumbled upon. One oath is not trusted to settle a dispute for ever; a second stage waits for the moment it is exposed, and 5:108 names the purpose of it all. The silver cup told under 5:106 is the case it answers.",
+            "bn": "৫:১০৬ শেষ হয়েছিল এভাবে: নামাজের পর দুজন অসিয়তবাহককে আটকে রেখে কসম খাওয়ানো হলো যে তারা কোনো দামে নিজেদের শপথ বেচবে না, আল্লাহর সাক্ষ্যও গোপন করবে না। এ আয়াত শুরু হয় সেই দিনের কথা দিয়ে, যেদিন ওই শপথ ভেঙে পড়ে: ফা ইন উসিরা, যদি তা ধরা পড়ে যায়। একটিমাত্র কসমের হাতে বিবাদের চিরস্থায়ী মীমাংসা ছেড়ে দেওয়া হয়নি। কসম ফাঁস হলে কী হবে, তার জন্য আছে দ্বিতীয় ধাপ। আর গোটা ব্যবস্থার উদ্দেশ্য ৫:১০৮ জানিয়ে দেয়। ৫:১০৬-এর আলোচনায় রুপার পেয়ালার যে ঘটনা এসেছে, এ আয়াত তারই জবাব।"
+          },
+          {
+            "en": "The commentators knew this verse was hard. Al-Qurtubi reports that 'Umar (RA) called it the most knotted of the rulings in the surah, and that az-Zajjaj called the phrase min alladhina istahaqqa 'alayhimu l-awlayan the hardest grammatical analysis in the Qur'an. The broad meaning is still clear. The knot lies in how the words fit together and in what ruling they lay down, so no single explanation below should be read as the last word.",
+            "bn": "আয়াতটি যে কঠিন, তাফসীরকারেরা তা জানতেন। কুরতুবীর বর্ণনায় উমর (রাঃ) একে এ সূরার বিধানগুলোর মধ্যে সবচেয়ে জটিল বলেছেন। আর যাজ্জাজ বলেছেন, কুরআনে বাক্যগঠনের দিক থেকে সবচেয়ে কঠিন অংশ হলো মিনাল্লাযীনাস তাহাক্কা আলাইহিমুল আওলাইয়ান। তবু মোটা দাগে অর্থ পরিষ্কার। জট শুধু শব্দগুলো কীভাবে একে অন্যের সঙ্গে জুড়েছে আর তা থেকে কোন বিধান বের হয়, সেখানে। তাই নিচের কোনো একটি ব্যাখ্যাকেই শেষ কথা ভাবা ঠিক হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stumbled Upon, and Incurred",
+          "bn": "হোঁচটে খুঁজে পাওয়া গুনাহ"
+        },
+        "p": [
+          {
+            "en": "'Uthira is from the root of stumbling. At-Tabari explains fa-in 'uthira as if it is discovered or comes to light; the root means falling upon something, as a finger strikes against an object, and he quotes al-A'sha on a stumbling camel. The word came to mean coming upon anything that had been hidden. Al-Qurtubi gives the same root and points to 18:21, wa kadhalika a'tharna 'alayhim, thus We caused them to be found, said of sleepers whose place had been hidden from their searchers.",
+            "bn": "উসিরা শব্দের মূলে আছে হোঁচট খাওয়ার অর্থ। তাবারী ফা ইন উসিরা-র ব্যাখ্যা দেন: যদি জানা যায় বা প্রকাশ পেয়ে যায়। তাঁর মতে ধাতুটির আসল অর্থ কোনো কিছুর উপর গিয়ে পড়া, যেমন আঙুল কোনো জিনিসে ধাক্কা খায়। হোঁচট খাওয়া উটনীর বর্ণনায় তিনি কবি আ'শার একটি পঙক্তিও আনেন। পরে শব্দটি ব্যবহৃত হতে থাকে এমন যেকোনো কিছু হঠাৎ পেয়ে যাওয়ার অর্থে, যা আগে লুকানো ছিল। কুরতুবীও একই ধাতুর কথা বলেন এবং ১৮:২১ দেখান: ওয়া কাযালিকা আ'সারনা আলাইহিম, এভাবেই আমি তাদের সন্ধান জানিয়ে দিলাম। কথাটা সেই ঘুমন্তদের নিয়ে, যাদের খোঁজে লোকেরা ঘুরছিল অথচ তাদের জায়গা ছিল অজানা।"
+          },
+          {
+            "en": "Istahaqqa ithman: the two incurred a sin. At-Tabari says they incurred it through their oaths, once it appears that they lied when they swore they had not betrayed, exchanged or altered anything. Al-Qurtubi lists the ways: betrayal and taking what was not theirs, a false oath, or false testimony. He also relays from Abu 'Ali that ithm here names the thing taken, the cup itself, as property seized without right is called mazlimah, a wrong, because whoever takes it is a wrongdoer.",
+            "bn": "ইসতাহাক্কা ইসমান: তারা দুজন গুনাহের ভাগী হলো। তাবারী বলেন, এ গুনাহ তারা কামিয়েছে নিজেদের কসম দিয়ে। কসম খেয়ে তারা বলেছিল, কোনো খেয়ানত করিনি, কিছু বদলাইনি, কিছু পাল্টাইনি। পরে জানা গেল সে কসম মিথ্যা ছিল। কুরতুবী পথগুলো গুনে দেখান: খেয়ানত করে আর যা তাদের নয় তা নিয়ে, মিথ্যা কসম খেয়ে, কিংবা মিথ্যা সাক্ষ্য দিয়ে। তিনি আবু আলীর একটি মতও আনেন। এখানে ইসম বলতে বোঝানো হয়েছে নেওয়া জিনিসটাকেই, অর্থাৎ পেয়ালাটাকে। অন্যায়ভাবে কেড়ে নেওয়া সম্পদকে যেমন মাজলিমা বলা হয়, কারণ যে নেয় সে জালিম।"
+          },
+          {
+            "en": "Whose sin, though? Al-Qurtubi records a difference over the pronoun in annahuma, that the two of them. Sa'id ibn Jubayr took it to mean the two executors of 5:106, and Ibn 'Abbas (RA) took it to mean the two witnesses. At-Tabari and al-Baghawi speak of the two executors; as-Sa'di writes the two witnesses. Al-awlayan, the word that names their replacements, al-Baghawi explains as the dual of al-awla, the nearest. As-Sa'di: let the two be of the dead man's kin, the closest to him.",
+            "bn": "কিন্তু গুনাহটা কার? আন্নাহুমা, অর্থাৎ যে তারা দুজন, এই সর্বনাম নিয়ে কুরতুবী মতভেদ উল্লেখ করেন। সাঈদ ইবন জুবাইরের মতে এরা ৫:১০৬-এর সেই দুই অসিয়তবাহক। ইবন আব্বাস (রাঃ)-এর মতে এরা দুই সাক্ষী। তাবারী ও বাগাভী কথা বলেন দুই অসিয়তবাহক হিসেবে, সা'দী লেখেন দুই সাক্ষী। যারা তাদের জায়গায় দাঁড়াবে, তাদের নাম আল-আওলাইয়ান। বাগাভী বলেন, এটি আল-আওলা শব্দের দ্বিবচন, যার অর্থ সবচেয়ে নিকটজন। সা'দী বলেন: যে দুজন দাঁড়াবে, তারা হবে মৃতের আত্মীয়দের মধ্য থেকে, তার সবচেয়ে কাছের দুজন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Istahaqqa, Read Two Ways",
+          "bn": "ইসতাহাক্কা, দুই রকম পাঠ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports that the readers of the Hijaz, Iraq and Syria read istuhiqqa, passive, with a damma, and that 'Ali, Ubayy ibn Ka'b and al-Hasan al-Basri read istahaqqa, with a fath. Al-Baghawi notes that Hafs reads the fath, the printed text here. At-Tabari prefers the damma because the readers agree on it, yet calls the fath a reading whose soundness is not rejected. Ibn Kathir mentions a report in al-Hakim's Mustadrak on how the Prophet ﷺ read it; it reaches us only through that relay, so nothing is built on it here.",
+            "bn": "তাবারী জানান, হিজায, ইরাক ও শামের কারীরা পড়েছেন উসতুহিক্কা, পেশ দিয়ে, কর্মবাচ্যে। আর আলী, উবাই ইবন কা'ব ও হাসান বসরী পড়েছেন ইসতাহাক্কা, যবর দিয়ে। বাগাভী জানান, হাফস পড়েন যবর দিয়ে। এখানে ছাপা মুসহাফে সেটিই আছে। তাবারী পেশকেই অগ্রাধিকার দেন, কারণ কারীরা এতে একমত। তবু যবরের পাঠকে তিনি এমন পাঠ বলেন, যার বিশুদ্ধতা অস্বীকার করা যায় না। ইবন কাসীর আরও উল্লেখ করেন, হাকিমের মুসতাদরাকে নবী ﷺ কীভাবে পড়েছিলেন সে বিষয়ে একটি বর্ণনা আছে। বর্ণনাটি কেবল সে সূত্রেই পৌঁছেছে, তাই এখানে তার উপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "The last word divides too. At-Tabari says the generality of Kufan readers read al-awwalin, the first ones, in the plural; al-Baghawi names Hamza, Abu Bakr from 'Asim, and Ya'qub, and Ibn Kathir counts Ibn 'Abbas (RA) among those who read it so. At-Tabari objects that first is said only of what has a last after it, while the heirs' oaths come after the others. Al-Hasan is reported to have read al-awwalan. At-Tabari calls that reading isolated from the readers' consensus, and al-Qurtubi relays an-Nahhas judging it, with a dual variant from Ibn Sirin, a grammatical slip.",
+            "bn": "শেষ শব্দটি নিয়েও পাঠ ভিন্ন। তাবারী বলেন, কুফার অধিকাংশ কারী পড়েছেন আল-আউয়ালীন, অর্থাৎ প্রথম যারা, বহুবচনে। বাগাভী নাম দেন হামযা, আসিম থেকে আবু বকর এবং ইয়াকুবের। ইবন কাসীর ইবন আব্বাস (রাঃ)-কেও এ পাঠের লোকদের মধ্যে গণ্য করেন। তাবারীর আপত্তি হলো, প্রথম বলা হয় সেটাকেই যার পরে কোনো শেষ আছে। অথচ ওয়ারিশদের কসম তো আসে অন্যদের কসমের পরে। হাসান পড়েছেন আল-আউয়ালান, এমন বর্ণনাও আছে। তাবারী এ পাঠকে কারীদের ঐকমত্য থেকে বিচ্ছিন্ন বলেন। আর কুরতুবী নাহহাসের রায় আনেন: এটি এবং ইবন সীরীন থেকে বর্ণিত একটি দ্বিবচনের পাঠ, দুটিই ব্যাকরণের ভুল।"
+          },
+          {
+            "en": "The grammar the verse is famous for can be stated briefly. Ibn as-Sarri, whose view an-Nahhas counted among the best, took al-awlayan as standing in apposition to akharan, the two others, and the elided subject of the verb as the bequest. At-Tabari makes al-awlayan the subject of the passive verb itself, standing in for an elided word: those against whom the sin was incurred. Both he and al-Baghawi read 'ala as fi, among, and both cite 2:102 for it. The grammarians are left here where they stand.",
+            "bn": "যে ব্যাকরণের জন্য আয়াতটি বিখ্যাত, তা সংক্ষেপে বলা যায়। ইবনুস সাররীর মতকে নাহহাস সবচেয়ে ভালো মতগুলোর একটি বলেছেন। তাঁর মতে আল-আওলাইয়ান হলো আখারান, অর্থাৎ অন্য দুজনের সমার্থক বদল, আর ক্রিয়ার উহ্য কর্তা হলো অসিয়ত। তাবারী আল-আওলাইয়ানকে কর্মবাচ্য ক্রিয়ারই কর্তা ধরেন, যা একটি উহ্য শব্দের জায়গা নিয়েছে: যাদের বিরুদ্ধে গুনাহটা ঘটেছে। তিনি এবং বাগাভী দুজনেই আলা শব্দকে ফী, অর্থাৎ মধ্যে, অর্থে পড়েন এবং দুজনেই এর প্রমাণ হিসেবে ২:১০২ আনেন। ব্যাকরণবিদদের মতভেদ এখানে যেমন আছে তেমনই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Oath Changes Hands",
+          "bn": "কসম কেন হাতবদল হয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says the commentators differed over why the oath was laid on the two and then moved. One view, backed by a report from Ibn 'Abbas (RA), is that the two testified to a bequest Islamic law does not allow, such as the whole estate, or extra for one child. Yahya ibn Ya'mar says they had claimed the dead man left them part of his wealth. At-Tabari's own choice: the heirs accused them of embezzling property of a known amount, and the oath moved once that suspicion was confirmed, by a witness or by their own admission.",
+            "bn": "তাবারী বলেন, কসমের দায় কেন প্রথমে ওই দুজনের উপর পড়ল আর পরে সরে গেল, এ নিয়ে তাফসীরকারদের মত ভিন্ন। একটি মত, যার পক্ষে ইবন আব্বাস (রাঃ) থেকে বর্ণনা আছে, বলে: তারা দুজন এমন অসিয়তের সাক্ষ্য দিয়েছিল যা ইসলামী বিধানে চলে না। যেমন গোটা সম্পদের অসিয়ত, কিংবা একটি সন্তানকে বাড়তি দেওয়ার অসিয়ত। ইয়াহইয়া ইবন ইয়া'মার বলেন, তারা দাবি করেছিল মৃত ব্যক্তি তার সম্পদের একটা অংশ তাদের দিয়ে গেছে। তাবারীর নিজের পছন্দ হলো, ওয়ারিশরা তাদের বিরুদ্ধে নির্দিষ্ট পরিমাণ সম্পদ আত্মসাতের অভিযোগ এনেছিল। সন্দেহটা যখন পাকা হলো, কারও সাক্ষ্যে বা তাদের নিজেদের স্বীকারোক্তিতে, তখন কসমের দায় গেল ওয়ারিশদের কাছে।"
+          },
+          {
+            "en": "Al-Baghawi's reason: the oath passed to the heirs because the executors claimed they had bought the cup. An executor who takes something from the estate and says it was left to him faces the heir's oath if the heir denies it, as one who admits goods are another's and then claims to have bought them leaves the other to swear he never sold. Ma'arif al-Qur'an agrees: the trustees had become claimants without witnesses. Ibn Kathir likens the heirs' oath to qasama, where a slain man's kin swear when suspicion points to the killer.",
+            "bn": "বাগাভীর দেওয়া কারণ: কসম ওয়ারিশদের কাছে গেল, কারণ দুই অসিয়তবাহক দাবি করেছিল পেয়ালাটা তারা কিনে নিয়েছে। অসিয়তবাহক যদি পরিত্যক্ত সম্পদ থেকে কিছু নিয়ে বলে যে এটা তাকে দিয়ে যাওয়া হয়েছে, আর ওয়ারিশ তা অস্বীকার করে, তাহলে কসম খাবে ওয়ারিশ। ঠিক যেমন কেউ মেনে নিল জিনিসটা অন্যের, তারপর দাবি করল সে তা কিনেছে, তখন অপরজন কসম খাবে যে সে বিক্রি করেনি। মাআরিফুল কুরআনও একই কথা বলে: আমানতদাররা তখন নিজেরাই সাক্ষীহীন দাবিদার। ইবন কাসীর ওয়ারিশদের এ কসমকে কাসামার সঙ্গে তুলনা করেন, যেখানে হত্যাকারীর দিকে সন্দেহ গেলে নিহতের আত্মীয়রা কসম খায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heirs Who Swear Back",
+          "bn": "ওয়ারিশদের পাল্টা কসম"
+        },
+        "p": [
+          {
+            "en": "Who are the two others? Most of what was read for this verse says: the heirs. At-Tabari and Ibn Kathir carry from Ibn 'Abbas (RA), through 'Ali ibn Abi Talhah, that two of the kin swear the two disbelievers' testimony is void and that they have not transgressed. Mujahid, in at-Tabari, says that if a stain of suspicion appears, the two nearest heirs swear and annul the first oaths. Shurayh and Qatadah, also in at-Tabari, read it otherwise: two other Muslims, or two more just men, whose testimony overrides.",
+            "bn": "অন্য দুজন তাহলে কারা? এ আয়াতের জন্য যা পড়া হয়েছে, তার বেশিরভাগ বলে: ওয়ারিশরা। তাবারী ও ইবন কাসীর আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন: মৃতের আত্মীয়দের দুজন কসম খাবে যে দুই কাফিরের সাক্ষ্য বাতিল, আর তারা নিজেরা সীমা লঙ্ঘন করেনি। তাবারীর বর্ণনায় মুজাহিদ বলেন, সন্দেহের কোনো দাগ দেখা দিলে দুই নিকটতম ওয়ারিশ কসম খাবে এবং প্রথম কসম বাতিল করবে। তাবারীতেই শুরাইহ ও কাতাদা ভিন্নভাবে পড়েন: অন্য দুজন মুসলিম, কিংবা আরও ন্যায়পরায়ণ দুজন, যাদের সাক্ষ্য আগেরটাকে ছাপিয়ে যাবে।"
+          },
+          {
+            "en": "At-Tabari also carries, through 'Ata', that Ibn 'Abbas (RA) read al-awwalin and asked: what if the two nearest were children, how would they stand in their place? At-Tabari takes this to mean Ibn 'Abbas (RA) leaned towards the view of Shurayh and Qatadah. He answers it from the agreement of the scholars that Allah has laid no oath on a witness for testimony he gives, so the ones who swear here must be the heirs as claimants. This article states both and chooses neither.",
+            "bn": "আতার সূত্রে তাবারী আরও আনেন, ইবন আব্বাস (রাঃ) আল-আউয়ালীন পড়তেন এবং প্রশ্ন করতেন: নিকটতম দুজন যদি শিশু হয়, তারা কীভাবে ওদের জায়গায় দাঁড়াবে? তাবারী এ থেকে বোঝেন, ইবন আব্বাস (রাঃ) শুরাইহ ও কাতাদার মতের দিকে ঝুঁকেছিলেন। তিনি এর জবাব দেন আলেমদের ঐকমত্য দিয়ে: সাক্ষী যে সাক্ষ্য দেয়, তার জন্য আল্লাহ তার উপর কোনো কসম চাপাননি। কাজেই এখানে যারা কসম খায়, তারা দাবিদার ওয়ারিশ। এ লেখা দুটোই তুলে ধরে, কোনোটিকে বেছে নেয় না।"
+          },
+          {
+            "en": "That is why la-shahadatuna ahaqqu min shahadatihima, our testimony is truer than theirs, is read as an oath. At-Tabari, al-Baghawi and al-Qurtubi all say shahadah here means yamin, a sworn word, citing 24:6, where a husband's four testimonies by Allah are oaths. At-Tabari carries that sense back to shahadatu baynikum in 5:106. Wa ma'tadayna, he says, means we have not passed beyond the truth in our oaths; the wrongdoers are those who take what is not theirs and cut off people's wealth with false oaths.",
+            "bn": "এ কারণেই লাশাহাদাতুনা আহাক্কু মিন শাহাদাতিহিমা, আমাদের সাক্ষ্য ওদের সাক্ষ্যের চেয়ে বেশি সত্য, কথাটিকে কসম হিসেবে পড়া হয়। তাবারী, বাগাভী ও কুরতুবী তিনজনই বলেন, এখানে শাহাদা মানে ইয়ামীন, অর্থাৎ কসম। প্রমাণ হিসেবে তাঁরা আনেন ২৪:৬, যেখানে আল্লাহর নামে স্বামীর চারটি সাক্ষ্য আসলে কসম। তাবারী এ অর্থ ৫:১০৬-এর শাহাদাতু বাইনিকুম পর্যন্ত টেনে নেন। তাঁর মতে ওয়ামা'তাদাইনা মানে, কসমে আমরা সত্যের সীমা পেরোইনি। আর জালিম তারা, যারা নিজের নয় এমন জিনিস নেয় এবং মিথ্যা কসমে মানুষের সম্পদ কেটে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cup Found in Makkah",
+          "bn": "মক্কায় মিলল পেয়ালা"
+        },
+        "p": [
+          {
+            "en": "Bukhari 2780 (translated): from Ibn 'Abbas (RA): A man of Banu Sahm went out with Tamim ad-Dari and 'Adi ibn Badda', and the Sahmi died in a land with no Muslim. When they brought back his estate, a gold-inlaid silver cup was missing, and the Messenger of Allah ﷺ made them swear. Then the cup was found in Makkah, and they said: we bought it from Tamim and 'Adi. Two men of his kin stood and swore: our testimony is truer than their testimony, and the cup is their companion's. He said: about them came down: O you who believe, testimony among you when death comes to one of you.",
+            "bn": "সহীহ বুখারী (২৭৮০) ইবন আব্বাস (রাঃ) থেকে বর্ণনা করে: বনু সাহমের এক লোক তামীম আদ-দারী ও আদী ইবন বাদ্দার সঙ্গে সফরে বের হলো। সাহমী লোকটি মারা গেল এমন এলাকায়, যেখানে কোনো মুসলিম ছিল না। তারা দুজন তার রেখে যাওয়া মাল নিয়ে ফিরলে দেখা গেল সোনার কারুকাজ করা রুপার একটি পেয়ালা নেই। রাসূলুল্লাহ ﷺ তাদের দুজনকে কসম খাওয়ালেন। পরে পেয়ালাটি পাওয়া গেল মক্কায়। তারা বলল, আমরা এটা তামীম ও আদীর কাছ থেকে কিনেছি। তখন মৃতের আত্মীয়দের মধ্য থেকে দুজন দাঁড়িয়ে কসম খেল: আমাদের সাক্ষ্য ওদের সাক্ষ্যের চেয়ে বেশি সত্য, আর পেয়ালাটা তাদের লোকেরই। তিনি বলেন, তাদের ব্যাপারেই নাযিল হয়: হে ঈমানদারগণ, তোমাদের কারও মৃত্যু উপস্থিত হলে তোমাদের মধ্যে সাক্ষ্য।"
+          },
+          {
+            "en": "Ibn Kathir gives the same report through at-Tirmidhi and Abu Dawud, with at-Tirmidhi's own verdict: hasan gharib. He also relays at-Tirmidhi on a longer telling in Tamim's own voice through Abu n-Nadr: gharib, its chain not sahih, since at-Tirmidhi took Abu n-Nadr to be al-Kalbi, whom the hadith scholars abandoned. Ibn Kathir adds that several Followers told the story without naming a Companion, among them 'Ikrimah, Ibn Sirin, Qatadah, Mujahid, al-Hasan and ad-Dahhak, a sign to him that it was well known early.",
+            "bn": "ইবন কাসীর একই বর্ণনা আনেন তিরমিযী ও আবু দাউদের সূত্রে, সঙ্গে তিরমিযীর নিজের রায়: হাসান গারীব। তামীমের নিজের মুখে বলা আরও লম্বা একটি বর্ণনা এসেছে আবুন নাদরের সূত্রে। তার ব্যাপারে তিনি তিরমিযীর কথা আনেন: গারীব, এর সনদ সহীহ নয়। কারণ তিরমিযীর মতে এই আবুন নাদর হলেন কালবী, যাকে হাদীসবিশারদরা পরিত্যাগ করেছেন। ইবন কাসীর আরও বলেন, তাবিঈদের কয়েকজন কোনো সাহাবীর নাম ছাড়াই ঘটনাটি বলেছেন, যেমন ইকরিমা, ইবন সীরীন, কাতাদা, মুজাহিদ, হাসান ও দাহহাক। তাঁর চোখে এটা প্রমাণ করে যে শুরুর যুগেই ঘটনাটি সুপরিচিত ছিল।"
+          },
+          {
+            "en": "The story's last word belongs to Tamim (RA). Al-Baghawi reports that after accepting Islam he used to say: Allah and His Messenger spoke the truth, I took the vessel, and I repent to Allah and seek His forgiveness; at-Tabari carries the first part in a report from 'Ikrimah and others. The two executors were Christians at the time. The verse condemns a false oath and a betrayed trust, not anyone's religion, and it licenses nothing against any living person or community.",
+            "bn": "ঘটনার শেষ কথাটা তামীম (রাঃ)-এর। বাগাভী জানান, ইসলাম গ্রহণের পর তিনি বলতেন: আল্লাহ ও তাঁর রাসূল সত্য বলেছেন, পাত্রটি আমিই নিয়েছিলাম, আমি আল্লাহর কাছে তওবা করছি আর তাঁর মাগফিরাত চাইছি। ইকরিমা ও অন্যদের বর্ণনায় তাবারীও এর প্রথম অংশটুকু এনেছেন। অসিয়তবাহক দুজন তখন খ্রিস্টান ছিলেন। আয়াতটি নিন্দা করে মিথ্যা কসম আর আমানতের খেয়ানতকে, কারও ধর্মকে নয়। আর আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still in Force, or Lifted",
+          "bn": "বিধান বহাল, না রহিত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir relays from at-Tabari a report of ash-Sha'bi: a Muslim was dying at Daquqa and found no Muslim to witness his bequest, so he called two men of the People of the Book. They came to Kufa and to Abu Musa al-Ash'ari (RA), who said this had not happened since the time of the Prophet ﷺ. He made them swear after 'Asr that they had not betrayed, lied, exchanged, concealed or altered anything, and then let their testimony stand. Ibn Kathir calls both chains to ash-Sha'bi sahih.",
+            "bn": "ইবন কাসীর তাবারী থেকে শা'বীর একটি বর্ণনা আনেন। দাকূকা নামের জায়গায় এক মুসলিমের মৃত্যু ঘনিয়ে এল। অসিয়তের সাক্ষী রাখার মতো কোনো মুসলিম তিনি পেলেন না, তাই আহলে কিতাবের দুজনকে সাক্ষী করলেন। তারা কুফায় এসে আবু মূসা আশআরী (রাঃ)-এর কাছে পৌঁছাল। তিনি বললেন, নবী ﷺ-এর যুগের পর এমন ঘটনা আর ঘটেনি। আসরের পর তিনি তাদের কসম খাওয়ালেন যে তারা খেয়ানত করেনি, মিথ্যা বলেনি, কিছু বদলায়নি, গোপন করেনি, পাল্টায়নি। তারপর তাদের সাক্ষ্য বহাল রাখলেন। ইবন কাসীর শা'বী পর্যন্ত দুটি সনদকেই সহীহ বলেন।"
+          },
+          {
+            "en": "From this Ibn Kathir argues that Abu Musa meant the case of Tamim and 'Adi; since Tamim's Islam is placed in the ninth year after the Hijrah, the ruling came late, and whoever claims it was abrogated needs decisive proof. Several of the Followers and early scholars applied it, he adds, and it is Imam Ahmad's position. Ma'arif al-Qur'an reports the other side: non-Muslim testimony in Muslims' affairs was later abrogated by 2:282, while their testimony about each other stands, a ruling it traces to Imam Abu Hanifah. The article settles neither.",
+            "bn": "এ থেকে ইবন কাসীর যুক্তি দেন, আবু মূসা (রাঃ) তামীম ও আদীর ঘটনার কথাই বুঝিয়েছেন। তামীমের ইসলাম গ্রহণ ধরা হয় হিজরতের নবম বছরে। কাজেই বিধানটি এসেছে শেষের দিকে, আর যে বলে এটা রহিত হয়েছে, তাকে অকাট্য প্রমাণ দেখাতে হবে। তিনি আরও বলেন, তাবিঈ ও পূর্বসূরিদের কয়েকজন এটি কার্যকর করেছেন, আর এটি ইমাম আহমাদের মত। মাআরিফুল কুরআন অন্য পক্ষের কথা বলে: মুসলিমদের বিষয়ে অমুসলিমদের সাক্ষ্য পরে ২:২৮২ দ্বারা রহিত হয়েছে, তবে তাদের নিজেদের মধ্যে পরস্পরের সাক্ষ্য বহাল আছে। এ মত সে ইমাম আবু হানীফার দিকে সম্পর্কিত করে। এ লেখা দুই মতের কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ceiling for the Wronged",
+          "bn": "মজলুমেরও আছে সীমা"
+        },
+        "p": [
+          {
+            "en": "The heirs' oath has two halves. Our testimony is truer than theirs is a claim. Wa ma'tadayna, and we have not overstepped, is a limit placed on the claimants themselves. They hold the cup as proof, and still they must swear they have taken nothing beyond their right. The Muyassar spells it out: if we overstep and testify to what is not true, we are among the wrongdoers who cross Allah's limits. The verse guards the accused and the accuser alike.",
+            "bn": "ওয়ারিশদের কসমের দুটি অংশ। আমাদের সাক্ষ্য ওদের চেয়ে বেশি সত্য, এটা একটা দাবি। ওয়ামা'তাদাইনা, আমরা সীমা ছাড়াইনি, এটা দাবিদারদের নিজেদের উপরই বেঁধে দেওয়া সীমা। প্রমাণ হিসেবে পেয়ালাটা তাদের হাতে, তবুও তাদের কসম খেতে হয় যে নিজের হকের বাইরে তারা কিছু নেয়নি। মুয়াসসার কথাটা খুলে বলে: আমরা যদি সীমা ছাড়াই আর অসত্যের সাক্ষ্য দিই, তবে আমরা সেই জালিমদের দলে, যারা আল্লাহর সীমা লঙ্ঘন করে। আয়াতটি অভিযুক্ত আর অভিযোগকারী, দুজনকেই সমানভাবে আগলে রাখে।"
+          },
+          {
+            "en": "5:108 names the aim: that people give testimony as it truly is, or fear that oaths will be turned back after theirs. 5:109 then moves to the Day Allah gathers the messengers, an assembly where nothing waits to be stumbled upon, because nothing was ever hidden from Him. For a reader the questions are close at hand. What do I hold that belongs to someone else? Would my records spare my heirs a quarrel? And when I am owed, do I ask for my right, or a little more?",
+            "bn": "৫:১০৮ উদ্দেশ্যটা জানিয়ে দেয়: মানুষ যেন সাক্ষ্য দেয় ঠিক যেমন তা আছে, নয়তো অন্তত এ ভয় পায় যে তাদের কসমের পর অন্যের কসম দিয়ে তা ফিরিয়ে দেওয়া হবে। এরপর ৫:১০৯ চলে যায় সেই দিনের কথায়, যেদিন আল্লাহ রাসূলদের একত্র করবেন। সে সমাবেশে হঠাৎ খুঁজে পাওয়ার মতো কিছু বাকি থাকবে না, কারণ তাঁর কাছে কিছুই কখনো লুকানো ছিল না। পাঠকের জন্য প্রশ্নগুলো হাতের কাছেই। অন্যের এমন কী আমার কাছে আছে? আমার লেখা হিসাব কি ওয়ারিশদের ঝগড়া থেকে বাঁচাবে? আর কেউ আমার কাছে ঋণী হলে আমি কি নিজের হকটুকু চাই, নাকি একটু বেশি?"
+          }
+        ]
+      }
+    ]
+  },
   "5:110": {
     "sections": [
       {

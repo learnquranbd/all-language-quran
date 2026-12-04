@@ -43161,6 +43161,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Picture the edge of the Fire now, while the picture can still change your deeds; all three things they beg for there are within your reach today.",
     "lessonBn": "আগুনের কিনারার ছবিটা এখনই ভাবুন, যখন সে ছবি আপনার আমল বদলাতে পারে; সেখানে তারা যে তিনটি জিনিস চাইবে, তার সবই আজ আপনার নাগালে।"
+  },
+  "5:107": {
+    "reflectionEn": "Two men swore after the prayer that nothing was missing, and the matter seemed closed. Then a silver cup turned up where it should not have been. This verse is about that moment. When a sworn word is found out, the oath passes to the family that was wronged, and two of them swear in turn that their word is truer and that they have not overstepped. Notice that second promise. Even the wronged must swear not to take more than is theirs. An oath closes a matter only for a while; what was hidden can still be stumbled upon. Do I treat a closed case as a safe one? And when I am owed, do I ask for my right, or for a little more?",
+    "reflectionBn": "নামাজের পর দুজন মানুষ শপথ করে বলল, কিছুই খোয়া যায়নি। মনে হলো ব্যাপারটা মিটে গেছে। তারপর রুপার একটা পেয়ালা বেরিয়ে এল এমন জায়গা থেকে, যেখানে তার থাকার কথা নয়। এ আয়াত সেই মুহূর্তের কথা বলে। শপথ করে বলা কথা মিথ্যা ধরা পড়লে শপথের অধিকার চলে যায় ক্ষতিগ্রস্ত পরিবারের হাতে। তাদের দুজন পাল্টা শপথ করে: আমাদের কথাই বেশি সত্য, আর আমরা সীমা ছাড়াইনি। দ্বিতীয় অঙ্গীকারটা খেয়াল করুন। যার হক মারা গেছে, তাকেও কসম খেতে হয় যে সে নিজের পাওনার বেশি নেবে না। শপথ একটা বিষয়কে কিছুদিনের জন্য চাপা দিতে পারে মাত্র। যা লুকানো ছিল, তা একদিন হোঁচট খাওয়ার মতো সামনে এসে পড়তে পারে। কোনো বিষয় মিটে গেছে বলেই কি আমি তাকে নিরাপদ ভাবি? আর কেউ আমার কাছে ঋণী হলে আমি কি নিজের হকটুকু চাই, নাকি তার চেয়ে একটু বেশি?",
+    "pointsEn": [
+      "Is there something I once denied with an oath, or with a confident word, that I would not want found today?",
+      "When I have been wronged and the facts finally turn my way, do I take back what is mine and stop there?",
+      "Do I let a matter feel finished just because nobody has found it out yet?",
+      "If I died on a journey tomorrow, would my records spare my family a quarrel over what I carried and what I owed?",
+      "When I give my word about money, do I remember whose right that word is carrying?"
+    ],
+    "pointsBn": [
+      "এমন কিছু কি আছে, যা আমি একদিন কসম খেয়ে বা জোর গলায় অস্বীকার করেছিলাম, অথচ আজ তা ধরা পড়ুক আমি চাই না?",
+      "আমার উপর অন্যায় হওয়ার পর শেষে যখন ঘটনা আমার পক্ষে যায়, আমি কি শুধু নিজের পাওনাটুকু ফিরিয়ে নিয়েই থামি?",
+      "কেউ এখনো টের পায়নি বলেই কি আমি কোনো বিষয়কে চুকে-বুকে যাওয়া মনে করি?",
+      "কাল যদি সফরে আমার মৃত্যু হয়, আমার কাছে কী ছিল আর আমি কার কাছে কী ঋণী, আমার লেখা হিসাব কি পরিবারকে সে ঝগড়া থেকে বাঁচাবে?",
+      "টাকাপয়সার ব্যাপারে কথা দেওয়ার সময় কি আমার মনে থাকে, সে কথার সঙ্গে কার হক জড়িয়ে আছে?"
+    ],
+    "lessonEn": "A false oath can still be found out, and then the wronged may swear; but even they must swear that they have taken nothing beyond their right.",
+    "lessonBn": "মিথ্যা শপথও একদিন ধরা পড়তে পারে, তখন ক্ষতিগ্রস্তরা শপথ করার সুযোগ পায়; তবে তাদেরও শপথ করতে হয় যে নিজের হকের বাইরে তারা কিছুই নেয়নি।"
   }
 };
 
