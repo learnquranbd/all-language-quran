@@ -455,6 +455,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "77:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Lights to the Vault",
+          "bn": "আলো থেকে আকাশের গম্বুজে"
+        },
+        "p": [
+          {
+            "en": "Wa-idha as-sama'u furijat: and when the sky is split open. Three Arabic words, joined by wa, and, to the verse before. Ma'arif al-Qur'an, which counts the events of this passage in order, names it in a single line: the second event to occur is the splitting of the sky. The first was the stars in 77:8, which has its own entry. Here it is enough to recall what Ma'arif says follows from that first sign: the entire world will be plunged into absolute darkness. The second sign arrives into that darkness.",
+            "bn": "ওয়া ইযাস সামাউ ফুরিজাত: আর যখন আকাশ বিদীর্ণ করা হবে। আরবিতে তিনটি শব্দ, আগের আয়াতের সঙ্গে ওয়া, অর্থাৎ 'আর' দিয়ে জোড়া। মাআরিফুল কুরআন এ অংশের ঘটনাগুলো ক্রম ধরে গোনে, আর এটিকে এক লাইনে চিনিয়ে দেয়: দ্বিতীয় যে ঘটনা ঘটবে, তা আকাশ বিদীর্ণ হওয়া। প্রথমটি ছিল ৭৭:৮ আয়াতের তারাগুলো, যার আলোচনা আলাদা জায়গায় আছে। এখানে শুধু মনে রাখা দরকার, প্রথম আলামতের পর কী হবে বলে মাআরিফ জানায়: গোটা দুনিয়া ডুবে যাবে নিকষ অন্ধকারে। দ্বিতীয় আলামতটি আসে সেই অন্ধকারের ভেতরে।"
+          },
+          {
+            "en": "The step from the first sign to the second is a step from what the sky holds to the sky itself. Stars are lights set in it; when they go out, the vault is dark but still standing. In this verse the vault is what gives way. None of the commentators consulted draws that contrast in words, so it is offered here as a reading of the order, not as anyone's comment. The order itself is the Qur'an's, and in it the listener watches the frame of the world come apart one piece at a time.",
+            "bn": "প্রথম আলামত থেকে দ্বিতীয়টিতে যাওয়া মানে আকাশে যা আছে তা থেকে খোদ আকাশে পৌঁছানো। তারা হলো আকাশে বসানো আলো। সেগুলো নিভে গেলে আকাশ অন্ধকার হয়, কিন্তু দাঁড়িয়েই থাকে। এ আয়াতে ভেঙে পড়ছে খোদ আকাশটাই। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এই তুলনা মুখে বলেনি। তাই এটা এখানে ক্রমটা পড়ার একটা উপায় হিসেবে রাখা হলো, কারও মন্তব্য হিসেবে নয়। তবে ক্রমটা কুরআনেরই। সেই ক্রম ধরে শ্রোতা দেখতে থাকেন, দুনিয়ার কাঠামো একটা একটা করে খুলে পড়ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Split and Cracked Through",
+          "bn": "চিরে যাওয়া, ফেটে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's whole comment on the verse is one sentence. He quotes it and says: yaqulu, wa-idha as-sama'u shuqqiqat wa-suddi'at, He is saying, and when the sky is split and cracked. Two verbs stand where the verse has one. The first, shuqqiqat, is from the root sh-q-q, to split. The second, suddi'at, is from s-d-', the root of a crack or fissure. He does not add a word on how or why, and he cites no one. For him the meaning of furijat is settled by restating it.",
+            "bn": "এ আয়াতে তাবারীর পুরো ব্যাখ্যা একটিমাত্র বাক্য। আয়াতটি উদ্ধৃত করে তিনি বলেন: ইয়াকূলু, ওয়া ইযাস সামাউ শুক্কিকাত ওয়া সুদ্দিআত। অর্থাৎ আল্লাহ বলছেন, আর যখন আকাশ চিরে দেওয়া হবে আর ফাটিয়ে দেওয়া হবে। আয়াতে ক্রিয়া একটি, তিনি দিলেন দুটি। প্রথমটি শুক্কিকাত, শ-ক-ক ধাতু থেকে, যার অর্থ চিরে ফেলা। দ্বিতীয়টি সুদ্দিআত, স-দ-আ ধাতু থেকে, যা দিয়ে ফাটল বা চিড় বোঝায়। কীভাবে বা কেন, সে বিষয়ে তিনি একটা শব্দও যোগ করেননি, কারও উদ্ধৃতিও দেননি। তাঁর কাছে ফুরিজাতের অর্থ পরিষ্কার, নতুন শব্দে বলে দিলেই যথেষ্ট।"
+          },
+          {
+            "en": "Al-Baghawi is shorter still. After the verse he writes a single word, shuqqat, it was split. The Muyassar, which paraphrases 77:8 to 77:15 as one passage, gives the sky one verb in its run of events: wa-idha as-sama'u tasadda'at, and when the sky is cracked apart. That verb shares its root, s-d-', with at-Tabari's second word. So the three shortest texts on this verse use between them only two roots, one for splitting and one for cracking, and they agree on what is said.",
+            "bn": "বাগাভী আরও সংক্ষিপ্ত। আয়াতের পরে তিনি লেখেন একটিমাত্র শব্দ: শুক্কাত, চিরে দেওয়া হলো। মুয়াসসার ৭৭:৮ থেকে ৭৭:১৫ পর্যন্ত অংশটিকে এক টানে নিজের ভাষায় বলে, আর ঘটনার সেই সারিতে আকাশের জন্য রাখে একটি ক্রিয়া: ওয়া ইযাস সামাউ তাসাদ্দাআত, আর যখন আকাশ ফেটে চৌচির হবে। এ ক্রিয়ার ধাতু স-দ-আ, তাবারীর দ্বিতীয় শব্দেরও তা-ই। ফলে এ আয়াতের সবচেয়ে ছোট তিনটি ব্যাখ্যা মিলে মাত্র দুটি ধাতু ব্যবহার করে: একটি চিরে যাওয়ার, অন্যটি ফেটে যাওয়ার। আর কী বলা হচ্ছে, সে নিয়ে তিনটিই একমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sky Made Into Gateways",
+          "bn": "দরজায় দরজায় খোলা আকাশ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi puts a different verb first. Furijat, he says, means futihat wa-shuqqat, it was opened and split. Then he gives a verse of the same kind, introducing it with wa-minhu, and from this is: wa-futihati as-sama'u fa-kanat abwaba, and the sky is opened and becomes gateways. That is 78:19, the next surah in the mushaf. His first gloss, futihat, is the very verb that verse uses. He sets the two verses side by side and leaves it there, without a further word.",
+            "bn": "কুরতুবী প্রথমে রাখেন ভিন্ন একটি ক্রিয়া। তাঁর মতে ফুরিজাত মানে ফুতিহাত ওয়া শুক্কাত, খুলে দেওয়া হলো আর চিরে দেওয়া হলো। তারপর ওয়া মিনহু, অর্থাৎ 'এ রকমই হলো', বলে তিনি একই ধরনের আরেকটি আয়াত আনেন: ওয়া ফুতিহাতিস সামাউ ফাকানাত আবওয়াবা, আকাশ খুলে দেওয়া হবে আর তা হয়ে যাবে অনেক দরজা। আয়াতটি ৭৮:১৯, মুসহাফে ঠিক পরের সূরায়। তাঁর প্রথম ব্যাখ্যার শব্দ ফুতিহাত হুবহু সেই আয়াতেরই ক্রিয়া। দুই আয়াত পাশাপাশি রেখে তিনি থেমে যান, আর কিছু যোগ করেন না।"
+          },
+          {
+            "en": "His pairing adds a second picture to the first. Split and cracked describe damage, a whole broken into pieces. Opened and made into gateways describe passage, a closed surface now holding openings. Al-Qurtubi does not choose between them; his gloss joins them with a single wa, and. This article does not set them against each other either. They are not two readings in dispute, only two sides of one event: the sky that stood closed above every head is, on that Day, opened into gateways.",
+            "bn": "তাঁর এই জোড়া প্রথম ছবির পাশে আরেকটা ছবি যোগ করে। চিরে যাওয়া আর ফেটে যাওয়া বোঝায় ক্ষতি, আস্ত জিনিস টুকরো টুকরো হয়ে যাওয়া। খুলে যাওয়া আর দরজা হয়ে যাওয়া বোঝায় চলাচলের পথ, বন্ধ পর্দায় অনেক মুখ খুলে যাওয়া। কুরতুবী দুটোর একটিকে বেছে নেন না। তাঁর ব্যাখ্যায় দুটোই একটি 'ওয়া', মানে 'আর' দিয়ে জোড়া। এ লেখাও দুটোকে মুখোমুখি দাঁড় করায় না। এ দুটি পরস্পরবিরোধী মত নয়, একই ঘটনার দুই দিক। প্রতিটি মাথার ওপর যে আকাশ বন্ধ হয়ে ছিল, সেদিন তা খুলে গিয়ে হয়ে যাবে অনেক দরজা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sagging Sides, Weakened Edges",
+          "bn": "ঝুলে পড়া পাশ, দুর্বল কিনারা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the fullest picture, and he gives it in four short clauses: infatarat, wa-nshaqqat, wa-tadallat arja'uha, wa-wahat atrafuha. It broke apart, and it split, and its sides hung down, and its edges grew weak. The abridged English rendering of his work keeps all four: it is cleft asunder, becomes split, its sides fall and its edges become weak. He cites nobody for this, and it is the only comment on 77:9 in his tafsir. The next line already turns to the mountains of 77:10.",
+            "bn": "সবচেয়ে পূর্ণ ছবিটা দেন ইবন কাসীর, আর দেন চারটি ছোট বাক্যাংশে: ইনফাতারাত, ওয়ানশাক্কাত, ওয়া তাদাল্লাত আরজাউহা, ওয়া ওয়াহাত আতরাফুহা। আকাশ ফেটে গেল, চিরে গেল, তার পাশগুলো নিচে ঝুলে পড়ল, আর তার কিনারাগুলো দুর্বল হয়ে গেল। তাঁর গ্রন্থের সংক্ষিপ্ত ইংরেজি রূপেও চারটিই আছে: আকাশ বিদীর্ণ হয়, চিরে যায়, তার পাশগুলো খসে পড়ে আর কিনারাগুলো দুর্বল হয়ে যায়। এর জন্য তিনি কারও উদ্ধৃতি দেননি। ৭৭:৯ আয়াতে তাঁর তাফসীরে এটুকুই আছে। পরের লাইনেই তিনি চলে যান ৭৭:১০ আয়াতের পাহাড়গুলোর কথায়।"
+          },
+          {
+            "en": "The four clauses move in a direction. The first two name a break, a line running through the whole. The last two name what happens to the structure once it is broken: the sides no longer hold their place and droop downward, and the edges lose their strength. At-Tabari and al-Baghawi describe the moment of splitting; Ibn Kathir also describes what the sky looks like after it. The result is not a sky that vanishes cleanly, but a sky that is torn, slackened and weakened, still there and no longer whole.",
+            "bn": "চারটি বাক্যাংশ একটা দিকে এগোয়। প্রথম দুটি বলে ভাঙনের কথা, গোটা জিনিসের ভেতর দিয়ে চলে যাওয়া একটা চিড়। শেষ দুটি বলে, ভাঙার পর কাঠামোটার কী হয়। পাশগুলো আর নিজের জায়গায় টিকে থাকে না, নিচের দিকে ঝুলে পড়ে। কিনারাগুলো শক্তি হারায়। তাবারী আর বাগাভী বর্ণনা করেন চিরে যাওয়ার মুহূর্তটুকু। ইবন কাসীর তার পরের চেহারাটাও এঁকে দেন। ফলে যে আকাশ চোখে ভাসে, তা নিখুঁতভাবে উধাও হয়ে যাওয়া আকাশ নয়। তা ছেঁড়া, ঢিলে আর দুর্বল এক আকাশ, এখনো আছে, কিন্তু আর আস্ত নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Verbs Heard in Other Surahs",
+          "bn": "অন্য সূরায় শোনা ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir does not cite any parallel verse for 77:9, so what follows is this article's observation, not his. His first two verbs are the verbs that open two later surahs. Surah 82 begins idha as-sama'u nfatarat, when the sky breaks apart, at 82:1. Surah 84 begins idha as-sama'u nshaqqat, when the sky is split, at 84:1. Both have the same shape as 77:9: idha, when, then the sky, then a single verb. In glossing furijat, Ibn Kathir reaches for exactly those two words.",
+            "bn": "৭৭:৯ আয়াতের জন্য ইবন কাসীর কোনো সমার্থক আয়াত উল্লেখ করেননি। তাই নিচের কথাটা এ লেখার নিজের পর্যবেক্ষণ, তাঁর নয়। তাঁর প্রথম দুটি ক্রিয়াই পরের দুটি সূরার শুরুর ক্রিয়া। সূরা ৮২ শুরু হয় ৮২:১ আয়াত দিয়ে: ইযাস সামাউন ফাতারাত, যখন আকাশ ফেটে যাবে। সূরা ৮৪ শুরু হয় ৮৪:১ আয়াত দিয়ে: ইযাস সামাউন শাক্কাত, যখন আকাশ চিরে যাবে। দুটিরই গড়ন ৭৭:৯ আয়াতের মতো: প্রথমে ইযা, অর্থাৎ যখন, তারপর আকাশ, তারপর একটিমাত্র ক্রিয়া। ফুরিজাতের ব্যাখ্যা দিতে গিয়ে ইবন কাসীর হাত বাড়ান ঠিক এই দুটি শব্দের দিকেই।"
+          },
+          {
+            "en": "His last two clauses have a neighbour too. In 69:16 the sky is split and on that Day it is wahiya, frail; in 69:17 the angels stand 'ala arja'iha, at its edges. Ibn Kathir's wahat, grew weak, is from the same root as wahiya, and his arja'uha, its sides, is the same word as arja'iha. Whether he had these verses in mind he does not say, and nothing here claims he did. What the comparison does show is that the Qur'an speaks of the sky's breaking in a shared vocabulary, which a reader of 77:9 can learn to hear.",
+            "bn": "তাঁর শেষ দুটি বাক্যাংশেরও একটা প্রতিবেশী আছে। ৬৯:১৬ আয়াতে আকাশ চিরে যায়, আর সেদিন তা ওয়াহিয়া, দুর্বল। ৬৯:১৭ আয়াতে ফেরেশতারা থাকেন আলা আরজাইহা, তার পাশে পাশে। ইবন কাসীরের ওয়াহাত, দুর্বল হয়ে গেল, এসেছে ওয়াহিয়ার ধাতু থেকেই। আর তাঁর আরজাউহা, তার পাশগুলো, আর আরজাইহা একই শব্দ। এ আয়াতগুলো তাঁর মাথায় ছিল কি না, তিনি বলেননি। এ লেখাও তেমন দাবি করে না। তুলনাটা শুধু এটুকু দেখায় যে আকাশ ভেঙে পড়ার কথা কুরআন বলে একই ধরনের শব্দে। ৭৭:৯ আয়াতের পাঠক সেই মিল কান পেতে শুনতে শিখতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Opened for the Folding",
+          "bn": "গুটিয়ে নেওয়ার জন্য খোলা"
+        },
+        "p": [
+          {
+            "en": "One comment in the sources is not a synonym. After his gloss, al-Qurtubi adds a report: ad-Dahhak narrated from Ibn 'Abbas (RA) that he said, furijat lit-tayy, it was opened for the folding. Al-Qurtubi gives it in that one line, with no comment and no grading, and none of the other texts consulted for this verse repeats it or explains it. It is recorded here as his report and left as he left it. This article builds nothing further on it.",
+            "bn": "উৎসগুলোর একটি মন্তব্য নিছক সমার্থক শব্দ নয়। নিজের ব্যাখ্যার পর কুরতুবী একটি বর্ণনা যোগ করেন: দাহহাক বর্ণনা করেছেন ইবন আব্বাস (রাঃ) থেকে, তিনি বলেছেন, ফুরিজাত লিত তাই, গুটিয়ে নেওয়ার জন্য খোলা হলো। কুরতুবী এটি দেন ওই এক লাইনেই, কোনো মন্তব্য বা মান নির্ণয় ছাড়া। এ আয়াতের জন্য দেখা অন্য কোনো তাফসীর কথাটি আবার বলেনি, ব্যাখ্যাও করেনি। তাই এখানে এটি তাঁর বর্ণনা হিসেবেই রাখা হলো, তিনি যেভাবে রেখেছেন সেভাবে। এর ওপর এ লেখা আর কিছু দাঁড় করায় না।"
+          },
+          {
+            "en": "Ibn Kathir does give a verse about the heavens in this group, though not on 77:9. Explaining 77:12 and 77:13, the Day for which all this is postponed, he quotes 14:47 and 14:48: think not that Allah will fail His promise to His messengers, on the Day when the earth is changed into another earth, and the heavens too, and they come forth before Allah, the One, the Irresistible. The sky's splitting in 77:9 is one sign of that Day; 14:48, in the place Ibn Kathir cites it, names the heavens among what is changed.",
+            "bn": "এই অংশে ইবন কাসীর আকাশ নিয়ে একটি আয়াত ঠিকই আনেন, তবে ৭৭:৯ আয়াতে নয়। ৭৭:১২ আর ৭৭:১৩ আয়াতে, যে দিনের জন্য এসব স্থগিত রাখা হয়েছে তার ব্যাখ্যায়, তিনি উদ্ধৃত করেন ১৪:৪৭ ও ১৪:৪৮: মনে কোরো না আল্লাহ তাঁর রাসূলদের দেওয়া ওয়াদা ভঙ্গ করবেন। সেদিন এই পৃথিবী বদলে হবে অন্য পৃথিবী, আসমানগুলোও। আর সবাই হাজির হবে এক ও প্রবল পরাক্রান্ত আল্লাহর সামনে। ৭৭:৯ আয়াতে আকাশ বিদীর্ণ হওয়া সেই দিনের একটি আলামত। আর ইবন কাসীর যেখানে ১৪:৪৮ আনেন, সেখানে ওই আয়াত যা বদলে যাবে তার মধ্যে আসমানের নাম নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Little the Texts Say",
+          "bn": "উৎসগুলো কত কম বলে"
+        },
+        "p": [
+          {
+            "en": "It is worth being plain about how little the sources say. At-Tabari gives one sentence, al-Baghawi one word, Ibn Kathir one line in Arabic, and Ma'arif al-Qur'an only counts the event as second. As-Sa'di has no comment at all: his text on 77:8 ends with the stars, and his text on 77:10 begins with the mountains. None of the commentaries consulted attaches a sound hadith to this verse, and none names an occasion of revelation for it. The narrations Ibn Kathir gives about the surah as a whole are not attached to this verse.",
+            "bn": "উৎসগুলো কত কম বলে, সেটা খোলাখুলি স্বীকার করা ভালো। তাবারী দেন একটি বাক্য, বাগাভী একটি শব্দ, ইবন কাসীর আরবিতে একটি লাইন। মাআরিফুল কুরআন ঘটনাটিকে শুধু দ্বিতীয় বলে গোনে। সা'দীর কোনো মন্তব্যই নেই। ৭৭:৮ আয়াতে তাঁর লেখা শেষ হয় তারাদের কথায়, আর ৭৭:১০ আয়াতে শুরু হয় পাহাড়ের কথা দিয়ে। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি, নাজিলের কোনো উপলক্ষও বলেনি। পুরো সূরা নিয়ে ইবন কাসীর যে বর্ণনাগুলো আনেন, সেগুলো এ আয়াতের সঙ্গে যুক্ত নয়।"
+          },
+          {
+            "en": "The brevity is itself instructive. The commentators restate the word and move on, because the verse does not ask to be decoded. It does not say how the sky will split, what force will split it, or when. This article will not supply those answers either, whether from speculation about the physical universe or from any attempt to set a date. The Qur'an gives a sign, and the classical commentators explain the sign's words. Anything beyond that would be a claim about the unseen that none of these sources makes.",
+            "bn": "এই সংক্ষিপ্ততা নিজেই কিছু শেখায়। তাফসীরকারেরা শব্দটা নতুন করে বলে এগিয়ে যান, কারণ আয়াতটি কোনো ধাঁধা নয় যার জট খুলতে হবে। আকাশ কীভাবে চিরবে, কোন শক্তিতে চিরবে, কখন চিরবে, আয়াত তা বলে না। এ লেখাও সে উত্তর জোগাবে না। বস্তুজগৎ নিয়ে অনুমান থেকেও না, তারিখ ঠিক করার চেষ্টা থেকেও না। কুরআন দেয় একটা আলামত, আর প্রাচীন তাফসীরকারেরা সেই আলামতের শব্দগুলো বুঝিয়ে দেন। এর বাইরে যা কিছু, তা হবে গায়েব সম্পর্কে এমন দাবি, যা এ উৎসগুলোর কেউ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Before the Woe",
+          "bn": "দুর্ভোগের আগে আলামত"
+        },
+        "p": [
+          {
+            "en": "The verse does not stand alone. It is part of the answer to 77:7, what you are promised will surely occur, which Ibn Kathir and Ma'arif al-Qur'an both name as the subject of the surah's oaths. After the sky come the mountains in 77:10 and the messengers in 77:11, and then the question and answer of 77:12 and 77:13 name the Day of Decision. Those verses have their own entries. Here the point is only that the sky's splitting is not a spectacle told for itself; it marks the arrival of a promise.",
+            "bn": "আয়াতটি একা দাঁড়িয়ে নেই। এটি ৭৭:৭ আয়াতের জবাবের অংশ: তোমাদের যে ওয়াদা দেওয়া হয়েছে, তা ঘটবেই। ইবন কাসীর আর মাআরিফুল কুরআন দুজনেই এ আয়াতকে সূরার শপথগুলোর বিষয় বলে চিহ্নিত করেন। আকাশের পরে আসে ৭৭:১০ আয়াতের পাহাড় আর ৭৭:১১ আয়াতের রাসূলগণ। তারপর ৭৭:১২ ও ৭৭:১৩ আয়াতের প্রশ্ন আর উত্তর সেই ফয়সালার দিনের নাম বলে দেয়। সে আয়াতগুলোর আলোচনা আলাদা জায়গায়। এখানে কথা শুধু এটুকু: আকাশ বিদীর্ণ হওয়ার বর্ণনা নিছক দৃশ্য দেখানোর জন্য নয়। এ হলো একটা ওয়াদা এসে পৌঁছানোর চিহ্ন।"
+          },
+          {
+            "en": "Then comes 77:15: woe, that Day, to the deniers. The Muyassar closes its paraphrase of the passage with it: great ruin on that Day for those who deny this promised Day. Ibn Kathir reads it as woe to them from Allah's punishment, which is coming. The woe speaks of what it names, those who deny on that Day, and it licenses nothing against any living person or community. It is not a label for anyone to place on others. It is a warning to whoever hears it, the reader first.",
+            "bn": "তারপর আসে ৭৭:১৫: সেদিন দুর্ভোগ মিথ্যা প্রতিপন্নকারীদের জন্য। মুয়াসসার এ অংশের ব্যাখ্যা শেষ করে এ কথায়: ওয়াদা করা এই দিনকে যারা অস্বীকার করে, সেদিন তাদের জন্য মহাধ্বংস। ইবন কাসীর এর অর্থ করেন আল্লাহর আসন্ন আজাব থেকে তাদের জন্য দুর্ভোগ। এ দুর্ভোগের কথা কেবল তাদের বেলায়, যাদের কথা আয়াত বলছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এটা অন্যের গায়ে লাগিয়ে দেওয়ার কোনো তকমা নয়। এ এক সতর্কবাণী, যে শোনে তার জন্য, আর সবার আগে পাঠকের নিজের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Under a Sky Due to Open",
+          "bn": "যে আকাশ খুলবে, তার নিচে"
+        },
+        "p": [
+          {
+            "en": "Of all the things a person sees in a lifetime, the sky is the thing most taken for granted. Walls crack and are mended, roofs leak and are patched, but nobody inspects the sky. It has been overhead, whole and unbroken, for every generation that ever looked up. The verse picks exactly this to say: it too will be split, its sides will hang and its edges weaken. If the widest and steadiest covering there is has an appointed end, no lesser covering a person relies on is any safer.",
+            "bn": "মানুষ সারাজীবনে যা কিছু দেখে, তার মধ্যে আকাশকেই সবচেয়ে বেশি ধরে নেওয়া হয় চিরস্থায়ী বলে। দেয়ালে ফাটল ধরে, মেরামত হয়। ছাদ চুইয়ে পানি পড়ে, তালি দেওয়া হয়। কিন্তু আকাশ কেউ পরখ করে দেখে না। যত প্রজন্ম ওপরে তাকিয়েছে, সবার মাথার ওপর তা আস্ত আর অটুট। আয়াত ঠিক এটাকেই বেছে নেয়: এটাও চিরে যাবে, এর পাশগুলো ঝুলে পড়বে, কিনারা দুর্বল হবে। সবচেয়ে বিস্তৃত আর সবচেয়ে স্থির আচ্ছাদনেরও যদি নির্ধারিত শেষ থাকে, তবে মানুষ যেসব ছোট আচ্ছাদনের ওপর ভরসা করে, সেগুলো এর চেয়ে নিরাপদ নয়।"
+          },
+          {
+            "en": "Wealth, a household, good health, a settled routine: none of these is worthless, and none was ever the shelter that cannot fail. The only shelter the surah points to is readiness for the promised Day. The verse gives no date, and the commentators add none. What it gives instead is a reason to act now, while the sky still stands whole overhead. Tonight, if it is clear, look up at it once with this verse in mind, and then ask what has to be put right before it opens.",
+            "bn": "সম্পদ, পরিবার, সুস্বাস্থ্য, গোছানো দিনযাপন, এগুলোর কোনোটিই মূল্যহীন নয়। আবার কোনোটিই এমন আশ্রয় নয়, যা কখনো ভাঙবে না। সূরাটি যে আশ্রয়ের দিকে ইশারা করে, তা হলো ওয়াদা করা দিনের জন্য প্রস্তুত থাকা। আয়াত কোনো তারিখ দেয় না, তাফসীরকারেরাও দেন না। তার বদলে আয়াত দেয় এখনই আমল করার কারণ, যতক্ষণ মাথার ওপরের আকাশ আস্ত আছে। আজ রাতে আকাশ পরিষ্কার থাকলে এ আয়াত মনে রেখে একবার ওপরে তাকান। তারপর নিজেকে জিজ্ঞেস করুন, আকাশ খোলার আগে কোন জিনিসটা ঠিক করে নিতে হবে।"
+          }
+        ]
+      }
+    ]
+  },
   "77:13": {
     "sections": [
       {

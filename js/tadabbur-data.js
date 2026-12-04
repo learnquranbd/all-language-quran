@@ -40127,6 +40127,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The sky over you was built and is held firm without a crack. Look up tonight, thank its Builder, and trust Him to raise you again.",
     "lessonBn": "মাথার উপরের আকাশ বানানো হয়েছে, ফাটলহীন মজবুত করে ধরে রাখা হয়েছে। আজ রাতে উপরে তাকান, এর কারিগরের শোকর করুন, আর ভরসা রাখুন তিনি আপনাকে আবার জীবিত করবেন।"
+  },
+  "77:9": {
+    "reflectionEn": "Every roof we build gets checked for cracks. The one roof over all of us never does, because it has never needed it: the sky has stood whole above every generation that looked up. This verse says it will be split open. The explanations of it are short and plain: split, cracked, opened, its sides sagging and its edges grown weak. Another verse says the sky will be opened and become gateways. The verse comes as the second sign of a Day already promised, straight after the stars lose their light. I am left with two questions. What shelters me now that I have never imagined giving way? And if even the sky can be opened, what am I doing today to be ready for the Day it announces?",
+    "reflectionBn": "আমরা যে ছাদ বানাই, মাঝে মাঝে তাতে ফাটল খুঁজে দেখি। অথচ আমাদের সবার মাথার ওপরের ছাদটা কেউ পরখ করে না, কারণ কখনো দরকার পড়েনি। যত প্রজন্ম ওপরে তাকিয়েছে, সবাই আকাশকে অটুট দেখেছে। এ আয়াত বলছে, সেই আকাশ একদিন বিদীর্ণ হবে। এর ব্যাখ্যাগুলো ছোট আর সাদামাটা: চিরে যাবে, ফেটে যাবে, খুলে যাবে, তার পাশগুলো ঝুলে পড়বে, কিনারাগুলো দুর্বল হয়ে যাবে। আরেক আয়াতে আছে, আকাশ খুলে দেওয়া হবে আর তা হয়ে যাবে অনেক দরজা। ওয়াদা করা দিনটির দ্বিতীয় আলামত হিসেবে আয়াতটি আসে, তারাগুলোর আলো নিভে যাওয়ার ঠিক পরে। তাই আমার সামনে দুটি প্রশ্ন থেকে যায়। আজ কোন আশ্রয়টা ভেঙে পড়তে পারে বলে আমি একবারও ভাবিনি? আর আকাশও যদি খুলে যেতে পারে, যে দিনের খবর সে দিচ্ছে, তার জন্য আজ আমি কী প্রস্তুতি নিচ্ছি?",
+    "pointsEn": [
+      "What in my life do I treat as a roof that could never crack, so that I have stopped checking it at all?",
+      "The verse names the sky giving way, not a date. Do I let the lack of a date become a reason to put off getting ready?",
+      "When I look up at a clear sky, does it ever remind me that it too has an appointed end?",
+      "Which warning in this surah have I heard so often that it no longer reaches me?",
+      "If the sky above me were opened tonight, what would I most wish I had already set right?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন জিনিসটাকে আমি এমন ছাদ ভাবি যাতে কখনো ফাটল ধরবে না, ফলে পরখ করাও ছেড়ে দিয়েছি?",
+      "আয়াত বলেছে আকাশ ভেঙে পড়ার কথা, কোনো তারিখ বলেনি। তারিখ নেই বলে কি আমি প্রস্তুতি পিছিয়ে দেওয়ার অজুহাত পেয়ে গেছি?",
+      "পরিষ্কার আকাশের দিকে তাকালে কি কখনো মনে পড়ে যে তারও একটা নির্ধারিত শেষ আছে?",
+      "এ সূরার কোন সতর্কবাণী আমি এত বেশিবার শুনেছি যে এখন আর তা মনে দাগ কাটে না?",
+      "আজ রাতেই যদি মাথার ওপরের আকাশ খুলে যেত, কোন জিনিসটা আগেই ঠিক করে রাখলে ভালো হতো বলে আমার সবচেয়ে বেশি আফসোস হতো?"
+    ],
+    "lessonEn": "Even the sky that has never failed you will one day be split open; get ready now for the Day it announces, and do not rest on shelters that only look unbreakable.",
+    "lessonBn": "যে আকাশ কখনো আপনাকে নিরাশ করেনি, সেটাও একদিন বিদীর্ণ হবে। তাই যে দিনের খবর সে দেয়, তার প্রস্তুতি এখনই নিন, আর যে আশ্রয় শুধু দেখতে অভঙ্গুর, তার ওপর নিশ্চিন্ত হয়ে বসে থাকবেন না।"
   }
 };
 
