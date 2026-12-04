@@ -40307,6 +40307,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The ground that seems most solid will one day shake; build your life on what will still stand when it does, while there is time.",
     "lessonBn": "যে মাটিকে সবচেয়ে মজবুত মনে হয়, একদিন তা-ও কাঁপবে। সময় থাকতেই জীবন গড়ুন এমন কিছুর উপর, যা সেদিনও দাঁড়িয়ে থাকবে।"
+  },
+  "80:4": {
+    "reflectionEn": "This verse finishes a hope that the verse before it began. Perhaps the man who came asking would grow pure, or perhaps he would take heed, and the reminder would benefit him. The second hope is the smaller one, and it is enough. Nothing is said of his rank or of what he could offer; only that a word might reach him and do him good. That is what a reminder is for. Hearing it is easy; being changed by it is the point. The verse sets that question on both sides of a conversation. When I am reminded, do I let it reach me and act on it? And when someone comes to me asking, do I give him the word that could help?",
+    "reflectionBn": "আগের আয়াতে যে আশার কথা শুরু হয়েছিল, এ আয়াত তা শেষ করে। যে মানুষটি জানতে এসেছিল, হয়তো সে পরিশুদ্ধ হতো, কিংবা উপদেশ গ্রহণ করত আর সেই উপদেশ তার কাজে লাগত। দ্বিতীয় আশাটা ছোট, তবু সেটুকুই যথেষ্ট। তার পদমর্যাদা কী, সে কী দিতে পারে, এসব কথা এখানে নেই। আছে শুধু এটুকু: একটা কথা তার কাছে পৌঁছাবে আর তার উপকার করবে। উপদেশের কাজই তো এই। শোনা সহজ, আসল কথা হলো শুনে বদলে যাওয়া। প্রশ্নটা আয়াত রেখে দেয় কথোপকথনের দুই পাশেই। আমাকে যখন উপদেশ দেওয়া হয়, আমি কি তা অন্তরে পৌঁছাতে দিই, তার উপর আমল করি? আর কেউ যখন জানতে আমার কাছে আসে, যে কথাটা তার কাজে লাগতে পারে, তা কি আমি তাকে দিই?",
+    "pointsEn": [
+      "When did a reminder last change something I actually did, rather than something I only agreed with?",
+      "Whose questions do I answer quickly, and whose do I put off because the asker seems to bring me nothing?",
+      "If I cannot reach the higher stage today, will I still take the smaller step of heeding one reminder?",
+      "Do I sit down to a lesson or a sermon hoping to be changed by it, or only to judge how well it was given?",
+      "Which reminder have I heard many times and still not allowed to benefit me?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কোনো উপদেশ শুধু মুখে সায় দেওয়ার বাইরে আমার কাজে সত্যিই কিছু বদলেছে?",
+      "কার প্রশ্নের জবাব আমি তাড়াতাড়ি দিই, আর কার প্রশ্ন ফেলে রাখি শুধু এই ভেবে যে সে আমাকে কিছুই দিতে পারবে না?",
+      "আজ যদি উঁচু ধাপে পৌঁছাতে না-ও পারি, অন্তত একটা উপদেশ মেনে নেওয়ার ছোট পদক্ষেপটা কি নেব?",
+      "দরস বা বয়ানে আমি কি বদলে যাওয়ার আশা নিয়ে বসি, নাকি শুধু বিচার করতে বসি, কেমন বলা হলো?",
+      "কোন উপদেশ আমি বহুবার শুনেছি, অথচ এখনো তাকে আমার উপকারে লাগতে দিইনি?"
+    ],
+    "lessonEn": "A reminder is meant to benefit, not only to be heard; take heed of it yourself, and never withhold it from anyone who comes asking.",
+    "lessonBn": "উপদেশ শুধু শোনার জন্য নয়, উপকারের জন্য। নিজে তা মেনে চলুন, আর যে জানতে আসে তাকে কখনো তা থেকে বঞ্চিত করবেন না।"
   }
 };
 

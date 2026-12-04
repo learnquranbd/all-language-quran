@@ -155,6 +155,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "80:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Second Perhaps",
+          "bn": "দ্বিতীয় এক হয়তো"
+        },
+        "p": [
+          {
+            "en": "Aw yadhdhakkaru fa-tanfa'ahu adh-dhikra: or he would take heed, and the reminder would benefit him. The verse is four Arabic words: aw, or; yadhdhakkaru, he takes heed; fa-tanfa'ahu, so it benefits him; and adh-dhikra, the reminder. It cannot stand on its own. The word la'allahu, perhaps he, opens the hope in 80:3, and this verse adds a second possibility under it. Perhaps he would grow pure, or perhaps he would take heed. Both hopes concern the man who came asking, whom 80:2 names only as the blind man.",
+            "bn": "আও ইয়াযযাক্কারু ফাতানফাআহুয যিকরা: কিংবা সে উপদেশ গ্রহণ করত, আর সেই উপদেশ তার উপকারে আসত। আরবিতে আয়াতটি চারটি শব্দের: আও, কিংবা; ইয়াযযাক্কারু, সে উপদেশ নেয়; ফাতানফাআহু, ফলে তা তার উপকার করে; আর আয যিকরা, উপদেশ। আয়াতটি একা দাঁড়াতে পারে না। ৮০:৩ আয়াতে লাআল্লাহু, হয়তো সে, শব্দটি দিয়ে যে আশার শুরু, এ আয়াত তার নিচেই আরেকটি সম্ভাবনা যোগ করে। হয়তো সে পরিশুদ্ধ হতো, কিংবা হয়তো উপদেশ নিত। দুটি আশাই সেই মানুষটিকে ঘিরে, যে জানতে এসেছিল। ৮০:২ আয়াত তাঁকে শুধু অন্ধ লোকটি বলেই উল্লেখ করে।"
+          },
+          {
+            "en": "Al-Muyassar comments on 80:3 and 80:4 together and reads them as one sentence. What thing, it asks, makes you aware of the truth of his matter? Perhaps by his question his soul would grow pure and be cleansed, or more lesson-taking and restraint would come to him, al-mazid min al-i'tibar wa-l-izdijar. The paraphrase ties both hopes to the man's own question. He came asking, and either outcome of that asking, a purified soul or a lesson taken to heart, would have been a gain for him.",
+            "bn": "মুয়াসসার ৮০:৩ ও ৮০:৪ আয়াতের ব্যাখ্যা একসঙ্গে দেয়, দুটিকে পড়ে একটিই বাক্য হিসেবে। সে জিজ্ঞেস করে, কোন জিনিস তোমাকে তার আসল অবস্থা জানিয়ে দেবে? হয়তো তার প্রশ্নের মধ্য দিয়েই তার মন পবিত্র ও পরিচ্ছন্ন হয়ে যেত। কিংবা তার শিক্ষা গ্রহণ আর বিরত থাকার মাত্রা আরও বাড়ত: আল মাযীদু মিনাল ইতিবারি ওয়াল ইযদিজার। এ ব্যাখ্যায় দুটি আশাই বাঁধা পড়ে মানুষটির নিজের প্রশ্নের সঙ্গে। তিনি এসেছিলেন জিজ্ঞেস করতে। সেই জিজ্ঞাসার ফল যা-ই হোক, পবিত্র মন হোক বা হৃদয়ে গেঁথে যাওয়া শিক্ষা, দুটোই তাঁর জন্য লাভ।"
+          },
+          {
+            "en": "The commentaries consulted for this verse also give his name. Ma'arif al-Qur'an calls him Sayyidna 'Abdullah Ibn Umm Maktum (RA), a genuine believer who sought enlightenment, and Ibn Kathir's abridged English counts him among those who accepted Islam in its earliest days. The articles on 80:3 and 80:7 set out the scene as the sources report it, and that account is not retold here. This page stays with the four words, and with what the commentators say the hoped-for reminder would have done for him.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, সেগুলো তাঁর নামও বলে দেয়। মাআরিফুল কুরআন তাঁকে বলে সাইয়্যিদুনা আবদুল্লাহ ইবন উম্মে মাকতুম (রাঃ), খাঁটি মুমিন, যিনি দ্বীনের আলো চাইতে এসেছিলেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ তাঁকে গণ্য করে একেবারে শুরুর দিকে ইসলাম গ্রহণকারীদের মধ্যে। ঘটনাটি সূত্রগুলো যেভাবে বর্ণনা করে, তা ৮০:৩ ও ৮০:৭ আয়াতের প্রবন্ধে আছে, এখানে আবার বলা হলো না। এই পাতা থাকবে চারটি শব্দের সঙ্গে, আর তাফসীরকারদের মতে কাঙ্ক্ষিত উপদেশটি তাঁর জন্য কী করত, সেই আলোচনার সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heeding, in Their Words",
+          "bn": "উপদেশ নেওয়া, তাঁদের ভাষায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari restates the verb as yatadhakkaru, the same verb written without the doubling, and then says what it means: ya'tabiru, he takes a lesson, fa-yanfa'uhu al-i'tibar wa-l-itti'az, and the lesson and the admonition benefit him. Al-Qurtubi is close to him. The man would take admonition from what you say, yatta'izu bima taqulu, and the reminder that benefits him is al-'izah, admonition. Al-Qurtubi's you is the one addressed in 80:3, the Messenger ﷺ, so on his gloss the hoped-for reminder would have reached the man through the Prophet's ﷺ own words.",
+            "bn": "তাবারী ক্রিয়াটি আবার লেখেন ইয়াতাযাক্কারু রূপে, অর্থাৎ দ্বিত্ব ছাড়া একই ক্রিয়া। তারপর অর্থ বলেন: ইয়া'তাবিরু, সে শিক্ষা গ্রহণ করে, ফা ইয়ানফাউহুল ই'তিবারু ওয়াল ইত্তিআয, ফলে সেই শিক্ষা ও নসিহত তার উপকার করে। কুরতুবীর ব্যাখ্যা তাঁর কাছাকাছি। লোকটি তোমার কথা থেকে নসিহত নিত, ইয়াত্তাইযু বিমা তাকূলু। আর যে যিকরা তার উপকার করত, তা হলো আল ইযাহ, নসিহত। কুরতুবীর এই তুমি হলেন ৮০:৩ আয়াতে যাঁকে সম্বোধন করা হয়েছে, রাসূল ﷺ। তাই তাঁর ব্যাখ্যায় কাঙ্ক্ষিত উপদেশটি মানুষটির কাছে পৌঁছাত নবী ﷺ-এর নিজের মুখের কথায়।"
+          },
+          {
+            "en": "Al-Baghawi gives the shortest gloss: yatta'izu, he takes admonition, and adh-dhikra is al-maw'izah, the admonition. As-Sa'di carries the word from hearing into doing. The man would remember what benefits him, yatadhakkaru ma yanfa'uh, and act on that reminder, fa-ya'malu bi-tilka adh-dhikra. In his reading the benefit is not complete when the man understands; it arrives when he acts. The addition is small in wording, yet it moves the end point of the verse's hope from a changed mind to a changed deed, and that is where the reader is asked to look.",
+            "bn": "বাগাভীর ব্যাখ্যা সবচেয়ে ছোট: ইয়াত্তাইযু, সে নসিহত নেয়, আর আয যিকরা মানে আল মাওইযাহ, নসিহত। সা'দী শব্দটিকে শোনা থেকে নিয়ে যান আমলে। তাঁর ভাষায় লোকটি স্মরণ করত যা তার উপকারে আসে, ইয়াতাযাক্কারু মা ইয়ানফাউহু, তারপর সেই উপদেশ অনুযায়ী আমল করত, ফা ইয়া'মালু বিতিলকায যিকরা। তাঁর পাঠে বুঝে ফেলাতেই উপকার শেষ হয় না, উপকার আসে আমলে। শব্দে সংযোজনটা ছোট। কিন্তু এতে আয়াতের আশার শেষ বিন্দু সরে যায় বদলে যাওয়া মন থেকে বদলে যাওয়া কাজে। পাঠককেও চোখ রাখতে বলা হচ্ছে ঠিক সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reminder That Holds Back",
+          "bn": "নসিহত, যা থামিয়েও দেয়"
+        },
+        "p": [
+          {
+            "en": "Two of the commentators add a second element to the benefit: restraint. Ibn Kathir's Arabic reads in full: that is, admonition and a holding back from forbidden things would come to him, itti'az wa-inzijar 'an al-maharim. His abridged English gives the same sense: he may receive admonition and abstain from the forbidden. On this gloss the reminder does two jobs at once. It teaches, and it stops. The man would not only learn something about his Lord; he would find himself held back from what his Lord has forbidden.",
+            "bn": "দুজন তাফসীরকার উপকারের সঙ্গে আরেকটি দিক যোগ করেন: বিরত থাকা। ইবন কাসীরের আরবি ব্যাখ্যা পুরোটা এই: অর্থাৎ তার নসিহত হাসিল হতো, আর হারাম কাজ থেকে সে ফিরে থাকত, ইত্তিআযুন ওয়া ইনযিজারুন আনিল মাহারিম। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণও একই কথা বলে: সে নসিহত পেত আর নিষিদ্ধ কাজ থেকে বিরত থাকত। এ ব্যাখ্যায় উপদেশ একসঙ্গে দুটি কাজ করে। শেখায়, আবার থামায়ও। মানুষটি শুধু তার রব সম্পর্কে কিছু জানত না, রব যা হারাম করেছেন তা থেকে নিজেকে আটকেও রাখত।"
+          },
+          {
+            "en": "Al-Muyassar uses the same pair of roots, i'tibar and izdijar, and puts one word in front of them: al-mazid, more. Its paraphrase does not hope that a lesson would reach the man for the first time, but that more of it would. That sits well with what the other texts say of him, a man already counted among the believers. On this reading the hope voiced in the verse is for growth in someone already on the way, and the reminder is a help to keep walking, not a first call to set out.",
+            "bn": "মুয়াসসার একই দুই ধাতু ব্যবহার করে, ই'তিবার আর ইযদিজার, আর তার আগে বসায় একটি শব্দ: আল মাযীদ, আরও বেশি। এ ব্যাখ্যা আশা করে না যে মানুষটির কাছে প্রথমবারের মতো শিক্ষা পৌঁছাবে। আশা করে, শিক্ষা আরও বাড়বে। অন্য সূত্রগুলো তাঁর সম্পর্কে যা বলে, তার সঙ্গে এ কথা ভালোই মেলে। সেখানে তিনি আগে থেকেই মুমিনদের একজন। এই পাঠে আয়াতের আশা এমন একজনের বেড়ে ওঠার জন্য, যিনি পথে আগেই নেমেছেন। উপদেশ তাঁর জন্য প্রথম ডাক নয়, পথ চলতে থাকার সহায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remembrance of Allah, or Advice",
+          "bn": "আল্লাহর জিকির, নাকি নসিহত"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an reads adh-dhikra another way. The word, it says, means to remember Allah abundantly, and it cites a source it names only as Sihah. On that reading, if Ibn Umm Maktum (RA) had not reached the higher stage, he would at least have gained the basic benefit of Divine remembrance, and the love and fear of Allah would have grown in his heart. The reminder here is less a piece of advice handed over than a state of remembering Allah, which being taught would have strengthened in him.",
+            "bn": "মাআরিফুল কুরআন আয যিকরা শব্দটি পড়ে অন্যভাবে। তার মতে শব্দটির অর্থ বেশি বেশি আল্লাহর জিকির করা, আর এর সূত্র হিসেবে সে শুধু একটি নাম দেয়: সিহাহ। এই পাঠে ইবন উম্মে মাকতুম (রাঃ) উঁচু ধাপে না পৌঁছালেও অন্তত আল্লাহর জিকিরের মৌলিক উপকারটুকু পেতেন। তাঁর অন্তরে আল্লাহর ভালোবাসা ও ভয় বেড়ে যেত। এখানে উপদেশ মানে হাতে তুলে দেওয়া কোনো পরামর্শ ততটা নয়, যতটা আল্লাহকে স্মরণ করার এক অবস্থা। শিক্ষা পেলে সেই অবস্থাই তাঁর মধ্যে আরও মজবুত হতো।"
+          },
+          {
+            "en": "A footnote in the same text, signed Muhammad Taqi Usmani, marks the difference openly. That explanation, it says, rests on taking dhikra as remembrance of Allah; some other exegetes take the word to mean advice, and the translation of the verse, along with the explanation in the next paragraph, is built on that. So a single page carries both readings: remembrance of Allah, and advice or admonition, which is where at-Tabari, al-Qurtubi, al-Baghawi and Ibn Kathir place the word. The texts consulted do not settle between them, and this article does not either.",
+            "bn": "একই বইয়ে মুহাম্মাদ তাকী উসমানীর নামে একটি টীকা পার্থক্যটা খোলাখুলি দেখিয়ে দেয়। টীকা বলে, ওপরের ব্যাখ্যা দাঁড়িয়ে আছে যিকরা শব্দকে আল্লাহর জিকির ধরে নেওয়ার উপর। কিছু তাফসীরকার শব্দটিকে নিয়েছেন পরামর্শ অর্থে। আয়াতের অনুবাদ আর পরের অনুচ্ছেদের ব্যাখ্যা সেই অর্থের উপরই দাঁড়ানো। ফলে একটি পাতাতেই দুই পাঠ পাশাপাশি থাকে: আল্লাহর জিকির, আর পরামর্শ বা নসিহত। তাবারী, কুরতুবী, বাগাভী ও ইবন কাসীর শব্দটি রাখেন দ্বিতীয় অর্থে। যে সূত্রগুলো দেখা হয়েছে, সেগুলো এ দুইয়ের মধ্যে ফয়সালা করে না, এ প্রবন্ধও করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tanfa'ahu or Tanfa'uhu",
+          "bn": "তানফাআহু, নাকি তানফাউহু"
+        },
+        "p": [
+          {
+            "en": "The verb fa-tanfa'ahu has come down in two readings, and the whole difference is a single vowel on the 'ayn, as al-Qurtubi and al-Baghawi both put it. The Arabic printed on this page has a there, fa-tanfa'ahu, the nasb, and that is the reading the commentators credit to 'Asim. The other reading has u, fa-tanfa'uhu, the raf'. Al-Qurtubi calls the raf' the reading of the generality, qira'at al-'ammah, and al-Baghawi uses the same words. At-Tabari says plainly that the reading is with raf', and adds that from 'Asim both the nasb and the raf' have been reported.",
+            "bn": "ফাতানফাআহু ক্রিয়াটি দুই কিরাআতে এসেছে, আর পুরো পার্থক্যটা আইন অক্ষরের একটিমাত্র হরকতে, কুরতুবী ও বাগাভী দুজনেই যেমন বলেন। এই পাতায় ছাপা আরবিতে সেখানে যবর, ফাতানফাআহু, অর্থাৎ নসব। তাফসীরকারেরা এই কিরাআতটি আসিমের বলে উল্লেখ করেন। অন্য কিরাআতে সেখানে পেশ, ফাতানফাউহু, অর্থাৎ রফা। কুরতুবী রফাকে বলেন আম পাঠকদের কিরাআত, কিরাআতুল আম্মাহ। বাগাভীও একই শব্দ ব্যবহার করেন। তাবারী সোজাসুজি বলেন, কিরাআত রফা দিয়ে। সঙ্গে যোগ করেন, আসিম থেকে নসব ও রফা দুটোই বর্ণিত হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi names those who read the nasb: 'Asim, Ibn Abi Ishaq and 'Isa, and he adds that it is also the reading of as-Sulami and Zirr ibn Hubaysh. He gives the grammar as well. The nasb stands as the answer to la'alla, 'ala jawab la'alla, because a sentence with la'alla is not an affirmed statement, li-annahu ghayr mujab. For a parallel he points to Pharaoh's words in 40:36 and 40:37: la'alli ablughu al-asbab, perhaps I may reach the ways, and then fa-attali'a, so that I may look. The printed text there also has the verb after fa ending in a.",
+            "bn": "নসব যাঁরা পড়েছেন, কুরতুবী তাঁদের নাম দেন: আসিম, ইবন আবী ইসহাক ও ঈসা। সঙ্গে বলেন, এটি সুলামী ও যির ইবন হুবাইশেরও কিরাআত। ব্যাকরণটাও তিনি বলে দেন। নসব এসেছে লাআল্লার জবাব হিসেবে, আলা জাওয়াবি লাআল্লা, কারণ লাআল্লা দিয়ে বলা কথা নিশ্চিত বিবৃতি নয়, লিআন্নাহু গাইরু মূজাব। দৃষ্টান্ত হিসেবে তিনি দেখান ফেরাউনের কথা, ৪০:৩৬ ও ৪০:৩৭ আয়াতে: লাআল্লী আবলুগুল আসবাব, হয়তো আমি পথগুলোতে পৌঁছাব, তারপর ফাআত্তালিআ, যাতে আমি উঁকি দিয়ে দেখি। সেখানেও ছাপা আরবিতে ফা-এর পরের ক্রিয়াটি শেষ হয়েছে যবরে।"
+          },
+          {
+            "en": "At-Tabari explains the nasb the same way, as an answer with fa to la'alla, and supports it with a poet's lines. They open with 'alla, perhaps, and run in sense: perhaps the turns of time, or its changes of fortune, will grant us a turn in our favour, so the soul may rest from its sighs and the burning thirst be quenched. His point lies in the last verb, wa-tunqa'u, be quenched, which he says is itself related both ways, with raf' and with nasb. The poem, like the verse, sets a hope under perhaps and lets the verbs after it be read either way.",
+            "bn": "তাবারীও নসবের ব্যাখ্যা দেন একইভাবে, লাআল্লার জবাব হিসেবে, ফা দিয়ে। আর এর পক্ষে আনেন এক কবির কয়েকটি চরণ। চরণগুলো শুরু হয় আল্লা দিয়ে, যার অর্থ হয়তো। ভাবার্থ মোটামুটি এই: হয়তো কালের উলটপালট কিংবা ভাগ্যের পালাবদল একবার আমাদের দিকে ফিরবে, তখন মন তার দীর্ঘশ্বাস থেকে স্বস্তি পাবে, আর জ্বলন্ত তৃষ্ণা মিটবে। তাবারীর আসল কথা শেষ ক্রিয়াটি নিয়ে, ওয়া তুনকাউ, মিটবে। তিনি বলেন, এটিও রফা ও নসব দুইভাবেই বর্ণিত। আয়াতের মতো কবিতাও একটি আশাকে হয়তো-র নিচে রাখে, আর পরের ক্রিয়াকে দুইভাবে পড়ার সুযোগ দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Vowel Changes",
+          "bn": "হরকত বদলালে অর্থে যা বদলায়"
+        },
+        "p": [
+          {
+            "en": "What does the vowel change? With the raf', fa-tanfa'uhu is joined to what came before it, as one more thing hoped for inside the same perhaps. At-Tabari and al-Baghawi join it to yadhdhakkaru: perhaps he would take heed, and the reminder would benefit him. Al-Qurtubi joins it instead to yazzakka in 80:3, which sets the benefit beside the purification. The commentators record this difference of attachment without saying what follows from it, so this article notes it and leaves it there rather than build on it.",
+            "bn": "হরকত বদলালে কী বদলায়? রফা পড়লে ফাতানফাউহু আগের ক্রিয়ার সঙ্গে জুড়ে যায়, একই হয়তো-র ভেতরে আরেকটি আশা হয়ে। তাবারী ও বাগাভী একে জোড়েন ইয়াযযাক্কারুর সঙ্গে: হয়তো সে উপদেশ নিত, আর উপদেশ তার উপকারে আসত। কুরতুবী একে জোড়েন ৮০:৩ আয়াতের ইয়াযযাক্কার সঙ্গে, ফলে উপকারটা গিয়ে দাঁড়ায় পরিশুদ্ধির পাশে। কোন ক্রিয়ার সঙ্গে জোড়া, এই পার্থক্য তাফসীরকারেরা লিখে রাখেন, কিন্তু এর ফল কী দাঁড়ায় তা বলেন না। তাই এ প্রবন্ধ পার্থক্যটা শুধু উল্লেখ করে, এর উপর কিছু দাঁড় করায় না।"
+          },
+          {
+            "en": "With the nasb, the verb is the answer to la'alla, and the fa carries the sense of a result: perhaps he would take heed, so that the reminder would then benefit him. The benefit is no longer a second hope standing beside the first; it is where the first would lead. Either way the verse ends on benefit, and either way it stays under perhaps. Neither reading turns the hope into a promise. Both present the man as fertile ground for a reminder, which is what 80:3 asked the listener to weigh.",
+            "bn": "নসব পড়লে ক্রিয়াটি হয়ে যায় লাআল্লার জবাব, আর ফা বহন করে ফলের অর্থ: হয়তো সে উপদেশ নিত, যার ফলে উপদেশ তার উপকারে আসত। উপকার তখন আর প্রথম আশার পাশে দাঁড়ানো দ্বিতীয় আশা নয়। প্রথমটি যেখানে গিয়ে পৌঁছায়, উপকার সেখানেই। যেভাবেই পড়া হোক, আয়াত শেষ হয় উপকারে, আর থেকে যায় হয়তো-র নিচেই। কোনো কিরাআতই আশাকে প্রতিশ্রুতিতে বদলে দেয় না। দুটোই মানুষটিকে দেখায় উর্বর জমি হিসেবে, যেখানে উপদেশ ফল দিতে পারে। ৮০:৩ আয়াত শ্রোতাকে ঠিক এ কথাটাই ভেবে দেখতে বলেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Stages Under One Or",
+          "bn": "এক কিংবা, দুই ধাপ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an finds a sequence in the two verbs. Yazzakka in 80:3 it calls the stage of the righteous, who cleanse their inner and outer selves. Yadhdhakkaru here it calls the stage of the mubtadi, the beginner on the spiritual journey, who is reminded of Allah until the greatness and awe of Allah grow in his heart. The aw, or, that joins them is in its words not necessarily exclusive. Ibn Umm Maktum (RA), it concludes, would have gained both benefits, or at least the second, which it calls the initial step towards perfection.",
+            "bn": "মাআরিফুল কুরআন দুটি ক্রিয়ার মধ্যে একটা ধারাবাহিকতা দেখে। ৮০:৩ আয়াতের ইয়াযযাক্কাকে বলে নেককারদের ধাপ, যাঁরা ভেতর-বাহির দুটোই পরিচ্ছন্ন করেন। আর এখানকার ইয়াযযাক্কারুকে বলে মুবতাদীর ধাপ, অর্থাৎ আধ্যাত্মিক পথের নবীন যাত্রীর। তাকে আল্লাহর কথা মনে করিয়ে দেওয়া হয়, আর তার অন্তরে আল্লাহর মহিমা ও ভয় বাড়ে। দুটিকে জোড়া আও, কিংবা, শব্দটি তার ভাষায় একটি অন্যটিকে বাদ দেয় এমন নয়। তার সিদ্ধান্ত: ইবন উম্মে মাকতুম (রাঃ) দুটো উপকারই পেতেন, অন্তত দ্বিতীয়টি তো পেতেনই। সেটিকে সে বলে পূর্ণতার পথে প্রথম পদক্ষেপ।"
+          },
+          {
+            "en": "The articles on 80:3 and 80:9 take up the first stage and the fear that brought him, and the 80:3 page sets out the principle of teaching that Ma'arif draws from the passage. This verse holds the second stage. Read with Ma'arif, it is the humbler of the two hopes, and perhaps the hope most readers need. Not every learner reaches the stage of the purified. Almost anyone who asks can be reminded, and leave with a little more awe of his Lord than he brought. The verse counts that smaller gain as real.",
+            "bn": "প্রথম ধাপ আর যে ভয় তাঁকে টেনে এনেছিল, তার আলোচনা আছে ৮০:৩ ও ৮০:৯ আয়াতের প্রবন্ধে। এই অংশ থেকে মাআরিফ শিক্ষাদানের যে মূলনীতি বের করে, তা-ও আছে ৮০:৩ আয়াতের পাতায়। এ আয়াতের ভাগে দ্বিতীয় ধাপ। মাআরিফের আলোয় পড়লে দুই আশার মধ্যে এটিই বেশি বিনয়ী, আর হয়তো বেশিরভাগ পাঠকের দরকারও এটিই। সব শিক্ষার্থী পরিশুদ্ধদের ধাপে পৌঁছায় না। কিন্তু যে জিজ্ঞেস করে, তাকে প্রায় সবসময়ই কিছু মনে করিয়ে দেওয়া যায়। যতটুকু রবের ভয় নিয়ে সে এসেছিল, ফেরে তার চেয়ে একটু বেশি নিয়ে। আয়াত এই ছোট লাভকেও সত্যিকারের লাভ বলে গোনে।"
+          },
+          {
+            "en": "No source consulted for this verse attaches a narration to the words of 80:4. The report of Aishah (RA) in Jami' at-Tirmidhi 3331 concerns the opening of the surah as a whole; the article on 80:3 summarises it and the article on 80:7 quotes it, so it is not repeated here. Nor does this page add anything to how the commentators describe the scene. The passage speaks of one man who came asking and another, in 80:5, who thought himself without need. It describes that moment and licenses nothing against any living person or community.",
+            "bn": "এ আয়াতের জন্য যে সূত্রগুলো দেখা হয়েছে, তার কোনোটিই ৮০:৪ আয়াতের শব্দের সঙ্গে আলাদা কোনো বর্ণনা যুক্ত করে না। জামে তিরমিযী ৩৩৩১-এ আয়েশা (রাঃ)-এর বর্ণনাটি পুরো সূরার শুরুর অংশ নিয়ে। ৮০:৩ আয়াতের প্রবন্ধে তার সারকথা আছে, ৮০:৭ আয়াতের প্রবন্ধে পুরো ভাষ্য। তাই এখানে আবার আনা হলো না। ঘটনাটি তাফসীরকারেরা যেভাবে বর্ণনা করেন, এ পাতা তাতে কিছু যোগও করে না। অংশটি বলে একজনের কথা, যিনি জানতে এসেছিলেন, আর আরেকজনের কথা, ৮০:৫ আয়াতে, যে নিজেকে অমুখাপেক্ষী ভাবত। আয়াত সেই মুহূর্তটুকুরই বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Letting the Word Land",
+          "bn": "কথাটা অন্তরে নামতে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "For whoever teaches, the verse moves attention from the asker's standing to the reminder's effect. Its concern is not who he is, but whether the word would do him good. A parent facing a child's tenth question, an imam with a newcomer who asks at the wrong moment, a teacher with a slow but sincere student: each can weigh the moment by what a reminder might do in that heart. On every gloss gathered above, from at-Tabari's lesson to as-Sa'di's action, the benefit is real even when it is small.",
+            "bn": "যিনি শেখান, তাঁর মনোযোগ এ আয়াত সরিয়ে আনে প্রশ্নকারীর মর্যাদা থেকে উপদেশের ফলের দিকে। প্রশ্ন এই নয় যে সে কে। প্রশ্ন হলো, কথাটা তার উপকারে আসবে কি না। সন্তানের দশম প্রশ্নের সামনে বাবা-মা, ভুল সময়ে প্রশ্ন করা নতুন মুসল্লির সামনে ইমাম, ধীর কিন্তু আন্তরিক ছাত্রের সামনে শিক্ষক: প্রত্যেকে মুহূর্তটা মাপতে পারেন এই দিয়ে যে একটা উপদেশ ওই অন্তরে কী করতে পারে। ওপরে যত ব্যাখ্যা এসেছে, তাবারীর শিক্ষা থেকে সা'দীর আমল পর্যন্ত, সবখানেই উপকারটা সত্যি, ছোট হলেও।"
+          },
+          {
+            "en": "For whoever listens, the verse sets a test. A reminder can be heard many times and benefit nothing, because it was never let in. Ibn Kathir's restraint and as-Sa'di's acting on the reminder name what letting it in looks like: something stopped, something done. Al-Muyassar's more asks for it again tomorrow. Two verses on, 80:11 calls the passage a reminder, and that verse has its own page. This one asks a quieter question first: when a reminder reaches me, does it stay a sound in my ears, or does it change what I do?",
+            "bn": "যিনি শোনেন, তাঁর জন্য আয়াতটি একটা পরীক্ষা। একই উপদেশ বহুবার শোনা যায়, অথচ কোনো উপকার হয় না, কারণ তাকে কখনো ভেতরে ঢুকতে দেওয়া হয়নি। ইবন কাসীরের বিরত থাকা আর সা'দীর উপদেশ অনুযায়ী আমল দেখিয়ে দেয়, ভেতরে ঢুকতে দেওয়া দেখতে কেমন: কিছু একটা থামে, কিছু একটা করা হয়। মুয়াসসারের আরও বেশি কথাটা কাল আবার তা চায়। দুই আয়াত পরে ৮০:১১ পুরো অংশটিকে বলে উপদেশ, সে আয়াতের নিজের পাতা আছে। এ আয়াত আগে একটা শান্ত প্রশ্ন রাখে: কোনো উপদেশ আমার কাছে পৌঁছালে তা কি কানে শুধু শব্দ হয়েই থাকে, নাকি আমার কাজ বদলে দেয়?"
+          }
+        ]
+      }
+    ]
+  },
   "80:7": {
     "sections": [
       {
