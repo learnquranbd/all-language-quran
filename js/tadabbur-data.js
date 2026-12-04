@@ -39551,6 +39551,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold to the truth you have been given without bargaining it away for comfort, and stay just and gentle with people while refusing to follow them in what their denial demands.",
     "lessonBn": "আরামের বিনিময়ে নিজের পাওয়া সত্যকে বিকিয়ে দেবেন না। মানুষের সঙ্গে ন্যায্য ও কোমল থাকুন, তবে তাদের অস্বীকার যা দাবি করে, সে ব্যাপারে তাদের অনুসরণ করবেন না।"
+  },
+  "68:17": {
+    "reflectionEn": "After a portrait of one arrogant man, the surah turns to a whole people and tells them a story: We have tested them as We tested the owners of the garden. The owners had a ripe harvest and a plan. They swore to cut it early in the morning, sure that nothing stood between them and the fruit. The commentators differ on what the test of the first listeners was: hunger and drought, or wealth, children and long life, or the coming of a Messenger they denied. Either way, what they were given was a test, not a reward. That is the question the verse leaves me. What I hold today, my income, my health, my plans for tomorrow, what is it testing in me, and how am I answering?",
+    "reflectionBn": "এক অহংকারী মানুষের ছবি আঁকার পর সূরাটি গোটা এক জাতির দিকে ফেরে, আর তাদের একটা কাহিনি শোনায়: আমি এদের পরীক্ষা করেছি, যেমন পরীক্ষা করেছিলাম বাগানের মালিকদের। মালিকদের বাগানে ফল পেকে ছিল, মাথায় ছিল একটা পরিকল্পনা। তারা কসম খেল, ভোর হতেই ফল কেটে নেবে। তাদের ধারণা ছিল, তাদের আর ফলের মাঝে কোনো বাধা নেই। প্রথম শ্রোতাদের পরীক্ষা কী দিয়ে হয়েছিল, তা নিয়ে তাফসীরকারদের মত ভিন্ন। কারও মতে ক্ষুধা আর খরা, কারও মতে সম্পদ, সন্তান আর দীর্ঘ আয়ু, কারও মতে এমন এক রাসূলের আগমন, যাঁকে তারা অস্বীকার করেছিল। যেটাই হোক, যা তাদের দেওয়া হয়েছিল তা পুরস্কার ছিল না, ছিল পরীক্ষা। আয়াতটি আমার জন্য এই প্রশ্নটাই রেখে যায়। আজ আমার হাতে যা আছে, আয়, সুস্থতা, আগামীকালের পরিকল্পনা, এগুলো আমার ভেতরের কোন জিনিসটা পরীক্ষা করছে, আর আমি কী জবাব দিচ্ছি?",
+    "pointsEn": [
+      "Which blessing in my life have I quietly started treating as proof that Allah is pleased with me?",
+      "When things go well, do I grow more grateful, or more sure of myself?",
+      "What plan for tomorrow have I settled so firmly that I no longer remember it is in Allah's hands?",
+      "Is there a hardship I am living through now that I could read as a test rather than only as bad luck?",
+      "If my provision were taken away tomorrow, what would I wish I had done with it today?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন নিয়ামতটাকে আমি চুপচাপ এই প্রমাণ বলে ধরে নিয়েছি যে আল্লাহ আমার উপর খুশি?",
+      "সময় ভালো গেলে আমি কি আরও শোকরগুজার হই, নাকি নিজের উপর আরও নিশ্চিত হয়ে উঠি?",
+      "আগামীকালের কোন পরিকল্পনা আমি এত পাকাপাকি করে ফেলেছি যে ভুলেই গেছি, তা আল্লাহর হাতে?",
+      "এখন যে কষ্টের ভেতর দিয়ে যাচ্ছি, সেটাকে কি শুধু দুর্ভাগ্য না ভেবে পরীক্ষা হিসেবে পড়া যায়?",
+      "কাল যদি আমার রিজিক কেড়ে নেওয়া হয়, তবে আজ তা দিয়ে কী করলে ভালো হতো বলে আফসোস হবে?"
+    ],
+    "lessonEn": "Treat what you are given, in plenty or in hardship, as a test rather than a reward, and answer it with gratitude before it is taken back.",
+    "lessonBn": "সচ্ছলতায় হোক বা কষ্টে, যা পেয়েছেন তাকে পুরস্কার নয়, পরীক্ষা হিসেবে দেখুন, আর ফিরিয়ে নেওয়ার আগেই শোকর দিয়ে তার জবাব দিন।"
   }
 };
 

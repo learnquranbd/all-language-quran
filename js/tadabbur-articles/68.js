@@ -907,6 +907,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "68:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Pronoun Turns Plural",
+          "bn": "সর্বনাম যখন বহুবচন হলো"
+        },
+        "p": [
+          {
+            "en": "Inna balawnahum kama balawna ashab al-jannah, idh aqsamu la-yasrimunnaha musbihin: indeed, We have tested them as We tested the owners of the garden, when they swore they would cut its fruit in the early morning. The verses just before it, 68:10 to 68:16, drew one man in a run of single words, ending with the promise to brand him on the snout. Here the pronoun changes. It is no longer he but them, and the surah leaves the portrait for a story.",
+            "bn": "ইন্না বালাওনাহুম কামা বালাওনা আসহাবাল জান্নাহ, ইয আকসামূ লাইয়াসরিমুন্নাহা মুসবিহীন: আমি এদের পরীক্ষা করেছি, যেমন পরীক্ষা করেছিলাম বাগানের মালিকদের, যখন তারা কসম খেয়েছিল যে ভোরবেলা অবশ্যই এর ফল কেটে নেবে। ঠিক আগের আয়াতগুলো, ৬৮:১০ থেকে ৬৮:১৬, একের পর এক বিশেষণ দিয়ে একজন মানুষের ছবি এঁকেছে। শেষ হয়েছে তার নাকে দাগ দেওয়ার ঘোষণায়। এখানে এসে সর্বনাম বদলে যায়। আর সে নয়, এবার তারা। সূরাটি একজনের ছবি ছেড়ে একটা কাহিনিতে ঢোকে।"
+          },
+          {
+            "en": "Who are they? At-Tabari answers in his first line: the idolaters of Quraysh, whom Allah says He tried and tested. Al-Qurtubi, al-Baghawi and the Muyassar all name the people of Makkah. The sources agree on the listeners. Where they part, as later sections show, is over what the test was. The verse itself names only the comparison: what happened to them is like what happened to a garden's owners, a story the following verses tell in full and which other entries here treat verse by verse.",
+            "bn": "এরা কারা? তাবারী প্রথম বাক্যেই জবাব দেন: কুরাইশের মুশরিকরা, যাদের আল্লাহ পরখ করেছেন, পরীক্ষা করেছেন। কুরতুবী, বাগাভী আর মুয়াসসার সবাই বলেন মক্কাবাসীর কথা। শ্রোতা কারা, এ নিয়ে সূত্রগুলো একমত। মতভেদ পরীক্ষাটা কী ছিল, তা নিয়ে, যা পরের অংশগুলোতে আসবে। আয়াত নিজে শুধু তুলনাটুকু বলে: এদের সঙ্গে যা ঘটেছে, তা এক বাগানের মালিকদের সঙ্গে ঘটা ঘটনার মতো। সেই কাহিনি পরের আয়াতগুলো পুরোটা বলে, আর এখানকার অন্য লেখাগুলো আয়াত ধরে ধরে তা আলোচনা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Test, Not a Verdict",
+          "bn": "রায় নয়, পরীক্ষা"
+        },
+        "p": [
+          {
+            "en": "Balawna is the verb that carries the verse, and it comes twice: We tested them, as We tested. The commentators gloss it with the same small family of words. At-Tabari writes imtahannahum fa-khtabarnahum, We put them to trial and tested them, and repeats imtahanna for the garden's owners. Al-Qurtubi defines it in three words, al-ibtila' al-ikhtibar, trial is testing. Ibn Kathir gives ikhtabarnahum, and al-Baghawi glosses the second balawna with ibtalayna. None of them reads it as punishment.",
+            "bn": "আয়াতের ভার বইছে বালাওনা ক্রিয়াটি, আর তা এসেছে দুবার: আমি এদের পরীক্ষা করেছি, যেমন পরীক্ষা করেছিলাম। তাফসীরকারেরা একই গোত্রের কয়েকটি শব্দ দিয়ে এর ব্যাখ্যা দেন। তাবারী লেখেন ইমতাহান্নাহুম ফাখতাবারনাহুম, আমি তাদের যাচাই করেছি, পরখ করেছি। বাগানের মালিকদের বেলায়ও তিনি একই ইমতাহান্না ব্যবহার করেন। কুরতুবী তিনটি শব্দে সংজ্ঞা দেন: আল-ইবতিলা আল-ইখতিবার, অর্থাৎ পরীক্ষা মানে যাচাই। ইবন কাসীর লেখেন ইখতাবারনাহুম, আর বাগাভী দ্বিতীয় বালাওনার অর্থ দেন ইবতালাইনা। তাঁদের কেউই শব্দটিকে শাস্তি অর্থে পড়েন না।"
+          },
+          {
+            "en": "That matters for the whole story. The garden's owners were tested before anything was taken from them. Their test was the garden itself, ripe and ready, and the oath they swore over it. As-Sa'di makes the same point about the deniers of Makkah in a phrase worth keeping: Allah tested them bil-khayr, with good. A test, on this reading, is not yet a verdict. It is the question set before the answer is given, and the answer still belongs to the one being tested.",
+            "bn": "গোটা কাহিনির জন্য কথাটা গুরুত্বপূর্ণ। বাগানের মালিকদের কাছ থেকে কিছু কেড়ে নেওয়ার আগেই তাদের পরীক্ষা শুরু হয়েছিল। তাদের পরীক্ষা ছিল বাগানটাই, পাকা ফলে ভরা, কাটার অপেক্ষায়। আর ছিল সেই কসম, যা তারা এর উপর খেয়েছিল। মক্কার অস্বীকারকারীদের সম্পর্কে সা'দীও একই কথা বলেন, আর তাঁর শব্দটা মনে রাখার মতো: আল্লাহ তাদের পরীক্ষা করেছেন বিল-খাইর, অর্থাৎ কল্যাণ দিয়ে। এ পাঠে পরীক্ষা মানে এখনো রায় নয়। এ হলো উত্তর দেওয়ার আগের প্রশ্ন, আর উত্তরটা এখনো যাকে পরীক্ষা করা হচ্ছে তার হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hunger, Plenty or a Messenger",
+          "bn": "ক্ষুধা, প্রাচুর্য নাকি রাসূল"
+        },
+        "p": [
+          {
+            "en": "On what the test of Makkah was, the commentators give three answers. The first is hardship. Al-Baghawi writes that Allah tested the people of Makkah bil-qaht wal-ju', with drought and hunger, and the Muyassar says the same in its own words. Al-Qurtubi tells it as a sequence. We gave them wealth, he paraphrases, so that they would be grateful, not insolent; when they grew insolent and took Muhammad ﷺ as an enemy, We tried them with hunger and drought, as We tried the people of the garden.",
+            "bn": "মক্কার পরীক্ষা কী ছিল, এ প্রশ্নে তাফসীরকারেরা তিনটি জবাব দেন। প্রথম জবাব কষ্ট। বাগাভী লেখেন, আল্লাহ মক্কাবাসীকে পরীক্ষা করেছেন বিল-কাহতি ওয়াল-জূ', অর্থাৎ খরা আর ক্ষুধা দিয়ে। মুয়াসসারও নিজের ভাষায় একই কথা বলে। কুরতুবী বিষয়টা সাজান ধাপে ধাপে। তাঁর ব্যাখ্যায় আল্লাহ যেন বলছেন: আমি তাদের সম্পদ দিয়েছিলাম, যাতে তারা শোকর করে, দম্ভ না করে। যখন তারা দম্ভ করল আর মুহাম্মাদ ﷺ-এর সঙ্গে শত্রুতা শুরু করল, তখন আমি তাদের ক্ষুধা আর খরা দিয়ে পরীক্ষা করলাম, যেমন পরীক্ষা করেছিলাম বাগানের লোকদের।"
+          },
+          {
+            "en": "The second answer is ease. As-Sa'di reads the test as good things granted and time allowed: Allah gave these deniers respite and supplied them with wealth, children, long life and the like, whatever suited their desires. This was not, he says, because they were honoured before Him; it may have been istidraj, a drawing-on by degrees from where they do not perceive. Their being deceived by it, he adds, matches the deception of the garden's owners. The list echoes 68:14, where wealth and children were the man's ground for pride.",
+            "bn": "দ্বিতীয় জবাব স্বাচ্ছন্দ্য। সা'দী পরীক্ষাটাকে পড়েন কল্যাণ দান আর সময় দেওয়া হিসেবে। তাঁর ভাষায়, আল্লাহ এই অস্বীকারকারীদের অবকাশ দিয়েছেন, সম্পদ, সন্তান, দীর্ঘ আয়ু আর এ রকম আরও যা তাদের মনমতো, তা দিয়ে তাদের ভরিয়ে দিয়েছেন। তিনি বলেন, এটা আল্লাহর কাছে তাদের মর্যাদার কারণে নয়। হতে পারে এ ছিল ইসতিদরাজ, অর্থাৎ এমনভাবে ধীরে ধীরে টেনে নেওয়া যে তারা টেরই পায় না। তিনি যোগ করেন, এতে তাদের ধোঁকা খাওয়া বাগানের মালিকদের ধোঁকা খাওয়ার মতোই। তালিকাটা ৬৮:১৪ আয়াতের কথা মনে করিয়ে দেয়, যেখানে সম্পদ আর সন্তান ছিল সেই লোকটির অহংকারের ভিত্তি।"
+          },
+          {
+            "en": "The third answer is a gift of another kind. Ibn Kathir calls the story a parable Allah struck for the disbelievers of Quraysh, over the great mercy He gave them and the immense blessing He granted: His sending Muhammad ﷺ to them. They met it, he says, with denial, rejection and war. On this reading the test was the Messenger himself. Each answer has its holders, and nothing in the fetched texts settles between them; this article leaves the three side by side, as the sources do.",
+            "bn": "তৃতীয় জবাব অন্য রকম এক দান। ইবন কাসীর কাহিনিটিকে বলেন কুরাইশের কাফিরদের জন্য আল্লাহর দেওয়া উপমা। আল্লাহ তাদের বিরাট রহমত দিয়েছিলেন, বিশাল নিয়ামত দিয়েছিলেন: তাদের কাছে মুহাম্মাদ ﷺ-কে পাঠিয়েছিলেন। তাঁর ভাষায়, তারা এর জবাব দিয়েছিল অস্বীকার, প্রত্যাখ্যান আর যুদ্ধ দিয়ে। এ পাঠে পরীক্ষাটা ছিল রাসূল নিজেই। প্রতিটি জবাবের পক্ষে বলার লোক আছেন, আর এখানে আনা তাফসীরগুলোর কোনোটিই তিনটির মধ্যে ফয়সালা করে না। এ লেখাও তিনটিকে পাশাপাশি রেখে দেয়, যেমন সূত্রগুলো রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Readings in Ma'arif",
+          "bn": "মাআরিফুল কুরআনের দুই পাঠ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an holds two of these answers at once. It first reads the test as favour: the greatest favour upon the Makkans was the coming of the Messenger ﷺ, and besides this their trade flourished and they prospered, a test of whether they would be grateful and believe, or persist in denial. If they persisted, they should take a lesson from the garden's owners. This reading, it says, holds even if the verses are Makkan. It then adds that most commentators take them to be Madani.",
+            "bn": "মাআরিফুল কুরআন এই জবাবগুলোর দুটিকে একসঙ্গে ধরে রাখে। প্রথমে পরীক্ষাটাকে পড়ে অনুগ্রহ হিসেবে। মক্কাবাসীর উপর সবচেয়ে বড় অনুগ্রহ ছিল রাসূল ﷺ-এর আগমন। তার উপর তাদের ব্যবসা জমজমাট ছিল, তারা সচ্ছল ছিল। এ ছিল পরীক্ষা, তারা শোকর করে ঈমান আনে, নাকি জেদ ধরে অস্বীকারেই থেকে যায়। অস্বীকারে থাকলে বাগানের মালিকদের কাহিনি থেকে শিক্ষা নেওয়া উচিত। গ্রন্থটি বলে, আয়াতগুলোকে মাক্কী ধরলেও এই ব্যাখ্যা খাটে। এরপর যোগ করে, বেশিরভাগ তাফসীরকার এগুলোকে মাদানী মনে করেন।"
+          },
+          {
+            "en": "On that Madani reading, Ma'arif says, the test meant here is a terrible famine that gripped Makkah for several years after the Prophet ﷺ prayed against its people, until they ate carrion and the leaves of trees and begged him to pray for relief, and it places this after the migration. It names no collection for the account. Whether the verses are Makkan or Madani is Ma'arif's claim to make, and this article reports it as Ma'arif's without settling it.",
+            "bn": "মাআরিফুল কুরআন বলে, মাদানী পাঠে এখানে যে পরীক্ষার কথা, তা এক ভয়াবহ দুর্ভিক্ষ। নবী ﷺ মক্কাবাসীর বিরুদ্ধে দোয়া করার পর সেই দুর্ভিক্ষ কয়েক বছর মক্কাকে চেপে ধরে রেখেছিল। মানুষ মরা পশু আর গাছের পাতা খেতে বাধ্য হয়েছিল, শেষে তারা নবী ﷺ-এর কাছে মুক্তির দোয়া চেয়ে মিনতি করেছিল। গ্রন্থটি ঘটনাটিকে হিজরতের পরে স্থাপন করে, তবে কোনো হাদিসগ্রন্থের নাম দেয় না। আয়াতগুলো মাক্কী না মাদানী, এ দাবি মাআরিফুল কুরআনের। এ লেখা দাবিটি তাদের নামেই জানায়, কোনো ফয়সালা দেয় না।"
+          },
+          {
+            "en": "A famine of this kind is recorded in Sahih al-Bukhari (1007), from 'Abdullah ibn Mas'ud (RA), in a narration that is not attached to this verse and does not mention the garden. When the Prophet ﷺ saw the people turning away from Islam, he said: O Allah! Send (famine) years on them for (seven years) like the seven years (of famine during the time) of (Prophet) Joseph. The narration ties the event to 44:10, not to 68:17, and gives no date; nothing here builds on it beyond that.",
+            "bn": "এ ধরনের এক দুর্ভিক্ষের কথা আছে সহীহ বুখারীতে (১০০৭), আবদুল্লাহ ইবন মাসঊদ (রাঃ)-এর বর্ণনায়। তবে বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়, বাগানের কথাও এতে নেই। নবী ﷺ যখন দেখলেন মানুষ ইসলাম থেকে মুখ ফিরিয়ে নিচ্ছে, তিনি বললেন: হে আল্লাহ! ইউসুফ (আঃ)-এর সময়ের দুর্ভিক্ষের সাতটি বছরের মতো সাতটি বছর এদের উপর পাঠাও। বর্ণনাটি ঘটনাটিকে যুক্ত করেছে ৪৪:১০ আয়াতের সঙ্গে, ৬৮:১৭ আয়াতের সঙ্গে নয়, আর কোনো সময়ও উল্লেখ করেনি। এর বাইরে এ লেখা এর উপর কিছু দাঁড় করায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Story Its Hearers Knew",
+          "bn": "শ্রোতাদের চেনা কাহিনি"
+        },
+        "p": [
+          {
+            "en": "Why this garden? Al-Qurtubi gives a short answer in passing. The comparison is with ahl al-jannah al-ma'ruf khabaruha 'indahum, the people of the garden whose story was known among them. It lay, he says, in the land of Yemen, near them, some farsakhs from San'a', and it is also said two. A comparison works best when the listener already holds one half of it. The Makkans were not handed a distant tale; they were reminded of one they already knew, from a land near them.",
+            "bn": "এই বাগানই কেন? কুরতুবী প্রসঙ্গক্রমে ছোট্ট একটা জবাব দেন। তুলনাটা আহলুল জান্নাতিল মা'রূফি খাবারুহা ইনদাহুম-এর সঙ্গে, অর্থাৎ সেই বাগানের লোকদের সঙ্গে, যাদের খবর এদের কাছে জানা ছিল। তাঁর ভাষায়, বাগানটি ছিল ইয়েমেনে, এদের কাছাকাছি, সানআ থেকে কয়েক ফারসাখ দূরে। এ-ও বলা হয়, দুই ফারসাখ। তুলনা সবচেয়ে কাজ করে, যখন শ্রোতার হাতে আগে থেকেই তার একটা দিক থাকে। মক্কাবাসীকে দূর দেশের কোনো গল্প শোনানো হয়নি। তাদের মনে করিয়ে দেওয়া হয়েছে তাদেরই জানা এক কাহিনি, কাছের এক দেশের।"
+          },
+          {
+            "en": "The reports about the place are relayed, not settled. Al-Baghawi gives one from Ibn Abbas (RA), through Muhammad ibn Marwan and al-Kalbi: an orchard in Yemen called ad-Darawan, two farsakhs short of San'a'. Al-Qurtubi also reports, with the words it is said, that its owners lived a little after 'Isa (AS) was raised. Ma'arif al-Qur'an mentions others who place it in Abyssinia and says the owners were of the People of the Book. The verse names none of this, and the entries on 68:24 and 68:26 set the details out.",
+            "bn": "জায়গাটি নিয়ে বর্ণনাগুলো শুধু উদ্ধৃত হয়েছে, মীমাংসা হয়নি। বাগাভী ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন, মুহাম্মাদ ইবন মারওয়ান ও কালবীর সূত্রে: ইয়েমেনে আদ-দারওয়ান নামে এক বাগান, সানআর দুই ফারসাখ আগে। কুরতুবীও 'বলা হয়' কথাটি দিয়ে জানান, বাগানের মালিকেরা ছিল ঈসা (আঃ)-কে তুলে নেওয়ার কিছু পরের লোক। মাআরিফুল কুরআন উল্লেখ করে, কেউ কেউ বাগানটিকে হাবশায় বলেছেন, আর মালিকেরা ছিল আহলে কিতাবের লোক। আয়াত এর কোনোটিই বলে না। বিস্তারিত আছে ৬৮:২৪ ও ৬৮:২৬ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Finding the Point of Likeness",
+          "bn": "মিলটা কোথায়"
+        },
+        "p": [
+          {
+            "en": "Kama, as, joins two peoples, and each commentator finds the likeness in a different place. For as-Sa'di it lies in self-deception. The garden's owners, partners in it, saw its fruit bloom and its trees ripen, and the time of cutting arrive. They were certain it was in their hands and under their command, with nothing to stop them, and so they swore without exception. They did not know, he says, that Allah was lying in wait. The deniers were deceived by their plenty in the same way.",
+            "bn": "কামা, অর্থাৎ যেমন, শব্দটি দুই জাতিকে জুড়ে দেয়, আর প্রত্যেক তাফসীরকার মিলটা খোঁজেন ভিন্ন জায়গায়। সা'দীর কাছে মিলটা আত্মপ্রবঞ্চনায়। বাগানের মালিকেরা ছিল এর অংশীদার। তারা দেখল ফল ঝলমল করছে, গাছ পেকে উঠেছে, কাটার সময় এসে গেছে। তারা নিশ্চিত হয়ে গেল, বাগান তাদের হাতের মুঠোয়, তাদের হুকুমের অধীন, আটকানোর কেউ নেই। তাই তারা কোনো ব্যতিক্রম না রেখেই কসম খেল। তাঁর ভাষায়, তারা জানত না যে আল্লাহ ওত পেতে আছেন। অস্বীকারকারীরাও নিজেদের প্রাচুর্যে ঠিক এভাবেই ধোঁকা খেয়েছিল।"
+          },
+          {
+            "en": "For al-Qurtubi the likeness lies in a right withheld. The garden belonged to a man who paid Allah's due from it; when he died it passed to his sons, who kept its good from people and were miserly with Allah's right in it, and Allah destroyed it in a way they could not ward off. The Makkans, in his paraphrase, were given wealth to be grateful and grew insolent instead. In both, what was given carried a claim, and the claim was refused.",
+            "bn": "কুরতুবীর কাছে মিলটা আটকে রাখা হকে। বাগানটি ছিল এমন এক মানুষের, যিনি এ থেকে আল্লাহর হক আদায় করতেন। তিনি মারা গেলে বাগান গেল তাঁর ছেলেদের হাতে। তারা মানুষকে এর কল্যাণ থেকে বঞ্চিত করল, এতে আল্লাহর যে হক ছিল, তাতে কৃপণতা করল। ফলে আল্লাহ বাগানটি এমনভাবে ধ্বংস করলেন যে তারা ঠেকাতে পারল না। তাঁর ব্যাখ্যায় মক্কাবাসীকেও সম্পদ দেওয়া হয়েছিল শোকরের জন্য, তারা উল্টো দম্ভ করল। দুই ক্ষেত্রেই যা দেওয়া হয়েছিল, তার উপর একটা দাবি ছিল, আর সেই দাবি অস্বীকার করা হয়েছিল।"
+          },
+          {
+            "en": "Ibn Kathir draws the line between a mercy and its refusal. The Quraysh were sent the Messenger and answered with denial; the garden's owners, he says, swore to cut the fruit by night so that no poor person or beggar would know of them, the whole crop would stay theirs and they would give none of it in charity. On each reading the two halves meet at the same point: a gift held as though no one else had a share in it, not even its Giver.",
+            "bn": "ইবন কাসীর রেখা টানেন রহমত আর তা প্রত্যাখ্যানের মাঝে। কুরাইশের কাছে রাসূল পাঠানো হয়েছিল, তারা অস্বীকার দিয়ে জবাব দিল। আর বাগানের মালিকেরা, তাঁর ভাষায়, কসম খেয়েছিল রাতেই ফল কেটে নেবে, যাতে কোনো গরিব বা ভিক্ষুক তাদের টের না পায়, পুরো ফসল তাদের থাকে, আর এ থেকে কিছুই সদকা করতে না হয়। প্রতিটি পাঠেই দুই দিক মেলে একই বিন্দুতে: এমন এক দান, যা আঁকড়ে রাখা হয়েছে যেন এতে আর কারও কোনো ভাগ নেই, এমনকি দাতারও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cutting at the Edge of Dawn",
+          "bn": "ভোরের মুখে ফল কাটা"
+        },
+        "p": [
+          {
+            "en": "Idh aqsamu la-yasrimunnaha: when they swore they would surely cut it. Al-Qurtubi explains the verb. As-sarm is cutting; it is said sarama al-'idhq 'an al-nakhla, he cut the date cluster from the palm, and asrama al-nakhl, the palms are ready for cutting, as it is said that the colt is ready to ride or the crop is ready to reap. The word itself tells the hearer the season: the fruit was ripe, and nothing but the owners' hands stood between it and the basket.",
+            "bn": "ইয আকসামূ লাইয়াসরিমুন্নাহা: যখন তারা কসম খেল, অবশ্যই তারা এর ফল কেটে নেবে। কুরতুবী ক্রিয়াটির ব্যাখ্যা দেন। আস-সারম মানে কেটে ফেলা। বলা হয় সারামাল ইযকা আনিন নাখলাহ, সে খেজুর গাছ থেকে কাঁদিটা কেটে নিল। আবার বলা হয় আসরামান নাখল, অর্থাৎ খেজুর গাছ কাটার উপযুক্ত হয়েছে। ঠিক যেমন বলা হয়, ঘোড়ার বাচ্চাটা চড়ার উপযুক্ত হয়েছে, কিংবা ফসল কাটার সময় হয়েছে। শব্দটাই শ্রোতাকে মৌসুমটা জানিয়ে দেয়। ফল পেকে গেছে, আর ঝুড়ি পর্যন্ত পৌঁছাতে মাঝখানে শুধু মালিকদের হাত বাকি।"
+          },
+          {
+            "en": "Musbihin, at the coming of morning, fixes the hour, and the sources tilt it toward darkness. At-Tabari keeps it plain: they swore to cut the fruit idha asbahu, when they woke into morning. The Muyassar adds early, mubakkirin. Al-Baghawi and al-Qurtubi, in reports from Ibn Abbas (RA), put the hour bi-sudfatin min al-layl, in the last dimness of night, before the poor could notice, and Ibn Kathir's paraphrase says laylan, by night. The hour was chosen for the people it would leave out.",
+            "bn": "মুসবিহীন, অর্থাৎ সকাল হতেই, শব্দটা সময় বেঁধে দেয়, আর সূত্রগুলো সেই সময়টাকে অন্ধকারের দিকে ঠেলে দেয়। তাবারী সোজা কথায় রাখেন: তারা কসম খেয়েছিল ফল কাটবে ইযা আসবাহূ, যখন সকাল হবে। মুয়াসসার যোগ করে মুবাক্কিরীন, অর্থাৎ খুব ভোরে। বাগাভী ও কুরতুবী ইবন আব্বাস (রাঃ)-এর বর্ণনায় সময়টা বলেন বিসুদফাতিম মিনাল লাইল, রাতের শেষ আবছায়ায়, যাতে মিসকীনরা টের না পায়। আর ইবন কাসীরের ব্যাখ্যায় শব্দটা লাইলান, অর্থাৎ রাতে। সময়টা বাছা হয়েছিল তাদের কথা ভেবে, যাদের বাইরে রাখা হবে।"
+          },
+          {
+            "en": "The Muyassar states the aim in one clause: so that none but they would eat of it, not the needy nor any like them. What they left out of the oath belongs to the next verse, 68:18, and what came upon the garden while they slept is told at 68:19. Al-Qurtubi also draws a ruling here on sharing a harvest with those present, tied to 6:141, and weighs a reported ban on reaping at night; 68:24 sets both out, and they are not repeated here.",
+            "bn": "মুয়াসসার উদ্দেশ্যটা এক বাক্যে বলে দেয়: যাতে তারা ছাড়া আর কেউ, মিসকীন বা তাদের মতো কেউ, এ থেকে খেতে না পায়। কসমে তারা কী বাদ দিয়েছিল, তা পরের আয়াত ৬৮:১৮-এর বিষয়। আর তারা ঘুমিয়ে থাকার সময় বাগানের উপর কী নেমে এসেছিল, তা বলা হয়েছে ৬৮:১৯ আয়াতে। কুরতুবী এখানে উপস্থিত লোকদের ফসলের ভাগ দেওয়ার একটি বিধানও টানেন, যা ৬:১৪১ আয়াতের সঙ্গে যুক্ত। রাতে ফসল কাটা নিষেধের এক বর্ণনাও তিনি বিচার করেন। দুটিই ৬৮:২৪ আয়াতের লেখায় আছে, এখানে আর পুনরাবৃত্তি করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What My Blessings Are Asking",
+          "bn": "নিয়ামতগুলো আমাকে কী জিজ্ঞেস করে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse compares one people to another: the deniers of Makkah who first heard it, and the owners of one garden in a story. It describes what the text describes and licenses nothing against any living person or community. It gives no reader the right to read a famine, a failed harvest or a lost business today as proof against a people or a neighbour. None of the commentaries fetched for this verse attaches a sound hadith to it, and the famine narration above is not about this verse.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এক জাতিকে আরেক জাতির সঙ্গে তুলনা করে: মক্কার সেই অস্বীকারকারীরা, যারা প্রথম এটি শুনেছিল, আর এক কাহিনির একটি বাগানের মালিকেরা। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। জীবিত কোনো ব্যক্তি বা জনগোষ্ঠীর বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। আজকের কোনো দুর্ভিক্ষ, নষ্ট ফসল বা ডুবে যাওয়া ব্যবসাকে কোনো জাতি বা প্রতিবেশীর বিরুদ্ধে প্রমাণ হিসেবে পড়ার অধিকার এটি কোনো পাঠককে দেয় না। এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো সহীহ হাদিস যুক্ত করেনি, আর উপরের দুর্ভিক্ষের বর্ণনাটি এ আয়াত নিয়ে নয়।"
+          },
+          {
+            "en": "What the verse hands the reader is a question about himself. Whichever reading one follows, the first listeners were tested by what they were given or by what was taken, and the garden's owners by a harvest they thought was already theirs. Most of us hold something of the kind: an income, health, a family, a plan for tomorrow sealed in our minds as firmly as an oath. The verse asks what each of these is testing in me, and whether I am answering with gratitude or with certainty that it is mine.",
+            "bn": "আয়াতটি পাঠকের হাতে তুলে দেয় নিজের সম্পর্কে একটা প্রশ্ন। যে পাঠই ধরা হোক, প্রথম শ্রোতাদের পরীক্ষা হয়েছিল যা দেওয়া হয়েছিল তা দিয়ে, কিংবা যা কেড়ে নেওয়া হয়েছিল তা দিয়ে। আর বাগানের মালিকদের পরীক্ষা হয়েছিল এমন এক ফসল দিয়ে, যাকে তারা আগেই নিজেদের ভেবে বসেছিল। আমাদের বেশিরভাগের হাতেই এমন কিছু আছে: আয়, সুস্থতা, পরিবার, কিংবা আগামীকালের এমন পরিকল্পনা, যা মনে কসমের মতো পাকা হয়ে আছে। আয়াতটি জিজ্ঞেস করে, এগুলোর প্রত্যেকটি আমার ভেতরে কী পরীক্ষা করছে, আর আমি জবাব দিচ্ছি শোকর দিয়ে, নাকি এই নিশ্চয়তা দিয়ে যে এসব আমারই।"
+          }
+        ]
+      }
+    ]
+  },
   "68:19": {
     "sections": [
       {
