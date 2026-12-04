@@ -307,6 +307,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "82:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words Close a Question",
+          "bn": "ছয় শব্দে প্রশ্নের সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "Fi ayyi suratin ma sha'a rakkabak: in whatever form He willed, He assembled you. The verse is six Arabic words, and it does not stand on its own. It completes a question that opens at 82:6, O man, what has deceived you about your Lord, the Generous, and runs through 82:7, who created you, then proportioned you, then balanced you. The verse brings in no new subject. The one acting is still the Lord of 82:6, and the one addressed is the same person, now shown the details of his own making.",
+            "bn": "ফী আইয়ি সূরাতিম মা শাআ রাক্কাবাক: যে আকৃতিতে তিনি চেয়েছেন, সেই আকৃতিতে তোমাকে জুড়ে গড়েছেন। আয়াতটি ছয়টি আরবি শব্দের, আর একা দাঁড়িয়ে নেই। ৮২:৬ আয়াতে একটি প্রশ্ন শুরু হয়েছিল: হে মানুষ, কিসে তোমাকে তোমার মহান রবের ব্যাপারে ধোঁকায় ফেলল? মাঝখানে ৮২:৭: যিনি তোমাকে সৃষ্টি করেছেন, তারপর সুঠাম করেছেন, তারপর ভারসাম্যপূর্ণ করেছেন। সেই প্রশ্নের শেষটুকু এখানে। নতুন কোনো কর্তা এ আয়াতে আসেনি। কাজ করছেন ৮২:৬-এর সেই রবই, আর যাকে বলা হচ্ছে সে সেই একই মানুষ, যার সামনে এখন তার নিজের গড়নের খুঁটিনাটি মেলে ধরা হলো।"
+          },
+          {
+            "en": "Al-Muyassar reads the three verses as a single sentence with a rebuke inside it. It addresses the human being who denies the resurrection: what made you deceived about your Lord, the Bountiful, abundant in good, deserving of thanks and obedience? Is He not the One who created you, evened your make, balanced you, and assembled you to carry out your functions, creating you in whatever form He willed? The answer to the question is not given in a statement. It is given in the listener's own body, and this verse is the last piece of that answer.",
+            "bn": "মুয়াসসার তিনটি আয়াতকে একটি বাক্য হিসেবে পড়ে, যার ভেতরে লুকিয়ে আছে ভর্ৎসনা। সম্বোধন সেই মানুষকে, যে পুনরুত্থান অস্বীকার করে: তোমার দাতা রব, যাঁর কল্যাণ অফুরান, যিনি শোকর আর আনুগত্যের হকদার, তাঁর ব্যাপারে কিসে তোমাকে ধোঁকায় ফেলল? তিনিই কি তোমাকে সৃষ্টি করেননি, তোমার গড়ন সুঠাম করেননি, তোমাকে ভারসাম্য দেননি? তোমার কাজগুলো চালানোর উপযোগী করে তোমাকে জুড়ে দেননি, যে আকৃতিতে চেয়েছেন সে আকৃতিতে বানাননি? প্রশ্নের জবাব তাই কোনো ঘোষণায় আসে না। জবাব শ্রোতার নিজের শরীরেই, আর এ আয়াত সেই জবাবের শেষ টুকরো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Likeness of Kin",
+          "bn": "আত্মীয়ের সঙ্গে চেহারার মিল"
+        },
+        "p": [
+          {
+            "en": "The first reading takes form to mean likeness. At-Tabari records it from Mujahid, with his chain through Ibn Abi Najih: in whatever likeness, of a father, a mother, a maternal uncle or a paternal uncle. Ibn Kathir opens his comment on the verse with the same words from Mujahid, and al-Qurtubi gives them with an addition: or others besides them. Al-Baghawi attributes the gloss to three men together, Mujahid, al-Kalbi and Muqatil. On this reading the verse concerns which relatives a child will come to resemble, and the choosing belongs to Allah.",
+            "bn": "প্রথম ব্যাখ্যায় সূরা বা আকৃতির মানে সাদৃশ্য। তাবারী নিজের সনদে, ইবন আবী নাজীহের সূত্রে, মুজাহিদ থেকে এটি এনেছেন: যে সাদৃশ্যে চেয়েছেন, বাবার, মায়ের, মামার বা চাচার। ইবন কাসীর আয়াতের আলোচনা শুরুই করেন মুজাহিদের এই কথা দিয়ে। কুরতুবীও একই কথা আনেন, সঙ্গে জুড়ে দেন: অথবা তাঁরা ছাড়া অন্য কারও। বাগাভী ব্যাখ্যাটি তিনজনের নামে একসঙ্গে দেন: মুজাহিদ, কালবী ও মুকাতিল। এ পড়ায় আয়াতের বক্তব্য হলো, শিশু কোন আত্মীয়ের মতো দেখতে হবে, আর সেই বাছাই আল্লাহর হাতে।"
+          },
+          {
+            "en": "Ibn Kathir sets beside this reading a report from the Two Sahihs, from Abu Hurayrah (RA), about a man puzzled by the colour of his newborn son, whom the Prophet ﷺ answered with a question about his camels. Its wording and number are given in the article on 82:6 and are not repeated here. The report does not mention this verse. Ibn Kathir brings it straight after setting aside a weaker report, as the sound narration on the same theme: a trait carried down from earlier forebears, which is exactly what Mujahid's gloss describes.",
+            "bn": "এ ব্যাখ্যার পাশে ইবন কাসীর দুই সহীহ গ্রন্থ থেকে আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা রাখেন। এক ব্যক্তি সদ্যোজাত ছেলের গায়ের রং দেখে হতবুদ্ধি হয়ে পড়েছিল, আর নবী ﷺ তাকে জবাব দিয়েছিলেন তার উটগুলো নিয়ে প্রশ্ন করে। বর্ণনাটির পুরো ভাষ্য আর নম্বর ৮২:৬ আয়াতের প্রবন্ধে আছে, এখানে আর দেওয়া হলো না। এতে এ আয়াতের উল্লেখ নেই। দুর্বলতর একটি বর্ণনা সরিয়ে রাখার ঠিক পরেই ইবন কাসীর এটি আনেন, একই বিষয়ের সহীহ বর্ণনা হিসেবে। বিষয়টি হলো পূর্বপুরুষ থেকে নেমে আসা বৈশিষ্ট্য, মুজাহিদের ব্যাখ্যা ঠিক যার কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Form That Could Differ",
+          "bn": "অন্য আকৃতিও হতে পারত"
+        },
+        "p": [
+          {
+            "en": "The second reading takes the verse as a statement of power. At-Tabari records 'Ikrimah: if He willed, in the form of an ape, and if He willed, in the form of a pig; and Abu Salih: a pig or a donkey. Ibn Kathir gives Abu Salih's list as a dog, a donkey or a pig. Al-Qurtubi names 'Ikrimah and Abu Salih together: if He willed, in the form of a human, and if He willed, a donkey, an ape or a pig. Ibn Kathir adds Qatadah's words on the verse, sworn by Allah: our Lord is able to do that.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় আয়াতটি আল্লাহর কুদরতের ঘোষণা। তাবারী ইকরিমা থেকে আনেন: চাইলে বানরের আকৃতিতে, চাইলে শূকরের আকৃতিতে। আবু সালিহ থেকে আনেন: শূকর অথবা গাধা। ইবন কাসীরের বর্ণনায় আবু সালিহের তালিকা কুকুর, গাধা বা শূকর। কুরতুবী ইকরিমা আর আবু সালিহের নাম একসঙ্গে নেন: চাইলে মানুষের আকৃতিতে, চাইলে গাধা, বানর বা শূকরের আকৃতিতে। ইবন কাসীর এর সঙ্গে কাতাদার কথাও আনেন, যিনি আল্লাহর কসম খেয়ে বলেছিলেন: আমাদের রব এমনটা করতে সক্ষম।"
+          },
+          {
+            "en": "Al-Baghawi records the same sense from al-Farra': if He willed, in the form of a human, and if He willed, in the form of a beast or some other animal. As-Sa'di folds it into the rebuke itself. Whatever deceived man, he says, comes only from his own ignorance, wrongdoing, stubbornness and high-handedness; so let him praise Allah that He did not make his form the form of a dog or a donkey, or of animals like them. That, as-Sa'di concludes, is why the verse says: in whatever form He willed, He assembled you.",
+            "bn": "বাগাভী একই অর্থ আনেন ফাররা থেকে: চাইলে মানুষের আকৃতিতে, চাইলে চতুষ্পদ জন্তু বা অন্য কোনো প্রাণীর আকৃতিতে। সা'দী এ অর্থকে ভর্ৎসনার ভেতরেই গেঁথে দেন। তাঁর কথায়, মানুষ যে ধোঁকায় পড়ে, তার মূলে আছে কেবল তার মূর্খতা, জুলুম, জেদ আর বাড়াবাড়ি। কাজেই সে আল্লাহর প্রশংসা করুক যে তিনি তার আকৃতিকে কুকুর বা গাধা কিংবা এমন কোনো প্রাণীর আকৃতি বানাননি। সা'দী শেষ করেন এই বলে: এজন্যই আল্লাহ বলেছেন, যে আকৃতিতে তিনি চেয়েছেন, তোমাকে জুড়ে গড়েছেন।"
+          },
+          {
+            "en": "Ibn Kathir explains what this group meant. Allah, he writes, is able to create the drop in an ugly shape, among the animals whose make is repulsive; but by His power, His kindness and His forbearance He creates it in a shape that is fair, upright, balanced and complete, good to look at in appearance and bearing. On this reading the verse sets before the listener a road not taken. His form is human because Allah willed it so, and the same will could have made it otherwise. The gift lies in what was withheld as much as in what was given.",
+            "bn": "এই দলের কথার অর্থ ইবন কাসীর খুলে বলেন। আল্লাহ চাইলে শুক্রবিন্দুকে কুৎসিত গড়নের কোনো প্রাণীর বিশ্রী আকারে সৃষ্টি করতে পারতেন। কিন্তু নিজের কুদরত, দয়া আর সহনশীলতায় তিনি তাকে গড়েন সুন্দর, সোজা, ভারসাম্যপূর্ণ ও পূর্ণাঙ্গ আকারে, দেখতে সুশ্রী, অবয়বে সুঠাম। এ পড়ায় আয়াতটি শ্রোতাকে এমন এক পথ দেখায়, যে পথে তাকে নেওয়া হয়নি। তার আকৃতি মানুষের, কারণ আল্লাহ তা-ই চেয়েছেন, আর সেই ইচ্ছা চাইলে অন্যরকমও করতে পারত। যা দেওয়া হয়েছে তাতে যেমন অনুগ্রহ, যা দেওয়া হয়নি তাতেও তেমনই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Male or Female, Face by Face",
+          "bn": "ছেলে না মেয়ে, মুখে মুখে ভিন্নতা"
+        },
+        "p": [
+          {
+            "en": "Two further readings are on record. Al-Qurtubi relates from Makhul: if He willed, male, and if He willed, female. The form in question is then the child's sex, settled by the same will. Ma'arif al-Qur'an reads the verse as a sign of the Creator's skill in variety. Since the basic structure of all human beings is the same, it says, one might have expected their countless members to share one shape, size and set of features; instead each has features of his own that make him distinct, so that no one is confused with another.",
+            "bn": "আরও দুটি ব্যাখ্যা পাওয়া যায়। কুরতুবী মাকহুল থেকে বর্ণনা করেন: চাইলে ছেলে, চাইলে মেয়ে। তখন আকৃতি বলতে বোঝায় শিশুর লিঙ্গ, যা ঠিক হয় সেই একই ইচ্ছায়। মাআরিফুল কুরআন আয়াতটিকে পড়ে বৈচিত্র্যের ভেতর দিয়ে স্রষ্টার নৈপুণ্যের নিদর্শন হিসেবে। সব মানুষের মৌলিক কাঠামো একই। তাই ধরে নেওয়া যেত, অগণিত মানুষের গড়ন, মাপ আর চেহারা হবে একই রকম। অথচ প্রত্যেকের এমন নিজস্ব বৈশিষ্ট্য আছে, যা তাকে সবার থেকে আলাদা করে, কাউকে অন্য কারও সঙ্গে গুলিয়ে ফেলা যায় না।"
+          },
+          {
+            "en": "The sources lay these readings beside each other rather than against each other. Al-Qurtubi lists 'Ikrimah and Abu Salih, Makhul and Mujahid in turn and chooses none. Ibn Kathir backs Mujahid's reading with the camels report, then records the second group and explains its meaning without refuting it. At-Tabari, among the reports he gathers on the verse, places Mujahid next to 'Ikrimah and Abu Salih. This article does the same: it keeps the readings side by side, each with its names, and settles none of them. Each in its own way points the listener to a will that is not his.",
+            "bn": "সূত্রগুলো এসব ব্যাখ্যাকে পরস্পরের বিরুদ্ধে নয়, পাশাপাশি রাখে। কুরতুবী ইকরিমা ও আবু সালিহ, মাকহুল আর মুজাহিদকে একের পর এক উল্লেখ করেন, কাউকে বেছে নেন না। ইবন কাসীর মুজাহিদের ব্যাখ্যাকে উটের বর্ণনা দিয়ে সমর্থন করেন, তারপর দ্বিতীয় দলের কথা এনে তার অর্থ বুঝিয়ে দেন, খণ্ডন করেন না। তাবারী আয়াতের বর্ণনাগুলো জড়ো করার সময় মুজাহিদকে রাখেন ইকরিমা ও আবু সালিহের পাশে। এ প্রবন্ধও তা-ই করছে: প্রতিটি ব্যাখ্যা বক্তার নামসহ পাশাপাশি থাকছে, কোনোটির পক্ষে রায় দেওয়া হচ্ছে না। প্রতিটিই নিজের মতো করে শ্রোতাকে দেখায় এমন এক ইচ্ছা, যা তার নিজের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Fi and Ma Attach",
+          "bn": "ফী আর মা কোথায় বসে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi turns to the grammar. The preposition fi, in, attaches to rakkabak, He assembled you, and not to 'adalak in the verse before, on the reading of those who pronounce that verb with a light dal; for Arabic says 'adaltu ila, I turned towards a thing, and does not say 'adaltu fi. That, he notes, is why al-Farra' refused the light reading, since he took fi to attach to 'adalak. The variant readings themselves belong to 82:7, where at-Tabari calls both readings well known in the cities and sound in meaning, and prefers the doubled reading.",
+            "bn": "কুরতুবী এরপর ব্যাকরণে যান। ফী অর্থাৎ 'মধ্যে' অব্যয়টি যুক্ত রাক্কাবাক, তোমাকে জুড়ে গড়েছেন, ক্রিয়ার সঙ্গে। আগের আয়াতের আদালাক ক্রিয়ার সঙ্গে নয়, অন্তত যারা ওই ক্রিয়ার দাল হালকা উচ্চারণে পড়েন তাদের পড়ায়। কারণ আরবিতে বলা হয় আদালতু ইলা, কোনো কিছুর দিকে ফিরলাম, আদালতু ফী বলা হয় না। কুরতুবী জানান, এ কারণেই ফাররা হালকা পড়া মানেননি, কেননা তিনি ফী-কে আদালাকের সঙ্গে যুক্ত ধরেছিলেন। পড়ার এই ভিন্নতার মূল আলোচনা ৮২:৭ আয়াতের, যেখানে তাবারী দুটি পড়াকেই বিভিন্ন শহরে প্রচলিত ও অর্থে সঠিক বলেন, তবে তাশদীদওয়ালা পড়াকে অগ্রাধিকার দেন।"
+          },
+          {
+            "en": "At-Tabari's reason bears on this verse. Those who read the light form, he says, took the meaning as He turned you and inclined you towards whatever form He willed, a fair form or an ugly form, or the form of some relative of yours; but fi sits better in Arabic with the doubled verb than with the light. On ma, al-Qurtubi allows two analyses. It may be an emphasising connective, so that the sense is simply in whatever form He willed, He assembled you; or it may be conditional: in whatever form He wills to assemble you, He assembles you, a form other than the human included.",
+            "bn": "তাবারীর যুক্তি এ আয়াতকেও ছুঁয়ে যায়। তাঁর মতে, যারা হালকা পড়েছেন তারা অর্থ বুঝেছেন এভাবে: তিনি তোমাকে ফিরিয়েছেন, হেলিয়ে দিয়েছেন যে আকৃতির দিকে চেয়েছেন, সুন্দর হোক বা কুৎসিত, কিংবা তোমার কোনো আত্মীয়ের আকৃতি। তবে আরবিতে ফী তাশদীদওয়ালা ক্রিয়ার সঙ্গেই বেশি মানানসই। মা শব্দটি নিয়ে কুরতুবী দুটি বিশ্লেষণের সুযোগ রাখেন। এটি জোর দেওয়ার জন্য আসা বাড়তি শব্দ হতে পারে, তখন সোজা মানে: যে আকৃতিতে চেয়েছেন, তোমাকে গড়েছেন। আবার শর্তবাচকও হতে পারে: যে আকৃতিতে তোমাকে গড়তে চান, সেভাবেই গড়েন, মানুষের বাইরের কোনো আকৃতি হলেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Chain That Does Not Hold",
+          "bn": "যে সনদ টেকে না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari also relays, with his chain through Mutahhar ibn al-Haytham from Musa ibn 'Ali ibn Rabah, from his father, from his grandfather, a report attributed to the Prophet ﷺ about a newborn's likeness and its ancestry, which ends with this verse. Ibn Kathir notes that Ibn Abi Hatim and at-Tabarani relay it by the same route. Al-Baghawi brings it only with the words it has come in the hadith, giving no chain, and al-Qurtubi's text on the verse opens with its closing words. None of them names a collection of sound reports for it.",
+            "bn": "তাবারী নিজের সনদে আরেকটি বর্ণনাও আনেন: মুতাহহার ইবনুল হাইসাম থেকে, তিনি মূসা ইবন আলী ইবন রাবাহ থেকে, তিনি তাঁর বাবা থেকে, তিনি তাঁর দাদা থেকে। বর্ণনাটি নবী ﷺ-এর দিকে সম্পৃক্ত, বিষয় নবজাতকের চেহারার মিল আর তার বংশধারা, আর শেষ হয় এ আয়াত দিয়ে। ইবন কাসীর জানান, ইবন আবী হাতিম ও তাবারানীও একই পথে এটি এনেছেন। বাগাভী কোনো সনদ ছাড়া শুধু 'হাদীসে এসেছে' বলে এটি উল্লেখ করেন, আর কুরতুবীর আলোচনা শুরুই হয় এর শেষাংশ দিয়ে। তাঁদের কেউই এর জন্য সহীহ হাদীসের কোনো সংকলনের নাম নেন না।"
+          },
+          {
+            "en": "Ibn Kathir weighs it plainly. Had this report been sound, he says, it would settle the meaning of the verse; but its chain is not established, and he names Mutahhar ibn al-Haytham as the reason. This article therefore records the report and its topic and builds nothing on it. No tafsir fetched for this verse attaches a sound hadith that mentions the verse itself. The sound report that Ibn Kathir sets beside the resemblance reading, the man and his camels, is a general narration: it is not attached to this verse, and its full text belongs with 82:6.",
+            "bn": "ইবন কাসীর এর ওজন মাপেন সোজাসুজি। তাঁর কথায়, বর্ণনাটি সহীহ হলে আয়াতের অর্থ নিয়ে এটিই চূড়ান্ত মীমাংসা হতো। কিন্তু এর সনদ প্রমাণিত নয়, আর কারণ হিসেবে তিনি মুতাহহার ইবনুল হাইসামের নাম নেন। এ প্রবন্ধ তাই বর্ণনাটির কথা আর তার বিষয়টুকুই জানাল, এর উপর কিছু দাঁড় করাল না। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতটির সরাসরি উল্লেখসহ কোনো সহীহ হাদীস আনেনি। চেহারার মিলের ব্যাখ্যার পাশে ইবন কাসীর যে সহীহ বর্ণনা রাখেন, উট আর তার মালিকের সেই ঘটনা, তা সাধারণ বর্ণনা। এ আয়াতের সঙ্গে তা যুক্ত নয়, আর তার পূর্ণ পাঠ আছে ৮২:৬-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Possibility, Not a Verdict",
+          "bn": "সম্ভাবনা, কোনো রায় নয়"
+        },
+        "p": [
+          {
+            "en": "The second reading needs a clarification. When 'Ikrimah, Abu Salih, Qatadah and al-Farra' speak of an ape, a pig, a dog or a donkey, they speak of what Allah was able to do and did not do. They describe no person and no people. The verse addresses every human being in the same words, and on this reading it tells each of them the same thing: your human form was His choice, not yours. It licenses nothing against any living person or community, and gives no ground for likening anyone's looks or anyone's people to an animal.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটি নিয়ে একটা কথা স্পষ্ট থাকা দরকার। ইকরিমা, আবু সালিহ, কাতাদা আর ফাররা যখন বানর, শূকর, কুকুর বা গাধার কথা বলেন, তখন তাঁরা বলছেন আল্লাহ কী করতে পারতেন অথচ করেননি। কোনো ব্যক্তি বা কোনো জাতির বর্ণনা তাঁরা দিচ্ছেন না। আয়াতটি প্রতিটি মানুষকে একই ভাষায় সম্বোধন করে, আর এ পড়ায় সবাইকে একই কথা বলে: তোমার মানুষের আকৃতি তাঁর বাছাই, তোমার নয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কারও চেহারা বা কারও জাতিকে কোনো প্রাণীর সঙ্গে তুলনা করার ভিত্তিও এতে নেই।"
+          },
+          {
+            "en": "The other readings carry the same caution. If a child's features come from whichever forebears Allah willed, a face is no verdict on anyone's worth; Ibn Kathir's sound report shows a father puzzled by his son's colour and answered with an inherited strain. On Makhul's reading, whether a child is a son or a daughter is likewise His decision. And on Ma'arif's reading, every face being distinct is part of the Creator's skill. On none of these readings is a person's form something he earned, so none leaves room for pride in his own looks or contempt for another's.",
+            "bn": "বাকি ব্যাখ্যাগুলোতেও একই সতর্কতা আছে। শিশুর চেহারা যদি আল্লাহর ইচ্ছামতো কোনো পূর্বপুরুষের দিক থেকে আসে, তবে চেহারা দিয়ে কারও মর্যাদা মাপা চলে না। ইবন কাসীরের আনা সহীহ বর্ণনায় এক বাবা ছেলের গায়ের রং দেখে হতবুদ্ধি হয়েছিলেন, আর জবাব পেয়েছিলেন বংশের ধারা থেকে আসা টানের কথায়। মাকহুলের ব্যাখ্যায় সন্তান ছেলে হবে না মেয়ে, সেটাও তাঁরই সিদ্ধান্ত। আর মাআরিফুল কুরআনের ব্যাখ্যায় প্রতিটি মুখ আলাদা হওয়াই স্রষ্টার নৈপুণ্যের অংশ। কোনো ব্যাখ্যাতেই মানুষের আকৃতি তার নিজের উপার্জন নয়। তাই নিজের চেহারা নিয়ে অহংকার বা অন্যের চেহারা নিয়ে তাচ্ছিল্যের জায়গা কোথাও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks Before the Reckoning",
+          "bn": "হিসাবের আগে শোকর"
+        },
+        "p": [
+          {
+            "en": "The next verse names what lies beneath the deception: no, but you deny the Recompense (82:9). Ibn Kathir explains it as the denial, in the heart, of the Hereafter, the recompense and the reckoning, which is what drives a person to oppose the Generous and meet Him with disobedience. Read in order, the verses make a pointed sequence. A person is shown his own creation step by step, down to the form he was given, and still turns away; on Ibn Kathir's reading, what keeps him turned away is a reckoning he has refused to believe in.",
+            "bn": "পরের আয়াত বলে দেয় এই ধোঁকার নিচে কী আছে: কখনো নয়, বরং তোমরা প্রতিদান দিবসকে অস্বীকার করো (৮২:৯)। ইবন কাসীরের ব্যাখ্যায়, অন্তরে আখিরাত, প্রতিদান আর হিসাবকে অস্বীকার করাই মানুষকে মহান রবের বিরোধিতায় নামায়, নাফরমানি নিয়ে তাঁর সামনে দাঁড় করায়। আয়াতগুলো পরপর পড়লে ক্রমটা চোখে পড়ে। মানুষকে ধাপে ধাপে তার নিজের সৃষ্টি দেখানো হলো, শেষে সেই আকৃতি পর্যন্ত যা তাকে দেওয়া হয়েছে। তবু সে মুখ ফিরিয়ে রাখে। ইবন কাসীরের ব্যাখ্যায়, তাকে ফিরিয়ে রাখে সেই হিসাব, যাতে বিশ্বাস করতে সে রাজি হয়নি।"
+          },
+          {
+            "en": "For the reader, the verse is a short lesson in gratitude. The features that came down from a parent or grandparent, the plain fact of being human, and a face like no one else's are each, on the readings above, the work of His will. As-Sa'di's instruction is the simplest response: praise Allah for the form He gave. The question of 82:6 then has an honest answer, which is that nothing should have deceived anyone about a Lord who assembled him with such care. What remains is to live in that body as a servant who knows who made it.",
+            "bn": "পাঠকের জন্য আয়াতটি শোকরের ছোট্ট এক পাঠ। বাবা-মা বা দাদা-দাদির কাছ থেকে পাওয়া চেহারার ছাপ, মানুষ হয়ে জন্মানোর সাদামাটা সত্য, আর এমন মুখ যা আর কারও মতো নয়: ওপরের ব্যাখ্যাগুলো অনুযায়ী এর প্রতিটিই তাঁর ইচ্ছার কাজ। সা'দীর নির্দেশটাই সবচেয়ে সহজ জবাব: যে আকৃতি তিনি দিয়েছেন, তার জন্য আল্লাহর প্রশংসা করুন। তখন ৮২:৬-এর প্রশ্নের সৎ জবাব দাঁড়ায় এই যে, যে রব এত যত্নে মানুষকে জুড়ে গড়েছেন, তাঁর ব্যাপারে কিছুতেই ধোঁকায় পড়ার কথা ছিল না। বাকি থাকে এই শরীর নিয়ে এমন বান্দা হয়ে বাঁচা, যে জানে কে একে গড়েছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "82:11": {
     "sections": [
       {

@@ -40505,6 +40505,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the stars that vanish by day and return by night remind you that what is hidden from your eyes still runs in the order Allah set for it.",
     "lessonBn": "দিনে হারিয়ে যাওয়া আর রাতে ফিরে আসা তারাগুলো আপনাকে মনে করিয়ে দিক: আপনার চোখের আড়ালে যা আছে, তাও আল্লাহর বেঁধে দেওয়া নিয়মেই চলছে।"
+  },
+  "82:8": {
+    "reflectionEn": "I did not choose my face. The nose from my father's side, the eyes of a grandmother I never met: none of it came by my choice, and no one asked whether I wanted to be human at all. The surah asks what has deceived me about my Generous Lord, then points to my own body for the answer: He created you, proportioned you, balanced you, and in whatever form He willed, He assembled you. Everything I see in the mirror was put together by a will that is not mine. That calls for thanks, not pride, and leaves no room to mock a face He assembled in someone else. So what, still, deceives me?",
+    "reflectionBn": "নিজের চেহারা আমি বেছে নিইনি। বাবার দিকের নাক, কিংবা যে দাদিকে কখনো দেখিনি তাঁর চোখ, কোনোটাই আমার পছন্দে আসেনি। মানুষ হয়ে জন্মাব কি না, সে কথাও কেউ আমাকে জিজ্ঞেস করেনি। সূরাটি আগে প্রশ্ন করে, কিসে তোমাকে তোমার মহান রবের ব্যাপারে ধোঁকায় ফেলল? তারপর জবাব দেখাতে আঙুল রাখে আমার নিজের শরীরে: তিনি তোমাকে সৃষ্টি করেছেন, সুঠাম করেছেন, ভারসাম্যপূর্ণ করেছেন, আর যে আকৃতিতে চেয়েছেন, সেভাবেই তোমাকে জুড়ে গড়েছেন। আয়নায় যা দেখি, তার সবটা গড়েছে এমন এক ইচ্ছা, যা আমার নয়। এর জবাব শোকর, অহংকার নয়। অন্যের চেহারা নিয়ে ঠাট্টারও জায়গা এখানে নেই, সে চেহারাও তো তাঁরই গড়া। তাহলে এখনো কিসে আমি ধোঁকায় পড়ে আছি?",
+    "pointsEn": [
+      "When I look in the mirror, is my first thought a complaint, a comparison, or thanks?",
+      "Which of my features came down from a parent or grandparent, and when did I last thank Allah for it instead of taking it for granted?",
+      "Have I ever mocked someone's looks, forgetting that the same will assembled their form as assembled mine?",
+      "If my form is a gift I did not earn, what am I doing with the body He put together?",
+      "What has deceived me about my Lord lately: His patience with me, my health, or simply forgetting who made me?"
+    ],
+    "pointsBn": [
+      "আয়নার সামনে দাঁড়ালে আমার প্রথম ভাবনা কোনটা: অভিযোগ, অন্যের সঙ্গে তুলনা, নাকি শোকর?",
+      "আমার কোন বৈশিষ্ট্যটা বাবা-মা বা দাদা-দাদির কাছ থেকে এসেছে? শেষ কবে এর জন্য আল্লাহর শোকর করেছি, নাকি একে এমনিই পাওনা ধরে নিয়েছি?",
+      "কারও চেহারা নিয়ে কি কখনো ঠাট্টা করেছি, ভুলে গিয়ে যে যিনি আমাকে গড়েছেন, তাকেও তিনিই গড়েছেন?",
+      "যে আকৃতি আমি নিজে অর্জন করিনি, তিনি জুড়ে দিয়েছেন, সেই শরীর দিয়ে আমি কী করছি?",
+      "ইদানীং কিসে আমি রবের ব্যাপারে ধোঁকায় পড়েছি: আমার প্রতি তাঁর ধৈর্যে, নিজের সুস্থতায়, নাকি কে আমাকে বানিয়েছেন সেটাই ভুলে গিয়ে?"
+    ],
+    "lessonEn": "Your form was assembled by Allah's will, not chosen by you; meet it with thanks and obedience, and never mock a form He assembled in someone else.",
+    "lessonBn": "আপনার আকৃতি আপনি বেছে নেননি, আল্লাহ নিজের ইচ্ছায় তা গড়েছেন। এর জবাব দিন শোকর আর আনুগত্য দিয়ে, আর অন্যের যে আকৃতি তিনি গড়েছেন, তা নিয়ে কখনো ঠাট্টা করবেন না।"
   }
 };
 
