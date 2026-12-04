@@ -159,6 +159,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Exception Now Spelled Out",
+          "bn": "ব্যতিক্রমের তালিকা এবার খোলা হল"
+        },
+        "p": [
+          {
+            "en": "The surah opened in 5:1 with a promise held open: lawful for you are the grazing livestock, except what is recited to you. As-Sa'di reads this verse as that recital, the thing Allah had referred them to. Before he explains a single item he lays down a rule: Allah forbids nothing except to guard His servants and shield them from the harm that lies in what is forbidden. Sometimes He makes that harm clear to them, he adds, and sometimes He does not.",
+            "bn": "সূরাটি ৫:১ আয়াতে একটি কথা খোলা রেখে শুরু হয়েছিল: গৃহপালিত চতুষ্পদ জন্তু তোমাদের জন্য হালাল, তবে যা তোমাদের পড়ে শোনানো হবে তা বাদে। সা'দীর মতে এ আয়াতই সেই পড়ে শোনানো অংশ, যার দিকে আল্লাহ আগেই ইঙ্গিত দিয়ে রেখেছিলেন। একটি জিনিসের ব্যাখ্যা শুরুর আগেই তিনি একটি মূলনীতি দাঁড় করান। আল্লাহ যা হারাম করেন, তা করেন কেবল বান্দাদের হেফাজতের জন্য, হারাম জিনিসের ভেতরে লুকানো ক্ষতি থেকে বাঁচাতে। তিনি আরও বলেন, সেই ক্ষতি আল্লাহ কখনো বান্দাদের সামনে খুলে বলেন, কখনো বলেন না।"
+          },
+          {
+            "en": "The verse moves in three steps: a list of forbidden things closed with the words that is fisq; two sentences opening with al-yawm, this day; and a return to food that opens a door for the one starved into need. Ibn Kathir calls the perfecting of the religion the greatest of Allah's favours on this community. That favour is announced in the middle of a list of food rules, not apart from it.",
+            "bn": "আয়াতটি তিনটি ধাপে এগোয়। প্রথমে হারাম জিনিসের তালিকা, যার শেষ কথা: এসব ফিসক। তারপর আল-ইয়াওম, অর্থাৎ আজ দিয়ে শুরু দুটি বাক্য। শেষে আবার খাবারের প্রসঙ্গ, যেখানে ক্ষুধায় নিরুপায় মানুষের জন্য একটি দরজা খোলা হয়। ইবন কাসীর দ্বীন পূর্ণ করাকে এই উম্মতের উপর আল্লাহর সবচেয়ে বড় নিয়ামত বলেছেন। আর এই নিয়ামতের ঘোষণা এসেছে খাদ্যের বিধানের তালিকার ঠিক মাঝখানে, তা থেকে আলাদা করে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Plate Must Not Hold",
+          "bn": "থালায় যা উঠবে না"
+        },
+        "p": [
+          {
+            "en": "The carcass comes first. As-Sa'di defines it as an animal whose life ended without a lawful slaughter, and gives the harm: blood trapped in its body and flesh, often with the illness that killed it, harming whoever eats it. Ibn Kathir calls it harmful to religion and to body. Both exempt fish and locusts. Blood here is blood poured forth, the restriction stated in 6:145; at-Tabari and as-Sa'di read it so, and Ibn Kathir names Ibn Abbas and Sa'id ibn Jubayr for it.",
+            "bn": "প্রথমে মৃত জন্তু। সা'দীর সংজ্ঞায়, শরীয়তসম্মত যবাই ছাড়া যে প্রাণীর জীবন শেষ হয়েছে, তা-ই মৃত। ক্ষতির কথাও তিনি বলেন। তার দেহে ও গোশতে রক্ত আটকে থাকে, আর অনেক সময় যে রোগে সেটি মরেছে তাও থেকে যায়। দুটোই খাদকের শরীরে পৌঁছায়। ইবন কাসীর বলেন, তা দ্বীন ও দেহ দুটোর জন্যই ক্ষতিকর। দুজনেই মাছ ও পঙ্গপালকে এর বাইরে রাখেন। রক্ত বলতে এখানে প্রবাহিত রক্ত, যে শর্ত ৬:১৪৫ আয়াতে বলা আছে। তাবারী ও সা'দী এভাবেই পড়েন, আর ইবন কাসীর এ মতের জন্য ইবন আব্বাস (রাঃ) ও সাঈদ ইবন জুবাইরের নাম নেন।"
+          },
+          {
+            "en": "Swine's flesh covers every part of it, as-Sa'di says. Why name it when every foul thing is forbidden? Because, he says, a group among the Christians held that Allah had made it lawful for them. Then comes what is dedicated to other than Allah. At-Tabari traces ahalla to a newborn's first cry and the pilgrim's raised talbiya: a voice lifted over the animal. As-Sa'di adds that as Allah's name makes a slaughter wholesome, another name makes it foul.",
+            "bn": "সা'দী বলেন, শূকরের গোশত বলতে তার সব অংশই বোঝায়। সব নোংরা জিনিসই তো হারাম, তবে এর নাম আলাদা করে কেন? তাঁর জবাব: খ্রিস্টানদের একটি দল মনে করত আল্লাহ তাদের জন্য এটি হালাল করেছেন। এরপর আল্লাহ ছাড়া অন্যের নামে উৎসর্গ করা পশু। তাবারী 'আহাল্লা' শব্দটিকে নবজাতকের প্রথম কান্না আর হাজীর উঁচু স্বরের তালবিয়ার সঙ্গে মিলিয়ে দেখান। মানে পশুর উপর উঁচু স্বরে কারও নাম নেওয়া। সা'দী যোগ করেন, আল্লাহর নাম যেমন যবাইকে পবিত্র করে, অন্যের নাম তেমনি তাকে নাপাক করে।"
+          },
+          {
+            "en": "Five deaths follow. The strangled animal, which at-Tabari reads as an animal that choked itself, in its tether or with its head caught, since the form describes the animal, not a strangler. The animal beaten to death; Qatada, cited by Ibn Kathir and al-Baghawi, says the people of the Jahiliyya beat animals with sticks until they died and then ate them. The animal that fell from a height or into a well. The animal gored by another. And the leftovers of a beast of prey.",
+            "bn": "এরপর পাঁচ রকম মৃত্যু। শ্বাসরুদ্ধ হয়ে মরা পশু। তাবারী একে পড়েন এমন পশু হিসেবে, যে নিজেই দম আটকে মরেছে, বাঁধা দড়িতে জড়িয়ে বা কোথাও মাথা আটকে। কারণ শব্দের গঠন পশুটির অবস্থা বোঝায়, কোনো শ্বাসরোধকারীকে নয়। পিটিয়ে মারা পশু। ইবন কাসীর ও বাগাভী কাতাদার কথা আনেন: জাহিলিয়াতের লোকেরা পশুকে লাঠি দিয়ে পিটিয়ে মেরে তারপর খেত। উঁচু জায়গা থেকে বা কূপে পড়ে মরা পশু। অন্য পশুর শিংয়ের আঘাতে মরা পশু। আর হিংস্র জন্তুর খেয়ে ফেলে যাওয়া অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reached While Life Remains",
+          "bn": "প্রাণ থাকতেই যাকে পাওয়া গেল"
+        },
+        "p": [
+          {
+            "en": "Then: illa ma dhakkaytum, except what you slaughter. Al-Qurtubi says most scholars and jurists take this as a connected exception, reaching back over every listed animal caught with life still in it, since an exception returns to what precedes it unless proof says otherwise. Ibn Kathir cites Ibn Abbas: what you slaughter of these while a soul is in it, eat. And he cites 'Ali (RA): if it flicks its tail, kicks a leg or blinks an eye, eat.",
+            "bn": "তারপর: ইল্লা মা যাক্কাইতুম, তবে যা তোমরা যবাই করতে পেরেছ। কুরতুবী বলেন, অধিকাংশ আলিম ও ফকীহ একে সংযুক্ত ব্যতিক্রম ধরেন। অর্থাৎ তালিকার যে পশুকেই জীবিত অবস্থায় পাওয়া গেছে, এ ব্যতিক্রম তার উপর ফেরে, কারণ প্রমাণ ছাড়া ব্যতিক্রম আগের কথাতেই ফেরে। ইবন কাসীর ইবন আব্বাস (রাঃ)-এর কথা আনেন: এদের যেটিকে প্রাণ থাকতে যবাই করেছ, খাও। আর আলী (রাঃ)-এর কথা: যদি লেজ নাড়ে, পা ছোড়ে বা চোখের পলক ফেলে, তবে খাও।"
+          },
+          {
+            "en": "How much life is enough? As-Sa'di gives both answers. Jurists required settled life, so that if a beast had torn out the entrails or cut the throat, the remaining life counted as none. Others asked only that life be present, and he says this is the outward sense of the verse. Ibn Kathir calls any sign of life the view of most jurists, names Malik's stricter view, and says the verse's wording is general. Al-Qurtubi relays Ibn al-'Arabi that Malik's own reports differ. The jurists' books carry the rest.",
+            "bn": "কতটুকু প্রাণ থাকলে চলবে? সা'দী দুটি জবাবই দেন। ফকীহরা স্থির জীবনের শর্ত রেখেছেন। হিংস্র জন্তু যদি নাড়িভুঁড়ি বের করে ফেলে বা গলা কেটে দেয়, তবে যেটুকু প্রাণ বাকি, তা না থাকার মতোই। অন্যরা শুধু প্রাণ থাকাটুকুই দেখেছেন, আর সা'দী বলেন আয়াতের বাহ্যিক অর্থ এটাই। ইবন কাসীর প্রাণের যেকোনো আলামতকে অধিকাংশ ফকীহর মত বলেন, মালিকের কড়া মতটিও উল্লেখ করেন, আর বলেন আয়াতের শব্দ ব্যাপক। কুরতুবী ইবনুল আরাবীর সূত্রে জানান, মালিকের নিজের বর্ণনাগুলোই ভিন্ন ভিন্ন। বাকি আলোচনা ফিকহের কিতাবের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stones Set Up, Arrows Drawn",
+          "bn": "পোঁতা পাথর, ঘোরানো তীর"
+        },
+        "p": [
+          {
+            "en": "Next, what is slaughtered on the nusub. Al-Baghawi records a disagreement. Mujahid and Qatada said these were 360 stones set up around the House and sacrificed to, yet not idols, since idols were carved figures. Others said they were the set-up idols themselves. Ibn Zayd held that this phrase and what is dedicated to other than Allah are one thing. Ibn Kathir, through Ibn Jurayj, adds that the meat was laid upon the stones.",
+            "bn": "এরপর নুসুবের উপর যবাই করা পশু। বাগাভী এখানে একটি মতভেদ তুলে ধরেন। মুজাহিদ ও কাতাদা বলেছেন, এগুলো ছিল কাবার চারপাশে পোঁতা ৩৬০টি পাথর, যেগুলোর জন্য পশু যবাই করা হত। তবু এগুলো মূর্তি ছিল না, কারণ মূর্তি হত খোদাই করা আকৃতি। অন্যরা বলেছেন, এগুলো স্থাপন করা মূর্তিই। ইবন যায়দের মতে এ কথা আর আল্লাহ ছাড়া অন্যের নামে উৎসর্গ করা পশু একই জিনিস। ইবন কাসীর ইবন জুরাইজের সূত্রে যোগ করেন, যবাইয়ের গোশত সেই পাথরের উপর রেখে দেওয়া হত।"
+          },
+          {
+            "en": "Then: and that you seek decision through azlam. Ibn Kathir, following Ibn Jarir, and as-Sa'di describe three arrows: do, do not, and a blank. A man about to travel or marry drew one; if the blank came out he drew again. Ibn Kathir also relays from Ibn Ishaq that Hubal, the greatest idol of Quraysh, stood inside the Ka'ba with seven arrows; al-Baghawi lists them, used even to settle disputed lineage and blood money.",
+            "bn": "তারপর: আর আযলাম দিয়ে ভাগ্য জানতে চাওয়া। ইবন জারীরের অনুসরণে ইবন কাসীর এবং সা'দী তিনটি তীরের বর্ণনা দেন। একটিতে লেখা: করো। আরেকটিতে: করো না। তৃতীয়টি ফাঁকা। কেউ সফর বা বিয়ের আগে একটি তীর টেনে বের করত, ফাঁকাটি উঠলে আবার টানত। ইবন কাসীর ইবন ইসহাকের সূত্রে এটাও জানান, কুরাইশের সবচেয়ে বড় মূর্তি হুবাল কাবার ভেতরে দাঁড়ানো ছিল, পাশে সাতটি তীর। বাগাভী সেই সাতটির তালিকা দেন। বংশ নিয়ে বিবাদ আর রক্তপণ কে দেবে, তাও এ দিয়ে মীমাংসা হত।"
+          },
+          {
+            "en": "Bukhari (1601) records from Ibn Abbas (RA): “When Allah's Messenger ﷺ arrived, he refused to enter the House while the gods were in it, and ordered them out. They brought out an image of Ibrahim and Isma'il with azlam in their hands. Allah's Messenger ﷺ said: May Allah destroy them. By Allah, they knew that the two never sought decisions with them at all. Then he entered the House, said takbir in its corners, and did not pray in it.” The custom had been hung on two prophets (AS) who never practised it.",
+            "bn": "বুখারী (১৬০১) ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: “রাসূলুল্লাহ ﷺ যখন এলেন, ভেতরে দেবমূর্তি থাকা অবস্থায় তিনি কাবাঘরে ঢুকতে অস্বীকার করলেন এবং সেগুলো বের করার আদেশ দিলেন। লোকেরা ইবরাহীম ও ইসমাঈলের একটি ছবি বের করল, তাঁদের হাতে আযলাম। রাসূলুল্লাহ ﷺ বললেন: আল্লাহ এদের ধ্বংস করুন। আল্লাহর কসম, তারা জানত যে তাঁরা দুজন কখনো এ দিয়ে ভাগ্য নির্ণয় করেননি। তারপর তিনি ঘরে প্রবেশ করে তার কোণে কোণে তাকবীর বললেন, আর সেখানে সালাত আদায় করলেন না।” যে দুই নবী (আঃ) কখনো এ প্রথা পালন করেননি, প্রথাটি তাঁদের নামেই চালানো হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer Where the Arrows Were",
+          "bn": "তীরের জায়গায় দোয়া"
+        },
+        "p": [
+          {
+            "en": "Dhalikum fisq: that is fisq, a going out from obedience. To what does it point? At-Tabari says to everything named, eating each forbidden thing and drawing arrows alike, and cites Ibn Abbas: whoever eats of any of it, that is fisq. As-Sa'di reads it the same way. Ibn Kathir applies it to the arrows: dealing in them is fisq, error and shirk. Al-Qurtubi takes it of the arrows first, then records the wider reading.",
+            "bn": "যালিকুম ফিসক: এসব ফিসক, অর্থাৎ আনুগত্যের গণ্ডি থেকে বেরিয়ে যাওয়া। ইঙ্গিতটা কোন দিকে? তাবারী বলেন, উল্লিখিত সবকিছুর দিকে। প্রতিটি হারাম জিনিস খাওয়া আর তীর দিয়ে ভাগ্য জানা, দুটোই এর ভেতরে। তিনি ইবন আব্বাস (রাঃ)-এর কথা আনেন: এর যেকোনোটি যে খায়, তা ফিসক। সা'দীও এভাবেই পড়েন। ইবন কাসীর একে তীরের সঙ্গে মেলান: তীর নিয়ে কারবার ফিসক, গোমরাহি ও শিরক। কুরতুবী প্রথমে তীরের কথা বলেন, তারপর বিস্তৃত ব্যাখ্যাটিও উল্লেখ করেন।"
+          },
+          {
+            "en": "Something was put in the arrows' place. As-Sa'di says Allah gave them istikhara instead, seeking their Lord's choice in all their affairs, and Ibn Kathir cites Jabir's report. In Bukhari (1166) Jabir (RA) says the Prophet ﷺ taught them istikhara as he taught them a surah of the Qur'an: whoever intends a matter should pray two rak'ahs besides the obligatory, then ask. Its words include: “You are able and I am not, You know and I do not, and You are the Knower of the unseen.”",
+            "bn": "তীরের জায়গা খালি রাখা হয়নি। সা'দী বলেন, আল্লাহ তার বদলে দিয়েছেন ইস্তিখারা, অর্থাৎ সব কাজে নিজের রবের কাছে বেছে দেওয়ার আবেদন। ইবন কাসীর এখানে জাবির (রাঃ)-এর বর্ণনা আনেন। বুখারীতে (১১৬৬) জাবির (রাঃ) বলেন, নবী ﷺ তাঁদের ইস্তিখারা শেখাতেন, যেভাবে কুরআনের সূরা শেখাতেন। কেউ কোনো কাজের ইচ্ছা করলে ফরযের বাইরে দুই রাকআত সালাত পড়বে, তারপর দোয়া করবে। সে দোয়ার কিছু শব্দ: “তুমি পারো, আমি পারি না। তুমি জানো, আমি জানি না। আর তুমিই গায়েবের সব খবর জানো।”"
+          },
+          {
+            "en": "Set the two side by side. The arrow was asked to decide; whatever it showed was obeyed, and a blank was simply drawn again. The prayer leaves the decision with the One who knows, asks Him to turn the matter away if it is harmful, and ends, in the same report, by asking to be made content with what He decrees.",
+            "bn": "দুটিকে পাশাপাশি রাখুন। তীরকে বলা হত সিদ্ধান্ত দিতে। যা উঠত তা-ই মানা হত, আর ফাঁকা উঠলে আবার টানা হত। দোয়া সিদ্ধান্ত রেখে দেয় যিনি জানেন তাঁর হাতে, কাজটি ক্ষতিকর হলে তা সরিয়ে দিতে বলে। আর একই বর্ণনায় দোয়ার শেষ চাওয়া হল, তিনি যা নির্ধারণ করেন তাতে যেন মন সন্তুষ্ট থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Day Their Hope Ended",
+          "bn": "যেদিন ওদের আশা ফুরাল"
+        },
+        "p": [
+          {
+            "en": "Al-yawma ya'isa alladhina kafaru min dinikum: this day those who disbelieve have despaired of your religion. At-Tabari explains: their hope is cut off that you would leave it and turn back to shirk. He cites Ibn Abbas, that you would ever return to their religion, and as-Suddi to the same effect. Ibn Kathir adds 'Ata', then offers a second possibility: they despaired of any likeness with the Muslims, once the marks that set the Muslims apart from shirk were plain.",
+            "bn": "আল-ইয়াওমা ইয়াইসাল্লাযীনা কাফারু মিন দীনিকুম: আজ কাফিররা তোমাদের দ্বীনের ব্যাপারে নিরাশ হয়ে গেছে। তাবারীর ব্যাখ্যা: তোমরা দ্বীন ছেড়ে আবার শিরকে ফিরে যাবে, তাদের এ আশা ছিন্ন হয়ে গেছে। তিনি ইবন আব্বাস (রাঃ)-এর কথা আনেন: তোমরা কখনো তাদের ধর্মে ফিরবে, এ আশা। সুদ্দীর কথাও একই রকম। ইবন কাসীর এ ব্যাখ্যায় আতা'র নাম যোগ করেন। তারপর আরেকটি সম্ভাবনা দেখান: শিরক থেকে মুসলিমদের আলাদা করে চেনার চিহ্নগুলো স্পষ্ট হয়ে যাওয়ার পর মুসলিমদের সঙ্গে কোনো মিলের আশা তারা ছেড়ে দিয়েছিল।"
+          },
+          {
+            "en": "As-Sa'di sets the scene: in the year of the farewell pilgrimage no idolater performed Hajj and no one circled the House naked. So: do not fear them, fear Me. At-Tabari: do not fear that they will overpower you and turn you back, but fear My punishment if you defy My command. The verse describes the disbelievers of that moment and their hope. It licenses nothing against any person or community today; it asks the believer where his own fear is placed.",
+            "bn": "সা'দী সময়টার ছবি আঁকেন: বিদায় হজের বছর কোনো মুশরিক হজ করেনি, কেউ উলঙ্গ হয়ে কাবা তাওয়াফ করেনি। তাই বলা হল: তাদের ভয় করো না, আমাকে ভয় করো। তাবারীর ব্যাখ্যা: তারা তোমাদের উপর জয়ী হয়ে দ্বীন থেকে ফিরিয়ে নেবে, এ ভয় নয়। ভয় করো আমার শাস্তিকে, যদি আমার আদেশ অমান্য করো। আয়াতটি সেই সময়ের কাফিরদের আর তাদের আশার কথা বলে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। মুমিনকে সে শুধু জিজ্ঞেস করে, তার নিজের ভয় কোথায় রাখা।"
+          },
+          {
+            "en": "Ibn Kathir connects a hadith to this meaning, though it does not mention the verse. In Muslim (2812) Jabir (RA) heard the Prophet ﷺ say: “Satan has despaired that those who pray will worship him in the Arabian Peninsula; but [he is at work] in stirring them against one another.” Read beside the verse, it moves the danger inward: the hope of pulling believers back to idols was gone, the work of setting them against each other was not.",
+            "bn": "ইবন কাসীর এ অর্থের সঙ্গে একটি হাদিস যুক্ত করেন, যদিও হাদিসে আয়াতটির উল্লেখ নেই। মুসলিমে (২৮১২) জাবির (রাঃ) নবী ﷺ-কে বলতে শুনেছেন: “শয়তান নিরাশ হয়ে গেছে যে আরব উপদ্বীপে নামাজিরা তার ইবাদত করবে। তবে [সে লেগে আছে] তাদের একে অপরের বিরুদ্ধে উসকে দেওয়ায়।” আয়াতের পাশে রেখে পড়লে বিপদটা ভেতরের দিকে সরে আসে। মুমিনদের মূর্তির দিকে ফেরানোর আশা শেষ হয়েছিল, কিন্তু তাদের একে অপরের বিরুদ্ধে লাগানোর কাজ থামেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Friday at 'Arafa",
+          "bn": "আরাফার এক জুমাবার"
+        },
+        "p": [
+          {
+            "en": "Bukhari (45) records from 'Umar (RA) that a Jewish man said to him: “O Commander of the Faithful, there is a verse in your Book that you recite; had it come down upon us, the Jews, we would have taken that day as a festival.” He asked: “Which verse?” He said: “This day I have perfected for you your religion, completed My favour upon you, and approved for you Islam as religion.” 'Umar said: “We know that day and the place where it came down upon the Prophet ﷺ: he was standing at 'Arafa, on a Friday.”",
+            "bn": "বুখারী (৪৫) উমর (রাঃ) থেকে বর্ণনা করেন, এক ইহুদি ব্যক্তি তাঁকে বলল: “হে আমীরুল মুমিনীন, আপনাদের কিতাবে একটি আয়াত আছে যা আপনারা পড়েন। তা যদি আমাদের, ইহুদিদের উপর নাযিল হত, আমরা সে দিনটিকে ঈদ বানিয়ে নিতাম।” তিনি জিজ্ঞেস করলেন: “কোন আয়াত?” সে বলল: “আজ আমি তোমাদের জন্য তোমাদের দ্বীনকে পূর্ণাঙ্গ করলাম, তোমাদের উপর আমার নিয়ামত সম্পূর্ণ করলাম, আর ইসলামকে তোমাদের দ্বীন হিসেবে পছন্দ করলাম।” উমর (রাঃ) বললেন: “আমরা সেই দিন ও সেই জায়গা জানি, যেখানে তা নবী ﷺ-এর উপর নাযিল হয়েছিল। তিনি তখন আরাফায় দাঁড়িয়ে ছিলেন, আর দিনটি ছিল জুমাবার।”"
+          },
+          {
+            "en": "The question came in admiration and was answered plainly; the report licenses no hostility toward anyone. At-Tabari lists other dates: a Monday, from Ibn Abbas through Ibn Lahi'a, which Ibn Kathir calls strange with a weak chain; on the road during the farewell pilgrimage, from ar-Rabi' ibn Anas; a day not known to people, also from Ibn Abbas. Al-Qurtubi records the conquest of Makka from ad-Dahhak and Mujahid. At-Tabari chooses 'Umar's report for the soundness of its chain and the weakness of the rest.",
+            "bn": "প্রশ্নটি এসেছিল মুগ্ধতা থেকে, জবাবও এসেছিল সোজাসুজি। এ বর্ণনা কারও প্রতি বৈরিতার অনুমতি দেয় না। তাবারী অন্য তারিখগুলোও উল্লেখ করেন। ইবন লাহীআর সূত্রে ইবন আব্বাস (রাঃ) থেকে সোমবার, যাকে ইবন কাসীর গরীব ও দুর্বল সনদের বলেছেন। রাবী ইবন আনাস থেকে বিদায় হজের পথে। ইবন আব্বাস (রাঃ) থেকেই আরেকটি: এমন দিন যা মানুষের জানা নয়। কুরতুবী দাহহাক ও মুজাহিদ থেকে মক্কা বিজয়ের কথা আনেন। তাবারী উমর (রাঃ)-এর বর্ণনাটিই বেছে নেন, কারণ তার সনদ সহীহ আর বাকিগুলোর সনদ দুর্বল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Complete, Yet Never Flawed",
+          "bn": "পূর্ণ, তবু আগে ত্রুটিপূর্ণ নয়"
+        },
+        "p": [
+          {
+            "en": "What was perfected? At-Tabari reports Ibn Abbas and as-Suddi: the obligations, limits, the lawful and unlawful, with nothing of them revealed afterwards; Ibn Jurayj adds that the Prophet ﷺ lived eighty-one nights more. Al-Hakam, Qatada and Sa'id ibn Jubayr said: their Hajj, made theirs alone, with the idolaters removed from the House. At-Tabari prefers this, since al-Bara' reports that the kalala verse, 4:176, came last. Al-Qurtubi gives the majority view: most of the rulings were complete, and the riba and kalala verses came later.",
+            "bn": "কী পূর্ণ করা হল? তাবারী ইবন আব্বাস (রাঃ) ও সুদ্দীর কথা আনেন: ফরয, সীমারেখা, হালাল ও হারাম, যার কিছুই এরপর নাযিল হয়নি। ইবন জুরাইজ যোগ করেন, এরপর নবী ﷺ আর একাশি রাত বেঁচে ছিলেন। হাকাম, কাতাদা ও সাঈদ ইবন জুবাইর বলেছেন: তাদের হজ, যা শুধু তাদের হয়ে গেল, কাবা থেকে মুশরিকদের সরিয়ে দেওয়া হল। তাবারী এ মতটিকেই অগ্রাধিকার দেন, কারণ বারা ইবন আযিব (রাঃ) জানান, কালালার আয়াত (৪:১৭৬) সবার শেষে নাযিল হয়েছিল। কুরতুবী অধিকাংশের মত তুলে ধরেন: বিধানের বেশির ভাগ পূর্ণ হয়েছিল, সুদ ও কালালার আয়াত এসেছে পরে।"
+          },
+          {
+            "en": "Was the religion lacking before? Al-Qurtubi answers that not every incompleteness is a flaw. The noon, afternoon and night prayers were raised to four rak'ahs; no one calls them defective when they were two. Each stage was whole for its time and short only of what Allah meant to add. At-Tabari says the same in his own way: Allah was always pleased with Islam for His creation, but led the Prophet ﷺ and his Companions degree after degree until He completed its laws.",
+            "bn": "তাহলে কি আগে দ্বীনে ঘাটতি ছিল? কুরতুবীর জবাব: প্রতিটি অসম্পূর্ণতাই দোষ নয়। যোহর, আসর ও ইশার সালাত পরে ৪ রাকআত করা হয়েছে। দুই রাকআত থাকার সময়টাকে কেউ ত্রুটিপূর্ণ বলে না। প্রতিটি ধাপ তার সময়ের জন্য পূর্ণ ছিল, শুধু আল্লাহ যা যোগ করবেন বলে রেখেছিলেন, তার তুলনায় কম ছিল। তাবারীও নিজের ভাষায় একই কথা বলেন। আল্লাহ সবসময়ই সৃষ্টির জন্য ইসলামে সন্তুষ্ট ছিলেন। তবে নবী ﷺ ও তাঁর সাহাবীদের তিনি ধাপে ধাপে এগিয়ে নিয়েছেন, যতক্ষণ না এর বিধান পূর্ণ করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hunger and the Door Left Open",
+          "bn": "ক্ষুধা আর খোলা রাখা দরজা"
+        },
+        "p": [
+          {
+            "en": "Then the verse returns to food. Makhmasa, at-Tabari explains, is the belly drawn in by hunger; Ibn Abbas and Qatada call it famine. The one forced must be ghayra mutajanif li-ithm, not inclining to sin. Al-Baghawi reads the sin as eating past one's fill; as-Sa'di, as eating before need comes or beyond what suffices. Qatada, through al-Baghawi, read it as not setting out on disobedience, and Ibn Kathir notes that some draw from it that a journey taken for sin earns no travel concession. The parallel ruling stands in 2:173.",
+            "bn": "তারপর আয়াত আবার খাবারের প্রসঙ্গে ফেরে। তাবারী বোঝান, মাখমাসা মানে ক্ষুধায় পেট বসে যাওয়া। ইবন আব্বাস (রাঃ) ও কাতাদা একে দুর্ভিক্ষ বলেছেন। নিরুপায় মানুষটি হতে হবে গাইরা মুতাজানিফিল লি-ইসম, গুনাহের দিকে না ঝুঁকে। বাগাভীর মতে গুনাহটি হল পেট ভরার পরেও খাওয়া। সা'দীর মতে, প্রয়োজন আসার আগেই খাওয়া, বা যতটুকু যথেষ্ট তার বেশি খাওয়া। বাগাভীর সূত্রে কাতাদার ব্যাখ্যা: নাফরমানির উদ্দেশ্যে বের না হওয়া। ইবন কাসীর জানান, কেউ কেউ এ থেকে বলেন, গুনাহের সফরে সফরের ছাড় মেলে না। একই বিধান ২:১৭৩ আয়াতেও আছে।"
+          },
+          {
+            "en": "Ibn Kathir adds that the permission does not wait for three days without food, as many imagine; when the need is real, it applies. He relays narrations from Ahmad on this, which are not built on here. The verse that opened with a list of prohibitions closes with Forgiving, Merciful. The religion declared complete in its middle carries, within the same verse, its own way through hardship, and asks only that the need be real and the taking not exceed it.",
+            "bn": "ইবন কাসীর যোগ করেন, অনেকে যেমন মনে করে, টানা তিনটি দিন না খেয়ে থাকার শর্ত এ অনুমতিতে নেই। প্রয়োজন সত্যিকারের হলেই তা প্রযোজ্য। এ বিষয়ে তিনি আহমাদ থেকে কিছু বর্ণনা আনেন, এখানে সেগুলোর উপর কিছু দাঁড় করানো হয়নি। যে আয়াত নিষেধের তালিকা দিয়ে শুরু হয়েছিল, তা শেষ হয় গাফুরুর রাহীম দিয়ে। যে দ্বীনকে আয়াতের মাঝখানে পূর্ণ ঘোষণা করা হল, একই আয়াতে তা কষ্টের মধ্য দিয়ে পার হওয়ার পথও রেখে দেয়। শর্ত শুধু এটুকু: প্রয়োজন সত্যিকারের হবে, আর নেওয়া তার সীমা ছাড়াবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "5:5": {
     "sections": [
       {

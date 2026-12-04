@@ -42843,6 +42843,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep justice and courtesy toward everyone, but do not make allies of those who turn your religion into a joke, and never treat it as play yourself.",
     "lessonBn": "সবার প্রতি ইনসাফ আর ভদ্রতা বজায় রাখুন, কিন্তু যারা আপনার দ্বীনকে ঠাট্টার বিষয় বানায় তাদের মিত্র বানাবেন না, আর নিজেও কখনো দ্বীনকে খেলা বানাবেন না।"
+  },
+  "5:3": {
+    "reflectionEn": "The verse opens at a table and closes in a famine. Between the two stand the words: This day I have perfected for you your religion. The list of forbidden things is not set apart from that gift; it sits inside it. The arrows that once decided whether a man would travel or marry are taken away, and a prayer asking Allah to choose is left in their place. The last clause tells the one truly driven by hunger that mercy's door stays open. A complete religion, then, is not one that never says no. It is one in which every no protects me and every real need has a way through. Do I receive His limits as part of His favour, or as a weight beside it?",
+    "reflectionBn": "আয়াতটি শুরু হয় খাবারের থালা দিয়ে, শেষ হয় দুর্ভিক্ষে। মাঝখানে এসে দাঁড়ায় এই বাণী: আজ আমি তোমাদের জন্য তোমাদের দ্বীনকে পূর্ণাঙ্গ করে দিলাম। হারামের তালিকা এই দান থেকে আলাদা কিছু নয়, বরং এরই ভেতরে রাখা। যে তীর একসময় ঠিক করে দিত কেউ সফরে যাবে কি না, বিয়ে করবে কি না, সেই তীর সরিয়ে নেওয়া হল। তার জায়গায় রইল আল্লাহর কাছে বেছে দেওয়ার দোয়া। শেষ অংশটি জানিয়ে দেয়, ক্ষুধায় যে সত্যিই নিরুপায়, তার জন্য রহমতের দরজা খোলা। তাহলে পূর্ণাঙ্গ দ্বীন মানে এমন দ্বীন নয় যা কখনো না বলে না। বরং এমন দ্বীন, যার প্রতিটি নিষেধ আমাকে রক্ষা করে আর প্রতিটি সত্যিকার প্রয়োজনের জন্য পথ রাখে। আমি কি তাঁর সীমাগুলোকে তাঁর নিয়ামতেরই অংশ হিসেবে নিই, নাকি পাশে চাপানো বোঝা ভাবি?",
+    "pointsEn": [
+      "Which of Allah's limits in my life do I still feel as a loss rather than as a protection?",
+      "When a decision troubles me, whom do I turn to first: my habits, my fears, or my Lord in prayer?",
+      "Is there something I treat as missing from the religion and go looking for elsewhere?",
+      "Do I worry more about what people will think of my faith than about standing before Allah?",
+      "When a concession is truly given to me, do I take it with gratitude, or stretch it past my need?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে আল্লাহর কোন সীমাটিকে আমি এখনো সুরক্ষা না ভেবে ক্ষতি বলে অনুভব করি?",
+      "কোনো সিদ্ধান্ত যখন অস্থির করে তোলে, আমি প্রথমে কার কাছে যাই: নিজের অভ্যাসের কাছে, নিজের ভয়ের কাছে, নাকি দোয়ায় নিজের রবের কাছে?",
+      "দ্বীনে কোনো কিছুর ঘাটতি আছে ভেবে আমি কি তা অন্য কোথাও খুঁজে বেড়াই?",
+      "আল্লাহর সামনে দাঁড়ানোর চেয়ে আমার ঈমান নিয়ে লোকে কী ভাববে, সেই চিন্তা কি আমাকে বেশি ভাবায়?",
+      "সত্যিই যখন কোনো ছাড় দেওয়া হয়, আমি কি তা শোকরের সঙ্গে নিই, নাকি প্রয়োজনের সীমা পেরিয়ে টেনে লম্বা করি?"
+    ],
+    "lessonEn": "Allah's limits are part of the favour He completed: fear Him rather than people, bring your decisions to Him, and take a concession only as far as real need goes.",
+    "lessonBn": "আল্লাহর সীমাগুলো তাঁর পূর্ণ করা নিয়ামতেরই অংশ। মানুষকে নয়, তাঁকে ভয় করুন, সিদ্ধান্ত তাঁর কাছে নিয়ে যান, আর ছাড় নিন শুধু ততটুকু, যতটুকু সত্যিকার প্রয়োজন।"
   }
 };
 
