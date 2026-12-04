@@ -1931,6 +1931,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:45": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Scene to Its Cause",
+          "bn": "দৃশ্য থেকে কারণের দিকে"
+        },
+        "p": [
+          {
+            "en": "Innahum kanu qabla dhalika mutrafin: indeed they were, before that, living in ease. The verse has five Arabic words. It stands inside the passage on the companions of the left. Their name was asked about in 56:41, and 56:42, 56:43 and 56:44 described what meets them: scorching wind, scalding water, and a shade of black smoke that is neither cool nor beneficial. With this verse the passage stops describing what they meet and starts saying what they were, and it begins with their life before.",
+            "bn": "ইন্নাহুম কানূ কাবলা যালিকা মুতরাফীন: নিশ্চয়ই এর আগে তারা আরাম-আয়েশে ছিল। আয়াতটিতে আরবি শব্দ মাত্র পাঁচটি। এর অবস্থান বাম দিকের দলের বর্ণনার ভেতরে। ৫৬:৪১ আয়াতে তাদের নাম ধরে প্রশ্ন তোলা হয়েছিল। এরপর ৫৬:৪২, ৫৬:৪৩ ও ৫৬:৪৪ আয়াতে এসেছে তাদের সামনে কী অপেক্ষা করছে: আগুনে হাওয়া, ফুটন্ত পানি, আর কালো ধোঁয়ার এমন ছায়া যা শীতলও নয়, উপকারীও নয়। এ আয়াতে এসে বর্ণনার মোড় ঘোরে। তারা কী পাবে, সে কথা থেমে যায়। শুরু হয় তারা কেমন ছিল, সে কথা, আর তার সূচনা তাদের আগের জীবন দিয়ে।"
+          },
+          {
+            "en": "The commentators name this turn, each in his own word. Ibn Kathir opens his note: then Allah mentioned their deserving that, istihqaqahum li-dhalik. Al-Qurtubi begins: they only deserved this punishment because they were, in the world, living in ease. As-Sa'di writes that Allah then mentioned their deeds which brought them to this recompense. Deserving, punishment, recompense: three wordings, one reading. None of them treats the verse as a fresh scene. Each reads it as the ground of what the three verses before it described.",
+            "bn": "তাফসীরকারেরা এই মোড়টাকে নাম দিয়েছেন, প্রত্যেকে নিজের ভাষায়। ইবন কাসীর তাঁর টীকা শুরু করেন এভাবে: এরপর আল্লাহ উল্লেখ করলেন যে তারা এর যোগ্য ছিল, ইসতিহকাকাহুম লি-যালিক। কুরতুবী বলেন, তারা এই শাস্তির যোগ্য হয়েছে কেবল এ কারণে যে দুনিয়ায় তারা আরাম-আয়েশে ছিল। সা'দী লেখেন, এরপর আল্লাহ তাদের সেই আমলের কথা বললেন, যা তাদের এই প্রতিফলে পৌঁছে দিয়েছে। যোগ্যতা, শাস্তি, প্রতিফল: শব্দ তিনটি আলাদা, পড়ার ধরন একই। কেউই আয়াতটিকে নতুন কোনো দৃশ্য হিসেবে পড়েননি। সবার কাছে এটি আগের তিন আয়াতে যা বলা হয়েছে, তারই কারণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Punishment Reached Them",
+          "bn": "আযাব নেমে আসার আগে"
+        },
+        "p": [
+          {
+            "en": "Qabla dhalika, before that: before what, and when? At-Tabari answers the two questions together, in a single sentence. These whom Allah described among the companions of the left were, before the punishment of Allah reached them that did reach them, in the world, mutrafin. Al-Baghawi is shorter: before that means in the world. Ibn Kathir says in the abode of this world, and al-Muyassar and al-Qurtubi both say in the world. The pointer dhalika looks back at the torment just described, and the time before it is the life lived here.",
+            "bn": "কাবলা যালিকা, এর আগে। কিসের আগে, আর কখন? তাবারী এক বাক্যেই দুটোর জবাব দেন। বাম দিকের দলের যাদের বর্ণনা আল্লাহ দিলেন, আল্লাহর যে আযাব তাদের উপর নেমেছে তা নামার আগে, দুনিয়ায়, তারা ছিল মুতরাফীন। বাগাভী আরও সংক্ষেপে বলেন: এর আগে মানে দুনিয়ায়। ইবন কাসীর বলেন দুনিয়ার আবাসে, আর মুয়াসসার ও কুরতুবী দুজনেই বলেন দুনিয়ায়। অর্থাৎ যালিকা শব্দটি ইঙ্গিত করছে সদ্য বর্ণিত আযাবের দিকে, আর তার আগের সময়টা হলো এখানকার এই জীবন।"
+          },
+          {
+            "en": "The verb kanu, they were, sets that life in a finished past. The verse speaks from a point where the years of ease are over and only their account remains. The same verb measures the other side of the surah. Of the foremost, 56:24 says that what they receive comes as a reward for what they used to do, bima kanu ya'malun. Both groups are described at the end by what they were before it. Whatever the ease was, it was a stretch of time, and the verse looks at it only after it has closed.",
+            "bn": "কানূ, তারা ছিল। এই ক্রিয়া সেই জীবনকে রেখে দেয় শেষ হয়ে যাওয়া অতীতে। আয়াতটি কথা বলছে এমন এক জায়গা থেকে, যেখানে আরামের বছরগুলো ফুরিয়ে গেছে, বাকি আছে শুধু তার হিসাব। সূরার অন্য পাশেও একই ক্রিয়া দিয়ে মাপা হয়েছে। অগ্রগামীদের সম্পর্কে ৫৬:২৪ আয়াত বলে, তারা যা পাবে তা তাদের আমলের প্রতিদান, বিমা কানূ ইয়া'মালূন। দুই দলকেই শেষে চেনানো হচ্ছে শেষের আগে তারা কী ছিল, তা দিয়ে। আরাম যেমনই হোক, সেটা ছিল একটা সময়ের পরিসর। আয়াতটি তার দিকে তাকায় সেটা বন্ধ হয়ে যাওয়ার পরে।"
+          },
+          {
+            "en": "Set beside the verse just before it, the word gains an edge. 56:44 ended on a shade that is neither cool, barid, nor beneficial, karim. Ibn Kathir's English abridgement explains that it neither brings a soft, cool breeze nor appears clear, and reports al-Hasan and Qatadah saying that its sight is not pleasant. Those whose life before was ease now find a shade that offers none. The pairing is this article's observation from the order of the verses; the commentators on 56:45 do not draw it themselves.",
+            "bn": "ঠিক আগের আয়াতের পাশে রাখলে শব্দটা আরও ধারালো হয়ে ওঠে। ৫৬:৪৪ আয়াত শেষ হয়েছিল এমন এক ছায়ার কথায়, যা বারিদ নয়, অর্থাৎ শীতল নয়, আর কারীমও নয়, অর্থাৎ উপকারী নয়। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর বলে, সেই ছায়া না আনে কোমল ঠান্ডা হাওয়া, না দেখতে পরিষ্কার। হাসান ও কাতাদা থেকে তিনি জানান, তা দেখতেও প্রীতিকর নয়। যাদের আগের জীবন ছিল আরামের, তারা এখন পায় এমন ছায়া, যাতে আরামের ছিটেফোঁটাও নেই। দুই আয়াতের এই জোড়া এ প্রবন্ধের নিজের পর্যবেক্ষণ, আয়াতের ক্রম থেকে। ৫৬:৪৫ আয়াতের তাফসীরকারেরা নিজেরা এ কথা বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for Ease Received",
+          "bn": "পাওয়া আরামের শব্দ"
+        },
+        "p": [
+          {
+            "en": "What does mutrafin mean? At-Tabari's gloss is one word, munna'amin, people given a life of comfort. He supports it with a report through his chain of transmission back to Ibn 'Abbas, who said of this verse: munna'amin. Al-Baghawi gives the same single word. Al-Qurtubi defines the noun the same way, al-mutraf is al-munna'am, and credits it to Ibn 'Abbas and others. The earliest gloss on record here is plain. It names a condition, a life of ease, and says nothing yet about how that ease was used.",
+            "bn": "মুতরাফীন মানে কী? তাবারীর ব্যাখ্যা এক শব্দের: মুনাআমীন, যাদের আরামের জীবন দেওয়া হয়েছিল। এর পক্ষে তিনি নিজের সনদে ইবন আব্বাস (রাঃ) পর্যন্ত একটি বর্ণনা আনেন। এ আয়াত সম্পর্কে ইবন আব্বাস (রাঃ) বলেছেন: মুনাআমীন। বাগাভীও ঠিক এই একটি শব্দই দেন। কুরতুবী শব্দটির সংজ্ঞা দেন একইভাবে, আল-মুতরাফ হলো আল-মুনাআম, আর কথাটি ইবন আব্বাস (রাঃ) ও অন্যদের বলে উল্লেখ করেন। এখানে পাওয়া সবচেয়ে পুরনো ব্যাখ্যাটি সাদামাটা। তা একটা অবস্থার নাম দেয়, আরামের জীবন। সেই আরাম কীভাবে কাজে লাগানো হয়েছিল, সে বিষয়ে এখনো কিছু বলে না।"
+          },
+          {
+            "en": "Mutraf and munna'am share a shape: each names a person to whom something has been done. The Qur'an elsewhere names who does it. In 23:33 Allah says of a people's chiefs, wa-atrafnahum fi l-hayati d-dunya, We had given them luxury in the worldly life. 11:116 speaks of what luxury they were given, and 21:13 of the place where you were given luxury. On this wording, the ease in 56:45 was a gift before it became a charge. That is this article's reading of the words, not a claim made by the commentators.",
+            "bn": "মুতরাফ আর মুনাআম, দুটো শব্দের গড়ন একই রকম। দুটোই এমন মানুষকে বোঝায়, যার প্রতি কিছু করা হয়েছে। কে করেছেন, কুরআন অন্য জায়গায় তা বলে দেয়। ২৩:৩৩ আয়াতে এক জাতির নেতাদের সম্পর্কে আল্লাহ বলেন, ওয়া আতরাফনাহুম ফিল হায়াতিদ দুনইয়া: আমি তাদের দুনিয়ার জীবনে সুখ-স্বাচ্ছন্দ্য দিয়েছিলাম। ১১:১১৬ আয়াতে আছে তাদের যে আরাম দেওয়া হয়েছিল তার কথা, আর ২১:১৩ আয়াতে আছে সেই জায়গার কথা, যেখানে তোমাদের ভোগ-বিলাস দেওয়া হয়েছিল। এই শব্দচয়ন অনুযায়ী ৫৬:৪৫ আয়াতের আরাম অভিযোগ হওয়ার আগে ছিল দান। এটা এই প্রবন্ধের নিজের পাঠ, তাফসীরকারদের দাবি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Comfort Drawn From the Unlawful",
+          "bn": "হারাম থেকে নেওয়া আরাম"
+        },
+        "p": [
+          {
+            "en": "Two notes add a qualifier the bare gloss lacks. Al-Muyassar says they were in the world mutana''imina bi-l-haram, taking their ease in what was unlawful, and mu'ridina 'amma ja'athum bihi r-rusul, turning away from what the messengers brought them. Al-Qurtubi uses the same phrase, enjoying the unlawful, inside his causal sentence: they deserved this punishment only because they were, in the world, taking their ease in the unlawful. In both notes the word is no longer only a condition. It names the source of the comfort.",
+            "bn": "দুটি তাফসীরে সাদামাটা ব্যাখ্যার সঙ্গে একটা শর্ত যোগ হয়েছে। মুয়াসসার বলেন, দুনিয়ায় তারা ছিল মুতানাআমীনা বিল হারাম, হারাম জিনিসে আরাম খুঁজত। সঙ্গে তিনি বলেন মু'রিদীনা আম্মা জাআতহুম বিহির রুসুল: রাসূলগণ যা নিয়ে এসেছিলেন, তা থেকে তারা মুখ ফিরিয়ে রেখেছিল। কুরতুবীও একই কথা, হারামে আরাম খোঁজা, বসিয়েছেন তাঁর কারণ বোঝানো বাক্যের ভেতরে। তারা এই শাস্তির যোগ্য হয়েছে কেবল এ জন্য যে দুনিয়ায় তারা হারামে আরাম খুঁজত। দুই টীকাতেই শব্দটি আর শুধু একটা অবস্থা নয়। তা আরামের উৎসটাকেও চিহ্নিত করে।"
+          },
+          {
+            "en": "Al-Qurtubi then gives the plainer gloss in the next breath: the mutraf is the one given ease, from Ibn 'Abbas and others. So one note holds both, side by side. The first tells what the life looked like; the second tells what made it blameworthy in his reading. Al-Qurtubi does not say that one gloss cancels the other, and al-Muyassar does not mention the plainer one at all. The article keeps them as two layers of explanation, as the sources leave them, without ranking either.",
+            "bn": "এরপরই কুরতুবী সরল ব্যাখ্যাটিও দেন: মুতরাফ মানে যাকে আরাম দেওয়া হয়েছে, ইবন আব্বাস (রাঃ) ও অন্যদের সূত্রে। ফলে একই টীকায় দুটি কথা পাশাপাশি রয়ে গেছে। একটি বলে জীবনটা দেখতে কেমন ছিল। অন্যটি বলে, তাঁর পাঠে, কোন জিনিস সেই জীবনকে নিন্দার যোগ্য করেছিল। কুরতুবী বলেন না যে একটি ব্যাখ্যা অন্যটিকে বাতিল করে। মুয়াসসার সরল ব্যাখ্যাটির উল্লেখই করেন না। উৎসগুলো যেভাবে রেখেছে, এ প্রবন্ধও দুটিকে সেভাবেই ব্যাখ্যার দুটি স্তর হিসেবে রাখছে, কোনোটিকে অন্যটির উপরে স্থান না দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As-Suddi Reads Mushrikin",
+          "bn": "সুদ্দীর পাঠে মুশরিকীন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes his note with a third gloss. As-Suddi said: mutrafin, that is, mushrikin, people who associate partners with Allah. This reading moves the word from a manner of life to a belief. Among the notes consulted for this verse, al-Qurtubi is the only one to relay it; at-Tabari, al-Baghawi, Ibn Kathir, al-Muyassar and as-Sa'di all keep to the sense of ease. It stands in the record as as-Suddi's view, with no one in these notes arguing for or against it.",
+            "bn": "কুরতুবী তাঁর টীকা শেষ করেন তৃতীয় একটি ব্যাখ্যা দিয়ে। সুদ্দী বলেছেন: মুতরাফীন মানে মুশরিকীন, যারা আল্লাহর সঙ্গে শরিক করে। এই পাঠে শব্দটি জীবনযাপনের ধরন থেকে সরে গিয়ে বিশ্বাসের দিকে চলে যায়। এ আয়াতের জন্য যে টীকাগুলো দেখা হয়েছে, তার মধ্যে কেবল কুরতুবীই এটি উল্লেখ করেছেন। তাবারী, বাগাভী, ইবন কাসীর, মুয়াসসার ও সা'দী সবাই আরামের অর্থেই থেকেছেন। এটি রেকর্ডে আছে সুদ্দীর মত হিসেবে। এসব টীকায় কেউ এর পক্ষে বা বিপক্ষে যুক্তি দেননি।"
+          },
+          {
+            "en": "The next verse names a wrong of belief directly. 56:46 says they used to persist in the great violation, and Ibn Kathir's English abridgement reports from Ibn 'Abbas and others that it means idolatry. That gloss belongs to 56:46 and is left to its own article. Here the article keeps the difference as a difference: as-Suddi on one side, reading the word itself as idolatry; the gloss of ease from Ibn 'Abbas and others on the other. It takes no position between them.",
+            "bn": "পরের আয়াতটি সরাসরি বিশ্বাসের একটি অপরাধের নাম নেয়। ৫৬:৪৬ আয়াত বলে, তারা বড় অন্যায়ের উপর অটল থাকত। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর ইবন আব্বাস (রাঃ) ও অন্যদের সূত্রে জানায়, এর অর্থ শিরক। সেই ব্যাখ্যা ৫৬:৪৬ আয়াতের, তার আলোচনা সেখানেই হবে। এখানে প্রবন্ধটি মতভেদকে মতভেদ হিসেবেই রাখছে। একদিকে সুদ্দী, যিনি শব্দটিকেই শিরক অর্থে পড়েন। অন্যদিকে ইবন আব্বাস (রাঃ) ও অন্যদের আরামের ব্যাখ্যা। দুইয়ের মধ্যে প্রবন্ধটি কোনো পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pleasure That Left No Room",
+          "bn": "ভোগ যেখানে জায়গা রাখেনি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's Arabic note describes how the ease was lived. They were, in the abode of this world, munna'amin, muqbilina 'ala ladhdhati anfusihim, la yaluna 'ala ma ja'athum bihi r-rusul: given ease, turned towards the pleasures of their own selves, not stopping for what the messengers brought them. His English abridgement puts it as enjoying life's pleasures and satisfying their lusts, all the while ignoring what the Messengers brought. The weight of his sentence falls on two directions: faces turned towards the self, and away from the message.",
+            "bn": "ইবন কাসীরের আরবি টীকা বলে সেই আরাম কীভাবে কাটানো হয়েছিল। দুনিয়ার আবাসে তারা ছিল মুনাআমীন, মুকবিলীনা আলা লাযযাতি আনফুসিহিম, লা ইয়ালূনা আলা মা জাআতহুম বিহির রুসুল। অর্থাৎ তাদের আরাম দেওয়া হয়েছিল, তারা মুখ করে ছিল নিজেদের মনের মজার দিকে, আর রাসূলগণ যা নিয়ে এসেছিলেন, সেদিকে ফিরেও দাঁড়াত না। তাঁর সংক্ষিপ্ত ইংরেজি তাফসীরে কথাটা এমন: তারা জীবনের মজা লুটত, কামনা মেটাত, আর রাসূলদের আনা বার্তাকে উপেক্ষা করে যেত। তাঁর বাক্যের ভার পড়ে দুটি দিকের উপর। মুখ নিজের দিকে ফেরানো, আর পিঠ বার্তার দিকে।"
+          },
+          {
+            "en": "As-Sa'di explains the same word through what it did to them. Qad alhathum dunyahum: their world had distracted them. They worked for it, took their comfort in it and enjoyed it, and al-amal, hope, distracted them from ihsan al-'amal, doing their deeds well. Then he closes with a definition: fa-hadha huwa t-tarafu lladhi dhammahumu llahu 'alayh, this is the luxury for which Allah blamed them. The sentence does not stop at the comfort. It names the distraction, the labour spent wholly on the world, and the hope that pushed good work aside.",
+            "bn": "সা'দী একই শব্দ ব্যাখ্যা করেন তা তাদের সঙ্গে কী করেছিল, তা দিয়ে। কাদ আলহাতহুম দুনইয়াহুম: তাদের দুনিয়া তাদের গাফেল করে রেখেছিল। তারা দুনিয়ার জন্যই খেটেছে, তাতেই আরাম খুঁজেছে, তা-ই ভোগ করেছে। আর আল-আমাল, অর্থাৎ লম্বা আশা, তাদের ভুলিয়ে রেখেছিল ইহসানুল আমল থেকে, মানে সুন্দরভাবে আমল করা থেকে। তারপর তিনি একটি সংজ্ঞা দিয়ে শেষ করেন: ফাহাযা হুয়াত তারাফুল্লাযী যাম্মাহুমুল্লাহু আলাইহি, এটাই সেই বিলাসিতা, যার জন্য আল্লাহ তাদের নিন্দা করেছেন। তাঁর বাক্য আরামে এসে থেমে যায় না। তা নাম নেয় গাফলতির, পুরো শ্রম দুনিয়ায় ঢেলে দেওয়ার, আর সেই আশার, যা নেক আমলকে ঠেলে সরিয়ে দিয়েছিল।"
+          },
+          {
+            "en": "The shape of as-Sa'di's last sentence matters: this, he says, is the luxury Allah blamed. He is marking out which taraf the verse condemns, the kind that took the place of guidance. Al-Muyassar's pairing points the same way, ease joined to turning from the messengers. Neither note says that comfort in itself is the sin. Both describe a comfort that became the whole of a life, so that what the messengers brought found no room in it.",
+            "bn": "সা'দীর শেষ বাক্যের গড়নটা খেয়াল করার মতো: তিনি বলছেন, এটাই সেই বিলাসিতা, যার নিন্দা আল্লাহ করেছেন। তিনি আলাদা করে দেখিয়ে দিচ্ছেন আয়াতটি কোন তারাফের নিন্দা করছে। সেটা এমন আরাম, যা হিদায়াতের জায়গা দখল করে নিয়েছিল। মুয়াসসারের জোড়াও একই দিকে ইশারা করে, আরামের সঙ্গে রাসূলদের থেকে মুখ ফেরানো। কোনো টীকাই বলে না যে আরাম নিজেই গুনাহ। দুটি টীকাই এমন আরামের কথা বলে, যা গোটা জীবনটাই হয়ে উঠেছিল, ফলে রাসূলগণ যা এনেছিলেন তার জন্য সেখানে আর কোনো জায়গা ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Affluent Who Answered First",
+          "bn": "সবার আগে জবাব দিল বিত্তবানেরা"
+        },
+        "p": [
+          {
+            "en": "The word recurs in the Qur'an, and its company is worth noticing. 34:34 says: We did not send into a city any warner except that its affluent, mutrafuha, said, indeed we disbelieve in that with which you were sent. 43:23 opens the same way, and there the affluent answer: we found our fathers upon a way, and we are following in their footsteps. In both verses it is the people of ease who speak first when a warner arrives, and what they say is a refusal.",
+            "bn": "শব্দটি কুরআনে আরও এসেছে, আর কোন প্রসঙ্গে আসে তা লক্ষ করার মতো। ৩৪:৩৪ আয়াত বলে: যখনই কোনো জনপদে আমি সতর্ককারী পাঠিয়েছি, সেখানকার বিত্তবানেরা, মুতরাফূহা, বলেছে, তোমাদের যা দিয়ে পাঠানো হয়েছে আমরা তা অস্বীকার করি। ৪৩:২৩ আয়াতের শুরুও একই রকম। সেখানে বিত্তবানেরা জবাব দেয়: আমরা আমাদের বাপদাদাদের একটা পথের উপর পেয়েছি, আর আমরা তাদেরই পদচিহ্ন ধরে চলছি। দুই আয়াতেই সতর্ককারী আসার পর সবার আগে মুখ খোলে আরামে থাকা মানুষেরা, আর তাদের কথাটা হয় প্রত্যাখ্যান।"
+          },
+          {
+            "en": "23:64 speaks of the moment when We seize their affluent ones with punishment, and at once they cry out for help. In these passages ease and the refusal of a warning sit side by side, which is the pairing Ibn Kathir and al-Muyassar draw in their notes on 56:45: comfort, and a turning away from what the messengers brought. These cross-references are this article's own gathering from the Qur'an's text; none of the tafsir notes on this verse cites them.",
+            "bn": "২৩:৬৪ আয়াতে আছে সেই মুহূর্তের কথা, যখন আমি তাদের বিত্তবানদের আযাব দিয়ে পাকড়াও করি, আর সঙ্গে সঙ্গে তারা আর্তনাদ করে সাহায্য চাইতে থাকে। এসব আয়াতে আরাম আর সতর্কবাণী প্রত্যাখ্যান পাশাপাশি থাকে। ৫৬:৪৫ আয়াতের টীকায় ইবন কাসীর ও মুয়াসসার ঠিক এই জোড়াটাই দেখান: আরাম, আর রাসূলগণ যা এনেছিলেন তা থেকে মুখ ফেরানো। এই আয়াতগুলো এক জায়গায় আনা এ প্রবন্ধের নিজের কাজ, কুরআনের পাঠ থেকে। এ আয়াতের কোনো তাফসীরে এগুলোর উল্লেখ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Ruling on Anyone's Wealth",
+          "bn": "কারও সম্পদের উপর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the companions of the left as the text describes them, and it licenses nothing against any living person or community. It does not declare the wealthy to be people of the left, and it gives no one a label to fix on a neighbour, a class or a nation. The commentators' own definition points elsewhere: as-Sa'di places the blame on what ease did to them, distraction and good work deferred, not on the mere having of it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। বাম দিকের দলকে আয়াতটি সেভাবেই বর্ণনা করে, যেভাবে পাঠে আছে। কোনো জীবিত মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। ধনীদের এটি বাম দিকের লোক বলে ঘোষণা করে না। প্রতিবেশী, কোনো শ্রেণি বা কোনো জাতির গায়ে সেঁটে দেওয়ার মতো কোনো তকমাও কাউকে দেয় না। তাফসীরকারদের নিজেদের সংজ্ঞাও অন্য দিকে ইশারা করে। সা'দী দোষ দেন আরাম তাদের সঙ্গে কী করেছিল তার উপর, গাফলতি আর নেক আমল পিছিয়ে রাখার উপর, শুধু আরাম থাকার উপর নয়।"
+          },
+          {
+            "en": "None of the tafsir notes on this verse attaches a hadith to it. Ma'arif al-Qur'an's grouped text for this stretch speaks only about 56:39 and 56:40, the earlier and later generations, and the narration it cites belongs there, not here. What 56:45 offers on its own is a question that can still be answered. Its before that is, for the reader, now. The verse looks back on a life of ease from the far side of its end, while the reader still stands inside the ease itself.",
+            "bn": "এ আয়াতের কোনো তাফসীরে এর সঙ্গে কোনো হাদীস যুক্ত করা হয়নি। এই অংশে মাআরিফুল কুরআনের একত্র আলোচনা শুধু ৫৬:৩৯ ও ৫৬:৪০ আয়াত নিয়ে, পূর্ববর্তী ও পরবর্তী প্রজন্মের প্রসঙ্গে। সেখানে উদ্ধৃত বর্ণনাটি সে আয়াতগুলোরই, এ আয়াতের নয়। ৫৬:৪৫ নিজে যা দেয়, তা এমন একটি প্রশ্ন, যার জবাব এখনো দেওয়া যায়। আয়াতের এই এর আগে, পাঠকের জন্য সেটা এখনই। আয়াতটি আরামের এক জীবনের দিকে তাকায় তার শেষের ওপার থেকে। পাঠক কিন্তু এখনো সেই আরামের ভেতরেই দাঁড়িয়ে আছেন।"
+          },
+          {
+            "en": "So the verse is best turned on oneself. What ease have I been given, and what is it doing to me? Is it making me thankful and quicker to what the messengers brought, or has it become, in as-Sa'di's words, a world that distracts, with a hope of more time that keeps good work waiting? The companions of the left are described so that the reader can still choose differently, while the before that is still running.",
+            "bn": "তাই আয়াতটি নিজের দিকেই ফেরানো ভালো। আমাকে কী আরাম দেওয়া হয়েছে, আর সেটা আমার সঙ্গে কী করছে? তা কি আমাকে শোকরগুজার করছে, রাসূল যা এনেছেন তার দিকে আরও তৎপর করছে? নাকি সা'দীর ভাষায় তা হয়ে উঠেছে গাফেল করে রাখা এক দুনিয়া, যেখানে আরও সময় আছে এই আশায় নেক আমল অপেক্ষায় পড়ে থাকে? বাম দিকের দলের বর্ণনা দেওয়া হয়েছে যাতে পাঠক এখনো অন্য পথ বেছে নিতে পারেন, যতক্ষণ এই এর আগের সময়টা চলছে।"
+          }
+        ]
+      }
+    ]
+  },
   "56:47": {
     "sections": [
       {

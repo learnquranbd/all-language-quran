@@ -39111,6 +39111,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Paradise is promised with water that flows unbidden and never fails; let that promise make you grateful for the water you drink today and eager for the deeds that lead there.",
     "lessonBn": "জান্নাতে এমন পানির প্রতিশ্রুতি, যা আপনা থেকেই বয়ে চলে আর কখনো ফুরায় না। এ প্রতিশ্রুতি যেন আজকের খাওয়ার পানির জন্য আপনাকে কৃতজ্ঞ করে, আর সেখানে পৌঁছে দেওয়া আমলের প্রতি আগ্রহী করে।"
+  },
+  "56:45": {
+    "reflectionEn": "After the scorching wind, the scalding water and the smoke that gives no cool, the Qur'an pauses to give a reason, and the reason is quiet. They were, before that, living in ease. The word itself carries a hint that the ease was given to them. What they did with it is the point. Comfort became the whole horizon; what the messengers brought went unheeded, and the hope of more time crowded out good work. The verse does not condemn rest or plenty, and it names no one living. It asks me where my own comfort is taking me. Does my ease make me thankful and ready, or only busy enjoying it, until the day it ends?",
+    "reflectionBn": "আগুনে হাওয়া, ফুটন্ত পানি আর শীতলতাহীন ধোঁয়ার ছায়ার বর্ণনার পর কুরআন একটু থেমে কারণটা জানায়। কারণটা শান্ত গলায় বলা। এর আগে তারা আরাম-আয়েশে ছিল। শব্দটার ভেতরেই একটা ইঙ্গিত আছে: আরামটা তাদের দেওয়া হয়েছিল। আসল কথা হলো, সেই আরাম নিয়ে তারা কী করেছিল। আরামই হয়ে উঠেছিল তাদের গোটা দুনিয়া। রাসূলগণ যা নিয়ে এসেছিলেন, সেদিকে তারা ফিরেও তাকায়নি। আরও সময় আছে, এই আশা নেক আমলের জায়গা দখল করে নিয়েছিল। বিশ্রাম বা সচ্ছলতাকে আয়াতটি দোষ দেয় না, কোনো জীবিত মানুষের নামও নেয় না। প্রশ্নটা আমার কাছে: আমার নিজের আরাম আমাকে কোথায় নিয়ে যাচ্ছে? আমার সচ্ছলতা কি আমাকে শোকরগুজার আর প্রস্তুত করছে, নাকি শুধু ভোগে ব্যস্ত রাখছে, যতদিন না সেটা ফুরিয়ে যায়?",
+    "pointsEn": [
+      "Which comfort in my life do I treat as owed to me, rather than as something I was given?",
+      "When did ease last make me put off a good deed I knew I should do?",
+      "Do my comforts lead me to thank Allah, or only to want more of them?",
+      "If my present ease were taken away tomorrow, what would I wish I had done with it?",
+      "Am I quick to see luxury as a fault in others while overlooking the hold it has on me?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন আরামটাকে আমি নিজের পাওনা ভাবি, অথচ সেটা আমাকে দেওয়া হয়েছে?",
+      "শেষ কবে আরামের কারণে এমন কোনো নেক কাজ পিছিয়ে দিয়েছি, যা করা উচিত বলে জানতাম?",
+      "আমার সুখ-সুবিধা কি আমাকে আল্লাহর শোকর আদায়ের দিকে নেয়, নাকি শুধু আরও পাওয়ার দিকে?",
+      "আজকের সচ্ছলতা যদি কাল কেড়ে নেওয়া হয়, তখন কোন আফসোসটা হবে যে এটা দিয়ে কী করা উচিত ছিল?",
+      "অন্যের বিলাসিতাকে দোষ হিসেবে দেখতে আমি কি খুব তৎপর, অথচ নিজের উপর আরামের দখলটা চোখে পড়ে না?"
+    ],
+    "lessonEn": "Ease is given, not earned; let it turn you to thanks and good work, so that comfort never becomes what keeps you from the message.",
+    "lessonBn": "আরাম অর্জিত নয়, দেওয়া জিনিস। তা যেন আপনাকে শোকর আর নেক আমলের দিকে নেয়, আর কখনো আল্লাহর বার্তা থেকে আড়াল না হয়ে দাঁড়ায়।"
   }
 };
 
