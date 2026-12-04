@@ -9571,6 +9571,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:149": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Roads Beside a Permission",
+          "bn": "অনুমতির পাশে তিন পথ"
+        },
+        "p": [
+          {
+            "en": "The preceding verse, 4:148, allowed the wronged person to speak of that wrong aloud. This verse does not take the permission back; it sets something beside it. In fourteen Arabic words it names three things a person may do, show a good, keep it hidden, or pardon an evil, and closes on two names of Allah: ever Pardoning, Able. No reward is mentioned and no threat. The names are left to do the persuading.",
+            "bn": "আগের আয়াত, ৪:১৪৮, জুলুমের শিকার মানুষকে অন্যায়ের কথা প্রকাশ্যে বলার অনুমতি দিয়েছে। এ আয়াত সেই অনুমতি ফিরিয়ে নেয় না, বরং তার পাশে আরেকটা কিছু রাখে। আরবিতে মাত্র চৌদ্দটি শব্দ। তাতে তিনটি কাজের কথা আছে: ভালো কাজ প্রকাশ করা, গোপন রাখা, কিংবা কোনো মন্দকে মাফ করা। শেষে আল্লাহর দুটি নাম: চিরকাল মাফকারী, ক্ষমতাবান। কোনো পুরস্কারের কথা নেই, হুমকিও নেই। বোঝানোর ভার ছেড়ে দেওয়া হয়েছে নাম দুটির উপর।"
+          },
+          {
+            "en": "Al-Qurtubi reads the order as deliberate: Allah followed the permission with this verse and so urged pardon and made it attractive, and in these few words, he adds, lie many meanings for whoever reflects. Al-Muyassar sets the choice out plainly. The believer either shows good or hides it; and with an offence done to him, he either makes it known while taking his due from the offender, or he pardons. Pardon, it says, is the better of the two.",
+            "bn": "কুরতুবীর মতে এই ক্রম উদ্দেশ্যমূলক। অনুমতির পরপরই আল্লাহ এ আয়াত এনেছেন, আর এভাবে মাফ করার দিকে ডেকেছেন, মাফের প্রতি আগ্রহ জাগিয়েছেন। তিনি আরও বলেন, যে ভেবে দেখে, তার জন্য এই অল্প কটি শব্দে অনেক অর্থ লুকিয়ে আছে। মুয়াসসার পছন্দটা সোজা করে সাজায়। মু'মিন হয় ভালো কাজ প্রকাশ করে, নয়তো গোপন রাখে। আর কেউ তার সঙ্গে মন্দ আচরণ করলে, হয় অপরাধীর কাছ থেকে নিজের হক আদায়ের সময় সেটা প্রকাশ করে, নয়তো মাফ করে ছেড়ে দেয়। মুয়াসসার বলে, এ দুইয়ের মধ্যে মাফ করাই উত্তম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Good Is Meant",
+          "bn": "কোন ভালোর কথা"
+        },
+        "p": [
+          {
+            "en": "In tubdu khayran aw tukhfuhu: if you show a good or conceal it. The commentators do not agree on what this good is. At-Tabari takes it as fair speech said to someone who has treated you well, voiced openly as thanks for his kindness; to conceal it is to leave that thanks unspoken. Read this way, the verse sets thanking a benefactor next to forgiving an offender: two ways of answering what others have done to you.",
+            "bn": "ইন তুবদূ খাইরান আও তুখফূহু: যদি তোমরা কোনো ভালো প্রকাশ কর কিংবা তা গোপন রাখ। এই ভালোটা কী, তা নিয়ে তাফসীরকারেরা একমত নন। তাবারীর মতে এখানে ভালো মানে সুন্দর কথা, যা আপনার প্রতি সদয় আচরণকারী মানুষকে বলা হয়, তার উপকারের শোকর হিসেবে প্রকাশ্যে। আর গোপন রাখা মানে সেই শোকর মুখে না আনা। এভাবে পড়লে আয়াতটি উপকারীকে ধন্যবাদ দেওয়া আর অপরাধীকে মাফ করা পাশাপাশি রাখে। মানুষ আপনার সঙ্গে যা করেছে, তার জবাব দেওয়ার দুটি ধরন।"
+          },
+          {
+            "en": "As-Sa'di reads the word as wide as it can go: every good, he writes, of speech and of action, outward and inward, obligatory or recommended. Al-Baghawi offers two readings. In the first, to show a good is to do a good deed, which is written for you as ten, while to conceal it is to intend a good deed and not carry it out, which is still written as one. In the second, introduced with 'it is said', the good is wealth: charity given openly, or given in secret.",
+            "bn": "সা'দী শব্দটিকে সবচেয়ে বিস্তৃত অর্থে নেন। তাঁর মতে এতে সব ধরনের ভালো আছে: কথার ভালো ও কাজের ভালো, বাইরের ও ভেতরের, ফরজ ও মুস্তাহাব। বাগাভী দুটি ব্যাখ্যা দেন। প্রথমটিতে ভালো প্রকাশ করা মানে নেক আমল করে ফেলা, যা আপনার নামে দশটি নেকি হিসেবে লেখা হয়। আর গোপন রাখা মানে নেক কাজের নিয়ত করা কিন্তু করে না ওঠা, যা তবুও একটি নেকি হিসেবে লেখা হয়। দ্বিতীয় ব্যাখ্যাটি তিনি আনেন 'বলা হয়' কথাটি দিয়ে: ভালো মানে সম্পদ, অর্থাৎ প্রকাশ্যে দেওয়া সদকা, কিংবা গোপনে দেওয়া সদকা।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic keeps the word general: if you show a good, or hide it, or pardon whoever wronged you, that brings you near to Allah and makes your reward with Him large. Ma'arif al-Qur'an makes a point about the arrangement rather than the word. The verse is chiefly about forgiving a wrong, it says, and by placing good deeds open and secret alongside it, the verse hints that overlooking and forgiving is itself a great deed, a deed that makes its doer deserving of Allah's mercy and forgiveness.",
+            "bn": "ইবন কাসীরের আরবি ভাষ্যে শব্দটি সাধারণ অর্থেই থাকে। যদি তোমরা ভালো প্রকাশ কর, বা গোপন রাখ, বা যে তোমার সঙ্গে মন্দ করেছে তাকে মাফ কর, তবে তা তোমাদের আল্লাহর নিকটবর্তী করে আর তাঁর কাছে তোমাদের সওয়াব বাড়িয়ে দেয়। মাআরিফুল কুরআন শব্দের চেয়ে বিন্যাসের দিকে নজর দেয়। তার মতে আয়াতের মূল বিষয় অন্যায় মাফ করা। প্রকাশ্য ও গোপন নেক কাজকে তার পাশে বসিয়ে আয়াতটি ইঙ্গিত দেয় যে মাফ করে দেওয়া নিজেই এক বড় আমল, যা করলে মানুষ আল্লাহর রহমত ও মাগফিরাতের যোগ্য হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Pardon Gives Up",
+          "bn": "মাফ করলে কী ছাড়া হয়"
+        },
+        "p": [
+          {
+            "en": "Aw ta'fu 'an su'in: or pardon an evil. At-Tabari explains it as overlooking the offence of whoever wronged you, so that you do not voice against him the bad speech which, in his paraphrase of the divine voice, I had permitted you to voice. Al-Baghawi glosses su' with a single word, mazlima, a wrong done to you. As-Sa'di widens it to whoever harmed you in your body, your property or your honour, so that you let it go.",
+            "bn": "আও তা'ফূ আন সূইন: কিংবা কোনো মন্দকে মাফ কর। তাবারী এর ব্যাখ্যা দেন এভাবে: যে তোমার সঙ্গে অন্যায় করেছে, তার অন্যায় উপেক্ষা করা, যাতে তার বিরুদ্ধে সেই মন্দ কথা প্রকাশ্যে না বল, যা প্রকাশ্যে বলার অনুমতি আমি তোমাদের দিয়েছিলাম। আল্লাহর জবানিতে কথাটা তিনি এভাবেই সাজান। বাগাভী 'সূ' শব্দের অর্থ বলেন এক শব্দে: মাযলামা, আপনার উপর করা জুলুম। সা'দী এটাকে আরও বিস্তৃত করেন: যে আপনার শরীরে, সম্পদে বা সম্মানে আঘাত করেছে, তাকে আপনি ছেড়ে দিলেন।"
+          },
+          {
+            "en": "Later in the same passage at-Tabari defines the word itself. Pardon, as it is understood, is a person letting go of a right he holds against someone else. You can only pardon what you are owed. The wronged person in this verse is not told his grievance was imaginary, or that he must swallow it; he is told he holds a real claim, and is then invited to release it. The right comes first; the pardon is the holder's gift.",
+            "bn": "একই আলোচনার পরের অংশে তাবারী শব্দটির সংজ্ঞা দেন। প্রচলিত অর্থে মাফ করা মানে অন্যের কাছে নিজের যে হক আছে, তা ছেড়ে দেওয়া। যা আপনার পাওনা, শুধু সেটাই আপনি মাফ করতে পারেন। এ আয়াত জুলুমের শিকার মানুষকে বলে না যে তার অভিযোগ কাল্পনিক, কিংবা তাকে সব মুখ বুজে সয়ে যেতে হবে। বরং তাকে জানায়, তার দাবি সত্যিকারের। তারপর সেটা ছেড়ে দেওয়ার আহ্বান জানায়। হক আগে, মাফ পরে, আর সেই মাফ হকদারের নিজের দান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reading Turned Back",
+          "bn": "একটি ব্যাখ্যার জবাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari uses this verse to settle a question about 4:148. Zayd ibn Aslam, he reports, had read it as being about the hypocrites: Allah dislikes loud ill-speech against them, except against one who persists in his hypocrisy, and against such a person it is no harm. At-Tabari rejects that reading, and his evidence is the present verse. Straight after 4:148, he notes, Allah speaks of showing good, hiding it, and pardoning an evil, which only makes sense if the wrong in question is one a person can forgive.",
+            "bn": "পূর্ববর্তী আয়াত নিয়ে একটি প্রশ্নের মীমাংসায় তাবারী এ আয়াতকে কাজে লাগান। তাঁর বর্ণনায়, যায়দ ইবন আসলাম ৪:১৪৮ আয়াতকে মুনাফিকদের প্রসঙ্গে পড়তেন। তাঁর ব্যাখ্যায়, মুনাফিকদের বিরুদ্ধে উঁচু গলায় মন্দ কথা আল্লাহ পছন্দ করেন না, তবে যে মুনাফেকিতে অটল থাকে, তার বিরুদ্ধে বলায় দোষ নেই। তাবারী এই ব্যাখ্যা গ্রহণ করেন না, আর তাঁর প্রমাণ এ আয়াতটিই। তিনি দেখান, ৪:১৪৮ আয়াতের ঠিক পরেই আল্লাহ ভালো প্রকাশ করা, গোপন রাখা আর মন্দকে মাফ করার কথা বলেছেন। এর অর্থ দাঁড়ায় তখনই, যখন অন্যায়টা এমন, যা মানুষ মাফ করতে পারে।"
+          },
+          {
+            "en": "His argument runs in steps. Allah never commanded the believers to pardon hypocrites for their hypocrisy, nor forbade them to call an open hypocrite by that name. Naming a thing by its name is not a right anyone holds against a hypocrite; it is simply what he is called, so a command to pardon it would make no sense. The wrong 4:149 asks you to forgive, then, is a wrong done to you personally.",
+            "bn": "তাঁর যুক্তি ধাপে ধাপে এগোয়। আল্লাহ মু'মিনদের কখনো মুনাফিকদের মুনাফেকি মাফ করতে বলেননি। প্রকাশ্য মুনাফিককে মুনাফিক বলে ডাকতেও নিষেধ করেননি। কোনো কিছুকে তার নামে ডাকা কারও কাছে পাওনা হক নয়, ওটা নিছক তার নাম। তাই সেটা মাফ করার আদেশের কোনো অর্থ হয় না। ফলে ৪:১৪৯ আয়াত যে অন্যায় মাফ করতে বলে, তা আপনার সঙ্গে ব্যক্তিগতভাবে করা অন্যায়।"
+          },
+          {
+            "en": "Two cautions belong here. This is an argument about how to read a verse, and at-Tabari keeps it on the text. And the passage speaks of hypocrites as the Qur'an describes them; it gives no one a licence to fix that label on any living person or community. The verse's own direction runs the other way, away from naming people and toward releasing what they owe you.",
+            "bn": "এখানে দুটি সতর্কতা দরকার। এটা একটা আয়াত কীভাবে পড়তে হবে, সেই প্রশ্নে যুক্তিতর্ক, আর তাবারী আলোচনাটাকে আয়াতের ভেতরেই রাখেন। আর এখানে মুনাফিকদের কথা আসে কুরআনের বর্ণনা অনুযায়ী। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের গায়ে এই তকমা লাগানোর অনুমতি এ আলোচনা কাউকে দেয় না। আয়াতের নিজের দিক বরং উল্টো: মানুষকে দাগানো থেকে সরে এসে তাদের কাছে পাওনা ছেড়ে দেওয়ার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pardon Held Beside Power",
+          "bn": "ক্ষমতার পাশে ক্ষমা"
+        },
+        "p": [
+          {
+            "en": "Fa-inna Allaha kana 'afuwwan qadira: then Allah is ever Pardoning, Able. At-Tabari reads kana as continuity: He has never ceased pardoning His creation, overlooking those who disobey Him and go against His command. Qadir, he says, means possessing the power to take retribution from them. Together the two names describe pardon that is not forced by weakness. Allah could punish every act of disobedience, and He pardons anyway.",
+            "bn": "ফাইন্নাল্লাহা কানা আফুওয়ান কাদীরা: তবে আল্লাহ চিরকাল মাফকারী, ক্ষমতাবান। তাবারী 'কানা' শব্দকে ধারাবাহিকতা অর্থে পড়েন। তিনি সবসময় তাঁর সৃষ্টিকে মাফ করে আসছেন, যারা তাঁর নাফরমানি করে আর তাঁর আদেশের বিরোধিতা করে, তাদেরও উপেক্ষা করে আসছেন। তাবারী বলেন, কাদীর মানে তাদের কাছ থেকে প্রতিশোধ নেওয়ার ক্ষমতা যাঁর আছে। নাম দুটি একসঙ্গে এমন মাফের ছবি আঁকে, যার পেছনে দুর্বলতার কোনো চাপ নেই। প্রতিটি নাফরমানির শাস্তি আল্লাহ দিতে পারতেন, তবু তিনি মাফ করেন।"
+          },
+          {
+            "en": "At-Tabari draws the instruction out directly. So pardon, you too, he paraphrases, whoever came at you with a wrong, and do not voice ill-speech against him even if you are able to harm him, just as your Lord pardons you while able to punish you. Ibn Kathir puts the same thing as a description of Allah: among His attributes is that He pardons His servants despite His power to punish them, and that, he says, is why the verse ends as it does.",
+            "bn": "তাবারী নির্দেশটি সরাসরি বের করে আনেন। তাঁর ভাষ্যে কথাটা এমন: হে মানুষ, তোমরাও মাফ কর তাকে, যে তোমাদের উপর জুলুম করেছে। তার ক্ষতি করার সামর্থ্য থাকলেও তার বিরুদ্ধে মন্দ কথা প্রকাশ্যে বলো না। যেমন তোমাদের রব শাস্তি দেওয়ার ক্ষমতা রেখেও তোমাদের মাফ করেন। ইবন কাসীর একই কথা বলেন আল্লাহর গুণের বর্ণনা হিসেবে: তাঁর গুণের মধ্যে আছে যে তিনি বান্দাদের শাস্তি দেওয়ার ক্ষমতা রেখেও মাফ করেন। তাঁর মতে আয়াতটি এ কারণেই এভাবে শেষ হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi says the same in a single line: pardon is among Allah's attributes, together with power to take retribution. Al-Muyassar repeats it almost word for word. Al-Baghawi reads the names forward to the Last Day: Allah, he writes, is more fitting to pass over your faults on the Day of Resurrection. Ibn Kathir also mentions a report he calls only an athar, about the bearers of the Throne praising Allah for His forbearance and His pardon; with no chain or grading given, it is only noted here, and nothing is built on it.",
+            "bn": "কুরতুবী একই কথা বলেন এক লাইনে: মাফ করা আল্লাহর গুণ, প্রতিশোধ নেওয়ার ক্ষমতার সঙ্গে সঙ্গে। মুয়াসসারও প্রায় হুবহু একই কথা বলে। বাগাভী নাম দুটিকে কিয়ামতের দিকে টেনে নেন। তিনি লেখেন, কিয়ামতের দিন তোমাদের দোষ উপেক্ষা করার জন্য আল্লাহই বেশি উপযুক্ত। ইবন কাসীর একটি বর্ণনারও উল্লেখ করেন, যাকে তিনি শুধু 'আসার' বলেন। তাতে আরশ বহনকারী ফেরেশতারা আল্লাহর সহনশীলতা ও ক্ষমার জন্য তাঁর পবিত্রতা ঘোষণা করেন। সনদ বা মান উল্লেখ না থাকায় এটি এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names Instead of a Price",
+          "bn": "পুরস্কারের জায়গায় নাম"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di notices what the verse leaves out. Having mentioned doing good and pardoning whoever harmed you, it does not go on to list the specific reward for either. Instead it refers the reader to knowledge of Allah's names, and that knowledge, he says, spares the need to name the reward. His principle is that requital is of the same kind as the deed: whoever pardons for Allah's sake, Allah pardons him, and whoever does good, Allah does good to him.",
+            "bn": "আয়াতটি কী বাদ রেখেছে, সা'দী সেদিকে নজর দেন। ভালো কাজ আর ক্ষতিকারীকে মাফ করার কথা বলার পর আয়াতটি এ দুয়ের বিশেষ পুরস্কারের তালিকা দেয় না। বরং পাঠককে আল্লাহর নামগুলোর পরিচয়ের দিকে পাঠিয়ে দেয়। সা'দীর মতে সেই পরিচয়ই পুরস্কারের আলাদা উল্লেখের প্রয়োজন মিটিয়ে দেয়। তাঁর মূলনীতি হলো, প্রতিদান আমলের ধরন অনুযায়ীই হয়। যে আল্লাহর জন্য মাফ করে, আল্লাহ তাকে মাফ করেন। যে ভালো করে, আল্লাহ তার প্রতি ভালো করেন।"
+          },
+          {
+            "en": "He describes that pardon generously: Allah pardons the slips of His servants and even their grave sins, lets His covering fall over them, and treats them with complete pardon that issues from His power. The verse, he adds, guides the reader to understand Allah's names and attributes, which is why rulings are sometimes grounded in the Beautiful Names, as here. Al-Qurtubi records a shorter form of the idea, introduced with 'it is said': if you pardon, Allah will pardon you.",
+            "bn": "সেই মাফের বর্ণনা তিনি দেন উদারভাবে। আল্লাহ বান্দাদের পদস্খলন, এমনকি তাদের বড় বড় গুনাহও মাফ করেন, তাদের উপর নিজের পর্দা টেনে দেন, তারপর নিজের ক্ষমতা থেকে উৎসারিত পূর্ণ মাফ দিয়ে তাদের সঙ্গে আচরণ করেন। তিনি আরও বলেন, এ আয়াত পাঠককে আল্লাহর নাম ও গুণের অর্থ বুঝতে পথ দেখায়। এ কারণেই কখনো কখনো বিধানের ভিত্তি রাখা হয় আসমাউল হুসনার উপর, যেমন এখানে। কুরতুবী একই ভাবনার ছোট একটি রূপ আনেন 'বলা হয়' কথাটি দিয়ে: তুমি মাফ করলে আল্লাহ তোমাকে মাফ করবেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an approaches the two names from the human side. Allah is powerful in the absolute sense, it says, able to punish whomever He wills, and yet He forgives. A human being has little power or choice by comparison, and someone who sets out to take revenge may simply find he cannot. For such a person, it concludes, overlooking and forgiving is far more desirable. In this reading, pardon is the wiser road for a creature whose reach is short.",
+            "bn": "মাআরিফুল কুরআন নাম দুটিকে দেখে মানুষের দিক থেকে। তার ভাষ্যে, আল্লাহ নিরঙ্কুশ অর্থে ক্ষমতাবান, যাকে ইচ্ছা শাস্তি দিতে পারেন, তবু তিনি মাফ করেন। তুলনায় মানুষের ক্ষমতা আর ইখতিয়ার সামান্য। কেউ প্রতিশোধ নিতে নামলে দেখা যেতে পারে, সেই সামর্থ্যই তার নেই। মাআরিফুল কুরআনের উপসংহার, এমন মানুষের জন্য উপেক্ষা করা আর মাফ করে দেওয়াই অনেক বেশি কাম্য। এই পাঠে, যার নাগাল ছোট, তার জন্য মাফ করাই বুদ্ধিমানের পথ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honour That Pardon Brings",
+          "bn": "মাফ করায় সম্মান বাড়ে"
+        },
+        "p": [
+          {
+            "en": "No sound hadith is reported as the occasion of this verse, and none of the tafsirs fetched here gives it a cause of revelation; its setting is its place after 4:148. Ibn Kathir closes his comment with what he calls the sahih hadith, naming no collection. It is in Sahih Muslim (2588), from Abu Hurayrah, from the Messenger of Allah ﷺ: a general narration, not attached to this verse.",
+            "bn": "এ আয়াতের শানে নুযূল হিসেবে কোনো সহীহ হাদীস বর্ণিত হয়নি। এখানে দেখা কোনো তাফসীরও এর নাযিলের কোনো উপলক্ষ উল্লেখ করেনি। এর প্রেক্ষাপট শুধু এটুকু যে এটি ৪:১৪৮ আয়াতের পরে এসেছে। তবে ইবন কাসীর তাঁর আলোচনা শেষ করেন এমন একটি হাদীস দিয়ে, যাকে তিনি সহীহ হাদীস বলেন, কোনো সংকলনের নাম না নিয়ে। হাদীসটি সহীহ মুসলিমে (২৫৮৮) আছে, আবু হুরায়রা (রাঃ) থেকে, তিনি রাসূলুল্লাহ ﷺ থেকে। এটি সাধারণ বর্ণনা, এ আয়াতের সঙ্গে যুক্ত নয়।"
+          },
+          {
+            "en": "In Muslim's wording, the Messenger of Allah ﷺ said: 'Charity does not decrease wealth, no one forgives another except that Allah increases his honour, and no one humbles himself for the sake of Allah except that Allah raises his status.' The middle clause meets the verse's fear head on. People hold on to grievances because letting go feels like losing face. The hadith says the opposite happens: whoever pardons is not lowered by it. Allah adds to his honour, and only to his honour.",
+            "bn": "মুসলিমের ভাষায় রাসূলুল্লাহ ﷺ বলেছেন: 'সদকা সম্পদ কমায় না। কেউ কাউকে মাফ করলে আল্লাহ তার সম্মানই বাড়িয়ে দেন। আর কেউ আল্লাহর জন্য বিনয়ী হলে আল্লাহ তার মর্যাদা উঁচু করে দেন।' মাঝের অংশটি সরাসরি সেই ভয়ের জবাব দেয়, যা মাফ করার পথে বাধা হয়ে দাঁড়ায়। মানুষ ক্ষোভ আঁকড়ে রাখে, কারণ ছেড়ে দিলে মনে হয় মান যাবে। হাদীস বলছে ঘটনা উল্টো। যে মাফ করে, মাফের কারণে সে ছোট হয় না। আল্লাহ তার সম্মানই বাড়ান, আর কিছু নয়।"
+          },
+          {
+            "en": "Al-Qurtubi adds a report through Ibn al-Mubarak, who heard it from an unnamed person who had heard al-Hasan; it concerns who will be called to stand on the Day of Resurrection, and al-Qurtubi connects it with 42:40. With an unnamed link in its chain and no grading given, it is mentioned here and not quoted. He also refers back to his commentary on Al 'Imran for the virtue of those who pardon people. Ma'arif al-Qur'an, for its part, sets this verse beside 16:126 and 41:34.",
+            "bn": "কুরতুবী ইবনুল মুবারকের সূত্রে একটি বর্ণনা আনেন। ইবনুল মুবারক তা শুনেছেন নাম না জানা এক ব্যক্তির কাছে, যিনি হাসানকে বলতে শুনেছেন। বর্ণনাটির বিষয় হলো কিয়ামতের দিন কাকে দাঁড়াতে ডাকা হবে, আর কুরতুবী একে ৪২:৪০ আয়াতের সঙ্গে যুক্ত করেন। সনদে একজন অজ্ঞাত বর্ণনাকারী আছেন, কোনো মানও উল্লেখ নেই, তাই এখানে শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না। মানুষকে মাফকারীদের ফজিলত নিয়ে তিনি সূরা আলে ইমরানের আলোচনার দিকেও ইঙ্গিত করেন। মাআরিফুল কুরআন এ আয়াতকে ১৬:১২৬ ও ৪১:৩৪ আয়াতের পাশে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pardoning From Strength",
+          "bn": "সামর্থ্য থেকে মাফ"
+        },
+        "p": [
+          {
+            "en": "Read together, the commentators keep two things true at once. The wronged person's right is real: al-Muyassar names taking one's due from the offender as an open option, and at-Tabari's definition of pardon assumes a right that is held. And pardon is better: al-Qurtubi says the verse urges it, and al-Muyassar says so outright. The verse does not make pardon a duty that erases the right of the person hurt; it offers a higher use of that right and leaves the choice with him.",
+            "bn": "তাফসীরকারদের একসঙ্গে পড়লে দেখা যায়, তাঁরা দুটি কথাকে একসঙ্গে সত্য রাখেন। জুলুমের শিকার মানুষের হক সত্যিকারের। মুয়াসসার অপরাধীর কাছ থেকে নিজের পাওনা আদায়কে একটি খোলা পথ বলে উল্লেখ করে, আর তাবারীর দেওয়া মাফের সংজ্ঞা ধরে নেয় যে হকটা আছে। আবার মাফ করা উত্তম। কুরতুবী বলেন আয়াতটি সেদিকে উৎসাহ দেয়, আর মুয়াসসার কথাটা সরাসরিই বলে। আয়াতটি মাফ করাকে এমন কর্তব্য বানায় না, যা আঘাতপ্রাপ্ত মানুষের হক মুছে দেয়। বরং সেই হকের আরও উঁচু ব্যবহারের প্রস্তাব দেয়, আর সিদ্ধান্তটা তার হাতেই ছেড়ে দেয়।"
+          },
+          {
+            "en": "The pairing of the names suggests a test a reader can apply to himself. Pardon that copies Allah's is pardon offered by someone who could have answered back. Silence kept only because one had no choice may be patience, but the verse is pointing at something else: the moment when the words are ready and the case is strong, and the person lets it go anyway. That is the pardon at-Tabari describes, the kind your Lord shows you when you disobey Him.",
+            "bn": "নাম দুটির জোড়া পাঠককে নিজেকে যাচাইয়ের একটা মাপকাঠি দেয়। যে মাফ আল্লাহর মাফের অনুকরণ, তা আসে এমন মানুষের কাছ থেকে, যে চাইলে জবাব দিতে পারত। নিরুপায় হয়ে চুপ থাকা হয়তো সবর। কিন্তু আয়াতটি অন্য কিছুর দিকে ইশারা করে। সেই মুহূর্ত, যখন কথা তৈরি, যুক্তি মজবুত, তবু মানুষটি ছেড়ে দেয়। তাবারী এই মাফের কথাই বলেন। আপনি যখন নাফরমানি করেন, আপনার রব আপনাকে ঠিক এমনভাবেই মাফ করেন।"
+          },
+          {
+            "en": "The pardon in view is personal: a wrong done to you, which you are free to release. It is not a political programme, and it does not ask anyone to stop seeking justice through proper means. The surrounding verses, 4:146 and 4:147 behind it and 4:150 and 4:151 ahead, turn to other matters; this verse stays with a single grievance. Before the day ends, name a debt you could forgive, and ask honestly whether you hold it because you must, or only because you can.",
+            "bn": "এখানে যে মাফের কথা, তা ব্যক্তিগত: আপনার সঙ্গে করা অন্যায়, যা ছেড়ে দেওয়ার স্বাধীনতা আপনার আছে। এটা কোনো রাজনৈতিক কর্মসূচি নয়। সঠিক পথে ন্যায়বিচার চাওয়া বন্ধ করতেও এটা কাউকে বলে না। আশপাশের আয়াতগুলো, পেছনে ৪:১৪৬ ও ৪:১৪৭ আর সামনে ৪:১৫০ ও ৪:১৫১, অন্য প্রসঙ্গে যায়। এ আয়াত থেমে থাকে একটিমাত্র ক্ষোভের কাছে। দিন শেষ হওয়ার আগে এমন একটি পাওনার কথা ভাবুন, যা আপনি মাফ করতে পারেন। তারপর সৎভাবে নিজেকে জিজ্ঞেস করুন: এটা কি ধরে রাখছি কারণ ধরে রাখতেই হবে, নাকি শুধু এ কারণে যে ধরে রাখতে পারি?"
+          }
+        ]
+      }
+    ]
+  },
   "4:152-153": {
     "sections": [
       {

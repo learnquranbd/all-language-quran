@@ -42623,6 +42623,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never stay behind for a reason that is only comfortable; and when a real excuse holds you back, keep the intention alive, because Allah's promise reaches those His decree has held.",
     "lessonBn": "শুধু আরামের অজুহাতে কখনো পিছিয়ে থাকবেন না। আর সত্যিকারের ওজর যখন আপনাকে আটকে রাখে, নিয়তটা জীবিত রাখুন, কারণ আল্লাহর ওয়াদা তাদের কাছেও পৌঁছায় যাদের তাঁর ফয়সালা আটকে রেখেছে।"
+  },
+  "4:149": {
+    "reflectionEn": "One verse has just allowed the wronged person to say the wrong aloud. This one sets three other roads beside that permission: show a good, keep a good hidden, or let an injury go. Then it gives no promise and no figure. It simply names Allah: ever Pardoning, fully Able. He pardons people who disobey Him while He could take every account in full. The permission is still there; nothing here cancels it. But the verse asks what I want to resemble. When I let something go, is it because I had no choice, or because I could have answered and chose not to? And is there one person today whose debt I am holding only because I can?",
+    "reflectionBn": "আগের আয়াত জুলুমের শিকার মানুষকে অন্যায়ের কথা মুখ খুলে বলার অনুমতি দিয়েছে। এ আয়াত সেই অনুমতির পাশে আরও তিনটি পথ রাখে: ভালো কাজ প্রকাশ্যে করা, ভালো কাজ গোপন রাখা, কিংবা কারও দেওয়া কষ্ট মাফ করে দেওয়া। তারপর কোনো পুরস্কারের অঙ্ক বা ওয়াদা নেই। শুধু আল্লাহর নাম: তিনি চিরকাল মাফ করেন, আর তিনি পূর্ণ ক্ষমতাবান। যারা তাঁর নাফরমানি করে, পুরো হিসাব নিতে পারলেও তিনি তাদের মাফ করে দেন। অনুমতিটা বাতিল হয়নি, সেটা আগের মতোই আছে। কিন্তু আয়াতটি জানতে চায়, আমি কার মতো হতে চাই। কিছু ছেড়ে দিলে কি নিরুপায় হয়ে ছাড়ি, নাকি জবাব দেওয়ার সামর্থ্য থাকতেও ছাড়ি? আজ কি এমন কেউ আছে, যার পাওনা আমি ধরে রেখেছি শুধু এ কারণে যে ধরে রাখতে পারি?",
+    "pointsEn": [
+      "Which grievance am I still carrying that I could set down today without losing anything I truly need?",
+      "When I do let something go, is it pardon, or only that I could not answer back?",
+      "What good have I done in the open this month, and what good have I kept between myself and Allah alone?",
+      "If Allah pardons me while fully able to take me to account, what does it say about me when I hold on to every small debt?",
+      "Is there someone I have pardoned in words but still punish with silence or coldness?"
+    ],
+    "pointsBn": [
+      "কোন ক্ষোভ এখনো বয়ে বেড়াচ্ছি, যা আজই নামিয়ে রাখলে সত্যিকারের দরকারি কিছুই হারাতাম না?",
+      "কিছু ছেড়ে দিলে সেটা কি সত্যিই মাফ করা, নাকি পাল্টা জবাব দিতে পারিনি বলেই চুপ থেকেছি?",
+      "এ মাসে কোন ভালো কাজ প্রকাশ্যে করেছি, আর কোনটা শুধু আমার আর আল্লাহর মাঝে গোপন রেখেছি?",
+      "পুরো হিসাব নেওয়ার ক্ষমতা থাকতেও আল্লাহ যদি আমাকে মাফ করেন, তাহলে প্রতিটি ছোট পাওনা আঁকড়ে ধরে রাখলে আমার সম্পর্কে কী বোঝা যায়?",
+      "এমন কেউ কি আছে, যাকে মুখে মাফ করেছি অথচ এখনো চুপ থেকে বা ঠান্ডা আচরণ করে শাস্তি দিয়ে যাচ্ছি?"
+    ],
+    "lessonEn": "Your right to answer a wrong remains, but pardon is the better road: Allah pardons while fully able to punish, so pardon from strength, not weakness.",
+    "lessonBn": "অন্যায়ের জবাব দেওয়ার হক আপনার থেকেই যায়, তবু মাফ করাই উত্তম পথ। আল্লাহ শাস্তি দেওয়ার পূর্ণ ক্ষমতা রেখেও মাফ করেন, তাই দুর্বলতা থেকে নয়, সামর্থ্য থেকে মাফ করুন।"
   }
 };
 
