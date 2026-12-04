@@ -42123,6 +42123,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Seek what pleases Allah in hidden choices as well as public ones, and never take what belongs to others, for the two paths do not end alike.",
     "lessonBn": "প্রকাশ্য কাজের মতো গোপন সিদ্ধান্তেও আল্লাহর সন্তুষ্টি খুঁজুন, আর অন্যের হক কখনো নিজের করে নেবেন না, কারণ দুই পথের শেষ এক নয়।"
+  },
+  "3:177": {
+    "reflectionEn": "Twelve words, and the first picture is a market. Someone held faith in his hands, handed it over, and took disbelief in return. The verse does not stop to weigh his reasons. It says two things about the deal: Allah lost nothing by it, not the smallest thing, and the one who made it is left with a painful punishment. Faith is the one possession whose loss harms only the person who lets it go. That cuts two ways. When others turn away from the truth, I need not fear for the religion, because it never rested on them. And when I am tempted to trade a little of my own faith for comfort, approval or gain, the whole cost falls on me.",
+    "reflectionBn": "বারোটি শব্দ, আর প্রথম ছবিটাই বাজারের। একজনের হাতে ঈমান ছিল। সে তা দিয়ে দিল, বদলে নিল কুফর। কেন এমন করল, আয়াত সে হিসাবে যায় না। এই কেনাবেচা নিয়ে আয়াত দুটি কথা বলে। আল্লাহর এতে কিছুই হারায়নি, সামান্যতম কিছুও না। আর যে এ সওদা করল, তার জন্য রইল যন্ত্রণাদায়ক শাস্তি। ঈমান এমন সম্পদ, যা হারালে ক্ষতি হয় কেবল তারই, যে হাতছাড়া করে। কথাটা দুদিকেই খাটে। কেউ সত্য থেকে মুখ ফিরিয়ে নিলে দ্বীনের জন্য আমার ভয় পাওয়ার কিছু নেই, দ্বীন কখনো তাদের উপর দাঁড়িয়ে ছিল না। আর আরাম, বাহবা বা লাভের লোভে নিজের ঈমানের এক টুকরোও যখন বেচে দিতে মন চায়, তখন মনে রাখা দরকার, পুরো দামটা আমাকেই দিতে হবে।",
+    "pointsEn": [
+      "What would I be willing to take in exchange for part of my faith, if the offer were small enough and came slowly enough?",
+      "When someone I respected turned away from the religion, did I start to fear for the truth itself?",
+      "Do I treat my faith as the most valuable thing I own, or as currency I spend when something else feels more urgent?",
+      "Whose opposition do I fear as if it could damage Allah's religion, and what would change if I believed this verse?",
+      "Which choice in my day today shows whether I am holding on to my faith or bargaining a piece of it away?"
+    ],
+    "pointsBn": [
+      "প্রস্তাবটা যথেষ্ট ছোট হলে আর ধীরে ধীরে এলে, ঈমানের একটা অংশের বদলে আমি কী নিতে রাজি হয়ে যেতাম?",
+      "যাঁকে শ্রদ্ধা করতাম, তিনি দ্বীন থেকে মুখ ফিরিয়ে নিলে আমি কি সত্যটা নিয়েই ভয় পেতে শুরু করেছিলাম?",
+      "ঈমানকে কি আমি নিজের সবচেয়ে দামি সম্পদ মনে করি, নাকি অন্য কিছু জরুরি মনে হলেই খরচ করে ফেলার মতো টাকা?",
+      "কার বিরোধিতাকে আমি এমনভাবে ভয় পাই, যেন তা আল্লাহর দ্বীনের ক্ষতি করে ফেলবে? এ আয়াতে সত্যিই বিশ্বাস করলে কী বদলাত?",
+      "আজকের দিনের কোন সিদ্ধান্তটা দেখিয়ে দেয়, আমি ঈমান আঁকড়ে আছি, নাকি তার একটা টুকরো দর কষে বেচে দিচ্ছি?"
+    ],
+    "lessonEn": "Hold your faith as your most precious possession: whoever trades it away harms only himself, and Allah's religion never depended on him.",
+    "lessonBn": "ঈমানকে নিজের সবচেয়ে দামি সম্পদ হিসেবে আগলে রাখুন। যে তা বেচে দেয়, সে কেবল নিজেরই ক্ষতি করে, আর আল্লাহর দ্বীন কখনো তার উপর নির্ভর করেনি।"
   }
 };
 

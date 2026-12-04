@@ -10447,6 +10447,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:177": {
+    "sections": [
+      {
+        "h": {
+          "en": "Consolation, Then a Restatement",
+          "bn": "সান্ত্বনার পর আবার ঘোষণা"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina ishtarawu al-kufra bi-l-imani lan yadurru Allaha shay'an wa-lahum 'adhabun alim: those who purchase disbelief in exchange for faith will never harm Allah at all, and for them is a painful punishment. It follows straight on from 3:176, where the Prophet ﷺ is told not to be grieved by those who hasten into disbelief, because they will never harm Allah at all. The new verse takes up that same assurance in almost the same words.",
+            "bn": "ইন্নাল্লাযীনাশ তারাউল কুফরা বিল ঈমানি লাঁই ইয়াদুররুল্লাহা শাইআ, ওয়া লাহুম আযাবুন আলীম: যারা ঈমানের বিনিময়ে কুফর কিনে নিয়েছে, তারা কখনো আল্লাহর কিছুমাত্র ক্ষতি করতে পারবে না, আর তাদের জন্য আছে যন্ত্রণাদায়ক শাস্তি। আয়াতটি সরাসরি ৩:১৭৬ আয়াতের পরে আসে। সেখানে নবী ﷺ-কে বলা হয়েছিল, যারা কুফরের দিকে দ্রুত ছুটে যায় তারা যেন তাঁকে দুঃখ না দেয়, কারণ তারা কখনো আল্লাহর কিছুই ক্ষতি করতে পারবে না। নতুন আয়াত সেই আশ্বাসই প্রায় একই শব্দে আবার তুলে ধরে।"
+          },
+          {
+            "en": "The abridged English Ibn Kathir explains why that consolation was needed. Because the Prophet ﷺ was eager for people's good, he would become sad when the disbelievers turned to defiance, rebellion and stubbornness, and Allah told him not to be saddened by it. Ma'arif al-Qur'an reads the two verses together as comfort for him: he should not grieve over the mischief the disbelievers make, for they cannot harm him in any way. In his Arabic tafsir, Ibn Kathir introduces 3:177 as a report that confirms and fixes what was said before it.",
+            "bn": "কেন এই সান্ত্বনার দরকার ছিল, ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর তা বলে দেয়। নবী ﷺ মানুষের কল্যাণের জন্য ব্যাকুল ছিলেন। কাফিররা যখন হঠকারিতা, বিদ্রোহ আর জেদের পথ ধরত, তিনি কষ্ট পেতেন। আল্লাহ তাঁকে বললেন, এতে দুঃখ করবেন না। মাআরিফুল কুরআন দুটি আয়াতকে একসঙ্গে পড়ে তাঁর জন্য সান্ত্বনা হিসেবে: কাফিরদের অনিষ্টে তিনি যেন ব্যথিত না হন, তারা তাঁর কোনো ক্ষতিই করতে পারবে না। আর আরবি তাফসীরে ইবন কাসীর ৩:১৭৭ আয়াতকে পরিচয় করান এমন এক ঘোষণা হিসেবে, যা আগের কথাকে পাকা করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith Handed Over as Payment",
+          "bn": "ঈমান দিয়ে দাম মেটানো"
+        },
+        "p": [
+          {
+            "en": "The verb is ishtara, to buy. In this verse disbelief is what is taken and faith is what is handed over for it, and the commentators gloss the purchase with a single idea. Al-Baghawi and al-Muyassar both write istabdalu, they exchanged. Ibn Kathir in Arabic says they replaced this with this, and the English abridgement renders it as exchanging disbelief for faith. No coin changes hands. What the image keeps is the logic of a sale: something of value is given up so that something else may be had.",
+            "bn": "ক্রিয়াটি ইশতারা, অর্থাৎ কেনা। এ আয়াতে যা নেওয়া হলো তা কুফর, আর যা দাম হিসেবে দিয়ে দেওয়া হলো তা ঈমান। তাফসীরকারেরা এই কেনাকে একটি কথাতেই খুলে বলেন। বাগাভী ও মুয়াসসার দুজনেই লেখেন ইসতাবদালূ, তারা বদল করে নিল। ইবন কাসীর আরবিতে বলেন, তারা এটাকে ওটার বদলে নিল। ইংরেজি সংক্ষেপে কথাটা দাঁড়ায় ঈমানের বদলে কুফর নেওয়া। এখানে কোনো টাকাপয়সার লেনদেন নেই। ছবিটা থেকে যা থাকে তা কেনাবেচার যুক্তি: কিছু একটা পাওয়ার জন্য দামি কিছু ছেড়ে দেওয়া।"
+          },
+          {
+            "en": "As-Sa'di draws the picture out. They chose disbelief over faith, he says, and wanted it the way a man in the market wants goods, so much that he gives up wealth he loves to buy what he desires. The comparison is pointed. A buyer does not hand over what he loves by accident; he has weighed it and judged the other thing worth more to him. As-Sa'di then asks how such people could harm Allah at all, when they have turned from faith as completely as anyone can and set their whole desire on disbelief in the Most Merciful.",
+            "bn": "সা'দী ছবিটাকে আরও স্পষ্ট করেন। তাঁর ভাষায়, তারা ঈমানের উপর কুফরকে বেছে নিয়েছে। কুফরের প্রতি তাদের আগ্রহ ছিল বাজারের সেই ক্রেতার মতো, যে পছন্দের পণ্য কিনতে নিজের প্রিয় সম্পদও খরচ করে ফেলে। তুলনাটা ধারালো। ক্রেতা ভুল করে প্রিয় জিনিস হাতছাড়া করে না। সে মেপে দেখেছে, তারপর ঠিক করেছে অন্য জিনিসটাই তার কাছে বেশি দামি। এরপর সা'দী প্রশ্ন তোলেন: যারা ঈমান থেকে এতটা পুরোপুরি মুখ ফিরিয়েছে, আর রহমানের প্রতি কুফরেই সব আগ্রহ ঢেলে দিয়েছে, তারা আল্লাহর কী ক্ষতি করবে?"
+          },
+          {
+            "en": "Al-Qurtubi says only that this buying image came before in al-Baqarah, and he names no verse. That surah does use the same verb for the same kind of trade. In 2:16, those who purchased error in exchange for guidance are told that their transaction brought no profit, nor were they guided. Whichever passage al-Qurtubi had in mind, the picture is not new to a reader who has come this far.",
+            "bn": "কুরতুবী শুধু এটুকু বলেন যে কেনার এই ছবি আগেই সূরা বাকারায় এসেছে। কোন আয়াত, তা তিনি বলেন না। ওই সূরা সত্যিই একই ক্রিয়া ব্যবহার করে একই ধরনের লেনদেনের কথা বলে। ২:১৬ আয়াতে যারা হিদায়াতের বদলে গোমরাহি কিনেছে, তাদের বলা হয়েছে, তাদের ব্যবসায় লাভ হয়নি, আর তারা সঠিক পথও পায়নি। কুরতুবীর মনে যে আয়াতই থাকুক, এতদূর যে পাঠক পড়ে এসেছেন তাঁর কাছে ছবিটা অচেনা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Buyers the Verse Means",
+          "bn": "আয়াত কোন ক্রেতাদের কথা বলে"
+        },
+        "p": [
+          {
+            "en": "On who these buyers are, the commentators do not all say the same thing. At-Tabari is specific. He takes the verse to mean the hypocrites about whom Allah had already told His Prophet ﷺ not to be grieved by their haste into disbelief. They bought disbelief with their faith, he explains: they turned back from their faith after entering it, and were content with disbelief in Allah and His Messenger as a substitute for it. In his reading the verse speaks of people who were once inside and then walked out.",
+            "bn": "এই ক্রেতারা কারা, সে প্রশ্নে তাফসীরকারেরা সবাই এক কথা বলেন না। তাবারী নির্দিষ্ট করে বলেন। তাঁর মতে আয়াতটি সেই মুনাফিকদের কথা বলছে, যাদের কুফরের দিকে দ্রুত ছুটে যাওয়া নিয়ে আল্লাহ আগেই তাঁর নবী ﷺ-কে দুঃখ না করতে বলেছিলেন। তাবারীর ব্যাখ্যায়, তারা নিজেদের ঈমানের বিনিময়ে কুফর কিনেছে। ঈমানে প্রবেশ করার পর তারা তা থেকে ফিরে গেছে, আর ঈমানের বদলে আল্লাহ ও তাঁর রসূলের প্রতি কুফরেই সন্তুষ্ট হয়েছে। তাঁর পাঠে আয়াতটি এমন লোকদের কথা বলে, যারা একসময় ভেতরে ছিল, পরে বেরিয়ে গেছে।"
+          },
+          {
+            "en": "He supports this with two early reports. Ibn Ishaq, in a chain that at-Tabari gives, glosses those who purchase disbelief in exchange for faith as the hypocrites. Mujahid, in another chain, says simply: they are the hypocrites. For at-Tabari, then, 3:177 keeps in view the same people as 3:176, and the purchase is a particular history rather than a general type: belief professed, and then given up.",
+            "bn": "এর সমর্থনে তিনি প্রথম যুগের দুটি বর্ণনা আনেন। তাবারীর দেওয়া এক সনদে ইবন ইসহাক বলেন, ঈমানের বিনিময়ে যারা কুফর কিনেছে, তারা মুনাফিকরা। আরেক সনদে মুজাহিদ সোজাসুজি বলেন: তারা মুনাফিক। তাবারীর কাছে তাই ৩:১৭৭ আয়াত ৩:১৭৬ আয়াতের সেই একই লোকদের দিকেই তাকিয়ে আছে। এই কেনাবেচা কোনো সাধারণ ধরন নয়, বরং নির্দিষ্ট এক ইতিহাস: মুখে ঈমানের দাবি, তারপর তা ছেড়ে দেওয়া।"
+          },
+          {
+            "en": "Others read the verse more widely. The abridged Ibn Kathir introduces it with the words Allah said about the disbelievers, and explains the purchase as exchanging disbelief for faith. As-Sa'di speaks of those who chose disbelief over faith, without tying them to one group. Al-Baghawi and al-Muyassar gloss the verb and name no group at all. Read this way, the verse describes anyone who had faith within reach and preferred disbelief to it. Both readings stand in the sources, and this article leaves them side by side without choosing between them.",
+            "bn": "অন্যরা আয়াতটিকে আরও বিস্তৃতভাবে পড়েন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর আয়াতটি শুরু করে এই কথায়: আল্লাহ কাফিরদের সম্পর্কে বললেন। কেনার অর্থ সেখানে ঈমানের বদলে কুফর নেওয়া। সা'দী বলেন তাদের কথা, যারা ঈমানের উপর কুফরকে বেছে নিয়েছে। কোনো একটি দলের সঙ্গে তিনি তাদের বাঁধেন না। বাগাভী ও মুয়াসসার শুধু ক্রিয়াটির ব্যাখ্যা দেন, কোনো দলের নামই নেন না। এভাবে পড়লে আয়াতটি এমন যে কারও কথা বলে, যার নাগালে ঈমান ছিল, তবু সে কুফরকেই বেশি পছন্দ করেছে। দুটি পাঠই সূত্রে আছে। এই লেখা কোনোটিকে বেছে না নিয়ে দুটিকে পাশাপাশি রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Clause, Said Twice",
+          "bn": "একই বাক্য দ্বিতীয়বার"
+        },
+        "p": [
+          {
+            "en": "Lan yadurru Allaha shay'an, they will never harm Allah at all, has just been said in 3:176, and here it comes again unchanged. Al-Qurtubi offers two explanations. The first is that it is repeated for emphasis, for ta'kid. Ibn Kathir's Arabic, which introduces the verse as a confirming report, points the same way. It presses the first one home, so that the Prophet ﷺ, who was told once not to grieve, hears the reason a second time in the very next breath.",
+            "bn": "লাঁই ইয়াদুররুল্লাহা শাইআ, তারা কখনো আল্লাহর কিছুমাত্র ক্ষতি করতে পারবে না: কথাটা এইমাত্র ৩:১৭৬ আয়াতে বলা হয়েছে, আর এখানে হুবহু আবার এল। কুরতুবী এর দুটি ব্যাখ্যা দেন। প্রথমটি হলো, তাকিদের জন্য, অর্থাৎ জোর দেওয়ার জন্য কথাটা আবার বলা হয়েছে। ইবন কাসীরের আরবি তাফসীরও আয়াতটিকে পাকা করে দেওয়া ঘোষণা হিসেবে পরিচয় করায়, অর্থাৎ একই দিকে ইঙ্গিত করে। প্রথম কথাটাকেই তা আরও গেঁথে দেয়। নবী ﷺ-কে একবার দুঃখ না করতে বলা হয়েছিল, পরের নিঃশ্বাসেই তিনি কারণটা আবার শোনেন।"
+          },
+          {
+            "en": "The second explanation al-Qurtubi gives under the words it is said, and it reads the repetition another way. To exchange faith for disbelief, selling the one for the other, is itself a sign of su' tadbir, poor management of one's own affairs. Whoever has managed so badly is not someone whose side, or whose scheming, needs to be feared. On this reading the clause is not only restated. It draws a conclusion from the purchase just described: people who make such a trade have shown how poorly they plan, and their plans are no threat to Allah.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটি কুরতুবী আনেন 'বলা হয়' কথাটি দিয়ে, আর তাতে পুনরাবৃত্তির অর্থ দাঁড়ায় অন্যভাবে। ঈমানকে কুফরের বদলে বেচে দেওয়া নিজেই সূউ তাদবীরের লক্ষণ, অর্থাৎ নিজের ব্যাপার সামলানোয় চরম অদক্ষতা। যে এত খারাপভাবে নিজের হিসাব মিলিয়েছে, তার পক্ষকে বা তার কূটকৌশলকে ভয় পাওয়ার কিছু নেই। এই পাঠে বাক্যটি শুধু আবার বলা হয়নি। এইমাত্র বলা কেনাবেচা থেকে তা একটি সিদ্ধান্ত টেনে আনে। যারা এমন সওদা করে, তারা দেখিয়ে দিয়েছে তাদের পরিকল্পনা কত দুর্বল। আর তাদের পরিকল্পনা আল্লাহর জন্য কোনো হুমকি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Harm, Small or Great",
+          "bn": "ছোট-বড় কোনো ক্ষতিই নয়"
+        },
+        "p": [
+          {
+            "en": "The word shay'an carries the weight of the clause, and al-Qurtubi explains its grammar in both verses where it occurs. It is in the accusative because it stands in the place of the verbal noun, as if the verse said: they will not harm Allah with any harm, little or much. He allows a second reading, in which a preposition is understood: they will not harm Allah in anything. Either way the negation is complete. There is no degree of damage, however slight, that their choice is able to reach.",
+            "bn": "বাক্যের ভার বহন করছে শাইআন শব্দটি। দুটি আয়াতে যেখানে শব্দটি এসেছে, কুরতুবী সেখানে এর ব্যাকরণ খুলে বলেন। শব্দটি নসব অবস্থায় আছে, কারণ তা মাসদারের জায়গায় বসেছে। যেন আয়াত বলছে: তারা আল্লাহর অল্প বা বেশি কোনো ক্ষতিই করতে পারবে না। তিনি আরেকটি পাঠও মেনে নেন, যেখানে একটি অব্যয় উহ্য ধরা হয়: তারা কোনো কিছুতেই আল্লাহর ক্ষতি করতে পারবে না। যেভাবেই পড়া হোক, অস্বীকৃতি পূর্ণ। তাদের সিদ্ধান্ত যত সামান্যই হোক, কোনো মাত্রার ক্ষতিই সেখানে পৌঁছাতে পারে না।"
+          },
+          {
+            "en": "Where, then, does the harm go? Several commentators answer in almost the same words. Ibn Kathir, in Arabic and in the English abridgement, says they harm only themselves. Al-Baghawi writes that they harm only their own selves. Al-Muyassar and as-Sa'di both say that the harm of their deed returns upon themselves. At-Tabari spells out how: by their disbelief and their turning back they make binding on themselves a punishment from Allah that they have no power to bear. The sentence that seemed to be about Allah turns out to be about the buyer.",
+            "bn": "তাহলে ক্ষতিটা যায় কোথায়? কয়েকজন তাফসীরকার প্রায় একই ভাষায় উত্তর দেন। ইবন কাসীর আরবিতে আর ইংরেজি সংক্ষেপে বলেন, তারা কেবল নিজেদেরই ক্ষতি করে। বাগাভী লেখেন, তারা শুধু নিজেদের প্রাণেরই ক্ষতি করে। মুয়াসসার ও সা'দী দুজনেই বলেন, তাদের কাজের ক্ষতি তাদের নিজেদের উপরই ফিরে আসে। তাবারী খুলে বলেন কীভাবে: কুফর আর ঈমান থেকে ফিরে যাওয়ার মাধ্যমে তারা নিজেদের উপর আল্লাহর এমন শাস্তি অবধারিত করে নেয়, যা সহ্য করার সাধ্য তাদের নেই। যে বাক্যকে মনে হয়েছিল আল্লাহর ব্যাপারে, তা আসলে ক্রেতারই ব্যাপারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Others Readied for His Religion",
+          "bn": "দ্বীনের জন্য অন্যরা প্রস্তুত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a further reason why their choice costs Allah nothing. Allah has no need of them, he writes, and He has already appointed for His religion other servants, righteous and pure. From among those He has approved to support it, He has prepared people of insight and understanding, men of sound minds. The religion did not rest on those who left. Those who stay are not doing Allah a favour either, in as-Sa'di's picture: it is He who has readied them for the work and chosen them for it.",
+            "bn": "তাদের সিদ্ধান্তে আল্লাহর যে কিছুই যায় আসে না, সা'দী তার আরও একটি কারণ দেখান। তিনি লেখেন, আল্লাহ তাদের মুখাপেক্ষী নন। নিজের দ্বীনের জন্য তিনি আগেই অন্য বান্দাদের নিযুক্ত করে রেখেছেন, যারা নেককার ও পবিত্র। দ্বীনের সাহায্যের জন্য যাদের তিনি পছন্দ করেছেন, তাদের মধ্য থেকে তিনি প্রস্তুত রেখেছেন অন্তর্দৃষ্টি ও বুদ্ধির অধিকারী লোকদের, সুস্থ বিবেকের মানুষদের। যারা চলে গেল, দ্বীন তাদের উপর দাঁড়িয়ে ছিল না। সা'দীর ছবিতে যারা থেকে যায়, তারাও আল্লাহর উপর কোনো দয়া করছে না। তিনিই তাদের এ কাজের জন্য তৈরি করেছেন, বেছে নিয়েছেন।"
+          },
+          {
+            "en": "He then quotes a verse of Surat al-Isra', 17:107: Say, believe in it or do not believe; indeed, those who were given knowledge before it, when it is recited to them, fall upon their faces in prostration. The verse puts the choice to its hearers without pleading. Belief is offered, not begged for, and the message already has listeners who receive it in humility. As-Sa'di sets it beside 3:177 to make a single point: whoever refuses has not weakened the message by refusing, and whoever accepts has not strengthened Allah.",
+            "bn": "এরপর তিনি সূরা ইসরার একটি আয়াত উদ্ধৃত করেন, ১৭:১০৭: বলুন, তোমরা এতে ঈমান আনো বা না আনো; যাদের আগে জ্ঞান দেওয়া হয়েছে, তাদের সামনে যখন এটি তিলাওয়াত করা হয়, তারা সিজদায় লুটিয়ে পড়ে। আয়াতটি শ্রোতাদের সামনে সিদ্ধান্তটা রেখে দেয়, অনুনয় করে না। ঈমান এখানে প্রস্তাব, ভিক্ষা নয়। আর এই বার্তার এমন শ্রোতা আগে থেকেই আছে, যারা বিনয়ের সঙ্গে তা গ্রহণ করে। সা'দী এটিকে ৩:১৭৭ আয়াতের পাশে রাখেন একটিমাত্র কথা বোঝাতে: যে প্রত্যাখ্যান করে, তার প্রত্যাখ্যানে বার্তা দুর্বল হয় না। আর যে গ্রহণ করে, সে আল্লাহকে শক্তিশালী করে না।"
+          },
+          {
+            "en": "At-Tabari steps back to read the whole passage. From the verse that begins and what struck you on the day the two armies met, 3:166, up to this one, he says, Allah was urging His believing servants to sincere certainty, to turning to Him alone in their affairs, and to being content with Him as their only Helper. He was strengthening their hearts and teaching them that whoever He supports with His help will not be forsaken, even if all who oppose him gather against him, and whoever He forsakes will find no helper who avails, however many his allies.",
+            "bn": "তাবারী একটু পিছিয়ে গিয়ে পুরো অংশটাকে একসঙ্গে পড়েন। তিনি বলেন, ৩:১৬৬ আয়াত, যার শুরু 'দুই দল মুখোমুখি হওয়ার দিন তোমাদের উপর যা এসেছিল', সেখান থেকে এই আয়াত পর্যন্ত আল্লাহ তাঁর মুমিন বান্দাদের উৎসাহ দিয়েছেন খাঁটি ইয়াকীন, নিজেদের সব ব্যাপারে শুধু তাঁর দিকে ফেরা, আর একমাত্র সাহায্যকারী হিসেবে তাঁকেই যথেষ্ট মানা। তিনি তাদের অন্তর মজবুত করেছেন, আর শিখিয়েছেন: যাকে তিনি সাহায্য করেন, বিরোধীরা সবাই জোট বাঁধলেও সে অপমানিত হয় না। আর যাকে তিনি ত্যাগ করেন, তার সহযোগী যত বেশিই হোক, কোনো সাহায্যকারী তার কাজে আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Great, Painful, Humiliating",
+          "bn": "মহা, যন্ত্রণাদায়ক, লাঞ্ছনাকর"
+        },
+        "p": [
+          {
+            "en": "Three verses in a row end with the same phrase and a different adjective. 3:176 closes with 'adhabun 'azim, a great punishment; 3:177 with 'adhabun alim, a painful one; 3:178 with 'adhabun muhin, a humiliating one. Ibn Ishaq, in at-Tabari's chain, glosses alim as muji', that which causes pain, and al-Muyassar uses the same word, adding that the punishment is in the Hereafter. The commentators fetched here do not remark on the sequence. It is simply there to be noticed, each word naming a different side of the same end.",
+            "bn": "পরপর তিনটি আয়াত একই বাক্যাংশে শেষ হয়েছে, শুধু বিশেষণ বদলেছে। ৩:১৭৬ শেষ হয় আযাবুন আযীম দিয়ে, মহাশাস্তি। ৩:১৭৭ শেষ হয় আযাবুন আলীম দিয়ে, যন্ত্রণাদায়ক শাস্তি। ৩:১৭৮ শেষ হয় আযাবুন মুহীন দিয়ে, লাঞ্ছনাকর শাস্তি। তাবারীর সনদে ইবন ইসহাক আলীমের অর্থ করেন মূজি, অর্থাৎ যা ব্যথা দেয়। মুয়াসসারও একই শব্দ ব্যবহার করে, সঙ্গে জুড়ে দেয় যে এই শাস্তি আখিরাতে। এখানে যেসব তাফসীর দেখা হয়েছে, সেগুলো এই ধারাবাহিকতা নিয়ে কিছু বলে না। তবু তা চোখে পড়ার মতো। প্রতিটি শব্দ একই পরিণতির আলাদা আলাদা দিক দেখায়।"
+          },
+          {
+            "en": "The next verse, 3:178, answers a question that Ma'arif al-Qur'an puts plainly: how can people who are clearly prospering in this world be under Allah's wrath? The verse itself says that the respite they are given is not good for them. Ibn Kathir sets that verse beside 23:55 and 23:56, 68:44 and 9:85. As for 3:177 itself, no tafsir fetched for it attaches any hadith to the verse, sound or otherwise, and none is cited in this article.",
+            "bn": "পরের আয়াত ৩:১৭৮ এমন একটি প্রশ্নের জবাব দেয়, যা মাআরিফুল কুরআন সোজাসুজি তুলে ধরে: দুনিয়াতে যারা স্পষ্টতই সচ্ছল, তারা কীভাবে আল্লাহর ক্রোধের শিকার হতে পারে? আয়াত নিজেই বলে, তাদের যে অবকাশ দেওয়া হয়, তা তাদের জন্য কল্যাণকর নয়। ইবন কাসীর ওই আয়াতকে ২৩:৫৫ ও ২৩:৫৬, ৬৮:৪৪ এবং ৯:৮৫ আয়াতের পাশে রাখেন। আর ৩:১৭৭ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, সহীহ বা অন্য কোনো মানের। তাই এই লেখায় কোনো হাদীস উদ্ধৃত হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping What Is Not for Sale",
+          "bn": "যা বিক্রির জন্য নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what at-Tabari reads as the hypocrites of that time, and what others read as disbelievers who chose disbelief over faith. It states a truth about Allah and a warning about the Hereafter. It lays down no legal ruling, and it licenses nothing against any living person or community. No reader is given the right to name a neighbour, a relative or a public figure as one of those who bought disbelief. Hearts and endings are known to Allah, and the verse leaves them with Him.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাবারী আয়াতটিকে পড়েন সে সময়ের মুনাফিকদের বর্ণনা হিসেবে, অন্যরা পড়েন সেই কাফিরদের বর্ণনা হিসেবে, যারা ঈমানের উপর কুফরকে বেছে নিয়েছে। আয়াতটি আল্লাহর ব্যাপারে একটি সত্য জানায়, আর আখিরাত নিয়ে একটি সতর্কবাণী দেয়। এতে কোনো আইনি বিধান নেই। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও এ আয়াত দেয় না। প্রতিবেশী, আত্মীয় বা কোনো পরিচিত ব্যক্তিকে কুফর কিনে নেওয়া লোকদের একজন বলে চিহ্নিত করার অধিকার কোনো পাঠকের নেই। অন্তরের খবর আর শেষ পরিণতি আল্লাহই জানেন, আয়াতও সেগুলো তাঁর হাতেই ছেড়ে দেয়।"
+          },
+          {
+            "en": "What the verse does give the reader is a way of looking at his own faith. Faith is pictured here as something that can be paid away. As-Sa'di's buyer, who gives up what he loves for something he wants more, can serve as a mirror for smaller choices. What would I let slip from my faith for approval, comfort or gain? And when I have let something slip, did I ever count it as a price?",
+            "bn": "আয়াতটি পাঠককে যা দেয়, তা হলো নিজের ঈমানের দিকে তাকানোর একটি চোখ। এখানে ঈমানকে দেখানো হয়েছে এমন কিছু হিসেবে, যা দাম হিসেবে দিয়ে দেওয়া যায়। সা'দীর সেই ক্রেতা, যে বেশি চাওয়া জিনিসের জন্য প্রিয় জিনিস ছেড়ে দেয়, ছোট ছোট সিদ্ধান্তের বেলাতেও আয়নার কাজ করতে পারে। বাহবা, আরাম বা লাভের জন্য ঈমানের কোন অংশ আমি হাতছাড়া হতে দেব? আর কিছু যখন হাতছাড়া হয়েছে, আমি কি কখনো সেটাকে দাম হিসেবে গুনেছি?"
+          },
+          {
+            "en": "The verse also gives the steadiness that 3:176 began. When people turn away from the truth, or oppose it loudly, a believer may feel that the religion itself is under threat. Twice in two verses the Qur'an answers that they will never harm Allah at all. The believer's task is not to fear for Allah's religion but to hold to it, to rely on Him alone as Helper, as at-Tabari reads the passage, and to make sure that the faith in his own hands is never put up for sale.",
+            "bn": "আয়াতটি সেই স্থিরতাও দেয়, যার শুরু ৩:১৭৬ আয়াতে। মানুষ যখন সত্য থেকে মুখ ফিরিয়ে নেয়, বা জোর গলায় তার বিরোধিতা করে, তখন মুমিনের মনে হতে পারে দ্বীনটাই বুঝি বিপদে। পরপর দুটি আয়াতে কুরআন দুবার জবাব দেয়: তারা কখনো আল্লাহর কিছুমাত্র ক্ষতি করতে পারবে না। মুমিনের কাজ আল্লাহর দ্বীন নিয়ে ভয় পাওয়া নয়, বরং তা আঁকড়ে থাকা। তাবারী যেমন পুরো অংশটি পড়েন, সেভাবে একমাত্র সাহায্যকারী হিসেবে শুধু তাঁর উপর ভরসা রাখা। আর খেয়াল রাখা, নিজের হাতে থাকা ঈমান যেন কখনো বিক্রির জন্য তোলা না হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "3:179": {
     "sections": [
       {
