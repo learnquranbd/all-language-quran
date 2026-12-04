@@ -155,6 +155,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "72:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Old Habit Recalled",
+          "bn": "পুরোনো এক অভ্যাসের স্মৃতি"
+        },
+        "p": [
+          {
+            "en": "Wa-annahu kana rijalun mina l-insi ya'udhuna bi-rijalin mina l-jinni fa-zaduhum rahaqa: and that there were men among humankind who sought refuge with men among the jinn, so they increased them in rahaq. At-Tabari opens the verse as Allah relating what that company of jinn said: men of humankind used to seek the protection of men of the jinn on their journeys, whenever they halted at their stopping places. Ibn Kathir voices it from the jinn's side: we used to think we had some advantage over humans, because they used to seek refuge with us.",
+            "bn": "ওয়া আন্নাহু কানা রিজালুম মিনাল ইনসি ইয়াঊযূনা বি-রিজালিম মিনাল জিন্নি ফাযাদূহুম রাহাকা: আর মানুষের মধ্যে কিছু পুরুষ জিনদের মধ্যকার কিছু পুরুষের আশ্রয় নিত, ফলে তারা তাদের রাহাক বাড়িয়ে দিল। তাবারী আয়াতটির সূচনা করেন এভাবে: আল্লাহ এখানে সেই জিনদলের কথাই জানাচ্ছেন। মানুষের কিছু পুরুষ সফরে কোনো মনজিলে থামলে জিনদের কিছু পুরুষের কাছে নিরাপত্তা চাইত। ইবন কাসীর কথাটা বলান জিনদের মুখ দিয়ে: আমরা ভাবতাম, মানুষের উপর আমাদের কিছু শ্রেষ্ঠত্ব আছে, কারণ তারা আমাদের কাছে আশ্রয় চাইত।"
+          },
+          {
+            "en": "Whether the jinn are still the speakers turns on a vowel. Al-Qurtubi notes that whoever reads anna, with fatha, makes the sentence the jinn's own words and joins it back to that a company listened in 72:1, while whoever reads inna, with kasra, makes it a fresh start in Allah's own words. He also records, under it is said, that the jinn's report breaks off here. Who reads which is set out at 72:3.",
+            "bn": "কথাগুলো তখনও জিনদের কি না, তা নির্ভর করে একটি স্বরচিহ্নের উপর। কুরতুবী জানান, যিনি যবর দিয়ে আন্না পড়েন, তিনি বাক্যটিকে জিনদের কথা ধরেন এবং ৭২:১-এর 'একদল জিন শুনেছে' কথাটির সঙ্গে জুড়ে দেন। আর যিনি যের দিয়ে ইন্না পড়েন, তাঁর কাছে এখান থেকে আল্লাহর নিজের কথা নতুন করে শুরু। 'বলা হয়' বলে তিনি আরেকটি মতও আনেন: জিনদের বিবরণ এখানেই থেমে গেছে। কারা কোন পাঠ পড়েন, সে আলোচনা ৭২:৩-এ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nightfall in a Lonely Valley",
+          "bn": "নির্জন উপত্যকায় রাত নামলে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gathers the early reports on what the words were. Ibn 'Abbas: a man of humankind spending the night in a valley in the Jahiliyya would say, I seek refuge with the Mighty of this valley, and that increased them in sin. Al-Hasan: when a man halted in a valley to pass the night he said, I seek refuge with the Mighty of this valley from the evil of the fools of his people. Mujahid: on going down into a valley they said, we seek refuge with the great ones of this valley.",
+            "bn": "কথাগুলো ঠিক কী ছিল, তাবারী সে বিষয়ে প্রথম যুগের বর্ণনাগুলো একত্র করেন। ইবন আব্বাস বলেন, জাহিলিয়াতে মানুষের মধ্যে কেউ কোনো উপত্যকায় রাত কাটালে বলত: এই উপত্যকার প্রতাপশালীর আশ্রয় চাই। আর এতে তাদের গুনাহ বেড়ে গেল। হাসানের বর্ণনায়, কেউ রাত কাটানোর জন্য উপত্যকায় নামলে বলত: এই উপত্যকার প্রতাপশালীর আশ্রয় চাই তার কওমের নির্বোধদের অনিষ্ট থেকে। মুজাহিদ বলেন, কোনো উপত্যকায় নেমে তারা বলত: এই উপত্যকার বড়দের আশ্রয় চাই।"
+          },
+          {
+            "en": "Ibrahim gives the jinn's side of the exchange. Halting in a valley, they would say, we seek refuge with the master of this valley, and the jinn would answer: you seek refuge with us, when we own no harm or benefit even for ourselves. Qatada: this tribe of the Arabs, on halting, said, we seek refuge with the mightiest of the people of this place. Ar-Rabi' ibn Anas: they would say that so-and-so of the jinn was lord of this valley, and whoever entered it sought refuge with that lord instead of Allah.",
+            "bn": "ইবরাহীম এই লেনদেনে জিনদের জবাবটাও জানান। উপত্যকায় থামলে তারা বলত: এই উপত্যকার সর্দারের আশ্রয় চাই। তখন জিনেরা বলত: তোমরা আমাদের কাছে আশ্রয় চাইছ, অথচ নিজেদেরও কোনো ক্ষতি বা উপকার করার ক্ষমতা আমাদের নেই! কাতাদা বলেন, আরবের এই গোত্রটি কোথাও থামলে বলত: এই জায়গার বাসিন্দাদের মধ্যে যে সবচেয়ে প্রতাপশালী, তার আশ্রয় চাই। রাবী ইবন আনাসের বর্ণনায় তারা বলত, জিনদের অমুক এই উপত্যকার রব। তাই কেউ উপত্যকায় ঢুকলে আল্লাহকে বাদ দিয়ে সেই রবের আশ্রয় চাইত।"
+          },
+          {
+            "en": "Ibn Zayd: before Islam a man halting in a valley would say, I seek refuge with the elder of this valley; when Islam came, they sought refuge with Allah and left them. Al-Baghawi gives the same formula, with the master of this valley, from an Arab traveller benighted in empty country, who then slept in safety and protection until morning. Ibn Kathir likens it to entering enemy land under a great man's protection and pledge. As-Suddi, in Ibn Kathir, adds family, wealth, children and livestock to what the traveller asked to be kept from harm.",
+            "bn": "ইবন যায়দের বর্ণনায়, ইসলামের আগে কেউ উপত্যকায় থামলে বলত: এই উপত্যকার মুরুব্বির আশ্রয় চাই। ইসলাম আসার পর তারা আল্লাহর আশ্রয় চাইতে লাগল, আর ওদের ছেড়ে দিল। বাগাভী একই দোয়া আনেন, সর্দার শব্দ দিয়ে, এক আরব মুসাফিরের মুখে, বিরান প্রান্তরে যার সন্ধ্যা নেমেছে। তারপর সে ভোর পর্যন্ত নিরাপদে, সেই আশ্রয়ের ছায়ায় ঘুমাত। ইবন কাসীর এর তুলনা দেন সেই লোকের সঙ্গে, যে শত্রুর দেশে ঢোকে কোনো বড় মানুষের জিম্মা ও প্রতিশ্রুতির ভরসায়। ইবন কাসীরের উদ্ধৃতিতে সুদ্দী আরও যোগ করেন: মুসাফির নিজের পরিবার, সম্পদ, সন্তান আর পশুর নিরাপত্তাও চাইত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Custom Spread",
+          "bn": "রীতিটা যেভাবে ছড়াল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays from Muqatil a short history: the first to seek refuge with the jinn were a people from Yemen, then from Banu Hanifa, and then it spread among the Arabs; when Islam came, they sought refuge with Allah and left the jinn. That closing line matches Ibn Zayd's in at-Tabari. As-Sa'di names the act more bluntly: humans used to worship the jinn and seek their refuge in times of fear and alarm. Ma'arif al-Qur'an says the travellers believed the valley's leader would protect them, and that this made the jinn think themselves better than humans.",
+            "bn": "কুরতুবী মুকাতিলের কাছ থেকে একটি ছোট ইতিহাস আনেন। জিনের আশ্রয় সবার আগে চেয়েছিল ইয়েমেনের একদল লোক, তারপর বনু হানীফা, তারপর তা গোটা আরবে ছড়িয়ে পড়ে। ইসলাম আসার পর তারা আল্লাহর আশ্রয় চাইতে লাগল, আর জিনদের ছেড়ে দিল। শেষ কথাটি তাবারীতে ইবন যায়দের কথার সঙ্গে মিলে যায়। সা'দী কাজটাকে আরও খোলাখুলি নাম দেন: মানুষ জিনদের ইবাদত করত, আর ভয়-আতঙ্কের সময় তাদের আশ্রয় চাইত। মাআরিফুল কুরআন বলে, মুসাফিরেরা বিশ্বাস করত উপত্যকার সর্দার তাদের রক্ষা করবে। আর এতে জিনেরা নিজেদের মানুষের চেয়ে উত্তম ভাবতে শুরু করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Added to Whom",
+          "bn": "কে কার বোঝা বাড়াল"
+        },
+        "p": [
+          {
+            "en": "The last three words carry the verse's real dispute. In fa-zaduhum, so they increased them, both the subject and the object are plural pronouns, and either could be the humans or the jinn. At-Tabari says plainly that the people of interpretation differed. His first group: by seeking refuge with the jinn's mighty, the humans made the jinn bolder against them and themselves grew in sin. Ibn 'Abbas: it increased them in sin. Qatada: in sin, and the jinn grew bolder against them by it; in another chain, wrongdoing. Ibrahim: the jinn grew bolder against them.",
+            "bn": "আয়াতের আসল মতভেদ শেষ তিনটি শব্দে। ফাযাদূহুম, অর্থাৎ তারা তাদের বাড়িয়ে দিল। এখানে কর্তা আর কর্ম দুটোই বহুবচনের সর্বনাম। যেকোনোটা মানুষ হতে পারে, জিনও হতে পারে। তাবারী খোলাখুলি বলেন, তাফসীরকারেরা এখানে ভিন্নমত পোষণ করেছেন। তাঁর প্রথম দলের মতে, জিনদের প্রতাপশালীর আশ্রয় চেয়ে মানুষ জিনদের দুঃসাহস নিজেদের বিরুদ্ধেই বাড়িয়ে দিল, আর নিজেদের গুনাহ বাড়াল। ইবন আব্বাস বলেন, এতে তাদের গুনাহ বাড়ল। কাতাদা বলেন, গুনাহ বাড়ল, আর এর ফলে জিনেরা তাদের বিরুদ্ধে আরও দুঃসাহসী হলো। আরেক সনদে তাঁর শব্দ: খাতীআ, অর্থাৎ অপরাধ। ইবরাহীম বলেন, জিনেরা তাদের বিরুদ্ধে আরও দুঃসাহসী হলো।"
+          },
+          {
+            "en": "At-Tabari's second group rests on Mujahid: the disbelievers increased in tughyan, transgression. His third reads rahaq as fear. Ar-Rabi' ibn Anas: it increases them in rahaq, and that is faraq, fright. Ibn Zayd: the jinn increased them in fear. So within a single commentary the word has meant sin, boldness, transgression and fright, and the pronouns have pointed in both directions. At-Tabari then states his own choice.",
+            "bn": "তাবারীর দ্বিতীয় দলের ভিত্তি মুজাহিদের কথা: কাফিরদের তুগইয়ান, অর্থাৎ সীমালঙ্ঘন বেড়ে গেল। তৃতীয় দল রাহাক শব্দকে ভয় অর্থে নেয়। রাবী ইবন আনাস বলেন, এতে তাদের রাহাক বাড়ে, আর রাহাক মানে ফারাক, আতঙ্ক। ইবন যায়দ বলেন, জিনেরা তাদের ভয় বাড়িয়ে দিল। অর্থাৎ একই তাফসীরের ভেতরে শব্দটির অর্থ হয়েছে গুনাহ, দুঃসাহস, সীমালঙ্ঘন আর আতঙ্ক। সর্বনামগুলোও কখনো এদিকে, কখনো ওদিকে ইঙ্গিত করেছে। এরপর তাবারী নিজের পছন্দ জানান।"
+          },
+          {
+            "en": "His choice: the humans, by that deed of theirs, increased the jinn in sin, that is, they increased them by it in treating as lawful what Allah had made sacred. Rahaq in the speech of the Arabs, he says, is sin and approaching what is forbidden, and he cites al-A'sha: nothing avails me short of seeing her; can a lover be healed who has not attained rahaq? At-Tabari glosses the line as meaning, so long as he has not approached the forbidden. On this reading the humans are the subject of the verb and the jinn its object.",
+            "bn": "তাঁর পছন্দ: মানুষ তাদের ওই কাজের মাধ্যমে জিনদের গুনাহ বাড়িয়ে দিল। অর্থাৎ এর ফলে আল্লাহ যা হারাম করেছেন, তা হালাল গণ্য করার প্রবণতা জিনদের মধ্যে বাড়ল। তিনি বলেন, আরবদের ভাষায় রাহাক মানে গুনাহ এবং হারামের কাছে ঘেঁষা। প্রমাণ হিসেবে আনেন আশার কবিতা: তাকে না দেখে কোনো কিছুই আমার কাজে আসে না; রাহাকে না পৌঁছে কোনো প্রেমিকের মন কি জুড়ায়? তাবারী পঙ্‌ক্তিটির ব্যাখ্যা দেন এভাবে: যতক্ষণ না সে হারামের কাছে যায়। এই পাঠে ক্রিয়ার কর্তা মানুষ, আর কর্ম জিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sin, Fear, Pride, Disbelief",
+          "bn": "গুনাহ, ভয়, অহংকার, কুফর"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reverses at-Tabari's direction. His lead reading: the jinn increased the humans in rahaq, meaning wrongdoing and sin, which he credits to Ibn 'Abbas, Mujahid and Qatada; the increase is ascribed to the jinn because they were its cause. He then gives Mujahid's other view, that the humans increased the jinn in transgression by this seeking of refuge, until the jinn said, we have become masters of humans and jinn. Qatada again, with Abu l-'Aliya, ar-Rabi' and Ibn Zayd: the humans grew in fright and fear of the jinn. Sa'id ibn Jubayr: in disbelief.",
+            "bn": "কুরতুবী তাবারীর দিকটা উল্টে দেন। তাঁর প্রধান পাঠে জিনেরা মানুষের রাহাক বাড়িয়ে দিল, অর্থাৎ অপরাধ ও গুনাহ। এ মত তিনি ইবন আব্বাস, মুজাহিদ ও কাতাদার নামে বলেন। জিনেরা যেহেতু এর কারণ ছিল, তাই বাড়ানোর কাজটা তাদের দিকে সম্বন্ধ করা হয়েছে। এরপর তিনি মুজাহিদের আরেকটি মত আনেন: এই আশ্রয় চাওয়ার ফলে মানুষ জিনদের সীমালঙ্ঘন বাড়িয়ে দিল। শেষে জিনেরা বলতে লাগল, আমরা মানুষ আর জিন দুয়েরই সর্দার হয়ে গেছি। কাতাদার আরেক মত, সঙ্গে আবুল আলিয়া, রাবী ও ইবন যায়দ: জিনদের প্রতি মানুষের ভয় আর আতঙ্ক বেড়ে গেল। সাঈদ ইবন জুবায়র বলেন: কুফর বাড়ল।"
+          },
+          {
+            "en": "Al-Baghawi keeps the humans as subject: by seeking refuge with the jinn's leaders they increased the jinn in rahaq, and he lists the glosses side by side. Ibn 'Abbas: sin. Mujahid: transgression. Muqatil: ghayy, straying. Al-Hasan: evil. Ibrahim: 'azama, self-importance. He explains that the jinn grew in transgression through this, saying, we have become masters of jinn and humans. Ma'arif al-Qur'an, rendering the word as arrogance, likewise says the practice increased the wickedness of the jinn. In these readings it is the jinn, the ones asked for shelter, who grow worse.",
+            "bn": "বাগাভী মানুষকেই কর্তা রাখেন। জিনদের নেতাদের আশ্রয় চেয়ে মানুষ জিনদের রাহাক বাড়িয়ে দিল। তারপর তিনি অর্থগুলো পাশাপাশি সাজান। ইবন আব্বাস: গুনাহ। মুজাহিদ: সীমালঙ্ঘন। মুকাতিল: গাই, অর্থাৎ পথভ্রষ্টতা। হাসান: অনিষ্ট। ইবরাহীম: আযামা, অর্থাৎ নিজেকে বড় ভাবা। তিনি ব্যাখ্যা করেন, এর ফলে জিনদের সীমালঙ্ঘন বাড়ল, তারা বলতে লাগল: আমরা জিন আর মানুষের সর্দার হয়ে গেছি। মাআরিফুল কুরআন শব্দটির অনুবাদ করে অহংকার, আর বলে এই রীতি জিনদের দুষ্টতা বাড়িয়ে দিয়েছিল। এসব পাঠে খারাপের দিকে যায় জিনেরাই, যাদের কাছে আশ্রয় চাওয়া হয়েছিল।"
+          },
+          {
+            "en": "Ibn Kathir takes the opposite path. When the jinn saw humans seeking their refuge out of fear of them, they increased them in fear, terror and dread, so that the humans would stay more afraid and seek refuge with them all the more; he cites Abu l-'Aliya, ar-Rabi' and Zayd ibn Aslam for fear. As-Suddi, in his commentary, adds that when a man sought their refuge instead of Allah, the jinn afflicted them with harm. The Muyassar reads the same way: the jinn increased the humans in fear, terror and alarm.",
+            "bn": "ইবন কাসীর যান উল্টো পথে। জিনেরা যখন দেখল মানুষ তাদের ভয়েই তাদের আশ্রয় চাইছে, তখন তারা মানুষের ভয়, ত্রাস আর আতঙ্ক বাড়িয়ে দিল। উদ্দেশ্য, মানুষ যেন আরও ভীত থাকে আর আরও বেশি করে তাদের আশ্রয় চায়। ভয় অর্থের পক্ষে তিনি আবুল আলিয়া, রাবী ও যায়দ ইবন আসলামের নাম আনেন। তাঁর তাফসীরে সুদ্দীর কথাও আছে: কেউ আল্লাহকে বাদ দিয়ে জিনদের আশ্রয় চাইলে জিনেরা তখন তাদের কষ্ট দিত। মুয়াসসারও একই পথে: জিনেরা মানুষের ভয়, ত্রাস আর আতঙ্ক বাড়িয়ে দিল।"
+          },
+          {
+            "en": "As-Sa'di holds both directions open. His first reading has the humans increasing the jinn in transgression and arrogance once the jinn saw humans worshipping them and seeking their refuge. Then he allows that the pronoun may go back to the jinn: the jinn increased the humans in alarm and fright, to drive them to seek their refuge. So the commentators split on who did the increasing and on what was increased: sin, boldness, transgression, straying, pride, fear or disbelief. Each reading is named here with its authorities, and none is settled.",
+            "bn": "সা'দী দুই দিকই খোলা রাখেন। তাঁর প্রথম পাঠে মানুষ জিনদের সীমালঙ্ঘন আর অহংকার বাড়িয়ে দিল, কারণ জিনেরা দেখল মানুষ তাদের ইবাদত করছে, তাদের আশ্রয় চাইছে। তারপর তিনি সম্ভাবনা রাখেন যে সর্বনামটি জিনদের দিকেও ফিরতে পারে। তখন অর্থ দাঁড়ায়, জিনেরা মানুষের আতঙ্ক আর ভয় বাড়িয়ে দিল, যাতে মানুষ বাধ্য হয়ে তাদেরই আশ্রয় খোঁজে। মোটকথা, তাফসীরকারেরা দুই জায়গায় বিভক্ত: কে বাড়াল, আর কী বাড়ল। গুনাহ, দুঃসাহস, সীমালঙ্ঘন, পথভ্রষ্টতা, অহংকার, ভয়, নাকি কুফর। প্রতিটি মত এখানে তার বর্ণনাকারীদের নামসহ রাখা হলো, কোনোটির পক্ষে রায় দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Can Jinn Be Called Men?",
+          "bn": "জিনকেও কি পুরুষ বলা যায়?"
+        },
+        "p": [
+          {
+            "en": "The verse uses rijal, men, for both sides. Al-Qurtubi records, under it is said, a view that the word rijal is never applied to jinn. On that view the meaning becomes: men of humankind sought refuge from the evil of the jinn with men of humankind, so that a man would say, for example, I seek refuge with Hudhayfa ibn Badr from the jinn of this valley. He then gives al-Qushayri's reply, that this is arbitrary, since it is not far-fetched to call jinn rijal. Both are left standing here.",
+            "bn": "আয়াতে দুই পক্ষের জন্যই রিজাল, অর্থাৎ পুরুষ শব্দটি এসেছে। কুরতুবী 'বলা হয়' বলে একটি মত উল্লেখ করেন: রিজাল শব্দ জিনদের বেলায় ব্যবহার হয় না। সে মতে অর্থ দাঁড়ায়, মানুষের কিছু পুরুষ জিনদের অনিষ্ট থেকে বাঁচতে মানুষেরই কিছু পুরুষের আশ্রয় নিত। যেমন কেউ বলত: এই উপত্যকার জিনদের থেকে হুযায়ফা ইবন বদরের আশ্রয় চাই। এরপর তিনি কুশায়রীর জবাব আনেন: এটা মনগড়া কথা, কারণ জিনদের রিজাল বলা অসম্ভব কিছু নয়। এখানেও দুটো মতই রেখে দেওয়া হলো।"
+          },
+          {
+            "en": "On the word rahaq itself, al-Qurtubi agrees with at-Tabari's dictionary sense: in the speech of the Arabs it is sin and approaching what is forbidden, and a man is called rahiq when he is like that. He adds a Qur'anic use of the same root, wa-tarhaquhum dhilla, and abasement will cover them, from 10:27, and quotes al-A'sha's line as meaning sin. The range of meanings in the commentaries is therefore not loose guessing. It follows a word that can name a wrong committed and, as 10:27 shows, something that comes over a person.",
+            "bn": "রাহাক শব্দের আভিধানিক অর্থে কুরতুবী তাবারীর সঙ্গে একমত। আরবদের ভাষায় এর মানে গুনাহ এবং হারামের কাছে যাওয়া। কেউ এমন হলে তাকে বলা হয় রাহিক। তিনি একই ধাতুর একটি কুরআনি ব্যবহারও আনেন: ওয়া তারহাকুহুম যিল্লাহ, আর লাঞ্ছনা তাদের ঢেকে ফেলবে, ১০:২৭ থেকে। আশার পঙ্‌ক্তিটিও তিনি উদ্ধৃত করেন, অর্থ গুনাহ ধরে। তাই তাফসীরগুলোতে অর্থের যে বৈচিত্র্য, তা এলোমেলো আন্দাজ নয়। শব্দটিই এমন, যা করে ফেলা অন্যায়কে বোঝাতে পারে, আবার ১০:২৭ যেমন দেখায়, মানুষকে ছেয়ে ফেলা কোনো কিছুকেও বোঝাতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stories Told Beside the Verse",
+          "bn": "আয়াতের পাশে বলা কাহিনি"
+        },
+        "p": [
+          {
+            "en": "Several commentaries carry a report from Kardam ibn Abi s-Sa'ib al-Ansari about a night he and his father spent with a shepherd, a wolf that seized a lamb, and the shepherd's appeal to the dweller of the valley, ending with the statement that this verse was then sent down in Makka. Ibn Kathir relays it from Ibn Abi Hatim, al-Baghawi gives it with a chain through ath-Tha'labi, and al-Qurtubi cites it without one. None of them grades it, and it is not presented here as an established occasion of revelation.",
+            "bn": "কয়েকটি তাফসীরে কারদাম ইবন আবিস সাইব আনসারীর একটি বর্ণনা আছে। বাবার সঙ্গে এক রাখালের কাছে কাটানো এক রাত, একটি নেকড়ে যে ভেড়ার বাচ্চা তুলে নেয়, আর উপত্যকার বাসিন্দার কাছে রাখালের ফরিয়াদ নিয়ে বর্ণনাটি। শেষে বলা হয়েছে, তখন মক্কায় এই আয়াত নাযিল হয়। ইবন কাসীর এটি ইবন আবী হাতিম থেকে আনেন, বাগাভী আনেন সা'লাবীর মাধ্যমে নিজ সনদে, আর কুরতুবী সনদ ছাড়াই উল্লেখ করেন। তাঁদের কেউ এর মান নির্ণয় করেননি। তাই এখানে একে আয়াত নাযিলের প্রমাণিত প্রেক্ষাপট হিসেবে পেশ করা হচ্ছে না।"
+          },
+          {
+            "en": "Ibn Kathir also relays from Ibn Abi Hatim a saying of 'Ikrima about how the jinn's fear of humans changed into harm done to them; it is his statement, ungraded, and nothing is built on it here. Ma'arif al-Qur'an, through al-Mazhari and a book on the voices of the jinn, tells at length how Rafi' ibn 'Umayr came to Islam, again tied to this verse; it too is left aside. None of the tafsirs fetched for this verse attaches a sound hadith to it.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিম থেকে ইকরিমার একটি উক্তিও আনেন। তাতে আছে, মানুষের প্রতি জিনদের ভয় কীভাবে মানুষের ক্ষতিতে গিয়ে ঠেকল। এটি ইকরিমার নিজের কথা, এর মান নির্ণয় করা হয়নি, এখানে এর উপর কিছু দাঁড় করানো হচ্ছে না। মাআরিফুল কুরআন মাযহারীর সূত্রে, জিনদের আওয়াজ বিষয়ক এক বই থেকে, রাফি ইবন উমায়রের ইসলাম গ্রহণের দীর্ঘ কাহিনি শোনায়, সেটিও এই আয়াতের সঙ্গে যুক্ত করে। সেটিও এখানে বাদ রাখা হলো। এই আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shelter Only With Allah",
+          "bn": "আশ্রয় কেবল আল্লাহর কাছে"
+        },
+        "p": [
+          {
+            "en": "On what the act amounts to, the commentators speak firmly. Al-Qurtubi: there is no hiding that seeking refuge with the jinn instead of seeking refuge with Allah is disbelief and shirk. The Muyassar: this seeking of refuge with other than Allah, which Allah censured in the people of the Jahiliyya, is major shirk, which Allah does not forgive except through sincere repentance from it; and the verse holds a stern warning against resorting to sorcerers, charlatans and their like. Ar-Rabi's report had already named the fault: they sought the valley's lord instead of Allah.",
+            "bn": "কাজটির হুকুম নিয়ে তাফসীরকারেরা দৃঢ় ভাষায় কথা বলেন। কুরতুবী বলেন, এ কথা গোপন নয় যে আল্লাহর আশ্রয় না চেয়ে জিনের আশ্রয় চাওয়া কুফর ও শিরক। মুয়াসসার বলে, আল্লাহ ছাড়া অন্যের কাছে এই আশ্রয় চাওয়া, যার জন্য আল্লাহ জাহিলিয়াতের লোকদের নিন্দা করেছেন, বড় শিরক। খাঁটি তওবা ছাড়া আল্লাহ তা মাফ করেন না। আয়াতে জাদুকর, ভণ্ড তান্ত্রিক আর তাদের মতো লোকদের শরণাপন্ন হওয়ার বিরুদ্ধে কঠোর সতর্কবাণীও আছে। রাবীর বর্ণনা দোষটা আগেই চিহ্নিত করেছিল: তারা আল্লাহকে বাদ দিয়ে উপত্যকার রবের আশ্রয় চাইত।"
+          },
+          {
+            "en": "The Prophet ﷺ gave the halting traveller other words. Khaula bint Hakim Sulamiyya reported: I heard Allah's Messenger ﷺ as saying: \"When anyone lands at a place, and then says: 'I seek refuge in the Perfect Word of Allah from the evil of what He has created,' nothing would harm him until he marches from that stopping place.\" Muslim records it in his Sahih (2708). No tafsir fetched here attaches it to this verse; it is set beside the verse only because it answers the same need.",
+            "bn": "থেমে যাওয়া মুসাফিরকে নবী ﷺ অন্য কথা শিখিয়েছেন। খাওলা বিনতে হাকীম সুলামিয়্যা (রাঃ) তাঁকে বলতে শুনেছেন: যে কোথাও থামে, তারপর বলে, আঊযু বিকালিমাতিল্লাহিত তাম্মাতি মিন শাররি মা খালাক, অর্থাৎ আল্লাহর পরিপূর্ণ কালিমাসমূহের আশ্রয় চাই তাঁর সৃষ্টির অনিষ্ট থেকে, সেই জায়গা ছেড়ে রওনা হওয়া পর্যন্ত কোনো কিছু তার ক্ষতি করবে না। মুসলিম তাঁর সহীহ গ্রন্থে এটি এনেছেন (২৭০৮)। এখানে দেখা কোনো তাফসীর হাদীসটিকে এই আয়াতের সঙ্গে যুক্ত করেনি। আয়াতের পাশে এটি রাখা হলো শুধু এ কারণে যে, এটি একই প্রয়োজনের জবাব দেয়।"
+          },
+          {
+            "en": "The verse describes men of the Jahiliyya and what their practice earned, and it licenses no verdict against any living person or community. Its lesson is turned inward. Fear will come, on a road at night or in a hospital corridor, and the heart will reach for some shelter. Ibrahim's jinn already said what every such shelter owns: no harm and no benefit, not even for itself. Refuge, then, is sought from the Lord to whom the believing jinn vowed, in 72:2, to join no partner.",
+            "bn": "আয়াতটি জাহিলিয়াতের কিছু লোকের কথা বলে, আর তাদের সেই রীতি তাদের কী দিয়েছিল তা জানায়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে রায় দেওয়ার কোনো অনুমতি এ আয়াত দেয় না। এর শিক্ষা নিজের দিকে ফেরানোর। ভয় আসবেই, রাতের পথে কিংবা হাসপাতালের করিডোরে। মন তখন কোনো না কোনো আশ্রয় খুঁজবে। ইবরাহীমের বর্ণনার জিনেরাই বলে দিয়েছে, এমন প্রতিটি আশ্রয়ের হাতে কী আছে: ক্ষতিও নেই, উপকারও নেই, নিজের জন্যও না। তাই আশ্রয় চাইতে হবে সেই রবের কাছে, ৭২:২-এ ঈমান আনা জিনেরা যাঁর সঙ্গে কাউকে শরিক না করার অঙ্গীকার করেছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "72:8": {
     "sections": [
       {

@@ -39849,6 +39849,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer Allah's offer of forgiveness while your term is still running; the time He has set will not be put back when it comes.",
     "lessonBn": "মেয়াদ ফুরানোর আগেই আল্লাহর মাগফিরাতের ডাকে সাড়া দিন। তাঁর ঠিক করা সময় এসে গেলে আর পেছানো হবে না।"
+  },
+  "72:6": {
+    "reflectionEn": "The believing jinn look back on an old human habit. A traveller halting for the night in a lonely valley would say: I seek refuge with the lord of this valley. He went looking for safety in a creature, and the verse says the bargain only added to the load. The word it uses, rahaq, has been read as sin, as fear and as swelling pride, and every one of those readings is a loss. The one asked for shelter grew bolder; the one asking grew more afraid, or deeper in the wrong. I do not camp in desert valleys, but I know the reflex. When fear arrives, whose name comes to my lips first? And which of my shelters has quietly made me smaller?",
+    "reflectionBn": "ঈমান আনা জিনেরা মানুষের এক পুরোনো অভ্যাসের কথা স্মরণ করছে। নির্জন উপত্যকায় রাত কাটাতে থামলে মুসাফির বলত: এই উপত্যকার মালিকের আশ্রয় চাই। নিরাপত্তা খুঁজতে সে গেল এক সৃষ্টির কাছে। আয়াত বলছে, এই লেনদেনে বোঝা শুধু বেড়েছে। আয়াতের শব্দটি রাহাক। কেউ এর অর্থ করেছেন গুনাহ, কেউ ভয়, কেউ ফুলে ওঠা অহংকার। যে অর্থই ধরি, হিসাবটা লোকসানের। যার কাছে আশ্রয় চাওয়া হলো, সে আরও দুঃসাহসী হলো। আর যে চাইল, সে হলো আরও ভীত, নয়তো আরও গভীর গুনাহে ডুবল। আমি মরুভূমির উপত্যকায় তাঁবু ফেলি না, তবু এই অভ্যাসটা আমার চেনা। ভয় এলে প্রথম কার নাম আমার মুখে আসে? আর আমার কোন আশ্রয়টা চুপচাপ আমাকে আরও ছোট করে দিয়েছে?",
+    "pointsEn": [
+      "When something frightens me, whose help do I reach for first, and how long is it before I turn to Allah?",
+      "Is there an object, a ritual or a person's favour that I trust for protection more than I should?",
+      "Has a shelter I sought outside what Allah allows ever left me more anxious than I was before?",
+      "Do I hand power over my heart to people or things simply by fearing them?",
+      "Which words of seeking refuge with Allah do I know by heart, and do I actually say them when I set out or settle somewhere new?"
+    ],
+    "pointsBn": [
+      "কোনো কিছুতে ভয় পেলে আমি প্রথম কার সাহায্যের দিকে হাত বাড়াই? আর আল্লাহর দিকে ফিরতে আমার কত দেরি হয়?",
+      "এমন কোনো জিনিস, রীতি বা কারও অনুগ্রহ কি আছে, নিরাপত্তার জন্য যার উপর আমি যতটা উচিত তার চেয়ে বেশি ভরসা করি?",
+      "আল্লাহ যা অনুমোদন করেননি, এমন কোথাও আশ্রয় খুঁজে কি কখনো আগের চেয়েও বেশি অস্থির হয়ে পড়েছি?",
+      "শুধু ভয় পেয়ে পেয়েই কি আমি মানুষকে বা কোনো জিনিসকে আমার মনের উপর ক্ষমতা দিয়ে ফেলি?",
+      "আল্লাহর আশ্রয় চাওয়ার কোন দোয়াগুলো আমার মুখস্থ আছে? সফরে বের হলে বা নতুন কোথাও থামলে সত্যিই কি সেগুলো পড়ি?"
+    ],
+    "lessonEn": "Seek refuge with Allah alone; shelter sought in a creature instead of Him only adds to the burden, in fear, in sin, or in the pride of the one you asked.",
+    "lessonBn": "আশ্রয় চান শুধু আল্লাহর কাছে। তাঁকে ছেড়ে কোনো সৃষ্টির কাছে আশ্রয় চাইলে বোঝা শুধু বাড়ে: ভয়ে, গুনাহে, কিংবা যার কাছে চাইলেন তার অহংকারে।"
   }
 };
 
