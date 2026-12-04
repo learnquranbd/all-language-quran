@@ -155,6 +155,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "102:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sentence That Changes Mood",
+          "bn": "বাক্যের সুর বদলে যায়"
+        },
+        "p": [
+          {
+            "en": "Kalla law ta'lamuna 'ilm al-yaqin: no, if only you knew with the knowledge of certainty. In Arabic the verse is five words, and it follows a sentence the surah has just said twice. 102:3 and 102:4 promised sawfa ta'lamun, you will come to know. Here the same verb returns, but sawfa, a promise about the future, gives way to law, a supposition about a knowledge the listeners do not yet hold. The two verses before say that knowing is coming. This one says what it would do if it were already here.",
+            "bn": "কাল্লা লাও তা'লামূনা ইলমাল ইয়াকীন: কক্ষনো না, তোমরা যদি নিশ্চিত জ্ঞান দিয়ে জানতে! আরবিতে আয়াতটি পাঁচ শব্দের। এর ঠিক আগে সূরাটি একই কথা দুবার বলেছে। ১০২:৩ ও ১০২:৪ আয়াতে কথা দেওয়া হয়েছিল, সাওফা তা'লামূন, শিগগিরই তোমরা জানবে। এখানে সেই ক্রিয়াই ফিরে আসে, তবে 'সাওফা' আর নেই। ভবিষ্যতের সেই প্রতিশ্রুতির জায়গায় এসেছে 'লাও', অর্থাৎ যদি। শ্রোতাদের হাতে যে জ্ঞান এখনো নেই, তা ধরে নিয়ে কথা বলা হচ্ছে। আগের দুই আয়াত বলে, জানার দিন আসছে। এ আয়াত বলে, সে জ্ঞান আজই হাতে থাকলে কী ঘটত।"
+          },
+          {
+            "en": "Then it stops. The verse names the condition and never states its result, and the commentators who discuss its grammar say the answer has been left out. They fill the gap in different words, and those words are the main material of this article. The treatment of 102:6 has already set out the threat repeated in 102:3 and 102:4, Qatada's sayings on al-yaqin, and the sight of the heart; they are pointed to here, not retold. What remains is the particle kalla, the unfinished sentence, and the several ways it is completed.",
+            "bn": "তারপর আয়াত থেমে যায়। শর্তটা বলা হয়, ফলটা আর বলা হয় না। যে তাফসীরকারেরা এর ব্যাকরণ নিয়ে কথা বলেছেন, তাঁরা বলেন জবাবটা উহ্য রাখা হয়েছে। সেই ফাঁক তাঁরা ভরেছেন ভিন্ন ভিন্ন কথায়, আর সেই কথাগুলোই এ লেখার মূল উপাদান। ১০২:৩ ও ১০২:৪ আয়াতের পুনরাবৃত্ত হুমকি, ইয়াকীন নিয়ে কাতাদার কথা আর অন্তরের চোখে দেখা, এসব ১০২:৬ আয়াতের আলোচনায় আগেই এসেছে। এখানে শুধু সেদিকে ইশারা থাকবে, পুনরাবৃত্তি নয়। বাকি রইল 'কাল্লা' শব্দটি, অসমাপ্ত বাক্যটি, আর সেটি শেষ করার নানা ধরন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Ways to Hear Kalla",
+          "bn": "কাল্লা শোনার তিন রকম"
+        },
+        "p": [
+          {
+            "en": "This is the third kalla in four verses, and al-Qurtubi records three views of what the word means in all three places. His own reading is zajr wa tanbih, a rebuke and an alert: a word that stops the listener short and wakes him to what follows. At-Tabari's gloss on this verse leans the same way: this is not how you ought to act, letting rivalry divert you, O people. The Muyassar uses almost the same words, and names the rivalry as one in wealth.",
+            "bn": "চারটি আয়াতের মধ্যে এটি তৃতীয় 'কাল্লা'। তিন জায়গাতেই শব্দটির অর্থ নিয়ে কুরতুবী তিনটি মত লিখেছেন। তাঁর নিজের পাঠ: যাজর ওয়া তানবীহ, ধমক আর সতর্ক করা। শব্দটি শ্রোতাকে থমকে দেয়, তারপর সামনের কথার দিকে সজাগ করে। এ আয়াতে তাবারীর ব্যাখ্যাও একই দিকে ঝোঁকে: হে মানুষ, প্রতিযোগিতা তোমাদের ভুলিয়ে রাখবে, এভাবে চলা তোমাদের সাজে না। মুয়াসসার প্রায় একই কথা বলে, আর প্রতিযোগিতাটা যে সম্পদের, তা স্পষ্ট করে দেয়।"
+          },
+          {
+            "en": "Two other readings, which al-Qurtubi gives under qila, it is said, change the word's job. Ibn Abi Hatim took kalla in these three places to mean ala, an opening particle that calls for attention before what follows. Al-Farra' took it to mean haqqan, truly. On the first, the verse opens with a summons; on the second, with an affirmation, so that it reads: truly, if you only knew. On the rebuke reading the word turns away what came before it; on the other two it turns towards what comes next.",
+            "bn": "আরও দুটি মত কুরতুবী আনেন 'কীলা', অর্থাৎ বলা হয়, কথাটি দিয়ে। তাতে শব্দটির কাজই বদলে যায়। ইবন আবী হাতিমের মতে এই তিনটি জায়গায় 'কাল্লা' মানে 'আলা'। এটি কথার শুরুতে বসে, পরের কথার দিকে মনোযোগ টানে। ফাররার মতে এর অর্থ 'হাক্কান', সত্যিই। প্রথম মতে আয়াতের শুরু একটা ডাক দিয়ে, দ্বিতীয় মতে একটা দৃঢ় ঘোষণা দিয়ে: সত্যিই, তোমরা যদি জানতে! ধমকের পাঠে শব্দটি আগের কথাকে ফিরিয়ে দেয়। বাকি দুই পাঠে শব্দটি সামনের কথার দিকে মুখ ফেরায়।"
+          },
+          {
+            "en": "The fetched text does not rank the three. Al-Qurtubi states his own view first and adds the others after it without refuting them, and this article keeps them as he does. Each changes how the verse is heard. A rebuke says the rivalry of 102:1 must stop. A call to attention says that what follows matters more than what went before. An affirmation says the knowledge described is real, whether or not the listener has it yet. The commentators leave the choice open, and so does this article.",
+            "bn": "যে পাঠ হাতে আছে, তাতে তিনটির মধ্যে কোনোটিকে এগিয়ে রাখা হয়নি। কুরতুবী নিজের মত আগে বলেন, বাকি দুটি পরে আনেন, কিন্তু খণ্ডন করেন না। এ লেখাও সেগুলো সেভাবেই রাখল। প্রতিটি মত আয়াতকে আলাদা করে শোনায়। ধমক বলে, ১০২:১ আয়াতের প্রতিযোগিতা থামাতে হবে। মনোযোগের ডাক বলে, সামনে যা আসছে তা আগের কথার চেয়ে বেশি জরুরি। দৃঢ় ঘোষণা বলে, যে জ্ঞানের কথা হচ্ছে তা সত্য, শ্রোতার হাতে তা থাকুক বা না থাকুক। তাফসীরকারেরা বেছে নেওয়ার ভার খোলা রেখেছেন, এ লেখাও তা-ই রাখল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An If Without Its Then",
+          "bn": "'যদি' আছে, 'তবে' নেই"
+        },
+        "p": [
+          {
+            "en": "Law, if, is a conditional particle that expects a second half: if this were so, that would follow. Here the second half never comes. Al-Qurtubi and al-Baghawi both say so in the grammarians' term: jawab law mahdhuf, the answer of law is omitted. Ma'arif al-Qur'an makes the same point for English readers: the word if requires a principal clause that seems missing here, and the context, it says, suggests what the sense must be. None of the three treats the gap as a flaw; each goes on to supply the missing words.",
+            "bn": "'লাও' বা যদি এমন শব্দ, যার পরে দ্বিতীয় অংশ আসার কথা: এমন হলে তেমন হতো। এখানে সেই দ্বিতীয় অংশ আর আসে না। কুরতুবী ও বাগাভী দুজনেই ব্যাকরণের পরিভাষায় তা বলেন: জাওয়াবু লাও মাহযূফ, 'লাও'-এর জবাব উহ্য। মাআরিফুল কুরআন একই কথা বলে ইংরেজি পাঠকের জন্য। 'যদি' শব্দের পরে একটা মূল বাক্য লাগে, এখানে যা নেই বলে মনে হয়। তবে প্রসঙ্গ থেকেই অর্থটা বোঝা যায়, বইটি এমনই বলে। তিনজনের কেউ এই ফাঁককে ত্রুটি ভাবেন না। প্রত্যেকে বরং না-বলা কথাটুকু নিজে পূরণ করে দেন।"
+          },
+          {
+            "en": "That is the shape this article follows. The treatment of 102:6 has already quoted al-Baghawi's supply and as-Sa'di's, so they are only pointed to here: a knowledge that would leave no room for rivalry, and one that would send people hurrying to righteous deeds. The rest have not yet been heard. At-Tabari, al-Qurtubi, Ibn Kathir, the Muyassar and Ma'arif al-Qur'an each write the missing half in their own words, and they do not all write the same thing. Some describe what would stop; others describe what would start.",
+            "bn": "এ লেখাও সেই পথে চলবে। বাগাভী আর সা'দী কীভাবে ফাঁকটা পূরণ করেছেন, তা ১০২:৬ আয়াতের আলোচনায় উদ্ধৃত হয়েছে। এখানে শুধু ইশারা: একজনের কথায় সে জ্ঞান প্রতিযোগিতার কোনো জায়গা রাখত না, অন্যজনের কথায় তা মানুষকে নেক আমলের দিকে ছুটিয়ে নিত। বাকিদের কথা এখনো শোনা হয়নি। তাবারী, কুরতুবী, ইবন কাসীর, মুয়াসসার আর মাআরিফুল কুরআন প্রত্যেকে নিজের ভাষায় বাকি অর্ধেকটা লিখেছেন। সবাই একই কথা লেখেননি। কেউ বলেছেন কী থেমে যেত, কেউ বলেছেন কী শুরু হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known With Certainty, but What?",
+          "bn": "নিশ্চিত জ্ঞান, কিন্তু কিসের?"
+        },
+        "p": [
+          {
+            "en": "Before the answer comes the object. Known with certainty, but known about what? At-Tabari names it plainly: if you knew, O people, with a certain knowledge, that Allah will raise you on the Day of Resurrection, after your deaths, out of your graves. Ma'arif al-Qur'an names the reckoning instead: sure knowledge of accountability on the Day of Judgment. The two are close but not identical. One fixes the eye on being raised from the grave; the other on being questioned once raised, which is where the surah itself ends, in 102:8.",
+            "bn": "জবাবের আগে প্রশ্ন, জানাটা কিসের? নিশ্চিত জ্ঞান, কিন্তু কোন বিষয়ে? তাবারী সোজাসুজি বলেন: হে মানুষ, তোমরা যদি নিশ্চিতভাবে জানতে যে মৃত্যুর পর কিয়ামতের দিন আল্লাহ তোমাদের কবর থেকে উঠাবেন। মাআরিফুল কুরআন বলে হিসাবের কথা: বিচারের দিনে জবাবদিহির নিশ্চিত জ্ঞান। দুটি কাছাকাছি, তবে হুবহু এক নয়। একটির নজর কবর থেকে ওঠার দিকে। অন্যটির নজর ওঠার পরের জিজ্ঞাসাবাদের দিকে, আর সূরাটি নিজেও শেষ হয়েছে ঠিক সেখানে, ১০২:৮ আয়াতে।"
+          },
+          {
+            "en": "Al-Qurtubi relays, under qila, a third object, a scene rather than a statement: if only the scrolls had already flown, and people had been parted into the wretched and the happy. The picture is of the records already out and the sorting already done. He also reports from Qatada that al-yaqin here is death, or else the resurrection; at-Tabari and al-Baghawi carry another saying of his, and all of these are set out under 102:6. As-Sa'di's phrase, what lies ahead of you, gathers every one of these objects into a single direction.",
+            "bn": "কুরতুবী 'কীলা' দিয়ে তৃতীয় একটি বিষয় আনেন। এটি কোনো বক্তব্য নয়, একটি দৃশ্য: যদি আমলনামাগুলো উড়ে গিয়ে থাকত, আর মানুষ ভাগ হয়ে যেত হতভাগা আর সৌভাগ্যবানে। ছবিটা এমন যে আমলনামা বিলি হয়ে গেছে, বাছাইও শেষ। কুরতুবী কাতাদা থেকে এটাও আনেন যে এখানে ইয়াকীন মানে মৃত্যু, অথবা পুনরুত্থান। তাবারী ও বাগাভী কাতাদার আরেকটি কথা আনেন। এসবই ১০২:৬ আয়াতের আলোচনায় এসেছে। সা'দীর ছোট্ট কথা, 'তোমাদের সামনে যা আছে', এই সব বিষয়কে একই দিকে জড়ো করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Today's Knowledge of Tomorrow",
+          "bn": "আজকের জানা, কালকের ঘটনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's own supply is the fullest. If you knew today, of the resurrection, what you will know when the blast of the trumpet comes to you and the graves split open from over your bodies, how your gathering will be, that would busy you away from rivalry in the world. Two times sit in that one sentence. There is al-yawm, today, when the knowing is still a choice, and there is the moment of the trumpet, when the same knowledge arrives whether it is wanted or not.",
+            "bn": "কুরতুবীর নিজের পূরণটাই সবচেয়ে বিস্তারিত। শিঙায় ফুঁক যখন তোমাদের কাছে পৌঁছবে, কবরগুলো যখন তোমাদের দেহের উপর থেকে ফেটে যাবে, তখন পুনরুত্থান নিয়ে যা জানবে, তা যদি আজই জানতে! তোমাদের সমবেত করা কেমন হবে, তা যদি জানতে! তাহলে সে জ্ঞান তোমাদের দুনিয়ার প্রতিযোগিতা থেকে সরিয়ে অন্য কাজে ব্যস্ত রাখত। এক বাক্যে দুটি সময় পাশাপাশি বসে আছে। একটা 'আল-ইয়াওম', আজ, যখন জানা না-জানা এখনো নিজের হাতে। অন্যটা শিঙার মুহূর্ত, যখন কেউ চাক বা না চাক, সেই একই জ্ঞান এসে হাজির হবে।"
+          },
+          {
+            "en": "On this reading the verse is not asking for new information. Everyone in the graves will know what the trumpet announces. What the verse imagines is that knowledge brought forward into the present, while there is still a day to spend differently. Al-Qurtubi's verb, shaghala, to keep busy, is the one al-Baghawi uses in his supply as well: real knowledge occupies a person. Set beside the surah's first word, alhakum, it diverted you, the point is plain. Something will fill the attention; the verse asks what it will be.",
+            "bn": "এ পাঠে আয়াতটি নতুন কোনো খবর চাইছে না। শিঙা যা ঘোষণা করবে, কবরের সবাই তা জানবে। আয়াত যা কল্পনা করছে, তা হলো সেই জ্ঞানকে বর্তমানে টেনে আনা, যখন দিনটা অন্যভাবে কাটানোর সুযোগ এখনো আছে। কুরতুবী যে ক্রিয়া ব্যবহার করেছেন, 'শাগালা', ব্যস্ত রাখা, বাগাভীও তাঁর পূরণে একই ক্রিয়া ব্যবহার করেন। খাঁটি জ্ঞান মানুষকে ব্যস্ত রাখে। সূরার প্রথম শব্দ 'আলহাকুম', তোমাদের ভুলিয়ে রেখেছে, এর পাশে রাখলে কথাটা পরিষ্কার। কিছু না কিছু মনোযোগ দখল করবেই। আয়াতের প্রশ্ন, সেটা কী হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Halting, Then Hastening",
+          "bn": "থেমে যাওয়া, তারপর ছুটে চলা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir completes the sentence by reaching back to the surah's opening: if you knew with true knowledge, rivalry would not have diverted you from seeking the abode of the Hereafter until you came to the graves. His supply simply undoes 102:1 and 102:2, and his closing words, until you came to the graves, take up the surah's own phrase from 102:2. Ma'arif al-Qur'an does the same in other words: with sure knowledge of the reckoning, you would not have engrossed yourselves in competing for worldly goods and taking pride in their abundance. In both, what certainty produces is an absence: the chase that would never have happened.",
+            "bn": "ইবন কাসীর বাক্যটি শেষ করেন সূরার শুরুর দিকে ফিরে গিয়ে: তোমরা যদি খাঁটি জ্ঞান দিয়ে জানতে, তবে প্রতিযোগিতা তোমাদের আখিরাতের ঘর খোঁজা থেকে ভুলিয়ে রাখত না, কবরে পৌঁছানো পর্যন্ত। তাঁর পূরণ যেন ১০২:১ ও ১০২:২ আয়াতকে উল্টে দেয়। শেষ কথাটা, কবরে পৌঁছানো পর্যন্ত, ১০২:২ আয়াতের নিজের ভাষাকেই ফিরিয়ে আনে। মাআরিফুল কুরআন অন্য ভাষায় একই কথা বলে: হিসাবের নিশ্চিত জ্ঞান থাকলে তোমরা দুনিয়ার সম্পদ জমানোর পাল্লায় আর তার প্রাচুর্য নিয়ে গর্বে ডুবে থাকতে না। দুজনের কথাতেই নিশ্চয়তার ফল একটা শূন্যতা। যে দৌড় কখনো শুরুই হতো না, সেটাই তার ফল।"
+          },
+          {
+            "en": "The Muyassar adds a movement. If you knew with true knowledge, you would be restrained, inzajartum, and you would hurry to rescue yourselves from ruin. The first verb shares its root with zajr, the rebuke al-Qurtubi hears in kalla: the verse rebukes, and real knowledge would let the rebuke take hold. The second verb turns from stopping to running. The Muyassar's picture is of someone who sees danger, halts, and then moves fast in the other direction, towards safety rather than towards more.",
+            "bn": "মুয়াসসার এতে একটা গতি যোগ করে। তোমরা যদি খাঁটি জ্ঞান দিয়ে জানতে, তবে থেমে যেতে, 'ইনযাজারতুম', আর নিজেদের ধ্বংস থেকে বাঁচাতে দ্রুত ছুটে যেতে। প্রথম ক্রিয়াটির ধাতু আর 'যাজর' শব্দের ধাতু একই। কুরতুবী 'কাল্লা'-য় এই যাজর বা ধমকই শোনেন। আয়াত ধমক দেয়, আর খাঁটি জ্ঞান থাকলে সে ধমক কাজে লাগত। দ্বিতীয় ক্রিয়াটি থামা থেকে দৌড়ের দিকে মোড় নেয়। মুয়াসসারের ছবিটা এমন একজনের, যে বিপদ দেখে থমকে দাঁড়ায়, তারপর উল্টো দিকে জোরে ছোটে। সে ছোটে নিরাপত্তার দিকে, আরও বেশির দিকে নয়।"
+          },
+          {
+            "en": "At-Tabari's supply holds both halves and names them. Rivalry would not have diverted you from obedience to Allah your Lord; you would have hastened to His worship, to heeding His command and His prohibition, and to rejecting the world, out of fear for yourselves of His punishment. He adds that the people of interpretation said the same, and gives Qatada as his witness. In his reading certainty does not only remove a distraction. It sets a person running towards worship, towards obedience, and away from a tight grip on the world.",
+            "bn": "তাবারীর পূরণে দুটো অংশই আছে, আর তিনি দুটোর নামও দেন। প্রতিযোগিতা তোমাদের রব আল্লাহর আনুগত্য থেকে ভুলিয়ে রাখত না। তোমরা তাঁর ইবাদতের দিকে ছুটে যেতে, তাঁর আদেশ-নিষেধ মেনে চলতে, আর তাঁর শাস্তির ভয়ে নিজেদের জন্য দরদ নিয়ে দুনিয়াকে ছেড়ে দিতে। তিনি যোগ করেন, তাফসীরকারেরা এমনই বলেছেন, আর সাক্ষী হিসেবে কাতাদার কথা আনেন। তাঁর পাঠে নিশ্চয়তা শুধু একটা বাধা সরায় না। মানুষকে ছুটিয়ে নেয় ইবাদত আর আনুগত্যের দিকে, আর দুনিয়াকে আঁকড়ে ধরা মুঠি আলগা করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing That Is Itself Sure",
+          "bn": "যে জানা নিজেই নিশ্চিত"
+        },
+        "p": [
+          {
+            "en": "The phrase 'ilm al-yaqin joins two nouns, knowledge and certainty, in a possessive construction: literally, the knowledge of the certainty. At-Tabari and al-Baghawi both unfold it as 'ilman yaqinan, a certain knowledge, a knowing that is itself sure. Al-Baghawi and al-Qurtubi compare the construction to haqq al-yaqin in 56:95, a joining of the same kind. The point of the grammar is modest but real: the verse is not naming a new subject called certainty. It is describing the quality of a knowing: not what is known, but how firmly it is held.",
+            "bn": "'ইলমুল ইয়াকীন' কথাটিতে দুটি বিশেষ্য জোড়া লেগেছে, জ্ঞান আর নিশ্চয়তা, সম্বন্ধের গঠনে। শব্দে শব্দে অর্থ দাঁড়ায় নিশ্চয়তার জ্ঞান। তাবারী ও বাগাভী দুজনেই এটি খুলে বলেন 'ইলমান ইয়াকীনান' দিয়ে, অর্থাৎ নিশ্চিত জ্ঞান, এমন জানা যা নিজেই পাকা। বাগাভী ও কুরতুবী এ গঠনকে ৫৬:৯৫ আয়াতের 'হাক্কুল ইয়াকীন'-এর সঙ্গে তুলনা করেন, দুটি একই ধরনের জোড়। ব্যাকরণের কথাটা ছোট, কিন্তু কাজের। আয়াত নিশ্চয়তা নামে নতুন কোনো বিষয়ের কথা বলছে না। বলছে জানার ধরন নিয়ে। কী জানা হলো তা নয়, জানাটা কতটা মজবুত, সেটাই কথা।"
+          },
+          {
+            "en": "That quality is what separates this knowing from the knowing promised in 102:3 and 102:4. Those verses say the knowing will come. This verse asks for a knowledge sure enough to act on before the graves are reached. None of the tafsir fetched for this verse attaches a hadith to it; the narrations Ibn Kathir gathers on the surah belong to its opening verses and are treated under them. The verse is left to speak through its own grammar, and through the commentators who completed it.",
+            "bn": "এই ধরনটাই ১০২:৩ ও ১০২:৪ আয়াতে প্রতিশ্রুত জানা থেকে এ জানাকে আলাদা করে। সেই দুই আয়াত বলে, জানার দিন আসবে। এ আয়াত এমন নিশ্চিত জ্ঞান চায়, যা কবরে পৌঁছার আগেই কাজে রূপ নেয়। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। সূরা নিয়ে ইবন কাসীর যে বর্ণনাগুলো এনেছেন, সেগুলো শুরুর আয়াতগুলোর, আলোচনাও হয়েছে সেখানে। আয়াতটি তাই কথা বলে নিজের ব্যাকরণ দিয়ে, আর যাঁরা একে পূর্ণ করেছেন সেই তাফসীরকারদের মুখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Half Left to You",
+          "bn": "বাকি অর্ধেক আপনার হাতে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss addresses the verse twice to ayyuha an-nas, O people, and nothing in it narrows the address to one group. The verse is a warning turned on whoever reads it, and its unfinished sentence makes that plain. The commentators supplied the missing half for their readers, and their supplies differ, but each describes the same person: someone diverted by the chase for more until the graves, who would have lived differently had he truly known what lay ahead. None of them names a nation, a class or a rival. The portrait is of a habit, and that habit can be found in any reader.",
+            "bn": "তাবারীর ব্যাখ্যায় আয়াতটির সম্বোধন দুবার এসেছে, 'আইয়ুহান নাস', হে মানুষ। সম্বোধনকে কোনো একটি দলে সীমিত করার কিছু তাতে নেই। আয়াতটি এক সতর্কবাণী, যা ফেরানো আছে পাঠকের নিজের দিকে, আর অসমাপ্ত বাক্যটাই সে কথা স্পষ্ট করে। তাফসীরকারেরা নিজেদের পাঠকের জন্য বাকি অর্ধেকটা পূরণ করেছেন। তাঁদের কথা আলাদা, কিন্তু প্রত্যেকে একই মানুষের ছবি আঁকেন। সে মানুষ বেশি পাওয়ার দৌড়ে কবর পর্যন্ত ভুলে থাকে। সামনে কী আছে তা সত্যিই জানলে তার জীবন অন্যরকম হতো। তাঁদের কেউ কোনো জাতি, শ্রেণি বা প্রতিপক্ষের নাম নেন না। ছবিটা একটা অভ্যাসের, আর সে অভ্যাস যেকোনো পাঠকের মধ্যেই পাওয়া যেতে পারে।"
+          },
+          {
+            "en": "The reader's own supply is what the verse leaves open. If I knew, today, with a knowledge as settled in me as the trumpet is certain, what would I stop, and what would I start? Ibn Kathir's answer was that seeking the Hereafter would not have been crowded out. At-Tabari's was worship, obedience and a looser hold on the world. The next verse swears that the sight is coming in any case. This verse asks whether the knowing will come early enough to be of use.",
+            "bn": "পাঠকের নিজের পূরণটাই আয়াত খোলা রেখে দিয়েছে। শিঙার ফুঁক যতটা নিশ্চিত, ততটা পাকা জ্ঞান যদি আজ আমার ভেতরে থাকত, তাহলে আমি কী থামাতাম, আর কী শুরু করতাম? ইবন কাসীরের জবাব ছিল, আখিরাতের খোঁজ তখন চাপা পড়ত না। তাবারীর জবাব ছিল ইবাদত, আনুগত্য, আর দুনিয়ার উপর আলগা মুঠি। পরের আয়াত কসম খেয়ে বলছে, দেখা হবেই। এ আয়াতের প্রশ্ন শুধু এটুকু: জানাটা কি সময়মতো আসবে, যখন তা কাজে লাগবে?"
+          }
+        ]
+      }
+    ]
+  },
   "102:6": {
     "sections": [
       {

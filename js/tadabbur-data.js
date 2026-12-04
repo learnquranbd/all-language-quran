@@ -41125,6 +41125,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No deed happens nowhere: the ground under every step will report it by its Lord's command, so give it good news to tell.",
     "lessonBn": "কোনো আমলই শূন্যে ঘটে না। প্রতিটি পদক্ষেপের নিচের মাটি তার রবের আদেশে সব খবর বলে দেবে, তাই তাকে বলার মতো সুসংবাদ দিন।"
+  },
+  "102:5": {
+    "reflectionEn": "Twice the surah has promised: you will come to know. Now the sentence changes. No, if only you knew, with the knowledge of certainty, and then nothing. The verse stops before its answer, so every reader has to finish it. If I truly knew that I will be raised from my grave and asked about my life, what would I stop doing today, and what would I hurry towards? The knowing is coming either way; the next verse swears to the sight. What this verse weighs is the timing. Certainty that arrives at the graveside changes nothing. Certainty that arrives today can still change what I chase. So how would I finish the sentence, honestly?",
+    "reflectionBn": "সূরাটি দুবার কথা দিয়েছে: শিগগিরই তোমরা জানবে। এবার বাক্যের সুর বদলে যায়। কক্ষনো না, তোমরা যদি নিশ্চিত জ্ঞান দিয়ে জানতে! তারপর আর কিছু নেই। জবাবের আগেই আয়াত থেমে যায়, তাই প্রত্যেক পাঠককে বাকিটা নিজেই শেষ করতে হয়। আমি যদি সত্যিই জানতাম যে কবর থেকে আমাকে ওঠানো হবে আর আমার জীবন নিয়ে প্রশ্ন করা হবে, তাহলে আজ কী ছেড়ে দিতাম, আর কোন দিকে ছুটে যেতাম? জানাটা আসবেই। পরের আয়াত তো কসম খেয়ে বলছে, দেখা হবেই। এ আয়াতের প্রশ্ন সময় নিয়ে। কবরের কিনারায় পৌঁছে যে নিশ্চয়তা আসে, তা কিছুই বদলায় না। আজ যে নিশ্চয়তা আসে, তা এখনো আমার ছোটাছুটির দিক বদলে দিতে পারে। তাহলে বাক্যটা আমি সৎভাবে কীভাবে শেষ করব?",
+    "pointsEn": [
+      "If I finished this verse honestly, what would I write after the words if only you knew?",
+      "What am I chasing this month that certain knowledge of being raised from the grave would make me drop?",
+      "Which good deed have I been putting off that such knowledge would send me hurrying towards?",
+      "Is my belief that I will be questioned something my heart holds, or only something I could recite?",
+      "Which contest for more, in money, status or numbers, still keeps me busy long after I knew better?"
+    ],
+    "pointsBn": [
+      "আয়াতটা যদি সৎভাবে শেষ করতে বসি, 'তোমরা যদি জানতে' কথাটার পরে আমি কী লিখব?",
+      "এ মাসে আমি এমন কিসের পেছনে ছুটছি, যা কবর থেকে ওঠানোর নিশ্চিত জ্ঞান থাকলে ছেড়ে দিতাম?",
+      "কোন নেক আমল আমি পিছিয়ে রেখেছি, যার দিকে এমন জ্ঞান আমাকে দৌড়ে নিয়ে যেত?",
+      "আমাকে প্রশ্ন করা হবে, এ বিশ্বাস কি আমার অন্তরে বসে আছে, নাকি শুধু মুখস্থ বলতে পারি?",
+      "টাকা, মর্যাদা বা সংখ্যার কোন পাল্লা এখনো আমাকে ব্যস্ত রাখে, অথচ অনেক আগেই আমি বুঝেছিলাম এটা ঠিক নয়?"
+    ],
+    "lessonEn": "Finish the verse's unspoken sentence today: let certain knowledge of being raised and questioned halt the chase for more and send you hurrying to good deeds while there is time.",
+    "lessonBn": "আয়াতের না-বলা বাক্যটা আজই শেষ করুন। ওঠানো আর প্রশ্নের মুখোমুখি হওয়ার নিশ্চিত জ্ঞান যেন বেশি পাওয়ার দৌড় থামিয়ে দেয়, আর সময় থাকতেই আপনাকে নেক আমলের দিকে ছুটিয়ে নেয়।"
   }
 };
 
