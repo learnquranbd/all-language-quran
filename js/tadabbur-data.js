@@ -39611,6 +39611,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give from what is lawful, for Allah's sake and without reminding anyone of it, trusting the One who multiplies the little and forgives.",
     "lessonBn": "হালাল সম্পদ থেকে, আল্লাহর সন্তুষ্টির জন্য দান করুন, কাউকে খোঁটা না দিয়ে। ভরসা রাখুন তাঁর উপর, যিনি অল্পকে বহুগুণ করেন আর গুনাহ মাফ করেন।"
+  },
+  "68:41": {
+    "reflectionEn": "After asking whether they hold a scripture and sworn guarantees, the passage puts one more question: or do they have partners? Then let them bring their partners, if they are truthful. The commentators read the partners in three ways: rivals set beside Allah, backers who would stand behind the claim and help it come true, or witnesses who would testify to it. Every reading ends in the same place. No one can be brought. A claim about where I will stand with Allah cannot be propped up by anyone besides Him. So the question turns towards me. What am I quietly leaning on to feel safe, and could it come forward on that Day and speak for me?",
+    "reflectionBn": "কিতাব আছে কি না, কসমে বাঁধা প্রতিশ্রুতি আছে কি না, এসব প্রশ্নের পর আরও একটি প্রশ্ন আসে: নাকি তাদের কোনো শরীক আছে? থাকলে তারা তাদের শরীকদের হাজির করুক, যদি সত্যবাদী হয়। এই শরীক কারা, তাফসীরকারেরা তা তিনভাবে বুঝেছেন। কারও মতে আল্লাহর সমকক্ষ বানানো উপাস্য, কারও মতে দাবির পেছনে দাঁড়ানো জামিনদার আর সাহায্যকারী, কারও মতে দাবির পক্ষে সাক্ষ্য দেওয়ার লোক। সব ব্যাখ্যা থামে একই জায়গায়: কাউকেই হাজির করা যায় না। আল্লাহর কাছে আমার অবস্থান কী হবে, সে দাবি তিনি ছাড়া আর কারও ভরসায় দাঁড়ায় না। তাই প্রশ্নটা ফিরে আসে আমার দিকে। নিরাপদ বোধ করতে আমি চুপচাপ কিসের উপর ভর দিয়ে আছি? সেদিন কি তা সামনে এসে আমার হয়ে কথা বলতে পারবে?",
+    "pointsEn": [
+      "Besides Allah, what do I count on to feel sure my end will be good: my family, my reputation, my circle, my record?",
+      "If I had to produce a witness for the good opinion I hold of myself, whom would I call, and would that word count with Allah?",
+      "Which of my confident thoughts about the Hereafter rest on what Allah has actually promised, and which rest only on what I have told myself?",
+      "When I feel sure about someone else's fate, do I remember that this verse asks me to examine my own supports, not theirs?",
+      "What would change in my week if I stopped leaning on what could never come forward for me?"
+    ],
+    "pointsBn": [
+      "আল্লাহ ছাড়া আর কিসের উপর ভরসা করে আমি নিশ্চিত থাকি যে আমার শেষটা ভালো হবে: পরিবার, সুনাম, চেনা মহল, নাকি নিজের আমলের হিসাব?",
+      "নিজের সম্পর্কে যে ভালো ধারণা আমি পুষে রাখি, তার পক্ষে সাক্ষী হাজির করতে হলে কাকে ডাকতাম? আল্লাহর কাছে সে সাক্ষ্যের কি কোনো দাম আছে?",
+      "আখিরাত নিয়ে আমার আত্মবিশ্বাসের কোন অংশ আল্লাহর সত্যিকারের প্রতিশ্রুতির উপর দাঁড়িয়ে, আর কোন অংশ শুধু নিজেকে শোনানো কথার উপর?",
+      "অন্য কারও পরিণতি নিয়ে যখন নিশ্চিত হয়ে যাই, তখন কি মনে থাকে যে এ আয়াত আমাকে বলছে অন্যের নয়, নিজের ভরসাগুলো যাচাই করতে?",
+      "যা কখনো আমার হয়ে সামনে আসতে পারবে না, তার উপর ভর দেওয়া ছেড়ে দিলে এ সপ্তাহে আমার জীবনে কী বদলাত?"
+    ],
+    "lessonEn": "Rest your hope on Allah alone; no partner, patron or witness besides Him can stand behind a claim about your place with Him.",
+    "lessonBn": "আশা রাখুন শুধু আল্লাহর উপর; তাঁর কাছে আপনার অবস্থান নিয়ে কোনো দাবির পেছনে তিনি ছাড়া আর কোনো শরীক, পৃষ্ঠপোষক বা সাক্ষী দাঁড়াতে পারে না।"
   }
 };
 

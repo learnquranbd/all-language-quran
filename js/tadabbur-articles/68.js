@@ -2059,6 +2059,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "68:41": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last Question Before the Scene",
+          "bn": "দৃশ্যের আগে শেষ প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Am lahum shuraka'u fal-ya'tu bi-shuraka'ihim in kanu sadiqin: or do they have partners? Then let them bring their partners, if they are truthful. Eight Arabic words, and the last link in a run of questions. The passage has asked whether the obedient will be treated like the criminals (68:35 and 68:36), whether the listeners have a scripture promising them whatever they choose (68:37 and 68:38), and whether they hold oaths binding on Allah until the Day of Resurrection (68:39). This verse asks about one support more.",
+            "bn": "আম লাহুম শুরাকাউ ফালইয়া'তূ বিশুরাকাইহিম ইন কানূ সাদিকীন: নাকি তাদের কোনো শরীক আছে? থাকলে তারা তাদের শরীকদের হাজির করুক, যদি তারা সত্যবাদী হয়। আরবিতে মাত্র আটটি শব্দ, আর প্রশ্নের এক লম্বা সারির শেষ কড়া। আগে জিজ্ঞেস করা হয়েছে, আনুগত্যশীলদের কি অপরাধীদের মতো গণ্য করা হবে (৬৮:৩৫ ও ৬৮:৩৬)। তারপর প্রশ্ন, শ্রোতাদের কাছে কি এমন কিতাব আছে যাতে লেখা, তারা যা বেছে নেবে তা-ই পাবে (৬৮:৩৭ ও ৬৮:৩৮)। এরপর প্রশ্ন, কিয়ামত পর্যন্ত বলবৎ কোনো কসম কি আল্লাহর উপর তাদের পক্ষে বাঁধা আছে (৬৮:৩৯)। এ আয়াত জানতে চায় আরও একটি ভরসার কথা।"
+          },
+          {
+            "en": "Something changes in the address just before it. Through 68:39 the questions speak to the listeners directly: lakum, do you have. Then 68:40 turns to the Prophet ﷺ, sal-hum, ask them which of them vouches for that, and from there they are spoken about rather than spoken to: lahum, do they have. The challenge in this verse comes as a message to be carried to them. Al-Muyassar, which explains 68:40 and 68:41 as one passage, reads them as a pair: first a guarantor for the claim is asked for, then partners who might guarantee it.",
+            "bn": "ঠিক আগের আয়াতে সম্বোধনের ধরন বদলে যায়। ৬৮:৩৯ পর্যন্ত প্রশ্নগুলো শ্রোতাদের সরাসরি বলা: লাকুম, তোমাদের কি আছে। তারপর ৬৮:৪০ কথা বলে নবী ﷺ-এর সঙ্গে: সালহুম, তাদের জিজ্ঞেস করো, এর জামিন তাদের মধ্যে কে। সেখান থেকে তাদের সঙ্গে আর কথা হয় না, কথা হয় তাদের নিয়ে: লাহুম, তাদের কি আছে। এ আয়াতের চ্যালেঞ্জ তাই এক বার্তা, যা তাদের কাছে পৌঁছে দেওয়ার। মুয়াসসার ৬৮:৪০ ও ৬৮:৪১-কে একটি অংশ ধরে একসঙ্গে ব্যাখ্যা দেয়, আর দুটোকে জোড়া বেঁধে পড়ে। আগে দাবির জামিনদার চাওয়া হয়, তারপর এমন শরীক, যারা হয়তো সে দাবির জামিন হবে।"
+          },
+          {
+            "en": "After it the run breaks off. The next verse opens a scene of the Day of Resurrection (68:42), and the questions do not resume until 68:46 and 68:47, which ask whether the Prophet ﷺ seeks a wage from them and whether the unseen is in their hands. In the run that begins at 68:35, then, the question about partners comes last, and what follows it is not another question but a picture of that Day. The verse is the final demand before the scene changes.",
+            "bn": "এরপর প্রশ্নের সারি থেমে যায়। পরের আয়াত খোলে কিয়ামত দিবসের এক দৃশ্য (৬৮:৪২)। প্রশ্ন আবার ফেরে ৬৮:৪৬ ও ৬৮:৪৭-এ: নবী ﷺ কি তাদের কাছে কোনো পারিশ্রমিক চান, নাকি গায়েবের খবর তাদের হাতে। ৬৮:৩৫ থেকে শুরু হওয়া সারিতে তাই শরীকের প্রশ্নটাই শেষ। এর পরে আর কোনো প্রশ্ন আসে না, আসে সেই দিনের ছবি। দৃশ্য বদলের আগে এটাই শেষ দাবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Am Read as a Plain Question",
+          "bn": "'আম' মানে সরল প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi begins with the grammar of the opening word. Am lahum, he says, means a-lahum, do they have, and the mim is a connective, sila. On his reading the particle simply asks, and its mim adds no separate meaning. At-Tabari's paraphrase comes out the same way: a-li-ha'ula'i al-qawmi shuraka'u, do these people have partners? Both commentators read the verse as a direct question put to the claimants. Neither turns it into a statement, and the verse itself waits until its second clause to say what would settle the question.",
+            "bn": "কুরতুবী শুরু করেন প্রথম শব্দের ব্যাকরণ দিয়ে। তাঁর কথায় আম লাহুম মানে আ-লাহুম, তাদের কি আছে; আর মীম অক্ষরটি সিলা, বাড়তি সংযোজক। মানে অব্যয়টি শুধু প্রশ্ন করছে, মীম আলাদা কোনো অর্থ যোগ করছে না। তাবারীর ভাষ্যও একই দিকে যায়: আ-লিহাউলাইল কাওমি শুরাকা, এই লোকদের কি শরীক আছে? দুজনেই আয়াতটিকে পড়েন দাবিদারদের প্রতি সরাসরি প্রশ্ন হিসেবে। কেউই একে ঘোষণা বানান না। আর ব্যাপারটার মীমাংসা কিসে হবে, আয়াত নিজেই তা বলে দ্বিতীয় অংশে গিয়ে।"
+          },
+          {
+            "en": "The form shapes the argument. The verse does not begin by declaring that they have no partners. It asks, and then names the test that would settle the matter: bring them. A claim that leans on a backer is tested by asking for the backer in the open, where everyone can see whether anyone comes forward. The plural stands on both sides of the sentence, shuraka', partners, and bi-shuraka'ihim, their partners. The second time they are called their partners, the claimants' own, named as the ones the claimants would have to produce.",
+            "bn": "প্রশ্নের এই ধরনটাই যুক্তির কাজ করে। আয়াত শুরুতেই ঘোষণা দেয় না যে তাদের কোনো শরীক নেই। আগে প্রশ্ন করে, তারপর বলে দেয় কোন পরীক্ষায় ব্যাপারটার মীমাংসা হবে: হাজির করো। যে দাবি কোনো পৃষ্ঠপোষকের উপর ভর করে দাঁড়ায়, তার পরীক্ষা হয় সেই পৃষ্ঠপোষককে প্রকাশ্যে ডেকে, যেখানে সবাই দেখবে কেউ এগিয়ে আসে কি না। বাক্যের দুই দিকেই শব্দটা বহুবচনে: শুরাকা, শরীকেরা, আর বিশুরাকাইহিম, তাদের শরীকদের। দ্বিতীয়বার বলা হয়েছে তাদের শরীক, অর্থাৎ শরীকগুলো দাবিদারদের নিজেদের, আর হাজির করার দায়ও তাদেরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rivals Set Beside Allah",
+          "bn": "আল্লাহর পাশে দাঁড় করানো সমকক্ষ"
+        },
+        "p": [
+          {
+            "en": "Who are these partners? The commentators answer in three ways, and the first is the most direct. Ibn Kathir glosses shuraka' in a few words: min al-asnam wa al-andad, from among the idols and the andad, rivals set up as equals. On this reading the partners are the objects of worship the idolaters already had, and the challenge is to bring those very things forward. Nothing new is being asked for. The demand is only that what they already worship be produced, in the open, for the claim it is supposed to support.",
+            "bn": "এই শরীক কারা? তাফসীরকারদের উত্তর তিনটি, আর প্রথমটিই সবচেয়ে সোজা। ইবন কাসীর শুরাকার ব্যাখ্যা দেন কয়েকটি শব্দে: মিনাল আসনামি ওয়াল আনদাদ, মূর্তি আর আনদাদ থেকে, অর্থাৎ যাদের সমকক্ষ বলে দাঁড় করানো হয়েছে। এ ব্যাখ্যায় শরীক মানে মুশরিকদের হাতে আগে থেকেই থাকা উপাস্যগুলো, আর চ্যালেঞ্জ হলো ঠিক সেগুলোকেই সামনে আনা। নতুন কিছু চাওয়া হচ্ছে না। চাওয়া হচ্ছে শুধু এটুকু: যাদের তারা পূজা করে, যে দাবির ভরসা তারা, সেই দাবির পক্ষে তাদের প্রকাশ্যে হাজির করা হোক।"
+          },
+          {
+            "en": "Al-Baghawi says much the same and adds what such partners would have to do. 'Indahum shuraka'u lillah, they have with them partners to Allah, arbab taf'alu hadha, lords who would do this. The 'this' points back to what the passage says the claimants have assumed for themselves. So the question becomes: is there a lord besides Allah who could bring that about for them? The verse leaves the answer unspoken. The demand to bring such lords forward, with no one able to bring them, is answer enough.",
+            "bn": "বাগাভীও প্রায় একই কথা বলেন, সঙ্গে যোগ করেন এমন শরীককে কী করতে হতো। ইনদাহুম শুরাকাউ লিল্লাহ, তাদের কাছে আল্লাহর শরীক আছে কি, আরবাবুন তাফআলু হাযা, এমন রব যারা এ কাজ করে দেবে। 'এ কাজ' ইঙ্গিত করে পেছনের দিকে: এই অংশ জানাচ্ছে দাবিদারেরা নিজেদের জন্য যা ধরে নিয়েছে, সেটার দিকে। প্রশ্নটা তাহলে দাঁড়ায়: আল্লাহ ছাড়া এমন কোনো রব কি আছে, যে তাদের জন্য তা ঘটিয়ে দিতে পারে? আয়াত উত্তরটা মুখে বলে না। এমন রবদের হাজির করার দাবি, আর কারও তা করতে না পারা, এটাই যথেষ্ট উত্তর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Partners in the Claim Itself",
+          "bn": "খোদ দাবির অংশীদার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the word differently. The partners are partners in the claim: shuraka'u fima yaquluna wa yasifuna min al-umuri allati yaz'umuna annaha lahum, partners in what they say and describe of the things they allege are theirs. Let them bring their partners in that, he continues, if they are truthful in the partners they claim. On this reading the question is not first about worship. It asks whether anyone at all shares the assertion with them, so that it would be more than their own word.",
+            "bn": "তাবারী শব্দটা পড়েন অন্যভাবে। তাঁর মতে এরা দাবির শরীক: শুরাকাউ ফীমা ইয়াকূলূনা ওয়া ইয়াসিফূনা মিনাল উমূরিল্লাতী ইয়াযউমূনা আন্নাহা লাহুম, অর্থাৎ তারা যা বলে আর বর্ণনা করে, যেসব জিনিস নিজেদের বলে দাবি করে, সেসবে অংশীদার। তিনি আরও বলেন, তাহলে সে ব্যাপারে তারা তাদের শরীকদের নিয়ে আসুক, শরীক থাকার যে দাবি তারা করে তাতে যদি সত্যবাদী হয়। এ ব্যাখ্যায় প্রশ্নটা প্রথমে ইবাদত নিয়ে নয়। প্রশ্ন হলো, এই দাবিতে আদৌ কেউ কি তাদের সঙ্গে আছে, যাতে কথাটা শুধু তাদের নিজেদের মুখের কথা না থাকে?"
+          },
+          {
+            "en": "Al-Muyassar, explaining 68:40 and 68:41 together, gives the partners a role tied to the guarantor of the previous verse. First the Prophet ﷺ is to ask the idolaters which of them is kafil wa damin, surety and guarantor, that the verdict will be theirs. Then comes the question: or do they have aliha, gods, takfulu lahum ma yaquluna, that guarantee for them what they say, wa tu'inuhum 'ala idraki ma talabu, and help them reach what they seek? On this reading the partners are a second surety, asked for after the first.",
+            "bn": "মুয়াসসার ৬৮:৪০ ও ৬৮:৪১ একসঙ্গে ব্যাখ্যা করে, আর শরীকদের এমন ভূমিকা দেয় যা আগের আয়াতের জামিনদারের সঙ্গে বাঁধা। প্রথমে নবী ﷺ মুশরিকদের জিজ্ঞেস করবেন, তাদের মধ্যে কে কাফীল ও দামিন, মানে জিম্মাদার ও জামিনদার, যে রায়টা তাদের পক্ষেই যাবে। তারপর প্রশ্ন: নাকি তাদের এমন আলিহা, উপাস্য আছে, তাকফুলু লাহুম মা ইয়াকূলূন, যারা তাদের কথার জামিন হবে, ওয়া তুঈনুহুম আলা ইদরাকি মা তালাবূ, আর যা তারা চায় তা পেতে সাহায্য করবে? এ পাঠে শরীকেরা দ্বিতীয় জামিন, প্রথমটির পরে যাদের খোঁজ পড়ে।"
+          },
+          {
+            "en": "As-Sa'di keeps the helping role and leaves out the word gods. He opens: wa laysa lahum shuraka'u wa a'wanun 'ala idraki ma talabu, they have no partners and helpers for attaining what they seek. Then he puts the challenge as a condition: if they did have partners and helpers, let them bring them, if they are truthful. For him the partners are whoever might carry the claimants to the outcome they want, and he states before the challenge is even made that there are none.",
+            "bn": "সা'দী সাহায্যের ভূমিকাটা রাখেন, কিন্তু উপাস্য শব্দটা আনেন না। তাঁর প্রথম কথা: ওয়া লাইসা লাহুম শুরাকাউ ওয়া আ'ওয়ানুন আলা ইদরাকি মা তালাবূ, যা তারা চায় তা পাওয়ার জন্য তাদের কোনো শরীক বা সাহায্যকারী নেই। এরপর চ্যালেঞ্জটা তিনি শর্তের আকারে বলেন: যদি তাদের শরীক ও সাহায্যকারী থেকে থাকে, তবে তাদের নিয়ে আসুক, যদি সত্যবাদী হয়। তাঁর কাছে শরীক মানে এমন যে কেউ, যে দাবিদারদের তাদের কাঙ্ক্ষিত পরিণতিতে পৌঁছে দিতে পারত। আর চ্যালেঞ্জ দেওয়ার আগেই তিনি জানিয়ে দেন, এমন কেউ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Witnesses to Back the Word",
+          "bn": "কথার পক্ষে সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's main gloss takes the word in a third direction. Shuraka', he says, means shuhada', witnesses: fal-ya'tu bi-shuraka'ihim yash-haduna 'ala ma za'amu, let them bring their partners to testify to what they have alleged. A claim made in a dispute needs evidence, and on this reading the verse asks for it. Al-Baghawi records the same view as a second reading, opened with wa qila, it has been said: shuhada'u yash-haduna lahum bi-sidqi ma yadda'unahu, witnesses who testify for them to the truth of what they claim.",
+            "bn": "কুরতুবীর মূল ব্যাখ্যা শব্দটাকে নিয়ে যায় তৃতীয় দিকে। তাঁর কথায় শুরাকা মানে শুহাদা, সাক্ষী: ফালইয়া'তূ বিশুরাকাইহিম ইয়াশহাদূনা আলা মা যাআমূ, তারা যা দাবি করেছে তার পক্ষে সাক্ষ্য দিতে তাদের শরীকদের নিয়ে আসুক। বিবাদে কেউ দাবি তুললে প্রমাণ লাগে, আর এ পাঠে আয়াত সেই প্রমাণই চাইছে। বাগাভীও এ মত আনেন দ্বিতীয় ব্যাখ্যা হিসেবে, শুরু করেন ওয়া কীলা, অর্থাৎ বলা হয়েছে, দিয়ে: শুহাদাউ ইয়াশহাদূনা লাহুম বিসিদকি মা ইয়াদ্দাঊনাহু, এমন সাক্ষী, যারা তাদের দাবির সত্যতার পক্ষে সাক্ষ্য দেবে।"
+          },
+          {
+            "en": "The three readings stand side by side in the sources, and none of the commentators consulted here argues against the others. On the first, the partners are rivals set beside Allah (Ibn Kathir, al-Baghawi). On the second, they share in the claim itself (at-Tabari), as gods who would guarantee it (al-Muyassar) or as helpers to win it (as-Sa'di). On the third, they are witnesses to its truth (al-Qurtubi, and al-Baghawi's second view). This article does not choose between them. Each names a different thing a claim might lean on, and the demand to bring them reaches all of them.",
+            "bn": "তিনটি পাঠ তাফসীরে পাশাপাশি আছে, আর এখানে দেখা কোনো তাফসীরকার অন্য মত খণ্ডন করেননি। প্রথম পাঠে শরীক মানে আল্লাহর পাশে দাঁড় করানো প্রতিদ্বন্দ্বী (ইবন কাসীর, বাগাভী)। দ্বিতীয় পাঠে তারা খোদ দাবির অংশীদার (তাবারী): দাবির জামিন হওয়া উপাস্য (মুয়াসসার), কিংবা তা আদায়ে সাহায্যকারী (সা'দী)। তৃতীয় পাঠে তারা দাবির সত্যতার সাক্ষী (কুরতুবী, আর বাগাভীর দ্বিতীয় মত)। এ লেখা কোনো একটিকে বেছে নেয় না। প্রতিটি পাঠ আলাদা এক জিনিসের নাম বলে, যার উপর দাবি ভর করতে পারে। আর 'হাজির করো' কথাটা পৌঁছে যায় সবগুলোর কাছেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Command Meant to Go Unmet",
+          "bn": "যে আদেশ পালন করা যায় না"
+        },
+        "p": [
+          {
+            "en": "Fal-ya'tu, then let them bring, is grammatically a command. Al-Qurtubi records a reading, again introduced with wa qila, that says what kind of command it is: let them bring their partners in amkanahum, if they are able, fa-huwa amrun ma'nahu at-ta'jiz, so it is a command whose meaning is to show their inability. It is not issued in the expectation of being obeyed. Its point is that it cannot be met. As-Sa'di reaches the same place by another road: wa min al-ma'lumi anna jami'a dhalika muntafin, it is known that all of that is absent.",
+            "bn": "ফালইয়া'তূ, তাহলে নিয়ে আসুক, ব্যাকরণের দিক থেকে এক আদেশ। কুরতুবী আরেকটি মত আনেন, এটিও ওয়া কীলা দিয়ে, যা বলে দেয় আদেশটা কোন ধরনের: পারলে তারা তাদের শরীকদের নিয়ে আসুক, ইন আমকানাহুম; ফাহুয়া আমরুন মা'নাহুত তা'জীয, অর্থাৎ এ এমন আদেশ যার অর্থ তাদের অক্ষমতা দেখিয়ে দেওয়া। পালিত হবে, এই আশায় এ আদেশ দেওয়া হয়নি। এর মূল কথাই হলো, তা পালন করা সম্ভব নয়। সা'দী অন্য পথে একই জায়গায় পৌঁছান: ওয়া মিনাল মা'লূমি আন্না জামীআ যালিকা মুনতাফিন, জানা কথা, এর কোনোটিই নেই।"
+          },
+          {
+            "en": "Then the condition: in kanu sadiqin, if they are truthful. Truthful in what? Al-Qurtubi and al-Muyassar both say fi da'wahum, in their claim, the claim the whole passage has been questioning. At-Tabari words it a little more narrowly: if they are truthful fima yadda'una min ash-shuraka', in the partners they claim to have. The difference is slight, and both readings point the same way. Either way, the condition places the burden of proof on those making the claim, which is where the burden of a claim belongs.",
+            "bn": "তারপর শর্ত: ইন কানূ সাদিকীন, যদি তারা সত্যবাদী হয়। সত্যবাদী কোন ব্যাপারে? কুরতুবী আর মুয়াসসার দুটোতেই আছে ফী দা'ওয়াহুম, তাদের দাবিতে; গোটা অংশটা যে দাবি নিয়ে প্রশ্ন তুলে আসছে, সেই দাবিতে। তাবারী কথাটা একটু সংকীর্ণ করে বলেন: যদি তারা সত্যবাদী হয় ফীমা ইয়াদ্দাঊনা মিনাশ শুরাকা, শরীক থাকার যে দাবি তারা করে তাতে। পার্থক্যটা সামান্য, দুই পাঠই একই দিকে যায়। যেভাবেই পড়া হোক, শর্তটা প্রমাণের ভার চাপায় দাবিদারদের কাঁধে, যেখানে সে ভার থাকারই কথা।"
+          },
+          {
+            "en": "None of the commentaries consulted for this verse attaches a hadith to it, so this article cites none, and none of them gives an occasion of revelation. Ma'arif al-Qur'an comments on 68:35 to 68:43 as one group, and of its opening question it says that a day of account is rationally necessary, since otherwise no evil would count as evil and divine justice would lose its meaning. That note concerns the run as a whole rather than this verse, but it names what the claim being questioned here runs up against.",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এ লেখায় কোনো হাদীস উদ্ধৃত হয়নি। কোনো তাফসীর নাযিলের প্রেক্ষাপটও উল্লেখ করেনি। মাআরিফুল কুরআন ৬৮:৩৫ থেকে ৬৮:৪৩ পর্যন্ত আয়াতগুলোকে একটি গুচ্ছ ধরে আলোচনা করে। গুচ্ছের প্রথম প্রশ্ন প্রসঙ্গে বলে, হিসাবের এক দিন আসা যুক্তির দাবি; নইলে কোনো মন্দই আর মন্দ থাকত না, আল্লাহর ইনসাফও অর্থ হারাত। কথাটা পুরো সারির, শুধু এ আয়াতের নয়। তবু এখানে যে দাবি প্রশ্নের মুখে, সেটা কিসের সঙ্গে ধাক্কা খায়, তা এতে স্পষ্ট হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Label for a Neighbour",
+          "bn": "প্রতিবেশীর জন্য কোনো তকমা নয়"
+        },
+        "p": [
+          {
+            "en": "One thing should be said plainly. The verse answers a claim made at the time by those the passage questions, whom al-Muyassar names al-mushrikin, the idolaters, and it describes only what it describes. It licenses nothing against any living person or community. It gives no one the standing to point at a neighbour, a rival group or a fellow Muslim and announce that his partners have been called for and have failed to appear. The challenge was issued by Allah, about a claim on His own judgement, and the verdict on it stays with Him.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি জবাব দেয় সেই সময়ের এক দাবির, আর যারা দাবি করেছিল তাদের মুয়াসসার বলে আল-মুশরিকীন, মুশরিকেরা। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। প্রতিবেশী, প্রতিপক্ষ কোনো দল বা কোনো মুসলিম ভাইয়ের দিকে আঙুল তুলে কেউ বলতে পারে না যে তার শরীকদের ডাকা হয়েছিল, কেউ আসেনি। চ্যালেঞ্জটা দিয়েছেন আল্লাহ, তাঁর নিজের বিচার নিয়ে তোলা এক দাবির বিষয়ে। রায়ও তাঁরই হাতে।"
+          },
+          {
+            "en": "Nor is the verse a weapon for winning arguments. A reader who throws fal-ya'tu bi-shuraka'ihim at someone he disagrees with has turned a question about where hope rests into a taunt, and has appointed himself to issue Allah's challenge. The commentators read the verse as a test of the claimants' own case. The safe use of it now is the same: to put the question to your own case first, while the answer can still change what you do.",
+            "bn": "তর্কে জেতার অস্ত্রও এ আয়াত নয়। মতের অমিল হলেই কেউ যদি অন্যের দিকে ফালইয়া'তূ বিশুরাকাইহিম ছুড়ে মারে, তবে ভরসা কোথায় রাখা উচিত সেই প্রশ্নকে সে খোঁচায় পরিণত করল। আল্লাহর চ্যালেঞ্জ দেওয়ার অধিকারও সে নিজের হাতে তুলে নিল। তাফসীরকারেরা আয়াতটিকে পড়েছেন দাবিদারদের নিজেদের দাবির পরীক্ষা হিসেবে। আজও এর নিরাপদ ব্যবহার সেটাই: প্রশ্নটা আগে নিজের দিকে ফেরানো, যতক্ষণ উত্তরটা আমলে কিছু বদলাতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What I Lean On Instead",
+          "bn": "আমি আসলে কিসে ভর দিই"
+        },
+        "p": [
+          {
+            "en": "Turned inward, the verse asks something uncomfortable. A believer would never call an idol a partner of Allah, yet the heart can lean on supports it never names. Lineage, a respected circle, a long record of good deeds, the standing of a teacher or a community: any of these can become what a person quietly counts on to make his end secure. None of the commentaries discusses this directly. The question still fits: do I have partners in my hope, and could I bring them forward?",
+            "bn": "নিজের দিকে ফেরালে আয়াতটি এক অস্বস্তিকর প্রশ্ন তোলে। মুমিন কখনো মূর্তিকে আল্লাহর শরীক বলবে না। তবু অন্তর এমন সব ভরসায় হেলান দিতে পারে, যাদের নাম সে কখনো মুখে আনে না। বংশ, সম্মানিত মহল, নেক আমলের লম্বা হিসাব, কোনো উস্তাদ বা জামাতের মর্যাদা: এর যেকোনোটিই হয়ে উঠতে পারে সেই জিনিস, যার ভরসায় মানুষ চুপচাপ ধরে নেয় তার শেষটা ভালো হবেই। তাফসীরগুলো সরাসরি এ নিয়ে কথা বলেনি। তবু প্রশ্নটা খাটে: আমার আশায় কি কোনো শরীক আছে, আর তাদের কি আমি হাজির করতে পারব?"
+          },
+          {
+            "en": "Each reading gives the question its own edge. If the partners are rivals beside Allah, I ask what is taking the love and fear that are His due. If they are backers of a claim, I ask whom I expect to guarantee my outcome. If they are witnesses, I ask whose good opinion of me I have mistaken for evidence before Allah. In each case the honest answer is the same: nothing besides Allah could be brought forward to make that end secure.",
+            "bn": "প্রতিটি পাঠ প্রশ্নটাকে নিজের মতো করে ধারালো করে। শরীক যদি হয় আল্লাহর পাশে দাঁড় করানো প্রতিদ্বন্দ্বী, তবে আমার জিজ্ঞাসা: যে ভালোবাসা আর ভয় তাঁর হক, তা কে নিয়ে নিচ্ছে? যদি হয় দাবির জামিনদার, তবে জিজ্ঞাসা: আমার পরিণতির জামিন আমি কাকে ভেবে বসে আছি? যদি হয় সাক্ষী, তবে জিজ্ঞাসা: কার ভালো ধারণাকে আমি আল্লাহর সামনে প্রমাণ বলে ভুল করেছি? সব ক্ষেত্রে সৎ উত্তর একটাই: সেই শেষ নিশ্চিত করতে আল্লাহ ছাড়া আর কাউকে হাজির করা যায় না।"
+          },
+          {
+            "en": "That answer is no reason for despair. The run of questions opens just after a promise Allah Himself makes in 68:34 to the righteous. Hope placed in what He has said needs no partner behind it, because it rests on His own word. The verse clears away the false supports so that the true support is left standing. To read it well is to ask, whenever confidence rises, where that confidence rests, and to move it back to Him.",
+            "bn": "এ উত্তর হতাশার কারণ নয়। প্রশ্নের সারি শুরু হয় ৬৮:৩৪-এ মুত্তাকীদের প্রতি আল্লাহর নিজের দেওয়া এক প্রতিশ্রুতির ঠিক পরে। তিনি যা বলেছেন তার উপর রাখা আশার পেছনে কোনো শরীক লাগে না, কারণ সে আশা দাঁড়িয়ে আছে তাঁরই কথার উপর। আয়াত মিথ্যা ভরসাগুলো সরিয়ে দেয়, যাতে সত্য ভরসাটাই শুধু থেকে যায়। আয়াতটি ঠিকভাবে পড়া মানে, মনে আত্মবিশ্বাস জাগলেই খুঁজে দেখা তা কিসের উপর দাঁড়িয়ে, আর তা আবার তাঁর দিকে ফিরিয়ে দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "68:43": {
     "sections": [
       {
