@@ -39691,6 +39691,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The sky that has never sagged will split and weaken on that Day; lean your heart on your Lord, not on anything that only seems permanent.",
     "lessonBn": "যে আকাশ কখনো ঝুলে পড়েনি, সেদিন তা ফেটে দুর্বল হয়ে যাবে। তাই যা শুধু চিরস্থায়ী মনে হয় তার উপর নয়, নিজের রবের উপর ভরসা রাখুন।"
+  },
+  "70:1": {
+    "reflectionEn": "The surah opens on someone asking for punishment, as if it were something he could order and wait to see. He asked because he did not believe it would come; his request was a dare. The verse answers with one word: waqi', falling, already on its way. Nothing will push it back, and its delay is not its absence. I would never dare Allah with my tongue, but do I dare Him with my habits? When I hold on to a sin because nothing has happened yet, I am reading the delay as a promise. The same mouth that can call for punishment can call for pardon. Which of the two are my days asking for?",
+    "reflectionBn": "সূরাটি শুরু হয় এমন একজনকে দিয়ে, যে শাস্তি চেয়ে বসে, যেন তা অর্ডার দিয়ে আনিয়ে দেখার জিনিস। সে চেয়েছিল কারণ সে বিশ্বাসই করত না যে তা আসবে। তার চাওয়াটা ছিল আসলে চ্যালেঞ্জ। আয়াত জবাব দেয় একটি শব্দে: ওয়াকি', যা ঘটবেই, যা পথে রওনা হয়ে গেছে। কেউ তা ফেরাতে পারবে না। দেরি হচ্ছে বলে তা নেই, এমন নয়। মুখে আমি কখনো আল্লাহকে চ্যালেঞ্জ করব না। কিন্তু আমার অভ্যাসগুলো কি করছে না? কিছু হয়নি বলে যখন কোনো গুনাহ আঁকড়ে থাকি, তখন দেরিটাকেই আমি ছাড় ধরে নিই। যে মুখ শাস্তি ডেকে আনতে পারে, সে মুখই ক্ষমাও চাইতে পারে। আমার দিনগুলো এ দুটির কোনটা চাইছে?",
+    "pointsEn": [
+      "Is there a warning I treat as far off only because it has not reached me yet?",
+      "When someone reminds me of the Hereafter, do I answer with humility, or with a joke that keeps it at arm's length?",
+      "If Allah gave me exactly what my deeds are asking for, would I be glad of it?",
+      "Have I mistaken Allah's patience with me for His approval of what I do?",
+      "What do I ask Allah for most often, and how often is pardon on that list?"
+    ],
+    "pointsBn": [
+      "এমন কোনো সতর্কবাণী কি আছে, যাকে আমি দূরের ভাবি শুধু এ কারণে যে তা এখনো আমার কাছে এসে পৌঁছায়নি?",
+      "কেউ আখিরাতের কথা মনে করিয়ে দিলে আমি কি বিনয়ের সঙ্গে শুনি, নাকি ঠাট্টা করে কথাটাকে দূরে সরিয়ে রাখি?",
+      "আমার আমল যা চাইছে, আল্লাহ যদি ঠিক তা-ই আমাকে দেন, আমি কি তাতে খুশি হব?",
+      "আল্লাহ আমাকে যে সময় দিচ্ছেন, সেটাকে কি আমি আমার কাজের প্রতি তাঁর সম্মতি বলে ভুল করছি?",
+      "আল্লাহর কাছে আমি সবচেয়ে বেশি কী চাই? সে তালিকায় ক্ষমা কতবার আসে?"
+    ],
+    "lessonEn": "Do not read Allah's delay as proof that His warning is empty; ask Him for pardon while asking can still bring mercy.",
+    "lessonBn": "আল্লাহ দেরি করছেন বলে তাঁর সতর্কবাণীকে ফাঁকা ভাববেন না। চাওয়ার সময় থাকতে থাকতেই তাঁর কাছে ক্ষমা চেয়ে নিন।"
   }
 };
 

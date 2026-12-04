@@ -11,6 +11,146 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "70:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Surah Opens on a Demand",
+          "bn": "এক দাবি দিয়ে সূরার শুরু"
+        },
+        "p": [
+          {
+            "en": "Sa'ala sa'ilun bi-'adhabin waqi': an asker asked for, or about, a punishment bound to fall. Four Arabic words open the surah, and the verb and its doer come from one root, so the line begins by echoing itself: asked, an asker. Al-Qurtubi says the surah is Makkan by agreement and counts forty-four verses; al-Baghawi and Ibn Kathir also mark it Makkan. The verse leaves the asker unnamed, and it describes the punishment with a single word, waqi', falling or bound to happen.",
+            "bn": "সাআলা সাইলুম বি-আযাবিন ওয়াকি': এক প্রার্থী এমন শাস্তি চাইল, কিংবা এমন শাস্তির কথা জানতে চাইল, যা ঘটবেই। চারটি আরবি শব্দে সূরার শুরু। ক্রিয়া আর তার কর্তা এসেছে একই ধাতু থেকে, তাই বাক্যটা যেন নিজের প্রতিধ্বনি দিয়ে শুরু হয়: চাইল, এক চাওয়ার লোক। কুরতুবী বলেন, সূরাটি সর্বসম্মতভাবে মাক্কী, আয়াত চুয়াল্লিশটি। বাগাভী ও ইবন কাসীরও একে মাক্কী বলেন। প্রশ্নকারীর নাম আয়াত বলে না। শাস্তির পরিচয়ও দেয় একটিমাত্র শব্দে: ওয়াকি', যা পড়ছে, যা ঘটবেই।"
+          },
+          {
+            "en": "The next two verses complete the sentence: the punishment is for the disbelievers, none can repel it, and it comes from Allah, Lord of the Ways of Ascent (70:2 and 70:3). Al-Muyassar reads it all as one movement: a caller among the polytheists called the punishment down on himself and his people, and it will fall on them on the Day of Resurrection without fail, with nothing to hold it back from Allah. This article stays with the first verse: who asked, what kind of asking it was, and how one letter, the ba', shifts the sense.",
+            "bn": "পরের দুই আয়াতে বাক্যটি পূর্ণ হয়: শাস্তি কাফিরদের জন্য, কেউ তা ফেরাতে পারবে না, আর তা আসবে আল্লাহর কাছ থেকে, যিনি ঊর্ধ্বারোহণের সোপানসমূহের মালিক (৭০:২ ও ৭০:৩)। মুয়াসসার পুরোটা এক টানে পড়ে। মুশরিকদের এক আহ্বানকারী নিজের ও নিজের কওমের উপর শাস্তি নামার দোয়া করেছিল। কিয়ামতের দিন সে শাস্তি তাদের উপর পড়বেই, আল্লাহর কাছ থেকে আসা সে শাস্তি ঠেকানোর কেউ নেই। এ লেখা থাকবে প্রথম আয়াতের কাছেই: কে চেয়েছিল, চাওয়াটা কেমন ছিল, আর একটিমাত্র হরফ, বা, অর্থকে কোন দিকে ঘোরায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With a Hamza or Without",
+          "bn": "হামযাসহ, নাকি হামযা ছাড়া"
+        },
+        "p": [
+          {
+            "en": "The verb is read two ways. At-Tabari reports that the general readers of Kufa and Basra read sa'ala with a hamza, in the sense of a disbeliever asking about Allah's punishment, on whom it will fall, while some readers of Madina read sala without a hamza and took it as a verb from sayl, flowing. Al-Qurtubi names the readers: Nafi' and Ibn 'Amir read sala sayilun without a hamza, and the rest with it. Al-Baghawi puts it by region: the people of Madina and Sham without the hamza, the others with it.",
+            "bn": "ক্রিয়াটি পড়া হয় দুইভাবে। তাবারী জানান, কুফা ও বসরার সাধারণ কারীরা হামযাসহ পড়েছেন সাআলা। অর্থ: কাফিরদের একজন আল্লাহর শাস্তি সম্পর্কে জিজ্ঞেস করল, তা কার উপর পড়বে। মদীনার কিছু কারী পড়েছেন হামযা ছাড়া, সালা। তাঁরা একে নিয়েছেন সায়ল, অর্থাৎ প্রবাহ থেকে আসা ক্রিয়া হিসেবে। কুরতুবী কারীদের নাম বলেন: নাফি' ও ইবন আমির পড়েছেন সালা সায়িলুন, হামযা ছাড়া। বাকিরা হামযাসহ। বাগাভী কথাটা বলেন অঞ্চল ধরে: মদীনা ও শামের লোকেরা হামযা ছাড়া, অন্যরা হামযাসহ।"
+          },
+          {
+            "en": "At-Tabari then weighs the two. The more correct of the two readings, he says, is the one with the hamza, because the authoritative readers agree on it and because the general body of early interpreters explained the verse in the hamza's sense. That is his judgement, and he gives his reasons for it. The reading without a hamza is still recorded by the commentators under its readers' names, and al-Baghawi offers a way of taking it that keeps the meaning unchanged. The sharper criticism in al-Baghawi and Ibn Kathir falls on one gloss drawn from it.",
+            "bn": "এরপর তাবারী দুই কিরাআতকে মেপে দেখেন। তাঁর মতে হামযাসহ কিরাআতই বেশি সঠিক। কারণ, প্রামাণ্য কারীরা এতে একমত, আর পূর্বসূরি মুফাসসিরদের অধিকাংশ আয়াতটি ব্যাখ্যা করেছেন হামযার অর্থেই। এ তাঁর নিজের রায়, যুক্তিসহ দেওয়া। হামযাহীন কিরাআতটিও মুফাসসিররা লিখে রেখেছেন তার কারীদের নাম ধরেই। বাগাভী তা বোঝার এমন এক পথও দেখান, যাতে অর্থ একটুও বদলায় না। বাগাভী ও ইবন কাসীরের কড়া আপত্তি পড়েছে এ কিরাআত থেকে টানা একটি ব্যাখ্যার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Valley Called Sa'il",
+          "bn": "সাইল নামের এক উপত্যকা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi gives two accounts of the reading without a hamza. On the first, introduced with 'it is said', sala is simply a dialect form of the same verb of asking: sala yasalu, like khafa yakhafu, with the hamza lightened into an alif. The meaning then does not change at all. On the second, also introduced with 'it is said', the word comes from sayl, a flowing, and as-sayil is one of the valleys of Jahannam; he says this is narrated from 'Abd ar-Rahman ibn Zayd ibn Aslam. Of the two, he says, the first is sounder.",
+            "bn": "হামযাহীন কিরাআতের দুই রকম ব্যাখ্যা দেন বাগাভী। প্রথমটি তিনি আনেন 'বলা হয়' দিয়ে: সালা একই জিজ্ঞাসার ক্রিয়ার আঞ্চলিক রূপ মাত্র। খাফা ইয়াখাফু যেমন, সালা ইয়াসালুও তেমন। হামযা হালকা হয়ে আলিফ হয়ে গেছে। তাহলে অর্থ একটুও বদলায় না। দ্বিতীয়টিও আসে 'বলা হয়' দিয়ে: শব্দটি এসেছে সায়ল, অর্থাৎ প্রবাহ থেকে, আর আস-সায়িল জাহান্নামের উপত্যকাগুলোর একটি। তিনি বলেন, এটি বর্ণিত হয়েছে আবদুর রহমান ইবন যায়দ ইবন আসলাম থেকে। দুটির মধ্যে প্রথমটিই বেশি সঠিক, বাগাভীর মত এটাই।"
+          },
+          {
+            "en": "At-Tabari gives the valley gloss as the view of those who read without a hamza, and his report from Ibn Zayd carries a hedge of its own: some of the people of knowledge said it is a valley in Jahannam called Sa'il. Ibn Kathir reports it from Ibn Zayd and others as a valley in Jahannam that will flow with punishment on the Day of Resurrection, and he judges it plainly: this view is weak and far from what is meant, and the correct one is the first, because the context points to it. Those are their weighings, each in his own words.",
+            "bn": "তাবারী উপত্যকার ব্যাখ্যাটি দেন হামযা ছাড়া যাঁরা পড়েছেন তাঁদের মত হিসেবে। ইবন যায়দ থেকে তাঁর বর্ণনাতেই একটা সাবধানতা আছে: কিছু আলেম বলেছেন, এটি জাহান্নামের এক উপত্যকা, যার নাম সাইল। ইবন কাসীর কথাটি আনেন ইবন যায়দ ও অন্যদের সূত্রে: জাহান্নামের এক উপত্যকা, কিয়ামতের দিন যা শাস্তি নিয়ে বয়ে যাবে। তারপর তিনি সোজা রায় দেন: এ মত দুর্বল, উদ্দিষ্ট অর্থ থেকে অনেক দূরে। সঠিক হলো প্রথমটি, কারণ প্রসঙ্গ সেদিকেই ইঙ্গিত করে। এ মূল্যায়ন তাঁদের, প্রত্যেকের নিজের ভাষায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Work of One Letter",
+          "bn": "একটি হরফের ভার"
+        },
+        "p": [
+          {
+            "en": "With the hamza, sa'ala means to ask, and the question is what the ba' before 'adhab is doing. Ma'arif al-Qur'an sets out the general usage: the verb followed by 'an means to enquire about something, and followed by bi it means to request, as here. Al-Qurtubi allows two readings of the letter: the ba' may be extra, or it may carry the sense of 'an, about. On the first, asking means calling: a caller called down a punishment, which he reports from Ibn 'Abbas and others, in the way Arabic speaks of calling down ruin or punishment on someone.",
+            "bn": "হামযাসহ পড়লে সাআলা মানে চাওয়া বা জিজ্ঞেস করা। তখন প্রশ্ন দাঁড়ায়, আযাব শব্দের আগের বা হরফটি এখানে কী করছে। মাআরিফুল কুরআন সাধারণ ব্যবহারটা বুঝিয়ে দেয়: ক্রিয়ার পরে আন এলে অর্থ কোনো বিষয়ে জানতে চাওয়া, আর বি এলে অর্থ কিছু চেয়ে নেওয়া, যেমনটা এখানে। কুরতুবী হরফটির দুই রকম পাঠ মেনে নেন। বা অতিরিক্ত হতে পারে, আবার আন, অর্থাৎ 'সম্পর্কে' অর্থেও হতে পারে। প্রথম পাঠে চাওয়া মানে ডাকা: এক আহ্বানকারী শাস্তি ডেকে আনল। এ ব্যাখ্যা তিনি আনেন ইবন আব্বাস (রাঃ) ও অন্যদের থেকে। আরবিতে যেমন বলা হয়, অমুকে অমুকের উপর সর্বনাশ বা শাস্তির বদদোয়া করল।"
+          },
+          {
+            "en": "Al-Qurtubi adds a second way of putting it: a seeker sought a punishment for the disbelievers, and it will fall on them without fail on the Day of Resurrection. On this view the ba' adds emphasis and nothing more, like the ba' in tanbutu bi-d-duhn, it grows with oil (23:20), and in huzzi ilayki bi-jidh'i n-nakhla, shake towards you the trunk of the palm (19:25). The sentence then reads, in effect, an asker asked for a punishment bound to fall. The letter is there, but the meaning would stand without it.",
+            "bn": "কুরতুবী কথাটা আরেকভাবেও বলেন: এক প্রার্থী কাফিরদের জন্য শাস্তি চাইল, আর কিয়ামতের দিন তা তাদের উপর পড়বেই। এ পাঠে বা হরফটি শুধু জোর বাড়ায়, এর বেশি কিছু নয়। তানবুতু বিদ-দুহন, তেল নিয়ে গজায় (২৩:২০), আর হুযযী ইলাইকি বিজিযইন নাখলাহ, খেজুর গাছের কাণ্ড ধরে তোমার দিকে নাড়া দাও (১৯:২৫), এ দুই জায়গার বা যেমন। তখন বাক্যের অর্থ দাঁড়ায়: এক প্রার্থী এমন শাস্তি চাইল, যা ঘটবেই। হরফটি আছে ঠিকই, কিন্তু তা বাদ দিলেও অর্থ টিকে থাকে।"
+          },
+          {
+            "en": "Al-Baghawi reports that the scholars differed over this ba', and gives the view that it means 'an, about, as in fas'al bihi khabira, so ask about it one who is well informed (25:59). The meaning of the verse on that view is: an asker asked about a punishment that will descend and come to pass, on whom it will fall and for whom it is meant. So the same four words can describe a man demanding a punishment or a man enquiring about one, and the commentators keep both in view.",
+            "bn": "বাগাভী জানান, এই বা নিয়ে আলেমদের মধ্যে মতভেদ হয়েছে। তিনি যে মতটি আনেন, তাতে বা মানে আন, 'সম্পর্কে'। যেমন ফাসআল বিহী খাবীরা, তাঁর সম্পর্কে যে ভালো জানে তাকে জিজ্ঞেস করো (২৫:৫৯)। এ মতে আয়াতের অর্থ: এক প্রশ্নকারী জানতে চাইল এমন এক শাস্তির কথা, যা নেমে আসবে, ঘটবেই। কার উপর পড়বে, কার জন্য তা রাখা। ফলে একই চারটি শব্দ বর্ণনা করতে পারে এমন লোককে, যে শাস্তি দাবি করছে, আবার এমন লোককেও, যে শাস্তির খবর জানতে চাইছে। মুফাসসিররা দুটি অর্থই সামনে রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hastening What Will Come",
+          "bn": "যা আসবেই, তার জন্য তাড়া"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the letter a third way. The verb, he says, carries an implied meaning which the ba' signals, as though the verse said: an asker sought to hasten a punishment that will fall. He compares wa-yasta'jilunaka bi-l-'adhabi wa-lan yukhlifa Allahu wa'dah: they ask you to hasten the punishment, and Allah will never fail His promise (22:47). The point of the comparison, in his words, is that His punishment will fall without fail. On this reading the asking is impatience with a warning: let it come now, if it is coming at all.",
+            "bn": "ইবন কাসীর হরফটিকে পড়েন তৃতীয় এক ভাবে। তাঁর মতে ক্রিয়াটির ভেতরে একটা উহ্য অর্থ আছে, আর বা হরফটিই তার ইঙ্গিত দেয়। যেন আয়াত বলছে: এক প্রার্থী তাড়াতাড়ি আনতে চাইল এমন শাস্তি, যা ঘটবেই। তিনি তুলনা টানেন এ আয়াতের সঙ্গে: ওয়া ইয়াসতা'জিলূনাকা বিল-আযাবি ওয়া লাই ইউখলিফাল্লাহু ওয়া'দাহ, তারা তোমার কাছে শাস্তি তাড়াতাড়ি চায়, আর আল্লাহ কখনো তাঁর ওয়াদা ভঙ্গ করেন না (২২:৪৭)। তাঁর কথায় তুলনার মূল কথা এই: তাঁর শাস্তি ঘটবেই, এড়ানোর উপায় নেই। এ পাঠে চাওয়াটা হলো সতর্কবাণীর প্রতি অধৈর্য: আসার হলে এখনই আসুক।"
+          },
+          {
+            "en": "As-Sa'di reads the request the same way and names its spirit. Allah opens the surah, he says, by exposing the ignorance of the obstinate and their hastening of His punishment, done in mockery, in obstinacy and as a challenge. Sa'ala sa'ilun means for him that a caller called and a seeker of a verdict sought it. Al-Muyassar, as noted, has a polytheist calling it down on himself and his people. None of the three treats the request as a sincere prayer: it was a demand, made to mock and to challenge.",
+            "bn": "সা'দীও চাওয়াটাকে এভাবেই পড়েন, আর তার পেছনের মনটাও চিনিয়ে দেন। তাঁর মতে আল্লাহ সূরাটি শুরু করেছেন হঠকারীদের অজ্ঞতা খুলে দেখিয়ে। তারা আল্লাহর শাস্তি তাড়াতাড়ি চাইত ঠাট্টা করে, জেদ করে, আর অক্ষম প্রমাণ করার চ্যালেঞ্জ ছুড়ে। তাঁর কাছে সাআলা সাইলুন মানে, এক আহ্বানকারী ডাকল, এক ফয়সালা-প্রার্থী ফয়সালা চাইল। মুয়াসসারে, আগেই বলা হয়েছে, এক মুশরিক নিজের ও নিজের কওমের উপর তা ডেকে আনে। তিনজনের কেউই এ চাওয়াকে আন্তরিক দোয়া মনে করেন না। এ ছিল ঠাট্টা আর চ্যালেঞ্জের দাবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the First Interpreters Said",
+          "bn": "প্রথম যুগের মুফাসসিরদের কথা"
+        },
+        "p": [
+          {
+            "en": "The early reports at-Tabari gathers show the same division. Ibn 'Abbas, through the route Ibn Kathir names as al-'Awfi's, said: that is the disbelievers' asking about Allah's punishment, and it will fall. Mujahid, through Ibn Abi Najih, said that sa'ala sa'ilun means a caller called, and bi-'adhabin waqi' means it will fall in the Hereafter, and he added: that is their saying, O Allah, if this is the truth from You, rain down stones on us from the sky (8:32). In a second route, through Layth, at-Tabari again has Mujahid tie the verse to that prayer.",
+            "bn": "তাবারী প্রথম যুগের যেসব বর্ণনা জড়ো করেছেন, তাতেও একই বিভাজন। ইবন আব্বাস (রাঃ), যে সূত্রকে ইবন কাসীর আওফীর সূত্র বলেন, তাতে বলেছেন: এ হলো আল্লাহর শাস্তি সম্পর্কে কাফিরদের প্রশ্ন, আর সে শাস্তি ঘটবেই। ইবন আবী নাজীহের সূত্রে মুজাহিদ বলেছেন, সাআলা সাইলুন মানে এক আহ্বানকারী ডাকল, আর বি-আযাবিন ওয়াকি' মানে তা আখিরাতে ঘটবে। সঙ্গে যোগ করেছেন: এ তাদের সেই কথা, হে আল্লাহ, এটা যদি তোমার পক্ষ থেকে সত্য হয়, তবে আকাশ থেকে আমাদের উপর পাথর বর্ষণ করো (৮:৩২)। লায়সের মাধ্যমে আরেক সূত্রেও তাবারী মুজাহিদকে দিয়ে আয়াতটিকে সেই দোয়ার সঙ্গেই জোড়েন।"
+          },
+          {
+            "en": "Qatada appears twice in at-Tabari, once on each side. Through Sa'id: peoples asked for Allah's punishment, so Allah made clear on whom it falls, on the disbelievers. Through Ma'mar: he asked about a punishment that will fall, and Allah answered, for the disbelievers, none can repel it. At-Tabari himself glosses the hamza reading as asking about, on whom it falls, yet he lists Mujahid's caller among those who read the verse as he does. For him the line that matters runs between the hamza and the valley. Between asking for and asking about, the commentaries keep both, and so does this article.",
+            "bn": "তাবারীতে কাতাদা আসেন দুবার, দুই দিকে একবার করে। সাঈদের সূত্রে: কিছু সম্প্রদায় আল্লাহর শাস্তি চেয়েছিল, তখন আল্লাহ স্পষ্ট করে দিলেন তা কার উপর পড়বে, কাফিরদের উপর। মা'মারের সূত্রে: সে এমন শাস্তি সম্পর্কে জিজ্ঞেস করল যা ঘটবেই, আর আল্লাহ জবাব দিলেন, কাফিরদের জন্য, কেউ তা ফেরাতে পারবে না। তাবারী নিজে হামযাসহ কিরাআতের অর্থ করেন জিজ্ঞেস করা, শাস্তি কার উপর পড়বে। তবু মুজাহিদের আহ্বানকারীকেও তিনি রাখেন নিজের মতের লোকদের তালিকায়। তাঁর কাছে আসল সীমারেখা হামযা আর উপত্যকার মাঝে। চেয়ে নেওয়া আর জানতে চাওয়া, দুই অর্থই মুফাসসিররা রেখে দেন, এ লেখাও রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Man Ibn 'Abbas Named",
+          "bn": "ইবন আব্বাস (রাঃ) যার নাম বলেন"
+        },
+        "p": [
+          {
+            "en": "One report names the asker. Ibn Kathir quotes an-Nasa'i with his full chain, through al-A'mash and al-Minhal ibn 'Amr to Sa'id ibn Jubayr, from Ibn 'Abbas, on this verse: an-Nadr ibn al-Harith ibn Kalada. These are Ibn 'Abbas's words, not words of the Prophet ﷺ. No fetched source grades the report, and it could not be checked here on a hadith page, so it stands as Ibn Kathir's citation. Ma'arif al-Qur'an also says that an-Nasa'i transmits it from Ibn 'Abbas, and links an-Nadr to the prayer of 8:32.",
+            "bn": "একটি বর্ণনায় প্রশ্নকারীর নাম আছে। ইবন কাসীর নাসাঈ থেকে পূর্ণ সনদসহ উদ্ধৃত করেন, আ'মাশ ও মিনহাল ইবন আমর হয়ে সাঈদ ইবন জুবায়র পর্যন্ত, তিনি ইবন আব্বাস (রাঃ) থেকে, এ আয়াত প্রসঙ্গে: নাদর ইবনুল হারিস ইবন কালাদা। কথাটি ইবন আব্বাস (রাঃ)-এর, নবী ﷺ-এর বাণী নয়। যেসব উৎস দেখা হয়েছে তার কোনোটিই বর্ণনাটির মান যাচাই করে রায় দেয়নি। কোনো হাদীস-পাতায় মিলিয়ে দেখাও এখানে সম্ভব হয়নি। তাই এটি থাকছে ইবন কাসীরের উদ্ধৃতি হিসেবেই। মাআরিফুল কুরআনও বলে, নাসাঈ এটি ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেছেন, আর নাদরকে জুড়ে দেয় ৮:৩২-এর সেই দোয়ার সঙ্গে।"
+          },
+          {
+            "en": "Ma'arif adds that an-Nadr was killed by the Muslims at Badr, a detail it gives on the authority of Mazhari citing the narration of Ibn Abi Hatim. That is Ma'arif's report through Mazhari; none of the other commentaries fetched here mentions it. Mujahid's comment ties the verse to the same prayer of 8:32 without naming anyone. None of the tafsirs attaches a graded saying of the Prophet ﷺ to this verse, so there is no hadith to quote here. What the sources give is a Companion's identification and a Successor's link to another verse.",
+            "bn": "মাআরিফ আরও বলে, বদরের যুদ্ধে নাদর মুসলমানদের হাতে নিহত হয়। এ তথ্য সে দেয় মাযহারীর বরাতে, আর মাযহারী উদ্ধৃত করেন ইবন আবী হাতিমের বর্ণনা। এটা মাযহারীর মাধ্যমে মাআরিফের বর্ণনা। এখানে দেখা অন্য কোনো তাফসীরে এর উল্লেখ নেই। মুজাহিদের মন্তব্যও আয়াতটিকে ৮:৩২-এর সেই দোয়ার সঙ্গে জোড়ে, তবে কারও নাম বলে না। কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো মান-নির্ধারিত বাণী জুড়ে দেয়নি, তাই এখানে উদ্ধৃত করার মতো হাদীস নেই। উৎসগুলো যা দেয় তা হলো একজন সাহাবীর শনাক্তকরণ, আর একজন তাবেয়ীর অন্য এক আয়াতের সঙ্গে যোগসূত্র।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes one man who demanded the punishment, and the deniers of Makka who mocked with him, as the text and its commentators describe them. It licenses nothing against any living person or community: no one alive today is named in it, and no one may be read into it. Its warning faces the reader instead. Anyone can catch the same tone in himself, the joke about the Fire or the shrug at the Day of Judgement, and that is where the verse is meant to land.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে একজন মানুষকে, যে শাস্তি দাবি করেছিল, আর তার সঙ্গে ঠাট্টায় শরিক মক্কার অস্বীকারকারীদের, ঠিক যেভাবে আয়াত আর তার মুফাসসিররা তাদের বর্ণনা করেন। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। আজ বেঁচে আছে এমন কারও নাম এতে নেই, কাউকে এর ভেতরে ঢুকিয়ে পড়ারও সুযোগ নেই। এর সতর্কবাণী বরং পাঠকের দিকে ফেরানো। জাহান্নাম নিয়ে ঠাট্টা, হিসাবের দিনের কথায় কাঁধ ঝাঁকানো, এই একই সুর যে কেউ নিজের মধ্যে খুঁজে পেতে পারে। আয়াতের আঘাত পড়ার জায়গা সেটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certain Before It Arrives",
+          "bn": "আসার আগেই সুনিশ্চিত"
+        },
+        "p": [
+          {
+            "en": "The verse's last word is what stays. Waqi' is a participle: falling, happening, already in motion. At-Tabari, reading on into 70:2, explains it as a punishment binding on the disbelievers on the Day of Resurrection and falling on them. Ibn Kathir's English abridgement relays from Ibn 'Abbas that waqi' means coming. Mujahid and al-Muyassar place it in the Hereafter; Ma'arif says it is inevitable and will come in this world or in the Hereafter or in both. The mockers asked as though it were uncertain, and the answer is a word that cannot be.",
+            "bn": "আয়াতের শেষ শব্দটিই মনে গেঁথে থাকে। ওয়াকি' মানে যা পড়ছে, যা ঘটছে, যা চলতে শুরু করেছে। তাবারী ৭০:২ পর্যন্ত টেনে পড়ে এর ব্যাখ্যা দেন এভাবে: কিয়ামতের দিন কাফিরদের জন্য অবধারিত শাস্তি, যা তাদের উপর পড়বেই। ইবন কাসীরের ইংরেজি সংক্ষেপ ইবন আব্বাস (রাঃ) থেকে জানায়, ওয়াকি' মানে আসন্ন, যা আসছে। মুজাহিদ ও মুয়াসসার একে রাখেন আখিরাতে। মাআরিফ বলে, এ শাস্তি অনিবার্য, আসবে দুনিয়ায় বা আখিরাতে বা দুই জায়গাতেই। ঠাট্টাকারীরা এমনভাবে চেয়েছিল যেন ব্যাপারটা অনিশ্চিত। জবাব এল এমন এক শব্দে, যাতে অনিশ্চয়তার জায়গাই নেই।"
+          },
+          {
+            "en": "The surah then turns to the Prophet ﷺ and tells him to be patient with a beautiful patience, because they see the Day as far and Allah sees it near (70:5, 70:6 and 70:7); that passage deserves its own reading. For the reader of 70:1, the lesson lies in the shape of the request. A man used the language of asking to call down ruin and to dare. The same verb is open to a believer for the opposite purpose. What a person asks for shows what he believes is coming, and the hours still open are the time to ask for pardon.",
+            "bn": "এরপর সূরা নবী ﷺ-এর দিকে ফেরে, তাঁকে সুন্দর ধৈর্য ধরতে বলে। কারণ তারা দিনটিকে দূরে দেখে, আর আল্লাহ দেখেন কাছে (৭০:৫, ৭০:৬ ও ৭০:৭)। সে অংশ আলাদা করে পড়ার দাবি রাখে। ৭০:১-এর পাঠকের জন্য শিক্ষাটা লুকিয়ে আছে চাওয়ার ধরনে। একজন মানুষ চাওয়ার ভাষা ব্যবহার করেছিল সর্বনাশ ডেকে আনতে, চ্যালেঞ্জ ছুড়তে। একই ক্রিয়া মুমিনের জন্য খোলা আছে ঠিক উল্টো কাজে। মানুষ যা চায়, তা থেকেই বোঝা যায় সে কী আসছে বলে বিশ্বাস করে। যে সময়টুকু এখনো হাতে আছে, ক্ষমা চাওয়ার সময় সেটাই।"
+          }
+        ]
+      }
+    ]
+  },
   "70:4": {
     "sections": [
       {
