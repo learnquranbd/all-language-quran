@@ -43221,6 +43221,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave wrongdoing while you are still safe, and keep this verse's question for your own record, never as a verdict on others who suffer.",
     "lessonBn": "নিরাপদ থাকতে থাকতেই অন্যায় ছেড়ে দিন। এ আয়াতের প্রশ্নটা নিজের আমলের হিসাবের জন্য রাখুন, বিপদে পড়া অন্যদের উপর রায় দেওয়ার জন্য কখনো নয়।"
+  },
+  "6:52": {
+    "reflectionEn": "The verse names these people by what they do, not by what they own. They call upon their Lord at the start of the day and at its close, and what they want is His face. Nothing else is said about them: not their clothes, their families or their standing. Then it settles a question of accounts. Their reckoning does not fall on you, and yours does not fall on them, so there is no ground for sending them away, and doing it would be a wrong. The command is addressed to the Prophet ﷺ, and through him it reaches anyone who decides who sits near and who waits outside. Whom do I make room for first, and by what measure?",
+    "reflectionBn": "আয়াতটি এই মানুষদের চিনিয়ে দেয় তাদের কাজ দিয়ে, তাদের সম্পদ দিয়ে নয়। দিনের শুরুতে আর দিনের শেষে তারা নিজেদের রবকে ডাকে, আর তাদের চাওয়া কেবল তাঁর সন্তুষ্টি। তাদের পোশাক, বংশ বা সমাজে অবস্থান নিয়ে আয়াত একটি কথাও বলে না। এরপর হিসাবের প্রশ্নটা মিটিয়ে দেয়। তাদের হিসাব আপনার ঘাড়ে নেই, আপনার হিসাবও তাদের ঘাড়ে নেই। তাহলে তাদের সরিয়ে দেওয়ার কোনো ভিত্তিই থাকে না, আর সরিয়ে দিলে সেটা হবে জুলুম। আদেশটা নবী ﷺ-কে দেওয়া। তবে তাঁর মাধ্যমে তা পৌঁছে যায় এমন প্রত্যেকের কাছে, যে ঠিক করে কে কাছে বসবে আর কে বাইরে অপেক্ষা করবে। আমি কাকে আগে জায়গা দিই, আর কোন মাপকাঠিতে?",
+    "pointsEn": [
+      "When I choose whom to sit beside, notice or answer first, which weighs more with me: what a person owns, or how they stand with their Lord?",
+      "Is there someone I keep at a quiet distance because being seen with them would cost me something?",
+      "Do my mornings and evenings hold a moment set aside for calling on Allah, or only the day's business?",
+      "Have I tried to settle another person's account with Allah, when that reckoning was never mine to hold?",
+      "Who is one person I have been overlooking whom I could welcome this week, plainly and warmly?"
+    ],
+    "pointsBn": [
+      "কার পাশে বসব, কাকে আগে খেয়াল করব বা কার কথার জবাব আগে দেব, সেটা ঠিক করার সময় আমার কাছে কোনটা ভারী হয়: মানুষটার কী আছে, নাকি রবের কাছে তার অবস্থান কেমন?",
+      "এমন কেউ কি আছে, যাকে আমি চুপচাপ দূরে সরিয়ে রাখি, কারণ তার সঙ্গে দেখা গেলে আমার কিছু খোয়া যাবে?",
+      "আমার সকাল আর সন্ধ্যায় কি আল্লাহকে ডাকার জন্য আলাদা করে রাখা কোনো সময় আছে, নাকি সবটুকুই দিনের কাজে চলে যায়?",
+      "আল্লাহর কাছে অন্যের যে হিসাব, তা কি আমি নিজেই মিটিয়ে ফেলতে চেয়েছি, অথচ সে হিসাব কখনো আমার হাতে ছিল না?",
+      "যাকে আমি এতদিন উপেক্ষা করে এসেছি, এমন একজন কে, যাকে এ সপ্তাহে সোজাসুজি আর আন্তরিকভাবে কাছে ডেকে নিতে পারি?"
+    ],
+    "lessonEn": "Weigh people by their sincerity before Allah, not by wealth or standing, and never push the humble believer away to win the favour of the powerful.",
+    "lessonBn": "মানুষকে মাপুন আল্লাহর প্রতি তার আন্তরিকতা দিয়ে, সম্পদ বা পদমর্যাদা দিয়ে নয়। আর ক্ষমতাবানের মন পেতে কখনো বিনয়ী মুমিনকে দূরে ঠেলে দেবেন না।"
   }
 };
 

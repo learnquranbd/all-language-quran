@@ -3831,6 +3831,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Men Sitting Close",
+          "bn": "কাছে বসা ছয়জন"
+        },
+        "p": [
+          {
+            "en": "The preceding verse tells the Prophet ﷺ to warn, by the Quran, those who fear being gathered before their Lord. This verse turns to people of that kind and forbids him to send them away. The verb tatrud means to drive someone off. Al-Muyassar glosses it as keeping the weak among the Muslims away from his sittings. As-Sa'di reads it as sending away the people of worship and sincerity out of a wish to sit with others instead.",
+            "bn": "আগের আয়াতে নবী ﷺ-কে বলা হয়েছিল, যারা রবের সামনে একত্রিত হওয়ার ভয় রাখে, কুরআন দিয়ে তাদের সতর্ক করতে। এ আয়াত সেই ধরনের মানুষদের দিকেই ফেরে, আর তাদের সরিয়ে দিতে তাঁকে নিষেধ করে। তাতরুদ ক্রিয়ার অর্থ কাউকে তাড়িয়ে দেওয়া। মুয়াসসার এর ব্যাখ্যা দেয় এভাবে: দুর্বল মুসলমানদের তাঁর মজলিস থেকে দূরে রাখা। সা'দীর পাঠে এর মানে, অন্যদের সঙ্গে বসার আগ্রহে ইবাদতগুজার ও মুখলিস মানুষদের সরিয়ে দেওয়া।"
+          },
+          {
+            "en": "Muslim (2413; our translation) gives the occasion from Sa'd ibn Abi Waqqas (RA): We were six with the Prophet ﷺ, and the idolaters said to the Prophet ﷺ: Drive these away, so that they do not grow bold against us. He said: There was I, Ibn Mas'ud, a man of Hudhayl, Bilal, and two men I am not naming. Then there fell into the heart of the Messenger of Allah ﷺ what Allah willed should fall, and he spoke within himself, and Allah, Mighty and Majestic, revealed: And do not drive away those who call upon their Lord morning and evening, seeking His face.",
+            "bn": "আয়াত নাযিলের প্রেক্ষাপট মুসলিম (২৪১৩) বর্ণনা করেছেন সা'দ ইবন আবী ওয়াক্কাস (রাঃ) থেকে: নবী ﷺ-এর সঙ্গে আমরা ছিলাম ৬ জন। মুশরিকরা নবী ﷺ-কে বলল, এদের তাড়িয়ে দাও, যাতে এরা আমাদের উপর সাহস দেখাতে না পারে। তিনি বলেন, সেখানে ছিলাম আমি, ইবন মাসঊদ, হুযাইল গোত্রের এক ব্যক্তি, বিলাল আর আরও দুজন, যাদের নাম আমি বলছি না। তখন আল্লাহর রাসূল ﷺ-এর মনে আল্লাহ যা চাইলেন তা-ই উদয় হলো, আর তিনি মনে মনে কিছু ভাবলেন। তখন মহান আল্লাহ নাযিল করলেন: যারা সকাল-সন্ধ্যা নিজেদের রবকে ডাকে, তাঁর সন্তুষ্টি চেয়ে, তাদের তাড়িয়ে দিও না।"
+          },
+          {
+            "en": "Muslim's shorter wording through the same line says only that the verse came down concerning six, Sa'd and Ibn Mas'ud among them, and that the idolaters complained that he drew these men near. At-Tabari carries Sa'd's report with one more detail: the six used to hurry to the Prophet ﷺ, sit close and listen, and Quraysh said he kept these near and left them out. Ibn Kathir notes that al-Hakim and Ibn Hibban also recorded it.",
+            "bn": "একই সূত্রে মুসলিমের ছোট বর্ণনায় শুধু এটুকু আছে: আয়াতটি ৬ জনকে নিয়ে নাযিল হয়, সা'দ আর ইবন মাসঊদ তাদের মধ্যে ছিলেন। মুশরিকদের আপত্তি ছিল, তিনি এদের কাছে টেনে নেন। তাবারী সা'দের বর্ণনাটি এনেছেন আরেকটি খুঁটিনাটিসহ। ওই ৬ জন তাড়াতাড়ি নবী ﷺ-এর কাছে পৌঁছে যেতেন, কাছ ঘেঁষে বসতেন আর তাঁর কথা শুনতেন। কুরাইশ বলত, ইনি আমাদের বাদ দিয়ে এদের কাছে টানেন। ইবন কাসীর জানান, হাকিম ও ইবন হিব্বানও এটি বর্ণনা করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Reports, Held Loosely",
+          "bn": "অন্যান্য বর্ণনা, সাবধানে"
+        },
+        "p": [
+          {
+            "en": "The commentators carry further accounts, and they need care. Ahmad and at-Tabari relay through one Kurdus a report from Ibn Mas'ud about Quraysh notables passing by while Suhayb, 'Ammar, Bilal and Khabbab sat with the Prophet ﷺ, and objecting to their company; Ibn Kathir cites it without a grading. At-Tabari also lists short reports on the same theme from Qatada, Ibn Zayd and Mujahid, who names Bilal and Ibn Umm 'Abd, and al-Baghawi adds one from al-Kalbi. They are mentioned, not built on.",
+            "bn": "তাফসীরকারেরা আরও কিছু বর্ণনা এনেছেন, সেগুলো সাবধানে নিতে হয়। আহমাদ ও তাবারী কুরদূস নামের এক বর্ণনাকারীর সূত্রে ইবন মাসঊদ থেকে একটি বর্ণনা এনেছেন। তাতে আছে, সুহাইব, আম্মার, বিলাল আর খাব্বাব নবী ﷺ-এর কাছে বসে ছিলেন, এমন সময় কুরাইশের কয়েকজন নেতা পাশ দিয়ে যেতে যেতে তাঁদের সঙ্গ নিয়ে আপত্তি তোলে। ইবন কাসীর এটি এনেছেন কোনো মান উল্লেখ না করে। তাবারী একই বিষয়ে কাতাদা, ইবন যাইদ ও মুজাহিদের ছোট ছোট বর্ণনাও তালিকায় রেখেছেন। মুজাহিদ নাম নেন বিলাল আর ইবন উম্মি আবদের। বাগাভী যোগ করেছেন কালবীর একটি বর্ণনা। এগুলো শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না।"
+          },
+          {
+            "en": "A longer report from Khabbab ibn al-Aratt, which at-Tabari records and al-Qurtubi relays from Ibn Majah, has two chiefs, al-Aqra' ibn Habis and 'Uyayna ibn Hisn, asking for a sitting of their own apart from the poor believers. Al-Baghawi gives it in the names of Salman and Khabbab. Ibn Kathir calls it gharib and gives his reason: the verse is Makkan, and those two men accepted Islam only long after the Hijra. A report in at-Tabari through 'Ikrimah, which Ma'arif al-Qur'an follows, has 'Umar (RA) advising that the request be tried and later apologising; it too is only mentioned.",
+            "bn": "খাব্বাব ইবনুল আরাত থেকে একটি দীর্ঘ বর্ণনা আছে, যা তাবারী এনেছেন আর কুরতুবী ইবন মাজাহ থেকে উদ্ধৃত করেছেন। তাতে দুই সর্দার, আকরা ইবন হাবিস ও উয়াইনা ইবন হিসন, গরিব মুমিনদের থেকে আলাদা নিজেদের জন্য একটি বৈঠক চেয়েছিল। বাগাভী বর্ণনাটি এনেছেন সালমান ও খাব্বাবের নামে। ইবন কাসীর একে গরীব বলেছেন, কারণও জানিয়েছেন। আয়াতটি মক্কী, অথচ ওই দুজন ইসলাম গ্রহণ করেছেন হিজরতের অনেক পরে। তাবারীতে ইকরিমার সূত্রে আরেকটি বর্ণনা আছে, যা মাআরিফুল কুরআনও অনুসরণ করেছে। তাতে উমর (রাঃ) অনুরোধটা পরখ করে দেখার পরামর্শ দেন, পরে ক্ষমা চান। এটিও শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling at Both Ends of Day",
+          "bn": "দিনের দুই প্রান্তে ডাকা"
+        },
+        "p": [
+          {
+            "en": "What is the calling, yad'una rabbahum, that marks these people? At-Tabari sets out the sides. Some said the obligatory prayers: Ibn 'Abbas, the prescribed prayers; Ibrahim, the five obligatory prayers; Mujahid in one line and Qatada, the morning and the afternoon prayer. Al-Baghawi gives Ibn 'Abbas the morning and afternoon prayer, with a second report from him naming all five. Ibn Kathir names Sa'id ibn al-Musayyib, Mujahid, al-Hasan and Qatada for the prescribed prayers.",
+            "bn": "ইয়াদ'ঊনা রাব্বাহুম, রবকে ডাকা, যা এই মানুষদের চিহ্ন, সেটা আসলে কী? তাবারী মতগুলো সাজিয়ে দেন। কেউ বলেছেন, ফরয নামায। ইবন আব্বাসের মতে নির্ধারিত নামাযগুলো, ইবরাহীমের মতে পাঁচ ওয়াক্ত ফরয নামায। মুজাহিদ একটি সূত্রে আর কাতাদা বলেছেন, ফজর ও আসর। বাগাভী ইবন আব্বাস থেকে ফজর ও আসরের কথা এনেছেন, আবার তাঁর থেকে আরেক বর্ণনায় পাঁচ ওয়াক্তের কথাও আছে। ইবন কাসীর নির্ধারিত নামাযের মতের পক্ষে নাম নেন সাঈদ ইবনুল মুসাইয়িব, মুজাহিদ, হাসান ও কাতাদার।"
+          },
+          {
+            "en": "Others in at-Tabari's list took it otherwise. Ibrahim, in another report, said they were the people of remembrance, and do not drive them away from the remembrance. A report from one Abu Ja'far, on the matching words in 18:28, said the Prophet ﷺ used to teach them the Quran. Ad-Dahhak said yad'una means they worship. As-Sa'di joins two senses: the call of worship, in remembrance and prayer, and the call of asking. At-Tabari also records, from Ibn 'Abbas, that the notables asked only for the poor to pray behind them in the rows.",
+            "bn": "তাবারীর তালিকায় অন্যরা ভিন্নভাবে বুঝেছেন। ইবরাহীম আরেক বর্ণনায় বলেছেন, এরা জিকিরওয়ালা মানুষ, তাদের জিকির থেকে সরিয়ে দিও না। ১৮:২৮ আয়াতের একই শব্দ নিয়ে আবু জা'ফর নামের একজনের বর্ণনায় আছে, নবী ﷺ তাদের কুরআন শেখাতেন। দাহহাক বলেছেন, ইয়াদ'ঊনা মানে তারা ইবাদত করে। সা'দী দুটি অর্থ একসঙ্গে ধরেন। একটি ইবাদতের ডাক, জিকির আর নামাযে। অন্যটি চাওয়ার ডাক, অর্থাৎ দোয়া। তাবারী ইবন আব্বাস থেকে এটাও এনেছেন যে, নেতারা কেবল চেয়েছিল গরিবরা নামাযে তাদের পেছনের কাতারে দাঁড়াক।"
+          },
+          {
+            "en": "At-Tabari's own judgement declines to narrow it. Calling on Allah can be remembering and praising Him in words, and it can be the work of the limbs, the obligatory acts and the voluntary ones. These men may have combined all of it, he says, since Allah has called worship a call in 40:60. So no reading is sounder than describing them as Allah described them, without singling out one part.",
+            "bn": "তাবারীর নিজের রায় অর্থটা সংকুচিত করতে রাজি নয়। আল্লাহকে ডাকা হতে পারে মুখের কথায় তাঁর জিকির ও প্রশংসা দিয়ে। আবার হতে পারে অঙ্গপ্রত্যঙ্গের আমল দিয়ে, ফরয আর নফল দুটোই। তিনি বলেন, এই মানুষেরা হয়তো সবগুলোই একসঙ্গে করতেন, কারণ ৪০:৬০ আয়াতে আল্লাহ ইবাদতকেই ডাকা বলেছেন। তাই আল্লাহ তাদের যেভাবে বর্ণনা করেছেন, সেভাবেই বর্ণনা করার চেয়ে সঠিক কোনো মত নেই, একটা অংশকে আলাদা করে বেছে নেওয়ার দরকার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not the Preacher's Circle",
+          "bn": "কিসসাওয়ালার আসর নয়"
+        },
+        "p": [
+          {
+            "en": "Some in the early generations took the verse as praise for those who gather round popular preachers. At-Tabari and al-Baghawi record Mujahid's account: he prayed the dawn prayer with Sa'id ibn al-Musayyib, and when the imam finished, people rushed to the storyteller. Mujahid said they were reading this verse that way. Sa'id answered that it was about the prayer they had just left. Ibrahim, in at-Tabari, said that if it meant what the storytellers claim, whoever had not sat with them would be ruined.",
+            "bn": "পূর্বসূরিদের কেউ কেউ আয়াতটিকে জনপ্রিয় ওয়ায়েজদের ঘিরে জমা হওয়া লোকদের প্রশংসা হিসেবে পড়তেন। তাবারী ও বাগাভী মুজাহিদের একটি ঘটনা এনেছেন। তিনি সাঈদ ইবনুল মুসাইয়িবের সঙ্গে ফজরের নামায পড়লেন। ইমাম সালাম ফেরাতেই লোকজন কিসসাওয়ালার দিকে ছুটল। মুজাহিদ বললেন, ওরা এ আয়াতকে এভাবেই বোঝে। সাঈদ জবাব দিলেন, এ আয়াত তো সেই নামায নিয়ে, যা আমরা এইমাত্র শেষ করে এলাম। তাবারীতে ইবরাহীমের কথা আছে, কিসসাওয়ালারা যা বলে তা-ই যদি অর্থ হতো, তবে যারা তাদের আসরে বসেনি তারা সবাই ধ্বংস হয়ে যেত।"
+          },
+          {
+            "en": "Why morning and evening? Al-Qurtubi answers that these are the hours when work weighs most on people, and whoever turns to worship at the busiest time will do more in free hours. He also allows that the call may be a literal du'a, opening the day by asking for success and closing it by asking forgiveness. Ma'arif al-Qur'an takes the pair as all hours of day and night. Al-Baghawi notes a reading: Ibn 'Amir recites bil-ghudwati where the others read bil-ghadati.",
+            "bn": "সকাল আর সন্ধ্যা কেন? কুরতুবী বলেন, এ দুই সময়ে মানুষের উপর কাজের চাপ সবচেয়ে বেশি। ব্যস্ততম সময়ে যে ইবাদতের দিকে মন দেয়, অবসরে সে আরও বেশি আমল করবে। তিনি এ সম্ভাবনাও রাখেন যে, ডাকা মানে আক্ষরিক দোয়া। দিনের শুরুতে তাওফীক চেয়ে দিন খোলা, আর শেষে মাগফিরাত চেয়ে দিন বন্ধ করা। মাআরিফুল কুরআন এ জোড়াকে দিন-রাতের সব সময় হিসেবে ধরে। বাগাভী একটি কিরাআতের কথা জানান। অন্যরা যেখানে বিল-গাদাতি পড়েন, ইবন আমির সেখানে পড়েন বিল-গুদওয়াতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wanting Only His Face",
+          "bn": "শুধু তাঁরই সন্তুষ্টি চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Yuriduna wajhahu, seeking His face, names the intention behind the calling. Ibn Kathir reads it as seeking the Noble Face of Allah through that act, so that they are sincere in their worship and obedience. Al-Qurtubi gives obedience to Him and sincerity in it: they direct their deeds to Allah and to no one else. Al-Baghawi has Ibn 'Abbas say they seek Allah's reward. As-Sa'di says they have no aim besides that great aim.",
+            "bn": "ইউরীদূনা ওয়াজহাহু, তাঁর সন্তুষ্টি চাওয়া। এই ডাকার পেছনের নিয়তটা এখানে বলে দেওয়া হলো। ইবন কাসীরের পাঠে এর অর্থ, সেই আমল দিয়ে তারা আল্লাহর মহান চেহারা চায়, তাই ইবাদত আর আনুগত্যে তারা মুখলিস। কুরতুবী বলেন, তাঁর আনুগত্য আর তাতে ইখলাস: তারা নিজেদের আমল আল্লাহর দিকেই ফেরায়, অন্য কারও দিকে নয়। বাগাভী ইবন আব্বাসের কথা আনেন: তারা আল্লাহর সওয়াব চায়। সা'দী বলেন, ওই মহৎ উদ্দেশ্য ছাড়া তাদের আর কোনো উদ্দেশ্য নেই।"
+          },
+          {
+            "en": "Al-Qurtubi adds a second reading, introduced with it is said: they want Allah, who is described as having a Face, as in 55:27, And there will remain the Face of your Lord, Owner of Majesty and Honour. He sets beside it 13:22, those who were patient, seeking the Face of their Lord. The two readings answer different questions, one about the worshipper's intention and one about the Lord to whom it is directed. Each is given here as its commentator gives it.",
+            "bn": "কুরতুবী 'বলা হয়' বলে আরেকটি পাঠ যোগ করেন। তারা চায় আল্লাহকে, যাঁর বর্ণনা দেওয়া হয়েছে চেহারার অধিকারী হিসেবে, যেমন ৫৫:২৭ আয়াতে: আর বাকি থাকবে তোমার রবের চেহারা, যিনি মহিমাময় ও মহানুভব। পাশে তিনি রাখেন ১৩:২২ আয়াত: যারা নিজেদের রবের চেহারা চেয়ে সবর করেছে। দুটি পাঠ দুই ভিন্ন প্রশ্নের জবাব দেয়। একটি বান্দার নিয়ত নিয়ে, অন্যটি সেই রবকে নিয়ে, যাঁর দিকে নিয়তটা ফেরানো। প্রত্যেকটি এখানে রাখা হলো ঠিক যেভাবে তার তাফসীরকার বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Reckoning Is Meant",
+          "bn": "কার হিসাবের কথা"
+        },
+        "p": [
+          {
+            "en": "Ma 'alayka min hisabihim min shay': nothing of their account is upon you, and nothing of yours upon them. Most of the commentators read their as the poor believers. Ibn Kathir sets it beside Nuh (AS), whose people scorned his followers as the lowest, and who answered in 26:112 and 26:113 that their account is only with his Lord. Their reckoning is for Allah, Ibn Kathir explains, just as Nuh's was not on them. As-Sa'di puts it briefly: each has his own account, his good deeds and his bad.",
+            "bn": "মা আলাইকা মিন হিসাবিহিম মিন শাই: তাদের হিসাবের কিছুই তোমার উপর নেই, তোমার হিসাবেরও কিছু তাদের উপর নেই। বেশিরভাগ তাফসীরকার 'তাদের' বলতে গরিব মুমিনদের বুঝেছেন। ইবন কাসীর একে নূহ (আঃ)-এর পাশে রাখেন। তাঁর কওম তাঁর অনুসারীদের সবচেয়ে নিচু বলে তুচ্ছ করেছিল। জবাবে তিনি ২৬:১১২ ও ২৬:১১৩ আয়াতে বলেছিলেন, তাদের হিসাব কেবল আমার রবের কাছে। ইবন কাসীর ব্যাখ্যা করেন, তাদের হিসাব আল্লাহর হাতে, যেমন নূহের হিসাবও তাদের ঘাড়ে ছিল না। সা'দী ছোট করে বলেন, প্রত্যেকের নিজের হিসাব, নিজের ভালো আমল আর মন্দ আমল।"
+          },
+          {
+            "en": "Some read the account as provision. Al-Qurtubi glosses it as their recompense and the meeting of their needs: their reward and provision are on Allah. At-Tabari's own paraphrase runs the same way: you do not answer for the provision I gave them, nor they for what I gave you, so do not send them away for fear that I will call you to account for what I granted them. Al-Baghawi gives you are not charged with their affair, and as a further view, their provision is not on you that you should tire of them.",
+            "bn": "কেউ কেউ হিসাবকে রিযিকের অর্থে পড়েছেন। কুরতুবী এর ব্যাখ্যা দেন তাদের প্রতিদান আর প্রয়োজন মেটানো দিয়ে। তাদের প্রতিদান ও রিযিক আল্লাহর দায়িত্বে। তাবারীর নিজের ব্যাখ্যাও একই পথে চলে। আমি তাদের যে রিযিক দিয়েছি, তার জবাব তোমাকে দিতে হবে না, আর তোমাকে যা দিয়েছি তার জবাব তাদের দিতে হবে না। কাজেই আমি তাদের যা দিয়েছি, তার জন্য তোমাকে জবাবদিহি করব, এ ভয়ে তাদের সরিয়ে দিও না। বাগাভী বলেন, তাদের বিষয়ের ভার তোমার উপর চাপানো হয়নি। আরেকটি মত হিসেবে আনেন: তাদের রিযিক তোমার দায়িত্বে নেই যে তুমি তাদের নিয়ে বিরক্ত হবে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reports a different reference from Ibn 'Atiyyah and az-Zamakhshari: their means the chiefs who demanded the removal. You will not be questioned over whether they believe, so the poor cannot be sent away for their sake. On the grammar, at-Tabari, al-Baghawi and al-Qurtubi agree that fa-tatrudahum answers the negation, nothing of their account is upon you, while fa-takuna min az-zalimin answers the prohibition, do not drive away. Al-Qurtubi defines zulm at root as putting a thing where it does not belong.",
+            "bn": "মাআরিফুল কুরআন ইবন আতিয়্যা ও যামাখশারী থেকে ভিন্ন এক ইঙ্গিত জানায়। তাদের মতে 'তাদের' বলতে সেই নেতাদের বোঝানো হয়েছে, যারা গরিবদের সরানোর দাবি তুলেছিল। তারা ঈমান আনল কি না, সে প্রশ্ন আপনাকে করা হবে না, তাই তাদের খাতিরে গরিবদের সরিয়ে দেওয়া যায় না। ব্যাকরণের দিক থেকে তাবারী, বাগাভী ও কুরতুবী একমত। ফাতাতরুদাহুম জবাব দেয় না-বাচক বাক্যের, অর্থাৎ তাদের হিসাবের কিছুই তোমার উপর নেই। আর ফাতাকূনা মিনায যালিমীন জবাব দেয় নিষেধের, অর্থাৎ তাড়িয়ে দিও না। কুরতুবী বলেন, জুলুমের মূল অর্থ কোনো জিনিসকে তার জায়গার বাইরে রাখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Contemplated, Then Forbidden",
+          "bn": "মনে আসা, তারপর নিষেধ"
+        },
+        "p": [
+          {
+            "en": "The verse is spoken to the Prophet ﷺ, and its last clause is stern: you would then be among the wrongdoers. Sa'd's own words describe what happened: there fell into his heart what Allah willed should fall, and he spoke within himself. Al-Qurtubi explains the inclination. He leaned toward the request hoping that those men and their people would accept Islam, and judged that it would cost his companions nothing and lower none of them in standing.",
+            "bn": "আয়াতটি নবী ﷺ-কে সম্বোধন করে বলা, আর শেষ বাক্যটি কঠোর: তাহলে তুমি যালিমদের অন্তর্ভুক্ত হবে। কী ঘটেছিল, সা'দের নিজের কথাতেই আছে। আল্লাহ যা চাইলেন, তা তাঁর মনে উদয় হলো, আর তিনি মনে মনে ভাবলেন। কুরতুবী এই ঝোঁকের ব্যাখ্যা দেন। ওই লোকেরা আর তাদের কওম ইসলাম গ্রহণ করবে, এই আশায় তিনি অনুরোধটার দিকে ঝুঁকেছিলেন। তাঁর ধারণা ছিল, এতে সাহাবীদের কিছু হারাতে হবে না, কারও মর্যাদাও কমবে না।"
+          },
+          {
+            "en": "Then al-Qurtubi draws the line that matters. Allah forbade him the sending away he had contemplated, not a sending away he had carried out. On the closing clause he says that far be it from him that this should happen. The sentence states the ruling, so that no one else among the people of Islam does such a thing. He compares it to 39:65, If you associate others with Allah your deeds will become worthless, though Allah knew he would never associate anything with Him.",
+            "bn": "তারপর কুরতুবী আসল সীমারেখাটা টানেন। তিনি যে সরিয়ে দেওয়ার কথা ভেবেছিলেন, আল্লাহ তা থেকেই নিষেধ করলেন। এমন নয় যে তিনি কাউকে সরিয়ে দিয়েছিলেন। শেষ বাক্য প্রসঙ্গে কুরতুবী বলেন, তাঁর দ্বারা এমন কিছু ঘটা থেকে তিনি পবিত্র। বাক্যটি আসলে বিধান বলে দেয়, যাতে মুসলমানদের মধ্যে অন্য কেউ এমন কাজ না করে। তিনি এর তুলনা দেন ৩৯:৬৫ আয়াতের সঙ্গে: তুমি শিরক করলে তোমার আমল নিষ্ফল হয়ে যাবে। অথচ আল্লাহ জানতেন, তিনি কখনো শিরক করবেন না।"
+          },
+          {
+            "en": "As-Sa'di calls it 'itab, the reproach used between those who are close: love for their Islam moved him, and Allah reproached him with this verse and others like it. Both commentators then report what followed. As-Sa'di says he obeyed the command most fully, kept himself patiently with the poor believers, treated them gently and drew them near, until they made up most of his gathering. Al-Qurtubi says that afterwards he would not rise from their company until they had risen first, as 18:28 commands.",
+            "bn": "সা'দী এর নাম দেন ইতাব, অর্থাৎ আপনজনের প্রতি আপনজনের মৃদু অনুযোগ। তাদের ইসলাম গ্রহণের প্রতি ভালোবাসাই তাঁকে এদিকে টেনেছিল, আর আল্লাহ এই আয়াত ও এ ধরনের অন্য আয়াত দিয়ে তাঁকে অনুযোগ করলেন। এরপর কী হলো, দুই তাফসীরকারই জানান। সা'দী বলেন, তিনি এই আদেশ পুরোপুরি মেনেছিলেন। গরিব মুমিনদের সঙ্গে ধৈর্য ধরে থাকতেন, নরম ব্যবহার করতেন, কাছে টেনে নিতেন। শেষে তাঁর মজলিসের বেশিরভাগ মানুষই ছিলেন তাঁরা। কুরতুবী বলেন, এরপর থেকে তাঁরা আগে না উঠলে তিনি তাঁদের মজলিস ছেড়ে উঠতেন না, যেমনটা ১৮:২৮ আয়াতে আদেশ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Rank Nor Worn Cloth",
+          "bn": "না পদমর্যাদা, না জীর্ণ পোশাক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes with a ruling he draws from the verse and the hadith together: no one is to be honoured for his standing or his clothes, and no one despised for obscurity or for worn garments. As-Sa'di says such people deserve love, loyalty and closeness rather than dismissal, for they are the choicest of creation though poor, and the truly honoured though people count them low. The next verse, 6:53, calls the whole episode a trial of some people by others; it is only pointed to here.",
+            "bn": "কুরতুবী শেষ করেন আয়াত ও হাদীস দুটো মিলিয়ে টানা একটি বিধান দিয়ে। পদমর্যাদা বা পোশাকের কারণে কাউকে সম্মান দেওয়া যাবে না, আবার অখ্যাত বলে বা পোশাক জীর্ণ বলে কাউকে তুচ্ছ করা যাবে না। সা'দী বলেন, এমন মানুষ দূরে সরানোর যোগ্য নয়। তাঁরা ভালোবাসা, বন্ধুত্ব আর নৈকট্যের যোগ্য। গরিব হলেও তাঁরা সৃষ্টির সেরা অংশ, আর মানুষের চোখে ছোট হলেও আসলে তাঁরাই সম্মানিত। পরের আয়াত, ৬:৫৩, গোটা ঘটনাটিকে বলে একদল মানুষকে আরেক দল দিয়ে পরীক্ষা। এখানে শুধু সেদিকে ইঙ্গিত করা হলো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an widens the frame, citing the question Heraclius asked about whether the Prophet's followers were the powerful or the weak, a narration in al-Bukhari that is only mentioned here. From the verse it draws one duty for anyone who teaches: those who already follow him come first and may not be set aside for others. Ibn Kathir pairs the verse with 18:28.",
+            "bn": "মাআরিফুল কুরআন দৃষ্টিটা আরও ছড়িয়ে দেয়। নবী ﷺ-এর অনুসারীরা প্রভাবশালী না দুর্বল, এ নিয়ে হিরাক্লিয়াস যে প্রশ্ন করেছিলেন, সেটার উল্লেখ করে। বুখারীর এই বর্ণনা এখানে শুধু উল্লেখ করা হলো। আয়াত থেকে মাআরিফুল কুরআন যে কেউ দ্বীন শেখান তার জন্য একটি দায়িত্ব বের করে। যারা আগে থেকেই তাঁর অনুসরণ করছে, তাদের হক আগে, অন্যদের খাতিরে তাদের পেছনে ফেলা যাবে না। ইবন কাসীর এ আয়াতকে জুড়ে দেন ১৮:২৮ আয়াতের সঙ্গে।"
+          },
+          {
+            "en": "One thing needs saying plainly. The Quraysh notables, and the men named in the weaker reports, appear here only as those reports describe them, in one place and time. The verse licenses nothing against any living person or community. Nor does it pass judgement on wealth itself: the poor believers are not to be called lowly, and the rich are not condemned for being rich. What it forbids is a measure, ranking people by what they own when Allah has named these people by what they seek.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। কুরাইশের নেতারা, আর দুর্বল বর্ণনাগুলোতে যাদের নাম এসেছে, তারা এখানে আছে কেবল সেভাবেই, যেভাবে বর্ণনাগুলো তাদের দেখিয়েছে, এক নির্দিষ্ট সময় ও জায়গায়। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। সম্পদ নিয়েও আয়াতটি কোনো রায় দেয় না। গরিব মুমিনদের নিচু বলা যাবে না, আবার ধনীরাও ধনী হওয়ার কারণে নিন্দিত নয়। আয়াত যা নিষেধ করে তা একটা মাপকাঠি: মানুষের কী আছে তা দিয়ে তাকে মাপা, অথচ আল্লাহ এই মানুষদের চিনিয়েছেন তারা কী চায় তা দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:54": {
     "sections": [
       {
