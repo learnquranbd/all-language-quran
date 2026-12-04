@@ -42603,6 +42603,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What ruins a person is not falling again but ceasing to return; keep turning back to Allah every time, before drifting hardens into a settled heart.",
     "lessonBn": "মানুষকে ধ্বংস করে আবার পড়ে যাওয়া নয়, ফেরা বন্ধ করে দেওয়া। তাই প্রতিবারই আল্লাহর দিকে ফিরে আসুন, ভেসে যাওয়া অভ্যাস হৃদয়ে জমে বসার আগেই।"
+  },
+  "4:95": {
+    "reflectionEn": "The verse sets two groups of believers side by side and refuses to call them equal: those who stayed at home, and those who went out in Allah's way with their wealth and their lives. Then it stops to step around a third group: those held back by harm, by blindness, illness or a body that cannot go. They are not counted among the sitters. The verse still ranks people, yet it adds at once that to each Allah has promised the best, so no one reading it may despise the one ranked lower. It asks me two honest questions. When I stay behind, is my reason real, or only comfortable? And when a real reason holds me, does my heart still go where my feet cannot?",
+    "reflectionBn": "আয়াতটি মুমিনদের দুটি দলকে পাশাপাশি রাখে, আর বলে তারা সমান নয়। একদল ঘরে বসে ছিল, আরেক দল নিজেদের সম্পদ ও জীবন নিয়ে আল্লাহর পথে বেরিয়েছিল। তুলনার ঠিক মাঝখানে আয়াতটি থেমে তৃতীয় একটি দলকে আলাদা করে নেয়: যাদের কোনো ক্ষতি আটকে রেখেছে। অন্ধত্ব, অসুখ, কিংবা এমন শরীর যা যেতে পারে না। বসে থাকা লোকদের মধ্যে তাদের গোনা হয় না। আয়াতটি তবু মর্যাদায় পার্থক্য করে, তবে সঙ্গে সঙ্গেই বলে, আল্লাহ সবাইকেই কল্যাণের ওয়াদা দিয়েছেন। তাই নিচের স্তরে থাকা মানুষকে তুচ্ছ ভাবার সুযোগ নেই। আয়াতটি আমাকে দুটি খাঁটি প্রশ্ন করে। আমি যখন পিছিয়ে থাকি, আমার কারণটা কি সত্যিকারের, নাকি শুধু আরামের? আর সত্যিকারের কোনো বাধা যখন আমাকে আটকে রাখে, পা যেখানে যেতে পারে না, মন কি তখনো সেখানে যায়?",
+    "pointsEn": [
+      "Which good work have I stayed away from this year, and would my reason for it hold up if I said it aloud to Allah?",
+      "If an illness or a limit keeps me from something I used to do, do I still intend it, wish for it and do the part I can?",
+      "When I rank one good deed above another, do I remember to say that both are good?",
+      "Do I look down on anyone whose body or circumstances keep them from what I am able to do?",
+      "Is there a question about my own duty, given my real limits, that I have been too shy to ask someone who knows?"
+    ],
+    "pointsBn": [
+      "এ বছর কোন নেক কাজ থেকে আমি দূরে থেকেছি? কারণটা যদি আল্লাহর সামনে মুখ ফুটে বলতে হতো, তা কি টিকত?",
+      "অসুখ বা কোনো সীমাবদ্ধতা যদি আমাকে আগের কোনো আমল থেকে আটকে রাখে, আমি কি তবু তার নিয়ত রাখি, তা কামনা করি আর যতটুকু পারি ততটুকু করি?",
+      "একটি নেক আমলকে অন্যটির উপরে রাখার সময় আমি কি মনে রাখি যে দুটোই নেক?",
+      "যার শরীর বা পরিস্থিতি তাকে এমন কিছু থেকে আটকে রাখে যা আমি পারি, তাকে কি আমি ছোট চোখে দেখি?",
+      "নিজের সত্যিকারের সীমাবদ্ধতা মাথায় রেখে, আমার দায়িত্ব নিয়ে এমন কোনো প্রশ্ন কি আছে, যা লজ্জায় এখনো কোনো জানা মানুষকে জিজ্ঞেস করিনি?"
+    ],
+    "lessonEn": "Never stay behind for a reason that is only comfortable; and when a real excuse holds you back, keep the intention alive, because Allah's promise reaches those His decree has held.",
+    "lessonBn": "শুধু আরামের অজুহাতে কখনো পিছিয়ে থাকবেন না। আর সত্যিকারের ওজর যখন আপনাকে আটকে রাখে, নিয়তটা জীবিত রাখুন, কারণ আল্লাহর ওয়াদা তাদের কাছেও পৌঁছায় যাদের তাঁর ফয়সালা আটকে রেখেছে।"
   }
 };
 

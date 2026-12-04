@@ -6127,6 +6127,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:95": {
+    "sections": [
+      {
+        "h": {
+          "en": "Added While the Ink Was Wet",
+          "bn": "কালি শুকানোর আগেই যোগ হলো"
+        },
+        "p": [
+          {
+            "en": "This verse came down in two stages, and the account of it comes from the man holding the pen. Zayd ibn Thabit was writing at the Prophet's ﷺ dictation, when a blind Companion spoke and the sentence was reopened for a few more words. Al-Bukhari (4592) narrates it through Sahl ibn Sa'd, who heard it from Marwan ibn al-Hakam in the mosque, that Zayd ibn Thabit told him:",
+            "bn": "এ আয়াত নাযিল হয়েছিল দুই ধাপে, আর তার বিবরণ এসেছে যাঁর হাতে কলম ছিল, তাঁর কাছ থেকেই। নবী ﷺ বলে যাচ্ছিলেন, যায়দ ইবনে সাবিত (রাঃ) লিখছিলেন। এমন সময় একজন অন্ধ সাহাবি কথা বললেন। তখন বাক্যটি আবার খুলে আরও কয়েকটি শব্দ তাতে জায়গা পেল। বুখারী (৪৫৯২) এ ঘটনা এনেছেন সাহল ইবনে সা'দ (রাঃ)-এর সূত্রে। তিনি মসজিদে মারওয়ান ইবনুল হাকামের কাছে শুনেছিলেন যে যায়দ ইবনে সাবিত (রাঃ) তাঁকে বলেছেন:"
+          },
+          {
+            "en": "\"Allah's Messenger ﷺ dictated to me: 'Not equal are those of the believers who sit at home and those who strive in the cause of Allah.' Ibn Umm Maktum came to him while he was dictating it to me and said, 'O Messenger of Allah, by Allah, if I had the strength to strive, I would strive,' and he was a blind man. So Allah sent down revelation to His Messenger while his thigh was on my thigh, and it grew so heavy on me that I feared my thigh would be crushed. Then it passed from him, and Allah sent down: 'other than those who have harm.'\"",
+            "bn": "\"রাসূলুল্লাহ ﷺ আমাকে লিখিয়ে দিচ্ছিলেন: 'মুমিনদের মধ্যে যারা ঘরে বসে থাকে আর যারা আল্লাহর পথে জিহাদ করে, তারা সমান নয়।' তিনি যখন আমাকে এটি লেখাচ্ছিলেন, তখন ইবনে উম্মে মাকতুম (রাঃ) এসে বললেন, 'ইয়া রাসূলাল্লাহ, আল্লাহর কসম, জিহাদের সামর্থ্য থাকলে আমি অবশ্যই জিহাদ করতাম।' তিনি ছিলেন অন্ধ মানুষ। তখন আল্লাহ তাঁর রাসূলের উপর ওহী নাযিল করলেন। তাঁর উরু তখন আমার উরুর উপর ছিল। তা আমার উপর এত ভারী হয়ে গেল যে আমি ভয় পেলাম, আমার উরু বুঝি পিষে যাবে। তারপর সেই অবস্থা কেটে গেল, আর আল্লাহ নাযিল করলেন: 'যাদের কোনো ক্ষতি আছে, তারা ছাড়া।'\""
+          },
+          {
+            "en": "Al-Bukhari's route through al-Bara' (4593) is shorter: Zayd was called and wrote, Ibn Umm Maktum complained of his blindness, and the exception came down. Abu Dawud (2507), through Zayd's son Kharija, adds that the man stood up on hearing the virtue of those who strive and asked about believers who cannot. Zayd says Allah sent the words down on their own and he attached them, and swears he can still see the place, at a crack in the shoulder-blade. Abu Dawud gives no grading. Al-Qurtubi quotes the report in Abu Dawud's wording.",
+            "bn": "বারা' (রাঃ)-এর সূত্রে বুখারীর বর্ণনা (৪৫৯৩) আরও ছোট। যায়দকে ডাকা হলো, তিনি লিখলেন, ইবনে উম্মে মাকতুম (রাঃ) নিজের অন্ধত্বের কথা জানালেন, আর ব্যতিক্রমের অংশটুকু নাযিল হলো। আবু দাউদ (২৫০৭) যায়দের ছেলে খারিজার সূত্রে আরও জানান, মুজাহিদদের মর্যাদার কথা শুনে তিনি উঠে দাঁড়িয়েছিলেন। জানতে চেয়েছিলেন, যে মুমিনরা পারে না তাদের কী হবে। যায়দ (রাঃ) বলেন, আল্লাহ শব্দগুলো আলাদা করে নাযিল করেছিলেন, আর তিনি সেগুলো জুড়ে দিয়েছিলেন। কসম করে বলেন, কাঁধের হাড়ের এক ফাটলের পাশে সেই জায়গাটা তিনি যেন এখনো দেখতে পান। আবু দাউদ কোনো মান উল্লেখ করেননি। কুরতুবী বর্ণনাটি আবু দাউদের শব্দেই এনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Exception or Description",
+          "bn": "ব্যতিক্রম, নাকি বিশেষণ"
+        },
+        "p": [
+          {
+            "en": "The added words, ghayr uli al-darar, are read in two ways, and at-Tabari sets them out. Most reciters of Madinah, Makkah and Sham read ghayra, with the final vowel a, meaning except: not equal are the sitters, except those with harm. Most reciters of Kufa and Basra read ghayru, with u, as a description of the sitters: not equal are the sitters who are not people of harm. Al-Baghawi lists Ibn Amir and al-Kisa'i with the Madinans for ghayra, and al-Qurtubi notes a third reading, ghayri, from Abu Haywa, describing the believers.",
+            "bn": "যোগ হওয়া শব্দগুলো, গাইরু উলিদ দারার, দুইভাবে পড়া হয়। তাবারী দুটোই তুলে ধরেন। মদীনা, মক্কা ও শামের অধিকাংশ কারী পড়েন গাইরা, শেষে যবর দিয়ে। তখন অর্থ দাঁড়ায় 'তবে': বসে থাকা লোকেরা সমান নয়, তবে যাদের ক্ষতি আছে তারা ছাড়া। কূফা ও বসরার অধিকাংশ কারী পড়েন গাইরু, পেশ দিয়ে। তখন শব্দটি বসে থাকা লোকদের বিশেষণ: যারা ক্ষতিগ্রস্ত নয়, এমন বসে থাকা লোকেরা সমান নয়। বাগাভী গাইরা পড়ার দলে মদীনাবাসীদের সঙ্গে ইবনে আমির ও কিসাঈর নামও রাখেন। কুরতুবী তৃতীয় এক পাঠও উল্লেখ করেন: আবু হাইওয়ার গাইরি, যা মুমিনদের বিশেষণ।"
+          },
+          {
+            "en": "At-Tabari says the correct reading in his view is ghayra, because the reports agree that these words came down after the rest of the sentence, as an exception to it. Al-Qurtubi, after az-Zajjaj's gloss of the other reading, the healthy sitters, ends with the same observation: the occasion of revelation points to the meaning of ghayra. Both readings are carried by the reciters of whole regions, and their meanings meet. Read either way, the comparison is between those who strive and those who stay home without harm. The person held back by harm is lifted out of it.",
+            "bn": "তাবারী বলেন, তাঁর মতে সঠিক পাঠ গাইরা। কারণ বর্ণনাগুলো একমত যে এ শব্দগুলো বাক্যের বাকি অংশের পরে নাযিল হয়েছে, ব্যতিক্রম হিসেবে। কুরতুবী অন্য পাঠের ব্যাখ্যায় যাজ্জাজের কথা আনেন: অর্থাৎ সুস্থ যারা বসে আছে। তারপর একই কথায় শেষ করেন: নাযিলের প্রেক্ষাপট গাইরার অর্থের দিকেই ইঙ্গিত করে। দুটি পাঠই গোটা অঞ্চলের কারীদের মুখে চলে এসেছে, আর অর্থে দুটো এক জায়গায় মেলে। যেভাবেই পড়া হোক, তুলনা চলছে জিহাদকারী আর কোনো ক্ষতি ছাড়াই ঘরে বসে থাকা মানুষের মধ্যে। যাকে কোনো ক্ষতি আটকে রেখেছে, তাকে এ তুলনা থেকে তুলে নেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who the Harm Covers",
+          "bn": "ক্ষতি বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi glosses darar as zamana, a lasting disability, and reports from the scholars that the people of harm are those whose excuses harmed them until they could not go. At-Tabari describes those excepted as people of excuse through the loss of their sight and other ailments which leave them no way to fight. Ibn Kathir names blindness, lameness and illness. Al-Baghawi defines it as chronic disability and weakness in body and sight. As-Sa'di adds a further case: the person who cannot find the means to equip himself.",
+            "bn": "কুরতুবী দারারের অর্থ করেন যামানা, অর্থাৎ দীর্ঘস্থায়ী অক্ষমতা। আলেমদের কথাও তিনি আনেন: ক্ষতিগ্রস্ত তাঁরাই, যাঁদের ওজর তাঁদের এতটা ক্ষতি করেছে যে বেরোতেই দেয়নি। তাবারীর বর্ণনায় এরা ওজরওয়ালা মানুষ: দৃষ্টিশক্তি হারিয়েছেন, কিংবা এমন কোনো রোগ আছে যার কারণে লড়াইয়ে যাওয়ার কোনো পথ তাঁদের নেই। ইবনে কাসীর অন্ধত্ব, পঙ্গুত্ব ও অসুস্থতার নাম নেন। বাগাভীর সংজ্ঞায় এটি দীর্ঘস্থায়ী অক্ষমতা, শরীর ও চোখের দুর্বলতা। সা'দী আরেকজনকে যোগ করেন: যে নিজের যুদ্ধের সরঞ্জাম জোগাড় করার সামর্থ্য পায় না।"
+          },
+          {
+            "en": "Ibn Abbas tied the verse to a particular day. Al-Bukhari (4595) records his words: not equal are the believers who sat back from Badr and those who went out to Badr. At-Tirmidhi has a longer form through the same route, in which a second blind man joins Ibn Umm Maktum in asking whether they had a concession; at-Tirmidhi grades it gharib from this route, and the second man's name differs between the texts that carry it, so this article builds nothing on it.",
+            "bn": "ইবনে আব্বাস (রাঃ) আয়াতটিকে একটি নির্দিষ্ট দিনের সঙ্গে যুক্ত করেছেন। বুখারী (৪৫৯৫) তাঁর কথা এনেছেন: মুমিনদের মধ্যে যারা বদর থেকে পিছিয়ে বসে ছিল আর যারা বদরের দিকে বেরিয়েছিল, তারা সমান নয়। একই সূত্রে তিরমিযীর কাছে এর একটি দীর্ঘ রূপ আছে। সেখানে আরেকজন অন্ধ সাহাবিও ইবনে উম্মে মাকতুম (রাঃ)-এর সঙ্গে জানতে চান, তাঁদের জন্য ছাড় আছে কি না। তিরমিযী এই সূত্রে একে গরীব বলেছেন, আর যেসব গ্রন্থে বর্ণনাটি এসেছে, সেগুলোতে দ্বিতীয় জনের নাম এক নয়। তাই এ লেখা এর উপর কিছু দাঁড় করায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With You in Every Valley",
+          "bn": "প্রতিটি উপত্যকায় তোমাদের সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Are the excused, then, equal to those who went? Al-Baghawi says yes, because it was the excuse that sat them down, and cites a report al-Bukhari also records (4423), from Anas ibn Malik: Allah's Messenger ﷺ was returning from the expedition of Tabuk and, as he neared Madinah, said: \"In Madinah there are people: you have not travelled any distance or crossed any valley but they were with you.\" They said, \"O Messenger of Allah, while they are in Madinah?\" He said, \"While they are in Madinah. An excuse held them back.\"",
+            "bn": "তাহলে ওজরওয়ালারা কি যাঁরা গিয়েছিলেন তাঁদের সমান? বাগাভী বলেন, হ্যাঁ, কারণ ওজরই তাঁদের বসিয়ে রেখেছে। এর পক্ষে তিনি আনাস ইবনে মালিক (রাঃ)-এর একটি বর্ণনা আনেন, যা বুখারীও (৪৪২৩) এনেছেন। রাসূলুল্লাহ ﷺ তাবুকের অভিযান থেকে ফিরছিলেন। মদীনার কাছে এসে তিনি বললেন: \"মদীনায় কিছু মানুষ আছে। তোমরা যে পথই চলেছ, যে উপত্যকাই পার হয়েছ, তারা তোমাদের সঙ্গে ছিল।\" তাঁরা বললেন, \"ইয়া রাসূলাল্লাহ, তারা মদীনায় থেকেও?\" তিনি বললেন, \"মদীনায় থেকেও। ওজর তাদের আটকে রেখেছে।\""
+          },
+          {
+            "en": "Al-Qurtubi reads the same hadith as saying the excused receives the reward of the one who goes out, then reports two views on how much. One: his reward may be equal, for Allah's grace is wide, His reward is a gift and not a debt, and He rewards a true intention with what He does not give for the act alone. The other: he receives his reward without the multiplying, so the one who went exceeds him by the multiplying that comes with doing it. Al-Qurtubi calls the first sounder, by Allah's will, because of this sound hadith.",
+            "bn": "কুরতুবী একই হাদীস থেকে বোঝেন, ওজরওয়ালা ব্যক্তি অভিযানে যাওয়া মানুষের সওয়াব পান। তারপর পরিমাণ নিয়ে দুটি মত আনেন। এক মতে তাঁর সওয়াব সমানও হতে পারে। আল্লাহর অনুগ্রহ প্রশস্ত, তাঁর সওয়াব দান, পাওনা নয়। খাঁটি নিয়তের জন্য তিনি এমন কিছু দেন, যা শুধু কাজের জন্য দেন না। আরেক মতে ওজরওয়ালা সওয়াব পাবেন, তবে বহুগুণ বাড়ানো ছাড়া। যিনি গেছেন, নিজে কাজটি করার কারণে বাড়তি গুণটুকু তাঁর। কুরতুবী বলেন, ইনশাআল্লাহ প্রথম মতটিই বেশি সঠিক, এই সহীহ হাদীসের কারণে।"
+          },
+          {
+            "en": "He adds a second support, the hadith of Abu Kabsha al-Anmari that the world belongs to four kinds of people. At-Tirmidhi (2325) records it and grades it hasan sahih. In it a person given knowledge but no wealth sincerely wishes he had wealth to use as a God-fearing rich man uses his; he is judged by that intention, and the two share the same reward.",
+            "bn": "এর পক্ষে কুরতুবী আরেকটি দলিল আনেন: আবু কাবশা আনমারী (রাঃ)-এর হাদীস, দুনিয়া চারজন মানুষের জন্য। তিরমিযী (২৩২৫) এটি এনেছেন এবং হাসান সহীহ বলেছেন। সেখানে একজনের জ্ঞান আছে, সম্পদ নেই। সে আন্তরিকভাবে চায়, সম্পদ থাকলে সে-ও এক আল্লাহভীরু ধনীর মতো তা কাজে লাগাত। তার বিচার হয় সেই নিয়ত দিয়ে, আর দুজনের সওয়াব সমান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does the Heart Still Go?",
+          "bn": "মন কি তবু যায়?"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a condition that turns the question inward. An excused person, he says, is not automatically in the rank of the one who went. Whoever among the people of harm is content to stay, with no intention of going even if the obstacle were removed, and never speaks to himself about it, is in the position of one who sat back without an excuse. Whoever is resolved to go but for the obstacle, longing for it and turning it over in his heart, is in the position of the one who went.",
+            "bn": "সা'দী এমন একটি শর্ত যোগ করেন, যা প্রশ্নটাকে ভেতরের দিকে ঘুরিয়ে দেয়। তিনি বলেন, ওজর থাকলেই কেউ আপনাআপনি অভিযানে যাওয়া মানুষের স্তরে পৌঁছে যায় না। ক্ষতিগ্রস্তদের মধ্যে যে বসে থাকাতেই খুশি, বাধা না থাকলেও যাওয়ার নিয়ত রাখত না, মনে মনে কখনো সে কথা ভাবেও না, সে ওজর ছাড়া বসে থাকা মানুষের জায়গায়। আর যে মনে পাকা সংকল্প রাখে, বাধাটা না থাকলে সে যেত, তা কামনা করে আর মনে মনে সে কথা নাড়াচাড়া করে, সে অভিযানে যাওয়া মানুষের জায়গায়।"
+          },
+          {
+            "en": "His reason is a principle: a firm intention, when joined by whatever word or deed lies within one's power, places its owner in the position of the doer. That last clause matters. The intention he describes is not a passing wish; it does the part it can. Al-Bukhari (2996) records from Abu Musa that Allah's Messenger ﷺ said: \"When a servant falls ill or travels, there is written for him the like of what he used to do when he was at home and healthy.\" No tafsir here attaches that hadith to this verse; it is general, and it agrees with as-Sa'di's point.",
+            "bn": "তাঁর যুক্তি একটি নীতি: পাকা নিয়তের সঙ্গে যখন সাধ্যের মধ্যে থাকা কথা বা কাজ যুক্ত হয়, তখন নিয়তকারী কাজটি যে করেছে তার জায়গা পায়। শেষ অংশটা গুরুত্বপূর্ণ। তিনি যে নিয়তের কথা বলেন, তা ক্ষণিকের ইচ্ছা নয়। যতটুকু পারা যায়, ততটুকু সে করে। বুখারী (২৯৯৬) আবু মূসা (রাঃ) থেকে এনেছেন, রাসূলুল্লাহ ﷺ বলেছেন: \"বান্দা যখন অসুস্থ হয় বা সফরে যায়, ঘরে থাকা ও সুস্থ অবস্থায় সে যে আমল করত, তার জন্য সেটুকুই লেখা হয়।\" এখানকার কোনো তাফসীর এ হাদীসকে এই আয়াতের সঙ্গে যুক্ত করেনি। হাদীসটি সাধারণ, আর সা'দীর কথার সঙ্গে মেলে।"
+          },
+          {
+            "en": "Al-Qurtubi cites a further report on what is written for the sick servant, without naming its collection or grading; it is noted here and not quoted. The views stand side by side: equal in reward (al-Baghawi, and al-Qurtubi's preference), one degree kept for the striver (at-Tabari, and a second view in al-Baghawi), or an outcome that depends on what the excused person carries inside (as-Sa'di). This article does not choose between them.",
+            "bn": "অসুস্থ বান্দার জন্য কী লেখা হয়, সে বিষয়ে কুরতুবী আরেকটি বর্ণনা আনেন। কোন গ্রন্থের তা বলেননি, মানও জানাননি। তাই এখানে কেবল উল্লেখ করা হলো, উদ্ধৃতি নয়। মতগুলো পাশাপাশি দাঁড়িয়ে: সওয়াবে সমান (বাগাভী, আর কুরতুবীর পছন্দের মত); জিহাদকারীর জন্য একটি দরজা বেশি (তাবারী, আর বাগাভীর দ্বিতীয় মত); কিংবা ফলাফল নির্ভর করে ওজরওয়ালা ব্যক্তি ভেতরে কী বহন করে তার উপর (সা'দী)। এ লেখা এদের কোনোটিকে বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Degree, Then Many",
+          "bn": "এক দরজা, তারপর বহু দরজা"
+        },
+        "p": [
+          {
+            "en": "The verse says Allah has preferred the strivers over the sitters by a degree, darajatan, and then, over the sitters, by a great reward, which 4:96 unfolds as degrees from Him, with forgiveness and mercy. Why one degree and then many? Al-Qurtubi gives an answer from Ibn Jurayj, as-Suddi and others, and at-Tabari takes the same line: the one degree is over the excused sitters, the many degrees over those who sat back with no excuse. At-Tabari's report from Ibn Jurayj says it plainly: over the people of harm. In everything apart from that one degree, at-Tabari says, the two are equal.",
+            "bn": "আয়াত বলছে, আল্লাহ জিহাদকারীদের বসে থাকা লোকদের উপর এক দরজা মর্যাদা দিয়েছেন, দারাজাতান। তারপর বলছে, বসে থাকা লোকদের উপর মহাপুরস্কার দিয়ে মর্যাদা দিয়েছেন। ৪:৯৬ আয়াত সেই পুরস্কার খুলে বলে: তাঁর পক্ষ থেকে বহু দরজা, সঙ্গে মাগফিরাত ও রহমত। প্রথমে এক দরজা, পরে বহু দরজা কেন? কুরতুবী ইবনে জুরাইজ, সুদ্দী ও অন্যদের থেকে একটি জবাব আনেন, আর তাবারীও একই পথে চলেন। এক দরজা ওজরওয়ালা বসে থাকা লোকদের উপর, আর বহু দরজা যারা কোনো ওজর ছাড়াই বসে ছিল তাদের উপর। ইবনে জুরাইজ থেকে তাবারীর বর্ণনায় কথাটা স্পষ্ট: ক্ষতিগ্রস্তদের উপর। তাবারী বলেন, ওই এক দরজা ছাড়া বাকি সবকিছুতে দুজন সমান।"
+          },
+          {
+            "en": "Al-Qurtubi records two other views beside it. Some said the move from a degree to degrees is only emphasis and clarification. Others said the degree is elevation in this world, their mention raised by praise and commendation, while the degrees are in Paradise. He also mentions, as the words of Ibn Muhayriz, a number of degrees and the distance between them, not raised to the Prophet ﷺ; it is not repeated here. As-Sa'di reads the sequence as a rhetorical ascent: first equality is denied, then a degree is stated, then forgiveness, mercy and degrees.",
+            "bn": "কুরতুবী এর পাশে আরও দুটি মত রাখেন। কেউ বলেছেন, এক দরজা থেকে বহু দরজায় যাওয়া কেবল জোর দেওয়া ও ব্যাখ্যা। আবার কেউ বলেছেন, এক দরজা মানে দুনিয়ায় উঁচু মর্যাদা, প্রশংসা ও সুনামে তাঁদের নাম উঁচু করা। আর বহু দরজা জান্নাতে। ইবনে মুহাইরিযের নিজের কথা হিসেবে তিনি দরজার একটি সংখ্যা ও মাঝের দূরত্বের কথাও উল্লেখ করেন, যা নবী ﷺ পর্যন্ত পৌঁছানো হয়নি। এখানে তা পুনরাবৃত্তি করা হলো না। সা'দী ধারাটিকে দেখেন ধাপে ধাপে ওঠা হিসেবে: প্রথমে সমতা অস্বীকার, তারপর এক দরজার ঘোষণা, তারপর মাগফিরাত, রহমত আর বহু দরজা।"
+          },
+          {
+            "en": "For those degrees, as-Sa'di and Ibn Kathir point to a hadith in the two Sahihs; Ibn Kathir gives it from Abu Sa'id al-Khudri. Al-Bukhari (2790) also records it from Abu Hurayra, and in that wording it opens with the believer who does not go: Allah's Messenger ﷺ said, \"Whoever believes in Allah and His Messenger, establishes the prayer and fasts Ramadan, it is a right upon Allah to enter him into Paradise, whether he strives in the cause of Allah or sits in the land where he was born.\"",
+            "bn": "এই দরজাগুলোর ব্যাখ্যায় সা'দী ও ইবনে কাসীর দুই সহীহ গ্রন্থ, বুখারী ও মুসলিমের একটি হাদীসের দিকে ইঙ্গিত করেন। ইবনে কাসীর তা আনেন আবু সাঈদ খুদরী (রাঃ) থেকে। বুখারী (২৭৯০) আবু হুরায়রা (রাঃ) থেকেও এটি এনেছেন। সেই বর্ণনার শুরুতেই আছে এমন মুমিনের কথা, যে জিহাদে যায় না। রাসূলুল্লাহ ﷺ বলেছেন: \"যে আল্লাহ ও তাঁর রাসূলের উপর ঈমান আনে, নামায কায়েম করে আর রমযানের রোযা রাখে, তাকে জান্নাতে প্রবেশ করানো আল্লাহর উপর তার হক, সে আল্লাহর পথে জিহাদ করুক কিংবা যে ভূমিতে জন্মেছে সেখানেই বসে থাকুক।\""
+          },
+          {
+            "en": "The people said, \"O Messenger of Allah, shall we not give people this good news?\" He said: \"In Paradise there are a hundred degrees which Allah has prepared for those who strive in His cause; between two degrees is as between heaven and earth. So when you ask Allah, ask Him for al-Firdaus, for it is the middle of Paradise and the highest of Paradise.\" The narrator adds that he thinks the Prophet ﷺ also said the Throne of the Most Merciful is above it, and from it the rivers of Paradise burst forth.",
+            "bn": "লোকেরা বললেন, \"ইয়া রাসূলাল্লাহ, আমরা কি মানুষকে এই সুসংবাদ জানিয়ে দেব না?\" তিনি বললেন: \"জান্নাতে একশ দরজা আছে, যা আল্লাহ তাঁর পথে জিহাদকারীদের জন্য প্রস্তুত রেখেছেন। দুই দরজার মাঝে আসমান ও যমীনের সমান দূরত্ব। তাই যখন আল্লাহর কাছে চাইবে, ফিরদাউস চাইবে। কারণ তা জান্নাতের মাঝখানে এবং জান্নাতের সবচেয়ে উঁচুতে।\" বর্ণনাকারী যোগ করেন, তাঁর ধারণা নবী ﷺ এ-ও বলেছিলেন যে এর উপরে রহমানের আরশ, আর সেখান থেকেই জান্নাতের নদীগুলো প্রবাহিত হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Given to Both",
+          "bn": "দুই দলের জন্যই ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "Wa-kullan wa'ada Allahu al-husna: and to each Allah has promised the best. At-Tabari, with Qatada and as-Suddi, takes the best to be Paradise. Whom does each cover? At-Tabari says the strivers and the sitters who had harm; al-Baghawi gives the same from Muqatil, and the Muyassar agrees. Al-Baghawi's own gloss is the striver and the sitter, promised Paradise for their faith. Al-Qurtubi reports both that it means the strivers alone and that it means the strivers with the excused.",
+            "bn": "ওয়া কুল্লান ওয়াআদাল্লাহুল হুসনা: আর আল্লাহ প্রত্যেককেই কল্যাণের ওয়াদা দিয়েছেন। তাবারী, কাতাদা ও সুদ্দী এই কল্যাণকে জান্নাত বলেন। কিন্তু প্রত্যেকে বলতে কারা? তাবারীর মতে জিহাদকারীরা আর ক্ষতিগ্রস্ত বসে থাকা লোকেরা। বাগাভী মুকাতিল থেকে একই কথা আনেন, মুয়াসসারও তাই বলে। বাগাভীর নিজের ব্যাখ্যায় জিহাদকারী আর বসে থাকা ব্যক্তি, দুজনকেই ঈমানের কারণে জান্নাতের ওয়াদা। কুরতুবী দুটো কথাই আনেন: এখানে শুধু জিহাদকারীরা, কিংবা জিহাদকারীদের সঙ্গে ওজরওয়ালারাও।"
+          },
+          {
+            "en": "Ibn Kathir glosses the best as Paradise and a great reward, and draws a ruling from the phrase: the verse shows that jihad is not an obligation on every individual but a communal one, fard kifaya. Ma'arif al-Qur'an, citing leading exegetes, says the same and widens the point. Communal duties are shared out, it says, so that some are engaged in jihad, others in teaching and da'wa, others in other needs, and to each Allah has promised good gives peace of mind to those serving in duties other than jihad.",
+            "bn": "ইবনে কাসীর এই কল্যাণকে বলেন জান্নাত ও বিরাট প্রতিদান, আর বাক্যটি থেকে একটি বিধান বের করেন: আয়াতটি দেখায়, জিহাদ প্রত্যেকের উপর ফরজ নয়, এটি সম্মিলিত দায়িত্ব, ফরজে কিফায়া। মাআরিফুল কুরআন প্রধান তাফসীরকারদের বরাতে একই কথা বলে, আর কথাটা আরও বিস্তৃত করে। সম্মিলিত দায়িত্বগুলো ভাগ হয়ে যায়: কেউ জিহাদে, কেউ শিক্ষা ও দাওয়াতে, কেউ অন্য প্রয়োজনে। আর 'আল্লাহ প্রত্যেককেই কল্যাণের ওয়াদা দিয়েছেন' কথাটি জিহাদ ছাড়া অন্য দ্বীনি দায়িত্বে যাঁরা আছেন, তাঁদের মনে প্রশান্তি দেয়।"
+          },
+          {
+            "en": "As-Sa'di finds a habit of the Qur'an here. When Allah prefers one thing over another and both have merit, He names what they share, so that no one imagines the lesser is blamed; he points to 57:10, 21:79 and 61:10 to 61:13. Anyone who ranks people or deeds should notice this. The verse honours those held back by a real excuse; it does not rank anyone by their body, and it licenses nothing against any living person or community.",
+            "bn": "সা'দী এখানে কুরআনের একটি রীতি দেখতে পান। আল্লাহ যখন একটিকে আরেকটির উপর মর্যাদা দেন আর দুটোরই গুণ আছে, তখন দুটোর মিলের জায়গাটাও বলে দেন, যাতে কেউ না ভাবে নিচেরটি নিন্দিত। তিনি ৫৭:১০, ২১:৭৯ এবং ৬১:১০ থেকে ৬১:১৩ আয়াতের দিকে ইঙ্গিত করেন। মানুষ বা আমলের মধ্যে যে-ই তুলনা করে, তার এটা খেয়াল রাখা উচিত। আয়াতটি সত্যিকারের ওজরে আটকে থাকা মানুষকে সম্মান দেয়। শরীর দেখে কাউকে ছোট-বড় করে না, আর কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "4:97-99": {
     "sections": [
       {
