@@ -1191,6 +1191,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Only These, and Only Then",
+          "bn": "কেবল এরাই, কেবল তখনই"
+        },
+        "p": [
+          {
+            "en": "Innama at-tawbatu 'ala Allah: repentance upon Allah is only for these. The verse follows straight on from 4:16, which closed with Allah being ever Accepting of repentance and Merciful, and Ma'arif al-Qur'an reads 4:17 and 4:18 together as the conditions under which that repentance is accepted or refused. The word innama narrows. At-Tabari paraphrases it so: repentance upon Allah belongs to none of His creation except the believers who do evil in ignorance, then return with remorse, seeking forgiveness and resolving not to repeat it, before death comes down on them.",
+            "bn": "ইন্নামাত তাওবাতু আলাল্লাহ: আল্লাহর উপর তওবার দায় কেবল এদের জন্য। আগের আয়াত ৪:১৬ শেষ হয়েছে এই কথায় যে আল্লাহ তওবা কবুলকারী, পরম দয়ালু। এখান থেকেই ৪:১৭ শুরু। মাআরিফুল কুরআন ৪:১৭ ও ৪:১৮ আয়াতকে একসঙ্গে পড়ে: কোন অবস্থায় সেই তওবা কবুল হয় আর কোন অবস্থায় হয় না, দুই আয়াতে তারই শর্ত। ইন্নামা শব্দটি গণ্ডি টেনে দেয়। তাবারী অর্থটা খুলে বলেন এভাবে: আল্লাহর সৃষ্টির মধ্যে কারও জন্য তাঁর উপর তওবার দায় নেই, কেবল সেই মুমিনদের জন্য, যারা অজ্ঞতাবশত মন্দ কাজ করে। তারপর মৃত্যু নেমে আসার আগেই অনুতপ্ত হয়ে ফিরে আসে, ক্ষমা চায় আর এমন কাজে আর না ফেরার পণ করে।"
+          },
+          {
+            "en": "Twenty Arabic words hold two conditions and a promise. The conditions sit in two short phrases, bi-jahala, in ignorance, and min qarib, from near; the promise is fa-ula'ika yatubu Allahu 'alayhim, it is those to whom Allah turns. Al-Qurtubi records a question of reach: some said the verse covers everyone who commits a sin, others that it speaks of the one who acted in ignorance, with repentance for every sinner established in another place. The next verse, 4:18, describes the door that closes. This article stays with the one that is open.",
+            "bn": "আরবিতে মাত্র বিশটি শব্দ, তাতে দুটি শর্ত আর একটি প্রতিশ্রুতি। শর্ত দুটি দুই ছোট বাক্যাংশে: বিজাহালাহ, অর্থাৎ অজ্ঞতাবশত, আর মিন কারীব, অর্থাৎ কাছ থেকে, অল্প সময়ের মধ্যে। প্রতিশ্রুতিটি হলো ফাউলাইকা ইয়াতূবুল্লাহু আলাইহিম: এরাই তারা, যাদের দিকে আল্লাহ ফিরে তাকান। আয়াতের পরিসর নিয়ে কুরতুবী একটি মতভেদ উল্লেখ করেন। কেউ বলেছেন, যে-ই গুনাহ করুক, আয়াতটি সবার জন্য। কেউ বলেছেন, এখানে কথা অজ্ঞতাবশত কাজ করা লোকের, আর সব গুনাহগারের তওবার কথা অন্য জায়গায় এসেছে। পরের আয়াত ৪:১৮ বলে কোন দরজা বন্ধ হয়ে যায়। এ লেখা থাকবে খোলা দরজাটার কাছেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Right He Wrote on Himself",
+          "bn": "নিজের উপর লিখে নেওয়া হক"
+        },
+        "p": [
+          {
+            "en": "What does it mean for repentance to be 'ala Allah, upon Allah? Al-Qurtubi says the phrase is not meant on its surface; the sense is: upon Allah's favour and His mercy to His servants, by His true promise and His truthful word. He brings the wording of 6:12, He has written mercy upon Himself, and glosses it as He promised it. He also lists verses in which Allah tells of accepting repentance, 42:25, 9:104 and 20:82, and says that His telling is what makes these things binding.",
+            "bn": "তওবা আলাল্লাহ, অর্থাৎ আল্লাহর উপর, কথাটার মানে কী? কুরতুবী বলেন, বাক্যটি বাইরের চেহারায় পড়ার জন্য নয়। অর্থ দাঁড়ায়: বান্দাদের প্রতি আল্লাহর অনুগ্রহ আর রহমতের উপর, তাঁর সত্য প্রতিশ্রুতি আর সত্য কথার ভিত্তিতে। তিনি ৬:১২ আয়াতের শব্দ টেনে আনেন: তিনি নিজের উপর রহমত লিখে নিয়েছেন। আর এর ব্যাখ্যা দেন এভাবে: তিনি এর প্রতিশ্রুতি দিয়েছেন। তওবা কবুলের কথা আল্লাহ যেসব আয়াতে জানিয়েছেন, কুরতুবী সেগুলোও গুনে দেখান: ৪২:২৫, ৯:১০৪ আর ২০:৮২। তাঁর কথা, আল্লাহ নিজে জানিয়েছেন বলেই এগুলো অবধারিত।"
+          },
+          {
+            "en": "Two other readings of the small word 'ala are recorded. Al-Baghawi gives al-Hasan's: the repentance meant is the one He accepts, so that 'ala stands for 'inda, with Allah. Al-Qurtubi has the same as a view held by some and says the meaning does not change: He has promised, and there is no breaking His promise, to accept repentance that meets its conditions. He also cites Abu Bakr ibn 'Abdus, for whom 'ala means min, repentance from Allah. Ma'arif al-Qur'an puts it plainly: what Allah takes upon Himself is a promise certain to be kept, though He owes no one anything.",
+            "bn": "ছোট্ট শব্দ আলা নিয়ে আরও দুটি পাঠ পাওয়া যায়। বাগাভী হাসানের মত আনেন: এখানে সেই তওবার কথা, যা আল্লাহ কবুল করেন। তাহলে আলা দাঁড়ায় ইন্দা অর্থে, অর্থাৎ আল্লাহর কাছে। কুরতুবীও এ মত কারও কারও কথা হিসেবে উল্লেখ করে বলেন, অর্থ একই থাকে। আল্লাহ ওয়াদা করেছেন, আর তাঁর ওয়াদার খেলাফ হয় না: শর্ত পূরণ করা তওবা তিনি কবুল করবেন। আবু বকর ইবন আবদূসের মতও তিনি আনেন, যাঁর কাছে আলা মানে মিন, অর্থাৎ আল্লাহর পক্ষ থেকে তওবা। মাআরিফুল কুরআন সোজা কথায় বলে: আল্লাহ নিজের উপর যা নেন, তা এমন ওয়াদা যা পূরণ হবেই। নইলে কারও কাছে তাঁর কোনো দেনা নেই।"
+          },
+          {
+            "en": "As-Sa'di adds a distinction. Allah's turning to His servants is of two kinds: granting them the success to repent, and accepting the repentance once they have made it. The repentance due upon Him here is a right He made due upon Himself, out of generosity and bounty. At-Tabari reads yatubu Allahu 'alayhim the same double way: He gives them a turning back to His obedience and accepts their return. Al-Qurtubi records a debate over a sincere repentance that meets every condition: Abu l-Ma'ali held its acceptance a strong likelihood, while Ibn 'Atiyya, like his father, held it certain. Both stand here unsettled.",
+            "bn": "সা'দী একটি পার্থক্য দেখান। বান্দার দিকে আল্লাহর ফিরে তাকানো দুই রকম। এক, তওবা করার তাওফীক দেওয়া। দুই, বান্দা তওবা করে ফেললে তা কবুল করা। এখানে আল্লাহর উপর যে তওবার দায়, তা এমন হক যা তিনি দয়া আর বদান্যতা থেকে নিজেই নিজের উপর ধার্য করেছেন। তাবারীও ইয়াতূবুল্লাহু আলাইহিম পড়েন এই দুই অর্থে: আল্লাহ তাদের নিজের আনুগত্যের দিকে ফেরার সুযোগ দেন, আর তারা যে ফেরা নিয়ে আসে তা গ্রহণ করেন। সব শর্ত পূরণ করা খাঁটি তওবা নিয়ে কুরতুবী একটি বিতর্কও উল্লেখ করেন। আবুল মাআলীর মতে তা কবুল হওয়া প্রবল সম্ভাবনা মাত্র। ইবন আতিয়্যা ও তাঁর পিতার মতে তা নিশ্চিত। দুটি মতই এখানে মীমাংসা ছাড়া রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ignorance Inside a Choice",
+          "bn": "জেনেশুনে করা অজ্ঞতা"
+        },
+        "p": [
+          {
+            "en": "The widest reading makes the evil deed itself the ignorance. At-Tabari gives it through Qatada from Abu l-'Aliya, that the Companions used to say every sin a servant commits is in ignorance, and through Qatada again, that the Companions met and held that everything by which Allah is disobeyed is jahala, deliberate or not. Mujahid: whoever disobeys his Lord is ignorant until he leaves off his sin; 'Ata' said the like. As-Suddi: as long as he disobeys Allah, he is ignorant. Ibn 'Abbas: it is from his ignorance that he did evil.",
+            "bn": "সবচেয়ে প্রশস্ত পাঠ বলে, মন্দ কাজটাই আসলে অজ্ঞতা। তাবারী তা আনেন কাতাদার সূত্রে আবুল আলিয়া থেকে: সাহাবীরা বলতেন, বান্দা যে গুনাহই করে, তা অজ্ঞতাবশত করে। কাতাদার আরেক বর্ণনায় আছে, সাহাবীরা একত্র হয়ে এই সিদ্ধান্তে পৌঁছেছিলেন যে, যা দিয়েই আল্লাহর নাফরমানি হয়, তা-ই জাহালাহ, ইচ্ছাকৃত হোক বা না হোক। মুজাহিদ বলেন, যে তার রবের নাফরমানি করে, গুনাহ ছেড়ে না দেওয়া পর্যন্ত সে অজ্ঞ। আতাও একই কথা বলেছেন। সুদ্দী বলেন, যতক্ষণ সে আল্লাহর নাফরমানি করছে, ততক্ষণ সে অজ্ঞ। ইবন আব্বাস (রাঃ) বলেন, অজ্ঞতা থেকেই সে মন্দ কাজটা করেছে।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, recites two lines of Surah Yusuf in support: 12:89, where Yusuf (AS) asks his brothers whether they know what they did to Yusuf and his brother when they were ignorant, and 12:33, and I would be among the ignorant. Ma'arif al-Qur'an presses the first: the brothers acted knowingly and on purpose, yet are called jahilun. Two other readings stand apart. Mujahid in another report, and ad-Dahhak, say al-jahala here is al-'amd, deliberate intent. 'Ikrima says the whole of this world is jahala; al-Qurtubi explains he means the worldly business that lies outside obedience to Allah.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ সমর্থনে সূরা ইউসুফের দুটি আয়াত পড়েন। একটি ১২:৮৯, যেখানে ইউসুফ (আঃ) ভাইদের জিজ্ঞেস করেন, অজ্ঞ থাকার সময় ইউসুফ আর তার ভাইয়ের সঙ্গে তোমরা কী করেছিলে, তা কি জানো? অন্যটি ১২:৩৩: আর আমি অজ্ঞদের দলে পড়ে যাব। মাআরিফুল কুরআন প্রথম আয়াতটির উপর জোর দেয়। ভাইয়েরা জেনেবুঝে, ইচ্ছা করেই কাজটা করেছিল, তবু তাদের বলা হয়েছে জাহিলূন। আরও দুটি পাঠ আলাদা পথে যায়। মুজাহিদের আরেক বর্ণনা আর দাহহাকের মতে এখানে জাহালাহ মানে আমদ, অর্থাৎ ইচ্ছাকৃত সংকল্প। ইকরিমা বলেন, গোটা দুনিয়াটাই জাহালাহ। কুরতুবী বুঝিয়ে দেন, তাঁর উদ্দেশ্য দুনিয়ার সেসব কাজ, যা আল্লাহর আনুগত্যের বাইরে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing the Sin, Missing Its Weight",
+          "bn": "গুনাহ জানা, ওজন না বোঝা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari settles on the first reading: their doing evil is the ignorance, whether they meant the sin or did not know what Allah has prepared for those who do it. He argues from Arabic usage. A person who does a thing on purpose is not called ignorant of it, unless the sense is that he misjudged its real benefit and harm, or did a deed that only the ignorant do. So people who sin knowing it is forbidden, and knowing its punishment, are still said to act bi-jahala: they did what only someone blind to Allah's great punishment would do.",
+            "bn": "তাবারী প্রথম পাঠটিকেই বেছে নেন: মন্দ কাজ করাটাই তাদের অজ্ঞতা, তারা গুনাহটা ইচ্ছা করে করুক, কিংবা এর কর্তার জন্য আল্লাহ কী প্রস্তুত রেখেছেন তা না জেনে করুক। তাঁর যুক্তি আরবি ভাষার ব্যবহার থেকে। যে জেনেশুনে কোনো কাজ করে, আরবরা তাকে সে বিষয়ে অজ্ঞ বলে না। বলে কেবল দুই অর্থে: হয় সে কাজটার আসল লাভক্ষতি বুঝতে পারেনি, নয়তো এমন কাজ করেছে যা অজ্ঞরাই করে। তাই যারা হারাম জেনে, শাস্তির কথাও জেনে গুনাহ করে, তাদের সম্পর্কেও বলা যায় তারা বিজাহালাহ করেছে। আল্লাহর কঠিন শাস্তির ব্যাপারে যে অন্ধ, সে-ই কেবল এমন কাজ করতে পারে।"
+          },
+          {
+            "en": "A narrower reading says they knew it was a sin but not what it would cost. Al-Baghawi gives it from al-Kalbi. At-Tabari reports it from some grammarians, that they did not grasp the full depth of its punishment, and al-Qurtubi names it as Ibn Furak's view, which Ibn 'Atiyya weakened and answered. At-Tabari objects that on this view there would be no repentance for anyone who knew the full weight and still repented soon. That, he says, runs against 25:70, except whoever repents, believes and does good, and against Prophetic reports he cites without a chain.",
+            "bn": "আরেকটি সংকীর্ণ পাঠ বলে, তারা জানত কাজটা গুনাহ, কিন্তু এর দাম কত তা জানত না। বাগাভী এ মত আনেন কালবী থেকে। তাবারী কিছু আরবি ভাষাবিদের নামে এটি উল্লেখ করেন: শাস্তির আসল গভীরতা তারা বোঝেনি। কুরতুবী বলেন, মতটা ইবন ফূরাকের, আর ইবন আতিয়্যা একে দুর্বল বলে খণ্ডন করেছেন। তাবারীর আপত্তি হলো, এ মত মানলে যে শাস্তির পুরো ওজন জেনেও গুনাহ করে তারপর তাড়াতাড়ি তওবা করে, তার জন্য কোনো তওবাই থাকে না। তাঁর মতে তা ২৫:৭০ আয়াতের বিপরীত, যেখানে বলা হয়েছে, তবে যে তওবা করে, ঈমান আনে আর নেক আমল করে। সনদ ছাড়া উল্লেখ করা কিছু নববী বর্ণনার কথাও তিনি এখানে টানেন।"
+          },
+          {
+            "en": "Az-Zajjaj, in al-Qurtubi, reads it as choosing the pleasure that passes over the pleasure that lasts; al-Baghawi gives the same unnamed. As-Sa'di lists three blindnesses: to the sin's outcome and the displeasure and punishment it brings, to Allah's gaze and watch over the sinner, and to what it does to faith, lessening it or ending it. Every sinner is ignorant in this sense, he says, even while knowing the prohibition; knowing it is in fact the condition for a punishable sin. Ma'arif al-Qur'an reports a consensus that the repentance of one who sinned deliberately can be accepted.",
+            "bn": "কুরতুবীর বর্ণনায় যাজ্জাজ বলেন, জাহালাহ মানে ক্ষণস্থায়ী মজাকে চিরস্থায়ী আনন্দের উপর বেছে নেওয়া। বাগাভীও কারও নাম না করে একই কথা আনেন। সা'দী তিনটি অন্ধত্বের কথা বলেন। এক, গুনাহের পরিণাম না বোঝা, এটা যে আল্লাহর অসন্তুষ্টি আর শাস্তি ডেকে আনে তা না বোঝা। দুই, আল্লাহ যে তাকে দেখছেন আর নজরে রাখছেন, তা ভুলে থাকা। তিন, গুনাহ ঈমানকে কমিয়ে দেয় বা মুছে দেয়, তা না বোঝা। তাঁর মতে এ অর্থে প্রত্যেক গুনাহগারই অজ্ঞ, হারাম জানা থাকলেও। আসলে হারাম জানাই শাস্তিযোগ্য গুনাহ হওয়ার শর্ত। মাআরিফুল কুরআন জানায়, জেনেশুনে করা গুনাহের তওবাও কবুল হতে পারে, এ বিষয়ে উম্মাহর ঐকমত্য আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Near Is Near",
+          "bn": "কাছ বলতে কত কাছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out the views on min qarib, from near. Some said: while still in health, before the final illness and death; so as-Suddi, and Ibn 'Abbas in Abu Salih's report, in life and health. Others said: before the angel of death is seen; so Ibn 'Abbas in 'Ali ibn Abi Talha's report, and ad-Dahhak, who adds that repenting once he looks at the angel is not his to have. Abu Mijlaz: a man remains within repentance until he sees the angels. Muhammad ibn Qays: until a sign of Allah and death come down on him.",
+            "bn": "মিন কারীব, অর্থাৎ কাছ থেকে: এর অর্থ নিয়ে পূর্বসূরিরা ভিন্ন ভিন্ন কথা বলেছেন। তাবারী মতগুলো সাজিয়ে দেন। কারও মতে, যতক্ষণ সুস্থ আছে, শেষ অসুখ আর মৃত্যুর আগে। সুদ্দী এ কথা বলেন, আবু সালিহের বর্ণনায় ইবন আব্বাসও (রাঃ): জীবন আর সুস্থতা থাকতে। আরেক দলের মতে, মৃত্যুর ফেরেশতাকে দেখার আগে। আলী ইবন আবী তালহার বর্ণনায় ইবন আব্বাস (রাঃ) এ কথা বলেন, দাহহাকও। দাহহাক যোগ করেন, ফেরেশতার দিকে তাকিয়ে তওবা করলে সে তওবা আর তার থাকে না। আবু মিজলায বলেন, ফেরেশতাদের না দেখা পর্যন্ত মানুষ তওবার সীমার ভেতরে থাকে। মুহাম্মদ ইবন কায়স বলেন, যতক্ষণ না আল্লাহর কোনো নিদর্শন আর মৃত্যু তার উপর নেমে আসে।"
+          },
+          {
+            "en": "A third group made all of life near. Ad-Dahhak in another report: everything before death is near. 'Ikrima: the whole world is near. Ibn Zayd: before death. In Ibn Kathir, al-Hasan al-Basri puts the line at the death rattle. At-Tabari's own choice: before death, while they can still understand Allah's command and prohibition, before they are overpowered in body and mind by the throes of the rattle. Repentance is remorse and a resolve not to return, he reasons, and both need a mind that holds them. If someone in that hour still reasons soundly and turns back, he would, if Allah wills, fall within the promise.",
+            "bn": "তৃতীয় একটি দল গোটা জীবনকেই কাছ ধরেছে। দাহহাকের আরেক বর্ণনা: মৃত্যুর আগের সব কিছুই কাছে। ইকরিমা: সারা দুনিয়াটাই কাছে। ইবন যায়দ: মৃত্যুর আগে। ইবন কাসীরের বর্ণনায় হাসান বসরী সীমা টানেন মৃত্যুর ঘড়ঘড়ানিতে। তাবারীর নিজের পছন্দ: মৃত্যুর আগে, যতক্ষণ মানুষ আল্লাহর আদেশ-নিষেধ বুঝতে পারে, মৃত্যুযন্ত্রণার ঘড়ঘড়ানি শরীর আর বুদ্ধিকে কাবু করে ফেলার আগে। তাঁর যুক্তি, তওবা মানে অনুশোচনা আর আর না ফেরার সংকল্প। দুটোর জন্যই এমন মন চাই, যা এগুলো ধরে রাখতে পারে। সেই সময়েও কেউ যদি সুস্থ মাথায় চিন্তা করে ফিরে আসে, তবে আল্লাহ চাইলে সে-ও প্রতিশ্রুতির ভেতরে পড়বে।"
+          },
+          {
+            "en": "Near can also be measured from the sin rather than from death. As-Sa'di keeps two possibilities open. The first: before death is seen, and repentance then is certainly accepted. The second: soon after the sin, so that whoever stops at once, turns to Allah and regrets is turned to, unlike someone who persists until his sins harden into settled traits, for whom a complete repentance becomes hard. Al-Qurtubi gives this second sense as a view held by some, and al-Baghawi has another: before the evil engulfs his good deeds and voids them. The commentators leave both measures standing.",
+            "bn": "কাছ মাপা যায় মৃত্যু থেকে নয়, গুনাহ থেকেও। সা'দী দুটি সম্ভাবনাই খোলা রাখেন। প্রথমটি: মৃত্যু চোখের সামনে আসার আগে। তখনকার তওবা নিশ্চিতভাবেই কবুল হয়। দ্বিতীয়টি: গুনাহের পরপরই। যে সঙ্গে সঙ্গে থেমে যায়, আল্লাহর দিকে ফেরে আর অনুতপ্ত হয়, আল্লাহ তার দিকে ফিরে তাকান। কিন্তু যে গুনাহে লেগে থাকে, এমনকি গুনাহগুলো তার ভেতরে স্থায়ী স্বভাব হয়ে বসে যায়, তার পক্ষে পূর্ণ তওবা কঠিন হয়ে পড়ে। কুরতুবী এই দ্বিতীয় অর্থকে কারও কারও মত হিসেবে আনেন। বাগাভী আনেন আরেকটি: মন্দ কাজ তার নেকিগুলোকে ঘিরে ফেলে নষ্ট করে দেওয়ার আগে। তাফসীরকারেরা দুই মাপকেই রেখে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Narrations Gathered at the Verse",
+          "bn": "আয়াতের পাশে জড়ো করা বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Qurtubi both bring a narration from Ibn 'Umar to this verse, on how long a servant's repentance stays open as death approaches. At-Tirmidhi records it, Jami' at-Tirmidhi 3537, and grades it hasan gharib, so it is mentioned here and not quoted. Ibn Majah 4253 has it through the same chain from 'Abd Allah ibn 'Amr; Ibn Kathir calls that a slip for Ibn 'Umar. Al-Qurtubi gives the reasoning of his school's scholars for repentance holding before the angels are seen: hope still remains, and remorse and the resolve to leave the deed are still possible.",
+            "bn": "ইবন কাসীর আর কুরতুবী দুজনেই এ আয়াতে ইবন উমর (রাঃ) থেকে একটি বর্ণনা আনেন। বিষয়: মৃত্যু ঘনিয়ে এলে বান্দার তওবার দরজা কতক্ষণ খোলা থাকে। তিরমিযী বর্ণনাটি সংকলন করেছেন, জামে তিরমিযী ৩৫৩৭, আর একে হাসান গরীব বলেছেন। তাই এখানে কেবল উল্লেখ করা হলো, উদ্ধৃত করা হলো না। ইবন মাজাহ ৪২৫৩ একই সনদে বর্ণনাটি এনেছেন আবদুল্লাহ ইবন আমর (রাঃ) থেকে। ইবন কাসীর বলেন, এটা ভুল, বর্ণনাকারী আসলে ইবন উমর (রাঃ)। ফেরেশতাদের দেখার আগ পর্যন্ত তওবা কেন টেকে, কুরতুবী তাঁর মাযহাবের আলিমদের যুক্তি আনেন: তখনও আশা বাকি থাকে, আর অনুশোচনা ও কাজটা ছেড়ে দেওয়ার সংকল্প তখনও সম্ভব।"
+          },
+          {
+            "en": "Ibn Kathir gathers more under the verse: a report of four Companions in Imam Ahmad's Musnad, reports from Ibn Marduwayh, a report from Ibn 'Umar that at-Tayalisi records, and mursal reports from al-Hasan and Bashir ibn Ka'b that at-Tabari also gives. A report about Iblis's vow and Allah's answer comes as Abu Qilaba's saying and, through Abu Sa'id, in Ahmad and al-Baghawi. The tafsirs relay these; none was confirmed in a collection here, so none is quoted. Ibn Kathir's conclusion: whoever repents while still hoping to live is accepted; once life is despaired of and the angel seen, no repentance is accepted.",
+            "bn": "ইবন কাসীর এ আয়াতের অধীনে আরও বর্ণনা জড়ো করেন: ইমাম আহমদের মুসনাদে চারজন সাহাবীর একটি বর্ণনা, ইবন মারদুওয়াইহের কিছু বর্ণনা, তায়ালিসীর সংকলিত ইবন উমর (রাঃ) থেকে একটি বর্ণনা, আর হাসান ও বাশীর ইবন কা'বের মুরসাল বর্ণনা, যা তাবারীও এনেছেন। ইবলিসের শপথ আর আল্লাহর জবাব নিয়ে একটি বর্ণনা এসেছে আবু কিলাবার উক্তি হিসেবে, আর আবু সাঈদের সূত্রে আহমদ ও বাগাভীতে। তাফসীরগুলো এসব বর্ণনা উল্লেখ করে, কিন্তু কোনো হাদীস সংকলনে মিলিয়ে দেখা হয়নি, তাই এখানে কোনোটিই উদ্ধৃত হয়নি। ইবন কাসীরের সিদ্ধান্ত: বাঁচার আশা থাকতে যে তওবা করে, তার তওবা কবুল হয়। জীবনের আশা ফুরিয়ে গেলে আর ফেরেশতা দেখা দিলে কোনো তওবা আর কবুল হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing Who Means It",
+          "bn": "কে খাঁটি, তিনি জানেন"
+        },
+        "p": [
+          {
+            "en": "The verse closes: wa kana Allahu 'aliman hakima. At-Tabari: He has always known His servants who come back to Him in obedience after turning away, and He is Wise in turning to whoever repents. As-Sa'di: by His knowledge He tells true repentance from false and repays each as it deserves; by His wisdom He grants the success to repent to whom His wisdom and mercy require, and withholds it from whom His wisdom and justice require.",
+            "bn": "আয়াত শেষ হয় এই কথায়: ওয়া কানাল্লাহু আলীমান হাকীমা। তাবারী বলেন, মুখ ফিরিয়ে নেওয়ার পর যে বান্দারা আবার আনুগত্য নিয়ে তাঁর কাছে ফেরে, তিনি তাদের বরাবরই জানেন। আর যে তওবা করে, তার দিকে ফিরে তাকানোয় তিনি প্রজ্ঞাময়, সা'দী বলেন, জ্ঞান দিয়ে তিনি সত্য তওবা আর মিথ্যা তওবা আলাদা করেন, প্রত্যেককে তার প্রাপ্য দেন। প্রজ্ঞা দিয়ে তিনি তওবার তাওফীক দেন তাকে, যার বেলায় তাঁর প্রজ্ঞা আর রহমত তা চায়। আর তাওফীক থেকে বঞ্চিত রাখেন তাকে, যার বেলায় তাঁর প্রজ্ঞা আর ইনসাফ তা চায়।"
+          },
+          {
+            "en": "What makes a repentance sound? Al-Qurtubi notes the community's agreement that repentance is obligatory on believers, citing 24:31, and lists four conditions: remorse in the heart, leaving the sin at once, resolving not to return to its like, and doing all of it out of shame before Allah, not before anyone else. Ma'arif al-Qur'an adds making amends: returning what was taken, asking pardon of whoever was hurt, and making up missed prayers, fasts and zakah.",
+            "bn": "তওবা খাঁটি হয় কিসে? কুরতুবী জানান, মুমিনদের উপর তওবা ফরয, এ বিষয়ে উম্মাহ একমত। দলিল হিসেবে তিনি ২৪:৩১ আয়াত আনেন। তারপর চারটি শর্ত গুনে দেন: অন্তরে অনুশোচনা, তখনই গুনাহ ছেড়ে দেওয়া, এমন কাজে আর না ফেরার সংকল্প, আর এসব কিছু করা আল্লাহর প্রতি লজ্জা থেকে, অন্য কারও ভয়ে বা লজ্জায় নয়। মাআরিফুল কুরআন যোগ করে ক্ষতিপূরণের কথা: যা কেড়ে নেওয়া হয়েছে তা ফিরিয়ে দেওয়া, যাকে কষ্ট দেওয়া হয়েছে তার কাছে মাফ চাওয়া, ছুটে যাওয়া নামায, রোযা আর যাকাত আদায় করে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before It Sets Into Habit",
+          "bn": "অভ্যাসে জমে যাওয়ার আগে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the practical edge. Most often the person who keeps sinning with full knowledge, careless of Allah's gaze, is not given the means to repent; yet Allah may still grant even him a complete repentance that wipes out what went before. Mercy and success, though, lie nearer to the one who turns back early. Al-Qurtubi makes the same point his own way: hurrying while in health is better, and leaves more room in a life for good deeds.",
+            "bn": "সা'দী এখান থেকে কাজের কথাটা বের করেন। যে পুরোপুরি জেনেবুঝে গুনাহ করতেই থাকে, আল্লাহর নজরকে তুচ্ছ করে, বেশির ভাগ সময় তার তওবার উপায়ই জোটে না। তবু আল্লাহ চাইলে তাকেও পূর্ণ তওবার তাওফীক দিতে পারেন, যা আগের সব গুনাহ মুছে দেয়। তবে রহমত আর তাওফীক তারই বেশি কাছে, যে তাড়াতাড়ি ফেরে। কুরতুবী নিজের ভঙ্গিতে একই কথা বলেন: সুস্থ থাকতেই তওবায় তাড়াহুড়া করা উত্তম, তাতে জীবনে নেক আমলের জন্য জায়গাও বেশি থাকে।"
+          },
+          {
+            "en": "Al-Qurtubi quotes a couplet of Mahmud al-Warraq: send ahead for yourself a repentance to hope in, before death and before tongues are held; hasten with it before souls are shut, for it is a store and a gain for whoever turns back and does good. The verse names no group. It describes an ordinary believer's failing, and it is a mirror for the reader, not a measure for anyone else's standing with Allah.",
+            "bn": "কুরতুবী মাহমূদ আল-ওয়াররাকের দুটি পঙক্তি উদ্ধৃত করেন। তার ভাব এমন: মৃত্যুর আগে, জিহ্বা আটকে যাওয়ার আগে, নিজের জন্য আশা জাগানো তওবা আগেভাগে পাঠিয়ে দাও। প্রাণের দুয়ার বন্ধ হওয়ার আগে তাড়াতাড়ি করো। যে ফিরে আসে আর সৎকাজ করে, তার জন্য এ তওবা সঞ্চয়, এ তওবা লাভ। আয়াতটি কোনো দলের নাম নেয় না। এতে আছে সাধারণ মুমিনের সাধারণ পদস্খলনের ছবি। এ পাঠকের নিজের জন্য আয়না, আল্লাহর কাছে অন্য কারও অবস্থান মাপার দাঁড়িপাল্লা নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "4:19-21": {
     "sections": [
       {

@@ -42303,6 +42303,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The message has been delivered in full, and on that Day every messenger will witness to it; let what has reached you become something you act on.",
     "lessonBn": "বার্তা পুরোপুরি পৌঁছে দেওয়া হয়েছে, আর সেদিন প্রত্যেক রাসূল তার সাক্ষ্য দেবেন। আপনার কাছে যা পৌঁছেছে, তাকে আমলে পরিণত করুন।"
+  },
+  "4:17": {
+    "reflectionEn": "Most of us do not sin by accident. We know the rule, we feel the pull, and we choose. So it is striking that Allah describes the people whose repentance He has taken upon Himself as those who do wrong in ignorance. Read closely, the ignorance is not of the rule. It is the blindness of the moment: forgetting what the deed costs, where it leads and Who is watching. Then a second condition follows: they turn back soon. The door stays open while there is life, yet a wrong left standing can settle into a habit. What am I quietly calling later? And what have I let sit in me so long that turning back feels harder than it should?",
+    "reflectionBn": "আমাদের বেশির ভাগ গুনাহ ভুল করে হয় না। নিয়ম জানি, টানটা টের পাই, তারপর নিজেই বেছে নিই। তাই আয়াতটা থমকে দেয়। আল্লাহ যাদের তওবা কবুল করার দায় নিজের উপর নিয়েছেন, তাদের পরিচয় দিচ্ছেন এভাবে: যারা অজ্ঞতাবশত মন্দ কাজ করে। একটু খেয়াল করলে বোঝা যায়, এ অজ্ঞতা নিয়ম না জানার নয়। এ হলো মুহূর্তের অন্ধত্ব। কাজটার দাম কত, শেষে কোথায় নিয়ে যায়, আর কে দেখছেন, সেই মুহূর্তে সব ভুলে যাওয়া। তারপর দ্বিতীয় শর্ত: তারা দেরি না করে ফিরে আসে। জীবন যতক্ষণ আছে, দরজা খোলা। তবু যে অন্যায় ফেলে রাখা হয়, তা ধীরে ধীরে অভ্যাস হয়ে বসে যেতে পারে। আমি চুপচাপ কোন কাজটাকে 'পরে' বলে সরিয়ে রাখছি? আর কোন জিনিস এত দিন ভেতরে জমতে দিয়েছি যে এখন ফেরাটাই কঠিন লাগছে?",
+    "pointsEn": [
+      "When I last did something I knew was wrong, what exactly had I stopped seeing in that moment: its cost, its end, or the One watching?",
+      "Is there a wrong I keep meaning to repent from later, and what am I waiting for?",
+      "Which of my faults has been repeated so often that it now feels like part of who I am rather than something I did?",
+      "When I do repent, is there remorse, a real stop and a resolve, or only words?",
+      "Do I treat Allah's promise to accept repentance as a reason to return quickly, or as a reason to delay?"
+    ],
+    "pointsBn": [
+      "শেষবার জেনেশুনে যে ভুলটা করেছি, সেই মুহূর্তে ঠিক কী আমার চোখের আড়াল হয়ে গিয়েছিল: কাজটার দাম, তার পরিণাম, নাকি যিনি দেখছেন তিনি?",
+      "এমন কোনো গুনাহ কি আছে যার তওবা 'পরে করব' বলে ফেলে রেখেছি? কিসের অপেক্ষায় আছি?",
+      "আমার কোন দোষটা এতবার ঘটেছে যে এখন সেটাকে একবারের কাজ মনে হয় না, মনে হয় আমার স্বভাবেরই অংশ?",
+      "যখন তওবা করি, তাতে কি অনুশোচনা, সত্যিকারের থেমে যাওয়া আর না ফেরার সংকল্প থাকে, নাকি শুধু মুখের কথা?",
+      "তওবা কবুলের যে প্রতিশ্রুতি আল্লাহ দিয়েছেন, সেটা কি আমাকে তাড়াতাড়ি ফিরতে ডাকে, নাকি দেরি করার অজুহাত জোগায়?"
+    ],
+    "lessonEn": "Every sin is a moment of forgetting what it costs and Who sees it; turn back to Allah soon, before the habit settles and before death arrives.",
+    "lessonBn": "প্রতিটি গুনাহ এমন এক মুহূর্ত, যখন মানুষ ভুলে যায় এর দাম কত আর কে দেখছেন। অভ্যাস জেঁকে বসার আগে, মৃত্যু আসার আগে, দেরি না করে আল্লাহর দিকে ফিরে আসুন।"
   }
 };
 
