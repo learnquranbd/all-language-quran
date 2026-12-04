@@ -311,6 +311,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "101:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words Past the Scales",
+          "bn": "পাল্লার পরে চারটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-huwa fi 'ishatin radiya: then he will be in a life that is radiya. In Arabic the verse is four words, the same count as 101:6 before it and 101:8 after it. The English translation in this app renders it he will be in a pleasant life, and the Bengali has him living a happy life. The opening fa, then, ties it to 101:6, as for the one whose scales are heavy, so that the two verses read as one sentence: a condition, and what follows from it.",
+            "bn": "ফাহুয়া ফী ঈশাতির রাদিয়া: তারপর সে থাকবে এমন এক জীবনে, যা রাদিয়া। আরবিতে আয়াতটিতে চারটি শব্দ, ঠিক আগের ১০১:৬ আর পরের ১০১:৮ আয়াতের সমান। এই অ্যাপের ইংরেজি অনুবাদ বলছে, সে থাকবে আনন্দময় জীবনে, আর বাংলা অনুবাদে আছে, সে সুখী জীবন যাপন করবে। শুরুর ফা শব্দটির অর্থ তারপর। এটি আয়াতটিকে বেঁধে দেয় ১০১:৬ আয়াতের সঙ্গে, যেখানে বলা হয়েছে যার পাল্লা ভারী হবে তার কথা। ফলে দুই আয়াত মিলে একটিই বাক্য: আগে শর্ত, পরে তার ফল।"
+          },
+          {
+            "en": "The surah has spent five verses on the Striker before this. It named the Day, asked twice what it is, and then gave two pictures: people like scattered moths in 101:4, and mountains like fluffed wool in 101:5. Only then does it turn to outcomes, and it gives the first of them to the person whose scales are heavy. The other outcome follows in 101:8 and 101:9, which this study leaves to their own place. Here the subject is the pleasant life alone.",
+            "bn": "এর আগে পাঁচটি আয়াত জুড়ে সূরাটি কথা বলেছে আল-কারিআ, মহা আঘাতকারীকে নিয়ে। দিনটির নাম নিয়েছে, দুবার জিজ্ঞেস করেছে সেটা কী। তারপর দুটি ছবি দিয়েছে। ১০১:৪ আয়াতে মানুষ বিক্ষিপ্ত পতঙ্গের মতো, আর ১০১:৫ আয়াতে পাহাড় ধুনা পশমের মতো। এরপরই সূরা আসে পরিণামের কথায়, আর প্রথম পরিণামটি সে দেয় ভারী পাল্লার মানুষকে। অন্য পরিণামের কথা আছে ১০১:৮ ও ১০১:৯ আয়াতে, সেগুলো তাদের নিজের জায়গায় থাকুক। এখানে আলোচনা কেবল সুখের জীবন নিয়ে।"
+          },
+          {
+            "en": "The adjective is where the commentators slow down. Radiya has the shape of an agent noun, the form for one who does something, so taken at face value it means pleased. Yet it is the person, not the life, who is usually said to be pleased. Al-Qurtubi names the form outright when he sets out one of the readings: the life, he says there, is fa'ila li-r-rida, a doer of pleasing. The commentators divide over what that means, and each side pictures the life differently.",
+            "bn": "তাফসীরকারেরা থেমে দাঁড়ান বিশেষণটির কাছে এসে। রাদিয়া শব্দের গড়ন কর্তাবাচক, অর্থাৎ যে কাজটা করে তার রূপ। তাই সোজাসুজি ধরলে এর মানে দাঁড়ায় খুশি। অথচ খুশি তো সাধারণত হয় মানুষ, জীবন নয়। কুরতুবী একটি ব্যাখ্যা তুলে ধরার সময় গড়নটির নাম সরাসরি বলে দেন। সেখানে তিনি জীবনকে বলেন ফাইলা লির-রিদা, অর্থাৎ যে খুশি করে। এর মানে কী, তা নিয়ে তাফসীরকারদের পথ আলাদা হয়ে যায়। আর প্রত্যেক পক্ষ জীবনটার ছবি আঁকে আলাদা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Life He Was Pleased With",
+          "bn": "যে জীবনে সে খুশি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari carries, by a chain through Waki' and Sufyan to Ibn Abi Najih, the explanation of Mujahid: fi 'ishatin radiya means in a life that he has been pleased with, in Paradise. The life is the thing approved, and the man is the one who approves it. Al-Baghawi gives the same sense in one word, mardiyya, pleased-with, and adds in Paradise. Al-Qurtubi opens his own comment the same way: 'aysh mardi, a pleasing life, one that its owner is pleased with.",
+            "bn": "তাবারী ওয়াকী ও সুফিয়ান হয়ে ইবন আবী নাজীহ পর্যন্ত এক সনদে মুজাহিদের ব্যাখ্যা এনেছেন। ফী ঈশাতির রাদিয়া মানে, এমন জীবনে যাতে সে খুশি হয়েছে, জান্নাতে। এখানে পছন্দের বস্তু জীবনটা, আর পছন্দ করছে মানুষটি। বাগাভী একই অর্থ দেন এক শব্দে: মারদিয়্যা, অর্থাৎ যাতে খুশি হওয়া যায়। সঙ্গে যোগ করেন, জান্নাতে। কুরতুবীও নিজের আলোচনা শুরু করেন একইভাবে: আইশ মারদি, সন্তোষের জীবন, যাতে তার মালিক খুশি।"
+          },
+          {
+            "en": "Al-Baghawi then quotes the grammarian az-Zajjaj in a slightly different turn of phrase: dhat rida, a life possessed of pleasing, which its owner is pleased with. Az-Zajjaj does not make the life an agent that acts. He makes it the bearer of a quality, a life that has pleasing in it, and then names who enjoys that quality. His last words land where Mujahid's did: the owner of that life is content with it, and nothing in the phrase asks the life itself to do anything.",
+            "bn": "এরপর বাগাভী ব্যাকরণবিদ যাজ্জাজের কথা আনেন, একটু ভিন্ন ভঙ্গিতে: যাতা রিদা, সন্তোষ-ধারণকারী জীবন, যাতে তার মালিক খুশি। যাজ্জাজ জীবনকে কাজের কর্তা বানান না। তিনি জীবনকে দেখেন একটি গুণের ধারক হিসেবে, এমন জীবন যার ভেতরে সন্তোষ আছে। তারপর বলে দেন সে গুণ ভোগ করে কে। তাঁর কথা শেষ হয় ঠিক মুজাহিদের জায়গায়: সে জীবনের মালিক তাতে তৃপ্ত। জীবনকে নিজে কিছু করতে হয়, এমন কিছু তাঁর কথায় নেই।"
+          },
+          {
+            "en": "On this first reading, the active form of radiya points past the life to the person. The pleasure belongs to him, and the life is its object, much as we call a day happy because of the person who lives it. Mujahid, al-Baghawi and the opening line of al-Qurtubi give this sense as the meaning, without any qualification. It is the plain reading, and it asks little of the imagination: a life its owner approves of, in Paradise.",
+            "bn": "এই প্রথম ব্যাখ্যায় রাদিয়া শব্দের কর্তাবাচক রূপ জীবন ছাড়িয়ে ইঙ্গিত করে মানুষটির দিকে। খুশিটা তার, আর জীবনটা সেই খুশির বিষয়। যেমন কোনো দিনকে আমরা আনন্দের দিন বলি, যে মানুষ দিনটা কাটায় তার আনন্দের কারণে। মুজাহিদ, বাগাভী আর কুরতুবীর প্রথম বাক্য কোনো শর্ত ছাড়াই এই অর্থটি দেন। এটাই সহজ পাঠ, কল্পনার উপর খুব বেশি ভার দেয় না: জান্নাতে এমন এক জীবন, যা তার মালিকের মনঃপূত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Life That Does the Pleasing",
+          "bn": "যে জীবন নিজেই খুশি করে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then records a second reading, under the words it is said. Radiya here is a true doer of pleasing, and the pleasing it does is softness and yielding to its people. The verb, he explains, belongs to the life itself, because it gave contentment from its own side. He adds a definition that this reading rests on: al-'isha is a word that gathers together the blessings that are in Paradise. So the whole of that life, and each thing within it, is pictured as giving way.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' কথাটি দিয়ে দ্বিতীয় একটি ব্যাখ্যা আনেন। এখানে রাদিয়া সত্যিকার অর্থেই খুশি করার কর্তা। আর সেই খুশি করা মানে কোমল হওয়া, জান্নাতবাসীর কাছে বশ মানা। তিনি বুঝিয়ে বলেন, ক্রিয়াটা জীবনেরই, কারণ জীবন নিজের দিক থেকে সন্তোষ দিয়েছে। এ ব্যাখ্যা যে সংজ্ঞার উপর দাঁড়িয়ে, তাও তিনি যোগ করেন: আল-ঈশা এমন শব্দ, যা জান্নাতের সব নিয়ামতকে এক করে। ফলে পুরো জীবনটা, আর তার ভেতরের প্রতিটি জিনিস, ছবিতে ধরা দেয় নুয়ে পড়া অবস্থায়।"
+          },
+          {
+            "en": "He gives examples. The raised couches stand high, he says, and when a friend of Allah draws near them they lower themselves until he is settled upon them, and then rise again as they were. The tree is the same: its branches are high, and when the friend of Allah wants its fruit they hang down to him until he takes it, sitting or standing. Al-Qurtubi links this to the words qutufuha daniya, its clusters hanging near, which are 69:23.",
+            "bn": "তিনি উদাহরণও দেন। উঁচু করে রাখা আসনগুলো উঁচুতেই থাকে। আল্লাহর কোনো ওলী কাছে এলে সেগুলো নিচে নেমে আসে, যতক্ষণ না তিনি তাতে ঠিকমতো বসেন। তারপর আবার আগের মতো উঁচু হয়ে যায়। গাছের বেলাতেও একই কথা। তার ডালপালা উঁচুতে, কিন্তু আল্লাহর ওলী ফল চাইলে ডাল তাঁর দিকে ঝুলে নামে, আর তিনি বসে বা দাঁড়িয়ে তা পেড়ে নেন। কুরতুবী এ কথাকে জুড়ে দেন কুতূফুহা দানিয়া শব্দের সঙ্গে, যার অর্থ তার ফলের গুচ্ছ কাছে ঝুলে থাকবে। এটি ৬৯:২৩ আয়াত।"
+          },
+          {
+            "en": "Wherever such a person walks, al-Qurtubi goes on, or moves from place to place, a river runs with him where he wills, upward and downward. He connects this to yufajjirunaha tafjira, they make it gush forth abundantly, from 76:6, where the Qur'an speaks of a spring the servants of Allah drink from. He also brings a report introduced only as in the khabar, with no source or chain, on how such streams flow; this study notes it and builds nothing on it. His summary: all these things are a life that gave contentment from itself.",
+            "bn": "কুরতুবী আরও বলেন, এমন মানুষ যেখানেই হাঁটেন বা এক জায়গা থেকে অন্য জায়গায় যান, একটি নহর তাঁর সঙ্গে বয়ে চলে, তিনি যেদিকে চান সেদিকে, উঁচুতে বা নিচুতে। তিনি এটাকে মেলান ইউফাজ্জিরূনাহা তাফজীরা কথাটির সঙ্গে, অর্থাৎ তারা একে প্রবাহিত করবে প্রচুর ধারায়। কথাটি ৭৬:৬ আয়াতের, যেখানে কুরআন এমন এক ঝরনার কথা বলে যা থেকে আল্লাহর বান্দারা পান করবে। তিনি 'খবরে আছে' বলে একটি বর্ণনাও আনেন এসব নহর কীভাবে বয় তা নিয়ে, কোনো সূত্র বা সনদ ছাড়া। এ আলোচনা সেটুকু উল্লেখ করেই থামছে, তার উপর কিছু দাঁড় করাচ্ছে না। তাঁর সারকথা: এসবই এমন জীবন, যা নিজে থেকে সন্তোষ দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Reading Set Aside",
+          "bn": "দুই ব্যাখ্যাই রইল"
+        },
+        "p": [
+          {
+            "en": "The two readings differ in where they place the pleasure. On Mujahid's reading, al-Baghawi's and al-Qurtubi's opening line, the person is pleased and the life is pleasing to him. On the reading al-Qurtubi gives as it is said, the life is the active one: it yields, lowers itself and follows. Az-Zajjaj, as al-Baghawi quotes him, stands nearer the first, since his words end with the owner being pleased. Al-Qurtubi lists both, and the passage consulted does not weigh one against the other.",
+            "bn": "দুই ব্যাখ্যার পার্থক্য হলো, খুশিটা তারা কোথায় রাখে। মুজাহিদের ব্যাখ্যায়, বাগাভীর কথায় আর কুরতুবীর প্রথম বাক্যে খুশি হয় মানুষটি, আর জীবনটা তার কাছে প্রিয়। কুরতুবী 'বলা হয়' দিয়ে যে ব্যাখ্যা আনেন, তাতে সক্রিয় জীবন নিজেই। সে বশ মানে, নুয়ে আসে, সঙ্গে চলে। বাগাভী যাজ্জাজের যে কথা উদ্ধৃত করেন, তা প্রথম ব্যাখ্যারই কাছাকাছি, কারণ তাঁর কথার শেষে মালিকই খুশি। কুরতুবী দুটোই উল্লেখ করেন। যে অংশটি দেখা হয়েছে, সেখানে তিনি একটিকে অন্যটির উপর প্রাধান্য দেননি।"
+          },
+          {
+            "en": "This study does not choose between them either. Nothing in the texts consulted sets the two against each other, and a life that yields to its people could also be a life they are pleased with. Still, they are two readings of one word, and the honest course is to keep both, each with the names that carry it. What a reader can hold from either is that the word describes a life with nothing in it at odds with the one who lives it.",
+            "bn": "এ আলোচনাও দুইয়ের মধ্যে কোনোটি বেছে নিচ্ছে না। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই দুই ব্যাখ্যাকে পরস্পরের বিরুদ্ধে দাঁড় করায়নি। আর যে জীবন বাসিন্দাদের কাছে বশ মানে, তাতে তারা খুশিও থাকতে পারে। তবু এগুলো একই শব্দের দুটি ব্যাখ্যা। তাই সৎ পথ হলো দুটোই রেখে দেওয়া, যার যার বাহকের নামসহ। পাঠক যে ব্যাখ্যাই ধরুন, একটি কথা হাতে থাকে: শব্দটি এমন জীবনের বর্ণনা দেয়, যার কোনো কিছুই তার বাসিন্দার বিপরীতে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where That Life Is Lived",
+          "bn": "সে জীবনের ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "On the place there is no disagreement in the texts consulted. Ibn Kathir's Arabic comment on this verse is three words: ya'ni fi al-janna, meaning in Paradise. At-Tabari carries the same words from Qatada, by a chain through Bishr, Yazid and Sa'id. Mujahid's explanation, quoted above, also ends in Paradise. The Muyassar paraphrases 101:6 and 101:7 together: as for the one whose scales of good deeds outweigh, he is in a pleasing life, in Paradise. As-Sa'di says simply: in the Gardens of Bliss, jannat an-na'im.",
+            "bn": "জায়গা নিয়ে যে তাফসীরগুলো দেখা হয়েছে, তাতে কোনো মতভেদ নেই। এ আয়াতে ইবন কাসীরের আরবি মন্তব্য মাত্র তিনটি শব্দ: ইয়ানী ফিল জান্নাহ, অর্থাৎ জান্নাতে। তাবারী বিশর, ইয়াযীদ ও সাঈদের সনদে কাতাদা থেকে ঠিক একই কথা এনেছেন। ওপরে উদ্ধৃত মুজাহিদের ব্যাখ্যাও শেষ হয়েছে জান্নাতে গিয়ে। মুয়াসসার ১০১:৬ ও ১০১:৭ আয়াত একসঙ্গে ব্যাখ্যা করে: যার নেকির পাল্লা ভারী হবে, সে থাকবে সন্তোষের জীবনে, জান্নাতে। সা'দী বলেন আরও সংক্ষেপে: জান্নাতুন নাঈমে, নিয়ামতে ভরা জান্নাতে।"
+          },
+          {
+            "en": "The Qur'an uses the identical four words once more. In 69:21, in the surah of the Inevitable, it says fa-huwa fi 'ishatin radiya, and the verse after it, 69:22, sets that life in an elevated garden. The phrase is the same in both places, letter for letter. This study notes the echo and leaves al-Haqqa to its own place; the commentators consulted on 101:7 do not cite it.",
+            "bn": "ঠিক এই চারটি শব্দ কুরআনে আরেকবার এসেছে। সূরা আল-হাক্কার ৬৯:২১ আয়াতে আছে ফাহুয়া ফী ঈশাতির রাদিয়া, আর তার পরের আয়াত ৬৯:২২ সে জীবনকে স্থাপন করে সুউচ্চ জান্নাতে। দুই জায়গায় কথাটা হুবহু এক, অক্ষরে অক্ষরে। এ আলোচনা মিলটুকু লক্ষ করেই থামছে, সূরা আল-হাক্কার আলোচনা তার নিজের জায়গায়। ১০১:৭ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, সেগুলো ওই আয়াতের উল্লেখ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Makes a Scale Heavy",
+          "bn": "পাল্লা ভারী হয় কিসে"
+        },
+        "p": [
+          {
+            "en": "The pleasant life is promised on one condition, the heavy scale of 101:6. Ibn Kathir explains it in the English abridgement of his tafsir: his good deeds are more than his bad deeds. He explains the light scale of 101:8 in the same terms, as bad deeds outnumbering good ones. The Muyassar's paraphrase, speaking of the scales of good deeds outweighing, points the same way. On this account the heaviness is a balance between two sides of a single person's record.",
+            "bn": "সুখের জীবনের প্রতিশ্রুতি একটি শর্তে বাঁধা, ১০১:৬ আয়াতের ভারী পাল্লা। ইবন কাসীরের তাফসীরের ইংরেজি সংক্ষেপে এর ব্যাখ্যা আছে: তার নেক আমল মন্দ আমলের চেয়ে বেশি। ১০১:৮ আয়াতের হালকা পাল্লাও তিনি ব্যাখ্যা করেন একইভাবে, মন্দ আমল নেক আমলের চেয়ে বেশি হওয়া। মুয়াসসারও নেকির পাল্লা ভারী হওয়ার কথা বলে, একই দিকে ইঙ্গিত করে। এ হিসাবে ভারী হওয়া মানে একই মানুষের আমলনামার দুই দিকের তুলনা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads it differently. It says that reconciling the narrations and verses on the subject suggests two weighings on the Plain of Resurrection. The first separates believers from non-believers: a record that contains iman will be heavy, and a record without it light. The second distinguishes the good and bad deeds of believers. The reference in this surah, it says, is probably to the first, in which every believer's scale is heavy regardless of his other deeds, and an unbeliever's light even if he did some good.",
+            "bn": "মাআরিফুল কুরআন বিষয়টি পড়ে অন্যভাবে। এর বক্তব্য, এ বিষয়ের বর্ণনা আর আয়াতগুলো মিলিয়ে দেখলে মনে হয় হাশরের ময়দানে ওজন হবে দুটি ধাপে, দুবার। প্রথমবার মুমিনদের আলাদা করা হবে কাফিরদের থেকে। যে আমলনামায় ঈমান আছে তা ভারী হবে, যাতে নেই তা হালকা। দ্বিতীয়বার মুমিনদের নেক ও মন্দ আমলের পার্থক্য করা হবে। মাআরিফুল কুরআনের মতে এ সূরায় সম্ভবত প্রথম ওজনের কথা। তখন প্রত্যেক মুমিনের পাল্লা ভারী হবে, তার বাকি আমল যেমনই হোক। আর কাফিরের পাল্লা হালকা হবে, যদিও সে কিছু ভালো কাজ করে থাকে।"
+          },
+          {
+            "en": "It adds, from the commentary called Mazhari, that the Qur'an, when it speaks of reward and punishment, generally sets unbelievers against righteous believers, as the complete believers, and is generally silent on believers who mixed righteous and unrighteous deeds. It refers readers to its own third volume for the full treatment. The texts consulted therefore hold two accounts of the heavy scale: Ibn Kathir's balance of good over bad, and Ma'arif's first weighing by iman, which it offers as probable. This study sets both down and settles neither.",
+            "bn": "মাযহারী নামের তাফসীর থেকে মাআরিফুল কুরআন আরও যোগ করে: পুরস্কার ও শাস্তির কথা বলার সময় কুরআন সাধারণত কাফিরদের মুখোমুখি দাঁড় করায় নেককার মুমিনদের, কারণ তারাই পূর্ণ মুমিন। আর যে মুমিনদের ভালো-মন্দ দুই রকম আমলই আছে, তাদের ব্যাপারে কুরআন সাধারণত নীরব। পুরো আলোচনার জন্য মাআরিফুল কুরআন পাঠককে পাঠায় তার নিজের তৃতীয় খণ্ডে। তাহলে দেখা তাফসীরগুলোতে ভারী পাল্লার দুটি ব্যাখ্যা পাওয়া গেল। ইবন কাসীরের মতে মন্দের চেয়ে নেকি বেশি হওয়া, আর মাআরিফুল কুরআনের মতে ঈমানের প্রথম ওজন, যাকে সে সম্ভাব্য বলে। এ আলোচনা দুটোই লিখে রাখছে, কোনোটির পক্ষে রায় দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighed Rather Than Counted",
+          "bn": "গোনা নয়, ওজন"
+        },
+        "p": [
+          {
+            "en": "Ma'arif closes its comment on the surah with a principle it asks the reader to note: on the Day of Judgment human deeds will not be counted but weighed. Fewer good deeds done with a high degree of faith and sincerity, and in accordance with the Sunnah, will be heavier than many good deeds, prayers, fasting, charity and pilgrimage, done with a lesser degree of faith and sincerity, or not completely in accordance with the Sunnah.",
+            "bn": "সূরার আলোচনা শেষ করতে গিয়ে মাআরিফুল কুরআন একটি মূলনীতির দিকে পাঠকের মনোযোগ টানে: কিয়ামতের দিন মানুষের আমল গোনা হবে না, ওজন করা হবে। গভীর ঈমান আর ইখলাসের সঙ্গে, সুন্নাহ মেনে করা অল্প কিছু নেক আমল ভারী হবে অনেক নেক আমলের চেয়ে। সে অনেক আমল হতে পারে নামাজ, রোজা, সদকা বা হজ। কিন্তু সেগুলোতে ঈমান ও ইখলাস কম ছিল, কিংবা পুরোপুরি সুন্নাহ মেনে করা হয়নি।"
+          },
+          {
+            "en": "The verse before speaks of mawazin, scales, and of heaviness; it says nothing of number. Ma'arif's principle fits that language. A reader who takes 101:6 and 101:7 to himself is pointed less toward adding up what he has done than toward asking what it weighs: whether it was done for Allah, and done as the Sunnah teaches. That question can only be put to a person's own deeds, and it can be put today, while the deeds are still being placed on the scale.",
+            "bn": "এর আগের আয়াত কথা বলে মাওয়াযীন, অর্থাৎ পাল্লার, আর ভারী হওয়ার। সংখ্যার কোনো কথা সেখানে নেই। মাআরিফুল কুরআনের মূলনীতি এই ভাষার সঙ্গে মিলে যায়। যে পাঠক ১০১:৬ ও ১০১:৭ আয়াতকে নিজের দিকে ফেরান, তাঁর সামনে প্রশ্নটা কী করেছি তার যোগফল নয়। প্রশ্ন হলো, সেগুলোর ওজন কত। কাজটা কি আল্লাহর জন্য হয়েছিল, সুন্নাহ যেভাবে শেখায় সেভাবে? এ প্রশ্ন কেবল নিজের আমলের কাছেই রাখা যায়। আর রাখা যায় আজই, যখনো পাল্লায় আমল তোলা চলছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verse Without a Narration",
+          "bn": "এ আয়াতে বর্ণিত হাদীস নেই"
+        },
+        "p": [
+          {
+            "en": "No tafsir consulted for this verse attaches a hadith of the Prophet ﷺ to it. The reports Ibn Kathir brings at the end of his comment on the surah concern the heat of the Fire, and belong to his explanation of 101:11, not to the pleasant life here. Al-Qurtubi's report in the khabar, noted above, names no source. This study therefore rests on what the commentators say about the words of the verse, and on nothing beyond it.",
+            "bn": "এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই নবী ﷺ-এর কোনো হাদীস এর সঙ্গে জোড়েনি। সূরার শেষে ইবন কাসীর যে বর্ণনাগুলো আনেন, সেগুলো আগুনের উত্তাপ নিয়ে। সেগুলো তাঁর ১০১:১১ আয়াতের ব্যাখ্যার অংশ, এখানকার সুখের জীবনের নয়। কুরতুবীর 'খবরে আছে' বর্ণনার কথা আগেই এসেছে, তার কোনো সূত্রের নাম নেই। তাই এ আলোচনা দাঁড়িয়ে আছে কেবল আয়াতের শব্দ নিয়ে তাফসীরকারদের কথার উপর, তার বাইরে কিছুর উপর নয়।"
+          },
+          {
+            "en": "The surah sets this life beside its opposite, the light scale and the Abyss of 101:8 and 101:9. It describes the two ends as the text describes them, and it names nobody. It licenses nothing against any living person or community, and no reader is handed anyone else's scale or told how another's weighing will fall. What the verse does hand the reader is a picture of where a heavy scale leads, a life that is pleasing in every part, and a reason to look again at his own.",
+            "bn": "সূরাটি এ জীবনকে রাখে তার বিপরীতের পাশে, ১০১:৮ ও ১০১:৯ আয়াতের হালকা পাল্লা আর অতল গহ্বরের পাশে। দুই পরিণামের বর্ণনা সে দেয় ঠিক যেভাবে আয়াতে আছে, কারও নাম নেয় না। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। অন্য কারও পাল্লা পাঠকের হাতে তুলে দেওয়া হয়নি, কারও ওজন কেমন হবে তাও বলা হয়নি। আয়াতটি পাঠককে যা দেয় তা হলো ভারী পাল্লার শেষ ঠিকানার ছবি, এমন জীবন যার প্রতিটি অংশ সন্তোষের। আর দেয় নিজের পাল্লার দিকে আরেকবার তাকানোর কারণ।"
+          }
+        ]
+      }
+    ]
+  },
   "101:9": {
     "sections": [
       {

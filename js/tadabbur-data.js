@@ -41065,6 +41065,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Knowing that the graves will be opened is not enough; let that knowledge loosen your grip on wealth and turn you to thanks while there is still time.",
     "lessonBn": "কবর একদিন খোলা হবে, শুধু এটুকু জানা যথেষ্ট নয়। সময় থাকতেই এ জ্ঞান যেন সম্পদের উপর আপনার মুঠো আলগা করে আর আপনাকে শোকরের দিকে ফেরায়।"
+  },
+  "101:7": {
+    "reflectionEn": "After the scales come four words: then he will be in a life that is radiya, pleasing. Most readings take it as a life its owner is pleased with. Another lets the life itself do the pleasing: what is raised high comes low for its people, and the fruit they want bends toward them. Either way, the verse opens with fa, then, and points back to the scale that was heavy. The pleasant life is not luck; it follows a weighing. So the verse turns to now. What am I placing on my scale today, and how much of it was done for Allah alone? And the comforts I chase here, will I still be pleased with them when the deeds are weighed?",
+    "reflectionBn": "পাল্লার কথার পরেই চারটি শব্দ: সে থাকবে এমন জীবনে, যা রাদিয়া, সন্তোষের। বেশির ভাগ ব্যাখ্যায় এর মানে, এমন জীবন যাতে তার মালিক খুশি। আরেক ব্যাখ্যায় খুশি করার কাজটা জীবন নিজেই করে। যা উঁচুতে আছে তা জান্নাতবাসীর জন্য নিচে নেমে আসে, যে ফল তারা চায় তার ডাল তাদের দিকে ঝুঁকে পড়ে। যে ব্যাখ্যাই ধরুন, আয়াতের শুরু ফা দিয়ে, অর্থাৎ তারপর। আঙুলটা ফিরে যায় সেই পাল্লার দিকে, যা ভারী হয়েছিল। সুখের জীবন ভাগ্যের খেলা নয়, এটা আসে ওজনের পরে। তাই আয়াতটি প্রশ্ন রাখে আজকের জন্য। আজ আমার পাল্লায় আমি কী তুলছি, আর তার কতটা কেবল আল্লাহর জন্য করা? আর যে আরামের পেছনে এখন ছুটছি, আমল ওজনের দিনে তাতে কি আমি খুশি থাকব?",
+    "pointsEn": [
+      "If my deeds were weighed tonight, what would I most want to have added to my scale this week?",
+      "Which of the things that please me today would I still be pleased with on the Day the deeds are weighed?",
+      "Do I tend to count my good deeds, or to ask whether they were done sincerely enough to carry weight?",
+      "What small deed, done for Allah alone, have I been leaving undone because it seemed too small to matter?",
+      "When I think of the Hereafter, does the hope of a pleasing life move me to act today, or only to wait?"
+    ],
+    "pointsBn": [
+      "আজ রাতেই যদি আমার আমল ওজন করা হতো, এ সপ্তাহে পাল্লায় কোন জিনিসটা যোগ করে রাখলে সবচেয়ে ভালো লাগত?",
+      "আজ যেসব জিনিসে আমি খুশি, আমল ওজনের দিনেও কি সেগুলোতে খুশি থাকব?",
+      "আমি কি নিজের নেক আমল গুনতে থাকি, নাকি ভাবি সেগুলো এতটা ইখলাসের সঙ্গে হয়েছে কি না যে ওজন পাবে?",
+      "কেবল আল্লাহর জন্য করার মতো কোন ছোট আমলটা আমি ফেলে রাখছি, এত ছোট মনে হয়েছে বলে?",
+      "আখিরাতের কথা ভাবলে সন্তোষের জীবনের আশা কি আমাকে আজই আমলে নামায়, নাকি শুধু অপেক্ষায় বসিয়ে রাখে?"
+    ],
+    "lessonEn": "A pleasing life follows a heavy scale; weigh your deeds now, and do them for Allah alone, so that the life you meet then is one you are pleased with.",
+    "lessonBn": "ভারী পাল্লার পরেই আসে সন্তোষের জীবন। তাই এখনই নিজের আমল মেপে দেখুন, আর তা করুন কেবল আল্লাহর জন্য, যাতে সেদিন যে জীবনের দেখা পাবেন তাতে আপনি খুশি থাকেন।"
   }
 };
 
