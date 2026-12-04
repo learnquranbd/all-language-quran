@@ -1443,6 +1443,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "69:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words From the Left Hand",
+          "bn": "বাম হাতের মানুষের চার শব্দ"
+        },
+        "p": [
+          {
+            "en": "Ma aghna 'anni maliyah: my wealth has not availed me. The verse is four words long, and it falls in the middle of a speech. At-Tabari opens his comment by naming the speaker: Allah is reporting the words of the man who was given his record in his left hand. That man began speaking in 69:25, wishing he had never been handed his record, and in 69:27 he wished that his death had been the end of him. Here, with no new introduction, he goes on.",
+            "bn": "মা আগনা আন্নী মালিয়াহ: আমার ধন-সম্পদ আমার কোনো কাজে এল না। আয়াতটি মাত্র চারটি শব্দের, আর তা এসেছে চলমান এক কথার মাঝখানে। কে কথা বলছে, তাবারী শুরুতেই তা জানিয়ে দেন: যাকে তার আমলনামা বাম হাতে দেওয়া হয়েছে, আল্লাহ তার কথাই শোনাচ্ছেন। লোকটির কথা শুরু হয়েছিল ৬৯:২৫ আয়াতে। সেখানে সে চেয়েছিল, আমলনামাটা যদি তাকে না-ই দেওয়া হত। ৬৯:২৭ আয়াতে চেয়েছিল, মৃত্যুই যদি তার শেষ হত। এখানে নতুন কোনো ভূমিকা ছাড়াই সে কথা চালিয়ে যায়।"
+          },
+          {
+            "en": "As-Sa'di marks the turn with one phrase: thumma iltafata ila malihi wa sultanihi, then he turned to his wealth and his authority. The last word, maliyah, ends in the added ha' of the pause that also closes kitabiyah and hisabiyah in the verses before it; that ending was explained under 69:19. There the same sound closed a cry of joy. Here it closes a lament.",
+            "bn": "সা'দী এই মোড় ঘোরাটা ধরেন একটি বাক্যাংশে: সুম্মা ইলতাফাতা ইলা মালিহি ওয়া সুলতানিহি, তারপর সে ফিরে তাকাল তার সম্পদ আর ক্ষমতার দিকে। শেষ শব্দ মালিয়াহ-র শেষে থামার জন্য যে বাড়তি হা যোগ হয়েছে, তা আগের আয়াতগুলোর কিতাবিয়াহ আর হিসাবিয়াহ-তেও আছে। এর ব্যাখ্যা ৬৯:১৯ আয়াতের আলোচনায় এসেছে। সেখানে একই ধ্বনিতে শেষ হয়েছিল আনন্দের ডাক। এখানে শেষ হয় আক্ষেপ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Pushed Away",
+          "bn": "কিছুই ঠেকানো গেল না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss is short and exact: lam yadfa' 'anhu maluhu alladhi kana yamlikuhu fi d-dunya min 'adhabi llahi shay'an. His wealth, which he used to own in the world, did not push away from him anything of Allah's punishment. Al-Baghawi gives nearly the same sentence in the speaker's own voice: it did not push away from me anything of Allah's punishment. Both read aghna 'an as repelling. The wealth is pictured standing between a man and what is coming at him, and failing to turn it aside.",
+            "bn": "তাবারীর ব্যাখ্যা ছোট, কিন্তু নিখুঁত: লাম ইয়াদফা' আনহু মালুহুল্লাযী কানা ইয়ামলিকুহু ফিদ-দুনইয়া মিন আযাবিল্লাহি শাইআ। দুনিয়ায় যে সম্পদের মালিক সে ছিল, তা আল্লাহর আযাবের কিছুই তার থেকে ঠেকাতে পারেনি। বাগাভী প্রায় একই কথা বলেন বক্তার নিজের মুখে: আল্লাহর আযাবের কিছুই তা আমার থেকে ঠেকাতে পারেনি। দুজনেই আগনা আন কথাটিকে পড়েন ঠেকানো অর্থে। ছবিটা এমন: সম্পদ যেন মানুষটি আর ধেয়ে আসা বিপদের মাঝখানে দাঁড়িয়ে আছে, অথচ তাকে এক চুলও সরাতে পারছে না।"
+          },
+          {
+            "en": "Two small words in these glosses carry weight. The first is shay'an, anything. Neither commentator says the wealth repelled too little; both say it repelled nothing at all. The second is in at-Tabari alone: kana yamlikuhu, which he used to own. The ownership sits in the past tense, and the gloss places it in the world, behind him. Wealth stayed in the world where he owned it, out of reach at the very moment he wanted it.",
+            "bn": "এই ব্যাখ্যাগুলোর দুটি ছোট শব্দ ভারী অর্থ বহন করে। প্রথমটি শাইআন, কিছুই। কেউ বলেন না যে সম্পদ অল্প ঠেকিয়েছে। দুজনেরই কথা, কিছুই ঠেকায়নি। দ্বিতীয়টি শুধু তাবারীর ব্যাখ্যায়: কানা ইয়ামলিকুহু, যার মালিক সে ছিল। মালিকানা এখানে অতীত কালে, আর ব্যাখ্যাটি তাকে রেখে দেয় দুনিয়ায়, লোকটির পেছনে। যে দুনিয়ায় সে সম্পদের মালিক ছিল, সম্পদ সেখানেই রয়ে গেছে। ঠিক যখন সবচেয়ে দরকার, তখনই তা নাগালের বাইরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb of Sufficiency",
+          "bn": "অভাব মেটানোর ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Aghna is built on the root gh-n-y, the root of being rich and free of need. Wealth is what people gather in order to be sufficient, and the verse says it made him sufficient in nothing. The same root gives istaghna, to consider oneself free of need, which the Qur'an uses of a man who sees himself as self-sufficient and so transgresses (96:6, 96:7), and of one who withholds and considers himself free of need (92:8).",
+            "bn": "আগনা এসেছে গ-ন-ই ধাতু থেকে, যার মূল অর্থ ধনী হওয়া, অভাবমুক্ত হওয়া। মানুষ সম্পদ জমায় অভাব মেটাতে, নিজেকে স্বয়ংসম্পূর্ণ করতে। অথচ আয়াত বলছে, সেই সম্পদ তার কোনো অভাবই মেটাল না। একই ধাতু থেকে এসেছে ইসতাগনা, নিজেকে অভাবমুক্ত ভাবা। কুরআন শব্দটি এনেছে সেই মানুষের বেলায়, যে নিজেকে অভাবমুক্ত দেখে বলে সীমা ছাড়িয়ে যায় (৯৬:৬, ৯৬:৭)। আবার এনেছে এমন একজনের বেলায়, যে কৃপণতা করে আর নিজেকে বেপরোয়া ভাবে (৯২:৮)।"
+          },
+          {
+            "en": "Surah al-Layl completes that thought three verses later: wa ma yughni 'anhu maluhu idha taradda, and what will his wealth avail him when he falls? (92:11). The same verb, the same noun and the same 'an meet there as here. And the root's last word belongs to Allah: you are the ones in need of Allah, while Allah is al-Ghani, the Free of need (35:15). These are the Qur'an's own verses set side by side, not a commentator's link. They show one root running from a man's sense of sufficiency to the only One who is truly sufficient.",
+            "bn": "এর তিনটি আয়াত পরে সূরা লাইল কথাটা পূর্ণ করে: ওয়া মা ইউগনী আনহু মালুহু ইযা তারাদ্দা, যখন সে ধ্বংসে পড়বে, তখন তার সম্পদ তার কী কাজে আসবে? (৯২:১১)। একই ক্রিয়া, একই শব্দ মাল, একই আন সেখানেও মিলেছে, এখানেও। আর এই ধাতুর শেষ কথাটি আল্লাহর জন্য: হে মানুষ, তোমরাই আল্লাহর মুখাপেক্ষী, আর আল্লাহ তিনিই গনী, অভাবহীন (৩৫:১৫)। এগুলো কুরআনের নিজেরই আয়াত, পাশাপাশি রাখা হল মাত্র। কোনো তাফসীরকার এখানে এগুলো জুড়ে দেননি। তবু দেখা যায়, একই ধাতু মানুষের নিজেকে অভাবমুক্ত ভাবা থেকে পৌঁছে যায় সেই একমাত্র সত্তায়, যিনি সত্যিই অভাবমুক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gathered, Then Gone",
+          "bn": "জমানো সম্পদ, শূন্য হাত"
+        },
+        "p": [
+          {
+            "en": "The Muyassar paraphrases 69:25 to 69:29 as a single passage, and it words this verse differently: ma nafa'ani maliya lladhi jama'tuhu fi d-dunya, the wealth that I gathered in the world has not benefited me. Where at-Tabari and al-Baghawi speak of pushing away, the Muyassar speaks of benefit. The two are close, and none of these commentators sets them against each other. Still, they look at the wealth from two sides: one asks whether it could block harm, the other whether it brought any good.",
+            "bn": "মুয়াসসার ৬৯:২৫ থেকে ৬৯:২৯ পর্যন্ত আয়াতগুলোর ভাবার্থ দেয় টানা এক অনুচ্ছেদে, আর এ আয়াতকে বলে অন্য শব্দে: মা নাফাআনী মালিয়াল্লাযী জামা'তুহু ফিদ-দুনইয়া, দুনিয়ায় যে সম্পদ আমি জমিয়েছিলাম, তা আমার কোনো উপকারে আসেনি। তাবারী আর বাগাভী যেখানে ঠেকানোর কথা বলেন, মুয়াসসার সেখানে বলে উপকারের কথা। দুটো কাছাকাছি, আর এই তাফসীরকারদের কেউ একটিকে অন্যটির বিপরীতে দাঁড় করাননি। তবু সম্পদকে দেখা হয় দুই দিক থেকে। একটি প্রশ্ন, তা কি ক্ষতি আটকাতে পারল? অন্যটি, তা কি কোনো ভালো এনে দিল?"
+          },
+          {
+            "en": "Its relative clause also differs from at-Tabari's. At-Tabari describes the wealth as what the man used to own; the Muyassar describes it as what he gathered, jama'tuhu. Gathering is effort spent over years, and the sentence lets the reader feel the size of the loss: all that collecting ends in a single admission. The Muyassar opens the passage by calling the man nadiman mutahassiran, regretful and full of sorrow, and this verse is one of the things he says in that state.",
+            "bn": "সম্পদের পরিচয়ও মুয়াসসার দেয় তাবারী থেকে আলাদাভাবে। তাবারীর কাছে তা লোকটির মালিকানায় থাকা সম্পদ। মুয়াসসারের কাছে তা তার জমানো সম্পদ, জামা'তুহু। জমানো মানে বছরের পর বছরের খাটুনি। বাক্যটি পড়লে ক্ষতির আকারটা টের পাওয়া যায়: এত দিনের সঞ্চয় শেষ হল এক স্বীকারোক্তিতে। অনুচ্ছেদের শুরুতেই মুয়াসসার লোকটিকে বলে নাদিমান মুতাহাসসিরান, অনুতপ্ত আর আক্ষেপে ভরা। এ আয়াত সেই অবস্থায় তার মুখের একটি কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Here Nor There",
+          "bn": "দুনিয়াতেও না, আখিরাতেও না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives the fullest comment. Having turned to his wealth and his authority, the man finds them wabal 'alayhi, a burden upon him. As-Sa'di gives two reasons. He had sent none of it ahead for his Hereafter, lam yuqaddim minhu li-akhiratihi. And it did not help him to ransom himself from Allah's punishment. What he had counted as his strength now weighs against him.",
+            "bn": "সবচেয়ে বিস্তারিত কথা সা'দীর। সম্পদ আর ক্ষমতার দিকে ফিরে লোকটি দেখে, সেগুলো তার উপর ওয়াবাল, বোঝা হয়ে চেপে বসেছে। সা'দী এর দুটি কারণ বলেন। প্রথমত, আখিরাতের জন্য সে তার কিছুই আগে পাঠায়নি, লাম ইউকাদ্দিম মিনহু লি-আখিরাতিহি। দ্বিতীয়ত, আল্লাহর আযাব থেকে মুক্তিপণ দিয়ে ছাড়া পাওয়ার কাজেও তা আসেনি। যাকে সে নিজের শক্তি ভাবত, এখন তা-ই তার বিপক্ষে ভারী হয়ে উঠেছে।"
+          },
+          {
+            "en": "He then reads the verse on two levels. Ma nafa'ani, it did not benefit me, la fi d-dunya, lam uqaddim minhu shay'an: not in the world, since I sent none of it ahead. Wa la fi l-akhira, qad dhahaba waqtu naf'ihi: nor in the Hereafter, since the time of its benefit has gone. The second clause is the sharper one. Wealth is not called useless in itself. It had a season in which it could have helped him, and that season has closed.",
+            "bn": "এরপর তিনি আয়াতটি পড়েন দুই স্তরে। মা নাফাআনী, তা আমার উপকারে আসেনি, লা ফিদ-দুনইয়া, লাম উকাদ্দিম মিনহু শাইআ: দুনিয়াতেও না, কারণ তার কিছুই আমি আগে পাঠাইনি। ওয়া লা ফিল-আখিরাহ, কাদ যাহাবা ওয়াকতু নাফ'ইহি: আখিরাতেও না, কারণ তার উপকারের সময় পেরিয়ে গেছে। দ্বিতীয় কথাটাই বেশি ধারালো। সম্পদকে এখানে নিজে থেকে অকেজো বলা হয়নি। তার একটা মৌসুম ছিল, যখন তা লোকটির কাজে আসতে পারত। সেই মৌসুম এখন শেষ।"
+          },
+          {
+            "en": "As-Sa'di's verb, qaddama, to send ahead, is the verb the Qur'an puts in the mouth of another man full of regret: ya laytani qaddamtu li-hayati, oh, I wish I had sent ahead for my life (89:24). And in this surah, just before the left hand appears, the people of the right hand are told to eat and drink bima aslaftum, for what you sent forward in the days past (69:24). As-Sa'di does not cite either verse here; the echo lies in the Qur'an's wording, set beside his gloss.",
+            "bn": "সা'দীর ক্রিয়া কাদ্দামা, আগে পাঠানো। কুরআন এই ক্রিয়াই বসিয়েছে আক্ষেপে ভরা আরেক মানুষের মুখে: ইয়া লাইতানী কাদ্দামতু লি-হায়াতী, হায়! আমার এ জীবনের জন্য যদি আগে কিছু পাঠাতাম (৮৯:২৪)। আর এই সূরাতেই বাম হাতের কথা আসার ঠিক আগে ডান হাতের মানুষদের বলা হয়েছে, খাও আর পান কর বিমা আসলাফতুম, বিগত দিনগুলোতে যা আগে পাঠিয়েছ তার বিনিময়ে (৬৯:২৪)। সা'দী এখানে এ দুটি আয়াতের কোনোটিই উল্লেখ করেননি। প্রতিধ্বনিটা কুরআনের শব্দেই, তাঁর ব্যাখ্যার পাশে রাখা হল মাত্র।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left Alone With It",
+          "bn": "পাশে আর কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir comments on 69:28 and 69:29 in one sentence: lam yadfa' 'anni mali wa la jahi 'adhaba llahi wa ba'sahu, neither my wealth nor my standing pushed away from me Allah's punishment and His might. The English abridgement of his tafsir renders jah as honour. Then he states what the two verses together leave the man with: bal khalasa l-amru ilayya wahdi, fa-la mu'ina li wa la mujir. Rather, the matter has come down to me alone, and I have no helper and no protector.",
+            "bn": "ইবন কাসীর ৬৯:২৮ ও ৬৯:২৯ আয়াতের ব্যাখ্যা দেন একটি বাক্যে: লাম ইয়াদফা' আন্নী মালী ওয়া লা জাহী আযাবাল্লাহি ওয়া বা'সাহু, আমার সম্পদ বা আমার প্রভাব-প্রতিপত্তি আল্লাহর আযাব ও তাঁর পাকড়াও আমার থেকে ঠেকাতে পারেনি। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে জাহ শব্দের অনুবাদ সম্মান। তারপর তিনি বলেন, এ দুটি আয়াত মিলে লোকটিকে কোথায় দাঁড় করায়: বাল খালাসাল আমরু ইলাইয়া ওয়াহদী, ফালা মু'ঈনা লী ওয়ালা মুজীর। বরং ব্যাপারটা এখন শুধু আমার একার। না আছে কোনো সাহায্যকারী, না কোনো আশ্রয়দাতা।"
+          },
+          {
+            "en": "That last clause is Ibn Kathir's own, and it widens the verse. In the world, wealth and standing gather people around a man: those who work for him, owe him or want something from him. His gloss leaves none of them, no helper and no protector, and what remains is the man and his record. He does not say what the wealth was or how it was earned, and neither do the other commentators read for this verse.",
+            "bn": "শেষ বাক্যাংশটি ইবন কাসীরের নিজের, আর তা আয়াতের পরিধি বাড়িয়ে দেয়। দুনিয়ায় সম্পদ আর প্রভাব মানুষের চারপাশে লোক জড়ো করে। কেউ তার কাজ করে, কেউ তার কাছে ঋণী, কেউ তার কাছে কিছু চায়। ইবন কাসীরের ব্যাখ্যায় এদের কেউ আর নেই: না সাহায্যকারী, না আশ্রয়দাতা। থাকে শুধু মানুষটি আর তার আমলনামা। সম্পদ কী ছিল বা কীভাবে উপার্জিত, তা তিনি জানান না। এ আয়াতে যাঁদের তাফসীর পড়া হয়েছে, তাঁদের অন্য কেউও তা বলেন না।"
+          },
+          {
+            "en": "The next verse, halaka 'anni sultaniyah, my authority has gone from me, is not this article's subject, and its key word is read in more than one way. Al-Qurtubi's line at this place is about that word: his authority in the world, which is kingship. The Muyassar reads it instead as hujjati, my proof, the argument he might have pleaded for himself. Ibn Kathir's jah, standing, is a third wording.",
+            "bn": "পরের আয়াত হালাকা আন্নী সুলতানিয়াহ, আমার ক্ষমতা আমার থেকে চলে গেছে, এ লেখার বিষয় নয়। আর তার মূল শব্দটির অর্থ একটাই নয়। এ জায়গায় কুরতুবীর বাক্যটি সেই শব্দ নিয়েই: দুনিয়ায় তার ক্ষমতা, অর্থাৎ রাজত্ব। মুয়াসসার শব্দটিকে পড়ে হুজ্জাতী অর্থে, আমার প্রমাণ, যে যুক্তি দিয়ে সে নিজের পক্ষে দাঁড়াতে পারত। ইবন কাসীরের জাহ, অর্থাৎ প্রভাব-প্রতিপত্তি, তৃতীয় আরেক শব্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said of Others, Said Here",
+          "bn": "অন্যত্রও একই আক্ষেপ"
+        },
+        "p": [
+          {
+            "en": "The Qur'an joins this verb to this noun elsewhere. Ma aghna 'anhu maluhu wa ma kasab, his wealth will not avail him or that which he gained (111:2), is said of Abu Lahab, named in the verse before it; here an unnamed man says the same of himself. Surah Al 'Imran and Surah al-Mujadila widen it to wealth and children together: lan tughniya 'anhum amwaluhum wa la awladuhum mina llahi shay'an (3:10, 58:17), with the same closing shay'an, nothing at all, that at-Tabari and al-Baghawi put into their glosses.",
+            "bn": "এই ক্রিয়া আর এই শব্দ কুরআনে অন্যত্রও একসঙ্গে এসেছে। মা আগনা আনহু মালুহু ওয়া মা কাসাব, তার সম্পদ আর তার উপার্জন তার কোনো কাজে এল না (১১১:২)। কথাটি আবু লাহাবকে নিয়ে, যার নাম তার আগের আয়াতেই এসেছে। আর এখানে নামহীন এক মানুষ নিজের সম্পর্কেই একই কথা বলে। সূরা আলে ইমরান আর সূরা মুজাদালা কথাটিকে ছড়িয়ে দেয় সম্পদ আর সন্তান দুটোর উপর: লান তুগনিয়া আনহুম আমওয়ালুহুম ওয়ালা আওলাদুহুম মিনাল্লাহি শাইআ (৩:১০, ৫৮:১৭)। শেষে সেই একই শাইআন, অর্থাৎ কিছুই না, যা তাবারী আর বাগাভীর ব্যাখ্যাতেও আছে।"
+          },
+          {
+            "en": "Surah ash-Shu'ara' names the Day by the same failure: yawma la yanfa'u malun wa la banun, the Day when neither wealth nor children will benefit. It adds the exception at once: illa man ata llaha bi-qalbin salim, except one who comes to Allah with a sound heart (26:88, 26:89). As-Sa'di's point about ransom has its own verses too. The criminal will wish he could ransom himself with his children, his wife, his brother and his kin (70:11 to 70:14), and from a disbeliever who dies as such not even the earth's fill of gold would be accepted (3:91).",
+            "bn": "সূরা শু'আরা সেই দিনটিকেই চেনায় এই ব্যর্থতা দিয়ে: ইয়াওমা লা ইয়ানফাউ মালুন ওয়ালা বানূন, যেদিন সম্পদ বা সন্তান কোনো কাজে আসবে না। সঙ্গে সঙ্গেই ব্যতিক্রমটাও বলে দেয়: ইল্লা মান আতাল্লাহা বি-কালবিন সালীম, একমাত্র সে ছাড়া, যে আল্লাহর কাছে আসে সুস্থ অন্তর নিয়ে (২৬:৮৮, ২৬:৮৯)। মুক্তিপণ নিয়ে সা'দীর কথারও নিজস্ব আয়াত আছে। অপরাধী সেদিন চাইবে, সন্তান, স্ত্রী, ভাই আর আত্মীয়স্বজন দিয়ে হলেও নিজেকে ছাড়িয়ে নিতে (৭০:১১ থেকে ৭০:১৪)। আর যে কাফির অবস্থায় মারা যায়, তার কাছ থেকে পৃথিবী-ভরা সোনাও মুক্তিপণ হিসেবে গ্রহণ করা হবে না (৩:৯১)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Sentence on the Rich",
+          "bn": "ধনীদের উপর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "None of the tafsir texts read for this verse attaches a hadith to it, so this article quotes none. The narrations Ibn Kathir brings into this passage concern the neighbouring verses, the chain of 69:32 among them. What the text itself gives is the ground of the sentence passed on this man, stated a few verses on: he did not believe in Allah, the Most Great, and he did not urge the feeding of the poor (69:33, 69:34).",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি। তাই এ লেখায় কোনো হাদীস উদ্ধৃত হয়নি। এ অংশে ইবন কাসীর যেসব বর্ণনা আনেন, সেগুলো আশপাশের আয়াতগুলো নিয়ে, যেমন ৬৯:৩২ আয়াতের শিকল। তবে লোকটির উপর যে ফয়সালা হয়, তার কারণ কুরআন নিজেই কয়েক আয়াত পরে জানিয়ে দেয়: সে মহান আল্লাহর উপর ঈমান আনত না, আর মিসকীনকে খাবার দিতে উৎসাহ দিত না (৬৯:৩৩, ৬৯:৩৪)।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: a man on the Day of Resurrection, holding his record in his left hand, speaking of his own wealth. It licenses nothing against any living person or community, and it is no verdict on the wealthy as such. The Qur'an praises whoever gives his wealth to purify himself (92:18). The man here is faulted for what he did not do with his wealth, not for having it. Reading this verse as a judgement on a rich neighbour, employer or people steps outside what it says.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: কিয়ামতের দিন বাম হাতে আমলনামা নিয়ে দাঁড়ানো এক মানুষ, যে নিজের সম্পদের কথা বলছে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু বলার অনুমতি এ আয়াত দেয় না, আর ধনীদের উপর ঢালাও রায়ও এটি নয়। যে পবিত্র হওয়ার জন্য নিজের সম্পদ দান করে, কুরআন তার প্রশংসা করেছে (৯২:১৮)। এ লোকটির দোষ সম্পদ থাকা নয়, সম্পদ দিয়ে যা করার ছিল তা না করা। কোনো ধনী প্রতিবেশী, মালিক বা জাতির উপর রায় দিতে এ আয়াত টেনে আনলে আয়াতের সীমাই পেরিয়ে যাওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While It Can Still Help",
+          "bn": "যতক্ষণ সম্পদ কাজে আসে"
+        },
+        "p": [
+          {
+            "en": "Read as a mirror, the verse turns on as-Sa'di's two clauses. The wealth's benefit in the world lay in being sent ahead, and its time of benefit in the Hereafter has gone. For the reader the second clause has not yet come true. Whatever is in your keeping today can still be sent ahead: in charity, in a debt repaid, in the due that others have in your wealth, in food for someone who is hungry, the very thing 69:34 says this man never even urged.",
+            "bn": "আয়নার মতো করে পড়লে আয়াতটি ঘোরে সা'দীর দুটি কথার উপর। দুনিয়ায় সম্পদের উপকার ছিল তা আগে পাঠানোয়, আর আখিরাতে তার উপকারের সময় ফুরিয়ে গেছে। পাঠকের বেলায় দ্বিতীয় কথাটা এখনো সত্য হয়নি। আজ যা আপনার হাতে আছে, তা এখনো আগে পাঠানো যায়: দানে, শোধ করা ঋণে, আপনার সম্পদে অন্যের যে হক আছে তা আদায়ে, ক্ষুধার্ত কারও মুখে খাবার তুলে দেওয়ায়। ৬৯:৩৪ আয়াত বলছে, এই শেষ কাজটির জন্য লোকটি কাউকে উৎসাহ পর্যন্ত দেয়নি।"
+          },
+          {
+            "en": "The Qur'an sets the deadline in plain words: spend from what We have provided you before death comes to one of you and he says, my Lord, if only You would delay me a little while, so that I could give charity (63:10). And again: spend before a Day comes in which there is no trade, no friendship and no intercession (2:254). The man of 69:28 speaks after that Day has come. The verse lets the reader hear his sentence while it is still a warning and not yet a confession.",
+            "bn": "কুরআন সময়সীমাটা সোজা ভাষায় বেঁধে দিয়েছে: তোমাদের কোনো একজনের মৃত্যু আসার আগেই আমার দেওয়া রিযিক থেকে খরচ কর। নইলে সে বলবে, হে আমার রব, আমাকে আরেকটু সময় দিলে না কেন, তাহলে আমি দান করতাম (৬৩:১০)। আরও বলেছে: খরচ কর সেই দিন আসার আগে, যেদিন কোনো বেচাকেনা নেই, বন্ধুত্ব নেই, সুপারিশ নেই (২:২৫৪)। ৬৯:২৮ আয়াতের লোকটি কথা বলছে সেই দিন এসে যাওয়ার পর। আয়াতটি তার কথা আমাদের শোনায় এখনই, যখন তা কেবল সতর্কবাণী, স্বীকারোক্তি হয়ে যায়নি।"
+          },
+          {
+            "en": "A useful test, then, is the one his words suggest. Not how much do I own, but how much of it I would find waiting if it were taken from me tonight. The verse does not ask anyone to despise wealth or to fear it. It asks that wealth be put to work while it can still work, so that on that Day it is found ahead of you, and not left behind you as his was.",
+            "bn": "তাহলে লোকটির কথা থেকেই একটা কাজের পরীক্ষা বেরিয়ে আসে। প্রশ্নটা এই নয় যে আমার কত আছে। প্রশ্ন হল, আজ রাতেই সব কেড়ে নেওয়া হলে তার কতটা আমি সামনে অপেক্ষায় পাব। আয়াতটি সম্পদকে ঘৃণা করতে বা ভয় পেতে বলে না। বলে, যতক্ষণ সম্পদ কাজে লাগানো যায়, ততক্ষণ তা কাজে লাগান, যাতে সেদিন তা আপনার সামনে পাওয়া যায়, তার সম্পদের মতো পেছনে পড়ে না থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "69:31": {
     "sections": [
       {

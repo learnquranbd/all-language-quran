@@ -39791,6 +39791,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look at the heavens as a sign, not a ceiling: the One who built them one above another is the One who alone deserves your worship.",
     "lessonBn": "আসমানকে ছাদ নয়, নিদর্শন হিসেবে দেখুন। যিনি তা একটার উপর আরেকটা করে বানিয়েছেন, ইবাদত পাওয়ার হক কেবল তাঁরই।"
+  },
+  "69:28": {
+    "reflectionEn": "He has been handed his record in his left hand. Now he turns to what he once leaned on. My wealth, he says, has not availed me. Four words in the Arabic, and the last of them is the thing he counted, guarded and grew. It could not push away anything of what had come. It bought no ransom. And since none of it had been sent ahead, nothing of it was waiting for him on the other side. The verse describes one man on that Day and passes no verdict on anyone who has money. It asks me something quieter: what is my wealth doing now, and how much of it has already gone ahead of me?",
+    "reflectionBn": "আমলনামা তার বাম হাতে এসে গেছে। এবার তার চোখ যায় সেই জিনিসের দিকে, যার উপর সে একসময় ভরসা করত। বলে, আমার ধন-সম্পদ আমার কোনো কাজে এল না। আরবিতে মাত্র চারটি শব্দ। শেষ শব্দটা সেই সম্পদ, যা সে গুনেছে, আগলে রেখেছে, বাড়িয়েছে। যা এসে পড়েছে, তার কিছুই সে সম্পদ ঠেকাতে পারেনি। মুক্তিপণ হয়েও কাজে আসেনি। আর যেহেতু তার কিছুই আগে পাঠানো হয়নি, ওপারে তার জন্য অপেক্ষাও করছিল না কিছু। আয়াতটি সেদিনের এক মানুষের ছবি আঁকে, টাকাপয়সা আছে এমন কারও উপর রায় দেয় না। বরং আমাকে চুপচাপ একটা প্রশ্ন করে: আমার সম্পদ এখন কী কাজে লাগছে, আর তার কতটা আমার আগেই চলে গেছে?",
+    "pointsEn": [
+      "If everything I own were taken from me tomorrow, how much of it would I find I had already sent ahead?",
+      "What do I lean on, whether money, position or people, as though it could stand between me and what I fear most?",
+      "Which part of what I earned last month reached someone in need, and did I give it gladly or grudgingly?",
+      "When I read this verse, do I think of rich people somewhere else, or of the money in my own keeping?",
+      "Which gift, debt or due could I settle this week, so that some of my wealth is waiting for me instead of gone from me?"
+    ],
+    "pointsBn": [
+      "কাল যদি আমার সবকিছু কেড়ে নেওয়া হয়, তখন দেখা যাবে এর কতটা আমি আগেই পাঠিয়ে রেখেছি?",
+      "টাকা হোক, পদ হোক বা মানুষ, কীসের উপর আমি এমনভাবে ভরসা করি যেন সেটাই আমাকে সবচেয়ে ভয়ের জিনিস থেকে আড়াল করবে?",
+      "গত মাসের উপার্জনের কোন অংশ অভাবী কারও হাতে পৌঁছেছে? দিয়েছি কি খুশিমনে, নাকি মন খারাপ করে?",
+      "এ আয়াত পড়ার সময় আমার মনে কি দূরের কোনো ধনীর কথা ভাসে, নাকি নিজের হাতে থাকা টাকার কথা?",
+      "এ সপ্তাহে কোন দান, কোন ঋণ বা কার কোন হক আমি মিটিয়ে দিতে পারি, যাতে আমার সম্পদের কিছু অংশ হারিয়ে না গিয়ে আমার জন্য অপেক্ষা করে?"
+    ],
+    "lessonEn": "Wealth kept only for this world cannot push anything away on that Day; send some of it ahead now, while it can still do you good.",
+    "lessonBn": "শুধু দুনিয়ার জন্য রাখা সম্পদ সেদিন কিছুই ঠেকাতে পারবে না। তাই এখনই তার কিছু অংশ আগে পাঠিয়ে দিন, যতক্ষণ তা আপনার উপকারে আসতে পারে।"
   }
 };
 
