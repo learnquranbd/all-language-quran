@@ -6063,6 +6063,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:94": {
+    "sections": [
+      {
+        "h": {
+          "en": "Warned Before the Trial",
+          "bn": "পরীক্ষার আগেই সতর্কবার্তা"
+        },
+        "p": [
+          {
+            "en": "The verse opens with a promise of a test. It sits among verses on what the believers may eat and drink: 5:87 forbade making good things unlawful by one's own decision, 5:90 and 5:91 closed the matter of wine and gambling, and 5:93 answered those who worried about what they had consumed before the ban. Ma'arif al-Qur'an, quoting Bayan al-Qur'an, reads 5:94 against 5:87: people may not forbid good things to themselves, but Allah has the authority to make a particular thing unlawful in particular circumstances.",
+            "bn": "আয়াতটি শুরু হয় একটি প্রতিশ্রুতি দিয়ে, আর সে প্রতিশ্রুতি হলো পরীক্ষা। মুমিনরা কী খাবে, কী পান করবে, তা নিয়ে পরপর কয়েকটি আয়াত এসেছে। ৫:৮৭ নিজের মর্জিমতো পবিত্র জিনিসকে হারাম বানাতে নিষেধ করেছে। ৫:৯০ ও ৫:৯১ মদ আর জুয়ার প্রশ্ন চুকিয়ে দিয়েছে। ৫:৯৩ জবাব দিয়েছে তাদের, যারা নিষেধের আগে খাওয়া জিনিস নিয়ে দুশ্চিন্তায় ছিল। মাআরিফুল কুরআন বয়ানুল কুরআনের বরাতে ৫:৯৪-কে মিলিয়ে পড়ে ৫:৮৭-এর সঙ্গে। মানুষ নিজের জন্য হালাল জিনিস হারাম করতে পারে না। কিন্তু বিশেষ অবস্থায় বিশেষ কোনো জিনিস হারাম করার অধিকার আল্লাহর।"
+          },
+          {
+            "en": "Hunting was lawful the day before ihram and is lawful again once it ends, as 5:2 says: when you leave ihram, hunt. The animal has not changed; the state of the believer has. The next verse, 5:95, states the prohibition outright. Here the believers are told in advance that the state will be tested. As-Sa'di counts this among Allah's favours to His servants: He told them beforehand what He would do, so that they would obey Him and go forward with clear sight, and so that whoever perishes perishes after a clear proof, and whoever lives, lives after a clear proof too.",
+            "bn": "ইহরামের আগের দিন শিকার হালাল ছিল, ইহরাম শেষ হলে আবার হালাল। ৫:২ সে কথাই বলে: ইহরাম থেকে মুক্ত হলে শিকার করো। পশুটা বদলায়নি, বদলেছে মুমিনের অবস্থা। নিষেধাজ্ঞা সরাসরি এসেছে পরের আয়াতে, ৫:৯৫-এ। এখানে আগেভাগে জানিয়ে দেওয়া হচ্ছে, এই অবস্থার পরীক্ষা হবে। সা'দী একে বলেন বান্দাদের প্রতি আল্লাহর অনুগ্রহ। তিনি কী করবেন তা আগেই জানিয়ে দিয়েছেন, যাতে তারা তাঁর আনুগত্য করে, চোখ খোলা রেখে এগোয়। আর যে ধ্বংস হয় সে যেন স্পষ্ট প্রমাণ দেখেই ধ্বংস হয়, যে বেঁচে থাকে সেও যেন স্পষ্ট প্রমাণ দেখেই বাঁচে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Surely Tried, With Some Game",
+          "bn": "নিশ্চিত পরীক্ষা, কিছু শিকারে"
+        },
+        "p": [
+          {
+            "en": "Layabluwannakum is from the root b-l-w, to try or test, and it carries both the lam of oath and the heavy nun of emphasis: Allah will most certainly try you. At-Tabari, al-Baghawi and al-Qurtubi all gloss it as la-yakhtabirannakum, He will surely put you to the test. Bi-shay'in mina s-sayd: with something of the game, not with all of it. Sayd is the verbal noun of hunting, and al-Qurtubi notes that here it means the hunted creature itself, since the verse goes on to say that hands reach it.",
+            "bn": "লাইয়াবলুওয়ান্নাকুম এসেছে ব-ল-ও ধাতু থেকে, যার অর্থ যাচাই করা, পরীক্ষা নেওয়া। শব্দটিতে শপথের লাম আর জোর দেওয়ার ভারী নুন দুটোই আছে। অর্থাৎ আল্লাহ অবশ্যই, নিশ্চিতভাবে তোমাদের পরীক্ষা করবেন। তাবারী, বাগাভী আর কুরতুবী তিনজনই এর ব্যাখ্যা দেন লাইয়াখতাবিরান্নাকুম দিয়ে: তিনি তোমাদের অবশ্যই যাচাই করবেন। বিশাইয়িম মিনাস সাইদ মানে শিকারের কিছু অংশ দিয়ে, পুরোটা দিয়ে নয়। সাইদ শব্দটি মূলত শিকার করার ক্রিয়াবাচক নাম। কুরতুবী বলেন, এখানে এর মানে শিকার করা প্রাণীটি নিজেই, কারণ আয়াত পরেই বলছে হাত তার নাগাল পায়।"
+          },
+          {
+            "en": "Tanaluhu aydikum wa rimahukum: your hands and your spears reach it. Nala means to attain or get at, and the verse names two distances, the hand that picks something up and the spear that strikes what runs. Then li-ya'lama Allahu man yakhafuhu bil-ghayb: so that Allah may know who fears Him unseen. Ghayb is what is absent and hidden from sight. The verse closes on fa-mani'tada ba'da dhalik, whoever transgresses after that, from the root '-d-w, to run past a limit; for him is a painful punishment.",
+            "bn": "তানালুহু আইদীকুম ওয়া রিমাহুকুম: তোমাদের হাত আর বর্শা তার নাগাল পায়। নালা মানে পৌঁছে যাওয়া, হাতে পাওয়া। আয়াত এখানে দুটি দূরত্বের কথা বলে। একটি হাতের দূরত্ব, যা দিয়ে কিছু তুলে নেওয়া যায়। আরেকটি বর্শার দূরত্ব, যা ছুটে পালানো প্রাণীকেও বিঁধতে পারে। তারপর লিইয়া'লামাল্লাহু মাই ইয়াখাফুহু বিল গাইব: যাতে আল্লাহ জানেন কে না দেখে তাঁকে ভয় করে। গাইব মানে যা অনুপস্থিত, চোখের আড়ালে। আয়াত শেষ হয় ফামানি'তাদা বা'দা যালিক দিয়ে: এরপর যে সীমা ছাড়িয়ে যায়। শব্দটি আ-দ-ও ধাতুর, যার অর্থ সীমা পেরিয়ে যাওয়া। তার জন্য আছে যন্ত্রণাদায়ক শাস্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chicks by Hand, Gazelles by Spear",
+          "bn": "হাতে ছানা, বর্শায় হরিণ"
+        },
+        "p": [
+          {
+            "en": "Mujahid gives the reading the commentators keep returning to. At-Tabari carries it through several chains: the hands reach the small game, taking the chicks and the eggs, and the spears reach the large game. In one chain Mujahid puts it as whatever cannot flee. Al-Baghawi repeats it as the chick, the egg and the young game that cannot run away, and Ibn Kathir and al-Qurtubi cite Mujahid in the same terms. At-Tabari's own wording names the large animals: wild asses, wild cattle and gazelles.",
+            "bn": "মুফাসসিরেরা বারবার যে ব্যাখ্যায় ফিরে আসেন, তা মুজাহিদের। তাবারী কয়েকটি সনদে তা এনেছেন: হাত পৌঁছায় ছোট শিকারে, যেমন পাখির ছানা আর ডিম তুলে নেওয়া; আর বর্শা পৌঁছায় বড় শিকারে। এক সনদে মুজাহিদের কথা এমন: যে প্রাণী পালাতে পারে না। বাগাভীও একই কথা বলেন: ছানা, ডিম, আর সেই ছোট শিকার যা দৌড়ে পালাতে পারে না। ইবন কাসীর আর কুরতুবীও মুজাহিদকে একই ভাষায় উদ্ধৃত করেছেন। তাবারী নিজের ভাষায় বড় প্রাণীগুলোর নাম বলেন: বুনো গাধা, বুনো গরু আর হরিণ।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA), in the report of 'Ali ibn Abi Talhah that at-Tabari and Ibn Kathir both carry, puts the weight on weakness: it is the weak and the young of the game, with which Allah tests His servants in their ihram, so that if they wished they could take it with their hands, and Allah forbade them to go near it. Al-Muyassar keeps to the plain sense: game that comes close to you against its usual habit, so that you could take the young bare-handed and the grown with a weapon.",
+            "bn": "আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর যে বর্ণনা তাবারী ও ইবন কাসীর দুজনেই এনেছেন, তাতে জোর পড়েছে দুর্বলতার উপর। তাঁর কথায়, এ হলো শিকারের দুর্বল আর বাচ্চাগুলো। ইহরাম অবস্থায় আল্লাহ এগুলো দিয়ে বান্দাদের পরীক্ষা করেন, এতটা কাছে যে চাইলেই তারা হাত দিয়ে ধরে ফেলতে পারত। আর আল্লাহ তাদের এর কাছে ঘেঁষতেই নিষেধ করলেন। মুয়াসসার সাদামাটা অর্থে থাকে: শিকার স্বভাবের বিপরীতে তোমাদের কাছে চলে আসবে, এমনভাবে যে বাচ্চাগুলো অস্ত্র ছাড়াই ধরা যাবে, আর বড়গুলো অস্ত্র দিয়ে।"
+          },
+          {
+            "en": "On bi-shay', several commentators read the word as part of the game. At-Tabari says Allah told them He would test them with some of it because He did not test them with sea game, only with land game; al-Baghawi gives the same reason, and al-Qurtubi gives it naming at-Tabari. 5:96 later spells this out. As-Sa'di reads the same word as smallness: a trial with something not great in quantity, an easy ordeal, a lightening and a kindness from Allah. Yet the game had to be within reach, he adds, or the trial would have no point.",
+            "bn": "বিশাইয়িন শব্দটিকে কয়েকজন মুফাসসির পড়েছেন শিকারের একটি অংশ হিসেবে। তাবারী বলেন, আল্লাহ জানিয়েছেন শিকারের কিছু দিয়ে পরীক্ষা করবেন, কারণ তিনি সমুদ্রের শিকার দিয়ে পরীক্ষা করেননি, করেছেন কেবল স্থলের শিকার দিয়ে। বাগাভীও একই কারণ দেখান, আর কুরতুবী তাবারীর নাম নিয়ে কথাটা আনেন। পরে ৫:৯৬ বিষয়টি খুলে বলে। সা'দী একই শব্দে দেখেন স্বল্পতা: বেশি নয় এমন কিছু দিয়ে পরীক্ষা, এক হালকা কষ্ট, আল্লাহর পক্ষ থেকে ভার লাঘব আর দয়া। তবে তিনি যোগ করেন, শিকারকে নাগালের মধ্যে থাকতেই হতো, নইলে পরীক্ষার কোনো মানে থাকত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wild Game Among the Tents",
+          "bn": "তাঁবুর ভেতর বুনো শিকার"
+        },
+        "p": [
+          {
+            "en": "Three of the commentators place the verse at al-Hudaybiyah. Ibn Kathir relays from Muqatil ibn Hayyan that it came down during the umrah of al-Hudaybiyah, when wild animals, birds and game came among them in their camps, more than they had ever seen, and Allah forbade them to kill it while in ihram. Al-Baghawi says it came down in the year of al-Hudaybiyah, while they were in ihram, when the wild animals crowded their camps in such numbers that they were about to take them. Neither gives a chain of narration for the account.",
+            "bn": "তিনজন মুফাসসির আয়াতটিকে হুদাইবিয়ার ঘটনার সঙ্গে যুক্ত করেন। ইবন কাসীর মুকাতিল ইবন হাইয়ান থেকে বর্ণনা করেন, আয়াতটি নাজিল হয় হুদাইবিয়ার উমরার সময়। তখন বুনো জন্তু, পাখি আর শিকার তাদের তাঁবুর ভেতর এসে ভিড় করত, এত বেশি যে আগে কখনো তারা দেখেনি। আল্লাহ ইহরাম অবস্থায় সেগুলো মারতে নিষেধ করলেন। বাগাভী বলেন, আয়াত নাজিল হয় হুদাইবিয়ার বছর। তারা তখন ইহরাম অবস্থায়, আর বুনো জন্তু এত বেশি সংখ্যায় তাঁবুতে ঢুকে পড়ছিল যে তারা সেগুলো ধরতে উদ্যত হয়েছিল। এ বর্ণনার কোনো সনদ দুজনের কেউই দেননি।"
+          },
+          {
+            "en": "Al-Qurtubi gives a different account, introduced with it is said: in the year of al-Hudaybiyah some of the people with the Prophet ﷺ had entered ihram and some had not, so when game appeared their situations and actions differed and the rulings became unclear to them, and Allah revealed the verse to make those rulings clear. The commentators relay these without grading them, and the verse itself names no place.",
+            "bn": "কুরতুবী আনেন আরেকটি বর্ণনা, 'বলা হয়' কথাটি দিয়ে শুরু করে। হুদাইবিয়ার বছর নবী ﷺ-এর সঙ্গে যারা ছিলেন, তাদের কেউ ইহরাম বেঁধেছিলেন, কেউ বাঁধেননি। ফলে শিকার সামনে এলে কার কী অবস্থা, কে কী করবে, তা নিয়ে ভিন্নতা দেখা দিত, আর বিধানগুলো তাদের কাছে অস্পষ্ট হয়ে যেত। তখন আল্লাহ বিধান পরিষ্কার করতে এ আয়াত নাজিল করেন। মুফাসসিরেরা এসব বর্ণনা এনেছেন মান যাচাই না করেই, আর আয়াত নিজে কোনো স্থানের নাম বলে না।"
+          },
+          {
+            "en": "Who is addressed? Al-Qurtubi records two views. Malik held that it is those not in ihram. Ibn 'Abbas held that it is those in ihram, arguing from layabluwannakum, since the restraint that makes it a test applies in ihram. Al-Qurtubi then quotes Ibn al-'Arabi, who did not accept that argument, because a person out of ihram is also bound by conditions in how he may hunt. In the view al-Qurtubi relays from him, the address is to all people, in ihram and out of it, since every obligation is a test, though obligations differ in amount and in weight.",
+            "bn": "সম্বোধন কাদের প্রতি? কুরতুবী দুটি মত উল্লেখ করেন। মালিকের মতে যারা ইহরাম অবস্থায় নেই, তারা। ইবন আব্বাসের মতে যারা ইহরাম অবস্থায় আছে, তারা। তাঁর যুক্তি লাইয়াবলুওয়ান্নাকুম শব্দ থেকে: যে বিরত থাকার দায় পরীক্ষাকে পরীক্ষা বানায়, তা তো ইহরামের সঙ্গেই। এরপর কুরতুবী ইবনুল আরাবীর কথা উদ্ধৃত করেন। তিনি এ যুক্তি মানেননি, কারণ ইহরামমুক্ত মানুষও শিকারের পদ্ধতিতে কিছু শর্তে বাঁধা। কুরতুবী তাঁর যে মত বর্ণনা করেন, তাতে সম্বোধন সব মানুষের প্রতি, ইহরামে থাকুক বা না থাকুক। কেননা প্রতিটি দায়িত্বই পরীক্ষা, যদিও পরিমাণে আর ভারে দায়িত্বে দায়িত্বে পার্থক্য আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge Made Manifest",
+          "bn": "সৃষ্টির সামনে খুলে যাওয়া জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "Li-ya'lama Allah, that Allah may know, does not mean that Allah learns something He did not know, and the commentators are careful here. Al-Baghawi glosses it as that Allah may see, for He already knew it, and says the benefit of a trial is to bring the obedient out from the disobedient into view; otherwise Allah has no need to test anyone. Al-Muyassar and as-Sa'di both say: a knowledge made manifest to creation. As-Sa'di adds that it is the knowledge on which reward and punishment follow. What the trial measures is the servant, not his Lord's knowledge.",
+            "bn": "লিইয়া'লামাল্লাহ, যাতে আল্লাহ জানেন। এর মানে এ নয় যে আল্লাহ আগে না জানা কিছু নতুন করে জানবেন। মুফাসসিরেরা এখানে খুব সাবধান। বাগাভী এর অর্থ করেন, যাতে আল্লাহ দেখেন, কারণ তিনি তো আগে থেকেই জানেন। তিনি বলেন, পরীক্ষার ফায়দা হলো অবাধ্যদের মধ্য থেকে অনুগতদের সামনে নিয়ে আসা, নইলে কাউকে পরীক্ষা করার কোনো প্রয়োজন আল্লাহর নেই। মুয়াসসার আর সা'দী দুজনেই বলেন: সৃষ্টির সামনে প্রকাশিত জ্ঞান। সা'দী যোগ করেন, এ সেই জ্ঞান যার উপর সওয়াব আর শাস্তি নির্ভর করে। পরীক্ষায় যাচাই হয় বান্দা, তার রবের জ্ঞান নয়।"
+          },
+          {
+            "en": "At-Tabari takes a different route to the same end. He paraphrases the clause as: that the awliya' of Allah, those close to Him, may know who fears Allah and guards against what He has forbidden, of game and other things. Ibn Kathir explains it through the occasion he reports: the game came into their camps where they could take it with hand or spear, in secret or openly, so that the obedience of whoever obeys in secret and in the open would appear.",
+            "bn": "তাবারী ভিন্ন পথে একই জায়গায় পৌঁছান। তাঁর ব্যাখ্যায় বাক্যটির অর্থ: যাতে আল্লাহর আওলিয়া, তাঁর নৈকট্যপ্রাপ্ত বান্দারা জানতে পারেন কে আল্লাহকে ভয় করে, আর শিকারসহ তিনি যা কিছু হারাম করেছেন তা থেকে বেঁচে থাকে। ইবন কাসীর ব্যাখ্যা করেন তাঁর বর্ণিত প্রেক্ষাপট দিয়ে। শিকার তাদের তাঁবুতে চলে আসত, গোপনে বা প্রকাশ্যে হাত কিংবা বর্শা দিয়ে ধরে ফেলা যেত। উদ্দেশ্য ছিল, কে গোপনে আর প্রকাশ্যে দুই অবস্থাতেই আনুগত্য করে, তা প্রকাশ পাক।"
+          },
+          {
+            "en": "Then bil-ghayb. At-Tabari explains that ghayb is the verbal noun of ghaba, to be absent, and that the Arabs call ghayb whatever is not seen with the eyes; to fear Him bil-ghayb is to fear Him in this world, without seeing. Al-Baghawi puts it as fearing Allah though one has not seen Him, and so not hunting in ihram, and he cites 21:49 beside it, those who fear their Lord unseen. Ibn Kathir cites 67:12: those who fear their Lord unseen will have forgiveness and a great reward. The same construction returns in 57:25: that Allah may know who supports Him and His messengers unseen.",
+            "bn": "এবার বিল গাইব। তাবারী বলেন, গাইব শব্দটি গাবা ক্রিয়ার মূল রূপ, যার অর্থ অনুপস্থিত থাকা। চোখে দেখা যায়নি এমন সব কিছুকেই আরবরা গাইব বলে। তাই বিল গাইব তাঁকে ভয় করা মানে এই দুনিয়ায়, না দেখে তাঁকে ভয় করা। বাগাভীর ভাষায়, আল্লাহকে না দেখেও তাঁকে ভয় করা, আর সে কারণে ইহরামে শিকার না করা। তিনি পাশে উল্লেখ করেন ২১:৪৯: যারা না দেখে তাদের রবকে ভয় করে। ইবন কাসীর উল্লেখ করেন ৬৭:১২: যারা না দেখে তাদের রবকে ভয় করে, তাদের জন্য আছে ক্ষমা আর বিরাট প্রতিদান। একই গড়ন আবার আসে ৫৭:২৫ আয়াতে: যাতে আল্লাহ জানেন কে না দেখে তাঁকে আর তাঁর রসূলদের সাহায্য করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sabbath and the Spear",
+          "bn": "শনিবার আর বর্শা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets the verse beside an older test. Hunting, he says, was one of the livelihoods of the Arabs, common among all of them and much practised, so Allah tested them in it during ihram and in the sanctuary, as He tested the Children of Israel in not transgressing on the Sabbath. The Quran tells that story in 7:163: the town by the sea, whose fish came to them in plain view on their Sabbath and did not come on other days. Kadhalika nablu-hum, it says: thus did We try them, because they used to disobey.",
+            "bn": "কুরতুবী আয়াতটিকে আরেকটি পুরোনো পরীক্ষার পাশে রাখেন। তিনি বলেন, শিকার ছিল আরবদের জীবিকার একটি উপায়। সবার মধ্যেই তা প্রচলিত ছিল, আর খুব চর্চাও হতো। তাই আল্লাহ ইহরামে আর হারাম এলাকায় এ দিয়েই তাদের পরীক্ষা করলেন, যেমন বনী ইসরাঈলকে পরীক্ষা করেছিলেন শনিবারে সীমা না ছাড়ানোর ব্যাপারে। কুরআন সে কাহিনি বলেছে ৭:১৬৩ আয়াতে। সাগরপাড়ের এক জনপদ, যাদের মাছ শনিবারে প্রকাশ্যে ভেসে আসত, আর অন্য দিনে আসত না। আয়াতটি বলে, কাযালিকা নাবলূহুম: এভাবেই আমি তাদের পরীক্ষা করেছিলাম, কারণ তারা নাফরমানি করত।"
+          },
+          {
+            "en": "The two passages share their words. Ya'duna fi s-sabt, they transgressed on the Sabbath, comes from the same root as i'tada in 5:94, and nablu-hum shares its root with layabluwannakum. In both, the forbidden thing comes close and comes easily. A plain limit belongs here: 7:163 describes what that town did, as the Quran tells it, and 5:94 describes a test set for the believers. Neither verse licenses anything against any living person or community. The comparison is a warning to the reader about himself.",
+            "bn": "দুই জায়গার শব্দও এক। ইয়া'দূনা ফিস সাবত, তারা শনিবারে সীমা ছাড়িয়েছিল, এসেছে সেই ধাতু থেকে, যা থেকে ৫:৯৪-এর ই'তাদা। আর নাবলূহুম ও লাইয়াবলুওয়ান্নাকুমের ধাতুও এক। দুই জায়গাতেই নিষিদ্ধ জিনিস কাছে আসে, সহজে আসে। এখানে একটি সীমারেখা পরিষ্কার করা দরকার। ৭:১৬৩ বর্ণনা করে ওই জনপদ কী করেছিল, কুরআন যেভাবে বলেছে। ৫:৯৪ বর্ণনা করে মুমিনদের জন্য রাখা একটি পরীক্ষা। কোনো আয়াতই আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না। এ তুলনা পাঠকের জন্য নিজের ব্যাপারেই এক সতর্কবার্তা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wherever You Happen to Be",
+          "bn": "যেখানেই আপনি থাকুন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a sound hadith to it. A general narration on the same theme, not tied to this verse, is recorded in Jami' at-Tirmidhi: Abu Dharr (RA) said: The Messenger of Allah ﷺ said to me: Have taqwa of Allah wherever you are, and follow an evil deed with a good one to wipe it out, and treat the people with good behaviour. At-Tirmidhi grades it hasan sahih. Wherever you are includes the empty valley and the camp at night.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। তবে একই বিষয়ে একটি সাধারণ বর্ণনা আছে, যা এ আয়াতের সঙ্গে সম্পর্কিত নয়। জামি' আত-তিরমিযীতে আবু যার (রাঃ) বলেন: রসূলুল্লাহ ﷺ আমাকে বললেন, যেখানেই থাক আল্লাহকে ভয় করো, মন্দ কাজের পরপরই একটি ভালো কাজ করো, তা মন্দটিকে মুছে দেবে, আর মানুষের সঙ্গে সুন্দর আচরণ করো। তিরমিযী একে হাসান সহীহ বলেছেন। যেখানেই থাক, এর মধ্যে পড়ে ফাঁকা উপত্যকা আর রাতের তাঁবুও।"
+          },
+          {
+            "en": "As-Sa'di draws the sharpest line in the verse. What counts, he says, is fearing Allah unseen, when people are not present. Showing the fear of Allah in front of people may come from fear of the people, and that is not rewarded. He also explains why the punishment is painful: the one who transgresses has no excuse, because the clarification has already come, cutting off every argument and making the way plain. Ibn Kathir relays from as-Suddi the same sense of after that: after this notice and warning.",
+            "bn": "আয়াতের সবচেয়ে ধারালো রেখাটি টানেন সা'দী। তিনি বলেন, হিসাব হয় তার, যে মানুষের অনুপস্থিতিতে না দেখে আল্লাহকে ভয় করে। মানুষের সামনে আল্লাহর ভয় দেখানো কখনো আসলে মানুষের ভয় থেকেও আসতে পারে, আর তার জন্য সওয়াব নেই। শাস্তি কেন যন্ত্রণাদায়ক, তাও তিনি বুঝিয়ে দেন। সীমালঙ্ঘনকারীর কোনো অজুহাত নেই, কারণ বিষয়টি আগেই খুলে বলা হয়েছে, সব যুক্তির পথ বন্ধ হয়েছে, রাস্তাও পরিষ্কার। ইবন কাসীর সুদ্দী থেকে 'এরপর' কথাটির একই অর্থ আনেন: এই জানানো আর সতর্ক করার পর।"
+          },
+          {
+            "en": "The hunting ban is a ruling for the pilgrim, but the test it describes comes daily. Something forbidden comes close, it is easy to take, and nobody is there to see: money no one has counted, a screen in an empty room. The verse asks who fears Allah when the only witness is Allah, and it tells the believer in advance that the question will come.",
+            "bn": "শিকারের নিষেধাজ্ঞা হাজীদের জন্য একটি বিধান। কিন্তু যে পরীক্ষার কথা এখানে বলা হয়েছে, তা প্রতিদিনের। নিষিদ্ধ কিছু কাছে আসে, হাতে নেওয়া সহজ, আর দেখার মতো কেউ নেই। কেউ গুনে দেখেনি এমন টাকা, ফাঁকা ঘরে একটা স্ক্রিন। আয়াত প্রশ্ন করে, সাক্ষী যখন কেবল আল্লাহ, তখন কে তাঁকে ভয় করে। আর আগেই জানিয়ে দেয়, প্রশ্নটা আসবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questions in an Empty Camp",
+          "bn": "ফাঁকা তাঁবুতে কিছু প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "What is within reach of my hand right now that Allah has put beyond my right? If nobody would ever know, would I still leave it? Which of my limits hold only in company, and which would hold in a locked room? When a test is small and easy, do I take my lapse in it to be small as well? Allah told the believers before He tested them. What have I already been told plainly that I am still waiting to hear again before I act on it?",
+            "bn": "এই মুহূর্তে আমার হাতের নাগালে এমন কী আছে, যা আল্লাহ আমার অধিকারের বাইরে রেখেছেন? কেউ কোনোদিন জানবে না, এমন হলেও কি আমি তা ছেড়ে দেব? আমার কোন সীমাগুলো কেবল লোকের সামনে টেকে, আর কোনগুলো বন্ধ ঘরেও টিকবে? পরীক্ষা ছোট আর সহজ হলে কি নিজের পদস্খলনকেও ছোট ভাবি? আল্লাহ পরীক্ষার আগেই মুমিনদের জানিয়ে দিয়েছিলেন। কোন কথা আমাকে আগেই পরিষ্কার বলা হয়েছে, অথচ আমল করার আগে আবার শোনার অপেক্ষায় আছি?"
+          },
+          {
+            "en": "A supplication can be made from the verse's own words, offered as that and not as a transmitted text: O Allah, make me one of those who fear You unseen. When what You have forbidden comes within reach of my hand, hold my hand back for Your sake, and do not let me be one who transgresses after the clear word has come to him. Make my hidden life better than what people see of me.",
+            "bn": "আয়াতের নিজের শব্দ দিয়ে একটি দোয়া করা যায়। এটি দোয়া হিসেবেই পেশ করা হচ্ছে, কোনো বর্ণিত পাঠ হিসেবে নয়: হে আল্লাহ, আমাকে তাদের দলে রাখুন যারা না দেখে আপনাকে ভয় করে। আপনি যা হারাম করেছেন তা যখন আমার হাতের নাগালে আসে, আপনার খাতিরে আমার হাত থামিয়ে দিন। স্পষ্ট কথা পৌঁছে যাওয়ার পরও সীমা ছাড়ায়, আমাকে তেমন বানাবেন না। মানুষ আমার যা দেখে, তার চেয়ে আমার গোপন জীবনকে উত্তম করে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "5:95": {
     "sections": [
       {

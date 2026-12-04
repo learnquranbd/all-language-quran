@@ -42923,6 +42923,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Worship counts only to one: say plainly that Allah has no partner, and keep open the door the next verse opens, the call to turn back and be forgiven.",
     "lessonBn": "ইবাদতের হিসাব একেই শেষ: স্পষ্ট বলুন আল্লাহর কোনো শরিক নেই, আর পরের আয়াত যে দরজা খোলে, ফিরে এসে ক্ষমা পাওয়ার সেই ডাক, তা খোলা রাখুন।"
+  },
+  "5:94": {
+    "reflectionEn": "The test is announced before it arrives. Allah tells the believers He will try them with something of the game, close enough to take by hand or to reach with a spear, at a time when taking it is forbidden. The trial is not far off or hard to get. It is small, near and unwatched, and that is the point: it shows who fears Allah unseen. Anyone can keep a limit when the forbidden thing is out of reach, or when people are looking on. The question is what I do when it walks into my camp, nobody is near, and my hand could close on it. And having been told in advance, I cannot say afterwards that I did not know.",
+    "reflectionBn": "পরীক্ষা আসার আগেই তার খবর দেওয়া হলো। আল্লাহ মুমিনদের জানিয়ে দিলেন, শিকারের কিছু দিয়ে তিনি তাদের পরীক্ষা করবেন। শিকার এত কাছে আসবে যে হাত বাড়ালেই ধরা যায়, বর্শা ছুড়লেই নাগাল মেলে, অথচ ঠিক তখনই তা ধরা নিষেধ। পরীক্ষাটা দূরের কিছু নয়, কঠিনও নয়। ছোট, কাছের, আর কেউ দেখছে না। আসল কথা এখানেই: এতে ধরা পড়ে কে না দেখেও আল্লাহকে ভয় করে। নিষিদ্ধ জিনিস নাগালের বাইরে থাকলে, কিংবা লোকজন তাকিয়ে থাকলে সীমা মেনে চলা সবার পক্ষেই সহজ। প্রশ্ন হলো, জিনিসটা যখন হেঁটে আমার তাঁবুতে ঢুকে পড়ে, আশেপাশে কেউ নেই, আর হাত মুঠো করলেই তা আমার, তখন আমি কী করি? আগেই যখন জানিয়ে দেওয়া হয়েছে, পরে আর বলার উপায় নেই যে আমি জানতাম না।",
+    "pointsEn": [
+      "What forbidden thing is within easy reach of my hand right now, and what actually keeps me from it: Allah, or the chance that someone will see?",
+      "Which of my limits hold only in company, and which would still hold in an empty room?",
+      "When a test is small and easy, do I treat my lapse in it as small as well?",
+      "Allah warned before He tested. What have I already been told plainly that I am still waiting to hear again before I act on it?"
+    ],
+    "pointsBn": [
+      "নিষিদ্ধ কোন জিনিসটা এই মুহূর্তে আমার হাতের নাগালে? আমাকে সেটা থেকে আসলে কী আটকে রাখে: আল্লাহর ভয়, নাকি কেউ দেখে ফেলার ভয়?",
+      "আমার কোন সীমাগুলো কেবল মানুষের সামনেই টিকে থাকে, আর কোনগুলো ফাঁকা ঘরেও টিকে থাকবে?",
+      "পরীক্ষা ছোট আর সহজ হলে কি আমি তাতে নিজের পদস্খলনকেও ছোট করে দেখি?",
+      "আল্লাহ পরীক্ষার আগেই সতর্ক করেছেন। কোন কথা আমাকে আগেই পরিষ্কার করে বলা হয়েছে, অথচ আমল করার আগে আমি আবার শোনার অপেক্ষায় বসে আছি?"
+    ],
+    "lessonEn": "Keep Allah's limits most of all where the forbidden is easy to take and nobody would see; that is the fear this verse is built to reveal.",
+    "lessonBn": "নিষিদ্ধ জিনিস যেখানে সহজে হাতে আসে আর কেউ দেখার নেই, সেখানেই আল্লাহর সীমা সবচেয়ে বেশি মেনে চলুন; এ আয়াত ঠিক এই ভয়টাই প্রকাশ করে দিতে চায়।"
   }
 };
 
