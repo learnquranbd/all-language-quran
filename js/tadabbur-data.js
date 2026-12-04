@@ -39929,6 +39929,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Horn will be sounded at a time no one can move. Let that Day steady your patience now, and meet its fear by relying on Allah.",
     "lessonBn": "শিঙ্গায় ফুঁ দেওয়া হবে এমন সময়ে, যা কেউ সরাতে পারবে না। সেই দিনের কথা মনে রেখে এখন সবরে অটল থাকুন, আর তার ভয়ের জবাব দিন আল্লাহর উপর ভরসা দিয়ে।"
+  },
+  "74:28": {
+    "reflectionEn": "Allah asks what Saqar is, and the answer begins with four words: la tubqi wa-la tadhar. It leaves nothing, and it lets nothing be. Those who explained it read it several ways: it keeps no one in it alive and lets no one go as dead; it spares no flesh and no bone; it consumes, and when they are made again, it does not let them be. One of them adds that everything tires and slackens except Jahannam. I do not read this to place anyone there; that verdict is Allah's alone. I read it to measure my own ease. The warning reaches me while it is still words on a page. What am I doing with that time?",
+    "reflectionBn": "আল্লাহ জিজ্ঞেস করেন, সাকার কী? জবাবের শুরু চারটি শব্দে: লা তুবকী ওয়ালা তাযার। কিছুই সে বাকি রাখে না, কিছুই ছেড়ে দেয় না। যাঁরা এর ব্যাখ্যা করেছেন, তাঁরা একে কয়েকভাবে পড়েছেন। কেউ বলেছেন, ভেতরের কাউকে সে জীবিত রাখে না, আবার মৃত বলে ছেড়েও দেয় না। কেউ বলেছেন, মাংসও রাখে না, হাড়ও না। কেউ বলেছেন, পুড়িয়ে শেষ করে, আর নতুন করে সৃষ্টি হলে আবার ধরে। একজন যোগ করেছেন, সব কিছুরই ক্লান্তি আর ঢিল আছে, জাহান্নামের নেই। কাউকে সেখানে বসিয়ে দেওয়ার জন্য আমি এ আয়াত পড়ি না। সে ফয়সালা কেবল আল্লাহর। আমি পড়ি নিজের আরামটা মেপে দেখতে। সতর্কবাণী এখনো আমার কাছে পাতার কয়েকটি শব্দ হয়ে আসছে। এই সময়টা নিয়ে আমি কী করছি?",
+    "pointsEn": [
+      "When I read a warning about the Fire, do I let it touch my own conduct, or do I quietly assign it to other people?",
+      "What habit am I keeping today on the assumption that there will always be time to leave it later?",
+      "The Fire in this verse never tires; where do I tire of obedience soonest, and what would keep me steady there?",
+      "Have I ever used a verse like this to judge someone, instead of letting it judge my own choices?",
+      "If I took these four words as plainly true, what is the one thing I would change this week?"
+    ],
+    "pointsBn": [
+      "জাহান্নামের সতর্কবাণী পড়লে আমি কি তা নিজের আমলের গায়ে লাগতে দিই, নাকি চুপচাপ অন্যদের ভাগে তুলে দিই?",
+      "পরে ছেড়ে দেওয়ার সময় সব সময়ই থাকবে, এই ভরসায় কোন অভ্যাস আমি আজও ধরে রেখেছি?",
+      "এ আয়াতের আগুন কখনো ক্লান্ত হয় না। আনুগত্যে আমি সবচেয়ে আগে কোথায় ক্লান্ত হয়ে পড়ি, আর সেখানে কী আমাকে স্থির রাখতে পারে?",
+      "এমন কোনো আয়াত দিয়ে আমি কি কখনো অন্য কাউকে বিচার করেছি, নিজের সিদ্ধান্তগুলোকে তার সামনে দাঁড় না করিয়ে?",
+      "এই চারটি শব্দকে সোজা সত্য বলে মেনে নিলে এ সপ্তাহে কোন একটা জিনিস আমি বদলাতাম?"
+    ],
+    "lessonEn": "The Fire leaves nothing and spares nothing. Take its warning as addressed to yourself while it is still words to heed, and leave every verdict on others to Allah.",
+    "lessonBn": "এ আগুন কিছুই বাকি রাখে না, কিছুই ছেড়ে দেয় না। সতর্কবাণী যতক্ষণ শুধু কথা হয়ে আছে, ততক্ষণ একে নিজের জন্য বলা মনে করে মেনে চলুন, আর অন্যের পরিণতির ফয়সালা আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 

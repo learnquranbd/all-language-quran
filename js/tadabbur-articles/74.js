@@ -1187,6 +1187,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "74:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words Answer the Question",
+          "bn": "প্রশ্নের জবাবে চারটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "La tubqi wa-la tadhar: it leaves nothing remaining, and it leaves nothing alone. In Arabic the verse is four words, two negated verbs joined by and, and it comes as the first answer to the question in 74:27, what will make you know what Saqar is? That question, and the name itself, are discussed on the page for 74:26. Al-Qurtubi introduces this verse with one clause, thumma fassara halaha fa-qala: then He explained its condition, and said. The description that began with a name now begins to say what the place does.",
+            "bn": "লা তুবকী ওয়ালা তাযার: কিছুই সে বাকি রাখে না, কিছুই ছেড়ে দেয় না। আরবিতে আয়াতটি মাত্র চারটি শব্দ। দুটি না-বাচক ক্রিয়া, মাঝখানে 'ওয়া' দিয়ে জোড়া। ৭৪:২৭ আয়াতে প্রশ্ন ছিল, তুমি কি জানো সাকার কী? এ আয়াত সেই প্রশ্নের প্রথম জবাব। প্রশ্নটি আর নামটি নিয়ে আলোচনা আছে ৭৪:২৬ আয়াতের পাতায়। কুরতুবী এ আয়াতের আগে একটি বাক্য বসান: সুম্মা ফাসসারা হালাহা ফাকালা, তারপর তিনি তার অবস্থা খুলে বললেন। যে বর্ণনা শুরু হয়েছিল একটি নাম দিয়ে, এবার তা বলতে শুরু করে জায়গাটি কী করে।"
+          },
+          {
+            "en": "Before any commentary, the shape of the verse itself can be seen clearly. Each verb is negated with la, and neither has an object: the verse does not say what is not left, or whom it does not let be. The commentators supply what is missing, and the readings below differ chiefly in what they supply. The Muyassar, which explains 74:26 to 74:30 as one passage, runs this verse straight into the next two, so that what the Fire leaves unburned, how it alters the skin and who is set over it read as a single description.",
+            "bn": "তাফসীরে যাওয়ার আগে আয়াতের গড়নটা খেয়াল করা যায়। দুটি ক্রিয়াই 'লা' দিয়ে না-বাচক, আর কোনোটারই কর্ম নেই। কী বাকি রাখে না, কাকে ছেড়ে দেয় না, আয়াত তা বলে না। ফাঁকটা পূরণ করেন তাফসীরকারেরা, আর নিচের পাঠগুলোর মূল তফাত ঠিক এখানে: কে কী দিয়ে ফাঁকটা পূরণ করেছেন। মুয়াসসার ৭৪:২৬ থেকে ৭৪:৩০ পর্যন্ত এক টানে ব্যাখ্যা করে। তাই সেখানে এ আয়াত মিশে যায় পরের দুটির সঙ্গে। আগুন কী পোড়াতে বাকি রাখে না, চামড়ার কী দশা করে, আর তার উপর কারা নিয়োজিত, সব মিলে একটিই বর্ণনা হয়ে দাঁড়ায়।"
+          },
+          {
+            "en": "The plainest filling of the gap is al-Baghawi's own, before he relays anyone else: la tubqi wa-la tadharu fiha shay'an illa akalathu wa-ahlakathu, it leaves nothing in it and lets nothing be, but it has consumed it and destroyed it. On his gloss the two verbs share one object, shay', anything at all, and the exception closes every way out. The readings that follow are narrower. Each takes that anything and says what it is: a living person, the parts of a body, a creation made again, or the reach of the punishment itself.",
+            "bn": "অন্য কারও কথা আনার আগে বাগাভী নিজে ফাঁকটা পূরণ করেন সবচেয়ে সরলভাবে: লা তুবকী ওয়ালা তাযারু ফীহা শাইআন ইল্লা আকালাতহু ওয়া আহলাকাতহু। এর ভেতরে এমন কিছুই সে রাখে না, এমন কিছুই ছাড়ে না, যা সে খেয়ে ফেলেনি, ধ্বংস করেনি। তাঁর ব্যাখ্যায় দুটি ক্রিয়ার কর্ম একটিই: শাইআন, যেকোনো কিছু। আর 'ইল্লা' দিয়ে আসা ব্যতিক্রম বেরোনোর সব পথ বন্ধ করে দেয়। পরের পাঠগুলো এর চেয়ে সরু। প্রতিটি ওই 'যেকোনো কিছু'-কে একটা নাম দেয়: জীবিত মানুষ, দেহের অংশ, নতুন করে সৃষ্টি হওয়া দেহ, কিংবা শাস্তির নাগাল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Kept Alive Nor Let Die",
+          "bn": "জীবিতও রাখে না, মরতেও দেয় না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives his own reading first. La tubqi man fiha hayyan, wa-la tadharu man fiha mayyitan: it does not keep alive whoever is in it, and it does not leave whoever is in it dead, wa-lakinnaha tahriquhum kullama juddida khalquhum, but it burns them every time their creation is renewed. He adds that the people of interpretation said the like, and names one: Mujahid, through Ibn Abi Najih by two chains, who said la tumitu wa-la tuhyi, it does not cause death and does not give life.",
+            "bn": "তাবারী প্রথমে নিজের পাঠ দেন। লা তুবকী মান ফীহা হাইয়ান, ওয়ালা তাযারু মান ফীহা মাইয়িতান: ভেতরে যে আছে, তাকে সে জীবিত রাখে না, আবার মৃত অবস্থায়ও ছেড়ে দেয় না। ওয়ালাকিন্নাহা তাহরিকুহুম কুল্লামা জুদ্দিদা খালকুহুম: বরং যতবার তাদের নতুন করে সৃষ্টি করা হয়, ততবার সে তাদের পোড়ায়। তিনি বলেন, ব্যাখ্যাকারেরাও এ রকমই বলেছেন, আর নাম নেন একজনের। তিনি মুজাহিদ। ইবন আবী নাজীহের সূত্রে, দুটি সনদে, মুজাহিদ বলেছেন: লা তুমীতু ওয়ালা তুহয়ী, সে মৃত্যুও দেয় না, জীবনও দেয় না।"
+          },
+          {
+            "en": "Al-Baghawi reports the same words from Mujahid and explains them in at-Tabari's terms: it leaves no one in it alive and leaves no one in it dead, kullama ihtaraqu juddidu, each time they are burned they are renewed. Al-Qurtubi relays Mujahid in nearly the same form. Ibn Kathir's Arabic commentary reaches the same point after listing what the Fire consumes: wa-hum fi dhalika la yamutuna wa-la yahyawn, and through all that they neither die nor live. He says this was said by Ibn Burayda, Abu Sinan and others.",
+            "bn": "বাগাভীও মুজাহিদের একই কথা উদ্ধৃত করেন, আর তা বুঝিয়ে দেন তাবারীর ভাষাতেই। ভেতরের কাউকে সে জীবিত রাখে না, মৃত অবস্থায়ও ছাড়ে না। কুল্লামাহতারাকু জুদ্দিদু: যতবার তারা পুড়ে যায়, ততবার নতুন করা হয়। কুরতুবীও মুজাহিদের কথা প্রায় একই রূপে এনেছেন। ইবন কাসীরের আরবি তাফসীর আগে গুনে দেখায় আগুন কী কী খেয়ে ফেলে, তারপর একই জায়গায় পৌঁছে: ওয়াহুম ফী যালিকা লা ইয়ামূতূনা ওয়ালা ইয়াহইয়াওন, এত কিছুর মধ্যেও তারা মরেও না, বাঁচেও না। তিনি জানান, এ কথা বলেছেন ইবন বুরাইদা, আবু সিনান ও আরও কেউ কেউ।"
+          },
+          {
+            "en": "On this reading the two verbs close off the two outcomes a person in torment might hope for. Tubqi, from the root of remaining, refuses the state of being kept alive in any ordinary sense; tadhar, to leave or let be, refuses the release of being left dead. Neither the continuance of life nor the rest of death is granted. That is the commentators' reading, set out in their words. The verse itself says only la tubqi wa-la tadhar, and other commentators fill the two verbs differently.",
+            "bn": "এ পাঠে দুটি ক্রিয়া শাস্তির মধ্যে থাকা মানুষের দুটি সম্ভাব্য আশাই বন্ধ করে দেয়। তুবকী এসেছে বাকি থাকার ধাতু থেকে। এখানে তা অস্বীকার করে স্বাভাবিক অর্থে বেঁচে থাকা। তাযার মানে ছেড়ে দেওয়া, রেহাই দেওয়া। এখানে তা অস্বীকার করে মৃত হয়ে রেহাই পাওয়া। জীবনের ধারাবাহিকতাও নেই, মৃত্যুর বিশ্রামও নেই। এটা তাফসীরকারদের পাঠ, তাঁদের কথাতেই সাজানো। আয়াত নিজে শুধু বলে লা তুবকী ওয়ালা তাযার, আর অন্য তাফসীরকারেরা ক্রিয়া দুটির ফাঁক পূরণ করেছেন অন্যভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Flesh, Bone and Blood",
+          "bn": "মাংস, হাড় আর রক্ত"
+        },
+        "p": [
+          {
+            "en": "A second reading takes the missing object to be the body. As-Suddi, as both al-Qurtubi and al-Baghawi report him, said la tubqi lahum lahman wa-la tadharu lahum 'azman: it leaves them no flesh and lets them keep no bone. Here each verb receives its own object, the flesh for the first and the bone for the second. The Muyassar gives the same pair with an exception attached: la tubqi lahman wa-la tatruku 'azman illa ahraqat-hu, it leaves no flesh and spares no bone but it burns it.",
+            "bn": "দ্বিতীয় পাঠে না-বলা কর্মটি হলো দেহ। কুরতুবী ও বাগাভী দুজনেই সুদ্দীর কথা এনেছেন: লা তুবকী লাহুম লাহমান ওয়ালা তাযারু লাহুম আযমান, তাদের মাংসও সে রাখে না, হাড়ও ছাড়ে না। এখানে প্রতিটি ক্রিয়া পায় নিজের আলাদা কর্ম। প্রথমটির ভাগে মাংস, দ্বিতীয়টির ভাগে হাড়। মুয়াসসার একই জোড়া আনে, সঙ্গে একটি ব্যতিক্রমের শর্ত জুড়ে: লা তুবকী লাহমান ওয়ালা তাতরুকু আযমান ইল্লা আহরাকাতহু। এমন কোনো মাংস সে রাখে না, এমন কোনো হাড় ছাড়ে না, যা সে পুড়িয়ে না দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi's own first gloss widens the list to three: la tatruku lahum 'azman wa-la lahman wa-la daman illa ahraqat-hu, it leaves them no bone, no flesh and no blood but it burns it. Ibn Kathir's single line goes further into the body: ta'kulu luhumahum wa-'uruqahum wa-'asabahum wa-juludahum, it eats their flesh, their veins, their sinews and their skins. These glosses add to one another rather than disagree. Each names more of what a body is made of, and each says that none of it is spared.",
+            "bn": "কুরতুবীর নিজের প্রথম ব্যাখ্যায় তালিকাটা তিনটিতে গিয়ে দাঁড়ায়: লা তাতরুকু লাহুম আযমান ওয়ালা লাহমান ওয়ালা দামান ইল্লা আহরাকাতহু। তাদের হাড়, মাংস, রক্ত, কিছুই সে না পুড়িয়ে ছাড়ে না। ইবন কাসীরের এক লাইনের ব্যাখ্যা দেহের আরও ভেতরে যায়: তা'কুলু লুহূমাহুম ওয়া উরূকাহুম ওয়া আসাবাহুম ওয়া জুলূদাহুম। সে খেয়ে ফেলে তাদের মাংস, শিরা, পেশির বাঁধন আর চামড়া। এই ব্যাখ্যাগুলো একটি আরেকটির বিরোধী নয়, বরং একটির সঙ্গে আরেকটি যোগ হয়। প্রতিটিতেই দেহের আরও কিছু অংশের নাম আসে, আর প্রতিটিই বলে, এর কোনোটাই রেহাই পায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Consumed, Then Made Again",
+          "bn": "গ্রাস, তারপর নতুন সৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "A third reading gives the two verbs two moments in time. At-Tabari reports it from Marthad, through Abu Layla: la tubqi minhum shay'an an ta'kulahum, it leaves nothing of them, consuming them; fa-idha khuliqu laha la tadharuhum hatta ta'khudhahum fa-ta'kulahum, then when they are created for it anew, it does not leave them alone until it seizes them and consumes them. The first verb is the consuming. The second is what happens after renewal, when the Fire does not leave them be.",
+            "bn": "তৃতীয় পাঠে ক্রিয়া দুটি পায় সময়ের দুটি আলাদা মুহূর্ত। তাবারী এটি এনেছেন আবু লাইলার সূত্রে, মারসাদ থেকে: লা তুবকী মিনহুম শাইআন আন তা'কুলাহুম, তাদের কিছুই সে বাকি রাখে না, খেয়ে ফেলে। ফাইযা খুলিকূ লাহা লা তাযারুহুম হাত্তা তা'খুযাহুম ফাতা'কুলাহুম: তারপর তাদের যখন আবার এর জন্য সৃষ্টি করা হয়, সে তাদের ছাড়ে না, যতক্ষণ না আবার ধরে খেয়ে ফেলে। প্রথম ক্রিয়াটি তাই গ্রাস করা। দ্বিতীয়টি নতুন সৃষ্টির পরের অবস্থা, যখন আগুন তাদের রেহাই দেয় না।"
+          },
+          {
+            "en": "Al-Baghawi reports the same shape from ad-Dahhak: idha akhadhat fihim lam tubqi minhum shay'an, when it takes hold of them it leaves nothing of them, wa-idha u'idu lam tadharhum hatta tufniyahum, and when they are brought back it does not leave them until it consumes them entirely. Al-Qurtubi records the reading without a name, under wa-qila, it has been said: nothing of them is left, then they are returned as a new creation, fa-la tadharu an tu'awida ihraqahum hakadha abadan, and it does not cease burning them again, like this, forever.",
+            "bn": "বাগাভী একই ধাঁচের কথা এনেছেন দাহহাক থেকে: ইযা আখাযাত ফীহিম লাম তুবকি মিনহুম শাইআন, যখন সে তাদের ধরে, তাদের কিছুই বাকি রাখে না। ওয়াইযা উঈদূ লাম তাযারহুম হাত্তা তুফনিয়াহুম: আর যখন তাদের ফিরিয়ে আনা হয়, পুরোপুরি শেষ না করা পর্যন্ত ছাড়ে না। কুরতুবী একই পাঠ এনেছেন কারও নাম ছাড়া, 'ওয়া কীলা', অর্থাৎ 'বলা হয়েছে' বলে। তাদের কিছুই বাকি থাকে না, তারপর নতুন সৃষ্টি হয়ে ফিরে আসে। ফালা তাযারু আন তুআবিদা ইহরাকাহুম হাকাযা আবাদান: এভাবে বারবার তাদের পোড়ানো সে কখনো ছাড়ে না, চিরকাল।"
+          },
+          {
+            "en": "Ad-Dahhak adds a sentence that al-Baghawi keeps: wa-li-kulli shay'in malalatun wa-fatratun illa li-Jahannam, everything has its weariness and its slackening, except Jahannam. In this world a fire dies down when its fuel is spent, and whoever punishes grows tired; the sentence denies both of the Fire in this verse. Ibn Kathir's thumma tubaddalu ghayra dhalik, then these are replaced with others, belongs with this reading too: what is consumed is replaced, and the consuming begins again.",
+            "bn": "দাহহাকের একটি বাক্য বাগাভী রেখে দিয়েছেন: ওয়া লিকুল্লি শাইয়িন মালালাতুন ওয়া ফাতরাতুন ইল্লা লিজাহান্নাম। সব কিছুরই ক্লান্তি আছে, ঢিল পড়ার সময় আছে, জাহান্নামের নেই। দুনিয়ার আগুন জ্বালানি ফুরালে নিভে আসে, আর শাস্তি যে দেয় সেও একসময় হাঁপিয়ে ওঠে। এ বাক্য এ আয়াতের আগুন থেকে দুটোই নাকচ করে দেয়। ইবন কাসীরের কথাটিও এ পাঠের সঙ্গেই যায়: সুম্মা তুবাদ্দালু গাইরা যালিক, তারপর সেগুলোর জায়গায় অন্যগুলো আসে। যা খেয়ে ফেলা হয় তার বদলি আসে, আর খাওয়া আবার শুরু হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Twice for Stress",
+          "bn": "জোর দিতে দুবার বলা"
+        },
+        "p": [
+          {
+            "en": "Are the two verbs saying one thing or two? Al-Qurtubi, right after his first gloss, writes wa-kurrira al-lafz ta'kidan: the wording is repeated for emphasis. On that view la tubqi and la tadhar make one statement, said twice so that it lands harder, much as a speaker might say that it spares nothing and leaves nothing. He then gives, under wa-qila, the reading of the consumed and the re-created, in which each verb has its own moment and its own work.",
+            "bn": "ক্রিয়া দুটি কি একই কথা বলছে, নাকি দুটি আলাদা কথা? কুরতুবী তাঁর প্রথম ব্যাখ্যার ঠিক পরেই লেখেন: ওয়া কুররিরাল লাফযু তা'কীদান, জোর দেওয়ার জন্য শব্দ দুবার আনা হয়েছে। এ মতে লা তুবকী আর লা তাযার মিলে একটিই কথা। কথাটা যাতে আরও জোরে বাজে, তাই দুবার বলা। যেমন কেউ বলে, কিছুই রাখে না, কিছুই ছাড়ে না। এরপর তিনি 'ওয়া কীলা' বলে আনেন গ্রাস আর নতুন সৃষ্টির পাঠটি। সেখানে প্রতিটি ক্রিয়ার নিজের মুহূর্ত, নিজের কাজ।"
+          },
+          {
+            "en": "The other readings part the verbs as well. Mujahid's, as at-Tabari words it, gives one verb to life and the other to death; as-Suddi's gives one to the flesh and the other to the bone; Marthad's and ad-Dahhak's give one to the first burning and the other to the burnings after renewal. So the sources fetched for this verse hold two kinds of reading: emphasis, in al-Qurtubi's own clause, and a division of senses, in what he and the others relay. Al-Qurtubi sets them side by side, and this page does not choose between them.",
+            "bn": "অন্য পাঠগুলোও ক্রিয়া দুটিকে আলাদা করে। তাবারীর ভাষায় মুজাহিদের পাঠে একটি ক্রিয়া জীবনের, অন্যটি মৃত্যুর। সুদ্দীর পাঠে একটি মাংসের, অন্যটি হাড়ের। মারসাদ ও দাহহাকের পাঠে একটি প্রথমবার পোড়ানোর, অন্যটি নতুন সৃষ্টির পরের পোড়ানোর। তাহলে এ আয়াতের জন্য পড়া সূত্রগুলোতে দুই ধরনের পাঠ পাওয়া যায়। একটি জোর দেওয়ার পাঠ, কুরতুবীর নিজের বাক্যে। অন্যটি দুই অর্থে ভাগ করার পাঠ, যা তিনি ও অন্যরা বর্ণনা করেছেন। কুরতুবী দুটিকে পাশাপাশি রেখেছেন, আর এ লেখাও কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Degree of Severity Withheld",
+          "bn": "কঠোরতার কোনো মাত্রা বাকি নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di supplies an object of a different kind. La tubqi min ash-shiddati, wa-la 'ala al-mu'adhdhabi shay'an illa wa-balaghat-hu: it leaves nothing of severity, and nothing upon the person being punished, that it has not reached. Where the others ask what the Fire does to a body, he asks how far its intensity goes, and his answer is all the way. No degree of severity is held in reserve, and nothing of the person being punished lies beyond its reach.",
+            "bn": "সা'দী ফাঁকটা পূরণ করেন অন্য ধরনের কর্ম দিয়ে। লা তুবকী মিনাশ শিদ্দাতি ওয়ালা আলাল মুআযযাবি শাইআন ইল্লা ওয়া বালাগাতহু: কঠোরতার এমন কিছু সে বাকি রাখে না, শাস্তি পাওয়া মানুষের গায়েও এমন কিছু রাখে না, যেখানে সে পৌঁছায়নি। অন্যরা জিজ্ঞেস করেন, আগুন দেহের কী করে। তিনি জিজ্ঞেস করেন, তার তীব্রতা কত দূর যায়। আর তাঁর জবাব, শেষ সীমা পর্যন্ত। কঠোরতার কোনো মাত্রা জমা রাখা হয় না, আর শাস্তি পাওয়া মানুষের কোনো কিছুই তার নাগালের বাইরে থাকে না।"
+          },
+          {
+            "en": "His reading also differs in what it is tied to. As-Sa'di comments on 74:26 to 74:28 together, and opens with the man whose story fills 74:11 to 74:25, the man who heard the Qur'an, turned away and called it the word of a human being. The intensity he describes is the answer to that verdict. His reading and the others can stand together: a Fire that spares no part of a person and keeps nothing of its severity back.",
+            "bn": "তাঁর পাঠ যার সঙ্গে বাঁধা, সেখানেও তফাত আছে। সা'দী ৭৪:২৬ থেকে ৭৪:২৮ এক সঙ্গে ব্যাখ্যা করেন। শুরু করেন সেই লোকটিকে দিয়ে, যার কাহিনি ৭৪:১১ থেকে ৭৪:২৫ জুড়ে। সে কুরআন শুনেছিল, মুখ ফিরিয়ে নিয়েছিল, আর বলেছিল এ তো মানুষের কথা। তিনি যে তীব্রতার কথা বলেন, তা ওই রায়েরই জবাব। তাঁর পাঠ আর অন্যদের পাঠ একসঙ্গে থাকতে পারে। এমন আগুন, যা মানুষের কোনো অংশকে রেহাই দেয় না, আর নিজের কঠোরতার কিছুই আটকে রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Described, Not Assigned",
+          "bn": "বর্ণনা, কারও নামে বরাদ্দ নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, so none is quoted here. What they offer are the words of early interpreters, Mujahid, as-Suddi, Marthad, ad-Dahhak, Ibn Burayda and Abu Sinan, as at-Tabari, al-Qurtubi, al-Baghawi and Ibn Kathir report them, together with the glosses of the Muyassar and as-Sa'di. The description continues in the next two verses, 74:29 on what the Fire does to the skin and 74:30 on the nineteen set over it; they are pointed to here, not explained.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি। সেগুলোতে আছে প্রথম যুগের ব্যাখ্যাকারদের কথা: মুজাহিদ, সুদ্দী, মারসাদ, দাহহাক, ইবন বুরাইদা ও আবু সিনান। এঁদের কথা এনেছেন তাবারী, কুরতুবী, বাগাভী ও ইবন কাসীর। সঙ্গে আছে মুয়াসসার ও সা'দীর নিজস্ব ব্যাখ্যা। বর্ণনা চলতে থাকে পরের দুই আয়াতে। ৭৪:২৯ বলে চামড়ার কী দশা হয়, আর ৭৪:৩০ বলে তার উপর নিয়োজিত উনিশ জনের কথা। এখানে শুধু সেদিকে ইশারা করা হলো, ব্যাখ্যা নয়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes Saqar as the passage presents it: the answer to one man's verdict on the Qur'an, and a warning to whoever reads it. It describes what the text describes. It licenses nothing against any living person or community, and gives no reader the right to say of anyone alive that this Fire awaits them. The commentators who explained it spoke about the Fire, not about their neighbours, and that is the only use of the verse this page makes.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সাকারের বর্ণনা দেয় ঠিক যেভাবে এ অংশ তা সামনে আনে। কুরআন নিয়ে একজন ব্যক্তির রায়ের জবাব হিসেবে, আর যে পড়ে তার জন্য সতর্কবাণী হিসেবে। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। জীবিত কারও সম্পর্কে 'এই আগুন তার অপেক্ষায়' বলার অধিকারও কোনো পাঠকের নেই। যাঁরা এর ব্যাখ্যা করেছেন, তাঁরা কথা বলেছেন আগুন নিয়ে, প্রতিবেশীদের নিয়ে নয়। এ লেখাও আয়াতটিকে শুধু সেভাবেই ব্যবহার করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While It Is Still a Description",
+          "bn": "যতক্ষণ এটা শুধু বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "The verse leaves the reader with a picture assembled in the commentators' own words: no one kept alive and no one let go to death, no flesh and no bone left unburned, a consuming renewed each time, a severity held back in no degree, and, from ad-Dahhak, a Fire that does not tire. The Qur'an gives this before the Day, in four words, inside a passage that 74:31 calls a reminder for humankind. A description received in advance is one that can still be acted upon.",
+            "bn": "তাফসীরকারদের নিজেদের কথায় গড়া একটি ছবি আয়াতটি পাঠকের সামনে রেখে যায়। কাউকে জীবিত রাখা হয় না, মৃত বলে ছাড়াও হয় না। মাংস বা হাড়, কিছুই না পুড়িয়ে ছাড়ে না। প্রতিবার নতুন করে গ্রাস। কঠোরতার কোনো মাত্রা আটকে রাখা হয় না। আর দাহহাকের কথায়, এ আগুন ক্লান্ত হয় না। কুরআন এ কথা জানিয়ে দিচ্ছে সেই দিনের আগেই, চারটি শব্দে, এমন এক অংশের ভেতরে যাকে ৭৪:৩১ বলে মানুষের জন্য উপদেশ। আগে থেকে জানা বর্ণনা নিয়ে এখনো কাজ করা যায়।"
+          },
+          {
+            "en": "What the reader can take from it is not a guess about others but a measure of oneself. The man in this passage heard the Qur'an, weighed it and set it aside as human speech. The reverse path is open to anyone who reads these four words: to take them as Allah's description, said in earnest, and to let them change something now, in prayer, in speech, in how one meets a verse that is hard to hear. The Fire, ad-Dahhak said, has no slackening. The reader's turning back to Allah need not slacken either.",
+            "bn": "পাঠক এখান থেকে যা নিতে পারেন, তা অন্যদের নিয়ে অনুমান নয়, নিজেকে মেপে দেখা। এ অংশের লোকটি কুরআন শুনেছিল, মেপে দেখেছিল, তারপর মানুষের কথা বলে সরিয়ে রেখেছিল। এই চারটি শব্দ যে-ই পড়ুন, উল্টো পথটা তাঁর জন্য খোলা। একে আল্লাহর দেওয়া বর্ণনা হিসেবে নিন, পুরো গুরুত্ব দিয়ে বলা কথা হিসেবে। আর আজই এটাকে কিছু একটা বদলাতে দিন: নামাযে, কথায়, কিংবা শুনতে কঠিন কোনো আয়াতের সামনে নিজের আচরণে। দাহহাক বলেছেন, এ আগুনে ঢিল পড়ে না। আল্লাহর দিকে আপনার ফিরে আসাতেও ঢিল না পড়ুক।"
+          }
+        ]
+      }
+    ]
+  },
   "74:31-32": {
     "sections": [
       {
