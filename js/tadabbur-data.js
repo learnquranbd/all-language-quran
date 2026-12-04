@@ -42323,6 +42323,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every sin is a moment of forgetting what it costs and Who sees it; turn back to Allah soon, before the habit settles and before death arrives.",
     "lessonBn": "প্রতিটি গুনাহ এমন এক মুহূর্ত, যখন মানুষ ভুলে যায় এর দাম কত আর কে দেখছেন। অভ্যাস জেঁকে বসার আগে, মৃত্যু আসার আগে, দেরি না করে আল্লাহর দিকে ফিরে আসুন।"
+  },
+  "4:27": {
+    "reflectionEn": "One short verse names two wants. Allah wants to turn towards you: to bring you back and pardon what is past. Others, who follow their appetites wherever they lead, want you to lean away, and not a little, but far. The verse does not ask me to fear people. It asks me to notice whose wish I am carrying out. Some lapses come with company, people who would feel easier if I stood where they stand, so that their own fault would not stand out. And the first want in the verse is still the stronger offer, a road back that stays open. Which voice did I follow today, and which one was calling me home?",
+    "reflectionBn": "ছোট্ট একটি আয়াতে দুটি চাওয়ার কথা। আল্লাহ চান আপনার দিকে ফিরে তাকাতে, আপনাকে ফিরিয়ে আনতে, পেছনের ভুল মাফ করে দিতে। আর যারা প্রবৃত্তির পেছনে ছোটে, যেদিকে মন টানে সেদিকেই যায়, তারা চায় আপনি সরে যান। একটু নয়, অনেক দূরে। আয়াতটি মানুষকে ভয় পেতে বলে না। বলে, খেয়াল করুন, আপনি কার ইচ্ছা পূরণ করছেন। কিছু গুনাহ সঙ্গী নিয়ে আসে। এমন লোক, আমি তাদের জায়গায় দাঁড়ালে যাদের স্বস্তি লাগে, কারণ তখন তাদের দোষটা আর আলাদা করে চোখে পড়ে না। তবু আয়াতের প্রথম চাওয়াটাই বড় প্রস্তাব: ফেরার পথ, যা খোলা থাকে। আজ আমি কার ডাকে সাড়া দিলাম, আর কে আমাকে ঘরে ফেরার জন্য ডাকছিলেন?",
+    "pointsEn": [
+      "The last time I acted against my own conscience, whose wish was I really carrying out?",
+      "Is there a lapse I keep returning to mainly because the people around me make it feel normal?",
+      "After I slip, do I hurry back to the One who wants to turn towards me, or do I let shame keep me at a distance?",
+      "Have I ever drawn someone towards my own fault so that I would not have to stand in it alone?",
+      "What small daily return would keep a small drift from becoming the great leaning this verse warns of?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন নিজের বিবেকের বিরুদ্ধে কাজ করেছি, আসলে কার ইচ্ছা পূরণ করছিলাম?",
+      "এমন কোনো গুনাহ কি আছে, যেখানে বারবার ফিরে যাই মূলত এ কারণে যে আশপাশের লোকেরা সেটাকে স্বাভাবিক বানিয়ে ফেলেছে?",
+      "পা পিছলে গেলে আমি কি তাড়াতাড়ি তাঁর কাছে ফিরি, যিনি আমার দিকে ফিরে তাকাতে চান? নাকি লজ্জাকেই দূরে থাকার অজুহাত বানাই?",
+      "নিজের দোষে একা দাঁড়াতে হবে না বলে আমি কি কখনো অন্য কাউকে সেদিকে টেনে নিয়েছি?",
+      "প্রতিদিনের কোন ছোট্ট ফেরা আমার সামান্য সরে যাওয়াকে সেই বড় বিচ্যুতি হতে দেবে না, যার ব্যাপারে আয়াতটি সতর্ক করছে?"
+    ],
+    "lessonEn": "Allah wants to bring you back to Him, while those who live by their appetites want you to drift far; notice whose wish you are following, and turn back.",
+    "lessonBn": "আল্লাহ চান আপনাকে তাঁর কাছে ফিরিয়ে নিতে, আর প্রবৃত্তির দাসেরা চায় আপনি অনেক দূরে সরে যান। খেয়াল করুন কার ইচ্ছা মানছেন, আর ফিরে আসুন।"
   }
 };
 

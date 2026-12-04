@@ -1619,6 +1619,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Pause After the Prohibitions",
+          "bn": "নিষেধের তালিকার পর একটু থামা"
+        },
+        "p": [
+          {
+            "en": "Wallahu yuridu an yatuba 'alaykum, wa yuridu alladhina yattabi'una ash-shahawati an tamilu maylan 'aziman: Allah wants to turn towards you, but those who follow their desires want you to lean away, a great leaning. The verse stands in Surah an-Nisa after a long run of rulings on marriage: the women a man may not marry, in 4:22 and 4:23, and the way left open to the man without means, in 4:25. Those rulings are only pointed to here; each has its own place.",
+            "bn": "ওয়াল্লাহু ইউরীদু আন ইয়াতূবা আলাইকুম, ওয়া ইউরীদুল্লাযীনা ইয়াত্তাবিঊনাশ শাহাওয়াতি আন তামীলূ মাইলান আযীমা: আল্লাহ চান তোমাদের দিকে ফিরে তাকাতে, আর যারা প্রবৃত্তির অনুসরণ করে তারা চায় তোমরা সরে যাও, বহু দূরে সরে যাও। সূরা আন-নিসায় আয়াতটি এসেছে বিয়ে-সংক্রান্ত একগুচ্ছ বিধানের পর। কোন নারীদের বিয়ে করা যাবে না, তা আছে ৪:২২ ও ৪:২৩ আয়াতে। সামর্থ্যহীন পুরুষের জন্য কোন পথ খোলা রাখা হয়েছে, তা ৪:২৫ আয়াতে। এখানে শুধু সেগুলোর দিকে ইশারা করা হলো, প্রতিটির আলোচনা তার নিজের জায়গায়।"
+          },
+          {
+            "en": "The verse before it, 4:26, says that Allah wants to make things clear to you, to guide you to the ways of those before you, and to turn towards you. This verse takes up the last of those wants again, puts the name of Allah first, in a sentence al-Qurtubi parses as subject and predicate, and then sets a second want against it. The verb yuridu, wants, comes twice: once for Allah, who wants to turn towards you, and once for those who want you to turn away.",
+            "bn": "আগের আয়াত ৪:২৬ বলেছে, আল্লাহ চান তোমাদের কাছে সব স্পষ্ট করে দিতে, আগের লোকদের পথে তোমাদের চালাতে, আর তোমাদের দিকে ফিরে তাকাতে। এ আয়াত সেই শেষ চাওয়াটি আবার তুলে আনে। এবার আল্লাহর নাম আসে বাক্যের শুরুতে, কুরতুবী যাকে উদ্দেশ্য ও বিধেয়ের বাক্য বলে বিশ্লেষণ করেন। তারপর তার বিপরীতে দাঁড় করানো হয় আরেকটি চাওয়া। ইউরীদু, অর্থাৎ চান বা চায়, ক্রিয়াটি এসেছে দুবার। একবার আল্লাহর বেলায়, যিনি তোমাদের দিকে ফিরতে চান। আরেকবার তাদের বেলায়, যারা চায় তোমরা মুখ ফিরিয়ে নাও।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, reading 4:26 and 4:27 together, says the rulings were laid on the believers for their own good, and that the passage ends with an alert against those who wish them ill. The commentaries fetched here give no occasion of revelation, so the verse is read by its placement: a pause after the prohibitions, naming what the Giver of the limits wants, and the pull that works against it.",
+            "bn": "মাআরিফুল কুরআন ৪:২৬ ও ৪:২৭ একসঙ্গে পড়ে বলে, বিধানগুলো মুমিনদের দেওয়া হয়েছে তাদেরই কল্যাণে, আর এ অংশ শেষ হয়েছে সতর্কবার্তা দিয়ে, যারা তাদের অমঙ্গল চায় তাদের ব্যাপারে। এখানে দেখা তাফসীরগুলোতে নাযিলের কোনো উপলক্ষ নেই। তাই আয়াতটি পড়া হচ্ছে তার অবস্থান দিয়ে। নিষেধগুলোর পর এ যেন এক বিরতি। সীমা যিনি বেঁধে দিয়েছেন, তিনি কী চান, আর কোন টান তার উল্টো দিকে কাজ করে, এখানে দুটোই বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning, Appetite and Leaning",
+          "bn": "ফেরা, লালসা আর হেলে পড়া"
+        },
+        "p": [
+          {
+            "en": "Yatuba 'alaykum is from the root t-w-b, which carries the sense of return, and at-Tabari's gloss keeps it: Allah wants to bring you back to obeying Him and turning to Him, so that He may pardon the sins that are past. Al-Qurtubi reads it as wanting your repentance, which means accepting it and passing over your sins. The Muyassar says the same in brief: He wants to turn to you and to overlook your faults.",
+            "bn": "ইয়াতূবা আলাইকুম এসেছে ত-ও-ব ধাতু থেকে, যার ভেতরে আছে ফিরে আসার অর্থ। তাবারীর ব্যাখ্যাতেও সেই অর্থ টিকে থাকে: আল্লাহ চান তোমাদের ফিরিয়ে আনতে তাঁর আনুগত্যে, তাঁর দিকে ফেরায়, যাতে অতীতের গুনাহগুলো তিনি মাফ করে দিতে পারেন। কুরতুবী একে পড়েন এভাবে: তিনি তোমাদের তওবা চান, মানে তওবা কবুল করে গুনাহ ছাড় দিতে চান। মুয়াসসার সংক্ষেপে একই কথা বলে: তিনি তোমাদের দিকে ফিরতে চান, ভুলত্রুটি উপেক্ষা করতে চান।"
+          },
+          {
+            "en": "Ash-shahawat is the plural of shahwa, a craving or appetite. At-Tabari explains those who follow them as people who seek this world's pleasures and their own cravings in it. As-Sa'di draws them more sharply: they lean with their desires wherever those desires lean, put them before what would please their Beloved, and worship their own whims; he counts them among the disbelievers and the disobedient who place their whims above obeying their Lord.",
+            "bn": "আশ-শাহাওয়াত শব্দটি শাহওয়ার বহুবচন, মানে লালসা বা কামনা। যারা এর অনুসরণ করে, তাবারীর ব্যাখ্যায় তারা দুনিয়ার স্বাদ আর দুনিয়াতে নিজের মনের চাহিদা খুঁজে বেড়ায়। সা'দীর ছবিটা আরও তীক্ষ্ণ। কামনা যেদিকে হেলে, তারাও সেদিকে হেলে। যাঁকে ভালোবাসা উচিত, তাঁর সন্তুষ্টির আগে তারা কামনাকে রাখে, নিজের খেয়াল-খুশির ইবাদত করে। সা'দী তাদের গণ্য করেন নানা রকম কাফির ও নাফরমানদের মধ্যে, যারা রবের আনুগত্যের চেয়ে নিজের খেয়ালকে বড় করে দেখে।"
+          },
+          {
+            "en": "An tamilu maylan 'aziman: that you lean a great leaning. The verb is followed by a noun from its own root, m-y-l, and then by an adjective, and the Muyassar keeps that shape in its paraphrase: that you swerve from the religion a great swerving. At-Tabari explains the leaning as turning aside from Allah's command by doing what He forbade and committing acts of disobedience, and the great leaning as a severe departure from it. Ibn Kathir names the direction: from the truth to falsehood.",
+            "bn": "আন তামীলূ মাইলান আযীমা: যেন তোমরা হেলে পড়ো, বিরাট হেলে পড়া। ক্রিয়ার পরে এসেছে একই ধাতু ম-ই-ল থেকে একটি বিশেষ্য, তারপর একটি বিশেষণ। মুয়াসসার তার ব্যাখ্যায় সেই গড়ন ধরে রাখে: যেন তোমরা দ্বীন থেকে সরে যাও, বিরাট সরে যাওয়া। তাবারী বলেন, হেলে পড়া মানে আল্লাহর আদেশ থেকে সরে যাওয়া, তাঁর নিষেধ করা কাজ করে আর নাফরমানিতে জড়িয়ে। আর বিরাট হেলে পড়া মানে সেখান থেকে কঠিনভাবে বিচ্যুত হওয়া। ইবন কাসীর দিকটা বলে দেন: সত্য থেকে বাতিলের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Desires Are Meant?",
+          "bn": "কাদের কামনার কথা?"
+        },
+        "p": [
+          {
+            "en": "The commentators differ over who follows the desires, and at-Tabari sets out the views with their reports. Mujahid, in several chains, says they are fornicators, and that the leaning they want is that you commit fornication as they do; in one chain he likens it to 'they wish you would compromise, so they would compromise' (68:9). As-Suddi says they are the Jews and the Christians. Others, whom at-Tabari does not name, say the Jews in particular, who held marriage to a paternal half-sister lawful and wanted Muslims to follow them in it.",
+            "bn": "প্রবৃত্তির অনুসারী কারা, তা নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। তাবারী বর্ণনাসহ মতগুলো সাজিয়ে দেন। মুজাহিদ কয়েকটি সূত্রে বলেন, এরা ব্যভিচারী। তারা যে হেলে পড়া চায় তা হলো, তোমরাও তাদের মতো ব্যভিচার করো। একটি সূত্রে তিনি একে তুলনা করেন এ আয়াতের সঙ্গে: তারা চায় তুমি নমনীয় হও, তবে তারাও নমনীয় হবে (৬৮:৯)। সুদ্দী বলেন, এরা ইহুদি ও খ্রিস্টান। আরও কেউ কেউ, তাবারী যাদের নাম বলেননি, বলেন বিশেষ করে ইহুদিরা। তারা বাপের দিক থেকে সৎবোনকে বিয়ে করা বৈধ মনে করত, আর চাইত মুসলিমরাও এতে তাদের অনুসরণ করুক।"
+          },
+          {
+            "en": "A further view is Ibn Zayd's: the people of falsehood and of desire in their religion, who want you to follow the ways of their religion and abandon Allah's command. At-Tabari then states his own preference, a reading that takes in all of these. The verse describes them in general terms, he says, without tying them to some particular desire, so its plain sense should stand; the Jews, the Christians, fornicators and every follower of falsehood fall within it, since whoever follows what Allah has forbidden is following a craving of his own self.",
+            "bn": "আরেকটি মত ইবন যায়দের: এরা বাতিলপন্থী, নিজেদের দ্বীনে যারা কামনার অনুসারী। তারা চায় তোমরা তাদের দ্বীনের পথ ধরো আর আল্লাহর আদেশ ছেড়ে দাও। তারপর তাবারী নিজের পছন্দের মত জানান, যার ভেতরে এ সবই ধরা পড়ে। তাঁর যুক্তি, আয়াতটি তাদের বর্ণনা দিয়েছে ব্যাপকভাবে, কোনো নির্দিষ্ট কামনার সঙ্গে বেঁধে দেয়নি। তাই আয়াতের বাহ্যিক অর্থই টিকে থাকবে। ইহুদি, খ্রিস্টান, ব্যভিচারী আর প্রত্যেক বাতিলপন্থী এর আওতায় পড়ে। কারণ আল্লাহ যা নিষেধ করেছেন, যে তার পেছনে চলে, সে আসলে নিজের মনের লালসারই অনুসরণ করে।"
+          },
+          {
+            "en": "Al-Qurtubi reports the same four positions, gives the third to 'a group', and calls Ibn Zayd's general reading the most correct. Al-Baghawi carries as-Suddi and Mujahid, adds that some said the Magians, who allowed marriage to sisters and to the daughters of a brother or a sister, and ends with 'it was said: all the people of falsehood'; he does not record the view that limits it to the Jews. Ibn Kathir gives a single sentence: the followers of the devils among the Jews, the Christians and the fornicators.",
+            "bn": "কুরতুবী এই চারটি মতই উল্লেখ করেন। তৃতীয় মতটি তিনি দেন 'একটি দলের' নামে, আর ইবন যায়দের ব্যাপক ব্যাখ্যাকে বলেন সবচেয়ে সঠিক। বাগাভী আনেন সুদ্দী ও মুজাহিদের মত। সঙ্গে যোগ করেন, কেউ কেউ বলেছেন এরা অগ্নিপূজক, কারণ তারা বোন, ভাইঝি ও বোনঝিকে বিয়ে করা বৈধ মনে করত। শেষে আনেন 'বলা হয়েছে: সব বাতিলপন্থী'। শুধু ইহুদিদের কথা বলা মতটি তিনি আনেননি। ইবন কাসীর এক বাক্যে বলেন: ইহুদি, খ্রিস্টান ও ব্যভিচারীদের মধ্যে যারা শয়তানের অনুসারী।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, too, takes in fornicators and peoples of false creeds who ignore lawful and unlawful. The narrow readings each name a group; the general reading gathers them, and at-Tabari and al-Qurtubi prefer it. The difference is reported here as they report it. Every reading shares the charge: following cravings against Allah's command, and wanting the believers to follow too.",
+            "bn": "মাআরিফুল কুরআনও এর ভেতরে ধরে ব্যভিচারীদের, আর মিথ্যা মতবাদের সেই জাতিগুলোকে, যারা হালাল-হারামের কোনো তফাত মানে না। সংকীর্ণ ব্যাখ্যাগুলো প্রত্যেকে একেকটি দলের নাম নেয়, আর ব্যাপক ব্যাখ্যা সবাইকে এক জায়গায় আনে। তাবারী ও কুরতুবী দুজনেই ব্যাপকটিকে পছন্দ করেন। মতভেদটা এখানে রাখা হলো যেভাবে তাঁরা রেখেছেন। তবে সব ব্যাখ্যায় অভিযোগটা একই: আল্লাহর আদেশের বিরুদ্ধে লালসার অনুসরণ, আর এই আকাঙ্ক্ষা যে মুমিনরাও সেই পথে চলুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Past Pardoned, a Self Gathered",
+          "bn": "অতীতের মাফ, ছড়ানো মনের জোড়া"
+        },
+        "p": [
+          {
+            "en": "The turning, too, is read in more than a single way. At-Tabari ties it to the rulings just given: Allah wants to pass over what you did in your Jahiliyya, when you held lawful what was forbidden, such as marrying the wives of your fathers and of your sons. Al-Baghawi reads it forward: Allah wants to turn to you if you fall short in His religion. The first looks back at a closed past; the second looks ahead to lapses still to come.",
+            "bn": "ফিরে তাকানোর অর্থও একভাবে পড়া হয়নি। তাবারী একে জুড়ে দেন সদ্য দেওয়া বিধানগুলোর সঙ্গে। জাহিলিয়াতে তোমরা যা করতে, আল্লাহ তা মাফ করে দিতে চান। তখন হারামকে হালাল মনে করতে, যেমন বাবার স্ত্রী ও ছেলের স্ত্রীকে বিয়ে করা। বাগাভী পড়েন সামনের দিকে তাকিয়ে: তাঁর দ্বীনের ব্যাপারে তোমাদের কোনো ত্রুটি হলে আল্লাহ তোমাদের দিকে ফিরতে চান। তাবারীর চোখ পেছনে, বন্ধ হয়ে যাওয়া অতীতের দিকে। বাগাভীর চোখ সামনে, যে ত্রুটি এখনো আসবে তার দিকে।"
+          },
+          {
+            "en": "As-Sa'di widens it again. The repentance Allah wants, he says, is a repentance that mends what is frayed in you, gathers what is scattered and brings near what is far. Read beside the verse, that is more than a sinner's apology. It is a person who has been pulled apart by several cravings being drawn back together, and it answers the leaning directly: desire pulls a person away and in pieces, and the turning brings that person near and whole again.",
+            "bn": "সা'দী অর্থটা আবার বড় করে দেখান। তিনি বলেন, আল্লাহ যে তওবা চান, তা তোমাদের এলোমেলো অবস্থা গুছিয়ে দেয়, ছড়িয়ে থাকা জিনিস এক করে, দূরে থাকাকে কাছে আনে। আয়াতের পাশে রেখে পড়লে এ শুধু গুনাহগারের ক্ষমা চাওয়া নয়। নানা লালসার টানে যে মানুষটা টুকরো টুকরো হয়ে গেছে, তাকে আবার জোড়া লাগানো। হেলে পড়ার সরাসরি জবাবও এটাই। কামনা মানুষকে দূরে সরায়, ভেঙে টুকরো করে। আর তওবা তাকে কাছে আনে, আবার আস্ত করে তোলে।"
+          },
+          {
+            "en": "Al-Qurtubi defines al-mayl as departing from the level road, and adds a remark about people: whoever is on such a course likes his peers to be on it as well, so that no disgrace attaches to him. His remark fits the verse's word want. A deviation is easier to carry in company, and the person who has left the road gains something when others leave it too. Mujahid's words point the same way: that you be like them, committing fornication as they commit it.",
+            "bn": "কুরতুবী মাইলের সংজ্ঞা দেন: সমতল সোজা পথ ছেড়ে সরে যাওয়া। সঙ্গে মানুষ নিয়ে একটি মন্তব্য যোগ করেন: যে এমন পথে থাকে, সে চায় তার মতো লোকেরাও সে পথে থাকুক, যাতে কোনো লজ্জা তার গায়ে না লাগে। আয়াতের 'চায়' শব্দটির সঙ্গে মন্তব্যটা মিলে যায়। দলবেঁধে থাকলে বিচ্যুতির ভার বহন করা সহজ হয়। পথ ছেড়ে যে চলে গেছে, অন্যরাও ছেড়ে গেলে তার কিছু লাভ হয়। মুজাহিদের কথাও একই দিকে ইঙ্গিত করে: তোমরা তাদের মতো হয়ে যাও, তারা যেমন ব্যভিচার করে তেমনি ব্যভিচার করো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Behaviour Blamed, Not a People",
+          "bn": "দোষ আচরণের, কোনো জাতির নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, so this article quotes none and builds on none. The verse is read through its own words, the passage around it, and what the named commentators say of it. Its meaning needs no report to complete it: it is a plain statement of two wants.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। তাই এ লেখায় কোনো হাদীস উদ্ধৃত করা হয়নি, কোনো হাদীসের উপর কিছু দাঁড় করানোও হয়নি। আয়াতটি পড়া হচ্ছে তার নিজের শব্দ, আশপাশের আয়াত আর নাম ধরে উল্লেখ করা তাফসীরকারদের কথা দিয়ে। অর্থ পূর্ণ করতে এর কোনো বর্ণনার দরকার নেই। দুটি চাওয়ার সোজা ঘোষণা এটি।"
+          },
+          {
+            "en": "Several commentators name communities when they explain who follows the desires: Jews, Christians, Magians. This needs saying plainly. The verse blames a behaviour, following one's cravings against Allah's command and wanting others to swerve too, and at-Tabari chose the general reading precisely because the verse names no people. It licenses nothing against any living person or community, and does not make a neighbour of another faith an enemy. The pull it warns of can come from anyone, a Muslim companion included, and from one's own self.",
+            "bn": "প্রবৃত্তির অনুসারী কারা, তা বোঝাতে কয়েকজন তাফসীরকার কিছু জাতির নাম নিয়েছেন: ইহুদি, খ্রিস্টান, অগ্নিপূজক। কথাটা তাই সোজাসুজি বলা দরকার। আয়াতটি দোষ দেয় একটি আচরণকে: আল্লাহর আদেশের বিরুদ্ধে নিজের লালসার অনুসরণ, আর অন্যরাও সরে যাক সেই চাওয়া। তাবারী ব্যাপক ব্যাখ্যাটি বেছে নিয়েছেন ঠিক এ কারণেই যে আয়াতে কোনো জাতির নাম নেই। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে আয়াতটি কিছুরই অনুমতি দেয় না। অন্য ধর্মের প্রতিবেশীকেও শত্রু বানায় না। যে টানের ব্যাপারে আয়াত সতর্ক করে, তা আসতে পারে যে কারও কাছ থেকে, মুসলিম সঙ্গীর কাছ থেকেও, এমনকি নিজের মন থেকেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cravings Across the Mushaf",
+          "bn": "মুসহাফের পাতায় পাতায় লালসা"
+        },
+        "p": [
+          {
+            "en": "19:59 uses the same phrase, ittaba'u ash-shahawat, of a later generation who neglected the prayer and followed desires, and warns that they will meet ruin; the lost prayer is named first. 3:14 says that the love of desired things, from women and children to gold, horses and tilled land, has been made attractive to people, and calls it the enjoyment of worldly life, with the best return kept with Allah.",
+            "bn": "১৯:৫৯ আয়াতেও একই কথা এসেছে, ইত্তাবাউশ শাহাওয়াত। সেখানে পরবর্তী এক প্রজন্মের কথা, যারা নামায নষ্ট করেছে আর লালসার পেছনে চলেছে। তারা শিগগিরই ধ্বংসের মুখোমুখি হবে। নামায হারানোর কথা সেখানে আগে এসেছে। ৩:১৪ বলে, মানুষের কাছে সুন্দর করে দেখানো হয়েছে কামনার জিনিসের ভালোবাসা, নারী ও সন্তান থেকে শুরু করে সোনা, ঘোড়া আর ফসলের খেত পর্যন্ত। একে বলা হয়েছে দুনিয়ার জীবনের ভোগের সামগ্রী, আর উত্তম ঠিকানা আল্লাহর কাছে।"
+          },
+          {
+            "en": "45:23 asks about the person who has taken his own whim as his god, which sits close to as-Sa'di's phrase that such people worship their desires. 4:89 speaks of people who wish you would disbelieve as they disbelieved, so that you would be alike: the same wish for company that al-Qurtubi finds in the leaning. And as-Sa'di's gloss on the great leaning, swerving from the straight path to the path of those who earned anger and those astray, borrows the words of 1:7, recited in every rak'ah.",
+            "bn": "৪৫:২৩ প্রশ্ন তোলে সেই মানুষকে নিয়ে, যে নিজের খেয়াল-খুশিকে ইলাহ বানিয়ে নিয়েছে। সা'দীর কথা, এরা নিজের খেয়ালের ইবাদত করে, এর খুব কাছাকাছি। ৪:৮৯ আয়াতে আছে এমন লোকদের কথা, যারা চায় তোমরাও তাদের মতো কুফরি করো, যাতে সবাই সমান হয়ে যাও। কুরতুবী হেলে পড়ার ভেতরে সঙ্গী খোঁজার যে চাওয়া দেখেন, এ সেই চাওয়া। আর বিরাট হেলে পড়ার ব্যাখ্যায় সা'দী বলেন, সিরাতুল মুস্তাকীম ছেড়ে গযবপ্রাপ্ত ও পথভ্রষ্টদের পথে সরে যাওয়া। শব্দগুলো ১:৭ থেকে নেওয়া, যা প্রতি রাকাতে পড়া হয়।"
+          },
+          {
+            "en": "6:153 draws the same picture as a road: this is My path, straight, so follow it, and do not follow other ways, for they will scatter you from His way. Its verb for scattering, tafarraqa, comes from the root f-r-q, the root of the word as-Sa'di uses when he says the turning gathers what is scattered in you. The other ways scatter; the turning gathers.",
+            "bn": "৬:১৫৩ একই ছবি আঁকে পথ দিয়ে: এটাই আমার সরল পথ, এর অনুসরণ করো, অন্য পথের অনুসরণ করো না, করলে সেগুলো তোমাদের তাঁর পথ থেকে বিচ্ছিন্ন করে দেবে। বিচ্ছিন্ন করার ক্রিয়া তাফাররাকা এসেছে ফ-র-ক ধাতু থেকে। সা'দী যখন বলেন, তওবা তোমাদের ছড়ানো অংশ এক করে, সেখানে তিনি যে শব্দ ব্যবহার করেন তা-ও এই ধাতুরই। অন্য পথগুলো ছড়িয়ে দেয়, আর তওবা জড়ো করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Choosing Between the Callers",
+          "bn": "দুই ডাকের মাঝে বেছে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes his comment with a choice. Once you know that Allah commands what holds your good, your success and your happiness, and that those who follow their cravings command what ends in utter loss and misery, then choose for yourselves the better of the two callers, and take the finer of the two ways. The verse does not end the matter by force. It names both wants and leaves a person to answer them, again and again, in small choices that rarely announce themselves.",
+            "bn": "সা'দী তাঁর ব্যাখ্যা শেষ করেন একটি বাছাইয়ের ডাক দিয়ে। যখন জানলে যে আল্লাহ তোমাদের সেই আদেশই দেন যাতে আছে তোমাদের কল্যাণ, সফলতা আর সৌভাগ্য, আর লালসার অনুসারীরা আদেশ দেয় চরম ক্ষতি ও দুর্ভাগ্যের দিকে, তখন দুই আহ্বানকারীর মধ্যে উত্তমটিকে বেছে নাও, দুই পথের মধ্যে সুন্দরটিকে নাও। আয়াতটি জোর করে বিষয়টা মিটিয়ে দেয় না। দুটি চাওয়াকেই নাম ধরে বলে, তারপর মানুষকে ছেড়ে দেয় জবাব দিতে। বারবার, ছোট ছোট সিদ্ধান্তে, যেগুলো নিজের পরিচয় দিয়ে আসে না।"
+          },
+          {
+            "en": "In a day, that may mean noticing who is pleased when you give way: the colleague who wants company in cutting a corner, the group chat that treats a sin as a joke, the voice inside that says everybody does it. Al-Qurtubi's remark offers a test: if someone's ease depends on your joining them in a wrong, the pressure is not care. In a harder season it may mean quietly leaving a circle. And after a slip, come back at once instead of waiting to feel clean, for the first want in the verse is Allah's.",
+            "bn": "দিনের হিসাবে এর মানে হতে পারে খেয়াল করা, আপনি ঢিলে দিলে কে খুশি হয়। সেই সহকর্মী, যে নিয়মের ফাঁক গলতে একজন সঙ্গী চায়। সেই গ্রুপ চ্যাট, যেখানে গুনাহ নিয়ে রসিকতা চলে। ভেতরের সেই গলা, যা বলে, সবাই তো করে। কুরতুবীর মন্তব্য থেকে একটা পরীক্ষা পাওয়া যায়: কারও স্বস্তি যদি নির্ভর করে আপনার অন্যায়ে শরিক হওয়ার উপর, তবে সেই চাপ দরদ নয়। কঠিন সময়ে এর মানে হতে পারে চুপচাপ কোনো আড্ডা থেকে সরে আসা। আর পা পিছলে গেলে নিজেকে পরিষ্কার মনে হওয়ার অপেক্ষা না করে সঙ্গে সঙ্গে ফিরে আসুন, কারণ আয়াতের প্রথম চাওয়াটা আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Our Hearts, Kept From Tilting",
+          "bn": "অন্তর যেন বেঁকে না যায়"
+        },
+        "p": [
+          {
+            "en": "The Quran gives a du'a close to this verse's concern in 3:8: Rabbana la tuzigh qulubana ba'da idh hadaytana, wa hab lana min ladunka rahmah, innaka anta al-Wahhab. Our Lord, let not our hearts deviate after You have guided us, and grant us mercy from Yourself; You are the Bestower. Beside it, a short supplication in this verse's own vocabulary, offered as such and not as a narration: O Allah, You want to turn towards us, so turn towards us, and keep us from the great leaning.",
+            "bn": "এ আয়াতের চিন্তার খুব কাছাকাছি একটি দোয়া কুরআনেই আছে, ৩:৮ আয়াতে: রাব্বানা লা তুযিগ কুলূবানা বা'দা ইয হাদাইতানা, ওয়া হাব লানা মিল্লাদুনকা রাহমাহ, ইন্নাকা আনতাল ওয়াহহাব। হে আমাদের রব, হিদায়াত দেওয়ার পর আমাদের অন্তরগুলো বাঁকা করে দিয়ো না, তোমার কাছ থেকে আমাদের রহমত দান করো, তুমিই মহাদাতা। এর পাশে এ আয়াতের শব্দ দিয়ে গড়া একটি ছোট দোয়া, যা কোনো বর্ণনা নয়, নিজের ভাষায় চাওয়া: হে আল্লাহ, তুমি আমাদের দিকে ফিরতে চাও, তাই আমাদের দিকে ফেরো, আর বিরাট হেলে পড়া থেকে আমাদের রক্ষা করো।"
+          },
+          {
+            "en": "Some questions to carry. Whose wish was I carrying out the last time I went against what I knew? When I slip, do I come back quickly, or let shame keep me away? Have I ever pulled someone towards my own fault so that I would not stand in it alone? And which small daily return would keep a drift from becoming a great leaning?",
+            "bn": "কিছু প্রশ্ন সঙ্গে রাখুন। শেষবার যখন জেনেশুনে উল্টো কাজ করেছি, তখন আসলে কার ইচ্ছা পূরণ করছিলাম? পা পিছলে গেলে আমি কি দ্রুত ফিরি, নাকি লজ্জাকে দূরে থাকার অজুহাত বানাই? নিজের দোষে একা দাঁড়াতে হবে না বলে কখনো কি কাউকে সেদিকে টেনেছি? প্রতিদিনের কোন ছোট্ট ফেরা একটু সরে যাওয়াকে বিরাট হেলে পড়া হতে দেবে না?"
+          }
+        ]
+      }
+    ]
+  },
   "4:29-30": {
     "sections": [
       {
