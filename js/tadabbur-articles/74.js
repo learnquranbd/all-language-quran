@@ -607,6 +607,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "74:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Verb Before the Wealth",
+          "bn": "সম্পদের আগে দাতার কথা"
+        },
+        "p": [
+          {
+            "en": "Wa ja'altu lahu malan mamdudan: and I made for him wealth stretched wide. The verse is four Arabic words long, and the first word after the and is a verb with Allah as its subject. It continues a sentence that began in 74:11, leave Me with him whom I created alone, and the speaker does not change: khalaqtu, I created, then ja'altu, I made, and in 74:14 mahhadtu, I smoothed. The man is never the subject of these verbs. He appears only as the person for whom, lahu.",
+            "bn": "ওয়া জাআলতু লাহু মালাম মামদূদা: আর আমি তার জন্য বানিয়ে দিয়েছি বিস্তৃত সম্পদ। আরবিতে আয়াতটি মাত্র চারটি শব্দের, আর ‘ওয়া’-র পরের প্রথম শব্দটিই এমন ক্রিয়া, যার কর্তা আল্লাহ। কথাটা শুরু হয়েছিল ৭৪:১১ আয়াতে: আমাকে ছেড়ে দাও তার সঙ্গে, যাকে আমি একা সৃষ্টি করেছি। বক্তা বদলায় না। প্রথমে খালাকতু, আমি সৃষ্টি করেছি; তারপর জাআলতু, আমি বানিয়ে দিয়েছি; ৭৪:১৪ আয়াতে মাহহাদতু, আমি সুগম করেছি। লোকটি এসব ক্রিয়ার কোনোটিরই কর্তা নয়। সে আছে শুধু ‘লাহু’ শব্দে, যার জন্য দেওয়া হয়েছে।"
+          },
+          {
+            "en": "Al-Muyassar runs the two verses together in one sentence, and the contrast sits inside its wording. Allah created him in his mother's womb alone, la mala lahu wa la walad, with no wealth of his own and no child, and then made for him wealth spread out and broad. The same small phrase, wealth for him, is first denied and then granted, and both times Allah is the one speaking. Al-Muyassar, Ma'arif al-Qur'an and the English Ibn Kathir name the man as al-Walid ibn al-Mughira; who he was is taken up at 74:11.",
+            "bn": "মুয়াসসার দুটি আয়াত একটি বাক্যে জুড়ে পড়ে, আর বৈপরীত্যটা লুকিয়ে আছে তার শব্দেই। আল্লাহ তাকে মায়ের পেটে একা সৃষ্টি করেছেন, ‘লা মালা লাহু ওয়ালা ওয়ালাদ’, তার নিজের কোনো সম্পদ ছিল না, সন্তানও না। তারপর তিনি তার জন্য বানিয়ে দিলেন ছড়ানো, প্রশস্ত সম্পদ। ‘তার সম্পদ’ কথাটা প্রথমে না-বাচক, পরে দেওয়া, আর দুবারই কথা বলছেন আল্লাহ। মুয়াসসার, মাআরিফুল কুরআন আর ইবন কাসীরের ইংরেজি সংক্ষেপ লোকটির নাম বলে ওয়ালীদ ইবন মুগীরা। সে কে ছিল, সে আলোচনা ৭৪:১১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Conferred, Then Claimed",
+          "bn": "দেওয়া জিনিস, নিজের দাবি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi glosses ja'altu with two verbs: khawwaltuhu wa a'taytuhu, I conferred it on him and gave it to him. The first of these is a Qur'anic word in its own right. In 6:94 those who come back to Allah alone, as He created them the first time, are told that they have left behind them ma khawwalnakum, what We conferred on you. The gloss ties the gift in this verse to the gift in that verse, and the second verse says where every such gift ends up: behind the back of whoever received it.",
+            "bn": "কুরতুবী ‘জাআলতু’-র ব্যাখ্যা দেন দুটি ক্রিয়া দিয়ে: খাওয়ালতুহু ওয়া আ'তাইতুহু, আমি তাকে তা অর্পণ করেছি এবং দিয়েছি। প্রথম শব্দটি কুরআনেরই শব্দ। ৬:৯৪ আয়াতে যারা আল্লাহর কাছে একা ফিরে আসে, যেভাবে তিনি প্রথমবার তাদের সৃষ্টি করেছিলেন, তাদের বলা হয়: তোমরা পেছনে ফেলে এসেছ ‘মা খাওয়ালনাকুম’, যা আমি তোমাদের অর্পণ করেছিলাম। কুরতুবীর এই ব্যাখ্যা এ আয়াতের দানকে ওই আয়াতের দানের সঙ্গে বেঁধে দেয়। আর ওই আয়াতই জানিয়ে দেয়, এমন প্রতিটি দান শেষে কোথায় পড়ে থাকে: যে পেয়েছিল, তার পিঠের পেছনে।"
+          },
+          {
+            "en": "The same verb appears twice in surah az-Zumar, each time at the moment a gift arrives. In 39:8, when He confers on man a blessing from Himself, the man forgets the One he had been calling on before. In 39:49, when We confer on him a blessing from Us, he says, I was only given it because of knowledge, and the reply comes: rather, it is a trial. Qarun says nearly the same words of his treasures in 28:78. Each time the gift arrives under Allah's verb and is retold under the receiver's.",
+            "bn": "সূরা যুমারে একই ক্রিয়া এসেছে দুবার, দুবারই ঠিক দান আসার মুহূর্তে। ৩৯:৮ আয়াতে আল্লাহ যখন মানুষকে নিজের পক্ষ থেকে নিয়ামত অর্পণ করেন, তখন সে ভুলে যায়, আগে কাকে ডাকছিল। ৩৯:৪৯ আয়াতে নিয়ামত পেয়ে সে বলে, আমাকে তো এটা দেওয়া হয়েছে আমার জ্ঞানের জোরে। জবাব আসে: বরং এটা পরীক্ষা। কারূনও ২৮:৭৮ আয়াতে নিজের ধনভান্ডার নিয়ে প্রায় একই কথা বলে। প্রতিবার দান আসে আল্লাহর ক্রিয়ায়, আর গ্রহীতা গল্পটা আবার বলে নিজের ক্রিয়ায়।"
+          },
+          {
+            "en": "This verse tells the story the other way round before the receiver can retell it. In the reports carried under the later verses, which the English Ibn Kathir and Ma'arif al-Qur'an give and which 74:23 discusses, the man answers a taunt by pointing to how much more wealth he had than his people. Here the Speaker tells that same wealth back in the first person: I made it, for him. Whatever its holder said about it afterwards, the verse has already said who made it his.",
+            "bn": "এ আয়াত গ্রহীতার আগেই গল্পটা উল্টো দিক থেকে বলে দেয়। পরের আয়াতগুলোর আলোচনায় ইবন কাসীরের ইংরেজি সংক্ষেপ আর মাআরিফুল কুরআন যে বর্ণনা আনে, আর ৭৪:২৩ আয়াতে যার আলোচনা আছে, তাতে লোকটি এক খোঁটার জবাব দেয় এই বলে যে, তার সম্পদ তার গোত্রের লোকদের চেয়ে অনেক বেশি। এখানে সেই সম্পদের কথাই বক্তা বলছেন নিজের মুখে: আমি বানিয়ে দিয়েছি, তার জন্য। পরে মালিক এ নিয়ে যা-ই বলুক, কে তাকে এর মালিক বানিয়েছেন, আয়াত তা আগেই বলে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Much, Broad, Spread Out",
+          "bn": "অনেক, প্রশস্ত, ছড়ানো"
+        },
+        "p": [
+          {
+            "en": "What does mamdud add to mal? Most of the commentators answer with a word or two. As-Sa'di and al-Baghawi both say kathiran, much. Ibn Kathir says wasi'an kathiran, broad and much, which his English abridgement renders vast and abundant. Al-Muyassar says mabsutan wasi'an, spread out and broad. The participle comes from madda, to stretch or extend, and these glosses keep its sense of reach: wealth that goes outward and covers ground, not wealth described by a single number.",
+            "bn": "‘মাল’ শব্দের সঙ্গে ‘মামদূদ’ কী যোগ করে? বেশির ভাগ তাফসীরকার এর জবাব দেন এক-দুই শব্দে। সা'দী আর বাগাভী দুজনেই বলেন কাসীরান, অনেক। ইবন কাসীর বলেন ওয়াসিআন কাসীরান, প্রশস্ত ও অনেক; তাঁর ইংরেজি সংক্ষেপে এর অনুবাদ বিশাল ও প্রচুর। মুয়াসসার বলে মাবসূতান ওয়াসিআন, ছড়ানো ও প্রশস্ত। শব্দটি এসেছে ‘মাদ্দা’ থেকে, যার অর্থ টেনে লম্বা করা, প্রসারিত করা। এসব ব্যাখ্যায় সেই বিস্তারের ভাবটা রয়ে যায়। এ সম্পদ বাইরের দিকে ছড়িয়ে জায়গা জুড়ে থাকে, কোনো একটা সংখ্যায় তাকে আটকানো যায় না।"
+          },
+          {
+            "en": "At-Tabari gives the fullest account of the word, and he gives it at the end of a long run of reports. Having set out what each earlier authority said the wealth was, he states his own position: the right thing to say about it is what Allah said, and it is al-kathir al-mamdud, the much and the stretched out, 'adaduhu aw misahatuhu, in its count or in its area. On his reading the word can stretch along either line, the number of things owned or the spread of land, and the verse does not need to choose between them.",
+            "bn": "শব্দটির সবচেয়ে পূর্ণ ব্যাখ্যা দেন তাবারী, আর তা দেন অনেকগুলো বর্ণনার শেষে। আগের আলেমরা এ সম্পদকে কে কী বলেছেন, তা সাজিয়ে দেওয়ার পর তিনি নিজের মত জানান: এ বিষয়ে সঠিক কথা হলো তা-ই বলা, যা আল্লাহ বলেছেন। তা হলো আল-কাসীর আল-মামদূদ, অনেক ও বিস্তৃত, ‘আদাদুহু আও মিসাহাতুহু’, গুনতিতে অথবা আয়তনে। তাঁর পাঠে শব্দটি দুই দিকেই প্রসারিত হতে পারে: মালিকানার জিনিসের সংখ্যায়, অথবা জমির বিস্তারে। আয়াতের এ দুয়ের মধ্যে কোনো একটা বেছে নেওয়ার দরকার পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wealth That Keeps Returning",
+          "bn": "যে সম্পদ বারবার ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "A second line of explanation hears mamdud as stretched in time rather than in space. Al-Qurtubi quotes al-Qushayri, who calls it al-azhar, the more evident reading: a reference to wealth whose provision does not cut off but comes in succession, like crops, udders and trade. Al-Baghawi gives the same three examples under qila, it has been said: wealth that is extended by growth, like crops, udders and trade. Both name what renews itself, the harvest that returns, the milk that comes each day, the goods that turn over.",
+            "bn": "আরেক ধারার ব্যাখ্যা ‘মামদূদ’-কে বোঝে স্থানে নয়, সময়ে প্রসারিত হিসেবে। কুরতুবী উদ্ধৃত করেন কুশাইরীকে, যিনি একে বলেন ‘আল-আযহার’, বেশি স্পষ্ট পাঠ। তাঁর মতে এর ইঙ্গিত এমন সম্পদের দিকে, যার রিজিক থেমে যায় না, একের পর এক আসতেই থাকে, যেমন ফসল, দুধেল পশু আর ব্যবসা। বাগাভী ‘কীলা’, বলা হয়েছে, কথাটি দিয়ে একই তিনটি উদাহরণ দেন: এমন সম্পদ, যা বৃদ্ধির মধ্য দিয়ে বাড়তে থাকে, যেমন ফসল, দুধেল পশু আর ব্যবসা। দুজনেই এমন জিনিসের নাম করেন, যা নিজে নিজে নতুন হয়: যে ফসল ফিরে আসে, যে দুধ রোজ আসে, যে পণ্য হাত বদলে আবার ফেরে।"
+          },
+          {
+            "en": "Several of the reports fit this reading. At-Tabari carries 'Umar (RA), by way of 'Ata', as saying ghallat shahrin bi-shahr, income month after month. He gives it through four chains, and in two of them the narrator from 'Ata' did not say from 'Umar, so in those the words stop at 'Ata'. Al-Qurtubi gives the same words from 'Umar without a chain, and al-Baghawi with only qila. Muqatil's report, in al-Qurtubi, is of a garden whose yield never stopped, winter or summer; al-Baghawi places that garden at Ta'if.",
+            "bn": "কয়েকটি বর্ণনা এই পাঠের সঙ্গে মিলে যায়। তাবারী আতার সূত্রে উমর (রাঃ)-এর কথা আনেন: গাল্লাতু শাহরিন বিশাহর, মাসের পর মাস আয়। বর্ণনাটি তিনি দেন চারটি সনদে। তার দুটিতে আতা থেকে যিনি বর্ণনা করেছেন, তিনি ‘উমর থেকে’ কথাটি বলেননি, ফলে সেখানে কথাটা আতাতেই থেমে যায়। কুরতুবী একই কথা উমর (রাঃ)-এর নামে আনেন সনদ ছাড়া, আর বাগাভী আনেন শুধু ‘কীলা’ বলে। কুরতুবীতে মুকাতিলের বর্ণনা এমন এক বাগানের, যার ফলন শীতে বা গ্রীষ্মে কখনো থামত না। বাগাভী সেই বাগানকে রাখেন তাইফে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an goes further and says it is agreed that his fields and gardens yielded in every season. None of the Arabic commentaries consulted here states such an agreement; al-Qurtubi and al-Baghawi give the year-round garden as Muqatil's report. On either account the picture is of a gift that did not arrive once and stop, but kept arriving, so that each harvest was the verb ja'altu taking effect again.",
+            "bn": "মাআরিফুল কুরআন আরও এগিয়ে বলে, এ বিষয়ে সবাই একমত যে তার খেত আর বাগানে সব মৌসুমে ফসল আসত। এখানে দেখা আরবি তাফসীরগুলোর কোনোটিতে এমন ঐকমত্যের কথা নেই। কুরতুবী আর বাগাভী সারা বছরের বাগানের কথা আনেন মুকাতিলের বর্ণনা হিসেবে। যে বর্ণনাই ধরা হোক, ছবিটা একই: দানটা একবার এসে থেমে যায়নি, আসতেই থেকেছে। প্রতিটি ফসল যেন ‘জাআলতু’ ক্রিয়াটিরই নতুন করে কার্যকর হওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Thousand, or a Million",
+          "bn": "এক হাজার, নাকি দশ লাখ"
+        },
+        "p": [
+          {
+            "en": "Then come the figures, and they do not agree. At-Tabari opens by saying that the people of interpretation differed over this wealth, what it was and how much it came to. Mujahid and Sa'id ibn Jubayr, in his reports, say 1,000 dinars. Al-Qurtubi gives Mujahid's figure as an income of 1,000 dinars, and adds that Sa'id ibn Jubayr and Ibn 'Abbas said the same. Sufyan, in at-Tabari, says 4,000 dinars, and prefaces it with balaghani, it has reached me, passing on what he heard rather than claiming to know.",
+            "bn": "এরপর আসে সংখ্যার কথা, আর সংখ্যাগুলো মেলে না। তাবারী শুরুতেই বলেন, এ সম্পদ কী ছিল আর তার পরিমাণ কত, তা নিয়ে তাফসীরবিদদের মধ্যে মতভেদ আছে। তাঁর বর্ণনায় মুজাহিদ আর সাঈদ ইবন জুবাইর বলেন, ১,০০০ দীনার। কুরতুবী মুজাহিদের সংখ্যাটা দেন ১,০০০ দীনার আয় হিসেবে, আর যোগ করেন, সাঈদ ইবন জুবাইর ও ইবন আব্বাস (রাঃ)-ও একই কথা বলেছেন। তাবারীতে সুফিয়ান বলেন ৪,০০০ দীনার। তবে শুরুতেই তিনি বলে নেন ‘বালাগানী’, আমার কাছে খবর পৌঁছেছে। অর্থাৎ তিনি শোনা কথা পৌঁছে দিচ্ছেন, নিজে জানার দাবি করছেন না।"
+          },
+          {
+            "en": "Qatada appears with two figures. Al-Qurtubi has him say 6,000 dinars, and then, paired with Sufyan ath-Thawri, 4,000; al-Baghawi gives Qatada 4,000 only. Ath-Thawri is also reported, in both al-Qurtubi and al-Baghawi, as saying alf alf dinar, a thousand thousand, that is, a million dinars. Ma'arif al-Qur'an, in its English text, gives ath-Thawri's figure as a yearly income of ten million dinars. The two Arabic commentaries say a million; the difference cannot be settled from these texts, so both are reported here as each source gives them.",
+            "bn": "কাতাদার নামে পাওয়া যায় দুটি সংখ্যা। কুরতুবীতে তিনি বলেন ৬,০০০ দীনার, আবার সুফিয়ান সাওরীর সঙ্গে মিলে বলেন ৪,০০০। বাগাভী কাতাদার নামে দেন শুধু ৪,০০০। কুরতুবী আর বাগাভী দুজনেই সাওরীর আরেকটি কথা আনেন: ‘আলফু আলফি দীনার’, হাজার হাজার, অর্থাৎ দশ লাখ দীনার। মাআরিফুল কুরআনের ইংরেজি পাঠে সাওরীর সংখ্যাটি এসেছে বছরে এক কোটি, অর্থাৎ ১০ মিলিয়ন দীনার আয় হিসেবে। দুই আরবি তাফসীরে আছে দশ লাখ। এই পাঠগুলো থেকে পার্থক্যটার মীমাংসা হয় না, তাই প্রতিটি উৎস যেভাবে দিয়েছে, দুটোই সেভাবে এখানে রাখা হলো।"
+          },
+          {
+            "en": "Al-Baghawi adds a report from Ibn 'Abbas of 9,000 mithqal of silver. Ibn Kathir, in Arabic, lists 1,000 dinars, a hundred thousand dinars and land, each introduced with qila, and then adds that other things were said as well. The spread runs from 1,000 to a million, and one name, Ibn 'Abbas, stands behind three different descriptions across the sources. None of the commentators consulted here ranks these reports by the strength of their chains, and no ranking is attempted here either.",
+            "bn": "বাগাভী ইবন আব্বাস (রাঃ)-এর আরেকটি বর্ণনা যোগ করেন: ৯,০০০ মিসকাল রুপা। ইবন কাসীর আরবিতে ‘কীলা’ বলে একে একে আনেন ১,০০০ দীনার, এক লাখ দীনার আর জমির কথা, তারপর বলেন, আরও কথাও বলা হয়েছে। সংখ্যার পরিসর তাই ১,০০০ থেকে দশ লাখ পর্যন্ত। আর একটি নাম, ইবন আব্বাস (রাঃ), বিভিন্ন উৎসে তিনটি ভিন্ন বর্ণনার পেছনে দাঁড়িয়ে আছে। এখানে দেখা তাফসীরকারদের কেউ সনদের জোর দিয়ে এ বর্ণনাগুলোর ক্রম ঠিক করেননি, এখানেও সে চেষ্টা করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Herds and Land Toward Ta'if",
+          "bn": "তাইফের পথে পশুপাল আর জমি"
+        },
+        "p": [
+          {
+            "en": "Other reports describe the wealth by its kind rather than its sum. Al-Qurtubi gives Ibn 'Abbas as saying it was what al-Walid held between Makkah and Ta'if: camels, mares and livestock, gardens, and male and female slaves. Al-Baghawi has a similar list from 'Ata' from Ibn 'Abbas, between Makkah and Ta'if: camels, horses, livestock and sheep, many caravans, and male and female slaves. On this account the wealth was stretched in the plainest sense, laid out along the road between two towns.",
+            "bn": "অন্য কিছু বর্ণনা সম্পদের বিবরণ দেয় মোট অঙ্কে নয়, তার ধরন দিয়ে। কুরতুবী ইবন আব্বাস (রাঃ)-এর কথা আনেন: মক্কা আর তাইফের মাঝে ওয়ালীদের যা ছিল, তা-ই এ সম্পদ। উট, ঘোটকী আর গবাদি পশু, বাগান, দাস আর দাসী। বাগাভী আতার সূত্রে ইবন আব্বাস (রাঃ) থেকে প্রায় একই তালিকা দেন, মক্কা আর তাইফের মাঝে: উট, ঘোড়া, গবাদি পশু আর ছাগল-ভেড়া, অনেক কাফেলা, দাস আর দাসী। এ বর্ণনায় সম্পদ ছিল একেবারে আক্ষরিক অর্থেই প্রসারিত, দুই শহরের মাঝের পথজুড়ে ছড়ানো।"
+          },
+          {
+            "en": "An-Nu'man ibn Salim, in at-Tabari, says simply: the land. Al-Qurtubi gives his words as land that was farmed, and Ibn Kathir has land he drew income from, under qila. Land is the most literal sense of stretched wealth, ground that extends. Yet at-Tabari, after listing dinars, land and monthly income, does not choose among them, and returns to the verse's own words: much and stretched, in count or in area. A reader can take each report as a picture of what mamdud may cover, without being asked to decide which was the fact.",
+            "bn": "তাবারীতে নু'মান ইবন সালিম ছোট্ট করে বলেন: জমি। কুরতুবী তাঁর কথা আনেন চাষের জমি হিসেবে, আর ইবন কাসীর ‘কীলা’ বলে আনেন এমন জমির কথা, যা থেকে সে আয় করত। ‘প্রসারিত সম্পদ’-এর সবচেয়ে আক্ষরিক অর্থ জমিই, যে মাটি দূর পর্যন্ত বিছিয়ে থাকে। তবু তাবারী দীনার, জমি আর মাসিক আয়ের বর্ণনা সাজানোর পর এগুলোর কোনোটি বেছে নেন না। তিনি ফিরে যান আয়াতের নিজের শব্দে: অনেক ও বিস্তৃত, গুনতিতে অথবা আয়তনে। পাঠক প্রতিটি বর্ণনাকে নিতে পারেন ‘মামদূদ’ কতটা জুড়ে থাকতে পারে তার একেকটি ছবি হিসেবে। কোনটা আসল ঘটনা ছিল, সে রায় তাঁকে দিতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Does the Extending",
+          "bn": "প্রসারিত করেন কে"
+        },
+        "p": [
+          {
+            "en": "Mamdud is a passive participle. It names wealth that has been stretched without saying, by itself, who stretched it, and the verb before it gives the answer. The same root, m-d-d, recurs in the Qur'an with Allah as its subject. In 17:20: to each, these and those, We extend, numiddu, from the gift of your Lord, and the gift of your Lord is never withheld. In 26:132 to 26:134, Hud (AS) tells his people to fear the One who extended to them, amaddakum, livestock and sons, gardens and springs.",
+            "bn": "‘মামদূদ’ কর্মবাচ্য বিশেষণ। এমন সম্পদের নাম, যাকে প্রসারিত করা হয়েছে, কিন্তু কে করেছেন তা শব্দটি নিজে বলে না। উত্তর দেয় তার আগের ক্রিয়াপদ। একই ধাতু, ম-দ-দ, কুরআনে বারবার এসেছে, আর কর্তা সেখানে আল্লাহ। ১৭:২০ আয়াতে: এদের আর ওদের, সবাইকেই আমি দিয়ে যাই, ‘নুমিদ্দু’, আপনার রবের দান থেকে; আর আপনার রবের দান কখনো আটকে থাকে না। ২৬:১৩২ থেকে ২৬:১৩৪ আয়াতে হূদ (আঃ) তাঁর কওমকে বলেন, তাঁকে ভয় করো, যিনি তোমাদের দিয়েছেন, ‘আমাদ্দাকুম’, গবাদি পশু আর সন্তান, বাগান আর ঝরনা।"
+          },
+          {
+            "en": "In 71:12 Nuh (AS) tells his people that if they seek forgiveness, Allah will extend to them, yumdidkum, wealth and sons, and make for them, yaj'al lakum, gardens and rivers. That verse joins the two verbs of 74:12, extending and making for. And 23:55 and 23:56 ask whether those to whom We extend wealth and sons think that We are hastening good things to them; rather, they do not perceive. In each place it is Allah who extends, and what the verse asks about is what the receiver makes of it.",
+            "bn": "৭১:১২ আয়াতে নূহ (আঃ) তাঁর কওমকে বলেন, তোমরা ক্ষমা চাইলে আল্লাহ তোমাদের ধনসম্পদ আর সন্তান দিয়ে বাড়িয়ে দেবেন, ‘ইউমদিদকুম’, আর তোমাদের জন্য বানিয়ে দেবেন, ‘ইয়াজআল লাকুম’, বাগান আর নদী। ৭৪:১২ আয়াতের দুটি ক্রিয়া, প্রসারিত করা আর কারও জন্য বানিয়ে দেওয়া, ওই আয়াতে একসঙ্গে এসেছে। আর ২৩:৫৫ ও ২৩:৫৬ আয়াত প্রশ্ন করে: যাদের আমি ধনসম্পদ আর সন্তান দিয়ে যাচ্ছি, তারা কি ভাবে যে আমি তাদের কল্যাণ তাড়াতাড়ি পৌঁছে দিচ্ছি? বরং তারা বোঝে না। প্রতিটি জায়গায় দাতা আল্লাহ। আয়াতগুলোর প্রশ্ন শুধু এই, গ্রহীতা সেই দান নিয়ে কী করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said of One, Weighed by Each",
+          "bn": "কথা একজনের, হিসাব সবার"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes one man of the Prophet's ﷺ time, whom the sources name, and what Allah gave him; the verses after it say what he did with it. It licenses nothing against any living person or community, and it gives no one grounds to point at a wealthy person today and read this verse onto him. The wealth itself is not condemned here; it is the thing Allah says He made. None of the tafsirs consulted for this verse attaches a hadith to it, so none is quoted here.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগের একজন মানুষের কথা বলে, উৎসগুলো যার নাম জানায়, আর বলে আল্লাহ তাকে কী দিয়েছিলেন। সে তা নিয়ে কী করেছিল, তা বলে পরের আয়াতগুলো। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো ধনী মানুষের দিকে আঙুল তুলে তার ওপর এ আয়াত চাপিয়ে দেওয়ার অধিকারও কাউকে দেয় না। এখানে সম্পদকে নিন্দা করা হয়নি; আল্লাহ বলছেন, এ তাঁরই বানিয়ে দেওয়া। এ আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটি এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস উদ্ধৃত হলো না।"
+          },
+          {
+            "en": "What the verse leaves for a reader is a habit of speech. Every account of what a person holds has a grammar, and the grammar of 74:12 puts Allah first: I made, for him. The commentators argued over the sum, a thousand or a million, herds or land, and at-Tabari ended the argument by repeating the verse. A reader can do the same with what he holds: before measuring it, say under whose verb it came, and let the size of the gift matter less than the name of its Giver.",
+            "bn": "পাঠকের জন্য আয়াতটি রেখে যায় কথা বলার একটা অভ্যাস। কারও হাতে যা আছে, তার প্রতিটি বিবরণের একটা ব্যাকরণ থাকে। ৭৪:১২ আয়াতের ব্যাকরণে আল্লাহ সবার আগে: আমি বানিয়ে দিয়েছি, তার জন্য। তাফসীরকারেরা অঙ্ক নিয়ে মতভেদ করেছেন, এক হাজার না দশ লাখ, পশুপাল না জমি। আর তাবারী বিতর্কটা শেষ করেছেন আয়াতটি আবার বলে দিয়ে। পাঠকও নিজের সম্পদের বেলায় তা-ই করতে পারেন। মাপার আগে বলুন, এটা কার ক্রিয়ায় এসেছে। তখন দানের পরিমাণের চেয়ে দাতার নামই বড় হয়ে উঠবে।"
+          }
+        ]
+      }
+    ]
+  },
   "74:15": {
     "sections": [
       {

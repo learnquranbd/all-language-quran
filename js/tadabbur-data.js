@@ -39949,6 +39949,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Fire leaves nothing and spares nothing. Take its warning as addressed to yourself while it is still words to heed, and leave every verdict on others to Allah.",
     "lessonBn": "এ আগুন কিছুই বাকি রাখে না, কিছুই ছেড়ে দেয় না। সতর্কবাণী যতক্ষণ শুধু কথা হয়ে আছে, ততক্ষণ একে নিজের জন্য বলা মনে করে মেনে চলুন, আর অন্যের পরিণতির ফয়সালা আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "74:12": {
+    "reflectionEn": "Four words, and the first verb belongs to Allah: and I made for him. Wealth stretched wide, broad in count and in land, the kind that comes back season after season. The man it was made for came into the world with none of it, and the verse never lets the wealth stand without its Giver. Commentators argued over its size, a thousand, four thousand, a million, and one of them ended the argument by saying only what Allah said: much, and stretched out. The number was never the point. The verb was. Everything I call mine reached me under a verb whose subject is not me. Do I speak of it that way, or as though I made it myself?",
+    "reflectionBn": "চারটি শব্দ, আর প্রথম ক্রিয়াটাই আল্লাহর: আমি তার জন্য বানিয়ে দিয়েছি। ছড়ানো সম্পদ, সংখ্যায়ও বেশি, জমিতেও বিস্তৃত, মৌসুমের পর মৌসুম যা ফিরে ফিরে আসে। যার জন্য এ সম্পদ, সে দুনিয়ায় এসেছিল এর কিছুই না নিয়ে। আয়াতটি সম্পদকে কখনো দাতার নাম ছাড়া দাঁড়াতে দেয় না। তাফসীরকারেরা এর পরিমাণ নিয়ে মতভেদ করেছেন: এক হাজার, চার হাজার, দশ লাখ। তাঁদের একজন বিতর্ক থামিয়েছেন আল্লাহ যা বলেছেন শুধু তা-ই বলে: অনেক, আর বিস্তৃত। আসল কথা সংখ্যা নয়, আসল কথা ক্রিয়াপদ। যা কিছুকে আমি নিজের বলি, তার সবই আমার কাছে এসেছে এমন এক ক্রিয়ায়, যার কর্তা আমি নই। আমি কি সেভাবেই কথা বলি, নাকি এমনভাবে, যেন সবই আমার নিজের বানানো?",
+    "pointsEn": [
+      "When I describe what I own, which verb comes to my mouth first: I earned it, I built it, or I was given it?",
+      "Which of my blessings keeps coming back, a wage, a harvest, a child's company, without my noticing that it is given again each time?",
+      "Where have I argued over the size of a blessing and forgotten to thank the One who gave it?",
+      "If someone listened to how I talk about my money for a week, whose name would they hear in it?",
+      "What would change in how I spend this month if I remembered that what I hold came under His verb, not mine?"
+    ],
+    "pointsBn": [
+      "নিজের সম্পদের কথা বলতে গেলে কোন কথাটা আগে মুখে আসে: আমি কামিয়েছি, আমি গড়েছি, নাকি আমাকে দেওয়া হয়েছে?",
+      "আমার কোন নিয়ামতটা বারবার ফিরে আসে, বেতন হোক, ফসল হোক বা সন্তানের সঙ্গ, অথচ আমি খেয়ালই করি না যে প্রতিবার তা নতুন করে দেওয়া হচ্ছে?",
+      "কোথায় আমি নিয়ামতের পরিমাণ নিয়ে তর্ক করেছি, অথচ যিনি দিয়েছেন তাঁর শুকরিয়া আদায় করতে ভুলে গেছি?",
+      "এক সপ্তাহ ধরে কেউ যদি টাকাপয়সা নিয়ে আমার কথা শোনে, সেখানে সে কার নাম শুনতে পাবে?",
+      "যা আমার হাতে আছে তা তাঁর ক্রিয়ায় এসেছে, আমার নয়, এ কথা মনে থাকলে এ মাসে আমার খরচের ধরন কতটা বদলাত?"
+    ],
+    "lessonEn": "What you hold was made yours by Allah's own verb. Speak of it as His giving, not your making, and its size will matter less than its Giver.",
+    "lessonBn": "আপনার হাতে যা আছে, তা আপনার হয়েছে আল্লাহর নিজের ক্রিয়ায়। একে আপনার বানানো নয়, তাঁর দান বলে জানুন ও বলুন, তাহলে পরিমাণের চেয়ে দাতাই বড় হয়ে উঠবেন।"
   }
 };
 
