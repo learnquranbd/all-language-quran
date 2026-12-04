@@ -7267,6 +7267,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:123": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Long Address Closes",
+          "bn": "দীর্ঘ সম্বোধনের শেষ প্রান্ত"
+        },
+        "p": [
+          {
+            "en": "Wa-ttaqu yawman: and fear a Day. The verse completes a pair. 2:122 calls, O Children of Israel, remember My favour upon you and that I preferred you over the worlds; 2:123 then warns of the Day. The pair has been heard before: 2:47 is word for word 2:122, and 2:48 shares this verse's opening and close. The address that first sounded this call at 2:40 ends with it here, and from 2:124 the surah turns to Ibrahim (AS).",
+            "bn": "ওয়াত্তাকূ ইয়াওমান: আর সেই দিনকে ভয় কর। আয়াতটি এক জোড়ার শেষ অংশ। ২:১২২ ডাক দেয়: হে বানী ইসরাঈল, তোমাদের উপর আমার অনুগ্রহ স্মরণ কর, আর মনে রাখ যে আমি তোমাদের বিশ্বজগতের উপর শ্রেষ্ঠত্ব দিয়েছিলাম। তারপর ২:১২৩ সেই দিনের কথা বলে সতর্ক করে। এই জোড়া আগেও এসেছে। ২:৪৭ আর ২:১২২ হুবহু এক, আর ২:৪৮ এ আয়াতের শুরু ও শেষ ভাগ ধারণ করে। যে সম্বোধন এই ডাক দিয়ে ২:৪০ আয়াতে প্রথম শুরু হয়েছিল, তা এখানে সেই ডাক দিয়েই শেষ হলো। ২:১২৪ থেকে সূরা চলে যায় ইবরাহীম (আঃ)-এর কাহিনিতে।"
+          },
+          {
+            "en": "The two Day verses differ in their middle. In 2:48 intercession is not accepted, then compensation is not taken; in 2:123 compensation is not accepted, then intercession does not benefit. No commentary fetched for this verse explains the swap, so this article offers no theory. The app's Mutashabihat module sets 2:48, 2:123 and 2:281 side by side and makes the comparison there.",
+            "bn": "দিনের কথা বলা দুটি আয়াতের মাঝের অংশ আলাদা। ২:৪৮ আয়াতে আগে সুপারিশ কবুল না হওয়ার কথা, পরে ক্ষতিপূরণ না নেওয়ার কথা। ২:১২৩ আয়াতে আগে ক্ষতিপূরণ কবুল হবে না, তারপর সুপারিশ কাজে আসবে না। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এই অদলবদলের ব্যাখ্যা দেয় না, তাই এ লেখা নিজে থেকে কোনো তত্ত্ব দাঁড় করাবে না। অ্যাপের মুতাশাবিহাত অংশে ২:৪৮, ২:১২৩ ও ২:২৮১ পাশাপাশি রেখে তুলনাটা করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Principle Stated, Then Restated",
+          "bn": "মূলনীতি, আর তার ফিরে আসা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, treating 2:122 and 2:123 together, says a large section of the surah, ending with the verse before them, has dealt with the conduct of the Israelites through their history, and that the account began with the very statement repeated here. The statement is general, a matter of principle; the verses between are, in its words, a detailed demonstration of it. Its first half recalls Allah's blessings to invite a return to the straight path; its second depicts the Day of Judgment to warn of the cost of lapses.",
+            "bn": "মাআরিফুল কুরআন ২:১২২ ও ২:১২৩ একসঙ্গে আলোচনা করে বলে, সূরার এক বড় অংশ, যা ঠিক আগের আয়াতে এসে শেষ হয়েছে, ইসরাঈলীদের ইতিহাসজুড়ে তাদের আচরণ নিয়ে কথা বলেছে। আর সেই বিবরণ শুরু হয়েছিল ঠিক এই কথা দিয়েই, যা এখানে আবার এল। কথাটা সাধারণ, মূলনীতির পর্যায়ের। মাঝের আয়াতগুলো যেন তারই বিস্তারিত প্রমাণ। প্রথম ভাগ আল্লাহর নিয়ামত মনে করিয়ে সরল পথে ফেরার ডাক দেয়। দ্বিতীয় ভাগ কিয়ামতের দিনের ছবি এঁকে পদস্খলনের পরিণাম সম্পর্কে সাবধান করে।"
+          },
+          {
+            "en": "Why say it again? Ma'arif's answer concerns how conviction is carried. Basic principles, being brief, stay alive in the mind, and being comprehensive, help the details come back. It counts among the most effective means of persuasion to state the basic ideas briefly before a long analysis and to repeat them as a summary at its close. Favour and warning, set at the start and again at the end, frame all that lies between.",
+            "bn": "কথাটা আবার কেন? মাআরিফুল কুরআনের জবাব, মানুষের মনে বিশ্বাস এভাবেই বসে। মৌলিক নীতি সংক্ষিপ্ত বলে মনে সহজে জেগে থাকে, আর ব্যাপক বলে তার সূত্রে খুঁটিনাটিও মনে পড়ে। তার মতে, দীর্ঘ বিশ্লেষণের আগে মূল কথাগুলো ছোট করে বলে নেওয়া আর শেষে সারকথা হিসেবে আবার বলা, মানুষকে বোঝানোর সবচেয়ে কার্যকর উপায়গুলোর মধ্যে পড়ে। নিয়ামত আর সতর্কবাণী শুরুতে, আবার শেষে। মাঝের সবকিছু এই দুইয়ের ভেতরে বাঁধা।"
+          },
+          {
+            "en": "Ibn Kathir's reason looks at the listeners. A similar verse came at the start of the surah, he says, and it is repeated for emphasis and to urge them to follow the unlettered Prophet ﷺ, whose description, name, matter and community they find in their books. He warns them against concealing this; bids them remember Allah's worldly and religious blessings; and tells them not to envy their cousins, the Arabs, for the final Messenger sent from among them, nor to let envy push them into denying him.",
+            "bn": "ইবন কাসীরের কারণটা শ্রোতাদের দিকে তাকিয়ে। তিনি বলেন, এর মতো আয়াত সূরার শুরুতে এসেছে, এখানে আবার এসেছে জোর দেওয়ার জন্য। উদ্দেশ্য, তারা যেন উম্মী নবী ﷺ-এর অনুসরণ করে, যাঁর গুণ, নাম, কাজ আর উম্মতের বর্ণনা তারা নিজেদের কিতাবে পায়। আল্লাহ তাদের এসব গোপন করা থেকে সাবধান করছেন, দুনিয়া ও দ্বীনের নিয়ামতগুলো মনে রাখতে বলছেন। আর বলছেন, চাচাতো ভাই আরবদের মধ্য থেকে শেষ রাসূল এসেছেন বলে তারা যেন হিংসা না করে, আর সেই হিংসা যেন তাদের তাঁকে অস্বীকারের দিকে ঠেলে না দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Names the Listeners",
+          "bn": "তাবারীর চোখে শ্রোতা কারা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the verse as a warning that follows the counsel of the verse before it. In his paraphrase Allah says: fear, O company of the Children of Israel who altered My Book and My revelation, twisted its meaning from its proper sense and denied My Messenger Muhammad ﷺ, the punishment of a Day on which no soul settles anything for another, lest you perish on the disbelief you now hold and the denial of My Messenger, and die upon it.",
+            "bn": "তাবারী আয়াতটিকে পড়েন আগের আয়াতের উপদেশের পরে আসা এক ভীতিপ্রদর্শন হিসেবে। তাঁর ব্যাখ্যায় আল্লাহ যেন বলছেন: হে বানী ইসরাঈলের দল, তোমরা যারা আমার কিতাব ও ওহী বদলে ফেলেছ, তার অর্থকে আসল জায়গা থেকে সরিয়ে দিয়েছ, আর আমার রাসূল মুহাম্মাদ ﷺ-কে মিথ্যা বলেছ, সেই দিনের শাস্তিকে ভয় কর, যেদিন কেউ কারও হয়ে কিছুই আদায় করে দেবে না। ভয় কর এই অবস্থায় ধ্বংস হওয়াকে, আমার প্রতি এই কুফর আর আমার রাসূলকে অস্বীকারের উপর মৃত্যুকে।"
+          },
+          {
+            "en": "He then glosses the clauses. On that Day no ransom is accepted from a soul for what it owes; no intercessor intercedes for it in a right that has fallen due; no helper helps it against Allah when He punishes its disobedience. Every meaning of the verse, he adds, was explained at its counterpart earlier, and al-Qurtubi says only that its explanation has gone before. Al-Muyassar's plain gloss: no soul avails another, no ransom saves it, no mediation benefits it, and no helper comes.",
+            "bn": "এরপর তিনি বাক্যাংশগুলো খোলেন। সেদিন কারও উপর যা পাওনা, তার বদলে কোনো মুক্তিপণ কবুল হবে না। যে হক তার উপর বর্তেছে, তাতে কোনো সুপারিশকারী সুপারিশ করবে না। আর নাফরমানির শাস্তি যখন আসবে, তখন আল্লাহর বিরুদ্ধে কোনো সাহায্যকারী তাকে সাহায্য করবে না। তিনি যোগ করেন, এ আয়াতের সব অর্থ আগের সমরূপ আয়াতে বলা হয়ে গেছে। কুরতুবীও শুধু লেখেন, এর তাফসীর আগেই হয়েছে। মুয়াসসারের সহজ ব্যাখ্যা: কেউ কারও কাজে আসবে না, কোনো মুক্তিপণ বাঁচাবে না, কোনো মধ্যস্থতা উপকারে আসবে না, কোনো সাহায্যকারীও আসবে না।"
+          },
+          {
+            "en": "Since at-Tabari and al-Qurtubi both point back, the sections below read what they point to: their commentary on the twin verse 2:48, with Ibn Kathir, al-Baghawi, as-Sa'di, al-Muyassar and Ma'arif on that verse, each marked as such. On 2:123 itself al-Baghawi gives only the verse text, and as-Sa'di's entry filed under it in the source used here discusses 2:121.",
+            "bn": "তাবারী আর কুরতুবী দুজনেই যেহেতু পেছনে ফিরিয়ে দেন, তাই সামনের অংশগুলো পড়বে তাঁরা যেদিকে ইঙ্গিত করেছেন সেটাই: যমজ আয়াত ২:৪৮-এ তাঁদের তাফসীর, সঙ্গে ওই আয়াতে ইবন কাসীর, বাগাভী, সা'দী, মুয়াসসার ও মাআরিফুল কুরআন। প্রতিটি জায়গায় তা উল্লেখ থাকবে। খোদ ২:১২৩ আয়াতে বাগাভী শুধু আয়াতের পাঠ দিয়েছেন, আর এখানে ব্যবহৃত উৎসে এর নিচে রাখা সা'দীর লেখাটি আসলে ২:১২১ নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Soul Pays Another's Debt",
+          "bn": "কেউ কারও দেনা শুধবে না"
+        },
+        "p": [
+          {
+            "en": "On 2:48, at-Tabari relays from as-Suddi that la tajzi means it will not avail, and traces the root: jaza' is settling and compensating, as with paying off a loan. His illustration is ordinary life. Today a man may pay the debt of his child, his parent, a friend or a relative. In the Hereafter, by the reports, a man would be glad to have a right outstanding even against his own child or parent, because rights there are settled in good deeds and bad.",
+            "bn": "২:৪৮ আয়াতে তাবারী সুদ্দী থেকে বর্ণনা করেন, লা তাজযী মানে কাজে আসবে না। শব্দের মূলেও যান তিনি: জাযা মানে পরিশোধ করা, বদলা দেওয়া, যেমন কারও ঋণ শোধ করে দেওয়া। উদাহরণটা তিনি নেন রোজকার জীবন থেকে। আজ মানুষ সন্তান, বাবা-মা, বন্ধু বা আত্মীয়ের দেনা মিটিয়ে দেয়। কিন্তু বর্ণনা অনুযায়ী আখিরাতে মানুষ খুশি হবে, যদি নিজের সন্তান বা বাবার কাছেও তার কোনো পাওনা থাকে। কারণ সেখানে হক মেটানো হবে নেকি আর গুনাহ দিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi, on the same verse, gives the clause two edges: no soul is held to account for another's sin, and none wards anything off from another. Then a turn: if a soul itself owes something, its own good deeds pay, without its choosing, the rights it owes. Ma'arif al-Qur'an makes it concrete. A man falls short in obligatory prayer and fasting, and another offers to transfer his own prayers and fasts to cover the shortfall. No such transaction will be possible on that Day.",
+            "bn": "একই আয়াতে কুরতুবী বাক্যাংশটির দুটি দিক দেখান: অন্যের গুনাহর জন্য কাউকে ধরা হবে না, আর কেউ অন্যের উপর থেকে কিছু সরিয়েও দিতে পারবে না। তারপর একটা মোড়: কারও নিজের উপর দেনা থাকলে তার নিজের নেকিই, তার ইচ্ছার বাইরে, সেই হক শোধ করবে। মাআরিফুল কুরআন বিষয়টা হাতে-কলমে বোঝায়। কেউ ফরয নামায আর রোজায় ঘাটতি রেখে গেছে, আরেকজন প্রস্তাব দিল, আমার নামায-রোজা ওর হিসাবে জমা করে ঘাটতি পূরণ করা হোক। সেদিন এমন লেনদেনের কোনো সুযোগ থাকবে না।"
+          },
+          {
+            "en": "Ibn Kathir gathers the Qur'an's echoes on 2:48. Every man that Day will have a matter enough to occupy him (80:37). And the sharpest: fear a Day when no father will avail his son, nor a son his father at all (31:33). He calls this the most far-reaching of stations. The bond that most readily pays another's debt in this world is the very bond the Qur'an names to show that it will not.",
+            "bn": "২:৪৮ আয়াতে ইবন কাসীর কুরআনের ভেতর থেকেই এর প্রতিধ্বনি জড়ো করেন। সেদিন প্রত্যেকেই নিজের চিন্তায় ব্যস্ত থাকবে (৮০:৩৭)। আর সবচেয়ে তীক্ষ্ণটি: ভয় কর সেই দিনকে, যেদিন পিতা সন্তানের কোনো কাজে আসবে না, সন্তানও পিতার কোনো কাজে আসবে না (৩১:৩৩)। তাঁর মতে এটাই সবচেয়ে চূড়ান্ত অবস্থা। দুনিয়ায় যে সম্পর্ক সবচেয়ে সহজে অন্যের দেনা মিটিয়ে দেয়, কুরআন সেই সম্পর্কেরই নাম নিয়ে দেখায় যে সেদিন তা কাজে আসবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ransom Weighed and Refused",
+          "bn": "মুক্তিপণ, মাপা হলো, ফেরত গেল"
+        },
+        "p": [
+          {
+            "en": "In Arabic speech 'adl, with the vowel a, means ransom, at-Tabari says on 2:48, and he gives the early readings. Abu al-'Aliya: a ransom. As-Suddi: were it to come with the earth's fill of gold to ransom itself, it would not be accepted. Qatada: were it to bring everything, it would not be accepted. Ibn Abbas, by way of Mujahid: a substitute, and the substitute is the ransom. Ibn Kathir relays the same.",
+            "bn": "২:৪৮ আয়াতে তাবারী বলেন, আরবদের ভাষায় আদল, প্রথম অক্ষরে যবর দিয়ে, মানে মুক্তিপণ। এরপর তিনি পূর্বসূরিদের ব্যাখ্যা দেন। আবুল আলিয়া: মুক্তিপণ। সুদ্দী: পৃথিবী ভরা সোনা নিয়ে এসে নিজেকে ছাড়াতে চাইলেও তা কবুল হবে না। কাতাদা: সবকিছু নিয়ে এলেও কবুল হবে না। মুজাহিদের সূত্রে ইবন আব্বাস (রাঃ): বদল, অর্থাৎ বিকল্প, আর বিকল্প মানেই মুক্তিপণ। ইবন কাসীরও একই বর্ণনাগুলো আনেন।"
+          },
+          {
+            "en": "Why call a ransom 'adl? Because, at-Tabari explains, it balances the thing it buys back while being of another kind, its equal by way of recompense, not by likeness of form. He cites 6:70: and if it should offer every compensation, it would not be taken from it. With the vowel i, 'idl is a like of the same kind. Al-Baghawi says it is so named because it is like what is ransomed. The image is a scale whose other pan is refused.",
+            "bn": "মুক্তিপণকে আদল বলা হয় কেন? তাবারী বোঝান, যাকে ছাড়ানো হচ্ছে, মুক্তিপণ তার সমান ভার বহন করে, যদিও জিনিসটা ভিন্ন জাতের। সমতাটা বিনিময়ের দিক থেকে, চেহারার মিলে নয়। তিনি ৬:৭০ উদ্ধৃত করেন: সে যদি সব রকম বিনিময়ও দিতে চায়, তার কাছ থেকে তা নেওয়া হবে না। যের দিয়ে ইদল মানে একই জাতের সমতুল্য জিনিস। বাগাভী বলেন, যাকে ছাড়ানো হয় তার সমতুল্য বলেই এ নাম। ছবিটা দাঁড়িপাল্লার, যার অন্য পাল্লা ফিরিয়ে দেওয়া হয়।"
+          },
+          {
+            "en": "Ibn Kathir sets beside it 3:91, on those who died disbelieving, from whom the earth's fill of gold would not be accepted as ransom, and 5:36. He also records a reading from Ali that takes the word, paired with sarf, as obligatory and voluntary deeds, calls it unusual in this place, and prefers the first reading as the more apparent.",
+            "bn": "ইবন কাসীর এর পাশে রাখেন ৩:৯১, কুফরের অবস্থায় যারা মারা গেছে তাদের কাছ থেকে মুক্তিপণ হিসেবে পৃথিবী ভরা সোনাও কবুল হবে না, আর ৫:৩৬। আলী (রাঃ) থেকে তিনি আরেকটি ব্যাখ্যাও আনেন, যেখানে সারফের সঙ্গে জোড়া বেঁধে শব্দটিকে ফরয ও নফল আমল ধরা হয়েছে। ইবন কাসীর বলেন, এখানে এ ব্যাখ্যা অপরিচিত, প্রথমটিই বেশি স্পষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Denial Reaches",
+          "bn": "সুপারিশ কার বেলায় বন্ধ"
+        },
+        "p": [
+          {
+            "en": "On 2:123 at-Tabari says no intercessor will intercede in a right that has fallen due. On 2:48 he goes further: the verse is general in wording but specific in interpretation, and the denial is for whoever died on his disbelief without repenting to Allah. He also brings, under the words it has been said, a view that its first listeners claimed descent from prophets and expected their fathers to intercede; Allah, he says, cut off that hope, leaving them nothing but repentance.",
+            "bn": "২:১২৩ আয়াতে তাবারী বলেন, যে হক বর্তে গেছে তাতে কোনো সুপারিশকারী সুপারিশ করবে না। ২:৪৮ আয়াতে তিনি আরও এগিয়ে যান: আয়াতের শব্দ সাধারণ হলেও ব্যাখ্যার দিক থেকে উদ্দেশ্য নির্দিষ্ট। সুপারিশ না পাওয়ার কথাটা তার জন্য, যে তওবা না করে কুফরের উপর মারা গেছে। 'বলা হয়েছে' কথাটি দিয়ে তিনি একটি মতও আনেন: প্রথম শ্রোতারা নিজেদের নবীদের বংশধর বলে দাবি করত, আর আশা করত পূর্বপুরুষেরা তাদের জন্য সুপারিশ করবেন। তাবারী বলেন, আল্লাহ সেই আশা কেটে দিলেন, তওবা ছাড়া তাদের জন্য আর কিছুই রইল না।"
+          },
+          {
+            "en": "The others read the clause alike on 2:48. Ibn Kathir: from the disbelievers, citing so no intercession of intercessors will benefit them (74:48). Al-Muyassar: Allah does not accept intercession for the disbelievers. As-Sa'di: no intercession for anyone without Allah's permission and His pleasure with whoever is interceded for. Ma'arif al-Qur'an: the phrase does not deny intercession altogether but means none will be accepted for those without faith, pointing to 53:26, where Allah permits it for some, and 20:109.",
+            "bn": "২:৪৮ আয়াতে বাকিরাও বাক্যাংশটি একইভাবে পড়েন। ইবন কাসীর: এর মানে কাফিরদের পক্ষ থেকে, আর দলিল দেন, সুপারিশকারীদের সুপারিশ তাদের কোনো কাজে আসবে না (৭৪:৪৮)। মুয়াসসার: আল্লাহ কাফিরদের ব্যাপারে কোনো সুপারিশ কবুল করবেন না। সা'দী: আল্লাহর অনুমতি ছাড়া, আর যার জন্য সুপারিশ তার প্রতি তাঁর সন্তুষ্টি ছাড়া, কারও জন্য সুপারিশ কবুল হবে না। মাআরিফুল কুরআন বলে, বাক্যাংশটি সুপারিশকে পুরোপুরি নাকচ করে না, বরং ঈমানহীনদের জন্য কোনো সুপারিশ কবুল হবে না। সে ইঙ্গিত করে ৫৩:২৬ আয়াতের দিকে, যেখানে আল্লাহ কারও কারও জন্য অনুমতি দেন, আর ২০:১০৯ আয়াতের দিকে।"
+          },
+          {
+            "en": "So in every commentary fetched here, the denial falls on the people the verse warns. Wider questions about intercession are argued elsewhere, and at-Tabari himself says this is not the place to pursue them; nor does this article. What the verse sets before every reader is narrower and harder: no name, lineage or patron will carry what he himself refused to carry.",
+            "bn": "তাহলে এখানে সংগৃহীত প্রতিটি তাফসীরে এই অস্বীকৃতি গিয়ে পড়ে তাদের উপর, যাদের আয়াত সতর্ক করছে। সুপারিশ নিয়ে বড় প্রশ্নগুলো অন্যত্র আলোচিত হয়েছে। তাবারী নিজেই বলেন, এখানে সে আলোচনা দীর্ঘ করার জায়গা নয়, আর এ লেখাও সেদিকে যাবে না। আয়াত প্রত্যেক পাঠকের সামনে যা রাখে, তা সংকীর্ণ, কিন্তু কঠিন: নিজে যে দায় নিতে অস্বীকার করেছি, কোনো নাম, বংশ বা পৃষ্ঠপোষক তা বয়ে দেবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Exits People Know Here",
+          "bn": "দুনিয়ার চেনা পথগুলো"
+        },
+        "p": [
+          {
+            "en": "Why these three, intercession, ransom and help? Al-Qurtubi answers on 2:48: they are singled out because they are the means the children of Adam are used to in this world. Whoever falls into hardship gets free only by someone interceding, helping, or paying his ransom. The verse lists the familiar ways out of trouble and shuts each, describing that Day through what its listener relies on today.",
+            "bn": "সুপারিশ, মুক্তিপণ আর সাহায্য, ঠিক এই তিনটি কেন? ২:৪৮ আয়াতে কুরতুবী জবাব দেন: আদমসন্তান দুনিয়ায় এগুলোতেই অভ্যস্ত, তাই এগুলোর নাম আলাদা করে নেওয়া হয়েছে। বিপদে পড়া মানুষ ছাড়া পায় এভাবেই: কেউ তার হয়ে সুপারিশ করে, কেউ সাহায্য করে, অথবা কেউ মুক্তিপণ দিয়ে দেয়। আয়াত বিপদ থেকে বেরোনোর চেনা পথগুলোর নাম নিয়ে একে একে বন্ধ করে দেয়। শ্রোতা আজ যার উপর ভরসা করে, তা দিয়েই সেদিনের ছবি আঁকা।"
+          },
+          {
+            "en": "At-Tabari, on wa la hum yunsarun in 2:48, draws the scene. No helper helps them, as no intercessor intercedes and no ransom is taken. Favouritism is void there, bribes and intercessions fade, mutual help among people is lifted, and judgement passes to the Just, the Compeller, with whom intercessors and helpers avail nothing; He repays an evil deed with its like and a good deed with its multiples. He sets beside it 37:25: why do you not help each other?",
+            "bn": "২:৪৮ আয়াতের ওয়ালা হুম ইউনসারূন অংশে তাবারী দৃশ্যটা এঁকে দেন। কোনো সুপারিশকারী যেমন সুপারিশ করবে না, কোনো মুক্তিপণ যেমন নেওয়া হবে না, তেমনি কোনো সাহায্যকারীও সাহায্য করবে না। সেখানে স্বজনপ্রীতি অচল, ঘুষ আর সুপারিশ মিলিয়ে যায়, মানুষে মানুষে পরস্পরের সহায়তা উঠে যায়। ফয়সালা চলে যায় ন্যায়পরায়ণ, প্রবল পরাক্রমশালীর হাতে, যাঁর কাছে সুপারিশকারী বা সাহায্যকারী কোনো কাজে আসে না। তিনি মন্দের প্রতিদান দেন তার সমান, আর ভালোর প্রতিদান বহুগুণ। তাবারী এর পাশে রাখেন ৩৭:২৫: তোমরা পরস্পরকে সাহায্য করছ না কেন?"
+          },
+          {
+            "en": "As-Sa'di, on 2:48, presses the clauses into a lesson. No soul avails another, even a noble soul like the prophets and the righteous, even for the nearest kin; only the deed a person sent ahead benefits him. So the servant's heart should be cut off from attachment to created beings, who own not an atom's weight of benefit for him, and tied to Allah, who brings benefit and repels harm, worshipping Him alone.",
+            "bn": "২:৪৮ আয়াতে সা'দী বাক্যাংশগুলোকে একটি শিক্ষায় গেঁথে দেন। কেউ কারও কাজে আসবে না, সে যত সম্মানিতই হোক, নবী বা নেককারদের মতো, আর যার জন্য চাওয়া সে যত নিকটাত্মীয়ই হোক। মানুষের উপকারে আসবে শুধু তার আগে পাঠানো আমল। তাই বান্দার অন্তর সৃষ্টির প্রতি টান থেকে বিচ্ছিন্ন হওয়া উচিত, কারণ তারা তার জন্য অণু পরিমাণ উপকারেরও মালিক নয়। অন্তর বাঁধা থাকুক আল্লাহর সঙ্গে, যিনি উপকার আনেন ও ক্ষতি দূর করেন। ইবাদত হোক শুধু তাঁরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settled Today, Not There",
+          "bn": "মীমাংসা আজ, সেখানে নয়"
+        },
+        "p": [
+          {
+            "en": "On 2:48, al-Qurtubi cites a narration of Abu Hurayra and notes that al-Bukhari recorded it. It is general, not tied to the verse. In Sahih al-Bukhari (2449), Allah's Messenger ﷺ said: \"Whoever has oppressed another person concerning his reputation or anything else, he should beg him to forgive him before the Day of Resurrection when there will be no money (to compensate for wrong deeds), but if he has good deeds, those good deeds will be taken from him according to his oppression which he has done, and if he has no good deeds, the sins of the oppressed person will be loaded on him.\"",
+            "bn": "২:৪৮ আয়াতে কুরতুবী আবূ হুরায়রা (রাঃ)-এর একটি বর্ণনা আনেন এবং জানান যে বুখারী তা সংকলন করেছেন। বর্ণনাটি সাধারণ, আয়াতের সঙ্গে সরাসরি যুক্ত নয়। সহীহ বুখারীতে (২৪৪৯) আছে, আল্লাহর রাসূল ﷺ বলেছেন: \"যে ব্যক্তি কারও প্রতি জুলুম করেছে, তার সম্মানের ব্যাপারে হোক বা অন্য কিছুতে, সে যেন আজই তার কাছ থেকে মাফ করিয়ে নেয়, সেই দিন আসার আগে যেদিন কোনো দিনার বা দিরহাম থাকবে না। তার নেক আমল থাকলে জুলুমের পরিমাণ অনুযায়ী তা থেকে নিয়ে নেওয়া হবে। আর তার কোনো নেকি না থাকলে মজলুমের গুনাহ নিয়ে তার উপর চাপিয়ে দেওয়া হবে।\""
+          },
+          {
+            "en": "Al-Bukhari includes it in his Sahih without further remark. Where the English has before the Day of Resurrection, the Arabic says today, before there is neither dinar nor dirham. At-Tabari brings a version of it on 2:48 by his own chains. No hadith fetched for 2:123 attaches to this verse itself. The narration shows the first clause from the other side: since no one else can settle a soul's debts, it must settle them itself, now.",
+            "bn": "বুখারী তাঁর সহীহ গ্রন্থে এটি এনেছেন, বাড়তি কোনো মন্তব্য ছাড়া। ইংরেজি অনুবাদে যেখানে কিয়ামতের দিনের আগে বলা হয়েছে, আরবিতে সেখানে আছে: আজই, দিনার-দিরহাম না থাকার আগে। ২:৪৮ আয়াতে তাবারী নিজের সনদে এর একটি রূপ আনেন। ২:১২৩ আয়াতের জন্য সংগৃহীত কোনো হাদীস সরাসরি এ আয়াতের সঙ্গে যুক্ত নয়। বর্ণনাটি আয়াতের প্রথম বাক্যাংশকে উল্টো দিক থেকে দেখায়: অন্য কেউ যেহেতু কারও দেনা শোধ করবে না, তাই নিজের দেনা নিজেকেই মেটাতে হবে, এখনই।"
+          },
+          {
+            "en": "At-Tabari and Ibn Kathir read this verse as addressed to the Children of Israel of the Prophet's ﷺ time, who found his description in their books and turned from him. The verse describes what it describes, and it licenses nothing against any living person or community. Its Day belongs to no single people: 31:33 calls all mankind to fear it. The question it leaves each reader is personal: what do I owe, to Allah and to people, and who did I think would pay it?",
+            "bn": "তাবারী ও ইবন কাসীর এ আয়াতকে পড়েন নবী ﷺ-এর যুগের বানী ইসরাঈলের প্রতি সম্বোধন হিসেবে, যারা নিজেদের কিতাবে তাঁর বর্ণনা পেয়েও মুখ ফিরিয়ে নিয়েছিল। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। তবে এর দিনটি কোনো এক জাতির একার নয়: ৩১:৩৩ গোটা মানবজাতিকে সেই দিনকে ভয় করতে বলে। প্রত্যেক পাঠকের জন্য প্রশ্নটা নিজস্ব: আল্লাহর কাছে আর মানুষের কাছে আমার কী দেনা আছে, আর ভেবেছিলাম কে তা শোধ করে দেবে?"
+          }
+        ]
+      }
+    ]
+  },
   "2:125-126": {
     "sections": [
       {

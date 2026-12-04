@@ -41685,6 +41685,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never trade the guidance you have been given for a small gain, and name each choice by where it leads, not by what it pays today.",
     "lessonBn": "যে হিদায়াত আপনাকে দেওয়া হয়েছে, সামান্য লাভের বিনিময়ে তা কখনো বেচবেন না। প্রতিটি সিদ্ধান্তের নাম রাখুন তা কোথায় নিয়ে যায় দেখে, আজ কী দেয় দেখে নয়।"
+  },
+  "2:123": {
+    "reflectionEn": "The long address to the Children of Israel closes almost exactly as it opened: remember My favour, and fear a Day. On that Day four exits are shut. No soul pays what another owes, however close the bond. No ransom is accepted, though in this world money settles a great deal. No intercession helps the one the verse warns. No helper stands up for him. These are the ways people get out of trouble here: a relative, a payment, a word from someone important, a strong friend. The verse names each one and closes it. What remains is what a person brings himself, and what he settled before he came. Which of my debts, to Allah and to people, am I leaving for someone else to pay?",
+    "reflectionBn": "বানী ইসরাঈলকে উদ্দেশ করে যে দীর্ঘ সম্বোধন, তা প্রায় সেভাবেই শেষ হয় যেভাবে শুরু হয়েছিল: আমার অনুগ্রহ স্মরণ কর, আর সেই দিনকে ভয় কর। সেদিন বেরোনোর চারটি পথই বন্ধ। সম্পর্ক যত কাছেরই হোক, কেউ অন্যের দেনা শোধ করে দেবে না। কোনো মুক্তিপণ কবুল হবে না, যদিও দুনিয়ায় টাকা দিয়ে অনেক কিছুরই মীমাংসা হয়ে যায়। আয়াত যাকে সতর্ক করছে, কোনো সুপারিশ তার কাজে আসবে না। তার পক্ষে দাঁড়ানোর মতো কোনো সাহায্যকারীও থাকবে না। এখানে বিপদ থেকে বের হওয়ার পথ তো এগুলোই: আত্মীয়, টাকা, প্রভাবশালী কারও একটা কথা, শক্তিশালী কোনো বন্ধু। আয়াতটি একে একে প্রত্যেকটির নাম নিয়ে দরজা বন্ধ করে দেয়। বাকি থাকে শুধু মানুষ নিজে যা নিয়ে আসে, আর আসার আগে যা মিটিয়ে এসেছে। আল্লাহর কাছে আর মানুষের কাছে আমার কোন দেনাগুলো আমি অন্য কারও শোধ করার আশায় ফেলে রাখছি?",
+    "pointsEn": [
+      "Which wrong I did to someone, in money or in honour, could I settle this week while settling is still possible?",
+      "Do I lean on my family's piety, my teacher's standing or my community's name as if it could carry me on that Day?",
+      "When trouble comes now, whom do I run to first: someone who knows the right person, or Allah who owns every outcome?",
+      "What am I hoping to buy my way out of later that I could simply stop doing today?",
+      "When a warning reaches me a second time, do I hear it as repetition, or as care?"
+    ],
+    "pointsBn": [
+      "টাকা-পয়সা বা মান-সম্মানের ব্যাপারে কারও প্রতি করা কোন অন্যায়টা আমি এ সপ্তাহেই মিটিয়ে নিতে পারি, এখনো যখন মেটানোর সুযোগ আছে?",
+      "পরিবারের দ্বীনদারি, উস্তাদের মর্যাদা বা নিজের দলের নামের উপর কি আমি এমনভাবে ভরসা করি, যেন সেদিন ওগুলোই আমাকে পার করে দেবে?",
+      "এখন বিপদ এলে আমি প্রথমে কার কাছে ছুটি: যে সঠিক লোককে চেনে তার কাছে, নাকি আল্লাহর কাছে, সব ফলাফল যাঁর হাতে?",
+      "কোন কাজের দায় থেকে পরে টাকা বা কিছু দিয়ে ছাড় পাওয়ার আশা করছি, অথচ আজই কাজটা ছেড়ে দিতে পারি?",
+      "একই সতর্কবাণী দ্বিতীয়বার কানে এলে আমি কি তাকে পুনরাবৃত্তি ভাবি, নাকি যত্ন?"
+    ],
+    "lessonEn": "No relative, ransom, intercessor or helper will pay what you owe on that Day; settle your debts to Allah and to people while you still can.",
+    "lessonBn": "সেদিন কোনো আত্মীয়, মুক্তিপণ, সুপারিশকারী বা সাহায্যকারী আপনার দেনা শোধ করবে না। আল্লাহর আর মানুষের পাওনা এখনই মিটিয়ে নিন, সময় থাকতে।"
   }
 };
 
