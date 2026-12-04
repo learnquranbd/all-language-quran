@@ -42383,6 +42383,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let what you already know make you quicker to believe and obey, and answer Allah's call while there is still time to answer it.",
     "lessonBn": "যা আপনি আগে থেকেই জানেন, তা যেন আপনাকে ঈমান ও আনুগত্যে আরও দ্রুত করে। আল্লাহর ডাকে সাড়া দিন, সাড়া দেওয়ার সময় থাকতে থাকতেই।"
+  },
+  "4:67": {
+    "reflectionEn": "Six words, and the first is a hinge: idhan, then. It answers an if. Had they done what they were being counselled to do, Allah says, We would then have given them from Us a great reward. Before the reward is measured, its source is named: min ladunna, from Our own presence. A reward from there does not pass through the hands of anyone who might notice me, praise me or pay me. Nor does the verse promise a prize for imagined heroics. It ties the gift to the counsel already given, the plain things waiting in front of me today. So the question it leaves is a quiet one. What have I already been told to do, and am I doing it?",
+    "reflectionBn": "মাত্র ছয়টি শব্দ, আর প্রথমটিই যেন কবজা: ইযান, তাহলে। এটি একটি 'যদি'-র জবাব। আল্লাহ বলছেন, যে উপদেশ তাদের দেওয়া হচ্ছিল তা যদি তারা পালন করত, তাহলে আমি নিজের কাছ থেকে তাদের মহাপুরস্কার দিতাম। পুরস্কার কত বড়, সে কথার আগেই আসে তার উৎস: মিন লাদুন্না, আমার নিজের কাছ থেকে। সেখান থেকে যে প্রতিদান আসে, তা এমন কারও হাত ঘুরে আসে না, যে আমাকে দেখবে, প্রশংসা করবে বা পারিশ্রমিক দেবে। আয়াতটি কল্পনার বীরত্বের জন্যও কোনো পুরস্কারের কথা দেয় না। পুরস্কার বাঁধা আছে আগে থেকে দেওয়া উপদেশের সঙ্গে, আজ আমার সামনে পড়ে থাকা সাদামাটা কাজগুলোর সঙ্গে। তাই আয়াতটি একটা নিঃশব্দ প্রশ্ন রেখে যায়। আমাকে যা করতে বলা হয়েছে, তা কি আমি করছি?",
+    "pointsEn": [
+      "What counsel have I already heard, from the Qur'an or from someone sincere, that I have still not acted on?",
+      "When I picture the great sacrifices I would make, do I let that feeling stand in for the small duties I am actually asked to do?",
+      "In the work I put most effort into, whose reward am I waiting for: people's notice, or what comes from Allah's presence?",
+      "If the reward is from Him, why do I so often feel unpaid when no one has noticed?",
+      "Which one act this week can I do simply because I was told to, leaving its reward entirely with Him?"
+    ],
+    "pointsBn": [
+      "কুরআন থেকে বা কোনো আন্তরিক মানুষের মুখ থেকে কোন উপদেশ আমি আগেই শুনেছি, অথচ এখনো তা কাজে লাগাইনি?",
+      "বড় বড় ত্যাগের কথা কল্পনা করে যে ভালো লাগা আসে, তা দিয়ে কি আমি সেই ছোট দায়িত্বগুলোর ঘাটতি ঢেকে রাখি, যা আসলে আমার কাছে চাওয়া হয়েছে?",
+      "যে কাজে আমি সবচেয়ে বেশি খাটি, সেখানে কার প্রতিদানের অপেক্ষায় থাকি: মানুষের নজর, নাকি আল্লাহর কাছ থেকে যা আসে?",
+      "প্রতিদান যদি তাঁরই কাছ থেকে আসে, তবে কেউ খেয়াল না করলে কেন আমার এত বঞ্চিত লাগে?",
+      "এ সপ্তাহে কোন একটি কাজ আমি শুধু এজন্য করতে পারি যে আমাকে করতে বলা হয়েছে, আর তার প্রতিদান পুরোপুরি তাঁর হাতে ছেড়ে দিতে পারি?"
+    ],
+    "lessonEn": "Do what you have already been counselled to do, and look for its reward from Allah's own presence rather than from anyone's notice.",
+    "lessonBn": "যে উপদেশ আগেই পেয়েছেন তা পালন করুন, আর তার প্রতিদান মানুষের নজরে নয়, আল্লাহর নিজের কাছ থেকে আশা করুন।"
   }
 };
 

@@ -3987,6 +3987,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:67": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Middle Link of a Promise",
+          "bn": "এক প্রতিশ্রুতির মাঝের কড়া"
+        },
+        "p": [
+          {
+            "en": "4:65 ends with an oath: no one truly believes until he makes the Messenger ﷺ judge in his disputes and accepts the ruling without tightness. 4:66 follows with an if. Had heavy commands been written upon them, few would have carried them out; and had they done what they were being counselled with, it would have been better for them and firmer. This verse is the next link, six Arabic words: wa-idhan la-atainahum min ladunna ajran 'aziman, and then We would surely have given them, from Us, a great reward.",
+            "bn": "৪:৬৫ শেষ হয় একটি শপথে: রসূল ﷺ-কে বিবাদের বিচারক না মানা পর্যন্ত, আর মনে কোনো সংকোচ ছাড়া তাঁর ফয়সালা মেনে না নেওয়া পর্যন্ত কেউ প্রকৃত মু'মিন হয় না। এরপর ৪:৬৬ আসে একটা 'যদি' নিয়ে। ভারী কোনো হুকুম তাদের উপর লিখে দেওয়া হলে অল্প কয়েকজনই তা পালন করত। আর যে উপদেশ তাদের দেওয়া হচ্ছিল, তা পালন করলে সেটাই হত তাদের জন্য উত্তম ও অধিক দৃঢ়তার কারণ। এ আয়াত সেই শিকলের পরের কড়া, আরবিতে মাত্র ছয়টি শব্দ: ওয়া ইযাল লাআতাইনাহুম মিল লাদুন্না আজরান আযীমা। অর্থাৎ, তাহলে আমি অবশ্যই নিজের কাছ থেকে তাদের মহাপুরস্কার দিতাম।"
+          },
+          {
+            "en": "4:68 completes the line with three more words: and We would have guided them to a straight path. So the one condition in 4:66 carries four results: better, firmer, a great reward, and guidance. Ma'arif al-Qur'an treats 4:66 to 4:68 as one passage, and says that the great reward promised at the end of 4:67 for those who obey Allah and His Messenger is described in detail immediately after, in 4:69 and 4:70, with the ranks it names. Those verses have their own article, and 4:68 is only pointed to here.",
+            "bn": "৪:৬৮ আরও তিনটি শব্দে বাক্যটি পূর্ণ করে: আর আমি তাদের সরল পথে পরিচালিত করতাম। তাহলে ৪:৬৬-এর একটিমাত্র শর্তের সঙ্গে চারটি ফল জুড়ে আছে: উত্তম হওয়া, দৃঢ় হওয়া, মহাপুরস্কার আর হিদায়াত। মাআরিফুল কুরআন ৪:৬৬ থেকে ৪:৬৮ পর্যন্ত এক অংশ হিসেবে পড়ে। সেখানে বলা হয়েছে, আল্লাহ ও তাঁর রসূলের আনুগত্যকারীদের জন্য ৪:৬৭-এর শেষে যে মহাপুরস্কারের প্রতিশ্রুতি, ঠিক পরেই ৪:৬৯ ও ৪:৭০ আয়াতে মর্যাদার স্তরগুলোর নাম ধরে তার বিস্তারিত বিবরণ এসেছে। ওই আয়াতগুলোর আলাদা প্রবন্ধ আছে। ৪:৬৮-এর দিকেও এখানে শুধু ইঙ্গিত করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then, and the Answering Lam",
+          "bn": "ইযান আর জবাবের লাম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi first glosses the reward, then records, under the words wa-qila, it has been said, a note on the grammar. The lam on la-atainahum is the lam of the answer, and idhan points to a recompense, so the meaning runs: had they done what they are counselled with, We would have given them. On this reading idhan does not open a new thought. It carries the if of 4:66 across the verse break and fastens the reward to that condition.",
+            "bn": "কুরতুবী প্রথমে পুরস্কারের অর্থ বলেন। তারপর 'বলা হয়েছে' কথাটি দিয়ে ব্যাকরণের একটি মত উল্লেখ করেন। লাআতাইনাহুম-এর লাম হলো জবাবের লাম, আর ইযান বোঝায় প্রতিদান। তাই অর্থ দাঁড়ায়: যে উপদেশ তাদের দেওয়া হয় তা যদি তারা পালন করত, তবে আমি তাদের দিতাম। এ পাঠে ইযান কোনো নতুন কথা শুরু করে না। ৪:৬৬-এর 'যদি'-কে সে আয়াতের সীমা পেরিয়ে টেনে আনে, আর পুরস্কারকে ওই শর্তের সঙ্গে বেঁধে দেয়।"
+          },
+          {
+            "en": "At-Tabari makes the link explicit by rewriting the passage as one sentence. Had they done what they were exhorted to, it would have been better for them, because We would give them, for doing it, out of obedience to Us and stopping at Our command, a great recompense and reward; and firmer for their resolve and their judgement, and stronger for them in their deeds, because We would guide them to a straight path. In his paraphrase the reward is the reason the deed was better, and the guidance the reason it made them firmer.",
+            "bn": "তাবারী পুরো অংশটিকে একটি বাক্যে সাজিয়ে সম্পর্কটা স্পষ্ট করেন। তাঁর ভাষায়: যা করতে তাদের উপদেশ দেওয়া হয়েছিল তা করলে তাদের জন্য উত্তম হত, কারণ আমার আনুগত্য করা আর আমার আদেশে থেমে যাওয়ার বিনিময়ে আমি তাদের দিতাম বিরাট প্রতিদান ও সওয়াব। আর তাদের সংকল্প ও চিন্তার জন্য তা হত অধিক দৃঢ়তার কারণ, আমলে তাদের বেশি শক্তি জোগাত, কারণ আমি তাদের সরল পথে পরিচালিত করতাম। তাঁর এই ব্যাখ্যায় পুরস্কারই কাজটিকে উত্তম করে, আর হিদায়াতই মানুষকে দৃঢ় করে।"
+          },
+          {
+            "en": "Read that way, the results pair off. Better is answered by the reward, firmer by the guidance. The reward is not a bonus bolted onto obedience; it is what makes obedience good for whoever does it. And firmness is not willpower alone; it rests on being guided. At-Tabari does not state this lesson; the pairing sits in the shape of his sentence.",
+            "bn": "এভাবে পড়লে ফলগুলো জোড়ায় জোড়ায় মিলে যায়। 'উত্তম'-এর জবাব পুরস্কার, 'দৃঢ়'-এর জবাব হিদায়াত। পুরস্কার তাই আনুগত্যের গায়ে জুড়ে দেওয়া কোনো বাড়তি উপহার নয়। আনুগত্য যে পালনকারীর জন্য কল্যাণকর, তার কারণই এই পুরস্কার। দৃঢ়তাও কেবল মনের জোর নয়, তার ভিত্তি হিদায়াত। তাবারী নিজে এ শিক্ষা মুখে বলেননি, জোড়াটা আছে তাঁর বাক্যের গড়নে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Before It Is Measured",
+          "bn": "পরিমাণের আগে উৎসের নাম"
+        },
+        "p": [
+          {
+            "en": "Min ladunna: from Us. Ibn Kathir, in Arabic, glosses it in two words, min 'indina, from Our presence, and the English abridgement of his tafsir keeps it as from Us. Al-Muyassar uses the same 'indina when it restates the promise: We would have given them from Our presence a great reward. The phrase names the giver before it names the gift. Without it the sentence would still stand; it pauses to say where the reward comes from.",
+            "bn": "মিল লাদুন্না: আমার কাছ থেকে। ইবন কাসীর আরবিতে দুই শব্দে এর অর্থ বলেন, মিন ইনদিনা, আমার নিজের কাছ থেকে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও আছে 'আমার কাছ থেকে'। মুয়াসসার প্রতিশ্রুতিটি নিজের ভাষায় বলতে গিয়ে একই ইনদিনা ব্যবহার করে: আমি নিজের কাছ থেকে তাদের মহাপুরস্কার দিতাম। উপহারের আগে শব্দটি দাতার নাম বলে দেয়। এটুকু বাদ দিলেও বাক্য দাঁড়াত, কিন্তু আয়াত থেমে জানিয়ে দেয়, পুরস্কার আসবে কোথা থেকে।"
+          },
+          {
+            "en": "The same words occur a few verses earlier. 4:40 says that Allah does not wrong anyone by an atom's weight, and that if there is a good deed He multiplies it wa-yu'ti min ladunhu ajran 'aziman, and gives from Himself a great reward: the same three words, now in the third person. In 18:65 Musa (AS) and his companion find a servant to whom Allah says We gave mercy min 'indina and taught min ladunna 'ilman, knowledge from Us. In each place the phrase marks a gift that comes from Allah directly.",
+            "bn": "একই শব্দগুলো কয়েক আয়াত আগেও এসেছে। ৪:৪০ বলে, আল্লাহ অণু পরিমাণও যুলম করেন না, কোনো নেকি হলে তিনি তা বাড়িয়ে দেন, ওয়া ইউ'তি মিল লাদুনহু আজরান আযীমা, আর নিজের কাছ থেকে দেন মহাপুরস্কার। একই তিনটি শব্দ, শুধু 'আমার কাছ থেকে'-র জায়গায় 'তাঁর কাছ থেকে'। ১৮:৬৫ আয়াতে মূসা (আঃ) ও তাঁর সঙ্গী এমন এক বান্দার দেখা পান, যাঁর সম্পর্কে আল্লাহ বলেন, আমি তাঁকে মিন ইনদিনা রহমত দিয়েছি, আর মিল লাদুন্না ইলম শিখিয়েছি, অর্থাৎ আমার কাছ থেকে জ্ঞান। প্রতিটি জায়গায় শব্দটি এমন দান বোঝায়, যা সরাসরি আল্লাহর কাছ থেকে আসে।"
+          },
+          {
+            "en": "That detail matters for the people this passage is about. It began in 4:60 with those who sought another judge, and in 4:62 with men who came swearing that they had meant only good. A reward that comes min ladunna cannot be arranged through any court or secured by any oath, and it needs no witness among people. It rests with Allah, who, as 4:63 says, knows what is in their hearts.",
+            "bn": "যাদের নিয়ে এ অংশ, তাদের জন্য এই খুঁটিনাটির গুরুত্ব আছে। অংশটি শুরু হয়েছিল ৪:৬০ আয়াতে, যারা অন্য বিচারকের কাছে যেতে চেয়েছিল তাদের দিয়ে। ৪:৬২ আয়াতে এসেছে সেই লোকদের কথা, যারা কসম খেয়ে বলেছিল, ভালো ছাড়া আর কিছু তারা চায়নি। যে পুরস্কার মিল লাদুন্না আসে, কোনো আদালতে তার ব্যবস্থা হয় না, কোনো কসম খেয়ে তা আদায় করা যায় না, মানুষের মধ্যে কোনো সাক্ষীরও দরকার পড়ে না। তা থাকে আল্লাহর হাতে, যিনি ৪:৬৩ অনুযায়ী তাদের অন্তরের খবর জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "This Life, the Next, or Both",
+          "bn": "দুনিয়া, আখিরাত, নাকি দুটোই"
+        },
+        "p": [
+          {
+            "en": "The commentators fill the words a great reward in different ways. Ibn Kathir names it outright: Paradise. Al-Qurtubi says a reward in the Hereafter. At-Tabari explains ajr as recompense and reward, and leaves its greatness unspecified. Al-Baghawi says only: an ample reward. On these lines the reward is either placed after death or simply described by its size, without a place being named.",
+            "bn": "'মহাপুরস্কার' কথাটির অর্থ তাফসীরকারেরা ভিন্ন ভিন্নভাবে বলেন। ইবন কাসীর সরাসরি নাম বলেন: জান্নাত। কুরতুবী বলেন, আখিরাতের সওয়াব। তাবারী আজর-এর ব্যাখ্যা দেন প্রতিদান ও সওয়াব হিসেবে, আর তার বিশালতার কোনো বিবরণ দেন না। বাগাভী শুধু বলেন: প্রচুর সওয়াব। এসব ব্যাখ্যায় পুরস্কার হয় মৃত্যুর পরে রাখা হয়েছে, নয়তো কেবল পরিমাণ দিয়ে বোঝানো হয়েছে, কোনো স্থানের নাম নেই।"
+          },
+          {
+            "en": "Two others widen it. Al-Muyassar restates the verse: We would have given them from Our presence a great reward in this world and the Hereafter. As-Sa'di says it comes in the near and in the deferred, falls to the spirit, the heart and the body, and includes a bliss that does not end. So the difference is real. Ibn Kathir and al-Qurtubi place the reward in the next life; al-Muyassar and as-Sa'di extend it to this life as well. Both readings are left standing here.",
+            "bn": "অন্য দুজন একে আরও বিস্তৃত করেন। মুয়াসসার আয়াতটি নিজের ভাষায় বলে: আমি নিজের কাছ থেকে তাদের দুনিয়া ও আখিরাতে মহাপুরস্কার দিতাম। সা'দী বলেন, এ পুরস্কার আসে এখনো, পরেও। তা পৌঁছায় রূহে, অন্তরে ও শরীরে, আর তার মধ্যে আছে চিরস্থায়ী নিয়ামত। তাহলে পার্থক্যটা সত্যিই আছে। ইবন কাসীর ও কুরতুবী পুরস্কারকে রাখেন পরকালে, মুয়াসসার ও সা'দী তাকে এ জীবন পর্যন্ত টেনে আনেন। দুটি পাঠই এখানে পাশাপাশি রইল।"
+          },
+          {
+            "en": "One detail in the abridged English Ibn Kathir is worth noticing. It sets Paradise against the great reward of 4:67, and then places the words in this life and the Hereafter after the guidance of 4:68. In that layout the present life is served by the guidance and the next by the reward. This is a reading of his arrangement, not a claim he states. It only shows that a commentator who keeps the reward for later still gives this life a share in what follows.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে একটি খুঁটিনাটি লক্ষ করার মতো। সেখানে ৪:৬৭-এর মহাপুরস্কারের পাশে লেখা জান্নাত। আর 'দুনিয়া ও আখিরাতে' কথাটি বসেছে ৪:৬৮-এর হিদায়াতের পরে। এই বিন্যাসে বর্তমান জীবনের অংশ হিদায়াত, আর পরের জীবনের অংশ পুরস্কার। এটা তাঁর বিন্যাস থেকে করা একটা পাঠ, তাঁর নিজের মুখের দাবি নয়। শুধু দেখা যায়, যে তাফসীরকার পুরস্কারকে পরকালের জন্য রাখেন, তিনিও পরের আয়াতের দানে এ জীবনকে একটা ভাগ দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beyond What an Eye Has Seen",
+          "bn": "চোখ যা দেখেনি, তারও ওপারে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes his short note with a phrase about that lasting bliss: what no eye has seen, no ear has heard, and has never occurred to a human heart. He gives it without attribution, as part of his own description. Readers will recognise the wording from a narration in al-Bukhari's Sahih. Neither as-Sa'di nor any other tafsir fetched for this verse attaches that narration to 4:67, so it is given below as a general narration, not as an explanation of this verse.",
+            "bn": "সা'দী তাঁর ছোট ব্যাখ্যাটি শেষ করেন ওই চিরস্থায়ী নিয়ামত সম্পর্কে একটি বাক্যে: যা কোনো চোখ দেখেনি, কোনো কান শোনেনি, কোনো মানুষের অন্তরে যার কল্পনাও আসেনি। কোনো সূত্র উল্লেখ না করে তিনি কথাটি নিজের বর্ণনার অংশ হিসেবেই বলেন। শব্দগুলো পাঠকের চেনা লাগবে, কারণ সহীহ বুখারীর একটি বর্ণনায় এগুলো আছে। তবে সা'দী বা এ আয়াতের জন্য আনা অন্য কোনো তাফসীর সেই বর্ণনাকে ৪:৬৭-এর সঙ্গে যুক্ত করেনি। তাই নিচে তা আসছে একটি সাধারণ বর্ণনা হিসেবে, এ আয়াতের ব্যাখ্যা হিসেবে নয়।"
+          },
+          {
+            "en": "Al-Bukhari (3244) records from Abu Hurayra (RA) that the Messenger of Allah ﷺ said: \"Allah said, 'I have prepared for My pious slaves things which have never been seen by an eye, or heard by an ear, or imagined by a human being.' If you wish, you can recite this verse from the Holy Qur'an: 'No soul knows what is kept hidden for them, of joy as a reward for what they used to do.'\" The verse recited is 32:17. The narration is in al-Bukhari's Sahih.",
+            "bn": "বুখারী (৩২৪৪) আবূ হুরাইরা (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রসূল ﷺ বলেছেন: \"আল্লাহ বলেছেন, 'আমি আমার নেক বান্দাদের জন্য এমন জিনিস প্রস্তুত করে রেখেছি, যা কোনো চোখ দেখেনি, কোনো কান শোনেনি, কোনো মানুষের অন্তরে যার কল্পনাও আসেনি।' তোমরা চাইলে কুরআনের এ আয়াত পড়ো: 'কেউ জানে না, তাদের কাজের প্রতিদান হিসেবে তাদের জন্য কী চোখ জুড়ানো জিনিস লুকিয়ে রাখা হয়েছে।'\" যে আয়াতটি পড়তে বলা হয়েছে, তা ৩২:১৭। বর্ণনাটি সহীহ বুখারীতে আছে।"
+          },
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to 4:67 itself. Still, the narration and 32:17 share something with it. 32:17 calls what is hidden a reward for what they used to do; 4:67 promises its reward to those who do what they are counselled with. In both, the gift exceeds anything the doer could picture, and in both it is tied to a deed. The size is left to Allah; the deed is left to us.",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীর ৪:৬৭-এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। তবু ওই বর্ণনা আর ৩২:১৭-এর সঙ্গে এ আয়াতের একটা মিল আছে। ৩২:১৭ লুকিয়ে রাখা দানকে বলে তাদের কাজের প্রতিদান। ৪:৬৭ পুরস্কারের প্রতিশ্রুতি দেয় তাদের, যারা উপদেশ অনুযায়ী কাজ করে। দুই জায়গাতেই দান ছাড়িয়ে যায় কর্তার সব কল্পনা, আর দুই জায়গাতেই তা বাঁধা কোনো কাজের সঙ্গে। পরিমাণের ভার আল্লাহর, কাজের ভার আমাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hypocrites, or Every Reader?",
+          "bn": "মুনাফিক, নাকি প্রত্যেক পাঠক?"
+        },
+        "p": [
+          {
+            "en": "Who are them? Al-Muyassar, which restates 4:66 to 4:68 together, names them: these hypocrites who went to the taghut for judgement. Ma'arif al-Qur'an allows two readings, these hypocrites, or people at large, disbelievers or believers. The abridged English Ibn Kathir opens the passage by speaking of the people and of most of them, without narrowing it to one group. The verse itself says only them, and none of the three is settled here.",
+            "bn": "'তাদের' বলতে কারা? মুয়াসসার ৪:৬৬ থেকে ৪:৬৮ একসঙ্গে ব্যাখ্যা করে, আর নাম ধরে বলে: সেই মুনাফিকরা, যারা বিচারের জন্য তাগূতের কাছে গিয়েছিল। মাআরিফুল কুরআন দুটি পাঠই খোলা রাখে: হয় এই মুনাফিকরা, নয়তো সাধারণ মানুষ, কাফির হোক বা মু'মিন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ অংশটি শুরু করে 'মানুষ' আর 'তাদের বেশির ভাগ' বলে, কোনো একটি দলে সীমাবদ্ধ না করে। আয়াত নিজে শুধু 'তাদের' বলে, আর এখানে তিনটি মতের কোনোটিকেই চূড়ান্ত বলা হচ্ছে না।"
+          },
+          {
+            "en": "Ma'arif also sets the passage against an occasion: the dispute from earlier in the surah, a taunt said to have been aimed at the Muslims afterwards, and what Companions said when 4:66 came down. It gives no source for the account, and the account bears on 4:66 rather than on this verse. It is mentioned here, not retold. What this verse adds to that scene, on any of the three readings, is the size and source of what was on offer.",
+            "bn": "মাআরিফুল কুরআন অংশটির পেছনে একটি ঘটনার কথাও বলে: সূরার আগের দিকের সেই বিবাদ, এরপর মুসলিমদের প্রতি ছোড়া হয়েছিল বলে বর্ণিত একটি খোঁটা, আর ৪:৬৬ নাযিল হলে সাহাবীদের কিছু কথা। ঘটনাটির কোনো সূত্র সেখানে দেওয়া হয়নি, আর তার সম্পর্ক এ আয়াতের চেয়ে ৪:৬৬-এর সঙ্গে বেশি। তাই এখানে কেবল উল্লেখ করা হলো, পুনরায় বলা হলো না। তিনটি পাঠের যেটিই ধরা হোক, এ আয়াত ওই দৃশ্যে যোগ করে একটাই কথা: কী দেওয়ার প্রস্তাব ছিল, তা কত বড় আর কার কাছ থেকে।"
+          },
+          {
+            "en": "Where al-Muyassar's reading is followed and the pronoun points to the hypocrites it names, the verse describes a stance: turning to another judge and leaving undone what one is counselled to do. It is not a list of people. It licenses no one to call any living Muslim or any community a hypocrite. On that reading, it is striking that even those who had turned away are told what would have been theirs had they done what they were counselled with.",
+            "bn": "মুয়াসসারের পাঠ ধরে যদি সর্বনামটি সেখানে উল্লিখিত মুনাফিকদের বোঝায়, তবু আয়াত বর্ণনা করছে একটা অবস্থান: অন্য বিচারকের কাছে যাওয়া, আর যে উপদেশ দেওয়া হয়েছে তা না করা। এটা মানুষের নামের কোনো তালিকা নয়। জীবিত কোনো মুসলিম বা কোনো সম্প্রদায়কে মুনাফিক বলার অনুমতি এ আয়াত কাউকে দেয় না। ওই পাঠে বরং লক্ষণীয় হলো, যারা মুখ ফিরিয়েছিল, তাদেরও জানিয়ে দেওয়া হচ্ছে, উপদেশ মেনে চললে কী তাদের প্রাপ্য হত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Paid for What Was Asked",
+          "bn": "যা চাওয়া হয়েছে, তারই প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "The condition deserves to be kept exact. The reward does not hang on the heavy commands that 4:66 imagines and that were never written. It hangs on the second clause: had they done what they were being counselled with. At-Tabari names that as obedience to Us and stopping at Our command; the English Ibn Kathir as doing what they are commanded and refraining from what they are forbidden. The great reward is promised for ordinary obedience, not for heroics that exist only in the imagination.",
+            "bn": "শর্তটি ঠিক যেমন, তেমনই ধরে রাখা দরকার। পুরস্কার ঝুলে নেই সেই ভারী হুকুমগুলোর উপর, যেগুলো ৪:৬৬ কল্পনা করেছে আর যা কখনো লেখা হয়নি। পুরস্কার বাঁধা দ্বিতীয় অংশের সঙ্গে: যে উপদেশ তাদের দেওয়া হচ্ছিল, তা যদি তারা পালন করত। তাবারীর ভাষায় তা হলো আমার আনুগত্য আর আমার আদেশে থেমে যাওয়া। ইংরেজি ইবন কাসীরে, যা আদেশ করা হয়েছে তা করা আর যা নিষেধ করা হয়েছে তা থেকে বিরত থাকা। অর্থাৎ মহাপুরস্কারের প্রতিশ্রুতি সাধারণ আনুগত্যের জন্য, কল্পনার বীরত্বের জন্য নয়।"
+          },
+          {
+            "en": "That guards against a familiar self-deception. It is easy to feel devout while picturing the sacrifice one would make if only it were asked, and the picture can quietly take the place of the prayer, the debt or the reconciliation that is asked today. The verse leaves no room for that exchange. The article on 4:66 treats the counsel itself; here the point is only that the reward is fastened to what was actually said.",
+            "bn": "এতে একটা পরিচিত আত্মপ্রবঞ্চনা থেকে রক্ষা মেলে। চাওয়া হলে কত বড় ত্যাগ করতাম, সে কথা ভেবে নিজেকে ধার্মিক মনে করা সহজ। আর সেই কল্পনা চুপিচুপি দখল করে নিতে পারে আজকের নামাজ, আজকের ঋণ শোধ, কিংবা আজকের মীমাংসার জায়গা, যা সত্যিই চাওয়া হয়েছে। আয়াত এই বদলের কোনো সুযোগ রাখে না। উপদেশটি নিয়ে আলোচনা আছে ৪:৬৬-এর প্রবন্ধে। এখানে কথা শুধু এটুকু: পুরস্কার বাঁধা আছে যা সত্যিই বলা হয়েছে, তার সঙ্গে।"
+          },
+          {
+            "en": "One more word holds a tension worth keeping. Ajr, which at-Tabari glosses as recompense and reward, names something given in return for a deed. Yet this one is given min ladunna, from Allah's own presence, and 4:70, two verses on, calls what is promised to the obedient a bounty from Allah. The return and the bounty sit side by side in the passage. 4:70 has its own article.",
+            "bn": "আরেকটি শব্দে একটা টান আছে, যা ধরে রাখার মতো। আজর, যার ব্যাখ্যা তাবারী দেন প্রতিদান ও সওয়াব হিসেবে, এমন কিছুর নাম যা কোনো কাজের বিনিময়ে দেওয়া হয়। অথচ এ আজর আসে মিল লাদুন্না, আল্লাহর নিজের কাছ থেকে। আর দুই আয়াত পরে ৪:৭০ আনুগত্যকারীদের প্রতিশ্রুত দানকে বলে আল্লাহর অনুগ্রহ। বিনিময় আর অনুগ্রহ এ অংশে পাশাপাশি বসে আছে। ৪:৭০-এর আলোচনা তার নিজের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking From His Presence",
+          "bn": "তাঁর কাছ থেকে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "The phrase min ladun also appears in prayers the Qur'an records, now turned to the second person: from You. In 3:8 the prayer runs: our Lord, do not let our hearts swerve after You have guided us, and grant us from Yourself, min ladunka, mercy; indeed You are the Bestower. In 18:10 the young men who took refuge in the cave say: our Lord, give us from Yourself mercy, and prepare for us right guidance in our affair. What Allah says He would give min ladunna, believers ask for min ladunka.",
+            "bn": "মিন লাদুন কথাটি কুরআনে বর্ণিত কয়েকটি দু'আতেও এসেছে, এবার আল্লাহকে সম্বোধন করে: তোমার কাছ থেকে। ৩:৮ আয়াতের দু'আ: হে আমাদের রব, হিদায়াত দেওয়ার পর আমাদের অন্তরকে বাঁকা করে দিও না, আর তোমার কাছ থেকে, মিল লাদুনকা, আমাদের রহমত দাও, নিশ্চয় তুমিই মহাদাতা। ১৮:১০ আয়াতে গুহায় আশ্রয় নেওয়া যুবকেরা বলে: হে আমাদের রব, তোমার কাছ থেকে আমাদের রহমত দাও, আর আমাদের কাজ সঠিকভাবে সম্পন্ন করার ব্যবস্থা করে দাও। আল্লাহ যা মিল লাদুন্না দেওয়ার কথা বলেন, মু'মিনেরা তা-ই চায় মিল লাদুনকা।"
+          },
+          {
+            "en": "Both prayers also hold mercy and guidance together, as 4:67 and 4:68 hold reward and the straight path together. A reader can borrow them as they stand. Then the verse suggests what follows the prayer: take up the counsel already given, one plain duty at a time, and leave the reward where the verse places it, with the One who gives from His own presence and needs no one to notice first.",
+            "bn": "দুটো দু'আতেই রহমত আর হিদায়াত একসঙ্গে আছে, যেমন ৪:৬৭ ও ৪:৬৮ একসঙ্গে রাখে পুরস্কার আর সরল পথ। পাঠক দু'আ দুটি যেমন আছে তেমনই নিতে পারেন। আর দু'আর পর কী করতে হবে, আয়াতই তার ইঙ্গিত দেয়: যে উপদেশ আগেই পেয়েছেন, একটা একটা সাদামাটা দায়িত্ব ধরে তা পালন করুন। পুরস্কার রেখে দিন সেখানে, যেখানে আয়াত তা রেখেছে: তাঁর হাতে, যিনি নিজের কাছ থেকে দেন, আর দেওয়ার আগে কারও নজরে পড়ার অপেক্ষা যাঁর নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "4:69-70": {
     "sections": [
       {
