@@ -6083,6 +6083,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:130": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question That Means No One",
+          "bn": "যে প্রশ্নের উত্তর: কেউ না"
+        },
+        "p": [
+          {
+            "en": "Wa-man yarghabu 'an millati Ibrahima: and who would turn away from the millah of Ibrahim? The verse follows straight on from the prayer of 2:127 to 2:129, where Ibrahim (AS) and Isma'il (AS) ask to be made Muslims and ask for a messenger for their descendants. Then the Qur'an speaks about him from outside, in eighteen Arabic words, and asks who could leave such a way. His own answer when told to submit comes next, in 2:131.",
+            "bn": "ওয়া মান ইয়ারগাবু আন মিল্লাতি ইবরাহীম: আর ইবরাহীমের মিল্লাত থেকে কে মুখ ফেরাবে? ২:১২৭ থেকে ২:১২৯ পর্যন্ত চলেছে দোয়া। সেখানে ইবরাহীম (আঃ) ও ইসমাঈল (আঃ) চেয়েছেন, তাঁদের যেন মুসলিম বানানো হয়, আর বংশধরদের জন্য যেন একজন রাসূল পাঠানো হয়। দোয়া শেষ হতেই কুরআন বাইরে থেকে তাঁর কথা বলে, আঠারোটি আরবি শব্দে, আর প্রশ্ন তোলে: এমন পথ ছাড়তে পারে কে? আত্মসমর্পণের আদেশ পেয়ে তিনি নিজে কী বলেছিলেন, তা আসে পরের আয়াত ২:১৩১-এ।"
+          },
+          {
+            "en": "The question is not asking for information. Al-Qurtubi, citing an-Nahhas, calls it a reproach and a rebuke in which the sense of negation has settled: in effect, no one turns away. Al-Baghawi says the same in his own words: its wording is a question, its meaning reproach and rebuke. The Muyassar turns it straight into a statement: no one turns from the religion of Ibrahim, which is Islam, except a foolish, ignorant person.",
+            "bn": "প্রশ্নটা কিছু জানতে চাওয়ার জন্য নয়। কুরতুবী নাহহাসের বরাতে বলেন, এটি ভর্ৎসনা ও তিরস্কার, যার ভেতরে না-বোধক অর্থ বসে গেছে। মানে দাঁড়ায়, কেউই মুখ ফেরায় না। বাগাভীও নিজের ভাষায় একই কথা বলেন: শব্দে এটি প্রশ্ন, অর্থে ভর্ৎসনা ও তিরস্কার। মুয়াসসার প্রশ্নটাকে সরাসরি বিবৃতিতে বদলে দেয়: ইবরাহীমের দ্বীন, অর্থাৎ ইসলাম, থেকে মুখ ফেরায় না কেউ, শুধু নির্বোধ ও অজ্ঞ লোক ছাড়া।"
+          },
+          {
+            "en": "The verb raghiba changes direction with its preposition. Al-Baghawi notes that raghiba fi a thing means to want it, and raghiba 'an it means to leave it. At-Tabari explains the clause as: which of the people would hold the millah of Ibrahim cheap and abandon it, preferring something else? Al-Qurtubi adds that the millah is the religion and the law, and that whoever turns from it holds it cheap and keeps himself far from it.",
+            "bn": "রাগিবা ক্রিয়ার দিক বদলে যায় সঙ্গের অব্যয়ের সঙ্গে। বাগাভী বলেন, রাগিবা ফী মানে কোনো কিছু চাওয়া, আর রাগিবা আন মানে তা ছেড়ে দেওয়া। তাবারীর ব্যাখ্যায় বাক্যটির অর্থ: মানুষের মধ্যে কে ইবরাহীমের মিল্লাতকে তুচ্ছ ভেবে ছেড়ে দেবে, অন্য কিছুকে বেশি পছন্দ করে? কুরতুবী যোগ করেন, মিল্লাত মানে দ্বীন ও শরীয়ত। যে তা থেকে মুখ ফেরায়, সে একে কম দামি মনে করে এবং নিজেকে এর থেকে দূরে সরিয়ে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Rebuke First Met",
+          "bn": "তিরস্কার প্রথম কাদের উদ্দেশে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says Allah meant the Jews and Christians, for choosing Judaism and Christianity over Islam, since Ibrahim's millah is the upright, submitting way; he cites 3:67, Ibrahim was neither a Jew nor a Christian. He gives it from Qatadah and from ar-Rabi': they turned from his millah and took up a path that was not from Allah. Al-Qurtubi also relays Qatadah naming both. Ibn Kathir reports from Abu l-'Aliyah and Qatadah that the verse came down about the Jews, and supports it with 3:67 to 3:68.",
+            "bn": "তাবারী বলেন, আল্লাহ এখানে বুঝিয়েছেন ইহুদি ও খ্রিস্টানদের, কারণ তারা ইসলামের বদলে ইহুদি ধর্ম ও খ্রিস্টধর্ম বেছে নিয়েছিল। আর ইবরাহীমের মিল্লাত হলো একনিষ্ঠ, আত্মসমর্পিত পথ। প্রমাণ হিসেবে তিনি আনেন ৩:৬৭: ইবরাহীম ইহুদিও ছিলেন না, খ্রিস্টানও না। কাতাদা ও রবী' থেকে তিনি একই কথা বর্ণনা করেন: তারা তাঁর মিল্লাত ছেড়ে এমন এক পথ ধরেছিল যা আল্লাহর কাছ থেকে আসেনি। কুরতুবীও কাতাদার বরাতে দুই দলের নামই আনেন। ইবন কাসীর আবুল আলিয়া ও কাতাদা থেকে বর্ণনা করেন যে আয়াতটি নাযিল হয়েছে ইহুদিদের ব্যাপারে, আর সমর্থনে আনেন ৩:৬৭ ও ৩:৬৮।"
+          },
+          {
+            "en": "Ibn Kathir's own opening is wider: Allah is answering the disbelievers in the shirk they invented against the millah of Ibrahim, who gave his Lord pure tawhid, disowned every object of worship besides Him, and parted from his people, even his father; he cites 6:78 to 6:79, 43:26 to 43:27, 9:114 and 16:120 to 16:122. Ma'arif al-Qur'an notes that the idol-worshippers of Arabia were his descendants, held him in esteem and claimed to follow him.",
+            "bn": "ইবন কাসীরের নিজের ভূমিকা আরও বিস্তৃত: আল্লাহ এখানে কাফিরদের জবাব দিচ্ছেন, যারা শিরক বানিয়ে ইবরাহীমের মিল্লাতের বিরোধিতা করেছে। অথচ ইবরাহীম রবের তাওহীদকে খাঁটি রেখেছিলেন, আল্লাহ ছাড়া প্রতিটি উপাস্য থেকে নিজেকে মুক্ত ঘোষণা করেছিলেন, নিজের কওম থেকে আলাদা হয়েছিলেন, এমনকি পিতা থেকেও। এখানে তিনি আনেন ৬:৭৮ ও ৬:৭৯, ৪৩:২৬ ও ৪৩:২৭, ৯:১১৪ এবং ১৬:১২০ থেকে ১৬:১২২। মাআরিফুল কুরআন মনে করিয়ে দেয়, আরবের মূর্তিপূজারিরা ছিল তাঁরই বংশধর। তারা তাঁকে সম্মান করত, তাঁর অনুসারী বলেও দাবি করত।"
+          },
+          {
+            "en": "Al-Baghawi alone gives an occasion: 'Abdullah ibn Salam (RA) invited his two nephews, Salamah and Muhajir, to Islam; one accepted and one refused. He names no chain and no other fetched commentary carries it, so it stays his report. The verse describes those who turned away in its own setting. It licenses no contempt or harm against any Jew, Christian or anyone else living today; its question is put to every reader about himself.",
+            "bn": "শুধু বাগাভী একটি প্রেক্ষাপট আনেন: আবদুল্লাহ ইবন সালাম (রাঃ) তাঁর দুই ভাতিজা সালামা ও মুহাজিরকে ইসলামের দাওয়াত দিয়েছিলেন। একজন গ্রহণ করেছিল, অন্যজন অস্বীকার। তিনি কোনো সনদ উল্লেখ করেননি, আর অন্য কোনো তাফসীরেও এটি নেই। তাই এখানে এটি কেবল তাঁর বর্ণনা হিসেবেই রইল। আয়াতটি নিজের প্রেক্ষাপটে যারা মুখ ফিরিয়েছিল, তাদের কথা বলে। আজকের কোনো ইহুদি, খ্রিস্টান বা অন্য কারও প্রতি অবজ্ঞা বা ক্ষতির কোনো অনুমতি এতে নেই। এর প্রশ্নটা বরং প্রত্যেক পাঠকের সামনে, তার নিজের ব্যাপারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Folly That Lands on the Self",
+          "bn": "বোকামির দায় নিজের ঘাড়ে"
+        },
+        "p": [
+          {
+            "en": "Illa man safiha nafsahu: except one who has made a fool of himself. At-Tabari takes safah as ignorance: only a fool turns from the upright millah, ignorant of where his own share lies, of what will help or harm him at his return. From Ibn Zayd he gives a shorter version: except one who has missed his share. Az-Zajjaj, in al-Qurtubi, says he was ignorant of his own affair and did not reflect on it.",
+            "bn": "ইল্লা মান সাফিহা নাফসাহু: যে নিজেকে বোকা বানিয়েছে, সে ছাড়া। তাবারীর কাছে সাফাহ মানে অজ্ঞতা। তাই বাক্যের অর্থ: একনিষ্ঠ মিল্লাত থেকে মুখ ফেরায় কেবল নির্বোধ। সে জানে না, ফিরে যাওয়ার দিনে কোনটা তার উপকার করবে আর কোনটা ক্ষতি, তার নিজের ভাগটা আসলে কোথায়। ইবন যায়দ থেকে তিনি আনেন আরও ছোট একটি কথা: যে নিজের ভাগ হারিয়েছে, সে ছাড়া। কুরতুবীর বর্ণনায় যাজ্জাজ বলেন, সে নিজের ব্যাপারেই অজ্ঞ রইল, তা নিয়ে ভাবেনি।"
+          },
+          {
+            "en": "Al-Baghawi gathers others. Ibn 'Abbas (RA): he lost himself. Al-Kalbi: he went astray of his own accord. Abu 'Ubaydah, also in al-Qurtubi: he destroyed himself. Ibn Kaysan and az-Zajjaj: he was ignorant of himself, for safahah is ignorance and weak judgment, and every fool is ignorant. Ibn Kathir reads it as: he wronged himself by his folly and poor management, leaving truth for misguidance, and asks what folly or wrong could be greater, citing 31:13, that shirk is a great wrong.",
+            "bn": "বাগাভী আরও কয়েকটি মত একসঙ্গে আনেন। ইবন আব্বাস (রাঃ): সে নিজেকে হারিয়েছে। কালবী: সে নিজের দোষেই পথ হারিয়েছে। আবু উবায়দা, যাঁর কথা কুরতুবীতেও আছে: সে নিজেকে ধ্বংস করেছে। ইবন কায়সান ও যাজ্জাজ: সে নিজের সম্পর্কে অজ্ঞ রইল, কারণ সাফাহাত মানে অজ্ঞতা আর বিচারবুদ্ধির দুর্বলতা, আর প্রত্যেক নির্বোধই অজ্ঞ। ইবন কাসীরের পাঠে অর্থ হলো: বোকামি আর ভুল বিবেচনায় সে নিজের উপর জুলুম করেছে, সত্য ছেড়ে গোমরাহি ধরেছে। তারপর তিনি প্রশ্ন করেন, এর চেয়ে বড় বোকামি বা বড় জুলুম আর কী? সঙ্গে আনেন ৩১:১৩: শিরক অবশ্যই বড় জুলুম।"
+          },
+          {
+            "en": "As-Sa'di puts it as a bargain: he was ignorant of his self, demeaned it, was content to give it the lowest, and sold it in a cheated sale, after knowing Ibrahim's merit. Ma'arif al-Qur'an offers three English renderings: such a man is stupid in himself; he has besotted himself; he is ignorant of his own self. The glosses stress different things, ignorance, loss, ruin or wrong, yet all of them land on the self of whoever turns away.",
+            "bn": "সা'দী কথাটা বলেন লেনদেনের ভাষায়: ইবরাহীমের মর্যাদা জানার পরও সে নিজের সত্তা সম্পর্কে অজ্ঞ রইল, তাকে হীন করল, নিচু জিনিসেই তার জন্য সন্তুষ্ট হলো, আর ঠকে যাওয়ার সওদায় তাকে বেচে দিল। মাআরিফুল কুরআন ইংরেজিতে কথাটার তিনটি অনুবাদ দেয়: লোকটা নিজের ভেতরেই নির্বোধ; সে নিজেকে বুদ্ধিহীন করে ফেলেছে; সে নিজের সত্তা সম্পর্কে অজ্ঞ। ব্যাখ্যাগুলোর জোর ভিন্ন জায়গায়: কোথাও অজ্ঞতা, কোথাও হারানো, কোথাও ধ্বংস, কোথাও জুলুম। তবু প্রতিটি ব্যাখ্যাই গিয়ে থামে মুখ ফেরানো লোকটির নিজের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Nafsahu Is Accusative",
+          "bn": "নাফসাহু কেন যবরে"
+        },
+        "p": [
+          {
+            "en": "Safiha is normally a verb that takes no object, so the grammarians asked why nafsahu stands in the accusative. At-Tabari answers that folly belongs first to the self; once the verb was moved onto man, whoever, nafs was added to show where the folly lies, as in huwa awsa'ukum daran, he is the widest of you in house, where the width is the house's. Some Basran grammarians, he reports, treat it as an intransitive verb extended to nafsahu and ra'yahu.",
+            "bn": "সাফিহা সাধারণত কর্মহীন ক্রিয়া। তাই ব্যাকরণবিদেরা প্রশ্ন তুলেছেন, নাফসাহু তবে যবরে কেন? তাবারীর উত্তর: বোকামি মূলত নফসের। ক্রিয়াটি যখন মান, অর্থাৎ যে লোক, তার দিকে সরে গেল, তখন বোকামি কোথায় তা স্পষ্ট করতে নফস শব্দটি যোগ হলো। যেমন বলা হয়, হুওয়া আওসাউকুম দারান: ঘরের দিক থেকে সে তোমাদের মধ্যে সবচেয়ে প্রশস্ত। এখানে প্রশস্ততা ঘরের। তিনি বসরার কিছু ব্যাকরণবিদের মতও আনেন: তাদের মতে এটি কর্মহীন ক্রিয়াই, তবে নাফসাহু, রা'ইয়াহু জাতীয় শব্দ পর্যন্ত তাকে প্রসারিত করা হয়েছে।"
+          },
+          {
+            "en": "Al-Farra' calls it a specifier, tamyiz; al-Baghawi spells out his view: the original was safihat nafsuhu, his self was foolish, and when the verb was given to its owner the self came out as the specifier, like diqtu bihi dhar'an, which stands for daqa dhar'i bihi. Al-Akhfash, in al-Kisa'i's report in al-Qurtubi and again in al-Baghawi, reads safiha fi nafsihi, foolish in himself, with the fi dropped.",
+            "bn": "ফাররার মতে এটি তামইয, অর্থাৎ ব্যাখ্যাকারী শব্দ। বাগাভী তাঁর মত খুলে বলেন: মূলে ছিল সাফিহাত নাফসুহু, তার নফস বোকা হয়েছে। ক্রিয়াটি যখন নফসের মালিকের দিকে গেল, তখন বোকামির জায়গা জানাতে নফস বেরিয়ে এল ব্যাখ্যাকারী হিসেবে। যেমন দিকতু বিহি যারআন, যার মূল দাকা যারঈ বিহি। কুরতুবীতে কিসাঈর বর্ণনায়, আবার বাগাভীতেও, আখফাশের পাঠ: সাফিহা ফী নাফসিহি, নিজের ভেতরে সে বোকা। মাঝের ফী বাদ পড়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Carried in One's Own Body",
+          "bn": "নিজের শরীরেই বহন করা নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "One reading turns the phrase inward. Al-Qurtubi relays Ibn Bahr: he was ignorant of his own self and of the signs in it pointing to a Maker like whom there is nothing, by which he would know Allah's oneness and power. Al-Qurtubi says this is az-Zajjaj's meaning too: let a man think of the hands he grips with, the feet he walks on, the eye, the ear, the tongue.",
+            "bn": "একটি ব্যাখ্যা কথাটিকে ভেতরের দিকে ঘুরিয়ে দেয়। কুরতুবী ইবন বাহরের মত আনেন: লোকটি নিজের সত্তা সম্পর্কে অজ্ঞ রইল। তার ভেতরে যে নিদর্শনগুলো আছে, সেগুলো দেখিয়ে দেয় যে তার একজন স্রষ্টা আছেন, যাঁর মতো কিছুই নেই। সেগুলো দেখলে সে আল্লাহর একত্ব ও ক্ষমতা চিনতে পারত। কুরতুবী বলেন, যাজ্জাজের কথার মর্মও এটাই: মানুষ ভেবে দেখুক তার হাত, যা দিয়ে সে ধরে; তার পা, যার উপর সে হাঁটে; তার চোখ, কান আর জিহ্বা।"
+          },
+          {
+            "en": "He goes on: molars that grow just when the child no longer needs to nurse and needs to grind food; the stomach; the liver; the veins carrying nourishment to the limbs. From these a man infers a Creator who is able, knowing and wise. Al-Qurtubi links this to 51:21, and in yourselves, then will you not see? He says al-Khattabi pointed to it. On this reading, the man who turns from tawhid has overlooked the plainest evidence he owns.",
+            "bn": "তিনি আরও বলেন: মাড়ির দাঁত গজায় ঠিক তখন, যখন শিশুর আর দুধের দরকার নেই, বরং খাবার পিষে খাওয়ার দরকার। তারপর পাকস্থলী, কলিজা, আর শিরা-উপশিরা যা পুষ্টিকে হাত-পায়ে পৌঁছে দেয়। এসব থেকে মানুষ বুঝে নেয় যে তার একজন স্রষ্টা আছেন, যিনি ক্ষমতাবান, সর্বজ্ঞ ও প্রজ্ঞাময়। কুরতুবী একে জুড়ে দেন ৫১:২১-এর সঙ্গে: আর তোমাদের নিজেদের মধ্যেও; তবু কি তোমরা দেখবে না? তিনি জানান, খাত্তাবী এদিকে ইঙ্গিত করেছেন। এ পাঠে, তাওহীদ থেকে যে মুখ ফেরায়, সে নিজের কাছে থাকা সবচেয়ে স্পষ্ট প্রমাণটাই এড়িয়ে গেছে।"
+          },
+          {
+            "en": "Al-Baghawi argues in the same direction: whoever worships other than Allah has been ignorant of his self, since he did not know that Allah created it. He then adds a saying introduced only as it has come, and a report about Dawud (AS), both on knowing oneself; he names no source for either, and neither is offered here as a word of the Prophet ﷺ. Ma'arif al-Qur'an calls this the religion of nature, which no one denies while his nature remains intact.",
+            "bn": "বাগাভীর যুক্তিও একই দিকে: আল্লাহ ছাড়া অন্য কিছুর ইবাদত যে করে, সে নিজের সত্তা সম্পর্কে অজ্ঞ, কারণ সে জানেনি যে আল্লাহই তাকে সৃষ্টি করেছেন। এরপর তিনি একটি উক্তি আনেন শুধু এ কথা বলে যে, এমন এসেছে। আরেকটি আনেন দাউদ (আঃ) সম্পর্কে। দুটোই নিজেকে চেনা নিয়ে, তবে কোনোটির উৎস তিনি জানাননি। তাই এখানে কোনোটিকেই নবী ﷺ-এর কথা হিসেবে পেশ করা হচ্ছে না। মাআরিফুল কুরআন একে বলে ফিতরাতের দ্বীন। যতক্ষণ মানুষের ফিতরাত অটুট থাকে, ততক্ষণ কেউ একে অস্বীকার করতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Picked Out as the Purest",
+          "bn": "সবচেয়ে খাঁটি বলে বাছাই"
+        },
+        "p": [
+          {
+            "en": "Wa-laqadi stafaynahu fi d-dunya: and We certainly chose him in this world. At-Tabari and al-Qurtubi both trace istafa to safwah, the pure, choice part of a thing; the pattern's ta became the heavier ta' because of the sad beside it. At-Tabari says Allah chose him for His khullah, His close friendship, and made him in this world an imam for those after him. Al-Qurtubi says He chose him for the message and made him clean of impurities.",
+            "bn": "ওয়া লাকাদিসতাফাইনাহু ফিদ দুনইয়া: আর দুনিয়ায় আমি অবশ্যই তাঁকে বেছে নিয়েছি। তাবারী ও কুরতুবী দুজনেই ইসতিফা শব্দটিকে নিয়ে যান সাফওয়া পর্যন্ত, যার মানে কোনো কিছুর খাঁটি ও বাছাই অংশ। সোয়াদের কাছাকাছি থাকায় এর তা বদলে তোয়া হয়েছে। তাবারী বলেন, আল্লাহ তাঁকে বেছে নিয়েছেন নিজের খুল্লাহ, অর্থাৎ অন্তরঙ্গ বন্ধুত্বের জন্য, আর দুনিয়ায় তাঁকে পরবর্তীদের ইমাম বানিয়েছেন। কুরতুবী বলেন, তাঁকে বেছে নেওয়া হয়েছে রিসালাতের জন্য, আর সব মলিনতা থেকে পবিত্র করা হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di says Allah chose him and granted him success in the deeds by which he became one of the chosen and the best. The Muyassar: We chose him in this world as a prophet and messenger. Ibn Kathir describes him as chosen for guidance and right conduct from his youth until Allah took him as His khalil. Ma'arif al-Qur'an points to his honour in this world: he accepted the fire rather than give up worshipping the One God, and the Lord of the worlds turned it into a garden for him.",
+            "bn": "সা'দী বলেন, আল্লাহ তাঁকে বেছে নিয়েছেন এবং সেই সব আমলের তাওফীক দিয়েছেন, যেগুলোর মাধ্যমে তিনি বাছাই করা শ্রেষ্ঠদের একজন হয়েছেন। মুয়াসসার: দুনিয়ায় আমি তাঁকে নবী ও রাসূল হিসেবে বেছে নিয়েছি। ইবন কাসীরের ভাষায়, অল্প বয়স থেকেই তিনি হিদায়াত ও সঠিক পথের জন্য বাছাই করা, শেষ পর্যন্ত আল্লাহ তাঁকে খলীল বানিয়েছেন। মাআরিফুল কুরআন দুনিয়ায় তাঁর সম্মানের দিকে ইশারা করে: এক আল্লাহর ইবাদত ছাড়ার বদলে তিনি আগুনে নিক্ষিপ্ত হওয়া মেনে নিয়েছেন, আর জগতসমূহের রব সেই আগুনকে তাঁর জন্য বাগান বানিয়ে দিয়েছেন।"
+          },
+          {
+            "en": "At-Tabari draws the consequence. This is news from Allah that whoever opposes Ibrahim in what he laid down for those after him opposes Allah, and that whoever opposes what Muhammad ﷺ brought opposes Ibrahim. His reason: Allah chose Ibrahim as His friend, made him an imam for people, and declared his religion the upright, submitting way. So the choice is not only an honour to him. It makes his path a measure.",
+            "bn": "তাবারী এ থেকে একটি ফল টানেন। এটি আল্লাহর পক্ষ থেকে সংবাদ: পরবর্তীদের জন্য ইবরাহীম যে পথ রেখে গেছেন, তাতে যে তাঁর বিরোধিতা করে, সে আসলে আল্লাহর বিরোধিতা করে। আর মুহাম্মাদ ﷺ যা নিয়ে এসেছেন, তার বিরোধিতা যে করে, সে ইবরাহীমেরও বিরোধিতা করে। কারণ, আল্লাহ ইবরাহীমকে বন্ধু হিসেবে বেছে নিয়েছেন, মানুষের ইমাম বানিয়েছেন, আর জানিয়েছেন যে তাঁর দ্বীন একনিষ্ঠ, আত্মসমর্পিত পথ। তাই বাছাই শুধু তাঁর সম্মান নয়। এতে তাঁর পথ হয়ে যায় মাপকাঠি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted Righteous in the Next World",
+          "bn": "আখিরাতে নেককারদের কাতারে"
+        },
+        "p": [
+          {
+            "en": "Wa-innahu fi l-akhirati la-mina s-salihin: and in the Hereafter he is among the righteous. The same words close 16:122. At-Tabari defines the righteous among the children of Adam as the one who discharges what he owes to Allah, and sums up: in this world Ibrahim is His chosen one, in the Hereafter His close ally, arriving where His friends who kept His covenant arrive. Al-Qurtubi says the righteous one in the Hereafter is the one who wins.",
+            "bn": "ওয়া ইন্নাহু ফিল আখিরাতি লামিনাস সালিহীন: আর আখিরাতে তিনি নেককারদের একজন। হুবহু এই কথায় শেষ হয় ১৬:১২২। তাবারীর সংজ্ঞায় আদম সন্তানের মধ্যে নেককার সে, যে নিজের উপর আল্লাহর হকগুলো আদায় করে। তারপর তিনি সারকথা বলেন: দুনিয়ায় ইবরাহীম তাঁর বাছাই করা বান্দা, আখিরাতে তাঁর ওলী। যেখানে পৌঁছায় আল্লাহর সেই বন্ধুরা, যারা তাঁর অঙ্গীকার পূরণ করেছে, তিনিও সেখানে পৌঁছাবেন। কুরতুবী বলেন, আখিরাতে নেককার মানে সফলকাম।"
+          },
+          {
+            "en": "What does righteous in the Hereafter add? The commentators fill it in differently. Al-Baghawi: with the prophets in Paradise. As-Sa'di and the Muyassar: among those who have the highest ranks. Al-Husayn ibn al-Fadl, in both al-Qurtubi and al-Baghawi, sees the order moved: in sense, We chose him in this world and the Hereafter, and he is among the righteous. Al-Qurtubi adds a fourth reading of his own: righteous in the work of the Hereafter.",
+            "bn": "আখিরাতে নেককার, এ কথায় বাড়তি কী আছে? তাফসীরকারেরা উত্তর দেন ভিন্ন ভিন্নভাবে। বাগাভী: জান্নাতে নবীদের সঙ্গে। সা'দী ও মুয়াসসার: যাদের জন্য সর্বোচ্চ মর্যাদা, তাদের একজন। হুসাইন ইবনুল ফাদলের মত কুরতুবী ও বাগাভী দুজনেই আনেন। তাঁর মতে এখানে শব্দের ক্রম আগে-পিছে হয়েছে। অর্থ দাঁড়ায়: দুনিয়া ও আখিরাতে আমি তাঁকে বেছে নিয়েছি, আর তিনি নেককারদের একজন। কুরতুবী নিজের পক্ষ থেকে চতুর্থ একটি পাঠ যোগ করেন: আখিরাতের আমলে তিনি নেককারদের একজন।"
+          },
+          {
+            "en": "That fourth reading answers a grammatical puzzle al-Qurtubi takes from an-Nahhas: how can fi l-akhirah come before a word it seems to belong to? Al-Qurtubi, following an-Nahhas, reports three answers from the scholars of Arabic: the meaning is he is righteous in the Hereafter, with a word left out; or the phrase attaches to an unstated noun, his righteousness in the Hereafter; or as-salihin is a name in its own right, like the man or the boy. These stand side by side, unsettled.",
+            "bn": "চতুর্থ পাঠটি আসলে একটি ব্যাকরণগত জটের জবাব, যা কুরতুবী নেন নাহহাস থেকে। প্রশ্ন হলো, ফিল আখিরাহ কীভাবে সেই শব্দের আগে আসে, যার সঙ্গে এটি যুক্ত বলে মনে হয়? নাহহাসের ধারায় কুরতুবী আরবি ভাষাবিদদের তিনটি উত্তর জানান। এক, অর্থ হলো তিনি আখিরাতে নেককার, মাঝখানে একটি শব্দ উহ্য। দুই, বাক্যাংশটি একটি উহ্য বিশেষ্যের সঙ্গে যুক্ত: আখিরাতে তাঁর নেককারি। তিন, সালিহীন এখানে নিজস্ব একটি নাম, যেমন পুরুষ বা বালক। মতগুলো পাশাপাশিই রইল, মীমাংসা ছাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking to Be Made Righteous",
+          "bn": "নেককার বানানোর প্রার্থনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records that this verse was used as evidence by those who hold that the law of Ibrahim is law for us except what has been abrogated, alongside 22:78, the millah of your father Ibrahim, and 16:123, follow the millah of Ibrahim. He defers the discussion; it stands here as a position he relays, not settled. None of the fetched commentaries attaches a sound hadith of the Prophet ﷺ to this verse.",
+            "bn": "কুরতুবী জানান, যাঁরা মনে করেন রহিত হওয়া অংশ ছাড়া ইবরাহীমের শরীয়ত আমাদেরও শরীয়ত, তাঁরা এ আয়াতকে প্রমাণ হিসেবে এনেছেন। সঙ্গে আনেন ২২:৭৮, তোমাদের পিতা ইবরাহীমের মিল্লাত, আর ১৬:১২৩, ইবরাহীমের মিল্লাত অনুসরণ করো। আলোচনাটা তিনি পরে করবেন বলে রেখে দেন। তাই এখানে এটি তাঁর উদ্ধৃত মত হিসেবেই রইল, মীমাংসা হিসেবে নয়। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো সহীহ হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "What the verse leaves with the reader is a contrast. One man, by turning away, makes himself the loser; another is chosen in this world and counted among the righteous in the next. Al-Qurtubi closes his comment on this verse with a prayer that, through Hajjaj ibn Hajjaj, he relays from Mu'awiyah ibn Qurrah. It asks for righteousness as something Allah gives, not something a person claims.",
+            "bn": "আয়াতটি পাঠকের হাতে রেখে যায় একটি বৈপরীত্য। একজন মুখ ফিরিয়ে নিজেকেই ক্ষতিগ্রস্ত বানায়। আরেকজনকে দুনিয়ায় বেছে নেওয়া হয়, আর আখিরাতে গোনা হয় নেককারদের মধ্যে। এ আয়াতের আলোচনা কুরতুবী শেষ করেন একটি দোয়া দিয়ে, যা তিনি হাজ্জাজ ইবন হাজ্জাজের সূত্রে মুআবিয়া ইবন কুররা থেকে আনেন। এ দোয়ায় নেককারি চাওয়া হয় আল্লাহর দান হিসেবে, নিজের দাবি হিসেবে নয়।"
+          },
+          {
+            "en": "O Allah, the righteous: You made them righteous, and granted them to act in obedience to You, so You were pleased with them. O Allah, as You made them righteous, make us righteous; and as You granted them to act in obedience to You and were pleased with them, grant us to act in obedience to You, and be pleased with us. The next verse, 2:131, shows where Ibrahim's millah begins: with his answer, I have submitted to the Lord of the worlds.",
+            "bn": "হে আল্লাহ, নেককারদের তুমিই নেককার বানিয়েছ, তোমার আনুগত্যের আমল করার তাওফীক দিয়েছ, তারপর তাদের উপর সন্তুষ্ট হয়েছ। হে আল্লাহ, যেভাবে তাদের নেককার বানিয়েছ, আমাদেরও নেককার বানাও। আর যেভাবে তাদের তোমার আনুগত্যের তাওফীক দিয়ে তাদের উপর সন্তুষ্ট হয়েছ, আমাদেরও তোমার আনুগত্যের তাওফীক দাও, আর আমাদের উপর সন্তুষ্ট হও। ইবরাহীমের মিল্লাতের শুরু কোথায়, পরের আয়াত ২:১৩১ তা দেখিয়ে দেয়: তাঁর সেই উত্তরে, আমি জগতসমূহের রবের কাছে আত্মসমর্পণ করলাম।"
+          }
+        ]
+      }
+    ]
+  },
   "2:132-133": {
     "sections": [
       {

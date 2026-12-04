@@ -41345,6 +41345,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Belief that accepts only what comes under its own name is loyalty, not faith; take the truth from wherever Allah sends it, and stop defending the wrongs of your own side.",
     "lessonBn": "যে বিশ্বাস কেবল নিজের নামে আসা জিনিসই মানে, তা ঈমান নয়, দলপ্রীতি। আল্লাহ যেখান থেকেই সত্য পাঠান, তা গ্রহণ করুন, আর নিজের পক্ষের অন্যায়ের সাফাই গাওয়া ছেড়ে দিন।"
+  },
+  "2:130": {
+    "reflectionEn": "The verse comes straight after a prayer. Ibrahim (AS) and his son have asked to be made submitters to Allah, to be shown their rites, and for a messenger to be sent to their descendants. Then comes a question: who would turn away from the way of Ibrahim, except one who has made a fool of himself? The commentators explain the folly as ignorance of where one's own good lies, as losing oneself, as wronging oneself. Nothing in the verse counts the turning away as a loss to Ibrahim. He was chosen in this world, and in the Hereafter he is among the righteous. The loss falls on the one who turns. So I ask where my own aversions lie, and what I am trading his way for.",
+    "reflectionBn": "আয়াতটি আসে একটি দোয়ার ঠিক পরে। ইবরাহীম (আঃ) ও তাঁর পুত্র চেয়েছেন, তাঁদের যেন মুসলিম বানানো হয়, ইবাদতের নিয়ম যেন দেখিয়ে দেওয়া হয়, আর তাঁদের বংশধরদের কাছে যেন একজন রাসূল পাঠানো হয়। তারপরই প্রশ্ন: নিজেকে যে বোকা বানিয়েছে, সে ছাড়া কে ইবরাহীমের পথ থেকে মুখ ফেরাবে? তাফসীরকারেরা এই বোকামির ব্যাখ্যা দেন নানা কথায়: নিজের ভালো কোথায় তা না জানা, নিজেকে হারিয়ে ফেলা, নিজের উপর জুলুম করা। মুখ ফেরানোকে আয়াত কোথাও ইবরাহীমের ক্ষতি বলে গোনেনি। দুনিয়ায় তাঁকে বেছে নেওয়া হয়েছে, আখিরাতে তিনি নেককারদের একজন। ক্ষতিটা পড়ে যে মুখ ফেরায় তার নিজের ঘাড়ে। তাই নিজেকে জিজ্ঞেস করি, আমার অনীহা কোথায় কোথায় লুকিয়ে আছে, আর তাঁর পথের বদলে আমি কী কিনছি?",
+    "pointsEn": [
+      "Which part of Ibrahim's way, worship given to Allah alone, do I find myself quietly avoiding?",
+      "When I leave something good for something easier, do I count what I have lost, or only what I have gained?",
+      "What do I already know about my own body and self that should point me back to my Creator, and when did I last stop to think about it?",
+      "Do I claim the name of Ibrahim more readily than I walk his path?",
+      "Do I ask Allah to make me among the righteous, or do I simply assume that I already am?"
+    ],
+    "pointsBn": [
+      "ইবরাহীমের পথের কোন অংশটা, অর্থাৎ শুধু আল্লাহর জন্য ইবাদত, আমি চুপচাপ এড়িয়ে চলি?",
+      "ভালো কিছু ছেড়ে সহজ কিছু ধরলে আমি কি হারানোর হিসাবটা করি, নাকি শুধু পাওয়ার হিসাব?",
+      "নিজের শরীর আর নিজের সত্তা সম্পর্কে যা আমি আগে থেকেই জানি, তা তো আমাকে স্রষ্টার দিকে ফিরিয়ে দেওয়ার কথা। শেষ কবে থেমে সে কথা ভেবেছি?",
+      "ইবরাহীমের নাম দাবি করা কি আমার কাছে তাঁর পথে চলার চেয়ে সহজ?",
+      "আল্লাহর কাছে কি আমি চাই যেন তিনি আমাকে নেককারদের একজন বানান, নাকি ধরেই নিই যে আমি তা হয়ে গেছি?"
+    ],
+    "lessonEn": "Turning away from Ibrahim's way of pure worship harms no one but the one who turns; hold to it, and ask Allah to make you among the righteous.",
+    "lessonBn": "ইবরাহীমের খাঁটি ইবাদতের পথ থেকে মুখ ফেরালে ক্ষতি হয় শুধু যে ফেরায় তারই। সে পথ আঁকড়ে থাকুন, আর আল্লাহর কাছে চান যেন তিনি আপনাকে নেককারদের একজন বানান।"
   }
 };
 
