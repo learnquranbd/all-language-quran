@@ -9535,6 +9535,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:162": {
+    "sections": [
+      {
+        "h": {
+          "en": "Thirteen Words, No Verdict",
+          "bn": "তেরো শব্দ, রায় ছাড়া"
+        },
+        "p": [
+          {
+            "en": "Afa-man ittaba'a ridwana Allahi ka-man ba'a bi-sakhatin min Allahi, wa-ma'wahu jahannamu, wa-bi'sa al-masir: is one who follows the pleasure of Allah like one who comes back with wrath from Allah, whose abode is Hell? And wretched is the destination. The verse has thirteen Arabic words, and none of them states a verdict. It asks, and the listener supplies the answer himself.",
+            "bn": "আফামানিত্তাবাআ রিদওয়ানাল্লাহি কামান বাআ বিসাখাতিম মিনাল্লাহি ওয়া মা'ওয়াহু জাহান্নাম, ওয়া বি'সাল মাসীর: যে আল্লাহর সন্তুষ্টির অনুসরণ করে, সে কি তার মতো, যে আল্লাহর ক্রোধ নিয়ে ফিরল আর যার ঠিকানা জাহান্নাম? আর কত মন্দ সেই গন্তব্য! আরবিতে আয়াতটি তেরো শব্দের, অথচ এর কোথাও রায় ঘোষণা নেই। আছে শুধু একটা প্রশ্ন, যার উত্তর শ্রোতা নিজেই দিয়ে দেয়।"
+          },
+          {
+            "en": "The commentators still write it down, and in nearly the same words. Ibn Kathir, al-Muyassar and as-Sa'di each open with la yastawi: they are not equal. At-Tabari phrases the verse as Allah asking His servants whether the one who obeys Him in what He commands and forbids is the same as the one who disobeys Him, and then answers for them: the two are not equal, and their states are not equal in His sight.",
+            "bn": "তবু তাফসীরকারেরা উত্তরটা লিখে দেন, প্রায় একই শব্দে। ইবন কাসীর, মুয়াসসার আর সা'দী তিনজনই শুরু করেন লা ইয়াসতাওয়ী দিয়ে: এরা সমান নয়। তাবারী আয়াতটির অর্থ সাজান এভাবে: আল্লাহ তাঁর বান্দাদের জিজ্ঞেস করছেন, তাঁর আদেশ-নিষেধে যে আনুগত্য করে আর যে নাফরমানি করে, তারা কি এক? তারপর তিনি নিজেই জবাব দেন: দুজন সমান নয়, আল্লাহর কাছে তাদের অবস্থাও সমান নয়।"
+          },
+          {
+            "en": "The question has a place in a sequence. Just before it, 3:161 declares that it is not for any prophet to take unlawfully from the spoils, that whoever does so will bring what he took on the Day of Resurrection, and that every soul will then be paid in full for what it earned. Just after it, 3:163 says that they are in ranks with Allah, and that He sees what they do.",
+            "bn": "প্রশ্নটির একটা নির্দিষ্ট জায়গা আছে। ঠিক আগে ৩:১৬১ ঘোষণা করে, গনীমত থেকে অবৈধভাবে কিছু নেওয়া কোনো নবীর কাজ হতে পারে না। যে নেবে, কিয়ামতের দিন সে নেওয়া জিনিসটা নিয়েই হাজির হবে, তারপর প্রত্যেককে তার উপার্জনের পুরো প্রতিদান দেওয়া হবে। ঠিক পরে ৩:১৬৩ বলে, আল্লাহর কাছে তারা বিভিন্ন স্তরে, আর তারা যা করে তিনি তা দেখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Returning With a Load",
+          "bn": "বোঝা কাঁধে ফেরা"
+        },
+        "p": [
+          {
+            "en": "The first man ittaba'a ridwan Allah, followed the pleasure of Allah. Al-Qurtubi notes that ridwan is recited both with a kasra and with a damma on its first letter, ridwan and rudwan, as with 'idwan and 'udwan. Ibn Kathir explains the following as following Allah's pleasure in what He has legislated, so that the man earns that pleasure and His abundant reward and is kept safe from His severe punishment.",
+            "bn": "প্রথম ব্যক্তি ইত্তাবাআ রিদওয়ানাল্লাহ, আল্লাহর সন্তুষ্টির অনুসরণ করেছে। কুরতুবী জানান, রিদওয়ান শব্দের প্রথম হরফ যের দিয়েও পড়া হয়, পেশ দিয়েও: রিদওয়ান ও রুদওয়ান, যেমন ইদওয়ান ও উদওয়ান। ইবন কাসীর ব্যাখ্যা করেন, আল্লাহ যা শরীয়ত হিসেবে দিয়েছেন তাতেই তাঁর সন্তুষ্টির অনুসরণ। এভাবে লোকটি সেই সন্তুষ্টি আর বিপুল সওয়াবের হকদার হয়, আর তাঁর কঠিন শাস্তি থেকে রক্ষা পায়।"
+          },
+          {
+            "en": "The second man ba'a bi-sakhatin min Allah. At-Tabari explains the verb by saying that he went away carrying the displeasure and anger of Allah, and so earned a dwelling in Hell. Ibn Kathir describes him as one who earned Allah's anger and had it fastened to him, with no way left to turn aside from it. One man walks behind something he is seeking; the other comes back from his choices bearing what he chose.",
+            "bn": "দ্বিতীয় ব্যক্তি বাআ বিসাখাতিম মিনাল্লাহ। তাবারী ক্রিয়াটির ব্যাখ্যা দেন এভাবে: সে আল্লাহর অসন্তোষ ও ক্রোধ বয়ে নিয়ে ফিরে গেল, আর এর ফলে জাহান্নামের বাসিন্দা হওয়ার যোগ্য হলো। ইবন কাসীর তাকে বর্ণনা করেন এমন একজন হিসেবে, যে আল্লাহর ক্রোধ অর্জন করেছে, আর সে ক্রোধ তার সঙ্গে বেঁধে দেওয়া হয়েছে। তা থেকে সরে যাওয়ার কোনো পথ তার আর নেই। একজন হাঁটছে যা চায় তার পেছনে। অন্যজন নিজের বাছাইয়ের ফল কাঁধে নিয়ে ফিরছে।"
+          },
+          {
+            "en": "Then the end of the second road is named. Wa-ma'wahu jahannam: al-Qurtubi glosses ma'wa as mathwa, the place where one stays, and says it is the Fire. Wa-bi'sa al-masir: al-Qurtubi gives masir as al-marji', the place of return, and at-Tabari spells it out as the destination to which the one who came back with Allah's wrath finally comes and returns, which is Hell.",
+            "bn": "এরপর দ্বিতীয় পথের শেষ মাথার নাম আসে। ওয়া মা'ওয়াহু জাহান্নাম: কুরতুবী মা'ওয়ার অর্থ করেন মাসওয়া, অর্থাৎ একজন মানুষ যেখানে থেকে যায়, আর বলেন সেটি আগুন। ওয়া বি'সাল মাসীর: কুরতুবীর কাছে মাসীর মানে আল-মারজি', ফিরে যাওয়ার জায়গা। তাবারী খুলে বলেন, আল্লাহর ক্রোধ নিয়ে যে ফিরল, শেষমেশ সে যেখানে গিয়ে পৌঁছায়, সেই গন্তব্য জাহান্নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clean Hands and the Fifth",
+          "bn": "পরিষ্কার হাত, আদায় করা খুমুস"
+        },
+        "p": [
+          {
+            "en": "Who are the two men? At-Tabari says the people of interpretation differed, and gives the first view from ad-Dahhak through two chains, both from Ibn 'Uyaynah from Mutarrif. In one, the man who follows Allah's pleasure is the one who did not take unlawfully from the spoils, and the man who comes back with wrath is the one who did. In the other, the first is the one who paid the fifth, and the second is the one who made himself deserving of Allah's displeasure.",
+            "bn": "এ দুজন কারা? তাবারী বলেন, ব্যাখ্যাকারদের মধ্যে মতভেদ আছে। প্রথম মতটি তিনি আনেন দাহহাক থেকে, দুটি সনদে, দুটিই ইবন উয়াইনা থেকে, তিনি মুতাররিফ থেকে। একটি বর্ণনায়, যে আল্লাহর সন্তুষ্টির অনুসরণ করে সে হলো যে গনীমত থেকে অবৈধভাবে কিছু নেয়নি। আর ক্রোধ নিয়ে যে ফিরল, সে নিয়েছে। অন্য বর্ণনায় প্রথমজন হলো যে খুমুস, অর্থাৎ এক-পঞ্চমাংশ আদায় করেছে, আর দ্বিতীয়জন যে নিজেকে আল্লাহর অসন্তোষের যোগ্য করে তুলেছে।"
+          },
+          {
+            "en": "Al-Baghawi reads the verse along the same line in a few words: the first followed Allah's pleasure and left ghulul, taking secretly from the spoils, while the second did it. Al-Qurtubi widens both sides. Following Allah's pleasure, he says, means leaving ghulul and being patient in jihad. Coming back with wrath means doing so through disbelief, through ghulul, or through turning away from the Prophet ﷺ in battle.",
+            "bn": "বাগাভীও অল্প কথায় একই পথে আয়াতটি পড়েন: প্রথমজন আল্লাহর সন্তুষ্টির অনুসরণ করেছে আর গুলূল, মানে গনীমত থেকে গোপনে কিছু সরানো, ছেড়ে দিয়েছে। দ্বিতীয়জন সেটাই করেছে। কুরতুবী দুই দিককেই একটু প্রশস্ত করেন। তাঁর মতে সন্তুষ্টির অনুসরণ মানে গুলূল ত্যাগ করা আর জিহাদে সবর করা। আর ক্রোধ নিয়ে ফেরা মানে কুফরির কারণে, গুলূলের কারণে, অথবা যুদ্ধে নবী ﷺ থেকে মুখ ফিরিয়ে নেওয়ার কারণে।"
+          },
+          {
+            "en": "At-Tabari states his own preference: of the two readings, ad-Dahhak's is closer to the verse, because it comes directly after Allah's threat concerning ghulul and His prohibition of it. Yet his final paraphrase does not stay narrow. The first man, he writes, is one who left ghulul and every other disobedience Allah forbade, obeyed Him in that and in all the other duties He commanded and prohibited, followed Allah's pleasure in all of it, and kept clear of His displeasure.",
+            "bn": "তাবারী নিজের পছন্দও জানিয়ে দেন: দুই ব্যাখ্যার মধ্যে দাহহাকের ব্যাখ্যা আয়াতের বেশি কাছাকাছি, কারণ আয়াতটি এসেছে গুলূল নিয়ে আল্লাহর হুঁশিয়ারি আর নিষেধের ঠিক পরে। তবু তাঁর শেষ ব্যাখ্যা সংকীর্ণ থাকে না। তিনি লেখেন, প্রথম ব্যক্তি এমন একজন, যে গুলূল ছেড়েছে, আল্লাহর নিষেধ করা অন্য সব নাফরমানিও ছেড়েছে। এ ব্যাপারে এবং আল্লাহর অন্যান্য আদেশ-নিষেধেও সে আনুগত্য করেছে। সব কিছুতে সে আল্লাহর সন্তুষ্টির পিছু নিয়েছে আর তাঁর অসন্তোষ থেকে দূরে থেকেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whatever People Love or Hate",
+          "bn": "মানুষ খুশি হোক বা নারাজ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then gives a second view, from Ibn Ishaq, which draws the line elsewhere. The one who follows Allah's pleasure does so whatever people love and whatever angers them. The one who comes back with wrath from Allah does so for the sake of people's pleasure and people's anger. On this reading the test is not a hand reaching into the spoils but a heart deciding whose approval counts, when the approval of the crowd and the pleasure of Allah point in different directions.",
+            "bn": "এরপর তাবারী ইবন ইসহাক থেকে দ্বিতীয় একটি মত আনেন, যা সীমারেখা টানে অন্য জায়গায়। যে আল্লাহর সন্তুষ্টির অনুসরণ করে, সে তা করে মানুষ পছন্দ করুক বা নারাজ হোক। আর যে আল্লাহর ক্রোধ নিয়ে ফেরে, সে ফেরে মানুষের খুশি আর মানুষের রাগের খাতিরে। এ ব্যাখ্যায় পরীক্ষাটা গনীমতের দিকে বাড়ানো হাত নয়। পরীক্ষা হলো অন্তর, যে ঠিক করে কার সমর্থন আসল। বিশেষ করে যখন লোকের সমর্থন এক দিকে, আর আল্লাহর সন্তুষ্টি আরেক দিকে।"
+          },
+          {
+            "en": "Ibn Ishaq's paraphrase, as at-Tabari reports it, puts the verse in Allah's own voice: is he who kept to obedience to Me, whose reward is Paradise and good pleasure from his Lord, like him who came back with wrath from Allah, earned His anger, and whose abode is Hell? Are the two examples equal? Then know it.",
+            "bn": "তাবারী যেভাবে উদ্ধৃত করেছেন, ইবন ইসহাকের ব্যাখ্যায় আয়াতটি আল্লাহর নিজের জবানিতে দাঁড়ায়: যে আমার আনুগত্যে অটল ছিল, যার প্রতিদান জান্নাত আর রবের সন্তুষ্টি, সে কি তার মতো, যে আল্লাহর ক্রোধ নিয়ে ফিরল, তাঁর গজবের যোগ্য হলো, আর যার ঠিকানা জাহান্নাম? দুই দৃষ্টান্ত কি সমান? তাহলে জেনে নাও।"
+          },
+          {
+            "en": "So the two readings stand side by side in at-Tabari's own pages. Ad-Dahhak ties the verse to the spoils and the fifth, and at-Tabari prefers this because of where the verse is placed. Ibn Ishaq ties it to the pull of other people's approval. Both are kept here as at-Tabari presents them. The verse's wording, following a pleasure or returning with a wrath, carries either one without strain, and a reader may find himself tested by both in a single day.",
+            "bn": "ফলে তাবারীর নিজের পাতাতেই দুই ব্যাখ্যা পাশাপাশি দাঁড়িয়ে। দাহহাক আয়াতটিকে বাঁধেন গনীমত আর খুমুসের সঙ্গে, আর আয়াতের অবস্থানের কারণে তাবারী এটিকেই অগ্রাধিকার দেন। ইবন ইসহাক বাঁধেন মানুষের সমর্থনের টানের সঙ্গে। তাবারী যেভাবে দুটোকে রেখেছেন, এখানেও দুটোই রাখা হলো। সন্তুষ্টির অনুসরণ বা ক্রোধ নিয়ে ফেরা, আয়াতের শব্দ কোনো টানাটানি ছাড়াই দুটো অর্থই বহন করে। আর একজন পাঠক একই দিনে দুই পরীক্ষারই মুখোমুখি হতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unequal Even to Human Nature",
+          "bn": "মানুষের ফিতরাতেও অসমান"
+        },
+        "p": [
+          {
+            "en": "Other commentators read the verse without tying it to one occasion. Al-Muyassar sets the one whose aim is Allah's pleasure against the one who is bent over sins, angering his Lord, and so deserving a dwelling in Hell. As-Sa'di keeps the same two figures and adds a second mark to the first: his aim is his Lord's pleasure, and he also works at what pleases Him.",
+            "bn": "অন্য তাফসীরকারেরা আয়াতটিকে কোনো একটি ঘটনার সঙ্গে না বেঁধে পড়েন। মুয়াসসার একদিকে রাখে তাকে, যার লক্ষ্য আল্লাহর সন্তুষ্টি। অন্যদিকে তাকে, যে গুনাহে ঝুঁকে আছে, রবকে নারাজ করছে, আর এভাবে জাহান্নামের বাসিন্দা হওয়ার যোগ্য হয়েছে। সা'দী একই দুটি চরিত্র রাখেন, তবে প্রথমজনের সঙ্গে আরেকটি চিহ্ন যোগ করেন: তার লক্ষ্য রবের সন্তুষ্টি, আর যাতে তিনি খুশি হন সে কাজও সে করে।"
+          },
+          {
+            "en": "As-Sa'di then says in which respects the two are unequal: in Allah's ruling, in Allah's wisdom, and in the natures, the fitar, of Allah's servants. The third is the striking one. The verse does not only report a decision made above; it appeals to something already placed in people. Left to its own sense, a sound human nature does not rank the one who keeps faith with the one who betrays, even before revelation tells it where each one ends.",
+            "bn": "এরপর সা'দী বলেন, কোন কোন দিক থেকে দুজন অসমান: আল্লাহর বিধানে, আল্লাহর হিকমতে, আর আল্লাহর বান্দাদের ফিতরাতে। তৃতীয়টাই সবচেয়ে চোখে পড়ার মতো। আয়াত শুধু উপর থেকে আসা একটা ফয়সালা জানায় না। মানুষের ভেতরে আগে থেকেই যা রাখা আছে, তার কাছেও আবেদন জানায়। সুস্থ ফিতরাত নিজের বোধে চললেও যে আমানত রক্ষা করে আর যে খিয়ানত করে, তাদের এক কাতারে রাখে না। কার শেষ কোথায়, ওহী সেটা জানানোর আগেই।"
+          },
+          {
+            "en": "Ibn Kathir notes that the Qur'an has many verses of this pattern and cites two. In 13:19 the question is whether one who knows that what was sent down from the Lord is the truth is like one who is blind. In 28:61 it is whether one given a good promise that he will meet is like one given the enjoyment of this life and then brought forward on the Day of Resurrection. As-Sa'di quotes a third, 32:18: is one who was a believer like one who was defiantly disobedient? They are not equal.",
+            "bn": "ইবন কাসীর জানান, কুরআনে এই ধাঁচের আয়াত অনেক, আর তিনি দুটি উল্লেখ করেন। ১৩:১৯ আয়াতে প্রশ্ন: রবের পক্ষ থেকে যা নাজিল হয়েছে তা সত্য বলে যে জানে, সে কি অন্ধের মতো? ২৮:৬১ আয়াতে প্রশ্ন: যাকে উত্তম প্রতিশ্রুতি দেওয়া হয়েছে আর যা সে পাবেই, সে কি তার মতো, যাকে দুনিয়ার ভোগ দেওয়া হয়েছে, তারপর কিয়ামতের দিন যাকে হাজির করা হবে? সা'দী তৃতীয় একটি আয়াত আনেন, ৩২:১৮: যে মুমিন ছিল সে কি তার মতো, যে ফাসিক ছিল? তারা সমান নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Sides, Many Levels",
+          "bn": "দুই দল, বহু স্তর"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ties the next verse to this inequality: that is why, he says, Allah says here, they are in ranks with Allah. Each of these people differs in rank and station according to how their deeds differ. Those who follow Allah's pleasure strive towards the high degrees, the stations and the upper chambers, and Allah gives them from His bounty and generosity in measure with their deeds. So the first figure in the verse is not one flat category but a whole ascending range.",
+            "bn": "সা'দী পরের আয়াতটিকে এই অসমতার সঙ্গেই জুড়ে দেন। তাঁর কথায়, এ কারণেই আল্লাহ এখানে বলেছেন, আল্লাহর কাছে তারা বিভিন্ন স্তরে। আমলের পার্থক্য অনুযায়ী এদের প্রত্যেকের মর্যাদা আর অবস্থান আলাদা। যারা আল্লাহর সন্তুষ্টির অনুসরণ করে, তারা চেষ্টা করে উঁচু দরজা, মর্যাদার স্থান আর বালাখানাগুলোর দিকে। আল্লাহ নিজের অনুগ্রহ ও দানশীলতা থেকে তাদের আমলের মাপে দেন। তাই আয়াতের প্রথম চরিত্রটি একটা সমতল শ্রেণি নয়, বরং ধাপে ধাপে উঠে যাওয়া এক সিঁড়ি।"
+          },
+          {
+            "en": "The same holds on the other side. Those who follow what angers Allah, as-Sa'di continues, strive downwards through the darakat, the descending levels, towards the lowest of the low, each according to his deed. Allah sees their deeds and nothing of them is hidden from Him; He has known them, recorded them in the Preserved Tablet, and entrusted His noble angels with writing them down and keeping them.",
+            "bn": "অন্য দিকেও একই কথা। সা'দী বলে চলেন, যারা আল্লাহর অসন্তোষের পথ ধরে, তারা নামতে থাকে দারাকাতে, অর্থাৎ নিচের দিকের স্তরগুলোতে, একেবারে নিম্নতমের দিকে, প্রত্যেকে নিজের আমল অনুযায়ী। আল্লাহ তাদের আমল দেখেন, কিছুই তাঁর কাছে গোপন নয়। তিনি তা জেনেছেন, লাওহে মাহফুজে লিখে রেখেছেন, আর তাঁর বিশ্বস্ত সম্মানিত ফেরেশতাদের দায়িত্ব দিয়েছেন তা লিখে সংরক্ষণ করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cloak From the Booty",
+          "bn": "গনীমতের একটি চাদর"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to 3:162 itself. Ibn Kathir gathers his narrations on ghulul under the verse before it. Since at-Tabari's preferred reading ties this verse to ghulul, one of those narrations is worth hearing, with the note that it is a general narration on ghulul and not one reported about this verse. Ibn Kathir mentions it from 'Umar and says that Muslim and at-Tirmidhi recorded it; it is confirmed here in Muslim's Sahih (114).",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই সরাসরি ৩:১৬২ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয় না। গুলূল বিষয়ে ইবন কাসীর তাঁর বর্ণনাগুলো এনেছেন আগের আয়াতের অধীনে। তবে তাবারীর পছন্দের ব্যাখ্যা এ আয়াতকে গুলূলের সঙ্গেই বাঁধে, তাই সেসব বর্ণনার একটি শোনা যায়। মনে রাখতে হবে, এটি গুলূল বিষয়ে সাধারণ বর্ণনা, এ আয়াত প্রসঙ্গে বর্ণিত নয়। ইবন কাসীর উমর (রাঃ) থেকে এটি উল্লেখ করে বলেন, মুসলিম ও তিরমিযী এটি সংকলন করেছেন। এখানে তা মুসলিমের সহীহ গ্রন্থে (১১৪) মিলিয়ে দেখা হয়েছে।"
+          },
+          {
+            "en": "'Umar ibn al-Khattab narrates that on the day of Khaybar some Companions came and named the fallen, saying of one man after another that he was a martyr. When they reached a certain man, the Messenger of Allah ﷺ said: \"Nay, not so verily I have seen him in the Fire for the garment or cloak that he had stolen from the booty.\" Then he said: \"Umar son of Khattab, go and announce to the people that none but the believers shall enter Paradise.\"",
+            "bn": "উমর ইবনুল খাত্তাব (রাঃ) বর্ণনা করেন, খাইবারের দিন নবী ﷺ-এর কয়েকজন সাহাবী এসে নিহতদের কথা বলছিলেন, একজন একজন করে বলছিলেন, অমুক শহীদ। এক ব্যক্তির কাছে পৌঁছে তাঁরা যখন বললেন, অমুক শহীদ, তখন রাসূলুল্লাহ ﷺ বললেন: \"কখনো না, আমি তাকে আগুনে দেখেছি, গনীমত থেকে সে যে চাদর বা আবা আত্মসাৎ করেছিল তার কারণে।\" তারপর রাসূলুল্লাহ ﷺ বললেন: \"হে খাত্তাবের পুত্র, যাও, লোকদের মাঝে ঘোষণা করে দাও, মুমিনরা ছাড়া কেউ জান্নাতে প্রবেশ করবে না।\""
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on this passage, explains why ghulul in the spoils weighs so heavily: the spoils belong to the whole army, so whoever steals from them steals from hundreds and thousands, and making amends to each one later is nearly impossible. It applies the same reasoning to property held for many people at once. On the background reported for 3:161, it is firm that linking this sin to a prophet is an ugly audacity, for prophets are free of all sins.",
+            "bn": "মাআরিফুল কুরআন এ অংশের আলোচনায় ব্যাখ্যা করে, গনীমতে গুলূল কেন এত ভারী অপরাধ। গনীমত গোটা বাহিনীর হক। তাই তা থেকে যে চুরি করে, সে শত শত, হাজার হাজার মানুষের কাছ থেকে চুরি করে। পরে প্রত্যেকের কাছে ক্ষতিপূরণ পৌঁছানো প্রায় অসম্ভব। একসঙ্গে অনেক মানুষের মালিকানার সম্পদেও সে একই যুক্তি খাটায়। ৩:১৬১ আয়াতের প্রেক্ষাপট প্রসঙ্গে গ্রন্থটি দৃঢ়ভাবে বলে, এ গুনাহকে কোনো নবীর সঙ্গে জুড়ে দেওয়ার চিন্তাই এক কুৎসিত দুঃসাহস, কারণ নবীগণ সব গুনাহ থেকে মুক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Abode, Unless He Turns",
+          "bn": "ঠিকানা, যদি না সে ফেরে"
+        },
+        "p": [
+          {
+            "en": "On wa-ma'wahu jahannam, al-Qurtubi adds a short clause: that is, if he does not repent, or Allah does not pardon him. At-Tabari states the general rule of the passage: whoever obeys Allah in what He commands and forbids has Paradise, and whoever disobeys Him in that has the Fire. The verse names the end of the road the second man is on; al-Qurtubi's clause reminds the reader that a man on a road may still turn.",
+            "bn": "ওয়া মা'ওয়াহু জাহান্নাম প্রসঙ্গে কুরতুবী ছোট্ট একটি কথা জুড়ে দেন: অর্থাৎ যদি সে তওবা না করে, অথবা আল্লাহ তাকে ক্ষমা না করেন। তাবারী এ অংশের সাধারণ নিয়মটি বলেন: আল্লাহর আদেশ-নিষেধে যে আনুগত্য করে তার জন্য জান্নাত, আর যে নাফরমানি করে তার জন্য আগুন। দ্বিতীয় ব্যক্তি যে পথে আছে, আয়াত তার শেষ মাথার নাম বলে। কুরতুবীর কথাটুকু মনে করিয়ে দেয়, পথে থাকা মানুষ এখনো মোড় ঘুরতে পারে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes two kinds of people and the end of one of them. It names no living person, and it licenses no one to point at a neighbour, a rival or a community and declare that this is the man who came back with wrath from Allah, whose abode is Hell. Ends belong to Allah, who sees what they do. The reader's use of the verse is to ask which of the two he is walking like today.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি দুই ধরনের মানুষের বর্ণনা দেয়, আর তাদের একজনের পরিণতির কথা বলে। এতে কোনো জীবিত মানুষের নাম নেই। প্রতিবেশী, প্রতিদ্বন্দ্বী বা কোনো জনগোষ্ঠীর দিকে আঙুল তুলে কাউকে বলার অনুমতি এ আয়াত দেয় না যে, এই সে লোক, যে আল্লাহর ক্রোধ নিয়ে ফিরেছে, যার ঠিকানা জাহান্নাম। পরিণতির ফয়সালা আল্লাহর হাতে, তারা যা করে তিনি তা দেখেন। পাঠকের কাজ নিজেকে জিজ্ঞেস করা: আজ আমি দুজনের কার মতো হাঁটছি?"
+          },
+          {
+            "en": "The two readings at-Tabari keeps give that question two places to land. One is the hand: is there anything held in trust, shared among many, that I have quietly made mine? The other is the heart: when the people around me want one thing and Allah's pleasure lies elsewhere, which do I follow? The verse asks whether the two men can be alike. The answer is already known. What remains open, while there is time, is which of them I choose to be.",
+            "bn": "তাবারী যে দুই ব্যাখ্যা রেখেছেন, তাতে প্রশ্নটার দুটো ঠিকানা মেলে। একটা হাত: অনেকের মালিকানার কোনো আমানত কি আমি চুপচাপ নিজের করে নিয়েছি? অন্যটা অন্তর: আশপাশের মানুষ যখন এক জিনিস চায় আর আল্লাহর সন্তুষ্টি থাকে অন্য দিকে, আমি কোনটার পিছু নিই? আয়াত জানতে চায়, দুজন কি এক হতে পারে। উত্তর তো জানাই। খোলা থাকে শুধু এটুকু, সময় থাকতে আমি কার মতো হব, সেই বাছাই।"
+          }
+        ]
+      }
+    ]
+  },
   "3:164": {
     "sections": [
       {

@@ -42103,6 +42103,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never let those who reject the faith steer your religion; take Allah as your Protector, and notice small steps backwards before they become a turning on your heels.",
     "lessonBn": "যারা ঈমানকে অস্বীকার করে, তাদের হাতে নিজের দ্বীনের হাল তুলে দেবেন না। আল্লাহকে অভিভাবক মানুন, আর ছোট ছোট পিছু হটাকে চিনে ফেলুন, উল্টো দিকে ফিরে যাওয়ার আগেই।"
+  },
+  "3:162": {
+    "reflectionEn": "Two people leave the same field. One walks away having followed what pleases Allah, even in a place where no one would have noticed the difference. The other turns back carrying His displeasure, and the verse names where that load is taken: Hell, and a wretched place to end. The verse does not argue its point. It asks, and leaves the answer to the listener: can these two be alike? It comes straight after a warning about taking from the shared spoils in secret, yet its question reaches every hidden choice. The test is rarely in public. It sits in the small thing no one will ever count. Whose pleasure am I following when nobody is watching, and what am I carrying home?",
+    "reflectionBn": "একই ময়দান থেকে দুজন মানুষ ফিরছে। একজন ফিরছে আল্লাহ যাতে খুশি হন তা মেনে চলে, এমন জায়গাতেও যেখানে পার্থক্যটা কেউ টেরই পেত না। অন্যজন ফিরছে তাঁর অসন্তোষের বোঝা মাথায় নিয়ে। সে বোঝা কোথায় গিয়ে নামবে, আয়াত তাও বলে দেয়: জাহান্নাম, আর কত মন্দ সেই শেষ ঠিকানা! আয়াতটি তর্ক জোড়ে না, শুধু প্রশ্ন রাখে। উত্তরটা শ্রোতার উপর ছেড়ে দেয়: এ দুজন কি এক হতে পারে? আয়াতটি এসেছে সবার মালিকানার গনীমত থেকে গোপনে কিছু নেওয়ার বিরুদ্ধে সতর্কবাণীর ঠিক পরেই। তবু এর প্রশ্ন পৌঁছে যায় প্রতিটি গোপন সিদ্ধান্ত পর্যন্ত। পরীক্ষা সাধারণত লোকসমাজে হয় না। হয় সেই ছোট্ট জিনিসে, যা কেউ কোনোদিন গুনে দেখবে না। কেউ যখন দেখছে না, তখন আমি কার সন্তুষ্টির পিছু নিই? আর ঘরে ফেরার সময় আমার কাঁধে কী থাকে?",
+    "pointsEn": [
+      "When what pleases Allah and what pleases the people around me pull in different directions, which one usually decides what I do?",
+      "Is there anything in my keeping, money, time or a trust, that belongs to others and that I have started to treat as my own?",
+      "What small thing do I take, or leave undone, because I assume no one will ever count it?",
+      "If I came back today from everything I did this week, what would I be carrying?",
+      "Do I let myself think of two paths as roughly the same when the Qur'an asks plainly whether they could ever be alike?"
+    ],
+    "pointsBn": [
+      "আল্লাহর সন্তুষ্টি আর আশপাশের মানুষের খুশি যখন দুই দিকে টানে, তখন সাধারণত কোনটা আমার কাজ ঠিক করে দেয়?",
+      "আমার হাতে কি এমন কিছু আছে, টাকা, সময় বা কোনো আমানত, যা আসলে অন্যের হক, অথচ আমি নিজের মতো করে ব্যবহার করতে শুরু করেছি?",
+      "কেউ কোনোদিন হিসাব নেবে না ভেবে আমি কোন ছোট জিনিসটা নিয়ে নিই, বা কোন কাজটা ফেলে রাখি?",
+      "এ সপ্তাহের সব কাজ সেরে আজ যদি ফিরতে হতো, আমার কাঁধে কী থাকত?",
+      "কুরআন যেখানে সোজা প্রশ্ন করছে দুটো পথ কি কখনো এক হতে পারে, সেখানে আমি কি মনে মনে দুটোকে প্রায় একই ধরে নিই?"
+    ],
+    "lessonEn": "Seek what pleases Allah in hidden choices as well as public ones, and never take what belongs to others, for the two paths do not end alike.",
+    "lessonBn": "প্রকাশ্য কাজের মতো গোপন সিদ্ধান্তেও আল্লাহর সন্তুষ্টি খুঁজুন, আর অন্যের হক কখনো নিজের করে নেবেন না, কারণ দুই পথের শেষ এক নয়।"
   }
 };
 
