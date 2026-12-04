@@ -42043,6 +42043,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Rescue and victory both come from Allah: sometimes He breaks what threatens you, sometimes He simply sends it home empty-handed. Recognise both as His help.",
     "lessonBn": "উদ্ধার আর বিজয় দুটোই আল্লাহর কাছ থেকে আসে: কখনো তিনি বিপদটাকে ভেঙে দেন, কখনো শুধু খালি হাতে ফিরিয়ে দেন। দুটোকেই তাঁর সাহায্য বলে চিনুন।"
+  },
+  "2:279": {
+    "reflectionEn": "One verse earlier the lenders were called believers and told to let go of the riba still owed to them. Now the other road is shown. If you do not, then know there is war from Allah and His Messenger. A creditor usually counts himself the strong side of a deal: he holds the paper and waits for the date. A single clause turns that around. Whoever keeps the increase stands opposite the Almighty, with no strength for such a fight. And the same sentence leaves a door open. Repent, and your capital is yours. You wrong no one, and no one wrongs you. Nothing fair is taken away, only the excess. So what am I still holding on to?",
+    "reflectionBn": "আগের আয়াতে পাওনাদারদের মুমিন বলে ডাকা হয়েছিল, আর বলা হয়েছিল, যে সুদ এখনো পাওনা আছে তা ছেড়ে দাও। এবার দেখানো হচ্ছে অন্য পথটা। যদি না ছাড়ো, তবে জেনে রাখো, আল্লাহ ও তাঁর রাসূলের পক্ষ থেকে যুদ্ধ। লেনদেনে পাওনাদার সাধারণত নিজেকেই শক্ত পক্ষ ভাবে। দলিল তার হাতে, সে শুধু তারিখের অপেক্ষায়। একটি বাক্য সেই হিসাব উল্টে দেয়। যে বাড়তিটুকু আঁকড়ে থাকে, সে দাঁড়ায় মহাপরাক্রমশালীর মুখোমুখি, অথচ এমন লড়াইয়ের কোনো শক্তি তার নেই। আবার একই বাক্যে একটা দরজা খোলা থাকে। তওবা করলে মূলধন আপনারই। আপনি কারও উপর জুলুম করবেন না, কেউ আপনার উপরও করবে না। ন্যায্য কিছুই কেড়ে নেওয়া হয় না, যায় শুধু বাড়তিটুকু। তাহলে আমি এখনো কী আঁকড়ে ধরে আছি?",
+    "pointsEn": [
+      "Is any part of what I earn or am owed an increase I would let go of if I first asked whether Allah permits it?",
+      "When I picture standing against Allah and His Messenger over a sum of money, does the sum still look worth keeping?",
+      "Do I put off repentance because it feels like losing everything, when the verse promises that what is fairly mine stays mine?",
+      "In my dealings, do I keep both halves of the measure: taking no more than my due, and wronging no one who owes me?",
+      "Whose hardship could I ease by waiting, now that the verse has told me exactly what I may rightly ask for?"
+    ],
+    "pointsBn": [
+      "আমার আয় বা পাওনার কোনো অংশ কি এমন বাড়তি, যা আল্লাহ অনুমতি দেন কি না আগে জিজ্ঞেস করলে আমি ছেড়ে দিতাম?",
+      "কিছু টাকার জন্য আল্লাহ ও তাঁর রাসূলের বিপক্ষে দাঁড়ানোর ছবিটা মনে আনলে টাকাটা কি তখনো রেখে দেওয়ার মতো মনে হয়?",
+      "তওবাকে কি আমি সব হারানো ভেবে পিছিয়ে দিই, অথচ আয়াত কথা দিচ্ছে, যা ন্যায্যভাবে আমার তা আমারই থাকবে?",
+      "লেনদেনে আমি কি মাপের দুই দিকই ঠিক রাখি: নিজের হকের বেশি নিই না, আর যে আমার কাছে ঋণী তার উপরও জুলুম করি না?",
+      "আমি ন্যায্যভাবে ঠিক কতটুকু চাইতে পারি, আয়াত তা বলে দিয়েছে। এখন অপেক্ষা করে কার কষ্ট আমি হালকা করতে পারি?"
+    ],
+    "lessonEn": "Leave every gain Allah has forbidden, however firmly it is owed; repentance does not strip you of what is fairly yours, it removes only what was never yours.",
+    "lessonBn": "আল্লাহ যে লাভ হারাম করেছেন, যত পাকা পাওনাই হোক, তা ছেড়ে দিন। তওবা আপনার ন্যায্য সম্পদ কেড়ে নেয় না, সরিয়ে দেয় শুধু সেটুকু, যা কখনো আপনার ছিল না।"
   }
 };
 

@@ -17247,6 +17247,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:279": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seventeen Words, Two Roads",
+          "bn": "সতেরো শব্দ, দুই পথ"
+        },
+        "p": [
+          {
+            "en": "Fa-in lam taf'alu fa-'dhanu bi-harbin min Allahi wa rasulih: and if you do not, then be informed of a war from Allah and His Messenger. The verse is seventeen Arabic words, and its first letter ties it to 2:278, which called the believers to fear Allah and leave whatever riba was still owed to them. At-Tabari glosses the opening plainly: if you do not leave what remains of riba. The Muyassar puts it a little more widely: if you are not held back from what Allah has forbidden you.",
+            "bn": "ফাইল লাম তাফআলূ ফা'যানূ বিহারবিম মিনাল্লাহি ওয়া রাসূলিহ: আর যদি তোমরা তা না করো, তবে আল্লাহ ও তাঁর রাসূলের পক্ষ থেকে যুদ্ধের কথা জেনে নাও। আরবিতে আয়াতটি সতেরো শব্দের। শুরুর 'ফা' অক্ষরটিই একে বেঁধে রেখেছে ২:২৭৮-এর সঙ্গে, যেখানে মুমিনদের ডেকে বলা হয়েছিল আল্লাহকে ভয় করতে আর পাওনা সুদের বাকিটুকু ছেড়ে দিতে। তাবারী শুরুর অংশটা সোজা ভাষায় খুলে বলেন: যদি সুদের বাকি অংশ না ছাড়ো। মুয়াসসার কথাটা একটু বড় পরিসরে রাখে: আল্লাহ যা নিষেধ করেছেন, তা থেকে যদি বিরত না হও।"
+          },
+          {
+            "en": "Then the sentence turns: wa-in tubtum fa-lakum ru'usu amwalikum la tazlimuna wa la tuzlamun, and if you repent, you have your capital, you do no wrong and are not wronged. A threat and an offer sit side by side. Ma'arif al-Qur'an says the warning is so severe that no warning of the same severity appears anywhere in the Qur'an for any other sin, however great, except disbelief. The second half then shows how little the lender is actually asked to give up.",
+            "bn": "তারপর বাক্যটা মোড় নেয়: ওয়া ইন তুবতুম ফালাকুম রুঊসু আমওয়ালিকুম লা তাযলিমূনা ওয়া লা তুযলামূন, আর যদি তওবা করো, তবে তোমাদের মূলধন তোমাদেরই। তোমরা জুলুম করবে না, তোমাদের উপরও জুলুম হবে না। হুমকি আর প্রস্তাব পাশাপাশি। মাআরিফুল কুরআন বলে, সতর্কবাণীটা এত কঠোর যে কুফর ছাড়া আর কোনো গুনাহের বেলায়, তা যত বড়ই হোক, কুরআনের কোথাও এমন কঠোর সতর্কবাণী আসেনি। আয়াতের দ্বিতীয় অর্ধেক আবার দেখিয়ে দেয়, পাওনাদারকে আসলে কত অল্প ছাড়তে বলা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Be Certain, or Announce It",
+          "bn": "নিজে জানো, নাকি জানিয়ে দাও"
+        },
+        "p": [
+          {
+            "en": "The verb fa-'dhanu is read in two ways. Most readers have it short, from idhn, knowing: be informed, be certain. Al-Baghawi glosses it: know it yourselves and be sure of war, and at-Tabari relays Ibn Abbas: be certain of war. Hamza, and Asim in Abu Bakr's transmission, read it long, fa-'adhinu: announce to others that you are at war with Allah and His Messenger. Al-Baghawi traces the word to udhun, the ear: let it fall into people's ears.",
+            "bn": "ফা'যানূ ক্রিয়াটি দুইভাবে পড়া হয়। বেশির ভাগ কারী পড়েন হ্রস্ব করে, ইযন থেকে, যার অর্থ জানা: জেনে নাও, নিশ্চিত হও। বাগাভীর ব্যাখ্যা: তোমরা নিজেরা জেনে নাও, যুদ্ধের ব্যাপারে নিশ্চিত হও। তাবারীও ইবন আব্বাস (রাঃ)-এর কথা আনেন: যুদ্ধের ব্যাপারে নিশ্চিত হও। হামযা, আর আবু বকরের বর্ণনায় আসিম, পড়েন দীর্ঘ করে, ফাআযিনূ। তখন অর্থ দাঁড়ায়: অন্যদের জানিয়ে দাও যে তোমরা আল্লাহ ও তাঁর রাসূলের সঙ্গে যুদ্ধে আছ। বাগাভী শব্দটির মূল খুঁজে পান উযুন, অর্থাৎ কানে: কথাটা মানুষের কানে পৌঁছে দাও।"
+          },
+          {
+            "en": "At-Tabari, who gives the short reading to the readers of Madinah and the long one to most readers of Kufa, prefers the short, and his reasoning is legal. The one who persists in riba is the one against whom war is declared, not the one who declares it; whatever he announces, the ruling on him stays the same. The reports he gathers, he says, all show that the phrase is Allah's notice of war to them, not an order to notify others.",
+            "bn": "তাবারী জানান, হ্রস্ব পাঠ মদীনার কারীদের, আর দীর্ঘ পাঠ কুফার অধিকাংশ কারীর। তিনি নিজে হ্রস্ব পাঠকে অগ্রাধিকার দেন, আর তাঁর যুক্তি আইনি। যে সুদে অটল থাকে, যুদ্ধের ঘোষণা তার বিরুদ্ধেই, সে ঘোষণাকারী নয়। সে যা-ই ঘোষণা করুক, তার বিধান একই থাকে। তাবারী বলেন, তাঁর জড়ো করা সব বর্ণনাই দেখায় যে কথাটা তাদের প্রতি আল্লাহর যুদ্ধের ঘোষণা, অন্যদের জানানোর হুকুম নয়।"
+          },
+          {
+            "en": "Al-Qurtubi records the other side. Abu Ali and others preferred the long reading, he reports, because people ordered to inform others of something must already know it: their informing contains their knowing, while their knowing does not contain any informing. Al-Qurtubi leaves the two preferences side by side. Whichever reading is followed, the person who keeps the riba cannot later say that no one told him.",
+            "bn": "কুরতুবী অন্য পক্ষের কথাও লিখে রাখেন। তিনি জানান, আবু আলী ও আরও কেউ কেউ দীর্ঘ পাঠকে অগ্রাধিকার দিয়েছেন। তাঁদের যুক্তি: যাদের হুকুম দেওয়া হয় অন্যকে জানাতে, তারা নিজেরা তো অবশ্যই জানে। জানানোর ভেতরে জানা থাকে, কিন্তু জানার ভেতরে জানানো থাকে না। কুরতুবী দুই মত পাশাপাশি রেখে দেন। যে পাঠই ধরা হোক, সুদ আঁকড়ে থাকা মানুষটি পরে বলতে পারবে না যে তাকে কেউ জানায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which War Is Meant?",
+          "bn": "এ কোন যুদ্ধের কথা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens with the plainest answer: this is a threat in case they do not leave riba, and war is what leads to killing. He then adds, under the words it was said, a reading that leaves the battlefield aside: if you do not stop, you are at war with Allah and His Messenger, meaning enemies. Al-Baghawi relays from the scholars of meaning a division of the phrase into two parts: the war of Allah is the Fire, and the war of His Messenger is the sword.",
+            "bn": "কুরতুবী শুরু করেন সবচেয়ে সরল উত্তর দিয়ে: সুদ না ছাড়লে এ এক হুমকি, আর যুদ্ধ মানেই হত্যার দিকে টেনে নেওয়া। তারপর 'বলা হয়েছে' কথাটি জুড়ে তিনি এমন এক ব্যাখ্যা আনেন, যেখানে রণক্ষেত্রের ছবি নেই: যদি বিরত না হও, তবে তোমরা আল্লাহ ও তাঁর রাসূলের সঙ্গে যুদ্ধে আছ, অর্থাৎ তাঁদের শত্রু। বাগাভী অর্থবিশারদ আলেমদের থেকে কথাটির দুই ভাগ বর্ণনা করেন। আল্লাহর যুদ্ধ হলো জাহান্নাম, আর তাঁর রাসূলের যুদ্ধ হলো তরবারি।"
+          },
+          {
+            "en": "A third line places the war on the Day of Resurrection. Through Sa'id ibn Jubayr, at-Tabari and Ibn Kathir relay Ibn Abbas: it will be said on that Day to the consumer of riba, take up your weapon for war. As-Sa'di draws out the weight of the threat: whoever is not restrained by Allah's admonition opposes his Lord and wars against Him, yet he is weak, with no hands for a war against the Mighty, the Wise, who gives the wrongdoer time but does not neglect him.",
+            "bn": "তৃতীয় এক ব্যাখ্যা যুদ্ধটাকে নিয়ে যায় কিয়ামতের দিনে। সাঈদ ইবন জুবাইরের সূত্রে তাবারী ও ইবন কাসীর ইবন আব্বাস (রাঃ)-এর কথা আনেন: সেদিন সুদখোরকে বলা হবে, যুদ্ধের জন্য তোমার অস্ত্র তুলে নাও। সা'দী হুমকিটার ভার খুলে দেখান। আল্লাহর উপদেশে যে থামে না, সে তার রবের বিরোধিতা করে, তাঁর বিরুদ্ধে লড়ে। অথচ সে দুর্বল। মহাপরাক্রমশালী, প্রজ্ঞাময়ের বিরুদ্ধে লড়ার কোনো সাধ্য তার নেই। তিনি জালিমকে সময় দেন, কিন্তু ছেড়ে দেন না।"
+          },
+          {
+            "en": "Al-Qurtubi tells a story through Ibn Bukayr. A man had sworn his wife's divorce if anything worse than wine ever entered a human belly, and he asked Malik ibn Anas about it. Malik twice sent him away to come back later, then told him that his wife was divorced: he had searched Allah's Book and His Prophet's Sunnah and found nothing worse than riba, because Allah had declared war over it. Al-Qurtubi concludes that the verse shows consuming riba to be a major sin, with no disagreement on that.",
+            "bn": "কুরতুবী ইবন বুকাইরের সূত্রে একটি ঘটনা বলেন। এক লোক কসম খেয়েছিল, মদের চেয়ে খারাপ কিছু যদি মানুষের পেটে ঢোকে, তবে তার স্ত্রী তালাক। সে মালিক ইবন আনাসের কাছে মাসআলাটা জানতে এল। মালিক দুবার তাকে ফিরিয়ে দিলেন, পরে আসতে বললেন। তারপর জানালেন, তোমার স্ত্রী তালাক হয়ে গেছে। তিনি আল্লাহর কিতাব আর নবীর সুন্নাহ খুঁজে দেখেছেন, সুদের চেয়ে খারাপ কিছু পাননি, কারণ এর জন্য আল্লাহ যুদ্ধের ঘোষণা দিয়েছেন। কুরতুবীর সিদ্ধান্ত: আয়াতটি দেখায় সুদ খাওয়া কবীরা গুনাহ, আর এতে কোনো মতভেদ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Spoken in Their Own Age",
+          "bn": "নিজ যুগের মুখে বলা কথা"
+        },
+        "p": [
+          {
+            "en": "Some early authorities read the war as something a Muslim ruler would act on. At-Tabari and Ibn Kathir relay through Ali ibn Abi Talha, and al-Qurtubi also cites, that Ibn Abbas said: whoever persists in riba and does not leave it, the leader of the Muslims must call him to repent; if he stops, well, and if not, his neck is struck. Qatada and ar-Rabi' ibn Anas said that Allah threatened them with killing. Ibn Kathir relays from al-Hasan and Ibn Sirin that the money-changers of their day consumed riba, and that a just ruler would have called them to repent.",
+            "bn": "প্রথম যুগের কোনো কোনো আলেম যুদ্ধটাকে এমনভাবে পড়েছেন, যেন মুসলিম শাসক এর উপর ব্যবস্থা নেবেন। তাবারী ও ইবন কাসীর আলী ইবন আবী তালহার সূত্রে, আর কুরতুবীও, ইবন আব্বাস (রাঃ)-এর কথা আনেন: যে সুদে অটল থাকে, ছাড়ে না, মুসলমানদের ইমামের দায়িত্ব তাকে তওবা করতে বলা। থামলে ভালো, নইলে তার গর্দান নেওয়া হবে। কাতাদা ও রাবী ইবন আনাস বলেছেন, আল্লাহ তাদের হত্যার হুমকি দিয়েছেন। ইবন কাসীর হাসান বসরী ও ইবন সীরীন থেকে আনেন যে তাঁদের যুগের মুদ্রা-বিনিময়কারীরা সুদ খেত, আর ন্যায়পরায়ণ শাসক থাকলে তাদের তওবা করতে বলতেন।"
+          },
+          {
+            "en": "Al-Qurtubi adds the view of Ibn Khuwayzmindad: if the people of a town agreed on riba, holding it lawful, they would be apostates, and if they did not hold it lawful, the ruler could still fight them. Ma'arif al-Qur'an likewise separates the one who denies that riba is forbidden from the one who keeps practising it without holding it lawful. These are the words of jurists and early authorities about rulers and communities in their own times, and they are kept here as those scholars said them, without being carried any further.",
+            "bn": "কুরতুবী যোগ করেন ইবন খুওয়াইযমিনদাদের মত। কোনো জনপদের মানুষ যদি সুদকে হালাল মনে করে তাতে একমত হয়, তারা মুরতাদ গণ্য হবে। আর হালাল মনে না করলেও শাসক তাদের বিরুদ্ধে লড়তে পারবেন। মাআরিফুল কুরআনও দুইজনকে আলাদা করে। একজন অস্বীকার করে যে সুদ হারাম। অন্যজন হালাল মনে না করেও তা চালিয়ে যায়। এগুলো ফকীহ ও প্রথম যুগের আলেমদের কথা, তাঁদের নিজ নিজ যুগের শাসক আর জনপদ নিয়ে। এখানে সেগুলো রাখা হলো তাঁরা যেভাবে বলেছেন সেভাবেই, এর বাইরে টেনে নেওয়া হয়নি।"
+          },
+          {
+            "en": "This needs saying plainly. The verse addresses those who persist in riba after its prohibition has reached them, and it names no group, trade or nation as its target. It licenses nothing against any living person, institution or community, and it gives no individual any right to act on its threat. As-Sa'di's reading is the safer frame: the person who holds on to riba is the weak party, facing the Almighty. The verse asks each reader to look at his own wealth first.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তাদের উদ্দেশে, যারা নিষেধাজ্ঞা পৌঁছানোর পরও সুদে অটল থাকে। কোনো গোষ্ঠী, পেশা বা জাতিকে এটি নিশানা বানায়নি। জীবিত কোনো মানুষ, প্রতিষ্ঠান বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না, আর এর হুমকি কার্যকর করার কোনো অধিকারও কোনো ব্যক্তিকে দেয় না। সা'দীর ব্যাখ্যাটিই নিরাপদ পথ: সুদ আঁকড়ে থাকা মানুষটিই দুর্বল পক্ষ, দাঁড়িয়ে আছে মহাপরাক্রমশালীর মুখোমুখি। আয়াত প্রত্যেক পাঠককে বলে, আগে নিজের সম্পদের দিকে তাকান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Capital, and Not a Coin More",
+          "bn": "মূলধন, এক পয়সাও বেশি নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-in tubtum: and if you repent. At-Tabari reads it as leaving the consumption of riba and turning back to Allah, as does the Muyassar. Al-Baghawi gives the repentance a narrower object: ceasing to treat riba as lawful. Then fa-lakum ru'usu amwalikum, your capital is yours. Qatada, in at-Tabari, says their capital was granted to them when this verse came down, while the profit and the excess were not theirs, and they should take none of it.",
+            "bn": "ওয়া ইন তুবতুম: আর যদি তওবা করো। তাবারী এর অর্থ করেন সুদ খাওয়া ছেড়ে আল্লাহর দিকে ফিরে আসা, মুয়াসসারও তাই বলে। বাগাভী তওবার বিষয়টা আরও নির্দিষ্ট করেন: সুদকে হালাল মনে করা ছেড়ে দেওয়া। তারপর ফালাকুম রুঊসু আমওয়ালিকুম, তোমাদের মূলধন তোমাদেরই। তাবারীর বর্ণনায় কাতাদা বলেন, আয়াত নাজিল হওয়ার সময় তাদের মূলধন তাদের দেওয়া হলো। লাভ আর বাড়তিটুকু তাদের নয়, তা থেকে কিছু নেওয়াও তাদের উচিত নয়।"
+          },
+          {
+            "en": "La tazlimuna wa la tuzlamun: you do no wrong and are not wronged. Ibn Kathir explains: no wrong done by taking the increase, and none suffered by losing the capital; you have what you gave, nothing added and nothing removed. As-Sa'di and the Muyassar say the same, and at-Tabari relays a two-word gloss from Ibn Abbas: you do no wrong, by charging riba, and are not wronged, by being shortchanged. At-Tabari adds that the debtor who withholds the increase wrongs no one, because it was never the lender's right.",
+            "bn": "লা তাযলিমূনা ওয়া লা তুযলামূন: তোমরা জুলুম করবে না, তোমাদের উপরও জুলুম হবে না। ইবন কাসীরের ব্যাখ্যা: বাড়তি নিয়ে তোমরা জুলুম করবে না, আবার মূলধন হারিয়ে জুলুমের শিকারও হবে না। যা দিয়েছিলে তা-ই পাবে, বেশিও না, কমও না। সা'দী ও মুয়াসসারও একই কথা বলেন। তাবারী ইবন আব্বাস (রাঃ) থেকে দুই শব্দের এক ব্যাখ্যা আনেন: সুদ নিয়ে জুলুম করবে না, কম পেয়ে জুলুমের শিকার হবে না। তাবারী আরও বলেন, যে ঋণী বাড়তিটুকু দেয় না, সে কারও উপর জুলুম করে না, কারণ ওই বাড়তি কখনো পাওনাদারের হকই ছিল না।"
+          },
+          {
+            "en": "Al-Qurtubi adds a possibility: not wronged by delay, since a well-off debtor's delay is itself a wrong, so that repayment comes with the riba dropped, much like a settlement. He points to the Prophet ﷺ asking Ka'b ibn Malik to drop half of what Ibn Abi Hadrad owed him. Al-Bukhari records the incident (457): their voices rose over the debt in the mosque, the Prophet ﷺ gestured to Ka'b to remove half, Ka'b agreed, and the debtor was told to rise and pay.",
+            "bn": "কুরতুবী আরও একটি সম্ভাবনার কথা বলেন: দেরির কারণে জুলুমের শিকার হবে না, কারণ সামর্থ্যবান ঋণীর দেরি করাও জুলুম। তখন সুদ বাদ দিয়ে ঋণ শোধ হয়, অনেকটা আপস-মীমাংসার মতো। উদাহরণ টানেন নবী ﷺ-এর সেই ঘটনা থেকে, যখন তিনি কা'ব ইবন মালিক (রাঃ)-কে বললেন ইবন আবী হাদরাদের কাছে পাওনার অর্ধেক ছেড়ে দিতে। বুখারী (৪৫৭) ঘটনাটি বর্ণনা করেছেন। মসজিদে পাওনা নিয়ে দুজনের গলা চড়ে গিয়েছিল। নবী ﷺ কা'বকে ইশারায় অর্ধেক ছাড়তে বললেন, কা'ব রাজি হলেন, আর ঋণীকে বলা হলো উঠে পাওনা শোধ করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Phrase in a Farewell Sermon",
+          "bn": "বিদায় হজের ভাষণে আয়াতের ভাষা"
+        },
+        "p": [
+          {
+            "en": "Abu Dawud records (3334) from Sulayman ibn Amr, from his father: \"I heard the Messenger of Allah ﷺ say in the Farewell Pilgrimage: Lo, all claims to usury of the pre-Islamic period have been abolished. You shall have your capital sums, deal not unjustly and you shall not be dealt with unjustly. Lo, all claims for blood-vengeance belonging to the pre-Islamic period have been abolished.\" He goes on to the first blood-claim remitted and the Prophet's ﷺ asking the people, three times, whether he had conveyed. The page gives no grading from Abu Dawud.",
+            "bn": "আবু দাউদ (৩৩৩৪) সুলাইমান ইবন আমর থেকে, তিনি তাঁর পিতা থেকে বর্ণনা করেন: \"বিদায় হজে আমি আল্লাহর রাসূল ﷺ-কে বলতে শুনেছি: শোনো, জাহিলিয়া যুগের সব সুদ বাতিল। তোমাদের মূলধন তোমাদের। তোমরা জুলুম করবে না, তোমাদের উপরও জুলুম হবে না। শোনো, জাহিলিয়া যুগের সব রক্তের দাবিও বাতিল।\" এরপর বর্ণনায় আসে প্রথম যে রক্তের দাবি তিনি ছেড়ে দেন তার কথা, আর তিনবার মানুষকে জিজ্ঞেস করা, আমি কি পৌঁছে দিয়েছি? পৃষ্ঠায় আবু দাউদের কোনো মান নির্ণয় নেই।"
+          },
+          {
+            "en": "The sermon takes this verse's closing words almost as they stand, and al-Qurtubi cites it directly under the verse. Ibn Kathir relays a longer form through Ibn Abi Hatim and Ibn Mardawayh, and at-Tabari has related reports from Qatada and ar-Rabi'; these come without a grading, so their extra wording is not used here. The settling of al-Abbas's old claims belongs to the article on 2:278.",
+            "bn": "ভাষণে এই আয়াতের শেষ কথাগুলো প্রায় হুবহু এসেছে, আর কুরতুবী আয়াতের নিচে সরাসরি এ হাদীস উদ্ধৃত করেন। ইবন কাসীর ইবন আবী হাতিম ও ইবন মারদাওয়াইহের সূত্রে এর দীর্ঘ রূপ আনেন, তাবারী আনেন কাতাদা ও রাবী থেকে কাছাকাছি বর্ণনা। এগুলোর কোনো মান নির্ণয় দেওয়া নেই, তাই সেসব বর্ণনার বাড়তি কথা এখানে নেওয়া হয়নি। আব্বাস (রাঃ)-এর পুরনো পাওনা ছেড়ে দেওয়ার প্রসঙ্গ ২:২৭৮-এর প্রবন্ধে।"
+          },
+          {
+            "en": "Al-Qurtubi's verdict that riba is a major sin rests on sound narrations he cites. Muslim records (89) from Abu Hurayra that the Messenger of Allah ﷺ said: \"Avoid the seven noxious things.\" It was said: What are they, Messenger of Allah? He replied: \"Associating anything with Allah, magic, killing of one whom God has declared inviolate without a just cause, consuming the property of an orphan, and consuming of usury, turning back when the army advances, and slandering chaste women who are believers, but unwary.\" Al-Bukhari (5962) records from Abu Juhayfa that the Prophet ﷺ cursed the consumer of riba and its payer.",
+            "bn": "সুদ কবীরা গুনাহ, কুরতুবীর এই রায়ের ভিত্তি তাঁর উদ্ধৃত সহীহ বর্ণনাগুলো। মুসলিম (৮৯) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"সাতটি ধ্বংসকারী জিনিস থেকে বেঁচে থাকো।\" জিজ্ঞেস করা হলো, হে আল্লাহর রাসূল, সেগুলো কী? তিনি বললেন: \"আল্লাহর সঙ্গে শিরক করা, জাদু, আল্লাহ যে প্রাণ হারাম করেছেন তা অন্যায়ভাবে হত্যা করা, ইয়াতীমের সম্পদ খাওয়া, সুদ খাওয়া, যুদ্ধের দিন পিঠ দেখিয়ে পালানো, আর উদাসীন সতী মুমিন নারীদের অপবাদ দেওয়া।\" বুখারী (৫৯৬২) আবু জুহাইফা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ সুদখোর ও সুদদাতাকে একই সঙ্গে লানত করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Hands for That War",
+          "bn": "সে যুদ্ধের সাধ্য কার"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi tells what followed when the verse came down. Banu Amr of Thaqif, and others who had dealt in riba, said: rather, we repent to Allah, for we have no hands for a war with Allah and His Messenger. They were content with their capital. Then Banu al-Mughirah complained of hardship and asked for time until the harvests came in, and the request was refused. The very next verse, 2:280, speaks to that refusal: if the debtor is in hardship, let there be respite until ease. The earlier dispute between the two tribes is told with 2:278.",
+            "bn": "আয়াত নাজিল হওয়ার পর কী ঘটল, বাগাভী তা জানান। সাকীফের বনু আমর আর সুদের লেনদেন করত এমন আরও কিছু লোক বলল: না, আমরা আল্লাহর কাছে তওবা করছি, আল্লাহ ও তাঁর রাসূলের সঙ্গে যুদ্ধের সাধ্য আমাদের নেই। তারা মূলধন নিয়েই সন্তুষ্ট হলো। তারপর বনু মুগীরা অভাবের কথা জানাল। তারা বলল, ফসল ওঠা পর্যন্ত আমাদের সময় দাও। সেই অনুরোধ মানা হলো না। ঠিক পরের আয়াত ২:২৮০ এই অস্বীকারের জবাব দেয়: ঋণী যদি অভাবে থাকে, তবে সচ্ছলতা পর্যন্ত অবকাশ দাও। দুই গোত্রের আগের বিরোধের কথা এসেছে ২:২৭৮-এর আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir's English abridgment ends the episode the same way: they said, we repent to Allah and leave what remains of our riba, and all of them left it. Al-Qurtubi adds that riba was forbidden in earlier revelations too, citing 4:161 and Shu'ayb's (AS) people in 11:87, who objected to being told what to do with their own wealth. Those verses describe past communities, and they license nothing against any people or community living today.",
+            "bn": "ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ ঘটনার শেষটা টানে একইভাবে। তারা বলল, আমরা আল্লাহর কাছে তওবা করছি, সুদের যা বাকি আছে ছেড়ে দিচ্ছি, আর সবাই তা ছেড়ে দিল। কুরতুবী যোগ করেন, আগের শরীয়তগুলোতেও সুদ হারাম ছিল। দলিল হিসেবে দেখান ৪:১৬১, আর ১১:৮৭-এ শুআইব (আঃ)-এর কওমকে, যারা নিজেদের সম্পদ নিয়ে কী করবে তা বলে দেওয়ায় আপত্তি তুলেছিল। ওই আয়াতগুলো অতীতের জাতিদের কথা বলে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি সেগুলো দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clearing What Is Already Held",
+          "bn": "হাতে আসা সম্পদ পরিষ্কার করা"
+        },
+        "p": [
+          {
+            "en": "Repentance raises a practical question: what of riba already taken unlawfully? What was received before the prohibition reached a person is treated under 2:275. For the rest, al-Qurtubi gives the position of those he calls our scholars. The repentant returns it to the one he took it from, and searches for him if he is absent; if there is no hope of finding him, he gives it in charity on his behalf. Where the amount is unclear, he estimates carefully until he no longer doubts that what remains with him is clean.",
+            "bn": "তওবা একটা বাস্তব প্রশ্ন সামনে আনে: অন্যায়ভাবে যে সুদ ইতিমধ্যে নেওয়া হয়ে গেছে, তার কী হবে? নিষেধাজ্ঞা পৌঁছানোর আগে যা নেওয়া হয়েছিল, তার আলোচনা ২:২৭৫-এ। বাকিটার ব্যাপারে কুরতুবী জানান তাঁদের মত, যাঁদের তিনি 'আমাদের আলেমগণ' বলেন। তওবাকারী যার কাছ থেকে নিয়েছে, তাকে ফিরিয়ে দেবে। সে উপস্থিত না থাকলে তাকে খুঁজবে। খুঁজে পাওয়ার আশা না থাকলে তার পক্ষ থেকে সদকা করে দেবে। পরিমাণ জানা না থাকলে যত্ন করে আন্দাজ করবে, যতক্ষণ না নিশ্চিত হয় যে হাতে যা রইল তা পরিষ্কার।"
+          },
+          {
+            "en": "A few questions to carry from the verse. Is any increase in what I am owed something I would let go of today if I first asked what Allah has ruled? When repentance looks like a loss, have I counted what the verse promises: capital kept whole, and no one wronged? Does the respite of the next verse reach my dealings, or only my reading? This article rules on no modern contract or institution; such questions belong to qualified scholars.",
+            "bn": "আয়াত থেকে কয়েকটি প্রশ্ন সঙ্গে নেওয়া যায়। আমার পাওনার মধ্যে এমন কোনো বাড়তি কি আছে, আল্লাহর বিধান আগে জিজ্ঞেস করলে যা আজই ছেড়ে দিতাম? তওবাকে যখন লোকসান মনে হয়, আয়াত কী কথা দিচ্ছে তা কি হিসাব করে দেখেছি? মূলধন অটুট থাকবে, কারও উপর জুলুম হবে না। পরের আয়াতের অবকাশ কি আমার লেনদেনে পৌঁছায়, নাকি শুধু পড়াতেই থেকে যায়? এ প্রবন্ধ আধুনিক কোনো চুক্তি বা প্রতিষ্ঠান নিয়ে রায় দেয় না। সে প্রশ্ন যোগ্য আলেমদের।"
+          }
+        ]
+      }
+    ]
+  },
   "2:281": {
     "sections": [
       {
