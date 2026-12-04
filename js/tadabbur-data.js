@@ -40725,6 +40725,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah opens this surah by swearing by the sky and its night star; look up at His creation as a witness to Him, never as a reader of your fortune.",
     "lessonBn": "আল্লাহ এ সূরা শুরু করেন আসমান আর তার রাতের তারার শপথে। তাঁর সৃষ্টির দিকে তাকান তাঁর সাক্ষী হিসেবে, কখনো নিজের ভাগ্য পড়ার জন্য নয়।"
+  },
+  "88:9": {
+    "reflectionEn": "Two Arabic words: with its striving, content. A face on that Day looks back at what it worked for, and is at peace with it. How many of my efforts could I say that of today? I run hard after things that leave me tired and empty, and I drop the small acts that would have lasted. The Qur'an says that striving is seen, written down and appreciated, and also that some striving goes astray while its owner thinks he is doing well. Effort alone settles nothing; its direction does. If today's effort were the effort I had to look back on that Day, would I be content with it, or would I wish I had run another way?",
+    "reflectionBn": "আরবিতে মাত্র দুটি শব্দ: নিজের চেষ্টায় সন্তুষ্ট। সেদিন একটি মুখ পেছন ফিরে দেখে, কীসের পেছনে সে খেটেছিল, আর তাতে সে শান্ত। আমার আজকের চেষ্টাগুলোর কয়টা সম্পর্কে এ কথা বলা যায়? যা শেষে শুধু ক্লান্তি আর শূন্যতা রেখে যায়, তার পেছনে আমি প্রাণপণে ছুটি। আর যে ছোট আমলগুলো টিকে থাকত, সেগুলো মাঝপথে ছেড়ে দিই। কুরআন বলে, চেষ্টা দেখা হয়, লিখে রাখা হয়, তার কদর করা হয়। আবার এ-ও বলে, কিছু চেষ্টা পথ হারায়, অথচ মানুষটি ভাবে সে ভালোই করছে। শুধু খাটুনিতে কিছু ঠিক হয় না, ঠিক হয় তার দিক দিয়ে। আজকের চেষ্টাই যদি সেদিন আমাকে ফিরে দেখতে হয়, আমি কি তাতে সন্তুষ্ট থাকব, নাকি আফসোস করব যে অন্য দিকে ছুটলেই ভালো হতো?",
+    "pointsEn": [
+      "Of everything I worked hard at this week, which part would I be content to see again on that Day?",
+      "Where am I running hard in a direction I have never really chosen, only drifted into?",
+      "Is there a good effort I gave up because nobody noticed it, though nothing of it goes unrecorded?",
+      "Do I measure my effort by how tired it leaves me, or by where it is taking me?",
+      "What one small act could I begin today that I would be glad to meet again later?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে যা কিছুর পেছনে খেটেছি, তার কোন অংশটা সেদিন আবার দেখলে আমি সন্তুষ্ট হব?",
+      "কোন দিকে আমি প্রাণপণে ছুটছি, অথচ দিকটা কখনো নিজে বেছে নিইনি, স্রোতে ভেসে এসে পড়েছি?",
+      "কেউ খেয়াল করেনি বলে কোনো ভালো চেষ্টা কি ছেড়ে দিয়েছি, অথচ তার কিছুই লেখার বাইরে থাকে না?",
+      "আমার চেষ্টাকে আমি কী দিয়ে মাপি: কতটা ক্লান্ত হলাম তা দিয়ে, নাকি চেষ্টাটা আমাকে কোথায় নিয়ে যাচ্ছে তা দিয়ে?",
+      "আজ এমন কোন ছোট আমল শুরু করতে পারি, পরে যার সঙ্গে আবার দেখা হলে আমি খুশি হব?"
+    ],
+    "lessonEn": "Aim your effort now at what you will be content to look back on, because striving is seen, recorded and met again on that Day.",
+    "lessonBn": "এখনই নিজের চেষ্টাকে সেই দিকে চালান, যা ফিরে দেখে আপনি সন্তুষ্ট হতে পারবেন, কারণ চেষ্টা দেখা হয়, লিখে রাখা হয়, আর সেদিন তার সঙ্গে আবার দেখা হবে।"
   }
 };
 

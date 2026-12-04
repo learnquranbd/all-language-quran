@@ -463,6 +463,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "88:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Effort Placed Before Contentment",
+          "bn": "সন্তুষ্টির আগে চেষ্টা"
+        },
+        "p": [
+          {
+            "en": "Li-sa'yiha radiyah: with their striving, content. The verse is two Arabic words long, and it carries on the sentence that 88:8 began, about faces glad with bliss on that Day. What the commentators say about these two words, from at-Tabari to as-Sa'di, is set out on the page for 88:8, and this page does not go over it again. It looks instead at the two words themselves, at where else the Qur'an uses them, and at what they ask of a reader who is still striving.",
+            "bn": "লিসা'ইহা রাদিয়াহ: নিজেদের চেষ্টায় সন্তুষ্ট। আয়াতটি আরবিতে মাত্র দুই শব্দের। ৮৮:৮ আয়াত যে বাক্য শুরু করেছিল, সেদিন আনন্দে উজ্জ্বল কিছু মুখের কথা, এ আয়াত সেটাকেই এগিয়ে নেয়। তাবারী থেকে সা'দী পর্যন্ত তাফসীরকারেরা এই দুই শব্দ নিয়ে কী বলেছেন, তা ৮৮:৮ আয়াতের পাতায় সাজানো আছে, এখানে আর তার পুনরাবৃত্তি হবে না। এ পাতা বরং তাকাবে শব্দ দুটির দিকে, কুরআনের আর কোথায় এগুলো এসেছে সেদিকে, আর যে পাঠক এখনো চেষ্টার ভেতরেই আছেন, তাঁর কাছে এরা কী চায় সেদিকে।"
+          },
+          {
+            "en": "The order of the Arabic is worth noticing. Li-sa'yiha, for their striving, comes first, and radiyah, content, comes last, and the translation used in this app keeps that order: with their effort they are satisfied. The suffix ha, their, points back to the faces of 88:8, so the striving is their own and nobody else's. The verse does not say what the striving was, how long it lasted or how hard it felt. It names only that there was striving, and that at the end it left them content.",
+            "bn": "আরবি শব্দের ক্রমটাও খেয়াল করার মতো। আগে আসে লিসা'ইহা, নিজেদের চেষ্টার জন্য, আর শেষে রাদিয়াহ, সন্তুষ্ট। এই অ্যাপে ব্যবহৃত অনুবাদও সে ক্রম রেখেছে: নিজেদের চেষ্টা-সাধনার জন্য সন্তুষ্ট। শব্দের শেষে যুক্ত 'হা' মানে তাদের, আর তা ফিরে যায় ৮৮:৮ আয়াতের মুখগুলোর দিকে। চেষ্টাটা তাই তাদের নিজেদের, অন্য কারও নয়। চেষ্টাটা কী ছিল, কতদিন চলেছিল, কতটা কষ্টের ছিল, আয়াত তা বলে না। শুধু বলে, চেষ্টা ছিল, আর শেষে সে চেষ্টা তাদের সন্তুষ্ট রেখে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Root That Also Runs",
+          "bn": "যে ধাতু দৌড়ও বোঝায়"
+        },
+        "p": [
+          {
+            "en": "Sa'y comes from the root s-'-y, and the Qur'an uses that root for bodily movement as well as for work. In 28:20 a man comes from the farthest end of the city, yas'a, running, to warn Musa (AS) that the chiefs are conferring to kill him. In 36:20 another man comes from the farthest end of a city, again yas'a, to tell his people to follow the messengers. In 20:20 the staff that Musa (AS) throws down becomes a snake, tas'a, moving swiftly.",
+            "bn": "সা'য়ি শব্দটি এসেছে স-আ-ই ধাতু থেকে। কুরআনে এই ধাতু যেমন কাজের জন্য আসে, তেমনি শরীরের চলাফেরার জন্যও আসে। ২৮:২০ আয়াতে নগরের দূর প্রান্ত থেকে এক লোক ইয়াস'আ, ছুটে আসে মূসা (আঃ)-কে সাবধান করতে: নেতারা তাঁকে হত্যার পরামর্শ করছে। ৩৬:২০ আয়াতেও আরেক নগরের দূর প্রান্ত থেকে একজন আসে, আবারও ইয়াস'আ, নিজের লোকদের বলতে, তোমরা রাসূলদের অনুসরণ করো। আর ২০:২০ আয়াতে মূসা (আঃ) লাঠি ছুড়ে ফেলতেই তা হয়ে যায় সাপ, তাস'আ, ছুটোছুটি করছে।"
+          },
+          {
+            "en": "The root also names effort that has a destination. In 62:9 the believers are told that when the call to prayer is made on the day of Jumu'ah, fa-s'aw ila dhikr Allah: proceed to the remembrance of Allah, and leave trade. In 37:102 the son of Ibrahim (AS) is said to have reached as-sa'y with his father, which the translation renders as the age of exertion. In these verses the word carries both a pace and a direction: it is effort on its way somewhere.",
+            "bn": "এই ধাতু এমন চেষ্টার কথাও বলে, যার একটা গন্তব্য আছে। ৬২:৯ আয়াতে মু'মিনদের বলা হয়েছে, জুমু'আর দিনে নামাজের ডাক এলে ফাস'আও ইলা যিকরিল্লাহ: আল্লাহর স্মরণের দিকে ধাবিত হও, আর বেচাকেনা ছেড়ে দাও। ৩৭:১০২ আয়াতে ইবরাহীম (আঃ)-এর ছেলে সম্পর্কে বলা হয়েছে, সে বাবার সঙ্গে আস-সা'য়ি পর্যন্ত পৌঁছল, অনুবাদে যার অর্থ বাবার সঙ্গে খাটাখাটুনি করার বয়স। এসব আয়াতে শব্দটির মধ্যে গতিও আছে, দিকও আছে। সা'য়ি এমন চেষ্টা, যা কোথাও না কোথাও যাচ্ছে।"
+          },
+          {
+            "en": "The broadest use stands in 53:39 to 53:41, which have their own page: that there is nothing for a person except what he strove for, that his striving will be seen, and that he will then be recompensed with the fullest recompense. Ma sa'a and sa'yahu there come from the same root as sa'yiha here. Those verses state the rule in general terms. 88:9 shows one face at its end, already looking at what its striving has become, and content with what it sees.",
+            "bn": "সবচেয়ে ব্যাপক ব্যবহার ৫৩:৩৯ থেকে ৫৩:৪১ আয়াতে, যার আলোচনা আলাদা পাতায় আছে। সেখানে বলা হয়েছে, মানুষ যা পাওয়ার জন্য চেষ্টা করে তা ছাড়া তার আর কিছু নেই। তার চেষ্টা শীঘ্রই দেখানো হবে। তারপর তাকে দেওয়া হবে পূর্ণ প্রতিফল। সেখানকার মা সা'আ আর সা'য়াহু আর এখানকার সা'য়িহা একই ধাতুর শব্দ। ওই আয়াতগুলো নিয়মটা বলে সাধারণভাবে। আর ৮৮:৯ আয়াত দেখায় শেষ প্রান্তে দাঁড়ানো একটি মুখ, যে নিজের চেষ্টার পরিণতির দিকে তাকিয়ে আছে, আর যা দেখছে তাতে সে সন্তুষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Striving Seen, Written, Thanked",
+          "bn": "দেখা, লেখা, কদর পাওয়া চেষ্টা"
+        },
+        "p": [
+          {
+            "en": "Other verses say what becomes of striving that is accepted. In 17:19, whoever desires the Hereafter and strives for it with the striving due to it, while a believer, kana sa'yuhum mashkura: their striving is appreciated. The verse sets three things in a row: the aim, the effort fitted to that aim, and faith. The same two words return in 76:22, this time spoken to the people of the Garden: this is a reward for you, and your striving has been appreciated.",
+            "bn": "গৃহীত চেষ্টার পরিণতি কী, অন্য কিছু আয়াত তা বলে দেয়। ১৭:১৯ আয়াতে আছে: যে আখিরাত চায়, তার জন্য যতটা চেষ্টা দরকার ততটা করে, আর সে মু'মিনও, কানা সা'য়ুহুম মাশকূরা, তাদের চেষ্টার কদর করা হবে। আয়াতটি তিনটি জিনিস পরপর সাজায়: লক্ষ্য, লক্ষ্যের উপযোগী চেষ্টা, আর ঈমান। এই দুটি শব্দই আবার ফিরে আসে ৭৬:২২ আয়াতে, এবার জান্নাতবাসীদের উদ্দেশে: এটাই তোমাদের প্রতিদান, আর তোমাদের চেষ্টার কদর করা হয়েছে।"
+          },
+          {
+            "en": "21:94 adds that nothing of such striving is denied: whoever does righteous deeds while a believer, fa-la kufrana li-sa'yihi, there will be no denial of his striving, and We are recording it for him. Li-sa'yihi, with the same preposition and the same noun, stands very close in form to li-sa'yiha in 88:9. One verse says the striving is written down and will not be denied. The other shows the face that did the striving, content with it when it is met again.",
+            "bn": "২১:৯৪ আয়াত যোগ করে, এমন চেষ্টার কিছুই অস্বীকার করা হয় না। যে মু'মিন অবস্থায় নেক আমল করে, ফালা কুফরানা লিসা'য়িহি, তার চেষ্টা অস্বীকৃত হবে না, আর আমি তা তার জন্য লিখে রাখছি। লিসা'য়িহি শব্দে একই অব্যয়, একই বিশেষ্য, গড়নে ৮৮:৯ আয়াতের লিসা'ইহার খুব কাছাকাছি। এক আয়াত বলে, চেষ্টা লেখা থাকে, অস্বীকার করা হবে না। অন্য আয়াত দেখায় সেই মুখ, যে চেষ্টাটা করেছিল, আর আবার দেখা হওয়ার পর তাতে সে সন্তুষ্ট।"
+          },
+          {
+            "en": "In 35:34 and 35:35 the people of the Garden speak for themselves: praise be to Allah, who has removed sorrow from us; our Lord is Forgiving and Appreciative, shakur, who has settled us in the home of lasting stay min fadlihi, out of His bounty. Read side by side, these verses name both the striving and the Giver. This is a reading of the Qur'an's own verses together, not a claim taken from the commentaries; none of the texts consulted for 88:9 draws these links.",
+            "bn": "৩৫:৩৪ ও ৩৫:৩৫ আয়াতে জান্নাতবাসীরা নিজেরাই কথা বলে: সব প্রশংসা আল্লাহর, যিনি আমাদের দুঃখ দূর করেছেন। আমাদের রব পরম ক্ষমাশীল, শাকূর, কদরদান। তিনিই মিন ফাদলিহি, নিজের অনুগ্রহে আমাদের স্থায়ী আবাসে থাকতে দিয়েছেন। পাশাপাশি পড়লে এ আয়াতগুলো চেষ্টার কথাও বলে, দাতার কথাও বলে। এটা কুরআনের নিজের আয়াতগুলো একসঙ্গে পড়ার ফল, কোনো তাফসীর থেকে নেওয়া দাবি নয়। ৮৮:৯ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটি এ সংযোগগুলো টানেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Striving Loses Its Way",
+          "bn": "যখন চেষ্টা পথ হারায়"
+        },
+        "p": [
+          {
+            "en": "The Qur'an does not call every effort good. In 18:103 and 18:104 the greatest losers in their deeds are those whose striving went astray in the life of this world, dalla sa'yuhum, while they reckoned they were doing well. In 2:205 the same verb describes a man who, when he turns away, strives through the land to spread corruption and destroy crops and livestock. And 92:4 says it in three words: inna sa'yakum la-shatta, your strivings are diverse. Effort, on its own, settles nothing.",
+            "bn": "কুরআন সব চেষ্টাকেই ভালো বলে না। ১৮:১০৩ ও ১৮:১০৪ আয়াতে আমলের দিক থেকে সবচেয়ে ক্ষতিগ্রস্ত তারা, দুনিয়ার জীবনে যাদের চেষ্টা পথ হারিয়েছে, দাল্লা সা'য়ুহুম, অথচ তারা ভাবছে, ভালো কাজই করছে। ২:২০৫ আয়াতে একই ক্রিয়া এসেছে এমন লোকের বেলায়, যে মুখ ফিরিয়ে নিয়ে দেশে ফাসাদ ছড়াতে আর ফসল ও পশু ধ্বংস করতে ছুটে বেড়ায়। আর ৯২:৪ আয়াত কথাটা বলে তিনটি শব্দে: ইন্না সা'য়াকুম লাশাত্তা, তোমাদের চেষ্টা নানামুখী। শুধু খাটুনি দিয়ে কিছুই মীমাংসা হয় না।"
+          },
+          {
+            "en": "Inside this surah the other faces are described in 88:3 as 'amilah nasibah, working and worn out. The Qur'an's own usage sharpens the word nasibah. Its root, n-s-b, names the fatigue Musa (AS) felt on his journey in 18:62, laqad laqina min safarina hadha nasaba. And the same root is what the Garden is free of: in 15:48 no nasab touches its people, and in 35:35 they say, no nasab touches us in it. The faces of 88:3 are worn out by the very thing the Garden never holds.",
+            "bn": "এ সূরার ভেতরেই ৮৮:৩ আয়াতে অন্য মুখগুলোকে বলা হয়েছে আমিলাহ নাসিবাহ, খেটে খেটে ক্লান্ত-শ্রান্ত। কুরআনের নিজের ব্যবহারে নাসিবাহ শব্দটা আরও স্পষ্ট হয়। এর ধাতু ন-স-ব। ১৮:৬২ আয়াতে মূসা (আঃ) সফরের যে ক্লান্তির কথা বলেন, লাকাদ লাকীনা মিন সাফারিনা হাযা নাসাবা, সেটাও এই ধাতুরই শব্দ। আবার জান্নাত যা থেকে মুক্ত, তা-ও এই ধাতু। ১৫:৪৮ আয়াতে জান্নাতবাসীদের কোনো নাসাব স্পর্শ করে না, আর ৩৫:৩৫ আয়াতে তারা নিজেরাই বলে, সেখানে কোনো নাসাব আমাদের ছোঁয় না। ৮৮:৩ আয়াতের মুখগুলো ক্লান্ত ঠিক সেই জিনিসে, জান্নাতে যার কোনো অস্তিত্ব নেই।"
+          },
+          {
+            "en": "Both scenes in the surah describe outcomes on the Day it calls al-ghashiyah. They name states, not persons or groups a reader could point to, and they license no judgement on any living person or community, in either direction. Nobody reading 88:3 is entitled to fit a neighbour's face to it. The surah addresses its reader while there is still time to change where the effort goes, and the question it leaves is about the reader's own striving, not anyone else's.",
+            "bn": "সূরার দুটি দৃশ্যই সেই দিনের দুই পরিণতির বর্ণনা, সূরাটি যাকে বলে আল-গাশিয়াহ। দৃশ্য দুটি অবস্থার কথা বলে। এমন কোনো মানুষ বা দলের নাম বলে না, যার দিকে পাঠক আঙুল তুলতে পারে। কোনো জীবিত মানুষ বা সম্প্রদায় সম্পর্কে, ভালো বা মন্দ, কোনো রায় দেওয়ার অনুমতি এ আয়াতগুলো দেয় না। ৮৮:৩ আয়াত পড়ে প্রতিবেশীর মুখ তাতে বসিয়ে দেওয়ার অধিকার কারও নেই। চেষ্টার দিক বদলানোর সময় যখন এখনো হাতে আছে, সূরাটি তখনই পাঠকের সঙ্গে কথা বলছে। আর যে প্রশ্ন রেখে যায়, তা নিজের চেষ্টা নিয়ে, অন্য কারও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Deed or Its Reward",
+          "bn": "আমল, নাকি আমলের প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "One question about this verse divides the commentators. At-Tabari gives as his own reading: content with the work they did in the world in obedience to their Lord. A second reading he introduces with \"it was said\": content with the reward of their striving in the Hereafter. Al-Qurtubi and al-Baghawi join the two, the striving in the world and the contentment in the Hereafter when the Garden was given for their work. The abridged Ibn Kathir says the bliss comes only due to their striving, and quotes Sufyan: they are pleased with their deeds. These positions stand side by side here, and the page chooses none.",
+            "bn": "এ আয়াত নিয়ে একটি প্রশ্নে তাফসীরকারদের মত ভিন্ন। তাবারী নিজের মত হিসেবে বলেন: দুনিয়ায় রবের আনুগত্যে যে আমল তারা করেছে, তাতে তারা সন্তুষ্ট। দ্বিতীয় একটি মত তিনি আনেন 'বলা হয়' কথাটি দিয়ে: আখিরাতে নিজেদের চেষ্টার প্রতিদানে তারা সন্তুষ্ট। কুরতুবী আর বাগাভী দুটিকে জোড়া দেন: চেষ্টা দুনিয়ায়, আর সন্তুষ্টি আখিরাতে, যখন আমলের বিনিময়ে জান্নাত দেওয়া হলো। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বলে, এই সুখ আসে কেবল তাদের চেষ্টার কারণে, আর সেখানে সুফিয়ানের কথা উদ্ধৃত আছে: তারা নিজেদের আমলে খুশি। মতগুলো এখানে পাশাপাশি রইল, এ পাতা কোনোটিকে বেছে নিচ্ছে না।"
+          },
+          {
+            "en": "None of the commentaries fetched for 88:9 attaches a hadith to the verse, so this page quotes none. Ibn Kathir's notes on the passage do carry a report from Abu Hurayrah (RA), through Ibn Abi Hatim, on the rivers of the Garden, but it concerns the springs of 88:12, it is not graded there, and it is left to that page. Ma'arif al-Qur'an's grouped entry that takes in this verse speaks only of 88:7. Nothing here rests on any narration.",
+            "bn": "৮৮:৯ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদিস যুক্ত করেনি, তাই এ পাতাও কোনো হাদিস উদ্ধৃত করছে না। এই অংশের আলোচনায় ইবন কাসীর ইবন আবী হাতিমের সূত্রে আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা আনেন, জান্নাতের নদী নিয়ে। কিন্তু সেটা ৮৮:১২ আয়াতের ঝর্ণার প্রসঙ্গে, সেখানে তার কোনো মান উল্লেখ নেই, আর সেটা ওই পাতার জন্যই রাখা হলো। মাআরিফুল কুরআনের যে সম্মিলিত আলোচনায় এ আয়াতও পড়ে, তা কথা বলে কেবল ৮৮:৭ আয়াত নিয়ে। এখানকার কোনো কথাই কোনো বর্ণনার উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pleased, and Pleasing Too",
+          "bn": "সন্তুষ্ট, সন্তোষভাজনও"
+        },
+        "p": [
+          {
+            "en": "Radiyah describes the one who is pleased. The same word, in the same form, comes in the next surah: in 89:27 and 89:28 the soul at rest is told, return to your Lord radiyatan mardiyyah, well-pleased and pleasing. There the soul is given both sides of the pleasure, its own and the pleasure taken in it. Those verses have their own page. Set beside them, 88:9 names only the first side: the face's contentment with what it did.",
+            "bn": "রাদিয়াহ শব্দটি তার বর্ণনা, যে নিজে সন্তুষ্ট। একই শব্দ, একই গড়নে, আসে পরের সূরায়। ৮৯:২৭ ও ৮৯:২৮ আয়াতে প্রশান্ত আত্মাকে বলা হয়: তোমার রবের দিকে ফিরে এসো রাদিয়াতান মারদিয়্যাহ, সন্তুষ্ট হয়ে এবং সন্তোষভাজন হয়ে। সেখানে আত্মা পায় সন্তুষ্টির দুই দিকই: নিজের সন্তুষ্টি, আর তার প্রতি সন্তুষ্টি। ওই আয়াতগুলোর আলোচনা আলাদা পাতায়। তবে পাশে রাখলে দেখা যায়, ৮৮:৯ আয়াত বলে কেবল প্রথম দিকটির কথা: যা করেছে তা নিয়ে মুখটির নিজের সন্তুষ্টি।"
+          },
+          {
+            "en": "Several verses state the two sides together: radiya Allahu 'anhum wa radu 'anh, Allah pleased with them and they pleased with Him. The phrase stands in 5:119, of the truthful on the Day their truthfulness benefits them; in 9:100, of the first forerunners and those who followed them in good conduct; in 58:22, of those in whose hearts He has inscribed faith; and in 98:8, which closes: that is for whoever has feared his Lord. In the word order of each of them, Allah's pleasure is named first.",
+            "bn": "কিছু আয়াত দুই দিক একসঙ্গে বলে: রাদিয়াল্লাহু আনহুম ওয়া রাদূ আনহু, আল্লাহ তাদের প্রতি সন্তুষ্ট, আর তারাও তাঁর প্রতি সন্তুষ্ট। ৫:১১৯ আয়াতে কথাটি এসেছে সত্যবাদীদের বেলায়, যেদিন তাদের সত্যবাদিতা তাদের কাজে আসবে। ৯:১০০ আয়াতে প্রথম সারির অগ্রগামীদের আর সৎকাজে তাদের অনুসারীদের বেলায়। ৫৮:২২ আয়াতে তাদের বেলায়, যাদের অন্তরে আল্লাহ ঈমান লিখে দিয়েছেন। আর ৯৮:৮ আয়াতে, যার শেষ কথা: এ সবই তার জন্য, যে নিজের রবকে ভয় করে। প্রতিটি আয়াতের শব্দক্রমে আল্লাহর সন্তুষ্টির কথা আসে আগে।"
+          },
+          {
+            "en": "A life is also called radiyah. 69:21 and 101:7 both say fa-huwa fi 'ishatin radiyah, which the translation renders as a pleasant life. In 101:6 it belongs to one whose scales are heavy. In 69:19 and 69:20 it belongs to one given his record in his right hand, who says: here, read my record; I was certain I would meet my account. That is a picture of a person glad to have his record read, and it stands close to what 88:9 says of these faces.",
+            "bn": "একটি জীবনকেও বলা হয়েছে রাদিয়াহ। ৬৯:২১ আর ১০১:৭ দুই আয়াতেই আছে ফাহুয়া ফী ঈশাতির রাদিয়াহ, অনুবাদে যার অর্থ সুখের জীবন। ১০১:৬ আয়াতে এ জীবন তার, যার পাল্লা ভারী হবে। আর ৬৯:১৯ ও ৬৯:২০ আয়াতে তার, যার আমলনামা দেওয়া হবে ডান হাতে। সে বলবে: এই যে, আমার আমলনামা পড়ে দেখো। আমি জানতাম, আমাকে আমার হিসাবের মুখোমুখি হতে হবে। নিজের আমলনামা অন্যকে পড়াতে পেরে খুশি এক মানুষের ছবি এটি। ৮৮:৯ আয়াত এই মুখগুলো সম্পর্কে যা বলে, তার খুব কাছের ছবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Day Striving Is Remembered",
+          "bn": "যেদিন চেষ্টার কথা মনে পড়বে"
+        },
+        "p": [
+          {
+            "en": "79:35 names the Day when a person will remember ma sa'a, what he strove for. In 88:9 that remembering has already happened, and what it found was contentment. Between the two verses lies the reader's own life: a long run of efforts, most of them small, some unfinished, many forgotten by everyone except Allah. None of them is too small to count, since 53:40 says that his striving will be seen. The verse invites a plain question: what will that looking back find?",
+            "bn": "৭৯:৩৫ আয়াতে সেই দিনের কথা আছে, যেদিন মানুষ মনে করবে মা সা'আ, যা কিছুর জন্য সে চেষ্টা করেছিল। ৮৮:৯ আয়াতে সেই মনে পড়াটা ঘটে গেছে, আর তাতে মিলেছে সন্তুষ্টি। এই দুই আয়াতের মাঝখানে পাঠকের নিজের জীবন: চেষ্টার লম্বা এক সারি। বেশির ভাগই ছোট, কিছু অসমাপ্ত, অনেকগুলো আল্লাহ ছাড়া আর সবাই ভুলে গেছে। কোনোটাই এত ছোট নয় যে হিসাবে আসবে না, কারণ ৫৩:৪০ আয়াত বলে, তার চেষ্টা দেখানো হবে। আয়াতটি তাই সোজা একটা প্রশ্ন সামনে রাখে: পেছন ফিরে তাকালে সেদিন কী পাওয়া যাবে?"
+          },
+          {
+            "en": "Much effort in this world ends in tiredness without contentment: long hours spent on something that did not last, an argument won and a relative lost, work done mainly to be seen. 88:9 describes the other kind, effort that, looked at again later, leaves the person who made it at peace. The verse does not list which acts produce that peace, and this page will not invent a list. It only keeps the order the verse keeps, the striving first and the contentment after it.",
+            "bn": "দুনিয়ার অনেক চেষ্টা শেষ হয় ক্লান্তিতে, সন্তুষ্টিতে নয়। এমন কিছুর পেছনে লম্বা সময়, যা টেকেনি। তর্কে জিতে আত্মীয়কে হারানো। মূলত লোক দেখানোর জন্য করা কাজ। ৮৮:৯ আয়াত বলে অন্য ধরনের চেষ্টার কথা, পরে আবার তাকালে যা মানুষকে শান্তি দেয়। কোন কোন কাজে সেই শান্তি আসে, আয়াত তার তালিকা দেয় না, আর এ পাতাও কোনো তালিকা বানাবে না। আয়াত যে ক্রম রেখেছে, এ পাতা কেবল তা-ই ধরে রাখে: আগে চেষ্টা, পরে সন্তুষ্টি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Effort Worth Meeting Again",
+          "bn": "আবার দেখা হওয়ার মতো চেষ্টা"
+        },
+        "p": [
+          {
+            "en": "Three practices follow from the verse. At the end of a day, name one effort from it and put to it the question this verse answers for these faces: could I be content with this when I meet it again? Choose one regular effort, at work, at study or at home, and aim it where 17:19 points, at the Hereafter, with the effort due to it and with faith. And when a good effort goes unnoticed, remember 21:94: it is being written down.",
+            "bn": "আয়াতটি থেকে তিনটি অনুশীলন আসে। দিনের শেষে সেদিনের একটি চেষ্টার নাম বলুন, আর তাকে সেই প্রশ্নটা করুন, যার উত্তর এ আয়াত এই মুখগুলোর জন্য দিয়েছে: আবার দেখা হলে আমি কি এতে সন্তুষ্ট থাকব? কাজে, পড়াশোনায় বা ঘরে, নিয়মিত একটি চেষ্টা বেছে নিন, আর ১৭:১৯ আয়াত যেদিকে দেখায় সেদিকে তার লক্ষ্য ঠিক করুন: আখিরাত, তার উপযোগী চেষ্টা, আর ঈমান। আর কোনো ভালো চেষ্টা কারও চোখে না পড়লে ২১:৯৪ আয়াতের কথা মনে রাখুন: তা লিখে রাখা হচ্ছে।"
+          },
+          {
+            "en": "The verse is two words, and every reader still lives inside the first of them. Striving is what a person holds now; contentment is what the verse shows at the end. In 35:35 the people of the Garden say they were settled there out of Allah's bounty, and in 17:19 He calls their striving appreciated. A reader can fill today's striving with what he or she would be glad to see again, and leave the rest of the verse, and its measure, to Allah.",
+            "bn": "আয়াতটি দুই শব্দের, আর প্রত্যেক পাঠক এখনো তার প্রথম শব্দটির ভেতরেই বাস করছেন। চেষ্টা এখন মানুষের হাতে, আর সন্তুষ্টি আয়াত দেখায় একেবারে শেষে। ৩৫:৩৫ আয়াতে জান্নাতবাসীরা বলে, আল্লাহর অনুগ্রহেই তারা সেখানে ঠাঁই পেয়েছে। আর ১৭:১৯ আয়াতে আল্লাহ তাদের চেষ্টাকে বলেন কদর পাওয়া চেষ্টা। আজকের চেষ্টাকে পাঠক এমন জিনিসে ভরে তুলতে পারেন, যা আবার দেখলে খুশি হবেন। আয়াতের বাকিটা, আর তার পরিমাপ, থাকুক আল্লাহর হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "88:12": {
     "sections": [
       {
