@@ -42183,6 +42183,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not be dazzled by what others enjoy for a while; fear your Lord and be dutiful, for what is with Allah is better, and it lasts.",
     "lessonBn": "অন্যরা অল্প কদিন যা ভোগ করে, তা দেখে চোখ ধাঁধিয়ে যেতে দেবেন না। রবকে ভয় করুন আর কর্তব্যপরায়ণ হোন, কারণ আল্লাহর কাছে যা আছে তা-ই উত্তম, আর তা স্থায়ী।"
+  },
+  "3:181": {
+    "reflectionEn": "Allah is poor, and we are rich. The verse quotes it and does not stop to refute it. It says three things instead: Allah heard it, it will be written down beside the killing of prophets, and one day the speakers will be told to taste the burning. The killing was older than the speakers, yet it is counted with their words, as if approving a wrong were a way of sharing in it. Two things stay with me. Nothing said about Allah is lost in the air, even when it is said as a jibe or to win a debate. And applauding an injustice from a distance does not leave my hands clean. What do I say about Allah when I argue, and which wrongs do I quietly cheer?",
+    "reflectionBn": "‘আল্লাহ দরিদ্র, আর আমরা ধনী।’ আয়াতটি কথাটা উদ্ধৃত করে, কিন্তু খণ্ডন করতে থামে না। বরং তিনটি কথা বলে। আল্লাহ কথাটা শুনেছেন। নবীদের হত্যার পাশাপাশি এটাও লিখে রাখা হবে। আর একদিন বক্তাদের বলা হবে, দহনের স্বাদ নাও। হত্যাকাণ্ড ঘটেছিল এই বক্তাদের অনেক আগে, তবু তা তাদের কথার সঙ্গেই গোনা হলো। যেন কোনো অন্যায়ে খুশি থাকাও তাতে শরিক হওয়ার এক পথ। দুটো কথা আমার মনে গেঁথে থাকে। আল্লাহ সম্পর্কে বলা কোনো কথা বাতাসে মিলিয়ে যায় না, খোঁচা দিতে বা তর্কে জিততে বলা হলেও না। আর দূরে বসে কোনো জুলুমে হাততালি দিলে আমার হাত পরিষ্কার থাকে না। তর্কের সময় আমি আল্লাহ সম্পর্কে কী বলি? আর কোন অন্যায়ে আমি চুপচাপ বাহবা দিই?",
+    "pointsEn": [
+      "When I speak about Allah in an argument or a joke, would I be content to read those exact words back in my own record?",
+      "Which injustice, done long ago or far away, have I approved of in my heart or with a passing word?",
+      "Do I treat what Allah asks of my wealth as His need, or as His kindness to me?",
+      "When I hear something ugly said about Allah, does my reply serve the truth, or only my own anger?",
+      "What have I set down in my record today that I would be glad to hear read aloud?"
+    ],
+    "pointsBn": [
+      "তর্কে বা ঠাট্টায় আল্লাহ সম্পর্কে যা বলি, নিজের আমলনামায় হুবহু সেই কথাগুলো পড়তে কি আমি রাজি থাকব?",
+      "অনেক আগে বা অনেক দূরে ঘটে যাওয়া কোন অন্যায়কে আমি মনে মনে, কিংবা হালকা কোনো কথায়, সমর্থন করেছি?",
+      "আমার সম্পদ থেকে আল্লাহ যা চান, তাকে কি আমি তাঁর প্রয়োজন ভাবি, নাকি আমার প্রতি তাঁর দয়া?",
+      "আল্লাহ সম্পর্কে কুৎসিত কিছু শুনলে আমার জবাব কি সত্যের কাজে লাগে, নাকি শুধু আমার রাগ মেটায়?",
+      "আজ আমার আমলনামায় এমন কী লিখিয়েছি, যা জোরে পড়ে শোনানো হলে আমি খুশি হব?"
+    ],
+    "lessonEn": "Guard every word you say about Allah and every wrong you quietly approve, for both are heard and written down.",
+    "lessonBn": "আল্লাহ সম্পর্কে বলা প্রতিটি কথা আর মনে মনে সমর্থন করা প্রতিটি অন্যায়ের ব্যাপারে সাবধান থাকুন, কারণ দুটোই শোনা হয়, দুটোই লিখে রাখা হয়।"
   }
 };
 

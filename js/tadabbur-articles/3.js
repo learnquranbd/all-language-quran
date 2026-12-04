@@ -11047,6 +11047,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:181": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Withheld Wealth to Mockery",
+          "bn": "আটকে রাখা সম্পদ থেকে বিদ্রূপে"
+        },
+        "p": [
+          {
+            "en": "The previous verse warned those who hold back what Allah gave them of His bounty, and closed by saying that to Allah belongs the heritage of the heavens and the earth. Now the passage turns to people who went further than holding back. They mocked the very idea that Allah asks anything of anyone's wealth. Laqad sami'a Allah: Allah has certainly heard.",
+            "bn": "আগের আয়াতে সতর্ক করা হয়েছিল তাদের, যারা আল্লাহর দেওয়া অনুগ্রহ থেকে কিছুই খরচ করে না। আয়াতটি শেষ হয়েছিল এ কথায় যে আসমান ও জমিনের উত্তরাধিকার আল্লাহরই। এবার কথা ঘুরে যায় এমন লোকদের দিকে, যারা শুধু হাত গুটিয়ে রাখেনি, আরও এগিয়ে গেছে। কারও সম্পদ থেকে আল্লাহ কিছু চাইতে পারেন, এই ধারণাটাকেই তারা ঠাট্টার বিষয় বানিয়েছে। লাকাদ সামিআল্লাহ: আল্লাহ অবশ্যই শুনেছেন।"
+          },
+          {
+            "en": "At-Tabari begins by noting that this verse and several after it are said to have come down about some of the Jews who lived in the Prophet's ﷺ time. His paraphrase reads: Allah has heard those who said that Allah is poor toward us and we have no need of Him; We will write what they said of falsehood and fabrication against their Lord, and their killing of their prophets without right. As-Sa'di calls it the ugliest and most repugnant of sayings, and says Allah tells us He heard it and will write it and keep it.",
+            "bn": "তাবারী শুরুতেই জানান, বর্ণনা আছে যে এই আয়াত ও এর পরের কয়েকটি আয়াত নাযিল হয়েছিল নবী ﷺ-এর যুগের কিছু ইহুদির ব্যাপারে। তাঁর ব্যাখ্যায় আয়াতের ভাব এই: যারা বলেছে আল্লাহ আমাদের মুখাপেক্ষী আর আমরা তাঁর মুখাপেক্ষী নই, আল্লাহ তাদের কথা শুনেছেন। রবের বিরুদ্ধে তারা যে মিথ্যা ও অপবাদ রটিয়েছে, তা আমি লিখে রাখব। লিখে রাখব নবীদের অন্যায়ভাবে হত্যার কথাও। সা'দী একে বলেন সবচেয়ে কুৎসিত, সবচেয়ে জঘন্য উক্তি। তিনি বলেন, আল্লাহ জানিয়ে দিচ্ছেন যে তিনি তা শুনেছেন, আর তা লিখে সংরক্ষণ করে রাখবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Finhas, Huyayy, or Unnamed Voices",
+          "bn": "ফিনহাস, হুয়াই, নাকি নামহীন কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "Who said it is reported in three ways. The first names Finhas, a rabbi and one of their scholars. At-Tabari gives this with its chain from Ibn Ishaq, through 'Ikrimah, from Ibn 'Abbas (RA). As-Suddi, also in at-Tabari, names Finhas and places him among Banu Marthad. Shibl says only that it reached him that the speaker was Finhas, and adds that he is the one who said Allah is the third of three and Allah's hand is chained, the words quoted in 5:73 and 5:64. Al-Qurtubi has 'Ikrimah and others naming Finhas ibn 'Azura'.",
+            "bn": "কথাটা কে বলেছিল, তা নিয়ে তিন রকম বর্ণনা আছে। প্রথমটিতে নাম আসে ফিনহাসের, যে ছিল তাদের একজন রাব্বি ও আলেম। তাবারী এটি এনেছেন ইবন ইসহাক থেকে, ইকরিমার মাধ্যমে, ইবন আব্বাস (রাঃ)-এর সূত্রে। সুদ্দীর বর্ণনাও তাবারীতে আছে। তিনিও ফিনহাসের নাম নেন এবং তাকে বনু মারসাদের লোক বলেন। শিবল শুধু বলেন, তাঁর কাছে খবর পৌঁছেছে যে বক্তা ফিনহাস। তিনি যোগ করেন, আল্লাহ তিনজনের তৃতীয় আর আল্লাহর হাত বাঁধা, এ দুটো কথাও তারই। কথা দুটো এসেছে ৫:৭৩ ও ৫:৬৪ আয়াতে। কুরতুবী জানান, ইকরিমা প্রমুখ বক্তার নাম বলেছেন ফিনহাস ইবন আযূরা।"
+          },
+          {
+            "en": "The second names Huyayy ibn Akhtab. Qatadah, in at-Tabari, says it was mentioned to them that the verse came down about Huyayy when 2:245 was revealed, and that he said: our Lord asks us for a loan, and only the poor borrow from the rich. Al-Qurtubi and al-Baghawi report that al-Hasan named Huyayy. The third names no one. At-Tabari relays from al-Hasan, from Qatadah by another chain, and from Ibn Zayd that it was simply the Jews, most of them placing it when 2:245 came down. In Mujahid's report, Abu Bakr (RA) struck an unnamed man among them.",
+            "bn": "দ্বিতীয় বর্ণনায় নাম আসে হুয়াই ইবন আখতাবের। তাবারীতে কাতাদা বলেন, তাঁদের কাছে উল্লেখ করা হয়েছে যে ২:২৪৫ নাযিল হলে আয়াতটি হুয়াইকে নিয়ে নাযিল হয়। সে বলেছিল, আমাদের রব আমাদের কাছে ঋণ চাইছেন, অথচ ঋণ তো চায় গরিব, ধনীর কাছে। কুরতুবী ও বাগাভী জানান, হাসানও হুয়াইয়ের নাম বলেছেন। তৃতীয় বর্ণনায় কারও নাম নেই। তাবারী হাসান থেকে, আরেক সূত্রে কাতাদা থেকে এবং ইবন যায়দ থেকে আনেন যে বক্তা ছিল সাধারণভাবে ইহুদিরা। এঁদের বেশিরভাগই ঘটনাটিকে ২:২৪৫ নাযিলের সময়ে রাখেন। মুজাহিদের বর্ণনায় আবু বকর (রাঃ) তাদের এক নামহীন লোককে চড় মেরেছিলেন।"
+          },
+          {
+            "en": "Ibn Kathir also relays, from Sa'id ibn Jubayr from Ibn 'Abbas, a report that ties the saying to 2:245, noting that Ibn Marduwayh and Ibn Abi Hatim collected it; it comes ungraded and is only mentioned here. Ma'arif al-Qur'an places the words at the time the Prophet ﷺ presented the rulings on zakah and charity. None of these reports is graded in the texts consulted, and the commentators set them side by side without choosing; this article does the same.",
+            "bn": "ইবন কাসীর সাঈদ ইবন জুবাইরের মাধ্যমে ইবন আব্বাস (রাঃ) থেকে আরেকটি বর্ণনার উল্লেখ করেন, যা কথাটিকে ২:২৪৫-এর সঙ্গে যুক্ত করে। তিনি জানান, ইবন মারদুইয়া ও ইবন আবী হাতিম এটি সংকলন করেছেন। এর কোনো মান নির্ধারণ করা হয়নি, তাই এখানে শুধু উল্লেখটুকুই থাকল। মাআরিফুল কুরআনের মতে কথাটা বলা হয়েছিল তখন, যখন নবী ﷺ জাকাত ও সাদাকার বিধান পেশ করছিলেন। যে তাফসীরগুলো দেখা হয়েছে, তাতে এসব বর্ণনার কোনোটিরই মান নির্ধারণ করা নেই। তাফসীরকারেরা এগুলো পাশাপাশি রেখেছেন, কোনোটিকে বেছে নেননি। এ লেখাও তা-ই করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Day at Bayt al-Midras",
+          "bn": "বাইতুল মিদরাসে একদিন"
+        },
+        "p": [
+          {
+            "en": "The fullest account is Ibn Ishaq's, which at-Tabari gives with its chain and Ibn Kathir through Ibn Abi Hatim. Abu Bakr (RA) entered Bayt al-Midras, the Jews' house of study, and found many gathered around Finhas, with a second rabbi named Ashya'. He urged Finhas to fear Allah and accept Islam. Finhas answered that they had no need of Allah, that Allah needed them, and that were He free of need He would not ask them for a loan.",
+            "bn": "সবচেয়ে বিস্তারিত বর্ণনা ইবন ইসহাকের। তাবারী এটি এনেছেন নিজের সনদে, আর ইবন কাসীর এনেছেন ইবন আবী হাতিমের মাধ্যমে। আবু বকর (রাঃ) ইহুদিদের শিক্ষাগৃহ বাইতুল মিদরাসে ঢুকে দেখলেন, অনেক লোক ফিনহাসকে ঘিরে বসে আছে। সঙ্গে আশইয়া নামে আরেক রাব্বি। তিনি ফিনহাসকে বললেন আল্লাহকে ভয় করতে আর ইসলাম গ্রহণ করতে। ফিনহাস জবাব দিল, আল্লাহর কাছে তাদের কোনো প্রয়োজন নেই, বরং আল্লাহরই তাদের প্রয়োজন। তিনি অভাবমুক্ত হলে তাদের কাছে ঋণ চাইতেন না।"
+          },
+          {
+            "en": "Abu Bakr struck his face, saying that but for the covenant between them he would have struck his neck. Finhas took his complaint to the Prophet ﷺ, Abu Bakr explained what had been said about Allah, and Finhas denied saying it. The verse came down, at-Tabari's report says, as a reply to Finhas and a confirmation of Abu Bakr; it then links Abu Bakr's anger to 3:186, whose own article covers that side. Al-Baghawi has 'Ikrimah, as-Suddi, Muqatil and Ibn Ishaq say Abu Bakr had come bearing the Prophet's ﷺ letter to Banu Qaynuqa'.",
+            "bn": "আবু বকর (রাঃ) তার মুখে আঘাত করলেন এবং বললেন, তোমাদের সঙ্গে চুক্তিটা না থাকলে তোমার গর্দান নিতাম। ফিনহাস নবী ﷺ-এর কাছে গিয়ে নালিশ করল। আবু বকর (রাঃ) জানালেন, লোকটা আল্লাহ সম্পর্কে কী বলেছে। ফিনহাস তখন কথাটা অস্বীকার করল। তাবারীর বর্ণনামতে, তখনই আয়াতটি নাযিল হয় ফিনহাসের জবাব আর আবু বকরের সত্যতার সাক্ষ্য হিসেবে। একই বর্ণনা আবু বকরের রাগের প্রসঙ্গে ৩:১৮৬ আয়াতের কথাও বলে। সে দিকটা সেই আয়াতের আলোচনায় আছে। বাগাভী ইকরিমা, সুদ্দী, মুকাতিল ও ইবন ইসহাকের বরাতে জানান, আবু বকর (রাঃ) সেখানে গিয়েছিলেন বনু কাইনুকার কাছে লেখা নবী ﷺ-এর চিঠি নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Jibe Dressed as Argument",
+          "bn": "যুক্তির পোশাকে খোঁচা"
+        },
+        "p": [
+          {
+            "en": "Did they believe what they said? Al-Qurtubi thinks not. They said it, he writes, to mislead their weaker followers, not out of conviction, since they were people of a Book. Yet he adds that they disbelieved by saying it, because their aim was to plant doubt in the weak among themselves and among the believers, and to make the Prophet ﷺ out to be a liar: as if to say, He is poor by Muhammad's own account, since He borrows from us. Ma'arif al-Qur'an judges the same way.",
+            "bn": "যা বলেছিল, তারা কি সত্যিই তা বিশ্বাস করত? কুরতুবীর মতে, না। তিনি লেখেন, তারা কিতাবের অনুসারী ছিল, তাই বিশ্বাস থেকে নয়, নিজেদের দুর্বল লোকদের বিভ্রান্ত করতেই কথাটা বলেছিল। তবু তিনি যোগ করেন, এ কথা বলেই তারা কুফরি করেছে। কারণ তাদের উদ্দেশ্য ছিল নিজেদের ও মুমিনদের মধ্যে যারা দুর্বল, তাদের মনে সন্দেহ ঢোকানো, আর নবী ﷺ-কে মিথ্যাবাদী প্রমাণ করা। ভাবটা ছিল এমন: মুহাম্মাদের কথা মানলে তো আল্লাহ গরিব, কারণ তিনি আমাদের কাছে ধার চান। মাআরিফুল কুরআনের বিচারও একই।"
+          },
+          {
+            "en": "That judgement is worth sitting with. A sentence thrown out as a debating trick is still a sentence about Allah, and the verse treats it as spoken, heard and recorded. On al-Qurtubi's account the intention behind it did not excuse it; the intention is the very reason he gives, since the target was other people's faith. Words aimed at someone else's certainty land first in the speaker's own record. That application is this article's, drawn from the verse and from al-Qurtubi's remark.",
+            "bn": "কুরতুবীর এই মন্তব্যটা একটু ভেবে দেখার মতো। তর্কে জেতার কৌশল হিসেবে ছুড়ে দেওয়া কথাও আল্লাহ সম্পর্কেই কথা। আয়াত সেটাকে বলা, শোনা আর লিখে রাখা কথা হিসেবেই ধরেছে। কুরতুবীর ব্যাখ্যায় পেছনের উদ্দেশ্য কথাটাকে মাফ করিয়ে দেয়নি। উল্টো কুফরির কারণ হিসেবে তিনি ওই উদ্দেশ্যকেই দেখান, কারণ নিশানা ছিল অন্যের ঈমান। অন্যের বিশ্বাসে আঘাত করতে বলা কথা প্রথমে জমা হয় বক্তার নিজের আমলনামায়। এই প্রয়োগ এ লেখার নিজস্ব, আয়াত ও কুরতুবীর মন্তব্য থেকে নেওয়া।"
+          },
+          {
+            "en": "Why does the verse not refute the claim? Ma'arif al-Qur'an answers that it was absurd in itself and not worth a reply, since Allah's command to spend was for the benefit of the owners of wealth in this world and the next. It was called a loan, Ma'arif explains, because every decent person regards repaying a loan as necessary and certain, and Allah takes the repayment of charity upon Himself. The verse simply announces that they will be held to account.",
+            "bn": "আয়াতটি দাবিটার খণ্ডন করল না কেন? মাআরিফুল কুরআনের জবাব: দাবিটা নিজেই এত অবান্তর যে জবাবের যোগ্য নয়। খরচ করার যে হুকুম আল্লাহ দিয়েছেন, তা সম্পদের মালিকদেরই দুনিয়া ও আখিরাতের কল্যাণের জন্য। মাআরিফ ব্যাখ্যা করে, একে ঋণ বলা হয়েছে কারণ প্রত্যেক ভদ্র মানুষের কাছে ঋণ শোধ করা জরুরি ও নিশ্চিত। দানের প্রতিদান আল্লাহ নিজের দায়িত্বে নিয়েছেন, যেন তা নেওয়া ঋণের শোধ। আয়াত শুধু জানিয়ে দেয়, এর হিসাব তাদের দিতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Written Down and Held Against Them",
+          "bn": "লিখে রাখা, তাদের বিরুদ্ধেই রাখা"
+        },
+        "p": [
+          {
+            "en": "Sanaktubu ma qalu: We will write what they said. The commentators give the writing several senses. Al-Qurtubi's first is that We will repay them for it. Then, introduced as a view others hold, he gives: We will write it in their record pages, commanding the guardian angels to set their words down, so that on the Day of Resurrection they read them in the books handed to them and the proof against them is firmer. Al-Baghawi relays al-Waqidi to the same effect, and Muqatil's gloss: We will keep it against them.",
+            "bn": "সানাকতুবু মা কালূ: তারা যা বলেছে, আমি তা লিখে রাখব। এই লেখার কয়েকটি অর্থ তাফসীরকারেরা দেন। কুরতুবীর প্রথম অর্থ: আমি এর প্রতিফল দেব। তারপর 'বলা হয়' বলে তিনি আরেকটি মত আনেন। তাদের আমলনামায় লেখা হবে। পাহারাদার ফেরেশতাদের হুকুম দেওয়া হবে কথাগুলো লিখে রাখতে, যাতে কিয়ামতের দিন হাতে পাওয়া কিতাবে তারা নিজেরাই তা পড়ে, আর তাদের বিরুদ্ধে প্রমাণ আরও পাকা হয়। বাগাভী একই অর্থে ওয়াকিদীর কথা আনেন, আর মুকাতিলের ব্যাখ্যা: আমি তাদের বিরুদ্ধে তা সংরক্ষণ করব।"
+          },
+          {
+            "en": "Ibn Kathir reads the phrase as a threat and a warning, which is why, he says, it is joined to their killing of the prophets: this is what they say about Allah, and this is how they treat His messengers. Ma'arif al-Qur'an adds that Allah needs no writing; the words are put on record so that the final evidence stands against them on the Day of Judgement. Al-Qurtubi and al-Baghawi both cite as a parallel wa-inna lahu katibun, and We are writing it for him, from 21:94, where it is said of the believer's righteous effort. The same writing keeps both.",
+            "bn": "ইবন কাসীর বাক্যটিকে ধমক ও সতর্কবাণী হিসেবে পড়েন। তিনি বলেন, এজন্যই এর সঙ্গে নবীদের হত্যার কথা জুড়ে দেওয়া হয়েছে। আল্লাহ সম্পর্কে এই তাদের কথা, আর আল্লাহর রাসূলদের সঙ্গে এই তাদের আচরণ। মাআরিফুল কুরআন যোগ করে, আল্লাহর লিখে রাখার কোনো প্রয়োজন নেই। কথাগুলো লিপিবদ্ধ হয় যাতে বিচারের দিন চূড়ান্ত প্রমাণ তাদের বিরুদ্ধে দাঁড়ায়। কুরতুবী ও বাগাভী দুজনেই এর সমান্তরাল হিসেবে ২১:৯৪ আয়াতের অংশ উদ্ধৃত করেন: ওয়া ইন্না লাহূ কাতিবূন, আর আমি তা তার জন্য লিখে রাখছি। সেখানে কথাটা মুমিনের নেক চেষ্টার ব্যাপারে। একই লেখা দুটোকেই ধরে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sanaktubu or Sayuktabu",
+          "bn": "সানাকতুবু, নাকি সাইউকতাবু"
+        },
+        "p": [
+          {
+            "en": "The line is read in two ways. At-Tabari reports that the readers of the Hijaz and most of Iraq read sanaktubu, We will write, with wa-qatlahum in the accusative: and their killing. Some readers of Kufa read sayuktabu, it will be written, with wa-qatluhum in the nominative. Al-Qurtubi names al-A'mash and Hamzah for this, and al-Baghawi gives Hamzah's full line: sayuktabu, wa-qatluhum, wa-yaqulu, and He will say. Al-Qurtubi and at-Tabari both connect it to a reading reported from Ibn Mas'ud (RA): wa-yuqalu dhuqu, and it will be said, taste.",
+            "bn": "লাইনটি দুইভাবে পড়া হয়। তাবারী জানান, হিজায ও ইরাকের অধিকাংশ কারী পড়েন সানাকতুবু, অর্থাৎ আমি লিখব, আর ওয়া কাতলাহুম যবর দিয়ে: এবং তাদের হত্যা। কুফার কিছু কারী পড়েন সাইউকতাবু, অর্থাৎ লেখা হবে, আর ওয়া কাতলুহুম পেশ দিয়ে। কুরতুবী এ পাঠের জন্য আ'মাশ ও হামযার নাম নেন। বাগাভী হামযার পুরো পাঠ দেন: সাইউকতাবু, ওয়া কাতলুহুম, ওয়া ইয়াকূলু, অর্থাৎ এবং তিনি বলবেন। কুরতুবী ও তাবারী দুজনেই একে যুক্ত করেন ইবন মাসউদ (রাঃ)-এর নামে বর্ণিত এক পাঠের সঙ্গে: ওয়া ইউকালু যূকূ, আর বলা হবে, স্বাদ নাও।"
+          },
+          {
+            "en": "At-Tabari prefers sanaktubu with wa-qatlahum, because the verse goes on wa-naqulu. In his view the two verbs should match, both naming the doer or both leaving him unnamed, and he faults a reading that mixes them without need. That is his judgement as a grammarian. Al-Qurtubi and al-Baghawi record Hamzah's reading without objection. Either way the meaning holds: the words and the killing are on record, and the speakers will hear taste.",
+            "bn": "তাবারী পছন্দ করেন সানাকতুবু আর ওয়া কাতলাহুম, কারণ আয়াত এগিয়ে গিয়ে বলে ওয়া নাকূলু। তাঁর মতে দুই ক্রিয়া মিল রেখে চলা উচিত। হয় দুটোতেই কর্তার উল্লেখ থাকবে, নয়তো কোনোটিতেই না। বিনা প্রয়োজনে দুটো মিশিয়ে ফেলাকে তিনি দোষ ধরেন। এটা একজন ব্যাকরণবিদ হিসেবে তাঁর মত। কুরতুবী ও বাগাভী হামযার পাঠ কোনো আপত্তি ছাড়াই উল্লেখ করেন। অর্থ দুই পাঠেই অটুট থাকে। কথা আর হত্যা দুটোই লিপিবদ্ধ, আর বক্তাদের শুনতে হবে: স্বাদ নাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Approval Shares the Deed",
+          "bn": "সম্মতিও কাজের অংশীদার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari raises the obvious objection himself. The men meant here lived in the Prophet's ﷺ time and had killed no prophet; they never met one to kill. His answer: they were content with what their forebears had done, were of them and on their way in treating it as permissible, so Allah attributed the deed to all of them as people of one creed, the act done with the approval of them all. Al-Muyassar glosses: We will write that they are pleased with their fathers' killing of Allah's prophets. Ma'arif al-Qur'an places those killings far earlier, in the time of Yahya and Zakariyya (AS).",
+            "bn": "স্বাভাবিক আপত্তিটা তাবারী নিজেই তোলেন। এখানে যাদের কথা, তারা নবী ﷺ-এর যুগের মানুষ। তারা কোনো নবীকে হত্যা করেনি, কারণ হত্যা করার মতো কোনো নবীর দেখাই তারা পায়নি। তাঁর জবাব: পূর্বপুরুষেরা যা করেছিল, তাতে তারা সন্তুষ্ট ছিল। তারা ছিল তাদেরই দলের, তাদেরই পথের, সেই কাজকে বৈধ ভাবার ব্যাপারেও। তাই একই ধর্মমতের মানুষ হিসেবে আল্লাহ কাজটা সবার নামেই লিখেছেন, কারণ তা ঘটেছিল সবার সম্মতিতে। মুয়াসসারের ব্যাখ্যা: আমি লিখে রাখব যে বাপ-দাদারা আল্লাহর নবীদের যে হত্যা করেছিল, তাতে তারা খুশি। মাআরিফুল কুরআন সেই হত্যাকাণ্ডকে রাখে অনেক আগে, ইয়াহইয়া (আঃ) ও যাকারিয়া (আঃ)-এর যুগে।"
+          },
+          {
+            "en": "Al-Qurtubi reads wa-qatlahum as their approval of the killing: since they approved, the deed is counted theirs. He calls this a very great matter, that approving a sin is itself a sin. In Abu Dawud's Sunan (4345), al-'Urs ibn 'Amirah al-Kindi narrates that the Prophet ﷺ said: \"When sin is done in the earth, he who sees it and disapproves of it will be taken like one who was not present, but he who is not present and approves of it will be like him who sees.\" Abu Dawud gives no grading of his own, and the hadith is general, not tied to this verse.",
+            "bn": "কুরতুবী ওয়া কাতলাহুম-এর অর্থ করেন হত্যার প্রতি তাদের সম্মতি। এরা তাতে রাজি ছিল বলে কাজটা তাদের নামেও গোনা হয়। তিনি একে বলেন অত্যন্ত বড় এক মাসআলা: গুনাহে সম্মতিও গুনাহ। সুনানে আবু দাউদে (৪৩৪৫) উরস ইবন আমীরা আল-কিন্দী বর্ণনা করেন, নবী ﷺ বলেছেন: “জমিনে যখন কোনো গুনাহ করা হয়, তখন যে সেখানে উপস্থিত থেকে তা অপছন্দ করে, সে একজন অনুপস্থিত ব্যক্তির মতো গণ্য হবে। আর যে অনুপস্থিত থেকেও তাতে সন্তুষ্ট থাকে, সে উপস্থিত ব্যক্তির মতো।” আবু দাউদ নিজে এর কোনো মান উল্লেখ করেননি। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে বিশেষভাবে যুক্ত নয়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: words spoken by particular men in Madinah, and their approval of killings done long before them. It licenses nothing against any living person or community, Jewish or any other, and it does not lay ancestors' deeds on descendants as such; at-Tabari's ground is the approval, not the lineage. The hadith turns the same principle on every reader. Whoever applauds a wrong from afar, of any people and in any age, is counted as present at it, and whoever is present and hates it is counted as absent.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত ঠিক ততটুকুই বলে, যতটুকু তাতে আছে। মদীনার কয়েকজন নির্দিষ্ট মানুষের মুখের কথা, আর তাদের বহু আগে ঘটে যাওয়া হত্যাকাণ্ডে তাদের সম্মতি। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে, ইহুদি হোক বা অন্য কেউ, এ আয়াত কিছুরই অনুমতি দেয় না। বংশের সূত্রে পূর্বপুরুষের কাজ উত্তরসূরির ঘাড়েও চাপায় না। তাবারীর যুক্তির ভিত্তি সম্মতি, বংশ নয়। হাদীসটি একই নীতি প্রত্যেক পাঠকের দিকেই ঘুরিয়ে দেয়। যে কোনো জাতির, যে কোনো যুগের মানুষ দূরে বসে অন্যায়ে বাহবা দিলে সে উপস্থিত বলে গণ্য। আর উপস্থিত থেকেও যে তা ঘৃণা করে, সে অনুপস্থিত বলে গণ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tasting What Burns",
+          "bn": "দহনের স্বাদ"
+        },
+        "p": [
+          {
+            "en": "Wa-naqulu dhuqu 'adhab al-hariq: and We will say, taste the punishment of the burning. At-Tabari explains that this is said, on the Day of Resurrection, to those who called Allah poor and killed the prophets. Nar, he notes, is a general name for fire, blazing or not; al-hariq describes it as burning, as alim means painful. Al-Qurtubi draws the same line, and al-Baghawi reads al-hariq as al-muhriq, the one that burns. As-Sa'di describes it as a burning that passes through the body to the hearts.",
+            "bn": "ওয়া নাকূলু যূকূ আযাবাল হারীক: আর আমি বলব, দহনের শাস্তির স্বাদ নাও। তাবারী ব্যাখ্যা করেন, কিয়ামতের দিন এ কথা বলা হবে তাদের, যারা আল্লাহকে দরিদ্র বলেছিল আর নবীদের হত্যা করেছিল। তিনি বলেন, নার শব্দটা আগুনের সাধারণ নাম, তাতে শিখা থাকুক বা না থাকুক। আল-হারীক তার বিশেষণ, অর্থাৎ যা পোড়ায়, যেমন আলীম মানে যন্ত্রণাদায়ক। কুরতুবীও একই পার্থক্য করেন। বাগাভী আল-হারীককে পড়েন আল-মুহরিক অর্থে, অর্থাৎ যা দগ্ধ করে। সা'দীর বর্ণনায় এ এমন দহন, যা দেহ ভেদ করে অন্তর পর্যন্ত পৌঁছে যায়।"
+          },
+          {
+            "en": "When and by whom the words are said, al-Qurtubi leaves open: in Jahannam, at death, or at the reckoning, and the speaker either Allah or the angels, two views he records without choosing. Al-Muyassar has them hear it while being punished in the Fire. Ibn Kathir says they are addressed this way in rebuke, disgrace and humiliation. As-Sa'di notes that it is said to them in place of their own saying, Allah is poor and we are rich. The next verse, 3:182, gives the ground: for what your hands sent ahead, and Allah is never unjust to His servants.",
+            "bn": "কথাটা কখন বলা হবে আর কে বলবেন, কুরতুবী তা খোলা রাখেন। জাহান্নামে, মৃত্যুর সময়, নাকি হিসাবের সময়। আর বক্তা আল্লাহ নিজে, নাকি ফেরেশতারা। এ দুই মত তিনি উল্লেখ করেন, কোনোটি বেছে নেন না। মুয়াসসারের মতে, আগুনে শাস্তি ভোগ করার অবস্থায় তারা এ কথা শুনবে। ইবন কাসীর বলেন, তাদের এভাবে সম্বোধন করা হবে ভর্ৎসনা, অপমান আর লাঞ্ছনার জন্য। সা'দী লক্ষ করেন, ‘আল্লাহ দরিদ্র আর আমরা ধনী’, তাদের এই কথার বদলেই তাদের শোনানো হবে এ কথা। পরের আয়াত ৩:১৮২ কারণটা জানিয়ে দেয়: এ তোমাদের হাতের আগে পাঠানো কাজের ফল, আর আল্লাহ বান্দাদের প্রতি কখনো জুলুম করেন না।"
+          },
+          {
+            "en": "The verse opens with Allah hearing and closes with words spoken back, and as-Sa'di's reading makes the exchange exact. For the reader it leaves two questions rather than a verdict on others. What have I said about Allah, in jest, anger or debate, that I would not want returned to me? And which wrongs, near or far, have I quietly approved, so that I am counted among those present?",
+            "bn": "আয়াতের শুরুতে আল্লাহর শোনা, শেষে ফিরিয়ে দেওয়া কথা। সা'দীর ব্যাখ্যা এই আদান-প্রদানকে একেবারে মাপমতো করে তোলে। পাঠকের জন্য আয়াতটি অন্যদের ব্যাপারে কোনো রায় রেখে যায় না, রেখে যায় দুটি প্রশ্ন। ঠাট্টায়, রাগে বা তর্কে আল্লাহ সম্পর্কে আমি এমন কী বলেছি, যা আমার দিকে ফিরে আসুক তা চাই না? আর কাছের বা দূরের কোন অন্যায়ে আমি চুপচাপ সম্মতি দিয়েছি, যার ফলে উপস্থিতদের দলে আমার নাম উঠে গেছে?"
+          }
+        ]
+      }
+    ]
+  },
   "3:183-184": {
     "sections": [
       {
