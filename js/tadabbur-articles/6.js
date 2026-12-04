@@ -11,6 +11,150 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "6:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Al-An'am Opens Its Case",
+          "bn": "আনআমের যুক্তির সূচনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir introduces al-An'am as a Makkan surah: al-'Awfi, 'Ikrima and 'Ata' report from Ibn Abbas (RA) that it was revealed in Makkah. Al-Qurtubi says most scholars hold it Makkan, and records from Ibn Abbas and Qatada that two of its verses came down in Madinah. Ath-Tha'labi, whom he also cites, counts six Madinan verses, the three beginning at 6:91 and the three beginning at 6:151, and al-Baghawi gives the same six through al-Kalbi from Ibn Abbas. On every count, the opening verse belongs to Makkah.",
+            "bn": "ইবনে কাসীর আনআমকে মাক্কী সূরা হিসেবে পরিচয় করান। আওফী, ইকরিমা ও আতা ইবনে আব্বাস (রাঃ) থেকে বর্ণনা করেন যে সূরাটি মক্কায় নাযিল হয়েছে। কুরতুবী বলেন, অধিকাংশ আলেমের মতে এটি মাক্কী। তবে ইবনে আব্বাস ও কাতাদা থেকে তিনি উল্লেখ করেন, এর দুটি আয়াত মদীনায় নাযিল হয়েছে। কুরতুবী সা'লাবীর মতও আনেন, যিনি মাদানী আয়াত গোনেন ছয়টি: ৬:৯১ থেকে শুরু হওয়া তিনটি আর ৬:১৫১ থেকে শুরু হওয়া তিনটি। বাগাভীও কালবীর সূত্রে ইবনে আব্বাস থেকে এই ছয়টিই দেন। যে হিসাবই ধরা হোক, প্রথম আয়াতটি মক্কার।"
+          },
+          {
+            "en": "Ibn Kathir then gathers reports that the surah came down whole, at night, escorted by a great company of angels raising their voices in glorification. He relays them from Ibn Abbas through at-Tabarani, from Asma' bint Yazid, from Ibn Mas'ud, from Jabir through al-Hakim and from Anas through Ibn Mardawayh, and al-Baghawi and al-Qurtubi carry reports of the same kind. Some of them attribute words to the Prophet ﷺ. This article gives them no grading of its own and builds nothing on them.",
+            "bn": "এরপর ইবনে কাসীর কয়েকটি বর্ণনা জড়ো করেন: সূরাটি নাকি একসঙ্গে পুরোটা, রাতের বেলা নাযিল হয়েছিল, আর তাসবীহরত ফেরেশতাদের বিশাল এক দল সঙ্গে এসেছিল। তিনি এগুলো আনেন তাবারানীর সূত্রে ইবনে আব্বাস থেকে, আসমা বিনতে ইয়াযীদ থেকে, ইবনে মাসউদ থেকে, হাকিমের সূত্রে জাবির থেকে আর ইবনে মারদাওয়াইহের সূত্রে আনাস থেকে। বাগাভী ও কুরতুবীতেও একই ধরনের বর্ণনা আছে। এর কয়েকটিতে নবী ﷺ-এর মুখে কথা আরোপ করা হয়েছে। এ লেখা এগুলোর মান নিজে থেকে নির্ধারণ করে না, এগুলোর উপর কিছু দাঁড় করায়ও না।"
+          },
+          {
+            "en": "Two Companions' sayings stand on firmer ground. Al-Qurtubi cites ad-Darimi's report that 'Umar ibn al-Khattab (RA) said that al-An'am is among the choicest parts of the Qur'an. Al-Bukhari records (3524) that Ibn Abbas (RA) said: \"If it pleases you to know the ignorance of the Arabs, read what is above one hundred and thirty in Surat al-An'am: 'Lost indeed are those who killed their children in folly, without knowledge,' up to His words, 'They have gone astray and were not guided.'\" That is 6:140.",
+            "bn": "সাহাবীদের দুটি উক্তি আরও মজবুত ভিত্তির উপর দাঁড়িয়ে। কুরতুবী দারিমীর বর্ণনা আনেন যে উমর ইবনুল খাত্তাব (রাঃ) বলেছেন, আনআম কুরআনের বাছাই করা উৎকৃষ্ট অংশগুলোর একটি। আর বুখারী (৩৫২৪) বর্ণনা করেন, ইবনে আব্বাস (রাঃ) বলেছেন: \"আরবদের মূর্খতা জানতে চাইলে সূরা আনআমের একশো ত্রিশের পরের অংশ পড়ো: 'তারা অবশ্যই ক্ষতিগ্রস্ত হয়েছে, যারা নির্বুদ্ধিতা ও অজ্ঞতাবশত নিজেদের সন্তানদের হত্যা করেছে', তাঁর এই বাণী পর্যন্ত: 'তারা পথভ্রষ্ট হয়েছে, আর তারা হিদায়াতপ্রাপ্ত ছিল না।'\" এটি ৬:১৪০ আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "News That Carries a Command",
+          "bn": "খবরের ভাষায় আদেশ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads al-hamdu lillah as complete praise belonging to Allah alone, to the exclusion of every rival and every idol that His creatures worship in their disbelief. He then makes a point of grammar that shapes the whole verse: this is speech in the form of a statement, aimed at a command. Its meaning is: make your praise and thanks sincerely His who created you and the heavens and the earth, and give Him no partner in it, for He has earned your praise by His favours, not those you worship besides Him.",
+            "bn": "তাবারী আলহামদু লিল্লাহর অর্থ করেন: পূর্ণ প্রশংসা কেবল আল্লাহর, অন্য কোনো প্রতিদ্বন্দ্বীর নয়, কুফরিতে পড়ে মানুষ যেসব মূর্তির পূজা করে সেগুলোরও নয়। তারপর তিনি ব্যাকরণের এমন এক কথা বলেন যা গোটা আয়াতের রং বদলে দেয়। বাক্যটির চেহারা খবরের, কিন্তু উদ্দেশ্য আদেশ। মানে দাঁড়ায়: যিনি তোমাদের সৃষ্টি করেছেন, আসমান ও যমীন সৃষ্টি করেছেন, প্রশংসা ও শুকরিয়া খাঁটিভাবে তাঁকেই দাও। এতে কাউকে শরীক কোরো না। তাঁর অনুগ্রহের কারণে প্রশংসার হক তাঁরই, তাঁকে বাদ দিয়ে যাদের পূজা করো তাদের নয়।"
+          },
+          {
+            "en": "Al-Baghawi says Allah praised Himself to teach His servants, as if to say: praise Allah, who created the heavens and the earth. He singles out these two, al-Baghawi explains, because they are the greatest created things people see, and they hold lessons and benefits for them. Ibn Kathir has Allah praising Himself for making the heavens and the earth a settled home for His servants, and the darkness and the light a benefit to them in their nights and days. Ma'arif al-Qur'an adds that Allah needs no one's praise; the sentence teaches people how to see.",
+            "bn": "বাগাভী বলেন, আল্লাহ নিজের প্রশংসা করেছেন বান্দাদের শেখানোর জন্য। যেন বলছেন: আল্লাহর প্রশংসা করো, যিনি আসমান ও যমীন সৃষ্টি করেছেন। এ দুটির কথা আলাদা করে কেন? বাগাভীর ব্যাখ্যা, মানুষের চোখে পড়া সৃষ্টির মধ্যে এ দুটিই সবচেয়ে বড়, আর এদের মধ্যে মানুষের জন্য শিক্ষা ও উপকার দুই-ই আছে। ইবনে কাসীরের বর্ণনায় আল্লাহ নিজের প্রশংসা করছেন, কারণ তিনি আসমান ও যমীনকে বান্দাদের স্থির আবাস বানিয়েছেন, আর অন্ধকার ও আলোকে তাদের রাত ও দিনের উপকারে লাগিয়েছেন। মাআরিফুল কুরআন যোগ করে, কারও প্রশংসার প্রয়োজন আল্লাহর নেই। বাক্যটি মানুষকে দেখতে শেখায়।"
+          },
+          {
+            "en": "Al-Qurtubi asks why another surah should open with al-hamdu lillah when al-Fatiha already does. His answer is that each instance carries its own meaning in its own place, tied to a different set of blessings, and that here it also serves as an argument against those who set up equals with their Lord. As-Sa'di widens the frame: the praise is for His attributes of perfection in general and for these created things in particular, which show His full power, the breadth of His knowledge and mercy, and that He alone creates and governs.",
+            "bn": "কুরতুবী প্রশ্ন তোলেন: ফাতিহা তো আলহামদু লিল্লাহ দিয়েই শুরু, তাহলে আরেকটি সূরা আবার একই কথায় শুরু হবে কেন? তাঁর জবাব, প্রতিটি জায়গায় এর নিজস্ব অর্থ আছে, ভিন্ন ভিন্ন নিয়ামতের সঙ্গে তা বাঁধা। আর এখানে কথাটি সেই লোকদের বিরুদ্ধে দলিলও, যারা তাদের রবের সমকক্ষ দাঁড় করায়। সা'দী পরিসর আরও বড় করেন। প্রশংসাটা সাধারণভাবে তাঁর সব পূর্ণতার গুণের জন্য, আর বিশেষভাবে এই সৃষ্টিগুলোর জন্য। এগুলো দেখায় তাঁর কুদরত কত পূর্ণ, তাঁর জ্ঞান ও রহমত কত বিস্তৃত, আর সৃষ্টি ও পরিচালনায় তিনি একা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise at Both Ends",
+          "bn": "দুই প্রান্তে প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi relays from Ibn Abbas (RA) that Allah opened creation with praise, saying \"Praise be to Allah, who created the heavens and the earth,\" and closed it with praise, saying \"And it will be judged between them in truth, and it will be said, praise be to Allah, Lord of the worlds\" (39:75). Al-Baghawi glosses \"between them\" as between all creatures. On this reading the first verse of al-An'am stands where creation begins, and 39:75 stands where judgement is complete, and the same words are spoken at both ends.",
+            "bn": "বাগাভী ইবনে আব্বাস (রাঃ) থেকে বর্ণনা করেন: আল্লাহ সৃষ্টির সূচনা করেছেন প্রশংসা দিয়ে, বলেছেন \"সমস্ত প্রশংসা আল্লাহর, যিনি আসমান ও যমীন সৃষ্টি করেছেন\"। আর সমাপ্তিও টেনেছেন প্রশংসা দিয়ে, বলেছেন \"তাদের মধ্যে ন্যায়ের সঙ্গে ফায়সালা করা হবে, আর বলা হবে, সমস্ত প্রশংসা আল্লাহর, যিনি সৃষ্টিকুলের রব\" (৩৯:৭৫)। বাগাভীর ব্যাখ্যায় \"তাদের মধ্যে\" মানে সমস্ত সৃষ্টির মধ্যে। এ পাঠে আনআমের প্রথম আয়াত দাঁড়িয়ে আছে সৃষ্টির শুরুতে, আর ৩৯:৭৫ সেখানে, যেখানে বিচার শেষ হয়। দুই প্রান্তে একই কথা উচ্চারিত হয়।"
+          },
+          {
+            "en": "A second report concerns an older scripture and should be read as a report. At-Tabari gives it from Ka'b al-Ahbar by two chains: the opening of the Torah is the opening of al-An'am, and the second chain adds that its close is the close of Hud. Al-Qurtubi has the same from Ka'b through ad-Darimi and says Wahb ibn Munabbih said it too. Al-Baghawi's version of Ka'b's words ends the Torah with 17:111 instead, which al-Qurtubi relays from al-Mahdawi as what the commentators said. These are Ka'b's and Wahb's reports, not a fact this article can check about the Torah.",
+            "bn": "দ্বিতীয় একটি বর্ণনা আগের এক কিতাব নিয়ে। একে বর্ণনা হিসেবেই পড়তে হবে। তাবারী দুটি সনদে কা'ব আল-আহবার থেকে আনেন: তাওরাতের শুরু আর আনআমের শুরু একই। দ্বিতীয় সনদে যোগ হয়েছে, তাওরাতের শেষ আর সূরা হূদের শেষও একই। কুরতুবী দারিমীর সূত্রে কা'ব থেকে একই কথা আনেন, আর বলেন ওয়াহব ইবনে মুনাব্বিহও এমনটি বলেছেন। বাগাভীর বর্ণনায় কা'বের কথায় তাওরাতের শেষ ১৭:১১১ আয়াত দিয়ে। কুরতুবী মাহদাভীর সূত্রে একে মুফাসসিরদের কথা বলে উল্লেখ করেন। এগুলো কা'ব ও ওয়াহবের বর্ণনা। তাওরাত সম্পর্কে এ লেখা এগুলোকে যাচাই করা তথ্য হিসেবে পেশ করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Night and Day, or More",
+          "bn": "শুধু রাত-দিন, নাকি আরও কিছু"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'ala az-zulumati wa-n-nur: and made the darknesses and the light. At-Tabari paraphrases: He darkened the night and lit the day, and gives as-Suddi's words, the darkness of the night and the light of the day. Al-Qurtubi attributes this reading to as-Suddi, Qatada and the majority of commentators, and the Muyassar speaks of the succession of night and day. Al-Baghawi relays a striking remark from al-Waqidi: everywhere in the Qur'an that darkness and light appear they mean disbelief and faith, except in this verse, where they mean night and day.",
+            "bn": "ওয়া জাআলায যুলুমাতি ওয়ান নূর: আর তিনি বানিয়েছেন অন্ধকাররাশি ও আলো। তাবারী সহজ কথায় বলেন: তিনি রাতকে আঁধার করেছেন, দিনকে আলোকিত করেছেন। সুদ্দীর কথাও আনেন: রাতের অন্ধকার আর দিনের আলো। কুরতুবী এ ব্যাখ্যা সুদ্দী, কাতাদা ও অধিকাংশ মুফাসসিরের বলে উল্লেখ করেন, আর মুয়াসসার বলে রাত-দিনের পালাবদলের কথা। বাগাভী ওয়াকিদীর একটি লক্ষ করার মতো মন্তব্য আনেন। কুরআনে যেখানেই অন্ধকার ও আলো এসেছে, তার অর্থ কুফর ও ঈমান। ব্যতিক্রম শুধু এই আয়াত, এখানে অর্থ রাত ও দিন।"
+          },
+          {
+            "en": "Others read further. Al-Hasan said the darknesses and the light are disbelief and faith; Ibn 'Atiyya, quoted by al-Qurtubi, answers that this leaves the apparent sense. Al-Baghawi adds two more: ignorance and knowledge, given without a name, and Paradise and the Fire, from Qatada. Al-Qurtubi's own view is that the wording covers all of it, and he cites \"Is one who was dead and We gave him life and made for him a light\" (6:122). As-Sa'di agrees: the sensory, such as night and day and sun and moon, and the moral, the darknesses of ignorance, doubt, shirk, sin and heedlessness against the light of knowledge, faith, certainty and obedience.",
+            "bn": "কেউ কেউ আরও গভীরে গেছেন। হাসান বলেছেন, অন্ধকার ও আলো মানে কুফর ও ঈমান। কুরতুবী ইবনে আতিয়্যার জবাব উদ্ধৃত করেন: এতে আয়াতের বাহ্যিক অর্থ ছেড়ে যাওয়া হয়। বাগাভী আরও দুটি ব্যাখ্যা যোগ করেন। একটি নাম ছাড়া: অজ্ঞতা ও জ্ঞান। অন্যটি কাতাদা থেকে: জান্নাত ও জাহান্নাম। কুরতুবীর নিজের মত, শব্দটি এর সবকিছুকেই ধারণ করে। দলিল হিসেবে তিনি আনেন: \"যে মৃত ছিল, তারপর আমি তাকে জীবন দিয়েছি আর তার জন্য আলো বানিয়েছি\" (৬:১২২)। সা'দীও একমত। ইন্দ্রিয়গ্রাহ্য দিকে আছে রাত-দিন, সূর্য-চাঁদ। আর অন্তরের দিকে আছে অজ্ঞতা, সন্দেহ, শিরক, গুনাহ ও গাফিলতির অন্ধকার, তার বিপরীতে জ্ঞান, ঈমান, ইয়াকীন ও আনুগত্যের আলো।"
+          },
+          {
+            "en": "The verb itself is weighed differently. At-Tabari says the Arabs use ja'ala to frame an action and signal that it continues, so the phrase means He keeps darkening the night and lighting the day. Al-Qurtubi quotes Ibn 'Atiyya that ja'ala here means created and can mean nothing else, and an-Nahhas agrees; al-Baghawi likewise glosses it as creation. Ma'arif al-Qur'an notices that the heavens and the earth take khalaqa while darkness and light take ja'ala, and reads in this that darkness and light do not stand on their own as the heavens and earth do.",
+            "bn": "ক্রিয়াপদটি নিয়েও মত ভিন্ন। তাবারী বলেন, আরবরা জাআলা ব্যবহার করে কোনো কাজকে ফ্রেমে বাঁধতে, যাতে বোঝা যায় কাজটা চলতেই থাকে। তাই অর্থ দাঁড়ায়: তিনি রাতকে আঁধার করে চলেছেন, দিনকে আলো দিয়ে চলেছেন। কুরতুবী ইবনে আতিয়্যার কথা আনেন: এখানে জাআলা মানে সৃষ্টি করেছেন, অন্য কোনো অর্থ হতেই পারে না। নাহহাসও তাই বলেন, বাগাভীও একে সৃষ্টি অর্থে নেন। মাআরিফুল কুরআন খেয়াল করে, আসমান-যমীনের বেলায় এসেছে খালাকা, আর অন্ধকার-আলোর বেলায় জাআলা। এখান থেকে সে বোঝে, আসমান-যমীনের মতো অন্ধকার ও আলো নিজে নিজে টিকে থাকা কিছু নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Darknesses, One Light",
+          "bn": "অন্ধকার অনেক, আলো এক"
+        },
+        "p": [
+          {
+            "en": "Why darknesses in the plural and light in the singular? Ibn Kathir answers that light is the nobler, and sets the verse beside 16:48, where shadows fall to the right in the singular and to the lefts in the plural, and 6:153, where one straight path stands against many ways. Al-Qurtubi records an unnamed view that darkness does not reach beyond itself while light does, and adds his own remark that in this sequence plural is joined to plural and singular to singular, so wording and sense agree. Ma'arif al-Qur'an reads the one light as the straight path and the darknesses as the countless ways of error.",
+            "bn": "অন্ধকার বহুবচনে, আলো একবচনে, কেন? ইবনে কাসীরের জবাব, আলো বেশি মর্যাদার। তিনি আয়াতটিকে মিলিয়ে দেখান ১৬:৪৮-এর সঙ্গে, যেখানে ছায়া ঝোঁকে ডানে একবচনে আর বামে বহুবচনে। আর ৬:১৫৩-এর সঙ্গে, যেখানে এক সরল পথের বিপরীতে আছে বহু পথ। কুরতুবী নাম ছাড়া একটি মত উল্লেখ করেন: অন্ধকার নিজের বাইরে যায় না, আলো ছড়িয়ে পড়ে। তারপর নিজের পর্যবেক্ষণ যোগ করেন। এই বিন্যাসে বহুবচন জুড়েছে বহুবচনের সঙ্গে, একবচন একবচনের সঙ্গে, তাই শব্দ ও অর্থ মিলে গেছে। মাআরিফুল কুরআন এক আলোকে দেখে সরল পথ হিসেবে, আর অন্ধকাররাশিকে গোমরাহির অগণিত পথ হিসেবে।"
+          },
+          {
+            "en": "Al-Baghawi brings under this verse, without naming a collection, a report from 'Abdullah ibn 'Amr. At-Tirmidhi records it (2642) and grades it hasan: \"Indeed Allah, Mighty and Majestic, created His creation in darkness, then cast upon them of His light. Whoever that light reached was guided, and whoever it missed went astray. That is why I say: the pen has dried upon the knowledge of Allah.\" Al-Qurtubi also brings Muslim's report (2789) on the days of creation, with al-Bayhaqi's note that hadith scholars judged it not preserved; it concerns the order of creation, and nothing here is built on it.",
+            "bn": "বাগাভী এ আয়াতের আলোচনায়, কোনো হাদীসগ্রন্থের নাম না করে, আবদুল্লাহ ইবনে আমর (রাঃ)-এর একটি বর্ণনা আনেন। তিরমিযী এটি বর্ণনা করেছেন (২৬৪২) এবং একে হাসান বলেছেন: \"নিশ্চয়ই মহান ও মহিমান্বিত আল্লাহ তাঁর সৃষ্টিকে অন্ধকারে সৃষ্টি করেছেন, তারপর তাদের উপর নিজের আলো থেকে ঢেলে দিয়েছেন। সেই আলো যার কাছে পৌঁছেছে, সে হিদায়াত পেয়েছে, আর যাকে তা এড়িয়ে গেছে, সে পথভ্রষ্ট হয়েছে। এজন্যই আমি বলি, আল্লাহর জ্ঞান অনুযায়ী কলম শুকিয়ে গেছে।\" কুরতুবী সৃষ্টির দিনগুলো নিয়ে মুসলিমের একটি বর্ণনাও (২৭৮৯) আনেন, সঙ্গে বাইহাকীর মন্তব্য যে হাদীসবিশারদরা একে সংরক্ষিত বলে গণ্য করেননি। বর্ণনাটি সৃষ্টির ক্রম নিয়ে, এখানে এর উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Rebuke Inside Then",
+          "bn": "সুম্মা শব্দের ভর্ৎসনা"
+        },
+        "p": [
+          {
+            "en": "Thumma alladhina kafaru bi-rabbihim ya'dilun: then those who disbelieve set up equals to their Lord. Al-Qurtubi quotes Ibn 'Atiyya that thumma exposes the ugliness of what they do: the creation is established, the signs have shone, the favour is plain, and after all of it they set up equals. It is like saying: I gave you, honoured you and did you good, then you revile me. With wa, and, the rebuke would not follow as it does with thumma. Al-Baghawi records the same subtle meaning unnamed. At-Tabari exclaims: how eloquent an argument, how concise an admonition, for whoever thinks it through.",
+            "bn": "সুম্মাল্লাযীনা কাফারূ বিরব্বিহিম ইয়া'দিলূন: তারপরও যারা কুফরি করেছে, তারা তাদের রবের সমকক্ষ দাঁড় করায়। কুরতুবী ইবনে আতিয়্যার কথা উদ্ধৃত করেন: সুম্মা শব্দটি তাদের কাজের কদর্যতা খুলে দেখায়। সৃষ্টি প্রতিষ্ঠিত, নিদর্শন উজ্জ্বল, অনুগ্রহ স্পষ্ট, আর এত কিছুর পরও তারা সমকক্ষ বানায়। যেন কেউ বলছে: তোমাকে দিলাম, সম্মান দিলাম, উপকার করলাম, আর তুমি আমাকেই গালি দাও! 'ওয়া' দিয়ে জুড়লে এই ভর্ৎসনা এত জোরালো হতো না। বাগাভীও নাম ছাড়া এই সূক্ষ্ম অর্থটি উল্লেখ করেন। আর তাবারী বিস্ময়ে বলেন: যে বুদ্ধি খাটিয়ে ভাবে, তার জন্য কী অসাধারণ দলিল, কী সংক্ষিপ্ত উপদেশ!"
+          },
+          {
+            "en": "Ya'dilun comes, at-Tabari explains, from 'adaltu hadha bi-hadha, I made this equal to that, and he gives Mujahid's gloss: they associate partners. As-Sa'di spells it out: they make others equal to Him in worship and veneration, though those others equal Him in no perfection at all and are needy, helpless and lacking in every respect. Ibn Kathir says they set up a partner and an equal beside Him and claimed for Him a wife and a son. Al-Baghawi records a second reading from an-Nadr ibn Shumayl: the bi means 'an, so the sense is that they turn aside from their Lord.",
+            "bn": "তাবারী জানান, ইয়া'দিলূন এসেছে 'আদালতু হাযা বিহাযা' থেকে, অর্থাৎ এটাকে ওটার সমান করলাম। তিনি মুজাহিদের ব্যাখ্যাও দেন: তারা শিরক করে। সা'দী খুলে বলেন, ইবাদত ও সম্মানে তারা অন্যদের তাঁর সমান করে। অথচ পূর্ণতার কোনো একটি দিকেও ওরা তাঁর সমান নয়, বরং সব দিক থেকে অভাবী, অক্ষম ও অসম্পূর্ণ। ইবনে কাসীর বলেন, তারা তাঁর সঙ্গে শরীক ও সমকক্ষ দাঁড় করিয়েছে, তাঁর জন্য স্ত্রী ও সন্তান দাবি করেছে। বাগাভী নাদর ইবনে শুমাইল থেকে দ্বিতীয় একটি পাঠ আনেন। এখানে 'বি' মানে 'আন', তাই অর্থ: তারা তাদের রব থেকে মুখ ফিরিয়ে সরে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Verse Has in View",
+          "bn": "আয়াত কাদের দিকে তাকিয়ে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports a difference over who \"those who disbelieve\" are. Ibn Abza said the People of the Book. Qatada, as-Suddi and Ibn Zayd said the idol-worshippers: as-Suddi called them the mushrikun, and Ibn Zayd said they set the gods they worshipped level with Allah, though Allah has no equal and no rival, and took neither consort nor son. At-Tabari's own preference is that Allah stated it generally and did not single out one group, so every kind of disbeliever who sets up equals with his Lord falls within it.",
+            "bn": "\"যারা কুফরি করেছে\" বলতে কারা, এ নিয়ে তাবারী মতভেদ উল্লেখ করেন। ইবনে আবযা বলেছেন, আহলে কিতাব। কাতাদা, সুদ্দী ও ইবনে যায়দ বলেছেন, মূর্তিপূজারীরা। সুদ্দীর ভাষায় তারা মুশরিক। ইবনে যায়দ বলেন, যেসব দেবতার তারা পূজা করত, সেগুলোকে আল্লাহর সমান বানিয়েছিল। অথচ আল্লাহর কোনো সমকক্ষ নেই, প্রতিদ্বন্দ্বী নেই, তিনি স্ত্রী বা সন্তানও গ্রহণ করেননি। তাবারীর নিজের পছন্দ, আল্লাহ কথাটা সাধারণভাবে বলেছেন, কোনো একটি দলকে আলাদা করেননি। তাই যে কাফিরই তার রবের সমকক্ষ দাঁড় করায়, সে এর আওতায় পড়ে।"
+          },
+          {
+            "en": "The report from Ibn Abza carries its own caution. A man recited the verse to him and asked whether those who disbelieve are not the ones who set up equals. He said yes, and the man left. Someone present told him the man had meant another interpretation by it. Ibn Abza had him called back, asked whether he knew about whom it was revealed, and said: about the People of the Book; go, and do not put it beyond its bounds. The verse describes those it describes, and licenses nothing against any living person or community.",
+            "bn": "ইবনে আবযার বর্ণনায় নিজেই একটি সতর্কবার্তা আছে। এক লোক তাঁর সামনে আয়াতটি পড়ে জিজ্ঞেস করল: কুফরকারীরাই কি সমকক্ষ দাঁড় করায় না? তিনি বললেন, হ্যাঁ। লোকটি চলে গেল। উপস্থিতদের একজন বলল, লোকটি এ আয়াত দিয়ে অন্য কিছু বোঝাতে চেয়েছিল। ইবনে আবযা তাকে ডেকে আনালেন। জিজ্ঞেস করলেন, জানো এটা কাদের ব্যাপারে নাযিল হয়েছে? সে বলল, না। তিনি বললেন: আহলে কিতাবের ব্যাপারে। যাও, একে এর সীমার বাইরে নিয়ো না। আয়াতটি যাদের বর্ণনা দেয়, শুধু তাদেরই বর্ণনা দেয়। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Starting the Day With Praise",
+          "bn": "প্রশংসা দিয়ে দিনের শুরু"
+        },
+        "p": [
+          {
+            "en": "The verse does its work in a reader's ordinary hours. Night falls and morning comes without being asked for, and at-Tabari's reading turns the opening words into an instruction: give the thanks for this to the One who made it. As-Sa'di's wider reading adds an inward side. The darkness of doubt or heedlessness is also something Allah made and can lift, so a believer who notices it in himself asks for light rather than despairing of it. Ibn Kathir's note on the single light keeps the request simple.",
+            "bn": "আয়াতটি কাজ করে পাঠকের সাধারণ দিনের ভেতরেই। রাত নামে, ভোর আসে, কেউ চেয়ে নেয়নি। তাবারীর ব্যাখ্যায় শুরুর শব্দগুলো তাই একটি নির্দেশ: এর জন্য শুকরিয়া তাঁকেই দাও, যিনি এটা বানিয়েছেন। সা'দীর বিস্তৃত ব্যাখ্যা যোগ করে ভেতরের দিক। সন্দেহ বা গাফিলতির অন্ধকারও আল্লাহরই বানানো, তিনিই তা সরাতে পারেন। তাই মুমিন নিজের ভেতরে এমন অন্ধকার টের পেলে হতাশ হয় না, আলো চায়। আলো একবচনে, ইবনে কাসীরের এই মন্তব্য চাওয়াটাকে সহজ রাখে।"
+          },
+          {
+            "en": "The verses that follow build on it. 6:2 turns from the heavens to the reader's own making from clay and the terms set for him, which the article on that verse takes up. 6:3 and 6:4 add that He knows what is hidden and what is open, and that signs come and are turned away from; 6:5 warns of news still to arrive about what was mocked. Read in a row, they show the argument scholars saw in this surah, and it begins with al-hamdu lillah.",
+            "bn": "পরের আয়াতগুলো এ আয়াতের উপরই গড়ে ওঠে। ৬:২ আসমান থেকে চোখ ফেরায় পাঠকের নিজের দিকে: মাটি থেকে তার সৃষ্টি আর তার জন্য নির্ধারিত মেয়াদ। সে আলোচনা ওই আয়াতের লেখায় আছে। ৬:৩ ও ৬:৪ যোগ করে, গোপন ও প্রকাশ্য সবই তিনি জানেন, আর নিদর্শন আসে কিন্তু মানুষ মুখ ফিরিয়ে নেয়। ৬:৫ সতর্ক করে, যা নিয়ে ঠাট্টা করা হতো তার খবর এখনো আসা বাকি। পরপর পড়লে বোঝা যায়, আলেমরা এ সূরায় যে যুক্তির ধারা দেখেছেন তা কীভাবে চলে। আর তার শুরু আলহামদু লিল্লাহ দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:2": {
     "sections": [
       {

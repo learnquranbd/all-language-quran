@@ -43081,6 +43081,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When truth reaches you, weigh it and follow it instead of turning it into a joke; what is laughed at today is met in full later.",
     "lessonBn": "সত্য যখন আপনার কাছে পৌঁছায়, তাকে ঠাট্টায় উড়িয়ে না দিয়ে ওজন করুন আর মেনে চলুন; আজ যা নিয়ে হাসা হয়, পরে তার পুরো মুখোমুখি হতে হয়।"
+  },
+  "6:1": {
+    "reflectionEn": "The surah begins with praise before it says a single word about people. Then it names what the praise is for: the heavens and the earth, the darkness and the light. Every evening the dark comes down and every morning the light returns, and neither has ever asked me for anything. Then comes one small word: then. After all of this, some still set up equals to their Lord. The word carries astonishment, the way a man might say, I gave you everything, and then you turn on me? The verse is not handed to me as a charge against my neighbour. It asks where my own thanks go, and to whom I give the credit for my mornings.",
+    "reflectionBn": "সূরাটি মানুষের কথা তোলার আগেই শুরু হয় প্রশংসা দিয়ে। তারপর বলে দেয় প্রশংসা কীসের জন্য: আসমান ও যমীন, অন্ধকার ও আলো। প্রতি সন্ধ্যায় আঁধার নামে, প্রতি ভোরে আলো ফেরে। এর কোনোটার জন্য আমাকে কখনো কিছু চাইতে হয়নি। এরপর আসে ছোট্ট একটি শব্দ: তারপরও। এত কিছুর পরও কেউ কেউ তাদের রবের সমকক্ষ দাঁড় করায়। শব্দটার ভেতরে বিস্ময় আছে, যেমন কেউ বলে: তোমাকে সবই দিলাম, আর তুমি কিনা আমার বিরুদ্ধেই গেলে? আয়াতটি প্রতিবেশীর বিরুদ্ধে অভিযোগ তোলার জন্য আমার হাতে আসেনি। সে আমাকেই জিজ্ঞেস করে: আমার শুকরিয়া কোথায় যায়? আমার সকালগুলোর কৃতিত্ব আমি কাকে দিই?",
+    "pointsEn": [
+      "When did I last thank Allah for something as ordinary as nightfall or sunrise, and not only for what I had asked Him for?",
+      "Which good thing in my life do I credit to my own effort, my employer or plain luck, without ever tracing it back to Him?",
+      "Is there anyone or anything I fear, hope in or lean on as if it stood level with my Lord?",
+      "What darkness in me, a doubt, a carelessness or a hidden sin, am I treating as if no light could reach it?",
+      "If someone listed everything I have been given and then watched how I spend my day, would they have reason to say \"then\" as this verse does?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আমি রাত নামা বা সূর্য ওঠার মতো সাধারণ কিছুর জন্য আল্লাহর শুকরিয়া আদায় করেছি, শুধু চেয়ে পাওয়া জিনিসের জন্য নয়?",
+      "জীবনের কোন ভালো জিনিসটার কৃতিত্ব আমি নিজের চেষ্টা, মালিক বা নিছক ভাগ্যকে দিই, অথচ কখনো তাঁর দিকে ফিরিয়ে দেখি না?",
+      "এমন কেউ বা কিছু কি আছে, যাকে আমি ভয় করি, যার কাছে আশা রাখি বা যার উপর ভর দিই, যেন সে আমার রবের সমান?",
+      "আমার ভেতরের কোন অন্ধকারকে, কোনো সন্দেহ, গাফিলতি বা গোপন গুনাহকে, আমি এমনভাবে দেখি যেন সেখানে কোনো আলো পৌঁছাতে পারবে না?",
+      "আমাকে যা যা দেওয়া হয়েছে কেউ যদি তার তালিকা করে, তারপর দেখে আমার দিন কীভাবে কাটে, তবে কি এ আয়াতের মতো তারও বলার কারণ থাকবে: তারপরও?"
+    ],
+    "lessonEn": "Begin with praise for what Allah gave without being asked, and let nothing stand level with Him in your fear, your hope or your thanks.",
+    "lessonBn": "না চাইতেই আল্লাহ যা দিয়েছেন তার জন্য প্রশংসা দিয়ে শুরু করুন, আর ভয়, আশা বা শুকরিয়ায় কাউকে তাঁর সমান হতে দেবেন না।"
   }
 };
 
