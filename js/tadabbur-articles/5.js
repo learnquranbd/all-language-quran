@@ -5475,6 +5475,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:85": {
+    "sections": [
+      {
+        "h": {
+          "en": "Tears First, Then the Reply",
+          "bn": "আগে চোখের পানি, পরে জবাব"
+        },
+        "p": [
+          {
+            "en": "Fa-athabahum Allahu bi-ma qalu: so Allah rewarded them for what they said. The fa at the head of the verse ties it to what came just before. In 5:83 a group who heard what was revealed to the Messenger ﷺ wept from what they recognised of the truth, and said: our Lord, we have believed, so write us among the witnesses. In 5:84 they went on: why should we not believe in Allah and in the truth that has come to us, when we hope our Lord will admit us with the righteous people? This verse answers those words.",
+            "bn": "ফা-আসাবাহুমুল্লাহু বিমা কালূ: তাদের এ কথার কারণে আল্লাহ তাদের প্রতিদান দিলেন। আয়াতের শুরুর ফা অক্ষরটি একে ঠিক আগের কথার সঙ্গে বেঁধে দেয়। ৫:৮৩ আয়াতে একদল মানুষ রাসূল ﷺ-এর উপর নাযিল হওয়া বাণী শুনে কেঁদে ফেলেছিল, কারণ তারা সত্যকে চিনে ফেলেছিল। তারা বলেছিল: হে আমাদের রব, আমরা ঈমান এনেছি, আমাদের সাক্ষীদের দলে লিখে নিন। ৫:৮৪ আয়াতে তারা আরও বলে: আল্লাহর প্রতি আর আমাদের কাছে আসা সত্যের প্রতি আমরা ঈমান আনব না কেন, যখন আমরা আশা রাখি রব আমাদের নেককারদের সঙ্গে দাখিল করবেন? এ আয়াত সেই কথারই জবাব।"
+          },
+          {
+            "en": "The answer is short and complete. It names the reward, gardens beneath which rivers flow; its length, khalidina fiha, abiding there; and its rule, that is the reward of the muhsinin, the doers of good. Then 5:86 turns at once to those who disbelieved and denied Allah's signs and names them the companions of the blazing Fire, one outcome set beside the other. Who this group was, and the funeral prayer for an-Najashi, are told in the article on 5:82 and 5:83. This one stays with the reward and with the word said.",
+            "bn": "জবাবটা ছোট, কিন্তু পূর্ণ। এতে আছে পুরস্কারের নাম: এমন বাগান, যার তলদেশ দিয়ে নদী বয়ে যায়। আছে তার মেয়াদ: খালিদীনা ফীহা, সেখানে তারা চিরকাল থাকবে। আর আছে নিয়ম: এটাই মুহসিনদের, অর্থাৎ সৎকর্মশীলদের প্রতিদান। এর পরপরই ৫:৮৬ আয়াত ফিরে যায় তাদের দিকে, যারা কুফরী করেছে আর আল্লাহর আয়াতকে মিথ্যা বলেছে; তাদের বলা হয়েছে জাহান্নামের অধিবাসী। একটা পরিণামের পাশে আরেকটা রাখা। এই দলটি কারা ছিল, আর নাজাশীর জানাযার নামাযের কথা, ৫:৮২ ও ৫:৮৩ আয়াতের প্রবন্ধে বলা আছে। এখানে আলোচনা কেবল পুরস্কার আর 'কথা' শব্দটিকে ঘিরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rewarded, Said, Abiding",
+          "bn": "প্রতিদান, কথা, চিরস্থায়ী"
+        },
+        "p": [
+          {
+            "en": "Athabahum shares its root, th-w-b, with thawab, the usual word for the recompense of deeds. Al-Baghawi glosses it simply as a'tahum: Allah gave them. The verb is in the past tense. The people of 5:84 had only just spoken, and their hope was phrased as a longing, nadma'u, we aspire. Several translations render the reply as a future promise, but the Arabic reports the reward as something already given, the way a settled matter is reported. The longing and the answer sit one verse apart.",
+            "bn": "আসাবাহুম শব্দের ধাতু স-ও-ব, আর এ ধাতু থেকেই এসেছে সাওয়াব, আমলের প্রতিদান বোঝাতে যে শব্দ সবচেয়ে বেশি চলে। বাগাভী সোজা অর্থ করেন আ'তাহুম: আল্লাহ তাদের দিলেন। ক্রিয়াটি অতীত কালের। ৫:৮৪ আয়াতের লোকেরা সবে কথা শেষ করেছে, আর তাদের আশাটা ছিল আকাঙ্ক্ষার ভাষায়: নাতমাউ, আমরা আশা রাখি। অনেক অনুবাদে জবাবটা ভবিষ্যতের প্রতিশ্রুতি হিসেবে এসেছে। কিন্তু আরবিতে পুরস্কারের খবর দেওয়া হয়েছে এমনভাবে, যেন তা দেওয়া হয়ে গেছে, যেভাবে চূড়ান্ত কোনো বিষয়ের খবর দেওয়া হয়। আকাঙ্ক্ষা আর জবাবের মাঝে ব্যবধান মাত্র একটা আয়াত।"
+          },
+          {
+            "en": "Bi-ma qalu: for what they said. The ba gives the cause, and ma qalu points back to the words just quoted. The phrase ties Paradise to a saying in so many words, which is why the commentators stop at it, as the next sections show. Jannatin tajri min tahtiha al-anhar: gardens beneath which rivers flow. At-Tabari glosses jannat as basatin, orchards, with the rivers running beneath their trees. Al-Muyassar adds palaces: rivers flowing beneath their palaces and their trees.",
+            "bn": "বিমা কালূ: তারা যা বলেছে তার কারণে। বা অক্ষরটি কারণ বোঝায়, আর মা কালূ ইশারা করে ঠিক আগে উদ্ধৃত কথাগুলোর দিকে। জান্নাতকে এখানে সরাসরি একটি কথার সঙ্গে জুড়ে দেওয়া হয়েছে। এ কারণেই তাফসীরকারেরা এ জায়গায় এসে থামেন, পরের অংশগুলোতে তা দেখা যাবে। জান্নাতিন তাজরী মিন তাহতিহাল আনহার: এমন বাগান, যার তলদেশ দিয়ে নদী বয়ে যায়। তাবারী জান্নাতের অর্থ করেন বাসাতীন, অর্থাৎ ফলের বাগান, যার গাছের নিচ দিয়ে নদী বয়ে চলে। মুয়াসসার এর সঙ্গে প্রাসাদও যোগ করে: প্রাসাদ আর গাছের নিচ দিয়ে বয়ে যাওয়া নদী।"
+          },
+          {
+            "en": "Khalidina fiha: abiding in it. At-Tabari reads it as a permanent stay: they will not leave it and will not be moved from it. Ibn Kathir says the same in his own words, dwelling there forever, neither shifting nor passing away. Wa dhalika jaza'u al-muhsinin: and that is the reward of the doers of good. Muhsin is the active participle of ihsan, doing a thing well and doing good, and the word widens the verse: what a single group was given is named the reward of a whole class.",
+            "bn": "খালিদীনা ফীহা: সেখানে তারা চিরকাল থাকবে। তাবারীর ব্যাখ্যায় এ থাকা স্থায়ী। তারা সেখান থেকে বের হবে না, অন্য কোথাও সরানোও হবে না। ইবন কাসীর নিজের ভাষায় একই কথা বলেন: সেখানে তারা চিরকাল বাস করবে, জায়গা বদলাবে না, বিদায়ও নেবে না। ওয়া যালিকা জাযাউল মুহসিনীন: আর এটাই সৎকর্মশীলদের প্রতিদান। মুহসিন এসেছে ইহসান থেকে, যার মানে কাজ সুন্দর করে করা আর ভালো করা। এ শব্দটিই আয়াতের পরিধি বাড়িয়ে দেয়। একটি দলকে যা দেওয়া হলো, তাকে ঘোষণা করা হলো একটি গোটা শ্রেণির মানুষের প্রতিদান হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Saying Was Rewarded",
+          "bn": "কোন কথার প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "At-Tabari leaves no doubt about which saying is meant. His paraphrase reads: Allah rewarded them for their words, and he then quotes both verses whole, our Lord, we have believed, so write us among the witnesses, and why should we not believe in Allah and what has come to us of the truth, while we hope our Lord will admit us with the righteous people. For him the reward is tied to that speech, and he closes by calling it the reward of every muhsin in his saying and his doing.",
+            "bn": "কোন কথার কথা বলা হচ্ছে, তাবারী তাতে কোনো সংশয় রাখেন না। তাঁর ব্যাখ্যা: আল্লাহ তাদের কথার প্রতিদান দিলেন। তারপর তিনি দুটি আয়াতই পুরোটা উদ্ধৃত করেন: হে আমাদের রব, আমরা ঈমান এনেছি, আমাদের সাক্ষীদের দলে লিখে নিন; আর আল্লাহর প্রতি ও আমাদের কাছে আসা সত্যের প্রতি আমরা ঈমান আনব না কেন, যখন আশা রাখি রব আমাদের নেককারদের সঙ্গে দাখিল করবেন। তাঁর কাছে প্রতিদানটা বাঁধা ওই কথার সঙ্গেই। শেষে তিনি বলেন, এ হলো প্রত্যেক মুহসিনের প্রতিদান, যে কথায় ও কাজে ইহসান করে।"
+          },
+          {
+            "en": "The others name the content of the saying in their own ways. Al-Muyassar says they were rewarded for what they said of al-i'tizaz bi-imanihim, their taking honour in their faith in Islam, and for asking to be with the righteous: the saying was a confession they were proud to make, and a request. As-Sa'di reads bi-ma qalu as what they uttered of faith and voiced of affirming the truth. Ibn Kathir calls it recompense for their iman, their tasdiq and their i'tiraf bi-l-haqq: faith, affirmation and acknowledgement of the truth.",
+            "bn": "অন্য তাফসীরকারেরা কথাটির ভেতরের বিষয় নিজের নিজের মতো করে বলেন। মুয়াসসার বলে, তারা প্রতিদান পেয়েছে আল-ই'তিযায বি-ঈমানিহিম, অর্থাৎ ইসলামের প্রতি নিজেদের ঈমানকে সম্মানের বিষয় মনে করার কারণে, আর নেককারদের সঙ্গী হওয়ার আবেদনের কারণে। মানে কথাটা ছিল একই সঙ্গে গর্বের সাথে করা স্বীকারোক্তি আর একটি আবেদন। সা'দী বিমা কালূর অর্থ করেন: ঈমানের যে কথা তারা মুখে উচ্চারণ করেছে আর সত্যকে সত্য বলে যে স্বীকৃতি দিয়েছে। ইবন কাসীর একে বলেন তাদের ঈমান, তাসদীক আর ই'তিরাফ বিল-হক্বের প্রতিদান: বিশ্বাস, সত্যায়ন আর সত্যকে মেনে নেওয়া।"
+          },
+          {
+            "en": "None of these readings treats the saying as empty words. Each fills it with something: a confession, a request, an affirmation, an acknowledgement. What the verse rewards, on every one of these readings, is speech that carried a decision. The men in 5:83 had a religion they had lived in and people they would go back to, and still they said it aloud. The sentence was short; its weight was not.",
+            "bn": "এ ব্যাখ্যাগুলোর কোনোটিই কথাটাকে ফাঁপা বুলি মনে করে না। প্রত্যেকে তার ভেতরে কিছু না কিছু দেখেন: কোথাও স্বীকারোক্তি, কোথাও আবেদন, কোথাও সত্যায়ন, কোথাও সত্যকে মেনে নেওয়া। যেভাবেই পড়া হোক, আয়াত যে কথার প্রতিদান দিচ্ছে, তার ভেতরে একটা সিদ্ধান্ত ছিল। ৫:৮৩ আয়াতের এই মানুষগুলোর একটা পুরনো ধর্ম ছিল, যাতে তারা জীবন কাটিয়েছে, আর ছিল নিজের লোকজন, যাদের কাছে তাদের ফিরে যেতে হবে। তবুও তারা কথাটা মুখ ফুটে বলেছে। বাক্যটা ছোট ছিল, কিন্তু তার পেছনে যা ছিল তা ছোট নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Joined to Sincerity",
+          "bn": "ইখলাসের সঙ্গে জোড়া কথা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi asks the question directly: why did their saying succeed, and why is the reward tied to a saying at all? His answer is that it came joined with ikhlas, sincerity. He takes the proof from the verse's own close, the reward of the muhsinin, whom he explains as those who affirm Allah's oneness and believe. And he points back to 5:83, their eyes overflowing with tears from what they recognised of the truth. That, he says, shows that sincerity and knowledge in the heart, together with the saying, make up iman.",
+            "bn": "বাগাভী প্রশ্নটা সরাসরি তোলেন: তাদের কথা কেন সফল হলো, আর প্রতিদানটাকে একটা কথার সঙ্গেই বা কেন জোড়া হলো? তাঁর জবাব: কারণ কথাটার সঙ্গে ছিল ইখলাস, খাঁটি নিয়ত। প্রমাণ তিনি নেন আয়াতের শেষাংশ থেকে, মুহসিনদের প্রতিদান। মুহসিন বলতে তিনি বোঝেন তাওহীদে বিশ্বাসী মুমিনদের। তারপর তিনি ফিরে যান ৫:৮৩ আয়াতে: সত্যকে চেনার কারণে তাদের চোখ বেয়ে পানি গড়িয়ে পড়ছিল। তাঁর মতে এ থেকে বোঝা যায়, অন্তরের ইখলাস আর অন্তরের চেনা, এর সঙ্গে মুখের কথা মিলেই ঈমান হয়।"
+          },
+          {
+            "en": "Al-Qurtubi reads the same words as evidence. That Allah rewarded them for what they said is, in his phrase, a proof of the sincerity of their faith and the truthfulness of their speech. So Allah answered their request and made their hope come true. He then draws the rule: whoever's faith is sincere and whose certainty is true, his reward is Paradise. Their request was in 5:83 and their hope in 5:84, so on his reading this verse grants both at once.",
+            "bn": "কুরতুবী একই কথাকে প্রমাণ হিসেবে দেখেন। আল্লাহ তাদের কথার প্রতিদান দিয়েছেন, এটাই তাঁর ভাষায় প্রমাণ যে তাদের ঈমান খাঁটি ছিল আর তাদের কথা ছিল সত্য। তাই আল্লাহ তাদের আবেদন কবুল করলেন আর তাদের আশা পূরণ করলেন। এরপর তিনি একটি সাধারণ নিয়ম টানেন: যার ঈমান খাঁটি আর ইয়াকীন সত্য, তার প্রতিদান জান্নাত। তাদের আবেদন ছিল ৫:৮৩ আয়াতে, আশা ছিল ৫:৮৪ আয়াতে। কুরতুবীর পাঠে এ আয়াত দুটোই একসঙ্গে মঞ্জুর করে।"
+          },
+          {
+            "en": "How saying, believing and doing fit together in the definition of iman is a question some theologians have argued over at length, and this article takes no side in it. What the two commentators share is narrower, and it is enough for a reader: the reward here was not for a sound alone. The tongue spoke what the eyes had already shown and the heart had already recognised, and the verse rewards the whole of it under one word, said.",
+            "bn": "ঈমানের সংজ্ঞায় মুখের কথা, অন্তরের বিশ্বাস আর আমল কীভাবে একসঙ্গে বসে, তা নিয়ে কিছু ধর্মতাত্ত্বিক দীর্ঘ তর্ক করেছেন। এ প্রবন্ধ সে তর্কে কোনো পক্ষ নেয় না। দুই তাফসীরকারের মিল আরও সরু জায়গায়, আর পাঠকের জন্য সেটুকুই যথেষ্ট: এখানে প্রতিদান শুধু একটা আওয়াজের জন্য আসেনি। চোখ যা আগেই দেখিয়ে দিয়েছিল আর অন্তর যা আগেই চিনে ফেলেছিল, জিহ্বা সেটাই উচ্চারণ করেছে। আয়াত এর পুরোটাকেই একটি শব্দের নিচে পুরস্কৃত করেছে: তারা বলেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Makes Someone a Muhsin",
+          "bn": "কে মুহসিন হয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave al-muhsinin as a compliment. He defines the ihsan of the muhsin in this place: to affirm the oneness of Allah purely, with no partner mixed into it; to acknowledge Allah's prophets and the books they brought from Him; to perform what He made obligatory; and to avoid disobeying Him. That, he says, is the completeness of the ihsan of those to whom Allah gave these gardens. On his reading the group earned the name by meeting this whole description, not by one moving moment.",
+            "bn": "তাবারী 'মুহসিনীন' শব্দটাকে নিছক প্রশংসা হিসেবে রেখে দেন না। এ জায়গায় মুহসিনের ইহসানের তিনি সংজ্ঞা দেন: আল্লাহর তাওহীদ খাঁটিভাবে মানা, যাতে শিরকের কোনো মিশেল নেই; আল্লাহর নবীদের আর তাঁরা তাঁর কাছ থেকে যে কিতাব এনেছেন তা স্বীকার করা; তাঁর ফরজগুলো আদায় করা; আর তাঁর নাফরমানি থেকে দূরে থাকা। তিনি বলেন, যাদের আল্লাহ এই বাগান দিয়েছেন, তাদের ইহসানের পূর্ণতা এটাই। তাঁর পাঠে দলটি এ নাম পেয়েছে এই পুরো বর্ণনায় খাপ খাওয়ার কারণে, আবেগের একটা মুহূর্তের কারণে নয়।"
+          },
+          {
+            "en": "Ibn Kathir's gloss looks at another side of it. They are muhsinin, he writes, in their following of the truth and their yielding to it wherever it was and with whomever it was. The phrase fits the people of 5:83 closely: the truth reached them in a recitation from a messenger outside their own community, and they followed it there. Al-Muyassar, more briefly, calls the reward the recompense of their ihsan in word and in deed. The two longer readings do not conflict. At-Tabari lists what a good life contains; Ibn Kathir names the readiness that lets a person accept it.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা বিষয়টির আরেক দিক দেখায়। তিনি লেখেন, তারা মুহসিন, কারণ সত্য যেখানেই থাকুক আর যার কাছেই থাকুক, তারা তার অনুসরণ করেছে, তার সামনে মাথা নত করেছে। কথাটা ৫:৮৩ আয়াতের মানুষগুলোর সঙ্গে খুব মেলে। সত্য তাদের কাছে এসেছিল নিজেদের সমাজের বাইরের এক রাসূলের তিলাওয়াতে, আর তারা সেখানেই তা মেনে নিয়েছে। মুয়াসসার আরও সংক্ষেপে বলে, এ প্রতিদান কথায় ও কাজে তাদের ইহসানের বিনিময়। দুই দীর্ঘ ব্যাখ্যায় কোনো বিরোধ নেই। তাবারী গুনে দেন ভালো জীবনে কী কী থাকে; ইবন কাসীর বলেন সেই প্রস্তুতির কথা, যা থাকলে মানুষ তা গ্রহণ করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Speakers, as Reported",
+          "bn": "বক্তারা কারা, বর্ণনায় যেমন"
+        },
+        "p": [
+          {
+            "en": "Who the speakers were is reported, not stated in the verse. Ibn Kathir gathers the reports at the head of this passage. Sa'id ibn Jubayr and as-Suddi said it came down about a delegation an-Najashi sent to the Prophet ﷺ, who recited the Qur'an to them, and they wept and accepted Islam. 'Ata' said they were Abyssinians who accepted Islam while the emigrant Muslims lived among them. Qatada said they were followers of the religion of 'Isa (AS) who saw the Muslims, heard the Qur'an and accepted it without hesitation.",
+            "bn": "বক্তারা কারা, আয়াত তা বলে না; তা এসেছে বর্ণনায়। ইবন কাসীর এ অংশের শুরুতে বর্ণনাগুলো একত্র করেছেন। সাঈদ ইবন জুবাইর ও সুদ্দী বলেছেন, আয়াতগুলো নাজাশীর পাঠানো এক প্রতিনিধিদলকে নিয়ে নাযিল হয়েছে। নবী ﷺ তাদের কুরআন পড়ে শোনান, তারা কেঁদে ফেলে আর ইসলাম গ্রহণ করে। আতা বলেছেন, তারা ছিল হাবশার লোক, হিজরত করে আসা মুসলমানেরা যখন তাদের মাঝে থাকতেন, তখন তারা ইসলাম গ্রহণ করে। কাতাদা বলেছেন, তারা ছিল ঈসা (আঃ)-এর ধর্মের অনুসারী কিছু মানুষ, যারা মুসলমানদের দেখে আর কুরআন শুনে কোনো দ্বিধা ছাড়াই মুসলমান হয়ে যায়।"
+          },
+          {
+            "en": "Ibn Jarir at-Tabari, as Ibn Kathir reports him, took the verses to be about people who fit this description, whether from Abyssinia or elsewhere. As-Sa'di says they came down about the Christians who believed in Muhammad ﷺ, such as an-Najashi and others, and adds that people among them keep choosing Islam. Ma'arif al-Qur'an tells a fuller story of the delegation, with a particular surah recited and a later voyage lost at sea, but gives no source for those details, so they are left aside here.",
+            "bn": "ইবন কাসীরের বর্ণনা অনুযায়ী ইবন জারীর তাবারী মনে করতেন, আয়াতগুলো এমন মানুষদের নিয়ে, যারা এই বর্ণনায় খাপ খায়, হাবশার হোক বা অন্য কোথাও। সা'দী বলেন, আয়াতগুলো নাযিল হয়েছে সেই খ্রিস্টানদের নিয়ে, যারা মুহাম্মাদ ﷺ-এর প্রতি ঈমান এনেছিল, যেমন নাজাশী ও অন্যরা। তিনি যোগ করেন, তাদের মধ্যে এখনো এমন মানুষ পাওয়া যায় যারা ইসলাম বেছে নেয়। মাআরিফুল কুরআন প্রতিনিধিদলের আরও বিস্তারিত কাহিনি বলে, যাতে একটি নির্দিষ্ট সূরা তিলাওয়াত আর পরে সমুদ্রে হারিয়ে যাওয়া এক যাত্রার কথা আছে। কিন্তু এসব খুঁটিনাটির কোনো সূত্র সেখানে দেওয়া নেই, তাই এখানে তা বাদ রাখা হলো।"
+          },
+          {
+            "en": "One thing must be said plainly. The verse rewards particular people for what they recognised and said. It does not praise or condemn any community as a whole, and it gives no verdict on any person or group living today. Ma'arif itself notes that the words are general, so that anyone with the same devotion to truth is counted with them. The description stays open, and the reward follows the description, not a name.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াত নির্দিষ্ট কিছু মানুষকে পুরস্কৃত করছে, তারা যা চিনেছিল আর যা বলেছিল তার জন্য। কোনো গোটা সম্প্রদায়ের প্রশংসা বা নিন্দা এ আয়াত করে না, আর আজ বেঁচে থাকা কোনো মানুষ বা গোষ্ঠী সম্পর্কে কোনো রায়ও দেয় না। মাআরিফুল কুরআন নিজেই বলে, আয়াতের শব্দ সাধারণ, তাই সত্যের প্রতি একই রকম নিষ্ঠা যার মধ্যে থাকবে, সে-ও তাদের দলে গণ্য। বর্ণনাটা খোলা থাকে, আর প্রতিদান যায় বর্ণনার পেছনে, কোনো নামের পেছনে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Paired Verses, Double Reward",
+          "bn": "জোড়া আয়াত, দ্বিগুণ প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets two passages beside this one. 3:199 speaks of those among the People of the Scripture who believe in Allah and in what was revealed to you and to them, humbly submissive to Allah, and says their reward is with their Lord. 28:52 to 28:55 describe those given the Scripture before, who say when the Qur'an is recited to them: we have believed in it, it is the truth from our Lord. Both carry the same response as 5:83 and 5:84, and both, like this verse, speak of a reward.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে আরও দুটি অংশ রাখেন। ৩:১৯৯ আয়াত বলে, আহলে কিতাবের মধ্যে এমন লোকও আছে, যারা আল্লাহর প্রতি ঈমান রাখে, আর তোমাদের প্রতি ও তাদের প্রতি যা নাযিল হয়েছে তার প্রতিও, আল্লাহর সামনে বিনয়ী হয়ে; তাদের প্রতিদান তাদের রবের কাছে। ২৮:৫২ থেকে ২৮:৫৫ আয়াতে আছে তাদের কথা, যাদের আগে কিতাব দেওয়া হয়েছিল। কুরআন তাদের পড়ে শোনানো হলে তারা বলে: আমরা এতে ঈমান আনলাম, এটা আমাদের রবের পক্ষ থেকে সত্য। দুই জায়গাতেই ৫:৮৩ ও ৫:৮৪ আয়াতের মতো একই সাড়া, আর এ আয়াতের মতোই দুই জায়গাতেই প্রতিদানের কথা।"
+          },
+          {
+            "en": "None of the commentaries read for this verse attaches a hadith to it. One general narration, which none of them ties to 5:85, concerns the same people. Sahih al-Bukhari records from Abu Burda's father that the Messenger of Allah ﷺ said: three persons will have a double reward, and the first is a person from the people of the scriptures who believed in his prophet and then believed in the Prophet Muhammad ﷺ. The other two are a slave who gives Allah and his master their due, and a man who educates, frees and marries a slave woman.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জোড়েনি। একটি সাধারণ বর্ণনা আছে, যা তাদের কেউ ৫:৮৫ আয়াতের সঙ্গে যুক্ত করেননি, তবে একই ধরনের মানুষের কথা বলে। সহীহ বুখারীতে আবু বুরদা তাঁর পিতা থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: তিনজন ব্যক্তির জন্য দ্বিগুণ প্রতিদান। প্রথমজন আহলে কিতাবের এমন এক ব্যক্তি, যে নিজের নবীর প্রতি ঈমান এনেছিল, তারপর নবী মুহাম্মাদ ﷺ-এর প্রতিও ঈমান এনেছে। বাকি দুজন হলো এমন দাস, যে আল্লাহর হক আর মনিবের হক দুটোই আদায় করে, আর এমন ব্যক্তি, যে এক দাসীকে আদব ও ইলম শিখিয়ে আযাদ করে বিয়ে করে।"
+          },
+          {
+            "en": "In the passage Ibn Kathir cites, 28:54 also says that such people will be given their reward twice, for what they patiently endured. Placing that verse beside the narration is this article's own link; the commentaries read do not make it. Together they show that the step from faith in an earlier prophet to faith in the final Prophet ﷺ, taken with the heart, is honoured, and 5:85 states that honour as gardens.",
+            "bn": "ইবন কাসীর যে অংশের কথা বলেন, তার ভেতরেই ২৮:৫৪ আয়াত বলে, এমন মানুষদের প্রতিদান দুবার দেওয়া হবে, কারণ তারা ধৈর্য ধরেছে। এই আয়াত আর বর্ণনাটিকে পাশাপাশি রাখা এ প্রবন্ধের নিজের সংযোগ; পড়া তাফসীরগুলো এ সংযোগ টানেনি। দুটো মিলিয়ে দেখা যায়, আগের এক নবীর প্রতি ঈমান থেকে শেষ নবী ﷺ-এর প্রতি ঈমানের দিকে অন্তর দিয়ে যে পা বাড়ানো হয়, তাকে সম্মান দেওয়া হয়। ৫:৮৫ আয়াত সেই সম্মানের কথাই বলে বাগানের ভাষায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saying What I Have Recognised",
+          "bn": "যা চিনেছি, তা মুখে আনা"
+        },
+        "p": [
+          {
+            "en": "The verse leaves a question about my own speech. I say la ilaha illallah, recite al-Fatihah and say amin many times a day, and the words are true whether I attend to them or not. What the verse rewarded was words that carried recognition and sincerity. So I can ask of each daily phrase of faith whether the heart said it first, and whether my deeds would stand behind it.",
+            "bn": "আয়াতটি আমার নিজের কথা নিয়েও একটা প্রশ্ন রেখে যায়। দিনে কতবার লা ইলাহা ইল্লাল্লাহ বলি, সূরা ফাতিহা পড়ি, আমীন বলি। আমি মন দিই বা না দিই, কথাগুলো সত্য। কিন্তু আয়াত যে কথার প্রতিদান দিয়েছে, তার ভেতরে ছিল সত্যকে চেনা আর ইখলাস। তাই ঈমানের প্রতিটি রোজকার বাক্যের বেলায় নিজেকে জিজ্ঞেস করা যায়: অন্তর কি আগে বলেছে? আর আমার আমল কি এ কথার পেছনে দাঁড়াবে?"
+          },
+          {
+            "en": "It also asks about recognition that stays silent. The men of 5:83 recognised the truth and said so. Most of us recognise smaller truths every week, that we were wrong in a quarrel or that a habit has to end, and keep them to ourselves. Ibn Kathir's muhsin follows the truth wherever it is and with whomever it is, and that includes the person I least want to be right.",
+            "bn": "চেনার পরও চুপ থাকা নিয়েও আয়াত প্রশ্ন তোলে। ৫:৮৩ আয়াতের মানুষগুলো সত্যকে চিনেছিল আর মুখে তা বলেছিল। আমরা প্রায় প্রতি সপ্তাহে ছোট ছোট সত্য চিনি: ঝগড়ায় ভুলটা আমারই ছিল, কিংবা কোনো অভ্যাস এবার ছাড়তেই হবে। তারপর সে চেনাটা নিজের ভেতরেই রেখে দিই। ইবন কাসীরের মুহসিন সত্য যেখানে থাকে আর যার কাছে থাকে, সেখান থেকেই তার অনুসরণ করে। যাকে সঠিক দেখতে আমার সবচেয়ে অনিচ্ছা, সে মানুষটিও এর বাইরে নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "5:87": {
     "sections": [
       {

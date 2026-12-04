@@ -42883,6 +42883,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let what Allah has made right decide the verdict, not the wishes of those who ask, and not the reward they promise for bending it.",
     "lessonBn": "ফায়সালা হোক আল্লাহ যা ঠিক করে দিয়েছেন তা দিয়ে, প্রার্থীর খেয়ালখুশি দিয়ে নয়, আর রায় বাঁকানোর বিনিময়ে তারা যে পুরস্কারের কথা দেয় তা দিয়েও নয়।"
+  },
+  "5:85": {
+    "reflectionEn": "They heard the recitation, their eyes overflowed, and then they spoke: our Lord, we have believed, so write us among the witnesses; why should we not believe, when we hope to be admitted with the righteous? The next verse answers in the past tense, as if the matter were already settled. So Allah rewarded them for what they said, with gardens beneath which rivers flow, to abide there forever. A few sentences earned Paradise, but not just any sentences. They were said with tears still on the face, by people who had recognised the truth and knew what saying it would cost. So I ask about my own words of faith. I repeat them every day. Which of them do I mean?",
+    "reflectionBn": "তিলাওয়াত তাদের কানে পৌঁছাল, চোখ ভিজে উঠল, তারপর তারা মুখ খুলল: হে আমাদের রব, আমরা ঈমান এনেছি, আমাদের সাক্ষীদের দলে লিখে নিন। আমরা ঈমান আনব না কেন, যখন আমরা আশা রাখি রব আমাদের নেককারদের সঙ্গে দাখিল করবেন? পরের আয়াত জবাব দেয় অতীত কালে, যেন ব্যাপারটা আগেই চূড়ান্ত হয়ে গেছে। তাদের এই কথার বিনিময়ে আল্লাহ তাদের দিলেন এমন বাগান, যার তলদেশ দিয়ে নদী বয়ে যায়, সেখানে তারা চিরকাল থাকবে। কয়েকটা বাক্য জান্নাত এনে দিল। তবে যেকোনো বাক্য নয়। চোখের পানি তখনো শুকায়নি, সত্যকে তারা চিনে ফেলেছে, আর জানে এ কথা বলার দাম কী। তাই নিজের ঈমানের কথাগুলো নিয়ে প্রশ্ন জাগে। রোজ কতবার এগুলো মুখে আনি। এর কোনগুলো আমি সত্যিই মন থেকে বলি?",
+    "pointsEn": [
+      "When I say that I believe, what in my week would show a stranger that I mean it?",
+      "Is there a truth I have recognised but not yet said aloud, because saying it would cost me something?",
+      "The verse calls these people doers of good: where is the good in my speech, and where is it in my deeds?",
+      "Do I follow the truth when it reaches me through people I would not have chosen to learn from?",
+      "If my du'as were answered by what I actually meant while saying them, what would I receive?"
+    ],
+    "pointsBn": [
+      "আমি যখন বলি আমি ঈমান এনেছি, আমার এই সপ্তাহের কোন কাজ দেখে একজন অচেনা মানুষ বুঝবে যে কথাটা আমি মন থেকে বলেছি?",
+      "এমন কোনো সত্য কি আছে, যা আমি চিনেছি কিন্তু মুখে আনিনি, কারণ বললে আমাকে কিছু হারাতে হবে?",
+      "আয়াত এ মানুষগুলোকে মুহসিন বলছে। আমার কথায় সেই সৌন্দর্য কোথায়, আর আমার কাজেই বা কোথায়?",
+      "সত্য যখন এমন লোকের মুখ দিয়ে আসে যাদের কাছে শিখতে আমি নিজে থেকে যেতাম না, তখনো কি আমি তা মেনে নিই?",
+      "দোয়া করার সময় আমি আসলে যতটুকু মন থেকে চাই, ঠিক ততটুকুই যদি কবুল হয়, তবে আমি কী পাব?"
+    ],
+    "lessonEn": "Allah rewarded words of faith that came from a sincere heart: say the truth you have recognised, and let your life stand behind what you say.",
+    "lessonBn": "খাঁটি অন্তর থেকে বের হওয়া ঈমানের কথাকে আল্লাহ পুরস্কৃত করেছেন। যে সত্য চিনেছেন তা মুখে বলুন, আর আপনার জীবন যেন সেই কথার পেছনে দাঁড়িয়ে থাকে।"
   }
 };
 
