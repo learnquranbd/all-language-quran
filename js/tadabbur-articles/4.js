@@ -7499,6 +7499,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:122": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Promisers, Side by Side",
+          "bn": "পাশাপাশি দুই প্রতিশ্রুতিদাতা"
+        },
+        "p": [
+          {
+            "en": "The verse arrives straight after a dark stretch. From 4:116 the passage has spoken of association with Allah, of the rebellious Satan, and of his vow to take a fixed share of Allah's servants. 4:118 to 4:120, read in their own article, end with the line that Satan promises them and stirs up hopes, and promises them nothing but delusion. 4:121 then closes on those who follow him: their refuge is Hell, and they find no escape from it. Wa-lladhina amanu, and those who believe, turns the page.",
+            "bn": "আয়াতটি আসে একটা অন্ধকার অংশের ঠিক পরে। ৪:১১৬ থেকে আলোচনা চলছে আল্লাহর সঙ্গে শরীক করা নিয়ে, অবাধ্য শয়তান নিয়ে, আর আল্লাহর বান্দাদের থেকে নির্দিষ্ট অংশ ছিনিয়ে নেওয়ার যে কসম সে খেয়েছিল, তা নিয়ে। ৪:১১৮ থেকে ৪:১২০ আয়াতের আলাদা প্রবন্ধ আছে। সেগুলো শেষ হয় এই কথায়: শয়তান তাদের প্রতিশ্রুতি দেয়, আশা জাগায়, অথচ তার প্রতিশ্রুতি ছলনা ছাড়া কিছু নয়। তারপর ৪:১২১ তার অনুসারীদের কথা বলে থামে: তাদের ঠিকানা জাহান্নাম, সেখান থেকে পালানোর পথ তারা পাবে না। ওয়াল্লাযীনা আমানূ, আর যারা ঈমান এনেছে, এই কথাতেই পাতা উল্টে যায়।"
+          },
+          {
+            "en": "At-Tabari reads the whole verse as an answer to that passage. Haqqan, truly, he says, means a certain and truthful promise, not like the lying promise of Satan, which is a delusion for those of his allies to whom it is made; it comes from One who does not lie and does not break His promise. Allah calls His promise true here, he explains, because of the words of Satan He had just related. Then he sums it up: Allah described the two promises and the two who promise, and told what becomes of the people of each.",
+            "bn": "তাবারী পুরো আয়াতটিকে পড়েন আগের অংশের জবাব হিসেবে। তাঁর ব্যাখ্যায় হাক্কান মানে নিশ্চিত, সত্য প্রতিশ্রুতি। শয়তানের মিথ্যা প্রতিশ্রুতির মতো নয়, যা তার যে বন্ধুদের দেওয়া হয় তাদের জন্য কেবল ধোঁকা। এ প্রতিশ্রুতি এমন একজনের, যিনি মিথ্যা বলেন না, ওয়াদাও ভাঙেন না। তাবারী কারণটাও বলেন: আল্লাহ এখানে নিজের ওয়াদাকে সত্য বলেছেন, কারণ ঠিক আগেই তিনি শয়তানের কথাগুলো শুনিয়েছেন। তারপর এক কথায় সারকথা: আল্লাহ দুই প্রতিশ্রুতি আর দুই প্রতিশ্রুতিদাতার বর্ণনা দিলেন, আর জানিয়ে দিলেন প্রত্যেক প্রতিশ্রুতির অনুসারীদের পরিণাম।"
+          },
+          {
+            "en": "Ibn Kathir, commenting on 4:120 within the grouped passage 4:116 to 4:122, sets beside it 14:22, where Satan himself concedes the point once the matter has been decided: Allah promised you a promise of truth, and I too promised you, but I betrayed you, and I had no authority over you. So the contrast at-Tabari draws is voiced twice in the Qur'an: here by Allah, and there by him who made the false promise.",
+            "bn": "ইবন কাসীর ৪:১১৬ থেকে ৪:১২২ পর্যন্ত একসঙ্গে আলোচনা করেছেন। সেখানে ৪:১২০-এর ব্যাখ্যায় তিনি পাশে রাখেন ১৪:২২ আয়াত, যেখানে ফয়সালা হয়ে যাওয়ার পর শয়তান নিজেই কথাটা মেনে নেয়: আল্লাহ তোমাদের সত্য ওয়াদা দিয়েছিলেন, আমিও তোমাদের ওয়াদা দিয়েছিলাম, কিন্তু আমি তা ভঙ্গ করেছি, আর তোমাদের ওপর আমার কোনো জোর ছিল না। তাবারী যে তুলনা টানেন, কুরআনে তা তাই দুবার উচ্চারিত। এখানে আল্লাহর মুখে, আর সেখানে মিথ্যা প্রতিশ্রুতি যে দিয়েছিল তার নিজের মুখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearts Affirmed, Limbs at Work",
+          "bn": "অন্তরে সত্যায়ন, অঙ্গে আমল"
+        },
+        "p": [
+          {
+            "en": "Alladhina amanu wa 'amilu as-salihat: those who believe and do righteous deeds. The commentators gloss the pair in their own words. At-Tabari: they affirmed Allah and His Messenger, acknowledged Allah's oneness and the prophethood of His Messenger ﷺ, and performed the obligations Allah had laid on them. Ibn Kathir: their hearts affirmed the truth, their limbs carried out the good they were commanded, and they left the evils they were forbidden. Al-Muyassar: they were true in their faith in Allah, and followed that faith with righteous deeds.",
+            "bn": "আল্লাযীনা আমানূ ওয়া আমিলুস সালিহাত: যারা ঈমান এনেছে ও নেক আমল করেছে। তাফসীরকারেরা জোড়াটা নিজ নিজ ভাষায় খুলে বলেন। তাবারীর মতে, তারা আল্লাহ ও তাঁর রাসূলকে সত্য বলে মেনেছে, আল্লাহর একত্ব আর তাঁর রাসূল ﷺ-এর নবুওয়াত স্বীকার করেছে, আর আল্লাহ যে ফরজগুলো দিয়েছেন তা আদায় করেছে। ইবন কাসীর বলেন, তাদের অন্তর সত্যায়ন করেছে, অঙ্গপ্রত্যঙ্গ আদেশ করা ভালো কাজগুলো করেছে, আর নিষিদ্ধ মন্দ তারা ছেড়ে দিয়েছে। মুয়াসসারের ভাষায়, তারা আল্লাহর প্রতি ঈমানে খাঁটি ছিল, আর ঈমানের পরে এনেছে নেক আমল।"
+          },
+          {
+            "en": "As-Sa'di spreads both words wider. Belief, for him, is in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its evil, held as knowledge, affirmation and acknowledgement. The righteous deeds are those that grow out of that belief, and they cover every command, obligatory and recommended: what falls on the heart, what falls on the tongue, and what falls on the rest of the limbs. On his reading, a quiet act of the heart already counts among the salihat, alongside what is said and what is done.",
+            "bn": "সা'দী দুটি শব্দকেই আরও প্রশস্ত করে দেখেন। তাঁর মতে ঈমান হলো আল্লাহ, তাঁর ফেরেশতা, কিতাব, রাসূল, শেষ দিবস এবং ভালো-মন্দ তাকদীরের প্রতি ঈমান, যেভাবে আদেশ এসেছে সেভাবে, জেনে, সত্য মেনে, মুখে স্বীকার করে। আর নেক আমল সেগুলো, যা এই ঈমান থেকে জন্ম নেয়। এর মধ্যে পড়ে সব আদেশ, ফরজ হোক বা মুস্তাহাব। কিছু অন্তরের কাজ, কিছু জিহ্বার, কিছু বাকি অঙ্গের। তাঁর এ পাঠে অন্তরের নীরব একটা আমলও সালিহাতের মধ্যে গণ্য, মুখের কথা আর হাতের কাজের পাশাপাশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each by His Own Measure",
+          "bn": "যার যার মাপে প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a point that keeps the promise from sounding uniform. Each person, he says, receives the reward attached to belief and righteous deeds according to his state and his station, and according to how far he completed his faith and his good work; and he misses what was attached to them in proportion to what he fell short in. That, he says, follows what is known of Allah's wisdom and mercy, and of His truthful promise, which anyone who follows the Book of Allah and the Sunnah of His Messenger will recognise.",
+            "bn": "সা'দী আরেকটি কথা যোগ করেন, যাতে প্রতিশ্রুতিটা সবার জন্য একই মাপের শোনায় না। তাঁর মতে ঈমান ও নেক আমলের জন্য যে প্রতিদান নির্ধারিত, প্রত্যেকে তা পায় নিজের অবস্থা ও মর্যাদা অনুযায়ী, আর ঈমান ও আমল সে কতটা পূর্ণ করেছে সে অনুযায়ী। আবার যতটুকু ঘাটতি রেখেছে, সেই অনুপাতে নির্ধারিত প্রতিদান থেকে সে বঞ্চিতও হয়। তিনি বলেন, এটাই আল্লাহর হিকমত ও রহমত সম্পর্কে জানা কথা, আর তাঁর সত্য ওয়াদাও এমন। আল্লাহর কিতাব আর তাঁর রাসূলের সুন্নাহ যে খুঁটিয়ে পড়ে, সে-ই তা চিনতে পারে।"
+          },
+          {
+            "en": "Two other glosses on the same clause place their weight differently. At-Tabari calls the entry a recompense for the righteous deeds they did in this world. Al-Muyassar says Allah will admit them by His grace, bi-fadlihi, set into the sentence as an aside. Each commentary states its own phrase and moves on; neither is written against the other, and a reader can hold recompense and grace together as two descriptions of one entry. Neither text makes a debate of it.",
+            "bn": "একই অংশের আরও দুটি ব্যাখ্যা জোর দেয় দুই জায়গায়। তাবারী জান্নাতে প্রবেশকে বলেন দুনিয়াতে করা নেক আমলের প্রতিদান। মুয়াসসার বাক্যের মাঝখানে ছোট্ট করে জুড়ে দেয় বিফাদলিহী, অর্থাৎ আল্লাহ তাঁর অনুগ্রহে তাদের প্রবেশ করাবেন। দুটি তাফসীরই নিজের কথাটা বলে এগিয়ে যায়, কেউ অন্যটির বিরুদ্ধে লেখেনি। পাঠক প্রতিদান আর অনুগ্রহ দুটোকেই একসঙ্গে ধরে রাখতে পারেন, একই প্রবেশের দুই বর্ণনা হিসেবে। কোনো তাফসীরই এ নিয়ে বিতর্ক তোলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rivers That Run Where Bidden",
+          "bn": "ইচ্ছেমতো বয়ে চলা নদী"
+        },
+        "p": [
+          {
+            "en": "Sa-nudkhiluhum, We will admit them. At-Tabari renders it with sawfa, We shall admit them, and fixes the time: on the Day of Resurrection, when they have come to Allah. Jannat, gardens, he explains as basatin, orchards. Then tajri min tahtiha al-anhar, beneath which rivers flow. The commentators place the rivers differently. Al-Baghawi says beneath the rooms and the dwellings. Al-Muyassar says beneath its trees. Ibn Kathir gives the rivers a course that answers their owners: they direct them wherever they wish and to whatever place they wish.",
+            "bn": "সানুদখিলুহুম, আমি তাদের প্রবেশ করাব। তাবারী একে বলেন সাওফা নুদখিলুহুম, অর্থাৎ অচিরেই প্রবেশ করাব, আর সময়টাও ঠিক করে দেন: কিয়ামতের দিন, যখন তারা আল্লাহর কাছে ফিরে যাবে। জান্নাত শব্দের অর্থ তাঁর মতে বাসাতীন, ফলের বাগান। তারপর তাজরী মিন তাহতিহাল আনহার, যার নিচ দিয়ে নদী বয়ে চলে। নদীর জায়গা নিয়ে তাফসীরকারদের বর্ণনা ভিন্ন। বাগাভী বলেন, কক্ষ আর বাসস্থানের নিচ দিয়ে। মুয়াসসার বলে, গাছপালার নিচ দিয়ে। ইবন কাসীরের বর্ণনায় নদী মালিকের কথা শোনে: জান্নাতবাসীরা যেখানে চায়, যেদিকে চায়, নদীকে সেদিকে ঘুরিয়ে নেয়।"
+          },
+          {
+            "en": "Khalidina fiha abada, abiding in them forever. At-Tabari explains khalidin as remaining in these gardens he has described, and abada as always. Ibn Kathir: without passing away and without being moved on. Khalidin already carries lasting residence, and abada shuts out any reading of it as a long stay that ends. The same words appear in 4:57 in this surah, where the promise goes on to purified spouses and deepening shade; that article treats the shade, and this one stays with the rivers and with the word of truth that follows them.",
+            "bn": "খালিদীনা ফীহা আবাদা, সেখানে তারা থাকবে চিরকাল। তাবারীর ব্যাখ্যায় খালিদীন মানে তাঁর বর্ণিত এই বাগানগুলোতে থেকে যাওয়া, আর আবাদা মানে সবসময়। ইবন কাসীর বলেন, শেষ হওয়া নেই, স্থানান্তরও নেই। খালিদীন শব্দেই দীর্ঘ বসবাসের অর্থ আছে। আবাদা যোগ হয়ে সেই পথটাও বন্ধ করে দেয়, যেখানে কেউ একে লম্বা কিন্তু একদিন ফুরিয়ে যাওয়া অবস্থান ভাবতে পারত। এই সূরার ৪:৫৭ আয়াতেও একই শব্দগুলো আছে, সেখানে প্রতিশ্রুতি গড়ায় পবিত্র সঙ্গিনী আর ঘন ছায়া পর্যন্ত। ছায়ার কথা সেখানকার প্রবন্ধে আছে। এখানে আলোচনা নদী আর তার পরের সত্য বাণী নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Than Words Can Picture",
+          "bn": "ভাষার ছবির চেয়েও বেশি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not stop at the rivers. In those gardens, he writes, is what no eye has seen, no ear has heard, and has never occurred to a human heart: delicious foods and drinks, wondrous sights, fine spouses, palaces and adorned chambers, low-hanging trees and unfamiliar fruits, moving voices, abundant blessings, and the visits of brothers to each other as they recall what passed between them in the meadows of the gardens. Higher and greater than all of it, he says, is Allah's good pleasure with them.",
+            "bn": "সা'দী নদীতে এসে থামেন না। তিনি লেখেন, সেই বাগানে আছে এমন জিনিস, যা কোনো চোখ দেখেনি, কোনো কান শোনেনি, কোনো মানুষের মনে কখনো উঁকিও দেয়নি। আছে সুস্বাদু খাবার ও পানীয়, অবাক করা দৃশ্য, সুন্দর জীবনসঙ্গী, প্রাসাদ আর সাজানো কক্ষ। ঝুঁকে থাকা গাছ, অচেনা ফল, মন ছোঁয়া সুর, অঢেল নেয়ামত। ভাইয়েরা একে অন্যকে দেখতে যাবে, জান্নাতের বাগিচায় বসে মনে করবে তাদের মধ্যে কী কী ঘটেছিল। তাঁর মতে এসবের চেয়ে উঁচু আর মহান হলো তাদের প্রতি আল্লাহর সন্তুষ্টি।"
+          },
+          {
+            "en": "He continues: the souls delight in nearness to Him, the eyes in seeing Him, and the ears in His address, which makes them forget every other joy, and were it not that Allah keeps them firm, they would fly off and die of happiness. The phrase about eye, ear and heart is the wording of a narration al-Bukhari records (3244) from Abu Hurayrah (RA), in which the Prophet ﷺ relays that Allah has prepared such things for His righteous servants; the article on 4:57 dwells on it. As-Sa'di uses it here as his own description, not as a report about this verse.",
+            "bn": "তিনি আরও বলেন, রূহ আনন্দ পাবে তাঁর নৈকট্যে, চোখ তাঁকে দেখে, কান তাঁর সম্বোধন শুনে। সেই সম্বোধন বাকি সব আনন্দ ভুলিয়ে দেবে। আল্লাহ যদি তাদের অবিচল না রাখতেন, তারা খুশিতে উড়ে যেত, মরেই যেত। চোখ, কান আর মনের কথাটা একটি বর্ণনার ভাষা, যা বুখারী আবু হুরায়রা (রাঃ) থেকে এনেছেন (৩২৪৪)। সেখানে নবী ﷺ জানান, আল্লাহ তাঁর নেক বান্দাদের জন্য এমন জিনিস প্রস্তুত রেখেছেন। ৪:৫৭ আয়াতের প্রবন্ধে এ নিয়ে বিস্তারিত আছে। সা'দী এখানে কথাটা ব্যবহার করেছেন নিজের বর্ণনা হিসেবে, এ আয়াত সম্পর্কে কোনো রিওয়ায়াত হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truth Stated, Then Asked",
+          "bn": "সত্যের ঘোষণা, তারপর প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Wa'da llahi haqqa: the promise of Allah, in truth. Ibn Kathir explains the emphasis through its grammar: this is a promise from Allah, and Allah's promise is known for certain to come to pass, so He confirmed it with a verbal noun that signals the report's reality, namely haqqan. Al-Muyassar puts it as a promise from Allah, Who does not break His promise. At-Tabari adds that the promise was made to them in this world, and that it is certain and truthful, unlike the promise of Satan.",
+            "bn": "ওয়া'দাল্লাহি হাক্কা: আল্লাহর ওয়াদা, সত্য ওয়াদা। এই জোরটা ইবন কাসীর ব্যাখ্যা করেন ব্যাকরণ দিয়ে। এটা আল্লাহর ওয়াদা, আর আল্লাহর ওয়াদা যে ঘটবেই, তা নিশ্চিতভাবে জানা। তাই তিনি একে পাকা করেছেন এমন এক মাসদার দিয়ে, যা খবরটির বাস্তবতা বুঝিয়ে দেয়। সেই শব্দটিই হাক্কান। মুয়াসসার বলে, এটা আল্লাহর ওয়াদা, যিনি ওয়াদা ভাঙেন না। তাবারী যোগ করেন, ওয়াদাটা তাদের দেওয়া হয়েছে এই দুনিয়াতেই, আর তা নিশ্চিত ও সত্য, শয়তানের ওয়াদার মতো নয়।"
+          },
+          {
+            "en": "Then the verse turns to a question: wa man asdaqu mina llahi qila, and who is more truthful than Allah in statement? At-Tabari, al-Qurtubi and Ibn Kathir each give its answer in the same form: no one is more truthful than He. Al-Qurtubi parses it: man asdaqu is a subject with its predicate, and qilan stands as a specification; Arabic says qala qilan, qawlan and qalan with one meaning. At-Tabari says the same in a line: qil and qawl mean one thing. Ibn Kathir adds, in statement and in report.",
+            "bn": "তারপর আয়াতটি প্রশ্নে মোড় নেয়: ওয়া মান আসদাকু মিনাল্লাহি কীলা, কথায় আল্লাহর চেয়ে বেশি সত্যবাদী কে? তাবারী, কুরতুবী আর ইবন কাসীর তিনজনই এর উত্তর দেন একইভাবে: তাঁর চেয়ে বেশি সত্যবাদী কেউ নেই। কুরতুবী বাক্যটির গঠন ভেঙে দেখান। মান আসদাকু উদ্দেশ্য আর বিধেয় মিলে পূর্ণ বাক্য, আর কীলান এসেছে বিষয়টা স্পষ্ট করতে। আরবরা কালা কীলান, কাওলান, কালান বলে একই অর্থে। তাবারীও এক লাইনে একই কথা বলেন: কীল আর কাওল একই জিনিস। ইবন কাসীর যোগ করেন, কথায় যেমন, খবরেও তেমন।"
+          },
+          {
+            "en": "The same surah asks the question once more with a different noun. In 4:87, after Allah's oneness and the gathering on the Day of Resurrection, it asks who is more truthful than Allah in hadith, in speech. At-Tabari treats the question here as addressed to people who already know its answer. As-Sa'di draws a consequence of his own: since Allah's speech is truth and His report is right, everything it indicates, by its direct meaning, by inclusion and by entailment, is intended by it.",
+            "bn": "এই সূরা আরেকবার একই প্রশ্ন করে, ভিন্ন একটি শব্দে। ৪:৮৭ আয়াতে আল্লাহর একত্ব আর কিয়ামতের দিন সবাইকে একত্র করার কথার পর প্রশ্ন আসে, হাদীসে, অর্থাৎ কথায় আল্লাহর চেয়ে সত্যবাদী কে? তাবারী এখানকার প্রশ্নটিকে দেখেন এমন লোকদের প্রতি, যারা উত্তরটা আগে থেকেই জানে। সা'দী এ থেকে নিজের একটি সিদ্ধান্ত টানেন। আল্লাহর কথা যেহেতু সত্য আর তাঁর খবর যেহেতু ঠিক, তাই সেই কথা যা কিছু বোঝায়, সরাসরি অর্থে হোক, অন্তর্ভুক্তির মাধ্যমে হোক বা অনিবার্য অনুষঙ্গ হিসেবে, সবই তাঁর উদ্দেশ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sermon's Opening Words",
+          "bn": "খুতবার শুরুর কথাগুলো"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his comment on the verse with a narration and names no collection for it: the Messenger of Allah ﷺ used to say in his sermon that the truest speech is the speech of Allah. An-Nasa'i records the sermon (1578) from Jabir ibn 'Abdullah (RA), who describes the Prophet ﷺ praising Allah as He deserves at the start of his khutbah and then speaking. An-Nasa'i gives no grading of it on the page consulted. Muslim records the same sermon from Jabir (867) with the wording the best speech is the Book of Allah.",
+            "bn": "ইবন কাসীর আয়াতের ব্যাখ্যা শেষ করেন একটি বর্ণনা দিয়ে, কোন গ্রন্থে আছে তা না বলে: রাসূলুল্লাহ ﷺ খুতবায় বলতেন, সবচেয়ে সত্য কথা আল্লাহর কথা। নাসাঈ এ খুতবা এনেছেন জাবির ইবন আবদুল্লাহ (রাঃ) থেকে (১৫৭৮)। জাবির (রাঃ) জানান, খুতবার শুরুতে নবী ﷺ আল্লাহর যথাযোগ্য প্রশংসা করতেন, তারপর কথা বলতেন। যে পৃষ্ঠা দেখা হয়েছে, সেখানে নাসাঈ এর কোনো মান উল্লেখ করেননি। মুসলিমও জাবির (রাঃ) থেকে একই খুতবা এনেছেন (৮৬৭), সেখানে শব্দটা হলো: সবচেয়ে উত্তম কথা আল্লাহর কিতাব।"
+          },
+          {
+            "en": "In an-Nasa'i's wording he would say: Whomsoever Allah guides, none can lead him astray, and whomsoever Allah sends astray, none can guide. The truest of word is the Book of Allah and the best of guidance is the guidance of Muhammad. The worst of things are those that are newly invented; every newly invented thing is an innovation, every innovation is going astray, and every going astray is in the Fire. The narration is general and not tied to this verse, yet its first claim is the verse's question answered in a sermon.",
+            "bn": "নাসাঈর ভাষায় তিনি বলতেন: আল্লাহ যাকে হিদায়াত দেন, কেউ তাকে পথভ্রষ্ট করতে পারে না, আর আল্লাহ যাকে পথভ্রষ্ট করেন, কেউ তাকে পথ দেখাতে পারে না। সবচেয়ে সত্য কথা আল্লাহর কিতাব, আর সবচেয়ে সুন্দর পথনির্দেশ মুহাম্মাদের পথনির্দেশ। সবচেয়ে মন্দ বিষয় হলো নতুন উদ্ভাবিত বিষয়। প্রত্যেক নতুন উদ্ভাবন বিদআত, প্রত্যেক বিদআত পথভ্রষ্টতা, আর প্রত্যেক পথভ্রষ্টতার পরিণাম আগুন। বর্ণনাটি সাধারণ, এ আয়াতের সঙ্গে বাঁধা নয়। তবু এর প্রথম দাবিটাই যেন খুতবার মিম্বর থেকে দেওয়া আয়াতের প্রশ্নের উত্তর।"
+          },
+          {
+            "en": "None of the commentaries consulted for this verse names an occasion of revelation for it; it stands as the second half of the passage that opened with Satan's vow. As-Sa'di carries the verse's last clause a step further: what holds for Allah's speech holds for the speech of His Messenger ﷺ as well, because he reports only by His command and speaks only from His revelation.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই নাযিলের কোনো উপলক্ষ বলেনি। শয়তানের কসম দিয়ে যে অংশ শুরু, আয়াতটি তারই দ্বিতীয় অর্ধেক। আয়াতের শেষ বাক্যটিকে সা'দী আরেক ধাপ এগিয়ে নেন। আল্লাহর কথার বেলায় যা সত্য, তাঁর রাসূল ﷺ-এর কথার বেলাতেও তা সত্য। কারণ রাসূল কেবল তাঁর আদেশেই খবর দেন, আর কেবল তাঁর ওহী থেকেই কথা বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Promise Gets My Hours",
+          "bn": "আমার সময় কোন ওয়াদার জন্য"
+        },
+        "p": [
+          {
+            "en": "At-Tabari ends his comment by turning the question on its hearers. How can you leave the work for which your Lord has promised you gardens beneath which rivers flow, he asks, and disbelieve in Him and oppose His command, knowing that no one is truer in speech than He, and act on what Satan commands you in hope of his lying promises and false wishes, when you know his promises are delusion without substance? The two promises were set side by side, he says, so that people would leave disobedience and act in obedience.",
+            "bn": "তাবারী তাঁর ব্যাখ্যা শেষ করেন প্রশ্নটা শ্রোতাদের দিকে ফিরিয়ে দিয়ে। তোমাদের রব যে আমলের বিনিময়ে তলদেশে নদী বয়ে চলা বাগানের ওয়াদা দিয়েছেন, সেই আমল তোমরা ছাড়ো কীভাবে? কীভাবে তাঁকে অস্বীকার করো, তাঁর আদেশের বিরুদ্ধে যাও, অথচ জানো, কথায় তাঁর চেয়ে সত্যবাদী কেউ নেই? আর কীভাবে শয়তানের হুকুম মানো তার মিথ্যা ওয়াদা আর অসার আশার লোভে, অথচ জানো তার ওয়াদা ভিত্তিহীন ধোঁকা? তাবারী বলেন, দুই ওয়াদা পাশাপাশি রাখা হয়েছে, যাতে মানুষ নাফরমানি ছেড়ে আনুগত্যের আমল করে।"
+          },
+          {
+            "en": "Read this way, the verse is less about a distant scene than about an ordinary day. Ibn Kathir, on the hopes of 4:119, says Satan arouses false hopes and encourages delay with righteous deeds. Allah's promise comes with two conditions, belief and righteous deeds, and is sealed as truth. The verse describes a choice between two voices. It does not sort living people into the followers of one or the other, and it licenses no judgement against any person or community; the only follower it asks a reader to examine is the reader.",
+            "bn": "এভাবে পড়লে আয়াতটি দূরের কোনো দৃশ্যের চেয়ে বেশি আমাদের সাধারণ একটা দিনের কথা। ৪:১১৯ আয়াতের আশা জাগানোর কথায় ইবন কাসীর বলেন, শয়তান মিথ্যা আশা জাগায় আর নেক আমলে দেরি করতে উৎসাহ দেয়। আল্লাহর ওয়াদায় শর্ত দুটি, ঈমান আর নেক আমল, আর তা সত্য বলে মোহর করা। আয়াতটি দুই কণ্ঠের মধ্যে একটা বাছাইয়ের কথা বলে। জীবিত মানুষকে এ দলে বা ও দলে ভাগ করে না, কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে রায় দেওয়ার অনুমতিও দেয় না। পাঠককে সে শুধু একজনকে যাচাই করতে বলে, পাঠক নিজেকে।"
+          },
+          {
+            "en": "So the verse can be carried as a short test. When a good deed is put off on the strength of a pleasant hope, whose promise is being trusted? When a promise of Allah seems far away, the verse's own question answers the doubt: who is truer in speech than Allah? Asking that honestly over one postponed prayer, or one apology kept for later, is already a small part of what at-Tabari said the two promises were placed side by side to bring about.",
+            "bn": "তাই আয়াতটিকে সঙ্গে রাখা যায় ছোট্ট একটা পরীক্ষা হিসেবে। মিষ্টি কোনো আশার ভরসায় যখন একটা ভালো কাজ পিছিয়ে দিই, তখন আসলে কার ওয়াদায় ভরসা করছি? আল্লাহর কোনো ওয়াদা যখন অনেক দূরের মনে হয়, আয়াতের নিজের প্রশ্নই সন্দেহের জবাব দেয়: কথায় আল্লাহর চেয়ে সত্যবাদী কে? পিছিয়ে রাখা একটা নামাজ, বা পরে চাইব বলে তুলে রাখা একটা ক্ষমা চাওয়ার বেলায় প্রশ্নটা সৎভাবে করা, তাবারীর ভাষায় দুই ওয়াদা পাশাপাশি রাখার যে উদ্দেশ্য, তার ছোট্ট একটা অংশ পূরণ করা।"
+          }
+        ]
+      }
+    ]
+  },
   "4:123-124": {
     "sections": [
       {

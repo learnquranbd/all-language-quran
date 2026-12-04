@@ -42543,6 +42543,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your private words do one of three things: urge giving, point to what is right, or bring people back together, and do it for Allah alone.",
     "lessonBn": "আপনার গোপন কথা যেন তিনটির একটি করে: দানে উৎসাহ দেয়, ন্যায়ের দিকে দেখায়, অথবা মানুষকে আবার কাছে আনে, আর তা করুন শুধু আল্লাহর জন্য।"
+  },
+  "4:122": {
+    "reflectionEn": "Two promises sit side by side in this passage. A few verses earlier, Satan promises and stirs up hopes, and the Qur'an says his promise is nothing but delusion. Then this verse gives the other promise: gardens with rivers flowing beneath them, forever, for those who believe and do righteous deeds. Allah calls it His promise, true, and closes with a question that answers itself: who is truer in speech than Allah? Most days I am acting on one promise or the other, often without naming either. The hope that whispers later, the good deed can wait, is one voice. The verse asks me which voice my hands are following today, and to trust the One who has never broken His word.",
+    "reflectionBn": "এই অংশে দুটি প্রতিশ্রুতি পাশাপাশি রাখা। কয়েক আয়াত আগে শয়তান প্রতিশ্রুতি দেয়, আশার জাল বোনে, আর কুরআন জানিয়ে দেয়, তার প্রতিশ্রুতি ছলনা ছাড়া কিছু নয়। তারপর এ আয়াত শোনায় অন্য প্রতিশ্রুতিটি। যারা ঈমান এনেছে ও নেক আমল করেছে, তাদের জন্য জান্নাত, যার তলদেশে নদী বয়ে চলে, সেখানে তারা থাকবে চিরকাল। আল্লাহ একে নিজের সত্য ওয়াদা বলেছেন, আর শেষে রেখেছেন এমন এক প্রশ্ন, যার উত্তর প্রশ্নের ভেতরেই আছে: কথায় আল্লাহর চেয়ে বেশি সত্যবাদী কে? বেশিরভাগ দিন আমি এ দুটির কোনো একটির ওপর ভর করেই চলি, প্রায়ই কোনোটার নাম না নিয়ে। 'পরে করলেও চলবে, ভালো কাজটা অপেক্ষা করুক', এই আশা একটা কণ্ঠ। আয়াতটি জানতে চায়, আজ আমার হাত কোন কণ্ঠের কথা মানছে? আর ভরসা রাখতে বলে তাঁর ওপর, যিনি কখনো কথা ভাঙেননি।",
+    "pointsEn": [
+      "Which promise did my actions follow today: the one that says later, or the one that says now?",
+      "What good deed have I put off on the strength of a pleasant hope I never examined?",
+      "If I truly held that no one is truer in speech than Allah, which of His promises would I stop doubting this week?",
+      "Does my faith stay in my heart alone, or does it reach my tongue and my hands as well?",
+      "When I picture the reward, do I think only of the gardens, or also of nearness to the One who promised them?"
+    ],
+    "pointsBn": [
+      "আজ আমার কাজগুলো কোন প্রতিশ্রুতির পেছনে চলেছে: যেটা বলে 'পরে', নাকি যেটা বলে 'এখনই'?",
+      "কোন ভালো কাজটা আমি পিছিয়ে রেখেছি এমন এক মিষ্টি আশার ভরসায়, যা কখনো যাচাই করে দেখিনি?",
+      "কথায় আল্লাহর চেয়ে সত্যবাদী কেউ নেই, এ কথা সত্যিই মানলে এ সপ্তাহে তাঁর কোন ওয়াদা নিয়ে সন্দেহ করা ছেড়ে দিতাম?",
+      "আমার ঈমান কি শুধু অন্তরেই আটকে থাকে, নাকি জিহ্বা আর হাত পর্যন্ত পৌঁছায়?",
+      "প্রতিদানের কথা ভাবলে আমি কি শুধু বাগানের ছবি দেখি, নাকি যিনি ওয়াদা করেছেন তাঁর নৈকট্যের কথাও ভাবি?"
+    ],
+    "lessonEn": "Two promises call to you every day: Satan's, which ends in delusion, and Allah's, which is true. Let your deeds answer the One who never breaks His word.",
+    "lessonBn": "প্রতিদিন দুটি প্রতিশ্রুতি আপনাকে ডাকে: শয়তানেরটা শেষ হয় ছলনায়, আর আল্লাহরটা সত্য। আপনার আমল যেন সাড়া দেয় তাঁকেই, যিনি কখনো ওয়াদা ভাঙেন না।"
   }
 };
 
