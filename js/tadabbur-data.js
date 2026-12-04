@@ -39331,6 +39331,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep the good you have taken on as it deserves, keep your devotion within what Allah prescribed, and let it make you gentler with people.",
     "lessonBn": "যে ভালো কাজ নিজের উপর নিয়েছেন, তা যথাযথভাবে ধরে রাখুন। ইবাদতকে আল্লাহর দেওয়া বিধানের সীমার ভেতরে রাখুন, আর তা যেন আপনাকে মানুষের প্রতি আরও কোমল করে।"
+  },
+  "58:4": {
+    "reflectionEn": "A husband has spoken a cruel and false word to his wife, and the way back runs through cost. Free a slave; if he cannot, fast two months without a break; if he cannot do that, feed sixty poor people. Each step down is measured to what he can bear, yet none of them is free, and the first two must be done before the couple come together again. Then the verse names the purpose: so that you believe in Allah and His Messenger. A ruling kept is faith lived, and these are His limits. When my tongue has wounded someone close to me, do I look for the cheapest way out, or for the way Allah has set, even when it costs me?",
+    "reflectionBn": "স্বামী রাগের মাথায় স্ত্রীকে এক নিষ্ঠুর, মিথ্যা কথা বলে বসেছে। এখন ফেরার পথ আছে, তবে তার দাম দিতে হয়। প্রথমে একজন দাস মুক্ত করতে হবে। না পারলে টানা দুই মাস রোযা, মাঝে কোনো বিরতি ছাড়া। তাও না পারলে ষাটজন মিসকিনকে খাওয়াতে হবে। প্রতিটি ধাপ নেমে এসেছে মানুষের সাধ্য মেপে, কিন্তু কোনোটাই বিনা মূল্যে নয়। আর প্রথম দুটি শেষ করতে হয় স্বামী-স্ত্রী আবার কাছাকাছি হওয়ার আগে। তারপর আয়াত উদ্দেশ্যটা বলে দেয়: যাতে তোমরা আল্লাহ ও তাঁর রাসূলের প্রতি ঈমান আনো। বিধান মেনে চলাটাই ঈমানের জীবন্ত রূপ, আর এগুলো তাঁর বেঁধে দেওয়া সীমা। আমার মুখের কথায় কাছের কেউ যখন আঘাত পায়, আমি কি সবচেয়ে সস্তা কোনো রাস্তা খুঁজি? নাকি আল্লাহর ঠিক করে দেওয়া পথটাই ধরি, দাম যতই হোক?",
+    "pointsEn": [
+      "What have I said in anger at home and then treated as nothing, though it weighed on the one who heard it?",
+      "When a duty is beyond me, do I take the lighter path Allah allows, or use my weakness as a reason to do nothing at all?",
+      "Could I keep a good resolve unbroken for sixty days, and what would I need to put in place to manage it?",
+      "Do I count keeping a ruling inside my own home as part of my faith, or as a formality standing beside it?",
+      "Where am I standing close to one of Allah's limits and telling myself it does no harm?"
+    ],
+    "pointsBn": [
+      "রাগের মাথায় ঘরে কোন কথা বলে ফেলে পরে তাকে তুচ্ছ ভেবেছি, অথচ যে শুনেছে তার বুকে সেটা ভারী হয়ে ছিল?",
+      "কোনো দায়িত্ব সাধ্যের বাইরে গেলে আমি কি আল্লাহর দেওয়া সহজ পথটা ধরি, নাকি নিজের দুর্বলতাকে অজুহাত বানিয়ে কিছুই করি না?",
+      "একটা ভালো সংকল্প কি আমি ষাট দিন না ভেঙে ধরে রাখতে পারব? সেজন্য আগে থেকে কী কী গুছিয়ে নিতে হবে?",
+      "নিজের ঘরের ভেতরে একটা বিধান মেনে চলাকে আমি কি ঈমানেরই অংশ মনে করি, নাকি তার পাশে দাঁড়ানো নিছক এক আনুষ্ঠানিকতা?",
+      "আল্লাহর কোন সীমার একেবারে কিনারে দাঁড়িয়ে আমি নিজেকে বোঝাচ্ছি যে এতে কোনো ক্ষতি নেই?"
+    ],
+    "lessonEn": "Words spoken in anger can carry a heavy price; when you wrong someone close, take the way back Allah has set, as far as you are able, and count keeping it as faith.",
+    "lessonBn": "রাগের মাথায় বলা কথার দাম অনেক ভারী হতে পারে। কাছের কারও উপর অন্যায় করলে সাধ্যমতো আল্লাহর ঠিক করে দেওয়া পথে ফিরে আসুন, আর সেই পথ মেনে চলাকে ঈমানের অংশ বলে জানুন।"
   }
 };
 

@@ -163,6 +163,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "58:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Stepping Down by Degrees",
+          "bn": "ধাপে ধাপে নেমে আসা"
+        },
+        "p": [
+          {
+            "en": "The surah opened with a woman's complaint that Allah heard (58:1). The next two verses name her husband's word, zihar, and its first remedy: freeing a slave before the two touch each other (58:2, 58:3). This verse completes it. Fa-man lam yajid: whoever does not find. At-Tabari: the man who pronounced zihar and finds no slave to set free. As-Sa'di: either he finds none, or he cannot find its price.",
+            "bn": "সূরার শুরু এক নারীর ফরিয়াদ দিয়ে, যা আল্লাহ শুনেছেন (৫৮:১)। পরের দুই আয়াতে এসেছে তার স্বামীর সেই কথার নাম, জিহার, আর তার প্রথম প্রতিকার: স্বামী-স্ত্রী পরস্পরকে স্পর্শ করার আগে একজন দাস মুক্ত করা (৫৮:২ ও ৫৮:৩)। এই আয়াত প্রতিকারটা পূর্ণ করে। ফামান লাম ইয়াজিদ: যে পায় না। তাবারীর ব্যাখ্যায়, তোমাদের মধ্যে যে স্ত্রীর সঙ্গে জিহার করেছে অথচ মুক্ত করার মতো দাস পায় না। সা'দী যোগ করেন, হয় সে দাসই পায় না, নয়তো তার দাম জোগাড় করতে পারে না।"
+          },
+          {
+            "en": "Two more steps follow, and each opens only when the step before it is closed. Al-Qurtubi makes this his first ruling on the verse: Allah set out the expiation in order, so fasting is open only to the man unable to free a slave, and feeding only to the man unable to fast. Ibn Kathir says the hadiths came in this order, as established in the Two Sahihs in the story of the man who had intercourse with his wife in Ramadan.",
+            "bn": "এরপর আরও দুটি ধাপ। আগেরটার দরজা বন্ধ হলে তবেই পরেরটা খোলে। কুরতুবী এ আয়াতের বিধানগুলোর প্রথমটাই এটা বলেন: আল্লাহ এখানে কাফফারাকে ক্রমানুসারে সাজিয়েছেন। তাই দাস মুক্ত করতে অক্ষম না হলে রোযার পথ খোলে না, আর রোযায় অক্ষম না হলে খাওয়ানোর পথ খোলে না। ইবন কাসীর বলেন, এ বিষয়ের হাদীসগুলোও এই ক্রমেই এসেছে, যেমনটা দুই সহীহ গ্রন্থে প্রমাণিত, রমযানে স্ত্রী-সহবাস করে ফেলা সেই লোকের ঘটনায়।"
+          },
+          {
+            "en": "What counts as not finding divides the jurists. A man may own a slave he needs for his service, or hold its price but need it for his keep. Ash-Shafi'i, in al-Qurtubi's report, lets him fast; al-Baghawi rules the same without naming anyone. Malik and al-Awza'i, per al-Baghawi, require freeing even so; al-Qurtubi has Malik bind a man with a house and a servant to free. On Abu Hanifa the reports differ: al-Qurtubi has him require freeing even in need; al-Baghawi, only from the owner of a slave, letting one who holds just its price fast.",
+            "bn": "না পাওয়া বলতে ঠিক কী বোঝায়, এখানে ফকীহদের পথ আলাদা হয়ে যায়। হতে পারে লোকটার একজন দাস আছে, কিন্তু নিজের সেবার জন্য তাকে তার দরকার। কিংবা দামটা হাতে আছে, কিন্তু সংসার চালাতে সেটাই লাগবে। কুরতুবীর বর্ণনায় শাফিঈর মতে সে রোযা রাখতে পারে। বাগাভীও একই বিধান দেন, তবে কারও নাম না নিয়ে। বাগাভীর বর্ণনায় মালিক ও আওযাঈর মতে তবুও দাস মুক্ত করা জরুরি। কুরতুবীর বর্ণনায় মালিক বলেন, যার একটা বাড়ি আর একজন খাদেম আছে, তাকে দাস মুক্ত করতেই হবে। আবু হানিফার মত নিয়ে দুই বর্ণনা মেলে না। কুরতুবী বলেন, প্রয়োজন থাকলেও তাঁর মতে মুক্ত করতে হবে। বাগাভী বলেন, দাস নিজের মালিকানায় থাকলে মুক্ত করতে হবে, আর শুধু দাম হাতে থাকলে রোযা রাখা চলবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Months Without a Gap",
+          "bn": "মাঝে ফাঁক নেই, টানা দুই মাস"
+        },
+        "p": [
+          {
+            "en": "Shahrayni mutatabi'ayn: two months in succession. At-Tabari defines them as two months unbroken by eating on any of their days, unless for an excuse, and there the scholars differed. Some said: if he broke the fast for an excuse that has since ended, he builds on what he fasted. Others said he starts again, since whoever breaks the fast, with an excuse or without, has not fasted two months in succession.",
+            "bn": "শাহরাইনি মুতাতাবিআইন: পরপর দুই মাস। তাবারীর সংজ্ঞায়, এমন দুই মাস যার কোনো দিনের বেলায় খেয়ে ফেলার কারণে মাঝে ফাঁক পড়েনি, তবে ওজরের কারণে হলে আলাদা কথা। ওজরের বেলায়, তিনি বলেন, আলেমদের মধ্যে মতভেদ আছে। একদলের মতে, ওজরে রোযা ভাঙার পর ওজর কেটে গেলে আগে যতটা রেখেছে তার উপরই বাকিটা গড়বে। আরেক দল বলে, নতুন করে শুরু করতে হবে। কারণ ওজরে হোক বা বিনা ওজরে, যে রোযা ভেঙেছে সে আর পরপর দুই মাস রোযা রাখেনি।"
+          },
+          {
+            "en": "For building, at-Tabari's reports run to Sa'id ibn al-Musayyib, al-Hasan, 'Ata', 'Amr ibn Dinar and ash-Sha'bi; for starting again, to Ibrahim an-Nakha'i and Abu Ja'far. Al-Qurtubi gives building as the sounder of ash-Shafi'i's two views, and has Malik say that a man taken ill builds once he is well. Starting again is Abu Hanifa's position, and ash-Shafi'i's other view.",
+            "bn": "আগের রোযার উপর গড়ার পক্ষে তাবারীর বর্ণনাগুলো পৌঁছায় সাঈদ ইবনুল মুসাইয়িব, হাসান, আতা, আমর ইবন দীনার ও শা'বী পর্যন্ত। নতুন করে শুরুর পক্ষে তাবারী আনেন ইবরাহীম নাখাঈ ও আবু জা'ফরকে। কুরতুবীর বর্ণনায় গড়ার মতটা শাফিঈর দুই মতের একটি, আর সেটাই তাঁর দুই মতের মধ্যে বিশুদ্ধতর। মালিকও বলেন, অসুস্থ লোক সুস্থ হলে আগের উপর গড়বে। আর নতুন করে শুরু করা আবু হানিফার মত, শাফিঈরও অন্য মত সেটাই।"
+          },
+          {
+            "en": "At-Tabari's own preference: whoever breaks the fast for an excuse builds, and whoever breaks it without excuse starts again. His ground is what all agree on about a woman whose period comes during her two months of fasting: her break is an excuse from Allah, and every excuse from Allah is treated like it. Al-Qurtubi adds that if days on which this fast is not allowed, such as the two 'Ids and Ramadan, fall inside the two months, the succession is cut.",
+            "bn": "এরপর তাবারী নিজের পছন্দের মত জানান: ওজরে যে রোযা ভেঙেছে সে আগের উপর গড়বে, আর বিনা ওজরে যে ভেঙেছে সে নতুন করে শুরু করবে। তাঁর ভিত্তি এমন এক বিষয়, যাতে সবাই একমত: দুই মাসের রোযা চলার সময় কোনো নারীর ঋতুস্রাব শুরু হলে তার কী হুকুম। তাবারীর যুক্তি, তার রোযা ভাঙাটা আল্লাহর পক্ষ থেকে আসা ওজর। তাই আল্লাহর পক্ষ থেকে আসা যে কোনো ওজর একই হুকুম পাবে। কুরতুবী আরেকটা সীমা টানেন: দুই মাসের মাঝে যদি এমন দিন পড়ে যেদিন এই কাফফারার রোযা রাখা জায়েয নয়, যেমন দুই ঈদ বা রমযান মাস, তাহলে ধারাবাহিকতা ভেঙে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before They Come Together",
+          "bn": "কাছে আসার আগেই"
+        },
+        "p": [
+          {
+            "en": "Min qabli an yatamassa, before they touch each other, returns from 58:3 to govern the fast too. Ibn Kathir reports through 'Ali ibn Abi Talha that Ibn 'Abbas took the touching to be intercourse, as did 'Ata', az-Zuhri, Qatada and Muqatil ibn Hayyan; az-Zuhri added: no kiss or touch until the expiation is paid. As-Sa'di notes the condition sits on two steps only: freeing and fasting come first, while touching during the feeding is allowed.",
+            "bn": "মিন কাবলি আঁই ইয়াতামাসসা, পরস্পরকে স্পর্শ করার আগে: কথাটা ৫৮:৩ থেকে ফিরে এসে এবার রোযাকেও বেঁধে দেয়। ইবন কাসীর আলী ইবন আবী তালহার সূত্রে বর্ণনা করেন, ইবন আব্বাস (রাঃ)-এর মতে এখানে স্পর্শ মানে সহবাস। আতা, যুহরী, কাতাদা ও মুকাতিল ইবন হাইয়ানও তাই বলেছেন। যুহরী আরও বলেন, কাফফারা আদায়ের আগে সে স্ত্রীকে চুমুও খাবে না, ছোঁবেও না। সা'দী খেয়াল করেন, শর্তটা তিন ধাপের দুটির উপর। দাস মুক্ত করা আর রোযা আগে শেষ করতে হবে, কিন্তু খাওয়ানোর কাফফারা চলার মাঝে স্ত্রীর কাছে যাওয়া জায়েয।"
+          },
+          {
+            "en": "As-Sa'di sees a wisdom in it: a man who longs for his wife, knowing the way to her lies through the expiation, will hurry to pay it. The jurists differ over a man who comes to his wife at night between fasting days. Al-Baghawi: he disobeys Allah by putting intercourse first but need not restart; Abu Hanifa, in his report, requires a restart. Al-Qurtubi reports ash-Shafi'i: by day it breaks the succession, by night it does not; for Malik and Abu Hanifa it breaks it either way.",
+            "bn": "শর্তটার পেছনে সা'দী একটা হিকমতের দিকেও ইঙ্গিত করেন। স্ত্রীর জন্য যার মন টানছে, সে যখন জানে কাফফারা ছাড়া তার কাছে যাওয়ার পথ নেই, তখন সে তাড়াতাড়ি কাফফারা আদায় করে ফেলবে। রোযার দিনগুলোর মাঝে রাতে কেউ স্ত্রীর কাছে গেলে কী হবে, এ নিয়ে ফকীহরা একমত নন। বাগাভী বলেন, কাফফারার আগে সহবাস করে সে আল্লাহর নাফরমানি করেছে, তবে নতুন করে শুরু করতে হবে না। তাঁর বর্ণনায় আবু হানিফার মতে আবার শুরু করতে হবে। কুরতুবী শাফিঈর মত জানান: দিনে হলে ধারাবাহিকতা ভাঙে, রাতে ভাঙে না। মালিক ও আবু হানিফার মতে দুই অবস্থাতেই ভেঙে যায়।"
+          },
+          {
+            "en": "At-Tirmidhi records from Ibn 'Abbas (Jami' at-Tirmidhi 1199): \"A man came to the Prophet, and he had uttered Zihar upon his wife then he had intercourse with her. So he said: 'O Messenger of Allah! I uttered Zihar against my wife, then I had intercourse with her before atoning.' He said: 'What caused you to do that, may Allah have mercy upon you?' He said: 'I saw her anklets in the moonlight.' He said: 'Then do not go near her until you have done what Allah ordered (for it).'\" At-Tirmidhi grades it hasan gharib sahih.",
+            "bn": "তিরমিযী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন (জামে তিরমিযী ১১৯৯): এক লোক নবী ﷺ-এর কাছে এল। সে স্ত্রীর সঙ্গে জিহার করেছিল, তারপর তার সঙ্গে সহবাসও করে ফেলেছিল। সে বলল, 'হে আল্লাহর রাসূল! আমি স্ত্রীর সঙ্গে জিহার করেছিলাম, তারপর কাফফারা দেওয়ার আগেই তার সঙ্গে সহবাস করে ফেলেছি।' তিনি বললেন, 'আল্লাহ তোমার উপর রহম করুন, কিসে তোমাকে এ কাজে টেনে নিল?' সে বলল, 'চাঁদের আলোয় তার পায়ের নূপুর দেখেছিলাম।' তিনি বললেন, 'তাহলে আল্লাহ তোমাকে যা করতে আদেশ করেছেন তা না করা পর্যন্ত তার কাছে যেও না।' তিরমিযী একে হাসান গারীব সহীহ বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sixty Fed, and How Much",
+          "bn": "ষাটজনকে খাওয়ানো, কতটুকু করে"
+        },
+        "p": [
+          {
+            "en": "Fa-man lam yastati': whoever is unable, that is, unable to fast, at-Tabari says. Al-Baghawi names the causes: illness, old age, or desire so strong he cannot hold back from his wife. Al-Qurtubi treats a long illness with no hope of recovery like the disability of age, opening the way to feeding. Where recovery is hoped for and his need is pressing, the better choice is to wait until he can fast, though feeding without waiting still counts.",
+            "bn": "ফামান লাম ইয়াসতাতি': যে সক্ষম নয়, তাবারীর ব্যাখ্যায় অর্থাৎ রোযা রাখতে সক্ষম নয়। কী কী কারণে মানুষ অক্ষম হয়, বাগাভী তা গুনে দেন: অসুখ, বার্ধক্য, কিংবা এমন তীব্র কামনা যে স্ত্রী থেকে দূরে থাকা তার পক্ষে সম্ভব নয়। কুরতুবী বলেন, যার অসুখ দীর্ঘ হয়েছে আর সেরে ওঠার আশা নেই, সে বার্ধক্যে অক্ষম লোকের মতো, খাওয়ানোর দিকে যেতে পারে। আর সেরে ওঠার আশা থাকলে, স্ত্রীর প্রতি টান যত তীব্রই হোক, ভালো পথ হলো রোযার সামর্থ্য আসা পর্যন্ত অপেক্ষা করা। তবে অপেক্ষা না করে খাওয়ালেও কাফফারা আদায় হয়ে যায়।"
+          },
+          {
+            "en": "How much each of the sixty receives is a second disagreement. As-Sa'di gives both sides: many commentators say he feeds them from his land's staple what suffices them; another group says a mudd of wheat each, or half a sa' of other food accepted in zakat al-fitr. Al-Qurtubi reports two mudds each, by the Prophet's mudd, among the views transmitted from Malik through Ashhab, Ibn Wahb and Mutarrif, and as the position of Abu Hanifa and his companions. Ash-Shafi'i holds a single mudd.",
+            "bn": "ষাটজনের প্রত্যেকে কতটুকু পাবে, এ নিয়ে দ্বিতীয় মতভেদ। সা'দী দুই দিকই তুলে ধরেন। অনেক মুফাসসিরের মতে, নিজের এলাকার প্রধান খাদ্য থেকে যতটুকুতে তাদের চলে যায় ততটুকু খাওয়াবে। আরেক দলের মতে, প্রত্যেককে এক মুদ গম, অথবা সদকাতুল ফিতরে চলে এমন অন্য খাবারের আধা সা' দিতে হবে। কুরতুবী মালিক থেকে আশহাব, ইবন ওয়াহব ও মুতাররিফের সূত্রে আসা বর্ণনাগুলোর মধ্যে এই মতটি আনেন: নবী ﷺ-এর মুদ অনুযায়ী প্রত্যেককে দুই মুদ। তিনি বলেন, আবু হানিফা ও তাঁর সঙ্গীদের মাযহাবও এটাই। আর শাফিঈর মতে এক মুদই যথেষ্ট।"
+          },
+          {
+            "en": "And they must be sixty people. As-Sa'di says that food for sixty given to one person, or to any number short of sixty, does not count, because Allah said the feeding of sixty poor. Al-Qurtubi gives this as the view of Malik and ash-Shafi'i, and reports Abu Hanifa and his companions allowing a single poor person half a sa' daily until the number is complete. The Muyassar describes the sixty as people lacking what suffices them, fed until full.",
+            "bn": "আর মানুষগুলোও হতে হবে ষাটজন। সা'দী বলেন, কেউ যদি ষাটজনের খাবার এক জায়গায় করে একজনকে বা ষাটের কম কয়েকজনকে দিয়ে দেয়, তাতে কাফফারা আদায় হবে না, কারণ আল্লাহ বলেছেন ষাটজন মিসকিনকে খাওয়ানো। কুরতুবী একই কথাকে মালিক ও শাফিঈর মত হিসেবে উল্লেখ করেন। আর আবু হানিফা ও তাঁর সঙ্গীদের মত বর্ণনা করেন এভাবে: একজন মিসকিনকে প্রতিদিন আধা সা' করে দিলেও চলবে, যতদিন না সংখ্যা পূর্ণ হয়। মুয়াসসারের বর্ণনায় এই ষাটজন এমন মানুষ, যাদের প্রয়োজন মেটানোর মতো সম্বল নেই, আর তাদের পেট ভরে খাওয়াতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Three Steps, Applied",
+          "bn": "একই তিন ধাপ, বাস্তবে"
+        },
+        "p": [
+          {
+            "en": "Her complaint is told under 58:1 and not retold here. Abu Dawud's report from Khuwaylah bint Malik ibn Tha'labah (Sunan Abu Dawud 2214) picks up where the expiation came down: \"He then said: He should set free a slave. She said: He cannot afford it. He said: He should fast for two consecutive months. She said: Messenger of Allah, he is an old man; he cannot keep fasts. He said: He should feed sixty poor people. She said: He has nothing which he may give in alms.\"",
+            "bn": "তাঁর ফরিয়াদের কাহিনি ৫৮:১-এর আলোচনায় এসেছে, এখানে আর বলা হচ্ছে না। খুওয়াইলা বিনত মালিক ইবন সা'লাবা (রাঃ) থেকে আবু দাউদের বর্ণনা (সুনানে আবু দাউদ ২২১৪) সেখান থেকে শুরু হয়, যেখানে কাফফারার বিধান নাজিল হলো: তিনি বললেন, 'সে একজন দাস মুক্ত করবে।' খুওয়াইলা বললেন, 'তার সে সামর্থ্য নেই।' তিনি বললেন, 'তাহলে পরপর দুই মাস রোযা রাখবে।' খুওয়াইলা বললেন, 'হে আল্লাহর রাসূল, সে বুড়ো মানুষ, রোযা রাখার শক্তি তার নেই।' তিনি বললেন, 'তাহলে ষাটজন মিসকিনকে খাওয়াবে।' খুওয়াইলা বললেন, 'সদকা করার মতো কিছুই তার কাছে নেই।'"
+          },
+          {
+            "en": "In the same report a basket of dates arrived at that moment; she offered a second, and he told her she had done well and should feed sixty poor people with it on his behalf. Abu Dawud gives no grading, noting only that she made the expiation without asking her husband's leave. Salama ibn Sakhr's case ran the same course: at-Tirmidhi (1200) has the Prophet ﷺ tell him to free a slave, then fast two consecutive months, then feed sixty, and grades it hasan.",
+            "bn": "একই বর্ণনায় আছে, ঠিক তখনই এক ঝুড়ি খেজুর এসে পৌঁছায়। খুওয়াইলা আরেক ঝুড়ি দিয়ে সাহায্য করার প্রস্তাব দেন। তিনি বললেন, ভালো করেছ, এ দিয়ে তার পক্ষ থেকে ষাটজন মিসকিনকে খাওয়াও। আবু দাউদ হাদীসটির কোনো মান উল্লেখ করেননি। তিনি শুধু জানান, স্বামীর অনুমতি না নিয়েই খুওয়াইলা তার কাফফারা আদায় করেছিলেন। সালামা ইবন সাখর (রাঃ)-এর ঘটনাও একই পথে গেছে। তিরমিযীর বর্ণনায় (১২০০) নবী ﷺ তাঁকে প্রথমে দাস মুক্ত করতে, তারপর পরপর দুই মাস রোযা রাখতে, তারপর ষাটজনকে খাওয়াতে বলেন। তিরমিযী একে হাসান বলেছেন।"
+          },
+          {
+            "en": "At-Tirmidhi adds that the people of knowledge act on this hadith in the expiation for zihar. Abu Dawud (2213) has a longer telling, which al-Baghawi also relays. Ibn Kathir points to the same order in the Two Sahihs: in Sahih al-Bukhari 1936 the Prophet ﷺ asks a man who had intercourse while fasting whether he can free a slave, fast two successive months, or feed sixty. Al-Baghawi's version of Khawla's case through 'Ata' ibn Yasar names no Companion and is not relied on here.",
+            "bn": "তিরমিযী আরও বলেন, জিহারের কাফফারায় আলেমরা এ হাদীস অনুযায়ীই আমল করেন। আবু দাউদে (২২১৩) ঘটনাটির দীর্ঘতর বর্ণনা আছে, বাগাভীও সেটি উদ্ধৃত করেছেন। ইবন কাসীর দুই সহীহ গ্রন্থের দিকে ইঙ্গিত করেন, সেখানেও একই ক্রম। বুখারীর বর্ণনায় (সহীহ বুখারী ১৯৩৬) রোযা অবস্থায় সহবাস করে ফেলা এক লোককে নবী ﷺ একে একে জিজ্ঞেস করেন: দাস মুক্ত করতে পারবে কি না, পরপর দুই মাস রোযা রাখতে পারবে কি না, ষাটজনকে খাওয়াতে পারবে কি না। আতা ইবন ইয়াসারের সূত্রে খাওলার ঘটনার যে বর্ণনা বাগাভী এনেছেন, তাতে কোনো সাহাবীর নাম নেই, তাই এখানে তার উপর নির্ভর করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So That You Believe",
+          "bn": "ঈমানের জন্যই এ বিধান"
+        },
+        "p": [
+          {
+            "en": "Dhalika li-tu'minu billahi wa rasulihi: that is so that you believe in Allah and His Messenger. At-Tabari reads the whole arrangement into that word: freeing for the man who can, lightened to fasting, then to feeding. Allah did this, he says, so that people affirm His oneness and the messengership of Muhammad ﷺ, believe it, act on it, and stop saying falsehood and lies. Al-Baghawi: so that you believe what the Messenger ﷺ brought from Allah.",
+            "bn": "যালিকা লিতু'মিনূ বিল্লাহি ওয়া রাসূলিহি: এটা এজন্য, যাতে তোমরা আল্লাহ ও তাঁর রাসূলের প্রতি ঈমান আনো। তাবারী 'এটা' শব্দের ভেতরে পুরো ব্যবস্থাটাই পড়েন। যে পারে তার উপর দাস মুক্ত করার দায়, না পারলে তা হালকা হয়ে রোযায় নামে, রোযাও না পারলে খাওয়ানোয়। তিনি বলেন, আল্লাহ এমনটা করেছেন যাতে মানুষ তাঁর একত্ব আর মুহাম্মাদ ﷺ-এর রিসালাত মেনে নেয়, বিশ্বাস করে, সে অনুযায়ী আমল করে, আর মিথ্যা ও অসত্য কথা বলা ছেড়ে দেয়। বাগাভীর ব্যাখ্যা: যাতে রাসূল ﷺ আল্লাহর কাছ থেকে যা এনেছেন তা তোমরা সত্য বলে মানো।"
+          },
+          {
+            "en": "As-Sa'di sharpens it: belief here comes by holding to this ruling and others and acting on them, for that is part of faith, and among the things by which faith grows and becomes complete. Ma'arif al-Qur'an: belief here means acting on the sacred laws and obeying Allah and His Messenger. The Muyassar adds leaving the ways of your jahiliyya, and Ibn Kathir keeps it brief: We legislated this for this.",
+            "bn": "সা'দী কথাটা আরও ধারালো করেন। এখানে ঈমান আসে এই বিধান আর অন্যান্য বিধান আঁকড়ে ধরা ও সে অনুযায়ী আমল করার মধ্য দিয়ে। কারণ আল্লাহর বিধান মেনে চলা ও আমল করা ঈমানেরই অংশ, আর এসবের মাধ্যমেই ঈমান বাড়ে, পূর্ণ হয়। মাআরিফুল কুরআন বলে, এ আয়াতে ঈমান মানে শরীয়তের বিধান অনুযায়ী আমল করা, আল্লাহ ও তাঁর রাসূলের হুকুম মেনে চলা। মুয়াসসার যোগ করে, জাহিলিয়াতে তোমরা যে পথে চলতে তা ছেড়ে দেওয়া। আর ইবন কাসীর এক লাইনে সারেন: আমরা এটা বিধিবদ্ধ করেছি এই উদ্দেশ্যে।"
+          },
+          {
+            "en": "Al-Qurtubi first glosses it as so that you affirm that Allah commanded it. He then reports that some scholars inferred that this expiation is itself called faith: paying it is obedience and keeping to His limit, so it is named iman. He records the objection that the phrase may mean so that you do not return to zihar, and the reply that both may be meant. That is a reading of this verse's wording; the wider debate over deeds and faith is left aside.",
+            "bn": "কুরতুবী প্রথমে অর্থ করেন: যাতে তোমরা বিশ্বাস করো যে আল্লাহই এর আদেশ দিয়েছেন। তারপর জানান, কিছু আলেম এখান থেকে সিদ্ধান্ত টেনেছেন যে এই কাফফারাকেই ঈমান বলা হয়েছে। কারণ কাফফারা আদায় করা আনুগত্য, তাঁর সীমার ভেতরে থাকা, তাই তার নাম দেওয়া হয়েছে ঈমান। এর বিরুদ্ধে একটা আপত্তিও তিনি তুলে ধরেন: অর্থটা হয়তো এই যে, তোমরা যেন আবার জিহারে ফিরে না যাও। জবাবে বলা হয়, দুটোই একসঙ্গে উদ্দেশ্য হতে পারে। এটা এই আয়াতের শব্দ নিয়ে একটা ব্যাখ্যা। আমল ঈমানের অংশ কি না, সেই বড় বিতর্ক এখানে তোলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where His Limits Run",
+          "bn": "তাঁর সীমারেখা কোথায়"
+        },
+        "p": [
+          {
+            "en": "Wa tilka hududu Allah: and those are the limits of Allah. Ibn Kathir: His prohibitions, so do not violate them. At-Tabari: the limits He set and the duties He made clear, not to be overstepped. As-Sa'di: neither to be exceeded nor fallen short of. Al-Baghawi: the expiations described for zihar. Al-Qurtubi draws the line within the passage: the limit lies between disobeying Him and obeying Him; the disobedience is the zihar, and the obedience is the expiation.",
+            "bn": "ওয়া তিলকা হুদূদুল্লাহ: আর এগুলো আল্লাহর সীমারেখা। ইবন কাসীরের ব্যাখ্যায়, এগুলো তাঁর নিষিদ্ধ বিষয়, তাই এগুলো লঙ্ঘন কোরো না। তাবারীর মতে, আল্লাহ যে সীমা টেনেছেন আর যে ফরজগুলো স্পষ্ট করেছেন, তা অতিক্রম করা চলবে না। সা'দী বলেন, এ সীমা ছাড়িয়েও যাওয়া যাবে না, আবার তার চেয়ে কমও করা যাবে না। বাগাভীর মতে, এখানে বোঝানো হয়েছে জিহারের কাফফারার যে বর্ণনা এল তা। কুরতুবী রেখাটা টানেন এই আয়াতগুলোর ভেতরেই: সীমা হলো তাঁর নাফরমানি আর আনুগত্যের মাঝখানে। নাফরমানি হলো জিহার, আর আনুগত্য হলো কাফফারা।"
+          },
+          {
+            "en": "The commentators also note what the passage undid. Ibn Kathir says that in the jahiliyya zihar was a way of divorcing a wife, and Allah gave this community an expiation for the word instead of making it a divorce. Al-Qurtubi reports some scholars holding that the ruling abrogated the old view of zihar as divorce, a meaning narrated from Ibn 'Abbas, Abu Qilaba and others. Ma'arif al-Qur'an reads the limits as Islam setting aside pagan custom in marriage and divorce.",
+            "bn": "এই আয়াতগুলো কোন প্রথা ভেঙে দিল, তাফসীরকারেরা সেটাও দেখান। ইবন কাসীর বলেন, জাহিলিয়াতে জিহার ছিল স্ত্রীকে তালাক দেওয়ার একটা উপায়। আল্লাহ এই উম্মতের জন্য কথাটাকে তালাক না বানিয়ে তার কাফফারার ব্যবস্থা দিয়েছেন। কুরতুবী জানান, কিছু আলেমের মতে জিহারের এই বিধান আগের সেই ধারণা রহিত করেছে, যেখানে জিহারকেই তালাক ধরা হতো। এ অর্থ ইবন আব্বাস (রাঃ), আবু কিলাবা ও অন্যদের থেকে বর্ণিত। মাআরিফুল কুরআনের পাঠে, এই সীমারেখার মাধ্যমে বিয়ে ও তালাকের ব্যাপারে ইসলাম জাহিলি যুগের রীতিনীতি সরিয়ে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning Aimed at Denial",
+          "bn": "সতর্কবাণী অস্বীকারের প্রতি"
+        },
+        "p": [
+          {
+            "en": "Wa lil-kafirina 'adhabun alim: and for the disbelievers is a painful punishment. Al-Baghawi reports Ibn 'Abbas: for whoever denies it and calls it a lie. At-Tabari: those who deny that these limits and Allah's other obligations come from Him. Al-Qurtubi: whoever does not affirm Allah's rulings. Ibn Kathir: those who neither believed nor bound themselves to the rulings of this law; let them not think they will escape, for theirs is a painful punishment in this world and the Hereafter.",
+            "bn": "ওয়া লিলকাফিরীনা আযাবুন আলীম: আর কাফিরদের জন্য আছে যন্ত্রণাদায়ক শাস্তি। বাগাভী ইবন আব্বাস (রাঃ)-এর কথা আনেন: যে এ বিধান অস্বীকার করে আর মিথ্যা বলে উড়িয়ে দেয়, তার জন্য। তাবারীর মতে, যারা অস্বীকার করে যে এই সীমারেখা আর আল্লাহর অন্যান্য ফরজ তাঁর কাছ থেকে এসেছে। কুরতুবীর মতে, যে আল্লাহর বিধানকে সত্য বলে মানে না। ইবন কাসীর বলেন, যারা ঈমান আনেনি আর এই শরীয়তের বিধানও মেনে নেয়নি, তারা যেন না ভাবে যে রেহাই পাবে। তাদের জন্য আছে যন্ত্রণাদায়ক শাস্তি, দুনিয়াতে এবং আখিরাতে।"
+          },
+          {
+            "en": "So the warning falls on rejecting the ruling. The verse describes what the text describes and licenses nothing against any living person or community; it is no label for a believer who struggles to keep it, and the easier steps in this same verse exist for him. As-Sa'di draws a lesson from the whole passage: Allah's kindness to His servants, for He recorded an afflicted woman's complaint, removed her trial, and lifted it by a general ruling for all tried the same way. The cost falls on the word, never on her.",
+            "bn": "তাহলে সতর্কবাণীটা পড়ছে বিধান প্রত্যাখ্যানের উপর। আয়াতটি কেবল সেটুকুই বর্ণনা করে যা এর শব্দে আছে। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। বিধান পালনে হিমশিম খাওয়া কোনো মুমিনের গায়ে এটা লাগানোর মতো তকমাও নয়। তার জন্যই তো একই আয়াতে সহজতর ধাপগুলো রাখা হয়েছে। সা'দী পুরো অংশ থেকে একটা শিক্ষা বের করেন: বান্দাদের প্রতি আল্লাহর মমতা। তিনি এক বিপদগ্রস্ত নারীর ফরিয়াদ উল্লেখ করলেন, তার বিপদ দূর করলেন, আর একই বিপদে পড়া সবার জন্য একটা সাধারণ বিধান দিয়ে সেই কষ্ট তুলে নিলেন। দাম চাওয়া হয় ওই কথার জন্য, দোষ কখনো নারীটির ঘাড়ে চাপানো হয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "58:7": {
     "sections": [
       {
