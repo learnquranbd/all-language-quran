@@ -39231,6 +39231,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the Qur'an's clear verses as Allah's kindness, sent to lead you out of your own darknesses, and follow them into the light.",
     "lessonBn": "কুরআনের সুস্পষ্ট আয়াতগুলোকে আল্লাহর দয়া হিসেবে গ্রহণ করুন, যা আপনাকে নিজের অন্ধকারগুলো থেকে বের করে আনতে পাঠানো হয়েছে, আর সেগুলো ধরে আলোর দিকে এগিয়ে যান।"
+  },
+  "57:1": {
+    "reflectionEn": "Before this surah gives a single command, it reports something already done: whatever is in the heavens and the earth has glorified Allah. The angels, the animals, the plants and the stones have each declared Him above every flaw and yielded to Him in their own way. Then come two names. He is the Mighty, whom nothing can resist, and the Wise, who orders every affair as He wills. Step outside for a minute and the whole scene is already at worship. The one voice that can choose to stay silent is mine. So the verse asks a quiet question: when everything around me is glorifying its Lord, am I the only thing in the room that is not?",
+    "reflectionBn": "এই সূরা কোনো আদেশ দেওয়ার আগেই একটা খবর দেয়, যা আগেই ঘটে গেছে: আসমান ও যমীনে যা কিছু আছে, সবই আল্লাহর তাসবীহ করেছে। ফেরেশতা, পশুপাখি, গাছপালা, পাথর, প্রত্যেকে নিজের মতো করে তাঁকে সব ত্রুটির ঊর্ধ্বে ঘোষণা করেছে, তাঁর সামনে মাথা নুইয়েছে। তারপর আসে দুটি নাম। তিনি আযীয, কিছুই তাঁকে ঠেকাতে পারে না। তিনি হাকীম, প্রতিটি কাজ তিনি সাজান যেমন তিনি চান। এক মিনিটের জন্য বাইরে গিয়ে দাঁড়ান, দেখবেন গোটা দৃশ্যটাই ইবাদতে মগ্ন। চুপ থাকার স্বাধীনতা যার আছে, সে কেবল আমি। তাই আয়াতটি নিচু স্বরে একটা প্রশ্ন রাখে: চারপাশের সবকিছু যখন নিজের রবের তাসবীহ করছে, তখন ঘরের ভেতর একমাত্র আমিই কি চুপ করে আছি?",
+    "pointsEn": [
+      "When did I last say subhan Allah and mean that Allah is far above every flaw, rather than use it as a sigh of surprise?",
+      "What in my day today could remind me that the creation around me is already glorifying its Lord: a tree, the rain, the ground under my feet?",
+      "Which of my plans do I make as though Allah's might and wisdom had no say in how they turn out?",
+      "When something in His decree makes no sense to me, do I remember that the Mighty is also the Wise?",
+      "Is my glorification only a word on the tongue, or does it also show in how readily I obey what He commands?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আমি সুবহানাল্লাহ বলেছি এই অর্থ মনে রেখে যে আল্লাহ সব ত্রুটির বহু ঊর্ধ্বে? নাকি কথাটা শুধু অবাক হওয়ার একটা আওয়াজ হয়ে গেছে?",
+      "আজকের দিনে কোন জিনিসটা আমাকে মনে করিয়ে দিতে পারে যে চারপাশের সৃষ্টি নিজের রবের তাসবীহ করেই চলেছে? একটা গাছ, বৃষ্টি, নাকি পায়ের নিচের মাটি?",
+      "আমার কোন পরিকল্পনাগুলো এমনভাবে সাজাই, যেন ফলাফলে আল্লাহর ক্ষমতা আর হিকমতের কোনো ভূমিকাই নেই?",
+      "তাঁর ফয়সালার কোনো কিছু যখন আমার বুঝে আসে না, তখন কি মনে রাখি যে যিনি আযীয, তিনিই হাকীম?",
+      "আমার তাসবীহ কি শুধু জিহ্বার একটা শব্দ, নাকি তাঁর আদেশ কত সহজে মেনে নিই, তাতেও তার ছাপ পড়ে?"
+    ],
+    "lessonEn": "Join the glorification that fills the heavens and the earth: declare Allah above every flaw with your tongue, and yield to the Mighty, the Wise, in what you do.",
+    "lessonBn": "আসমান ও যমীন জুড়ে যে তাসবীহ চলছে, তাতে শামিল হোন: মুখে আল্লাহকে সব ত্রুটির ঊর্ধ্বে ঘোষণা করুন, আর কাজে সেই পরাক্রমশালী, প্রজ্ঞাময়ের সামনে নত হোন।"
   }
 };
 

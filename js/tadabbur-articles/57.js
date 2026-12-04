@@ -11,6 +11,150 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "57:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "First of the Five Musabbihat",
+          "bn": "পাঁচ মুসাব্বিহাতের প্রথমটি"
+        },
+        "p": [
+          {
+            "en": "Surat al-Hadid is Madani, al-Qurtubi says, fi qawl al-jami', by the word of all of them, and he counts twenty-nine verses; al-Baghawi gives the same count. Its first verse is nine Arabic words: sabbaha lillahi ma fi as-samawati wa al-ard, wa huwa al-'azizu al-hakim. Whatever is in the heavens and the earth has glorified Allah, and He is the Mighty, the Wise. There is no command in it and no one is addressed. It is a report, and the surah keeps reporting who Allah is until the first command arrives at 57:7.",
+            "bn": "কুরতুবী বলেন, সূরা হাদীদ মাদানী, আর এ ব্যাপারে সবাই একমত। তিনি এর আয়াত গোনেন উনত্রিশটি, বাগাভীর হিসাবও তা-ই। প্রথম আয়াতে আরবি শব্দ মোট নয়টি: সাব্বাহা লিল্লাহি মা ফিস সামাওয়াতি ওয়াল আরদ, ওয়া হুয়াল আযীযুল হাকীম। আসমান ও যমীনে যা কিছু আছে, সবই আল্লাহর তাসবীহ করেছে, আর তিনি পরাক্রমশালী, প্রজ্ঞাময়। এখানে কোনো আদেশ নেই, কাউকে সম্বোধনও করা হয়নি। আয়াতটি শুধু একটা খবর দেয়। আল্লাহ কে, সূরা সে খবরই দিয়ে চলে, প্রথম আদেশ আসে গিয়ে ৫৭:৭ আয়াতে।"
+          },
+          {
+            "en": "The surah also belongs to a group. In al-Qurtubi's text the Musabbihat are named as five surahs: al-Hadid, al-Hashr, as-Saff, al-Jumu'a and at-Taghabun. Ma'arif al-Qur'an lists the same five and, citing Mazhari, looks at their verbs. The first three open with sabbaha, the past form (57:1, 59:1, 61:1); the last two open with yusabbihu, the present form (62:1, 64:1). Mazhari draws a lesson from the split: Allah's purity is to be declared at all times, past, present and future. Al-Hadid stands first of the five in the mushaf, so the series opens on this past-tense verb.",
+            "bn": "সূরাটি একটা দলেরও সদস্য। কুরতুবীর লেখায় মুসাব্বিহাত বলতে পাঁচটি সূরা বোঝানো হয়েছে: হাদীদ, হাশর, সাফ, জুমুআ আর তাগাবুন। মাআরিফুল কুরআনও এই পাঁচটির নাম দেয়, তারপর মাযহারীর বরাতে এদের ক্রিয়াপদের দিকে নজর দেয়। প্রথম তিনটি শুরু হয়েছে অতীত কালের সাব্বাহা দিয়ে (৫৭:১, ৫৯:১, ৬১:১)। শেষ দুটি শুরু হয়েছে বর্তমান কালের ইউসাব্বিহু দিয়ে (৬২:১, ৬৪:১)। মাযহারী এই ভাগ থেকে শিক্ষা টানেন: আল্লাহর পবিত্রতা ঘোষণা করতে হবে সব কালে, অতীতে, বর্তমানে, ভবিষ্যতে। মুসহাফের ক্রমে পাঁচটির মধ্যে হাদীদ সবার আগে, তাই ধারাটা শুরু হয় এই অতীত কালের ক্রিয়া দিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recited Before He Slept",
+          "bn": "ঘুমানোর আগের তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "Abu Dawud (5057) records from al-'Irbad ibn Sariyah (RA): \"The Messenger of Allah (ﷺ) used to recite al-Musabbihat before going to sleep, and say: They contain a verse which is better than a thousand verses.\" Abu Dawud gives no grading with it. At-Tirmidhi (2921) relates it through the same line of narrators, Baqiyya ibn al-Walid from Bahir ibn Sa'd from Khalid ibn Ma'dan from 'Abdullah ibn Abi Bilal from al-'Irbad, and adds his own verdict in his own words: hadha hadithun hasanun gharib, this is a hasan gharib hadith.",
+            "bn": "আবু দাউদ (৫০৫৭) ইরবাদ ইবন সারিয়া (রাঃ) থেকে বর্ণনা করেন: \"রাসূলুল্লাহ ﷺ ঘুমানোর আগে মুসাব্বিহাত পড়তেন আর বলতেন: এগুলোর মধ্যে এমন একটি আয়াত আছে, যা হাজার আয়াতের চেয়ে উত্তম।\" আবু দাউদ এর সঙ্গে কোনো মান উল্লেখ করেননি। তিরমিযীও (২৯২১) একই বর্ণনাকারী-ধারায় এটি এনেছেন: বাকিয়্যা ইবনুল ওয়ালীদ, বাহীর ইবন সা'দ, খালিদ ইবন মা'দান, আবদুল্লাহ ইবন আবী বিলাল, তারপর ইরবাদ। শেষে তিনি নিজের ভাষায় রায় দেন: হাযা হাদীসুন হাসানুন গরীব, এটি একটি হাসান গরীব হাদীস।"
+          },
+          {
+            "en": "Ibn Kathir opens his commentary on the surah with this report, taking it from Imam Ahmad. He notes that Abu Dawud, at-Tirmidhi and an-Nasa'i have it by routes running through Baqiyya, and quotes at-Tirmidhi's hasan gharib. He then adds a second line in an-Nasa'i, through Mu'awiya ibn Salih from Bahir ibn Sa'd, that stops at Khalid ibn Ma'dan, who reports it from the Prophet ﷺ directly, mursal, naming neither 'Abdullah ibn Abi Bilal nor al-'Irbad. The connected version, then, rests on the one chain through Baqiyya.",
+            "bn": "ইবন কাসীর সূরাটির তাফসীর শুরুই করেন এই বর্ণনা দিয়ে, ইমাম আহমাদ থেকে নিয়ে। তিনি জানান, আবু দাউদ, তিরমিযী ও নাসাঈ বাকিয়্যার মাধ্যমে আসা বিভিন্ন সূত্রে এটি এনেছেন, আর তিরমিযীর 'হাসান গরীব' কথাটিও উদ্ধৃত করেন। তারপর নাসাঈর আরেকটি সূত্রের কথা বলেন। সেটি মুআবিয়া ইবন সালিহ হয়ে বাহীর ইবন সা'দ থেকে খালিদ ইবন মা'দান পর্যন্ত গিয়ে থেমে যায়। খালিদ সরাসরি নবী ﷺ থেকে বর্ণনা করেন, মুরসাল হিসেবে, মাঝে আবদুল্লাহ ইবন আবী বিলাল বা ইরবাদের নাম নেই। সংযুক্ত বর্ণনাটি তাই বাকিয়্যার একটি সূত্রের উপরই দাঁড়িয়ে।"
+          },
+          {
+            "en": "Which verse is it that is better than a thousand? The report does not say. Ibn Kathir proposes 57:3, He is the First and the Last, the Manifest and the Hidden, and attaches his own hedge, wallahu a'lam, and Allah knows best; Ma'arif al-Qur'an passes his view on. Two things follow for this verse. The narration concerns five surahs, not 57:1 in particular. And the bedtime supplication that Ibn Kathir relays from Ahmad and Muslim through Abu Hurayra, and Abu Zamil's report from Ibn 'Abbas (RA), belong to 57:3 and are left to it.",
+            "bn": "হাজার আয়াতের চেয়ে উত্তম সেই আয়াতটি কোনটি? বর্ণনায় তা বলা নেই। ইবন কাসীর ৫৭:৩ আয়াতের কথা বলেন: তিনিই প্রথম ও শেষ, প্রকাশ্য ও গোপন। সঙ্গে নিজেই সতর্কতা জুড়ে দেন, ওয়াল্লাহু আ'লাম, আল্লাহই ভালো জানেন। মাআরিফুল কুরআন তাঁর এই মতটি তুলে ধরে। এ আয়াতের জন্য এখান থেকে দুটি কথা বেরিয়ে আসে। বর্ণনাটি পাঁচটি সূরা নিয়ে, বিশেষ করে ৫৭:১ নিয়ে নয়। আর ঘুমের আগের যে দুআ ইবন কাসীর আবু হুরায়রার সূত্রে আহমাদ ও মুসলিম থেকে আনেন, কিংবা ইবন আব্বাস (রাঃ) থেকে আবু যামিলের যে বর্ণনা, সেগুলো ৫৭:৩ আয়াতের বিষয়। সেখানেই সেগুলোর জায়গা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clearing His Name of Evil",
+          "bn": "সব মন্দ থেকে পবিত্র ঘোষণা"
+        },
+        "p": [
+          {
+            "en": "What does sabbaha mean here? Al-Qurtubi gives two verbs: majjada Allaha wa nazzahahu 'an as-su', it extolled Allah and declared Him clear of evil. Al-Muyassar keeps only the second and makes the subject explicit: nazzaha Allaha 'an as-su' kullu ma fi as-samawati wa al-ard min jami' makhluqatihi, everything in the heavens and the earth, of all His creatures, has declared Allah clear of evil. On both glosses tasbih is first a negation. It removes from Allah whatever is unworthy of Him before it adds anything, and the whole of creation is said to be doing it.",
+            "bn": "এখানে সাব্বাহা মানে কী? কুরতুবী দুটি ক্রিয়া দিয়ে বোঝান: মাজ্জাদাল্লাহা ওয়া নাযযাহাহু আনিস সূ', অর্থাৎ আল্লাহর মহিমা গেয়েছে আর তাঁকে সব মন্দ থেকে মুক্ত ঘোষণা করেছে। মুয়াসসার দ্বিতীয়টিই রাখে, আর কর্তাকে স্পষ্ট করে দেয়: আসমান ও যমীনে তাঁর যত সৃষ্টি আছে, সবাই আল্লাহকে মন্দ থেকে পবিত্র ঘোষণা করেছে। দুই ব্যাখ্যাতেই তাসবীহর প্রথম কাজ অস্বীকার করা। কিছু যোগ করার আগে আল্লাহর শানের অযোগ্য সবকিছু তাঁর থেকে সরিয়ে দেওয়া। আর আয়াত বলছে, গোটা সৃষ্টিজগৎ সেটাই করে চলেছে।"
+          },
+          {
+            "en": "At-Tabari explains the same act by its motives. Everything below Him of His creation glorifies Him ta'ziman lahu, in reverence for Him; iqraran bi-rububiyyatihi, acknowledging His lordship; and idh'anan li-ta'atihi, yielding to His obedience. He supports it with 17:44, which says the seven heavens and the earth and whoever is in them glorify Him. Al-Qurtubi also relays Ibn 'Abbas (RA) with a different verb: salla lillah, it prayed to Allah, whatever is in the heavens of the angels He created, and in the earth whatever has a spirit or has none.",
+            "bn": "তাবারী একই কাজকে ব্যাখ্যা করেন তার পেছনের তিনটি ভাব দিয়ে। তাঁর নিচের সব সৃষ্টি তাঁর তাসবীহ করে তা'যীমান লাহু, তাঁর প্রতি সম্মানে; ইকরারান বিরুবূবিয়্যাতিহী, তাঁর রব হওয়াকে স্বীকার করে; আর ইয'আনান লিতা'আতিহী, তাঁর আনুগত্যে নত হয়ে। প্রমাণ হিসেবে তিনি আনেন ১৭:৪৪ আয়াত, যেখানে বলা আছে সাতটি আসমান, যমীন আর এগুলোর মধ্যে যারা আছে, সবাই তাঁর তাসবীহ করে। কুরতুবী ইবন আব্বাস (রাঃ)-এর একটি ব্যাখ্যাও আনেন, ভিন্ন এক ক্রিয়া দিয়ে: সাল্লা লিল্লাহ, আল্লাহর জন্য সালাত আদায় করেছে। আসমানে তাঁর সৃষ্ট ফেরেশতারা, আর যমীনে প্রাণ আছে কিংবা নেই এমন সবকিছু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angels, Animals, Plants, Stones",
+          "bn": "ফেরেশতা, প্রাণী, গাছ, পাথর"
+        },
+        "p": [
+          {
+            "en": "How far does the word ma, whatever, reach? The commentators answer at different widths. Ibn Kathir names min al-hayawanat wa an-nabatat, the animals and the plants, and again cites 17:44. Ibn 'Abbas's wording in al-Qurtubi takes in the angels above and, below, everything with a spirit or without. As-Sa'di is the widest: the animals that speak and the animals that are silent, and others besides, and al-jawamid, the inanimate things, all tusabbihu bi-hamdi rabbiha, glorify with the praise of their Lord, declaring Him above what does not befit His majesty.",
+            "bn": "মা, অর্থাৎ যা কিছু, শব্দটি কতদূর পৌঁছায়? তাফসীরকারেরা এর পরিধি আঁকেন ভিন্ন ভিন্ন মাপে। ইবন কাসীর বলেন প্রাণী আর উদ্ভিদের কথা, এবং আবারও ১৭:৪৪ আয়াত উদ্ধৃত করেন। কুরতুবীর বর্ণিত ইবন আব্বাসের কথায় আছে উপরে ফেরেশতারা, আর নিচে প্রাণ আছে কিংবা নেই এমন সবকিছু। সবচেয়ে প্রশস্ত সা'দীর ব্যাখ্যা। কথা বলে এমন প্রাণী, নীরব প্রাণী, অন্য সব সৃষ্টি, আর জড় বস্তু পর্যন্ত, সবাই নিজের রবের প্রশংসার সঙ্গে তাঁর তাসবীহ করে। তাঁর মহিমার অযোগ্য সবকিছু থেকে তাঁকে পবিত্র ঘোষণা করে।"
+          },
+          {
+            "en": "As-Sa'di then goes beyond the act of glorifying. These creatures are qanitatun li-rabbiha, devoutly obedient to their Lord, and munqadatun li-'izzatihi, led by His might, and the traces of His wisdom have appeared in them. Wa li-hadha qala, he writes, and that is why He said: and He is the Mighty, the Wise. On his reading the two closing names are not an appendix to the verse. The submission of every creature answers to the first name, and the marks of design visible in every creature answer to the second.",
+            "bn": "তাসবীহর কথার পর সা'দী আরও কিছু যোগ করেন। এই সৃষ্টিরা নিজের রবের প্রতি কানিতা, একান্ত অনুগত। তারা মুনকাদা লি-ইযযাতিহী, তাঁর পরাক্রমের সামনে বশীভূত। আর তাদের মধ্যে ফুটে উঠেছে তাঁর হিকমতের চিহ্ন। তিনি লেখেন, ওয়া লিহাযা কালা, এ জন্যই আল্লাহ বলেছেন: আর তিনি আযীয, হাকীম। তাঁর পাঠে শেষের নাম দুটি আয়াতের বাড়তি অংশ নয়। প্রতিটি সৃষ্টির বশ্যতা জবাব দেয় প্রথম নামকে, আর প্রতিটি সৃষ্টির গঠনে যে নিপুণতার ছাপ দেখা যায়, তা জবাব দেয় দ্বিতীয় নামকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Indication, or Actual Speech",
+          "bn": "নিদর্শন, নাকি সত্যিকারের উচ্চারণ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a disagreement about how this glorification happens. Qila, it has been said, it is tasbih ad-dalala, the glorification of indication: things glorify their Maker by pointing to Him, as a made thing points to the one who made it. Az-Zajjaj rejected this. Had it been indication and the visible traces of craftsmanship, he argued, it would be understood; so why did Allah say wa lakin la tafqahuna tasbihahum, but you do not understand their glorification (17:44)? It is rather tasbih maqal, he concluded, a glorification of actual speech.",
+            "bn": "এই তাসবীহ কীভাবে হয়, তা নিয়ে কুরতুবী একটি মতভেদ তুলে ধরেন। কীলা, বলা হয়েছে: এটি তাসবীহুদ দালালা, নিদর্শনের তাসবীহ। বানানো জিনিস যেমন তার কারিগরের দিকে ইঙ্গিত করে, তেমনি সৃষ্টি তার স্রষ্টার দিকে ইঙ্গিত করে তাঁর তাসবীহ করে। যাজ্জাজ এ মত মানেননি। তাঁর যুক্তি, এটা যদি নিদর্শন আর কারিগরির দৃশ্যমান ছাপ হতো, তবে তো মানুষ তা বুঝত। তাহলে আল্লাহ কেন বললেন, ওয়ালাকিন লা তাফকাহূনা তাসবীহাহুম, কিন্তু তোমরা তাদের তাসবীহ বোঝো না (১৭:৪৪)? তাঁর সিদ্ধান্ত, এটি তাসবীহু মাকাল, সত্যিকারের উচ্চারিত তাসবীহ।"
+          },
+          {
+            "en": "Az-Zajjaj added a second proof from the story of Dawud (AS): wa sakhkharna ma'a Dawuda al-jibala yusabbihna, and We subjected the mountains to glorify along with Dawud (21:79). If the mountains' glorification were only indication, he asked, what would be special about Dawud? Every mountain points to its Maker for everyone who looks at it. Al-Qurtubi then gives his own judgment: wa ma dhakarahu huwa as-sahih, what he mentioned is the correct view. He refers the reader back to his fuller treatment of the question in Surat Subhan, at the words there is not a thing but glorifies His praise.",
+            "bn": "দাঊদ (আঃ)-এর কাহিনি থেকে যাজ্জাজ দ্বিতীয় একটি প্রমাণ আনেন: ওয়া সাখখারনা মাআ দাঊদাল জিবালা ইউসাব্বিহনা, আমি পাহাড়গুলোকে দাঊদের সঙ্গে তাসবীহ করতে নিয়োজিত করেছিলাম (২১:৭৯)। তাঁর প্রশ্ন, পাহাড়ের তাসবীহ যদি শুধু নিদর্শনই হয়, তবে এতে দাঊদের বিশেষত্ব কোথায়? যে-ই পাহাড়ের দিকে তাকায়, তার কাছেই তো পাহাড় নিজের স্রষ্টার দিকে ইঙ্গিত করে। এরপর কুরতুবী নিজের রায় দেন: ওয়া মা যাকারাহু হুওয়াস সহীহ, তিনি যা বলেছেন সেটিই সঠিক। প্রশ্নটির বিস্তারিত আলোচনার জন্য তিনি পাঠককে ফিরিয়ে দেন সূরা সুবহানে, 'এমন কিছু নেই যা তাঁর প্রশংসাসহ তাসবীহ করে না' কথাটির কাছে।"
+          },
+          {
+            "en": "The article reports both views and settles neither. The first is relayed without a name; az-Zajjaj holds the second and al-Qurtubi agrees with him. At-Tabari and Ibn Kathir both cite 17:44 on this verse, but in the text read for it neither of them rules between the two. What all of them share is larger than what divides them: nothing in the heavens or the earth stands outside the glorification. The question left open is only how a stone or a tree carries it out, and 17:44 itself says that people do not grasp it.",
+            "bn": "এই লেখা দুটি মতই তুলে ধরছে, কোনোটির পক্ষে রায় দিচ্ছে না। প্রথম মতটি এসেছে কারও নাম ছাড়া। দ্বিতীয়টি যাজ্জাজের, আর কুরতুবী তাঁর সঙ্গে একমত। তাবারী আর ইবন কাসীর দুজনেই এ আয়াতে ১৭:৪৪ উদ্ধৃত করেন, কিন্তু এ আয়াতের জন্য পড়া লেখায় তাঁদের কেউ এই দুই মতের মধ্যে ফয়সালা দেননি। তাঁদের মিলের জায়গাটা মতভেদের চেয়ে বড়: আসমান ও যমীনের কিছুই তাসবীহর বাইরে নেই। খোলা প্রশ্ন শুধু এটুকু, একটা পাথর বা একটা গাছ কীভাবে তা করে। আর ১৭:৪৪ আয়াত নিজেই বলে দিয়েছে, মানুষ তা বোঝে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Readings of al-'Aziz",
+          "bn": "আল-আযীযের তিন পাঠ"
+        },
+        "p": [
+          {
+            "en": "The verse closes on two names, and the commentators gloss the first in three directions. At-Tabari: al-'aziz fi intiqamihi mimman 'asahu, mighty in His retribution on whoever disobeys Him and opposes His command among His creation in the heavens and the earth. Ibn Kathir: alladhi qad khada'a lahu kullu shay', the One to whom everything has submitted. Al-Muyassar: al-'aziz 'ala khalqihi, mighty over His creation. One gloss looks at what befalls those who defy Him, one at the submission of all things, and one at His rank above all that He made.",
+            "bn": "আয়াত শেষ হয় দুটি নামে, আর প্রথম নামটিকে তাফসীরকারেরা তিনটি দিক থেকে ব্যাখ্যা করেন। তাবারীর মতে তিনি আযীয তাঁর প্রতিশোধে, আসমান ও যমীনে তাঁর সৃষ্টির মধ্যে যে তাঁর নাফরমানি করে আর তাঁর আদেশের বিরোধিতা করে, তার বেলায়। ইবন কাসীরের মতে তিনি সেই সত্তা, যাঁর সামনে সবকিছু নত হয়ে গেছে। মুয়াসসারের মতে তিনি নিজের সৃষ্টির উপর পরাক্রমশালী। একটি ব্যাখ্যা তাকায় অবাধ্যদের পরিণতির দিকে, একটি সব জিনিসের বশ্যতার দিকে, আর একটি তাঁর সৃষ্টির ঊর্ধ্বে তাঁর মর্যাদার দিকে।"
+          },
+          {
+            "en": "At-Tabari's wording is worth a second look. He introduces the name with wa lakinnahu, but He: after saying that everything glorifies Him, he turns to those in the heavens and the earth who disobey and oppose His command. On his reading the verse does not claim that no creature ever rebels. It holds two facts together. The whole creation glorifies its Lord, and whoever among it defies Him remains within reach of His might. The universal glorification is no reason to feel safe in disobedience.",
+            "bn": "তাবারীর শব্দচয়নে আরেকবার চোখ রাখা দরকার। তিনি নামটি শুরু করেন ওয়ালাকিন্নাহু, কিন্তু তিনি, এই কথা দিয়ে। সবকিছু তাঁর তাসবীহ করে বলার পরই তিনি ফেরেন আসমান ও যমীনের সেই সৃষ্টির দিকে, যারা নাফরমানি করে আর তাঁর আদেশের বিরোধিতা করে। তাঁর পাঠে আয়াতটি দাবি করে না যে কোনো সৃষ্টি কখনো বিদ্রোহ করে না। আয়াত দুটি সত্য একসঙ্গে ধরে রাখে। গোটা সৃষ্টি নিজের রবের তাসবীহ করে, আর তাদের মধ্যে যে তাঁর বিরুদ্ধে দাঁড়ায়, সে তাঁর পরাক্রমের নাগালের বাইরে নয়। সবার তাসবীহ দেখে নাফরমানিতে নিশ্চিন্ত থাকার কোনো সুযোগ নেই।"
+          },
+          {
+            "en": "Al-hakim draws closer glosses. At-Tabari: wise fi tadbirihi amrahum wa tasrifihi iyyahum fima sha'a wa ahabb, in managing their affairs and turning them as He wills and loves. Al-Muyassar keeps the first half, fi tadbir umurihim, in the management of their affairs. Ibn Kathir widens it to three spheres: fi khalqihi wa amrihi wa shar'ihi, in His creating, His commanding and His law. As-Sa'di speaks of the reach of His wisdom fi khalqihi wa amrihi, in His creation and His command. Read together, the four glosses place every part of how He orders the world under His wisdom.",
+            "bn": "আল-হাকীম নামের ব্যাখ্যাগুলো পরস্পরের কাছাকাছি। তাবারী বলেন, তিনি প্রজ্ঞাময় তাদের বিষয়াদি পরিচালনায়, আর নিজের ইচ্ছা ও পছন্দমতো তাদের ঘুরিয়ে-ফিরিয়ে চালানোয়। মুয়াসসার প্রথম অংশটুকু রাখে: তাদের বিষয়াদি পরিচালনায়। ইবন কাসীর একে তিনটি ক্ষেত্রে ছড়িয়ে দেন: তাঁর সৃষ্টিতে, তাঁর আদেশে আর তাঁর শরীয়তে। সা'দী বলেন তাঁর সৃষ্টি ও আদেশে তাঁর হিকমতের ব্যাপ্তির কথা। চারজনের ব্যাখ্যা পাশাপাশি রাখলে দেখা যায়, দুনিয়াকে তিনি যেভাবে সাজান, তার প্রতিটি অংশই তাঁর হিকমতের অধীন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In Need in Every State",
+          "bn": "সব অবস্থায় তাঁর মুখাপেক্ষী"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di opens by saying that the verse tells of Allah's greatness, His majesty and the breadth of His authority, and he closes by drawing out three things it shows to be universal. The first is 'umum iftiqar al-makhluqat, the need of every creature, above and below, for its Lord fi jami' ahwaliha, in every one of its states. The second is the reach of His might and His mastery over all things. The third is the reach of His wisdom in His creation and His command. The creature that glorifies, on this reading, is also a creature in need.",
+            "bn": "সা'দী শুরু করেন এই কথা দিয়ে যে আয়াতটি আল্লাহর মহত্ত্ব, তাঁর মহিমা আর তাঁর কর্তৃত্বের বিস্তারের খবর দেয়। শেষে তিনি আয়াত থেকে তিনটি জিনিস বের করেন, যা সবকিছুকে ঘিরে আছে। প্রথমত, উপরের ও নিচের প্রতিটি সৃষ্টি তার সব অবস্থায় নিজের রবের মুখাপেক্ষী। দ্বিতীয়ত, তাঁর পরাক্রম আর তাঁর আধিপত্য সব জিনিসের উপর বিস্তৃত। তৃতীয়ত, তাঁর সৃষ্টি ও আদেশ জুড়ে তাঁর হিকমত ছড়িয়ে আছে। এই পাঠে যে সৃষ্টি তাসবীহ করে, সে একই সঙ্গে তাঁর কাছে মুখাপেক্ষীও।"
+          },
+          {
+            "en": "The verses that follow build on this ground, and each belongs to its own place. 57:2 says His is the dominion of the heavens and the earth, that He gives life and causes death, and that He has power over everything. 57:3 names Him the First and the Last, the Manifest and the Hidden. 57:4 turns to the creation of the heavens and the earth and to His being with you wherever you are, and has its own article, as does 57:7, the surah's first command. Here the surah lays the foundation: everything glorifies Him, and He is the Mighty, the Wise.",
+            "bn": "পরের আয়াতগুলো এই ভিতের উপরই গড়ে ওঠে, আর প্রতিটির আলোচনা তার নিজের জায়গায়। ৫৭:২ আয়াত বলে, আসমান ও যমীনের রাজত্ব তাঁরই, তিনি জীবন দেন ও মৃত্যু দেন, আর সবকিছুর উপর তিনি ক্ষমতাবান। ৫৭:৩ আয়াত তাঁকে বলে প্রথম ও শেষ, প্রকাশ্য ও গোপন। ৫৭:৪ আয়াত আসমান ও যমীন সৃষ্টির কথা বলে, আর বলে তোমরা যেখানেই থাকো তিনি তোমাদের সঙ্গে আছেন। সে আয়াতের আলাদা লেখা আছে, সূরার প্রথম আদেশ ৫৭:৭ আয়াতেরও। এখানে সূরা কেবল ভিতটা গাঁথে: সবকিছু তাঁর তাসবীহ করে, আর তিনি পরাক্রমশালী, প্রজ্ঞাময়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ending the Day in Glorification",
+          "bn": "তাসবীহ দিয়ে দিনের সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "Mazhari's remark in Ma'arif turns the two verb forms into a practice: glorify at all times. Al-Hadid's sabbaha tells you that the glorification was already under way before you arrived. You are not starting it; you are being invited to join it. And the report of al-'Irbad (RA), which at-Tirmidhi calls hasan gharib, places the Musabbihat at the close of the Prophet's day ﷺ, recited before he slept. Whoever takes up that habit ends the day in the company this verse describes.",
+            "bn": "মাআরিফুল কুরআনে মাযহারীর মন্তব্য দুই কালের ক্রিয়াকে একটা অভ্যাসে পরিণত করে: সব সময় তাসবীহ করুন। হাদীদের সাব্বাহা জানিয়ে দেয়, আপনি আসার আগেই তাসবীহ চলছিল। আপনি তা শুরু করছেন না, আপনাকে তাতে শামিল হতে ডাকা হচ্ছে। আর ইরবাদ (রাঃ)-এর বর্ণনা, যাকে তিরমিযী হাসান গরীব বলেছেন, মুসাব্বিহাতকে রাখে নবী ﷺ-এর দিনের শেষে, ঘুমের আগের তিলাওয়াতে। যে এই অভ্যাস গড়ে তোলে, সে দিন শেষ করে সেই সঙ্গীদের মাঝে, যাদের কথা এ আয়াত বলছে।"
+          },
+          {
+            "en": "At-Tabari's three words also give the tongue a measure. In his gloss the creation's tasbih is reverence, acknowledgment of lordship and yielding to obedience. A subhan Allah that carries the first two but not the third falls short of what the stones and the trees are doing. The verse does not ask for a new sound. It asks that the one who says the word be, like everything else in the heavens and the earth, submitted to the Mighty and at peace with the ordering of the Wise.",
+            "bn": "তাবারীর তিনটি শব্দ জিহ্বার জন্যও একটা মাপকাঠি দেয়। তাঁর ব্যাখ্যায় সৃষ্টির তাসবীহ মানে সম্মান, রব হিসেবে স্বীকৃতি আর আনুগত্যে নত হওয়া। যে সুবহানাল্লাহর মধ্যে প্রথম দুটি আছে কিন্তু তৃতীয়টি নেই, তা পাথর আর গাছের তাসবীহর চেয়েও পিছিয়ে থাকে। আয়াত নতুন কোনো আওয়াজ চায় না। চায়, যে কথাটা মুখে বলে, সে নিজেও আসমান ও যমীনের বাকি সবকিছুর মতো পরাক্রমশালীর সামনে নত হোক, আর প্রজ্ঞাময়ের সাজানো ব্যবস্থায় মন থেকে সন্তুষ্ট থাকুক।"
+          }
+        ]
+      }
+    ]
+  },
   "57:4": {
     "sections": [
       {
