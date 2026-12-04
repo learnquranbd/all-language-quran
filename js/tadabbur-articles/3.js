@@ -9083,6 +9083,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:155": {
+    "sections": [
+      {
+        "h": {
+          "en": "Back to Those Who Turned",
+          "bn": "যাঁরা পিঠ ফিরিয়েছিলেন"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina tawallaw minkum yawma iltaqa al-jam'an: indeed, those of you who turned back on the day the two hosts met. The passage now returns to the rout itself. At-Tabari explains tawallaw as the form tafa''alu, from the expression wallā fulanun zahrahu, so-and-so turned his back. Al-Baghawi glosses it more bluntly as they were routed, and both say the two hosts were the Muslims and the idolaters meeting at Uhud.",
+            "bn": "ইন্নাল্লাযীনা তাওয়াল্লাও মিনকুম ইয়াওমাল তাকাল জামআন: তোমাদের মধ্যে যারা দুই দলের মুখোমুখি হওয়ার দিন পিঠ ফিরিয়েছিল। আলোচনা এবার ফিরে আসে পরাজয়ের মুহূর্তে। তাবারী বলেন, তাওয়াল্লাও শব্দটি তাফাআলূ রূপের, এসেছে আরবদের এই কথা থেকে: ওয়াল্লা ফুলানুন যাহরাহু, অমুক পিঠ ফিরিয়ে দিল। বাগাভী আরও সোজা ভাষায় বলেন: তারা পরাজিত হয়ে সরে গিয়েছিল। দুজনেই বলেন, দুই দল মানে উহুদে মুখোমুখি হওয়া মুসলিম বাহিনী ও মুশরিক বাহিনী।"
+          },
+          {
+            "en": "The Muyassar names the addressees: those of you, O Companions of Muhammad ﷺ, who fled from the fighting on the day the believers and the idolaters met at Uhud. Al-Qurtubi notes that the clause innama istazallahum al-shaytan is the predicate of the opening inna alladhina: the verse begins with the people who turned and goes straight on to who made them slip. Then it pronounces a pardon and closes on two names of Allah. The act is named, the cause is named, and the last word is mercy.",
+            "bn": "মুয়াসসার স্পষ্ট করে বলে কাদের সম্বোধন করা হচ্ছে: হে মুহাম্মাদ ﷺ-এর সাহাবিগণ, তোমাদের মধ্যে যারা উহুদের দিন, মুমিন ও মুশরিকরা যেদিন মুখোমুখি হয়েছিল, লড়াই ছেড়ে পালিয়েছিল। কুরতুবী বলেন, ইন্নামাসতাযাল্লাহুমুশ শাইতান অংশটি শুরুর ইন্নাল্লাযীনা-র বিধেয়। অর্থাৎ আয়াত শুরু হয় যাঁরা ফিরে গিয়েছিলেন তাঁদের দিয়ে, আর সঙ্গে সঙ্গেই বলে দেয় কে তাঁদের পা পিছলে দিয়েছিল। তারপর আসে ক্ষমার ঘোষণা, শেষে আল্লাহর দুটি নাম। কাজটার নাম আছে, কারণটার নাম আছে, আর শেষ কথা রহমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everyone, Some, or Named Men",
+          "bn": "সবাই, কিছু লোক, নাকি নির্দিষ্ট কয়েকজন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives three answers to whom the verse meant. The first: everyone who turned his back on the idolaters at Uhud. Qatada says some Companions turned that day from the fighting and from the Prophet ﷺ, that it came from Satan and his frightening, and that Allah revealed He had passed over it and pardoned them; ar-Rabi' says the same. At-Tabari also relays a report through Kulayb in which 'Umar (RA), reading Al 'Imran in a Friday sermon, spoke at this verse of his own retreat up the mountain.",
+            "bn": "আয়াতটি কাদের কথা বলছে, এ প্রশ্নে তাবারী তিনটি উত্তর দেন। প্রথমটি: উহুদে যে-ই মুশরিকদের দিকে পিঠ ফিরিয়েছিল, সবাই। কাতাদা বলেন, সেদিন কিছু সাহাবি লড়াই থেকে এবং আল্লাহর নবী ﷺ-এর কাছ থেকে সরে গিয়েছিলেন। এটা ছিল শয়তানের কাজ আর তার ভয় দেখানোর ফল, পরে আল্লাহ নাযিল করলেন যে তিনি তা মাফ করে দিয়েছেন। রাবী'-ও একই কথা বলেন। তাবারী কুলাইবের সূত্রে আরেকটি বর্ণনাও আনেন: উমার (রাঃ) জুমার খুতবায় আলে ইমরান পড়তে পড়তে এ আয়াতে পৌঁছে পাহাড়ে উঠে যাওয়ার নিজের অভিজ্ঞতার কথা বলেছিলেন।"
+          },
+          {
+            "en": "The second answer narrows the verse. As-Suddi says that when the Muslims gave way, the Companions scattered from the Messenger ﷺ: some entered Madinah, and some went up the mountain to the rock and stood on it, and Allah spoke here of those who were routed and entered Madinah. The third answer names men. From 'Ikrima, it came down about Rafi' ibn al-Mu'alla and others of the Ansar, Abu Hudhayfah ibn 'Utbah, and another man.",
+            "bn": "দ্বিতীয় উত্তর আয়াতের পরিধি ছোট করে আনে। সুদ্দী বলেন, মুসলিমরা যখন হটে গেলেন, সাহাবিরা রাসূল ﷺ-এর চারপাশ থেকে ছড়িয়ে পড়লেন। কেউ ঢুকে গেলেন মদীনায়, কেউ পাহাড়ে উঠে বড় পাথরটার উপর গিয়ে দাঁড়ালেন। আল্লাহ এখানে তাঁদের কথাই বলেছেন, যাঁরা হটে গিয়ে মদীনায় ঢুকেছিলেন। তৃতীয় উত্তরে আছে নির্দিষ্ট নাম। ইকরিমা বলেন, আয়াতটি নাযিল হয়েছিল রাফি' ইবনুল মুআল্লা ও আরও কয়েকজন আনসারি, আবু হুযায়ফা ইবন উতবা এবং আরেকজন সম্পর্কে।"
+          },
+          {
+            "en": "From Ibn Ishaq, at-Tabari names 'Uthman ibn 'Affan (RA) with two men of the Ansar, 'Uqbah ibn 'Uthman and Sa'd ibn 'Uthman, who went as far as al-Jal'ab, a mountain near Madinah, stayed three days, and then returned to the Messenger ﷺ. Ibn Zayd's comment is the most candid: I do not know whether that pardon is for that band or for all of the Muslims. At-Tabari leaves the views side by side, and so does this article. Whichever group the verse meant, the same sentence that names them also pardons them.",
+            "bn": "ইবন ইসহাকের সূত্রে তাবারী নাম দেন উসমান ইবন আফফান (রাঃ) এবং দুজন আনসারির, উকবা ইবন উসমান ও সা'দ ইবন উসমান। তাঁরা মদীনার কাছের জালআব পাহাড় পর্যন্ত চলে গিয়েছিলেন, সেখানে তিনটি দিন কাটিয়ে তারপর রাসূল ﷺ-এর কাছে ফিরে আসেন। সবচেয়ে খোলামেলা কথাটি ইবন যায়দের: আমি জানি না, এ ক্ষমা কি শুধু সেই দলের জন্য, নাকি সব মুসলিমের জন্য। তাবারী মতগুলো পাশাপাশি রেখে দেন, এ লেখাও তা-ই করছে। আয়াত যে দলকেই বোঝাক, যে বাক্য তাঁদের কথা বলে, সেই বাক্যই তাঁদের ক্ষমার ঘোষণা দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Satan Sought Their Slip",
+          "bn": "শয়তান চেয়েছিল তাঁদের পদস্খলন"
+        },
+        "p": [
+          {
+            "en": "Istazallahum comes from zallah, a slip. At-Tabari and al-Qurtubi both call it the form istaf'ala from zallah, and both define zallah as khati'ah, a wrong. At-Tabari's paraphrase is plain: it was Satan who called them to the slip. Al-Baghawi lists three readings, and al-Qurtubi gives the same three. It means he sought their slip, as one says ista'jaltu someone when one sought his haste. Or it means he carried them into the slip. Or azalla and istazalla mean one and the same thing.",
+            "bn": "ইসতাযাল্লাহুম শব্দের মূলে আছে যাল্লাহ, অর্থাৎ পা পিছলে যাওয়া। তাবারী ও কুরতুবী দুজনেই বলেন, এটি যাল্লাহ থেকে ইসতিফআল রূপ, আর যাল্লাহ মানে খাতীআহ, অর্থাৎ ভুল বা অন্যায়। তাবারীর ব্যাখ্যা সাদামাটা: শয়তানই তাঁদের পদস্খলনের দিকে ডেকেছিল। বাগাভী তিনটি অর্থ দেন, কুরতুবীও সেই তিনটিই আনেন। এক, সে তাঁদের পদস্খলন চেয়েছিল, যেমন কারও তাড়াহুড়া চাইলে আরবরা বলে ইসতা'জালতু। দুই, সে তাঁদের পদস্খলনে টেনে নিয়েছিল। তিন, আযাল্লা আর ইসতাযাল্লা একই অর্থের দুটি শব্দ।"
+          },
+          {
+            "en": "The first two readings differ. On the first, the word describes an attempt: Satan reached for a fall he wanted. On the second, it describes his success. As-Sa'di calls what drove them to flee the tasawil of Satan, his way of dressing a deed up as attractive, and al-Qurtubi reports al-Kalbi's view that Satan made their deeds look fair to them. On every reading the push comes from outside, while the verse locates the opening inside them, in some of what they had earned.",
+            "bn": "প্রথম দুটি অর্থে পার্থক্য আছে। প্রথম অর্থে শব্দটি চেষ্টার কথা বলে: শয়তান এমন এক পতন চাইছিল, যা সে ঘটাতে চায়। দ্বিতীয় অর্থে বলে তার সফল হওয়ার কথা। সা'দী বলেন, তাঁদের পালানোর পেছনে ছিল শয়তানের তাসবীল, অর্থাৎ কোনো কাজকে লোভনীয় করে সাজিয়ে দেখানো। কুরতুবী কালবীর মতও আনেন: শয়তান তাঁদের কাজগুলো তাঁদের চোখে সুন্দর করে দেখিয়েছিল। যে অর্থই ধরা হোক, ধাক্কাটা আসে বাইরে থেকে। কিন্তু ফাঁকটা আয়াত দেখায় তাঁদের ভেতরে, তাঁদের নিজেদের অর্জনের কিছু অংশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Of What They Had Earned",
+          "bn": "নিজেদের কামাইয়ের কিছু অংশ"
+        },
+        "p": [
+          {
+            "en": "Bi-ba'di ma kasabu: because of some of what they had earned. At-Tabari reads it as some of the sins they had committed, and the Muyassar agrees: Satan brought them into this sin through some of the sins they had done. Ibn Kathir says some of their earlier sins; al-Baghawi says by the ill omen of their sins. Which sins, though, and how did they work? Here the commentators part ways, and al-Qurtubi sets the views out most fully.",
+            "bn": "বিবা'দি মা কাসাবূ: তাঁদের অর্জনের কিছু অংশের কারণে। তাবারীর মতে এর অর্থ, তাঁদের করা কিছু গুনাহ। মুয়াসসারও তা-ই বলে: তাঁদের আগের কিছু গুনাহের সুযোগ নিয়েই শয়তান তাঁদের এ গুনাহে ফেলেছিল। ইবন কাসীর বলেন, তাঁদের আগের কিছু গুনাহ। বাগাভী বলেন, গুনাহের অশুভ পরিণতির কারণে। কিন্তু কোন গুনাহ? আর তা কাজ করল কীভাবে? এখানে তাফসীরকারদের পথ আলাদা হয়ে যায়। মতগুলো সবচেয়ে বিস্তারিতভাবে সাজিয়েছেন কুরতুবী।"
+          },
+          {
+            "en": "His first reading: Satan sought their slip by reminding them of wrongs they had done before, so they disliked standing firm lest they be killed in that state. On this reading they disliked fighting before their repentance was made sincere, and that is why they turned. Ma'arif al-Qur'an reports the same idea from az-Zajjaj, through Ruh al-Ma'ani: Satan made them recall sins with which they hesitated to come before their Lord, so they drew back, hoping to fight later, once they had set themselves right, and meet Allah as martyrs.",
+            "bn": "তাঁর প্রথম ব্যাখ্যা: শয়তান তাঁদের আগের ভুলগুলো মনে করিয়ে দিয়ে পদস্খলন ঘটাতে চেয়েছিল। ফলে সেই অবস্থায় নিহত হওয়ার ভয়ে তাঁরা দৃঢ় থাকতে চাননি। এ ব্যাখ্যায় তওবা খাঁটি হওয়ার আগে লড়াইয়ে নামাকে তাঁরা অপছন্দ করেছিলেন, আর সে কারণেই ফিরে গিয়েছিলেন। মাআরিফুল কুরআন রুহুল মাআনীর সূত্রে যাজ্জাজ থেকে একই কথা আনে। শয়তান তাঁদের এমন কিছু গুনাহের কথা মনে করিয়ে দিয়েছিল, যা নিয়ে রবের সামনে হাজির হতে তাঁরা দ্বিধা করছিলেন। তাই তাঁরা সরে এসেছিলেন এই আশায় যে নিজেদের শুধরে নিয়ে পরে লড়বেন, আর শহীদ হয়ে আল্লাহর সঙ্গে সাক্ষাৎ করবেন।"
+          },
+          {
+            "en": "His second reading: what they earned was their disobedience to the Prophet ﷺ in leaving the post and leaning toward the spoils. Al-Baghawi gives this too, introduced with some said. A third view, which both report from al-Hasan, finds the earning in that moment itself: their accepting from Satan what he whispered to them, to which al-Baghawi's wording adds, of retreat. The archers' story is told at 3:152; here it is enough that one reading looks back to before the battle and another looks at the field itself.",
+            "bn": "তাঁর দ্বিতীয় ব্যাখ্যা: তাঁদের অর্জন মানে নিজেদের অবস্থান ছেড়ে গনিমতের দিকে ঝুঁকে পড়ে নবী ﷺ-এর আদেশ অমান্য করা। বাগাভীও 'কেউ কেউ বলেছেন' বলে এ মত আনেন। তৃতীয় একটি মত দুজনেই হাসান থেকে বর্ণনা করেন, যেখানে অর্জনটা ঘটেছিল সেই মুহূর্তেই: শয়তান যে কুমন্ত্রণা দিয়েছিল, তা মেনে নেওয়া। বাগাভীর ভাষায় এর সঙ্গে যুক্ত আছে: পিছু হটার কুমন্ত্রণা। তীরন্দাজদের কাহিনি ৩:১৫২ আয়াতের আলোচনায় এসেছে। এখানে এটুকুই যথেষ্ট যে একটি ব্যাখ্যা তাকায় যুদ্ধের আগের দিকে, আরেকটি তাকায় খোদ রণক্ষেত্রে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mount and an Entrance",
+          "bn": "শয়তানের বাহন ও প্রবেশপথ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, having read the phrase as their earlier sins, cites a saying of some of the salaf: among the reward of a good deed is a good deed after it, and among the penalty of a bad deed is a bad deed after it. Ma'arif al-Qur'an builds on the same saying. Deeds, it says, have a kind of pull of their own. One good deed makes the next one easier and leaves the heart wanting more, while a sin clears the road for the sin that follows it.",
+            "bn": "ইবন কাসীর বাক্যাংশটির অর্থ তাঁদের আগের গুনাহ বলে ধরার পর পূর্বসূরিদের কারও কারও একটি উক্তি আনেন: নেক কাজের প্রতিদানের মধ্যে আছে তার পরের নেক কাজ, আর মন্দ কাজের শাস্তির মধ্যে আছে তার পরের মন্দ কাজ। মাআরিফুল কুরআন এই উক্তির উপর ভর করেই কথা বাড়ায়। তার মতে আমলের নিজস্ব একটা টান আছে। একটা নেক আমল পরেরটাকে সহজ করে দেয়, মনে আরও নেকির আগ্রহ জাগায়। আর একটা গুনাহ পরের গুনাহের রাস্তা পরিষ্কার করে রাখে।"
+          },
+          {
+            "en": "As-Sa'di puts it in terms of access. They themselves let Satan in and gave him power over them through the sins they had committed, because sins are his mount and his entrance. Had they held fast to obedience to their Lord, he would have had no authority over them, and he cites 15:42: as for My servants, you have no authority over them. A fall rarely arrives from nowhere; more often it walks in through a door that was left open earlier.",
+            "bn": "সা'দী বিষয়টা দেখেন প্রবেশাধিকারের দিক থেকে। তাঁরা নিজেরাই শয়তানকে ভেতরে ঢুকতে দিয়েছিলেন, নিজেদের করা গুনাহ দিয়ে তাকে ক্ষমতা দিয়েছিলেন। কারণ গুনাহই শয়তানের বাহন, গুনাহই তার ঢোকার পথ। রবের আনুগত্য আঁকড়ে থাকলে তাঁদের উপর তার কোনো ক্ষমতা থাকত না। এখানে তিনি ১৫:৪২ আয়াত উদ্ধৃত করেন: আমার বান্দাদের উপর তোমার কোনো ক্ষমতা নেই। পতন হঠাৎ শূন্য থেকে খুব কমই আসে। বেশির ভাগ সময় আসে আগে থেকে খুলে রাখা কোনো দরজা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Was Every Retreat a Sin?",
+          "bn": "সব পিছু হটাই কি গুনাহ?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also records that some said the retreat was not a sin, since they meant to shelter in Madinah so the enemy would lose hope of them, once they had heard that the Prophet ﷺ was killed. It may also be said, he adds, that in the terror they did not hear the Prophet ﷺ calling them, and that the enemy outnumbered them more than twofold, 700 against 3,000, at which point withdrawal is allowed. But withdrawing away from the Prophet ﷺ himself, he says, is an error that is not allowed.",
+            "bn": "কুরতুবী আরও জানান, কেউ কেউ বলেছেন, পিছু হটা গুনাহ ছিল না। নবী ﷺ নিহত হয়েছেন শুনে তাঁরা মদীনায় আশ্রয় নিতে চেয়েছিলেন, যাতে শত্রু তাঁদের ব্যাপারে আশা ছেড়ে দেয়। তিনি যোগ করেন, এ-ও বলা যায় যে ভয়ংকর সেই অবস্থায় তাঁরা নবী ﷺ-এর ডাক শুনতে পাননি। আবার শত্রু ছিল তাঁদের দ্বিগুণেরও বেশি, ৭০০ জনের বিপরীতে ৩,০০০ জন, আর এ অবস্থায় সরে আসা জায়েয। তবে তাঁর কথায়, খোদ নবী ﷺ-কে ছেড়ে সরে যাওয়া এমন ভুল, যা জায়েয নয়।"
+          },
+          {
+            "en": "Perhaps, he suggests, they imagined the Prophet ﷺ too had moved to the mountain. In sum, if the matter is taken as a real sin, Allah has pardoned it; if it is taken as a permitted retreat, the verse concerns those who went too far in it and passed the permitted measure. Ma'arif al-Qur'an calls the mistakes of some Companions at Uhud intrinsically serious, then points to what Allah did for them despite this: calm through drowsiness, the word that their suffering was a test and not a punishment, and a plainly stated pardon.",
+            "bn": "তিনি এ সম্ভাবনাও দেখান যে হয়তো তাঁরা ভেবেছিলেন নবী ﷺ-ও পাহাড়ের দিকে সরে গেছেন। শেষে তিনি দুটি সম্ভাবনাই খোলা রেখে বলেন: বিষয়টিকে প্রকৃত গুনাহ ধরলে, আল্লাহ তা ক্ষমা করে দিয়েছেন। আর বৈধ পিছু হটা ধরলে, আয়াতটি তাঁদের সম্পর্কে, যাঁরা হটতে গিয়ে অনুমোদিত সীমা ছাড়িয়ে অনেক দূর চলে গিয়েছিলেন। মাআরিফুল কুরআন উহুদে কিছু সাহাবির ভুলকে নিজের দিক থেকে গুরুতর বলে। তারপর দেখায়, এর পরও আল্লাহ তাঁদের সঙ্গে কী আচরণ করলেন: তন্দ্রা দিয়ে প্রশান্তি দিলেন, জানিয়ে দিলেন তাঁদের কষ্ট শাস্তি নয় বরং পরীক্ষা, আর স্পষ্ট ভাষায় ক্ষমা ঘোষণা করলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiving, and Never in Haste",
+          "bn": "ক্ষমাশীল, শাস্তিতে তাড়াহুড়া নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad 'afa Allahu 'anhum: and Allah has certainly pardoned them. At-Tabari explains it as Allah passing over the punishment of their sins and overlooking it for them; Ibn Jurayj, in a report he gives, says simply: in that He did not punish them. Ibn Kathir names what was pardoned: their flight. As-Sa'di: Allah pardoned them after they had done what called for being taken to account, and had He taken them to account, He would have uprooted them.",
+            "bn": "ওয়ালাকাদ আফাল্লাহু আনহুম: আর আল্লাহ অবশ্যই তাঁদের ক্ষমা করেছেন। তাবারীর ব্যাখ্যায়, আল্লাহ তাঁদের গুনাহের শাস্তি দেওয়া থেকে বিরত থেকেছেন, তাঁদের জন্য তা উপেক্ষা করেছেন। তাঁর আনা এক বর্ণনায় ইবন জুরাইজ ছোট্ট করে বলেন: অর্থাৎ তিনি তাঁদের শাস্তি দেননি। ইবন কাসীর বলে দেন কোন জিনিসটা ক্ষমা করা হয়েছে: তাঁদের পালিয়ে যাওয়া। সা'দী বলেন, তাঁরা এমন কাজ করেছিলেন, যার জন্য পাকড়াও হওয়া ছিল প্রাপ্য, তবু আল্লাহ ক্ষমা করেছেন। তিনি পাকড়াও করলে তাঁদের সমূলে শেষ করে দিতেন।"
+          },
+          {
+            "en": "On the two closing names, at-Tabari says Ghafur covers over the sins of those who believe in Him and follow His Messenger by pardoning their punishment, and Halim is patient and does not hurry vengeance on whoever disobeys Him. The Muyassar: forgiving to sinners who repent, forbearing in not hastening punishment. As-Sa'di says how the forgiving works: by granting the servant repentance and the asking of forgiveness, and through misfortunes that expiate. And when the servant repents, Allah accepts him and makes him as though no sin had ever come from him.",
+            "bn": "শেষের দুটি নাম নিয়ে তাবারী বলেন, গাফূর তিনি, যিনি তাঁর প্রতি ঈমান আনা ও তাঁর রাসূলের অনুসারীদের গুনাহ ঢেকে দেন, শাস্তি মাফ করে দিয়ে। আর হালীম তিনি, যাঁর আছে ধৈর্য, যিনি অবাধ্যের উপর প্রতিশোধ নিতে তাড়াহুড়া করেন না। মুয়াসসার বলে: তওবাকারী গুনাহগারদের প্রতি ক্ষমাশীল, আর শাস্তি দ্রুত না দেওয়ায় সহনশীল। ক্ষমা কীভাবে কাজ করে, সা'দী তা বলেন: বান্দাকে তওবা ও ইস্তিগফারের তাওফীক দিয়ে, আর গুনাহ মোচনকারী বিপদ-আপদের মাধ্যমে। বান্দা তওবা করলে আল্লাহ তা কবুল করেন, তাকে এমন করে দেন যেন তার থেকে কোনো গুনাহই হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked Beside the Sacred House",
+          "bn": "কাবার পাশে এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds that the same meaning is soundly reported from Ibn 'Umar (RA). In Sahih al-Bukhari (4066), 'Uthman bin Mauhab tells of a man who came for Hajj, found the old man in a gathering to be Ibn 'Umar, and asked him by the sanctity of the House: 'Do you know that 'Uthman bin 'Affan fled on the day of Uhud?' Ibn 'Umar said, 'Yes.' After two more questions the man said Allahu akbar, and Ibn 'Umar answered: 'As for the flight (of 'Uthman) on the day of Uhud, I testify that Allah forgave him.'",
+            "bn": "কুরতুবী যোগ করেন, একই কথা ইবন উমার (রাঃ) থেকেও সহীহভাবে বর্ণিত। সহীহ বুখারীতে (৪০৬৬) উসমান ইবন মাওহাব জানান, এক ব্যক্তি হজ করতে এসে একটি মজলিস দেখলেন। জানলেন, তাঁদের প্রবীণ মানুষটি ইবন উমার। কাবার মর্যাদার দোহাই দিয়ে তিনি জিজ্ঞেস করলেন: 'আপনি কি জানেন, উসমান ইবন আফফান উহুদের দিন পালিয়ে গিয়েছিলেন?' ইবন উমার বললেন, 'হ্যাঁ।' আরও দুটি প্রশ্নের পর লোকটি আল্লাহু আকবার বলে উঠল। ইবন উমার জবাব দিলেন: 'উহুদের দিন তাঁর পালানোর ব্যাপারে আমি সাক্ষ্য দিচ্ছি, আল্লাহ তাঁকে ক্ষমা করে দিয়েছেন।'"
+          },
+          {
+            "en": "He went on to explain the other two: 'Uthman's absence from Badr, when he was nursing the Prophet's ﷺ ailing daughter, and from the Pledge of Ridwan, when he was in Makkah on the Prophet's ﷺ errand. For the first charge Ibn 'Umar offered no excuse at all; the pardon was enough. Ibn Kathir also relays from Imam Ahmad a report in which 'Uthman (RA) answers a similar reproach with this verse, and al-Qurtubi gives a version from Abu al-Layth as-Samarqandi. Neither carries a grading in the text, so they are noted here, not quoted.",
+            "bn": "এরপর তিনি বাকি দুটি বিষয়ও ব্যাখ্যা করলেন। বদরে উসমান অনুপস্থিত ছিলেন, কারণ তিনি নবী ﷺ-এর অসুস্থ কন্যার সেবা করছিলেন। আর বাইআতে রিদওয়ানের সময় তিনি নবী ﷺ-এর কাজে মক্কায় ছিলেন। প্রথম অভিযোগের জবাবে ইবন উমার কোনো অজুহাত দেখাননি, আল্লাহর ক্ষমাই যথেষ্ট ছিল। ইবন কাসীর ইমাম আহমাদ থেকে আরেকটি বর্ণনাও আনেন, যেখানে উসমান (রাঃ) একই ধরনের খোঁটার জবাব দেন এ আয়াত দিয়ে। কুরতুবী আনেন আবুল লাইস সামারকান্দীর সূত্রে আরেকটি রূপ। লেখায় কোনোটির মান উল্লেখ নেই, তাই এখানে শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Account Already Settled",
+          "bn": "যে হিসাব আগেই মিটে গেছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes with a comparison. The counterpart of this verse, he says, is Allah's turning in mercy to Adam (AS), and he recalls, without a reference, the report of Adam's exchange with Musa (AS) over it. His conclusion is his own: so it is with whoever Allah has pardoned, and this holds only because Allah Himself has told of it, and His telling is true. Other repentant sinners, he adds, hope for His mercy and fear His punishment, uneasy, since they cannot know whether their repentance was accepted.",
+            "bn": "কুরতুবী শেষ করেন একটি তুলনা দিয়ে। তাঁর মতে এ আয়াতের সমতুল্য হলো আদম (আঃ)-এর তওবা আল্লাহর কবুল করা। এ প্রসঙ্গে তিনি মূসা (আঃ)-এর সঙ্গে আদম (আঃ)-এর কথোপকথনের বর্ণনাটি স্মরণ করান, কোনো সূত্র উল্লেখ না করে। তাঁর নিজের সিদ্ধান্ত হলো: আল্লাহ যাকে ক্ষমা করেছেন, তার বেলায়ও একই কথা। আর তা খাটে কেবল এজন্য যে আল্লাহ নিজে তা জানিয়েছেন, আর তাঁর জানানো সত্য। তিনি যোগ করেন, অন্য তওবাকারী গুনাহগাররা তাঁর রহমতের আশা করে, শাস্তির ভয় করে। তওবা কবুল হলো কি না, তা জানার উপায় তাদের নেই, তাই দুশ্চিন্তা থেকেই যায়।"
+          },
+          {
+            "en": "Two lessons follow, pointing in opposite directions. About those men, the verse leaves nothing to add: the act is named, the cause is named, and the pardon is Allah's, so no one has standing to reopen it, then or now. About ourselves, no verse has announced that our slips are pardoned; we live where al-Qurtubi places the other penitents, between hope and fear. So the sensible course is to shut the doors as-Sa'di speaks of, by repentance today, before an hour comes that needs firm feet.",
+            "bn": "এ থেকে দুটি শিক্ষা আসে, দুটি দুই দিকে। সেই মানুষদের ব্যাপারে আয়াত আর কিছু যোগ করার জায়গা রাখেনি। কাজটা বলা হয়েছে, কারণটাও বলা হয়েছে, আর ক্ষমা এসেছে আল্লাহর কাছ থেকে। তাই সে হিসাব আবার খোলার অধিকার কারও নেই, তখনও ছিল না, এখনও নেই। আর আমাদের নিজেদের ব্যাপারে? আমাদের পদস্খলন ক্ষমা হয়েছে, এমন কোনো ঘোষণা কোনো আয়াতে আসেনি। কুরতুবী অন্য তওবাকারীদের যেখানে রেখেছেন, আশা আর ভয়ের মাঝখানে, আমরা সেখানেই আছি। তাই বুদ্ধিমানের কাজ হলো সা'দী যে দরজাগুলোর কথা বলেছেন, আজই তওবা করে সেগুলো বন্ধ করা, দৃঢ় পায়ে দাঁড়ানোর মুহূর্ত আসার আগেই।"
+          }
+        ]
+      }
+    ]
+  },
   "3:157": {
     "sections": [
       {

@@ -42143,6 +42143,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold your faith as your most precious possession: whoever trades it away harms only himself, and Allah's religion never depended on him.",
     "lessonBn": "ঈমানকে নিজের সবচেয়ে দামি সম্পদ হিসেবে আগলে রাখুন। যে তা বেচে দেয়, সে কেবল নিজেরই ক্ষতি করে, আর আল্লাহর দ্বীন কখনো তার উপর নির্ভর করেনি।"
+  },
+  "3:155": {
+    "reflectionEn": "On the worst afternoon of Uhud, some believers turned their backs and left the field. The verse does not hide it. It names who was behind the slip, Satan, and how he found a foothold: through some of what they had already earned. A fault left standing becomes a doorway for the next one. Then, before the reader can settle into judging, the verdict arrives: Allah has already pardoned them, for He is Forgiving and Forbearing. For those men the matter is closed, and it is not mine to reopen. What stays open is my own record. Which old fault, never repented of, is waiting to trip me in the hour I most need to stand firm?",
+    "reflectionBn": "উহুদের সবচেয়ে কঠিন বিকেলে কিছু মুমিন পিঠ ফিরিয়ে ময়দান ছেড়ে গিয়েছিলেন। আয়াত কথাটা ঢাকে না। পদস্খলনের পেছনে কে ছিল, তা বলে দেয়: শয়তান। আর সে পা রাখার জায়গা পেয়েছিল তাঁদেরই আগের কিছু অর্জনের ভেতর দিয়ে। যে ভুল সারানো হয়নি, তা-ই পরের ভুলের দরজা হয়ে দাঁড়ায়। কিন্তু পাঠক বিচারে বসার আগেই রায় এসে যায়: আল্লাহ তাঁদের ক্ষমা করে দিয়েছেন, তিনি ক্ষমাশীল, পরম সহনশীল। সেই মানুষদের হিসাব এখানেই মিটে গেছে, তা আবার খোলার অধিকার আমার নেই। খোলা থাকে শুধু আমার নিজের খাতা। কোন পুরোনো গুনাহ, যার তওবা আজও করিনি, ঠিক সেই সময়ে আমার পা টলিয়ে দেওয়ার অপেক্ষায় আছে, যখন অটল থাকাটা সবচেয়ে জরুরি?",
+    "pointsEn": [
+      "The last time I gave way where I should have stood firm, can I trace it back to an earlier fault I never dealt with?",
+      "Is there a sin I keep calling small that may be holding a door open for the next one?",
+      "When I speak of people whose mistakes Allah has already pardoned, do I speak as this verse does, or do I reopen what He closed?",
+      "After I slip, do I hurry back to Allah, or do I let the shame of falling keep me away from Him?",
+      "Whom have I been slow to forgive for a fault they have long since regretted?"
+    ],
+    "pointsBn": [
+      "শেষবার যেখানে অটল থাকা উচিত ছিল অথচ আমি সরে গেছি, তার শিকড় কি আগের এমন কোনো ভুলে খুঁজে পাই, যার সুরাহা কখনো করিনি?",
+      "এমন কোনো গুনাহ কি আছে, যাকে আমি বারবার ছোট বলে চালিয়ে দিই, অথচ সেটাই হয়তো পরের গুনাহের দরজা খুলে রেখেছে?",
+      "আল্লাহ যাঁদের ভুল আগেই ক্ষমা করে দিয়েছেন, তাঁদের কথা বলার সময় আমি কি এ আয়াতের ভঙ্গিতে বলি, নাকি তিনি যা বন্ধ করেছেন তা আবার খুলে বসি?",
+      "পা পিছলে গেলে আমি কি দ্রুত আল্লাহর দিকে ফিরে যাই, নাকি পড়ে যাওয়ার লজ্জাই আমাকে তাঁর কাছ থেকে দূরে সরিয়ে রাখে?",
+      "কে অনেক আগেই নিজের ভুলের জন্য অনুতপ্ত হয়েছে, অথচ তাকে ক্ষমা করতে আমি এখনো গড়িমসি করছি?"
+    ],
+    "lessonEn": "Repent of your faults before they become Satan's foothold, and never reopen an account that Allah has already pardoned.",
+    "lessonBn": "গুনাহ শয়তানের পা রাখার জায়গা হয়ে ওঠার আগেই তওবা করুন, আর আল্লাহ যে হিসাব ক্ষমা করে মিটিয়ে দিয়েছেন, তা কখনো আবার খুলবেন না।"
   }
 };
 
