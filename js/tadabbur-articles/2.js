@@ -1363,6 +1363,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Fire, Then the Good News",
+          "bn": "আগুনের পরে সুসংবাদ"
+        },
+        "p": [
+          {
+            "en": "The verse just before closed on a warning: fear the Fire whose fuel is people and stones, prepared for those who deny (2:24). This verse turns at once. At-Tabari reads the two as a pair with one purpose. There Allah warned by telling what He had prepared for those who set up rivals beside Him; here He draws His servants towards faith and worship by telling what He has prepared, with Him, for those who obey Him.",
+            "bn": "ঠিক আগের আয়াতটি শেষ হয়েছিল সতর্কবাণী দিয়ে: সেই আগুনকে ভয় করো, যার জ্বালানি মানুষ আর পাথর, অস্বীকারকারীদের জন্য যা প্রস্তুত (২:২৪)। এ আয়াত সঙ্গে সঙ্গে মোড় ঘোরায়। তাবারী দুটি আয়াতকে একই উদ্দেশ্যের জোড়া হিসেবে পড়েন। সেখানে আল্লাহ সতর্ক করেছেন, যারা তাঁর সঙ্গে শরিক দাঁড় করায় তাদের জন্য কী প্রস্তুত রেখেছেন তা জানিয়ে। এখানে তিনি বান্দাদের ঈমান ও ইবাদতের দিকে টানছেন, যারা তাঁর আনুগত্য করে তাদের জন্য নিজের কাছে কী তৈরি রেখেছেন তা জানিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir names the pattern. Having mentioned the punishment prepared for His enemies, Allah turns to the state of His friends, who believed and confirmed their faith by righteous deeds. This, he says, is the meaning of calling the Qur'an mathani on the soundest view: a thing is mentioned and then its counterpart. As-Sa'di gives the purpose behind the pattern. The Qur'an joins encouragement and warning so that the servant lives between longing and dread, fearing and hoping at once.",
+            "bn": "ইবন কাসীর এই ধারাটির নাম বলে দেন। শত্রুদের জন্য প্রস্তুত শাস্তির কথা বলার পর আল্লাহ তাঁর বন্ধুদের অবস্থার দিকে ফেরেন, যারা ঈমান এনেছে এবং নেক আমল দিয়ে সেই ঈমানের সত্যতা প্রমাণ করেছে। তাঁর মতে, সবচেয়ে সঠিক অভিমত অনুযায়ী কুরআনকে 'মাসানী' বলার অর্থ এটাই: একটি বিষয়ের পরে তার বিপরীতটির উল্লেখ। এই ধারার পেছনের উদ্দেশ্য বলেন সা'দী। কুরআন আগ্রহ জাগানো আর ভয় দেখানো একসঙ্গে রাখে, যাতে বান্দা আকাঙ্ক্ষা আর আশঙ্কার মাঝখানে থাকে। সে ভয়ও করে, আশাও রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "News Felt on the Skin",
+          "bn": "যে খবর চেহারায় ফোটে"
+        },
+        "p": [
+          {
+            "en": "Bashshir is a command: give good news. At-Tabari defines the root's sense as news that gladdens the one who hears it, when the bringer is first with it, ahead of every other teller. Al-Qurtubi traces the word to bashara, the outer skin, because the first report that reaches you changes the face. He adds that it is mostly used for joy; when it is used for evil, the evil is named, as in fa-bashshirhum bi-'adhabin alim, give them tidings of a painful punishment.",
+            "bn": "বাশশির একটি হুকুম: সুসংবাদ দাও। তাবারী মূল শব্দটির অর্থ বলেন এভাবে: এমন খবর, যা শুনে শ্রোতা খুশি হয়, যখন খবরদাতা অন্য সবার আগে তা পৌঁছে দেয়। কুরতুবী শব্দটিকে ফিরিয়ে নেন 'বাশারা' শব্দে, যার মানে চামড়ার বাইরের দিক। কারণ প্রথম যে খবর কানে আসে, তা চেহারার রং বদলে দেয়। তিনি আরও বলেন, শব্দটি সাধারণত আনন্দের খবরে ব্যবহৃত হয়। মন্দ খবরে ব্যবহার করলে মন্দটার নাম উল্লেখ করতে হয়, যেমন ফাবাশশিরহুম বি'আযাবিন আলীম: তাদের যন্ত্রণাদায়ক শাস্তির সংবাদ দাও।"
+          },
+          {
+            "en": "Who gives the news? At-Tabari reads the verse as a command to the Prophet ﷺ to convey Allah's good news to those who believed in him and in what he brought. As-Sa'di widens the address: O Messenger, and whoever stands in his place from his community. Then the news itself: jannat, gardens. Al-Qurtubi and al-Baghawi both derive the word from j-n-n, to cover, since a garden hides whoever is inside it under its trees. As-Sa'di describes them as gardens gathering wondrous trees, elegant fruit and long shade.",
+            "bn": "খবরটা কে দেবেন? তাবারীর পাঠে এটি নবী ﷺ-এর প্রতি হুকুম: যারা তাঁর উপর এবং তিনি যা এনেছেন তার উপর ঈমান এনেছে, তাদের কাছে আল্লাহর সুসংবাদ পৌঁছে দাও। সা'দী সম্বোধনটা আরও বিস্তৃত করেন: হে রাসূল, আর তাঁর উম্মতের মধ্যে যে তাঁর জায়গায় দাঁড়ায় সেও। এরপর খবরটা: জান্নাত, অর্থাৎ বাগান। কুরতুবী ও বাগাভী দুজনেই শব্দটিকে জ-ন-ন ধাতু থেকে আনেন, যার অর্থ ঢেকে রাখা। বাগান তার গাছপালার আড়ালে ভেতরের মানুষকে ঢেকে রাখে। সা'দী এগুলোর বর্ণনা দেন এমন বাগান হিসেবে, যেখানে আছে আশ্চর্য সব গাছ, সুন্দর ফল আর দীর্ঘ ছায়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believed, and Then Did",
+          "bn": "ঈমান, তারপর আমল"
+        },
+        "p": [
+          {
+            "en": "The good news is for alladhina amanu wa-'amilu as-salihat, those who believed and did righteous deeds. Al-Qurtubi reads the second phrase as an answer to those who say that faith by itself already contains the acts of obedience: had it done so, the deeds would not be named again. So the Garden is reached through the two together. A second view he records with it is said: the Garden is reached by faith, its ranks by deeds. Ma'arif al-Qur'an adds that faith saves from staying in the Fire forever, but escaping it altogether needs deeds.",
+            "bn": "সুসংবাদটা তাদের জন্য, যারা ঈমান এনেছে এবং নেক আমল করেছে। কুরতুবী দ্বিতীয় অংশটিকে তাদের জবাব হিসেবে পড়েন, যারা বলে ঈমানের ভেতরেই আনুগত্যের কাজগুলো আপনা থেকে এসে যায়। তাই যদি হতো, আমলের কথা আলাদা করে আবার বলা হতো না। কাজেই জান্নাত মেলে দুটি মিলিয়ে। 'বলা হয়' দিয়ে তিনি দ্বিতীয় একটি মতও আনেন: জান্নাত মেলে ঈমান দিয়ে, আর তার মর্যাদার স্তর আমল দিয়ে। মাআরিফুল কুরআন যোগ করে, ঈমান মানুষকে চিরকাল আগুনে থাকা থেকে বাঁচায়, কিন্তু আগুন থেকে পুরোপুরি রেহাই পেতে আমল লাগে।"
+          },
+          {
+            "en": "As-Sa'di puts the pair in the body: they believed with their hearts and acted with their limbs, and so confirmed their faith by their deeds. Good deeds are called salihat, he says, because through them the servant's affairs are set right, in his religion and his world, and corruption leaves him, until he becomes one of the salihin, fit to live near ar-Rahman in His Garden. At-Tabari draws the line the other way: the news is not for whoever showed belief in word, denied it inwardly, and never made it real in deed.",
+            "bn": "সা'দী জোড়াটিকে মানুষের শরীরের ভেতরে বসিয়ে দেখান: তারা ঈমান এনেছে অন্তর দিয়ে, আমল করেছে হাত-পা দিয়ে, আর এভাবে আমল দিয়ে ঈমানের সত্যতা প্রমাণ করেছে। তাঁর মতে ভালো কাজকে 'সালিহাত' বলা হয়, কারণ এগুলো দিয়ে বান্দার দ্বীন ও দুনিয়ার অবস্থা ঠিক হয়, তার জীবন থেকে বিশৃঙ্খলা দূর হয়। শেষে সে হয়ে ওঠে সালিহীনদের একজন, জান্নাতে রহমানের প্রতিবেশী হওয়ার উপযুক্ত। তাবারী সীমারেখাটা টানেন উল্টো দিক থেকে। যে মুখে ঈমান দেখিয়েছে, ভেতরে অস্বীকার করেছে, আর কাজে কখনো তা সত্য করে দেখায়নি, এ সুসংবাদ তার জন্য নয়।"
+          },
+          {
+            "en": "Al-Baghawi records two short glosses on what makes a deed righteous. From 'Uthman ibn 'Affan: they made their deeds sincere, with a pointer to 18:110, so let him do righteous work, meaning free of showing off. From Mu'adh: the righteous deed is that which holds four things, knowledge, intention, patience and sincerity. Both glosses weigh the doer's state above the deed's size.",
+            "bn": "কোন কাজকে নেক আমল বলা যায়, এ নিয়ে বাগাভী দুটি সংক্ষিপ্ত ব্যাখ্যা উল্লেখ করেন। উসমান ইবন আফফান (রাঃ)-এর বক্তব্য: তারা তাদের আমলকে খাঁটি করেছে। সঙ্গে তিনি ১৮:১১০ আয়াতের দিকে ইঙ্গিত করেন, সে যেন নেক আমল করে, অর্থাৎ লোক দেখানো থেকে মুক্ত আমল। মুআয (রাঃ)-এর বক্তব্য: নেক আমল সেটাই, যার মধ্যে চারটি জিনিস থাকে। জ্ঞান, নিয়ত, সবর আর ইখলাস। দুটো ব্যাখ্যাই কাজের আকারের চেয়ে কর্তার অবস্থাকে বেশি গুরুত্ব দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Water Beneath the Trees",
+          "bn": "গাছের নিচে বয়ে চলা পানি"
+        },
+        "p": [
+          {
+            "en": "Tajri min tahtiha al-anhar: beneath which rivers flow. At-Tabari asks what beneath the garden can mean, and answers that jannah here means its trees, plants and fruit, not its ground. Water flowing under the earth gives nothing to the eyes above it until the cover is lifted, so the rivers run beneath the trees, over the land. He supports this with words of Masruq, a Successor: the Garden's water runs without channels. At-Tabari calls that the description more fitting for the Garden.",
+            "bn": "তাজরী মিন তাহতিহাল আনহার: যার নিচ দিয়ে নদী বয়ে যায়। বাগানের নিচে বলতে কী বোঝায়, তাবারী এ প্রশ্ন তোলেন। তাঁর উত্তর, এখানে জান্নাত মানে তার গাছপালা, চারা আর ফল, তার মাটি নয়। মাটির তলা দিয়ে বয়ে চলা পানি উপরের চোখকে কিছুই দেয় না, যতক্ষণ না আবরণ সরানো হয়। তাই নদী বয়ে যায় গাছের নিচ দিয়ে, মাটির উপর দিয়ে। এর সমর্থনে তিনি তাবিঈ মাসরূকের কথা আনেন: জান্নাতের পানি নালা ছাড়াই বয়ে চলে। তাবারীর মতে জান্নাতের বর্ণনা হিসেবে এটাই বেশি মানানসই।"
+          },
+          {
+            "en": "The others place the rivers in similar words. Ibn Kathir says beneath its trees and rooms; al-Baghawi, beneath its trees and dwellings; al-Qurtubi, beneath its trees; the Muyassar, beneath its lofty palaces and shady trees. Al-Qurtubi adds a point of language: strictly it is the water that runs, and the running is given to the rivers by extension, as in 12:82, ask the town, meaning its people. Al-Baghawi records one more view, introduced with it is said: beneath them means at their command, as Pharaoh boasted of rivers flowing beneath him in 43:51.",
+            "bn": "অন্যরাও প্রায় একই কথায় নদীগুলোর জায়গা দেখান। ইবন কাসীর বলেন, গাছপালা আর কক্ষগুলোর নিচ দিয়ে। বাগাভী বলেন, গাছপালা আর বাসস্থানের নিচ দিয়ে। কুরতুবী বলেন, গাছের নিচ দিয়ে। মুয়াসসার বলে, উঁচু প্রাসাদ আর ছায়াঘেরা গাছের নিচ দিয়ে। কুরতুবী ভাষার একটি দিকও দেখান। আসলে বয়ে চলে পানি, নদীর দিকে বয়ে চলাকে জুড়ে দেওয়া হয়েছে প্রসারিত অর্থে। যেমন ১২:৮২ আয়াতে 'জনপদকে জিজ্ঞেস করো' মানে জনপদের লোকদের। বাগাভী 'বলা হয়' দিয়ে আরেকটি মত আনেন: তাদের নিচ দিয়ে মানে তাদের হুকুমে। যেমন ৪৩:৫১ আয়াতে ফিরআউন গর্ব করেছিল, নদীগুলো তার নিচ দিয়ে বয়ে যায়।"
+          },
+          {
+            "en": "On the rivers without channels, Ibn Kathir and al-Baghawi write only that it has come in the hadith, naming no source, and al-Qurtubi that it is reported; so it stays a mention. Ibn Kathir also relays, through Ibn Abi Hatim, an ungraded report traced to the Prophet ﷺ by Abu Hurayra on where the rivers spring from; it is mentioned, not quoted. As-Sa'di names rivers of water, milk, honey and wine, which the people of the Garden direct wherever they wish; compare 47:15.",
+            "bn": "নালা ছাড়া নদীর ব্যাপারে ইবন কাসীর ও বাগাভী শুধু লেখেন, হাদীসে এমন এসেছে, কোনো সূত্রের নাম বলেন না। কুরতুবী বলেন, এমন বর্ণনা আছে। তাই এটুকু উল্লেখেই থাকছে। ইবন কাসীর ইবন আবী হাতিমের সূত্রে আবু হুরায়রা (রাঃ)-এর মাধ্যমে নবী ﷺ-এর দিকে সম্পৃক্ত একটি বর্ণনাও আনেন, নদীগুলো কোথা থেকে উৎসারিত হয় সে বিষয়ে। এর মান বলা হয়নি, তাই শুধু উল্লেখ, উদ্ধৃতি নয়। সা'দী নদীগুলোর নাম বলেন: পানি, দুধ, মধু আর শরাবের নদী, জান্নাতবাসীরা যেদিকে চায় সেদিকে বইয়ে নেয়। তুলনা করুন ৪৭:১৫।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given Before, but When?",
+          "bn": "আগেও পেয়েছি, কিন্তু কবে?"
+        },
+        "p": [
+          {
+            "en": "Kullama ruziqu minha min thamaratin rizqan: whenever they are given fruit from it as provision, they say, this is what we were given before. Before when? At-Tabari sets out the views. Through as-Suddi's chain from Ibn 'Abbas, Ibn Mas'ud and a number of the Companions: they are brought fruit in the Garden, look at it, and say, this is what we were given before, in the world. Qatada and Ibn Zayd say the same, and Ibn Kathir notes that at-Tabari supported this reading. Mujahid has them say: how closely it resembles it.",
+            "bn": "কুল্লামা রুযিকূ মিনহা মিন সামারাতিন রিযকান: যখনই তাদের সেখান থেকে কোনো ফল রিযিক হিসেবে দেওয়া হবে, তারা বলবে, এ তো আগেও আমাদের দেওয়া হয়েছিল। আগে মানে কবে? তাবারী মতগুলো সাজিয়ে দেন। সুদ্দীর সূত্রে ইবন আব্বাস (রাঃ), ইবন মাসউদ (রাঃ) ও আরও কয়েকজন সাহাবি থেকে: জান্নাতে তাদের সামনে ফল আনা হবে, তারা তাকিয়ে দেখে বলবে, এ তো আগে দুনিয়াতে আমাদের দেওয়া হয়েছিল। কাতাদা ও ইবন যায়দও একই কথা বলেন। ইবন কাসীর জানান, তাবারী এই পাঠকেই সমর্থন করেছেন। মুজাহিদের বর্ণনায় তারা বলে: কতই না এর সঙ্গে মিল!"
+          },
+          {
+            "en": "Others read before as earlier in the Garden itself: its fruit is so alike that whatever is picked is replaced by another just like it. Yahya ibn Abi Kathir pictures a dish brought, then another, and the eater says this is what we were brought before; the angel replies, eat, the colour is one and the taste differs. Al-Qurtubi keeps both directions, and gives two senses to in the world: this is what we were promised there, or this is what we were fed there, since its colour looks the same.",
+            "bn": "অন্যরা 'আগে' বলতে বোঝেন জান্নাতের ভেতরেই আগের বার। সেখানকার ফল এত একরকম যে একটা ছিঁড়ে নিলে তার জায়গায় হুবহু আরেকটা চলে আসে। ইয়াহইয়া ইবন আবী কাসীরের বর্ণনায় একটা থালা আনা হয়, তারপর আরেকটা। যে খাচ্ছে সে বলে, এটা তো আগেই আনা হয়েছিল। ফেরেশতা জবাব দেন: খান, রং একই, স্বাদ আলাদা। কুরতুবী দুটো দিকই রাখেন। আর 'দুনিয়াতে' অর্থেরও তিনি দুটি ব্যাখ্যা দেন: দুনিয়াতে আমাদের এরই ওয়াদা দেওয়া হয়েছিল, অথবা দুনিয়াতে আমাদের এটাই খাওয়ানো হয়েছিল, কারণ রংটা দেখতে একই রকম।"
+          },
+          {
+            "en": "At-Tabari rejects the in-the-Garden reading on the wording itself. Whenever covers every serving, the first included, and before the first fruit nothing from the Garden had come; they would be saying something untrue, and Allah has purified them from lying. As for the worldly fruit being long eaten, they mean this is of the kind we were given, as a man told that his host has prepared certain dishes may say, this is my food at home: the kind, not the same plate.",
+            "bn": "তাবারী জান্নাতের ভেতরে আগের বার, এই পাঠ নাকচ করেন আয়াতের শব্দ দিয়েই। 'যখনই' কথাটি প্রতিটি পরিবেশনকে ধরে, প্রথমটিকেও। আর প্রথম ফলটির আগে জান্নাত থেকে কিছুই আসেনি। তাহলে তারা অসত্য কথা বলত, অথচ আল্লাহ তাদের মিথ্যা থেকে পবিত্র রেখেছেন। দুনিয়ার ফল তো কবেই খেয়ে শেষ, এ আপত্তির জবাবে তিনি বলেন: তারা বোঝাতে চায়, এটা সেই জাতেরই ফল যা আমরা পেতাম। কাউকে বলা হলো, অমুক আপনার জন্য এই এই খাবার রেঁধেছেন। সে বলতে পারে, এ তো আমার ঘরের খাবার। মানে একই ধরনের খাবার, একই থালা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Alike, Yet Never the Same",
+          "bn": "একই রকম, তবু এক নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-utu bihi mutashabihan: and it is given to them in likeness. Alike in what? At-Tabari gathers the answers. Al-Hasan and Qatada: it is all choice, with nothing poor in it, whereas fruit in this world is sorted and some thrown away. As-Suddi's chain, Mujahid and ar-Rabi' ibn Anas: alike in colour and look, different in taste. Qatada and 'Ikrima: like the fruit of this world, except that the Garden's is better. Ibn 'Abbas: nothing in the Garden resembles what is in this world except the names. Al-Qurtubi gives Qatada's reading with 39:23, a Book consistent in itself.",
+            "bn": "ওয়া উতূ বিহী মুতাশাবিহান: আর তা তাদের দেওয়া হবে একই রকম করে। কিসে একই রকম? তাবারী উত্তরগুলো জড়ো করেন। হাসান ও কাতাদা বলেন: সবটাই বাছাই করা, খারাপ কিছু নেই। দুনিয়ার ফল তো বেছে বেছে নিতে হয়, কিছু ফেলে দিতে হয়। সুদ্দীর সূত্র, মুজাহিদ ও রাবী' ইবন আনাস বলেন: রঙে-চেহারায় এক, স্বাদে আলাদা। কাতাদা ও ইকরিমা বলেন: দুনিয়ার ফলের মতোই, শুধু জান্নাতেরটা বেশি সুস্বাদু। ইবন আব্বাস (রাঃ) বলেন: দুনিয়ার কোনো কিছুর সঙ্গে জান্নাতের কোনো কিছুর মিল নেই, শুধু নামগুলো ছাড়া। কুরতুবী কাতাদার মতটি আনেন ৩৯:২৩ আয়াতের সঙ্গে মিলিয়ে, যেখানে কুরআনকে বলা হয়েছে পরস্পর সাদৃশ্যপূর্ণ কিতাব।"
+          },
+          {
+            "en": "At-Tabari's own choice follows from his reading of before: the Garden's fruit resembles the world's in colour and appearance and differs in taste. He presses those who deny any likeness at all. The names are shared, since Allah taught His servants about the Garden with the names of things they knew; why then could the colours not be shared too, the Garden's surpassing in beauty? Ibn Zayd puts it plainly: they know the names as they knew them in the world, apple for apple and pomegranate for pomegranate, but the taste is not the same.",
+            "bn": "তাবারীর নিজের পছন্দ এসেছে 'আগে' শব্দের ব্যাখ্যা থেকেই: জান্নাতের ফল রঙে আর চেহারায় দুনিয়ার ফলের মতো, স্বাদে আলাদা। যারা কোনো রকম মিলই মানতে চান না, তিনি তাদের প্রশ্ন করেন। নাম তো একই, কারণ আল্লাহ বান্দাদের কাছে জান্নাতের কথা বলেছেন তাদের চেনা জিনিসের নাম দিয়েই। তাহলে রং কেন এক হতে পারবে না, জান্নাতেরটা সৌন্দর্যে ঢের বেশি হলেও? ইবন যায়দ সহজ কথায় বলেন: দুনিয়াতে যেমন চিনত, নামগুলো তারা তেমনই চিনবে। আপেল মানে আপেল, ডালিম মানে ডালিম। কিন্তু স্বাদ এক নয়।"
+          },
+          {
+            "en": "As-Sa'di lists three views and thinks the last perhaps correct: alike in excellence, delight and enjoyment. At-Tabari had set aside a near view from some grammarians, alike in merit, as outside what all the commentators said. The two are left as they stand. At-Tabari also relays from Abu Musa al-Ash'ari a report about Adam and the fruit of the Garden; it is mentioned here, not built on. Ma'arif al-Qur'an sums up: a joy never known before, renewed at every moment.",
+            "bn": "সা'দী তিনটি মত উল্লেখ করেন, আর শেষেরটিকে সম্ভবত সঠিক বলেন: উৎকর্ষ, স্বাদ আর আনন্দে পরস্পর সমান। অথচ এর কাছাকাছি একটি মত, কিছু ভাষাবিদের কথা যে ফলগুলো মর্যাদায় একই রকম, তাবারী সরিয়ে রেখেছিলেন সব তাফসীরকারের বক্তব্যের বাইরে বলে। দুই মত যেমন আছে তেমনই থাকছে। তাবারী আবু মূসা আশআরী (রাঃ) থেকে আদম (আঃ) ও জান্নাতের ফল নিয়ে একটি বর্ণনাও আনেন। এখানে তার শুধু উল্লেখ, এর উপর কিছু দাঁড় করানো হচ্ছে না। মাআরিফুল কুরআনের সারকথা: এমন আনন্দ যা আগে কখনো জানা ছিল না, আর প্রতি মুহূর্তে তা নতুন হয়ে ওঠে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Purified, and of What",
+          "bn": "পবিত্র, কিসের থেকে"
+        },
+        "p": [
+          {
+            "en": "Wa-lahum fiha azwajun mutahhara: and they will have therein purified spouses. Al-Qurtubi notes that zawj is said of either partner, the wife being her husband's zawj and the husband his wife's, and that mutahhara is a fuller, more emphatic form than tahira, pure. Of what are they purified? Ibn 'Abbas, through Ibn Abi Talha, says from filth and harm. Mujahid and as-Suddi's chain list the body's ordinary discharges, menstruation among them. Qatada goes further: yes, by Allah, from sin and from harm.",
+            "bn": "ওয়া লাহুম ফীহা আযওয়াজুম মুতাহহারা: আর সেখানে তাদের জন্য থাকবে পবিত্র সঙ্গী-সঙ্গিনী। কুরতুবী জানান, 'যাওজ' শব্দটি দুজনের যেকোনো একজনের জন্য বলা হয়। স্ত্রী স্বামীর যাওজ, স্বামীও স্ত্রীর যাওজ। আর 'মুতাহহারা' শব্দটি সাধারণ 'তাহিরা' অর্থাৎ পবিত্রের চেয়ে বেশি ব্যাপক, বেশি জোরালো। কিসের থেকে পবিত্র? ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন: ময়লা আর কষ্টদায়ক জিনিস থেকে। মুজাহিদ ও সুদ্দীর সূত্র শরীরের স্বাভাবিক নিঃসরণগুলোর তালিকা দেন, হায়েযও তার মধ্যে। কাতাদা আরও এগিয়ে বলেন: হ্যাঁ, আল্লাহর কসম, গুনাহ থেকে আর কষ্টদায়ক জিনিস থেকে।"
+          },
+          {
+            "en": "The purity reaches past the body. The Muyassar says purified of every kind of stain, the physical and the moral, such as lying and bad character. Ma'arif al-Qur'an has clean outwardly and pure inwardly, free of bad temper and unfaithfulness. As-Sa'di notices what the verse leaves out: it does not say purified of this or that fault, so it takes in every kind of purity. They are pure in character, in body, in tongue and in gaze: eyes kept for their spouses, tongues kept from every ugly word.",
+            "bn": "এই পবিত্রতা শরীরের সীমা ছাড়িয়ে যায়। মুয়াসসার বলে, সব ধরনের দাগ থেকে পবিত্র, দেহের দাগ থেকেও, চরিত্রের দাগ থেকেও, যেমন মিথ্যা আর খারাপ স্বভাব। মাআরিফুল কুরআনের ভাষায়, বাইরে পরিচ্ছন্ন আর ভেতরে খাঁটি, বদমেজাজ আর অবিশ্বস্ততা থেকে মুক্ত। আয়াতে কী বলা হয়নি, সা'দী সেদিকে নজর দেন। অমুক দোষ থেকে পবিত্র, এমন কথা বলা হয়নি। তাই এর মধ্যে সব রকম পবিত্রতা ঢুকে যায়। তারা চরিত্রে পবিত্র, দেহে পবিত্র, জিহ্বায় পবিত্র, দৃষ্টিতে পবিত্র। চোখ কেবল নিজের সঙ্গীর জন্য, আর জিহ্বা সব কুৎসিত কথা থেকে বিরত।"
+          },
+          {
+            "en": "Ibn Kathir records a version of the bodily list raised to the Prophet ﷺ through Abu Sa'id; he calls it gharib, disputes the grading given to it, and judges it most likely Qatada's own words, so it is not presented here as a hadith. Plainly said: the verse describes the company of the Garden and says nothing against the women of this world. The bodily states the commentators list belong to the life Allah created and lower no one. The verse licenses no contempt for any woman or any group of people.",
+            "bn": "শরীর-সংক্রান্ত তালিকাটির একটি রূপ ইবন কাসীর উল্লেখ করেন, যা আবু সাঈদ (রাঃ)-এর মাধ্যমে নবী ﷺ-এর দিকে সম্পৃক্ত। তিনি একে গরীব বলেন, এর উপর দেওয়া মানের দাবি নিয়ে আপত্তি তোলেন, আর মনে করেন কথাগুলো সম্ভবত কাতাদারই নিজের। তাই এখানে একে হাদীস হিসেবে আনা হচ্ছে না। সোজা কথায়: আয়াতটি জান্নাতের সঙ্গীদের বর্ণনা দেয়, দুনিয়ার নারীদের বিরুদ্ধে কিছুই বলে না। তাফসীরকারেরা শরীরের যে অবস্থাগুলোর কথা বলেছেন, সেগুলো আল্লাহর সৃষ্ট জীবনেরই অংশ, তাতে কেউ ছোট হয় না। কোনো নারী বা কোনো জনগোষ্ঠীকে তুচ্ছ করার অনুমতি এ আয়াত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forever, and the News Today",
+          "bn": "চিরকাল, আর আজকের সুসংবাদ"
+        },
+        "p": [
+          {
+            "en": "Wa-hum fiha khalidun: and they will abide therein forever. Al-Qurtubi notes that khulud is sometimes used loosely for what merely lasts long, as when people pray that Allah make a king's reign last, meaning lengthen it; in this verse it is eternal in truth. Ibn Kathir calls it the completion of happiness: with all this bliss they are safe from death and from any ending. The Muyassar: they will not die there, and they will not leave.",
+            "bn": "ওয়া হুম ফীহা খালিদূন: আর তারা সেখানে চিরকাল থাকবে। কুরতুবী জানান, 'খুলূদ' শব্দটি কখনো কখনো শিথিলভাবে শুধু দীর্ঘস্থায়ী কিছুর জন্যও বলা হয়। যেমন লোকে দোয়া করে, আল্লাহ রাজার রাজত্ব স্থায়ী করুন, মানে দীর্ঘ করুন। কিন্তু এ আয়াতে তা সত্যিকারের অনন্তকাল। ইবন কাসীর একে বলেন সুখের পূর্ণতা: এত নিয়ামতের মধ্যে তারা মৃত্যু থেকে নিরাপদ, নিয়ামত ফুরিয়ে যাওয়া থেকেও নিরাপদ। মুয়াসসার বলে: সেখানে তারা মরবে না, সেখান থেকে বেরও হবে না।"
+          },
+          {
+            "en": "As-Sa'di closes by naming four parts in the verse: the bringer of the news, the Messenger ﷺ and whoever stands in his place; those who receive it, the believers who do righteous deeds; the news, the gardens so described; and the cause, faith with righteous deeds, with no way to it except both. He draws a practice from it: telling believers what their deeds will bring makes the deeds light and easy. No tafsir fetched for this verse attaches a sound hadith to it.",
+            "bn": "শেষে সা'দী আয়াতটির চারটি অংশের নাম বলেন। সুসংবাদদাতা: রাসূল ﷺ আর তাঁর উম্মতের মধ্যে যে তাঁর জায়গায় দাঁড়ায়। যারা সুসংবাদ পায়: নেক আমলকারী মুমিনরা। সুসংবাদের বিষয়: ওই গুণে বর্ণিত জান্নাত। আর সেখানে পৌঁছানোর উপায়: ঈমান ও নেক আমল, এ দুটো ছাড়া কোনো পথ নেই। এ থেকে তিনি একটি শিক্ষাও বের করেন: মুমিনদের তাদের আমলের প্রতিদানের কথা শোনালে আমল হালকা আর সহজ হয়ে যায়। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটি এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      }
+    ]
+  },
   "2:27": {
     "sections": [
       {

@@ -41445,6 +41445,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Book was given so that its people would be guided by it; let what it separates decide your choices, rather than letting it sit beside them.",
     "lessonBn": "কিতাব দেওয়া হয়েছিল যেন মানুষ তা দিয়ে পথ পায়। কিতাব যে রেখা টানে, আপনার সিদ্ধান্ত সেই রেখা মেনে নিন, তাকে কেবল পাশে রেখে দেবেন না।"
+  },
+  "2:25": {
+    "reflectionEn": "The verse before this one ended with a Fire whose fuel is people and stones. This one opens with a command to give good news. The people of the Garden are handed fruit and say: this is what we were given before. Something in it is familiar, and still the taste is new. Rivers run beneath the trees, the spouses there are made pure, and the stay has no end. The good news is addressed to those who believe and do righteous deeds, the two named together. So the verse turns to both halves of my life. Is my faith only something I say, or something my hands confirm? And do I let the news of what is coming make today's effort lighter?",
+    "reflectionBn": "আগের আয়াত শেষ হয়েছিল এমন আগুনের কথায়, যার জ্বালানি মানুষ আর পাথর। এ আয়াত শুরু হয় সুসংবাদ দেওয়ার হুকুম দিয়ে। জান্নাতবাসীদের হাতে ফল তুলে দেওয়া হয়, তারা বলে: এ তো আগেও আমাদের দেওয়া হয়েছিল। চেনা চেনা লাগে, অথচ স্বাদটা নতুন। গাছের নিচ দিয়ে নদী বয়ে যায়, সেখানকার সঙ্গী-সঙ্গিনীরা পবিত্র, আর সেখানে থাকার কোনো শেষ নেই। সুসংবাদটা তাদের জন্য, যারা ঈমান এনেছে এবং নেক আমল করেছে। দুটো কথা একসঙ্গেই এসেছে। তাই আয়াতটি আমার জীবনের দুই দিকেই প্রশ্ন রাখে। আমার ঈমান কি শুধু মুখের কথা, নাকি আমার হাতের কাজ তার সাক্ষী? আর সামনে যা আসছে তার খবর কি আমার আজকের পরিশ্রমকে হালকা করে দেয়?",
+    "pointsEn": [
+      "When I think of the Garden, does the thought move me to act today, or does it stay a distant picture?",
+      "Which part of what I say I believe have my deeds not yet confirmed?",
+      "When did I last give good news to someone who was struggling to do right, so that the effort felt lighter to them?",
+      "Which daily provisions do I eat without thanks, though the verse uses them to describe what is promised?",
+      "If the company of the Garden is described as purified, what in my speech and habits needs cleaning now?"
+    ],
+    "pointsBn": [
+      "জান্নাতের কথা ভাবলে কি আজই কিছু করার তাগিদ পাই, নাকি সেটা দূরের একটা ছবি হয়েই থাকে?",
+      "মুখে যা বিশ্বাস করি বলে দাবি করি, তার কোন অংশের সাক্ষী আমার আমল এখনো দেয়নি?",
+      "ভালো কাজে যে লেগে আছে কিন্তু হাঁপিয়ে উঠছে, শেষ কবে তাকে এমন সুসংবাদ শুনিয়েছি, যাতে তার বোঝা একটু হালকা লাগে?",
+      "রোজকার কোন রিযিক আমি শুকরিয়া ছাড়াই খেয়ে যাই, অথচ প্রতিশ্রুত নিয়ামতের বর্ণনায় আয়াতটি সেগুলোরই নাম নিয়েছে?",
+      "জান্নাতের সঙ্গীদের যদি পবিত্র বলা হয়, তবে আমার কথাবার্তা আর অভ্যাসের কোন জায়গাটা এখনই পরিষ্কার করা দরকার?"
+    ],
+    "lessonEn": "Confirm your faith with what your hands do, since the good news is given to those who join the two, and let the promised Garden make today's good deeds lighter.",
+    "lessonBn": "হাতের কাজ দিয়ে ঈমানের সত্যতা প্রমাণ করুন, কারণ সুসংবাদ তাদের জন্য যারা দুটোকে মিলিয়েছে। আর প্রতিশ্রুত জান্নাতের কথা মনে রেখে আজকের নেক আমলকে হালকা করে নিন।"
   }
 };
 
