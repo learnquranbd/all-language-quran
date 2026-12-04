@@ -8803,6 +8803,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:161": {
+    "sections": [
+      {
+        "h": {
+          "en": "Those Who Never Went Through",
+          "bn": "যারা দরজা পেরোয়নি"
+        },
+        "p": [
+          {
+            "en": "The verse begins where the one before it ended. In 2:160 Allah left a door open for those who repent, set right what they had spoiled and make plain what they had hidden, and He named Himself at-Tawwab, ar-Rahim. Verse 2:161 speaks of those who never went through it. The abridged English Ibn Kathir marks the turn in a single line: Allah afterwards states that those who disbelieve and remain in that state until they die are the ones on whom is the curse of Allah, of the angels and of mankind combined.",
+            "bn": "আগের আয়াত যেখানে শেষ, এ আয়াত সেখান থেকেই শুরু। ২:১৬০ আয়াতে আল্লাহ একটা দরজা খোলা রেখেছিলেন তাদের জন্য, যারা তওবা করে, যা নষ্ট করেছিল তা শুধরে নেয় আর যা গোপন করেছিল তা খুলে বলে। সেখানে তিনি নিজেকে আত-তাওয়াব, আর-রাহীম বলে পরিচয় দিয়েছেন। ২:১৬১ আয়াত তাদের নিয়ে, যারা সে দরজা কখনো পেরোয়নি। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এক বাক্যেই মোড়টা দেখিয়ে দেয়: এরপর আল্লাহ জানান, যারা কুফরি করে এবং মৃত্যু পর্যন্ত সে অবস্থায় থাকে, তাদের উপরই আল্লাহর, ফেরেশতাদের ও সকল মানুষের লানত।"
+          },
+          {
+            "en": "Who are they? At-Tabari answers broadly: those who denied the prophethood of Muhammad ﷺ and called him a liar, from the Jews, the Christians and the followers of every other religion, and the idolaters who worship images, and who then died still holding to that denial. The Muyassar keeps the thread of the passage, describing them as those who rejected faith and concealed the truth, and persisted in that until they died. Both put the weight in the same place: not the denial alone, but the denial carried all the way to death.",
+            "bn": "এরা কারা? তাবারীর উত্তর বিস্তৃত। ইহুদি, খ্রিস্টান ও অন্য সব ধর্মের অনুসারী এবং মূর্তিপূজারি মুশরিকদের মধ্যে যারা মুহাম্মাদ ﷺ-এর নবুওয়াত অস্বীকার করেছে, তাঁকে মিথ্যাবাদী বলেছে, তারপর সেই অস্বীকারের উপরেই মারা গেছে। মুয়াসসার আলোচনার ধারাটা ধরে রাখে। তার ভাষায় এরা ঈমান প্রত্যাখ্যান করেছে, সত্য গোপন করেছে, আর মৃত্যু পর্যন্ত তাতেই অটল থেকেছে। দুটো ব্যাখ্যাই জোর দেয় একই জায়গায়। শুধু অস্বীকার নয়, মৃত্যু পর্যন্ত টেনে নেওয়া অস্বীকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Clause That Decides",
+          "bn": "যে কথায় ফয়সালা"
+        },
+        "p": [
+          {
+            "en": "Wa matu wa hum kuffar: and they died while they were disbelievers. Al-Qurtubi notes that the waw in wa hum kuffar is the waw of state, so the clause describes the condition in which death found them. The verse could have stopped at alladhina kafaru, those who disbelieved. It does not. It adds the death, then the state at the death, and only after both does it pronounce the curse. The same pairing returns in 3:91, and in 4:18, where repentance is not accepted from those who die while they are disbelievers.",
+            "bn": "ওয়া মাতূ ওয়া হুম কুফফার: আর তারা কাফির অবস্থায় মারা গেছে। কুরতুবী বলেন, ওয়া হুম কুফফার-এর ওয়াও হলো অবস্থাসূচক ওয়াও। অর্থাৎ মৃত্যু তাদের কোন অবস্থায় পেয়েছে, এ অংশ সেটাই জানায়। আয়াতটি আল্লাযীনা কাফারূ, যারা কুফরি করেছে, বলে থেমে যেতে পারত। থামেনি। আগে মৃত্যুর কথা এনেছে, তারপর মৃত্যুর সময়ের অবস্থা, আর দুটো বলার পরেই লানতের ঘোষণা দিয়েছে। একই জোড় আবার আসে ৩:৯১ আয়াতে, আর ৪:১৮ আয়াতে। সেখানে বলা হয়েছে, কাফির অবস্থায় যারা মারা যায় তাদের তওবা কবুল হয় না।"
+          },
+          {
+            "en": "As-Sa'di draws out what the clause implies. The person meant, he says, disbelieved and continued in it until he died; he did not return to his Lord, did not turn to Him, and did not repent soon. Because their disbelief became a fixed attribute, the curse on them became a fixed attribute that does not lift, since a ruling turns with its cause, present when the cause is present and absent when it is absent. Read beside 2:160, that principle leaves the door open to anyone still living: while the cause can change, the ruling has not settled.",
+            "bn": "এ অংশের ভেতরের কথাটা সা'দী খুলে বলেন। তাঁর ভাষায়, এখানে উদ্দেশ্য সেই লোক, যে কুফরি করেছে আর মৃত্যু পর্যন্ত তাতেই থেকেছে। রবের দিকে ফেরেনি, তাঁর দিকে ঝোঁকেনি, অল্প সময়ের মধ্যে তওবাও করেনি। তাদের কুফর যখন স্থায়ী গুণ হয়ে গেল, তাদের উপর লানতও হয়ে গেল স্থায়ী গুণ, যা আর সরে না। কারণ হুকুম ঘোরে তার কারণের সঙ্গে। কারণ থাকলে হুকুম থাকে, কারণ না থাকলে থাকে না। ২:১৬০ আয়াতের পাশে রেখে পড়লে এই নীতিই জীবিত প্রত্যেকের জন্য দরজা খোলা রাখে। কারণ বদলানোর সুযোগ যতক্ষণ আছে, হুকুম ততক্ষণ চূড়ান্ত হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Kinds of La'nah",
+          "bn": "লানতের দুই রূপ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the curse of Allah as His putting them far off and removing them utterly from His mercy, and he says the curse of the angels and of people is their saying of them: upon them be the curse of Allah. The Muyassar likewise reads the curse of Allah as expulsion from His mercy. Al-Qurtubi gives the root sense of la'n as driving away and putting at a distance, and then distinguishes the two sources: the curse from servants is a driving away, and the curse from Allah is punishment.",
+            "bn": "তাবারী আল্লাহর লানতের ব্যাখ্যা দেন এভাবে: আল্লাহ তাদের দূরে সরিয়ে দিয়েছেন এবং নিজের রহমত থেকে পুরোপুরি বিতাড়িত করেছেন। আর ফেরেশতা ও মানুষের লানত হলো তাদের সম্পর্কে এই কথা বলা: তাদের উপর আল্লাহর লানত। মুয়াসসারও আল্লাহর লানতকে তাঁর রহমত থেকে বিতাড়ন হিসেবেই পড়ে। কুরতুবী লানত শব্দের মূল অর্থ বলেন তাড়িয়ে দেওয়া ও দূরে সরিয়ে দেওয়া। তারপর দুই উৎসের পার্থক্য দেখান। বান্দার পক্ষ থেকে লানত মানে তাড়িয়ে দেওয়া, আর আল্লাহর পক্ষ থেকে লানত মানে শাস্তি।"
+          },
+          {
+            "en": "So the one word carries two kinds of act. From Allah the curse is a sentence carried out; from angels and people, on at-Tabari's account, it is speech, a prayer that the sentence fall. Al-Qurtubi also records that al-Hasan al-Basri read the closing words in the nominative, wa l-mala'ikatu wa n-nasu ajma'un, and he states plainly that this reading goes against the written copies of the Qur'an. The mushaf joins the angels and the people to the curse of Allah, so that one curse is named with its three sources together.",
+            "bn": "তাহলে একই শব্দে দুই ধরনের কাজ। আল্লাহর পক্ষ থেকে লানত এক রায়, যা কার্যকর হয়। তাবারীর ব্যাখ্যায় ফেরেশতা ও মানুষের পক্ষ থেকে তা মুখের কথা, সেই রায় নেমে আসার দোয়া। কুরতুবী আরও উল্লেখ করেন, হাসান বসরী শেষ শব্দগুলো পেশ দিয়ে পড়েছিলেন: ওয়াল মালাইকাতু ওয়ান নাসু আজমাউন। সঙ্গে তিনি পরিষ্কার বলে দেন, এ পাঠ মুসহাফগুলোর লিখিত রূপের বিপরীত। মুসহাফে ফেরেশতা ও মানুষ আল্লাহর লানতের সঙ্গেই জোড়া। ফলে একটি লানতের কথাই এসেছে, তার তিনটি উৎস একসঙ্গে নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cursed Even by His Own?",
+          "bn": "নিজের লোকেরাও কি অভিশাপ দেবে?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari raises the obvious objection himself. How can the curse of all people fall on a man who died disbelieving in Muhammad ﷺ, when most of the nations do not believe in him either? The interpreters, he reports, differed. Qatadah, in report 2392, and ar-Rabi', in report 2393, said that the people all together means the believers. Abu l-'Aliya, in report 2394, placed it on the Day of Resurrection: the disbeliever is made to stand, and Allah curses him, then the angels curse him, then all the people curse him.",
+            "bn": "স্পষ্ট আপত্তিটা তাবারী নিজেই তোলেন। মুহাম্মাদ ﷺ-কে অস্বীকার করে যে মারা গেছে, তার উপর সকল মানুষের লানত কীভাবে হয়, যখন অধিকাংশ জাতিই তাঁর উপর ঈমান আনেনি? তাবারী জানান, মুফাসসিরদের মধ্যে এ নিয়ে মতভেদ আছে। কাতাদা (বর্ণনা ২৩৯২) ও রাবী' (বর্ণনা ২৩৯৩) বলেছেন, সকল মানুষ মানে মুমিনরা। আবুল আলিয়া (বর্ণনা ২৩৯৪) একে কিয়ামতের দিনের কথা ধরেছেন। কাফিরকে দাঁড় করানো হবে। আল্লাহ তাকে লানত করবেন, তারপর ফেরেশতারা, তারপর সব মানুষ।"
+          },
+          {
+            "en": "As-Suddi, in report 2395, gave a third answer. No two people curse each other, two believers or two disbelievers, with one of them saying, Allah curse the wrongdoer, without that curse falling due on the disbeliever, because he is a wrongdoer; so every one of creation curses him. Al-Qurtubi gathers three replies to the same objection: the curse of most people is called the curse of the people, the greater number deciding the name; as-Suddi's answer; and Abu l-'Aliya's, in which his own people curse him on that Day along with everyone else, citing 29:25.",
+            "bn": "সুদ্দী (বর্ণনা ২৩৯৫) তৃতীয় একটি উত্তর দিয়েছেন। দুজন মুমিন হোক বা দুজন কাফির, তারা যখন একে অপরকে লানত করে আর একজন বলে, আল্লাহ জালিমকে লানত করুন, সেই লানত কাফিরের উপর গিয়ে পড়ে, কারণ সে জালিম। এভাবে সৃষ্টির প্রত্যেকেই তাকে লানত করে। কুরতুবী একই আপত্তির তিনটি জবাব একত্র করেছেন। প্রথমটি হলো, বেশির ভাগ মানুষের লানতকেই সব মানুষের লানত বলা হয়েছে, কারণ নাম ঠিক হয় সংখ্যাগরিষ্ঠ দিয়ে। দ্বিতীয়টি সুদ্দীর জবাব। তৃতীয়টি আবুল আলিয়ার, যেখানে সেদিন সবার সঙ্গে তার নিজের লোকেরাও তাকে লানত করবে। এর পক্ষে তিনি ২৯:২৫ আয়াত আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Weighs the Answers",
+          "bn": "তাবারী জবাবগুলো যাচাই করেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the question open. The most correct of these views, he says, is that Allah meant all people, cursing them by saying, Allah curse the wrongdoer, or the wrongdoers. No descendant of Adam, of whatever religion, refrains from saying it, and so every disbeliever, whoever he is, enters that curse. He adds that this agrees in meaning with what Abu l-'Aliya said, because Allah has told of the witnesses on the Day of Resurrection that they say, unquestionably the curse of Allah is upon the wrongdoers, in 11:18.",
+            "bn": "তাবারী প্রশ্নটা ঝুলিয়ে রাখেন না। তাঁর মতে এসব মতের মধ্যে সবচেয়ে সঠিক হলো, আল্লাহ এখানে সব মানুষকেই বুঝিয়েছেন। তারা লানত করে এই কথা বলে: আল্লাহ জালিমকে, বা জালিমদের লানত করুন। আদম সন্তানদের কেউই, যে ধর্মেরই হোক, এ কথা বলা থেকে বিরত থাকে না। ফলে প্রত্যেক কাফির, সে যে-ই হোক, এই লানতের আওতায় পড়ে যায়। তিনি যোগ করেন, এ মত আবুল আলিয়ার কথার সঙ্গেও অর্থে মেলে। কারণ আল্লাহ ১১:১৮ আয়াতে কিয়ামতের সাক্ষীদের কথা জানিয়েছেন, তারা বলবে: শোনো, জালিমদের উপর আল্লাহর লানত।"
+          },
+          {
+            "en": "He then answers Qatadah directly. Restricting the verse to some people, he says, is a view the plain wording contradicts, and there is no proof for it from report or from reasoning. If Qatadah thought only believers were meant because disbelievers do not curse themselves or their allies, Allah has told that they will curse them in the Hereafter. And it is known of them that they curse the wrongdoers, and every disbeliever is among the wrongdoers, by wronging himself, denying his Lord's favour and opposing His command.",
+            "bn": "এরপর তিনি সরাসরি কাতাদার জবাব দেন। আয়াতকে কিছু মানুষের মধ্যে সীমিত করার মতটা আয়াতের বাহ্যিক ভাষার বিরোধী, আর এর পক্ষে কোনো বর্ণনা বা যুক্তির প্রমাণ নেই। কাতাদা যদি ভেবে থাকেন, কাফিররা নিজেদের বা নিজেদের বন্ধুদের লানত করে না বলে এখানে শুধু মুমিনরা উদ্দেশ্য, তবে আল্লাহ তো জানিয়েছেন, আখিরাতে তারাও এদের লানত করবে। তা ছাড়া তারা যে জালিমদের লানত করে, তা জানা কথা। আর প্রত্যেক কাফিরই জালিমদের দলে, কারণ সে নিজের উপর জুলুম করেছে, রবের নেয়ামত অস্বীকার করেছে এবং তাঁর আদেশের বিরোধিতা করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told, Not Commanded",
+          "bn": "আদেশ নয়, সংবাদ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi asks a further question: what is such cursing for? Cursing the disbeliever, he writes, is not a way of deterring him from disbelief; it is a recompense for it and a display of its ugliness, whether the disbeliever is dead or insane. A group of the early generations held that cursing someone who is insane or dead brings no benefit, by way of recompense or deterrence, since he is not affected by it. On their view the verse means that people will curse him on the Day of Resurrection, so that he feels it and his heart is pained.",
+            "bn": "কুরতুবী আরেকটা প্রশ্ন তোলেন: এমন লানতের উদ্দেশ্য কী? তিনি লেখেন, কাফিরকে লানত করা তাকে কুফর থেকে ফেরানোর উপায় নয়। এ হলো কুফরের প্রতিফল এবং তার কদর্যতা প্রকাশ, কাফির মৃত হোক বা পাগল। সালাফের একদল বলেছেন, পাগল বা মৃত ব্যক্তিকে লানত করায় কোনো ফায়দা নেই, না প্রতিফল হিসেবে, না সতর্ক করার জন্য। কারণ তার উপর এর কোনো প্রভাব পড়ে না। তাঁদের মতে আয়াতের অর্থ হলো, কিয়ামতের দিন মানুষ তাকে লানত করবে, যাতে সে তা টের পায় আর তার মন ব্যথিত হয়।"
+          },
+          {
+            "en": "In support, al-Qurtubi points to the form of the verse: it informs that they are cursed; it does not command anyone to curse. That matters for how the verse is read today. It describes people who died on disbelief, a state no one can know until a life has closed. It licenses nothing against any living person or any community, and it gives no one the right to declare who has died on what. The verse that follows, 2:162, continues the description of their state, and the sentence in it belongs to Allah alone.",
+            "bn": "এর পক্ষে কুরতুবী আয়াতের গড়নের দিকে ইঙ্গিত করেন। আয়াতটি জানাচ্ছে যে তাদের উপর লানত, কাউকে লানত করার আদেশ দিচ্ছে না। আজ আয়াতটি কীভাবে পড়া হবে, সেখানে এ কথার গুরুত্ব আছে। আয়াতটি বর্ণনা করে তাদের কথা, যারা কুফরের উপর মারা গেছে। আর জীবন শেষ না হওয়া পর্যন্ত এ অবস্থা কারও জানার উপায় নেই। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কে কোন অবস্থায় মারা গেল, তা ঘোষণা করার অধিকারও কাউকে দেয় না। পরের আয়াত ২:১৬২ তাদের অবস্থার বর্ণনাই এগিয়ে নেয়, আর সেখানকার রায় একমাত্র আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Name Is Attached",
+          "bn": "যখন নাম ধরে বলা হয়"
+        },
+        "p": [
+          {
+            "en": "From this verse the jurists drew a ruling. Ibn Kathir states that there is no disagreement that cursing the disbelievers is permitted, and that 'Umar ibn al-Khattab and the imams after him cursed the disbelievers in the qunut and elsewhere. Al-Qurtubi likewise says that cursing disbelievers as a whole, without naming anyone, is not disputed. He supports it with a report through Malik from al-A'raj about the practice in Ramadan, and adds his scholars' view that such cursing is permitted to whoever does it, not obligatory.",
+            "bn": "এ আয়াত থেকে ফকীহরা একটি বিধান বের করেছেন। ইবন কাসীর বলেন, কাফিরদের লানত করা জায়েজ হওয়া নিয়ে কোনো মতভেদ নেই। উমর ইবনুল খাত্তাব (রাঃ) ও তাঁর পরের ইমামরা কুনূতে এবং অন্য সময়েও কাফিরদের লানত করতেন। কুরতুবীও বলেন, কারও নাম না নিয়ে সাধারণভাবে কাফিরদের লানত করায় কোনো মতভেদ নেই। এর সমর্থনে তিনি মালিকের সূত্রে আ'রাজের একটি বর্ণনা আনেন, যা রমজানের এক রীতির কথা বলে। সঙ্গে নিজের আলেমদের মত জুড়ে দেন: এমন লানত যে করে তার জন্য তা জায়েজ, তবে ওয়াজিব নয়।"
+          },
+          {
+            "en": "Cursing a named disbeliever is where they part. Ibn Kathir reports that a group of scholars held it is not done, because we do not know how his life will be sealed, and some of them argued from this very verse. Al-Qurtubi relays the same from many of Ibn al-'Arabi's teachers: Allah made dying on disbelief the condition for the curse here, and where the Prophet ﷺ cursed particular people by name, it was because he knew their end. Ma'arif al-Qur'an, citing al-Jassas and al-Qurtubi, holds that a disbeliever may not be cursed by name.",
+            "bn": "মতভেদ শুরু হয় নির্দিষ্ট কোনো কাফিরকে নাম ধরে লানত করার প্রশ্নে। ইবন কাসীর জানান, একদল আলেমের মতে তা করা যাবে না, কারণ আমরা জানি না তার শেষটা কীসে হবে। তাঁদের কেউ কেউ এ আয়াতকেই দলিল বানিয়েছেন। কুরতুবী একই কথা আনেন ইবনুল আরাবীর অনেক শিক্ষকের সূত্রে। এ আয়াতে আল্লাহ লানতের শর্ত করেছেন কুফরের উপর মৃত্যু। আর নবী ﷺ যেখানে নির্দিষ্ট কাউকে নাম ধরে লানত করেছেন, তা ছিল তাদের পরিণতি তাঁর জানা ছিল বলে। মাআরিফুল কুরআন জাসসাস ও কুরতুবীর বরাতে বলে, কোনো কাফিরকে নাম ধরে লানত করা জায়েজ নয়।"
+          },
+          {
+            "en": "Another party allowed it. Ibn Kathir says Ibn al-'Arabi chose that view, and notes that he argued from a hadith with weakness in it; al-Qurtubi reports Ibn al-'Arabi's own reasons as the person's outward state and the permission to fight him. Others, Ibn Kathir says, argued from a report in al-Bukhari: since the Prophet ﷺ forbade cursing a man because he loved Allah and His Messenger, whoever does not love them may be cursed. Both positions are recorded here as the sources record them, and neither is settled.",
+            "bn": "অন্য একদল একে জায়েজ বলেছেন। ইবন কাসীর জানান, ইবনুল আরাবী এই মত গ্রহণ করেছেন, তবে তিনি দলিল এনেছেন এমন এক হাদিস থেকে, যাতে দুর্বলতা আছে। কুরতুবী ইবনুল আরাবীর নিজের যুক্তি জানান: লোকটির বাহ্যিক অবস্থা, আর তার সঙ্গে লড়াইয়ের অনুমতি। ইবন কাসীর বলেন, অন্যরা বুখারীর এক বর্ণনা থেকে দলিল নিয়েছেন। নবী ﷺ এক ব্যক্তিকে লানত করতে নিষেধ করেছিলেন এই কারণে যে সে আল্লাহ ও তাঁর রাসূলকে ভালোবাসে। তাহলে যে তাঁদের ভালোবাসে না, তাকে লানত করা যায়। দুই মতই এখানে রাখা হলো সূত্রগুলো যেভাবে রেখেছে, কোনোটির পক্ষে রায় না দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Man Nicknamed Himar",
+          "bn": "হিমার নামে ডাকা লোকটি"
+        },
+        "p": [
+          {
+            "en": "The report is in Sahih al-Bukhari (6780), from 'Umar ibn al-Khattab. A man named 'Abdullah, nicknamed Himar, used to make the Prophet ﷺ laugh, and had been flogged for drinking. One day he was brought again and flogged, and a man among the people said, O Allah, curse him; how often he is brought! The Prophet ﷺ said: \"Do not curse him, for by Allah, I know that he loves Allah and His Messenger.\" The commentators bring it for the ruling on cursing; they do not attach it to this verse as its explanation.",
+            "bn": "বর্ণনাটি সহীহ বুখারীতে (৬৭৮০), উমর ইবনুল খাত্তাব (রাঃ) থেকে। আবদুল্লাহ নামে এক ব্যক্তিকে হিমার উপনামে ডাকা হতো। তিনি নবী ﷺ-কে হাসাতেন, আর মদপানের জন্য তাঁকে আগে বেত্রাঘাত করা হয়েছিল। একদিন আবার তাঁকে আনা হলো এবং বেত্রাঘাত করা হলো। তখন উপস্থিত একজন বলল, হে আল্লাহ, তাকে লানত করুন, কতবার তাকে আনা হয়! নবী ﷺ বললেন: \"তাকে লানত কোরো না। আল্লাহর কসম, আমি জানি, সে আল্লাহ ও তাঁর রাসূলকে ভালোবাসে।\" মুফাসসিররা বর্ণনাটি এনেছেন লানতের বিধান প্রসঙ্গে, এ আয়াতের ব্যাখ্যা হিসেবে নয়।"
+          },
+          {
+            "en": "A second report in al-Bukhari (6781), from Abu Hurayrah, tells of a drunk man who was beaten; when he left, someone said, What is wrong with him? May Allah disgrace him! The Prophet ﷺ said: \"Do not help Satan against your brother.\" Al-Qurtubi cites this saying for the same question, as a reply to a curse, though in al-Bukhari's wording the words spoken were may Allah disgrace him. Neither report is tied by the commentators to the revelation of 2:161, and no tafsir fetched here attaches a sound hadith to the verse itself.",
+            "bn": "বুখারীতে আবু হুরায়রা (রাঃ) থেকে আরেকটি বর্ণনা আছে (৬৭৮১)। এক মাতালকে আনা হলে তাকে প্রহার করা হয়। সে চলে যাওয়ার পর একজন বলল, তার হলোটা কী? আল্লাহ তাকে লাঞ্ছিত করুন! রাসূলুল্লাহ ﷺ বললেন: \"তোমাদের ভাইয়ের বিরুদ্ধে শয়তানের সাহায্যকারী হয়ো না।\" কুরতুবী একই প্রশ্নে কথাটি এনেছেন লানতের জবাব হিসেবে। তবে বুখারীর ভাষায় সেখানে যে কথা বলা হয়েছিল তা ছিল, আল্লাহ তাকে লাঞ্ছিত করুন। মুফাসসিররা কোনো বর্ণনাকেই ২:১৬১ আয়াতের নাজিলের সঙ্গে যুক্ত করেননি। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে সরাসরি কোনো সহীহ হাদিস জোড়েনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Respite Lasts",
+          "bn": "অবকাশ যতক্ষণ আছে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws a lesson for the tongue. If cursing is so grave that it is withheld even from a disbeliever whose end is not known, how can it be allowed against a Muslim, or even an animal? It adds that the ruling does not hang on the word curse alone: every phrase that asks for someone's removal from Allah's mercy, in whatever language, falls under it. Such words often leave the mouth in anger without a thought. A verse that uses the word with such weight is a reason to use it rarely.",
+            "bn": "মাআরিফুল কুরআন এখান থেকে জিহ্বার জন্য একটা শিক্ষা টানে। যে কাফিরের শেষ পরিণতি জানা নেই, তাকেও লানত করা থেকে যদি বিরত রাখা হয়, কারণ লানত এতটাই গুরুতর, তাহলে কোনো মুসলিম, এমনকি কোনো প্রাণীর বিরুদ্ধে তা জায়েজ হয় কী করে? সঙ্গে বলে, বিধানটা শুধু লানত শব্দের উপর নির্ভর করে না। যে কথায় কাউকে আল্লাহর রহমত থেকে দূর হয়ে যাওয়ার দোয়া করা হয়, ভাষা যা-ই হোক, সবই এর আওতায়। রাগের মাথায় এমন কথা অনেক সময় না ভেবেই মুখ থেকে বেরিয়ে যায়। যে আয়াত শব্দটি এত ভারী করে ব্যবহার করেছে, তা আমাদের শেখায় শব্দটি কম ব্যবহার করতে।"
+          },
+          {
+            "en": "Al-Baghawi records one answer worth turning inward: whoever curses the wrongdoers and the disbelievers while being one of them has cursed himself. As-Sa'di says of those this verse names that the time of respite, which is this world, has passed for them, and no excuse is left. For the reader it has not passed. The verse closes the door only at death, and so it speaks to the living in two ways: to the one who has refused for years, that 2:160 is still open; to everyone, that the time to repair is now.",
+            "bn": "বাগাভী একটি জবাব উল্লেখ করেন, যা নিজের দিকে ফিরিয়ে পড়ার মতো: যে জালিম ও কাফিরদের লানত করে অথচ নিজেই তাদের একজন, সে আসলে নিজেকেই লানত করল। এ আয়াত যাদের কথা বলে, তাদের সম্পর্কে সা'দী বলেন, অবকাশের সময়, অর্থাৎ দুনিয়া, তাদের জন্য পেরিয়ে গেছে, আর কোনো অজুহাত বাকি নেই। পাঠকের জন্য সে সময় এখনো পেরোয়নি। আয়াতটি দরজা বন্ধ করে শুধু মৃত্যুতে। তাই জীবিতদের সে দুইভাবে ডাকে। যে বছরের পর বছর অস্বীকার করে এসেছে, তাকে জানায়, ২:১৬০ আয়াতের দরজা এখনো খোলা। আর সবাইকে জানায়, শুধরে নেওয়ার সময় এখনই।"
+          }
+        ]
+      }
+    ]
+  },
   "2:163": {
     "sections": [
       {

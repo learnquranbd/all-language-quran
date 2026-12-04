@@ -41565,6 +41565,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hope of Paradise rests on submitting to Allah and doing good, not on belonging to a group; test your own hopes against proof before you test anyone else's.",
     "lessonBn": "জান্নাতের আশা দাঁড়িয়ে থাকে আল্লাহর কাছে আত্মসমর্পণ আর সৎকর্মের ওপর, কোনো দলের সদস্য হওয়ার ওপর নয়। অন্যের আশা যাচাইয়ের আগে নিজের আশাকে দলীলের সামনে দাঁড় করান।"
+  },
+  "2:161": {
+    "reflectionEn": "One verse earlier a door was left open: whoever conceals the truth and then turns back, repairs and makes it plain is forgiven. This verse names the ones who never walked through it. It does not stop at their disbelief; it adds a second clause, and they died while still disbelievers. The deciding moment is the last one. That cuts two ways. Nobody who is still breathing is shut out, however long he has refused, so I have no right to treat anyone as already lost. And nobody who is still breathing is safe by default, myself included. The respite is now, and it ends without notice. What am I putting off that I would want settled if today were my last?",
+    "reflectionBn": "এক আয়াত আগেই একটা দরজা খোলা রাখা হয়েছিল। যে সত্য গোপন করেছে, সে যদি ফিরে আসে, শুধরে নেয় আর সত্যটা খুলে বলে, তবে তাকে মাফ করা হবে। এ আয়াত তাদের কথা বলে, যারা সে দরজা দিয়ে কখনো ঢোকেনি। আয়াতটি শুধু তাদের কুফরের কথা বলে থেমে যায়নি। সঙ্গে আরেকটা কথা জুড়েছে: তারা কাফির অবস্থাতেই মারা গেছে। ফয়সালা হয় শেষ মুহূর্তে। এর শিক্ষা দুই দিকেই। যার নিঃশ্বাস এখনো চলছে, সে যত দিনই অস্বীকার করে থাকুক, তার জন্য দরজা বন্ধ নয়। তাই কাউকে আগেভাগে হারিয়ে যাওয়া মানুষ ধরে নেওয়ার অধিকার আমার নেই। আবার যার নিঃশ্বাস চলছে, সে আপনা-আপনি নিরাপদও নয়, আমি নিজেও না। অবকাশ এখনই, আর তা শেষ হয় কোনো আগাম খবর ছাড়া। আজই যদি শেষ দিন হতো, কোন কাজটা মিটিয়ে যেতে চাইতাম, যা আমি ফেলে রাখছি?",
+    "pointsEn": [
+      "If my life ended tonight, what would I most wish I had turned back from first?",
+      "Is there someone I have quietly written off as beyond return, when only Allah knows how anyone's story ends?",
+      "How easily do curses and words like 'may Allah destroy him' slip from my tongue when I am angry?",
+      "When I hear 'the curse of Allah is on the wrongdoers', do I check whether the description fits me before I look for it in others?",
+      "What repair have I been postponing, as if the respite had no end?"
+    ],
+    "pointsBn": [
+      "আজ রাতেই যদি জীবন শেষ হয়ে যেত, সবার আগে কোন জিনিস থেকে ফিরে আসতে না পারার আফসোস আমাকে সবচেয়ে বেশি পোড়াত?",
+      "এমন কেউ কি আছে, যাকে মনে মনে আমি ফেরার অযোগ্য বলে বাতিল করে দিয়েছি? অথচ কার শেষটা কেমন হবে, তা তো শুধু আল্লাহই জানেন।",
+      "রাগের মাথায় অভিশাপ বা 'আল্লাহ ওকে ধ্বংস করুক' ধরনের কথা আমার মুখ থেকে কত সহজে বেরিয়ে যায়?",
+      "'জালিমদের উপর আল্লাহর লানত' কথাটা শুনলে আমি কি অন্যদের মধ্যে তা খোঁজার আগে দেখি, বর্ণনাটা আমার সঙ্গেই মিলে যায় কি না?",
+      "কোন ভুল শুধরে নেওয়ার কাজ আমি পিছিয়েই চলেছি, যেন অবকাশের কোনো শেষ নেই?"
+    ],
+    "lessonEn": "The door of repentance stays open until the last breath, so turn back while there is time, and leave every person's final end to Allah.",
+    "lessonBn": "শেষ নিঃশ্বাস পর্যন্ত তওবার দরজা খোলা থাকে। তাই সময় থাকতেই ফিরে আসুন, আর কার শেষটা কেমন হবে, সে ভার আল্লাহর উপর ছেড়ে দিন।"
   }
 };
 
