@@ -3815,6 +3815,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:74": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words After the Pavilions",
+          "bn": "তাঁবুর পরে ছয় শব্দ"
+        },
+        "p": [
+          {
+            "en": "Lam yatmith-hunna insun qablahum wa la jann: untouched before them by man or jinn. Six Arabic words, set between the refrain at 55:73 and its return at 55:75. The verse belongs to the second pair of gardens, the pair introduced at 55:62 with wa min dunihima jannatan, and besides those two are two gardens. Its feminine pronoun, -hunna, reaches back to the women just described: the good and beautiful ones of 55:70 and the hur kept in pavilions of 55:72. Al-Muyassar names them outright: these hur.",
+            "bn": "লাম ইয়াতমিসহুন্না ইনসুন কাবলাহুম ওয়ালা জান্ন: তাদের আগে কোনো মানুষ বা জিন তাদের স্পর্শ করেনি। আরবিতে ছয়টি শব্দ। এর আগে ৫৫:৭৩ আয়াতে প্রশ্নটি এসেছে, পরে ৫৫:৭৫ আয়াতে আবার ফিরে আসে। আয়াতটি দ্বিতীয় দুই জান্নাতের অংশ, যাদের কথা শুরু হয়েছে ৫৫:৬২ আয়াতে: ওয়া মিন দূনিহিমা জান্নাতান, ওই দুটির নিচে আরও দুটি জান্নাত। স্ত্রীবাচক সর্বনাম -হুন্না ফিরে যায় সদ্য বর্ণিত নারীদের দিকে। ৫৫:৭০ আয়াতের উত্তম ও সুন্দরীরা, আর ৫৫:৭২ আয়াতের তাঁবুতে সুরক্ষিত হূরেরা। মুয়াসসার সরাসরি নাম ধরে বলেন: এই হূরেরা।"
+          },
+          {
+            "en": "The words are not new to the surah. In 55:56, describing the first pair of gardens, the Qur'an said fihinna qasirat at-tarf, in them are those who restrain their glances, and then these same six words. Here they return unchanged, after a different description. That verse will have its own page, so only the point is made here: the clause is shared by both pairs. What follows looks at the verb, its pronoun, the repetition and the reading.",
+            "bn": "শব্দগুলো সূরায় নতুন নয়। প্রথম দুই জান্নাতের বর্ণনায় ৫৫:৫৬ আয়াতে কুরআন বলেছে ফীহিন্না কাসিরাতুত তারফ, সেখানে আছে আনতনয়না নারীরা, তারপর হুবহু এই ছয়টি শব্দ। এখানে ভিন্ন এক বর্ণনার পরে শব্দগুলো অপরিবর্তিত ফিরে এসেছে। ওই আয়াতের আলোচনা আলাদা পাতায় আসবে। এখানে শুধু এটুকু বলা যথেষ্ট যে বাক্যাংশটি দুই জোড়া জান্নাতেই আছে। সামনে দেখা হবে ক্রিয়াটি, তার সর্বনাম, পুনরাবৃত্তি আর পাঠরীতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Said With Restraint",
+          "bn": "সংযত ভাষার এক ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses the verse in one line. Allah, he says, is telling us that no human and no jinn before them has touched them in marriage so as to make them bleed: lam yamassahunna bi-nikahin fa-yudmihinna. The gloss names the bodily sense of tamth plainly and briefly, and then moves straight on to the question of how the word is read. He adds no story, no description and no further detail. What the verb means, he treats as settled; how it is voiced is where he spends the rest of his comment.",
+            "bn": "তাবারী আয়াতটির ব্যাখ্যা দেন একটিমাত্র লাইনে। তিনি বলেন, আল্লাহ জানাচ্ছেন, তাদের আগে কোনো মানুষ বা জিন বিবাহের মাধ্যমে তাদের স্পর্শ করে রক্তপাত ঘটায়নি: লাম ইয়ামাসসাহুন্না বিনিকাহিন ফাইউদমীহিন্না। তামস শব্দের শারীরিক অর্থটা তিনি সোজাসুজি অল্প কথায় বলে দেন। তারপর সরাসরি চলে যান শব্দটি কীভাবে পড়া হয়, সেই প্রশ্নে। কোনো কাহিনি, কোনো বর্ণনা, বাড়তি কোনো খুঁটিনাটি তিনি যোগ করেন না। অর্থের প্রশ্ন তাঁর কাছে মীমাংসিত। মন্তব্যের বাকিটা তিনি খরচ করেন উচ্চারণের প্রশ্নে।"
+          },
+          {
+            "en": "Al-Muyassar puts it in a single sentence of its own: lam yata' ha'ula'i al-hur insun qabla azwajihinna wa la jann, no human has been with these hur before their husbands, nor any jinn. Al-Qurtubi is shorter still: lam yamsas-hunna, has not touched them, ala ma taqaddama qablu, as was said earlier, pointing back to his comment on the first occurrence. Al-Baghawi's entry at this place repeats the words of the verse and adds nothing, so he is not named again below.",
+            "bn": "মুয়াসসার নিজের ভাষায় পুরো কথা এক বাক্যে বলেন: লাম ইয়াতা' হাউলাইল হূর ইনসুন কাবলা আযওয়াজিহিন্না ওয়ালা জান্ন। অর্থাৎ স্বামীদের আগে কোনো মানুষ এই হূরদের সঙ্গে মিলিত হয়নি, কোনো জিনও না। কুরতুবী আরও সংক্ষিপ্ত: লাম ইয়ামসাসহুন্না, তাদের স্পর্শ করেনি। সঙ্গে বলেন আলা মা তাকাদ্দামা কাবলু, যেমন আগে বলা হয়েছে। অর্থাৎ শব্দটি প্রথম যেখানে এসেছে, সেখানকার আলোচনার দিকে তিনি ইঙ্গিত করছেন। বাগাভী এ জায়গায় শুধু আয়াতের শব্দগুলো উদ্ধৃত করেছেন, কিছু যোগ করেননি। তাই সামনে তাঁর নাম আর আসবে না।"
+          },
+          {
+            "en": "So three commentators, in three wordings, say one thing: untouched. None of them lingers. The Qur'an speaks of intimate matters in words that name without describing, and the commentators kept to that register here. This page keeps to it as well. The English rendering on this site, untouched, carries the sense well; the Bengali, sparsha kareni, has not touched, does the same. The sources fetched for the verse offer nothing more on the word's meaning.",
+            "bn": "তিনজন তাফসীরকার, তিন রকম শব্দে, একই কথা বলেন: অস্পৃষ্ট। কেউই এখানে থামেন না। একান্ত বিষয়ে কুরআন এমন শব্দে কথা বলে, যা নাম নেয় কিন্তু বর্ণনায় যায় না। এ আয়াতে তাফসীরকারেরাও সেই সংযম ধরে রেখেছেন। এ পাতাও তা-ই করবে। এই সাইটের ইংরেজি অনুবাদের শব্দ untouched অর্থটা ভালোভাবেই বহন করে। বাংলা অনুবাদের 'স্পর্শ করেনি' কথাটিও তাই। এ আয়াতের জন্য সংগ্রহ করা উৎসগুলোও শব্দের অর্থ নিয়ে এর বেশি কিছু বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Them Means the Husbands",
+          "bn": "তাদের আগে মানে স্বামীদের আগে"
+        },
+        "p": [
+          {
+            "en": "Qablahum, before them, carries a masculine plural pronoun, while the women of the verse are spoken of in the feminine. So the them is not the women but others. Al-Muyassar names who they are: qabla azwajihinna, before their husbands. At-Tabari keeps the Qur'an's own word, qablahum, inside his gloss without expanding it. The same masculine plural returns two verses later, where 55:76 describes the people of these gardens as muttaki'in, reclining on green cushions. The husbands are the gardens' own people, and these women were kept for them.",
+            "bn": "কাবলাহুম, তাদের আগে। এখানে সর্বনামটি পুরুষবাচক বহুবচন, অথচ আয়াতের নারীদের কথা এসেছে স্ত্রীবাচকে। তাই এই 'তাদের' নারীরা নয়, অন্য কেউ। মুয়াসসার বলে দেন তারা কারা: কাবলা আযওয়াজিহিন্না, তাদের স্বামীদের আগে। তাবারী ব্যাখ্যার ভেতরে কুরআনের নিজের শব্দ কাবলাহুম রেখে দেন, আর খুলে বলেন না। দুই আয়াত পরে একই পুরুষবাচক বহুবচন ফিরে আসে। ৫৫:৭৬ আয়াত এই জান্নাতের বাসিন্দাদের বলে মুত্তাকিঈন, সবুজ তাকিয়ায় হেলান দেওয়া। স্বামীরাই এই বাগানের বাসিন্দা, আর এই নারীদের তাদের জন্যই রাখা হয়েছে।"
+          },
+          {
+            "en": "Insun wa la jann, a human or a jinn. A reader can notice that the surah has kept these two together all along. Its refrain speaks to two, rabbikuma, the Lord of you both. In 55:31 it calls them ath-thaqalan, the two weighty ones, and in 55:33 it addresses the company of jinn and humans. In 55:39 the very same pair, ins and jann, appears in the line about the day when neither will be asked about his sin. The pairing here belongs to that pattern. The commentaries fetched for this verse say nothing further about the jinn, and this page adds nothing to them.",
+            "bn": "ইনসুন ওয়ালা জান্ন, মানুষ বা জিন। পাঠক খেয়াল করলে দেখবেন, পুরো সূরা জুড়ে এই দুটিকে একসঙ্গে রাখা হয়েছে। সূরার প্রশ্নটি দুজনকে উদ্দেশ করে: রাব্বিকুমা, তোমাদের দুজনের রব। ৫৫:৩১ আয়াতে তাদের ডাকা হয়েছে আস-সাকালান, দুই ভারী দল বলে। ৫৫:৩৩ আয়াতে সম্বোধন জিন ও মানুষের দলকে। ৫৫:৩৯ আয়াতে হুবহু এই জোড়া, ইনস ও জান্ন, এসেছে সেই দিনের বর্ণনায়, যেদিন কাউকে তার গুনাহ সম্পর্কে জিজ্ঞেস করা হবে না। এখানকার জোড়াটি সেই ধারারই অংশ। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলো জিন নিয়ে আর কিছু বলে না, এ পাতাও কিছু যোগ করবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Clause in Two Gardens",
+          "bn": "দুই জোড়া বাগানে একই বাক্য"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's comment is brief. Of lam yatmith-hunna insun qablahum wa la jann he says: qad taqaddama mithluhu sawa'an, its like has come before, exactly. Then he names the one difference: illa annahu zada fi wasf al-awa'il, except that in describing the first ones He added ka-annahunna al-yaqutu wal-marjan, as if they were rubies and coral, the likeness of 55:58. For him the clause itself is identical in both places. What differs is what surrounds it: the women of the first pair receive a likeness of gems that this passage does not give.",
+            "bn": "ইবন কাসীরের মন্তব্য সংক্ষিপ্ত। লাম ইয়াতমিসহুন্না ইনসুন কাবলাহুম ওয়ালা জান্ন সম্পর্কে তিনি বলেন: কাদ তাকাদ্দামা মিসলুহু সাওয়াআন, এর মতো কথা আগে হুবহু এসেছে। তারপর একটিমাত্র পার্থক্যের কথা বলেন: ইল্লা আন্নাহু যাদা ফী ওয়াসফিল আওয়াইল। অর্থাৎ প্রথমদের বর্ণনায় আল্লাহ বাড়তি বলেছেন কাআন্নাহুন্নাল ইয়াকূতু ওয়াল মারজান, তারা যেন ইয়াকুত ও প্রবাল, ৫৫:৫৮ আয়াতের উপমা। তাঁর মতে বাক্যটি দুই জায়গায় অভিন্ন। পার্থক্য তার চারপাশে। প্রথম জোড়ার নারীরা রত্নের যে উপমা পেয়েছেন, এই অংশে তা নেই।"
+          },
+          {
+            "en": "Al-Qurtubi gives a reason for the repetition. Wa innama a'ada qawlahu lam yatmith-hunna li-yubayyina anna sifat al-hur al-maqsurat fil-khiyam ka-sifat al-hur al-qasirat at-tarf: the clause is said again, he writes, to show that the description of the hur kept in pavilions is like the description of the hur who restrain their glances. Then he adds a line on the pavilions: when they are kept, the pavilions are theirs in that state. Being untouched, in his reading, is what binds the two descriptions together.",
+            "bn": "কথাটা আবার বলার একটি কারণ দেখান কুরতুবী: ওয়া ইন্নামা আআদা কাওলাহু লাম ইয়াতমিসহুন্না লিইউবাইয়িনা আন্না সিফাতাল হূরিল মাকসূরাতি ফিল খিয়াম কাসিফাতিল হূরিল কাসিরাতিত তারফ। তিনি লেখেন, বাক্যটি ফিরিয়ে আনা হয়েছে এটা দেখাতে যে তাঁবুতে সুরক্ষিত হূরদের গুণ আনতনয়না হূরদের গুণেরই মতো। তারপর তাঁবু নিয়ে এক লাইন যোগ করেন: যখন তারা সুরক্ষিত থাকে, তখন সেই অবস্থায় তাঁবুগুলো তাদেরই। তাঁর পাঠে অস্পৃষ্টতাই দুই বর্ণনাকে এক সুতোয় বাঁধে।"
+          },
+          {
+            "en": "The two observations do not pull against each other. Ibn Kathir notes what the second passage lacks, the gem likeness; al-Qurtubi notes what it shares, the untouched state. Which pair's women ranks higher is a separate question, and the article on 55:72 sets out the opposing views on it, so it is not retold here. This verse simply repeats, word for word, one honour the first gardens already had.",
+            "bn": "দুই পর্যবেক্ষণ পরস্পরবিরোধী নয়। ইবন কাসীর দেখান দ্বিতীয় অংশে কী নেই, রত্নের উপমা। কুরতুবী দেখান কী আছে দুই জায়গাতেই, অস্পৃষ্টতা। কোন জোড়ার নারীদের মর্যাদা বেশি, সেটা আলাদা প্রশ্ন। ৫৫:৭২ আয়াতের প্রবন্ধে এ নিয়ে বিপরীত মতগুলো তুলে ধরা হয়েছে, তাই এখানে আবার বলা হবে না। এ আয়াত শুধু প্রথম দুই জান্নাতের একটি সম্মান হুবহু আবার উল্লেখ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kasra or Damma on the Mim",
+          "bn": "মীমে যের, নাকি পেশ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari turns to the reading. Qurra' al-amsar, the readers of the great cities, read lam yatmith-hunna with a kasra on the mim, both here and in the earlier place. Al-Kisa'i, he reports, used to read one of the two with a kasra and the other with a damma. Al-Qurtubi gives the same main picture: the reading of the generality, qira'at al-amma, is yatmith-hunna with a kasra. Then he names others who read differently, and here his account carries more names than at-Tabari's.",
+            "bn": "এরপর তাবারী আসেন পাঠরীতির প্রশ্নে। কুররাউল আমসার, অর্থাৎ বড় শহরগুলোর কারীরা, লাম ইয়াতমিসহুন্না পড়তেন মীমে যের দিয়ে, এখানে এবং আগের জায়গাতেও। তিনি জানান, কিসাঈ দুটির একটি যের দিয়ে আর অন্যটি পেশ দিয়ে পড়তেন। কুরতুবীর বর্ণনাতেও মূল ছবি একই: সাধারণের পাঠ, কিরাআতুল আম্মাহ, হলো যের দিয়ে ইয়াতমিসহুন্না। তারপর তিনি তাদের নাম বলেন যারা ভিন্নভাবে পড়েছেন। এখানে তাঁর বর্ণনায় তাবারীর চেয়ে বেশি নাম আছে।"
+          },
+          {
+            "en": "Abu Haywah ash-Shami, Talhah ibn Musarrif, al-A'raj, and ash-Shirazi reporting from al-Kisa'i, al-Qurtubi says, read it with a damma in both places: yatmuth-hunna. Al-Kisa'i himself, in al-Qurtubi's main account, would read one with a kasra and the other with a damma, and leave the choice open: when he read the first with a damma he read the second with a kasra, and when he read the first with a kasra he read the second with a damma. So two reports stand under al-Kisa'i's name, and al-Qurtubi gives both.",
+            "bn": "কুরতুবী বলেন, আবু হাইওয়াহ আশ-শামী, তালহা ইবন মুসাররিফ, আল-আ'রাজ, আর কিসাঈ থেকে শীরাযীর বর্ণনা অনুযায়ী, দুই জায়গাতেই পেশ দিয়ে পড়া হয়েছে: ইয়াতমুসহুন্না। আর কুরতুবীর মূল বর্ণনায় কিসাঈ নিজে একটি যের দিয়ে, অন্যটি পেশ দিয়ে পড়তেন, এবং বেছে নেওয়ার সুযোগ রাখতেন। প্রথমটি পেশ দিয়ে পড়লে দ্বিতীয়টি পড়তেন যের দিয়ে। প্রথমটি যের দিয়ে পড়লে দ্বিতীয়টি পড়তেন পেশ দিয়ে। ফলে কিসাঈর নামে দুটি বর্ণনা দাঁড়ায়, আর কুরতুবী দুটিই উল্লেখ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Behind 'Ali's Companions, Behind 'Abdullah's",
+          "bn": "আলী ও আবদুল্লাহর সঙ্গীদের পেছনে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds that the alternating reading was that of Abu Ishaq as-Sabi'i, and he quotes Abu Ishaq's explanation of it. Kuntu usalli khalfa ashabi Aliyyin fa-yarfa'una al-mim, wa kuntu usalli khalfa ashabi Abdillahi fa-yaksirunaha: I used to pray behind the companions of 'Ali (RA), and they read the mim with a damma, and I used to pray behind the companions of 'Abdullah, and they read it with a kasra. Fa-sta'mala al-Kisa'i al-atharayn, al-Qurtubi concludes: so al-Kisa'i used both reports.",
+            "bn": "কুরতুবী আরও জানান, পালাক্রমে পড়ার এই রীতি ছিল আবু ইসহাক আস-সাবিঈরও, আর তিনি আবু ইসহাকের নিজের ব্যাখ্যা উদ্ধৃত করেন: কুনতু উসাল্লী খালফা আসহাবি আলিয়্যিন ফাইয়ারফাঊনাল মীম, ওয়া কুনতু উসাল্লী খালফা আসহাবি আবদিল্লাহি ফাইয়াকসিরূনাহা। আমি আলী (রাঃ)-এর সঙ্গীদের পেছনে নামায পড়তাম, তারা মীমে পেশ দিয়ে পড়তেন। আবার আবদুল্লাহর সঙ্গীদের পেছনে নামায পড়তাম, তারা যের দিয়ে পড়তেন। কুরতুবী উপসংহার টানেন: ফাসতা'মালাল কিসাঈ আল-আসারাইন, তাই কিসাঈ দুটি বর্ণনাই কাজে লাগিয়েছেন।"
+          },
+          {
+            "en": "Wa huma lughatani, al-Qurtubi goes on: they are two dialects, tamatha and tamutha, like other verbs read both ways, such as ya'rishun and ya'kifun. Whoever reads with a damma, he says, does so to bring the two dialects together; whoever reads with a kasra does so because it is al-lugha as-sa'ira, the form in common use. In his account, then, the difference lies in the voicing of one vowel within one word, a difference between the speech of two groups of Arabs, and the word means the same either way.",
+            "bn": "কুরতুবী আরও বলেন: ওয়া হুমা লুগাতান, এ দুটি দুই আঞ্চলিক রূপ, তামাসা ও তামুসা। যেমন আরও কিছু ক্রিয়া দুইভাবেই পড়া হয়, ইয়া'রিশূন ও ইয়া'কিফূন তার উদাহরণ। তাঁর ভাষায়, যে পেশ দিয়ে পড়ে, সে দুই রূপকে এক জায়গায় আনতে চায়। আর যে যের দিয়ে পড়ে, সে তা করে কারণ এটাই আল-লুগাতুস সাইরা, প্রচলিত রূপ। তাঁর বর্ণনায় পার্থক্যটা তাই একটি শব্দের ভেতরের একটি স্বরের উচ্চারণে, আরবদের দুই দলের ভাষার পার্থক্য। অর্থ দুইভাবেই এক।"
+          },
+          {
+            "en": "At-Tabari takes a position. Wa as-sawab min al-qira'ati fi dhalika ma alayhi qurra' al-amsar, the correct reading here is the one the city readers follow, li-annaha al-lugha al-fasiha, wal-kalam al-mashhur min kalam al-Arab: because it is the eloquent dialect and the well-known speech of the Arabs. That preference is his. Al-Qurtubi, for his part, records the damma readers and al-Kisa'i's alternation without calling them wrong, and calls the kasra the form in common use. Both men agree on which reading is the common one.",
+            "bn": "তাবারী একটি অবস্থান নেন: ওয়াস সাওয়াবু মিনাল কিরাআতি ফী যালিকা মা আলাইহি কুররাউল আমসার। অর্থাৎ এখানে সঠিক পাঠ সেটাই, যা শহরের কারীরা অনুসরণ করেন, লিআন্নাহাল লুগাতুল ফাসীহা ওয়াল কালামুল মাশহূর মিন কালামিল আরব: কারণ এটাই বিশুদ্ধ রূপ, আরবদের সুপরিচিত ভাষা। এটা তাবারীর নিজস্ব পছন্দ। কুরতুবী অন্যদিকে পেশ দিয়ে পড়া কারীদের আর কিসাঈর পালাক্রমের কথা উল্লেখ করেন, ভুল বলেন না, শুধু যেরকে প্রচলিত রূপ বলেন। কোন পাঠটি সাধারণ, সে বিষয়ে দুজনেই একমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Silent on Hadith and Occasion",
+          "bn": "হাদীস ও প্রেক্ষাপটে নীরব"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs fetched for this verse attaches a hadith to it, so this page quotes none, and none reports an occasion of revelation for it. Three other entries filed under 55:74 turn out to be about other verses. As-Sa'di quotes this verse together with the refrain and then comments only on the cushions and carpets of 55:76 and on how the two pairs of gardens compare. Ma'arif al-Qur'an's text in this slot explains only 55:70. The abridged English Ibn Kathir in this slot covers an earlier group of verses. None of the three is used here.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই এ পাতায় কোনো হাদীস উদ্ধৃত হয়নি, আর কোনোটিতে আয়াতটি নাযিলের প্রেক্ষাপটও বর্ণিত হয়নি। ৫৫:৭৪ আয়াতের নামে রাখা আরও তিনটি ভুক্তি আসলে অন্য আয়াত নিয়ে। সা'দী এই আয়াত ও প্রশ্নটি একসঙ্গে উদ্ধৃত করে মন্তব্য করেন শুধু ৫৫:৭৬ আয়াতের তাকিয়া ও গালিচা নিয়ে, আর দুই জোড়া জান্নাতের তুলনা নিয়ে। এই জায়গায় মাআরিফুল কুরআনের লেখা শুধু ৫৫:৭০ আয়াতের ব্যাখ্যা। আর এখানে সংক্ষিপ্ত ইংরেজি ইবন কাসীর আগের একগুচ্ছ আয়াত নিয়ে। এ তিনটির কোনোটি এখানে ব্যবহার করা হয়নি।"
+          },
+          {
+            "en": "Something else needs saying plainly. The verse describes the women of Paradise, as the text describes them, and it is a promise about the next world. It is not a measure for this world. It licenses no judgement of any living woman by her past, no ranking of a wife, a divorcee or a widow by whether she married before, and no contempt for anyone at all. Whoever turns this verse into a yardstick for people has taken a gift Allah describes for the Hereafter and made it a tool for wounding others here.",
+            "bn": "আরেকটি কথা সোজাসুজি বলা দরকার। আয়াতটি জান্নাতের নারীদের বর্ণনা দেয়, ঠিক যেভাবে কুরআন তাদের বর্ণনা করেছে। এটা পরকালের প্রতিশ্রুতি, এ দুনিয়ার মাপকাঠি নয়। কোনো জীবিত নারীকে তার অতীত দিয়ে বিচার করার অনুমতি এ আয়াত দেয় না। আগে বিয়ে হয়েছিল কি না, সেই হিসাবে কোনো স্ত্রী, তালাকপ্রাপ্তা বা বিধবাকে ছোট-বড় করার অনুমতিও দেয় না। কাউকে তুচ্ছ করার অনুমতি তো নয়ই। যে এ আয়াতকে মানুষ মাপার গজ বানায়, সে আল্লাহর বর্ণিত পরকালের এক নিয়ামতকে দুনিয়ায় অন্যকে আঘাত করার হাতিয়ার বানিয়ে ফেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Whole, and Keeping Whole",
+          "bn": "অক্ষত রাখা, অক্ষত থাকা"
+        },
+        "p": [
+          {
+            "en": "Then the refrain comes back at 55:75: so which of the favours of your Lord would you deny? The favour named in this verse is that what the people of Paradise receive is kept for them and given whole. The second pair of gardens is the lower one, yet at this point the surah does not lower its description at all. It repeats, without changing a letter, what it said of the first pair at 55:56. Even below the highest rank, the gift is complete.",
+            "bn": "তারপর ৫৫:৭৫ আয়াতে প্রশ্নটি ফিরে আসে: অতএব তোমরা তোমাদের রবের কোন কোন নিয়ামত অস্বীকার করবে? এ আয়াতে যে নিয়ামতের কথা, তা হলো জান্নাতবাসীরা যা পান তা তাদের জন্যই রাখা, আর তা আসে অক্ষত অবস্থায়। দ্বিতীয় দুই জান্নাত নিচের স্তরের। তবু এখানে এসে সূরাটি বর্ণনা একটুও নামায় না। প্রথম জোড়া সম্পর্কে ৫৫:৫৬ আয়াতে যা বলেছিল, একটি হরফও না বদলে তা-ই আবার বলে। সর্বোচ্চ স্তরের নিচেও দান পূর্ণ।"
+          },
+          {
+            "en": "The commentators stop at the meaning and the reading, and this page draws no ruling from the verse. But a reader may still hear a question in it. In this life Allah tells believing men, in 24:30, to lower their gaze and guard their chastity, and in 24:31 tells believing women the same. What is kept whole for the believer there is matched by what the believer is asked to keep whole here. That is a reflection, not a claim that the verse makes one the price of the other.",
+            "bn": "তাফসীরকারেরা অর্থ আর পাঠরীতিতেই থেমেছেন, আর এ পাতাও আয়াত থেকে কোনো বিধান বের করছে না। তবু পাঠক এর ভেতরে একটি প্রশ্ন শুনতে পারেন। এ দুনিয়ায় আল্লাহ ২৪:৩০ আয়াতে মুমিন পুরুষদের বলেছেন দৃষ্টি নিচু রাখতে আর লজ্জাস্থান হেফাজত করতে। ২৪:৩১ আয়াতে মুমিন নারীদেরও একই কথা বলেছেন। সেখানে মুমিনের জন্য যা অক্ষত রাখা, তার পাশে আছে এখানে মুমিনকে যা অক্ষত রাখতে বলা হয়েছে। এটা একটি ভাবনা মাত্র। আয়াতটি একটিকে অন্যটির দাম বলে ঘোষণা করছে, এমন দাবি এখানে নেই।"
+          },
+          {
+            "en": "So the verse leaves two things with its reader. The first is gratitude for a promise repeated word for word, as if to say the honour given to the first gardens has not been forgotten in the second. The second is a quiet look at oneself: at the gaze, the private life, the loyalties a person has been trusted with, and at whether they are being guarded or spent. Neither requires a story beyond the six words. The surah has already said them twice, and the refrain asks once more which favour could be denied.",
+            "bn": "আয়াতটি তাই পাঠকের কাছে দুটি জিনিস রেখে যায়। প্রথমটি কৃতজ্ঞতা, হুবহু দুবার বলা এক প্রতিশ্রুতির জন্য। যেন বলা হচ্ছে, প্রথম জান্নাতগুলোকে যে সম্মান দেওয়া হয়েছিল, দ্বিতীয়গুলোতে তা ভোলা হয়নি। দ্বিতীয়টি নিজের দিকে এক নীরব দৃষ্টি। নিজের চোখ, একান্ত জীবন, যে আনুগত্যের আমানত আমাকে দেওয়া হয়েছে, সেগুলো আমি আগলে রাখছি, নাকি খরচ করে ফেলছি? এর কোনোটির জন্যই ছয়টি শব্দের বাইরে কোনো কাহিনি লাগে না। সূরাটি কথাগুলো দুবার বলেছে, আর প্রশ্নটি আরেকবার জানতে চায়, কোন নিয়ামত অস্বীকার করা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "55:76": {
     "sections": [
       {

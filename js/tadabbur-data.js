@@ -39071,6 +39071,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Guard your gaze and keep your heart for what is yours: Paradise honours those who feared standing before their Lord with a faithfulness that never wanders.",
     "lessonBn": "দৃষ্টি সংযত রাখুন, আর হৃদয় রাখুন যা আপনার তার জন্য। রবের সামনে দাঁড়ানোর ভয় যারা করেছে, জান্নাত তাদের সম্মান জানায় এমন বিশ্বস্ততা দিয়ে, যা কখনো অন্যদিকে যায় না।"
+  },
+  "55:74": {
+    "reflectionEn": "After the pavilions come six words: untouched before them by man or jinn. The surah has said them already, of the first pair of gardens, and now says them again of the second, lower pair, without changing a letter. What is promised there is kept for its people and given to them whole. The verse speaks of Paradise and of no one in this world, so it is no measure for judging any person. It does ask me about my side of the promise. Allah has told believers, men and women, to lower their gaze and guard their chastity. What am I keeping whole for Him, and what have I already let be handled carelessly?",
+    "reflectionBn": "তাঁবুর কথার পরেই আসে ছয়টি শব্দ: তাদের আগে কোনো মানুষ বা জিন তাদের স্পর্শ করেনি। প্রথম দুই জান্নাতের বর্ণনায় সূরাটি কথাটা একবার বলেছে। এখন দ্বিতীয়, নিচের দুই জান্নাতের বেলায় হুবহু আবার বলছে, একটি হরফও না বদলে। সেখানে যা প্রতিশ্রুত, তা তার মানুষদের জন্যই রাখা, তাদের হাতে আসে অক্ষত অবস্থায়। আয়াতটি জান্নাতের কথা বলছে, এ দুনিয়ার কারও কথা নয়। তাই কাউকে বিচার করার মাপকাঠি এটা নয়। তবে প্রতিশ্রুতির আমার দিকটা নিয়ে আয়াতটি আমাকে প্রশ্ন করে। আল্লাহ মুমিন নারী-পুরুষ সবাইকে দৃষ্টি নিচু রাখতে আর লজ্জাস্থান হেফাজত করতে বলেছেন। আমি তাঁর জন্য কী অক্ষত রাখছি? আর কোনটা ইতিমধ্যে অযত্নে নষ্ট হতে দিয়েছি?",
+    "pointsEn": [
+      "When the Qur'an repeats a promise word for word, do I hear it as filler, or as the same honour given a second time?",
+      "What in my life have I kept whole for Allah's sake, and what have I let be handled carelessly?",
+      "Do I guard my gaze and my private life as a trust from Allah, or as a rule I merely put up with?",
+      "This verse names jinn beside humans, as the whole surah addresses both. Do I hear its speech as meant for me in person?",
+      "Have I ever measured someone's worth by their past, when the verse speaks only of Paradise?"
+    ],
+    "pointsBn": [
+      "কুরআন যখন কোনো প্রতিশ্রুতি হুবহু আবার বলে, আমি কি তাকে বাড়তি কথা ভাবি, নাকি একই সম্মান দ্বিতীয়বার দেওয়া হচ্ছে বলে শুনি?",
+      "আমার জীবনে আল্লাহর জন্য কী আমি অক্ষত রেখেছি, আর কী অযত্নে হাতবদল হতে দিয়েছি?",
+      "দৃষ্টি আর একান্ত জীবনকে আমি কি আল্লাহর দেওয়া আমানত হিসেবে আগলে রাখি, নাকি শুধু মেনে নিতে হয় এমন এক নিয়ম ভাবি?",
+      "আয়াতটি মানুষের পাশে জিনের নামও নেয়, যেমন পুরো সূরাটি দুই দলকেই সম্বোধন করে। এর কথা কি আমি নিজের উদ্দেশে বলা বলে শুনি?",
+      "আয়াতটি তো শুধু জান্নাতের কথা বলে। তবু কখনো কি আমি কারও অতীত দিয়ে তার মূল্য মেপেছি?"
+    ],
+    "lessonEn": "Paradise keeps its gifts whole for its people; guard your own gaze and chastity now as a trust, and judge no one by this verse.",
+    "lessonBn": "জান্নাত তার মানুষদের জন্য নিজের নিয়ামত অক্ষত রাখে। আপনিও এখন নিজের দৃষ্টি ও লজ্জাস্থান আমানত হিসেবে হেফাজত করুন, আর এ আয়াত দিয়ে কাউকে বিচার করবেন না।"
   }
 };
 
