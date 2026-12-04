@@ -5771,6 +5771,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:119": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Finger Pointed Inward",
+          "bn": "আঙুল নিজেদের দিকেই"
+        },
+        "p": [
+          {
+            "en": "Ha antum ula'i: here you are, those. The verse opens by pointing, and the finger is aimed first at the believers themselves. Al-Baghawi takes the phrase apart: ha calls for attention, antum addresses the listeners, and ula'i names those pointed at, so the sense is, you, O believers. The verse before it, 3:118, had forbidden taking as a bitanah, an intimate who sees into a person's inner affairs, anyone from outside the believers' own ranks, since such people spare no effort to ruin them.",
+            "bn": "হা আনতুম উলা-ই: এই তো তোমরা, সেই লোকেরা। আয়াতটি শুরু হয় ইশারা দিয়ে, আর ইশারা প্রথমে মু'মিনদের দিকেই। বাগাভী শব্দগুলো আলাদা করে দেখান। হা হলো সজাগ করার ডাক, আনতুম দিয়ে শ্রোতাদের সম্বোধন, আর উলা-ই দিয়ে যাদের দিকে ইশারা তাদের বোঝানো। অর্থ দাঁড়ায়: হে মু'মিনগণ, তোমরাই। আগের আয়াত ৩:১১৮ নিষেধ করেছিল মু'মিনদের নিজেদের লোক ছাড়া বাইরের কাউকে বিতানা বানাতে। বিতানা মানে এমন অন্তরঙ্গ, যে মানুষের ভেতরের খবর জানে। কারণ এরা ক্ষতি করতে কোনো চেষ্টা বাকি রাখে না।"
+          },
+          {
+            "en": "Now the reason for that ban is set before the believers like evidence. The Muyassar opens its gloss with that very word: here is the proof of your error in loving them. As-Sa'di reads the verse as Allah stirring the believers to be on their guard and making plain how deep the hostility runs. The verse then moves in four steps: love that is not returned, faith in the whole Book set against faith in part, a public 'we believe' set against a private rage, and a command to die in that rage, sealed by Allah's knowledge of what hearts hold.",
+            "bn": "এবার সেই নিষেধের কারণটা মু'মিনদের সামনে প্রমাণের মতো সাজিয়ে রাখা হলো। মুয়াসসার তার ব্যাখ্যা শুরুই করে এই শব্দে: এই হলো তাদের ভালোবাসায় তোমাদের ভুলের প্রমাণ। সা'দীর পাঠে আল্লাহ এখানে মু'মিনদের সতর্ক হতে উদ্বুদ্ধ করছেন, আর দেখিয়ে দিচ্ছেন শত্রুতা কত গভীর। আয়াত এগোয় চারটি ধাপে। প্রথমে এমন ভালোবাসা, যার জবাব আসে না। তারপর পুরো কিতাবে ঈমানের পাশে আংশিক ঈমান। তারপর প্রকাশ্যে 'আমরা ঈমান এনেছি', আর আড়ালে রাগ। শেষে সেই রাগেই মরার আদেশ, যার উপর মোহর হয়ে আছে অন্তরের খবর রাখা আল্লাহর জ্ঞান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hypocrites, or Old Allies?",
+          "bn": "মুনাফিক, নাকি পুরোনো মিত্র?"
+        },
+        "p": [
+          {
+            "en": "Who are the ones the believers love? Ibn Kathir answers: the hypocrites, loved for the faith they displayed, while they loved the believers neither inwardly nor outwardly. As-Sa'di calls them hypocrites from among the People of the Book. Al-Qurtubi gives the same answer from Abu l-'Aliya and Muqatil, with its proof inside the verse: the next clause has them say 'we believe' on meeting the Muslims. Al-Baghawi also cites Muqatil: hypocrites loved for the faith they showed, by believers who did not know their hearts.",
+            "bn": "মু'মিনরা যাদের ভালোবাসে, তারা কারা? ইবন কাসীরের জবাব: মুনাফিকরা। তারা ঈমান প্রকাশ করত বলে মু'মিনরা তাদের ভালোবাসত, অথচ তারা ভেতরে-বাইরে কোথাও মু'মিনদের ভালোবাসত না। সা'দী তাদের বলেন আহলে কিতাবের মধ্যকার মুনাফিক। কুরতুবীও আবুল আলিয়া ও মুকাতিলের বরাতে একই জবাব দেন, আর প্রমাণ আনেন আয়াতের ভেতর থেকেই: পরের অংশেই তো আছে, মুসলিমদের সঙ্গে দেখা হলে তারা বলে, আমরা ঈমান এনেছি। বাগাভীও মুকাতিলের কথা আনেন: এরা মুনাফিক, ঈমান দেখাত বলে মু'মিনরা তাদের ভালোবাসত, তাদের অন্তরে কী আছে না জেনেই।"
+          },
+          {
+            "en": "The other side names a different group. Al-Qurtubi reports that it is said the Jews are meant, and adds that most held this view. Al-Baghawi makes it his main gloss: you love these Jews whom you were forbidden to take as intimates, because of the ties of kinship, nursing and marriage that ran between you, and they do not love you, because of the difference of religion. On this reading the love was not won by pretence. It grew out of old family bonds, and the verse asks the believers to see where those bonds now stood.",
+            "bn": "অন্য পক্ষ আরেক দলের নাম নেয়। কুরতুবী জানান, বলা হয়েছে এখানে ইহুদিদের কথা বলা হচ্ছে, আর যোগ করেন যে অধিকাংশের মত এটাই। বাগাভী এটাকেই তাঁর মূল ব্যাখ্যা বানান। তোমরা এই ইহুদিদের ভালোবাসো, যাদের অন্তরঙ্গ বানাতে নিষেধ করা হয়েছে, কারণ তোমাদের মধ্যে আত্মীয়তা, দুধসম্পর্ক আর বৈবাহিক বন্ধন ছিল। আর তারা তোমাদের ভালোবাসে না, কারণ দ্বীন আলাদা। এই পাঠে ভালোবাসাটা ভানের জোরে আদায় হয়নি। জন্মেছিল পুরোনো পারিবারিক বাঁধন থেকে। আয়াত মু'মিনদের দেখতে বলছে, সেই বাঁধন এখন কোথায় দাঁড়িয়ে।"
+          },
+          {
+            "en": "At-Tabari's text filed under this verse covers only 3:118, so it holds nothing from him on these words. There he relays from Ibn 'Abbas, through Ibn Ishaq, that some Muslim men kept up ties with Jewish men from pre-Islamic neighbourliness and alliance, and that Allah forbade such intimacy in a passage running down to 'and you believe in the Book, all of it.' Another chain to Ibn 'Abbas, with Mujahid, Qatada, as-Suddi and Ibn Zayd, names the hypocrites. At-Tabari himself chose the covenanted Jews living among the believers. Both readings stand.",
+            "bn": "এই আয়াতের ঘরে তাবারীর যে লেখা রাখা আছে, তা আসলে কেবল ৩:১১৮-এর আলোচনা। তাই এই শব্দগুলো নিয়ে তাঁর কিছু সেখানে নেই। সেখানে তিনি ইবন ইসহাকের সূত্রে ইবন আব্বাস (রাঃ)-এর বর্ণনা আনেন। ইসলামের আগের প্রতিবেশিতা আর মৈত্রীর সুবাদে কিছু মুসলিম পুরুষ কিছু ইহুদি পুরুষের সঙ্গে সম্পর্ক রেখে চলছিলেন। আল্লাহ সেই অন্তরঙ্গতা নিষেধ করলেন এমন অংশে, যা গিয়ে থামে 'আর তোমরা পুরো কিতাবে ঈমান রাখো' পর্যন্ত। ইবন আব্বাস (রাঃ)-এর আরেক সূত্র, সঙ্গে মুজাহিদ, কাতাদা, সুদ্দী ও ইবন যায়দ, মুনাফিকদের নাম নেয়। তাবারী নিজে বেছে নেন মু'মিনদের মাঝে বাস করা চুক্তিবদ্ধ ইহুদিদের। দুই পাঠই টিকে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clear Dealing Met With Guile",
+          "bn": "খোলা মনের জবাবে ছলনা"
+        },
+        "p": [
+          {
+            "en": "What kind of love is meant? Al-Qurtubi says mahabba here means musafat, dealing in clear, unclouded sincerity: you Muslims deal sincerely with them, and their hypocrisy keeps them from dealing sincerely with you. He adds a second explanation, introduced with 'it is said': you want Islam for them, and they want disbelief for you. On that reading the believers' love is a wish for the other's deepest good, and what comes back is the wish that the believers lose the very thing they hoped to share.",
+            "bn": "এখানে কোন ভালোবাসার কথা? কুরতুবী বলেন, মাহাব্বা এখানে মুসাফাতের অর্থে, অর্থাৎ খোলা, পরিষ্কার মনে আচরণ করা। তোমরা মুসলিমরা তাদের সঙ্গে আন্তরিক আচরণ করো, আর মুনাফিকির কারণে তারা তোমাদের সঙ্গে আন্তরিক নয়। তারপর 'বলা হয়েছে' বলে তিনি দ্বিতীয় ব্যাখ্যা দেন: তোমরা তাদের জন্য ইসলাম চাও, আর তারা তোমাদের জন্য কুফর চায়। এই পাঠে মু'মিনদের ভালোবাসা মানে অন্যের সবচেয়ে গভীর কল্যাণ কামনা। আর ফিরে আসে এমন কামনা, যাতে মু'মিনরা ঠিক সেই জিনিসটাই হারায়, যা তারা অন্যকে দিতে চেয়েছিল।"
+          },
+          {
+            "en": "The Muyassar puts it in plain terms: you love them and treat them kindly, while they do not love you and carry enmity and hatred towards you. Ibn Kathir stresses how complete the gap was, with no love from them inwardly or outwardly. Read beside 3:118, the error the Muyassar names lies in trust more than warmth: the bitanah of that verse is the confidant who learns your secrets, and the harm lies in handing them to a hidden opponent on the strength of a friendly face.",
+            "bn": "মুয়াসসার সোজা কথায় বলে: তোমরা তাদের ভালোবাসো, তাদের সঙ্গে সদাচরণ করো, অথচ তারা তোমাদের ভালোবাসে না, বরং বুকে শত্রুতা আর বিদ্বেষ পুষে রাখে। ফারাকটা কত পুরো, ইবন কাসীর তা জোর দিয়ে বলেন: তাদের দিক থেকে ভালোবাসা নেই, ভেতরেও না, বাইরেও না। ৩:১১৮-এর পাশে রেখে পড়লে মুয়াসসার যে ভুলের কথা বলে, তা উষ্ণতার চেয়ে বেশি আস্থার জায়গায়। ওই আয়াতের বিতানা হলো সেই অন্তরঙ্গ, যে আপনার গোপন কথা জেনে যায়। ক্ষতিটা হলো শুধু হাসিমুখ দেখে সেই গোপন কথা এমন কারও হাতে তুলে দেওয়া, যে আড়ালে বিপক্ষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Book, Theirs Among Them",
+          "bn": "সব কিতাব, তাদেরটাও"
+        },
+        "p": [
+          {
+            "en": "Wa tu'minuna bil-kitabi kullih: and you believe in the Book, all of it. Ibn Kathir gives two readings. In his own words, you have no doubt or hesitation about any part of it, while they live with doubt, suspicion and confusion. Then he brings Ibn Ishaq's report from Ibn 'Abbas, which at-Tabari also recorded: you believe in your Book and in theirs and in the books that came before, while they disbelieve in your Book. So, the report concludes, you have more right to resent them than they have to resent you.",
+            "bn": "ওয়া তু'মিনূনা বিল-কিতাবি কুল্লিহ: আর তোমরা পুরো কিতাবে ঈমান রাখো। ইবন কাসীর দুটি পাঠ দেন। তাঁর নিজের কথায়, কিতাবের কোনো অংশ নিয়ে তোমাদের মনে সন্দেহ বা দ্বিধা নেই, অথচ তারা সন্দেহ, সংশয় আর দিশাহারা অবস্থায় আছে। তারপর তিনি ইবন ইসহাকের সূত্রে ইবন আব্বাস (রাঃ)-এর বর্ণনা আনেন, যা তাবারীও লিপিবদ্ধ করেছেন। তোমরা ঈমান রাখো তোমাদের কিতাবে, তাদের কিতাবে, আর আগের সব কিতাবে। অথচ তারা তোমাদের কিতাব অস্বীকার করে। বর্ণনাটির উপসংহার: কাজেই তাদের প্রতি বিরূপ হওয়ার অধিকার তোমাদেরই বেশি, তোমাদের প্রতি তাদের নয়।"
+          },
+          {
+            "en": "Al-Qurtubi makes the grammatical point behind that report: al-kitab here is a genus noun, standing for every book of its kind, and he quotes Ibn 'Abbas as saying it means the books. Those he has in view believe in only some of them, and he points to 2:91. As-Sa'di reads it the same way, the whole class of books Allah sent down to His prophets, while the others do not believe in yours. The Muyassar says all the revealed books, theirs among them, and al-Baghawi simply says the books, all of them.",
+            "bn": "ওই বর্ণনার পেছনের ব্যাকরণগত কথাটা কুরতুবী খুলে বলেন। আল-কিতাব এখানে জাতিবাচক বিশেষ্য, অর্থাৎ এ শ্রেণির সব কিতাব। তিনি ইবন আব্বাস (রাঃ)-এর কথা উদ্ধৃত করেন: এর মানে কিতাবগুলো। তিনি যাদের কথা ভাবছেন, তারা কেবল কিছু কিতাবে ঈমান রাখে, আর এ প্রসঙ্গে তিনি ২:৯১ আয়াতের দিকে ইঙ্গিত করেন। সা'দীর পাঠও একই। আল্লাহ তাঁর নবীদের উপর যত কিতাব নাযিল করেছেন, তার পুরো শ্রেণি। আর তারা তোমাদের কিতাবে ঈমান রাখে না। মুয়াসসার বলে, নাযিল হওয়া সব কিতাব, তাদেরটাও তার মধ্যে। বাগাভী সংক্ষেপে বলেন: সব কিতাব।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws out the strangeness of it. The believers accept every scripture without reservation as to whom it addressed, when it came down or which prophet received it, while the others accept neither their Book nor their Prophet ﷺ. By rights, it says, the others should have been the affectionate ones and the believers the cool ones; what is happening is the reverse. The verse does not tell the believers to trade their goodwill for coldness. It tells them to see the asymmetry clearly before they trust.",
+            "bn": "ব্যাপারটা যে কত অদ্ভুত, মাআরিফুল কুরআন তা দেখিয়ে দেয়। মু'মিনরা প্রতিটি আসমানি কিতাব মেনে নেয় কোনো শর্ত ছাড়া। কাকে সম্বোধন করে নাযিল হলো, কবে হলো, কোন নবীর উপর হলো, এসব নিয়ে তাদের আপত্তি নেই। অথচ অন্যরা তাদের কিতাবও মানে না, তাদের নবী ﷺ-কেও না। মাআরিফুল কুরআনের মতে, হওয়া উচিত ছিল উল্টোটা: স্নেহ দেখাবে ওরা, আর ঠান্ডা থাকবে মু'মিনরা। ঘটছে ঠিক বিপরীত। আয়াত মু'মিনদের সদিচ্ছা ছেড়ে শীতলতা ধরতে বলছে না। বলছে, আস্থা রাখার আগে এই অসমতাটা পরিষ্কার চোখে দেখে নাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word in Company",
+          "bn": "মজলিসে এক কথা"
+        },
+        "p": [
+          {
+            "en": "Wa idha laqukum qalu amanna: and when they meet you, they say, we believe. Al-Qurtubi specifies what they claimed to believe: in Muhammad ﷺ, and that he is the Messenger of Allah. The Muyassar inserts a single word into the sentence, nifaqan, out of hypocrisy: we believe and we affirm. Ibn Kathir calls this the settled way of the hypocrites. They show the believers faith and affection, while inwardly they are the opposite in every respect, and the verse names exactly what happens once the company breaks up.",
+            "bn": "ওয়া ইযা লাকূকুম কালূ আমান্না: আর যখন তোমাদের সঙ্গে দেখা হয়, তারা বলে, আমরা ঈমান এনেছি। কিসে ঈমান, কুরতুবী তা নির্দিষ্ট করে দেন: মুহাম্মাদ ﷺ-এর উপর, আর তিনি যে আল্লাহর রাসূল সে কথায়। মুয়াসসার বাক্যের ভেতর একটিমাত্র শব্দ ঢুকিয়ে দেয়, নিফাকান, অর্থাৎ মুনাফিকি করে: আমরা ঈমান এনেছি, সত্য বলে মেনেছি। ইবন কাসীর এটাকে মুনাফিকদের বাঁধা স্বভাব বলেন। তারা মু'মিনদের সামনে ঈমান আর আন্তরিকতা দেখায়, অথচ ভেতরে সব দিক থেকে তার উল্টো। আর মজলিস ভাঙার পর কী হয়, আয়াত ঠিক সেটাই বলে দেয়।"
+          },
+          {
+            "en": "Wa idha khalaw: and when they are alone, which al-Baghawi explains as alone with each other. Al-Qurtubi gives their talk in that private room: do you not see how these people have risen and grown in number? Al-Baghawi and the Muyassar trace the rage to the harmony of the believers and the unity of their word; the Muyassar adds the grief on their faces at the strength Islam had gained and their own humbling by it. Ibn Kathir calls this the most extreme rage and fury.",
+            "bn": "ওয়া ইযা খালাও: আর যখন তারা একা হয়। বাগাভী ব্যাখ্যা করেন, একে অপরের সঙ্গে একান্তে। সেই আড়ালের ঘরে তাদের কথাবার্তা কুরতুবী তুলে ধরেন: দেখছ না, এরা কেমন মাথা তুলেছে, সংখ্যায় কত বেড়েছে? বাগাভী আর মুয়াসসার রাগের কারণ খোঁজেন মু'মিনদের মিলমিশে, আর এক কথায় তাদের এক হয়ে থাকায়। মুয়াসসার আরও বলে, তখন তাদের চেহারায় দুঃখ ফুটে ওঠে, কারণ ইসলাম শক্তি পেয়েছে আর তা দিয়ে তারা নিজেরা ছোট হয়ে গেছে। ইবন কাসীর একে বলেন রাগ আর ক্ষোভের চরম রূপ।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes a particular group in Madinah in the Prophet's time, hypocrites or covenanted neighbours, and what they said behind closed doors. It licenses nothing against any living person or community, and it makes no Jew, Christian or neighbour of another faith into a hidden enemy. The same surah has just praised an upright community among the People of the Book in 3:113 to 3:115. The verse warns about a type of heart; it passes no verdict on a people.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর সময়ে মদীনার একটি নির্দিষ্ট দলের বর্ণনা দেয়, মুনাফিক অথবা চুক্তিবদ্ধ প্রতিবেশী, আর বলে বন্ধ দরজার আড়ালে তারা কী বলত। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কোনো ইহুদি, খ্রিস্টান বা ভিন্ন ধর্মের প্রতিবেশীকে গোপন শত্রু বানিয়ে দেয় না। এই সূরাই ঠিক আগে ৩:১১৩ থেকে ৩:১১৫ আয়াতে আহলে কিতাবের মধ্যকার এক সৎ দলের প্রশংসা করেছে। আয়াত সতর্ক করে এক ধরনের অন্তর নিয়ে, কোনো জাতির উপর রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Teeth Closing on Fingertips",
+          "bn": "আঙুলের ডগায় দাঁতের চাপ"
+        },
+        "p": [
+          {
+            "en": "'Addu 'alaykumu l-anamila mina l-ghayz: they bite their anamil at you out of rage. Ibn Kathir reports Qatada's gloss, the tips of the fingers, and backs it with a line of poetry; he then reports Ibn Mas'ud, as-Suddi and ar-Rabi' ibn Anas as saying simply the fingers. As-Sa'di and the Muyassar both say fingertips. Al-Baghawi and al-Qurtubi note the singular, anmula, which may be voiced with either u or a on its middle letter, and al-Qurtubi adds that the u is the better known.",
+            "bn": "আদ্দূ আলাইকুমুল আনামিলা মিনাল গাইয: রাগে তারা তোমাদের উপর আনামিল কামড়ায়। ইবন কাসীর কাতাদার ব্যাখ্যা আনেন: আঙুলের ডগা, আর তার সমর্থনে একটি কবিতার চরণ উদ্ধৃত করেন। তারপর জানান, ইবন মাসউদ (রাঃ), সুদ্দী ও রাবী' ইবন আনাস সোজা বলেছেন: আঙুল। সা'দী আর মুয়াসসার দুজনেই বলেন আঙুলের ডগা। বাগাভী ও কুরতুবী একবচনটাও উল্লেখ করেন, আনমুলা। এর মাঝের অক্ষর উ বা আ দুইভাবেই পড়া যায়। কুরতুবী যোগ করেন, উ-ওয়ালা উচ্চারণটাই বেশি পরিচিত।"
+          },
+          {
+            "en": "Did anyone actually bite? Al-Baghawi calls it an expression of intense rage, a figure of proverbial speech, even if no biting takes place. Al-Qurtubi takes it as real biting with the teeth, like biting the hand over something just missed. For him it is rage joined to helplessness, the act of someone who has lost what he cannot reach or met what he cannot change, and he cites Abu Talib's line about men biting their fingertips behind his clan. As-Sa'di likewise speaks of a rage they cannot carry out.",
+            "bn": "সত্যিই কি কেউ কামড়াত? বাগাভী বলেন, এ তীব্র রাগের প্রকাশ, প্রবাদের রূপক ভাষা, সত্যিকারের কামড় না হলেও। কুরতুবী একে বাস্তব ধরেন: এ কামড় দাঁত দিয়েই, যেমন সদ্য হাতছাড়া হওয়া কিছুর জন্য মানুষ নিজের হাত কামড়ায়। তাঁর কাছে এ হলো অক্ষমতার সঙ্গে মেশানো রাগ। যা নাগালের বাইরে চলে গেছে, কিংবা এমন কিছু ঘাড়ে এসে পড়েছে যা বদলানোর সাধ্য নেই, তখন রাগী মানুষ এমন করে। প্রমাণে তিনি আবু তালিবের একটি চরণ আনেন, যেখানে লোকেরা তাঁর গোত্রের পেছনে আঙুল কামড়ায়। সা'দীও বলেন এমন রাগের কথা, যা তারা কাজে পরিণত করতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rage Carried to the Grave",
+          "bn": "কবর পর্যন্ত বয়ে নেওয়া রাগ"
+        },
+        "p": [
+          {
+            "en": "Qul mutu bi-ghayzikum: say, die in your rage. Al-Qurtubi raises the obvious question: why did they not die, when Allah need only say to a thing 'be' and it is? He gives two answers. The first, from at-Tabari and many commentators, is that the words are a prayer against them: may Allah keep your rage alive until you die; it may be said to their faces or in their absence, unlike a curse. The second is that it tells them death will come before they reach what they hope for. Then the prayer drops away, only rebuke and provocation remain, and he points to 22:15.",
+            "bn": "কুল মূতূ বিগাইযিকুম: বলো, নিজেদের রাগেই মরো। কুরতুবী স্বাভাবিক প্রশ্নটা তোলেন: আল্লাহ কোনো কিছুকে 'হও' বললেই তো তা হয়ে যায়, তাহলে তারা মরল না কেন? তিনি দুটি জবাব দেন। প্রথমটি তাবারী ও বহু মুফাসসিরের: এটি তাদের বিরুদ্ধে বদদোয়া। হে মুহাম্মাদ, বলো, আল্লাহ তোমাদের রাগ জিইয়ে রাখুন যতক্ষণ না তোমরা মরো। এ মতে কথাটা তাদের মুখের উপরও বলা যায়, আড়ালেও, যা লানতের বেলায় খাটে না। দ্বিতীয়টি হলো, এ তাদের জানিয়ে দেওয়া যে যা তারা আশা করে তা কখনো পাবে না, তার আগেই মৃত্যু এসে যাবে। তখন বদদোয়ার অর্থ থাকে না, থাকে শুধু ভর্ৎসনা আর গায়ে জ্বালা ধরানো। এখানে তিনি ২২:১৫ আয়াতের দিকে ইঙ্গিত করেন।"
+          },
+          {
+            "en": "Al-Baghawi reads it as: stay in your rage until death. Ibn Kathir turns the line towards what the rage could not stop: however much you envy the believers, Allah will complete His favour on His believing servants, perfect His religion, raise His word high and make it prevail, so die in your rage. As-Sa'di hears good news for the believers in it. Those who set out to harm them harm only themselves, unable to act on their rage and tormented by it until death moves them from this world's torment to the next.",
+            "bn": "বাগাভী পড়েন এভাবে: মৃত্যু পর্যন্ত নিজেদের রাগ নিয়েই থাকো। ইবন কাসীর বাক্যটাকে ঘুরিয়ে দেন সেই দিকে, যা এই রাগ ঠেকাতে পারেনি। মু'মিনদের প্রতি তোমাদের হিংসা যত বড়ই হোক, আল্লাহ তাঁর মু'মিন বান্দাদের উপর তাঁর নিয়ামত পূর্ণ করবেন, তাঁর দ্বীন পূর্ণ করবেন, তাঁর বাণী উঁচু করবেন, আর তাকে বিজয়ী করবেন। কাজেই নিজেদের রাগেই মরো। সা'দী এখানে মু'মিনদের জন্য সুসংবাদ শোনেন। যারা তাদের ক্ষতি করতে চেয়েছিল, তারা কেবল নিজেদেরই ক্ষতি করছে। রাগ কাজে লাগাতে পারে না, সেই রাগেই কষ্ট পায়, যতক্ষণ না মৃত্যু তাদের দুনিয়ার আযাব থেকে আখিরাতের আযাবে নিয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Down to the Heart",
+          "bn": "অন্তরের তলা পর্যন্ত জানা"
+        },
+        "p": [
+          {
+            "en": "Inna llaha 'alimun bi-dhati s-sudur: Allah knows what the breasts hold. Al-Baghawi says it plainly: what is in the hearts, of good and of evil. Ibn Kathir fills in the contents: the hatred, envy and rancour folded inside them towards the believers. He will repay it, Ibn Kathir says, in this world by showing them the opposite of what they hope for, and in the Hereafter with severe punishment. The Muyassar ends the same way: Allah sees what the breasts conceal and will repay each person for the good or evil they sent ahead.",
+            "bn": "ইন্নাল্লাহা আলীমুম বিযাতিস সুদূর: বুকে যা আছে আল্লাহ তা জানেন। বাগাভী সোজা বলেন: অন্তরে যা আছে, ভালো হোক বা মন্দ। ইবন কাসীর ভেতরের জিনিসগুলোর নাম বলে দেন: মু'মিনদের প্রতি বুকে ভাঁজ করে রাখা বিদ্বেষ, হিংসা আর আক্রোশ। ইবন কাসীর বলেন, আল্লাহ এর প্রতিফল দেবেন। দুনিয়াতে, তারা যা আশা করে তার উল্টোটা দেখিয়ে। আর আখিরাতে কঠিন আযাব দিয়ে। মুয়াসসারও একই জায়গায় থামে: বুক যা লুকায় আল্লাহ তা দেখছেন, আর প্রত্যেককে তার আগে পাঠানো ভালো-মন্দের প্রতিফল দেবেন।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse itself. Under 3:118, Ibn Kathir cites a general narration that al-Bukhari records (7198) from Abu Sa'id al-Khudri: \"Allah never sends a prophet or gives the Caliphate to a Caliph but that he (the prophet or the Caliph) has two groups of advisors: A group advising him to do good and exhorts him to do it, and the other group advising him to do evil and exhorts him to do it. But the protected person (against such evil advisors) is the one protected by Allah.\"",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এই আয়াতের সঙ্গে সরাসরি কোনো সহীহ হাদীস জোড়েনি। ৩:১১৮-এর আলোচনায় ইবন কাসীর একটি সাধারণ বর্ণনা আনেন, যা বুখারী (৭১৯৮) আবু সাঈদ খুদরী (রাঃ) থেকে লিপিবদ্ধ করেছেন: \"আল্লাহ যে নবীকেই পাঠান, কিংবা যে খলীফাকেই খিলাফত দেন, তার দুই দল উপদেষ্টা থাকে। এক দল তাকে ভালো কাজের পরামর্শ দেয় ও তাতে উৎসাহ দেয়। আরেক দল তাকে মন্দ কাজের পরামর্শ দেয় ও তাতে উৎসাহ দেয়। আর রক্ষা পায় সে-ই, যাকে আল্লাহ রক্ষা করেন।\""
+          },
+          {
+            "en": "The narration is not tied to 3:119, but the verse itself ends by turning the question inward. A smile in company and a different face in the private room marked the people it describes, and no reader is safe from that split by default. Allah knows what my breast holds towards those I greet warmly. The safer course is to keep both rooms the same.",
+            "bn": "বর্ণনাটি ৩:১১৯-এর সঙ্গে বাঁধা নয়। তবে আয়াত নিজেই শেষ হয় প্রশ্নটা ভেতরের দিকে ফিরিয়ে দিয়ে। মজলিসে হাসিমুখ আর একান্ত ঘরে অন্য চেহারা, আয়াত যাদের কথা বলছে এ ছিল তাদের চিহ্ন। কোনো পাঠকই এই ভাগ থেকে আপনা-আপনি নিরাপদ নয়। যাদের আমি উষ্ণভাবে সালাম দিই, তাদের প্রতি আমার বুকে কী আছে, আল্লাহ তা জানেন। নিরাপদ পথ হলো দুই ঘর এক রাখা।"
+          }
+        ]
+      }
+    ]
+  },
   "3:121": {
     "sections": [
       {

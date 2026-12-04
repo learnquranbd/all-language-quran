@@ -41385,6 +41385,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every deed will be found waiting. Put distance between yourself and evil now, while it is still yours to make, and hear Allah's warning as His kindness.",
     "lessonBn": "প্রতিটি কাজই সেদিন অপেক্ষায় পাওয়া যাবে। মন্দ থেকে দূরত্ব আজই তৈরি করুন, যখন তা আপনার হাতে আছে, আর আল্লাহর সতর্কবাণীকে তাঁর মমতা হিসেবেই গ্রহণ করুন।"
+  },
+  "3:119": {
+    "reflectionEn": "Here you are, the verse says, pointing at the believers before it points at anyone else. You love them, and they do not love you. You believe in the whole Book, theirs included, and they do not believe in yours. When they meet you they say, we believe; once alone, they bite their fingertips at you in rage. The lesson is not to stop wishing people well. It is to see clearly whom I let into my inner affairs. Then the verse turns to the angry: die in your rage, for Allah knows what the breasts hold. That last line reaches me as well. What do I show people when we meet, and what do I say about them once the door is shut?",
+    "reflectionBn": "আয়াতটি শুরু হয় মু'মিনদের দিকে আঙুল তুলে: এই তো তোমরা। তোমরা তাদের ভালোবাসো, অথচ তারা তোমাদের ভালোবাসে না। তোমরা পুরো কিতাবে ঈমান রাখো, তাদের কিতাবও তার মধ্যে আছে। আর তারা তোমাদের কিতাব মানে না। সামনে এলে বলে, আমরা ঈমান এনেছি। একা হলেই রাগে তোমাদের উপর আঙুলের ডগা কামড়ায়। শিক্ষাটা মানুষের ভালো চাওয়া বন্ধ করা নয়। শিক্ষাটা হলো চোখ খোলা রেখে দেখা, নিজের ভেতরের বিষয়ে কাকে ঢুকতে দিচ্ছি। তারপর আয়াত রাগে জ্বলা লোকদের দিকে ফেরে: নিজেদের রাগেই মরো, অন্তরে যা আছে আল্লাহ তা জানেন। শেষ কথাটা আমার দিকেও আসে। দেখা হলে মানুষকে আমি কী দেখাই, আর দরজা বন্ধ হলে তাদের নিয়ে কী বলি?",
+    "pointsEn": [
+      "Is there a gap between what I say to people's faces and what I say about them among my own circle?",
+      "Whose success stirs something in me that I would not want anyone to see?",
+      "Whom have I let into my private affairs on the strength of pleasant words alone, without knowing where they stand?",
+      "When I learn that someone dislikes me, can I keep my own conduct fair and my own heart clean?",
+      "If Allah's knowledge of my heart were read aloud today, which part would I most want to change first?"
+    ],
+    "pointsBn": [
+      "মানুষের মুখের সামনে আমি যা বলি আর নিজের লোকদের মধ্যে তাদের নিয়ে যা বলি, এ দুয়ের মধ্যে কি কোনো ফারাক আছে?",
+      "কার সাফল্য দেখলে আমার ভেতরে এমন কিছু নড়ে ওঠে, যা আমি কাউকে দেখতে দিতে চাই না?",
+      "শুধু মিষ্টি কথার ভরসায়, সে আসলে কোথায় দাঁড়িয়ে তা না জেনে, কাকে আমি নিজের গোপন বিষয়ে ঢুকতে দিয়েছি?",
+      "কেউ আমাকে অপছন্দ করে জানার পরেও কি আমি নিজের আচরণ ন্যায্য আর নিজের মন পরিষ্কার রাখতে পারি?",
+      "আমার অন্তর সম্পর্কে আল্লাহর জ্ঞান যদি আজ সবার সামনে পড়ে শোনানো হতো, কোন অংশটা আমি সবার আগে বদলাতে চাইতাম?"
+    ],
+    "lessonEn": "Keep your face and your heart the same towards people, choose your confidants with open eyes, and remember that Allah knows what every breast conceals.",
+    "lessonBn": "মানুষের প্রতি আপনার চেহারা আর অন্তর এক রাখুন, চোখ খোলা রেখে আপনজন বাছুন, আর মনে রাখুন, প্রতিটি বুকে যা লুকানো আছে আল্লাহ তা জানেন।"
   }
 };
 
