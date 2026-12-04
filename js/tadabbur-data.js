@@ -41105,6 +41105,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Night of Decree is honoured by the Book sent down in it; honour that Book in your own nights, and give it time to settle in your heart.",
     "lessonBn": "ক্বদরের রাত সম্মান পেয়েছে তাতে নাযিল হওয়া কিতাবের কারণে। নিজের রাতগুলোতে সেই কিতাবকে সম্মান দিন, আর তাকে অন্তরে বসার সময় দিন।"
+  },
+  "99:4": {
+    "reflectionEn": "After the shaking and the casting out, a person asks what has happened to the earth, and the answer comes from the earth itself: that Day it will report its news. The ground I walk on has been present for every step I took. It was there in the corner where I prayed when no one saw, and on the road where I said what I should not have said. It forgets nothing, and on that Day it will speak because its Lord has commanded it. This is not a reason to fear the floor. It is a reminder that nothing I do happens nowhere. Every deed has a place, and the place is a witness. What would the ground under me today have to report?",
+    "reflectionBn": "কম্পন থামে, মাটি ভেতরের সব বের করে দেয়। তখন মানুষ জিজ্ঞেস করে, এর কী হলো? জবাব আসে মাটির নিজের কাছ থেকে: সেদিন সে তার খবর বলবে। যে মাটির উপর আমি হাঁটি, আমার প্রতিটি পদক্ষেপে সে হাজির ছিল। যে কোণে কেউ না দেখলেও নামাজ পড়েছি, সেখানে সে ছিল। যে পথে এমন কথা বলেছি যা বলা উচিত ছিল না, সেখানেও ছিল। সে কিছুই ভোলে না। সেদিন সে কথা বলবে, কারণ তার রব তাকে আদেশ করেছেন। এর মানে মাটিকে ভয় পাওয়া নয়। এর মানে হলো, আমার কোনো কাজই শূন্যে ঘটে না। প্রতিটি আমলের একটা জায়গা আছে, আর সেই জায়গাই সাক্ষী। আজ আমার পায়ের নিচের মাটির কাছে কী খবর জমা হচ্ছে?",
+    "pointsEn": [
+      "Where did I do something this week only because I thought no one was there to see it?",
+      "Which place holds a good deed of mine that nobody else knows about, and could I add another there?",
+      "When I hear that the earth will speak, do I feel fear, hope or nothing at all, and what does that tell me about my record?",
+      "If my home, my workplace and the roads I travel could each report one day of mine, which day would I want them to choose?",
+      "What would change in the way I walk if I truly saw the ground as a witness rather than a floor?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন কাজটা আমি করেছি শুধু এই ভেবে যে দেখার মতো কেউ সেখানে নেই?",
+      "কোন জায়গায় আমার এমন একটা নেক আমল জমা আছে, যার কথা আর কেউ জানে না? সেখানে কি আরেকটা যোগ করতে পারি?",
+      "মাটি কথা বলবে শুনে আমার মনে কী জাগে: ভয়, আশা, নাকি কিছুই না? আর সেটা আমার আমলনামা সম্পর্কে কী বলে?",
+      "আমার ঘর, কাজের জায়গা আর যে পথে রোজ চলি, এরা যদি আমার একটা দিনের খবর দিত, কোন দিনটা বেছে নিলে আমি খুশি হতাম?",
+      "মাটিকে শুধু মেঝে নয়, সাক্ষী হিসেবে সত্যি সত্যি দেখলে আমার চলাফেরায় কী বদলাত?"
+    ],
+    "lessonEn": "No deed happens nowhere: the ground under every step will report it by its Lord's command, so give it good news to tell.",
+    "lessonBn": "কোনো আমলই শূন্যে ঘটে না। প্রতিটি পদক্ষেপের নিচের মাটি তার রবের আদেশে সব খবর বলে দেবে, তাই তাকে বলার মতো সুসংবাদ দিন।"
   }
 };
 

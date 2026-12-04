@@ -163,6 +163,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "99:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words That Answer",
+          "bn": "তিন শব্দের জবাব"
+        },
+        "p": [
+          {
+            "en": "Yawma'idhin tuhaddithu akhbaraha: that Day it will report its news. Three Arabic words stand between a question and a command. Just before, in 99:3, a person looks at the shaken earth and asks what is the matter with it. Just after, in 99:5, the reason is given: its Lord inspired it. Between the two, the answer comes from the very thing being asked about. The ground, until now the silent object of the scene, becomes its speaker, and the news it gives is called its own: akhbaraha, its reports.",
+            "bn": "ইয়াওমাইযিন তুহাদ্দিসু আখবারাহা: সেদিন পৃথিবী তার খবর বলবে। আরবীতে মাত্র তিনটি শব্দ, অথচ এরা দাঁড়িয়ে আছে একটি প্রশ্ন আর একটি আদেশের মাঝখানে। ঠিক আগে, ৯৯:৩ আয়াতে, মানুষ কাঁপতে থাকা পৃথিবীর দিকে তাকিয়ে জিজ্ঞেস করে, এর কী হলো? ঠিক পরে, ৯৯:৫ আয়াতে, কারণ জানানো হয়: তার রব তাকে ওহী করেছেন। এ দুটির মাঝখানে জবাব আসে তার কাছ থেকেই, যাকে নিয়ে প্রশ্ন। দৃশ্যের এতক্ষণের নীরব মাটি এবার নিজেই বক্তা। আর যে খবর সে দেয়, তাকে বলা হয়েছে তারই খবর: আখবারাহা।"
+          },
+          {
+            "en": "The Muyassar, explaining 99:4 and 99:5 together, names the Day: on the Day of Resurrection the earth tells of the good or evil done on it, and that Allah commanded it to tell. The verb itself was also reported in another wording. Besides Sa'id ibn Jubayr's reading, already discussed under 99:1, at-Tabari notes, introducing it with the words it is mentioned, that 'Abdullah ibn Mas'ud used to read tunabbi'u, it informs. He gives the report no chain, builds nothing on it, and neither does this article.",
+            "bn": "মুয়াসসার ৯৯:৪ ও ৯৯:৫ একসঙ্গে ব্যাখ্যা করে দিনটির নাম বলে দেয়: কিয়ামতের দিন পৃথিবী জানাবে তার উপর কী ভালো-মন্দ করা হয়েছে, আর এও জানাবে যে আল্লাহ তাকে জানাতে আদেশ করেছেন। ক্রিয়াটি অন্য এক শব্দেও বর্ণিত হয়েছে। সাঈদ ইবন জুবাইরের পাঠ নিয়ে ৯৯:১ আয়াতের আলোচনায় কথা হয়েছে। তার বাইরে তাবারী 'উল্লেখ করা হয়' কথাটি দিয়ে জানান, আবদুল্লাহ ইবন মাসউদ (রাঃ) পড়তেন তুনাব্বিউ, অর্থাৎ জানাবে। তাবারী এর কোনো সনদ দেননি, এর উপর কিছু দাঁড় করাননি। এ লেখাও করবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Sentence Is It?",
+          "bn": "বাক্যটি কার মুখের?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi raises two questions of grammar that change how the verse is heard. The first is what governs yawma'idhin, on that Day. One view attaches it to the surah's opening words, idha zulzilat, so that the whole scene hangs on the shaking. Another attaches it to tuhaddithu, and al-Qurtubi spells out the sense: the earth reports, on that Day, what was done on it of good or evil. The first keeps the Day tied to the quake; the second ties it to the act of telling.",
+            "bn": "কুরতুবী ব্যাকরণের দুটি প্রশ্ন তোলেন, যা আয়াতটি শোনার ধরনই বদলে দেয়। প্রথম প্রশ্ন, ইয়াওমাইযিন, অর্থাৎ সেদিন, শব্দটি কার সঙ্গে বাঁধা। একটি মতে এটি সূরার শুরুর ইযা যুলযিলাত-এর সঙ্গে যুক্ত, ফলে পুরো দৃশ্য ঝুলে থাকে ওই কম্পনের উপর। আরেক মতে এটি যুক্ত তুহাদ্দিসু-র সঙ্গে। কুরতুবী তখন অর্থটা খুলে বলেন: সেদিন পৃথিবী জানাবে তার উপর কী ভালো-মন্দ করা হয়েছে। প্রথম মতে দিনটি কম্পনের সঙ্গে বাঁধা, দ্বিতীয় মতে খবর বলার সঙ্গে।"
+          },
+          {
+            "en": "The second question is who speaks the sentence. Al-Qurtubi reports that it is said to be Allah's own statement, telling the listener what the earth will do; and it is said to be the words of the man in 99:3, spoken in wonder: what is the matter with it, that it reports its news? Al-Baghawi arranges the words in yet another order. He sets down the verse and follows it with: so man says, what is the matter with it, placing the question after the speaking rather than before it.",
+            "bn": "দ্বিতীয় প্রশ্ন, বাক্যটি কার মুখের। কুরতুবী জানান, কেউ বলেছেন এটি আল্লাহর নিজের কথা, তিনি শ্রোতাকে জানাচ্ছেন পৃথিবী কী করবে। আবার কেউ বলেছেন, এটি ৯৯:৩ আয়াতের সেই মানুষের কথা, যে অবাক হয়ে বলছে: এর কী হলো যে সে তার খবর বলে যাচ্ছে? বাগাভী কথাগুলো সাজান আরেক ক্রমে। তিনি আয়াতটি লিখে তারপর লেখেন: তখন মানুষ বলবে, এর কী হলো? এতে প্রশ্নটা আসে মাটির কথা বলার পরে, আগে নয়।"
+          },
+          {
+            "en": "Al-Qurtubi names both views on each question without choosing, and they are left side by side here. The difference is real but narrow. On one reading the listener is told now, in advance, what the ground will do. On the other, the listener overhears a man on that Day who has just heard the ground speak and cannot take it in. On every reading the earth speaks; the views differ only on whose voice frames it.",
+            "bn": "দুটি প্রশ্নেই কুরতুবী উভয় মত উল্লেখ করেন, কোনোটি বেছে নেন না। এখানেও দুটি মত পাশাপাশি রাখা হলো। পার্থক্যটা সত্যিকারের, তবে সরু। একটি পাঠে শ্রোতাকে আজই আগেভাগে জানিয়ে দেওয়া হচ্ছে মাটি কী করবে। অন্য পাঠে শ্রোতা যেন শুনে ফেলছে সেদিনের এক মানুষের কথা, যে এইমাত্র মাটিকে কথা বলতে শুনেছে আর বিশ্বাস করতে পারছে না। সব পাঠেই মাটি কথা বলে। মতভেদ শুধু এতে যে কথাটা কার কণ্ঠে বাঁধা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "News That the World Is Over",
+          "bn": "দুনিয়া ফুরানোর খবর"
+        },
+        "p": [
+          {
+            "en": "What is the news? Al-Qurtubi, quoting al-Mawardi, sets out three sayings. Two were met under 99:1: the deeds of the servants on its back, which al-Mawardi gives from Abu Hurayra and pairs with the quake of the Resurrection, and the burdens it has cast out, Yahya ibn Sallam's reading, paired with the quake among the signs of the Hour. The third is new here. The earth speaks of the coming of the Hour, at the moment the man asks what is the matter with it; al-Mawardi gives this from Ibn Mas'ud.",
+            "bn": "খবরটা কী? কুরতুবী মাওয়ারদীর সূত্রে তিনটি মত আনেন। দুটির কথা ৯৯:১ আয়াতের আলোচনায় এসেছে। একটি হলো তার পিঠে বান্দাদের আমল। মাওয়ারদী এটি আবু হুরায়রা (রাঃ) থেকে আনেন এবং কিয়ামতের কম্পনের সঙ্গে জোড়েন। অন্যটি হলো সে যে বোঝা বের করে দিয়েছে, ইয়াহইয়া ইবন সাল্লামের মত, যা জোড়া হয় কিয়ামতের আলামতের কম্পনের সঙ্গে। তৃতীয় মতটি এখানে নতুন। মানুষ যখন জিজ্ঞেস করবে এর কী হলো, পৃথিবী তখন কিয়ামত এসে যাওয়ার খবর দেবে। মাওয়ারদী এ মত আনেন ইবন মাসউদ (রাঃ) থেকে।"
+          },
+          {
+            "en": "On this reading, the account in al-Qurtubi continues, the earth reports that the affair of this world has ended and the affair of the Hereafter has come. Its words are an answer to the people's question when they ask it. And the one sentence carries two charges at once: a threat to the disbeliever and a warning to the believer. A single announcement reaches two listeners and lands in two ways. Nothing in the news changes between them; what differs is what each listener has prepared for it before it comes.",
+            "bn": "কুরতুবীর উদ্ধৃত বিবরণ আরও বলে, এ মত অনুযায়ী পৃথিবী জানাবে, দুনিয়ার কারবার শেষ, আখিরাতের পালা এসে গেছে। মানুষ যখন প্রশ্ন করবে, এটাই হবে তাদের প্রশ্নের জবাব। আর এক বাক্যেই দুটি বার্তা: কাফিরের জন্য হুমকি, মুমিনের জন্য সতর্কবাণী। ঘোষণা একটাই, শ্রোতা দুজন, আর দুজনের কাছে তা পৌঁছায় দুইভাবে। খবরের মধ্যে কোনো বদল নেই। বদল শুধু এতে যে খবর আসার আগে কে তার জন্য কী প্রস্তুতি নিয়ে রেখেছে।"
+          },
+          {
+            "en": "At-Tabari opens his comment on the verse with a report through 'Ikrima from Ibn 'Abbas that reads the speaker of 99:3 as the disbeliever: the disbeliever said, what is the matter with it. That reading describes a figure on that Day as the text describes him. It names no one living, and it licenses nothing against any present person or community; who stands where on that Day is not for any reader to assign. What a reader may take from it is a question about himself.",
+            "bn": "তাবারী এ আয়াতের আলোচনা শুরু করেন ইকরিমার সূত্রে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা দিয়ে, যেখানে ৯৯:৩ আয়াতের প্রশ্নকারীকে ধরা হয়েছে কাফির হিসেবে: কাফির বলল, এর কী হলো? এ ব্যাখ্যা সেদিনের এক চরিত্রের কথা বলে, ঠিক যেভাবে আয়াত তাকে বর্ণনা করেছে। এতে আজকের কোনো জীবিত মানুষের নাম নেই। কোনো ব্যক্তি বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। সেদিন কে কোথায় দাঁড়াবে, তা ঠিক করার ভার কোনো পাঠকের নয়। পাঠক এখান থেকে নিতে পারেন শুধু নিজের সম্পর্কে একটি প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speech Without a Tongue",
+          "bn": "জিভ ছাড়া কথা"
+        },
+        "p": [
+          {
+            "en": "How does the ground speak? Al-Qurtubi, again from al-Mawardi, gives three sayings. In the first, Allah turns the earth into a living, speaking creature, and it talks. In the second, Allah creates speech within it. In the third, what comes from it is a showing, bayan, that stands in the place of speech. Al-Qurtubi sets at-Tabari beside the third: the earth makes its news plain by the quaking and the shaking and by bringing out the dead. The first two are speech in words; the third is speech in events.",
+            "bn": "মাটি কথা বলবে কীভাবে? কুরতুবী আবারও মাওয়ারদীর সূত্রে তিনটি মত আনেন। প্রথম মতে আল্লাহ পৃথিবীকে এক জীবন্ত, কথা-বলা প্রাণীতে বদলে দেবেন, আর সে কথা বলবে। দ্বিতীয় মতে আল্লাহ তার ভেতরে কথা সৃষ্টি করবেন। তৃতীয় মতে তার কাছ থেকে এমন এক প্রকাশ, বায়ান, আসবে, যা কথার জায়গা নেবে। এই তৃতীয় মতের পাশে কুরতুবী তাবারীকে রাখেন: কম্পন, ঝাঁকুনি আর মৃতদের বের করে দেওয়ার মধ্য দিয়েই পৃথিবী তার খবর স্পষ্ট করবে। প্রথম দুটি মতে কথা হবে শব্দে, তৃতীয়টিতে ঘটনায়।"
+          },
+          {
+            "en": "The three are not ranked in the text, and none is ranked here. What they share is the point the next verse makes: whatever the manner, the earth does not speak on its own initiative but because its Lord inspired it, the subject of 99:5. The Qur'an speaks elsewhere of other unexpected witnesses on that Day: the hands and feet in 36:65, the skins in 41:21. The ground is one more of them, in a court where nothing that was present is left out of the record.",
+            "bn": "লেখায় তিনটি মতের কোনো ক্রম বাঁধা নেই, এখানেও বাঁধা হলো না। তিনটির মিল এক জায়গায়, পরের আয়াত যা বলে দেয়। যেভাবেই হোক, মাটি নিজের ইচ্ছায় কথা বলবে না। বলবে, কারণ তার রব তাকে ওহী করেছেন। সে প্রসঙ্গ ৯৯:৫ আয়াতের। কুরআন অন্য জায়গায় সেদিনের আরও কিছু অপ্রত্যাশিত সাক্ষীর কথা বলেছে: ৩৬:৬৫ আয়াতে হাত ও পা, ৪১:২১ আয়াতে চামড়া। মাটিও তাদেরই একজন। সেদিনের আদালতে যে-ই হাজির ছিল, কাউকে বাদ রাখা হবে না।"
+          },
+          {
+            "en": "Each saying asks something different of the imagination, and none asks the reader to doubt. If the earth is made a speaking creature, its news is testimony in the plain sense. If speech is created in it, the voice is Allah's gift to it for that hour. If its speaking is its showing, then the opened graves and the levelled ground are the sentence, and every person who stands up out of it is a word in that sentence.",
+            "bn": "প্রতিটি মত কল্পনার কাছে আলাদা কিছু চায়, কিন্তু কোনোটিই সন্দেহ করতে বলে না। পৃথিবীকে যদি কথা-বলা প্রাণী বানানো হয়, তবে তার খবর সোজা অর্থেই সাক্ষ্য। যদি তার ভেতরে কথা সৃষ্টি করা হয়, তবে সেই কণ্ঠ সে সময়ের জন্য আল্লাহর দান। আর যদি তার প্রকাশই তার কথা হয়, তবে খুলে যাওয়া কবর আর সমতল হয়ে যাওয়া মাটিই সেই বাক্য। তার ভেতর থেকে যে মানুষই উঠে দাঁড়াবে, সে ওই বাক্যের একেকটি শব্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What You Entrusted to Me",
+          "bn": "যা তুমি আমানত রেখেছিলে"
+        },
+        "p": [
+          {
+            "en": "Under the burdens reading al-Qurtubi brings a hadith, and it was found in the collection he names. Ibn Majah (4263) records from 'Abdullah ibn Mas'ud that the Prophet ﷺ said: If the appointed time of death of anyone of you is in a certain land, some need will cause him to go there, then when he reaches the furthest point that it is decreed he will reach, Allah takes (his soul). And on the Day of Resurrection the earth will say: ‘My Lord, this is what You entrusted to me.’",
+            "bn": "বোঝার ব্যাখ্যার নিচে কুরতুবী একটি হাদীস আনেন, আর তিনি যে গ্রন্থের নাম বলেছেন, সেখানেই সেটি পাওয়া গেছে। ইবন মাজাহ (৪২৬৩) আবদুল্লাহ ইবন মাসউদ (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: তোমাদের কারও মৃত্যুর নির্ধারিত সময় যদি কোনো ভূমিতে হয়, কোনো প্রয়োজন তাকে সেখানে নিয়ে যায়। তারপর তার জন্য নির্ধারিত শেষ সীমায় সে পৌঁছালে আল্লাহ তার রূহ কবজ করেন। আর কিয়ামতের দিন পৃথিবী বলবে: হে আমার রব, এ হলো তা, যা তুমি আমার কাছে আমানত রেখেছিলে।"
+          },
+          {
+            "en": "On the page fetched for this article Ibn Majah gives no grading of his own, and none is added here. Al-Qurtubi's wording differs slightly from the collection's, and the collection's is the one quoted. Its picture is of the earth as a keeper of trusts. A person crosses a distance for a reason he takes to be his own, and the reason turns out to be an appointment. The ground that received him held what it was given, and on that Day it hands the trust back and says so.",
+            "bn": "এ লেখার জন্য যে পাতা দেখা হয়েছে, তাতে ইবন মাজাহ নিজে কোনো মান উল্লেখ করেননি। এখানেও কোনো মান যোগ করা হলো না। কুরতুবীর শব্দ গ্রন্থের শব্দ থেকে সামান্য আলাদা। উদ্ধৃত করা হয়েছে গ্রন্থের শব্দই। হাদীসটির ছবিতে পৃথিবী এক আমানতদার। মানুষ দূরের পথ পাড়ি দেয় এমন এক প্রয়োজনে, যাকে সে নিজের বলে মনে করে। পরে দেখা যায়, প্রয়োজনটা ছিল আসলে একটা নির্ধারিত সাক্ষাৎ। যে মাটি তাকে গ্রহণ করেছিল, সে যা পেয়েছিল তা আগলে রেখেছে। সেদিন সে আমানত ফিরিয়ে দেবে, আর মুখে সে কথা বলবেও।"
+          },
+          {
+            "en": "Read this way, the news of the burdens is gentler than the word burden suggests. What the earth gives up in 99:2 is not refuse thrown out but a deposit returned to its Owner, with a word of account. The report Ma'arif al-Qur'an cites from Muslim on what else the earth throws out, its treasures, belongs to 99:2, and Muslim's wording was quoted in full under 99:1; it is not repeated here.",
+            "bn": "এভাবে পড়লে বোঝার খবরটা বোঝা শব্দের চেয়ে কোমল শোনায়। ৯৯:২ আয়াতে পৃথিবী যা বের করে দেয়, তা ফেলে দেওয়া আবর্জনা নয়। তা মালিকের কাছে ফিরিয়ে দেওয়া আমানত, সঙ্গে হিসাবের একটি কথা। পৃথিবী আর কী বের করে দেবে, তার গুপ্তধন নিয়ে মাআরিফুল কুরআন মুসলিম থেকে যে বর্ণনা আনে, তা ৯৯:২ আয়াতের বিষয়। মুসলিমের শব্দে সেটি ৯৯:১ আয়াতের আলোচনায় পুরোটা উদ্ধৃত হয়েছে, এখানে আর আনা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good and Evil Alike",
+          "bn": "ভালো-মন্দ দুটোরই খবর"
+        },
+        "p": [
+          {
+            "en": "The deeds reading has the strongest support, and 99:1 has already set it out, with the hadith at-Tirmidhi records on this verse and the question of its grading. Two things are added here. Al-Baghawi brings the same report from Abu Hurayra through his own chain to 'Abdullah ibn al-Mubarak: a further route to a hadith already quoted, not a new one. And Ibn Kathir relays from al-Tabarani's Mu'jam, through Ibn Lahi'a, a report raised to the Prophet ﷺ on the earth as an informant on deeds. No grading of it was found on any page fetched here, so it is only mentioned, and nothing is built on it.",
+            "bn": "আমলের ব্যাখ্যার পক্ষে প্রমাণ সবচেয়ে জোরালো, আর ৯৯:১ আয়াতের আলোচনায় তা বিস্তারিত এসেছে। এ আয়াত নিয়ে তিরমিযীর বর্ণিত হাদীস আর তার মান নিয়ে প্রশ্নও সেখানে আছে। এখানে দুটি কথা যোগ হলো। বাগাভী একই বর্ণনা আবু হুরায়রা (রাঃ) থেকে নিজের সনদে আনেন, যা আবদুল্লাহ ইবনুল মুবারক পর্যন্ত পৌঁছায়। এটি আগে উদ্ধৃত হাদীসের আরেকটি সূত্র, নতুন কোনো হাদীস নয়। আর ইবন কাসীর তাবারানীর মু'জাম থেকে ইবন লাহীআর সূত্রে নবী ﷺ-এর নামে একটি বর্ণনা আনেন, যার বিষয় আমলের খবরদাতা হিসেবে পৃথিবী। এ লেখার জন্য দেখা কোনো পাতায় এর মান পাওয়া যায়নি। তাই শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "The plainer readers keep to one line, and their wording repays attention. The Muyassar: what was done on it of good or evil. Sufyan, in at-Tabari: what was done on it of good or evil. As-Sa'di: it testifies concerning those who acted on its back to what they did of good and evil. The pair of words recurs in all three. The witness is not only for the prosecution. On their account the earth will report the prayer no one saw as faithfully as the wrong no one caught.",
+            "bn": "সাদামাটা ব্যাখ্যাকারেরা একটি লাইনেই কথা শেষ করেন, তবে তাঁদের শব্দ খেয়াল করার মতো। মুয়াসসার: তার উপর যত ভালো বা মন্দ করা হয়েছে। তাবারীর বর্ণনায় সুফিয়ান: তার উপর যত ভালো বা মন্দ করা হয়েছে। সা'দী: যারা তার পিঠে আমল করেছে, তাদের ভালো-মন্দ সব কাজের সাক্ষ্য সে দেবে। তিনজনের কথাতেই ভালো আর মন্দ জোড়া বেঁধে আসে। সাক্ষী শুধু অভিযোগের পক্ষের নয়। তাঁদের কথা অনুযায়ী, যে নামাজ কেউ দেখেনি আর যে অন্যায় কেউ ধরতে পারেনি, দুটোর খবরই পৃথিবী সমান বিশ্বস্ততায় দেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Deed Has an Address",
+          "bn": "প্রতিটি আমলের ঠিকানা আছে"
+        },
+        "p": [
+          {
+            "en": "Read together, the readings say one simple thing: nothing a person does happens nowhere. Every act has a place, and the place was present. People choose where to do wrong by asking who is watching; they check the doors and the windows and forget the floor. The verse moves the witness to where no one thinks to look. The empty room, the deserted road and the night with no one else awake are not unwitnessed. They are witnessed by the one witness people forget.",
+            "bn": "সব ব্যাখ্যা একসঙ্গে পড়লে একটা সহজ কথা দাঁড়ায়: মানুষের কোনো কাজই শূন্যে ঘটে না। প্রতিটি কাজের একটা জায়গা আছে, আর সেই জায়গা সেখানে হাজির ছিল। অন্যায় করার জায়গা মানুষ বাছে এই ভেবে যে কে দেখছে। দরজা দেখে, জানালা দেখে, পায়ের নিচের মেঝের কথা ভুলে যায়। আয়াতটি সাক্ষীকে নিয়ে আসে ঠিক সেখানে, যেখানে কেউ তাকানোর কথা ভাবে না। ফাঁকা ঘর, নির্জন পথ, সবাই ঘুমিয়ে থাকা রাত, এগুলো সাক্ষীহীন নয়। এদের সাক্ষী সেই একজন, যার কথা মানুষ ভুলে থাকে।"
+          },
+          {
+            "en": "The same fact consoles. A great deal of good is done where no one will ever hear of it: a prayer at the edge of a field, a kindness on a road never travelled again, a debt quietly settled before anyone asked. Those who did it may think it is lost. On the Muyassar's and as-Sa'di's account, the earth reports good as well as evil, and in the hadith of Ibn Majah it keeps even the body it was given and returns it with a word. Nothing placed in its keeping goes missing.",
+            "bn": "একই সত্য সান্ত্বনাও দেয়। অনেক ভালো কাজ হয় এমন জায়গায়, যার কথা কেউ কোনোদিন জানবে না। মাঠের কিনারে পড়া দুই রাকাত নামাজ, আর কখনো না-যাওয়া কোনো পথে করা একটু দয়া, কেউ চাওয়ার আগেই চুপচাপ মিটিয়ে দেওয়া কোনো ঋণ। যে করেছে, সে হয়তো ভাবে এসব হারিয়ে গেছে। মুয়াসসার আর সা'দীর কথা অনুযায়ী পৃথিবী মন্দের মতো ভালোর খবরও দেবে। আর ইবন মাজাহর হাদীসে সে তাকে দেওয়া দেহটুকুও আগলে রাখে, তারপর একটি কথাসহ ফিরিয়ে দেয়। তার কাছে রাখা কিছুই হারায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Giving the Ground Good News",
+          "bn": "মাটিকে সুসংবাদ দেওয়া"
+        },
+        "p": [
+          {
+            "en": "So the practical question is not how the earth will speak, which the commentators leave open, nor whose sentence the verse is, which they also leave open. It is what the ground under me today will have to say. Those who held that the earth will announce the Hour saw in that one announcement a threat for one listener and a warning for another. The news itself is fixed. What each person hears in it depends on what he has already put into the record.",
+            "bn": "তাই আসল প্রশ্নটা এ নয় যে মাটি কীভাবে কথা বলবে, তাফসীরকারেরা সেটা খোলা রেখেছেন। বাক্যটি কার মুখের, সেটাও খোলা। আসল প্রশ্ন হলো, আজ আমার পায়ের নিচের মাটির বলার মতো কী থাকবে। যাঁরা বলেছেন পৃথিবী কিয়ামতের খবর দেবে, তাঁরা ওই এক ঘোষণার মধ্যেই দেখেছেন একজন শ্রোতার জন্য হুমকি, আরেকজনের জন্য সতর্কবাণী। খবরটা বাঁধা, বদলায় না। কে তাতে কী শুনবে, তা নির্ভর করে সে আগে থেকে আমলনামায় কী জমা করেছে তার উপর।"
+          },
+          {
+            "en": "That is a reason to act, not to dread. The earth bears no grudge; it reports. Whoever wants its report to be good can add to it any day: a prayer offered where no one sees, a wrong undone in the place where it was done, a true word spoken where a lie was told before. On that Day the ground will obey its Lord and speak, as 99:5 says. What it says is being written now, by footsteps, place by place, and the footsteps are still being taken.",
+            "bn": "এতে ভয়ে জমে যাওয়ার কিছু নেই, বরং আমলের তাগিদ আছে। মাটির কারও প্রতি রাগ নেই, সে শুধু খবর দেয়। কেউ যদি চায় তার খবর ভালো হোক, যেকোনো দিন তাতে যোগ করতে পারে। কেউ দেখছে না এমন জায়গায় নামাজ, যেখানে অন্যায় করেছিল সেখানেই তা শুধরে নেওয়া, যেখানে একদিন মিথ্যা বলেছিল সেখানে সত্য কথা। ৯৯:৫ আয়াত যেমন বলে, সেদিন মাটি তার রবের আদেশ মেনে কথা বলবে। আর কী বলবে, তা লেখা হচ্ছে এখনই, পায়ে পায়ে, এক জায়গা থেকে আরেক জায়গায়। সেই পা ফেলা এখনো চলছে।"
+          }
+        ]
+      }
+    ]
+  },
   "99:7-8": {
     "sections": [
       {
