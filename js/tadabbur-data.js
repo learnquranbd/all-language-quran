@@ -41525,6 +41525,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep the truth clean of falsehood and say what you know; then stand with those who pray, give what is due, and bow with them.",
     "lessonBn": "সত্যকে মিথ্যা থেকে আলাদা রাখুন, যা জানেন তা বলুন; তারপর নামাযিদের সঙ্গে দাঁড়ান, পাওনা আদায় করুন, তাদের সঙ্গে রুকূ করুন।"
+  },
+  "2:75": {
+    "reflectionEn": "Right after hearts called harder than stone, the believers are asked a question meant to end a hope: do you really expect them to believe you, when a party of them used to hear the word of Allah, understand it, and then bend it, knowing full well what they were doing? The failing the verse names is not ignorance. It is knowledge put to work for the self: the meaning was grasped, and then turned to face somewhere more convenient. That makes the verse a mirror and not only a history. When a verse or a ruling I understand cuts against what I want, do I let it stand, or do I look for a reading that lets me keep what I wanted?",
+    "reflectionBn": "পাথরের চেয়েও কঠিন হৃদয়ের কথা শেষ হতেই মুমিনদের সামনে একটা প্রশ্ন রাখা হলো, যার কাজ একটা আশা থামিয়ে দেওয়া। তোমরা কি সত্যিই আশা কর তারা তোমাদের কথা মেনে নেবে? অথচ তাদের একদল আল্লাহর বাণী শুনত, বুঝত, তারপর জেনেবুঝে তা বাঁকিয়ে দিত। আয়াত যে দোষ ধরিয়ে দেয়, তা অজ্ঞতা নয়। জ্ঞান আছে, কিন্তু সেই জ্ঞান খাটছে নিজের স্বার্থে। অর্থটা ধরা পড়েছিল, তারপর তার মুখ ঘুরিয়ে দেওয়া হলো সুবিধার দিকে। তাই এ আয়াত শুধু ইতিহাস নয়, আয়নাও। যে আয়াত বা বিধান আমি পরিষ্কার বুঝি, তা যখন আমার চাওয়ার বিরুদ্ধে যায়, আমি কি তাকে নিজের জায়গায় থাকতে দিই? নাকি এমন একটা ব্যাখ্যা খুঁজি, যাতে যা চেয়েছিলাম তা হাতছাড়া না হয়?",
+    "pointsEn": [
+      "Which verse or ruling do I understand clearly, yet keep explaining in a way that happens to suit me?",
+      "When I quote the religion, do I quote it the same way when it is against me as when it is on my side?",
+      "Have I ever let money, a friendship or a fear decide what a text really means?",
+      "Whose refusal am I grieving over so much that I forget the work that is in my own hands?",
+      "What would it take for me to say plainly, 'I knew this, and I turned it,' instead of defending the turn?"
+    ],
+    "pointsBn": [
+      "কোন আয়াত বা বিধান আমি পরিষ্কার বুঝি, অথচ এমনভাবে ব্যাখ্যা করে চলি যা ঘটনাক্রমে আমার পক্ষেই যায়?",
+      "দ্বীনের কথা যখন উদ্ধৃত করি, নিজের পক্ষে গেলে যেভাবে বলি, বিপক্ষে গেলেও কি ঠিক সেভাবেই বলি?",
+      "টাকা, বন্ধুত্ব বা ভয় কি কখনো ঠিক করে দিয়েছে কোনো আয়াতের আসল অর্থ কী?",
+      "কার অস্বীকারে আমি এত দুঃখ করছি যে নিজের হাতের কাজটাই ভুলে বসে আছি?",
+      "বাঁকানোর পক্ষে সাফাই না গেয়ে সোজা মুখে ‘আমি জানতাম, তবু ঘুরিয়েছি’ বলতে আমার কী লাগবে?"
+    ],
+    "lessonEn": "Understanding a word of Allah is not the end of the test; the test is letting it stand when it cuts against you, rather than bending it to fit.",
+    "lessonBn": "আল্লাহর বাণী বুঝে ফেলাতেই পরীক্ষা শেষ হয় না। আসল পরীক্ষা হলো, সে বাণী নিজের বিরুদ্ধে গেলেও তাকে বাঁকিয়ে মানানসই না করে যেমন আছে তেমনই মেনে নেওয়া।"
   }
 };
 

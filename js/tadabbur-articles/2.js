@@ -3919,6 +3919,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:75": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Hope Cut Short",
+          "bn": "যে আশা থামিয়ে দেওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "Afa-tatma'una an yu'minu lakum: do you then hope that they will believe you? The verse comes straight after 2:74, where hearts grew hard like stone or harder, and Ibn Kathir reads the two together. Those meant here, he says, are a straying faction of the Jews whose fathers had witnessed clear signs, and then their hearts hardened after that.",
+            "bn": "আফাতাতমাউনা আন ইউমিনূ লাকুম: তোমরা কি তবে আশা কর, তারা তোমাদের কথা মেনে নেবে? আয়াতটি এসেছে ঠিক ২:৭৪-এর পরে, যেখানে হৃদয় পাথরের মতো, কিংবা তার চেয়েও কঠিন হয়ে গিয়েছিল। ইবন কাসীর দুই আয়াতকে একসঙ্গে পড়েন। তাঁর কথায়, এখানে উদ্দেশ্য ইহুদিদের একটি পথভ্রষ্ট দল, যাদের পূর্বপুরুষেরা স্পষ্ট নিদর্শন নিজের চোখে দেখেছিল, তারপরও তাদের হৃদয় কঠিন হয়ে যায়।"
+          },
+          {
+            "en": "The commentators agree on what the question does. Al-Qurtubi calls it a question carrying disapproval, as though He made the believers give up hope in this faction: if they disbelieve, they have a precedent for it. At-Tabari says Allah was letting His believing servants know, so as to cut off their hopes of faith from the remnant of that line. As-Sa'di uses almost the same words. Ibn Kathir relays, through Ibn Ishaq's chain to Ibn 'Abbas, that Allah said this to His Prophet ﷺ and the believers with him, making them despair of them.",
+            "bn": "প্রশ্নটা কী কাজ করে, তা নিয়ে তাফসীরকারদের মধ্যে মতভেদ নেই। কুরতুবী বলেন, এ প্রশ্নের ভেতরে আপত্তি আছে। যেন আল্লাহ মুমিনদের এই দলের ঈমানের ব্যাপারে নিরাশ করে দিলেন: তারা কুফরি করলে তাতে নতুন কিছু নেই, এর নজির তাদের আগেই আছে। তাবারী বলেন, আল্লাহ তাঁর মুমিন বান্দাদের জানিয়ে দিচ্ছিলেন, যাতে ওই বংশের অবশিষ্টদের ঈমান নিয়ে তাদের আশা কেটে যায়। সা'দীও প্রায় একই কথা বলেন। ইবন কাসীর ইবন ইসহাকের সনদে ইবন আব্বাস (রাঃ) থেকে আনেন, আল্লাহ কথাটা বলেছিলেন তাঁর নবী ﷺ ও তাঁর সঙ্গী মুমিনদের, তাদের ব্যাপারে নিরাশ করে দিতে।"
+          },
+          {
+            "en": "Who was hoping? At-Tabari, citing ar-Rabi', takes the address as being to the Companions of Muhammad ﷺ; al-Baghawi says Muhammad ﷺ and his Companions. Al-Qurtubi gives the reason the Companions hoped: the Ansar were eager for the Jews to accept Islam because of the alliances and neighbourliness between them. He also records a second view from Ibn 'Abbas, that the Prophet ﷺ alone is addressed, meaning: do not grieve over their denial of you.",
+            "bn": "আশাটা কারা করছিলেন? তাবারী রাবী'র বর্ণনা এনে বলেন, সম্বোধন মুহাম্মাদ ﷺ-এর সাহাবিদের প্রতি। বাগাভী বলেন, মুহাম্মাদ ﷺ ও তাঁর সাহাবিরা। সাহাবিরা কেন আশা করতেন, কুরতুবী তার কারণও বলেন। আনসারদের সঙ্গে ইহুদিদের মৈত্রীচুক্তি ছিল, পাশাপাশি বসবাস ছিল, তাই তাদের ইসলাম গ্রহণে আনসারদের আগ্রহ ছিল প্রবল। তিনি ইবন আব্বাস (রাঃ) থেকে আরেকটি মতও আনেন: সম্বোধন কেবল নবী ﷺ-কে, অর্থাৎ তারা তোমাকে অস্বীকার করছে বলে দুঃখ কোরো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tama', Tahrif, 'Aqaluhu",
+          "bn": "তামা', তাহরীফ, আকালূহু"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and al-Baghawi both gloss tatma'un as tarjun, you hope. Al-Qurtubi lingers on the word: tama' is also the old name for a soldier's ration, so that an emir is said to order the men their atma'. An yu'minu lakum is read three ways: at-Tabari, that they affirm what your Prophet ﷺ brought you from your Lord; al-Baghawi, that they believe what you tell them; Ibn Kathir, that they submit to you in obedience.",
+            "bn": "তাবারী ও বাগাভী দুজনেই তাতমাউন-এর অর্থ করেন তারজূন, তোমরা আশা কর। কুরতুবী শব্দটার কাছে একটু থামেন। তামা' সৈনিকের রেশনেরও পুরোনো নাম। তাই বলা হয়, আমির তাদের আতমা' দেওয়ার হুকুম দিলেন, অর্থাৎ রসদ। আন ইউমিনূ লাকুম পড়া হয়েছে তিনটি ভিন্ন অর্থে। তাবারীর মতে, তোমাদের নবী ﷺ রবের কাছ থেকে যা এনেছেন, তারা তা সত্য বলে মেনে নেবে। বাগাভীর মতে, তোমরা যা বলছ তা বিশ্বাস করবে। ইবন কাসীরের মতে, আনুগত্যে তোমাদের বশ মানবে।"
+          },
+          {
+            "en": "Yuharrifunahu is the verb the verse turns on. At-Tabari traces it to inhiraf, a thing's veering from its direction and leaning towards another; so they tilt the word away from its face and its true sense. 'Aqaluhu marks the point at which this happened: after they had understood it. Ibn Kathir glosses it as understanding it clearly, al-Qurtubi as knowing and recognising it, and Qatada, in Ibn Kathir's report, as understanding it and taking it in. Nothing was missing from their grasp.",
+            "bn": "আয়াতের কেন্দ্রে যে ক্রিয়া, তা ইউহাররিফূনাহু। তাবারী এর মূল খুঁজে পান ইনহিরাফে: কোনো জিনিস নিজের দিক থেকে সরে গিয়ে অন্য দিকে হেলে পড়া। তারাও তেমনি বাণীকে তার আসল চেহারা ও অর্থ থেকে হেলিয়ে দিত। আকালূহু বলে দেয় কাজটা কখন হয়েছে: বুঝে নেওয়ার পরে। ইবন কাসীরের ব্যাখ্যায় এর অর্থ পরিষ্কারভাবে বোঝা, কুরতুবীর ব্যাখ্যায় জানা ও চেনা। আর ইবন কাসীর কাতাদা থেকে আনেন, তারা বুঝেছিল এবং মনে গেঁথে নিয়েছিল। তাদের বোঝায় কোনো ঘাটতি ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Of Them, Across Generations",
+          "bn": "প্রজন্ম পেরিয়ে ‘তাদেরই একদল’"
+        },
+        "p": [
+          {
+            "en": "The party that distorted lived long before the Jews of Madinah, so why does the verse say minhum, of them? At-Tabari answers that the people of Musa's (AS) time and after were their fathers and forebears, and so are counted among them, just as a man today says of someone long dead who followed his way, 'So-and-so was one of us.' Al-Qurtubi reads the link as a warning about precedent: the fathers had a record of wrong deeds and obstinacy, the sons were on that same course, so how could the believers expect faith from them?",
+            "bn": "যে দল বাণী বিকৃত করেছিল, তারা মদীনার ইহুদিদের অনেক আগের মানুষ। তাহলে আয়াত কেন বলছে মিনহুম, তাদেরই একদল? তাবারীর উত্তর: মূসা (আঃ)-এর যুগের ও তার পরের লোকেরা এদের বাপদাদা ও পূর্বসূরি, তাই এদের মধ্যেই গণ্য। যেমন আজও কেউ বহু আগে মারা যাওয়া কোনো মানুষের কথা বলে, যিনি তার পথেই চলতেন: ‘অমুক আমাদেরই একজন ছিলেন।’ কুরতুবী সম্পর্কটাকে দেখেন নজিরের সতর্কবাণী হিসেবে। বাপদাদার খাতায় ছিল মন্দ কাজ আর একগুঁয়েমি, সন্তানেরাও সেই পথে। তাহলে মুমিনরা তাদের কাছ থেকে ঈমান আশা করেন কী করে?"
+          },
+          {
+            "en": "The Muyassar puts it as a reminder: O Muslims, have you forgotten what the Children of Isra'il did, that you hoped the Jews would accept your religion? Ma'arif al-Qur'an, noting how hard the Muslims tried to bring them to Islam, adds a careful point: the Jews of the Prophet's ﷺ time may not themselves have done some of these things, but since they did not abhor their forefathers' misdeeds, they are counted with them.",
+            "bn": "মুয়াসসার কথাটা বলে স্মরণ করিয়ে দেওয়ার ভঙ্গিতে: হে মুসলিমরা, বনী ইসরাঈল কী করেছিল তা কি ভুলে গেছ, যে আশা করে বসে আছ ইহুদিরা তোমাদের দ্বীন মেনে নেবে? মাআরিফুল কুরআন মনে করিয়ে দেয়, তাদের ইসলামে আনার জন্য মুসলিমরা অনেক চেষ্টা করতেন। তারপর একটা সূক্ষ্ম কথা যোগ করে। নবী ﷺ-এর যুগের ইহুদিরা হয়তো নিজেরা এসব কাজের কোনো কোনোটা করেনি। কিন্তু বাপদাদার অপকর্মকে তারা ঘৃণা করেনি, তাই তাদের সঙ্গেই গণ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Torah, or the Mountain?",
+          "bn": "তাওরাত, নাকি তূর পাহাড়?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari states plainly that the interpreters differed over who this party was. On the first reading, the speech of Allah they heard is the Torah. Mujahid says that those who distort it and those who conceal it are their scholars. As-Suddi says: it is the Torah, and they distorted it. Ibn Zayd says the same: the Torah that Allah sent down to them. Al-Baghawi also takes kalam Allah to mean the Torah, and names Mujahid, Qatada, 'Ikrima, as-Suddi and a group as holding this view.",
+            "bn": "তাবারী সোজাসুজি বলেন, এই দলটি কারা, তা নিয়ে ব্যাখ্যাকারদের মধ্যে মতভেদ আছে। প্রথম মতে, তারা আল্লাহর যে বাণী শুনত, তা তাওরাত। মুজাহিদ বলেন, যারা একে বিকৃত করে আর যারা গোপন করে, তারা তাদের আলেমরা। সুদ্দী বলেন, এ হলো তাওরাত, তারা তা বিকৃত করেছিল। ইবন যায়দও একই কথা বলেন: আল্লাহ তাদের ওপর যে তাওরাত নাযিল করেছিলেন। বাগাভীও কালামুল্লাহর অর্থ করেন তাওরাত। তিনি জানান, এ মত মুজাহিদ, কাতাদা, ইকরিমা, সুদ্দী ও আরও একদলের।"
+          },
+          {
+            "en": "On the second reading, the hearing was direct. Ar-Rabi' says they used to hear it as the people of prophethood hear. Ibn Ishaq says, in at-Tabari's report, that the phrase cannot mean hearing the Torah, since all of them had heard that; it means those who asked Musa (AS) to see their Lord and were seized by the thunderbolt. Ibn Kathir carries the same words through Ibn Ishaq's chain to Ibn 'Abbas. Al-Baghawi gives Ibn 'Abbas and Muqatil: it concerns the seventy whom Musa (AS) chose for the appointment with his Lord, the men of 2:55 and 2:56.",
+            "bn": "দ্বিতীয় মতে, শোনাটা ছিল সরাসরি। রাবী' বলেন, নবুওয়াতপ্রাপ্তরা যেভাবে শোনেন, তারাও সেভাবে শুনত। তাবারীর বর্ণনায় ইবন ইসহাক বলেন, এখানে তাওরাত শোনা বোঝানো যায় না, কারণ তাওরাত তো সবাই শুনেছিল। এরা তারাই, যারা মূসা (আঃ)-এর কাছে রবকে দেখার দাবি তুলেছিল, ফলে বজ্র তাদের পাকড়াও করে। ইবন কাসীর একই কথা ইবন ইসহাকের সনদে ইবন আব্বাস (রাঃ) পর্যন্ত পৌঁছে দেন। বাগাভী আনেন ইবন আব্বাস (রাঃ) ও মুকাতিলের মত: এটা সেই সত্তরজনকে নিয়ে, যাদের মূসা (আঃ) রবের নির্ধারিত সাক্ষাতের জন্য বেছে নিয়েছিলেন। ২:৫৫ ও ২:৫৬ আয়াতে এদের কথাই আছে।"
+          },
+          {
+            "en": "At-Tabari prefers the second reading as closer to the plain wording. If hearing meant hearing the Torah, he argues, the phrase would single out no one, because the distorter and the non-distorter had both heard it. The verse describes a particular group given, by hearing the speech of Allah directly, what no one but prophets and messengers had been given, who then changed what they heard.",
+            "bn": "তাবারী দ্বিতীয় মতকেই আয়াতের বাহ্যিক শব্দের বেশি কাছাকাছি মনে করেন। তাঁর যুক্তি: শোনা মানে যদি তাওরাত শোনা হয়, তাহলে কথাটা কাউকে আলাদা করে না, কারণ যে বিকৃত করেছে আর যে করেনি, দুজনেই তো তা শুনেছে। আয়াত বরং বলছে একটি বিশেষ দলের কথা। আল্লাহর বাণী সরাসরি শোনার যে সুযোগ নবী-রাসূল ছাড়া আর কেউ পায়নি, তারা তা পেয়েছিল। তারপর যা শুনেছিল তা বদলে দিয়েছিল।"
+          },
+          {
+            "en": "Ibn Kathir weighs it the other way. As-Suddi's view, he says, is more general than that of Ibn 'Abbas and Ibn Ishaq, even though Ibn Jarir chose theirs for the apparent context; hearing the speech of Allah need not mean hearing it as Musa (AS) did, as in 9:6, where a man hears it conveyed. Al-Qurtubi goes further: he calls the seventy reading weak, and says whoever claims they heard what Musa (AS) heard has erred and taken away his distinction of being spoken to, citing 7:144. The three positions stand side by side here.",
+            "bn": "ইবন কাসীর পাল্লা দেখেন উল্টো দিকে। তাঁর মতে, সুদ্দীর কথা ইবন আব্বাস (রাঃ) ও ইবন ইসহাকের কথার চেয়ে বেশি ব্যাপক, যদিও ইবন জারীর প্রসঙ্গের বাহ্যিক দিক দেখে তাঁদের মতটিই নিয়েছেন। আল্লাহর বাণী শোনা মানেই মূসা (আঃ) যেভাবে শুনেছিলেন সেভাবে শোনা নয়। যেমন ৯:৬ আয়াতে একজন মানুষ তা শোনে পৌঁছে দেওয়া রূপে। কুরতুবী আরও এগিয়ে যান। সত্তরজনের মতটিকে তিনি দুর্বল বলেন। তাঁর কথায়, যে দাবি করে তারা মূসা (আঃ)-এর মতো শুনেছিল, সে ভুল করেছে এবং আল্লাহর সঙ্গে কথা বলার যে বিশেষ মর্যাদা মূসা (আঃ)-এর, তা কেড়ে নিয়েছে। প্রমাণে তিনি ৭:১৪৪ আনেন। তিনটি অবস্থানই এখানে পাশাপাশি রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Command Retold Wrongly",
+          "bn": "ফিরে এসে ভুল বয়ান"
+        },
+        "p": [
+          {
+            "en": "Those who take the second reading tell what the change was. Ibn Ishaq says it reached him from some people of knowledge, without naming them: the people asked Musa (AS) to let them hear his Lord's speech; they were told to purify themselves and their clothes and to fast; at at-Tur a cloud covered them and they fell prostrate, and heard Him commanding and forbidding until they understood. Back among the Children of Isra'il, when Musa (AS) said Allah had commanded such and such, that party said: He only said such and such, contrary to what He had said.",
+            "bn": "দ্বিতীয় মতের লোকেরা জানান, বদলটা কী ছিল। ইবন ইসহাক বলেন, কথাটা তাঁর কাছে এসেছে কয়েকজন আলেমের কাছ থেকে, তিনি তাঁদের নাম বলেননি। লোকেরা মূসা (আঃ)-কে বলল, রব যখন তোমার সঙ্গে কথা বলেন, আমাদেরও তা শোনাও। তাদের বলা হলো নিজেদের ও কাপড় পবিত্র করতে আর রোযা রাখতে। তূর পাহাড়ে মেঘ তাদের ঢেকে ফেলল, তারা সিজদায় পড়ে গেল। শুনল, তিনি আদেশ দিচ্ছেন, নিষেধ করছেন, যতক্ষণ না তারা বুঝে নিল। বনী ইসরাঈলের কাছে ফিরে মূসা (আঃ) যখন বললেন, আল্লাহ তোমাদের এই এই আদেশ দিয়েছেন, ওই দলটি বলল: তিনি তো বলেছেন এই এই। আল্লাহ যা বলেছিলেন, তার উল্টো।"
+          },
+          {
+            "en": "Al-Baghawi, from Ibn 'Abbas and Muqatil, adds what the change was: the truthful among the seventy reported what they heard, while a group claimed that at the end of His speech they heard, 'If you are able to do it, do it; and if you wish, do not.' Ma'arif al-Qur'an gives the gist: forgiveness promised if they could not act on certain commands. Al-Qurtubi relays from as-Suddi and others that they could not bear the hearing and wished Musa (AS) to hear and repeat it, after which a group changed what reached them on his tongue.",
+            "bn": "বাগাভী ইবন আব্বাস (রাঃ) ও মুকাতিল থেকে বদলটার ধরন জানান। সত্তরজনের মধ্যে যারা সত্যবাদী, তারা যা শুনেছিল তা-ই পৌঁছে দিল। আর একটি দল দাবি করল, তাঁর কথার শেষে তারা শুনেছে: ‘পারলে করো, আর চাইলে কোরো না।’ মাআরিফুল কুরআন সংক্ষেপে বলে, তারা দাবি করেছিল, কিছু আদেশ পালন করতে না পারলে আল্লাহ মাফ করে দেবেন বলে কথা দিয়েছেন। কুরতুবী সুদ্দী ও অন্যদের থেকে আনেন, তারা সরাসরি শোনার ভার সইতে পারেনি। চেয়েছিল মূসা (আঃ) শুনে তাদের আবার শোনাবেন। তারপর তাঁর মুখে যা পৌঁছেছিল, একটি দল তা বদলে দিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bending the Sense, or the Letter",
+          "bn": "অর্থ বাঁকানো, নাকি শব্দ বদলানো"
+        },
+        "p": [
+          {
+            "en": "What did the distortion consist of? At-Tabari: they changed its meaning and its interpretation. Ibn Kathir: they interpreted it other than its true interpretation, having understood it clearly, and opposed it with open eyes. As-Sa'di: they gave it meanings Allah did not intend, so that people would think these came from Allah. The Muyassar allows both: turning it from its correct sense, or altering its words. Ma'arif al-Qur'an likewise says the change touched the words, the sense, or both. Ibn Kathir sets the verse beside 5:13, they distort words from their places.",
+            "bn": "বিকৃতিটা আসলে কী ছিল? তাবারী বলেন, তারা এর অর্থ ও ব্যাখ্যা বদলে দিত। ইবন কাসীর বলেন, পরিষ্কার বুঝে নেওয়ার পরও তারা এর আসল ব্যাখ্যা ছেড়ে অন্য ব্যাখ্যা করত, চোখ খোলা রেখেই এর বিরোধিতা করত। সা'দী বলেন, আল্লাহ যে অর্থ চাননি, তারা সেই অর্থ এর গায়ে বসিয়ে দিত, যাতে মানুষ ভাবে এ আল্লাহর কাছ থেকেই এসেছে। মুয়াসসার দুটোই রাখে: সঠিক অর্থ থেকে সরিয়ে দেওয়া, অথবা শব্দ বদলে ফেলা। মাআরিফুল কুরআনও বলে, বদল হয়েছিল শব্দে, অর্থে, কিংবা দুটোতেই। ইবন কাসীর আয়াতটিকে ৫:১৩-এর পাশে রাখেন: তারা শব্দকে তার জায়গা থেকে সরিয়ে দেয়।"
+          },
+          {
+            "en": "Ibn Zayd, in both at-Tabari and Ibn Kathir, describes it in practice. They made the lawful unlawful and the unlawful lawful, truth falsehood and falsehood truth. When someone in the right came with a bribe, they brought out the Book of Allah for him; when someone in the wrong came with a bribe, they brought out the other book, in which he was in the right; and someone with no claim and no bribe they told to do what is right. For this, he says, Allah addressed them in 2:44: do you order people to righteousness and forget yourselves?",
+            "bn": "ইবন যায়দ, তাবারী ও ইবন কাসীর দুজনের বর্ণনাতেই, কাজটা বাস্তবে কেমন ছিল তা দেখান। তারা হালালকে হারাম বানাত, হারামকে হালাল, হককে বাতিল আর বাতিলকে হক। হকদার কেউ ঘুষ নিয়ে এলে তার জন্য বের করত আল্লাহর কিতাব। অন্যায়কারী ঘুষ নিয়ে এলে বের করত সেই অন্য কিতাব, যাতে সে-ই হকদার। আর যার কোনো দাবিও নেই, ঘুষও নেই, তাকে বলত ন্যায়ের পথে চলতে। ইবন যায়দ বলেন, এ জন্যই আল্লাহ ২:৪৪ আয়াতে তাদের বলেছেন: তোমরা কি মানুষকে নেক কাজের আদেশ দাও আর নিজেদের ভুলে যাও?"
+          },
+          {
+            "en": "Al-Qurtubi relays from Mujahid and as-Suddi that these were scholars who made the forbidden lawful and the lawful forbidden, following their own desires. Two examples are named in the sources and are only mentioned here: Abu l-'Aliya, in Ibn Kathir, speaks of the description of Muhammad ﷺ in their book, and al-Baghawi adds the verse of stoning. The sequel in 2:76 and 2:77 shows the same habit in speech, and answers it: Allah knows what they hide and what they show.",
+            "bn": "কুরতুবী মুজাহিদ ও সুদ্দী থেকে আনেন, এরা ছিল সেই আলেম, যারা নিজের খেয়ালখুশি মেনে হারামকে হালাল আর হালালকে হারাম করত। সূত্রগুলোতে দুটি দৃষ্টান্তের নাম আছে, এখানে শুধু উল্লেখ করা হলো। ইবন কাসীরের বর্ণনায় আবুল আলিয়া বলেন তাদের কিতাবে মুহাম্মাদ ﷺ-এর বিবরণের কথা। বাগাভী যোগ করেন রজমের আয়াত। পরের ২:৭৬ ও ২:৭৭ আয়াত কথাবার্তায় একই অভ্যাস দেখায়, আর তার জবাবও দেয়: তারা যা গোপন করে আর যা প্রকাশ করে, আল্লাহ সবই জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wa Hum Ya'lamun: Fully Aware",
+          "bn": "ওয়া হুম ইয়া'লামূন: পুরো জেনেই"
+        },
+        "p": [
+          {
+            "en": "The verse could have stopped at 'after they understood it'. It adds wa hum ya'lamun, while they know, and the commentators say what they knew. At-Tabari: that in their distorting they were in falsehood and lying. Al-Baghawi: that they were lying. Ibn Kathir: that they were in error in the distortion they went for. As-Suddi, in Ibn Kathir's report: that they had sinned. Understanding came first, then the change, and knowledge of the wrong stayed with them throughout.",
+            "bn": "আয়াত ‘বুঝে নেওয়ার পরে’ বলেই থামতে পারত। কিন্তু যোগ করেছে ওয়া হুম ইয়া'লামূন, আর তারা জানে। কী জানত, তাফসীরকারেরা তা বলেছেন। তাবারী বলেন, তারা জানত যে বিকৃতি করে তারা বাতিলের পথে আছে, মিথ্যা বলছে। বাগাভী বলেন, তারা জানত যে তারা মিথ্যাবাদী। ইবন কাসীর বলেন, তারা জানত যে এই বিকৃতিতে তারা ভুল পথে। ইবন কাসীরের বর্ণনায় সুদ্দী বলেন, তারা জানত যে গুনাহ করেছে। আগে বোঝা, তারপর বদল, আর ভুলটা যে ভুল, সে জ্ঞান পুরো সময় তাদের সঙ্গেই ছিল।"
+          },
+          {
+            "en": "This is why the hope was cut off. At-Tabari reasons from the greater to the lesser: if some of them heard the speech of Allah and still changed it, then their descendants, who hear of the unseen not from Allah but from you, are even readier to deny it. As-Sa'di makes the same move about their own book: if this is what they did with the scripture they count as their honour and their religion, how could faith in what you bring be hoped for from them? That, he says, is among the most unlikely of things.",
+            "bn": "এ কারণেই আশাটা কেটে দেওয়া হলো। তাবারী বড় থেকে ছোটর দিকে যুক্তি টানেন। তাদের কেউ কেউ আল্লাহর বাণী সরাসরি শুনেও যদি তা বদলে দিয়ে থাকে, তবে তাদের উত্তরসূরিরা তো গায়েবের খবর শুনছে আল্লাহর কাছ থেকে নয়, তোমাদের কাছ থেকে। অস্বীকার করার দিকে তারা আরও এক ধাপ এগিয়ে। সা'দী একই যুক্তি দেন তাদের নিজেদের কিতাব নিয়ে। যে কিতাবকে তারা নিজেদের মর্যাদা ও দ্বীন মনে করে, তার সঙ্গেই যদি এই আচরণ হয়, তাহলে তোমরা যা এনেছ তাতে তাদের ঈমানের আশা কী করে করা যায়? তাঁর ভাষায়, এ সবচেয়ে অসম্ভব ব্যাপারগুলোর একটি।"
+          },
+          {
+            "en": "Al-Qurtubi draws a general rule from the verse: it shows that one who knows the truth and stubbornly resists it is far from right guidance, because he knew the promise and the threat, and that did not stop his resistance. Ignorance can be taught; one who already knows lacks only the will to let the truth cost him something.",
+            "bn": "কুরতুবী আয়াত থেকে একটা সাধারণ নিয়ম বের করেন। এ কথা প্রমাণ করে, যে সত্য জানে অথচ জেদ ধরে তার বিরোধিতা করে, সে সঠিক পথ থেকে অনেক দূরে। কারণ সে আল্লাহর প্রতিশ্রুতি আর হুঁশিয়ারি দুটোই জানত, তবু তা তার জেদ থামাতে পারেনি। অজ্ঞকে শেখানো যায়। যে আগেই জানে, তার অভাব কেবল একটাই: সত্যকে নিজের কাছ থেকে কিছু দাম নিতে দেওয়ার ইচ্ছা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Party, Not a People",
+          "bn": "একটি দল, গোটা জাতি নয়"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of a fariq, a party, and the commentators keep it there: at-Tabari calls them a particular group, and al-Baghawi notes that the truthful among the seventy reported exactly what they heard. The verse describes what that party did in its own history. It licenses nothing against any Jew or any of the People of the Book living today, and no suspicion of anyone's word because of who their forebears were. None of the fetched commentaries attaches a hadith of the Prophet ﷺ to this verse.",
+            "bn": "আয়াত বলছে একটি ফারীকের কথা, একটি দলের কথা, আর তাফসীরকারেরাও কথাটা সেখানেই রাখেন। তাবারী এদের বলেন একটি বিশেষ দল। বাগাভী জানান, সত্তরজনের মধ্যে যারা সত্যবাদী ছিল, তারা যা শুনেছিল হুবহু তা-ই পৌঁছে দিয়েছিল। আয়াত সেই দলটি নিজেদের ইতিহাসে যা করেছিল, তারই বিবরণ দেয়। আজকের কোনো ইহুদি বা আহলে কিতাবের কোনো মানুষের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। বাপদাদা কারা ছিল, সে কারণে কারও কথায় সন্দেহ করারও অনুমতি দেয় না। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "The sharper edge faces the reader. A Muslim can hear a verse, understand it, and then reach for a reading that lets him keep what he wanted. He can quote the Book one way for a friend and another way for himself, or urge others to good while forgetting himself, which is what Ibn Zayd described. Understanding is not where the test ends. The verses on the unlettered and on those who write with their own hands, 2:78 and 2:79, carry the same warning further.",
+            "bn": "এ আয়াতের ধারালো দিকটা কিন্তু পাঠকের দিকেই ফেরানো। একজন মুসলিমও আয়াত শুনতে পারে, বুঝতে পারে, তারপর এমন একটা ব্যাখ্যা খুঁজে নিতে পারে, যাতে যা চেয়েছিল তা হাতছাড়া না হয়। বন্ধুর বেলায় কিতাবের এক রকম উদ্ধৃতি দিতে পারে, নিজের বেলায় আরেক রকম। কিংবা অন্যকে নেক কাজের কথা বলে নিজেকে ভুলে যেতে পারে, ইবন যায়দ ঠিক এই ছবিই এঁকেছিলেন। বুঝে ফেলাতেই পরীক্ষা শেষ নয়। নিরক্ষরদের কথা আর নিজ হাতে কিতাব লেখার কথা, ২:৭৮ ও ২:৭৯ আয়াত, একই সতর্কবাণীকে আরও সামনে নিয়ে যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "2:78-79": {
     "sections": [
       {
