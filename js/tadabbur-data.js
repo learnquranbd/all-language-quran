@@ -39829,6 +39829,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "One word closes every bargain on that Day. Take the Fire's warning while it is still a warning, and send ahead the deeds that will answer for you.",
     "lessonBn": "সেদিন একটি শব্দেই সব দর-কষাকষি শেষ। আগুনের সতর্কবাণী যতক্ষণ সতর্কবাণী, ততক্ষণে তা গ্রহণ করুন, আর আগেভাগে পাঠিয়ে দিন সেই আমল, যা আপনার হয়ে জবাব দেবে।"
+  },
+  "71:4": {
+    "reflectionEn": "Nuh (AS) has told his people what to do: worship Allah, fear Him and obey me. Now he tells them what they stand to receive. Their sins will be forgiven, and their lives will run on to a term already named, with no punishment cutting them short. Then comes the sentence that holds the whole offer in place: the term Allah has set, when it comes, is not put back. Forgiveness is offered freely, but it is offered inside time, and time does not wait while someone makes up their mind. If only you knew, he says, as though the whole trouble were knowing. I do know this. So why do I live as though my own term were the one exception?",
+    "reflectionBn": "নূহ (আঃ) তাঁর জাতিকে আগেই বলেছেন কী করতে হবে: আল্লাহর ইবাদত করো, তাঁকে ভয় করো, আমার কথা মানো। এবার বলছেন, বিনিময়ে তারা কী পাবে। তাদের গুনাহ মাফ হবে, আর আজাব এসে জীবন মাঝপথে কেটে দেবে না, জীবন চলবে আগে থেকে ঠিক করা এক মেয়াদ পর্যন্ত। তারপর আসে সেই বাক্য, যা পুরো প্রস্তাবটাকে বেঁধে রাখে: আল্লাহর ঠিক করা মেয়াদ এসে গেলে আর পেছানো হয় না। মাগফিরাতের দরজা খোলা, কিন্তু খোলা সময়ের ভেতরে। আর কেউ মনস্থির করে উঠবে বলে সময় বসে থাকে না। তিনি বলেন, যদি তোমরা জানতে। যেন সব সমস্যা শুধু না জানার। অথচ আমি তো জানি। তাহলে কেন এমনভাবে চলি, যেন আমার মেয়াদটাই একমাত্র ব্যতিক্রম?",
+    "pointsEn": [
+      "Which sin am I still carrying that I could bring to Allah today, instead of saving it for a later that no one has promised me?",
+      "Do I treat the years I have been given as a delay to enjoy, or as a respite to use?",
+      "If I truly took in that my term will not move, what would I stop putting off this week?",
+      "Is there someone whose right I still owe, whose pardon I need alongside my Lord's?",
+      "When I call someone to good, do I let them hear the promise of forgiveness before the warning of the deadline?"
+    ],
+    "pointsBn": [
+      "কোন গুনাহ এখনো বয়ে বেড়াচ্ছি, যা আজই আল্লাহর কাছে নিয়ে যেতে পারি? নাকি রেখে দিচ্ছি এমন এক পরে-র জন্য, যার কথা কেউ আমাকে দেয়নি?",
+      "যে বছরগুলো পেয়েছি, সেগুলো কি ভোগ করার ছুটি মনে করি, নাকি কাজে লাগানোর অবকাশ?",
+      "আমার মেয়াদ এক মুহূর্তও সরবে না, এ কথা সত্যিই মনে বসলে এ সপ্তাহে কোন কাজটা আর ফেলে রাখতাম না?",
+      "কারও কোনো হক কি এখনো আমার কাঁধে আছে, যার মাফ রবের মাফের পাশাপাশি আমার দরকার?",
+      "কাউকে ভালোর দিকে ডাকলে কি আগে মাগফিরাতের সুসংবাদটা শোনাই, তারপর সময় ফুরানোর সতর্কতা?"
+    ],
+    "lessonEn": "Answer Allah's offer of forgiveness while your term is still running; the time He has set will not be put back when it comes.",
+    "lessonBn": "মেয়াদ ফুরানোর আগেই আল্লাহর মাগফিরাতের ডাকে সাড়া দিন। তাঁর ঠিক করা সময় এসে গেলে আর পেছানো হবে না।"
   }
 };
 

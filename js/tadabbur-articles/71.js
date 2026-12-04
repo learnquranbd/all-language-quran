@@ -155,6 +155,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "71:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Forgiveness as the Reply",
+          "bn": "আদেশের জবাবে মাগফিরাত"
+        },
+        "p": [
+          {
+            "en": "Yaghfir lakum min dhunubikum wa yu'akhkhirkum ila ajalin musamma: He will forgive you of your sins and defer you to a named term. The verse completes a sentence that began two verses earlier. In 71:3 Nuh (AS) told his people to worship Allah, to fear Him and to obey him; here he names what follows. Al-Qurtubi points to the grammar: yaghfir is in the jussive because it answers the command. The forgiveness is the reply to the obedience asked for, not a separate announcement.",
+            "bn": "ইয়াগফির লাকুম মিন যুনূবিকুম ওয়া ইউআখখিরকুম ইলা আজালিম মুসাম্মা: তিনি তোমাদের গুনাহ মাফ করবেন এবং এক নির্দিষ্ট মেয়াদ পর্যন্ত তোমাদের অবকাশ দেবেন। বাক্যটা শুরু হয়েছিল দুই আয়াত আগে। ৭১:৩ আয়াতে নূহ (আঃ) জাতিকে বলেছিলেন আল্লাহর ইবাদত করতে, তাঁকে ভয় করতে আর তাঁর নিজের কথা মানতে। এখানে বলছেন, তার ফল কী। কুরতুবী ব্যাকরণের দিকে আঙুল তোলেন: ইয়াগফির ক্রিয়াটি জযম পেয়েছে, কারণ এটি আদেশের জবাব। মানে মাগফিরাত আলাদা কোনো ঘোষণা নয়, চাওয়া আনুগত্যেরই জবাব।"
+          },
+          {
+            "en": "Ibn Kathir paraphrases: if you do what I command you and believe what I have been sent to you with, Allah will forgive you your sins. Al-Muyassar reads 71:1 to 71:4 together: if you obey me and answer me, Allah will pardon your sins and forgive you. As-Sa'di carries the chain a step further. When they fear Allah He forgives their sins, and when He forgives their sins they gain rescue from the punishment and win the reward. The offer is first of all an offer of safety.",
+            "bn": "ইবন কাসীরের ভাষ্যে কথাটা এমন: আমি যা আদেশ করি তা যদি করো, আর আমাকে যা দিয়ে পাঠানো হয়েছে তা যদি বিশ্বাস করো, তবে আল্লাহ তোমাদের গুনাহ মাফ করবেন। মুয়াসসার ৭১:১ থেকে ৭১:৪ পর্যন্ত এক টানা কথা হিসেবে পড়ে: আমার কথা মেনে আমার ডাকে সাড়া দিলে আল্লাহ তোমাদের গুনাহ ক্ষমা করবেন। সা'দী শিকলটা আরেক ধাপ এগিয়ে নেন। তারা আল্লাহকে ভয় করলে তিনি তাদের গুনাহ মাফ করেন। আর গুনাহ মাফ হলে আজাব থেকে মুক্তি মেলে, সওয়াবও হাতে আসে। তাই প্রস্তাবটা সবার আগে নিরাপত্তার প্রস্তাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is the Min Extra?",
+          "bn": "মিন কি বাড়তি শব্দ?"
+        },
+        "p": [
+          {
+            "en": "The verse does not say yaghfir lakum dhunubakum, He will forgive you your sins. It says min dhunubikum, literally of your sins, and the commentators stop there. Some read min as sila, an added particle that adds nothing to the sense. Al-Qurtubi gives this first and attributes it to as-Suddi: the meaning is, He will forgive you your sins. Al-Baghawi says the same, that min is sila, and Ma'arif al-Qur'an reports it from other scholars, so that all their sins would be forgiven.",
+            "bn": "আয়াতে বলা হয়নি ইয়াগফির লাকুম যুনূবাকুম, অর্থাৎ তিনি তোমাদের গুনাহ মাফ করবেন। বলা হয়েছে মিন যুনূবিকুম, শাব্দিক অর্থে তোমাদের গুনাহ থেকে। তাফসীরকারেরা এই মিন শব্দে এসে থামেন। একদল একে সিলা বলেন, অর্থাৎ বাড়তি অব্যয়, যা অর্থে নতুন কিছু যোগ করে না। কুরতুবী এ মতটা প্রথমে আনেন এবং সুদ্দীর নামে বলেন: অর্থ হলো, তিনি তোমাদের গুনাহ মাফ করবেন। বাগাভীও বলেন মিন এখানে সিলা। মাআরিফুল কুরআন মতটা অন্য তাফসীরকারদের নামে আনে, যার ফলে তাদের সব গুনাহ মাফ হয়ে যায়।"
+          },
+          {
+            "en": "The objection is grammatical. Ibn Kathir records the reading that min is extra, then remarks that holding it extra in an affirmative sentence is a view few take, though he cites an Arab saying, qad kana min matarin, there had been rain, as an instance of it. Al-Qurtubi reports, under the words it is said, that min cannot be extra here at all, because it is not added in an affirmative statement. On that view the particle is doing real work, and the other readings ask what.",
+            "bn": "আপত্তিটা ব্যাকরণের। ইবন কাসীর মিন বাড়তি হওয়ার মতটা উল্লেখ করেন, তারপর মন্তব্য করেন: হ্যাঁ-বাচক বাক্যে মিনকে বাড়তি ধরার মত খুব কম লোকের। তবে এর নমুনা হিসেবে তিনি কোনো কোনো আরবের একটি কথাও আনেন: কাদ কানা মিন মাতার, বৃষ্টি হয়েছিল। কুরতুবী 'বলা হয়' কথাটি জুড়ে একটি মত আনেন যে এখানে মিন বাড়তি হতেই পারে না, কারণ হ্যাঁ-বাচক বাক্যে মিন যোগ করা হয় না। এ মত মানলে শব্দটা সত্যিই কোনো কাজ করছে। বাকি পাঠগুলো সেই কাজটা খোঁজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Reads It Whole",
+          "bn": "তাবারীর পাঠে পুরোটা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens plainly: He will forgive you your sins. Then he raises the objection himself. Does min not point to a part? He answers that min has two positions. In one, no other word could stand in its place, and there it means only a part, as in I bought from your slaves, meaning some of them. In the other, the word 'an can replace it, and there it takes in the whole, as in waja'a batni min ta'amin ta'imtuh, my stomach ached from food I ate, which may equally be said with 'an.",
+            "bn": "তাবারী শুরু করেন সোজা কথায়: তিনি তোমাদের গুনাহ মাফ করবেন। তারপর আপত্তিটা নিজেই তোলেন: মিন কি অংশ বোঝায় না? তাঁর জবাব, মিনের দুটি জায়গা আছে। এক জায়গায় তার বদলে অন্য কোনো শব্দ বসে না, সেখানে সে শুধু অংশ বোঝায়। যেমন: আমি তোমার দাসদের থেকে কিনেছি, মানে কয়েকজনকে। আরেক জায়গায় তার বদলে আন বসানো যায়, সেখানে সে পুরোটা বোঝায়। যেমন: ওয়াজিআ বাতনী মিন তাআমিন তাইমতুহ, যে খাবার খেয়েছি তা থেকে পেট ব্যথা হলো। একই কথা আন দিয়েও বলা চলে।"
+          },
+          {
+            "en": "So, he concludes, the phrase means He will overlook your sins and pardon them, all of them on his test. Ibn Kathir lists the same reading, min in the sense of 'an, He will pardon you your sins, and adds that Ibn Jarir, at-Tabari himself, chose it. Al-Muyassar's wording, Allah will pardon your sins, runs on the same line. At-Tabari still leaves a second possibility open: He will forgive those of your sins for which He has threatened punishment, since what He made no such threat about He has already pardoned.",
+            "bn": "তাঁর সিদ্ধান্ত: বাক্যটির অর্থ, তিনি তোমাদের গুনাহ উপেক্ষা করবেন, সেগুলো মাফ করে দেবেন। তাঁর মাপকাঠিতে এর মধ্যে সব গুনাহই পড়ে। ইবন কাসীরও এই পাঠ উল্লেখ করেন, মিন এখানে আনের অর্থে, তিনি তোমাদের গুনাহ ক্ষমা করবেন, এবং জানান যে ইবন জারীর, অর্থাৎ তাবারী নিজেই, এটি বেছে নিয়েছেন। মুয়াসসারের ভাষাও একই পথে চলে: আল্লাহ তোমাদের গুনাহ ক্ষমা করবেন। তবু তাবারী দ্বিতীয় একটি সম্ভাবনা খোলা রাখেন। যে গুনাহর জন্য আল্লাহ শাস্তির হুমকি দিয়েছেন, সেগুলো তিনি মাফ করবেন। আর যেগুলোর জন্য এমন হুমকি দেননি, সেগুলো তিনি আগেই মাফ করে রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Some Sins, Which Ones?",
+          "bn": "কিছু গুনাহ হলে কোনগুলো?"
+        },
+        "p": [
+          {
+            "en": "Others take min as partitive, some of your sins, and then differ over which. Ibn Kathir names this view: the great sins for which He had threatened them with vengeance if they committed them. Al-Baghawi reports, under it is said, that it means the sins that had gone before, up to the moment of faith, which are some of their sins. Al-Qurtubi reports, again as it is said, that the part meant is the sins that do not touch the rights of created beings.",
+            "bn": "আরেক দল মিনকে অংশবাচক ধরেন, অর্থাৎ তোমাদের কিছু গুনাহ। তারপর প্রশ্ন ওঠে, কোনগুলো। ইবন কাসীর মতটা এভাবে আনেন: সেই বড় বড় গুনাহ, যেগুলো করলে আল্লাহ তাদের শাস্তির হুমকি দিয়েছিলেন। বাগাভী 'বলা হয়' কথাটি জুড়ে আনেন: ঈমান আনার মুহূর্ত পর্যন্ত যে গুনাহ আগে হয়ে গেছে, সেগুলো। আর সেগুলো তাদের গুনাহর একটা অংশ মাত্র। কুরতুবীও 'বলা হয়' বলে আনেন: অংশটা হলো সেই গুনাহ, যার সঙ্গে সৃষ্টির হকের কোনো সম্পর্ক নেই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an builds on that last boundary at length: wrongs against people are forgiven only once the right is returned or the person wronged pardons it. The article on 71:10 follows that thread, so it is enough here to point back to it. Ma'arif also refers, without naming a collection, to a hadith that embracing faith forgives all sins, and says it carries the same condition. Its wording was not confirmed on a page fetched for this verse, so it is only mentioned here.",
+            "bn": "শেষ সীমারেখাটাকে মাআরিফুল কুরআন বিস্তারিত ব্যাখ্যা করে: মানুষের উপর করা অন্যায় মাফ হয় কেবল তখন, যখন হক ফিরিয়ে দেওয়া হয়, কিংবা যার উপর অন্যায় হয়েছে সে মাফ করে দেয়। ৭১:১০ আয়াতের প্রবন্ধে এ আলোচনা আছে, তাই এখানে সেদিকে ইশারা করাই যথেষ্ট। মাআরিফ কোনো হাদিসগ্রন্থের নাম না নিয়ে এমন এক হাদিসের কথাও বলে, যাতে আছে ঈমান আনলে সব গুনাহ মাফ হয়। তার মতে সে হাদিসেও একই শর্ত প্রযোজ্য। এ আয়াতের জন্য খোলা কোনো পাতায় এর ভাষা যাচাই হয়নি, তাই এখানে শুধু উল্লেখ রইল।"
+          },
+          {
+            "en": "Al-Qurtubi lists still other readings. Some say min is there to name the kind, and he finds this far-fetched, since no kind has been mentioned before it for it to explain. Zayd ibn Aslam takes the meaning to be: He will bring you out of your sins. Ibn Shajara says: He will forgive you, of your sins, those you have asked forgiveness for. This article settles none of these readings. Each keeps the offer itself: forgiveness held out to a people who had not yet answered.",
+            "bn": "কুরতুবী আরও কয়েকটি পাঠ আনেন। কেউ বলেন, মিন এখানে জাতি বা প্রকার বোঝাতে এসেছে। কুরতুবী একে দূরবর্তী মনে করেন, কারণ আগে এমন কোনো প্রকারের উল্লেখ নেই, যার ব্যাখ্যা মিন দিতে পারে। যায়দ ইবন আসলামের মতে অর্থ হলো: তিনি তোমাদের গুনাহ থেকে বের করে আনবেন। ইবন শাজারা বলেন: তোমাদের গুনাহর মধ্যে যেগুলোর জন্য তোমরা ক্ষমা চেয়েছ, সেগুলো তিনি মাফ করবেন। এ প্রবন্ধ কোনো মতের পক্ষে রায় দিচ্ছে না। প্রতিটি মতেই প্রস্তাবটা অটুট: যারা তখনো সাড়া দেয়নি, তাদের সামনে মাগফিরাত খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deferred to a Named Term",
+          "bn": "নির্দিষ্ট মেয়াদ পর্যন্ত অবকাশ"
+        },
+        "p": [
+          {
+            "en": "Wa yu'akhkhirkum ila ajalin musamma. At-Tabari paraphrases: He will defer your terms and not destroy you by punishment, neither by drowning nor by anything else, until a time He has written, in the Mother of the Book, that He will keep you to, if you obey Him and worship Him. He says the people of interpretation spoke in the same way, and gives Mujahid's gloss with its chain: ila ajalin musamma means what has been marked out of the term, and when Allah's term comes it is not deferred.",
+            "bn": "ওয়া ইউআখখিরকুম ইলা আজালিম মুসাম্মা। তাবারীর ভাষ্য: তিনি তোমাদের মেয়াদ পিছিয়ে দেবেন, আজাব দিয়ে ধ্বংস করবেন না, ডুবিয়েও না, অন্য কোনোভাবেও না। পৌঁছে দেবেন সেই সময় পর্যন্ত, যে পর্যন্ত তোমাদের টিকিয়ে রাখার কথা তিনি উম্মুল কিতাবে লিখে রেখেছেন, যদি তোমরা তাঁর আনুগত্য ও ইবাদত করো। তিনি জানান, তাফসীরের আলেমরাও এমনই বলেছেন। তারপর সনদসহ মুজাহিদের ব্যাখ্যা আনেন: আজালিম মুসাম্মা মানে মেয়াদের যতটুকু দাগ টেনে রাখা হয়েছে। আর আল্লাহর মেয়াদ এসে গেলে তা পেছানো হয় না।"
+          },
+          {
+            "en": "Ibn Kathir reads it as a longer life and a punishment held back: He will extend your lifespans and ward off from you the punishment He would have brought on you had you not refrained from what He forbade. Al-Baghawi: He will keep you in wellbeing until your terms end, and not punish you. Al-Qurtubi reports Muqatil to the same effect: He will not strike you with drought or the like. Al-Muyassar puts it simply: He will lengthen your lives to a time decreed in Allah's knowledge.",
+            "bn": "ইবন কাসীর এখানে দেখেন দীর্ঘ জীবন আর আটকে রাখা আজাব। তাঁর ভাষায়: তিনি তোমাদের আয়ু বাড়িয়ে দেবেন, আর তাঁর নিষেধ থেকে বিরত না হলে যে আজাব তোমাদের উপর নামাতেন, তা সরিয়ে রাখবেন। বাগাভীর ব্যাখ্যা: মেয়াদ শেষ হওয়া পর্যন্ত তিনি তোমাদের নিরাপদে রাখবেন, শাস্তি দেবেন না। কুরতুবী মুকাতিলের একই রকম মত আনেন: দুর্ভিক্ষ বা এ জাতীয় কিছু দিয়ে তিনি তোমাদের পাকড়াও করবেন না। মুয়াসসার সহজ করে বলে: আল্লাহর জ্ঞানে নির্ধারিত এক সময় পর্যন্ত তিনি তোমাদের আয়ু দীর্ঘ করবেন।"
+          },
+          {
+            "en": "Al-Qurtubi sets two readings of the term side by side. Ibn 'Abbas said yunsi'u fi a'marikum, He will lengthen your lives, and al-Qurtubi explains it: Allah had decreed, before He created them, that if they believed He would bless their lives, and if not they would be hastened with punishment. Az-Zajjaj said instead: He will defer the punishment from you, so that you do not die the death of those uprooted by it. On that view, al-Farra' mentions, the term is known to you, without drowning, burning or killing. On the first view, the term is named with Allah.",
+            "bn": "কুরতুবী মেয়াদের দুটি পাঠ পাশাপাশি রাখেন। ইবন আব্বাস (রাঃ) বলেছেন ইউনসিউ ফী আ'মারিকুম, তিনি তোমাদের আয়ু বাড়িয়ে দেবেন। কুরতুবী এর ব্যাখ্যা দেন এভাবে: সৃষ্টির আগেই আল্লাহ ফয়সালা করে রেখেছিলেন, তারা ঈমান আনলে তাদের আয়ুতে বরকত দেবেন, না আনলে দ্রুত আজাব পাঠাবেন। যাজ্জাজ বলেন অন্য কথা: তিনি তোমাদের থেকে আজাব পিছিয়ে দেবেন, ফলে আজাবে নির্মূল হওয়া লোকদের মৃত্যু তোমাদের হবে না। এ মত ধরলে, ফাররার বর্ণনায়, মেয়াদটা তোমাদের জানা মেয়াদ, ডুবে, পুড়ে বা নিহত হয়ে নয়। প্রথম মত ধরলে মেয়াদটা আল্লাহর কাছে নির্ধারিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kinship and Length of Days",
+          "bn": "আত্মীয়তা আর আয়ুর দৈর্ঘ্য"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir adds a note on how some use the verse. Those who hold that obedience, righteousness and keeping the ties of kinship truly add to a person's life, he says, take this verse as evidence. He supports the point with a short hadith on kinship and lifespan, introduced only as what has come in the hadith, with no collection named. Its wording was not confirmed on a page fetched for this article, so it is mentioned here and not quoted.",
+            "bn": "আয়াতটি কেউ কেউ কীভাবে ব্যবহার করেন, ইবন কাসীর সে কথাও জানান। যারা মনে করেন আনুগত্য, সৎকাজ আর আত্মীয়তার সম্পর্ক রক্ষা সত্যিই মানুষের আয়ু বাড়ায়, তারা এ আয়াতকে দলিল হিসেবে আনেন। কথাটার সমর্থনে তিনি আত্মীয়তা আর আয়ু বিষয়ে একটি ছোট হাদিস আনেন। শুধু বলেন, হাদিসে এমন এসেছে, কোনো গ্রন্থের নাম নেন না। এ প্রবন্ধের জন্য খোলা কোনো পাতায় সে ভাষা যাচাই হয়নি, তাই এখানে শুধু উল্লেখ রইল, উদ্ধৃতি নয়।"
+          },
+          {
+            "en": "The meaning has a sound source of its own, though no commentary fetched here attaches it to this verse. Al-Bukhari records, in hadith 5986, from Anas ibn Malik that the Messenger of Allah ﷺ said: whoever loves that his provision be widened for him and that his term be extended for him, let him keep the ties of his kin. The narration's verb yunsa'a shares its root with Ibn 'Abbas's yunsi'u quoted above. It is a general teaching on kinship, a parallel to this verse, not its explanation.",
+            "bn": "অর্থটির নিজস্ব একটি সহীহ উৎস আছে, যদিও এখানে খোলা কোনো তাফসীর সেটিকে এ আয়াতের সঙ্গে জোড়েনি। বুখারী ৫৯৮৬ নম্বর হাদিসে আনাস ইবন মালিক (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: যে চায় তার রিজিক প্রশস্ত হোক আর তার আয়ু বাড়িয়ে দেওয়া হোক, সে যেন আত্মীয়তার সম্পর্ক রক্ষা করে। হাদিসের ইউনসাআ ক্রিয়া আর ওপরে উদ্ধৃত ইবন আব্বাসের ইউনসিউ একই ধাতু থেকে এসেছে। তবে এটি আত্মীয়তা নিয়ে সাধারণ শিক্ষা, এ আয়াতের সমান্তরাল কথা, ব্যাখ্যা নয়।"
+          },
+          {
+            "en": "How a lengthened life sits beside a term already written is a question the tafsirs fetched here do not argue out, and this article does not settle it. What they give is wording. Al-Qurtubi speaks of a decree made before creation with two outcomes. At-Tabari speaks of a time written in the Mother of the Book that they would reach if they obeyed. As-Sa'di adds the limit on both: He lets them enjoy this world and keeps destruction from them until a term decreed by Allah, and the enjoyment is not forever, for death must come.",
+            "bn": "দীর্ঘ আয়ু আর আগেই লেখা মেয়াদ, দুটো কীভাবে একসঙ্গে মেলে, এখানে খোলা তাফসীরগুলো সে বিতর্কে যায় না। এ প্রবন্ধও তার মীমাংসা করছে না। তাফসীরগুলো যা দেয়, তা হলো ভাষা। কুরতুবী বলেন সৃষ্টির আগের এক ফয়সালার কথা, যার দুটি পরিণতি। তাবারী বলেন উম্মুল কিতাবে লেখা এমন এক সময়ের কথা, আনুগত্য করলে যেখানে তারা পৌঁছাত। সা'দী দুটোরই সীমা টেনে দেন: আল্লাহর ফয়সালায় নির্ধারিত মেয়াদ পর্যন্ত তিনি তাদের দুনিয়া ভোগ করতে দেন, ধ্বংস ঠেকিয়ে রাখেন। তবে এ ভোগ চিরকালের নয়, কারণ মৃত্যু আসবেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Term That Does Not Move",
+          "bn": "যে মেয়াদ এক চুলও নড়ে না"
+        },
+        "p": [
+          {
+            "en": "Inna ajala Llahi idha ja'a la yu'akhkhar: indeed the term of Allah, when it comes, is not deferred. Al-Qurtubi takes it as death, whether it arrives through punishment or without it. He also explains the possessive. The term is called Allah's because He fixed it, and elsewhere the Qur'an calls it theirs, fa-idha ja'a ajaluhum, when their term comes, because it is struck for them. At-Tabari reads it as the term Allah wrote for His creation in the Mother of the Book, which is not held back from its appointed time.",
+            "bn": "ইন্না আজালাল্লাহি ইযা জাআ লা ইউআখখার: নিশ্চয় আল্লাহর মেয়াদ যখন আসে, তা পেছানো হয় না। কুরতুবী একে মৃত্যু বলেছেন, তা আজাবের মাধ্যমে আসুক বা আজাব ছাড়া। মেয়াদকে আল্লাহর বলা হলো কেন, তাও ব্যাখ্যা করেন। এটা আল্লাহর, কারণ তিনিই তা স্থির করেছেন। আবার কুরআনের অন্য জায়গায় একে মানুষের মেয়াদ বলা হয়েছে, ফা ইযা জাআ আজালুহুম, যখন তাদের মেয়াদ আসে। কারণ মেয়াদটা তাদের জন্যই বেঁধে দেওয়া। তাবারী বলেন, এটি সেই মেয়াদ যা আল্লাহ উম্মুল কিতাবে তাঁর সৃষ্টির জন্য লিখে রেখেছেন। নির্ধারিত সময় থেকে তা এক মুহূর্তও পেছায় না।"
+          },
+          {
+            "en": "Ibn Kathir hears in the clause a summons to act: hasten to obedience before the vengeance falls, for when Allah commands a thing to be, it is neither turned back nor resisted, for He is the Great, the Mighty. Al-Baghawi draws the practical point: believe before death and you will be safe from the punishment, for when the term of death comes it is not deferred, and faith is then no longer possible for you. Al-Muyassar keeps it short: death, when it comes, is never put back.",
+            "bn": "ইবন কাসীর এ বাক্যে কাজের ডাক শোনেন: শাস্তি নেমে আসার আগেই আনুগত্যের দিকে ছুটে যাও। কারণ আল্লাহ কোনো কিছু ঘটার হুকুম দিলে তা ফেরানো যায় না, ঠেকানোও যায় না। তিনি মহান, তিনি পরাক্রমশালী। বাগাভী এর ব্যবহারিক দিকটা টানেন: মৃত্যুর আগে ঈমান আনো, আজাব থেকে নিরাপদ থাকবে। মৃত্যুর মেয়াদ এসে গেলে তা পেছায় না, তখন ঈমান আনার সুযোগও আর থাকে না। মুয়াসসার ছোট করে বলে: মৃত্যু এসে গেলে কখনোই পেছানো হয় না।"
+          },
+          {
+            "en": "One verse, then, holds two uses of the same root. Yu'akhkhirkum: He will defer you. La yu'akhkhar: it is not deferred. The first is a gift, a respite from destruction offered to a people who answer. The second is the edge of that gift. Whatever respite is granted runs toward a term that will not itself be moved. Forgiveness and deadline come in one breath, neither softened for the other. That is how the verse keeps hope from turning into delay.",
+            "bn": "একটি আয়াতেই তাহলে একই ধাতুর দুটি ব্যবহার। ইউআখখিরকুম: তিনি তোমাদের অবকাশ দেবেন। লা ইউআখখার: তা পেছানো হয় না। প্রথমটা উপহার, ডাকে সাড়া দেওয়া জাতির জন্য ধ্বংস থেকে অবকাশ। দ্বিতীয়টা সেই উপহারের সীমানা। যত অবকাশই মিলুক, তা ছুটে চলে এমন এক মেয়াদের দিকে, যা নিজে আর সরবে না। মাগফিরাত আর শেষ সময়ের ঘোষণা এসেছে এক নিঃশ্বাসে, কোনোটাকে অন্যটার খাতিরে নরম করা হয়নি। এভাবেই আয়াতটি আশাকে গড়িমসিতে বদলে যেতে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had You Only Known",
+          "bn": "যদি তোমরা জানতে"
+        },
+        "p": [
+          {
+            "en": "Law kuntum ta'lamun: if only you knew. Al-Qurtubi says law here carries the sense of in, if: if you know. He reports al-Hasan's reading: had you known, you would have known that Allah's term, when it comes to you, is not deferred. At-Tabari completes the thought differently: had you known that this is so, you would have turned back to obedience to your Lord. Al-Muyassar: had you known it, you would have hastened to faith and obedience. As-Sa'di: had you known, you would not have disbelieved in Allah and resisted the truth; yet they neither answered his call nor yielded to his command.",
+            "bn": "লাও কুনতুম তা'লামূন: যদি তোমরা জানতে। কুরতুবী বলেন, এখানে লাও শব্দটি ইন অর্থে, অর্থাৎ যদি তোমরা জানো। তিনি হাসানের ব্যাখ্যা আনেন: জানলে তোমরা বুঝতে, আল্লাহর মেয়াদ যখন তোমাদের কাছে আসে, তা পেছানো হয় না। তাবারী বাক্যটা পূর্ণ করেন অন্যভাবে: এটা যে এমনই, তা জানলে তোমরা রবের আনুগত্যের দিকে ফিরে আসতে। মুয়াসসার বলে: জানলে তোমরা ঈমান আর আনুগত্যের দিকে ছুটে যেতে। সা'দীর ভাষ্য: জানলে তোমরা আল্লাহর সঙ্গে কুফরি করতে না, সত্যের বিরোধিতা করতে না। কিন্তু তারা না তাঁর ডাকে সাড়া দিল, না তাঁর হুকুমের কাছে মাথা নোয়াল।"
+          },
+          {
+            "en": "This needs saying plainly. The verse reports what Nuh (AS) said to his own people, a people long gone, and what the surah goes on to tell of them. It describes only what the text describes. It licenses nothing against any living person or community and hands no one a label to fix on others. Nor does it point to any failing in the messenger. His warning was clear, as 71:2 says; he called by night and by day, as 71:5 says; the refusal was theirs.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায় নূহ (আঃ) নিজের জাতিকে কী বলেছিলেন। সে জাতি বহু আগে বিলীন হয়ে গেছে, আর সূরা পরে তাদের যে পরিণতির কথা বলে, তা তাদেরই। আয়াত যতটুকু বর্ণনা করে, এর কথা ততটুকুই। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না, কারও গায়ে তকমা লাগানোর হাতিয়ারও কাউকে দেয় না। নবীর কোনো ঘাটতির দিকেও এটি ইঙ্গিত করে না। ৭১:২ আয়াত বলছে তাঁর সতর্কবাণী ছিল সুস্পষ্ট। ৭১:৫ আয়াত বলছে তিনি রাতদিন ডেকেছেন। প্রত্যাখ্যান ছিল তাদের।"
+          }
+        ]
+      }
+    ]
+  },
   "71:7": {
     "sections": [
       {
