@@ -42703,6 +42703,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Refusing the truth harms the one who refuses; turning others away from it doubles the loss. Guard your words so they never stand between someone and Allah's way.",
     "lessonBn": "সত্য না মানলে ক্ষতি নিজের। অন্যকে তা থেকে ফিরিয়ে দিলে ক্ষতি হয় দ্বিগুণ। নিজের কথাকে সামলে রাখুন, যেন তা কখনো কারও আর আল্লাহর পথের মাঝে দেয়াল হয়ে না দাঁড়ায়।"
+  },
+  "4:174": {
+    "reflectionEn": "Eleven words, and two gifts in them. The verse turns to everyone who will listen and says: a proof has come to you from your Lord, and We have sent down to you a clear light. A proof answers the mind; after it, no one can say the question was never settled. A light answers the eyes; it shows where to put the next step. The verse does not argue with me first or accuse me first. It tells me what has already arrived, and that it came from the One who has cared for me all along. So the question is not whether the light exists. It is whether I walk by it, or stand in the dark right beside it.",
+    "reflectionBn": "এগারোটি শব্দ, আর তার ভেতরে দুটি উপহার। আয়াতটি শুনতে রাজি সবাইকে ডেকে বলে: তোমাদের রবের কাছ থেকে তোমাদের কাছে প্রমাণ এসেছে, আর আমি তোমাদের প্রতি সুস্পষ্ট আলো নাযিল করেছি। প্রমাণের কাজ বুদ্ধির সঙ্গে। তারপর আর কেউ বলতে পারে না যে প্রশ্নটার মীমাংসা হয়নি। আলোর কাজ চোখের সঙ্গে। পরের পা কোথায় ফেলতে হবে, সে দেখিয়ে দেয়। আয়াত আগে তর্ক করে না, আগে দোষও ধরে না। যা ইতিমধ্যে পৌঁছে গেছে তার খবর দেয়, আর মনে করিয়ে দেয় যে তা এসেছে সেই রবের কাছ থেকে, যিনি শুরু থেকেই আমাকে লালন করে আসছেন। তাই প্রশ্ন এটা নয় যে আলো আছে কি না। প্রশ্ন হলো, আমি কি সেই আলোয় হাঁটছি, নাকি আলোর ঠিক পাশেই অন্ধকারে দাঁড়িয়ে আছি?",
+    "pointsEn": [
+      "Which question about faith do I keep treating as unsettled, though a proof for it has already reached me?",
+      "When did I last open the Qur'an to find my next step, rather than only to finish a portion?",
+      "Do I receive guidance as a gift from the Lord who has cared for me, or as a weight laid on me?",
+      "Where in my life am I standing beside the light, yet still walking in the dark?",
+      "When I speak of this message to someone of another faith, do I call them as warmly as the verse calls me?"
+    ],
+    "pointsBn": [
+      "ঈমানের কোন প্রশ্নটাকে আমি এখনো অমীমাংসিত ধরে রেখেছি, অথচ তার প্রমাণ আমার কাছে আগেই পৌঁছে গেছে?",
+      "শেষ কবে কুরআন খুলেছি পরের ধাপটা খুঁজে পেতে, শুধু একটা অংশ শেষ করার জন্য নয়?",
+      "হিদায়াতকে আমি কি সেই রবের উপহার হিসেবে নিই, যিনি আমাকে লালন করেছেন, নাকি ঘাড়ে চাপানো বোঝা হিসেবে?",
+      "জীবনের কোন জায়গায় আমি আলোর পাশে দাঁড়িয়েও অন্ধকারে হাঁটছি?",
+      "অন্য ধর্মের কারও সঙ্গে এই বার্তা নিয়ে কথা বলার সময় আমি কি তাকে ততটা আন্তরিকতায় ডাকি, যতটা আন্তরিকতায় আয়াতটি আমাকে ডাকে?"
+    ],
+    "lessonEn": "Allah has sent everyone a proof and a clear light in His Messenger ﷺ and His Book; receive them as a gift from your Lord and walk by them.",
+    "lessonBn": "আল্লাহ তাঁর রসূল ﷺ আর তাঁর কিতাবের মাধ্যমে সবার কাছে প্রমাণ ও সুস্পষ্ট আলো পাঠিয়েছেন; রবের উপহার হিসেবে তা গ্রহণ করুন আর সেই আলোয় পথ চলুন।"
   }
 };
 

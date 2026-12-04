@@ -11051,6 +11051,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:174": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eleven Words After the Argument",
+          "bn": "দীর্ঘ যুক্তির পর এগারো শব্দ"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha an-nasu qad ja'akum burhanun min rabbikum wa anzalna ilaykum nuran mubina: O mankind, a proof has come to you from your Lord, and We have sent down to you a clear light. The verse is eleven Arabic words, and it arrives after a long stretch of argument. 4:171 called the People of the Scripture away from excess about the Messiah, Isa (AS), and 4:172 and 4:173 set the reward of those who believe beside the punishment of those who disdain worship. Then the address widens to everyone.",
+            "bn": "ইয়া আইয়ুহান নাসু কাদ জাআকুম বুরহানুম মির রাব্বিকুম ওয়া আনযালনা ইলাইকুম নূরাম মুবীনা: হে মানুষ, তোমাদের রবের কাছ থেকে তোমাদের কাছে প্রমাণ এসেছে, আর আমি তোমাদের প্রতি সুস্পষ্ট আলো নাযিল করেছি। আরবিতে আয়াতটি মাত্র ১১টি শব্দের। এর আগে চলেছে দীর্ঘ যুক্তির পালা। ৪:১৭১ আয়াত মাসীহ ঈসা (আঃ)-কে নিয়ে বাড়াবাড়ি থেকে কিতাবধারীদের ফিরে আসতে ডেকেছে। ৪:১৭২ ও ৪:১৭৩ আয়াত পাশাপাশি রেখেছে দুই দলকে: যারা ঈমান এনেছে তাদের পুরস্কার, আর যারা ইবাদাতকে তুচ্ছ জ্ঞান করেছে তাদের শাস্তি। তারপর সম্বোধন ছড়িয়ে পড়ে সবার দিকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes the turn this way: after refuting beliefs that ascribe divinity to Isa (AS), and after the promise of reward and the warning of punishment, the text turns to a universal address. At-Tabari names who stands inside that address: people of every kind of creed, Jews, Christians and idolaters, whose stories Allah has told in this surah. 4:170 opened with the same call, O mankind, and its article treats the call itself. Here the weight falls on the two things that have come.",
+            "bn": "মাআরিফুল কুরআন এই মোড়টাকে এভাবে দেখে: ঈসা (আঃ)-কে উপাস্য বানানোর বিশ্বাস খণ্ডন, তারপর পুরস্কারের প্রতিশ্রুতি আর শাস্তির সতর্কবাণী, এরপর কুরআন ফিরেছে সর্বজনীন সম্বোধনে। এই ডাকের ভেতরে কারা আছে, তাবারী নাম ধরে বলেন: সব ধরনের ধর্মমতের মানুষ, ইহুদি, খ্রিস্টান আর মুশরিক, যাদের কাহিনি আল্লাহ এই সূরায় শুনিয়েছেন। ৪:১৭০ আয়াতও একই ডাক দিয়ে শুরু হয়েছিল, হে মানুষ। সেখানকার আলোচনা ডাকটা নিয়েই। এখানে ভার পড়েছে যে দুটি জিনিস এসেছে, তার ওপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who or What the Burhan Is",
+          "bn": "বুরহান: কে, নাকি কী"
+        },
+        "p": [
+          {
+            "en": "What is the burhan? At-Tabari explains it as a proof from Allah that demonstrates to them the falseness of the creeds they were holding to, and he identifies it: it is Muhammad ﷺ, whom Allah made a proof against them, cutting off their excuse by sending him and by making the truth of his prophethood known. Al-Baghawi gives the same identification and calls it the view of most commentators. Al-Qurtubi reports it from ath-Thawri, with a reason: he is called a proof because the proof, the miracle, is with him.",
+            "bn": "বুরহান কী? তাবারী বলেন, এটি আল্লাহর কাছ থেকে আসা এমন প্রমাণ, যা তাদের সামনে স্পষ্ট করে দেয় যে তারা যে ধর্মমত আঁকড়ে আছে তা অসার। প্রমাণটি কে, তাও তিনি বলেন: মুহাম্মাদ ﷺ। আল্লাহ তাঁকে তাদের বিরুদ্ধে প্রমাণ বানিয়েছেন। তাঁকে পাঠিয়ে আর তাঁর নবুওয়াতের সত্যতা জানিয়ে দিয়ে তাদের ওজরের পথ বন্ধ করেছেন। বাগাভীও একই কথা বলেন এবং জানান, বেশির ভাগ মুফাসসিরের মত এটাই। কুরতুবী মতটি এনেছেন সাওরী থেকে, সঙ্গে কারণও: তাঁকে প্রমাণ বলা হয়েছে, কারণ প্রমাণ, অর্থাৎ মুজিযা, তাঁর সঙ্গেই আছে।"
+          },
+          {
+            "en": "Others give the word its general sense. Mujahid, in two chains that at-Tabari records, said simply: a hujja, an argument; as-Suddi said the same. Qatada and Ibn Jurayj said: a bayyina, a clear evidence. Al-Baghawi adds a third reading under the words 'it is said': the burhan is the Qur'an. Al-Qurtubi does not set these views against each other. After quoting Mujahid he remarks that the meaning is close, since the miracles are the Prophet's proof ﷺ. On his account the man and the evidence he carries point the same way.",
+            "bn": "অন্যরা শব্দটিকে সাধারণ অর্থে নিয়েছেন। তাবারী দুটি সনদে মুজাহিদের কথা এনেছেন: বুরহান মানে হুজ্জাত, দলিল। সুদ্দীও তাই বলেছেন। কাতাদা আর ইবন জুরাইজের ভাষায় এটি বাইয়্যিনা, স্পষ্ট প্রমাণ। বাগাভী 'বলা হয়' কথাটি দিয়ে তৃতীয় একটি মত আনেন: বুরহান হলো কুরআন। কুরতুবী এসব মতকে একটার বিরুদ্ধে আরেকটা দাঁড় করান না। মুজাহিদের কথা উদ্ধৃত করে তিনি বলেন, অর্থ কাছাকাছি, কারণ মুজিযাগুলোই তো নবী ﷺ-এর প্রমাণ। তাঁর বিবেচনায় মানুষটি আর তাঁর বয়ে আনা প্রমাণ একই দিকে ইশারা করে।"
+          },
+          {
+            "en": "As-Sa'di reads the word most widely. For him the burhan is decisive proofs for the truth, which make it plain and make its opposite plain, and this takes in proofs of reason and proofs of transmission, signs in the horizons and signs within the self. He cites 41:53: We will show them Our signs in the horizons and within themselves until it becomes clear to them that it is the truth. Al-Muyassar joins the readings: the proof is the Messenger, with the clear signs and decisive arguments he brought, the greatest of them the Qur'an. No verdict between them is offered here.",
+            "bn": "সবচেয়ে প্রশস্ত অর্থে শব্দটি পড়েন সা'দী। তাঁর মতে বুরহান হলো সত্যের পক্ষে অকাট্য প্রমাণসমূহ, যা সত্যকে স্পষ্ট করে, আর তার বিপরীতটাকেও স্পষ্ট করে দেয়। এর মধ্যে আছে বুদ্ধির দলিল আর বর্ণনার দলিল, দিগন্তের নিদর্শন আর মানুষের নিজের ভেতরের নিদর্শন। এখানে তিনি ৪১:৫৩ উদ্ধৃত করেন: আমি তাদেরকে আমার নিদর্শন দেখাব দিগন্তে আর তাদের নিজেদের মধ্যে, যতক্ষণ না তাদের কাছে স্পষ্ট হয় যে এটাই সত্য। মুয়াসসার মতগুলোকে মিলিয়ে দেয়: প্রমাণ হলেন রসূল ﷺ, সঙ্গে তাঁর আনা স্পষ্ট নিদর্শন আর অকাট্য দলিল, যার মধ্যে সবচেয়ে বড় হলো কুরআন। মতগুলোর কোনটি অগ্রগণ্য, সে রায় এখানে দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proof Carried in a Life",
+          "bn": "এক জীবনে বহন করা প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, drawing on Ruh al-Ma'ani, takes the burhan to be the Prophet ﷺ and relays from Ibn Abbas (RA) why he is given that name: his blessed person, his noble character, his miracles, and his receiving the Book of Allah. All of these, Ma'arif says, are open proofs of his prophethood, beyond which no further proof is needed; his person is, in itself, proof personified. The claim is large, and it rests on things people could watch: how he lived, what he did, and what came to him.",
+            "bn": "মাআরিফুল কুরআন রূহুল মাআনীর সূত্র ধরে বুরহান বলতে নবী ﷺ-কেই বোঝে, আর ইবন আব্বাস (রাঃ) থেকে এর কারণ জানায়: তাঁর বরকতময় সত্তা, তাঁর মহৎ চরিত্র, তাঁর মুজিযা, আর আল্লাহর কিতাব যে তাঁর ওপরই নাযিল হয়েছে। মাআরিফের ভাষায়, এর প্রতিটিই তাঁর নবুওয়াতের খোলা প্রমাণ, এরপর আর কোনো প্রমাণের দরকার থাকে না। তাঁর সত্তাটাই যেন মূর্তিমান প্রমাণ। দাবিটা বড়, কিন্তু তার ভিত্তি এমন সব জিনিস যা মানুষ চোখে দেখতে পেত: তিনি কীভাবে জীবন কাটাতেন, কী করতেন, আর কী তাঁর কাছে আসত।"
+          },
+          {
+            "en": "The Qur'an uses the same pairing of words elsewhere. When Musa (AS) was shown the staff and the hand that came out white, 28:32 says: those are two proofs from your Lord, burhanani min rabbika, to Pharaoh and his chiefs. There two miracles are called proofs from the Lord, which sits close to ath-Thawri's reason. And in 2:111 and 27:64 the Qur'an itself demands: produce your proof, hatu burhanakum, if you are truthful. A Book that asks others for proof of their claims here announces that its own proof has already come.",
+            "bn": "একই শব্দজোড় কুরআনে অন্য জায়গাতেও আছে। মূসা (আঃ)-কে যখন লাঠি আর শুভ্র হয়ে বেরিয়ে আসা হাতের নিদর্শন দেখানো হলো, ২৮:৩২ আয়াতে বলা হলো: এ দুটি ফেরাউন ও তার পারিষদদের প্রতি তোমার রবের পক্ষ থেকে দুটি প্রমাণ, বুরহানানি মির রাব্বিকা। সেখানে দুটি মুজিযাকে রবের প্রমাণ বলা হয়েছে, যা সাওরীর দেওয়া কারণের খুব কাছাকাছি। আবার ২:১১১ ও ২৭:৬৪ আয়াতে কুরআন নিজেই দাবি করে: সত্যবাদী হলে তোমাদের প্রমাণ হাজির করো। যে কিতাব অন্যের দাবির পক্ষে প্রমাণ চায়, এখানে সে ঘোষণা দেয় যে তার নিজের প্রমাণ এসে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Light Named the Qur'an",
+          "bn": "যে আলোর নাম কুরআন"
+        },
+        "p": [
+          {
+            "en": "On the second half of the verse the commentators speak with one voice: the clear light is the Qur'an. At-Tabari says so in his own words and records the same from Qatada and Ibn Jurayj. Al-Qurtubi gives it from al-Hasan; as-Sa'di calls it this mighty Qur'an; al-Muyassar sets the Qur'an in place of the word light; Ibn Kathir reports it from Ibn Jurayj and others. Al-Baghawi says the same in a word. None of the commentaries read for this verse gives the light any other identification.",
+            "bn": "আয়াতের দ্বিতীয় অংশে মুফাসসিরগণ এক সুরে কথা বলেন: সুস্পষ্ট আলো মানে কুরআন। তাবারী নিজের ভাষায় এ কথা বলেন, আর কাতাদা ও ইবন জুরাইজ থেকেও একই কথা বর্ণনা করেন। কুরতুবী এটি এনেছেন হাসান থেকে। সা'দী বলেন, এ হলো এই মহান কুরআন। মুয়াসসার আলো শব্দের জায়গায় সরাসরি কুরআন বসিয়ে দেয়। ইবন কাসীর এটি ইবন জুরাইজ ও অন্যদের কাছ থেকে বর্ণনা করেন। বাগাভীও এক কথায় তাই বলেন। এই আয়াতের জন্য পড়া কোনো তাফসীরে আলোর অন্য কোনো পরিচয় দেওয়া হয়নি।"
+          },
+          {
+            "en": "Why light? Al-Qurtubi answers: because by it the rulings become clear, and by it people are guided out of error. At-Tabari draws the picture out further. The light makes plain to you the clear road and the paths that lead to what will save you from Allah's punishment, if you walk those paths and seek light by its glow. Ibn Kathir calls it a radiance that makes the truth plain. In each account the light does not walk for anyone. It shows the road to whoever is willing to take it.",
+            "bn": "আলো কেন? কুরতুবীর উত্তর: কারণ এর মাধ্যমে বিধানগুলো স্পষ্ট হয়, আর এর মাধ্যমেই মানুষ ভ্রষ্টতা থেকে পথ পায়। তাবারী ছবিটা আরও খুলে আঁকেন। এ আলো তোমাদের সামনে স্পষ্ট করে দেয় খোলা রাস্তা আর সেই পথগুলো, যা আল্লাহর আযাব থেকে মুক্তির দিকে নিয়ে যায়, যদি তোমরা সে পথে চলো আর এর আলো থেকে আলো নাও। ইবন কাসীর একে বলেন এমন দীপ্তি, যা সত্যকে স্পষ্ট করে দেয়। প্রতিটি ব্যাখ্যায় আলো কারও হয়ে হাঁটে না। যে চলতে রাজি, তাকে সে পথ দেখায়।"
+          },
+          {
+            "en": "As-Sa'di lists what the light contains: the knowledge of the first and the last generations, true and beneficial reports, the command to every justice, excellence and good, and the forbidding of every injustice and evil. Then he states the alternative bluntly. People are in darkness if they do not seek light from its lights, and in great misery if they take nothing of its good. Mubin itself is glossed two ways: at-Tabari reads it as making plain, al-Qurtubi as plain and clear in itself. The light is clear, and it makes clear.",
+            "bn": "সা'দী গুনে দেখান, এ আলোর ভেতরে কী আছে: পূর্ববর্তী ও পরবর্তী সবার জ্ঞান, সত্য ও উপকারী সংবাদ, সব ন্যায়, ইহসান আর কল্যাণের আদেশ, সব জুলুম ও মন্দের নিষেধ। তারপর বিকল্পটা তিনি সোজাসুজি বলে দেন। মানুষ অন্ধকারে থাকে যদি এর আলো থেকে আলো না নেয়, আর বড় দুর্ভাগ্যে পড়ে যদি এর কল্যাণ থেকে কিছু না নেয়। মুবীন শব্দেরও দুই ব্যাখ্যা আছে। তাবারী বলেন, যা স্পষ্ট করে দেয়। কুরতুবী বলেন, যা নিজে স্পষ্ট ও প্রকাশ্য। আলোটা নিজে পরিষ্কার, আবার অন্যকেও পরিষ্কার করে দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Came, One Was Sent Down",
+          "bn": "একটি এলো, একটি নাযিল হলো"
+        },
+        "p": [
+          {
+            "en": "The verse uses two verbs. The proof came, ja'akum; the light was sent down, anzalna. At-Tabari reads the second clause as joined closely to the first: and We sent down to you, with him, a clear light. The same pairing of Messenger and light appears elsewhere. 64:8 says: so believe in Allah and His Messenger and the light that We have sent down. 7:157 praises those who believe in the unlettered Prophet, honour him, support him, and follow the light that was sent down with him.",
+            "bn": "আয়াতে দুটি ক্রিয়া। প্রমাণ এসেছে, জাআকুম। আলো নাযিল হয়েছে, আনযালনা। তাবারী দ্বিতীয় অংশকে প্রথমটির সঙ্গে জুড়ে পড়েন: আর আমি তাঁর সঙ্গে তোমাদের প্রতি সুস্পষ্ট আলো নাযিল করেছি। রসূল আর আলোর এই জোড় কুরআনের অন্য জায়গাতেও আছে। ৬৪:৮ আয়াতে বলা হয়েছে: অতএব তোমরা ঈমান আনো আল্লাহর প্রতি, তাঁর রসূলের প্রতি আর সেই আলোর প্রতি, যা আমি নাযিল করেছি। ৭:১৫৭ আয়াত প্রশংসা করে তাদের, যারা উম্মী নবীর প্রতি ঈমান আনে, তাঁকে সম্মান করে, সাহায্য করে, আর তাঁর সঙ্গে নাযিল হওয়া আলোর অনুসরণ করে।"
+          },
+          {
+            "en": "Ibn Kathir describes the burhan as evidence that cuts off excuse and an argument that removes doubt, and al-Muyassar says the signs the Messenger brought bear witness to the truth of his prophethood and his final message. The theme of excuse cut off belongs more fully to 4:165, where messengers are sent so that people have no argument against Allah, and its article covers that ground. 4:175 then gives the response: belief in Allah and holding fast to Him, with mercy and bounty to follow. That verse has its own place; 4:174 stops at the gift.",
+            "bn": "ইবন কাসীর বুরহানকে বলেন এমন দলিল, যা ওজরের পথ বন্ধ করে, আর এমন যুক্তি, যা সংশয় দূর করে। মুয়াসসার বলে, রসূলের আনা নিদর্শনগুলো তাঁর নবুওয়াত আর তাঁর সর্বশেষ রিসালাতের সত্যতার সাক্ষ্য দেয়। ওজর বন্ধ হয়ে যাওয়ার বিষয়টি পুরোপুরি এসেছে ৪:১৬৫ আয়াতে, যেখানে রসূল পাঠানো হয়েছে যাতে আল্লাহর বিরুদ্ধে মানুষের কোনো অজুহাত না থাকে। সেখানকার প্রবন্ধে এ আলোচনা আছে। জবাবটা আসে ৪:১৭৫ আয়াতে: আল্লাহর প্রতি ঈমান আর তাঁকে দৃঢ়ভাবে আঁকড়ে ধরা, তারপর রহমত ও অনুগ্রহ। সে আয়াতের আলোচনা তার নিজের জায়গায়। ৪:১৭৪ আয়াত থামে উপহারের কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Kindness Before a Demand",
+          "bn": "দাবির আগে দয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di opens his comment on the verse with a verb that sets its tone: yamtannu, Allah reminds all people of a favour. He has brought them decisive proofs and shining lights; He establishes the hujja against them and makes the mahajja, the road, plain for them. In Arabic the two nouns come from one root. The proof closes the door on excuse, and the road opens a way to walk. The verse holds both, and as-Sa'di presents the whole as a favour given before anything is asked.",
+            "bn": "সা'দী এই আয়াতের ব্যাখ্যা শুরু করেন এমন একটি ক্রিয়া দিয়ে, যা পুরো আয়াতের সুর বেঁধে দেয়: ইয়ামতান্নু, অর্থাৎ আল্লাহ সব মানুষকে তাঁর অনুগ্রহের কথা মনে করিয়ে দিচ্ছেন। তিনি তাদের কাছে পৌঁছে দিয়েছেন অকাট্য প্রমাণ আর উজ্জ্বল আলো। তিনি তাদের বিরুদ্ধে হুজ্জাত প্রতিষ্ঠা করেন, আর তাদের জন্য মাহাজ্জা, অর্থাৎ রাস্তা, স্পষ্ট করে দেন। আরবিতে শব্দ দুটি একই ধাতু থেকে এসেছে। প্রমাণ ওজরের দরজা বন্ধ করে, আর রাস্তা খুলে দেয় চলার পথ। আয়াতে দুটোই আছে, আর সা'দীর উপস্থাপনায় পুরোটা কিছু চাওয়ার আগেই দেওয়া অনুগ্রহ।"
+          },
+          {
+            "en": "He finds the same note in min rabbikum, from your Lord. The words point to the honour and greatness of this proof, he says, because it comes from your Rabb, who has nurtured you in religion and in the world. Part of that nurturing, for which He is praised and thanked, is that He brought the clear evidences to you, to guide you by them to the straight path and to the gardens of bliss. A reader may take from this that guidance is not a weight laid on from outside, but the next step in a care already received.",
+            "bn": "মিন রাব্বিকুম, তোমাদের রবের কাছ থেকে, এই কথাতেও সা'দী একই সুর শোনেন। তিনি বলেন, এ কথা প্রমাণটির মর্যাদা আর মহত্ত্ব বোঝায়, কারণ তা এসেছে তোমাদের সেই রবের কাছ থেকে, যিনি দ্বীন ও দুনিয়া দুই দিকেই তোমাদের লালন করেছেন। তাঁর লালনের একটি অংশ, যার জন্য তিনি প্রশংসা ও শোকরের যোগ্য, এই যে তিনি তোমাদের কাছে স্পষ্ট নিদর্শন পৌঁছে দিয়েছেন, যাতে এর মাধ্যমে তোমাদের সরল পথে আর নিয়ামতের জান্নাতে পৌঁছে দেন। পাঠক এখান থেকে নিতে পারেন: হিদায়াত বাইরে থেকে চাপানো বোঝা নয়, আগে থেকে পাওয়া লালনেরই পরের ধাপ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping the Verse in Place",
+          "bn": "আয়াতকে তার জায়গায় রাখা"
+        },
+        "p": [
+          {
+            "en": "One nearby question deserves care. Ma'arif al-Qur'an notes that 5:15 also speaks of a light: there has come to you from Allah a light and a clear Book. Drawing on Ruh al-Ma'ani, it allows that light there may mean the Qur'an, and says that taking the light as the Prophet ﷺ and the Book as the Qur'an is also correct. It adds at once that this does not prove he was light in a literal sense, and is not against his being physically human. 5:15 has its own place. For 4:174, every commentary read takes the light as the Qur'an.",
+            "bn": "কাছাকাছি একটি প্রশ্নে সতর্ক থাকা দরকার। মাআরিফুল কুরআন জানায়, ৫:১৫ আয়াতেও আলোর কথা আছে: তোমাদের কাছে আল্লাহর পক্ষ থেকে এসেছে আলো আর স্পষ্ট কিতাব। রূহুল মাআনীর সূত্রে মাআরিফ বলে, সেখানে আলো মানে কুরআন হতে পারে, আবার আলো বলতে নবী ﷺ আর কিতাব বলতে কুরআন ধরলেও তা সঠিক। সঙ্গে সঙ্গেই যোগ করে, এতে প্রমাণ হয় না যে তিনি আক্ষরিক অর্থে আলো ছিলেন, আর তাঁর শারীরিকভাবে মানুষ হওয়ারও এটা বিপরীত নয়। ৫:১৫ আয়াতের আলোচনা তার নিজের জায়গায়। ৪:১৭৪ আয়াতের বেলায় পড়া প্রতিটি তাফসীর আলো বলতে কুরআনই বুঝিয়েছে।"
+          },
+          {
+            "en": "Two plain statements belong here. None of the commentaries fetched for this verse attaches a hadith to it, and none gives an occasion of revelation; they read it from its place after 4:173. And although the verses before it answer an excess about the Messiah, this verse names no people for blame. At-Tabari lists Jews, Christians and idolaters only as those whom it calls. The verse is an invitation, open to everyone who hears it, and it licenses nothing against any person or community living today.",
+            "bn": "এখানে দুটি কথা সোজাসুজি বলা দরকার। এই আয়াতের জন্য পড়া কোনো তাফসীরে এর সঙ্গে কোনো হাদীস যুক্ত নেই, কোনো শানে নুযূলও নেই। মুফাসসিরগণ আয়াতটি পড়েছেন ৪:১৭৩-এর পরে এর অবস্থান থেকে। আর আগের আয়াতগুলো মাসীহ (আঃ)-কে নিয়ে বাড়াবাড়ির জবাব দিলেও এই আয়াত দোষারোপের জন্য কোনো জাতির নাম নেয় না। তাবারী ইহুদি, খ্রিস্টান আর মুশরিকদের নাম নিয়েছেন শুধু এ কারণে যে আয়াত তাদের ডাকছে। এটা দাওয়াত, যে শোনে তার সবার জন্য খোলা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking by What Has Come",
+          "bn": "যা এসেছে, তার আলোয় হাঁটা"
+        },
+        "p": [
+          {
+            "en": "The call also includes the one reading this. A believer is inside 'O mankind' as much as anyone. The proof has reached us, and the light is in our homes, often on a high shelf. The question the verse leaves with a believer is not whether the Qur'an is light, but how much of each day we let it light. 6:122 pictures the difference: one given a light by which to walk among people, and one in darkness, never to emerge. A light admired from across the room does not show the step in front of us.",
+            "bn": "এ ডাকের ভেতরে এই লেখার পাঠকও আছেন। যিনি আগে থেকেই ঈমান এনেছেন, 'হে মানুষ' সম্বোধনে তিনিও অন্য সবার মতোই শামিল। প্রমাণ আমাদের কাছে পৌঁছে গেছে, আলো আমাদের ঘরেই আছে, অনেক সময় উঁচু তাকে তোলা। মুমিনের সামনে আয়াতটি যে প্রশ্ন রেখে যায়, তা এই নয় যে কুরআন আলো কি না। প্রশ্ন হলো, দিনের কতটুকু আমরা সেই আলোয় চলতে দিই। ৬:১২২ আয়াত পার্থক্যটা দেখায়: একজনকে আলো দেওয়া হয়েছে, যা নিয়ে সে মানুষের মাঝে চলে, আরেকজন অন্ধকারে, সেখান থেকে বেরোতে পারে না। দূর থেকে মুগ্ধ চোখে দেখা আলো পায়ের সামনের ধাপটা দেখায় না।"
+          },
+          {
+            "en": "The verse's two gifts suggest a simple practice. The proof speaks to the mind: when a doubt about faith returns, go back first to what has already come, the Messenger ﷺ, his life, and the Book he received, before looking anywhere else. The light speaks to the road: before a decision, open the Qur'an to see the next step, not only to complete a portion. Al-Qurtubi said the rulings become clear by it. Whoever asks the Qur'an about a decision before making it is using it as a light.",
+            "bn": "আয়াতের দুটি উপহার থেকে একটা সহজ অভ্যাস গড়ে উঠতে পারে। প্রমাণের কাজ বুদ্ধির সঙ্গে। ঈমান নিয়ে কোনো সংশয় ফিরে এলে অন্য কোথাও খোঁজার আগে ফিরে যান যা ইতিমধ্যে এসেছে তার কাছে: রসূল ﷺ, তাঁর জীবন, আর তাঁর ওপর নাযিল হওয়া কিতাব। আলোর কাজ পথের সঙ্গে। কোনো সিদ্ধান্তের আগে কুরআন খুলুন পরের ধাপটা দেখতে, শুধু নির্দিষ্ট অংশ শেষ করতে নয়। কুরতুবী বলেছেন, এর মাধ্যমে বিধানগুলো স্পষ্ট হয়। সিদ্ধান্ত নেওয়ার আগে যে কুরআনের কাছে জানতে চায়, সে একে আলো হিসেবেই ব্যবহার করছে।"
+          },
+          {
+            "en": "Some questions to carry from the verse. Which doubt do I keep treating as an open case, though a proof for it has already come to me? When did I last read the Qur'an to find my next step rather than to finish a page? Do I hear guidance as a gift from the Lord who has cared for me, or as a weight? And when I speak of this message to someone of another faith, do I sound like the verse, calling them as warmly as it calls me?",
+            "bn": "আয়াত থেকে সঙ্গে নেওয়ার মতো কয়েকটি প্রশ্ন। কোন সংশয়কে আমি এখনো খোলা মামলা হিসেবে রেখে দিয়েছি, অথচ তার প্রমাণ আমার কাছে আগেই এসে গেছে? শেষ কবে কুরআন পড়েছি পরের ধাপ খুঁজে পেতে, শুধু একটা পৃষ্ঠা শেষ করতে নয়? হিদায়াতকে কি আমি শুনি সেই রবের উপহার হিসেবে, যিনি আমাকে লালন করেছেন, নাকি বোঝা হিসেবে? আর অন্য ধর্মের কারও সঙ্গে এই বার্তা নিয়ে কথা বলার সময় আমার কণ্ঠ কি আয়াতের মতো শোনায়, যে আমাকে যতটা আন্তরিকতায় ডাকে, ততটা আন্তরিকতায় আমিও তাকে ডাকি?"
+          }
+        ]
+      }
+    ]
+  },
   "4:176": {
     "sections": [
       {
