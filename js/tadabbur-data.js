@@ -39671,6 +39671,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You were carried to safety in your forefathers before you were born. Read the stories of the drowned as a reminder of that favour, not as a verdict on anyone else.",
     "lessonBn": "জন্মের আগেই পূর্বপুরুষদের ভেতরে থেকে আপনি রক্ষা পেয়েছেন। ডুবে যাওয়া মানুষদের কাহিনি সেই অনুগ্রহের স্মারক হিসেবে পড়ুন, অন্য কারও উপর রায় হিসেবে নয়।"
+  },
+  "69:16": {
+    "reflectionEn": "Five words, and the sky that has stood over every generation gives way. It splits, and on that Day it is wahiya: weak and slack, with nothing holding it together, or, on another reading, torn right through. The roof that no one has ever seen sag is the last thing anyone expects to fail. The verse places it after the earth and the mountains are crushed, and just before people are presented to their Lord. If the firmest thing in the world will lose its hold, what am I leaning on that I imagine will never give way? The verse is not there to frighten for the sake of fright. It asks where my trust rests, while the sky is still whole above me.",
+    "reflectionBn": "মাত্র পাঁচটি শব্দ। যে আকাশ প্রতিটি প্রজন্মের মাথার উপর দাঁড়িয়ে থেকেছে, সেটাই ভেঙে পড়বে। আকাশ ফেটে যাবে, আর সেদিন তা হবে ওয়াহিয়া: দুর্বল, ঢিলে, ধরে রাখার মতো কিছু তাতে থাকবে না। আরেক ব্যাখ্যায়, এফোঁড়-ওফোঁড় ছিঁড়ে যাওয়া। যে ছাদকে কেউ কোনোদিন একটু ঝুলে পড়তেও দেখেনি, সেটা ভেঙে পড়বে, এ কথা কেউ ভাবেও না। আয়াতটি এ দৃশ্য রেখেছে পৃথিবী আর পাহাড় চূর্ণ হওয়ার পরে, আর মানুষকে রবের সামনে হাজির করার ঠিক আগে। দুনিয়ার সবচেয়ে মজবুত জিনিসটাই যদি একদিন বাঁধন হারায়, তবে আমি কিসের উপর ভর দিয়ে আছি, যাকে ভাবছি কখনো ধসবে না? আয়াতটি শুধু ভয় দেখানোর জন্য নয়। মাথার উপর আকাশ এখনো অটুট, এই সময়েই সে জানতে চায়, আমার ভরসা কোথায়।",
+    "pointsEn": [
+      "What in my life do I treat as fixed for ever, the way I treat the sky over my head?",
+      "If the sky itself will weaken on that Day, what am I counting on to hold me up?",
+      "When I look up at the sky tonight, can I let it remind me of that Day and not only of the weather?",
+      "Which reminder of the Hereafter have I heard so often that it no longer moves me, though it describes something this great?",
+      "What would I put right this week if I truly believed that the firmest things around me will one day give way?"
+    ],
+    "pointsBn": [
+      "মাথার উপরের আকাশকে যেমন চিরস্থায়ী ধরে নিই, আমার জীবনে তেমন আর কী কী আমি চিরকালের বলে ধরে রেখেছি?",
+      "সেদিন আকাশই যদি দুর্বল হয়ে পড়ে, তবে আমাকে ধরে রাখবে বলে আমি কিসের উপর ভরসা করছি?",
+      "আজ রাতে আকাশের দিকে তাকালে আমি কি শুধু আবহাওয়ার কথা না ভেবে সেই দিনের কথাও মনে করতে পারি?",
+      "আখিরাতের কোন সতর্কবাণী এত বেশি শুনেছি যে তা আর আমাকে নাড়া দেয় না, অথচ তাতে এত বড় ঘটনার কথা বলা হয়েছে?",
+      "চারপাশের সবচেয়ে মজবুত জিনিসগুলোও একদিন ভেঙে পড়বে, এ কথা সত্যিই বিশ্বাস করলে এ সপ্তাহে আমি কী শুধরে নিতাম?"
+    ],
+    "lessonEn": "The sky that has never sagged will split and weaken on that Day; lean your heart on your Lord, not on anything that only seems permanent.",
+    "lessonBn": "যে আকাশ কখনো ঝুলে পড়েনি, সেদিন তা ফেটে দুর্বল হয়ে যাবে। তাই যা শুধু চিরস্থায়ী মনে হয় তার উপর নয়, নিজের রবের উপর ভরসা রাখুন।"
   }
 };
 

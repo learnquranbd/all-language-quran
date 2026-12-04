@@ -871,6 +871,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "69:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Sky Enters the Scene",
+          "bn": "দৃশ্যে এবার আকাশ"
+        },
+        "p": [
+          {
+            "en": "Wa-nshaqqati s-sama'u fa-hiya yawma'idhin wahiya: and the heaven splits, for on that Day it is frail. Five Arabic words, and they arrive in the middle of a run. In 69:13 the Horn is blown once; in 69:14 the earth and the mountains are lifted and crushed with a single blow; in 69:15 the Event has occurred. Only then does the sky come in. The verse after this one places the angels at its sides and the Throne borne above them, and 69:18 brings the presentation of every person.",
+            "bn": "ওয়ানশাক্কাতিস সামাউ ফাহিয়া ইয়াওমাইযিন ওয়াহিয়া: আর আকাশ ফেটে যাবে, সেদিন তা হবে দুর্বল। আরবিতে পাঁচটি শব্দ, আর তা এসেছে একটানা বর্ণনার মাঝখানে। ৬৯:১৩ আয়াতে সিঙ্গায় একবার ফুঁ দেওয়া হয়। ৬৯:১৪ আয়াতে পৃথিবী আর পাহাড় তুলে নিয়ে এক আঘাতে চূর্ণ করা হয়। ৬৯:১৫ আয়াতে সেই মহাঘটনা ঘটে যায়। তারপরেই আসে আকাশের কথা। পরের আয়াত ফেরেশতাদের দাঁড় করায় আকাশের প্রান্তে, আর তাদের উপরে বহন করা ‘আরশের কথা বলে। ৬৯:১৮ আয়াতে আসে প্রত্যেক মানুষকে হাজির করার দৃশ্য।"
+          },
+          {
+            "en": "The Muyassar reads 69:13 to 69:18 as one continuous scene. The Horn is blown once; the earth and mountains are raised from their places and shattered; at that moment the Hour is established and the sky cracks apart, so that on that Day it is weak and slack; the angels stand at its sides, the Throne is borne above them, and people are presented to Allah for reckoning and recompense. The abridged English Ibn Kathir moves through the same verses in the same order, as the horrors of a single Day.",
+            "bn": "মুয়াসসার ৬৯:১৩ থেকে ৬৯:১৮ পর্যন্ত আয়াতগুলোকে একটানা একটি দৃশ্য হিসেবে পড়ে। সিঙ্গায় একবার ফুঁ দেওয়া হয়। পৃথিবী আর পাহাড় নিজ নিজ জায়গা থেকে তুলে নিয়ে ভেঙে গুঁড়িয়ে দেওয়া হয়। ঠিক তখনই কিয়ামত কায়েম হয়, আকাশ ফেটে চৌচির হয়, সেদিন তা হয়ে পড়ে দুর্বল আর ঢিলে। ফেরেশতারা থাকে তার প্রান্তে, তাঁদের উপরে বহন করা হয় ‘আরশ, আর হিসাব ও প্রতিদানের জন্য মানুষকে আল্লাহর সামনে হাজির করা হয়। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও একই আয়াতগুলো একই ক্রমে পার হয়, একটিমাত্র দিনের বিভীষিকা হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cracked and Rent With Fissures",
+          "bn": "চিড় ধরা, ফাটলে ভরা"
+        },
+        "p": [
+          {
+            "en": "Inshaqqat is the verb of splitting, and the commentators gloss it with close neighbours rather than one fixed equivalent. At-Tabari paraphrases it as wa-nsada'ati s-sama', and the heaven cracked apart. Al-Qurtubi gives two verbs, insada'at wa-tafattarat: it cracked, and it was rent with fissures. The Muyassar uses the same insada'at. Like every verb in this run, from nufikha in 69:13 to waqa'at in 69:15, it is cast in the past form although the Day still lies ahead, and the listener hears the scene told as though it were already done.",
+            "bn": "ইনশাক্কাত মানে ফেটে যাওয়া। তাফসীরকারেরা একটিমাত্র প্রতিশব্দে আটকে না থেকে কাছাকাছি অর্থের শব্দ দিয়ে এর ব্যাখ্যা করেন। তাবারী বলেন, ওয়ানসাদা‘আতিস সামা: আকাশে ফাটল ধরল। কুরতুবী দুটি ক্রিয়া আনেন, ইনসাদা‘আত ওয়া তাফাত্তারাত: চিড় ধরল, আর ফাটলে ফাটলে ভরে গেল। মুয়াসসারও ইনসাদা‘আত শব্দটিই নেয়। ৬৯:১৩ আয়াতের নুফিখা থেকে ৬৯:১৫ আয়াতের ওয়াকা‘আত পর্যন্ত এই ধারার প্রতিটি ক্রিয়ার মতো এটিও অতীত কালের রূপে এসেছে, যদিও দিনটি এখনো সামনে। শ্রোতা তাই দৃশ্যটা শোনে যেন তা ঘটে গেছে।"
+          },
+          {
+            "en": "Two early voices tie the split to other wording. Ibn Kathir, in his Arabic and in the abridged English, reports Ibn Jurayj saying that this is like wa-futihati s-sama'u fa-kanat abwaba, and the heaven is opened and becomes gates (78:19). Ibn Kathir also reports Ibn 'Abbas: munkhariqa, torn through, wa-l-'arshu bi-hidha'iha, and the Throne facing it. The English abridgement renders it as torn apart, with the Throne near it. Neither report says more about the Throne than this, and nothing should be added to it here.",
+            "bn": "দুজন প্রাচীন ব্যক্তি এই ফেটে যাওয়াকে কুরআনের অন্য বর্ণনার সঙ্গে মিলিয়েছেন। ইবন কাসীর তাঁর আরবি তাফসীরে এবং সংক্ষিপ্ত ইংরেজি সংস্করণে ইবন জুরাইজের কথা আনেন: এটি সেই আয়াতের মতো, ওয়া ফুতিহাতিস সামাউ ফাকানাত আবওয়াবা, আকাশ খুলে দেওয়া হবে, আর তা হবে বহু দরজা (৭৮:১৯)। ইবন কাসীর ইবন আব্বাস (রাঃ)-এর কথাও আনেন: মুনখারিকা, এফোঁড়-ওফোঁড় ছেঁড়া, ওয়াল ‘আরশু বিহিযাইহা, আর ‘আরশ তার সামনাসামনি। ইংরেজি সংস্করণ বলে, আকাশ ছিঁড়ে যাবে আর ‘আরশ থাকবে তার কাছে। ‘আরশ সম্পর্কে এর বেশি কিছু দুই বর্ণনার কোনোটিতে নেই, তাই এখানেও কিছু যোগ করা ঠিক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Building Gone Slack",
+          "bn": "নড়বড়ে দালানের মতো"
+        },
+        "p": [
+          {
+            "en": "Then the verse names the sky's state: fa-hiya yawma'idhin wahiya, for on that Day it is wahiya. Al-Qurtubi explains the word from ordinary speech. The Arabs say waha l-bina'u yahi wahyan fa-huwa wahin when a building has become very weak, and they say kalamun wahin, weak talk, words that do not hold up. Al-Baghawi gives a single word for it, da'ifa, weak. In both, the picture is of something built that once bore weight and no longer can, and that is the picture the verse sets over the whole sky.",
+            "bn": "এরপর আয়াতটি আকাশের অবস্থার নাম দেয়: ফাহিয়া ইয়াওমাইযিন ওয়াহিয়া, সেদিন তা হবে ওয়াহিয়া। কুরতুবী শব্দটি বোঝান মানুষের রোজকার কথা থেকে। কোনো দালান খুব দুর্বল হয়ে পড়লে আরবরা বলে, ওয়াহাল বিনাউ ইয়াহী ওয়াহয়ান ফাহুয়া ওয়াহিন। আবার বলে, কালামুন ওয়াহিন, মানে দুর্বল কথা, যা টেকে না। বাগাভী এক শব্দে বলেন, দা‘ঈফা, দুর্বল। দুই ব্যাখ্যাতেই ছবিটা এমন এক নির্মাণের, যা একসময় ভার বইত, এখন আর পারে না। আয়াতটি সেই ছবিটাই বসিয়ে দেয় গোটা আকাশের উপর।"
+          },
+          {
+            "en": "The Muyassar spells the weakness out: da'ifa mustarkhiya, la tamasuka fiha wa-la salaba, weak and slack, with no cohesion in it and no firmness. At-Tabari, among his supporting reports, cites Ibn 'Abbas saying that the verse means mutamazziqa da'ifa, torn to pieces and weak. Ibn 'Abbas's gloss thus holds two ideas in two words, and the abridged English Ibn Kathir does something similar when it renders the verse as frail and torn up. Which of the two ideas the word itself carries is the question of the next section.",
+            "bn": "মুয়াসসার দুর্বলতাটা খুলে বলে: দা‘ঈফা মুসতারখিয়া, লা তামাসুকা ফীহা ওয়ালা সালাবা। অর্থাৎ দুর্বল আর ঢিলে, তাতে না আছে জোড়া লেগে থাকার শক্তি, না আছে দৃঢ়তা। তাবারী তাঁর সমর্থক বর্ণনাগুলোর মধ্যে ইবন আব্বাস (রাঃ)-এর কথা আনেন: আয়াতের মানে মুতামাযযিকা দা‘ঈফা, ছিন্নভিন্ন আর দুর্বল। ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা তাই দুই শব্দে দুটি ধারণা ধরে রাখে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও আয়াতের অনুবাদে কাছাকাছি কাজ করে, দুর্বল ও ছেঁড়া। শব্দটি নিজে এ দুইয়ের কোনটি বহন করে, সে প্রশ্ন পরের অংশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weak, or Torn Right Through",
+          "bn": "দুর্বল, নাকি ছিঁড়ে ফালাফালা"
+        },
+        "p": [
+          {
+            "en": "Not every commentator makes wahiya a word of weakness. At-Tabari's own paraphrase of it is munshaqqa mutasaddi'a, split and cracked, and he adds that the people of interpretation spoke along the same lines. Al-Baghawi, after giving weak, quotes al-Farra': wahyuha tashaqququha, its wahy is its splitting. On this reading the two halves of the verse say one thing twice over: the sky splits, and on that Day it stands split. The second half then fixes the sky in the state that the first half described.",
+            "bn": "সব তাফসীরকার ওয়াহিয়াকে দুর্বলতার শব্দ হিসেবে নেননি। তাবারীর নিজের ব্যাখ্যা হলো মুনশাক্কা মুতাসাদ্দি‘আ, ফাটা আর চিড় ধরা। তিনি আরও বলেন, তাফসীরের আলেমরা এ ধরনের কথাই বলেছেন। বাগাভী দুর্বল অর্থ দেওয়ার পর ফাররার কথা আনেন: ওয়াহয়ুহা তাশাক্কুকুহা, এর ওয়াহয় মানে এর ফেটে যাওয়া। এ ব্যাখ্যায় আয়াতের দুই অংশ একই কথা দুবার বলে। আকাশ ফেটে যাবে, আর সেদিন তা ফাটা অবস্থাতেই থাকবে। দ্বিতীয় অংশ তখন প্রথম অংশে বলা অবস্থাটাকেই পাকা করে দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi records the same direction under another name. Ibn Shajara, he says, took wahiya to mean mutakharriqa, torn through, from the Arabs' phrase waha s-siqa'u, said of a waterskin when it splits. Al-Qurtubi then quotes one of their proverbs: let go the one whose waterskin has burst, and whose water has been poured out in the open desert. He explains that it is said of a person weak of mind who does not look after himself. The proverb shows how the word moves between tearing and weakness.",
+            "bn": "কুরতুবী একই দিকের কথা আরেকজনের নামে আনেন। তিনি বলেন, ইবন শাজারা ওয়াহিয়া মানে নিয়েছেন মুতাখাররিকা, এফোঁড়-ওফোঁড় ছেঁড়া। এটি এসেছে আরবদের কথা ওয়াহাস সিকাউ থেকে, পানির মশক ফেটে গেলে যা বলা হয়। এরপর কুরতুবী তাদের একটি প্রবাদ উদ্ধৃত করেন: যার মশক ফেটে গেছে, খোলা মরুভূমিতে যার পানি ঢেলে পড়েছে, তার পথ ছেড়ে দাও। তিনি বুঝিয়ে দেন, এ কথা বলা হয় এমন লোক সম্পর্কে, যার বুদ্ধি দুর্বল, নিজেকে সামলে রাখতে পারে না। প্রবাদটি দেখায়, শব্দটি কীভাবে ছেঁড়া আর দুর্বলতার মাঝে যাতায়াত করে।"
+          },
+          {
+            "en": "So the fetched sources give two senses for one word. On one side stand al-Qurtubi's first gloss, al-Baghawi's first word and the Muyassar: weak, slack, without firmness. On the other stand at-Tabari's paraphrase, al-Farra' and Ibn Shajara: split, cracked, torn through. Ibn 'Abbas, as at-Tabari and Ibn Kathir report him, appears with torn and weak in one report and torn through in the other. Al-Qurtubi and al-Baghawi each record both senses without rejecting either, and this article leaves the two side by side.",
+            "bn": "তাহলে হাতে থাকা উৎসগুলো একটি শব্দের দুটি অর্থ দেয়। একদিকে কুরতুবীর প্রথম ব্যাখ্যা, বাগাভীর প্রথম শব্দ আর মুয়াসসার: দুর্বল, ঢিলে, দৃঢ়তাহীন। অন্যদিকে তাবারীর ব্যাখ্যা, ফাররা আর ইবন শাজারা: ফাটা, চিড় ধরা, এফোঁড়-ওফোঁড় ছেঁড়া। তাবারী আর ইবন কাসীর ইবন আব্বাস (রাঃ)-এর যে কথা আনেন, তার একটিতে আছে ছেঁড়া ও দুর্বল, অন্যটিতে এফোঁড়-ওফোঁড় ছেঁড়া। কুরতুবী আর বাগাভী দুজনেই দুটি অর্থ উল্লেখ করেছেন, কোনোটিকে বাতিল করেননি। এ লেখাও দুটিকে পাশাপাশি রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Heaven Gives Way",
+          "bn": "আকাশ কেন ভেঙে পড়ে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also reports two explanations of why this happens, both introduced with it is said. On the first, the sky splits for the descent of the angels who are in it, and he gives as proof 25:25: the day the heaven splits open with the clouds and the angels are sent down. On the same view, the sky, after its firmness, becomes like wool in its weakness, and that too is because the angels come down. On the second, the weakening comes from the terror of the Day of Resurrection.",
+            "bn": "এমনটা কেন ঘটবে, কুরতুবী তার দুটি ব্যাখ্যা আনেন, দুটিই 'বলা হয়' কথাটি দিয়ে। প্রথম ব্যাখ্যায়, আকাশে যে ফেরেশতারা আছেন তাঁদের নেমে আসার জন্য আকাশ ফেটে যাবে। প্রমাণ হিসেবে তিনি আনেন ২৫:২৫ আয়াত: যেদিন মেঘমালাসহ আকাশ ফেটে যাবে আর ফেরেশতাদের নামিয়ে দেওয়া হবে। একই মত অনুযায়ী আকাশ তার দৃঢ়তা হারিয়ে দুর্বলতায় হয়ে যাবে পশমের মতো, আর সেটাও ফেরেশতাদের নেমে আসার কারণে। দ্বিতীয় ব্যাখ্যায়, এই দুর্বলতা আসবে কিয়ামত দিবসের ভয়াবহতা থেকে।"
+          },
+          {
+            "en": "At-Tabari, in support of his own reading, brings a report from ad-Dahhak ibn Muzahim, one of the Followers; it is his description, not a saying of the Prophet ﷺ. In it, on the Day of Resurrection Allah gives command to the nearest heaven and its people, and the angels in it come down and surround the earth and all who are on it. Then the second heaven follows, and the third, up to the seventh, until they stand rank behind rank. Ad-Dahhak closes by citing this verse and the one after it.",
+            "bn": "তাবারী নিজের ব্যাখ্যার সমর্থনে তাবেঈ দাহহাক ইবন মুযাহিমের একটি বর্ণনা আনেন। এটি দাহহাকের নিজের বিবরণ, নবী ﷺ-এর কথা নয়। তাতে আছে, কিয়ামতের দিন আল্লাহ নিকটতম আকাশ ও তার অধিবাসীদের আদেশ দেবেন। সেখানকার ফেরেশতারা নেমে এসে পৃথিবী আর তার উপরের সবাইকে ঘিরে ফেলবেন। তারপর দ্বিতীয় আকাশ, তারপর তৃতীয়, এভাবে সপ্তম পর্যন্ত, শেষে তাঁরা সারির পেছনে সারি বেঁধে দাঁড়াবেন। দাহহাক বর্ণনা শেষ করেন এই আয়াত আর এর পরের আয়াতটির উল্লেখ করে।"
+          },
+          {
+            "en": "The two explanations in al-Qurtubi are not the same claim. One ties the split to a coming down: the sky opens because what is in it descends. The other ties the weakness to dread: the sky slackens before the terror of that Day. Al-Qurtubi lists both without preferring one, and so does this article. What they share is that the sky does not fail on its own account. On both readings something on that Day acts upon it, and the verse asks the listener to weigh how great that must be.",
+            "bn": "কুরতুবীর দুই ব্যাখ্যা একই দাবি নয়। একটি ফেটে যাওয়াকে যুক্ত করে নেমে আসার সঙ্গে: ভেতরে যা আছে তা নামবে বলে আকাশ খুলে যায়। অন্যটি দুর্বলতাকে যুক্ত করে ভয়ের সঙ্গে: সেই দিনের বিভীষিকার সামনে আকাশ ঢিলে হয়ে পড়ে। কুরতুবী কোনোটিকে প্রাধান্য না দিয়ে দুটিই উল্লেখ করেছেন, এ লেখাও তাই করছে। দুইয়ের মধ্যে মিল এটুকু যে আকাশ নিজে নিজে ভেঙে পড়ে না। দুই ব্যাখ্যাতেই সেদিন কিছু একটা তার উপর কাজ করে। সেটা কত বড়, আয়াতটি শ্রোতাকে তা ভেবে দেখতে বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Firmness Lost, Colour Changed",
+          "bn": "দৃঢ়তা হারানো, রং বদলানো"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives the fullest picture, in a single sentence. As for what is done with the sky, he says, it quakes and sways and splits, its colour changes, and it grows weak after that firmness and great strength. That happens, he adds, only because of a tremendous matter that has alarmed it, and a vast and terrifying distress that has weakened it and made it frail. His verb for growing weak, tahi, comes from the same root as the verse's wahiya, and his last verb, awhaha, is from it too.",
+            "bn": "সবচেয়ে পূর্ণ ছবিটা দেন সা'দী, একটিমাত্র বাক্যে। তিনি বলেন, আকাশের সঙ্গে যা করা হবে তা এই: আকাশ কেঁপে উঠবে, দুলতে থাকবে, ফেটে যাবে, তার রং বদলে যাবে, আর সেই দৃঢ়তা ও বিপুল শক্তির পর তা দুর্বল হয়ে পড়বে। তিনি যোগ করেন, এর কারণ শুধুই এক বিরাট ব্যাপার, যা আকাশকে অস্থির করে তুলেছে, আর এক ভয়ংকর মহাবিপদ, যা তাকে নড়বড়ে ও দুর্বল করে দিয়েছে। দুর্বল হওয়া বোঝাতে তিনি যে ক্রিয়া ব্যবহার করেন, তাহী, তা আয়াতের ওয়াহিয়া শব্দের একই ধাতু থেকে। তাঁর শেষ ক্রিয়া আওহাহাও সেই ধাতুরই।"
+          },
+          {
+            "en": "Al-Qurtubi and as-Sa'di both set the weakness against what came before: after its firmness, ba'da salabatiha, says al-Qurtubi; after that firmness and great strength, says as-Sa'di. The Muyassar names what will be missing, cohesion and firmness. The verse itself needs only the one word wahiya. The listener supplies the contrast from a lifetime under a sky that has never sagged or cracked over any generation. That is where the verse presses: the thing most taken for granted becomes, on that Day, the thing most visibly undone.",
+            "bn": "কুরতুবী আর সা'দী দুজনেই দুর্বলতাকে দাঁড় করান আগের অবস্থার বিপরীতে। কুরতুবী বলেন, বা‘দা সালাবাতিহা, তার দৃঢ়তার পর। সা'দী বলেন, সেই দৃঢ়তা ও বিপুল শক্তির পর। মুয়াসসার বলে দেয় কী থাকবে না: জোড়া লেগে থাকার শক্তি আর দৃঢ়তা। আয়াতের নিজের দরকার শুধু একটি শব্দ, ওয়াহিয়া। বাকি তুলনাটা শ্রোতা নিজেই করে নেয়, কারণ সারাজীবন সে এমন আকাশের নিচে থেকেছে, যা কোনো প্রজন্মের উপর কখনো ঝুলে পড়েনি, ফাটেওনি। আয়াতের চাপ এখানেই। যাকে সবচেয়ে নিশ্চিত ধরে নেওয়া হয়, সেদিন সেটাই সবার চোখের সামনে ভেঙে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Reports Leave Unsaid",
+          "bn": "বর্ণনায় যা বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Some things in the sources are best left exactly as they are given. Ibn Kathir relays, from Ibn Abi Hatim, a report from 'Ali about the place in the sky where the split will occur. Its chain passes through an unnamed man, described only as a shaykh of Banu Asad, so it is mentioned here and nothing is built on it. Ibn 'Abbas's words about the Throne facing the torn sky are reported as he said them, with no account of how. None of the fetched commentaries offers more, and none of them turns the verse into astronomy.",
+            "bn": "উৎসে কিছু কথা যেভাবে এসেছে, ঠিক সেভাবেই রেখে দেওয়া ভালো। ইবন কাসীর ইবন আবী হাতিমের সূত্রে আলী (রাঃ)-এর একটি বর্ণনা আনেন, আকাশের কোন জায়গায় ফাটল ধরবে সে সম্পর্কে। এর সনদে একজন অজ্ঞাত ব্যক্তি আছেন, যাঁর পরিচয় শুধু বনু আসাদের এক শায়খ। তাই এখানে কেবল এর উল্লেখ থাকল, এর উপর কিছু দাঁড় করানো হলো না। ‘আরশ ছেঁড়া আকাশের সামনাসামনি থাকবে, ইবন আব্বাস (রাঃ)-এর এ কথাও যেমন এসেছে তেমনই থাকল, কীভাবে তার কোনো বিবরণ ছাড়া। হাতে থাকা কোনো তাফসীর এর বেশি কিছু বলে না, আর কেউই আয়াতটিকে জ্যোতির্বিদ্যার আলোচনা বানায়নি।"
+          },
+          {
+            "en": "No fetched commentary attaches a sound hadith to this verse, and none gives a cause of revelation for it. The verses around it carry their own subjects. 69:17 places the angels on the sky's sides and the Throne above them; 69:18 says that on that Day people will be presented and nothing hidden will stay hidden; 69:19 begins the handing over of records. Each of those is a scene of its own. This verse holds the moment just before them: the sky has split, and the presentation is about to begin.",
+            "bn": "হাতে থাকা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি, আর কেউ এর নাযিলের কোনো প্রেক্ষাপটও দেয়নি। আশেপাশের আয়াতগুলোর নিজস্ব বিষয় আছে। ৬৯:১৭ আয়াত ফেরেশতাদের রাখে আকাশের প্রান্তে, আর ‘আরশকে তাঁদের উপরে। ৬৯:১৮ আয়াত বলে, সেদিন মানুষকে হাজির করা হবে, আর কোনো গোপন কথাই গোপন থাকবে না। ৬৯:১৯ আয়াতে শুরু হয় আমলনামা হাতে দেওয়ার পালা। এগুলোর প্রতিটি আলাদা দৃশ্য। এ আয়াত ধরে রাখে তার ঠিক আগের মুহূর্ত: আকাশ ফেটে গেছে, হাজিরা শুরু হতে চলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Roof That Will Not Hold",
+          "bn": "যে ছাদ টিকবে না"
+        },
+        "p": [
+          {
+            "en": "The surah has already said why its accounts are told. Of the ship that carried the ancestors, 69:12 says it was made a reminder, so that a heeding ear might take it in. The scene that follows can be heard the same way, and this verse brings it home through the sky. Nothing seems more settled than the vault overhead. If, as the commentators say, on that Day it will be split, cracked, slack and without cohesion, then nothing beneath it was ever as permanent as it looked.",
+            "bn": "সূরাটি আগেই বলে দিয়েছে, এর ঘটনাগুলো কেন বলা হয়। পূর্বপুরুষদের যে নৌযান বহন করেছিল, তার সম্পর্কে ৬৯:১২ আয়াত বলে, একে বানানো হয়েছে স্মারক, যেন সজাগ কান তা ধরে রাখে। পরের দৃশ্যটাও সেভাবেই শোনা যায়, আর এ আয়াত কথাটা পৌঁছে দেয় আকাশের মাধ্যমে। মাথার উপরের আকাশের চেয়ে স্থির আর কিছু মনে হয় না। তাফসীরকারদের কথামতো সেদিন যদি তা ফেটে যায়, চিড় ধরে, ঢিলে হয়ে পড়ে, জোড়া লেগে থাকার শক্তি হারায়, তবে তার নিচের কোনো কিছুই আসলে তত স্থায়ী ছিল না, যতটা মনে হতো।"
+          },
+          {
+            "en": "The practical question is where a person leans. Money, health, standing and the people around us can feel like a ceiling that will always be there. The verse does not mock them; it only says that the firmest roof in creation will weaken when that Day comes. The fitting response is to build now on what will outlast it: prayer kept, rights paid, wrongs mended, and trust placed in the Lord of that Day. When you look up at a clear sky tonight, let it remind you of this verse as well as of the weather.",
+            "bn": "তাহলে আসল প্রশ্ন, মানুষ ভর দেয় কিসের উপর। টাকাপয়সা, স্বাস্থ্য, সম্মান, আশেপাশের মানুষ, এগুলোকে মনে হতে পারে এমন এক ছাদ, যা চিরকাল থাকবে। আয়াতটি এদের নিয়ে উপহাস করে না। শুধু জানিয়ে দেয়, সেই দিন এলে সৃষ্টির সবচেয়ে মজবুত ছাদটাও দুর্বল হয়ে পড়বে। তাই উচিত এখনই এমন কিছুর উপর গড়ে তোলা, যা তার পরেও টিকে থাকবে: নিয়মিত নামায, আদায় করা হক, শুধরে নেওয়া অন্যায়, আর সেই দিনের মালিক রবের উপর ভরসা। আজ রাতে পরিষ্কার আকাশের দিকে তাকালে আবহাওয়ার পাশাপাশি এ আয়াতের কথাও মনে করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "69:19": {
     "sections": [
       {
