@@ -41305,6 +41305,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Tend the light of faith from within, for a belief worn only on the tongue for standing among people goes out when it is needed most.",
     "lessonBn": "ঈমানের আলো ভেতর থেকে জ্বালিয়ে রাখুন। মানুষের মাঝে মর্যাদা পেতে শুধু মুখে পরা বিশ্বাস ঠিক প্রয়োজনের মুহূর্তেই নিভে যায়।"
+  },
+  "2:89": {
+    "reflectionEn": "Before he came, they knew he was coming. They asked for him in their prayers and told their enemies that when he arrived they would fight at his side. Then the Book came, confirming what they already held, and the one they had described was standing in front of them. They recognised him, and they disbelieved. The verse does not say they lacked evidence; it says they knew. That is the frightening part. Knowing the truth and accepting it are two different acts, and a person can carry the first for years without ever doing the second. So the verse turns to me: is there something I already recognise as right that I keep refusing, only because of who brought it?",
+    "reflectionBn": "তিনি আসার আগেই তারা জানত, তিনি আসছেন। দোয়ায় তাঁর আগমন চাইত, শত্রুদের শাসাত: তিনি এলে আমরা তাঁর পাশে দাঁড়িয়ে তোমাদের সঙ্গে লড়ব। তারপর কিতাব এল, তাদের হাতে যা ছিল তার সত্যায়ন নিয়ে। যাঁর বর্ণনা তারা নিজেরাই দিত, তিনি এসে সামনে দাঁড়ালেন। তারা চিনল, তবু অস্বীকার করল। আয়াত বলছে না যে প্রমাণের অভাব ছিল। বলছে, তারা চিনেছিল। ভয়ের জায়গাটা এখানেই। সত্য জানা আর সত্য মেনে নেওয়া আলাদা দুটি কাজ। মানুষ বছরের পর বছর প্রথমটা বয়ে বেড়াতে পারে, দ্বিতীয়টা না করেই। তাই প্রশ্নটা আমার দিকে ফেরে: এমন কিছু কি আছে, যাকে আমি ঠিক বলে চিনি, অথচ শুধু কে এনেছে সে কারণে ফিরিয়ে দিচ্ছি?",
+    "pointsEn": [
+      "What truth have I already recognised, in a verse, a reminder or a friend's advice, that I still have not acted on?",
+      "Have I ever turned down good counsel only because of the person who offered it?",
+      "When I ask Allah for help, would I accept it if it arrived in a shape I had not planned for?",
+      "Do I treat knowing about the deen as though it were the same as living by it?",
+      "Which of my moments of 'I knew that already' ended in change, and which ended in nothing?"
+    ],
+    "pointsBn": [
+      "কোনো আয়াতে, কোনো উপদেশে বা বন্ধুর পরামর্শে কোন সত্যটা আমি আগেই চিনে ফেলেছি, অথচ এখনো তার উপর আমল করিনি?",
+      "শুধু কে বলছে সে কারণে কি আমি কখনো ভালো পরামর্শ ফিরিয়ে দিয়েছি?",
+      "আল্লাহর কাছে সাহায্য চাইলে, সে সাহায্য যদি আমার ভাবনার বাইরের চেহারায় আসে, আমি কি তা গ্রহণ করব?",
+      "দ্বীন সম্পর্কে জানাকেই কি আমি দ্বীন মেনে চলা বলে ধরে নিই?",
+      "'এ তো আমি আগেই জানতাম' বলার কোন মুহূর্তগুলো আমাকে বদলেছে, আর কোনগুলো কোথাও পৌঁছায়নি?"
+    ],
+    "lessonEn": "Recognising the truth is not yet believing it; faith is accepting what you know and acting on it, whoever brings it to you.",
+    "lessonBn": "সত্যকে চেনা মানেই ঈমান নয়। যা জানেন তা মেনে নেওয়া এবং তার উপর আমল করাই ঈমান, সত্যটা যে-ই নিয়ে আসুক।"
   }
 };
 

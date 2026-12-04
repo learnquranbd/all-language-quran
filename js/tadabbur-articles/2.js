@@ -4031,6 +4031,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:89": {
+    "sections": [
+      {
+        "h": {
+          "en": "Expected, Then Refused",
+          "bn": "যাঁর অপেক্ষা, তাঁকেই প্রত্যাখ্যান"
+        },
+        "p": [
+          {
+            "en": "Wa-lamma ja'ahum kitabun min 'indi llah: and when a Book came to them from Allah. The verse follows straight on from 2:88, where the same people had answered the call with a claim about their hearts, and it shows the same refusal from another side. The Muyassar gives its plain sense: when the Qur'an came to them from Allah, confirming the Torah they held, they rejected it and denied the prophethood of Muhammad ﷺ, though before he was sent they had sought victory by him over the idolaters of the Arabs.",
+            "bn": "ওয়া লাম্মা জাআহুম কিতাবুম মিন ইনদিল্লাহ: আর যখন আল্লাহর কাছ থেকে তাদের কাছে একটি কিতাব এল। আয়াতটি এসেছে ২:৮৮ আয়াতের ঠিক পরে। সেখানে একই লোকেরা দাওয়াতের জবাবে নিজেদের অন্তর নিয়ে একটা দাবি তুলেছিল। এখানে সেই একই প্রত্যাখ্যান দেখা যায় অন্য দিক থেকে। মুয়াসসার সোজা অর্থটা বলে দেয়। আল্লাহর কাছ থেকে কুরআন এল, তাদের কাছে থাকা তাওরাতের সত্যায়ন নিয়ে। তারা তা অস্বীকার করল, মুহাম্মাদ ﷺ-এর নবুওয়াত মানল না। অথচ তিনি প্রেরিত হওয়ার আগে আরবের মুশরিকদের বিরুদ্ধে তারা তাঁর আগমনকে সামনে রেখে বিজয় চাইত।"
+          },
+          {
+            "en": "The sentence moves in two waves, and each opens with lamma, when. When a Book came to them; then, when there came to them what they recognised, they disbelieved in it. Between the two stands a memory: and before that they used to seek victory over those who disbelieved. The verse closes on a verdict wider than its first subject: so the curse of Allah is on the disbelievers.",
+            "bn": "বাক্যটা এগোয় দুই ঢেউয়ে, আর প্রতিটি ঢেউ শুরু হয় 'লাম্মা' দিয়ে, মানে 'যখন'। যখন তাদের কাছে কিতাব এল, তারপর যখন তাদের কাছে এল সেই জিনিস যা তারা চিনত, তখন তারা তা অস্বীকার করল। দুই ঢেউয়ের মাঝখানে একটা স্মৃতি: আর এর আগে তারা কাফিরদের বিরুদ্ধে বিজয় চাইত। শেষে একটা রায়, যার পরিধি প্রথম উদ্দিষ্টদের চেয়ে বড়: অতএব কাফিরদের উপর আল্লাহর লানত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Istiftah, Musaddiq, Ma 'Arafu",
+          "bn": "ইস্তিফতাহ, মুসাদ্দিক, মা আরাফু"
+        },
+        "p": [
+          {
+            "en": "Yastaftihun comes from the root f-t-h, to open. At-Tabari glosses al-istiftah as al-istinsar, seeking victory, and al-Qurtubi says the same: istaftahtu means istansartu. He then explains why a word for opening should carry the sense of help. Victory, he says, is the opening of something that was shut, so the meaning goes back to the plain phrase fatahtu l-bab, I opened the door. He adds 5:52 as an instance of the same sense: perhaps Allah will bring the fath, or a command from Himself.",
+            "bn": "ইয়াসতাফতিহূন এসেছে ফ-ত-হ ধাতু থেকে, যার অর্থ খোলা। তাবারী ইস্তিফতাহের ব্যাখ্যা দেন ইস্তিনসার দিয়ে, অর্থাৎ বিজয় বা সাহায্য চাওয়া। কুরতুবীও একই কথা বলেন: ইস্তাফতাহতু মানে ইস্তানসারতু। তারপর তিনি বুঝিয়ে দেন, খোলার শব্দে সাহায্যের অর্থ এল কীভাবে। তাঁর ভাষায়, বিজয় হলো বন্ধ কিছুর খুলে যাওয়া। তাই অর্থটা ফিরে যায় সাধারণ একটা কথায়: ফাতাহতুল বাব, আমি দরজা খুললাম। একই অর্থের নমুনা হিসেবে তিনি আনেন ৫:৫২ আয়াত: হয়তো আল্লাহ ফাতহ আনবেন, অথবা নিজের পক্ষ থেকে কোনো নির্দেশ।"
+          },
+          {
+            "en": "Musaddiqun li-ma ma'ahum: confirming what was with them. Al-Qurtubi parses musaddiq as an adjective of kitab, and notes that outside the Qur'an it could stand in the accusative as a circumstantial phrase, adding that this is how it appears in the mushaf of Ubayy (RA), as reported. What it confirms is read two ways. Ibn Kathir, al-Baghawi and the Muyassar name the Torah. Qatadah and ar-Rabi', through at-Tabari, say the Torah and the Injil, and al-Qurtubi agrees, adding that it informs them of what both contain.",
+            "bn": "মুসাদ্দিকুল লিমা মাআহুম: তাদের কাছে যা আছে তার সত্যায়নকারী। কুরতুবী মুসাদ্দিক শব্দটিকে 'কিতাব'-এর বিশেষণ ধরেন। তিনি বলেন, কুরআনের বাইরে হলে একে অবস্থাবাচক হিসেবে যবর দিয়েও পড়া যেত, আর বর্ণনা অনুযায়ী উবাই (রাঃ)-এর মুসহাফে এভাবেই আছে। কোন জিনিসের সত্যায়ন, তা নিয়ে দুটি পাঠ পাওয়া যায়। ইবন কাসীর, বাগাভী ও মুয়াসসার বলেন তাওরাত। তাবারীর সূত্রে কাতাদা ও রাবী বলেন তাওরাত ও ইনজীল। কুরতুবীও তা-ই বলেন, আর যোগ করেন, এই কিতাব তাদের জানিয়ে দেয় ওই দুই কিতাবে কী আছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws out what confirming means here. The Qur'an, it says, is concrete evidence that the Torah's prophecies about the coming of the Prophet ﷺ and of the Qur'an were true, so whoever believes in the Torah cannot justly deny them without denying the Torah itself. Then ma 'arafu, what they recognised. Al-Baghawi takes it as Muhammad ﷺ himself, whose description they knew. Ibn Kathir takes it as the truth and the description of Muhammad ﷺ. The Muyassar joins them: the Messenger whose qualities and truthfulness they knew.",
+            "bn": "এখানে সত্যায়নের মানে কী, মাআরিফুল কুরআন তা খুলে বলে। তার ভাষায়, নবী ﷺ ও কুরআনের আগমন নিয়ে তাওরাতে যে ভবিষ্যদ্বাণী ছিল, কুরআন তার সত্যতার বাস্তব প্রমাণ। তাই তাওরাতে যার ঈমান আছে, সে তাওরাতকেই অস্বীকার না করে এগুলোকে ন্যায়সঙ্গতভাবে অস্বীকার করতে পারে না। এরপর 'মা আরাফূ', যা তারা চিনত। বাগাভী বলেন, এর মানে স্বয়ং মুহাম্মাদ ﷺ, যাঁর বর্ণনা তারা জানত। ইবন কাসীর বলেন, সত্য এবং মুহাম্মাদ ﷺ-এর বর্ণনা। মুয়াসসার এগুলো মিলিয়ে দেয়: সেই রাসূল, যাঁর গুণাবলি ও সত্যবাদিতা তারা জানত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Victory Asked Before He Came",
+          "bn": "আগমনের আগেই বিজয়ের প্রার্থনা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the clause as a picture of the years before the sending: these Jews used to ask Allah for victory by Muhammad ﷺ over the idolaters of the Arabs, before he was sent. Qatadah, in at-Tabari, has them saying: O Allah, send this prophet whom we find in the Torah, to punish them and kill them. Abu l-'Aliyah reports nearly the same prayer. 'Ali al-Azdi gives a different purpose: O Allah, send us this prophet to judge between us and the people.",
+            "bn": "তাবারী এই অংশকে নবুওয়াতের আগের বছরগুলোর ছবি হিসেবে পড়েন। এই ইহুদিরা তাঁর প্রেরণের আগে আরবের মুশরিকদের বিরুদ্ধে মুহাম্মাদ ﷺ-কে নিয়ে আল্লাহর কাছে বিজয় চাইত। তাবারীর সূত্রে কাতাদা জানান, তারা বলত: হে আল্লাহ, তাওরাতে যে নবীর কথা আমরা পাই, তাঁকে পাঠাও, তিনি এদের শাস্তি দেবেন, এদের হত্যা করবেন। আবুল আলিয়াও প্রায় একই দোয়া বর্ণনা করেন। আলী আল-আযদী বলেন ভিন্ন উদ্দেশ্যের কথা: হে আল্লাহ, এই নবীকে আমাদের জন্য পাঠাও, তিনি আমাদের আর মানুষের মধ্যে ফয়সালা করবেন।"
+          },
+          {
+            "en": "Alongside the prayer went a threat. Al-Baghawi says that when some matter weighed on them or an enemy fell upon them, they would ask Allah for help against it by the prophet to be sent at the end of time, whose description they found in the Torah, and they were helped. To their idolater enemies they said the time of a prophet had drawn near, and that with him they would kill them as 'Ad, Thamud and Iram were killed. As-Sa'di places this in the wars of the Jahiliyyah, when they threatened the idolaters with his coming.",
+            "bn": "দোয়ার পাশাপাশি ছিল হুমকিও। বাগাভী বলেন, কোনো বিপদ চেপে বসলে বা শত্রু হামলে পড়লে তারা শেষ যমানায় প্রেরিতব্য সেই নবীর কথা তুলে আল্লাহর কাছে সাহায্য চাইত, যাঁর বর্ণনা তারা তাওরাতে পেত। আর তাদের সাহায্য করা হতো। মুশরিক শত্রুদের তারা বলত, এক নবীর সময় ঘনিয়ে এসেছে। তাঁর সঙ্গে মিলে আমরা তোমাদের এমনভাবে হত্যা করব, যেভাবে আদ, সামূদ ও ইরাম ধ্বংস হয়েছিল। সা'দী এ ঘটনাকে জাহিলী যুগের যুদ্ধগুলোর মধ্যে রাখেন। তখন তারা মুশরিকদের তাঁর আবির্ভাবের ভয় দেখাত।"
+          },
+          {
+            "en": "One report reads the clause the other way round. Ad-Dahhak relays from Ibn 'Abbas (RA), in at-Tabari and in Ibn Kathir, that yastaftihun here means yastazhirun, they sought the upper hand: they used to say, we will help Muhammad against them, and they were not like that; they were lying. On this reading the clause describes a boast that was never meant rather than a hope that soured. At-Tabari's own gloss follows the first reading; both are set down here as their narrators gave them.",
+            "bn": "একটি বর্ণনা অংশটাকে উল্টো দিক থেকে পড়ে। তাবারী ও ইবন কাসীরে দাহহাক ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এখানে ইয়াসতাফতিহূন মানে ইয়াসতাযহিরূন, অর্থাৎ তারা নিজেদের পাল্লা ভারী দেখাতে চাইত। তারা বলত, আমরা মুহাম্মাদকে তাদের বিরুদ্ধে সাহায্য করব। অথচ তারা তেমন ছিল না, তারা মিথ্যা বলছিল। এই পাঠে অংশটা এমন আশার কথা নয় যা পরে নষ্ট হয়ে গেছে। এ বরং এমন বড়াই, যা কখনো আন্তরিক ছিল না। তাবারীর নিজের ব্যাখ্যা প্রথম পাঠের পক্ষে। দুটোই এখানে রাখা হলো, বর্ণনাকারীরা যেভাবে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not One of Their Own",
+          "bn": "তিনি যে তাদের বংশের নন"
+        },
+        "p": [
+          {
+            "en": "Then the second wave: when there came to them what they recognised, they disbelieved in it. Why? The early answers gathered by at-Tabari point to one cause. As-Suddi says the Arabs used to pass by the Jews and harm them, and the Jews found Muhammad ﷺ in the Torah and asked Allah to send him so that they could fight the Arabs with him; when he came, they disbelieved in him, because he was not of Bani Isra'il. 'Ata' says they hoped he would be from among them, and when they saw he was not, they disbelieved, though they knew he was the truth.",
+            "bn": "এরপর দ্বিতীয় ঢেউ: যখন তাদের কাছে এল যা তারা চিনত, তারা তা অস্বীকার করল। কেন? তাবারী আগের যুগের যে জবাবগুলো জড়ো করেছেন, সেগুলো একটি কারণের দিকেই ইশারা করে। সুদ্দী বলেন, আরবরা ইহুদিদের পাশ দিয়ে যেত আর তাদের কষ্ট দিত। ইহুদিরা তাওরাতে মুহাম্মাদ ﷺ-কে পেত, আর আল্লাহর কাছে চাইত তিনি আসুন, যাতে তাঁর সঙ্গে মিলে আরবদের সঙ্গে লড়তে পারে। তিনি এলেন, আর তারা তাঁকে অস্বীকার করল, কারণ তিনি বনী ইসরাঈলের কেউ নন। আতা বলেন, তারা আশা করত তিনি তাদের মধ্য থেকে আসবেন। যখন দেখল তা নয়, তারা অস্বীকার করল, অথচ জানত তিনিই সত্য।"
+          },
+          {
+            "en": "Others name the feeling underneath. Qatadah and Abu l-'Aliyah say that when they saw he had been sent from outside their people, they disbelieved out of envy of the Arabs, while knowing he was the Messenger of Allah. Al-'Awfi relays from Ibn 'Abbas (RA) that they saw him to be from others, disbelieved in him and envied him. Ibn Zayd says they had assumed he would be one of them, and he recites 2:109 alongside. Al-Baghawi and as-Sa'di sum it up as baghyan wa hasadan, out of transgression and envy, and baghy is the very word of the next verse, 2:90.",
+            "bn": "অন্যরা ভেতরের অনুভূতিটার নাম বলেন। কাতাদা ও আবুল আলিয়া বলেন, তারা যখন দেখল তিনি তাদের জাতির বাইরে থেকে প্রেরিত হয়েছেন, তখন আরবদের প্রতি হিংসায় অস্বীকার করল, যদিও জানত তিনি আল্লাহর রাসূল। আওফী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, তারা দেখল তিনি অন্যদের মধ্য থেকে এসেছেন, তাই তাঁকে অস্বীকার করল এবং তাঁকে হিংসা করল। ইবন যায়দ বলেন, তারা ধরে নিয়েছিল তিনি তাদেরই একজন হবেন, আর সঙ্গে তিনি ২:১০৯ আয়াত পাঠ করেন। বাগাভী ও সা'দী পুরো কথাটা দুই শব্দে বলেন: বাগইয়ান ওয়া হাসাদান, সীমালঙ্ঘন ও হিংসা থেকে। আর বাগইয়ান শব্দটি পরের আয়াত ২:৯০-এরই শব্দ।"
+          },
+          {
+            "en": "At-Tabari draws the conclusion without softening it. In Allah's report that when what they recognised came to them they disbelieved in it, he says, lies a clear statement that they disbelieved in Muhammad ﷺ deliberately, after the proof of his prophethood had been established against them and Allah had cut off their excuse. Sa'id ibn Jubayr, also in at-Tabari, puts it in the fewest words: they are the Jews; they knew Muhammad to be a prophet, and they disbelieved in him.",
+            "bn": "তাবারী উপসংহার টানেন কোনো রাখঢাক ছাড়াই। তিনি বলেন, যা তারা চিনত তা আসার পর তারা অস্বীকার করল, আল্লাহর এই সংবাদেই স্পষ্ট বলা আছে যে তারা জেনেবুঝে মুহাম্মাদ ﷺ-কে অস্বীকার করেছে। তাঁর নবুওয়াতের দলিল তাদের বিরুদ্ধে প্রতিষ্ঠিত হওয়ার পর, আর আল্লাহ তাদের সব অজুহাত বন্ধ করে দেওয়ার পর। তাবারীতেই সাঈদ ইবন জুবায়র সবচেয়ে কম কথায় বলেন: এরা ইহুদি। তারা মুহাম্মাদকে নবী বলে চিনেছিল, তারপরও তাঁকে অস্বীকার করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing Is Not Yet Iman",
+          "bn": "জানা মানেই ঈমান নয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an raises the question a careful reader will ask. If they recognised the truth as truth, why does the Qur'an call them kafirin, disbelievers? Its answer is that iman does not merely mean knowing the truth. It means accepting the truth and affirming it in deed. Otherwise Satan too would have to be called a believer, for he knows full well what the truth is. His knowledge, it adds, only makes his kufr the graver.",
+            "bn": "সতর্ক পাঠকের মনে যে প্রশ্ন জাগবে, মাআরিফুল কুরআন সেটাই তোলে। তারা যদি সত্যকে সত্য বলে চিনেই থাকে, কুরআন তাদের কাফির বলছে কেন? তার জবাব: ঈমান মানে শুধু সত্য জানা নয়। ঈমান মানে সত্যকে মেনে নেওয়া এবং আমলে তার স্বীকৃতি দেওয়া। নইলে শয়তানকেও মুমিন বলতে হতো, কারণ সত্য কী তা সে ভালো করেই জানে। বরং এই জানাটাই তার কুফরকে আরও গুরুতর করে তোলে।"
+          },
+          {
+            "en": "As-Sa'di reaches the same point from the side of consequence. They had known of this Prophet and been certain of him, he says, so certain that they threatened their enemies with his coming. Their exchange of faith for disbelief, made with that knowledge and certainty, therefore makes their punishment greater. At-Tabari explains the closing curse as Allah's disgrace and His putting far away, falling on those who deny what they have recognised of the truth and reject the prophethood of Muhammad ﷺ after its soundness was established for them.",
+            "bn": "সা'দী একই জায়গায় পৌঁছান পরিণামের দিক থেকে। তাঁর ভাষায়, তারা এই নবীর কথা জানত, তাঁর ব্যাপারে নিশ্চিত ছিল, এতটাই যে শত্রুদের তাঁর আগমনের ভয় দেখাত। এমন জ্ঞান ও নিশ্চয়তা নিয়ে তারা ঈমানের বদলে কুফর বেছে নিল, তাই তাদের শাস্তিও হবে আরও বড়। শেষের লানতকে তাবারী ব্যাখ্যা করেন আল্লাহর পক্ষ থেকে লাঞ্ছনা আর তাঁর কাছ থেকে দূরে সরিয়ে দেওয়া হিসেবে। তা পড়ে তাদের উপর, যারা চেনা সত্যকে অস্বীকার করে, আর মুহাম্মাদ ﷺ-এর নবুওয়াতের সত্যতা প্রতিষ্ঠিত হওয়ার পরও তা মানে না।"
+          },
+          {
+            "en": "One boundary needs stating plainly. The mufassirun read this verse about particular Jews of Madinah at the time of revelation, who had spoken of a coming prophet and then refused him. The curse in its last line falls on al-kafirin, the disbelievers, and the Muyassar extends it to everyone who disbelieved in the Prophet ﷺ and the Book revealed to him. The verse describes what the text describes and licenses nothing against any living person or community, and it offers no warrant for any present-day political claim.",
+            "bn": "একটা সীমারেখা স্পষ্ট করে বলা দরকার। মুফাসসিরগণ আয়াতটি পড়েন অবতরণের সময়ের মদীনার নির্দিষ্ট কিছু ইহুদির প্রসঙ্গে, যারা এক আগত নবীর কথা বলত, তারপর তাঁকেই প্রত্যাখ্যান করেছে। শেষ বাক্যের লানত পড়ে 'আল-কাফিরীন', অর্থাৎ অস্বীকারকারীদের উপর। মুয়াসসার একে বিস্তৃত করে এমন প্রত্যেকের উপর, যে নবী ﷺ ও তাঁর উপর নাযিল হওয়া কিতাবকে অস্বীকার করেছে। আয়াতটি যা বর্ণনা করে শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। বর্তমান কালের কোনো রাজনৈতিক দাবির পক্ষেও এ আয়াত দলিল নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the First Lamma Lands",
+          "bn": "প্রথম লাম্মার জবাব কোথায়"
+        },
+        "p": [
+          {
+            "en": "The verse also holds a puzzle of grammar that the scholars of Arabic argued over: where is the answer to the first lamma? Al-Qurtubi sets out the positions by name. For al-Farra', the answer of the first lamma is the fa' and what follows it, then when there came to them what they recognised, and the answer of the second lamma is kafaru bihi, they disbelieved in it. Al-Akhfash and az-Zajjaj hold that the answer is left out, because the hearer already knows it.",
+            "bn": "আয়াতে ব্যাকরণের একটা ধাঁধাও আছে, যা নিয়ে আরবি ভাষার আলিমগণ বিতর্ক করেছেন: প্রথম 'লাম্মা'-র জবাব কোথায়? কুরতুবী নাম ধরে মতগুলো সাজিয়ে দেন। ফাররার মতে প্রথম লাম্মার জবাব হলো 'ফা' এবং তার পরের অংশ, অর্থাৎ 'তারপর যখন তাদের কাছে এল যা তারা চিনত'। আর দ্বিতীয় লাম্মার জবাব 'কাফারূ বিহী', তারা তা অস্বীকার করল। আখফাশ ও যাজ্জাজের মতে জবাবটা উহ্য রাখা হয়েছে, কারণ শ্রোতা তা আগে থেকেই জানে।"
+          },
+          {
+            "en": "Al-Mubarrad says the answer is kafaru bihi itself, and the second lamma was brought back only because the sentence had grown long; the repetition, al-Qurtubi adds, sets the sin down firmly and stresses it. At-Tabari gives the omitted-answer view and the fa' view without naming their holders, and illustrates the first with 13:31, where an answer is also left unsaid.",
+            "bn": "মুবাররাদ বলেন, জবাব হলো 'কাফারূ বিহী' নিজেই। বাক্য দীর্ঘ হয়ে যাওয়ায় দ্বিতীয় লাম্মা আবার আনা হয়েছে। কুরতুবী যোগ করেন, এই পুনরাবৃত্তি গুনাহটাকে পাকাপোক্ত করে এবং জোর দিয়ে বলে। তাবারী উহ্য জবাবের মত এবং 'ফা'-র মত, দুটোই আনেন কারও নাম না নিয়ে। প্রথম মতের উদাহরণ দেন ১৩:৩১ আয়াত দিয়ে, যেখানেও জবাব উহ্য রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Ansar Had Heard",
+          "bn": "আনসাররা যা শুনে এসেছিলেন"
+        },
+        "p": [
+          {
+            "en": "Several reports tie the verse to Madinah, and no sound hadith attached to it was found. Ibn Ishaq relays, through 'Asim ibn 'Umar ibn Qatadah, from elders of the Ansar, that the passage came down about them and their Jewish neighbours; at-Tabari and Ibn Kathir carry it. Ibn Ishaq also relays from Ibn 'Abbas (RA) an exchange in which Mu'adh ibn Jabal (RA) and Bishr ibn al-Bara' (RA) reminded the Jews of what they used to say, and Sallam ibn Mishkam answered them. Neither report is graded in the texts fetched for this verse.",
+            "bn": "কয়েকটি বর্ণনা আয়াতটিকে মদীনার সঙ্গে যুক্ত করে, তবে এর সঙ্গে সংযুক্ত কোনো সহীহ হাদীস পাওয়া যায়নি। ইবন ইসহাক আসিম ইবন উমর ইবন কাতাদার সূত্রে আনসারদের প্রবীণদের থেকে বর্ণনা করেন, এই অংশ নাযিল হয়েছিল তাঁদের আর তাঁদের ইহুদি প্রতিবেশীদের প্রসঙ্গে। তাবারী ও ইবন কাসীর এটি এনেছেন। ইবন ইসহাক ইবন আব্বাস (রাঃ) থেকে আরেকটি কথোপকথনও বর্ণনা করেন। তাতে মুআয ইবন জাবাল (রাঃ) ও বিশর ইবন বারা (রাঃ) ইহুদিদের মনে করিয়ে দেন তারা আগে কী বলত, আর সাল্লাম ইবন মিশকাম তাঁদের জবাব দেয়। এই আয়াতের জন্য আনা গ্রন্থগুলোতে কোনো বর্ণনারই মান নির্ণয় করা নেই।"
+          },
+          {
+            "en": "Ibn Kathir adds an account from Salamah ibn Salamah (RA) about a Jewish neighbour in Bani 'Abd al-Ashhal, and notes that Ahmad alone narrates it. Al-Qurtubi, and Ibn Kathir after him, mention a report from Ibn 'Abbas (RA) about the Jews of Khaybar and their fighting with Ghatafan, given without a chain. These stand here as reports only, and nothing in this article rests on them. Ibn Zayd, in at-Tabari, adds a line worth keeping: from there Allah benefited the Aws and Khazraj by what they used to hear from the Jews, that a prophet was coming.",
+            "bn": "ইবন কাসীর সালামা ইবন সালামা (রাঃ)-এর একটি বর্ণনা যোগ করেন, বনী আবদিল আশহালে থাকা এক ইহুদি প্রতিবেশীকে নিয়ে। তিনি জানান, এটি শুধু আহমাদ একাই বর্ণনা করেছেন। কুরতুবী, আর তাঁর পরে ইবন কাসীর, ইবন আব্বাস (রাঃ) থেকে খাইবারের ইহুদি ও গাতফানের যুদ্ধ নিয়ে একটি বর্ণনার উল্লেখ করেন, কোনো সনদ ছাড়া। এগুলো এখানে কেবল বর্ণনা হিসেবেই থাকল, এই লেখার কোনো কথা এদের উপর দাঁড়িয়ে নেই। তাবারীতে ইবন যায়দ একটা কথা যোগ করেন, যা মনে রাখার মতো: এখান থেকেই আল্লাহ আওস ও খাযরাজকে উপকৃত করেছেন, ইহুদিদের মুখে তারা শুনত যে এক নবী আসছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Help That Comes Through the Weak",
+          "bn": "দুর্বলদের হাত ধরেই সাহায্য"
+        },
+        "p": [
+          {
+            "en": "Explaining istiftah, al-Qurtubi brings narrations that are general and not attached to this verse. One is in Sunan an-Nasa'i 3179, from Abu d-Darda' (RA): \"I heard the Messenger of Allah (ﷺ) say: 'Bring me the weak, for you only receive provision and Divine support by virtue of your weak ones.'\" An-Nasa'i gives no grading. Another al-Qurtubi gives from Abu Sa'id; the entry fetched, an-Nasa'i 3178, carries a like wording from Sa'd ibn Abi Waqqas (RA) through his son Mus'ab. A third, on the poor of the Muhajirun, he gives without a source.",
+            "bn": "ইস্তিফতাহ ব্যাখ্যা করতে গিয়ে কুরতুবী কিছু বর্ণনা আনেন, যেগুলো সাধারণ, এই আয়াতের সঙ্গে সংযুক্ত নয়। একটি আছে সুনান নাসাঈ ৩১৭৯-এ, আবুদ দারদা (রাঃ) থেকে: \"আমি আল্লাহর রাসূল ﷺ-কে বলতে শুনেছি: 'আমার কাছে দুর্বলদের খুঁজে আনো। কারণ তোমাদের দুর্বলদের কারণেই তোমাদের রিযিক দেওয়া হয় এবং সাহায্য করা হয়।'\" নাসাঈ এর মান নিয়ে কিছু বলেননি। আরেকটি কুরতুবী আনেন আবু সাঈদের নামে। তবে সংগৃহীত নাসাঈ ৩১৭৮-এ কাছাকাছি শব্দের বর্ণনাটি সা'দ ইবন আবী ওয়াক্কাস (রাঃ) থেকে, তাঁর ছেলে মুসআবের সূত্রে। মুহাজিরদের দরিদ্রদের নিয়ে তৃতীয় একটি কথা তিনি কোনো সূত্র ছাড়াই আনেন।"
+          },
+          {
+            "en": "Set beside the verse, the narration turns its question around. Those who asked for victory by a coming prophet refused him when he stood before them, because he came from a people they had not expected. Help, the narration says, reaches a community through those it overlooks. So the verse asks something uncomfortable of each reader: what have I already recognised as true, in a verse, a reminder or a person I would rather not learn from, and still not accepted? Knowing it is no defence; for these mufassirun, it is what makes the refusal heavier.",
+            "bn": "আয়াতের পাশে রাখলে বর্ণনাটি প্রশ্নটাকে ঘুরিয়ে দেয়। যারা এক আগত নবীকে নিয়ে বিজয় চাইত, তিনি সামনে এসে দাঁড়াতেই তারা তাঁকে ফিরিয়ে দিল। কারণ তিনি এলেন এমন এক জাতি থেকে, যাদের কথা তারা ভাবেনি। অথচ বর্ণনা বলছে, সমাজের কাছে সাহায্য পৌঁছায় তাদের হাত ধরেই, যাদের সে চোখে দেখে না। তাই আয়াত প্রত্যেক পাঠকের কাছে একটা অস্বস্তিকর প্রশ্ন রাখে। কোনো আয়াতে, কোনো উপদেশে, কিংবা এমন কারও কাছ থেকে, যার কাছে শিখতে আমার মন চায় না, কোন সত্য আমি আগেই চিনেছি, অথচ এখনো মেনে নিইনি? জানা থাকাটা কোনো অজুহাত নয়। এই মুফাসসিরদের কাছে বরং সেটাই প্রত্যাখ্যানকে আরও ভারী করে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:93": {
     "sections": [
       {
