@@ -42503,6 +42503,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold whatever charge you have at home as a trust that costs you provision and care; when peace returns, seek no pretext against anyone, for Allah is higher than you.",
     "lessonBn": "ঘরে আপনার হাতে যে দায়িত্ব আছে, তাকে আমানত হিসেবে বহন করুন, যার দাম খরচ আর যত্ন দিয়ে শোধ করতে হয়। মিল ফিরে এলে কারও বিরুদ্ধে অজুহাত খুঁজবেন না, কারণ আল্লাহ আপনার চেয়ে অনেক উপরে।"
+  },
+  "4:23": {
+    "reflectionEn": "Read the list slowly: mothers, daughters, sisters, aunts on both sides, a brother's and a sister's daughters, the woman who nursed you, the girl nursed by the same breast, your wife's mother, her daughter raised under your roof, your son's wife. These are the faces of a household. The verse lifts every one of them out of the reach of desire for good, so that a child can grow up near them and an aunt can be trusted with her niece without a shadow falling between them. A wall like this is not distance. It is what lets people stay close. And it closes on forgiveness for what had already passed. Who lives inside my circle of safety, and do they feel safe with me?",
+    "reflectionBn": "তালিকাটা ধীরে ধীরে পড়ুন: মা, মেয়ে, বোন, ফুফু, খালা, ভাইয়ের মেয়ে, বোনের মেয়ে, যে নারী আপনাকে দুধ খাইয়েছেন, একই দুধে বড় হওয়া মেয়েটি, স্ত্রীর মা, আপনার ঘরে বেড়ে ওঠা স্ত্রীর মেয়ে, ছেলের বউ। এরাই একটা সংসারের মুখগুলো। আয়াতটি এদের প্রত্যেককে চিরদিনের জন্য কামনার নাগালের বাইরে রেখে দেয়। ফলে শিশু তাদের কাছে নিশ্চিন্তে বড় হয়, খালা বা ফুফুর হাতে ভাগ্নি-ভাইঝিকে ছেড়ে দেওয়া যায়, মাঝখানে কোনো সন্দেহের ছায়া পড়ে না। এমন দেয়াল দূরত্ব তৈরি করে না, বরং মানুষকে কাছাকাছি থাকতে দেয়। আর আয়াতের শেষে আছে ক্ষমা, আগে যা ঘটে গেছে তার জন্য। আমার নিরাপত্তার বৃত্তে কারা আছে? আমার কাছে তারা কি সত্যিই নিরাপদ বোধ করে?",
+    "pointsEn": [
+      "Who in my home relies on me being a safe person to be near, and do my words and looks always honour that trust?",
+      "Do I give the bond of nursing, and the ties that marriage brings, the same care I give to ties of blood?",
+      "When two relatives are both close to me, do I protect the tie between them, or let rivalry come between them?",
+      "What from my past do I need to bring to Allah's forgiveness, and what must I now leave for good?",
+      "When a family question touches what is lawful, do I ask someone who knows, or settle it by habit and convenience?"
+    ],
+    "pointsBn": [
+      "আমার ঘরে কে কে ভরসা করে যে আমার কাছে থাকা নিরাপদ? আমার কথা আর দৃষ্টি কি সবসময় সেই ভরসার মান রাখে?",
+      "দুধের সম্পর্ক আর বিয়ের সূত্রে আসা আত্মীয়তাকে কি আমি রক্তের সম্পর্কের মতোই যত্ন করি?",
+      "দুজন আত্মীয় যখন দুজনেই আমার কাছের, আমি কি তাদের মাঝের বাঁধনটা রক্ষা করি, নাকি রেষারেষিকে ঢুকতে দিই?",
+      "অতীতের কোন জিনিস আমাকে আল্লাহর ক্ষমার কাছে নিয়ে যেতে হবে, আর কোনটা এখন চিরতরে ছেড়ে দিতে হবে?",
+      "পারিবারিক কোনো প্রশ্ন যখন হালাল-হারামের সীমা ছোঁয়, আমি কি জানেন এমন কাউকে জিজ্ঞেস করি, নাকি অভ্যাস আর সুবিধামতো মীমাংসা করে ফেলি?"
+    ],
+    "lessonEn": "Allah has set the closest women of the family beyond marriage so that the home stays a place of trust; honour those ties, and bring what is past to His forgiveness.",
+    "lessonBn": "আল্লাহ পরিবারের সবচেয়ে কাছের নারীদের বিয়ের সীমার বাইরে রেখেছেন, যাতে ঘর আস্থার জায়গা হয়ে থাকে। এই সম্পর্কগুলোর মর্যাদা রাখুন, আর অতীতের ভুল তাঁর ক্ষমার কাছে সঁপে দিন।"
   }
 };
 

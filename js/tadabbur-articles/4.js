@@ -1635,6 +1635,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "Marriage, the Word Left Unsaid",
+          "bn": "বিয়ে, যে শব্দটি উহ্য"
+        },
+        "p": [
+          {
+            "en": "Hurrimat 'alaykum ummahatukum: forbidden to you are your mothers. The verse follows the ban on marrying fathers' wives in 4:22 and comes before 4:24, which adds married women and then opens the door: lawful to you is what lies beyond these. Between them stands the list of women a man may never marry. At-Tabari notes that the word nikah, marriage, is left unsaid: marrying your mothers is forbidden, and the context supplies the word.",
+            "bn": "হুররিমাত আলাইকুম উম্মাহাতুকুম: তোমাদের জন্য হারাম করা হয়েছে তোমাদের মায়েদের। এর আগে ৪:২২ আয়াতে বাবার স্ত্রীদের বিয়ে করা নিষেধ হয়েছে। পরে ৪:২৪ আয়াত বিবাহিত নারীদের যোগ করে দরজা খুলে দেয়: এদের বাইরে যারা, তারা তোমাদের জন্য হালাল। মাঝখানে দাঁড়িয়ে আছে সেই তালিকা, যাদের কোনো পুরুষ কখনো বিয়ে করতে পারে না। তাবারী লক্ষ করেন, নিকাহ অর্থাৎ বিয়ে শব্দটি এখানে উহ্য। অর্থ হলো, মায়েদের বিয়ে করা হারাম, আর শব্দটির অভাব প্রসঙ্গই পূরণ করে।"
+          },
+          {
+            "en": "Al-Qurtubi draws a principle from this. Prohibition, he says, is not a quality of persons; commands and prohibitions attach to the acts of those who are accountable, and the ruling is pinned to persons only by a figure of speech, naming the place for the act. The Muyassar opens the same way: Allah has forbidden you marrying your mothers. A mother stays a mother, to honour and to serve. Only the door of marriage is shut.",
+            "bn": "কুরতুবী এখান থেকে একটি মূলনীতি বের করেন। তাঁর কথা হলো, হারাম হওয়া কোনো মানুষের গুণ নয়। আদেশ-নিষেধ বর্তায় দায়িত্বপ্রাপ্ত ব্যক্তির কাজের উপর। হুকুমটা মানুষের নামে জোড়া হয় শুধু রূপকের ভাষায়, কাজের বদলে কাজের জায়গার নাম নিয়ে। মুয়াসসারও শুরু করে এভাবে: আল্লাহ তোমাদের জন্য মায়েদের বিয়ে করা হারাম করেছেন। মা মা-ই থাকেন, তাঁকে সম্মান করতে হয়, তাঁর সেবা করতে হয়। বন্ধ হয় শুধু বিয়ের দরজাটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven by Birth, Seven Beside",
+          "bn": "বংশে সাত, সম্পর্কে সাত"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Abbas counted them: seven are forbidden by lineage and seven by marriage ties, and he recited this verse. Al-Bukhari records it as his saying (5105) and at-Tabari gives it through several chains. In a chain in at-Tabari he names the seventh marriage tie as the father's wife of 4:22. The seven by lineage are mothers, daughters, sisters, paternal and maternal aunts, and the daughters of a brother and of a sister.",
+            "bn": "ইবন আব্বাস (রাঃ) গুনে বলেছেন: বংশের কারণে সাতজন হারাম, বিয়ের সম্পর্কের কারণে আরও সাতজন। তারপর তিনি এই আয়াত তিলাওয়াত করেন। বুখারী কথাটি তাঁর উক্তি হিসেবে এনেছেন (৫১০৫), আর তাবারী এনেছেন কয়েকটি সনদে। তাবারীর এক সনদে তিনি বিয়ের সম্পর্কের সপ্তম জন বলেছেন ৪:২২ আয়াতের বাবার স্ত্রীকে। বংশের সাতজন হলেন মা, মেয়ে, বোন, ফুফু, খালা, ভাইয়ের মেয়ে আর বোনের মেয়ে।"
+          },
+          {
+            "en": "Others count the same women differently. Al-Baghawi finds fourteen in the Book: seven by lineage and seven by cause, two of them by nursing, four by marriage, and the seventh the married woman of 4:24. Al-Qurtubi counts seven by lineage and six by nursing and marriage, with a seventh added by the Sunna, which he calls mutawatir: joining a woman with her paternal aunt. As-Sa'di sorts them by lineage, nursing, marriage ties and joining.",
+            "bn": "একই নারীদের অন্যরা ভিন্নভাবে গোনেন। বাগাভী আল্লাহর কিতাবে চৌদ্দজন পান: বংশের কারণে সাতজন, অন্য কারণে সাতজন। শেষের সাতজনের দুজন দুধের সম্পর্কে, চারজন বিয়ের সম্পর্কে, আর সপ্তম জন ৪:২৪ আয়াতের বিবাহিত নারী। কুরতুবী গোনেন বংশের সাতজন, আর দুধ ও বিয়ের সম্পর্কের ছয়টি শ্রেণি। সপ্তমটি যোগ করেছে সুন্নাহ, যাকে তিনি মুতাওয়াতির বলেন: কোনো নারী ও তার ফুফুকে একসঙ্গে বিয়ে করা। সা'দী এদের সাজান বংশ, দুধ, বৈবাহিক আত্মীয়তা আর একসঙ্গে রাখার ভাগে।"
+          },
+          {
+            "en": "Each name reaches further than it looks. The Muyassar and as-Sa'di read mothers to include grandmothers on both sides, and daughters to include the daughters of your children however far down. Al-Baghawi compresses it: a man is forbidden his roots, his branches, the branches of his nearest roots, and the first branch of every root beyond them. As-Sa'di adds that these seven are forbidden by consensus, while cousins fall under lawful to you is what lies beyond these.",
+            "bn": "তালিকার প্রতিটি নাম যতটা দেখায়, তার চেয়ে দূর পর্যন্ত যায়। মুয়াসসার আর সা'দী বলেন, মা বলতে বাবা ও মা দুই দিকের দাদি-নানিরাও, আর মেয়ে বলতে ছেলেমেয়ের মেয়েরাও, যত নিচেই নামুক। বাগাভী সব এক বাক্যে বেঁধেছেন: পুরুষের জন্য হারাম তার মূল, তার শাখা, তার নিকটতম মূলের শাখা, আর তার উপরের প্রতিটি মূলের প্রথম শাখা। সা'দী যোগ করেন, এই সাতজন ইজমার ভিত্তিতে হারাম। চাচাতো, মামাতো, ফুফাতো, খালাতো বোনেরা পড়েন ‘এদের বাইরে যারা, তারা হালাল’ কথাটির আওতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Milk Makes Kin",
+          "bn": "দুধে যখন আত্মীয়তা গড়ে"
+        },
+        "p": [
+          {
+            "en": "Wa-ummahatukumu allati arda'nakum wa-akhawatukum min ar-rada'a: your mothers who nursed you and your sisters by nursing. The verse names only these two; the Sunna widens them. Muslim (1444) records that after a man asked leave to enter Hafsa's house, 'A'isha asked whether her own uncle by nursing, were he alive, could come in to her. The Prophet ﷺ said: \"Yes. Nursing makes unlawful what birth makes unlawful.\" Al-Baghawi cites the same report through Malik.",
+            "bn": "ওয়া উম্মাহাতুকুমুল্লাতী আরদা'নাকুম ওয়া আখাওয়াতুকুম মিনার রাদাআ: তোমাদের সেই মায়েরা যারা তোমাদের দুধ পান করিয়েছেন, আর তোমাদের দুধবোনেরা। আয়াতে নাম আছে শুধু এই দুজনের, সুন্নাহ পরিধিটা বড় করেছে। মুসলিম (১৪৪৪) বর্ণনা করেন, হাফসা (রাঃ)-এর ঘরে এক ব্যক্তি ঢোকার অনুমতি চাওয়ার পর আয়েশা (রাঃ) জিজ্ঞেস করলেন, তাঁর নিজের দুধচাচা বেঁচে থাকলে কি তাঁর কাছে আসতে পারতেন? নবী ﷺ বললেন: \"হ্যাঁ। জন্ম যা হারাম করে, দুধপানও তা হারাম করে।\" বাগাভী একই বর্ণনা মালিকের সূত্রে এনেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi spells out the circle. A woman who nurses a child becomes his mother; her daughter becomes his sister, her sister his aunt, her mother his grandmother, and the daughter of her husband, whose milk it is, his sister too. As-Sa'di notes that the verse names the mother though the milk is credited to the husband, a hint that he becomes the child's father. The bond spreads through both their families, but on the child's side only to his descendants.",
+            "bn": "কুরতুবী বৃত্তটা খুলে দেখান। কোনো নারী কোনো শিশুকে দুধ পান করালে তিনি হন শিশুর মা। তাঁর মেয়ে হয় শিশুর বোন, তাঁর বোন খালা, তাঁর মা নানি। যে স্বামীর কারণে দুধ এসেছে, তার মেয়েও হয় শিশুর বোন। সা'দী লক্ষ করেন, দুধের মালিক আসলে স্বামী, তবু আয়াত মায়ের নাম নিয়েছে। এতে ইঙ্গিত আছে যে সেই স্বামী শিশুর বাবা হয়ে যান। তারপর বন্ধনটি দুজনের পরিবারে ছড়িয়ে পড়ে, কিন্তু শিশুর দিকে যায় শুধু তার নিজের বংশধরদের মধ্যে।"
+          },
+          {
+            "en": "Whether the husband's milk forbids is itself disputed. Ibn Kathir reports that most scholars, the four imams among them, say it does, while some early scholars confined the bond to the mother; al-Qurtubi names Sa'id ibn al-Musayyib, an-Nakha'i and Abu Salama. He finds the majority's reading of the verse weak and rests the matter on the report of Aflah, 'A'isha's uncle by nursing. It is hard, he admits, but practice follows it, and caution is better.",
+            "bn": "স্বামীর কারণে আসা দুধ হারাম করে কি না, তা নিয়েও মতভেদ আছে। ইবন কাসীর জানান, চারজন ইমামসহ অধিকাংশ আলিমের মতে করে, আর পূর্বসূরিদের কেউ কেউ দুধের বন্ধনকে শুধু মায়ের দিকে সীমিত রেখেছেন। কুরতুবী তাঁদের মধ্যে সাঈদ ইবনুল মুসাইয়্যিব, নাখাঈ আর আবু সালামার নাম নেন। আয়াত থেকে অধিকাংশের যুক্তিকে তিনি দুর্বল বলেন, আর প্রশ্নটির ভিত্তি দেখেন আয়েশা (রাঃ)-এর দুধচাচা আফলাহের ঘটনায়। বিষয়টি জটিল, তিনি স্বীকার করেন, তবু আমল চলে এর উপরই, আর সতর্কতাই উত্তম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Suck, Three, or Five",
+          "bn": "এক চুমুক, তিনবার, না পাঁচবার"
+        },
+        "p": [
+          {
+            "en": "How much nursing forbids is an old dispute, and Ibn Kathir lays out three answers. The first: any amount, by the generality of the verse. That is Malik's view, reported from Ibn 'Umar and held by Sa'id ibn al-Musayyib, 'Urwa and az-Zuhri; al-Baghawi calls it the view of most scholars and adds Ibn 'Abbas. Al-Qurtubi, a Maliki, says little and much are alike once it reaches the stomach, even a single suck.",
+            "bn": "কতটুকু দুধপানে হারাম হয়, তা নিয়ে মতভেদ পুরোনো। ইবন কাসীর তিনটি উত্তর সাজিয়েছেন। প্রথমটি: যেকোনো পরিমাণ, কারণ আয়াতের ভাষা সাধারণ। এটি মালিকের মত, ইবন উমার (রাঃ) থেকে বর্ণিত, আর সাঈদ ইবনুল মুসাইয়্যিব, উরওয়া ও যুহরীর মত। বাগাভী একে অধিকাংশ আলিমের মত বলেন এবং ইবন আব্বাস (রাঃ)-এর নাম যোগ করেন। মালিকী কুরতুবী বলেন, দুধ পেটে পৌঁছালে কম-বেশিতে পার্থক্য নেই, একটিমাত্র চুমুক হলেও।"
+          },
+          {
+            "en": "The second: nothing under three. Muslim (1450) reports from 'A'isha that the Prophet ﷺ said: \"A suck or two sucks do not make unlawful.\" Ibn Kathir names Ahmad, Ishaq, Abu 'Ubayd and Abu Thawr for it, and al-Qurtubi calls it the most explicit text on the question. The third: nothing under five. In Muslim (1452) 'A'isha says that ten known nursings were revealed in the Qur'an as forbidding, then abrogated by five. Ash-Shafi'i held this, say Ibn Kathir and al-Baghawi.",
+            "bn": "দ্বিতীয়টি: তিনবারের কমে হারাম হয় না। মুসলিম (১৪৫০) আয়েশা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"এক চুমুক বা দুই চুমুক হারাম করে না।\" ইবন কাসীর এ মতের পক্ষে আহমাদ, ইসহাক, আবু উবাইদ ও আবু সাওরের নাম নেন, আর কুরতুবী হাদীসটিকে এ প্রশ্নে সবচেয়ে স্পষ্ট দলিল বলেন। তৃতীয়টি: পাঁচবারের কমে হারাম হয় না। মুসলিমে (১৪৫২) আয়েশা (রাঃ) বলেন, কুরআনে নাযিল হয়েছিল যে দশটি সুনির্দিষ্ট দুধপান হারাম করে, পরে তা পাঁচটি দিয়ে রহিত হয়। ইবন কাসীর ও বাগাভী বলেন, শাফিঈ এ মত নিয়েছেন।"
+          },
+          {
+            "en": "As-Sa'di writes the five into his reading: five nursings within the two years, as the Sunna made clear. The time limit is a dispute of its own. Ibn Kathir says the majority require nursing in infancy, under two years, and al-Baghawi grounds that in 2:233. Abu Hanifa, al-Baghawi reports, set thirty months from 46:15, though most read that span as the shortest pregnancy and the longest nursing together.",
+            "bn": "সা'দী পাঁচবারকে শর্ত হিসেবেই রেখেছেন: দুই বছরের ভেতরে পাঁচবার দুধপান, যেমনটি সুন্নাহ স্পষ্ট করেছে। সময়সীমা নিয়ে আলাদা মতভেদ আছে। ইবন কাসীর বলেন, অধিকাংশের মতে দুধপান হতে হবে শৈশবে, দুই বছরের মধ্যে, আর বাগাভী এর ভিত্তি দেখান ২:২৩৩ আয়াতে। বাগাভী জানান, আবু হানীফা ৪৬:১৫ আয়াত থেকে সময়টা ধরেছেন ৩০ মাস, অথচ অধিকাংশের মতে ওই ৩০ মাস গর্ভধারণের সর্বনিম্ন আর দুধপানের সর্বোচ্চ মেয়াদ মিলিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Mother Left Unconditioned",
+          "bn": "শর্তহীন রাখা শাশুড়ি"
+        },
+        "p": [
+          {
+            "en": "Wa-ummahatu nisa'ikum: and your wives' mothers. At-Tabari says every woman named here is forbidden by the consensus of the community except her, on whom some early Companions differed. Is she forbidden by the contract alone, or only once the marriage with her daughter is consummated? The first answer calls her mubhama, unconditioned, since the condition belongs to the stepdaughter alone; the exception in 4:24, its holders add, touches only the clause beside it, and so does this condition.",
+            "bn": "ওয়া উম্মাহাতু নিসাইকুম: আর তোমাদের স্ত্রীদের মায়েরা। তাবারী বলেন, আয়াতে যাদের নাম আছে তারা সবাই উম্মাহর ইজমায় হারাম, শুধু এঁর বেলায় প্রথম যুগের কয়েকজন সাহাবীর মতভেদ ছিল। প্রশ্নটা এই: স্ত্রীর মা কি শুধু আকদেই হারাম, নাকি মেয়ের সঙ্গে মিলন হলে তবেই? প্রথম উত্তর তাঁকে বলে মুবহামা, অর্থাৎ শর্তহীন, কারণ মিলনের শর্তটা শুধু সৎমেয়ের জন্য। এ মতের লোকেরা যোগ করেন, ৪:২৪ আয়াতের ব্যতিক্রম যেমন শুধু পাশের বাক্যাংশে খাটে, এই শর্তও তেমন।"
+          },
+          {
+            "en": "The second answer treats her like the stepdaughter. At-Tabari has 'Ali, through Khilas, say she is in the stepdaughter's position; Zayd ibn Thabit allowed marrying her if the daughter was divorced before consummation; Mujahid said going in is meant for both. Ibn Kathir adds Ibn az-Zubayr, and a story via Ibn al-Mundhir: Ibn 'Abbas said marry her, Ibn 'Umar said do not, and Mu'awiya would neither forbid nor allow it. Al-Qurtubi says the Khilas report is no proof.",
+            "bn": "দ্বিতীয় উত্তর তাঁকে সৎমেয়ের মতোই ধরে। তাবারী খিলাসের সূত্রে আলী (রাঃ)-এর কথা আনেন: তিনি সৎমেয়ের অবস্থানে। যায়দ ইবন সাবিত (রাঃ) অনুমতি দিতেন, মেয়েকে মিলনের আগে তালাক দিলে মাকে বিয়ে করা যায়। মুজাহিদ বলেন, মিলনের শর্ত দুজনের বেলাতেই। ইবন কাসীর ইবনুয যুবায়র (রাঃ)-এর নাম যোগ করেন, আর ইবনুল মুনযিরের সূত্রে একটি ঘটনা আনেন: ইবন আব্বাস (রাঃ) বললেন বিয়ে করো, ইবন উমার (রাঃ) বললেন করো না, আর মুআবিয়া (রাঃ) হারামও বললেন না, অনুমতিও দিলেন না। কুরতুবী বলেন, খিলাসের বর্ণনা দলিল হওয়ার যোগ্য নয়।"
+          },
+          {
+            "en": "At-Tabari chooses the first answer: Allah did not attach the condition to the mothers as He did to the stepdaughters, and the authorities agree on it. Ibn Kathir reports the same from Ibn 'Abbas through 'Ikrima, from Ibn Mas'ud and 'Imran ibn Husayn, and calls it the position of the four imams and the seven jurists. At-Tabari also relays a report raised to the Prophet ﷺ through 'Amr ibn Shu'ayb, saying its chain has something in it; it is only mentioned here.",
+            "bn": "তাবারী প্রথম উত্তরটি বেছে নেন। কারণ আল্লাহ সৎমেয়েদের মায়ের বেলায় যেমন মিলনের শর্ত জুড়েছেন, স্ত্রীর মায়েদের বেলায় তেমন জোড়েননি, আর প্রামাণ্য আলিমদের ঐকমত্যও এর পক্ষে। ইবন কাসীর একই মত আনেন ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে, আর ইবন মাসউদ ও ইমরান ইবন হুসাইন (রাঃ) থেকে, আর একে চারজন ইমাম ও সাতজন ফকীহর মত বলেন। এ প্রশ্নে তাবারী আমর ইবন শুআইবের সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনাও আনেন, এবং বলেন তার সনদে কিছু কথা আছে। এখানে শুধু তার উল্লেখ রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised Under Your Roof",
+          "bn": "আপনার ছাদের নিচে বড় হওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-raba'ibukumu allati fi hujurikum: and your stepdaughters in your care. A rabiba, at-Tabari says, is a wife's daughter, named for being raised by her mother's husband. Most imams, Ibn Kathir reports, forbid her whether or not she grew up in his care: the phrase describes the usual case, as in 24:33. As-Sa'di agrees and sees two benefits: it shows the wisdom of the ban, since she was like a daughter, and that he may be alone with her as with his daughters.",
+            "bn": "ওয়া রাবাইবুকুমুল্লাতী ফী হুজূরিকুম: আর তোমাদের তত্ত্বাবধানে থাকা সৎমেয়েরা। তাবারী বলেন, রাবীবা মানে স্ত্রীর আগের ঘরের মেয়ে, মায়ের স্বামী তাকে লালন করে বলে এই নাম। ইবন কাসীর জানান, অধিকাংশ ইমামের মতে সে তাঁর ঘরে বড় হোক বা না হোক, হারাম। বাক্যাংশটি সাধারণত যা ঘটে তার বর্ণনা, ২৪:৩৩ আয়াতের এক বাক্যাংশের মতো। সা'দীও একমত, আর এতে দুটি উপকার দেখেন: এটি নিষেধের হিকমত দেখায়, কারণ সে ছিল মেয়ের মতো; আর বোঝায়, নিজের মেয়ের মতো তার সঙ্গেও একান্তে থাকা জায়েয।"
+          },
+          {
+            "en": "Others make the phrase a real condition. Ibn Kathir relays that 'Ali let Malik ibn Aws marry his late wife's daughter, since she had lived in at-Ta'if, not in his care; he calls the chain strong and the view very strange, and al-Qurtubi calls it isolated. In al-Bukhari (5101) the Prophet ﷺ said that even were Abu Salama's daughter not his stepdaughter in his care, she would not be lawful for him: Thuwayba had nursed him and Abu Salama.",
+            "bn": "অন্যরা বাক্যাংশটিকে সত্যিকারের শর্ত ধরেন। ইবন কাসীর জানান, আলী (রাঃ) মালিক ইবন আওসকে তার মৃত স্ত্রীর মেয়েকে বিয়ের অনুমতি দিয়েছিলেন, কারণ মেয়েটি থাকত তায়েফে, তার তত্ত্বাবধানে নয়। ইবন কাসীর সনদটিকে মজবুত আর মতটিকে খুবই অদ্ভুত বলেন। কুরতুবী একে বিচ্ছিন্ন মত বলেন। বুখারীতে (৫১০১) আছে, নবী ﷺ বলেছেন, আবু সালামার মেয়ে তাঁর তত্ত্বাবধানে থাকা সৎমেয়ে না হলেও তাঁর জন্য হালাল হতো না, কারণ সুওয়াইবা তাঁকে আর আবু সালামাকে দুধ খাইয়েছিলেন।"
+          },
+          {
+            "en": "Allati dakhaltum bihinna: whom you have gone in to. Ibn 'Abbas, in at-Tabari, says it means intercourse; 'Ata' read it more widely, as the bride being brought to him and uncovered. At-Tabari prefers Ibn 'Abbas, because all agree that being alone with a wife does not forbid her daughter if he divorces her before touching her. If you have not gone in to them, there is no sin on you: al-Qurtubi records consensus that the daughter is then lawful.",
+            "bn": "আল্লাতী দাখালতুম বিহিন্না: যাদের সঙ্গে তোমরা মিলিত হয়েছ। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, এর অর্থ সহবাস। আতা অর্থটা আরও প্রশস্ত করে পড়েছেন: কনেকে স্বামীর কাছে পাঠানো হলো আর তিনি তার আবরণ সরালেন। তাবারী ইবন আব্বাস (রাঃ)-এর মত পছন্দ করেন, কারণ সবাই একমত যে স্পর্শের আগে তালাক দিলে স্ত্রীর সঙ্গে শুধু নির্জনে থাকার কারণে তার মেয়ে হারাম হয় না। আর মিলিত না হয়ে থাকলে তোমাদের কোনো গুনাহ নেই: কুরতুবী ইজমা উল্লেখ করেন যে তখন মেয়েকে বিয়ে করা হালাল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sons' Wives and Two Sisters",
+          "bn": "ছেলের বউ আর দুই বোন"
+        },
+        "p": [
+          {
+            "en": "Wa-hala'ilu abna'ikumu alladhina min aslabikum: the wives of your sons from your own loins. At-Tabari says a son's wife is forbidden to his father by the son's contract alone, without disagreement. From your loins sets aside the adopted son. 'Ata' said, we were told, and Allah knows best, that it came down when the Prophet ﷺ married the wife of Zayd ibn Haritha and the idolaters spoke, along with 33:4 and 33:40, as at-Tabari and Ibn Kathir report; Ibn Kathir adds 33:37.",
+            "bn": "ওয়া হালাইলু আবনাইকুমুল্লাযীনা মিন আসলাবিকুম: আর তোমাদের ঔরসজাত ছেলেদের স্ত্রীরা। তাবারী বলেন, ছেলের আকদ হলেই তার স্ত্রী বাবার জন্য হারাম, এতে কোনো মতভেদ নেই। ‘ঔরসজাত’ কথাটা পালক ছেলেকে বাদ দেয়। আতা বলেছেন, আমাদের কাছে বর্ণনা করা হতো, আর আল্লাহই ভালো জানেন, নবী ﷺ যখন যায়দ ইবন হারিসার স্ত্রীকে বিয়ে করলেন আর মুশরিকরা কথা তুলল, তখন এটি নাযিল হয়, সঙ্গে ৩৩:৪ ও ৩৩:৪০। তাবারী ও ইবন কাসীর এটি এনেছেন, আর ইবন কাসীর ৩৩:৩৭ উল্লেখ করেন।"
+          },
+          {
+            "en": "A son by nursing counts too: at-Tabari says the two are equal, and Ibn Kathir and al-Qurtubi ground it in the hadith that nursing forbids what lineage forbids. Then wa-an tajma'u bayna al-ukhtayn: and that you join two sisters. Ibn Kathir reports consensus on it, and Abu Dawud (2243) records that Fayruz ad-Daylami came to Islam with two sisters as wives, and the Prophet ﷺ told him to divorce whichever he wished.",
+            "bn": "দুধছেলের স্ত্রীও হারাম। তাবারী বলেন, দুই ধরনের ছেলে এতে সমান, আর ইবন কাসীর ও কুরতুবী এর ভিত্তি দেখান সেই হাদীসে, যাতে বলা হয়েছে বংশ যা হারাম করে, দুধপানও তা হারাম করে। তারপর ওয়া আন তাজমাঊ বাইনাল উখতাইন: আর দুই বোনকে একসঙ্গে রাখা। ইবন কাসীর এতে ইজমার কথা জানান। আবু দাউদ (২২৪৩) বর্ণনা করেন, ফাইরূয দাইলামী (রাঃ) ইসলাম গ্রহণের সময় তাঁর স্ত্রী ছিলেন দুই বোন, আর নবী ﷺ তাঁকে বললেন, দুজনের যাকে ইচ্ছা তালাক দাও।"
+          },
+          {
+            "en": "Al-Baghawi and the Muyassar extend the ban to sisters by nursing, and add the Prophet's ﷺ word, recorded by al-Bukhari from Abu Hurayra (5109), that a woman is not to be joined with her paternal or maternal aunt. As-Sa'di states the rule: two women who could not marry each other if either were a man may not be joined, for it breeds the severing of the ties of the womb. On slave sisters, Ibn Kathir notes a hesitation of 'Uthman's.",
+            "bn": "বাগাভী ও মুয়াসসার এই নিষেধ দুধবোনদের পর্যন্ত টেনে নেন, আর নবী ﷺ-এর সেই কথা আনেন, যা বুখারী আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেছেন (৫১০৯): কোনো নারীকে তার ফুফু বা খালার সঙ্গে একই স্বামীর অধীনে রাখা যাবে না। সা'দী এর তলার নিয়মটি বলেন: এমন দুজন নারী, যাদের যে কাউকে পুরুষ ধরলে পরস্পর বিয়ে হারাম হতো, তাদের একসঙ্গে রাখা যাবে না, কারণ এতে রক্তের বন্ধন ছিন্ন হওয়ার পথ খোলে। দাসী দুই বোনের ব্যাপারে ইবন কাসীর উসমান (রাঃ)-এর একটি দ্বিধার কথা উল্লেখ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pardon for What Had Passed",
+          "bn": "যা ঘটে গেছে তার মাফ"
+        },
+        "p": [
+          {
+            "en": "Illa ma qad salaf: except what has already passed. At-Tabari reads it as what is behind you; Ibn Kathir as what was done in your days of ignorance, now pardoned; al-Baghawi as what was done before Islam. Al-Qurtubi allows a further sense: a marriage to two sisters made before Islam was valid, and afterwards the husband chooses between them. He also relays from Muhammad ibn al-Hasan that people before Islam already shunned every woman listed except two.",
+            "bn": "ইল্লা মা কাদ সালাফ: তবে যা আগে ঘটে গেছে। তাবারী পড়েন, যা তোমাদের পেছনে চলে গেছে। ইবন কাসীর পড়েন, জাহিলিয়াতের দিনগুলোতে যা করেছ তা মাফ করা হয়েছে। বাগাভী পড়েন, ইসলামের আগে যা করা হয়েছে। কুরতুবী আরও একটি অর্থের সম্ভাবনা রাখেন: ইসলামের আগে দুই বোনকে বিয়ে করে থাকলে সে বিয়ে বৈধ ছিল, আর পরে স্বামী তাদের মধ্যে বেছে নেবে। তিনি মুহাম্মাদ ইবনুল হাসান থেকে আরও জানান, ইসলামের আগেও মানুষ এই তালিকার সবাইকে এড়িয়ে চলত, শুধু দুজন ছাড়া।"
+          },
+          {
+            "en": "Those two were the father's wife and two sisters together, which is why only 4:22 and this verse carry the phrase; Ibn Kathir relays the same from Ibn 'Abbas. Al-Baghawi relays a line from 'Ata' and as-Suddi linking it to the household of Ya'qub (AS), only noted here. The verse closes: Allah is ever Forgiving, Merciful. At-Tabari: forgiving those who turn to Him, even one who had joined two sisters before the ban and then kept away, and merciful in not loading them beyond their strength.",
+            "bn": "সেই দুজন হলো বাবার স্ত্রী, আর একসঙ্গে দুই বোন। এ কারণেই শুধু ৪:২২ আর এই আয়াতে বাক্যাংশটি এসেছে। ইবন কাসীর একই কথা ইবন আব্বাস (রাঃ) থেকে আনেন। বাগাভী আতা ও সুদ্দী থেকে একটি কথাও আনেন, যা বাক্যাংশটিকে ইয়াকুব (আঃ)-এর পরিবারের সঙ্গে যুক্ত করে, এখানে শুধু তার উল্লেখ রইল। আয়াত শেষ হয়: নিশ্চয়ই আল্লাহ পরম ক্ষমাশীল, পরম দয়ালু। তাবারীর ব্যাখ্যা: যারা তাঁর দিকে ফেরে তিনি তাদের মাফ করেন, নিষেধের আগে দুই বোনকে একসঙ্গে রেখে পরে বিরত হওয়া লোকটিকেও। আর তিনি দয়ালু, সাধ্যের বাইরে বোঝা চাপান না।"
+          },
+          {
+            "en": "A word on holding this. The verse names categories, and the commentators carry the law and its disputes under their holders' names. This page settles none of them; a real case of nursing or marriage belongs with a qualified scholar. Nor does the verse license contempt: it states what Allah closed and what He pardoned, and gives no one a warrant to shame a living family, a convert's past, or any people with other old customs. Then 4:27: Allah wants to turn to you.",
+            "bn": "এসব কীভাবে ধরে রাখবেন, সে বিষয়ে একটি কথা। আয়াত শ্রেণিগুলোর নাম দেয়, আর তাফসীরকারেরা বহন করেন ফিকহ ও তার মতভেদ, প্রতিটি মত যিনি রেখেছেন তাঁর নামে। এই লেখা কোনো মতভেদের মীমাংসা করে না। দুধপান বা বিয়ের বাস্তব কোনো প্রশ্ন যোগ্য আলিমের কাছে নিতে হবে। আয়াতটি কাউকে তুচ্ছ করার অনুমতিও দেয় না। আল্লাহ কী বন্ধ করেছেন আর কী মাফ করেছেন, আয়াত শুধু তা-ই বলে। জীবিত কোনো পরিবার, নওমুসলিমের অতীত, বা ভিন্ন পুরোনো রীতির কোনো জাতিকে লজ্জা দেওয়ার অধিকার এটি কাউকে দেয় না। এরপর ৪:২৭: আল্লাহ তোমাদের তওবা কবুল করতে চান।"
+          }
+        ]
+      }
+    ]
+  },
   "4:25": {
     "sections": [
       {
