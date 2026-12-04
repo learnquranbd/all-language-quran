@@ -40267,6 +40267,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your stay in the womb ran to a term Allah knew and fixed; trust His timing in every wait, and prepare for the end of this stay too.",
     "lessonBn": "গর্ভে আপনার থাকা চলেছিল আল্লাহর জানা ও নির্ধারিত এক মেয়াদ পর্যন্ত। প্রতিটি অপেক্ষায় তাঁর ঠিক করা সময়ের উপর ভরসা রাখুন, আর এই জীবনের শেষের জন্যও প্রস্তুত হোন।"
+  },
+  "78:28": {
+    "reflectionEn": "Three Arabic words close the charge against the transgressors: and they denied Our signs, a denying. The last word does more than repeat the verb. It is heavier than the plain noun, and the commentators hear in it a denial that was open, complete and stubborn. The proofs came to these people, and they met them with resistance. The verse speaks of them, not of anyone I might be tempted to judge. But it leaves a question for me. When a clear reminder reaches me, from a verse, a friend or my own conscience, do I weigh it, or push it back by reflex? Denial rarely begins as a doctrine. It begins as a habit of not listening.",
+    "reflectionBn": "সীমালঙ্ঘনকারীদের বিরুদ্ধে অভিযোগ শেষ হয় তিনটি আরবি শব্দে: তারা আমার নিদর্শনগুলোকে অস্বীকার করেছিল, পুরোপুরি অস্বীকার। শেষ শব্দটা শুধু ক্রিয়ার পুনরাবৃত্তি নয়। সাধারণ শব্দের চেয়ে এর ওজন বেশি, আর তাফসীরকারেরা এতে শোনেন খোলাখুলি, পুরোদস্তুর, জেদি অস্বীকার। প্রমাণ তাদের কাছে এসেছিল, আর তারা গোঁ ধরে তা ঠেকিয়েছিল। আয়াতটি তাদের কথাই বলে, আমি যাদের বিচার করতে বসতে পারি তেমন কারও কথা নয়। তবু আমার নিজের জন্য একটা প্রশ্ন রেখে যায়। কোনো স্পষ্ট উপদেশ যখন আমার কাছে আসে, কোনো আয়াত থেকে, কোনো বন্ধুর মুখে কিংবা নিজের বিবেক থেকে, আমি কি তা ওজন করে দেখি, নাকি অভ্যাসবশে ঠেলে সরিয়ে দিই? অস্বীকার সাধারণত কোনো মতবাদ হয়ে শুরু হয় না। শুরু হয় না-শোনার অভ্যাস হয়ে।",
+    "pointsEn": [
+      "When a clear reminder reached me this week, did I weigh it, or push it away before it had finished speaking?",
+      "Is there a truth I already know to be sound that I keep resisting because accepting it would cost me something?",
+      "Do I read verses about deniers as news about other people, or as a mirror held up to my own heart?",
+      "When someone corrects me with evidence, is my first move to check it, or to find a reason to call it false?",
+      "Which one sign of Allah, in the Qur'an or in my own life, could I give my full attention to today?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোনো স্পষ্ট উপদেশ যখন আমার কাছে এসেছিল, আমি কি তা ওজন করে দেখেছি, নাকি কথা শেষ হওয়ার আগেই ঠেলে সরিয়ে দিয়েছি?",
+      "এমন কোনো সত্য কি আছে, যা ঠিক বলে আমি জানি, অথচ মেনে নিলে কিছু ছাড়তে হবে বলে বারবার ঠেকিয়ে রাখছি?",
+      "অস্বীকারকারীদের নিয়ে আয়াত পড়লে কি ভাবি এ অন্যদের খবর, নাকি একে নিজের অন্তরের সামনে ধরা আয়না হিসেবে দেখি?",
+      "কেউ প্রমাণ দিয়ে আমার ভুল ধরিয়ে দিলে আমার প্রথম কাজ কী হয়: যাচাই করা, নাকি একে মিথ্যা বলার একটা অজুহাত খোঁজা?",
+      "কুরআনে কিংবা আমার নিজের জীবনে আল্লাহর কোন একটি নিদর্শনের দিকে আজ পুরো মনোযোগ দিতে পারি?"
+    ],
+    "lessonEn": "Denial starts as a habit of pushing back. When a clear sign or sound reminder reaches you, stop and weigh it before reflex dismisses it.",
+    "lessonBn": "অস্বীকারের শুরু হয় ঠেলে সরিয়ে দেওয়ার অভ্যাস থেকে। কোনো স্পষ্ট নিদর্শন বা সঠিক উপদেশ আপনার কাছে এলে, অভ্যাসবশে ফিরিয়ে দেওয়ার আগে থামুন, ওজন করে দেখুন।"
   }
 };
 

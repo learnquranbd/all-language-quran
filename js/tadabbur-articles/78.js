@@ -1331,6 +1331,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "78:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Second Half of a Reason",
+          "bn": "কারণের দ্বিতীয় অর্ধেক"
+        },
+        "p": [
+          {
+            "en": "Wa kadhdhabu bi-ayatina kidhdhaba: and they denied Our signs with a thorough denying. The verse is three Arabic words: a verb, its object, and a noun built from the same root as the verb. It follows the description of the Fire prepared for the transgressors in 78:21 to 78:26, and comes straight after 78:27, which says they were not expecting a reckoning. Together the two verses give the cause of what was described before them. The article on 78:25 has already traced that link, so it is only noted here.",
+            "bn": "ওয়া কাযযাবু বিআয়াতিনা কিযযাবা: আর তারা আমার নিদর্শনগুলোকে অস্বীকার করেছিল, পুরোপুরি অস্বীকার। আয়াতটি মাত্র তিনটি আরবি শব্দ: একটি ক্রিয়া, তার কর্ম, আর একই ধাতু থেকে গড়া একটি শব্দ। ৭৮:২১ থেকে ৭৮:২৬ আয়াতে সীমালঙ্ঘনকারীদের জন্য প্রস্তুত জাহান্নামের বর্ণনা এসেছে। তার ঠিক পরে ৭৮:২৭ বলেছে, তারা কোনো হিসাবের আশা করত না। এ দুই আয়াত মিলে আগের বর্ণনার কারণ জানায়। ৭৮:২৫ আয়াতের প্রবন্ধে এই যোগসূত্র আগেই দেখানো হয়েছে, তাই এখানে শুধু মনে করিয়ে দেওয়া হলো।"
+          },
+          {
+            "en": "The Muyassar reads 78:27 to 78:30 as a single passage. They did not fear the Day of Reckoning, it says, so they did not work for it; they denied what the messengers brought them, a denying; and everything was known and written in the Preserved Tablet. The verse at hand is therefore the second of two charges. The first concerns what the deniers expected, the second what they did with what reached them. The sections below look at both parts of the verse: the signs, and the unusual word for denying.",
+            "bn": "মুয়াসসার ৭৮:২৭ থেকে ৭৮:৩০ পর্যন্ত এক সঙ্গে পড়ে। তার ভাষ্যে, তারা হিসাবের দিনকে ভয় করত না, তাই সেদিনের জন্য আমলও করেনি। রাসূলগণ যা নিয়ে এসেছিলেন, তা তারা অস্বীকার করেছিল। আর সবকিছু জানা আছে, লাওহে মাহফুজে লেখা আছে। তাহলে এ আয়াত দুই অভিযোগের দ্বিতীয়টি। প্রথমটি তাদের প্রত্যাশা নিয়ে। দ্বিতীয়টি, তাদের কাছে যা পৌঁছেছিল তার সঙ্গে তারা কী করেছিল। সামনের অংশগুলো আয়াতের দুই দিক দেখবে: নিদর্শন, আর অস্বীকারের জন্য বেছে নেওয়া ব্যতিক্রমী শব্দটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proofs, or What Messengers Brought",
+          "bn": "প্রমাণ, নাকি রাসূলদের আনা বার্তা"
+        },
+        "p": [
+          {
+            "en": "Bi-ayatina, Our signs: the commentators fill the word in along two lines. At-Tabari glosses it as hujajina wa adillatina, Our proofs and Our evidences, and Ibn Kathir uses the same pair, Allah's proofs and evidences to His creation. On this line the signs are arguments, things that show the truth to anyone who looks at them. Al-Qurtubi, al-Baghawi and the Muyassar take the other line. For them the signs are what came through the prophets: bi-ma ja'at bihi al-anbiya' in al-Qurtubi and al-Baghawi, and what the messengers brought in the Muyassar.",
+            "bn": "বিআয়াতিনা, আমার নিদর্শনগুলো: তাফসীরকারেরা শব্দটির অর্থ দুই দিক থেকে খোলেন। তাবারী এর ব্যাখ্যা করেন হুজাজিনা ওয়া আদিল্লাতিনা, আমার প্রমাণ ও দলিল। ইবন কাসীরও একই জোড়া নেন: সৃষ্টির সামনে আল্লাহর প্রমাণ ও দলিল। এ ব্যাখ্যায় নিদর্শন মানে যুক্তি, যে তাকায় তাকেই যা সত্য দেখিয়ে দেয়। কুরতুবী, বাগাভী ও মুয়াসসার অন্য দিকে যান। তাঁদের কাছে নিদর্শন হলো নবীদের মাধ্যমে যা এসেছে। কুরতুবী ও বাগাভীর ভাষায় বিমা জাআত বিহিল আম্বিয়া, নবীগণ যা নিয়ে এসেছেন। মুয়াসসারের ভাষায়, রাসূলগণ যা এনেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi adds a second view, introduced with it is said: the books that We sent down. Ibn Kathir's wording sits between the two lines, since the proofs he names are those Allah revealed to His messengers. As-Sa'di does not define the word on its own; he says only that the bayyinat, the clear proofs, came to them. None of these commentators argues against another here. The texts read for this verse set the meanings side by side, and this article leaves them in that order without ranking them.",
+            "bn": "কুরতুবী 'বলা হয়' কথাটি দিয়ে আরেকটি মত আনেন: আমি যেসব কিতাব নাযিল করেছি। ইবন কাসীরের ভাষ্য দুই দিকের মাঝামাঝি। কারণ যে প্রমাণের কথা তিনি বলেন, তা আল্লাহ নাযিল করেছেন তাঁর রাসূলদের উপর। সা'দী শব্দটির আলাদা সংজ্ঞা দেন না। তিনি শুধু বলেন, বাইয়িনাত, অর্থাৎ সুস্পষ্ট প্রমাণ তাদের কাছে এসেছিল। এখানে কোনো তাফসীরকার অন্যের মত খণ্ডন করেন না। এ আয়াতের জন্য পড়া তাফসীরগুলো অর্থগুলো পাশাপাশি রাখে, আর এ প্রবন্ধও কোনোটিকে আগে-পরে না সাজিয়ে সেভাবেই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Resisted, Not Merely Doubted",
+          "bn": "সন্দেহ নয়, জেদি প্রতিরোধ"
+        },
+        "p": [
+          {
+            "en": "The commentators also say how the denying was done, and here they add to each other rather than differ. Ibn Kathir says the deniers met Allah's proofs with takdhib and mu'anada, rejection and obstinacy. As-Sa'di calls it a denial that was wadih and sarih, clear and open, and explains it in a short clause: the clear proofs came to them, and they resisted them. Al-Qurtubi glosses the verse as takdhiban kabiran, a great denying. At-Tabari's paraphrase is the plainest: these disbelievers denied Our proofs and evidences, a denying.",
+            "bn": "অস্বীকারটা কেমন ছিল, তাফসীরকারেরা সেটাও বলেন। এখানে তাঁরা একে অন্যের কথায় যোগ করেন, বিরোধ করেন না। ইবন কাসীর বলেন, তারা আল্লাহর প্রমাণের মোকাবিলা করত তাকযীব ও মুআনাদা দিয়ে, অর্থাৎ অস্বীকার আর জেদ দিয়ে। সা'দী একে বলেন ওয়াদিহ ও সারীহ অস্বীকার, স্পষ্ট ও খোলাখুলি। ব্যাখ্যা দেন ছোট্ট এক বাক্যে: সুস্পষ্ট প্রমাণ তাদের কাছে এসেছিল, আর তারা জেদ ধরে তা ঠেকিয়েছিল। কুরতুবী আয়াতের অর্থ করেন তাকযীবান কাবীরা, বড় অস্বীকার। তাবারীর ভাষ্য সবচেয়ে সরল: এই কাফিররা আমার প্রমাণ ও দলিল অস্বীকার করেছিল।"
+          },
+          {
+            "en": "Put together, the sources describe something more than doubt. Doubt hesitates in front of a proof; obstinacy turns to face it and pushes back. As-Sa'di's clause makes the order explicit: first the proofs arrived, then the resistance. Nothing in these glosses says the deniers lacked evidence. The fault the verse names lies in the response, and the heavy noun at its end is where the commentators hear that the response was complete. The next two sections look at that noun closely, as the grammarians did.",
+            "bn": "সব মিলিয়ে উৎসগুলো সন্দেহের চেয়ে বেশি কিছুর ছবি আঁকে। সন্দেহ প্রমাণের সামনে থমকে দাঁড়ায়। জেদ প্রমাণের মুখোমুখি হয়ে উল্টো ধাক্কা দেয়। সা'দীর বাক্যে ক্রমটা পরিষ্কার: আগে প্রমাণ এসেছে, তারপর প্রতিরোধ। এসব ব্যাখ্যার কোথাও বলা নেই যে তাদের কাছে প্রমাণের অভাব ছিল। আয়াত যে দোষের কথা বলে, তা তাদের সাড়া দেওয়ার ধরনে। আর শেষের ভারী শব্দটি থেকেই তাফসীরকারেরা বোঝেন, সেই সাড়া ছিল পুরোদস্তুর। পরের দুই অংশ ব্যাকরণবিদদের মতো করে ওই শব্দটিকে কাছ থেকে দেখবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Noun Off the Usual Pattern",
+          "bn": "চেনা ছাঁচের বাইরের শব্দ"
+        },
+        "p": [
+          {
+            "en": "The usual verbal noun of kadhdhaba, to call something a lie, is takdhib, and most of the commentators use that word to paraphrase the verse. The Qur'an instead has kidhdhab: an i after the first letter, a doubled dhal, then a long a. At-Tabari notes the choice directly: the verse says kidhdhaban and not takdhiban, giving the verb a verbal noun of its own. Ibn Kathir puts it in a few words: kidhdhab means takdhib, and it is a masdar min ghayr al-fi'l, a verbal noun that does not follow its verb's ordinary pattern.",
+            "bn": "কাযযাবা, অর্থাৎ কোনো কিছুকে মিথ্যা বলা, এই ক্রিয়ার সাধারণ মাসদার হলো তাকযীব। বেশির ভাগ তাফসীরকার আয়াতের ব্যাখ্যায় এই শব্দটিই ব্যবহার করেন। অথচ কুরআনে এসেছে কিযযাব: প্রথম অক্ষরে যের, যাল দ্বিত্ব, তারপর দীর্ঘ আ। তাবারী বিষয়টি সরাসরি উল্লেখ করেন: আয়াতে কিযযাবান বলা হয়েছে, তাকযীবান নয়, আর এভাবে ক্রিয়াটিকে তার নিজস্ব মাসদার দেওয়া হয়েছে। ইবন কাসীর অল্প কথায় বলেন: কিযযাব মানে তাকযীব, আর এটি মাসদার মিন গাইরিল ফি'ল, অর্থাৎ এমন মাসদার যা ক্রিয়ার চেনা ছাঁচ মেনে গড়া নয়।"
+          },
+          {
+            "en": "At-Tabari then reports how a Basran grammarian explained the form. The verb kadhdhaba has four letters, the doubled dhal counted as two. This grammarian said it was treated like verbs of the pattern af'altu, whose verbal noun is if'al, and so its noun was built to match that pattern's number of letters. By the same measure, he said, one says qatala qitalan, he fought a fighting. He added that this is found in the speech of the Arabs.",
+            "bn": "এরপর তাবারী জানান, বসরার এক ব্যাকরণবিদ শব্দটির গড়ন কীভাবে ব্যাখ্যা করেছেন। কাযযাবা ক্রিয়ায় চারটি অক্ষর, দ্বিত্ব যালকে দুই ধরে। ওই ব্যাকরণবিদের মতে একে আফআলতু ছাঁচের ক্রিয়ার মতো ধরা হয়েছে, যার মাসদার হয় ইফআল। তাই এর মাসদারও গড়া হয়েছে সেই ছাঁচের অক্ষরসংখ্যা মিলিয়ে। একই হিসাবে, তিনি বলেন, বলা হয় কাতালা কিতালান, সে লড়াই করল। তিনি যোগ করেন, আরবদের কথায় এমন ব্যবহার আছে।"
+          },
+          {
+            "en": "Al-Qurtubi quotes the dictionary al-Sihah, which lists the doubled verb's several verbal nouns. One is taf'il, as in taklim, speaking. One is fi''al, as in this verse's kidhdhab. One is taf'ila, as in tawsiya, enjoining. And one is mufa''al, as in 34:19, wa mazzaqnahum kulla mumazzaq, and We dispersed them in total dispersion. On this account kidhdhab is not a stray form but one of four recognised shapes for the same kind of verb, and the verse has used this one.",
+            "bn": "কুরতুবী অভিধান আস-সিহাহ থেকে উদ্ধৃতি দেন, যেখানে দ্বিত্বযুক্ত ক্রিয়ার কয়েকটি মাসদারের তালিকা আছে। একটি তাফঈল, যেমন তাকলীম, কথা বলা। একটি ফিঈআল, যেমন এ আয়াতের কিযযাব। একটি তাফইলা, যেমন তাওসিয়া, উপদেশ দেওয়া। আরেকটি মুফাআল, যেমন ৩৪:১৯ আয়াতে ওয়া মাযযাকনাহুম কুল্লা মুমাযযাক, আর আমি তাদের পুরোপুরি ছিন্নভিন্ন করে দিলাম। এ হিসাবে কিযযাব কোনো বিচ্ছিন্ন রূপ নয়। একই ধরনের ক্রিয়ার চারটি স্বীকৃত রূপের একটি, আর আয়াত এই রূপটিই বেছে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard From the People of Yemen",
+          "bn": "ইয়ামানবাসীর মুখের ভাষা"
+        },
+        "p": [
+          {
+            "en": "A Kufan grammarian, also reported by at-Tabari, gave a different explanation: this is lugha yamaniyya fasiha, an eloquent usage of the people of Yemen. They say kadhdhabtu bihi kidhdhaban, I called it a lie, and kharraqtu al-qamisa khirraqan, I tore the shirt to shreds. In their dialect, he said, every verb of the pattern fa''altu takes a verbal noun of the pattern fi''al, with the doubled letter kept. On this view the form is not borrowed from another pattern. It is simply how one group of Arabs speaks.",
+            "bn": "তাবারী কুফার এক ব্যাকরণবিদের ভিন্ন ব্যাখ্যাও আনেন: এ হলো লুগা ইয়ামানিয়্যা ফাসীহা, ইয়ামানবাসীদের এক বিশুদ্ধ বাকরীতি। তারা বলে কাযযাবতু বিহী কিযযাবান, আমি একে মিথ্যা বললাম। আরও বলে খাররাকতুল কামীসা খিররাকান, আমি জামাটা ছিঁড়ে টুকরো টুকরো করলাম। তাঁর মতে, তাদের ভাষায় মাঝের অক্ষর দ্বিত্ব এমন প্রতিটি ক্রিয়ার মাসদার হয় ফিঈআল ছাঁচে, দ্বিত্ব রেখেই। এ ব্যাখ্যায় রূপটি অন্য ছাঁচ থেকে ধার করা নয়। আরবদের একটি গোষ্ঠী এভাবেই কথা বলে।"
+          },
+          {
+            "en": "He gave two pieces of evidence. A Bedouin once came to him at al-Marwah asking for a ruling, and said: al-hilliq ahabbu ilayka am al-qissar? Which is dearer to you, shaving the head or shortening the hair? Both nouns are in the fi''al pattern. He also cites a line recited to him by a man of Banu Kilab: long have you held me back from my companions, and from needs whose qiddha', whose settling, would be my cure. The last noun again keeps the doubled letter.",
+            "bn": "প্রমাণ হিসেবে তিনি দুটি জিনিস আনেন। একবার মারওয়ায় এক বেদুইন তাঁর কাছে ফতোয়া জানতে এসে বলেছিল: আল-হিল্লাক আহাব্বু ইলাইকা আমিল কিসসার? আপনার কাছে কোনটা প্রিয়, মাথা মুণ্ডানো, নাকি চুল ছাঁটা? দুটি শব্দই ফিঈআল ছাঁচে গড়া। তিনি বনু কিলাবের এক ব্যক্তির শোনানো একটি পঙক্তিও আনেন: তুমি অনেক দিন আমাকে আটকে রেখেছ আমার সঙ্গীদের থেকে, আর এমন সব প্রয়োজন থেকে, যেগুলোর কিদ্দা, অর্থাৎ মিটিয়ে ফেলা, আমার আরোগ্য। শেষ শব্দটিতেও দ্বিত্ব অক্ষর অটুট।"
+          },
+          {
+            "en": "At-Tabari does not name this Kufan grammarian. Al-Qurtubi and al-Baghawi both attribute the remark about the Yemeni usage to al-Farra', and al-Baghawi repeats the story of the Bedouin at al-Marwah in his words. Ibn Kathir tells the same story from the outside: a Bedouin was heard asking al-Farra' for a ruling at al-Marwah, and he quotes the same line of verse without saying who recited it. The two grammatical accounts give different reasons for the form, but both treat the doubled noun as sound Arabic.",
+            "bn": "তাবারী কুফার এই ব্যাকরণবিদের নাম বলেন না। কুরতুবী ও বাগাভী দুজনেই ইয়ামানি বাকরীতির কথাটি ফাররার বলে উল্লেখ করেন, আর বাগাভী মারওয়ার বেদুইনের ঘটনাও তাঁর মুখেই শোনান। ইবন কাসীর একই ঘটনা বলেন বাইরের দিক থেকে: মারওয়ায় এক বেদুইনকে ফাররার কাছে ফতোয়া চাইতে শোনা গিয়েছিল। একই পঙক্তিটিও তিনি আনেন, তবে কে শুনিয়েছিল তা বলেন না। দুই ব্যাকরণগত ব্যাখ্যা শব্দটির গড়নের কারণ আলাদাভাবে দেয়, কিন্তু দুটিতেই দ্বিত্বযুক্ত শব্দটি খাঁটি আরবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lighter and Plural Forms Reported",
+          "bn": "হালকা ও বহুবচন রূপের বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "On how the word is recited, at-Tabari is brief: the readers agree on doubling the dhal of kidhdhab in this place. He adds that al-Kisa'i, who read the same word lightly at 78:35, doubled it here, because the verb kadhdhabu ties the noun to itself; the article on 78:35 tells that story, so it is not repeated. Al-Qurtubi likewise calls the doubled form qira'at al-'amma, the reading of the generality. He then records two other forms reported from Companions, with the grammarians' accounts of them.",
+            "bn": "শব্দটি কীভাবে পড়া হয়, সে বিষয়ে তাবারী সংক্ষেপে বলেন: এ জায়গায় কিযযাব শব্দের যাল দ্বিত্ব করে পড়ায় কারীগণ একমত। তিনি যোগ করেন, কিসাঈ ৭৮:৩৫ আয়াতে একই শব্দ হালকা করে পড়লেও এখানে দ্বিত্ব করেছেন, কারণ কাযযাবু ক্রিয়াটি শব্দটিকে নিজের সঙ্গে বেঁধে দেয়। সে আলোচনা ৭৮:৩৫ আয়াতের প্রবন্ধে আছে, তাই এখানে আর বলা হলো না। কুরতুবীও দ্বিত্বযুক্ত রূপকে বলেন কিরাআতুল আম্মা, সাধারণের পাঠ। তারপর তিনি সাহাবিদের থেকে বর্ণিত আরও দুটি রূপ লিপিবদ্ধ করেন, সঙ্গে ব্যাকরণবিদদের ব্যাখ্যাও।"
+          },
+          {
+            "en": "'Ali (RA), al-Qurtubi reports, read kidhaban, with a single dhal, and this too is a verbal noun. Abu 'Ali held that the light and the doubled forms are both verbal nouns of mukadhaba, two sides calling each other liars, and cited a line of the poet al-A'sha that uses the light form. Abu al-Fath said both forms come from both verbs, kadhaba, to lie, and kadhdhaba, to call a liar.",
+            "bn": "কুরতুবী জানান, আলী (রাঃ) পড়েছেন কিযাবান, এক যাল দিয়ে, আর এটিও মাসদার। আবু আলীর মতে হালকা ও দ্বিত্বযুক্ত দুটি রূপই মুকাযাবার মাসদার, অর্থাৎ দুই পক্ষ যখন পরস্পরকে মিথ্যাবাদী বলে। প্রমাণে তিনি কবি আ'শার একটি পঙক্তি আনেন, যেখানে হালকা রূপটি আছে। আবুল ফাতহ বলেন, দুটি রূপই দুই ক্রিয়া থেকে আসতে পারে: কাযাবা, মিথ্যা বলা, আর কাযযাবা, মিথ্যাবাদী বলা।"
+          },
+          {
+            "en": "Az-Zamakhshari, in al-Qurtubi's account, takes the light form as the noun of kadhaba, to lie, and compares 71:17, anbatakum min al-ardi nabata. The sense, as al-Qurtubi spells it out, would be: they denied Our signs, and so they lied a lying. Or the noun depends on kadhdhabu itself, because that verb already contains lying: everyone who belies the truth is a liar. Each side held the other to be lying, the account adds, so between them there was mukadhaba, a trading of the charge.",
+            "bn": "কুরতুবীর বর্ণনায় যামাখশারী হালকা রূপকে ধরেন কাযাবা, অর্থাৎ মিথ্যা বলা, ক্রিয়ার মাসদার। তুলনা দেন ৭১:১৭ আয়াতের সঙ্গে: আনবাতাকুম মিনাল আরদি নাবাতা। কুরতুবী অর্থটা খুলে বলেন এভাবে: তারা আমার নিদর্শন অস্বীকার করল, ফলে মিথ্যাই বলল। অথবা শব্দটি কাযযাবু ক্রিয়ার অধীনেই, কারণ এ ক্রিয়ার ভেতরেই মিথ্যার অর্থ আছে: সত্যকে যে অস্বীকার করে, সে নিজেই মিথ্যাবাদী। বর্ণনায় আরও আছে, দুই পক্ষ পরস্পরকে মিথ্যাবাদী ভাবত, তাই তাদের মধ্যে ছিল মুকাযাবা, অভিযোগের পাল্টাপাল্টি।"
+          },
+          {
+            "en": "Ibn 'Umar (RA), al-Qurtubi continues, read kuddhaban, with a u and a doubled dhal. Abu Hatim explained it as the plural of kadhib, a liar, and az-Zamakhshari read it as describing the deniers' state: they denied Our signs, being liars. A last suggestion in al-Qurtubi takes kidhdhab as the intensive word for a great liar, as people say hassan or bakhkhal, and makes it describe the denying itself: a denying that lied to the extreme. What is recited, as at-Tabari states, is the doubled kidhdhab.",
+            "bn": "কুরতুবী আরও জানান, ইবন উমর (রাঃ) পড়েছেন কুযযাবান, প্রথম অক্ষরে পেশ আর যাল দ্বিত্ব। আবু হাতিম একে বলেন কাযিব, অর্থাৎ মিথ্যাবাদী, শব্দের বহুবচন। যামাখশারী একে ধরেন অস্বীকারকারীদের অবস্থার বর্ণনা: তারা মিথ্যাবাদী হয়ে আমার নিদর্শন অস্বীকার করল। কুরতুবীর শেষ প্রস্তাবে কিযযাব হলো বড় মিথ্যুকের জন্য অতিশয়বাচক শব্দ, যেমন বলা হয় হাসসান বা বাখখাল। তখন শব্দটি অস্বীকারেরই বিশেষণ: এমন অস্বীকার, যা মিথ্যায় সীমা ছাড়িয়ে গেছে। তবে তাবারী যেমন বলেন, পড়া হয় দ্বিত্বযুক্ত কিযযাবই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Charge Names",
+          "bn": "অভিযোগ কাদের দিকে"
+        },
+        "p": [
+          {
+            "en": "The verse names its subjects only with a pronoun. They are the taghin, the transgressors, of 78:22, whose dwelling, drink and recompense fill 78:21 to 78:26, and the same people who in 78:27 expected no reckoning. At-Tabari calls them simply these disbelievers. The verse describes what the text describes: a group that met proofs with denial and obstinacy and is told its outcome. It names no living person or community, and it licenses no verdict against anyone today, whatever their beliefs.",
+            "bn": "আয়াতটি যাদের কথা বলে, তাদের চেনায় শুধু সর্বনাম দিয়ে। তারা ৭৮:২২ আয়াতের তাগীন, সীমালঙ্ঘনকারী, যাদের ঠিকানা, পানীয় আর প্রতিফলের কথা ৭৮:২১ থেকে ৭৮:২৬ জুড়ে। তারাই ৭৮:২৭ আয়াতে কোনো হিসাবের আশা করত না। তাবারী তাদের বলেন শুধু 'এই কাফিররা'। আয়াত যা বর্ণনা করে, কেবল তা-ই বর্ণনা করে: একটি দল, যারা প্রমাণের জবাব দিয়েছিল অস্বীকার আর জেদ দিয়ে, আর যাদের পরিণতি জানিয়ে দেওয়া হলো। কোনো জীবিত মানুষ বা সম্প্রদায়ের নাম এতে নেই। আজ কারও বিরুদ্ধে রায় দেওয়ার অনুমতিও আয়াতটি দেয় না, সে যে বিশ্বাসেরই হোক।"
+          },
+          {
+            "en": "None of the tafsir texts read for this verse attaches a hadith to it, and none reports an occasion of revelation, so the verse is read from its place in the surah. What comes next is left to its own pages: 78:29 says that everything has been recorded in writing, and 78:30 gives the command to taste. The same root returns at 78:35, in the description of the garden, as something no one there will hear.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। নাযিলের কোনো উপলক্ষের বর্ণনাও সেখানে নেই, তাই আয়াতটি পড়তে হয় সূরায় তার নিজের জায়গা থেকে। পরের আয়াতগুলো নিজ নিজ পাতার জন্য রইল: ৭৮:২৯ বলে, সবকিছু লিখে রাখা হয়েছে, আর ৭৮:৩০ শোনায় স্বাদ নেওয়ার আদেশ। একই ধাতু আবার ফেরে ৭৮:৩৫ আয়াতে, জান্নাতের বর্ণনায়, এমন কিছু হিসেবে যা সেখানে কেউ শুনবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighing Before Answering",
+          "bn": "জবাবের আগে ওজন করা"
+        },
+        "p": [
+          {
+            "en": "The verse is a verdict on others, yet a reader can still take a warning from its shape. As-Sa'di's order, proofs first and resistance after, can happen in small ways to anyone: a sound reminder arrives, and the answer is ready before the reminder has been weighed. The remark that al-Qurtubi relays from az-Zamakhshari, that everyone who belies the truth is a liar, turns the charge inward. To push away what one knows is true is to say something false about it, even in silence.",
+            "bn": "আয়াতটি অন্যদের সম্পর্কে রায়, তবু এর গড়ন থেকে পাঠক নিজের জন্য সতর্কবার্তা নিতে পারেন। সা'দীর ক্রম, আগে প্রমাণ আর পরে প্রতিরোধ, ছোট আকারে যে কারও জীবনে ঘটতে পারে। একটা সঠিক উপদেশ আসে, আর তা ওজন করার আগেই জবাব তৈরি হয়ে যায়। কুরতুবীর উদ্ধৃত যামাখশারীর কথাটি, সত্যকে যে অস্বীকার করে সে মিথ্যাবাদী, অভিযোগটিকে নিজের দিকে ঘুরিয়ে দেয়। যা সত্য বলে জানি, তা ঠেলে সরানো মানে তার সম্পর্কে মিথ্যা বলা, মুখে কিছু না বললেও।"
+          },
+          {
+            "en": "The opposite habit is simple to name. When a verse, a teacher or a friend brings a clear proof, stop before answering and look at it. Ask whether any objection comes from the evidence or from what accepting it would cost. The Qur'an calls its verses ayat, and the commentators saw in that word proofs, messages and books. Giving them attention is the reverse of kidhdhab, and it can begin with the next verse read. The end of other people stays with Allah.",
+            "bn": "উল্টো অভ্যাসটির নাম দেওয়া সহজ। কোনো আয়াত, শিক্ষক বা বন্ধু যখন স্পষ্ট প্রমাণ নিয়ে আসে, জবাব দেওয়ার আগে থামুন, ভালো করে দেখুন। নিজেকে জিজ্ঞেস করুন, আপত্তিটা আসছে প্রমাণ থেকে, নাকি মেনে নিলে যা ছাড়তে হবে তার ভয় থেকে। কুরআন নিজের বাক্যগুলোকে বলে আয়াত, আর তাফসীরকারেরা এ শব্দে দেখেছেন প্রমাণ, রাসূলদের বার্তা আর কিতাব। মন দিয়ে সেগুলোর সামনে দাঁড়ানোই কিযযাবের উল্টো। শুরুটা হতে পারে পরের আয়াতটি পড়ার সময়ই। অন্যদের পরিণতির ভার আল্লাহর হাতেই থাকুক।"
+          }
+        ]
+      }
+    ]
+  },
   "78:32": {
     "sections": [
       {
