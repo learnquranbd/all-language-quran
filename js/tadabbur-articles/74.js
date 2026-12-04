@@ -2043,6 +2043,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "74:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words After Every Soul",
+          "bn": "প্রত্যেক প্রাণের পরে তিন শব্দ"
+        },
+        "p": [
+          {
+            "en": "Illa ashab al-yamin: except the companions of the right. Three Arabic words, and they are the only exception the passage allows. 74:38 had said that every soul, for what it has earned, is held in pledge, and nothing in that sentence leaves anyone out. This verse lifts one company clear, and 74:40 says where they are: in gardens, asking one another. Ibn Kathir reads the verses as one movement: they are in gardens, asking the criminals, while they are in the lofty rooms and the others in the lowest depths.",
+            "bn": "ইল্লা আসহাবাল ইয়ামীন: ডান দিকের লোকেরা ছাড়া। আরবিতে মাত্র তিনটি শব্দ, আর পুরো অংশে এটিই একমাত্র ব্যতিক্রম। ৭৪:৩৮ বলেছিল, প্রত্যেক প্রাণ নিজের কামাইয়ের দায়ে বন্ধক। সে বাক্যে কাউকে বাদ রাখা হয়নি। এই আয়াত একটি দলকে সেখান থেকে তুলে আনে, আর ৭৪:৪০ জানিয়ে দেয় তারা কোথায়: জান্নাতে, পরস্পরকে জিজ্ঞেস করছে। ইবন কাসীর আয়াতগুলোকে এক টানে পড়েন। তারা জান্নাতে বসে অপরাধীদের জিজ্ঞেস করে। তারা থাকে উঁচু প্রাসাদে, আর অন্যরা থাকে সবচেয়ে নিচের স্তরে।"
+          },
+          {
+            "en": "Who these people are was taken up under 74:38, where at-Tabari's reports set the children of the Muslims beside the angels and other commentators read the phrase as the believers. This article follows a different thread in the same sources: what it means to be excepted. Does release from the pledge mean that a person carried no debt, that the debt was forgiven, or that no account was taken at all? The commentators answer in different ways, and the answers are worth reading side by side.",
+            "bn": "এরা কারা, সে আলোচনা হয়েছে ৭৪:৩৮-এর লেখায়। সেখানে তাবারীর বর্ণনায় মুসলমানদের শিশুদের পাশে ফেরেশতাদের কথা এসেছে, আর অন্য তাফসীরকারেরা শব্দটিকে মুমিনদের অর্থে নিয়েছেন। এ লেখা একই উৎসের ভেতর দিয়ে অন্য একটি সুতো ধরে এগোয়: ব্যতিক্রম হওয়ার মানে কী। বন্ধক থেকে ছাড়া পাওয়া মানে কি তার কোনো দেনাই ছিল না? নাকি দেনা মাফ হয়ে গেছে? নাকি হিসাবই নেওয়া হয়নি? তাফসীরকারেরা এর উত্তর দেন নানাভাবে। উত্তরগুলো পাশাপাশি রেখে পড়লে লাভ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Set Free, and Glad of It",
+          "bn": "ছাড়া পেল, খুশিও হলো"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's gloss is one line long: fa-innahum lam yurtahanu, bal utliqu wa farihu. They were not held in pledge; rather, they were set free, and they rejoiced. The two verbs complete the picture. A pledge, in the verse before, is something kept back against a debt, unable to leave until the debt is settled. Release alone would only mark the end of a constraint. As-Sa'di adds the gladness that comes with it, so the exception reads as relief and joy, not merely as an escape from loss.",
+            "bn": "সা'দীর ব্যাখ্যা মাত্র একটি লাইনের: ফা-ইন্নাহুম লাম ইউরতাহানূ, বাল উতলিকূ ওয়া ফারিহূ। তাদের বন্ধক রাখা হয়নি, বরং ছেড়ে দেওয়া হয়েছে, আর তারা আনন্দিত হয়েছে। দুটি ক্রিয়া মিলে ছবিটা পূর্ণ হয়। আগের আয়াতে বন্ধক মানে দেনার বিনিময়ে আটকে রাখা জিনিস। দেনা শোধ না হওয়া পর্যন্ত তা কোথাও যেতে পারে না। শুধু ছাড়া পাওয়া মানে কেবল বাঁধন খুলে যাওয়া। সা'দী এর সঙ্গে খুশিটুকুও জুড়ে দেন। ফলে ব্যতিক্রমটা শুধু ক্ষতি থেকে বেঁচে যাওয়া থাকে না, হয়ে ওঠে স্বস্তি আর আনন্দ।"
+          },
+          {
+            "en": "Al-Baghawi names where the holding would have been. His opening clause reads: they are not held in pledge for their sins in the Fire. He then relays Qatadah's saying in the form 'aliqa al-nasu kulluhum illa ashab al-yamin: all people were caught fast, except the companions of the right. At-Tabari has the same saying from Qatadah with ghaliqa, locked fast, which the article on 74:38 used. The two spellings differ by a single letter; the picture of a whole people caught and unable to slip free is the same.",
+            "bn": "আটকে রাখার জায়গাটা কোথায় হতো, বাগাভী তা বলে দেন। তাঁর প্রথম বাক্য: তাদের গুনাহের দায়ে আগুনে বন্ধক রাখা হবে না। এরপর তিনি কাতাদার কথাটি আনেন এই রূপে: 'আলিকান নাসু কুল্লুহুম ইল্লা আসহাবাল ইয়ামীন', সব মানুষ আটকে গেছে, শুধু ডান দিকের লোকেরা ছাড়া। তাবারী কাতাদা থেকে একই কথা এনেছেন 'গালিকা' শব্দে, মানে তালাবদ্ধ হয়ে গেছে। ৭৪:৩৮-এর লেখায় সেই রূপটিই এসেছে। দুই বানানে তফাত মাত্র একটি হরফের। কিন্তু ছবি একই: গোটা মানবজাতি আটকা পড়ে আছে, ছুটে বেরোনোর উপায় নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiven Rather Than Spotless",
+          "bn": "নিষ্পাপ নয়, ক্ষমাপ্রাপ্ত"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi's opening clause has a second half that matters: wa lakin yaghfiruha Allahu lahum, but Allah forgives them. The sentence does not say the companions of the right had no sins. It says the sins were there, and were forgiven. Ibn Zayd's report in at-Tabari, already met under 74:38, has the same structure, and it carries one detail that article did not dwell on. Explaining this verse, Ibn Zayd recited another phrase of the Qur'an: illa 'ibad Allah al-mukhlasin, except the chosen servants of Allah.",
+            "bn": "বাগাভীর প্রথম বাক্যের দ্বিতীয় অংশটি গুরুত্বপূর্ণ: ওয়া লাকিন ইয়াগফিরুহাল্লাহু লাহুম, বরং আল্লাহ সেগুলো মাফ করে দেবেন। বাক্যটি বলে না যে ডান দিকের লোকদের কোনো গুনাহ ছিল না। বলে, গুনাহ ছিল, আর তা মাফ হয়ে গেছে। তাবারীর কাছে ইবন যায়দের বর্ণনা, যা ৭৪:৩৮-এর লেখায় এসেছে, একই গড়নের। তবে তাতে এমন একটি খুঁটিনাটি আছে, যা সে লেখায় আলাদা করে দেখা হয়নি। এই আয়াত ব্যাখ্যা করতে গিয়ে ইবন যায়দ কুরআনের আরেকটি বাক্য পড়েছিলেন: ইল্লা ইবাদাল্লাহিল মুখলাসীন, আল্লাহর বাছাই করা বান্দারা ছাড়া।"
+          },
+          {
+            "en": "Those exact words close four verses of Surah as-Saffat: 37:40, 37:74, 37:128 and 37:160. Ibn Zayd did not say which he had in mind. At 37:39 and 37:40 the shape matches this passage closely: you are recompensed only for what you used to do, except the chosen servants of Allah. A general rule about deeds, then one exception. Ibn Zayd's own comment followed: Allah does not take them to task for their bad deeds; He forgives them and passes over them, as He promised them.",
+            "bn": "হুবহু এই কথাগুলো সূরা সাফফাতের চারটি আয়াতের শেষে আছে: ৩৭:৪০, ৩৭:৭৪, ৩৭:১২৮ আর ৩৭:১৬০। ইবন যায়দ কোনটির কথা ভেবেছিলেন, তা বলেননি। ৩৭:৩৯ ও ৩৭:৪০-এ গড়নটা এই অংশের সঙ্গে খুব মেলে: তোমরা যা করতে, কেবল তারই প্রতিফল পাবে, আল্লাহর বাছাই করা বান্দারা ছাড়া। আগে আমলের সাধারণ নিয়ম, তারপর একটি ব্যতিক্রম। এরপর ইবন যায়দ নিজে বলেন: আল্লাহ তাদের মন্দ আমলের জন্য পাকড়াও করবেন না। তিনি তা মাফ করে দেবেন, তাদের দোষ এড়িয়ে যাবেন, যেমন তিনি তাদের ওয়াদা দিয়েছেন।"
+          },
+          {
+            "en": "Set this beside the reasoning at-Tabari records for those who said the companions of the right are children or angels: they held that the questioners in 74:40 had no sins at all. The sources therefore hold two pictures of the excepted. In one, they carried no debt to begin with. In the other, they carried debts that Allah forgave. The three words of the verse do not choose between these pictures, the commentators who hold them do not merge them, and this article leaves them as the sources leave them.",
+            "bn": "এর পাশে রাখুন তাবারীর লেখা সেই যুক্তি, যা দিয়েছেন তাঁরা, যাঁরা ডান দিকের লোক বলতে শিশু বা ফেরেশতা বুঝেছেন। তাঁদের মতে ৭৪:৪০-এর প্রশ্নকারীদের কোনো গুনাহই ছিল না। তাহলে উৎসগুলোতে ব্যতিক্রমী দলের দুটি ছবি পাওয়া যায়। একটিতে তাদের ঘাড়ে শুরু থেকেই কোনো দেনা ছিল না। অন্যটিতে দেনা ছিল, কিন্তু আল্লাহ তা মাফ করে দিয়েছেন। আয়াতের তিনটি শব্দ এই দুইয়ের মধ্যে কোনোটিকে বেছে নেয় না। যে তাফসীরকারেরা এগুলো বলেছেন, তাঁরাও দুটিকে এক করেননি। এ লেখাও সেগুলো রেখে দিচ্ছে যেমন উৎসে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Account, or No Fire",
+          "bn": "হিসাব নেই, নাকি আগুন নেই"
+        },
+        "p": [
+          {
+            "en": "A second line of reading takes the pledge to be the reckoning itself. Mujahid's gloss in at-Tabari is two words: la yuhasabun, they are not brought to account. Al-Qurtubi gives a fuller form from Ibn Jurayj: every soul is reckoned by its deed, except the companions of the right, and they are the people of Paradise, for they are not reckoned. Al-Qurtubi sets this beside ad-Dahhak, who said the companions of the right are those for whom al-husna, the best, had already gone forth from Allah.",
+            "bn": "আরেক ধারার ব্যাখ্যায় বন্ধক মানে খোদ হিসাব। তাবারীর কাছে মুজাহিদের ব্যাখ্যা দুই শব্দের: লা ইউহাসাবূন, তাদের হিসাব নেওয়া হবে না। কুরতুবী ইবন জুরাইজ থেকে কথাটা আরও খুলে আনেন: প্রত্যেক প্রাণের হিসাব হবে তার আমল দিয়ে, ডান দিকের লোকেরা ছাড়া। তারা জান্নাতবাসী, তাদের হিসাব নেওয়া হবে না। কুরতুবী এর পাশে রাখেন দাহহাকের কথা। তাঁর মতে ডান দিকের লোক তারা, যাদের জন্য আল্লাহর পক্ষ থেকে আগেই 'আল-হুসনা', মানে সর্বোত্তম কল্যাণ, নির্ধারিত হয়ে গেছে।"
+          },
+          {
+            "en": "Ma'arif weighs two possible senses of the detention. In the first, every person is held in pledge in Hell against his sins, to receive punishment, and the companions of the right are free of it because they repaid their debts to Allah and to other people. In the second, every person is held at some place before the account is taken, and no one moves on until it is. On that sense, Ma'arif says, the exception could refer to those who are not accountable, such as minors, as Ali explained.",
+            "bn": "মাআরিফ আটকে রাখার দুটি অর্থ পাশাপাশি বিচার করে। প্রথম অর্থে প্রত্যেক মানুষ নিজের গুনাহের দায়ে জাহান্নামে বন্ধক থাকবে, শাস্তি পাওয়ার জন্য। ডান দিকের লোকেরা এ থেকে মুক্ত, কারণ তারা আল্লাহর আর মানুষের দেনা শোধ করে দিয়েছে। দ্বিতীয় অর্থে হিসাব নেওয়ার আগে প্রত্যেককে কোনো এক জায়গায় আটকে রাখা হবে, হিসাব না হওয়া পর্যন্ত কেউ সরতে পারবে না। মাআরিফ বলে, এই অর্থে ব্যতিক্রমটি হতে পারে তাদের জন্য, যাদের হিসাব দিতে হয় না, যেমন নাবালক শিশু, আলী (রাঃ)-এর ব্যাখ্যা অনুযায়ী।"
+          },
+          {
+            "en": "Ma'arif then notes that no express text states that all the companions of the right will be spared accountability, and it judges that the first sense, being held in Hell, fits the context; it closes with: and Allah knows best. So Mujahid and Ibn Jurayj read the exception as release from the reckoning, while Ma'arif prefers to read it as release from detention in the Fire. Both readings stand in the sources fetched for this verse, and neither is settled here.",
+            "bn": "এরপর মাআরিফ বলে, ডান দিকের সব লোক হিসাব থেকে রেহাই পাবে, এমন কোনো স্পষ্ট বক্তব্য নেই। তাই প্রথম অর্থটি, মানে জাহান্নামে আটকে থাকা, প্রসঙ্গের সঙ্গে বেশি মানায় বলে সে মত দেয়। শেষে বলে: আল্লাহই ভালো জানেন। তাহলে মুজাহিদ আর ইবন জুরাইজের কাছে ব্যতিক্রম মানে হিসাব থেকে রেহাই। আর মাআরিফের পছন্দ, ব্যতিক্রম মানে আগুনে আটকে থাকা থেকে রেহাই। এই আয়াতের জন্য সংগৃহীত উৎসে দুটি পাঠই আছে। এখানে কোনোটির পক্ষে রায় দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Multitude Without Reckoning",
+          "bn": "বিনা হিসাবের এক বিশাল দল"
+        },
+        "p": [
+          {
+            "en": "Within its second sense, Ma'arif mentions a tradition that a segment of the Prophet's community will enter Paradise without having to account for their actions, and suggests the verse might refer to them. It names no source, so that mention cannot carry weight on its own. A report in Sahih al-Bukhari (6541) does speak of such a group. No commentary fetched for this verse attaches it to 74:39, so it is given here as a general narration, not as an explanation of the verse.",
+            "bn": "দ্বিতীয় অর্থের আলোচনায় মাআরিফ এমন এক বর্ণনার কথা বলে, যাতে আছে নবী ﷺ-এর উম্মতের একটি অংশ আমলের হিসাব না দিয়েই জান্নাতে যাবে। সে ইঙ্গিত দেয়, আয়াতটি হয়তো তাদের কথাই বলছে। কিন্তু কোনো উৎসের নাম সে দেয় না, তাই শুধু এই উল্লেখের ওপর কিছু দাঁড় করানো যায় না। সহীহ বুখারীর একটি বর্ণনায় (৬৫৪১) এমন একটি দলের কথা সত্যিই আছে। তবে এই আয়াতের জন্য সংগৃহীত কোনো তাফসীর সেটিকে ৭৪:৩৯-এর সঙ্গে জুড়ে দেয়নি। তাই এখানে তা আসছে সাধারণ বর্ণনা হিসেবে, আয়াতের ব্যাখ্যা হিসেবে নয়।"
+          },
+          {
+            "en": "Ibn Abbas narrated that the Prophet ﷺ said the nations were displayed to him, and Gabriel showed him a vast multitude, saying: \"Those are your followers, and those are seventy thousand (persons) in front of them who will neither have any reckoning of their accounts nor will receive any punishment.\" Asked why, Gabriel answered: \"For they used not to treat themselves with branding (cauterization) nor with Ruqya (get oneself treated by the recitation of some Verses of the Qur'an) and not to see evil omen in things, and they used to put their trust (only) in their Lord.\" Al-Bukhari includes it in his Sahih.",
+            "bn": "ইবন আব্বাস (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন, তাঁর সামনে উম্মতগুলোকে পেশ করা হলো। জিবরাঈল (আঃ) তাঁকে এক বিশাল জনসমুদ্র দেখিয়ে বললেন: \"এরা আপনার উম্মত। আর এদের সামনে আছে সত্তর হাজার, যাদের কোনো হিসাব হবে না, কোনো শাস্তিও হবে না।\" কেন, জিজ্ঞেস করা হলে জিবরাঈল (আঃ) বললেন: \"কারণ তারা দাগ দিয়ে চিকিৎসা নিত না, ঝাড়ফুঁক চাইত না, কোনো কিছুতে অশুভ লক্ষণ দেখত না, আর তারা কেবল তাদের রবের ওপরই ভরসা করত।\" ইমাম বুখারী বর্ণনাটি তাঁর সহীহ গ্রন্থে এনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaning on Grace, Not Earning",
+          "bn": "উপার্জনে নয়, অনুগ্রহে ভর"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a saying from al-Qasim that moves the question from what a person did to what a person leans on. Every soul is taken by its earning, good or bad, except whoever relies on grace and mercy rather than on earning and service. Whoever relies on earning is held in pledge by it, and whoever relies on grace is not taken by it. Al-Baghawi relays the same saying from al-Qasim more briefly, without the words mercy and service.",
+            "bn": "কুরতুবী কাসিমের একটি কথা লিখে রাখেন, যা প্রশ্নটাকে সরিয়ে নেয় মানুষ কী করেছে, সেখান থেকে মানুষ কিসের ওপর ভর করে আছে, সেখানে। প্রত্যেক প্রাণকে তার কামাই দিয়ে ধরা হবে, ভালো হোক বা মন্দ। তবে সে ছাড়া, যে নিজের কামাই আর খেদমতের ওপর নয়, আল্লাহর অনুগ্রহ আর রহমতের ওপর ভরসা করে। যে কামাইয়ের ওপর ভরসা করে, সে তারই দায়ে বন্ধক। আর যে অনুগ্রহের ওপর ভরসা করে, তাকে সেই কামাই দিয়ে ধরা হয় না। বাগাভীও কাসিম থেকে একই কথা আনেন, আরও সংক্ষেপে, রহমত আর খেদমত শব্দ দুটি ছাড়া।"
+          },
+          {
+            "en": "Beside it al-Qurtubi places al-Hakam: they are those Allah chose for His service, so they did not enter the pledge, because they are Allah's servants and His chosen ones, and their earning did not harm them. He also gives al-Hasan and Ibn Kaysan together: they are the sincere Muslims, not held in pledge, because they paid what was due from them. Al-Baghawi has al-Hasan's half of this, the sincere Muslims, without the reason.",
+            "bn": "এর পাশে কুরতুবী রাখেন হাকামের কথা: আল্লাহ যাদের নিজের খেদমতের জন্য বেছে নিয়েছেন, তারাই ডান দিকের লোক। তাই তারা বন্ধকের আওতায় পড়েনি। কারণ তারা আল্লাহর খাদেম, তাঁর বাছাই করা বান্দা, আর তাদের কামাই তাদের ক্ষতি করেনি। কুরতুবী হাসান আর ইবন কায়সানের কথাও একসঙ্গে আনেন: তারা খাঁটি মুসলমান, তারা বন্ধক নয়, কারণ তাদের ওপর যা পাওনা ছিল তা তারা আদায় করে দিয়েছে। বাগাভী হাসান থেকে শুধু প্রথম অংশটুকু আনেন, খাঁটি মুসলমান, কারণ ছাড়া।"
+          },
+          {
+            "en": "These sayings pull in different directions. Al-Hasan and Ibn Kaysan ground the release in debts paid. Al-Qasim grounds it in relying on grace rather than on one's own earning. Al-Hakam grounds it in being chosen. Al-Qurtubi lists them one after another, with no word of preference, and al-Baghawi does the same with the ones he gives. A reader may feel the pull of each, but the sources leave them side by side and unreconciled, and this article does too.",
+            "bn": "এ কথাগুলোর টান ভিন্ন ভিন্ন দিকে। হাসান আর ইবন কায়সানের কাছে মুক্তির ভিত্তি দেনা শোধ করা। কাসিমের কাছে ভিত্তি নিজের কামাই নয়, অনুগ্রহের ওপর ভরসা। হাকামের কাছে ভিত্তি আল্লাহর বাছাই। কুরতুবী একটার পর একটা লিখে গেছেন, কোনোটিকে প্রাধান্য দেননি। বাগাভীও যেগুলো এনেছেন, সেগুলো নিয়ে একই কাজ করেছেন। পাঠকের মনে প্রত্যেকটির টান লাগতে পারে। কিন্তু উৎসগুলো এগুলো পাশাপাশি রেখে দিয়েছে, মিলিয়ে দেয়নি। এ লেখাও তাই করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Foremost Stand",
+          "bn": "অগ্রগামীরা কোথায় দাঁড়ান"
+        },
+        "p": [
+          {
+            "en": "Ma'arif raises a point about who is not named in the verse. Surah al-Waqi'a, it says, sorts people on the Plain of Gathering into three: the foremost, who are brought near to Allah; the companions of the right; and the companions of the left. That surah opens its sorting at 56:7, and you will be three kinds, and names the companions of the right at 56:27. Here, Ma'arif says, the ones brought near have been merged with the companions of the right, and only the latter are mentioned.",
+            "bn": "মাআরিফ একটি বিষয় তোলে: আয়াতে কাদের নাম নেই। তার কথায়, সূরা ওয়াকিআ হাশরের ময়দানে মানুষকে তিনটি ভাগে ভাগ করে: অগ্রগামীরা, যারা আল্লাহর নৈকট্যপ্রাপ্ত; ডান দিকের লোকেরা; আর বাম দিকের লোকেরা। ওই সূরা এই ভাগ শুরু করে ৫৬:৭-এ, তোমরা হবে তিন দল। আর ডান দিকের লোকদের নাম আনে ৫৬:২৭-এ। মাআরিফ বলে, এখানে নৈকট্যপ্রাপ্তদের ডান দিকের লোকদের সঙ্গে মিলিয়ে ধরা হয়েছে, তাই শুধু পরের দলটির নাম এসেছে।"
+          },
+          {
+            "en": "The word yamin itself gathers several pictures in Muqatil's glosses, which al-Baghawi gives one after another. In one, the companions of the right are those who stood on the right of Adam (AS) on the day of the covenant. In another, they are those given their books in their right hands. In a third, they are those who were mayamin 'ala anfusihim, people of good fortune for their own souls. Al-Qurtubi gives the first from Muqatil and the second as an unnamed view. One scene is at the beginning, one at the reckoning, one across a life.",
+            "bn": "মুকাতিলের ব্যাখ্যায় 'ইয়ামীন' শব্দটি কয়েকটি ছবি ধরে রাখে, বাগাভী সেগুলো একটার পর একটা এনেছেন। এক ব্যাখ্যায় ডান দিকের লোক তারা, যারা অঙ্গীকারের দিনে আদম (আঃ)-এর ডান পাশে ছিল। আরেক ব্যাখ্যায় তারা, যাদের আমলনামা দেওয়া হবে ডান হাতে। তৃতীয় ব্যাখ্যায় তারা, যারা ছিল 'মায়ামীন আলা আনফুসিহিম', নিজেদের জন্য সৌভাগ্যবান। কুরতুবী প্রথমটি মুকাতিল থেকে আনেন, দ্বিতীয়টি আনেন নাম ছাড়া একটি মত হিসেবে। একটি ছবি শুরুর, একটি হিসাবের দিনের, আর একটি গোটা জীবনের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hoping to Be the Exception",
+          "bn": "ব্যতিক্রমের দলে থাকার আশা"
+        },
+        "p": [
+          {
+            "en": "The exception opens the scene of 74:40 and 74:41, in which the companions of the right, in gardens, ask about the criminals; the question itself, in 74:42, has its own article. The verse sets one company against another on that Day. It describes what the text describes, a company excepted and a company held, and it licenses nothing against any living person or community; no reader is given the right to place anyone alive in either group. Apart from the general report above, no commentary fetched here attaches a sound hadith to this verse.",
+            "bn": "এই ব্যতিক্রম ৭৪:৪০ ও ৭৪:৪১-এর দৃশ্য খুলে দেয়, যেখানে ডান দিকের লোকেরা জান্নাতে বসে অপরাধীদের সম্পর্কে জিজ্ঞেস করে। ৭৪:৪২-এর প্রশ্নটি নিয়ে আলাদা লেখা আছে। আয়াতটি সেই দিনের দুটি দলকে মুখোমুখি দাঁড় করায়। পাঠ যা বর্ণনা করে, আয়াত শুধু তা-ই বর্ণনা করে: একটি দল ছাড়া পেল, আরেকটি দল আটকে রইল। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কোনো অনুমতি দেয় না। জীবিত কাউকে কোনো দলে বসিয়ে দেওয়ার অধিকারও কোনো পাঠকের নেই। ওপরের সাধারণ বর্ণনাটি ছাড়া, এখানে সংগৃহীত কোনো তাফসীর এই আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি।"
+          },
+          {
+            "en": "What the commentators leave the reader is two things to hold at once. The debts are real: al-Hasan and Ibn Kaysan tie release to paying what was due, and Ma'arif names the debts owed to Allah and to other people. Yet al-Qasim warns that leaning on one's own earning is itself a way of being held by it, and Ibn Zayd's reading says the excepted were forgiven, not flawless. Neither half cancels the other in the sources.",
+            "bn": "তাফসীরকারেরা পাঠকের হাতে একসঙ্গে দুটি জিনিস তুলে দেন। দেনাগুলো সত্যি: হাসান আর ইবন কায়সান মুক্তিকে বেঁধে দেন পাওনা আদায়ের সঙ্গে, আর মাআরিফ নাম ধরে বলে আল্লাহর দেনা আর মানুষের দেনার কথা। আবার কাসিম সতর্ক করেন, নিজের কামাইয়ের ওপর ভর করাটাই তার দায়ে আটকে পড়ার একটা পথ। আর ইবন যায়দের ব্যাখ্যা বলে, ব্যতিক্রমী দলটি নির্দোষ ছিল না, ক্ষমা পেয়েছিল। উৎসগুলোতে এক দিক অন্য দিককে বাতিল করে না।"
+          },
+          {
+            "en": "A reader can turn that into a daily practice without settling any of the disputes above. Pay today what is owed to Allah and to the people around you, because the companions of the right are described as those who paid. Ask forgiveness for what cannot be repaid, because the excepted are described as forgiven. And let the hope rest on His grace rather than on the size of a personal record, so that the deeds are done in earnest and the release is still asked for as a mercy.",
+            "bn": "ওপরের কোনো মতভেদের মীমাংসা না করেও পাঠক একে রোজকার অভ্যাসে নিয়ে আসতে পারেন। আল্লাহর আর আশপাশের মানুষের যা পাওনা, তা আজই আদায় করুন, কারণ ডান দিকের লোকদের বর্ণনা এসেছে দেনা শোধকারী হিসেবে। যা শোধ করা আর সম্ভব নয়, তার জন্য মাফ চান, কারণ ব্যতিক্রমী দলের বর্ণনা এসেছে ক্ষমাপ্রাপ্ত হিসেবে। আর আশা রাখুন তাঁর অনুগ্রহের ওপর, নিজের আমলনামার আকারের ওপর নয়। তাহলে আমল হবে আন্তরিকভাবে, আর মুক্তি চাওয়া হবে রহমত হিসেবেই।"
+          }
+        ]
+      }
+    ]
+  },
   "74:42": {
     "sections": [
       {

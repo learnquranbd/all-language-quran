@@ -39989,6 +39989,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Think in order to find the truth, not to build a case against it: the verse condemns not thought itself, but thought put to work against what one has heard.",
     "lessonBn": "চিন্তা করুন সত্য খুঁজে পেতে, তার বিরুদ্ধে মামলা সাজাতে নয়। আয়াতটি চিন্তার নিন্দা করে না, নিন্দা করে শোনা সত্যের বিরুদ্ধে খাটানো চিন্তার।"
+  },
+  "74:39": {
+    "reflectionEn": "The verse before this one closed every door: every soul, for what it has earned, is held in pledge. Then three words open one: except the companions of the right. Nothing here says they never slipped. The exception is not a record of clean hands; it is a release. They are not held, not kept back for their debts, and the next verse finds them in gardens. That release is not something I can buy with a long list of deeds, and it is not something I may take for granted while I neglect what I owe. So I pay what is due to Allah and to people, and I lean on His mercy. Am I living like someone who hopes to be excepted?",
+    "reflectionBn": "আগের আয়াত সব দরজা বন্ধ করে দিয়েছিল: প্রত্যেক প্রাণ নিজের কামাইয়ের দায়ে বন্ধক। তারপর মাত্র তিনটি শব্দ একটি দরজা খুলে দেয়: ডান দিকের লোকেরা ছাড়া। এখানে কোথাও বলা নেই যে তাদের কখনো পা পিছলায়নি। এই ব্যতিক্রম নিষ্কলুষ হাতের সনদ নয়, এ হলো ছাড়া পাওয়া। তাদের আটকে রাখা হয় না, দেনার দায়ে ফেলে রাখা হয় না, আর পরের আয়াতেই দেখা যায় তারা জান্নাতে। এই মুক্তি লম্বা আমলের তালিকা দিয়ে কেনা যায় না। আবার নিজের দেনা ফেলে রেখে একে নিশ্চিত ধরে নেওয়ারও সুযোগ নেই। তাই আল্লাহর হক আর মানুষের হক আদায় করি, আর ভরসা রাখি তাঁর রহমতে। আমি কি এমন মানুষের মতো বাঁচছি, যে ওই ব্যতিক্রমের দলে থাকার আশা রাখে?",
+    "pointsEn": [
+      "Which debt to Allah, such as a prayer delayed or a duty postponed, am I treating as if it can wait forever?",
+      "Which debt to a person, a right withheld or an apology never made, would still hold me back if the account closed today?",
+      "When I picture being released on that Day, do I picture my deeds doing it, or His mercy?",
+      "Does my hope in His forgiveness make me more careful about what I owe, or less?",
+      "What would change this week if I lived as someone asking to be counted among the companions of the right?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন দেনা, যেমন দেরি করা নামাজ বা পিছিয়ে রাখা কোনো দায়িত্ব, আমি এমনভাবে ফেলে রেখেছি যেন তা চিরকাল অপেক্ষা করবে?",
+      "মানুষের কোন দেনা, আটকে রাখা কোনো হক বা না-চাওয়া কোনো ক্ষমা, আজ হিসাব বন্ধ হলে আমাকে আটকে রাখত?",
+      "সেই দিনে ছাড়া পাওয়ার কথা ভাবলে আমি কী দেখি: আমার আমল আমাকে ছাড়াচ্ছে, নাকি তাঁর রহমত?",
+      "তাঁর মাগফিরাতের আশা কি আমাকে দেনার ব্যাপারে আরও সাবধান করে, নাকি আরও উদাসীন?",
+      "ডান দিকের লোকদের দলে গণ্য হওয়ার আশা নিয়ে বাঁচলে এ সপ্তাহে আমার জীবনে কী বদলাত?"
+    ],
+    "lessonEn": "Being released on that Day is a mercy from Allah, not a purchase. Pay what you owe to Him and to people, and rely on His grace, not on your record.",
+    "lessonBn": "সেদিন ছাড়া পাওয়া আল্লাহর রহমত, কেনা জিনিস নয়। তাঁর হক আর মানুষের হক আদায় করুন, আর ভরসা রাখুন নিজের আমলনামায় নয়, তাঁর অনুগ্রহে।"
   }
 };
 
