@@ -3151,6 +3151,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Book Praised Mid-Verdict",
+          "bn": "রায়ের মাঝে এক কিতাবের প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "The passage that opens at 5:41 is about a case brought to the Prophet ﷺ by people who already held a scripture. 5:42 gives him the choice to judge between them or turn away, and 5:43 asks how they come to him for judgement while the Torah, with Allah's ruling in it, is in their own hands. Then 5:44 answers that question with praise rather than reproach: Inna anzalna at-Tawrata fiha hudan wa nur, We sent down the Torah, in it guidance and light.",
+            "bn": "৫:৪১ থেকে যে অনুচ্ছেদ শুরু, তার বিষয় এমন এক মামলা, যা নবী ﷺ-এর কাছে এনেছিল এমন লোকেরা, যাদের হাতে আগে থেকেই একটি কিতাব ছিল। ৫:৪২ তাঁকে এখতিয়ার দেয়: চাইলে তাদের মধ্যে ফয়সালা করবেন, চাইলে মুখ ফিরিয়ে নেবেন। ৫:৪৩ প্রশ্ন তোলে, আল্লাহর বিধানসহ তাওরাত তো তাদের নিজেদের হাতেই, তবু তারা তাঁর কাছে বিচার চাইতে আসে কেন? ৫:৪৪ সে প্রশ্নের জবাব দেয় তিরস্কার দিয়ে নয়, প্রশংসা দিয়ে: ইন্না আনযালনাত তাওরাতা ফীহা হুদাঁও ওয়া নূর, আমি তাওরাত নাযিল করেছি, তাতে আছে হিদায়াত ও নূর।"
+          },
+          {
+            "en": "At-Tabari gives both words a concrete content for this setting. Guidance is the answer to what these people had asked about the married adulterers; light is the clearing of what had grown dark for them, the shining of a ruling that had become confused. The verse closes with the first of three refrains. 5:45 ends with the second and 5:47 with the third, and the commentators read the three together.",
+            "bn": "এ প্রসঙ্গে তাবারী দুটি শব্দেরই নির্দিষ্ট অর্থ দেন। হিদায়াত হলো বিবাহিত দুই ব্যভিচারী সম্পর্কে এরা যা জানতে চেয়েছিল, তার জবাব। আর নূর হলো তাদের কাছে যা অন্ধকার হয়ে গিয়েছিল তা পরিষ্কার হওয়া, গুলিয়ে যাওয়া বিধানটির উপর আলো পড়া। আয়াতটি শেষ হয় তিনটি পুনরাবৃত্ত বাক্যের প্রথমটি দিয়ে। দ্বিতীয়টি আসে ৫:৪৫-এর শেষে, তৃতীয়টি ৫:৪৭-এর শেষে, আর তাফসীরকারেরা তিনটিকে একসঙ্গে পড়েন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prophets Who Submitted to It",
+          "bn": "যে নবীরা এর কাছে নত ছিলেন"
+        },
+        "p": [
+          {
+            "en": "Yahkumu biha an-nabiyyuna alladhina aslamu, the prophets who submitted judged by it. Al-Baghawi reads aslamu as yielding to Allah's command, citing Ibrahim (AS) in 2:131, and takes the prophets to be those sent after Musa (AS) to rule by the Torah. Not every prophet was ordered to rule by it, he adds: Isa (AS) was not, and he cites 5:48, to each of you We gave a law.",
+            "bn": "ইয়াহকুমু বিহান নাবিয়্যূনাল্লাযীনা আসলামূ, আত্মসমর্পিত নবীগণ এর দ্বারা ফয়সালা করতেন। বাগাভী আসলামূ বলতে বোঝেন আল্লাহর হুকুমের কাছে নত হওয়া, আর প্রমাণ হিসেবে আনেন ২:১৩১-এ ইবরাহীম (আঃ)-এর কথা। তাঁর মতে এই নবীরা হলেন মূসা (আঃ)-এর পরে প্রেরিত সেই নবীগণ, যাঁদের পাঠানো হয়েছিল তাওরাত অনুযায়ী বিচার করতে। তিনি যোগ করেন, সব নবীকে এর হুকুম দেওয়া হয়নি। ঈসা (আঃ)-কে দেওয়া হয়নি, আর দলিল হিসেবে আনেন ৫:৪৮: তোমাদের প্রত্যেকের জন্য আমি এক শরীয়ত দিয়েছি।"
+          },
+          {
+            "en": "A second reading puts the Prophet ﷺ himself inside the word. Al-Baghawi reports from al-Hasan and as-Suddi that it means Muhammad ﷺ, who ruled on the Jews with stoning, named in the plural as Ibrahim is called an umma in 16:120. At-Tabari holds that our Prophet is meant, in his stoning ruling and in making the blood of Bani an-Nadir and Qurayza equal, together with the prophets before him. Al-Qurtubi gives both and settles neither.",
+            "bn": "দ্বিতীয় এক ব্যাখ্যায় শব্দটির ভেতরে স্বয়ং নবী ﷺ রয়েছেন। বাগাভী হাসান ও সুদ্দীর বরাতে বলেন, এর অর্থ মুহাম্মাদ ﷺ, যিনি ইহুদিদের উপর রজমের রায় দিয়েছিলেন। একবচনের বদলে বহুবচন এসেছে, যেমন ১৬:১২০-এ ইবরাহীম (আঃ)-কে একাই এক উম্মাহ বলা হয়েছে। তাবারীর মত, এখানে আমাদের নবীকেই বোঝানো হয়েছে, রজমের রায়ে এবং বনূ নাযীর ও কুরাইযার রক্তের মূল্য সমান করে দেওয়ায়, সঙ্গে তাঁর আগের নবীগণও। কুরতুবী দুটি মতই আনেন, কোনোটির পক্ষ নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Entrusted, Then Made Witnesses",
+          "bn": "আমানতদার, তারপর সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "With the prophets come ar-rabbaniyyun wal-ahbar. Ibn Kathir calls the first the worshipping scholars and the second the scholars. At-Tabari has rabbaniyyun as wise scholars with insight into managing people's affairs, and a hibr as a person who has mastered a thing. Al-Qurtubi relays from Ibn Abbas and others that rabbaniyyun govern people by knowledge and nurture them with its small matters before its great ones, and from Mujahid that the rabbaniyyun are above the scholars.",
+            "bn": "নবীদের সঙ্গে আসে আর-রাব্বানিয়্যূন ওয়াল আহবার। ইবন কাসীর প্রথম দলকে বলেন ইবাদতগুজার আলেম, দ্বিতীয় দলকে আলেম। তাবারীর কাছে রাব্বানিয়্যূন হলেন প্রজ্ঞাবান আলেম, মানুষের বিষয়াদি সামলাতে যাঁদের অন্তর্দৃষ্টি আছে, আর হিবর হলেন যিনি কোনো বিষয় পাকা করে আয়ত্ত করেছেন। কুরতুবী ইবন আব্বাস (রাঃ) ও অন্যদের বরাতে বলেন, রাব্বানিয়্যূন জ্ঞান দিয়ে মানুষকে পরিচালনা করেন, আর বড় বিষয়ের আগে ছোট বিষয় দিয়ে তাদের গড়ে তোলেন। মুজাহিদের বরাতে বলেন, রাব্বানিয়্যূনের স্থান আলেমদের উপরে।"
+          },
+          {
+            "en": "As-Suddi, in at-Tabari, names two men: the two sons of Suriya, brothers who had followed the Prophet ﷺ to learn from him without accepting Islam, one a ribbi and the other a hibr, who told him how the ruling had been changed. At-Tabari allows that they may be meant, then rules that the wording takes in every rabbani and every hibr, since nothing in the text singles out particular ones. The verse praises the office, whoever filled it faithfully.",
+            "bn": "তাবারীর বর্ণনায় সুদ্দী দুজন মানুষের নাম বলেন: সূরিয়ার দুই ছেলে, দুই ভাই। ইসলাম গ্রহণ না করেও তাঁরা শেখার জন্য নবী ﷺ-এর সঙ্গে থাকতেন। একজন ছিলেন রিব্বী, অন্যজন হিবর, আর বিধানটি কীভাবে বদলে ফেলা হয়েছিল, তা তাঁরাই তাঁকে জানিয়েছিলেন। তাবারী মেনে নেন যে তাঁদের বোঝানো হতে পারে। তবে তাঁর সিদ্ধান্ত, শব্দের বাহ্যিক অর্থে প্রত্যেক রাব্বানী ও প্রত্যেক হিবর এর ভেতরে পড়েন, কারণ আয়াতে নির্দিষ্ট কাউকে আলাদা করার কোনো ইঙ্গিত নেই। আয়াত প্রশংসা করছে দায়িত্বটির, যিনিই তা বিশ্বস্তভাবে পালন করেছেন।"
+          },
+          {
+            "en": "Bima istuhfizu min kitabillah: by what they were entrusted with of Allah's Book. Ibn Kathir explains it as what was deposited with them, which they were ordered to make known and act upon. As-Sa'di draws out the duty: to guard it from addition, loss and concealment, and to teach it to those who do not know. Wa kanu 'alayhi shuhada', and they were witnesses to it: that it is from Allah, says al-Qurtubi, while as-Sa'di makes them the ones people turn to in it.",
+            "bn": "বিমাস্তুহফিযূ মিন কিতাবিল্লাহ: আল্লাহর কিতাবের যা তাঁদের কাছে আমানত রাখা হয়েছিল, তার ভিত্তিতে। ইবন কাসীর ব্যাখ্যা করেন, এ হলো তাঁদের কাছে গচ্ছিত সেই কিতাব, যা প্রকাশ করতে এবং যার উপর আমল করতে তাঁদের হুকুম দেওয়া হয়েছিল। সা'দী দায়িত্বটা খুলে বলেন: কিছু যোগ হওয়া, কিছু বাদ পড়া আর লুকিয়ে রাখা থেকে একে রক্ষা করা, আর যে জানে না তাকে শেখানো। ওয়া কানূ আলাইহি শুহাদা, তাঁরা ছিলেন এর সাক্ষী। কুরতুবী বলেন, এটি যে আল্লাহর কাছ থেকে এসেছে তার সাক্ষী। সা'দীর কাছে তাঁরা সেই লোক, এ কিতাবের ব্যাপারে মানুষ যাঁদের কাছে ফিরে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear Me, and the Small Price",
+          "bn": "আমাকে ভয় করো, আর তুচ্ছ দাম"
+        },
+        "p": [
+          {
+            "en": "Fa-la takhshawu an-nasa wakhshawn: so do not fear people, and fear Me. At-Tabari takes the words as said to the scholars of the Jews: do not fear people in carrying out the ruling I gave, for they can neither harm nor benefit you except by My leave, and do not conceal the stoning I made a ruling in the Torah; fear Me rather than anyone, since benefit and harm are in My hand.",
+            "bn": "ফালা তাখশাউন নাসা ওয়াখশাওন: তাই মানুষকে ভয় কোরো না, আমাকে ভয় করো। তাবারী কথাটিকে ইহুদি আলেমদের প্রতি সম্বোধন হিসেবে পড়েন: আমি যে বিধান দিয়েছি, তা কার্যকর করতে মানুষকে ভয় কোরো না। আমার অনুমতি ছাড়া তারা তোমাদের কোনো ক্ষতিও করতে পারে না, উপকারও না। তাওরাতে যে রজমকে আমি বিধান বানিয়েছি, তা লুকিয়ো না। অন্য সবার বদলে আমাকে ভয় করো, কারণ উপকার আর ক্ষতি আমারই হাতে।"
+          },
+          {
+            "en": "Wa la tashtaru bi-ayati thamanan qalila: and do not sell My verses for a small price. At-Tabari explains the price as a worthless return taken for abandoning judgement by the Book, and says the prohibition is aimed at eating unlawful gain for distorting it, changing rulings in search of bribes. Ibn Zayd says simply: do not take a bribe for it. Al-Qurtubi notes that the address is to the scholars of the Jews, and that by its meaning it can take in anyone who conceals a truth he was obliged to make known.",
+            "bn": "ওয়ালা তাশতারূ বিআয়াতী সামানান কালীলা: আর আমার আয়াত তুচ্ছ দামে বেচো না। তাবারী বলেন, কিতাব অনুযায়ী ফয়সালা ছেড়ে দেওয়ার বিনিময়ে যে নগণ্য কিছু নেওয়া হয়, সেটাই এই দাম। তাঁর মতে নিষেধটা আসলে কিতাব বিকৃত করার বিনিময়ে হারাম খাওয়ার বিরুদ্ধে, ঘুষের লোভে বিধান বদলে ফেলার বিরুদ্ধে। ইবন যায়দ সোজা বলেন: এর জন্য ঘুষ নিয়ো না। কুরতুবী মনে করিয়ে দেন, সম্বোধনটা ইহুদি আলেমদের প্রতি, তবে অর্থের দিক থেকে এর ভেতরে পড়ে যেকোনো মানুষ, যে এমন কোনো হক লুকিয়ে রাখে যা প্রকাশ করা তার উপর কর্তব্য ছিল।"
+          },
+          {
+            "en": "Al-Qurtubi closes his comment with a saying of al-Hasan: Allah took three things from judges, that they not follow desire, that they fear Him and not people, and that they not sell His verses for a small price. As-Sa'di turns the same words on every person of knowledge. The mark of a fortunate scholar is that his concern is learning and teaching, that he fears his Lord, and that fear of people does not stop him doing what is binding on him. The wretched one has sold the religion for the world and taken bribes for his rulings.",
+            "bn": "কুরতুবী তাঁর আলোচনা শেষ করেন হাসানের একটি উক্তি দিয়ে: আল্লাহ বিচারকদের কাছ থেকে তিনটি অঙ্গীকার নিয়েছেন। তারা প্রবৃত্তির অনুসরণ করবে না, মানুষকে নয়, তাঁকেই ভয় করবে, আর তাঁর আয়াত তুচ্ছ দামে বেচবে না। সা'দী একই কথা প্রত্যেক জ্ঞানী মানুষের দিকে ফেরান। সৌভাগ্যবান আলেমের আলামত হলো, তার চিন্তা জুড়ে থাকে শেখা আর শেখানো, সে রবকে ভয় করে, আর মানুষের ভয় তাকে নিজের কর্তব্য পালন থেকে আটকায় না। আর হতভাগা আলেম দুনিয়ার বিনিময়ে দ্বীন বেচে দেয়, রায়ের জন্য ঘুষ নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Cases Behind One Passage",
+          "bn": "এক অনুচ্ছেদের পেছনে দুই মামলা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir records from Ibn Abbas, by way of al-Awfi and Ali ibn Abi Talha, that these verses came down about the two Jews who had committed adultery. That case is established in Sahih Muslim (1700) from al-Bara ibn Azib (RA), and the 5:41 article tells it in full. Muslim's report goes on to say that Allah then sent down the three sentences of 5:44, 5:45 and 5:47, whoever does not judge by what Allah sent down, and it ends with al-Bara's own words: all of them concern the disbelievers.",
+            "bn": "ইবন কাসীর আওফী ও আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর বর্ণনা আনেন: এ আয়াতগুলো নাযিল হয়েছিল ব্যভিচারে লিপ্ত দুই ইহুদি নারী-পুরুষকে কেন্দ্র করে। ঘটনাটি সহীহ মুসলিমে (১৭০০) বারা ইবন আযিব (রাঃ)-এর সূত্রে প্রমাণিত, আর ৫:৪১-এর প্রবন্ধে তা পুরোটা বলা হয়েছে। মুসলিমের বর্ণনা আরও জানায়, এরপর আল্লাহ ৫:৪৪, ৫:৪৫ ও ৫:৪৭-এর তিনটি বাক্য নাযিল করেন: আল্লাহ যা নাযিল করেছেন সে অনুযায়ী যে ফয়সালা করে না। বর্ণনাটি শেষ হয় বারা (রাঃ)-এর নিজের কথায়: এর সবগুলোই কাফিরদের সম্পর্কে।"
+          },
+          {
+            "en": "The second report concerns blood-money. Abu Dawud (3576) relates from Ibn Abbas: \"These three verses were revealed about the Jews, particularly about Quraizah and al-Nadir.\" Abu Dawud gives no grading for it on the page. Ibn Kathir carries a longer version from Ahmad, also from Ibn Abbas, in which one tribe had imposed on the other a blood-money worth half its own, and the matter came to the Prophet ﷺ for judgement. At-Tabari folds both cases into the verse's last sentence: hiding the stoning, and paying full blood-money for some and half for others.",
+            "bn": "দ্বিতীয় বর্ণনাটি রক্তপণ নিয়ে। আবূ দাঊদ (৩৫৭৬) ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: \"এই তিনটি আয়াত নাযিল হয়েছে ইহুদিদের সম্পর্কে, বিশেষ করে কুরাইযা ও নাযীর সম্পর্কে।\" সেই পাতায় আবূ দাঊদ এর কোনো মান উল্লেখ করেননি। ইবন কাসীর আহমাদ থেকে, সেটিও ইবন আব্বাস (রাঃ)-এর সূত্রে, এর দীর্ঘতর রূপ আনেন। তাতে আছে, একটি গোত্র অন্য গোত্রের উপর নিজেদের অর্ধেক রক্তপণ চাপিয়ে দিয়েছিল, পরে বিষয়টি ফয়সালার জন্য নবী ﷺ-এর কাছে আসে। তাবারী দুটি ঘটনাকেই আয়াতের শেষ বাক্যের ব্যাখ্যায় জুড়ে দেন: রজম গোপন করা, আর কারও জন্য পূর্ণ, কারও জন্য অর্ধেক রক্তপণ ধার্য করা।"
+          },
+          {
+            "en": "Ibn Kathir does not force a choice. Both causes may have come together at one time, he says, and the verses came down about all of it; then he adds that the next verse, a life for a life, strengthens the view that the cause was retribution. The two cases share one shape. A ruling was in the Book, and it was set aside in favour of the strong. 5:45, already in this app, takes up the measure itself.",
+            "bn": "ইবন কাসীর কোনো একটি বেছে নিতে জোর করেন না। তাঁর মতে দুটি কারণ একই সময়ে একত্র হয়ে থাকতে পারে, আর আয়াতগুলো নাযিল হয়েছে সবকিছু নিয়েই। এরপর তিনি যোগ করেন, পরের আয়াতে প্রাণের বদলে প্রাণের কথা থাকায় কিসাসকে কারণ ধরার মতটি জোরালো হয়। দুই ঘটনার গড়ন একই। বিধানটি কিতাবে ছিল, অথচ সবলের খাতিরে তা সরিয়ে রাখা হয়েছিল। এই অ্যাপে আগেই থাকা ৫:৪৫ সেই মাপকাঠি নিয়ে কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom Kafirun Names Here",
+          "bn": "এখানে কাফিরূন কারা"
+        },
+        "p": [
+          {
+            "en": "Wa man lam yahkum bima anzalallahu fa-ula'ika humul-kafirun: whoever does not judge by what Allah sent down, those are the disbelievers. Ibn Kathir names those who said it came down about the People of the Book: al-Bara, Hudhayfa, Ibn Abbas, Abu Mijlaz, Abu Raja al-Utaridi, Ikrimah, Ubaydullah ibn Abdullah and al-Hasan al-Basri, who added: and it is binding on us. Ibrahim said it came down about the Children of Israel and Allah was pleased with it for this Ummah. Al-Baghawi has Qatadah and ad-Dahhak: about the Jews, not those of this Ummah who do wrong.",
+            "bn": "ওয়া মাল্লাম ইয়াহকুম বিমা আনযালাল্লাহু ফাউলাইকা হুমুল কাফিরূন: আল্লাহ যা নাযিল করেছেন সে অনুযায়ী যে ফয়সালা করে না, তারাই কাফির। ইবন কাসীর তাঁদের নাম বলেন, যাঁরা বলেছেন এটি আহলে কিতাব সম্পর্কে নাযিল হয়েছে: বারা, হুযাইফা, ইবন আব্বাস, আবূ মিজলায, আবূ রাজা আল-উতারিদী, ইকরিমা, উবাইদুল্লাহ ইবন আবদুল্লাহ এবং হাসান বসরী। হাসান যোগ করেন: আর এটা আমাদের উপরও অবশ্যপালনীয়। ইবরাহীম বলেন, এটি বনী ইসরাঈল সম্পর্কে নাযিল হয়েছে, আর আল্লাহ এ উম্মাহর জন্যও এতে সন্তুষ্ট। বাগাভী কাতাদা ও দাহহাকের মত আনেন: এটি ইহুদিদের সম্পর্কে, এ উম্মাহর অন্যায়কারীদের সম্পর্কে নয়।"
+          },
+          {
+            "en": "Hudhayfa (RA), in at-Tabari, was asked whether these verses were about the Children of Israel and answered: what fine brothers the Children of Israel are to you, if every sweet thing is yours and every bitter thing theirs; no, you will surely take their road, to within a sandal strap. Al-Qurtubi has it as it is reported. He records that ash-Sha'bi held the verse to be about the Jews alone, which an-Nahhas chose for three reasons: the Jews are named just before, the next verse's them means the Jews by agreement, and it was they who denied stoning and retribution.",
+            "bn": "তাবারীর বর্ণনায় হুযাইফা (রাঃ)-কে জিজ্ঞেস করা হয়েছিল, এ আয়াতগুলো কি বনী ইসরাঈল সম্পর্কে? তিনি বলেন: বনী ইসরাঈল তোমাদের কত চমৎকার ভাই! সব মিষ্টি তোমাদের ভাগে, আর সব তেতো তাদের ভাগে? কখনো না, তোমরা অবশ্যই তাদের পথ ধরবে, জুতার ফিতা পরিমাণ ফারাকও থাকবে না। কুরতুবী এর একটি রূপ আনেন 'বর্ণিত আছে' বলে। তিনি জানান, শা'বীর মতে আয়াতটি শুধু ইহুদিদের সম্পর্কে, আর নাহহাস তিনটি কারণে এ মত গ্রহণ করেন: ঠিক আগেই ইহুদিদের উল্লেখ এসেছে, পরের আয়াতের 'তাদের' বলতে সর্বসম্মতভাবে ইহুদিদের বোঝায়, আর রজম ও কিসাস অস্বীকার করেছিল তারাই।"
+          },
+          {
+            "en": "In at-Tabari, ash-Sha'bi also says the first sentence is about the Muslims, the second about the Jews and the third about the Christians. Al-Qurtubi calls this Ibn al-Arabi's choice and lists Ibn Abbas, Jabir ibn Zayd, Ibn Abi Za'idah and Ibn Shubrumah with it. At-Tabari's own choice: the verses came down about the disbelievers of the People of the Book, since the verses around them concern them. So too, he adds, anyone who does not judge by Allah's ruling while denying it, as Ibn Abbas said: denying it after knowing it was revealed is like denying a prophet after knowing he is one.",
+            "bn": "তাবারীতে শা'বীর আরেকটি কথাও আছে: প্রথম বাক্যটি মুসলমানদের সম্পর্কে, দ্বিতীয়টি ইহুদিদের, তৃতীয়টি খ্রিস্টানদের সম্পর্কে। কুরতুবী একে ইবনুল আরাবীর পছন্দের মত বলেন, আর এর সঙ্গে ইবন আব্বাস, জাবির ইবন যায়দ, ইবন আবী যায়িদা ও ইবন শুবরুমার নাম উল্লেখ করেন। তাবারীর নিজের পছন্দ: আয়াতগুলো আহলে কিতাবের কাফিরদের সম্পর্কে নাযিল হয়েছে, কারণ আগের ও পরের সব আয়াত তাদের নিয়েই। তিনি যোগ করেন, আল্লাহর বিধান অস্বীকার করে যে তা অনুযায়ী ফয়সালা করে না, তার বেলাতেও একই কথা, যেমন ইবন আব্বাস (রাঃ) বলেছেন। কারণ নাযিল হয়েছে জেনেও তা অস্বীকার করা, কাউকে নবী জেনেও তাঁর নবুওয়াত অস্বীকার করার মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kufr Below Kufr",
+          "bn": "কুফরের নিচের কুফর"
+        },
+        "p": [
+          {
+            "en": "Another line of reading separates the one who denies from the one who affirms. Ibn Abbas, via Ali ibn Abi Talha in at-Tabari and Ibn Kathir: whoever denies what Allah sent down has disbelieved; whoever affirms it and does not judge by it is a wrongdoer and a sinner. Al-Baghawi has the same from Ikrimah. Tawus reports from Ibn Abbas: it is kufr by it, but not like disbelieving in Allah, His angels, His Books and His messengers. Ata said: kufr below kufr, zulm below zulm, fisq below fisq.",
+            "bn": "আরেক ধারার ব্যাখ্যা অস্বীকারকারী আর স্বীকারকারীকে আলাদা করে। তাবারী ও ইবন কাসীর আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন: আল্লাহ যা নাযিল করেছেন তা যে অস্বীকার করে, সে কুফরি করল। আর যে তা স্বীকার করে অথচ সে অনুযায়ী ফয়সালা করে না, সে যালিম, ফাসিক। বাগাভী একই কথা আনেন ইকরিমা থেকে। তাউস ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: এটা এ কাজের কুফর, তবে আল্লাহ, তাঁর ফেরেশতা, কিতাব ও রাসূলদের অস্বীকার করার মতো নয়। আতা বলেন: কুফরের নিচে কুফর, যুলমের নিচে যুলম, ফিসকের নিচে ফিসক।"
+          },
+          {
+            "en": "Tawus himself said: not a kufr that takes a person out of the religion. Al-Qurtubi reports from Ibn Mas'ud and al-Hasan that the verse is general, for whoever does not judge by it while believing that lawful; a person who does so knowing it is forbidden is a sinful Muslim whose affair is with Allah. He adds: ruling by something as though it came from Allah is changing His ruling, and entails kufr; ruling from desire and disobedience is a sin that forgiveness can reach. As-Sa'di and the Muyassar draw the same line at believing it lawful.",
+            "bn": "তাউস নিজে বলেন: এটা এমন কুফর নয়, যা মানুষকে দ্বীন থেকে বের করে দেয়। কুরতুবী ইবন মাসঊদ (রাঃ) ও হাসান থেকে বর্ণনা করেন, আয়াতটি ব্যাপক: আল্লাহর বিধান অনুযায়ী ফয়সালা না করে যে-ই সেটাকে বৈধ মনে করে, তার উপরই এটি খাটে। আর হারাম জেনেও যে তা করে, সে গুনাহগার মুসলিম, তার বিষয় আল্লাহর হাতে। কুরতুবী যোগ করেন: কোনো কিছুকে আল্লাহর পক্ষ থেকে বলে চালিয়ে দিয়ে ফয়সালা করা মানে তাঁর বিধান বদলে ফেলা, এতে কুফর অনিবার্য। আর প্রবৃত্তি ও নাফরমানির বশে ফয়সালা করা এমন গুনাহ, যা পর্যন্ত মাগফিরাত পৌঁছাতে পারে। সা'দী ও মুয়াসসারও সীমারেখা টানেন বৈধ মনে করার জায়গায়।"
+          },
+          {
+            "en": "Al-Baghawi adds Abd al-Aziz al-Kinani's reading, that the verses concern the whole of what Allah sent down, so a person who judges by tawhid and abandons shirk, yet does not judge by every law, is not under them. Then he closes with what the scholars said: this is when a person rejects the text of Allah's ruling openly and deliberately; as for a person to whom it was hidden, or who erred in interpretation, no. This article settles none of these readings.",
+            "bn": "বাগাভী আবদুল আযীয আল-কিনানীর ব্যাখ্যাও আনেন: আয়াতগুলো আল্লাহর নাযিল করা সবকিছু নিয়ে। তাই যে তাওহীদ অনুযায়ী ফয়সালা করে, শিরক ছেড়ে দেয়, অথচ সব বিধান মেনে চলে না, সে এ আয়াতের আওতায় পড়ে না। এরপর তিনি আলেমদের কথা দিয়ে শেষ করেন: এটা তখন, যখন কেউ জেনেবুঝে প্রকাশ্যে আল্লাহর বিধানের স্পষ্ট বক্তব্য প্রত্যাখ্যান করে। কিন্তু যার কাছে তা অজানা ছিল, কিংবা ব্যাখ্যায় যে ভুল করেছে, তার বেলায় নয়। এই প্রবন্ধ এসব মতের কোনোটির মীমাংসা করে না।"
+          },
+          {
+            "en": "The verse describes what the text describes: learned men of a past community who hid Allah's ruling and replaced it, a danger the commentators say this Ummah can fall into as well. It is not a verdict on any people, scholar, ruler or state today, and it licenses nothing against any living person or community. The word kafir in it is not handed to the reader to place on anyone.",
+            "bn": "আয়াতটি কেবল তা-ই বর্ণনা করে, যা এর পাঠে আছে: অতীতের এক সম্প্রদায়ের জ্ঞানীরা আল্লাহর বিধান লুকিয়ে অন্য কিছু দিয়ে তা বদলে দিয়েছিল। তাফসীরকারেরা বলেন, এ বিপদে এই উম্মাহও পড়তে পারে। এটা আজকের কোনো জাতি, আলেম, শাসক বা রাষ্ট্রের উপর রায় নয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। এর 'কাফির' শব্দটি কারও গায়ে লাগানোর জন্য পাঠকের হাতে তুলে দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Left in My Keeping",
+          "bn": "আমার হাতে যা রাখা হয়েছে"
+        },
+        "p": [
+          {
+            "en": "Most readers will never judge a case, but istuhfizu reaches anyone who has learned a verse, a ruling or a Sunnah. Say it when asked, even to a room that would rather not hear it, and say it alike to the strong and the weak. Refuse the small price in its ordinary forms: a gift that softens a reference, a friendship that bends a verdict. And read Hudhayfa's words as a mirror, not a charge: their road is open to us too.",
+            "bn": "বেশিরভাগ পাঠক কখনো কোনো মামলার বিচার করবেন না। তবু ইস্তুহফিযূ শব্দটি তাঁর কাছেও পৌঁছায়, যিনি একটি আয়াত, একটি বিধান বা একটি সুন্নাহ শিখেছেন। কেউ জানতে চাইলে তা বলুন, এমন বৈঠকেও, যেখানে লোকে শুনতে চায় না। সবল আর দুর্বল, দুজনকেই একইভাবে বলুন। তুচ্ছ দামকে তার সাধারণ চেহারাতেও ফিরিয়ে দিন: যে উপহার কারও সুপারিশ নরম করে দেয়, যে বন্ধুত্ব রায় বাঁকিয়ে দেয়। আর হুযাইফা (রাঃ)-এর কথাকে অভিযোগ হিসেবে নয়, আয়না হিসেবে পড়ুন: তাদের পথ আমাদের সামনেও খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "5:45": {
     "sections": [
       {

@@ -42961,6 +42961,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let the amount of something decide whether it is good; a little that is lawful outweighs much that is not, and taqwa is how the wise weigh.",
     "lessonBn": "কোনো কিছুর পরিমাণ দেখে তার ভালো-মন্দ ঠিক করবেন না। অল্প হালাল অনেক হারামের চেয়ে ভারী, আর তাকওয়া দিয়েই বুদ্ধিমানেরা ওজন করে।"
+  },
+  "5:44": {
+    "reflectionEn": "The Torah is praised here as guidance and light, and the verse names those who kept it: prophets who submitted to Allah, and men of knowledge who were entrusted with His Book and stood as its witnesses. Then two commands are set in the middle of the verse: do not fear people, fear Me; and do not sell My verses for a small price. The closing sentence is heavy, and the scholars have read it in more than one way. It is not a verdict for me to pass on anyone. It asks something nearer. Whatever I know of Allah's Book was handed to me as a trust. When saying it would cost me something, do I say it, or do I stay quiet and call that wisdom?",
+    "reflectionBn": "এখানে তাওরাতের প্রশংসা এসেছে হিদায়াত ও নূর বলে। আয়াতটি নাম ধরে বলে কারা একে আগলে রেখেছিলেন: আল্লাহর কাছে আত্মসমর্পিত নবীগণ, আর সেই জ্ঞানীরা, যাঁদের হাতে তাঁর কিতাব আমানত রাখা হয়েছিল এবং যাঁরা ছিলেন এর সাক্ষী। তারপর আয়াতের ঠিক মাঝখানে দুটি হুকুম: মানুষকে ভয় কোরো না, আমাকে ভয় করো; আর আমার আয়াত তুচ্ছ দামে বেচো না। শেষ বাক্যটি ভারী, আলেমরা একে একাধিকভাবে বুঝেছেন। এটা কারও উপর রায় দেওয়ার জন্য আমার হাতে তুলে দেওয়া হয়নি। এর প্রশ্নটা আরও কাছের। আল্লাহর কিতাবের যতটুকু আমি জানি, তা আমার কাছে আমানত। সেটা বলতে গেলে যখন কিছু হারানোর ভয় থাকে, তখন কি আমি বলি? নাকি চুপ থেকে সেই চুপ থাকাকে বুদ্ধিমানের কাজ বলে চালিয়ে দিই?",
+    "pointsEn": [
+      "What do I know of Allah's guidance that I have left unsaid because I feared what people would think of me?",
+      "Is there a ruling I already know that I keep hoping a second opinion will soften for me?",
+      "Has a gift, a favour or a friendship ever decided what I called right?",
+      "When I read a hard verse about others, do I first ask what it asks of me?",
+      "Who taught me what I know of the Book, and am I passing it on as faithfully as I received it?"
+    ],
+    "pointsBn": [
+      "আল্লাহর হিদায়াতের কোন কথাটা আমি জানি, অথচ লোকে কী ভাববে সেই ভয়ে মুখে আনিনি?",
+      "এমন কোনো বিধান কি আছে, যা আমি আগেই জানি, তবু আশা করে আছি অন্য কারও মত এসে সেটাকে আমার জন্য নরম করে দেবে?",
+      "কোনো উপহার, অনুগ্রহ বা বন্ধুত্ব কি কখনো ঠিক করে দিয়েছে, আমি কোনটাকে সঠিক বলব?",
+      "অন্যদের নিয়ে কোনো কঠিন আয়াত পড়লে আমি কি আগে নিজেকে জিজ্ঞেস করি, এটা আমার কাছে কী চায়?",
+      "কিতাবের যা জানি তা কে শিখিয়েছেন? যেমন বিশ্বস্তভাবে পেয়েছি, তেমনি কি অন্যের কাছে পৌঁছে দিচ্ছি?"
+    ],
+    "lessonEn": "What you know of Allah's Book is a trust: fear Him more than people, never trade it for a small gain, and apply its warnings to yourself first.",
+    "lessonBn": "আল্লাহর কিতাবের যা জানেন তা আমানত: মানুষের চেয়ে তাঁকে বেশি ভয় করুন, তুচ্ছ লাভের বিনিময়ে তা বেচবেন না, আর এর সতর্কবাণী আগে নিজের উপর খাটান।"
   }
 };
 
