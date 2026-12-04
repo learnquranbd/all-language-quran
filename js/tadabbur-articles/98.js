@@ -310,5 +310,149 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "98:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Surah's Final Promise",
+          "bn": "সূরার শেষ প্রতিশ্রুতি"
+        },
+        "p": [
+          {
+            "en": "Jaza'uhum 'inda rabbihim: their reward is with their Lord. The pronoun reaches back to the verse before. 98:6 placed those who disbelieved among the People of the Book and the idolaters in the fire of Hell, abiding there, and called them the worst of creatures; 98:7 answered with those who believed and did righteous deeds, the best of creatures. At-Tabari reads the 'their' of this verse exactly so: the reward of these who believed and did righteous deeds. This is the last verse of al-Bayyina, and at-Tabari and Ibn Kathir both end their commentary on the surah here.",
+            "bn": "জাযাউহুম ইনদা রাব্বিহিম: তাদের প্রতিদান তাদের রবের কাছে। 'তাদের' শব্দটি এক আয়াত পেছনে ফিরে যায়। ৯৮:৬ আয়াতে কিতাবধারীদের মধ্যে যারা কুফরি করেছে তারা আর মুশরিকরা জাহান্নামের আগুনে চিরকাল থাকবে, আর তাদের বলা হয়েছে সৃষ্টির অধম। ৯৮:৭ আয়াত এর জবাবে আনে তাদের কথা, যারা ঈমান এনেছে আর নেক আমল করেছে: তারাই সৃষ্টির সেরা। তাবারী এ আয়াতের 'তাদের' ঠিক এভাবেই পড়েন: এরা সেই লোক, যারা ঈমান এনেছে আর নেক আমল করেছে, প্রতিদান তাদেরই। আল-বাইয়্যিনার এটাই শেষ আয়াত। তাবারী ও ইবন কাসীর দুজনেই এখানে এসে সূরার তাফসীর শেষ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi glosses the opening words one at a time. Jaza'uhum is thawabuhum, their reward; 'inda rabbihim means with their Creator and their Owner. At-Tabari and Ibn Kathir both add a time to the place: the reward is with their Lord on the Day of Resurrection, and the Muyassar says the same. So the verse is not describing a wage paid out in this world. It names a reward kept safe with the One who created the doer and owns him, to be handed over on the day of return.",
+            "bn": "কুরতুবী শুরুর শব্দগুলো একটা একটা করে খোলেন। জাযাউহুম মানে সাওয়াবুহুম, তাদের প্রতিদান। ইনদা রাব্বিহিম মানে তাদের স্রষ্টা ও মালিকের কাছে। তাবারী ও ইবন কাসীর জায়গার সঙ্গে সময়ও জুড়ে দেন: এ প্রতিদান তাদের রবের কাছে, কিয়ামতের দিন। মুয়াসসারও একই কথা বলে। তাই আয়াতটি দুনিয়ায় চুকিয়ে দেওয়া কোনো মজুরির কথা বলছে না। এ এমন প্রতিদান, যা জমা আছে সেই সত্তার কাছে, যিনি আমলকারীকে সৃষ্টি করেছেন এবং তার মালিক। ফিরে যাওয়ার দিন তা হাতে তুলে দেওয়া হবে।"
+          },
+          {
+            "en": "Ibn Kathir, on 98:7, reports that Abu Hurayra (RA) and a group of scholars took 'the best of creatures' as proof that the believers hold a rank among creatures above the angels. That ranking is a question of creed, and it is reported here as Ibn Kathir reports it, without settling it either way. What 98:8 adds is not a ranking at all. It turns from who these people are to what awaits them: gardens, a forever without end, and a pleasure that passes between the servants and their Lord in both directions.",
+            "bn": "ইবন কাসীর ৯৮:৭ আয়াতের আলোচনায় জানান, আবু হুরায়রা (রাঃ) ও আলেমদের একটি দল 'সৃষ্টির সেরা' কথাটিকে প্রমাণ হিসেবে নিয়েছেন যে মুমিনদের মর্যাদা ফেরেশতাদের চেয়েও উপরে। এ তুলনা আকীদার প্রশ্ন। ইবন কাসীর যেভাবে বর্ণনা করেছেন, এখানে সেভাবেই রাখা হলো, কোনো পক্ষে রায় না দিয়ে। ৯৮:৮ আয়াত অবশ্য কোনো মর্যাদার তালিকা দেয় না। এরা কারা, সে কথা থেকে আয়াত চলে যায় এদের জন্য কী অপেক্ষা করছে সেদিকে: বাগান, শেষ না হওয়া চিরকাল, আর বান্দা ও রবের মধ্যে দুদিক থেকে বয়ে চলা সন্তুষ্টি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gardens Nobody Leaves",
+          "bn": "যে বাগান কেউ ছাড়ে না"
+        },
+        "p": [
+          {
+            "en": "Jannatu 'adn. Al-Qurtubi defines jannat as basatin, orchards, and 'adn as iqama, residence. At-Tabari puts the two together: orchards of residence la za'na fiha, with no setting out from them on a journey. As-Sa'di keeps at-Tabari's phrase and adds two more negations: gardens of residence with no departure, no journeying, and no seeking of any aim above them. The Muyassar's paraphrase is gardens of residence and of settledness, at the utmost of beauty. All four agree on the core: this is a place a person comes to stay.",
+            "bn": "জান্নাতু আদন। কুরতুবী জান্নাত শব্দের অর্থ বলেন বাসাতীন, বাগান। আর আদন মানে ইকামা, বসবাস। তাবারী দুটো মিলিয়ে বলেন: বসবাসের বাগান, যেখান থেকে কাউকে আর সফরে বের হতে হয় না। সা'দী তাবারীর কথাটি রেখে আরও দুটি 'না' যোগ করেন: এমন বসবাসের বাগান, যেখানে চলে যাওয়া নেই, যাত্রা নেই, আর এর চেয়ে উঁচু কোনো লক্ষ্যের খোঁজও নেই। মুয়াসসারের ব্যাখ্যায় এ হলো বসবাস ও স্থিতির বাগান, সৌন্দর্যের শেষ সীমায়। চারজনই মূল কথায় একমত: এখানে মানুষ আসে থেকে যাওয়ার জন্য।"
+          },
+          {
+            "en": "As-Sa'di's last phrase reaches past the place to the heart of whoever lives there. People leave a home either because they are made to or because somewhere else looks better. No departure answers the first; no aim above it answers the second, the restlessness that always wants more. In this world even a beloved house is left, for work, for a bigger house, or at death. The gardens of 'adn, as as-Sa'di reads them, are a dwelling from which neither the outside nor the inside pushes anyone to go.",
+            "bn": "সা'দীর শেষ কথাটি জায়গা পেরিয়ে পৌঁছে যায় সেখানে বসবাসকারীর মনে। মানুষ ঘর ছাড়ে দুই কারণে। হয় তাকে বের করে দেওয়া হয়, নয়তো অন্য কোথাও আরও ভালো মনে হয়। 'চলে যাওয়া নেই' কথাটি প্রথম কারণের জবাব। 'এর উপরে কোনো লক্ষ্য নেই' জবাব দেয় দ্বিতীয়টির, মানে সেই অস্থিরতার, যা সবসময় আরেকটু বেশি চায়। দুনিয়ায় প্রিয় ঘরও একদিন ছাড়তে হয়, কাজের জন্য, বড় বাড়ির জন্য, কিংবা মৃত্যুতে। সা'দীর পাঠে আদনের বাগান এমন ঠিকানা, যেখান থেকে বাইরের কোনো চাপ বা ভেতরের কোনো টান কাউকে সরিয়ে নেয় না।"
+          },
+          {
+            "en": "Al-Qurtubi adds the root and a second reading. He gives 'adana bi-l-makan, he stayed in a place and settled there, and ma'din al-shay', a thing's centre and its settled place, and cites a line of the poet al-A'sha that uses the verb 'adana. Then he reports that the commentators say jannat 'adn is butnan al-janna, the middle of Paradise. The two readings do not compete. The root gives a residence that does not end; the commentators he cites give it a location, at the very heart of the gardens.",
+            "bn": "কুরতুবী শব্দের মূল আর আরেকটি ব্যাখ্যাও আনেন। তিনি বলেন, আদানা বিল-মাকান মানে কোনো জায়গায় থেকে গেল, স্থির হলো। আর মা'দিনুশ শাই মানে কোনো জিনিসের কেন্দ্র ও স্থিতির জায়গা। প্রমাণ হিসেবে তিনি কবি আ'শার একটি পঙ্‌ক্তি আনেন, যেখানে আদানা ক্রিয়াটি এসেছে। তারপর তিনি জানান, মুফাসসিরগণ বলেন, জান্নাতু আদন হলো জান্নাতের মাঝখান। দুই ব্যাখ্যার মধ্যে কোনো বিরোধ নেই। ধাতুটি বলে এমন বসবাসের কথা, যা শেষ হয় না। আর তিনি যে মুফাসসিরদের কথা আনেন, তাঁরা এর জায়গাও দেখিয়ে দেন: বাগানগুলোর একেবারে কেন্দ্রে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rivers Below, No End Ahead",
+          "bn": "নিচে নদী, সামনে শেষ নেই"
+        },
+        "p": [
+          {
+            "en": "Tajri min tahtiha al-anhar: rivers flow beneath it. The commentators place the 'beneath' a little differently. At-Tabari says the rivers run from beneath its trees; the Muyassar says from beneath its palaces. Neither excludes the other, and the verse leaves the picture open: water moving below shade and below dwellings. Then khalidina fiha abadan, abiding in it forever. At-Tabari explains: remaining in it forever, they will not be brought out of it and they will not die in it. Al-Qurtubi gives the same pair in fewer words: they will not depart and they will not die.",
+            "bn": "তাজরী মিন তাহতিহাল আনহার: এর নিচ দিয়ে নদী বয়ে যায়। 'নিচ' কোথায়, তা মুফাসসিরগণ একটু ভিন্নভাবে দেখান। তাবারী বলেন, নদী বয়ে যায় এর গাছপালার নিচ দিয়ে। মুয়াসসার বলে, এর প্রাসাদগুলোর নিচ দিয়ে। একটি অন্যটিকে বাদ দেয় না, আর আয়াতও ছবিটা খোলা রাখে: ছায়ার নিচে, ঘরের নিচে বয়ে চলা পানি। তারপর খালিদীনা ফীহা আবাদা: তাতে চিরকাল থাকবে। তাবারীর ব্যাখ্যা: সেখানে চিরদিন থাকবে, সেখান থেকে তাদের বের করা হবে না, সেখানে তারা মরবেও না। কুরতুবী একই দুটি কথা আরও সংক্ষেপে বলেন: তারা চলে যাবে না, মরবেও না।"
+          },
+          {
+            "en": "Ibn Kathir explains the forever with three negations: without separation, without ending, and without running out. Each closes a different door by which loss enters a joy in this world. A person is parted from what he loves; or the thing itself comes to an end; or it is slowly used up until the last of it is gone. The verse does not leave khalidin, abiding, on its own; it adds abadan, forever. Even a lasting gift is spoiled if its owner knows it must end, and this gift is told, inside its own description, that it will not.",
+            "bn": "ইবন কাসীর এই চিরকালকে বোঝান তিনটি 'না' দিয়ে: বিচ্ছেদ নেই, সমাপ্তি নেই, ফুরিয়ে যাওয়া নেই। দুনিয়ার আনন্দে ক্ষতি ঢোকে তিনটি দরজা দিয়ে, আর প্রতিটি 'না' একেকটি দরজা বন্ধ করে। কখনো মানুষ প্রিয় জিনিস থেকে আলাদা হয়ে যায়। কখনো জিনিসটাই শেষ হয়ে যায়। কখনো তা একটু একটু করে খরচ হতে হতে একদিন ফুরিয়ে যায়। আয়াত খালিদীন, মানে থাকবে, শব্দটিকে একা রাখেনি। সঙ্গে জুড়েছে আবাদা, চিরকাল। টেকসই উপহারও নষ্ট হয়ে যায়, যদি জানা থাকে একদিন তা শেষ হবে। আর এ উপহারের বর্ণনার ভেতরেই বলে দেওয়া হয়েছে, তা শেষ হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pleasure Running Both Ways",
+          "bn": "দুদিক থেকে সন্তুষ্টি"
+        },
+        "p": [
+          {
+            "en": "Radiya Allahu 'anhum wa radu 'anhu: Allah is pleased with them, and they are pleased with Him. The commentators explain each half in turn. Of the first, at-Tabari says Allah is pleased with them for the obedience they gave Him in the world, and for the work they did there to save themselves from His punishment. Al-Qurtubi reports from Ibn 'Abbas (RA) that He is pleased with their deeds. The Muyassar renders it as He accepted their righteous deeds, and as-Sa'di says He is pleased with them for what they carried out of the things that please Him.",
+            "bn": "রাদিয়াল্লাহু আনহুম ওয়া রাদূ আনহু: আল্লাহ তাদের উপর সন্তুষ্ট, তারাও তাঁর উপর সন্তুষ্ট। মুফাসসিরগণ দুই অংশ আলাদা করে ব্যাখ্যা করেন। প্রথম অংশ সম্পর্কে তাবারী বলেন, দুনিয়ায় তারা তাঁর আনুগত্য করেছে আর তাঁর শাস্তি থেকে বাঁচার জন্য আমল করেছে, তাই আল্লাহ তাদের উপর সন্তুষ্ট। কুরতুবী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: তিনি তাদের আমলের উপর সন্তুষ্ট। মুয়াসসারের ভাষায়, তিনি তাদের নেক আমল কবুল করেছেন। সা'দী বলেন, যেসব কাজে তিনি খুশি হন, তারা তা পালন করেছে বলে তিনি তাদের উপর সন্তুষ্ট।"
+          },
+          {
+            "en": "Of the second half, at-Tabari says they are pleased with Him for the reward He gives them on that day for their obedience in the world, and for the honour with which He repays them. Al-Qurtubi: they are pleased with the reward of Allah, Mighty and Majestic. As-Sa'di and the Muyassar use nearly the same words: pleased with Him for the kinds of honour He has prepared for them. Read together, the commentators join the two halves into one exchange. Their deeds in the world drew His pleasure, and His gift in the next world draws theirs.",
+            "bn": "দ্বিতীয় অংশ সম্পর্কে তাবারী বলেন, দুনিয়ার আনুগত্যের বিনিময়ে সেদিন তিনি তাদের যে প্রতিদান দেবেন আর যে সম্মান দিয়ে পুরস্কৃত করবেন, তাতে তারা তাঁর উপর সন্তুষ্ট। কুরতুবীর কথা: তারা মহিমান্বিত আল্লাহর প্রতিদানে সন্তুষ্ট। সা'দী ও মুয়াসসার প্রায় একই শব্দে বলেন: তাদের জন্য তিনি নানা রকম সম্মান প্রস্তুত রেখেছেন, তাই তারা তাঁর উপর সন্তুষ্ট। একসঙ্গে পড়লে মুফাসসিরদের ব্যাখ্যায় দুই অংশ মিলে একটি লেনদেন হয়ে যায়। দুনিয়ায় তাদের আমল তাঁর সন্তুষ্টি এনেছে, আর আখিরাতে তাঁর দান এনেছে তাদের সন্তুষ্টি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Higher Than the Lasting Bliss",
+          "bn": "স্থায়ী নিয়ামতের চেয়েও উঁচু"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir goes a step further and weighs the gifts against each other. After the gardens, the rivers and the forever, he says that the station of His being pleased with them is higher than the lasting bliss they are given, and that they are pleased with Him for the all-embracing favour He has granted them. In his reading the verse climbs as it goes: the gardens are great, but the clause that follows them names something greater.",
+            "bn": "ইবন কাসীর আরও এক ধাপ এগিয়ে দানগুলোকে একটির সঙ্গে অন্যটি মেপে দেখেন। বাগান, নদী আর চিরকালের পর তিনি বলেন, তাদের উপর আল্লাহর সন্তুষ্টির মর্যাদা তাদের দেওয়া স্থায়ী নিয়ামতের চেয়েও উঁচু। আর তারা তাঁর উপর সন্তুষ্ট, কারণ তিনি তাদের ব্যাপক অনুগ্রহ দান করেছেন। তাঁর পাঠে আয়াতটি যত এগোয় তত উপরে ওঠে। বাগান বিশাল ব্যাপার, কিন্তু তার পরের বাক্যটি আরও বড় কিছুর নাম নেয়।"
+          },
+          {
+            "en": "The same paired phrase, radiya Allahu 'anhum wa radu 'anhu, appears in 9:100 as well, and in both places the order is the same: His pleasure with them comes first, theirs with Him follows. Before anything is said of what the servants feel, the verse says how their Lord regards them. If the crown of the garden is His pleasure, then work done now to seek it is not a lesser kind of work; it aims at the very thing the garden is crowned with.",
+            "bn": "রাদিয়াল্লাহু আনহুম ওয়া রাদূ আনহু, এই জোড়া কথাটি ৯:১০০ আয়াতেও এসেছে। দুই জায়গাতেই ক্রম একই: আগে তাদের উপর তাঁর সন্তুষ্টি, পরে তাঁর উপর তাদের সন্তুষ্টি। বান্দারা কী অনুভব করে, সে কথা বলার আগেই আয়াত জানিয়ে দেয়, তাদের রব তাদের কোন চোখে দেখেন। বাগানের মুকুট যদি হয় তাঁর সন্তুষ্টি, তাহলে আজ সেই সন্তুষ্টি খুঁজে যে আমল করা হয়, তা ছোট কোনো আমল নয়। তার লক্ষ্য ঠিক সেই জিনিস, যা দিয়ে বাগানের মুকুট গড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Content With Him and His Decree",
+          "bn": "তাঁকে নিয়ে খুশি, তাঁর ফয়সালাতেও"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi adds a distinction, introduced with qila, it is said, so as a reported view rather than his own verdict. Rida, contentment, divides into two kinds: rida bihi, contentment with Him, and rida 'anhu, contentment regarding Him. To be content with Him is to accept Him as Lord and as the One who directs all affairs. To be content regarding Him is to accept what He decrees and determines. The verse uses the second form, radu 'anhu, and in the reading al-Baghawi reports, that means being content with what He decrees.",
+            "bn": "বাগাভী একটি পার্থক্য তুলে ধরেন, তবে 'কীলা', মানে 'বলা হয়', কথাটি দিয়ে। অর্থাৎ এটা তাঁর নিজের রায় নয়, একটি বর্ণিত মত। রিদা বা সন্তুষ্টি দুই রকম: রিদা বিহী, তাঁকে নিয়ে সন্তুষ্টি, আর রিদা আনহু, তাঁর ব্যাপারে সন্তুষ্টি। তাঁকে নিয়ে সন্তুষ্ট থাকা মানে তাঁকে রব হিসেবে মেনে নেওয়া, সব কাজের পরিচালক হিসেবে মেনে নেওয়া। তাঁর ব্যাপারে সন্তুষ্ট থাকা মানে তিনি যা ফয়সালা করেন ও নির্ধারণ করেন, তা মেনে নেওয়া। আয়াতে এসেছে দ্বিতীয় রূপটি, রাদূ আনহু। বাগাভীর উদ্ধৃত মতে এর অর্থ তাঁর ফয়সালায় সন্তুষ্ট থাকা।"
+          },
+          {
+            "en": "Then al-Baghawi quotes as-Suddi, may Allah have mercy on him: if you are not pleased with Allah, how do you ask Him to be pleased with you? The saying turns the verse into a question for the living. The verse describes a contentment that runs both ways in the Hereafter. As-Suddi asks whether the reader, still in this world, will give his own half now: accept his Lord, and accept what his Lord has decreed for him, rather than waiting for the garden to make him content.",
+            "bn": "তারপর বাগাভী সুদ্দীর (রহঃ) একটি কথা আনেন: তুমি যদি আল্লাহর উপর সন্তুষ্ট না থাকো, তাহলে কীভাবে তাঁর কাছে চাও যে তিনি তোমার উপর সন্তুষ্ট হোন? কথাটি আয়াতকে জীবিত মানুষের সামনে প্রশ্ন বানিয়ে দাঁড় করায়। আয়াত বলছে আখিরাতের এমন সন্তুষ্টির কথা, যা দুদিক থেকে আসে। সুদ্দী জানতে চান, পাঠক কি এই দুনিয়াতেই নিজের অংশটা দিতে রাজি? রবকে রব হিসেবে মেনে নিতে, আর রব তার জন্য যা ঠিক করেছেন তা মেনে নিতে? নাকি সে অপেক্ষা করবে, কবে বাগান এসে তাকে খুশি করবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Awe, Not Alarm",
+          "bn": "আতঙ্ক নয়, সম্ভ্রম"
+        },
+        "p": [
+          {
+            "en": "Dhalika li-man khashiya rabbah: that is for whoever fears his Lord. Al-Qurtubi takes 'that' as Paradise; at-Tabari as all the good just described and promised; as-Sa'di and the Muyassar as the fine reward. Then they say who it is that fears. At-Tabari: whoever feared Allah in the world, in his secret and his open life, and so guarded himself by performing His obligations and avoiding disobedience to Him. Al-Qurtubi and al-Baghawi: he held back from sins. As-Sa'di: he held back from sins and carried out what was required of him.",
+            "bn": "যালিকা লিমান খাশিয়া রাব্বাহ: এ তার জন্য, যে তার রবকে ভয় করে। কুরতুবী 'এ' বলতে বোঝেন জান্নাত। তাবারী বোঝেন এইমাত্র বর্ণিত ও প্রতিশ্রুত সব কল্যাণ। সা'দী ও মুয়াসসার বোঝেন উত্তম প্রতিদান। তারপর তাঁরা বলেন, ভয়কারী কে। তাবারী বলেন: যে দুনিয়ায় আল্লাহকে ভয় করেছে গোপনে ও প্রকাশ্যে, আর তাই তাঁর ফরজগুলো আদায় করে ও তাঁর নাফরমানি এড়িয়ে নিজেকে রক্ষা করেছে। কুরতুবী ও বাগাভীর কথা: সে গুনাহ থেকে বিরত থেকেছে। সা'দী বলেন: সে গুনাহ থেকে বিরত থেকেছে আর তার উপর যা ফরজ ছিল তা পালন করেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an presses on the word itself. Khashya here, it says, is not the agitated, disturbed feeling a person has toward an enemy, a wild beast or something that might harm him. It is a deep, reverential awe of Allah's majesty and His incomparability, which leads a person to obey Him, to do every work to reach His pleasure and to avoid whatever would displease Him. Ma'arif calls it the axis on which religious perfection and all the bounties of the Hereafter turn. Fear of a beast sends a person running away; this awe leads him to obedience.",
+            "bn": "মাআরিফুল কুরআন শব্দটির উপরই জোর দেয়। এখানে খাশইয়া মানে সেই অস্থির, বিচলিত অনুভূতি নয়, যা মানুষের হয় শত্রু, হিংস্র জন্তু বা ক্ষতিকর কিছুর সামনে। এ হলো আল্লাহর মহিমা ও তাঁর অতুলনীয়তার প্রতি গভীর সম্ভ্রম, যা মানুষকে তাঁর আনুগত্যে নিয়ে যায়। এ সম্ভ্রমেই বান্দা সব কাজ করে তাঁর সন্তুষ্টির জন্য, আর তাঁর অসন্তুষ্টির সব উপলক্ষ এড়িয়ে চলে। মাআরিফের ভাষায়, দ্বীনের পূর্ণতা আর আখিরাতের সব নিয়ামত এই অক্ষের উপরই ঘোরে। জন্তুর ভয় মানুষকে দূরে পালাতে বাধ্য করে। এই সম্ভ্রম তাকে নিয়ে যায় আনুগত্যের দিকে।"
+          },
+          {
+            "en": "Ibn Kathir describes the same person from the inside: one who fears Allah and guards himself as truly as He deserves, who worships Him as though he sees Him, knowing that even if he does not see Him, He sees him. Ibn Kathir names no hadith here, but his words echo a report in Sahih al-Bukhari (50), from Abu Hurayra (RA), which is not attached to this verse. Asked what ihsan is, the Prophet ﷺ answered: 'To worship Allah as if you see Him, and if you cannot achieve this state of devotion then you must consider that He is looking at you.'",
+            "bn": "ইবন কাসীর একই মানুষকে দেখান ভেতর থেকে: সে আল্লাহকে ভয় করে এবং যেমন ভয় করা তাঁর হক, তেমনি সাবধান থাকে। সে তাঁর ইবাদত করে যেন তাঁকে দেখছে, আর জানে, সে তাঁকে না দেখলেও তিনি তাকে দেখছেন। ইবন কাসীর এখানে কোনো হাদীসের নাম নেননি। তবে তাঁর কথায় সহীহ বুখারীর (৫০) একটি বর্ণনার প্রতিধ্বনি আছে, যা আবু হুরায়রা (রাঃ) থেকে বর্ণিত এবং এ আয়াতের সঙ্গে যুক্ত নয়। ইহসান কী, জানতে চাওয়া হলে নবী ﷺ বলেন: 'আল্লাহর ইবাদত করা এমনভাবে, যেন তুমি তাঁকে দেখছ। আর যদি সে অবস্থায় পৌঁছাতে না পারো, তবে মনে রাখবে, তিনি তোমাকে দেখছেন।'"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise, Not a Verdict",
+          "bn": "প্রতিশ্রুতি, রায় নয়"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs fetched for this verse attaches a sound hadith to it. Ibn Kathir closes with a report he relays from Imam Ahmad, from Abu Hurayra (RA), on who are the best and the worst of creation; it comes with no grading in his text, and so it is only mentioned here. Al-Baghawi's report of the Prophet ﷺ reciting this surah to Ubayy (RA) belongs to the surah as a whole and is told in the articles on 98:1 and 98:5.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। ইবন কাসীর শেষে ইমাম আহমদের সূত্রে আবু হুরায়রা (রাঃ) থেকে একটি বর্ণনা আনেন, বিষয় সৃষ্টির সেরা ও সৃষ্টির অধম কারা। তাঁর লেখায় এর কোনো মান নির্ণয় করা নেই, তাই এখানে শুধু উল্লেখ করা হলো। উবাই (রাঃ)-কে নবী ﷺ এ সূরা পড়ে শোনানোর যে বর্ণনা বাগাভী আনেন, তা গোটা সূরার সঙ্গে যুক্ত। সে কথা আছে ৯৮:১ ও ৯৮:৫ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "Because this verse completes the contrast begun in 98:6, one thing must be said plainly. The surah names the disbelievers among the People of the Book and the idolaters, and it describes what the text describes: two outcomes, and the faith and deeds that lead to each. It licenses nothing against any living person or community, and it gives no reader the right to place anyone he knows in either group. Its last four words point the other way, back at the reader: the reward is for whoever fears his Lord, and at-Tabari spells that fear out as fear in secret as in the open.",
+            "bn": "এ আয়াত ৯৮:৬ আয়াতে শুরু হওয়া তুলনাটি পূর্ণ করে, তাই একটা কথা সোজাসুজি বলা দরকার। সূরাটি কিতাবধারীদের মধ্যে যারা কুফরি করেছে তাদের আর মুশরিকদের কথা বলে। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: দুটি পরিণতি, আর প্রতিটির দিকে নিয়ে যাওয়া ঈমান ও আমল। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কোনো পাঠককে এ অধিকারও দেয় না যে, পরিচিত কাউকে সে এক দলে বা অন্য দলে বসিয়ে দেবে। আয়াতের শেষ চারটি শব্দ বরং আঙুল ফেরায় পাঠকের দিকেই: প্রতিদান তার জন্য, যে তার রবকে ভয় করে। আর তাবারী সেই ভয়ের ব্যাখ্যা দেন: গোপনে যেমন, প্রকাশ্যেও তেমন।"
+          }
+        ]
+      }
+    ]
   }
 });

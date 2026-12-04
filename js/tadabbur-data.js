@@ -40945,6 +40945,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whatever guidance you have was given, not produced by yourself; remember the One who found you without it, and be gentle with those still asking the way.",
     "lessonBn": "আপনার যা হিদায়াত আছে তা দান, নিজের তৈরি নয়। যিনি আপনাকে তা ছাড়াই পেয়ে পথ দেখিয়েছেন তাঁকে মনে রাখুন, আর যারা এখনো পথ জিজ্ঞেস করছে তাদের প্রতি কোমল হোন।"
+  },
+  "98:8": {
+    "reflectionEn": "The surah closes on a reward, and the reward is given an address: with their Lord. Gardens where no one packs to leave, rivers running beneath, and a forever that does not run out. Then, before the verse says who it is for, it names something larger than the gardens: Allah is pleased with them, and they are pleased with Him. The contentment runs both ways. The last words hand all of it to whoever fears his Lord, and the fear meant here is awe, the kind that keeps a person obedient in private as in public. So the question turns to me. Am I living toward His pleasure, or only toward the garden? And am I content with Him today, in what He has already decreed for me?",
+    "reflectionBn": "সূরাটি শেষ হয় এক প্রতিদানের কথায়, আর সেই প্রতিদানের ঠিকানাও বলে দেওয়া হয়: তাদের রবের কাছে। এমন বাগান, যেখান থেকে কেউ কখনো তল্পিতল্পা গুটিয়ে চলে যায় না। নিচ দিয়ে নদী বয়ে যায়, আর চিরকাল কখনো ফুরায় না। তারপর, কাদের জন্য এ প্রতিদান তা বলার আগেই, আয়াত বাগানের চেয়েও বড় একটা কথা বলে: আল্লাহ তাদের উপর সন্তুষ্ট, তারাও তাঁর উপর সন্তুষ্ট। সন্তুষ্টি দুদিক থেকেই। শেষ কথায় সবকিছু তুলে দেওয়া হয় তার হাতে, যে তার রবকে ভয় করে। এ ভয় সম্ভ্রমের ভয়, যা মানুষকে লোকচক্ষুর সামনে যেমন, আড়ালেও তেমনি আনুগত্যে ধরে রাখে। তাই প্রশ্নটা এবার আমার দিকে। আমি কি তাঁর সন্তুষ্টির দিকে চলছি, নাকি শুধু বাগানের দিকে? আর আজ তিনি আমার জন্য যা ঠিক করে রেখেছেন, তাতে কি আমি তাঁর উপর সন্তুষ্ট?",
+    "pointsEn": [
+      "If no one would ever see what I do in private this week, which of my habits would change?",
+      "When I picture Paradise, do I think only of the gardens, or also of Allah being pleased with me?",
+      "Is there something Allah has decreed for me that I am still quietly refusing to be content with?",
+      "Is my fear of Allah the kind that draws me toward obeying Him, or the kind that makes me avoid thinking of Him?",
+      "Which deed in my day would I most like Allah to be pleased with, and did I do it for Him?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আড়ালে আমি যা করি তা কেউ কখনো দেখবে না, এটা নিশ্চিত হলে আমার কোন অভ্যাসগুলো বদলে যেত?",
+      "জান্নাতের কথা ভাবলে আমি কি শুধু বাগানের ছবিই দেখি, নাকি এটাও ভাবি যে আল্লাহ আমার উপর সন্তুষ্ট হবেন?",
+      "আল্লাহ আমার জন্য যা ঠিক করেছেন, তার মধ্যে এমন কিছু কি আছে, যা আমি এখনো মনে মনে মেনে নিতে পারিনি?",
+      "আল্লাহর প্রতি আমার ভয় কি আমাকে তাঁর আনুগত্যের দিকে টানে, নাকি তাঁর কথা ভাবা থেকেই আমাকে দূরে সরিয়ে রাখে?",
+      "আমার দিনের কোন আমলটির উপর আল্লাহ সন্তুষ্ট হোন, এটা আমি সবচেয়ে বেশি চাই? আর সেটা কি আমি তাঁর জন্যই করেছি?"
+    ],
+    "lessonEn": "Live in quiet awe of your Lord, in private as in public, and seek His pleasure above even the gardens He has promised.",
+    "lessonBn": "লোকচক্ষুর সামনে যেমন, আড়ালেও তেমনি রবের প্রতি সম্ভ্রম নিয়ে চলুন, আর তাঁর প্রতিশ্রুত বাগানের চেয়েও বেশি করে তাঁর সন্তুষ্টি খুঁজুন।"
   }
 };
 
