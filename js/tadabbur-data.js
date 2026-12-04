@@ -39391,6 +39391,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stand clear of worshipping anything besides Allah even when your own people do, keep the door open for them to believe, and rely on Him alone.",
     "lessonBn": "নিজের লোকেরা করলেও আল্লাহ ছাড়া অন্য কিছুর ইবাদত থেকে দূরে থাকুন, তাদের ঈমান আনার দরজা খোলা রাখুন, আর ভরসা করুন শুধু তাঁরই উপর।"
+  },
+  "63:2": {
+    "reflectionEn": "The verse before this one records their words: we bear witness that you are the Messenger of Allah. Here those words become oaths, and the oaths are held up like a shield. Behind a sworn word a person can stand safe from questions, from blame, from being seen for what he is. And a shield that people trust does more harm than one lie: those who believed it were led off Allah's road as well. This verse is not a tool for deciding which person near me is a hypocrite; only Allah knows hearts. It is a mirror. When I say 'I swear' or 'honestly', what am I standing behind? And whom might my sworn word lead astray?",
+    "reflectionBn": "আগের আয়াতে তাদের মুখের কথা ধরা আছে: আমরা সাক্ষ্য দিচ্ছি, আপনি আল্লাহর রাসূল। এ আয়াতে সেই কথাই কসমে পরিণত হয়, আর কসমগুলো তারা ঢালের মতো সামনে তুলে ধরে। কসম খাওয়া কথার আড়ালে মানুষ প্রশ্ন থেকে বাঁচে, দোষ থেকে বাঁচে, আসল চেহারা ধরা পড়া থেকেও বাঁচে। আর যে ঢালে লোকে ভরসা করে, তার ক্ষতি এক মিথ্যার চেয়ে বড়। যারা বিশ্বাস করেছিল, তারাও আল্লাহর পথ থেকে সরে গেছে। আমার আশপাশের কে মুনাফিক, তা ঠিক করার হাতিয়ার এ আয়াত নয়। অন্তরের খবর কেবল আল্লাহ জানেন। এ আয়াত এক আয়না। আমি যখন বলি 'আল্লাহর কসম' বা 'সত্যি বলছি', তখন কিসের আড়ালে দাঁড়াই? আর আমার কসম খাওয়া কথা কাকে পথ থেকে সরিয়ে দিতে পারে?",
+    "pointsEn": [
+      "When did I last add 'I swear' to a sentence, and was it to make a truth clear or to make a question go away?",
+      "Is there a title, a habit or a public word of faith that I use so that no one asks what is really going on with me?",
+      "Who watches me and copies what I do, and where would my example take them if my outside and inside do not match?",
+      "When someone swears something to me, do I leave their heart to Allah, or do I rush to call them a hypocrite?",
+      "What would change if I spoke so that my word needed no oath to be believed?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কথার সঙ্গে 'কসম' জুড়ে দিয়েছি? সত্যটা পরিষ্কার করতে, নাকি প্রশ্নটা থামিয়ে দিতে?",
+      "কোনো পদবি, কোনো অভ্যাস বা সবার সামনে বলা ঈমানের কোনো কথা কি আমি ঢাল হিসেবে রাখি, যাতে কেউ আমার আসল অবস্থা জানতে না চায়?",
+      "কে আমাকে দেখে, আমার দেখাদেখি চলে? আমার বাইরে আর ভেতরে যদি মিল না থাকে, তবে আমার দৃষ্টান্ত তাকে কোথায় নিয়ে যাবে?",
+      "কেউ আমার কাছে কসম খেলে আমি কি তার অন্তরের ভার আল্লাহর উপর ছেড়ে দিই, নাকি তাড়াহুড়ো করে তাকে মুনাফিক বলে ফেলি?",
+      "আমার কথা যদি এমন হত যে বিশ্বাস করাতে কসমই লাগে না, তবে কী বদলাত?"
+    ],
+    "lessonEn": "Let your word be true enough to need no oath, never use faith as a shield, and leave the judging of other people's hearts to Allah.",
+    "lessonBn": "আপনার কথা এমন সত্য হোক যে কসমের দরকারই না পড়ে। ঈমানকে কখনো ঢাল বানাবেন না, আর অন্যের অন্তরের বিচার আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 

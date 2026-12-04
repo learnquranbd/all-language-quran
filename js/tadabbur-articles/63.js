@@ -11,6 +11,150 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "63:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Testimony, the Oath",
+          "bn": "সাক্ষ্যের পরে কসম"
+        },
+        "p": [
+          {
+            "en": "Surah al-Munafiqun opens with a scene. In 63:1 the hypocrites come to the Prophet ﷺ and say nashhadu, we bear witness that you are the Messenger of Allah. Allah answers that He knows His Messenger is His Messenger, and that He bears witness the hypocrites are liars. Verse 63:2 follows at once in twelve Arabic words: ittakhadhu aymanahum junnatan, they took their oaths as a shield; fa-saddu 'an sabil Allah, and so they turned from Allah's way; and then a verdict, that evil indeed is what they used to do.",
+            "bn": "সূরা মুনাফিকূন শুরু হয় একটি দৃশ্য দিয়ে। ৬৩:১ আয়াতে মুনাফিকরা নবী ﷺ-এর কাছে এসে বলে, নাশহাদু: আমরা সাক্ষ্য দিচ্ছি, আপনি আল্লাহর রাসূল। আল্লাহ জবাব দেন, তিনি জানেন তাঁর রাসূল সত্যিই তাঁর রাসূল, আর তিনি সাক্ষ্য দেন যে মুনাফিকরা মিথ্যাবাদী। ঠিক এর পরেই ৬৩:২, আরবিতে বারোটি শব্দ। ইত্তাখাযূ আইমানাহুম জুন্নাতান: তারা নিজেদের কসমগুলোকে ঢাল বানিয়ে নিল। ফাসাদ্দূ আন সাবীলিল্লাহ: ফলে তারা আল্লাহর পথ থেকে সরে গেল। তারপর রায়: তারা যা করত, তা কতই না মন্দ।"
+          },
+          {
+            "en": "The verses after it continue the portrait. Verse 63:3 gives the reason, that they believed and then disbelieved and their hearts were sealed, and 63:4 turns to their impressive bodies and fluent speech. The opening of this verse appears almost word for word in 58:16, which also says they took their oaths as a shield and turned from Allah's way. There the clause that follows is a humiliating punishment; here it is the judgement on what they used to do. The two endings can be read side by side.",
+            "bn": "পরের আয়াতগুলো এই ছবিটাই আঁকতে থাকে। ৬৩:৩ কারণ জানায়: তারা ঈমান এনেছিল, তারপর কুফরি করেছে, তাই তাদের অন্তরে মোহর পড়ে গেছে। ৬৩:৪ তাকায় তাদের চোখ-জুড়ানো শরীর আর চোস্ত কথার দিকে। এ আয়াতের শুরুর অংশ প্রায় হুবহু আছে ৫৮:১৬ আয়াতে। সেখানেও বলা হয়েছে, তারা কসমকে ঢাল বানিয়ে আল্লাহর পথ থেকে সরে গেছে। তবে সেখানে এর পরে আসে লাঞ্ছনাকর শাস্তির কথা, আর এখানে আসে তাদের কাজের উপর রায়। দুটি সমাপ্তি পাশাপাশি রেখে পড়া যায়।"
+          },
+          {
+            "en": "Al-Muyassar explains 63:2 and 63:3 together as one passage, and the join is worth noticing. They made the oaths they swore a screen against being held to account, and kept themselves and others from Allah's straight path; that, it continues, is because they believed outwardly and then disbelieved inwardly, so Allah sealed their hearts for their disbelief, and they do not understand what is good for them. On this reading the shield of 63:2 and the seal of 63:3 belong to a single account.",
+            "bn": "মুয়াসসার ৬৩:২ আর ৬৩:৩ একসঙ্গে একটি অংশ হিসেবে ব্যাখ্যা করে, আর জোড়াটা খেয়াল করার মতো। তারা নিজেদের কসমকে পাকড়াও থেকে বাঁচার আড়াল বানিয়েছিল, নিজেরাও আল্লাহর সরল পথ থেকে সরে ছিল, অন্যদেরও সরিয়েছিল। মুয়াসসার বলে, এর কারণ হল তারা বাইরে ঈমান এনেছিল, তারপর ভেতরে কুফরি করেছিল। তাই তাদের কুফরির কারণে আল্লাহ তাদের অন্তরে মোহর মেরে দিয়েছেন, ফলে নিজেদের কল্যাণ কিসে, তা তারা বোঝে না। এভাবে পড়লে ৬৩:২-এর ঢাল আর ৬৩:৩-এর মোহর একই কাহিনির দুই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Oaths, Sworn When",
+          "bn": "কোন কসম, কখনকার"
+        },
+        "p": [
+          {
+            "en": "Which oaths does the verse mean? At-Tabari explains aymanahum simply as their swearing, and cites Qatada for the same, and Mujahid that they took cover behind them. Ad-Dahhak, quoted by both at-Tabari and al-Qurtubi, names the content: their swearing by Allah that they are of you, that is, part of the believers. On this reading the oath is a claim of belonging, sworn so that the community would count them among its own and treat them as such.",
+            "bn": "আয়াতে কোন কসমের কথা বলা হচ্ছে? তাবারী আইমানাহুমের অর্থ করেন সোজাসুজি: তাদের কসম খাওয়া। কাতাদা থেকেও তিনি একই কথা আনেন, আর মুজাহিদ থেকে আনেন যে তারা এসব কসমের আড়ালে আত্মরক্ষা করত। দাহহাক কসমের বিষয়বস্তুও বলে দেন, তাবারী ও কুরতুবী দুজনেই তাঁর কথা এনেছেন: আল্লাহর নামে তাদের কসম যে তারা তোমাদেরই লোক, মানে মুমিনদের দলভুক্ত। এ ব্যাখ্যায় কসমটা আসলে দলভুক্তির দাবি। উদ্দেশ্য, মুসলিম সমাজ যেন তাদের নিজেদের লোক বলে গণ্য করে।"
+          },
+          {
+            "en": "Al-Qurtubi takes a different line. The verse, he says, does not refer back to their words 'we bear witness that you are the Messenger of Allah'. It refers to the occasion on which the surah came down, as al-Bukhari and at-Tirmidhi record of Ibn Ubayy: that he swore he had not said what he had in fact said. Al-Qurtubi then adds, under 'it is said', a third view: the oaths are those Allah reports of them in at-Tawba, they swear by Allah that they did not say it, the words of 9:74. The readings stand side by side.",
+            "bn": "কুরতুবী অন্য পথে যান। তাঁর মতে আয়াতটি 'আমরা সাক্ষ্য দিচ্ছি, আপনি আল্লাহর রাসূল' কথাটির দিকে ফিরে যায় না। এটি ফিরে যায় সেই ঘটনার দিকে, যার প্রেক্ষিতে সূরাটি নাযিল হয়েছে। বুখারী ও তিরমিযী ইবন উবাই সম্পর্কে তা বর্ণনা করেছেন: যে কথা সে বলেছিল, পরে কসম খেয়ে বলল যে সে তা বলেনি। এরপর কুরতুবী 'বলা হয়' দিয়ে তৃতীয় একটি মত আনেন। এ কসম সেগুলোই, যার খবর আল্লাহ সূরা তাওবায় দিয়েছেন: তারা আল্লাহর নামে কসম খায় যে তারা কিছু বলেনি, ৯:৭৪ আয়াতের কথা। মতগুলো পাশাপাশিই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Testifying Becomes Swearing",
+          "bn": "সাক্ষ্য কখন কসম হয়"
+        },
+        "p": [
+          {
+            "en": "From this question al-Qurtubi draws a ruling on everyday speech. Whoever says I swear by Allah, I bear witness by Allah, or I resolve by Allah has taken an oath, he writes, and on that there is no dispute. Malik and his companions add that aqsimu or ashhadu alone, without the words by Allah, is an oath if the speaker meant by Allah, and is not one if he did not. Al-Qurtubi also relays through al-Kiya that ash-Shafi'i held ashhadu billah, said with the intention of an oath, to be an oath.",
+            "bn": "এ প্রশ্ন থেকে কুরতুবী রোজকার কথাবার্তার একটি বিধান বের করেন। কেউ যদি বলে 'আল্লাহর কসম খাচ্ছি', 'আল্লাহর নামে সাক্ষ্য দিচ্ছি' বা 'আল্লাহর নামে দৃঢ় সংকল্প করছি', তবে সেটা কসম, এতে কোনো মতভেদ নেই। মালিক ও তাঁর অনুসারীরা যোগ করেন: 'আল্লাহর নামে' না বলে শুধু আকসিমু বা আশহাদু বললেও তা কসম হবে, যদি বক্তা মনে মনে আল্লাহর নামই বোঝায়। না বোঝালে কসম নয়। কুরতুবী কিয়ার সূত্রে শাফিঈর মতও আনেন: কসমের নিয়তে 'আশহাদু বিল্লাহ' বললে তা কসম।"
+          },
+          {
+            "en": "Abu Hanifa and his companions go further. For them ashhadu, I bear witness, said alone and without any intention, is an oath, and their evidence is this very verse: Allah mentioned the hypocrites' testimony and then called it their oaths. Ash-Shafi'i, al-Qurtubi reports, held that ashhadu without the words by Allah is not an oath even when an oath is intended, because this verse looks back to the oaths of at-Tawba and not to 'they said, we bear witness'. The two positions stand as al-Qurtubi gives them, and this article settles neither.",
+            "bn": "আবূ হানীফা ও তাঁর অনুসারীরা আরও এক ধাপ এগোন। তাঁদের মতে শুধু আশহাদু, মানে 'আমি সাক্ষ্য দিচ্ছি', কোনো নিয়ত ছাড়াই বললেও কসম হয়ে যায়। দলিল এই আয়াতই। আল্লাহ আগে মুনাফিকদের সাক্ষ্যের কথা বলেছেন, তারপর সেটাকেই তাদের কসম বলেছেন। কুরতুবীর বর্ণনায় শাফিঈর মত ভিন্ন। 'আল্লাহর নামে' ছাড়া আশহাদু বললে কসমের নিয়ত থাকলেও তা কসম নয়। কারণ এ আয়াত 'তারা বলে, আমরা সাক্ষ্য দিচ্ছি' কথাটির দিকে নয়, তাওবার কসমগুলোর দিকে ফিরে যায়। কুরতুবী দুটি মতই যেমন দিয়েছেন, তেমনই রইল, এ লেখা কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fighter's Shield",
+          "bn": "যোদ্ধার হাতের ঢাল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari defines junnah as a screen behind which they hide, as a fighter hides behind his shield in war and combat. With it, he says, they defended themselves, their children and their wealth and warded harm away from them, and he adds that the people of interpretation said the same. He cites Qatada: a junnah, so that they might protect their blood and their wealth by it. Al-Baghawi and al-Qurtubi gloss the word with the single term sutrah, a screen.",
+            "bn": "তাবারী জুন্নাহর অর্থ করেন এমন আড়াল, যার পেছনে তারা লুকিয়ে থাকত, যেমন যুদ্ধের ময়দানে ঢালধারী ঢালের পেছনে লুকায়। তিনি বলেন, এ দিয়ে তারা নিজেদের, নিজেদের সন্তান আর সম্পদ রক্ষা করত, বিপদ ঠেকাত। তিনি আরও বলেন, ব্যাখ্যাকারেরা এমনটাই বলেছেন। কাতাদার কথা আনেন: জুন্নাহ, যাতে এর মাধ্যমে তারা নিজেদের রক্ত আর সম্পদ নিরাপদ রাখতে পারে। বাগাভী ও কুরতুবী শব্দটির অর্থ দেন এক কথায়: সুতরাহ, অর্থাৎ আড়াল।"
+          },
+          {
+            "en": "Others name what the shield was raised against. As-Sa'di calls it a turs, a shield, with which they guarded themselves from being called hypocrites. Al-Muyassar says they made the oaths they swore a screen and a protection against being held to account and punished. Ibn Kathir says they shielded themselves from people with lying oaths and sinful swearing, so that what they said would be believed. Each answer names a different threat: harm to life and property, an exposing label, a reckoning, and the doubt of the people around them.",
+            "bn": "অন্যরা বলেন, ঢালটা কিসের বিরুদ্ধে তোলা হয়েছিল। সা'দী একে বলেন তুরস, মানে ঢাল, যা দিয়ে তারা নিজেদের মুনাফিক বলে চিহ্নিত হওয়া থেকে বাঁচাত। মুয়াসসার বলে, যে কসম তারা খেয়েছিল, সেগুলোকে তারা পাকড়াও আর শাস্তি থেকে বাঁচার আড়াল ও রক্ষাকবচ বানিয়েছিল। ইবন কাসীরের ভাষায়, মিথ্যা কসম আর গুনাহের শপথ দিয়ে তারা মানুষের কাছ থেকে নিজেদের আড়াল করত, যাতে তাদের কথা বিশ্বাস করা হয়। প্রতিটি উত্তরে বিপদটা আলাদা: জান-মালের ক্ষতি, মুখোশ খুলে দেওয়া নাম, হিসাবের দিন, আর আশপাশের মানুষের সন্দেহ।"
+          },
+          {
+            "en": "Ibn Kathir also records a variant reading. Ad-Dahhak ibn Muzahim, he reports, used to read the word as imanahum, their faith, rather than aymanahum, their oaths: their outward affirmation was a shield, a taqiyyah by which they guarded against being killed. The majority, Ibn Kathir says, read aymanahum, the plural of yamin, an oath. The two readings land close together, since on either one the outward profession is what stands between the hypocrite and the thing he fears.",
+            "bn": "ইবন কাসীর একটি ভিন্ন কিরাআতও উল্লেখ করেন। তাঁর বর্ণনায় দাহহাক ইবন মুযাহিম শব্দটি পড়তেন ঈমানাহুম, মানে তাদের ঈমান, আইমানাহুম বা তাদের কসম নয়। অর্থ দাঁড়ায়: তাদের বাইরের স্বীকারোক্তিই ছিল ঢাল, এমন এক আত্মরক্ষা, যা দিয়ে তারা প্রাণে বাঁচত। ইবন কাসীর বলেন, অধিকাংশ কারী পড়েন আইমানাহুম, ইয়ামীনের বহুবচন, যার অর্থ কসম। দুই পাঠের অর্থ কাছাকাছি। যেভাবেই পড়া হোক, মুনাফিক আর তার ভয়ের মাঝখানে দাঁড়িয়ে থাকে মুখের ঘোষণা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning Away, or Turning Others",
+          "bn": "নিজে সরা, না অন্যকে সরানো"
+        },
+        "p": [
+          {
+            "en": "Fa-saddu 'an sabil Allah can be read two ways, and the commentators divide over it. At-Tabari takes it as their own turning: they turned away from the religion of Allah with which He sent His Prophet ﷺ, and from the law He laid down for His creation. Ibn Kathir takes it as the harm they did to others. Those who did not know the truth of their affair were deceived by the oaths, took them for Muslims, sometimes copied what they did and believed what they said.",
+            "bn": "ফাসাদ্দূ আন সাবীলিল্লাহ দুভাবে পড়া যায়, আর তাফসীরকারেরা এখানে দুই ভাগ। তাবারী একে তাদের নিজেদের সরে যাওয়া ধরেন। আল্লাহ যে দীন দিয়ে তাঁর নবী ﷺ-কে পাঠিয়েছেন, আর সৃষ্টির জন্য যে শরীআত দিয়েছেন, তা থেকে তারা মুখ ফিরিয়ে নিয়েছিল। ইবন কাসীর একে দেখেন অন্যের ক্ষতি হিসেবে। যারা তাদের আসল অবস্থা জানত না, তারা কসমে ধোঁকা খেয়েছে। তাদের মুসলিম ভেবেছে, কখনো তাদের কাজ দেখে সেভাবে চলেছে, তাদের কথা সত্য বলে মেনেছে।"
+          },
+          {
+            "en": "Ibn Kathir goes on that inwardly they spared no effort to harm Islam and its people, so great harm fell on many, and that is why the verse says they turned from Allah's way. As-Sa'di and al-Muyassar hold both senses together: they kept themselves from the way, and they kept others from it, as-Sa'di specifying those to whom their real state was hidden. Al-Baghawi reads the turning outward: they kept people from jihad and from faith in Muhammad ﷺ.",
+            "bn": "ইবন কাসীর আরও বলেন, ভেতরে ভেতরে তারা ইসলাম আর মুসলিমদের ক্ষতি করতে কোনো চেষ্টা বাকি রাখত না। ফলে অনেক মানুষের বড় ক্ষতি হয়েছে, আর এ কারণেই আয়াত বলছে, তারা আল্লাহর পথ থেকে ফিরিয়ে দিয়েছে। সা'দী ও মুয়াসসার দুটো অর্থই একসঙ্গে রাখেন। তারা নিজেরাও পথ থেকে সরে ছিল, অন্যদেরও সরিয়েছিল। সা'দী বিশেষ করে বলেন সেই লোকদের কথা, যাদের কাছে তাদের আসল অবস্থা গোপন ছিল। বাগাভী অর্থটা বাইরের দিকে নেন: তারা মানুষকে জিহাদ থেকে আর মুহাম্মাদ ﷺ-এর উপর ঈমান আনা থেকে বিরত রাখত।"
+          },
+          {
+            "en": "Al-Qurtubi lists further senses. Fa-saddu may mean they turned away; or that they kept the believers from applying Allah's ruling to them, which would have meant killing, captivity and the taking of property; or that they kept people from jihad by staying behind so that others followed their example. It is also said, he adds, that they kept Jews and idolaters from entering Islam. He closes with a principle: their state was not hidden from Allah, but His ruling is that whoever shows faith is treated outwardly as a believer.",
+            "bn": "কুরতুবী আরও কয়েকটি অর্থ তালিকা করেন। ফাসাদ্দূর অর্থ হতে পারে, তারা নিজেরা মুখ ফিরিয়েছে। অথবা মুমিনদের তারা নিজেদের উপর আল্লাহর বিধান কার্যকর করা থেকে ঠেকিয়েছে, যে বিধানে ছিল হত্যা, বন্দি করা আর সম্পদ নেওয়া। অথবা তারা নিজেরা পিছিয়ে থেকে মানুষকে জিহাদ থেকে আটকেছে, কারণ অন্যরাও তাদের দেখাদেখি পিছিয়েছে। তিনি যোগ করেন, এ-ও বলা হয় যে তারা ইহুদি ও মুশরিকদের ইসলামে আসা থেকে আটকেছিল। শেষে তিনি একটি মূলনীতি দেন। তাদের অবস্থা আল্লাহর কাছে গোপন ছিল না, তবে তাঁর বিধান হল, যে ঈমান প্রকাশ করে, বাহ্যিকভাবে তার সঙ্গে মুমিনের মতোই আচরণ করা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sworn, and Believed",
+          "bn": "কসম খেল, বিশ্বাসও পেল"
+        },
+        "p": [
+          {
+            "en": "The oath al-Qurtubi points to is preserved in a report from Zayd ibn Arqam (RA) in Sahih al-Bukhari 4902: \"When 'Abdullah bin Ubai said, 'Do not spend on those who are with Allah's Messenger ﷺ,' and also said, 'If we return to Medina,' I informed the Prophet ﷺ of his saying. The Ansar blamed me for that, and 'Abdullah bin Ubai swore that he did not say [it]. I returned to my house and slept. Allah's Messenger ﷺ then called me and I went to him. He said, 'Allah has confirmed your statement.' The Verse: 'They are [the ones] who say: Spend nothing...' (63:7) was revealed.\"",
+            "bn": "কুরতুবী যে কসমের দিকে ইঙ্গিত করেন, তা সংরক্ষিত আছে সহীহ বুখারীর ৪৯০২ নম্বর হাদীসে, যায়দ ইবন আরকাম (রাঃ)-এর বর্ণনায়: \"আবদুল্লাহ ইবন উবাই যখন বলল, 'আল্লাহর রাসূলের কাছে যারা আছে, তাদের জন্য খরচ কোরো না', আর এ-ও বলল, 'আমরা যদি মদীনায় ফিরে যাই', তখন আমি নবী ﷺ-কে তার কথা জানালাম। এ জন্য আনসাররা আমাকে দোষারোপ করল, আর আবদুল্লাহ ইবন উবাই কসম খেয়ে বলল যে সে এ কথা বলেনি। আমি বাড়ি ফিরে ঘুমিয়ে পড়লাম। তারপর আল্লাহর রাসূল ﷺ আমাকে ডাকলেন, আমি তাঁর কাছে গেলাম। তিনি বললেন, 'আল্লাহ তোমার কথা সত্য বলে ঘোষণা করেছেন।' আর নাযিল হল: 'এরাই তারা, যারা বলে, খরচ কোরো না...' (৬৩:৭)।\""
+          },
+          {
+            "en": "Al-Bukhari's routes 4900 and 4901 show what the oath achieved for a time: Ibn Ubayy and his companions swore they had not said it, and the Messenger of Allah ﷺ believed them and did not accept Zayd's account, until the surah came down and confirmed him. At-Tirmidhi records the same report (3312). That is al-Qurtubi's principle at work: men who professed faith and swore were taken at their word, and the exposure came from revelation, not from suspicion. The full story belongs to 63:7 and is told there.",
+            "bn": "বুখারীর ৪৯০০ ও ৪৯০১ নম্বর বর্ণনা দেখায়, কসমটা কিছুদিনের জন্য কী কাজ করেছিল। ইবন উবাই ও তার সঙ্গীরা কসম খেল যে তারা কথাটা বলেনি। আল্লাহর রাসূল ﷺ তাদের কথা বিশ্বাস করলেন, যায়দের কথা গ্রহণ করলেন না। তারপর সূরাটি নাযিল হয়ে যায়দকে সত্য প্রমাণ করল। তিরমিযীও একই বর্ণনা এনেছেন (৩৩১২)। এখানেই কুরতুবীর মূলনীতির প্রয়োগ। যারা ঈমান প্রকাশ করে কসম খেয়েছিল, তাদের কথা মেনে নেওয়া হয়েছিল। মুখোশ খুলেছে ওহী, সন্দেহ নয়। পুরো কাহিনি ৬৩:৭ আয়াতের আলোচনায় বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Evil in the Doing",
+          "bn": "আমলের ভেতরেই মন্দ"
+        },
+        "p": [
+          {
+            "en": "Innahum sa'a ma kanu ya'malun: evil indeed is what they used to do. At-Tabari applies the verdict first to the oath itself: evil was what they did in taking their oaths as a shield, because of their lying and their hypocrisy and the rest of their conduct. Al-Qurtubi gathers the list into one sentence: wretched were their foul deeds, their hypocrisy, their lying oaths and their turning from Allah's way. As-Sa'di names the core: they showed faith and hid disbelief, swore to it, and made people think they were truthful.",
+            "bn": "ইন্নাহুম সাআ মা কানূ ইয়া'মালূন: তারা যা করত, তা কতই না মন্দ। তাবারী রায়টা প্রথমে কসমের উপরই খাটান। কসমকে ঢাল বানিয়ে তারা যা করেছে, তা মন্দ, কারণ এর ভেতরে আছে তাদের মিথ্যা, তাদের মুনাফিকি আর তাদের বাকি সব কাজকারবার। কুরতুবী পুরো তালিকা একটি বাক্যে বেঁধে দেন: কত নিকৃষ্ট তাদের নোংরা আমল, তাদের মুনাফিকি, মিথ্যা কসম আর আল্লাহর পথ থেকে বাধা দেওয়া। সা'দী মূল কথাটা ধরেন। তারা ঈমান দেখিয়েছে, কুফরি লুকিয়েছে, তার উপর কসম খেয়েছে, আর মানুষকে বুঝিয়েছে যে তারা সত্যবাদী।"
+          },
+          {
+            "en": "The words 'used to do' carry something the verdict depends on. The commentators do not single out one lie: at-Tabari and al-Qurtubi each list several deeds, and Ibn Kathir traces the harm outward to the many who trusted them. What is judged evil is a whole way of standing in the community, in which the name of Allah is spent to buy safety, and the trust of believers is spent to protect a lie. A single false word wrongs one listener; a sworn habit misleads everyone who leans on it.",
+            "bn": "'যা তারা করত' কথাটার ভেতরে রায়ের একটা ভিত্তি লুকিয়ে আছে। তাফসীরকারেরা একটিমাত্র মিথ্যাকে আলাদা করে ধরেন না। তাবারী আর কুরতুবী দুজনেই কয়েকটি কাজের তালিকা দেন, আর ইবন কাসীর ক্ষতির রেখা টেনে নিয়ে যান সেই বহু মানুষ পর্যন্ত, যারা তাদের বিশ্বাস করেছিল। মন্দ বলা হচ্ছে সমাজের মধ্যে টিকে থাকার একটা গোটা ধরনকে। সেখানে নিরাপত্তা কেনা হয় আল্লাহর নাম খরচ করে, আর মিথ্যা বাঁচানো হয় মুমিনদের আস্থা খরচ করে। একটা মিথ্যা কথা ঠকায় একজন শ্রোতাকে। কসমের অভ্যাস বিপথে নেয় তার উপর ভরসা করা সবাইকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Oaths That Need No Shield",
+          "bn": "যে কথার ঢাল লাগে না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a particular group whose hearts Allah knew and whose state He disclosed through revelation. It licenses nothing against any living person or community, and gives no one the right to call a named Muslim a hypocrite because he swears often, or because his manner displeases. Al-Qurtubi's own principle closes that door: whoever shows faith is treated outwardly as a believer. The judgement of hearts that this verse pronounces belongs to the One who sent it down, and to no reader of it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নির্দিষ্ট একটি দলের বর্ণনা দেয়, যাদের অন্তরের খবর আল্লাহ জানতেন আর ওহীর মাধ্যমে প্রকাশ করে দিয়েছেন। আজকের কোনো জীবিত মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কেউ ঘন ঘন কসম খায় বা তার আচরণ কারও পছন্দ নয়, এই অজুহাতে নির্দিষ্ট কোনো মুসলিমকে মুনাফিক বলার অধিকারও কাউকে দেয় না। কুরতুবীর নিজের মূলনীতিই সে দরজা বন্ধ করে: যে ঈমান প্রকাশ করে, বাহ্যিকভাবে সে মুমিন। এ আয়াতে অন্তরের যে রায়, তা যিনি নাযিল করেছেন তাঁর, কোনো পাঠকের নয়।"
+          },
+          {
+            "en": "Turned inward, the verse asks about my own oaths. Do I reach for 'by Allah' to make a truth plain, or to stop a question I would rather not hear? Is there a public word of faith, a reputation or a title that I stand behind so that no one looks closer? And because a trusted shield leads others too, who copies me, and where does my example take them? A true word needs no shield. The work this verse leaves me is to make mine that kind of word.",
+            "bn": "নিজের দিকে ফেরালে আয়াতটি আমার কসম নিয়েই প্রশ্ন তোলে। 'আল্লাহর কসম' বলি কেন? সত্যটা পরিষ্কার করতে, নাকি যে প্রশ্ন শুনতে চাই না সেটা থামাতে? সবার সামনে বলা ঈমানের কোনো কথা, কোনো সুনাম বা পদবি কি আমার ঢাল, যাতে কেউ কাছে এসে খুঁটিয়ে না দেখে? আর যে ঢালে লোকে ভরসা করে, তা অন্যদেরও টেনে নেয়। তাহলে কে আমার দেখাদেখি চলে, আর আমার দৃষ্টান্ত তাকে কোথায় নিয়ে যায়? সত্য কথার ঢাল লাগে না। আমার কথাকে তেমন কথা বানানোই এ আয়াতের রেখে যাওয়া কাজ।"
+          }
+        ]
+      }
+    ]
+  },
   "63:3": {
     "sections": [
       {
