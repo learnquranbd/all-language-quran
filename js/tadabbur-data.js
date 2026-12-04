@@ -39811,6 +39811,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Wealth kept only for this world cannot push anything away on that Day; send some of it ahead now, while it can still do you good.",
     "lessonBn": "শুধু দুনিয়ার জন্য রাখা সম্পদ সেদিন কিছুই ঠেকাতে পারবে না। তাই এখনই তার কিছু অংশ আগে পাঠিয়ে দিন, যতক্ষণ তা আপনার উপকারে আসতে পারে।"
+  },
+  "70:15": {
+    "reflectionEn": "Four verses build a wish. The criminal would hand over his sons, his wife, his brother, the kin who sheltered him, and everyone on earth, if only it would rescue him. Then a single word ends it: kalla, by no means. No bargaining follows and no counter-offer. The next words name what waits instead: it is Laza, a blazing Fire, one of the names of Jahannam. The passage does not mock the people on his list; in this world they were his shelter. It shows that on that Day no one can be handed over in his place. The only ransom that counts is the one sent ahead in deeds, and it is paid now. What am I counting on that will not be accepted then?",
+    "reflectionBn": "চারটি আয়াত জুড়ে একটা আকাঙ্ক্ষা গড়ে ওঠে। অপরাধী দিয়ে দিতে চায় তার ছেলেদের, স্ত্রীকে, ভাইকে, যে গোষ্ঠী তাকে আশ্রয় দিত তাদের, এমনকি দুনিয়ার সবাইকে, শুধু যদি তাতে সে বাঁচে। তারপর একটিমাত্র শব্দে সব থেমে যায়: কাল্লা, কক্ষনো নয়। কোনো দর-কষাকষি নেই, পাল্টা প্রস্তাবও নেই। পরের কথাতেই আসে তার বদলে কী অপেক্ষা করছে: তা লাযা, জ্বলন্ত আগুন, জাহান্নামের এক নাম। তালিকার মানুষগুলোকে আয়াত তুচ্ছ করে না। দুনিয়াতে এরাই ছিল তার আশ্রয়। আয়াত শুধু দেখায়, সেদিন কাউকে তার জায়গায় তুলে দেওয়া যাবে না। কাজে লাগবে কেবল সেই মুক্তিপণ, যা আমল হয়ে আগে পাঠানো হয়েছে, আর তা দিতে হয় এখনই। আমি এমন কিসের ভরসায় আছি, যা সেদিন কবুল হবে না?",
+    "pointsEn": [
+      "If I wrote down what I would offer to be spared, what would be on the list, and how much of it would be deeds rather than people or possessions?",
+      "Who shelters me now, and have I thanked and served them while their help can still reach me?",
+      "When the Qur'an answers a hope with a firm no, do I hear a closed door, or a warning that arrives while I can still act?",
+      "What one deed this week would I want to stand for me on a Day when no one can stand in for me?"
+    ],
+    "pointsBn": [
+      "রেহাই পেতে কী কী দিতে রাজি, তার তালিকা করলে তাতে কী থাকত? তার কতটা হতো আমল, আর কতটা মানুষ বা সম্পদ?",
+      "এখন কারা আমাকে আশ্রয় দেয়? তাদের সাহায্য যতদিন আমার কাছে পৌঁছায়, ততদিনে কি তাদের শুকরিয়া জানিয়েছি, তাদের খেদমত করেছি?",
+      "কুরআন যখন কোনো আশার জবাবে দৃঢ়ভাবে 'না' বলে, আমি কি তাতে বন্ধ দরজা দেখি, নাকি এমন সতর্কবাণী শুনি যা এসেছে আমার হাতে সময় থাকতেই?",
+      "যেদিন কেউ আমার হয়ে দাঁড়াতে পারবে না, সেদিন আমার পক্ষে দাঁড়াক, এ সপ্তাহে এমন কোন একটি আমল আমি করতে পারি?"
+    ],
+    "lessonEn": "One word closes every bargain on that Day. Take the Fire's warning while it is still a warning, and send ahead the deeds that will answer for you.",
+    "lessonBn": "সেদিন একটি শব্দেই সব দর-কষাকষি শেষ। আগুনের সতর্কবাণী যতক্ষণ সতর্কবাণী, ততক্ষণে তা গ্রহণ করুন, আর আগেভাগে পাঠিয়ে দিন সেই আমল, যা আপনার হয়ে জবাব দেবে।"
   }
 };
 

@@ -751,6 +751,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "70:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Verses, Then One Word",
+          "bn": "চার আয়াতের পরে এক শব্দ"
+        },
+        "p": [
+          {
+            "en": "Kalla, innaha laza: by no means; indeed, it is Laza. Three Arabic words answer four verses. From 70:11 to 70:14 the criminal, al-mujrim, wishes he could ransom himself from the punishment of that Day with the people closest to him, and then with everyone on earth, if only that would rescue him. The list and the people on it are treated in the articles on 70:11 and 70:13. This verse begins where that wish runs out, and it says nothing more about the list.",
+            "bn": "কাল্লা, ইন্নাহা লাযা: কক্ষনো নয়; নিশ্চয়ই তা লাযা। আরবিতে মাত্র তিনটি শব্দ, অথচ এরা জবাব দেয় আগের চারটি আয়াতের। ৭০:১১ থেকে ৭০:১৪ পর্যন্ত অপরাধী, আল-মুজরিম, চায় সেদিনের আযাব থেকে নিজেকে ছাড়িয়ে নিতে। বিনিময়ে দিতে চায় সবচেয়ে কাছের মানুষদের, তারপর দুনিয়ার সবাইকে, যদি তাতে সে বাঁচে। তালিকাটি আর তার মানুষগুলোর আলোচনা আছে ৭০:১১ ও ৭০:১৩ আয়াতের প্রবন্ধে। এই আয়াত শুরু হয় ঠিক সেখানে, যেখানে আকাঙ্ক্ষাটা ফুরিয়ে যায়। তালিকা নিয়ে সে আর কিছু বলে না।"
+          },
+          {
+            "en": "The verse does two things in very little space: it refuses, and then it names. At-Tabari describes exactly that movement. Kalla, he writes, means it is not so; nothing at all will rescue him from the punishment of Allah. Then Allah begins afresh, giving the report of what He has prepared for him there, and says: innaha laza. Al-Baghawi uses the same turn of phrase, thumma ibtada'a, then He began. In both readings the verse is a hinge between a wish and its reply.",
+            "bn": "অল্প জায়গায় আয়াতটি দুটি কাজ করে। প্রথমে নাকচ করে, তারপর নাম বলে দেয়। তাবারী ঠিক এই গতিটাই ধরিয়ে দেন। তাঁর ব্যাখ্যায় কাল্লা মানে, ব্যাপারটা তেমন নয়; আল্লাহর আযাব থেকে কোনো কিছুই তাকে বাঁচাবে না। এরপর আল্লাহ নতুন করে শুরু করেন, সেখানে তার জন্য কী প্রস্তুত রেখেছেন তার খবর দিয়ে, আর বলেন: ইন্নাহা লাযা। বাগাভীও একই ভঙ্গিতে বলেন, সুম্মাবতাদাআ, তারপর তিনি শুরু করলেন। দুজনের পাঠেই আয়াতটি যেন কবজা, যার এক পাশে আকাঙ্ক্ষা, অন্য পাশে তার জবাব।"
+          },
+          {
+            "en": "Seen this way, the passage has a clear shape: a long sentence that reaches outward, ring after ring, and a short one that closes it. The surah has already said, in 70:10, that no close friend will ask after a close friend, and 70:11 adds that they will be shown one another. The wish for ransom grows out of that scene. Verse 70:15 does not argue with the wish. It does not weigh the sons against the wife, or the clan against the earth. It sets one word against all of them.",
+            "bn": "এভাবে দেখলে অংশটির একটা স্পষ্ট গড়ন চোখে পড়ে। একটি লম্বা বাক্য বৃত্তের পর বৃত্ত বাইরের দিকে ছড়ায়, আর একটি ছোট বাক্য তা বন্ধ করে দেয়। সূরাটি ৭০:১০ আয়াতে আগেই বলেছে, কোনো অন্তরঙ্গ বন্ধু অন্তরঙ্গ বন্ধুর খোঁজ নেবে না। ৭০:১১ আয়াত যোগ করে, তাদের একে অপরকে দেখিয়ে দেওয়া হবে। মুক্তিপণের আকাঙ্ক্ষা জন্ম নেয় এই দৃশ্য থেকেই। ৭০:১৫ আয়াত সেই আকাঙ্ক্ষার সঙ্গে তর্কে যায় না। ছেলেদের সঙ্গে স্ত্রীকে, বা গোষ্ঠীর সঙ্গে গোটা পৃথিবীকে পাল্লায় তোলে না। সবার বিপরীতে রাখে একটিমাত্র শব্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truly, or By No Means",
+          "bn": "সত্যিই, নাকি কক্ষনো নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens with the word itself. He has discussed kalla earlier, he says, and it comes in two senses: haqqan, truly, and la, no. Here it can bear either. If it means truly, the preceding speech is complete at yunjihi, the last word of 70:14, and kalla opens a new sentence: truly, it is Laza. If it means no, the speech is complete on kalla itself, and the sense is that the ransom will not rescue him from the punishment of Allah. Then comes innaha laza.",
+            "bn": "কুরতুবী শুরু করেন শব্দটি দিয়েই। তিনি বলেন, কাল্লা নিয়ে আগেই আলোচনা হয়েছে। শব্দটি দুই অর্থে আসে: হাক্কান, অর্থাৎ সত্যিই; আর লা, অর্থাৎ না। এখানে দুটিরই সম্ভাবনা আছে। সত্যিই অর্থ নিলে আগের কথা শেষ হয় ৭০:১৪ আয়াতের শেষ শব্দ ইউনজীহ-তে, আর কাল্লা দিয়ে শুরু হয় নতুন বাক্য: সত্যিই, তা লাযা। না অর্থ নিলে কথা পূর্ণ হয় কাল্লাতেই। তখন মানে দাঁড়ায়, মুক্তিপণ তাকে আল্লাহর আযাব থেকে বাঁচাবে না। এরপর আসে ইন্নাহা লাযা।"
+          },
+          {
+            "en": "The difference concerns where the sentence ends and which way the word faces. On the first reading, kalla leans forward and strengthens the naming of the Fire. On the second, it looks back and answers the wish of 70:11 to 70:14 directly. Al-Qurtubi sets out both and, in this passage, does not choose between them; this article leaves them side by side. The other commentators fetched for the verse all gloss the word as a refusal, as the next section shows, without arguing against the reading of truly.",
+            "bn": "পার্থক্যটা হলো বাক্য কোথায় শেষ হচ্ছে আর শব্দটি কোন দিকে মুখ করে আছে, তা নিয়ে। প্রথম পাঠে কাল্লা সামনের দিকে ঝুঁকে আগুনের নামকে আরও জোরালো করে। দ্বিতীয় পাঠে সে পেছনে তাকায়, আর ৭০:১১ থেকে ৭০:১৪ আয়াতের আকাঙ্ক্ষার সরাসরি জবাব দেয়। কুরতুবী দুটিই তুলে ধরেন, এই জায়গায় কোনোটিকে বেছে নেন না। এ প্রবন্ধও দুটিকে পাশাপাশি রেখে দিচ্ছে। এই আয়াতের জন্য সংগৃহীত বাকি তাফসীরগুলো শব্দটিকে নাকচ অর্থেই ব্যাখ্যা করে, পরের অংশে তা দেখা যাবে। তবে সত্যিই অর্থের বিরুদ্ধে তারা কোনো যুক্তি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Will Rescue Him",
+          "bn": "কিছুই তাকে বাঁচাবে না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss is plain: it is not so; nothing at all will rescue him from the punishment of Allah. Al-Baghawi gives nearly the same words: nothing rescues him from the punishment of Allah. Both answer the last word of the wish, yunjihi, that it might rescue him, by repeating its own verb under a negative. Ibn Kathir, in the abridged English, explains the refusal as a ransom that will not be accepted even if it were all the people of the earth; that point belongs to the article on 70:13.",
+            "bn": "তাবারীর ব্যাখ্যা সোজাসাপ্টা: ব্যাপারটা তেমন নয়; আল্লাহর আযাব থেকে কোনো কিছুই তাকে বাঁচাবে না। বাগাভীর কথাও প্রায় হুবহু এক: আল্লাহর আযাব থেকে কিছুই তাকে বাঁচায় না। আকাঙ্ক্ষার শেষ শব্দ ছিল ইউনজীহ, যাতে তা তাকে বাঁচায়। দুজনেই জবাব দেন সেই ক্রিয়াটিকেই না-বাচক করে ফিরিয়ে এনে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এই নাকচকে ব্যাখ্যা করে এভাবে: দুনিয়ার সব মানুষকে এনে দিলেও তার কাছ থেকে মুক্তিপণ কবুল করা হবে না। সে আলোচনা ৭০:১৩ আয়াতের প্রবন্ধে আছে।"
+          },
+          {
+            "en": "Al-Muyassar turns to address the man directly: the matter is not as you wish, O disbeliever, in ransoming yourself. Where at-Tabari speaks about him, al-Muyassar speaks to him, and it names what he hoped for, al-iftida', the ransom. Then it moves straight to the Fire: it is Jahannam, whose fire blazes and flares. In al-Muyassar the refusal and the naming sit in a single sentence, the hope dismissed in one clause and its replacement given in the next.",
+            "bn": "মুয়াসসার লোকটিকে সরাসরি সম্বোধন করে: হে কাফির, মুক্তিপণ দিয়ে ছাড়া পাওয়ার যে আশা তুমি করছ, ব্যাপারটা তেমন নয়। তাবারী তার সম্পর্কে কথা বলেন, আর মুয়াসসার কথা বলে তার সঙ্গে। যে জিনিসের আশা সে করেছিল, তার নামও মুয়াসসার উল্লেখ করে: আল-ইফতিদা, মুক্তিপণ। তারপর সোজা চলে যায় আগুনের কথায়: তা জাহান্নাম, যার আগুন দাউদাউ করে জ্বলে, লেলিহান হয়ে ওঠে। মুয়াসসারে নাকচ আর নামকরণ একই বাক্যে বসে। এক অংশে আশাটা খারিজ হয়, পরের অংশেই আসে তার জায়গায় কী থাকছে।"
+          },
+          {
+            "en": "As-Sa'di reads kalla as the closing of every exit: there is no stratagem for them, hila, and no escape, manas. The word of your Lord has come true against them, he writes, borrowing the wording of 10:33: thus the word of your Lord has come true against those who defiantly disobeyed, that they will not believe. Then he adds the clause that ties the verse to the list before it: the benefit of relatives and friends has gone. Only after that does he quote innaha laza.",
+            "bn": "সা'দী কাল্লাকে পড়েন সব পথ বন্ধ হয়ে যাওয়া হিসেবে। তাঁর ভাষায়, তাদের জন্য কোনো কৌশল নেই, হীলা; কোনো পালানোর জায়গাও নেই, মানাস। তিনি লেখেন, তাদের ওপর তোমার রবের বাণী সত্য হয়ে গেছে। কথাগুলো তিনি নিয়েছেন ১০:৩৩ আয়াত থেকে: এভাবেই যারা নাফরমানি করেছে, তাদের ব্যাপারে তোমার রবের বাণী সত্য হয়ে গেছে যে তারা ঈমান আনবে না। এরপর তিনি এমন একটি কথা জোড়েন, যা আয়াতটিকে আগের তালিকার সঙ্গে বেঁধে দেয়: আত্মীয় আর বন্ধুদের উপকার শেষ হয়ে গেছে। তারপরই তিনি উদ্ধৃত করেন ইন্নাহা লাযা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name, Not Only a Flame",
+          "bn": "শুধু শিখা নয়, একটি নাম"
+        },
+        "p": [
+          {
+            "en": "Then the naming. At-Tabari says that laza is one of the names of Jahannam, and that for this reason it is not declined, lam yujra: it does not take the full set of case endings. Al-Baghawi says the same, a name among the names of Jahannam. Al-Qurtubi gives the grammatical label: it is a feminine proper noun, ism mu'annath ma'rifa, and so it is diptote, la yansarif. In these commentators, then, Laza is not only a description of fire; it is a name.",
+            "bn": "এরপর নামকরণ। তাবারী বলেন, লাযা জাহান্নামের নামগুলোর একটি, আর এ কারণেই শব্দটির পূর্ণ রূপান্তর হয় না, লাম ইউজরা। অর্থাৎ বিভক্তির সব চিহ্ন সে নেয় না। বাগাভীও একই কথা বলেন: জাহান্নামের নামগুলোর মধ্যে একটি নাম। কুরতুবী ব্যাকরণের পরিভাষাটাও জানিয়ে দেন। শব্দটি স্ত্রীলিঙ্গ নির্দিষ্ট নাম, ইসমুন মুআন্নাসুন মা'রিফা, তাই তা লা ইয়ানসারিফ, পূর্ণ রূপান্তর হয় না। এই তাফসীরকারদের কাছে তাই লাযা শুধু আগুনের বর্ণনা নয়, একটি নাম।"
+          },
+          {
+            "en": "Ibn Kathir, in the Arabic, says one thing about innaha laza: He is describing the Fire and the severity of its heat. The abridged English carries the same sentence. Al-Qurtubi glosses the words as: it is Jahannam. Ma'arif al-Qur'an adds a note on the pronoun: innaha, indeed it, refers to the Fire, and laza means the flaming fire. The Fire has not been named in the verses just before, so the pronoun is read by what follows it. At-Tabari also allows the ha' to be an 'imad, a pronoun of support, as Arabs say innaha hindun qa'ima.",
+            "bn": "আরবি তাফসীরে ইবন কাসীর ইন্নাহা লাযা নিয়ে একটি কথাই বলেন: এখানে আল্লাহ আগুন আর তার উত্তাপের তীব্রতার বর্ণনা দিচ্ছেন। সংক্ষিপ্ত ইংরেজি সংস্করণেও একই বাক্য আছে। কুরতুবী শব্দদুটির ব্যাখ্যা দেন এভাবে: তা জাহান্নাম। মাআরিফুল কুরআন সর্বনাম নিয়ে একটি টীকা যোগ করে। ইন্নাহা, নিশ্চয়ই তা, বলতে আগুনকে বোঝানো হয়েছে, আর লাযা মানে লেলিহান আগুন। ঠিক আগের আয়াতগুলোতে আগুনের নাম আসেনি, তাই সর্বনামটি বোঝা যায় পরের শব্দ দিয়ে। তাবারী অবশ্য এ-ও সম্ভব মনে করেন যে 'হা' এখানে ইমাদ, অর্থাৎ ঠেস দেওয়া সর্বনাম, যেমন আরবিতে বলা হয়: ইন্নাহা হিন্দুন কায়িমা।"
+          },
+          {
+            "en": "At-Tabari reports that the grammarians differed over where laza stands, a question that reaches into 70:16. Some Basrans made it an apposition to the pronoun, with nazza'a as the predicate of inna; others objected and took nazza'a as a circumstantial accusative. His own view is that laza is the predicate and nazza'atun, in the nominative, begins anew; he adds that the cities' readers agreed on the nominative, though the accusative has a face in Arabic. The mushaf text shown with 70:16 here reads nazza'atan, so that claim is reported as his alone.",
+            "bn": "তাবারী জানান, লাযা বাক্যে কোথায় বসেছে, তা নিয়ে ব্যাকরণবিদদের মধ্যে মতভেদ ছিল। প্রশ্নটা ৭০:১৬ আয়াত পর্যন্ত গড়ায়। বসরার কয়েকজন একে সর্বনামের বদল ধরেছেন, আর নাযযাআকে ইন্নার খবর। অন্যরা আপত্তি তুলে নাযযাআকে হাল হিসেবে নসবে পড়েছেন। তাবারীর নিজের মত হলো, লাযা খবর, আর নাযযাআতুন রফা অবস্থায় নতুন বাক্যের শুরু। তিনি যোগ করেন, শহরগুলোর কারীরা রফার ওপর একমত ছিলেন, যদিও আরবিতে নসবেরও একটা দিক আছে। এখানে ৭০:১৬ আয়াতের যে মুসহাফ-পাঠ দেখানো হয়, তাতে আছে নাযযাআতান। তাই দাবিটি কেবল তাঁর কথা হিসেবেই উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Out of the Root of Blazing",
+          "bn": "জ্বলে ওঠার ধাতু থেকে"
+        },
+        "p": [
+          {
+            "en": "The name carries a meaning inside it, and the commentators unpack it. Al-Muyassar renders laza as Jahannam whose fire tatalazza and taltahib, blazes and flares. Ma'arif al-Qur'an gives the flaming fire. Al-Qurtubi states the derivation outright: laza is taken from at-talazzi. Iltiza' an-nar, he writes, is the fire's flaring up, and its talazzi is its blazing. So the proper name and the verb that describes burning come from the same letters, and the commentators let the one explain the other.",
+            "bn": "নামটির ভেতরেই একটা অর্থ লুকিয়ে আছে, তাফসীরকারেরা তা খুলে দেখান। মুয়াসসার লাযার ব্যাখ্যা দেয় এভাবে: জাহান্নাম, যার আগুন তাতালাযযা ও তালতাহিব, দাউদাউ করে জ্বলে আর লেলিহান হয়ে ওঠে। মাআরিফুল কুরআন বলে, লেলিহান আগুন। কুরতুবী শব্দের উৎস সরাসরি বলে দেন: লাযা এসেছে আত-তালাযযী থেকে। তিনি লেখেন, ইলতিযাউন নার মানে আগুনের লেলিহান হয়ে ওঠা, আর তার তালাযযী মানে দাউদাউ করে জ্বলা। নামটি আর দহনের ক্রিয়াটি তাই একই অক্ষর থেকে এসেছে। তাফসীরকারেরা একটিকে দিয়ে অন্যটির ব্যাখ্যা করেন।"
+          },
+          {
+            "en": "Al-Qurtubi supports the derivation with another verse: fa-andhartukum naran talazza, so I have warned you of a Fire that blazes, 92:14. The verb there and the name here share their root, and he places them side by side. He then records a second explanation, introduced with qila, it has been said: that the word was originally lazaz, with a doubled za', tied to lasting, because its punishment lasts, and that one za' was turned into an alif, leaving laza. He relays this without endorsing it.",
+            "bn": "উৎসের কথাটির পক্ষে কুরতুবী আরেকটি আয়াত আনেন: ফাআনযারতুকুম নারান তালাযযা, আমি তোমাদের সতর্ক করেছি এমন আগুন সম্পর্কে, যা দাউদাউ করে জ্বলে (৯২:১৪)। সেখানকার ক্রিয়া আর এখানকার নাম একই ধাতুর, আর তিনি দুটিকে পাশাপাশি রাখেন। এরপর তিনি 'কীলা', অর্থাৎ 'বলা হয়েছে', দিয়ে আরেকটি ব্যাখ্যা উল্লেখ করেন। সে মতে শব্দটির মূল রূপ ছিল লাযায, দুটি যা অক্ষর নিয়ে, যার সম্পর্ক স্থায়িত্বের সঙ্গে, কারণ এর আযাব স্থায়ী। পরে একটি যা আলিফে বদলে গিয়ে শব্দটি হয়েছে লাযা। কুরতুবী মতটি জানিয়ে দেন, সমর্থন করেন না।"
+          },
+          {
+            "en": "A further remark comes as qila in both al-Qurtubi and al-Baghawi: that Laza is the second level, ad-daraka ath-thaniya, among the tiers of Jahannam. Al-Baghawi joins the derivation to this report, saying it was named so because it tatalazza, blazes. Both commentators mark the claim as something said, and neither gives a source for it in the text fetched here. The article keeps that hedge: Laza is said to be the second level. The verse itself names the Fire and does not rank it.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই 'কীলা' দিয়ে আরেকটি কথা আনেন: লাযা জাহান্নামের স্তরগুলোর মধ্যে দ্বিতীয় স্তর, আদ-দারাকাতুস সানিয়া। বাগাভী শব্দের উৎসকে এই বর্ণনার সঙ্গেই জুড়ে দেন। তিনি বলেন, এর এমন নাম হয়েছে কারণ তা তাতালাযযা, দাউদাউ করে জ্বলে। দুজনেই কথাটিকে 'বলা হয়েছে' হিসেবে চিহ্নিত করেন। এখানে সংগৃহীত লেখায় কেউই এর কোনো সূত্র দেন না। এ প্রবন্ধও সেই সতর্কতা রেখে দিচ্ছে: বলা হয়, লাযা দ্বিতীয় স্তর। আয়াত নিজে আগুনের নাম বলে, তার স্তর নির্ধারণ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Stays Outside This Verse",
+          "bn": "যা এ আয়াতের বাইরে থাকে"
+        },
+        "p": [
+          {
+            "en": "Nothing beyond the commentators' own words is attached to this verse in the sources fetched for it. None of the eight tafsir texts quotes a hadith on 70:15, and none reports an occasion of revelation. Ibn Kathir does quote a prophetic narration a few lines later in the same grouped passage, but it comments on the hoarding of 70:18, not on this verse, and it is left out here. What 70:15 offers is its own three words, read closely by the commentators.",
+            "bn": "এ আয়াতের জন্য যে সূত্রগুলো সংগ্রহ করা হয়েছে, তাতে তাফসীরকারদের নিজেদের কথার বাইরে আর কিছু যুক্ত নেই। আটটি তাফসীরের কোনোটিই ৭০:১৫ আয়াতের ওপর কোনো হাদীস উদ্ধৃত করে না। কোনো শানে নুযূলও বর্ণনা করে না। একই দলবদ্ধ আলোচনায় কয়েক লাইন পরে ইবন কাসীর নবীজি ﷺ-এর একটি বাণী আনেন বটে, কিন্তু তা ৭০:১৮ আয়াতের মাল আগলে রাখার প্রসঙ্গে, এ আয়াতের ওপর নয়। তাই তা এখানে রাখা হয়নি। ৭০:১৫ যা দেয়, তা তার নিজের তিনটি শব্দ, আর তাফসীরকারদের মনোযোগী পাঠ।"
+          },
+          {
+            "en": "The description continues after this verse. In 70:16 Laza is called nazza'atan li-sh-shawa, and 70:17 and 70:18 say it calls whoever turned his back and turned away, and gathered and hoarded. Those verses carry their own commentary, on the word shawa and on the hoarder, and they are not explained here. After them, 70:19 turns to the human being created anxious, and the surah sets out those who pray as the exception from 70:22.",
+            "bn": "এ আয়াতের পরেও বর্ণনা চলতে থাকে। ৭০:১৬ আয়াতে লাযাকে বলা হয়েছে নাযযাআতান লিশ-শাওয়া। ৭০:১৭ ও ৭০:১৮ আয়াত বলে, সে ডাকবে তাকে, যে পিঠ ফিরিয়ে চলে গিয়েছিল, আর জমা করে আগলে রেখেছিল। শাওয়া শব্দ আর মজুতদার নিয়ে ওই আয়াতগুলোর নিজস্ব ব্যাখ্যা আছে, এখানে সেগুলো খোলা হয়নি। এরপর ৭০:১৯ আয়াত ফেরে মানুষের কথায়, যাকে সৃষ্টি করা হয়েছে অস্থির করে। আর ৭০:২২ থেকে সূরাটি নামাযিদের কথা বলে, যারা এর ব্যতিক্রম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Scene, Not a Sentence Passed",
+          "bn": "একটি দৃশ্য, কারও রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This verse describes what the passage describes: the mujrim of 70:11, the criminal who on that Day wishes to buy his way out with his own people, and the refusal he meets. Al-Muyassar addresses him as the disbeliever. He is a type drawn in a scene of the Last Day, not a verdict on any living person or community. The verse gives no one a licence to point at a neighbour, a relative or a rival and name his place in the Fire. Its address runs toward the one reading it.",
+            "bn": "আয়াতটি তা-ই বর্ণনা করে, যা এই অংশ বর্ণনা করছে: ৭০:১১ আয়াতের মুজরিম, সেই অপরাধী, যে সেদিন নিজের আপনজনদের বিনিময়ে ছাড়া পেতে চায়, আর যে নাকচের মুখোমুখি হয়। মুয়াসসার তাকে কাফির বলে সম্বোধন করে। সে কিয়ামতের এক দৃশ্যে আঁকা একটি ধরন, কোনো জীবিত মানুষ বা সম্প্রদায়ের ব্যাপারে রায় নয়। প্রতিবেশী, আত্মীয় বা প্রতিপক্ষ কারও দিকে আঙুল তুলে জাহান্নামে তার জায়গা ঘোষণা করার অনুমতি এ আয়াত কাউকে দেয় না। এর কথা বরং পাঠকের নিজের দিকেই ফেরে।"
+          },
+          {
+            "en": "Restraint applies to the description too. The commentators fetched here say little about Laza beyond its name, its blazing and the severity of its heat, and what they add about its rank among the levels comes marked as something said. This article has kept to those glosses and their hedges, and has added no images of torment of its own. The verse is short, and its force lies in that shortness: a wish of four verses is met by a refusal and a name.",
+            "bn": "বর্ণনার বেলাতেও সংযম দরকার। এখানে সংগৃহীত তাফসীরগুলো লাযা সম্পর্কে বেশি কিছু বলে না: তার নাম, তার দাউদাউ করে জ্বলা, আর তার উত্তাপের তীব্রতা। স্তরের মধ্যে তার অবস্থান নিয়ে যা যোগ করে, তা-ও 'বলা হয়েছে' চিহ্ন নিয়ে আসে। এ প্রবন্ধ সেই ব্যাখ্যাগুলো আর তাদের সতর্কতার মধ্যেই থেকেছে। আযাবের কোনো ছবি নিজে থেকে যোগ করেনি। আয়াতটি ছোট, আর তার জোর ওই ছোট হওয়াতেই। চারটি আয়াতের এক আকাঙ্ক্ষার জবাব আসে একটি নাকচ আর একটি নাম দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard While It Is a Warning",
+          "bn": "সতর্কবাণী থাকতেই শোনা"
+        },
+        "p": [
+          {
+            "en": "Read slowly, the verse leaves a contrast. In 70:11 to 70:14 a man reaches for everyone he has, nearest first, and in 70:15 none of them is accepted. As-Sa'di names what has been lost: the benefit of relatives and friends. In this world that benefit is real. People shelter one another, lend, defend and forgive, and the verse does not belittle any of it. It says only that on that Day none of it can be paid over as a ransom.",
+            "bn": "ধীরে পড়লে আয়াতটি একটা বৈপরীত্য রেখে যায়। ৭০:১১ থেকে ৭০:১৪ আয়াতে একজন মানুষ তার যা কিছু আছে সবার দিকে হাত বাড়ায়, সবচেয়ে কাছের জনকে দিয়ে শুরু করে। আর ৭০:১৫ আয়াতে তাদের কাউকেই কবুল করা হয় না। সা'দী বলে দেন কী হারিয়ে গেছে: আত্মীয় আর বন্ধুদের উপকার। দুনিয়াতে এই উপকার সত্যিই আছে। মানুষ একে অপরকে আশ্রয় দেয়, ধার দেয়, পাশে দাঁড়ায়, মাফ করে। আয়াত এর কোনোটিকেই ছোট করে না। শুধু বলে, সেদিন এর কিছুই মুক্তিপণ হিসেবে দেওয়া যাবে না।"
+          },
+          {
+            "en": "The practical turn is close at hand. The verse al-Qurtubi brings beside this one, 92:14, speaks of the same blazing Fire as a warning: so I have warned you. A warning heard in time is a mercy, because it arrives while deeds can still be done and wrongs still put right. Kalla closes the bargain the criminal wants on that Day. For the reader who hears it today, it is the reason to prepare the deeds that no one else can offer on his behalf.",
+            "bn": "কাজের কথাটা হাতের কাছেই। কুরতুবী এ আয়াতের পাশে যে আয়াত আনেন, সেই ৯২:১৪ একই জ্বলন্ত আগুনের কথা বলে সতর্কবাণীর ভাষায়: আমি তোমাদের সতর্ক করেছি। সময় থাকতে শোনা সতর্কবাণী রহমত, কারণ তা আসে যখন আমল করার সুযোগ আছে, ভুল শুধরে নেওয়ার সময়ও আছে। সেদিন অপরাধী যে দর-কষাকষি চায়, কাল্লা তা বন্ধ করে দেয়। আর আজ যিনি শব্দটি শুনছেন, তাঁর জন্য এটা প্রস্তুতির তাগিদ। এমন আমল জোগাড় করুন, যা আপনার হয়ে আর কেউ দিতে পারবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "70:19": {
     "sections": [
       {
