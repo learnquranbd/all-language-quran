@@ -427,6 +427,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "Now the Demand Is an Angel",
+          "bn": "এবারের দাবি ফেরেশতা"
+        },
+        "p": [
+          {
+            "en": "Wa-qalu lawla unzila 'alayhi malak: and they said, why has an angel not been sent down to him? The verse comes straight after 6:7, where a written page lowered from the sky and handled with their own hands would still have been called plain magic. Al-Qurtubi marks the link with a single phrase: they proposed this too. The demand has changed its object, from a book to an angel, but not its shape. It is still a condition laid down by the very people who were being asked to believe.",
+            "bn": "ওয়া কালূ লাওলা উনযিলা 'আলাইহি মালাক: আর তারা বলল, তার কাছে কোনো ফেরেশতা নাযিল করা হলো না কেন? আয়াতটি আসে ৬:৭-এর ঠিক পরে। সেখানে বলা হয়েছে, আসমান থেকে নামানো লিখিত পাতা নিজের হাতে ছুঁয়ে দেখলেও তারা সেটাকে স্পষ্ট যাদুই বলত। কুরতুবী দুই আয়াতের যোগসূত্রটা ধরিয়ে দেন ছোট্ট এক কথায়: এটাও তারা প্রস্তাব করেছিল। দাবির বিষয় বদলেছে, কিতাবের জায়গায় এবার ফেরেশতা। কিন্তু দাবির ধরন বদলায়নি। যাদের ঈমান আনতে বলা হচ্ছে, শর্তটা এখনো তারাই ঠিক করে দিচ্ছে।"
+          },
+          {
+            "en": "The verse holds two voices in thirteen Arabic words. Their question is in the passive, why was an angel not sent down to him, with the sender left unnamed. The answer comes in Allah's own first person: and had We sent down an angel. It does not debate whether an angel could come. It names what would follow if one did: the matter would have been decided, and then they would not be given respite. The next verse, 6:9, gives a second answer of its own, about how an angel sent as a messenger would appear; that is left to it here.",
+            "bn": "আরবিতে তেরোটি শব্দ, অথচ তার ভেতরে দুটি কণ্ঠ। তাদের প্রশ্ন: তার কাছে ফেরেশতা পাঠানো হলো না কেন? কে পাঠাবে, তার নাম সেখানে নেই। জবাব আসে আল্লাহর নিজের মুখে, 'আমি' বলে: আর আমি যদি ফেরেশতা নাযিল করতাম। ফেরেশতা আসতে পারে কি না, সে তর্কে আয়াত যায় না। এলে কী ঘটত, শুধু সেটুকু বলে দেয়: ব্যাপারটার ফায়সালা হয়ে যেত, তারপর তাদের আর অবকাশ দেওয়া হতো না। পরের আয়াত ৬:৯ নিজের মতো করে দ্বিতীয় একটি জবাব দেয়, রসূল হিসেবে পাঠানো ফেরেশতা কোন চেহারায় আসত তা নিয়ে। সে আলোচনা এখানে তার জন্যই রেখে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Not, Decided, No Respite",
+          "bn": "কেন নয়, ফায়সালা, অবকাশহীন"
+        },
+        "p": [
+          {
+            "en": "Lawla here is not the lawla of 'were it not for'. Al-Qurtubi says it carries the sense of halla, why not, and at-Tabari and al-Muyassar both paraphrase the question with halla. It is a challenge rather than a wish: produce the angel. Qudiya al-amr, the matter would have been decided, is again worded without naming who decides, and the commentators differ over which matter is meant, as a later section shows. Al-Baghawi glosses it with two verbs: the punishment would have become due, and the matter would have been finished with.",
+            "bn": "এখানে লাওলা মানে 'যদি না থাকত' নয়। কুরতুবী বলেন, এর অর্থ হাল্লা, অর্থাৎ কেন নয়। তাবারী আর মুয়াসসারও প্রশ্নটা খুলে বলেন হাল্লা দিয়েই। তাই এটা কোনো আকাঙ্ক্ষা নয়, চ্যালেঞ্জ: ফেরেশতা হাজির করো। এরপর কুদিয়াল আমর, ব্যাপারটার ফায়সালা হয়ে যেত। এখানেও ফায়সালাকারীর নাম উহ্য। কোন ব্যাপারের কথা বলা হচ্ছে, তা নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে, সামনের এক অংশে তা আসবে। বাগাভী শব্দটা ব্যাখ্যা করেন দুটি ক্রিয়া দিয়ে: আযাব অবধারিত হয়ে যেত, আর বিষয়টার নিষ্পত্তি হয়ে যেত।"
+          },
+          {
+            "en": "The last phrase is thumma la yunzarun, and every commentator here glosses it as a respite withheld. Al-Qurtubi: they would not be given time and would not be put off. Al-Baghawi: they would not be granted a term and would not be given time. At-Tabari names what the respite would have been for: they would not be deferred in the punishment so that they might return to repentance. Ibn Kathir sets beside the verse 15:8, whose last word, munzarin, comes from the same root: We do not send down the angels except with the truth, and then they would not be reprieved.",
+            "bn": "শেষ অংশ সুম্মা লা ইউনযারূন। এখানকার সব তাফসীরকারই এর অর্থ করেন: অবকাশ আর মিলত না। কুরতুবীর ভাষায়, তাদের সময় দেওয়া হতো না, পিছিয়েও দেওয়া হতো না। বাগাভীর ভাষায়, তাদের কোনো মেয়াদ দেওয়া হতো না, সময়ও না। অবকাশটা কিসের জন্য, তাবারী তা স্পষ্ট করে দেন: শাস্তি পিছিয়ে দিয়ে তওবার দিকে ফিরে আসার সুযোগ আর দেওয়া হতো না। ইবন কাসীর এর পাশে রাখেন ১৫:৮, যার শেষ শব্দ মুনযারীন একই ধাতু থেকে এসেছে: আমি ফেরেশতাদের নাযিল করি না সত্য ছাড়া, আর তখন তাদের অবকাশ দেওয়া হতো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Witness, Warner or Helper",
+          "bn": "সাক্ষী, সতর্ককারী না সহকারী"
+        },
+        "p": [
+          {
+            "en": "The commentators fill in what the angel was wanted for. At-Tabari has the deniers say: why has an angel not come down to you from the sky in its own form, to confirm you in what you brought us and to bear witness that Allah sent you to us? He sets beside it their words in 25:7, why was an angel not sent down to him to be a warner with him. He relays from Mujahid two words on the angel of their demand: in its form. Ibn Kathir glosses the demand with the phrase of 25:7: so that it would be a warner with him.",
+            "bn": "ফেরেশতা দিয়ে তারা কী চাইছিল, তাফসীরকারেরা তা খুলে বলেন। তাবারীর বর্ণনায় অস্বীকারকারীরা বলছে: আসমান থেকে তোমার কাছে নিজের আসল চেহারায় কোনো ফেরেশতা নামল না কেন, যে আমাদের কাছে আনা তোমার কথাকে সত্য বলে ঘোষণা করত, আর সাক্ষ্য দিত যে আল্লাহই তোমাকে আমাদের কাছে পাঠিয়েছেন? এর পাশে তিনি রাখেন ২৫:৭-এ তাদের কথা: তার কাছে ফেরেশতা নাযিল হলো না কেন, যে তার সঙ্গে সতর্ককারী হয়ে থাকত? মুজাহিদ থেকে তিনি দুটি শব্দ বর্ণনা করেন, দাবি করা ফেরেশতা সম্পর্কে: তার নিজের চেহারায়। ইবন কাসীরও দাবিটা ব্যাখ্যা করেন ২৫:৭-এর ভাষায়: যাতে সে তার সঙ্গে সতর্ককারী হয়।"
+          },
+          {
+            "en": "As-Sa'di reads it differently: an angel sent down with Muhammad to help him and assist him in what he was about, because they claimed that he was a human being and that Allah's message comes only at the hands of angels. He calls the request obstinacy built on ignorance, on not knowing what reason requires. Al-Muyassar is brief: why did Allah not send down upon Muhammad an angel from the sky to confirm him in the prophethood he brought? So the angel is a witness for at-Tabari and al-Muyassar, a warner for Ibn Kathir, and a helper for as-Sa'di.",
+            "bn": "সা'দী একটু অন্যভাবে পড়েন। তাঁর মতে তারা চাইছিল মুহাম্মাদের সঙ্গে এমন এক ফেরেশতা নামুক, যে তাঁর কাজে তাঁকে সাহায্য করবে, সহযোগিতা করবে। কারণ তাদের দাবি ছিল, তিনি তো মানুষ, আর আল্লাহর রিসালাত আসে কেবল ফেরেশতাদের হাত দিয়ে। এই দাবিকে সা'দী বলেন জেদ, যার গোড়ায় আছে অজ্ঞতা আর বুদ্ধির দাবি না বোঝা। মুয়াসসার সংক্ষেপে বলে: আল্লাহ কেন মুহাম্মাদের উপর আসমান থেকে কোনো ফেরেশতা নাযিল করলেন না, যে তাঁর আনা নবুওয়াতের সত্যতা ঘোষণা করত? তাহলে তাবারী আর মুয়াসসারের কাছে ফেরেশতা সাক্ষী, ইবন কাসীরের কাছে সতর্ককারী, আর সা'দীর কাছে সহকারী।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives the verse an occasion. It names three men of Makkah, 'Abd Allah ibn Abi Umayya, an-Nadr ibn al-Harith and Nawfal ibn Khalid, who said they would believe only if a book came from heaven with four angels to testify to it. Ma'arif gives no source or chain for this, and none of the Arabic commentaries fetched for this verse tells it, so it stays a report and nothing here is built on it. What the texts agree on is the placement: one more demand from the deniers of Makkah, and Allah's answer to it.",
+            "bn": "মাআরিফুল কুরআন আয়াতটির একটি শানে নুযূল দেয়। সেখানে মক্কার তিনজনের নাম আছে: আবদুল্লাহ ইবন আবী উমাইয়া, নাদর ইবনুল হারিস আর নাওফাল ইবন খালিদ। তারা নাকি বলেছিল, আসমান থেকে কিতাব আসবে আর চারজন ফেরেশতা এসে তার সাক্ষ্য দেবে, তবেই তারা ঈমান আনবে। মাআরিফ এর কোনো সূত্র বা সনদ দেয় না, আর এ আয়াতের জন্য আনা আরবি তাফসীরগুলোর কোনোটিতেই এ ঘটনা নেই। তাই এটা একটা বর্ণনা হিসেবেই থাকল, এর উপর এখানে কিছু দাঁড় করানো হয়নি। সব সূত্র যে বিষয়ে একমত, তা আয়াতের অবস্থান: মক্কার অস্বীকারকারীদের আরেকটি দাবি, আর তার জবাবে আল্লাহর কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Punishment, the Hour, or Death",
+          "bn": "আযাব, কিয়ামত, নাকি মৃত্যু"
+        },
+        "p": [
+          {
+            "en": "Here the commentators genuinely divide over which matter would have been decided. The first reading is what at-Tabari gives in his own voice: had We sent down an angel as they asked and they still disbelieved, the punishment would have come at once, not later. He supports it from as-Suddi, the punishment would have come to them, and from Qatada by two routes: had they not believed, they would not have been given respite, and Allah would have hastened the punishment for them. Ibn Kathir says the punishment would have come to them from Allah; al-Muyassar, that the matter would have been decided by their destruction.",
+            "bn": "কোন ব্যাপারের ফায়সালা হয়ে যেত, এখানে তাফসীরকারদের মধ্যে সত্যিকারের মতভেদ। প্রথম মতটি তাবারী দেন নিজের কথা হিসেবে: তাদের চাওয়া মতো ফেরেশতা পাঠানোর পরও যদি তারা কুফরি করত, তবে আযাব আসত তখনই, দেরিতে নয়। এর সমর্থনে তিনি আনেন সুদ্দীর কথা: তাদের উপর আযাব এসে পড়ত। আর কাতাদা থেকে দুই সনদে: ঈমান না আনলে তাদের আর অবকাশ দেওয়া হতো না, আল্লাহ তাদের আযাব ত্বরান্বিত করতেন। ইবন কাসীর বলেন, আল্লাহর পক্ষ থেকে তাদের উপর আযাব আসত। মুয়াসসার বলে, তাদের ধ্বংস করে দিয়েই ব্যাপারটার ফায়সালা হয়ে যেত।"
+          },
+          {
+            "en": "A second reading takes the matter to be the end of the world. At-Tabari relays from Mujahid, through Ibn Abi Najih, and from 'Ikrima, through Sufyan ath-Thawri: the Hour would have come. Al-Qurtubi gives the same from both, and al-Baghawi from Mujahid alone: the Resurrection would have arisen. A third reading, which at-Tabari introduces with the words others said, comes through ad-Dahhak from Ibn 'Abbas (RA): had an angel come to them in its own form they would have died, and would not have been deferred for the blink of an eye.",
+            "bn": "দ্বিতীয় মতে, ব্যাপারটা হলো দুনিয়ার শেষ। তাবারী ইবন আবী নাজীহের সূত্রে মুজাহিদ থেকে, আর সুফিয়ান সাওরীর সূত্রে ইকরিমা থেকে বর্ণনা করেন: কিয়ামত কায়েম হয়ে যেত। কুরতুবী দুজনের নামেই একই কথা আনেন, আর বাগাভী আনেন শুধু মুজাহিদের নামে: কিয়ামত শুরু হয়ে যেত। তৃতীয় মতটি তাবারী শুরু করেন 'অন্যরা বলেছেন' বলে। এটা যাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে এসেছে: ফেরেশতা যদি নিজের আসল চেহারায় তাদের কাছে আসত, তারা মারা যেত, আর চোখের পলক পরিমাণ সময়ও তাদের দেওয়া হতো না।"
+          },
+          {
+            "en": "Al-Qurtubi gives that third reading in Ibn 'Abbas's name with a reason attached: they would die, since they could not bear the sight of it. Al-Baghawi gives it as ad-Dahhak's words. At-Tabari and al-Baghawi lead with the punishment in their own voices; al-Qurtubi lists the three without choosing between them, and the difference is left standing here. On each reading, though, what the deniers asked for would have arrived as an end and not as an argument. Punishment, the Hour or death at the sight: none of them leaves time to reconsider.",
+            "bn": "কুরতুবী তৃতীয় মতটি ইবন আব্বাসের নামে আনেন, সঙ্গে একটি কারণও দেন: তারা মারা যেত, কারণ সে দৃশ্য সহ্য করার ক্ষমতা তাদের নেই। বাগাভী কথাটা আনেন যাহহাকের কথা হিসেবে। তাবারী আর বাগাভী নিজেদের ভাষ্যে আযাবের মতটিকেই আগে রাখেন। কুরতুবী তিনটি মত পাশাপাশি সাজান, কোনোটিকে বেছে নেন না। এখানেও মতভেদটা যেমন আছে তেমনই রাখা হলো। তবে যে মতই ধরা হোক, অস্বীকারকারীরা যা চেয়েছিল তা আসত সমাপ্তি হয়ে, যুক্তি হয়ে নয়। আযাব, কিয়ামত, কিংবা দেখামাত্র মৃত্যু, কোনোটিই নতুন করে ভাবার সময় রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Demanded Sign Arrives",
+          "bn": "চাওয়া নিদর্শন যখন আসে"
+        },
+        "p": [
+          {
+            "en": "Why would a granted request bring ruin? The commentators answer with a pattern. At-Tabari: as I did with the nations before them that asked for signs and then disbelieved after the signs came, hastening vengeance and withholding respite. Al-Qurtubi relays from al-Hasan and Qatada that they would have been destroyed by a punishment that uproots, because Allah has made it His way that whoever asks for a sign, and it is shown to him, and he does not believe, Allah destroys him then and there. Al-Baghawi states the same as Allah's way with those who disbelieve.",
+            "bn": "চাওয়া জিনিস পেয়ে গেলে ধ্বংস নামবে কেন? তাফসীরকারেরা জবাব দেন একটি নিয়মের কথা বলে। তাবারী আল্লাহর জবানিতে বলেন: যেমন আমি করেছি তাদের আগের জাতিগুলোর সঙ্গে, যারা নিদর্শন চেয়েছিল, তারপর নিদর্শন আসার পরও কুফরি করেছিল। তাদের শাস্তি ত্বরান্বিত হয়েছিল, অবকাশ তুলে নেওয়া হয়েছিল। কুরতুবী হাসান ও কাতাদা থেকে বর্ণনা করেন, তারা মূলোৎপাটনকারী আযাবে ধ্বংস হয়ে যেত। কারণ আল্লাহর নিয়ম হলো, কেউ নিদর্শন চাইলে, তা দেখানোর পরও ঈমান না আনলে, আল্লাহ তাকে তখনই ধ্বংস করেন। বাগাভীও কাফিরদের ব্যাপারে এটাকে আল্লাহর নিয়ম বলেন।"
+          },
+          {
+            "en": "As-Sa'di uses the same word, sunna, Allah's way with whoever asks for signs of his own choosing and then does not believe in them, and he adds a weighing: that is if they believed at all, and most likely, in that state, they would not. Al-Muyassar rests the answer on knowledge rather than law: it had already gone before in Allah's knowledge that they would not believe. Ibn Kathir reaches for two verses, 15:8 and 25:22, the second saying that on the day they see the angels there will be no good news for the guilty.",
+            "bn": "সা'দীও একই শব্দ ব্যবহার করেন, সুন্নাহ। নিজের পছন্দের নিদর্শন চেয়ে তা পাওয়ার পরও যে ঈমান আনে না, তার ব্যাপারে এটাই আল্লাহর নিয়ম। সঙ্গে তিনি একটা হিসাবও জুড়ে দেন: এ তো যদি তারা ঈমান আনত, অথচ ওই অবস্থায় খুব সম্ভব তারা ঈমান আনত না। মুয়াসসার জবাবটা দাঁড় করায় নিয়মের উপর নয়, আল্লাহর জ্ঞানের উপর: আল্লাহর জ্ঞানে আগেই স্থির ছিল যে তারা ঈমান আনবে না। ইবন কাসীর দুটি আয়াত টেনে আনেন, ১৫:৮ আর ২৫:২২। দ্বিতীয়টি বলে, যেদিন তারা ফেরেশতাদের দেখবে, সেদিন অপরাধীদের জন্য কোনো সুসংবাদ থাকবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Kindness in Refusing",
+          "bn": "না দেওয়ার ভেতরের দয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns the verse from a threat into a disclosure of mercy. Allah, he says, is showing here His mercy and gentleness to His servants, in that He sent them a human being from among themselves, so that faith in what he brought would be faith with knowledge, insight and the unseen. Had an angel been sent with the message, faith would not have issued from recognising the truth. It would have been faith in what is witnessed, which, he says, by itself benefits nothing. On his reading, a sign that forces assent leaves no room for the faith that counts.",
+            "bn": "সা'দী আয়াতটিকে হুমকি থেকে রহমতের প্রকাশে ঘুরিয়ে দেন। তিনি বলেন, আল্লাহ এখানে বান্দাদের প্রতি তাঁর রহমত আর কোমলতা দেখাচ্ছেন। তিনি তাদের কাছে তাদেরই মধ্য থেকে একজন মানুষ পাঠিয়েছেন, যাতে তাঁর আনা বাণীর উপর ঈমান হয় জেনে-বুঝে, অন্তর্দৃষ্টি নিয়ে, গায়েবের উপর। ফেরেশতাকে দিয়ে রিসালাত পাঠানো হলে ঈমান আর সত্য চেনার ভেতর থেকে জন্মাত না। সেটা হতো চোখে দেখা জিনিসের উপর ঈমান। সা'দীর ভাষায়, এমন ঈমান একা কোনো কাজে আসে না। তাঁর পাঠে, যে নিদর্শন মানতে বাধ্য করে, তা আসল ঈমানের জায়গাই রাখে না।"
+          },
+          {
+            "en": "He then draws the conclusion for the deniers themselves. Sending a human messenger with clear signs, which Allah knows to be better for His servants and gentler with them, together with the respite Allah gives to those who disbelieve and deny, was better for them and more to their benefit. Their asking for the angel to come down was harm to them, if only they knew. Ma'arif al-Qur'an makes the same point, that not showing them the miracle they demanded was real good for them. How an angel, if one were sent, would have to appear is the subject of 6:9, which follows.",
+            "bn": "এরপর তিনি অস্বীকারকারীদের নিজেদের জন্যই সিদ্ধান্তটা টানেন। স্পষ্ট নিদর্শন দিয়ে একজন মানব রসূল পাঠানো, যা আল্লাহ জানেন বান্দাদের জন্য বেশি কল্যাণকর আর তাদের প্রতি বেশি কোমল, তার সঙ্গে কুফরি আর অস্বীকারকারীদের আল্লাহর দেওয়া অবকাশ, এটাই ছিল তাদের জন্য ভালো আর বেশি উপকারী। ফেরেশতা নামানোর দাবিটা ছিল তাদের নিজেদেরই ক্ষতি, যদি তারা বুঝত। মাআরিফুল কুরআনও একই কথা বলে: তাদের চাওয়া মুজিযা না দেখানোটাই ছিল তাদের জন্য আসল কল্যাণ। ফেরেশতা পাঠানো হলে সে কোন চেহারায় আসত, সেটা পরের আয়াত ৬:৯-এর আলোচনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Hadith, and No Weapon",
+          "bn": "হাদীস নেই, অস্ত্রও নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none is brought in here. Its companions in those texts are other verses: 25:7 in at-Tabari, 15:8 and 25:22 in Ibn Kathir, and, in the abridged English Ibn Kathir under 6:9, 17:95, which says that had there been angels walking the earth in security, an angel would have been sent down to them as a messenger. There he calls it a mercy that each kind of creation is sent messengers of its own kind, citing 3:164. The article on 6:10 has already set those verses out.",
+            "bn": "এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, এখানেও কোনো হাদীস আনা হয়নি। ওই তাফসীরগুলোতে এর সঙ্গী অন্য আয়াত। তাবারীতে ২৫:৭, ইবন কাসীরে ১৫:৮ আর ২৫:২২। আর সংক্ষিপ্ত ইংরেজি ইবন কাসীরে ৬:৯-এর আলোচনায় ১৭:৯৫, যেখানে বলা হয়েছে, দুনিয়াতে যদি ফেরেশতারা নিশ্চিন্তে চলাফেরা করত, তবে তাদের কাছে আসমান থেকে ফেরেশতাকেই রসূল করে পাঠানো হতো। সেখানে তিনি একে আল্লাহর রহমত বলেন যে প্রত্যেক ধরনের সৃষ্টির কাছে তার নিজের জাতের রসূল পাঠানো হয়, আর ৩:১৬৪ উদ্ধৃত করেন। ৬:১০-এর প্রবন্ধে এসব আয়াত আগেই আলোচিত হয়েছে।"
+          },
+          {
+            "en": "The verse reports what the Makkan idolaters who opposed the Prophet ﷺ demanded, and how Allah answered them. It describes those people and that demand. It does not license calling any living person or community the people of this verse, wishing ruin on anyone who doubts, or treating a sincere question as a demand for punishment. The respite it speaks of belongs to Allah, to give and to end; no reader holds it over anyone else. Read as a weapon, the verse loses what as-Sa'di found in it: a refusal that was itself a kindness.",
+            "bn": "আয়াতটি জানায়, নবী ﷺ-এর বিরোধিতাকারী মক্কার মুশরিকরা কী দাবি করেছিল, আর আল্লাহ তাদের কী জবাব দিয়েছিলেন। এটা ওই মানুষদের আর ওই দাবির বর্ণনা। আজকের কোনো ব্যক্তি বা কোনো সম্প্রদায়কে এ আয়াতের লোক বলে দাগানোর, সন্দেহে থাকা কারও ধ্বংস কামনা করার, কিংবা আন্তরিক প্রশ্নকে শাস্তির দাবি ধরে নেওয়ার কোনো অনুমতি আয়াতটি দেয় না। যে অবকাশের কথা এখানে, তা দেওয়া আর শেষ করা আল্লাহর হাতে। কোনো পাঠক তা অন্যের মাথার উপর ঝুলিয়ে রাখতে পারে না। অস্ত্র বানালে আয়াতটি হারায় সেই জিনিস, যা সা'দী এতে পেয়েছিলেন: এমন এক না, যা নিজেই ছিল দয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Set as Conditions",
+          "bn": "শর্ত হয়ে ওঠা নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "The shape of the demand did not stay in Makkah. A person can put off obedience until a sign arrives: a dream, an answered prayer, a certainty that settles on the heart without effort. The verse does not say that Allah sends no signs. It says that a sign named in advance as the price of belief, by people who had already decided, would have ended their time rather than begun their faith. As-Sa'di's distinction holds for every reader: the faith asked for is faith in the unseen, reached with knowledge and insight, not assent forced by a spectacle.",
+            "bn": "দাবির এই ধরনটা মক্কাতেই থেমে থাকেনি। মানুষ কোনো নিদর্শনের অপেক্ষায় আনুগত্য পিছিয়ে রাখতে পারে: একটা স্বপ্ন, কবুল হওয়া কোনো দোয়া, কিংবা বিনা চেষ্টায় মনে নেমে আসা এক নিশ্চয়তা। আয়াতটি বলে না যে আল্লাহ কোনো নিদর্শন পাঠান না। বলে, যারা আগেই মন ঠিক করে ফেলেছে, তারা ঈমানের দাম হিসেবে আগাম যে নিদর্শন চেয়ে বসে, তা এলে তাদের ঈমান শুরু হতো না, তাদের সময় ফুরিয়ে যেত। সা'দীর পার্থক্যটা প্রত্যেক পাঠকের বেলায় খাটে। যে ঈমান চাওয়া হয়েছে, তা গায়েবের উপর ঈমান, জ্ঞান আর অন্তর্দৃষ্টি দিয়ে পাওয়া, চোখধাঁধানো দৃশ্যে বাধ্য হয়ে মেনে নেওয়া নয়।"
+          },
+          {
+            "en": "The respite, too, is the present tense of anyone who reads this. At-Tabari names its purpose in one phrase: a return to repentance. On the verse's own logic, every day on which the matter has not been decided is time still given, and time given for that purpose. The fitting response is not to wait for the sky to open but to act on what has already come: a messenger from among people, speaking in human words, and a Book that can be read. The questions with this verse are for that time.",
+            "bn": "অবকাশটাও এই আয়াতের প্রত্যেক পাঠকের বর্তমান। তাবারী তার উদ্দেশ্য বলে দেন এক কথায়: তওবার দিকে ফিরে আসা। আয়াতের নিজের যুক্তিতেই, যেদিন পর্যন্ত ফায়সালা হয়ে যায়নি, সেদিন পর্যন্ত সময় দেওয়া আছে, আর তা দেওয়া আছে ঠিক ওই কাজের জন্য। তাই উচিত জবাব আসমান খুলে যাওয়ার অপেক্ষা নয়। যা আগেই এসে গেছে, তার উপর আমল করা: মানুষের মধ্য থেকে আসা একজন রসূল, মানুষের ভাষায় কথা বলা, আর এমন এক কিতাব যা পড়া যায়। এই আয়াতের প্রশ্নগুলো সেই সময়ের জন্যই।"
+          }
+        ]
+      }
+    ]
+  },
   "6:10": {
     "sections": [
       {

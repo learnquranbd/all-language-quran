@@ -43021,6 +43021,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah as a servant who trusts Him, not as one who sets Him a test; fear of Him guards the asking, and provision is sought from Him.",
     "lessonBn": "আল্লাহর কাছে চান ভরসাকারী বান্দা হয়ে, তাঁকে পরীক্ষায় ফেলার মানুষ হয়ে নয়। তাঁর ভয় চাওয়াকে পাহারা দেয়, আর রিজিক চাইতে হয় তাঁরই কাছে।"
+  },
+  "6:8": {
+    "reflectionEn": "They asked for an angel. Not a clearer argument or a better verse, but a being from the sky standing beside the Messenger to vouch for him. The answer is startling: had the angel come, the matter would have been settled, and they would have been given no more time. What they called proof would have closed their last door. The sign they were refused was a mercy, and the man they were sent, who ate and walked among them, was a door held open. I ask for signs too, on my own terms: a feeling, an answered wish, a sudden certainty. Do I treat the time I am given as delay, or as the room in which turning back is still possible?",
+    "reflectionBn": "তারা একজন ফেরেশতা চেয়েছিল। আরও পরিষ্কার যুক্তি নয়, আরও ভালো কোনো আয়াত নয়, চেয়েছিল আসমান থেকে নেমে আসা এমন কাউকে, যে রসূলের পাশে দাঁড়িয়ে তাঁর পক্ষে সাক্ষ্য দেবে। জবাবটা চমকে দেয়। ফেরেশতা এলে ব্যাপারটার ফায়সালা হয়ে যেত, আর তাদের হাতে আর একটুও সময় থাকত না। যাকে তারা প্রমাণ বলছিল, সেটাই তাদের শেষ দরজা বন্ধ করে দিত। যে নিদর্শন তাদের দেওয়া হয়নি, তা না দেওয়াটাই ছিল রহমত। আর যে মানুষটিকে পাঠানো হয়েছিল, যিনি তাদের মাঝে খেতেন, হাঁটতেন, তিনি ছিলেন খোলা রাখা এক দরজা। আমিও নিজের শর্তে নিদর্শন চাই: একটা অনুভূতি, পূরণ হওয়া কোনো ইচ্ছা, হঠাৎ এক নিশ্চয়তা। যে সময়টুকু আমাকে দেওয়া হয়েছে, তাকে কি আমি দেরি ভাবি, নাকি ফিরে আসার এখনো খোলা সুযোগ?",
+    "pointsEn": [
+      "What sign am I still waiting for before I act on something I already know to be true?",
+      "When I set conditions on my obedience, am I looking for the truth or putting it off?",
+      "How am I using the time I have been given: as room to turn back, or as proof that nothing will happen?",
+      "Do I look down on guidance because it comes plainly, through a human voice and ordinary words?",
+      "If what I keep demanding were granted today, would I be ready for what comes with it?"
+    ],
+    "pointsBn": [
+      "যা সত্য বলে আমি আগেই জানি, তার উপর আমল করার আগে এখনো কোন নিদর্শনের অপেক্ষায় বসে আছি?",
+      "আনুগত্যের উপর যখন শর্ত চাপাই, তখন কি আমি সত্য খুঁজছি, নাকি তাকে পিছিয়ে দিচ্ছি?",
+      "যে সময়টুকু আমাকে দেওয়া হয়েছে, তা কীভাবে কাজে লাগাচ্ছি: ফিরে আসার সুযোগ হিসেবে, নাকি কিছুই হবে না তার প্রমাণ হিসেবে?",
+      "হিদায়াত সাদামাটাভাবে আসে বলে, মানুষের মুখে আর সাধারণ কথায় আসে বলে, আমি কি তাকে ছোট করে দেখি?",
+      "যা আমি বারবার দাবি করছি, আজ যদি তা দিয়ে দেওয়া হয়, তার সঙ্গে যা আসবে তার জন্য কি আমি প্রস্তুত?"
+    ],
+    "lessonEn": "Do not make your faith wait on a sign of your own choosing; the time you are given without one is a mercy, room to turn back before the matter is decided.",
+    "lessonBn": "নিজের পছন্দের কোনো নিদর্শনের অপেক্ষায় ঈমানকে আটকে রাখবেন না। নিদর্শন ছাড়া যে সময়টুকু পাচ্ছেন, সেটাই রহমত, ফায়সালা হয়ে যাওয়ার আগে ফিরে আসার সুযোগ।"
   }
 };
 
