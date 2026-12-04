@@ -11,6 +11,154 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "92:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Night, Day, Then the Pair",
+          "bn": "রাত, দিন, তারপর জোড়া"
+        },
+        "p": [
+          {
+            "en": "Wa ma khalaqa al-dhakara wal-untha: and by what created the male and the female. This is the third oath of Surat al-Layl. The first two swore by the night when it covers and the day when it shines; this one turns from the sky to living things, and from what happens to them to how they were made. Al-Muyassar gathers all three in one line: Allah swears by the night when its darkness covers the earth, by the day when its light uncovers it, and by the creation of the pair, male and female.",
+            "bn": "ওয়া মা খালাকায যাকারা ওয়াল উনসা: শপথ তাঁর, যিনি পুরুষ ও নারী সৃষ্টি করেছেন। সূরা আল-লাইলের এটি তৃতীয় শপথ। প্রথম দুটি শপথ ছিল রাতের, যখন সে ঢেকে দেয়, আর দিনের, যখন সে আলোয় ফুটে ওঠে। এবার চোখ আকাশ থেকে নেমে আসে প্রাণীর দিকে। তাদের উপর কী ঘটে, সে কথা নয়, তারা কীভাবে তৈরি হলো, সে কথা। মুয়াসসার তিনটিকে একটি বাক্যে বেঁধে দেয়: আল্লাহ শপথ করছেন রাতের, যখন তার অন্ধকার পৃথিবীকে ঢেকে ফেলে; দিনের, যখন তার আলো সেই অন্ধকার সরিয়ে দেয়; আর জোড়া সৃষ্টির, পুরুষ ও নারীর।"
+          },
+          {
+            "en": "The oath is not left hanging. Its answer comes in the next verse, that your strivings are diverse, and the reflection on 92:4 follows Ibn Kathir as he reads the whole set as opposites sworn by to announce opposite efforts; that is not repeated here. This article stays with the four Arabic words of 92:3: what the small word ma means, who the male and the female are, a reading reported from two Companions, and what the verse does and does not ask of its reciter.",
+            "bn": "শপথটি ঝুলে থাকে না। তার জবাব আসে পরের আয়াতে: তোমাদের চেষ্টা নানামুখী। ইবন কাসীর কীভাবে পুরো শপথগুচ্ছকে বিপরীত জিনিসের শপথ হিসেবে পড়েন, যা বিপরীত চেষ্টার ঘোষণা দেয়, ৯২:৪ আয়াতের আলোচনায় তা এসেছে। এখানে আর তা বলা হবে না। এ লেখা থাকবে ৯২:৩ আয়াতের চারটি আরবি শব্দের সঙ্গে। ছোট্ট শব্দ 'মা' দিয়ে কী বোঝায়, পুরুষ ও নারী বলতে কারা, দুজন সাহাবি থেকে বর্ণিত এক পাঠ, আর যে আয়াতটি তিলাওয়াত করে তার কাছে আয়াত কী চায় আর কী চায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Who Created, or Creating",
+          "bn": "স্রষ্টার শপথ, নাকি সৃষ্টির"
+        },
+        "p": [
+          {
+            "en": "Much turns on the small word ma, which usually means what rather than who. At-Tabari says the verse carries the same two faces he described at 91:5 and 91:6, by the sky and ma built it, by the earth and ma spread it. In the first, ma stands for man, who, and the oath is by the Creator of the male and the female, He Himself. In the second, ma joins the verb after it to make a verbal noun, and the oath is by His creating of the male and the female.",
+            "bn": "অনেকটাই নির্ভর করে ছোট্ট শব্দ 'মা'-এর উপর। সাধারণত এর মানে 'যা', 'যিনি' নয়। তাবারী বলেন, ৯১:৫ ও ৯১:৬ আয়াতে তিনি যে দুই সম্ভাবনার কথা বলেছিলেন, এখানেও সেই দুটি: আকাশের শপথ আর 'মা' যা তাকে গড়েছে, পৃথিবীর শপথ আর 'মা' যা তাকে বিছিয়েছে। প্রথম অর্থে 'মা' দাঁড়ায় 'মান' বা 'যিনি'-র জায়গায়। তখন শপথ পুরুষ ও নারীর স্রষ্টার, অর্থাৎ আল্লাহর নিজের। দ্বিতীয় অর্থে 'মা' পরের ক্রিয়ার সঙ্গে মিলে 'সৃষ্টি করা' বোঝায়। তখন শপথ তাঁর পুরুষ ও নারী সৃষ্টি করার।"
+          },
+          {
+            "en": "Each face has support in the sources. At-Tabari reports that al-Hasan read the verse and glossed it as and He who created the male and the female; al-Qurtubi gives the same from al-Hasan and adds that Allah has then sworn by Himself. Al-Baghawi opens with the same sense: and by the one who created. For ma standing in for who, at-Tabari relays from Abu 'Amr that the people of Makkah would say to the thunder, subhana ma sabbahta lahu: glory be to the One whom you glorify.",
+            "bn": "দুই অর্থেরই সমর্থন উৎসগুলোতে আছে। তাবারী জানান, হাসান বসরী আয়াতটি পড়ে ব্যাখ্যা করতেন: আর যিনি পুরুষ ও নারী সৃষ্টি করেছেন। কুরতুবীও হাসান বসরী থেকে একই কথা আনেন, আর যোগ করেন যে তাহলে আল্লাহ নিজের নামেই শপথ করেছেন। বাগাভীও শুরু করেন এ অর্থ দিয়ে: আর যিনি সৃষ্টি করেছেন। 'মা' যে 'যিনি' অর্থে আসে, তার নজির হিসেবে তাবারী আবু আমর থেকে আনেন মক্কাবাসীর একটি কথা। বজ্রের গর্জন শুনে তারা বলত: সুবহানা মা সাব্বাহতা লাহু, পবিত্র তিনি, তুমি যাঁর তাসবীহ পাঠ করো।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same Makkan saying without naming who reported it, and credits the who reading to Abu 'Ubayda and others. Abu 'Ubayda, he says, also took ma as man in by the sky and what built it and by a soul and what proportioned it, at 91:5 and 91:7. The verbal-noun reading appears in both al-Qurtubi and al-Baghawi under it was said, with no name attached. The same question runs through the oaths of Surat ash-Shams, and the reflection on 91:7 takes it up there.",
+            "bn": "কুরতুবীও মক্কাবাসীর কথাটি আনেন, তবে কে বর্ণনা করেছেন তা বলেন না। 'যিনি' অর্থটি তিনি আবু উবাইদা ও আরও কয়েকজনের মত বলে উল্লেখ করেন। তাঁর বর্ণনায় আবু উবাইদা ৯১:৫ ও ৯১:৭ আয়াতেও 'মা'-কে 'মান' অর্থে নিয়েছেন: আকাশ আর যিনি তা গড়েছেন, প্রাণ আর যিনি তাকে সুঠাম করেছেন। 'সৃষ্টি করা' অর্থটি কুরতুবী আর বাগাভী দুজনেই আনেন 'বলা হয়েছে' বলে, কারও নাম ছাড়া। সূরা আশ-শামসের শপথগুলোতেও একই প্রশ্ন ঘুরে ফিরে এসেছে। ৯১:৭ আয়াতের আলোচনায় তা বিস্তারিত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Third Reading, and Two Lessons",
+          "bn": "তৃতীয় এক পাঠ, আর দুই শিক্ষা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a third reading, again under it was said. Here a min is understood after ma, so the sense becomes and by those of the male and the female whom He created. On this reading the oath is by the people of His obedience among His creation, His prophets and His friends, and He swears by them to honour them and raise their standing. Al-Qurtubi sets it down beside the other two without choosing among them, and this article will not choose either.",
+            "bn": "কুরতুবী তৃতীয় একটি পাঠও উল্লেখ করেন, এটাও 'বলা হয়েছে' বলে। এখানে 'মা'-এর পরে একটি 'মিন' উহ্য ধরা হয়। তখন অর্থ দাঁড়ায়: পুরুষ ও নারীর মধ্যে যাদের তিনি সৃষ্টি করেছেন, তাদের শপথ। এ পাঠে শপথ তাঁর সৃষ্টির মধ্যে যারা তাঁর আনুগত্য করে তাদের নামে, অর্থাৎ নবী আর আল্লাহর ওলিদের নামে। তাঁদের সম্মান দিতে আর মর্যাদা বাড়াতেই তিনি তাঁদের শপথ করেন। কুরতুবী এটিকে বাকি দুটি মতের পাশে রেখে দেন, কোনোটিকে বেছে নেন না। এ লেখাও বেছে নেবে না।"
+          },
+          {
+            "en": "As-Sa'di does not choose either, but he draws a point from each. If ma is the relative pronoun, he says, Allah is swearing by His own noble Self, described as the Creator of males and females. If ma forms a verbal noun, He is swearing by His act of creating the male and the female, and the perfection of His wisdom in it. Al-Muyassar's wording, by the creation of the pair, follows the second. Read either way, the oath leads to the Maker: to Him directly, or to Him through His work.",
+            "bn": "সা'দীও কোনোটি বেছে নেন না, তবে দুটো থেকেই একটা করে কথা বের করেন। তাঁর মতে 'মা' যদি 'যিনি' অর্থে হয়, তবে আল্লাহ শপথ করছেন নিজের মহান সত্তার, যিনি নর ও নারীর স্রষ্টা বলে পরিচিত। আর 'মা' যদি 'সৃষ্টি করা' অর্থে হয়, তবে শপথ তাঁর পুরুষ ও নারী সৃষ্টি করার কাজের, আর তাতে তাঁর পরিপূর্ণ হিকমতের। মুয়াসসারের ভাষা, জোড়া সৃষ্টির শপথ, দ্বিতীয় অর্থের সঙ্গে মেলে। যেভাবেই পড়া হোক, শপথ শেষে পৌঁছে দেয় স্রষ্টার কাছে। হয় সরাসরি তাঁর কাছে, নয়তো তাঁর কাজের ভেতর দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Adam and Hawwa', or Every Pair",
+          "bn": "আদম ও হাওয়া, নাকি প্রতিটি জোড়া"
+        },
+        "p": [
+          {
+            "en": "Who are the male and the female? Al-Qurtubi gives two sayings. The first is that they are Adam (AS) and Hawwa', which he attributes to Ibn 'Abbas, al-Hasan and al-Kalbi; al-Baghawi gives the same from Muqatil and al-Kalbi. On this view the oath reaches back to the first pair, from whom every later human came. The second saying is that the words take in every male and female, of the children of Adam and of animals alike, because Allah created all of them from a male and a female of their own kind.",
+            "bn": "পুরুষ ও নারী বলতে কারা? কুরতুবী দুটি মত আনেন। প্রথম মত, তাঁরা আদম (আঃ) ও হাওয়া। এ মত তিনি ইবনে আব্বাস (রাঃ), হাসান বসরী ও কালবীর বলে উল্লেখ করেন। বাগাভী একই কথা আনেন মুকাতিল ও কালবী থেকে। এ মতে শপথ ফিরে যায় প্রথম জোড়ার কাছে, যাঁদের থেকে পরের সব মানুষ এসেছে। দ্বিতীয় মত, শব্দ দুটি সব পুরুষ ও নারীকে ধরে, আদমসন্তান আর পশু উভয়কেই। কারণ আল্লাহ তাদের প্রত্যেককে সৃষ্টি করেছেন নিজ নিজ জাতের একজন পুরুষ ও একজন নারী থেকে।"
+          },
+          {
+            "en": "Al-Qurtubi then adds a narrower view under it was said: every male and female among human beings, without the animals, because humans alone are singled out for Allah's friendship and for obeying Him. He leaves all three standing. At-Tabari, on this verse, does not take up the question at all; his attention goes to ma and to the reported reading discussed below. The sources therefore offer a range: one couple at the start of the human story, all people, or every creature that comes in pairs.",
+            "bn": "এরপর কুরতুবী 'বলা হয়েছে' বলে আরেকটু সংকীর্ণ একটি মত যোগ করেন: পশু বাদে শুধু মানুষের মধ্যে প্রত্যেক পুরুষ ও নারী। কারণ আল্লাহর বন্ধুত্ব আর তাঁর আনুগত্যের জন্য মানুষকেই বিশেষভাবে বেছে নেওয়া হয়েছে। তিনটি মতই তিনি রেখে দেন। তাবারী এ আয়াতে প্রশ্নটি তোলেনই না। তাঁর মনোযোগ 'মা' শব্দে আর নিচে আলোচিত বর্ণিত পাঠটিতে। ফলে উৎসগুলো একটা পরিসর খুলে দেয়। মানব-ইতিহাসের শুরুর এক দম্পতি, অথবা সব মানুষ, অথবা জোড়ায় জোড়ায় আসা প্রতিটি প্রাণী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pairs That Keep a Kind Alive",
+          "bn": "যে জোড়ায় প্রজাতি টিকে থাকে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di is the one who dwells on the wisdom inside this creating. Of every kind of animal that Allah wills to continue, he says, He created a male and a female, so that the kind remains and does not fade away. He drew each of the two to the other by the bond of desire, and made each suited to the other. He closes with the words of 23:14, so blessed is Allah, the best of creators. That is the whole of his comment, and it stays close to the plain sense of the verse.",
+            "bn": "এ সৃষ্টির ভেতরের হিকমত নিয়ে কথা বলেন সা'দী। তিনি বলেন, যে যে প্রাণীর ধারা আল্লাহ টিকিয়ে রাখতে চান, তার প্রতিটি জাতের মধ্যে তিনি একজন পুরুষ আর একজন নারী সৃষ্টি করেছেন। যাতে জাতটি টিকে থাকে, হারিয়ে না যায়। কামনার বাঁধনে তিনি দুজনের একজনকে অন্যজনের দিকে টেনে নিয়েছেন, আর প্রত্যেককে অন্যজনের উপযোগী করে বানিয়েছেন। শেষ করেন ২৩:১৪ আয়াতের ভাষায়: অতএব মহিমান্বিত আল্লাহ, সর্বোত্তম স্রষ্টা। তাঁর পুরো মন্তব্য এটুকুই, আর তা আয়াতের সরল অর্থের কাছাকাছি থাকে।"
+          },
+          {
+            "en": "Read this way, the oath points to something everyone already lives inside. No one invented the difference between male and female, or the attraction that brings them together, or the way a family and then a people come from two. Ibn Kathir sets this verse beside 78:8, and We created you in pairs, and 51:49, and of everything We created pairs; the reflection on 92:4 follows where he takes that. What can be said here is simpler: the oath asks its hearer to notice what has become ordinary.",
+            "bn": "এভাবে পড়লে শপথটি এমন এক বাস্তবতার দিকে আঙুল তোলে, যার ভেতরে সবাই বাস করছে। পুরুষ আর নারীর পার্থক্য কেউ আবিষ্কার করেনি। দুজনকে কাছে টানে যে আকর্ষণ, সেটাও কারও বানানো নয়। দুজন থেকে একটি পরিবার, তারপর একটি জাতি গড়ে ওঠার নিয়মও কেউ ঠিক করেনি। ইবন কাসীর এ আয়াতকে রাখেন ৭৮:৮ আয়াতের পাশে, আমি তোমাদের জোড়ায় জোড়ায় সৃষ্টি করেছি, আর ৫১:৪৯ আয়াতের পাশে, প্রতিটি জিনিস আমি জোড়ায় জোড়ায় সৃষ্টি করেছি। ৯২:৪ আয়াতের আলোচনা সেখান থেকে এগিয়েছে। এখানে কথাটা আরও সহজ। যা অভ্যাসে সাধারণ হয়ে গেছে, শপথ শ্রোতাকে সেদিকে চোখ মেলতে বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reading Heard in Syria",
+          "bn": "শামে শোনা এক পাঠ"
+        },
+        "p": [
+          {
+            "en": "The verse is also tied to a well-known report about how two Companions recited it. Ibn Kathir, al-Qurtubi, at-Tabari and al-Baghawi all mention that 'Abdullah ibn Mas'ud (RA) and Abu d-Darda' (RA) read wa-dh-dhakari wal-untha, by the male and the female, without the words wa ma khalaqa. Al-Bukhari records it, and Ibn Kathir notes that Muslim records it too. In al-Bukhari's wording (4944), companions of 'Abdullah came to Abu d-Darda', who asked which of them knew 'Abdullah's recitation by heart; they pointed to 'Alqama, who recited the verse in that form.",
+            "bn": "আয়াতটির সঙ্গে আরেকটি প্রসিদ্ধ বর্ণনা জড়িয়ে আছে, দুজন সাহাবি কীভাবে এটি পড়তেন তা নিয়ে। ইবন কাসীর, কুরতুবী, তাবারী ও বাগাভী সবাই উল্লেখ করেন যে আবদুল্লাহ ইবনে মাসউদ (রাঃ) ও আবুদ দারদা (রাঃ) পড়তেন ওয়ায যাকারি ওয়াল উনসা, অর্থাৎ শপথ পুরুষ ও নারীর, 'ওয়া মা খালাকা' শব্দ দুটি ছাড়া। বুখারী বর্ণনাটি এনেছেন, আর ইবন কাসীর জানান মুসলিমও এনেছেন। বুখারীর (৪৯৪৪) ভাষ্যে আবদুল্লাহর শিষ্যরা আবুদ দারদার কাছে আসেন। তিনি জানতে চান, আবদুল্লাহর পাঠ কার মুখস্থ। সবাই আলকামাকে দেখিয়ে দেন, আর আলকামা আয়াতটি ওভাবেই পড়ে শোনান।"
+          },
+          {
+            "en": "Abu d-Darda' then said, in al-Bukhari's wording: I bear witness that I heard the Prophet ﷺ recite it this way, and these people want me to recite wa ma khalaqa al-dhakara wal-untha. By Allah, I will not follow them. Muslim (824) gives the meeting through several chains, in one of which Abu d-Darda' laughs when he hears the reading. At-Tabari lists further chains, and relays from Qatada that wa-dh-dhakari wal-untha stood in some of the readings.",
+            "bn": "তখন আবুদ দারদা (রাঃ) বলেন, বুখারীর ভাষায়: আমি সাক্ষ্য দিচ্ছি, নবী ﷺ-কে আমি এভাবে পড়তে শুনেছি। আর এরা চায় আমি পড়ি ওয়া মা খালাকায যাকারা ওয়াল উনসা। আল্লাহর কসম, আমি তাদের অনুসরণ করব না। মুসলিম (৮২৪) এই সাক্ষাতের কথা কয়েকটি সূত্রে এনেছেন। তার একটিতে পাঠটি শুনে আবুদ দারদা (রাঃ) হেসে ফেলেন। তাবারী আরও কয়েকটি সূত্র উল্লেখ করেন, আর কাতাদা থেকে জানান যে কোনো কোনো পাঠে 'ওয়ায যাকারি ওয়াল উনসা' ছিল।"
+          },
+          {
+            "en": "Two things need saying with care. The report is recorded by al-Bukhari and Muslim in their Sahih collections, and nothing here questions the honesty or the standing of either Companion. And the wording that the Muslim community recites and writes, in every copy of the mushaf, is wa ma khalaqa al-dhakara wal-untha. That is the wording this article recites, translates and reflects on. The other reading is presented only as something the sources report, and the next section gives what they say about it.",
+            "bn": "দুটি কথা সাবধানে বলা দরকার। বর্ণনাটি বুখারী ও মুসলিম তাঁদের সহীহ গ্রন্থে এনেছেন, আর এখানে কোনো সাহাবির সততা বা মর্যাদা নিয়ে সামান্য প্রশ্নও তোলা হচ্ছে না। আবার মুসলিম উম্মাহ যা তিলাওয়াত করে, মুসহাফের প্রতিটি কপিতে যা লেখা, তা হলো ওয়া মা খালাকায যাকারা ওয়াল উনসা। এ লেখা সেই শব্দগুলোই তিলাওয়াত করে, অনুবাদ করে, তা নিয়েই ভাবে। অন্য পাঠটি এখানে কেবল উৎসগুলোর বর্ণনা হিসেবে এসেছে। পরের অংশে তারা এ নিয়ে কী বলে, তা আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Community Recites",
+          "bn": "গোটা উম্মাহ যা তিলাওয়াত করে"
+        },
+        "p": [
+          {
+            "en": "The commentators who relay the report also say how it stands beside the recited text. Ibn Kathir, right after it, writes that the majority read the verse as it is fixed in the 'Uthmani mushaf, the imam copy, in every region: wa ma khalaqa al-dhakara wal-untha. He then explains that wording and moves on, much as at-Tabari, after his chains, does not build on the other reading. Al-Baghawi gives the reading of Ibn Mas'ud and Abu d-Darda' in one line, after explaining the verse in its mushaf form.",
+            "bn": "যে তাফসীরকারেরা বর্ণনাটি আনেন, তাঁরা এটাও বলেন যে তিলাওয়াত করা পাঠের পাশে এর অবস্থান কী। ইবন কাসীর বর্ণনার ঠিক পরেই লেখেন, অধিকাংশ লোক আয়াতটি সেভাবেই পড়েছেন, যেভাবে তা সব অঞ্চলে উসমানী ইমাম-মুসহাফে স্থির আছে: ওয়া মা খালাকায যাকারা ওয়াল উনসা। তারপর তিনি সেই শব্দগুলোরই ব্যাখ্যা করে এগিয়ে যান। তাবারীও সূত্রগুলো আনার পর অন্য পাঠটির উপর কিছু গড়েন না। বাগাভী আয়াতটি মুসহাফের রূপে ব্যাখ্যা করার পর ইবনে মাসউদ ও আবুদ দারদার পাঠ একটি লাইনে উল্লেখ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi relays a fuller verdict from Abu Bakr ibn al-Anbari. Such a report, he says, is set aside because the consensus differs from it, and Hamza and 'Asim transmit from 'Abdullah ibn Mas'ud himself the wording that the whole community of Muslims recites. Building on two chains that agree with the consensus, he argues, is better than taking a single one that the consensus and the community differ from; when one narration stands against what a whole group transmits, the group's transmission is the one acted upon.",
+            "bn": "কুরতুবী আবু বকর ইবনুল আম্বারী থেকে আরও বিস্তারিত একটি রায় আনেন। তাঁর মতে এ ধরনের বর্ণনা গ্রহণ করা হয় না, কারণ ইজমা এর বিপরীত। তা ছাড়া হামযা ও আসিম আবদুল্লাহ ইবনে মাসউদ (রাঃ) থেকেই সেই পাঠ বর্ণনা করেন, যা গোটা মুসলিম সমাজ তিলাওয়াত করে। তাঁর যুক্তি: ইজমার সঙ্গে মেলে এমন দুটি সনদের উপর দাঁড়ানো উত্তম, ইজমা ও উম্মাহ যার বিপরীতে, এমন একক সনদ ধরার চেয়ে। একজনের বর্ণনা যখন গোটা দলের বর্ণনার বিপরীতে দাঁড়ায়, তখন আমল হয় দলের বর্ণনা অনুযায়ী।"
+          },
+          {
+            "en": "Ibn al-Anbari makes the point general. Even if a single Companion's report came with a sound and known chain, while Abu Bakr, 'Umar, 'Uthman, 'Ali and the rest of the Companions recited otherwise, the ruling would follow what the group transmitted. So the sources leave no question hanging over the text. The verse is recited as the mushaf has it, and the account of Abu d-Darda' and 'Alqama is kept as part of the record of how the Companions passed on the Qur'an, with respect for everyone in it.",
+            "bn": "ইবনুল আম্বারী কথাটিকে একটি সাধারণ নীতিতে নিয়ে যান। কোনো একজন সাহাবির বর্ণনা যদি সহীহ ও পরিচিত সনদেও আসত, আর আবু বকর, উমর, উসমান, আলী (রাঃ) ও বাকি সাহাবিরা ভিন্নভাবে পড়তেন, তবু বিধান চলত দলের বর্ণনা অনুযায়ী। তাই উৎসগুলো পাঠ নিয়ে কোনো প্রশ্ন ঝুলিয়ে রাখে না। আয়াতটি তিলাওয়াত হয় মুসহাফে যেমন আছে তেমনই। আর আবুদ দারদা (রাঃ) ও আলকামার ঘটনাটি থেকে যায় সাহাবিরা কীভাবে কুরআন পৌঁছে দিয়েছেন, তার ইতিহাসের অংশ হয়ে, এর প্রত্যেক মানুষের প্রতি সম্মান রেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Ranking Between the Two",
+          "bn": "দুজনের মধ্যে উঁচু-নিচু নয়"
+        },
+        "p": [
+          {
+            "en": "Because the verse names the male and the female, it is worth saying plainly what it does not do. It swears by their Creator, or by His creating of them. It says nothing about which of the two is better, what roles each must hold, or how one should treat the other, and none of the commentators read here draws such a ruling from it. Whatever a reader holds on those questions has to be argued from elsewhere. This verse licenses no claim of men over women or of women over men, and no contempt for either.",
+            "bn": "আয়াতটি পুরুষ ও নারীর নাম নেয়, তাই এটি কী করে না, সে কথা সোজাসুজি বলা ভালো। আয়াত শপথ করে তাদের স্রষ্টার, অথবা তাদের সৃষ্টি করার। দুজনের মধ্যে কে শ্রেষ্ঠ, কার কী ভূমিকা, একজন অন্যজনের সঙ্গে কেমন আচরণ করবে, এসব নিয়ে আয়াত কিছুই বলে না। এখানে যাঁদের তাফসীর পড়া হয়েছে, তাঁদের কেউই এ থেকে এমন কোনো বিধান বের করেননি। এসব প্রশ্নে কারও যে মতই থাকুক, তার দলিল অন্য জায়গা থেকে আনতে হবে। এ আয়াত নারীর উপর পুরুষের বা পুরুষের উপর নারীর কোনো দাবির অনুমতি দেয় না, কাউকে তুচ্ছ করারও না।"
+          },
+          {
+            "en": "What the verse does give is a quieter thought. Every person is one of the two, and came from both. No one chose which, and no one designed the pull between them or the way a kind is carried on through it. As-Sa'di ends with so blessed is Allah, the best of creators, and that praise is the fitting answer to the oath. The surah then turns, in the next verse, to effort, and the order is worth noticing: first who made you, then what you are striving for.",
+            "bn": "আয়াত বরং একটা শান্ত ভাবনা দেয়। প্রত্যেক মানুষ এ দুইয়ের একজন, আর এসেছে দুজনের থেকেই। কোনটা হবে, কেউ নিজে বেছে নেয়নি। দুজনের মাঝের টান, আর সেই টানের ভেতর দিয়ে একটি জাতের ধারা বয়ে চলা, কেউ নিজে নকশা করেনি। সা'দী শেষ করেন এ কথায়: অতএব মহিমান্বিত আল্লাহ, সর্বোত্তম স্রষ্টা। শপথের উপযুক্ত জবাবও এই প্রশংসা। এরপর পরের আয়াতে সূরা চলে যায় চেষ্টার কথায়। ক্রমটা খেয়াল করার মতো: আগে কে আপনাকে বানিয়েছেন, তারপর আপনি কীসের জন্য খাটছেন।"
+          },
+          {
+            "en": "Ibn Kathir opens the surah by recalling a report he cited earlier, about Mu'adh and the surahs to recite in prayer, which names this one; he gives no collection for it here, and nothing is built on it in this article. For this verse the practical step is small. When night falls and day comes, when a child is born, or when you look at the people of your own family, remember whose oath this is. Let it become a word of praise, and a quiet check on what your day is spent for.",
+            "bn": "ইবন কাসীর সূরার শুরুতে আগে উল্লেখ করা একটি বর্ণনার কথা স্মরণ করেন। বর্ণনাটি মুআয (রাঃ) ও নামাজে কোন সূরা পড়া হবে তা নিয়ে, আর তাতে এ সূরার নাম আছে। এখানে তিনি কোনো গ্রন্থের নাম দেন না, আর এ লেখায় এর উপর কিছু গড়া হয়নি। এ আয়াতের জন্য করণীয়টা ছোট। রাত নামলে আর দিন এলে, কোনো শিশু জন্মালে, কিংবা নিজের পরিবারের মানুষদের দিকে তাকালে মনে করুন এ শপথ কার। তা যেন মুখে প্রশংসার একটি কথা হয়ে আসে। আর মনে যেন নিঃশব্দে প্রশ্ন জাগায়, আপনার দিনটা কীসের জন্য খরচ হচ্ছে।"
+          }
+        ]
+      }
+    ]
+  },
   "92:4": {
     "sections": [
       {

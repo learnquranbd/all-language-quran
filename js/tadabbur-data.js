@@ -40905,6 +40905,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah swears by the light of day before He comforts His Prophet: trust that your night is not the last word, and swear only by Him.",
     "lessonBn": "নবী ﷺ-কে সান্ত্বনা দেওয়ার আগে আল্লাহ দিনের আলোর শপথ করেছেন। ভরসা রাখুন, আপনার রাতই শেষ কথা নয়, আর শপথ করুন শুধু তাঁর নামে।"
+  },
+  "92:3": {
+    "reflectionEn": "After the night and the day, the third oath comes closer to home: and by what created the male and the female. It may be an oath by the Creator Himself, or by His act of creating, and either way it points past the pair to the One who made them. Everyone who reads this verse is one of the two, and came into the world from both. No one chose to be made a man or a woman, or set within themselves the pull that draws the two together so that people go on. The very next verse says that people's efforts differ. Before saying so, the surah reminds me who made me, so that I ask what my own effort is for.",
+    "reflectionBn": "রাত আর দিনের পর তৃতীয় শপথটি আরও কাছের জিনিস নিয়ে: শপথ তাঁর, যিনি পুরুষ ও নারী সৃষ্টি করেছেন। শপথটি হতে পারে স্রষ্টার নিজের নামে, আবার হতে পারে তাঁর সৃষ্টি করার কাজের নামে। যেভাবেই পড়ি, চোখ জোড়াটির উপর থেমে থাকে না, চলে যায় যিনি তাদের বানিয়েছেন তাঁর দিকে। যে-ই এ আয়াত পড়ুক, সে এ দুইয়ের একজন, আর দুনিয়ায় এসেছে দুজনের মাধ্যমে। পুরুষ হবে না নারী, কেউ নিজে তা বেছে নেয়নি। একে অপরের প্রতি যে টান মানুষের ধারা টিকিয়ে রাখে, সেটাও কেউ নিজের ভেতরে বসায়নি। ঠিক পরের আয়াত বলবে, মানুষের চেষ্টা নানামুখী। সে কথা বলার আগে সূরা আমাকে মনে করিয়ে দেয়, কে আমাকে বানিয়েছেন। তারপরই প্রশ্নটা আসে: আমার নিজের চেষ্টা তবে কার জন্য?",
+    "pointsEn": [
+      "When did I last think of my own existence as something made, rather than something I simply have?",
+      "Which part of my body or nature do I treat as my own achievement, when it was given to me?",
+      "Do I see people of the other sex as Allah's creation just as I am, owed the same honesty and respect?",
+      "If the One who created male and female is the One sworn by here, whom does this week's effort show I am working for?",
+      "When I speak about men or women as a group, would my words sit comfortably beside a verse that swears by the Maker of both?"
+    ],
+    "pointsBn": [
+      "শেষ কবে নিজের অস্তিত্বকে বানানো জিনিস হিসেবে ভেবেছি, শুধু হাতে থাকা কোনো জিনিস হিসেবে নয়?",
+      "আমার শরীর বা স্বভাবের কোন দিকটাকে আমি নিজের কৃতিত্ব মনে করি, অথচ সেটা আমাকে দেওয়া হয়েছে?",
+      "অন্য লিঙ্গের মানুষকে কি আমি নিজের মতোই আল্লাহর সৃষ্টি হিসেবে দেখি, যাদের প্রতি একই সততা আর সম্মান পাওনা?",
+      "পুরুষ ও নারীর স্রষ্টার নামেই যদি এখানে শপথ হয়, তবে এ সপ্তাহের চেষ্টা দেখে কী বোঝা যায়, আমি কার জন্য খাটছি?",
+      "পুরুষ বা নারীদের নিয়ে দল ধরে যখন কথা বলি, আমার কথাগুলো কি এমন আয়াতের পাশে মানায়, যে আয়াত দুজনেরই স্রষ্টার নামে শপথ করে?"
+    ],
+    "lessonEn": "You did not make yourself, or choose whether to be a man or a woman; remember the One who created both, and let your effort answer to Him.",
+    "lessonBn": "আপনি নিজেকে বানাননি, পুরুষ বা নারী হওয়াও নিজে বেছে নেননি। যিনি দুজনকেই সৃষ্টি করেছেন তাঁকে মনে রাখুন, আর আপনার চেষ্টা যেন তাঁর কাছে জবাবদিহি করতে পারে।"
   }
 };
 
