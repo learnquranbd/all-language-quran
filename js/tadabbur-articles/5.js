@@ -2539,6 +2539,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "Whoever, Right After the Penalty",
+          "bn": "শাস্তির ঠিক পরেই 'যে কেউ'"
+        },
+        "p": [
+          {
+            "en": "The verse before this one closes on a penalty and two names: a recompense for what they earned, a deterrent from Allah, and Allah is Mighty, Wise (5:38). The next words open with fa-man, so whoever. Al-Qurtubi parses the sentence as a condition and its answer: whoever repents after his wrong and reforms is the condition, and then Allah turns to him is the answer. Al-Baghawi, al-Qurtubi and al-Muyassar all read after his wrong as after his theft, so the verse speaks first to the same thief.",
+            "bn": "আগের আয়াতটি শেষ হয়েছে একটি শাস্তি আর দুটি নাম দিয়ে: কৃতকর্মের প্রতিফল, আল্লাহর পক্ষ থেকে দৃষ্টান্তমূলক শাস্তি, আর আল্লাহ মহাপরাক্রান্ত, প্রজ্ঞাময় (৫:৩৮)। পরের কথাগুলো শুরু হয় ফামান দিয়ে, অর্থাৎ তবে যে কেউ। কুরতুবী বাক্যটিকে শর্ত ও তার জবাব হিসেবে বিশ্লেষণ করেন। অন্যায়ের পর যে তওবা করে ও নিজেকে শুধরে নেয়, এটুকু শর্ত। আর তবে আল্লাহ তার তওবা কবুল করেন, এটুকু জবাব। বাগাভী, কুরতুবী ও মুয়াসসার তিনজনই 'অন্যায়ের পর' বলতে বোঝেন চুরির পর। অর্থাৎ আয়াতটি প্রথমে কথা বলছে সেই চোরের সঙ্গেই।"
+          },
+          {
+            "en": "The placement carries a lesson before any commentator speaks. The door is not described for someone who never fell, but for someone standing just after the fall, with the consequence still in front of him. A few verses earlier, 5:34 makes an exception for the armed offender who repents before you overpower them; this verse carries no such clause, and that difference returns below. The verse after it, 5:40, reminds the reader that the dominion of the heavens and the earth is Allah's, and that He punishes whom He wills and forgives whom He wills.",
+            "bn": "কোনো তাফসীরকার মুখ খোলার আগেই আয়াতের অবস্থান একটা শিক্ষা দিয়ে দেয়। যে কখনো পড়েনি, দরজাটা তার জন্য বর্ণনা করা হয়নি। বর্ণনা করা হয়েছে তার জন্য, যে সবে পড়ে গেছে আর পরিণতি এখনো যার চোখের সামনে। কয়েক আয়াত আগে ৫:৩৪ সশস্ত্র অপরাধীর জন্য একটি ব্যতিক্রম রেখেছে: তোমরা তাদের কাবু করার আগেই যারা তওবা করে। এ আয়াতে তেমন কোনো শর্ত নেই, আর এই পার্থক্যের কথায় নিচে আবার ফিরব। পরের আয়াত ৫:৪০ পাঠককে মনে করিয়ে দেয়, আসমান ও জমিনের রাজত্ব আল্লাহরই। যাকে ইচ্ছা তিনি শাস্তি দেন, যাকে ইচ্ছা ক্ষমা করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling the Theft a Wrong",
+          "bn": "চুরিকে জুলুম বলে চেনা"
+        },
+        "p": [
+          {
+            "en": "The verse does not say after his theft. It says min ba'di zulmihi, after his wrong. At-Tabari defines that zulm as his transgression and his doing what Allah had forbidden him, in stealing people's property. The word puts the act where it belongs: not a broken rule alone, but harm done to someone who owned what was taken. Before anything else, then, the verse asks the person to call the act by its real name. A repentance that begins by renaming the deed a slip or a misunderstanding has not yet begun.",
+            "bn": "আয়াত বলেনি 'চুরির পর'। বলেছে মিন বা'দি জুলমিহি, তার জুলুমের পর। তাবারী এ জুলুমের ব্যাখ্যা দেন এভাবে: তার সীমালঙ্ঘন, আল্লাহ যা নিষেধ করেছেন তা করা, মানুষের সম্পদ চুরি করা। শব্দটা কাজটাকে তার আসল জায়গায় বসিয়ে দেয়। এটা শুধু নিয়ম ভাঙা নয়। এটা এমন একজনের ক্ষতি, যার জিনিস নেওয়া হয়েছে। তাই সবকিছুর আগে আয়াতটি চায়, মানুষ কাজটাকে তার আসল নামে ডাকুক। যে তওবা শুরু হয় গুনাহকে 'সামান্য ভুল' বা 'ভুল বোঝাবুঝি' নাম দিয়ে, সে তওবা এখনো শুরুই হয়নি।"
+          },
+          {
+            "en": "Taba itself is a verb of return. At-Tabari explains it as coming back from what Allah dislikes, disobeying Him, to what pleases Him, obeying Him. Al-Baghawi gives the inner content in two parts: the thief's repentance is remorse over what has passed and resolve to leave it in the future. Neither of them makes the turning a feeling alone. Remorse looks back, resolve looks ahead, and the return itself is a movement from one place to another, not a mood about the first place.",
+            "bn": "তাবা শব্দটাই ফিরে আসার ক্রিয়া। তাবারী বলেন, আল্লাহ যা অপছন্দ করেন সেই নাফরমানি থেকে, তিনি যাতে সন্তুষ্ট সেই আনুগত্যের দিকে ফিরে আসা। বাগাভী এর ভেতরের কথাটা দুই ভাগে বলেন: চোরের তওবা হলো যা ঘটে গেছে তার জন্য অনুতাপ, আর ভবিষ্যতে তা ছেড়ে দেওয়ার দৃঢ় সংকল্প। তাঁদের কেউই তওবাকে শুধু একটা অনুভূতি বানাননি। অনুতাপ তাকায় পেছনে, সংকল্প সামনে। আর ফিরে আসা মানে এক জায়গা ছেড়ে আরেক জায়গায় চলে যাওয়া, পুরোনো জায়গা নিয়ে মন খারাপ করে বসে থাকা নয়।"
+          },
+          {
+            "en": "As-Sa'di keeps it brief: Allah forgives the one who repents by leaving the sins. Al-Muyassar says simply that whoever repents after his theft and reforms, Allah accepts his repentance. The commentators read the verse as speaking first about thieves, since it follows the theft ruling directly. Yet its shape, a wrong, a turning, a mending and an answer from Allah, is the shape of any repentance, and a reader carrying some other wrong will find himself in it.",
+            "bn": "সা'দী কথাটা ছোট করে বলেন: যে তওবা করে গুনাহ ছেড়ে দেয়, আল্লাহ তাকে ক্ষমা করেন। মুয়াসসার সোজা বলে, চুরির পর যে তওবা করে ও নিজেকে শুধরে নেয়, আল্লাহ তার তওবা কবুল করেন। তাফসীরকারেরা আয়াতটিকে প্রথমত চোরদের কথা হিসেবেই পড়েন, কারণ এটি চুরির বিধানের ঠিক পরে এসেছে। তবু এর গড়নটা দেখুন: একটা অন্যায়, একবার ফেরা, তারপর শোধরানো, আর আল্লাহর পক্ষ থেকে জবাব। যেকোনো তওবার গড়নই এমন। অন্য কোনো অন্যায়ের বোঝা যে বইছে, সে এখানে নিজেকে খুঁজে পাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Aslaha: Mending What Broke",
+          "bn": "আসলাহা: ভাঙা জিনিস জোড়া"
+        },
+        "p": [
+          {
+            "en": "Wa-aslaha, and he reforms, is the second condition, and the commentators give it different reach. At-Tabari: he reforms himself by holding it to what it dislikes in obedience to Allah, and by repenting to Him from the disobedience he had been in. Al-Baghawi says he puts his deeds right. Al-Muyassar widens it: he reformed in all his deeds. As-Sa'di pairs the two halves, describing whoever left the sins and mended his deeds and his faults.",
+            "bn": "ওয়া আসলাহা, আর সে নিজেকে শুধরে নেয়: এটি দ্বিতীয় শর্ত, আর তাফসীরকারেরা এর পরিধি ভিন্নভাবে টানেন। তাবারীর ব্যাখ্যা: আল্লাহর আনুগত্যে নফসকে তার অপছন্দের কাজে বাধ্য করে নিজেকে শোধরানো, আর আগের নাফরমানি থেকে আল্লাহর কাছে তওবা করা। বাগাভী বলেন, সে আমল ঠিক করে নেয়। মুয়াসসার পরিধি আরও বাড়ায়: সে তার সব আমলে সংশোধিত হলো। সা'দী আয়াতের দুই অংশকে জোড়া দেন। তাঁর বর্ণনায় এ সেই ব্যক্তি, যে গুনাহ ছেড়েছে আর নিজের আমল ও দোষত্রুটি শুধরে নিয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi gives two readings. In the first, aslaha means that just as he repented of the theft, he repented of every sin. The second he introduces with it is said: that he left disobedience altogether. On that second reading he adds that someone who leaves theft for zina, or trades a false belief for another, has made no repentance at all. The point is sharp. Changing the form a wrong takes is not the same as leaving it.",
+            "bn": "কুরতুবী দুটি ব্যাখ্যা দেন। প্রথমটিতে আসলাহা মানে, চুরি থেকে যেমন তওবা করেছে, তেমনি সব গুনাহ থেকে তওবা করেছে। দ্বিতীয়টি তিনি আনেন 'বলা হয়' কথাটি দিয়ে: সে নাফরমানি পুরোপুরি ছেড়ে দিয়েছে। এই দ্বিতীয় ব্যাখ্যার সঙ্গে তিনি যোগ করেন, যে চুরি ছেড়ে যিনায় চলে গেল, বা এক ভ্রান্ত বিশ্বাস ছেড়ে আরেক ভ্রান্ত বিশ্বাস ধরল, তার তওবাই হয়নি। কথাটা ধারালো। অন্যায়ের চেহারা বদলানো আর অন্যায় ছেড়ে দেওয়া এক জিনিস নয়।"
+          },
+          {
+            "en": "At-Tabari's phrase is worth slowing down for: holding the self to what it dislikes. Reform here is not the pleasant afterglow of regret. It is the plain, daily work of doing the harder thing, the very thing the old habit resisted. Read beside his explanation of taba, the verse asks for two movements, the heart's return and the hands' repair. Regret that never reaches the hands leaves the old wrong still at work in the world, .",
+            "bn": "তাবারীর একটি কথায় একটু থামা দরকার: নফসকে তার অপছন্দের কাজে বাধ্য করা। এখানে সংশোধন মানে অনুশোচনার পর মনের এক আরামদায়ক রেশ নয়। এ হলো প্রতিদিনের সাদামাটা খাটুনি: কঠিন কাজটা করা, ঠিক যে কাজে পুরোনো অভ্যাস বাধা দিত। তাবা শব্দের তাঁর ব্যাখ্যার পাশে রেখে পড়লে আয়াতটি দুটি নড়াচড়া চায়। অন্তরের ফিরে আসা, আর হাতের মেরামত। যে আফসোস কখনো হাত পর্যন্ত পৌঁছায় না, পুরোনো অন্যায়টা দুনিয়াতে তার কাজ চালিয়েই যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Allah Turns Toward Him",
+          "bn": "যখন আল্লাহ তার দিকে ফেরেন"
+        },
+        "p": [
+          {
+            "en": "Fa-inna Allaha yatubu 'alayh: then Allah turns to him. The same verb serves both sides. The servant taba, turned back, and Allah yatubu 'alayh, turns toward him. At-Tabari explains Allah's side as Allah bringing him back to what He loves and is pleased with, away from the disobedience He dislikes and is angered by. Al-Muyassar renders it as Allah accepting his repentance. The servant's step and Allah's answer are named with one root, as if the two movements meet.",
+            "bn": "ফাইন্নাল্লাহা ইয়াতূবু আলাইহি: তবে আল্লাহ তার দিকে ফেরেন। একই ক্রিয়া দুই দিকেই খাটে। বান্দা তাবা, অর্থাৎ ফিরে এল। আর আল্লাহ ইয়াতূবু আলাইহি, তার দিকে ফেরেন। তাবারী আল্লাহর দিকটা ব্যাখ্যা করেন এভাবে: আল্লাহ তাকে ফিরিয়ে আনেন যা তিনি ভালোবাসেন ও যাতে সন্তুষ্ট তার দিকে, যে নাফরমানি তিনি অপছন্দ করেন ও যাতে রাগান্বিত হন তা থেকে সরিয়ে। মুয়াসসার সোজা বলে, আল্লাহ তার তওবা কবুল করেন। বান্দার পা বাড়ানো আর আল্লাহর জবাব, দুটোই এসেছে একই ধাতু থেকে। যেন দুই দিকের চলা মাঝপথে মিলে যায়।"
+          },
+          {
+            "en": "Al-Qurtubi records two views on what Allah's turning to a servant means. In one, Allah grants him success in repenting, so that the turning is Allah's before it is the servant's. In the other, Allah accepts the repentance from him. The two need not cancel each other, but they place the weight differently: one on the help that makes repentance possible, the other on the welcome that meets it. Al-Qurtubi names both and leaves them side by side.",
+            "bn": "আল্লাহর কোনো বান্দার দিকে ফেরার অর্থ নিয়ে কুরতুবী দুটি মত উল্লেখ করেন। এক মতে, আল্লাহ তাকে তওবার তাওফীক দেন। তাহলে ফেরাটা বান্দার হওয়ার আগে আল্লাহর। অন্য মতে, আল্লাহ তার কাছ থেকে তওবা কবুল করেন। দুটো মত একে অপরকে বাতিল করে না, তবে জোর দেয় ভিন্ন জায়গায়। একটির জোর সেই সাহায্যে, যা ছাড়া তওবা সম্ভবই হতো না। অন্যটির জোর সেই অভ্যর্থনায়, যা তওবাকে বরণ করে নেয়। কুরতুবী দুটোর নাম নিয়ে পাশাপাশি রেখে দেন।"
+          },
+          {
+            "en": "Then the closing pair, Ghafur, Rahim. At-Tabari explains Ghafur as He who covers the sins of whoever repents and turns from them to obedience: by pardoning the punishment for them on the Day of Resurrection, and by leaving him unexposed by them before the heads of the witnesses. Rahim, he says, means merciful to him and to all His servants who repent to Him. Forgiveness in this reading is a covering, and being covered is a kind of dignity given back.",
+            "bn": "শেষে দুটি নাম: গাফূর, রাহীম। তাবারী গাফূরের ব্যাখ্যা দেন এভাবে: যে তওবা করে গুনাহ ছেড়ে আনুগত্যে ফিরে আসে, আল্লাহ তার গুনাহ ঢেকে দেন। কিয়ামতের দিন সেসব গুনাহর শাস্তি মাফ করে দেন, আর সাক্ষীদের সামনে সেগুলো দিয়ে তাকে লাঞ্ছিত করেন না। রাহীম মানে, তিনি বলেন, তার প্রতি এবং তাঁর কাছে তওবাকারী সব বান্দার প্রতি দয়ালু। এই ব্যাখ্যায় মাগফিরাত মানে ঢেকে দেওয়া। আর ঢাকা পাওয়া মানে হারানো মর্যাদা কিছুটা ফিরে পাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does the Cut Still Stand?",
+          "bn": "তওবায় কি দণ্ড উঠে যায়?"
+        },
+        "p": [
+          {
+            "en": "Does repentance cancel the penalty of the previous verse? Al-Baghawi says the verse's promise concerns what is between the servant and Allah; as for the cutting, it is not dropped by repentance according to most scholars. Ibn Kathir likewise frames Allah's turning as in what is between him and Him. Al-Qurtubi states the position directly: the cutting is not dropped by repentance. Ma'arif al-Qur'an reads then Allah turns to him as pointing to acceptance in the Hereafter, with the ruler not setting the penalty aside.",
+            "bn": "তওবা কি আগের আয়াতের দণ্ড বাতিল করে দেয়? বাগাভী বলেন, আয়াতের প্রতিশ্রুতি বান্দা ও আল্লাহর মাঝের ব্যাপার। হাত কাটার কথা আলাদা: অধিকাংশ আলেমের মতে তওবায় তা উঠে যায় না। ইবন কাসীরও আল্লাহর ফেরাকে বেঁধে দেন 'তার ও তাঁর মাঝের ব্যাপারে'। কুরতুবী সরাসরি বলেন, তওবায় হাত কাটা রহিত হয় না। মাআরিফুল কুরআন 'তবে আল্লাহ তার দিকে ফেরেন' কথাটিকে আখিরাতে তওবা কবুলের ইঙ্গিত হিসেবে পড়ে। শাসক এ কারণে দণ্ড ছেড়ে দেবেন না।"
+          },
+          {
+            "en": "Al-Qurtubi reports the other side. 'Ata' and a group held that the penalty falls away if the thief repents before he is caught, and some Shafi'is attributed this to ash-Shafi'i as one of his views. They argued from 5:34, treating its exception as one that should cover every penalty. Al-Qurtubi's school answered that the same verse is their proof: Allah put before you overpower them after the armed offender's penalty and not after the thief's, so the two rulings differ. Ma'arif al-Qur'an draws the same contrast between the two verses.",
+            "bn": "কুরতুবী অন্য পক্ষের মতও জানান। আতা ও একদল আলেমের মতে, ধরা পড়ার আগে চোর তওবা করলে দণ্ড উঠে যায়। কিছু শাফেয়ী আলেম এটিকে ইমাম শাফেয়ীর একটি মত হিসেবে উল্লেখ করেছেন। তাঁদের দলিল ৫:৩৪। তাঁদের মতে সেখানকার ব্যতিক্রম সব দণ্ডেই খাটা উচিত। কুরতুবীর মাযহাবের আলেমরা জবাব দেন, ওই আয়াতই তাঁদের দলিল। আল্লাহ 'তোমরা তাদের কাবু করার আগে' কথাটি বলেছেন সশস্ত্র অপরাধীর দণ্ডের পরে, চোরের দণ্ডের পরে বলেননি। কাজেই দুই বিধান এক নয়। মাআরিফুল কুরআনও দুই আয়াতের মধ্যে একই পার্থক্য টানে।"
+          },
+          {
+            "en": "A second disagreement concerns what the penalty itself is. At-Tabari reports that Mujahid used to say the thief's repentance in this place is the hadd carried out on him, and cites a report from Ibn 'Abbas glossing the verse the same way. Al-Baghawi quotes Mujahid, then calls another view the sound one: the cutting is recompense for the crime, as the words a recompense for what they earned show, so repentance is still needed afterwards. Al-Qurtubi says the repentance is accepted and the cutting is an expiation for him.",
+            "bn": "দ্বিতীয় মতভেদটা দণ্ডের প্রকৃতি নিয়ে। তাবারী জানান, মুজাহিদ বলতেন, এ জায়গায় চোরের তওবা হলো তার উপর কার্যকর হওয়া হদ। ইবন আব্বাস (রাঃ) থেকেও তিনি একটি বর্ণনা আনেন, যা আয়াতটিকে একইভাবে ব্যাখ্যা করে। বাগাভী মুজাহিদের কথা উদ্ধৃত করেন, তারপর অন্য একটি মতকে সঠিক বলেন: হাত কাটা অপরাধের প্রতিফল, যেমন 'তাদের কৃতকর্মের প্রতিফল' কথাটি দেখায়। তাই এরপরও তওবা লাগবে। কুরতুবী বলেন, তওবা কবুল হয়, আর হাত কাটা তার জন্য কাফফারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Owner's Right Remains",
+          "bn": "মালিকের হক রয়েই যায়"
+        },
+        "p": [
+          {
+            "en": "Turning to Allah does not settle what is owed to people. Ibn Kathir: Allah turns to him in what is between him and Allah, but people's property must be returned to them, or its equivalent, according to the majority. Abu Hanifah held that once the thief has been cut and the goods have perished in his hands, he does not return their equivalent. Al-Baghawi reports the same split: most scholars hold the thief liable, while Sufyan ath-Thawri and the Ashab ar-Ra'y held that he owes nothing.",
+            "bn": "আল্লাহর দিকে ফিরলেই মানুষের পাওনা চুকে যায় না। ইবন কাসীর বলেন, বান্দা ও আল্লাহর মাঝের ব্যাপারে আল্লাহ তার দিকে ফেরেন। কিন্তু মানুষের সম্পদ তাদের ফেরত দিতেই হবে, অথবা তার বদলা, এটা অধিকাংশ আলেমের মত। ইমাম আবু হানীফার মতে, হাত কাটা হয়ে গেলে আর মাল তার হাতে নষ্ট হয়ে গিয়ে থাকলে বদলা দিতে হবে না। বাগাভীও একই মতভেদ জানান। অধিকাংশ আলেমের মতে চুরি করা মালের দায় চোরের ঘাড়ে থাকে। সুফিয়ান সাওরী ও আসহাবুর রায়ের মতে তার উপর কোনো দায় নেই।"
+          },
+          {
+            "en": "Al-Baghawi then gives the point of agreement: if the stolen thing is still with him, it is taken back, and his hand is still cut. His reason draws a clean line between two kinds of right. The cutting is Allah's right and the liability is the servant's right, and neither one blocks the other. Whatever the jurists concluded about goods that have perished, a thing still in hand goes back. A repentance that keeps the stolen object has not yet met its own conditions.",
+            "bn": "এরপর বাগাভী জানান কোন জায়গায় সবাই একমত। চুরির জিনিস যদি এখনো তার কাছে থাকে, তা ফেরত নেওয়া হবে, আর তার হাতও কাটা হবে। কারণ হিসেবে তিনি দুই ধরনের হকের মাঝে পরিষ্কার রেখা টানেন। হাত কাটা আল্লাহর হক, আর মালের দায় বান্দার হক। একটি অন্যটিকে ঠেকায় না। নষ্ট হয়ে যাওয়া মাল নিয়ে ফকীহরা যে সিদ্ধান্তেই পৌঁছান, যে জিনিস এখনো হাতে আছে তা ফেরত যাবেই। চুরির জিনিস কাছে রেখে দিয়ে যে তওবা, তা এখনো নিজের শর্তই পূরণ করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Told Beside the Verse",
+          "bn": "আয়াতের পাশে বর্ণিত ঘটনা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari (11917) and Ahmad relay from 'Abdullah ibn 'Amr (RA) a report about a woman whose hand was cut for theft and who asked whether there was repentance for her, after which this verse is said to have come down. Its chain runs through Ibn Lahi'ah, so it is only mentioned here. Ibn Kathir identifies her as the Makhzumi woman. Ad-Daraqutni relays from Abu Hurayrah (RA) a report of a thief whose hand was cut and who was then spoken to about repentance; Ibn Kathir notes that 'Ali ibn al-Madini and Ibn Khuzaymah preferred the mursal version.",
+            "bn": "তাবারী (১১৯১৭) ও আহমাদ আব্দুল্লাহ ইবন আমর (রাঃ) থেকে এক নারীর ঘটনা বর্ণনা করেন। চুরির দায়ে তার হাত কাটা হয়, তারপর সে জানতে চায় তার জন্য তওবার সুযোগ আছে কি না। বলা হয়, এরপর এ আয়াত নাযিল হয়। এর সনদে ইবন লাহীআ আছেন, তাই এখানে শুধু উল্লেখ করা হলো। ইবন কাসীর এই নারীকে মাখযূমী নারী বলে চিহ্নিত করেন। দারাকুতনী আবু হুরায়রা (রাঃ) থেকে এক চোরের ঘটনা আনেন, যার হাত কাটার পর তার সঙ্গে তওবা নিয়ে কথা হয়। ইবন কাসীর জানান, আলী ইবনুল মাদীনী ও ইবন খুযাইমা এর মুরসাল বর্ণনাটিকে অগ্রাধিকার দিয়েছেন।"
+          },
+          {
+            "en": "Ibn Majah (2588) records, through a chain that also includes Ibn Lahi'ah, that 'Amr ibn Samurah came saying he had stolen a camel and asked to be purified. When his hand fell, Tha'labah saw him say: 'Praise is to Allah who has purified me of you; you wanted to cause my whole body to enter Hell.' Ibn Majah gives no grading. Sahih Muslim (1688) records that after the Makhzumi woman's hand was cut, 'A'ishah (RA) said her repentance was good, that she married, and that she kept coming with needs for 'A'ishah to take to the Prophet ﷺ.",
+            "bn": "ইবন মাজাহ (২৫৮৮) এমন এক সনদে, যাতে ইবন লাহীআও আছেন, বর্ণনা করেন: আমর ইবন সামুরা এসে বললেন, তিনি একটি উট চুরি করেছেন, তাঁকে যেন পবিত্র করা হয়। তাঁর হাত যখন খসে পড়ল, সা'লাবা তাঁকে বলতে শুনলেন: 'সব প্রশংসা আল্লাহর, যিনি তোমার থেকে আমাকে পবিত্র করেছেন। তুমি আমার গোটা দেহকে জাহান্নামে নিতে চেয়েছিলে।' ইবন মাজাহ এর কোনো মান নির্ধারণ করেননি। সহীহ মুসলিম (১৬৮৮) বর্ণনা করে, মাখযূমী নারীর হাত কাটার পর আয়েশা (রাঃ) বলেছেন, তার তওবা ভালো হয়েছিল। পরে তার বিয়ে হয়, আর সে প্রয়োজন নিয়ে আয়েশার কাছে আসত, তিনি তা নবী ﷺ-এর কাছে পৌঁছে দিতেন।"
+          },
+          {
+            "en": "None of these reports is a licence for anyone. They describe sentences carried out under the Prophet ﷺ as judge, after a complaint or a confession; the hadd belongs to a court with its conditions, not to individuals, families or crowds, and the verse licenses nothing against any living person or community. What the reports keep for an ordinary reader is narrower and more personal: people who had been punished were afterwards spoken of as having repented well and as living ordinary lives among the believers.",
+            "bn": "এসব বর্ণনার কোনোটিই কারও জন্য অনুমতিপত্র নয়। এগুলো সেই দণ্ডের বিবরণ, যা নবী ﷺ বিচারক হিসেবে অভিযোগ বা স্বীকারোক্তির পর কার্যকর করেছিলেন। হদ আদালতের বিষয়, তার নিজস্ব শর্তসহ। কোনো ব্যক্তি, পরিবার বা জনতার হাতে তা নেই। আর এ আয়াত কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। সাধারণ পাঠকের জন্য এই বর্ণনাগুলো যা রেখে যায়, তা আরও ছোট, আরও ব্যক্তিগত। যারা দণ্ড ভোগ করেছিল, পরে তাদের কথা বলা হয়েছে ভালো তওবাকারী হিসেবে, মুমিনদের মাঝে স্বাভাবিক জীবন যাপনকারী হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning Back in Ordinary Life",
+          "bn": "রোজকার জীবনে ফিরে আসা"
+        },
+        "p": [
+          {
+            "en": "Most readers will never stand before a court for theft, but the verse's steps travel well. Name the wrong as a wrong, not a slip. Turn, with the remorse and resolve al-Baghawi describes. Mend, holding the self to the harder thing in at-Tabari's phrase, rather than swapping a fault for another. And give back what is owed, whether money, a borrowed thing never returned, credit taken for someone else's work, or a good name damaged by a careless word.",
+            "bn": "চুরির দায়ে বেশির ভাগ পাঠককে কখনো আদালতে দাঁড়াতে হবে না। কিন্তু আয়াতের ধাপগুলো সবার জীবনেই খাটে। অন্যায়কে অন্যায় বলুন, 'সামান্য ভুল' নয়। ফিরে আসুন, বাগাভী যে অনুতাপ আর সংকল্পের কথা বলেন তা নিয়ে। নিজেকে শোধরান: তাবারীর ভাষায়, নফসকে কঠিন কাজটায় বাধ্য করুন, এক দোষ ছেড়ে আরেক দোষ ধরবেন না। আর যা পাওনা তা ফিরিয়ে দিন। হতে পারে টাকা, ধার নিয়ে না ফেরানো কোনো জিনিস, অন্যের কাজের কৃতিত্ব, কিংবা বেখেয়ালি কথায় নষ্ট হওয়া কারও সুনাম।"
+          },
+          {
+            "en": "Then leave the rest to Him who turns. At-Tabari reads Ghafur as including the covering of the repentant before the witnesses, and a person who has turned back deserves something of that same covering from those who know his past. For whoever has fallen, the verse's placement says the door stands open right after the fall, while the consequence is still being lived. The last words are not about the thief at all. Allah is Forgiving, Merciful.",
+            "bn": "বাকিটা ছেড়ে দিন তাঁর হাতে, যিনি ফেরেন। তাবারীর ব্যাখ্যায় গাফূর নামের মধ্যে আছে সাক্ষীদের সামনে তওবাকারীকে ঢেকে রাখা। যে ফিরে এসেছে, তার অতীত যারা জানে, তাদের কাছ থেকেও সে এই ঢেকে রাখার কিছুটা পাওয়ার হকদার। আর যে পড়ে গেছে, আয়াতের অবস্থান তাকে জানায়: পতনের ঠিক পরেই দরজা খোলা, পরিণতি এখনো ভোগ করা অবস্থাতেই। আয়াতের শেষ কথাগুলো চোরকে নিয়ে নয়। আল্লাহ ক্ষমাশীল, পরম দয়ালু।"
+          }
+        ]
+      }
+    ]
+  },
   "5:41": {
     "sections": [
       {

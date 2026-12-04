@@ -42783,6 +42783,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "After every rebuke the Qur'an leaves a door open: believe and guard yourself, and Allah covers misdeeds, whatever they were, and admits to the Gardens of bliss.",
     "lessonBn": "প্রতিটি তিরস্কারের পরেও কুরআন একটা দরজা খোলা রাখে: ঈমান আনুন আর তাকওয়া অবলম্বন করুন, গুনাহ যত বড়ই হোক আল্লাহ তা ঢেকে দেন আর নিয়ামতের জান্নাতে দাখিল করেন।"
+  },
+  "5:39": {
+    "reflectionEn": "The verse before this one is severe: a hand cut, a recompense, a warning from Allah the Mighty and Wise. Then, without a pause, comes whoever. Whoever turns back after his wrong and puts things right, Allah turns to him. The door is not kept for the person who never fell. It opens for the one standing just after the fall, with the consequence still in front of him. Two things are asked: to turn, and to mend. Turning is the heart coming back; mending is what the hands do next, giving back, repairing, breaking the habit. And His turning arrives with two names, Forgiving and Merciful. Which wrong of mine am I still calling by a softer name?",
+    "reflectionBn": "এর আগের আয়াতটি কঠোর: হাত কাটার বিধান, কৃতকর্মের প্রতিফল, মহাপরাক্রান্ত ও প্রজ্ঞাময় আল্লাহর পক্ষ থেকে দৃষ্টান্তমূলক শাস্তি। তার ঠিক পরেই, কোনো বিরতি ছাড়া, আসে 'যে কেউ'। অন্যায়ের পর যে কেউ ফিরে আসে আর নিজেকে শুধরে নেয়, আল্লাহ তার দিকে ফেরেন। এ দরজা শুধু তার জন্য নয়, যে কখনো পড়েনি। দরজা খোলে তার জন্যও, যে সবে পড়ে গিয়ে উঠে দাঁড়িয়েছে, আর পরিণতি এখনো যার সামনে দাঁড়িয়ে। দুটো জিনিস চাওয়া হয়েছে: ফেরা আর শোধরানো। ফেরা হলো অন্তরের ফিরে আসা। শোধরানো হলো এরপর হাত যা করে: ফিরিয়ে দেওয়া, মেরামত করা, অভ্যাসটা ভাঙা। আর তাঁর ফেরা আসে দুটো নাম সঙ্গে নিয়ে: গাফূর, রাহীম। আমার কোন অন্যায়কে আমি এখনো নরম কোনো নামে ডাকছি?",
+    "pointsEn": [
+      "Is there a wrong I have regretted many times but never once called plainly a wrong, to myself or to Allah?",
+      "What did my last repentance change in what my hands actually do, and what did it leave exactly as it was?",
+      "Is there anything I took, money, a borrowed thing, credit or someone's good name, that I have not yet given back?",
+      "When someone has turned back from a wrong I happen to know about, do I leave it covered, or keep it alive in how I speak of them?",
+      "Do I read a consequence I am living through as proof that the door has shut, when this verse opens it right there?"
+    ],
+    "pointsBn": [
+      "এমন কোনো অন্যায় কি আছে, যার জন্য বহুবার আফসোস করেছি, অথচ নিজের কাছে বা আল্লাহর কাছে একবারও সোজাসুজি অন্যায় বলে স্বীকার করিনি?",
+      "শেষ তওবাটা আমার হাতের কাজে আসলে কী বদলেছে? আর কী আগের মতোই রেখে দিয়েছে?",
+      "টাকা, ধার করা জিনিস, অন্যের কাজের কৃতিত্ব বা কারও সুনাম: এমন কিছু কি নিয়েছি, যা এখনো ফেরত দিইনি?",
+      "কারও যে অন্যায়ের কথা আমি জানি, সে যদি তা থেকে ফিরে এসে থাকে, আমি কি সেটা ঢেকে রাখি? নাকি তার কথা বলার সময় পুরোনো ব্যাপারটা জিইয়ে রাখি?",
+      "যে পরিণতি এখন ভোগ করছি, তাকে কি দরজা বন্ধ হয়ে যাওয়ার প্রমাণ ভাবছি? অথচ এ আয়াত দরজাটা খোলে ঠিক সেখানেই।"
+    ],
+    "lessonEn": "Turn back after a wrong and mend what it broke, giving back what you took; Allah turns toward whoever does, even with the consequence still standing.",
+    "lessonBn": "অন্যায়ের পর ফিরে আসুন, যা ভেঙেছেন তা জোড়া লাগান, যা নিয়েছেন তা ফিরিয়ে দিন। যে এমন করে, পরিণতি সামনে থাকলেও আল্লাহ তার দিকে ফেরেন।"
   }
 };
 
