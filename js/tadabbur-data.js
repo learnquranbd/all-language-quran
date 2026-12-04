@@ -40685,6 +40685,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "See your Lord's care in the ordinary green things that feed people and animals, thank Him for them, and remember that every freshness, your own included, has its season.",
     "lessonBn": "মানুষ আর পশুর খাবার জোগানো সাধারণ সবুজের মধ্যেও আপনার রবের যত্ন দেখুন, এর জন্য তাঁর শুকরিয়া আদায় করুন, আর মনে রাখুন, আপনার নিজেরটা সহ প্রতিটি সতেজতারই একটা মৌসুম আছে।"
+  },
+  "88:25": {
+    "reflectionEn": "The surah ends on three Arabic words: indeed, to Us is their return. The Prophet ﷺ has just been told to remind, and that he is no controller over anyone. Now Allah keeps two things for Himself. The return is His, and in the next verse, so is the reckoning. The word for return is the one Arabs used of someone who had been away and came back. Everyone who is absent comes back in the end. For the one who turns away, that is a warning. For the one who reminds, it is relief: he speaks, and the outcome was never his to carry. Where am I heading back to, and which burdens am I carrying that were never mine?",
+    "reflectionBn": "সূরাটি শেষ হয় তিনটি আরবি শব্দে: নিশ্চয়ই আমার কাছেই তাদের ফিরে আসা। ঠিক আগে নবী ﷺ-কে বলা হয়েছে উপদেশ দিতে, আর জানিয়ে দেওয়া হয়েছে যে তিনি কারও ওপর জবরদস্তিকারী নন। এবার আল্লাহ দুটি জিনিস নিজের হাতে রাখলেন। ফিরে আসা তাঁর কাছে, আর পরের আয়াতে হিসাবও তাঁরই কাজ। ফিরে আসার জন্য যে শব্দ, আরবরা তা বলত দূরে থাকা কারও ঘরে ফেরা বোঝাতে। যে দূরে আছে, শেষে সে ফেরেই। যে মুখ ফিরিয়ে নেয়, তার জন্য এটা সতর্কবাণী। আর যে উপদেশ দেয়, তার জন্য স্বস্তি: সে কথা পৌঁছে দেয়, পরিণামের ভার কখনো তার কাঁধে ছিল না। আমি কোথায় ফিরে যাচ্ছি? আর কোন বোঝা আমি বয়ে বেড়াচ্ছি, যা কখনো আমার ছিল না?",
+    "pointsEn": [
+      "If my return to Allah is certain, what in my week looks different when I remember it as a return and not an ending?",
+      "When someone I advised did not listen, did I keep carrying their choice as if their outcome were mine to settle?",
+      "Do I ever speak about another person's end as though their return and reckoning had been handed to me?",
+      "What would I want to have finished, put right or given back before I am the one who comes back to Him?",
+      "Which reminder have I been holding back because I feared it would not work, when only the delivering was ever asked of me?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কাছে ফিরে যাওয়া যদি নিশ্চিত হয়, তবে একে সমাপ্তি না ভেবে ফিরে যাওয়া ভাবলে আমার এ সপ্তাহের কোন জিনিসটা অন্যরকম দেখায়?",
+      "যাকে উপদেশ দিয়েছিলাম সে শোনেনি। তারপরও কি আমি তার সিদ্ধান্তের ভার বয়ে বেড়িয়েছি, যেন তার পরিণাম মীমাংসার দায় আমার?",
+      "অন্য কারও শেষ পরিণতি নিয়ে আমি কি কখনো এমনভাবে কথা বলি, যেন তার ফিরে যাওয়া আর হিসাব আমার হাতে তুলে দেওয়া হয়েছে?",
+      "তাঁর কাছে ফিরে যাওয়ার আগে কোন কাজটা শেষ করতে, কোন ভুল শোধরাতে বা কার পাওনা ফেরত দিতে চাই?",
+      "কোন উপদেশটা আমি আটকে রেখেছি কাজ হবে না ভেবে, অথচ আমার কাছে চাওয়া হয়েছিল শুধু পৌঁছে দেওয়া?"
+    ],
+    "lessonEn": "Remind others plainly, leave their return and their reckoning to Allah, and live today as someone who is certainly going back to Him.",
+    "lessonBn": "অন্যকে স্পষ্ট করে উপদেশ দিন, তাদের ফিরে যাওয়া আর হিসাব আল্লাহর হাতে ছেড়ে দিন, আর আজকের দিনটা কাটান এমন মানুষের মতো, যে নিশ্চিতভাবে তাঁর কাছেই ফিরে যাচ্ছে।"
   }
 };
 

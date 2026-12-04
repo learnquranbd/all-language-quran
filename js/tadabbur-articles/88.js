@@ -922,5 +922,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "88:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words Before the Close",
+          "bn": "শেষের আগের তিনটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Inna ilayna iyabahum: indeed, to Us is their return. These three Arabic words are the second-to-last verse of the surah, and 88:26 completes them: then indeed, upon Us is their reckoning. They close a short run that began at 88:21. The Prophet ﷺ was told to remind, since he is only one who reminds, and that he is not a controller over them. Then came the exception of whoever turns away and disbelieves, and in 88:24 the greatest punishment, which Allah Himself will bring on him.",
+            "bn": "ইন্না ইলাইনা ইয়াবাহুম: নিশ্চয়ই আমার কাছেই তাদের ফিরে আসা। আরবিতে মাত্র তিনটি শব্দ, সূরার শেষের আগের আয়াত। ৮৮:২৬ এসে কথাটা পূর্ণ করে: তারপর নিশ্চয়ই তাদের হিসাব নেওয়া আমারই দায়িত্ব। ছোট যে ধারাটি ৮৮:২১ থেকে শুরু, এ দুই আয়াতে তা শেষ হয়। নবী ﷺ-কে বলা হয়েছিল উপদেশ দিতে, কারণ তিনি একজন উপদেশদাতা মাত্র, তিনি তাদের ওপর জবরদস্তিকারী নন। তারপর এল ব্যতিক্রম: যে মুখ ফিরিয়ে নেয় আর কুফরি করে। আর ৮৮:২৪ আয়াতে এল মহাশাস্তির কথা, যা আল্লাহ নিজেই তাকে দেবেন।"
+          },
+          {
+            "en": "The surah opened at 88:1 with a question about the news of the Overwhelming, and it has spent its verses on humbled faces and faces in bliss, then on the camel, the sky, the mountains and the earth. It now closes by naming where all of that leads. The return in this verse is not described; it is placed. Nothing is said here about its scenes, only to whom it belongs. What follows traces the fetched commentators on the word, on whose return is meant, on one variant reading, and on the comfort the verse carries.",
+            "bn": "সূরাটি ৮৮:১ আয়াতে শুরু হয়েছিল এক প্রশ্ন দিয়ে: আচ্ছন্নকারী দিনের খবর কি তোমার কাছে পৌঁছেছে? তারপর এসেছে অবনত চেহারা আর আনন্দে উজ্জ্বল চেহারার কথা, এরপর উট, আকাশ, পাহাড় আর জমিনের দিকে তাকানোর ডাক। এবার শেষে বলা হচ্ছে, এসব কোথায় গিয়ে থামে। এ আয়াতে ফিরে আসার কোনো দৃশ্য আঁকা হয়নি। শুধু জানানো হয়েছে, এই ফেরা কার কাছে। নিচের আলোচনায় দেখা হবে তাফসীরকারেরা শব্দটিকে কীভাবে ব্যাখ্যা করেন, কাদের ফেরার কথা বলা হচ্ছে, একটি ভিন্ন কিরাআত কী, আর আয়াতের ভেতরে কোন সান্ত্বনা লুকিয়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Aba, Ya'ubu: He Came Back",
+          "bn": "আবা, ইয়াঊবু: সে ফিরে এল"
+        },
+        "p": [
+          {
+            "en": "Iyab is a verbal noun from the root a-w-b. Al-Qurtubi glosses the verse as their return after death and then gives the word's use: it is said aba ya'ubu, meaning he returned. Al-Baghawi gives the same gloss, their return after death, and lists the forms of the verb: aba ya'ubu awban wa iyaban. Iyab is therefore the plain noun of coming back. Neither commentator dwells on it further; for both of them the word needs only to be named, and its meaning is not in dispute.",
+            "bn": "ইয়াব শব্দটি আ-ও-ব ধাতু থেকে আসা ক্রিয়াবাচক বিশেষ্য। কুরতুবী আয়াতের অর্থ করেন: মৃত্যুর পর তাদের ফিরে আসা। তারপর শব্দটির ব্যবহার দেখান: বলা হয় আবা ইয়াঊবু, অর্থাৎ সে ফিরে এল। বাগাভীও একই অর্থ দেন, মৃত্যুর পর তাদের ফিরে আসা, আর ক্রিয়াটির রূপগুলো সাজিয়ে দেন: আবা ইয়াঊবু আওবান ওয়া ইয়াবান। অর্থাৎ ইয়াব মানে সোজাসুজি ফিরে আসা। দুজনের কেউই এর বেশি কিছু বলেন না। তাঁদের কাছে শব্দটির নাম বলে দেওয়াই যথেষ্ট, এর অর্থ নিয়ে কোনো মতভেদ নেই।"
+          },
+          {
+            "en": "To show the verb at work, al-Qurtubi quotes a line by 'Abid: every one who is absent comes back, but the one whom death has made absent does not come back. The line uses the same verb, ya'ubu, and al-Qurtubi gives it as a witness to the language only. Set beside the verse, the contrast is plain without any commentary. The poet grieves that the dead do not come home. The verse uses his very word to say that the dead, and everyone else, come back to Allah.",
+            "bn": "ক্রিয়াটি কীভাবে ব্যবহৃত হয় তা দেখাতে কুরতুবী আবীদের একটি কবিতার চরণ উদ্ধৃত করেন: যে-ই দূরে যায় সে ফিরে আসে, কিন্তু মৃত্যু যাকে দূরে নিয়ে যায় সে আর ফেরে না। চরণটিতে একই ক্রিয়া, ইয়াঊবু। কুরতুবী একে এনেছেন শুধু ভাষার সাক্ষী হিসেবে। তবু আয়াতের পাশে রাখলে তফাতটা নিজেই চোখে পড়ে, কোনো ব্যাখ্যা লাগে না। কবি দুঃখ করেন, মৃতেরা আর ঘরে ফেরে না। আর আয়াত কবির সেই শব্দটি দিয়েই জানায়, মৃতেরা, এবং আর সবাই, আল্লাহর কাছে ফিরে আসবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Return Is Meant?",
+          "bn": "কাদের ফেরার কথা?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses the verse as: to Us is the return of the one who disbelieved, and his resort. His pronoun reaches back to 88:23, to the one who turns away and disbelieves, so that on his reading the verse continues the warning that began there. He runs straight on into 88:26: then upon Allah is his reckoning, and He will requite him for the disobedience to his Lord that he committed before. On this reading, their return is the return of a particular kind of person, the one who heard the reminder and turned his back.",
+            "bn": "তাবারী আয়াতের অর্থ করেন: যে কুফরি করেছে, তার ফিরে আসা আর তার প্রত্যাবর্তনস্থল আমার কাছেই। তাঁর কাছে সর্বনামটি ফিরে যায় ৮৮:২৩ আয়াতের সেই ব্যক্তির দিকে, যে মুখ ফিরিয়ে নেয় আর কুফরি করে। ফলে তাঁর পাঠে এ আয়াত সেখানে শুরু হওয়া সতর্কবাণীরই ধারাবাহিকতা। তিনি একটানা ৮৮:২৬ আয়াতে চলে যান: তারপর তার হিসাব আল্লাহর ওপর, আর রবের যে নাফরমানি সে আগে করেছে, তিনি তার প্রতিফল দেবেন। এ পাঠে ফিরে আসাটা এক বিশেষ ধরনের মানুষের, যে উপদেশ শুনেছিল আর পিঠ ফিরিয়ে নিয়েছিল।"
+          },
+          {
+            "en": "As-Sa'di reads the same pronoun far more widely: the return of all creation, and their being gathered on the Day of Resurrection. On his gloss, their means everyone, and the verse speaks of the end of every person, not only of the one who turned away. Ibn Kathir's Arabic gloss keeps to the pronoun and names no group: their place of return and their resort. Al-Qurtubi, al-Baghawi and the Muyassar each gloss it as their return after death, which names the time without narrowing the people.",
+            "bn": "সাদী একই সর্বনামকে পড়েন অনেক বিস্তৃত করে: গোটা সৃষ্টির ফিরে আসা, আর কিয়ামতের দিন তাদের একত্র করা। তাঁর ব্যাখ্যায় 'তাদের' মানে সবাই। তখন আয়াতটি শুধু মুখ ফিরিয়ে নেওয়া লোকটির কথা নয়, প্রত্যেক মানুষের শেষ পরিণতির কথা। ইবন কাসীরের আরবি ব্যাখ্যা সর্বনামেই থেমে থাকে, কোনো দলের নাম নেয় না: তাদের ফেরার জায়গা আর তাদের প্রত্যাবর্তনস্থল। কুরতুবী, বাগাভী ও মুয়াসসার প্রত্যেকে বলেন, মৃত্যুর পর তাদের ফিরে আসা। এতে সময়টা বলা হয়, কিন্তু মানুষের পরিধি সংকুচিত করা হয় না।"
+          },
+          {
+            "en": "So the sources leave two scopes side by side. At-Tabari ties the pronoun to the disbeliever the passage has just named; as-Sa'di extends it to all creation; the others gloss the word without settling the question. The verse itself moves from him in 88:24 to their here, and the commentators fetched for this verse do not pause on the shift. Both readings are kept, and neither is preferred. What they share is the verse's fixed point: whoever is meant, the return is to Allah.",
+            "bn": "উৎসগুলো তাই দুটি পরিধি পাশাপাশি রেখে দেয়। তাবারী সর্বনামটিকে বেঁধে দেন আগের আয়াতে উল্লিখিত কাফিরের সঙ্গে। সাদী একে ছড়িয়ে দেন গোটা সৃষ্টির ওপর। বাকিরা শব্দটির অর্থ বলেন, কিন্তু প্রশ্নটির মীমাংসা করেন না। আয়াতটি নিজেও ৮৮:২৪ আয়াতের 'তাকে' থেকে এখানে 'তাদের'-এ সরে আসে, আর এ আয়াতের জন্য দেখা তাফসীরগুলো এই পরিবর্তন নিয়ে থামেন না। দুটি পাঠই এখানে রাখা হলো, কোনোটিকে প্রাধান্য দেওয়া হলো না। দুটির মিল আয়াতের স্থির বিন্দুতে: যাদের কথাই হোক, ফিরে আসা আল্লাহর কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Iyyabahum, With a Doubled Ya'",
+          "bn": "ইয়্যাবাহুম: দ্বিত্ব ইয়া-সহ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both record a variant. Abu Ja'far, named Abu Ja'far al-Madani in the words of az-Zamakhshari that al-Qurtubi quotes, read iyyabahum, with the ya' doubled. The common reading, iyabahum, has a single ya'. The meaning is return on both; the question the scholars raise is whether the doubled form is sound Arabic, and how it could be built. The verdicts differ, and each belongs to the scholar who gave it, so they are set out here one by one.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই একটি ভিন্ন কিরাআত উল্লেখ করেন। আবু জাফর পড়েছেন ইয়্যাবাহুম, অর্থাৎ ইয়া দ্বিত্বসহ। কুরতুবী যামাখশারীর যে বক্তব্য উদ্ধৃত করেন, তাতে তাঁর নাম আবু জাফর আল-মাদানী। প্রচলিত পাঠ ইয়াবাহুম, তাতে ইয়া একটি। দুই পাঠেই অর্থ ফিরে আসা। আলিমদের প্রশ্ন হলো, দ্বিত্বওয়ালা রূপটি শুদ্ধ আরবি কি না, আর তা কীভাবে গঠিত হতে পারে। রায়গুলো ভিন্ন ভিন্ন, প্রতিটি রায় যিনি দিয়েছেন তাঁরই। তাই নিচে একে একে সেগুলো রাখা হলো।"
+          },
+          {
+            "en": "Al-Qurtubi first reports Abu Hatim: the doubling is not allowed, and if it were, the same would be allowed in siyam and qiyam. He then records, under it was said, that the two are dialects with one meaning. Last he quotes az-Zamakhshari's defence. The form could be a verbal noun of ayyaba, built with an added ya' and taken from iyab. Or its base could be iwwab, from awwaba, which became iywab, as diwan comes from diwwan, and was then handled as the base of sayyid is handled.",
+            "bn": "কুরতুবী প্রথমে আবু হাতিমের মত আনেন: দ্বিত্ব জায়েজ নয়। জায়েজ হলে সিয়াম আর কিয়াম শব্দেও একই রকম দ্বিত্ব জায়েজ হয়ে যেত। তারপর 'বলা হয়েছে' কথাটি দিয়ে উল্লেখ করেন, দুটিই একই অর্থের দুই আঞ্চলিক রূপ। শেষে তিনি যামাখশারীর পক্ষ-সমর্থন উদ্ধৃত করেন। রূপটি হতে পারে আইয়াবা ক্রিয়ার ক্রিয়াবাচক বিশেষ্য, যা একটি বাড়তি ইয়া দিয়ে গঠিত আর ইয়াব থেকে নেওয়া। অথবা এর মূল রূপ হতে পারে ইওয়াব (ওয়াও দ্বিত্বসহ), আওয়াবা থেকে। তা থেকে হয়েছে ইয়ওয়াব, যেমন দিওয়ান (ওয়াও দ্বিত্বসহ) থেকে দীওয়ান। তারপর সাইয়িদ শব্দের মূল রূপের বেলায় যা করা হয়, এর বেলাতেও তা-ই করা হয়েছে।"
+          },
+          {
+            "en": "Al-Baghawi is shorter and sterner. He calls the doubled reading shadhdh, irregular, and says that no one allowed it except az-Zajjaj, who held that one says ayyaba iyyaban, a verb and its verbal noun formed with an added ya'. So al-Qurtubi gives a refusal, a neutral report and a defence, while al-Baghawi gives a verdict of irregularity with one dissenting name. This article grades nothing. The reading is recorded as the two commentators record it, and on either reading the verse says the same thing.",
+            "bn": "বাগাভী সংক্ষেপে আর কড়া ভাষায় বলেন। তাঁর মতে দ্বিত্বওয়ালা পাঠটি শায, অর্থাৎ বিরল ও নিয়মবহির্ভূত। যাজ্জাজ ছাড়া আর কেউ একে জায়েজ বলেননি। যাজ্জাজের মতে বলা হয় আইয়াবা ইয়্যাবান, অর্থাৎ বাড়তি ইয়া দিয়ে গঠিত একটি ক্রিয়া আর তার ক্রিয়াবাচক বিশেষ্য। তাহলে কুরতুবী দেন একটি প্রত্যাখ্যান, একটি নিরপেক্ষ বর্ণনা আর একটি পক্ষ-সমর্থন। বাগাভী দেন নিয়মবহির্ভূত হওয়ার রায়, সঙ্গে একজন ভিন্নমতের নাম। এ লেখা কোনো রায় দেয় না। দুই তাফসীরকার যেভাবে কিরাআতটি উল্লেখ করেছেন, সেভাবেই এখানে রাখা হলো। যে পাঠেই পড়া হোক, আয়াতের কথা একই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Load Lifted From the Messenger",
+          "bn": "রাসূলের কাঁধ থেকে নামানো ভার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari draws out the point of the closing pair in one sentence. By it, he says, Allah lets His Prophet Muhammad ﷺ know that He Himself takes charge of the disbeliever's punishment, not the Prophet; that He is the one who requites and punishes; and that what belongs to the Prophet is the reminding and the delivery of the message. He adds that the people of interpretation said the like, and gives one report with its chains: Mujahid, on illa man tawalla wa kafara in 88:23, said: his reckoning is upon Allah.",
+            "bn": "শেষের এই জোড়া আয়াতের মূল কথা তাবারী এক বাক্যে বলে দেন। তাঁর ভাষায়, এর মাধ্যমে আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে জানিয়ে দিচ্ছেন যে কাফিরের শাস্তির ভার তিনি নিজেই নেবেন, নবী নন। প্রতিফল দেওয়া আর শাস্তি দেওয়া তাঁরই কাজ। আর নবীর ভাগে আছে উপদেশ দেওয়া আর রিসালাত পৌঁছে দেওয়া। তিনি যোগ করেন, তাফসীরের আলিমরাও এমনই বলেছেন। তারপর সনদসহ একটি বর্ণনা আনেন: ৮৮:২৩ আয়াতের ইল্লা মান তাওয়াল্লা ওয়া কাফার সম্পর্কে মুজাহিদ বলেছেন, তার হিসাব আল্লাহর ওপর।"
+          },
+          {
+            "en": "Ibn Kathir draws the same line at the start of the passage. On 88:21 he explains so remind as: O Muhammad, remind the people with what you have been sent to them with. Beside it he sets 13:40: your duty is only to convey, and on Us is the reckoning. A little later he adds that the Prophet ﷺ cannot create faith in their hearts. Read from 88:21 to 88:26, then, the passage gives the reminding to the Messenger and gives the return and the reckoning to Allah, in nearly the words of 13:40.",
+            "bn": "ইবন কাসীর ধারাটির শুরুতেই একই সীমারেখা টানেন। ৮৮:২১ আয়াতের 'উপদেশ দাও' কথার ব্যাখ্যায় তিনি বলেন: হে মুহাম্মাদ, যা নিয়ে তোমাকে পাঠানো হয়েছে, তা দিয়ে মানুষকে উপদেশ দাও। এর পাশে তিনি রাখেন ১৩:৪০ আয়াত: তোমার দায়িত্ব শুধু পৌঁছে দেওয়া, আর হিসাব নেওয়া আমার কাজ। একটু পরে যোগ করেন, তাদের অন্তরে ঈমান সৃষ্টি করা নবী ﷺ-এর সাধ্যে নেই। তাই ৮৮:২১ থেকে ৮৮:২৬ পর্যন্ত একসঙ্গে পড়লে দেখা যায়, উপদেশের কাজ রাসূলের, আর ফিরিয়ে নেওয়া ও হিসাব নেওয়া আল্লাহর। কথাটা প্রায় ১৩:৪০ আয়াতেরই ভাষা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the end of the surah as comfort for the Messenger ﷺ. He is told that he is only a preacher, and as such he must keep on preaching, and that he should not worry beyond that. It is for Allah to call the unbelievers to Him to render account of their deeds, and to punish them accordingly. On this reading the verse is a relief to the one who speaks as well as a warning to the one who refuses. The work given to the Messenger has an edge, and the outcome lies beyond it.",
+            "bn": "মাআরিফুল কুরআন সূরার শেষ অংশকে পড়ে রাসূল ﷺ-এর জন্য সান্ত্বনা হিসেবে। তাঁকে বলা হচ্ছে, তিনি কেবল একজন প্রচারক, তাই প্রচার চালিয়ে যাওয়াই তাঁর কাজ, এর বাইরে দুশ্চিন্তা করার দরকার নেই। কাফিরদের নিজের কাছে ডেকে তাদের কাজের হিসাব নেওয়া আর সে অনুযায়ী শাস্তি দেওয়া আল্লাহর কাজ। এ পাঠে আয়াতটি যে অস্বীকার করে তার জন্য সতর্কবাণী, আবার যে কথা বলে তার জন্য স্বস্তিও। রাসূলকে দেওয়া কাজের একটা সীমা আছে, আর পরিণাম সেই সীমার ওপারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First the Return, Then the Account",
+          "bn": "আগে ফেরা, তারপর হিসাব"
+        },
+        "p": [
+          {
+            "en": "88:26 completes the pair: thumma inna 'alayna hisabahum, then indeed, upon Us is their reckoning. The return comes first and the reckoning after it, joined by thumma, then. Ibn Kathir explains the second verse: We will reckon their deeds for them and requite them for those deeds; if they did good, they will receive good, and if they did evil, they will receive evil. The Muyassar, treating the two verses together, keeps the same order in one line: to Us is their return after death, then upon Us is their recompense for what they did.",
+            "bn": "৮৮:২৬ আয়াত জোড়াটি পূর্ণ করে: সুম্মা ইন্না আলাইনা হিসাবাহুম, তারপর নিশ্চয়ই তাদের হিসাব নেওয়া আমারই দায়িত্ব। আগে ফেরা, তারপর হিসাব, মাঝে সংযোগ 'সুম্মা' শব্দে, অর্থাৎ তারপর। ইবন কাসীর দ্বিতীয় আয়াতের ব্যাখ্যায় বলেন: আমি তাদের আমলের হিসাব নেব আর সে অনুযায়ী প্রতিফল দেব। ভালো করে থাকলে ভালো পাবে, মন্দ করে থাকলে মন্দ। মুয়াসসার দুই আয়াত একসঙ্গে ব্যাখ্যা করে এক লাইনে একই ক্রম রাখে: মৃত্যুর পর তাদের ফিরে আসা আমার কাছে, তারপর তাদের কাজের প্রতিফল দেওয়া আমার দায়িত্ব।"
+          },
+          {
+            "en": "The verse says nothing of how the return happens or what it looks like, and the commentators fetched here add no description. Only as-Sa'di's gloss names a gathering on the Day of Resurrection. On the hadith side, no narration in the fetched sources is attached to this verse. The one sound report tied to the passage, from Jabir (RA), is recited with 88:21 and 88:22 and is treated in this module's article on 88:23. Nothing in this article rests on a narration; everything here comes from the verse and its commentators.",
+            "bn": "ফেরাটা কীভাবে ঘটবে বা দেখতে কেমন হবে, আয়াত সে বিষয়ে কিছু বলে না। এখানে দেখা তাফসীরগুলোও কোনো বর্ণনা যোগ করে না। শুধু সাদীর ব্যাখ্যায় কিয়ামতের দিন একত্র করার কথা আছে। হাদীসের দিক থেকে, দেখা উৎসগুলোর কোনো বর্ণনা এ আয়াতের সঙ্গে যুক্ত নয়। এ ধারার সঙ্গে যুক্ত একমাত্র সহীহ বর্ণনাটি জাবির (রাঃ) থেকে, যার শেষে ৮৮:২১ ও ৮৮:২২ তিলাওয়াত করা হয়েছে। সেটি এ মডিউলে ৮৮:২৩ আয়াতের লেখায় আলোচিত। এ লেখার কিছুই কোনো বর্ণনার ওপর দাঁড়িয়ে নেই, সবই আয়াত আর তার তাফসীর থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pronoun That Names No One",
+          "bn": "যে সর্বনাম কারও নাম নেয় না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. On at-Tabari's reading, their in this verse means those who turned away and disbelieved after the reminder reached them, and the verse places their return with Allah. It describes what the text describes. It names no one, it licenses nothing against any living person or community, and it gives no one the right to say of a neighbour, a relative or a stranger where his return will end. The passage took that question out of the Messenger's hands, and it was never placed in ours.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাবারীর পাঠে এ আয়াতের 'তাদের' মানে তারা, যাদের কাছে উপদেশ পৌঁছানোর পর মুখ ফিরিয়ে নিয়েছে আর কুফরি করেছে। আয়াত তাদের ফিরে আসাকে আল্লাহর কাছে রাখে। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। কারও নাম নেয় না। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না। প্রতিবেশী, আত্মীয় বা অচেনা কারও ব্যাপারে তার শেষ ঠিকানা কোথায়, তা বলার অধিকারও কাউকে দেয় না। এই প্রশ্ন এ ধারা রাসূলের হাত থেকে সরিয়ে নিয়েছে, আর আমাদের হাতে তো কখনো দেওয়াই হয়নি।"
+          },
+          {
+            "en": "On as-Sa'di's wider reading, the pronoun takes in all creation, and the reader is inside it. Either way the verse leaves no room to stand outside and watch. Whoever reads it is among those who will come back, and the verdict on every person, the reader included, is left to Allah, who reckons each by what he did. The surah's earlier picture of faces content with their striving, in 88:9, stands at the other end of the same return, and it is a reason to hope as well as to fear.",
+            "bn": "সাদীর বিস্তৃত পাঠে সর্বনামটি গোটা সৃষ্টিকে ধারণ করে, আর পাঠকও তার ভেতরে। যে পাঠই ধরা হোক, বাইরে দাঁড়িয়ে দেখার জায়গা আয়াত রাখে না। যে পড়ছে, সে-ও ফিরে যাওয়াদের একজন। আর প্রত্যেকের ব্যাপারে রায়, পাঠকের নিজের ব্যাপারেও, আল্লাহর হাতে, যিনি প্রত্যেকের হিসাব নেন তার কাজ অনুযায়ী। সূরার শুরুর দিকে ৮৮:৯ আয়াতে নিজের চেষ্টায় সন্তুষ্ট চেহারার যে ছবি, তা এই একই ফেরার অন্য প্রান্তে দাঁড়িয়ে। তাই এ আয়াত ভয়ের কারণ যেমন, আশারও কারণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living Toward an Address",
+          "bn": "এক ঠিকানার দিকে জীবন"
+        },
+        "p": [
+          {
+            "en": "Two kinds of reader meet this verse. To the one who reminds, at-Tabari's sentence and the comfort in Ma'arif al-Qur'an say the same thing: speak clearly, keep speaking, and do not take the outcome on as your own. A parent, a teacher or a friend who gives good counsel and sees it refused has not failed at a task that was never theirs. Their task was the reminder. The return and the reckoning, the verses say, are with Allah, and leaving them there is obedience, not indifference.",
+            "bn": "এ আয়াতের সামনে দুই ধরনের পাঠক দাঁড়ায়। যে উপদেশ দেয়, তার জন্য তাবারীর বাক্য আর মাআরিফুল কুরআনের সান্ত্বনা একই কথা বলে: স্পষ্ট করে বলুন, বলতে থাকুন, কিন্তু পরিণামের দায় নিজের কাঁধে তুলে নেবেন না। মা-বাবা, শিক্ষক বা বন্ধু ভালো পরামর্শ দিলেন, আর তা প্রত্যাখ্যাত হলো। এতে তাঁরা এমন কাজে ব্যর্থ হননি যা কখনো তাঁদের ছিল না। তাঁদের কাজ ছিল উপদেশ দেওয়া। ফিরে যাওয়া আর হিসাব আল্লাহর কাছে, আয়াত দুটি তা-ই বলে। সেগুলো তাঁর হাতে ছেড়ে দেওয়া উদাসীনতা নয়, আনুগত্য।"
+          },
+          {
+            "en": "To the one who is reminded, the verse is a fixed point to steer by. Iyab is a coming back, and a coming back means one is expected. A life lived toward that return asks plain questions. What would I want finished before I arrive? What would I want put right, and whose rights would I want handed back to them? The verse gives no date and draws no scene. It gives only an address, and it says who will be waiting there, which is enough to plan a week by.",
+            "bn": "আর যাকে উপদেশ দেওয়া হয়, তার জন্য আয়াতটি এক স্থির দিশা। ইয়াব মানে ফিরে আসা, আর ফিরে আসা মানে কোথাও কেউ অপেক্ষায় আছেন। সেই ফেরার দিকে তাকিয়ে যে জীবন, সে সোজা কিছু প্রশ্ন করে। পৌঁছানোর আগে কোন কাজটা শেষ করে যেতে চাই? কোন ভুলটা শুধরে নিতে চাই? কার হক তাকে ফিরিয়ে দিয়ে যেতে চাই? আয়াত কোনো তারিখ দেয় না, কোনো দৃশ্যও আঁকে না। শুধু একটা ঠিকানা দেয়, আর বলে দেয় সেখানে কে আছেন। একটা সপ্তাহের পরিকল্পনার জন্য এটুকুই যথেষ্ট।"
+          },
+          {
+            "en": "The surah began with a question, has the news of the Overwhelming reached you, and it ends with two statements that need no answer: to Us is their return, then upon Us is their reckoning. Between them sit the faces, the camel, the sky, the mountains and the earth, and the Messenger's charge to remind. The last word of the surah belongs to Allah, to whom every traveller comes back.",
+            "bn": "সূরাটি শুরু হয়েছিল এক প্রশ্নে: আচ্ছন্নকারী দিনের খবর কি তোমার কাছে পৌঁছেছে? আর শেষ হয় এমন দুটি ঘোষণায়, যার কোনো উত্তর লাগে না: আমার কাছেই তাদের ফিরে আসা, তারপর তাদের হিসাব নেওয়া আমারই দায়িত্ব। মাঝখানে আছে চেহারাগুলোর ছবি, উট, আকাশ, পাহাড় আর জমিন, আর রাসূলকে দেওয়া উপদেশের দায়িত্ব। সূরার শেষ কথাটি আল্লাহর, যাঁর কাছে প্রত্যেক মুসাফির শেষে ফিরে আসে।"
+          }
+        ]
+      }
+    ]
   }
 });
