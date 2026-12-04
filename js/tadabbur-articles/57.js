@@ -1326,5 +1326,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "57:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "Sent Along the Same Tracks",
+          "bn": "একই পদচিহ্ন ধরে পাঠানো"
+        },
+        "p": [
+          {
+            "en": "The verse runs straight on from 57:26, where Allah sent Nuh and Ibrahim and placed prophethood and scripture among their descendants. Thumma qaffayna 'ala atharihim bi-rusulina: then We sent Our messengers following on their tracks. Whose tracks? He reads them first as the tracks of the offspring just mentioned, then gives a second view, which is also at-Tabari's and al-Muyassar's reading: the tracks of Nuh and Ibrahim themselves. Al-Qurtubi names some of those messengers: Musa, Ilyas, Dawud, Sulayman, Yunus and others.",
+            "bn": "আয়াতটি সরাসরি ৫৭:২৬ থেকে এগিয়ে চলে। সেখানে আল্লাহ নূহ ও ইবরাহীম (আঃ)-কে পাঠানোর কথা বলেছেন, আর তাঁদের বংশধরদের মধ্যে নবুওয়াত ও কিতাব রাখার কথা। এবার বলছেন: সুম্মা কাফফাইনা আলা আসারিহিম বিরুসুলিনা, তারপর তাদের পদচিহ্ন ধরে আমি আমার রসূলদের পাঠালাম। কার পদচিহ্ন? কুরতুবীর প্রথম ব্যাখ্যায়, এইমাত্র যে বংশধরদের কথা এল, তাদের। তারপর দ্বিতীয় একটি মত আনেন, তাবারী আর মুয়াসসারও সেভাবেই পড়েন: খোদ নূহ ও ইবরাহীম (আঃ)-এর পদচিহ্ন। কুরতুবী সেই রসূলদের কয়েকজনের নামও বলেন: মূসা, ইলিয়াস, দাউদ, সুলাইমান, ইউনুস (আঃ) ও অন্যরা।"
+          },
+          {
+            "en": "Then the line narrows to a single name: wa-qaffayna bi-'Isa ibn Maryam, and after them We sent 'Isa son of Maryam. Al-Qurtubi notes that 'Isa (AS) belongs to Ibrahim's offspring through his mother. Why is he singled out? As-Sa'di says the context is with the Christians, who claim to follow him. Ma'arif al-Qur'an says he was the last of the Israelite prophets, so the next verse can point to the Prophet ﷺ and his law. Wa-ataynahu al-Injil: and We gave him the Gospel, the book Allah revealed to him, as Ibn Kathir puts it.",
+            "bn": "এরপর ধারাটা এসে থামে একটি নামে: ওয়া কাফফাইনা বি-ঈসাবনি মারইয়াম, তাদের পরে পাঠালাম মারইয়াম-পুত্র ঈসা (আঃ)-কে। কুরতুবী মনে করিয়ে দেন, মায়ের দিক থেকে ঈসা (আঃ) ইবরাহীম (আঃ)-এরই বংশধর। আলাদা করে তাঁর নাম কেন? সা'দী বলেন, প্রসঙ্গটাই খ্রিস্টানদের নিয়ে, যারা তাঁর অনুসারী বলে দাবি করে। মাআরিফুল কুরআনের ব্যাখ্যা, তিনি ছিলেন বনী ইসরাঈলের শেষ নবী। তাই পরের আয়াতে নবী ﷺ ও তাঁর শরীয়তের দিকে ইঙ্গিত আসতে পারে। ওয়া আতাইনাহুল ইনজীল: আর তাঁকে দিলাম ইনজীল। ইবন কাসীরের ভাষায়, সেই কিতাব যা আল্লাহ তাঁর কাছে ওহি করেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Softness Placed by Allah",
+          "bn": "আল্লাহর রাখা কোমলতা"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'alna fi qulubi alladhina ittaba'uhu ra'fatan wa-rahmatan: and We placed tenderness and mercy in the hearts of those who followed him. Ibn Kathir names the followers as the disciples, the Hawariyyun; al-Qurtubi says the disciples and those who followed them; at-Tabari, those who followed 'Isa (AS) on his way and his law. The verb is ja'alna, We placed, so the softness is Allah's gift. Al-Qurtubi and al-Muyassar describe its effect alike: they held one another in affection. Ibn Kathir turns the mercy outward, toward all creatures.",
+            "bn": "ওয়া জাআলনা ফী কুলূবিল্লাযীনাত্তাবাঊহু রা'ফাতাও ওয়া রাহমাহ: আর যারা তাঁকে অনুসরণ করেছিল, তাদের অন্তরে আমি রাখলাম কোমলতা ও দয়া। ইবন কাসীর বলেন, এই অনুসারীরা হলেন হাওয়ারী, তাঁর শিষ্যরা। কুরতুবীর মতে শিষ্যরা আর তাঁদের অনুসারীরা। তাবারী বলেন, যারা ঈসা (আঃ)-এর পথ ও শরীয়ত মেনে চলেছিল। ক্রিয়াটি জাআলনা, আমি রাখলাম। অর্থাৎ কোমলতাটুকু আল্লাহর দান। এর ফল কুরতুবী আর মুয়াসসার প্রায় একই কথায় বলেন: তারা একে অপরকে ভালোবাসত। ইবন কাসীর দয়াকে বাইরের দিকে নিয়ে যান: সৃষ্টির প্রতি দয়া।"
+          },
+          {
+            "en": "The commentators separate the two words in different ways. At-Tabari calls ra'fa the most intense mercy, and al-Baghawi the utmost tenderness. Ibn Kathir glosses it as khashya, awe. Al-Qurtubi gives softness for ra'fa and pity for rahma, then two further views: ra'fa lightens a burden while rahma carries its weight, and ra'fa is the strongest mercy. Ma'arif al-Qur'an says ra'fa removes harm and rahma brings benefit, so ra'fa comes first. As-Sa'di links the phrase to 5:82, where some Christians are nearest in affection to the believers.",
+            "bn": "দুটি শব্দের পার্থক্য তাফসীরকারেরা ভিন্ন ভিন্নভাবে করেন। তাবারীর কাছে রা'ফা মানে দয়ার সবচেয়ে তীব্র রূপ। বাগাভী বলেন, হৃদয়ের চরম নরম ভাব। ইবন কাসীর রা'ফার অর্থ করেন খাশইয়া, ভয়মিশ্রিত শ্রদ্ধা। কুরতুবী বলেন, রা'ফা মানে নম্রতা আর রাহমা মানে মমতা। তারপর আরও দুটি মত আনেন। একটিতে রা'ফা বোঝা হালকা করে, আর রাহমা বোঝার ভার বয়ে নেয়। অন্যটিতে রা'ফা দয়ার সবচেয়ে কঠিন রূপ। মাআরিফুল কুরআন বলে, রা'ফা কষ্ট দূর করে, রাহমা কল্যাণ এনে দেয়। তাই রা'ফা আগে এসেছে। সা'দী এ অংশকে মেলান ৫:৮২ আয়াতের সঙ্গে, যেখানে বলা হয়েছে, খ্রিস্টানদের কিছু লোক ঈমানদারদের প্রতি ভালোবাসায় সবচেয়ে কাছের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Unstated Verb, or a List?",
+          "bn": "উহ্য ক্রিয়া, নাকি একই তালিকা?"
+        },
+        "p": [
+          {
+            "en": "Then comes wa-rahbaniyyatan ibtada'uha: and monasticism, which they innovated. Here the grammar carries the meaning. Al-Qurtubi reports that Abu 'Ali and az-Zajjaj take rahbaniyya as the object of an unstated verb, they innovated a monasticism, and he calls this the better reading. Al-Baghawi says plainly that it is not joined to what precedes. Qatada, in at-Tabari's chain, draws the same line: tenderness and mercy are from Allah, while the monasticism some people innovated from themselves. On this reading Allah gave the softness, and they produced the monasticism.",
+            "bn": "এরপর আসে ওয়া রাহবানিয়্যাতানিবতাদাঊহা: আর বৈরাগ্য, যা তারা নিজেরা উদ্ভাবন করেছিল। এখানে ব্যাকরণের উপরই অর্থ দাঁড়িয়ে। কুরতুবী জানান, আবু আলী ও যাজ্জাজের মতে রাহবানিয়্যা শব্দটি একটি উহ্য ক্রিয়ার কর্ম: তারা এক বৈরাগ্য উদ্ভাবন করল। কুরতুবী এ পাঠকেই উত্তম বলেন। বাগাভী সোজাসুজি বলেন, শব্দটি আগের অংশের সঙ্গে যুক্ত নয়। তাবারীর সনদে কাতাদাও একই রেখা টানেন: কোমলতা ও দয়া আল্লাহর পক্ষ থেকে, আর বৈরাগ্য কিছু মানুষ নিজেরা বানিয়ে নিয়েছিল। এ পাঠে কোমলতা আল্লাহর দান, বৈরাগ্য তাদের নিজেদের তৈরি।"
+          },
+          {
+            "en": "Al-Qurtubi also records the other reading, introduced with it is said: rahbaniyya is joined to tenderness and mercy, so Allah gave them all three, and they then changed it and innovated within it. Ma'arif al-Qur'an argues for this reading. Listed beside tenderness and mercy, it says, monasticism is not an evil quality in itself, and scholars such as al-Qurtubi, who held it forbidden outright, needed the unstated verb. Yet al-Qurtubi himself, on this verse, recommends withdrawal from people when times are corrupt.",
+            "bn": "কুরতুবী অন্য পাঠটিও লিখে রাখেন, 'বলা হয়' কথাটি দিয়ে: রাহবানিয়্যা শব্দটি কোমলতা ও দয়ার সঙ্গেই যুক্ত। অর্থাৎ আল্লাহ তিনটিই দিয়েছিলেন, পরে তারা তাতে পরিবর্তন আনে আর নতুন কিছু জুড়ে দেয়। মাআরিফুল কুরআন এ পাঠের পক্ষে যুক্তি দেয়। তার কথা, কোমলতা আর দয়ার পাশে যে জিনিসের নাম এসেছে, তা নিজে কোনো মন্দ গুণ হতে পারে না। কুরতুবীর মতো যাঁরা বৈরাগ্যকে সরাসরি নিষিদ্ধ মনে করতেন, তাঁদেরই উহ্য ক্রিয়া ধরে নিতে হয়েছে। তবে বলে রাখা ভালো, এই আয়াতের আলোচনায় কুরতুবী নিজেই লিখেছেন, যুগ নষ্ট হয়ে গেলে মানুষ থেকে সরে থাকা পছন্দনীয়।"
+          },
+          {
+            "en": "What was this monasticism? Al-Qurtubi relays from al-Mawardi two readings: rahbaniyya with fatha, from rahb, fear, and ruhbaniyya with damma, named after the ruhban, the monks. Qatada says it was refusing women and taking to cells. Al-Baghawi lists the hardships they imposed on themselves: abstaining from food, drink, clothing and marriage, and worshipping in the mountains. As-Sa'di defines it simply as worship they devised and bound on themselves, and al-Muyassar as excess in worship.",
+            "bn": "বৈরাগ্যটা আসলে কী ছিল? কুরতুবী মাওয়ারদী থেকে দুটি কিরাআত উদ্ধৃত করেন। রা-তে যবর দিয়ে রাহবানিয়্যা, যা এসেছে রাহব অর্থাৎ ভয় থেকে। আর রা-তে পেশ দিয়ে রুহবানিয়্যা, যা রুহবান অর্থাৎ সন্ন্যাসীদের দিকে সম্পর্কিত। কাতাদা বলেন, তা ছিল নারীসঙ্গ ত্যাগ করা আর নির্জন কুঠুরিতে আশ্রয় নেওয়া। বাগাভী তাদের নিজেদের উপর চাপানো কষ্টের তালিকা দেন: খাবার, পানীয়, পোশাক আর বিয়ে থেকে বিরত থাকা, পাহাড়ে গিয়ে ইবাদত করা। সা'দীর সংজ্ঞা সহজ: নিজেরা বানিয়ে নিজেদের উপর বাধ্যতামূলক করা ইবাদত। মুয়াসসার বলে, ইবাদতে বাড়াবাড়ি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Aim, or His Command?",
+          "bn": "তাদের লক্ষ্য, নাকি তাঁর আদেশ?"
+        },
+        "p": [
+          {
+            "en": "Ma katabnaha 'alayhim illa ibtigha'a ridwani Llah: We did not prescribe it for them, except seeking Allah's pleasure. Ibn Kathir says the clause carries two opinions. In the first, they themselves intended Allah's pleasure by it; he names Sa'id ibn Jubayr and Qatada. At-Tabari reads it so: We did not impose it on them, but they innovated it seeking Allah's pleasure. Al-Muyassar and as-Sa'di agree that they bound themselves to it of their own accord, aiming at His pleasure, and Ibn Zayd, in at-Tabari's chain, adds tatawwu'an, as a voluntary act.",
+            "bn": "মা কাতাবনাহা আলাইহিম ইল্লাবতিগাআ রিদওয়ানিল্লাহ: আমি তা তাদের উপর বিধিবদ্ধ করিনি, আল্লাহর সন্তুষ্টি অন্বেষণ ছাড়া। ইবন কাসীর বলেন, এ অংশে দুটি মত আছে। প্রথম মতে তারা নিজেরাই এর মাধ্যমে আল্লাহর সন্তুষ্টি চেয়েছিল। এ মতের পক্ষে তিনি সাঈদ ইবন জুবাইর ও কাতাদার নাম বলেন। তাবারীও এভাবে পড়েন: আমি তাদের উপর তা ফরজ করিনি, বরং তারাই আল্লাহর সন্তুষ্টির আশায় তা উদ্ভাবন করেছিল। মুয়াসসার ও সা'দী একমত যে তারা নিজেদের ইচ্ছায় তা নিজেদের উপর বাধ্যতামূলক করেছিল, লক্ষ্য ছিল আল্লাহর সন্তুষ্টি। তাবারীর সনদে ইবন যায়দ যোগ করেন তাতাওউআন শব্দটি, অর্থাৎ নফল হিসেবে।"
+          },
+          {
+            "en": "In the second opinion, as Ibn Kathir words it, Allah did not prescribe the monasticism; He prescribed for them only the seeking of His pleasure. Al-Qurtubi gives this sense from Ibn Muslim, We commanded them only with what pleases Allah, and from az-Zajjaj, who takes the phrase to mean We prescribed nothing upon them at all, and treats seeking His pleasure as standing in place of the pronoun it. Al-Qurtubi also lists a disconnected exception: We did not prescribe it, but they innovated it seeking His pleasure. Ibn Kathir does not choose between them.",
+            "bn": "দ্বিতীয় মত ইবন কাসীরের ভাষায়: আল্লাহ বৈরাগ্য বিধিবদ্ধ করেননি, তিনি তাদের উপর বিধিবদ্ধ করেছিলেন কেবল তাঁর সন্তুষ্টি অন্বেষণ। কুরতুবী এ অর্থ আনেন ইবন মুসলিম থেকে: আমি তাদের কেবল সেটারই আদেশ দিয়েছিলাম যা আল্লাহকে সন্তুষ্ট করে। যাজ্জাজ থেকেও আনেন। তাঁর মতে কথাটির মানে, আমি তাদের উপর কিছুই বিধিবদ্ধ করিনি, আর 'সন্তুষ্টি অন্বেষণ' শব্দটি বসেছে 'তা' সর্বনামের জায়গায়। কুরতুবী আরেকটি ব্যাখ্যাও রাখেন, যেখানে ব্যতিক্রমটি আগের অংশ থেকে বিচ্ছিন্ন: আমি তা বিধিবদ্ধ করিনি, তবে তারা আল্লাহর সন্তুষ্টির আশায় তা উদ্ভাবন করেছিল। ইবন কাসীর এ দুইয়ের কোনোটিকে বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Failed to Keep It",
+          "bn": "কারা তা রক্ষা করেনি"
+        },
+        "p": [
+          {
+            "en": "Fa-ma ra'awha haqqa ri'ayatiha: yet they did not observe it as it deserved. But who are they? At-Tabari records a disagreement. Some say it was the innovators themselves, who did not keep to it but changed and departed from the religion Allah sent with 'Isa (AS), and became Christians and Jews. Others say it was later unbelievers, who copied the form without the faith, saying we will do what they did.",
+            "bn": "ফামা রাআওহা হাক্কা রিআয়াতিহা: কিন্তু যেভাবে রক্ষা করা উচিত ছিল, তারা সেভাবে তা রক্ষা করেনি। কিন্তু 'তারা' কারা? তাবারী এখানে মতভেদ লিখে রাখেন। কারও মতে, যারা উদ্ভাবন করেছিল তারাই। তারা তা ধরে রাখেনি, বরং বদলে ফেলেছে, ঈসা (আঃ)-কে দিয়ে আল্লাহ যে দীন পাঠিয়েছিলেন তার বিরোধিতা করেছে, আর খ্রিস্টান ও ইহুদি হয়ে গেছে। অন্যদের মতে, এরা পরে আসা লোক। তারা ছিল কাফির, কিন্তু বলেছিল, আগের লোকেরা যা করত আমরাও তাই করব। ফলে ঈমান ছাড়াই শুধু বাইরের রূপটা নকল করেছিল।"
+          },
+          {
+            "en": "Both sides cite Ibn 'Abbas. Through Sa'id ibn Jubayr, he says later people copied the first in their shirk, knowing nothing of their faith. Through a second chain in at-Tabari, and from ad-Dahhak, the account runs differently: fighting had been prescribed for them before the Prophet ﷺ was sent; when the believers dwindled and the messengers were gone, they withdrew into caves, until a faction changed and took up innovation, while another held to the religion of 'Isa (AS) until the Prophet ﷺ came.",
+            "bn": "দুই পক্ষই ইবন আব্বাস (রাঃ)-এর বর্ণনা আনে। সাঈদ ইবন জুবাইরের সূত্রে তিনি বলেন, পরের লোকেরা শিরকে থেকেই আগের লোকদের নকল করেছিল, তাদের ঈমানের কোনো খবর রাখত না। তাবারীর আরেক সনদে, আর দাহহাক থেকে, কাহিনিটা অন্যরকম। নবী ﷺ-এর আগমনের আগে তাদের উপর যুদ্ধ বিধিবদ্ধ ছিল। ঈমানদাররা কমে গেল, রসূলরাও আর রইলেন না। তখন তারা গুহায় গিয়ে সরে থাকল। একসময় একদল বদলে গেল, বিদআত আঁকড়ে ধরল। আরেকদল ঈসা (আঃ)-এর দীনের উপর অটল রইল, নবী ﷺ আসা পর্যন্ত।"
+          },
+          {
+            "en": "At-Tabari's own preference is that those who failed were some of the factions that innovated it, whether in the founders' own time or after them. His proof is the next clause: Allah gave the believers among them their reward, which shows that some did keep it, and Arabic can say the people did not keep it while meaning only part of them. Al-Qurtubi likewise calls the clause specific, and names a motive: some used their withdrawal to seek leadership over people and to consume their wealth, as 9:34 says of many rabbis and monks.",
+            "bn": "তাবারীর নিজের পছন্দের মত হলো, যারা রক্ষা করেনি তারা বৈরাগ্য উদ্ভাবনকারী দলগুলোরই কিছু অংশ, প্রবর্তকদের সময়েই হোক বা তাদের পরে। প্রমাণ হিসেবে তিনি পরের বাক্যটি দেখান: আল্লাহ তাদের মধ্যকার ঈমানদারদের প্রতিদান দিয়েছেন। এতেই বোঝা যায়, কেউ কেউ তা ঠিকই রক্ষা করেছিল। আর আরবি ভাষায় 'লোকেরা রক্ষা করেনি' বলে তাদের একাংশকে বোঝানো চলে। কুরতুবীও বলেন, কথাটা সবার জন্য নয়, নির্দিষ্ট কিছু লোকের জন্য। তিনি একটি উদ্দেশ্যের কথাও বলেন: কেউ কেউ এই নির্জনবাসকে মানুষের উপর নেতৃত্ব আর তাদের সম্পদ খাওয়ার সিঁড়ি বানিয়েছিল, যেমন ৯:৩৪ আয়াত বহু আলেম ও সন্ন্যাসী সম্পর্কে বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Tower, a Road, a Desert",
+          "bn": "মিনার, পথ আর মরুপ্রান্তর"
+        },
+        "p": [
+          {
+            "en": "The fullest report stops with Ibn 'Abbas and is not raised to the Prophet ﷺ. An-Nasa'i records it (no. 5400) and gives no grading; Ibn Kathir quotes his wording, and at-Tabari has it by the same route. In summary: kings after 'Isa (AS) altered the Tawrah and the Injil, and believers who still recited them, including 5:44, were offered death or giving up their recitation. One group asked for a tower with a line to draw up food, another to wander the land drinking as wild animals drink, a third for houses in the wilderness with wells and vegetables.",
+            "bn": "সবচেয়ে বিস্তারিত বর্ণনাটি ইবন আব্বাস (রাঃ)-এর, আর তা তাঁর কাছে এসেই থেমে যায়। তিনি একে নবী ﷺ পর্যন্ত পৌঁছাননি। নাসাঈ তা বর্ণনা করেছেন (নং ৫৪০০), নিজে কোনো মান নির্ণয় করেননি। ইবন কাসীর তাঁর শব্দগুলোই উদ্ধৃত করেন, তাবারীও একই সূত্রে এনেছেন। সংক্ষেপে কাহিনিটা এই। ঈসা (আঃ)-এর পরের রাজারা তাওরাত ও ইনজীল বদলে ফেলেছিল। যে ঈমানদাররা তখনো আসল পাঠ পড়ত, ৫:৪৪ আয়াতসহ, তাদের সামনে রাখা হলো দুটি পথ: মৃত্যু, অথবা সেই পাঠ ছেড়ে দেওয়া। একদল চাইল একটা মিনার, খাবার টেনে তোলার একটা দড়ি। আরেকদল চাইল বনের পশুর মতো পানি খেয়ে দেশে দেশে ঘুরে বেড়াতে। তৃতীয় দল চাইল জনমানবহীন প্রান্তরে ঘর, কুয়া আর সবজির খেত।"
+          },
+          {
+            "en": "Then, the report says, others came after them saying we will worship as so-and-so worshipped, while still in their shirk and knowing nothing of their predecessors' faith. When the Prophet ﷺ was sent and few were left, a man came down from his cell, a wanderer returned from his roaming and the keeper of a monastery left it, and they believed in him; the report then reads 57:28 of them. Ibn Kathir adds his own verdict: this account has some strangeness in it, and he explains those last verses differently later on.",
+            "bn": "তারপর, বর্ণনা অনুযায়ী, তাদের পরে আরেক দল এল। তারা বলল, অমুক যেভাবে ইবাদত করেছে আমরাও সেভাবে করব। অথচ তারা তখনো শিরকে ছিল, আগের লোকদের ঈমানের কোনো খবর তাদের জানা ছিল না। নবী ﷺ যখন প্রেরিত হলেন, তখন তাদের অল্প কজনই অবশিষ্ট। কুঠুরি থেকে নেমে এল একজন, ভ্রমণ থেকে ফিরে এল এক পরিব্রাজক, মঠ ছেড়ে এল মঠের মালিক। তারা তাঁর উপর ঈমান আনল। এরপর বর্ণনাটি তাদের প্রসঙ্গে ৫৭:২৮ আয়াত পড়ে শোনায়। ইবন কাসীর নিজের মন্তব্য যোগ করেন: এই বিবরণে কিছুটা অস্বাভাবিকতা আছে। শেষ আয়াতগুলোর ব্যাখ্যা তিনি পরে অন্যভাবে করেন।"
+          },
+          {
+            "en": "A longer narration raised to the Prophet ﷺ through Ibn Mas'ud concerns the factions after 'Isa (AS) that were saved. Ibn Kathir relays it from Ibn Abi Hatim and at-Tabari, and al-Baghawi and al-Qurtubi carry versions; Ibn Kathir calls Dawud ibn al-Muhabbar, on at-Tabari's route, a fabricator, then says Abu Ya'la's route strengthens it. The texts disagree on the number of sects: 72, 73 and 71. Narrations from Anas, Abu Sa'id, Abu Umama and Ibn Mas'ud on what serves as this community's monasticism come ungraded too. None is quoted here, and these tafsirs attach no sound hadith to the verse.",
+            "bn": "ইবন মাসউদ (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো আরেকটি দীর্ঘ বর্ণনা আছে, ঈসা (আঃ)-এর পরে যে দলগুলো মুক্তি পেয়েছিল তাদের নিয়ে। ইবন কাসীর তা আনেন ইবন আবী হাতিম ও তাবারী থেকে, আর বাগাভী ও কুরতুবীও এর ভিন্ন ভিন্ন পাঠ এনেছেন। তাবারীর সনদের দাউদ ইবনুল মুহাব্বিরকে ইবন কাসীর হাদীস জালকারী বলেন, তারপর বলেন, আবু ইয়া'লার সনদ একে শক্তিশালী করে। দলের সংখ্যা নিয়েও লেখাগুলো একমত নয়: ৭২, ৭৩ আর ৭১। এই উম্মতের বৈরাগ্য কী, সে বিষয়ে আনাস, আবু সাঈদ, আবু উমামা ও ইবন মাসউদ (রাঃ) থেকেও বর্ণনা আছে, সেগুলোও মান নির্ণয় ছাড়া এসেছে। এখানে কোনোটিই উদ্ধৃত হলো না। এই তাফসীরগুলো আয়াতটির সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faulted Twice, or Only Once?",
+          "bn": "দোষ দুবার, নাকি একবার?"
+        },
+        "p": [
+          {
+            "en": "Was the monasticism blameworthy in itself? Ibn Kathir says the verse faults them from two sides: for innovating in Allah's religion what He had not commanded, and for not upholding what they had bound themselves to and claimed would bring them near to Him. As-Sa'di says the same in his own words: they fell short twice, by innovating it and by not doing what they had imposed on themselves. That, he adds, was the prevailing state among them, though some stayed upright on Allah's command.",
+            "bn": "বৈরাগ্য কি নিজেই নিন্দনীয় ছিল? ইবন কাসীর বলেন, আয়াতটি তাদের দুই দিক থেকে দোষ দেয়। প্রথমত, আল্লাহ যা আদেশ করেননি, তাঁর দীনে তা উদ্ভাবন করা। দ্বিতীয়ত, যা নিজেরা নিজেদের উপর বাধ্যতামূলক করেছিল আর আল্লাহর নৈকট্যের পথ বলে দাবি করেছিল, তা-ও ঠিকমতো পালন না করা। সা'দীও নিজের ভাষায় একই কথা বলেন: দুই জায়গায় তারা ঘাটতি করেছে, উদ্ভাবনে এবং নিজের উপর চাপানো জিনিস পালন না করায়। তিনি যোগ করেন, তাদের বেশিরভাগের অবস্থা এমনই ছিল, যদিও কেউ কেউ আল্লাহর আদেশের উপর অটল ছিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads it otherwise. Taken up under duress to protect their faith, it says, the practice was not blameworthy in origin, though whoever binds himself to something, as with a vow, must keep it. Ibtada'u is used in its literal sense of inventing, not the technical sense of heresy; the blame is for failing to keep it, assigned to all on the principle that the majority takes the ruling of the whole. It then calls forbidding oneself what Allah made lawful prohibited outright, citing 5:87. This page settles none of it.",
+            "bn": "মাআরিফুল কুরআনের পাঠ ভিন্ন। তার মতে, ঈমান বাঁচাতে বাধ্য হয়ে তারা এ পথ নিয়েছিল, তাই শুরুতে তা নিন্দনীয় ছিল না। তবে মানতের মতোই, কেউ কোনো কিছু নিজের উপর বাধ্যতামূলক করে নিলে তা পালন করতে হয়। ইবতাদাঊ শব্দটি এখানে আভিধানিক অর্থে, নতুন কিছু তৈরি করা। পরিভাষার বিদআত অর্থে নয়। দোষ তা রক্ষা না করার, আর বেশিরভাগ যা করে তার বিধান সবার উপর বর্তায়, এই নীতিতে দোষটা সবার নামে এসেছে। এরপর মাআরিফুল কুরআন ৫:৮৭ আয়াত দেখিয়ে বলে, আল্লাহ যা হালাল করেছেন তা নিজের উপর হারাম করা সরাসরি নিষিদ্ধ। এ লেখা এর কোনোটির পক্ষে রায় দেয় না।"
+          },
+          {
+            "en": "Al-Qurtubi's practical point: whoever begins a good practice should keep to it. He cites Abu Umama al-Bahili's own words, not raised to the Prophet ﷺ: You introduced the night prayer of Ramadan and it was not prescribed for you; only the fast was prescribed for you. So keep up the night prayer since you have done it, and do not abandon it, for people of the Children of Israel introduced innovations Allah had not prescribed for them, seeking His pleasure by them, then did not observe them as they deserved, and Allah faulted them for abandoning them.",
+            "bn": "কুরতুবী এখান থেকে একটি বাস্তব শিক্ষা টানেন: যে ভালো কোনো আমল শুরু করে, সে যেন তা ধরে রাখে। তিনি আবু উমামা বাহিলী (রাঃ)-এর কথা উদ্ধৃত করেন, যা তাঁর নিজের কথা, নবী ﷺ পর্যন্ত পৌঁছানো নয়: তোমরা রমজানের রাতের নামাজ চালু করেছ, অথচ তা তোমাদের উপর ফরজ করা হয়নি। তোমাদের উপর ফরজ করা হয়েছে শুধু রোজা। তাই যখন শুরুই করেছ, রাতের নামাজ ধরে রাখো, ছেড়ে দিয়ো না। কারণ বনী ইসরাঈলের কিছু লোক এমন কিছু নতুন আমল চালু করেছিল যা আল্লাহ তাদের উপর ফরজ করেননি। তারা এর মাধ্যমে আল্লাহর সন্তুষ্টি চেয়েছিল, তারপর যেভাবে রক্ষা করা উচিত ছিল সেভাবে রক্ষা করেনি। ফলে ছেড়ে দেওয়ার জন্য আল্লাহ তাদের দোষ দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reward, and Many Defiant",
+          "bn": "কারও প্রতিদান, অনেকের অবাধ্যতা"
+        },
+        "p": [
+          {
+            "en": "Fa-atayna alladhina amanu minhum ajrahum: so We gave those of them who believed their reward. At-Tabari says they believed in Allah and His messengers and were rewarded for seeking His pleasure; Ibn Zayd calls them those who kept that duty. As-Sa'di and al-Baghawi identify them with those who believed in the Prophet ﷺ along with their faith in 'Isa (AS), and al-Baghawi calls them the people of tenderness and mercy. Wa-kathirun minhum fasiqun: and many of them are defiantly disobedient, outside His obedience and denying the Prophet ﷺ, says al-Muyassar.",
+            "bn": "ফাআতাইনাল্লাযীনা আমানূ মিনহুম আজরাহুম: তাদের মধ্যে যারা ঈমান এনেছিল, তাদের আমি প্রতিদান দিলাম। তাবারী বলেন, তারা আল্লাহ ও তাঁর রসূলদের উপর ঈমান এনেছিল, আর আল্লাহর সন্তুষ্টি খোঁজার প্রতিদান পেয়েছে। ইবন যায়দের ভাষায়, যারা সেই দায়িত্ব রক্ষা করেছিল। সা'দী ও বাগাভী বলেন, এরা তারা, যারা ঈসা (আঃ)-এর প্রতি ঈমানের সঙ্গে নবী ﷺ-এর প্রতিও ঈমান এনেছিল। বাগাভী তাদের বলেন কোমলতা ও দয়ার মানুষ। ওয়া কাসীরুম মিনহুম ফাসিকূন: আর তাদের অনেকেই অবাধ্য। মুয়াসসারের ব্যাখ্যায়, আল্লাহর আনুগত্যের বাইরে, নবী ﷺ-কে অস্বীকারকারী।"
+          },
+          {
+            "en": "Two things need saying plainly. Nothing in the verse faults 'Isa (AS): the softness came from Allah, and what failed was what some followers added and then let lapse. And the verse divides those followers itself, some rewarded and many defiant, so it describes a past people as it describes them and licenses nothing against any living person or community. Al-Qurtubi reads it as consolation for the Prophet ﷺ: earlier peoples also persisted, so do not wonder at your own age. 57:28, with its double portion of mercy, is only pointed to here.",
+            "bn": "দুটি কথা সোজাসুজি বলা দরকার। আয়াতের কোথাও ঈসা (আঃ)-এর কোনো দোষ নেই। কোমলতা এসেছিল আল্লাহর পক্ষ থেকে। ব্যর্থ হয়েছে সেটাই, যা কিছু অনুসারী নিজেরা জুড়ে দিয়েছিল, তারপর ছেড়ে দিয়েছিল। আর অনুসারীদের আয়াত নিজেই ভাগ করে দিয়েছে: কেউ প্রতিদান পেয়েছে, অনেকে অবাধ্য। অতীতের এক জনগোষ্ঠীর কথা আয়াতটি যেভাবে বলেছে সেভাবেই বলে, এতে আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি নেই। কুরতুবী একে নবী ﷺ-এর জন্য সান্ত্বনা হিসেবে পড়েন: আগের জাতিগুলোও অবিশ্বাসে অটল ছিল, তাই নিজের যুগের মানুষ অটল থাকলে অবাক হবেন না। পরের আয়াত ৫৭:২৮, দ্বিগুণ রহমতের প্রতিশ্রুতিসহ, এখানে শুধু ইঙ্গিতে রইল।"
+          }
+        ]
+      }
+    ]
   }
 });

@@ -39311,6 +39311,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The near are met with rest, fragrance and a garden; live now so that the welcome you hope for fits the life you have led.",
     "lessonBn": "নৈকট্যপ্রাপ্তদের অভ্যর্থনা হয় আরাম, সুবাস আর জান্নাত দিয়ে। এখনই এমনভাবে জীবন কাটান, যাতে যে অভ্যর্থনার আশা করেন তা আপনার জীবনের সঙ্গে মানায়।"
+  },
+  "57:27": {
+    "reflectionEn": "They were given tenderness and mercy, and then they took on something nobody had asked of them: cells, celibacy and hunger, all to please Allah. Readers of the verse differ over whether the starting was itself at fault. The verse states plainly what came after: they did not keep it as it deserved. Some held on and were rewarded; many drifted. I know this pattern from smaller things. A vow made in a fervent hour, night prayer begun in Ramadan, a promise to read every day. Starting was easy. The verse leaves me two questions. Do I keep what I chose to take on? And does the softness placed in my heart still show in how I treat people?",
+    "reflectionBn": "তাদের দেওয়া হয়েছিল কোমলতা আর দয়া। তারপর তারা নিজেরাই এমন এক বোঝা কাঁধে তুলে নিল, যা কেউ তাদের উপর চাপায়নি: নির্জন কুঠুরি, বিয়ে না করা, অনাহার। সবই আল্লাহকে খুশি করার জন্য। শুরুটাই দোষের ছিল কি না, এ নিয়ে আয়াতের পাঠকদের মধ্যে মতভেদ আছে। কিন্তু পরে কী হলো, আয়াত তা সোজাসুজি বলে দেয়: যেভাবে রক্ষা করা উচিত ছিল, সেভাবে তারা তা রক্ষা করেনি। কেউ কেউ ধরে রেখেছিল, তারা প্রতিদান পেয়েছে। অনেকেই সরে গেছে। এই ছবি আমার চেনা, ছোট ছোট জিনিসে। আবেগের মুহূর্তে করা কোনো মানত, রমজানে শুরু করা রাতের নামাজ, রোজ কুরআন পড়ার প্রতিজ্ঞা। শুরু করাটা সহজ ছিল। আয়াতটি আমার সামনে দুটি প্রশ্ন রেখে যায়। নিজে যা বেছে নিয়েছি, তা কি ধরে রাখছি? আর অন্তরে যে কোমলতা রাখা হয়েছিল, মানুষের সঙ্গে আচরণে কি তা এখনো দেখা যায়?",
+    "pointsEn": [
+      "What have I taken on for Allah's sake, a vow, a habit, a voluntary fast, that I have since let slip without ever deciding to?",
+      "Is there a practice I hold more tightly than what Allah actually asked of me, and has it crowded out something He did ask?",
+      "Has my devotion made me gentler with people, or has it quietly made me harder on them?",
+      "When I start something good, do I plan for keeping it, or only for the first burst of it?",
+      "If someone copied my worship without knowing why I do it, what would they actually be copying?"
+    ],
+    "pointsBn": [
+      "আল্লাহর জন্য কোন কাজটা আমি নিজের উপর নিয়েছিলাম, কোনো মানত, কোনো অভ্যাস, কোনো নফল রোজা, যা কখন যেন হাত থেকে ফসকে গেছে, অথচ ছেড়ে দেওয়ার সিদ্ধান্ত কখনো নিইনি?",
+      "এমন কোনো আমল কি আছে যা আমি আল্লাহর আসল হুকুমের চেয়েও শক্ত করে আঁকড়ে ধরি? সেটা কি তাঁর দেওয়া কোনো হুকুমকে ঠেলে সরিয়ে দিয়েছে?",
+      "আমার ইবাদত কি আমাকে মানুষের প্রতি আরও কোমল করেছে, নাকি চুপিচুপি আরও কঠোর বানিয়ে দিয়েছে?",
+      "ভালো কিছু শুরু করার সময় আমি কি তা টিকিয়ে রাখার কথাও ভাবি, নাকি শুধু শুরুর উৎসাহটুকুর কথা?",
+      "কেউ যদি কারণ না জেনে আমার ইবাদতের নকল করে, সে আসলে কী নকল করবে?"
+    ],
+    "lessonEn": "Keep the good you have taken on as it deserves, keep your devotion within what Allah prescribed, and let it make you gentler with people.",
+    "lessonBn": "যে ভালো কাজ নিজের উপর নিয়েছেন, তা যথাযথভাবে ধরে রাখুন। ইবাদতকে আল্লাহর দেওয়া বিধানের সীমার ভেতরে রাখুন, আর তা যেন আপনাকে মানুষের প্রতি আরও কোমল করে।"
   }
 };
 
