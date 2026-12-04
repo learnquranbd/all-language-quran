@@ -12751,6 +12751,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:212": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Shine Laid Over This Life",
+          "bn": "দুনিয়ার উপর ঝলমলে প্রলেপ"
+        },
+        "p": [
+          {
+            "en": "Zuyyina lilladhina kafaru al-hayatu ad-dunya: made beautiful for those who disbelieve is the life of this world. The verse follows the warnings of 2:210 and 2:211. Ma'arif al-Qur'an reads it as naming the real cause of turning from the truth after clear signs: love of this world and its gains. One effect of that love, it says, shows at once in the next clause, in contempt for those who hold to their faith.",
+            "bn": "যুইয়িনা লিল্লাযীনা কাফারুল হায়াতুদ দুনইয়া: যারা কুফরি করেছে, তাদের চোখে দুনিয়ার জীবনকে সুশোভিত করা হয়েছে। আয়াতটি আসে ২:২১০ ও ২:২১১-এর সতর্কবাণীর ঠিক পরে। মাআরিফুল কুরআনের পাঠে, স্পষ্ট নিদর্শন আসার পরও সত্য থেকে মুখ ফেরানোর আসল কারণ এখানে চিহ্নিত হয়েছে: দুনিয়া আর তার লাভের প্রতি ভালোবাসা। সেই ভালোবাসার একটা ফল, তার ভাষায়, পরের বাক্যেই ধরা পড়ে। যারা ঈমান আঁকড়ে থাকে, তাদের প্রতি তাচ্ছিল্য।"
+          },
+          {
+            "en": "The verb is passive, and al-Qurtubi notes that the adorner is left unnamed. Who, then? Al-Baghawi reports that most scholars hold the adorner to be Allah, and explains what that means: He created beautiful things and wondrous sights, people valued them beyond their worth, were charmed, and were tempted by them. He then gives az-Zajjaj's view that Shaytan adorned it for them. Al-Qurtubi holds both together: the adorner is the Creator of the world, and Shaytan adorns it too, by his whispering and leading astray.",
+            "bn": "ক্রিয়াটি কর্মবাচ্যে, আর কুরতুবী লক্ষ করেন, কে সাজিয়েছে তার নাম এখানে নেই। তাহলে কে? বাগাভী জানান, অধিকাংশ আলিমের মতে সাজিয়েছেন আল্লাহ। এর অর্থও তিনি খুলে বলেন। আল্লাহ সুন্দর জিনিস আর বিস্ময়কর দৃশ্য সৃষ্টি করেছেন। মানুষ সেগুলোকে আসল মূল্যের চেয়ে বেশি দামে দেখেছে, মুগ্ধ হয়েছে, আর সেগুলোর ফিতনায় পড়েছে। এরপর তিনি যাজ্জাজের মত আনেন: শয়তান তাদের চোখে একে সাজিয়েছে। কুরতুবী দুটোকে একসঙ্গে রাখেন। দুনিয়ার স্রষ্টাই একে সাজিয়েছেন, আর শয়তানও তার ওয়াসওয়াসা ও পথভ্রষ্ট করার মাধ্যমে একে সাজায়।"
+          },
+          {
+            "en": "Al-Qurtubi also records other readings of the verb, which are only noted here. Why are the disbelievers named? Because, he answers, they accepted the adornment wholesale, turning to the world and away from the Hereafter on its account. The Muyassar glosses the clause plainly: this life, with its desires and pleasures, was made to seem fair to those who denied Allah's oneness.",
+            "bn": "কুরতুবী ক্রিয়াটির অন্য কিরাআতও উল্লেখ করেন, এখানে শুধু সেটুকু জানিয়ে রাখা হলো। কাফিরদের নাম আলাদা করে কেন? কুরতুবীর উত্তর: তারা এই সাজসজ্জা পুরোটাই গ্রহণ করেছিল। এর টানে দুনিয়ার দিকে ঝুঁকেছিল, আখিরাত থেকে মুখ ফিরিয়েছিল। মুয়াসসার সহজ কথায় বলে, যারা আল্লাহর একত্ব অস্বীকার করেছে, তাদের চোখে দুনিয়ার জীবন আর তার কামনা-বাসনা ও ভোগ-বিলাস সুন্দর করে দেখানো হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Adornment Set Out as a Test",
+          "bn": "পরীক্ষার জন্য সাজানো পৃথিবী"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi places the verse inside a larger plan. Allah, he writes, made what is on the earth an adornment for it, to test His creatures as to which of them is best in deeds, words that echo 18:7. The believers who keep to the way of the Shari'ah were not led astray by it; the disbelievers were mastered by it, because they believe in nothing beyond it. The shine is not the fault; the question is whether it comes to own whoever sees it.",
+            "bn": "কুরতুবী আয়াতটিকে এক বড় পরিকল্পনার ভেতরে রাখেন। তিনি লেখেন, পৃথিবীর উপর যা কিছু আছে, আল্লাহ তা তার সাজ বানিয়েছেন, যাতে সৃষ্টিকে পরীক্ষা করেন, কে আমলে সবচেয়ে ভালো। কথাটা ১৮:৭ আয়াতের প্রতিধ্বনি। যে মুমিনরা শরীআতের পথে চলে, সাজসজ্জা তাদের ফিতনায় ফেলেনি। কাফিরদের উপর তা কর্তৃত্ব করেছে, কারণ এর বাইরে তারা আর কিছুতে বিশ্বাস করে না। ঝলক নিজে দোষী নয়। প্রশ্ন হলো, যে দেখে, ঝলক তাকে দখল করে নেয় কি না।"
+          },
+          {
+            "en": "Al-Qurtubi then relays, without a chain, a Companion's prayer about rejoicing in what Allah made beautiful. It is mentioned here only, and nothing is built on it. His own words already carry the point: the world is not ugly, and the believers were not led astray by its adornment. That is the believer's half of the verse. The same glitter is received with the Giver in view, and spent where He has commanded it to be spent, not hoarded.",
+            "bn": "এরপর কুরতুবী কোনো সনদ ছাড়া এক সাহাবীর দোয়া উল্লেখ করেন, আল্লাহ যা সুন্দর করেছেন তাতে আনন্দিত হওয়া নিয়ে। এখানে শুধু তার উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না। কুরতুবীর নিজের কথাতেই মূল বিষয়টা আছে: দুনিয়া কুৎসিত নয়, আর এর সাজসজ্জা মুমিনদের পথভ্রষ্ট করেনি। আয়াতের মুমিন অংশটা এমনই। একই ঝলক, কিন্তু দাতার দিকে চোখ রেখে গ্রহণ। আর তিনি যেখানে খরচের হুকুম দিয়েছেন, সেখানে খরচ, জমিয়ে রাখা নয়।"
+          },
+          {
+            "en": "At-Tabari draws the other half. What was made fair to the disbelievers, he says, was love of this hasty life of pleasures: in it they sought to outdo others and boast, chased leadership and display, and were too proud to follow the Prophet ﷺ. Ibn Kathir adds what they did with the wealth itself. They were content with this life and at rest in it, gathered money, and held it back from where they had been commanded to spend it.",
+            "bn": "তাবারী আঁকেন অন্য অংশটা। তাঁর মতে কাফিরদের চোখে যা সুন্দর করা হয়েছিল, তা হলো ত্বরিত ভোগের এই জীবনের ভালোবাসা। এখানে তারা অন্যকে ছাড়িয়ে যেতে আর বড়াই করতে চাইত, নেতৃত্ব আর জৌলুসের পেছনে ছুটত, আর অহংকারে নবী ﷺ-এর অনুসরণ থেকে দূরে থাকত। ইবন কাসীর যোগ করেন, সম্পদ নিয়ে তারা কী করত। এই জীবনেই তারা সন্তুষ্ট আর নিশ্চিন্ত ছিল। টাকা জমাত, আর যেখানে খরচের হুকুম ছিল, সেখান থেকে তা আটকে রাখত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Laughed, and at Whom",
+          "bn": "কারা হাসল, কাদের নিয়ে"
+        },
+        "p": [
+          {
+            "en": "Wa yaskharuna mina alladhina amanu: and they mock those who believe. The commentators name different mockers. Al-Qurtubi says the chiefs of Quraysh are meant. Al-Baghawi reports, as something said, that it came down about Abu Jahl and his companions, who enjoyed the wealth Allah had spread for them and denied the return. He also gives Muqatil's view, the hypocrites around 'Abdullah ibn Ubayy, and 'Ata's, leaders of the Jews of Banu Qurayzah, an-Nadir and Qaynuqa'. The sources leave these answers side by side, and so does this article.",
+            "bn": "ওয়া ইয়াসখারূনা মিনাল্লাযীনা আমানূ: আর তারা মুমিনদের নিয়ে ঠাট্টা করে। ঠাট্টাকারী কারা, তাফসীরকারেরা ভিন্ন ভিন্ন নাম বলেন। কুরতুবীর মতে উদ্দেশ্য কুরাইশের নেতারা। বাগাভী 'বলা হয়' বলে জানান, আয়াতটি নাযিল হয়েছিল আবু জাহল ও তার সঙ্গীদের ব্যাপারে। আল্লাহ তাদের যে সম্পদ ছড়িয়ে দিয়েছিলেন, তারা তা ভোগ করত আর পুনরুত্থান অস্বীকার করত। তিনি মুকাতিলের মতও আনেন: আবদুল্লাহ ইবন উবাই ও তার আশপাশের মুনাফিকরা। আতার মত: বনু কুরাইযা, নাযীর ও কাইনুকার ইহুদি নেতারা। উৎসগুলো এসব উত্তর পাশাপাশি রেখেছে, এ লেখাও তাই রাখছে।"
+          },
+          {
+            "en": "As for the mocked, al-Baghawi reports Ibn 'Abbas (RA) naming Ibn Mas'ud, 'Ammar ibn Yasir, Suhayb, Bilal, Khabbab and others like them. At-Tabari (no. 4046) gives Ibn Jurayj, who reckons it came from 'Ikrimah, that they said: if Muhammad were a prophet as he claims, our nobles and chiefs would have followed him; by Allah, none follow him but the needy, like Ibn Mas'ud. They were mocked, says Ibn Jurayj, for seeking the Hereafter; for their poverty, adds al-Qurtubi.",
+            "bn": "যাদের নিয়ে ঠাট্টা হতো, বাগাভী জানান, ইবন আব্বাস (রাঃ) তাদের নাম বলেছেন: ইবন মাসউদ, আম্মার ইবন ইয়াসির, সুহাইব, বিলাল, খাব্বাব এবং তাঁদের মতো আরও অনেকে। তাবারী (নং ৪০৪৬) আনেন ইবন জুরাইজের বর্ণনা, যাঁর ধারণা এটা ইকরিমা থেকে এসেছে। তারা বলত: মুহাম্মাদ যদি তার দাবিমতো নবী হতো, আমাদের সম্ভ্রান্ত লোকেরা আর নেতারা তার অনুসরণ করত। আল্লাহর কসম, ইবন মাসউদের মতো অভাবী লোক ছাড়া কেউ তার পেছনে যায়নি। ইবন জুরাইজের মতে ঠাট্টা ছিল আখিরাত চাওয়ার জন্য। কুরতুবী যোগ করেন, তাঁদের দারিদ্র্যের জন্যও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Charge Against Anyone Today",
+          "bn": "আজকের কারও বিরুদ্ধে রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what certain people did in the Prophet's time ﷺ, and the commentators do not even agree on who they were. It licenses nothing against any living person or community, whether a tribe, a people of another faith, or the wealthy as a class. Nor does it make poverty a virtue in itself or wealth a crime. To turn it into a charge against some group today would repeat the mockers' contempt, only aimed the other way.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। নবী ﷺ-এর যুগে কিছু মানুষ যা করেছিল, আয়াতটি তা বর্ণনা করে, আর তারা কারা, তা নিয়ে তাফসীরকারেরাও একমত নন। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কোনো গোত্র, অন্য ধর্মের কোনো জাতি কিংবা ধনীরা গোটা শ্রেণি হিসেবে, কারও বিরুদ্ধেই না। দারিদ্র্যকে আপনা থেকে নেকি বা সম্পদকে অপরাধও আয়াতটি বানায় না। একে আজকের কোনো দলের বিরুদ্ধে অভিযোগ বানালে ঠাট্টাকারীদের সেই তাচ্ছিল্যই ফিরে আসে, শুধু উল্টো দিকে তাক করা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws the line the verse itself draws. The closing sentence, it says, warns those who take pride in economic strength, because Allah gives to whom He wills: all of it depends on His decree, not on personal excellence or influence. A man honoured for his possessions is not thereby honoured with Allah; real honour is only what holds good in His sight. To lean on wealth and look down on the less fortunate, it concludes, is a plain absence of sense.",
+            "bn": "আয়াত নিজে যে রেখা টানে, মাআরিফুল কুরআন সেটাই টানে। তার মতে শেষ বাক্যটি সতর্ক করে তাদের, যারা অর্থনৈতিক শক্তি নিয়ে গর্ব করে। কারণ আল্লাহ যাকে চান তাকে দেন। সবই তাঁর তাকদীরের উপর নির্ভর করে, কারও ব্যক্তিগত যোগ্যতা বা প্রভাবের উপর নয়। সম্পদের জন্য যে সম্মান পায়, তাতেই সে আল্লাহর কাছে সম্মানিত হয়ে যায় না। আসল সম্মান কেবল সেটাই, যা তাঁর দৃষ্টিতে টেকে। মাআরিফুল কুরআনের উপসংহার: সম্পদে ভর দিয়ে কম ভাগ্যবানদের ছোট চোখে দেখা স্পষ্ট নির্বুদ্ধিতা।"
+          },
+          {
+            "en": "Al-Qurtubi and Ma'arif al-Qur'an both relay a report from 'Ali (RA), raised to the Prophet ﷺ, on belittling a believer for being poor. Neither names a collection or gives a grading, so it is mentioned here only and nothing is built on it. The verse does not need it: its own next clause makes the point.",
+            "bn": "কুরতুবী ও মাআরিফুল কুরআন দুজনেই আলী (রাঃ)-এর একটি বর্ণনা আনেন, যা নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে। বিষয়: দারিদ্র্যের কারণে কোনো মুমিনকে হেয় করা। দুজনের কেউই কোনো হাদীস-গ্রন্থের নাম বা মান উল্লেখ করেননি। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না। আয়াতের অবশ্য এর দরকারও নেই। তার পরের বাক্যই কথাটা বলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Above Them, in Three Senses",
+          "bn": "তাদের উপরে, তিন অর্থে"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina ittaqaw fawqahum yawma al-qiyamah: and those who fear Allah are above them on the Day of Resurrection. Qatadah, in at-Tabari (no. 4047), says simply: above them in Paradise. At-Tabari explains it by the destinations, the God-fearing brought into the Garden and the disbelievers into the Fire. Al-Baghawi takes the God-fearing here to be those same poor believers, in the highest 'Illiyyin while their mockers are in the lowest of the low. Ibn Kathir widens it to the gathering, the rising, the way and the final abode.",
+            "bn": "ওয়াল্লাযীনাত তাকাও ফাওকাহুম ইয়াওমাল কিয়ামাহ: আর যারা আল্লাহকে ভয় করে, কিয়ামতের দিন তারা ওদের উপরে থাকবে। তাবারীতে (নং ৪০৪৭) কাতাদা সংক্ষেপে বলেন: ওদের উপরে, জান্নাতে। তাবারী ব্যাখ্যা করেন গন্তব্য দিয়ে। মুত্তাকীরা জান্নাতে প্রবেশ করবে, কাফিররা জাহান্নামে। বাগাভীর মতে এখানে মুত্তাকী মানে সেই গরিব মুমিনরাই। তাঁরা থাকবেন সর্বোচ্চ ইল্লিয়্যীনে, আর তাঁদের ঠাট্টাকারীরা সর্বনিম্ন স্তরে। ইবন কাসীর অর্থটা ছড়িয়ে দেন হাশর, পুনরুত্থান, চলার পথ আর শেষ ঠিকানা পর্যন্ত।"
+          },
+          {
+            "en": "Al-Qurtubi sets out three ways of reading above. It may be above in rank, since they are in Paradise and the others in the Fire. It may mean place, since Paradise is in the heavens and the Fire in the lowest depth. Or it may answer the disbelievers' own claim, for they used to say that if there is a return at all, their share in it will be larger. On this reading the verse measures them against their own boast.",
+            "bn": "উপরে কথাটার তিনটি পাঠ কুরতুবী সামনে রাখেন। হতে পারে মর্যাদায় উপরে, কারণ তারা জান্নাতে আর অন্যরা জাহান্নামে। হতে পারে স্থানে উপরে, কারণ জান্নাত আসমানে আর জাহান্নাম সবচেয়ে নিচের গভীরে। অথবা এটা কাফিরদের নিজেদের দাবির জবাব। তারা বলত, যদি ফিরে যাওয়া বলে কিছু থাকেও, তাতে আমাদের ভাগই বেশি হবে। এই পাঠে আয়াতটি তাদের মাপে তাদেরই অহংকারের মাপকাঠিতে।"
+          },
+          {
+            "en": "For that boast al-Qurtubi gives the account of Khabbab (RA) and al-'As ibn Wa'il. Khabbab went to collect a debt al-'As owed him; al-'As would not pay unless Khabbab disbelieved in Muhammad ﷺ. When Khabbab spoke of al-'As dying and being raised, al-'As said he would pay him then, once he had returned to wealth and children. The Qur'an answers that boast at length in 19:77 to 19:80. Here the answer is fawqahum, above them.",
+            "bn": "সেই অহংকারের উদাহরণ হিসেবে কুরতুবী খাব্বাব (রাঃ) আর আস ইবন ওয়াইলের ঘটনা আনেন। আসের কাছে খাব্বাবের পাওনা ছিল, তিনি তা চাইতে গেলেন। আস বলল, মুহাম্মাদ ﷺ-কে অস্বীকার না করলে সে শোধ দেবে না। খাব্বাব যখন আসের মৃত্যু আর পুনরুত্থানের কথা বললেন, আস বলল, তাহলে তখনই শোধ দেবে, যখন সে ধনসম্পদ আর সন্তানের কাছে ফিরে যাবে। কুরআন সেই অহংকারের বিস্তারিত জবাব দিয়েছে ১৯:৭৭ থেকে ১৯:৮০ আয়াতে। এখানে জবাব: ফাওকাহুম, ওদের উপরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Giver Who Does Not Count",
+          "bn": "যে দাতা গুনে দেন না"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu yarzuqu man yasha'u bi-ghayri hisab: and Allah provides for whom He wills without account. At-Tabari reads it in its setting: on the Day, Allah gives the God-fearing His blessings, honours and abundant gifts without reckoning with them over what He favoured them with. Where is the praise in the phrase? The Giver, he answers, has no fear of His treasuries running out, so He has no need to count what leaves them; nothing given leaves His dominion short.",
+            "bn": "ওয়াল্লাহু ইয়ারযুকু মান ইয়াশাউ বিগাইরি হিসাব: আর আল্লাহ যাকে চান, হিসাব ছাড়াই রিযক দেন। তাবারী একে প্রসঙ্গের ভেতরেই পড়েন। সেদিন আল্লাহ মুত্তাকীদের তাঁর নিয়ামত, সম্মান আর বিপুল দান দেবেন, যা দিয়ে তাদের ধন্য করেছেন তার কোনো হিসাব তাদের কাছে চাইবেন না। কথাটায় প্রশংসা কোথায়? তাবারীর উত্তর: দাতার ভাণ্ডার ফুরিয়ে যাওয়ার কোনো ভয় নেই, তাই ভাণ্ডার থেকে কী বেরোল তা গোনার দরকারও তাঁর নেই। তিনি যা দেন, তাতে তাঁর রাজত্বে কিছুই কমে না।"
+          },
+          {
+            "en": "Al-Baghawi gathers further readings. Ibn 'Abbas (RA): a great deal, without measure, since whatever reckoning touches is little. Ad-Dahhak: without consequence, provided for in this world and not called to account for it in the next. Another view turns the phrase to Allah's freedom: He may give much to those who do not need it and little to those who do, and no one may object or ask Him why He gave to this person and withheld from that.",
+            "bn": "বাগাভী আরও কয়েকটি ব্যাখ্যা একত্র করেন। ইবন আব্বাস (রাঃ): অনেক, মাপজোখ ছাড়া, কারণ যাতে হিসাব ঢোকে তা অল্পই হয়। যাহহাক: কোনো দায় ছাড়া। দুনিয়াতে রিযক দেন, আখিরাতে তার হিসাব নেন না। আরেক মতে কথাটা আল্লাহর স্বাধীনতার দিকে ইঙ্গিত করে। যাদের দরকার নেই তাদের তিনি অনেক দিতে পারেন, যাদের দরকার তাদের অল্প। কেউ আপত্তি তুলতে পারে না, জিজ্ঞেস করতে পারে না, একে কেন দিলেন আর ওকে কেন বঞ্চিত করলেন।"
+          },
+          {
+            "en": "Al-Qurtubi adds further senses. It may point to those weak believers themselves: Allah provides them a high station that never ends, and what is endless cannot be counted. Or it may describe how His provision flows: all His bounty is without account, while what is counted is the reward for a deed the servant sent ahead, as in 78:36. He also allows another sense, from where they did not reckon, as in 65:3. None of these cancels the others.",
+            "bn": "কুরতুবী আরও কিছু অর্থ যোগ করেন। হতে পারে এতে সেই দুর্বল মুমিনদের দিকেই ইঙ্গিত। আল্লাহ তাঁদের এমন উঁচু মর্যাদা দেন যা কখনো শেষ হয় না, আর যার শেষ নেই তা গোনা যায় না। অথবা এটা তাঁর রিযক প্রবাহের ধরন। তাঁর সব অনুগ্রহই হিসাবের বাইরে। হিসাব করে দেওয়া হয় কেবল সেই প্রতিদান, যা বান্দার আগে পাঠানো আমলের বিনিময়ে, যেমন ৭৮:৩৬ আয়াতে। আরেকটি অর্থও তিনি সম্ভব বলেন: এমন জায়গা থেকে, যার কথা তারা ভাবেনি, যেমন ৬৫:৩ আয়াতে। এর কোনোটি অন্যটিকে বাতিল করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better Than an Earthful",
+          "bn": "পৃথিবীভরা মানুষের চেয়ে উত্তম"
+        },
+        "p": [
+          {
+            "en": "No commentator attaches a sound hadith to this verse as its occasion. Al-Baghawi brings one through al-Bukhari as a witness to its meaning; it is in Sahih al-Bukhari (no. 6447), from Sahl ibn Sa'd as-Sa'idi: A man passed by the Messenger of Allah ﷺ, and he said to a man sitting with him, What is your view of this one? He said, A man of the nobles of the people; this one, by Allah, is fit, if he proposes, to be married, and if he intercedes, to have his intercession accepted.",
+            "bn": "কোনো তাফসীরকার সহীহ কোনো হাদীসকে এ আয়াতের নাযিলের প্রেক্ষাপট হিসেবে যুক্ত করেননি। তবে বাগাভী অর্থের সাক্ষী হিসেবে বুখারীর সূত্রে একটি বর্ণনা আনেন। সেটি সহীহ বুখারীতে (নং ৬৪৪৭) আছে, সাহল ইবন সা'দ আস-সাইদী (রাঃ) থেকে: এক ব্যক্তি রাসূলুল্লাহ ﷺ-এর পাশ দিয়ে গেল। তিনি পাশে বসা এক ব্যক্তিকে বললেন, এর ব্যাপারে তোমার কী মত? সে বলল, লোকটি সমাজের সম্ভ্রান্তদের একজন। আল্লাহর কসম, সে বিয়ের প্রস্তাব দিলে তার বিয়ে হওয়ার যোগ্য, সুপারিশ করলে তার সুপারিশ গৃহীত হওয়ার যোগ্য।"
+          },
+          {
+            "en": "The Messenger of Allah ﷺ was silent. Then a man passed, and the Messenger of Allah ﷺ said to him, What is your view of this one? He said, O Messenger of Allah, this is a man of the poor Muslims; this one is fit, if he proposes, not to be married, if he intercedes, not to have his intercession accepted, and if he speaks, not to be listened to. The Messenger of Allah ﷺ said: This one is better than an earthful of the like of that one.",
+            "bn": "রাসূলুল্লাহ ﷺ চুপ রইলেন। তারপর আরেক ব্যক্তি পাশ দিয়ে গেল। রাসূলুল্লাহ ﷺ তাকে বললেন, এর ব্যাপারে তোমার কী মত? সে বলল, হে আল্লাহর রাসূল, এ গরিব মুসলিমদের একজন। প্রস্তাব দিলে এর বিয়ে না হওয়ারই কথা, সুপারিশ করলে তা গৃহীত না হওয়ারই কথা, কথা বললে কেউ না শোনারই কথা। রাসূলুল্লাহ ﷺ বললেন: ওর মতো লোকে পৃথিবী ভরে গেলেও, এ একাই তাদের সবার চেয়ে উত্তম।"
+          },
+          {
+            "en": "The sitting man's scale, whether a man will be married, accepted as an intercessor and listened to, is exactly the worldly standing the mockers prized. The Prophet ﷺ let that scale speak, then overturned it in one sentence. Al-Baghawi does not present the report as the reason the verse came down, and it should be read as he places it: a witness to what the verse means.",
+            "bn": "পাশে বসা লোকটির দাঁড়িপাল্লা ছিল: কার বিয়ে হবে, কার সুপারিশ চলবে, কার কথা লোকে শুনবে। ঠাট্টাকারীরা ঠিক এই দুনিয়াবি মর্যাদাকেই বড় করে দেখত। নবী ﷺ সেই দাঁড়িপাল্লাকে আগে কথা বলতে দিলেন, তারপর একটি বাক্যেই উল্টে দিলেন। বাগাভী এ বর্ণনাকে আয়াত নাযিলের কারণ হিসেবে আনেননি। তিনি যেভাবে রেখেছেন, সেভাবেই পড়া উচিত: আয়াতের অর্থের সাক্ষী হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighed on Another Scale",
+          "bn": "অন্য এক দাঁড়িপাল্লায় ওজন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads without account as giving that is not tallied, in this world and the next, and cites 34:39, whatever you spend, He will replace it. He adds a report he places in the Sahih. It is in Sahih al-Bukhari (no. 1442), from Abu Hurayrah (RA), that the Prophet ﷺ said: \"Every day two angels come down from Heaven and one of them says, 'O Allah! Compensate every person who spends in Your Cause,' and the other (angel) says, 'O Allah! Destroy every miser.'\"",
+            "bn": "ইবন কাসীর বিগাইরি হিসাব পড়েন এমন দান হিসেবে, যা দুনিয়াতে আর আখিরাতে গুনে গুনে দেওয়া হয় না। তিনি ৩৪:৩৯ আয়াত উদ্ধৃত করেন: তোমরা যা কিছু খরচ কর, তিনি তার বদলা দেন। এরপর তিনি একটি বর্ণনা আনেন, যা তাঁর ভাষায় সহীহে আছে। সেটি সহীহ বুখারীতে (নং ১৪৪২) আছে, আবু হুরাইরা (রাঃ) থেকে, নবী ﷺ বলেছেন: \"প্রতিদিন আসমান থেকে দুজন ফেরেশতা নেমে আসেন। একজন বলেন, 'হে আল্লাহ! আপনার পথে যে খরচ করে, তাকে বদলা দিন।' অন্যজন বলেন, 'হে আল্লাহ! প্রত্যেক কৃপণকে ধ্বংস করুন।'\""
+          },
+          {
+            "en": "The narration is general, not attached to this verse. The verse itself hands the reader a scale to check, not a programme about rich and poor in public life. When I weigh a person, do I count what they hold, or whether they fear Allah? When the world shines, do I take it as His gift and give from it, or let the shine decide whom I laugh at? Those mocked for their faith were promised no wealth here, only a place above, and a Giver who does not count.",
+            "bn": "বর্ণনাটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। আয়াত নিজে পাঠকের হাতে একটা দাঁড়িপাল্লা তুলে দেয় যাচাই করার জন্য, সমাজের ধনী-গরিব নিয়ে কোনো কর্মসূচি নয়। কাউকে ওজন করতে গিয়ে আমি কি গুনি তার হাতে কী আছে, নাকি দেখি সে আল্লাহকে ভয় করে কি না? দুনিয়া যখন ঝলমল করে, আমি কি একে তাঁর দান জেনে তা থেকে দিই, নাকি কাকে নিয়ে হাসব তা ঝলকটাকেই ঠিক করতে দিই? ঈমানের জন্য যাদের নিয়ে ঠাট্টা হতো, এখানে তাঁদের সম্পদের প্রতিশ্রুতি দেওয়া হয়নি। প্রতিশ্রুতি শুধু উপরে এক জায়গার, আর এমন দাতার, যিনি গুনে দেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "2:213": {
     "sections": [
       {

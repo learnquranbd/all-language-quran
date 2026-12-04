@@ -41785,6 +41785,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Earn without guilt, but credit every gain to Allah's bounty, and remember Him in the way He taught, as one who was lost before He guided.",
     "lessonBn": "নির্দ্বিধায় উপার্জন করুন, তবে প্রতিটি লাভকে আল্লাহর অনুগ্রহ বলে জানুন। আর তাঁকে স্মরণ করুন তাঁরই শেখানো পথে, এমন মানুষের মতো যে তাঁর হিদায়াতের আগে পথহারা ছিল।"
+  },
+  "2:212": {
+    "reflectionEn": "The verse sets two scenes side by side. In the first, this life has been made to shine for people who see nothing beyond it, and from inside that shine they laugh at believers who own little and want more than this world can give. In the second, on the Day of Resurrection, those who feared Allah stand above the ones who laughed. One line closes both scenes: Allah provides for whom He wills without account. Wealth was never the measure, here or there. Which scene does my eye live in? When I size someone up, do I count what they hold, or what they are heading for? And when the world glitters at me, do I take it as a gift, or let it tell me who deserves respect?",
+    "reflectionBn": "আয়াতটি পাশাপাশি দুটি দৃশ্য রাখে। প্রথম দৃশ্যে দুনিয়ার জীবন ঝলমলে করে তোলা হয়েছে এমন লোকদের চোখে, যারা এর বাইরে কিছুই দেখে না। সেই ঝলমলে জায়গা থেকে তারা হাসে সেই মুমিনদের নিয়ে, যাদের হাতে সামান্যই আছে, অথচ যারা এ দুনিয়ার চেয়ে বড় কিছু চায়। দ্বিতীয় দৃশ্য কিয়ামতের দিন। যারা আল্লাহকে ভয় করেছিল, তারা সেদিন হাসিঠাট্টাকারীদের অনেক উপরে। তারপর এক লাইনে দুটো দৃশ্যই শেষ হয়: আল্লাহ যাকে চান, হিসাব ছাড়াই রিযক দেন। সম্পদ কখনো মাপকাঠি ছিল না, এখানেও না, সেখানেও না। আমার চোখ কোন দৃশ্যে বাস করে? কাউকে মাপতে গিয়ে আমি কি গুনি তার হাতে কী আছে, নাকি সে কোন দিকে যাচ্ছে? আর দুনিয়া যখন আমার সামনে চকচক করে, আমি কি একে দান হিসেবে নিই, নাকি কে সম্মানের যোগ্য তা ঠিক করার ভার একেই দিয়ে দিই?",
+    "pointsEn": [
+      "When I meet someone new, what do I notice first: what they own and wear, or how they hold to their faith?",
+      "Is there someone I have quietly looked down on for being poor, plain or unimportant, and how would I treat them if I believed they may stand above me on the Last Day?",
+      "Which part of this world shines brightest for me right now, and do I enjoy it as a gift or let it become the scale I weigh people on?",
+      "Have I ever stayed silent, or laughed along, while someone was mocked for choosing the harder road of faith?",
+      "Since Allah gives without counting, what am I holding back out of fear that giving will leave me short?"
+    ],
+    "pointsBn": [
+      "নতুন কারও সঙ্গে দেখা হলে আমি প্রথমে কী লক্ষ করি: তার পোশাক আর সম্পদ, নাকি দ্বীনকে সে কীভাবে আঁকড়ে আছে?",
+      "এমন কেউ কি আছে, যাকে গরিব, সাদামাটা বা গুরুত্বহীন বলে মনে মনে ছোট করে দেখেছি? যদি বিশ্বাস করতাম কিয়ামতের দিন সে আমার চেয়ে উপরে থাকতে পারে, তার সঙ্গে কেমন আচরণ করতাম?",
+      "দুনিয়ার কোন জিনিসটা এখন আমার চোখে সবচেয়ে ঝলমলে? আমি কি একে দান হিসেবে উপভোগ করি, নাকি মানুষ মাপার দাঁড়িপাল্লা বানিয়ে ফেলেছি?",
+      "ঈমানের কঠিন পথ বেছে নেওয়ার জন্য কাউকে যখন ঠাট্টা করা হয়েছে, আমি কি তখন চুপ থেকেছি, কিংবা সঙ্গে হেসেছি?",
+      "আল্লাহ যখন গুনে গুনে দেন না, তখন দিলে কমে যাবে, এই ভয়ে আমি কী আটকে রেখেছি?"
+    ],
+    "lessonEn": "Enjoy what Allah has made beautiful, but never let wealth become your measure of people; those mocked for their faith may stand far above the mockers on the Last Day.",
+    "lessonBn": "আল্লাহ যা সুন্দর করেছেন তা উপভোগ করুন, কিন্তু সম্পদকে কখনো মানুষ মাপার মাপকাঠি বানাবেন না। ঈমানের জন্য যাদের নিয়ে ঠাট্টা হয়, কিয়ামতের দিন তারা ঠাট্টাকারীদের অনেক উপরে থাকতে পারে।"
   }
 };
 
