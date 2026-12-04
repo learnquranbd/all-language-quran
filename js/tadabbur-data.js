@@ -41185,6 +41185,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Heed the Fire as a warning to yourself: no name, wealth or nearness to the righteous shields anyone, and the verse licenses no judgement against anyone living.",
     "lessonBn": "জাহান্নামের কথাকে নিজের জন্য সতর্কবাণী হিসেবে নিন। নাম, সম্পদ বা নেককারদের সঙ্গে আত্মীয়তা কাউকে বাঁচায় না, আর এ আয়াত আজ বেঁচে থাকা কারও বিচারের অনুমতি দেয় না।"
+  },
+  "113:3": {
+    "reflectionEn": "Night does not ask permission. It comes in from the east, enters every corner, and what was plain at noon is hidden. Yet the verse does not call the night evil. It asks refuge from the evil of a dark thing when it settles: whatever the dark covers, brings out, or makes easier. One evening the Prophet ﷺ looked up at the moon and told 'A'isha to seek refuge with Allah from the evil of it. A lovely sight and a reason for refuge stood side by side. The fear is not denied here; it is handed over, in words, to the Lord of the daybreak. What do I carry into my nights: a vague dread, or a sentence that names it and gives it to Him?",
+    "reflectionBn": "রাত অনুমতি চেয়ে আসে না। পুব দিক থেকে নেমে এসে সে ঢুকে পড়ে প্রতিটি কোণে। দুপুরে যা স্পষ্ট ছিল, এখন তা ঢাকা। তবু আয়াতটি রাতকে মন্দ বলে না। সে আশ্রয় চায় অন্ধকার জিনিসের অনিষ্ট থেকে, যখন তা ছেয়ে যায়: আঁধার যা ঢেকে রাখে, যা বের করে আনে, যা সহজ করে দেয়। এক সন্ধ্যায় নবী ﷺ চাঁদের দিকে তাকিয়ে আয়েশা (রাঃ)-কে বললেন, এর অনিষ্ট থেকে আল্লাহর কাছে আশ্রয় চাও। সুন্দর দৃশ্য আর আশ্রয় চাওয়ার কারণ পাশাপাশি দাঁড়িয়ে। ভয়টা এখানে অস্বীকার করা হয় না, মুখের কথায় তুলে দেওয়া হয় ভোরের রবের হাতে। আমি রাতের ভেতরে কী নিয়ে ঢুকি? এক অস্পষ্ট আতঙ্ক, নাকি এমন একটি বাক্য, যা ভয়টার নাম ধরে তাঁর কাছে সোপর্দ করে?",
+    "pointsEn": [
+      "What do I usually feel as night falls, and have I ever turned that feeling into words addressed to Allah?",
+      "Which harms in my own life grow easier in the dark: late hours, hidden screens, things done where no one sees?",
+      "Do I say the evening words of refuge as a real request, or as sounds I hurry to finish?",
+      "When something beautiful also carries a risk, can I admire it and still seek refuge from its harm?",
+      "Have old beliefs about stars, omens or seasons shaped my choices, instead of refuge with the One who made them?"
+    ],
+    "pointsBn": [
+      "রাত নামার সময় সাধারণত আমার মনে কী জাগে? সেই অনুভূতিকে কি কখনো আল্লাহর উদ্দেশে বলা কথায় রূপ দিয়েছি?",
+      "আমার নিজের জীবনে কোন ক্ষতিগুলো আঁধারে সহজ হয়ে যায়? গভীর রাত, লুকানো পর্দা, এমন কাজ যা কেউ দেখে না?",
+      "সন্ধ্যার আশ্রয়ের দোয়াগুলো কি আমি সত্যিকারের চাওয়া হিসেবে পড়ি, নাকি তাড়াহুড়া করে শেষ করার মতো কিছু শব্দ হিসেবে?",
+      "কোনো সুন্দর জিনিসের মধ্যেও যখন ঝুঁকি থাকে, আমি কি তার সৌন্দর্য দেখেও তার অনিষ্ট থেকে আশ্রয় চাইতে পারি?",
+      "তারা, কুলক্ষণ বা ঋতু নিয়ে পুরোনো ধারণা কি আমার সিদ্ধান্তে জায়গা নিয়েছে, যেখানে আশ্রয় নেওয়ার কথা ছিল এসবের স্রষ্টার কাছে?"
+    ],
+    "lessonEn": "When the dark settles, name what you fear and hand it to Allah in words, seeking refuge from its evil rather than dreading the night itself.",
+    "lessonBn": "আঁধার যখন ছেয়ে যায়, ভয়ের নাম ধরে মুখের কথায় তা আল্লাহর কাছে সোপর্দ করুন। রাতকে ভয় না করে আশ্রয় চান তার ভেতরের অনিষ্ট থেকে।"
   }
 };
 
