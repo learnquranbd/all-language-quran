@@ -171,6 +171,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Fear Comes Before Permission",
+          "bn": "অনুমতির আগে আশঙ্কা"
+        },
+        "p": [
+          {
+            "en": "Wa-in khiftum alla tuqsitu fi al-yatama: and if you fear that you will not act justly towards the orphans. The sentence is a condition, and al-Qurtubi names its answer: fa-nkihu, then marry. The verse follows straight on from 4:2, which told guardians to hand orphans their wealth. At-Tabari reads the two as one movement. Having shown the way out of injustice in an orphan's property, Allah now shows the way out of injustice towards women.",
+            "bn": "ওয়া ইন খিফতুম আল্লা তুকসিতূ ফিল ইয়াতামা: আর যদি আশঙ্কা কর যে ইয়াতীমদের প্রতি ন্যায় করতে পারবে না। বাক্যটি একটি শর্ত, আর কুরতুবী তার জবাবটি চিনিয়ে দেন: ফানকিহূ, তবে বিয়ে কর। আয়াতটি এসেছে ঠিক ৪:২-এর পরে, যেখানে অভিভাবকদের বলা হয়েছিল ইয়াতীমদের সম্পদ তাদের হাতে তুলে দিতে। তাবারী দুটি আয়াতকে একটানা কথা হিসেবে পড়েন। ইয়াতীমের সম্পদে জুলুম থেকে বাঁচার পথ দেখানোর পর আল্লাহ এবার দেখাচ্ছেন নারীদের প্রতি জুলুম থেকে বাঁচার পথ।"
+          },
+          {
+            "en": "Al-Qurtubi notes that khiftum can carry certainty or likelihood. He adds that the condition has no reverse sense, since Muslims agree that a man with no such fear may also marry two, three or four. At-Tabari observes that fa-nkihu has the form of a command, yet it cannot oblige anyone to marry, because the verse goes on to allow a single wife. Its force, he says, is a restraint: marry only as many as you can treat fairly.",
+            "bn": "কুরতুবী বলেন, খিফতুম শব্দে নিশ্চিত জানা আর প্রবল ধারণা, দুই অর্থই আসতে পারে। তিনি আরও বলেন, শর্তটির কোনো উল্টো অর্থ নেই। মুসলমানরা একমত, এমন ভয় যার নেই, সেও দুইজন, তিনজন বা চারজনকে বিয়ে করতে পারে। তাবারী খেয়াল করেন, ফানকিহূ দেখতে আদেশ, কিন্তু তা কাউকে বিয়ে করতে বাধ্য করে না, কারণ আয়াত সামনে গিয়ে একজনে থেমে যাওয়ার অনুমতি দেয়। তাঁর মতে এর আসল জোর এক ধরনের লাগাম: যতজনের প্রতি ইনসাফ রাখতে পারবে, তার বেশি বিয়ে কোরো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Readings of a Condition",
+          "bn": "এক শর্তের পাঁচ পাঠ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says the interpreters differed over how the condition joins the command, and he gives five readings; al-Baghawi reports the same spread. The first is from 'A'isha (RA): a guardian who feared he would not give the orphan girl in his care the full dower of her peers should leave her and marry other women. Ibn Kathir, al-Qurtubi, the Muyassar and Ma'arif al-Qur'an follow it. As-Sa'di adds a motive: the guardian fears failing her rights because he does not love her.",
+            "bn": "তাবারী বলেন, শর্তটি আদেশের সঙ্গে কীভাবে জুড়েছে, তা নিয়ে মুফাসসিরদের মতভেদ আছে। তিনি পাঁচটি ব্যাখ্যা সাজিয়ে দেন, বাগাভীও একই মতগুলো আনেন। প্রথমটি আয়েশা (রাঃ)-এর। কোনো অভিভাবক যদি আশঙ্কা করে যে তত্ত্বাবধানে থাকা ইয়াতীম মেয়েটিকে তার সমমর্যাদার মেয়েদের পুরো মোহর দেবে না, তবে সে যেন তাকে ছেড়ে অন্য নারীদের বিয়ে করে। ইবন কাসীর, কুরতুবী, মুয়াসসার আর মাআরিফুল কুরআন এ পথেই চলেন। সা'দী একটি কারণ যোগ করেন: মেয়েটির প্রতি ভালোবাসা নেই বলে অভিভাবকের ভয় হয়, তার হক সে ঠিকমতো আদায় করবে না।"
+          },
+          {
+            "en": "The second makes the verse a cap. 'Ikrima, in at-Tabari, describes a man of Quraysh with many wives who, when his own money ran out, turned to the wealth of the orphan in his care; so they were forbidden to go beyond four. At-Tabari has the same from Ibn 'Abbas through Tawus. The third, from Sa'id ibn Jubayr, Qatada, ad-Dahhak, as-Suddi and ar-Rabi', is an analogy. People were scrupulous about orphans yet careless with women, so they were told to fear injustice to women as they feared it to orphans.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় আয়াতটি একটি সীমারেখা। তাবারীতে ইকরিমা কুরাইশের এমন লোকের কথা বলেন, যার স্ত্রী অনেক। নিজের টাকা ফুরিয়ে গেলে সে হাত বাড়াত তার তত্ত্বাবধানে থাকা ইয়াতীমের সম্পদের দিকে। তাই চারজনের বেশি বিয়ে নিষেধ করা হলো। তাবারী তাউসের সূত্রে ইবন আব্বাস (রাঃ) থেকেও একই কথা আনেন। তৃতীয় ব্যাখ্যা তুলনার, সাঈদ ইবন জুবাইর, কাতাদা, দাহহাক, সুদ্দী ও রাবী থেকে। লোকেরা ইয়াতীমদের ব্যাপারে খুব সাবধান ছিল, কিন্তু নারীদের ব্যাপারে বেপরোয়া। তাই তাদের বলা হলো, ইয়াতীমদের প্রতি জুলুমকে যেমন ভয় কর, নারীদের প্রতি জুলুমকেও তেমনি ভয় কর।"
+          },
+          {
+            "en": "The fourth is Mujahid's: if faith makes you shrink from managing orphans and eating their wealth, shrink also from zina, and marry lawfully. The fifth, through Hisham from 'A'isha (RA) in at-Tabari, concerns a guardian who marries his ward for her wealth, then beats her and treats her badly. Al-Baghawi relays al-Hasan on a man of Madina who married an orphan he did not care for, to keep strangers away from her property, and then waited for her death so that he could inherit.",
+            "bn": "চতুর্থ ব্যাখ্যা মুজাহিদের। ঈমানের তাগিদে যদি ইয়াতীমের দায়িত্ব নিতে আর তার সম্পদ খেতে তোমাদের বুক কাঁপে, তবে যিনাকেও তেমনি ভয় কর, আর হালাল পথে বিয়ে কর। পঞ্চম ব্যাখ্যা তাবারী আনেন হিশামের সূত্রে আয়েশা (রাঃ) থেকে। এক অভিভাবক সম্পদের লোভে আশ্রিতাকে বিয়ে করে, তারপর তাকে মারে আর তার সঙ্গে খারাপ ব্যবহার করে। বাগাভী হাসানের বর্ণনায় মদীনার এক লোকের কথা আনেন। মেয়েটিকে তার পছন্দ ছিল না, তবু বাইরের কেউ যেন তার সম্পদে ভাগ না বসায়, সে জন্য তাকে বিয়ে করত। তারপর অপেক্ষা করত, কবে মেয়েটি মারা যাবে আর সে ওয়ারিস হবে।"
+          },
+          {
+            "en": "At-Tabari prefers the third reading: fear injustice with women as with orphans, marry only as many as you are safe from wronging, from one to four, and if you fear even with one, then those your right hands possess. His reason is the context. The verse before opened by forbidding the consumption of orphans' wealth, and this one carries the same scruple over to women. Ibn Kathir and al-Qurtubi lead instead with the explanation of 'A'isha (RA).",
+            "bn": "তাবারী তৃতীয় ব্যাখ্যাটিকেই বেশি সঠিক মনে করেন। ইয়াতীমদের মতো নারীদের বেলাতেও জুলুমকে ভয় কর। একজন থেকে চারজনের মধ্যে ততজনকেই বিয়ে কর, যাদের প্রতি জুলুম না হওয়ার ভরসা আছে। একজনের বেলাতেও ভয় থাকলে তবে ডান হাতের মালিকানাধীন। কারণ হিসেবে তিনি প্রসঙ্গ দেখান। আগের আয়াত শুরু হয়েছে ইয়াতীমের সম্পদ খাওয়ার নিষেধ দিয়ে, আর এ আয়াত সেই একই সাবধানতা নারীদের দিকে বাড়িয়ে দেয়। ইবন কাসীর ও কুরতুবী অবশ্য সামনে রাখেন আয়েশা (রাঃ)-এর ব্যাখ্যা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Palm Grove and a Ward",
+          "bn": "খেজুর বাগান আর এক আশ্রিতা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir quotes two reports from 'A'isha (RA) out of Sahih al-Bukhari. The shorter, Bukhari 4573, reads in full: “There was an orphan (girl) under the care of a man. He married her and she owned a date palm (garden). He married her just because of that and not because he loved her. So the Divine Verse came regarding his case: ‘If you fear that you shall not be able to deal justly with the orphan girls...’ The sub-narrator added: I think he (i.e. another sub-narrator) said, ‘That orphan girl was his partner in that datepalm (garden) and in his property.’”",
+            "bn": "ইবন কাসীর সহীহ বুখারী থেকে আয়েশা (রাঃ)-এর দুটি বর্ণনা উদ্ধৃত করেন। ছোটটি, বুখারী ৪৫৭৩, পুরোটা এই: “এক লোকের তত্ত্বাবধানে এক ইয়াতীম মেয়ে ছিল। লোকটি তাকে বিয়ে করল। মেয়েটির একটি খেজুর বাগান ছিল। শুধু সে কারণেই সে তাকে বিয়ে করেছিল, ভালোবেসে নয়। তখন তার ব্যাপারে এই আয়াত নাযিল হলো: ‘যদি আশঙ্কা কর যে ইয়াতীমদের প্রতি ন্যায় করতে পারবে না...’ একজন বর্ণনাকারী যোগ করেন: আমার ধারণা, তিনি (অর্থাৎ আরেক বর্ণনাকারী) বলেছিলেন, ‘মেয়েটি ওই খেজুর বাগানে আর লোকটির সম্পদে তার অংশীদার ছিল।’”"
+          },
+          {
+            "en": "The longer, Bukhari 4574, is her answer to her nephew 'Urwa ibn az-Zubayr. “O son of my sister,” she begins, and explains that the orphan shared her guardian's property; drawn by her wealth and beauty, he wanted to marry her without a fair dower. So guardians were forbidden to marry such girls unless they gave them the highest dower of their peers, and were told to marry other women instead. People later asked the Prophet ﷺ, she adds, and 4:127 came down.",
+            "bn": "বড়টি, বুখারী ৪৫৭৪, ভাগ্নে উরওয়া ইবন যুবাইরকে দেওয়া তাঁর জবাব। “হে আমার বোনের ছেলে”, এভাবে শুরু করে তিনি বুঝিয়ে বলেন: ইয়াতীম মেয়েটি অভিভাবকের সম্পদে অংশীদার ছিল। তার সম্পদ আর সৌন্দর্য দেখে অভিভাবক ন্যায্য মোহর না দিয়েই তাকে বিয়ে করতে চাইত। তাই এমন মেয়েদের বিয়ে করা অভিভাবকদের জন্য নিষেধ হলো, যদি না তারা সমবয়সী মেয়েদের সর্বোচ্চ মোহরটি দেয়। আর তাদের বলা হলো অন্য নারীদের বিয়ে করতে। তিনি আরও বলেন, পরে লোকেরা নবী ﷺ-কে এ বিষয়ে জিজ্ঞেস করে, তখন ৪:১২৭ নাযিল হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Good for You",
+          "bn": "তোমাদের জন্য যা উত্তম"
+        },
+        "p": [
+          {
+            "en": "Fa-nkihu ma taba lakum min an-nisa': marry what is good for you of women. At-Tabari reports from Abu Malik and Sa'id ibn Jubayr that ma taba means what is lawful for you; al-Qurtubi has the same from al-Hasan. Why ma, a word for things, rather than man, a word for persons? At-Tabari answers with Mujahid: marry in a good way, so the word points to the act and not to the women. Al-Baghawi says instead that Arabic sets ma and man in each other's place, citing 91:5 and 24:45.",
+            "bn": "ফানকিহূ মা তাবা লাকুম মিনান নিসা: নারীদের মধ্যে তোমাদের জন্য যা উত্তম, তাদের বিয়ে কর। তাবারী আবু মালিক ও সাঈদ ইবন জুবাইর থেকে বর্ণনা করেন, মা তাবা মানে যা তোমাদের জন্য হালাল। কুরতুবী হাসান থেকে একই কথা আনেন। প্রশ্ন ওঠে, মানুষের জন্য তো মান শব্দ, বস্তুর জন্য মা, এখানে মা কেন? তাবারী মুজাহিদের কথায় জবাব দেন: উত্তম পন্থায় বিয়ে কর। শব্দটি তাই ইঙ্গিত করে বিয়ের কাজটির দিকে, নারীদের দিকে নয়। বাগাভী বলেন, আরবরা মা আর মান একটির জায়গায় অন্যটি বসায়, দলিল ৯১:৫ ও ২৪:৪৫।"
+          },
+          {
+            "en": "As-Sa'di reads ma taba as whomever your choice falls on, among women of religion, wealth, beauty, lineage and other such qualities. The best to choose for, he says, is religion, and he cites the Prophet ﷺ. In al-Bukhari's wording, Bukhari 5090, from Abu Hurayra (RA): “A woman is married for four things, i.e., her wealth, her family status, her beauty and her religion. So you should marry the religious woman (otherwise) you will be [losers].”",
+            "bn": "সা'দী মা তাবা-র অর্থ করেন, যাদের উপর তোমাদের পছন্দ গিয়ে পড়ে: দ্বীনদারি, সম্পদ, সৌন্দর্য, বংশমর্যাদা আর এমন নানা গুণের নারীদের মধ্যে। তাঁর মতে বাছাইয়ের সেরা গুণ দ্বীন, আর এর পক্ষে তিনি নবী ﷺ-এর হাদীস আনেন। বুখারীর ভাষায়, বুখারী ৫০৯০, আবু হুরায়রা (রাঃ) থেকে: “চারটি কারণে নারীকে বিয়ে করা হয়: তার সম্পদ, তার বংশমর্যাদা, তার সৌন্দর্য আর তার দ্বীন। কাজেই তুমি দ্বীনদার নারীকে বিয়ে করো, নইলে তুমি ক্ষতিগ্রস্ত হবে।”"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two, Three, Four, Not Nine",
+          "bn": "দুই, তিন, চার, নয় নয়"
+        },
+        "p": [
+          {
+            "en": "Mathna wa-thulatha wa-ruba': two, three or four. Al-Baghawi says the wa here means or, a choice, as in 35:1, angels with wings, two, three and four. Ibn Kathir uses that verse for a contrast: it does not deny angels more wings, but here the setting is favour and permission, and had more than four been lawful the verse would have said so. Al-Qurtubi calls reading the wa as addition, to make nine or eighteen, ignorance of the language and a breach of consensus.",
+            "bn": "মাসনা ওয়া সুলাসা ওয়া রুবা: দুই, তিন বা চার। বাগাভী বলেন, এখানে ওয়া মানে অথবা, অর্থাৎ বেছে নেওয়ার স্বাধীনতা, যেমন ৩৫:১-এ ফেরেশতাদের কথা, যাদের দুটি, তিনটি ও চারটি করে ডানা। সেই আয়াত দিয়েই ইবন কাসীর একটি পার্থক্য দেখান। তা অস্বীকার করে না যে কোনো ফেরেশতার আরও বেশি ডানা আছে। কিন্তু এখানে প্রসঙ্গ অনুগ্রহ আর অনুমতির, চারজনের বেশি হালাল হলে আয়াত তা বলেই দিত। ওয়া-কে যোগ ধরে নয়জন বা আঠারোজন বানানোকে কুরতুবী ভাষা সম্পর্কে অজ্ঞতা আর ইজমার বিরোধিতা বলেছেন।"
+          },
+          {
+            "en": "Ibn Kathir quotes ash-Shafi'i: the Sunna of the Messenger ﷺ shows that no one but him may join more than four wives, and adds that scholars agree on this, apart from one group. Al-Baghawi and as-Sa'di call it consensus, and Ibn Kathir, al-Baghawi and al-Qurtubi treat the Prophet's ﷺ own marriages as particular to him. As-Sa'di gives a reason: four suffice nearly everyone, and even that is allowed only to one who trusts himself not to wrong them.",
+            "bn": "ইবন কাসীর শাফেয়ীর কথা উদ্ধৃত করেন: রাসূল ﷺ-এর সুন্নাহ দেখিয়ে দেয়, তিনি ছাড়া আর কারও জন্য চারজনের বেশি স্ত্রী একসঙ্গে রাখা জায়েয নয়। ইবন কাসীর যোগ করেন, একটি দল ছাড়া আলেমরা এ বিষয়ে একমত। বাগাভী ও সা'দী একে ইজমা বলেছেন। ইবন কাসীর, বাগাভী ও কুরতুবী নবী ﷺ-এর নিজের বিয়েগুলোকে কেবল তাঁরই বৈশিষ্ট্য গণ্য করেন। সা'দী একটি কারণ দেখান: প্রায় সবার জন্য চারজনই যথেষ্ট। আর তাও জায়েয কেবল তার জন্য, যে ভরসা রাখে যে স্ত্রীদের প্রতি জুলুম করবে না।"
+          },
+          {
+            "en": "Abu Dawud records, Abu Dawud 2241, from al-Harith ibn Qays al-Asadi: “I embraced Islam while I had eight wives. So I mentioned it to the Prophet (ﷺ). The Prophet (said) said: Select four of them.” Abu Dawud gives no grading and notes a variant naming the man Qays ibn al-Harith; Ibn Kathir calls the chain hasan. At-Tirmidhi, Tirmidhi 1128, records that Ghaylan ibn Salama accepted Islam with ten wives and was told to choose four, and relays al-Bukhari's verdict that this chain is not preserved.",
+            "bn": "আবু দাউদ বর্ণনা করেন, আবু দাউদ ২২৪১, হারিস ইবন কায়স আসাদী (রাঃ) থেকে: “আমি যখন ইসলাম গ্রহণ করি, তখন আমার ৮ জন স্ত্রী ছিল। আমি নবী ﷺ-কে তা জানালাম। নবী ﷺ বললেন: তাদের মধ্য থেকে চারজনকে বেছে নাও।” আবু দাউদ কোনো মান উল্লেখ করেননি। তিনি জানান, এক বর্ণনায় লোকটির নাম কায়স ইবন হারিস। ইবন কাসীর এর সনদকে হাসান বলেছেন। তিরমিযী বর্ণনা করেন, তিরমিযী ১১২৮, গাইলান ইবন সালামা দশজন স্ত্রী নিয়ে ইসলাম গ্রহণ করেন, আর তাঁকে চারজন বেছে নিতে বলা হয়। সঙ্গে তিরমিযী বুখারীর মত আনেন যে এ সনদটি সংরক্ষিত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then One, If Fairness Fails",
+          "bn": "ইনসাফে সংশয় হলে একজন"
+        },
+        "p": [
+          {
+            "en": "Fa-in khiftum alla ta'dilu fa-wahidatan: and if you fear that you will not be just, then one. Just in what? Ad-Dahhak, in at-Tabari, says in intimacy and love; al-Qurtubi widens it to inclination, companionship and the division of nights, and reads the limit as proof that such fairness is obligatory. Qatada, in at-Tabari, spells out the steps: if not four, then three, otherwise two, otherwise one. Al-Baghawi notes Abu Ja'far's reading fa-wahidatun, which al-Qurtubi glosses as one is enough.",
+            "bn": "ফাইন খিফতুম আল্লা তা'দিলূ ফাওয়াহিদাতান: আর যদি আশঙ্কা কর যে ইনসাফ করতে পারবে না, তবে একজন। কিসে ইনসাফ? তাবারীতে দাহহাক বলেন, দাম্পত্য ঘনিষ্ঠতায় আর ভালোবাসায়। কুরতুবী তালিকাটা বড় করেন: মনের টান, একসঙ্গে জীবনযাপন আর রাত ভাগ করা। তাঁর মতে এ সীমা প্রমাণ করে, এমন ইনসাফ ফরয। তাবারীতে কাতাদা ধাপগুলো খুলে বলেন: চারজনে না পারলে তিনজন, নয়তো দুইজন, নয়তো একজন। বাগাভী আবু জা'ফরের কিরাআত উল্লেখ করেন, ফাওয়াহিদাতুন, আর কুরতুবী এর অর্থ করেন: একজনই যথেষ্ট।"
+          },
+          {
+            "en": "Aw ma malakat aymanukum: or those your right hands possess. The commentators read it as the bondwomen of their era, to whom, Ibn Kathir and al-Baghawi note, the division of nights was not owed as it was to free wives. Ma'arif al-Qur'an warns that such ownership rested on conditions that do not generally exist today, and that living with a woman outside marriage on that claim is plainly haram. All of this is reported as the commentators' fiqh, not ruled on here.",
+            "bn": "আও মা মালাকাত আইমানুকুম: অথবা তোমাদের ডান হাত যাদের মালিক। মুফাসসিররা এর অর্থ করেছেন তাঁদের যুগের দাসী। ইবন কাসীর ও বাগাভী বলেন, স্বাধীন স্ত্রীদের মতো রাত ভাগ করে দেওয়ার হক তাদের ছিল না। মাআরিফুল কুরআন সতর্ক করে, এ মালিকানা বিশেষ কিছু শর্তের উপর দাঁড়িয়ে ছিল, যা আজকাল সাধারণত পাওয়া যায় না। সেই দাবি তুলে বিয়ে ছাড়া কোনো নারীর সঙ্গে বসবাস স্পষ্ট হারাম। এগুলো মুফাসসিরদের ফিকহ হিসেবেই উল্লেখ করা হলো, এখানে কোনো ফয়সালা দেওয়া হচ্ছে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws a line the verse needs: equality is owed in what a man controls, such as spending and nights, not in the leaning of the heart. Abu Dawud records, Abu Dawud 2133, from Abu Hurayra (RA) that the Prophet ﷺ said: “When a man has two wives and he is inclined to one of them, he will come on the Day of resurrection with a side hanging down.” Abu Dawud gives it no grading.",
+            "bn": "মাআরিফুল কুরআন এমন একটি সীমারেখা টানে, যা এ আয়াত বুঝতে দরকার। মানুষের হাতে যা আছে, যেমন খরচ আর রাত্রিযাপন, তাতে সমতা রাখা জরুরি, মনের টানে নয়। আবু দাউদ বর্ণনা করেন, আবু দাউদ ২১৩৩, আবু হুরায়রা (রাঃ) থেকে, নবী ﷺ বলেছেন: “কারও দুইজন স্ত্রী থাকলে সে যদি তাদের একজনের দিকে ঝুঁকে পড়ে, তবে কিয়ামতের দিন সে আসবে এমন অবস্থায় যে তার শরীরের এক পাশ ঝুলে আছে।” আবু দাউদ এর কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "Abu Dawud also records, Abu Dawud 2134, from 'A'isha (RA): “The Messenger of Allah (ﷺ) used to divide his time equally and said: O Allah, this is my division concerning what I control, so do not blame me concerning what You control and I do not.” Abu Dawud explains that he meant the heart, and gives no grading.",
+            "bn": "আবু দাউদ আরও বর্ণনা করেন, আবু দাউদ ২১৩৪, আয়েশা (রাঃ) থেকে: “আল্লাহর রাসূল ﷺ স্ত্রীদের মধ্যে সমানভাবে সময় ভাগ করতেন আর বলতেন: হে আল্লাহ, যা আমার হাতে, তাতে এই আমার ভাগ। যা আপনার হাতে, আমার হাতে নয়, তাতে আমাকে দোষ দেবেন না।” আবু দাউদ ব্যাখ্যা করেন, এর দ্বারা অন্তর বোঝানো হয়েছে। তিনি কোনো মান উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nearer to Not Leaning",
+          "bn": "ঝুঁকে পড়া থেকে নিকটতর"
+        },
+        "p": [
+          {
+            "en": "Dhalika adna alla ta'ulu: that is nearer to your not ta'ulu. Most commentators take the verb as lean or be unjust. At-Tabari gives it from Ibn 'Abbas, Mujahid, 'Ikrima, Qatada and others. 'Ikrima cited a line of Abu Talib about a scale of justice that does not lean, and at-Tabari reports that 'Uthman (RA) wrote to the people of Kufa: I am not a scale that leans. Ibn Kathir calls this the majority view and the correct one.",
+            "bn": "যালিকা আদনা আল্লা তাঊলূ: এটাই তোমাদের তাঊলূ না করার বেশি নিকটবর্তী। বেশির ভাগ মুফাসসির ক্রিয়াটির অর্থ করেছেন ঝুঁকে পড়া বা জুলুম করা। তাবারী এ অর্থ আনেন ইবন আব্বাস (রাঃ), মুজাহিদ, ইকরিমা, কাতাদা প্রমুখ থেকে। ইকরিমা আবু তালিবের একটি পঙ্‌ক্তি শোনান, যাতে আছে এমন ন্যায়ের পাল্লার কথা, যা ঝোঁকে না। তাবারী আরও আনেন, উসমান (রাঃ) কুফাবাসীকে লিখেছিলেন: আমি এমন পাল্লা নই যা ঝুঁকে পড়ে। ইবন কাসীর একে জমহুরের মত এবং সঠিক মত বলেছেন।"
+          },
+          {
+            "en": "A second reading is so that your dependants do not multiply, which Ibn Kathir gives from Zayd ibn Aslam, Sufyan ibn 'Uyayna and ash-Shafi'i. He finds it doubtful, since bondwomen multiply dependants too. Al-Qurtubi defends it. Against ath-Tha'labi's claim that no one else held it, he names Zayd ibn Aslam and Jabir ibn Zayd, cites Talha ibn Musarrif's reading alla tu'ilu, and relays Ibn 'Atiyya's answer that bondwomen were saleable property, not dependants with fixed rights.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় অর্থ: যাতে তোমাদের পোষ্যের সংখ্যা বেড়ে না যায়। ইবন কাসীর এ মত আনেন যায়দ ইবন আসলাম, সুফইয়ান ইবন উয়াইনা ও শাফেয়ী থেকে। তবে তিনি একে দুর্বল মনে করেন, কারণ দাসী থাকলেও তো পোষ্য বাড়ে। কুরতুবী এ মতের পক্ষ নেন। সা'লাবী বলেছিলেন, শাফেয়ী ছাড়া আর কেউ এ কথা বলেননি। কুরতুবী দেখান, যায়দ ইবন আসলাম ও জাবির ইবন যায়দ আগেই এ কথা বলেছেন। তালহা ইবন মুসাররিফের কিরাআত আল্লা তুঈলূ-কে তিনি সমর্থন হিসেবে আনেন। আর ইবন আতিয়্যার জবাব উল্লেখ করেন: দাসীরা ছিল বিক্রয়যোগ্য সম্পদ, নির্ধারিত হকওয়ালা পোষ্য নয়।"
+          },
+          {
+            "en": "Al-Baghawi adds Mujahid's do not go astray and al-Farra''s do not exceed what Allah has set. Ibn Kathir mentions a report on this phrase raised to the Prophet ﷺ through Ibn Hibban; Abu Hatim, relayed by his son, called it a mistake, the sound version stopping at 'A'isha (RA). Ma'arif al-Qur'an notes that adna, nearer, promises no complete safety: a man can still wrong a single wife, and only giving her full rights takes him the whole way.",
+            "bn": "বাগাভী আরও আনেন মুজাহিদের অর্থ, পথ হারিয়ো না, আর ফাররার অর্থ, আল্লাহর নির্ধারিত সীমা ছাড়িয়ো না। ইবন কাসীর এ বাক্যাংশ নিয়ে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনার উল্লেখ করেন, যা ইবন হিব্বান এনেছেন। আবু হাতিম, তাঁর ছেলের বর্ণনায়, একে ভুল বলেছেন। সঠিক রূপটি আয়েশা (রাঃ)-এর নিজের কথা হিসেবে থেমে যায়। মাআরিফুল কুরআন খেয়াল করিয়ে দেয়, আদনা মানে নিকটতর, পুরো নিরাপত্তার নিশ্চয়তা নয়। একজন স্ত্রীর উপরও জুলুম হতে পারে। তার পুরো হক আদায় করলেই কেবল পথটা শেষ পর্যন্ত পার হওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Taking On More",
+          "bn": "আরও ভার নেওয়ার আগে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes with a principle that reaches past marriage. A servant should not expose himself to a matter in which he fears he will be unjust, even when it is permitted, but keep to well-being, for well-being is the best thing a servant is given. Ma'arif al-Qur'an puts it in practical terms: a man considering more than one marriage should first weigh honestly whether he can be just, and if he probably cannot, one wife should be considered quite sufficient.",
+            "bn": "সা'দী শেষ করেন এমন এক নীতি দিয়ে, যা বিয়ের গণ্ডি ছাড়িয়ে যায়। যে কাজে বান্দার ভয় হয় যে জুলুম হয়ে যাবে, জায়েয হলেও সে কাজে নিজেকে জড়ানো তার উচিত নয়। বরং সে যেন আফিয়াত আঁকড়ে থাকে, কারণ বান্দাকে দেওয়া সবচেয়ে বড় নেয়ামত হলো আফিয়াত। মাআরিফুল কুরআন একই কথা বলে বাস্তবের ভাষায়। একাধিক বিয়ের কথা যে ভাবছে, সে যেন আগে সৎভাবে মেপে দেখে ইনসাফ করতে পারবে কি না। সম্ভবত না পারলে একজন স্ত্রীকেই যথেষ্ট মনে করা উচিত।"
+          },
+          {
+            "en": "This needs saying plainly. The guardians in these reports, who married wards for their wealth, beat them or waited for them to die, are described as the narrations describe them. The verse names a wrong so that it is avoided. It licenses nothing against any living person or community, and gives no one warrant to suspect such motives in a particular husband, guardian or family. Its question reaches anyone who holds a dependant's interests: can I carry this without wronging the one who relies on me?",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এসব বর্ণনায় যে অভিভাবকদের কথা এসেছে, যারা সম্পদের লোভে আশ্রিতাকে বিয়ে করত, মারধর করত বা তার মৃত্যুর অপেক্ষায় থাকত, তাদের ছবি ততটুকুই, যতটুকু বর্ণনাগুলো আঁকে। আয়াত একটি অন্যায়ের নাম নেয়, যাতে মানুষ তা থেকে বাঁচে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। নির্দিষ্ট কোনো স্বামী, অভিভাবক বা পরিবারের উপর এমন উদ্দেশ্য আরোপ করার অধিকারও কাউকে দেয় না। এর প্রশ্নটা পৌঁছায় তাদের সবার কাছে, যাদের হাতে অন্যের স্বার্থ: যে আমার উপর ভরসা করে, তার উপর জুলুম না করে কি এ ভার বইতে পারব?"
+          }
+        ]
+      }
+    ]
+  },
   "4:5-6": {
     "sections": [
       {

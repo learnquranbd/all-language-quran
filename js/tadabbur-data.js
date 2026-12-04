@@ -42403,6 +42403,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do what you have already been counselled to do, and look for its reward from Allah's own presence rather than from anyone's notice.",
     "lessonBn": "যে উপদেশ আগেই পেয়েছেন তা পালন করুন, আর তার প্রতিদান মানুষের নজরে নয়, আল্লাহর নিজের কাছ থেকে আশা করুন।"
+  },
+  "4:3": {
+    "reflectionEn": "The verse opens with fear, not with desire: if you fear that you will not be just to the orphans. Before it permits anything, it makes a man look at those in his care who have no father to speak for them, and ask whether he will be fair. Then it widens the door, two, three or four, and narrows it again at once: if you fear that you will not be just, then one. Every turn in the verse rests on the same question. Permission is real, but it is weighed against the conscience of the one who takes it. Whatever I am allowed, the question underneath stays the same: can I carry this without wronging someone who depends on me?",
+    "reflectionBn": "আয়াতের শুরু আকাঙ্ক্ষা দিয়ে নয়, ভয় দিয়ে: যদি আশঙ্কা কর যে ইয়াতীমদের প্রতি সুবিচার করতে পারবে না। কোনো কিছুর অনুমতি দেওয়ার আগে আয়াতটি মানুষকে তার নিজের দায়িত্বে থাকা সেই মানুষগুলোর দিকে তাকাতে বলে, যাদের হয়ে কথা বলার মতো বাবা বেঁচে নেই। জিজ্ঞেস করতে বলে, আমি কি তাদের প্রতি ইনসাফ করব? এরপর দরজাটা খুলে যায়: দুই, তিন বা চার। আর সঙ্গে সঙ্গেই আবার সরু হয়ে আসে: যদি আশঙ্কা কর ইনসাফ করতে পারবে না, তবে একজন। আয়াতের প্রতিটি বাঁক একই প্রশ্নের উপর দাঁড়িয়ে। অনুমতি সত্যিই আছে, কিন্তু তা মাপা হয় যে নেবে তার বিবেক দিয়ে। আমার জন্য যা-ই জায়েয হোক, ভেতরের প্রশ্নটা বদলায় না: যে আমার উপর নির্ভর করে, তার উপর জুলুম না করে আমি কি এ ভার বইতে পারব?",
+    "pointsEn": [
+      "Is there a permission I use without first asking whether I can be fair in it?",
+      "Who in my care has no one else to speak for their rights, and how do I handle what is theirs?",
+      "When I fear I will fall short, do I choose the lighter load, or talk myself into the heavier one?",
+      "In my home, do I keep fairness in what I control, or do I let the leaning of my heart spill into what I do?",
+      "What would being nearer to not doing wrong look like in one decision I face this month?"
+    ],
+    "pointsBn": [
+      "এমন কোনো অনুমতি কি আছে, যা আমি কাজে লাগাই অথচ আগে ভেবে দেখি না যে তাতে ইনসাফ রাখতে পারব কি না?",
+      "আমার দায়িত্বে কে আছে, যার হক নিয়ে কথা বলার আর কেউ নেই? তার জিনিস আমি কীভাবে সামলাই?",
+      "যখন ভয় হয় যে কমতি থেকে যাবে, তখন কি হালকা বোঝাটা বেছে নিই, নাকি নিজেকে বুঝিয়ে ভারী বোঝাটাই কাঁধে তুলি?",
+      "নিজের ঘরে যা আমার হাতে, তাতে কি সমতা রাখি? নাকি মনের টান আমার আচরণেও গড়িয়ে পড়তে দিই?",
+      "এ মাসে আমার সামনে থাকা একটি সিদ্ধান্তে জুলুম থেকে আরেকটু দূরে থাকা দেখতে কেমন হবে?"
+    ],
+    "lessonEn": "Take on only what you can carry with justice, and where you fear you will wrong someone who depends on you, choose the lighter load.",
+    "lessonBn": "যতটুকু ইনসাফের সঙ্গে বইতে পারবেন, ততটুকুই কাঁধে নিন। আর যেখানে ভয় হয় যে আপনার উপর নির্ভরশীল কারও প্রতি জুলুম হয়ে যাবে, সেখানে হালকা বোঝাটাই বেছে নিন।"
   }
 };
 
