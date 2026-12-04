@@ -39011,6 +39011,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for the water and the gifts that reach you without stopping, and seek His springs through fear of standing before Him, not by picturing what He has kept unseen.",
     "lessonBn": "যে পানি আর যে দান আপনার কাছে বিরামহীন পৌঁছায়, তার জন্য আল্লাহর শুকরিয়া আদায় করুন। আর তাঁর ঝরনার পথ খুঁজুন তাঁর সামনে দাঁড়ানোর ভয় দিয়ে, তিনি যা অদৃশ্য রেখেছেন তার ছবি কল্পনা করে নয়।"
+  },
+  "56:71": {
+    "reflectionEn": "Four words, and a question: have you seen the fire that you kindle? The verse names the fire by what people do with it. You strike it, you draw it out, you set it alight. That much is yours, and the verse does not take it away. Then it waits for the next question: where was the fire before you struck it? It was in wood you did not grow, in a tree you could not have made. The act is small and it is yours; the source is not. Fire is a need no household lives without, lit as far as it is needed and put out when the work is done. Each time a flame catches, the question comes back: who placed it there for me to find?",
+    "reflectionBn": "চার শব্দের একটি প্রশ্ন: যে আগুন তোমরা জ্বালাও, তা কি ভেবে দেখেছ? আয়াতটি আগুনকে চেনায় মানুষের কাজ দিয়ে। আপনি ঘষা দেন, আগুন বের করে আনেন, জ্বালিয়ে তোলেন। এটুকু আপনারই কাজ, আয়াত তা কেড়ে নেয় না। তারপর সে অপেক্ষা করে পরের প্রশ্নের জন্য: ঘষা দেওয়ার আগে আগুনটা ছিল কোথায়? ছিল এমন কাঠে, যা আপনি জন্মাননি। ছিল এমন গাছে, যা বানানোর সাধ্য আপনার ছিল না। কাজটা ছোট, আর সেটা আপনার। উৎসটা আপনার নয়। আগুন ছাড়া কোনো সংসার চলে না। যতটুকু দরকার ততটুকু জ্বলে, কাজ ফুরোলে নিভিয়ে রাখা হয়। যতবার শিখা জ্বলে ওঠে, প্রশ্নটা ফিরে আসে: আমার খুঁজে পাওয়ার জন্য কে ওটা ওখানে রেখে দিয়েছিলেন?",
+    "pointsEn": [
+      "When did I last light a flame for cooking, warmth or light and stop to ask where that fire was before I struck it?",
+      "Which things in my life do I credit wholly to my own effort, when my part was only the last small step?",
+      "Do I use what I am given to the measure of my need, and put it away when the need is met?",
+      "If I paused before each fire I kindle to answer the verse's question, how would my thanks change?",
+      "What ordinary act of my day could I turn into a reminder of the One who provides its source?"
+    ],
+    "pointsBn": [
+      "রান্না, উষ্ণতা বা আলোর জন্য শেষ কবে আগুন জ্বালিয়েছি? তখন কি একবার ভেবেছি, ঘষা দেওয়ার আগে আগুনটা কোথায় ছিল?",
+      "জীবনের কোন কোন জিনিসকে আমি পুরোটাই নিজের চেষ্টার ফল বলে ধরি, অথচ আমার ভাগে ছিল কেবল শেষ ছোট্ট ধাপটুকু?",
+      "যা পাই তা কি প্রয়োজন মাফিক ব্যবহার করি, আর প্রয়োজন মিটলে সরিয়ে রাখি?",
+      "প্রতিবার আগুন জ্বালানোর আগে যদি থেমে আয়াতের প্রশ্নটার জবাব দিই, আমার শোকর কতটা বদলে যাবে?",
+      "দিনের কোন সাধারণ কাজটিকে আমি সেই সত্তার স্মারক বানাতে পারি, যিনি তার উৎস জুগিয়ে দেন?"
+    ],
+    "lessonEn": "You strike the spark, but Allah made the wood that holds the fire; let every flame you light remind you whose gift it is, and thank Him for it.",
+    "lessonBn": "ঘষা দেন আপনি, কিন্তু যে কাঠে আগুন লুকিয়ে থাকে তা বানিয়েছেন আল্লাহ। প্রতিটি শিখা আপনাকে মনে করিয়ে দিক এটা কার দান, আর তার জন্য তাঁর শোকর আদায় করুন।"
   }
 };
 

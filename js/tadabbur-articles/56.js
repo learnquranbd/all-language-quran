@@ -2659,6 +2659,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:71": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Fourth Question Opens",
+          "bn": "চতুর্থ প্রশ্নের সূচনা"
+        },
+        "p": [
+          {
+            "en": "Afa-ra'aytumu n-nara llati turun: have you seen the fire that you kindle? In Arabic the verse is four words long, and it opens the last of four questions in this stretch of al-Waqi'ah. The same opening has already asked about the drop that is emitted in 56:58, what is sown in 56:63 and the water that is drunk in 56:68. Each time one verse names a familiar thing and the next asks who truly brings it about. Here the familiar thing is fire.",
+            "bn": "আফারাআইতুমুন নারাল্লাতী তূরূন: যে আগুন তোমরা জ্বালাও, তা কি ভেবে দেখেছ? আরবিতে আয়াতটি মাত্র চার শব্দের। সূরা ওয়াকিয়ার এই অংশে পরপর চারটি প্রশ্ন এসেছে, এটি তার শেষটির সূচনা। একই শুরু দিয়ে আগে জিজ্ঞেস করা হয়েছে ৫৬:৫৮ আয়াতে নিক্ষিপ্ত বীর্যের কথা, ৫৬:৬৩ আয়াতে বোনা ফসলের কথা, আর ৫৬:৬৮ আয়াতে পান করা পানির কথা। প্রতিবার এক আয়াত চেনা একটা জিনিসের নাম নেয়, পরের আয়াত জানতে চায় আসলে কে তা ঘটায়। এখানে সেই চেনা জিনিসটি আগুন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, writing on the group from 56:63 to 56:72, reads the last three questions as a series of needs. Food comes first. Water follows, and next to food, it says, water is the most important thing on which human life depends. Then comes fire, which plays a most important part in the life of man. In each case, Ma'arif says, the Qur'an poses a question whose answer is obvious: Allah. Our verse, with 56:72, is the third question of that series.",
+            "bn": "মাআরিফুল কুরআন ৫৬:৬৩ থেকে ৫৬:৭২ পর্যন্ত আয়াতগুলো একসঙ্গে আলোচনা করেছে। শেষ তিনটি প্রশ্নকে সে দেখে মানুষের প্রয়োজনের একটি ধারা হিসেবে। প্রথমে খাদ্য। তারপর পানি, যার সম্পর্কে সে বলে, খাদ্যের পরে মানুষের জীবন সবচেয়ে বেশি নির্ভর করে পানির ওপর। তারপর আগুন, মানুষের জীবনে যার ভূমিকা অত্যন্ত গুরুত্বপূর্ণ। মাআরিফের ভাষায়, প্রতিবার কুরআন এমন প্রশ্ন রাখে যার জবাব সুস্পষ্ট: আল্লাহ। আমাদের আয়াতটি ৫৬:৭২ আয়াতের সঙ্গে মিলে সেই ধারার তৃতীয় প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tell Me About the Fire",
+          "bn": "আগুন নিয়ে একটি জিজ্ঞাসা"
+        },
+        "p": [
+          {
+            "en": "The opening word does more than ask about sight. Al-Qurtubi glosses it as akhbiruni, tell me: inform Me about the fire that you bring into view. The abridged English Ibn Kathir renders it as do you not see, and the usual translation has have you seen. All three treat the question as an invitation to report what the listener already knows. Nobody is asked whether fire exists. They are asked to look at something they handle every day and to say what they find when they look carefully.",
+            "bn": "প্রথম শব্দটি শুধু চোখে দেখার কথা জিজ্ঞেস করে না। কুরতুবী এর ব্যাখ্যা দেন আখবিরূনী দিয়ে, অর্থাৎ আমাকে বলো: যে আগুন তোমরা প্রকাশ করে আনো, তার খবর আমাকে দাও। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ লেখে, তোমরা কি দেখো না? প্রচলিত অনুবাদ বলে, তোমরা কি দেখেছ? তিনটিতেই প্রশ্নটা এক আমন্ত্রণ: শ্রোতা যা আগে থেকেই জানে, সেটা মুখে বলুক। আগুন আছে কি না, সে প্রশ্ন কেউ করছে না। বলা হচ্ছে, রোজ যা হাতে নাড়াচাড়া করো, তার দিকে মন দিয়ে তাকাও, তারপর বলো কী দেখলে।"
+          },
+          {
+            "en": "At-Tabari names the addressees in his paraphrase: have you seen, O people, the fire that you draw out of your fire-sticks? His ayyuha n-nas, O people, keeps the question open to everyone who strikes a flame rather than to any single group. The plural verb turun, you kindle, points the same way. The question is put to a whole crowd of fire-makers, and every reader who has ever cooked a meal or warmed a cold room stands somewhere among them.",
+            "bn": "তাবারী তাঁর ব্যাখ্যায় সম্বোধিতদের নাম বলে দেন: হে মানুষ, যে আগুন তোমরা তোমাদের যান্দ থেকে বের করে আনো, তা কি ভেবে দেখেছ? যান্দ হলো আগুন জ্বালানোর কাঠি। তাঁর আইয়ুহান নাস, হে মানুষ, কথাটি প্রশ্নটাকে কোনো একটি দলের মধ্যে আটকে রাখে না। যে-ই শিখা জ্বালায়, প্রশ্ন তারই কাছে। বহুবচনের ক্রিয়া তূরূন, তোমরা জ্বালাও, একই দিকে ইঙ্গিত করে। প্রশ্নটা রাখা হয়েছে আগুন জ্বালানো মানুষের গোটা জমায়েতের সামনে। যে পাঠক কোনোদিন রান্না করেছেন বা ঠান্ডা ঘর গরম করেছেন, তিনিও সেই জমায়েতের একজন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Verbs for Turun",
+          "bn": "তূরূনের চার রকম ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The verb turun is the verse's only real puzzle, and the commentators settle it with very little argument. At-Tabari explains it as the fire that you draw out, tastakhrijun, of your zand, the fire-sticks. Al-Baghawi joins two verbs: taqdahun wa tastakhrijun min zandikum, you strike it and draw it out from your fire-sticks. Ibn Kathir in his Arabic tafsir has nearly the same: taqdahun min az-zinad, you strike it from the fire-sticks, and tastakhrijunaha min asliha, you bring it out from its source.",
+            "bn": "আয়াতে আসল জটিলতা বলতে ক্রিয়াপদ তূরূন, আর তাফসীরকারেরা প্রায় বিনা বিতর্কে এর মীমাংসা করেছেন। তাবারীর ব্যাখ্যা: যে আগুন তোমরা যান্দ থেকে বের করে আনো, তাসতাখরিজূন। বাগাভী দুটি ক্রিয়া পাশাপাশি রাখেন: তাকদাহূনা ওয়া তাসতাখরিজূনা মিন যান্দিকুম, তোমরা যান্দে ঘষা দিয়ে আগুন বের করে আনো। আরবি তাফসীরে ইবন কাসীরের কথাও প্রায় একই। তাকদাহূনা মিনায যিনাদ, অর্থাৎ কাঠি ঘষে আগুন তোলো। আর তাসতাখরিজূনাহা মিন আসলিহা, অর্থাৎ তার উৎস থেকে তাকে বের করে আনো।"
+          },
+          {
+            "en": "Al-Qurtubi chooses a third verb, izhar, making something appear: the fire that you bring into view by striking, from moist wood, min ash-shajar ar-ratb. Al-Muyassar, which explains 56:71 and 56:72 in a single sentence, uses the plainest word of all, tuqidun, you kindle. So the glosses gather around striking, drawing out, bringing into view and kindling. They describe one act from different sides, and none of the commentators fetched for this verse sets one gloss against another.",
+            "bn": "কুরতুবী বেছে নেন তৃতীয় একটি ক্রিয়া, ইযহার, অর্থাৎ প্রকাশ করা। তাঁর ব্যাখ্যায় এটি সেই আগুন, যা তোমরা ঘষা দিয়ে প্রকাশ করে আনো ভেজা কাঠ থেকে, মিনাশ শাজারির রাতব। মুয়াসসার ৫৬:৭১ ও ৫৬:৭২ আয়াত এক বাক্যে ব্যাখ্যা করেছে, আর সেখানে সবচেয়ে সরল শব্দটাই এসেছে: তূকিদূন, তোমরা জ্বালাও। ব্যাখ্যাগুলো তাহলে ঘুরছে চারটি কাজ ঘিরে: ঘষা দেওয়া, বের করে আনা, প্রকাশ করা আর জ্বালানো। একই কাজকে তারা দেখছে ভিন্ন ভিন্ন দিক থেকে। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীরই এক ব্যাখ্যাকে অন্যটির বিপরীতে দাঁড় করায়নি।"
+          },
+          {
+            "en": "What the glosses share matters more than how they differ. None of them says that people make fire. They strike, they extract, they reveal, they set alight. Each verb assumes that the fire was already somewhere, waiting in the wood, and that the human part is to bring it out. Read through its commentators, the verse credits the listeners with a real act while leaving the question of origin open, and 56:72 is where that question is put.",
+            "bn": "ব্যাখ্যাগুলোর অমিলের চেয়ে মিলটাই বেশি গুরুত্বপূর্ণ। কোনো ব্যাখ্যাই বলে না যে মানুষ আগুন বানায়। মানুষ ঘষা দেয়, বের করে আনে, প্রকাশ করে, জ্বালিয়ে তোলে। প্রতিটি ক্রিয়ার ভেতরে এ কথা ধরে নেওয়া আছে যে আগুন আগে থেকেই কোথাও ছিল, কাঠের ভেতরে অপেক্ষা করছিল। মানুষের কাজ কেবল তাকে বাইরে আনা। তাফসীরকারদের চোখে পড়লে আয়াতটি শ্রোতার কাজকে সত্যিকারের কাজ বলেই মানে, তবে আগুনের উৎসের প্রশ্নটা খোলা রেখে দেয়। সেই প্রশ্ন তোলা হয়েছে ৫৬:৭২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drawn Out From Its Source",
+          "bn": "উৎস থেকে টেনে আনা আগুন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's phrase min asliha, from its source, points beyond the fire-stick to where the fire comes from. The abridged English of his commentary puts this in a clause: the fire you start with the use of trees. It then describes what the Arabs used. They had two trees, al-markh and al-'afar, and when they rubbed a green branch of one against a green branch of the other, sparks of fire came out. This is his report of how fire was made, not words of the verse.",
+            "bn": "ইবন কাসীরের মিন আসলিহা, তার উৎস থেকে, কথাটি কাঠির ওপারে ইঙ্গিত করে, আগুনটা আসে কোথা থেকে সেদিকে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এক বাক্যাংশে কথাটা বলে: যে আগুন তোমরা গাছের সাহায্যে জ্বালাও। তারপর বলে আরবরা কী ব্যবহার করত। তাদের ছিল দুই রকম গাছ, মারখ আর আফার। একটির সবুজ ডাল অন্যটির সবুজ ডালের সঙ্গে ঘষলে আগুনের ফুলকি ছিটকে বেরোত। এটা আগুন জ্বালানোর পদ্ধতি নিয়ে ইবন কাসীরের বিবরণ, আয়াতের শব্দ নয়।"
+          },
+          {
+            "en": "Al-Qurtubi's moist wood and Ibn Kathir's green branch say the same surprising thing: the fire comes out of wood that is still full of sap. Al-Muyassar's sentence on the next verse names the tree as the one from which the fire is struck. The Qur'an speaks elsewhere of fire produced from the green tree, at 36:80, and as-Sa'di's wording on this verse echoes that phrase. The fuller account of the trees belongs to 56:72 and has been given at 56:73.",
+            "bn": "কুরতুবীর ভেজা কাঠ আর ইবন কাসীরের সবুজ ডাল একই বিস্ময়ের কথা বলে। আগুন বেরিয়ে আসে এমন কাঠ থেকে, যার ভেতরে এখনো রস টলমল করছে। মুয়াসসার পরের আয়াতের ব্যাখ্যায় গাছটিকে চেনায় এভাবে: যে গাছ থেকে আগুন ঘষে তোলা হয়। কুরআন অন্য জায়গায়, ৩৬:৮০ আয়াতে, সবুজ গাছ থেকে আগুন বের করার কথা বলেছে। এ আয়াতে সা'দীর ভাষাও সেই কথার প্রতিধ্বনি। গাছ নিয়ে বিস্তারিত আলোচনা ৫৬:৭২ আয়াতের বিষয়, আর তা ৫৬:৭৩ আয়াতের আলোচনায় দেওয়া হয়েছে।"
+          },
+          {
+            "en": "The wording of the verse supports this reading by its order. Fire is named first by what people do: allati turun, the fire that you kindle. Only in the following verse does the question turn to its tree: a-antum ansha'tum shajarataha, was it you who produced its tree? The listener is met first on familiar ground, in an act performed with his own hands, and only then led back to a source he did not and could not make.",
+            "bn": "আয়াতের শব্দের ক্রমও এই পাঠকে সমর্থন করে। প্রথমে আগুনের পরিচয় দেওয়া হয় মানুষের কাজ দিয়ে: আল্লাতী তূরূন, যে আগুন তোমরা জ্বালাও। পরের আয়াতে গিয়ে প্রশ্নটা ফেরে গাছের দিকে: আ-আনতুম আনশা'তুম শাজারাতাহা, এর গাছ কি তোমরাই সৃষ্টি করেছ? শ্রোতাকে প্রথমে ধরা হয় চেনা জমিতে, নিজের হাতে করা একটা কাজের ভেতরে। তারপর তাকে নিয়ে যাওয়া হয় সেই উৎসের দিকে, যা সে বানায়নি এবং বানাতে পারত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Necessity Measured Out",
+          "bn": "প্রয়োজন মেপে জ্বলা আগুন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di places the verse among the blessings without which life cannot go on. This, he writes, is a favour that enters into the necessities, ad-daruriyyat, which creation cannot do without, since people need fire in many of their affairs and wants. Allah, he continues, made them acknowledge the fire He brought into being within trees, and made them acknowledge too that people are unable to produce its tree. It is Allah alone who produced it, from the green tree.",
+            "bn": "সা'দী আয়াতটিকে রাখেন সেই নিয়ামতগুলোর মধ্যে, যা ছাড়া জীবন চলে না। তাঁর ভাষায়, এ এমন অনুগ্রহ যা দারূরিয়্যাতের অন্তর্ভুক্ত, অর্থাৎ যে অপরিহার্য জিনিস ছাড়া সৃষ্টিজগতের চলে না। কারণ মানুষ বহু কাজে আর বহু প্রয়োজনে আগুনের মুখাপেক্ষী। তিনি আরও বলেন, আল্লাহ মানুষের কাছ থেকে স্বীকার করিয়ে নিয়েছেন যে আগুন তিনিই গাছের ভেতরে রেখেছেন। স্বীকার করিয়ে নিয়েছেন এটাও যে সেই গাছ উৎপন্ন করার সাধ্য মানুষের নেই। সবুজ গাছ থেকে তা উৎপন্ন করেছেন একমাত্র আল্লাহ।"
+          },
+          {
+            "en": "Then he adds a detail that no other commentator fetched here mentions. The fire, he says, is kindled to the measure of the servants' need, bi-qadri hajat al-'ibad, and when they have finished with what they needed, they put it out and smother it. The fire serves, and then it is put away. On his reading the blessing lies both in fire's existence and in its being held within reach: lit when it is called for, and quenched once the work is done.",
+            "bn": "তারপর তিনি এমন একটি কথা যোগ করেন, যা এখানে সংগৃহীত আর কোনো তাফসীরে নেই। আগুন জ্বলে বান্দাদের প্রয়োজন মাফিক, বিকাদরি হাজাতিল ইবাদ। প্রয়োজন মিটে গেলে তারা তা নিভিয়ে দেয়, ছাই চাপা দিয়ে ঠান্ডা করে। আগুন কাজ করে দেয়, তারপর সরিয়ে রাখা হয়। সা'দীর পাঠে নিয়ামত শুধু আগুনের অস্তিত্বে নয়। নিয়ামত এতেও যে আগুন মানুষের নাগালে বাঁধা থাকে। ডাকলে জ্বলে ওঠে, কাজ শেষে নিভে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Comfort and the First Cause",
+          "bn": "আরামের আগুন, আসল কারণ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an approaches the same verse through human comfort. Fire, it says, plays a most important part in the life of man, and much of his physical comfort depends upon it. A bracket in the English adds that it is a thing of great utility, and that in a mechanistic age life is inconceivable without it, since no industry, trade or travel is possible without fire. Then it returns to the verse's question, did you make its timber grow or did We, and gives the obvious answer: Allah.",
+            "bn": "মাআরিফুল কুরআন একই আয়াতে ঢোকে মানুষের আরামের পথ ধরে। তার কথায়, মানুষের জীবনে আগুনের ভূমিকা অত্যন্ত গুরুত্বপূর্ণ, তার শারীরিক আরামের অনেকটাই আগুনের ওপর নির্ভর করে। ইংরেজি পাঠের একটি বন্ধনীতে যোগ করা হয়েছে, আগুন বড়ই উপকারী জিনিস। যন্ত্রের এই যুগে আগুন ছাড়া জীবন কল্পনাও করা যায় না, কারণ শিল্প, ব্যবসা বা যাতায়াত কোনোটাই আগুন ছাড়া সম্ভব নয়। তারপর মাআরিফ আয়াতের প্রশ্নে ফিরে আসে: এর কাঠ কি তোমরা জন্মিয়েছ, নাকি আমি? আর সুস্পষ্ট জবাবটি দেয়: আল্লাহ।"
+          },
+          {
+            "en": "Why ask a question whose answer is obvious? Ma'arif's opening to the group suggests a reason. Man, it says, was lost in the secondary or extrinsic causes and lost sight of his real Creator and Master, the primary cause of his creation. The fire-stick, the spark and the dry kindling are causes of that kind. They are real, and the verse does not deny them. It only refuses to let them stand in the place of the One who put fire in the wood.",
+            "bn": "যে প্রশ্নের জবাব সবার জানা, সে প্রশ্ন করা কেন? আয়াতগুলোর আলোচনার শুরুতে মাআরিফ একটা কারণের দিকে ইঙ্গিত দেয়। মানুষ মাধ্যমিক বা বাহ্যিক কারণের মধ্যে হারিয়ে গিয়েছিল। তার আসল স্রষ্টা ও মালিক, তার সৃষ্টির মূল কারণ, তার চোখের আড়াল হয়ে গিয়েছিলেন। যান্দের কাঠি, ফুলকি আর শুকনো খড়কুটো এমনই মাধ্যম। এগুলো সত্যি, আয়াত এগুলো অস্বীকার করে না। আয়াত কেবল এটুকু মানে না যে এগুলো সেই সত্তার জায়গা নিয়ে নেবে, যিনি কাঠের ভেতরে আগুন রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left for the Verses After",
+          "bn": "পরের আয়াতের জন্য রাখা কথা"
+        },
+        "p": [
+          {
+            "en": "The verse is the first half of a pair, and it leaves much to the verses after it. 56:72 asks about the tree. Al-Muyassar reads the two as one question: have you seen the fire you kindle; did you bring into being its tree from which the fire is struck, or are We the ones who bring it into being? 56:73 then answers in Allah's own voice, calling fire a reminder and a provision. Those readings, and the narrations attached to them, belong to 56:73 and are not repeated here.",
+            "bn": "আয়াতটি একজোড়া আয়াতের প্রথম অর্ধেক, তাই অনেক কথা সে পরের আয়াতগুলোর জন্য রেখে দেয়। ৫৬:৭২ আয়াত জিজ্ঞেস করে গাছের কথা। মুয়াসসার দুটি আয়াতকে পড়ে একটি প্রশ্ন হিসেবে: যে আগুন তোমরা জ্বালাও, তা কি ভেবে দেখেছ? যে গাছ থেকে আগুন ঘষে তোলা হয়, সেই গাছ কি তোমরা অস্তিত্বে এনেছ, নাকি আমিই তার অস্তিত্বদাতা? তারপর ৫৬:৭৩ আয়াতে জবাব আসে আল্লাহর নিজের ভাষায়। সেখানে আগুনকে বলা হয়েছে স্মারক আর উপকারের সামগ্রী। সেসব ব্যাখ্যা আর তার সঙ্গে যুক্ত বর্ণনাগুলো ৫৬:৭৩ আয়াতের বিষয়, এখানে আবার বলা হলো না।"
+          },
+          {
+            "en": "No commentary fetched for this verse attaches a hadith to it. Ibn Kathir's abridged commentary on the passage carries a narration about the fire of this world as one part of seventy of the fire of Jahannam, but he brings it under 56:73, and it is treated there. Looking back over the passage at 56:74, Ibn Kathir sees things created as opposites: the fresh water that could have been made salty, and the fire that burns, in which Allah placed a benefit for His servants in this life.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি। ইবন কাসীরের সংক্ষিপ্ত তাফসীরে এই অংশে একটি বর্ণনা আছে, দুনিয়ার আগুন জাহান্নামের আগুনের সত্তর ভাগের এক ভাগ। কিন্তু তিনি সেটা এনেছেন ৫৬:৭৩ আয়াতের অধীনে, আর সেখানেই তার আলোচনা হয়েছে। ৫৬:৭৪ আয়াতে পুরো অংশের দিকে ফিরে তাকিয়ে ইবন কাসীর দেখেন পরস্পরবিরোধী জিনিসের সৃষ্টি। একদিকে মিঠা পানি, যা চাইলে লোনা করে দেওয়া যেত। অন্যদিকে দাহক আগুন, যার মধ্যে আল্লাহ বান্দাদের জন্য দুনিয়ার জীবনে উপকার রেখে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Time a Flame Catches",
+          "bn": "যতবার শিখা জ্বলে ওঠে"
+        },
+        "p": [
+          {
+            "en": "The verse asks nothing difficult. It asks the listener to look at a familiar act and to see it whole. Whatever means a household uses to light its fire, the shape of the act stays the same: a small motion of the hand, and a flame appears. The commentators' verbs, striking, drawing out, bringing into view, still describe it. And the question they leave behind, where the fire was before the hand moved, still has only one answer.",
+            "bn": "আয়াতটি কঠিন কিছু চায় না। চায় শ্রোতা একটা চেনা কাজের দিকে তাকাক, আর পুরোটা দেখুক। সংসারে আগুন জ্বালানোর উপায় যা-ই হোক, কাজের ধরন একই থাকে। হাতের ছোট্ট একটা নড়াচড়া, আর শিখা জ্বলে ওঠে। তাফসীরকারদের ক্রিয়াগুলো, ঘষা দেওয়া, বের করে আনা, প্রকাশ করা, আজও এ কাজের বর্ণনা দেয়। আর তাঁরা যে প্রশ্নটা রেখে যান, হাত নড়ার আগে আগুনটা ছিল কোথায়, তার জবাব আজও একটাই।"
+          },
+          {
+            "en": "As-Sa'di's measure offers a habit worth keeping. Fire is lit to the extent of need and put out when the need is met. A reader who dwells on that may find in it a wider way of using what Allah gives: taking what is needed, using it well, and not letting it burn on for nothing. This is a reflection drawn from his words, not a ruling he states, but it follows from the picture he gives of a blessing held within reach.",
+            "bn": "সা'দীর মাপের কথাটা থেকে একটা ভালো অভ্যাস পাওয়া যায়। আগুন জ্বলে যতটুকু দরকার ততটুকু, দরকার মিটলে নিভিয়ে দেওয়া হয়। কথাটা নিয়ে যে পাঠক ভাবেন, তিনি এখানে আল্লাহর দেওয়া জিনিস ব্যবহারের একটা বড় রীতি খুঁজে পেতে পারেন। যতটুকু দরকার ততটুকু নেওয়া, ভালোভাবে কাজে লাগানো, আর অকারণে জ্বলতে না দেওয়া। এটা সা'দীর কথা থেকে নেওয়া একটি চিন্তা, তাঁর দেওয়া কোনো বিধান নয়। তবে নাগালে বাঁধা নিয়ামতের যে ছবি তিনি আঁকেন, তা থেকে চিন্তাটা সহজেই আসে।"
+          },
+          {
+            "en": "Above all, the verse turns an everyday moment into a moment of recognition. The hand that strikes the flame did not grow the wood, did not place the fire within it, and cannot keep it burning without fuel it did not create. To see that is the first answer the verse asks for. To thank the One who placed the fire there, and to glorify His name as the passage soon commands in 56:74, is the answer the whole passage is built to draw out.",
+            "bn": "সবচেয়ে বড় কথা, আয়াতটি রোজকার একটা মুহূর্তকে চিনে নেওয়ার মুহূর্তে বদলে দেয়। যে হাত শিখা জ্বালায়, সে কাঠ জন্মায়নি, কাঠের ভেতরে আগুনও রাখেনি। নিজের বানানো নয় এমন জ্বালানি ছাড়া সে আগুন জ্বালিয়ে রাখতেও পারে না। এটুকু দেখতে পাওয়াই আয়াতের চাওয়া প্রথম জবাব। আর যিনি আগুন সেখানে রেখেছেন তাঁর শোকর আদায় করা, ৫৬:৭৪ আয়াতের হুকুম মেনে তাঁর নামের তাসবীহ পাঠ করা, এটাই সেই জবাব, যা বের করে আনার জন্য পুরো অংশটি সাজানো।"
+          }
+        ]
+      }
+    ]
+  },
   "56:73": {
     "sections": [
       {
