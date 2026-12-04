@@ -42823,6 +42823,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When another's deed is accepted and yours is not, look at your own offering rather than at your brother; Allah accepts only from those who fear Him.",
     "lessonBn": "অন্যের আমল কবুল হলে আর আপনারটা না হলে ভাইয়ের দিকে নয়, নিজের কুরবানির দিকে তাকান; আল্লাহ কবুল করেন কেবল তাঁকে যারা ভয় করে তাদের কাছ থেকে।"
+  },
+  "5:57": {
+    "reflectionEn": "Two verses earlier the believers were told who their allies are: Allah, His Messenger and those who believe. Now the warning returns, and this time it carries a description. Not everyone given a Scripture before you, but those among them who took your religion as mockery and play, and the disbelievers beside them. What is forbidden is alliance, the closeness that leans on someone and hands them your secrets. Justice and courtesy toward everyone stay owed. Then the verse turns to the believer himself: fear Allah, if you are believers. So the sharper question points inward. Where my faith is the joke in the room, do I laugh along to belong? And do I ever treat it as play myself?",
+    "reflectionBn": "দুই আয়াত আগেই মুমিনদের জানিয়ে দেওয়া হয়েছে, তাদের আসল বন্ধু কারা: আল্লাহ, তাঁর রাসূল আর ঈমানদারগণ। এবার সতর্কবাণী আবার ফিরে আসে, তবে সঙ্গে একটা পরিচয় নিয়ে। আগে যাদের কিতাব দেওয়া হয়েছিল তাদের সবাই নয়, বরং তাদের মধ্যে যারা আপনার দ্বীনকে ঠাট্টা আর খেলার বস্তু বানিয়েছে, আর তাদের পাশে কাফিররা। নিষেধ এখানে মিত্রতার, যে ঘনিষ্ঠতায় মানুষ কারও উপর ভর দেয় আর নিজেদের গোপন কথা তার হাতে তুলে দেয়। সবার প্রতি ইনসাফ আর ভদ্রতা যেমন ছিল তেমনই পাওনা থাকে। তারপর আয়াত ফেরে মুমিনের নিজের দিকে: আল্লাহকে ভয় করো, যদি তোমরা মুমিন হও। তাই আসল প্রশ্নটা ভেতরের দিকে। যে আসরে আমার দ্বীন হাসির খোরাক, সেখানে মিশে থাকার জন্য আমিও কি হেসে ফেলি? আর আমি নিজেই কি কখনো দ্বীনকে খেলা বানিয়ে ফেলি?",
+    "pointsEn": [
+      "In which company do I find myself smiling along when the religion becomes the punchline?",
+      "Whose approval do I lean on so heavily that I would hand over what should stay among the believers?",
+      "Do I get through my prayer or my recitation as if it were a game to finish rather than worship?",
+      "Can I keep justice and kindness toward someone while declining to make him my ally against my own people?",
+      "The verse ends with if you are believers: what in my last week would count as evidence?"
+    ],
+    "pointsBn": [
+      "দ্বীন যখন কোনো আড্ডায় রসিকতার বিষয় হয়ে ওঠে, কোন সঙ্গে বসে আমি নিজেও মুচকি হাসতে থাকি?",
+      "কার সমর্থনের উপর আমি এতটা ভর দিই যে মুমিনদের নিজেদের মধ্যে যা থাকার কথা, তাও তার হাতে তুলে দিতে পারি?",
+      "নামাজ বা তিলাওয়াত কি আমি ইবাদত হিসেবে করি, নাকি কোনোমতে শেষ করার একটা খেলার মতো পার করি?",
+      "কারও প্রতি ইনসাফ আর সদাচরণ বজায় রেখেও কি আমি তাকে নিজের লোকদের বিরুদ্ধে মিত্র বানাতে অস্বীকার করতে পারি?",
+      "আয়াত শেষ হয়েছে 'যদি তোমরা মুমিন হও' দিয়ে। গত এক সপ্তাহে আমার কোন কাজ এর প্রমাণ হিসেবে দাঁড়াবে?"
+    ],
+    "lessonEn": "Keep justice and courtesy toward everyone, but do not make allies of those who turn your religion into a joke, and never treat it as play yourself.",
+    "lessonBn": "সবার প্রতি ইনসাফ আর ভদ্রতা বজায় রাখুন, কিন্তু যারা আপনার দ্বীনকে ঠাট্টার বিষয় বানায় তাদের মিত্র বানাবেন না, আর নিজেও কখনো দ্বীনকে খেলা বানাবেন না।"
   }
 };
 

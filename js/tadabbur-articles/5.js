@@ -3723,6 +3723,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:57": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Ban Returns, Now Described",
+          "bn": "নিষেধ ফিরে এল, এবার পরিচয়সহ"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha alladhina amanu, la tattakhidhu: O you who have believed, do not take. The surah has said this before. Verse 5:51 forbade taking the Jews and the Christians as awliya', allies. Verses 5:52 and 5:53 described those who hurried toward them out of fear, and 5:54 to 5:56 named the believers' true allies, Allah, His Messenger and those who believe, and promised that the party of Allah prevails. Ma'arif al-Qur'an reads 5:57 as a renewed stress on the injunction of 5:51. Yet the wording here is not a plain repeat.",
+            "bn": "ইয়া আইয়ুহাল্লাযীনা আমানূ, লা তাত্তাখিযূ: হে ঈমানদারগণ, গ্রহণ করো না। এ কথা সূরাটি আগেও বলেছে। ৫:৫১ আয়াতে ইয়াহূদী ও নাসারাদের আওলিয়া, অর্থাৎ মিত্র বানাতে নিষেধ করা হয়েছিল। ৫:৫২ ও ৫:৫৩ আয়াতে এসেছে তাদের কথা, যারা ভয়ে তাদের দিকে ছুটে যায়। তারপর ৫:৫৪ থেকে ৫:৫৬ আয়াত মুমিনদের আসল বন্ধুদের নাম বলে দিয়েছে: আল্লাহ, তাঁর রাসূল আর ঈমানদারগণ। সঙ্গে প্রতিশ্রুতি, আল্লাহর দলই বিজয়ী হবে। মাআরিফুল কুরআনের মতে ৫:৫৭ আয়াত ৫:৫১-এর নির্দেশটিকেই নতুন করে জোর দিয়ে বলছে। তবু এখানকার শব্দগুলো নিছক পুনরাবৃত্তি নয়।"
+          },
+          {
+            "en": "This time the object of the verb is described before it is named. The believers are not to take as allies alladhina ttakhadhu dinakum huzuwan wa-la'iban, those who took your religion as mockery and play, min alladhina utu al-kitaba min qablikum, from among those given the Scripture before you, wa-l-kuffar, and the disbelievers. Ibn Kathir says the min here explains the kind, as in 22:30, shun the filth that is the idols: it tells the reader what sort of people the mockers are. The relative clause, those who took your religion as mockery, is the hinge of the verse.",
+            "bn": "এবার যাদের গ্রহণ করতে নিষেধ, নাম আসার আগেই তাদের পরিচয় এসেছে। মুমিনরা মিত্র বানাবে না আল্লাযীনাত্তাখাযূ দীনাকুম হুযুওয়ান ওয়া লা'ইবা, অর্থাৎ যারা তোমাদের দ্বীনকে ঠাট্টা ও খেলা বানিয়েছে, মিনাল্লাযীনা ঊতুল কিতাবা মিন কাবলিকুম, তোমাদের আগে যাদের কিতাব দেওয়া হয়েছে তাদের মধ্য থেকে, ওয়াল কুফফার, আর কাফিরদের। ইবন কাসীর বলেন, এখানে 'মিন' শব্দটি ধরন বুঝিয়ে দেয়, যেমন ২২:৩০ আয়াতে: মূর্তির নোংরামি থেকে দূরে থাকো। ঠাট্টাকারীরা কোন ধরনের লোক, শব্দটি তা জানিয়ে দেয়। আর আয়াতের কেন্দ্রবিন্দু হলো ওই বিশেষণটি: যারা তোমাদের দ্বীনকে ঠাট্টার বস্তু বানিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mockery and Play, Taken Apart",
+          "bn": "ঠাট্টা আর খেলা, আলাদা করে"
+        },
+        "p": [
+          {
+            "en": "Huzuw is mockery; la'ib is play. Al-Qurtubi does not stop on the word here, noting that the meaning of huzuw was given under al-Baqarah. Ibn Kathir separates the two. Huzuw means they mock it. La'ib means they hold it to be a kind of game, in their corrupt view and their cold thinking. And what they treat this way, he says, is the best of what any doer does: the pure, firmly set laws of Islam, which contain every good of this world and the next.",
+            "bn": "হুযুউ মানে ঠাট্টা, লা'ইব মানে খেলা। কুরতুবী এখানে শব্দটি নিয়ে থামেননি। তিনি বলেছেন, হুযুউ-র অর্থ সূরা বাকারায় আগেই আলোচিত হয়েছে। ইবন কাসীর দুটি শব্দকে আলাদা করে দেখান। হুযুউ মানে তারা একে উপহাস করে। লা'ইব মানে তারা একে এক রকম খেলা বলে মনে করে, তাদের বিকৃত দৃষ্টি আর শীতল চিন্তায়। তিনি আরও বলেন, এভাবে তারা যা নিয়ে তামাশা করে, তা মানুষের করা কাজের মধ্যে সবচেয়ে উত্তম: ইসলামের পবিত্র, সুদৃঢ় বিধান, যার মধ্যে দুনিয়া ও আখিরাতের সব কল্যাণ রয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir then quotes a line of verse: how many a man finds fault with a sound saying, when the flaw lies in his own sick understanding. The line moves the defect from the religion to the one laughing at it. As-Sa'di describes the same attitude in his own words: attacking the religion of the Muslims, taking it as mockery and play, holding it in contempt and making it small. Al-Muyassar keeps to plain wording: those who mock your religion and play with it.",
+            "bn": "এরপর ইবন কাসীর একটি কবিতার চরণ উদ্ধৃত করেন: কত লোক সঠিক কথার দোষ ধরে, অথচ গলদটা তার নিজের অসুস্থ বোঝাপড়ায়। চরণটি দোষকে দ্বীনের ঘাড় থেকে নামিয়ে যে হাসছে তার ঘাড়ে তুলে দেয়। সা'দী একই মনোভাবের বর্ণনা দেন নিজের ভাষায়। মুসলমানদের দ্বীনের উপর আঘাত করা, একে ঠাট্টা আর খেলা বানানো, একে তুচ্ছ আর ছোট করে দেখা। মুয়াসসার সহজ কথায় বলে: যারা তোমাদের দ্বীন নিয়ে উপহাস আর খেলা করে।"
+          },
+          {
+            "en": "Notice that the verse says dinakum, your religion. It does not say that they mocked you. The offence it names is against what the believers hold sacred, and the very next verse gives a concrete case: when you call to the prayer, they take it as mockery and play (5:58). The concern is not wounded pride. It is that what is most serious in the believers' lives has been turned into entertainment by people they might otherwise lean on.",
+            "bn": "খেয়াল করুন, আয়াতে বলা হয়েছে দীনাকুম, তোমাদের দ্বীন। বলা হয়নি, তারা তোমাদের নিয়ে ঠাট্টা করেছে। আয়াত যে অপরাধের কথা বলছে, তা মুমিনদের পবিত্র বিশ্বাসের বিরুদ্ধে। পরের আয়াতেই এর একটা বাস্তব উদাহরণ আছে: তোমরা যখন সালাতের দিকে ডাকো, তারা একে ঠাট্টা আর খেলা বানায় (৫:৫৮)। তাই চিন্তার বিষয় আহত অহংকার নয়। বিষয় হলো, মুমিনের জীবনের সবচেয়ে গুরুগম্ভীর জিনিসটিকে এমন লোকেরা বিনোদন বানিয়েছে, যাদের উপর হয়তো তারা ভর দিতে চাইত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Reports Point To",
+          "bn": "বর্ণনাগুলো কাদের দিকে ইঙ্গিত করে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses those given the Scripture before you as the Jews and the Christians, to whom messengers came and books were sent down before our Prophet ﷺ. He then describes the mockery he has in mind. A man among these Jews would show the believers faith while staying on his disbelief, then after a short while return to disbelief openly. That, he says, was playing with the religion and mocking it, and he points to 2:14 and 2:15, where such people tell the believers we believe and tell their own devils we were only mocking.",
+            "bn": "তাবারী 'তোমাদের আগে যাদের কিতাব দেওয়া হয়েছে' কথাটির ব্যাখ্যায় বলেন: ইয়াহূদী ও নাসারা, আমাদের নবী ﷺ-এর আগমনের আগে যাদের কাছে রাসূলগণ এসেছিলেন আর কিতাব নাযিল হয়েছিল। তারপর তিনি যে ঠাট্টার কথা ভাবছেন তা খুলে বলেন। এই ইয়াহূদীদের কেউ কেউ মুমিনদের সামনে ঈমান প্রকাশ করত, অথচ ভেতরে কুফরেই থেকে যেত। কিছুদিন পর আবার প্রকাশ্যে কুফরে ফিরে যেত। তাঁর মতে এটাই দ্বীন নিয়ে খেলা আর উপহাস। প্রমাণ হিসেবে তিনি ২:১৪ ও ২:১৫ আয়াতের দিকে ইশারা করেন, যেখানে এমন লোকেরা মুমিনদের বলে আমরা ঈমান এনেছি, আর নিজেদের শয়তানদের কাছে গিয়ে বলে আমরা তো শুধু ঠাট্টা করছিলাম।"
+          },
+          {
+            "en": "At-Tabari, through a chain running via Ibn Ishaq, and al-Baghawi, without a chain, both relay from Ibn Abbas (RA) a report naming two men, Rifa'a ibn Zayd ibn at-Tabut and Suwayd ibn al-Harith, who had professed Islam and then turned hypocrite while some Muslims kept up a friendship with them. Neither commentator grades it, so it is mentioned here and nothing is built on it. Al-Qurtubi opens with another report, introduced as narrated from Ibn Abbas, about Jews and idolaters laughing at the Muslims as they prostrated. It too carries no grading.",
+            "bn": "তাবারী ইবন ইসহাকের মধ্য দিয়ে যাওয়া সনদে, আর বাগাভী সনদ ছাড়াই, ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন। তাতে দুজন লোকের নাম আছে, রিফাআ ইবন যায়দ ইবন তাবূত ও সুওয়াইদ ইবন হারিস। তারা ইসলাম প্রকাশ করেছিল, পরে মুনাফিক হয়ে যায়, আর কিছু মুসলমান তখনো তাদের সঙ্গে বন্ধুত্ব রেখেছিল। দুই মুফাসসিরের কেউই এর মান উল্লেখ করেননি। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি। কুরতুবী শুরু করেন আরেকটি বর্ণনা দিয়ে, যা 'ইবন আব্বাস থেকে বর্ণিত' বলে এনেছেন: মুসলমানরা সিজদায় গেলে কিছু ইয়াহূদী ও মুশরিক হাসাহাসি করত। এরও কোনো মান উল্লেখ নেই।"
+          },
+          {
+            "en": "No commentary fetched for this verse attaches a sound hadith to it. The hadith Ibn Kathir quotes nearby, about Shaytan fleeing the call to prayer, belongs to his treatment of 5:58, as does the story of a man in Madinah that Ma'arif al-Qur'an relays; both are left to that verse. The quieter figure who says we believe and leaves as he came is the subject of 5:61.",
+            "bn": "এই আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। ইবন কাসীর কাছাকাছি যে হাদীসটি আনেন, আযান শুনে শয়তানের পালানোর কথা, সেটি তাঁর ৫:৫৮ আয়াতের আলোচনার অংশ। মাআরিফুল কুরআন মদীনার এক লোকের যে ঘটনা বলে, সেটিও ওই আয়াতের। দুটোই সেখানকার জন্য রেখে দেওয়া হলো। আর যে লোক চুপচাপ এসে বলে আমরা ঈমান এনেছি, তারপর যেমন এসেছিল তেমনই ফিরে যায়, তার কথা ৫:৬১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Kuffar, Read Two Ways",
+          "bn": "আল-কুফফার: দুই রকম পাঠ"
+        },
+        "p": [
+          {
+            "en": "One word in the verse carries two recognised readings. Some readers say wa-l-kuffari, in the genitive, so that it joins the phrase before it: from among those given the Scripture, and from among the disbelievers. Al-Qurtubi names Abu Amr and al-Kisa'i for this reading, al-Baghawi names the people of Basra and al-Kisa'i, and at-Tabari says a group from the Hijaz, Basra and Kufa read it so. Al-Qurtubi relays from al-Kisa'i, and at-Tabari reports as having reached him, that the reading of Ubayy ibn Ka'b (RA) was wa-min al-kuffar, and from the disbelievers.",
+            "bn": "আয়াতের একটি শব্দে দুটি স্বীকৃত পাঠ আছে। কিছু কারী পড়েন ওয়াল কুফফারি, যের দিয়ে। তখন শব্দটি আগের অংশের সঙ্গে জুড়ে যায়: যাদের কিতাব দেওয়া হয়েছে তাদের মধ্য থেকে এবং কাফিরদের মধ্য থেকে। কুরতুবী এই পাঠের জন্য আবু আমর ও কিসাঈর নাম বলেন। বাগাভী বলেন বসরার লোকেরা ও কিসাঈ। আর তাবারী বলেন, হিজায, বসরা ও কূফার একদল কারী এভাবে পড়েছেন। কুরতুবী কিসাঈ থেকে জানান, আর তাবারীও বলেন তাঁর কাছে এমন খবর পৌঁছেছে যে, উবাই ইবন কা'ব (রাঃ)-এর পাঠে ছিল ওয়া মিনাল কুফফার, অর্থাৎ এবং কাফিরদের মধ্য থেকে।"
+          },
+          {
+            "en": "Others read wa-l-kuffara, in the accusative, joined to the first object of the verb: do not take those who mocked, nor the disbelievers, as allies. At-Tabari attributes this to the general body of the readers of Madinah and Kufa. Al-Qurtubi spells out what changes. With the accusative, the ones described as mocking are the People of the Book alone, and the disbelievers are a second group the believers must not take as allies. With the genitive, both groups are described as mocking. He relays that an-Nahhas found the accusative clearer.",
+            "bn": "অন্যরা পড়েন ওয়াল কুফফারা, যবর দিয়ে। তখন শব্দটি ক্রিয়ার প্রথম কর্মের সঙ্গে যুক্ত হয়: যারা ঠাট্টা করেছে তাদের এবং কাফিরদেরও মিত্র বানিয়ো না। তাবারী এই পাঠকে মদীনা ও কূফার অধিকাংশ কারীর পাঠ বলে উল্লেখ করেন। কী বদলায়, কুরতুবী তা খুলে বলেন। যবরের পাঠে ঠাট্টাকারী বলে বর্ণিত হয় কেবল আহলে কিতাব। কাফিররা তখন আলাদা আরেক দল, যাদের মিত্র বানানো নিষেধ। যেরের পাঠে দুই দলকেই ঠাট্টাকারী বলা হয়। কুরতুবী আরও জানান, নাহহাসের কাছে যবরের পাঠ বেশি স্পষ্ট।"
+          },
+          {
+            "en": "He also relays Makki: were it not for the general agreement on the accusative, he would have chosen the genitive, for its strength in grammar and in meaning and its nearness to the word it joins. At-Tabari settles it differently. Both, he says, are sound readings that agree in meaning, each read by learned reciters, so whoever reads either is right. His reason: forbidding the believers one ally from among the disbelievers forbids taking them all, and forbidding them all forbids taking any one. The views are left side by side here.",
+            "bn": "তিনি মাক্কীর মতও আনেন। সবাই যবরের পাঠে একমত না হলে মাক্কী যেরের পাঠই বেছে নিতেন, কারণ ব্যাকরণে ও অর্থে তা মজবুত, আর যে শব্দের সঙ্গে জুড়েছে তার কাছাকাছি। তাবারী বিষয়টি অন্যভাবে মীমাংসা করেন। তাঁর মতে দুটোই সঠিক পাঠ, অর্থও এক, আর প্রত্যেকটিই বিজ্ঞ কারীরা পড়েছেন। তাই যে কোনোটি পড়লেই ঠিক। তাঁর যুক্তি হলো, কাফিরদের একজনকেও মিত্র বানাতে নিষেধ করা মানে সবাইকে মিত্র বানাতে নিষেধ। আবার সবাইকে নিষেধ করা মানে যে কোনো একজনকেও নিষেধ। মতগুলো এখানে পাশাপাশি রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Idolaters, Named Apart",
+          "bn": "মুশরিকদের আলাদা উল্লেখ"
+        },
+        "p": [
+          {
+            "en": "Who are al-kuffar here, when the People of the Book have already been named? At-Tabari answers: the idolaters, the worshippers of idols. Allah forbade the believers, he says, to take as allies in place of the believers any of the People of the Book, the idol-worshippers or the rest of the people of disbelief. He supports this with a report that Ibn Mas'ud (RA) read: from among those given the Scripture before you, and from among those who associated partners. Ibn Kathir relays the same through Ibn Jarir. At-Tabari cites it to confirm an interpretation, and it serves here only in that role.",
+            "bn": "আহলে কিতাবের কথা আগেই এসে গেছে, তাহলে এখানে আল-কুফফার কারা? তাবারীর উত্তর: মুশরিকরা, যারা মূর্তিপূজা করত। তাঁর ভাষায়, আল্লাহ মুমিনদের নিষেধ করেছেন মুমিনদের বাদ দিয়ে আহলে কিতাব, মূর্তিপূজারি বা অন্য যে কোনো কাফিরকে মিত্র বানাতে। এর সমর্থনে তিনি একটি বর্ণনা আনেন যে ইবন মাসউদ (রাঃ) পড়তেন: তোমাদের আগে যাদের কিতাব দেওয়া হয়েছে তাদের মধ্য থেকে এবং যারা শিরক করেছে তাদের মধ্য থেকে। ইবন কাসীরও ইবন জারীরের সূত্রে একই কথা আনেন। তাবারী এটি এনেছেন একটি ব্যাখ্যা নিশ্চিত করতে, আর এখানেও এর ভূমিকা শুধু ততটুকুই।"
+          },
+          {
+            "en": "Al-Qurtubi gives a reason for naming the two separately: the idolaters are all disbelievers, but the word kuffar is mostly used of the idolaters, and so the People of the Book are mentioned apart from them. Ma'arif al-Qur'an relays Abu Hayyan in al-Bahr al-Muhit to similar effect: the People of the Book were already included under the word kuffar and are named here in particular. Al-Qurtubi also records, under the words it is said, a different view: the meaning is the idolaters and the hypocrites, on the evidence of their words, we are only mocking.",
+            "bn": "দুই দলকে আলাদা করে উল্লেখ করার একটা কারণ কুরতুবী দেখান। মুশরিকরা সবাই কাফির ঠিকই, কিন্তু 'কুফফার' শব্দটি সাধারণত মুশরিকদের বেলাতেই ব্যবহার হয়। তাই আহলে কিতাবের কথা তাদের থেকে আলাদা করে বলা হয়েছে। মাআরিফুল কুরআন আবু হাইয়ানের আল-বাহরুল মুহীত থেকে প্রায় একই কথা আনে: আহলে কিতাব কুফফার শব্দের ভেতরেই পড়ে, তবু এখানে তাদের বিশেষভাবে উল্লেখ করা হয়েছে। কুরতুবী 'বলা হয়' কথাটি দিয়ে আরেকটি মতও লিখে রাখেন: এখানে উদ্দেশ্য মুশরিক ও মুনাফিকরা, কারণ তাদেরই কথা ছিল, আমরা তো শুধু ঠাট্টা করছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Awliya', and Why Not These",
+          "bn": "আওলিয়া, আর কেন এরা নয়"
+        },
+        "p": [
+          {
+            "en": "What is forbidden is taking them as awliya'. At-Tabari glosses the word as supporters, brothers or sworn confederates, and gives the reason in the verse's own setting: they spare no effort to bring you harm, even while they show you affection and friendship. After the report from Ibn Abbas he restates it. Allah forbade affection with them and close friendship, holding to their alliance and counting on them as allies, and told the believers that these people would not stop harming them and attacking their religion.",
+            "bn": "নিষেধ হলো তাদের আওলিয়া বানানো। তাবারী শব্দটির অর্থ বলেন সাহায্যকারী, ভাই বা চুক্তিবদ্ধ মিত্র। কারণটাও তিনি আয়াতের প্রেক্ষাপটেই দেন: তারা তোমাদের ক্ষতি করতে কোনো চেষ্টা বাকি রাখে না, যদিও বাইরে ভালোবাসা আর বন্ধুত্ব দেখায়। ইবন আব্বাসের বর্ণনার পর তিনি কথাটি আবার বলেন। আল্লাহ তাদের সঙ্গে প্রীতি আর অন্তরঙ্গ বন্ধুত্ব রাখতে, তাদের মৈত্রী আঁকড়ে ধরতে আর তাদের মিত্র বলে ভরসা করতে নিষেধ করেছেন। তিনি মুমিনদের জানিয়ে দিয়েছেন, এরা তাদের ক্ষতি করা আর তাদের দ্বীনে আঘাত করা থামাবে না।"
+          },
+          {
+            "en": "As-Sa'di describes the forbidden closeness in practical terms: loving them and taking them as patrons, revealing to them the secrets of the believers, and helping them in matters that harm Islam and the Muslims. He ties it to the mockery itself, their attacks on the Muslims' religion and their contempt for it. This is the same line drawn at 5:51, where the forbidden thing is siding with others against the believers, and at 5:55, where wali means the one whose backing a person relies on. Those articles carry the fuller discussion.",
+            "bn": "নিষিদ্ধ ঘনিষ্ঠতা কেমন, সা'দী তা বাস্তব ভাষায় বলেন। তাদের ভালোবাসা আর অভিভাবক বানানো, মুমিনদের গোপন কথা তাদের কাছে ফাঁস করা, আর এমন কাজে তাদের সাহায্য করা যা ইসলাম ও মুসলমানদের ক্ষতি করে। তিনি এর কারণ জুড়ে দেন ঠাট্টার সঙ্গেই: মুসলমানদের দ্বীনের উপর তাদের আঘাত আর দ্বীনকে তুচ্ছ করা। ৫:৫১ আয়াতেও একই সীমারেখা টানা হয়েছে, যেখানে নিষেধ হলো মুমিনদের বিরুদ্ধে অন্যদের পক্ষ নেওয়া। ৫:৫৫ আয়াতেও, যেখানে ওয়ালী মানে যার সমর্থনের উপর মানুষ ভর দেয়। বিস্তারিত আলোচনা ওই দুই আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear Allah, If You Believe",
+          "bn": "ঈমান থাকলে আল্লাহকে ভয়"
+        },
+        "p": [
+          {
+            "en": "The verse ends: wa-ttaqu llaha in kuntum mu'minin, and fear Allah if you are believers. At-Tabari reads it as fear of Allah in this very matter. Fear Him lest you take as allies and helpers those who made your religion mockery and play, and dread His punishment if you do it after He has warned you against it, if you truly believe in Allah and accept His threat against disobedience. Read this way, the condition is a summons rather than an accusation: it names what faith, taken seriously, will produce.",
+            "bn": "আয়াতের শেষ কথা: ওয়াত্তাকুল্লাহা ইন কুনতুম মু'মিনীন, আর আল্লাহকে ভয় করো যদি তোমরা মুমিন হও। তাবারী একে এই নির্দিষ্ট বিষয়েই আল্লাহর ভয় হিসেবে পড়েন। যারা তোমাদের দ্বীনকে ঠাট্টা আর খেলা বানিয়েছে, তাদের মিত্র ও সাহায্যকারী বানানোর ব্যাপারে আল্লাহকে ভয় করো। তিনি আগেই সাবধান করে দেওয়ার পরও যদি তা করো, তবে তাঁর শাস্তিকে ডরাও, যদি সত্যিই আল্লাহর উপর ঈমান রাখো আর নাফরমানির ব্যাপারে তাঁর হুঁশিয়ারি বিশ্বাস করো। এভাবে পড়লে শর্তটি অভিযোগ নয়, বরং আহ্বান। ঈমানকে গুরুত্ব দিলে তা কী ফল দেয়, শর্তটি সেটাই বলে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir gives the same sense: fear Allah, and do not take these enemies of you and of your religion as allies, if you believe in the law of Allah that they took as mockery and play. He sets beside it 3:28, where the believers are told not to take the disbelievers as allies in place of the believers, except to guard themselves against a real danger from them. The closing condition ties the prohibition back to the address that opened the verse: O you who have believed.",
+            "bn": "ইবন কাসীরও একই অর্থ দেন: আল্লাহকে ভয় করো, তোমাদের ও তোমাদের দ্বীনের এই শত্রুদের মিত্র বানিয়ো না, যদি আল্লাহর সেই শরীয়তে ঈমান রাখো, যাকে তারা ঠাট্টা আর খেলা বানিয়েছে। এর পাশে তিনি ৩:২৮ আয়াত রাখেন। সেখানে মুমিনদের বলা হয়েছে, মুমিনদের বাদ দিয়ে কাফিরদের মিত্র বানাবে না, তবে তাদের দিক থেকে সত্যিকারের বিপদ থেকে আত্মরক্ষার ক্ষেত্র আলাদা। শেষের শর্তটি নিষেধাজ্ঞাকে ফিরিয়ে নেয় আয়াতের শুরুর সম্বোধনে: হে ঈমানদারগণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Justice Owed, Company Chosen",
+          "bn": "ইনসাফ সবার পাওনা, সঙ্গ বেছে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse ties its prohibition to a description: those who took the believers' religion as mockery and play. It forbids alliance with them. It does not forbid justice, courtesy, trade or ordinary kindness, and this same surah commands justice even toward a people one dislikes (5:8). It is no call to hostility toward Jews, Christians or anyone else living today, and it carries no present-day political programme. It describes the situation it describes, and it licenses nothing against any living person or community.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত তার নিষেধকে একটি পরিচয়ের সঙ্গে বেঁধে দিয়েছে: যারা মুমিনদের দ্বীনকে ঠাট্টা আর খেলা বানিয়েছে। নিষেধ তাদের সঙ্গে মৈত্রীর। ইনসাফ, ভদ্রতা, লেনদেন বা সাধারণ সদাচরণ এতে নিষিদ্ধ নয়। এই সূরাই তো অপছন্দের কোনো জাতির প্রতিও ইনসাফ করতে আদেশ দিয়েছে (৫:৮)। আজকের ইয়াহূদী, খ্রিস্টান বা অন্য কারও প্রতি শত্রুতার ডাক এ আয়াতে নেই, বর্তমান কালের কোনো রাজনৈতিক কর্মসূচিও নেই। আয়াত যে অবস্থার বর্ণনা দেয়, শুধু সেটাই দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          },
+          {
+            "en": "What remains for the reader is a question about company and about himself. Where the religion is the joke in a room, the pull to laugh along so as to belong is real, and leaning on such company for approval is the first step toward the closeness the verse names. Ibn Kathir's line of poetry cuts the other way too. A believer who rushes through his prayer as a chore to finish has begun, in a small way, to treat the best of deeds as play. Fear Allah, if you are believers, is addressed to him first.",
+            "bn": "পাঠকের জন্য যা থাকে, তা হলো সঙ্গ আর নিজেকে নিয়ে একটা প্রশ্ন। যে আসরে দ্বীন হাসির খোরাক, সেখানে দলে মিশে থাকতে হেসে ফেলার টান সত্যিই থাকে। আর অনুমোদনের জন্য এমন সঙ্গের উপর ভর দেওয়াই আয়াতে বলা ঘনিষ্ঠতার প্রথম ধাপ। ইবন কাসীরের কবিতার চরণটি উল্টো দিকেও কাটে। যে মুমিন নামাজকে কোনোমতে সেরে ফেলার কাজ বানিয়ে তাড়াহুড়া করে, সে অল্প হলেও সবচেয়ে উত্তম আমলকে খেলা বানাতে শুরু করেছে। আল্লাহকে ভয় করো যদি তোমরা মুমিন হও, এ ডাক প্রথমে তারই জন্য।"
+          }
+        ]
+      }
+    ]
+  },
   "5:60": {
     "sections": [
       {
