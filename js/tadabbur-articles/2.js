@@ -8355,6 +8355,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:142": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Objection Announced Early",
+          "bn": "আগেভাগে জানানো আপত্তি"
+        },
+        "p": [
+          {
+            "en": "Sayaqulu as-sufaha'u mina n-nas: the foolish among the people will say. The verb looks forward. At-Tabari reads it as advance notice. When Allah willed to turn His Prophet ﷺ from Bayt al-Maqdis to the Sacred Mosque, He told him beforehand what the Jews and the hypocrites would say when it happened, and taught him the reply to give. As-Sa'di agrees, and lists what the verse holds: a miracle, a consolation, a steadying of the believers' hearts, an objection answered from three sides, and a portrait of the objector beside a portrait of the one who submits.",
+            "bn": "সাইয়াকূলুস সুফাহাউ মিনান নাস: মানুষের মধ্যে যারা নির্বোধ, তারা বলবে। ক্রিয়াটি ভবিষ্যৎকালের। তাবারী একে আগাম সংবাদ হিসেবে পড়েন। আল্লাহ যখন তাঁর নবী ﷺ-কে বায়তুল মাকদিস থেকে মাসজিদুল হারামের দিকে ফেরাতে চাইলেন, তখন আগেই তাঁকে জানিয়ে দিলেন, ঘটনাটা ঘটলে ইয়াহুদি আর মুনাফিকরা কী বলবে, আর শিখিয়ে দিলেন কী জবাব দিতে হবে। সাদীও একমত। তাঁর হিসাবে আয়াতে আছে একটি মুজিযা, সান্ত্বনা, মুমিনদের মনে স্থিরতা, তিনটি দিক থেকে জবাব দেওয়া একটি আপত্তি, আর পাশাপাশি দুটি ছবি: আপত্তিকারীর, এবং আল্লাহর বিধানের কাছে যে মাথা নোয়ায় তার।"
+          },
+          {
+            "en": "Al-Qurtubi opens the same way, that Allah let it be known they would say it, and then adds a point of grammar: sayaqulu here carries the sense of qala, said. The future is put in the place of the past to show that the saying went on, that they kept repeating it. The reports Ibn Kathir collects place the saying after the event. In his narrations from al-Bara' and from Ibn 'Abbas (RA), 2:144 comes down, the believers turn, the objectors speak, and then this verse's answer is revealed. Al-Qurtubi keeps both pictures in one passage.",
+            "bn": "কুরতুবীও একইভাবে শুরু করেন: আল্লাহ জানিয়ে দিলেন যে তারা এ কথা বলবে। তারপর একটি ব্যাকরণগত কথা যোগ করেন। এখানে সাইয়াকূলু মানে কালা, অর্থাৎ বলেছিল। অতীতের জায়গায় ভবিষ্যৎ বসানো হয়েছে এটা বোঝাতে যে কথাটা থামেনি, তারা বারবার বলেই গেছে। ইবন কাসীর যে বর্ণনাগুলো জড়ো করেন, সেগুলোতে কথাটা আসে ঘটনার পরে। বারা (রাঃ) ও ইবন আব্বাস (রাঃ) থেকে তাঁর বর্ণনায় আগে ২:১৪৪ নাযিল হয়, মুমিনরা মুখ ফেরান, আপত্তিকারীরা মুখ খোলে, তারপর নামে এই আয়াতের জবাব। কুরতুবী এক আলোচনাতেই দুটো ছবিই রেখে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Light Minds, Thin Cloth",
+          "bn": "পাতলা বুনন, হালকা বুদ্ধি"
+        },
+        "p": [
+          {
+            "en": "Who counts as a safih? Al-Qurtubi gives the root picture. The safih is one whose mind is light, and the word comes from the Arabs' phrase thawb safih, a garment whose weave is thin. He then records two sharper glosses: al-Mu'arrij's, the brazen liar who deliberately says the opposite of what he knows, and Qutrub's, the one who is unjust and ignorant. He also explains the words mina n-nas, among the people. They are there, he says, because safah, lightness, is said of lifeless things and of animals too, so the verse marks out which kind of foolishness it means.",
+            "bn": "সাফীহ কাকে বলে? কুরতুবী শব্দের মূল ছবিটা দেখান। সাফীহ সেই লোক, যার বুদ্ধি হালকা। শব্দটা এসেছে আরবদের একটি কথা থেকে: সাওবুন সাফীহ, অর্থাৎ যে কাপড়ের বুনন পাতলা। এরপর তিনি আরও ধারালো দুটি ব্যাখ্যা তুলে আনেন। মুআররিজের মতে সাফীহ সেই নির্লজ্জ মিথ্যাবাদী, যে জেনেশুনে নিজের জানার উল্টো কথা বলে। কুতরুবের মতে সে জালিম ও অজ্ঞ। মিনান নাস, মানুষের মধ্য থেকে, এই কথাটারও ব্যাখ্যা দেন তিনি। সাফাহ বা হালকাভাব জড় বস্তু আর পশুপাখির বেলায়ও বলা হয়। তাই আয়াতটি স্পষ্ট করে দিয়েছে, এখানে কোন নির্বুদ্ধিতার কথা হচ্ছে।"
+          },
+          {
+            "en": "At-Tabari places the cause in the will more than the intellect. They are called fools, he says, because they were foolish about the truth: the rabbis of the Jews feigned ignorance of it, their unlearned held themselves too great to follow Muhammad ﷺ because he was an Arab and not of the Children of Israel, and the hypocrites were left bewildered and dull. As-Sa'di defines them by what they do with their own good: people who do not know what is in their interest, but squander it and sell it for the meanest price. Read this way, the foolishness is less a want of cleverness than a refusal.",
+            "bn": "তাবারী কারণটা খোঁজেন বুদ্ধির চেয়ে বেশি ইচ্ছার ভেতরে। তাঁর মতে এদের নির্বোধ বলা হয়েছে, কারণ সত্যের ব্যাপারে এরা নির্বুদ্ধিতা দেখিয়েছে। ইয়াহুদিদের আলেমরা সত্যকে না চেনার ভান করেছে। তাদের অজ্ঞ লোকেরা মুহাম্মাদ ﷺ-এর অনুসরণকে নিজেদের মর্যাদার নিচে ভেবেছে, কারণ তিনি আরব, বনী ইসরাঈলের কেউ নন। আর মুনাফিকরা দিশেহারা হয়ে ভোঁতা হয়ে পড়েছে। সাদী তাদের চেনান নিজের ভালো নিয়ে তারা কী করে তা দিয়ে। এরা জানে না নিজেদের কল্যাণ কিসে, বরং তা নষ্ট করে, সবচেয়ে সস্তা দামে বেচে দেয়। এভাবে পড়লে নির্বুদ্ধিতা মানে চালাকির অভাব যতটা, তার চেয়ে বেশি মেনে নিতে অস্বীকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers to Who Spoke",
+          "bn": "কারা বলেছিল: তিন উত্তর"
+        },
+        "p": [
+          {
+            "en": "Who were these fools? At-Tabari's own reading is the Jews and the people of hypocrisy together. For the Jews he brings Mujahid, al-Bara' ibn 'Azib (RA) and Ibn 'Abbas (RA) through 'Ali ibn Abi Talhah. For the hypocrites he brings as-Suddi, who says the verse came down about them: when the Prophet ﷺ was turned toward the Sacred Mosque, people split into kinds, and the hypocrites asked what was wrong with these folk, who had kept a qiblah for a time and then left it for another.",
+            "bn": "এই নির্বোধ কারা? তাবারীর নিজের মত: ইয়াহুদি আর মুনাফিক, দুই দলই। ইয়াহুদিদের পক্ষে তিনি আনেন মুজাহিদ, বারা ইবন আযিব (রাঃ), আর আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর বক্তব্য। মুনাফিকদের পক্ষে আনেন সুদ্দীকে। তাঁর মতে আয়াতটি নেমেছে মুনাফিকদের নিয়েই। নবী ﷺ-কে যখন মাসজিদুল হারামের দিকে ফেরানো হল, লোকেরা নানা দলে ভাগ হয়ে গেল। মুনাফিকরা বলল, এদের হল কী? কিছুদিন এক কিবলায় ছিল, তারপর সেটা ছেড়ে অন্য দিকে মুখ ফেরাল।"
+          },
+          {
+            "en": "A third answer looks to Makkah. Al-Qurtubi relays az-Zajjaj: the disbelievers of Quraysh said Muhammad has longed for his birthplace and will soon come back to your religion, while the Jews said his affair had become confused to him, and the hypocrites mocked. Qatadah, in at-Tabari, has unnamed people saying the man has longed for his birthplace. Al-Baghawi says the verse came down about the Jews and the idolaters of Makkah, with the longing remark made to the Makkans. Ibn Kathir lists the three views and judges the verse general to all of them. As-Sa'di names the Jews, the Christians, and whoever resembles them in objecting to Allah's rulings.",
+            "bn": "তৃতীয় উত্তর মক্কার দিকে ইঙ্গিত করে। কুরতুবী যাজ্জাজের কথা তুলে ধরেন: কুরাইশের কাফিররা বলল, মুহাম্মাদের জন্মভূমির জন্য মন কেমন করছে, শিগগিরই সে তোমাদের ধর্মে ফিরে আসবে। ইয়াহুদিরা বলল, তার নিজের ব্যাপারটাই তার কাছে গুলিয়ে গেছে। আর মুনাফিকরা ঠাট্টা করল। তাবারীর বর্ণনায় কাতাদা নাম না বলে জানান, কিছু লোক বলেছিল, লোকটার জন্মভূমির টান জেগেছে। বাগাভী বলেন, আয়াতটি নেমেছে ইয়াহুদি আর মক্কার মুশরিকদের নিয়ে, আর জন্মভূমির টানের কথাটা বলা হয়েছিল মক্কাবাসীদের কাছে। ইবন কাসীর তিনটি মতই উল্লেখ করে বলেন, আয়াতটি এদের সবার বেলায় প্রযোজ্য। সাদীর তালিকায় আছে ইয়াহুদি, খ্রিস্টান, আর আল্লাহর বিধানে আপত্তি তোলায় যারা এদের মতো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an names all three groups, Jews, associators and hypocrites, as those who scoffed. None of these readings is settled here. What must be said plainly is this: the verse describes particular objectors in Madinah and Makkah at one moment, as the commentators read them, and it licenses nothing against any living person or community, Jewish, Christian or other. Its word is a verdict on a stance, the objection to a ruling of Allah, and not on a lineage. As-Sa'di's widening, whoever resembles them, turns that word back on any reader who takes the same stance.",
+            "bn": "মাআরিফুল কুরআন তিনটি দলকেই, ইয়াহুদি, মুশরিক ও মুনাফিক, ঠাট্টাকারী হিসেবে উল্লেখ করে। এই মতগুলোর কোনোটির পক্ষে এখানে রায় দেওয়া হচ্ছে না। তবে একটি কথা সোজাসুজি বলা দরকার। তাফসীরকারেরা যেভাবে পড়েছেন, আয়াতটি একটি নির্দিষ্ট সময়ে মদীনা ও মক্কার নির্দিষ্ট কিছু আপত্তিকারীর বর্ণনা দেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে, ইয়াহুদি হোক, খ্রিস্টান হোক বা অন্য কেউ, এ আয়াত কোনো কিছুর অনুমতি দেয় না। এর শব্দটি একটি অবস্থানের উপর রায়, আল্লাহর বিধানে আপত্তির উপর, কোনো বংশের উপর নয়। আর সাদী যখন বলেন যারা এদের মতো, তখন শব্দটি ফিরে আসে সেই পাঠকের দিকেই, যে একই অবস্থান নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Come Back and We Will Follow",
+          "bn": "ফিরে এসো, তবেই মানব"
+        },
+        "p": [
+          {
+            "en": "Ibn Ishaq, in a report at-Tabari carries from Ibn 'Abbas (RA) through Sa'id ibn Jubayr or 'Ikrimah, the narrator being unsure which, gives the objection a scene. The qiblah was turned in Rajab, he says, seventeen months after the Prophet ﷺ reached Madinah. A group of Jewish men then came and asked him what had turned him from the qiblah he had been on, when he claimed to follow the religion of Ibrahim (AS). Return to it, they said, and we will follow you and believe you. The report adds that what they wanted was to turn him from his religion.",
+            "bn": "ইবন ইসহাকের একটি বর্ণনা তাবারী এনেছেন ইবন আব্বাস (রাঃ) থেকে, সাঈদ ইবন জুবায়র অথবা ইকরিমার সূত্রে। কোনজন, তা নিয়ে বর্ণনাকারী নিশ্চিত ছিলেন না। এই বর্ণনা আপত্তিটাকে একটা দৃশ্যের ভেতরে বসিয়ে দেয়। তাঁর ভাষ্যে কিবলা বদলেছিল রজব মাসে, নবী ﷺ মদীনায় আসার সতেরো মাস পর। তখন কয়েকজন ইয়াহুদি এসে তাঁকে জিজ্ঞেস করল, যে কিবলায় তুমি ছিলে, তা থেকে তোমাকে কিসে ফেরাল, অথচ তুমি দাবি কর তুমি ইবরাহীম (আঃ)-এর দ্বীনের উপর আছ? আগের কিবলায় ফিরে যাও, আমরা তোমার অনুসরণ করব, তোমাকে সত্য বলে মানব। বর্ণনাটি জানিয়ে দেয়, তাদের আসল উদ্দেশ্য ছিল তাঁকে তাঁর দ্বীন থেকে সরিয়ে দেওয়া।"
+          },
+          {
+            "en": "Al-Bukhari (4486) has the day from al-Bara' (RA): the Prophet ﷺ prayed toward Bayt al-Maqdis sixteen or seventeen months, and liked his qiblah to be toward the House. He prayed 'Asr, and people prayed with him. One of them went out, passed the people of a mosque while they were bowing, and said: I bear witness by Allah, I have prayed with the Prophet ﷺ toward Makkah. They turned as they were toward the House.",
+            "bn": "সেদিনের ঘটনা বুখারী (৪৪৮৬) বর্ণনা করেছেন বারা (রাঃ) থেকে: নবী ﷺ ষোলো বা সতেরো মাস বায়তুল মাকদিসের দিকে মুখ করে সালাত আদায় করেছেন, আর তাঁর ভালো লাগত যেন তাঁর কিবলা হয় বায়তুল্লাহর দিকে। তিনি আসরের সালাত আদায় করলেন, তাঁর সঙ্গে কিছু লোকও আদায় করল। তাদের একজন বেরিয়ে এক মসজিদের লোকদের পাশ দিয়ে যাচ্ছিলেন, তারা তখন রুকুতে। তিনি বললেন, আল্লাহর নামে সাক্ষ্য দিচ্ছি, আমি নবী ﷺ-এর সঙ্গে মক্কার দিকে মুখ করে সালাত আদায় করে এসেছি। তারা যে অবস্থায় ছিল, সে অবস্থাতেই বায়তুল্লাহর দিকে ঘুরে গেল।"
+          },
+          {
+            "en": "The report goes on: those who died on the qiblah before it was turned were men who had been killed; we did not know what to say of them, so Allah revealed: Allah would never let your faith be lost; Allah is Kind and Merciful to the people. Ibn Kathir opens his commentary with this report, noting that al-Bukhari alone has it by this route and Muslim by another. Its close belongs to 2:143.",
+            "bn": "বর্ণনাটি এগিয়ে চলে: কিবলা বদলের আগে যাঁরা আগের কিবলার উপর মারা গিয়েছিলেন, তাঁরা ছিলেন কয়েকজন পুরুষ, যাঁরা নিহত হয়েছিলেন। তাঁদের ব্যাপারে আমরা কী বলব বুঝতে পারছিলাম না। তখন আল্লাহ নাযিল করলেন: আল্লাহ তোমাদের ঈমান কখনো নষ্ট করবেন না, নিশ্চয়ই আল্লাহ মানুষের প্রতি করুণাশীল, পরম দয়ালু। ইবন কাসীর তাঁর তাফসীর এই বর্ণনা দিয়েই শুরু করেন। তিনি জানান, এই সূত্রে এটি শুধু বুখারীতে আছে, আর মুসলিম এনেছেন ভিন্ন সূত্রে। বর্ণনার শেষ অংশটি ২:১৪৩ আয়াতের বিষয়।"
+          },
+          {
+            "en": "What touches this verse comes next in his account: when the change happened, some hypocrites, doubters and disbelievers among the Jews fell into doubt and confusion and said, what is wrong with these people, facing this way, then that? At-Tabari's longer version from al-Bara' adds that the Jews had been pleased to see the Prophet ﷺ praying toward Bayt al-Maqdis, and objected once he turned toward the House.",
+            "bn": "এই আয়াতের সঙ্গে যার যোগ, তা ইবন কাসীরের আলোচনায় আসে এর পরে। পরিবর্তনটা যখন ঘটল, কিছু মুনাফিক, সন্দেহবাদী আর ইয়াহুদিদের মধ্যে যারা কাফির, তারা সংশয় আর বিভ্রান্তিতে পড়ে বলল, এদের হল কী? এই এদিকে মুখ করে, তো এই ওদিকে। বারা (রাঃ) থেকে তাবারীর দীর্ঘতর বর্ণনায় আরও আছে: নবী ﷺ বায়তুল মাকদিসের দিকে সালাত আদায় করছেন দেখে ইয়াহুদিরা খুশি ছিল। তিনি যখন বায়তুল্লাহর দিকে মুখ ফেরালেন, তারা আপত্তি তুলল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Months Counted, Reasons Weighed",
+          "bn": "মাসের হিসাব, কারণের বিচার"
+        },
+        "p": [
+          {
+            "en": "How long was Bayt al-Maqdis faced after the Hijrah? At-Tabari sets the reports side by side. Al-Bara' (RA) says sixteen or seventeen months, the narrator Sufyan unsure which. Sa'id ibn al-Musayyab says sixteen, with the turning two months before Badr. Anas (RA) says nine or ten months, and Mu'adh ibn Jabal (RA) thirteen. Al-Qurtubi adds Abu Hatim al-Busti's count of seventeen months and three days; as-Sa'di gives about a year and a half. No commentator here forces the numbers together, and nothing in the verse depends on which is right.",
+            "bn": "হিজরতের পর কতদিন বায়তুল মাকদিসের দিকে মুখ করা হয়েছিল? তাবারী বর্ণনাগুলো পাশাপাশি রাখেন। বারা (রাঃ) বলেন ১৬ বা ১৭ মাস, কোনটা, তা নিয়ে বর্ণনাকারী সুফিয়ান নিশ্চিত ছিলেন না। সাঈদ ইবনুল মুসাইয়িব বলেন ১৬ মাস, আর কিবলা বদলেছিল বদরের দুই মাস আগে। আনাস (রাঃ) বলেন ৯ বা ১০ মাস, মুআয ইবন জাবাল (রাঃ) বলেন ১৩ মাস। কুরতুবী যোগ করেন আবূ হাতিম বুস্তীর হিসাব: ১৭ মাস ৩ দিন। সাদী বলেন প্রায় দেড় বছর। এখানকার কোনো তাফসীরকার সংখ্যাগুলোকে জোর করে এক করেননি, আর আয়াতের বক্তব্যও এর কোনটা ঠিক তার উপর নির্ভর করে না।"
+          },
+          {
+            "en": "Why Bayt al-Maqdis at all? Al-Qurtubi counts three views. Al-Hasan, with 'Ikrimah and Abu l-'Aliya, held it was the Prophet's ﷺ own judgement. A second view, which al-Qurtubi attributes to at-Tabari, is that he was given the choice and chose it, hoping the Jews would believe; az-Zajjaj adds that it tested the idolaters, who were used to the Ka'bah. The majority, Ibn 'Abbas (RA) among them, held it was by Allah's command, citing 2:143. What was faced in Makkah is also disputed. None of this is settled here. Every view agrees that the turning, when it came, was Allah's command.",
+            "bn": "বায়তুল মাকদিস কেন? কুরতুবী তিনটি মত গোনেন। হাসান বসরী, সঙ্গে ইকরিমা ও আবুল আলিয়া, বলেছেন এটা ছিল নবী ﷺ-এর নিজের বিবেচনা। দ্বিতীয় মত, যা কুরতুবী তাবারীর নামে উল্লেখ করেন: তাঁকে বেছে নেওয়ার সুযোগ দেওয়া হয়েছিল, আর ইয়াহুদিরা ঈমান আনবে এই আশায় তিনি সেটাই বেছে নেন। যাজ্জাজ যোগ করেন, এতে মুশরিকদের পরীক্ষা ছিল, কারণ তারা কাবায় অভ্যস্ত ছিল। আর অধিকাংশের মত, ইবন আব্বাস (রাঃ) যাঁদের একজন: এটা ছিল আল্লাহর হুকুম। প্রমাণ হিসেবে তাঁরা ২:১৪৩ আনেন। মক্কায় কোন দিকে মুখ করা হত, তা নিয়েও মতভেদ আছে। এর কোনোটির মীমাংসা এখানে করা হচ্ছে না। তবে সব মতই একমত যে কিবলা বদল যখন এল, তা এল আল্লাহর হুকুমে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Direction Outside His Dominion",
+          "bn": "তাঁর রাজত্বের বাইরে কোনো দিক নেই"
+        },
+        "p": [
+          {
+            "en": "Qul lillahi l-mashriqu wa l-maghrib: say, to Allah belong the east and the west. Al-Qurtubi calls the sentence a proof set up against them: His is the dominion of the easts and the wests and all between, so He may command a turning toward whatever direction He wills. At-Tabari measures the extent: all that lies between the two limits of the sun's rising and the two limits of its setting, and the whole world between. Al-Muyassar puts it most simply: no direction lies outside His dominion.",
+            "bn": "কুল লিল্লাহিল মাশরিকু ওয়াল মাগরিব: বল, পূর্ব ও পশ্চিম আল্লাহরই। কুরতুবী বাক্যটিকে বলেন তাদের বিরুদ্ধে দাঁড় করানো একটি দলিল। সব পূর্ব, সব পশ্চিম আর এর মাঝের সবকিছুর মালিকানা তাঁর, তাই যেদিকে চান সেদিকে মুখ ফেরানোর হুকুম দেওয়ার অধিকার তাঁর আছে। তাবারী এর বিস্তারটা মেপে দেখান: সূর্য ওঠার দুই প্রান্ত আর অস্ত যাওয়ার দুই প্রান্তের মাঝে যা কিছু আছে, আর তার মাঝের গোটা জগৎ। মুয়াসসার কথাটা সবচেয়ে সহজে বলে: কোনো দিকই তাঁর রাজত্বের বাইরে নয়।"
+          },
+          {
+            "en": "Ibn Kathir turns the proof into a posture. Rule, disposal and command are all Allah's, he says, citing 2:115, wherever you turn, there is the Face of Allah, and 2:177, that righteousness is not turning your faces toward east and west. Obedience lies in carrying out His command: wherever He turns us, we turn, even many times a day toward many directions, for we are His servants. Ma'arif al-Qur'an draws the consequence: neither the Ka'bah nor Bayt al-Maqdis has, by itself, a merit of its own here; a qiblah is not an idol, but the visible form of a command.",
+            "bn": "ইবন কাসীর দলিলটাকে বানিয়ে দেন জীবনের ভঙ্গি। হুকুম, পরিচালনা আর আদেশ, সবই আল্লাহর। সঙ্গে তিনি আনেন ২:১১৫ আয়াতের কথা, তোমরা যেদিকেই মুখ ফেরাও, সেদিকেই আল্লাহর চেহারা, আর ২:১৭৭ আয়াতের কথা, পূর্ব বা পশ্চিমে মুখ ফেরানোতেই নেকি নয়। আনুগত্য মানে তাঁর আদেশ পালন। তিনি যেদিকে ফেরান, আমরা সেদিকে ফিরি, দিনে বহুবার বহু দিকে ফেরালেও, কারণ আমরা তাঁর বান্দা। মাআরিফুল কুরআন এর ফল টেনে বলে: কাবা বা বায়তুল মাকদিস, কোনোটারই এ ব্যাপারে নিজস্ব কোনো শ্রেষ্ঠত্ব নেই। কিবলা কোনো মূর্তি নয়, বরং একটি হুকুমের দৃশ্যমান রূপ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guided to Ibrahim's Direction",
+          "bn": "ইবরাহীমের দিকনির্দেশে পথ"
+        },
+        "p": [
+          {
+            "en": "Yahdi man yasha'u ila siratin mustaqim: He guides whom He wills to a straight path. Al-Qurtubi defines the words, the sirat being the road and the mustaqim the one without crookedness, and reads the clause as pointing to Allah's guiding this community to the qiblah of Ibrahim (AS). At-Tabari reads it the same way, and voices the reply the Prophet ﷺ is to give: Allah has guided us, by facing the Sacred Mosque, to the qiblah of Ibrahim, and has left you astray, O Jews, hypocrites and company of those who associate partners with Allah.",
+            "bn": "ইয়াহদী মাই ইয়াশাউ ইলা সিরাতিম মুস্তাকীম: তিনি যাকে চান সরল পথে চালান। কুরতুবী শব্দদুটোর অর্থ বলে দেন: সিরাত মানে রাস্তা, মুস্তাকীম মানে যাতে কোনো বাঁক নেই। তাঁর মতে অংশটি ইঙ্গিত দেয়, আল্লাহ এই উম্মাহকে ইবরাহীম (আঃ)-এর কিবলার দিকে পথ দেখিয়েছেন। তাবারীও একইভাবে পড়েন। নবী ﷺ যে জবাব দেবেন, তাবারী তা এভাবে বলেন: মাসজিদুল হারামের দিকে মুখ ফেরানোর মাধ্যমে আল্লাহ আমাদের ইবরাহীমের কিবলার পথ দেখিয়েছেন, আর তোমাদের, হে ইয়াহুদি, মুনাফিক আর আল্লাহর সঙ্গে শরিককারীদের দল, পথহারা রেখেছেন।"
+          },
+          {
+            "en": "Ibn Kathir sees in the clause Allah's great care for His Messenger ﷺ and his community: He guided them to the qiblah of Ibrahim, toward the Ka'bah built in the name of Allah alone, the noblest of His houses on earth. As-Sa'di adds that whoever objects to this is objecting to Allah's favour, out of envy and transgression. And he reads He wills alongside the verses that qualify it: guidance has causes, set by Allah's wisdom and justice, and a servant who takes them up attains it, as 5:16 says: by it Allah guides whoever follows His pleasure to the ways of peace.",
+            "bn": "ইবন কাসীর এই অংশে দেখেন তাঁর রাসূল ﷺ ও তাঁর উম্মাহর প্রতি আল্লাহর গভীর যত্ন। তিনি তাদের পথ দেখিয়েছেন ইবরাহীম (আঃ)-এর কিবলার দিকে, সেই কাবার দিকে, যা গড়া হয়েছিল শুধু এক আল্লাহর নামে, পৃথিবীতে তাঁর ঘরগুলোর মধ্যে সবচেয়ে সম্মানিত। সাদী যোগ করেন, এতে যে আপত্তি তোলে, সে আসলে আপত্তি তোলে আল্লাহর অনুগ্রহের বিরুদ্ধে, হিংসা আর সীমালঙ্ঘন থেকে। আর যাকে চান কথাটিকে তিনি পড়েন সেই আয়াতগুলোর সঙ্গে মিলিয়ে, যেগুলো একে ব্যাখ্যা করে। হিদায়াতের কিছু কারণ আছে, যা আল্লাহর হিকমত ও ইনসাফ থেকে নির্ধারিত। বান্দা সেগুলো ধরলে হিদায়াত পায়, যেমন ৫:১৬ বলে: যে আল্লাহর সন্তুষ্টি খোঁজে, এর দ্বারা আল্লাহ তাকে শান্তির পথে চালান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reply Given Anyway",
+          "bn": "জবাবের দরকার ছিল না, তবু এল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di notices something in the verse's economy. The word sufaha' alone already answered them, and was reason enough to pay their talk no attention, since a sensible person does not attend to a fool's objection or give it his mind. Yet Allah did not leave the doubt standing. He removed it and laid it bare, because of what might trouble some hearts, and gave the Prophet ﷺ a reply to speak. On this reading the reply serves the hearts an objection might reach more than it serves the objectors.",
+            "bn": "আয়াতের মিতব্যয়িতায় সাদী একটা জিনিস লক্ষ করেন। শুধু সুফাহা শব্দটাই তাদের জবাব হিসেবে যথেষ্ট ছিল, তাদের কথায় কান না দেওয়ার জন্যও। বুদ্ধিমান মানুষ নির্বোধের আপত্তিতে মন দেয় না, সেটা নিয়ে মাথা ঘামায় না। তবু আল্লাহ সংশয়টাকে দাঁড়িয়ে থাকতে দেননি। কিছু মনে এ আপত্তি খটকা জাগাতে পারে, তাই তিনি সংশয়টা দূর করলেন, খুলে দেখালেন, আর নবী ﷺ-এর মুখে তুলে দিলেন একটি জবাব। এভাবে পড়লে জবাবটা আপত্তিকারীদের জন্য যতটা, তার চেয়ে বেশি সেই হৃদয়গুলোর জন্য, যেখানে আপত্তিটা গিয়ে পৌঁছাতে পারে।"
+          },
+          {
+            "en": "He then states the rule the verse shows: only a fool, ignorant and stubborn, objects to Allah's rulings, while the sound believer receives them with acceptance and submission, citing 33:36, 4:65 and 24:51. Ma'arif al-Qur'an reaches the same place: rectitude lies in obeying each command without demur. So the verse asks a reader now which way he faces when a comment comes about a ruling whose reason he was never given: toward the command, or toward the commentator. The east and the west were never the issue. The issue is whether I turn when He turns me.",
+            "bn": "এরপর তিনি সেই নিয়মটা বলেন, যা আয়াতটি দেখিয়ে দেয়। আল্লাহর বিধানে আপত্তি তোলে শুধু অজ্ঞ, একগুঁয়ে নির্বোধ। আর বুদ্ধিমান মুমিন তা গ্রহণ করে, মেনে নেয়, মাথা নোয়ায়। এর পক্ষে তিনি আনেন ৩৩:৩৬, ৪:৬৫ ও ২৪:৫১। মাআরিফুল কুরআনও একই জায়গায় পৌঁছায়: সঠিক পথ হল প্রতিটি হুকুম দ্বিধা ছাড়া মেনে চলা। তাই আজকের পাঠকের কাছে আয়াতটির প্রশ্ন: যে বিধানের কারণ আপনাকে কখনো বলা হয়নি, তা নিয়ে কেউ মন্তব্য করলে আপনি কোন দিকে মুখ করে থাকেন, হুকুমের দিকে, নাকি মন্তব্যকারীর দিকে? পূর্ব আর পশ্চিম কখনো আসল প্রশ্ন ছিল না। আসল প্রশ্ন হল, তিনি যখন ফেরান, আমি ফিরি কি না।"
+          }
+        ]
+      }
+    ]
+  },
   "2:143-144": {
     "sections": [
       {

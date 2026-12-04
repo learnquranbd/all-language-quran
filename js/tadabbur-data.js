@@ -41705,6 +41705,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No relative, ransom, intercessor or helper will pay what you owe on that Day; settle your debts to Allah and to people while you still can.",
     "lessonBn": "সেদিন কোনো আত্মীয়, মুক্তিপণ, সুপারিশকারী বা সাহায্যকারী আপনার দেনা শোধ করবে না। আল্লাহর আর মানুষের পাওনা এখনই মিটিয়ে নিন, সময় থাকতে।"
+  },
+  "2:142": {
+    "reflectionEn": "The direction of prayer is about to change, and the objection is announced before anyone has voiced it: the foolish among the people will say, what turned them from the qiblah they used to face? One word, foolish, might have been reply enough. Yet a reply follows anyway: the east and the west belong to Allah, and He guides whom He wills to a straight path. No direction is holy by itself. What makes a place the qiblah is that He commanded it, so the real question was never which way, but who gives the order. When a command of His asks me to turn from what I am used to, do I turn, or do I first demand the reason?",
+    "reflectionBn": "সালাতের দিক বদলাতে যাচ্ছে। কেউ মুখ খোলার আগেই আপত্তিটা জানিয়ে দেওয়া হল: মানুষের মধ্যে যারা নির্বোধ, তারা বলবে, যে কিবলার দিকে এরা মুখ করত, তা থেকে এদের কিসে ফেরাল? নির্বোধ, এই একটা শব্দেই জবাব হয়ে যেতে পারত। তবু জবাব এল: পূর্ব আর পশ্চিম আল্লাহরই, তিনি যাকে চান সরল পথে চালান। কোনো দিক নিজে থেকে পবিত্র নয়। কোনো জায়গা কিবলা হয় কারণ তিনি সেদিকে মুখ করতে বলেছেন। তাই আসল প্রশ্ন কখনো ছিল না কোন দিকে, প্রশ্ন ছিল হুকুমটা কার। তাঁর কোনো হুকুম যখন আমাকে অভ্যাসের দিক থেকে ঘুরে দাঁড়াতে বলে, আমি কি ঘুরে দাঁড়াই? নাকি আগে কারণ জানতে চাই?",
+    "pointsEn": [
+      "Which ruling of the religion do I keep at arm's length because nobody has yet told me the reason behind it?",
+      "When people mock a practice of faith that I keep, do I let their comments decide how I feel about it?",
+      "Have I treated a place, a habit or a custom as holy in itself, forgetting that whatever worth it has came from His command?",
+      "Which criticism of my faith have I already been told to expect, and am I ready to hear it without being shaken?",
+      "Guidance is His to give: am I doing the things that make a person ready to receive it, or only waiting for it to arrive?"
+    ],
+    "pointsBn": [
+      "দ্বীনের কোন বিধানকে আমি দূরে সরিয়ে রেখেছি শুধু এই কারণে যে এর পেছনের যুক্তি এখনো কেউ আমাকে বুঝিয়ে বলেনি?",
+      "ঈমানের যে আমল আমি করি, তা নিয়ে লোকে ঠাট্টা করলে আমার মনের ভাব কি তাদের কথাই ঠিক করে দেয়?",
+      "কোনো জায়গা, অভ্যাস বা রীতিকে কি আমি নিজে থেকেই পবিত্র ভেবে বসেছি, ভুলে গিয়ে যে তার যা মূল্য তা এসেছে তাঁর হুকুম থেকে?",
+      "আমার ঈমান নিয়ে কোন সমালোচনার কথা আমাকে আগেই জানিয়ে রাখা হয়েছে? সেটা কানে এলে না টলে শোনার জন্য আমি কি তৈরি?",
+      "হিদায়াত দেওয়ার মালিক তিনিই। যে কাজগুলো মানুষকে তা পাওয়ার উপযুক্ত করে, আমি কি সেগুলো করছি, নাকি শুধু বসে অপেক্ষা করছি?"
+    ],
+    "lessonEn": "Every direction belongs to Allah: turn where He commands without waiting to be given reasons, and let the objections of others steady you rather than shake you.",
+    "lessonBn": "সব দিকই আল্লাহর। কারণ জানার অপেক্ষা না করে তিনি যেদিকে বলেন সেদিকে ঘুরে দাঁড়ান, আর অন্যদের আপত্তি যেন আপনাকে টলাতে না পারে, বরং আরও দৃঢ় করে।"
   }
 };
 
