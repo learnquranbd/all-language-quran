@@ -41725,6 +41725,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every direction belongs to Allah: turn where He commands without waiting to be given reasons, and let the objections of others steady you rather than shake you.",
     "lessonBn": "সব দিকই আল্লাহর। কারণ জানার অপেক্ষা না করে তিনি যেদিকে বলেন সেদিকে ঘুরে দাঁড়ান, আর অন্যদের আপত্তি যেন আপনাকে টলাতে না পারে, বরং আরও দৃঢ় করে।"
+  },
+  "2:200": {
+    "reflectionEn": "The rites are over. The pilgrims have stood at Arafat, thrown their stones and made their sacrifice. In the old days this was the hour for boasting: my father fed the crowds, my father fought the tribes. The verse keeps the habit of remembering and turns it towards its rightful object. Remember Allah as you used to remember your fathers, or with greater remembrance. Then it sorts the people who ask. Some say only, Our Lord, give us in this world, and the Hereafter never enters their prayer; such a one has no share there. Nothing here forbids asking for worldly needs, since the very next verse asks for them too. The question is what my prayers leave out once the great act of worship is done.",
+    "reflectionBn": "হজের আমল শেষ। হাজিরা আরাফাতে দাঁড়িয়েছেন, পাথর মেরেছেন, কুরবানি করেছেন। জাহিলি যুগে ঠিক এই সময়টা ছিল বড়াইয়ের: আমার বাবা দলে দলে লোক খাওয়াতেন, আমার বাবা গোত্রের পর গোত্রের সঙ্গে লড়েছেন। আয়াতটি স্মরণ করার অভ্যাসটা রেখে দেয়, শুধু তার মুখ ঘুরিয়ে দেয় আসল প্রাপকের দিকে: বাপ-দাদাকে যেভাবে স্মরণ করতে, আল্লাহকে সেভাবে স্মরণ করো, বরং তার চেয়েও বেশি। তারপর যারা চায়, তাদের আলাদা করে দেখায়। কেউ শুধু বলে, হে আমাদের রব, আমাদের দুনিয়াতেই দাও। আখিরাত তার দোয়ায় জায়গাই পায় না, আর আখিরাতে তার কোনো ভাগও নেই। দুনিয়ার প্রয়োজন চাওয়া এখানে নিষেধ নয়, ঠিক পরের আয়াতের দোয়াতেও দুনিয়ার কল্যাণ আছে। প্রশ্নটা অন্যখানে: বড় একটা ইবাদত শেষ হওয়ার পর আমার দোয়া থেকে কী বাদ পড়ে যায়?",
+    "pointsEn": [
+      "When I finish an act of worship, does my remembrance of Allah carry on, or does my attention go straight back to my own affairs?",
+      "Whose name do I speak with the most pride and warmth, and how does my mention of Allah compare with it?",
+      "If someone read my last ten prayers, what would they conclude I hope for after death?",
+      "Do I feel an anger when my family is insulted that I never feel when Allah is disobeyed?",
+      "Have I taken an answered prayer as proof that Allah is pleased with me, without looking at what I asked for?"
+    ],
+    "pointsBn": [
+      "কোনো ইবাদত শেষ করার পর আমার জিকির কি চলতে থাকে, নাকি মন সঙ্গে সঙ্গে নিজের কাজকর্মে ফিরে যায়?",
+      "কার নাম আমি সবচেয়ে গর্ব আর আবেগ নিয়ে উচ্চারণ করি? তার পাশে আল্লাহর জিকির কোথায় দাঁড়ায়?",
+      "আমার শেষ দশটা দোয়া কেউ পড়লে সে কী ভাববে, মৃত্যুর পরের জন্য আমি কী আশা করি?",
+      "পরিবারকে কেউ গালি দিলে যে রাগ আমার হয়, আল্লাহর নাফরমানি দেখলে কি সে রাগের কিছুও হয়?",
+      "দোয়া কবুল হয়েছে দেখে কি ধরে নিয়েছি আল্লাহ আমার উপর খুশি, অথচ কী চেয়েছিলাম তা একবারও ভেবে দেখিনি?"
+    ],
+    "lessonEn": "When an act of worship is done, keep remembering Allah more than you remember anyone else, and let your prayers ask for the Hereafter as well as this world.",
+    "lessonBn": "ইবাদত শেষ হলেও আল্লাহকে স্মরণ করতে থাকুন, অন্য যে কারও চেয়ে বেশি। আর আপনার দোয়ায় দুনিয়ার পাশাপাশি আখিরাতও যেন থাকে।"
   }
 };
 

@@ -11859,6 +11859,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:200": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Hour After the Sacrifice",
+          "bn": "কুরবানির পরের প্রহর"
+        },
+        "p": [
+          {
+            "en": "Fa-idha qadaytum manasikakum fa-dhkuru llaha ka-dhikrikum aba'akum aw ashadda dhikra: and when you have completed your rites, remember Allah as you remember your fathers, or with greater remembrance. The verse stands near the close of the hajj passage that 2:196 opened. 2:198 and 2:199 have spoken of the departure from Arafat, remembrance at al-Mash'ar al-Haram and pressing on from where the people press on. This verse speaks once that work is done; 2:203 then gives the counted days.",
+            "bn": "ফাইযা কাদাইতুম মানাসিকাকুম ফাযকুরুল্লাহা কাযিকরিকুম আবাআকুম আও আশাদ্দা যিকরা: আর যখন তোমরা তোমাদের হজের আমলগুলো শেষ করবে, তখন আল্লাহকে স্মরণ করো, যেমন তোমরা বাপ-দাদাদের স্মরণ করতে, বরং তার চেয়েও বেশি। ২:১৯৬ যে হজের আলোচনা শুরু করেছিল, এ আয়াত তার শেষ প্রান্তে। ২:১৯৮ ও ২:১৯৯ বলেছে আরাফাত থেকে ফেরা, মাশআরুল হারামে জিকির আর সবাই যেখান থেকে রওনা হয় সেখান থেকে রওনা হওয়ার কথা। সে কাজ শেষ হলে এ আয়াত হাজিদের সঙ্গে কথা বলে। এর পরের গোনা দিনগুলোর কথা আসবে ২:২০৩ আয়াতে।"
+          },
+          {
+            "en": "What does qadaytum mean here? Al-Qurtubi glosses it as performed and finished, and supports that with 62:10, where the same verb says the Friday prayer is over. On manasik the commentators divide. Mujahid, in at-Tabari's report 3845 and in al-Qurtubi, says the word means the sacrifices, the shedding of blood. At-Tabari adopts that sense: when you have finished your hajj and slaughtered your offerings. Al-Baghawi agrees, and he places the moment after the stoning of Jamrat al-'Aqabah and the settling at Mina.",
+            "bn": "কাদাইতুম শব্দের অর্থ কী? কুরতুবী বলেন, আদায় করেছ এবং শেষ করেছ। সমর্থনে তিনি আনেন ৬২:১০, যেখানে একই ক্রিয়া জুমার নামাজ শেষ হওয়ার খবর দেয়। মানাসিক শব্দ নিয়ে তাফসীরকারদের মত দুই দিকে যায়। তাবারীর ৩৮৪৫ নম্বর বর্ণনায় এবং কুরতুবীতে মুজাহিদ বলেন, এর মানে কুরবানির জবাই, রক্ত প্রবাহিত করা। তাবারী নিজেও এ অর্থ নেন: যখন হজ শেষ করে তোমাদের কুরবানির পশু জবাই করেছ। বাগাভী একমত, আর সময়টাও তিনি চিনিয়ে দেন: জামরাতুল আকাবায় পাথর মারা এবং মিনায় থিতু হওয়ার পর।"
+          },
+          {
+            "en": "Al-Qurtubi records a second view, introduced with it is said: manasik means the rites of hajj in general, and he ties it to the Prophet's ﷺ words about taking the rites from him. Muslim records the saying from Jabir (RA), who saw the Prophet ﷺ stoning from his mount on the Day of Sacrifice and saying: Learn your rituals (by seeing me performing them), for I do not know whether I would be performing Hajj after this Hajj of mine (Muslim 1297). It is a general narration about the rites and is not attached to this verse.",
+            "bn": "কুরতুবী আরেকটি মত আনেন 'বলা হয়' কথাটি দিয়ে: মানাসিক মানে হজের সব আমল। এর সঙ্গে তিনি জুড়ে দেন নবী ﷺ-এর সেই কথা, যেখানে তিনি হজের নিয়ম তাঁর কাছ থেকে নিতে বলেছেন। মুসলিম কথাটি এনেছেন জাবির (রাঃ) থেকে। তিনি দেখেছেন, কুরবানির দিন নবী ﷺ বাহনের পিঠে বসে পাথর মারছেন আর বলছেন: তোমরা (আমাকে দেখে) তোমাদের হজের নিয়ম শিখে নাও, কারণ আমি জানি না, আমার এই হজের পর আর হজ করতে পারব কি না (মুসলিম ১২৯৭)। এটি হজের নিয়ম নিয়ে সাধারণ বর্ণনা, এ আয়াতের সঙ্গে যুক্ত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Boasts at the Season's Close",
+          "bn": "মৌসুম শেষের বড়াই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens by saying the people of interpretation differed over what that remembrance of fathers was. The first answer, which al-Qurtubi calls the view of most commentators, is boasting. Sa'id ibn Jubayr reports from Ibn 'Abbas (RA), in Ibn Kathir, that in the Jahiliyyah people would stand during the season and a man would say: my father used to feed people, carry others' burdens and pay blood money. They had no remembrance except their fathers' deeds.",
+            "bn": "তাবারী শুরুতেই বলেন, বাপ-দাদার সেই স্মরণ কেমন ছিল, তা নিয়ে তাফসীরবিদদের মতভেদ আছে। প্রথম উত্তর বড়াই, আর কুরতুবীর ভাষায় এটাই অধিকাংশ মুফাসসিরের মত। ইবন কাসীরে সাঈদ ইবন জুবাইর বর্ণনা করেন ইবন আব্বাস (রাঃ) থেকে: জাহিলি যুগে লোকেরা হজের মৌসুমে দাঁড়াত, আর কেউ বলত, আমার বাবা মানুষকে খাওয়াতেন, অন্যের বোঝা কাঁধে নিতেন, রক্তপণ শোধ করতেন। বাপ-দাদার কীর্তি ছাড়া তাদের মুখে আর কোনো জিকির ছিল না।"
+          },
+          {
+            "en": "At-Tabari carries the same picture through many hands. Anas (RA), in report 3847, gives the boasts themselves: my father fed people, my father struck with the sword, my father sheared the forelocks of such-and-such a tribe. Mujahid says that once they finished their rites they stood at the Jamrah and recalled their fathers' deeds. Qatadah has them sitting in circles at Mina, an orator holding forth and a storyteller telling tales. Ibn Kathir adds that Ibn Abi Hatim relays the same from a long list of Successors.",
+            "bn": "তাবারী একই ছবি আনেন বহু সূত্রে। ৩৮৪৭ নম্বর বর্ণনায় আনাস (রাঃ) বড়াইয়ের কথাগুলোই তুলে দেন: আমার বাবা মানুষ খাওয়াতেন, আমার বাবা তলোয়ার চালাতেন, আমার বাবা অমুক গোত্রের লোকদের কপালের চুল কেটে নিয়েছিলেন। মুজাহিদ বলেন, আমল শেষ করে তারা জামরার কাছে দাঁড়াত আর বাপ-দাদার কীর্তি স্মরণ করত। কাতাদার বর্ণনায় তারা মিনায় গোল হয়ে বসত। একজন বক্তৃতা দিত, আরেকজন কিসসা শোনাত। ইবন কাসীর যোগ করেন, ইবন আবী হাতিম তাবিঈদের লম্বা এক তালিকা থেকে একই কথা বর্ণনা করেছেন।"
+          },
+          {
+            "en": "The reports do not agree on the place. Mujahid also names the Day of Sacrifice, Sa'id ibn Jubayr and 'Ikrimah say it happened while they stood at Arafah, and Abu Wa'il and al-Baghawi put them at the House. What they share is the scene: a crowd at the end of the pilgrimage, filling the air with ancestral generosity and courage. Ma'arif al-Qur'an pictures gatherings for poetry in praise of forefathers, empty of the remembrance of Allah.",
+            "bn": "জায়গা নিয়ে বর্ণনাগুলো এক নয়। মুজাহিদ কুরবানির দিনের কথাও বলেন। সাঈদ ইবন জুবাইর ও ইকরিমা বলেন, আরাফায় অবস্থানের সময়। আবু ওয়াইল ও বাগাভী তাদের দাঁড় করান কাবার কাছে। তবে ছবিটা সবার এক: হজের শেষে জমায়েত মানুষ, বাতাস ভরে আছে পূর্বপুরুষের দানশীলতা আর বীরত্বের গল্পে। মাআরিফুল কুরআন এমন মজলিসের কথা বলে, যেখানে বাপ-দাদার প্রশংসায় কবিতা পড়া হতো, আল্লাহর জিকির থাকত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As a Child Calls Its Parents",
+          "bn": "শিশু যেমন মা-বাবাকে ডাকে"
+        },
+        "p": [
+          {
+            "en": "Others read the comparison differently. 'Ata', as at-Tabari reports him through Ibn Jurayj, said it is the child's cry: Abah! Ummah! Father! Mother! In another of at-Tabari's chains 'Ata' describes the child who keeps his father and mother on his tongue. Ad-Dahhak and ar-Rabi' ibn Anas say it is the remembrance sons make of their fathers, and at-Tabari carries the same from Ibn 'Abbas (RA) by the chain Ibn Kathir identifies as al-'Awfi's.",
+            "bn": "আরেক দল তুলনাটা পড়েছেন অন্যভাবে। ইবন জুরাইজের সূত্রে তাবারী আতার কথা আনেন: এ হলো শিশুর ডাক, আব্বা! আম্মা! তাবারীর আরেক সূত্রে আতা বলেন সেই শিশুর কথা, যার মুখে সারাক্ষণ বাবা-মায়ের নাম। দাহহাক ও রাবী ইবন আনাসের মতে এ হলো বাবাদের প্রতি সন্তানদের স্মরণ। তাবারী একই কথা আনেন ইবন আব্বাস (রাঃ) থেকেও, যে সূত্রকে ইবন কাসীর আওফীর সূত্র বলে চিনিয়ে দেন।"
+          },
+          {
+            "en": "Al-Qurtubi draws out what the image asks of the believer: call on Him for help and take refuge in Him, as you did with your fathers when you were small. Al-Baghawi notices something about early childhood. A child's first words are full of its father and no one else; so remember Allah, and no one besides Him, as a small child names its father, or more. Ma'arif al-Qur'an, citing other commentators, adds the adult's side: grown and reasoning, a person depends on Allah far more than any child depended on a father.",
+            "bn": "ছবিটা মুমিনের কাছে কী চায়, কুরতুবী তা খুলে বলেন: তাঁর কাছে সাহায্য চাও, তাঁর আশ্রয়ে ছুটে যাও, ছোটবেলায় যেমন বাবা-মায়ের কাছে ছুটে যেতে। বাগাভী শৈশবের একটা জিনিস খেয়াল করেন। শিশু প্রথম যখন কথা বলে, তার মুখে থাকে শুধু বাবার নাম, আর কারও নয়। তেমনি আল্লাহকে স্মরণ করো, তিনি ছাড়া আর কাউকে নয়, ছোট শিশু যেমন বাবাকে ডাকে, বরং তার চেয়েও বেশি। মাআরিফুল কুরআন অন্য মুফাসসিরদের বরাতে বড়দের দিকটা যোগ করে: বড় হয়ে, বুদ্ধি পেকে মানুষ আল্লাহর উপর যতটা নির্ভর করে, শিশু বাবার উপর কখনো ততটা নির্ভর করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angrier for What Is His",
+          "bn": "তাঁর জন্য রাগ বেশি"
+        },
+        "p": [
+          {
+            "en": "A third reading, which al-Qurtubi gives to an unnamed group, takes the likeness to be loyalty. You speak well of your fathers when one of them is slighted, you guard their name and defend them; so honour Allah in the same way, defend what He has made sacred, and push back whoever would bring partners into His religion and its rites. Al-Qurtubi and al-Baghawi both relay an exchange with Ibn 'Abbas (RA) that puts this reading into a single sentence.",
+            "bn": "কুরতুবীতে তৃতীয় একটি ব্যাখ্যা আছে, যা তিনি নাম না করে একটি দলের কথা বলে আনেন। তাঁদের মতে তুলনাটা আনুগত্যের। বাপ-দাদার কাউকে কেউ ছোট করলে তোমরা তাঁদের ভালো কথা বলো, তাঁদের সম্মান আগলে রাখো, তাঁদের পক্ষে দাঁড়াও। তেমনি আল্লাহর মর্যাদা রক্ষা করো, তিনি যা পবিত্র করেছেন তার পক্ষে দাঁড়াও। আর যে তাঁর দ্বীনে ও তাঁর নিদর্শনে শিরক ঢোকাতে চায়, তাকে রুখে দাও। কুরতুবী ও বাগাভী দুজনেই ইবন আব্বাস (রাঃ)-এর সঙ্গে একটি কথোপকথন আনেন, যা এ ব্যাখ্যাকে এক বাক্যে ধরে ফেলে।"
+          },
+          {
+            "en": "In al-Qurtubi the questioner is Abu l-Jawza'; in al-Baghawi he is unnamed. The objection ran: a man nowadays may go a whole day without mentioning his father, so what does the verse mean? Ibn 'Abbas answered that it is not like that. Rather, it is that you are angrier for Allah when He is disobeyed than you are for your parents when they are insulted. At-Tabari records yet another reading from as-Suddi: at Mina a man would pray naming only his father, saying his father had a great tent, a huge bowl and much wealth, so give me what You gave him.",
+            "bn": "কুরতুবীতে প্রশ্নকারী আবুল জাওযা, বাগাভীতে তাঁর নাম নেই। আপত্তিটা ছিল এই: আজকাল মানুষ সারা দিন বাবার নাম একবারও মুখে আনে না, তাহলে আয়াতের মানে কী? ইবন আব্বাস (রাঃ) বললেন, ব্যাপারটা তেমন নয়। বরং মানে হলো, বাবা-মাকে কেউ গালি দিলে তোমার যে রাগ হয়, আল্লাহর নাফরমানি হলে তাঁর জন্য তার চেয়েও বেশি রাগ হওয়া। তাবারী সুদ্দী থেকে আরেকটি ব্যাখ্যাও আনেন। মিনায় লোকে দোয়া করত শুধু বাবার নাম নিয়ে: আমার বাবার তাঁবু ছিল বিশাল, খাবারের পাত্র মস্ত বড়, ধনসম্পদ অঢেল, তাঁকে যা দিয়েছ আমাকেও তা দাও।"
+          },
+          {
+            "en": "At-Tabari then states his own preference. Allah commanded the believers, after their rites, to remember Him through obedience, submission to His command and worship. That remembrance may well be the takbir He ordered for the counted days in 2:203, since no other remembrance became binding only once the rites were over. He urged them to keep it up as children keep their fathers' memory, humbly and with entreaty for their needs, as a child pleads with its parent, or more, because every blessing they and their fathers had came from Him.",
+            "bn": "এরপর তাবারী নিজের পছন্দের মত জানান। আল্লাহ মুমিনদের আদেশ দিয়েছেন, আমল শেষ হলে আনুগত্য দিয়ে, তাঁর হুকুমের সামনে নত হয়ে আর ইবাদত করে তাঁকে স্মরণ করতে। এ জিকির হতে পারে সেই তাকবীর, যার আদেশ ২:২০৩ গোনা দিনগুলোর জন্য দিয়েছে, কারণ আমল শেষ হওয়ার পরই নতুন করে ফরজ হওয়া জিকির এটি ছাড়া আর নেই। সন্তান যেমন বাবার স্মৃতি আঁকড়ে থাকে, তেমনি বিনয় নিয়ে, নিজের প্রয়োজনে কাকুতি-মিনতি করে, শিশু যেমন বাবার কাছে আবদার করে, বরং তার চেয়েও বেশি করে এ জিকির ধরে রাখতে তিনি উৎসাহ দিয়েছেন। কারণ তাদের আর তাদের বাপ-দাদার সব নিয়ামত তাঁরই কাছ থেকে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Or That Means More",
+          "bn": "যে 'অথবা' মানে আরও বেশি"
+        },
+        "p": [
+          {
+            "en": "Aw ashadda dhikra: or with greater remembrance. Is or a sign of doubt here? Ibn Kathir says plainly that it is not. The aw here confirms the likeness and then lifts it: as much, or more than that. He sets the phrase beside four others built the same way: hearts like stones or harder still in 2:74, fearing people as one fears Allah or more in 4:77, a hundred thousand or more in 37:147, and two bows' length or nearer in 53:9.",
+            "bn": "আও আশাদ্দা যিকরা: অথবা আরও বেশি স্মরণ। 'অথবা' কি এখানে সংশয় বোঝায়? ইবন কাসীর সোজাসুজি বলেন, না। এখানে 'আও' আগে তুলনাটা পাকা করে, তারপর তাকে ছাড়িয়ে যায়: এতটা, কিংবা এর চেয়েও বেশি। একই গড়নের আরও চারটি বাক্য তিনি পাশে রাখেন। ২:৭৪ আয়াতে পাথরের মতো, অথবা আরও কঠিন হৃদয়। ৪:৭৭ আয়াতে আল্লাহকে ভয় করার মতো, অথবা তার চেয়েও বেশি মানুষকে ভয়। ৩৭:১৪৭ আয়াতে এক লাখ, অথবা তার বেশি। ৫৩:৯ আয়াতে দুই ধনুকের ব্যবধান, অথবা আরও কাছে।"
+          },
+          {
+            "en": "Al-Baghawi reads it the same way, glossing the word as and more, indeed more. Ibn Kathir names the purpose of the whole clause: an urging to remember Allah much. Al-Baghawi also gives a reason why the comparison runs in Allah's favour. He explains the command as Allah telling them to remember Him, because He is the One who did all that for them and for their fathers and was good to both. The generosity the poets praised was His gift to begin with.",
+            "bn": "বাগাভীও একইভাবে পড়েন। তাঁর ব্যাখ্যায় শব্দটির মানে: এবং আরও বেশি, বরং আরও বেশি। পুরো বাক্যাংশের উদ্দেশ্য ইবন কাসীর নাম ধরে বলেন: বেশি বেশি আল্লাহর জিকিরে উৎসাহ দেওয়া। তুলনাটা কেন আল্লাহর দিকে ভারী, বাগাভী তার কারণও দেখান। তাঁর ব্যাখ্যায় আদেশটির মর্ম এই: আল্লাহকে স্মরণ করো, কারণ তোমাদের জন্য আর তোমাদের বাপ-দাদার জন্য ওসব তিনিই করেছেন, দুই দলের প্রতিই তিনি অনুগ্রহ করেছেন। কবিরা যে দানশীলতার গান গাইত, সেটাও শুরু থেকেই ছিল তাঁর দান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Camels, Rain and Victory",
+          "bn": "উট, বৃষ্টি আর বিজয়"
+        },
+        "p": [
+          {
+            "en": "Fa-mina n-nasi man yaqulu rabbana atina fi d-dunya, wa ma lahu fi l-akhirati min khalaq: and among the people is he who says, Our Lord, give us in this world, and he has no share in the Hereafter. Who is meant? Al-Qurtubi and al-Baghawi both say the idolaters. Al-Qurtubi cites Abu Wa'il, as-Suddi and Ibn Zayd for the picture: the Arabs of the Jahiliyyah prayed only for worldly interests, camels, sheep and victory over the enemy, because they did not know the Hereafter or believe in it.",
+            "bn": "ফামিনান নাসি মান ইয়াকূলু রাব্বানা আতিনা ফিদ দুনইয়া, ওয়ামা লাহু ফিল আখিরাতি মিন খালাক: মানুষের মধ্যে কেউ বলে, হে আমাদের রব, আমাদের দুনিয়াতেই দাও। আখিরাতে তার কোনো ভাগ নেই। এরা কারা? কুরতুবী ও বাগাভী দুজনেই বলেন, মুশরিকরা। কুরতুবী ছবিটা আঁকেন আবু ওয়াইল, সুদ্দী ও ইবন যায়দের বরাতে। জাহিলি যুগের আরবরা শুধু দুনিয়ার স্বার্থের জন্য দোয়া করত: উট, ছাগল-ভেড়া আর শত্রুর উপর জয়। আখিরাত তারা চিনত না, তাতে বিশ্বাসও করত না।"
+          },
+          {
+            "en": "At-Tabari's reports supply the words they used. Abu Wa'il has them saying: give us sheep, give us camels. Anas (RA), in report 3870, says they circled the House naked and prayed for rain and for victory over their enemy. Mujahid says they asked for victory and provision and nothing for the Hereafter. Ibn Kathir relays Sa'id ibn Jubayr's report from Ibn 'Abbas (RA) of Bedouins who came to the place of standing asking for a year of rain, plenty and good births, and mentioned nothing of the Hereafter.",
+            "bn": "তারা কী বলত, তাবারীর বর্ণনাগুলোতে সেই কথাও আছে। আবু ওয়াইলের বর্ণনায় তারা বলত: আমাদের ছাগল দাও, আমাদের উট দাও। ৩৮৭০ নম্বর বর্ণনায় আনাস (রাঃ) বলেন, তারা উলঙ্গ হয়ে কাবা তাওয়াফ করত আর বৃষ্টি ও শত্রুর বিরুদ্ধে জয় চাইত। মুজাহিদ বলেন, তারা চাইত বিজয় আর রিজিক, আখিরাতের জন্য কিছুই না। ইবন কাসীর সাঈদ ইবন জুবাইরের মাধ্যমে ইবন আব্বাস (রাঃ) থেকে কিছু বেদুইনের কথা আনেন। তারা অবস্থানস্থলে এসে দোয়া করত: বছরটা যেন হয় বৃষ্টির, ফসলের আর ভালো প্রসবের। আখিরাতের কোনো কথাই তারা তুলত না।"
+          },
+          {
+            "en": "Qatadah widens the frame beyond a single era: this is a servant whose intention was this world; for it he worked and for it he toiled, in at-Tabari's report 3873 and in al-Baghawi. At-Tafsir al-Muyassar describes a party who make this world their whole concern and pray for health, wealth and children alone. Khalaq means a share, as at-Tabari, al-Qurtubi and Ibn Kathir all gloss it, and al-Muyassar and as-Sa'di give the reason the share is empty: they turned away from the Hereafter and confined their aim to this world.",
+            "bn": "কাতাদা ছবিটাকে এক যুগের বাইরে নিয়ে যান: এ এমন বান্দা, যার নিয়ত ছিল দুনিয়া। তার জন্যই সে খেটেছে, তার জন্যই কষ্ট করেছে। কথাটি আছে তাবারীর ৩৮৭৩ নম্বর বর্ণনায় এবং বাগাভীতে। তাফসীরে মুয়াসসার এমন এক দলের কথা বলে, যাদের সব চিন্তা দুনিয়া ঘিরে, দোয়ায় তারা চায় শুধু সুস্থতা, সম্পদ আর সন্তান। খালাক মানে ভাগ, তাবারী, কুরতুবী ও ইবন কাসীর সবাই এভাবেই বলেন। ভাগটা কেন শূন্য, মুয়াসসার ও সা'দী তার কারণ বলেন: তারা আখিরাত থেকে মুখ ফিরিয়েছে, নিজেদের লক্ষ্য দুনিয়াতেই আটকে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Warning Reaches",
+          "bn": "সতর্কবাণী যত দূর পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "Does the warning stop with the idolaters? Al-Qurtubi holds that it can reach a believer too, if he confines his prayers to this world; on that reading, he says, no share means no share like that of a person who asks for the Hereafter. In Ibn Kathir, Allah directs people to call on Him after much remembrance, since that is a time when an answer is likely, and the censure of whoever asks only for this world is meant to deter anyone from resembling him.",
+            "bn": "সতর্কবাণী কি মুশরিকদের কাছেই থেমে যায়? কুরতুবীর মতে মুমিনের কাছেও তা পৌঁছাতে পারে, যদি সে দোয়াকে দুনিয়ার মধ্যেই আটকে রাখে। তিনি বলেন, এ অর্থে 'কোনো ভাগ নেই' মানে আখিরাত-চাওয়া মানুষের মতো ভাগ নেই। ইবন কাসীরের ব্যাখ্যায়, বেশি বেশি জিকিরের পর আল্লাহ দোয়ার দিকে পথ দেখান, কারণ তখন কবুলের আশা বেশি। আর যে শুধু দুনিয়া চায়, তার নিন্দা করা হয়েছে যাতে কেউ তার মতো না হয়।"
+          },
+          {
+            "en": "All people ask Allah for what they want and ask Him to turn harm away, says as-Sa'di, but their aims differ. This verse, in his reading, shows that Allah answers the prayer of every caller, Muslim or disbeliever or sinner. Yet His answering a prayer is no proof of His love for the person who prayed, or of that person's nearness to Him, except where what was asked concerned the Hereafter and the needs of the religion.",
+            "bn": "সা'দীর ভাষায়, সব মানুষই আল্লাহর কাছে নিজের চাওয়া চায়, ক্ষতি দূর করার আরজি জানায়, কিন্তু তাদের উদ্দেশ্য আলাদা। তাঁর মতে এ আয়াত দেখায়, আল্লাহ প্রত্যেক ডাকদাতার ডাকে সাড়া দেন, সে মুসলিম হোক, কাফির হোক বা ফাসিক। তবে কারও দোয়া কবুল হওয়া এ কথার প্রমাণ নয় যে আল্লাহ তাকে ভালোবাসেন বা সে তাঁর নৈকট্য পেয়েছে। ব্যতিক্রম শুধু তখন, যখন চাওয়াটা ছিল আখিরাতের জন্য আর দ্বীনের জরুরি বিষয়ে।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari's report 3875, saw three kinds of people in those places on that day: the Messenger of Allah ﷺ, the people of disbelief and the people of hypocrisy. The first asker named here made the pilgrimage for this world and for begging, not wanting the Hereafter or believing in it. The second asks for good in both worlds, the prayer of 2:201. The third is the man of 2:204 whose speech about worldly life pleases the listener.",
+            "bn": "তাবারীর ৩৮৭৫ নম্বর বর্ণনায় ইবন যায়দ বলেন, সেদিন ওই জায়গাগুলোতে মানুষ ছিল তিনটি শ্রেণির: আল্লাহর রাসূল ﷺ, কুফরের লোক আর নিফাকের লোক। এখানে যে প্রথম প্রার্থীর কথা, সে হজ করেছে দুনিয়া আর চাওয়ার জন্য, আখিরাত সে চায় না, বিশ্বাসও করে না। দ্বিতীয়জন দুই জাহানের কল্যাণ চায়, ২:২০১ আয়াতের দোয়া। তৃতীয়জন ২:২০৪ আয়াতের সেই লোক, দুনিয়ার জীবন নিয়ে যার কথা শ্রোতাকে মুগ্ধ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remembrance That Outlasts Hajj",
+          "bn": "হজের পরেও জারি জিকির"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the commentators report of the Arabs of the Jahiliyyah, people who boasted of their fathers at the pilgrimage and asked their Lord only for this world, and it licenses nothing against any living person or community, pilgrims included. Nor does it belittle asking Allah for worldly needs: the prayer praised in 2:201 asks for good in this world as well. What the verse faults is a prayer with the Hereafter missing from it, and a heart that lets Allah's name come second.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাফসীরকারেরা জাহিলি যুগের যে আরবদের কথা বর্ণনা করেন, যারা হজে বাপ-দাদার বড়াই করত আর রবের কাছে শুধু দুনিয়া চাইত, আয়াতটি তাদের ছবিই আঁকে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে, হাজিদের বিরুদ্ধেও, এ আয়াত কোনো অনুমতি দেয় না। দুনিয়ার প্রয়োজন আল্লাহর কাছে চাওয়াকেও তা ছোট করে না, কারণ ২:২০১ আয়াতের প্রশংসিত দোয়াতেও দুনিয়ার কল্যাণ চাওয়া আছে। আয়াতের আপত্তি সেই দোয়ায়, যেখানে আখিরাত নেই, আর সেই অন্তরে, যেখানে আল্লাহর নাম আসে দ্বিতীয় স্থানে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an observes that hajj comes after a long and costly journey, and that when Allah lets someone complete it, the occasion calls for gratitude, which means staying busy with His remembrance. The lesson carries beyond Mina. Whatever a person completes, a fast or a hard task, the moment after it is a place to remember Allah as warmly as one speaks of family, or more, and then to ask Him, leaving room for the Hereafter in the asking.",
+            "bn": "মাআরিফুল কুরআন মনে করিয়ে দেয়, হজ আসে দীর্ঘ আর ব্যয়বহুল সফরের পর। আল্লাহ যখন কাউকে তা শেষ করার তাওফিক দেন, তখন সময়টা শোকরের, আর শোকর মানে তাঁর জিকিরে ব্যস্ত থাকা। এ শিক্ষা মিনার সীমা ছাড়িয়ে যায়। একটা রোজা কিংবা কঠিন কোনো কাজ, যা-ই আপনি শেষ করুন, তার পরের মুহূর্তটা আল্লাহকে স্মরণ করার জায়গা। পরিবারের কথা যত আবেগ নিয়ে বলেন, তত আবেগে, বরং আরও বেশি। তারপর তাঁর কাছে চান, আর চাওয়ার মধ্যে আখিরাতের জন্যও জায়গা রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:201": {
     "sections": [
       {
