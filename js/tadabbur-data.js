@@ -41285,6 +41285,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you are called to what Allah's Book says, answer with body and heart, most of all when its ruling goes against what you wanted.",
     "lessonBn": "আল্লাহর কিতাবের দিকে ডাক এলে শরীর ও মন দুটো দিয়েই সাড়া দিন, বিশেষ করে যখন তার ফয়সালা আপনার চাওয়ার বিপক্ষে যায়।"
+  },
+  "2:17": {
+    "reflectionEn": "A man on a dark night strikes a fire. For a moment the ground around him appears: the path, the drop, the thing he ought to step around. Then the light is gone, while the heat and the smoke stay, and the dark feels thicker than before. The Qur'an draws this picture of people who said they believed and did not. A light that rests only on the tongue can buy safety and a place among others, but nothing inside feeds it, and it does not last. The picture is not given so that I can point at someone else. Is my faith a flame I tend from within, or a light I borrowed for the company I keep?",
+    "reflectionBn": "অন্ধকার রাতে একজন মানুষ আগুন জ্বালাল। মুহূর্তের জন্য চারপাশটা দেখা গেল: পথ, খাদের কিনারা, যা থেকে পা বাঁচিয়ে চলতে হবে। তারপর আলো চলে গেল, অথচ তাপ আর ধোঁয়া রয়ে গেল। অন্ধকার এখন আগের চেয়েও ঘন মনে হয়। যারা মুখে ঈমানের কথা বলত অথচ ঈমান আনেনি, কুরআন তাদের ছবি এভাবেই আঁকে। যে আলো শুধু জিহ্বায় থাকে, তা দিয়ে নিরাপত্তা মেলে, মানুষের মাঝে একটা জায়গাও মেলে। কিন্তু ভেতর থেকে তাতে কেউ জ্বালানি দেয় না, তাই তা টেকে না। এ ছবি অন্যের দিকে আঙুল তোলার জন্য নয়। আমার ঈমান কি এমন আগুন, যা আমি ভেতর থেকে জ্বালিয়ে রাখি? নাকি সঙ্গীদের মাঝে টিকে থাকার জন্য ধার করা আলো?",
+    "pointsEn": [
+      "Which part of my faith would still be there if no one around me shared it or rewarded it?",
+      "When did I last feel the light of a verse or a prayer, and what did I do to keep it burning afterwards?",
+      "Do I say the word of sincerity, la ilaha illa Allah, with a heart that agrees, or only out of habit?",
+      "Is there a doubt I have left unanswered for so long that it has started to dim what I once saw clearly?",
+      "What does my faith give me among people, and would I keep it if it gave me nothing there?"
+    ],
+    "pointsBn": [
+      "আশপাশের কেউ যদি আমার ঈমানের সঙ্গী না হতো, কেউ যদি এর কদর না করত, তবু এর কতটুকু আমার মধ্যে টিকে থাকত?",
+      "শেষ কবে কোনো আয়াত বা নামাজের আলো আমি অনুভব করেছি? তারপর সেই আলো জ্বালিয়ে রাখতে কী করেছি?",
+      "লা ইলাহা ইল্লাল্লাহ, এই ইখলাসের কালিমা কি আমি অন্তরের সায় নিয়ে বলি, নাকি শুধু অভ্যাসে?",
+      "এমন কোনো সংশয় কি আছে, যার জবাব খুঁজিনি বলে তা একসময় স্পষ্ট দেখা জিনিসকেও ঝাপসা করে দিচ্ছে?",
+      "মানুষের মাঝে আমার ঈমান আমাকে কী এনে দেয়? কিছুই না দিলে কি আমি তা আঁকড়ে থাকতাম?"
+    ],
+    "lessonEn": "Tend the light of faith from within, for a belief worn only on the tongue for standing among people goes out when it is needed most.",
+    "lessonBn": "ঈমানের আলো ভেতর থেকে জ্বালিয়ে রাখুন। মানুষের মাঝে মর্যাদা পেতে শুধু মুখে পরা বিশ্বাস ঠিক প্রয়োজনের মুহূর্তেই নিভে যায়।"
   }
 };
 

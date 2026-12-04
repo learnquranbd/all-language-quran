@@ -767,6 +767,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Fire Struck at Night",
+          "bn": "রাতের আঁধারে জ্বালানো আগুন"
+        },
+        "p": [
+          {
+            "en": "Mathaluhum ka-mathali alladhi istawqada naran: their likeness is that of one who kindled a fire. From 2:8 the surah has been describing people who say they believe in Allah and the Last Day and are not believers, and 2:16 closed that account. Now the description becomes a picture. Ibn Kathir reads it as a likeness of that exchange of guidance for error, and of going from sight to blindness: they are like a man whose fire lit what was to his right and left, who took comfort in it, and whose fire then went out.",
+            "bn": "মাসালুহুম কামাসালিল্লাযিস তাওকাদা নারা: তাদের উদাহরণ এমন একজনের মতো, যে আগুন জ্বালাল। ২:৮ থেকে সূরাটি এমন লোকদের কথা বলে আসছে, যারা মুখে বলে আল্লাহ ও শেষ দিবসে ঈমান এনেছে, অথচ তারা মুমিন নয়। ২:১৬ সেই বিবরণে ইতি টেনেছে। এবার বিবরণটা ছবি হয়ে ওঠে। ইবন কাসীরের মতে ছবিটি হিদায়াতের বদলে গোমরাহি নেওয়ার, আর দেখতে পাওয়ার পর অন্ধ হয়ে যাওয়ার উদাহরণ। তারা সেই লোকের মতো, যার আগুন ডানে-বাঁয়ে সব আলোকিত করেছিল, যে তাতে স্বস্তি পেয়েছিল, তারপর তার আগুন নিভে গেল।"
+          },
+          {
+            "en": "The Muyassar fills in the scene. A company of people are out on a dark night, and one of them lights a large fire for warmth and light. When it blazes and lights up what is around him, it dies and goes dark, and its people are left in darknesses, seeing nothing, finding neither a road nor a way out. Al-Baghawi places the night in open desert: the man warms himself, sees what lies around him, guards against what he fears, and then the fire is put out and he is left wandering, lost.",
+            "bn": "মুয়াসসার দৃশ্যটা পূর্ণ করে দেয়। অন্ধকার রাতে একদল মানুষ। তাদের একজন উষ্ণতা আর আলোর জন্য বড় আগুন জ্বালাল। আগুন জ্বলে উঠে চারপাশ আলোকিত করতেই তা নিভে আঁধার হয়ে গেল। আগুনের লোকেরা পড়ে রইল অনেক অন্ধকারের ভেতর। কিছুই দেখে না, পথ বা বেরোনোর রাস্তা কোনোটাই খুঁজে পায় না। বাগাভী রাতটাকে রাখেন খোলা মরুপ্রান্তরে। লোকটি আগুন পোহায়, চারপাশ দেখে, যে বিপদের ভয় তা থেকে সাবধান হয়। তারপর আগুন নিভে যায়, আর সে দিশেহারা হয়ে ঘুরতে থাকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads this as the first of two parables, and says the two divide the hypocrites into two kinds. The fire is for those in whom disbelief had taken deep root, who had little inclination towards Islam and pretended to be Muslims for worldly motives: men who found light and lost it again. The second picture, in 2:19, belongs to its own verse and its own page.",
+            "bn": "মাআরিফুল কুরআনের মতে এটি দুই উদাহরণের প্রথমটি, আর উদাহরণ দুটি মুনাফিকদের দুই শ্রেণিতে ভাগ করে। আগুনের উদাহরণ তাদের জন্য, যাদের ভেতরে কুফর গভীরে শিকড় গেড়েছিল। ইসলামের দিকে তাদের টান ছিল সামান্য, দুনিয়াবি স্বার্থে তারা মুসলমান সাজত। তারা আলো পেয়েছিল, আবার হারিয়েছে। দ্বিতীয় ছবিটি ২:১৯ আয়াতের, তার আলোচনা সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Istawqada and the Unsaid Answer",
+          "bn": "ইসতাওকাদা ও না-বলা জবাব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives mathal, mithl and mathil as one word meaning likeness; al-Baghawi glosses mathaluhum as their likeness, or, some say, their description. Istawqada means simply awqada, he kindled, for all three: al-Qurtubi compares istajaba for ajaba, calls the added letters extra and credits al-Akhfash, and at-Tabari cites a line of poetry where yastajibhu means only yujibhu. Nar, fire, al-Qurtubi traces to the same root as nur, light, since its diminutive is nuwayra. The fire and its light share a root, though the verse will separate them.",
+            "bn": "কুরতুবী বলেন, মাসাল, মিসল ও মাসীল একই শব্দ, অর্থ সাদৃশ্য। বাগাভী মাসালুহুম-এর অর্থ করেন তাদের সাদৃশ্য, কেউ বলেন তাদের বিবরণ। ইসতাওকাদা মানে সোজা আওকাদা, সে জ্বালাল। কুরতুবী, তাবারী ও বাগাভী তিনজনই এ কথা বলেন। কুরতুবী উপমা দেন ইসতাজাবা ও আজাবার, অতিরিক্ত বর্ণ দুটিকে বাড়তি বলেন, আর মতটি আখফাশের বলে উল্লেখ করেন। তাবারী একটি কবিতার চরণ আনেন, যেখানে ইয়াসতাজিবহু মানে শুধুই ইউজিবহু। নার, আগুন, কুরতুবীর মতে নূর, আলো, শব্দের একই ধাতু থেকে, কারণ এর ক্ষুদ্রার্থক রূপ নুওয়াইরা। আগুন আর আলোর ধাতু এক, যদিও আয়াতটি সামনে এ দুটিকে আলাদা করবে।"
+          },
+          {
+            "en": "Fa-lamma ada'at ma hawlahu: and when it lit what was around him. A when-clause wants an answer, and at-Tabari says the answer, it died down and went out, is left unsaid, because the Arabs favour concision when what is spoken points enough to what is dropped, and Allah took away their light points to it. Al-Qurtubi records the grammarians' disagreement. One view drops the answer, so that their light belongs to the hypocrites and describes the Hereafter, as in 57:13. The other makes dhahaba the answer and refers the pronoun to the kindler.",
+            "bn": "ফালাম্মা আদাআত মা হাওলাহু: যখন তা তার চারপাশ আলোকিত করল। 'যখন' দিয়ে শুরু হওয়া বাক্য একটা জবাব চায়। তাবারী বলেন, জবাবটা হলো আগুন নিভে গেল, তা বলা হয়নি। কারণ আরবরা সংক্ষেপ পছন্দ করে, যখন উচ্চারিত কথাই বাদ পড়া কথার দিকে যথেষ্ট ইঙ্গিত দেয়। আর 'আল্লাহ তাদের আলো নিয়ে গেলেন' কথাটিই সেই ইঙ্গিত। কুরতুবী এখানে ব্যাকরণবিদদের মতভেদ তুলে ধরেন। একদলের মতে জবাব উহ্য, তখন 'তাদের আলো' মুনাফিকদের আলো, আর কথাটা আখিরাতের অবস্থার বর্ণনা, যেমন ৫৭:১৩ আয়াতে। অন্যদলের মতে জাহাবা শব্দটিই জবাব, আর সর্বনামটি ফেরে আগুন জ্বালানো লোকটির দিকে।"
+          },
+          {
+            "en": "On that second view, al-Qurtubi says, the likeness of the hypocrite to the kindler is complete: the kindler left in darkness, unable to see, is the hypocrite left in his confusion and wavering. He adds smaller points. Taraka here means left remaining; zulumat is the plural of zulma, darkness; and la yubsirun is a verb standing for a state, without seeing, so a reader may not pause at zulumat.",
+            "bn": "কুরতুবী বলেন, এই দ্বিতীয় মতে মুনাফিক আর আগুন জ্বালানো লোকের তুলনা পূর্ণ হয়। অন্ধকারে পড়ে থাকা, কিছু দেখতে না পাওয়া সেই লোক যেন দিশেহারা, দোদুল্যমান মুনাফিক। তিনি আরও কিছু ছোট কথা যোগ করেন। এখানে তারাকা মানে রেখে দিলেন। যুলুমাত হলো যুলমা, অন্ধকার, শব্দের বহুবচন। লা ইউবসিরূন ক্রিয়াটি অবস্থা বোঝায়, অর্থাৎ না দেখা অবস্থায়। তাই তিলাওয়াতে যুলুমাত শব্দে থামা চলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Kindler, Their Light",
+          "bn": "জ্বালাল একজন, আলো তাদের"
+        },
+        "p": [
+          {
+            "en": "The verse begins with one man, alladhi, he who kindled, and ends with many: their light, left them, they cannot see. At-Tabari raises the objection himself. Why not those who kindled? His answer is that the likeness is drawn for their act, not their persons: their seeking light from the confession they voiced on their tongues while hiding something else. Seeking light is one meaning however many do it, so it can be likened to one man's. He compares 33:19, eyes rolling like one fainting at death, and 31:28, all of you raised as a single soul.",
+            "bn": "আয়াতের শুরু একজন মানুষ দিয়ে: আল্লাযী, যে জ্বালাল। শেষ অনেক জনে: তাদের আলো, তাদের রেখে দিলেন, তারা দেখে না। আপত্তিটা তাবারী নিজেই তোলেন: 'যারা জ্বালাল' বলা হলো না কেন? তাঁর জবাব, তুলনাটা তাদের দেহের সঙ্গে নয়, তাদের কাজের সঙ্গে। ভেতরে অন্য কিছু লুকিয়ে রেখে মুখে যে স্বীকারোক্তি তারা দিত, তা থেকে তারা আলো নিত। আলো নেওয়ার কাজটা যত লোকই করুক, অর্থ একই। তাই একজনের কাজের সঙ্গে তার তুলনা চলে। তিনি উদাহরণ দেন ৩৩:১৯ আয়াতের, মৃত্যুর ঘোরে অচেতন লোকের মতো ঘুরতে থাকা চোখ, আর ৩১:২৮ আয়াতের, তোমাদের সবার পুনরুত্থান একটিমাত্র প্রাণের মতো।"
+          },
+          {
+            "en": "Some grammarians of Basra, at-Tabari reports, took alladhi here to mean alladhina, those who, citing 39:33 and a line of verse about men whose blood was shed at Falj. He rejects it. In 39:33 the words those are the God-fearing show the plural, and in the poem their blood shows it; no such sign stands in this verse. A word, he says, may not be moved from the sense the Arabs mostly give it without a proof that must be accepted.",
+            "bn": "তাবারী জানান, বসরার কিছু ব্যাকরণবিদ এখানে আল্লাযী মানে ধরেছেন আল্লাযীনা, অর্থাৎ যারা। তাঁরা দলিল আনেন ৩৯:৩৩ আয়াত আর ফালজে রক্ত ঝরা লোকদের নিয়ে লেখা একটি কবিতার চরণ। তাবারী মতটি মানেন না। ৩৯:৩৩ আয়াতে 'তারাই মুত্তাকী' কথাটি বহুবচন বুঝিয়ে দেয়, কবিতায় বুঝিয়ে দেয় 'তাদের রক্ত'। এই আয়াতে তেমন কোনো চিহ্ন নেই। তাঁর মতে, আরবরা যে অর্থে শব্দটি সাধারণত ব্যবহার করে, মেনে নিতে হয় এমন প্রমাণ ছাড়া তা থেকে সরানো যায় না।"
+          },
+          {
+            "en": "Others read it otherwise. Al-Qurtubi says alladhi can serve for one and for many, cites Ibn ash-Shajari on Arabs who give a plural the singular form, and brings the same 39:33. Al-Baghawi says plainly that alladhi here means alladhina, by the context of the verse. Al-Qurtubi also gives another view: one man of a company did the kindling for them, and when the light went, the loss fell on them all, hence their light. Ibn Kathir lists these views and adds his own remark, that the turn from singular to plural is more eloquent speech.",
+            "bn": "অন্যরা ভিন্নভাবে পড়েন। কুরতুবী বলেন, আল্লাযী শব্দ একজনের জন্যও আসে, অনেকের জন্যও। তিনি ইবনুশ শাজারীর কথা আনেন যে কিছু আরব বহুবচন বোঝাতে একবচনের রূপ ব্যবহার করে, আর সেই ৩৯:৩৩ আয়াতই উল্লেখ করেন। বাগাভী সরাসরি বলেন, আয়াতের প্রসঙ্গ দেখিয়ে দেয় যে এখানে আল্লাযী মানে আল্লাযীনা। কুরতুবী আরেকটি মতও দেন: একদল লোকের মধ্যে একজন তাদের জন্য আগুন জ্বালিয়েছিল, আলো চলে গেলে ক্ষতিটা সবার উপর পড়ল, তাই বলা হয়েছে 'তাদের আলো'। ইবন কাসীর এসব মত উল্লেখ করে নিজের মন্তব্য যোগ করেন: একবচন থেকে বহুবচনে এই মোড় ঘোরানো ভাষাকে আরও অলংকারপূর্ণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Light Taken, Burning Left",
+          "bn": "আলো গেল, দহন রইল"
+        },
+        "p": [
+          {
+            "en": "Dhahaba Allahu bi-nurihim: Allah took away their light. The verse does not say He put out their fire, and three commentators stop on that choice. Ibn Kathir says He took from them what benefited them, the light, and left them what harmed them, the burning and the smoke. Al-Baghawi says fire is both light and heat, so their light goes and the heat stays upon them. As-Sa'di says the shining went and the burning stayed, and with the light went the man's gladness.",
+            "bn": "যাহাবাল্লাহু বিনূরিহিম: আল্লাহ তাদের আলো নিয়ে গেলেন। আয়াতটি বলেনি যে তিনি তাদের আগুন নিভিয়ে দিলেন। এই শব্দচয়নে তিনজন তাফসীরকার থেমেছেন। ইবন কাসীর বলেন, যা তাদের উপকার করত, সেই আলো তিনি নিয়ে গেলেন, আর যা ক্ষতি করে, সেই দহন ও ধোঁয়া রেখে দিলেন। বাগাভী বলেন, আগুনে আলোও আছে, তাপও আছে। তাই আলো চলে যায়, তাপ তাদের উপর থেকে যায়। সা'দী বলেন, ঔজ্জ্বল্য চলে গেল, দহন রয়ে গেল, আর আলোর সঙ্গে চলে গেল লোকটির আনন্দও।"
+          },
+          {
+            "en": "As-Sa'di notices a further detail. The man was in deep darkness and in great need of fire, so he kindled it from someone else; it was not ready with him but came from outside him, and once it shone he thought he had it in hand. So too the hypocrites kindled the fire of faith from the believers, and it was never a quality of their own. They benefited: their blood was spared, their wealth kept safe, and they had a kind of security in this world, until death came upon them.",
+            "bn": "সা'দী আরেকটি সূক্ষ্ম দিক লক্ষ করেন। লোকটি ছিল গভীর অন্ধকারে, আগুনের তার খুব দরকার। তাই সে আগুন জ্বালিয়েছিল অন্যের কাছ থেকে নিয়ে। আগুন তার নিজের কাছে প্রস্তুত ছিল না, এসেছিল বাইরে থেকে। আলো জ্বলে উঠতেই সে ভাবল, আগুনটা এখন তার হাতের মুঠোয়। মুনাফিকরাও তেমনি ঈমানের আগুন জ্বালিয়েছিল মুমিনদের কাছ থেকে নিয়ে, তা কখনো তাদের নিজেদের গুণ ছিল না। লাভ তারা পেয়েছিল: তাদের জান বেঁচেছে, সম্পদ নিরাপদ থেকেছে, দুনিয়ায় এক ধরনের নিরাপত্তা মিলেছে। তারপর হঠাৎ মৃত্যু এসে হাজির।"
+          },
+          {
+            "en": "Zulumat is plural, and as-Sa'di counts the darknesses of the parable: the night, the cloud, the rain, and the darkness that comes after light. For the hypocrites he names others: the darkness of the grave, of disbelief, of hypocrisy and of sins of every kind, and after that the darkness of the Fire. Ibn Kathir names three: the doubt, disbelief and hypocrisy they are in. La yubsirun, for him, means they are not guided to the paths of good and do not know them.",
+            "bn": "যুলুমাত বহুবচন। সা'দী উদাহরণের অন্ধকারগুলো গুনে দেখান: রাতের অন্ধকার, মেঘের অন্ধকার, বৃষ্টির অন্ধকার, আর আলোর পরে নেমে আসা অন্ধকার। মুনাফিকদের বেলায় তিনি অন্য অন্ধকারের নাম করেন: কবরের অন্ধকার, কুফরের অন্ধকার, নিফাকের অন্ধকার, নানা রকম গুনাহের অন্ধকার, আর এরপর জাহান্নামের অন্ধকার। ইবন কাসীর বলেন তিনটি অন্ধকারের কথা: সংশয়, কুফর ও নিফাক, যার ভেতরে তারা আছে। তাঁর মতে লা ইউবসিরূন মানে, কল্যাণের পথগুলোর দিশা তারা পায় না, সেগুলো চেনেও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Flame Stood For",
+          "bn": "আগুনটা কিসের প্রতীক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gathers several reports from Ibn Abbas (RA). Through Ibn Ishaq: they see the truth and speak it, and once it has brought them out of the darkness of disbelief, they put it out with their disbelief and hypocrisy, and are left seeing no guidance. Through Ali ibn Abi Talha: they drew honour from Islam, so the Muslims married them, inherited from them and shared the spoils with them; when they died, Allah stripped them of that honour as the fire's owner was stripped of its light, and the darkness is punishment.",
+            "bn": "তাবারী ইবন আব্বাস (রাঃ) থেকে কয়েকটি বর্ণনা জড়ো করেন। ইবন ইসহাকের সূত্রে: তারা সত্য দেখে, সত্যের কথা বলে। সত্য যখন তাদের কুফরের অন্ধকার থেকে বের করে আনে, তখন কুফর আর নিফাক দিয়ে তারা সে আলো নিভিয়ে দেয়, ফলে কোনো হিদায়াত আর দেখতে পায় না। আলী ইবন আবী তালহার সূত্রে: ইসলামের কারণে তারা সম্মান পেত। মুসলমানরা তাদের সঙ্গে বিয়ে-শাদি করত, তাদের উত্তরাধিকার দিত, গনীমতের ভাগ দিত। মৃত্যুর সময় আল্লাহ সেই সম্মান কেড়ে নিলেন, যেমন আগুনওয়ালার কাছ থেকে আলো কেড়ে নেওয়া হয়েছিল। আর অন্ধকার মানে আযাব।"
+          },
+          {
+            "en": "Through as-Suddi's chain, which reaches Ibn Abbas, Ibn Mas'ud (RA) and other Companions: people entered Islam when the Prophet ﷺ came to Madinah, then turned hypocrite. Like a man who lit a fire and saw what to avoid, the hypocrite came out of the darkness of shirk, knew lawful from unlawful, then disbelieved and knew neither. Qatada says the light is la ilaha illa Allah: by it they married Muslims, spared their blood and lived safely, and at death it was stripped from them, having no root in their hearts. Ad-Dahhak: the light is the faith they speak.",
+            "bn": "সুদ্দীর সনদে, যা ইবন আব্বাস, ইবন মাসউদ (রাঃ) ও আরও কয়েকজন সাহাবী পর্যন্ত পৌঁছে: নবী ﷺ মদীনায় আসার সময় কিছু লোক ইসলামে প্রবেশ করে, পরে তারা মুনাফিক হয়ে যায়। কেউ আগুন জ্বেলে দেখে নেয় কী থেকে বাঁচতে হবে। তেমনি মুনাফিক শিরকের অন্ধকার থেকে বেরিয়ে হালাল-হারাম চিনেছিল, তারপর কুফরি করে কোনোটাই আর চেনে না। কাতাদা বলেন, আলো হলো লা ইলাহা ইল্লাল্লাহ। এর জোরে তারা মুসলমানদের সঙ্গে বিয়ে করেছে, জান বাঁচিয়েছে, নিরাপদে থেকেছে। মৃত্যুর সময় তা কেড়ে নেওয়া হলো, কারণ তাদের অন্তরে এর কোনো শিকড় ছিল না। দাহহাক বলেন, আলো হলো তাদের মুখে বলা ঈমান।"
+          },
+          {
+            "en": "Others read the picture as a movement back and forth. Mujahid says the fire's shining is their turning towards the believers and guidance, and the loss of their light is their turning towards the disbelievers and error. Ar-Rabi' ibn Anas says that whenever the hypocrite speaks the word of sincerity it lights up for him, and when he doubts he falls into darkness. Ibn Zayd says they had believed until faith shone in their hearts, then disbelieved, and Allah tore the light out. At-Tabari names his preferred reading: that of Qatada, ad-Dahhak and Ali ibn Abi Talha's report.",
+            "bn": "কেউ কেউ ছবিটাকে দেখেন এদিক-ওদিক দোল খাওয়া হিসেবে। মুজাহিদ বলেন, আগুনের আলো ছড়ানো মানে মুমিন ও হিদায়াতের দিকে তাদের ঝুঁকে পড়া, আর আলো চলে যাওয়া মানে কাফির ও গোমরাহির দিকে ঝুঁকে পড়া। রাবী ইবন আনাস বলেন, মুনাফিক যখনই ইখলাসের কালিমা উচ্চারণ করে, তার জন্য আলো জ্বলে ওঠে, আর যখন সংশয়ে পড়ে, তখন অন্ধকারে ডুবে যায়। ইবন যায়দ বলেন, তারা ঈমান এনেছিল, এমনকি ঈমান তাদের অন্তরে আলো ছড়িয়েছিল, তারপর কুফরি করল, আর আল্লাহ সে আলো ছিনিয়ে নিলেন। তাবারী নিজের পছন্দের ব্যাখ্যা জানিয়ে দেন: কাতাদা, দাহহাক আর আলী ইবন আবী তালহার বর্ণনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did They Ever Believe?",
+          "bn": "তারা কি কখনো ঈমান এনেছিল?"
+        },
+        "p": [
+          {
+            "en": "Here the commentators divide. At-Tabari holds that the parable is for those described from 2:8, who never believed. Had they truly believed and then openly disbelieved, he argues, there would be no deception and no hypocrisy: only two states, open faith and open disbelief, with no third in which they were hypocrites. So the light is the shelter their spoken confession bought in this world, for their blood, wealth, children, marriages and inheritance, and it goes out on the Day, when they ask the believers for light, as 57:13 to 57:15 describe.",
+            "bn": "এখানে তাফসীরকারদের পথ আলাদা হয়ে যায়। তাবারীর মতে উদাহরণটি ২:৮ থেকে যাদের বর্ণনা চলছে তাদের জন্য, যারা কখনো ঈমান আনেনি। তাঁর যুক্তি, তারা যদি সত্যিই ঈমান এনে পরে প্রকাশ্যে কুফরি করত, তাহলে প্রতারণা বা নিফাক বলে কিছু থাকত না। থাকত কেবল দুটি অবস্থা, প্রকাশ্য ঈমান আর প্রকাশ্য কুফর। তৃতীয় কোনো অবস্থা থাকত না, যাতে তাদের মুনাফিক বলা যায়। তাই আলো হলো মুখের স্বীকারোক্তি দিয়ে দুনিয়ায় কেনা আশ্রয়: জান, মাল, সন্তান, বিয়ে আর উত্তরাধিকারের নিরাপত্তা। কিয়ামতের দিন সে আলো নিভে যায়, যখন তারা মুমিনদের কাছে আলো চায়, যেমন ৫৭:১৩ থেকে ৫৭:১৫ আয়াতে বর্ণিত।"
+          },
+          {
+            "en": "Ibn Kathir disagrees. The parable, he says, shows that they believed and then disbelieved, and he notes that ar-Razi relates the same from as-Suddi. 2:8 reports their state during their hypocrisy, which does not rule out a faith they had before and lost. At-Tabari, he says, did not bring to mind 63:3: that is because they believed, then disbelieved, so their hearts were sealed. The Muyassar speaks of faith that was outward, not inward, and then disbelief. Each side gives its reasons; neither is settled here.",
+            "bn": "ইবন কাসীর ভিন্নমত পোষণ করেন। তাঁর মতে উদাহরণটি দেখায় যে তারা ঈমান এনেছিল, তারপর কুফরি করেছে। তিনি উল্লেখ করেন, রাযী এই মত সুদ্দী থেকে বর্ণনা করেছেন। ২:৮ আয়াত তাদের নিফাকের সময়ের অবস্থা জানায়, এতে আগে ঈমান থাকা আর পরে তা হারানোর সম্ভাবনা বাদ পড়ে না। তিনি বলেন, তাবারীর মনে এখানে ৬৩:৩ আয়াতটি আসেনি: এটা এজন্য যে তারা ঈমান এনেছিল, তারপর কুফরি করেছিল, ফলে তাদের অন্তরে মোহর মেরে দেওয়া হয়েছে। মুয়াসসার বলে, তাদের ঈমান ছিল বাইরে, ভেতরে নয়, তারপর এল কুফর। দুই পক্ষই নিজ নিজ যুক্তি দেয়। এখানে কোনোটির পক্ষে রায় দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lamp That Was Borrowed",
+          "bn": "ধার করা প্রদীপ"
+        },
+        "p": [
+          {
+            "en": "When does the light go? Al-Baghawi lists the views: at death, in the grave, or on the Day of 57:13, or when the Prophet ﷺ exposed what they believed. He also relays from Ata and Muhammad ibn Ka'b that the verse came down about the Jews, who awaited the Prophet ﷺ and then disbelieved when he came. No hadith in the commentaries read here is attached to this verse; what they carry are the sayings of Companions and Successors.",
+            "bn": "আলো চলে যায় কখন? বাগাভী মতগুলো গুনিয়ে দেন: মৃত্যুর সময়, কবরে, অথবা ৫৭:১৩ আয়াতে বর্ণিত কিয়ামতের দিনে। কেউ বলেন, যখন নবী ﷺ তাদের গোপন বিশ্বাস প্রকাশ করে দিলেন। তিনি আতা ও মুহাম্মাদ ইবন কা'ব থেকে এটাও বর্ণনা করেন যে আয়াতটি নাযিল হয়েছিল ইহুদিদের ব্যাপারে, যারা নবী ﷺ-এর আগমনের অপেক্ষায় ছিল, আর তিনি এলে তাঁকে অস্বীকার করল। এখানে পড়া তাফসীরগুলোতে এই আয়াতের সঙ্গে যুক্ত কোনো হাদীস নেই। সেগুলোতে আছে সাহাবী ও তাবিঈদের বক্তব্য।"
+          },
+          {
+            "en": "The parable closes in the next verse: summun bukmun umyun fa-hum la yarji'un, deaf, dumb, blind, so they will not return. Ibn Kathir explains why there is no way back: such a man would not see even if there were light. He sets it beside 22:46, it is not the eyes that go blind but the hearts within the breasts. The verse describes what the text describes, a group in the Prophet's time; it licenses nothing against any living person or community, and no one is given another's heart to read.",
+            "bn": "উদাহরণটির সমাপ্তি পরের আয়াতে: সুম্মুন বুকমুন উমইউন ফাহুম লা ইয়ারজিঊন, বধির, বোবা, অন্ধ, তাই তারা ফিরবে না। ফেরার পথ কেন নেই, ইবন কাসীর ব্যাখ্যা করেন: এমন লোক আলো থাকলেও দেখত না। তিনি পাশে রাখেন ২২:৪৬ আয়াত: চোখ অন্ধ হয় না, অন্ধ হয় বুকের ভেতরের অন্তর। আয়াতটি সেটুকুই বর্ণনা করে, যা পাঠ বর্ণনা করে: নবী ﷺ-এর যুগের একটি দল। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। অন্যের অন্তর পড়ার ভার কাউকে দেওয়া হয়নি।"
+          },
+          {
+            "en": "The mirror is for the reader. As-Sa'di's man thought the fire was his because it shone near him. Ar-Rabi's hypocrite had light while he spoke the word of sincerity and fell into darkness when he doubted. A faith held only for what it buys among people is a borrowed lamp. The verse asks a quieter question: is there anything in my belief that I have kindled myself, and kept fed, so that it would still burn if no one were watching?",
+            "bn": "আয়নাটা পাঠকের নিজের জন্য। সা'দীর বর্ণনার লোকটি ভেবেছিল, আগুন কাছে জ্বলছে বলে তা তার নিজের। রাবীর বর্ণনার মুনাফিক ইখলাসের কালিমা বলার সময় আলো পেত, সংশয়ে পড়লে অন্ধকারে ডুবত। মানুষের মাঝে কী পাওয়া যায়, শুধু সেজন্য ধরে রাখা ঈমান ধার করা প্রদীপ। আয়াতটি তাই নিচু স্বরে একটা প্রশ্ন রাখে: আমার বিশ্বাসে কি এমন কিছু আছে, যা আমি নিজে জ্বালিয়েছি, নিজে জ্বালানি দিয়ে রেখেছি, যাতে কেউ না দেখলেও তা জ্বলতে থাকে?"
+          }
+        ]
+      }
+    ]
+  },
   "2:19": {
     "sections": [
       {
