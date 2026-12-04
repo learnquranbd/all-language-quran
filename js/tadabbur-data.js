@@ -39251,6 +39251,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Join the glorification that fills the heavens and the earth: declare Allah above every flaw with your tongue, and yield to the Mighty, the Wise, in what you do.",
     "lessonBn": "আসমান ও যমীন জুড়ে যে তাসবীহ চলছে, তাতে শামিল হোন: মুখে আল্লাহকে সব ত্রুটির ঊর্ধ্বে ঘোষণা করুন, আর কাজে সেই পরাক্রমশালী, প্রজ্ঞাময়ের সামনে নত হোন।"
+  },
+  "56:94": {
+    "reflectionEn": "Two Arabic words close the third branch of this passage: wa-tasliyatu jahim, and a burning in Hellfire. The verse before named the drink set before the denier when he arrives; this one names where he is placed. Tasliya is a word of action, the making of someone to burn, and the Qur'an uses this noun nowhere else. It can be heard as the moment of entry, or as staying and enduring inside a fire that closes in from every side. The verse is a condition, not a name: it speaks of whoever was of the deniers who went astray, and it places no living person there. Its question is for me. While every side of my life is still open, which way am I turning?",
+    "reflectionBn": "এ অংশের তৃতীয় শাখা শেষ হয় দুটি আরবি শব্দে: ওয়া তাসলিয়াতু জাহীম, আর জাহান্নামের আগুনে দহন। আগের আয়াত বলেছে অস্বীকারকারী পৌঁছালে তার সামনে কোন পানীয় রাখা হবে। এ আয়াত বলছে তাকে রাখা হবে কোথায়। তাসলিয়া কাজের শব্দ, কাউকে আগুনে পোড়ানো। পুরো কুরআনে এ বিশেষ্যটি আর কোথাও আসেনি। একে বোঝা যায় প্রবেশের মুহূর্ত হিসেবে, আবার এমন আগুনে থেকে যাওয়া ও সয়ে যাওয়া হিসেবেও, যা চারদিক থেকে ঘিরে ধরে। আয়াতটি একটি শর্ত, কারও নাম নয়। যে সত্য অস্বীকার করে পথ হারিয়েছিল, তার কথাই এখানে, কোনো জীবিত মানুষকে সে সেখানে বসায় না। প্রশ্নটা তাই আমার নিজের জন্য। জীবনের সব দিক এখনো খোলা থাকতে থাকতে আমি কোন দিকে ফিরছি?",
+    "pointsEn": [
+      "The surah describes this end in two words and moves on. Do I let short warnings pass me because they are short?",
+      "What in my own life is a denial of the truth that I have never called by that name?",
+      "When I read a verse about the Fire, do I think first of other people, or of myself?",
+      "A fire that covers from every side leaves no way out. Which door out of a wrong habit is still open to me today, and what keeps me from using it?",
+      "How would my day change if I believed the way back stays open only while I am alive?"
+    ],
+    "pointsBn": [
+      "সূরাটি এই পরিণতির কথা দুই শব্দে বলে সামনে এগিয়ে যায়। সতর্কবাণী ছোট বলে কি আমি তা পাশ কাটিয়ে যাই?",
+      "আমার জীবনে এমন কী আছে যা আসলে সত্যকে অস্বীকার করা, অথচ আমি কখনো তাকে এই নামে ডাকিনি?",
+      "জাহান্নামের আয়াত পড়লে আমার মনে আগে কার কথা আসে, অন্যদের, নাকি নিজের?",
+      "চারদিক থেকে ঘিরে ধরা আগুনে বের হওয়ার পথ থাকে না। কোনো মন্দ অভ্যাস থেকে বের হওয়ার কোন দরজা আজও আমার জন্য খোলা, আর কী আমাকে সে দরজা দিয়ে বের হতে দিচ্ছে না?",
+      "যদি সত্যিই বিশ্বাস করতাম যে ফেরার পথ খোলা থাকে কেবল বেঁচে থাকা পর্যন্ত, তাহলে আমার আজকের দিনটা কেমন বদলে যেত?"
+    ],
+    "lessonEn": "The Qur'an names the denier's end in two words: a burning in Hellfire. Take the warning for yourself, judge no one by it, and turn while the way is open.",
+    "lessonBn": "কুরআন অস্বীকারকারীর পরিণতি বলেছে দুই শব্দে: জাহান্নামের আগুনে দহন। সতর্কবাণীটা নিজের জন্য নিন, এ দিয়ে কারও বিচার করবেন না, আর পথ খোলা থাকতেই ফিরে আসুন।"
   }
 };
 

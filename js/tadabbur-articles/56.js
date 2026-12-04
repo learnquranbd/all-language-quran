@@ -4558,5 +4558,145 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "56:94": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words to Close a Branch",
+          "bn": "দুই শব্দে শাখার সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "Wa-tasliyatu jahim: and a burning in Hellfire. These two Arabic words make the shortest verse in the surah's closing passage, 56:88 to 56:96, and they finish the third of its three branches. 56:92 set the condition, wa-amma in kana min al-mukadhdhibin al-dallin, and if he was of the deniers who went astray. 56:93 began the answer, fa-nuzulun min hamim, a welcome of scalding water, and the article on that verse deals with the drink. This verse adds a second thing for him, joined to the first by a single wa.",
+            "bn": "ওয়া তাসলিয়াতু জাহীম: আর জাহান্নামের আগুনে দহন। দুটি মাত্র আরবি শব্দ। সূরার শেষ অংশে, ৫৬:৮৮ থেকে ৫৬:৯৬ পর্যন্ত, এর চেয়ে ছোট আয়াত আর নেই। এ দুই শব্দেই অংশটির তিনটি শাখার তৃতীয়টি শেষ হয়। ৫৬:৯২ শর্তটা রেখেছিল: ওয়া আম্মা ইন কানা মিনাল মুকাযযিবীনাদ দাল্লীন, আর সে যদি পথভ্রষ্ট অস্বীকারকারীদের একজন হয়। ৫৬:৯৩ জবাব শুরু করেছিল ফানুযুলুম মিন হামীম দিয়ে, ফুটন্ত পানির আপ্যায়ন। সে পানীয়ের আলোচনা ওই আয়াতের প্রবন্ধে আছে। এ আয়াত একটিমাত্র ওয়া দিয়ে প্রথমটির সঙ্গে তার জন্য দ্বিতীয় আরেকটি জিনিস জুড়ে দেয়।"
+          },
+          {
+            "en": "The three branches are not the same length. The near ones are answered in 56:89 and the companions of the right in 56:91, each in a single verse after its condition. The deniers' branch alone takes two verses to answer, 56:93 and 56:94, so that the welcome and the burning stand apart, each in its own verse. The commentaries consulted give no reason for the extra verse, and no reason is offered here; the shape is simply there in the text to be noticed.",
+            "bn": "তিনটি শাখা সমান দৈর্ঘ্যের নয়। নৈকট্যপ্রাপ্তদের জবাব আসে ৫৬:৮৯ আয়াতে, ডান দিকের দলের জবাব ৫৬:৯১ আয়াতে, দুটিই শর্তের পর একটি করে আয়াতে। কেবল অস্বীকারকারীদের শাখার জবাব লাগে দুই আয়াত, ৫৬:৯৩ ও ৫৬:৯৪। ফলে আপ্যায়ন আর দহন আলাদা আলাদা আয়াতে দাঁড়ায়। বাড়তি আয়াতটির কোনো কারণ দেখা তাফসীরগুলোতে নেই, এখানেও কোনো কারণ দেখানো হলো না। গড়নটা শুধু পাঠে আছে, চোখে পড়ার মতো করে।"
+          },
+          {
+            "en": "Several commentators read the two verses as one sentence. Ibn Kathir quotes 56:92 to 56:94 together before explaining any part of them, and as-Sa'di heads his comment with fa-nuzulun min hamim wa-tasliyatu jahim as a single phrase. The Muyassar runs the three verses into one account of the dead denier: a welcome of the boiled drink of Jahannam, and the Fire with which he is burned, whose severe punishment he endures. Ma'arif al-Qur'an, summing up 56:88 to 56:94, says such a one will be in the blazing fire of Hell, served boiling water to drink.",
+            "bn": "কয়েকজন তাফসীরকার দুটি আয়াতকে এক বাক্য হিসেবে পড়েন। ইবন কাসীর কোনো অংশের ব্যাখ্যায় যাওয়ার আগে ৫৬:৯২ থেকে ৫৬:৯৪ একসঙ্গে উদ্ধৃত করেন। সা'দী তাঁর আলোচনার শিরোনামে ফানুযুলুম মিন হামীম ওয়া তাসলিয়াতু জাহীমকে রাখেন একটিই বাক্যাংশ হিসেবে। মুয়াসসার তিনটি আয়াত মিলিয়ে মৃত অস্বীকারকারীর একটাই বিবরণ দেয়। তার আপ্যায়ন হবে জাহান্নামের ফোটানো পানীয় দিয়ে, আর থাকবে সেই আগুন, যাতে তাকে পোড়ানো হবে, যার কঠিন শাস্তি সে ভোগ করবে। মাআরিফুল কুরআন ৫৬:৮৮ থেকে ৫৬:৯৪ পর্যন্ত অংশের সারকথা বলতে গিয়ে জানায়, এমন মানুষ থাকবে জাহান্নামের জ্বলন্ত আগুনে, আর তাকে পান করতে দেওয়া হবে ফুটন্ত পানি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tasliya, a Burning Done to Him",
+          "bn": "তাসলিয়া: তাকে পোড়ানো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses the phrase as hariq al-nar yuhraqu biha, the burning of the Fire with which he is burned. Then he explains the form. Tasliya, he says, is the taf'ila pattern from the verb used when Allah makes someone roast in the Fire, fa-huwa yusallihi tasliyatan, and he adds: that is when He burns him with it. The word is a verbal noun from the doubled form of the root s-l-y. A search of the Qur'an's text finds this noun in this verse alone, though the verbs behind it recur.",
+            "bn": "তাবারী বাক্যাংশটির ব্যাখ্যা দেন এভাবে: হারীকুন নার, ইউহরাকু বিহা, আগুনের দহন, যা দিয়ে তাকে পোড়ানো হয়। তারপর শব্দের গড়ন বুঝিয়ে দেন। তাঁর মতে তাসলিয়া তাফইলা ছাঁচের শব্দ। এর মূলে সেই ক্রিয়া, যা বলা হয় যখন আল্লাহ কাউকে আগুনে ঝলসান: ফাহুয়া ইউসাল্লীহি তাসলিয়াতান। সঙ্গে তিনি যোগ করেন, এটা তখনই, যখন তিনি তাকে আগুন দিয়ে পোড়ান। অর্থাৎ শব্দটি সাদ-লাম-ইয়া ধাতুর দ্বিত্ব-রূপ থেকে আসা ক্রিয়াবাচক বিশেষ্য। কুরআনের পাঠ খুঁজলে এ বিশেষ্যটি কেবল এই আয়াতেই পাওয়া যায়, যদিও এর পেছনের ক্রিয়াগুলো বহুবার এসেছে।"
+          },
+          {
+            "en": "Al-Qurtubi adds the grammar. One says aslahu al-nar and sallahu, he writes, both meaning ja'alahu yaslaha, he made him burn in it. In tasliyatu jahim the verbal noun is annexed to its object, as when one says li-fulan i'ta'u mal, so-and-so has a giving of wealth, meaning that he is given the wealth. Read this way, the phrase does not name something Jahim does on its own. It names what is done to the man with Jahim: he is made to burn in it, as the other man is made to receive the wealth.",
+            "bn": "কুরতুবী এর ব্যাকরণ খুলে বলেন। তিনি লেখেন, আরবিতে বলা হয় আসলাহুন নার, আবার সাল্লাহু। দুটোরই অর্থ জাআলাহু ইয়াসলাহা, তাকে আগুনে জ্বলতে দিল। তাসলিয়াতু জাহীম কথাটিতে ক্রিয়াবাচক বিশেষ্যটি যুক্ত হয়েছে তার কর্মের সঙ্গে। যেমন বলা হয় লিফুলানিন ই'তাউ মাল, অমুকের জন্য সম্পদ প্রদান, মানে তাকে সম্পদ দেওয়া হয়। এভাবে পড়লে কথাটা জাহীমের নিজের কোনো কাজের নাম নয়। জাহীম দিয়ে লোকটির সঙ্গে যা করা হয়, এ তারই নাম। তাকে তাতে জ্বলতে দেওয়া হয়, যেমন ওই উদাহরণে একজনকে সম্পদ দেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought In, or Kept There",
+          "bn": "প্রবেশ, নাকি সেখানে থাকা"
+        },
+        "p": [
+          {
+            "en": "The commentators part over what the burning covers. Al-Qurtubi's first gloss is idkhal fi al-nar, an entering into the Fire. Al-Baghawi says nearly the same and adds a measure of size: wa-idkhalu narin 'azima, and the entering of a mighty fire. On this reading the verse marks a moment. After the welcome of hamim in 56:93, the denier is brought in. The word looks at the threshold he crosses rather than at what follows it, and neither commentator says more about the fire itself.",
+            "bn": "দহনটা কতটুকু জুড়ে, এ নিয়ে তাফসীরকারদের পথ আলাদা হয়ে যায়। কুরতুবীর প্রথম ব্যাখ্যা ইদখালুন ফিন নার, আগুনে প্রবেশ করানো। বাগাভীও প্রায় একই কথা বলেন, সঙ্গে আগুনের বিশালতার কথাও আনেন: ওয়া ইদখালু নারিন আযীমা, বিশাল এক আগুনে প্রবেশ করানো। এ পাঠে আয়াতটি একটি মুহূর্ত চিহ্নিত করে। ৫৬:৯৩-এর হামীমের আপ্যায়নের পর অস্বীকারকারীকে ভেতরে নেওয়া হয়। শব্দটির নজর তখন সেই চৌকাঠে, যা সে পার হয়, তার পরের অবস্থায় নয়। আগুনের ব্যাপারে এ দুজন এর বেশি কিছু বলেন না।"
+          },
+          {
+            "en": "Al-Qurtubi then gives a second view, introduced with qila, it is said: iqama fi al-jahim wa-muqasat li-anwa' 'adhabiha, residence in Jahim and the enduring of its kinds of punishment. Here the word names a condition that lasts rather than a threshold crossed. The Muyassar leans the same way: the Fire with which he is burned, wa-yuqasi 'adhabaha al-shadid, and he endures its severe punishment. Its verb yuqasi comes from the same root as al-Qurtubi's muqasat, so the two glosses meet in one word for suffering that is borne over time.",
+            "bn": "এরপর কুরতুবী দ্বিতীয় একটি মত আনেন, কীলা, বলা হয়, এ কথাটি দিয়ে শুরু করে: ইকামাতুন ফিল জাহীম ওয়া মুকাসাতুন লিআনওয়াই আযাবিহা, জাহীমে থেকে যাওয়া আর তার নানা রকম শাস্তি ভোগ করা। এখানে শব্দটি পার হওয়া কোনো চৌকাঠের নাম নয়, টিকে থাকা এক অবস্থার নাম। মুয়াসসারও এদিকেই ঝোঁকে: সেই আগুন, যাতে তাকে পোড়ানো হয়, ওয়া ইউকাসী আযাবাহাশ শাদীদ, আর সে তার কঠিন শাস্তি ভোগ করে। মুয়াসসারের ক্রিয়া ইউকাসী আর কুরতুবীর মুকাসাত একই ধাতু থেকে এসেছে। ফলে দুই ব্যাখ্যা মিলে যায় এমন এক শব্দে, যার মানে দীর্ঘ সময় ধরে কষ্ট বয়ে চলা।"
+          },
+          {
+            "en": "Ibn Kathir's gloss belongs with this second group: wa-taqrirun lahu fi al-nar allati taghmuruhu min jami' jihatihi, his being settled in the Fire that covers him from all his sides. The abridged English edition renders it as residing in Hellfire, which engulfs him from every direction. Al-Qurtubi records both views without arguing between them, and this article does not choose either. The word is read as the entry and as the stay, and each reading has its commentators.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা এই দ্বিতীয় দলের সঙ্গে যায়: ওয়া তাকরীরুন লাহু ফিন নারিল্লাতী তাগমুরুহু মিন জামীই জিহাতিহি, তাকে এমন আগুনে স্থির করে রাখা, যা চারদিক থেকে তাকে ঢেকে ফেলে। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণে আছে, সে জাহান্নামে বাস করবে, আর আগুন সব দিক থেকে তাকে গ্রাস করবে। কুরতুবী দুটি মতই উল্লেখ করেন, কোনোটির পক্ষে যুক্তি দেন না। এ প্রবন্ধও বেছে নেয় না। শব্দটিকে প্রবেশ হিসেবেও পড়া হয়েছে, সেখানে থেকে যাওয়া হিসেবেও। দুই পাঠেরই তাফসীরকার আছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fire That Reaches the Heart",
+          "bn": "যে আগুন হৃদয় পর্যন্ত পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a detail the others do not give. Their hospitality, he writes, on the day they come before their Lord, is tasliyat al-jahim allati tuhitu bihim wa-tasilu ila af'idatihim, the burning of Jahim that surrounds them and reaches their hearts. Af'ida is the plural of fu'ad, the heart. His picture works from the outside in: the fire is around them, and then it is within. Ibn Kathir speaks of a fire covering from every side. As-Sa'di carries it one step further, and stops there.",
+            "bn": "সা'দী এমন একটি কথা যোগ করেন, যা অন্যরা বলেন না। তিনি লেখেন, যেদিন তারা তাদের রবের সামনে হাজির হবে, সেদিন তাদের আপ্যায়ন হবে তাসলিয়াতুল জাহীমিল্লাতী তুহীতু বিহিম ওয়া তাসিলু ইলা আফইদাতিহিম: জাহীমের সেই দহন, যা তাদের ঘিরে ধরবে আর তাদের হৃদয় পর্যন্ত পৌঁছে যাবে। আফইদা হলো ফুআদের বহুবচন, ফুআদ মানে হৃদয়। তাঁর ছবিটা বাইরে থেকে ভেতরের দিকে এগোয়। আগুন প্রথমে চারপাশে, তারপর ভেতরে। ইবন কাসীর বলেন সব দিক থেকে ঢেকে ফেলা আগুনের কথা। সা'দী তাকে আরও এক ধাপ এগিয়ে নেন, আর সেখানেই থামেন।"
+          },
+          {
+            "en": "His order also differs from the verses' own. For as-Sa'di the burning is itself the welcome, and the drink comes in when they cry for relief from the intensity of thirst and are answered with the water described in 18:29. Ibn Kathir follows the order of the verses, the hamim first and then the Fire. Ma'arif al-Qur'an places the man in the blazing fire and has him served boiling water there. The commentaries consulted do not agree on a sequence, and none of them argues for one.",
+            "bn": "ঘটনার ক্রমও সা'দীর কাছে আয়াতের ক্রমের মতো নয়। তাঁর মতে দহনটাই আপ্যায়ন। পানীয়ের কথা আসে তখন, যখন তারা তীব্র তৃষ্ণায় সাহায্যের জন্য চিৎকার করে, আর জবাবে পায় ১৮:২৯ আয়াতে বর্ণিত সেই পানি। ইবন কাসীর আয়াতের ক্রমই মেনে চলেন: আগে হামীম, তারপর আগুন। মাআরিফুল কুরআন লোকটিকে রাখে জ্বলন্ত আগুনের ভেতরে, আর সেখানেই তাকে ফুটন্ত পানি দেওয়া হয়। যে তাফসীরগুলো দেখা হয়েছে, সেগুলো কোনো একক ক্রমে একমত নয়, আর কেউই কোনো একটি ক্রমের পক্ষে যুক্তি দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Verb Elsewhere",
+          "bn": "অন্য আয়াতে একই ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "The noun is found only here, but both verbs al-Qurtubi names appear elsewhere in the Qur'an. The doubled verb, sallahu, stands in 69:31, thumma al-jahima salluhu, then into Hellfire drive him, with Jahim as its object exactly as here; the passage concerns the man given his record in his left hand (69:25). The other, aslahu, is in 74:26, sa-uslihi saqar, I will drive him into Saqar, and in 4:56, where those who disbelieve in Allah's verses are driven into a fire, and their skins, each time roasted through, are replaced.",
+            "bn": "বিশেষ্যটি কেবল এখানেই আছে, কিন্তু কুরতুবী যে দুটি ক্রিয়ার কথা বলেন, দুটিই কুরআনের অন্য জায়গায় এসেছে। দ্বিত্ব-রূপটি, সাল্লাহু, আছে ৬৯:৩১ আয়াতে: সুম্মাল জাহীমা সাল্লূহু, তারপর তাকে জাহীমে নিক্ষেপ করো। সেখানেও কর্ম জাহীম, ঠিক এই আয়াতের মতো। প্রসঙ্গটা সেই ব্যক্তির, যার আমলনামা দেওয়া হবে বাম হাতে (৬৯:২৫)। অন্যটি, আসলাহু, আছে ৭৪:২৬ আয়াতে: সাউসলীহি সাকার, আমি অচিরেই তাকে সাকারে ফেলব। আছে ৪:৫৬ আয়াতেও। সেখানে যারা আল্লাহর আয়াত অস্বীকার করে, তাদের আগুনে ফেলা হবে, আর যতবার তাদের চামড়া পুড়ে যাবে, ততবার নতুন চামড়া দেওয়া হবে।"
+          },
+          {
+            "en": "The plain verb, sala, is commoner still. In 83:16 the deniers will surely burn in al-jahim, and 37:163 speaks of the one who is to burn in it. In 14:29 the verb sits beside a word for settling: jahannama yaslawnaha wa-bi'sa al-qarar, Hell, which they will burn in, and wretched is the place of settlement. The English translation used in this app often renders these verbs as [enter and] burn or [enter to] burn. That rendering keeps together the two senses that the commentators on this verse take apart, the entering and the burning that goes on.",
+            "bn": "সাধারণ ক্রিয়া সালা আরও বেশি এসেছে। ৮৩:১৬ আয়াতে বলা হয়েছে, অস্বীকারকারীরা অবশ্যই জাহীমে জ্বলবে। ৩৭:১৬৩ আয়াত বলে তার কথা, যে জাহীমে জ্বলবে। ১৪:২৯ আয়াতে ক্রিয়াটির পাশে বসেছে স্থির হয়ে থাকার একটি শব্দ: জাহান্নামা ইয়াসলাওনাহা ওয়া বি'সাল কারার, জাহান্নাম, যাতে তারা জ্বলবে, আর থাকার জায়গা হিসেবে তা কত নিকৃষ্ট! এই অ্যাপে ব্যবহৃত ইংরেজি অনুবাদ এসব ক্রিয়াকে প্রায়ই অনুবাদ করে [enter and] burn বা [enter to] burn, অর্থাৎ প্রবেশ করে জ্বলা। এ অনুবাদ দুটি অর্থকে একসঙ্গে ধরে রাখে, যা এ আয়াতের তাফসীরকারেরা আলাদা করে দেখান: প্রবেশ, আর তারপর চলতে থাকা দহন।"
+          },
+          {
+            "en": "The surah itself has drawn this end before. In 56:41 to 56:44 the companions of the left are in samum and hamim, scorching heat and scalding water, under a shade of black smoke, neither cool nor beneficial. There the picture takes four verses. At the deathbed, in the closing passage, it returns in five words across two verses, and the burning gets two of them. What the opening described at length, the ending only names, and the reader already knows what the name holds.",
+            "bn": "সূরাটি এই পরিণতির ছবি আগেও এঁকেছে। ৫৬:৪১ থেকে ৫৬:৪৪ আয়াতে বাম দিকের দল থাকে উত্তপ্ত হাওয়া আর ফুটন্ত পানির মধ্যে, কালো ধোঁয়ার এমন ছায়ায়, যা শীতলও নয়, উপকারীও নয়। সেখানে ছবিটা চারটি আয়াত জুড়ে। আর শেষ অংশে, মৃত্যুশয্যার প্রসঙ্গে, তা ফিরে আসে দুই আয়াতের পাঁচটি শব্দে, যার দুটি শব্দ দহনের। শুরুতে যা বিস্তারিত বলা হয়েছে, শেষে শুধু তার নাম নেওয়া হয়। নামটার ভেতরে কী আছে, পাঠক তা আগেই জেনে গেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read With a Kasra",
+          "bn": "যের দিয়ে পড়া"
+        },
+        "p": [
+          {
+            "en": "Among the commentaries consulted, only al-Qurtubi records other readings, and he does so briefly. Wa-qurri'a wa-tasliyatin bi-kasr al-ta', he writes: it has also been read with a kasra on the ta', meaning wa-nuzulun min tasliyati jahim, and a welcome of the burning of Jahim. On that reading the burning is no longer a second thing set beside the welcome; it becomes part of what the welcome is made of. He then notes that Abu 'Amr assimilated the ta' into the jim, and he calls this ba'id, far-fetched. He names no reader for the kasra, and this article names none.",
+            "bn": "যে তাফসীরগুলো দেখা হয়েছে, তার মধ্যে কেবল কুরতুবী ভিন্ন কিরাআতের কথা বলেন, তাও সংক্ষেপে। তিনি লেখেন, ওয়া কুরিআ ওয়া তাসলিয়াতিন বিকাসরিত তা: তা হরফে যের দিয়েও পড়া হয়েছে। তখন অর্থ দাঁড়ায় ওয়া নুযুলুম মিন তাসলিয়াতি জাহীম, আর জাহীমের দহন দিয়ে আপ্যায়ন। এ পাঠে দহন আর আপ্যায়নের পাশে রাখা আলাদা কিছু থাকে না, আপ্যায়নটাই তখন দহন দিয়ে তৈরি। এরপর তিনি জানান, আবু আমর তা হরফকে জীম হরফে মিলিয়ে (ইদগাম করে) পড়েছেন, আর তিনি একে বলেন বাঈদ, দূরবর্তী ও অসংগত। যের দিয়ে কে পড়েছেন, কুরতুবী তা বলেন না, এ প্রবন্ধও কারও নাম নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict on Any Soul",
+          "bn": "কারও ব্যাপারে রায় নয়"
+        },
+        "p": [
+          {
+            "en": "No commentary consulted attaches a sound hadith to this verse, and none gives a cause of revelation for it. One report does recite it: Ibn Kathir relays from Imam Ahmad a narration through 'Abd ar-Rahman ibn Abi Layla from an unnamed Companion, on loving and hating the meeting with Allah, in which verses of this passage, this one among them, are recited. He gives it there without a grading, so it is only mentioned here and nothing rests on it. The article on 56:93 discusses that report and the narration on the same theme in Sahih Muslim.",
+            "bn": "যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না, কোনোটিতে শানে নুযুলও নেই। একটি বর্ণনায় অবশ্য আয়াতটি তিলাওয়াত করা হয়েছে। ইবন কাসীর ইমাম আহমাদ থেকে তা আনেন, আবদুর রহমান ইবন আবী লাইলার সূত্রে, এমন এক সাহাবী থেকে যাঁর নাম বলা হয়নি। বিষয় আল্লাহর সাক্ষাৎ পছন্দ ও অপছন্দ করা, আর তাতে এ অংশের কয়েকটি আয়াত তিলাওয়াত করা হয়েছে, এ আয়াতটিও তার মধ্যে। ইবন কাসীর সেখানে এর কোনো মান উল্লেখ করেননি। তাই এখানে শুধু এর উল্লেখ রইল, কোনো কথা এর উপর দাঁড় করানো হলো না। ওই বর্ণনা আর একই বিষয়ে সহীহ মুসলিমের হাদীসের আলোচনা আছে ৫৬:৯৩-এর প্রবন্ধে।"
+          },
+          {
+            "en": "The branch opens with in kana, if he was. The verse describes a state that a whole life settles, being of the deniers who went astray, and the end the text gives to such a one. It describes only that, and it licenses nothing against any living person or community. No reader may name anyone as its subject, or tell anyone that this burning is his. Ibn Kathir reads the subject as al-muhtadar, the one at the point of death, and the Muyassar as al-mayyit, the one who has died. Before that point, no one has reached the end this verse names.",
+            "bn": "শাখাটির শুরু ইন কানা দিয়ে, যদি সে হয়ে থাকে। আয়াতটি এমন এক অবস্থার কথা বলে, যার মীমাংসা হয় গোটা জীবন দিয়ে: পথভ্রষ্ট অস্বীকারকারীদের একজন হওয়া। আর বলে এমন মানুষের জন্য কুরআনে বর্ণিত পরিণতির কথা। আয়াতটি শুধু এটুকুই বর্ণনা করে। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। কোনো পাঠক কাউকে এর লক্ষ্য বলে চিহ্নিত করতে পারেন না, কাউকে বলতে পারেন না যে এই দহন তার। ইবন কাসীর এখানে আলোচ্য ব্যক্তিকে বলেন আল মুহতাদার, মৃত্যুর মুখে থাকা মানুষ। মুয়াসসার বলে আল মাইয়িত, যে মারা গেছে। সে সময় আসার আগে কেউই এ আয়াতে বর্ণিত পরিণতিতে পৌঁছায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While Every Side Is Open",
+          "bn": "সব দিক যখন খোলা"
+        },
+        "p": [
+          {
+            "en": "The passage does not stop here. 56:95 calls what has been described the very truth of certainty, and 56:96 turns the listener to glorify the name of his Lord; each verse has its own reading. What this verse adds to the sequence is the place where the third branch ends. The near ones of 56:88 end in a garden, the companions of the right in a greeting of peace, and the deniers who went astray in a fire that, on Ibn Kathir's reading, covers them from every side.",
+            "bn": "অংশটি এখানে থামে না। ৫৬:৯৫ আয়াত এতক্ষণ যা বলা হলো তাকে বলে নিশ্চিত সত্য, আর ৫৬:৯৬ শ্রোতাকে তার রবের নামের তাসবীহর দিকে ফেরায়। দুটি আয়াতেরই আলাদা আলোচনা আছে। এ আয়াত ধারাবাহিকতায় যোগ করে তৃতীয় শাখার শেষ ঠিকানা। ৫৬:৮৮-এর নৈকট্যপ্রাপ্তদের শেষ জান্নাতে, ডান দিকের দলের শেষ শান্তির সালামে। আর পথভ্রষ্ট অস্বীকারকারীদের শেষ এমন আগুনে, যা ইবন কাসীরের ব্যাখ্যায় সব দিক থেকে তাদের ঢেকে ফেলে।"
+          },
+          {
+            "en": "That reading gives the reader something to hold. A fire that covers from every side leaves no way out, and a fire that reaches the heart leaves nothing untouched. Neither is yet true of anyone reading these words. Every side of a living life is still open, and the heart can still be reached by something else: a reminder, a verse, a turning back. Two words are easy to carry. They can be carried as a warning to oneself, and never as a label for someone else.",
+            "bn": "এই ব্যাখ্যা পাঠকের হাতে কিছু ধরিয়ে দেয়। যে আগুন সব দিক থেকে ঢেকে ফেলে, তাতে বের হওয়ার পথ থাকে না। যে আগুন হৃদয় পর্যন্ত পৌঁছায়, তা কিছুই অক্ষত রাখে না। এ কথা পড়ছেন এমন কারও বেলায় এর কোনোটিই এখনো ঘটেনি। জীবিত মানুষের জীবনের সব দিক এখনো খোলা। হৃদয়ে এখনো অন্য কিছু পৌঁছাতে পারে: একটি উপদেশ, একটি আয়াত, ফিরে আসার একটি সিদ্ধান্ত। দুটি শব্দ মনে রাখা সহজ। এ দুই শব্দ বয়ে বেড়ানো যায় নিজের জন্য সতর্কবাণী হিসেবে, অন্য কারও গায়ে লাগানোর তকমা হিসেবে কখনো নয়।"
+          }
+        ]
+      }
+    ]
   }
 });
