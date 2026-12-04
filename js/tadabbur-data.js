@@ -42523,6 +42523,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah has set the closest women of the family beyond marriage so that the home stays a place of trust; honour those ties, and bring what is past to His forgiveness.",
     "lessonBn": "আল্লাহ পরিবারের সবচেয়ে কাছের নারীদের বিয়ের সীমার বাইরে রেখেছেন, যাতে ঘর আস্থার জায়গা হয়ে থাকে। এই সম্পর্কগুলোর মর্যাদা রাখুন, আর অতীতের ভুল তাঁর ক্ষমার কাছে সঁপে দিন।"
+  },
+  "4:114": {
+    "reflectionEn": "Most private talk goes nowhere: plans for the week, complaints about someone who is not in the room, a story that grows a little with each telling. The verse is blunt about it: there is no good in much of their secret talk. Then it opens three doors. A quiet word can urge someone to give, can point toward what is right, or can bring two people back together who have drifted apart. The same lowered voice that schemes can also mend. And the verse adds a condition: done seeking Allah's pleasure, it earns a great reward. So the question is not whether I talk in private. It is what my private talk is for, and whether people end up further apart or closer because of it.",
+    "reflectionBn": "বেশির ভাগ গোপন আলাপ কোথাও পৌঁছায় না। সপ্তাহের পরিকল্পনা, ঘরে নেই এমন কারও বিরুদ্ধে অভিযোগ, আর এমন গল্প যা প্রতিবার বলার সময় একটু করে বেড়ে যায়। আয়াতটি এ নিয়ে সোজা কথা বলে: তাদের অধিকাংশ গোপন পরামর্শে কোনো কল্যাণ নেই। তারপর তিনটি দরজা খুলে দেয়। নিচু গলার একটি কথা কাউকে দান করতে উৎসাহ দিতে পারে, ন্যায়ের দিকে ইশারা করতে পারে, কিংবা দূরে সরে যাওয়া দুজন মানুষকে আবার কাছে আনতে পারে। যে নিচু গলায় চক্রান্ত হয়, সেই গলাতেই জোড়া লাগানোও যায়। আয়াত একটি শর্তও জুড়ে দেয়: আল্লাহর সন্তুষ্টির খোঁজে করলে তার জন্য আছে মহা পুরস্কার। তাই প্রশ্নটা এ নয় যে আমি গোপনে কথা বলি কি না। প্রশ্ন হলো, আমার গোপন কথা কিসের জন্য, আর তার ফলে মানুষ একে অপরের থেকে আরও দূরে সরে যায়, নাকি কাছে আসে।",
+    "pointsEn": [
+      "Thinking back over my private conversations this week, how many of them were about someone who was not there?",
+      "Is there a quarrel near me, in my family or among friends, that one patient word from me could begin to mend?",
+      "When I urge someone to give or to do good, is it for Allah's pleasure, or for the credit of being the one who suggested it?",
+      "Do I pass on remarks that widen the gap between people, even when every word I pass on is true?",
+      "What would change if, before any private talk, I asked whether it will lead to giving, to what is right, or to repair?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহের গোপন আলাপগুলোর কথা ভাবলে, তার কতগুলো ছিল এমন কাউকে নিয়ে যে সেখানে উপস্থিত ছিল না?",
+      "আমার পরিবারে বা বন্ধুদের মধ্যে কি এমন কোনো বিবাদ আছে, যা আমার একটি ধৈর্যশীল কথায় জোড়া লাগতে শুরু করতে পারে?",
+      "কাউকে দান বা ভালো কাজে উৎসাহ দিলে আমি কি তা আল্লাহর সন্তুষ্টির জন্য করি, নাকি প্রস্তাবটা আমার মুখ থেকে এসেছে, সেই কৃতিত্বের জন্য?",
+      "আমি কি এমন কথা এদিক-ওদিক পৌঁছে দিই যা মানুষের মাঝের দূরত্ব বাড়ায়, যদিও তার প্রতিটি শব্দ সত্য?",
+      "যেকোনো গোপন আলাপের আগে যদি নিজেকে জিজ্ঞেস করি, এ কথা কি দান, ন্যায় অথবা মিলমিশের দিকে নেবে, তাহলে কী বদলাবে?"
+    ],
+    "lessonEn": "Let your private words do one of three things: urge giving, point to what is right, or bring people back together, and do it for Allah alone.",
+    "lessonBn": "আপনার গোপন কথা যেন তিনটির একটি করে: দানে উৎসাহ দেয়, ন্যায়ের দিকে দেখায়, অথবা মানুষকে আবার কাছে আনে, আর তা করুন শুধু আল্লাহর জন্য।"
   }
 };
 

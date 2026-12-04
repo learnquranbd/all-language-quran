@@ -7023,6 +7023,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:114": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Night Talk",
+          "bn": "রাতের পরামর্শের পরে"
+        },
+        "p": [
+          {
+            "en": "La khayra fi kathirin min najwahum: there is no good in much of their secret talk. The verse stands inside a passage of Surat an-Nisa' that opens at 4:105 with a theft in Madinah and an innocent man blamed for it; the articles from 4:105 to 4:112 tell that story. Earlier, 4:108 spoke of people who spend the night over speech Allah does not accept. Now the passage weighs private talk itself.",
+            "bn": "লা খাইরা ফী কাসীরিম মিন নাজওয়াহুম: তাদের অধিকাংশ গোপন পরামর্শে কোনো কল্যাণ নেই। আয়াতটি সূরা আন-নিসার এমন এক অংশে, যা ৪:১০৫ থেকে শুরু হয়েছে মদীনার এক চুরির ঘটনা আর এক নির্দোষ মানুষের উপর দোষ চাপানো দিয়ে। ৪:১০৫ থেকে ৪:১১২ পর্যন্ত আয়াতের প্রবন্ধগুলো সে ঘটনা বলেছে। এর আগে ৪:১০৮ বলেছিল এমন লোকদের কথা, যারা রাত কাটায় এমন কথাবার্তায় যা আল্লাহ পছন্দ করেন না। এবার আলোচনা খোদ গোপন আলাপের ওজন মাপে।"
+          },
+          {
+            "en": "Whose talk is meant? Al-Qurtubi says the verse intends what the people of Banu Ubayriq conferred over among themselves by way of scheming and then put to the Prophet ﷺ. Al-Baghawi says it means the people of Tu'ma, and then reports Mujahid's view that the verse is general, covering all people. At-Tabari reads it as the secret talk of all people, and as-Sa'di explains it as much of what people confide and say to each other. The occasion is named by some; the wording reaches everyone.",
+            "bn": "কাদের কথা বলা হচ্ছে? কুরতুবী বলেন, আয়াতের উদ্দেশ্য বনু উবাইরিকের লোকেরা নিজেদের মধ্যে যে কৌশল আঁটছিল এবং যা নিয়ে তারা নবী ﷺ-এর কাছে গিয়েছিল। বাগাভী বলেন, এর দ্বারা তু'মার লোকদের বোঝানো হয়েছে, তারপর মুজাহিদের মত উল্লেখ করেন যে আয়াতটি সাধারণ, সব মানুষের ক্ষেত্রেই প্রযোজ্য। তাবারী একে সব মানুষের গোপন পরামর্শ হিসেবে পড়েন, আর সা'দী ব্যাখ্যা করেন মানুষ একে অপরের সঙ্গে যা গোপনে বলে ও আলাপ করে, তার অধিকাংশ। কেউ কেউ প্রেক্ষাপটের নাম বলেছেন, কিন্তু শব্দগুলো সবার কাছে পৌঁছায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes the link explicit: after the conspiracies to cover up a crime with false accusations, the text shows what good can come from people consulting together. Where commentators name a clan, the verse describes what they say happened in one case, and licenses nothing against any person, family or community living today. Its weight falls on every listener who has a private voice.",
+            "bn": "মাআরিফুল কুরআন সংযোগটা স্পষ্ট করে দেয়: মিথ্যা অভিযোগ দিয়ে একটি অপরাধ ঢাকার ষড়যন্ত্রের পর আয়াত দেখায়, পরস্পর পরামর্শ থেকে কী কল্যাণ আসতে পারে। তাফসীরকারেরা যেখানে কোনো গোত্রের নাম বলেন, সেখানে আয়াত শুধু একটি ঘটনায় যা ঘটেছিল বলে তাঁরা জানান, তারই বর্ণনা দেয়, আর আজকের কোনো ব্যক্তি, পরিবার বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। এর ভার পড়ে এমন প্রত্যেক শ্রোতার উপর, যার একটি গোপন কণ্ঠ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground That Stands Apart",
+          "bn": "আলাদা হয়ে থাকা উঁচু ভূমি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi defines najwa as a secret between two people, and traces the word to najawtu ash-shay', to single a thing out and set it apart. A najwa of land, he notes, is raised ground, so called because it stands apart from what surrounds it. He adds that najwa is a verbal noun, and that it is also used for the group itself, as when 17:47 says of certain people, wa-idh hum najwa: and when they are in private conference.",
+            "bn": "কুরতুবী নাজওয়ার সংজ্ঞা দেন দুজনের মধ্যকার গোপন কথা হিসেবে, আর শব্দটির মূল খুঁজে পান নাজাওতুশ শাই' থেকে, অর্থাৎ কোনো কিছুকে বেছে আলাদা করে রাখা। তিনি বলেন, ভূমির নাজওয়া হলো উঁচু জায়গা, চারপাশ থেকে আলাদা হয়ে উঁচু থাকে বলেই এ নাম। তিনি আরও বলেন, নাজওয়া একটি ক্রিয়াবাচক বিশেষ্য, আবার একে খোদ দলটির নাম হিসেবেও ব্যবহার করা হয়, যেমন ১৭:৪৭ আয়াতে কিছু লোক সম্পর্কে বলা হয়েছে, ওয়া ইয হুম নাজওয়া: আর যখন তারা গোপন পরামর্শে থাকে।"
+          },
+          {
+            "en": "Al-Baghawi gives najwa as secrecy in planning, and then a second sense: what a group plans among themselves, whether secretly or openly. Al-Qurtubi reports a similar definition from some commentators, among them az-Zajjaj, that najwa is the talk of a group gone apart, or of two, whether secret or open, and he calls it far-fetched. So the word may mean whispered talk, or any private planning, or the people doing it. The Qur'an returns to what is forbidden and allowed in it at 58:7 to 58:10.",
+            "bn": "বাগাভী নাজওয়ার অর্থ দেন পরিকল্পনায় গোপনীয়তা, তারপর দ্বিতীয় একটি অর্থ: একদল লোক নিজেদের মধ্যে যা পরিকল্পনা করে, তা গোপনে হোক বা প্রকাশ্যে। কুরতুবী কিছু তাফসীরকারের, তাঁদের মধ্যে যাজ্জাজের, প্রায় একই রকম একটি সংজ্ঞা উল্লেখ করেন: নাজওয়া হলো আলাদা হয়ে যাওয়া একটি দলের বা দুজনের কথা, গোপন হোক বা প্রকাশ্য। তবে তিনি একে দূরবর্তী বলেন। তাহলে শব্দটি হতে পারে ফিসফিস করে বলা কথা, যেকোনো একান্ত পরিকল্পনা, অথবা যারা তা করছে সেই লোকেরা। এতে কী নিষিদ্ধ আর কী বৈধ, কুরআন সে প্রসঙ্গে আবার আসে ৫৮:৭ থেকে ৫৮:১০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Talk, or the Talkers",
+          "bn": "কথা, নাকি কথকেরা"
+        },
+        "p": [
+          {
+            "en": "Illa man amara: except whoever enjoins. If najwa is the talk, al-Qurtubi explains, the exception is of a different kind and cut off: but whoever enjoins charity, right or reconciliation, and calls to it, has good in his secret talk. Or a word is understood: except the secret talk of whoever enjoins. Ibn Kathir reads it that second way, except the secret talk of one who says such things. If najwa is the group, the exception is joined: except in whoever enjoins.",
+            "bn": "ইল্লা মান আমারা: তবে যে নির্দেশ দেয়। নাজওয়ার অর্থের উপরই নির্ভর করে এই ব্যতিক্রম কীভাবে কাজ করবে। কুরতুবী ব্যাখ্যা করেন, নাজওয়া যদি কথা হয়, তবে ব্যতিক্রমটি ভিন্ন জাতের, বিচ্ছিন্ন: কিন্তু যে দান, সৎকাজ বা মিলমিশের নির্দেশ দেয় এবং সেদিকে ডাকে, তার গোপন কথায় কল্যাণ আছে। অথবা একটি শব্দ উহ্য ধরা হয়: তবে সেই ব্যক্তির গোপন কথা, যে নির্দেশ দেয়। ইবন কাসীর এই দ্বিতীয়ভাবে পড়েন: তবে যে এমন কথা বলে, তার গোপন কথা। আর নাজওয়া যদি দলটি হয়, তবে ব্যতিক্রমটি যুক্ত: তবে কল্যাণ আছে তার মধ্যে, যে নির্দেশ দেয়।"
+          },
+          {
+            "en": "At-Tabari sets out the grammarians' disagreement at length. He reports a Basran view, that the meaning is except in the secret talk of whoever enjoins, and says the scholars of Arabic count it an error. He then prefers the reading that makes najwa a plural, those who confer in private, formed like sakra, jarha and marda. His paraphrase: no good in many of those among the people who confer in secret, O Muhammad, except in whoever enjoins charity, right or reconciliation, for in them there is good.",
+            "bn": "তাবারী ব্যাকরণবিদদের এ মতভেদ বিস্তারিত তুলে ধরেন। বসরার এক ব্যাকরণবিদের মত তিনি উল্লেখ করেন যে অর্থ হলো, তবে যে নির্দেশ দেয় তার গোপন কথায়। তিনি বলেন, আরবি ভাষাবিদদের কাছে এটি ভুল। তারপর তিনি সেই পাঠকে অগ্রাধিকার দেন, যেখানে নাজওয়া বহুবচন, অর্থাৎ যারা গোপনে পরামর্শ করে, যেভাবে সাকরা, জারহা ও মারদা গঠিত। তাঁর ব্যাখ্যায় বাক্যটি দাঁড়ায়: হে মুহাম্মাদ, মানুষের মধ্যে যারা গোপনে পরামর্শ করে, তাদের অনেকের মধ্যে কোনো কল্যাণ নেই, তবে যে দান, সৎকাজ বা মিলমিশের নির্দেশ দেয় তার মধ্যে আছে, কেননা তাদের মধ্যে কল্যাণ রয়েছে।"
+          },
+          {
+            "en": "These readings stand side by side: at-Tabari prefers the talkers, Ibn Kathir reads the talk, and al-Qurtubi and al-Baghawi lay out both. On any of them, the verse does not condemn private talk as such; much of it is empty, and what is worth having moves someone toward giving, toward right, or toward peace, whether the good is placed in the words or in the speaker.",
+            "bn": "এ পাঠগুলো পাশাপাশি থাকে: তাবারী অগ্রাধিকার দেন কথকদের, ইবন কাসীর পড়েন কথা হিসেবে, আর কুরতুবী ও বাগাভী দুটোই তুলে ধরেন। যেকোনো পাঠেই আয়াত গোপন কথাকে নিজে থেকে নিন্দা করে না। এর অনেকটাই অসার, আর যা মূল্যবান তা কাউকে দানের দিকে, ন্যায়ের দিকে বা শান্তির দিকে এগিয়ে দেয়, কল্যাণটা কথার মধ্যে ধরা হোক বা বক্তার মধ্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Empty Talk and Harmful Talk",
+          "bn": "অসার কথা ও ক্ষতিকর কথা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di divides what has no good in it into two kinds. Either it brings no benefit, like the surplus of permissible chatter, or it is sheer harm, like forbidden speech of every sort. The verse does not say all private talk is sin; it says much of it holds no good, and some of that is merely wasted. Then comes the first exception, bi-sadaqatin: whoever enjoins charity. As-Sa'di widens it to charity of wealth, of knowledge, or any benefit at all.",
+            "bn": "সা'দী কল্যাণহীন কথাকে দুই ভাগে ভাগ করেন। হয় তাতে কোনো উপকার নেই, যেমন বৈধ কথার বাড়তি অংশ, অথবা তা নিছক ক্ষতি, যেমন সব রকমের হারাম কথা। আয়াত বলে না যে সব গোপন কথাই পাপ। বলে, এর অধিকাংশে কোনো কল্যাণ নেই, আর তার কিছুটা কেবল অপচয়। তারপর আসে প্রথম ব্যতিক্রম, বি-সাদাকাতিন: যে দানের নির্দেশ দেয়। সা'দী একে প্রশস্ত করে বলেন, এ দান হতে পারে সম্পদের, জ্ঞানের, অথবা যেকোনো উপকারের।"
+          },
+          {
+            "en": "As-Sa'di goes further: perhaps even acts of worship whose benefit stays with the doer, like glorifying and praising Allah, enter it, and he cites a hadith for this. Ma'arif al-Qur'an reports a consensus of the commentators that sadaqa here is general, covering obligatory zakah, voluntary giving and everything done to benefit someone. Al-Muyassar puts the clause plainly: talk that calls to spending in good, whether charity, a good word or bringing people into agreement.",
+            "bn": "সা'দী আরও এগিয়ে বলেন, হয়তো এমন ইবাদতও এর মধ্যে পড়ে যার উপকার কর্তার নিজের কাছেই থাকে, যেমন আল্লাহর তাসবীহ ও প্রশংসা, আর এর পক্ষে তিনি একটি হাদীস উল্লেখ করেন। মাআরিফুল কুরআন জানায়, তাফসীরকারদের ঐকমত্য হলো এখানে সাদাকা শব্দটি ব্যাপক: ফরয যাকাত, নফল দান এবং কারও উপকারে করা সব কাজ এর মধ্যে পড়ে। মুয়াসসার অংশটি সহজ ভাষায় বলে: এমন কথা যা ভালো কাজে ব্যয়ের দিকে ডাকে, তা দান হোক, একটি ভালো কথা হোক, বা মানুষের মধ্যে মিল ঘটানো হোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Known Good, Widely or Narrowly",
+          "bn": "পরিচিত কল্যাণ, প্রশস্ত না সংকীর্ণ"
+        },
+        "p": [
+          {
+            "en": "Aw ma'rufin: or what is right. Al-Qurtubi says ma'ruf is a word that covers every work of righteousness. He reports that Muqatil took it here to mean the obligatory duties, and judges the first view sounder. At-Tabari defines it as everything Allah has commanded or encouraged among works of piety and good. Al-Baghawi calls it obedience to Allah and what the Shari'ah recognises, adding that all works of righteousness are ma'ruf because minds recognise them. The word itself means the known.",
+            "bn": "আও মা'রূফিন: অথবা সৎকাজ। কুরতুবী বলেন, মা'রূফ এমন একটি শব্দ যা সব নেক কাজকে শামিল করে। তিনি উল্লেখ করেন, মুকাতিল এখানে এর অর্থ নিয়েছেন ফরয কাজসমূহ, আর তিনি প্রথম মতটিকেই বেশি সঠিক বলেন। তাবারী এর সংজ্ঞা দেন: নেকি ও কল্যাণের কাজের মধ্যে আল্লাহ যা কিছুর আদেশ করেছেন বা উৎসাহ দিয়েছেন। বাগাভী বলেন, এ হলো আল্লাহর আনুগত্য আর শরীয়ত যা চেনে। তিনি যোগ করেন, সব নেক কাজই মা'রূফ, কারণ বিবেক তা চেনে। শব্দটির অর্থই হলো পরিচিত।"
+          },
+          {
+            "en": "As-Sa'di defines it as kindness and obedience and everything whose goodness is known in the Shari'ah and to reason. When enjoining the right is named alone, he says, it includes forbidding the wrong, since leaving what is forbidden is itself part of the right, and good is not complete without leaving evil. Where the two are paired, the right is doing what is commanded and the wrong is what must be left. So a private word warning someone off a harm counts here too.",
+            "bn": "সা'দী এর সংজ্ঞা দেন: ইহসান ও আনুগত্য, আর শরীয়ত ও বিবেকে যার ভালো হওয়া জানা, এমন সবকিছু। তিনি বলেন, সৎকাজের আদেশ যখন একা উল্লেখ হয়, তখন অসৎকাজে নিষেধও এর মধ্যে পড়ে, কারণ নিষিদ্ধ জিনিস ছেড়ে দেওয়াও সৎকাজেরই অংশ, আর মন্দ না ছেড়ে ভালো কাজ পূর্ণ হয় না। দুটি যখন একসঙ্গে আসে, তখন সৎকাজ মানে আদিষ্ট কাজ করা, আর অসৎকাজ মানে যা ছাড়তে হবে। তাই কাউকে কোনো ক্ষতি থেকে সাবধান করে দেওয়া একান্ত কথাও এখানে গণ্য।"
+          },
+          {
+            "en": "Al-Qurtubi then turns to how a kindness is done. He quotes al-Abbas: a kindness is completed only by three things, hastening it, making little of it and hiding it. Hastened, it is made pleasant; made little of, it is made great; hidden, it is made whole. Al-Qurtubi adds that a condition of the kindness is to leave off reminding people of it and admiring oneself for it, because both forfeit the gratitude and wipe out the reward.",
+            "bn": "এরপর কুরতুবী আলোচনা করেন উপকার কীভাবে করতে হয়। তিনি আব্বাস (রাঃ)-এর কথা উদ্ধৃত করেন: তিনটি জিনিস ছাড়া উপকার পূর্ণ হয় না, তা তাড়াতাড়ি করা, ছোট করে দেখা আর গোপন রাখা। তাড়াতাড়ি করলে তা আনন্দদায়ক হয়, ছোট করে দেখলে তা বড় হয়ে ওঠে, আর গোপন রাখলে তা পূর্ণ হয়। কুরতুবী যোগ করেন, উপকারের একটি শর্ত হলো তা নিয়ে খোঁটা না দেওয়া এবং নিজের কাজে মুগ্ধ না হওয়া, কারণ এ দুটি কৃতজ্ঞতাকে নষ্ট করে আর প্রতিদান বরবাদ করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Repairing What Lies Between",
+          "bn": "মাঝখানে যা ভেঙেছে, তা মেরামত"
+        },
+        "p": [
+          {
+            "en": "Aw islahin bayna an-nas: or setting things right between people. At-Tabari explains it as reconciling those who have drifted apart or are in dispute, by means Allah has permitted, so that they return to harmony and a united word. Al-Qurtubi makes it general: in blood, in wealth, in honour, in everything over which Muslims make claims and differ. As-Sa'di notes that reconciliation only happens between parties in dispute, and that quarrel and anger breed more harm and division than can be counted.",
+            "bn": "আও ইসলাহিম বাইনান নাস: অথবা মানুষের মধ্যে মিলমিশ। তাবারী ব্যাখ্যা করেন, যারা দূরে সরে গেছে বা বিবাদে জড়িয়েছে, আল্লাহ যে উপায় বৈধ করেছেন তা দিয়ে তাদের মধ্যে মীমাংসা করা, যাতে তারা সম্প্রীতি ও ঐক্যের দিকে ফিরে আসে। কুরতুবী একে ব্যাপক করেন: রক্তের ব্যাপারে, সম্পদের ব্যাপারে, সম্মানের ব্যাপারে, আর মুসলিমদের মধ্যে যা নিয়ে দাবি ও মতভেদ হয় এমন সবকিছুতে। সা'দী বলেন, মিলমিশ কেবল বিবদমান পক্ষের মধ্যেই হয়, আর ঝগড়া ও রাগ এত অনিষ্ট আর বিভেদ জন্ম দেয় যা গুনে শেষ করা যায় না।"
+          },
+          {
+            "en": "For that reason, as-Sa'di says, the Lawgiver urged reconciliation in blood, wealth and honour, even in matters of religion, citing 3:103, 49:9 and the words reconciliation is better from 4:128. He holds that one who works to reconcile people is better than one devoted to prayer, fasting and charity. Al-Qurtubi relays a letter from Umar to Abu Musa al-Ash'ari: send litigants back until they reconcile, for a decided verdict leaves rancour between them.",
+            "bn": "সা'দী বলেন, এ কারণেই শরীয়ত রক্ত, সম্পদ ও সম্মানের ব্যাপারে, এমনকি দ্বীনের ব্যাপারেও মিলমিশে উৎসাহ দিয়েছে। এর পক্ষে তিনি ৩:১০৩, ৪৯:৯ এবং ৪:১২৮ আয়াতের 'মীমাংসাই উত্তম' কথাটি উল্লেখ করেন। তাঁর মতে, যে মানুষের মধ্যে মিলমিশের চেষ্টা করে, সে নামায, রোযা ও দানে নিমগ্ন ব্যক্তির চেয়েও উত্তম। কুরতুবী আবু মূসা আশ'আরীর কাছে উমর (রাঃ)-এর একটি চিঠি উদ্ধৃত করেন: বিবাদীদের ফিরিয়ে দাও, যতক্ষণ না তারা নিজেরা মীমাংসা করে, কারণ রায় দিয়ে নিষ্পত্তি করলে তাদের মধ্যে বিদ্বেষ থেকে যায়।"
+          },
+          {
+            "en": "Ibn Kathir and al-Baghawi both attach a narration of Abu ad-Darda' here. Abu Dawud records it (4919), giving no grading: \"Shall I not inform you of something more excellent in degree than fasting, prayer and almsgiving (sadaqah)? The people replied: Yes, Prophet of Allah! He said: It is putting things right between people, spoiling them is the shaver (destructive).\" At-Tirmidhi also records it (2509) and calls it sahih in the copy fetched; Ibn Kathir quotes his verdict as hasan sahih. At-Tirmidhi appends, as something related without a chain, that the shaving meant is of religion, not hair, and gives that line no grading.",
+            "bn": "ইবন কাসীর ও বাগাভী দুজনেই এখানে আবুদ দারদা (রাঃ)-এর একটি বর্ণনা যুক্ত করেন। আবু দাউদ তা বর্ণনা করেছেন (৪৯১৯), কোনো মান উল্লেখ না করে: \"আমি কি তোমাদের এমন কিছুর কথা বলব না, যা মর্যাদায় রোযা, নামায ও সাদাকার চেয়েও উত্তম? লোকেরা বলল: অবশ্যই, হে আল্লাহর নবী! তিনি বললেন: তা হলো মানুষের মধ্যে সম্পর্ক ঠিক করে দেওয়া, আর সম্পর্ক নষ্ট করা হলো মুণ্ডনকারী (ধ্বংসকারী)।\" তিরমিযীও এটি বর্ণনা করেছেন (২৫০৯), আর যে কপি দেখা হয়েছে তাতে তিনি একে সহীহ বলেছেন। ইবন কাসীর তাঁর মান উদ্ধৃত করেন হাসান সহীহ। তিরমিযী সনদ ছাড়া 'বর্ণিত আছে' বলে একটি কথা যোগ করেন যে, এ মুণ্ডন চুলের নয়, দ্বীনের, আর সে কথার কোনো মান তিনি উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Words Carried Between",
+          "bn": "দুজনের মাঝে বয়ে নেওয়া ভালো কথা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Baghawi also bring the report of Umm Kulthum bint Uqbah, one of the early emigrant women. Al-Bukhari records it (2692): \"He who makes peace between the people by inventing good information or saying good things, is not a liar.\" Ibn Kathir notes that the Group of main collectors, except Ibn Majah, record it. The reconciler, in this report, is someone who carries between two estranged people only what will soften them, and leaves unsaid what would harden them.",
+            "bn": "ইবন কাসীর ও বাগাভী উম্মে কুলসুম বিনতে উকবা (রাঃ)-এর বর্ণনাও আনেন, যিনি ছিলেন প্রথম দিকের হিজরতকারী নারীদের একজন। বুখারী তা বর্ণনা করেছেন (২৬৯২): \"যে ব্যক্তি ভালো কথা বানিয়ে পৌঁছে দিয়ে অথবা ভালো কথা বলে মানুষের মধ্যে মীমাংসা করে দেয়, সে মিথ্যাবাদী নয়।\" ইবন কাসীর জানান, ইবন মাজাহ ছাড়া প্রধান সংকলনগুলো সবাই এটি বর্ণনা করেছে। এ বর্ণনায় মীমাংসাকারী হলো সেই মানুষ, যে দূরে সরে যাওয়া দুজনের মাঝে শুধু সেই কথাই বয়ে নেয় যা তাদের নরম করবে, আর যা তাদের কঠিন করবে তা না বলেই রেখে দেয়।"
+          },
+          {
+            "en": "Muslim's version (2605) adds a sentence naming three cases in which a concession was heard for what people say untruly: war, making peace between people, and a husband's words to his wife and a wife's to her husband. Muslim's chains show that in one line of transmission this sentence is the words of Ibn Shihab az-Zuhri, a later narrator, and in another it is Umm Kulthum's. Ibn Kathir's text from Ahmad gives it as hers. The report names three settings and no more.",
+            "bn": "মুসলিমের বর্ণনায় (২৬০৫) একটি বাক্য যোগ হয়েছে, যাতে তিনটি ক্ষেত্রের নাম আছে যেখানে মানুষের অসত্য কথায় ছাড় দেওয়ার কথা শোনা গেছে: যুদ্ধ, মানুষের মধ্যে মীমাংসা, আর স্ত্রীর কাছে স্বামীর কথা ও স্বামীর কাছে স্ত্রীর কথা। মুসলিমের সনদগুলো দেখায়, এক বর্ণনাধারায় বাক্যটি পরবর্তী বর্ণনাকারী ইবন শিহাব যুহরীর নিজের কথা, আর আরেক ধারায় তা উম্মে কুলসুমের কথা। ইবন কাসীর আহমাদ থেকে যে পাঠ দেন, তাতে এটি তাঁর কথা হিসেবে এসেছে। বর্ণনাটি তিনটি ক্ষেত্রের নাম বলে, এর বেশি নয়।"
+          },
+          {
+            "en": "Two further reports come with weak grades, and are only mentioned. Ibn Kathir relays a narration from Umm Habiba on which of the son of Adam's words count for him, which at-Tirmidhi called gharib; Sufyan ath-Thawri, hearing it, said its point was already in the Book of Allah, and recited this verse, 78:38 and Surat al-'Asr. Ibn Kathir also relays from al-Bazzar a report from Anas on seeking peace between people, whose narrator al-Bazzar himself calls weak.",
+            "bn": "আরও দুটি বর্ণনা দুর্বল মানের সঙ্গে এসেছে, সেগুলো শুধু উল্লেখ করা হলো। ইবন কাসীর উম্মে হাবীবা (রাঃ) থেকে একটি বর্ণনা উল্লেখ করেন, আদমসন্তানের কোন কথা তার পক্ষে যায় সে বিষয়ে। তিরমিযী একে গারীব বলেছেন। সুফিয়ান সাওরী তা শুনে বলেছিলেন, এর বক্তব্য তো আল্লাহর কিতাবেই আছে, আর তিনি এ আয়াত, ৭৮:৩৮ এবং সূরা আল-আসর তিলাওয়াত করেন। ইবন কাসীর বাযযার থেকে আনাস (রাঃ)-এর একটি বর্ণনাও উল্লেখ করেন, মানুষের মধ্যে মীমাংসার চেষ্টা নিয়ে, যার এক বর্ণনাকারীকে বাযযার নিজেই দুর্বল বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For His Pleasure Alone",
+          "bn": "শুধু তাঁর সন্তুষ্টির জন্য"
+        },
+        "p": [
+          {
+            "en": "Wa-man yaf'al dhalika btigha'a mardati llah: and whoever does that seeking the pleasure of Allah. Ibn Kathir reads it as doing it sincerely, hoping for the reward with Allah. As-Sa'di draws the line carefully: these three things are good wherever they are done, as the exception itself shows, but the completeness of the reward follows the intention and the sincerity. Al-Qurtubi is blunter: whoever seeks to be seen, or to gain standing over others, does not attain the reward.",
+            "bn": "ওয়া মাই ইয়াফ'আল যালিকাবতিগা'আ মারদাতিল্লাহ: আর যে আল্লাহর সন্তুষ্টির খোঁজে তা করে। ইবন কাসীর এর অর্থ নেন, ইখলাসের সঙ্গে আর আল্লাহর কাছে প্রতিদানের আশায় তা করা। সা'দী সীমারেখাটা সাবধানে টানেন: এ তিনটি কাজ যেখানেই করা হোক, তা কল্যাণ, ব্যতিক্রমটিই তা দেখায়। কিন্তু প্রতিদানের পূর্ণতা নির্ভর করে নিয়ত ও ইখলাসের উপর। কুরতুবী আরও সোজাসুজি বলেন: যে লোক দেখানো বা অন্যদের উপর নেতৃত্ব চায়, সে এর সওয়াব পায় না।"
+          },
+          {
+            "en": "As-Sa'di then adds the line that frees the reconciler from the outcome. The servant should seek Allah's face in every part of good, so that the reward is complete for him whether or not his aim is achieved, because the intention was there and joined to whatever action was possible. Ma'arif al-Qur'an likewise says these deeds are worthwhile and accepted only when done sincerely for Allah, without trace of personal or material interest. A peace attempt that fails is not a wasted attempt.",
+            "bn": "এরপর সা'দী একটি কথা যোগ করেন, যা মীমাংসাকারীকে ফলাফলের চিন্তা থেকে মুক্ত করে। বান্দার উচিত ভালো কাজের প্রতিটি অংশে আল্লাহর সন্তুষ্টি চাওয়া, যাতে তার উদ্দেশ্য পূর্ণ হোক বা না হোক, প্রতিদান তার জন্য পূর্ণ থাকে। কেননা নিয়ত ছিল, আর যতটুকু কাজ সম্ভব ছিল তা নিয়তের সঙ্গে যুক্ত হয়েছে। মাআরিফুল কুরআনও বলে, এ কাজগুলো তখনই মূল্যবান ও গ্রহণযোগ্য, যখন তা ব্যক্তিগত বা বৈষয়িক স্বার্থের কোনো ছোঁয়া ছাড়া শুধু আল্লাহর জন্য করা হয়। মীমাংসার যে চেষ্টা ব্যর্থ হয়, তা বৃথা চেষ্টা নয়।"
+          },
+          {
+            "en": "Fa-sawfa nu'tihi ajran 'aziman: We will give him a great reward. Al-Baghawi notes that Abu Amr and Hamza read yu'tihi, He will give him, meaning Allah, while the others read nu'tihi with the plural of majesty, and he places the giving in the Hereafter. At-Tabari adds that no one but Allah knows the limit of what He has called great. Ibn Kathir glosses the reward as abundant and vast. The verse does not measure it.",
+            "bn": "ফাসাওফা নু'তীহি আজরান আযীমা: আমি তাকে মহা পুরস্কার দেব। বাগাভী উল্লেখ করেন, আবু আমর ও হামযা পড়েছেন ইউ'তীহি, অর্থাৎ তিনি তাকে দেবেন, মানে আল্লাহ, আর বাকিরা পড়েছেন মহিমাসূচক বহুবচনে নু'তীহি। তিনি এ দেওয়াকে আখিরাতের সঙ্গে যুক্ত করেন। তাবারী যোগ করেন, আল্লাহ যাকে মহা বলেছেন, তার সীমা তিনি ছাড়া আর কেউ জানে না। ইবন কাসীর প্রতিদানকে ব্যাখ্যা করেন প্রচুর ও প্রশস্ত বলে। আয়াত এর কোনো পরিমাপ দেয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "4:116": {
     "sections": [
       {
