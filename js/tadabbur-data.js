@@ -39969,6 +39969,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you hold was made yours by Allah's own verb. Speak of it as His giving, not your making, and its size will matter less than its Giver.",
     "lessonBn": "আপনার হাতে যা আছে, তা আপনার হয়েছে আল্লাহর নিজের ক্রিয়ায়। একে আপনার বানানো নয়, তাঁর দান বলে জানুন ও বলুন, তাহলে পরিমাণের চেয়ে দাতাই বড় হয়ে উঠবেন।"
+  },
+  "74:19": {
+    "reflectionEn": "He had heard the Qur'an, and he sat down to think about it. The verse before this one says he thought and measured. Then comes the verdict, three words long: may he be ruined, how he measured! The thinking itself is not what is condemned. What is condemned is where it was aimed. He weighed one charge after another, not to learn whether the words were true, but to find a label that would stick and turn people away from them. Thought can serve the truth, or it can serve a decision already made. When something true asks something of me, which of the two is my thinking doing: searching, or drafting the excuse?",
+    "reflectionBn": "সে কুরআন শুনেছিল, তারপর বসে ভাবতে লাগল। আগের আয়াত বলছে, সে চিন্তা করল আর মেপে মেপে ঠিক করল। এরপর আসে রায়, মাত্র তিন শব্দের: ধ্বংস হোক সে, কেমন করে সে ঠিক করল! নিন্দা ভাবনার নয়। নিন্দা ভাবনাটা কোন দিকে তাক করা ছিল, তার। একটার পর একটা অভিযোগ সে ওজন করছিল। কথাগুলো সত্য কি না, তা জানতে নয়। এমন একটা তকমা খুঁজতে, যা লোকের মনে গেঁথে যাবে আর তাদের সরিয়ে রাখবে। চিন্তা সত্যের সেবা করতে পারে, আবার আগেই নেওয়া সিদ্ধান্তেরও সেবা করতে পারে। কোনো সত্য যখন আমার কাছে কিছু দাবি করে, আমার চিন্তা তখন কোনটা করে? খোঁজে, নাকি অজুহাতের খসড়া লেখে?",
+    "pointsEn": [
+      "When I sit down to think a matter through, do I already know the answer I want to arrive at?",
+      "Is there a truth I have admitted to myself in private but still argue against in front of others?",
+      "Have I spent more effort finding words against something than asking honestly whether it is right?",
+      "When a verse asks something of me, do I measure myself against it, or measure it against what suits me?",
+      "Whom have I steered away from something good with a clever phrase, and can I undo it?"
+    ],
+    "pointsBn": [
+      "কোনো বিষয় ভেবে দেখতে বসলে কোন উত্তরে পৌঁছাতে চাই, তা কি আমি আগেই ঠিক করে রাখি?",
+      "এমন কোনো সত্য কি আছে, যা মনে মনে মেনে নিয়েছি, অথচ মানুষের সামনে এখনো তার বিরুদ্ধে তর্ক করি?",
+      "কোনো কিছু ঠিক কি না, সেই সৎ প্রশ্নের চেয়ে তার বিরুদ্ধে কথা খুঁজতে কি আমি বেশি খেটেছি?",
+      "কোনো আয়াত যখন আমার কাছে কিছু চায়, আমি কি নিজেকে সেই আয়াত দিয়ে মাপি, নাকি আয়াতটাকে মাপি নিজের সুবিধা দিয়ে?",
+      "চালাক কোনো কথা বলে কাকে আমি ভালো কিছু থেকে দূরে সরিয়েছি? সেটা কি এখন শুধরে নেওয়া যায়?"
+    ],
+    "lessonEn": "Think in order to find the truth, not to build a case against it: the verse condemns not thought itself, but thought put to work against what one has heard.",
+    "lessonBn": "চিন্তা করুন সত্য খুঁজে পেতে, তার বিরুদ্ধে মামলা সাজাতে নয়। আয়াতটি চিন্তার নিন্দা করে না, নিন্দা করে শোনা সত্যের বিরুদ্ধে খাটানো চিন্তার।"
   }
 };
 

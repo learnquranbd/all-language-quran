@@ -1039,6 +1039,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "74:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Verdict Between Two Verbs",
+          "bn": "দুই ক্রিয়ার মাঝে এক রায়"
+        },
+        "p": [
+          {
+            "en": "Fa-qutila kayfa qaddar: three Arabic words, and the verse is complete. It answers the verse just before it, innahu fakkara wa-qaddar, he thought and he measured, and it is followed by its own double in 74:20, which repeats the words after thumma. The Muyassar reads the run plainly: he made ready within himself an attack on the Qur'an, so he was cursed and deserved ruin for it; how did he prepare it? A verb of measuring closed the verse before, and the same verb closes this one, so the verdict lands on the very act that was described.",
+            "bn": "ফাকুতিলা কাইফা কাদ্দার: আরবিতে তিনটি শব্দ, আর আয়াত শেষ। আগের আয়াতে বলা হয়েছিল, ইন্নাহু ফাক্কারা ওয়া কাদ্দার, সে চিন্তা করল আর মেপে ঠিক করল। এই আয়াত তার জবাব। আর পরের ৭৪:২০ আয়াত সুম্মা দিয়ে শুরু করে একই কথা আবার বলে। মুয়াসসার পুরো ধারাটা সহজ ভাষায় পড়ে: কুরআনের বিরুদ্ধে আঘাত সে মনে মনে প্রস্তুত করেছিল, তাই সে অভিশপ্ত হলো এবং এর ফলে ধ্বংসের যোগ্য হলো। কীভাবে সে তা প্রস্তুত করল! আগের আয়াত শেষ হয়েছিল মাপার ক্রিয়া দিয়ে, এ আয়াতও শেষ হয় সেই একই ক্রিয়ায়। ফলে রায়টা গিয়ে পড়ে ঠিক সেই কাজের উপর, যার বর্ণনা একটু আগে এসেছে।"
+          },
+          {
+            "en": "Whom the passage concerns is not left to guesswork. Ibn Kathir names him as al-Walid ibn al-Mughira al-Makhzumi, one of the chiefs of Quraysh, and at-Tabari relays from Mujahid that the one who thought and measured was al-Walid, on the day of Dar an-Nadwa. The occasion is told at length in the commentaries and is taken up on the pages for 74:11 and 74:23. Here one sentence is enough to place the verse: a man who had heard the Qur'an set about finding the word that would discredit it, and these three words are the response to his search.",
+            "bn": "অংশটি কার সম্পর্কে, তা অনুমানের উপর ছাড়া হয়নি। ইবন কাসীর তার নাম বলেন ওয়ালীদ ইবনুল মুগীরা আল-মাখযূমী, কুরাইশের নেতাদের একজন। তাবারী মুজাহিদ থেকে বর্ণনা করেন, যে চিন্তা করেছিল আর মেপে ঠিক করেছিল, সে ওয়ালীদ, আর ঘটনাটা দারুন নাদওয়ার দিনের। প্রেক্ষাপটের বিস্তারিত তাফসীরগুলোতে আছে, আর ৭৪:১১ ও ৭৪:২৩ আয়াতের পাতায় সে আলোচনা এসেছে। এখানে আয়াতটির জায়গা বোঝাতে এক বাক্যই যথেষ্ট। এক লোক কুরআন শুনেছিল, তারপর এমন একটা কথা খুঁজতে লাগল যা দিয়ে একে খাটো করা যায়। এই তিনটি শব্দ তার সেই খোঁজার জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cursed, Punished, or Overpowered",
+          "bn": "অভিশপ্ত, শাস্তিপ্রাপ্ত, না পরাভূত"
+        },
+        "p": [
+          {
+            "en": "Qutila is literally he was killed, but no commentator fetched for this verse reads it as a report of a death. Al-Qurtubi's first gloss is a single word: lu'ina, he was cursed. Al-Baghawi opens the same way, and at-Tabari, explaining the run of verses together, glosses it as lu'ina too. The Muyassar keeps the curse and adds its consequence: he was cursed, and by that he deserved ruin. Ma'arif al-Qur'an's translation reaches for an English exclamation of the same kind, Death unto him, which is an outcry rather than an announcement.",
+            "bn": "কুতিলা শব্দের আক্ষরিক অর্থ, তাকে হত্যা করা হলো। কিন্তু এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই একে কারও মৃত্যুর খবর হিসেবে পড়ে না। কুরতুবীর প্রথম ব্যাখ্যা এক শব্দের: লুইনা, সে অভিশপ্ত হলো। বাগাভীও শুরু করেন এভাবেই। তাবারী আয়াতগুলো একসঙ্গে ব্যাখ্যা করতে গিয়েও একই অর্থ দেন, লুইনা। মুয়াসসার অভিশাপের সঙ্গে তার পরিণতিও জুড়ে দেয়: সে অভিশপ্ত হলো, আর এর ফলে ধ্বংসের যোগ্য হলো। মাআরিফুল কুরআন অনুবাদে ইংরেজির একটা আক্ষেপসূচক কথা বেছে নেয়, যার মানে দাঁড়ায় মরণ হোক তার। এটা কোনো ঘোষণা নয়, এক ধিক্কার।"
+          },
+          {
+            "en": "Two further glosses stand beside the curse. Az-Zuhri, quoted by both al-Qurtubi and al-Baghawi, says 'udhdhiba: he was punished. Al-Qurtubi then reports that some of the people of interpretation used to say the meaning is that he was overpowered and overcome, since anything brought low and subdued may be called muqattal. He supports this with a line of Imru' al-Qays that speaks of a heart as muqattal. So the one word is read three ways in the sources: cursed, punished, subdued. They are not weighed against one another there, and they are not weighed here either.",
+            "bn": "অভিশাপের পাশাপাশি আরও দুটি ব্যাখ্যা আছে। যুহরীর কথা কুরতুবী ও বাগাভী দুজনেই উদ্ধৃত করেন: উযযিবা, তাকে শাস্তি দেওয়া হলো। এরপর কুরতুবী জানান, তাফসীরকারদের কেউ কেউ বলতেন, অর্থ হলো সে পরাভূত হলো, পরাজিত হলো। কারণ যাকেই নত ও বশ করা হয়, তাকে মুকাত্তাল বলা যায়। এর সমর্থনে তিনি ইমরুল কায়সের একটি পঙ্‌ক্তি আনেন, যেখানে একটি হৃদয়কে মুকাত্তাল বলা হয়েছে। তাহলে উৎসগুলোতে একই শব্দের তিনটি পাঠ: অভিশপ্ত, শাস্তিপ্রাপ্ত, পরাভূত। সেখানে এগুলোর কোনোটিকে অন্যটির উপর প্রাধান্য দেওয়া হয়নি, এখানেও দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worded as a Prayer Against",
+          "bn": "বদদোয়ার ভাষায় বলা"
+        },
+        "p": [
+          {
+            "en": "What the readings share is the form. Al-Qurtubi, right after az-Zuhri's gloss, says that the phrase belongs to the category of supplication, min bab ad-du'a'. Ibn Kathir, in the Arabic and in the English abridgement alike, says of this verse and of its repeat the same few words: a supplication against him. Whichever sense one gives to qutila, then, the sentence is worded as a pronouncement upon the man and not as a narrative of something that later happened to him. The verse judges what he did with his mind; it does not tell the story of his end.",
+            "bn": "পাঠগুলোর মধ্যে মিল তাদের গড়নে। যুহরীর ব্যাখ্যার ঠিক পরেই কুরতুবী বলেন, বাক্যটি দোয়ার শ্রেণির, মিন বাবিদ দুআ। ইবন কাসীর আরবি মূল গ্রন্থে এবং ইংরেজি সংক্ষেপে, দুই জায়গাতেই, এ আয়াত আর এর পুনরাবৃত্তি সম্পর্কে একই ছোট কথা বলেন: এটা তার বিরুদ্ধে বদদোয়া। কাজেই কুতিলা শব্দের যে অর্থই নেওয়া হোক, বাক্যটি লোকটির উপর এক ঘোষিত রায়ের ভাষায় বলা। পরে তার কী ঘটেছিল, তার বিবরণ এটা নয়। আয়াতটি বিচার করে সে নিজের বুদ্ধি দিয়ে কী করেছিল। তার শেষ পরিণতির কাহিনি এটা বলে না।"
+          },
+          {
+            "en": "One commentator adds words of his own. In the English abridgement, Ibn Kathir names al-Walid as one of the chiefs of Quraysh and adds, may Allah curse him. That phrase is his, and the verse does not need a reader to echo it. The verse describes one man and what he did with what he heard, and it pronounces on him alone. It licenses nothing against any living person or community, and it gives no reader the right to aim its words at a neighbour, an opponent, or anyone else whose final end is known only to Allah.",
+            "bn": "একজন তাফসীরকার নিজের কিছু কথাও যোগ করেন। ইংরেজি সংক্ষেপে ইবন কাসীর ওয়ালীদকে কুরাইশের নেতাদের একজন বলে উল্লেখ করেন, তারপর বলেন, আল্লাহ তাকে লানত করুন। কথাটা তাঁর নিজের। পাঠককে তা প্রতিধ্বনি করতে হবে, আয়াত এমন কিছু চায় না। আয়াতটি একজন মানুষের বর্ণনা দেয়, আর শোনা কথার সঙ্গে সে কী আচরণ করেছিল তা বলে। রায়ও শুধু তার উপর। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী, প্রতিপক্ষ বা অন্য যে কারও দিকে এর শব্দগুলো তাক করার অধিকারও কোনো পাঠকের নেই। কার শেষ কেমন হবে, তা কেবল আল্লাহই জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kayfa: Marvel or Any Manner",
+          "bn": "কাইফা: বিস্ময়, না যেভাবেই হোক"
+        },
+        "p": [
+          {
+            "en": "Kayfa qaddar: how he measured! Al-Qurtubi reports that some people took kayfa here as an expression of wonder, ta'jib, the way people say to a man whose doing astonishes them: how did you do this? He compares it with unzur kayfa darabu laka al-amthal, see how they strike likenesses for you, words found at 17:48 and again at 25:9. Al-Baghawi widens the tone: kayfa qaddar is said by way of wonder, of disapproval and of rebuke together. On this reading the question asks for no information. It holds the measuring up to be looked at.",
+            "bn": "কাইফা কাদ্দার: কেমন করে সে মেপে ঠিক করল! কুরতুবী জানান, কিছু লোক এখানে কাইফা শব্দকে বিস্ময়ের প্রকাশ হিসেবে নিয়েছেন। কারও কাজ দেখে অবাক হলে যেমন বলা হয়: এটা তুমি কীভাবে করলে? তিনি এর তুলনা দেন উনযুর কাইফা দারাবূ লাকাল আমসাল কথাটির সঙ্গে, দেখো, তারা তোমার জন্য কেমন সব উপমা বানায়। এ কথা আছে ১৭:৪৮ আয়াতে, আবার ২৫:৯ আয়াতে। বাগাভী সুরটাকে আরও চওড়া করেন। তাঁর মতে কাইফা কাদ্দার একসঙ্গে বিস্ময়, অসম্মতি আর তিরস্কারের ভঙ্গিতে বলা। এ পাঠে প্রশ্নটা কোনো তথ্য চায় না। মাপার কাজটাকেই সবার চোখের সামনে তুলে ধরে।"
+          },
+          {
+            "en": "A second reading turns kayfa from an exclamation into a condition. On the repeat in 74:20, al-Qurtubi explains kayfa qaddar as 'ala ayyi halin qaddar: in whatever way he measured. Al-Baghawi reports the same sense under it is said: cursed in whatever way he measured his words, as one says, I shall surely strike him however he acted. On the first reading the verse marvels at the scheme. On the second it declares that no version of the scheme escapes the verdict, whichever shape he gave it. Both are carried in the sources, and the three words bear either.",
+            "bn": "দ্বিতীয় এক পাঠ কাইফা শব্দকে বিস্ময়সূচক থেকে শর্তে বদলে দেয়। ৭৪:২০ আয়াতের পুনরাবৃত্তিতে কুরতুবী কাইফা কাদ্দারের ব্যাখ্যা দেন আলা আইয়ি হালিন কাদ্দার: যেভাবেই সে মেপে থাকুক। বাগাভীও 'বলা হয়' কথাটি দিয়ে একই অর্থ আনেন: যেভাবেই সে কথা সাজিয়ে থাকুক, সে অভিশপ্ত। যেমন কেউ বলে, সে যা-ই করুক, আমি তাকে মারবই। প্রথম পাঠে আয়াতটি ফন্দিটা দেখে বিস্ময় প্রকাশ করে। দ্বিতীয় পাঠে ঘোষণা করে, ফন্দিটাকে সে যে চেহারাই দিক, কোনো রূপই রায় থেকে রেহাই পাবে না। দুটি পাঠই উৎসে আছে, আর তিনটি শব্দ দুটোই বহন করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Qaddara Weighed",
+          "bn": "কাদ্দারা কী মাপল"
+        },
+        "p": [
+          {
+            "en": "Taqdir is measuring out, fixing the size or shape of a thing. At-Tabari says the man thought about what had been sent down to Muhammad ﷺ of the Qur'an, and measured what he would say about it. Ibn Kathir, on the verse before, says he considered what to say about the Qur'an when he was asked about it, and thought over what speech he could invent, yakhtaliq. The English abridgement renders the verb plotted. The Muyassar's word is a'adda: he made ready within himself the attack he would make on Muhammad ﷺ and on the Qur'an.",
+            "bn": "তাকদীর মানে মেপে ঠিক করা, কোনো জিনিসের আকার বা গড়ন নির্ধারণ করা। তাবারী বলেন, মুহাম্মাদ ﷺ-এর উপর কুরআনের যা নাযিল হয়েছিল, লোকটি তা নিয়ে ভাবল, তারপর মেপে ঠিক করল এ সম্পর্কে কী বলবে। ইবন কাসীর আগের আয়াতের আলোচনায় বলেন, কুরআন সম্পর্কে জিজ্ঞেস করা হলে কী বলবে, সে তা ভাবল। ভাবল, কোন কথা বানিয়ে বলা যায়, ইয়াখতালিক। ইংরেজি সংক্ষেপে ক্রিয়াটির অনুবাদ করা হয়েছে ষড়যন্ত্র করা অর্থে। মুয়াসসারের শব্দ আআদ্দা: মুহাম্মাদ ﷺ ও কুরআনের বিরুদ্ধে যে আঘাত সে হানবে, তা মনে মনে তৈরি করে রাখল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives the verb a narrower sense. Qaddara, it says, comes from taqdir and literally denotes to suggest, and its translation reads: how bad is the suggestion he has put forward! Its picture is of a man who pondered carefully and then proposed the label of magic, on the ground that the Qur'an separates father from son and brother from brother. The difference is small but real: the commentators above describe a charge prepared in private, while Ma'arif describes a proposal put to others. On either reading the measuring was aimed at a verdict he could announce.",
+            "bn": "মাআরিফুল কুরআন ক্রিয়াটিকে আরও সরু অর্থে নেয়। তার মতে কাদ্দারা এসেছে তাকদীর থেকে, আর এর আক্ষরিক অর্থ প্রস্তাব করা। তার অনুবাদও সে অনুযায়ী: কী জঘন্য প্রস্তাবই না সে সামনে আনল! সেখানে ছবিটা এমন এক লোকের, যে খুব ভেবেচিন্তে জাদুর তকমা লাগানোর প্রস্তাব দিল। যুক্তি ছিল, এই বাণী বাবা আর ছেলেকে, ভাই আর ভাইকে আলাদা করে দেয়। পার্থক্যটা ছোট, তবে আসল। উপরের তাফসীরকারেরা বলেন গোপনে প্রস্তুত করা এক অভিযোগের কথা। মাআরিফ বলে অন্যদের সামনে রাখা এক প্রস্তাবের কথা। দুই পাঠেই মাপজোখের লক্ষ্য ছিল এমন এক রায়, যা সে ঘোষণা করতে পারবে।"
+          },
+          {
+            "en": "As-Sa'di gives the reason for the verdict in a single clause that covers this verse and its repeat together: because he measured out a matter that was not within his range, laysa fi tawrihi, and reached for what neither he nor anyone like him could attain. On this reading the fault is not only bad faith but overreach. A man sized up the speech of Allah as though it were a thing he could take the measure of, and then set a label on it. The verb that described his thinking becomes, in as-Sa'di's hands, the name of his presumption.",
+            "bn": "সা'দী রায়ের কারণ বলেন এক বাক্যাংশে, যা এ আয়াত আর এর পুনরাবৃত্তি দুটোকেই জুড়ে নেয়। কারণ সে এমন এক বিষয় মাপতে বসেছিল, যা তার সাধ্যের সীমায় পড়ে না, লাইসা ফী তাওরিহি। হাত বাড়িয়েছিল এমন কিছুর দিকে, যার নাগাল সে নিজে পায় না, তার মতো কেউই পায় না। এ পাঠে দোষ শুধু অসৎ উদ্দেশ্য নয়, সীমা ছাড়িয়ে যাওয়াও। আল্লাহর বাণীকে সে এমনভাবে মাপতে চাইল, যেন এটা তার মাপার মতো কোনো জিনিস। তারপর তার গায়ে একটা তকমা সেঁটে দিল। যে ক্রিয়া তার চিন্তার বর্ণনা দিচ্ছিল, সা'দীর ব্যাখ্যায় সেটাই হয়ে ওঠে তার স্পর্ধার নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Once With Fa, Again With Thumma",
+          "bn": "একবার ফা, আবার সুম্মা"
+        },
+        "p": [
+          {
+            "en": "The next verse says the same words again, now opened with thumma: then may he be ruined, how he measured. The commentators read the repeat differently. Al-Baghawi says it is repeated for emphasis, li-t-ta'kid. Al-Qurtubi reads it as a curse after a curse, la'nan ba'da la'n, and then reports a second view: that the first qutila is one kind of punishment and the second another kind. The Muyassar renders the pair simply: he was cursed, then he was cursed likewise. Each keeps the doubled verdict; they differ over whether the second adds force or adds content.",
+            "bn": "পরের আয়াত একই কথা আবার বলে, এবার শুরুতে সুম্মা: তারপর আবারও ধ্বংস হোক সে, কেমন করে সে মেপে ঠিক করল! এই পুনরাবৃত্তি তাফসীরকারেরা ভিন্ন ভিন্নভাবে পড়েন। বাগাভী বলেন, জোর দেওয়ার জন্য কথাটা দুবার এসেছে, লিত-তাকীদ। কুরতুবী একে পড়েন অভিশাপের পর অভিশাপ হিসেবে, লা'নান বা'দা লা'ন। এরপর তিনি আরেকটি মত জানান: প্রথম কুতিলা এক ধরনের শাস্তি, দ্বিতীয়টি আরেক ধরনের। মুয়াসসার জোড়াটাকে সোজাভাবে বলে: সে অভিশপ্ত হলো, তারপর একইভাবে আবার অভিশপ্ত হলো। সবাই রায়টাকে দ্বিগুণ রাখেন। মতভেদ শুধু এ নিয়ে যে দ্বিতীয়টা জোর বাড়ায়, নাকি নতুন কিছু যোগ করে।"
+          },
+          {
+            "en": "At-Tabari preserves a reading that ties each curse to its own step. Under the verses that follow, he relays from Ibn Zayd an account in which al-Walid weighed the charges in turn and rejected them: it was not poetry, it was not soothsaying. Ibn Zayd then recites the two verses and explains them: cursed, how he measured, when he said it is not poetry; then cursed, how he measured, when he said it is not soothsaying. He does not spell out why the verdict falls on those moments. One way to hear him is that each label he set aside only sent him looking for another.",
+            "bn": "তাবারী এমন এক পাঠ সংরক্ষণ করেছেন, যা প্রতিটি অভিশাপকে আলাদা এক ধাপের সঙ্গে বাঁধে। পরের আয়াতগুলোর আলোচনায় তিনি ইবন যায়দ থেকে একটি বিবরণ আনেন। সেখানে ওয়ালীদ অভিযোগগুলো একটা একটা করে ওজন করে বাতিল করে: এটা কবিতা নয়, এটা গণকের কথাও নয়। তারপর ইবন যায়দ আয়াত দুটি পড়ে ব্যাখ্যা দেন। প্রথম অভিশাপ, যখন সে বলল এটা কবিতা নয়। দ্বিতীয় অভিশাপ, যখন সে বলল এটা গণকের কথা নয়। ঠিক ওই মুহূর্তগুলোতেই রায় কেন পড়ল, তা তিনি খুলে বলেননি। একভাবে কথাটা বোঝা যায়: একেকটা তকমা বাদ দিয়ে সে শুধু আরেকটা তকমার খোঁজে নামছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Judged Before He Spoke",
+          "bn": "মুখ খোলার আগেই রায়"
+        },
+        "p": [
+          {
+            "en": "The Muyassar's running paraphrase shows where the verse sits in the sequence. He thought and prepared his attack, and was cursed for it; then cursed again; then he looked over what he had prepared; then he frowned and scowled, when his stratagems ran thin and he found no fault to strike at; then he turned away, too proud to acknowledge the truth, and only then said it was magic. The verdict of 74:19 falls in the middle of the deliberation, before the word magic is spoken in 74:24. The measuring alone is already judged.",
+            "bn": "মুয়াসসারের ধারাবাহিক ব্যাখ্যা দেখায়, ঘটনার ক্রমে আয়াতটির জায়গা কোথায়। সে ভাবল, আঘাতটা তৈরি করল, আর এর জন্য অভিশপ্ত হলো। তারপর আবার অভিশপ্ত হলো। তারপর যা তৈরি করেছিল, তা নিয়ে আবার ভাবল। তারপর কৌশলগুলো যখন ফুরিয়ে আসছিল, আঘাত করার মতো কোনো খুঁত পাচ্ছিল না, তখন ভ্রু কুঁচকাল, মুখ বাঁকাল। তারপর সত্য মেনে নেওয়াকে নিজের মর্যাদার চেয়ে ছোট ভেবে মুখ ফিরিয়ে নিল। কেবল তখনই বলল, এ তো জাদু। ৭৪:২৪ আয়াতে জাদু শব্দটা উচ্চারিত হওয়ার আগেই, ভাবনার মাঝপথে ৭৪:১৯ আয়াতের রায় এসে পড়ে। শুধু মাপজোখটাই বিচারের জন্য যথেষ্ট ছিল।"
+          },
+          {
+            "en": "Several reports attach the passage to al-Walid. At-Tabari and Ibn Kathir both relay from Qatada, introduced with they claim, a report of what he said after hearing the Qur'an, ending with this verse being revealed about him. Ibn Kathir also relays a longer account through al-'Awfi from Ibn 'Abbas, and Ma'arif al-Qur'an a longer one still from al-Qurtubi. Those narratives, and how much weight they carry, are discussed at 74:23 and are not retold here. None of the tafsir fetched for this verse attaches a sound hadith of the Prophet ﷺ to it.",
+            "bn": "অংশটিকে ওয়ালীদের সঙ্গে যুক্ত করে কয়েকটি বর্ণনা। তাবারী ও ইবন কাসীর দুজনেই কাতাদা থেকে 'তারা দাবি করে' কথাটি দিয়ে একটি বর্ণনা আনেন। কুরআন শোনার পর সে কী বলেছিল, তা সেখানে আছে, আর শেষে আছে যে তার সম্পর্কেই এ আয়াত নাযিল হয়। ইবন কাসীর আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে আরও দীর্ঘ এক বিবরণ আনেন। মাআরিফুল কুরআন কুরতুবী থেকে আনে তার চেয়েও দীর্ঘ একটি। এসব বর্ণনা আর সেগুলোর ওজন কতটা, তা ৭৪:২৩ আয়াতের আলোচনায় এসেছে, এখানে আবার বলা হচ্ছে না। এ আয়াতের জন্য দেখা কোনো তাফসীরে নবী ﷺ-এর কোনো সহীহ হাদীস এর সঙ্গে যুক্ত করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thinking That Serves a Verdict",
+          "bn": "রায়ের সেবায় খাটা চিন্তা"
+        },
+        "p": [
+          {
+            "en": "The verse does not condemn thinking. The verse before it uses two verbs of thought, and the Qur'an describes itself in 38:29 as a blessed Book sent down so that people would reflect on its verses. What is condemned is thinking enlisted for a conclusion already chosen. The commentators' words all point there: he measured what he would say, he thought over what speech he could invent, he made ready an attack. The mind was working, and working hard, and the direction of that effort is exactly what the three words judge.",
+            "bn": "আয়াতটি চিন্তার নিন্দা করে না। আগের আয়াতেই চিন্তার দুটি ক্রিয়া আছে। আর কুরআন ৩৮:২৯ আয়াতে নিজের পরিচয় দেয় এক বরকতময় কিতাব হিসেবে, যা নাযিল হয়েছে যাতে মানুষ এর আয়াত নিয়ে ভাবে। নিন্দা সেই চিন্তার, যাকে আগেই বেছে রাখা এক সিদ্ধান্তের কাজে লাগানো হয়েছে। তাফসীরকারদের সব কথা সেদিকেই ইঙ্গিত করে। সে মেপে ঠিক করল কী বলবে, ভাবল কোন কথা বানানো যায়, একটা আঘাত তৈরি করে রাখল। মাথা খাটছিল, আর বেশ খাটছিল। সেই খাটুনি কোন দিকে গেল, তিনটি শব্দ ঠিক সেটারই বিচার করে।"
+          },
+          {
+            "en": "That makes the verse a mirror held up to the reader, not a stick for others. Most of us have met a truth that asks something costly and felt the pull to measure it rather than be measured by it. As-Sa'di's phrase is worth keeping in view: a matter beyond one's range. The speech of Allah is not something a listener sizes up and labels. When it reaches you, the honest response is to let it weigh you, and to notice the moment when your deliberating has quietly turned into drafting a defence.",
+            "bn": "তাই আয়াতটি পাঠকের সামনে ধরা এক আয়না, অন্যকে পেটানোর লাঠি নয়। আমাদের বেশির ভাগই কখনো না কখনো এমন সত্যের মুখোমুখি হয়েছি, যা চড়া দাম চায়। তখন মন টানে সত্যটাকে মাপতে, নিজে তার মাপে না দাঁড়াতে। সা'দীর কথাটা মনে রাখার মতো: নিজের সাধ্যের বাইরের বিষয়। আল্লাহর বাণী এমন কিছু নয়, যাকে শ্রোতা মেপে নিয়ে একটা তকমা লাগিয়ে দেবে। এ বাণী যখন আপনার কাছে পৌঁছায়, সৎ জবাব হলো তাকে আপনাকে মাপতে দেওয়া। আর খেয়াল রাখা, কখন আপনার ভেবে দেখা চুপিচুপি আত্মপক্ষ সমর্থনের খসড়া লেখায় বদলে গেছে।"
+          },
+          {
+            "en": "The doubled verdict carries a further warning, about persistence. On al-Baghawi's reading the repeat is emphasis; on al-Qurtubi's it is one curse laid upon another. Either way, the scheme was not judged once and then let go. Yet the passage concerns one man, and his case is Allah's to decide, not ours to extend. For the reader it leaves a question that can still be answered while there is time: when I think about what I have heard from the Qur'an, am I looking for its truth, or for my way out of it?",
+            "bn": "দ্বিগুণ রায়ের মধ্যে আরেকটা সতর্কবার্তাও আছে, লেগে থাকা নিয়ে। বাগাভীর পাঠে পুনরাবৃত্তি জোর দেওয়ার জন্য, কুরতুবীর পাঠে এক অভিশাপের উপর আরেক অভিশাপ। যেভাবেই পড়া হোক, ফন্দিটার বিচার একবার করে ছেড়ে দেওয়া হয়নি। তবু অংশটি একজন মানুষকে নিয়ে, আর তার ফয়সালা আল্লাহর হাতে। আমাদের কাজ তা অন্যদের উপর টেনে নেওয়া নয়। পাঠকের জন্য আয়াতটি রেখে যায় এমন এক প্রশ্ন, যার জবাব সময় থাকতে এখনো দেওয়া যায়: কুরআন থেকে যা শুনেছি, তা নিয়ে যখন ভাবি, আমি কি তার সত্য খুঁজি, নাকি তা থেকে বেরোনোর পথ খুঁজি?"
+          }
+        ]
+      }
+    ]
+  },
   "74:23": {
     "sections": [
       {
