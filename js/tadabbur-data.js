@@ -42743,6 +42743,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Promise and warning are weighed by a just Lord: hold to the signs already made plain to you, and leave the verdict on others to Him.",
     "lessonBn": "প্রতিশ্রুতি আর সতর্কবাণী মাপেন ন্যায়বান রব। যে নিদর্শন আপনার সামনে স্পষ্ট হয়েছে তা আঁকড়ে ধরুন, আর অন্যদের রায় তাঁর হাতেই ছেড়ে দিন।"
+  },
+  "5:15": {
+    "reflectionEn": "The verses before this one tell of covenants taken and broken, in the third person. Then the speech turns and faces its listeners: O People of the Scripture, Our Messenger has come to you. He brings to light much of what had been kept back from the Book, and he passes over much more. Both halves matter. What was hidden is shown so that the truth stands clear, and what serves no purpose is left alone. Then comes the gift itself, a light from Allah and a Book that makes things plain. Light is of little use to someone who keeps the curtains shut. So I ask what I have hidden from the truth, and whether I let in the light that has already reached me.",
+    "reflectionBn": "এর আগের আয়াতগুলো অঙ্গীকার নেওয়া আর ভাঙার কথা বলে, যেন দূরের কারও গল্প। তারপর কথা ঘুরে সোজা শ্রোতাদের দিকে তাকায়: হে কিতাবধারীগণ, তোমাদের কাছে আমার রাসূল এসে গেছেন। কিতাবের যা কিছু চাপা রাখা হয়েছিল, তার অনেকটা তিনি খুলে দেখান, আর আরও অনেক কিছু ছেড়ে দেন। দুটো অংশই জরুরি। লুকানো জিনিস সামনে আসে যাতে সত্যটা পরিষ্কার দাঁড়ায়, আর যাতে কোনো লাভ নেই তা নিয়ে টানাটানি হয় না। এরপর আসে আসল দান: আল্লাহর পক্ষ থেকে আলো, আর এমন এক কিতাব যা সবকিছু স্পষ্ট করে। জানালা বন্ধ রাখলে আলো কোনো কাজে আসে না। তাই নিজেকে জিজ্ঞেস করি, সত্যের কোন কথা আমি চেপে রেখেছি, আর যে আলো আমার কাছে পৌঁছে গেছে, তাকে ভেতরে আসতে দিয়েছি কি?",
+    "pointsEn": [
+      "Is there something true that I know and keep quiet about because saying it would cost me?",
+      "When I correct someone, do I bring up only what helps them see the truth, or every fault I can find?",
+      "Which part of the Qur'an have I read many times without letting it light up anything in my life?",
+      "Have I ever kept knowledge to myself, or bent it, because it went against my own side?",
+      "What is one thing I could pass over this week instead of exposing it?"
+    ],
+    "pointsBn": [
+      "এমন কোনো সত্য কি আছে, যা আমি জানি অথচ বললে নিজের ক্ষতি হবে বলে চুপ থাকি?",
+      "কাউকে শোধরাতে গেলে আমি কি শুধু সেটুকু তুলি যা তাকে সত্য দেখতে সাহায্য করে, নাকি খুঁজে পাওয়া সব দোষই সামনে আনি?",
+      "কুরআনের কোন অংশ আমি বহুবার পড়েছি, অথচ আমার জীবনের কিছুই তা দিয়ে আলোকিত হতে দিইনি?",
+      "নিজের দলের বিপক্ষে যায় বলে আমি কি কখনো কোনো জ্ঞান চেপে রেখেছি, বা ঘুরিয়ে বলেছি?",
+      "এ সপ্তাহে এমন কোন একটা বিষয় আমি ছেড়ে দিতে পারি, যা ফাঁস না করলেও চলে?"
+    ],
+    "lessonEn": "Allah sent light and a clear Book; do not hide what is true, do not chase what serves no purpose, and let that light in.",
+    "lessonBn": "আল্লাহ আলো আর স্পষ্ট কিতাব পাঠিয়েছেন। সত্য লুকাবেন না, অকাজের পেছনে ছুটবেন না, আর সেই আলোকে ভেতরে আসতে দিন।"
   }
 };
 

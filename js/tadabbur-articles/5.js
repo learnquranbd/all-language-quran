@@ -907,6 +907,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "Turned to Face the Listener",
+          "bn": "শ্রোতার দিকে ফিরে কথা"
+        },
+        "p": [
+          {
+            "en": "Three verses have spoken about the People of the Scripture in the third person. 5:12 recalls the covenant taken from the Children of Israel, 5:13 their breaking of it, and 5:14 the covenant taken from those who say they are Christians. Then 5:15 turns and speaks to them directly: ya ahla al-kitab, O People of the Scripture. As-Sa'di links the two passages: having told what Allah took from them and how they broke it except a few, He commands all of them to believe in Muhammad ﷺ.",
+            "bn": "আগের তিনটি আয়াত আহলে কিতাবের কথা বলেছে দূর থেকে, তাদের সম্পর্কে, তাদের উদ্দেশে নয়। ৫:১২ মনে করায় বনী ইসরাঈলের কাছ থেকে নেওয়া অঙ্গীকার, ৫:১৩ সেই অঙ্গীকার ভাঙার কথা, আর ৫:১৪ যারা নিজেদের খ্রিস্টান বলে তাদের কাছ থেকে নেওয়া অঙ্গীকার। এরপর ৫:১৫ মুখ ফিরিয়ে সরাসরি তাদের ডাকে: ইয়া আহলাল কিতাব, হে কিতাবধারীগণ। দুই অংশের যোগসূত্রটা সা'দী দেখিয়ে দেন। আল্লাহ তাদের কাছ থেকে কী নিয়েছিলেন আর অল্প কজন ছাড়া তারা কীভাবে তা ভেঙেছে, সেটা জানানোর পর তিনি তাদের সবাইকে মুহাম্মাদ ﷺ-এর উপর ঈমান আনার আদেশ দিচ্ছেন।"
+          },
+          {
+            "en": "Who is being called? At-Tabari says the address is to the body of the People of the Scripture, Jews and Christians, who lived in the time of the Messenger ﷺ. Al-Qurtubi reads al-kitab as a genus word meaning the books, so that all of them are addressed; al-Baghawi's phrase is people of the two Books. Rasuluna, Our Messenger, is Muhammad ﷺ, as at-Tabari reports from Qatada. Ibn Kathir widens the frame: Allah sent him to all the people of the earth, Arabs and non-Arabs, the unlettered and the people of scripture alike.",
+            "bn": "ডাকটা কাদের প্রতি? তাবারী বলেন, রাসূল ﷺ-এর যুগে যে ইহুদি ও খ্রিস্টানরা ছিল, আহলে কিতাবের সেই গোটা দলকে এখানে সম্বোধন করা হয়েছে। কুরতুবীর মতে আল-কিতাব শব্দটি জাতিবাচক, অর্থাৎ সব কিতাব, তাই সবাই এ ডাকের আওতায়। বাগাভী একই কথা বলেন অন্যভাবে: দুই কিতাবের অনুসারীরা। রাসূলুনা, আমার রাসূল, মানে মুহাম্মাদ ﷺ; তাবারী কাতাদা থেকে এ ব্যাখ্যা বর্ণনা করেন। ইবন কাসীর পরিসরটা আরও বড় করে দেখান। আল্লাহ তাঁকে পাঠিয়েছেন পৃথিবীর সব মানুষের কাছে: আরব ও অনারব, নিরক্ষর আর কিতাবধারী, সবার কাছে।"
+          },
+          {
+            "en": "The verse has twenty-three Arabic words and two sentences that each open with qad ja'akum, there has come to you. The first sentence is about the Messenger and what he does: he makes clear much of what they used to conceal of the Scripture, and he passes over much. The second is about what has come from Allah: a light and a clear Book. Further on, 5:19 repeats the opening call and adds a different point, the interval of messengers before him; it has its own article.",
+            "bn": "আরবিতে আয়াতটি তেইশ শব্দের। এতে দুটি বাক্য, দুটিরই শুরু কাদ জা'আকুম দিয়ে, অর্থাৎ তোমাদের কাছে এসে গেছে। প্রথম বাক্য রাসূল ﷺ ও তাঁর কাজ নিয়ে। কিতাবের যা কিছু তারা গোপন রাখত, তার অনেকটা তিনি স্পষ্ট করে দেন, আর অনেক কিছু ছেড়ে দেন। দ্বিতীয় বাক্য আল্লাহর পক্ষ থেকে যা এসেছে তা নিয়ে: আলো আর স্পষ্ট কিতাব। আরেকটু পরে ৫:১৯ একই ডাক আবার দেয়, তবে নতুন কথা যোগ করে: তাঁর আগে রাসূল আগমনের বিরতি। সে আয়াতের জন্য আলাদা প্রবন্ধ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Back From the Book",
+          "bn": "কিতাবের যা চাপা ছিল"
+        },
+        "p": [
+          {
+            "en": "Kuntum tukhfuna: you used to conceal, a habit, not a single act. At-Tabari glosses it as what you used to keep back from people and would not make clear to them, of what is in your Book. Al-Muyassar puts it in one line: much of what you hid from people of what is in the Torah and the Gospel. As-Sa'di adds a detail about the audience it was kept from: they hid it from people, even from the common folk of their own faith.",
+            "bn": "কুনতুম তুখফূনা: তোমরা গোপন করতে। কথাটা একবারের কাজ নয়, দীর্ঘদিনের অভ্যাস। তাবারীর ব্যাখ্যায়, তোমাদের কিতাবে যা আছে তার যে অংশ তোমরা মানুষের কাছ থেকে আড়াল করে রাখতে, তাদের কাছে খুলে বলতে না। মুয়াসসার একটি লাইনেই বলে: তাওরাত ও ইনজীলের যা কিছু তোমরা মানুষের কাছে লুকিয়েছিলে, তার অনেকটা। কার কাছ থেকে লুকানো হতো, সা'দী সেটাও জানান। তারা তা লুকাত সাধারণ মানুষের কাছ থেকে, এমনকি নিজেদের ধর্মের সাধারণ অনুসারীদের কাছ থেকেও।"
+          },
+          {
+            "en": "What was concealed? The commentators give lists that overlap without matching. At-Tabari names one thing: the stoning of married adulterers, which the Messenger ﷺ made known. Al-Baghawi gives the description of Muhammad ﷺ and the verse of stoning, and other things besides. As-Sa'di gives the description of Muhammad ﷺ in their books, the glad tidings of him found there, and the verse of stoning. Al-Qurtubi gives belief in him, the verse of stoning, and the story of the Sabbath-breakers who were turned into apes, which, he says, they used to hide.",
+            "bn": "কী লুকানো হয়েছিল? তাফসীরকারদের তালিকা একটার সঙ্গে আরেকটা মেলে, তবে হুবহু নয়। তাবারী একটি জিনিসের নাম নেন: বিবাহিত ব্যভিচারী নারী-পুরুষকে পাথর মেরে হত্যার বিধান, যা রাসূল ﷺ প্রকাশ করে দিয়েছিলেন। বাগাভী বলেন মুহাম্মাদ ﷺ-এর বর্ণনা আর রজমের আয়াত, সঙ্গে আরও কিছু। সা'দী বলেন তাদের কিতাবে মুহাম্মাদ ﷺ-এর বর্ণনা, সেখানে থাকা তাঁর সুসংবাদ, আর রজমের আয়াত। কুরতুবী বলেন তাঁর উপর ঈমান আনার কথা, রজমের আয়াত, আর শনিবারের সীমা লঙ্ঘনকারীদের বানরে পরিণত হওয়ার ঘটনা। তাঁর ভাষায়, এগুলো তারা লুকিয়ে রাখত।"
+          },
+          {
+            "en": "Ibn Kathir reads the clause more widely. For him the Messenger ﷺ makes clear not only what was hidden but what they had altered, distorted, misinterpreted, and falsely attributed to Allah. Al-Qurtubi takes min al-kitab, of the Scripture, to mean from your books, in keeping with his reading of the word as a genus. All of them agree that it was the Messenger ﷺ himself who brought it into the open.",
+            "bn": "ইবন কাসীর বাক্যটিকে আরও প্রশস্ত অর্থে পড়েন। তাঁর মতে রাসূল ﷺ শুধু লুকানো জিনিসই প্রকাশ করেননি। তারা যা বদলে দিয়েছিল, বিকৃত করেছিল, ভুল ব্যাখ্যায় ঘুরিয়েছিল, আর আল্লাহর নামে মিথ্যা জুড়ে দিয়েছিল, সেগুলোও তিনি স্পষ্ট করেছেন। কুরতুবী মিনাল কিতাব, অর্থাৎ কিতাব থেকে, কথাটির অর্থ করেন তোমাদের কিতাবগুলো থেকে। শব্দটিকে জাতিবাচক ধরার সঙ্গে এটা মিলে যায়। সবাই একমত, এসব সামনে এনেছেন রাসূল ﷺ নিজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ruling Brought Into View",
+          "bn": "আড়াল থেকে বেরোনো বিধান"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records, under the words it is said, that the verse came down about the Messenger ﷺ making the stoning ruling known after they had hidden it. He supports this with a saying of Ibn 'Abbas (RA), which he gives through two chains, and Ibn Kathir cites the same saying from al-Hakim's Mustadrak. It is the Companion's own statement, not words of the Prophet ﷺ, and its subject is that stoning was among the things they concealed, with this verse as the place where the Qur'an points to it.",
+            "bn": "তাবারী 'বলা হয়' কথাটি দিয়ে একটি মত উল্লেখ করেন। তা হলো, তারা রজমের বিধান লুকিয়ে রাখার পর রাসূল ﷺ যখন তা প্রকাশ করে দেন, তখন এ আয়াত নাযিল হয়। এর সমর্থনে তিনি ইবন আব্বাস (রাঃ)-এর একটি উক্তি আনেন, দুটি সনদে। ইবন কাসীরও একই উক্তি উদ্ধৃত করেন হাকিমের মুসতাদরাক থেকে। এটা সাহাবীর নিজের কথা, নবী ﷺ-এর বাণী নয়। এর বিষয়বস্তু হলো, তারা যা গোপন করত তার মধ্যে রজমও ছিল, আর কুরআন এ আয়াতে সে দিকেই ইঙ্গিত করেছে।"
+          },
+          {
+            "en": "At-Tabari also brings a report from 'Ikrimah, a Successor who names no Companion above him, about Jews who came to the Prophet ﷺ asking about stoning. Its events belong to the passage at 5:41 to 5:44, and it is left for 5:44. None of the tafsirs read for this verse attaches a sound hadith of the Prophet ﷺ to it. What they bring is a Companion's saying and a Successor's report, and the verse's occasion is best seen in its placement, right after the broken covenants.",
+            "bn": "তাবারী তাবেয়ী ইকরিমার একটি বর্ণনাও আনেন। ইকরিমা তাঁর উপরে কোনো সাহাবীর নাম বলেননি। বর্ণনাটি সেই ইহুদিদের নিয়ে, যারা রজম সম্পর্কে জানতে নবী ﷺ-এর কাছে এসেছিল। এর ঘটনা ৫:৪১ থেকে ৫:৪৪ পর্যন্ত অংশের, তাই তা ৫:৪৪-এর জন্য রেখে দেওয়া হলো। এ আয়াতের জন্য পড়া কোনো তাফসীরই নবী ﷺ-এর কোনো সহীহ হাদীস এর সঙ্গে যুক্ত করেনি। তারা এনেছে একজন সাহাবীর উক্তি আর একজন তাবেয়ীর বর্ণনা। আয়াতের প্রেক্ষাপট বরং বোঝা যায় এর অবস্থান থেকে: ভাঙা অঙ্গীকারগুলোর ঠিক পরেই এর জায়গা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proof From an Unlettered Man",
+          "bn": "নিরক্ষর মানুষের হাতে প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di sees in this clause a decisive sign of prophethood. The People of the Scripture were the ones people pointed to for knowledge, and at that time no one had knowledge of these matters except what they held. Anyone eager to learn had no way to it except through them. Then the Messenger ﷺ brought this Qur'an, which made clear what they had kept hidden among themselves, and he was unlettered, neither reading nor writing.",
+            "bn": "সা'দী এ বাক্যে নবুওয়াতের এক অকাট্য নিদর্শন দেখেন। জ্ঞানের প্রশ্নে মানুষ তখন আহলে কিতাবের দিকেই তাকাত। সে যুগে এসব বিষয়ের জ্ঞান তাদের কাছে যা ছিল, তার বাইরে আর কারও কাছে ছিল না। কেউ জানতে চাইলে তাদের কাছে যাওয়া ছাড়া কোনো পথ ছিল না। এমন সময় রাসূল ﷺ এই কুরআন নিয়ে এলেন, যা তাদের নিজেদের মধ্যে চেপে রাখা কথাগুলো স্পষ্ট করে দিল। অথচ তিনি ছিলেন উম্মী, পড়তেও জানতেন না, লিখতেও না।"
+          },
+          {
+            "en": "That, as-Sa'di concludes, is among the clearest proofs that settle his message beyond doubt. Al-Qurtubi points the same way from another side: what the Messenger ﷺ chose to make clear was what serves as proof of his prophethood, evidence of his truthfulness, and testimony to his message. At-Tabari ties the disclosure to the light at the end of the verse: part of how the Messenger ﷺ lit up the truth was his making clear to the Jews much of what they used to hide from the Book.",
+            "bn": "সা'দীর উপসংহার: তাঁর রিসালাত নিশ্চিতভাবে প্রমাণ করে যেসব দলিল, এটা তাদের মধ্যে সবচেয়ে স্পষ্টগুলোর একটি। কুরতুবীও অন্য দিক থেকে একই দিকে ইশারা করেন। রাসূল ﷺ যা স্পষ্ট করতে বেছে নিয়েছিলেন, তা ছিল তাঁর নবুওয়াতের প্রমাণ, তাঁর সত্যবাদিতার দলিল আর তাঁর রিসালাতের সাক্ষ্য। তাবারী এই প্রকাশ করে দেওয়াকে জুড়ে দেন আয়াতের শেষের আলোর সঙ্গে। রাসূল ﷺ যেভাবে সত্যকে আলোকিত করেছিলেন, তার একটা অংশ ছিল ইহুদিদের কাছে কিতাবের লুকানো অনেক কথা খুলে বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "And Passing Over Much",
+          "bn": "আর অনেক কিছু ছেড়ে দেন"
+        },
+        "p": [
+          {
+            "en": "Wa ya'fu 'an kathir: and he passes over much. The verb is the one used for pardoning, and the commentators read it in two related ways. The first is about speech. Ibn Kathir says the Messenger ﷺ stayed silent about much of what they had changed, since there was no benefit in explaining it. Al-Muyassar and as-Sa'di give the same idea in identical words: he leaves unexplained what wisdom does not call for. Al-Qurtubi says he leaves it and does not explain it.",
+            "bn": "ওয়া ইয়া'ফূ আন কাসীর: আর তিনি অনেক কিছু ছেড়ে দেন। ক্রিয়াটি সেই শব্দ, যা ক্ষমার অর্থেও আসে। তাফসীরকারেরা একে দুইভাবে পড়েন, দুটো কাছাকাছি। প্রথমটি কথা বলা নিয়ে। ইবন কাসীর বলেন, তারা যা বদলেছিল তার অনেক বিষয়ে রাসূল ﷺ চুপ ছিলেন, কারণ সেগুলো খুলে বলায় কোনো ফায়দা ছিল না। মুয়াসসার আর সা'দী হুবহু একই কথায় বলেন: হিকমত যা দাবি করে না, তার ব্যাখ্যা তিনি ছেড়ে দেন। কুরতুবী বলেন, তিনি তা ছেড়ে দেন, খুলে বলেন না।"
+          },
+          {
+            "en": "Al-Qurtubi gives the reason for the selection. The Messenger ﷺ made clear only what bore on proof of his prophethood and left what there was no need to explain. The second reading is about accountability. Al-Baghawi says he turns away from much of what you hid, does not take it up, and does not take you to task for it. At-Tabari says he leaves off holding you to account for much of what you hid of the Torah and do not act upon, until Allah commands him to hold you to it.",
+            "bn": "কেন কিছু বলা হলো আর কিছু নয়, কুরতুবী তার কারণও দেন। রাসূল ﷺ শুধু সেটুকুই স্পষ্ট করেছেন, যা তাঁর নবুওয়াতের প্রমাণের সঙ্গে জড়িত। যা বলার প্রয়োজন ছিল না, তা ছেড়ে দিয়েছেন। দ্বিতীয় পাঠটি জবাবদিহি নিয়ে। বাগাভী বলেন, তোমরা যা লুকিয়েছিলে তার অনেক কিছু থেকে তিনি মুখ ফিরিয়ে নেন। সেগুলো নিয়ে কথা তোলেন না, সেজন্য তোমাদের পাকড়াও করেন না। তাবারী বলেন, তাওরাতের যে অংশ তোমরা লুকিয়েছ আর যার উপর আমল কর না, তার অনেক কিছুর জন্য তিনি তোমাদের ধরছেন না, যতক্ষণ না আল্লাহ তাঁকে সে আদেশ দেন।"
+          },
+          {
+            "en": "The two readings do not cancel each other; one looks at what is said, the other at what is pursued. Al-Qurtubi keeps a further line, under it is said: he passes over much and does not tell you of it. He also relays, with the word dhukira, it is mentioned, and no chain, a report about a rabbi who questioned the Prophet ﷺ on this very pardon. It carries no grading, and nothing here rests on it.",
+            "bn": "দুটি পাঠ একে অপরকে বাতিল করে না। একটি দেখে কী বলা হলো, অন্যটি দেখে কী নিয়ে ধরা হলো। কুরতুবী 'বলা হয়' দিয়ে আরেকটি মতও রাখেন: তিনি অনেক কিছু ছেড়ে দেন, তোমাদের তা জানান না। এ ছাড়া তিনি যুকিরা, অর্থাৎ 'উল্লেখ করা হয়' শব্দে, কোনো সনদ ছাড়া এক ইহুদি আলেমের একটি বর্ণনা আনেন, যিনি এই ছেড়ে দেওয়া নিয়েই নবী ﷺ-কে প্রশ্ন করেছিলেন। এর কোনো মান উল্লেখ নেই, আর এখানকার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Light Has Come",
+          "bn": "কোন আলো এসেছে"
+        },
+        "p": [
+          {
+            "en": "Qad ja'akum mina Allahi nur: there has come to you from Allah a light. Al-Qurtubi glosses nur as diya', radiance. What the light is, the commentators answer in three ways. At-Tabari says it is Muhammad ﷺ, by whom Allah lit up the truth, made Islam manifest and effaced shirk, so that he is a light for whoever seeks light through him. Al-Baghawi also says it means Muhammad ﷺ, and then adds, under it is said, that it is Islam.",
+            "bn": "কাদ জা'আকুম মিনাল্লাহি নূর: তোমাদের কাছে আল্লাহর পক্ষ থেকে আলো এসেছে। কুরতুবী নূরের অর্থ করেন দিয়া, অর্থাৎ ঔজ্জ্বল্য। এ আলো আসলে কী, তার তিনটি ভিন্ন উত্তর পাওয়া যায়। তাবারী বলেন, এ আলো মুহাম্মাদ ﷺ। তাঁর মাধ্যমে আল্লাহ সত্যকে আলোকিত করেছেন, ইসলামকে প্রকাশ্য করেছেন, শিরককে মুছে দিয়েছেন। তাই যে তাঁর কাছ থেকে আলো নিতে চায়, তার জন্য তিনি আলো। বাগাভীও বলেন, এর অর্থ মুহাম্মাদ ﷺ। তারপর 'বলা হয়' দিয়ে যোগ করেন: এর অর্থ ইসলাম।"
+          },
+          {
+            "en": "Al-Qurtubi lists both views without choosing: it is said, Islam, and it is said, Muhammad ﷺ, and he names az-Zajjaj as his source. As-Sa'di gives a third answer: the light is the Qur'an, by which one finds light in the darkness of ignorance and the blindness of misguidance. Al-Muyassar takes light and clear Book together as one thing, the Noble Qur'an. Ibn Kathir introduces the whole clause as Allah telling of the Qur'an that He sent down on His Prophet ﷺ.",
+            "bn": "কুরতুবী কোনোটা বেছে না নিয়ে দুটো মতই রাখেন: বলা হয়, ইসলাম; আবার বলা হয়, মুহাম্মাদ ﷺ। সূত্র হিসেবে তিনি যাজ্জাজের নাম নেন। সা'দী দেন তৃতীয় উত্তর: এ আলো কুরআন। মূর্খতার অন্ধকারে আর গোমরাহির অন্ধত্বে এর কাছ থেকেই আলো পাওয়া যায়। মুয়াসসার আলো আর স্পষ্ট কিতাবকে একসঙ্গে একটি জিনিস ধরে: আল-কুরআনুল কারীম। ইবন কাসীর পুরো বাক্যটিকে পরিচয় করান এভাবে: এখানে আল্লাহ জানাচ্ছেন সেই কুরআনের কথা, যা তিনি তাঁর নবী ﷺ-এর উপর নাযিল করেছেন।"
+          },
+          {
+            "en": "So the light is the Messenger ﷺ, or Islam, or the Qur'an. Where it is the Messenger ﷺ or Islam, the light and the Book are two gifts; where it is the Qur'an, they are one. None of the commentators read here calls the other views wrong, and this article leaves the question where they leave it. At-Tabari's own words say what he means by calling the Messenger ﷺ a light: through him the truth was lit up. Another verse, 4:174, speaks of a clear light sent down; it has its own place.",
+            "bn": "তাহলে আলো হলো রাসূল ﷺ, অথবা ইসলাম, অথবা কুরআন। আলো যদি রাসূল ﷺ বা ইসলাম হয়, তবে আলো আর কিতাব দুটি আলাদা দান। আর আলো যদি কুরআন হয়, তবে দুটো একই জিনিস। এখানে পড়া কোনো তাফসীরকার অন্য মতগুলোকে ভুল বলেননি, আর এ প্রবন্ধও প্রশ্নটাকে সেখানেই রাখছে, যেখানে তাঁরা রেখেছেন। রাসূল ﷺ-কে আলো বলে তাবারী কী বোঝান, তা তাঁর নিজের কথাতেই আছে: তাঁর মাধ্যমে সত্য আলোকিত হয়েছে। ৪:১৭৪ আয়াতেও নাযিল করা এক স্পষ্ট আলোর কথা আছে। সে আলোচনার জায়গা সেখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clear, and Making Clear",
+          "bn": "নিজে স্পষ্ট, অন্যকেও স্পষ্ট করে"
+        },
+        "p": [
+          {
+            "en": "Wa kitabun mubin: and a clear Book. Al-Baghawi notes that mubin can carry two senses. It can mean bayyin, clear in itself, or, as it is said, making clear, and he identifies the Book as the Qur'an. At-Tabari's gloss dwells on what it makes clear: a Book containing the clarification of what they had differed over among themselves, namely the oneness of Allah, what He made lawful and unlawful, and the laws of His religion.",
+            "bn": "ওয়া কিতাবুম মুবীন: আর স্পষ্ট কিতাব। বাগাভী জানান, মুবীন শব্দে দুটি অর্থ থাকতে পারে। এর মানে হতে পারে বাইয়িন, অর্থাৎ নিজে স্পষ্ট। আবার 'বলা হয়', এর মানে যা অন্যকে স্পষ্ট করে দেয়। আর এ কিতাব হলো কুরআন। তাবারীর ব্যাখ্যার জোর এ কিতাব কী স্পষ্ট করে, তার উপর। এ এমন কিতাব, যাতে আছে তাদের নিজেদের মধ্যকার মতভেদের মীমাংসা: আল্লাহর তাওহীদ, তাঁর হালাল ও হারাম, আর তাঁর দ্বীনের বিধিবিধান।"
+          },
+          {
+            "en": "At-Tabari continues: it is the Qur'an that Allah sent down on our Prophet Muhammad ﷺ, making clear to people everything they need in the matter of their religion until they know its truth from its falsehood. Al-Qurtubi gives the same reason in fewer words: it is the Qur'an, for it makes the rulings clear. As-Sa'di widens the scope again. The Book makes clear everything creation needs in its religion and its worldly life.",
+            "bn": "তাবারী আরও বলেন, এ সেই কুরআন, যা আল্লাহ আমাদের নবী মুহাম্মাদ ﷺ-এর উপর নাযিল করেছেন। দ্বীনের ব্যাপারে মানুষের যা কিছু দরকার, এ কিতাব সব স্পষ্ট করে দেয়, যাতে তারা হক আর বাতিল আলাদা করে চিনতে পারে। কুরতুবী একই কারণ বলেন অল্প কথায়: এ কুরআন, কারণ এটি বিধানগুলো স্পষ্ট করে। সা'দী পরিসর আবার বড় করেন। তাঁর মতে এ কিতাব সৃষ্টির দ্বীন ও দুনিয়ার যাবতীয় প্রয়োজনের কথা স্পষ্ট করে দেয়।"
+          },
+          {
+            "en": "As-Sa'di then names what that includes: knowledge of Allah, His names, His attributes and His acts, and knowledge of His rulings, both those of the law and those of recompense. The very next verse, 5:16, carries the thought on, saying that by it Allah guides those who follow His pleasure to the ways of peace and brings them out of the darknesses into the light. Ibn Kathir reads the two verses together. This article only points to it.",
+            "bn": "এর ভেতরে কী কী পড়ে, সা'দী তা গুনে বলেন: আল্লাহকে জানা, তাঁর নাম, তাঁর গুণাবলি ও তাঁর কাজ জানা, আর তাঁর বিধান জানা, শরীয়তের বিধানও, প্রতিদানের বিধানও। ঠিক পরের আয়াত, ৫:১৬, কথাটা আরও এগিয়ে নেয়। সেখানে বলা হয়েছে, যারা আল্লাহর সন্তুষ্টির অনুসারী, এর দ্বারা তিনি তাদের শান্তির পথে চালান, আর অন্ধকার থেকে আলোর দিকে বের করে আনেন। ইবন কাসীর দুটি আয়াত একসঙ্গে পড়েন। এখানে কেবল সেদিকে ইশারা করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Invitation, Then a Mirror",
+          "bn": "আগে দাওয়াত, তারপর আয়না"
+        },
+        "p": [
+          {
+            "en": "The verse calls the People of the Scripture as an invitation: something has come to you, and it is light. The concealment it describes is a charge the commentators make about those of the Messenger's ﷺ own time; at-Tabari names the Jews and Christians who lived then, and as-Sa'di speaks of the learned who held the knowledge at that time. It is not a verdict on Jews or Christians living today, and it licenses no hostility, polemic or political use against any person or community.",
+            "bn": "আয়াতটি আহলে কিতাবকে ডাকে দাওয়াত হিসেবে: তোমাদের কাছে কিছু এসেছে, আর তা আলো। এতে যে গোপন করার কথা আছে, তাফসীরকারেরা তা বলেছেন রাসূল ﷺ-এর নিজের যুগের মানুষদের সম্পর্কে। তাবারী নাম নেন সে সময়ের ইহুদি ও খ্রিস্টানদের, আর সা'দী বলেন সে যুগে জ্ঞানের অধিকারী আলেমদের কথা। আজকের কোনো ইহুদি বা খ্রিস্টানের ব্যাপারে এ আয়াত কোনো রায় নয়। কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে শত্রুতা, বিতর্কের খোঁচা কিংবা রাজনৈতিক ব্যবহারের অনুমতিও এটি দেয় না।"
+          },
+          {
+            "en": "The verse also holds up a mirror to those who now carry the clear Book. Concealment is not a fault that belongs only to others. Knowledge can be kept back because it is inconvenient, softened because it goes against one's own side, or simply left on the shelf, read and never acted on. A Book described as light does nothing for the one who keeps it closed. How much of what has reached us have we actually let in? And the manner the commentators describe is a model too: bring out what establishes the truth, and pass over what serves no purpose.",
+            "bn": "আয়াতটি আজ যারা এই স্পষ্ট কিতাব বহন করছে, তাদের সামনেও একটা আয়না তুলে ধরে। গোপন করা শুধু অন্যদের দোষ নয়। জ্ঞান চেপে রাখা যায় অসুবিধাজনক বলে। নিজের দলের বিপক্ষে যায় বলে তাকে নরম করে বলা যায়। কিংবা তাকে তাকেই তুলে রাখা যায়: পড়া হলো, আমল হলো না। যে কিতাবকে আলো বলা হয়েছে, বন্ধ করে রাখলে তা কারও কাজে আসে না। যা আমাদের কাছে পৌঁছেছে, তার কতটুকু আমরা আসলে ভেতরে আসতে দিয়েছি? তাফসীরকারেরা রাসূল ﷺ-এর যে ধরন বর্ণনা করেছেন, সেটাও এক আদর্শ: যা সত্য প্রতিষ্ঠা করে তা সামনে আনুন, আর যাতে কোনো ফায়দা নেই তা ছেড়ে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "5:17": {
     "sections": [
       {
