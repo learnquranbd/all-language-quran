@@ -143,6 +143,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "Turning Away, Then Denial",
+          "bn": "মুখ ফেরানো থেকে অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "Surah al-An'am opens with praise of the One who created the heavens and the earth and made darkness and light, and in that same first verse, 6:1, it notes that those who disbelieve set up equals with their Lord. Then 6:4 describes a habit: no sign comes to them from among their Lord's signs but they turn away from it. Verse 6:5 begins with fa-qad, so indeed, and names what that habit amounted to once the truth itself arrived: they denied it, and they are told that news is on its way.",
+            "bn": "সূরা আনআম শুরু হয়েছে সেই সত্তার প্রশংসা দিয়ে, যিনি আসমান ও যমীন সৃষ্টি করেছেন, অন্ধকার ও আলো বানিয়েছেন। সেই প্রথম আয়াতেই, ৬:১-এ, বলা হয়েছে যে কাফিররা তাদের রবের সমকক্ষ দাঁড় করায়। এরপর ৬:৪ একটি অভ্যাসের কথা বলে: রবের নিদর্শনগুলোর কোনোটি তাদের কাছে এলেই তারা মুখ ফিরিয়ে নেয়। ৬:৫ শুরু হয় ফা-কাদ দিয়ে, অর্থাৎ তাই তো। স্বয়ং সত্য যখন এসে পৌঁছাল, সেই অভ্যাস কোথায় গিয়ে ঠেকল, আয়াতটি তা জানিয়ে দেয়: তারা সত্যকে মিথ্যা বলল। আর তাদের শোনানো হলো, খবর আসছে।"
+          },
+          {
+            "en": "At-Tabari reads the subject straight back to the surah's opening. He glosses the deniers as ha'ula'i al-'adiluna billah, these who set up equals with Allah, using the root of ya'dilun, the word that closes 6:1. Ibn Kathir, in the abridged English, takes 6:4 and 6:5 together under the heading of a threat to the idolaters for their stubbornness: they turn away from every sign, miracle and proof, and do not reflect on them or care about them. Al-Qurtubi names the people directly as the mushrikun of Makka.",
+            "bn": "তাবারী আয়াতের কর্তাকে সরাসরি সূরার শুরুর সঙ্গে জুড়ে দেন। অস্বীকারকারীদের তিনি বলেন হাউলাইল আদিলুনা বিল্লাহ, অর্থাৎ যারা আল্লাহর সমকক্ষ দাঁড় করায়। এখানে তিনি সেই ইয়া'দিলুন শব্দেরই ধাতু ব্যবহার করেছেন, যা দিয়ে ৬:১ শেষ হয়। সংক্ষিপ্ত ইংরেজি ইবন কাসীর ৬:৪ ও ৬:৫ একসঙ্গে আলোচনা করেছে, শিরোনাম দিয়েছে মুশরিকদের একগুঁয়েমির জন্য হুমকি। তাদের কথা হলো, তারা প্রতিটি নিদর্শন, মুজিযা ও প্রমাণ থেকে মুখ ফেরায়, এগুলো নিয়ে ভাবে না, পরোয়াও করে না। কুরতুবী সরাসরি নাম বলে দেন: এরা মক্কার মুশরিকরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report and a Promise",
+          "bn": "এক বিবরণ, এক প্রতিশ্রুতি"
+        },
+        "p": [
+          {
+            "en": "The verse has two halves, each opened by fa. The first is a report: fa-qad kadhdhabu bil-haqqi lamma ja'ahum, so indeed they denied the truth when it came to them. Kadhdhabu is more than failing to believe; it is calling a thing false. Al-haqq carries the definite article: the truth, one particular thing that arrived. Lamma ja'ahum fixes the moment. The denial is dated to the arrival, and the verse mentions no long inquiry that came before it, no weighing of evidence and no verdict reached after thought.",
+            "bn": "আয়াতের দুটি অংশ, দুটিই শুরু হয়েছে ফা দিয়ে। প্রথম অংশ একটি বিবরণ: ফাকাদ কাযযাবু বিলহাক্কি লাম্মা জাআহুম, অর্থাৎ সত্য যখন তাদের কাছে এল, তারা তাকে মিথ্যা বলল। কাযযাবু মানে শুধু বিশ্বাস না করা নয়, কোনো কিছুকে মিথ্যা বলে ঘোষণা করা। আল-হাক্ক শব্দে নির্দিষ্টবাচক আল আছে, মানে নির্দিষ্ট একটি সত্য, যা এসে পৌঁছেছিল। লাম্মা জাআহুম সময়টা বেঁধে দেয়। অস্বীকার ঘটেছে আসার মুহূর্তেই। তার আগে লম্বা কোনো অনুসন্ধান, প্রমাণ যাচাই বা ভেবেচিন্তে রায় দেওয়ার কথা আয়াতে নেই।"
+          },
+          {
+            "en": "The second half is a promise of what is coming: fa-sawfa ya'tihim anba'u ma kanu bihi yastahzi'un, there will reach them the news of what they used to mock. Al-Qurtubi glosses anba' simply as akhbar, reports. The form kanu yastahzi'un, they used to mock, describes a standing practice rather than a single jeer. And the thing mocked is left as ma, what. The verse does not itself say which thing they laughed at, and that open word is exactly where the commentators begin to spread out.",
+            "bn": "দ্বিতীয় অংশ সামনে যা আসছে তার প্রতিশ্রুতি: ফাসাওফা ইয়া'তীহিম আমবাউ মা কানু বিহী ইয়াসতাহযিউন, যা নিয়ে তারা ঠাট্টা করত, তার খবর তাদের কাছে আসবে। কুরতুবী আমবা শব্দের ব্যাখ্যা দেন সহজভাবে: আখবার, মানে খবরাখবর। কানু ইয়াসতাহযিউন বোঝায় লেগে থাকা অভ্যাস, একবারের বিদ্রূপ নয়। আর কী নিয়ে ঠাট্টা, সেটা রাখা হয়েছে শুধু মা শব্দে, মানে যা। কোন জিনিস নিয়ে তারা হাসত, আয়াত নিজে তা বলে না। এই খোলা শব্দটি থেকেই তাফসীরকারদের পথ আলাদা হতে শুরু করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Book, the Man, the Message",
+          "bn": "কিতাব, রসূল, না তাঁর বার্তা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both give the Qur'an as their first reading of al-haqq, and both then record, with the word qila, it has been said, that it means Muhammad ﷺ. At-Tabari takes that second reading as his own. The truth, he writes, is Muhammad ﷺ: they denied him and rejected his prophethood when he came to them. His whole gloss then runs along that line, with Allah warning those who deny you, O Muhammad, of what is coming to them.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই আল-হাক্কের প্রথম অর্থ বলেন কুরআন। তারপর দুজনেই কীলা, অর্থাৎ বলা হয়েছে, শব্দ দিয়ে আরেকটি মত উল্লেখ করেন: এর মানে মুহাম্মাদ ﷺ। তাবারী এই দ্বিতীয় মতটিকেই নিজের মত হিসেবে গ্রহণ করেন। তিনি লেখেন, সত্য হলেন মুহাম্মাদ ﷺ। তিনি যখন তাদের কাছে এলেন, তারা তাঁকে মিথ্যাবাদী বলল আর তাঁর নবুওয়াত অস্বীকার করল। তাঁর পুরো ব্যাখ্যা এরপর এই ধারাতেই চলে: হে মুহাম্মাদ, যারা তোমাকে অস্বীকার করে, আল্লাহ তাদের সতর্ক করছেন সামনে যা আসছে সে বিষয়ে।"
+          },
+          {
+            "en": "The Muyassar settles on a third wording: they rejected the truth that Muhammad ﷺ brought them. Ma'arif al-Qur'an declines to choose. Al-haqq, it says, could mean the Qur'an and also the blessed person of the Prophet ﷺ, and it gives a reason for the second. He grew up before their eyes from childhood to his later years, untaught by any human teacher, known across Arabia as ummi, unlettered, with no marked interest in poetry, and for forty years this was how they knew him.",
+            "bn": "মুয়াসসার তৃতীয় আরেকটি শব্দে কথা বলে: মুহাম্মাদ ﷺ যে সত্য নিয়ে এসেছিলেন, তারা তা অস্বীকার করল। মাআরিফুল কুরআন কোনো একটিকে বেছে নেয় না। তার মতে আল-হাক্ক মানে কুরআনও হতে পারে, নবী ﷺ-এর বরকতময় সত্তাও হতে পারে। দ্বিতীয়টির পক্ষে সে কারণও দেখায়। শৈশব থেকে পরিণত বয়স পর্যন্ত তিনি বড় হয়েছেন তাদের চোখের সামনে। কোনো মানুষ শিক্ষক তাঁকে পড়ায়নি। গোটা আরব তাঁকে চিনত উম্মী বলে, মানে যিনি লেখাপড়া শেখেননি। কবিতার দিকে তাঁর বিশেষ ঝোঁক ছিল না। চল্লিশ বছর তারা তাঁকে এভাবেই চিনেছে।"
+          },
+          {
+            "en": "Then, Ma'arif goes on, came a sudden change. His tongue became a source of insight that disarmed the best minds, and he challenged every master of eloquence in Arabia to match the Word he brought. His opponents, who would have given anything to defeat him, never produced even one verse like it. So his presence and the Qur'an together were, in its words, a great sign. The sources differ on which of the three to put first, the book, the man or what he brought, and they are left side by side here.",
+            "bn": "মাআরিফুল কুরআন বলে, এরপর হঠাৎ এক পরিবর্তন এল। তাঁর মুখ থেকে এমন জ্ঞান ঝরতে লাগল, যার সামনে সেরা মেধাগুলোও হার মানল। আরবের প্রত্যেক বাগ্মীকে তিনি চ্যালেঞ্জ দিলেন, তাঁর আনা বাণীর মতো কিছু এনে দেখাও। তাঁকে হারাতে যারা সবকিছু বিসর্জন দিতে রাজি ছিল, তারা তার মতো একটি আয়াতও আনতে পারেনি। তাই তার ভাষায়, তাঁর উপস্থিতি আর কুরআন মিলে ছিল এক মহান নিদর্শন। কিতাব, রসূল, নাকি তাঁর আনা বার্তা, কোনটিকে আগে রাখতে হবে, সে বিষয়ে সূত্রগুলো একমত নয়। এখানে তিনটিকেই পাশাপাশি রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Filling the Open Word",
+          "bn": "খোলা শব্দটির ভেতরে কী"
+        },
+        "p": [
+          {
+            "en": "The commentators also fill the unnamed ma in different ways. At-Tabari makes the coming news the news of their own mockery, and says what they mocked was My signs and My proofs that I gave them. The Muyassar says they mocked the truth's callers, du'atihi, and gives two causes: ignorance of Allah, and being deceived by the respite He allowed them. As-Sa'di names the content outright. They used to mock the resurrection, Paradise and the Fire, the things they were told would come after death.",
+            "bn": "নাম না বলা ওই মা শব্দটি তাফসীরকারেরা ভরাট করেন ভিন্ন ভিন্নভাবে। তাবারীর মতে যে খবর আসবে তা তাদের নিজেদের ঠাট্টারই খবর। আর তারা ঠাট্টা করত আল্লাহর সেই নিদর্শন ও প্রমাণগুলো নিয়ে, যা তিনি তাদের দিয়েছিলেন। মুয়াসসার বলে, তারা বিদ্রূপ করত সত্যের দাওয়াতদাতাদের, দুআতিহী। এর দুটি কারণও সে দেখায়: আল্লাহ সম্পর্কে অজ্ঞতা, আর তিনি যে অবকাশ দিয়েছিলেন তাতে ধোঁকা খাওয়া। সা'দী বিষয়টির নাম সরাসরি বলে দেন। তারা ঠাট্টা করত পুনরুত্থান, জান্নাত আর জাহান্নাম নিয়ে, মৃত্যুর পরে যা আসবে বলে তাদের জানানো হয়েছিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an widens the list. They mocked the miracles and commandments of Allah brought by the Prophet ﷺ, and the message that there is a Qiyamah and an Akhirah, a reckoning in which everyone accounts for faith and deed. Al-Baghawi keeps the weight on the mockery itself: the anba' are the reports of their mockery and its recompense, so that they will know where their mockery ends once they are punished. Between them the readings cover the caller himself, the signs he brought, and the unseen he described.",
+            "bn": "মাআরিফুল কুরআন তালিকাটা আরও বড় করে। নবী ﷺ আল্লাহর যে মুজিযা ও বিধান নিয়ে এসেছিলেন, তারা সেগুলো নিয়ে বিদ্রূপ করত। কিয়ামত আর আখিরাতের খবর নিয়েও ঠাট্টা করত, যেখানে প্রত্যেককে ঈমান ও আমলের হিসাব দিতে হবে। বাগাভী জোর দেন ঠাট্টার উপরেই। তাঁর মতে আমবা মানে তাদের ঠাট্টার খবর আর তার প্রতিফল, শাস্তি যখন নামবে, তারা জানতে পারবে তাদের বিদ্রূপ কোথায় গিয়ে শেষ হলো। সব মিলিয়ে ব্যাখ্যাগুলো ধরে রাখে তিনটি জিনিস: যিনি ডাকছিলেন, যে নিদর্শন তিনি এনেছিলেন, আর যে অদৃশ্যের খবর তিনি দিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Badr, or the Last Day",
+          "bn": "বদর, নাকি শেষ দিন"
+        },
+        "p": [
+          {
+            "en": "On what the coming news is, al-Qurtubi is the most explicit. The anba' here mean the punishment; the punishment will come down on them. He compares it to a phrase people use, be patient and the news will come to you, where the news means the punishment that is on its way. As to when, he gives two answers. The first is what befell them on the day of Badr and the like. The second, introduced with qila, is the Day of Resurrection.",
+            "bn": "যে খবর আসবে তা আসলে কী, এ নিয়ে কুরতুবী সবচেয়ে স্পষ্ট। তাঁর মতে এখানে আমবা মানে শাস্তি, শাস্তি তাদের উপর নেমে আসবে। তিনি মানুষের মুখের একটি কথার সঙ্গে তুলনা দেন: ধৈর্য ধরো, খবর তোমার কাছে আসবে। সেখানেও খবর মানে সামনে আসতে থাকা শাস্তি। কখন আসবে, এর দুটি জবাব তিনি দেন। প্রথমটি হলো বদরের দিন ও এ জাতীয় ঘটনায় তাদের যা ঘটেছিল। দ্বিতীয়টি তিনি আনেন কীলা দিয়ে: কিয়ামতের দিন।"
+          },
+          {
+            "en": "At-Tabari keeps to this world. Allah, he says, warned those who denied you, O Muhammad, from your people and others, and then made good His warning when they persisted in their error and grew insolent towards their Lord, so that they were killed on the day of Badr by the sword. As-Sa'di and Ma'arif al-Qur'an look to the next world. What was mocked was resurrection, Paradise and the Fire, and very soon, Ma'arif says, all these realities will be before their eyes.",
+            "bn": "তাবারী থাকেন এই দুনিয়ার মধ্যে। তাঁর ব্যাখ্যায়, হে মুহাম্মাদ, তোমার কওম ও অন্যদের মধ্যে যারা তোমাকে অস্বীকার করেছে, আল্লাহ তাদের সতর্ক করেছিলেন। তারপর তারা যখন গোমরাহিতে অটল রইল আর রবের বিরুদ্ধে ঔদ্ধত্য দেখাল, তিনি সেই সতর্কবাণী পূরণ করলেন। বদরের দিন তরবারির আঘাতে তারা নিহত হলো। সা'দী ও মাআরিফুল কুরআন তাকায় আখিরাতের দিকে। ঠাট্টার বিষয় ছিল পুনরুত্থান, জান্নাত আর জাহান্নাম। মাআরিফুল কুরআন বলে, খুব শিগগিরই এই সব বাস্তবতা তাদের চোখের সামনে এসে দাঁড়াবে।"
+          },
+          {
+            "en": "As-Sa'di supports his reading with two passages he quotes without numbering them. In one, the deniers are told on that Day: this is the Fire which you used to deny (52:14). In the other, they swear their strongest oaths that Allah will not raise one who dies, and the answer is a true promise binding on Him, so that those who disbelieved may know they were liars (16:38, 16:39). Ibn Kathir names no occasion: the news must reach them, and they will find its aftermath and taste its harm.",
+            "bn": "সা'দী নিজের ব্যাখ্যার পক্ষে দুটি আয়াত উদ্ধৃত করেন, তবে নম্বর উল্লেখ করেন না। একটিতে সেদিন অস্বীকারকারীদের বলা হবে: এ সেই আগুন, যাকে তোমরা মিথ্যা বলতে (৫২:১৪)। অন্যটিতে তারা আল্লাহর নামে কঠিন কসম খেয়ে বলে, যে মরে যায় আল্লাহ তাকে আবার জীবিত করবেন না। জবাব আসে, অবশ্যই করবেন, এ তাঁর সত্য প্রতিশ্রুতি, যাতে কাফিররা জানতে পারে তারা মিথ্যাবাদী ছিল (১৬:৩৮ ও ১৬:৩৯)। ইবন কাসীর কোনো ঘটনার নাম বলেন না। তাঁর কথা, খবর তাদের কাছে আসবেই, তারা এর পরিণতি দেখবে আর এর কুফলের স্বাদ নেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Truth Is Owed",
+          "bn": "সত্যের যা প্রাপ্য"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a sentence that turns the denial around. The truth, he writes, has a right of its own: that it be followed, and that Allah be thanked for making it easy for them and for bringing it to them. They met it with the opposite of what it should be met with, and so they earned severe punishment. On this reading the wrong was not only a wrong judgement about a claim. Something had been given to them, and the gift was refused.",
+            "bn": "সা'দী এমন একটি বাক্য যোগ করেন, যা অস্বীকারের ব্যাপারটাকে উল্টো দিক থেকে দেখায়। তিনি লেখেন, সত্যের নিজস্ব হক আছে। তার হক হলো তাকে মেনে চলা, আর আল্লাহ যে তা তাদের জন্য সহজ করে দিয়েছেন ও তাদের কাছে পৌঁছে দিয়েছেন, সেজন্য তাঁর শুকরিয়া আদায় করা। তারা সত্যের সঙ্গে ঠিক উল্টো আচরণ করল, তাই কঠিন শাস্তির উপযুক্ত হলো। এভাবে পড়লে ভুলটা শুধু একটি দাবি সম্পর্কে ভুল রায় দেওয়া নয়। তাদের হাতে কিছু তুলে দেওয়া হয়েছিল, আর সেই উপহার তারা ফিরিয়ে দিয়েছিল।"
+          },
+          {
+            "en": "The Muyassar and as-Sa'di share one sentence almost word for word: they will see that what they mocked is the truth and the reality, and Allah will make clear to the deniers their lie and their fabrication. The Muyassar frames that sentence with a cause and an end. The mockery came from ignorance of Allah and from being deceived by His leaving them time, and Allah will requite them for it. What looked to them like safety was, on this account, a respite.",
+            "bn": "মুয়াসসার ও সা'দীর একটি বাক্য প্রায় হুবহু এক: তারা দেখবে, যা নিয়ে ঠাট্টা করত তা-ই সত্য ও বাস্তব, আর আল্লাহ অস্বীকারকারীদের সামনে তাদের মিথ্যা ও বানোয়াট কথা স্পষ্ট করে দেবেন। মুয়াসসার এই বাক্যের আগে কারণ আর পরে পরিণতি জুড়ে দেয়। ঠাট্টার মূলে ছিল আল্লাহ সম্পর্কে অজ্ঞতা, আর তিনি যে সময় দিয়েছিলেন তাতে ধোঁকা খাওয়া। আল্লাহ এর প্রতিফল দেবেন। এই ব্যাখ্যায়, যাকে তারা নিরাপত্তা ভেবেছিল, তা ছিল আসলে অবকাশ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an closes on that respite from the other side. Believing and confessing at that time, it says, is not going to work for them, because that will be no day of deeds but a day of retribution. The time to think is now. Allah has given respite, and it is by faith that a person succeeds in this world and in the lasting world to come. That is Ma'arif's application, and it is offered as a call to act while action still counts.",
+            "bn": "মাআরিফুল কুরআন সেই অবকাশের কথা বলে অন্য দিক থেকে। সেদিন ঈমান আনা বা স্বীকার করা তাদের কোনো কাজে আসবে না। কারণ সেটা আমলের দিন হবে না, হবে প্রতিফলের দিন। ভাবার সময় এখনই। আল্লাহ অবকাশ দিয়েছেন, আর ঈমানের মাধ্যমেই মানুষ এই দুনিয়ায় ও চিরস্থায়ী আখিরাতে সফল হয়। এ হলো মাআরিফুল কুরআনের শিক্ষা। কথাটা এসেছে আহ্বান হিসেবে: আমলের মূল্য যতক্ষণ আছে, ততক্ষণেই আমল করুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neighbours and a Boundary",
+          "bn": "পাশের আয়াত, আর একটি সীমা"
+        },
+        "p": [
+          {
+            "en": "No hadith attaches to this verse in the commentaries fetched for it, and none is brought in here; nor do they give a separate occasion of revelation. Its setting is its place in the opening run of al-An'am, between the turning away of 6:4 and the reminder in 6:6 of generations destroyed before them. The closing phrase, ma kanu bihi yastahzi'un, returns word for word in 6:10, where it is said to have enveloped those who mocked earlier messengers. Those neighbours carry their own stories; this verse only points to them.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিতে আয়াতের সঙ্গে যুক্ত কোনো হাদীস নেই, তাই এখানেও আনা হয়নি। আলাদা কোনো শানে নুযূলও তারা দেয় না। আয়াতটির প্রেক্ষাপট হলো সূরা আনআমের শুরুর ধারায় তার অবস্থান: ৬:৪-এর মুখ ফেরানোর পরে, আর ৬:৬-এর আগে, যেখানে আগের ধ্বংস হয়ে যাওয়া জনগোষ্ঠীগুলোর কথা মনে করানো হয়েছে। শেষ বাক্যাংশ মা কানু বিহী ইয়াসতাহযিউন হুবহু ফিরে আসে ৬:১০-এ। সেখানে বলা হয়েছে, আগের রসূলদের নিয়ে যারা ঠাট্টা করত, ঠাট্টার সেই জিনিসই তাদের ঘিরে ফেলেছিল। ওই আয়াতগুলোর নিজস্ব কাহিনি আছে, এ আয়াত কেবল সেদিকে ইশারা করে।"
+          },
+          {
+            "en": "One thing needs saying plainly. The verse describes the deniers who first heard it, whom the commentators identify as the idolaters of Makka, and the warning it carries is Allah's to carry out. It licenses nothing against any living person or community. It gives no reader the standing to label others as the mockers it describes, or to announce what news is coming to them, or to read a present-day misfortune as that news. Its edge, for anyone reading now, points inward.",
+            "bn": "একটি কথা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে সেই অস্বীকারকারীদের, যারা প্রথম এটি শুনেছিল। তাফসীরকারদের মতে তারা মক্কার মুশরিকরা। আর এতে যে সতর্কবাণী, তা বাস্তবায়নের ভার আল্লাহর। বর্তমানের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। অন্যদের গায়ে এখানে বর্ণিত ঠাট্টাকারীর তকমা লাগানো, তাদের কাছে কোন খবর আসছে তা ঘোষণা করা, কিংবা আজকের কোনো বিপদকে সেই খবর বলে চালিয়ে দেওয়ার অধিকারও কোনো পাঠকের নেই। আজকের পাঠকের জন্য আয়াতের ধার নিজের দিকেই ফেরানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Meeting the Truth on Arrival",
+          "bn": "সত্য দরজায় এলে"
+        },
+        "p": [
+          {
+            "en": "Read as a mirror, the verse asks about the moment of arrival. Truth seldom comes labelled. It comes as a verse heard at an inconvenient time, a reminder from someone I would rather not hear from, a fact that costs me a habit or an opinion. Lamma ja'ahum, when it came to them: the denial in the verse sits at exactly that moment. The question for me is what I do in the first minute, whether I give the thing a hearing or reach for the reply that ends it.",
+            "bn": "আয়নার মতো করে পড়লে আয়াতটি প্রশ্ন করে সত্য এসে পৌঁছানোর মুহূর্ত নিয়ে। সত্য সাধারণত গায়ে নাম লিখে আসে না। আসে অসময়ে শোনা কোনো আয়াত হয়ে, এমন কারও উপদেশ হয়ে যার কথা শুনতে মন চায় না, কিংবা এমন কোনো তথ্য হয়ে যা আমার কোনো অভ্যাস বা মতামত কেড়ে নেয়। লাম্মা জাআহুম, যখন তাদের কাছে এল: আয়াতে অস্বীকারটা ঠিক ওই মুহূর্তেই। আমার প্রশ্ন তাই, প্রথম মিনিটে আমি কী করি। কথাটা শুনে দেখি, নাকি এমন একটা জবাব খুঁজি যাতে আলাপ সেখানেই শেষ হয়ে যায়।"
+          },
+          {
+            "en": "Mockery is the easiest reply of all, because it needs no argument. A joke can dismiss what I would never try to refute in plain words, and laughter around me makes the dismissal feel settled. As-Sa'di's sentence offers a better reflex: truth is owed following and gratitude. When something true reaches me, the first response it deserves is to ask what it asks of me, and then to thank Allah that it came at all, rather than to look for the line that will get a laugh.",
+            "bn": "ঠাট্টাই সবচেয়ে সহজ জবাব, কারণ এতে কোনো যুক্তি লাগে না। যে কথা সোজাসুজি খণ্ডন করার চেষ্টাও করতাম না, একটা রসিকতায় তা উড়িয়ে দেওয়া যায়। আশপাশের হাসি তখন মনে করিয়ে দেয়, ব্যাপারটা যেন মীমাংসা হয়ে গেছে। সা'দীর বাক্যটি এর চেয়ে ভালো এক অভ্যাস শেখায়: সত্যের প্রাপ্য হলো মেনে চলা আর শুকরিয়া। সত্য কিছু আমার কাছে এলে প্রথমে জানতে চাওয়া উচিত, এটি আমার কাছে কী চায়। তারপর আল্লাহর শুকরিয়া, যে এটি আমার কাছে এসেছে। হাসানোর মতো কোনো কথা খোঁজা তার প্রাপ্য নয়।"
+          },
+          {
+            "en": "And the respite is real. The Muyassar's warning about being deceived by Allah's delay, and Ma'arif's insistence that the time to think is now, both treat today's quiet as a gift with an end. What I have not yet followed, I can still follow; what I have made light of, I can still take seriously. The verse promises that the news will come regardless. Whether it comes to me as a confirmation of what I lived by or as a surprise is the part still in my hands.",
+            "bn": "অবকাশটাও সত্যি। আল্লাহর দেওয়া সময়ে ধোঁকা খাওয়া নিয়ে মুয়াসসারের সতর্কবাণী, আর ভাবার সময় এখনই বলে মাআরিফুল কুরআনের জোর, দুটোই আজকের এই শান্ত সময়কে দেখে এমন এক উপহার হিসেবে, যার শেষ আছে। যা এখনো মেনে চলিনি, তা এখনো মেনে চলতে পারি। যা হালকা করে দেখেছি, তাকে এখনো গুরুত্ব দিতে পারি। আয়াতের প্রতিশ্রুতি, খবর আসবেই। সে খবর আমার কাছে আসবে আমার জীবনের সত্যায়ন হয়ে, নাকি আচমকা ধাক্কা হয়ে, সেটুকু এখনো আমার হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:6": {
     "sections": [
       {

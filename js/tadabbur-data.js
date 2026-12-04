@@ -43061,6 +43061,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave the end of others with Allah: His punishment is never unjust, and His forgiveness comes from might and wisdom, not from weakness.",
     "lessonBn": "অন্যের শেষ পরিণতি আল্লাহর হাতে ছেড়ে দিন। তাঁর শাস্তি কখনো অন্যায় নয়, আর তাঁর ক্ষমা আসে পরাক্রম ও প্রজ্ঞা থেকে, দুর্বলতা থেকে নয়।"
+  },
+  "6:5": {
+    "reflectionEn": "The verse before this one says that no sign reaches them except that they turn away. This one names what the turning became: they denied the truth when it came to them. The verse does not say they had studied it and found it wanting. It ties the denial to the arrival. Then a short warning closes it: the news of what they used to mock will reach them. Whatever they laughed at will stop being a story and become something they meet. The verse speaks of those who first heard it, and it hands me nothing to throw at anyone. It asks me something instead. When truth reaches me, in a verse or a reminder, do I weigh it, or wave it off before it has spoken?",
+    "reflectionBn": "আগের আয়াত বলেছে, রবের কোনো নিদর্শন তাদের কাছে এলেই তারা মুখ ফিরিয়ে নেয়। এ আয়াত জানায়, সেই মুখ ফেরানো শেষে কী হয়ে দাঁড়াল: সত্য যখন তাদের কাছে এল, তারা তাকে মিথ্যা বলে উড়িয়ে দিল। আয়াত বলে না যে তারা ভালো করে যাচাই করে তাতে খুঁত পেয়েছিল। অস্বীকারটা বাঁধা আছে আসার মুহূর্তের সঙ্গেই। তারপর ছোট্ট এক সতর্কবাণী: যা নিয়ে তারা ঠাট্টা করত, তার খবর তাদের কাছে পৌঁছাবেই। যা নিয়ে হাসত, তা আর গল্প থাকবে না, চোখের সামনে এসে দাঁড়াবে। আয়াতটি যারা প্রথম শুনেছিল তাদের কথা বলছে। কারও দিকে ছুড়ে মারার মতো কিছু আমার হাতে দেয় না, বরং আমাকেই প্রশ্ন করে। কোনো আয়াত বা উপদেশের রূপে সত্য যখন আমার কাছে আসে, আমি কি তা ওজন করে দেখি, নাকি কথা শেষ হওয়ার আগেই হাত নেড়ে সরিয়ে দিই?",
+    "pointsEn": [
+      "When a verse or a reminder unsettles something I like, is my first move to understand it or to find a reason it does not apply to me?",
+      "What have I made light of, even in a joke, that I would not laugh at if I met it face to face?",
+      "Truth deserves to be followed and to be thanked for. Which part of what I already know have I left unfollowed?",
+      "Do I read the time I have been given as safety, or as room to change?",
+      "When I read about people who mocked the truth, whom do I picture, and why is it never me?"
+    ],
+    "pointsBn": [
+      "কোনো আয়াত বা উপদেশ যখন আমার পছন্দের কিছুতে নাড়া দেয়, আমি কি আগে বুঝতে চেষ্টা করি, নাকি খুঁজি কেন কথাটা আমার বেলায় খাটে না?",
+      "মজার ছলে হলেও কোন জিনিসকে আমি হালকা করে দেখেছি, যা মুখোমুখি দেখলে হাসার সাহস হতো না?",
+      "সত্যের হক হলো তাকে মেনে চলা আর তার জন্য শুকরিয়া আদায় করা। যা আমি আগে থেকেই জানি, তার কোন অংশ এখনো মেনে চলিনি?",
+      "যে সময়টুকু আমাকে দেওয়া হয়েছে, তাকে কি নিরাপত্তা ভাবি, নাকি বদলে যাওয়ার সুযোগ?",
+      "সত্য নিয়ে ঠাট্টাকারীদের কথা পড়লে আমার মনে কার ছবি ভাসে, আর সে ছবিতে আমি কখনো থাকি না কেন?"
+    ],
+    "lessonEn": "When truth reaches you, weigh it and follow it instead of turning it into a joke; what is laughed at today is met in full later.",
+    "lessonBn": "সত্য যখন আপনার কাছে পৌঁছায়, তাকে ঠাট্টায় উড়িয়ে না দিয়ে ওজন করুন আর মেনে চলুন; আজ যা নিয়ে হাসা হয়, পরে তার পুরো মুখোমুখি হতে হয়।"
   }
 };
 
