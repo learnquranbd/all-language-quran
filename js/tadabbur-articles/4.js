@@ -607,6 +607,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Seal on the Shares",
+          "bn": "অংশগুলোর শেষে মোহর"
+        },
+        "p": [
+          {
+            "en": "Tilka hududu Allah: these are the limits of Allah. The sentence comes straight after 4:11 and 4:12, the long verses that name the shares of inheritance, and it looks back over all of them at once. Al-Qurtubi notes that tilka, literally those, carries the sense of these: these are Allah's rulings, which He has made clear to you so that you would know them and act on them.",
+            "bn": "তিলকা হুদূদুল্লাহ: এগুলো আল্লাহর সীমা। ৪:১১ ও ৪:১২, মীরাসের অংশ বর্ণনাকারী দীর্ঘ আয়াত দুটির ঠিক পরেই বাক্যটি আসে, আর এক নজরে পেছনের সব অংশের দিকে তাকায়। কুরতুবী বলেন, তিলকা শব্দের আক্ষরিক অর্থ ওইগুলো, কিন্তু এখানে তার অর্থ এইগুলো। অর্থাৎ এগুলো আল্লাহর বিধান, তিনি তোমাদের জন্য স্পষ্ট করে দিয়েছেন, যাতে তোমরা তা জানো এবং সে অনুযায়ী আমল করো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an points to a settled habit of the Qur'an: whenever it has set out beliefs and injunctions from Allah, it follows them with a promise of reward or a warning of punishment, and that is what happens here after the rules of inheritance. The purpose, it says, is to press Muslims to obey these injunctions. This verse carries the promise. The next, 4:14, carries the warning for whoever disobeys Allah and His Messenger and transgresses His limits, and together they frame the whole passage on shares.",
+            "bn": "মাআরিফুল কুরআন কুরআনের একটি স্থায়ী রীতির কথা মনে করিয়ে দেয়। আল্লাহর দেওয়া আকীদা ও বিধান যখনই কুরআন বর্ণনা করে, তার পরপরই পুরস্কারের ওয়াদা বা শাস্তির সতর্কবাণী জুড়ে দেয়। মীরাসের বিধানের পর এখানেও তা-ই হয়েছে। মাআরিফের ভাষায়, উদ্দেশ্য হলো মুসলমানদের এসব বিধান মেনে চলায় জোর দেওয়া। এ আয়াতে আছে ওয়াদা। পরের আয়াত ৪:১৪-তে আছে সতর্কবাণী, তার জন্য যে আল্লাহ ও তাঁর রসূলের নাফরমানি করে এবং তাঁর সীমা লঙ্ঘন করে। দুটি আয়াত মিলে অংশ বণ্টনের পুরো অনুচ্ছেদকে দুই দিক থেকে ঘিরে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Readings of Hudud",
+          "bn": "হুদূদ শব্দের চার ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "What exactly is a hadd of Allah? At-Tabari opens by saying that the people of interpretation differed. As-Suddi said: the conditions of Allah. Ibn 'Abbas, in the report of 'Ali ibn Abi Talha, said: obedience to Allah, meaning the shares of inheritance that Allah named. Others said: the sunna of Allah and His command. Still others said: the obligations of Allah, His fara'id. At-Tabari lists these four views without names for the last two, and then gives his own.",
+            "bn": "আল্লাহর হদ বলতে ঠিক কী বোঝায়? তাবারী শুরুতেই জানান, ব্যাখ্যাকারীরা এ নিয়ে ভিন্নমত পোষণ করেছেন। সুদ্দী বলেছেন: আল্লাহর শর্তসমূহ। আলী ইবন আবী তালহার বর্ণনায় ইবন আব্বাস (রাঃ) বলেছেন: আল্লাহর আনুগত্য, অর্থাৎ আল্লাহ মীরাসের যে অংশগুলোর নাম বলেছেন। আরেক দল বলেছেন: আল্লাহর সুন্নাহ ও তাঁর আদেশ। আরও এক দলের মতে: আল্লাহর ফরজ করা অংশ, তাঁর ফারায়েজ। শেষের দুটি মতের পক্ষে তাবারী কারও নাম উল্লেখ করেননি। চারটি মত সাজিয়ে তিনি নিজের মত জানান।"
+          },
+          {
+            "en": "The most correct, he says, starts from the word itself. The hadd of anything is what separates it from something else. That is why the bounds of a house and of a piece of land are called its hudud: they separate what lies inside them from what lies outside. So these are the limits of Allah means this division your Lord has made, and these shares He fixed for the living from their dead, are the dividing lines between obeying Allah and disobeying Him in how you divide estates, as Ibn 'Abbas said.",
+            "bn": "তাঁর মতে সবচেয়ে সঠিক ব্যাখ্যার শুরু শব্দটি থেকেই। কোনো কিছুর হদ হলো যা তাকে অন্য কিছু থেকে আলাদা করে। এ কারণেই বাড়ির সীমানা আর জমির সীমানাকে হুদূদ বলা হয়। ভেতরে যা আছে আর বাইরে যা আছে, সীমানা দুটোকে আলাদা করে। তাহলে এগুলো আল্লাহর সীমা মানে: তোমাদের রব যে বণ্টন করেছেন, মৃতদের সম্পদ থেকে জীবিতদের জন্য যে অংশ তিনি ফরজ করেছেন, সেগুলোই মীরাস বণ্টনে আল্লাহর আনুগত্য ও নাফরমানির মাঝখানের বিভাজন রেখা। ইবন আব্বাস (রাঃ)-ও এ কথাই বলেছেন।"
+          },
+          {
+            "en": "His proof is in the text itself: whoever obeys Allah and His Messenger here, and whoever disobeys Allah and His Messenger in the very next verse. A boundary has two sides, and the two verses name them. At-Tabari then gives the whole verse in his own paraphrase: this division of your dead's estates, made by your Lord, is a set of lines He has drawn between His obedience and His disobedience, limits at which you stop and which you do not cross, so that the people of His obedience may be known from the people of His disobedience.",
+            "bn": "তাঁর প্রমাণ আয়াতের ভেতরেই। এখানে বলা হয়েছে, যে আল্লাহ ও তাঁর রসূলের আনুগত্য করে। ঠিক পরের আয়াতে বলা হয়েছে, যে আল্লাহ ও তাঁর রসূলের নাফরমানি করে। সীমানার দুই পাশ থাকে, আর আয়াত দুটি সেই দুই পাশের নাম বলে দেয়। এরপর তাবারী নিজের ভাষায় পুরো আয়াতের অর্থ দাঁড় করান। তোমাদের মৃতদের সম্পদের এই বণ্টন তোমাদের রবের করা। এগুলো তাঁর আনুগত্য আর নাফরমানির মাঝে টানা রেখা। এখানে এসে তোমরা থামবে, এগুলো পেরোবে না। এভাবেই তাঁর অনুগতরা তাঁর নাফরমানদের থেকে আলাদা হয়ে চেনা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measured by Nearness and Need",
+          "bn": "নৈকট্য আর প্রয়োজনের মাপে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes with early reports that read the verse as he does. Mujahid said it concerns the inheritance mentioned just before. Qatada said these are the limits Allah set for His creation, and His obligations among them in inheritance and division, so stop at them and do not pass beyond them to anything else. Al-Baghawi gives the same reading in a single phrase: the limits of Allah are the delimited shares that have just been mentioned. On this reading, the line runs exactly where 4:11 and 4:12 drew it.",
+            "bn": "তাবারী শেষ করেন প্রথম যুগের কিছু বর্ণনা দিয়ে, যেগুলো আয়াতটিকে তাঁর মতোই পড়ে। মুজাহিদ বলেছেন, এটি ঠিক আগে উল্লিখিত মীরাস প্রসঙ্গে। কাতাদা বলেছেন, এগুলো সেই সীমা যা আল্লাহ তাঁর সৃষ্টির জন্য বেঁধে দিয়েছেন, মীরাস ও বণ্টনে তাদের মধ্যে তাঁর ফরজ করা অংশ। অতএব সেখানে থামো, তা ছাড়িয়ে অন্য কিছুর দিকে যেয়ো না। বাগাভী একই কথা বলেন এক বাক্যে: আল্লাহর সীমা মানে এইমাত্র উল্লিখিত নির্ধারিত অংশগুলো। এ পাঠ অনুযায়ী রেখাটা ঠিক সেখানেই, যেখানে ৪:১১ ও ৪:১২ তা টেনেছে।"
+          },
+          {
+            "en": "Ibn Kathir adds the reason behind the lines. These shares and measures, he says, Allah appointed for the heirs according to their nearness to the deceased, their need of him, and their loss of him once he is gone, and they are the limits of Allah, so do not transgress them and do not pass beyond them. The shares, in his reading, are not arbitrary figures. Each one follows from a relationship, a dependence and a gap the death leaves behind, and it is weighed by the One who knows all three.",
+            "bn": "রেখাগুলোর পেছনের কারণটা ইবন কাসীর যোগ করেন। তাঁর ভাষায়, এই অংশ ও পরিমাণগুলো আল্লাহ ওয়ারিশদের জন্য নির্ধারণ করেছেন মৃতের সঙ্গে তাদের নৈকট্য, তার উপর তাদের নির্ভরতা আর তার চলে যাওয়ায় তাদের হারানোর মাপে। এগুলোই আল্লাহর সীমা, তাই এগুলো লঙ্ঘন কোরো না, ছাড়িয়েও যেয়ো না। তাঁর পাঠে অংশগুলো খেয়ালখুশির কোনো সংখ্যা নয়। প্রতিটি অংশ জন্ম নেয় একটি সম্পর্ক, একটি নির্ভরতা আর মৃত্যুর রেখে যাওয়া একটি শূন্যতা থেকে। আর সেটা মাপেন তিনি, যিনি এই তিনটিই জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far the Lines Reach",
+          "bn": "সীমারেখা কতদূর বিস্তৃত"
+        },
+        "p": [
+          {
+            "en": "Not every commentator keeps the word inside the inheritance verses. Al-Muyassar reads those as the divine rulings Allah laid down concerning orphans, women and inheritance, laws that point to their source in the Knowing, the Wise. Its obedience clause is wider still: whoever obeys Allah and His Messenger in what He has laid down for His servants, of these rulings and others. That takes in the opening of the surah, with its commands about orphans' wealth and women's due, and the stern image of 4:10.",
+            "bn": "সব তাফসীরকার শব্দটিকে মীরাসের আয়াতের ভেতরেই আটকে রাখেন না। মুয়াসসারের পাঠে তিলকা মানে ইয়াতীম, নারী আর মীরাস সম্পর্কে আল্লাহর দেওয়া বিধানগুলো, যেগুলো নিজেরাই দেখিয়ে দেয় যে এগুলো মহাজ্ঞানী, প্রজ্ঞাময়ের কাছ থেকে এসেছে। আনুগত্যের অংশটি সেখানে আরও প্রশস্ত: যে আল্লাহ ও তাঁর রসূলের আনুগত্য করে, তিনি তাঁর বান্দাদের জন্য যা বিধান দিয়েছেন তাতে, এসব বিধানে এবং অন্যগুলোতেও। এতে সূরার শুরুর অংশও এসে যায়, যেখানে ইয়াতীমের সম্পদ ও নারীর হক নিয়ে আদেশ আছে, আছে ৪:১০-এর কঠিন ছবিটিও।"
+          },
+          {
+            "en": "As-Sa'di begins narrow and then opens out. Those details given about inheritance are the limits of Allah, at which a person must stop: not passing beyond them, and not falling short of them either. Then, he says, the verse speaks of obeying Allah and His Messenger in general terms, so that keeping His limits in the shares falls under the general rule. Obedience means following their command, the greatest of which is obedience in tawhid, then the other commands by their ranks; and avoiding their prohibition, the greatest of which is shirk, then sins by their degrees.",
+            "bn": "সা'দী শুরু করেন সংকীর্ণ পরিসরে, তারপর তা প্রসারিত করেন। মীরাস প্রসঙ্গে দেওয়া বিস্তারিত বিধানই আল্লাহর সীমা। সেখানে থামা জরুরি। তা ছাড়িয়ে যাওয়া চলবে না, আবার তার চেয়ে কম করাও চলবে না। এরপর তিনি বলেন, আয়াতটি আল্লাহ ও তাঁর রসূলের আনুগত্যের কথা বলেছে সাধারণভাবে, যাতে মীরাসে তাঁর সীমা মেনে চলাও এই সাধারণ নিয়মের ভেতরে পড়ে। আনুগত্য মানে তাঁদের আদেশ পালন, যার সবচেয়ে বড়টি তাওহীদে আনুগত্য, তারপর অন্যান্য আদেশ নিজ নিজ স্তর অনুযায়ী। আর তাঁদের নিষেধ থেকে বেঁচে থাকা, যার সবচেয়ে বড়টি শিরক, তারপর নানা স্তরের গুনাহ।"
+          },
+          {
+            "en": "So the commentators place the line at different distances. At-Tabari, Mujahid, Qatada, al-Baghawi, al-Qurtubi and Ibn Kathir tie the limits to the shares just named, though at-Tabari's own gloss on the obedience clause adds in the division of estates and in other matters. Al-Muyassar widens the limits to the rulings on orphans and women as well. As-Sa'di keeps the limits on inheritance but reads the obedience as all of religion, from tawhid down. The readings sit side by side, and the verse holds each of them.",
+            "bn": "তাহলে তাফসীরকারেরা রেখাটি টানেন ভিন্ন ভিন্ন দূরত্বে। তাবারী, মুজাহিদ, কাতাদা, বাগাভী, কুরতুবী ও ইবন কাসীর সীমাকে বেঁধে রাখেন এইমাত্র বর্ণিত অংশগুলোর সঙ্গে। তবে আনুগত্যের অংশের ব্যাখ্যায় তাবারী নিজেই যোগ করেন: মীরাস বণ্টনে এবং অন্যান্য ক্ষেত্রেও। মুয়াসসার সীমাকে প্রসারিত করে ইয়াতীম ও নারী সংক্রান্ত বিধান পর্যন্ত। সা'দী সীমাকে মীরাসের সঙ্গেই রাখেন, কিন্তু আনুগত্যকে পড়েন পুরো দ্বীন হিসেবে, তাওহীদ থেকে শুরু করে। মতগুলো পাশাপাশি থাকে, আর আয়াতটি প্রত্যেকটিকেই ধারণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Trick Nor Device",
+          "bn": "না কৌশল, না ফন্দি"
+        },
+        "p": [
+          {
+            "en": "What does obedience look like at the moment an estate is divided? Ibn Kathir answers precisely. Whoever obeys Allah and His Messenger in these shares is the person who does not add to some heirs or take away from others by a trick or a device, but leaves them on the ruling of Allah, His obligation and His division. Al-Qurtubi puts it as affirming the division of inheritance and acting on it as Allah commanded. Both describe a person who lets the shares arrive where they were sent.",
+            "bn": "সম্পদ বণ্টনের মুহূর্তে আনুগত্য দেখতে কেমন? ইবন কাসীর এর নিখুঁত উত্তর দেন। এই অংশগুলোর ব্যাপারে আল্লাহ ও তাঁর রসূলের অনুগত সেই ব্যক্তি, যে কোনো কৌশল বা ফন্দি খাটিয়ে কোনো ওয়ারিশের ভাগ বাড়ায় না, অন্য কারও ভাগ কমায়ও না। বরং সবাইকে আল্লাহর বিধান, তাঁর ফরজ আর তাঁর বণ্টনের উপর ছেড়ে দেয়। কুরতুবী বলেন, মীরাস বণ্টনকে মেনে নেওয়া এবং আল্লাহর আদেশমতো তা কার্যকর করা। দুজনেই এমন মানুষের ছবি আঁকেন, যে অংশগুলোকে সেখানেই পৌঁছাতে দেয়, যেখানে সেগুলো পাঠানো হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir's wording is worth noticing. He does not stop at open refusal. He names the trick and the device: the arrangement that leaves the shares standing on paper while their substance quietly goes elsewhere. As-Sa'di's phrasing points the same way from the other side, since he warns against falling short of the limits as much as passing beyond them. The commentators fetched here do not list particular devices, and this article will not invent a list for them.",
+            "bn": "ইবন কাসীরের শব্দচয়ন খেয়াল করার মতো। তিনি শুধু প্রকাশ্য অস্বীকারে থেমে যান না। তিনি নাম ধরে বলেন কৌশল আর ফন্দির কথা। অর্থাৎ এমন ব্যবস্থা, যাতে কাগজে অংশগুলো ঠিকই থাকে, কিন্তু তার আসল সারবস্তু চুপিচুপি অন্যত্র চলে যায়। সা'দীর ভাষাও অন্য দিক থেকে একই দিকে ইঙ্গিত করে। তিনি সীমা ছাড়িয়ে যাওয়ার মতোই সীমার চেয়ে কম করা থেকেও সতর্ক করেন। এখানে যে তাফসীরগুলো দেখা হয়েছে, সেগুলো নির্দিষ্ট কোনো ফন্দির তালিকা দেয় না। এ লেখাও তাদের নামে কোনো তালিকা বানাবে না।"
+          },
+          {
+            "en": "The abridged English Ibn Kathir, commenting on this verse and 4:14 together, describes the one who transgresses as someone who has changed what Allah ordained and disputed His judgment, the conduct of those who are not content with what Allah has decided and divided. Read from that angle, the obedience in this verse is more than following a table of fractions. It is contentment with a division one did not make, including when it falls short of what one hoped for.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এ আয়াত আর ৪:১৪ একসঙ্গে আলোচনা করতে গিয়ে সীমালঙ্ঘনকারীর বর্ণনা দেয় এভাবে: সে আল্লাহর নির্ধারিত বিধান বদলে দিয়েছে এবং তাঁর ফয়সালার সঙ্গে বিবাদ করেছে। আল্লাহ যা ফয়সালা ও বণ্টন করেছেন, তাতে যারা সন্তুষ্ট নয়, এটা তাদেরই আচরণ। এ দিক থেকে দেখলে এ আয়াতের আনুগত্য ভগ্নাংশের একটি তালিকা মেনে চলার চেয়ে বেশি কিছু। এটা নিজের হাতে না করা এক বণ্টনে সন্তুষ্ট থাকা, এমনকি যখন তা আশার চেয়ে কম হয় তখনও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bequest to One Who Inherits",
+          "bn": "ওয়ারিশের জন্য ওসিয়ত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws one legal point from the verse. He says it is evidence that the bequest to an heir was abrogated when Allah Himself fixed the heirs' portions. Calling the shares the limits of Allah means, in his reading, that a bequest giving an heir more than his right enters this very transgression. He supports it with the Prophet's ﷺ saying: no bequest for an heir. This is as-Sa'di's reading of the verse, reported here as his, and the article gives no ruling of its own.",
+            "bn": "সা'দী আয়াত থেকে একটি ফিকহি বিষয় বের করেন। তাঁর মতে, আয়াতটি প্রমাণ করে যে আল্লাহ নিজে ওয়ারিশদের অংশ নির্ধারণ করে দেওয়ার পর ওয়ারিশের জন্য ওসিয়তের বিধান মানসুখ হয়ে গেছে। তাঁর পাঠে, অংশগুলোকে আল্লাহর সীমা বলার অর্থ এই যে, কোনো ওয়ারিশকে তার হকের চেয়ে বেশি দেওয়ার ওসিয়ত ঠিক এই সীমালঙ্ঘনেরই অন্তর্ভুক্ত। এর সমর্থনে তিনি নবী ﷺ-এর বাণী আনেন: ওয়ারিশের জন্য কোনো ওসিয়ত নেই। এটা আয়াতের সা'দীকৃত পাঠ, এখানে তাঁর মত হিসেবেই উল্লেখ করা হলো। এ লেখা নিজের পক্ষ থেকে কোনো ফতোয়া দিচ্ছে না।"
+          },
+          {
+            "en": "The saying is in Sunan Abu Dawud (2870), from Abu Umama, who said: I heard the Messenger of Allah ﷺ say, \"Allah has given everyone who has a right his right, so there is no bequest for an heir.\" Abu Dawud gives no grading. At-Tirmidhi (2120) relays the same words from Abu Umama al-Bahili inside a longer sermon given in the year of the Farewell Pilgrimage, and calls that hadith hasan sahih. Neither narration ties itself to this verse; it is as-Sa'di who brings it here.",
+            "bn": "বাণীটি সুনান আবু দাউদে (২৮৭০) আছে, আবু উমামা (রাঃ) থেকে। তিনি বলেন, আমি রসূলুল্লাহ ﷺ-কে বলতে শুনেছি: \"আল্লাহ প্রত্যেক হকদারকে তার হক দিয়ে দিয়েছেন, অতএব ওয়ারিশের জন্য কোনো ওসিয়ত নেই।\" আবু দাউদ এর কোনো মান উল্লেখ করেননি। তিরমিযী (২১২০) একই কথা আবু উমামা আল-বাহিলী (রাঃ) থেকে বর্ণনা করেন বিদায় হজের বছরের এক দীর্ঘ খুতবার ভেতরে, এবং সেই হাদীসকে হাসান সহীহ বলেন। কোনো বর্ণনাই নিজেকে এ আয়াতের সঙ্গে জুড়ে দেয় না। সা'দীই একে এখানে নিয়ে এসেছেন।"
+          },
+          {
+            "en": "Ibn Kathir also relays, from Abu Dawud, at-Tirmidhi and Ibn Majah, a report from Abu Hurayra on causing harm through a bequest at the end of a life, after which Abu Hurayra recited from 4:12 through to the close of this verse. At-Tirmidhi himself grades it hasan sahih gharib, so the report is only mentioned here and nothing is built on it. Ibn Kathir gives a longer version from Imam Ahmad as well; it too is only mentioned, not quoted.",
+            "bn": "ইবন কাসীর আবু দাউদ, তিরমিযী ও ইবন মাজাহ থেকে আবু হুরায়রা (রাঃ)-এর একটি বর্ণনাও আনেন। বিষয় জীবনের শেষে ওসিয়তের মাধ্যমে ক্ষতি করা। বর্ণনার শেষে আবু হুরায়রা (রাঃ) ৪:১২ থেকে এ আয়াতের শেষ পর্যন্ত তিলাওয়াত করেন। তিরমিযী নিজে একে হাসান সহীহ গরীব বলেছেন, তাই বর্ণনাটি এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি। ইমাম আহমাদ থেকে ইবন কাসীর এর একটি দীর্ঘ রূপও আনেন। সেটাও কেবল উল্লেখ করা হলো, উদ্ধৃত করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Orchards, Rivers, a Lasting Home",
+          "bn": "বাগান, নদী, চিরস্থায়ী ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "Obedience in this verse is owed to Allah and His Messenger together, named side by side in a passage about dividing property. At-Tabari explains it as acting on what He commanded, stopping at the line He drew in dividing estates and in other matters, and avoiding what He forbade. Then comes the promise. Jannat, at-Tabari says, are orchards, with rivers running beneath their plantings and trees. Al-Muyassar describes gardens of many trees and palaces, with rivers of sweet water running beneath them.",
+            "bn": "এ আয়াতে আনুগত্য একসঙ্গে আল্লাহ ও তাঁর রসূলের প্রাপ্য। সম্পদ বণ্টনের এক অনুচ্ছেদে দুটি নাম পাশাপাশি এসেছে। তাবারী এর ব্যাখ্যা দেন এভাবে: তিনি যা আদেশ করেছেন তা পালন করা, মীরাস বণ্টনে ও অন্যান্য ক্ষেত্রে তাঁর টানা রেখায় থেমে যাওয়া, আর তিনি যা নিষেধ করেছেন তা থেকে দূরে থাকা। এরপর আসে ওয়াদা। তাবারী বলেন, জান্নাত মানে বাগান, যার চারাগাছ আর বৃক্ষরাজির নিচ দিয়ে নদী বয়ে যায়। মুয়াসসার বর্ণনা করে বহু গাছ আর প্রাসাদে ভরা বাগানের কথা, যার নিচ দিয়ে মিঠা পানির নদী প্রবাহিত।"
+          },
+          {
+            "en": "Khalidina fiha: abiding in them. At-Tabari spells it out: remaining in them forever, neither dying there nor passing away, and never being taken out. Al-Muyassar agrees: they remain in this bliss and do not leave it. The heirs in 4:11 and 4:12 receive what a death has left behind, a portion that passes from one hand to the next. The reward for honouring that passing portion is a home from which no one is ever moved on.",
+            "bn": "খালিদীনা ফীহা: সেখানে তারা চিরকাল থাকবে। তাবারী কথাটা খুলে বলেন: সেখানে চিরদিন থাকা, সেখানে মৃত্যু নেই, বিলুপ্তি নেই, আর সেখান থেকে বের করেও দেওয়া হবে না। মুয়াসসারও একই কথা বলে: তারা এই নিয়ামতের মধ্যে থেকে যাবে, সেখান থেকে বের হবে না। ৪:১১ ও ৪:১২-এর ওয়ারিশরা পায় একটি মৃত্যুর রেখে যাওয়া সম্পদ, যে অংশ এক হাত থেকে আরেক হাতে চলে যায়। সেই হাতবদলের অংশকে সম্মান করার পুরস্কার এমন এক ঠিকানা, যেখান থেকে কাউকে কখনো সরে যেতে হয় না।"
+          },
+          {
+            "en": "Wa dhalika al-fawzu al-'azim: and that is the great winning. At-Tabari says Allah's bringing them into the gardens He has described is the great falah, the great success. As-Sa'di explains it as the winning through which a person is saved from His displeasure and His punishment, and gains His reward and His good pleasure, in a lasting bliss that no describer can describe. He adds that whoever carries out the commands and avoids the prohibitions must enter the Garden and be saved from the Fire.",
+            "bn": "ওয়া যালিকাল ফাওযুল আযীম: আর এটাই মহাসাফল্য। তাবারী বলেন, আল্লাহ যে বাগানের বর্ণনা দিয়েছেন সেখানে তাদের প্রবেশ করানোই মহা ফালাহ, অর্থাৎ বিরাট সফলতা। সা'দী এর ব্যাখ্যা দেন এভাবে: এমন সাফল্য, যার মাধ্যমে মানুষ তাঁর অসন্তুষ্টি ও শাস্তি থেকে রক্ষা পায়, আর লাভ করে তাঁর পুরস্কার ও সন্তুষ্টি, এমন স্থায়ী নিয়ামতের ভেতরে যার বর্ণনা কোনো বর্ণনাকারী দিতে পারে না। তিনি আরও বলেন, যে আদেশগুলো পালন করে এবং নিষেধগুলো থেকে বেঁচে থাকে, জান্নাতে প্রবেশ আর জাহান্নাম থেকে মুক্তি তার জন্য অবধারিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping the Line at Home",
+          "bn": "ঘরের ভেতরে সীমা মানা"
+        },
+        "p": [
+          {
+            "en": "The reward it names, gardens, permanence, the great winning, is attached here to something as close to home as dividing what a parent or a spouse has left. Obedience in this passage is not tested in a battlefield or a court of kings. It is tested around a family's grief, among brothers and sisters, in the days after a burial, when the pull to adjust a share for someone we favour is quiet and feels reasonable.",
+            "bn": "যে পুরস্কারের কথা এখানে, বাগান, চিরস্থায়িত্ব, মহাসাফল্য, তা জুড়ে দেওয়া হয়েছে একেবারে ঘরের একটি বিষয়ের সঙ্গে: বাবা-মা বা স্বামী-স্ত্রীর রেখে যাওয়া সম্পদ ভাগ করা। এ অনুচ্ছেদে আনুগত্যের পরীক্ষা যুদ্ধের ময়দানে বা রাজদরবারে হয় না। পরীক্ষা হয় পরিবারের শোকের মাঝে, ভাই-বোনদের মধ্যে, দাফনের পরের দিনগুলোতে। তখন প্রিয় কারও জন্য কোনো অংশ একটু এদিক-ওদিক করার টান থাকে নিঃশব্দ, আর মনে হয় যুক্তিসংগত।"
+          },
+          {
+            "en": "The verse answers that pull before it grows. These lines are Allah's, drawn by Him who knows nearness, need and loss better than any heir. Keeping them means letting each portion reach its owner whole, without a trick, and being content when your own portion is smaller than hoped. The warning of 4:14 stands just behind, but this verse speaks first, and it speaks of a home that no one is moved out of. Whoever keeps the line at home is promised that.",
+            "bn": "সেই টান বড় হওয়ার আগেই আয়াতটি তার জবাব দিয়ে দেয়। এই রেখাগুলো আল্লাহর টানা। নৈকট্য, প্রয়োজন আর হারানোর মাপ যেকোনো ওয়ারিশের চেয়ে তিনি ভালো জানেন। এগুলো মানা মানে প্রতিটি অংশকে কোনো কৌশল ছাড়া পুরোপুরি তার মালিকের কাছে পৌঁছাতে দেওয়া। আর নিজের ভাগ আশার চেয়ে কম হলেও তাতে সন্তুষ্ট থাকা। ৪:১৪-এর সতর্কবাণী ঠিক পেছনেই দাঁড়িয়ে আছে। কিন্তু এ আয়াত আগে কথা বলে, আর বলে এমন এক ঠিকানার কথা, যেখান থেকে কাউকে সরানো হয় না। ঘরের ভেতরে যে সীমা মেনে চলে, তার জন্যই এই ওয়াদা।"
+          }
+        ]
+      }
+    ]
+  },
   "4:15-16": {
     "sections": [
       {

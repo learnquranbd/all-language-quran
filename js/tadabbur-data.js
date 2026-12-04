@@ -42223,6 +42223,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not be pleased with a wrong that went unnoticed, and do not accept praise for good you never did; let your name rest only on what you truly do.",
     "lessonBn": "কারও চোখে না পড়া অন্যায়ে খুশি হবেন না, আর যে ভালো কাজ করেননি তার প্রশংসা গ্রহণ করবেন না। আপনার সুনাম দাঁড়াক কেবল যা সত্যিই করেন তার উপর।"
+  },
+  "4:13": {
+    "reflectionEn": "The shares have just been named: so much for a son, so much for a daughter, for each parent, each spouse, each sibling. Then one short sentence closes the list: these are the limits of Allah. A limit is like the line around a house, where what is yours ends and what is your neighbour's begins. The verse does not open with the warning. It turns first to the one who keeps to the line, and promises him gardens with rivers running beneath, a home he never has to leave, and calls that the great winning. An estate is often where families quietly test these lines, with a favour here and a small adjustment there. When I hold what belongs to others, whose lines am I keeping?",
+    "reflectionBn": "এইমাত্র অংশগুলোর হিসাব এসেছে: ছেলের এতটুকু, মেয়ের এতটুকু, বাবা-মা, স্বামী-স্ত্রী, ভাই-বোন প্রত্যেকের নির্দিষ্ট ভাগ। তারপর ছোট্ট একটি বাক্যে তালিকা শেষ হয়: এগুলো আল্লাহর সীমা। সীমা যেন বাড়ির চারপাশের দাগ। দাগের এপারে আমার, ওপারে প্রতিবেশীর। আয়াতটি শুরুতেই শাস্তির কথা তোলে না। আগে সে ফেরে সেই মানুষের দিকে, যে দাগের ভেতরে থাকে। তার জন্য ওয়াদা: বাগান, যার নিচ দিয়ে নদী বয়ে যায়, এমন ঠিকানা যেখান থেকে কখনো বের হতে হবে না। আর একেই বলা হয়েছে মহাসাফল্য। মীরাসের বেলাতেই পরিবারগুলো প্রায়ই চুপচাপ এই দাগ পরখ করে। এখানে একটু সুবিধা, ওখানে একটু রদবদল। অন্যের হক যখন আমার হাতে থাকে, তখন আমি কার টানা দাগ মেনে চলি?",
+    "pointsEn": [
+      "Is there anything in my hands, an inheritance, a shared house, a family account, whose edges I have quietly moved in my own favour?",
+      "When a division does not go the way I hoped, do I accept it as Allah's line, or keep arguing with it in my heart?",
+      "Have I ever told myself that a small change to someone's due was fair, because I knew the family better than the share did?",
+      "What would obeying Allah and His Messenger look like in the next decision I make about money that others share with me?",
+      "When I picture the great winning, does it feel larger to me than anything I might gain by crossing a line?"
+    ],
+    "pointsBn": [
+      "আমার হাতে কি এমন কিছু আছে, মীরাস, যৌথ বাড়ি বা পরিবারের কোনো হিসাব, যার সীমানা আমি চুপিচুপি নিজের দিকে সরিয়ে নিয়েছি?",
+      "বণ্টন যখন আমার আশামতো হয় না, তখন কি আমি সেটাকে আল্লাহর টানা সীমা বলে মেনে নিই, নাকি মনে মনে তর্ক চালিয়ে যাই?",
+      "কারও হকে সামান্য রদবদল করে কি কখনো নিজেকে বুঝিয়েছি যে এটাই ন্যায়, কারণ নির্ধারিত অংশের চেয়ে পরিবারটাকে আমি ভালো চিনি?",
+      "অন্যদের সঙ্গে ভাগাভাগির সম্পদ নিয়ে আমার পরের সিদ্ধান্তে আল্লাহ ও তাঁর রসূলের আনুগত্য দেখতে কেমন হবে?",
+      "মহাসাফল্যের কথা ভাবলে কি তা আমার কাছে কোনো সীমা পেরিয়ে পাওয়া যেকোনো লাভের চেয়ে বড় মনে হয়?"
+    ],
+    "lessonEn": "The shares of inheritance are Allah's own limits: keep them whole, without trick or quiet adjustment, and the promise is lasting gardens and the great winning.",
+    "lessonBn": "মীরাসের অংশগুলো আল্লাহর নিজের টানা সীমা। কোনো কৌশল বা চুপিচুপি রদবদল ছাড়া সেগুলো পুরোপুরি মেনে চলুন, তার ওয়াদা চিরস্থায়ী বাগান আর মহাসাফল্য।"
   }
 };
 
