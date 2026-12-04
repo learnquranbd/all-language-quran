@@ -40107,6 +40107,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Intercession is real, but it reaches only those Allah is pleased with; hope for it by living now as one He would be pleased with.",
     "lessonBn": "সুপারিশ সত্য, তবে তা পৌঁছায় শুধু তাদের কাছে, যাদের উপর আল্লাহ সন্তুষ্ট; তাই এখনই এমনভাবে বাঁচুন, যাতে তিনি সন্তুষ্ট হন, আর সেভাবেই সুপারিশের আশা রাখুন।"
+  },
+  "78:12": {
+    "reflectionEn": "Every verse before this one points to something close at hand: the ground you lie on, the mountains, your spouse, your sleep, the night and the day. Now the eye is lifted. Above you, seven, strong. The verse does not even name the heavens; it trusts the listener to look up and know. It calls them built, and what is built has a builder. Every roof we put up cracks, leaks and needs mending, yet this one has stood over every generation with no crack and no repair. Tonight you will sleep under it again. If He raised that over me and keeps it standing, why should I doubt that He can raise me again?",
+    "reflectionBn": "এর আগের প্রতিটি আয়াত হাতের কাছের জিনিস দেখিয়েছে: যে মাটিতে আপনি শোন, পাহাড়, আপনার জীবনসঙ্গী, আপনার ঘুম, রাত আর দিন। এবার চোখ উপরে ওঠে। তোমাদের উপরে সাতটি, মজবুত। আয়াতটি আকাশের নাম পর্যন্ত নেয় না। শ্রোতা মাথা তুললেই বুঝে নেবে, এ ভরসা তার আছে। আয়াত আকাশকে বলছে বানানো জিনিস, আর যা বানানো তার একজন কারিগর থাকেন। আমাদের তোলা প্রতিটি ছাদে ফাটল ধরে, পানি চুঁইয়ে পড়ে, মেরামত লাগে। অথচ এই ছাদ প্রজন্মের পর প্রজন্ম মাথার উপর দাঁড়িয়ে আছে, না আছে ফাটল, না লেগেছে মেরামত। আজ রাতেও আপনি এর নিচেই ঘুমাবেন। যিনি এটা আমার উপরে তুলেছেন আর দাঁড় করিয়ে রেখেছেন, তিনি আমাকে আবার জীবিত করে তুলতে পারবেন কি না, এ নিয়ে আমার সন্দেহ কেন?",
+    "pointsEn": [
+      "When did I last look up at the sky and think of it as something built, rather than as empty space?",
+      "Which roof in my life do I trust without a second thought, and do I give its Builder the same trust?",
+      "The things I make wear out and need mending. What am I building now that I hope will outlast me?",
+      "If the verse leaves the word heavens unsaid because the listener already knows, what else do I already know that I have not yet acted on?",
+      "How would my nights change if I lay down remembering the roof above me and the One who holds it?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আকাশের দিকে তাকিয়ে তাকে ফাঁকা শূন্যতা না ভেবে বানানো কিছু হিসেবে ভেবেছি?",
+      "জীবনের কোন ছাদের উপর আমি চোখ বুজে ভরসা করি? তার কারিগরের উপরও কি আমার ততটা ভরসা আছে?",
+      "আমার হাতে বানানো জিনিস ক্ষয়ে যায়, মেরামত লাগে। এখন এমন কী গড়ছি, যা আমার পরেও টিকে থাকবে বলে আশা করি?",
+      "শ্রোতা আগেই জানে বলে আয়াতটি 'আকাশ' শব্দটা উহ্য রেখেছে। আর কী কী আমি আগে থেকেই জানি, অথচ সে অনুযায়ী এখনো চলিনি?",
+      "মাথার উপরের ছাদ আর যিনি তা ধরে রেখেছেন, তাঁকে মনে রেখে শুতে গেলে আমার রাতগুলো কেমন বদলাত?"
+    ],
+    "lessonEn": "The sky over you was built and is held firm without a crack. Look up tonight, thank its Builder, and trust Him to raise you again.",
+    "lessonBn": "মাথার উপরের আকাশ বানানো হয়েছে, ফাটলহীন মজবুত করে ধরে রাখা হয়েছে। আজ রাতে উপরে তাকান, এর কারিগরের শোকর করুন, আর ভরসা রাখুন তিনি আপনাকে আবার জীবিত করবেন।"
   }
 };
 

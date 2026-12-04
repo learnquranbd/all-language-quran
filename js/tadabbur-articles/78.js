@@ -443,6 +443,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "78:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Catalogue Turns Upward",
+          "bn": "তালিকার চোখ এবার উপরে"
+        },
+        "p": [
+          {
+            "en": "The run of reminders that begins at 78:6 has so far stayed within arm's reach of the listener: the earth spread for rest, the mountains as stakes, people created in pairs, sleep, the night as clothing and the day for earning a living. With 78:12 the eye is lifted. Wa banayna fawqakum sab'an shidada: and We built above you seven strong. Four Arabic words turn the catalogue from the ground to the sky. The next verse, 78:13, sets a blazing lamp there, and 78:14 brings down rain; each has its own page.",
+            "bn": "৭৮:৬ থেকে যে স্মরণ-তালিকা শুরু, এতক্ষণ তা শ্রোতার হাতের নাগালেই ঘুরেছে। বিশ্রামের জন্য বিছানো জমিন, খুঁটির মতো পাহাড়, জোড়ায় জোড়ায় মানুষ, ঘুম, পোশাকের মতো রাত, আর রুজির জন্য দিন। ৭৮:১২ আয়াতে এসে চোখ উপরে ওঠে। ওয়া বানাইনা ফাওকাকুম সাব'আন শিদাদা: আর আমি তোমাদের উপরে বানিয়েছি সাতটি মজবুত। আরবিতে মাত্র চারটি শব্দ, আর তাতেই তালিকা মাটি ছেড়ে আকাশে উঠে যায়। পরের আয়াত ৭৮:১৩ সেখানে জ্বলন্ত প্রদীপ রাখে, ৭৮:১৪ নামিয়ে আনে বৃষ্টি। ও দুটির আলাপ নিজ নিজ পাতায়।"
+          },
+          {
+            "en": "One change in the wording is easy to miss. Ja'alna, We made, carries 78:9, 78:10 and 78:11, and it returns in 78:13. Only here, in the whole run, is the verb banayna, We built. None of the commentaries fetched for this verse stops on the switch itself, so it is offered here only as something the text shows: of all the things in the list, the sky is the one spoken of in a builder's verb. What at-Tabari does say about that verb is the subject of the next section.",
+            "bn": "শব্দচয়নে একটা বদল সহজেই চোখ এড়িয়ে যায়। ৭৮:৯, ৭৮:১০ ও ৭৮:১১ আয়াত চলেছে জা'আলনা দিয়ে, অর্থাৎ আমি বানিয়েছি বা করেছি। ৭৮:১৩ আয়াতে সেই ক্রিয়াই আবার ফিরে আসে। গোটা তালিকায় শুধু এখানেই ক্রিয়াটি বানাইনা, আমি নির্মাণ করেছি। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এই বদলের উপর আলাদা করে থামেনি। তাই কথাটা এখানে রাখা হলো কেবল পাঠ থেকে যা দেখা যায় সেটুকু হিসেবে: তালিকার সব জিনিসের মধ্যে আকাশের কথাই বলা হয়েছে নির্মাতার ক্রিয়ায়। ওই ক্রিয়া নিয়ে তাবারী আসলে কী বলেন, তা পরের অংশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Roof in the Arabs' Speech",
+          "bn": "আরবের মুখের ভাষায় ছাদ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses banayna fawqakum as saqqafna fawqakum: We roofed over you. He then explains why a verb of building can mean roofing. The Arabs, he says, called the roofs of houses, which are a house's sama', its overhead, bina', a building. And the sky was a roof for the earth. So the Qur'an took the word the listeners already used for the cover over their heads and applied it to the cover over the whole earth.",
+            "bn": "তাবারী বানাইনা ফাওকাকুম-এর ব্যাখ্যা দেন সাক্কাফনা ফাওকাকুম দিয়ে: আমি তোমাদের উপরে ছাদ দিয়েছি। নির্মাণের ক্রিয়া কেন ছাদ দেওয়া বোঝাবে, তাও তিনি খুলে বলেন। আরবেরা ঘরের ছাদকে বলত বিনা, মানে নির্মাণ। আর ঘরের ছাদই ছিল সে ঘরের সামা, তার মাথার উপরের অংশ। এদিকে আকাশ হলো গোটা পৃথিবীর ছাদ। ফলে শ্রোতারা মাথার উপরের আবরণকে যে শব্দে ডাকত, কুরআন সেই শব্দই ব্যবহার করল সারা পৃথিবীর উপরের আবরণের জন্য।"
+          },
+          {
+            "en": "His reason is short and pointed: fa-khatabahum bi-lisanihim, He addressed them in their own tongue, since the revelation came down in their tongue. Nothing exotic is being asked of the hearer. A man who has put a roof over his family knows what a roof is for. It keeps off the sun and the rain, it stays where it was set, and it is the part of a house no one wants to see crack. The verse borrows that ordinary knowledge and stretches it from one house to the world.",
+            "bn": "তাঁর যুক্তি ছোট, কিন্তু ধারালো: ফা খাতাবাহুম বি লিসানিহিম, তিনি তাদের সঙ্গে তাদের নিজের ভাষাতেই কথা বলেছেন, কারণ ওহী নেমেছিল তাদের ভাষায়। শ্রোতার কাছে অচেনা কিছু চাওয়া হচ্ছে না। পরিবারের মাথার উপর যে ছাদ তুলেছে, ছাদের কাজ কী তা সে জানে। ছাদ রোদ আর বৃষ্টি ঠেকায়, যেখানে বসানো হয়েছে সেখানেই থাকে। আর ঘরের এই অংশে কেউ ফাটল দেখতে চায় না। আয়াতটি এই সাধারণ জানাশোনাকেই ধার নিয়ে একটা ঘর থেকে টেনে নিয়ে যায় গোটা জগৎ পর্যন্ত।"
+          },
+          {
+            "en": "As-Sa'di arrives at the same picture in his own words. Allah, he writes, ja'alaha saqfan lil-ard, made them a roof for the earth. The two commentators give the image different jobs. For at-Tabari the roof explains a word: it is why banayna is the right verb. For as-Sa'di the roof leads to a favour, because a roof is put up for those who live beneath it, and he goes straight on to name what it holds for them. The sixth section follows that thread.",
+            "bn": "সা'দীও নিজের ভাষায় একই ছবিতে পৌঁছান। তিনি লেখেন, আল্লাহ সেগুলোকে বানিয়েছেন পৃথিবীর ছাদ, জা'আলাহা সাকফান লিল আরদ। তবে দুই মুফাসসির ছবিটাকে দুই কাজে লাগান। তাবারীর কাছে ছাদ একটি শব্দের ব্যাখ্যা: এ কারণেই বানাইনা এখানে যথার্থ ক্রিয়া। সা'দীর কাছে ছাদ অনুগ্রহের দিকে নিয়ে যায়। ছাদ তো তোলা হয় নিচে যারা থাকে তাদের জন্য, আর তিনি সঙ্গে সঙ্গে বলে দেন তাতে তাদের জন্য কী কী আছে। ষষ্ঠ অংশে সেই সুতো ধরা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Overhead, and Addressed to You",
+          "bn": "মাথার উপরে, আপনাকেই বলা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari calls the sky a roof for the earth; the verse itself says fawqakum, above you. Both are true, but the verse chooses the second. It keeps the direct address that ran through the verses before it: khalaqnakum, We created you, in 78:8, and nawmakum, your sleep, in 78:9. The fetched commentaries do not comment on fawqakum separately, so this is again only an observation from the wording. The sky is located not on a map of the cosmos but by its place over the person being spoken to.",
+            "bn": "তাবারী আকাশকে বলেন পৃথিবীর ছাদ। আয়াত নিজে বলে ফাওকাকুম, তোমাদের উপরে। দুটোই সত্য, তবে আয়াত বেছে নিয়েছে দ্বিতীয়টি। আগের আয়াতগুলোতে যে সরাসরি সম্বোধন চলছিল, এখানেও তা থামেনি। ৭৮:৮ আয়াতে খালাকনাকুম, আমি তোমাদের সৃষ্টি করেছি। ৭৮:৯ আয়াতে নাওমাকুম, তোমাদের ঘুম। সংগ্রহ করা তাফসীরগুলো ফাওকাকুম নিয়ে আলাদা কিছু বলেনি, তাই এটিও শুধু শব্দ থেকে পাওয়া একটা লক্ষ করার বিষয়। আকাশের অবস্থান এখানে মহাবিশ্বের কোনো নকশায় দেখানো হয়নি। দেখানো হয়েছে যাকে বলা হচ্ছে, তার মাথার উপরে।"
+          },
+          {
+            "en": "As-Sa'di's gloss keeps the same direction. The heavens hold, in his words, 'iddat manafi' lahum, a number of benefits for them. The firmness is not described for its own sake, as a fact about the sky that would be just as true if no one lived under it. It is described as something done for the listener. That is why the verse can stand in a list that otherwise speaks of beds, clothing and a day for work: the sky is one more provision, only larger than the rest and further out of reach.",
+            "bn": "সা'দীর ব্যাখ্যাও একই দিকে চলে। তাঁর ভাষায় আকাশগুলোতে আছে ইদ্দাতু মানাফি'আ লাহুম, তাদের জন্য নানা উপকার। মজবুতির কথা এখানে নিছক আকাশ সম্পর্কে এক তথ্য হিসেবে আসেনি, যা নিচে কেউ না থাকলেও একই রকম সত্য থাকত। এসেছে শ্রোতার জন্য করা কাজ হিসেবে। এজন্যই আয়াতটি এমন তালিকায় জায়গা পায়, যেখানে বাকি কথা বিছানা, পোশাক আর কাজের দিন নিয়ে। আকাশও সেই রসদেরই একটি, শুধু বাকিগুলোর চেয়ে বড়, আর হাতের নাগালের অনেক বাইরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven, With the Noun Unsaid",
+          "bn": "সাত বলা হলো, আকাশ উহ্য"
+        },
+        "p": [
+          {
+            "en": "Sab'an, seven, stands in the verse without the thing being counted. Every commentary fetched here supplies the same noun. Al-Baghawi's entire note on the verse is two words after the quotation: yurid sab' samawat, He means seven heavens. Al-Muyassar and al-Qurtubi both open with sab' samawat, and as-Sa'di does the same. Ibn Kathir writes as-samawat as-sab', the seven heavens. There is no disagreement to record here. The listener was expected to supply the word, and the commentators record that they did.",
+            "bn": "সাব'আন, সাত। আয়াতে সংখ্যাটা আছে, কিন্তু কী গোনা হচ্ছে তা বলা নেই। এখানে সংগ্রহ করা প্রতিটি তাফসীর একই বিশেষ্য বসিয়ে দেয়। বাগাভীর পুরো টীকা আয়াত উদ্ধৃত করার পর মাত্র দুই শব্দ: ইউরীদু সাব'আ সামাওয়াত, তিনি সাতটি আকাশ বোঝাচ্ছেন। মুয়াসসার আর কুরতুবী দুজনেই শুরু করেন সাব'আ সামাওয়াত দিয়ে, সা'দীও তাই। ইবন কাসীর লেখেন আস-সামাওয়াতুস সাব', সাত আকাশ। এখানে কোনো মতভেদ নেই। শ্রোতা নিজেই শব্দটা বসিয়ে নেবে, এটাই ধরে নেওয়া হয়েছিল, আর মুফাসসিরেরা সেটাই লিখে রেখেছেন।"
+          },
+          {
+            "en": "At-Tabari does not write the noun in his gloss of this verse, but he has just called the sky a roof for the earth, and from there he speaks of the seven as a plural 'they': no cracks in them, nothing that wears them out. Ma'arif al-Qur'an, whose comment runs across 78:11 to 78:13, passes from the day straight to the lamp and gives this verse no separate treatment. Its silence is worth noting only so that nothing is put in its mouth.",
+            "bn": "তাবারী এ আয়াতের ব্যাখ্যায় বিশেষ্যটা লেখেননি। তবে তিনি সবে আকাশকে পৃথিবীর ছাদ বলেছেন, আর সেখান থেকে সাতটির কথা বলেন বহুবচনে, 'সেগুলো' বলে: সেগুলোতে কোনো ফাটল নেই, কিছুই সেগুলোকে জীর্ণ করে না। মাআরিফুল কুরআনের আলোচনা ৭৮:১১ থেকে ৭৮:১৩ পর্যন্ত একসঙ্গে চলে। সেখানে দিনের কথা থেকে সোজা প্রদীপের কথায় যাওয়া হয়েছে, এ আয়াত আলাদা করে আলোচনা পায়নি। কথাটা উল্লেখ করা হলো কেবল এজন্য, যাতে মাআরিফের নামে এমন কিছু না বসে যা সেখানে নেই।"
+          },
+          {
+            "en": "What none of the fetched texts does is just as clear. None measures the seven, describes the distances between them, or speaks in the language of modern astronomy. Their interest is in two things only: that the heavens were made firm and that they stand as a roof. This article stays inside that limit. The number is given by the verse, the noun is supplied by the listener, and everything the commentators add concerns strength and shelter, not structure.",
+            "bn": "সংগ্রহ করা লেখাগুলো কী করেনি, সেটাও সমান পরিষ্কার। কেউ সাতটিকে মাপেননি, সেগুলোর মাঝের দূরত্ব বর্ণনা করেননি, আধুনিক জ্যোতির্বিজ্ঞানের ভাষাতেও কথা বলেননি। তাঁদের মনোযোগ কেবল দুটি বিষয়ে: আকাশগুলো মজবুত করে বানানো, আর সেগুলো ছাদ হয়ে দাঁড়িয়ে আছে। এ লেখাও সেই সীমার ভেতরেই থাকছে। সংখ্যাটা দিয়েছে আয়াত, বিশেষ্যটা বসিয়ে নেয় শ্রোতা। আর মুফাসসিরেরা যা যোগ করেন, তার সবই শক্তি আর আশ্রয় নিয়ে, গঠন নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shidad, Gloss by Gloss",
+          "bn": "শিদাদ, এক এক ব্যাখ্যায়"
+        },
+        "p": [
+          {
+            "en": "Shidad, strong, is the verse's last word, and here the commentators say the most. At-Tabari explains it in a single sentence with four parts. The seven are wathaq, tightly bound; muhkamat al-khalq, precisely made; la sudu' fihinna wa la futur, with no cracks in them and no rifts; and la yublihinna marr al-layali wa-l-ayyam, the passing of the nights and the days does not wear them out. The first two describe how they were made. The last two describe how they have lasted.",
+            "bn": "শিদাদ, মজবুত, আয়াতের শেষ শব্দ। মুফাসসিরেরা সবচেয়ে বেশি কথা বলেছেন এটি নিয়েই। তাবারী এক বাক্যে চারটি ভাগে এর ব্যাখ্যা দেন। সাতটি আকাশ ওয়িসাক, শক্ত করে বাঁধা। মুহকামাতুল খালক, নিখুঁতভাবে গড়া। লা সুদূ'আ ফীহিন্না ওয়ালা ফুতূর, সেগুলোতে কোনো ফাটল নেই, কোনো চিড়ও নেই। আর লা ইউবলীহিন্না মাররুল লায়ালী ওয়াল আইয়াম, রাত আর দিনের আসা-যাওয়া সেগুলোকে জীর্ণ করে না। প্রথম দুটি কথা বলে কীভাবে বানানো হয়েছে। শেষ দুটি বলে কীভাবে টিকে আছে।"
+          },
+          {
+            "en": "Al-Muyassar is close to at-Tabari, sometimes word for word. It calls the seven heavens matinat al-bina', sturdy in their build, and muhkamat al-khalq, precisely made, and then repeats his two negatives: la sudu' laha wa la futur, no cracks and no rifts. Al-Qurtubi is the briefest of the three. He reads shidad as muhkamat, then glosses that in turn as muhkamat al-khalq wathiqat al-bunyan: precisely made, firm in their structure. All three join the idea of strength to the idea of skill.",
+            "bn": "মুয়াসসার তাবারীর খুব কাছাকাছি, কোথাও কোথাও হুবহু একই শব্দে। সাতটি আকাশকে সেখানে বলা হয়েছে মাতীনাতুল বিনা, গঠনে মজবুত, আর মুহকামাতুল খালক, নিখুঁতভাবে গড়া। তারপর তাবারীর সেই দুটি না-বাচক কথাই ফিরে আসে: লা সুদূ'আ লাহা ওয়ালা ফুতূর, কোনো ফাটল নেই, কোনো চিড় নেই। তিনজনের মধ্যে কুরতুবী সবচেয়ে সংক্ষিপ্ত। তিনি শিদাদ পড়েন মুহকামাত হিসেবে, তারপর সেটারও ব্যাখ্যা দেন মুহকামাতুল খালক ওয়াসীকাতুল বুনয়ান: নিখুঁতভাবে গড়া, কাঠামোয় দৃঢ়। তিনজনই শক্তির ধারণার সঙ্গে দক্ষতার ধারণা জুড়ে দেন।"
+          },
+          {
+            "en": "As-Sa'di stacks three nouns of force: fi ghayat al-quwwa wa-s-salaba wa-sh-shidda, at the utmost of strength, hardness and firmness. Ibn Kathir widens the frame. He speaks of the heavens' vastness and height, their firm making and perfection, and their adornment with stars, both the fixed ones and the ones that move. These are not rival readings. Each commentator draws out a different side of one word, and the verse is roomy enough for all of them. No side needs to be chosen.",
+            "bn": "সা'দী শক্তির তিনটি বিশেষ্য পরপর সাজান: ফী গায়াতিল কুওয়্যাতি ওয়াস সালাবাতি ওয়াশ শিদ্দাহ, শক্তি, কাঠিন্য আর দৃঢ়তার চূড়ান্ত মাত্রায়। ইবন কাসীর ফ্রেমটা আরও বড় করেন। তিনি বলেন আকাশগুলোর বিস্তার আর উচ্চতার কথা, সেগুলোর মজবুত গড়ন আর নিখুঁততার কথা, আর তারকারাজি দিয়ে সাজানোর কথা, স্থির তারা আর চলমান তারা দুই-ই। এগুলো পরস্পরবিরোধী ব্যাখ্যা নয়। প্রত্যেক মুফাসসির একটি শব্দের ভিন্ন এক দিক তুলে ধরেছেন, আর আয়াতে সবগুলোরই জায়গা আছে। কোনো একটিকে বেছে নেওয়ার দরকার পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Aloft by His Power",
+          "bn": "তাঁর কুদরতে ধরে রাখা"
+        },
+        "p": [
+          {
+            "en": "Between his nouns of strength and his roof, as-Sa'di places one clause that changes how the strength is read: wa qad amsakaha Allahu bi-qudratihi, and Allah has held them by His power. The heavens are firm, but their firmness is not left standing on its own. They are held. A builder of houses finishes his work and walks away, and the roof then depends on its beams. On as-Sa'di's wording, the One who built the sky has not walked away from it; its holding is His act, continuing.",
+            "bn": "শক্তির বিশেষ্যগুলো আর ছাদের কথার মাঝখানে সা'দী একটি বাক্যাংশ বসান, যা শক্তির পাঠটাই বদলে দেয়: ওয়া কাদ আমসাকাহাল্লাহু বি কুদরাতিহী, আল্লাহ নিজের কুদরতে সেগুলোকে ধরে রেখেছেন। আকাশ মজবুত ঠিকই, কিন্তু সে মজবুতি নিজের ভরে দাঁড়িয়ে নেই। তাকে ধরে রাখা হয়েছে। ঘরের মিস্ত্রি কাজ শেষ করে চলে যায়, তারপর ছাদ টিকে থাকে কড়িকাঠের ভরসায়। সা'দীর ভাষা অনুযায়ী, যিনি আকাশ বানিয়েছেন তিনি তা ছেড়ে চলে যাননি। ধরে রাখাটা তাঁরই কাজ, এবং তা চলমান।"
+          },
+          {
+            "en": "Then as-Sa'di draws the line to the next verse in so many words. The heavens hold many benefits for people, wa li-hadha, and for this reason, He named among those benefits the sun, saying: and We made a blazing lamp. For him 78:12 and 78:13 are one thought, a roof and the first good thing hung under it. Ma'arif al-Qur'an makes a similar turn from its own side. After the night and the day, it says, attention is drawn to the comforts we get from the sky, and the most useful of them is the light of the sun.",
+            "bn": "এরপর সা'দী পরিষ্কার ভাষায় পরের আয়াতের সঙ্গে সংযোগ টানেন। আকাশে মানুষের জন্য অনেক উপকার আছে, ওয়া লি হাযা, আর এ কারণেই সেসব উপকারের মধ্যে তিনি সূর্যের নাম নিয়েছেন: আর আমি বানিয়েছি জ্বলন্ত প্রদীপ। তাঁর কাছে ৭৮:১২ আর ৭৮:১৩ একই চিন্তার দুই অংশ, একটি ছাদ আর তার নিচে ঝোলানো প্রথম কল্যাণ। মাআরিফুল কুরআনও নিজের দিক থেকে একই রকম মোড় নেয়। রাত আর দিনের পর, সেখানে বলা হয়েছে, এবার মনোযোগ যায় আকাশ থেকে আমরা যে আরাম পাই তার দিকে, আর তার মধ্যে সবচেয়ে উপকারী সূর্যের আলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nights and Days Leave No Mark",
+          "bn": "রাত-দিন দাগ ফেলে না"
+        },
+        "p": [
+          {
+            "en": "Return to the last clause of at-Tabari's sentence: the passing of the nights and the days does not wear them out. In the verses just before, 78:10 and 78:11, the night was made clothing and the day a time for earning a living. At-Tabari does not draw the connection himself, but a reader setting his gloss beside those two verses can. The same night and day that wear out every body and every house pass over this roof, again and again, and leave no mark on it.",
+            "bn": "তাবারীর বাক্যের শেষ অংশে ফেরা যাক: রাত আর দিনের আসা-যাওয়া সেগুলোকে জীর্ণ করে না। ঠিক আগের দুই আয়াত, ৭৮:১০ ও ৭৮:১১, রাতকে বলেছে পোশাক আর দিনকে রুজি রোজগারের সময়। তাবারী নিজে এ সংযোগ টানেননি। তবে তাঁর ব্যাখ্যাকে ওই দুই আয়াতের পাশে রাখলে পাঠক তা দেখতে পান। যে রাত আর দিন প্রতিটি শরীর আর প্রতিটি ঘরকে ক্ষইয়ে দেয়, সেই রাত-দিনই বারবার এ ছাদের উপর দিয়ে বয়ে যায়, অথচ গায়ে কোনো দাগ রেখে যায় না।"
+          },
+          {
+            "en": "Set that against the roofs we know. A house roof is inspected after the rains, patched where it leaks, and replaced within a lifetime or two. Its builder's skill is measured by how long the repairs can wait. The verse speaks of a roof over every generation that has ever slept, and the commentators' first word for it is the very thing ours lack: no cracks, no rifts, no wearing out. The comparison is not drawn in the sources; it is what their words invite in anyone who has mended a ceiling.",
+            "bn": "এবার এর পাশে রাখুন আমাদের চেনা ছাদগুলো। বর্ষার পর ঘরের ছাদ পরখ করতে হয়, যেখানে চুঁইয়ে পড়ে সেখানে তালি দিতে হয়, আর এক-দুই পুরুষের মধ্যেই বদলাতে হয়। মিস্ত্রির দক্ষতা মাপা হয়, মেরামত কতদিন ঠেকিয়ে রাখা গেল তা দিয়ে। আয়াত বলছে এমন এক ছাদের কথা, যার নিচে আজ পর্যন্ত প্রতিটি প্রজন্ম ঘুমিয়েছে। আর মুফাসসিরেরা তার বেলায় প্রথমেই বলেন সেই জিনিসের কথা, যা আমাদের ছাদে নেই: ফাটল নেই, চিড় নেই, জীর্ণতা নেই। তুলনাটা উৎসগুলোতে নেই। ছাদ মেরামত করেছেন এমন যে কেউ তাঁদের কথা পড়লে আপনিই তুলনাটা করে ফেলবেন।"
+          },
+          {
+            "en": "Here the sources end, and that should be said plainly. None of the commentaries fetched for this verse attaches a hadith to it, none reports an occasion of revelation, and none cites a parallel verse in its comment on this verse. This article adds none of its own. What the verse carries, it carries in four words and in the glosses already quoted, and that is enough to work with.",
+            "bn": "উৎসগুলো এখানেই থামে, আর সেটা সোজাসুজি বলা দরকার। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি। কেউ নাযিলের কোনো প্রেক্ষাপট বর্ণনা করেনি। এ আয়াতের আলোচনায় কেউ অন্য কোনো আয়াতও উদ্ধৃত করেনি। এ লেখাও নিজের থেকে কিছু যোগ করছে না। আয়াতের যা বলার, তা আছে ওই চারটি শব্দে আর ওপরে উদ্ধৃত ব্যাখ্যাগুলোতে। কাজ চালানোর জন্য সেটুকুই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lying Down Under the Seven",
+          "bn": "সাত আকাশের নিচে শুয়ে"
+        },
+        "p": [
+          {
+            "en": "The run of reminders stands inside a surah about the great news and the Day of Sorting, which 78:17 names as an appointed time just after this passage. The sky appears there as one more thing the listener can see for himself and cannot honestly deny. Someone who lies down each night under a roof that was built, made firm, held up and never worn out has before him daily evidence of a Builder whose work does not fail, and whose promise of a further making deserves the same trust.",
+            "bn": "এ স্মরণ-তালিকা এমন এক সূরার ভেতরে, যার বিষয় মহাসংবাদ আর ফয়সালার দিন। এ অংশের ঠিক পরেই ৭৮:১৭ আয়াত সেই দিনকে বলে নির্ধারিত সময়। সেখানে আকাশ আসে আরও এক জিনিস হিসেবে, যা শ্রোতা নিজের চোখে দেখে, আর সৎভাবে অস্বীকার করতে পারে না। প্রতি রাতে যে মানুষ এমন ছাদের নিচে শোয়, যা বানানো, মজবুত করা, ধরে রাখা, আর কখনো জীর্ণ হয়নি, তার সামনে রোজই এক কারিগরের প্রমাণ আছে, যাঁর কাজ কখনো ভেঙে পড়ে না। আবার সৃষ্টি করার যে প্রতিশ্রুতি তিনি দিয়েছেন, তা-ও একই ভরসার দাবি রাখে।"
+          },
+          {
+            "en": "So the verse can be carried out of the page and into an ordinary evening. Step outside, or look through a window, and name what you see the way the commentators named it: built, a roof, firm, without a crack, held up by His power, a source of benefit. Then thank Him for a shelter you never paid for and never have to mend. And when sleep comes, as 78:9 says it was made to, lie down under the seven trusting Him who keeps them standing over you.",
+            "bn": "তাই আয়াতটিকে পাতা থেকে তুলে নেওয়া যায় এক সাধারণ সন্ধ্যায়। বাইরে বেরিয়ে বা জানালা দিয়ে তাকিয়ে যা দেখছেন, তার নাম দিন মুফাসসিরদের ভাষায়: বানানো, ছাদ, মজবুত, ফাটলহীন, তাঁর কুদরতে ধরে রাখা, কল্যাণের উৎস। তারপর শোকর করুন এমন আশ্রয়ের জন্য, যার দাম আপনি কখনো দেননি, যা কখনো মেরামতও করতে হয় না। আর ঘুম যখন আসবে, ৭৮:৯ আয়াত যে উদ্দেশ্যে ঘুমকে বানানোর কথা বলে, তখন সেই সাতটি আকাশের নিচে শুয়ে পড়ুন, ভরসা রাখুন তাঁর উপর, যিনি সেগুলোকে আপনার মাথার উপর দাঁড় করিয়ে রেখেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "78:14": {
     "sections": [
       {
