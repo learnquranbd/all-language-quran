@@ -39131,6 +39131,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ease is given, not earned; let it turn you to thanks and good work, so that comfort never becomes what keeps you from the message.",
     "lessonBn": "আরাম অর্জিত নয়, দেওয়া জিনিস। তা যেন আপনাকে শোকর আর নেক আমলের দিকে নেয়, আর কখনো আল্লাহর বার্তা থেকে আড়াল না হয়ে দাঁড়ায়।"
+  },
+  "56:1": {
+    "reflectionEn": "The surah opens with three words and no date: when the Occurrence occurs. The verb and its subject come from one root, as if the event needed no description beyond the fact that it happens. The early explanations call it the Resurrection, the final blast, the cry that comes down when the Trumpet sounds, and one of several names given to that Day to make it great in the hearts of those who hear and to warn them. The verse does not say when. It says that. Everything I plan rests on days that end, while this one is named for its certainty. If I held that one word as firmly as I hold my calendar, what would I stop putting off?",
+    "reflectionBn": "সূরাটি শুরু হয় তিনটি শব্দে, কোনো তারিখ ছাড়া: যখন সেই অবশ্যম্ভাবী ঘটনা ঘটবে। ক্রিয়া আর কর্তা এসেছে একই ধাতু থেকে, যেন ঘটনাটির পরিচয় শুধু এটুকু যে তা ঘটবেই। আগের যুগের ব্যাখ্যাকারেরা একে বলেছেন কিয়ামত, শেষ ফুঁৎকার, শিঙায় ফুঁ দেওয়ার সময় নেমে আসা সেই আওয়াজ। তাঁরা বলেন, ওই দিনের কয়েকটি নামের এটি একটি, যা দেওয়া হয়েছে শ্রোতার মনে দিনটির মর্যাদা বসাতে আর তাকে সাবধান করতে। আয়াত বলে না কবে। বলে, ঘটবে। আমার সব পরিকল্পনা দাঁড়িয়ে আছে এমন দিনের উপর, যা একদিন ফুরায়। আর এই দিনটির নামই তার নিশ্চয়তা থেকে। ক্যালেন্ডারের তারিখকে আমি যতটা পাকা ধরি, এই একটি শব্দকে ততটা পাকা ধরলে কোন কাজটা আর পরে করব বলে ফেলে রাখতাম না?",
+    "pointsEn": [
+      "What in my week am I treating as certain that is far less certain than the Day this verse names?",
+      "When I hear the Hour mentioned, do I feel warned, as its names intend, or only informed?",
+      "Which good deed have I been saving for later, as though later were promised to me?",
+      "If I believed the Occurrence could come before my next plan does, what would I do in the next hour?",
+      "Do I hear the Qur'an's warnings as words aimed at other people, or as a kindness addressed to me?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন জিনিসকে আমি নিশ্চিত ধরে চলছি, অথচ এ আয়াত যে দিনের কথা বলে তার তুলনায় সেটা অনেক কম নিশ্চিত?",
+      "কিয়ামতের কথা শুনলে আমি কি সাবধান হই, যেমনটা তার নামগুলোর উদ্দেশ্য, নাকি শুধু একটা তথ্য জানি?",
+      "কোন নেক আমলটা আমি পরে করব বলে রেখে দিয়েছি, যেন পরের সময়টা আমাকে দেওয়ার কথা পাকা হয়ে আছে?",
+      "যদি বিশ্বাস করতাম যে আমার পরের পরিকল্পনার আগেই সেই ঘটনা ঘটে যেতে পারে, তাহলে সামনের এক ঘণ্টায় আমি কী করতাম?",
+      "কুরআনের সতর্কবাণী কি আমি অন্যদের উদ্দেশে বলা কথা হিসেবে শুনি, নাকি আমার প্রতি এক দয়া হিসেবে?"
+    ],
+    "lessonEn": "The Day is named for its certainty, so let your plans assume it, and do the good you keep postponing before the Occurrence occurs.",
+    "lessonBn": "দিনটির নামই এসেছে তার নিশ্চয়তা থেকে। তাই পরিকল্পনায় তাকে হিসাবে রাখুন, আর যে নেক কাজ বারবার পিছিয়ে দিচ্ছেন, সেই ঘটনা ঘটার আগেই তা করে ফেলুন।"
   }
 };
 

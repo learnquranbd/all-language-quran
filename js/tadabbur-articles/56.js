@@ -11,6 +11,154 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "56:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words, One Root",
+          "bn": "তিন শব্দ, এক ধাতু"
+        },
+        "p": [
+          {
+            "en": "Idha waqa'at al-waqi'ah: when the Occurrence occurs. Surah al-Waqi'ah opens with three Arabic words and takes its name from the last of them. The verb waqa'at and its subject al-waqi'ah come from one root, w-q-', which the Qur'an uses again for the same event at 69:15 and for a punishment bound to happen at 70:1. The line says, almost literally, when the thing that happens happens. It gives the event no colour and no date, only the fact of its coming.",
+            "bn": "ইযা ওয়াকাআতিল ওয়াকিআ: যখন সেই অবশ্যম্ভাবী ঘটনা ঘটবে। সূরা ওয়াকিআ শুরু হয় তিনটি আরবি শব্দে, আর সূরার নামটি এসেছে শেষ শব্দ থেকে। ক্রিয়া ওয়াকাআত আর কর্তা আল-ওয়াকিআ, দুটোই এক ধাতুর, ও-ক-আ। কুরআন এই ধাতু আবার আনে ৬৯:১৫ আয়াতে, একই ঘটনার জন্য, আর ৭০:১ আয়াতে, অবধারিত এক শাস্তির জন্য। আক্ষরিকভাবে আয়াতটি প্রায় এমন: যা ঘটার, তা যখন ঘটবে। ঘটনাটির কোনো রং নেই, তারিখ নেই। আছে শুধু তার আসার খবর।"
+          },
+          {
+            "en": "The opening is a conditional clause held open. The next two verses add that nothing will belie its occurrence (56:2) and that it brings some down and raises others (56:3). At 56:4 a second when begins, with the earth shaken, and that verse has its own article here. Then 56:7 sorts people into three kinds, and 56:8 and 56:10 name two of them, each discussed in its own place. This article stays with the first three words: what the Occurrence is, why it bears that name, how the sentence is built, and what the commentators record about the surah.",
+            "bn": "শুরুর বাক্যটি শর্তের, আর তার উত্তর এখনো ঝুলে আছে। পরের দুই আয়াত জানায়, তার সংঘটনকে মিথ্যা বলার কেউ থাকবে না (৫৬:২), আর সে কাউকে নামিয়ে দেবে, কাউকে তুলে ধরবে (৫৬:৩)। ৫৬:৪ আয়াতে শুরু হয় দ্বিতীয় 'যখন', পৃথিবী কেঁপে ওঠার কথা দিয়ে। সে আয়াতের আলাদা প্রবন্ধ আছে। তারপর ৫৬:৭ মানুষকে তিন ভাগে ভাগ করে, আর ৫৬:৮ ও ৫৬:১০ তার দুই দলের নাম নেয়। সেগুলোর আলোচনাও নিজ নিজ জায়গায়। এ প্রবন্ধ থাকবে প্রথম তিনটি শব্দ নিয়ে: ঘটনাটি কী, এ নাম কেন, বাক্যটি কীভাবে গড়া, আর গোটা সূরা সম্পর্কে তাফসীরকারেরা কী লিখে রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Makkan, Save a Few Verses",
+          "bn": "মক্কী, কয়েকটি আয়াত বাদে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens his commentary on the surah with a single phrase: it is Makkan. Al-Qurtubi gives the same verdict with names behind it: Makkan in the view of al-Hasan, 'Ikrimah, Jabir and 'Ata'. He then records two reports of exceptions. The first, from a name his text gives as Ibn Qatada, says one verse came down in Madinah: And you make your provision that you deny (56:82). On every view he relays, the body of the surah is Makkan; the reports differ only over which few verses, if any, came down elsewhere and when.",
+            "bn": "ইবন কাসীর সূরার তাফসীর শুরু করেন এক কথায়: সূরাটি মক্কী। কুরতুবীও একই রায় দেন, সঙ্গে নামও দেন: হাসান, ইকরিমা, জাবির ও আতার মতে সূরাটি মক্কী। তারপর তিনি দুটি ব্যতিক্রমের কথা তুলে ধরেন। প্রথমটি এমন এক নামে, যা তাঁর পাঠে আছে ইবন কাতাদা হিসেবে। তাতে বলা হয়, একটি আয়াত নাযিল হয়েছিল মদীনায়: আর তোমরা মিথ্যা বলাকেই নিজেদের রিযিক বানিয়ে নাও (৫৬:৮২)। তিনি যত মত এনেছেন, সবগুলোতেই সূরার মূল অংশ মক্কী। মতভেদ শুধু এ নিয়ে যে অল্প কয়েকটি আয়াত অন্য কোথাও, অন্য সময়ে নাযিল হয়েছিল কি না।"
+          },
+          {
+            "en": "The second report is al-Kalbi's: Makkan except four verses. Two of them, Is it to this statement that you are indifferent (56:81) and the verse after it, he says came down on a journey towards Makkah; the other two, a company of the former peoples and a company of the later peoples (56:39 and 56:40), came down on the journey to Madinah. Al-Qurtubi sets the views side by side and does not choose between them. On every account, the opening when belongs to the Makkan core.",
+            "bn": "দ্বিতীয় বর্ণনা কালবীর: চারটি আয়াত বাদে সূরাটি মক্কী। তাঁর ভাষ্যে, এর দুটি, তোমরা কি এই বাণীকেই তুচ্ছ করছ (৫৬:৮১) আর তার পরের আয়াত, নাযিল হয়েছিল মক্কার দিকে এক সফরে। বাকি দুটি, পূর্ববর্তীদের মধ্য থেকে একদল ও পরবর্তীদের মধ্য থেকে একদল (৫৬:৩৯ ও ৫৬:৪০) নাযিল হয়েছিল মদীনার সফরে। কুরতুবী মতগুলো পাশাপাশি রাখেন, কোনোটিকে বেছে নেন না। প্রতিটি বর্ণনাতেই শুরুর 'যখন' সূরার মক্কী অংশের ভেতরে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cry That Comes Down",
+          "bn": "নেমে আসা সেই আওয়াজ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the verse in one sentence: when the Cry of the Resurrection comes down, and that is when the Trumpet is blown for the rising of the Hour. His word for the Cry is as-sayha, a shout or blast, and his verb is nazalat, it descended. He supports it with a single early voice. Ad-Dahhak, in at-Tabari's report, said of when the Occurrence occurs: meaning the Cry. On this reading al-waqi'ah first names a sound: the Trumpet's blast falling on creation as the Hour begins to stand.",
+            "bn": "তাবারী আয়াতটির ব্যাখ্যা দেন এক বাক্যে: যখন কিয়ামতের সেই আওয়াজ নেমে আসবে, আর তা হলো কিয়ামত কায়েমের জন্য শিঙায় ফুঁ দেওয়ার সময়। আওয়াজের জন্য তাঁর শব্দ আস-সাইহা, মানে চিৎকার বা বিকট ধ্বনি। আর ক্রিয়া নাযালাত, অর্থাৎ নেমে এল। এর সমর্থনে তিনি আনেন আগের যুগের একটি কণ্ঠ। তাবারীর বর্ণনায় দাহহাক বলেছেন, যখন সেই ঘটনা ঘটবে, মানে সেই আওয়াজ। এই পাঠে আল-ওয়াকিআ আগে একটি ধ্বনির নাম, তারপর একটি দিনের। শিঙার ফুঁ যে মুহূর্তে সৃষ্টির উপর নেমে আসে আর কিয়ামত দাঁড়াতে শুরু করে, সেই মুহূর্ত।"
+          },
+          {
+            "en": "Others name the whole event first. Al-Baghawi writes: when the Resurrection rises; and then, with it is said, when the Cry of the Resurrection comes down, which is the last blast. Al-Qurtubi gives the Resurrection rising and adds that what is meant is the last blast. The Muyassar, explaining the first three verses together, keeps only the first part: when the Resurrection rises. As-Sa'di's comment on the verse, in the text available here, breaks off after one clause: Allah tells of the state of the Occurrence that must come to pass, which is the Resurrection.",
+            "bn": "অন্যরা আগে পুরো ঘটনার নাম নেন। বাগাভী লেখেন: যখন কিয়ামত কায়েম হবে। তারপর 'বলা হয়' কথাটি দিয়ে আনেন: যখন কিয়ামতের আওয়াজ নেমে আসবে, আর তা শেষ ফুঁৎকার। কুরতুবীও বলেন কিয়ামত কায়েম হওয়ার কথা, সঙ্গে যোগ করেন যে উদ্দেশ্য শেষ ফুঁৎকার। মুয়াসসার প্রথম তিনটি আয়াত একসঙ্গে ব্যাখ্যা করে, আর রাখে শুধু প্রথম অংশটুকু: যখন কিয়ামত কায়েম হবে। এখানে পাওয়া পাঠে সা'দীর মন্তব্য একটি বাক্যাংশের পরেই থেমে গেছে: আল্লাহ জানাচ্ছেন সেই ঘটনার অবস্থা, যা ঘটতেই হবে, আর তা কিয়ামত।"
+          },
+          {
+            "en": "The two descriptions are less opposed than they first look. One names the Day; the other names the sound that opens it. At-Tabari already holds them in one sentence, the Cry coming down when the Trumpet is blown for the Hour. Al-Baghawi keeps them as two statements, with the second introduced as something said. Al-Qurtubi joins them as an event and its intended moment. Whichever is meant, the verse begins at the point where waiting ends and nothing can be pushed back to tomorrow.",
+            "bn": "প্রথম দেখায় যতটা মনে হয়, দুই বর্ণনা ততটা বিপরীত নয়। একটি দিনটির নাম নেয়, অন্যটি সেই ধ্বনির, যা দিনটিকে খুলে দেয়। তাবারী দুটোকে আগেই এক বাক্যে বেঁধেছেন: কিয়ামতের জন্য শিঙায় ফুঁ দেওয়ার সময় আওয়াজ নেমে আসে। বাগাভী দুটোকে রাখেন দুই কথা হিসেবে, দ্বিতীয়টি 'বলা হয়' দিয়ে। কুরতুবী দুটোকে জোড়েন ঘটনা আর তার উদ্দিষ্ট মুহূর্ত হিসেবে। যেটাই উদ্দেশ্য হোক, আয়াত শুরু হয় ঠিক সেখানে, যেখানে অপেক্ষা ফুরায়, আর কোনো কিছুই আর কালকের জন্য তুলে রাখা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names Given to Warn",
+          "bn": "সতর্ক করার জন্য নাম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's second report goes back to Ibn 'Abbas (RA), on when the Occurrence occurs: al-Waqi'ah, at-Tamma, as-Sakhkha and the like are among the names of the Resurrection; Allah made it great and warned His servants of it. Ibn Kathir says the same in brief: al-Waqi'ah is one of the names of the Day of Resurrection. The word works here as a name, one of several the Qur'an gives a single Day.",
+            "bn": "তাবারীর দ্বিতীয় বর্ণনা পৌঁছায় ইবন আব্বাস (রাঃ) পর্যন্ত। 'যখন সেই ঘটনা ঘটবে' প্রসঙ্গে তিনি বলেন: আল-ওয়াকিআ, আত-তাম্মা, আস-সাখখা এবং এ ধরনের আরও কিছু কিয়ামতের নাম। আল্লাহ তাকে মহান করে তুলেছেন আর তাঁর বান্দাদের তা থেকে সাবধান করেছেন। ইবন কাসীর সংক্ষেপে একই কথা বলেন: আল-ওয়াকিআ কিয়ামত দিবসের নামগুলোর একটি। এখানে শব্দটি কাজ করে নাম হিসেবে। একই দিনের জন্য কুরআন যে কয়েকটি নাম দেয়, এটি তার একটি।"
+          },
+          {
+            "en": "The other two names in his list stand in the Qur'an in sentences shaped much like this one. But when there comes the greatest Overwhelming, at-Tamma al-kubra (79:34). But when there comes the Deafening Blast, as-Sakhkha (80:33). Each opens with a when and a Day named by what it does. Al-Waqi'ah returns at 69:15, then on that Day the Occurrence will occur, and Ibn Kathir cites that verse here. One name speaks of what overwhelms, one of what deafens, and this one of what simply comes to pass.",
+            "bn": "তাঁর তালিকার বাকি দুটি নাম কুরআনে এসেছে প্রায় এই আয়াতের মতো গড়নের বাক্যে। ৭৯:৩৪ আয়াতে: অতঃপর যখন আসবে মহাবিপর্যয়, আত-তাম্মাতুল কুবরা। ৮০:৩৩ আয়াতে: অতঃপর যখন আসবে কান-ফাটানো সেই ধ্বনি, আস-সাখখা। প্রতিটি শুরু হয় 'যখন' দিয়ে, আর দিনটির নাম আসে সে কী করে তা দিয়ে। আল-ওয়াকিআ আবার আসে ৬৯:১৫ আয়াতে: সেদিন ঘটে যাবে সেই ঘটনা। ইবন কাসীর এখানে সে আয়াতটি উদ্ধৃত করেন। একটি নাম বলে যা ছেয়ে ফেলে, একটি বলে যা কান বধির করে দেয়, আর এটি বলে যা কেবল ঘটে যায়।"
+          },
+          {
+            "en": "The report also gives the reason behind the naming, in two verbs: Allah made the Day great, and He warned His servants of it. A name chosen to warn is itself a kind of care, since whoever is warned is told before the event, while there is still time to act on the telling. Read this way, the opening of the surah is not a threat thrown at an audience but notice given to people who can still change course.",
+            "bn": "বর্ণনাটি নামকরণের কারণও জানায়, দুটি ক্রিয়ায়: আল্লাহ দিনটিকে মহান করেছেন, আর বান্দাদের তা থেকে সাবধান করেছেন। সাবধান করার জন্য বেছে নেওয়া নাম নিজেই এক ধরনের যত্ন। যাকে সাবধান করা হয়, তাকে জানানো হয় ঘটনার আগে, যখন শুনে কিছু করার সময় তখনো হাতে আছে। এভাবে পড়লে সূরার শুরু শ্রোতার দিকে ছুড়ে দেওয়া হুমকি নয়। এটি আগাম খবর, এমন মানুষের জন্য যারা এখনো পথ বদলাতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near, Heavy, or Certain",
+          "bn": "নিকট, ভারী, নাকি নিশ্চিত"
+        },
+        "p": [
+          {
+            "en": "Why should this Day be called the Occurrence? The commentators give three reasons. Al-Qurtubi offers two: it is named waqi'ah because it falls soon, from near at hand; and, introduced with it is said, because of the many hardships that fall within it. Ibn Kathir gives a third: the Day bears the name because its being and its existence are certain, and he cites 69:15. Ma'arif al-Qur'an, following Ibn Kathir, puts it as a Day about whose coming there is no room for doubt, real and sure to come to pass.",
+            "bn": "এই দিনকে 'ঘটনা' বলা হয় কেন? তাফসীরকারেরা তিনটি কারণ দেন। কুরতুবী দেন দুটি। প্রথমত, এর নাম ওয়াকিআ কারণ এটি ঘটবে কাছাকাছি সময়ে, দূরে নয়। দ্বিতীয়টি তিনি আনেন 'বলা হয়' দিয়ে: কারণ এতে বহু কষ্ট ও বিপদ এসে পড়বে। ইবন কাসীর দেন তৃতীয় কারণ: দিনটি ঘটবেই, তার অস্তিত্ব নিশ্চিত, তাই এ নাম। সঙ্গে তিনি উদ্ধৃত করেন ৬৯:১৫ আয়াত। মাআরিফুল কুরআন ইবন কাসীরকে অনুসরণ করে বলে: এ দিনের আগমনে সন্দেহের কোনো জায়গা নেই, এটি সত্য এবং অবশ্যই ঘটবে।"
+          },
+          {
+            "en": "As-Sa'di's surviving clause, the Occurrence that must come to pass, sits close to Ibn Kathir's reason. The three explanations are not exclusive, but the commentators give them as separate reasons and none of the texts fetched here ranks them, so this article leaves them side by side. Nearness says the Day is closer than it feels. Hardship says it will weigh on those it falls upon. Certainty says that, whatever its timing and its weight, it will not fail to arrive.",
+            "bn": "সা'দীর যে বাক্যাংশটুকু টিকে আছে, যা ঘটতেই হবে সেই ঘটনা, তা ইবন কাসীরের কারণের কাছাকাছি। তিনটি ব্যাখ্যা একে অপরকে বাতিল করে না। তবে তাফসীরকারেরা এগুলো আলাদা কারণ হিসেবেই দিয়েছেন, আর এখানে পড়া কোনো পাঠ এদের মধ্যে ক্রম ঠিক করে দেয়নি। তাই এ প্রবন্ধ তিনটিকে পাশাপাশিই রাখছে। নৈকট্য বলে, দিনটি যতটা দূরে মনে হয় ততটা দূরে নয়। কষ্ট বলে, যাদের উপর তা আসবে তাদের উপর তা ভারী হয়ে নামবে। নিশ্চয়তা বলে, সময় আর ভার যেমনই হোক, দিনটি আসতে ব্যর্থ হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Opening When Lands",
+          "bn": "প্রথম 'যখন' কোথায় গিয়ে থামে"
+        },
+        "p": [
+          {
+            "en": "A sentence that begins with idha, when, normally waits for its main clause. Al-Qurtubi notes first that something is left unsaid at the start: remember when the Occurrence occurs, with the command to remember understood. Read that way, the verse is an instruction to the listener to hold the Day in mind. He then records a second view, from al-Jurjani, which removes the waiting altogether by reading the opening word differently, before returning to where the first view finds the sentence's answer.",
+            "bn": "ইযা, অর্থাৎ 'যখন', দিয়ে শুরু হওয়া বাক্য সাধারণত তার মূল অংশের অপেক্ষায় থাকে। কুরতুবী প্রথমে বলেন, শুরুতে একটি কথা উহ্য আছে: স্মরণ করো, যখন সেই ঘটনা ঘটবে। স্মরণ করার আদেশটি বোঝা যায়, বলা হয়নি। এভাবে পড়লে আয়াতটি শ্রোতার প্রতি এক নির্দেশ: দিনটিকে মনে রাখো। তারপর তিনি জুরজানীর একটি মত আনেন, যা শুরুর শব্দটিকে ভিন্নভাবে পড়ে অপেক্ষাটাই তুলে দেয়। এরপর ফিরে আসেন প্রথম মতে, বাক্যের উত্তর সেখানে কোথায়, সে কথায়।"
+          },
+          {
+            "en": "Al-Jurjani, in al-Qurtubi's report, takes idha as a connective that adds no time-condition, so the meaning becomes: the Occurrence has occurred. He compares the Hour has drawn near (54:1) and the command of Allah has come (16:1), and the way people say the fast has come when they mean it has drawn close. On this reading the past tense speaks of nearness: the Day is so close that it is told as already done. The hearer stands at its edge, not waiting for a clause.",
+            "bn": "কুরতুবীর বর্ণনায় জুরজানী ইযাকে ধরেন সংযোগসূচক শব্দ হিসেবে, যা কোনো সময়ের শর্ত যোগ করে না। তখন অর্থ দাঁড়ায়: সেই ঘটনা ঘটে গেছে। তুলনা হিসেবে তিনি আনেন, কিয়ামত নিকটবর্তী হয়েছে (৫৪:১), আর আল্লাহর আদেশ এসে গেছে (১৬:১)। লোকে যেমন বলে রোযা এসে গেছে, অথচ বোঝায় রোযা কাছে চলে এসেছে। এই পাঠে অতীতকাল নৈকট্যের কথা বলে। দিনটি এত কাছে যে তাকে ঘটে যাওয়া ঘটনার মতো করে বলা হচ্ছে। শ্রোতাকে বাক্যের বাকিটার অপেক্ষায় রাখা হয় না, দাঁড় করানো হয় দিনটির একেবারে কিনারায়।"
+          },
+          {
+            "en": "Al-Qurtubi closes the note with the other side: on the first view, idha is a word of time, and its answer is So the companions of the right, what are the companions of the right (56:8). The sentence then stretches from 56:1 to 56:8, holding its main clause back until people are sorted. The article on 56:4 treats the second when and where it attaches, so the matter is only marked here. Al-Qurtubi does not decide between the two views, and nothing fetched for this verse settles it, so both readings are left standing.",
+            "bn": "কুরতুবী আলোচনাটি শেষ করেন অন্য দিকটি দিয়ে: প্রথম মতে ইযা সময়বাচক শব্দ, আর তার উত্তর হলো, অতঃপর ডান দিকের লোকেরা, কেমন সেই ডান দিকের লোকেরা (৫৬:৮)। তাহলে বাক্যটি ৫৬:১ থেকে ৫৬:৮ পর্যন্ত ছড়িয়ে থাকে, আর মানুষকে ভাগ করার আগ পর্যন্ত মূল কথাটা ধরে রাখে। দ্বিতীয় 'যখন' এবং সেটি কোথায় গিয়ে যুক্ত হয়, তা ৫৬:৪ আয়াতের প্রবন্ধে আলোচিত, তাই এখানে শুধু ইঙ্গিত রইল। কুরতুবী দুই মতের কোনোটিকে চূড়ান্ত বলেন না, আর এ আয়াতের জন্য পড়া কোনো পাঠও তা মীমাংসা করে না। তাই দুটি পাঠই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Told of the Surah",
+          "bn": "সূরাটি নিয়ে যা বর্ণিত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a saying of Masruq that describes the surah as a whole: whoever wants to know the news of the first and the last, the news of the people of the Garden and the people of the Fire, and the news of the people of this world and the people of the Hereafter, let him recite Surah al-Waqi'ah. These are Masruq's own words, not words raised to the Prophet ﷺ. They read like a table of contents, and the opening when is its first line: every later section of the surah happens under the Day these three words announce.",
+            "bn": "কুরতুবী মাসরূকের একটি উক্তি উল্লেখ করেন, যা গোটা সূরার পরিচয় দেয়: যে আগের ও পরের লোকদের খবর জানতে চায়, জান্নাতবাসী ও জাহান্নামবাসীর খবর জানতে চায়, দুনিয়ার লোক ও আখিরাতের লোকের খবর জানতে চায়, সে যেন সূরা ওয়াকিআ পড়ে। এ কথা মাসরূকের নিজের, নবী ﷺ-এর দিকে সম্পৃক্ত কথা নয়। পড়লে মনে হয় যেন একটি সূচিপত্র, আর তার প্রথম লাইন এই শুরুর 'যখন'। সূরার পরের প্রতিটি অংশ ঘটে সেই দিনের ছায়ায়, যার ঘোষণা দেয় এই তিনটি শব্দ।"
+          },
+          {
+            "en": "Ibn Kathir opens with a report that at-Tirmidhi records (Tirmidhi 3297) about grey hair, which names this surah among others; at-Tirmidhi grades it hasan gharib, known to him from Ibn 'Abbas only through this one route, so it is mentioned here and nothing is built on it. Ibn Kathir also relays from Ahmad, through Jabir ibn Samurah (RA), a report about what was recited in the dawn prayer; it comes only through his relay, with no grading given, and is likewise only mentioned.",
+            "bn": "ইবন কাসীর শুরু করেন তিরমিযীর একটি বর্ণনা দিয়ে (তিরমিযী ৩২৯৭)। বর্ণনাটি চুল পেকে যাওয়া নিয়ে, আর তাতে আরও কয়েকটি সূরার সঙ্গে এই সূরার নামও আছে। তিরমিযী একে হাসান গারীব বলেছেন, আর জানিয়েছেন যে ইবন আব্বাস থেকে এটি তিনি কেবল এই একটি সূত্রেই জানেন। তাই এখানে শুধু উল্লেখ রইল, এর উপর কিছু দাঁড় করানো হলো না। ইবন কাসীর আহমাদ থেকে জাবির ইবন সামুরা (রাঃ)-এর সূত্রে একটি বর্ণনাও আনেন, ফজরের নামাযে কী পড়া হতো সে বিষয়ে। এটি কেবল তাঁর উদ্ধৃতিতেই এসেছে, কোনো মান উল্লেখ ছাড়া, তাই এটিও শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "The most widely retold report is a deathbed visit by 'Uthman (RA) to Ibn Mas'ud (RA), ending in a narration about reciting the surah every night. Ibn Kathir relays it from Ibn 'Asakir and Abu Ya'la and lays out its routes: Ibn 'Asakir corrects one narrator's name, one route drops a link, and another runs through a different narrator, Abu Fatimah. Al-Qurtubi relays it from Ibn 'Abd al-Barr and ath-Tha'labi, and Ma'arif retells it from Ibn Kathir. None of them grades it here, so it is only mentioned. No commentary fetched for this verse attaches a sound hadith to it.",
+            "bn": "সবচেয়ে বেশি যে বর্ণনা ঘুরে ফেরে, তা ইবন মাসউদ (রাঃ)-এর মৃত্যুশয্যায় উসমান (রাঃ)-এর দেখতে যাওয়ার ঘটনা, যার শেষে আছে প্রতি রাতে এ সূরা পড়া নিয়ে একটি বর্ণনা। ইবন কাসীর এটি আনেন ইবন আসাকির ও আবু ইয়া'লা থেকে, আর এর সূত্রগুলো সাজিয়ে দেখান। ইবন আসাকির নিজে এক বর্ণনাকারীর নাম শুধরে দেন, এক সূত্রে একজন বর্ণনাকারী বাদ পড়েছেন, আরেক সূত্র গেছে ভিন্ন এক বর্ণনাকারী আবু ফাতিমার মাধ্যমে। কুরতুবী এটি আনেন ইবন আব্দিল বার ও সা'লাবী থেকে, আর মাআরিফুল কুরআন বলে ইবন কাসীরের সূত্রে। এখানে তাঁদের কেউ এর মান উল্লেখ করেননি, তাই শুধু উল্লেখ রইল। এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Planning Around a Certain Day",
+          "bn": "নিশ্চিত দিনকে হিসাবে রেখে"
+        },
+        "p": [
+          {
+            "en": "The verse gives no date, and none of the commentators above supplies it. What they agree on is the kind of thing the Day is: something that falls on people rather than something they walk towards at their own pace. At-Tabari hears a cry coming down; al-Qurtubi and al-Baghawi a final blast; Ibn Kathir a Day certain in its being; Ibn 'Abbas, in at-Tabari's report, a name meant to warn. The verse places its hearer before an appointment that will be kept, written down or not.",
+            "bn": "আয়াত কোনো তারিখ দেয় না, উপরের তাফসীরকারদের কেউও দেন না। তাঁরা একমত দিনটির ধরন নিয়ে। এটি এমন কিছু, যা মানুষের উপর এসে পড়ে, মানুষ নিজের গতিতে হেঁটে যার কাছে যায় না। তাবারী শোনেন নেমে আসা এক আওয়াজ, কুরতুবী ও বাগাভী শেষ ফুঁৎকার। ইবন কাসীর দেখেন এমন দিন, যার অস্তিত্ব নিশ্চিত। আর তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) দেখেন সাবধান করার জন্য দেওয়া এক নাম। আয়াতটি শ্রোতাকে দাঁড় করায় এমন এক সাক্ষাতের সামনে, যা কোনো ডায়েরিতে লেখা থাকুক বা না থাকুক, ঘটবেই।"
+          },
+          {
+            "en": "A believer can let that certainty shape ordinary days. Debts can be settled before they are called in, apologies made in time, prayers kept on time rather than moved to later. It needs only the word the surah opens with, taken as seriously as a meeting fixed in the calendar. The next verse adds that no one will belie the Occurrence when it comes. Before it comes, the choice of how to meet it is still open, and that is the mercy hidden inside the warning.",
+            "bn": "সেই নিশ্চয়তা একজন মুমিন তার সাধারণ দিনগুলোতেও কাজে লাগাতে পারেন। ঋণ শোধ করা যায় চাওয়ার আগেই। মাফ চাওয়া যায় সময় থাকতেই। নামায পড়া যায় সময়মতো, পরে করব বলে ফেলে না রেখে। দরকার শুধু সূরার প্রথম শব্দটিকে ততটা গুরুত্ব দেওয়া, যতটা দিই ক্যালেন্ডারে লেখা কোনো সাক্ষাৎকে। পরের আয়াত বলে, সে ঘটনা যখন ঘটবে, তখন তাকে অস্বীকার করার কেউ থাকবে না। কিন্তু ঘটার আগে, কীভাবে তার মুখোমুখি হব, সে পথ এখনো খোলা। সতর্কবাণীর ভেতরে লুকানো রহমত এটাই।"
+          }
+        ]
+      }
+    ]
+  },
   "56:4": {
     "sections": [
       {
