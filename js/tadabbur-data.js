@@ -42343,6 +42343,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah wants to bring you back to Him, while those who live by their appetites want you to drift far; notice whose wish you are following, and turn back.",
     "lessonBn": "আল্লাহ চান আপনাকে তাঁর কাছে ফিরিয়ে নিতে, আর প্রবৃত্তির দাসেরা চায় আপনি অনেক দূরে সরে যান। খেয়াল করুন কার ইচ্ছা মানছেন, আর ফিরে আসুন।"
+  },
+  "4:32": {
+    "reflectionEn": "Some wishes look harmless: if only I had his income, her standing, their family, his strength. The verse does not ask me to pretend I see nothing. It asks me what I do with what I see. Wishing for the thing itself, the very gift in another person's hand, leaves me empty, and it is one step from wanting it taken from them. Instead the verse gives two doors. Each person, man or woman, has a share of what they earned, so my own effort is not lost. And Allah's bounty has not run out, so I can ask Him for the like, or for better. He knows what He gave each of us, and why. Am I looking at their hands, or lifting my own?",
+    "reflectionBn": "কিছু কামনা দেখতে নিরীহ: ইস, যদি তার মতো আয় থাকত, তার মতো সম্মান, ওদের মতো পরিবার, তার মতো শক্তি! আয়াতটি বলে না যে চোখের সামনে যা আছে তা না দেখার ভান করুন। প্রশ্নটা হলো, দেখার পর আমি কী করি। অন্যের হাতে থাকা ঠিক সেই নিয়ামতটাই চাইলে বুকে শূন্যতা ছাড়া কিছু জমে না। আর সেখান থেকে ওটা তার হাত থেকে চলে যাক, এই চাওয়া মাত্র এক কদম দূরে। আয়াত তার বদলে দুটো দরজা খুলে দেয়। পুরুষ হোক বা নারী, প্রত্যেকের জন্য আছে নিজের অর্জনের অংশ, তাই আমার চেষ্টা বৃথা যায় না। আর আল্লাহর অনুগ্রহ ফুরিয়ে যায়নি, তাই আমি তাঁর কাছে ওরকমটা, বা তার চেয়েও ভালো কিছু চাইতে পারি। কাকে কী দিয়েছেন আর কেন, তিনি জানেন। আমি কি অন্যের হাতের দিকে তাকিয়ে আছি, নাকি নিজের হাত তাঁর দিকে তুলছি?",
+    "pointsEn": [
+      "Whose life did I last catch myself wishing were mine, and what exactly did I want from it?",
+      "Is there a gift in someone else's hand that I would quietly be glad to see taken away?",
+      "What share of good is within my own effort this week, and have I started earning it?",
+      "When did I last ask Allah for something specific from His bounty, instead of only envying it in others?",
+      "Which of my differences from others can I hand back to His knowledge, and be at peace with?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কারও জীবনটা নিজের হলে ভালো হতো বলে মনে হয়েছিল? তার কাছ থেকে ঠিক কী চেয়েছিলাম?",
+      "অন্যের হাতে এমন কোনো নিয়ামত কি আছে, যা চলে গেলে মনে মনে আমি একটু খুশিই হতাম?",
+      "এ সপ্তাহে আমার নিজের চেষ্টার নাগালে কোন কল্যাণটুকু আছে? সেটা অর্জনের কাজ কি শুরু করেছি?",
+      "অন্যের ভাগ দেখে শুধু জ্বলার বদলে, শেষ কবে আল্লাহর অনুগ্রহ থেকে নির্দিষ্ট কিছু তাঁর কাছে চেয়েছি?",
+      "অন্যদের সঙ্গে আমার কোন পার্থক্যগুলো তাঁর জ্ঞানের হাতে ছেড়ে দিয়ে আমি শান্ত থাকতে পারি?"
+    ],
+    "lessonEn": "Do not crave the very gift Allah placed in another's hand; work for the share your effort earns, and ask Him of His bounty, for He knows what He gave each.",
+    "lessonBn": "আল্লাহ অন্যের হাতে যে নিয়ামত রেখেছেন, ঠিক সেটার লোভ করবেন না। নিজের চেষ্টায় যে অংশ মেলে, তার জন্য খাটুন, আর তাঁর অনুগ্রহ তাঁর কাছেই চান। কাকে কী দিয়েছেন, তিনিই জানেন।"
   }
 };
 

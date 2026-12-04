@@ -1935,6 +1935,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Wish Between Two Laws",
+          "bn": "দুই বিধানের মাঝে এক কামনা"
+        },
+        "p": [
+          {
+            "en": "Wa-la tatamannaw: and do not wish for that by which Allah has favoured some of you over others. The verse follows the ban in 4:29 and 4:30 on consuming each other's wealth unjustly and on killing, and the promise in 4:31 that avoiding the major sins brings forgiveness of the rest. Behind it stand the shares of 4:11, where a son receives the like of two daughters' portion. After it, 4:33 names heirs again, and 4:34 opens a passage on marriage that is left to its own place.",
+            "bn": "ওয়া লা তাতামান্নাও: আল্লাহ যা দিয়ে তোমাদের কাউকে কারও উপর মর্যাদা দিয়েছেন, তা কামনা করো না। আয়াতটি আসে ৪:২৯ ও ৪:৩০-এর নিষেধের পরে: অন্যায়ভাবে পরস্পরের সম্পদ খাওয়া যাবে না, হত্যা করা যাবে না। তারপর ৪:৩১-এর প্রতিশ্রুতি: বড় গুনাহগুলো এড়িয়ে চললে বাকিগুলো মাফ। পেছনে আছে ৪:১১-এর মীরাসের ভাগ, যেখানে ছেলে পায় দুই মেয়ের সমান অংশ। পরে ৪:৩৩ আবার উত্তরাধিকারীদের কথা তোলে। আর ৪:৩৪ দাম্পত্য নিয়ে যে আলোচনা শুরু করে, তা তার নিজের জায়গায় আসবে।"
+          },
+          {
+            "en": "At-Tabari glosses the verb simply: do not crave. Al-Qurtubi defines tamanni as a kind of willing that reaches toward the future, as regret is a kind that reaches toward the past. Allah forbade it to the believers, he says, because it ties the heart to the thing and makes a person forget his appointed end. The Muyassar names what the favour covers: gifts, provision and the like. So the verse is not about a passing thought. It is about where a person lets his wanting settle.",
+            "bn": "তাবারী ক্রিয়াটির সহজ অর্থ করেন: লালায়িত হয়ো না। কুরতুবীর সংজ্ঞায় তামান্নী হলো ইচ্ছার এমন এক রূপ, যা ভবিষ্যতের দিকে হাত বাড়ায়, যেমন আফসোস ইচ্ছার সেই রূপ যা পেছনের দিকে তাকায়। তিনি বলেন, আল্লাহ মুমিনদের এ থেকে নিষেধ করেছেন, কারণ এতে মন জিনিসটার সঙ্গে আটকে যায় আর মানুষ নিজের নির্ধারিত সময়ের কথা ভুলে যায়। মুয়াসসার জানায়, এ মর্যাদার মধ্যে পড়ে প্রতিভা, রিজিক ও এমন আরও কিছু। তাই আয়াতটি ক্ষণিকের ভাবনা নিয়ে নয়। কথা হলো, মানুষ তার চাওয়াকে কোথায় গিয়ে থিতু হতে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questions Put to the Prophet",
+          "bn": "নবী ﷺ-এর কাছে আসা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The reports on the occasion are several, and the commentators set them side by side without choosing one. At-Tirmidhi records through Mujahid from Umm Salama (RA): the men go on campaign and the women do not, and we only have half the inheritance; so Allah revealed this verse. Mujahid adds that 33:35, on the Muslim men and Muslim women, was revealed about her too. At-Tirmidhi himself calls the report mursal, and notes that some transmit it as Mujahid saying that Umm Salama said it.",
+            "bn": "আয়াত নাজিলের প্রেক্ষাপট নিয়ে বর্ণনা কয়েকটি, আর তাফসীরকারেরা কোনো একটি বেছে না নিয়ে সবগুলো পাশাপাশি রাখেন। তিরমিযী মুজাহিদের সূত্রে উম্মে সালামা (রাঃ) থেকে বর্ণনা করেন: পুরুষেরা যুদ্ধে যায়, নারীরা যায় না, আর আমাদের জন্য মীরাসের মাত্র অর্ধেক। তখন আল্লাহ এ আয়াত নাজিল করেন। মুজাহিদ যোগ করেন, মুসলিম পুরুষ ও মুসলিম নারীদের নিয়ে ৩৩:৩৫ আয়াতও তাঁর ব্যাপারেই নাজিল হয়। তিরমিযী নিজে বর্ণনাটিকে মুরসাল বলেছেন। তিনি এও জানান, কেউ কেউ এটি বর্ণনা করেন এভাবে: মুজাহিদ বলেছেন যে উম্মে সালামা এ কথা বলেছিলেন।"
+          },
+          {
+            "en": "At-Tabari gives another wording through Mujahid: we are not given the inheritance, and we do not go out in Allah's way and get killed. In a version Ibn Kathir cites, 3:195 came down after it: I will not let the deed of any doer among you be lost, male or female. At-Tabari also has Mujahid and a man of Makkah describing women who said: if only we were men, so that we could go out and fight as the men do.",
+            "bn": "তাবারী মুজাহিদের সূত্রে আরেকটি ভাষ্য আনেন: আমাদের মীরাস দেওয়া হয় না, আর আমরা আল্লাহর পথে যুদ্ধে গিয়ে নিহতও হই না। ইবন কাসীরের উদ্ধৃত এক বর্ণনায় আছে, এরপর নাজিল হয় ৩:১৯৫, যেখানে আল্লাহ বলেন, পুরুষ হোক বা নারী, তোমাদের কোনো আমলকারীর আমল আমি নষ্ট করব না। তাবারীতে মুজাহিদ ও মক্কার এক প্রবীণ ব্যক্তির বর্ণনাও আছে: নারীরা বলত, ইস, আমরা যদি পুরুষ হতাম, তাহলে পুরুষদের মতো জিহাদে যেতাম!"
+          },
+          {
+            "en": "Other reports turn on reward. As-Suddi, in at-Tabari and Ibn Kathir, says the men wanted double the women's reward, as they had two portions in inheritance, while the women wanted the reward of male martyrs, since they could not fight. Qatada, in at-Tabari, says the women wished their shares equalled the men's, and the men hoped to be favoured by their good deeds in the Hereafter. Al-Baghawi adds, under it was said, that women called themselves weaker and more in need.",
+            "bn": "অন্য কিছু বর্ণনার কেন্দ্রে সওয়াব। তাবারী ও ইবন কাসীরে সুদ্দী বলেন, পুরুষেরা চেয়েছিল নারীদের চেয়ে দ্বিগুণ সওয়াব, কারণ মীরাসে তাদের দুই ভাগ। আর নারীরা চেয়েছিল শহীদ পুরুষদের সমান সওয়াব, কারণ তারা যুদ্ধ করতে পারে না। তাবারীতে কাতাদা বলেন, নারীরা চেয়েছিল তাদের ভাগ পুরুষদের ভাগের সমান হোক, আর পুরুষেরা আশা করেছিল আখিরাতে নেকির দিক থেকেও তারা নারীদের চেয়ে এগিয়ে থাকবে। বাগাভী 'বলা হয়' বলে যোগ করেন: নারীরা বলেছিল, আমরা দুর্বল, আমাদের প্রয়োজনই বেশি।"
+          },
+          {
+            "en": "A further report, through Ibn Abi Hatim from Ibn 'Abbas, of a woman asking about the double share and testimony, is ungraded in what Ibn Kathir gives, so it is only mentioned. Then the widest reading. Ibn 'Abbas, through 'Ali ibn Abi Talha, says a man should not say: if only I had so-and-so's wealth and family. Ibn Sirin, al-Hasan, ad-Dahhak and 'Ata' say the like, and Ibn Kathir calls this the apparent sense of the verse.",
+            "bn": "ইবন আবী হাতিমের সূত্রে ইবন আব্বাস (রাঃ) থেকে আরেকটি বর্ণনা আছে, এক নারী দ্বিগুণ ভাগ আর সাক্ষ্য নিয়ে প্রশ্ন করেছিলেন। ইবন কাসীর যেভাবে এনেছেন, তাতে এর কোনো মান নির্ণয় নেই, তাই শুধু উল্লেখ করা হলো। এরপর সবচেয়ে প্রশস্ত ব্যাখ্যা। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, কেউ যেন না বলে: ইস, অমুকের সম্পদ আর পরিবার যদি আমার হতো! ইবন সীরীন, হাসান, দাহহাক ও আতা একই কথা বলেন। ইবন কাসীর একে আয়াতের বাহ্যিক অর্থ বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Its Like, or the Thing Itself",
+          "bn": "তার মতো, নাকি ঠিক সেটাই"
+        },
+        "p": [
+          {
+            "en": "Which wishing is forbidden? Al-Baghawi draws the line in two sentences: envy is wishing the blessing gone from its owner and wishing it for oneself, and it is forbidden; ghibta is wishing for oneself the like of what the other has, and it is permitted. As-Sa'di says that to wish another's blessing were yours and taken from him is envy itself, and adds a second fault: it breeds displeasure with Allah's decree and a leaning toward idleness and empty hopes that no work or earning accompanies.",
+            "bn": "কোন কামনা নিষিদ্ধ? বাগাভী দুই বাক্যে সীমা টানেন। হাসাদ হলো নিয়ামতটা তার মালিকের কাছ থেকে চলে যাক আর নিজের হোক, এই চাওয়া। এটা হারাম। গিবতা হলো অন্যের যা আছে, নিজের জন্যও তেমনটা চাওয়া। এটা জায়েজ। সা'দী বলেন, অন্যের নিয়ামত নিজের হোক আর তার কাছ থেকে কেড়ে নেওয়া হোক, এই কামনাই হুবহু হাসাদ। তিনি আরেকটা দোষও ধরিয়ে দেন: এতে আল্লাহর তাকদীরের প্রতি অসন্তোষ জন্মায়, আর মানুষ ঝুঁকে পড়ে অলসতা আর এমন ফাঁকা আশার দিকে, যার সঙ্গে কোনো আমল বা উপার্জন থাকে না।"
+          },
+          {
+            "en": "Al-Qurtubi records that scholars differed over whether ghibta falls under the ban. The majority, Malik among them, allow it; some scholars disliked it and counted it as included; he calls permission the sound view. What the verse forbids, he says, is wishing for another's state in religion or the world on condition that it leave him, whether or not you also want it for yourself. That is envy itself, which Allah condemns in 4:54: or do they envy people for what Allah has given them of His bounty?",
+            "bn": "কুরতুবী জানান, গিবতা এ নিষেধের মধ্যে পড়ে কি না, তা নিয়ে আলেমদের মতভেদ আছে। মালিকসহ অধিকাংশ আলেম একে জায়েজ বলেন। কিছু আলেম একে অপছন্দ করেছেন এবং নিষেধের অন্তর্ভুক্ত ধরেছেন। কুরতুবী জায়েজ হওয়াকেই সঠিক মত বলেন। তাঁর মতে আয়াত যা নিষেধ করে তা হলো, দ্বীন বা দুনিয়ার কোনো অবস্থা অন্যের কাছ থেকে চলে যাক, এই শর্তে সেটা চাওয়া, তা নিজের কাছে আসুক বা না আসুক। এটাই হুবহু হাসাদ, যার নিন্দা আল্লাহ করেছেন ৪:৫৪ আয়াতে: নাকি তারা মানুষকে হিংসা করে আল্লাহ নিজ অনুগ্রহে তাদের যা দিয়েছেন তার জন্য?"
+          },
+          {
+            "en": "Ibn Kathir puts the difference in a pair of words: the hadith urges wishing for the like of another's blessing, while the verse forbids wishing for that very blessing. Al-Kalbi, in al-Qurtubi and al-Baghawi, says a man should not wish for his brother's wealth, wife or servant, but should say: O Allah, provide me with its like; and so it is in the Tawrat, he adds. Ad-Dahhak, in al-Qurtubi, points to those in 28:79 who wished for the like of Qarun's wealth, and what they said in 28:82.",
+            "bn": "ইবন কাসীর পার্থক্যটা এক জোড়া শব্দে বলেন: হাদীস উৎসাহ দেয় অন্যের নিয়ামতের মতো নিয়ামত চাইতে, আর আয়াত নিষেধ করে ঠিক সেই নিয়ামতটাই চাইতে। কুরতুবী ও বাগাভী কালবীর কথা আনেন: কেউ যেন ভাইয়ের সম্পদ, স্ত্রী বা খাদেম কামনা না করে, বরং বলে, হে আল্লাহ, আমাকেও এমনটা দান করুন। কালবী আরও বলেন, তাওরাতেও এমনই আছে। কুরতুবীতে দাহহাক মনে করিয়ে দেন ২৮:৭৯ আয়াতের সেই লোকদের, যারা কারূনের মতো সম্পদ চেয়েছিল, আর ২৮:৮২ আয়াতে তারা পরে কী বলেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If I Had What He Has",
+          "bn": "যদি আমারও তার মতো থাকত"
+        },
+        "p": [
+          {
+            "en": "Beyond the occasion report, which its own collector calls mursal, no tafsir here attaches a sound hadith to the verse itself. Two hadiths the commentators cite are general, about wishing, not about this verse. Al-Bukhari records from 'Abdullah ibn Mas'ud (RA) that the Prophet ﷺ said: there is no envy except in two: a man whom Allah gave wealth and who was set to spending it in the right, and a man whom Allah gave wisdom, who judges by it and teaches it.",
+            "bn": "প্রেক্ষাপটের যে বর্ণনা, তার সংকলক নিজেই তাকে মুরসাল বলেছেন। এর বাইরে এখানকার কোনো তাফসীর এ আয়াতের সঙ্গে সরাসরি কোনো সহীহ হাদীস যুক্ত করেনি। তাফসীরকারেরা যে দুটি হাদীস আনেন, সেগুলো কামনা নিয়ে সাধারণ কথা, এ আয়াত নিয়ে নয়। বুখারী আবদুল্লাহ ইবন মাসঊদ (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: দুজন ছাড়া কারও প্রতি ঈর্ষা নেই। এক, যাকে আল্লাহ সম্পদ দিয়েছেন আর তা সত্যের পথে খরচ করতে নিয়োজিত করেছেন। দুই, যাকে আল্লাহ হিকমত দিয়েছেন, সে তা দিয়ে ফয়সালা করে এবং অন্যকে শেখায়।"
+          },
+          {
+            "en": "Al-Qurtubi reads the envy in this hadith as ghibta, and notes that al-Bukhari placed it under a chapter on ghibta in knowledge and wisdom. For the majority he also cites a hadith at-Tirmidhi grades hasan sahih, through Abu Kabsha al-Anmari: the world is for four people. One has wealth and knowledge and fears his Lord in it. Another has knowledge without wealth and says with a true intention: if I had wealth, I would do as so-and-so does. Of him the hadith says that he is rewarded by his intention, and the two have equal reward.",
+            "bn": "কুরতুবী এ হাদীসের ঈর্ষাকে গিবতা অর্থে পড়েন, আর জানান যে বুখারী একে রেখেছেন জ্ঞান ও হিকমতে গিবতা বিষয়ক অধ্যায়ে। অধিকাংশ আলেমের পক্ষে তিনি আরেকটি হাদীসও আনেন, যাকে তিরমিযী হাসান সহীহ বলেছেন। আবু কাবশা আনমারী (রাঃ)-এর সূত্রে: দুনিয়া চারজন মানুষের জন্য। একজনের আছে সম্পদ ও জ্ঞান, আর তাতে সে রবকে ভয় করে চলে। আরেকজনের আছে জ্ঞান, সম্পদ নেই। সে খাঁটি নিয়তে বলে, আমার সম্পদ থাকলে অমুকের মতো কাজ করতাম। হাদীস তার সম্পর্কে জানায়, সে নিয়ত অনুযায়ী প্রতিদান পাবে, আর দুজনের সওয়াব সমান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Earned by Each, Kept for Each",
+          "bn": "যার যার অর্জন, যার যার ভাগ"
+        },
+        "p": [
+          {
+            "en": "Li-r-rijali nasibun mimma iktasabu: for men a share of what they earned, and for women a share of what they earned. Here at-Tabari sets out two readings. Qatada says it is reward and punishment: a woman is repaid for her good deed tenfold, as a man is. Ibn 'Abbas, through 'Ali ibn Abi Talha, says it is the inheritance, what parents and kin leave, with the son taking the like of two daughters' portion. Al-Qurtubi gives both, and says that on the second reading iktisab means receiving.",
+            "bn": "লির-রিজালি নাসীবুম মিম্মাকতাসাবূ: পুরুষদের জন্য তাদের অর্জনের অংশ, আর নারীদের জন্য তাদের অর্জনের অংশ। তাবারী এখানে দুটি ব্যাখ্যা দেন। কাতাদা বলেন, এ হলো সওয়াব ও শাস্তি: নারী তার নেকির প্রতিদান পায় দশ গুণ, যেমন পায় পুরুষ। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, এ হলো মীরাস, মা-বাবা ও আত্মীয়রা যা রেখে যায়, যেখানে ছেলে পায় দুই মেয়ের সমান ভাগ। কুরতুবী দুটো মতই আনেন, আর বলেন, দ্বিতীয় মত অনুযায়ী ইকতিসাব মানে পাওয়া।"
+          },
+          {
+            "en": "At-Tabari prefers the first and gives his reason from the word itself. Inheritance is not something the heir earned; it is wealth Allah passes to him from the dead without any earning, while kasb is work. Had inheritance been meant, he says, it would have read: a share of what they did not earn. Al-Baghawi records a third view under it was said: men have a share of the merit of jihad, and women a share of the merit of obeying their husbands and guarding their chastity.",
+            "bn": "তাবারী প্রথম মতটিকে অগ্রাধিকার দেন, আর কারণ দেন শব্দটি থেকেই। মীরাস ওয়ারিসের উপার্জন নয়। এটা এমন সম্পদ, যা আল্লাহ মৃতের কাছ থেকে তার হাতে তুলে দেন, কোনো উপার্জন ছাড়াই। অথচ কাসব মানে কাজ। তাঁর যুক্তি, মীরাস বোঝানো হলে বলা হতো: যা তারা উপার্জন করেনি, তার অংশ। বাগাভী 'বলা হয়' বলে তৃতীয় একটি মত আনেন: পুরুষদের ভাগে জিহাদের ফজিলত, আর নারীদের ভাগে স্বামীর আনুগত্য ও সতীত্ব রক্ষার ফজিলত।"
+          },
+          {
+            "en": "On Qatada's reading al-Baghawi spells out the meaning: men and women are equal in reward in the Hereafter, since a good deed counts tenfold for both, even if men were favoured over women in this world. As-Sa'di reads the phrase as a rule of effort: none of them attains anything but what he earned and toiled for. Ma'arif al-Qur'an draws the line between merits no effort can reach, such as being born a man or into a given family, and merits that learning and work can acquire, which it calls praiseworthy to strive for.",
+            "bn": "কাতাদার ব্যাখ্যার অর্থ বাগাভী খুলে বলেন: আখিরাতের সওয়াবে নারী-পুরুষ সমান, কারণ একটি নেকি দুজনের জন্যই দশ গুণ, যদিও দুনিয়াতে পুরুষদের নারীদের চেয়ে বেশি দেওয়া হয়েছে। সা'দী বাক্যটিকে পড়েন চেষ্টার এক নিয়ম হিসেবে: প্রত্যেকে কেবল তা-ই পায়, যা সে উপার্জন করেছে আর যার জন্য খেটেছে। মাআরিফুল কুরআন দুই ধরনের গুণের মধ্যে সীমা টানে। কিছু গুণ কোনো চেষ্টাতেই মেলে না, যেমন পুরুষ হয়ে জন্মানো বা নির্দিষ্ট কোনো বংশে জন্মানো। আর কিছু গুণ শেখা ও খাটুনিতে অর্জন করা যায়, যার জন্য চেষ্টা করাকে সে প্রশংসনীয় বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ask, Since He Loves to Give",
+          "bn": "চান, তিনি দিতে ভালোবাসেন"
+        },
+        "p": [
+          {
+            "en": "Then the turn: wa-s'alu Allaha min fadlihi, and ask Allah of His bounty. Al-Baghawi and al-Qurtubi note that the readers Ibn Kathir and al-Kisa'i read wa-salu, without the hamza, and the rest wa-s'alu; the meaning is the same. Ibn Sirin, in at-Tabari, would tell a man wishing for worldly things that Allah had forbidden this and pointed to something better. Ibn Kathir paraphrases the turn: wishing changes nothing that is decreed, but ask Me and I will give.",
+            "bn": "এরপর মোড় ঘোরে: ওয়াসআলুল্লাহা মিন ফাদলিহ, আর আল্লাহর কাছে তাঁর অনুগ্রহ চাও। বাগাভী ও কুরতুবী জানান, কারী ইবন কাসীর ও কিসাঈ হামযা ছাড়া পড়েছেন ওয়াসালূ, আর বাকিরা ওয়াসআলূ। অর্থ একই। তাবারীতে আছে, ইবন সীরীন কাউকে দুনিয়ার কিছু কামনা করতে শুনলে বলতেন, আল্লাহ এ থেকে নিষেধ করেছেন আর এর চেয়ে ভালো কিছুর পথ দেখিয়েছেন। ইবন কাসীর মোড়টাকে এভাবে বুঝিয়ে বলেন: যা নির্ধারিত, কামনায় তার কিছুই বদলায় না, বরং আমার কাছে চাও, আমি দেব।"
+          },
+          {
+            "en": "What is the bounty? Ibn 'Abbas, in al-Baghawi, says provision. Sa'id ibn Jubayr, in at-Tabari and al-Qurtubi, says worship, not the affairs of this world. As-Suddi says He will provide you deeds, and that is better for you. At-Tabari's own reading is His help and His enabling you to do what pleases Him. As-Sa'di keeps the widest scope: all your interests in religion and in this world. A narration in at-Tirmidhi on asking of His bounty is only mentioned: at-Tirmidhi says its narrator is not a hafiz and prefers a mursal route.",
+            "bn": "অনুগ্রহ বলতে কী? বাগাভীতে ইবন আব্বাস (রাঃ) বলেন, রিজিক। তাবারী ও কুরতুবীতে সাঈদ ইবন জুবাইর বলেন, ইবাদত, দুনিয়ার বিষয় নয়। সুদ্দী বলেন, তিনি তোমাদের আমলের রিজিক দেবেন, আর সেটাই তোমাদের জন্য উত্তম। তাবারীর নিজের ব্যাখ্যা: তাঁর সাহায্য আর তাঁকে সন্তুষ্ট করে এমন কাজের তাওফীক। সা'দী সবচেয়ে প্রশস্ত অর্থ ধরে রাখেন: দ্বীন ও দুনিয়ার সব কল্যাণ। অনুগ্রহ চাওয়া নিয়ে তিরমিযীর একটি বর্ণনা এখানে শুধু উল্লেখ করা হলো: তিরমিযী নিজেই বলেন, এর বর্ণনাকারী হাফিজ নন, আর তিনি একটি মুরসাল সূত্রকে বেশি সঠিক মনে করেন।"
+          },
+          {
+            "en": "Sufyan ibn 'Uyayna, in al-Baghawi and al-Qurtubi, says: He only commanded asking in order to give. Al-Qurtubi relays from 'A'isha (RA): ask your Lord even for your fill, for if Allah does not make it easy, it will not be easy. He cites Ibn Majah from Abu Hurayra (RA) that the Messenger of Allah ﷺ said: whoever does not call upon Allah, He is angry with him. Ibn Majah gives no grading; al-Qurtubi draws from it that asking Allah is obligatory.",
+            "bn": "বাগাভী ও কুরতুবী দুজনেই সুফিয়ান ইবন উয়াইনার কথা আনেন: তিনি চাইতে আদেশ করেছেন কেবল দেওয়ার জন্যই। কুরতুবী আয়েশা (রাঃ) থেকে আনেন: পেট ভরার মতো খাবারও তোমাদের রবের কাছে চাও, কারণ আল্লাহ সহজ না করলে কিছুই সহজ হয় না। তিনি ইবন মাজাহ থেকে আবু হুরায়রা (রাঃ)-এর বর্ণনাও আনেন, আল্লাহর রাসূল ﷺ বলেছেন: যে আল্লাহকে ডাকে না, তিনি তার উপর রাগান্বিত হন। ইবন মাজাহ এর কোনো মান উল্লেখ করেননি। কুরতুবী এ থেকে সিদ্ধান্ত টানেন যে আল্লাহর কাছে চাওয়া ওয়াজিব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Knows Every Portion",
+          "bn": "প্রতিটি ভাগ তাঁর জানা"
+        },
+        "p": [
+          {
+            "en": "The verse closes: indeed Allah is ever, of all things, Knowing. Ibn Kathir reads it as knowledge of who is fit for this world, so He gives him of it, and who for poverty; who is fit for the Hereafter, so He sets him to its deeds. At-Tabari reads it as knowledge of what sets His servants right in what He apportioned, raising some above others in religion and the world. So, he concludes, do not wish for other than what He decreed for you.",
+            "bn": "আয়াতের শেষ: নিশ্চয় আল্লাহ সব বিষয়ে সর্বজ্ঞ। ইবন কাসীরের ব্যাখ্যায় এ সেই জ্ঞান, কে দুনিয়ার উপযুক্ত, তাকে তিনি তা থেকে দেন, আর কে দারিদ্র্যের উপযুক্ত। কে আখিরাতের উপযুক্ত, তাকে তিনি তার আমলে লাগিয়ে দেন। তাবারীর ব্যাখ্যায় এ হলো বান্দাদের জন্য কী কল্যাণকর, সে জ্ঞান: তিনি যা ভাগ করে দিয়েছেন, আর দ্বীন ও দুনিয়ায় কাউকে কারও উপরে তুলেছেন, তাতে। তাই তাঁর উপসংহার: তিনি তোমাদের জন্য যা ফয়সালা করেছেন, তা ছাড়া অন্য কিছু কামনা করো না।"
+          },
+          {
+            "en": "But at-Tabari does not stop at a prohibition. In its place he names four things: obey Him, submit to His command, be content with His decree, and ask Him of His bounty. Ma'arif al-Qur'an, citing al-Bahr al-Muhit, ties the verse back to 4:29: theft, robbery and killing often grow from a heart that cannot bear another being ahead, and the verse blocks them at that root.",
+            "bn": "তবে তাবারী শুধু নিষেধে থামেন না। তার জায়গায় তিনি চারটি কাজের কথা বলেন: তাঁর আনুগত্য করো, তাঁর আদেশের কাছে আত্মসমর্পণ করো, তাঁর ফয়সালায় সন্তুষ্ট থাকো, আর তাঁর অনুগ্রহ তাঁর কাছেই চাও। মাআরিফুল কুরআন আল-বাহরুল মুহীতের বরাতে আয়াতটিকে আবার ৪:২৯-এর সঙ্গে জোড়ে। চুরি, ডাকাতি আর হত্যা অনেক সময় জন্মায় এমন মন থেকে, যে অন্যকে এগিয়ে থাকতে দেখে সইতে পারে না। আয়াতটি সেগুলোকে সেই গোড়াতেই আটকে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning the Gaze Upward",
+          "bn": "দৃষ্টি ওপরের দিকে ফেরানো"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The reports record the questions and wishes of women and men, and the verse's answer. They give no one licence to mock a woman who asks about her share or her reward, to belittle women or men as a class, or to aim this verse at any living person. What the verse answers is the wish itself: to have what Allah placed in another's hand, or to see it taken. Its remedy is the same for both: a share for what each earns, and a door to ask.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। বর্ণনাগুলোতে আছে নারী ও পুরুষদের প্রশ্ন আর কামনার কথা, আর তার জবাবে আয়াতের কথা। নিজের ভাগ বা সওয়াব নিয়ে প্রশ্ন তোলা কোনো নারীকে বিদ্রূপ করার অনুমতি এতে নেই। নারী বা পুরুষকে গোটা জাত হিসেবে ছোট করার অনুমতিও নেই, কোনো জীবিত মানুষের দিকে এ আয়াত তাক করারও নয়। আয়াতের জবাব কামনাটার প্রতি: আল্লাহ অন্যের হাতে যা রেখেছেন তা নিজের করে নেওয়া, বা তা চলে যেতে দেখার ইচ্ছা। প্রতিকারও দুজনের জন্য এক: প্রত্যেকের নিজের অর্জনের ভাগ, আর চাওয়ার এক খোলা দরজা।"
+          },
+          {
+            "en": "In daily life the wish rarely announces itself. It comes as a scroll through someone else's home, a colleague's promotion, a family that seems whole. The verse does not forbid noticing. It asks what happens next. If the next thought is that it should have been mine, or that they do not deserve it, that is the wish the commentators warn against. If the next thought is: O Allah, give me the like, or give me better, and help me work for it, then the same moment has become a du'a.",
+            "bn": "রোজকার জীবনে এ কামনা নিজের পরিচয় দিয়ে আসে না। আসে অন্যের ঘরের ছবি দেখতে দেখতে, সহকর্মীর পদোন্নতির খবরে, কোনো পরিবারকে পরিপূর্ণ মনে হলে। আয়াত চোখে পড়াকে নিষেধ করে না। প্রশ্ন হলো, তারপর কী। পরের ভাবনা যদি হয়, এটা তো আমারই হওয়ার কথা ছিল, কিংবা ওরা এর যোগ্য নয়, তাহলে এটাই সেই কামনা, যা নিয়ে তাফসীরকারেরা সতর্ক করেন। আর পরের ভাবনা যদি হয়, হে আল্লাহ, আমাকেও এমনটা দিন, বা এর চেয়ে ভালো দিন, আর এর জন্য খাটার তাওফীক দিন, তাহলে সেই একই মুহূর্ত দোয়া হয়ে যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "4:35": {
     "sections": [
       {
