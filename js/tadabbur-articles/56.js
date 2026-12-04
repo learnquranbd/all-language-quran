@@ -2367,6 +2367,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Voice Turns to You",
+          "bn": "এবার কথা সরাসরি তাদের দিকে"
+        },
+        "p": [
+          {
+            "en": "Thumma innakum ayyuha d-dallun al-mukadhdhibun: then indeed you, O you who are astray, who deny. The verse has five Arabic words: a connective, inna with the pronoun you attached, the calling particle ayyuha, and two titles. It has no predicate of its own. What is said about those addressed arrives in 56:52, and the sentence runs on through the verses after it. Those verses have their own studies on this site. This article stays with the five words and with the turn they make in the surah's voice.",
+            "bn": "ছুম্মা ইন্নাকুম আইয়ুহাদ দাল্লূনাল মুকাযযিবূন: তারপর তোমরা, হে পথভ্রষ্ট অস্বীকারকারীরা! আয়াতে আরবি শব্দ মোট পাঁচটি। একটি সংযোজক অব্যয়, 'তোমরা' সর্বনাম জোড়া লাগানো ইন্না, ডাকার অব্যয় আইয়ুহা, আর দুটি উপাধি। আয়াতের নিজের কোনো বিধেয় নেই। যাদের ডাকা হলো, তাদের সম্পর্কে আসল খবরটা আসে ৫৬:৫২ আয়াতে, আর বাক্যটা গড়িয়ে চলে পরের আয়াতগুলো পর্যন্ত। সেসব আয়াত নিয়ে এ সাইটে আলাদা আলোচনা আছে। এ লেখা থাকবে এই পাঁচটি শব্দের সঙ্গে, আর সূরার কণ্ঠে এরা যে মোড় আনে তার সঙ্গে।"
+          },
+          {
+            "en": "The turn is easy to see once the neighbouring verses are set side by side. From 56:41 the surah describes the companions of the left in the third person. Innahum kanu, indeed they were, opens 56:45. Wa-kanu yaqulun, and they used to say, opens 56:47 and brings in their question about being raised from dust and bones. Then 56:49 begins with qul, say. In 56:51 the pronoun is no longer they but you, the kum attached to inna. The people spoken about since 56:41 are now spoken to.",
+            "bn": "পাশের আয়াতগুলো পাশাপাশি রাখলেই মোড়টা চোখে পড়ে। ৫৬:৪১ থেকে সূরা বাম দিকের দলের বর্ণনা দিচ্ছিল দূর থেকে, 'তারা' বলে। ৫৬:৪৫ শুরু হয় ইন্নাহুম কানূ দিয়ে, নিশ্চয় তারা ছিল। ৫৬:৪৭ শুরু হয় ওয়া কানূ ইয়াকূলূন দিয়ে, আর তারা বলত। এখানেই আসে মাটি আর হাড় হয়ে যাওয়ার পর আবার ওঠা নিয়ে তাদের প্রশ্ন। তারপর ৫৬:৪৯ শুরু হয় কুল, বলো দিয়ে। আর ৫৬:৫১-এ এসে সর্বনাম আর 'তারা' থাকে না, হয়ে যায় 'তোমরা', ইন্নার সঙ্গে জোড়া কুম। ৫৬:৪১ থেকে যাদের কথা বলা হচ্ছিল, এবার কথা বলা হচ্ছে তাদের সঙ্গেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reply in Two Steps",
+          "bn": "দুই ধাপের জবাব"
+        },
+        "p": [
+          {
+            "en": "The verse belongs to an answer. In 56:47 and 56:48 the deniers are quoted asking: when we have died and become dust and bones, are we indeed to be raised, and our forefathers of old as well? The reply opens in 56:49 with qul, say, which the English translation on this site glosses as addressed to Muhammad ﷺ: the former and the later peoples are to be gathered for the appointment of a known Day. Their question named two groups, themselves and their fathers. The reply takes in the former and the later together.",
+            "bn": "আয়াতটি একটি জবাবের অংশ। ৫৬:৪৭ ও ৫৬:৪৮ আয়াতে অস্বীকারকারীদের প্রশ্ন উদ্ধৃত হয়েছে: আমরা মরে গিয়ে মাটি আর হাড় হয়ে গেলে সত্যিই কি আবার উঠব? আমাদের আগের বাপদাদারাও? জবাব শুরু হয় ৫৬:৪৯-এ, কুল দিয়ে। এ সাইটের ইংরেজি অনুবাদ বন্ধনীতে জানিয়ে দেয়, আদেশটি মুহাম্মাদ ﷺ-এর প্রতি। জবাব হলো: পূর্ববর্তী আর পরবর্তী সবাইকে এক নির্ধারিত দিনের নির্দিষ্ট সময়ে একত্র করা হবে। তাদের প্রশ্নে দুটি দল ছিল, তারা নিজেরা আর তাদের বাপদাদা। জবাব আগের আর পরের সবাইকে একসঙ্গে ধরে নেয়।"
+          },
+          {
+            "en": "Thumma, then, ties 56:51 onto that reply. The first step answers the question as it was asked, and for everyone: all are gathered. The second step turns to the people who asked and addresses them by name, as the ones astray and denying. None of the commentaries fetched for this verse remarks on thumma or on this two-step shape. It is offered here as a reading of the passage's order, which anyone can check against the verses themselves, and not as the view of any mufassir.",
+            "bn": "ছুম্মা, অর্থাৎ তারপর, শব্দটি ৫৬:৫১-কে সেই জবাবের সঙ্গে গেঁথে দেয়। প্রথম ধাপে প্রশ্নের উত্তর আসে ঠিক যেভাবে প্রশ্ন করা হয়েছিল, আর তা সবার জন্য: সবাইকে একত্র করা হবে। দ্বিতীয় ধাপে কথা ঘুরে যায় প্রশ্নকারীদের দিকে, আর তাদের ডাকা হয় নাম ধরে: পথভ্রষ্ট, অস্বীকারকারী। এ আয়াতের জন্য যেসব তাফসীর সংগ্রহ করা হয়েছে, তার কোনোটিই ছুম্মা শব্দ বা এই দুই ধাপের গড়ন নিয়ে কিছু বলেনি। তাই এটি এখানে আয়াতগুলোর ক্রম থেকে করা একটি পাঠ, যা যে কেউ আয়াত মিলিয়ে যাচাই করতে পারেন। কোনো মুফাসসিরের মত হিসেবে এটি পেশ করা হচ্ছে না।"
+          },
+          {
+            "en": "At-Tabari names the addressees in his first line: yaqulu ta'ala dhikruhu li-ashab al-shimal, Allah, exalted be His mention, says to the companions of the left. So he reads the address as directed to the group the surah named in 56:41. Read in sequence, the verse also continues the words that follow qul, so it would have reached its first hearers on the Prophet's tongue ﷺ. No source consulted here sets these two frames against each other, and both arrive at the same listeners.",
+            "bn": "কাদের ডাকা হলো, তাবারী তা বলে দেন তাঁর প্রথম বাক্যেই: ইয়াকূলু তাআলা যিকরুহু লি আসহাবিশ শিমাল। অর্থাৎ আল্লাহ, যাঁর স্মরণ সুমহান, বাম দিকের দলকে বলছেন। তাঁর পাঠে সম্বোধনটা সেই দলের প্রতি, যাদের নাম সূরা নিয়েছে ৫৬:৪১ আয়াতে। আবার আয়াতগুলো পরপর পড়লে দেখা যায়, এটি কুল-এর পরের কথারই ধারাবাহিকতা। সে হিসেবে প্রথম শ্রোতাদের কাছে কথাটা পৌঁছানোর কথা নবী ﷺ-এর মুখ দিয়ে। এখানে ব্যবহৃত কোনো সূত্র এ দুই কাঠামোকে পরস্পরের বিপরীতে দাঁড় করায়নি। আর দুটিই শেষে পৌঁছায় একই শ্রোতাদের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called by What They Do",
+          "bn": "কাজের নামেই ডাক"
+        },
+        "p": [
+          {
+            "en": "Ayyuha is the particle of calling, and what follows it is the name by which those called are addressed. They are not called by a tribe, a town or a lineage. They are called by two descriptions, each carrying the definite article: al-dallun, the ones astray, and al-mukadhdhibun, the ones who deny. The corpus morphology used on this site tags both words as active participles in the masculine plural, the first from the root d-l-l in its simple form, the second from the root k-dh-b in its second, doubled form.",
+            "bn": "আইয়ুহা ডাকার অব্যয়। এর পরে যা আসে, সেটাই হলো যে নামে ডাকা হচ্ছে। এখানে কাউকে গোত্র, শহর বা বংশের নামে ডাকা হয়নি। ডাকা হয়েছে দুটি বিশেষণে, দুটোতেই নির্দিষ্টবাচক আল যুক্ত: আদ দাল্লূন, যারা পথ হারিয়েছে, আর আল মুকাযযিবূন, যারা অস্বীকার করে। এ সাইটে ব্যবহৃত কুরআনিক করপাসের শব্দ-বিশ্লেষণ দুটো শব্দকেই চিহ্নিত করে পুংলিঙ্গ বহুবচনের ইসমে ফায়েল হিসেবে, অর্থাৎ যে কাজটি করে তার নাম। প্রথমটির মূল দ-ল-ল, সাধারণ রূপে। দ্বিতীয়টির মূল ক-য-ব, দ্বিতীয় রূপে, যেখানে মাঝের অক্ষরে তাশদীদ পড়ে।"
+          },
+          {
+            "en": "A word of this kind names someone by what he does or the state he is in. So the titles describe a condition and a stance, not an origin. Nothing in the five words says how anyone came to be astray, or how long the denial lasted. The verses before them supply that. 56:45 says they were, before that, indulging in affluence; 56:46 that they persisted in the great violation; 56:47 that they used to say the raising could not happen. The two titles gather those verses into a name.",
+            "bn": "এ ধরনের শব্দ মানুষকে চেনায় তার কাজ বা অবস্থা দিয়ে। তাই উপাধি দুটো কারও উৎস বলে না, বলে তার অবস্থা আর অবস্থান। কেউ কীভাবে পথ হারাল, কত দিন অস্বীকারে টিকে থাকল, এ পাঁচ শব্দে তার কিছুই নেই। সে কথা আছে আগের আয়াতগুলোতে। ৫৬:৪৫ বলে, এর আগে তারা ভোগবিলাসে মত্ত ছিল। ৫৬:৪৬ বলে, তারা বড় গুনাহে অবিরাম লেগে থাকত। ৫৬:৪৭ বলে, তারা বলত আবার ওঠা অসম্ভব। দুটি উপাধি যেন এ আয়াতগুলোকে এক নামে বেঁধে দেয়।"
+          },
+          {
+            "en": "That is also why the address is narrow. It does not say O people, or O you of such a city. It reaches those it names, and it names them by what they were doing and by nothing else. Whoever stands outside the description stands outside the call. The verse does not tell its hearers who fits the description; it only says what the description is.",
+            "bn": "এ কারণেই সম্বোধনের পরিসর সংকীর্ণ। আয়াত বলে না, হে মানুষ, বা হে অমুক শহরের লোকেরা। যাদের নাম নেয়, শুধু তাদের কাছেই পৌঁছায়। আর নাম নেয় শুধু তাদের কাজ দিয়ে, অন্য কিছু দিয়ে নয়। যে এ বর্ণনার বাইরে, সে এ ডাকেরও বাইরে। কে এ বর্ণনায় পড়ে, আয়াত তা শ্রোতাকে জানায় না। জানায় শুধু বর্ণনাটা কী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Astray From Which Road",
+          "bn": "কোন পথ থেকে সরে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "The commentators gloss the first title with the picture of a road. At-Tabari writes al-dallun 'an tariq al-huda, those astray from the road of guidance, and the Muyassar uses the same words. Al-Qurtubi shortens it to al-dallun 'an al-huda, astray from guidance, without the word road. As-Sa'di keeps the road and adds a second one: 'an tariq al-huda, al-tabi'una li-tariq al-rada, astray from the road of guidance, following the road of ruin. In his gloss straying is not standing still. It is walking somewhere else.",
+            "bn": "প্রথম উপাধির ব্যাখ্যায় তাফসীরকারেরা পথের ছবি আঁকেন। তাবারী লেখেন আদ দাল্লূনা আন তারীকিল হুদা, হিদায়াতের পথ থেকে যারা সরে গেছে। মুয়াসসারেও হুবহু একই শব্দ। কুরতুবী সংক্ষেপে বলেন আদ দাল্লূনা আনিল হুদা, হিদায়াত থেকে সরে যাওয়া লোক। তাঁর কথায় 'পথ' শব্দটা নেই। সা'দী পথের ছবিটা রাখেন, সঙ্গে জুড়ে দেন আরেকটা পথ: আন তারীকিল হুদা, আত তাবিঊনা লি তারীকির রাদা। অর্থাৎ হিদায়াতের পথ থেকে সরে গেছে, আর চলছে ধ্বংসের পথ ধরে। তাঁর ব্যাখ্যায় পথ হারানো মানে থেমে থাকা নয়, অন্য কোথাও হাঁটতে থাকা।"
+          },
+          {
+            "en": "The difference is small but worth keeping apart. At-Tabari, the Muyassar and al-Qurtubi describe the title by what was lost, guidance. As-Sa'di describes it by what was lost and by what was taken up in its place. None of them says another is wrong, and nothing in the fetched text sets the glosses against each other. Read together, they show the title from two sides: a road left, and, in as-Sa'di's words, a road followed.",
+            "bn": "পার্থক্যটা ছোট, তবু আলাদা করে রাখা দরকার। তাবারী, মুয়াসসার আর কুরতুবী উপাধিটা বোঝান যা হারানো গেছে তা দিয়ে, অর্থাৎ হিদায়াত। সা'দী বোঝান দুটো দিয়ে: কী হারানো গেল, আর তার জায়গায় কী ধরা হলো। তাঁদের কেউ অন্যজনকে ভুল বলেননি। সংগ্রহ করা লেখায় এমন কিছুও নেই যা এক ব্যাখ্যাকে আরেকটার বিপরীতে দাঁড় করায়। একসঙ্গে পড়লে উপাধিটা দুই দিক থেকে দেখা যায়: একটা পথ ছেড়ে আসা, আর সা'দীর ভাষায়, আরেকটা পথ ধরা।"
+          },
+          {
+            "en": "The word has a close neighbour every reader of the Qur'an knows. Al-Fatiha ends in 1:7 with wa-la d-dallin, nor of those who are astray: the same root and the same plural, in another grammatical case. That verse asks to be kept from the condition; this one addresses people in it. The link is drawn here from the wording alone. None of the commentaries fetched for 56:51 makes it.",
+            "bn": "কুরআনের প্রত্যেক পাঠকের চেনা এক আয়াতে এ শব্দের এক নিকট আত্মীয় আছে। সূরা ফাতিহা শেষ হয় ১:৭ আয়াতে ওয়ালাদ দাল্লীন দিয়ে, আর পথভ্রষ্টদের পথও নয়। একই মূল, একই বহুবচন, শুধু বাক্যে অবস্থান ভিন্ন। সেখানে বান্দা দোয়া করে যেন এ অবস্থা থেকে তাকে বাঁচানো হয়। আর এখানে সম্বোধন সেই অবস্থায় পড়ে যাওয়া লোকদের প্রতি। এ যোগসূত্র টানা হলো শুধু শব্দ দেখে। ৫৬:৫১-এর জন্য সংগ্রহ করা কোনো তাফসীর তা বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Objects of Denial",
+          "bn": "অস্বীকার, কিন্তু কীসের"
+        },
+        "p": [
+          {
+            "en": "On the second title the commentators agree that it names a denial, but they name different things denied. At-Tabari and the Muyassar: al-mukadhdhibun bi-wa'id Allah wa-wa'dih, those who deny Allah's threat and His promise. Al-Qurtubi: al-mukadhdhibun bi-l-ba'th, those who deny the raising. As-Sa'di: al-mukadhdhibun bi-l-rasul ﷺ wa-ma ja'a bihi min al-haqq wa-l-wa'd wa-l-wa'id, those who deny the Messenger ﷺ and what he brought of the truth, the promise and the threat. Three objects are named: the promise and the threat, the raising, and the Messenger with his message.",
+            "bn": "দ্বিতীয় উপাধি যে অস্বীকার বোঝায়, এ ব্যাপারে তাফসীরকারেরা একমত। কিন্তু কী অস্বীকার করা হলো, সেখানে তাঁরা ভিন্ন ভিন্ন জিনিসের নাম নেন। তাবারী ও মুয়াসসার বলেন, আল মুকাযযিবূনা বি ওয়াঈদিল্লাহি ওয়া ওয়া'দিহ: যারা আল্লাহর সতর্কবাণী আর তাঁর প্রতিশ্রুতিকে মিথ্যা বলে। কুরতুবী বলেন, আল মুকাযযিবূনা বিল বা'স: যারা পুনরুত্থান অস্বীকার করে। সা'দী বলেন, যারা রাসূল ﷺ-কে অস্বীকার করে, আর তিনি যা এনেছেন তা-ও: সত্য, প্রতিশ্রুতি আর সতর্কবাণী। তাহলে তিনটি জিনিসের নাম পাওয়া গেল। প্রতিশ্রুতি ও সতর্কবাণী, পুনরুত্থান, আর বার্তাসহ রাসূল।"
+          },
+          {
+            "en": "This article does not choose between them. The fetched text gives each gloss without arguing against the others, and the verse itself names no object: al-mukadhdhibun stands alone, with no bi- after it. That open word leaves room for all three. Each object can also be found in the passage. The raising is the subject of the question in 56:47. The promise and the threat are what the surah sets out for the right and for the left. The Messenger ﷺ is told to say the reply in 56:49.",
+            "bn": "এ লেখা তাঁদের মধ্যে কোনোটিকে বেছে নিচ্ছে না। সংগ্রহ করা লেখায় প্রত্যেকে নিজের ব্যাখ্যা দিয়েছেন, অন্যের বিরুদ্ধে যুক্তি দেননি। আয়াতও নিজে কোনো বিষয়ের নাম নেয়নি। আল মুকাযযিবূন একা দাঁড়িয়ে আছে, পরে কোনো বি নেই। শব্দটা খোলা থাকায় তিনটি ব্যাখ্যারই জায়গা হয়। তিনটি বিষয়ই আশপাশের আয়াতে খুঁজে পাওয়া যায়। পুনরুত্থান হলো ৫৬:৪৭-এর প্রশ্নের বিষয়। প্রতিশ্রুতি আর সতর্কবাণী হলো ডান ও বাম দুই দলের জন্য সূরা যা বর্ণনা করেছে। আর রাসূল ﷺ হলেন তিনি, যাঁকে ৫৬:৪৯-এ জবাবটা বলে দিতে বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Pair Returns Reversed",
+          "bn": "জোড়াটি ফেরে উল্টো ক্রমে"
+        },
+        "p": [
+          {
+            "en": "The two titles appear together once more in the surah. In 56:92, in the passage on the dying that opens at 56:83, the third case reads wa-amma in kana min al-mukadhdhibina d-dallin, but if he was of the deniers who were astray. There the order is reversed: denying is named first, straying second. In 56:51 the plural is called to directly; in 56:92 it follows min, as the group to which one person may belong. The study of 56:93 on this site takes up that closing case.",
+            "bn": "সূরায় এ দুই উপাধি আরেকবার একসঙ্গে আসে। ৫৬:৮৩ থেকে শুরু হওয়া মৃত্যুকালের বর্ণনায় তৃতীয় অবস্থাটি ৫৬:৯২ আয়াতে এভাবে: ওয়া আম্মা ইন কানা মিনাল মুকাযযিবীনাদ দাল্লীন, আর সে যদি পথভ্রষ্ট অস্বীকারকারীদের একজন হয়। সেখানে ক্রম উল্টো, আগে অস্বীকার, পরে পথ হারানো। ৫৬:৫১-এ বহুবচনের দলটিকে সরাসরি ডাকা হয়েছে। ৫৬:৯২-এ শব্দ দুটো আসে মিন-এর পরে, এমন এক দল হিসেবে, যার মধ্যে একজন মানুষ পড়তে পারে। সেই শেষ অবস্থা নিয়ে এ সাইটে ৫৬:৯৩ আয়াতের আলোচনা আছে।"
+          },
+          {
+            "en": "None of the commentaries fetched for 56:51 remarks on the reversal, and this article offers no reason for it. It is enough to see that the surah uses the same two words, in the same plural, for a crowd in its middle passage and for a single person at its close. A reader meets the description twice: once as a group addressed on the Day of gathering, and once as a possible end to one life, set beside the near ones and the companions of the right.",
+            "bn": "৫৬:৫১-এর জন্য সংগ্রহ করা কোনো তাফসীর এই উল্টো ক্রম নিয়ে কিছু বলেনি, আর এ লেখাও এর কোনো কারণ দেখাচ্ছে না। এটুকু দেখাই যথেষ্ট যে একই দুটি শব্দ, একই বহুবচনে, সূরা ব্যবহার করেছে মাঝখানে একটি দলের জন্য, আর শেষে একজন মানুষের জন্য। পাঠক বর্ণনাটির সঙ্গে দেখা পান দুবার। একবার একত্র হওয়ার দিনে সম্বোধিত এক দল হিসেবে। আরেকবার একটি জীবনের সম্ভাব্য পরিণতি হিসেবে, যা রাখা হয়েছে নৈকট্যপ্রাপ্ত আর ডান দিকের লোকদের পাশাপাশি।"
+          },
+          {
+            "en": "The root of the second title runs through the whole surah. Its second verse says there is, at the Event's occurrence, no denial: laysa li-waq'atiha kadhiba. Near the end, 56:82 asks whether they make their provision that they deny, annakum tukadhdhibun, again speaking to them directly. Then comes 56:92. The surah begins by saying that denial will find no footing when the Event arrives, and before that it calls the deniers by name. This thread is drawn from the wording alone, not from any commentary.",
+            "bn": "দ্বিতীয় উপাধির মূল ক-য-ব গোটা সূরা জুড়ে ছড়িয়ে আছে। দ্বিতীয় আয়াতেই বলা হয়েছে, লাইসা লি ওয়াক'আতিহা কাযিবা: তা যখন ঘটবে, তখন তা অস্বীকার করার কেউ থাকবে না। শেষের দিকে ৫৬:৮২ জিজ্ঞেস করে, অস্বীকার করাকেই কি তোমরা নিজেদের রিযিক বানিয়ে নিয়েছ? সেখানেও আন্নাকুম তুকাযযিবূন, আবার সরাসরি তাদের সম্বোধন। তারপর ৫৬:৯২। সূরা শুরুতেই জানিয়ে দেয়, ঘটনাটি ঘটলে অস্বীকারের আর কোনো জায়গা থাকবে না। আর সে দিন আসার আগেই অস্বীকারকারীদের নাম ধরে ডাকে। এ সূত্রটি টানা হলো শুধু শব্দ দেখে, কোনো তাফসীর থেকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Notes Fall Silent",
+          "bn": "যেখানে তাফসীর চুপ"
+        },
+        "p": [
+          {
+            "en": "Some commentaries say little on this verse, and that is reported as it is. Al-Baghawi's entry for 56:51 repeats the verse and adds nothing. Ibn Kathir's Arabic note quotes 56:51 to 56:53 together and paraphrases them as one scene: wa-dhalika annahum yuqbaduna wa-yusjaruna hatta ya'kulu min shajar al-zaqqum, that is, they are seized, and yusjarun, until they eat from the zaqqum trees and fill their bellies. His verbs belong to the scene that the studies of 56:52 and 56:53 follow.",
+            "bn": "কিছু তাফসীর এ আয়াতে খুব কম কথা বলে, আর তা যেমন আছে তেমনই জানানো হচ্ছে। বাগাভী ৫৬:৫১-এ শুধু আয়াতটি উদ্ধৃত করেন, আর কিছু যোগ করেন না। ইবন কাসীর আরবিতে ৫৬:৫১ থেকে ৫৬:৫৩ একসঙ্গে উদ্ধৃত করে পুরোটাকে একটি দৃশ্য হিসেবে নিজের ভাষায় বলেন: তাদের পাকড়াও করা হবে, আর ইউসজারূন, যতক্ষণ না তারা জাক্কুম গাছ থেকে খায় আর তা দিয়ে নিজেদের পেট ভরে ফেলে। তাঁর ক্রিয়াগুলো সেই দৃশ্যের অংশ, যা ৫৬:৫২ ও ৫৬:৫৩ আয়াতের আলোচনায় দেখা হয়েছে।"
+          },
+          {
+            "en": "Two of the files saved under this verse's slot belong to a different group of verses. Ma'arif al-Qur'an's note covers 56:39 to 56:48, and the abridged English Ibn Kathir covers 56:41 to 56:50. Neither discusses 56:51, so nothing from them is used here. No commentary fetched for this verse attaches a hadith to it, so no narration is quoted, and none gives a cause of revelation. The verse is read through its own words, its neighbours and the glosses set out above.",
+            "bn": "এ আয়াতের নামে সংরক্ষিত দুটি ফাইল আসলে অন্য আয়াতগুচ্ছের। মাআরিফুল কুরআনের আলোচনা ৫৬:৩৯ থেকে ৫৬:৪৮ পর্যন্ত, আর ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৫৬:৪১ থেকে ৫৬:৫০ পর্যন্ত। কোনোটিই ৫৬:৫১ নিয়ে কথা বলে না, তাই এখানে এগুলো থেকে কিছু নেওয়া হয়নি। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো হাদীস জোড়েনি, তাই কোনো বর্ণনা উদ্ধৃত করা হলো না। নাযিলের কোনো প্রেক্ষাপটও কেউ উল্লেখ করেনি। আয়াতটি পড়া হলো তার নিজের শব্দ, পাশের আয়াত আর ওপরের ব্যাখ্যাগুলো দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A State Described, Not a Sentence",
+          "bn": "অবস্থার বর্ণনা, কারও রায় নয়"
+        },
+        "p": [
+          {
+            "en": "Because the verse addresses a condemned group, this must be said plainly. The verse describes a state: those who are astray and deny, addressed in the Qur'an's own words before what awaits them is named. It licenses nothing against any living person or community. It names no nation, sect, family or neighbour, and it gives no reader the right to call anyone alive today al-dallun al-mukadhdhibun, or to decide where another person's road will end. The commentators fetched here gloss the titles by what is denied and what is strayed from, not by any group in this world.",
+            "bn": "আয়াতটি এক দণ্ডপ্রাপ্ত দলকে সম্বোধন করে, তাই কথাটা সোজাসুজি বলা দরকার। আয়াত একটি অবস্থার বর্ণনা দেয়: যারা পথ হারিয়েছে আর অস্বীকার করে, কুরআন নিজের ভাষায় তাদের ডাকে, তারপর জানায় কী তাদের অপেক্ষায়। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কোনো জাতি, দল, পরিবার বা প্রতিবেশীর নাম এতে নেই। আজ বেঁচে থাকা কাউকে আদ দাল্লূনাল মুকাযযিবূন বলার অধিকার কোনো পাঠকের নেই। অন্য কারও পথ কোথায় গিয়ে শেষ হবে, তা ঠিক করে দেওয়ার অধিকারও নেই। এখানে ব্যবহৃত তাফসীরকারেরা উপাধি দুটো বুঝিয়েছেন কী অস্বীকার করা হলো আর কোন পথ ছাড়া হলো তা দিয়ে, দুনিয়ার কোনো দলের নাম দিয়ে নয়।"
+          },
+          {
+            "en": "What the glosses do describe is a course, and a course can be examined while it is still being walked. Astray from the road of guidance, following the road of ruin, denying the promise and the threat: each describes something done, not something one is born with. The address is heard now, in the recitation, before the Day it speaks of. A reader can ask where his own steps are drifting, which promise or warning he hears without heeding, and turn back while the road is still open to him.",
+            "bn": "ব্যাখ্যাগুলো যা বর্ণনা করে, তা একটা চলার পথ। আর পথে হাঁটা শেষ হওয়ার আগে নিজের পথ যাচাই করে নেওয়া যায়। হিদায়াতের পথ থেকে সরে যাওয়া, ধ্বংসের পথ ধরা, প্রতিশ্রুতি আর সতর্কবাণীকে মিথ্যা বলা, এর প্রতিটিই মানুষের কাজ। কেউ এগুলো নিয়ে জন্মায় না। এ সম্বোধন এখন শোনা যায় তিলাওয়াতে, যে দিনের কথা বলে সেই দিন আসার আগেই। পাঠক নিজেকে জিজ্ঞেস করতে পারেন: আমার পা কোন দিকে সরে যাচ্ছে? কোন প্রতিশ্রুতি বা সতর্কবাণী আমি শুনি, অথচ মানি না? আর পথ খোলা থাকতেই ফিরে আসতে পারেন।"
+          },
+          {
+            "en": "That is the use the verse allows: an address each reader hears about himself. The deniers once said the raising was too remote to happen. The reply gathered everyone, former and later, and then turned to them by name. Heard today, the same reply turns a reader back towards the road of guidance, the very road the first title says was left. No one can walk it on another's behalf.",
+            "bn": "আয়াতটি এভাবেই কাজে লাগানো যায়: প্রত্যেক পাঠক সম্বোধনটা শুনবেন নিজের ব্যাপারে। অস্বীকারকারীরা একসময় বলত, আবার ওঠা অনেক দূরের কথা, তা হবে না। জবাব প্রথমে আগের আর পরের সবাইকে একত্র করল, তারপর নাম ধরে তাদের দিকে ফিরল। আজ যে শোনে, সেই একই জবাব তাকে হিদায়াতের পথের দিকে ফেরায়। প্রথম উপাধি বলে, এ পথটাই ছেড়ে যাওয়া হয়েছিল। এ পথে কেউ অন্যের হয়ে হাঁটতে পারে না।"
+          }
+        ]
+      }
+    ]
+  },
   "56:52": {
     "sections": [
       {

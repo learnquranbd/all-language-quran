@@ -39151,6 +39151,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Day is named for its certainty, so let your plans assume it, and do the good you keep postponing before the Occurrence occurs.",
     "lessonBn": "দিনটির নামই এসেছে তার নিশ্চয়তা থেকে। তাই পরিকল্পনায় তাকে হিসাবে রাখুন, আর যে নেক কাজ বারবার পিছিয়ে দিচ্ছেন, সেই ঘটনা ঘটার আগেই তা করে ফেলুন।"
+  },
+  "56:51": {
+    "reflectionEn": "For several verses the surah has spoken about the deniers: the ease they lived in, the wrong they persisted in, the way they mocked being raised from dust and bones. Then the voice turns and speaks to them: then indeed you, O you who are astray, who deny. They are called by two names, and both describe a road. One has wandered from the way of guidance; the other rejects the promise and the warning that point back to it. No one is born into either name. Each is a course walked step by step. The verse is no verdict on anyone I know. It asks where my own road is drifting, and whether I still hear the warning as meant for me.",
+    "reflectionBn": "কয়েকটি আয়াত ধরে সূরা অস্বীকারকারীদের কথা বলে আসছিল। কেমন আরাম-আয়েশে তারা দিন কাটাত, কোন বড় অন্যায়ে অটল থাকত, মাটি আর হাড় হয়ে যাওয়ার পর আবার ওঠার কথা শুনে কীভাবে ঠাট্টা করত। তারপর হঠাৎ কণ্ঠ ঘুরে যায়, কথা আসে সরাসরি তাদের দিকে: তারপর তোমরা, হে পথভ্রষ্ট অস্বীকারকারীরা! তাদের ডাকা হয় দুটি নামে, আর দুটিই একটা পথের ছবি আঁকে। একজন হিদায়াতের পথ থেকে সরে গেছে। আরেকজন সেই প্রতিশ্রুতি আর সতর্কবাণী মিথ্যা বলেছে, যা তাকে পথে ফেরাতে পারত। এ দুই নাম নিয়ে কেউ জন্মায় না। ধাপে ধাপে হেঁটেই মানুষ এ পথে পৌঁছায়। আমার চেনা কারও বিরুদ্ধে এ আয়াত কোনো রায় নয়। এ আয়াত বরং আমাকেই জিজ্ঞেস করে: আমার নিজের পথ কোন দিকে সরে যাচ্ছে? আর সতর্কবাণীটা কি এখনো আমি নিজের জন্য বলে শুনি?",
+    "pointsEn": [
+      "When a reminder of the Hereafter reaches me, do I hear it as spoken to me, or as spoken about someone else?",
+      "Where have I drifted a little from a road I know is right, without ever deciding to leave it?",
+      "Is there a promise or a warning of Allah that I accept in words but deny in the way I spend my days?",
+      "When I read of the astray and the deniers, whose face comes to mind first, and why is it not my own?",
+      "What would it take for me to turn back to the road today, while this address is still a warning and not yet the Day itself?"
+    ],
+    "pointsBn": [
+      "আখিরাতের কোনো স্মরণ যখন আমার কাছে পৌঁছায়, আমি কি শুনি যে কথাটা আমাকেই বলা হচ্ছে, নাকি ভাবি অন্য কারও কথা হচ্ছে?",
+      "কোন জায়গায় আমি সঠিক বলে জানা পথ থেকে একটু একটু করে সরে এসেছি, অথচ ছেড়ে যাওয়ার সিদ্ধান্ত কখনো নিইনি?",
+      "আল্লাহর এমন কোনো প্রতিশ্রুতি বা সতর্কবাণী কি আছে, যা আমি মুখে মানি অথচ দিন কাটানোর ধরনে অস্বীকার করি?",
+      "পথভ্রষ্ট আর অস্বীকারকারীদের কথা পড়লে প্রথমে কার চেহারা মনে আসে? নিজের চেহারা কেন আসে না?",
+      "এ সম্বোধন এখনো সতর্কবাণী, সেই দিন এখনো আসেনি। আজই পথে ফিরে আসতে আমার কী করা দরকার?"
+    ],
+    "lessonEn": "The Qur'an turns to address the astray who deny while there is still time to turn; hear it as a warning about your own drift, never as a verdict on others.",
+    "lessonBn": "ফেরার সময় থাকতেই কুরআন পথভ্রষ্ট অস্বীকারকারীদের সরাসরি সম্বোধন করে; একে নিজের বিচ্যুতির ব্যাপারে সতর্কবাণী হিসেবে শুনুন, অন্যের বিরুদ্ধে রায় হিসেবে কখনো নয়।"
   }
 };
 
