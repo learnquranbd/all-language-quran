@@ -41665,6 +41665,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Spend less of yourself proving your direction and more of yourself racing to the good, for everyone will be gathered before Allah.",
     "lessonBn": "নিজের দিক সঠিক প্রমাণ করায় কম শক্তি দিন, কল্যাণের দিকে দৌড়ানোয় বেশি দিন, কারণ সবাইকেই আল্লাহর সামনে একত্র করা হবে।"
+  },
+  "2:175": {
+    "reflectionEn": "Two trades are closed in one sentence. Guidance goes out and error comes in; forgiveness goes out and punishment comes in. Nobody in the verse sets out to buy punishment. They bought what leads to it, and the verse names the purchase by where it ends. The verse before tells who they are: people who hid what Allah had sent down of the Book and took a small price for it. Then comes a line that stops the reader: how patient they are for the Fire! Some hear wonder at their boldness, some a question: what has made them able to bear it? Either way, the line turns to me. What do I know that I have kept quiet for a small gain?",
+    "reflectionBn": "এক বাক্যে দুটো কেনাবেচা শেষ। হিদায়াত চলে গেল, এল গোমরাহী। মাগফিরাত চলে গেল, এল শাস্তি। আয়াতের কেউ শাস্তি কিনতে বাজারে নামেনি। তারা কিনেছিল সেই জিনিস, যা শাস্তির দিকে নিয়ে যায়। আয়াত কেনাকাটার নাম রেখেছে তার শেষ ঠিকানা দেখে। আগের আয়াত বলে দেয় এরা কারা: আল্লাহ কিতাবে যা নাযিল করেছেন তা যারা লুকিয়েছে আর বিনিময়ে নিয়েছে সামান্য দাম। তারপর এমন এক বাক্য আসে, যেখানে পাঠক থমকে দাঁড়ায়: আগুনের ব্যাপারে তারা কতই না ধৈর্যশীল! কেউ এতে শোনেন তাদের দুঃসাহসে বিস্ময়, কেউ শোনেন প্রশ্ন: কিসে তাদের এ আগুন সইবার সাহস দিল? যেভাবেই পড়ি, প্রশ্নটা শেষে আমার দিকেই ফেরে। সামান্য লাভের জন্য আমি কোন সত্য চেপে রেখেছি?",
+    "pointsEn": [
+      "What truth do I know that I have kept quiet because saying it would cost me something?",
+      "Which of my daily choices would look different if I named them by where they end rather than by what they pay now?",
+      "Where have I grown bold about something I once feared, simply because I kept on doing it?",
+      "When I pass on what I know of the religion, do I ever shade it to please the person asking, or the one who pays?",
+      "What small price, praise, comfort or a quiet life, has a claim on my honesty this week?"
+    ],
+    "pointsBn": [
+      "কোন সত্য আমি জানি, অথচ মুখে আনিনি শুধু এই ভয়ে যে বললে কিছু হারাতে হবে?",
+      "আমার রোজকার কোন সিদ্ধান্তগুলো বদলে যেত, যদি সেগুলোর নাম রাখতাম আজকের লাভ দেখে নয়, শেষ পরিণাম দেখে?",
+      "একসময় যে কাজকে ভয় পেতাম, শুধু বারবার করতে করতে কোথায় তা নিয়ে আমার সাহস বেড়ে গেছে?",
+      "দ্বীনের যা জানি তা অন্যকে বলার সময় কি কখনো প্রশ্নকারীকে বা যে টাকা দেয় তাকে খুশি রাখতে কথাটা একটু ঘুরিয়ে দিয়েছি?",
+      "প্রশংসা, আরাম কিংবা ঝামেলাহীন জীবন: এ সপ্তাহে কোন সামান্য দাম আমার সততার উপর দাবি বসিয়েছে?"
+    ],
+    "lessonEn": "Never trade the guidance you have been given for a small gain, and name each choice by where it leads, not by what it pays today.",
+    "lessonBn": "যে হিদায়াত আপনাকে দেওয়া হয়েছে, সামান্য লাভের বিনিময়ে তা কখনো বেচবেন না। প্রতিটি সিদ্ধান্তের নাম রাখুন তা কোথায় নিয়ে যায় দেখে, আজ কী দেয় দেখে নয়।"
   }
 };
 

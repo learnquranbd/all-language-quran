@@ -10347,6 +10347,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:175": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Pointer Reaching Back",
+          "bn": "পেছনের দিকে এক ইশারা"
+        },
+        "p": [
+          {
+            "en": "Ula'ika alladhina shtarawu d-dalalata bil-huda wal-'adhaba bil-maghfirah, fa-ma asbarahum 'ala n-nar. In Arabic it is eleven words: those are the ones who bought error for guidance and punishment for forgiveness, so how patient they are for the Fire! The verse opens with a pointer, ula'ika, those, and the pointer reaches backwards. The verse before it, 2:174, names the people meant: those who conceal what Allah has sent down of the Book and take a small price for it.",
+            "bn": "উলাইকাল্লাযীনাশ তারাউদ দালালাতা বিল হুদা ওয়াল আযাবা বিল মাগফিরাহ, ফামা আসবারাহুম আলান নার। আরবিতে ১১টি শব্দ। অর্থ: এরাই তারা, যারা হিদায়াতের বদলে গোমরাহী আর মাগফিরাতের বদলে শাস্তি কিনেছে; আগুনের ব্যাপারে তারা কতই না ধৈর্যশীল! আয়াতের শুরু উলাইকা দিয়ে, অর্থাৎ 'এরাই'। এ ইশারা পেছনের দিকে যায়। আগের আয়াত, ২:১৭৪, বলে দেয় এরা কারা: আল্লাহ কিতাবে যা নাযিল করেছেন তা যারা গোপন করে আর বিনিময়ে নেয় সামান্য দাম।"
+          },
+          {
+            "en": "The commentators keep the pointer where the text puts it. At-Tabari, explaining why the verse calls for wonder, says it discloses the report about people who concealed what Allah had sent down about Muhammad ﷺ and his prophethood, and took for that concealment a small price of unlawful gain and bribes. The Muyassar says only: those who bear these qualities. As-Sa'di describes them as people who threw the Book of Allah aside and turned away from it. The verse after, 2:176, then gives the reason for what is said of them.",
+            "bn": "তাফসীরকারেরা ইশারাটিকে সেখানেই রাখেন, যেখানে আয়াত রেখেছে। আয়াতে বিস্ময় কেন, তা বোঝাতে গিয়ে তাবারী বলেন: এখানে সেই লোকদের খবর জানানো হচ্ছে, যারা মুহাম্মাদ ﷺ ও তাঁর নবুওয়াত সম্পর্কে আল্লাহর নাযিল করা কথা গোপন করেছিল। সেই গোপন করার দাম হিসেবে তারা নিয়েছিল হারাম উপার্জন আর ঘুষের সামান্য অর্থ। মুয়াসসার শুধু বলে: যাদের মধ্যে এসব বৈশিষ্ট্য আছে। সা'দীর ভাষায় তারা আল্লাহর কিতাবকে ছুঁড়ে ফেলেছে, তা থেকে মুখ ফিরিয়ে নিয়েছে। পরের আয়াত, ২:১৭৬, এরপর জানায় তাদের সম্পর্কে এ কথা কেন বলা হলো।"
+          },
+          {
+            "en": "The setting matters too. Just before, 2:172 and 2:173 spoke of food: what is good to eat and the little that is forbidden. Ma'arif al-Qur'an observes that those verses dealt with unlawful things that can be touched, and that the verses which follow take up unlawful deeds that cannot, inner and outer. So the passage moves from what goes into the mouth to what comes out of it, and to what is kept back.",
+            "bn": "প্রসঙ্গটাও গুরুত্বপূর্ণ। ঠিক আগে ২:১৭২ ও ২:১৭৩ আয়াতে খাবারের কথা এসেছে: কী খাওয়া ভালো, আর অল্প কিছু যা হারাম। মাআরিফুল কুরআন লক্ষ করে, ওই আয়াতগুলোতে ছিল ছোঁয়া যায় এমন হারাম জিনিসের কথা। এর পরের আয়াতগুলো ধরে এমন হারাম আমল, যা ছোঁয়া যায় না, ভেতরের ও বাইরের। ফলে আলোচনা মুখে যা ঢোকে তা থেকে সরে আসে মুখ থেকে যা বের হয় তাতে, আর যা চেপে রাখা হয় তাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Priced by Where It Ends",
+          "bn": "শেষ ঠিকানায় দাম ধরা"
+        },
+        "p": [
+          {
+            "en": "The first half of the verse repeats words heard earlier: 2:16 opens with the same ula'ika alladhina shtarawu d-dalalata bil-huda. At-Tabari says he has already set out how that phrase is read, with the differing views and his reasons, and declines to repeat it. Here he glosses it directly: they took error and left guidance. Then he turns to the new pair. They took what makes Allah's punishment due on the Day of Resurrection, and left what makes His forgiveness and His good pleasure due.",
+            "bn": "আয়াতের প্রথম অর্ধেক আগে শোনা কথার পুনরাবৃত্তি: ২:১৬ আয়াতও শুরু হয়েছে একই শব্দে, উলাইকাল্লাযীনাশ তারাউদ দালালাতা বিল হুদা। তাবারী বলেন, এ বাক্যাংশ কীভাবে পড়া হয়, ভিন্ন মত আর নিজের যুক্তিসহ তা তিনি আগেই বলেছেন, তাই আবার বলছেন না। এখানে তিনি সরাসরি অর্থ দেন: তারা গোমরাহী নিয়েছে, হিদায়াত ছেড়েছে। তারপর আসেন নতুন জোড়ায়। তারা নিয়েছে সেই জিনিস, যা কিয়ামতের দিন আল্লাহর শাস্তি অবধারিত করে, আর ছেড়েছে সেই জিনিস, যা তাঁর মাগফিরাত ও সন্তুষ্টি এনে দেয়।"
+          },
+          {
+            "en": "That gloss carries a point about the wording. Nobody buys punishment as such. At-Tabari says the verse names the punishment and the forgiveness and lets them stand for the causes that bring them, because its hearers understand what is meant. Al-Qurtubi makes a related observation: since punishment follows error, and forgiveness follows the guidance they threw away, both were drawn into the figure of buying.",
+            "bn": "এ ব্যাখ্যার ভেতরে শব্দচয়ন নিয়ে একটা কথা আছে। শাস্তি তো কেউ সরাসরি কেনে না। তাবারী বলেন, আয়াত শাস্তি আর মাগফিরাতের নাম নিয়েছে, আর সেগুলো এনে দেয় যে কারণগুলো, তাদের কথা আলাদা করে বলেনি। শ্রোতারা অর্থটা বোঝে, তাই এতেই যথেষ্ট। কুরতুবীর পর্যবেক্ষণও কাছাকাছি: শাস্তি আসে গোমরাহীর পিছু পিছু, আর মাগফিরাত আসে সেই হিদায়াতের পিছু পিছু যা তারা ছুঁড়ে ফেলেছে। তাই দুটোই কেনাবেচার উপমার ভেতরে ঢুকে পড়েছে।"
+          },
+          {
+            "en": "This is worth holding on to. The verse prices a choice by where it ends, not by what it pays on the day it is made. A small price looks like a gain at the counter. The verse writes the receipt as it will read at the end: forgiveness handed over, punishment taken. The market language is a reckoning done early, while the buyer can still see what he is giving.",
+            "bn": "কথাটা মনে রাখার মতো। আয়াত কোনো সিদ্ধান্তের দাম ধরে তার শেষ ঠিকানা দেখে, যেদিন নেওয়া হলো সেদিন কী দিল তা দেখে নয়। দোকানের কাউন্টারে সামান্য দামকেও লাভ মনে হয়। আয়াত রসিদটা লেখে শেষে যেমন দেখাবে তেমন করে: মাগফিরাত দিয়ে দেওয়া হয়েছে, শাস্তি নেওয়া হয়েছে। বাজারের এ ভাষা আসলে আগেভাগে সেরে রাখা হিসাব, যাতে ক্রেতা এখনো দেখতে পায় সে কী দিয়ে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guidance They Already Held",
+          "bn": "হাতে থাকা হিদায়াত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the guidance a concrete content. It was making known what their own books contained: the description of the Messenger, the mention of his being sent, the glad tidings of him in the books of the prophets, and then following him and believing him. The error they took in its place was denying him, disbelieving in him and concealing his description in their books. On this reading the guidance was already in their hands, written down, and the trade lay in keeping it there.",
+            "bn": "ইবন কাসীর হিদায়াতকে একেবারে নির্দিষ্ট করে দেন। তাদের নিজেদের কিতাবে যা ছিল, তা প্রকাশ করাই ছিল হিদায়াত: রাসূলের বর্ণনা, তাঁর আগমনের উল্লেখ, নবীদের কিতাবে তাঁর সুসংবাদ, তারপর তাঁকে অনুসরণ করা ও তাঁকে সত্য বলে মেনে নেওয়া। এর বদলে যে গোমরাহী তারা নিল, তা হলো তাঁকে মিথ্যা বলা, তাঁকে অস্বীকার করা আর কিতাবে থাকা তাঁর বর্ণনা গোপন করা। এ ব্যাখ্যায় হিদায়াত লিখিত আকারে আগেই তাদের হাতে ছিল। কেনাবেচাটা ছিল সেটাকে হাতেই আটকে রাখা।"
+          },
+          {
+            "en": "The English abridgement of Ibn Kathir, which treats 2:174 to 2:176 together, says on the verse before that they hid it so as not to lose the standing and the gifts they received from the Arabs. As-Sa'di keeps the pair general: they chose error over guidance and punishment over forgiveness. Ma'arif al-Qur'an divides it by time. In their worldly life they chose to leave guidance and adopt error, and in the Hereafter they missed forgiveness and became deserving of punishment.",
+            "bn": "ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ ২:১৭৪ থেকে ২:১৭৬ একসঙ্গে আলোচনা করে। সেখানে আগের আয়াতের ব্যাখ্যায় বলা হয়েছে, আরবদের কাছে তাদের যে মর্যাদা ছিল আর যে উপহার তারা পেত, তা হারানোর ভয়ে তারা সত্যটা লুকিয়েছিল। সা'দী জোড়াটিকে সাধারণ রাখেন: তারা হিদায়াতের উপর গোমরাহীকে আর মাগফিরাতের উপর শাস্তিকে বেছে নিয়েছে। মাআরিফুল কুরআন ভাগ করে সময় ধরে। দুনিয়ার জীবনে তারা হিদায়াত ছেড়ে গোমরাহী ধরেছে, আর আখিরাতে মাগফিরাত হারিয়ে শাস্তির যোগ্য হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Patience, Only Daring",
+          "bn": "ধৈর্য নয়, দুঃসাহস"
+        },
+        "p": [
+          {
+            "en": "Then the line that stops the reader: fa-ma asbarahum 'ala n-nar. At-Tabari opens it with the words: the people of interpretation differed. The first question is what the little word ma is doing. Al-Qurtubi reports that the majority, among them al-Hasan and Mujahid, take it as an exclamation of wonder, as if the verse said: wonder at their patience for the Fire and their staying in it. The second question is what asbara, literally more patient, means here.",
+            "bn": "এরপর সেই বাক্য, যেখানে পাঠক থমকে যায়: ফামা আসবারাহুম আলান নার। তাবারী এর আলোচনা শুরু করেন এ কথায়: তাফসীরবিদেরা এতে ভিন্নমত পোষণ করেছেন। প্রথম প্রশ্ন, ছোট্ট শব্দ মা এখানে কী কাজ করছে। কুরতুবী জানান, অধিকাংশের মত, যাঁদের মধ্যে হাসান ও মুজাহিদ আছেন, এটি বিস্ময়সূচক, যেন আয়াত বলছে: আগুনের উপর তাদের ধৈর্য আর তাতে তাদের পড়ে থাকা দেখে বিস্মিত হও। দ্বিতীয় প্রশ্ন, আসবারা শব্দের আক্ষরিক অর্থ 'বেশি ধৈর্যশীল', এখানে তা কী বোঝায়।"
+          },
+          {
+            "en": "Several early voices answer that it means daring, not endurance. Al-Hasan, in at-Tabari's report, says: by Allah, they have no patience for it, but how bold they are toward the Fire! Qatadah: how bold they are in the deed that brings them near the Fire. Ar-Rabi': how bold they are, and how enduring. At-Tabari's chain for one more such report is itself unsure of its source: Mujahid, or Sa'id ibn Jubayr, or one of his companions. Al-Qurtubi groups al-Hasan, Qatadah, Ibn Jubayr and ar-Rabi' under the same saying.",
+            "bn": "প্রথম যুগের কয়েকজন বলেন, এখানে অর্থ দুঃসাহস, সহ্যক্ষমতা নয়। তাবারীর বর্ণনায় হাসান বলেন: আল্লাহর কসম, আগুনের উপর তাদের কোনো ধৈর্য নেই, কিন্তু আগুনের ব্যাপারে তারা কতই না দুঃসাহসী! কাতাদা বলেন: যে আমল তাদের আগুনের কাছে নিয়ে যায়, তাতে তারা কতই না দুঃসাহসী। রাবী বলেন: তারা কতই না দুঃসাহসী, আর কতই না সহনশীল। এমন আরেকটি বর্ণনার সনদ নিজেই উৎস নিয়ে নিশ্চিত নয়: মুজাহিদ, নাকি সাঈদ ইবন জুবাইর, নাকি তাঁর কোনো সঙ্গী। কুরতুবী হাসান, কাতাদা, ইবন জুবাইর ও রাবীকে একই উক্তির অধীনে রাখেন।"
+          },
+          {
+            "en": "Mujahid has a further reading in two reports at-Tabari carries. In one he says: how much they do falsehood. In the other: how much they do the deeds of the people of the Fire! At-Tabari files the first under a separate view, that the phrase means how much they work at the deeds of the Fire's people, and the second under the reading of wonder. Either way, the stress falls on what they are doing now.",
+            "bn": "তাবারীর আনা দুটি বর্ণনায় মুজাহিদের আরেকটি পাঠ আছে। একটিতে তিনি বলেন: বাতিল কাজ তারা কতই না করে! অন্যটিতে: জাহান্নামীদের আমল তারা কতই না করে! প্রথমটিকে তাবারী রাখেন আলাদা এক মতের অধীনে, যার অর্থ: জাহান্নামীদের আমলে তারা কত বেশি লেগে থাকে। দ্বিতীয়টিকে রাখেন বিস্ময়ের পাঠের অধীনে। যেভাবেই হোক, জোরটা পড়ে তারা এখন কী করছে তার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Oath Before a Yemeni Judge",
+          "bn": "ইয়েমেনের কাজির সামনে কসম"
+        },
+        "p": [
+          {
+            "en": "How can a word for patience mean boldness? Al-Qurtubi says it is a well-known usage in the speech of Yemen, and gives a scene to show it. Al-Farra' reported that al-Kisa'i told him that a judge of Yemen told him of two men who brought a dispute before him. The oath fell to one of them and he swore it. His opponent said to him: ma asbaraka 'ala Allah! That is, how bold you are towards Allah. Applied to the verse, al-Qurtubi says, it means how brave they are towards the Fire, since they do deeds that lead to it.",
+            "bn": "ধৈর্যের শব্দ কীভাবে দুঃসাহস বোঝায়? কুরতুবী বলেন, ইয়েমেনের ভাষায় এটি সুপরিচিত ব্যবহার, আর তা বোঝাতে একটি ঘটনা আনেন। ফাররা বর্ণনা করেন, কিসাঈ তাঁকে বলেছেন, ইয়েমেনের এক কাজি তাঁকে জানিয়েছেন: দুজন লোক তাঁর কাছে মামলা নিয়ে এল। কসম খাওয়ার দায় পড়ল একজনের উপর, সে কসম খেল। তখন প্রতিপক্ষ তাকে বলল: মা আসবারাকা আলাল্লাহ! অর্থাৎ আল্লাহর ব্যাপারে তুমি কতই না দুঃসাহসী। কুরতুবী বলেন, আয়াতে এর অর্থ দাঁড়ায়: আগুনের ব্যাপারে তারা কতই না সাহসী, কেননা তারা এমন আমল করে যা আগুনে পৌঁছে দেয়।"
+          },
+          {
+            "en": "At-Tabari leans on the same usage without the story: it is heard from the Arabs, he says, that ma asbara fulanan 'ala Allah means how bold so-and-so is towards Allah. Within the reading of wonder, al-Qurtubi records other senses as well. Az-Zajjaj took it as how long they remain in the Fire, from the saying ma asbara fulanan 'ala l-habs, how long so-and-so stayed in prison. Another, unnamed, took it as how little they are alarmed by the Fire, counting the lack of alarm as patience.",
+            "bn": "তাবারীও একই ব্যবহারের উপর ভর করেন, তবে ঘটনাটি ছাড়া। তিনি বলেন, আরবদের মুখে শোনা যায় 'মা আসবারা ফুলানান আলাল্লাহ', অর্থাৎ অমুক আল্লাহর ব্যাপারে কতই না দুঃসাহসী। বিস্ময়ের পাঠের ভেতরেই কুরতুবী আরও কয়েকটি অর্থ উল্লেখ করেন। যাজ্জাজ এর অর্থ নিয়েছেন: আগুনে তারা কত দীর্ঘ সময় থাকবে। এর উৎস আরবদের কথা 'মা আসবারা ফুলানান আলাল হাবস', অর্থাৎ অমুক কত দিন জেলে পড়ে রইল। নাম না জানানো আরেকজন বলেছেন: আগুন নিয়ে তাদের ভয় কতই না কম। এখানে ভয়ের অভাবকেই ধৈর্য বলা হয়েছে।"
+          },
+          {
+            "en": "Al-Kisa'i and Qutrub, in al-Qurtubi's account, read it as how constant they are in the deeds of the people of the Fire, and al-Baghawi gives al-Kisa'i the same gloss. Ibn Kathir's Arabic text records a similar view under the words it was said: how constant they are in the sins that bring them to the Fire. They share this much: none treats the patience as praise.",
+            "bn": "কুরতুবীর বর্ণনায় কিসাঈ ও কুতরুব এর অর্থ করেছেন: জাহান্নামীদের আমলে তারা কতই না অবিচল। বাগাভীও কিসাঈর নামে একই ব্যাখ্যা দেন। ইবন কাসীরের আরবি পাঠে 'বলা হয়েছে' কথাটি দিয়ে কাছাকাছি একটি মত আছে: যে গুনাহ তাদের আগুনে নিয়ে যায়, তাতে তারা কতই না লেগে থাকে। এসব অর্থের মিল এক জায়গায়: এখানকার ধৈর্যকে কেউ প্রশংসা হিসেবে পড়েননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Made Them Bear It?",
+          "bn": "কিসে তাদের সইবার শক্তি দিল?"
+        },
+        "p": [
+          {
+            "en": "Others hear ma as a question. As-Suddi, in at-Tabari's report: this is by way of a question, what has made them able to bear the Fire? 'Ata': what makes them bear the Fire, when they left the truth and followed falsehood? Abu Bakr ibn 'Ayyash, asked about the phrase, said it is a question, and argued from the vowel: had it come from patience, he said, it would have been asbaruhum, in the nominative. Ibn Zayd: what is this that made them endure the Fire, until it emboldened them to do this?",
+            "bn": "অন্যরা মা-কে প্রশ্ন হিসেবে শোনেন। তাবারীর বর্ণনায় সুদ্দী বলেন: এটা প্রশ্নের ধরনে বলা, কিসে তাদের আগুন সইবার শক্তি দিল? আতা বলেন: সত্য ছেড়ে বাতিলের পেছনে গিয়ে কিসে তারা আগুন সইতে পারছে? আবু বকর ইবন আইয়াশকে শব্দটি সম্পর্কে জিজ্ঞেস করা হলে তিনি বলেন, এটা প্রশ্ন। যুক্তি দেন হরকত থেকে: ধৈর্য থেকে এলে শব্দটা হতো আসবারুহুম, পেশ দিয়ে। ইবন যায়দ বলেন: কোন জিনিস তাদের আগুন সইতে শেখাল, যাতে তারা এতটা দুঃসাহসী হয়ে এ কাজ করল?"
+          },
+          {
+            "en": "Al-Qurtubi names Ibn 'Abbas, as-Suddi, 'Ata' and Abu 'Ubaydah Ma'mar ibn al-Muthanna for this reading, and calls it a question meant as rebuke: what has made them endure the deeds of the people of the Fire? Al-Baghawi gives it to 'Ata' and as-Suddi. At-Tabari spells out its logic: no one has patience for the Fire, so what made them able to bear it, that they took it in exchange for Allah's forgiveness? As-Sa'di's wording is close: nothing suits them but the Fire, so how will they endure it, and where would they find the strength?",
+            "bn": "কুরতুবী এ পাঠের জন্য ইবন আব্বাস, সুদ্দী, আতা ও আবু উবায়দা মা'মার ইবনুল মুসান্নার নাম নেন। তিনি একে বলেন তিরস্কারের প্রশ্ন: কোন জিনিস তাদের জাহান্নামীদের আমলে টিকিয়ে রাখল? বাগাভী এটি আতা ও সুদ্দীর নামে আনেন। তাবারী এর যুক্তি খুলে বলেন: আগুনের উপর কারও ধৈর্য নেই। তাহলে কিসে তারা তা সইতে পারল, যে আল্লাহর মাগফিরাতের বদলে আগুন নিয়ে নিল? সা'দীর ভাষাও কাছাকাছি: তাদের জন্য আগুন ছাড়া আর কিছু মানায় না। তাহলে তারা তা সইবে কীভাবে, আর সে শক্তি পাবে কোথায়?"
+          },
+          {
+            "en": "Ibn Kathir reads the line as describing the Fire itself: they will be in a punishment so severe that whoever sees them in it will wonder at their enduring it. At-Tabari, having laid out both sides, gives his choice: the best reading is how bold they are towards the punishment of the Fire, and how much they do the deeds of its people, because the usage is heard from the Arabs. The Fire stands for its punishment, he says, as people say how like your generosity is to Hatim, meaning to Hatim's generosity.",
+            "bn": "ইবন কাসীর বাক্যটিকে পড়েন আগুনের ভেতরের অবস্থার বর্ণনা হিসেবে: তারা এমন কঠিন শাস্তিতে থাকবে যে, যে তাদের সেখানে দেখবে, সে তাদের সহ্য করা দেখে বিস্মিত হবে। দুই পক্ষ তুলে ধরার পর তাবারী নিজের পছন্দ জানান: সবচেয়ে সঠিক অর্থ হলো, আগুনের শাস্তির ব্যাপারে তারা কতই না দুঃসাহসী, আর জাহান্নামীদের আমল তারা কতই না করে। কারণ আরবদের মুখে এ ব্যবহার শোনা যায়। তিনি বলেন, এখানে 'আগুন' মানে আগুনের শাস্তি। যেমন বলা হয়, তোমার দানশীলতা কতই না হাতিমের মতো, অর্থাৎ হাতিমের দানশীলতার মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wonder Handed to the Listener",
+          "bn": "বিস্ময় শ্রোতার হাতে"
+        },
+        "p": [
+          {
+            "en": "A reader may ask whose wonder this is. Al-Qurtubi answers that the wonder is turned back to the creatures: it is as if the verse said, you, wonder at them. At-Tabari puts it the same way: Allah makes His creatures wonder by disclosing the report about these people, and their pressing on despite knowing it earns His anger and painful punishment. The Muyassar addresses the reader directly: so wonder, O people, at their daring.",
+            "bn": "পাঠকের মনে প্রশ্ন জাগতে পারে, বিস্ময়টা কার? কুরতুবীর উত্তর: বিস্ময়কে ফিরিয়ে দেওয়া হয়েছে সৃষ্টির দিকে, যেন আয়াত বলছে: তোমরা তাদের দেখে বিস্মিত হও। তাবারীও একই কথা বলেন: এসব লোকের খবর প্রকাশ করে আল্লাহ তাঁর সৃষ্টিকে বিস্মিত করেন। বিস্ময়ের বিষয় হলো, তারা জানে এ কাজ আল্লাহর অসন্তোষ আর যন্ত্রণাদায়ক শাস্তি ডেকে আনে, তবু এগিয়ে যায়। মুয়াসসার পাঠককে সরাসরি সম্বোধন করে: হে মানুষ, তাদের দুঃসাহস দেখে বিস্মিত হও।"
+          },
+          {
+            "en": "The commentators point to two parallels. At-Tabari and al-Qurtubi both cite 80:17, qutila l-insanu ma akfarah, perish man, how ungrateful he is, where at-Tabari says the wonder is at man's ingratitude to his Creator, who shaped him. Al-Qurtubi adds 19:38, asmi' bihim wa absir, how well they will hear and see on the Day they come to Us. Al-Qurtubi and the Muyassar also say the phrase is spoken in contempt of them, making light of their affair.",
+            "bn": "তাফসীরকারেরা দুটি সমান্তরাল আয়াতের দিকে ইশারা করেন। তাবারী ও কুরতুবী দুজনেই আনেন ৮০:১৭, কুতিলাল ইনসানু মা আকফারাহ: ধ্বংস হোক মানুষ, সে কতই না অকৃতজ্ঞ! তাবারীর মতে সেখানে বিস্ময় হলো, যিনি তাকে সৃষ্টি করে সুগঠিত করেছেন, তাঁর প্রতিই মানুষের কুফরি। কুরতুবী যোগ করেন ১৯:৩৮, আসমি' বিহিম ওয়া আবসির: যেদিন তারা আমার কাছে আসবে, সেদিন তারা কত স্পষ্ট শুনবে আর দেখবে! কুরতুবী ও মুয়াসসার আরও বলেন, কথাটি বলা হয়েছে তাদের তুচ্ছ করে, তাদের ব্যাপারটাকে হালকা দেখিয়ে।"
+          },
+          {
+            "en": "So the exclamation does its work on whoever hears it. It does not ask the hearer to admire anyone's endurance. It asks him to be astonished that a person can know where a road ends and still walk it, for a price. That astonishment is meant to stay with the listener and keep him from the same road.",
+            "bn": "তাই বিস্ময়ের এ বাক্য কাজ করে শ্রোতার উপর। কারও সহ্যক্ষমতার তারিফ করতে সে শ্রোতাকে বলে না। বলে অবাক হতে: মানুষ জানে পথটা কোথায় গিয়ে শেষ হয়, তবু সামান্য দামের জন্য সে পথে হাঁটে। এ বিস্ময় শ্রোতার মনে থেকে যাওয়ার কথা, যাতে সে নিজে ওই পথে পা না বাড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge Kept Back for a Fee",
+          "bn": "পারিশ্রমিকের বিনিময়ে চেপে রাখা ইলম"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, on 2:174 to 2:176, reads a veiled warning in the passage for the scholars of this community: never fall short in making Allah's true rulings known for any material reason or interest of their own. On this verse it says that whoever changes a ruling of the Shari'ah out of greed for worldly gain should know that what he consumes is like embers stored in his stomach. That is the useful reach of the verse: a warning to anyone who carries knowledge, oneself first.",
+            "bn": "মাআরিফুল কুরআন ২:১৭৪ থেকে ২:১৭৬-এর আলোচনায় এ অংশে এই উম্মাহর আলেমদের জন্য একটি প্রচ্ছন্ন সতর্কবার্তা দেখে: কোনো পার্থিব কারণে বা নিজের স্বার্থে আল্লাহর সঠিক বিধান জানাতে যেন তারা কখনো পিছিয়ে না থাকে। এ আয়াত প্রসঙ্গে সে বলে, দুনিয়ার লোভে যে শরীয়তের বিধান বদলায়, তার জানা উচিত, যা সে খাচ্ছে তা যেন পেটে জমানো জ্বলন্ত অঙ্গার। আয়াতের কার্যকর শিক্ষা এখানেই: যে-ই ইলম বহন করে, তার জন্য সতর্কবাণী, আর সবার আগে নিজের জন্য।"
+          },
+          {
+            "en": "It must also be said plainly. The verse describes those whom 2:174 describes, and the commentators identify them with the concealers among the People of the Book in the Prophet's time. It licenses nothing against any living person or community, and it is not a stick for anyone to use on a scholar he dislikes. No fetched commentary attaches a hadith to this verse. What it leaves is a question: what do I know, and what have I been paid to keep quiet?",
+            "bn": "কথাটা সোজাসুজি বলাও দরকার। ২:১৭৪ যাদের বর্ণনা দেয়, এ আয়াত তাদেরই বর্ণনা দেয়। তাফসীরকারেরা তাদের চিহ্নিত করেছেন নবী ﷺ-এর যুগে আহলে কিতাবের সেই গোপনকারীদের সঙ্গে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। অপছন্দের কোনো আলেমকে ঘায়েল করার লাঠিও এটি নয়। সংগৃহীত কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। আয়াতটি রেখে যায় একটি প্রশ্ন: আমি কী জানি, আর চুপ থাকার জন্য আমি কী দাম নিয়েছি?"
+          }
+        ]
+      }
+    ]
+  },
   "2:177": {
     "sections": [
       {
