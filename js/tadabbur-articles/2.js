@@ -2135,6 +2135,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:42-43": {
+    "sections": [
+      {
+        "h": {
+          "en": "Clothing the Truth in Falsehood",
+          "bn": "সত্যের গায়ে মিথ্যার পোশাক"
+        },
+        "p": [
+          {
+            "en": "Wa la talbisu al-haqqa bil-batili wa taktumu al-haqqa wa antum ta'lamun: do not mix the truth with falsehood, or conceal the truth while you know it. The address carries on from 2:40 and 2:41 to the Children of Israel. At-Tabari explains talbisu as mixing: labastu 'alayhi al-amr is said of muddling a matter for someone, and al-Baghawi agrees. Ibn Kathir reads the verse as forbidding two things together, and so commanding that the truth be shown plainly.",
+            "bn": "ওয়া লা তালবিসুল হাক্কা বিল বাতিলি ওয়া তাকতুমুল হাক্কা ওয়া আনতুম তা'লামূন: সত্যকে মিথ্যার সঙ্গে মিশিয়ো না, আর জেনেশুনে সত্য গোপন কোরো না। ২:৪০ ও ২:৪১ আয়াতের সম্বোধন এখানেও চলছে, বনী ইসরাঈলকে লক্ষ্য করে। তাবারী তালবিসূর অর্থ করেন মেশানো। কারও কাছে কোনো বিষয় গুলিয়ে দিলে আরবিতে বলা হয় লাবাসতু আলাইহিল আমর। বাগাভীও একমত। ইবন কাসীরের পাঠে আয়াতটি একসঙ্গে দুটি কাজ নিষেধ করে, আর সেই নিষেধের ভেতরেই আছে আদেশ: সত্যকে খোলাখুলি প্রকাশ করো।"
+          },
+          {
+            "en": "Al-Qurtubi adds a second root: labs may come from lubs, the wearing of a garment, and the verse was also explained as do not cover the truth. Al-batil, he says, is the opposite of the truth, and its meaning is what passes away. Under labs he relays what 'Ali (RA) said to al-Harith ibn Hawt: the matter has been muddled for you; the truth is not known by men; know the truth and you will know its people.",
+            "bn": "কুরতুবী শব্দটির আরেকটি উৎসের কথা বলেন। লাবস আসতে পারে লুবস থেকেও, যার অর্থ কাপড় পরা, আর আয়াতের ব্যাখ্যা এভাবেও করা হয়েছে: সত্যকে ঢেকে দিয়ো না। বাতিল সম্পর্কে তাঁর কথা, তা সত্যের বিপরীত, এর মূল অর্থ যা টেকে না, সরে যায়। লাবস শব্দের আলোচনায় তিনি আলী (রাঃ)-এর একটি কথা আনেন, যা তিনি হারিস ইবন হাওতকে বলেছিলেন: তোমার কাছে বিষয়টা গুলিয়ে দেওয়া হয়েছে। মানুষ দেখে সত্য চেনা যায় না। সত্যকে চেনো, তাহলে সত্যের লোকদেরও চিনবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Truth, Mixed With What",
+          "bn": "কোন সত্য, কিসের সঙ্গে মেশানো"
+        },
+        "p": [
+          {
+            "en": "What was the truth here, and what the falsehood? The commentators give several answers. At-Tabari and Ibn Kathir carry Ibn 'Abbas (RA), through ad-Dahhak: do not mix honesty with lying. Al-Qurtubi gives Ibn 'Abbas's reading as: do not mix the truth you hold in the Book with falsehood, and the falsehood is alteration and substitution. Ibn Zayd, in at-Tabari, says the truth is the Torah that Allah sent down to Musa (AS), and the falsehood is what they wrote with their own hands.",
+            "bn": "এখানে সত্য কোনটি, মিথ্যাই বা কোনটি? তাফসীরকারেরা কয়েক রকম উত্তর দেন। তাবারী ও ইবন কাসীর দাহহাকের সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন: সত্য কথার সঙ্গে মিথ্যা কথা মিশিয়ো না। কুরতুবীর বর্ণনায় ইবন আব্বাসের ব্যাখ্যা একটু ভিন্ন। কিতাবে তোমাদের কাছে যে সত্য আছে, তার সঙ্গে বাতিল মিশিয়ো না, আর বাতিল মানে রদবদল ও পরিবর্তন। তাবারীর বর্ণনায় ইবন যায়দ বলেন, সত্য হলো মূসা (আঃ)-এর ওপর আল্লাহর নাযিল করা তাওরাত। আর মিথ্যা হলো, যা তারা নিজের হাতে লিখেছিল।"
+          },
+          {
+            "en": "Mujahid, in at-Tabari, reads it as mixing Judaism and Christianity with Islam. Ibn Kathir gives the same from Qatada and something similar from al-Hasan al-Basri, and al-Baghawi says most commentators hold this view. Abu l-'Aliya, as al-Qurtubi gives him, points to a narrower mixture. They said Muhammad ﷺ is sent, but to others: their admission that he was sent was true, and their denial that he was sent to them was false. Muqatil, in al-Baghawi, says they admitted part of his description and concealed the rest.",
+            "bn": "তাবারীর বর্ণনায় মুজাহিদের ব্যাখ্যা: ইহুদি ও খ্রিস্টধর্মকে ইসলামের সঙ্গে মিশিয়ো না। ইবন কাসীর একই কথা আনেন কাতাদা থেকে, আর হাসান বসরী থেকে আনেন কাছাকাছি কথা। বাগাভী বলেন, বেশির ভাগ তাফসীরকার এ মতেরই। কুরতুবীর বর্ণনায় আবুল আলিয়া আরও নির্দিষ্ট একটি মিশ্রণের কথা বলেন। তারা বলত, মুহাম্মাদ ﷺ নবী হয়ে এসেছেন ঠিকই, তবে অন্যদের জন্য। তাঁকে পাঠানো হয়েছে, এ স্বীকারোক্তি ছিল সত্য। তাদের কাছে পাঠানো হয়নি, এ অস্বীকার ছিল মিথ্যা। বাগাভীর বর্ণনায় মুকাতিল বলেন, তারা তাঁর বৈশিষ্ট্যের কিছুটা মেনে নিয়েছিল, বাকিটা চেপে গিয়েছিল।"
+          },
+          {
+            "en": "At-Tabari raises the obvious question: how could people who disbelieved mix truth with anything? His answer is that some among them were hypocrites who professed faith in the Prophet ﷺ while hiding disbelief, and most of them said he was a prophet sent to others. Al-Qurtubi judges Ibn 'Abbas's reading the most correct, because it is general and takes in every other view. That is his own weighing, not a verdict this page can give.",
+            "bn": "তাবারী একটা স্বাভাবিক প্রশ্ন তোলেন: যারা ঈমানই আনেনি, তারা সত্যের সঙ্গে কী মেশাবে? তাঁর উত্তর, তাদের মধ্যে কিছু মুনাফিক ছিল, যারা মুখে নবী ﷺ-কে মানত আর ভেতরে কুফর লুকিয়ে রাখত। আর তাদের বেশির ভাগ বলত, তিনি নবী ঠিকই, তবে অন্যদের জন্য পাঠানো। কুরতুবী ইবন আব্বাসের ব্যাখ্যাকেই সবচেয়ে সঠিক মনে করেন, কারণ তা ব্যাপক, বাকি সব মত তার ভেতরে এসে যায়। এটা তাঁর নিজের বিচার, এ লেখা কোনো রায় দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ban or a Charge",
+          "bn": "নিষেধ, নাকি অভিযোগ"
+        },
+        "p": [
+          {
+            "en": "Then wa taktumu al-haqqa. At-Tabari sets out two readings of the verb. In the first it shares the mood of the prohibition, so the verse forbids two acts: do not mix, and do not conceal. This, he says, is the reading of Ibn 'Abbas. In the second the verb breaks away from the prohibition and states what they were already doing: do not mix the truth with falsehood while you conceal it. This follows Abu l-'Aliya and Mujahid.",
+            "bn": "তারপর ওয়া তাকতুমুল হাক্কা। ক্রিয়াটি পড়ার দুটি পথ তাবারী দেখান। প্রথম পথে ক্রিয়াটি নিষেধের ব্যাকরণগত রূপই নেয়, তখন আয়াত দুটি কাজই নিষেধ করে: মিশিয়ো না, আর লুকিয়ো না। তিনি বলেন, এটি ইবন আব্বাসের পাঠ। দ্বিতীয় পথে ক্রিয়াটি নিষেধ থেকে আলাদা হয়ে যায়, হয়ে ওঠে তারা আগে থেকেই যা করছিল তার বিবরণ: তোমরা সত্য গোপন করছ, এ অবস্থায় সত্যকে মিথ্যার সঙ্গে মিশিয়ো না। এটি আবুল আলিয়া ও মুজাহিদের মত।"
+          },
+          {
+            "en": "At-Tabari shows the second pattern with a line of poetry: do not forbid a trait while you yourself do the like; the shame on you, if you do it, is great. Ibn Kathir allows both readings, and adds from az-Zamakhshari that the codex of Ibn Mas'ud (RA) reads wa taktumuna, in the state of your concealing. On either reading the two acts sit close together. A mixture of true and false holds only for as long as the clear version stays out of sight.",
+            "bn": "দ্বিতীয় গঠনটা বোঝাতে তাবারী একটি কবিতার চরণ আনেন: যে স্বভাব থেকে অন্যকে নিষেধ করো, নিজেই যদি তা করো, তবে সে লজ্জা তোমার জন্য বড় লজ্জা। ইবন কাসীর দুই পাঠই মেনে নেন। যামাখশারীর বরাতে তিনি যোগ করেন, ইবন মাসঊদ (রাঃ)-এর মুসহাফে আছে ওয়া তাকতুমূন, অর্থাৎ গোপন করতে করতে। যে পাঠই ধরা হোক, কাজ দুটো পাশাপাশি থাকে। সত্য আর মিথ্যার মিশ্রণ টিকে থাকে ততক্ষণই, যতক্ষণ পরিষ্কার সত্যটা চোখের আড়ালে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Concealed by Those Who Knew",
+          "bn": "যারা জানত, তারাই লুকাল"
+        },
+        "p": [
+          {
+            "en": "What was concealed? At-Tabari and Ibn Kathir carry Ibn 'Abbas through Ibn Ishaq: do not conceal your knowledge of My Messenger and what he brought, which you find written in the books in your hands. Mujahid says they concealed Muhammad ﷺ while finding him written in the Torah and the Injil; as-Suddi says the truth here is Muhammad ﷺ himself. The Muyassar names it: the clear description of the Prophet ﷺ in their own books.",
+            "bn": "গোপন করা হয়েছিল কী? তাবারী ও ইবন কাসীর ইবন ইসহাকের সূত্রে ইবন আব্বাসের কথা আনেন: আমার রাসূল আর তিনি যা এনেছেন, সে সম্পর্কে তোমাদের জ্ঞান গোপন কোরো না, অথচ তোমাদের হাতের কিতাবে তোমরা তা লেখা পাও। মুজাহিদ বলেন, তারা মুহাম্মাদ ﷺ-কে গোপন করত, যদিও তাওরাত ও ইনজীলে তাঁর কথা লেখা দেখত। সুদ্দী বলেন, এখানে সত্য মানে মুহাম্মাদ ﷺ নিজেই। মুয়াসসার স্পষ্ট করে বলে: তাদের নিজেদের কিতাবে নবী ﷺ-এর পরিষ্কার বর্ণনা।"
+          },
+          {
+            "en": "Al-Qurtubi relays from Muhammad ibn Sirin that a band of Harun's (AS) descendants, carriers of the Torah, settled in Yathrib hoping for the coming prophet, and their grandsons met him and disbelieved while recognising him. He gives it without a chain, so it stands here only as his report. On wa antum ta'lamun he is careful: Allah did not testify to their knowledge, but forbade hiding what they knew. A sin done knowingly, he says, weighs more; the knower is more disobedient than the ignorant.",
+            "bn": "কুরতুবী মুহাম্মাদ ইবন সীরীন থেকে একটি বর্ণনা আনেন। হারুন (আঃ)-এর বংশের একদল লোক, যারা তাওরাতের ধারক ছিল, আগত নবীর আশায় ইয়াসরিবে বসতি গড়েছিল। তাদের নাতিরা তাঁকে পেল, চিনল, তবু অস্বীকার করল। কুরতুবী এটি কোনো সনদ ছাড়াই আনেন, তাই এখানে তা শুধু তাঁর বর্ণনা হিসেবেই থাকল। ওয়া আনতুম তা'লামূন নিয়ে তিনি সাবধানী কথা বলেন। আল্লাহ তাদের জ্ঞানের সাক্ষ্য দেননি, যা তারা জানত তা লুকাতে নিষেধ করেছেন। তাঁর মতে জেনেশুনে করা গুনাহ বেশি ভারী, আর জানা লোক অজ্ঞের চেয়ে বড় নাফরমান।"
+          },
+          {
+            "en": "As-Sa'di widens the lens to everyone who carries knowledge. The task of the learned, he writes, is to sift the truth and show it, so the guided find the way, the strayed return, and the proof stands against the obstinate. Whoever does this is among the successors of the messengers. Whoever knowingly mixes truth with falsehood, and hides what he was told to show, is among the callers to Hell, since people follow their scholars in religion. So choose, he says, one of the two states.",
+            "bn": "সা'দী দৃষ্টিটা ছড়িয়ে দেন জ্ঞানের প্রত্যেক বাহকের দিকে। তিনি লেখেন, ইলমের অধিকারীদের কাজই হলো সত্যকে বেছে আলাদা করা আর প্রকাশ করা। তাতে হিদায়াতপ্রত্যাশীরা পথ পায়, পথহারারা ফিরে আসে, আর জেদি লোকদের বিরুদ্ধে প্রমাণ দাঁড়িয়ে যায়। যে এ কাজ করে, সে রাসূলদের উত্তরসূরিদের একজন। আর যে জেনেশুনে সত্যকে মিথ্যার সঙ্গে মেশায়, প্রকাশ করার আদেশ পেয়েও লুকিয়ে রাখে, সে জাহান্নামের দিকে ডাকা লোকদের একজন। কারণ দ্বীনের ব্যাপারে মানুষ তাদের আলেমদেরই অনুসরণ করে। তাই তিনি বলেন, দুই অবস্থার একটি নিজের জন্য বেছে নাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned Toward the Rows",
+          "bn": "কাতারের দিকে ফেরার ডাক"
+        },
+        "p": [
+          {
+            "en": "Wa aqimu al-salata wa atu al-zakata warka'u ma'a al-raki'in: establish the prayer, give the zakah, and bow with those who bow. Muqatil, in Ibn Kathir, reads it as said to the People of the Book: pray with the Prophet ﷺ, pay him the zakah, bow with those who bow from his community, and be among them. At-Tabari reports that the Jewish rabbis and the hypocrites bid people pray and give zakah without doing either. The next verse, 2:44, asks: do you order righteousness of the people and forget yourselves?",
+            "bn": "ওয়া আকীমুস সালাতা ওয়া আতুয যাকাতা ওয়ারকাঊ মাআর রাকিঈন: নামায কায়েম করো, যাকাত দাও, আর রুকূকারীদের সঙ্গে রুকূ করো। ইবন কাসীরের বর্ণনায় মুকাতিল বলেন, কথাটা আহলে কিতাবকে বলা। নবী ﷺ-এর সঙ্গে নামায পড়ো, যাকাত তাঁর হাতে দাও, তাঁর উম্মতের রুকূকারীদের সঙ্গে রুকূ করো, তাদের দলভুক্ত হও। তাবারীর বর্ণনায় ইহুদিদের আলেমরা আর মুনাফিকরা মানুষকে নামায ও যাকাতের আদেশ দিত, অথচ নিজেরা করত না। পরের আয়াত ২:৪৪ প্রশ্ন করে: তোমরা কি মানুষকে সৎকাজের আদেশ দাও আর নিজেদের ভুলে যাও?"
+          },
+          {
+            "en": "At-Tabari calls the verse a summons to repent, enter Islam with the Muslims and submit, sent after the proofs were plain and the favours recalled, as a kindness and to leave no excuse. Iqamah, Ma'arif al-Qur'an explains, is making a thing straight and keeping it firmly in place; with prayer it means praying steadfastly, in the set form and at the set times. Al-Baghawi says the five prayers with their times and limits; as-Sa'di says outwardly and inwardly.",
+            "bn": "তাবারীর মতে এ আয়াত তওবার ডাক, মুসলমানদের সঙ্গে ইসলামে প্রবেশ করে আনুগত্যে মাথা নোয়ানোর ডাক। ডাকটা এসেছে প্রমাণ স্পষ্ট হওয়ার পর, অনুগ্রহের কথা মনে করিয়ে দেওয়ার পর, দয়া হিসেবে আর কোনো অজুহাত বাকি না রাখতে। মাআরিফুল কুরআন বলে, ইকামাহ মানে কোনো জিনিস সোজা করা, নিজের জায়গায় মজবুত করে রাখা। নামাযের সঙ্গে মিলে এর অর্থ নির্ধারিত রূপে, নির্ধারিত সময়ে, অবিচলভাবে নামায আদায় করা। বাগাভী বলেন, পাঁচ ওয়াক্ত নামায তার সময় ও সীমারেখাসহ। সা'দী বলেন, বাইরে ও ভেতরে দুই দিকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Growth, Cleansing, or Obedience",
+          "bn": "বৃদ্ধি, পবিত্রতা, নাকি আনুগত্য"
+        },
+        "p": [
+          {
+            "en": "The commentators read the root of zakah two ways. At-Tabari says its origin is growth: one says zaka al-zar' when a crop yields much. Or it is called zakah because it purifies the wealth that remains and frees it from what is owed to others, as in nafsan zakiyyatan, a pure soul, in 18:74. He prefers this second sense while accepting the first. Al-Baghawi finds both present. Al-Qurtubi adds a third: good praise, as when a judge vouches for a witness.",
+            "bn": "যাকাত শব্দের মূলকে তাফসীরকারেরা দুইভাবে পড়েন। তাবারী বলেন, এর আদি অর্থ বৃদ্ধি। ফসল বেশি হলে আরবিতে বলা হয় যাকায যার'। আবার একে যাকাত বলা হতে পারে এ কারণে যে, তা বাকি সম্পদকে পবিত্র করে, অন্যের পাওনার দায় থেকে মুক্ত করে। যেমন ১৮:৭৪ আয়াতে নাফসান যাকিয়্যাহ, নিষ্পাপ পবিত্র প্রাণ। প্রথম অর্থ মেনে নিয়েও তাবারী দ্বিতীয়টিকেই বেশি পছন্দ করেন। বাগাভীর মতে দুই অর্থই এতে আছে। কুরতুবী তৃতীয় একটি মত আনেন: সুনাম, যেমন কাজী কোনো সাক্ষীর সততার সাক্ষ্য দেন।"
+          },
+          {
+            "en": "Which zakah is meant? Al-Qurtubi gives the obligatory zakah, paired with prayer, as the view of most scholars, beside Malik's view, heard by Ibn al-Qasim, that it is the charity of breaking the fast. Ibn Kathir carries that reading from al-Harith al-'Ukli, and from Ibn 'Abbas that zakah here means obedience to Allah and sincerity. The views stand side by side. As-Sa'di notes that, joined to faith, these commands gather sincerity to the One worshipped, kindness to His servants, and worship of heart, body and wealth.",
+            "bn": "এখানে কোন যাকাত বোঝানো হয়েছে? কুরতুবী বলেন, বেশির ভাগ আলেমের মতে ফরয যাকাত, কারণ তা নামাযের সঙ্গে জোড়া বেঁধে এসেছে। পাশাপাশি তিনি আনেন ইমাম মালিকের মত, যা ইবনুল কাসিম তাঁর কাছ থেকে শুনেছেন: এটা সাদাকাতুল ফিতর। ইবন কাসীর একই মত আনেন হারিস উকলী থেকে। আর ইবন আব্বাস থেকে আনেন, এখানে যাকাত মানে আল্লাহর আনুগত্য ও ইখলাস। মতগুলো পাশাপাশিই থাকল। সা'দী দেখান, ঈমানের সঙ্গে মিলে এ আদেশগুলো এক করে মাবুদের প্রতি ইখলাস, তাঁর বান্দাদের প্রতি সদাচার, আর অন্তর, শরীর ও সম্পদের ইবাদত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer With a Bow",
+          "bn": "রুকূওয়ালা নামায"
+        },
+        "p": [
+          {
+            "en": "Why name the prayer by its bowing? Al-Baghawi gives two reasons: ruku' is a pillar of the prayer, and the prayer of the Jews had no ruku', so it is as if they were told to pray a prayer that has a bow in it. Ma'arif al-Qur'an says the same, that the prayer ordained for the Israelites had prostration but not this bowing. Al-Qurtubi records that reason under 'it is said', beside the view of a group that a pillar of prayer is named for the whole.",
+            "bn": "নামাযকে রুকূর নামে ডাকা হলো কেন? বাগাভী দুটি কারণ দেন। রুকূ নামাযের একটি রুকন। আর ইহুদিদের নামাযে রুকূ ছিল না, তাই যেন বলা হলো: রুকূওয়ালা নামায পড়ো। মাআরিফুল কুরআনও একই কথা বলে: বনী ইসরাঈলের জন্য নির্ধারিত নামাযে সিজদা ছিল, কিন্তু এই রুকূ ছিল না। কুরতুবী কারণটি আনেন 'বলা হয়' কথাটি জুড়ে। সেই সঙ্গে আনেন আরেক দলের মত: নামাযের একটি রুকনের নামে পুরো নামাযকে ডাকা হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi notes that naming the whole by a part is not peculiar to ruku': qur'an al-fajr in 17:78 means the dawn prayer. At-Tabari reads ruku' by its root sense, submission to Allah in obedience. As-Sa'di draws a ruling: naming an act of worship by one of its parts shows that the part is obligatory within it. Ibn Kathir widens the phrase: be with the believers in the best of their deeds, and the most particular and complete of those is the prayer.",
+            "bn": "কুরতুবী মনে করিয়ে দেন, অংশের নামে পুরোটাকে ডাকা কেবল রুকূর বেলায় নয়। ১৭:৭৮ আয়াতে কুরআনাল ফাজর মানে ফজরের নামায। তাবারী রুকূকে পড়েন তার মূল অর্থে: আনুগত্যের সঙ্গে আল্লাহর সামনে নত হওয়া। সা'দী এখান থেকে একটি বিধান বের করেন। কোনো ইবাদতকে তার কোনো অংশের নামে ডাকলে বোঝা যায়, অংশটি তাতে ফরয। ইবন কাসীর অর্থটা আরও ছড়িয়ে দেন: মুমিনদের সবচেয়ে উত্তম আমলে তাদের সঙ্গী হও, আর তার মধ্যে সবচেয়ে বিশেষ ও পূর্ণ হলো নামায।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Standing Among Those Who Bow",
+          "bn": "রুকূকারীদের কাতারে দাঁড়ানো"
+        },
+        "p": [
+          {
+            "en": "Ma'a, with, implies togetherness, al-Qurtubi says. Ibn Kathir notes that many scholars take the verse as proof that congregational prayer is obligatory, and as-Sa'di reads in it the command to pray in congregation. Al-Qurtubi sets out the disagreement: most hold it an emphasised sunna; some a communal duty, which Ibn 'Abd al-Barr calls sound; Dawud an individual duty like the Friday prayer, a view also given for 'Ata', Ahmad and Abu Thawr. This page leaves the ruling to the jurists.",
+            "bn": "কুরতুবী বলেন, মাআ, অর্থাৎ সঙ্গে, শব্দটি একত্রে থাকা বোঝায়। ইবন কাসীর জানান, অনেক আলেম এ আয়াতকে জামাআত ওয়াজিব হওয়ার দলিল ধরেন। সা'দীও এতে জামাআতে নামাযের আদেশ পড়েন। কুরতুবী মতভেদটা সাজিয়ে দেন। বেশির ভাগের মতে এটি সুন্নাতে মুআক্কাদা। কারও মতে ফরযে কিফায়া, আর ইবন আবদিল বার একে সঠিক মত বলেছেন। দাউদের মতে জুমুআর মতোই প্রত্যেকের ওপর আলাদা ফরয, আর আতা, আহমাদ ও আবু সাওরের মতও তা-ই বলে উল্লেখ আছে। বিধানের ফয়সালা এ লেখা ফকীহদের হাতেই রাখছে।"
+          },
+          {
+            "en": "Al-Qurtubi brings the hadith of the blind man, which Muslim records (653) from Abu Hurayra (RA): 'There came to the Messenger of Allah ﷺ a blind man and said: Messenger of Allah, I have no one to guide me to the mosque. He, therefore, asked Allah's Messenger ﷺ permission to say prayer in his house. He granted him permission. Then when the man turned away he called him and said: Do you hear the call to prayer? He said: Yes. He said: Respond to it.' Muslim places it in his Sahih and adds no separate grading.",
+            "bn": "কুরতুবী অন্ধ লোকটির হাদীস আনেন, যা মুসলিম (৬৫৩) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেছেন: এক অন্ধ লোক রাসূলুল্লাহ ﷺ-এর কাছে এসে বললেন, হে আল্লাহর রাসূল, আমাকে মসজিদে নিয়ে যাওয়ার মতো কেউ নেই। তাই তিনি রাসূলুল্লাহ ﷺ-এর কাছে ঘরে নামায পড়ার অনুমতি চাইলেন। তিনি তাঁকে অনুমতি দিলেন। লোকটি যখন ফিরে যাচ্ছিলেন, তিনি তাঁকে ডেকে বললেন, তুমি কি নামাযের আযান শুনতে পাও? তিনি বললেন, হ্যাঁ। তিনি বললেন, তাহলে সাড়া দাও। মুসলিম এটি তাঁর সহীহ গ্রন্থে রেখেছেন, আলাদা কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "Muslim also records from Ibn 'Umar (RA) that prayer in congregation is twenty-seven degrees more excellent than prayer said alone (650), and from Abu Hurayra a version with twenty-five (649). Al-Qurtubi relays other reports, among them a stern warning, given from Abu Dawud, to men who prayed at home without cause; they are named here, not quoted. Muslim (654) records Ibn Mas'ud (RA) recalling that in their day none stayed away but a known hypocrite or the sick.",
+            "bn": "মুসলিম (৬৫০) ইবন উমার (রাঃ) থেকেও বর্ণনা করেছেন, জামাআতের নামায একা পড়া নামাযের চেয়ে সাতাশ স্তর বেশি মর্যাদার। আবু হুরায়রা থেকে তাঁর বর্ণনায় (৬৪৯) সংখ্যাটি পঁচিশ। কুরতুবী আরও কিছু বর্ণনা আনেন, যেমন বিনা ওজরে ঘরে নামায পড়া লোকদের প্রতি কঠোর হুঁশিয়ারি, যা তিনি আবু দাউদ থেকে দেন। এখানে এগুলোর শুধু উল্লেখ থাকল, উদ্ধৃতি নয়। মুসলিম (৬৫৪) ইবন মাসঊদ (রাঃ)-এর স্মৃতিচারণ এনেছেন: তাঁদের সময়ে পরিচিত মুনাফিক বা অসুস্থ ছাড়া কেউ জামাআত থেকে দূরে থাকত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verse Turned on Me",
+          "bn": "আয়াতের আয়না নিজের দিকে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. As the commentators read them, these verses address the rabbis and the hypocrites among the Children of Israel in the Prophet's ﷺ time, and describe what they did. They license nothing against any living person or community, and give no ground for doubting anyone's honesty because of descent or faith. Ma'arif al-Qur'an, on 2:42, relays a long account, credited to al-Qurtubi citing ad-Darimi, of Abu Hazim advising the caliph Sulayman ibn 'Abd al-Malik and reciting 3:187. It is mentioned here only as Ma'arif's report.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাফসীরকারদের পাঠে এ আয়াত দুটি নবী ﷺ-এর সময়ের বনী ইসরাঈলের আলেম ও মুনাফিকদের সম্বোধন করে, আর তারা যা করেছিল তার বর্ণনা দেয়। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। বংশ বা ধর্ম দেখে কারও সততায় সন্দেহ করার ভিত্তিও এখানে নেই। মাআরিফুল কুরআন ২:৪২ আয়াতের আলোচনায় একটি দীর্ঘ ঘটনা আনে, যার সূত্র হিসেবে কুরতুবী ও দারিমীর নাম দেয়। তাতে আবু হাযিম খলিফা সুলাইমান ইবন আবদিল মালিককে উপদেশ দেন এবং ৩:১৮৭ আয়াত তিলাওয়াত করেন। এটি এখানে শুধু মাআরিফের বর্ণনা হিসেবেই উল্লেখ করা হলো।"
+          },
+          {
+            "en": "The verse is safest read as a mirror. As-Sa'di's two states are open to anyone who knows something others need. A half-truth told to win a point, a silence kept to avoid a cost, a fact folded into a story until no one can find it: these are small versions of the same act. The cure the verses give is not only to speak but to stand, in the prayer, in the giving, in the row. The verses after, 2:45 and 2:46, name the help for that.",
+            "bn": "আয়াতটি সবচেয়ে নিরাপদে পড়া যায় আয়না হিসেবে। অন্যের দরকারি কোনো জ্ঞান যার কাছে আছে, সা'দীর বলা দুই অবস্থা তার সামনেই খোলা। তর্কে জেতার জন্য আধা-সত্য বলা, ক্ষতির ভয়ে চুপ থাকা, কোনো তথ্যকে গল্পের ভাঁজে এমনভাবে গুঁজে দেওয়া যাতে কেউ আর খুঁজে না পায়, এসবই একই কাজের ছোট ছোট রূপ। আয়াত দুটি যে প্রতিকার দেয়, তা শুধু মুখ খোলা নয়, দাঁড়ানোও: নামাযে, দানে, কাতারে। পরের ২:৪৫ ও ২:৪৬ আয়াত জানায়, এর জন্য সাহায্য কোথায়।"
+          }
+        ]
+      }
+    ]
+  },
   "2:45-46": {
     "sections": [
       {

@@ -41505,6 +41505,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A promise kept only while it is easy was never truly believed; let faith, not convenience, be what holds your word to Allah and to people.",
     "lessonBn": "যে কথা কেবল সহজ থাকা পর্যন্ত রাখা হয়, তাতে আসলে বিশ্বাস ছিল না। আল্লাহ ও মানুষকে দেওয়া আপনার কথা ধরে রাখুক ঈমান, সুবিধা নয়।"
+  },
+  "2:42-43": {
+    "reflectionEn": "Two verses, three commands, and between them a whole way of standing before Allah. The first forbids two things: dressing the truth in falsehood until no one can tell them apart, and keeping the truth hidden while knowing it. The second opens a door: establish the prayer, give the zakah, and bow with those who bow. Read together, they ask whether what I know is matched by what I say and what I do. A half-truth is rarely a full lie; usually it is a true sentence with the awkward part left out, and silence can do the same work. Who came away from my words this week with the wrong picture, and what did I know but choose not to say?",
+    "reflectionBn": "দুই আয়াত, তিনটি আদেশ, আর তার মাঝখানে আল্লাহর সামনে দাঁড়ানোর গোটা একটা পথ। প্রথম আয়াত দুটি জিনিস নিষেধ করে। সত্যকে মিথ্যার পোশাক পরিয়ে এমনভাবে মেশানো, যাতে কেউ আর আলাদা করে চিনতে না পারে। আর জেনেশুনে সত্য চেপে রাখা। দ্বিতীয় আয়াত একটা দরজা খুলে দেয়: নামায কায়েম করো, যাকাত দাও, রুকূকারীদের সঙ্গে রুকূ করো। দুটো একসঙ্গে পড়লে প্রশ্ন জাগে, আমি যা জানি, আমার কথা আর কাজ কি তার সঙ্গে মেলে? আধা-সত্য সাধারণত পুরো মিথ্যা নয়। বেশির ভাগ সময় তা একটা সত্য বাক্যই, শুধু অস্বস্তিকর অংশটুকু বাদ পড়েছে। চুপ থাকাও একই কাজ করতে পারে। এ সপ্তাহে আমার কথা শুনে কে ভুল ধারণা নিয়ে ফিরেছে? আর কোন কথা জেনেও আমি বলিনি?",
+    "pointsEn": [
+      "Where have I set a true statement beside a convenient falsehood, so that the listener came away with the wrong picture?",
+      "What do I know to be right that I have kept quiet about, because saying it would cost me something?",
+      "Does knowing better make me more careful, or only better at explaining myself?",
+      "Is my prayer something I establish, on time and with all its parts, or something I get through?",
+      "Whose rows have I quietly stopped standing in, and what would it take to return to them?"
+    ],
+    "pointsBn": [
+      "কোথায় আমি একটা সত্য কথার পাশে সুবিধামতো একটা মিথ্যা বসিয়ে দিয়েছি, যাতে শ্রোতা ভুল ছবি নিয়ে ফিরে গেছে?",
+      "কোন কথা সঠিক বলে জানি, অথচ বললে কিছু হারাতে হবে বলে চুপ করে আছি?",
+      "বেশি জানা কি আমাকে বেশি সাবধান করেছে, নাকি শুধু নিজের পক্ষে সাফাই গাইতে বেশি পটু করেছে?",
+      "আমার নামায কি সময়মতো, সব অঙ্গ পূর্ণ করে কায়েম করা নামায, নাকি কোনোমতে সেরে ফেলার একটা কাজ?",
+      "কোন কাতার থেকে আমি চুপচাপ সরে এসেছি, আর সেখানে ফিরে যেতে আমার কী করা দরকার?"
+    ],
+    "lessonEn": "Keep the truth clean of falsehood and say what you know; then stand with those who pray, give what is due, and bow with them.",
+    "lessonBn": "সত্যকে মিথ্যা থেকে আলাদা রাখুন, যা জানেন তা বলুন; তারপর নামাযিদের সঙ্গে দাঁড়ান, পাওনা আদায় করুন, তাদের সঙ্গে রুকূ করুন।"
   }
 };
 
