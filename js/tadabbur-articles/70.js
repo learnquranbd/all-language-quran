@@ -1775,6 +1775,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "70:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Honoured, a Turn",
+          "bn": "সম্মানিতদের পরেই মোড়"
+        },
+        "p": [
+          {
+            "en": "The long portrait in Surah al-Ma'arij comes to rest at 70:35: those people will be in gardens, honoured. Before that line the surah named the ones who keep up their prayer, who know the right of the asker and the deprived, who guard their chastity, keep their trusts and promises, stand by their testimonies and guard their prayers. This collection takes up several of those clauses on their own pages, among them 70:30, 70:32 and 70:34. Then, without a pause, the surah turns to another group.",
+            "bn": "সূরা মাআরিজের দীর্ঘ ছবিটা এসে থামে ৭০:৩৫ আয়াতে: তারাই থাকবে জান্নাতে, সম্মানিত হয়ে। তার আগে সূরাটি একে একে নাম নিয়েছে তাদের, যারা নামায কায়েম রাখে, প্রার্থী ও বঞ্চিতের হক চেনে, লজ্জাস্থান হেফাজত করে, আমানত ও ওয়াদা রক্ষা করে, সাক্ষ্যে অটল থাকে আর নামাযে যত্নবান থাকে। এর কয়েকটি অংশ এই সংকলনের আলাদা পাতায় এসেছে, যেমন ৭০:৩০, ৭০:৩২ ও ৭০:৩৪। এরপর কোনো বিরতি ছাড়াই সূরা ফিরে তাকায় আরেক দলের দিকে।"
+          },
+          {
+            "en": "The turn takes five Arabic words: fa-mali alladhina kafaru qibalaka muhti'in. So what is the matter with those who disbelieve, before you, hastening? It comes as a question, but Ibn Kathir opens his comment by saying that Allah speaks here in censure of the disbelievers. The verse names no one. It describes a posture, near the Messenger ﷺ and in a hurry, and asks what lies behind it. Placed straight after the honoured, it invites a comparison that it leaves the listener to draw.",
+            "bn": "মোড়টা মাত্র পাঁচটি আরবি শব্দে: ফামালিল্লাযীনা কাফারূ কিবালাকা মুহতিঈন। কাফিরদের হলো কী যে তারা তোমার সামনে এমন ছুটোছুটি করছে? বাক্যটা প্রশ্নের আকারে, কিন্তু ইবন কাসীর তাঁর ব্যাখ্যা শুরুই করেন এই বলে যে আল্লাহ এখানে কাফিরদের নিন্দা করছেন। আয়াত কারও নাম নেয় না। সে শুধু একটা ভঙ্গি দেখায়: রাসূল ﷺ-এর কাছেই, অথচ তাড়াহুড়োয়। তারপর জানতে চায়, এর পেছনে কী আছে। সম্মানিতদের ঠিক পরেই প্রশ্নটা বসেছে, তুলনাটা টানার ভার শ্রোতার উপর ছেড়ে দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Has Come Over Them",
+          "bn": "এদের হয়েছেটা কী"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi explains fa-mali as fa-ma bal, what is the state of those who disbelieve, and sets it beside 74:49, fa-ma lahum 'ani t-tadhkirati mu'ridin, what is with them, turning from the reminder? Ibn Kathir paraphrases: what is with these disbelievers who are with you, O Muhammad? Al-Qurtubi glosses qibalaka as towards you, and notes that muhti'in stands in the accusative as a hal, a word describing their state at that moment. The grammar is light, but it already divides at a single point: with you, or towards you.",
+            "bn": "বাগাভী ফামালি-র ব্যাখ্যা দেন ফামা বাল দিয়ে, অর্থাৎ কাফিরদের অবস্থাটা কী। পাশে রাখেন ৭৪:৪৯: ফামা লাহুম আনিত তাযকিরাতি মু'রিদীন, তাদের কী হলো যে উপদেশ থেকে মুখ ফিরিয়ে নিচ্ছে? ইবন কাসীর নিজের ভাষায় বলেন: হে মুহাম্মাদ, তোমার কাছে থাকা এই কাফিরদের কী হলো? কুরতুবী কিবালাকা-র অর্থ করেন তোমার দিকে। তিনি আরও জানান, মুহতিঈন শব্দটি হাল হিসেবে মানসূব, মানে সেই মুহূর্তে তাদের অবস্থার বর্ণনা। ব্যাকরণ হালকা, তবু এখানেই প্রথম ভাগাভাগি: তোমার কাছে, নাকি তোমার দিকে।"
+          },
+          {
+            "en": "As-Sa'di introduces the verse in a single line: Allah says this making plain the self-delusion of the disbelievers, and muhti'in means hurrying. He gives the word no direction. The delusion he names becomes visible soon after, in 70:38. Al-Muyassar, which reads 70:36 to 70:39 as one passage, opens with a question of its own: what motive drove these disbelievers to come towards you, O Messenger, at such speed? The commentators agree that something is wrong here; they do not agree on what the hurry was.",
+            "bn": "সা'দী এক লাইনে আয়াতটির পরিচয় দেন: আল্লাহ এখানে কাফিরদের আত্মপ্রবঞ্চনা স্পষ্ট করে দিচ্ছেন, আর মুহতিঈন মানে দ্রুতগামী। শব্দটাকে তিনি কোনো দিক দেন না। যে আত্মপ্রবঞ্চনার কথা তিনি বলেন, তা চোখে পড়ে একটু পরেই, ৭০:৩৮-এ। মুয়াসসার ৭০:৩৬ থেকে ৭০:৩৯ একসঙ্গে পড়ে, আর শুরু করে নিজের একটা প্রশ্ন দিয়ে: হে রাসূল, কোন তাড়না এই কাফিরদের এত দ্রুত তোমার দিকে টেনে আনল? কোথাও যে গোলমাল আছে, তাফসীরকারেরা এ নিয়ে একমত। তাড়াহুড়োটা আসলে কী ছিল, সেখানে তাঁরা একমত নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Towards Him, Eyes Fixed",
+          "bn": "চোখ স্থির, তাঁর দিকেই"
+        },
+        "p": [
+          {
+            "en": "The first reading has them hurrying towards him. Al-Baghawi gives muhti'in as hastening, coming at you, stretching out their necks, keeping their gaze on you and peering in your direction. Al-Muyassar paints the same scene and carries it into the next verse: they come towards you quickly, necks stretched out to you, eyes turned on you, gathering at your right and your left in many circles and scattered groups, talking among themselves and marvelling. In this picture they are not absent at all. They are crowding in.",
+            "bn": "প্রথম পাঠে তারা ছুটে আসছে তাঁর দিকেই। বাগাভী মুহতিঈন-এর অর্থ দেন: দ্রুত এগিয়ে আসা, তোমার মুখোমুখি হওয়া, ঘাড় লম্বা করে বাড়িয়ে দেওয়া, তোমার উপর দৃষ্টি গেঁথে রাখা, তোমার দিকে উঁকি দেওয়া। মুয়াসসার একই দৃশ্য আঁকে, আর তা টেনে নেয় পরের আয়াতেও। তারা দ্রুত তোমার দিকে আসে, গলা বাড়িয়ে, চোখ তোমার উপর রেখে। তোমার ডানে-বাঁয়ে জড়ো হয় অনেক বৃত্তে, বিচ্ছিন্ন দলে দলে, নিজেদের মধ্যে কথা বলে আর অবাক হয়। এ ছবিতে তারা মোটেও দূরে নেই। তারা ভিড় করে আসছে।"
+          },
+          {
+            "en": "Al-Qurtubi begins with al-Akhfash, who glosses the word as hurrying and supports it with a line of verse that pairs muhti'in with hastening to listen. Then he gives the sense: what is wrong with them, that they hurry to you and sit all around you, yet do not act on what you command them? He adds two readings introduced with it is said. One: they hasten in denying you. The other: they hasten to hear from you so that they can find fault with you and mock you.",
+            "bn": "কুরতুবী শুরু করেন আখফাশকে দিয়ে। আখফাশ শব্দটির অর্থ করেন দ্রুতগামী, আর প্রমাণ হিসেবে আনেন একটি কবিতার চরণ, যেখানে মুহতিঈন এসেছে শোনার জন্য ছুটে আসার অর্থে। তারপর কুরতুবী অর্থটা বলেন এভাবে: তাদের কী হলো, তোমার কাছে ছুটে আসে, তোমার চারপাশ ঘিরে বসে, অথচ তুমি যা বলো তার উপর আমল করে না? এরপর 'বলা হয়েছে' কথাটি দিয়ে আরও দুটি পাঠ আনেন। একটিতে তারা ছুটছে তোমাকে মিথ্যা বলায়। অন্যটিতে তারা ছুটে আসে তোমার কথা শুনতে, যাতে তোমার দোষ ধরতে আর তোমাকে নিয়ে ঠাট্টা করতে পারে।"
+          },
+          {
+            "en": "He then gathers the glosses: the meanings are close, he says. Their state is hurrying at you, stretching out their necks, never taking their eyes off you, and that, he adds, is the look of an enemy. Al-Baghawi closes on the same note from the other side: Allah is saying, what is it with them, looking at you and sitting with you, when they draw no benefit from what they hear? On this reading the hurry is real, and so is the nearness. Neither reaches the heart.",
+            "bn": "এরপর কুরতুবী সব ব্যাখ্যা এক জায়গায় আনেন: অর্থগুলো কাছাকাছি। তাদের অবস্থা হলো তোমার দিকে ছুটে আসা, গলা বাড়িয়ে দেওয়া, তোমার উপর থেকে চোখ না সরানো। তিনি যোগ করেন, এ হলো শত্রুর চাহনি। বাগাভী অন্য দিক থেকে একই কথায় থামেন। আল্লাহ যেন বলছেন, এদের কী হলো, তোমার দিকে তাকিয়ে থাকে, তোমার কাছে বসে, অথচ যা শোনে তা থেকে কোনো উপকার নেয় না? এ পাঠে তাড়াহুড়োও সত্যি, কাছে থাকাও সত্যি। কোনোটাই অন্তর পর্যন্ত পৌঁছায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Away, Like Startled Donkeys",
+          "bn": "নাকি দূরে, ভীত গাধার মতো"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the hurry the other way. Allah, he says, is censuring the disbelievers of the Prophet's own time, who saw him, saw the guidance he was sent with and the dazzling miracles that supported him, and yet ran from him, broke away from him, and scattered right and left, band by band and party by party. He sets the verse beside 74:49 to 74:51: what is with them, turning from the reminder, as if they were startled donkeys fleeing from a lion? And this verse, he says, is like it.",
+            "bn": "ইবন কাসীর তাড়াহুড়োটা পড়েন উল্টো দিকে। তাঁর মতে আল্লাহ এখানে নবী ﷺ-এর সমকালীন কাফিরদের নিন্দা করছেন। তারা তাঁকে দেখেছে, যে হিদায়াত নিয়ে তিনি এসেছেন তা দেখেছে, যে চোখধাঁধানো মুজিযা দিয়ে আল্লাহ তাঁকে সাহায্য করেছেন তা-ও দেখেছে। এত কিছুর পরও তারা তাঁর কাছ থেকে পালিয়েছে, আলাদা হয়ে গেছে, ডানে-বাঁয়ে ছড়িয়ে পড়েছে দলে দলে, গোষ্ঠীতে গোষ্ঠীতে। তিনি আয়াতটি রাখেন ৭৪:৪৯ থেকে ৭৪:৫১-এর পাশে: তাদের কী হলো, উপদেশ থেকে মুখ ফেরায়, যেন তারা সিংহের ভয়ে পালানো ভীত গাধা? তাঁর ভাষায়, এ আয়াতও তেমনই।"
+          },
+          {
+            "en": "His gloss follows from that picture: muhti'in means hurrying, fleeing from you. For support he cites al-Hasan al-Basri, who said muhti'in means setting off, departing. His paraphrase of qibalaka matches: the disbelievers who are with you, at your side, which on his reading is the place they hurry away from rather than the place they hurry to. Al-Qurtubi records a gloss that leans the same way from 'Atiyya, who said muhti'in means turning away. Here the nearness is only a starting point.",
+            "bn": "এই ছবি থেকেই আসে তাঁর ব্যাখ্যা: মুহতিঈন মানে তোমার কাছ থেকে দ্রুত পালিয়ে যাওয়া। সমর্থনে তিনি আনেন হাসান বসরীর কথা, যিনি বলেছেন মুহতিঈন মানে রওনা হয়ে যাওয়া, চলে যাওয়া। কিবালাকা-র অর্থও তিনি সেভাবেই করেন: যে কাফিররা তোমার কাছে, তোমার পাশে আছে। তাঁর পাঠে এটা সেই জায়গা, যেখান থেকে তারা ছুটে সরে যায়, যেখানে ছুটে আসে না। কুরতুবী একই দিকে ঝোঁকা আরেকটি ব্যাখ্যা উল্লেখ করেন আতিয়্যা থেকে: মুহতিঈন মানে মুখ ফিরিয়ে নেওয়া। এ পাঠে কাছে থাকাটা শুধু যাত্রার শুরু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unblinking, Intent, or Departing",
+          "bn": "অপলক, অভিমুখী, নাকি বিদায়ী"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, in the text filed for this verse, lists the glosses with their chains. Qatada: muhti'in means 'amidin, making for something, intent on it. Ibn Zayd: the muhti' is the man who does not blink. Some Basran scholars of Arab speech: it means hurrying. Al-Hasan, through two chains from Qurra: setting off. Al-Qurtubi repeats Qatada's gloss and adds al-Kalbi's: looking at you in wonder. Ibn Kathir's English abridgement adds a gloss from al-'Awfi, reporting Ibn 'Abbas (RA): they are looking in your direction.",
+            "bn": "এ আয়াতের জন্য রাখা পাঠে তাবারী ব্যাখ্যাগুলো সনদসহ সাজিয়ে দেন। কাতাদা বলেন, মুহতিঈন মানে আমিদীন, কোনো কিছুর দিকে মনস্থির করে এগোনো। ইবন যায়দ বলেন, মুহতি সে, যে চোখের পলক ফেলে না। বসরার কিছু আরবি ভাষাবিদ বলেন, এর অর্থ দ্রুতগামী। কুররার মাধ্যমে দুটি সনদে হাসান বসরী বলেন: রওনা হয়ে যাওয়া। কুরতুবী কাতাদার ব্যাখ্যাটি আবার আনেন, আর যোগ করেন কালবীর কথা: বিস্ময়ে তোমার দিকে তাকিয়ে থাকা। ইবন কাসীরের ইংরেজি সংক্ষেপে আরেকটি আছে, আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে: তারা তোমার দিকে তাকিয়ে আছে।"
+          },
+          {
+            "en": "Most of these glosses fit either side, which is why the question stays open. Unblinking, staring, intent and hurrying all suit a crowd pressing in; setting off and turning away suit a crowd breaking up. Two directions remain. Al-Qurtubi, al-Baghawi and al-Muyassar have the disbelievers hurrying towards the Prophet ﷺ; Ibn Kathir has them hurrying away from him, citing al-Hasan. At-Tabari, in the portion fetched, reports the glosses without choosing. As-Sa'di says only hurrying. This article leaves the difference where the commentators leave it.",
+            "bn": "এর বেশির ভাগ ব্যাখ্যা দুই দিকেই খাটে, তাই প্রশ্নটা খোলা থাকে। অপলক তাকানো, চোখ গেঁথে রাখা, মনস্থির করে এগোনো, দ্রুত চলা, সবই মেলে ভিড় করে আসা মানুষের সঙ্গে। রওনা হওয়া আর মুখ ফেরানো মেলে ভেঙে ছড়িয়ে পড়া মানুষের সঙ্গে। দুটি দিক তাই টিকে থাকে। কুরতুবী, বাগাভী ও মুয়াসসারের মতে কাফিররা ছুটে আসছে নবী ﷺ-এর দিকে। ইবন কাসীরের মতে তারা ছুটে সরে যাচ্ছে তাঁর কাছ থেকে, প্রমাণ হিসেবে তিনি আনেন হাসান বসরীকে। যতটুকু পাঠ হাতে এসেছে, তাতে তাবারী ব্যাখ্যাগুলো জানান, কোনোটি বেছে নেন না। সা'দী শুধু বলেন দ্রুতগামী। এ লেখা পার্থক্যটা সেখানেই রেখে দেয়, যেখানে তাফসীরকারেরা রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Sat in That Ring",
+          "bn": "সেই বৃত্তে কারা বসত"
+        },
+        "p": [
+          {
+            "en": "The commentators also describe the group differently. Al-Qurtubi says the verse came down about a gathering of mocking hypocrites who would attend the Prophet ﷺ without believing in him. Al-Baghawi says it came down about a group of disbelievers who would gather around the Prophet ﷺ, listening to his words, mocking them and calling him a liar. Ibn Kathir speaks of the disbelievers of his time who saw him and his miracles. Al-Qurtubi himself calls the surah Makki by agreement. The attributions differ, and the article leaves them side by side.",
+            "bn": "দলটির পরিচয়ও তাফসীরকারেরা দেন ভিন্ন ভিন্নভাবে। কুরতুবী বলেন, আয়াতটি নাযিল হয়েছে ঠাট্টাকারী একদল মুনাফিক সম্পর্কে, যারা নবী ﷺ-এর মজলিসে হাজির হতো, অথচ তাঁর উপর ঈমান আনত না। বাগাভী বলেন, নাযিল হয়েছে একদল কাফির সম্পর্কে, যারা নবী ﷺ-এর চারপাশে জড়ো হয়ে তাঁর কথা শুনত, তা নিয়ে ঠাট্টা করত আর তাঁকে মিথ্যাবাদী বলত। ইবন কাসীর বলেন তাঁর সমকালীন সেই কাফিরদের কথা, যারা তাঁকে ও তাঁর মুজিযা দেখেছিল। কুরতুবী নিজেই সূরাটিকে সর্বসম্মতভাবে মাক্কী বলেন। বর্ণনাগুলো আলাদা, আর এ লেখা সেগুলো পাশাপাশিই রাখে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an's summary for this passage, which the source files under 70:1, says the disbelievers used to come to the Prophet ﷺ in groups, mocking the Muslims and denying the beliefs of Islam, Resurrection among them, while claiming, in an ironic way, that they would enter Paradise and enjoy its bliss. That summary reaches forward to 70:38 and 70:39. None of the commentaries fetched for this verse attaches a hadith to it, and none gives a report of its occasion beyond the one-line statements above.",
+            "bn": "মাআরিফুল কুরআনে এ অংশের যে সারসংক্ষেপ আছে, উৎসে তা রাখা হয়েছে ৭০:১-এর অধীনে। সেখানে বলা হয়েছে, কাফিররা দলে দলে নবী ﷺ-এর কাছে আসত, মুসলিমদের নিয়ে ঠাট্টা করত, পুনরুত্থানসহ ইসলামের আকীদাগুলো অস্বীকার করত। আবার ব্যঙ্গের সুরে দাবিও করত, তারা জান্নাতে যাবে, তার নিয়ামত ভোগ করবে। এ সারসংক্ষেপ সামনে গিয়ে ৭০:৩৮ ও ৭০:৩৯ ছুঁয়ে যায়। এ আয়াতের জন্য যেসব তাফসীর হাতে এসেছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করে না। ওপরের এক লাইনের বক্তব্যগুলোর বাইরে নাযিলের প্রেক্ষাপটের কোনো বর্ণনাও দেয় না।"
+          },
+          {
+            "en": "The verse describes particular people around the Prophet ﷺ in his own lifetime, the deniers and mockers who came near him and did not believe. It licenses nothing against any living person or community, and it gives no one the standing to call a present group hypocrites or to place anyone in that ring. The question it asks, what is the matter with them, was Allah's to ask about them. What a reader may fairly take from it is the question turned inward, about his own hurry and his own nearness.",
+            "bn": "আয়াতটি নবী ﷺ-এর জীবদ্দশায় তাঁর আশপাশের নির্দিষ্ট কিছু মানুষের কথা বলে: সেই অস্বীকারকারী ও ঠাট্টাকারীরা, যারা কাছে এসেছিল অথচ ঈমান আনেনি। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আজকের কোনো দলকে মুনাফিক বলার কিংবা কাউকে সেই বৃত্তে বসিয়ে দেওয়ার অধিকারও কাউকে দেয় না। এদের হলো কী, এ প্রশ্ন তাদের সম্পর্কে করার অধিকার ছিল আল্লাহর। পাঠক যা ন্যায্যভাবে নিতে পারেন, তা হলো প্রশ্নটা নিজের দিকে ফেরানো: আমার নিজের তাড়াহুড়ো, আমার নিজের কাছে থাকা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verses That Follow On",
+          "bn": "পরের আয়াতগুলোর দিকে"
+        },
+        "p": [
+          {
+            "en": "The question runs straight into 70:37: on the right and on the left, in scattered groups, 'izin. Under that word Ibn Kathir brings a report Muslim also records (430): Jabir ibn Samura (RA) says the Prophet ﷺ came out, saw them sitting in circles and said, How is it that I see you in separate groups? It concerns his Companions and the word 'izin, not this verse. Then 70:38 asks whether every one of them hopes to enter a garden of bliss, and 70:39 answers no, We created them from what they know.",
+            "bn": "প্রশ্নটা সরাসরি গিয়ে মেশে ৭০:৩৭-এ: ডানে আর বাঁয়ে, বিচ্ছিন্ন দলে দলে, ইযীন। এই শব্দের আলোচনায় ইবন কাসীর একটি বর্ণনা আনেন, যা মুসলিমও (৪৩০) বর্ণনা করেছেন। জাবির ইবন সামুরা (রাঃ) বলেন, নবী ﷺ বেরিয়ে এসে তাঁদের বৃত্ত করে বসে থাকতে দেখলেন এবং বললেন: কী ব্যাপার, তোমাদের বিচ্ছিন্ন দলে দলে দেখছি কেন? এটি সাহাবিদের নিয়ে এবং ইযীন শব্দ নিয়ে, এ আয়াত নিয়ে নয়। এরপর ৭০:৩৮ জানতে চায়, তাদের প্রত্যেকেই কি নিয়ামতভরা জান্নাতে ঢোকার আশা করে? আর ৭০:৩৯ জবাব দেয়: কক্ষনো না, আমি তাদের সৃষ্টি করেছি এমন কিছু থেকে, যা তারা জানে।"
+          },
+          {
+            "en": "That is where as-Sa'di's word, self-delusion, lands: people hurrying around the Messenger ﷺ, or away from him, who still expect the garden the honoured of 70:35 were promised. Ibn Kathir asks it outright: is this their hope, while they flee from the Messenger in aversion to the truth? The surah then swears by the Lord of the risings and settings in 70:40, and in 70:43 the deniers come out of the graves hastening on their Day, a rush that pairs with the hurry in this verse and is taken up on its own page.",
+            "bn": "সা'দীর শব্দটা, আত্মপ্রবঞ্চনা, এসে পড়ে ঠিক এখানে। যারা রাসূল ﷺ-এর চারপাশে ছুটোছুটি করে, কিংবা তাঁর কাছ থেকে ছুটে পালায়, তারাই আবার আশা করে সেই জান্নাত, যার প্রতিশ্রুতি ৭০:৩৫-এ সম্মানিতদের দেওয়া হয়েছে। ইবন কাসীর সোজাসুজি জিজ্ঞেস করেন: সত্যের প্রতি বিতৃষ্ণা নিয়ে রাসূল থেকে পালাতে পালাতে এটাই কি তাদের আশা? এরপর ৭০:৪০-এ সূরা শপথ করে উদয় ও অস্তের স্থানগুলোর রবের নামে। আর ৭০:৪৩-এ অস্বীকারকারীরা তাদের দিনে কবর থেকে বেরিয়ে আসে ছুটে ছুটে। সেই দৌড় এ দৌড়ের জোড়া, তার আলোচনা আছে আলাদা পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Close Enough to Hear",
+          "bn": "শোনার মতো কাছে"
+        },
+        "p": [
+          {
+            "en": "Whichever way the hurry ran, both readings agree on what was missing. On al-Qurtubi's and al-Baghawi's reading the people were near enough to hear every word, and still did not act on it or benefit from it. On Ibn Kathir's they had seen the guidance and the miracles, and still ran. Neither picture is about distance. The honoured of 70:22 to 70:35 are described by what they kept doing, prayer, giving, chastity, trusts, testimony. These people are described by where they stood and how fast they moved.",
+            "bn": "তাড়াহুড়ো যেদিকেই হোক, কী অনুপস্থিত ছিল, তা নিয়ে দুই পাঠই একমত। কুরতুবী ও বাগাভীর পাঠে মানুষগুলো এত কাছে ছিল যে প্রতিটি কথা শুনতে পেত, তবু তার উপর আমল করেনি, তা থেকে উপকারও নেয়নি। ইবন কাসীরের পাঠে তারা হিদায়াত আর মুজিযা দেখেছিল, তবু পালিয়েছে। কোনো ছবিই দূরত্বের কথা বলে না। ৭০:২২ থেকে ৭০:৩৫ পর্যন্ত সম্মানিতদের পরিচয় এসেছে তাদের নিয়মিত আমল দিয়ে: নামায, দান, লজ্জাস্থানের হেফাজত, আমানত, সাক্ষ্য। আর এদের পরিচয় এসেছে তারা কোথায় দাঁড়িয়েছিল আর কত জোরে ছুটেছিল, তা দিয়ে।"
+          },
+          {
+            "en": "Even wonder is not enough. Al-Kalbi's gloss has them looking at the Prophet ﷺ in amazement, and al-Muyassar has them talking among themselves and marvelling. Amazement is a kind of attention, and they gave it freely. What they withheld, on al-Qurtubi's reading, was action on what he commanded them. A listener can be impressed by a recitation, moved by a turn of phrase, curious about a speaker, and still leave the gathering exactly as he came. The verse treats that as a state worth questioning.",
+            "bn": "বিস্ময়ও যথেষ্ট নয়। কালবীর ব্যাখ্যায় তারা অবাক হয়ে নবী ﷺ-এর দিকে তাকিয়ে থাকে, আর মুয়াসসারের বর্ণনায় নিজেদের মধ্যে কথা বলে, বিস্ময় প্রকাশ করে। বিস্ময়ও এক ধরনের মনোযোগ, আর সেটা তারা অকাতরে দিয়েছে। কুরতুবীর পাঠে যা তারা দেয়নি, তা হলো তাঁর আদেশ অনুযায়ী আমল। শ্রোতা তিলাওয়াতে মুগ্ধ হতে পারেন, কোনো বাক্যে আবেগে ভাসতে পারেন, বক্তার প্রতি কৌতূহলী হতে পারেন, তবু মজলিস থেকে ঠিক যেমন এসেছিলেন তেমনই ফিরে যেতে পারেন। আয়াত এমন অবস্থাকেই প্রশ্নের মুখে দাঁড় করায়।"
+          },
+          {
+            "en": "For a reader today, nearness to the Qur'an is cheap: a recitation in the pocket, a lecture a tap away, verses on every wall. The verse asks what we do with that nearness. It is possible to hurry towards a reminder with eyes fixed and hear it only to find its faults, and possible to hurry away from a reminder we already know by heart. The honest answer to what is the matter with them is a question about ourselves: what will I do with what I just heard?",
+            "bn": "আজকের পাঠকের জন্য কুরআনের কাছে থাকা খুব সহজ। পকেটে তিলাওয়াত, এক ছোঁয়ায় আলোচনা, দেয়ালে দেয়ালে আয়াত। আয়াতটি জানতে চায়, এই কাছে থাকা দিয়ে আমরা কী করি। চোখ স্থির রেখে নসিহতের দিকে ছুটে গিয়ে শুধু তার খুঁত ধরার জন্য শোনা সম্ভব। যে নসিহত মুখস্থ, তা থেকে ছুটে পালানোও সম্ভব। এদের হলো কী, এ প্রশ্নের সৎ জবাব শেষ পর্যন্ত নিজের দিকেই ফেরে: এইমাত্র যা শুনলাম, তা দিয়ে আমি কী করব?"
+          }
+        ]
+      }
+    ]
+  },
   "70:40": {
     "sections": [
       {

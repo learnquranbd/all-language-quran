@@ -39751,6 +39751,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Guard your chastity as a standing watch, not a single refusal: begin at the look, the touch and the path, long before the door itself.",
     "lessonBn": "লজ্জাস্থানের হেফাজতকে একবারের অস্বীকার নয়, সারাক্ষণের পাহারা বানান: দরজায় পৌঁছানোর অনেক আগে, দৃষ্টি, স্পর্শ আর পথ থেকেই শুরু করুন।"
+  },
+  "70:36": {
+    "reflectionEn": "The list of the praised ends on a promise: they will be in gardens, honoured. Then the verse turns to another group, gathered close around the Messenger ﷺ, and asks a short, sharp question: what is the matter with them, hurrying like this? Some read the hurry as a rush towards him, necks stretched and eyes fixed, only to hear and then mock. Others read it as a rush away, scattering from him. Either way, being near him did not become faith. They heard the words and took nothing home. That is the mirror for me. I can sit close to the Qur'an, hurry to every talk, keep my eyes on every reminder, and still not move one step towards acting on it.",
+    "reflectionBn": "প্রশংসিত মানুষের তালিকা শেষ হয় একটি প্রতিশ্রুতিতে: তারা থাকবে জান্নাতে, সম্মানিত হয়ে। এরপর আয়াত ফিরে তাকায় আরেক দলের দিকে, যারা রাসূল ﷺ-কে ঘিরে কাছেই জড়ো হয়েছে। প্রশ্নটা ছোট, কিন্তু তীক্ষ্ণ: এদের হলোটা কী, এভাবে ছুটছে কেন? কেউ বুঝেছেন, তারা ছুটে আসছে তাঁর দিকে, গলা বাড়িয়ে, চোখ স্থির করে, কেবল শুনে ঠাট্টা করার জন্য। কেউ বুঝেছেন, তারা ছুটছে উল্টো দিকে, তাঁর কাছ থেকে ছড়িয়ে পালাচ্ছে। যেভাবেই পড়ি, তাঁর কাছে থাকা তাদের ঈমানে পৌঁছায়নি। কথাগুলো কানে গেছে, ঘরে কিছুই ফেরেনি। আয়নাটা এখানেই আমার সামনে। আমি কুরআনের কাছে বসতে পারি, প্রতিটি আলোচনায় দৌড়ে যেতে পারি, প্রতিটি নসিহতে চোখ রাখতে পারি, তবু আমলের দিকে এক পা-ও না এগোতে পারি।",
+    "pointsEn": [
+      "When I hurry to hear a reminder, what am I actually hoping to carry away from it?",
+      "Is there a teaching I have heard many times and still not acted on even once?",
+      "Do I ever listen closely to someone mainly to find the fault in what they say?",
+      "Has sitting near good people and good gatherings changed what I do, or only where I sit?",
+      "Which part of my week quietly runs away from a reminder I already know?"
+    ],
+    "pointsBn": [
+      "কোনো নসিহত শুনতে যখন দৌড়ে যাই, সেখান থেকে আসলে কী সঙ্গে নিয়ে ফিরতে চাই?",
+      "এমন কোনো শিক্ষা কি আছে, যা বহুবার শুনেছি, অথচ একবারও আমল করিনি?",
+      "কারও কথা কি কখনো মন দিয়ে শুনেছি মূলত তার ভুল ধরার জন্য?",
+      "ভালো মানুষ আর ভালো মজলিসের কাছে বসা কি আমার কাজ বদলেছে, নাকি শুধু বসার জায়গাটা?",
+      "আমার সপ্তাহের কোন অংশটা চুপচাপ এমন এক নসিহত থেকে পালিয়ে বেড়ায়, যা আমি আগে থেকেই জানি?"
+    ],
+    "lessonEn": "Being near the truth is not the same as accepting it: hurry to hear, but let what you hear reach your deeds, not only your ears.",
+    "lessonBn": "সত্যের কাছে থাকা আর সত্যকে গ্রহণ করা এক কথা নয়: শুনতে দৌড়ে যান, কিন্তু যা শোনেন তা যেন শুধু কানে নয়, আমলেও পৌঁছায়।"
   }
 };
 
