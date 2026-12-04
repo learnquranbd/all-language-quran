@@ -7543,6 +7543,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:112": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked at the Hour of Faith",
+          "bn": "ঈমানের মুহূর্তেই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The verse is still part of the favours Allah recounts to Isa (AS). At-Tabari reads its opening word, idh, when, as joined to the verse before it: remember My favour on you when I inspired the disciples to believe in Me and in My messenger, at the time when the disciples said, O Isa son of Maryam, is your Lord able to send down to us a table from the heaven? On his reading, the call to believe and the question about the table belong to one moment.",
+            "bn": "আয়াতটি এখনো সেই নিয়ামতগুলোর অংশ, যা আল্লাহ ঈসা (আঃ)-কে গুনে গুনে মনে করিয়ে দিচ্ছেন। তাবারী শুরুর শব্দ ইয, অর্থাৎ যখন, আগের আয়াতের সঙ্গে জুড়ে পড়েন। তাঁর পাঠে কথাটা দাঁড়ায় এমন: তোমার উপর আমার নিয়ামত স্মরণ করো, যখন আমি হাওয়ারীদের প্রতি ওহী করেছিলাম আমার ও আমার রাসূলের উপর ঈমান আনতে, ঠিক সেই সময়, যখন হাওয়ারীরা বলল, হে ঈসা ইবন মারইয়াম, আপনার রব কি আসমান থেকে আমাদের জন্য দস্তরখান নামাতে পারেন? এভাবে পড়লে ঈমানের ডাক আর দস্তরখানের প্রশ্ন একই মুহূর্তের ঘটনা।"
+          },
+          {
+            "en": "Ibn Kathir opens his comment by calling this the story of the table, the ma'idah, from which the surah takes its name, and counts it among Allah's favours to Isa (AS), since He answered his prayer for it. He adds that some imams have said the story is not mentioned in the Injil and that the Christians know it only from the Muslims, and he closes the remark with, Allah knows best. The Muyassar keeps to the plain sense: remember when the disciples asked whether his Lord would send down a table of food if he asked Him.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শুরু করেন এ কথা বলে যে, এটি মায়িদা বা দস্তরখানের কাহিনি, আর এর নামেই সূরার নাম। তিনি একে ঈসা (আঃ)-এর প্রতি আল্লাহর নিয়ামতের মধ্যে গণ্য করেন, কারণ আল্লাহ তাঁর দোয়া কবুল করেছিলেন। তিনি আরও জানান, কোনো কোনো ইমাম বলেছেন, এ কাহিনি ইঞ্জিলে নেই, খ্রিস্টানরা এটা জানে কেবল মুসলিমদের কাছ থেকে। মন্তব্যের শেষে তিনি যোগ করেন: আল্লাহই ভালো জানেন। মুয়াসসার সাদামাটা অর্থে থাকে: স্মরণ করো, যখন হাওয়ারীরা জানতে চাইল, ঈসা (আঃ) চাইলে তাঁর রব কি খাবারের দস্তরখান নামাবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Helpers Around Isa",
+          "bn": "ঈসা (আঃ)-এর পাশের সাহায্যকারীরা"
+        },
+        "p": [
+          {
+            "en": "Who were the hawariyyun? Ibn Kathir says simply: the followers of Isa (AS). As-Sa'di calls them the ansar, the helpers, and gives as his proof the exchange the Qur'an records in 61:14: Isa son of Maryam said to the disciples, who are my helpers for Allah? The disciples said, we are Allah's helpers. The same exchange stands in 3:52. Al-Qurtubi calls them the sincere and intimate companions of the prophets and their helpers, citing the same words.",
+            "bn": "হাওয়ারী কারা? ইবন কাসীর সংক্ষেপে বলেন: ঈসা (আঃ)-এর অনুসারীরা। সা'দী তাঁদের বলেন আনসার, অর্থাৎ সাহায্যকারী। প্রমাণ হিসেবে আনেন ৬১:১৪ আয়াতের কথোপকথন: ঈসা ইবন মারইয়াম হাওয়ারীদের বললেন, আল্লাহর পথে কে আমার সাহায্যকারী? হাওয়ারীরা বলল, আমরাই আল্লাহর সাহায্যকারী। একই কথোপকথন ৩:৫২ আয়াতেও আছে। কুরতুবী তাঁদের বলেন নবীদের একনিষ্ঠ ও অন্তরঙ্গ সঙ্গী, তাঁদের সাহায্যকারী, আর প্রমাণে একই উক্তি উদ্ধৃত করেন।"
+          },
+          {
+            "en": "To the same point al-Qurtubi cites a saying of the Prophet ﷺ about az-Zubayr without naming a collection. It is in al-Bukhari (2997), from Jabir ibn Abdullah: \"On the day of the battle of the Trench, the Prophet ﷺ wanted somebody from amongst the people to volunteer to be a reconnoitre. Az-Zubair volunteered. He demanded the same again and Az-Zubair volunteered again. Then he repeated the same demand (thrice) and Az-Zubair volunteered once more. The Prophet ﷺ then said, 'Every prophet has a disciple and my disciple is Az-Zubair.'\"",
+            "bn": "একই কথার সমর্থনে কুরতুবী যুবাইর (রাঃ) সম্পর্কে নবী ﷺ-এর একটি বাণী আনেন, তবে কোনো গ্রন্থের নাম বলেন না। বুখারীতে (২৯৯৭) এটি আছে, জাবির ইবন আবদিল্লাহ (রাঃ) থেকে: \"খন্দকের যুদ্ধের দিন নবী ﷺ লোকদের মধ্য থেকে এমন কাউকে চাইলেন, যে স্বেচ্ছায় শত্রুর খবর আনতে যাবে। যুবাইর এগিয়ে এলেন। তিনি আবার একই আহ্বান করলেন, যুবাইর আবার এগিয়ে এলেন। তিনি তৃতীয়বার আহ্বান করলেন, যুবাইর আবারও এগিয়ে এলেন। তখন নবী ﷺ বললেন, প্রত্যেক নবীর একজন হাওয়ারী থাকে, আর আমার হাওয়ারী যুবাইর।\""
+          },
+          {
+            "en": "At the end of that report the narrator Sufyan explains the word: the hawari is the helper. The hadith is about az-Zubayr and is not attached to this verse; it shows only what the title meant. That is why the question in this verse troubled the commentators. A few verses earlier, in 5:111, they had answered Allah's inspiration with we believe, and bear witness that we are Muslims. How, then, could such people ask whether their Lord was able?",
+            "bn": "ওই বর্ণনার শেষে বর্ণনাকারী সুফইয়ান শব্দটির অর্থ বলে দেন: হাওয়ারী মানে সাহায্যকারী। হাদীসটি যুবাইর (রাঃ)-কে নিয়ে, এ আয়াতের সঙ্গে এর সরাসরি সম্পর্ক নেই। এটি শুধু দেখায়, উপাধিটির মর্যাদা কতখানি। মুফাসসিরদের অস্বস্তি এখান থেকেই। ঠিক আগের আয়াতে, ৫:১১১-এ, আল্লাহর ওহীর জবাবে তাঁরা বলেছিলেন: আমরা ঈমান আনলাম, সাক্ষী থাকুন আমরা মুসলিম। এমন মানুষ কীভাবে জিজ্ঞেস করেন, তাঁদের রব পারেন কি না?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yastati'u or Tastati'u",
+          "bn": "ইয়াসতাতীউ, নাকি তাসতাতীউ"
+        },
+        "p": [
+          {
+            "en": "Part of the answer lies in how the words were read. Most read hal yastati'u rabbuka, is your Lord able; Ibn Kathir calls it the reading of many. Others read hal tastati'u rabbaka: can you ask your Lord. Al-Qurtubi names al-Kisa'i, Ali, Ibn Abbas, Sa'id ibn Jubayr and Mujahid for this second reading. Al-Baghawi names al-Kisa'i, Ali, Aisha, Ibn Abbas and Mujahid. At-Tabari says only that a group of the Companions and their Successors read it so.",
+            "bn": "উত্তরের একটা অংশ লুকিয়ে আছে শব্দগুলো কীভাবে পড়া হয়েছে তার মধ্যে। বেশিরভাগ পড়েন হাল ইয়াসতাতীউ রাব্বুকা: আপনার রব কি পারেন? ইবন কাসীর একে বলেন অনেকের কিরাআত। অন্যরা পড়েন হাল তাসতাতীউ রাব্বাকা: আপনি কি আপনার রবের কাছে চাইতে পারেন? কুরতুবী এই দ্বিতীয় কিরাআতের জন্য কিসাঈ, আলী, ইবন আব্বাস, সাঈদ ইবন জুবাইর ও মুজাহিদের নাম নেন। বাগাভী নাম নেন কিসাঈ, আলী, আয়েশা, ইবন আব্বাস ও মুজাহিদের। তাবারী শুধু বলেন, সাহাবী ও তাবিঈদের একদল এভাবে পড়েছেন।"
+          },
+          {
+            "en": "Those who read it so gave their reason. At-Tabari reports from Ibn Abi Mulayka that Aisha said: the disciples did not doubt that Allah was able to send a table down to them, but they said, O Isa, can you ask your Lord? Sa'id ibn Jubayr, in at-Tabari, read it so and said: can you ask your Lord; do you not see that they are believers? Al-Qurtubi gives Aisha's words in another form: the people knew Allah better than to say, is your Lord able.",
+            "bn": "যাঁরা এভাবে পড়েছেন, তাঁরা কারণও বলেছেন। তাবারী ইবন আবী মুলাইকার সূত্রে আয়েশা (রাঃ)-এর কথা আনেন: আল্লাহ যে তাঁদের জন্য দস্তরখান নামাতে সক্ষম, এ নিয়ে হাওয়ারীদের কোনো সন্দেহ ছিল না। তাঁরা বলেছিলেন, হে ঈসা, আপনি কি আপনার রবের কাছে চাইতে পারেন? তাবারী আরও জানান, সাঈদ ইবন জুবাইর একই কিরাআতে পড়তেন। তাঁর ব্যাখ্যা: আপনি কি আপনার রবের কাছে চাইতে পারেন? দেখছ না, তাঁরা তো মুমিন? কুরতুবী আয়েশা (রাঃ)-এর কথা আনেন অন্য শব্দে: লোকেরা আল্লাহকে এত ভালো চিনতেন যে, আপনার রব কি পারেন, এমন কথা তাঁরা বলতেন না।"
+          },
+          {
+            "en": "Al-Qurtubi also relays a report from Mu'adh ibn Jabal that the Prophet ﷺ taught this verse in the tastati'u reading; he names no collection and gives no grading, so it is noted here and not relied on. On the meaning he records az-Zajjaj: can you seek your Lord's compliance in what you ask of Him. He then makes a grammatical point. The tastati'u reading needs a word understood, to ask, as in wa-s'al al-qaryata, ask the town (12:82), while the yastati'u reading needs nothing supplied.",
+            "bn": "কুরতুবী মুআয ইবন জাবাল (রাঃ) থেকে একটি বর্ণনাও আনেন যে, নবী ﷺ এ আয়াত তাসতাতীউ কিরাআতে শিখিয়েছিলেন। তিনি কোনো গ্রন্থের নাম বলেন না, কোনো মানও উল্লেখ করেন না। তাই এখানে শুধু এর উল্লেখ রইল, এর উপর কিছু দাঁড় করানো হলো না। অর্থের ব্যাপারে কুরতুবী যাজ্জাজের ব্যাখ্যা আনেন: আপনি যা চাইবেন, তাতে কি আপনার রবের সম্মতি চেয়ে নিতে পারেন? তারপর তিনি ব্যাকরণের একটা দিক দেখান। তাসতাতীউ কিরাআতে একটা শব্দ উহ্য ধরতে হয়, চাইতে, যেমন ১২:৮২ আয়াতে ওয়াসআলিল কারইয়াতা, জনপদকে জিজ্ঞেস করো। ইয়াসতাতীউ কিরাআতে কিছু উহ্য ধরার দরকার পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Weighs the Two",
+          "bn": "তাবারীর পাল্লায় দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari prefers the common reading, yastati'u with Lord as subject, which he gives as the reading of most reciters of Madinah and Iraq. He takes it in the sense of: will your Lord answer you and grant it, if you ask Him? His argument rests on the link he drew to 5:111. Because the question came at the very time Allah was inspiring them to believe, he concludes that Allah disliked what they said and called them to repent, to return to faith, and to affirm His power over everything.",
+            "bn": "তাবারী প্রচলিত কিরাআতকেই অগ্রাধিকার দেন, অর্থাৎ ইয়াসতাতীউ, যেখানে রব কর্তা। তাঁর বর্ণনায় মদীনা ও ইরাকের অধিকাংশ কারী এভাবে পড়তেন। অর্থ ধরেন এভাবে: আপনি চাইলে আপনার রব কি আপনার ডাকে সাড়া দেবেন, তা মঞ্জুর করবেন? তাঁর যুক্তির ভিত্তি ৫:১১১ আয়াতের সঙ্গে তাঁর টানা সেই যোগসূত্র। প্রশ্নটা এসেছিল ঠিক যখন আল্লাহ তাঁদের ঈমানের দিকে ডাকছিলেন। তাই তাঁর সিদ্ধান্ত: আল্লাহ তাঁদের কথাটা অপছন্দ করেছিলেন। তিনি তাঁদের তওবা করতে, ঈমানে ফিরে আসতে আর সব কিছুর উপর তাঁর কুদরত স্বীকার করতে ডেকেছিলেন।"
+          },
+          {
+            "en": "He then answers an objection. Someone might say the words were disliked only because they asked for a sign. But a sign, at-Tabari argues, is asked of prophets by those who deny them: as Quraysh asked the Prophet ﷺ to turn as-Safa into gold and as Salih's people asked for the she-camel. If the disciples asked as a poor believer asks his prophet to pray for his need, that would not be asking for a sign at all.",
+            "bn": "তারপর তিনি একটি আপত্তির জবাব দেন। কেউ বলতে পারে, কথাটা অপছন্দনীয় ছিল কেবল এ কারণে যে তাঁরা নিদর্শন চেয়েছিলেন। তাবারীর যুক্তি হলো, নিদর্শন নবীদের কাছে চায় তারাই, যারা তাঁদের অস্বীকার করে। যেমন কুরাইশ নবী ﷺ-এর কাছে চেয়েছিল সাফা পাহাড়কে সোনা বানিয়ে দিতে, আর সালিহ (আঃ)-এর জাতি চেয়েছিল উটনী। আর হাওয়ারীরা যদি চাইতেন যেভাবে অভাবী মুমিন তার নবীকে বলে তার প্রয়োজনের জন্য দোয়া করতে, তবে সেটা নিদর্শন চাওয়াই হতো না।"
+          },
+          {
+            "en": "What decides it for him is the next verse. In 5:113 they say they want to know that you have told us the truth. From this at-Tabari concludes that they did not yet know Isa (AS) had been truthful with them, that sickness and doubt about their religion had entered their hearts, and that they asked as a test. This is at-Tabari's reading; others read the same words very differently.",
+            "bn": "তাঁর কাছে মীমাংসা আসে পরের আয়াত থেকে। ৫:১১৩ আয়াতে তাঁরা বলেন, আমরা জানতে চাই যে আপনি আমাদের সত্য বলেছেন। এখান থেকে তাবারীর সিদ্ধান্ত: ঈসা (আঃ) যে তাঁদের সত্য বলেছেন, তা তখনো তাঁরা জানতেন না। দ্বীনের ব্যাপারে তাঁদের অন্তরে রোগ আর সন্দেহ মিশে গিয়েছিল, আর তাঁরা চেয়েছিলেন যাচাই করতে। এটা তাবারীর পাঠ। অন্য মুফাসসিররা একই শব্দ পড়েন সম্পূর্ণ ভিন্নভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Courtesy in the Asking",
+          "bn": "চাওয়ার ভঙ্গিতে আদব"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi, on the common reading, says that they did not say it doubting Allah's power. Its meaning is: will your Lord send it down or not? He compares it to a man who asks his companion, can you get up and come with me, knowing full well that he can; he means only, will you? Al-Baghawi also records the view that istata'a here means ata'a, as istajaba means ajaba: will your Lord comply with you by answering your request? Al-Qurtubi gives the same sense from as-Suddi.",
+            "bn": "বাগাভী প্রচলিত কিরাআত ধরে রেখেই সোজাসুজি বলেন, আল্লাহর কুদরতে সন্দেহ নিয়ে তাঁরা এ কথা বলেননি। এর অর্থ: আপনার রব কি তা নামাবেন, নাকি নামাবেন না? উপমা দেন এভাবে: কেউ সঙ্গীকে জিজ্ঞেস করে, তুমি কি আমার সঙ্গে উঠে যেতে পারবে? সে ভালো করেই জানে সঙ্গী পারে। আসলে জানতে চায়, যাবে কি না। বাগাভী আরেকটি মতও আনেন: এখানে ইসতাতাআ মানে আতাআ, যেমন ইসতাজাবা মানে আজাবা। অর্থাৎ আপনার রব কি আপনার আবদারে সাড়া দিয়ে আপনার কথা রাখবেন? কুরতুবী সুদ্দী থেকে একই অর্থ আনেন।"
+          },
+          {
+            "en": "As-Sa'di puts it most simply: this was not from doubt about Allah's power and ability to do it, but from courtesy and good manners on their part. Al-Qurtubi quotes Ibn al-Hassar to the same effect: the question is gentleness in asking and good manners with Allah, since not everything that is possible has been decreed to happen, nor for everyone. The disciples, Ibn al-Hassar adds, were the best of those who believed in Isa (AS); how could they be thought ignorant of Allah's power over every possible thing?",
+            "bn": "সা'দী কথাটা বলেন সবচেয়ে সহজ করে: আল্লাহর কুদরত ও সামর্থ্য নিয়ে সন্দেহ থেকে এ প্রশ্ন আসেনি। এসেছে তাঁদের বিনয় আর আদব থেকে। কুরতুবী ইবনুল হাসসারের উক্তি আনেন একই সুরে: এ হলো নরম করে চাওয়া, আল্লাহর সঙ্গে আদব রক্ষা। কারণ যা কিছু সম্ভব, তার সবই ঘটবে বলে নির্ধারিত নয়, আর সবার জন্যও নয়। ইবনুল হাসসার আরও বলেন, ঈসা (আঃ)-এর উপর যাঁরা ঈমান এনেছিলেন, হাওয়ারীরা ছিলেন তাঁদের সেরা। সম্ভব সব কিছুর উপর আল্লাহর কুদরত সম্পর্কে তাঁরা অজ্ঞ ছিলেন, এমন ধারণা কীভাবে করা যায়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing, Then Wanting to See",
+          "bn": "জানার পরে দেখতে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a further reading. The disciples already knew Allah was able to do this and more, by proof, by report and by reflection; what they wanted was the knowledge of seeing it with their own eyes. He compares Ibrahim (AS) in 2:260: My Lord, show me how You give life to the dead. Ibrahim knew it already, al-Qurtubi says, but sought the seeing that no doubt can enter, and the disciples said in 5:113 that our hearts may be at rest, as Ibrahim said, so that my heart may be at rest.",
+            "bn": "কুরতুবী আরেকটি ব্যাখ্যা আনেন। আল্লাহ যে এ কাজ, এমনকি এর চেয়ে বড় কাজও করতে সক্ষম, হাওয়ারীরা তা আগেই জানতেন: প্রমাণ দিয়ে, খবর দিয়ে, চিন্তা দিয়ে। তাঁরা চেয়েছিলেন চোখে দেখার জ্ঞান। তিনি তুলনা করেন ২:২৬০ আয়াতে ইবরাহীম (আঃ)-এর সঙ্গে: হে আমার রব, আমাকে দেখান আপনি কীভাবে মৃতকে জীবিত করেন। কুরতুবী বলেন, ইবরাহীম (আঃ) এটা জানতেনই, তবু চেয়েছিলেন এমন দেখা, যাতে সংশয়ের কোনো ফাঁক থাকে না। হাওয়ারীরাও ৫:১১৩ আয়াতে বলেছিলেন, যাতে আমাদের অন্তর প্রশান্ত হয়, যেমন ইবরাহীম (আঃ) বলেছিলেন, যাতে আমার অন্তর প্রশান্ত হয়।"
+          },
+          {
+            "en": "Al-Qurtubi calls this a good interpretation, and says a better one is that the words came from people who were with the disciples, not from the disciples themselves. He gives two comparisons: some ignorant Bedouin asked the Prophet ﷺ, make for us a dhat anwat as they have a dhat anwat; and some of Musa's people said, make for us a god just as they have gods, in 7:138.",
+            "bn": "কুরতুবী একে ভালো ব্যাখ্যা বলেন। তবে তাঁর মতে এর চেয়েও ভালো হলো, কথাটা এসেছিল হাওয়ারীদের সঙ্গে থাকা লোকদের মুখ থেকে, হাওয়ারীদের নিজেদের মুখ থেকে নয়। তিনি দুটি তুলনা দেন। কিছু অজ্ঞ বেদুইন নবী ﷺ-কে বলেছিল, ওদের যেমন যাতু আনওয়াত আছে, আমাদের জন্যও একটা যাতু আনওয়াত ঠিক করে দিন। আর ৭:১৩৮ আয়াতে মূসা (আঃ)-এর জাতির কিছু লোক বলেছিল, ওদের যেমন দেবতা আছে, আমাদেরও তেমন একটা দেবতা বানিয়ে দিন।"
+          },
+          {
+            "en": "A last view takes the words literally. Al-Baghawi reports that some did so and said the people erred: they said it before their knowledge was firm, and they were human. Al-Qurtubi records the same view, that the question came at the beginning of their affair, and objects to it: the disciples were the close helpers of a prophet, and prophets taught their followers what is true of Allah. The commentators thus stand apart, and all turn next to the reply.",
+            "bn": "শেষ মতটি কথাগুলো আক্ষরিক অর্থে নেয়। বাগাভী জানান, কেউ কেউ এভাবে পড়ে বলেছেন, লোকেরা ভুল করেছিল। জ্ঞান পাকা হওয়ার আগেই তারা এ কথা বলেছিল, আর তারা মানুষই ছিল। কুরতুবীও একই মত আনেন, প্রশ্নটা এসেছিল তাঁদের শুরুর দিকে, তারপর আপত্তি তোলেন। হাওয়ারীরা ছিলেন একজন নবীর ঘনিষ্ঠ সাহায্যকারী, আর নবীরা তাঁদের অনুসারীদের আল্লাহ সম্পর্কে সঠিক জ্ঞান শিখিয়েছেন। মুফাসসিররা এভাবে ভিন্ন ভিন্ন জায়গায় দাঁড়িয়ে আছেন। তবে সবাই এরপর ফেরেন জবাবটির দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taqwa as the Whole Answer",
+          "bn": "পুরো জবাব এক তাকওয়ায়"
+        },
+        "p": [
+          {
+            "en": "Ittaqu Allaha in kuntum mu'minin: fear Allah, if you are believers. Each commentator hears the warning according to his reading of the question. For at-Tabari it means: watch Allah and fear that a punishment may come down on you for this saying, for nothing He wills is beyond Him, and to doubt His power to send a table is disbelief in Him. Al-Baghawi reads it as: do not doubt His power, and records another view: fear Allah lest you ask for something no nation before you asked.",
+            "bn": "ইত্তাকুল্লাহা ইন কুনতুম মুমিনীন: আল্লাহকে ভয় করো, যদি তোমরা মুমিন হও। প্রশ্নটা যে যেভাবে পড়েছেন, সতর্কবাণীটাও শুনেছেন সেভাবে। তাবারীর কাছে এর অর্থ: আল্লাহর প্রতি সজাগ থাকো, ভয় করো যে এ কথার জন্য তোমাদের উপর শাস্তি নেমে আসতে পারে। তিনি যা চান, কোনো কিছুই তাঁকে অক্ষম করে না, আর দস্তরখান নামানোর ব্যাপারে তাঁর কুদরতে সন্দেহ করা তাঁর সঙ্গে কুফরি। বাগাভীর পাঠে: তাঁর কুদরতে সন্দেহ কোরো না। তিনি আরেকটি মতও আনেন: আল্লাহকে ভয় করো, যাতে এমন কিছু না চাও, যা তোমাদের আগের কোনো জাতি চায়নি।"
+          },
+          {
+            "en": "Ibn Kathir records that some said they asked out of need and poverty, wanting a table each day to live on and to be strengthened for worship. Isa (AS), he says, answered: fear Allah and do not ask for this, for it may become a trial for you, and rely on Allah in seeking provision, if you are believers. At-Tabari relays from Ibn Abbas, without grading it, that Isa (AS) had told the Children of Israel to fast thirty days and then ask, and that after the fast they asked for the table.",
+            "bn": "ইবন কাসীর জানান, কেউ কেউ বলেছেন, তাঁরা চেয়েছিলেন অভাব আর দারিদ্র্যের কারণে। চেয়েছিলেন প্রতিদিন এমন দস্তরখান, যা দিয়ে জীবন চলবে আর ইবাদতের শক্তি পাওয়া যাবে। ইবন কাসীরের ভাষায় ঈসা (আঃ) জবাব দিয়েছিলেন: আল্লাহকে ভয় করো, এটা চেয়ো না, হয়তো এটাই তোমাদের জন্য পরীক্ষা হয়ে দাঁড়াবে। রিজিক খোঁজায় আল্লাহর উপর ভরসা রাখো, যদি তোমরা মুমিন হও। তাবারী ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন, কোনো মান উল্লেখ না করে: ঈসা (আঃ) বনী ইসরাঈলকে ত্রিশ দিন রোজা রেখে তারপর চাইতে বলেছিলেন, আর রোজার পর তাঁরা দস্তরখান চেয়েছিলেন।"
+          },
+          {
+            "en": "As-Sa'di explains why the reply was needed even on a courteous reading. Asking for signs of one's own proposing runs against yielding to the truth, and the disciples' words could give that impression, so Isa (AS) admonished them. A believer's faith carries him to hold to taqwa and to submit, and not to ask for proposed signs when he does not know what will follow them. Al-Qurtubi says much the same: fear disobedience and much questioning, for you do not know what may befall you when you demand signs, and the signs already given you are enough.",
+            "bn": "নরম পাঠেও জবাবটা কেন দরকার ছিল, সা'দী তা খুলে বলেন। নিজের পছন্দমতো নিদর্শন দাবি করা সত্যের সামনে মাথা নত করার পরিপন্থী। হাওয়ারীদের কথায় এমন ভাব আসতে পারত, তাই ঈসা (আঃ) তাঁদের নসিহত করলেন। মুমিনের ঈমানই তাকে তাকওয়া আঁকড়ে থাকতে আর আল্লাহর হুকুম মেনে নিতে চালিত করে। পরে কী ঘটবে জানা নেই, এমন ফরমায়েশি নিদর্শন সে চায় না। কুরতুবীর কথাও প্রায় একই: গুনাহ আর অতিরিক্ত প্রশ্ন থেকে বাঁচো। নিদর্শন দাবি করলে তোমাদের উপর কী নেমে আসবে, তোমরা জানো না। আর যে নিদর্শন আগেই এসেছে, তা-ই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Without Setting Terms",
+          "bn": "শর্ত না জুড়ে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws the lesson for a believer: it does not befit a servant of Allah to test Him with such requests; rather than demand the supernatural, he should seek things like provision through the means appointed for them. The Muyassar reads: fear Allah's punishment, if you are believers as belief truly is. No commentator fetched for this verse attaches a sound hadith to it, and the Prophet's ﷺ saying about az-Zubayr explains only the word hawari.",
+            "bn": "মাআরিফুল কুরআন মুমিনের জন্য শিক্ষাটা টেনে বের করে: আল্লাহর বান্দার জন্য এমন আবদার দিয়ে তাঁকে পরীক্ষা করা শোভা পায় না। অলৌকিক কিছু দাবি না করে রিজিকের মতো জিনিস তার খোঁজা উচিত সেই উপায়ে, যা এর জন্য নির্ধারিত। মুয়াসসারের পাঠ: আল্লাহর শাস্তিকে ভয় করো, যদি তোমরা সত্যিকার অর্থে মুমিন হও। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না। যুবাইর (রাঃ) সম্পর্কে নবী ﷺ-এর বাণীটি কেবল হাওয়ারী শব্দের অর্থ বোঝায়।"
+          },
+          {
+            "en": "The rest of the story follows: their reasons in 5:113, the prayer of Isa (AS) in 5:114, and Allah's answer with its warning in 5:115. This verse describes one request made long ago and one prophet's reply, and licenses no verdict on any living person or community. What it leaves the reader is a question about his own asking. Do I bring a need to Allah as a servant who already trusts Him, or do I quietly set Him terms?",
+            "bn": "কাহিনির বাকিটা আসে পরের আয়াতগুলোতে: ৫:১১৩ আয়াতে তাঁদের কারণ, ৫:১১৪ আয়াতে ঈসা (আঃ)-এর দোয়া, আর ৫:১১৫ আয়াতে আল্লাহর জবাব ও তার সঙ্গে সতর্কবাণী। এ আয়াত বহু আগের একটি আবদার আর একজন নবীর জবাবের বর্ণনা দেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায় সম্পর্কে কোনো রায় দেওয়ার অনুমতি এ থেকে মেলে না। পাঠকের জন্য এটি রেখে যায় নিজের চাওয়া নিয়ে একটি প্রশ্ন। আমি কি আল্লাহর কাছে প্রয়োজন নিয়ে যাই এমন বান্দা হয়ে, যে আগেই তাঁর উপর ভরসা করে? নাকি চুপিচুপি শর্ত জুড়ে দিই?"
+          }
+        ]
+      }
+    ]
+  },
   "5:114": {
     "sections": [
       {

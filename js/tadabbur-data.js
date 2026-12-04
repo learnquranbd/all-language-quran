@@ -43001,6 +43001,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A name does not save: belief in Allah and the Last Day with righteous deeds does, and since the Prophet ﷺ came, that belief takes in belief in him.",
     "lessonBn": "নাম কাউকে বাঁচায় না। বাঁচায় আল্লাহ ও শেষ দিনের প্রতি ঈমান আর নেক আমল, আর নবী ﷺ আসার পর সেই ঈমানের ভেতরে তাঁর প্রতি ঈমানও আছে।"
+  },
+  "5:112": {
+    "reflectionEn": "The disciples had only just said, we believe, bear witness that we have submitted. Then comes a question that sounds strange from them: can your Lord send down to us a table from the sky? Some hear doubt in it; many hear only an awkward, courteous way of asking, will He? Isa (AS) does not argue over the wording. He answers with what settles every request: fear Allah, if you are believers. The verse turns me to my own asking. Do I bring a need to Allah as a servant who trusts Him, or do I set Him terms, as if He must prove Himself before my heart will rest? And when I ask, do I remember that some answers arrive as a trial?",
+    "reflectionBn": "হাওয়ারীরা সবে বলেছেন, আমরা ঈমান এনেছি, সাক্ষী থাকুন আমরা মুসলিম। তার পরেই তাঁদের মুখে এমন এক প্রশ্ন, যা শুনতে অদ্ভুত লাগে: আপনার রব কি আসমান থেকে আমাদের জন্য খাবারভরা দস্তরখান নামাতে পারেন? কেউ এতে সন্দেহের সুর শোনেন। অনেকে শোনেন কেবল জিজ্ঞেস করার এক আড়ষ্ট, ভদ্র ধরন: তিনি কি নামাবেন? ঈসা (আঃ) শব্দ নিয়ে তর্কে যান না। জবাব দেন এমন কথায়, যা সব চাওয়ার মীমাংসা করে দেয়: আল্লাহকে ভয় করো, যদি তোমরা মুমিন হও। আয়াতটি আমাকে নিজের চাওয়ার দিকে ফিরিয়ে দেয়। আমি কি আল্লাহর কাছে প্রয়োজন নিয়ে যাই ভরসাকারী বান্দার মতো? নাকি শর্ত জুড়ে দিই, যেন মন শান্ত হওয়ার আগে তাঁকে কিছু প্রমাণ করতে হবে? আর চাওয়ার সময় কি মনে রাখি, কোনো কোনো জবাব আসে পরীক্ষা হয়ে?",
+    "pointsEn": [
+      "When I pray for something, am I asking as one who trusts, or quietly testing whether Allah will come through?",
+      "Is there a sign I keep waiting for before I act on something I already know is right?",
+      "How do I speak of Allah's power in ordinary talk, and would my words carry the courtesy the disciples are credited with?",
+      "Which gift, if it came tomorrow, might turn into a trial I am not ready to carry?",
+      "When someone close to me says something careless about faith, do I answer as Isa (AS) did, plainly and with a reminder, or let it pass, or condemn them?"
+    ],
+    "pointsBn": [
+      "কিছু চেয়ে দোয়া করার সময় আমি কি ভরসা নিয়ে চাই, নাকি মনে মনে যাচাই করি আল্লাহ সাড়া দেন কি না?",
+      "যে কাজ সঠিক বলে আমি আগেই জানি, তা শুরু করার আগে কি কোনো নিদর্শনের অপেক্ষায় বসে আছি?",
+      "রোজকার কথাবার্তায় আল্লাহর কুদরত নিয়ে আমি কীভাবে কথা বলি? হাওয়ারীদের যে আদবের কথা বলা হয়, আমার কথায় কি তা থাকে?",
+      "কোন নিয়ামত কাল হাতে এলে এমন পরীক্ষা হয়ে দাঁড়াতে পারে, যা বইবার মতো প্রস্তুতি আমার নেই?",
+      "কাছের কেউ ঈমান নিয়ে অসতর্ক কিছু বললে আমি কি ঈসা (আঃ)-এর মতো সোজা কথায় মনে করিয়ে দিই? নাকি চুপ থাকি, অথবা তাকে দোষী সাব্যস্ত করে ফেলি?"
+    ],
+    "lessonEn": "Ask Allah as a servant who trusts Him, not as one who sets Him a test; fear of Him guards the asking, and provision is sought from Him.",
+    "lessonBn": "আল্লাহর কাছে চান ভরসাকারী বান্দা হয়ে, তাঁকে পরীক্ষায় ফেলার মানুষ হয়ে নয়। তাঁর ভয় চাওয়াকে পাহারা দেয়, আর রিজিক চাইতে হয় তাঁরই কাছে।"
   }
 };
 
