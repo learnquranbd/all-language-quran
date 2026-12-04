@@ -4491,6 +4491,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:79": {
+    "sections": [
+      {
+        "h": {
+          "en": "What No Prophet Would Say",
+          "bn": "যে কথা কোনো নবী বলেন না"
+        },
+        "p": [
+          {
+            "en": "Ma kana li-basharin: it is not for a human. The verse follows 3:78, on a party who twist their tongues with the Book, and it turns from what was said about Allah to what a messenger could never say. At-Tabari reads ma kana as ma yanbaghi, it does not befit anyone of humankind. Al-Qurtubi gives the same sense and sets it beside 4:92 and 19:35, and al-Baghawi beside 24:16. Both note that bashar is a word for humankind that can also name one person.",
+            "bn": "মা কানা লি-বাশারিন: কোনো মানুষের পক্ষে এটা নয়। আয়াতটি এসেছে ৩:৭৮-এর পরে, যেখানে এক দলের কথা আছে যারা কিতাব পড়তে গিয়ে জিহ্বা বাঁকায়। আল্লাহর নামে কী বলা হয়েছিল, সেখান থেকে আলোচনা এবার ঘুরে যায় এমন কথায়, যা কোনো রসূল কখনো বলতে পারেন না। তাবারী 'মা কানা'-কে পড়েন 'মা ইয়ামবাগী' অর্থে: মানবজাতির কারও পক্ষে এটা শোভা পায় না। কুরতুবীও একই অর্থ নেন এবং পাশে রাখেন ৪:৯২ ও ১৯:৩৫, বাগাভী রাখেন ২৪:১৬। দুজনেই বলেন, বাশার শব্দটি গোটা মানবজাতিকে বোঝায়, আবার একজন মানুষকেও বোঝাতে পারে।"
+          },
+          {
+            "en": "Then the three gifts. At-Tabari explains them in turn: Allah sends His Book down to him, teaches him the decisive wisdom, and gives him prophethood. Al-Qurtubi takes al-hukm as knowledge and understanding, adding that some read it as rulings. Al-Baghawi gives understanding and knowledge, or carrying out judgement from Allah. The Muyassar has Allah make him a judge between His creatures. Whichever reading is taken, all three are given. None of them is something the prophet took for himself.",
+            "bn": "তারপর তিনটি দান। তাবারী একে একে ব্যাখ্যা করেন: আল্লাহ তাঁর উপর নিজের কিতাব নাযিল করেন, তাঁকে সিদ্ধান্তকারী প্রজ্ঞা শেখান, আর তাঁকে নুবুওয়াত দেন। কুরতুবীর কাছে আল-হুকম মানে জ্ঞান ও বোধ। তিনি জানান, কেউ কেউ একে বিধান অর্থেও নিয়েছেন। বাগাভী বলেন বোধ ও জ্ঞান, অথবা আল্লাহর পক্ষ থেকে ফয়সালা কার্যকর করা। মুয়াসসারের ভাষায় আল্লাহ তাঁকে নিজের সৃষ্টির মাঝে বিচারক বানান। যে অর্থই নেওয়া হোক, তিনটিই দেওয়া জিনিস। কোনোটিই নবী নিজে অর্জন করে নেননি।"
+          },
+          {
+            "en": "Al-Qurtubi points to the grammar. Thumma yaqula is joined to an yu'tiyahu, so the verse denies that receiving prophethood and saying be my servants can ever meet in the same person. Allah does not choose liars for His prophethood, he writes, and had a human done such a thing, Allah would have stripped him of its signs. As-Sa'di goes further: such a command is the most impossible of things, because it is the ugliest command there is and the prophets are the most complete of creation.",
+            "bn": "কুরতুবী ব্যাকরণের দিকে ইঙ্গিত করেন। 'সুম্মা ইয়াকূলা' যুক্ত হয়েছে 'আন ইউ'তিয়াহু'-র সঙ্গে। তাই আয়াত বলছে, এক মানুষের মধ্যে দুটো জিনিস কখনো একসঙ্গে মেলে না: নুবুওয়াত পাওয়া আর 'আমার বান্দা হও' বলা। তিনি লেখেন, আল্লাহ মিথ্যাবাদীকে নুবুওয়াতের জন্য বাছাই করেন না। কোনো মানুষ এমন করলে আল্লাহ তার কাছ থেকে নুবুওয়াতের নিদর্শন কেড়ে নিতেন। সা'দী আরও এগিয়ে বলেন, এমন হুকুম অসম্ভবের মধ্যেও সবচেয়ে অসম্ভব। কারণ এটা সবচেয়ে কুৎসিত আদেশ, আর নবীরা সৃষ্টির মধ্যে সবচেয়ে পূর্ণ মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Isa, Muhammad, or Anyone?",
+          "bn": "ঈসা, মুহাম্মাদ, নাকি যে কেউ?"
+        },
+        "p": [
+          {
+            "en": "Who is the human the verse has in view? The commentators give different answers. Al-Qurtubi reports from ad-Dahhak and as-Suddi that it is 'Isa (AS). Al-Baghawi reports the same from Muqatil and ad-Dahhak, and gives their reason: the Christians of Najran used to say that 'Isa had told them to take him as a lord, so Allah answered that no such human would. On this reading the verse clears 'Isa (AS) of what was said about him. It does not report that he said it.",
+            "bn": "আয়াতটি কোন মানুষের কথা বলছে? তাফসীরকারদের উত্তর এক নয়। কুরতুবী দাহহাক ও সুদ্দী থেকে বর্ণনা করেন, এখানে উদ্দেশ্য ঈসা (আঃ)। বাগাভীও মুকাতিল ও দাহহাক থেকে একই কথা আনেন এবং কারণটাও বলেন। নাজরানের খ্রিস্টানরা বলত, ঈসা তাদের আদেশ দিয়েছেন তাঁকে রব হিসেবে গ্রহণ করতে। আল্লাহ জবাব দিলেন, এমন মানুষ কখনো তা বলে না। এই ব্যাখ্যায় আয়াতটি ঈসা (আঃ)-কে তাঁর নামে চালানো কথা থেকে মুক্ত করে। তিনি এমন বলেছিলেন, এ কথা আয়াত জানায় না।"
+          },
+          {
+            "en": "Al-Baghawi then gives a second view, from Ibn 'Abbas and 'Ata': the human is Muhammad ﷺ and the Book is the Qur'an. At-Tabari records a third from Ibn Jurayj, who points to some Jewish men who made people serve them by altering the Book of Allah from its place. At-Tabari's own wording stays general: it does not befit anyone of humankind. Al-Qurtubi adds that the verse is said to concern the Christians of Najran, with the Jews joined to them. These are views, set side by side; none is settled here.",
+            "bn": "এরপর বাগাভী ইবন আব্বাস ও আতা থেকে দ্বিতীয় মত আনেন: এখানে মানুষটি মুহাম্মাদ ﷺ, আর কিতাব হলো কুরআন। তাবারী তৃতীয় একটি মত উদ্ধৃত করেন ইবন জুরাইজ থেকে। তাঁর মতে ইঙ্গিত কিছু ইহুদি লোকের দিকে, যারা আল্লাহর কিতাবকে তার জায়গা থেকে সরিয়ে বিকৃত করে মানুষকে নিজেদের সেবায় লাগাত। তাবারীর নিজের ভাষা অবশ্য সাধারণ: মানবজাতির কারও পক্ষেই এটা শোভা পায় না। কুরতুবী যোগ করেন, বলা হয় আয়াতটি নাজরানের খ্রিস্টানদের নিয়ে, সঙ্গে ইহুদিরাও যুক্ত। মতগুলো পাশাপাশি রাখা হলো, কোনোটির পক্ষে রায় দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question at a Gathering",
+          "bn": "এক মজলিসে ওঠা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and Ibn Kathir both relay, through the chain of Ibn Ishaq, a report from Ibn 'Abbas about a gathering of rabbis from the Jews and Christians of Najran. Abu Rafi' al-Qurazi asked whether the Prophet ﷺ wanted them to worship him as the Christians worship 'Isa son of Maryam, and a Najrani Christian added his voice. The report then gives the Prophet's answer and says the verse came down about it. It reaches us through Ibn Ishaq's chain and no grading is attached to it here, so its wording is not quoted.",
+            "bn": "তাবারী ও ইবন কাসীর দুজনেই ইবন ইসহাকের সনদে ইবন আব্বাস থেকে একটি বর্ণনা আনেন। সেখানে ইহুদি আলেমরা আর নাজরানের খ্রিস্টানরা এক জায়গায় জমায়েত হয়েছিল। আবু রাফি' আল-কুরাযী জিজ্ঞেস করে, খ্রিস্টানরা যেমন মারইয়ামের পুত্র ঈসার ইবাদত করে, নবী ﷺ কি চান তারাও তেমনি তাঁর ইবাদত করুক? নাজরানের এক খ্রিস্টানও তার সঙ্গে সুর মেলায়। বর্ণনাটি এরপর নবীর জবাব উল্লেখ করে এবং বলে, এ নিয়েই আয়াতটি নাযিল হয়। এটি এসেছে ইবন ইসহাকের সনদে, এখানে এর কোনো মান নির্ধারণ যুক্ত নেই, তাই এর শব্দ উদ্ধৃত করা হলো না।"
+          },
+          {
+            "en": "As-Sa'di states the occasion without a chain: the verse came as a reply to some of the People of the Book who, when told to believe and obey, asked whether he wanted to be worshipped alongside Allah. Whatever the occasion, the verse describes what certain people said at a particular time. It licenses nothing against any Jew or Christian living today, and gives no one a reason for contempt. Its own measure, as the next sections show, falls first on anyone who holds knowledge and a following.",
+            "bn": "সা'দী সনদ ছাড়াই প্রেক্ষাপটটি বলেন। আহলে কিতাবের কাউকে কাউকে যখন ঈমান আনতে ও আনুগত্য করতে বলা হলো, তারা জানতে চাইল, তিনি কি চান আল্লাহর সঙ্গে তাঁরও ইবাদত হোক? তারই জবাবে আয়াতটি আসে। প্রেক্ষাপট যা-ই হোক, আয়াতটি নির্দিষ্ট এক সময়ে নির্দিষ্ট কিছু মানুষের কথার বর্ণনা দেয়। আজকের কোনো ইহুদি বা খ্রিস্টানের বিরুদ্ধে কিছু করার অনুমতি এতে নেই, কাউকে তুচ্ছ করার কারণও নেই। পরের অংশগুলোতে দেখা যাবে, এর মাপকাঠি সবার আগে প্রযোজ্য তার উপর, যার হাতে জ্ঞান আছে, আছে অনুসারীও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still Less for Anyone Else",
+          "bn": "অন্য কারও পক্ষে তো আরও নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir draws the argument out. If this does not befit a prophet or a messenger, then it befits no one else among people, and all the more so. He cites al-Hasan al-Basri: it does not befit a believer to command people to worship him. The report goes on to explain that the People of the Book had come to worship one another, serving their rabbis and monks, and Ibn Kathir cites 9:31, they took their rabbis and their monks as lords besides Allah.",
+            "bn": "ইবন কাসীর যুক্তিটা খুলে বলেন। যা একজন নবী বা রসূলের পক্ষে শোভা পায় না, তা অন্য কোনো মানুষের পক্ষে তো আরও বেশি করে শোভা পায় না। তিনি হাসান বসরীর কথা আনেন: কোনো মুমিনের পক্ষে মানুষকে নিজের ইবাদতের আদেশ দেওয়া শোভা পায় না। বর্ণনাটি আরও ব্যাখ্যা করে, আহলে কিতাব একে অপরের ইবাদতে লেগে গিয়েছিল, নিজেদের আলেম ও সন্ন্যাসীদের সেবা করত। ইবন কাসীর এখানে ৯:৩১ উদ্ধৃত করেন: তারা আল্লাহকে ছেড়ে নিজেদের আলেম ও সন্ন্যাসীদের রব বানিয়ে নিয়েছিল।"
+          },
+          {
+            "en": "He also says that a narration from 'Adi ibn Hatim on that verse is found in the Musnad and at-Tirmidhi. At-Tirmidhi's entry (3095) was checked: it concerns what taking the rabbis as lords meant, and at-Tirmidhi himself grades it gharib, adding that one narrator is not known in hadith. So it is only mentioned here and nothing is built on it. No sound hadith attached to 3:79 itself appears in the commentaries read for this verse.",
+            "bn": "তিনি আরও বলেন, ওই আয়াত নিয়ে আদী ইবন হাতিম (রাঃ)-এর একটি বর্ণনা মুসনাদ ও তিরমিযীতে আছে। তিরমিযীর বর্ণনাটি (৩০৯৫) মিলিয়ে দেখা হয়েছে। এর বিষয় আলেমদের রব বানানোর অর্থ কী। তবে তিরমিযী নিজেই একে গারীব বলেছেন এবং জানিয়েছেন, এক বর্ণনাকারী হাদীসের জগতে পরিচিত নন। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। এই আয়াতের জন্য পড়া তাফসীরগুলোতে ৩:৭৯-এর সঙ্গে যুক্ত কোনো সহীহ হাদীস পাওয়া যায়নি।"
+          },
+          {
+            "en": "Ibn Kathir then draws the line. The ignorant among rabbis and monks, and teachers of misguidance, fall under this blame. The messengers and their followers among scholars who act on what they know do not: they command only what Allah commanded and forbid only what He forbade, as His messengers conveyed it. The messengers are envoys between Allah and His creation. The next verse, 3:80, extends the same denial to taking the angels and prophets as lords, and calls it disbelief after submission.",
+            "bn": "এরপর ইবন কাসীর সীমারেখা টেনে দেন। আলেম ও সন্ন্যাসীদের মধ্যে যারা অজ্ঞ, আর যারা গোমরাহির শিক্ষক, তারা এই নিন্দার আওতায় পড়ে। রসূলগণ আর তাঁদের অনুসারী সেই আলেমরা পড়েন না, যারা নিজেদের জ্ঞানের উপর আমল করেন। তাঁরা কেবল তা-ই আদেশ করেন যা আল্লাহ আদেশ করেছেন, আর তা-ই নিষেধ করেন যা তিনি নিষেধ করেছেন, যেভাবে তাঁর রসূলেরা পৌঁছে দিয়েছেন। রসূলেরা আল্লাহ ও তাঁর সৃষ্টির মাঝে দূত। পরের আয়াত ৩:৮০ একই অস্বীকৃতি ফেরেশতা ও নবীদের রব বানানো পর্যন্ত বিস্তৃত করে, আর একে বলে মুসলিম হওয়ার পর কুফরী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wise, Learned, God-Fearing",
+          "bn": "প্রজ্ঞাবান, জ্ঞানী, মুত্তাকী"
+        },
+        "p": [
+          {
+            "en": "Wa-lakin kunu rabbaniyyin: rather, be rabbaniyyin. At-Tabari notes that the words he would say are left out because the sentence makes them plain. What a rabbani is, the early authorities answered in many ways. Abu Rizin, in several chains in at-Tabari, says wise and learned, and al-Qurtubi gives the same from Ibn Mas'ud. Ibn Kathir reports from Ibn 'Abbas, Abu Rizin and others: wise, learned and forbearing. The Muyassar joins three words: wise, versed in the law, learned.",
+            "bn": "ওয়া লাকিন কূনূ রব্বানিয়্যীন: বরং তোমরা রব্বানী হও। তাবারী বলেন, 'সে বলবে' কথাটা এখানে উহ্য, কারণ বাক্যের গঠনই তা বুঝিয়ে দেয়। রব্বানী কে, পূর্বসূরিরা এর নানা উত্তর দিয়েছেন। তাবারীতে কয়েকটি সনদে আবু রাযীন বলেন, প্রজ্ঞাবান ও জ্ঞানী। কুরতুবী ইবন মাসউদ (রাঃ) থেকেও একই কথা আনেন। ইবন কাসীর ইবন আব্বাস, আবু রাযীন ও আরও কয়েকজন থেকে বর্ণনা করেন: প্রজ্ঞাবান, জ্ঞানী ও সহনশীল। মুয়াসসার তিনটি শব্দ একসঙ্গে রাখে: প্রজ্ঞাবান, ফকীহ, জ্ঞানী।"
+          },
+          {
+            "en": "Others put law first. At-Tabari records al-Hasan and Qatada saying jurists and scholars, Mujahid saying jurists, and as-Suddi the wise jurists. In another chain Mujahid adds that the rabbaniyyun are above the ahbar, the learned. Sa'id ibn Jubayr, in at-Tabari and al-Qurtubi, says wise and God-fearing, while al-Baghawi gives his words as the scholar who acts on what he knows. Ibn Kathir has a second saying from al-Hasan: people of worship and people of taqwa.",
+            "bn": "অন্যরা ফিকহকে আগে রেখেছেন। তাবারী হাসান ও কাতাদা থেকে উদ্ধৃত করেন: ফকীহ ও আলেম। মুজাহিদ থেকে: ফকীহ। আর সুদ্দী থেকে: প্রজ্ঞাবান ফকীহগণ। আরেক সনদে মুজাহিদ যোগ করেন, রব্বানীরা আহবারের উপরে, আর আহবার মানে আলেমরা। তাবারী ও কুরতুবীতে সাঈদ ইবন জুবাইর বলেন, প্রজ্ঞাবান ও মুত্তাকী। বাগাভী তাঁর কথা আনেন এভাবে: সেই আলেম, যে নিজের জ্ঞান অনুযায়ী আমল করে। ইবন কাসীর হাসান থেকে আরেকটি কথা আনেন: ইবাদতের মানুষ, তাকওয়ার মানুষ।"
+          },
+          {
+            "en": "One view looks elsewhere. Ibn Zayd, in at-Tabari, says the rabbaniyyun are those who take charge of people, the ones in authority over this affair, and he recites 5:63, where the rabbaniyyun and the ahbar are named together: the rabbaniyyun are the governors and the ahbar the scholars. Al-Baghawi adds 'Ata's wording, learned, wise and sincere to Allah in His creation, and one related from 'Ali: the rabbani nurtures his knowledge by his practice.",
+            "bn": "একটি মত অন্য দিকে তাকায়। তাবারীতে ইবন যায়দ বলেন, রব্বানী তারা, যারা মানুষের দায়িত্ব নেয়, এই বিষয়ের কর্তৃত্ব যাদের হাতে। তিনি ৫:৬৩ পড়ে শোনান, যেখানে রব্বানী আর আহবার একসঙ্গে এসেছে: রব্বানীরা শাসক, আহবার আলেম। বাগাভী আতার ভাষাও আনেন: জ্ঞানী, প্রজ্ঞাবান, আল্লাহর সৃষ্টির প্রতি আল্লাহর জন্য কল্যাণকামী। আলী (রাঃ) থেকে বর্ণিত আরেকটি কথাও তিনি আনেন: রব্বানী নিজের আমল দিয়ে নিজের জ্ঞানকে লালন করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Who Sets Affairs Right",
+          "bn": "যিনি মানুষের কাজ গুছিয়ে দেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari weighs the views and gives his own. Rabbani, he says, is from rabban, one who tends people: who sets their affairs right, manages them and stands by them. He cites a line of 'Alqama ibn 'Abada to show the verb rabba in that sense, then concludes that the scholar of law and wisdom who sets people right by teaching them good, the wise and God-fearing, and the just governor who looks after their religion and their world all fall within kunu rabbaniyyin.",
+            "bn": "তাবারী মতগুলো ওজন করে নিজের মত দেন। তাঁর মতে রব্বানী এসেছে 'রব্বান' থেকে, অর্থাৎ যে মানুষের দেখাশোনা করে: তাদের কাজ ঠিক করে দেয়, সামলায়, পাশে দাঁড়ায়। 'রাব্বা' ক্রিয়াটি এ অর্থে চলে, তা দেখাতে তিনি আলকামা ইবন আবাদার একটি পঙ্‌ক্তি উদ্ধৃত করেন। তারপর তাঁর সিদ্ধান্ত: যে ফিকহ ও প্রজ্ঞার আলেম মানুষকে কল্যাণ শিখিয়ে তাদের সংশোধন করে, যে প্রজ্ঞাবান আল্লাহকে ভয় করে, আর যে ন্যায়পরায়ণ শাসক মানুষের দ্বীন ও দুনিয়া দেখাশোনা করে, তারা সবাই 'কূনূ রব্বানিয়্যীন'-এর অন্তর্ভুক্ত।"
+          },
+          {
+            "en": "The rabbaniyyun, at-Tabari sums up, are the people's support in law, knowledge and the affairs of religion and the world. That is why Mujahid placed them above the ahbar: the ahbar are the learned, and the rabbani joins to knowledge an insight into managing people's affairs. In al-Qurtubi, an-Nahhas calls Mujahid's view a good one for the same reason, and al-Mubarrad says the rabbaniyyun are masters of knowledge who manage people's affairs. Al-Qurtubi's own summary: the one who knows the religion of the Lord and acts on it, for one who does not act on his knowledge is no scholar.",
+            "bn": "তাবারীর সারকথা: রব্বানীরা ফিকহ, জ্ঞান এবং দ্বীন ও দুনিয়ার বিষয়ে মানুষের ভরসার খুঁটি। এ কারণেই মুজাহিদ তাঁদের আহবারের উপরে রেখেছেন। আহবার হলেন আলেম, আর রব্বানী জ্ঞানের সঙ্গে যোগ করেন মানুষের কাজ সামলানোর দূরদৃষ্টি। কুরতুবীতে নাহহাস একই কারণে মুজাহিদের মতকে উত্তম বলেছেন। মুবাররাদ বলেন, রব্বানীরা জ্ঞানের অধিকারী, যারা মানুষের কাজ সামলান। কুরতুবীর নিজের সারকথা: যে রবের দ্বীন জানে এবং সে অনুযায়ী আমল করে। কারণ যে নিজের জ্ঞানে আমল করে না, সে আলেমই নয়।"
+          },
+          {
+            "en": "A gentler picture comes in al-Qurtubi and al-Baghawi: the rabbani raises people on the small matters of knowledge before the great, and al-Qurtubi says this meaning is reported from Ibn 'Abbas. As-Sa'di gathers it up: scholars, wise and forbearing, who teach people and nurture them, small knowledge before great, and act on it. Both al-Qurtubi and al-Baghawi also record that Muhammad ibn al-Hanafiyya, when Ibn 'Abbas died, called him the rabbani of this Ummah.",
+            "bn": "কুরতুবী ও বাগাভীতে আরও কোমল এক ছবি পাওয়া যায়: রব্বানী মানুষকে বড় জ্ঞানের আগে ছোট জ্ঞান দিয়ে গড়ে তোলেন। কুরতুবী বলেন, এই অর্থ ইবন আব্বাস (রাঃ) থেকে বর্ণিত। সা'দী সব একত্র করে বলেন: তাঁরা আলেম, প্রজ্ঞাবান, সহনশীল। মানুষকে শেখান আর গড়ে তোলেন, ছোট জ্ঞান আগে, বড়টা পরে, আর নিজেরা সে অনুযায়ী আমল করেন। কুরতুবী ও বাগাভী দুজনেই আরও লেখেন, ইবন আব্বাস (রাঃ) যেদিন মারা যান, মুহাম্মাদ ইবনুল হানাফিয়্যা তাঁকে এই উম্মাহর রব্বানী বলেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Teaching Because You Know",
+          "bn": "জানেন বলেই শেখান"
+        },
+        "p": [
+          {
+            "en": "Bi-ma kuntum tu'allimuna l-kitab: by what you teach of the Book. The readers differed here. At-Tabari reports that most readers of the Hijaz and some of Basra read ta'lamun, you know, and most Kufans read tu'allimun, you teach. Al-Qurtubi names Abu 'Amr and the people of Madinah for the first and Ibn 'Amir and the Kufans for the second. Al-Baghawi names Ibn 'Amir, 'Asim, Hamza and al-Kisa'i for tu'allimun. As-Sa'di reads the ba' as causal: by teaching, you become rabbaniyyin.",
+            "bn": "বিমা কুনতুম তুআল্লিমূনাল কিতাব: তোমরা যে কিতাব শেখাও, তার কারণে। কারীদের পাঠ এখানে ভিন্ন। তাবারী জানান, হিজাযের বেশিরভাগ কারী আর বসরার কয়েকজন পড়েছেন 'তা'লামূন', অর্থাৎ তোমরা জানো। কুফার বেশিরভাগ কারী পড়েছেন 'তুআল্লিমূন', অর্থাৎ তোমরা শেখাও। কুরতুবী প্রথম পাঠের জন্য আবু আমর ও মদীনাবাসীর নাম নেন, দ্বিতীয়টির জন্য ইবন আমির ও কুফাবাসীর। বাগাভী 'তুআল্লিমূন'-এর জন্য ইবন আমির, আসিম, হামযা ও কিসাঈর নাম নেন। সা'দী 'বা' অক্ষরটিকে কারণবাচক ধরেন: শেখানোর মাধ্যমেই তোমরা রব্বানী হও।"
+          },
+          {
+            "en": "At-Tabari prefers tu'allimun. Its readers argued that whoever is described as teaching is already described as knowing, since no one teaches before he knows, while a knower is not always a teacher. Al-Qurtubi quotes Makki to the same effect: the doubled form is more emphatic, because every teacher knows but not everyone who knows teaches. Those who preferred ta'lamun pointed to tadrusun beside it. At-Tabari also records that Mujahid read ta'lamun, and that Ibn 'Uyayna remarked: they did not teach it until they knew it.",
+            "bn": "তাবারী 'তুআল্লিমূন' পাঠকে অগ্রাধিকার দেন। এ পাঠের পক্ষের লোকেরা যুক্তি দিয়েছেন, যাকে শিক্ষক বলা হয় তাকে জ্ঞানীও বলা হয়ে যায়, কারণ না জেনে কেউ শেখায় না। কিন্তু জ্ঞানী মানেই শিক্ষক নয়। কুরতুবী মাক্কী থেকে একই কথা আনেন: দ্বিত্বযুক্ত রূপটি বেশি জোরালো, কারণ প্রত্যেক শিক্ষক জানে, কিন্তু যে জানে সে-ই শেখায় না। 'তা'লামূন'-এর পক্ষের লোকেরা দলিল দিয়েছেন পাশের 'তাদরুসূন' শব্দটি দিয়ে। তাবারী আরও জানান, মুজাহিদ পড়েছেন 'তা'লামূন', আর ইবন উয়াইনা মন্তব্য করেছেন: তারা না জেনে শেখায়নি।"
+          },
+          {
+            "en": "Wa-bi-ma kuntum tadrusun: and by what you study. At-Tabari takes dirasa as reciting the Book, and notes another view that it means fiqh, giving 'Asim's gloss: the Book is the Qur'an, and what you study is fiqh. Al-Baghawi says you read, and Ibn Kathir says you preserve its words. Ad-Dahhak, in Ibn Kathir, says whoever learns the Qur'an ought to become one who understands it. Al-Qurtubi also cites a saying raised to the Prophet ﷺ, through Ibn 'Abbas, about learning the Qur'an, and gives it no grading; it is only mentioned.",
+            "bn": "ওয়া বিমা কুনতুম তাদরুসূন: আর তোমরা যা অধ্যয়ন করো, তার কারণে। তাবারী দিরাসা বলতে কিতাব তিলাওয়াত বোঝেন। আরেকটি মতও তিনি জানান, এর অর্থ ফিকহ, এবং আসিমের ব্যাখ্যা দেন: কিতাব মানে কুরআন, আর অধ্যয়ন মানে ফিকহ। বাগাভী বলেন, তোমরা পড়ো। ইবন কাসীর বলেন, তোমরা এর শব্দগুলো মুখস্থ রাখো। ইবন কাসীরে দাহহাক বলেন, যে কুরআন শেখে তার উচিত এর গভীর বোঝার মানুষ হওয়া। কুরতুবী ইবন আব্বাস (রাঃ)-এর সূত্রে নবী ﷺ-এর দিকে সম্পৃক্ত কুরআন শেখা বিষয়ক একটি কথাও আনেন, কোনো মান উল্লেখ না করে। তাই এখানে শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Influence That Points Beyond Itself",
+          "bn": "যে প্রভাব নিজের দিকে টানে না"
+        },
+        "p": [
+          {
+            "en": "The verse is first of all about the prophets: given the most, they asked for nothing for themselves and called people only to Allah. But its measure reaches further, as Ibn Kathir and al-Hasan drew it. A teacher, an imam, a parent or a writer each holds some small share of trust and of other people's attention. The test is where that attention is sent. Knowledge that gathers people around its holder, so that his word stands in for the evidence, has taken a step in the direction the verse forbids.",
+            "bn": "আয়াতটি প্রথমত নবীদের নিয়ে। সবচেয়ে বেশি পেয়েও তাঁরা নিজের জন্য কিছু চাননি, মানুষকে ডেকেছেন কেবল আল্লাহর দিকে। তবে ইবন কাসীর ও হাসান যেমন দেখিয়েছেন, এর মাপকাঠি আরও দূর পর্যন্ত যায়। শিক্ষক, ইমাম, বাবা-মা, লেখক, প্রত্যেকের হাতে আমানতের আর মানুষের মনোযোগের ছোট একটা অংশ থাকে। পরীক্ষা হলো, সেই মনোযোগ কোথায় পাঠানো হচ্ছে। যে জ্ঞান মানুষকে তার ধারকের চারপাশে জড়ো করে, যাতে তার কথাই দলিলের জায়গা নিয়ে নেয়, সেই জ্ঞান আয়াতের নিষেধের দিকে এক কদম এগিয়ে গেছে।"
+          },
+          {
+            "en": "The alternative the verse gives is not silence but teaching. Be rabbaniyyin by what you teach and what you study: learn, pass it on, keep returning to the Book, and act on it, which is what nearly every commentator above folded into the word. As-Sa'di names the three together, knowledge, action and teaching, and says that when any one of them is missing, a lack enters. A reader can begin small: one thing learned well, practised, and taught to one other person.",
+            "bn": "আয়াত বিকল্প হিসেবে চুপ থাকতে বলে না, বলে শেখাতে। যা শেখাও আর যা পড়ো, তার মাধ্যমে রব্বানী হও। অর্থাৎ শেখা, অন্যকে পৌঁছে দেওয়া, বারবার কিতাবের কাছে ফিরে যাওয়া, আর সে অনুযায়ী আমল করা। উপরের প্রায় সব তাফসীরকার শব্দটির মধ্যে এ কথাটাই ভরে দিয়েছেন। সা'দী তিনটিকে একসঙ্গে নাম ধরে বলেন: জ্ঞান, আমল আর শিক্ষাদান। এর কোনো একটি হারিয়ে গেলেই ঘাটতি ঢোকে। পাঠক ছোট করে শুরু করতে পারেন: একটা জিনিস ভালো করে শেখা, নিজে আমল করা, তারপর আরেকজনকে শেখানো।"
+          }
+        ]
+      }
+    ]
+  },
   "3:81-82": {
     "sections": [
       {

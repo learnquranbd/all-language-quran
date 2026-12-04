@@ -41923,6 +41923,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Knowledge and wisdom are gifts that Allah teaches; receive them as a servant, put them to use, and let them lead you back to Him.",
     "lessonBn": "জ্ঞান ও হিকমাত আল্লাহর শেখানো দান। বান্দা হিসেবে তা গ্রহণ করুন, কাজে লাগান, আর সেই জ্ঞান যেন আপনাকে তাঁর দিকেই ফিরিয়ে নেয়।"
+  },
+  "3:79": {
+    "reflectionEn": "Allah gives a person the Book, judgement and prophethood, the highest trust a human can hold, and the verse says it is unthinkable that such a person would then turn round and say: be my servants instead of Allah's. What he says instead is: be people of the Lord, by what you teach of the Book and what you study. The greater the gift, the more firmly it points away from the one who received it. Most of us hold far smaller trusts: a little knowledge, a class, a family, a few people who listen. Do they bring people closer to Allah, or closer to me? And what I teach, do I first live by it?",
+    "reflectionBn": "আল্লাহ কাউকে কিতাব, প্রজ্ঞা আর নুবুওয়াত দেন। মানুষের হাতে এর চেয়ে বড় আমানত আর হয় না। আয়াত বলছে, এমন মানুষ ঘুরে দাঁড়িয়ে বলবে, আল্লাহকে ছেড়ে আমার বান্দা হয়ে যাও, এটা অকল্পনীয়। তিনি বরং বলেন, রব্বানী হও, যেহেতু তোমরা কিতাব শেখাও আর নিজেরাও পড়ো। দান যত বড়, তা দানপ্রাপ্ত মানুষটির কাছ থেকে তত দৃঢ়ভাবে দৃষ্টি সরিয়ে দেয় আল্লাহর দিকে। আমাদের বেশিরভাগের আমানত অনেক ছোট: সামান্য জ্ঞান, একটা ক্লাস, একটা পরিবার, কয়েকজন মানুষ যারা আমার কথা শোনে। তারা কি আমার কারণে আল্লাহর কাছাকাছি যায়, নাকি আমার কাছাকাছি? আর যা শেখাই, তা কি আগে নিজে মেনে চলি?",
+    "pointsEn": [
+      "Where do I hold even a little influence over others, and does it draw them to Allah or to me?",
+      "Have I ever wanted someone to obey me in a way that only Allah deserves?",
+      "Is there anyone whose word I follow on what is lawful and unlawful without asking for the evidence?",
+      "What I taught or advised this week, did I act on it myself?",
+      "What could I learn this month and pass on to one other person, so that both of us become more grounded in the Book?"
+    ],
+    "pointsBn": [
+      "কোথায় কোথায় অন্যদের উপর আমার সামান্য হলেও প্রভাব আছে? সেই প্রভাব কি তাদের আল্লাহর দিকে টানে, নাকি আমার দিকে?",
+      "আমি কি কখনো চেয়েছি কেউ আমার কথা এমনভাবে মানুক, যেভাবে মানার হক শুধু আল্লাহর?",
+      "হালাল-হারামের প্রশ্নে কারও কথা কি আমি দলিল না জেনেই মেনে নিই?",
+      "এ সপ্তাহে যা শিখিয়েছি বা যে পরামর্শ দিয়েছি, তার উপর কি নিজে আমল করেছি?",
+      "এ মাসে কী এমন শিখতে পারি যা আরেকজনকে শেখাব, যাতে আমরা দুজনেই কিতাবের সঙ্গে আরও গভীরভাবে যুক্ত হই?"
+    ],
+    "lessonEn": "Knowledge and influence are a trust that should lead people to Allah, never to yourself: learn, teach and live by what you teach.",
+    "lessonBn": "জ্ঞান আর প্রভাব এক আমানত, যা মানুষকে আল্লাহর দিকে নিয়ে যাবে, কখনো নিজের দিকে নয়। শিখুন, শেখান, আর যা শেখান তা নিজে মেনে চলুন।"
   }
 };
 
