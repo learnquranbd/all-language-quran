@@ -2230,5 +2230,149 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "80:40": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words, Then the Dust",
+          "bn": "চার শব্দ, তারপর ধুলো"
+        },
+        "p": [
+          {
+            "en": "Wa-wujuhun yawma'idhin 'alayha ghabarah: and faces, that Day, will have dust upon them. The verse is four Arabic words and has no verb. It sets a picture down and leaves it there. The opening wa joins it to 80:38, which began with the same two words, wujuhun yawma'idhin, for the bright faces. The noun is indefinite in both places: not all faces, but some faces, and then other faces. The passage has already sorted people once, into those fleeing one another; now it sorts them again, by what shows on the face.",
+            "bn": "ওয়া উজূহুন ইয়াওমাইযিন আলাইহা গাবারাহ: আর সেদিন কিছু মুখের উপর থাকবে ধুলো। আরবিতে আয়াতটি মাত্র চারটি শব্দের, এতে কোনো ক্রিয়াপদ নেই। একটা ছবি সামনে রেখে দিয়ে আয়াত থেমে যায়। শুরুর 'ওয়া' একে জুড়ে দেয় ৮০:৩৮-এর সঙ্গে। সেখানেও উজ্জ্বল মুখের কথা শুরু হয়েছিল ঠিক এই দুই শব্দে, উজূহুন ইয়াওমাইযিন। দুই জায়গাতেই 'মুখ' শব্দটি অনির্দিষ্ট। সব মুখ নয়, কিছু মুখ, তারপর আরও কিছু মুখ। মানুষকে একবার ভাগ করা হয়েছে, যখন সবাই একে অন্যের কাছ থেকে পালাচ্ছিল। এবার ভাগ হচ্ছে মুখে কী ফুটে আছে তা দেখে।"
+          },
+          {
+            "en": "Yawma'idhin, that Day, is now heard for the third time in four verses: in 80:37, where every person is absorbed in an affair of his own, in 80:38, and here. The word holds the reader to one Day and does not let the scene drift into the general. 'Alayha, upon them, places the ghabarah on the surface; on a plain reading it rests on the face rather than being named as part of it. The sentence is not finished here. 80:41 adds what covers these faces and 80:42 names who they are; this article keeps to the dust and only points ahead.",
+            "bn": "ইয়াওমাইযিন, অর্থাৎ সেদিন, শব্দটি চারটি আয়াতের মধ্যে এই নিয়ে তৃতীয়বার এল। প্রথমবার ৮০:৩৭-এ, যেখানে প্রত্যেকে নিজের ব্যাপার নিয়েই ডুবে আছে। তারপর ৮০:৩৮-এ, আর এখন এখানে। শব্দটি পাঠককে একটি নির্দিষ্ট দিনের সঙ্গে বেঁধে রাখে, দৃশ্যটাকে সাধারণ কথায় হারিয়ে যেতে দেয় না। 'আলাইহা' মানে তাদের উপর। সাদা চোখে পড়লে গাবারাহ মুখের অংশ নয়, মুখের উপরে জমে থাকা কিছু। বাক্যটা এখানেই শেষ নয়। ৮০:৪১ বলবে এই মুখগুলোকে আর কী ঢেকে ফেলবে, আর ৮০:৪২ বলবে এরা কারা। এ লেখা ধুলোর কথাতেই থাকবে, সামনের আয়াতগুলোর দিকে শুধু ইশারা করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dust, Smoke, or Grief",
+          "bn": "ধুলো, ধোঁয়া, নাকি দুঃখ"
+        },
+        "p": [
+          {
+            "en": "What is the ghabarah? The commentators give it in a few words each, and the words differ. Al-Qurtubi's note on the verse is two nouns: ghubar wa-dukhan, dust and smoke. His ghubar shares its root letters with the verse's ghabarah. Al-Baghawi reaches past the physical: sawad wa-ka'abat al-hamm wal-huzn, blackness, and the dejection of worry and grief. In one gloss the face is soiled from outside; in the other a gloom from within shows on it. At-Tabari does not define the word at all. He repeats it, ghabarah, and tells instead where it comes from, in a report taken up below.",
+            "bn": "গাবারাহ আসলে কী? তাফসীরকারেরা প্রত্যেকে অল্প কথায় এর অর্থ দেন, আর তাঁদের কথা এক রকম নয়। কুরতুবীর টীকা মাত্র দুটি শব্দ: গুবার ওয়া দুখান, ধুলো আর ধোঁয়া। তাঁর 'গুবার' আর আয়াতের 'গাবারাহ' একই ধাতুর অক্ষরে গড়া। বাগাভী বাহ্যিক জিনিস ছাড়িয়ে আরও ভেতরে যান: সাওয়াদ ওয়া কাআবাতুল হাম্মি ওয়াল হুযন, অর্থাৎ কালিমা, আর দুশ্চিন্তা ও দুঃখের বিষণ্ণতা। এক ব্যাখ্যায় মুখ ময়লা হয়েছে বাইরে থেকে, অন্যটিতে ভেতরের মেঘ এসে মুখে ছায়া ফেলেছে। তাবারী শব্দটির সংজ্ঞাই দেন না। তিনি 'গাবারাহ' শব্দটাই আবার বলেন, তারপর জানান এটা আসে কোথা থেকে। সেই বর্ণনার কথা পরে আসছে।"
+          },
+          {
+            "en": "Ibn Kathir reads the verse together with the next and spends his gloss on the second noun. Of tarhaquha qatarah he says ya'luha wa-yaghshaha: it rises over the faces and covers them, and the qatarah is sawad, blackness. In the abridged English version, Ibn 'Abbas (RA) is quoted on 80:41 that the faces will be overcome with darkness. The Muyassar paraphrases the whole picture without separating the two words: the faces of the people of the Fire will be muzlimah musawaddah, dark and blackened, with dhillah, abasement, covering them.",
+            "bn": "ইবন কাসীর এ আয়াতকে পরের আয়াতের সঙ্গে মিলিয়ে পড়েন, আর তাঁর ব্যাখ্যা খরচ করেন দ্বিতীয় শব্দটির উপর। 'তারহাকুহা কাতারাহ' প্রসঙ্গে তিনি বলেন: ইয়া'লূহা ওয়া ইয়াগশাহা, তা মুখগুলোর উপরে চড়ে বসবে আর ঢেকে ফেলবে। আর কাতারাহ মানে সাওয়াদ, কালিমা। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে ৮০:৪১ প্রসঙ্গে ইবন আব্বাস (রাঃ)-এর কথা আছে: মুখগুলো অন্ধকারে ছেয়ে যাবে। মুয়াসসার দুটি শব্দ আলাদা না করে পুরো ছবিটাই নিজের ভাষায় বলে দেয়। জাহান্নামবাসীদের মুখ হবে মুযলিমা মুসওয়াদ্দা, অন্ধকার ও কালো, আর যিল্লাহ, অর্থাৎ লাঞ্ছনা, তাদের ঢেকে রাখবে।"
+          },
+          {
+            "en": "These glosses do not contradict one another, and none of the commentators argues against another here. Dust and smoke, blackness, grief and dejection, abasement: each names a side of one state, and the reader need not choose among them. What the verse fixes is the place, upon the faces, and the time, that Day. What lies on the faces is described from several angles, perhaps because no single word of ours holds it. The plain English 'dust' keeps the sense of al-Qurtubi's ghubar, and the other commentators fill in what the dust means.",
+            "bn": "এই ব্যাখ্যাগুলো একটা আরেকটার বিরোধী নয়, আর এখানে কোনো তাফসীরকার অন্যজনের মত খণ্ডনও করেননি। ধুলো আর ধোঁয়া, কালিমা, দুঃখ আর বিষণ্ণতা, লাঞ্ছনা: প্রতিটি একই অবস্থার একেকটা দিক দেখায়। পাঠককে এর মধ্য থেকে একটা বেছে নিতে হবে না। আয়াত যা স্থির করে দেয় তা হলো জায়গা, মুখের উপর, আর সময়, সেদিন। মুখে কী জমে আছে, তা নানা দিক থেকে বলা হয়েছে। হয়তো আমাদের কোনো একটি শব্দে তা ধরা পড়ে না। 'ধুলো' শব্দটি কুরতুবীর 'গুবার'-এর অর্থ ধরে রাখে। আর বাকি তাফসীরকারেরা বুঝিয়ে দেন, সেই ধুলোর মানে কী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Faces Are Meant",
+          "bn": "এ মুখগুলো কাদের"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names the faces directly: wa-hiya wujuh al-kuffar, and they are the faces of the disbelievers. As-Sa'di does it by inserting one word into the verse as he quotes it: the faces of al-ashqiya', the wretched. The Muyassar ties the description to the verse that closes the passage. Those described this way, it says, are the ones who denied Allah's favours, belied His signs and dared His prohibitions through wickedness and transgression. The three agree on who is meant; they differ only in the word each chooses for them.",
+            "bn": "তাবারী সরাসরি বলে দেন এ মুখ কাদের: ওয়া হিয়া উজূহুল কুফফার, এগুলো কাফিরদের মুখ। সা'দী আয়াতটি উদ্ধৃত করার সময় ভেতরে একটি শব্দ বসিয়ে দেন: আল-আশকিয়া, হতভাগাদের মুখ। মুয়াসসার এই বর্ণনাকে জুড়ে দেয় অংশটির শেষ আয়াতের সঙ্গে। তার ভাষায়, এই বিবরণ যাদের, তারা আল্লাহর নিয়ামত অস্বীকার করেছে, তাঁর আয়াতকে মিথ্যা বলেছে, আর পাপাচার ও সীমালঙ্ঘনে তাঁর নিষেধের সীমা ডিঙানোর দুঃসাহস দেখিয়েছে। কাদের কথা বলা হচ্ছে, তা নিয়ে তিনজনই একমত। তফাত শুধু তাদের বোঝাতে কে কোন শব্দ বেছে নিয়েছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the close of the surah as a warning to those who reject the Qur'anic message and persist in opposing the Prophet ﷺ: they will face a day of reckoning when misery, shame and ignominy will be their lot. On these readings, the dusty faces are those whom 80:42 will name, and that verse is left to its own article. What 80:40 adds is that the outcome can be seen. It is no longer a hidden record kept somewhere out of sight. It sits upon the face itself, where neither its owner nor anyone else can miss it.",
+            "bn": "মাআরিফুল কুরআন সূরার এই শেষ অংশকে পড়ে এক সতর্কবাণী হিসেবে। যারা কুরআনের বার্তা প্রত্যাখ্যান করে আর নবী ﷺ-এর বিরোধিতায় অটল থাকে, তাদের সামনে আসবে হিসাবের এক দিন, যেদিন দুর্দশা, লজ্জা আর অপমানই হবে তাদের ভাগ্য। এসব ব্যাখ্যা অনুযায়ী, ধুলোমাখা মুখগুলো তাদেরই, যাদের পরিচয় দেবে ৮০:৪২। সে আয়াতের আলোচনা তার নিজের লেখায় থাকুক। ৮০:৪০ যা যোগ করে তা হলো, পরিণতিটা চোখে দেখা যায়। তা আর কোথাও লুকানো খাতায় লেখা নেই। তা বসে আছে মুখের উপর, যেখানে মুখের মালিক কিংবা অন্য কেউ, কারও চোখ এড়ানোর উপায় নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After the Flight, the Face",
+          "bn": "পালানোর পরে চেহারা"
+        },
+        "p": [
+          {
+            "en": "The placing matters. Ma'arif al-Qur'an sets 80:34 to 80:37 on the Plain of Gathering, in a horror so great that a person who sees another in front of him turns away from him. In that crowd no one is looking after anyone else. Then the faces are shown. Ibn Kathir, introducing the two pictures of 80:38 to 80:42, says the people will be divided into two parties. Nothing in the verse describes speech, a plea or an excuse. The face alone carries the news, and it carries it before a word is said.",
+            "bn": "আয়াতটি কোথায় বসানো, সেটাও গুরুত্বপূর্ণ। মাআরিফুল কুরআন ৮০:৩৪ থেকে ৮০:৩৭-এর দৃশ্য দেখায় হাশরের মাঠে। আতঙ্ক সেখানে এত তীব্র যে কেউ চোখের সামনে অন্যজনকে দেখলেও মুখ ফিরিয়ে নেবে। সেই ভিড়ে কেউ কারও খোঁজ রাখছে না। তারপরই মুখগুলো সামনে আনা হয়। ৮০:৩৮ থেকে ৮০:৪২-এর দুই ছবির শুরুতে ইবন কাসীর বলেন, মানুষ তখন দুই দলে ভাগ হয়ে যাবে। আয়াতে কোনো কথা, আবেদন বা অজুহাতের উল্লেখ নেই। খবরটা বহন করে শুধু মুখ, আর মুখ থেকে একটা কথা বের হওয়ার আগেই।"
+          },
+          {
+            "en": "This is our observation, not a commentator's: the order teaches something. First each person is shown alone with an affair that fills him; then the state of each is written on the face. The bright faces of 80:38 and 80:39 already have their article, and what they show is not retold here. On this side of the divide the point is starker. Whatever a person carried through the world, unseen by others, has come up to the surface, and no brother, parent, spouse or child is left beside him to stand in front of it.",
+            "bn": "এটা আমাদের নিজেদের পর্যবেক্ষণ, কোনো তাফসীরকারের কথা নয়: ক্রমটা থেকেই কিছু শেখার আছে। আগে প্রত্যেককে দেখানো হয় একা, নিজের এমন এক ব্যাপারে ডুবে, যা তাকে পুরোপুরি ঘিরে রেখেছে। তারপর প্রত্যেকের অবস্থা লেখা হয়ে যায় তার মুখে। ৮০:৩৮ ও ৮০:৩৯-এর উজ্জ্বল মুখ নিয়ে আলাদা লেখা আছে, সে কথা এখানে আবার বলা হবে না। বিভাজনের এ পাশে কথাটা আরও কঠিন। দুনিয়াজুড়ে মানুষ যা বয়ে বেড়িয়েছে, অন্যের চোখের আড়ালে, তা এখন উঠে এসেছে উপরে। ভাই, বাবা-মা, স্ত্রী বা সন্তান, কেউ আর পাশে নেই যে সামনে দাঁড়িয়ে তা আড়াল করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports, Held Lightly",
+          "bn": "দুটি বর্ণনা, সাবধানে রাখা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari adds a report introduced only with dhukira, it is mentioned, and with no chain. It says that the beasts, which Allah turns to dust on that Day after judging between them, have that dust turned into ghabarah on the faces of the people of disbelief. He does not say who reported it and gives no judgement on it. It is relayed here as he relays it, as something mentioned, and nothing in this article is built on it.",
+            "bn": "তাবারী একটি বর্ণনা যোগ করেন, শুরু করেন শুধু 'যুকিরা', অর্থাৎ 'বলা হয়ে থাকে', বলে, কোনো সনদ ছাড়া। তাতে আছে, সেদিন পশুদের মধ্যে বিচার শেষ করে আল্লাহ তাদের মাটি বানিয়ে দেবেন। সেই মাটিই কাফিরদের মুখে গাবারাহ হয়ে যাবে। কে এ কথা বর্ণনা করেছেন, তাবারী তা বলেন না, এর মান নিয়েও কিছু বলেন না। তিনি যেমন 'বলা হয়ে থাকে' বলে এনেছেন, এখানেও তেমনই রাখা হলো। এ লেখার কোনো কথা এর উপর দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "Ibn Kathir, in his Arabic tafsir, relays from Ibn Abi Hatim a narration raised to the Prophet ﷺ, through Ja'far ibn Muhammad from his father from his grandfather. It concerns the state of the disbeliever at the Gathering and links the dust on the faces to this verse. Ibn Kathir gives it from Ibn Abi Hatim alone, with one chain, and attaches no grading to it; the abridged English version leaves it out. For that reason its wording is not quoted or paraphrased here, and nothing is drawn from it.",
+            "bn": "ইবন কাসীর তাঁর আরবি তাফসীরে ইবন আবী হাতিম থেকে একটি বর্ণনা আনেন, যা নবী ﷺ পর্যন্ত পৌঁছানো বলে বলা হয়েছে। সূত্রটি জাফর ইবন মুহাম্মাদ থেকে, তিনি তাঁর পিতা থেকে, তিনি তাঁর দাদা থেকে। বিষয়টি হাশরে কাফিরের অবস্থা, আর বর্ণনাটি মুখের উপর ধুলোকে এ আয়াতের সঙ্গে যুক্ত করে। ইবন কাসীর এটা আনেন শুধু ইবন আবী হাতিম থেকে, একটিমাত্র সনদে, আর এর মান সম্পর্কে কিছু বলেন না। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে বর্ণনাটি নেই। তাই এখানে এর ভাষা উদ্ধৃত করা হয়নি, নিজের কথায় বলাও হয়নি, আর এ থেকে কিছু গ্রহণ করা হয়নি।"
+          },
+          {
+            "en": "No fetched tafsir attaches a sound hadith to this verse, and none gives an occasion of revelation for it. The verse is best read where it stands, as the second half of a pair of pictures near the close of the surah. That is enough. The Qur'an's own words carry the weight: four words, a Day, faces, and what rests upon them. The two reports are set aside not because anyone here has ruled on them, but because nothing that would have to be built on them can be built on what the sources give.",
+            "bn": "যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি, কোনোটি এর শানে নুযূলও বলেনি। আয়াতটি তাই যেখানে আছে সেখানেই পড়া ভালো, সূরার শেষ দিকের দুই ছবির দ্বিতীয়টি হিসেবে। এটুকুই যথেষ্ট। ভার বহন করে কুরআনের নিজের শব্দ: চারটি শব্দ, একটি দিন, কিছু মুখ, আর সেগুলোর উপর যা জমে আছে। বর্ণনা দুটি পাশে সরিয়ে রাখা হলো, এখানে কেউ এগুলোর বিচার করেছে বলে নয়। বরং উৎসগুলো এদের সম্পর্কে যতটুকু জানায়, তার উপর কিছু দাঁড় করানো যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Faces, Other Surahs",
+          "bn": "অন্য সূরায় একই মুখ"
+        },
+        "p": [
+          {
+            "en": "None of the commentators fetched here cites a parallel for this verse, so the links that follow are our own reading of the Qur'an's text. The pattern of faces on that Day, sorted in two, recurs. 75:22 and 75:24 open with the same wujuhun yawma'idhin: faces radiant, and faces contorted. 88:2 begins wujuhun yawma'idhin khashi'ah, faces humbled. 3:106 speaks of a Day when faces turn white and faces turn black, and the blackened ones are asked: did you disbelieve after your faith?",
+            "bn": "এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটি এ আয়াতের সঙ্গে অন্য কোনো আয়াত মিলিয়ে দেখায়নি। তাই নিচের মিলগুলো কুরআনের পাঠ থেকে আমাদের নিজেদের পড়া। সেদিন মুখগুলো দুই ভাগে ভাগ হওয়ার ছবি কুরআনে বারবার আসে। ৭৫:২২ ও ৭৫:২৪ শুরু হয় ঠিক এই উজূহুন ইয়াওমাইযিন দিয়ে: কিছু মুখ উজ্জ্বল, কিছু মুখ বিবর্ণ। ৮৮:২ শুরু হয় উজূহুন ইয়াওমাইযিন খাশিআহ দিয়ে, কিছু মুখ সেদিন অবনত। ৩:১০৬ বলে এমন এক দিনের কথা, যেদিন কিছু মুখ সাদা হবে, কিছু মুখ কালো। কালো মুখওয়ালাদের প্রশ্ন করা হবে: ঈমান আনার পর তোমরা কি কুফরী করেছিলে?"
+          },
+          {
+            "en": "The closest echo is 10:26 and 10:27. Of those who did good, 10:26 says la yarhaqu wujuhahum qatarun wa-la dhillah: no darkness will cover their faces, nor abasement. That is the same verb and the same root that 80:41 uses, tarhaquha qatarah, and the same abasement the Muyassar places on these faces. 10:27 then describes the faces of those who earned evil as if covered with pieces of the dark night. We claim no commentator's intent for these links; they are verses a reader can set side by side and weigh.",
+            "bn": "সবচেয়ে কাছের প্রতিধ্বনি ১০:২৬ ও ১০:২৭। যারা সৎকাজ করেছে, তাদের সম্পর্কে ১০:২৬ বলে: লা ইয়ারহাকু উজূহাহুম কাতারুন ওয়ালা যিল্লাহ, তাদের মুখ কালিমা বা লাঞ্ছনায় ঢাকা পড়বে না। ৮০:৪১-এ 'তারহাকুহা কাতারাহ' কথাটিতে ঠিক এই ক্রিয়া আর এই ধাতুই আছে। আর মুয়াসসার এই মুখগুলোর উপর যে লাঞ্ছনার কথা বলে, এখানেও সেই যিল্লাহ। তারপর ১০:২৭ বলে, যারা মন্দ কামাই করেছে তাদের মুখ যেন অন্ধকার রাতের টুকরো দিয়ে ঢাকা। এই মিলগুলোর পেছনে কোনো তাফসীরকারের উদ্দেশ্য আছে বলে আমরা দাবি করছি না। পাঠক আয়াতগুলো পাশাপাশি রেখে নিজে মিলিয়ে দেখতে পারেন।"
+          },
+          {
+            "en": "39:60 adds one more: on the Day of Resurrection those who lied about Allah are seen with their faces blackened. Read together, these verses make one point that the dust verse also makes. The face, which in this world can be composed, held still and made to smile, will on that Day tell the truth of what lies behind it. The image returns across several surahs, in different words, so it is better read as a settled part of how the Qur'an describes that Day than as a passing figure of speech.",
+            "bn": "৩৯:৬০ আরও একটি যোগ করে: কিয়ামতের দিন যারা আল্লাহর নামে মিথ্যা বলেছে, তাদের মুখ কালো দেখা যাবে। একসঙ্গে পড়লে এই আয়াতগুলো এমন একটা কথা বলে, যা ধুলোর আয়াতও বলে। দুনিয়াতে মুখকে সামলে রাখা যায়, স্থির রাখা যায়, জোর করে হাসানোও যায়। কিন্তু সেদিন মুখ বলে দেবে তার পেছনে আসলে কী ছিল। ছবিটা নানা সূরায়, নানা শব্দে ফিরে ফিরে আসে। তাই একে নিছক কথার অলংকার না ভেবে বরং সেদিনের বর্ণনায় কুরআনের এক স্থির অংশ হিসেবে পড়াই ভালো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Darkness Not of Skin",
+          "bn": "এ কালিমা গায়ের রং নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: faces on the Day of Judgement, as Allah portrays them, and the sorting belongs to Allah alone. It licenses nothing against any living person or community. No one may look at another face today and declare it one of these. The commentators name these faces as those of disbelievers and the wretched, and they speak of that Day, not of anyone we meet in the street. The warning is addressed to every reader, beginning with the one reading it now.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা এর পাঠে আছে: বিচারের দিনে কিছু মুখ, যেমনটা আল্লাহ এঁকেছেন। কে কোন দলে, সেই বাছাই একমাত্র আল্লাহর। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজ কারও মুখের দিকে তাকিয়ে কেউ বলতে পারে না, এ সেই মুখ। তাফসীরকারেরা এ মুখগুলোকে কাফির ও হতভাগাদের মুখ বলেছেন, আর তাঁরা কথা বলছেন সেই দিন নিয়ে, পথেঘাটে দেখা কোনো মানুষকে নিয়ে নয়। সতর্কবাণীটা প্রত্যেক পাঠকের জন্য, আর সবার আগে যিনি এখন পড়ছেন তাঁর জন্য।"
+          },
+          {
+            "en": "Nor has this darkness anything to do with the colour of anyone's skin in this world. The commentators who describe it speak of dust and smoke settling, of the gloom of worry and grief, of abasement covering the face. It is a state brought on by what a person did and denied, shown on that Day, not a complexion anyone is born with. Any use of this verse to look down on people of darker skin turns a warning about deeds into contempt for something no one chose, and the verse teaches nothing of the kind.",
+            "bn": "এই কালিমার সঙ্গে দুনিয়ায় কারও গায়ের রঙের কোনো সম্পর্ক নেই। তাফসীরকারেরা যখন এর বর্ণনা দেন, তখন বলেন ধুলো আর ধোঁয়া জমে থাকার কথা, দুশ্চিন্তা ও দুঃখের বিষণ্ণতার কথা, মুখ ঢেকে দেওয়া লাঞ্ছনার কথা। এ এক অবস্থা, মানুষের নিজের কাজ আর অস্বীকারের ফল, যা সেদিন প্রকাশ পাবে। জন্ম থেকে পাওয়া কোনো গায়ের রং এ নয়। কেউ যদি এ আয়াত দিয়ে কালো চামড়ার মানুষকে ছোট করে দেখে, তবে আমলের ব্যাপারে দেওয়া এক সতর্কবাণীকে সে বানিয়ে ফেলল এমন জিনিসের প্রতি অবজ্ঞা, যা কেউ নিজে বেছে নেয়নি। আয়াত এমন কিছুই শেখায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Dust Settles",
+          "bn": "ধুলো জমে যাওয়ার আগেই"
+        },
+        "p": [
+          {
+            "en": "If the face on that Day shows what was carried, then the face is being prepared now. The Muyassar's account of who these people are is a list of things done: denying favours, belying signs, daring the limits. Each of those has an opposite a person can take up today: thanks for a favour noticed, attention to a sign, a limit kept when keeping it costs something. On the commentators' readings the dust does not appear from nowhere. It answers to a life, and a life, while it lasts, can still be turned.",
+            "bn": "সেদিন মুখ যদি দেখায় মানুষ কী বয়ে এনেছে, তবে সেই মুখ তৈরি হচ্ছে এখনই। এরা কারা, সে প্রশ্নে মুয়াসসারের উত্তর আসলে কিছু কাজের তালিকা: নিয়ামত অস্বীকার করা, আয়াতকে মিথ্যা বলা, সীমা ডিঙানোর দুঃসাহস। এর প্রতিটির উল্টোটা আজই ধরা যায়। চোখে পড়া নিয়ামতের জন্য শুকরিয়া, একটি আয়াতের দিকে মনোযোগ, কষ্ট হলেও একটি সীমা মেনে চলা। তাফসীরকারদের ব্যাখ্যায় ধুলোটা শূন্য থেকে আসে না। তা একটা জীবনের জবাব। আর জীবন যতদিন আছে, ততদিন তার মোড় ঘোরানো যায়।"
+          },
+          {
+            "en": "The same Qur'an that draws these faces also gives the other promise. 10:26 says that those who did good will have no darkness and no abasement covering their faces. The dust verse is therefore not only a threat; it is a door shown while there is still time to walk through it. Whoever reads 80:40 and turns to Allah in repentance has read it as a warning is meant to be read. The question it leaves with each reader is simple and personal: what am I letting settle on my face today?",
+            "bn": "যে কুরআন এই মুখগুলোর ছবি আঁকে, সেই কুরআনই অন্য প্রতিশ্রুতিটাও দেয়। ১০:২৬ বলে, যারা সৎকাজ করেছে, তাদের মুখ কালিমা বা লাঞ্ছনায় ঢাকা পড়বে না। তাই ধুলোর আয়াত শুধু হুমকি নয়। এ যেন একটা দরজা, যা দেখানো হচ্ছে এমন সময়ে, যখন তা দিয়ে ঢোকার সুযোগ এখনো আছে। যে ৮০:৪০ পড়ে তওবা করে আল্লাহর দিকে ফিরে আসে, সে সতর্কবাণীটা ঠিক যেভাবে পড়ার কথা সেভাবেই পড়েছে। আয়াত প্রত্যেক পাঠকের কাছে একটা সহজ, একান্ত নিজের প্রশ্ন রেখে যায়: আজ আমি আমার মুখে কী জমতে দিচ্ছি?"
+          }
+        ]
+      }
+    ]
   }
 });

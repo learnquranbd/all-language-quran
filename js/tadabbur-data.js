@@ -40387,6 +40387,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Settle what you owe your family and rely on Allah before anyone else, because on that Day a man will flee even from his own brother.",
     "lessonBn": "পরিবারের কাছে যা পাওনা আছে তা আজই মিটিয়ে দিন, আর ভরসা রাখুন সবার আগে আল্লাহর উপর, কারণ সেদিন মানুষ নিজের ভাইয়ের কাছ থেকেও পালাবে।"
+  },
+  "80:40": {
+    "reflectionEn": "The passage has already shown people fleeing their own families, and faces lit with laughter. Now the other side: faces with dust upon them. The commentators gloss the word as dust and smoke, or as a blackness that is the gloom of worry and grief, and the next verse spreads darkness over it. Nothing is said of their wealth or their names, only of what rests on the face. What was carried in the heart has come up to the surface, where everyone can see it. This is not given so that I read anyone else's face. It is given so that I look at my own while it can still be washed: what am I gathering on it today?",
+    "reflectionBn": "আগের আয়াতগুলোতে দেখা গেছে, মানুষ নিজের পরিবার থেকেও পালাচ্ছে, আর কিছু মুখ হাসিতে ঝলমল করছে। এবার অন্য পাশ: এমন সব মুখ, যার উপর ধুলো জমে আছে। তাফসীরকারেরা শব্দটির অর্থ করেন ধুলো আর ধোঁয়া, কেউ বলেন কালিমা, দুশ্চিন্তা আর দুঃখের বিষণ্ণ ছায়া। পরের আয়াত তার উপর আরও অন্ধকার বিছিয়ে দেয়। তাদের ধনদৌলত বা নামের কোনো কথা নেই, কথা শুধু মুখের উপর যা জমেছে তা নিয়ে। অন্তরে যা বয়ে বেড়ানো হয়েছিল, তা উঠে এসেছে চেহারায়, সবার চোখের সামনে। অন্যের মুখ দেখে রায় দেওয়ার জন্য এ আয়াত নয়। এ আয়াত আমাকে নিজের মুখের দিকে তাকাতে বলে, যতক্ষণ তা ধুয়ে ফেলা যায়: আজ আমি এতে কী জমাচ্ছি?",
+    "pointsEn": [
+      "If what I carry inside were to show on my face this evening, what would I most want to wipe away first?",
+      "Which worry or grief in me today comes from a wrong I have not yet turned back from?",
+      "Have I ever looked at someone and pronounced what their end will be, when the verse leaves that sorting to Allah alone?",
+      "What one deed this week would I want resting on my face on that Day instead of dust?",
+      "When I hear the warning in these verses, do I point it at others, or turn it on myself first?"
+    ],
+    "pointsBn": [
+      "ভেতরে যা বয়ে বেড়াচ্ছি, তা যদি আজ সন্ধ্যায় আমার মুখে ফুটে উঠত, সবার আগে কোনটা মুছে ফেলতে চাইতাম?",
+      "আজ আমার কোন দুশ্চিন্তা বা কষ্টের গোড়ায় এমন কোনো অন্যায় আছে, যা থেকে এখনো ফিরে আসিনি?",
+      "সেদিনের বাছাই তো আল্লাহর হাতে। তবু আমি কি কখনো কারও দিকে তাকিয়ে তার পরিণতি ঘোষণা করে দিয়েছি?",
+      "এ সপ্তাহে এমন কোন একটি আমল করতে পারি, যা সেদিন ধুলোর বদলে আমার মুখে থাকুক বলে চাইব?",
+      "এ আয়াতগুলোর সতর্কবাণী শুনে আমি কি তা অন্যের দিকে তাক করি, নাকি আগে নিজের দিকে ফেরাই?"
+    ],
+    "lessonEn": "What a person carries inside will rest on the face that Day; turn back to Allah now, while the dust can still be washed away.",
+    "lessonBn": "ভেতরে যা বয়ে বেড়ানো হয়, সেদিন তা মুখের উপর জমে থাকবে। তাই ধুলো ধুয়ে ফেলার সময় থাকতেই এখন আল্লাহর দিকে ফিরে আসুন।"
   }
 };
 
