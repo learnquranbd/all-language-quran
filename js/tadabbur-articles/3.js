@@ -1203,6 +1203,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Share, Then a Summons",
+          "bn": "অংশ পেল, তারপর ডাক এল"
+        },
+        "p": [
+          {
+            "en": "Alam tara ila alladhina utu nasiban min al-kitab: have you not seen those who were given a portion of the Book? At-Tabari takes the question as addressed to the Prophet ﷺ, O Muhammad, and glosses nasib with hazz, a share or allotted part. The Muyassar uses the same word and opens on a note of wonder: have you seen, O Messenger, anything stranger than the state of these people, whom Allah gave a share of the Book?",
+            "bn": "আলাম তারা ইলাল্লাযীনা ঊতূ নাসীবাম মিনাল কিতাব: তুমি কি তাদের দেখনি, যাদের কিতাবের একটা অংশ দেওয়া হয়েছিল? তাবারীর মতে প্রশ্নটা নবী ﷺ-কে লক্ষ্য করে: হে মুহাম্মাদ, তুমি কি দেখনি? নাসীব শব্দের ব্যাখ্যায় তিনি লেখেন হায্য, অর্থাৎ ভাগ বা বরাদ্দ করা অংশ। মুয়াসসারও একই শব্দ ব্যবহার করে, আর শুরু করে বিস্ময়ের সুরে: হে রাসূল, আল্লাহ যাদের কিতাবের একটা ভাগ দিয়েছিলেন, তাদের অবস্থার চেয়ে আশ্চর্য কিছু কি তুমি দেখেছ?"
+          },
+          {
+            "en": "Ma'arif al-Qur'an places the verse in its run: verses 21 and 22 had been dealing with the Jews, and this one goes on to censure a particular stance of theirs. As-Sa'di names what the share should have meant. Allah had favoured them with His Book, he writes, so they ought to have been the most upright of people in holding to it and the quickest to submit to its rulings. The verse tells what happened instead.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে তার ধারাবাহিকতায় বসায়। ২১ ও ২২ নম্বর আয়াতে আলোচনা চলছিল ইহুদিদের নিয়ে, আর এ আয়াত তাদের একটি নির্দিষ্ট আচরণের নিন্দা করে। ওই অংশ পাওয়ার দাবি কী ছিল, সা'দী তা বলে দেন। আল্লাহ তাদের নিজের কিতাব দিয়ে অনুগ্রহ করেছিলেন। তাই কিতাব আঁকড়ে থাকায় তাদেরই হওয়ার কথা ছিল সবচেয়ে অটল, আর তার বিধান মানায় সবার চেয়ে দ্রুত। কিন্তু আয়াত জানায়, ঘটল উল্টোটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Torah, Qur'an, or Both?",
+          "bn": "তাওরাত, কুরআন, নাকি দুটোই?"
+        },
+        "p": [
+          {
+            "en": "Which Book is meant by kitab Allah? At-Tabari says the people of interpretation differed. Some said it is the Torah: they were called to accept what was in it, since the groups who claimed the earlier scriptures all affirmed it and its contents as Allah's rulings, before what was abrogated of them was abrogated. Under this view he places a report from Ibn Abbas, taken up below. Others said it is the Book Allah sent down to Muhammad ﷺ, and that a group of them was called to the Prophet ﷺ to judge between them with the truth, and refused.",
+            "bn": "কিতাবুল্লাহ বলতে কোন কিতাব? তাবারী জানান, তাফসীরকারেরা এখানে ভিন্নমত পোষণ করেছেন। কেউ বলেছেন, এটি তাওরাত। তাদের ডাকা হয়েছিল তাওরাতে যা আছে তা মেনে নিতে। কারণ আগের কিতাবের দাবিদার সব দলই তাওরাত আর তার বিষয়বস্তুকে আল্লাহর বিধান বলে স্বীকার করত, যদিও পরে তার কিছু অংশ রহিত হয়েছে। এই মতের পক্ষে তিনি ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন, যা নিচে আসছে। অন্যরা বলেছেন, এটি সেই কিতাব যা আল্লাহ মুহাম্মাদ ﷺ-এর উপর নাযিল করেছেন। তাদের একটি দলকে নবী ﷺ-এর কাছে ডাকা হয়েছিল, যেন তিনি সত্য দিয়ে তাদের মাঝে ফয়সালা করেন, আর তারা অস্বীকার করেছিল।"
+          },
+          {
+            "en": "For this second view at-Tabari brings Qatada: the Jews were called to the Book of Allah and to His Prophet to judge between them, while they found him written down with them in the Torah and the Injil, and they turned away. Ibn Jurayj, also in this group, speaks of the People of the Book being called to a Book to judge between them with the truth, and in the hudud, the fixed penalties, and of the Prophet ﷺ calling them to Islam while they turned from it.",
+            "bn": "দ্বিতীয় মতের পক্ষে তাবারী কাতাদার কথা আনেন। ইহুদিদের ডাকা হয়েছিল আল্লাহর কিতাব আর তাঁর নবীর দিকে, যেন তাদের মাঝে ফয়সালা হয়। অথচ নিজেদের কাছে থাকা তাওরাত ও ইনজীলে তারা তাঁর কথা লেখা পেত, তবু মুখ ফিরিয়ে নিল। এই দলের আরেকজন ইবন জুরাইজ। তিনি বলেন, আহলে কিতাবকে একটি কিতাবের দিকে ডাকা হতো, যেন তা সত্য দিয়ে তাদের মাঝে ফয়সালা করে, হুদূদ বা নির্ধারিত দণ্ডের ব্যাপারেও। আর নবী ﷺ তাদের ইসলামের দিকে ডাকতেন, কিন্তু তারা সে ডাক থেকে ফিরে যেত।"
+          },
+          {
+            "en": "Al-Baghawi records the same split. For the Qur'an he gives Qatada and a report from ad-Dahhak from Ibn Abbas: Allah made the Qur'an the arbiter between them and the Messenger ﷺ, and it judged against the Jews and Christians that they were not on guidance, so they turned from it. For the Torah he cites others. The Muyassar takes it as the Qur'an outright. Ibn Kathir reads the verse as censuring Jews and Christians who claim to hold to their two Books, the Torah and the Injil, and turn away when called to what those Books command, including following Muhammad ﷺ.",
+            "bn": "বাগাভীও একই বিভক্তি তুলে ধরেন। কুরআনের পক্ষে তিনি আনেন কাতাদাকে, আর দাহহাকের সূত্রে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা: আল্লাহ কুরআনকে তাদের ও রাসূল ﷺ-এর মাঝে বিচারক বানিয়েছিলেন। কুরআন ইহুদি ও খ্রিস্টানদের বিপক্ষে রায় দিল যে তারা হিদায়াতের উপর নেই, তাই তারা মুখ ফিরিয়ে নিল। তাওরাতের পক্ষে তিনি উল্লেখ করেন অন্যদের। মুয়াসসার সরাসরি কুরআন বলেই ধরে। ইবন কাসীরের পাঠে আয়াতটি সেই ইহুদি ও খ্রিস্টানদের নিন্দা করে, যারা নিজেদের দুই কিতাব তাওরাত ও ইনজীল আঁকড়ে থাকার দাবি করে। অথচ ওই দুই কিতাবের হুকুমের দিকে, মুহাম্মাদ ﷺ-এর অনুসরণসহ, ডাকা হলে তারা মুখ ফিরিয়ে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proof From Their Own Book",
+          "bn": "তাদেরই কিতাব থেকে প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then gives his own preference. Allah, he says, is telling of a party of the Jews living around the place to which the Prophet ﷺ had migrated, in his lifetime, people with knowledge of the Torah, who were called to the Book of Allah which they affirmed was from Allah, the Torah, in some matter they disputed with the Prophet ﷺ. His reason: they denied the Qur'an and, by their own claim, affirmed the Torah, so an argument drawn from what they professed was more telling against them and cut off their excuse more completely.",
+            "bn": "এরপর তাবারী নিজের পছন্দের মত জানান। তাঁর মতে আল্লাহ এখানে ইহুদিদের একটি দলের কথা বলছেন। তারা থাকত নবী ﷺ-এর হিজরতের জায়গার আশপাশে, তাঁর জীবদ্দশায়, আর তাওরাতের জ্ঞান তাদের ছিল। নবী ﷺ-এর সঙ্গে কোনো এক বিরোধে তাদের ডাকা হয়েছিল এমন কিতাবের দিকে, যাকে তারা নিজেরাই আল্লাহর পক্ষ থেকে বলে মানত, অর্থাৎ তাওরাত। কারণটা তিনি দেন আলোচনার শেষে। কুরআনকে তারা মিথ্যা বলত, আর নিজেদের দাবিমতে তাওরাতকে সত্য মানত। তাই তাদের নিজেদের মানা কিতাব থেকে আনা প্রমাণ তাদের বিরুদ্ধে বেশি জোরালো, আর অজুহাতের পথ পুরোপুরি বন্ধ করে দেয়।"
+          },
+          {
+            "en": "What was the dispute? At-Tabari lists four possibilities: the matter of Muhammad ﷺ and his prophethood; the matter of Ibrahim (AS) and his religion; the call to Islam and to affirming it; or a prescribed penalty. Each was something they had disputed with the Prophet ﷺ, and in each he called them to the Torah's judgement. Then he says there is nothing in the verse to show which of these it was, and that we have no need to know, because what they were called to was in any case something their own religion obliged them to accept.",
+            "bn": "বিরোধটা কী নিয়ে ছিল? তাবারী চারটি সম্ভাবনার কথা বলেন: মুহাম্মাদ ﷺ ও তাঁর নবুওয়াতের বিষয়, ইবরাহীম (আঃ) ও তাঁর দ্বীনের বিষয়, ইসলামের দাওয়াত ও তা মেনে নেওয়ার বিষয়, অথবা কোনো নির্ধারিত দণ্ড। প্রতিটি বিষয়েই তারা নবী ﷺ-এর সঙ্গে বিতর্ক করেছিল, আর প্রতিটিতেই তিনি তাদের তাওরাতের ফয়সালার দিকে ডেকেছিলেন। এরপর তাবারী বলেন, এর কোনটা ছিল, আয়াতে তার কোনো ইঙ্গিত নেই। জানার প্রয়োজনও আমাদের নেই। কারণ যেদিকেই ডাকা হোক, সে ডাকে সাড়া দেওয়া তাদের নিজেদের দ্বীনেই ফরয ছিল।"
+          },
+          {
+            "en": "By refusing, at-Tabari adds, they denied what was in their own Book and went back on the covenants taken from them to establish it and act on it. Their denial of Muhammad ﷺ and the truth he brought was therefore of a piece with denying Musa (AS) and what he brought, even while they claimed allegiance to Musa and affirmed him. The refusal did not fall only on the new messenger; it reached back to the messenger they said they followed.",
+            "bn": "তাবারী আরও বলেন, অস্বীকার করে তারা নিজেদের কিতাবের কথাই অস্বীকার করল। কিতাব কায়েম করা আর তার উপর আমল করার যে অঙ্গীকার তাদের কাছ থেকে নেওয়া হয়েছিল, তা-ও ভঙ্গ করল। তাই মুহাম্মাদ ﷺ আর তাঁর আনা সত্যকে অস্বীকার করা আসলে মূসা (আঃ) আর তাঁর আনা বাণীকে অস্বীকার করারই সমান, যদিও মুখে তারা মূসা (আঃ)-এর অনুসারী বলে দাবি করত, তাঁকে মানত। অর্থাৎ প্রত্যাখ্যানটা শুধু নতুন রাসূলের উপর পড়েনি। যাঁর অনুসারী বলে তারা দাবি করত, তাঁর পর্যন্ত গিয়ে পৌঁছেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Occasions Told, Left Open",
+          "bn": "বর্ণিত উপলক্ষ, খোলা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, al-Qurtubi and al-Baghawi all bring a report from Ibn Abbas set in the Bayt al-Midras, about a dispute with a group of Jews over the religion of Ibrahim (AS). At-Tabari gives it through Ibn Ishaq, al-Baghawi through Sa'id ibn Jubayr and Ikrima, and al-Qurtubi names Ibn Abbas alone. None of them grades it, so it is mentioned here and not quoted. Al-Qurtubi adds an-Naqqash's version, which ties the verse to a denial of the Prophet's prophethood ﷺ; that too is only mentioned.",
+            "bn": "তাবারী, কুরতুবী ও বাগাভী তিনজনই ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন, যার ঘটনাস্থল বায়তুল মিদরাস। বিষয় ছিল ইবরাহীম (আঃ)-এর দ্বীন নিয়ে একদল ইহুদির সঙ্গে বিতর্ক। তাবারী এটি এনেছেন ইবন ইসহাকের সূত্রে, বাগাভী সাঈদ ইবন জুবাইর ও ইকরিমার সূত্রে, আর কুরতুবী শুধু ইবন আব্বাস (রাঃ)-এর নাম বলেছেন। তাঁদের কেউই এর মান নির্ণয় করেননি। তাই এখানে কেবল উল্লেখ করা হলো, উদ্ধৃতি দেওয়া হলো না। কুরতুবী নাক্কাশের একটি ভাষ্যও আনেন, যেখানে আয়াতটিকে নবী ﷺ-এর নবুওয়াত অস্বীকারের ঘটনার সঙ্গে যুক্ত করা হয়েছে। সেটিও শুধু উল্লেখের পর্যায়ে থাকল।"
+          },
+          {
+            "en": "Al-Baghawi also relays, through al-Kalbi from Abu Salih from Ibn Abbas, a longer story from Khaybar about the penalty for adultery and what the Torah said of it. Al-Qurtubi notes that the verse has been said to concern that matter, and defers it to Surat al-Ma'ida; it is named here, not retold, and its place is 5:44. None of the commentaries fetched for this verse attaches a sound, graded hadith to it. At-Tabari's remark is the safest ground: the verse does not say which dispute it was, and its lesson does not wait on knowing.",
+            "bn": "বাগাভী কালবীর সূত্রে, আবু সালিহ হয়ে ইবন আব্বাস (রাঃ) থেকে খায়বারের একটি দীর্ঘ কাহিনিও আনেন। বিষয় ছিল ব্যভিচারের শাস্তি, আর সে ব্যাপারে তাওরাত কী বলে। কুরতুবী জানান, কেউ কেউ বলেছেন আয়াতটি ওই ঘটনা নিয়েই, আর বিস্তারিত আলোচনা তিনি সূরা মায়িদার জন্য রেখে দেন। এখানে কাহিনিটির শুধু নাম নেওয়া হলো, পুনরায় বলা হলো না। তার জায়গা ৫:৪৪। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে মান নির্ণীত কোনো সহীহ হাদীস যুক্ত করেনি। সবচেয়ে নিরাপদ ভিত্তি তাবারীর কথাটাই: কোন বিরোধ, আয়াত তা বলে না। আর আয়াতের শিক্ষা তা জানার উপর নির্ভর করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned With Body and Heart",
+          "bn": "শরীরও ফিরল, মনও ফিরল"
+        },
+        "p": [
+          {
+            "en": "Thumma yatawalla fariqun minhum wa-hum mu'ridun: then a party of them turns away, and they are averse. At-Tabari explains the first verb as turning the back on the Book of Allah whose judgement was called for, averse to it and leaving it, while knowing its truth and its proof. As-Sa'di splits the two words into two acts: they turned away with their bodies, and were averse with their hearts. Ibn Kathir calls the verse the utmost in blame, naming their opposition and obstinacy.",
+            "bn": "সুম্মা ইয়াতাওয়াল্লা ফারীকুম মিনহুম ওয়া হুম মু'রিদূন: এরপর তাদের একদল মুখ ফিরিয়ে নেয়, আর তারা বিমুখ। প্রথম ক্রিয়াটির ব্যাখ্যায় তাবারী বলেন, যে আল্লাহর কিতাবের ফয়সালার দিকে ডাকা হলো, তার দিকে পিঠ ফিরিয়ে চলে যাওয়া, বিমুখ হয়ে সরে পড়া, অথচ তার সত্যতা আর প্রমাণ সে জানে। সা'দী দুটি শব্দকে দুটি আলাদা কাজ হিসেবে দেখেন। তারা শরীর নিয়ে ফিরে গেল, আর মন দিয়ে বিমুখ হলো। ইবন কাসীর আয়াতটিকে নিন্দার চূড়ান্ত বলেন, কারণ এতে তাদের বিরোধিতা আর একগুঁয়েমির কথা সরাসরি উল্লেখ হয়েছে।"
+          },
+          {
+            "en": "The Muyassar puts the motive plainly. When the ruling did not agree with their desires, many of them refused Allah's judgement, because turning from the truth had become their habit. Read beside as-Sa'di, the picture is of people who might stay in their seats and still have left. The body can turn without the heart, and the heart while the body stays; the verse names both.",
+            "bn": "মুয়াসসার কারণটা সোজাসুজি বলে দেয়। ফয়সালা যখন তাদের খেয়ালখুশির সঙ্গে মিলল না, তাদের অনেকেই আল্লাহর ফয়সালা মানতে অস্বীকার করল, কারণ সত্য থেকে মুখ ফেরানো তাদের অভ্যাসে পরিণত হয়েছিল। সা'দীর ব্যাখ্যার পাশে রেখে পড়লে ছবিটা দাঁড়ায় এমন: মানুষ নিজের জায়গায় বসে থেকেও আসলে চলে যেতে পারে। মন না ফিরলেও শরীর ফিরতে পারে, আবার শরীর বসে থাকলেও মন ফিরে যেতে পারে। আয়াত দুটোরই নাম নেয়।"
+          },
+          {
+            "en": "Notice the word fariq, a party. The verse does not say all of them turned away, and the commentators speak of a party or of many of them, not of everyone. It describes what a party of the People of the Book did when they were called, in the Prophet's time ﷺ. It licenses nothing against any Jew or Christian living today, nor against any community, and gives no one leave to cast a neighbour as that party. Its sharper edge faces the reader.",
+            "bn": "ফারীক শব্দটি খেয়াল করুন, মানে একটি দল। আয়াত বলে না যে তাদের সবাই মুখ ফিরিয়েছিল। তাফসীরকারেরাও বলেন একটি দলের কথা, বা তাদের অনেকের কথা, সবার কথা নয়। আয়াতটি বর্ণনা করে নবী ﷺ-এর যুগে আহলে কিতাবের একটি দলকে ডাকা হলে তারা কী করেছিল। আজকের কোনো ইহুদি বা খ্রিস্টান, কিংবা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। প্রতিবেশীকে সেই দলের লোক বানিয়ে দেওয়ার অধিকারও কাউকে দেয় না। এর আসল ধার পাঠকের নিজের দিকে ফেরানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Book as Judge",
+          "bn": "কিতাব নিজেই বিচারক"
+        },
+        "p": [
+          {
+            "en": "Li-yahkuma baynahum: that it may judge between them. Al-Qurtubi records a variant. The majority read li-yahkuma, so that the Book is the one judging; Abu Ja'far Yazid ibn al-Qa'qa' read li-yuhkama, in the passive, that judgement may be given between them. Al-Qurtubi prefers the first reading and gives his reason from 45:29: this is Our Book, it speaks against you with the truth. On the majority reading the authority sits in the text itself.",
+            "bn": "লিইয়াহকুমা বাইনাহুম: যেন তা তাদের মাঝে ফয়সালা করে। কুরতুবী এখানে একটি ভিন্ন কিরাআত উল্লেখ করেন। অধিকাংশ কারী পড়েছেন লিইয়াহকুমা, যাতে ফয়সালাকারী কিতাব নিজেই। আবু জাফর ইয়াযীদ ইবনুল কা'কা' পড়েছেন লিইউহকামা, কর্মবাচ্যে, অর্থাৎ যেন তাদের মাঝে ফয়সালা দেওয়া হয়। কুরতুবী প্রথম কিরাআতকেই উত্তম বলেন, আর যুক্তি দেন ৪৫:২৯ থেকে: এই আমার কিতাব, তোমাদের বিরুদ্ধে সত্য কথা বলে। অধিকাংশের কিরাআতে কর্তৃত্ব থাকে খোদ কিতাবের হাতে।"
+          },
+          {
+            "en": "Why would people who held a share of such a Book refuse its verdict? The next verse gives the reason: they claimed the Fire would touch them only for a number of days. Ma'arif al-Qur'an reads 3:24 as the cause of their indifference, and Ibn Kathir says that this false claim was what made them bold enough to defy the truth. That claim belongs to 3:24 and 3:25 and is not unpacked here. The link is what matters here: a false sense of safety sat underneath the turning away.",
+            "bn": "এমন কিতাবের অংশ যাদের হাতে, তারা তার রায় কেন মানবে না? পরের আয়াত কারণটা বলে দেয়: তারা দাবি করত, গোনা কয়েকটা দিন ছাড়া আগুন তাদের স্পর্শ করবে না। মাআরিফুল কুরআন ৩:২৪-কে তাদের উদাসীনতার কারণ হিসেবে পড়ে। ইবন কাসীর বলেন, এই মিথ্যা দাবিই তাদের সত্যের বিরুদ্ধে দাঁড়ানোর দুঃসাহস জুগিয়েছিল। দাবিটির বিস্তারিত ৩:২৪ ও ৩:২৫ আয়াতের বিষয়, এখানে খোলা হলো না। এ আয়াতের জন্য জরুরি শুধু যোগসূত্রটা: মুখ ফেরানোর নিচে চাপা ছিল নিরাপদ থাকার এক ভুল ধারণা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bound to Answer the Court",
+          "bn": "আদালতের ডাকে হাজির হওয়ার দায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws legal points from the verse. The first: whoever is summoned to a judge must go, since these people were summoned to the Book of Allah; one who refuses is in breach and deserves a disciplinary rebuke in proportion to the case. He remarks that this ruling was applied in his day in al-Andalus and the Maghrib, though not in Egypt, and that it is set out in Surat an-Nur, 24:48 to 24:50, where a party turns away when called to Allah and His Messenger to judge between them.",
+            "bn": "কুরতুবী আয়াত থেকে কয়েকটি ফিকহি মাসআলা বের করেন। প্রথমটি হলো, কাউকে বিচারকের কাছে ডাকা হলে তাকে যেতেই হবে, কারণ এখানে ডাকা হয়েছিল আল্লাহর কিতাবের দিকে। যে যাবে না, সে বিধান লঙ্ঘনকারী। মামলার ধরন অনুযায়ী তাকে শাসনমূলক তিরস্কার করা উচিত। তিনি জানান, তাঁর সময়ে আন্দালুস ও মাগরিবে এ বিধান চালু ছিল, মিসরে ছিল না। সূরা নূরের ২৪:৪৮ থেকে ২৪:৫০ আয়াতে বিষয়টি স্পষ্ট বলা আছে, যেখানে আল্লাহ ও তাঁর রাসূলের দিকে ফয়সালার জন্য ডাকা হলে একটি দল মুখ ফিরিয়ে নেয়।"
+          },
+          {
+            "en": "He mentions, through az-Zuhri from al-Hasan, a report attributed to the Prophet ﷺ on the same point, and then quotes Ibn al-'Arabi's verdict that the report is batil, baseless, so it is only named here and nothing rests on it. He also cites the Maliki jurist Ibn Khuwayz Mindad: everyone summoned to a judge's session must answer, unless he knows the judge to be corrupt, or knows of the judge's enmity towards the claimant or the defendant.",
+            "bn": "এ বিষয়ে তিনি যুহরীর সূত্রে হাসান থেকে নবী ﷺ-এর নামে বর্ণিত একটি কথা উল্লেখ করেন। তারপর ইবনুল আরাবীর রায় উদ্ধৃত করেন যে বর্ণনাটি বাতিল, ভিত্তিহীন। তাই এখানে শুধু তার নাম নেওয়া হলো, এর উপর কিছু দাঁড় করানো হলো না। তিনি মালিকী ফকীহ ইবন খুওয়াইয মিন্দাদের কথাও আনেন: বিচারকের মজলিসে যাকেই ডাকা হোক, তাকে সাড়া দিতে হবে। ব্যতিক্রম শুধু তখন, যখন সে জানে বিচারক ফাসিক, কিংবা বাদী বা বিবাদীর প্রতি বিচারকের শত্রুতার কথা জানে।"
+          },
+          {
+            "en": "His third point is wider. The verse, he says, shows that the laws of those before us are law for us unless we know them to be abrogated. Muslims do not read the Torah and act on it, he explains, because those who hold it were not trustworthy with it and altered it; were a part known to be unchanged, reading it would be allowed. He cites Umar telling Ka'b to read it if he knew it to be the Torah sent down to Musa (AS), and adds that the Prophet ﷺ knew what in it was unchanged, which is why he called them to it.",
+            "bn": "তাঁর তৃতীয় কথাটি আরও ব্যাপক। তিনি বলেন, আয়াতটি প্রমাণ করে যে আমাদের আগের শরীয়তগুলো আমাদের জন্যও শরীয়ত, যদি না জানা যায় যে তা রহিত হয়েছে। মুসলিমরা কেন তাওরাত পড়ে না, তার উপর আমল করে না? তাঁর ব্যাখ্যা, যাদের হাতে তাওরাত, তারা তার আমানত রক্ষা করেনি, বদলে দিয়েছে। কোনো অংশ অপরিবর্তিত বলে নিশ্চিত জানা গেলে তা পড়া জায়েয হতো। তিনি উল্লেখ করেন, উমর (রাঃ) কা'বকে বলেছিলেন, এটি যদি মূসা (আঃ)-এর উপর নাযিল হওয়া তাওরাত বলে জানো, তবে পড়ো। কুরতুবী যোগ করেন, তাওরাতের কোন অংশ অপরিবর্তিত, নবী ﷺ তা জানতেন। তাই তিনি তাদের সেদিকে ডেকেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called to the Book Today",
+          "bn": "ডাক যখন আমাদের কাছে আসে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not leave the verse with them. Within the blame, he writes, lies a warning to us not to do as they did, lest the same blame and punishment reach us. What is required of everyone called to the Book of Allah is to hear, obey and submit, and he cites 24:51: the only word of the believers, when they are called to Allah and His Messenger to judge between them, is that they say, we hear and we obey.",
+            "bn": "সা'দী আয়াতটিকে শুধু তাদের মধ্যে আটকে রাখেন না। তিনি লেখেন, এ নিন্দার ভেতরেই আমাদের জন্য সতর্কবাণী আছে, যেন আমরা তাদের মতো না করি। নইলে যে নিন্দা আর শাস্তি তাদের উপর এসেছে, তা আমাদের উপরও আসবে। আল্লাহর কিতাবের দিকে যাকেই ডাকা হোক, তার কর্তব্য শোনা, মানা আর আত্মসমর্পণ করা। এর পক্ষে তিনি ২৪:৫১ আয়াত আনেন: মু'মিনদের কথা তো এটাই, যখন তাদের আল্লাহ ও তাঁর রাসূলের দিকে ডাকা হয় যেন তিনি তাদের মাঝে ফয়সালা করেন, তখন তারা বলে, আমরা শুনলাম ও মানলাম।"
+          },
+          {
+            "en": "The test in the verse is narrow and searching. It is not whether a person respects the Book, quotes it or keeps it close; those described here held a share of it. The test is what happens when the Book is opened on the very matter in dispute and its answer is not what was hoped for. So the verse can be carried as a question to oneself before any question about others: when a ruling I know runs against my interest, do I come when called, with body and heart together, or do I look for somewhere else to stand?",
+            "bn": "আয়াতের পরীক্ষাটা সরু, কিন্তু গভীরে খোঁজে। প্রশ্ন এটা নয় যে কেউ কিতাবকে সম্মান করে কি না, উদ্ধৃত করে কি না, কাছে রাখে কি না। এখানে যাদের কথা, তাদের হাতেও তো কিতাবের অংশ ছিল। আসল পরীক্ষা তখন, যখন বিরোধের ঠিক বিষয়টিতেই কিতাব খোলা হয়, আর তার উত্তর মনের আশার সঙ্গে মেলে না। তাই অন্যদের নিয়ে প্রশ্ন তোলার আগে আয়াতটাকে নিজের কাছে প্রশ্ন হিসেবে বয়ে নেওয়া যায়। জানা কোনো বিধান যখন আমার স্বার্থের বিপক্ষে যায়, ডাক এলে আমি কি শরীর আর মন একসঙ্গে নিয়ে হাজির হই, নাকি দাঁড়ানোর অন্য জায়গা খুঁজি?"
+          }
+        ]
+      }
+    ]
+  },
   "3:26-27": {
     "sections": [
       {

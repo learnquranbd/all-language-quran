@@ -41265,6 +41265,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hope is not a promise you can write for yourself; turn back before sins gather around you and leave no way out.",
     "lessonBn": "আশা এমন প্রতিশ্রুতি নয় যা নিজে নিজে লিখে নেওয়া যায়। গুনাহ চারদিক থেকে ঘিরে ধরে বেরোনোর পথ বন্ধ করার আগেই ফিরে আসুন।"
+  },
+  "3:23": {
+    "reflectionEn": "They had been given a share of a Book, and that share should have made them the first to answer when it was opened to settle what they disputed. When the call came, a party of them turned away, and the verse adds that they were averse: the back turned, and the heart turned with it. It is easy to read this about other people. Yet anyone who holds a share of revelation can do the same thing quietly. I quote the verse that suits me and walk past the one that rules against me. I ask for a ruling with my answer already chosen. When the Book speaks on a matter I would rather it left alone, do I come forward, or do I find somewhere else to stand?",
+    "reflectionBn": "তাদের হাতে একটি কিতাবের অংশ দেওয়া হয়েছিল। সেই অংশের দাবি ছিল, বিরোধ মেটাতে যখন কিতাব খোলা হবে, সবার আগে তারাই সাড়া দেবে। ডাক যখন এল, তাদের একদল মুখ ফিরিয়ে চলে গেল। আয়াত আরও বলে, তারা বিমুখও ছিল: পিঠ ফিরল, সঙ্গে মনটাও ফিরল। এ কথা অন্যদের ব্যাপারে পড়া সহজ। কিন্তু ওহির কিছু অংশ যার হাতে আছে, সে-ও চুপিচুপি একই কাজ করতে পারে। যে আয়াত আমার পক্ষে যায়, তা আমি উদ্ধৃত করি, আর যেটা আমার বিপক্ষে রায় দেয়, তার পাশ কাটিয়ে যাই। ফয়সালা চাই ঠিকই, কিন্তু উত্তরটা আগেই মনে ঠিক করে রাখি। যে বিষয়ে আল্লাহর কিতাব কথা না বললেই আমি খুশি হতাম, সেখানে কিতাব যখন কথা বলে, আমি কি এগিয়ে আসি, নাকি দাঁড়ানোর জন্য অন্য কোনো জায়গা খুঁজি?",
+    "pointsEn": [
+      "Which ruling of the Qur'an do I already know, and still keep at a distance because it would cost me something?",
+      "When I ask what Allah's Book says about a dispute, am I ready for an answer that goes against me?",
+      "Have I ever stayed in the room with my body while my heart had already left?",
+      "What share of the Book has been given to me, and what would it look like to be quick to act on it?",
+      "When someone invites me to settle a disagreement by the Qur'an, do I welcome it or look for a way around it?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন বিধান আমি জানি, তবু দূরে সরিয়ে রাখি, কারণ মানলে আমার কিছু ছাড়তে হবে?",
+      "কোনো বিরোধে আল্লাহর কিতাব কী বলে, তা যখন জানতে চাই, আমার বিপক্ষে যায় এমন উত্তরের জন্য কি আমি প্রস্তুত থাকি?",
+      "এমন কি কখনো হয়েছে যে শরীরটা মজলিসে বসে ছিল, অথচ মন আগেই উঠে চলে গেছে?",
+      "কিতাবের কোন অংশ আমাকে দেওয়া হয়েছে, আর তার উপর দ্রুত আমল করা আমার জীবনে দেখতে কেমন হতো?",
+      "কেউ যখন কুরআন দিয়ে কোনো মতভেদ মেটানোর ডাক দেয়, আমি কি সে ডাক সাদরে নিই, নাকি এড়িয়ে যাওয়ার পথ খুঁজি?"
+    ],
+    "lessonEn": "When you are called to what Allah's Book says, answer with body and heart, most of all when its ruling goes against what you wanted.",
+    "lessonBn": "আল্লাহর কিতাবের দিকে ডাক এলে শরীর ও মন দুটো দিয়েই সাড়া দিন, বিশেষ করে যখন তার ফয়সালা আপনার চাওয়ার বিপক্ষে যায়।"
   }
 };
 
