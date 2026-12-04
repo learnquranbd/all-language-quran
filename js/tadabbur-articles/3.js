@@ -2567,6 +2567,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:48": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Good News Made Whole",
+          "bn": "সুসংবাদের পূর্ণতা"
+        },
+        "p": [
+          {
+            "en": "The angels' announcement to Maryam began in 3:45 with a word from Allah whose name would be the Messiah, 'Isa son of Maryam. 3:46 adds that he would speak to people in the cradle and in maturity. Then Maryam asks, in 3:47, how she will have a child when no man has touched her, and the answer comes: such is Allah, He creates what He wills. 3:48 takes up the list again without a break: wa-yu'allimuhu al-kitaba wal-hikmata wat-tawrata wal-injil. That is five Arabic words, one verb of teaching followed by four objects.",
+            "bn": "মারইয়ামের কাছে ফেরেশতাদের ঘোষণা শুরু হয়েছিল ৩:৪৫ আয়াতে। আল্লাহর পক্ষ থেকে এক কালিমার সুসংবাদ, যার নাম মাসীহ, মারইয়ামের পুত্র ঈসা। ৩:৪৬ আয়াত যোগ করে, তিনি দোলনায় থেকে এবং পরিণত বয়সে মানুষের সঙ্গে কথা বলবেন। এরপর ৩:৪৭ আয়াতে মারইয়াম জানতে চান, কোনো পুরুষ তাঁকে স্পর্শ করেনি, তবে সন্তান হবে কীভাবে। উত্তর আসে: আল্লাহ এভাবেই যা চান সৃষ্টি করেন। ৩:৪৮ আয়াত কোনো বিরতি ছাড়াই তালিকাটা আবার ধরে: ওয়া ইউআল্লিমুহুল কিতাবা ওয়াল হিকমাতা ওয়াত তাওরাতা ওয়াল ইঞ্জিল। আরবিতে মাত্র পাঁচটি শব্দ। শেখানোর একটি ক্রিয়া, আর তার পরে চারটি কর্ম।"
+          },
+          {
+            "en": "Ibn Kathir reads the verse as the completion of the angels' good news to Maryam about her son. At-Tabari calls it the beginning of a report from Allah to Maryam about what He would do for the child He had announced to her: honour, a raised rank and distinction. His paraphrase ties it to the answer just given. Thus Allah creates a child from you without a husband, and He will teach him the writing, the wisdom, the Torah and the Gospel. In his reading, the teaching is part of the same gift as the birth.",
+            "bn": "ইবন কাসীরের চোখে আয়াতটি মারইয়ামের প্রতি ফেরেশতাদের সুসংবাদের পূর্ণতা, তাঁর পুত্র সম্পর্কে বাকি কথা। তাবারী বলেন, এখান থেকে শুরু হয়েছে মারইয়ামের কাছে আল্লাহর এক নতুন সংবাদ: যে সন্তানের সুসংবাদ তিনি দিয়েছেন, তাকে তিনি কী দেবেন। সম্মান, উঁচু মর্যাদা আর শ্রেষ্ঠত্ব। তাবারীর ব্যাখ্যা আয়াতটিকে সদ্য দেওয়া উত্তরের সঙ্গে জুড়ে দেয়। অর্থাৎ, আল্লাহ এভাবেই স্বামী ছাড়া তোমার গর্ভে সন্তান সৃষ্টি করবেন, আর তাকে শেখাবেন লেখা, হিকমাত, তাওরাত ও ইঞ্জিল। তাঁর পাঠে জন্ম আর শিক্ষা একই দানের দুই অংশ।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse reports a separate occasion of revelation, and none attaches a hadith to it. Its place is inside the account itself, in the middle of a conversation between the angels and Maryam, who has just been told something she cannot explain. The next verse, 3:49, moves on to the next item, a messenger to the Children of Israel, and to the signs he would bring. Those have their own reflection. Here the list stops at learning: before the signs, there is instruction.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীরে আলাদা কোনো শানে নুযূল নেই, কোনো হাদীসও আয়াতটির সঙ্গে জোড়া হয়নি। এর জায়গা ঘটনার ভেতরেই। ফেরেশতারা কথা বলছেন মারইয়ামের সঙ্গে, যাঁকে এইমাত্র এমন খবর দেওয়া হয়েছে যার ব্যাখ্যা তাঁর জানা নেই। পরের আয়াত ৩:৪৯ তালিকার পরের বিষয়ে যায়: বনী ইসরাঈলের কাছে রসূল, আর তাঁর আনা নিদর্শনগুলো। সেগুলো নিয়ে আলাদা আলোচনা আছে। এখানে তালিকা থেমেছে শিক্ষায়। নিদর্শনের আগে আসে শেখানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Will Teach, We Will Teach",
+          "bn": "তিনি শেখাবেন, আমি শেখাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports that the readers differed over the first word. Most readers of the Hijaz and Madina, and some of Kufa, read wa-yu'allimuhu with the letter ya': and He will teach him. They tied it back to Allah creates what He wills and He only says to it, Be, and it is, in 3:47, so that the report about teaching matches the report about creating. Most readers of Kufa and some of Basra read wa-nu'allimuhu with nun: and We will teach him. They joined it to nuhihi ilayk, which We reveal to you, in 3:44.",
+            "bn": "তাবারী জানান, প্রথম শব্দটির কিরাআত নিয়ে কারীদের মধ্যে ভিন্নতা ছিল। হিজায ও মদীনার অধিকাংশ কারী এবং কূফার কয়েকজন পড়েছেন 'ইয়া' দিয়ে, ওয়া ইউআল্লিমুহু: আর তিনি তাকে শেখাবেন। তাঁরা একে যুক্ত করেছেন ৩:৪৭ আয়াতের আগের কথার সঙ্গে, আল্লাহ যা চান সৃষ্টি করেন, তিনি শুধু বলেন হও, আর তা হয়ে যায়। ফলে শেখানোর সংবাদ সৃষ্টির সংবাদের সঙ্গে মিলে যায়। কূফার অধিকাংশ কারী ও বসরার কয়েকজন পড়েছেন 'নূন' দিয়ে, ওয়া নুআল্লিমুহু: আর আমি তাকে শেখাব। তাঁরা একে জুড়েছেন ৩:৪৪ আয়াতের নূহীহি ইলাইকা কথার সঙ্গে, যার অর্থ আমি তোমার কাছে তা ওহী করছি।"
+          },
+          {
+            "en": "On that second reading, at-Tabari explains, the sentence runs: that is from the news of the unseen which We reveal to you, and We will teach him the Book. Everything after We reveal, down to Be, and it is, sits inside that single sentence. Al-Baghawi names the readers. The people of Madina, 'Asim and Ya'qub read with ya', because of Allah creates what He wills; and some, he notes, tie it instead to Allah gives you good tidings in 3:45. The others read with nun, he says, to express majesty, as in We reveal it to you.",
+            "bn": "তাবারী বুঝিয়ে দেন, দ্বিতীয় কিরাআতে বাক্যটি দাঁড়ায় এভাবে: এ হলো অদৃশ্যের সংবাদ, যা আমি তোমার কাছে ওহী করছি, আর আমি তাকে কিতাব শেখাব। মাঝখানে 'ওহী করছি' থেকে 'হও, আর তা হয়ে যায়' পর্যন্ত সবটাই সেই এক বাক্যের ভেতরে পড়ে। বাগাভী কারীদের নাম বলেন। মদীনাবাসী, আসিম ও ইয়াকূব পড়েছেন 'ইয়া' দিয়ে, কারণ আগে আছে আল্লাহ যা চান সৃষ্টি করেন। তিনি এটাও উল্লেখ করেন যে কারও মতে এটি ৩:৪৫ আয়াতের 'আল্লাহ তোমাকে সুসংবাদ দিচ্ছেন' কথার সঙ্গে যুক্ত। বাকিরা পড়েছেন 'নূন' দিয়ে, বাগাভীর ভাষায় মহিমা প্রকাশের জন্য, যেমন 'আমি তোমার কাছে ওহী করছি'।"
+          },
+          {
+            "en": "At-Tabari then gives his verdict. These are two different readings without different meanings, and whichever of them a reader recites, he is right, because both report that Allah teaches 'Isa the Book and the rest of what is named. One small detail in his own chains: the narrations he cites from Ibn Jurayj and Qatada quote the verse with nun. The difference changes the voice, a third person or the plural of majesty. It does not change the teacher. On either reading, the one who teaches is Allah.",
+            "bn": "এরপর তাবারী নিজের রায় দেন। এ দুটি আলাদা কিরাআত, কিন্তু অর্থে আলাদা নয়। যে কিরাআতেই কেউ পড়ুক, সে সঠিক, কারণ দুটিই জানায় যে আল্লাহ ঈসাকে কিতাব এবং বাকি যা কিছুর নাম এসেছে, তা শেখাবেন। তাঁর নিজের সনদেও একটি ছোট খুঁটিনাটি চোখে পড়ে: ইবন জুরাইজ ও কাতাদা থেকে যে বর্ণনাগুলো তিনি আনেন, সেগুলোতে আয়াতটি 'নূন' দিয়ে উদ্ধৃত। পার্থক্যটা কেবল বলার ভঙ্গিতে: 'তিনি শেখাবেন', নাকি মহিমা প্রকাশের 'আমি শেখাব'। শিক্ষক বদলায় না। দুই কিরাআতেই শেখান আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pen in Hand, or a Scripture",
+          "bn": "হাতের কলম, নাকি আসমানি গ্রন্থ"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators fetched for this verse take al-kitab here as writing. Ibn Jurayj, in at-Tabari's chain, says only: with his hand. Al-Qurtubi quotes Ibn Jurayj more fully: al-kitab is writing and script. At-Tabari's own gloss is the script he would trace with his hand. Al-Baghawi says writing and script. Al-Muyassar puts it plainly: He will teach him writing. Ibn Kathir says the apparent meaning of al-kitab in this place is writing. The English translation printed with the verse follows them.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত তাফসীরকারদের বেশিরভাগ এখানে আল কিতাব অর্থ নিয়েছেন লেখা। তাবারীর সনদে ইবন জুরাইজ শুধু বলেন: হাত দিয়ে। কুরতুবী ইবন জুরাইজের কথা আরেকটু পূর্ণ করে আনেন: আল কিতাব মানে লেখা ও হস্তাক্ষর। তাবারীর নিজের ব্যাখ্যা: সেই লিপি, যা তিনি নিজ হাতে লিখবেন। বাগাভীও বলেন লেখা ও হস্তাক্ষর। মুয়াসসার সোজা কথায় বলে: তিনি তাকে লেখা শেখাবেন। ইবন কাসীর বলেন, এখানে আল কিতাবের বাহ্যিক অর্থ লেখা। আয়াতের সঙ্গে ছাপা ইংরেজি অনুবাদও এ মতই অনুসরণ করেছে।"
+          },
+          {
+            "en": "Al-Qurtubi also records another view, introduced only with it has been said, and names no one for it: al-kitab is a book other than the Torah and the Gospel, which Allah taught 'Isa. Ma'arif al-Qur'an, in its summary of 3:48 to 3:51, renders the word Scriptures and then names the Torah and the Injil specially. So the commentators fetched here do not agree. The question arises because the Torah and the Gospel are named separately in the same breath, which leaves a reader asking what al-kitab adds beside them.",
+            "bn": "কুরতুবী আরেকটি মতও উল্লেখ করেন, শুধু 'বলা হয়েছে' বলে, কারও নাম ছাড়া: আল কিতাব হলো তাওরাত ও ইঞ্জিল ছাড়া অন্য একটি গ্রন্থ, যা আল্লাহ ঈসাকে শিখিয়েছিলেন। মাআরিফুল কুরআন ৩:৪৮ থেকে ৩:৫১ আয়াতের সারসংক্ষেপে শব্দটির অনুবাদ করেছে আসমানি গ্রন্থসমূহ, তারপর বিশেষভাবে তাওরাত ও ইঞ্জিলের নাম নিয়েছে। অর্থাৎ এখানে সংগৃহীত তাফসীরকারেরা একমত নন। প্রশ্নটা উঠছে কারণ একই বাক্যে তাওরাত ও ইঞ্জিলের নাম আলাদা করে এসেছে। তাহলে পাঠকের মনে প্রশ্ন জাগে, তাদের পাশে আল কিতাব আর কী যোগ করছে।"
+          },
+          {
+            "en": "As-Sa'di leaves both doors open. Al-kitab may mean the Book as a whole kind, and then the Torah and the Gospel are singled out after it for their honour and merit, and because they contain the rulings and laws by which the prophets of the Children of Israel judged. Teaching it would include its words and its meanings. Or it may mean writing, because writing is among Allah's greatest favours to His servants. He reminds them of it, as-Sa'di notes, in the first surah revealed, in 96:1 to 96:5: He taught by the pen.",
+            "bn": "সা'দী দুটি সম্ভাবনাই খোলা রাখেন। আল কিতাব হতে পারে সাধারণভাবে আসমানি কিতাব। তখন তাওরাত ও ইঞ্জিলের নাম আলাদা করে আসার কারণ তাদের মর্যাদা ও শ্রেষ্ঠত্ব। তা ছাড়া বনী ইসরাঈলের নবীরা যে বিধান ও শরীয়ত দিয়ে ফয়সালা করতেন, তা এ দুই কিতাবেই ছিল। এই অর্থে কিতাব শেখানো মানে তার শব্দ ও অর্থ দুটোই শেখানো। আবার আল কিতাব হতে পারে লেখা, কারণ লেখা বান্দাদের প্রতি আল্লাহর বড় নিয়ামতগুলোর একটি। সা'দী মনে করিয়ে দেন, প্রথম নাজিল হওয়া সূরায়, ৯৬:১ থেকে ৯৬:৫ আয়াতে, আল্লাহ এ অনুগ্রহের কথা বলেছেন: তিনি কলমের সাহায্যে শিক্ষা দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Meant by Hikmah",
+          "bn": "হিকমাত বলতে কী বোঝানো"
+        },
+        "p": [
+          {
+            "en": "On al-hikmah the commentators give different glosses, and each deserves its own name. Qatada, in two chains in at-Tabari, says: al-hikmah is the Sunna. Ibn Jurayj, in another of at-Tabari's chains, says the same. At-Tabari's own gloss explains which Sunna he means: the Sunna that Allah reveals to him outside a book. Wisdom, on this reading, is guidance given to a prophet that is not part of a written scripture. Ibn Kathir does not repeat the discussion here; he says he has already explained al-hikmah in his tafsir of al-Baqarah.",
+            "bn": "আল হিকমাত নিয়ে তাফসীরকারেরা ভিন্ন ভিন্ন ব্যাখ্যা দেন, আর প্রতিটি ব্যাখ্যা তার বক্তার নামেই বলা উচিত। তাবারীর দুটি সনদে কাতাদা বলেন: হিকমাত হলো সুন্নাহ। তাবারীর আরেক সনদে ইবন জুরাইজও একই কথা বলেন। কোন সুন্নাহ, তাবারী নিজের ব্যাখ্যায় তা স্পষ্ট করেন: সেই সুন্নাহ, যা আল্লাহ কিতাবের বাইরে তাঁর কাছে ওহী করেন। এ পাঠে হিকমাত হলো নবীকে দেওয়া এমন দিকনির্দেশনা, যা লিখিত গ্রন্থের অংশ নয়। ইবন কাসীর এখানে আলোচনাটা আর করেন না। তিনি জানান, সূরা বাকারার তাফসীরে আল হিকমাতের ব্যাখ্যা তিনি আগেই দিয়েছেন।"
+          },
+          {
+            "en": "Al-Baghawi glosses it as knowledge and understanding of the law, al-'ilm wal-fiqh. Al-Muyassar gives sadad in word and deed, being right and on target in what a person says and does. As-Sa'di defines it as knowing the secrets of the law and putting things in their proper places. The glosses differ in what they stress. At-Tabari, Qatada and Ibn Jurayj speak of where wisdom comes from, revelation outside the written book; al-Baghawi of what it contains; al-Muyassar and as-Sa'di of how it shows in a person's speech and conduct.",
+            "bn": "বাগাভী এর ব্যাখ্যা করেন জ্ঞান ও দ্বীনের গভীর বুঝ, আল ইলম ওয়াল ফিকহ। মুয়াসসার বলে কথা ও কাজে সাদাদ, অর্থাৎ যা বলা হয় আর যা করা হয়, তা ঠিক লক্ষ্যে পৌঁছানো। সা'দীর সংজ্ঞায় হিকমাত হলো শরীয়তের গূঢ় রহস্য জানা, আর প্রতিটি জিনিসকে তার যথাস্থানে রাখা। ব্যাখ্যাগুলোর জোর ভিন্ন ভিন্ন জায়গায়। তাবারী, কাতাদা ও ইবন জুরাইজ বলেন হিকমাতের উৎসের কথা, লিখিত কিতাবের বাইরের ওহী। বাগাভী বলেন এর বিষয়বস্তুর কথা। আর মুয়াসসার ও সা'দী বলেন, মানুষের কথা ও আচরণে তা কীভাবে প্রকাশ পায়।"
+          },
+          {
+            "en": "The pair al-kitab wal-hikmah is familiar from elsewhere in the Qur'an. In 2:129 Ibrahim (AS) prays for a messenger from among them who would recite Your verses to them and teach them the Book and wisdom, with the same verb, yu'allimuhum. 2:151, 3:164 and 62:2 say that Allah sent such a messenger. In 3:48 the teacher is Allah and the one taught is a prophet; in those verses the teacher is a prophet and the ones taught are the believers. What a messenger teaches, he was first taught.",
+            "bn": "আল কিতাব ওয়াল হিকমাত, এই জোড়াটি কুরআনের অন্য জায়গাতেও চেনা। ২:১২৯ আয়াতে ইবরাহীম (আঃ) দোয়া করেন, তাদের মধ্য থেকে এমন এক রসূলের জন্য, যিনি তাদের কাছে আল্লাহর আয়াত পাঠ করবেন এবং কিতাব ও হিকমাত শেখাবেন। ক্রিয়াটিও একই, ইউআল্লিমুহুম। ২:১৫১, ৩:১৬৪ ও ৬২:২ আয়াত জানায়, আল্লাহ তেমন রসূল পাঠিয়েছেন। ৩:৪৮ আয়াতে শিক্ষক আল্লাহ, আর যিনি শিখছেন তিনি একজন নবী। ওই আয়াতগুলোতে শিক্ষক নবী, আর শিখছেন মুমিনরা। একজন রসূল যা শেখান, তা তিনি আগে নিজে শিখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gospel Named in Advance",
+          "bn": "নাজিলের আগেই যার নাম"
+        },
+        "p": [
+          {
+            "en": "Two of the four objects are books, and they stand in different places in time. At-Tabari explains that the Torah is the book sent down to Musa (AS), which had been among the people since his time. The Injil is 'Isa's own Gospel, and it had not existed before him. Yet Allah told Maryam of it before 'Isa was even created, as something He would reveal to him. So the verse names a scripture that had not yet come down, and promises it to a child who had not yet been born.",
+            "bn": "চারটি কর্মের দুটি কিতাব, আর কালের হিসাবে তাদের অবস্থান ভিন্ন। তাবারী বুঝিয়ে দেন, তাওরাত মূসা (আঃ)-এর উপর নাজিল হওয়া কিতাব, যা তাঁর যুগ থেকেই মানুষের মধ্যে ছিল। আর ইঞ্জিল ঈসার নিজের কিতাব, তাঁর আগে যার অস্তিত্বই ছিল না। তবু ঈসাকে সৃষ্টি করার আগেই আল্লাহ মারইয়ামকে জানিয়ে দেন, এ কিতাব তিনি তাঁর কাছে ওহী করবেন। ফলে আয়াতটি এমন এক কিতাবের নাম নেয় যা তখনো নাজিল হয়নি, আর তার প্রতিশ্রুতি দেয় এমন এক সন্তানকে যে তখনো জন্মায়নি।"
+          },
+          {
+            "en": "Why name it to her at all? At-Tabari answers: Maryam already knew, from the scriptures sent down before, that Allah would send a prophet to whom a book called the Injil would be revealed. So Allah told her that this prophet, whose description she had heard and whom He had promised to His earlier prophets, was the very child He was giving her.",
+            "bn": "তাহলে মারইয়ামকে এর নাম জানানো কেন? তাবারীর উত্তর: আগে নাজিল হওয়া কিতাবগুলো থেকে মারইয়াম আগেই জানতেন, আল্লাহ এমন এক নবী পাঠাবেন, যাঁর কাছে ইঞ্জিল নামে একটি কিতাব ওহী করা হবে। তাই আল্লাহ তাঁকে জানালেন, যে নবীর বর্ণনা তিনি শুনেছেন, আগের নবীদের কাছে যাঁর প্রতিশ্রুতি দেওয়া হয়েছিল, তিনিই সেই সন্তান যাকে আল্লাহ তাঁকে দান করছেন।"
+          },
+          {
+            "en": "At-Tabari supports this with a report from Muhammad ibn Ja'far ibn az-Zubayr, through Ibn Ishaq. Allah told Maryam what He intended for the child: He will teach him the Book, the wisdom and the Torah, which had been among them since Musa, and the Injil, another book He would newly bring to him, of which they had no knowledge except its mention, that it would come, by the prophets before him. At-Tabari and this report agree on the point: the Gospel was known by name and by expectation before its text came down.",
+            "bn": "তাবারী এ কথার সমর্থনে ইবন ইসহাকের সূত্রে মুহাম্মাদ ইবন জা'ফর ইবন যুবাইরের একটি বর্ণনা আনেন। আল্লাহ মারইয়ামকে জানালেন, সন্তানটির জন্য তিনি কী চান: তিনি তাকে শেখাবেন কিতাব, হিকমাত আর তাওরাত, যা মূসার সময় থেকে তাদের মধ্যে ছিল। আর ইঞ্জিল, এক নতুন কিতাব যা তিনি তাঁকে দেবেন। সে কিতাব সম্পর্কে তাদের কিছুই জানা ছিল না, শুধু এটুকু ছাড়া যে আগের নবীরা বলে গেছেন, তা আসবে। তাবারী আর এই বর্ণনা, দুটিতেই একই কথা: ইঞ্জিলের পাঠ নাজিল হওয়ার আগেই মানুষ তার নাম জানত, তার আগমনের অপেক্ষায় ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Holding Both Books",
+          "bn": "দুই কিতাবই তাঁর কাছে"
+        },
+        "p": [
+          {
+            "en": "What did 'Isa (AS) do with the two books? Ibn Kathir explains that the Torah is the book Allah sent down to Musa son of 'Imran and the Injil is what He sent down to 'Isa, and that 'Isa used to know both by heart. Qatada, in at-Tabari, says that 'Isa used to recite the Torah and the Injil. In neither account does the newer book push the older out of his hands. He kept both.",
+            "bn": "দুই কিতাব নিয়ে ঈসা (আঃ) কী করতেন? ইবন কাসীর বলেন, তাওরাত সেই কিতাব যা আল্লাহ মূসা ইবন ইমরানের উপর নাজিল করেছেন, আর ইঞ্জিল যা তিনি নাজিল করেছেন ঈসার উপর। ঈসা দুটিই মুখস্থ রাখতেন। তাবারীর সনদে কাতাদা বলেন, ঈসা তাওরাত ও ইঞ্জিল পাঠ করতেন। কোনো বর্ণনাতেই নতুন কিতাব পুরোনোটিকে তাঁর হাত থেকে সরিয়ে দেয়নি। তিনি দুটিই ধারণ করেছিলেন।"
+          },
+          {
+            "en": "That fits what the passage goes on to report. In 3:50 he tells the Children of Israel that he has come confirming what was before him of the Torah, and making lawful for them some of what had been forbidden. The teaching of 3:48 comes before the confirming of 3:50. He confirms a book he had first been taught.",
+            "bn": "এই অংশের পরের বর্ণনার সঙ্গে কথাটা মেলে। ৩:৫০ আয়াতে তিনি বনী ইসরাঈলকে বলেন, তিনি এসেছেন তাঁর সামনে থাকা তাওরাতের সত্যায়নকারী হয়ে, আর তাদের উপর হারাম করা কিছু জিনিস হালাল করতে। ৩:৪৮ আয়াতের শেখানো আগে, ৩:৫০ আয়াতের সত্যায়ন পরে। যে কিতাবের তিনি সত্যায়ন করেন, তা আগে তাঁকে শেখানো হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Promised Here, Recalled Later",
+          "bn": "এখানে প্রতিশ্রুতি, পরে স্মরণ"
+        },
+        "p": [
+          {
+            "en": "The same four return in 5:110 almost word for word, in a different voice. There Allah addresses 'Isa directly: remember My favour upon you and upon your mother, and then, among the items of that favour, when I taught you the Book and wisdom and the Torah and the Gospel. What was announced to Maryam before the birth, in the future tense, is recalled to her son in the past tense, as a favour to be remembered.",
+            "bn": "একই চারটি জিনিস প্রায় হুবহু ফিরে আসে ৫:১১০ আয়াতে, তবে ভিন্ন সম্বোধনে। সেখানে আল্লাহ সরাসরি ঈসাকে বলেন: তোমার উপর ও তোমার মায়ের উপর আমার নিয়ামত স্মরণ কর। সেই নিয়ামতের তালিকায় আছে: যখন আমি তোমাকে কিতাব, হিকমাত, তাওরাত ও ইঞ্জিল শিখিয়েছিলাম। জন্মের আগে মারইয়ামকে যা ভবিষ্যতের কথা হিসেবে জানানো হয়েছিল, পুত্রকে তা মনে করিয়ে দেওয়া হচ্ছে অতীতের ঘটনা হিসেবে, স্মরণ রাখার মতো এক নিয়ামত বলে।"
+          },
+          {
+            "en": "In 5:110 the teaching stands beside the signs, and the bird of clay, the healing and the raising of the dead each carry the words by My permission. As-Sa'di frames 3:48 the same way, as Allah telling of His great favour upon His servant and messenger 'Isa. Neither passage presents the knowledge as something 'Isa produced from himself. Both call it Allah's teaching, and 5:110 names it a favour.",
+            "bn": "৫:১১০ আয়াতে এই শিক্ষা দাঁড়িয়ে আছে নিদর্শনগুলোর পাশে, আর সেখানে মাটির পাখি, আরোগ্য দান ও মৃতকে বের করে আনা, প্রতিটির সঙ্গে আছে 'আমার অনুমতিতে' কথাটি। সা'দীও ৩:৪৮ আয়াতকে একইভাবে দেখেন: আল্লাহ এখানে তাঁর বান্দা ও রসূল ঈসার প্রতি নিজের বিরাট অনুগ্রহের কথা জানাচ্ছেন। দুই জায়গার কোথাও এই জ্ঞানকে ঈসার নিজের তৈরি বলে দেখানো হয়নি। দুই জায়গাতেই তা আল্লাহর শেখানো, আর ৫:১১০ আয়াত একে সরাসরি নিয়ামত বলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taught, and So a Servant",
+          "bn": "শেখানো হয়েছে, তাই বান্দা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's phrase, His servant and messenger, is worth holding on to. To be taught is to receive from someone above you. The verse lists what 'Isa would receive; it does not make him the source of the Book or of the wisdom. His own words in 3:51 say it plainly: Allah is my Lord and your Lord, so worship Him. The likeness with Adam in 3:59 has its own reflection.",
+            "bn": "সা'দীর কথাটি, তাঁর বান্দা ও রসূল, মনে রাখার মতো। শেখা মানে নিজের চেয়ে উপরের কারও কাছ থেকে গ্রহণ করা। আয়াতটি গুনে গুনে বলে ঈসা কী কী পাবেন। কিতাব বা হিকমাতের উৎস যে তিনি, এমন কিছু বলে না। ৩:৫১ আয়াতে তাঁর নিজের কথাতেই তা পরিষ্কার: নিশ্চয় আল্লাহ আমার রব এবং তোমাদেরও রব, অতএব তাঁরই ইবাদত কর। আদমের সঙ্গে তুলনার যে কথা ৩:৫৯ আয়াতে, তার আলোচনা সেখানেই।"
+          },
+          {
+            "en": "Being taught does not lower him. As-Sa'di closes his comment by saying that being taught writing, knowledge and wisdom is the perfection of a human being in himself. Honour here is not independence from Allah; it is being taught by Him. For the reader the measure is the same. Whatever we know, we were taught, and the question is whether it leads us back to the One who taught it.",
+            "bn": "শেখানো হয়েছে বলে তাঁর মর্যাদা কমে না। সা'দী তাঁর আলোচনা শেষ করেন এই বলে: লেখা, জ্ঞান ও হিকমাত শেখানো হওয়াই মানুষের নিজের পূর্ণতা। এখানে সম্মান মানে আল্লাহ থেকে অমুখাপেক্ষী হওয়া নয়, বরং তাঁর কাছ থেকে শেখা। পাঠকের জন্যও মাপকাঠি একই। আমরা যা জানি, তা আমাদের শেখানো হয়েছে। প্রশ্ন হলো, সেই জ্ঞান আমাদের কি তাঁর দিকেই ফিরিয়ে নেয়, যিনি তা শিখিয়েছেন?"
+          }
+        ]
+      }
+    ]
+  },
   "3:49": {
     "sections": [
       {

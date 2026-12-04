@@ -41903,6 +41903,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Receive the Qur'an's accounts as revelation recited by Allah: let them settle what you believe about the prophets, and let them steady your heart.",
     "lessonBn": "কুরআনের কাহিনিগুলোকে আল্লাহর তিলাওয়াত করে শোনানো ওহি হিসেবে গ্রহণ করুন। নবীদের ব্যাপারে আপনার বিশ্বাসের চূড়ান্ত মীমাংসা সেগুলোই করুক, আর আপনার হৃদয়কে স্থির রাখুক।"
+  },
+  "3:48": {
+    "reflectionEn": "Before the child is born, before he says a single word, his mother is told what he will be taught: writing and wisdom, the Torah already among his people, and a Gospel that has not yet come down. Every item on the list is given. None of it is something he will invent. A messenger begins as a student of his Lord. For Maryam, facing a birth she could not explain, that was comfort. For the rest of us it is a measure. Whatever I know, I was taught, by a teacher, a book, a pen, or a hard lesson. Do I carry what I know as a gift that points back to its Giver, or as a possession that makes me feel I need no one?",
+    "reflectionBn": "শিশুটি তখনো জন্মায়নি, একটি কথাও বলেনি। অথচ তার মাকে আগেই জানিয়ে দেওয়া হলো, তাকে কী কী শেখানো হবে: লেখা ও হিকমাত, তার কওমের কাছে আগে থেকে থাকা তাওরাত, আর এমন এক ইঞ্জিল যা তখনো নাজিলই হয়নি। তালিকার প্রতিটি জিনিস দান হিসেবে আসা। এর কোনোটাই তিনি নিজে উদ্ভাবন করবেন না। একজন রসূলের শুরু তাঁর রবের ছাত্র হিসেবে। যে জন্মের ব্যাখ্যা মারইয়ামের জানা ছিল না, সেই মুহূর্তে এ কথা ছিল সান্ত্বনা। আর আমাদের জন্য এ এক মাপকাঠি। আমি যা জানি, তা কেউ না কেউ শিখিয়েছে: কোনো শিক্ষক, কোনো বই, একটি কলম, কিংবা কঠিন কোনো অভিজ্ঞতা। আমার জানাটুকু কি আমি দান হিসেবে বহন করি, যা দাতার দিকে ফিরিয়ে নেয়? নাকি এমন সম্পদ হিসেবে, যা মনে করায় আমার আর কাউকে দরকার নেই?",
+    "pointsEn": [
+      "Who taught me the things I now rely on most, and when did I last thank Allah for them or pray for those teachers?",
+      "Is there something I know, from the Book or from any useful field, that I have never yet acted on?",
+      "Do I seek wisdom, the skill of putting things in their right places, as seriously as I collect information?",
+      "When I learn something new, does it leave me humbler before Allah or prouder before people?",
+      "What one thing will I set out to learn properly this month, and from whom will I learn it?"
+    ],
+    "pointsBn": [
+      "আজ যেসব জ্ঞানের উপর আমি সবচেয়ে বেশি ভর করি, সেগুলো কে শিখিয়েছেন? শেষ কবে এর জন্য আল্লাহর শোকর করেছি, কিংবা সেই শিক্ষকদের জন্য দোয়া করেছি?",
+      "কুরআন থেকে হোক বা কোনো উপকারী বিদ্যা থেকে, এমন কিছু কি জানি যার উপর আজও আমল করিনি?",
+      "জিনিসকে তার ঠিক জায়গায় রাখার যে বিচক্ষণতা, সেই হিকমাত কি আমি ততটা গুরুত্ব দিয়ে খুঁজি, যতটা গুরুত্ব দিয়ে তথ্য জমাই?",
+      "নতুন কিছু শিখলে আমি কি আল্লাহর সামনে আরও বিনয়ী হই, নাকি মানুষের সামনে আরও অহংকারী?",
+      "এ মাসে কোন একটি বিষয় আমি ঠিকমতো শিখতে বসব, আর কার কাছে শিখব?"
+    ],
+    "lessonEn": "Knowledge and wisdom are gifts that Allah teaches; receive them as a servant, put them to use, and let them lead you back to Him.",
+    "lessonBn": "জ্ঞান ও হিকমাত আল্লাহর শেখানো দান। বান্দা হিসেবে তা গ্রহণ করুন, কাজে লাগান, আর সেই জ্ঞান যেন আপনাকে তাঁর দিকেই ফিরিয়ে নেয়।"
   }
 };
 
