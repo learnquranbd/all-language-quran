@@ -2243,6 +2243,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:34": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Complaint Before the Verse",
+          "bn": "আয়াতের আগে এক নালিশ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ties the verse to what comes before it: women had spoken of men being preferred in inheritance, and 4:32 came; this verse then gives the reason, the dower and the spending that fall on men, and he adds that the benefit of that preference returns to the women. At-Tabari gathers the report most often given as the occasion. Al-Hasan, Qatada, Ibn Jurayj and as-Suddi each tell of a man who slapped his wife. The complaint reached the Prophet ﷺ; in most versions he intended retaliation, and then the verse came down.",
+            "bn": "কুরতুবী আয়াতটিকে আগের আয়াতের সঙ্গে জুড়ে দেন। উত্তরাধিকারে পুরুষদের অগ্রাধিকার নিয়ে নারীরা কথা বলেছিলেন, তখন ৪:৩২ নাযিল হয়। এরপর এ আয়াত কারণটা জানায়: মোহর আর ভরণপোষণের দায় পুরুষের কাঁধে। কুরতুবী যোগ করেন, এই অগ্রাধিকারের লাভ শেষ পর্যন্ত নারীদের কাছেই ফিরে যায়। নাযিলের প্রেক্ষাপট হিসেবে যে বর্ণনা সবচেয়ে বেশি আসে, তাবারী তা একত্র করেছেন। হাসান, কাতাদা, ইবন জুরাইজ ও সুদ্দী প্রত্যেকে বলেন, এক ব্যক্তি তার স্ত্রীকে চড় মেরেছিল। নালিশ নবী ﷺ-এর কাছে পৌঁছায়। বেশির ভাগ বর্ণনায় আছে, তিনি কিসাস, অর্থাৎ সমান বদলা দেওয়ার ইচ্ছা করেছিলেন, আর তখনই আয়াতটি নাযিল হয়।"
+          },
+          {
+            "en": "These reports are mursal: their chains stop at the Followers. Al-Baghawi names the couple, on Muqatil's authority, as Sa'd ibn ar-Rabi' and Habibah bint Zayd; al-Kalbi makes the wife a daughter of Muhammad ibn Maslamah. Ibn Kathir notes a connected version through 'Ali in Ibn Marduwayh, mentioned here only. Several versions close with a saying of the Prophet ﷺ; since it reaches us only through such chains, it is not quoted. Al-Hasan's version in at-Tabari has 20:114 revealed with it. The story is told as reported, and nothing here is built on it.",
+            "bn": "এসব বর্ণনা মুরসাল: সনদ তাবেঈদের পর্যন্ত গিয়ে থেমে যায়। মুকাতিলের সূত্রে বাগাভী দম্পতির নাম বলেন সা'দ ইবনুর রাবী' ও হাবীবা বিনতে যায়দ। কালবীর মতে স্ত্রী ছিলেন মুহাম্মাদ ইবন মাসলামার এক কন্যা। ইবন কাসীর জানান, ইবন মারদুওয়াইহ আলী (রাঃ)-এর সূত্রে একটি অবিচ্ছিন্ন সনদের বর্ণনাও এনেছেন; এখানে শুধু তার উল্লেখই থাকল। কয়েকটি বর্ণনার শেষে নবী ﷺ-এর একটি উক্তি আছে। সেটি কেবল এমন বিচ্ছিন্ন সনদেই এসেছে, তাই এখানে উদ্ধৃত হলো না। তাবারীতে হাসানের বর্ণনায় এর সঙ্গে ২০:১১৪ নাযিলের কথাও আছে। কাহিনিটি যেভাবে বর্ণিত, সেভাবেই রাখা হলো; এর উপর কোনো কিছু দাঁড় করানো হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Standing Over, Standing For",
+          "bn": "দায়িত্বের ভার কার কাঁধে"
+        },
+        "p": [
+          {
+            "en": "Qawwamun is an intensive form from the root q-w-m, to stand. Al-Baghawi says qawwam and qayyim share one meaning, the first being stronger: one who stands for another's interests, management and discipline. As-Sa'di reads two duties in it: holding wives to Allah's rights, and providing their food, clothing and housing. Al-Qurtubi's first gloss is spending on them and defending them. Ma'arif al-Qur'an renders it caretakers: a functional head, it says, not a ruler in the political sense and not a dictator.",
+            "bn": "কাওয়ামূন শব্দটি এসেছে ক-ও-ম ধাতু থেকে, যার অর্থ দাঁড়ানো, আর রূপটি জোর বোঝায়। বাগাভী বলেন, কাওয়াম আর কাইয়িম একই অর্থের, তবে কাওয়াম বেশি জোরালো: যে অন্যের কল্যাণ, দেখভাল ও আদব শেখানোর দায়িত্ব নিয়ে দাঁড়ায়। সা'দী এতে দুটি দায়িত্ব দেখেন। প্রথমটি স্ত্রীদের আল্লাহর হকের উপর ধরে রাখা, দ্বিতীয়টি তাদের খাবার, পোশাক ও বাসস্থানের ব্যবস্থা করা। কুরতুবীর প্রথম ব্যাখ্যা: তাদের জন্য খরচ করা ও তাদের রক্ষা করা। মাআরিফুল কুরআন শব্দটির অর্থ করে তত্ত্বাবধায়ক। তার ভাষায়, এ হলো কাজ চালানোর প্রধান, রাজনৈতিক অর্থে শাসক নয়, স্বৈরাচারী তো নয়ই।"
+          },
+          {
+            "en": "Others stress authority. Ibn 'Abbas, in the narration of 'Ali ibn Abi Talhah carried by at-Tabari and Ibn Kathir, says umara', those in charge, whom she obeys in the obedience Allah commanded; and that obedience, he says, is to be good to his family and to guard his wealth. As-Suddi says they take them by the hand and discipline them, and at-Tabari's own wording echoes his. Ma'arif binds the role to the Shari'ah, to consultation, citing 2:233, and to the kindness 4:19 commands.",
+            "bn": "অন্যরা কর্তৃত্বের দিকটায় জোর দেন। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর যে বর্ণনা তাবারী ও ইবন কাসীর এনেছেন, তাতে আছে উমারা, অর্থাৎ দায়িত্বপ্রাপ্ত কর্তা। আল্লাহ যে আনুগত্যের আদেশ দিয়েছেন, তাতে স্ত্রী তার কথা মানবে। ইবন আব্বাস (রাঃ) বলেন, সেই আনুগত্য হলো স্বামীর পরিবারের সঙ্গে সদাচরণ করা আর তার সম্পদ হেফাজত করা। সুদ্দী বলেন, পুরুষেরা তাদের হাত ধরে রাখে ও আদব শেখায়, আর তাবারীর নিজের ভাষাতেও এ কথারই প্রতিধ্বনি। মাআরিফুল কুরআন এ দায়িত্বকে বেঁধে দেয় শরীয়তের সঙ্গে, ২:২৩৩ উল্লেখ করে পারস্পরিক পরামর্শের সঙ্গে, আর ৪:১৯ আয়াতে আদিষ্ট সদ্ব্যবহারের সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reasons in One Clause",
+          "bn": "এক বাক্যে দুই কারণ"
+        },
+        "p": [
+          {
+            "en": "Bima faddala Allah ba'dahum 'ala ba'd: by what Allah has given some of them over others. At-Tabari reads the preference as the dower men bring, the wealth they spend and the provision they carry; ash-Sha'bi, in Ibn Kathir, says the dower. Al-Baghawi's first answer is greater reason, religion and authority; he then lists others, each as 'it was said', among them testimony, citing 2:282, jihad, Friday and the congregation, divorce, inheritance, blood money and prophethood. These are their answers, reported as theirs.",
+            "bn": "বিমা ফাদ্দালাল্লাহু বা'দাহুম আলা বা'দ: আল্লাহ তাদের কাউকে কারও উপর যা দিয়ে মর্যাদা দিয়েছেন। তাবারী এই অগ্রাধিকার বোঝেন মোহর দিয়ে, পুরুষ যে সম্পদ খরচ করে আর যে ভরণপোষণের ভার বহন করে তা দিয়ে। ইবন কাসীরে শা'বী বলেন, এটি মোহর। বাগাভীর প্রথম উত্তর: বুদ্ধি, দ্বীন ও কর্তৃত্বে বাড়তি অংশ। এরপর তিনি 'বলা হয়েছে' বলে আরও কিছু মত গুনিয়েছেন। তার মধ্যে আছে সাক্ষ্য, যার দলিল ২:২৮২, জিহাদ, জুমা ও জামাআত, তালাক, উত্তরাধিকার, রক্তপণ আর নবুওয়াত। এগুলো তাঁদের উত্তর, তাঁদের নামেই রাখা হলো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an notes that the verse says some of them over others, not them over them, and reads in it that men and women are parts of each other. It reports commentators who add that the precedence is of kind, not of every individual, so a particular woman may surpass a particular man, even as a caretaker. And it quotes al-Bahr al-Muhit: the two reasons show that this authority is not established by force alone, but earned by capability.",
+            "bn": "মাআরিফুল কুরআন লক্ষ করে, আয়াত বলেনি 'তাদেরকে তাদের উপর', বলেছে 'তাদের কাউকে কারও উপর'। এ থেকে মাআরিফ বোঝে, নারী ও পুরুষ পরস্পরের অংশ। কিছু মুফাসসিরের কথাও সে আনে: এই অগ্রাধিকার জাতিগত, প্রত্যেক ব্যক্তির ক্ষেত্রে নয়। তাই কোনো নির্দিষ্ট নারী কোনো নির্দিষ্ট পুরুষকে ছাড়িয়ে যেতে পারেন, এমনকি তত্ত্বাবধানের গুণেও। আল-বাহরুল মুহীত থেকেও মাআরিফ উদ্ধৃত করে: দুটি কারণ দেখিয়ে দেয়, এ কর্তৃত্ব শুধু জোরের উপর দাঁড়ায় না, যোগ্যতা দিয়ে তা অর্জন করতে হয়।"
+          },
+          {
+            "en": "Al-Qurtubi draws a legal question from the spending. If the husband can no longer provide, he says, he is no longer qawwam over her, and she may have the marriage annulled: the school of Malik and ash-Shafi'i. Abu Hanifah held that it is not annulled, citing 2:280, which gives a debtor in hardship time until ease. Both positions are reported here; neither is chosen.",
+            "bn": "খরচের প্রসঙ্গ থেকে কুরতুবী একটি ফিকহি প্রশ্ন তোলেন। তিনি বলেন, স্বামী যদি আর ভরণপোষণ দিতে না পারেন, তবে তিনি আর কাওয়াম থাকেন না, আর স্ত্রী বিয়ে বাতিল করাতে পারেন। এটি মালিক ও শাফেঈর মাযহাব। আবু হানীফার মতে বিয়ে বাতিল হয় না। তাঁর দলিল ২:২৮০, যেখানে অভাবগ্রস্ত দেনাদারকে সচ্ছলতা আসা পর্যন্ত সময় দিতে বলা হয়েছে। দুটি মতই এখানে তুলে ধরা হলো, কোনোটিকে বেছে নেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Devout, and Guarding the Absent",
+          "bn": "অনুগত, অগোচরেও আমানতদার"
+        },
+        "p": [
+          {
+            "en": "Qanitat, Qatada says, is obedient to Allah and to their husbands, and at-Tabari keeps his wording. Hafizat lil-ghayb: guarding themselves and their husbands' wealth while the husbands are away, says at-Tabari; as-Suddi adds, until he returns, as Allah commanded her. Bima hafiza Allah turns on one vowel. In the common reading Allah is the one who guards: 'Ata' and Sufyan say Allah guards them, and as-Sa'di says the guarding comes from Allah's protection and help, not from themselves. Abu Ja'far, the Medinan reader, read Allah as the object, they guard Allah's right; at-Tabari rejects it as a lone reading.",
+            "bn": "কানিতাত সম্পর্কে কাতাদা বলেন: আল্লাহর ও স্বামীর অনুগত, আর তাবারীও তাঁর এ ভাষাই রাখেন। হাফিযাতুন লিল-গাইব: তাবারীর ব্যাখ্যায়, স্বামী দূরে থাকলে তারা নিজেদের সতীত্ব ও স্বামীর সম্পদ হেফাজত করে। সুদ্দী যোগ করেন: স্বামী ফিরে আসা পর্যন্ত, যেমন আল্লাহ আদেশ করেছেন। বিমা হাফিযাল্লাহ কথাটির অর্থ ঘুরে যায় একটিমাত্র স্বরচিহ্নে। প্রচলিত কিরাআতে হেফাজতকারী আল্লাহ: আতা ও সুফিয়ান বলেন, আল্লাহ তাদের হেফাজত করেন। সা'দী বলেন, এই হেফাজত আসে আল্লাহর রক্ষা ও তাওফীক থেকে, তাদের নিজেদের থেকে নয়। মদীনার কারী আবু জা'ফর আল্লাহ শব্দটিকে কর্ম হিসেবে পড়েছেন: তারা আল্লাহর হক রক্ষা করে। তাবারী একে দলছুট একক কিরাআত বলে প্রত্যাখ্যান করেন।"
+          },
+          {
+            "en": "Ibn Mas'ud's reading reaches these sources in two forms. Al-Qurtubi records fa-s-sawalihu qawanitu hawafizu, broken plurals that, Ibn Jinni says, carry the sense of many. At-Tabari records, through Talhah ibn Musarrif, a sentence after the clause: fa-aslihu ilayhinna, so do good to them. At-Tabari reads the standard text the same way, with that sentence left unsaid because the context shows it, and as-Suddi and Ibn 'Abbas gloss it alike: if they are like this, treat them well.",
+            "bn": "ইবন মাসঊদ (রাঃ)-এর কিরাআত এ উৎসগুলোতে দুই রূপে এসেছে। কুরতুবী উল্লেখ করেন 'ফাস-সাওয়ালিহু কাওয়ানিতু হাওয়াফিযু', ভাঙা বহুবচনে। ইবন জিন্নীর মতে এ রূপ সংখ্যার আধিক্য বোঝায়। তাবারী তালহা ইবন মুসাররিফের সূত্রে এ অংশের পরে একটি বাক্য উল্লেখ করেন: ফা-আসলিহূ ইলাইহিন্না, তাই তাদের প্রতি সদাচরণ করো। প্রচলিত পাঠকেও তাবারী এভাবেই বোঝেন। বাক্যটি সেখানে উহ্য, কারণ প্রসঙ্গই তা বলে দেয়। সুদ্দী ও ইবন আব্বাস (রাঃ)-এর ব্যাখ্যাও একই: তারা এমন হলে তাদের সঙ্গে ভালো ব্যবহার করো।"
+          },
+          {
+            "en": "An-Nasa'i (3231) records from Abu Hurayrah: 'It was said to the Messenger of Allah ﷺ: Which woman is best? He said: The one who pleases him when he looks, obeys him when he commands, and does not go against him in herself or her wealth in a way he dislikes.' An-Nasa'i gives no grading, and his wording does not mention the verse. At-Tabari and Ibn Kathir carry a version tied to the verse through Abu Ma'shar; it is mentioned here only.",
+            "bn": "নাসাঈ (৩২৩১) আবু হুরাইরা (রাঃ) থেকে বর্ণনা করেন: 'রাসূলুল্লাহ ﷺ-কে জিজ্ঞেস করা হলো, কোন নারী উত্তম? তিনি বললেন: যার দিকে তাকালে স্বামী খুশি হয়, স্বামী আদেশ করলে যে মানে, আর নিজের ব্যাপারে ও নিজের সম্পদের ব্যাপারে স্বামীর অপছন্দের পথে তার বিরোধিতা করে না।' নাসাঈ এর কোনো মান উল্লেখ করেননি, আর তাঁর বর্ণনায় আয়াতের উল্লেখ নেই। তাবারী ও ইবন কাসীর আবু মা'শারের সূত্রে এর এমন একটি রূপ আনেন, যা আয়াতের সঙ্গে যুক্ত; এখানে শুধু তার উল্লেখই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Fear Means Knowing",
+          "bn": "যখন আশঙ্কা মানে নিশ্চিত জানা"
+        },
+        "p": [
+          {
+            "en": "Nushuz comes from nashz, raised ground, and at-Tabari, al-Baghawi and al-Qurtubi all begin there. At-Tabari explains it as wives setting themselves above their husbands and leaving their beds in disobedience; as-Suddi says aversion, and Ibn Zayd disobedience. 'Ata', in at-Tabari, says nushuz is her wanting to part from him, and the man likewise; al-Qurtubi quotes Abu Mansur the linguist: each spouse disliking the other. The husband's nushuz has its own verse, 4:128.",
+            "bn": "নুশূয শব্দের মূল নাশয, অর্থাৎ উঁচু জমি; তাবারী, বাগাভী ও কুরতুবী তিনজনই এখান থেকে শুরু করেন। তাবারীর ব্যাখ্যায়, স্ত্রী স্বামীর উপর নিজেকে উঁচু করে দেখে এবং নাফরমানি করে স্বামীর বিছানা ছেড়ে যায়। সুদ্দী বলেন বিদ্বেষ, আর ইবন যায়দ বলেন নাফরমানি। তাবারীতে আতা বলেন, নুশূয হলো স্ত্রীর স্বামী থেকে আলাদা হতে চাওয়া, আর পুরুষের বেলাতেও একই কথা। কুরতুবী ভাষাবিদ আবু মানসূরের উক্তি আনেন: স্বামী-স্ত্রীর প্রত্যেকের অপরজনকে অপছন্দ করা। স্বামীর নুশূয নিয়ে আলাদা আয়াতই আছে, ৪:১২৮।"
+          },
+          {
+            "en": "Takhafuna, you fear, divides the readers. Ibn 'Abbas, in al-Qurtubi, says it means you know and are certain; at-Tabari gives the other sense, fear at the first signs, from Muhammad ibn Ka'b. Al-Baghawi shows what hangs on it: one group took it as knowledge and allowed the measures together, another as apprehension, with the measures following the stages of the offence. Al-Qurtubi, as-Sa'di and Ma'arif al-Qur'an read them in order; as-Sa'di says the easiest first, then the next. The first is speech: al-Muyassar says with the good word.",
+            "bn": "তাখাফূনা, অর্থাৎ 'তোমরা আশঙ্কা করো', এ শব্দে এসে ব্যাখ্যাকারেরা ভাগ হয়ে যান। কুরতুবীতে ইবন আব্বাস (রাঃ) বলেন, এর অর্থ তোমরা জানো ও নিশ্চিত হও। তাবারী মুহাম্মাদ ইবন কা'ব থেকে অন্য অর্থটি আনেন: প্রথম আলামত দেখে আশঙ্কা। এর উপর কী নির্ভর করে, বাগাভী তা দেখিয়ে দেন। একটি দল একে জানা অর্থে নিয়ে পদক্ষেপগুলো একসঙ্গে নেওয়ার অনুমতি দেন। আরেক দল একে আশঙ্কা অর্থে নিয়ে বলেন, পদক্ষেপ চলবে অপরাধের ধাপ অনুযায়ী। কুরতুবী, সা'দী ও মাআরিফুল কুরআন এগুলো ক্রমানুসারে পড়েন; সা'দীর ভাষায়, সবচেয়ে সহজটি আগে, তারপর পরেরটি। প্রথম ধাপ কথা; মুয়াসসার বলেন, ভালো কথা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Within the Bed, Within the House",
+          "bn": "বিছানার ভেতরে, ঘরের ভেতরে"
+        },
+        "p": [
+          {
+            "en": "Wa-hjuruhunna fi l-madaji', leave them in the beds, has three main readings here. Ibn 'Abbas, in 'Ali ibn Abi Talhah's narration, says he lies on her bed with his back to her, without intimacy. Mujahid, ash-Sha'bi, Ibrahim an-Nakha'i, Qatada and al-Hasan say he leaves her bed; al-Qurtubi reports it from Malik, notes that Ibn al-'Arabi chose it, and calls it a good view. The third, from Ibn 'Abbas through Abu Salih, and from 'Ikrimah and Abu d-Duha, is stern speech while the bed is kept.",
+            "bn": "ওয়াহজুরূহুন্না ফিল মাদাজি', অর্থাৎ শয্যায় তাদের ত্যাগ করো: এ উৎসগুলোতে এর তিনটি প্রধান ব্যাখ্যা পাওয়া যায়। আলী ইবন আবী তালহার বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, স্বামী তার বিছানাতেই শোবে, তবে পিঠ ফিরিয়ে, দাম্পত্য মিলন ছাড়া। মুজাহিদ, শা'বী, ইবরাহীম নাখঈ, কাতাদা ও হাসান বলেন, স্বামী তার বিছানা ছেড়ে দেবে। কুরতুবী এ মত মালিক থেকেও বর্ণনা করেন, জানান যে ইবনুল আরাবী এটিই গ্রহণ করেছেন, আর নিজে একে উত্তম মত বলেন। তৃতীয় ব্যাখ্যা আবু সালিহের সূত্রে ইবন আব্বাস (রাঃ) থেকে, আর ইকরিমা ও আবুদ দুহা থেকে: বিছানা বহাল রেখে কথায় কঠোর হওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi gives his reason: if she loves him, the distance weighs on her and she comes back; if she dislikes him, the nushuz shows itself as hers. He adds that the scholars set a month as its outer limit, never reaching the four months of 2:226. Ma'arif al-Qur'an reports jurists who keep the separation in the bed and not the house, since leaving her alone in the house would hurt far more.",
+            "bn": "কুরতুবী নিজের কারণও বলেন। স্ত্রী যদি স্বামীকে ভালোবাসে, এই দূরত্ব তার কাছে ভারী লাগবে, আর সে ফিরে আসবে। আর যদি অপছন্দ করে, তবে প্রকাশ পাবে যে নুশূয তার দিক থেকেই। তিনি আরও বলেন, আলেমদের মতে এর শেষ সীমা এক মাস, তা কখনো ২:২২৬ আয়াতের ৪ মাসে পৌঁছাবে না। মাআরিফুল কুরআন ফকীহদের সিদ্ধান্ত জানায়: আলাদা থাকা চলবে বিছানায়, ঘরে নয়, কারণ ঘরে তাকে একা ফেলে যাওয়া অনেক বেশি কষ্ট দেয়।"
+          },
+          {
+            "en": "Abu Dawud (2142) records that Mu'awiyah al-Qushayri asked: 'Messenger of Allah, what is the right of the wife of one of us over him?' He replied: 'That you should give her food when you eat, clothe her when you clothe yourself, do not strike her on the face, do not revile her or separate yourself from her except in the house.' Abu Dawud gives no grading. At-Tabari, Ibn Kathir and al-Baghawi cite it too.",
+            "bn": "আবু দাউদ (২১৪২) বর্ণনা করেন, মুআবিয়া আল-কুশাইরী (রাঃ) জিজ্ঞেস করলেন: 'হে আল্লাহর রাসূল, আমাদের কোনো একজনের উপর তার স্ত্রীর কী হক?' তিনি বললেন: 'তুমি যখন খাবে তাকেও খাওয়াবে, তুমি যখন পরবে তাকেও পরাবে, তার মুখে আঘাত করবে না, তাকে গালমন্দ করবে না, আর ঘরের ভেতর ছাড়া তার থেকে আলাদা থাকবে না।' আবু দাউদ এর কোনো মান উল্লেখ করেননি। তাবারী, ইবন কাসীর ও বাগাভীও এ হাদীস এনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Measure Hedged In",
+          "bn": "চারদিকে সীমায় ঘেরা"
+        },
+        "p": [
+          {
+            "en": "The third measure is wa-dribuhunna, and every source here hedges it. Ghayra mubarrih, not severe, is the gloss at-Tabari gives from Ibn 'Abbas, Sa'id ibn Jubayr, ash-Sha'bi, al-Hasan, Qatada and 'Ata'. Al-Hasan adds that it leaves no mark; Qatada, that it does not disfigure. 'Ata' asked Ibn 'Abbas what not severe meant, and he answered: the siwak and the like. In 'Ali ibn Abi Talhah's narration Ibn 'Abbas adds: do not break a bone.",
+            "bn": "তৃতীয় পদক্ষেপ ওয়াদরিবূহুন্না, আর এখানকার প্রতিটি উৎস একে সীমা দিয়ে ঘিরে রাখে। গাইরা মুবাররিহ, অর্থাৎ কঠোর নয়: তাবারী এ ব্যাখ্যা আনেন ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবাইর, শা'বী, হাসান, কাতাদা ও আতা থেকে। হাসান যোগ করেন, এতে কোনো দাগ পড়বে না; কাতাদা বলেন, এতে কোনো বিকৃতি ঘটবে না। আতা ইবন আব্বাস (রাঃ)-কে জিজ্ঞেস করেছিলেন, কঠোর নয় মানে কী। তিনি উত্তর দেন: মিসওয়াক বা এ জাতীয় কিছু। আলী ইবন আবী তালহার বর্ণনায় ইবন আব্বাস (রাঃ) আরও বলেন: কোনো হাড় ভাঙবে না।"
+          },
+          {
+            "en": "Al-Qurtubi says it breaks no bone and disfigures no limb, and that its only aim is setting right. Ma'arif al-Qur'an says striking the face is absolutely forbidden, and that the first two measures are the noble ones, this third being allowed only as a last resort. Abu Dawud (2146) records a report in which many women came to the Prophet's household complaining of their husbands, and he said of those husbands that they are not the best of you. Abu Dawud gives no grading.",
+            "bn": "কুরতুবী বলেন, এতে কোনো হাড় ভাঙে না, কোনো অঙ্গ বিকৃত হয় না, আর এর একমাত্র উদ্দেশ্য সংশোধন। মাআরিফুল কুরআন বলে, মুখে আঘাত করা সম্পূর্ণ নিষিদ্ধ। তার মতে প্রথম দুটি পদক্ষেপই সম্মানজনক পথ, আর তৃতীয়টির অনুমতি কেবল শেষ উপায় হিসেবে। আবু দাউদ (২১৪৬) একটি বর্ণনা এনেছেন: বহু নারী নবী ﷺ-এর পরিবারের কাছে এসে নিজেদের স্বামীদের বিরুদ্ধে অভিযোগ করেন, আর নবী ﷺ সেই স্বামীদের সম্পর্কে বলেন, তারা তোমাদের মধ্যে উত্তম নয়। আবু দাউদ এর কোনো মান উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Pretext Once Peace Returns",
+          "bn": "মিল ফিরলে আর অজুহাত নয়"
+        },
+        "p": [
+          {
+            "en": "Fa-in ata'nakum fa-la tabghu 'alayhinna sabila: if they obey you, seek no way against them. At-Tabari says: seek no path to harming them, and no pretext for what is unlawful to you of their bodies and wealth, such as telling an obedient wife that she does not love you and hurting her for it. Do not burden them with loving you, he says, for that is not in their hands. Ibn 'Abbas and Qatada say: do not invent pretexts. Sufyan ibn 'Uyaynah, in al-Baghawi: the heart is not in their hands.",
+            "bn": "ফা-ইন আতা'নাকুম ফালা তাবগূ আলাইহিন্না সাবীলা: তারা যদি তোমাদের অনুগত হয়, তবে তাদের বিরুদ্ধে কোনো পথ খুঁজো না। তাবারী বলেন: তাদের কষ্ট দেওয়ার পথ খুঁজো না। তাদের দেহ ও সম্পদের যা তোমাদের জন্য হালাল নয়, তার দিকে যাওয়ার অজুহাতও খুঁজো না। যেমন অনুগত স্ত্রীকে বলা, 'তুমি তো আমাকে ভালোবাসো না', আর সে কারণে তাকে কষ্ট দেওয়া। তিনি বলেন, তোমাকে ভালোবাসার দায় তাদের উপর চাপিয়ো না, কারণ তা তাদের হাতে নেই। ইবন আব্বাস (রাঃ) ও কাতাদা বলেন: অজুহাত বানিয়ো না। বাগাভীতে সুফিয়ান ইবন উয়াইনা বলেন: অন্তর তাদের হাতে নয়।"
+          },
+          {
+            "en": "Al-Qurtubi says it forbids wronging them in word or deed. As-Sa'di says to leave reproach over what has passed, and digging for faults whose mention breeds harm. Ibn Kathir says that once she obeys, he has no right to strike her or forsake her bed. At-Tirmidhi (1163), which he grades hasan sahih, places these closing words inside the Farewell Sermon, between a charge to treat women well and the statement that husbands and wives each hold rights over the other.",
+            "bn": "কুরতুবী বলেন, এ অংশ কথায় বা কাজে তাদের উপর জুলুম করতে নিষেধ করে। সা'দী বলেন, যা পার হয়ে গেছে তা নিয়ে ভর্ৎসনা ছেড়ে দাও, আর এমন দোষ খুঁড়ে বের করো না যার উল্লেখ ক্ষতি ও অশান্তি ডেকে আনে। ইবন কাসীর বলেন, স্ত্রী অনুগত হলে তাকে মারার বা তার বিছানা ছাড়ার কোনো অধিকার স্বামীর আর থাকে না। তিরমিযী (১১৬৩) বিদায় হজের খুতবায় এই শেষ কথাগুলো উল্লেখ করেন। সেখানে এগুলো এসেছে নারীদের সঙ্গে সদ্ব্যবহারের তাগিদ আর স্বামী-স্ত্রী উভয়ের পরস্পরের উপর হক থাকার ঘোষণার মাঝখানে। তিরমিযী একে হাসান সহীহ বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Higher Than Every Hand",
+          "bn": "সব হাতের উপরে যাঁর হাত"
+        },
+        "p": [
+          {
+            "en": "Then the verse ends on two names: 'Aliyyan Kabira, Most High, Most Great. At-Tabari explains: do not wrong your wives because your hands are above theirs, for Allah is above you and above them, and you are in His grip; He will take their side against you. Ibn Kathir and al-Muyassar call it a warning to men who wrong women, for Allah is their protector. Al-Qurtubi says: if you have power over them, remember Allah's power, for His hand is above every hand.",
+            "bn": "তারপর আয়াত শেষ হয় আল্লাহর দুটি নামে: আলিয়্যান কাবীরা, সর্বোচ্চ, মহান। তাবারী ব্যাখ্যা করেন: তোমাদের হাত তাদের হাতের উপরে বলে স্ত্রীদের উপর জুলুম করো না। আল্লাহ তোমাদের উপরে, তাদের উপরেও, আর তোমরা তাঁরই মুঠোয়। তিনি তোমাদের বিরুদ্ধে তাদের পক্ষ নেবেন। ইবন কাসীর ও মুয়াসসার একে নারীদের উপর জুলুমকারী পুরুষদের প্রতি সতর্কবাণী বলেন, কারণ আল্লাহই তাদের অভিভাবক। কুরতুবী বলেন: তাদের উপর তোমার ক্ষমতা থাকলে আল্লাহর ক্ষমতার কথা মনে রেখো, তাঁর হাত সব হাতের উপরে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes, a household and the steps the commentators read in it, and it licenses nothing against any living person or community. Every reading above is reported as its holder's, and this article gives no ruling of its own on authority, obedience, striking or annulment, nor applies the verse to any present-day case or law. Those questions belong to qualified scholars. 4:128 and 2:228 stand beside the verse, and 4:35 takes the next step.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: একটি সংসার, আর মুফাসসিরেরা তাতে যে ধাপগুলো পড়েছেন। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি আয়াতটি দেয় না। উপরের প্রতিটি ব্যাখ্যা তার বক্তার নামেই রাখা হয়েছে। কর্তৃত্ব, আনুগত্য, প্রহার বা বিবাহ বাতিল নিয়ে এ লেখা নিজের কোনো রায় দেয় না, আর আজকের কোনো ঘটনা বা আইনে আয়াতটি প্রয়োগও করে না। সেসব প্রশ্ন যোগ্য আলেমদের বিষয়। ৪:১২৮ ও ২:২২৮ এ আয়াতের পাশেই আছে, আর ৪:৩৫ পরের ধাপের কথা বলে।"
+          }
+        ]
+      }
+    ]
+  },
   "4:35": {
     "sections": [
       {

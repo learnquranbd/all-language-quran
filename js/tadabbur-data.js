@@ -42483,6 +42483,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Put in a word for others only in what is right, leave the outcome to the one you asked, and know you share in whatever your words help bring about.",
     "lessonBn": "অন্যের জন্য সুপারিশ করুন শুধু ন্যায্য বিষয়ে, ফলাফল ছেড়ে দিন যাঁর কাছে চাইলেন তাঁর হাতে, আর জেনে রাখুন, আপনার কথায় যা ঘটে তার ভাগ আপনারও।"
+  },
+  "4:34": {
+    "reflectionEn": "Many hear this verse as a list of powers. Read slowly, it keeps turning back to the one who holds them. Men are named maintainers, and one reason given is what they spend. Righteous women are described as guarding what is unseen, and even that guarding is credited to Allah. When a marriage strains, the first word the verse gives is counsel. Then it sets its own limit: if they obey you, seek no way against them. And it closes not on the husband but on Allah, Most High, Most Great, whose hand is far above any hand in the house. Whatever I hold at home, I hold beneath that height. Do I remember it when I am angry?",
+    "reflectionBn": "অনেকে এ আয়াতকে শোনেন ক্ষমতার একটা তালিকা হিসেবে। ধীরে পড়লে দেখা যায়, আয়াতটি বারবার ফিরে তাকায় ক্ষমতা যার হাতে, তার দিকেই। পুরুষ দায়িত্বশীল, আর তার একটি কারণ সে যা খরচ করে। নেককার নারীরা অগোচরেও হেফাজত করে, তবে সেই হেফাজতের কৃতিত্বও আল্লাহর। সংসারে টান পড়লে আয়াতের প্রথম কথা সদুপদেশ। তারপর আয়াত নিজেই সীমা টেনে দেয়: তারা অনুগত হলে তাদের বিরুদ্ধে আর কোনো পথ খুঁজো না। আর শেষ কথাটা স্বামীকে নিয়ে নয়, আল্লাহকে নিয়ে। তিনি সর্বোচ্চ, মহান। ঘরের যে কোনো হাতের চেয়ে তাঁর হাত অনেক উপরে। ঘরে আমার হাতে যা কিছু আছে, সবই আছে সেই উচ্চতার নিচে। রাগের মুহূর্তে কি কথাটা আমার মনে থাকে?",
+    "pointsEn": [
+      "When I speak of my rights at home, do I name my duties in the same breath?",
+      "What do I spend, of money, time and care, that makes me a maintainer in more than name?",
+      "When a disagreement begins, is my first word counsel spoken gently, or a verdict?",
+      "Once peace returns, do I let the matter rest, or do I keep reopening old faults?",
+      "Has anyone in my home had reason to turn to Allah, the Most High, because of how I treated them?"
+    ],
+    "pointsBn": [
+      "ঘরে নিজের হকের কথা বলার সময় কি একই নিঃশ্বাসে নিজের দায়িত্বের কথাও বলি?",
+      "টাকা, সময় আর যত্ন মিলিয়ে আমি কী খরচ করি, যাতে আমার দায়িত্বশীলতা শুধু নামে না থাকে?",
+      "মতের অমিল শুরু হলে আমার প্রথম কথাটা কি নরম সুরে দেওয়া উপদেশ, নাকি রায় ঘোষণা?",
+      "মিল ফিরে আসার পর আমি কি বিষয়টা সেখানেই থামিয়ে দিই, নাকি পুরোনো দোষ বারবার খুঁড়ে তুলি?",
+      "আমার আচরণের কারণে ঘরের কাউকে কি কখনো সর্বোচ্চ আল্লাহর কাছে নালিশ নিয়ে যেতে হয়েছে?"
+    ],
+    "lessonEn": "Hold whatever charge you have at home as a trust that costs you provision and care; when peace returns, seek no pretext against anyone, for Allah is higher than you.",
+    "lessonBn": "ঘরে আপনার হাতে যে দায়িত্ব আছে, তাকে আমানত হিসেবে বহন করুন, যার দাম খরচ আর যত্ন দিয়ে শোধ করতে হয়। মিল ফিরে এলে কারও বিরুদ্ধে অজুহাত খুঁজবেন না, কারণ আল্লাহ আপনার চেয়ে অনেক উপরে।"
   }
 };
 
