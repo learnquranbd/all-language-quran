@@ -2335,6 +2335,178 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Two Standings",
+          "bn": "দুই দাঁড়ানোর মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Qad khasira alladhina kadhdhabu bi-liqa'i Allah: those who denied the meeting with Allah have lost. The verse sits in a run of scenes. At 6:27 the deniers stand at the Fire wishing to be sent back; at 6:29 they say there is no life but this and no raising; at 6:30 they stand before their Lord and admit, swearing by Him, that this is the truth. Verse 31 states the outcome.",
+            "bn": "কাদ খাসিরাল্লাযীনা কাযযাবূ বিলিকাইল্লাহ: যারা আল্লাহর সাক্ষাৎকে মিথ্যা বলেছে, তারা ক্ষতিগ্রস্ত হয়েছে। আয়াতটি কয়েকটি দৃশ্যের ধারাবাহিকতার ভেতরে বসানো। ৬:২৭ আয়াতে অস্বীকারকারীরা আগুনের সামনে দাঁড়িয়ে ফিরে যাওয়ার কামনা করে। ৬:২৯ আয়াতে তারা বলে, এই জীবন ছাড়া আর কোনো জীবন নেই, পুনরুত্থানও নেই। ৬:৩০ আয়াতে তারা রবের সামনে দাঁড়িয়ে তাঁর কসম খেয়ে স্বীকার করে, এটাই সত্য। ৩১ নম্বর আয়াত জানিয়ে দেয় পরিণাম।"
+          },
+          {
+            "en": "At-Tabari names who is meant: those who denied the raising after death, the reward and the punishment, Paradise and the Fire, from the idolaters of Quraysh and whoever followed their path. The Muyassar says: the disbelievers who denied being raised after death. So the denial here is a settled refusal of the return itself. The verse states what becomes of that refusal; it names no one among the living.",
+            "bn": "কাদের কথা বলা হচ্ছে, তাবারী তা বলে দেন: যারা মৃত্যুর পর পুনরুত্থান, পুরস্কার ও শাস্তি, জান্নাত ও জাহান্নামকে অস্বীকার করেছিল, কুরাইশের মুশরিকরা এবং যারা তাদের পথ ধরেছে। মুয়াসসার বলে: যে কাফিররা মৃত্যুর পর পুনরুত্থান অস্বীকার করেছিল। তাই এখানে অস্বীকার মানে ফিরে যাওয়ার ব্যাপারটাকেই পাকাপাকিভাবে প্রত্যাখ্যান করা। সেই প্রত্যাখ্যানের পরিণাম কী, আয়াত তা জানায়। জীবিতদের মধ্যে কারও নাম সে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Meeting Is Denied",
+          "bn": "কোন সাক্ষাৎ অস্বীকৃত"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi reads the loss as a loss of the self: they lost themselves by denying that they would return to Allah through being raised after death. As-Sa'di explains how the denial works on a life. Whoever denied the meeting with Allah has failed, lost and been deprived of all good, he says, and that denial made him bold against what is forbidden and drew him into ruinous sins. For as-Sa'di the denial is the root, and the conduct grows out of it.",
+            "bn": "বাগাভী ক্ষতিটাকে পড়েন নিজের সত্তা হারানো হিসেবে: মৃত্যুর পর পুনরুত্থানের মাধ্যমে আল্লাহর কাছে ফিরে যাওয়াকে মিথ্যা বলে তারা নিজেদেরই হারিয়েছে। এই অস্বীকার একটা জীবনের উপর কীভাবে কাজ করে, সা'দী তা খুলে বলেন। তাঁর কথায়, যে আল্লাহর সাক্ষাৎ অস্বীকার করেছে, সে ব্যর্থ ও ক্ষতিগ্রস্ত হয়েছে, সব কল্যাণ থেকে বঞ্চিত হয়েছে। এই অস্বীকারই তাকে হারামের ব্যাপারে দুঃসাহসী করেছে, ধ্বংসাত্মক গুনাহে টেনে নিয়েছে। সা'দীর কাছে অস্বীকারটাই শিকড়, আচরণ তা থেকেই গজায়।"
+          },
+          {
+            "en": "Al-Qurtubi records a difference over liqa', meeting. One view, which he credits to al-Qaffal and others, takes it as meeting the recompense, with a saying about a false oath as proof. In Sahih al-Bukhari (2356), from 'Abdullah ibn Mas'ud (RA), the Prophet ﷺ said: \"Whoever takes a false oath to deprive somebody of his property will meet Allah while He will be angry with him.\" Meeting Allah there, on this view, means meeting His requital. Al-Qurtubi's wording differs slightly; this is al-Bukhari's.",
+            "bn": "লিকা, অর্থাৎ সাক্ষাৎ শব্দটি নিয়ে কুরতুবী একটি মতভেদ উল্লেখ করেন। একটি মত, যা তিনি কাফফাল ও আরও কয়েকজনের বলে জানান, এর অর্থ নেয় প্রতিদানের সাক্ষাৎ। দলিল হিসেবে আসে মিথ্যা কসম সম্পর্কে একটি বাণী। সহীহ বুখারীতে (২৩৫৬) আবদুল্লাহ ইবন মাসঊদ (রাঃ) থেকে বর্ণিত, নবী ﷺ বলেছেন: \"যে ব্যক্তি কারও সম্পদ কেড়ে নেওয়ার জন্য মিথ্যা কসম খায়, সে আল্লাহর সাথে এমন অবস্থায় সাক্ষাৎ করবে যে তিনি তার উপর রাগান্বিত।\" এই মতে সেখানে আল্লাহর সাথে সাক্ষাৎ মানে তাঁর দেওয়া প্রতিফলের মুখোমুখি হওয়া। কুরতুবীর শব্দ একটু ভিন্ন, এখানকার শব্দগুলো বুখারীর।"
+          },
+          {
+            "en": "Al-Qushayri, as al-Qurtubi reports him, calls this nothing: reading meeting as recompense in one place, for a reason that demands it there, does not oblige that reading everywhere, so here the word keeps its plain sense. Part of the argument in al-Qurtubi turns on a creedal question, whether those under Allah's anger will see Him. This article reports both positions and settles nothing between them.",
+            "bn": "কুরতুবীর বর্ণনামতে কুশাইরী এই মতকে অসার বলেন। তাঁর যুক্তি: কোনো এক জায়গায় কারণবশত সাক্ষাৎকে প্রতিদান অর্থে নিতে হলেই সব জায়গায় একই অর্থ নেওয়া জরুরি হয় না। তাই এ আয়াতে শব্দটির বাহ্যিক অর্থই থাকবে। কুরতুবীর বর্ণনায় যুক্তির একটা অংশ আকীদার একটি প্রশ্নের সাথে জড়িত: যাদের উপর আল্লাহ রাগান্বিত, তারা তাঁকে দেখবে কি না। এ লেখা দুটি মতই তুলে ধরে, কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where There Is Loss, a Sale",
+          "bn": "যেখানে লোকসান, সেখানে বেচাকেনা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari hears khasira as a trader's word: they perished and were cheated in selling faith for disbelief. He gives it a picture. They sold their places in Paradise and took in exchange the places in the Fire that had belonged to the people of Paradise. When the Hour comes suddenly and they see what they sold and what they bought, the loss is plain, and they speak out of remorse at how they cheated themselves.",
+            "bn": "তাবারী খাসিরা শব্দটিকে শোনেন ব্যবসায়ীর ভাষায়: ঈমানের বদলে কুফর কিনে তারা ধ্বংস হয়েছে, ঠকেছে। একটা ছবিও তিনি দেন। জান্নাতে নিজেদের জায়গা তারা বেচে দিয়েছে, আর বদলে নিয়েছে জাহান্নামে জান্নাতিদের জন্য রাখা জায়গাগুলো। হঠাৎ কিয়ামত এলে তারা দেখতে পায় কী বেচেছিল আর কী কিনেছিল। তখন লোকসান পরিষ্কার হয়ে যায়, আর নিজেদের ঠকানোর অনুতাপে তারা কথা বলে ওঠে।"
+          },
+          {
+            "en": "This shapes his reading of fiha, in it. The pronoun, he says, refers to the safqa, the bargain, which goes unmentioned because the words have lost already point to it: loss only ever happens in a sale that has taken place. His paraphrase of the whole runs: they sold the faith that earns Allah's pleasure and His Paradise for the disbelief that earns His anger and punishment, and did not feel what they were losing until the Hour stood.",
+            "bn": "এ থেকেই ফীহা, অর্থাৎ তাতে শব্দটির ব্যাখ্যা তিনি দাঁড় করান। তাঁর মতে এই সর্বনাম ফিরে যায় সাফকা, অর্থাৎ সওদার দিকে। সওদার উল্লেখ নেই, কারণ ক্ষতিগ্রস্ত হয়েছে কথাটাই তার দিকে ইশারা করে। লোকসান তো হয় কেবল এমন বেচাকেনায়, যা আগে ঘটে গেছে। পুরো বক্তব্য তিনি এভাবে খুলে বলেন: যে ঈমানে আল্লাহর সন্তুষ্টি আর জান্নাত মেলে, তা তারা বেচে দিয়েছে এমন কুফরের বদলে, যাতে মেলে তাঁর ক্রোধ আর শাস্তি। কী হারাচ্ছে, কিয়ামত কায়েম হওয়া পর্যন্ত তারা টেরই পায়নি।"
+          },
+          {
+            "en": "Al-Baghawi relays the reading under the name Muhammad ibn Jarir, as selling the Hereafter for this world. Al-Qurtubi relays it with both pairs, faith for disbelief and the Hereafter for this world, and supports it with 2:16, where a trade of guidance for error brought no profit. In at-Tabari's account the deniers did not simply miss a gain; they paid with what they already held and received the loss.",
+            "bn": "বাগাভী মুহাম্মাদ ইবন জারীরের নামে এই ব্যাখ্যা উদ্ধৃত করেন এভাবে: দুনিয়ার বদলে আখিরাত বেচে দেওয়া। কুরতুবী দুটো জোড়াই উল্লেখ করেন, কুফরের বদলে ঈমান আর দুনিয়ার বদলে আখিরাত। সমর্থনে তিনি আনেন ২:১৬ আয়াত, যেখানে হেদায়েতের বিনিময়ে গোমরাহি কেনার ব্যবসায় কোনো লাভ হয়নি। তাবারীর ব্যাখ্যায় অস্বীকারকারীরা কেবল একটা লাভ ফসকায়নি। হাতে যা ছিল তা-ই দাম হিসেবে দিয়ে তারা বিনিময়ে লোকসান ঘরে তুলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Hour That Gives No Notice",
+          "bn": "যে মুহূর্ত খবর দিয়ে আসে না"
+        },
+        "p": [
+          {
+            "en": "Hatta idha ja'athumu as-sa'atu baghtatan: until, when the Hour comes upon them suddenly. At-Tabari says this is the Hour in which Allah raises the dead from their graves, and that it carries the definite article because its meaning was known to those addressed. Baghtatan, he explains, means all at once, without those it overtakes knowing its time. Al-Baghawi glosses the Hour as the Resurrection and baghtatan as fuj'atan, without warning.",
+            "bn": "হাত্তা ইযা জাআতহুমুস সাআতু বাগতাতান: অবশেষে যখন কিয়ামত হঠাৎ তাদের কাছে এসে পড়বে। তাবারী বলেন, এটা সেই সময়, যখন আল্লাহ মৃতদের কবর থেকে ওঠাবেন। শব্দটিতে নির্দিষ্টবাচক আল যুক্ত, কারণ যাদের সম্বোধন করা হচ্ছিল তাদের কাছে এর অর্থ জানা ছিল। বাগতাতান মানে, তাঁর ব্যাখ্যায়, আচমকা, এমনভাবে যে যার উপর এসে পড়ে সে তার সময় জানে না। বাগাভী সাআর অর্থ করেন কিয়ামত, আর বাগতাতানের অর্থ ফুজআতান, কোনো আভাস ছাড়াই।"
+          },
+          {
+            "en": "Al-Qurtubi gives a reason for the name: the Resurrection is called the Hour because the reckoning in it is swift. On grammar he reports that baghtatan describes the manner of their coming, and that Sibawayh treats it as a verbal noun standing in that place, a pattern not to be extended by analogy. As-Sa'di adds that it comes while they are in their ugliest and worst condition, and they show the utmost remorse.",
+            "bn": "নামটির একটা কারণও কুরতুবী বলেন: কিয়ামতকে সাআ বলা হয়, কারণ সেদিন হিসাব নেওয়া হবে অতি দ্রুত। ব্যাকরণের দিক থেকে তিনি জানান, বাগতাতান শব্দটি তাদের কাছে আসার ধরন বোঝায়। সিবাওয়াইহ একে দেখেন ক্রিয়াবাচক বিশেষ্য হিসেবে, যা সেই জায়গায় বসেছে। তবে এই ছাঁচ দেখে কিয়াস করে অন্য শব্দে খাটানো তিনি অনুমোদন করেন না। সা'দী যোগ করেন কিয়ামত তাদের কোন অবস্থায় পায়: তারা যখন সবচেয়ে কুৎসিত ও মন্দ অবস্থায়, তখনই তা আসে, আর তারা চরম অনুতাপ প্রকাশ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Regret, Your Time Has Come",
+          "bn": "আফসোস, এবার তোমার পালা"
+        },
+        "p": [
+          {
+            "en": "Qalu ya hasratana: they say, O our regret. At-Tabari and al-Baghawi both gloss it as nadamatuna, our remorse, and as-Suddi, in at-Tabari's chain, says the same. Al-Baghawi adds what hasra is: remorse at its most severe, so heavy that the one who feels it is worn out, like a traveller whose mount gives out on a long journey. The word, in his gloss, is regret that has used up its owner's strength.",
+            "bn": "কালূ ইয়া হাসরাতানা: তারা বলবে, হায় আমাদের আফসোস! তাবারী ও বাগাভী দুজনেই এর অর্থ করেন নাদামাতুনা, আমাদের অনুতাপ। তাবারীর সনদে সুদ্দীও একই কথা বলেন। বাগাভী জুড়ে দেন হাসরা আসলে কী: অনুতাপের চরম রূপ। তা এত ভারী যে অনুতপ্ত মানুষটি একেবারে নিঃশেষ হয়ে পড়ে, দীর্ঘ সফরে বাহন থেমে গেলে মুসাফির যেমন অবসন্ন হয়ে পড়ে। তাঁর ব্যাখ্যায় এ হলো এমন আফসোস, যা মানুষের সব শক্তি শুষে নেয়।"
+          },
+          {
+            "en": "Why call out to a feeling? Al-Qurtubi explains that the call falls on regret, though regret cannot truly be called; the form shows how much regret there is. He quotes Sibawayh as if the speaker said: O regret, come, this is your time. Al-Baghawi reports Sibawayh in close words: O regret, this is your hour. Al-Qurtubi also records, under it is said, a second view: the cry alerts people to how great a regret has come down on the speaker.",
+            "bn": "একটা অনুভূতিকে ডাকা কেন? কুরতুবী বুঝিয়ে বলেন, ডাকটা পড়েছে আফসোসের উপর, যদিও আফসোসকে সত্যি সত্যি ডাকা যায় না। এই গড়ন বোঝায় আফসোস কত বেশি। সিবাওয়াইহর কথা তিনি উদ্ধৃত করেন: যেন বক্তা বলছে, হে আফসোস, এসো, এটাই তোমার সময়। বাগাভীও সিবাওয়াইহকে কাছাকাছি শব্দে উদ্ধৃত করেন: হে আফসোস, এটাই তোমার মুহূর্ত। কুরতুবী 'বলা হয়' বলে আরেকটি মতও আনেন: এই চিৎকার মানুষকে সজাগ করে, বক্তার উপর কত বড় আফসোস নেমে এসেছে।"
+          },
+          {
+            "en": "As-Sa'di puts the weight on timing: this is regret whose time has gone. At-Tabari and al-Qurtubi both relay a report raised to the Prophet ﷺ through Abu Sa'id al-Khudri (RA) on the regret of the people of the Fire. At-Tabari gives it with his chain and no grading of his own, al-Qurtubi without a chain. This article mentions it only and builds nothing on it.",
+            "bn": "সা'দী জোর দেন সময়ের উপর: এ এমন আফসোস, যার সময় পেরিয়ে গেছে। তাবারী ও কুরতুবী দুজনেই আবূ সাঈদ খুদরী (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা উল্লেখ করেন, জাহান্নামবাসীদের আফসোস প্রসঙ্গে। তাবারী এটি নিজের সনদসহ আনেন, তবে নিজে এর মান সম্পর্কে কিছু বলেন না। কুরতুবী আনেন সনদ ছাড়াই। এ লেখা শুধু বর্ণনাটির উল্লেখ করে, এর উপর কিছু দাঁড় করায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Let Slip, and Where",
+          "bn": "কী হারাল, কোথায় হারাল"
+        },
+        "p": [
+          {
+            "en": "'Ala ma farratna: over what we neglected. Al-Qurtubi glosses farratna as dayya'na, we let it go to waste, and gives the root sense as going ahead: a farit is whoever goes ahead of the others to the water, a use he illustrates from narrations and from a prayer for a child. So their words mean, he says, we sent incapacity on ahead. Another view he records: we let others go ahead to obedience and stayed behind.",
+            "bn": "আলা মা ফাররাতনা: আমরা যা অবহেলা করেছি তার জন্য। কুরতুবী ফাররাতনার অর্থ করেন দাইয়া'না, আমরা নষ্ট করেছি। তাঁর মতে শব্দটির মূল অর্থ আগে যাওয়া। ফারিত সেই লোক, যে দলের আগে আগে পানির ঘাটে পৌঁছে যায়। এ ব্যবহারের নজির তিনি দেন কয়েকটি বর্ণনা আর শিশুর জন্য করা একটি দোয়া থেকে। তাই তাঁর মতে তাদের কথার অর্থ: আমরা আগেভাগে পাঠিয়েছি অক্ষমতা। আরেকটি মত তিনি আনেন: আনুগত্যে অন্যদের আমরা আগে যেতে দিয়েছি, আর নিজেরা পিছিয়ে থেকেছি।"
+          },
+          {
+            "en": "And fiha, in it: in what? Here the commentators part, and the disagreement is the substance. At-Tabari, as seen, says the bargain. Al-Qurtubi reports from al-Hasan that it is the Hour, meaning the preparing for it. As-Suddi, in at-Tabari's chain and in al-Qurtubi, says: we wasted something of the work of Paradise. Al-Baghawi's first gloss is obedience, and he adds, under it is said, what we left undone in the world of the work of the Hereafter.",
+            "bn": "আর ফীহা, তাতে: কিসে? এখানে তাফসীরকারদের পথ আলাদা হয়ে যায়, আর এই মতভেদই আসল কথা। তাবারী বলেন সওদা, আগেই তা দেখা গেছে। কুরতুবী হাসান থেকে বর্ণনা করেন, এর অর্থ কিয়ামত, মানে তার জন্য প্রস্তুতি। তাবারীর সনদে এবং কুরতুবীতে সুদ্দী বলেন: আমরা জান্নাতের আমলের কিছু অংশ নষ্ট করেছি। বাগাভীর প্রথম ব্যাখ্যা আনুগত্য। তারপর 'বলা হয়' বলে তিনি যোগ করেন: দুনিয়াতে আখিরাতের যে আমল আমরা ছেড়ে দিয়েছি।"
+          },
+          {
+            "en": "Ibn Kathir does not choose: the pronoun may go back to the worldly life, to the deeds, or to the home of the Hereafter, meaning its affair. The Muyassar folds an answer into its paraphrase: what they wasted in their worldly lives. Al-Qurtubi also gives in this world, by leaving work for the Hour. The texts leave the referent open, and each reading names a side of the same neglect: the place, the time, or the work.",
+            "bn": "ইবন কাসীর কোনো একটি বেছে নেন না। তাঁর মতে সর্বনামটি দুনিয়ার জীবনের দিকে ফিরতে পারে, আমলের দিকে ফিরতে পারে, আবার আখিরাতের দিকেও, মানে আখিরাতের ব্যাপারে। মুয়াসসার নিজের ভাষ্যের ভেতরেই উত্তর গুঁজে দেয়: দুনিয়ার জীবনে তারা যা নষ্ট করেছে। কুরতুবীও একটি অর্থ দেন, দুনিয়াতে, কিয়ামতের জন্য আমল ছেড়ে দিয়ে। এগুলোর মধ্যে কোনটি উদ্দেশ্য, গ্রন্থগুলো তা খোলা রেখেছে। প্রতিটি অর্থ একই অবহেলার একেকটা দিক দেখায়: জায়গা, সময়, কিংবা কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Burdens Borne on the Back",
+          "bn": "পিঠে চাপানো বোঝা"
+        },
+        "p": [
+          {
+            "en": "Wa hum yahmiluna awzarahum 'ala zuhurihim: while they carry their burdens on their backs. At-Tabari says a wizr is a sin, and wazara yaziru means to sin. Some claimed it means weight and load; he answers that he knows no such use in any attested verse or reliable report from the Arabs. Why on their backs? Because a load may be carried on the head, the shoulder or elsewhere, so the verse names where theirs sits.",
+            "bn": "ওয়া হুম ইয়াহমিলূনা আওযারাহুম আলা যুহূরিহিম: আর তারা নিজেদের বোঝা বহন করবে পিঠে করে। তাবারী বলেন, উইযর মানে গুনাহ, আর ওয়াযারা ইয়াযিরু মানে গুনাহ করা। কেউ কেউ দাবি করেছেন উইযর মানে ভার ও বোঝা। তাঁর জবাব: আরবদের কোনো প্রামাণ্য কবিতায় কিংবা নির্ভরযোগ্য বর্ণনায় এমন ব্যবহার তাঁর জানা নেই। তাহলে পিঠে কেন? বোঝা তো মাথায়, কাঁধে বা অন্য কোথাও বয়ে নেওয়া যায়। তাই আয়াত বলে দিয়েছে তাদের বোঝা কোথায় চাপানো।"
+          },
+          {
+            "en": "Al-Qurtubi reads it otherwise. The awzar are sins, he agrees, but on their backs is a figure, likening them to someone carrying a heavy load. He traces the word to wazar, a mountain, and quotes Abu 'Ubayd: when a man spreads his cloth and puts goods in it, one says ihmil wizrak, carry your load. From the same root comes wazir, who carries the weight of what is entrusted to him. Al-Baghawi joins both senses: their loads and their sins.",
+            "bn": "কুরতুবী একে পড়েন অন্যভাবে। আওযার যে গুনাহ, তাতে তিনি একমত। তবে তাঁর মতে পিঠে করে কথাটি রূপক, ভারী বোঝা বয়ে চলা মানুষের সাথে তুলনা। শব্দটিকে তিনি নিয়ে যান ওয়াযার শব্দে, যার অর্থ পাহাড়। আবূ উবাইদের কথা উদ্ধৃত করেন: কেউ কাপড় বিছিয়ে তাতে মালপত্র রাখলে বলা হয়, ইহমিল উইযরাক, তোমার বোঝা তোলো। একই মূল থেকে এসেছে ওয়াযীর, কারণ তাঁর উপর যা ন্যস্ত, তার ভার তিনি বহন করেন। বাগাভী দুটো অর্থ একসাথে রাখেন: তাদের বোঝা এবং তাদের গুনাহ।"
+          },
+          {
+            "en": "The close, ala sa'a ma yazirun, is the verdict. Ibn 'Abbas, in al-Baghawi, says: evil is the load they have carried. At-Tabari reads it as evil is the sin they commit against their Lord, and cites Qatada, through Ma'mar: evil is what they do. Ibn Kathir glosses yazirun as they carry and also reports Qatada's they do. The Muyassar ends on the weight: how evil are the heavy loads they bear. The verse does not stop at the load; it judges it.",
+            "bn": "শেষ অংশ, আলা সাআ মা ইয়াযিরূন, হলো রায়। বাগাভীতে ইবন আব্বাস (রাঃ) বলেন: যে বোঝা তারা বয়েছে তা কত নিকৃষ্ট! তাবারী এর অর্থ করেন: রবের বিরুদ্ধে তারা যে গুনাহ করে, তা কত মন্দ। মা'মারের সূত্রে তিনি কাতাদার কথা আনেন: তারা যা করে তা কত মন্দ। ইবন কাসীর ইয়াযিরূনের অর্থ করেন বহন করে, আর কাতাদার 'করে' অর্থটিও উল্লেখ করেন। মুয়াসসার শেষ করে ভারের কথা দিয়ে: যে ভারী বোঝা তারা বইছে, তা কতই না খারাপ! আয়াত বোঝার কথা বলেই থেমে যায় না, তার উপর রায়ও দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Deed That Rides",
+          "bn": "যে আমল পিঠে চড়ে বসে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then brings a report from 'Amr ibn Qays al-Mula'i. When the believer leaves his grave, the finest, sweetest-smelling thing meets him: I am your righteous deed; long did I ride on you in the world, so ride me today. 'Amr recited 19:85, where al-Baghawi glosses wafdan as riders. The disbeliever meets the ugliest, foulest thing, his evil deed: you rode me long in the world; today I ride you. Then 'Amr recited this verse.",
+            "bn": "এরপর তাবারী আমর ইবন কাইস আল-মুলাঈর একটি বর্ণনা আনেন। মুমিন যখন কবর থেকে বের হয়, তখন সবচেয়ে সুন্দর, সবচেয়ে সুগন্ধী একটা কিছু তার সামনে আসে: আমি তোমার নেক আমল। দুনিয়ায় বহুদিন আমি তোমার পিঠে চড়েছি, আজ তুমি আমার উপর সওয়ার হও। আমর এখানে ১৯:৮৫ আয়াত তিলাওয়াত করেন। বাগাভী সেখানে ওয়াফদান শব্দের অর্থ করেন সওয়ারিরূপে। কাফিরের সামনে আসে সবচেয়ে কুৎসিত, সবচেয়ে দুর্গন্ধময় একটা কিছু, তার মন্দ আমল: দুনিয়ায় বহুদিন তুমি আমার পিঠে চড়েছ, আজ আমি তোমার পিঠে চড়ব। তারপর আমর এই আয়াতটি তিলাওয়াত করেন।"
+          },
+          {
+            "en": "As-Suddi, in at-Tabari and Ibn Kathir, places it in the wrongdoer's grave. An ugly, foul-smelling man in soiled clothes enters with him, saying: so was your deed. At the raising he says: I carried you in the world with pleasures and desires, today you carry me; and rides him to the Fire. Ibn Kathir adds a version through Ibn Abi Hatim, from 'Amr ibn Qays from Abu Marzuq; al-Baghawi gives it under as-Suddi and others.",
+            "bn": "তাবারী ও ইবন কাসীরে সুদ্দী ঘটনাটা বসান জালিমের কবরে। কুৎসিত চেহারার, দুর্গন্ধময়, ময়লা কাপড় পরা এক লোক তার সাথে কবরে ঢোকে আর বলে: তোমার আমলও এমনই ছিল। পুনরুত্থানের দিন সে বলে: দুনিয়ায় ভোগ আর কামনার পথে আমি তোমাকে বয়ে বেড়িয়েছি, আজ তুমি আমাকে বইবে। তারপর তার পিঠে চড়ে তাকে জাহান্নামে নিয়ে যায়। ইবন কাসীর ইবন আবী হাতিমের সূত্রে আরেকটি রূপ আনেন, আমর ইবন কাইস থেকে, তিনি আবূ মারযূক থেকে। বাগাভী এটি আনেন সুদ্দী ও অন্যদের নামে।"
+          },
+          {
+            "en": "These are sayings of early scholars after the Companions, not words of the Prophet ﷺ, and are given as the commentators give them. Ma'arif al-Qur'an says hadith narrations speak of good deeds as a mount and evil deeds as a burden, but names no source, so it is only noted here. The reports picture the verse's own logic: a deed outlives its moment, and its weight returns to its doer.",
+            "bn": "এগুলো সাহাবিদের পরবর্তী যুগের আলিমদের কথা, নবী ﷺ-এর বাণী নয়। তাফসীরকারেরা যেভাবে এনেছেন, সেভাবেই রাখা হলো। মাআরিফুল কুরআন বলে, হাদীসের বর্ণনায় নেক আমল সওয়ারি আর মন্দ আমল বোঝা হওয়ার কথা আছে, কিন্তু কোনো সূত্রের নাম দেয় না, তাই এখানে কেবল উল্লেখ রইল। বর্ণনাগুলো আয়াতের নিজের যুক্তিকে ছবি দেয়: আমল তার মুহূর্ত পেরিয়েও টিকে থাকে, আর তার ভার ফিরে আসে কর্তার কাছেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lighter Before That Hour",
+          "bn": "সেই মুহূর্তের আগেই হালকা হওয়া"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes those who denied the meeting with Allah, and what they say and carry when the Hour comes. It licenses nothing against any living person or community. No reader may point at someone and say: there goes a man with his load on his back. The verse tells of that Day; it does not hand anyone a verdict to pass on another now. Its picture is for whoever reads it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে তাদের, যারা আল্লাহর সাক্ষাৎ অস্বীকার করেছে, আর কিয়ামত এলে তারা কী বলবে ও কী বইবে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কোনো পাঠক কাউকে দেখিয়ে বলতে পারেন না: ওই যে, পিঠে বোঝা নিয়ে যাচ্ছে। আয়াত সেই দিনের খবর দেয়। আজ অন্য কারও উপর রায় দেওয়ার অধিকার কাউকে দেয় না। এর ছবিটা যে পড়ছে, তার নিজের জন্য।"
+          },
+          {
+            "en": "The verse's time words point back at the reader's present. As-Sa'di says of the burden that they cannot free themselves of it, and Ma'arif al-Qur'an adds that the Hereafter is not the home of deeds. What the verse leaves to the living is the order of events: the deeds are still being chosen today, and a load can still be set down before it is fastened to the back.",
+            "bn": "আয়াতের সময়-নির্দেশক শব্দগুলো পাঠককে তার বর্তমানের দিকে ফিরিয়ে আনে। বোঝা নিয়ে সা'দী বলেন, তারা তা থেকে নিজেদের ছাড়াতে পারবে না। মাআরিফুল কুরআন যোগ করে, আখিরাত আমলের জায়গা নয়। জীবিতদের জন্য আয়াত রেখে যায় ঘটনার ক্রম: আমল বেছে নেওয়ার সময় আজও চলছে। পিঠে বাঁধা পড়ার আগে এখনো বোঝা নামিয়ে রাখা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "6:32": {
     "sections": [
       {

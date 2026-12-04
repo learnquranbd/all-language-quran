@@ -43241,6 +43241,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh people by their sincerity before Allah, not by wealth or standing, and never push the humble believer away to win the favour of the powerful.",
     "lessonBn": "মানুষকে মাপুন আল্লাহর প্রতি তার আন্তরিকতা দিয়ে, সম্পদ বা পদমর্যাদা দিয়ে নয়। আর ক্ষমতাবানের মন পেতে কখনো বিনয়ী মুমিনকে দূরে ঠেলে দেবেন না।"
+  },
+  "6:31": {
+    "reflectionEn": "The verse names a loss before it shows a single scene. Those who denied the meeting with Allah have lost, and the loss only becomes visible when the Hour arrives with no warning. Then come their words: our regret over what we let slip. The regret is real, and it is late. They carry their burdens on their backs, and the verse closes on a verdict about the load itself: evil is what they bear. It describes the deniers; it is not a sentence on anyone I know. What it hands me is a question about my own load. What am I picking up today that I would not want to be carrying then? And what am I letting slip while the time to act is still mine?",
+    "reflectionBn": "আয়াতটি কোনো দৃশ্য দেখানোর আগেই ক্ষতির কথা জানিয়ে দেয়। যারা আল্লাহর সাক্ষাৎকে মিথ্যা বলেছে, তারা ক্ষতিগ্রস্ত হয়েছে। সেই ক্ষতি চোখে পড়ে কেবল তখন, যখন কিয়ামত কোনো সতর্কসংকেত ছাড়াই এসে হাজির হয়। তখন তাদের মুখে একটাই কথা: হায় আফসোস, আমরা যা হেলায় হারিয়েছি তার জন্য! আফসোসটা সত্যি, কিন্তু বড় দেরিতে। তারা নিজেদের বোঝা বয়ে বেড়াচ্ছে পিঠে করে। আয়াত শেষ হয় সেই বোঝার উপর রায় দিয়ে: কত নিকৃষ্ট যা তারা বহন করে! এখানে অস্বীকারকারীদের বর্ণনা, আমার চেনা কারও বিরুদ্ধে রায় নয়। আমার হাতে আয়াত তুলে দেয় নিজের বোঝা নিয়ে একটা প্রশ্ন। আজ আমি কী তুলে নিচ্ছি, যা সেদিন পিঠে বইতে চাইব না? আর কাজের সময় যখন এখনো আমার হাতে, তখন কী আমি হেলায় হারাচ্ছি?",
+    "pointsEn": [
+      "If the Hour came today without notice, what would I most regret having let slip?",
+      "Which habit am I carrying now that I already suspect is a burden rather than a gain?",
+      "Is meeting Allah an idea I agree with, or an appointment that actually shapes my week?",
+      "Where have I traded something lasting for something quick, and still called it a good deal?",
+      "What one thing can I set down, or set right, before this day ends?"
+    ],
+    "pointsBn": [
+      "কিয়ামত যদি আজই কোনো খবর না দিয়ে এসে পড়ে, কোন জিনিস হেলায় হারানোর জন্য আমার সবচেয়ে বেশি আফসোস হবে?",
+      "কোন অভ্যাসটা আমি এখন বয়ে বেড়াচ্ছি, যাকে মনে মনে লাভ নয়, বোঝা বলেই সন্দেহ করি?",
+      "আল্লাহর সাক্ষাৎ কি আমার কাছে শুধু মেনে নেওয়া একটা ধারণা, নাকি এমন এক নির্ধারিত সাক্ষাৎ যা আমার সপ্তাহের কাজ ঠিক করে দেয়?",
+      "কোথায় আমি স্থায়ী কিছু দিয়ে ক্ষণিকের কিছু কিনেছি, আর তবু সেটাকে লাভের সওদা ভেবেছি?",
+      "আজকের দিন শেষ হওয়ার আগে কোন একটা বোঝা আমি নামিয়ে রাখতে পারি, কিংবা কোন একটা ভুল শুধরে নিতে পারি?"
+    ],
+    "lessonEn": "Live as one who will meet Allah: set down today the burdens you would not want on your back when the Hour comes, while regret can still change something.",
+    "lessonBn": "যে আল্লাহর সাথে সাক্ষাৎ করবে, তার মতো করে বাঁচুন। কিয়ামতের দিন যে বোঝা পিঠে চাইবেন না, তা আজই নামিয়ে রাখুন, যতক্ষণ আফসোস এখনো কিছু বদলাতে পারে।"
   }
 };
 
