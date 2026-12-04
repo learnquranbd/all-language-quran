@@ -41085,6 +41085,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A pleasing life follows a heavy scale; weigh your deeds now, and do them for Allah alone, so that the life you meet then is one you are pleased with.",
     "lessonBn": "ভারী পাল্লার পরেই আসে সন্তোষের জীবন। তাই এখনই নিজের আমল মেপে দেখুন, আর তা করুন কেবল আল্লাহর জন্য, যাতে সেদিন যে জীবনের দেখা পাবেন তাতে আপনি খুশি থাকেন।"
+  },
+  "97:1": {
+    "reflectionEn": "The surah opens without naming what was sent down: indeed, We sent it down in the Night of Decree. The pronoun needs no name, because only one thing could be meant. The verse does not present the Qur'an as something that happened to arrive on a great night. It presents a night that became great by what came down in it. A stretch of darkness was raised by the Book it received. That turns the question back on me. If one night could be honoured by what entered it, what enters my nights? The same Qur'an that came down then is within my reach now, and Ramadan comes round every year. Am I waiting for a special night, or for the Book that made it special?",
+    "reflectionBn": "সূরাটি শুরু হয় যা নাযিল হলো তার নাম না নিয়েই: আমি একে নাযিল করেছি ক্বদরের রাতে। সর্বনামটির নাম লাগে না, কারণ এখানে একটি জিনিসই বোঝানো যেতে পারে। আয়াত বলছে না যে কুরআন কোনো এক মহান রাতে এসে পড়েছিল। বলছে, একটি রাত মহান হলো তাতে যা নামল তার কারণে। অন্ধকারের কয়েকটা প্রহর মর্যাদা পেল একটি কিতাব গ্রহণ করে। এবার প্রশ্নটা ফিরে আসে আমার দিকে। যা ঢুকেছিল তার জন্য যদি একটি রাত সম্মান পায়, তবে আমার রাতগুলোতে কী ঢোকে? সেদিন যে কুরআন নেমেছিল, আজ তা আমার হাতের নাগালে। রমজানও ঘুরে আসে প্রতি বছর। আমি কি অপেক্ষা করছি একটি বিশেষ রাতের জন্য, নাকি সেই কিতাবের জন্য, যা রাতটিকে বিশেষ করেছে?",
+    "pointsEn": [
+      "When I open the Qur'an, do I treat it as the thing that honoured a night, or as one more task to get through?",
+      "It reached the Prophet ﷺ in portions, over years. Which verse have I let settle in my heart this year, instead of only passing over it?",
+      "Which nights of the coming Ramadan will I give to the Book that came down in it, and what will I set aside to make room?",
+      "If a night can be raised by what enters it, what am I letting into mine?",
+      "Do I think of the Night of Decree only as a night to search for, or also as a night to give thanks for what was sent in it?"
+    ],
+    "pointsBn": [
+      "কুরআন খুললে আমি কি তাকে সেই জিনিস হিসেবে দেখি, যা একটি রাতকে সম্মানিত করেছে? নাকি আরও একটা কাজ হিসেবে, যা কোনোমতে সেরে ফেলতে হবে?",
+      "নবী ﷺ-এর কাছে কুরআন এসেছিল অল্প অল্প করে, বছরের পর বছর ধরে। এ বছর কোন আয়াতটিকে আমি অন্তরে বসতে দিয়েছি, শুধু চোখ বুলিয়ে চলে যাইনি?",
+      "সামনের রমজানের কোন রাতগুলো আমি সেই কিতাবকে দেব, যা ওই মাসে নেমেছিল? জায়গা করে দিতে কী সরিয়ে রাখব?",
+      "যা ঢোকে তার কারণে যদি একটি রাত উঁচু হয়, তবে আমার রাতে আমি কী ঢুকতে দিচ্ছি?",
+      "ক্বদরের রাতকে আমি কি শুধু খুঁজে পাওয়ার রাত ভাবি? নাকি সে রাতে যা পাঠানো হয়েছিল, তার শুকরিয়া আদায়ের রাতও ভাবি?"
+    ],
+    "lessonEn": "The Night of Decree is honoured by the Book sent down in it; honour that Book in your own nights, and give it time to settle in your heart.",
+    "lessonBn": "ক্বদরের রাত সম্মান পেয়েছে তাতে নাযিল হওয়া কিতাবের কারণে। নিজের রাতগুলোতে সেই কিতাবকে সম্মান দিন, আর তাকে অন্তরে বসার সময় দিন।"
   }
 };
 

@@ -11,6 +11,162 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "97:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Pronoun With No Name",
+          "bn": "নাম ছাড়া এক সর্বনাম"
+        },
+        "p": [
+          {
+            "en": "Inna anzalnahu fi laylati al-qadr: indeed, We sent it down in the Night of Decree. The surah opens on a pronoun, the -hu of anzalnahu, and nothing in its five verses says what that pronoun stands for. Al-Qurtubi answers that it means the Qur'an, though the surah never mentions it, because the meaning is known and because the whole Qur'an is like a single surah. He joins the verse to 2:185, the month of Ramadan in which the Qur'an was sent down, and to 44:3, which he reads as the Night of Decree.",
+            "bn": "ইন্না আনযালনাহু ফী লাইলাতিল ক্বদর: নিশ্চয়ই আমি একে নাযিল করেছি ক্বদরের রাতে। সূরার শুরুটা একটি সর্বনামে, আনযালনাহু-র শেষের ওই 'হু'। পাঁচ আয়াতের কোথাও বলা নেই, সর্বনামটি কাকে বোঝায়। কুরতুবীর জবাব: এর অর্থ কুরআন। এ সূরায় কুরআনের নাম না এলেও অর্থটা জানা, আর গোটা কুরআনই যেন একটি সূরা। এরপর তিনি আয়াতটিকে মিলিয়ে দেন ২:১৮৫-এর সঙ্গে, যেখানে বলা হয়েছে রমজান সেই মাস যাতে কুরআন নাযিল হয়েছে। মিলিয়ে দেন ৪৪:৩-এর সঙ্গেও, যার বরকতময় রাতকে তিনি ক্বদরের রাত হিসেবেই পড়েন।"
+          },
+          {
+            "en": "Al-Baghawi says the same in a grammarian's terms: the pronoun alludes to something not mentioned. The Muyassar simply supplies the noun: We sent down the Qur'an in the night of honour and excellence, one of the nights of Ramadan. As-Sa'di reads the opening as deliberate. Allah begins this way, he says, to show the excellence of the Qur'an and the height of its standing. The listener is expected to know already which sending-down is meant, and the surah does not pause to explain what no one could mistake.",
+            "bn": "বাগাভী একই কথা বলেন ব্যাকরণের ভাষায়: সর্বনামটি এমন কিছুর দিকে ইঙ্গিত, যার উল্লেখ নেই। মুয়াসসার সরাসরি নামটা বসিয়ে দেয়: আমি কুরআন নাযিল করেছি মর্যাদা ও ফজিলতের রাতে, যা রমজানের রাতগুলোর একটি। সা'দী শুরুটাকে উদ্দেশ্যমূলক হিসেবে পড়েন। তাঁর মতে আল্লাহ এভাবে শুরু করেছেন কুরআনের ফজিলত আর তার উঁচু মর্যাদা দেখাতে। শ্রোতা আগে থেকেই জানে কোন নাযিলের কথা হচ্ছে। যা কেউ ভুল বুঝতে পারে না, তা বোঝাতে সূরা থামে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Through Ikrimah to Ibn Abbas",
+          "bn": "ইকরিমার সূত্রে ইবন আব্বাস"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own paraphrase takes a side at once: We sent this Qur'an down all at once to the lowest heaven in the Night of Decree, the night of judgement in which Allah decrees the year's decree. He explains qadr as a verbal noun from qadara, as when one says Allah decreed this matter for me. Then he gives his chains. Through Dawud from Ikrimah, Ibn Abbas (RA) says the whole Qur'an came down once, in the Night of Decree in Ramadan, to the lowest heaven; whenever Allah wished to bring something about on earth, He sent it down from it, until He had completed it.",
+            "bn": "তাবারী নিজের ব্যাখ্যায় শুরুতেই একটি পক্ষ নেন: আমি এই কুরআন একসঙ্গে পুরোটা নাযিল করেছি নিকটতম আসমানে, ক্বদরের রাতে। এ রাত ফয়সালার রাত, যাতে আল্লাহ গোটা বছরের ফয়সালা করেন। ক্বদর শব্দকে তিনি ক্বাদারা ক্রিয়ার মূল বিশেষ্য বলে ব্যাখ্যা করেন, যেমন বলা হয়: আল্লাহ আমার জন্য এ বিষয়টি নির্ধারণ করেছেন। তারপর আসে তাঁর সনদগুলো। দাউদের মাধ্যমে ইকরিমা থেকে ইবন আব্বাস (রাঃ) বলেন, পুরো কুরআন একবারে নেমেছিল, রমজানের ক্বদরের রাতে, নিকটতম আসমানে। এরপর আল্লাহ যখন পৃথিবীতে কিছু ঘটাতে চাইতেন, সেখান থেকে তার অংশ নামাতেন, যতক্ষণ না পুরোটা সম্পূর্ণ হলো।"
+          },
+          {
+            "en": "A second chain from the same Dawud and Ikrimah has it more briefly: whenever Allah wished to reveal some of it, He revealed it. A third, through Ibn Abi Adi, reports the same and adds one sentence: between its first and its last there were twenty years. At-Tabari then names Mujahid, by two chains, for the meaning of the night itself: laylat al-hukm, the night of judgement. The reports give a picture in two stages. One night receives the whole, and then a long stretch follows in which it reaches the earth as Allah wills.",
+            "bn": "একই দাউদ ও ইকরিমার আরেক সনদে কথাটা আরও সংক্ষেপে: আল্লাহ যখন এর কিছু অংশ ওহি করতে চাইতেন, তা ওহি করতেন। ইবন আবী আদীর মাধ্যমে তৃতীয় সনদে একই কথা আছে, সঙ্গে একটি বাক্য বাড়তি: এর শুরু আর শেষের মাঝে ছিল বিশ বছর। রাতটির অর্থ বোঝাতে তাবারী এরপর দুই সনদে মুজাহিদের নাম আনেন: লাইলাতুল হুকম, অর্থাৎ ফয়সালার রাত। এসব বর্ণনায় ছবিটা দুই ধাপের। এক রাতে পুরোটা পৌঁছায় নিকটতম আসমানে। তারপর দীর্ঘ সময় ধরে আল্লাহর ইচ্ছামতো তা নামে পৃথিবীতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Stars Fall",
+          "bn": "তারকারা যেখানে নামে"
+        },
+        "p": [
+          {
+            "en": "Two further chains in at-Tabari tie the descent to other verses. Through Hakim ibn Jubayr, Ibn Abbas says the Qur'an came down in a single night from the highest heaven to the lowest, all at once, and was then spread over the years. He recited 56:75, so I swear by the falling-places of the stars, mawaqi an-nujum, and said: it came down in scattered parts. In this report Ibn Abbas reads the oath's falling stars as the Qur'an arriving piece by piece.",
+            "bn": "তাবারীর আরও দুটি সনদ এই নাযিলকে অন্য আয়াতের সঙ্গে জুড়ে দেয়। হাকীম ইবন জুবাইরের মাধ্যমে ইবন আব্বাস বলেন, কুরআন এক রাতে সবচেয়ে উঁচু আসমান থেকে নিকটতম আসমানে নেমেছিল একসঙ্গে, তারপর ভাগ করে দেওয়া হয় বছরগুলোতে। এরপর তিনি তিলাওয়াত করেন ৫৬:৭৫: আমি শপথ করছি তারকাদের পতনস্থলের, মাওয়াকিউন নুজুম। আর বলেন: তা নেমেছিল ভাগে ভাগে। এ বর্ণনায় ইবন আব্বাস শপথের ওই তারকা-পতনকে পড়েন কুরআনের টুকরো টুকরো আগমন হিসেবে।"
+          },
+          {
+            "en": "Through Mansur and Sa'id ibn Jubayr, Ibn Abbas says the Qur'an was sent down all at once in the Night of Decree to the lowest heaven, and it was at the falling-places of the stars; Allah would then send it down to His Messenger, part after part. He then recited 25:32. There the deniers ask why the Qur'an was not sent down to him all at once, and the answer comes: thus, so that We may make your heart firm by it, and We have recited it in measured stages.",
+            "bn": "মানসূর ও সাঈদ ইবন জুবাইরের মাধ্যমে ইবন আব্বাস বলেন, কুরআন ক্বদরের রাতে একসঙ্গে নাযিল হয়েছিল নিকটতম আসমানে, আর তা ছিল তারকাদের পতনস্থলে। এরপর আল্লাহ তা নাযিল করতেন তাঁর রাসূলের উপর, এক অংশের পরে আরেক অংশ। তারপর তিনি তিলাওয়াত করেন ২৫:৩২। সেখানে অস্বীকারকারীরা প্রশ্ন তোলে, পুরো কুরআন কেন তাঁর উপর একবারে নাযিল হলো না। জবাব আসে: এভাবেই, যাতে এর মাধ্যমে আমি আপনার অন্তরকে দৃঢ় রাখি, আর আমি তা পড়ে শুনিয়েছি ধীরে ধীরে, থেমে থেমে।"
+          },
+          {
+            "en": "At-Tabari also gives Sa'id ibn Jubayr in his own words: the Qur'an was sent down all at once. Al-Qurtubi and al-Baghawi then describe the later stage with the very word Ibn Abbas recited, nujum. In al-Qurtubi, Jibril brought it down to the Prophet ﷺ nujuman nujuman, portion after portion; in al-Baghawi, nujuman over twenty years. The stars of 56:75 and the portions of revelation share one word in these texts. In the report through Hakim ibn Jubayr, it is Ibn Abbas himself who joins them.",
+            "bn": "তাবারী সাঈদ ইবন জুবাইরের নিজের কথাও আনেন: কুরআন নাযিল হয়েছিল একসঙ্গে। পরের ধাপের বর্ণনায় কুরতুবী আর বাগাভী ব্যবহার করেন ঠিক সেই শব্দ, যা ইবন আব্বাস তিলাওয়াত করেছিলেন: নুজুম। কুরতুবীর ভাষায় জিবরীল তা নবী ﷺ-এর কাছে নিয়ে আসতেন নুজূমান নুজূমান, অংশের পর অংশ। বাগাভীর ভাষায় নুজূমান, বিশ বছর ধরে। ৫৬:৭৫-এর তারকা আর ওহির খণ্ড এসব পাঠে একই শব্দে ধরা। আর হাকীম ইবন জুবাইরের বর্ণনায় দুটোকে জুড়েছেন ইবন আব্বাস নিজেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ash-Sha'bi, Reported Both Ways",
+          "bn": "শা'বীর দুই রকম বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Not every early voice reads the verse as one whole descent. At-Tabari reports, through Dawud ibn Abi Hind, that ash-Sha'bi said of this verse: the first of the Qur'an came down in the Night of Decree. Al-Qurtubi gives ash-Sha'bi the same view in fuller words: the meaning is, We began sending it down in the Night of Decree. As-Sa'di takes this reading without naming anyone. Allah began sending it down in Ramadan, in the Night of Decree, and by it showed His servants a mercy so general that they cannot give it due thanks.",
+            "bn": "প্রথম যুগের সবাই আয়াতটিকে একবারে পুরো নাযিল হিসেবে পড়েননি। দাউদ ইবন আবী হিন্দের মাধ্যমে তাবারী জানান, শা'বী এ আয়াত সম্পর্কে বলেছেন: কুরআনের প্রথম অংশ নেমেছিল ক্বদরের রাতে। কুরতুবী শা'বীর একই মত আনেন আরও খোলা ভাষায়: অর্থ হলো, আমি ক্বদরের রাতে এর নাযিল শুরু করেছি। সা'দী কারও নাম না নিয়ে এই পাঠই গ্রহণ করেন। তাঁর ভাষায় আল্লাহ রমজানে, ক্বদরের রাতে এর নাযিল শুরু করেছেন। এর মাধ্যমে বান্দাদের উপর এমন ব্যাপক রহমত করেছেন, যার শুকরিয়া তারা ঠিকমতো আদায় করতে পারে না।"
+          },
+          {
+            "en": "Yet at-Tabari also records ash-Sha'bi the other way. Through Ibn Ulayyah from Dawud, ash-Sha'bi says of the same verse: it has reached us that the Qur'an came down all at once to the lowest heaven. The two reports come through different students of Dawud, and at-Tabari sets both down without comment. The second is framed as news that reached ash-Sha'bi, not as his own judgement. Ma'arif al-Qur'an, too, keeps both meanings open, as 97:3 records, and the first revelation itself is treated at 96:1.",
+            "bn": "তবে তাবারী শা'বীর উল্টো বর্ণনাও রেখেছেন। দাউদ থেকে ইবন উলাইয়ার মাধ্যমে শা'বী একই আয়াত সম্পর্কে বলেন: আমাদের কাছে খবর পৌঁছেছে যে কুরআন একসঙ্গে নিকটতম আসমানে নেমেছিল। দুটি বর্ণনা এসেছে দাউদের দুই ভিন্ন শিষ্যের মাধ্যমে, আর তাবারী কোনো মন্তব্য ছাড়াই দুটোই লিখে রেখেছেন। দ্বিতীয়টি শা'বীর নিজের রায় হিসেবে আসেনি, এসেছে তাঁর কাছে পৌঁছানো খবর হিসেবে। মাআরিফুল কুরআনও দুটি অর্থই খোলা রাখে, যা ৯৭:৩-এ বলা আছে। আর প্রথম ওহির আলোচনা আছে ৯৬:১-এ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Twenty Years or Twenty-Three",
+          "bn": "বিশ বছর, না তেইশ"
+        },
+        "p": [
+          {
+            "en": "The reports also differ over how long the second stage lasted. Twenty years is the figure in the addition at-Tabari carries through Ibn Abi Adi, between its first and its last, and al-Baghawi has Jibril bringing it down in portions over twenty years. Twenty-three is the figure al-Qurtubi gives in the name of Ibn Abbas, between its first and its last, and Ibn Kathir has the same number from Ibn Abbas and others, with the parts coming as events required. Ma'arif al-Qur'an also says twenty-three. The sources carry both figures, and both are kept here as they stand.",
+            "bn": "দ্বিতীয় ধাপ কতদিন ধরে চলেছিল, তা নিয়েও বর্ণনাগুলো আলাদা। ইবন আবী আদীর মাধ্যমে তাবারী যে বাড়তি বাক্যটি আনেন, তাতে শুরু আর শেষের মাঝে বিশ বছর। বাগাভীর বর্ণনাতেও জিবরীল তা অংশে অংশে নামিয়েছেন বিশ বছরে। অন্যদিকে কুরতুবী ইবন আব্বাসের নামে শুরু আর শেষের মাঝে তেইশ বছর বলেন। ইবন কাসীরও ইবন আব্বাস ও অন্যদের সূত্রে একই সংখ্যা দেন, আর বলেন অংশগুলো এসেছে ঘটনার প্রয়োজনমতো। মাআরিফুল কুরআনও বলে তেইশ বছর। উৎসগুলোতে দুটো সংখ্যাই আছে, তাই এখানে দুটোই যেমন আছে তেমন রাখা হলো।"
+          },
+          {
+            "en": "Whatever the count, every report has the Qur'an reaching the Prophet ﷺ over years, and Ibn Abbas's recitation of 25:32 gives the reason the Qur'an itself states: to make his heart firm by it. The whole was already near, yet it was given in measure, to meet events as they came. Those who hold the Qur'an today hold it complete, between two covers. The verse invites a slower reading than ownership allows: taking it in portions, and letting each portion settle before the next arrives.",
+            "bn": "সংখ্যা যা-ই হোক, প্রতিটি বর্ণনায় কুরআন নবী ﷺ-এর কাছে পৌঁছেছে বছরের পর বছর ধরে। ইবন আব্বাস ২৫:৩২ তিলাওয়াত করে সেই কারণটাই সামনে আনেন, যা কুরআন নিজে বলেছে: এর মাধ্যমে তাঁর অন্তরকে দৃঢ় রাখা। পুরোটা কাছেই ছিল, তবু তা দেওয়া হয়েছে মেপে মেপে, ঘটনার সঙ্গে তাল রেখে। আজ যাদের হাতে কুরআন, তাদের হাতে তা পুরোপুরি, দুই মলাটের ভেতরে। হাতে থাকলেই পড়া হয়ে যায় না। আয়াতটি ডাকে ধীরে পড়তে, অল্প অল্প করে নিতে, আর পরেরটা আসার আগে আগেরটাকে অন্তরে বসতে দিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Go-Between for Jibril",
+          "bn": "ওহির পথে কোনো মধ্যস্থ নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records, under it is said, a fuller picture of the first stage. Jibril brought the whole down in the Night of Decree from the Preserved Tablet to the lowest heaven, to Bayt al-Izzah, the House of Honour, dictated it to the safarah, the scribes, and then brought it down to the Prophet ﷺ portion by portion. Then he relays from al-Mawardi a report in Ibn Abbas's name that goes further: the noble scribes in the lowest heaven passed it to Jibril in portions over twenty years, and Jibril passed it to the Prophet ﷺ over twenty years.",
+            "bn": "প্রথম ধাপের আরও বিস্তারিত এক ছবি কুরতুবী আনেন 'বলা হয়' কথাটি দিয়ে। জিবরীল ক্বদরের রাতে পুরোটা লাওহে মাহফুজ থেকে নামিয়ে আনেন নিকটতম আসমানে, বাইতুল ইযযায়, অর্থাৎ সম্মানের ঘরে। সেখানে তিনি তা লিখিয়ে দেন সাফারা বা লেখক ফেরেশতাদের। তারপর অংশে অংশে নামাতেন নবী ﷺ-এর কাছে। এরপর কুরতুবী মাওয়ার্দী থেকে ইবন আব্বাসের নামে একটি বর্ণনা আনেন, যা আরও এক ধাপ এগোয়। তাতে বলা হয়, নিকটতম আসমানের সম্মানিত লেখকেরা বিশ বছর ধরে অংশে অংশে তা জিবরীলকে দিতেন, আর জিবরীল বিশ বছর ধরে তা দিতেন নবী ﷺ-কে।"
+          },
+          {
+            "en": "Al-Qurtubi does not leave that report standing. He quotes Ibn al-Arabi: this is false; there is no intermediary between Jibril and Allah, and no intermediary between Jibril and Muhammad, peace be upon them both. The objection is aimed at the chain of handing over, not at the descent to the lowest heaven. Revelation, on this view, passes from Allah to Jibril and from Jibril to the Prophet ﷺ with no third party between.",
+            "bn": "কুরতুবী বর্ণনাটিকে এভাবে ছেড়ে দেন না। তিনি ইবনুল আরাবীর কথা উদ্ধৃত করেন: এটি বাতিল। জিবরীল ও আল্লাহর মাঝে কোনো মধ্যস্থ নেই, জিবরীল ও মুহাম্মাদ ﷺ-এর মাঝেও কোনো মধ্যস্থ নেই। আপত্তিটা হস্তান্তরের ওই ধারার বিরুদ্ধে, নিকটতম আসমানে নাযিলের বিরুদ্ধে নয়। এ মত অনুযায়ী ওহি আল্লাহ থেকে জিবরীলের কাছে যায়, আর জিবরীল থেকে নবী ﷺ-এর কাছে, মাঝে তৃতীয় কেউ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where This Surah Came Down",
+          "bn": "সূরাটি নামল কোথায়"
+        },
+        "p": [
+          {
+            "en": "The sources also differ over where this surah itself was revealed. Al-Qurtubi opens by calling it Madinan in the view of most commentators, citing ath-Tha'labi, and notes that al-Mawardi reported the reverse. He then adds that it is Madinan in the view of ad-Dahhak and in one of Ibn Abbas's two statements, and that al-Waqidi said it was the first surah revealed in Madinah. Ibn Kathir heads the surah as Makkan, and al-Baghawi labels it Makkan too.",
+            "bn": "এ সূরা নিজে কোথায় নাযিল হয়েছিল, তা নিয়েও উৎসগুলো একমত নয়। কুরতুবী শুরুতেই সা'লাবীর বরাতে বলেন, অধিকাংশ তাফসীরকারের মতে এটি মাদানী। সঙ্গে জানান, মাওয়ার্দী উল্টোটা বর্ণনা করেছেন। এরপর তিনি যোগ করেন, দাহহাকের মতে এবং ইবন আব্বাসের দুই বক্তব্যের একটিতে সূরাটি মাদানী। আর ওয়াকিদী বলেছেন, মদিনায় নাযিল হওয়া প্রথম সূরা এটিই। অন্যদিকে ইবন কাসীর সূরার শুরুতে একে মক্কী বলেছেন, বাগাভীও একে মক্কী লিখেছেন।"
+          },
+          {
+            "en": "The question stays open in the texts, and it stays open here. Nothing in the verse's meaning waits on the answer. On either view the surah speaks of a night in Ramadan, the month named in 2:185, and of a Book that came down in it. The disagreement is recorded so that the reader knows it exists, not so that a side can be chosen.",
+            "bn": "উৎসগুলোতে প্রশ্নটা খোলা, এখানেও খোলাই থাকল। আয়াতের অর্থ এ প্রশ্নের জবাবের উপর নির্ভর করে না। যে মতই ধরা হোক, সূরাটি রমজানের এক রাতের কথা বলে, যে মাসের নাম ২:১৮৫-এ এসেছে। বলে সেই কিতাবের কথা, যা ওই রাতে নেমেছিল। মতভেদটা লিখে রাখা হলো, যাতে পাঠক জানেন যে তা আছে। কোনো পক্ষ বেছে নেওয়ার জন্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rank, Mercy and a Crowded Earth",
+          "bn": "মর্যাদা, রহমত আর ভিড়ে ভরা জমিন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gathers more explanations of the name than the two best known. One says the night is called al-qadr because a Book of qadr, of high standing, was sent down in it, upon a Messenger of qadr, to a community of qadr. Another says that angels of rank and weight descend in it. Another, that Allah sends down good, blessing and forgiveness in it. Sahl said it is so named because in it Allah decreed mercy for the believers. Al-Qurtubi lists these one after another and ranks none of them.",
+            "bn": "নামটির ব্যাখ্যায় কুরতুবী সবচেয়ে পরিচিত দুটি অর্থের বাইরেও আরও কয়েকটি মত জড়ো করেন। একটি মত হলো, রাতটির নাম ক্বদর কারণ এতে ক্বদর বা উঁচু মর্যাদার এক কিতাব নাযিল হয়েছে, মর্যাদাবান এক রাসূলের উপর, মর্যাদাবান এক উম্মতের জন্য। আরেক মত, এ রাতে মর্যাদা ও গুরুত্বের অধিকারী ফেরেশতারা নামেন। আরেকটি, এ রাতে আল্লাহ কল্যাণ, বরকত আর মাগফিরাত নাযিল করেন। সাহল বলেছেন, এ নামের কারণ হলো এ রাতে আল্লাহ মুমিনদের জন্য রহমত নির্ধারণ করেছেন। কুরতুবী মতগুলো একের পর এক সাজিয়েছেন, কোনোটিকে অন্যটির উপরে রাখেননি।"
+          },
+          {
+            "en": "Al-Khalil drew his reason from another sense of the root. Qadara can mean to make narrow, as in 65:7, and whoever has his provision restricted, man qudira alayhi rizquhu. So, he said, it is the night in which the earth is narrowed by the angels. The surah itself says in 97:4 that the angels and the Spirit descend in it, and al-Khalil's reading pictures that descent so dense that the earth grows tight beneath it. What came down first, in 97:1, was a Book; what comes down in its night, by this reading, is a host.",
+            "bn": "খলীল কারণ খুঁজেছেন একই ধাতুর আরেক অর্থে। ক্বাদারা মানে সংকীর্ণ করাও হতে পারে, যেমন ৬৫:৭-এ: যার রিজিক সংকীর্ণ করা হয়েছে, মান কুদিরা আলাইহি রিজকুহু। তাই তাঁর মতে এটি সেই রাত, যাতে ফেরেশতাদের ভিড়ে জমিন সংকীর্ণ হয়ে যায়। সূরা নিজেই ৯৭:৪-এ বলে, এ রাতে ফেরেশতারা ও রূহ নেমে আসেন। খলীলের পাঠে সেই অবতরণ এত ঘন যে নিচের জমিন সরু হয়ে আসে। ৯৭:১-এ প্রথমে নেমেছিল একটি কিতাব। আর এই পাঠ অনুযায়ী তার রাতে নামে ফেরেশতাদের এক বিশাল বাহিনী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Returning With Every Ramadan",
+          "bn": "প্রতি রমজানে ফিরে আসা রাত"
+        },
+        "p": [
+          {
+            "en": "Was the Night of Decree a single night in history, or one that returns? At-Tabari records, through Rabi'ah ibn Kulthum, a man asking al-Hasan whether it comes in every Ramadan. Al-Hasan swore by Allah, besides whom there is no god, that it is in every Ramadan, that it is the night in which every wise matter is made distinct, in the words of 44:4, and that in it Allah decrees every term, deed and provision until the same night a year later. Through Sa'id ibn Jubayr, at-Tabari gives Ibn Umar (RA): the Night of Decree is in every Ramadan.",
+            "bn": "ক্বদরের রাত কি ইতিহাসের একটিমাত্র রাত, নাকি তা ফিরে ফিরে আসে? রবীআ ইবন কুলসূমের মাধ্যমে তাবারী জানান, এক লোক হাসানকে জিজ্ঞেস করেছিল, এ রাত কি প্রতি রমজানেই আসে? হাসান সেই আল্লাহর কসম খেয়ে বলেন, যিনি ছাড়া কোনো ইলাহ নেই, এ রাত প্রতি রমজানেই আছে। এটিই সেই রাত, যাতে প্রতিটি প্রজ্ঞাপূর্ণ বিষয় আলাদা করে স্থির করা হয়, যেমন ৪৪:৪ বলে। এ রাতে আল্লাহ প্রতিটি আয়ু, আমল আর রিজিক নির্ধারণ করেন, পরের বছরের একই রাত পর্যন্ত। সাঈদ ইবন জুবাইরের মাধ্যমে তাবারী ইবন উমার (রাঃ)-এর কথাও আনেন: ক্বদরের রাত প্রতি রমজানেই আছে।"
+          },
+          {
+            "en": "Ibn Kathir notes that Abu Dawud gave a chapter to this point and recorded a version raised to the Prophet ﷺ (Abu Dawud 1387). Abu Dawud himself adds that Sufyan and Shu'bah transmitted it from Abu Ishaq as Ibn Umar's own statement, without raising it to the Prophet ﷺ, and Ibn Kathir repeats that note. It is cited here only as Ibn Umar's saying. None of the commentaries consulted attaches a sound hadith to the descent of the Qur'an in this verse.",
+            "bn": "ইবন কাসীর জানান, আবু দাউদ এ বিষয়ে আলাদা একটি অধ্যায় রেখেছেন এবং নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা এনেছেন (আবু দাউদ ১৩৮৭)। তবে আবু দাউদ নিজেই যোগ করেন, সুফিয়ান ও শু'বা আবু ইসহাক থেকে এটি বর্ণনা করেছেন ইবন উমারের নিজের কথা হিসেবে, নবী ﷺ পর্যন্ত পৌঁছাননি। ইবন কাসীরও সেই মন্তব্য উল্লেখ করেন। তাই এখানে কথাটি আনা হলো কেবল ইবন উমারের উক্তি হিসেবে। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতে কুরআন নাযিলের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "Al-Qurtubi also relays from Ibn Abbas that Allah settles the decrees on the night of mid-Sha'ban and hands them to those charged with them on the Night of Decree. Ma'arif al-Qur'an reconciles the two nights the same way, through Mazhari, citing a narration of Ibn Abbas that al-Baghawi recorded from Abu ad-Duha. The wider question of mid-Sha'ban is taken up at 44:3. This verse's own claim is simpler: a Book came down in a night of Ramadan, and in the words of al-Hasan and Ibn Umar, that night comes again in every Ramadan.",
+            "bn": "কুরতুবী ইবন আব্বাস থেকে আরও আনেন যে আল্লাহ শাবানের মাঝের রাতে ফয়সালাগুলো স্থির করেন, আর ক্বদরের রাতে সেগুলো দায়িত্বপ্রাপ্তদের হাতে তুলে দেন। মাআরিফুল কুরআন মাযহারীর বরাতে দুই রাতকে একইভাবে মিলিয়ে দেয়। প্রমাণ হিসেবে আনে ইবন আব্বাসের একটি বর্ণনা, যা বাগাভী আবুদ দুহা থেকে লিখে রেখেছেন। মধ্য-শাবানের বড় প্রশ্নটির আলোচনা আছে ৪৪:৩-এ। এ আয়াতের নিজের কথা আরও সরল: রমজানের এক রাতে একটি কিতাব নেমেছিল। আর হাসান ও ইবন উমারের কথায়, সে রাত ফিরে আসে প্রতি রমজানে।"
+          }
+        ]
+      }
+    ]
+  },
   "97:3": {
     "sections": [
       {
