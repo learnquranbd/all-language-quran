@@ -1499,6 +1499,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "83:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words, One Verb Twice",
+          "bn": "ছয় শব্দে একই ক্রিয়া দুবার"
+        },
+        "p": [
+          {
+            "en": "Wa idha inqalabu ila ahlihim inqalabu fakihin: and when they returned to their people, they returned jesting. The verse is six words in Arabic. It is the third line of a short sequence that began at 83:29 with the criminals laughing at the believers and went on at 83:30 with the glances they exchanged as they passed. Here the scene moves indoors. The mockers leave the street and the gathering behind and go home, and the verse records the mood they carry with them.",
+            "bn": "ওয়া ইযানকালাবূ ইলা আহলিহিমুনকালাবূ ফাকিহীন: আর যখন তারা আপনজনদের কাছে ফিরত, ফিরত মজা করতে করতে। আরবিতে আয়াতটি ছয়টি শব্দের। ছোট একটি ধারাবাহিক বর্ণনার এটি তৃতীয় আয়াত। শুরু হয়েছিল ৮৩:২৯ আয়াতে, যেখানে অপরাধীরা ঈমানদারদের নিয়ে হাসত। ৮৩:৩০ আয়াতে এল পাশ দিয়ে যাওয়ার সময় তাদের চোখ টেপাটেপি। এবার দৃশ্যটা ঘরের ভেতরে ঢোকে। বিদ্রুপকারীরা রাস্তা আর মজলিস পেছনে ফেলে বাড়ি ফেরে, আর আয়াত লিখে রাখে কোন মেজাজ নিয়ে তারা ফিরছে।"
+          },
+          {
+            "en": "The wording repeats its verb. Inqalabu, they turned back, appears once in the condition and again in the answer: when they returned, they returned. The second inqalabu could have been left out, yet it is there, and the verse then closes on the single word fakihin. None of the commentaries read for this verse remarks on the repetition, so this article draws nothing from it beyond what any reader can see: the return home is named twice, and the mood of that return ends the line.",
+            "bn": "আয়াতের শব্দে একটি ক্রিয়া দুবার এসেছে। ইনকালাবূ, তারা ফিরল, একবার শর্তের অংশে, আবার তার জবাবে: যখন তারা ফিরত, ফিরত এভাবে। দ্বিতীয় ইনকালাবূ বাদ দিলেও বাক্য চলত, তবু শব্দটা আছে। তারপর আয়াত শেষ হয় একটিমাত্র শব্দে, ফাকিহীন। এ আয়াতের জন্য পড়া কোনো তাফসীরে এই পুনরাবৃত্তি নিয়ে মন্তব্য নেই। তাই যে কোনো পাঠক যা নিজের চোখে দেখেন, এ লেখা তার বেশি কিছু এখান থেকে বের করে না। ঘরে ফেরার কথা এসেছে দুবার, আর সেই ফেরার মেজাজ দিয়েই আয়াতের ইতি।"
+          },
+          {
+            "en": "Much of what the commentators say about this verse is already set out in the article on 83:29, under the heading Going Home Pleased: at-Tabari's gloss, the one-word explanations from Ibn 'Abbas (RA) and Ibn Zayd, the two readings fakihin and faakihin, and Ibn Kathir's remark about thanklessness. Those points are not repeated here. This article takes up what remains in the sources: where the mockers went, who heard them there, how often it happened, and what the word fakihin can hold.",
+            "bn": "এ আয়াত নিয়ে তাফসীরকারদের বেশির ভাগ কথা ইতিমধ্যে ৮৩:২৯ আয়াতের লেখায় এসে গেছে, ‘খোশমেজাজে ঘরে ফেরা’ শিরোনামের নিচে। সেখানে আছে তাবারীর ব্যাখ্যা, ইবন আব্বাস (রাঃ) ও ইবন যায়দের এক শব্দের ব্যাখ্যা, ফাকিহীন আর ফা-কিহীন এই দুই কিরাআত, আর অকৃতজ্ঞতা নিয়ে ইবন কাসীরের মন্তব্য। সেগুলো এখানে আবার বলা হবে না। উৎসগুলোতে এর বাইরে যা বাকি থাকে, এ লেখা সেটুকু নিয়েই। বিদ্রুপকারীরা কোথায় ফিরত, সেখানে কারা তাদের কথা শুনত, কত ঘন ঘন এমন হতো, আর ফাকিহীন শব্দটি কী কী অর্থ ধরে রাখতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Back From the Gathering",
+          "bn": "মজলিস ছেড়ে বাড়ির পথে"
+        },
+        "p": [
+          {
+            "en": "The commentators gloss inqalabu with ordinary verbs of going back. Ibn Kathir uses raja'a, returned, and names the destination as manazilihim, their dwellings: when these criminals went back to their houses, they went back fakihin. Al-Qurtubi uses insarafu, they turned away and left. At-Tabari also uses insarafu and adds where they were leaving from: min majalisihim, from their gatherings. In his reading the day has two places, then: the gathering where the believers were mocked, and the house the mockers went home to afterwards.",
+            "bn": "তাফসীরকারেরা ইনকালাবূর অর্থ দেন ফিরে যাওয়ার সাধারণ ক্রিয়া দিয়ে। ইবন কাসীর বলেন রাজাআ, ফিরে গেল, আর গন্তব্যের নাম দেন মানাযিলিহিম, তাদের বাসস্থান: এই অপরাধীরা যখন নিজেদের ঘরে ফিরত, ফিরত ফাকিহীন হয়ে। কুরতুবী বলেন ইনসারাফূ, তারা সরে গেল, চলে গেল। তাবারীও ইনসারাফূ বলেন, সঙ্গে জুড়ে দেন কোথা থেকে তারা চলে যেত: মিন মাজালিসিহিম, তাদের মজলিস থেকে। তাঁর পাঠে তাই দিনের দুটি জায়গা। একটা সেই মজলিস, যেখানে ঈমানদারদের নিয়ে বিদ্রুপ হতো। আরেকটা সেই ঘর, পরে যেখানে বিদ্রুপকারীরা ফিরে যেত।"
+          },
+          {
+            "en": "Who is the subject of the verb? The verse says only they. Al-Baghawi supplies it in two words, ya'ni al-kuffar, meaning the disbelievers. Ibn Kathir calls them ha'ula'i al-mujrimun, these criminals, keeping the word of 83:29. The Muyassar, which paraphrases 83:30 to 83:33 as one passage, uses the surah's own phrase, alladhina ajramu, those who committed crimes. None of the fetched texts brings in a new group at this verse. The ones who go home are the same people who laughed and winked in the two verses before it.",
+            "bn": "ক্রিয়াটির কর্তা কারা? আয়াতে শুধু ‘তারা’। বাগাভী দুই শব্দে কর্তা বলে দেন: ইয়া‘নিল কুফফার, অর্থাৎ কাফিররা। ইবন কাসীর তাদের বলেন হাউলাইল মুজরিমূন, এই অপরাধীরা, ৮৩:২৯ আয়াতের শব্দটাই ধরে রেখে। মুয়াসসার ৮৩:৩০ থেকে ৮৩:৩৩ পর্যন্ত একটি অনুচ্ছেদে ব্যাখ্যা করে, আর সূরার নিজের শব্দই ব্যবহার করে: আল্লাযীনা আজরামূ, যারা অপরাধ করেছিল। পড়া তাফসীরগুলোর কোনোটিই এ আয়াতে নতুন কোনো দলের কথা আনে না। যারা ঘরে ফেরে, তারা সেই লোকেরাই, আগের দুই আয়াতে যারা হাসত আর চোখ টিপত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Family, Friends and Kin",
+          "bn": "পরিবার, সঙ্গী আর স্বজন"
+        },
+        "p": [
+          {
+            "en": "Ahlihim, their people, is the word the commentators open out most. Ibn Kathir reads it as their homes. Al-Qurtubi widens it into three words: ila ahlihim wa ashabihim wa dhawihim, to their families, their companions and their kin. In his gloss the audience at home is not one household only but the whole circle a man returns to at the end of the day: the people he lives with, the people he keeps company with, and the people related to him.",
+            "bn": "আহলিহিম, তাদের আপনজন: এ শব্দটিকেই তাফসীরকারেরা সবচেয়ে বেশি খুলে বলেন। ইবন কাসীর এর অর্থ নেন তাদের ঘরবাড়ি। কুরতুবী একে ছড়িয়ে দেন তিনটি শব্দে: ইলা আহলিহিম ওয়া আসহাবিহিম ওয়া যাবীহিম, তাদের পরিবার, তাদের সঙ্গী আর তাদের স্বজনদের কাছে। তাঁর ব্যাখ্যায় ঘরের শ্রোতা শুধু একটি সংসারের লোক নয়। দিনশেষে মানুষ যে গোটা বৃত্তে ফেরে, তারা সবাই। যাদের সঙ্গে সে থাকে, যাদের সঙ্গে ওঠাবসা করে, আর যারা তার আত্মীয়।"
+          },
+          {
+            "en": "The Muyassar says what happened in that circle. Its paraphrase reads: when those who committed crimes returned to their families and kin, tafakkahu ma'ahum bi-al-sukhriyyati min al-mu'minin, they amused themselves with them by ridiculing the believers. The small word ma'ahum, with them, carries the point. The families in this reading are not only listeners. The joke is shared, and the ridicule that began in the street finds a larger audience at home, and that audience takes part in it.",
+            "bn": "সেই বৃত্তে কী ঘটত, মুয়াসসার তা বলে দেয়। তার ভাষ্য: অপরাধীরা যখন পরিবার আর স্বজনদের কাছে ফিরত, তাফাক্কাহূ মাআহুম বিসসুখরিয়্যাতি মিনাল মু’মিনীন, ঈমানদারদের নিয়ে বিদ্রুপ করে তাদের সঙ্গে মজা করত। ছোট্ট শব্দ মাআহুম, তাদের সঙ্গে, এখানে মূল কথাটা বহন করে। এ পাঠে পরিবারের লোকেরা কেবল শ্রোতা নয়। ঠাট্টায় সবাই শরিক। রাস্তায় যে বিদ্রুপের শুরু, ঘরে এসে তা পায় আরও বড় আসর, আর সে আসরের লোকেরাও তাতে যোগ দেয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 83:29 to 83:36 together, describes the same scene from the side of the story told. When the non-believers returned home, it says, they would take great pleasure in describing the mocking manner in which they had treated the poor believers, saying that Muhammad had misled the simpletons. In Ma'arif's wording the evening at home becomes a retelling: the day's mockery is performed a second time, with a verdict attached, for people who were not there to see it.",
+            "bn": "মাআরিফুল কুরআন ৮৩:২৯ থেকে ৮৩:৩৬ একসঙ্গে আলোচনা করে, আর একই দৃশ্য দেখায় গল্প বলার দিক থেকে। সেখানে বলা হয়েছে, কাফিররা ঘরে ফিরে খুব মজা নিয়ে শোনাত, গরিব ঈমানদারদের সঙ্গে তারা কীভাবে ঠাট্টা করে এসেছে। সঙ্গে বলত, মুহাম্মাদ এই সরল লোকগুলোকে বিপথে নিয়ে গেছে। মাআরিফের বর্ণনায় ঘরের সন্ধ্যাটা তাই এক রকম পুনরাভিনয়। দিনের বিদ্রুপ দ্বিতীয়বার মঞ্চস্থ হয়, সঙ্গে জোড়া থাকে একটা রায়, আর দর্শক সেই লোকেরা, যারা ঘটনার সময় সেখানে ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whether Morning or Evening",
+          "bn": "সকাল হোক বা সন্ধ্যা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds two words after inqalabu ila ahlihim that none of the others supply: sabahan aw masa'an, in the morning or in the evening. Whenever they came home, at either end of the day, they came home in the same way. He then glosses fakihin with two adjectives, masrurin mughtabitin, glad and well pleased with their lot. His comment is one line long, but those two time words turn a single scene into a routine that repeated itself.",
+            "bn": "ইনকালাবূ ইলা আহলিহিম কথাটির পর সা'দী দুটি শব্দ জুড়ে দেন, যা আর কেউ দেননি: সাবাহান আও মাসাআন, সকালে হোক বা সন্ধ্যায়। দিনের যে প্রান্তেই তারা ঘরে ফিরুক, ফিরত একই ভঙ্গিতে। তারপর ফাকিহীনের অর্থ দেন দুটি বিশেষণে: মাসরূরীন মুগতাবিতীন, আনন্দিত, নিজেদের অবস্থা নিয়ে পরিতৃপ্ত। তাঁর মন্তব্য মাত্র এক লাইনের। কিন্তু সময়ের ওই দুটি শব্দ একটিমাত্র দৃশ্যকে বানিয়ে দেয় রোজকার অভ্যাস, যা বারবার ফিরে আসত।"
+          },
+          {
+            "en": "The passage frames it the same way. 83:29 opens with kanu, they used to, and the verses after it continue that one description. As-Sa'di's morning or evening fits that frame. The mockery was not a single bad afternoon. It was part of how these men spent their days, and it came home with them as regularly as they did. Nothing in his gloss suggests unease either: glad and content is all he says of their state.",
+            "bn": "পুরো অংশটিও একই ছাঁচে বাঁধা। ৮৩:২৯ শুরু হয় কানূ দিয়ে, তারা করত, আর পরের আয়াতগুলো সেই একই বর্ণনা টেনে নিয়ে যায়। সা'দীর সকাল বা সন্ধ্যা এই ছাঁচে ঠিক বসে যায়। বিদ্রুপটা কোনো এক বিকেলের ভুল ছিল না। এ লোকদের দিন কাটানোরই একটা অংশ ছিল, আর তারা যত নিয়মিত ঘরে ফিরত, বিদ্রুপও ততটাই নিয়মিত তাদের সঙ্গে ঘরে ঢুকত। তাঁর ব্যাখ্যায় কোনো অস্বস্তির আভাসও নেই। তাদের অবস্থা নিয়ে তিনি শুধু এটুকুই বলেন: আনন্দিত আর পরিতৃপ্ত।"
+          },
+          {
+            "en": "The two translations shown in this app lean in different directions. The English gives jesting, which puts the weight on the joking itself. The Bengali gives elated, and adds in brackets that they came home elated because they had been mocking the believers. As-Sa'di's glad and well pleased sits closer to the second, stressing their contentment. The Muyassar's paraphrase, quoted above, keeps the joking in view. The word fakihin holds both, which is why the commentators gloss it in different ways.",
+            "bn": "এই অ্যাপে দেখানো দুই অনুবাদ দুই দিকে একটু ঝুঁকে আছে। ইংরেজি অনুবাদে শব্দটি jesting, ঠাট্টা করতে করতে, তাতে জোর পড়ে মশকরার ওপর। বাংলা অনুবাদ বলে উৎফুল্ল হয়ে, আর বন্ধনীতে যোগ করে, মু’মিনদের ঠাট্টা করে আসার কারণেই তারা উৎফুল্ল হয়ে ফিরত। সা'দীর আনন্দিত ও পরিতৃপ্ত দ্বিতীয়টির কাছাকাছি, তাতে জোর পড়ে তাদের তৃপ্তির ওপর। ওপরে উদ্ধৃত মুয়াসসারের ভাষ্য মশকরার দিকটা চোখের সামনে রাখে। ফাকিহীন শব্দে দুটোই আছে। এ কারণেই তাফসীরকারেরা এর ব্যাখ্যা দেন একাধিক ভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Exultant, or Living at Ease",
+          "bn": "উল্লাস, নাকি আরাম-আয়েশ"
+        },
+        "p": [
+          {
+            "en": "After glossing fakihin as mu'jabin, pleased with themselves, al-Qurtubi gives two further explanations, each introduced by qila, it is said. The first, that they were pleased with their own disbelief, is covered in the 83:29 article. The second comes at the very end of his comment and separates the two forms of the word: al-fakih is al-ashir al-batir, the exultant man made thankless by his ease, while al-faakih is al-na'im al-mutana'im, the man who lives in comfort and enjoys it.",
+            "bn": "ফাকিহীনের অর্থ মুজাবীন, নিজেদের নিয়ে খুশি, বলার পর কুরতুবী আরও দুটি ব্যাখ্যা আনেন, দুটোই কীলা, ‘বলা হয়’ দিয়ে শুরু। প্রথমটি, তারা নিজেদের কুফর নিয়েই খুশি ছিল, ৮৩:২৯ আয়াতের লেখায় এসে গেছে। দ্বিতীয়টি আসে তাঁর আলোচনার একেবারে শেষে, আর শব্দের দুই রূপকে আলাদা করে। আল-ফাকিহ মানে আল-আশির আল-বাতির, যে উল্লাসে মাতে আর সুখে থেকে নিয়ামতের কদর ভুলে যায়। আল-ফা-কিহ মানে আন-নাইম আল-মুতানাইম, যে আরাম-আয়েশে থাকে আর তা উপভোগ করে।"
+          },
+          {
+            "en": "Al-Qurtubi gives this distinction as a report and does not adopt it. Just before it he cites al-Farra' for the opposite view, that the two forms are simply two ways of saying one word, and he notes that the rest of the readers, beyond the four he names, read the verse with the long vowel. Between al-Farra' and the qila he refers back to his discussion in surah ad-Dukhan. That discussion was not fetched for this article, so nothing from it is reported here beyond the cross-reference itself.",
+            "bn": "কুরতুবী এই পার্থক্যটা একটি মত হিসেবে উল্লেখ করেন, নিজে গ্রহণ করেন না। এর ঠিক আগেই তিনি ফাররার উল্টো মত আনেন: দুটো রূপ একই শব্দের দুই উচ্চারণ মাত্র। তিনি এটাও জানান, যে চারজনের নাম তিনি নেন, তাঁদের বাদে বাকি কারীরা আয়াতটি পড়েছেন দীর্ঘ স্বরে। ফাররার কথা আর ‘বলা হয়’-এর মাঝখানে তিনি পাঠককে ফিরিয়ে দেন সূরা দুখানে তাঁর আগের আলোচনার দিকে। সেই আলোচনা এ লেখার জন্য আনা হয়নি। তাই সূত্রনির্দেশটুকু ছাড়া সেখান থেকে এখানে কিছুই বলা হচ্ছে না।"
+          },
+          {
+            "en": "Ad-Dukhan is where the Qur'an uses the word of Pharaoh's people. 44:25 to 44:27 lists what they left behind once they had been drowned, as 44:24 foretold: gardens and springs, crops and noble places, wa na'matin kanu fiha faakihin, and comfort in which they used to delight. In the text this app shows, that verse has the long vowel and 83:31 the short one. This is an observation about the written text, not one al-Qurtubi makes, and it settles nothing, since the other readers, as al-Qurtubi reports, recite 83:31 with the long vowel as well.",
+            "bn": "সূরা দুখানে শব্দটি এসেছে ফিরআউনের জাতির প্রসঙ্গে। ৪৪:২৫ থেকে ৪৪:২৭ আয়াত গুনে দেয়, ৪৪:২৪ আয়াতের কথামতো ডুবে মরার পর তারা কী কী ফেলে গিয়েছিল: বাগান আর ঝর্ণা, শস্যক্ষেত আর অভিজাত বাসস্থান, ওয়া না‘মাতিন কানূ ফীহা ফা-কিহীন, আর সেই আরাম-আয়েশ, যাতে তারা মেতে থাকত। এই অ্যাপে দেখানো পাঠে সে আয়াতে আছে দীর্ঘ স্বর, আর ৮৩:৩১-এ হ্রস্ব। এটা লিখিত পাঠ নিয়ে একটা পর্যবেক্ষণ মাত্র, কুরতুবী নিজে এমন কিছু বলেননি। এতে কিছু মীমাংসাও হয় না, কারণ কুরতুবীর বর্ণনামতে বাকি কারীরা ৮৩:৩১ আয়াতও দীর্ঘ স্বরেই পড়েন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Root in the Garden",
+          "bn": "জান্নাতের বর্ণনায় একই ধাতু"
+        },
+        "p": [
+          {
+            "en": "The root of fakihin also appears where the Qur'an describes Paradise. 36:55 says that the companions of Paradise, on that Day, are fi shughulin faakihun, delighting in what occupies them. 52:17 and 52:18 say that the righteous are in gardens and bliss, faakihina bima atahum rabbuhum, delighting in what their Lord has given them, and their Lord has guarded them from the punishment of Hellfire. These links come from reading the verses side by side. None of the commentaries fetched for 83:31 cites them.",
+            "bn": "ফাকিহীনের ধাতু কুরআনে জান্নাতের বর্ণনাতেও এসেছে। ৩৬:৫৫ আয়াত বলে, সেদিন জান্নাতবাসীরা থাকবে ফী শুগুলিন ফা-কিহূন, নিজেদের ব্যস্ততায় আনন্দে মশগুল। ৫২:১৭ ও ৫২:১৮ আয়াত বলে, মুত্তাকীরা থাকবে বাগান আর নিয়ামতের মাঝে, ফা-কিহীনা বিমা আতাহুম রাব্বুহুম, তাদের রব তাদের যা দিয়েছেন তা নিয়ে আনন্দিত। আর তাদের রব তাদের জাহান্নামের আযাব থেকে বাঁচিয়েছেন। আয়াতগুলো পাশাপাশি পড়েই এই যোগসূত্র চোখে পড়ে। ৮৩:৩১ আয়াতের জন্য পড়া কোনো তাফসীর এগুলোর উল্লেখ করেনি।"
+          },
+          {
+            "en": "Set next to each other, the verses show delight with two different objects. In 52:18 the pleasure is in what the Lord has given, and the Lord is named twice in a single verse. In 83:31, by the readings of the Muyassar and al-Baghawi, the pleasure lies in ridiculing the believers. Delight itself is not what the verse faults, since the same root describes the people of the garden. What it records is a delight that feeds on someone else's faith being held up for a laugh.",
+            "bn": "পাশাপাশি রাখলে দেখা যায়, আনন্দের বিষয় দুই রকম। ৫২:১৮ আয়াতে আনন্দ রবের দেওয়া জিনিস নিয়ে, আর একটি আয়াতেই রবের কথা এসেছে দুবার। মুয়াসসার আর বাগাভীর পাঠে ৮৩:৩১ আয়াতের আনন্দ ঈমানদারদের নিয়ে বিদ্রুপে। আয়াত আনন্দকে দোষ দেয় না, কারণ একই ধাতু জান্নাতবাসীদেরও বর্ণনা করে। আয়াত যা লিখে রাখে, তা এমন আনন্দ, যা জন্মায় অন্যের ঈমানকে হাসির খোরাক বানিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Spoken Lightly",
+          "bn": "হালকা মনে বলা একটি কথা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it, and the reports that name the mockers, weighed in the 83:29 article, come without full chains. What follows is a general narration. No commentator connects it to this verse; it is given here because it speaks to the kind of talk the verse describes, the easy words said at home about people who are not in the room.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীরে নবী ﷺ-এর কোনো হাদীস যুক্ত নেই। আর বিদ্রুপকারীদের নাম যে বর্ণনাগুলো দেয়, যেগুলো ৮৩:২৯ আয়াতের লেখায় যাচাই করা হয়েছে, সেগুলোর কোনোটিরই পূর্ণ সনদ নেই। নিচে যা আসছে, তা একটি সাধারণ হাদীস। কোনো তাফসীরকার একে এ আয়াতের সঙ্গে যুক্ত করেননি। এখানে আনা হলো, কারণ আয়াতটি যে ধরনের কথার বর্ণনা দেয়, হাদীসটি সে বিষয়েই। ঘরে বসে হালকা মেজাজে বলা কথা, এমন লোকদের নিয়ে, যারা তখন সেখানে নেই।"
+          },
+          {
+            "en": "Al-Bukhari records from Abu Hurayra (RA) that the Prophet ﷺ said: \"A slave (of Allah) may utter a word which pleases Allah without giving it much importance, and because of that Allah will raise him to degrees (of reward): a slave (of Allah) may utter a word (carelessly) which displeases Allah without thinking of its gravity and because of that he will be thrown into the Hell-Fire.\" It is in his Sahih, number 6478.",
+            "bn": "বুখারী আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: “বান্দা কখনো আল্লাহর সন্তুষ্টির এমন কোনো কথা বলে, যাকে সে তেমন গুরুত্বই দেয় না, অথচ তার কারণে আল্লাহ তার মর্যাদা অনেক ধাপ উঁচু করে দেন। আবার বান্দা কখনো আল্লাহর অসন্তুষ্টির এমন কোনো কথা বলে, যার গুরুত্ব নিয়ে সে ভাবেই না, অথচ তার কারণে সে জাহান্নামে গিয়ে পড়ে।” হাদীসটি সহীহ বুখারীতে আছে, নম্বর ৬৪৭৮।"
+          },
+          {
+            "en": "The narration is about words given no weight by the speaker, and the evening talk in this verse fits that description. A joke at a believer's expense, retold at home for a laugh, rarely feels serious to the person telling it. He is among his own people, the mood is easy, and nothing seems to be at stake. The narration is a reminder that the weight of a word is not set by how lightly it was spoken.",
+            "bn": "হাদীসটি এমন কথা নিয়ে, যাকে বক্তা কোনো গুরুত্বই দেয় না। এ আয়াতের সন্ধ্যার আলাপ ঠিক তেমনই। কোনো ঈমানদারকে নিয়ে ঠাট্টা, ঘরে এসে হাসির জন্য আবার শোনানো, যে বলছে তার কাছে খুব কমই গুরুতর মনে হয়। সে আছে নিজের লোকদের মাঝে, মেজাজ হালকা, কিছু হারানোর ভয়ও নেই। হাদীসটি মনে করিয়ে দেয়, কথা কত হালকা মনে বলা হলো, তা দিয়ে কথার ওজন ঠিক হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Comes Through the Door",
+          "bn": "দরজা পেরিয়ে যা ঘরে ঢোকে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people in the Prophet's time ﷺ who mocked the believers and then went home pleased, carrying the mockery to their families. It licenses nothing against any living person or community. No reader is appointed to decide who today stands among those who went home jesting, and the verse names no present group. 83:33 says the mockers were never sent as watchers over the believers, and the reader is not sent as a watcher over anyone either.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ঠিক ততটুকুই বলে, যতটুকু এর শব্দে আছে: নবী ﷺ-এর যুগের কিছু মানুষ, যারা ঈমানদারদের নিয়ে বিদ্রুপ করত, তারপর খুশি মনে ঘরে ফিরে সেই বিদ্রুপ পরিবারের কাছে বয়ে নিত। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজ কারা ঠাট্টা করতে করতে ঘরে ফেরা সেই দলের, তা ঠিক করার দায়িত্ব কোনো পাঠককে দেওয়া হয়নি। আয়াত বর্তমানের কোনো দলের নাম নেয় না। ৮৩:৩৩ আয়াত বলে, বিদ্রুপকারীদের ঈমানদারদের পাহারাদার করে পাঠানো হয়নি। পাঠককেও কারও পাহারাদার করে পাঠানো হয়নি।"
+          },
+          {
+            "en": "What the verse does offer is a question about one's own house. Every home hears an account of the day at its close. As-Sa'di's morning or evening, and al-Qurtubi's families, companions and kin, describe a circle every reader also returns to. The verse asks what is carried through the door: whether the day's talk at the table makes someone smaller for their faith, and whether the people at that table are learning to laugh from it. The answer to the mockers comes in 83:34; the question here is ours.",
+            "bn": "আয়াতটি বরং নিজের ঘর নিয়ে একটা প্রশ্ন সামনে রাখে। দিনশেষে প্রতিটি ঘরেই দিনের কোনো না কোনো বিবরণ শোনা যায়। সা'দীর সকাল বা সন্ধ্যা, কুরতুবীর পরিবার, সঙ্গী আর স্বজন, এমন এক বৃত্তের কথা বলে, যেখানে প্রত্যেক পাঠকও রোজ ফেরেন। আয়াত জানতে চায়, দরজা পেরিয়ে কী ঘরে ঢুকছে। দস্তরখানের আলাপে কেউ কি তার ঈমানের জন্য ছোট হয়ে যাচ্ছে? সেখানে বসা লোকেরা কি সেই আলাপ থেকে হাসতে শিখছে? বিদ্রুপকারীদের জবাব আসে ৮৩:৩৪ আয়াতে। এখানকার প্রশ্নটা আমাদের নিজেদের।"
+          }
+        ]
+      }
+    ]
+  },
   "83:34": {
     "sections": [
       {

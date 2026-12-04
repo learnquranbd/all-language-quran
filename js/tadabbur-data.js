@@ -40565,6 +40565,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The believers' only charge was their faith, and Allah stays the Mighty, the Praiseworthy even when His reasons are hidden; hold to faith without shame.",
     "lessonBn": "মুমিনদের বিরুদ্ধে একমাত্র অভিযোগ ছিল তাঁদের ঈমান। আল্লাহর ফয়সালার কারণ আড়ালে থাকলেও তিনি মহাপরাক্রান্ত ও প্রশংসিত। তাই লজ্জা না করে ঈমান আঁকড়ে থাকুন।"
+  },
+  "83:31": {
+    "reflectionEn": "The mockery did not stay in the street. When these men went home to their families, they went home in high spirits, and the joke went with them. A glance exchanged in passing became a story told in the house, and the household laughed along. The verse says it in six words, with the same verb twice: they returned, and they returned pleased. Nothing in their day weighed on them, least of all the people they had belittled. Every home hears some account of the day when evening comes. So the verse leaves me with a question about my own door: what do I carry through it, and whom does my story make smaller? And who at my table learns from me to laugh at faith?",
+    "reflectionBn": "বিদ্রুপটা রাস্তায় থেমে থাকেনি। লোকগুলো যখন ঘরে ফিরত, ফিরত বেশ খোশমেজাজে, আর ঠাট্টাটাও সঙ্গে করে নিয়ে যেত। পথ চলতে চলতে যে চোখ টেপাটেপি, ঘরে এসে তা হয়ে যেত গল্প, আর ঘরের লোকেরাও তাতে হাসত। আয়াত কথাটা বলে মাত্র ছয় শব্দে, একই ক্রিয়া দুবার এনে: তারা ফিরত, আর ফিরত খুশি মনে। দিনের কোনো কিছুই তাদের ভাবায়নি, যাদের তারা ছোট করেছে তারা তো নয়ই। সন্ধ্যা নামলে প্রতিটি ঘরেই দিনের কোনো না কোনো বিবরণ শোনা যায়। তাই আয়াতটি আমার নিজের দরজা নিয়েই প্রশ্ন রেখে যায়। ঘরে ঢোকার সময় আমি কী বয়ে আনি? আমার গল্পে কে ছোট হয়ে যায়? আর আমার দস্তরখানে বসে কে আমার কাছ থেকে ঈমান নিয়ে হাসতে শিখছে?",
+    "pointsEn": [
+      "When I tell my family about my day, whose faith or faults do I turn into entertainment?",
+      "Is there someone we laugh about at home who has never heard what we say about them?",
+      "What are the younger people at my table learning about believers from the way I speak of them?",
+      "When I come home in high spirits, is it gratitude for what Allah gave me, or pleasure at someone else's expense?",
+      "Which story from today should I leave outside the door tonight?"
+    ],
+    "pointsBn": [
+      "পরিবারকে দিনের কথা শোনানোর সময় কার ঈমান বা কার দোষকে আমি মজার খোরাক বানাই?",
+      "ঘরে বসে আমরা যাকে নিয়ে হাসি, এমন কেউ কি আছে, যে জানেই না তাকে নিয়ে আমরা কী বলি?",
+      "আমি ঈমানদারদের কথা যেভাবে বলি, তা থেকে আমার দস্তরখানের ছোটরা তাদের সম্পর্কে কী শিখছে?",
+      "খুশি মনে ঘরে ফিরলে সে খুশি কি আল্লাহ যা দিয়েছেন তার শুকরিয়া, নাকি অন্য কাউকে খাটো করার মজা?",
+      "আজকের কোন গল্পটা আজ রাতে দরজার বাইরেই রেখে আসা উচিত?"
+    ],
+    "lessonEn": "Watch what you carry home. A joke at a believer's expense does not stay where it was made, so let your evening talk be gratitude, not someone else's humiliation.",
+    "lessonBn": "ঘরে কী বয়ে নিয়ে যাচ্ছেন, খেয়াল রাখুন। কোনো ঈমানদারকে নিয়ে করা ঠাট্টা যেখানে জন্মায় সেখানে থেমে থাকে না। তাই সন্ধ্যার আলাপ হোক শুকরিয়ার, অন্যকে অপমান করার নয়।"
   }
 };
 
