@@ -1803,6 +1803,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "Recited to Those Who Plotted",
+          "bn": "যারা ষড়যন্ত্র করেছিল, তাদের শোনাও"
+        },
+        "p": [
+          {
+            "en": "Wa-tlu 'alayhim naba'a bnay Adama bil-haqq: and recite to them the account of Adam's two sons, in truth. Recite to whom? At-Tabari reads it as an address to the Prophet ﷺ: recite it to the Jews who had resolved to stretch out their hands against you, and to your Companions with them, so they learn the bitter end of treachery and broken covenants. His wording echoes 5:11, where a people had meant to stretch out their hands against the believers.",
+            "bn": "ওয়াতলু আলাইহিম নাবাআবনাই আদামা বিলহাক্ক: আর তাদের শোনাও আদমের দুই পুত্রের বৃত্তান্ত, সত্যসহ। কাদের শোনাতে বলা হলো? তাবারীর মতে সম্বোধন নবী ﷺ-কে। যে ইহুদিরা আপনার দিকে হাত বাড়ানোর মতলব করেছিল, তাদের শোনান, সঙ্গে আপনার সাহাবিদেরও। তারা জানুক বিশ্বাসঘাতকতা আর অঙ্গীকার ভাঙার পরিণাম কত তেতো। তাবারীর এই ভাষা মনে করিয়ে দেয় ৫:১১ আয়াত, যেখানে একদল লোক মুমিনদের দিকে হাত বাড়াতে চেয়েছিল।"
+          },
+          {
+            "en": "Al-Qurtubi draws the same line and puts it sharply: if these men mean to strike you, Muhammad, they killed prophets before you, and Qabil killed Habil; evil is old. He calls the story a rebuke to those who oppose Islam and a consolation for the Prophet ﷺ. At-Tabari also ends on comfort. In the reward Allah gave the brother who kept faith, and the punishment He gave the one who broke it, the Prophet ﷺ and his Companions are to find a fine solace.",
+            "bn": "কুরতুবীও একই সূত্র ধরেন, আর কথাটা বলেন ধারালো করে। হে মুহাম্মাদ, এরা যদি আপনাকে আঘাত করতে চায়, তবে জেনে রাখুন, আপনার আগে এরা নবীদের হত্যা করেছে, আর কাবিল হত্যা করেছিল হাবিলকে। মন্দের শিকড় অনেক পুরোনো। তাঁর মতে কাহিনিটা ইসলামের বিরোধীদের জন্য ভর্ৎসনা, আর নবী ﷺ-এর জন্য সান্ত্বনা। তাবারীও শেষ করেন সান্ত্বনা দিয়ে। কথা রাখা ভাইকে আল্লাহ যে প্রতিদান দিয়েছেন, আর কথা ভাঙা ভাইকে যে শাস্তি, তাতেই নবী ﷺ ও তাঁর সাহাবিদের জন্য রয়েছে সুন্দর প্রবোধ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the placement from another side. The verses just before, 5:20 to 5:26, showed the Children of Israel refusing to fight when they were commanded to. Set against that, this story condemns killing without right. Backing away from a fight that truth requires is an error, it says, and starting a fight one has no right to is ruin in this world and the next; the two passages together call for balance. One reading looks to the people of Madina, the other to the page before.",
+            "bn": "মাআরিফুল কুরআন জায়গাটাকে দেখে আরেক দিক থেকে। ঠিক আগের আয়াতগুলোতে, ৫:২০ থেকে ৫:২৬ পর্যন্ত, বনী ইসরাঈল হুকুম পেয়েও লড়াই করতে অস্বীকার করেছিল। তার পাশে এই কাহিনি রাখা হয়েছে অন্যায় হত্যার নিন্দা হিসেবে। মাআরিফের কথায়, সত্যের প্রয়োজনে যে লড়াই, তা থেকে পিছু হটা ভুল। আবার যে লড়াইয়ের অধিকার নেই, তা শুরু করা দুনিয়া ও আখিরাত দুটোই বরবাদ করে। দুই অংশ মিলে ডাক দেয় ভারসাম্যের দিকে। একটি পাঠ তাকায় মদিনার মানুষের দিকে, অন্যটি ঠিক আগের পাতার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Added, Nothing Dropped",
+          "bn": "এক বিন্দু বাড়তি নয়, কমতিও নয়"
+        },
+        "p": [
+          {
+            "en": "Bil-haqq, in truth. Ibn Kathir explains it as plainly, in a matter with no ambiguity and no lie, no confusion and no alteration, no addition and no omission. He sets it beside two other places where the Qur'an calls its own narrative true: this is the true account, in 3:62, and We relate to you their story in truth, in 18:13. As-Sa'di adds the purpose: a recitation from which those who take lessons will take them, told truthfully and not falsely, in earnest and not in play.",
+            "bn": "বিলহাক্ক, অর্থাৎ সত্যসহ। ইবন কাসীর এর ব্যাখ্যা দেন এভাবে: পরিষ্কার করে, এমনভাবে যাতে কোনো অস্পষ্টতা নেই, মিথ্যা নেই, বিভ্রান্তি নেই, রদবদল নেই, কিছু বাড়ানো বা কমানো নেই। পাশে তিনি রাখেন আরও দুটি জায়গা, যেখানে কুরআন নিজের বর্ণনাকে সত্য বলেছে। ৩:৬২ আয়াতে: এটাই সত্য বৃত্তান্ত। আর ১৮:১৩ আয়াতে: আমি আপনার কাছে তাদের কাহিনি সত্যসহ বর্ণনা করছি। সা'দী জুড়ে দেন উদ্দেশ্যটা। এ এমন তিলাওয়াত, যা থেকে শিক্ষা নেওয়ার লোকেরা শিক্ষা নেবে। বলা হয়েছে সত্য দিয়ে, মিথ্যা দিয়ে নয়; গুরুত্ব দিয়ে, খেলাচ্ছলে নয়।"
+          },
+          {
+            "en": "Al-Qurtubi calls it a true story, not like the fabricated tales. Ma'arif al-Qur'an, citing Ibn Kathir, draws a rule out of the single word: whoever reports the past must take great care, with nothing false, dubious or changed, nothing increased and nothing reduced. A small shift of word or manner can distort what happened, it warns, and earlier communities lost their laws through exactly this carelessness.",
+            "bn": "কুরতুবী একে বলেন সত্য কাহিনি, বানানো গল্পের মতো নয়। মাআরিফুল কুরআন ইবন কাসীরের বরাতে এই একটি শব্দ থেকে একটা নীতি বের করে। অতীতের কথা যে বলবে, তাকে খুব সাবধান হতে হবে। তাতে মিথ্যা থাকবে না, সন্দেহজনক কিছু থাকবে না, কোনো রদবদল থাকবে না, বাড়তি বা কমতিও না। মাআরিফ সতর্ক করে, একটা শব্দ বা বলার ঢং সামান্য বদলালেই ঘটনার চেহারা পাল্টে যেতে পারে। আগের উম্মতেরা ঠিক এই অসাবধানতার পথেই নিজেদের শরিয়ত হারিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Own Sons, or Later Men?",
+          "bn": "আদমের নিজের ছেলে, নাকি পরবর্তী লোক?"
+        },
+        "p": [
+          {
+            "en": "Who are the two sons of Adam (AS)? Most commentators say his own sons. As-Sa'di calls this the apparent sense of the verse and its context, and the view of the majority of mufassirun. Ibn Kathir calls them his own sons in the view of the majority. Al-Qurtubi calls it the sound view, held by the majority and stated by Ibn 'Abbas, Ibn 'Umar and others. At-Tabari records Mujahid and Qatada naming the pair as Habil and Qabil, sons of Adam's own loins.",
+            "bn": "আদম (আঃ)-এর দুই পুত্র কারা? অধিকাংশ তাফসীরকারের মতে তাঁর নিজের ঔরসের দুই ছেলে। সা'দী বলেন, আয়াত আর প্রসঙ্গের বাহ্যিক অর্থ এটাই, আর এটাই অধিকাংশ মুফাসসিরের মত। ইবন কাসীরও একই কথা বলেন, অধিকাংশের মত হিসেবে। কুরতুবী একে বলেন সঠিক মত, অধিকাংশের মত, যা ইবন আব্বাস (রাঃ), ইবন উমর (রাঃ) ও আরও অনেকে বলেছেন। তাবারী মুজাহিদ ও কাতাদা থেকে বর্ণনা আনেন, যেখানে দুজনের নাম হাবিল ও কাবিল, আদমের ঔরসজাত সন্তান।"
+          },
+          {
+            "en": "One early voice disagreed. At-Tabari relates from al-Hasan al-Basri that the two men in this verse were of the Children of Israel and not Adam's own sons, since offerings were made only among the Children of Israel, and Adam was the first to die. Al-Qurtubi reports the same view and then Ibn 'Atiyya's reply: this is a mistake, for how could any man of the Children of Israel not know what burial looks like, so that he had to copy a crow? The crow belongs to 5:31.",
+            "bn": "প্রথম যুগের একজন ভিন্নমত দিয়েছেন। তাবারী হাসান বসরী থেকে বর্ণনা করেন: এ আয়াতের দুজন ছিল বনী ইসরাঈলের লোক, আদমের ঔরসের ছেলে নয়। কারণ কুরবানির রীতি ছিল কেবল বনী ইসরাঈলের মধ্যে, আর আদম ছিলেন প্রথম যিনি মারা গেছেন। কুরতুবীও এই মত উল্লেখ করেন, তারপর আনেন ইবন আতিয়্যার জবাব। এটা ভুল ধারণা। বনী ইসরাঈলের কোনো লোক দাফনের নিয়মই জানত না, তাই কাকের দেখাদেখি শিখতে হলো, এ কি হতে পারে? কাকের প্রসঙ্গটা অবশ্য ৫:৩১ আয়াতের।"
+          },
+          {
+            "en": "At-Tabari weighs both and chooses Adam's own sons. The people addressed, he argues, already knew that offerings to Allah were made only by Adam's descendants, not by angels or devils. Had the verse meant some distant descendants, calling them sons of Adam would have told the listeners nothing new, and Allah does not address His servants with what gives them no benefit. He adds the agreement of the historians and the scholars of interpretation.",
+            "bn": "তাবারী দুই মতই যাচাই করেন, তারপর বেছে নেন আদমের নিজের ছেলেদের। তাঁর যুক্তি: যাদের সম্বোধন করা হয়েছিল, তারা আগেই জানত যে আল্লাহর জন্য কুরবানি দেয় কেবল আদমের বংশধরেরা, ফেরেশতা বা শয়তান নয়। আয়াত যদি দূরের কোনো বংশধরকে বোঝাত, তবে তাদের আদমের পুত্র বলায় শ্রোতারা নতুন কিছুই জানত না। অথচ আল্লাহ বান্দাদের এমন কথা বলেন না, যাতে তাদের কোনো ফায়দা নেই। সঙ্গে তিনি যোগ করেন ইতিহাসবিদ ও তাফসীর-বিশেষজ্ঞদের ঐকমত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Quarrel Behind the Offering?",
+          "bn": "কুরবানির পেছনে কি কোনো বিবাদ ছিল?"
+        },
+        "p": [
+          {
+            "en": "Why did they offer at all? Many reports give a cause. Twins were born to Adam (AS), a boy and a girl each time, and the boy of one birth married the girl of another. Qabil's twin was the more beautiful, he wanted her for himself, and his father would settle it only by an offering. At-Tabari carries this through as-Suddi's chain to Ibn 'Abbas, Ibn Mas'ud and some Companions. Ibn Kathir gives a shorter version from Ibn 'Abbas through Ibn Abi Hatim and calls its chain good.",
+            "bn": "তারা কুরবানি দিল কেন? অনেক বর্ণনায় একটা কারণ আছে। আদম (আঃ)-এর প্রতিবার যমজ সন্তান হতো, একটি ছেলে, একটি মেয়ে। এক জন্মের ছেলের বিয়ে হতো আরেক জন্মের মেয়ের সঙ্গে। কাবিলের যমজ বোন ছিল বেশি সুন্দরী, সে তাকে নিজের জন্য চাইল। বাবা বললেন, কুরবানিই এর মীমাংসা করবে। তাবারী এ বর্ণনা আনেন সুদ্দীর সনদে, ইবন আব্বাস (রাঃ), ইবন মাসঊদ (রাঃ) ও কয়েকজন সাহাবি পর্যন্ত। ইবন কাসীর ইবন আবী হাতিমের সূত্রে ইবন আব্বাস (রাঃ) থেকে এর ছোট একটা রূপ দেন, আর সনদটাকে বলেন ভালো।"
+          },
+          {
+            "en": "Al-Baghawi tells it at length, and Ibn Ishaq's version, carried by at-Tabari and Ibn Kathir, comes from some people of knowledge of the first scripture. A report by al-'Awfi from Ibn 'Abbas has no quarrel in it: there were no poor to give charity to, so a man would bring an offering, and the two brothers simply decided to make one. Ibn Kathir says this report means the offering had no cause and no dispute over a woman.",
+            "bn": "বাগাভী পুরো ঘটনা বিস্তারে বলেন। ইবন ইসহাকের বর্ণনা, যা তাবারী ও ইবন কাসীর দুজনেই এনেছেন, এসেছে আগের কিতাবের কিছু জ্ঞানী লোকের কাছ থেকে। আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে আরেকটা বর্ণনায় কোনো বিবাদই নেই। তখন সদকা নেওয়ার মতো কোনো গরিব ছিল না, তাই মানুষ কুরবানি দিত। দুই ভাই এমনিই ঠিক করল, একটা কুরবানি দেবে। ইবন কাসীর বলেন, এ বর্ণনা অনুযায়ী কুরবানির পেছনে কোনো কারণ ছিল না, কোনো নারীকে নিয়ে ঝগড়াও না।"
+          },
+          {
+            "en": "That, Ibn Kathir adds, is the apparent sense of the Qur'an: the context shows that the brother grew angry and envious only because his brother's offering was accepted and his was not. Al-Qurtubi relays a further account from Ja'far as-Sadiq, about wives from the jinn and from Paradise, and says, I do not think it is sound; such a thing needs a sound transmission, and there is none. The verse itself gives no cause, no names and no setting. It gives an offering, a refusal, and envy.",
+            "bn": "ইবন কাসীর যোগ করেন, কুরআনের বাহ্যিক অর্থও এটাই। প্রসঙ্গ দেখায়, ভাই রেগে গিয়েছিল আর হিংসা করেছিল কেবল এ কারণে যে, ভাইয়েরটা কবুল হয়েছে, তারটা হয়নি। কুরতুবী জা'ফর সাদিক থেকে আরেকটা বর্ণনা আনেন, জিন আর জান্নাত থেকে আসা স্ত্রীদের নিয়ে। তারপর বলেন, আমার মনে হয় না এটা সঠিক। এমন কথার জন্য বিশুদ্ধ বর্ণনা দরকার, আর তা নেই। আয়াত নিজে কোনো কারণ বলে না, নাম বলে না, স্থানও না। আয়াতে আছে একটা কুরবানি, একটা প্রত্যাখ্যান, আর হিংসা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Fire That Told Them",
+          "bn": "যে আগুন জানিয়ে দিত"
+        },
+        "p": [
+          {
+            "en": "How did they know which offering was accepted? At-Tabari relates from Qatada that when an offering was accepted, fire came down and consumed it, and when it was refused, birds and beasts ate it. As-Sa'di allows two ways: they knew by news from heaven, or by the custom known among earlier nations, that the sign of acceptance was fire descending from the sky to burn the offering. Al-Baghawi, in his longer telling, describes the fire as white.",
+            "bn": "কোন কুরবানি কবুল হলো, তারা জানত কীভাবে? তাবারী কাতাদা থেকে বর্ণনা করেন: কুরবানি কবুল হলে আগুন নেমে এসে তা খেয়ে ফেলত। আর ফিরিয়ে দেওয়া হলে পাখি আর বন্য পশু সেটা খেত। সা'দী দুটি সম্ভাবনা রাখেন। হয় আসমানের খবর থেকে তারা জেনেছিল, নয়তো আগের উম্মতগুলোর পরিচিত রীতি থেকে, যেখানে কবুলের আলামত ছিল আকাশ থেকে আগুন নেমে কুরবানি পুড়িয়ে দেওয়া। বাগাভী তাঁর দীর্ঘ বর্ণনায় সেই আগুনকে বলেন সাদা।"
+          },
+          {
+            "en": "At-Tabari then turns the scene toward his own readers. The offerings of past nations, he says, were like charity and zakah among us, except that theirs were known, as is reported, by the fire consuming what was accepted and leaving what was not. In our community the offering is righteous deeds: prayer, fasting, charity to the needy and the obligatory zakah. And there is no way to know, in this world, which of them has been accepted and which turned back.",
+            "bn": "তাবারী এরপর দৃশ্যটা ঘুরিয়ে দেন নিজের পাঠকদের দিকে। তিনি বলেন, আগের উম্মতগুলোর কুরবানি ছিল আমাদের সদকা আর যাকাতের মতো। পার্থক্য এক জায়গায়: বর্ণনা অনুযায়ী তাদেরটা কবুল হলো কি না, বোঝা যেত আগুন দেখে। কবুল হলে আগুন খেয়ে নিত, না হলে ফেলে রাখত। আমাদের উম্মতে কুরবানি হলো নেক আমল: নামাজ, রোজা, অভাবীকে সদকা, ফরজ যাকাত। আর দুনিয়াতে বসে জানার কোনো উপায় নেই, এর কোনটা কবুল হলো আর কোনটা ফিরে এলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tell Me, What Is My Fault?",
+          "bn": "বলো, আমার দোষটা কী?"
+        },
+        "p": [
+          {
+            "en": "Qala la-aqtulannak: he said, I will surely kill you. The verse does not say which brother spoke. At-Tabari explains that it leaves the names out because the story has already made them clear: the threat comes from the brother refused, the answer from the brother accepted. Al-Qurtubi finds words left unspoken before the reply: why would you kill me, when I have done nothing, and I have no fault in Allah accepting my offering? I feared Him, and Allah accepts only from the muttaqin.",
+            "bn": "কালা লা-আকতুলান্নাক: সে বলল, আমি তোমাকে অবশ্যই হত্যা করব। কোন ভাই বলল, আয়াত তা বলে না। তাবারী ব্যাখ্যা করেন, নাম বাদ দেওয়া হয়েছে কারণ কাহিনিই তা স্পষ্ট করে দিয়েছে। হুমকি এসেছে যার কুরবানি ফিরে এসেছে তার মুখ থেকে, জবাব এসেছে যারটা কবুল হয়েছে তার মুখ থেকে। কুরতুবী জবাবের আগে কিছু না-বলা কথা খুঁজে পান: তুমি আমাকে মারবে কেন? আমি তো কিছুই করিনি। আল্লাহ আমার কুরবানি কবুল করেছেন, এতে আমার কী দোষ? আমি তাঁকে ভয় করেছি, আর আল্লাহ কবুল করেন কেবল মুত্তাকিদের কাছ থেকে।"
+          },
+          {
+            "en": "At-Tabari carries the same reply from Ibn 'Abbas, through al-'Awfi, and al-Baghawi has it too: what is my fault? As-Sa'di says the brother answered gently: what sin of mine obliges you to kill me, except that I feared Allah, whose fear is binding on me, on you and on everyone? Ibn Zayd, in at-Tabari, makes it pointed: had you feared Allah in your offering it would have been accepted; you brought your worst, I brought my best.",
+            "bn": "তাবারী আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকেও একই জবাব আনেন, বাগাভীতেও তা আছে: আমার দোষটা কী? সা'দী বলেন, ভাই জবাব দিয়েছিল নরম সুরে: আমার কোন গুনাহর জন্য তোমাকে আমাকে মারতে হবে? আমি শুধু আল্লাহকে ভয় করেছি, আর তাঁর ভয় তো আমার উপর, তোমার উপর, সবার উপর ফরজ। তাবারীর বর্ণনায় ইবন যায়দ কথাটা আরও স্পষ্ট করেন। তুমি কুরবানিতে আল্লাহকে ভয় করলে তোমারটাও কবুল হতো। তুমি এনেছ তোমার সবচেয়ে খারাপটা, আমি এনেছি আমার সবচেয়ে ভালোটা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an notes that the accepted brother did not answer anger with anger; his words were calm and principled, even concerned for his brother. Citing al-Mazhari, it finds in them the cure for envy: when someone sees a blessing given to another and withheld from himself, let him put the loss down to his own shortcomings and turn to repentance, rather than wish the other's blessing gone. What he says next, refusing to raise his hand, belongs to 5:28 and 5:29.",
+            "bn": "মাআরিফুল কুরআন লক্ষ করে, কবুল হওয়া ভাই রাগের জবাব রাগ দিয়ে দেননি। তাঁর কথা ছিল শান্ত, নীতির উপর দাঁড়ানো, এমনকি ভাইয়ের জন্য দরদ মেশানো। মাযহারীর বরাতে মাআরিফ এর ভেতরে হিংসার চিকিৎসা খুঁজে পায়। অন্যকে কোনো নিয়ামত পেতে আর নিজেকে বঞ্চিত হতে দেখলে মানুষ যেন সেই বঞ্চনাকে নিজের ত্রুটির ফল ধরে নেয়, তওবার দিকে ফেরে। অন্যের নিয়ামত চলে যাক, এমন কামনা যেন না করে। এরপর তিনি যা বলেন, হাত না তোলার কথা, তা ৫:২৮ ও ৫:২৯ আয়াতের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Taqwa Gets an Offering Accepted",
+          "bn": "কোন তাকওয়ায় কুরবানি কবুল হয়"
+        },
+        "p": [
+          {
+            "en": "Innama yataqabbalu llahu mina l-muttaqin: Allah accepts only from those who fear Him. Who are they here? As-Sa'di calls this the soundest of the views: those who feared Allah in that very deed, their act done sincerely for His face and following the Sunnah of the Messenger ﷺ. Ibn Kathir reads it the same way, those who feared Allah in what they did. Ibn Zayd's words above lean here too: taqwa measured in the offering itself, in what was brought and how.",
+            "bn": "ইন্নামা ইয়াতাকাব্বালুল্লাহু মিনাল মুত্তাকীন: আল্লাহ কবুল করেন কেবল মুত্তাকিদের কাছ থেকে। এখানে মুত্তাকি কারা? সা'দী সবচেয়ে বিশুদ্ধ মত বলেন এটাকে: যারা ঠিক সেই আমলটিতে আল্লাহকে ভয় করেছে। তাদের আমল খাঁটি ছিল শুধু তাঁর সন্তুষ্টির জন্য, আর তাতে তারা রাসূল ﷺ-এর সুন্নাহ মেনেছে। ইবন কাসীরও একইভাবে পড়েন: যারা নিজের কাজে আল্লাহকে ভয় করেছে। ওপরে ইবন যায়দের কথাও এদিকেই ঝোঁকে। তাকওয়ার মাপ হবে কুরবানিতেই, কী আনা হলো আর কীভাবে আনা হলো তাতে।"
+          },
+          {
+            "en": "At-Tabari gives a wider sense: those who feared and dreaded Allah by doing the duties He laid on them and avoiding the disobedience He forbade. Then he reports that a group of interpreters said the muttaqin here are those who guard against shirk, and he gives it from ad-Dahhak. Al-Qurtubi relays Ibn 'Atiyya taking taqwa here as guarding against shirk. Ibn Kathir relays, through Ibn Abi Hatim, a saying of Mu'adh ibn Jabal describing the muttaqin as people who guarded against shirk and made their worship sincere.",
+            "bn": "তাবারী অর্থটা আরও বড় করে ধরেন: যারা আল্লাহকে ভয় করেছে, তাঁকে সমীহ করেছে, তাঁর দেওয়া ফরজগুলো আদায় করে আর তাঁর নিষেধ করা নাফরমানি থেকে দূরে থেকে। এরপর তিনি জানান, একদল মুফাসসির বলেছেন, এখানে মুত্তাকি মানে যারা শিরক থেকে বেঁচে থাকে। এ মত তিনি আনেন যাহহাক থেকে। কুরতুবী ইবন আতিয়্যার মত উল্লেখ করেন, যিনি এখানে তাকওয়া বলতে শিরক থেকে বাঁচাকেই বুঝেছেন। ইবন কাসীর ইবন আবী হাতিমের সূত্রে মুআয ইবন জাবাল (রাঃ)-এর একটি উক্তি আনেন। তাতে মুত্তাকিদের পরিচয়: যারা শিরক থেকে বেঁচেছে আর ইবাদত খাঁটি করেছে।"
+          },
+          {
+            "en": "The commentators leave these side by side, and so does this page. 'Adi ibn Thabit, in at-Tabari and al-Qurtubi, said the offering of the muttaqin is prayer. Al-Qurtubi answers that this names only one kind of worship, and brings the hadith al-Bukhari narrates from Abu Hurayra (no. 6502), in which Allah says His servant draws near to Him by nothing dearer to Him than what He made obligatory, and keeps drawing near through voluntary deeds until Allah loves him.",
+            "bn": "তাফসীরকারেরা মতগুলো পাশাপাশি রেখে দেন, এই লেখাও তাই রাখছে। তাবারী ও কুরতুবীর বর্ণনায় আদী ইবন সাবিত বলেছেন, মুত্তাকিদের কুরবানি হলো নামাজ। কুরতুবী জবাবে বলেন, এখানে কেবল একটি প্রকারের ইবাদতের নাম এসেছে। তারপর তিনি আনেন সেই হাদীস, যা বুখারী আবূ হুরায়রা (রাঃ) থেকে বর্ণনা করেছেন (নং ৬৫০২)। তাতে আল্লাহ বলেন, তিনি যা ফরজ করেছেন, তার চেয়ে প্রিয় কিছু দিয়ে বান্দা তাঁর নৈকট্য খোঁজে না। আর নফল আমল দিয়ে বান্দা কাছে আসতেই থাকে, শেষে আল্লাহ তাকে ভালোবাসেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hoping It Was Accepted",
+          "bn": "কবুলের আশায় থাকা"
+        },
+        "p": [
+          {
+            "en": "The line unsettled the early generations. Ibn Kathir relays, through Ibn Abi Hatim, that Abu d-Darda' said certainty that Allah had accepted a single prayer from him would be dearer to him than the world and all in it, and he recited this verse. At-Tabari mentions that 'Amir ibn 'Abdullah al-'Anbari wept as he was dying; told that he had done so much good, he said it was this verse that made him weep. At-Tabari's chain for that report passes through an unnamed man.",
+            "bn": "এই আয়াত প্রথম যুগের মানুষদের অস্থির করে রাখত। ইবন কাসীর ইবন আবী হাতিমের সূত্রে আবুদ দারদা (রাঃ)-এর কথা আনেন: আল্লাহ তাঁর একটি নামাজও কবুল করেছেন, এ বিষয়ে নিশ্চিত হতে পারা তাঁর কাছে দুনিয়া আর তার সবকিছুর চেয়ে প্রিয়। সঙ্গে তিনি এই আয়াত পড়েন। তাবারী উল্লেখ করেন, আমির ইবন আবদুল্লাহ আনবারী মৃত্যুশয্যায় কাঁদছিলেন। লোকেরা বলল, আপনি তো এত ভালো কাজ করেছেন। তিনি বললেন, আমাকে কাঁদাচ্ছে এই আয়াত। তাবারীর সনদে এ বর্ণনার একজন বর্ণনাকারীর নাম নেই।"
+          },
+          {
+            "en": "Plainly said: the tafsirs aim this story at the Jews of Madina who plotted against the Prophet ﷺ. But the verse describes what one brother did to another; it licenses nothing against any living person or community. Qabil's envy is not a label for a people. It is a danger in every human heart, and whoever points it only at others has missed the reply the verse records: look at your own offering.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাফসীরগুলো জানায়, এ কাহিনি শোনানো হয়েছিল মদিনার সেই ইহুদিদের, যারা নবী ﷺ-এর বিরুদ্ধে ষড়যন্ত্র করেছিল। কিন্তু আয়াত বর্ণনা করে একজন ভাই আরেকজন ভাইয়ের সঙ্গে কী করেছিল, এর বেশি নয়। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কাবিলের হিংসা কোনো জাতির গায়ে সাঁটার তকমা নয়। এই বিপদ প্রতিটি মানুষের বুকেই আছে। যে এটা শুধু অন্যের দিকে তাক করে, সে আয়াতের সেই জবাবটাই হারিয়ে ফেলেছে: নিজের কুরবানির দিকে তাকাও।"
+          },
+          {
+            "en": "So the verse leaves a question with the reader. When another's work is accepted and mine is passed over, do I look at my brother or at my offering? And since, as at-Tabari says, no way remains in this world to know what was accepted, do I keep my deeds between hope and fear? The accepted brother answered a threat by asking about his own fault. That is still the right question.",
+            "bn": "তাই আয়াত পাঠকের সামনে একটা প্রশ্ন রেখে যায়। অন্যের কাজ কবুল হলে আর আমারটা চোখ এড়িয়ে গেলে, আমি কি ভাইয়ের দিকে তাকাই, নাকি নিজের কুরবানির দিকে? তাবারী তো বলেই দিয়েছেন, কোনটা কবুল হলো তা দুনিয়াতে জানার কোনো উপায় নেই। তাহলে নিজের আমলকে কি আমি আশা আর ভয়ের মাঝখানে রাখি? কবুল হওয়া ভাই হুমকির জবাব দিয়েছিলেন নিজের দোষ নিয়ে প্রশ্ন তুলে। প্রশ্নটা আজও ঠিক প্রশ্ন।"
+          }
+        ]
+      }
+    ]
+  },
   "5:29": {
     "sections": [
       {

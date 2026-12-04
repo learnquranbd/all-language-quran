@@ -42803,6 +42803,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turn back after a wrong and mend what it broke, giving back what you took; Allah turns toward whoever does, even with the consequence still standing.",
     "lessonBn": "অন্যায়ের পর ফিরে আসুন, যা ভেঙেছেন তা জোড়া লাগান, যা নিয়েছেন তা ফিরিয়ে দিন। যে এমন করে, পরিণতি সামনে থাকলেও আল্লাহ তার দিকে ফেরেন।"
+  },
+  "5:27": {
+    "reflectionEn": "Two brothers bring an offering to Allah. One is accepted and the other is not, and the one turned away does not ask what was wrong with his own gift. He turns on his brother instead: I will surely kill you. The answer he gets is quiet. Allah accepts only from those who fear Him. In other words: what is my fault? Look at your own offering. Envy looks outward, at the one who was given; taqwa looks inward, at what I brought and how I brought it. The story is told in truth, with nothing added, because it is not only about two brothers long ago. When someone else's blessing stings me, do I examine my own deeds, or look for someone to blame?",
+    "reflectionBn": "দুই ভাই আল্লাহর জন্য কুরবানি নিয়ে আসে। একজনেরটা কবুল হয়, অন্যজনেরটা হয় না। যার কুরবানি ফিরে আসে, সে একবারও ভাবে না নিজের দেওয়া জিনিসে কী খুঁত ছিল। সে উল্টো ভাইয়ের দিকে ফেরে: আমি তোমাকে অবশ্যই মেরে ফেলব। জবাব আসে শান্ত গলায়। আল্লাহ কবুল করেন কেবল মুত্তাকিদের কাছ থেকে। মানে, আমার দোষটা কোথায়? নিজের কুরবানির দিকে তাকাও। হিংসার চোখ থাকে বাইরে, যে পেয়েছে তার দিকে। তাকওয়ার চোখ থাকে ভেতরে, আমি কী এনেছি আর কীভাবে এনেছি সেদিকে। কাহিনিটা বলা হয়েছে সত্য দিয়ে, কিছু না জুড়ে, কারণ এটা শুধু বহু আগের দুই ভাইয়ের গল্প নয়। অন্যের নিয়ামত দেখে বুকে জ্বালা ধরলে আমি কি নিজের আমল যাচাই করি, নাকি দোষ চাপানোর লোক খুঁজি?",
+    "pointsEn": [
+      "When someone else's work is praised and mine is passed over, is my first thought about them or about what I brought?",
+      "What do I give to Allah from the best of what I have, and what do I give from what I would not miss?",
+      "Is there anyone whose blessing I quietly wish would be taken away from them?",
+      "When someone speaks to me in anger, can I answer as gently as the accepted brother did, without giving up what is true?",
+      "Do I treat any good deed of mine as already accepted, or do I keep hoping, fearing and asking?"
+    ],
+    "pointsBn": [
+      "অন্যের কাজের প্রশংসা হলে আর আমারটা চোখ এড়িয়ে গেলে, প্রথম চিন্তাটা কি তাকে নিয়ে, নাকি আমি কী এনেছিলাম তা নিয়ে?",
+      "আল্লাহকে আমি কী দিই নিজের সেরা জিনিস থেকে, আর কী দিই এমন জিনিস থেকে যা হারালেও গায়ে লাগে না?",
+      "এমন কেউ কি আছে, যার নিয়ামত চলে যাক বলে আমি মনে মনে চাই?",
+      "কেউ রেগে কথা বললে আমি কি কবুল হওয়া ভাইটির মতো নরম গলায় জবাব দিতে পারি, সত্য না ছেড়েই?",
+      "নিজের কোনো নেক আমলকে কি আমি আগেই কবুল হয়ে গেছে ধরে নিই, নাকি আশা, ভয় আর দোয়া নিয়ে থাকি?"
+    ],
+    "lessonEn": "When another's deed is accepted and yours is not, look at your own offering rather than at your brother; Allah accepts only from those who fear Him.",
+    "lessonBn": "অন্যের আমল কবুল হলে আর আপনারটা না হলে ভাইয়ের দিকে নয়, নিজের কুরবানির দিকে তাকান; আল্লাহ কবুল করেন কেবল তাঁকে যারা ভয় করে তাদের কাছ থেকে।"
   }
 };
 
