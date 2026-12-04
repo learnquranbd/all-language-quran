@@ -40087,6 +40087,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do your part with the Qur'an, which is to listen fully and then recite, and trust Allah with what He has promised to keep.",
     "lessonBn": "কুরআনের সঙ্গে নিজের কাজটুকু করুন, আগে পুরোটা মন দিয়ে শুনুন, তারপর পড়ুন। আর যা আল্লাহ হেফাজতের প্রতিশ্রুতি দিয়েছেন, তা তাঁর উপর ছেড়ে দিন।"
+  },
+  "74:48": {
+    "reflectionEn": "The questions have been asked and the four answers given: no prayer, no bread for the poor, idle talk against the truth, and denial of the Day, kept up until death arrived. Then one short verdict closes the scene: so the intercession of intercessors will not benefit them. The word is plural. There will be intercessors on that Day, and their intercession will help others, but not these. What shut them out was not a lack of people willing to speak; it was the life they brought with them. A person can hope for intercession and still forget that hope has a shape. Do I live, today, like someone who wants to be among those it can reach?",
+    "reflectionBn": "প্রশ্ন করা হয়ে গেছে, চারটি জবাবও এসে গেছে: নামায ছিল না, মিসকীনের মুখে খাবার ছিল না, সত্যের বিরুদ্ধে বেহুদা কথায় মেতে থাকা ছিল, আর মৃত্যু আসা পর্যন্ত প্রতিফল দিবসকে অস্বীকার করা ছিল। তারপর এক ছোট রায়ে দৃশ্যটা শেষ হয়: সুপারিশকারীদের সুপারিশ তাদের কোনো কাজে আসবে না। শব্দটি বহুবচন। সেদিন সুপারিশকারী থাকবেন, অন্যদের জন্য তাঁদের সুপারিশ কাজেও আসবে, শুধু এদের জন্য নয়। এদের আটকে দিয়েছে কথা বলার লোকের অভাব নয়, বরং যে জীবন তারা সঙ্গে নিয়ে এসেছে সেটাই। মানুষ সুপারিশের আশা করে, অথচ ভুলে যায় যে আশারও একটা চেহারা আছে। আজ আমি কি এমনভাবে বাঁচছি, যেন আমি তাদের একজন হতে চাই, যাদের কাছে সুপারিশ পৌঁছাতে পারে?",
+    "pointsEn": [
+      "When I hope for intercession on that Day, what in my present life gives that hope any ground?",
+      "Of the four answers in these verses, which one sits closest to my own week: the prayer, the poor, the talk, or how seriously I take the Day?",
+      "Do I treat my faith as a pass I already hold, or as a life I am asked to keep living?",
+      "Whom have I helped, prayed for or spoken well of lately, in the way I would hope someone might one day speak for me?",
+      "If a verdict like this one were read over my habits today, what would I change before evening?"
+    ],
+    "pointsBn": [
+      "সেদিনের সুপারিশের আশা যখন করি, আমার আজকের জীবনের কোন জিনিস সেই আশাকে ভিত্তি দেয়?",
+      "এই আয়াতগুলোর চারটি জবাবের কোনটা আমার এ সপ্তাহের সবচেয়ে কাছে: নামায, মিসকীন, কথাবার্তা, নাকি প্রতিফল দিবসকে আমি কতটা গুরুত্ব দিই?",
+      "মুসলিম হওয়াকে আমি কি হাতে পাওয়া এক ছাড়পত্র ভাবি, নাকি এমন এক জীবন, যা প্রতিদিন বাঁচিয়ে রাখতে হয়?",
+      "সম্প্রতি কার উপকার করেছি, কার জন্য দোয়া করেছি, কার পক্ষে ভালো কথা বলেছি, ঠিক যেভাবে আশা করি একদিন কেউ আমার পক্ষে বলবে?",
+      "আজ আমার অভ্যাসগুলোর উপর যদি এমন একটি রায় পড়া হতো, সন্ধ্যার আগে আমি কী বদলাতাম?"
+    ],
+    "lessonEn": "Intercession is real, but it reaches only those Allah is pleased with; hope for it by living now as one He would be pleased with.",
+    "lessonBn": "সুপারিশ সত্য, তবে তা পৌঁছায় শুধু তাদের কাছে, যাদের উপর আল্লাহ সন্তুষ্ট; তাই এখনই এমনভাবে বাঁচুন, যাতে তিনি সন্তুষ্ট হন, আর সেভাবেই সুপারিশের আশা রাখুন।"
   }
 };
 

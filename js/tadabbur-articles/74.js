@@ -2487,6 +2487,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "74:48": {
+    "sections": [
+      {
+        "h": {
+          "en": "When the Answers Run Out",
+          "bn": "জবাব যখন ফুরিয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "Fa-ma tanfa'uhum shafa'atu al-shafi'in: so the intercession of the intercessors will not benefit them. Four Arabic words close a scene that began at 74:40, where the people of the right, in gardens, ask about the criminals: what put you into Saqar? The answer came in four parts, no prayer, no feeding of the poor, plunging into falsehood with those who plunged, and denying the Day of Recompense, and 74:47 ended it: until the certainty came to us. Those confessions have their own articles at 74:42 and 74:46 and are not retold here.",
+            "bn": "ফামা তানফাউহুম শাফাআতুশ শাফিঈন: তখন সুপারিশকারীদের সুপারিশ তাদের কোনো কাজে আসবে না। আরবিতে চারটি শব্দ, আর এ চার শব্দে শেষ হয় সেই দৃশ্য, যা শুরু হয়েছিল ৭৪:৪০ থেকে। সেখানে জান্নাতের বাগানে ডান হাতের লোকেরা অপরাধীদের জিজ্ঞেস করে: কিসে তোমাদের সাকারে নিয়ে এল? জবাব এসেছিল চার ভাগে। নামায পড়িনি, মিসকীনকে খাওয়াইনি, বাতিল কথায় মেতে থাকা লোকদের সঙ্গে আমরাও মেতে থাকতাম, আর প্রতিফল দিবসকে অস্বীকার করতাম। ৭৪:৪৭ সেই জবাব শেষ করে: যতক্ষণ না নিশ্চিত বিষয়টি আমাদের কাছে এসে গেল। এই স্বীকারোক্তিগুলোর আলোচনা আছে ৭৪:৪২ ও ৭৪:৪৬-এর প্রবন্ধে, এখানে আর পুনরাবৃত্তি নয়।"
+          },
+          {
+            "en": "This verse is the reply to all of it, and it opens with fa, so. The confession is finished, the life it describes is over, and what follows is its consequence. Ma'arif al-Qur'an fixes the pronoun: them in tanfa'uhum refers to the sinners mentioned in the preceding verses, the ones who confessed to the four crimes. Ibn Kathir reads the verse the same way, as a ruling on whoever has traits like these. It is said of a particular company, at the end of a particular exchange.",
+            "bn": "আয়াতটি সেই সব কথার জবাব, আর এর শুরু ফা দিয়ে, যার অর্থ: তখন, তাই। স্বীকারোক্তি শেষ, যে জীবনের বর্ণনা তাতে ছিল সেটাও শেষ, এবার আসছে তার ফল। মাআরিফুল কুরআন সর্বনামটা নির্দিষ্ট করে দেয়: তানফাউহুম-এর 'তাদের' বলতে বোঝানো হয়েছে আগের আয়াতগুলোতে উল্লিখিত সেই অপরাধীদের, যারা চারটি অপরাধ স্বীকার করেছে। ইবন কাসীরও আয়াতটি এভাবেই পড়েন, এমন বৈশিষ্ট্যের যে কারও ব্যাপারে এক বিধান হিসেবে। কথাটা বলা হয়েছে নির্দিষ্ট এক দলের ব্যাপারে, নির্দিষ্ট এক কথোপকথনের শেষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Intercessors, No Benefit",
+          "bn": "অনেক সুপারিশকারী, তবু লাভ নেই"
+        },
+        "p": [
+          {
+            "en": "The wording is shafa'atu al-shafi'in, the intercession of the intercessors, with the second word in the plural. Al-Muyassar draws out what the plural covers: the intercession of all the intercessors together, of the angels, the prophets and others, will not benefit them. Ma'arif al-Qur'an gives the same reason for the plural: even if every intercessor joined in, it would not help. The plural widens the circle of those who might speak, and so sharpens the denial.",
+            "bn": "শব্দবন্ধটি শাফাআতুশ শাফিঈন, সুপারিশকারীদের সুপারিশ, আর দ্বিতীয় শব্দটি বহুবচন। মুয়াসসার বহুবচনের পরিধি খুলে বলে: ফেরেশতা, নবী এবং অন্য সব সুপারিশকারী মিলেও সুপারিশ করলে তা তাদের কোনো কাজে আসবে না। মাআরিফুল কুরআনও বহুবচনের একই কারণ দেখায়: সব সুপারিশকারী একজোট হলেও লাভ হবে না। বহুবচন সম্ভাব্য সুপারিশকারীদের বৃত্তটা বড় করে, আর তাতে অস্বীকারটা আরও তীক্ষ্ণ হয়।"
+          },
+          {
+            "en": "Notice also what the verb denies. It does not say there will be no intercession, nor that no one will intercede; it says the intercession will not benefit them, la tanfa'. At-Tabari's paraphrase keeps that shape: those whom Allah grants intercession for the people of sins among the people of tawhid do not intercede for them, so that their intercession might benefit them. In his reading the intercessors are there; their work does not reach this company. Elsewhere the people of the Fire say it of themselves in nearly the same words, fa-ma lana min shafi'in, so we have no intercessors (26:100).",
+            "bn": "ক্রিয়াটি ঠিক কী অস্বীকার করছে, সেটাও লক্ষ করার মতো। আয়াত বলেনি যে সুপারিশ বলে কিছু থাকবে না, বা কেউ সুপারিশ করবে না। বলেছে, সুপারিশ তাদের উপকারে আসবে না। তাবারীর ব্যাখ্যাও সেই গড়ন ধরে রাখে। আল্লাহ তাওহীদের অনুসারী গুনাহগারদের জন্য যাদের সুপারিশ কবুল করেন, তারা এদের জন্য সুপারিশ করবে না, যাতে সে সুপারিশ এদের কাজে আসতে পারত। তাঁর পাঠে সুপারিশকারীরা আছেন, তাঁদের কাজও চলছে, শুধু এই দল পর্যন্ত তা পৌঁছায় না। কুরআনের আরেক জায়গায় জাহান্নামবাসীরা নিজেরাই প্রায় একই শব্দে বলে: ফামা লানা মিন শাফিঈন, আমাদের কোনো সুপারিশকারী নেই (২৬:১০০)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Denial That Proves a Gift",
+          "bn": "যে না-বাচক কথা দানের প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Because the denial is aimed at one company, the commentators read the verse as evidence for what it withholds from them. At-Tabari says it outright: in this verse there is a clear indication that Allah accepts the intercession of some of His creatures for others, and he adds that the people of interpretation said the like. He then cites Qatada through two chains. In one, Qatada says on this verse: know that Allah grants the believers intercession on the Day of Resurrection. In the other: know that Allah lets some of them intercede for others.",
+            "bn": "অস্বীকারটা যেহেতু একটি নির্দিষ্ট দলের দিকে তাক করা, তাফসীরকারেরা আয়াতটিকে পড়েছেন সেই জিনিসের প্রমাণ হিসেবে, যা থেকে এদের বঞ্চিত করা হলো। তাবারী সরাসরি বলেন, এই আয়াতে স্পষ্ট ইঙ্গিত আছে যে আল্লাহ তাঁর সৃষ্টির কারও কারও সুপারিশ অন্যদের পক্ষে কবুল করেন। তিনি যোগ করেন, তাফসীরের আলেমরাও এমনই বলেছেন। এরপর দুটি সনদে কাতাদার কথা আনেন। একটিতে কাতাদা এ আয়াত প্রসঙ্গে বলেন: জেনে রাখো, কিয়ামতের দিন আল্লাহ মুমিনদের সুপারিশ কবুল করবেন। অন্যটিতে: জেনে রাখো, আল্লাহ তাদের একজনকে অন্যজনের জন্য সুপারিশ করার সুযোগ দেবেন।"
+          },
+          {
+            "en": "Al-Qurtubi goes a step further and names who benefits. The verse, he says, is proof that intercession for sinners is real: a people of tawhid were punished for their sins, then intercession was made for them, and Allah had mercy on them for their tawhid and for the intercession, and they were brought out of the Fire. The disbelievers, he adds, have no intercessor to plead for them. His reading pairs two things, the tawhid a person brings and the intercession made for him, and the verse shows what is left when the first is missing.",
+            "bn": "কুরতুবী আরও এক ধাপ এগিয়ে বলেন, উপকার কারা পাবে। তাঁর মতে আয়াতটি প্রমাণ করে, গুনাহগারদের জন্য সুপারিশ সত্য। তাওহীদের অনুসারী একদল লোক নিজেদের গুনাহের কারণে শাস্তি পেয়েছে, তারপর তাদের জন্য সুপারিশ করা হয়েছে। আল্লাহ তাদের তাওহীদ আর সেই সুপারিশের কারণে তাদের উপর রহম করেছেন, ফলে তাদের জাহান্নাম থেকে বের করা হয়েছে। আর কাফিরদের পক্ষে সুপারিশ করার মতো কেউ নেই। তাঁর পাঠে দুটি জিনিস জোড়া বাঁধা: মানুষ যে তাওহীদ নিয়ে আসে, আর তার জন্য যে সুপারিশ হয়। প্রথমটি না থাকলে কী বাকি থাকে, আয়াত সেটাই দেখায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws the same inference in its own terms. Apart from those who disbelieve, it says, all Muslims, even sinners among them, will benefit from intercession, and it states that many authentic hadiths bear this out without naming one here. It lists the intercessors as the prophets, Allah's friends and righteous people, and says that ordinary believers too will intercede for one another and be heard. The commentators all read it as a door shut on this company, which tells the reader the door exists.",
+            "bn": "মাআরিফুল কুরআন নিজের ভাষায় একই সিদ্ধান্ত টানে। কাফিরদের বাদ দিলে সব মুসলিম, তাদের মধ্যে গুনাহগাররাও, সুপারিশের উপকার পাবে। মাআরিফ বলে, বহু সহীহ হাদীস এর সাক্ষ্য দেয়, যদিও এখানে কোনোটির নাম উল্লেখ করে না। সুপারিশকারী হিসেবে সে গণনা করে নবীগণ, আল্লাহর ওলি ও নেককার লোকদের। সাধারণ মুমিনরাও একে অন্যের জন্য সুপারিশ করবে এবং তা কবুল হবে। তাফসীরকারেরা সবাই একে পড়েন এই দলের মুখের উপর বন্ধ হওয়া দরজা হিসেবে। আর দরজা বন্ধ হলে বোঝা যায়, দরজাটা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Intercession Can Land",
+          "bn": "সুপারিশ কোথায় গিয়ে পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "Why does it not benefit them? The commentators give the reason from two sides. Ibn Kathir looks at the person interceded for. Whoever bears traits like these, he says, will not be helped by anyone's intercession on the Day of Resurrection, because intercession only succeeds when the place it falls on is receptive, idha kana al-mahall qabilan. Whoever comes to Allah on that Day a disbeliever has the Fire without doubt, to abide in it. His image is of something offered that needs a ground able to take it, and here there is none.",
+            "bn": "কেন তাদের কাজে আসবে না? তাফসীরকারেরা কারণটা দেখান দুই দিক থেকে। ইবন কাসীর তাকান যার জন্য সুপারিশ, তার দিকে। তিনি বলেন, এমন বৈশিষ্ট্যের যে কেউ হোক, কিয়ামতের দিন কারও সুপারিশ তার উপকারে আসবে না। কারণ সুপারিশ সফল হয় কেবল তখনই, যখন যার উপর তা পড়ে সে তা গ্রহণের যোগ্য থাকে: ইযা কানাল মাহাল্লু কাবিলান। আর যে কিয়ামতের দিন কাফির অবস্থায় আল্লাহর সামনে আসে, জাহান্নাম তার জন্য অবধারিত, সেখানে সে চিরকাল থাকবে। তাঁর ছবিটা এমন, যেন কিছু দেওয়া হচ্ছে, আর তা ধরার মতো জমিন লাগে। এখানে সেই জমিনই নেই।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di look at Him who permits. Al-Muyassar says the intercession of all the intercessors will not benefit them, because intercession is only for whoever Allah has approved and for whom He has given the intercessor leave to intercede. As-Sa'di puts it briefly: they intercede only for whom He approves, and Allah does not approve the deeds of these people. Neither file cites a verse at this point, but as-Sa'di's words, la yashfa'una illa li-man irtada, are the very wording of 21:28: they do not intercede except for whom He approves.",
+            "bn": "মুয়াসসার আর সা'দী তাকান যিনি অনুমতি দেন, তাঁর দিকে। মুয়াসসার বলে, সব সুপারিশকারীর সুপারিশও তাদের কাজে আসবে না, কারণ সুপারিশ কেবল তার জন্য, যার উপর আল্লাহ সন্তুষ্ট এবং যার পক্ষে সুপারিশকারীকে তিনি অনুমতি দিয়েছেন। সা'দী সংক্ষেপে বলেন: তারা কেবল তার জন্যই সুপারিশ করে, যার উপর তিনি সন্তুষ্ট, আর এদের আমলে আল্লাহ সন্তুষ্ট নন। এখানে কোনো তাফসীরই আয়াতের উদ্ধৃতি দেয়নি। তবে সা'দীর শব্দগুলো, লা ইয়াশফাঊনা ইল্লা লিমানিরতাদা, হুবহু ২১:২৮ আয়াতের ভাষা: তারা সুপারিশ করে না, কেবল তার জন্য ছাড়া যার উপর তিনি সন্তুষ্ট।"
+          },
+          {
+            "en": "The Qur'an sets the same two conditions in other places. Who is it that can intercede with Him except by His permission (2:255). On that Day intercession will not benefit, except for him to whom the Most Merciful has given permission and whose word He has approved (20:109). The two angles in the commentaries meet here: permission and approval come from Allah, and the life a person brings decides whether he is approved. Ma'arif's phrase, that intercession is only useful if its conditions are met, holds both sides.",
+            "bn": "কুরআন অন্য জায়গাতেও এই দুই শর্ত রেখেছে। কে আছে, যে তাঁর অনুমতি ছাড়া তাঁর কাছে সুপারিশ করবে (২:২৫৫)? সেদিন সুপারিশ কোনো কাজে আসবে না, কেবল তার ছাড়া, যাকে দয়াময় অনুমতি দেন এবং যার কথায় তিনি সন্তুষ্ট হন (২০:১০৯)। তাফসীরের দুই দৃষ্টিকোণ এখানে এসে মেলে। অনুমতি আর সন্তুষ্টি আসে আল্লাহর কাছ থেকে, আর মানুষ সঙ্গে করে যে জীবন নিয়ে আসে, তা-ই ঠিক করে সে সন্তুষ্টির পাত্র কি না। মাআরিফের কথা, শর্ত পূরণ হলেই কেবল সুপারিশ কাজে আসে, দুই দিকই ধরে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Companion's Report, Three Ways",
+          "bn": "এক সাহাবীর বর্ণনা, তিন রূপে"
+        },
+        "p": [
+          {
+            "en": "Three of the commentators bring a report from 'Abdullah ibn Mas'ud on this passage. Its subject is who intercedes on that Day and who is left once they have done so, and in each telling he recites these verses. At-Tabari gives it through Salamah ibn Kuhayl from Abu az-Za'ra' from 'Abdullah, by two chains, and the second wording carries a stated doubt over a single word. Al-Baghawi gives a short form without a chain. Al-Qurtubi gives a longer form naming more ranks of intercessors and says he set out its chain in his other book, at-Tadhkira.",
+            "bn": "তিনজন তাফসীরকার এ অংশে আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর একটি বর্ণনা আনেন। বিষয়টি হলো, সেদিন কারা সুপারিশ করবেন আর তাঁদের সুপারিশের পর কারা বাকি থাকবে। প্রতিটি বর্ণনাতেই তিনি এই আয়াতগুলো তিলাওয়াত করেন। তাবারী এটি এনেছেন সালামা ইবন কুহাইল থেকে, তিনি আবুয যা'রা থেকে, তিনি আবদুল্লাহ থেকে, দুটি সনদে। দ্বিতীয় বর্ণনায় একটি শব্দ নিয়ে সন্দেহের কথা স্পষ্ট বলা আছে। বাগাভী সনদ ছাড়া সংক্ষিপ্ত রূপে এনেছেন। কুরতুবী এনেছেন দীর্ঘ রূপে, তাতে সুপারিশকারীদের আরও স্তরের নাম আছে। তিনি বলেন, এর সনদ তিনি দিয়েছেন তাঁর অন্য বই আত-তাযকিরায়।"
+          },
+          {
+            "en": "These are Ibn Mas'ud's own words. None of the fetched texts raises them to the Prophet ﷺ, and none gives them a grading. Their details concern the unseen, so this article reports only that the narration exists, who carries it and what it is about, and builds nothing on them. Al-Baghawi sets beside it a one-line saying of 'Imran ibn Husayn on the same theme, intercession and the company these verses describe, given without a chain and treated here the same way.",
+            "bn": "এগুলো ইবন মাসউদ (রাঃ)-এর নিজের কথা। যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই কথাগুলোকে নবী ﷺ পর্যন্ত পৌঁছায়নি, কোনোটিই এর মান নির্ণয় করেনি। এর খুঁটিনাটি গায়েবের বিষয়। তাই এ প্রবন্ধ শুধু এটুকু জানায় যে বর্ণনাটি আছে, কারা তা এনেছেন আর তার বিষয় কী। এর খুঁটিনাটির উপর কিছুই দাঁড় করানো হয়নি। বাগাভী এর পাশে ইমরান ইবন হুসাইন (রাঃ)-এর এক লাইনের একটি কথা রাখেন, একই বিষয়ে: সুপারিশ, আর এ আয়াতগুলো যে দলের বর্ণনা দেয়। সেটিও সনদ ছাড়া এসেছে, তাই এখানে তার সঙ্গেও একই আচরণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Four Read as One",
+          "bn": "চার স্বীকারোক্তি, এক সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "A reader may ask whether each of the four answers, taken alone, shuts the door. Ma'arif al-Qur'an raises the question directly. After relaying Ibn Mas'ud's report, it notes that one could infer from it that intercession is refused to anyone who neglects the obligatory prayer, and then gives what it calls the correct view: the verse refers to those who combine the four, one of which is rejecting the Hereafter. Apart from that rejection, it says, those who commit other sins are not necessarily dealt with the same way.",
+            "bn": "পাঠকের মনে প্রশ্ন জাগতে পারে, চার জবাবের প্রতিটি কি আলাদাভাবেই দরজা বন্ধ করে দেয়? মাআরিফুল কুরআন প্রশ্নটা সরাসরি তোলে। ইবন মাসউদ (রাঃ)-এর বর্ণনাটি উল্লেখ করে সে বলে, এ থেকে কেউ এমন সিদ্ধান্তও টানতে পারে যে ফরজ নামায ছেড়ে দেওয়া যে কারও জন্যই সুপারিশ প্রত্যাখ্যাত। তারপর যাকে সে সঠিক মত বলে, তা জানায়: আয়াতটি তাদের কথা বলছে, যাদের মধ্যে চারটিই একসঙ্গে আছে, আর তার একটি হলো আখিরাতকে অস্বীকার করা। এই অস্বীকার ছাড়া অন্য গুনাহ যারা করে, তাদের সঙ্গে একই আচরণ হবে, এমন জরুরি নয়।"
+          },
+          {
+            "en": "The other commentators point the same way without posing the question. Ibn Kathir's ruling is for whoever bears traits like these and comes to Allah a disbeliever; al-Qurtubi closes with the disbelievers, who have no intercessor; as-Sa'di speaks of a people whose deeds Allah does not approve. What the verse describes is a company on that Day, called criminals in 74:41, whose life ended in denial. It licenses nothing against any living person or community, and it gives no one a ruling on the end of anyone they know. That judgement belongs to Allah alone.",
+            "bn": "বাকি তাফসীরকারেরা প্রশ্নটা না তুলেও একই দিকে ইঙ্গিত করেন। ইবন কাসীরের বিধান তার জন্য, যার মধ্যে এমন বৈশিষ্ট্য আছে এবং যে কাফির অবস্থায় আল্লাহর সামনে আসে। কুরতুবী শেষ করেন কাফিরদের কথা বলে, যাদের কোনো সুপারিশকারী নেই। সা'দী বলেন এমন লোকদের কথা, যাদের আমলে আল্লাহ সন্তুষ্ট নন। আয়াতটি যা বর্ণনা করে, তা সেদিনের এক দল, ৭৪:৪১ যাদের অপরাধী বলেছে, যাদের জীবন শেষ হয়েছে অস্বীকারের মধ্যে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। পরিচিত কারও শেষ পরিণতি নিয়ে রায় দেওয়ার অধিকারও কাউকে দেয় না। সে বিচার কেবল আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Gathered Under the Verse",
+          "bn": "আয়াতের নিচে জড়ো করা বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gathers several short reports under this verse on how widely believers will intercede. Qatada relays one as something that was mentioned to us, without naming a Companion: a saying raised to the Prophet ﷺ about the intercession of one man of his community. Al-Hasan adds a tribal comparison of his own and a saying he says they used to be told, about a martyr's intercession for his household. Abu Qilabah speaks to the same theme in his own name, and Ma'mar relays from an unnamed hearer a saying of Anas on one man interceding for others.",
+            "bn": "তাবারী এ আয়াতের নিচে কয়েকটি ছোট বর্ণনা একত্র করেন, মুমিনদের সুপারিশ কত প্রশস্ত হবে সে বিষয়ে। কাতাদা একটি বর্ণনা আনেন 'আমাদের কাছে উল্লেখ করা হয়েছে' বলে, কোনো সাহাবীর নাম না নিয়ে। সেটি নবী ﷺ-এর দিকে সম্পৃক্ত একটি কথা, তাঁর উম্মতের একজন ব্যক্তির সুপারিশ নিয়ে। হাসান বসরী নিজের পক্ষ থেকে গোত্রের একটি তুলনা যোগ করেন। সঙ্গে এমন এক কথার উল্লেখ করেন, যা তাঁদের শোনানো হতো বলে তিনি জানান: পরিবারের লোকদের জন্য শহীদের সুপারিশ। আবু কিলাবা একই বিষয়ে নিজের নামে কথা বলেন। আর মা'মার নাম-না-জানা এক শ্রোতার সূত্রে আনাস (রাঃ)-এর একটি কথা আনেন, একজন ব্যক্তির অন্যদের জন্য সুপারিশ নিয়ে।"
+          },
+          {
+            "en": "Qatada's report has a counterpart with its own chain in a collection. At-Tirmidhi (2438) relates a hadith from 'Abdullah ibn Abi al-Jad'a' on the intercession of a man of this community, grades it hasan sahih gharib, and adds that this one hadith is all that is known from that Companion. Because the collector himself calls it gharib, this article gives only its topic and his grading, and quotes none of its wording. At-Tirmidhi does not attach it to this verse; the link is at-Tabari's, through Qatada.",
+            "bn": "কাতাদার বর্ণনার একটি প্রতিরূপ নিজস্ব সনদসহ একটি হাদীস সংকলনে আছে। তিরমিযী (২৪৩৮) আবদুল্লাহ ইবন আবিল জাদআ (রাঃ) থেকে এই উম্মতের একজন ব্যক্তির সুপারিশ বিষয়ে একটি হাদীস বর্ণনা করেন। তিনি একে হাসান সহীহ গরীব বলেছেন, আর জানিয়েছেন যে ওই সাহাবীর সূত্রে কেবল এই একটি হাদীসই জানা যায়। সংকলক নিজেই যেহেতু একে গরীব বলেছেন, এ প্রবন্ধ শুধু এর বিষয় আর তাঁর দেওয়া মান জানায়, এর ভাষা থেকে কিছুই উদ্ধৃত করে না। তিরমিযী হাদীসটিকে এ আয়াতের সঙ্গে যুক্ত করেননি। সংযোগটা তাবারীর, কাতাদার মাধ্যমে।"
+          },
+          {
+            "en": "Al-Baghawi brings a different narration from Anas through his own chain, which runs through Yazid ar-Raqashi, on the people of the Garden interceding for those they once knew. The fetched text gives it no grading, and nothing here is built on it. None of the fetched tafsirs, then, attaches to 74:48 a hadith that can be quoted under this article's rules. What the reports do show is how the commentators heard the verse: beside a wide hope for believers' intercession, which is what gives its denial to this company its weight.",
+            "bn": "বাগাভী আনাস (রাঃ) থেকে আলাদা একটি বর্ণনা আনেন নিজের সনদে, যা ইয়াযীদ আর-রাকাশীর মধ্য দিয়ে গেছে। বিষয়: জান্নাতবাসীরা তাদের চেনা লোকদের জন্য সুপারিশ করছে। পড়া পাঠে এর কোনো মান নির্ণয় নেই, আর এখানে এর উপর কিছুই দাঁড় করানো হয়নি। ফলে যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই ৭৪:৪৮-এর সঙ্গে এমন কোনো হাদীস যুক্ত করেনি, যা এ প্রবন্ধের নিয়মে উদ্ধৃত করা যায়। তবে বর্ণনাগুলো দেখায়, তাফসীরকারেরা আয়াতটি কীভাবে শুনেছেন: মুমিনদের সুপারিশ নিয়ে প্রশস্ত এক আশার পাশে রেখে। আর সে কারণেই এই দলের জন্য অস্বীকারটা এত ভারী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning to Those Still Here",
+          "bn": "যারা এখনো আছে, তাদের দিকে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di marks what happens next. Having shown the end of those who opposed, Allah turns, he says, with reproach and blame to those who are present. From 74:49 the surah asks what is wrong with them that they turn away from the reminder. The scene in the Fire is not told for its own sake. It is told to people who can still pray, still feed the poor, still leave a conversation that mocks the truth, and still affirm the Day, so that the verdict of 74:48 never becomes theirs.",
+            "bn": "এরপর কী আসে, সা'দী তা চিহ্নিত করেন। বিরোধীদের শেষ পরিণতি দেখিয়ে আল্লাহ, তাঁর ভাষায়, উপস্থিত লোকদের দিকে ফেরেন তিরস্কার আর ভর্ৎসনা নিয়ে। ৭৪:৪৯ থেকে সূরা জিজ্ঞেস করে, তাদের হলো কী যে উপদেশ থেকে মুখ ফিরিয়ে নিচ্ছে? জাহান্নামের দৃশ্যটি শুধু বর্ণনার জন্য বলা হয়নি। বলা হয়েছে তাদের কাছে, যারা এখনো নামায পড়তে পারে, মিসকীনকে খাওয়াতে পারে, সত্যকে নিয়ে ঠাট্টার আসর ছেড়ে উঠে আসতে পারে, প্রতিফল দিবসকে মেনে নিতে পারে। যাতে ৭৪:৪৮-এর রায় কখনো তাদের রায় না হয়।"
+          },
+          {
+            "en": "The verse also corrects a quiet mistake about hope. Intercession is real, and the commentators read this very verse as proof of it. Yet every one of them ties it to something: Allah's approval, His permission, a person able to receive it, tawhid brought to that Day. Hope for intercession is sound when it shapes a life, and empty when it stands in for one. A believer can pray now to be among those whose intercession is accepted and those for whom it is accepted, and live in a way that makes the prayer sincere.",
+            "bn": "আশা নিয়ে এক নীরব ভুলও আয়াতটি শুধরে দেয়। সুপারিশ সত্য, আর তাফসীরকারেরা এই আয়াতকেই তার প্রমাণ হিসেবে পড়েছেন। তবু তাঁদের প্রত্যেকে একে কোনো না কোনো কিছুর সঙ্গে বেঁধেছেন: আল্লাহর সন্তুষ্টি, তাঁর অনুমতি, গ্রহণের যোগ্য একজন মানুষ, সেদিন পর্যন্ত বয়ে আনা তাওহীদ। সুপারিশের আশা খাঁটি, যখন তা জীবনকে গড়ে দেয়। আর তা ফাঁপা, যখন জীবনের জায়গাটাই দখল করে নেয়। একজন মুমিন এখনই দোয়া করতে পারেন, যেন তিনি তাদের একজন হন যাদের সুপারিশ কবুল হয়, এবং যাদের জন্য সুপারিশ কবুল হয়। আর এমনভাবে বাঁচতে পারেন, যাতে সেই দোয়া আন্তরিক হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "74:52": {
     "sections": [
       {
