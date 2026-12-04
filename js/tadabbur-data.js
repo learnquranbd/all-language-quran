@@ -42023,6 +42023,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Repentance is a turning back joined to a mending: return to Allah and set right what was spoiled, for He is Forgiving and Merciful.",
     "lessonBn": "তওবা মানে ফিরে আসা, সঙ্গে শুধরে নেওয়া: আল্লাহর দিকে ফিরে আসুন আর যা নষ্ট হয়েছে তা ঠিক করে নিন, কারণ তিনি ক্ষমাশীল, পরম দয়ালু।"
+  },
+  "3:127": {
+    "reflectionEn": "The sentence began a few verses earlier: Allah helped you at Badr while you were few. Now it gives the reason. He did it to cut off a part of those who disbelieved, or to humble them so that they would turn back disappointed. Either way, the outcome was His. The word for that disappointment, kha'ibin, describes someone whose hope has been cut off, who comes away without what he set out for. An army marched out sure of what it would take and went home with nothing in its hands. It was recited to people still sore from Uhud, a reminder that help does not always look like a rout. Sometimes it is the other side going home empty. Where have I been helped like that, and never noticed?",
+    "reflectionBn": "বাক্যটা শুরু হয়েছিল কয়েক আয়াত আগে: তোমরা যখন সংখ্যায় অল্প ছিলে, আল্লাহ বদরে তোমাদের সাহায্য করেছিলেন। এবার বাক্যটি কারণ জানায়। তিনি তা করেছিলেন কাফিরদের একটি অংশকে কেটে ফেলতে, অথবা তাদের লাঞ্ছিত করতে, যাতে তারা নিরাশ হয়ে ফিরে যায়। যেভাবেই হোক, পরিণতি ছিল তাঁরই হাতে। নিরাশার শব্দটি খায়িবীন। এর অর্থ এমন মানুষ, যার আশা কেটে গেছে, যে যা নিতে বেরিয়েছিল তা না পেয়েই ফিরে এসেছে। একটি বাহিনী নিশ্চিত মনে বেরিয়েছিল কী কী হাতে নেবে, অথচ ফিরল খালি হাতে। আয়াতটি শোনানো হয়েছিল এমন মানুষদের, যাদের গায়ে তখনো উহুদের ব্যথা। তাদের মনে করিয়ে দেওয়া হলো, সাহায্য সবসময় শত্রুর ছত্রভঙ্গ হয়ে পালানোর চেহারায় আসে না। কখনো তা আসে এভাবে যে, ক্ষতি করতে আসা লোকগুলো খালি হাতে বাড়ি ফিরে যায়। এমন সাহায্য আমি কোথায় কোথায় পেয়েছি, অথচ টেরও পাইনি?",
+    "pointsEn": [
+      "When something goes well for me, whose doing do I believe it to be, and does my gratitude show it?",
+      "Can I name a time when what I feared arrived, failed and went away, and did I count that as help from Allah?",
+      "What plan am I pursuing so confidently that, if it came to nothing, I would go home with my hope cut off?",
+      "Do I hear a verse about a battle long ago as a lesson about Allah's help, or as permission to think badly of the people around me?",
+      "Where is my hope resting today: on the outcome I want, or on the One who decides it?"
+    ],
+    "pointsBn": [
+      "কোনো কিছু ভালোভাবে মিটে গেলে আমি কাকে এর কৃতিত্ব দিই? আর আমার শোকর কি সেটা প্রকাশ করে?",
+      "এমন কোনো সময়ের কথা কি বলতে পারি, যখন যে বিপদের ভয় পাচ্ছিলাম তা এল, ব্যর্থ হলো, চলে গেল? সেটাকে কি আমি আল্লাহর সাহায্য বলে গুনেছি?",
+      "কোন পরিকল্পনার পেছনে আমি এত নিশ্চিন্তে ছুটছি যে তা ভেস্তে গেলে আশা হারিয়ে খালি হাতে ফিরতে হবে?",
+      "বহু আগের এক যুদ্ধের আয়াত শুনে আমি কি আল্লাহর সাহায্যের শিক্ষা নিই, নাকি আশপাশের মানুষ সম্পর্কে খারাপ ধারণা পোষণের অনুমতি খুঁজি?",
+      "আজ আমার আশা কোথায় দাঁড়িয়ে আছে: আমার চাওয়া ফলাফলের উপর, নাকি যিনি ফলাফল স্থির করেন তাঁর উপর?"
+    ],
+    "lessonEn": "Rescue and victory both come from Allah: sometimes He breaks what threatens you, sometimes He simply sends it home empty-handed. Recognise both as His help.",
+    "lessonBn": "উদ্ধার আর বিজয় দুটোই আল্লাহর কাছ থেকে আসে: কখনো তিনি বিপদটাকে ভেঙে দেন, কখনো শুধু খালি হাতে ফিরিয়ে দেন। দুটোকেই তাঁর সাহায্য বলে চিনুন।"
   }
 };
 

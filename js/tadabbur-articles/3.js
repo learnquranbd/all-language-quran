@@ -7127,6 +7127,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:127": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Help Was For",
+          "bn": "সাহায্যটা ছিল কীসের জন্য"
+        },
+        "p": [
+          {
+            "en": "Li-yaqta'a tarafan mina-lladhina kafaru aw yakbitahum fa-yanqalibu kha'ibin: that He might cut off a part of those who disbelieved, or humble them, so that they turn back disappointed. The verse is nine Arabic words, and it opens with li, a particle of purpose: it begins on \"so that\". It names no subject and no occasion; both are carried over from what came before. That makes the first question a grammatical one. Which earlier sentence does this \"so that\" complete?",
+            "bn": "লিইয়াকতাআ তারাফাম মিনাল্লাযীনা কাফারু আও ইয়াকবিতাহুম ফাইয়ানকালিবু খায়িবীন: যাতে তিনি কাফিরদের একটি অংশকে কেটে ফেলেন, অথবা তাদের লাঞ্ছিত করেন, ফলে তারা নিরাশ হয়ে ফিরে যায়। আয়াতটি আরবিতে ৯ শব্দের। শুরু হয়েছে 'লি' দিয়ে, যা উদ্দেশ্য বোঝায়, অর্থাৎ 'যাতে'। এখানে কর্তার নাম নেই, ঘটনারও উল্লেখ নেই; দুটোই এসেছে আগের আয়াতগুলো থেকে। তাই প্রথম প্রশ্নটা ব্যাকরণের: এই 'যাতে' আগের কোন বাক্যটিকে সম্পূর্ণ করছে?"
+          },
+          {
+            "en": "Al-Qurtubi gives three answers. The arrangement of the verse, he says, is \"Allah helped you at Badr, so that He might cut off\", joining it to 3:123. It has also been said that the meaning is \"victory is only from Allah, so that He might cut off\", joining it to 3:126. And it may attach to \"He will reinforce you\": He reinforces you in order to cut off. At-Tabari's own paraphrase takes the first: Allah helped you at Badr to destroy a party of the disbelievers by the sword, or to disgrace them through the failure of their hope.",
+            "bn": "কুরতুবী তিনটি উত্তর দেন। তাঁর মতে আয়াতের বিন্যাস এমন: 'আল্লাহ বদরে তোমাদের সাহায্য করেছিলেন, যাতে তিনি কেটে ফেলেন', অর্থাৎ এটি ৩:১২৩-এর সঙ্গে যুক্ত। আবার বলা হয়েছে, অর্থ হলো: 'বিজয় কেবল আল্লাহর কাছ থেকে, যাতে তিনি কেটে ফেলেন', অর্থাৎ যুক্ত ৩:১২৬-এর সঙ্গে। আবার 'তিনি তোমাদের সাহায্যে বাহিনী পাঠাবেন' কথাটির সঙ্গেও যুক্ত হতে পারে: তিনি বাহিনী পাঠান কেটে ফেলার জন্য। তাবারী নিজের ব্যাখ্যায় প্রথমটি নেন: আল্লাহ বদরে তোমাদের সাহায্য করেছিলেন, যাতে তলোয়ার দিয়ে কাফিরদের একটি দলকে ধ্বংস করেন, অথবা তাদের আশা ব্যর্থ করে তাদের লাঞ্ছিত করেন।"
+          },
+          {
+            "en": "The Muyassar keeps the same line: Allah's help at Badr was to destroy a group of the disbelievers by killing, while whoever escaped went back grieving, his chest tight, with disgrace and shame showing on him. Ma'arif al-Qur'an, reading the passage as a whole, says that from 3:128 the text returns to the main event of Uhud after a brief mention of Badr in between. The reinforcement and the angels belong to the verses before it. This verse begins where they end, with what the help was for.",
+            "bn": "মুয়াসসারও একই পথে চলে: বদরে আল্লাহর সাহায্য ছিল হত্যার মাধ্যমে কাফিরদের একটি দলকে ধ্বংস করার জন্য, আর যে বেঁচে গেল সে ফিরল দুঃখ নিয়ে, বুক সংকুচিত, চেহারায় লাঞ্ছনা আর অপমানের ছাপ। মাআরিফুল কুরআন পুরো অংশটি একসঙ্গে পড়ে বলে, মাঝখানে বদরের সংক্ষিপ্ত উল্লেখের পর ৩:১২৮ থেকে আলোচনা আবার উহুদের মূল ঘটনায় ফেরে। ফেরেশতাদের দিয়ে সাহায্যের কথা আগের আয়াতগুলোর বিষয়। এ আয়াত শুরু হয় সেখান থেকে, যেখানে সেগুলো থেমেছে: সাহায্যটা ছিল কীসের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seventy at Badr, or Uhud's Dead",
+          "bn": "বদরের সত্তর, নাকি উহুদের নিহতরা"
+        },
+        "p": [
+          {
+            "en": "Who was the part cut off? At-Tabari brings Qatadah: Allah cut off a part of the disbelievers on the day of Badr and killed their chiefs, their heads and their leaders in evil; ar-Rabi' says the same. From al-Hasan he relays, on the whole verse: this is the day of Badr; Allah cut off a group of them and a group remained. Ibn Ishaq explains it as cutting off a part of the idolaters by a killing through which He took retribution on them. Al-Qurtubi also gives the Badr reading, from al-Hasan and others.",
+            "bn": "কেটে ফেলা অংশটি কারা? তাবারী কাতাদার বক্তব্য আনেন: বদরের দিন আল্লাহ কাফিরদের একটি অংশকে কেটে ফেলেছিলেন, হত্যা করেছিলেন তাদের সর্দার, প্রধান আর অন্যায়ের নেতাদের। রাবী'ও একই কথা বলেন। হাসান থেকে তিনি পুরো আয়াত সম্পর্কে বর্ণনা করেন: এটা বদরের দিন; আল্লাহ তাদের একদলকে কেটে ফেললেন, আর একদল রয়ে গেল। ইবন ইসহাকের ব্যাখ্যায় এর অর্থ হত্যার মাধ্যমে মুশরিকদের একটি অংশকে কেটে ফেলা, যার দ্বারা তিনি তাদের থেকে প্রতিশোধ নিলেন। কুরতুবীও হাসান ও অন্যদের সূত্রে বদরের ব্যাখ্যাটি দেন।"
+          },
+          {
+            "en": "The other reading belongs to as-Suddi. At-Tabari introduces it as the view of others, who join the verse to \"victory is only from Allah\" and say it means those killed at Uhud. As-Suddi says Allah mentioned the idolaters killed at Uhud, and they were eighteen men, in this verse, and then mentioned the martyrs with \"Do not think of those killed in Allah's way as dead\" (3:169). Al-Qurtubi relays the same from as-Suddi, with the same number.",
+            "bn": "অন্য ব্যাখ্যাটি সুদ্দীর। তাবারী এটাকে 'অন্যদের' মত হিসেবে আনেন, যারা আয়াতটিকে 'বিজয় কেবল আল্লাহর কাছ থেকে' কথাটির সঙ্গে যুক্ত করেন এবং বলেন, এর দ্বারা উদ্দেশ্য উহুদে নিহতরা। সুদ্দী বলেন, এ আয়াতে আল্লাহ উহুদে নিহত মুশরিকদের কথা বলেছেন, তারা ছিল আঠারো জন। এরপর তিনি শহীদদের কথা বলেছেন: 'আল্লাহর পথে যারা নিহত হয়েছে, তাদের মৃত মনে কোরো না' (৩:১৬৯)। কুরতুবীও সুদ্দী থেকে একই কথা একই সংখ্যাসহ বর্ণনা করেন।"
+          },
+          {
+            "en": "Al-Baghawi gives numbers to both. At Badr, seventy of their leaders and nobles were killed and seventy captured. Then: whoever applies the verse to the battle of Uhud, sixteen of them were killed that day, and the upper hand was the Muslims' until they went against the command of the Messenger ﷺ, and it turned against them. So the Uhud count is eighteen in as-Suddi's report and sixteen in al-Baghawi's wording. Neither count is settled here; both readings stand as the commentators left them.",
+            "bn": "বাগাভী দুই ব্যাখ্যাতেই সংখ্যা দেন। বদরে তাদের নেতা ও অভিজাতদের সত্তর জন নিহত আর সত্তর জন বন্দি হয়েছিল। এরপর তিনি বলেন: কেউ যদি আয়াতটিকে উহুদের যুদ্ধের ক্ষেত্রে ধরে, সেদিন তাদের ষোলো জন নিহত হয়েছিল, আর রাসূল ﷺ-এর নির্দেশের বিরুদ্ধে যাওয়ার আগ পর্যন্ত বিজয় মুসলিমদের দিকেই ছিল, তারপর পাল্লা উল্টে যায়। তাহলে উহুদের সংখ্যা সুদ্দীর বর্ণনায় আঠারো, আর বাগাভীর ভাষ্যে ষোলো। এখানে কোনো সংখ্যাকেই চূড়ান্ত ধরা হচ্ছে না; দুটো ব্যাখ্যাই থাকুক, তাফসীরকারেরা যেভাবে রেখে গেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Band, a Pillar, a Flank",
+          "bn": "একটি দল, একটি খুঁটি, একটি পার্শ্ব"
+        },
+        "p": [
+          {
+            "en": "Taraf ordinarily means an edge. At-Tabari says that here it means a party, a band of people. Ibn Kathir glosses the phrase as \"to destroy a community\", and al-Baghawi as \"so that He might destroy a group of those who disbelieved\"; al-Qurtubi adds the means in two words: by killing. Al-Baghawi then relays as-Suddi with a sharper image: to demolish one of the pillars of shirk, by killing and by capture.",
+            "bn": "তারাফ শব্দের সাধারণ অর্থ কিনারা বা প্রান্ত। তাবারী বলেন, এখানে এর অর্থ একটি দল, কিছু মানুষ। ইবন কাসীর বাক্যাংশটির ব্যাখ্যা দেন 'একটি জনগোষ্ঠীকে ধ্বংস করা', আর বাগাভী বলেন 'যাতে তিনি কাফিরদের একটি দলকে ধ্বংস করেন'। কুরতুবী মাধ্যমটা জুড়ে দেন দুই শব্দে: হত্যার মাধ্যমে। এরপর বাগাভী সুদ্দী থেকে আরও তীক্ষ্ণ একটি ছবি আনেন: শিরকের খুঁটিগুলোর একটিকে ভেঙে ফেলা, হত্যা ও বন্দির মাধ্যমে।"
+          },
+          {
+            "en": "As-Sa'di widens it. A taraf is a side of them and one of their supports, cut by killing, by capture, by taking a land or by seizing wealth, so that the believers grow stronger and the disbelievers are humbled. His reason: their resistance and their war on Islam are made of their persons, their weapons, their wealth and their land, so cutting any of these removes part of their strength. On his reading, the part cut off can be whatever the hostility stood on, not only men.",
+            "bn": "সা'দী অর্থটাকে আরও বিস্তৃত করেন। তারাফ মানে তাদের একটি দিক, তাদের খুঁটিগুলোর একটি। তা কাটা পড়ে হত্যায়, বন্দিত্বে, কোনো ভূখণ্ড দখলে অথবা সম্পদ গনীমত হিসেবে পাওয়ায়। এতে মু'মিনরা শক্তিশালী হয়, কাফিররা হীন হয়। তাঁর যুক্তি: ইসলামের বিরুদ্ধে তাদের প্রতিরোধ ও যুদ্ধ গড়ে ওঠে তাদের লোকজন, অস্ত্র, সম্পদ আর ভূমি দিয়ে। তাই এর যেকোনোটি থেকে কিছু কাটা পড়লে তাদের শক্তির একটা অংশ চলে যায়। তাঁর পাঠে কেটে ফেলা অংশ শুধু মানুষ নয়; শত্রুতা যার উপর দাঁড়িয়ে ছিল, তার যেকোনোটিই হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yakbitahum, Glossed Many Ways",
+          "bn": "ইয়াকবিতাহুম: নানা ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The second outcome is aw yakbitahum. Ibn Kathir: to disgrace them and send them back with their rage, since they did not get from you what they wanted. At-Tabari: to disgrace them by the failure of what they hoped for, which was victory over you; Qatadah, in his chain, says simply \"to disgrace them\". At-Tabari adds that it has been said to mean \"to throw them down on their faces\", and that someone reported hearing Arabs say kabatahu-llahu li-wajhihi, Allah threw him on his face.",
+            "bn": "দ্বিতীয় পরিণতি: আও ইয়াকবিতাহুম। ইবন কাসীর বলেন: তাদের লাঞ্ছিত করা এবং তাদের ক্রোধসহ ফিরিয়ে দেওয়া, কারণ তারা তোমাদের কাছ থেকে যা চেয়েছিল তা পায়নি। তাবারী বলেন: তারা যে আশা করেছিল, অর্থাৎ তোমাদের উপর বিজয়, তা ব্যর্থ করে তাদের লাঞ্ছিত করা। তাঁর সূত্রে কাতাদা সংক্ষেপে বলেন: 'তাদের লাঞ্ছিত করা'। তাবারী আরও জানান, কেউ কেউ এর অর্থ বলেছেন 'তাদের মুখ থুবড়ে ফেলে দেওয়া'। একজন বলেছেন, তিনি আরবদের বলতে শুনেছেন 'কাবাতাহুল্লাহু লিওয়াজহিহি', অর্থাৎ আল্লাহ তাকে মুখের উপর ফেলে দিলেন।"
+          },
+          {
+            "en": "Al-Baghawi lists the views with names. Al-Kalbi: to rout them. Yaman: to throw them on their faces. As-Suddi: to curse them. Abu 'Ubaydah: to destroy them. It has also been said: to grieve them, the makbut being one who grieves; and also: to humble them with failure. Al-Qurtubi gives grief as the meaning, yakbitahum being yahzunuhum, and al-makbut the grieved. He follows it with a short report, introduced only with \"it is narrated\", about a grieving boy; it has no source, and it is not used here.",
+            "bn": "বাগাভী নামসহ মতগুলো সাজিয়ে দেন। কালবী: তাদের পরাজিত করে তাড়িয়ে দেওয়া। ইয়ামান: তাদের মুখ থুবড়ে ফেলা। সুদ্দী: তাদের অভিশপ্ত করা। আবু উবায়দা: তাদের ধ্বংস করা। আরও বলা হয়েছে: তাদের দুঃখিত করা, আর মাকবূত মানে দুঃখী। আরও বলা হয়েছে: ব্যর্থতা দিয়ে তাদের লাঞ্ছিত করা। কুরতুবী অর্থ ধরেন দুঃখ: ইয়াকবিতাহুম মানে ইয়াহযুনুহুম, আর মাকবূত মানে দুঃখগ্রস্ত। এরপর তিনি শুধু 'বর্ণিত আছে' বলে দুঃখী এক বালকের বিষয়ে একটি ছোট বর্ণনা আনেন। এর কোনো সূত্র তিনি দেননি, তাই এখানে তা নেওয়া হয়নি।"
+          },
+          {
+            "en": "The glosses do not cancel one another. Rout, disgrace, grief, a curse and a fall on the face can all describe an army that came for victory and left without it. The commentators were naming different sides of one defeat: the body thrown down, the name shamed, the heart heavy. That is why at-Tabari, after giving the face-down sense, still writes his own summary with disgrace and failed hope.",
+            "bn": "ব্যাখ্যাগুলো একটি আরেকটিকে বাতিল করে না। পরাজিত হয়ে পালানো, লাঞ্ছনা, দুঃখ, অভিশাপ, মুখ থুবড়ে পড়া: সবই এমন এক বাহিনীর বর্ণনা হতে পারে, যারা বিজয়ের আশায় এসে খালি হাতে ফিরেছে। তাফসীরকারেরা একই পরাজয়ের ভিন্ন ভিন্ন দিকের নাম দিচ্ছিলেন: দেহ মাটিতে পড়া, নাম কলঙ্কিত হওয়া, মন ভারী হওয়া। এ কারণেই তাবারী মুখ থুবড়ে পড়ার অর্থটি উল্লেখ করার পরও নিজের সারকথা লেখেন লাঞ্ছনা আর ব্যর্থ আশা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grief That Burns the Liver",
+          "bn": "কলিজা পোড়ানো দুঃখ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both report, from some linguists, that the word was originally yakbiduhum, from kabid, the liver: grief and rage strike them in their livers. The dal became ta', they say, as in sabata ra'sahu and sabadahu, both meaning he shaved his head. Al-Qurtubi adds that Abu Mijlaz recited it as aw yakbidahum, with dal. He gathers the idiom behind it: the Arabs say grief has burned his liver, and enmity has burned his liver, and they call an enemy black of liver, as in a line of al-A'sha, the livers having blackened in the heat of hatred.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই কিছু ভাষাবিদের বরাতে জানান, শব্দটির মূল ছিল ইয়াকবিদুহুম, কাবিদ থেকে, যার অর্থ কলিজা: দুঃখ আর ক্রোধ তাদের কলিজায় গিয়ে আঘাত করে। তাঁদের মতে 'দাল' বদলে 'তা' হয়েছে, যেমন সাবাতা রা'সাহু আর সাবাদাহু, দুটোরই অর্থ সে মাথা মুণ্ডন করল। কুরতুবী আরও জানান, আবু মিজলায এটি 'দাল' দিয়ে পড়েছেন: আও ইয়াকবিদাহুম। এর পেছনের বাগধারাও তিনি জড়ো করেন। আরবরা বলে, দুঃখ তার কলিজা পুড়িয়ে দিয়েছে, শত্রুতা তার কলিজা পুড়িয়ে দিয়েছে। শত্রুকে তারা বলে কালো কলিজার লোক, যেমন আ'শার একটি পঙক্তিতে আছে; ঘৃণার তাপে পুড়ে কলিজাগুলো যেন কালো হয়ে গেছে।"
+          },
+          {
+            "en": "Then the last word. Al-Qurtubi defines al-kha'ib as someone whose hope is cut off: khaba is said of someone who did not get what he sought, and al-khiyab is a firestick that gives no spark. Ibn Kathir: they return without obtaining what they hoped. Ibn Ishaq, in at-Tabari, says those who survived went back a broken, routed band, disappointed, having gained nothing of what they had hoped. The army had struck its flint, and it would not light.",
+            "bn": "তারপর শেষ শব্দটি। কুরতুবী খায়িবের সংজ্ঞা দেন: যার আশা কেটে গেছে। যে যা চেয়েছিল তা পায়নি, তার বেলায় বলা হয় 'খাবা'। আর 'খিয়াব' হলো এমন আগুন জ্বালানোর কাঠি, যা ঘষলেও স্ফুলিঙ্গ দেয় না। ইবন কাসীর বলেন: তারা যা আশা করেছিল তা না পেয়েই ফিরে যায়। তাবারীর সূত্রে ইবন ইসহাক বলেন, যারা বেঁচে গিয়েছিল তারা ফিরেছিল ভাঙাচোরা, পরাজিত এক দল হয়ে, নিরাশ অবস্থায়, যা আশা করেছিল তার কিছুই না পেয়ে। বাহিনীটি চকমকি ঠুকেছিল, কিন্তু আগুন জ্বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Outcomes, Never a Third",
+          "bn": "দুই পরিণতি, তৃতীয়টি নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse as a map of help. Allah's help to His believing servants, he says, comes for one of two things: either a part of the disbelievers is cut off, or they come with their strength and numbers, eager for the Muslims and spending their powers and wealth on it, and Allah gives the believers victory and sends them back disappointed, with loss, sorrow and regret. Then he appeals to experience: reflect on what actually happens, and you will see Allah's help for the believers turning between these two and never leaving them, victory over the enemy or the enemy let down.",
+            "bn": "সা'দী আয়াতটিকে সাহায্যের এক মানচিত্র হিসেবে পড়েন। তিনি বলেন, মু'মিন বান্দাদের প্রতি আল্লাহর সাহায্য আসে দুটি বিষয়ের একটির জন্য। হয় কাফিরদের একটি অংশ কেটে ফেলা হয়; নয়তো তারা শক্তি আর সংখ্যার জোরে মুসলিমদের উপর লোভ নিয়ে আসে, এর পেছনে নিজেদের শক্তি আর সম্পদ ঢেলে দেয়, তখন আল্লাহ মু'মিনদের বিজয় দেন এবং তাদের নিরাশ করে ফিরিয়ে দেন, ক্ষতি, দুঃখ আর আফসোস নিয়ে। এরপর তিনি বাস্তবতার দিকে ইশারা করেন: বাস্তবে যা ঘটে তা নিয়ে ভাবলে দেখবে, মু'মিনদের প্রতি আল্লাহর সাহায্য এই দুইয়ের মধ্যেই ঘোরে, এর বাইরে যায় না: হয় শত্রুর উপর বিজয়, নয়তো শত্রুর ব্যর্থতা।"
+          },
+          {
+            "en": "Ibn Kathir makes the same point from the other end. Allah commanded fighting for the wisdom it holds in every outcome, and so He mentioned all the possible cases for the disbelievers who fight. The list does not end in 3:127. The sentence runs on into 3:128 with two more, \"or He turns to them or punishes them\", which Ibn Kathir's abridged commentary calls the rest of the consequences.",
+            "bn": "ইবন কাসীর একই কথা বলেন অন্য দিক থেকে। প্রতিটি পরিণতিতে যে হিকমত আছে, সে জন্যই আল্লাহ যুদ্ধের নির্দেশ দিয়েছেন, আর তাই যুদ্ধরত কাফিরদের সম্ভাব্য সব অবস্থার কথা তিনি উল্লেখ করেছেন। তালিকাটি ৩:১২৭-এ শেষ হয় না। বাক্যটি গড়িয়ে যায় ৩:১২৮-এ, আরও দুটি সম্ভাবনা নিয়ে: 'অথবা তিনি তাদের তাওবা কবুল করবেন, অথবা তাদের শাস্তি দেবেন'। ইবন কাসীরের সংক্ষিপ্ত তাফসীর এগুলোকে বলে বাকি পরিণতিগুলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Decision Stays With Allah",
+          "bn": "সিদ্ধান্ত আল্লাহরই হাতে"
+        },
+        "p": [
+          {
+            "en": "Because the sentence continues, the hadiths reported on 3:128 stand close to this verse, though they concern the next one. Ibn Kathir cites several. One is in Sahih al-Bukhari (4069); from its Arabic: Salim reported from his father that he heard the Messenger of Allah ﷺ, when he raised his head from bowing in the last rak'ah of Fajr, say, \"O Allah, curse so-and-so, so-and-so and so-and-so,\" after he had said, \"Allah hears whoever praises Him; our Lord, and Yours is the praise.\" So Allah revealed \"Not for you is anything of the matter\" up to \"for indeed they are wrongdoers\".",
+            "bn": "বাক্যটি যেহেতু চলতে থাকে, ৩:১২৮ সম্পর্কে বর্ণিত হাদীসগুলো এ আয়াতের খুব কাছে এসে দাঁড়ায়, যদিও সেগুলো পরের আয়াতের। ইবন কাসীর কয়েকটি উল্লেখ করেন। একটি আছে সহীহ বুখারীতে (৪০৬৯), আরবি পাঠ থেকে: সালিম তাঁর পিতা থেকে বর্ণনা করেন, তিনি আল্লাহর রাসূল ﷺ-কে ফজরের শেষ রাকআতে রুকু থেকে মাথা তোলার সময় 'সামিআল্লাহু লিমান হামিদাহ, রাব্বানা ওয়া লাকাল হামদ' বলার পর বলতে শুনেছেন: 'হে আল্লাহ, অমুক, অমুক ও অমুককে লা'নত করুন।' তখন আল্লাহ নাযিল করলেন: 'এ বিষয়ে তোমার কিছুই করার নেই', থেকে 'নিশ্চয় তারা যালিম' পর্যন্ত।"
+          },
+          {
+            "en": "Ibn Kathir also cites Anas's report about the wound the Prophet ﷺ received at Uhud, from al-Bukhari and from Muslim, as another occasion given for 3:128. Those reports, and how they relate, belong to that verse. What they show here is the frame: whether a people is cut off, sent home, turned to in mercy or punished, the decision is Allah's alone. Ibn Ishaq's gloss, which Ibn Kathir quotes, says no part of the decision about Allah's servants belongs to the Prophet ﷺ except what Allah commands him.",
+            "bn": "ইবন কাসীর উহুদে নবী ﷺ-এর আহত হওয়া নিয়ে আনাসের বর্ণনাও উল্লেখ করেন, বুখারী ও মুসলিম থেকে, ৩:১২৮ নাযিলের আরেকটি প্রেক্ষাপট হিসেবে। সেসব বর্ণনা এবং সেগুলোর পারস্পরিক সম্পর্ক ওই আয়াতের আলোচনার বিষয়। এখানে সেগুলো যা দেখায় তা হলো কাঠামোটা: কোনো সম্প্রদায় কেটে ফেলা হবে, খালি হাতে ফেরত পাঠানো হবে, তাদের প্রতি দয়া করে তাওবা কবুল হবে, নাকি শাস্তি হবে, সে সিদ্ধান্ত কেবল আল্লাহর। ইবন কাসীর ইবন ইসহাকের যে ব্যাখ্যা উদ্ধৃত করেন, তাতে বলা হয়েছে, আল্লাহর বান্দাদের ব্যাপারে সিদ্ধান্তের কোনো অংশ নবী ﷺ-এর নয়, আল্লাহ তাঁকে যা নির্দেশ দেন তা ছাড়া।"
+          },
+          {
+            "en": "This verse describes what happened at Badr, and on one reading at Uhud, to an army that had marched against the Prophet ﷺ and his companions. It records a past event and the wisdom Allah gave for it. It licenses nothing against any living person or community, and it gives no one a warrant to decide who today should be \"cut off\". The very next verse places even that decision with Allah, beyond the Prophet ﷺ himself, and one of the possibilities it names is that He turns to them in mercy.",
+            "bn": "এ আয়াত বর্ণনা করে বদরে, আর এক ব্যাখ্যা অনুযায়ী উহুদে, এমন এক বাহিনীর সঙ্গে কী ঘটেছিল, যারা নবী ﷺ ও তাঁর সাহাবীদের বিরুদ্ধে যুদ্ধ করতে এসেছিল। এটি অতীতের একটি ঘটনা এবং তার পেছনে আল্লাহর জানানো হিকমতের বিবরণ। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না, আর আজ কাকে 'কেটে ফেলা' উচিত, তা ঠিক করার অধিকারও কাউকে দেয় না। ঠিক পরের আয়াতটি সেই সিদ্ধান্তকে নবী ﷺ-এর হাতেও না রেখে আল্লাহর কাছে রাখে, আর এর একটি সম্ভাবনা হলো, তিনি দয়া করে তাদের তাওবা কবুল করবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Hope Comes Home Empty",
+          "bn": "আশা যখন খালি হাতে ফেরে"
+        },
+        "p": [
+          {
+            "en": "Read slowly, the verse widens what counts as help. The believers listening after Uhud had seen losses. They are reminded that at Badr help came in two shapes: a part of the enemy cut off, and the rest sent home without what they had come for. In an ordinary life the second shape is easy to miss. A harm that was threatened and then simply did not happen leaves nothing to celebrate. A rumour fades, a dispute falls away, a danger turns back at the door. Such moments deserve to be named for what they were.",
+            "bn": "ধীরে পড়লে দেখা যায়, আয়াতটি সাহায্যের সংজ্ঞাকে প্রশস্ত করে। উহুদের পর যে মু'মিনরা এ আয়াত শুনছিলেন, তারা ক্ষতি দেখেছিলেন। তাদের মনে করিয়ে দেওয়া হলো, বদরে সাহায্য এসেছিল দুই রূপে: শত্রুর একটি অংশ কেটে ফেলা, আর বাকিদের খালি হাতে ফেরত পাঠানো। সাধারণ জীবনে দ্বিতীয় রূপটি সহজেই চোখ এড়িয়ে যায়। যে ক্ষতির হুমকি এসেছিল অথচ ঘটেনি, তা উদযাপনের মতো কোনো চিহ্ন রেখে যায় না। একটা গুজব মিলিয়ে যায়, একটা বিবাদ থেমে যায়, একটা বিপদ দরজা থেকে ফিরে যায়। এমন মুহূর্তগুলোকে তাদের আসল নামে চেনা উচিত।"
+          },
+          {
+            "en": "The verse also turns a question on the reader. A kha'ib is someone whose hope was cut off because it rested on an outcome. An army hoped for spoils; a person can hang hope on a plan in the same way. The previous verse named the safer place: victory is only from Allah, the Exalted in Might, the Wise. Hope placed there is not cut off when a plan fails, because it never depended on the plan. A believer can ask Allah never to be among those who return disappointed, and to recognise His help when it comes in a shape no one expected.",
+            "bn": "আয়াতটি পাঠকের দিকেও একটা প্রশ্ন ফিরিয়ে দেয়। খায়িব সেই মানুষ, যার আশা কেটে গেছে, কারণ তা দাঁড়িয়ে ছিল কোনো একটা ফলাফলের উপর। একটি বাহিনী গনীমতের আশা করেছিল; একজন মানুষও একইভাবে কোনো পরিকল্পনার উপর আশা ঝুলিয়ে রাখতে পারে। আগের আয়াতই নিরাপদ জায়গাটির নাম দিয়েছে: বিজয় কেবল আল্লাহর কাছ থেকে, যিনি পরাক্রমশালী, প্রজ্ঞাময়। সেখানে রাখা আশা পরিকল্পনা ব্যর্থ হলেও কেটে যায় না, কারণ তা কখনো পরিকল্পনার উপর নির্ভর করেনি। একজন মু'মিন আল্লাহর কাছে চাইতে পারেন, তিনি যেন কখনো নিরাশ হয়ে ফেরা লোকদের দলে না পড়েন, আর আল্লাহর সাহায্য যখন অপ্রত্যাশিত রূপে আসে, তখনো যেন তা চিনতে পারেন।"
+          }
+        ]
+      }
+    ]
+  },
   "3:130-132": {
     "sections": [
       {
