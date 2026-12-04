@@ -1775,6 +1775,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "68:34": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words After the Loss",
+          "bn": "ক্ষতির পরে ছয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Inna lil-muttaqina 'inda rabbihim jannati an-na'im: indeed, for the righteous, with their Lord, are the Gardens of Pleasure. Six Arabic words follow straight on from the story of the garden, which runs from 68:17 to 68:33 and is treated in the articles on those verses. That story closed on two punishments, the one that fell on the garden and the greater one of the Hereafter. This verse does not add a third warning. It turns to a reward, and it names that reward with the very word the story was built on: jannah, a garden.",
+            "bn": "ইন্না লিল মুত্তাকীনা ইনদা রব্বিহিম জান্নাতিন নাঈম: নিশ্চয়ই মুত্তাকীদের জন্য তাদের রবের কাছে আছে নিয়ামতে ভরা জান্নাত। আরবিতে মাত্র ছয়টি শব্দ। এর ঠিক আগে শেষ হয়েছে বাগানের কাহিনি, যা চলেছে ৬৮:১৭ থেকে ৬৮:৩৩ পর্যন্ত, আর সেসব আয়াতের প্রবন্ধে তার আলোচনা আছে। কাহিনিটা থেমেছিল দুই শাস্তির কথায়। একটা নেমেছিল বাগানের উপর, আরেকটা আখিরাতের, যা আরও বড়। এ আয়াত তৃতীয় কোনো সতর্কবাণী যোগ করে না। সে ফিরে যায় পুরস্কারের দিকে। আর সেই পুরস্কারের নাম দেয় ঠিক সেই শব্দে, যার উপর পুরো কাহিনি দাঁড়িয়ে ছিল: জান্নাত, বাগান।"
+          },
+          {
+            "en": "Ibn Kathir states the link in a single sentence. When Allah had mentioned the state of the people of the worldly garden, and the retribution that struck them in it when they disobeyed Him and went against His command, He made clear that whoever feared Him and obeyed Him has, in the abode of the Hereafter, the Gardens of Pleasure. Al-Baghawi's note is shorter still: then He told of what He has with Him for the righteous, and he quotes the verse. Both read it against what came just before it, as the other side of one account.",
+            "bn": "ইবন কাসীর যোগসূত্রটা বলে দেন এক বাক্যে। দুনিয়ার বাগানের মালিকদের অবস্থা আল্লাহ বর্ণনা করলেন। তারা তাঁর নাফরমানি করেছিল, তাঁর হুকুমের বিরুদ্ধে গিয়েছিল, আর সেখানেই তাদের উপর শাস্তি নেমেছিল। এরপর তিনি স্পষ্ট করলেন, যে তাঁকে ভয় করে আর তাঁর আনুগত্য করে, আখিরাতের ঘরে তার জন্য আছে নিয়ামতে ভরা জান্নাত। বাগাভীর কথা আরও ছোট: এরপর মুত্তাকীদের জন্য তাঁর কাছে যা আছে, তিনি তার খবর দিলেন। তারপর তিনি আয়াতটি উদ্ধৃত করেন। দুজনেই আয়াতটিকে পড়েন ঠিক আগের অংশের পাশে রেখে, একই হিসাবের অন্য পিঠ হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Garden, Then Gardens",
+          "bn": "এক বাগান, তারপর বহু বাগান"
+        },
+        "p": [
+          {
+            "en": "The story in 68:17 speaks of ashab al-jannah, the owners of the garden, in the singular. Here the word returns as jannat, gardens, in the plural. Ibn Kathir describes them with three negations: gardens that do not perish, that do not run empty, and whose pleasure does not come to an end. A reader who has just followed the story can lay those three beside it. The brothers' garden was struck in one night, its fruit was gone by morning, and whatever good it had held for them was finished.",
+            "bn": "৬৮:১৭ আয়াতের কাহিনিতে আছে আসহাবুল জান্নাহ, বাগানের মালিকেরা। সেখানে বাগান একটাই, শব্দটা একবচন। এখানে শব্দটা ফিরে এসেছে বহুবচনে, জান্নাত। ইবন কাসীর এ জান্নাতের পরিচয় দেন তিনটি না-বাচক কথায়: তা ধ্বংস হয় না, খালি হয়ে যায় না, আর তার নিয়ামত কখনো শেষ হয় না। কাহিনিটা সবে পড়ে আসা পাঠক এ তিনটি কথা তার পাশে রেখে দেখতে পারেন। ভাইদের বাগানে আঘাত এসেছিল এক রাতে। সকাল হতেই ফল উধাও। আর তাদের জন্য সেখানে যত কল্যাণ ছিল, সব শেষ।"
+          },
+          {
+            "en": "Al-Qurtubi makes the contrast with the world explicit. In the Hereafter, he says, the righteous have gardens in which there is nothing but pure enjoyment, at-tana'um al-khalis, not mixed with anything that spoils it, as the gardens of this world are mixed. He opens his note by saying that the verse's words have already been discussed earlier in his work, and so he moves straight to this point. Put in everyday terms, a garden here can be beautiful and still bring worry, labour and the fear of losing it. On his reading, the promised gardens hold nothing of that kind.",
+            "bn": "দুনিয়ার সঙ্গে তুলনাটা কুরতুবী খোলাখুলি বলেন। তাঁর ভাষায়, আখিরাতে মুত্তাকীদের জন্য এমন জান্নাত, যেখানে খাঁটি সুখ ছাড়া আর কিছু নেই। সেই সুখে এমন কিছু মেশে না যা তাকে তেতো করে দেয়, যেমনটা দুনিয়ার বাগানে মেশে। নোটের শুরুতেই তিনি বলে নেন, আয়াতের শব্দগুলো নিয়ে আগেই আলোচনা হয়ে গেছে। তাই তিনি সরাসরি এ কথায় চলে আসেন। রোজকার ভাষায় বললে, এখানকার বাগান সুন্দর হয়েও সঙ্গে আনতে পারে দুশ্চিন্তা, খাটুনি আর হারানোর ভয়। তাঁর ব্যাখ্যায়, ওয়াদা করা জান্নাতে এমন কিছুই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shielded From What, and How",
+          "bn": "কিসের থেকে, কীভাবে বাঁচা"
+        },
+        "p": [
+          {
+            "en": "Lil-muttaqin: for the righteous, more literally those who guard themselves. The commentators say what they guard against and how. At-Tabari: those who guarded against Allah's punishment by performing His obligations and avoiding acts of disobedience to Him. The Muyassar is close to him in sense: those who guarded against Allah's punishment by doing what He commanded them and leaving what He forbade them. In both, taqwa is a shield against punishment, and the shield is made of two things done in practice, a duty carried out and a wrong left alone.",
+            "bn": "লিল মুত্তাকীন: মুত্তাকীদের জন্য। শব্দে শব্দে ধরলে, যারা নিজেদের বাঁচিয়ে চলে। কিসের থেকে আর কীভাবে বাঁচে, তাফসীরকারেরা তা বলে দেন। তাবারী বলেন, যারা আল্লাহর ফরজগুলো আদায় করে আর তাঁর নাফরমানি এড়িয়ে তাঁর শাস্তি থেকে নিজেদের বাঁচিয়েছে। মুয়াসসারের অর্থও কাছাকাছি: আল্লাহ যা হুকুম করেছেন তা করে আর যা নিষেধ করেছেন তা ছেড়ে যারা তাঁর শাস্তি থেকে বেঁচে থেকেছে। দুই ব্যাখ্যাতেই তাকওয়া শাস্তির সামনে এক ঢাল। আর সেই ঢাল তৈরি হয় হাতে-কলমে করা দুটি কাজে: দায়িত্ব পালন, আর অন্যায় থেকে দূরে থাকা।"
+          },
+          {
+            "en": "As-Sa'di names a different object. He speaks of what Allah has prepared for al-muttaqina lil-kufri wal-ma'asi, those who guard themselves against disbelief and sins. Here what is avoided is not first the punishment but the things that lead to it. Ibn Kathir, in the sentence already quoted, names the One who is feared: liman ittaqahu wa ata'ahu, for whoever feared Him and obeyed Him. These are not rival readings. One looks at the consequence, one at the cause, one at the Lord Himself, and each joins the fear to obedience.",
+            "bn": "সা'দী অন্য একটা দিক সামনে আনেন। তিনি বলেন সেই নিয়ামতের কথা, যা আল্লাহ তৈরি রেখেছেন তাদের জন্য, যারা কুফর আর গুনাহ থেকে নিজেদের বাঁচিয়ে চলে। এখানে প্রথমে শাস্তি এড়ানোর কথা আসেনি। এসেছে সেসব জিনিস এড়ানোর কথা, যা শাস্তির দিকে টেনে নেয়। ইবন কাসীর আগে উদ্ধৃত বাক্যে নাম নেন খোদ তাঁর, যাঁকে ভয় করা হয়: যে তাঁকে ভয় করে আর তাঁর আনুগত্য করে। এগুলো পরস্পরবিরোধী মত নয়। একজন তাকান পরিণামের দিকে, একজন কারণের দিকে, আরেকজন রবের দিকে। আর প্রত্যেকেই ভয়ের সঙ্গে আনুগত্যকে জুড়ে দেন।"
+          },
+          {
+            "en": "That joining matters in this passage. The owners of the garden were not short of planning or effort. They swore an oath at night and set out early, and the Qur'an's account of them, treated in the articles on 68:17 to 68:33, turns on what they meant to withhold. The definitions gathered here describe the opposite habit. Taqwa, in every one of them, shows itself in conduct: what is owed is given, and what is forbidden is left, whether or not anyone is watching the gate.",
+            "bn": "এই জুড়ে দেওয়াটা এ অংশে বিশেষ অর্থ বহন করে। বাগানের মালিকদের পরিকল্পনা বা চেষ্টার কোনো ঘাটতি ছিল না। রাতে তারা কসম খেয়েছিল, ভোর না হতেই বেরিয়ে পড়েছিল। আর তাদের নিয়ে কুরআনের বর্ণনা, যার আলোচনা ৬৮:১৭ থেকে ৬৮:৩৩ আয়াতের প্রবন্ধে আছে, ঘুরেছে একটা প্রশ্ন ঘিরে: তারা কী আটকে রাখতে চেয়েছিল। এখানে জড়ো করা সংজ্ঞাগুলো উল্টো অভ্যাসের ছবি আঁকে। প্রতিটিতেই তাকওয়া ধরা দেয় আচরণে। যা পাওনা তা দেওয়া হয়, যা নিষেধ তা ছেড়ে দেওয়া হয়, দরজায় কেউ পাহারা দিক বা না দিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Beside Their Lord",
+          "bn": "রবের কাছে গচ্ছিত"
+        },
+        "p": [
+          {
+            "en": "'Inda rabbihim: with their Lord. The Muyassar places it in time: lahum 'inda rabbihim fi al-akhirah, they have, with their Lord, in the Hereafter. Ibn Kathir's sentence places it in the same abode, fi ad-dar al-akhirah. As-Sa'di places it in a nearness: the righteous have kinds of bliss and sound living fi jiwar akram al-akramin, in the neighbourhood of the Most Generous of the generous. Al-Baghawi's short note uses the same word as the verse: what He has with Him, ma 'indahu, for the righteous.",
+            "bn": "ইনদা রব্বিহিম: তাদের রবের কাছে। মুয়াসসার একে বসান সময়ের মধ্যে: আখিরাতে তাদের রবের কাছে তাদের জন্য আছে। ইবন কাসীরের বাক্যও একে রাখে একই ঘরে, আখিরাতের ঘরে। সা'দী একে দেখেন নৈকট্য হিসেবে। তাঁর ভাষায়, মুত্তাকীরা নানা রকম নিয়ামত আর নিরাপদ জীবন পাবে সবচেয়ে বড় দাতার প্রতিবেশে, আকরামুল আকরামীনের সান্নিধ্যে। বাগাভীর ছোট নোটে আছে আয়াতেরই শব্দ: মুত্তাকীদের জন্য তাঁর কাছে যা আছে।"
+          },
+          {
+            "en": "Set beside the story, the phrase changes who holds the reward. The brothers spoke of their harvest as though its fate were theirs to settle by an early start, and the garden was taken while they slept. These gardens are described as being with their Lord. Nothing in the verse puts them in the keeping of the righteous themselves, to be guarded by a plan or a lock. They are held with Him, and Ibn Kathir has already said that they do not perish. As-Sa'di's phrase adds the warmth of where they are held: near the Most Generous.",
+            "bn": "কাহিনির পাশে রাখলে এ শব্দ বদলে দেয় পুরস্কার কার হাতে থাকে। ভাইয়েরা ফসলের কথা বলেছিল এমনভাবে, যেন ভোরে উঠে গেলেই তার ভাগ্য ঠিক করে ফেলা যায়। আর তারা ঘুমিয়ে থাকতেই বাগানটা চলে গেল। এ জান্নাতের পরিচয় দেওয়া হয়েছে রবের কাছে থাকা জান্নাত বলে। মুত্তাকীরা নিজেরা পাহারা দিয়ে, কৌশল বা তালা দিয়ে তা আগলে রাখবে, এমন কোনো কথা আয়াতে নেই। তা আছে তাঁর কাছে, আর ইবন কাসীর আগেই বলেছেন, তা ধ্বংস হয় না। সা'দীর কথাটা সে জায়গার উষ্ণতাও জানিয়ে দেয়: সবচেয়ে বড় দাতার কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pleasure That Lasts, Unspoiled",
+          "bn": "স্থায়ী, নির্ভেজাল নিয়ামত"
+        },
+        "p": [
+          {
+            "en": "Jannat an-na'im: gardens of pleasure, of bliss. The glosses on an-na'im fall into two groups. The first is about duration. At-Tabari explains the phrase as basatin an-na'im ad-da'im, orchards of lasting bliss. The Muyassar has gardens in which there is an-na'im al-muqim, abiding bliss. Ibn Kathir, as quoted above, says their pleasure does not come to an end. Three commentators, three wordings, and one claim between them: what is given there is not given for a season.",
+            "bn": "জান্নাতুন নাঈম: নিয়ামতের জান্নাত, সুখের বাগান। নাঈম শব্দের ব্যাখ্যাগুলো দুই ভাগে পড়ে। প্রথম ভাগের কথা স্থায়িত্ব। তাবারী শব্দবন্ধটির অর্থ করেন বাসাতীনুন নাঈমিদ দাইম, চিরস্থায়ী নিয়ামতের বাগিচা। মুয়াসসারে আছে এমন জান্নাত, যেখানে আছে আন-নাঈমুল মুকীম, অটল নিয়ামত। ইবন কাসীর, আগে যেমন উদ্ধৃত হয়েছে, বলেন তার নিয়ামত কখনো শেষ হয় না। তিনজন তাফসীরকার, তিন রকম শব্দ, কিন্তু দাবি একটাই: সেখানে যা দেওয়া হয়, তা কোনো এক মৌসুমের জন্য দেওয়া হয় না।"
+          },
+          {
+            "en": "The second group is about quality. Al-Qurtubi, as seen, calls it pure enjoyment with nothing mixed in to spoil it. As-Sa'di speaks of anwa' an-na'im wal-'aysh as-salim, kinds of bliss and a sound life, a life that is whole and free of harm. Neither of them contradicts the first group; they simply describe another side. Taken together, the commentators give the word two edges. The bliss neither ends nor sours, and each of those is exactly what the lost garden could not promise its owners.",
+            "bn": "দ্বিতীয় ভাগের কথা গুণ। কুরতুবী, আগেই দেখা গেছে, একে বলেন খাঁটি সুখ, যাতে নষ্ট করার মতো কিছু মেশে না। সা'দী বলেন নানা রকম নিয়ামত আর আল-আইশুস সালীমের কথা, নিরাপদ জীবন, যে জীবন অটুট আর ক্ষতি থেকে মুক্ত। তাঁদের কেউই প্রথম ভাগের বিরোধিতা করেন না। তাঁরা শুধু আরেকটা দিক দেখান। সব মিলিয়ে তাফসীরকারেরা শব্দটিকে দুই দিক থেকে ধরেন। এ নিয়ামত শেষও হয় না, বিস্বাদও হয় না। আর হারানো বাগান তার মালিকদের ঠিক এ দুটির কোনোটারই নিশ্চয়তা দিতে পারেনি।"
+          },
+          {
+            "en": "At-Tabari's choice of word repays a second look. He glosses jannat with basatin, orchards or gardens of trees, the same kind of place the brothers set out to harvest at dawn. The comparison the verse draws is therefore close. It does not set a garden against something of a wholly different kind. It sets a garden that could be stripped overnight against gardens of the same name that last, and lets the listener weigh one against the other.",
+            "bn": "তাবারীর শব্দ বাছাই আরেকবার দেখার মতো। তিনি জান্নাতের অর্থ করেন বাসাতীন দিয়ে, অর্থাৎ ফলের বাগান, গাছপালার বাগিচা। ঠিক এমন জায়গাতেই ভাইয়েরা ভোরবেলা ফসল কাটতে বেরিয়েছিল। তাই আয়াতের তুলনাটা খুব কাছাকাছি। বাগানের বিপরীতে সম্পূর্ণ ভিন্ন কোনো জিনিস দাঁড় করানো হয়নি। এক রাতেই উজাড় হয়ে যেতে পারে এমন এক বাগানের পাশে রাখা হয়েছে একই নামের এমন বাগান, যা টিকে থাকে। তারপর ওজন করার ভার ছেড়ে দেওয়া হয়েছে শ্রোতার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ranking Carried Over",
+          "bn": "দুনিয়ার ক্রম আখিরাতে টেনে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the setting in which the promise was heard. The leading men of Quraysh, he says, saw how large their share of this world was and how small the Muslims' share. When they heard talk of the Hereafter and of what Allah had promised the believers, they said: if it is true that we will be raised, as Muhammad ﷺ and those with him claim, our state and theirs will be just as it is in this world; and if not that, they will not rise above us or be preferred over us, and the most they can hope for is to equal us.",
+            "bn": "প্রতিশ্রুতিটা কোন পরিবেশে শোনা গিয়েছিল, কুরতুবী তা জানান। কুরাইশের নেতারা দেখত, দুনিয়ায় তাদের ভাগ কত বড়, আর মুসলিমদের ভাগ কত ছোট। আখিরাতের কথা আর মুমিনদের প্রতি আল্লাহর ওয়াদার কথা কানে এলে তারা বলত: মুহাম্মাদ ﷺ আর তাঁর সঙ্গীরা যেমন দাবি করে, সত্যিই যদি আমাদের আবার ওঠানো হয়, তবে আমাদের আর তাদের অবস্থা হবে দুনিয়ার মতোই। তা না হলেও তারা আমাদের ছাড়িয়ে যাবে না, আমাদের উপর মর্যাদাও পাবে না। বড়জোর আমাদের সমান হতে পারবে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes the same claim: they took resurrection for a fiction, and held that even if it came they would receive the same blessings and wealth as here. Ma'arif adds that several verses respond to it, beginning with the question of 68:35, and those questions run on to 68:39. This verse only states the promise that the claim had assumed away. It answers a claim made in the passage; it is not a list sorting who today is righteous. It licenses nothing against any living person or community, and a reader holds it first as a hope for himself.",
+            "bn": "মাআরিফুল কুরআনও একই দাবির কথা বলে। তারা পুনরুত্থানকে মনে করত বানানো গল্প। আর ভাবত, যদি তা ঘটেও, তবু এখানকার মতোই নিয়ামত আর সম্পদ তারা সেখানেও পাবে। মাআরিফ আরও বলে, এ দাবির জবাব দিয়েছে কয়েকটি আয়াত, শুরু ৬৮:৩৫ আয়াতের প্রশ্ন দিয়ে। সে প্রশ্নগুলো চলেছে ৬৮:৩৯ পর্যন্ত। এ আয়াত শুধু সেই ওয়াদাটা জানিয়ে দেয়, যা দাবিটা ধরে নিয়েছিল নেই বলে। আয়াতটি এ অংশে ওঠা একটা দাবির জবাব দেয়। আজ কে মুত্তাকী আর কে নয়, তা বাছাই করার তালিকা এটি নয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। পাঠক একে প্রথমে ধরে রাখেন নিজের জন্য এক আশা হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Commentaries Agree",
+          "bn": "তাফসীরকারদের এক সুর"
+        },
+        "p": [
+          {
+            "en": "On this verse the commentaries consulted do not divide. Each gloss adds a facet, the object of taqwa, the place of the gardens, the duration or purity of their bliss, and none of them takes issue with another. None of them attaches a hadith to the verse, so this article cites none. Al-Qurtubi's account of the Quraysh is given as the setting in which such promises were heard; he does not label it an occasion of revelation for this verse, and none was found in the sources fetched, so none is claimed here.",
+            "bn": "এ আয়াতে দেখা তাফসীরগুলোর মধ্যে কোনো মতভেদ নেই। প্রতিটি ব্যাখ্যা একটা করে দিক যোগ করে: তাকওয়া কিসের থেকে, জান্নাত কোথায়, তার নিয়ামত কতদিনের আর কতটা খাঁটি। কেউ কারও সঙ্গে দ্বিমত করেন না। কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি, তাই এ প্রবন্ধেও কোনো হাদীস নেই। কুরাইশ নেতাদের যে কথা কুরতুবী আনেন, তা এমন প্রতিশ্রুতি শোনার পরিবেশের বর্ণনা। তিনি একে এ আয়াতের শানে নুযূল বলেননি। সংগৃহীত উৎসগুলোতে শানে নুযূল পাওয়াও যায়নি, তাই এখানে তা দাবি করা হচ্ছে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an groups this verse with 68:33 and reads the two as a hinge. After the account of the garden, it says, the verse before sets down a general rule about punishment, and the verses that follow describe the reward of the righteous and then refute a false claim of the pagans of Makkah. Its longer argument for why a day of account must come is built on the questions of 68:35 onwards, and the articles on that stretch of the surah are the place for it. Here the verse's own work is the promise.",
+            "bn": "মাআরিফুল কুরআন এ আয়াতকে ৬৮:৩৩-এর সঙ্গে এক দলে রাখে এবং দুটিকে পড়ে একটা সংযোগস্থল হিসেবে। তার বক্তব্য, বাগানের কাহিনির পর আগের আয়াত শাস্তি নিয়ে একটা সাধারণ নিয়ম বেঁধে দেয়। পরের আয়াতগুলো প্রথমে মুত্তাকীদের পুরস্কারের কথা বলে, তারপর মক্কার মুশরিকদের এক মিথ্যা দাবি খণ্ডন করে। হিসাবের দিন কেন আসতেই হবে, সে বিষয়ে তার দীর্ঘ যুক্তি দাঁড়িয়ে আছে ৬৮:৩৫ থেকে শুরু হওয়া প্রশ্নগুলোর উপর। সূরার সে অংশের প্রবন্ধগুলোই তার জায়গা। এখানে আয়াতের নিজের কাজ হলো প্রতিশ্রুতিটা জানানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What I Am Sending Ahead",
+          "bn": "আমি কী আগে পাঠাচ্ছি"
+        },
+        "p": [
+          {
+            "en": "The verse is easy to hear as a description of other people's reward. It reads better as a question about my own garden. Most of us are tending something: a business, a career, a household, a reputation. Like the brothers' orchard, it can be lost in a night, and even while it stands it is never wholly free of worry. The verse does not tell me to neglect it. It sets beside it gardens that are with my Lord, that last and are not spoiled, and asks which of the two I am really working for.",
+            "bn": "আয়াতটিকে সহজেই অন্যদের পুরস্কারের বর্ণনা বলে শোনা যায়। কিন্তু একে নিজের বাগান নিয়ে প্রশ্ন হিসেবে পড়লেই বেশি কাজে আসে। আমরা প্রায় সবাই কিছু না কিছুর যত্ন নিচ্ছি: ব্যবসা, চাকরি, সংসার, সুনাম। ভাইদের বাগানের মতো তা এক রাতেই হাতছাড়া হতে পারে। আর টিকে থাকলেও দুশ্চিন্তা থেকে পুরো মুক্ত থাকে না। আয়াত আমাকে এগুলো অবহেলা করতে বলে না। সে এর পাশে রাখে রবের কাছে থাকা জান্নাত, যা টিকে থাকে, যাতে কিছু মেশে না। তারপর জিজ্ঞেস করে, এ দুটির কোনটার জন্য আমি আসলে খাটছি।"
+          },
+          {
+            "en": "The definitions of taqwa give the answer a practical shape. At-Tabari and the Muyassar speak of obligations performed and prohibitions left; as-Sa'di of disbelief and sins avoided. That is a short list to test a week against. Which duty did I delay, and which forbidden thing did I keep within reach? The garden owners lost their harvest by planning to keep back what was owed. The verse that follows their story promises gardens that never run out to those who carry out what Allah has made binding and leave what He has forbidden.",
+            "bn": "তাকওয়ার সংজ্ঞাগুলো জবাবটাকে হাতে-কলমে ধরার মতো করে দেয়। তাবারী আর মুয়াসসার বলেন ফরজ আদায় আর নিষেধ ছেড়ে দেওয়ার কথা। সা'দী বলেন কুফর আর গুনাহ থেকে বেঁচে থাকার কথা। পুরো একটা সপ্তাহ মেপে দেখার জন্য তালিকাটা ছোটই। কোন দায়িত্ব আমি পিছিয়ে দিয়েছি? কোন নিষিদ্ধ জিনিস হাতের নাগালে রেখে দিয়েছি? বাগানের মালিকেরা ফসল হারিয়েছিল পাওনা আটকে রাখার পরিকল্পনা করে। তাদের কাহিনির পরের আয়াতটিই কখনো না ফুরানো জান্নাতের ওয়াদা দেয় তাদের, যারা আল্লাহর ফরজ পালন করে আর তাঁর নিষেধ ছেড়ে দেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "68:39": {
     "sections": [
       {

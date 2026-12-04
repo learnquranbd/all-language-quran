@@ -39571,6 +39571,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Treat what you are given, in plenty or in hardship, as a test rather than a reward, and answer it with gratitude before it is taken back.",
     "lessonBn": "সচ্ছলতায় হোক বা কষ্টে, যা পেয়েছেন তাকে পুরস্কার নয়, পরীক্ষা হিসেবে দেখুন, আর ফিরিয়ে নেওয়ার আগেই শোকর দিয়ে তার জবাব দিন।"
+  },
+  "68:34": {
+    "reflectionEn": "The garden in this surah was lost in a single night. Its owners had sworn to cut its fruit at dawn and keep the poor out, and they found it blackened. Right after that loss, the passage sets another picture beside it: for those who guard themselves, with their Lord, are the Gardens of Pleasure. These gardens are not kept by a lock, a plan or an early start. They are with Him, so no night can take them, and nothing is mixed into their pleasure to spoil it. The verse turns the question back on me. What have I built that one night could ruin, and what have I sent ahead to be kept with my Lord? Which of the two do I guard more carefully?",
+    "reflectionBn": "এ সূরার বাগানটা হারিয়ে গিয়েছিল এক রাতেই। মালিকেরা কসম খেয়েছিল, ভোরে ফল কেটে নেবে, কোনো গরিবকে ঢুকতে দেবে না। গিয়ে দেখে বাগান পুড়ে কালো। সেই ক্ষতির ঠিক পরেই আয়াতটি পাশে আরেকটা ছবি রাখে: মুত্তাকীদের জন্য তাদের রবের কাছে আছে নিয়ামতে ভরা জান্নাত। এ বাগান তালা, কৌশল বা ভোরবেলার তাড়াহুড়ায় টিকে থাকে না। তা আছে তাঁর কাছে। তাই কোনো রাত তা কেড়ে নিতে পারে না, আর তার সুখে এমন কিছু মেশে না যা তাকে নষ্ট করে। প্রশ্নটা তখন আমার দিকেই ফেরে। আমি এমন কী গড়েছি যা এক রাতেই শেষ হয়ে যেতে পারে? আর রবের কাছে জমা থাকার জন্য কী আগে পাঠিয়েছি? এ দুটোর কোনটাকে আমি বেশি যত্নে আগলে রাখি?",
+    "pointsEn": [
+      "What have I built this year that one bad night could take away, and what have I done that would still be kept with my Lord?",
+      "Taqwa here is described by doing what Allah commands and leaving what He forbids: which command am I still putting off, and which prohibition am I still standing near?",
+      "When I compare my share of this world with someone else's, do I quietly assume the Hereafter will keep the same ranking?",
+      "Do I hold the promise of these gardens as a hope for myself, or use it as a verdict about who else will miss them?",
+      "How would I spend my own harvest if I truly believed that what is kept with Allah never runs out?"
+    ],
+    "pointsBn": [
+      "এ বছর আমি এমন কী গড়েছি যা এক খারাপ রাতেই হাতছাড়া হতে পারে? আর এমন কোন আমল করেছি যা তখনো রবের কাছে জমা থাকবে?",
+      "এখানে তাকওয়া মানে আল্লাহর হুকুম পালন আর তাঁর নিষেধ থেকে দূরে থাকা। কোন হুকুমটা আমি এখনো পিছিয়ে রাখছি, আর কোন নিষেধের কাছে এখনো দাঁড়িয়ে আছি?",
+      "দুনিয়ায় নিজের ভাগ যখন অন্যের ভাগের সঙ্গে মেলাই, তখন কি মনে মনে ধরে নিই যে আখিরাতেও এই একই ক্রম থাকবে?",
+      "এই জান্নাতের ওয়াদাকে আমি কি নিজের জন্য আশা হিসেবে ধরে রাখি, নাকি অন্য কে বঞ্চিত হবে তার রায় দিতে কাজে লাগাই?",
+      "আল্লাহর কাছে যা জমা থাকে তা কখনো ফুরায় না, এ কথা সত্যিই বিশ্বাস করলে আমার নিজের ফসল আমি কীভাবে খরচ করতাম?"
+    ],
+    "lessonEn": "Guard yourself against Allah's punishment by doing what He commands and leaving what He forbids; the gardens kept with your Lord do not wither or run out.",
+    "lessonBn": "আল্লাহর হুকুম পালন করে আর তাঁর নিষেধ ছেড়ে দিয়ে তাঁর শাস্তি থেকে নিজেকে বাঁচান; রবের কাছে জমা থাকা বাগান শুকিয়ে যায় না, ফুরিয়েও যায় না।"
   }
 };
 
