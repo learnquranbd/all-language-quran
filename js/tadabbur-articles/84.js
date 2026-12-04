@@ -319,6 +319,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "84:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words, One Adjective",
+          "bn": "চার শব্দ, এক বিশেষণ"
+        },
+        "p": [
+          {
+            "en": "Fa-sawfa yuhasabu hisaban yasira: he will be reckoned with an easy reckoning. The verse is four words long and does not stand alone. Its opening fa ties it to 84:7, the person who is given his book in his right hand, and the sentence that began there finishes here. Sawfa points the promise forward, to a Day that has not yet come. The verb is passive, so the reckoner is not named, though 84:6 has just said towards Whom the toil of every human being is heading.",
+            "bn": "ফাসাওফা ইউহাসাবু হিসাবান ইয়াসীরা: তার হিসাব নেওয়া হবে সহজ হিসাব। আয়াতটি মাত্র চারটি শব্দের, একা দাঁড়ায় না। শুরুর ফা অক্ষরটি একে বেঁধে দিয়েছে ৮৪:৭-এর সঙ্গে, যেখানে বলা হয়েছে যার আমলনামা ডান হাতে দেওয়া হবে তার কথা। বাক্যটা শুরু হয়েছিল সেখানে, শেষ হলো এখানে। সাওফা প্রতিশ্রুতিটাকে সামনের দিকে ঠেলে দেয়, এমন এক দিনের দিকে যা এখনো আসেনি। ক্রিয়াটি কর্মবাচ্যে, তাই হিসাব কে নেবেন তাঁর নাম এখানে নেই। তবে ঠিক আগে ৮৪:৬ বলে দিয়েছে, প্রতিটি মানুষের সব খাটুনি কার দিকে চলেছে।"
+          },
+          {
+            "en": "The noun hisaban repeats the root of the verb, so the verse says in effect: he will be reckoned a reckoning. Nothing new arrives until the last word. All the comfort of the verse is carried by yasira, easy, and the commentators spend nearly all their words on that one adjective. They agree on one thing at once: the person of the right hand is not let off the reckoning. He is reckoned. What the verse leaves open, and what the rest of this article follows, is what makes a reckoning easy.",
+            "bn": "হিসাবান বিশেষ্যটি ক্রিয়ার ধাতুরই পুনরাবৃত্তি। ফলে আয়াতের কথাটা দাঁড়ায় এমন: তার হিসাব নেওয়া হবে, এক হিসাব। শেষ শব্দের আগ পর্যন্ত নতুন কিছু যোগ হয় না। আয়াতের সব সান্ত্বনা বয়ে আনে ইয়াসীরা, সহজ শব্দটি। মুফাসসিরদের প্রায় সব কথাও খরচ হয়েছে এই এক বিশেষণের পেছনে। একটা বিষয়ে তাঁরা শুরুতেই একমত: ডান হাতের মানুষটিকে হিসাব থেকে ছাড় দেওয়া হয়নি। তারও হিসাব হবে। প্রশ্ন থাকে একটাই, আর এ লেখার বাকিটা সেই প্রশ্নেরই পিছু নেয়: কোন জিনিস একটি হিসাবকে সহজ করে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Six Ways to Say Easy",
+          "bn": "সহজের ছয় রকম ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir glosses yasira as sahl bila ta'sir, easy without being made hard, and explains what that means: the full minutiae of his deeds are not pressed against him, because whoever is reckoned that way is ruined without doubt. Al-Qurtubi says it in three words: la munaqashata fihi, an easy reckoning with no munaqasha in it, no close cross-examination. Both definitions are negative. They say what the easy reckoning lacks, and what it lacks is the line-by-line pursuit of a record.",
+            "bn": "ইবন কাসীর ইয়াসীরার অর্থ করেন সাহল বিলা তা'সীর, অর্থাৎ সহজ, কঠিন করা হবে না। তারপর খুলে বলেন এর মানে কী: তার আমলের সব সূক্ষ্ম খুঁটিনাটি তার উপর চেপে ধরা হবে না, কারণ যার হিসাব এভাবে নেওয়া হয়, সে নিঃসন্দেহে ধ্বংস হয়। কুরতুবী একই কথা বলেন তিনটি শব্দে: লা মুনাকাশাতা ফীহি, এতে কোনো মুনাকাশা নেই, খুঁটিয়ে জেরা নেই। দুটো সংজ্ঞাই না-বাচক। সহজ হিসাবে কী থাকবে না, তা-ই তাঁরা বলেন। আর যা থাকবে না, তা হলো আমলনামার লাইন ধরে ধরে পিছু নেওয়া।"
+          },
+          {
+            "en": "At-Tabari defines it by what happens instead: his deeds are looked at, the bad among them forgiven, and he is rewarded for the good. He adds that the people of interpretation said the like, and that a report from the Prophet ﷺ came to the same effect. Among those he quotes is Ibn Zayd, through Ibn Wahb: the easy reckoning is the one in which his sins are forgiven and his good deeds accepted, the reckoning of one who is pardoned. Ibn Zayd then recites two verses, 13:21 and 46:16, to which a later section returns.",
+            "bn": "তাবারী সংজ্ঞা দেন উল্টো দিক থেকে, সেখানে কী ঘটবে তা দিয়ে: তার আমলের দিকে তাকানো হবে, মন্দগুলো মাফ করা হবে, আর ভালোগুলোর প্রতিদান দেওয়া হবে। তিনি যোগ করেন, তাফসীরের আলেমরাও এমনই বলেছেন, আর নবী ﷺ থেকেও এ অর্থে বর্ণনা এসেছে। যাঁদের কথা তিনি উদ্ধৃত করেন, তাঁদের একজন ইবন যায়দ, ইবন ওয়াহবের সূত্রে। তাঁর কথায় সহজ হিসাব সেটাই, যেখানে বান্দার গুনাহ মাফ হয় আর নেক আমল কবুল হয়। এ হলো এমন মানুষের হিসাব, যাকে ক্ষমা করে দেওয়া হয়েছে। এরপর ইবন যায়দ দুটি আয়াত পড়েন, ১৩:২১ ও ৪৬:১৬। পরের এক অংশে সে কথায় ফিরব।"
+          },
+          {
+            "en": "Al-Muyassar, which reads 84:7 to 84:9 together, uses a plainer synonym, hisaban sahla, and adds a clause the verse leaves implicit: the one given his book in his right hand is a believer in his Lord. As-Sa'di calls it al-'ard al-yasir, the easy presentation before Allah, a phrase the next section explains. Set side by side, the six accounts do not compete. One says what is withheld, another what is granted, a third who receives it. All of them agree that the record is still opened.",
+            "bn": "মুয়াসসার ৮৪:৭ থেকে ৮৪:৯ একসঙ্গে পড়ে আরও সাদা একটি সমার্থক শব্দ নেয়, হিসাবান সাহলা, সহজ হিসাব। সঙ্গে জুড়ে দেয় এমন একটি কথা যা আয়াতে উহ্য: যার আমলনামা ডান হাতে, সে তার রবের প্রতি ঈমানদার। সা'দী একে বলেন আল-আরদুল ইয়াসীর, আল্লাহর সামনে সহজ পেশ। শব্দটার ব্যাখ্যা আসছে পরের অংশে। ছয়টি ব্যাখ্যা পাশাপাশি রাখলে দেখা যায়, এরা একে অন্যের প্রতিদ্বন্দ্বী নয়। কেউ বলে কী আটকে রাখা হবে, কেউ বলে কী দেওয়া হবে, কেউ বলে কে তা পাবে। সবাই একমত, আমলনামা তবু খোলা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only the Presentation, Said Twice",
+          "bn": "শুধুই পেশ, দুই বর্ণনায়"
+        },
+        "p": [
+          {
+            "en": "The word 'ard comes from a report that most of the commentators here cite. 'A'ishah (RA) heard the Prophet ﷺ say that whoever is reckoned is punished, and she asked him about this verse. The article on 84:6 quotes it in full from al-Bukhari (4939). Al-Baghawi cites it through al-Bukhari by the chain of his number 103, which opens with Ibn Abi Mulaykah's remark that she never heard a thing she did not understand without going back over it until she understood. Al-Qurtubi, Ibn Kathir and Ma'arif al-Qur'an all bring the same report to this verse.",
+            "bn": "আরদ শব্দটি এসেছে এমন এক বর্ণনা থেকে, যা এখানকার বেশির ভাগ মুফাসসির উদ্ধৃত করেছেন। আয়েশা (রাঃ) নবী ﷺ-কে বলতে শোনেন, যার হিসাব নেওয়া হবে তাকে শাস্তি দেওয়া হবে। তখন তিনি এই আয়াত নিয়ে প্রশ্ন করেন। ৮৪:৬ আয়াতের লেখায় বুখারী (৪৯৩৯) থেকে বর্ণনাটি পুরোটা উদ্ধৃত হয়েছে। বাগাভী এটি আনেন বুখারীর মাধ্যমে, তাঁর ১০৩ নম্বর বর্ণনার সনদে। সে বর্ণনার শুরুতে ইবন আবী মুলাইকা জানান, আয়েশা (রাঃ) না-বোঝা কোনো কথা শুনলে বুঝে না ওঠা পর্যন্ত বারবার জিজ্ঞেস করতেন। কুরতুবী, ইবন কাসীর আর মাআরিফুল কুরআনও এই আয়াতে একই বর্ণনা আনেন।"
+          },
+          {
+            "en": "Here one clause of a different wording is enough. In Muslim's version through Ayyub (2876), the answer begins: laysa dhaki al-hisab, innama dhaki al-'ard, that is not the reckoning; that is only the presentation. Then comes the warning that whoever is scrutinised, man nuqisha, in the reckoning on the Day of Resurrection is punished. Al-Qurtubi relays at-Tirmidhi's verdict, and at-Tirmidhi's own page (3337) confirms it: hasan sahih. The verb nuqisha shares its root with al-Qurtubi's munaqasha. His gloss, in other words, borrows the hadith's own word.",
+            "bn": "এখানে ভিন্ন এক বর্ণনার একটি বাক্যাংশই যথেষ্ট। মুসলিমের বর্ণনায় (২৮৭৬), আইয়ুবের সূত্রে, উত্তরের শুরুটা এমন: লাইসা যাকিল হিসাব, ইন্নামা যাকিল আরদ, ওটা হিসাব নয়, ওটা কেবল পেশ করা। তারপর আসে সতর্কবাণী: কিয়ামতের দিন যাকে হিসাবে খুঁটিয়ে জেরা করা হবে, মান নূকিশা, তাকে শাস্তি দেওয়া হবে। কুরতুবী তিরমিযীর রায় উল্লেখ করেন, আর তিরমিযীর নিজের পাতাও (৩৩৩৭) তা নিশ্চিত করে: হাসান সহীহ। নূকিশা ক্রিয়াটি আর কুরতুবীর মুনাকাশা শব্দ একই ধাতুর। অর্থাৎ কুরতুবীর ব্যাখ্যা হাদীসেরই শব্দ ধার করেছে।"
+          },
+          {
+            "en": "The wordings differ at the edges. Some end with 'udhdhiba, punished, others with halaka, ruined. Al-Bukhari's report through al-Qasim (6537) has both: it opens with no one reckoned on the Day of Resurrection but is ruined, and closes with punishment for whoever is scrutinised. At-Tabari gives one chain, through Abu 'Amir al-Khazzaz, that adds a gesture of the Prophet's ﷺ hand. It is not in the wordings fetched from al-Bukhari or Muslim, so it is noted and not built on. At-Tabari and Ibn Kathir also relay a statement of 'A'ishah herself about the easy reckoning, likewise only mentioned here.",
+            "bn": "বর্ণনাগুলোর শব্দে প্রান্তে এসে কিছু তফাত আছে। কোনোটি শেষ হয় উযযিবা দিয়ে, শাস্তি পাবে; কোনোটি হালাকা দিয়ে, ধ্বংস হবে। কাসিমের সূত্রে বুখারীর বর্ণনায় (৬৫৩৭) দুটোই আছে। শুরুতে বলা হয়েছে, কিয়ামতের দিন যারই হিসাব নেওয়া হবে সে ধ্বংস হবে। আর শেষে, যাকে খুঁটিয়ে জেরা করা হবে সে শাস্তি পাবে। তাবারী আবূ আমির আল-খাযযাযের সূত্রে এমন এক বর্ণনা আনেন, যাতে নবী ﷺ-এর হাতের একটি ইশারার কথা যোগ হয়েছে। বুখারী বা মুসলিমের যে পাঠগুলো দেখা হয়েছে, তাতে এটি নেই। তাই কেবল উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। তাবারী ও ইবন কাসীর সহজ হিসাব নিয়ে আয়েশা (রাঃ)-এর নিজের একটি উক্তিও আনেন। সেটিও এখানে শুধু উল্লেখের মধ্যে থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Laid Out, Not Combed Through",
+          "bn": "মেলে ধরা, খুঁটিয়ে ঘাঁটা নয়"
+        },
+        "p": [
+          {
+            "en": "What, then, is the presentation? Ma'arif al-Qur'an, reading 84:7 to 84:9 together, gives the Prophet's ﷺ explanation in its own words: the deeds will merely be presented before Allah, and whoever is scrutinised cannot escape torment. It then draws the consequence that matters most for this verse. The deeds of the believers will also be presented before Allah, it says, but by virtue of their faith not all of their actions will be scrutinised, and that is what is meant by an account in an easy manner.",
+            "bn": "তাহলে পেশ করা বলতে কী বোঝায়? মাআরিফুল কুরআন ৮৪:৭ থেকে ৮৪:৯ একসঙ্গে পড়ে নবী ﷺ-এর ব্যাখ্যাটা নিজের ভাষায় বলে: আমলগুলো কেবল আল্লাহর সামনে পেশ করা হবে, আর যাকে খুঁটিয়ে জেরা করা হবে সে আজাব থেকে বাঁচতে পারবে না। এরপর এ আয়াতের জন্য সবচেয়ে জরুরি সিদ্ধান্তটি টানে। মুমিনদের আমলও আল্লাহর সামনে পেশ করা হবে। তবে ঈমানের বরকতে তাদের সব কাজ খুঁটিয়ে দেখা হবে না। সহজ হিসাব বলতে এটাই বোঝানো হয়েছে।"
+          },
+          {
+            "en": "This keeps together two things that a careless reading pulls apart. The record of the person of the right hand is real, complete and shown; nothing in the verse says otherwise. What differs is the manner of the reckoning. Ibn Kathir's phrase is exact: the minutiae, daqa'iq, are not pressed against him. A presentation looks at the whole; a scrutiny pursues each part until something gives way. Ma'arif adds that he is given the welcome news of Paradise. The gladness of 84:9 belongs to that verse, and is left to it here.",
+            "bn": "অসতর্ক পাঠে দুটি জিনিস আলাদা হয়ে যায়, এ ব্যাখ্যা দুটোকে একসঙ্গে ধরে রাখে। ডান হাতের মানুষটির আমলনামা সত্যি, পূর্ণ, আর তা দেখানো হবে। আয়াতের কোথাও এর উল্টো কথা নেই। পার্থক্য শুধু হিসাবের ধরনে। ইবন কাসীরের শব্দটা একেবারে মাপা: দাকায়িক, সূক্ষ্ম খুঁটিনাটিগুলো তার উপর চেপে ধরা হবে না। পেশ করায় পুরোটার দিকে তাকানো হয়। জেরায় প্রতিটি অংশের পিছু নেওয়া হয়, যতক্ষণ না কিছু একটা ভেঙে পড়ে। মাআরিফ যোগ করে, তাকে জান্নাতের সুসংবাদ দেওয়া হবে। ৮৪:৯-এর আনন্দের কথা সে আয়াতেরই, তাই এখানে তোলা থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reckoned by Whom, With Whom?",
+          "bn": "হিসাব কে নেবেন, কার সঙ্গে?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari stops on a difficulty in the word itself. Muhasaba, he notes, only ever happens between two parties, each settling an account with the other. But Allah is the one who maintains their deeds, and no one has a claim against his Lord that would make Him a party to be reckoned with. How, then, can it be said that he will be reckoned? At-Tabari puts the objection in the mouth of an imagined questioner, in qala qa'il, if someone should ask, and answers it in the next breath.",
+            "bn": "তাবারী শব্দটির ভেতরেই একটা জটিলতায় থামেন। তিনি বলেন, মুহাসাবা সবসময় দুই পক্ষের মধ্যে হয়, যেখানে প্রত্যেকে অন্যের সঙ্গে হিসাব মেটায়। কিন্তু বান্দাদের আমলের দেখভাল করেন আল্লাহ নিজেই। আর রবের কাছে কারও এমন কোনো পাওনা নেই, যার জোরে তাঁকে হিসাবের এক পক্ষ বানানো যায়। তাহলে কীভাবে বলা হলো, তার হিসাব নেওয়া হবে? প্রশ্নটা তিনি তোলেন এক কাল্পনিক প্রশ্নকারীর মুখে, ইন কালা কায়িল, কেউ যদি বলে। আর পরের নিঃশ্বাসেই তার জবাব দেন।"
+          },
+          {
+            "en": "His answer is that it is Allah's confronting the servant with his sins, taqrir, and the servant's admission of them, iqrar, and of everything the book of his deeds has counted. That exchange is the reckoning, and that is why it is called one. On this reading the account is not settled by argument at all. The servant is shown, and he acknowledges. Put beside the report of the presentation, at-Tabari's answer suggests what the easy reckoning is: the showing and the acknowledging are enough, and no further pursuit follows them.",
+            "bn": "তাঁর জবাব: এর মানে আল্লাহ বান্দাকে তার গুনাহগুলোর মুখোমুখি করবেন, যাকে বলে তাকরীর। আর বান্দা সেগুলো স্বীকার করবে, যাকে বলে ইকরার, তার আমলনামা যা কিছু গুনে রেখেছে সবসহ। এই আদান-প্রদানটাই হিসাব, আর এ কারণেই একে হিসাব বলা হয়েছে। এ ব্যাখ্যায় হিসাব কোনো তর্কাতর্কিতে মেটে না। বান্দাকে দেখানো হয়, আর সে মেনে নেয়। পেশ করার বর্ণনার পাশে রাখলে তাবারীর জবাব থেকে সহজ হিসাবের একটা ছবি মেলে: দেখানো আর মেনে নেওয়াই যথেষ্ট, এর পরে আর কোনো পিছু নেওয়া নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Covered There, Spared Here",
+          "bn": "সেখানে ঢাকা, এখানে রেহাই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di describes the easy presentation as a scene. Allah makes the servant acknowledge his sins, fa-yuqarriruhu bi-dhunubihi, until the servant thinks he is ruined; then Allah says to him: I concealed them for you in the world, and I conceal them for you today. As-Sa'di names no source for these words. His verb is the root of at-Tabari's taqrir, the confronting with sins, so his scene and at-Tabari's definition describe the same moment, one from the inside and one from the outside.",
+            "bn": "সা'দী সহজ পেশকে আঁকেন একটি দৃশ্যের মতো। আল্লাহ বান্দাকে দিয়ে তার গুনাহগুলো স্বীকার করাবেন, ফাইউকাররিরুহু বিযুনূবিহী। শেষে বান্দা ভাববে, সে বুঝি ধ্বংস হয়ে গেল। তখন আল্লাহ তাকে বলবেন: দুনিয়াতে আমি এগুলো তোমার জন্য ঢেকে রেখেছিলাম, আর আজও তোমার জন্য ঢেকে রাখছি। এ কথাগুলোর কোনো সূত্র সা'দী উল্লেখ করেননি। তাঁর ক্রিয়াটি আর তাবারীর তাকরীর, গুনাহের মুখোমুখি করা, একই ধাতু থেকে। ফলে সা'দীর দৃশ্য আর তাবারীর সংজ্ঞা একই মুহূর্তের কথা বলে, একটি ভেতর থেকে, অন্যটি বাইরে থেকে।"
+          },
+          {
+            "en": "A close match is in al-Bukhari (2441), from Ibn 'Umar, answering a question about the najwa, the private conversation. Allah brings the believer near, places His cover over him and screens him, and asks: do you know such-and-such a sin, do you know such-and-such a sin? He says, yes, my Lord; until, when He has made him acknowledge his sins and he sees in himself that he is ruined, Allah says: I covered them for you in the world, and I forgive them for you today. Then he is given the book of his good deeds.",
+            "bn": "এর কাছাকাছি একটি বর্ণনা আছে বুখারীতে (২৪৪১), ইবন উমর (রাঃ) থেকে। নাজওয়া, অর্থাৎ একান্ত কথোপকথন নিয়ে এক প্রশ্নের জবাবে তিনি তা শোনান। আল্লাহ মুমিনকে কাছে টেনে নেবেন, তার উপর নিজের আড়াল রেখে তাকে ঢেকে দেবেন। তারপর জিজ্ঞেস করবেন: অমুক গুনাহ কি চেনো? অমুক গুনাহ কি চেনো? সে বলবে: হ্যাঁ, হে আমার রব। শেষে যখন তিনি তাকে দিয়ে তার সব গুনাহ স্বীকার করিয়ে নেবেন, আর সে মনে মনে ভাববে সে ধ্বংস হয়ে গেছে, তখন আল্লাহ বলবেন: দুনিয়াতে আমি এগুলো তোমার জন্য ঢেকে রেখেছিলাম, আর আজ তোমার জন্য এগুলো মাফ করে দিচ্ছি। তারপর তাকে তার নেক আমলের খাতা দেওয়া হবে।"
+          },
+          {
+            "en": "Two cautions belong here. That narration does not mention 84:8, and none of the tafsirs consulted here attaches it to this verse; the link is as-Sa'di's description, not the hadith's own claim. And its last clause differs from his: al-Bukhari's wording has I forgive them for you today, where as-Sa'di has I conceal them. What the two share is what matters for this verse. The believer is made to see his sins in full, and they are not then used against him.",
+            "bn": "এখানে দুটি সতর্কতা দরকার। ওই বর্ণনায় ৮৪:৮-এর উল্লেখ নেই, আর এখানে দেখা কোনো তাফসীর একে এই আয়াতের সঙ্গে জোড়েনি। সংযোগটা সা'দীর বর্ণনার, হাদীস নিজে এমন দাবি করে না। দ্বিতীয়ত, শেষ বাক্যে দুটোর মধ্যে তফাত আছে। বুখারীর শব্দ হলো, আজ তোমার জন্য এগুলো মাফ করে দিচ্ছি। আর সা'দীর শব্দ, আজও ঢেকে রাখছি। এ আয়াতের জন্য জরুরি কথাটা দুটোতেই এক। মুমিনকে তার গুনাহগুলো পুরোপুরি দেখানো হবে, তারপর সেগুলো তার বিরুদ্ধে ব্যবহার করা হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between Fear and Pardon",
+          "bn": "ভয় আর মাফের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd's two verses set the easy reckoning between fear and hope. 13:21 describes people who fear su' al-hisab, the evil reckoning. 46:16 speaks of those from whom Allah accepts the best of what they did and whose bad deeds He passes over, natajawazu 'an sayyi'atihim, among the companions of Paradise. Ibn Zayd recites them without saying why, so this article claims no more than the pairing. One verse names the reckoning that is feared; the other names the passing over that is hoped for, and his gloss sits between them.",
+            "bn": "ইবন যায়দের পড়া দুটি আয়াত সহজ হিসাবকে ভয় আর আশার মাঝখানে বসিয়ে দেয়। ১৩:২১ এমন মানুষের কথা বলে, যারা সূউল হিসাব, মন্দ হিসাবকে ভয় করে। ৪৬:১৬ বলে তাদের কথা, যাদের সেরা আমলগুলো আল্লাহ কবুল করেন আর মন্দ কাজগুলো এড়িয়ে যান, নাতাজাওয়াযু আন সাইয়িআতিহিম। তারা জান্নাতবাসীদের দলে। ইবন যায়দ আয়াত দুটি পড়েন, কিন্তু কেন পড়লেন তা বলেন না। তাই এ লেখা জোড়াটুকুর বেশি কিছু দাবি করে না। একটি আয়াত সেই হিসাবের নাম নেয় যাকে ভয় করা হয়। অন্যটি সেই এড়িয়ে যাওয়ার, যার আশা করা হয়। ইবন যায়দের ব্যাখ্যা বসে আছে এ দুয়ের মাঝখানে।"
+          },
+          {
+            "en": "Ibn Kathir relays from Imam Ahmad, and at-Tabari by two chains, a report from 'A'ishah (RA) about a supplication for an easy reckoning and its meaning. Ibn Kathir judges it sahih on the condition of Muslim. Its wording is not confirmed on a collector's page fetched for this article, so it is mentioned here and not quoted. What the Qur'an itself gives is enough to act on: 46:16 describes the passing over, and 13:21 counts the fear of the evil reckoning among the marks of those it praises.",
+            "bn": "ইবন কাসীর ইমাম আহমাদ থেকে, আর তাবারী দুটি সনদে, আয়েশা (রাঃ)-এর একটি বর্ণনা আনেন। বিষয় সহজ হিসাবের একটি দুআ আর তার অর্থ। ইবন কাসীর একে মুসলিমের শর্তে সহীহ বলেছেন। তবে এ লেখার জন্য কোনো সংকলকের যে পাতা দেখা হয়েছে, তাতে এর শব্দ নিশ্চিত হয়নি। তাই এখানে কেবল উল্লেখ করা হলো, উদ্ধৃত করা হলো না। আমল করার জন্য কুরআন নিজে যা দিয়েছে তা-ই যথেষ্ট। ৪৬:১৬ এড়িয়ে যাওয়ার কথা বলে, আর ১৩:২১ যাদের প্রশংসা করে, মন্দ হিসাবের ভয়কে তাদের এক চিহ্ন হিসেবে গোনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Stance, Not a Sentence",
+          "bn": "রায় নয়, অবস্থান"
+        },
+        "p": [
+          {
+            "en": "The verse describes the person given his book in his right hand and what follows for him; it does not say who that will be. Al-Muyassar names the condition, a believer in his Lord, and the report of the presentation adds that scrutiny is ruin. Neither licenses anyone to declare that a particular living person will be reckoned easily, or will not. Nor does 84:10, the book handed from behind the back, license any verdict on a living person or community. These verses describe what the text describes, and the article on 84:12 and 84:13 takes up that contrast.",
+            "bn": "আয়াতটি বলে ডান হাতে আমলনামা পাওয়া মানুষের কথা, আর তার পরিণতির কথা। সে কে হবে, তা বলে না। মুয়াসসার শর্তটা জানিয়ে দেয়: রবের প্রতি ঈমানদার। আর পেশ করার বর্ণনা যোগ করে, খুঁটিয়ে জেরা মানেই ধ্বংস। এর কোনোটিই কাউকে এমন ঘোষণার অনুমতি দেয় না যে নির্দিষ্ট কোনো জীবিত মানুষের হিসাব সহজ হবে, বা হবে না। পিঠের পেছন দিয়ে আমলনামা পাওয়ার কথা বলে ৮৪:১০। সে আয়াতও কোনো জীবিত মানুষ বা সম্প্রদায়ের ব্যাপারে রায় দেওয়ার অনুমতি দেয় না। আয়াতগুলো কেবল তা-ই বর্ণনা করে যা পাঠে আছে। এই বিপরীত ছবির আলোচনা আছে ৮৪:১২ ও ৮৪:১৩-এর লেখায়।"
+          },
+          {
+            "en": "What is left to the reader is a stance rather than a sentence. The record will be opened in any case. A servant who admits his faults now, plainly, is already practising the iqrar at-Tabari describes, before the Day on which it is required. A servant who asks Allah to cover him does so knowing, from al-Bukhari's narration, that covering in this world and forgiveness in the next can belong together. The homecoming of 84:9 and the warning of 84:24 have their own verses, and are left to them.",
+            "bn": "পাঠকের হাতে যা থাকে তা কোনো রায় নয়, একটা অবস্থান। আমলনামা যে খোলা হবে, তা তো নিশ্চিত। যে বান্দা আজই নিজের দোষ সোজাসুজি স্বীকার করে, সে তাবারীর বলা ইকরার এখনই করে নিচ্ছে, যেদিন তা বাধ্যতামূলক হবে সেদিনের আগেই। আর যে বান্দা আল্লাহর কাছে আড়াল চায়, সে চায় বুখারীর বর্ণনা জেনে: দুনিয়ার আড়াল আর আখিরাতের মাফ একসঙ্গে মিলতে পারে। ৮৪:৯-এর ঘরে ফেরা আর ৮৪:২৪-এর সতর্কবাণী নিজ নিজ আয়াতের বিষয়, সেগুলো সেখানেই থাকল।"
+          }
+        ]
+      }
+    ]
+  },
   "84:12-13": {
     "sections": [
       {

@@ -40645,6 +40645,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The righteous will be in lasting bliss. Let that promise shape today's choices: be truthful and obedient now, and leave the final judgement of anyone, yourself included, to Allah.",
     "lessonBn": "পুণ্যবানরা থাকবে চিরস্থায়ী সুখে। এই প্রতিশ্রুতি আজকের সিদ্ধান্তগুলোকে গড়ে তুলুক: এখনই সত্যবাদী ও অনুগত হোন, আর কারও শেষ পরিণতির বিচার, নিজের হলেও, আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "84:8": {
+    "reflectionEn": "Four words, and their weight falls on the last one: yasira, easy. The one handed his book in his right hand is still reckoned. His deeds are still laid out before his Lord. What he is spared is the reckoning that lingers over every detail and argues each line, the kind no one comes through. So the ease is not that nothing was written down. It is that what was written is looked at, and the bad in it is passed over. That should humble me before it comforts me. I cannot earn a record that will never be examined. I can only admit now what mine already holds, and hope to be among those whose account is presented and not pursued.",
+    "reflectionBn": "চারটি শব্দ, আর সব ভার গিয়ে পড়েছে শেষ শব্দে: ইয়াসীরা, সহজ। যার আমলনামা ডান হাতে দেওয়া হবে, তারও হিসাব হবে। তার আমলও রবের সামনে মেলে ধরা হবে। সে রেহাই পাবে শুধু সেই হিসাব থেকে, যা প্রতিটি খুঁটিনাটি ধরে টানাটানি করে, প্রতিটি লাইন নিয়ে জেরা করে। এমন হিসাব থেকে কেউ পার পায় না। তাই সহজ মানে এই নয় যে কিছু লেখা হয়নি। সহজ মানে, যা লেখা আছে তার দিকে তাকানো হবে, আর তার মন্দ অংশটুকু ছেড়ে দেওয়া হবে। কথাটা আমাকে সান্ত্বনা দেওয়ার আগে বিনয়ী করার কথা। এমন আমলনামা আমি কামাই করতে পারব না, যা কখনো খুলে দেখা হবে না। আমি শুধু পারি আমার খাতায় যা আছে তা আজই স্বীকার করতে, আর আশা রাখতে যে আমার হিসাবও কেবল পেশ করা হবে, পেছনে লেগে জেরা করা হবে না।",
+    "pointsEn": [
+      "If my record were laid before my Lord today, which pages would I most hope to see passed over rather than examined?",
+      "Do I treat the ease promised here as a reason to relax, or as a mercy I have not yet secured and still ask for?",
+      "When I hold someone else to account, do I pursue every detail, or leave the room I would want left for me?",
+      "What fault has Allah covered for me in this world that I have neither thanked Him for covering nor turned away from?",
+      "Do I admit my faults plainly now, or am I leaving them for a day when admitting them is all that is left?"
+    ],
+    "pointsBn": [
+      "আজই যদি আমার আমলনামা রবের সামনে রাখা হয়, কোন পাতাগুলো খুঁটিয়ে না দেখে ছেড়ে দেওয়া হোক, এটাই আমি সবচেয়ে বেশি চাইব?",
+      "এখানে যে সহজের প্রতিশ্রুতি, তাকে কি আমি গা ছেড়ে দেওয়ার অজুহাত বানাই, নাকি এমন রহমত ভাবি যা এখনো নিশ্চিত হয়নি, যার জন্য এখনো চাইতে হয়?",
+      "অন্যের কাছে হিসাব চাইলে আমি কি প্রতিটি খুঁটিনাটি ধরে টানি, নাকি সেই ছাড়টুকু রাখি যা নিজের জন্য চাইতাম?",
+      "দুনিয়াতে আল্লাহ আমার কোন দোষ ঢেকে রেখেছেন, যার জন্য আমি না তাঁর শোকর করেছি, না সেটা ছেড়ে দিয়েছি?",
+      "নিজের দোষ কি আমি আজই সোজাসুজি স্বীকার করি, নাকি এমন এক দিনের জন্য ফেলে রাখছি, যেদিন স্বীকার করা ছাড়া আর কিছু করার থাকবে না?"
+    ],
+    "lessonEn": "Live so that your record can be presented rather than pursued: admit your faults now, and hope in the ease Allah promised to those given their book in the right hand.",
+    "lessonBn": "এমনভাবে জীবন কাটান যেন আপনার আমলনামা কেবল পেশ করা হয়, জেরা করা না হয়: নিজের দোষ আজই স্বীকার করুন, আর ডান হাতে আমলনামা পাওয়াদের জন্য আল্লাহর প্রতিশ্রুত সহজ হিসাবের আশা রাখুন।"
   }
 };
 
