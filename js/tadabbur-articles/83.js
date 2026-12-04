@@ -463,6 +463,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "83:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "Woe Given an Address",
+          "bn": "দুর্ভোগের ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "Verse 83:10 pronounces woe, on that Day, upon al-mukadhdhibin, the deniers, and stops there. A reader could ask what they denied, since a person can deny many things. Verse 83:11 answers in four Arabic words: alladhina yukadhdhibuna bi-yawmi d-din, those who deny the Day of Recompense. As-Sa'di reads the verse exactly as this answer. His comment opens with the words thumma bayyana al-mukadhdhibin: then He made clear who the deniers are, by saying that they are those who deny the Day of Recompense.",
+            "bn": "৮৩:১০ আয়াত ঘোষণা দেয়: সেদিন দুর্ভোগ আল-মুকাযযিবীনের, অর্থাৎ অস্বীকারকারীদের। এরপর আয়াতটি থেমে যায়। পাঠকের মনে প্রশ্ন জাগতে পারে, তারা অস্বীকার করেছিল কী? মানুষ তো অনেক কিছুই অস্বীকার করে। ৮৩:১১ আয়াত আরবির চারটি শব্দে জবাব দেয়: আল্লাযীনা ইউকাযযিবূনা বিইয়াওমিদ্দীন, যারা কর্মফল দিবসকে মিথ্যা বলে। সা'দী আয়াতটিকে ঠিক এই জবাব হিসেবেই পড়েন। তাঁর ব্যাখ্যা শুরু হয় এ কথায়: সুম্মা বাইয়ানাল মুকাযযিবীন, তারপর আল্লাহ স্পষ্ট করে দিলেন অস্বীকারকারী কারা। তারা হলো সেই লোক, যারা প্রতিদানের দিনকে মিথ্যা বলে।"
+          },
+          {
+            "en": "Ibn Kathir, in the abridged English rendering, says the same: Allah speaks here in explaining who the wicked, disbelieving deniers are. So the verse adds no new crime to the passage. It fixes the object of a word that was left open. The deniers on whom woe falls are not people who doubted a rumour or rejected a claim about the past. What they deny is a day that has not yet come, and the whole passage in which this verse sits is about that day, about the record kept for it and about the people who will meet it.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি রূপেও একই কথা: আল্লাহ এখানে বলে দিচ্ছেন পাপী, কাফির অস্বীকারকারীরা কারা। কাজেই এ আয়াত নতুন কোনো অপরাধ যোগ করে না। যে শব্দটি খোলা রেখে দেওয়া হয়েছিল, তার লক্ষ্যটা ঠিক করে দেয়। যাদের উপর দুর্ভোগ, তারা কোনো গুজবে সন্দেহ করা বা অতীতের কোনো দাবি নাকচ করা লোক নয়। তারা অস্বীকার করে এমন এক দিন, যা এখনো আসেনি। আর গোটা অনুচ্ছেদটাই সেই দিনকে নিয়ে: দিনটির জন্য রাখা আমলনামা, আর যারা সেদিনের মুখোমুখি হবে তাদের কথা।"
+          },
+          {
+            "en": "The two verses are also joined in their grammar. The verse opens with alladhina, those who, a relative pronoun that reaches back to the last word of 83:10 and describes it. Read together, they make one sentence: woe, that Day, to the deniers who deny the Day of Recompense. The sentence then turns on itself. The woe is set on yawma'idhin, that Day, and the thing they deny is yawm ad-din, the Day. What they call false is the very day on which the woe meets them. This is a reading of the wording; the commentators fetched here do not spell it out.",
+            "bn": "ব্যাকরণেও আয়াত দুটি জোড়া লেগে আছে। আয়াত শুরু হয়েছে আল্লাযীনা দিয়ে, অর্থাৎ যারা। এ সম্বন্ধবাচক সর্বনাম পেছনে গিয়ে ৮৩:১০ আয়াতের শেষ শব্দটির সঙ্গে যুক্ত হয় এবং তার বর্ণনা দেয়। দুটি একসঙ্গে পড়লে দাঁড়ায় একটিই বাক্য: সেদিন দুর্ভোগ সেই অস্বীকারকারীদের, যারা কর্মফল দিবসকে মিথ্যা বলে। বাক্যটি যেন নিজের দিকেই ফিরে আসে। দুর্ভোগ নির্ধারিত হয়েছে ইয়াওমাইযিন, সেদিনের জন্য। আর তারা যা মিথ্যা বলে, তা ইয়াওমুদ্দীন, সেই দিন। যে দিনকে তারা মিথ্যা বলে, সেদিনই দুর্ভোগ তাদের সামনে এসে দাঁড়ায়। এটা শব্দের গড়ন থেকে আমাদের পাঠ। এখানে দেখা তাফসীরগুলো কথাটা আলাদা করে বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From a Title to a Habit",
+          "bn": "পরিচয় থেকে অভ্যাসে"
+        },
+        "p": [
+          {
+            "en": "The Arabic itself shifts between the two verses, and what follows is a reading of the wording, not a claim from the commentators. Verse 83:10 uses a noun, al-mukadhdhibin, which names a group by what marks it. Verse 83:11 turns the same root into a verb, yukadhdhibuna, in the imperfect form that Arabic uses for what is done now and done repeatedly. The title in one verse becomes an activity in the next. Both come from the doubled form of k-dh-b, which means to call something a lie, not simply to tell one.",
+            "bn": "দুই আয়াতের মাঝে আরবি শব্দের গড়নই বদলে যায়। এখানে যা বলছি তা শব্দের পাঠ থেকে, কোনো তাফসীরকারের বক্তব্য নয়। ৮৩:১০ আয়াতে আছে বিশেষ্য, আল-মুকাযযিবীন, যা একটি দলকে তাদের বৈশিষ্ট্য দিয়ে চেনায়। ৮৩:১১ আয়াতে একই ধাতু হয়ে যায় ক্রিয়া, ইউকাযযিবূনা। আরবিতে এ রূপ বোঝায় এমন কাজ, যা এখন চলছে এবং বারবার চলে। এক আয়াতের পরিচয় পরের আয়াতে হয়ে ওঠে চলমান কাজ। দুটিই এসেছে ক-য-ব ধাতুর দ্বিত্ব রূপ থেকে, যার মানে কোনো কিছুকে মিথ্যা বলে উড়িয়ে দেওয়া, নিজে মিথ্যা বলা নয়।"
+          },
+          {
+            "en": "The root does not leave the passage after this. In 83:12 it returns, wa ma yukadhdhibu bihi, and none denies it, with the Day now carried by a single pronoun. In 83:17 it returns once more, in words that will be said to the people of the Fire: this is what you used to deny, kuntum bihi tukadhdhibun. What is a present habit in 83:11 has become, by 83:17, a past habit recalled to the faces of those who kept it. Verses 83:12 and 83:13 are taken up on their own pages.",
+            "bn": "এরপরও ধাতুটি অনুচ্ছেদ ছেড়ে যায় না। ৮৩:১২ আয়াতে ফিরে আসে: ওয়া মা ইউকাযযিবু বিহী, আর কেউ তা অস্বীকার করে না। এখানে দিনটির জায়গা নিয়েছে একটিমাত্র সর্বনাম। ৮৩:১৭ আয়াতে আরেকবার ফিরে আসে, জাহান্নামীদের যা বলা হবে সেই কথায়: এটাই তা, যা তোমরা অস্বীকার করতে, কুনতুম বিহী তুকাযযিবূন। ৮৩:১১ আয়াতে যা চলমান অভ্যাস, ৮৩:১৭ আয়াতে পৌঁছে তা হয়ে যায় অতীতের অভ্যাস, যা অভ্যাসধারীদের মুখের সামনে মনে করিয়ে দেওয়া হয়। ৮৩:১২ ও ৮৩:১৩ আয়াতের আলোচনা তাদের নিজস্ব পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recompense in Three Glosses",
+          "bn": "প্রতিদানের তিন ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The commentators gloss yawm ad-din briefly, and their glosses differ in how much they include. As-Sa'di calls it yawm al-jaza', the day of recompense, the day on which Allah requites people by their deeds, and his verb for requiting, yadinu, comes from the same root as din. Al-Qurtubi gives three terms together: the day of reckoning, of recompense, and of judging between the servants. Al-Muyassar, which explains the verses from 83:10 to 83:17 as one passage, speaks of those who deny the occurrence of the day of recompense.",
+            "bn": "ইয়াওমুদ্দীনের ব্যাখ্যা তাফসীরকারেরা দেন সংক্ষেপে, তবে কে কতটুকু ধরেন তাতে পার্থক্য আছে। সা'দী বলেন ইয়াওমুল জাযা, প্রতিদানের দিন। সেদিন আল্লাহ মানুষকে তাদের আমল অনুযায়ী প্রতিফল দেবেন। প্রতিফল দেওয়া বোঝাতে তিনি যে ক্রিয়া ব্যবহার করেন, ইয়াদীনু, তা দ্বীন শব্দের ধাতু থেকেই। কুরতুবী একসঙ্গে তিনটি কথা বলেন: হিসাবের দিন, প্রতিদানের দিন, আর বান্দাদের মাঝে ফয়সালার দিন। মুয়াসসার ৮৩:১০ থেকে ৮৩:১৭ পর্যন্ত আয়াতগুলোকে একটি অনুচ্ছেদে ব্যাখ্যা করে। সেখানে বলা হয়েছে, তারা প্রতিদান দিবস সংঘটিত হওয়াকেই মিথ্যা বলে।"
+          },
+          {
+            "en": "All three agree on recompense as the core of the word. Al-Qurtubi widens it to the reckoning that comes before recompense and the judgement that separates one servant from another. The word din and its senses have been treated at length on the page for 82:15, and 82:9 records the same denial spoken to its hearers directly: rather, you deny the din. This page does not repeat that discussion. It is enough here that every gloss the commentators give for this verse points to a day of accounting for deeds.",
+            "bn": "তিনজনই একমত যে শব্দটির মূলে আছে প্রতিদান। কুরতুবী তা আরেকটু বিস্তৃত করেন: প্রতিদানের আগের হিসাব, আর এক বান্দাকে আরেক বান্দা থেকে আলাদা করে দেওয়া ফয়সালা। দ্বীন শব্দ ও তার নানা অর্থ নিয়ে বিস্তারিত আলোচনা আছে ৮২:১৫ আয়াতের পাতায়। আর ৮২:৯ আয়াতে একই অস্বীকারের কথা শ্রোতাদের সরাসরি বলা হয়েছে: বরং তোমরা দ্বীনকে মিথ্যা বলো। সে আলোচনা এখানে আবার করা হবে না। এখানে এটুকু জানাই যথেষ্ট যে এ আয়াতের যে ব্যাখ্যাই তাফসীরকারেরা দেন, প্রতিটিই আমলের হিসাবের এক দিনের দিকে ইঙ্গিত করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Layers of Denial",
+          "bn": "অস্বীকারের তিন স্তর"
+        },
+        "p": [
+          {
+            "en": "What does it mean to deny the Day? Ibn Kathir's Arabic answers in one sentence of three clauses. La yusaddiquna bi-wuqu'ihi: they do not affirm that it will happen. Wa la ya'taqiduna kawnahu: they do not hold as belief that it will be. Wa yastab'iduna amrahu: and they consider the matter of it far-fetched. The first clause concerns the event, the second the conviction of the heart, and the third an attitude, the habit of treating something as remote and unlikely. He sets all three side by side, joined by a simple and.",
+            "bn": "দিনটিকে অস্বীকার করা মানে কী? ইবন কাসীরের আরবি তাফসীর তিন অংশের একটি বাক্যে এর উত্তর দেয়। লা ইউসাদ্দিকূনা বিউকূইহী: দিনটি যে ঘটবে, তারা তা সত্য বলে মানে না। ওয়া লা ইয়া'তাকিদূনা কাওনাহূ: দিনটি যে হবে, এ বিশ্বাস তারা অন্তরে রাখে না। ওয়া ইয়াসতাব'ইদূনা আমরাহূ: আর দিনটির ব্যাপারটাকেই তারা অসম্ভব রকম দূরের মনে করে। প্রথম অংশ ঘটনাটি নিয়ে, দ্বিতীয় অংশ অন্তরের বিশ্বাস নিয়ে। তৃতীয়টি একটি মনোভাব: কোনো কিছুকে দূরের আর অবাস্তব ভেবে রাখার অভ্যাস। তিনটিকে তিনি পাশাপাশি রাখেন, সাধারণ ‘ওয়া’ দিয়ে জুড়ে।"
+          },
+          {
+            "en": "The abridged English rendering of Ibn Kathir carries the same three ideas but joins them differently: they do not believe it will happen, and they do not believe in its existence; thus, they consider it a matter that is far-fetched. There the third clause becomes a result of the first two. The Arabic does not say thus; it lists the three as parallel. The difference is small, but a reader who knows only the English might think Ibn Kathir explains the sense of remoteness by the unbelief, when in his Arabic it simply stands beside it.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি রূপেও এই তিনটি কথাই আছে, তবে জোড়া লাগানো হয়েছে অন্যভাবে। সেখানে বলা হয়েছে, তারা বিশ্বাস করে না যে দিনটি ঘটবে, তার অস্তিত্বেও বিশ্বাস করে না, ফলে ব্যাপারটাকে তারা দূরের মনে করে। ইংরেজিতে তৃতীয় কথাটি প্রথম দুটির ফল হয়ে দাঁড়িয়েছে। আরবিতে ‘ফলে’ বলে কিছু নেই, তিনটি কথা সমান্তরাল। পার্থক্যটা ছোট। তবু যিনি শুধু ইংরেজিটা পড়েছেন, তিনি ভাবতে পারেন ইবন কাসীর দূরত্বের ধারণাকে অবিশ্বাসের ফল বলে ব্যাখ্যা করেছেন। অথচ তাঁর আরবিতে দুটি কেবল পাশাপাশি দাঁড়িয়ে।"
+          },
+          {
+            "en": "Al-Muyassar frames the denial in the same place, around the occurrence of the Day: alladhina yukadhdhibuna bi-wuqu'i yawmi l-jaza', those who deny that the day of recompense will take place. On this reading the deniers do not argue about the details of the reckoning or the measure of the reward. They dispute whether the day will come at all. Ibn Kathir's third clause names a quieter form of the same refusal, treating the day as too remote to matter. In his sentence that attitude belongs to the deniers; whether it can creep into anyone else is the reader's question, not his claim.",
+            "bn": "মুয়াসসারও অস্বীকারটাকে একই জায়গায় রাখে, দিনটি ঘটা নিয়ে: আল্লাযীনা ইউকাযযিবূনা বিউকূই ইয়াওমিল জাযা, যারা প্রতিদান দিবস সংঘটিত হওয়াকে মিথ্যা বলে। এ পাঠ অনুযায়ী অস্বীকারকারীরা হিসাবের খুঁটিনাটি বা প্রতিদানের পরিমাণ নিয়ে তর্ক করে না। তাদের আপত্তি গোড়াতেই: দিনটি আদৌ আসবে কি না। ইবন কাসীরের তৃতীয় কথাটি একই প্রত্যাখ্যানের আরেকটি চাপা রূপের নাম দেয়: দিনটাকে এত দূরের ভাবা যে তা নিয়ে মাথা ঘামানোর দরকার পড়ে না। তাঁর বাক্যে এ মনোভাব অস্বীকারকারীদেরই। অন্য কারও মনে তা ঢুকে পড়তে পারে কি না, সে প্রশ্ন পাঠকের নিজের, তাঁর দাবি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Ibn Zayd Recited",
+          "bn": "ইবন যায়দ যা পড়লেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's entry on this verse is a single report. Through Yunus and Ibn Wahb he relays that Ibn Zayd said of alladhina yukadhdhibuna bi-yawmi d-din: ahl ash-shirk yukadhdhibuna bi-d-din, the people of shirk deny the din. Ibn Zayd names the deniers by their creed, those who associate partners with Allah. His paraphrase also leaves out the word yawm, day: in his words what they deny is ad-din itself, the word the commentators above gloss as recompense. At-Tabari adds no comment of his own here and no second report.",
+            "bn": "এ আয়াতে তাবারীর আলোচনায় আছে কেবল একটি বর্ণনা। ইউনুস ও ইবন ওয়াহবের সূত্রে তিনি জানান, আল্লাযীনা ইউকাযযিবূনা বিইয়াওমিদ্দীন প্রসঙ্গে ইবন যায়দ বলেছেন: আহলুশ শিরকি ইউকাযযিবূনা বিদ্দীন, শিরককারীরা দ্বীনকে মিথ্যা বলে। ইবন যায়দ অস্বীকারকারীদের চেনান তাদের বিশ্বাস দিয়ে: যারা আল্লাহর সঙ্গে শরিক করে। নিজের কথায় তিনি ‘ইয়াওম’, অর্থাৎ দিন শব্দটি বাদ দিয়েছেন। তাঁর ভাষায় তারা অস্বীকার করে খোদ দ্বীনকে, যে শব্দের ব্যাখ্যা ওপরের তাফসীরকারেরা দিয়েছেন প্রতিদান বলে। তাবারী এখানে নিজের কোনো মন্তব্য বা দ্বিতীয় কোনো বর্ণনা যোগ করেননি।"
+          },
+          {
+            "en": "Ibn Zayd then recited a verse in support: wa qala alladhina kafaru hal nadullukum 'ala rajulin yunabbi'ukum, and those who disbelieve say, Shall we point you to a man who will inform you. At-Tabari's text gives the verse to that point and then says, to the end of the verse. It is 34:7, and the reader can open it there for the rest. The pairing is Ibn Zayd's own. He reads the denial in Surah al-Mutaffifin alongside the scornful words that Surah Saba' reports from those who disbelieved.",
+            "bn": "এরপর ইবন যায়দ সমর্থনে একটি আয়াত পড়েন: ওয়া কালাল্লাযীনা কাফারূ হাল নাদুল্লুকুম আলা রাজুলিন ইউনাব্বিউকুম, আর কাফিররা বলে, আমরা কি তোমাদের এমন এক লোকের সন্ধান দেব, যে তোমাদের খবর দেয়। তাবারীর পাঠে আয়াতটি এতটুকুই আছে, তারপর লেখা: আয়াতের শেষ পর্যন্ত। আয়াতটি ৩৪:৭। বাকি অংশ পাঠক সেখানে খুলে দেখে নিতে পারেন। দুটিকে মিলিয়ে পড়াটা ইবন যায়দের নিজের। সূরা মুতাফফিফীনের এই অস্বীকারকে তিনি পড়েন সূরা সাবায় উদ্ধৃত কাফিরদের তাচ্ছিল্যভরা কথার পাশে রেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Narration Brought on Woe",
+          "bn": "দুর্ভোগ শব্দে আনা এক হাদীস"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to 83:11 itself. Ibn Kathir brings one narration a verse earlier, on the word wayl, woe, in 83:10, from Bahz ibn Hakim through his father and grandfather. At-Tirmidhi records it, number 2315, in these words: Woe to the one who talks about something to make the people laugh, in which he lies. Woe to him! Woe to him! At-Tirmidhi grades it hasan. It belongs to the word woe in the verse before, not to the verse on this page.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই ৮৩:১১ আয়াতের সঙ্গে সরাসরি কোনো হাদীস জোড়েনি। ইবন কাসীর একটি হাদীস আনেন এক আয়াত আগে, ৮৩:১০ আয়াতের ‘ওয়াইল’, অর্থাৎ দুর্ভোগ শব্দের আলোচনায়। বর্ণনাটি বাহয ইবন হাকীমের, তাঁর পিতা ও দাদার সূত্রে। তিরমিযী (হাদীস ২৩১৫) তা বর্ণনা করেছেন এই ভাষায়: নবী ﷺ বলেছেন, দুর্ভোগ সেই ব্যক্তির জন্য, যে মানুষকে হাসানোর জন্য কথা বলে এবং তাতে মিথ্যা বলে। দুর্ভোগ তার জন্য! দুর্ভোগ তার জন্য! তিরমিযী একে হাসান বলেছেন। হাদীসটি আগের আয়াতের দুর্ভোগ শব্দের সঙ্গে যুক্ত, এ পাতার আয়াতের সঙ্গে নয়।"
+          },
+          {
+            "en": "Still, the narration shares a root with this verse. Its verb is yakdhibu, he lies, the plain form of k-dh-b, while the verse uses the doubled form, to call the truth a lie. The two acts are not the same, and nothing in the files makes the joke-teller a denier of the Day. What the narration does show is that the word woe is not kept only for large refusals. The Prophet ﷺ placed it, three times over, on a falsehood told for a laugh, the kind of small lie that is easy to think harmless.",
+            "bn": "তবু হাদীসটির সঙ্গে এ আয়াতের ধাতুর মিল আছে। হাদীসের ক্রিয়া ইয়াকযিবু, সে মিথ্যা বলে। এটা ক-য-ব ধাতুর সাধারণ রূপ। আর আয়াতে আছে দ্বিত্ব রূপ, যার মানে সত্যকে মিথ্যা বলা। দুটি কাজ এক নয়। যে লোক হাসানোর জন্য মিথ্যা বলে, তাকে প্রতিদান দিবসের অস্বীকারকারী বলার কোনো কথা তাফসীরগুলোতে নেই। তবে হাদীসটি এটুকু দেখায়, দুর্ভোগ শব্দটা শুধু বড় বড় প্রত্যাখ্যানের জন্য তুলে রাখা নয়। নবী ﷺ তিনবার এ শব্দ বলেছেন হাসির জন্য বলা মিথ্যার উপর, যে ছোট মিথ্যাকে নিরীহ ভাবা খুব সহজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Surah Began",
+          "bn": "সূরার শুরুর সঙ্গে মিল"
+        },
+        "p": [
+          {
+            "en": "Read in its surah, the verse closes a loop. Surah al-Mutaffifin opens with woe to those who give short measure, who take in full from others and give less when they measure out to them. Verse 83:4 then asks whether such people do not think they will be raised, and 83:5 and 83:6 name the tremendous Day on which mankind will stand before the Lord of the worlds. That opening, and the record of the wicked in 83:7 to 83:9, have their own pages and are not retold here.",
+            "bn": "সূরার ভেতরে রেখে পড়লে আয়াতটি একটা বৃত্ত পূর্ণ করে। সূরা মুতাফফিফীন শুরু হয়েছে মাপে কম দেওয়া লোকদের দুর্ভোগের ঘোষণা দিয়ে। তারা অন্যের কাছ থেকে নেওয়ার সময় পুরো নেয়, আর অন্যকে মেপে দেওয়ার সময় কম দেয়। এরপর ৮৩:৪ আয়াত প্রশ্ন করে, এরা কি ভাবে না যে এদের আবার ওঠানো হবে? ৮৩:৫ ও ৮৩:৬ আয়াত সেই মহা দিবসের কথা বলে, যেদিন মানুষ বিশ্বজগতের প্রতিপালকের সামনে দাঁড়াবে। শুরুর এ অংশ আর ৮৩:৭ থেকে ৮৩:৯ আয়াতের পাপীদের আমলনামার আলোচনা নিজ নিজ পাতায় আছে, এখানে আবার বলা হচ্ছে না।"
+          },
+          {
+            "en": "What 83:4 raises as a question, 83:11 states as a description. The opening of the surah begins from a dealing in the marketplace and asks about the belief behind it. This verse begins from the belief and names the people who hold it. Read together, they suggest a simple thing. Whether a person expects the Day of Recompense is not only a matter of creed spoken aloud; it shows in how they weigh and measure for others. That is a reading of the surah's order, not a ruling any commentator here makes.",
+            "bn": "৮৩:৪ আয়াত যা প্রশ্ন আকারে তোলে, ৮৩:১১ আয়াত তা বলে বর্ণনা আকারে। সূরার শুরু বাজারের লেনদেন থেকে, তারপর জানতে চায় তার পেছনের বিশ্বাস কী। আর এ আয়াত শুরু করে বিশ্বাস থেকে, তারপর সে বিশ্বাসের লোকদের পরিচয় দেয়। দুটি একসঙ্গে পড়লে একটা সহজ কথা বেরিয়ে আসে। কেউ প্রতিদান দিবসের অপেক্ষা করে কি না, তা শুধু মুখে বলা আকিদার ব্যাপার নয়। অন্যের জন্য সে কেমন করে মাপে আর ওজন করে, তাতেও তা ধরা পড়ে। এটা সূরার বিন্যাস থেকে আমাদের পাঠ, এখানে উল্লেখ করা কোনো তাফসীরকারের রায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Description, Not a Label",
+          "bn": "বর্ণনা, তকমা নয়"
+        },
+        "p": [
+          {
+            "en": "The verse describes what the text describes: a group on whom woe falls on the Day, identified by their denial of it. It licenses nothing against any living person or community. Ibn Zayd's report names the people of shirk, as his own reading, and the commentators speak of deniers in general terms. None of this turns into a verdict that a reader may pass on a neighbour, a colleague or a people. Who among the living dies denying the Day, and who turns back before death, is not known to anyone but Allah.",
+            "bn": "আয়াতটি যা বর্ণনা করে, ঠিক ততটুকুই বলে: একদল লোক, যাদের উপর সেদিন দুর্ভোগ, আর যাদের পরিচয় সেই দিনকে অস্বীকার করা। আজকের কোনো জীবিত মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। ইবন যায়দের বর্ণনায় শিরককারীদের কথা আছে, সেটা তাঁর নিজের পাঠ। তাফসীরকারেরা অস্বীকারকারীদের কথা বলেন সাধারণভাবে। এর কোনোটাই এমন রায় নয়, যা কোনো পাঠক তার প্রতিবেশী, সহকর্মী বা কোনো জাতির উপর চাপিয়ে দিতে পারে। জীবিতদের মধ্যে কে সে দিনকে অস্বীকার করেই মারা যাবে, আর কে মৃত্যুর আগে ফিরে আসবে, তা আল্লাহ ছাড়া কেউ জানে না।"
+          },
+          {
+            "en": "The use the verse leaves to a reader is a mirror, not a list. Its verb is in the present, and its object is a day that has not yet come. The question it puts is whether that day is near in my own reckoning or kept far off. The commentators read the deniers as people who do not believe the Day will happen. A believer who does believe it may still ask whether the weights they use, the words they speak and the promises they keep would look any different if the Day were tomorrow.",
+            "bn": "পাঠকের জন্য আয়াতটির কাজ আয়না হওয়া, তালিকা হওয়া নয়। এর ক্রিয়া বর্তমান কালের, আর লক্ষ্য এমন এক দিন, যা এখনো আসেনি। আয়াত যে প্রশ্ন রাখে তা হলো, আমার নিজের হিসাবে সে দিন কাছে, নাকি দূরে সরিয়ে রাখা? তাফসীরকারেরা অস্বীকারকারী বলতে বোঝেন তাদের, যারা দিনটি ঘটবে বলে বিশ্বাসই করে না। যে মুমিন বিশ্বাস করে, সে-ও নিজেকে জিজ্ঞেস করতে পারে: দিনটি যদি কালই হতো, আমার দাঁড়িপাল্লা, আমার মুখের কথা আর আমার দেওয়া প্রতিশ্রুতি কি অন্যরকম হতো?"
+          }
+        ]
+      }
+    ]
+  },
   "83:14": {
     "sections": [
       {

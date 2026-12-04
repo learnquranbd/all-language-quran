@@ -40427,6 +40427,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold nothing in this world as if it could never move, not even what seems as firm as a mountain, and put your effort into what you will bring to that Day.",
     "lessonBn": "দুনিয়ার কোনো কিছুকেই অনড় ভাববেন না, পাহাড়ের মতো মজবুত মনে হলেও না। বরং সেদিনের জন্য কী নিয়ে যাবেন, সেখানেই আপনার মেহনত দিন।"
+  },
+  "83:11": {
+    "reflectionEn": "The verse before this one pronounces woe, on that Day, upon the deniers. This one says who they are: those who deny the Day of Recompense. Four words, and no list of crimes. What they deny is not some fact about the past but a day still to come, the day on which every deed is paid back. The verb is in the present: they deny, as something they keep doing. The surah around it shows where that leads, from a short measure handed over to a reminder waved away. Few people would say aloud that no such day will come. The harder question is quieter. Do I live as though my deeds will be repaid, or as though that day were very far away?",
+    "reflectionBn": "আগের আয়াত বলেছে, সেদিন দুর্ভোগ অস্বীকারকারীদের। এই আয়াত জানিয়ে দেয় তারা কারা: যারা কর্মফল দিবসকে মিথ্যা বলে। মাত্র চারটি শব্দ, অপরাধের কোনো তালিকা নেই। তারা যা অস্বীকার করে তা অতীতের কোনো ঘটনা নয়, সামনে আসছে এমন এক দিন, যেদিন প্রতিটি আমলের প্রতিদান দেওয়া হবে। ক্রিয়াটি বর্তমান কালের। অর্থাৎ অস্বীকার তাদের চলমান অভ্যাস। চারপাশের আয়াতগুলো দেখায় এ অভ্যাস কোথায় গিয়ে ঠেকে: মাপে কম দেওয়া থেকে শুরু করে উপদেশ শুনেও উড়িয়ে দেওয়া পর্যন্ত। মুখ ফুটে খুব কম মানুষই বলে যে এমন দিন আসবে না। আসল প্রশ্নটা আরও নিঃশব্দ। আমি কি এমনভাবে চলি যেন আমার প্রতিটি আমলের হিসাব মিটিয়ে দেওয়া হবে, নাকি যেন সে দিন বহু দূরে?",
+    "pointsEn": [
+      "Which of my habits would change first if I were certain that the Day of Recompense was near?",
+      "Do I affirm the Day in words while my dealings with people suggest I think it far away?",
+      "When I take a little more than my due, or give a little less, what am I assuming about the day that follows?",
+      "When a reminder of the Day reaches me, do I stop and listen, or do I let it pass as something I have heard before?",
+      "What would it mean this week to act as someone whose every deed will be repaid in full?"
+    ],
+    "pointsBn": [
+      "যদি নিশ্চিত জানতাম কর্মফল দিবস একেবারে কাছে, আমার কোন অভ্যাসটা সবার আগে বদলাত?",
+      "মুখে আমি সে দিনকে মানি, কিন্তু মানুষের সঙ্গে আমার লেনদেন কি বলে না যে দিনটাকে আমি অনেক দূরে ভাবি?",
+      "যখন নিজের পাওনার চেয়ে একটু বেশি নিই, কিংবা অন্যের পাওনা একটু কম দিই, তখন পরের দিনটি সম্পর্কে আমি মনে মনে কী ধরে নিই?",
+      "সে দিনের কথা যখন কানে আসে, আমি কি থেমে মন দিয়ে শুনি, নাকি পুরোনো কথা ভেবে পাশ কাটিয়ে যাই?",
+      "এ সপ্তাহে এমন মানুষের মতো চলা আমার জন্য কী রকম হবে, যার প্রতিটি আমলের পুরো প্রতিদান দেওয়া হবে?"
+    ],
+    "lessonEn": "The deniers are named by what they deny: the Day of Recompense. Let your dealings show that you expect every deed to be repaid.",
+    "lessonBn": "অস্বীকারকারীদের পরিচয় তারা যা অস্বীকার করে তা দিয়েই: কর্মফল দিবস। আপনার লেনদেনেই যেন ফুটে ওঠে যে প্রতিটি আমলের প্রতিদান আপনি আশা করেন।"
   }
 };
 
