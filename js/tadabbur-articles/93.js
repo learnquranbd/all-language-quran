@@ -303,6 +303,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "93:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Favours, One Delicate Word",
+          "bn": "তিন অনুগ্রহ, এক নাজুক শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa wajadaka dallan fa-hada: and He found you dallan, and guided. Three Arabic words, set between two others built the same way: He found you an orphan and sheltered you (93:6), He found you in need and enriched you (93:8). Each favour names an earlier state and then what Allah did with it. The middle state is the one that asks for care, because d-l-l is the root of straying, and the one found here is the Messenger of Allah ﷺ himself. The commentators do not leave the word to its harshest sense.",
+            "bn": "ওয়া ওয়াজাদাকা দাল্লান ফাহাদা: তিনি তোমাকে দাল্লান অবস্থায় পেলেন, তারপর পথ দেখালেন। আরবিতে মাত্র তিনটি শব্দ। দুই পাশে একই গড়নের আরও দুটি আয়াত: ইয়াতীম পেয়ে আশ্রয় দিলেন (৯৩:৬), অভাবী পেয়ে অভাবমুক্ত করলেন (৯৩:৮)। প্রতিটি অনুগ্রহে আগে একটা অবস্থার কথা, তারপর আল্লাহ সে অবস্থাকে কী করলেন তার কথা। মাঝের অবস্থাটা নিয়েই সাবধানে কথা বলতে হয়। দ-ল-ল ধাতুর সাধারণ অর্থ পথ হারানো, আর এখানে যাঁকে পাওয়ার কথা, তিনি স্বয়ং রাসূলুল্লাহ ﷺ। তাফসীরকারেরা শব্দটিকে তার সবচেয়ে কঠোর অর্থে ছেড়ে দেননি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an states the point directly. The word dall, it says, has two meanings, stray and unaware, and here it stands for the second: before he was commissioned as the Prophet ﷺ he was unaware of the divine Shari'a, and then he was granted the status of Prophet and so was guided. Its English rendering of the verse carries the gloss inside it: He found you unaware of the way.",
+            "bn": "মাআরিফুল কুরআন কথাটা সরাসরি বলে দেয়। দাল্ল শব্দের দুই অর্থ: পথভ্রষ্ট, আর অনবহিত। এখানে দ্বিতীয় অর্থটাই উদ্দেশ্য। নবী ﷺ হিসেবে প্রেরিত হওয়ার আগে তিনি আল্লাহর শরীয়ত সম্পর্কে অনবহিত ছিলেন। তারপর তাঁকে নবুওয়াতের মর্যাদা দেওয়া হলো, আর এভাবেই তিনি পথ পেলেন। আয়াতের ইংরেজি অনুবাদেই মাআরিফ ব্যাখ্যাটা ঢুকিয়ে দিয়েছে: তিনি তোমাকে পথ সম্পর্কে অনবহিত পেলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Yet Knowing the Book",
+          "bn": "তখনো কিতাব অজানা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di and al-Muyassar give nearly the same sentence. He found you not knowing what the Book was, nor faith; He taught you what you did not know, and directed you to the best of deeds. As-Sa'di adds: and of character. Both glosses take their opening words from 42:52, where Allah says to His Prophet: you did not know what the Book was, nor faith, but We made it a light by which We guide whom We will of Our servants. The verse is explained by another verse, and that already sets the limit of the word.",
+            "bn": "সা'দী আর মুয়াসসার প্রায় একই বাক্য বলেন। তিনি তোমাকে এমন অবস্থায় পেলেন যখন তুমি জানতে না কিতাব কী, ঈমান কী। তারপর যা জানতে না তা শেখালেন, আর সবচেয়ে উত্তম আমলের তাওফীক দিলেন। সা'দী এর সঙ্গে যোগ করেন: উত্তম চরিত্রেরও। দুজনের ব্যাখ্যার শুরুর কথাগুলো নেওয়া ৪২:৫২ থেকে। সেখানে আল্লাহ তাঁর নবীকে বলছেন, তুমি জানতে না কিতাব কী, ঈমান কী, কিন্তু আমি একে বানিয়েছি আলো, যা দিয়ে আমার বান্দাদের মধ্যে যাকে চাই পথ দেখাই। এক আয়াতের ব্যাখ্যা এল আরেক আয়াত দিয়ে। শব্দটি কতদূর যাবে, তার সীমাও এতেই টানা হয়ে গেল।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic opens the same way: wa wajadaka dallan fa-hada is like His saying in ash-Shura, and he quotes 42:52 to its end, and you surely guide to a straight path. Only then does he add, after the words some of them said, the two childhood readings, which he notes al-Baghawi relates. His abridged English renders the verse: He found you unaware and guided you. Read beside 42:52, the verse traces a line: the one who was taught the Book becomes the one through whom others are guided.",
+            "bn": "ইবন কাসীরের আরবি তাফসীরও শুরু হয় একইভাবে। তিনি বলেন, ওয়া ওয়াজাদাকা দাল্লান ফাহাদা সূরা শূরার ওই আয়াতের মতো, তারপর ৪২:৫২ শেষ পর্যন্ত উদ্ধৃত করেন: আর তুমি অবশ্যই সরল পথের দিকে পথ দেখাও। এরপরই কেবল 'তাদের কেউ কেউ বলেছেন' বলে শৈশবের দুটি ব্যাখ্যা আনেন, আর জানিয়ে দেন যে এ দুটি বাগাভী বর্ণনা করেছেন। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণে আয়াতের অনুবাদ: তিনি তোমাকে অনবহিত পেলেন, তারপর পথ দেখালেন। ৪২:৫২-এর পাশে রাখলে একটা রেখা স্পষ্ট হয়। যাঁকে কিতাব শেখানো হলো, তাঁর মাধ্যমেই অন্যরা পথ পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heedless of What Was Intended",
+          "bn": "যা আসছিল, তা থেকে অনবহিত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's first gloss is ghafil: heedless of what was intended for you in the matter of prophethood, and He guided you, meaning He directed you aright. Dalal here, he says, carries the sense of ghafla, inattention, as in 20:52, where Musa (AS) says, la yadillu rabbi wa la yansa, my Lord neither errs nor forgets, which al-Qurtubi explains as: He does not overlook. Beside it he sets what Allah said of His Prophet in 12:3: and before it you were among the unaware, the same word, ghafilin.",
+            "bn": "কুরতুবীর প্রথম ব্যাখ্যা গাফিল: নবুওয়াতের যে দায়িত্ব তোমার জন্য ঠিক করা ছিল, সে বিষয়ে তুমি অনবহিত ছিলে, তারপর তিনি তোমাকে পথ দেখালেন, অর্থাৎ সঠিক দিশা দিলেন। তাঁর মতে এখানে দালাল মানে গাফলত, খেয়াল না থাকা। যেমন ২০:৫২-তে মূসা (আঃ) বলেন, লা ইয়াদিল্লু রাব্বী ওয়া লা ইয়ানসা, আমার রব ভুল করেন না, ভুলেও যান না। কুরতুবী এর অর্থ করেন: তিনি অমনোযোগী হন না। এর পাশে তিনি রাখেন ১২:৩, যেখানে আল্লাহ তাঁর নবীকে বলছেন: এর আগে তুমি ছিলে অনবহিতদের একজন। সেখানেও শব্দটি গাফিলীন।"
+          },
+          {
+            "en": "Al-Baghawi begins more briefly: dallan from what you are now upon, and He guided you to tawhid and prophethood. He then names al-Hasan, ad-Dahhak and Ibn Kaysan for the fuller version: heedless of the landmarks of prophethood and the rulings of the Shari'a, and He guided you to them. He supports it with the same two verses, 12:3 and 42:52. A last line in his entry reads the word inwardly, under it is said: lost to yourself, not knowing who you are, and He made you know yourself and your state.",
+            "bn": "বাগাভী শুরু করেন আরও সংক্ষেপে: এখন তুমি যার উপর আছ, তা থেকে তুমি অনবহিত ছিলে, তারপর তিনি তোমাকে তাওহীদ ও নবুওয়াতের পথ দেখালেন। এরপর হাসান, দাহহাক ও ইবন কায়সানের নামে বিস্তারিত ব্যাখ্যাটি আনেন। নবুওয়াতের নিদর্শন আর শরীয়তের বিধান সম্পর্কে তুমি গাফিল ছিলে, তিনি সেদিকে তোমাকে পথ দেখালেন। প্রমাণ হিসেবে তিনিও আনেন সেই দুই আয়াত, ১২:৩ ও ৪২:৫২। তাঁর আলোচনার শেষ দিকে 'বলা হয়' দিয়ে একটা ভেতরের দিকের অর্থও আছে: তুমি নিজের কাছেই হারিয়ে ছিলে, জানতে না তুমি কে। তিনি তোমাকে চিনিয়ে দিলেন তোমার নিজেকে, তোমার অবস্থাকে।"
+          },
+          {
+            "en": "Al-Qurtubi gives a second group, from ad-Dahhak, Shahr ibn Hawshab and others: you did not know the Qur'an and the laws, and Allah guided you to the Qur'an and the laws of Islam. He calls this the meaning of 42:52 and refers back to what he set out under ash-Shura. Across these commentators the leading readings share one shape. What was absent before revelation was knowledge: of the Book, of faith in its detail, of the mission that was coming. What Allah gave was that knowledge, and the way to act on it.",
+            "bn": "কুরতুবী আরেকদল মুফাসসিরের কথা আনেন, দাহহাক, শাহর ইবন হাওশাব ও অন্যদের সূত্রে: তুমি কুরআন জানতে না, শরীয়তের বিধানও জানতে না, তারপর আল্লাহ তোমাকে কুরআন ও ইসলামের বিধানের পথ দেখালেন। তাঁর মতে ৪২:৫২-এর অর্থও এটাই, আর এ নিয়ে সূরা শূরায় তিনি যা বলেছেন সেদিকে ইঙ্গিত করেন। এই তাফসীরকারদের প্রধান ব্যাখ্যাগুলোর কাঠামো তাই একই। ওয়াহী আসার আগে যা ছিল না, তা হলো জ্ঞান: কিতাবের জ্ঞান, ঈমানের খুঁটিনাটির জ্ঞান, সামনে আসা দায়িত্বের জ্ঞান। আল্লাহ দিলেন সেই জ্ঞান, আর তা অনুযায়ী চলার পথ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Than You Are Today",
+          "bn": "আজকের অবস্থা থেকে ভিন্ন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own gloss is the shortest of all and the most guarded: He found you upon other than what you are upon today. He does not name the earlier state. He then relays from as-Suddi, through Ibn Humayd and Mihran, that he was on the affair of his people for forty years, and adds a second view under it is said: He found you among a people astray, and guided you. He passes no judgement on either report here.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা সবার চেয়ে ছোট, আর সবচেয়ে সংযত: তিনি তোমাকে পেয়েছিলেন আজ তুমি যে অবস্থায় আছ তার থেকে ভিন্ন অবস্থায়। আগের অবস্থাটা কী ছিল, তার নাম তিনি দেন না। এরপর ইবন হুমাইদ ও মিহরানের সূত্রে সুদ্দীর একটি কথা আনেন: চল্লিশ বছর তিনি তাঁর কওমের ব্যাপারের উপর ছিলেন। তারপর 'বলা হয়' দিয়ে আরেকটি মত: তিনি তোমাকে পেলেন পথহারা এক কওমের মাঝে, তারপর তোমাকে পথ দেখালেন। এখানে তিনি কোনো বর্ণনার উপর রায় দেন না।"
+          },
+          {
+            "en": "Al-Qurtubi reports a view of the same kind and sets its limit in the same breath. Some said he went along outwardly with the general way of his people without showing them a difference; then the report adds: as for shirk, it is not to be thought of him; at most he kept the people's outward customs for forty years. A literal reading, which he attributes to al-Kalbi and as-Suddi, he does not let stand: he says this view and the reply to it were already set out under ash-Shura.",
+            "bn": "কুরতুবীও এ ধরনের একটি মত উল্লেখ করেন, আর সঙ্গে সঙ্গে তার সীমা টেনে দেন। কেউ কেউ বলেছেন, বাইরে থেকে তিনি কওমের সাধারণ চলনের সঙ্গেই ছিলেন, তাদের সামনে কোনো ভিন্নতা প্রকাশ করেননি। বর্ণনাটি তখনই যোগ করে: শিরকের কথা তাঁর সম্পর্কে ভাবাই যায় না। বড়জোর চল্লিশ বছর তিনি কওমের বাহ্যিক রীতিনীতির মধ্যে ছিলেন। কালবী ও সুদ্দীর নামে কুরতুবী একটি আক্ষরিক ব্যাখ্যাও উল্লেখ করেন, কিন্তু তা টিকতে দেন না। তিনি বলেন, এ মত এবং তার জবাব দুটোই সূরা শূরায় আগেই বলা হয়ে গেছে।"
+          },
+          {
+            "en": "The view that the dalal lay around him rather than in him appears in both at-Tabari and al-Qurtubi. Al-Qurtubi gives it from al-Kalbi and al-Farra': He found you among a people astray, and Allah guided them through you. From as-Suddi he has a similar wording: He found your people in error, and guided you to guiding them. These readings describe the idolaters of Makkah in that day as the text describes them. They license nothing against any person or community living now.",
+            "bn": "আরেকটি মত বলে, পথহারা অবস্থা ছিল তাঁর চারপাশে, তাঁর ভেতরে নয়। তাবারী ও কুরতুবী দুজনেই এ মত এনেছেন। কুরতুবী একে আনেন কালবী ও ফাররার সূত্রে: তিনি তোমাকে পেলেন পথহারা এক কওমের মধ্যে, তারপর তোমার মাধ্যমে আল্লাহ তাদের পথ দেখালেন। সুদ্দী থেকেও তিনি কাছাকাছি কথা আনেন: তোমার কওমকে তিনি পেলেন বিভ্রান্তিতে, তারপর তাদের পথ দেখানোর দিকে তোমাকে পথ দেখালেন। এসব ব্যাখ্যা সেদিনের মক্কার মূর্তিপূজকদের কথা বলে, ঠিক যেভাবে বর্ণনায় আছে। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এগুলো কিছুই অনুমোদন করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seeking, Forgetting, Perplexed",
+          "bn": "খোঁজা, ভুলে যাওয়া, দ্বিধা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then collects readings that take dalal in other senses the word can bear, each introduced with it is said. Unguided as to the Hijra, and guided to it. Forgetting to say in sha' Allah when he was asked about the people of the Cave, Dhu l-Qarnayn and the spirit, and then reminded; for that sense of the root he cites 2:282, an tadilla ihdahuma, lest one of the two forget. Seeking the qibla, and guided to it, with 2:144; dalal here means seeking, he explains, because whoever has lost the way is searching for it.",
+            "bn": "এরপর কুরতুবী এমন কিছু ব্যাখ্যা জড়ো করেন, যেখানে দালাল শব্দটি তার অন্য অর্থগুলোতে ধরা হয়েছে। প্রতিটির শুরুতে 'বলা হয়'। হিজরতের পথ জানা ছিল না, তিনি সে পথ দেখালেন। আসহাবে কাহফ, যুলকারনাইন আর রূহ সম্পর্কে প্রশ্ন করা হলে ইনশাআল্লাহ বলতে ভুলে গিয়েছিলেন, তিনি মনে করিয়ে দিলেন। ধাতুর এই অর্থের প্রমাণে তিনি আনেন ২:২৮২, আন তাদিল্লা ইহদাহুমা, যেন দুজনের একজন ভুলে গেলে। কিবলা খুঁজছিলেন, তিনি কিবলা দেখিয়ে দিলেন, প্রমাণ ২:১৪৪। কুরতুবী বলেন, এখানে দালাল মানে খোঁজা, কারণ পথ যে হারায় সে পথ খোঁজে।"
+          },
+          {
+            "en": "Perplexed over how to explain what was revealed to you, and guided to it: here dalal is bewilderment, since one who has lost the way stands perplexed. Al-Qurtubi gives a named version from al-Junaydi, perplexed in explaining the Book, and He taught you the explanation, with 16:44, that you may make clear to people what was sent down to them. Then: neglected among your own people, dalal as being lost to view. And: loving guidance, and guided to it, dalal as love, supported by 12:95, which he glosses as: you are still in your old love.",
+            "bn": "যা নাযিল হয়েছে তা কীভাবে ব্যাখ্যা করবেন, তা নিয়ে দ্বিধায় ছিলেন, তিনি পথ দেখালেন। এখানে দালাল মানে দিশাহারা ভাব, কারণ পথহারা মানুষ দ্বিধায় পড়ে। কুরতুবী জুনাইদীর নামে একটি রূপও আনেন: কিতাবের ব্যাখ্যা নিয়ে তুমি দ্বিধায় ছিলে, তিনি তোমাকে ব্যাখ্যা শেখালেন। সঙ্গে ১৬:৪৪, যেন মানুষের প্রতি যা নাযিল হয়েছে তা তুমি তাদের কাছে স্পষ্ট করে দাও। তারপর আরেক মত: নিজের কওমের মাঝে তুমি ছিলে অবহেলিত, এখানে দালাল মানে হারিয়ে থাকা। আরেকটি: তুমি হিদায়াত ভালোবাসতে, তিনি তার পথ দেখালেন। এখানে দালাল মানে ভালোবাসা, আর প্রমাণ ১২:৯৫, যার অর্থ কুরতুবী করেন: তুমি এখনো তোমার পুরোনো ভালোবাসাতেই আছ।"
+          },
+          {
+            "en": "Some readings carry names. Abu Bakr al-Warraq and others: you loved Abu Talib, and He guided you to the love of your Lord. Bassam ibn 'Abd Allah: lost to yourself, not knowing who you are, and He made you know yourself, the same line al-Baghawi gives without a name. Another rests on an idiom: you were submerged among the people of shirk, and He set you apart from them, as one says water dalla in milk, lost in it. Al-Qurtubi links this sense to 32:10, when we are lost in the earth.",
+            "bn": "কিছু ব্যাখ্যার সঙ্গে নাম জুড়ে আছে। আবু বকর আল-ওয়াররাক ও অন্যরা বলেছেন: তুমি আবু তালিবকে ভালোবাসতে, তিনি তোমাকে তোমার রবের ভালোবাসার পথ দেখালেন। বাসসাম ইবন আবদুল্লাহ বলেছেন: তুমি নিজের কাছে হারিয়ে ছিলে, জানতে না তুমি কে, তিনি তোমাকে নিজেকে চেনালেন। বাগাভী এই কথাটাই এনেছেন নাম ছাড়া। আরেকটি ব্যাখ্যা একটা প্রবাদের উপর দাঁড়ানো: শিরকের লোকদের ভিড়ে তুমি ডুবে ছিলে, তিনি তোমাকে আলাদা করে দিলেন। আরবরা বলে, পানি দুধে দাল্লা হয়েছে, মানে মিশে হারিয়ে গেছে। কুরতুবী এ অর্থের সঙ্গে ৩২:১০ মিলিয়ে দেখান: যখন আমরা মাটিতে হারিয়ে যাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Lone Tree in the Desert",
+          "bn": "মরুভূমির একলা গাছ"
+        },
+        "p": [
+          {
+            "en": "One reading, which al-Qurtubi takes from some of the theologians, turns on a desert image. When the Arabs came on a single tree standing alone in open land, with no other tree near it, they called it dalla, and travellers found the road by it. On this reading Allah says to His Prophet: He found you dallan, meaning there was no one on your religion, you were alone with no one beside you, and through you I guided creation to Me. The word that sounded like straying becomes the landmark by which others stop straying.",
+            "bn": "কুরতুবী কয়েকজন কালামশাস্ত্রবিদের কাছ থেকে একটি ব্যাখ্যা আনেন, যার কেন্দ্রে মরুভূমির একটা ছবি। খোলা প্রান্তরে আশপাশে আর কোনো গাছ নেই, একটা গাছ একা দাঁড়িয়ে আছে। আরবরা এমন গাছকে বলত দাল্লা, আর পথিকেরা তা দেখে রাস্তা চিনে নিত। এ ব্যাখ্যায় আল্লাহ তাঁর নবীকে বলছেন: তোমাকে দাল্লান পেলেন, মানে তোমার দ্বীনের উপর আর কেউ ছিল না, তুমি ছিলে একা, পাশে কেউ নেই। আর তোমার মাধ্যমে আমি সৃষ্টিকে আমার দিকে পথ দেখালাম। যে শব্দ শুনে পথ হারানোর কথা মনে হয়, তা-ই হয়ে ওঠে সেই নিশানা, যা দেখে অন্যরা পথ হারানো থেকে বাঁচে।"
+          },
+          {
+            "en": "Al-Qurtubi then weighs the list. All these sayings are good, he writes; some concern inner meaning and some concern physical events. The lone-tree reading pleases him most, because it gathers together the readings of meaning. He adds a few more: He found you unknown to your people, who did not recognise your worth, and guided the Muslims to you until they believed in you. He also records a variant reading attributed to al-Hasan that turns the subject around, and labels it a reading by way of tafsir.",
+            "bn": "এরপর কুরতুবী পুরো তালিকাটা ওজন করেন। তিনি লেখেন, এসব কথা সবই সুন্দর। কিছু অর্থগত, কিছু বাস্তব ঘটনাকেন্দ্রিক। একলা গাছের ব্যাখ্যাটিই তাঁর সবচেয়ে পছন্দ, কারণ অর্থগত সব ব্যাখ্যা এর ভেতরে এসে মিলে যায়। এরপর তিনি আরও কয়েকটি মত যোগ করেন। একটি হলো: তোমার কওম তোমাকে চিনত না, তোমার মর্যাদা বুঝত না, তারপর তিনি মুসলিমদের তোমার কাছে পৌঁছে দিলেন, শেষে তারা তোমার উপর ঈমান আনল। হাসানের নামে একটি ভিন্ন কিরাআতও তিনি উল্লেখ করেন, যেখানে বাক্যের কর্তা উল্টে যায়। তবে তিনি নিজেই একে বলেন তাফসীরের ধাঁচে পড়া কিরাআত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Lost Child, Briefly Noted",
+          "bn": "হারানো শিশুর কাহিনি, সংক্ষেপে"
+        },
+        "p": [
+          {
+            "en": "The physical readings al-Qurtubi has in mind are the childhood ones. He and al-Baghawi both give, from Ibn 'Abbas (RA), that as a small boy he wandered in the passes of Makkah and was brought back to his grandfather, and both give a night journey with his uncle Abu Talib in which his camel was led off the road and then returned. The two name different narrators for the journey and end the tale in different lands. These accounts, with 42:52, already appear in the article on 93:11, and are not retold here.",
+            "bn": "কুরতুবী যে বাস্তব ঘটনাকেন্দ্রিক ব্যাখ্যার কথা বলেন, সেগুলো শৈশবের। তিনি আর বাগাভী দুজনেই ইবন আব্বাস (রাঃ)-এর সূত্রে আনেন যে ছোটবেলায় তিনি মক্কার গিরিপথে হারিয়ে গিয়েছিলেন, পরে তাঁকে দাদার কাছে ফিরিয়ে দেওয়া হয়। দুজনেই আরেকটি রাতের সফরের কথা আনেন, চাচা আবু তালিবের সঙ্গে। সেখানে তাঁর উটনী পথ থেকে সরিয়ে নেওয়া হয়েছিল, তারপর আবার পথে ফেরানো হয়। সফরের ঘটনায় দুজন ভিন্ন বর্ণনাকারীর নাম দেন, কাহিনির শেষও টানেন ভিন্ন দেশে। এসব বর্ণনা, ৪২:৫২ সহ, ৯৩:১১-এর প্রবন্ধে আগেই এসেছে, তাই এখানে আর বলা হলো না।"
+          },
+          {
+            "en": "Al-Qurtubi also carries, from Ka'b, a long story of the infant lost near Makkah when his nursing ended, and an unattributed reading that places the verse on the night of the Mi'raj. Neither comes with a chain in his entry. No commentator fetched for this verse attaches a hadith to it, sound or otherwise, and Ibn Kathir's abridged English gives none here either. The meaning of the verse rests on the tafsirs and on 42:52, not on a narration.",
+            "bn": "কুরতুবী কা'বের সূত্রে আরেকটি লম্বা কাহিনিও আনেন: দুধপান শেষ হওয়ার পর মক্কার কাছে শিশুটি হারিয়ে গিয়েছিল। আরেকটি ব্যাখ্যা কারও নাম ছাড়া আসে, যা আয়াতটিকে মি'রাজের রাতের সঙ্গে যুক্ত করে। তাঁর আলোচনায় এ দুটির কোনোটিরই সনদ নেই। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, সহীহ বা অন্য কোনো মানের। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও এখানে কোনো হাদীস নেই। আয়াতের অর্থ দাঁড়িয়ে আছে তাফসীর আর ৪২:৫২-এর উপর, কোনো বর্ণনার উপর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taught, Then Patient With Askers",
+          "bn": "শিখে নিয়ে প্রশ্নকারীর প্রতি ধৈর্য"
+        },
+        "p": [
+          {
+            "en": "The surah pairs each favour with a duty. Ibn Kathir's abridged English reads 93:10 back onto this verse: just as Allah guided you, do not scorn the one who asks for knowledge, seeking to be guided. On that reading the one who comes asking in 93:10 includes the person who does not yet know, and the Prophet ﷺ, who was found without the Book and taught it, is told how such a person is to be received. The memory of having been guided becomes patience with those who still ask.",
+            "bn": "সূরাটি প্রতিটি অনুগ্রহের সঙ্গে একটি করে দায়িত্ব জুড়ে দেয়। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৯৩:১০-কে এই আয়াতের সঙ্গে মিলিয়ে পড়ে: আল্লাহ যেমন তোমাকে পথ দেখিয়েছেন, তেমনি যে জ্ঞান চাইতে আসে, পথ পেতে চায়, তাকে তুচ্ছ করো না। এ পাঠে ৯৩:১০-এর প্রার্থীর মধ্যে সেই মানুষটিও পড়ে, যে এখনো জানে না। আর নবী ﷺ, যাঁকে কিতাব ছাড়া পাওয়া গিয়েছিল আর পরে কিতাব শেখানো হয়েছিল, তাঁকেই বলা হচ্ছে এমন মানুষকে কীভাবে গ্রহণ করতে হবে। পথ পাওয়ার স্মৃতি এভাবে পরিণত হয় প্রশ্নকারীর প্রতি ধৈর্যে।"
+          },
+          {
+            "en": "As-Sa'di's gloss points at what the guidance produced: not only knowledge, but direction to the best of deeds and of character. Guidance in this verse is something given and then lived. If the one chosen to carry the message is told that his knowledge of it came from his Lord, then whatever a believer knows of faith today came the same way, by being taught, and is held as a gift rather than an achievement.",
+            "bn": "সা'দীর ব্যাখ্যা দেখিয়ে দেয়, এই হিদায়াত কী ফল দিয়েছিল: শুধু জ্ঞান নয়, উত্তম আমল আর উত্তম চরিত্রের তাওফীকও। এ আয়াতে হিদায়াত এমন জিনিস, যা দেওয়া হয়, তারপর জীবনে চর্চা করা হয়। বার্তা বহনের জন্য যাঁকে বেছে নেওয়া হলো, তাঁকেই যদি বলা হয় যে এর জ্ঞান এসেছে তাঁর রবের কাছ থেকে, তাহলে আজ একজন মুমিন দ্বীনের যা কিছু জানে, তা-ও এসেছে একই পথে, শেখানোর মাধ্যমে। সেটা তার কৃতিত্ব নয়, তার কাছে রাখা দান।"
+          },
+          {
+            "en": "That also sets the tone for how such knowledge is shared. The verses around this one move from what Allah did to how others are to be treated: the orphan not crushed, the one who asks not driven off, the favour spoken of. Someone who remembers a time of not knowing has less room for harshness with a person who is there now. The tafsirs give no single verdict on dallan, but they meet on this: what was lacking was supplied, and the supply came from Allah.",
+            "bn": "এ জ্ঞান অন্যকে কীভাবে দিতে হবে, তার সুরও এখান থেকে ঠিক হয়। এ আয়াতের আশপাশের আয়াতগুলো আল্লাহ কী করেছেন সেখান থেকে চলে যায় অন্যদের সঙ্গে কেমন আচরণ করতে হবে সেদিকে: ইয়াতীমের প্রতি কঠোরতা নয়, প্রার্থীকে ধমক নয়, আর রবের নি'মাতের কথা বলা। নিজের না-জানার দিনগুলো যার মনে আছে, আজ যে সেই অবস্থায় আছে তার প্রতি কঠোর হওয়ার জায়গা তার কম। দাল্লান শব্দের ব্যাপারে তাফসীরগুলো একটিমাত্র রায় দেয় না। তবে এক জায়গায় সবাই মেলে: যা ছিল না, তা পূরণ করা হয়েছে, আর পূরণ করেছেন আল্লাহ।"
+          }
+        ]
+      }
+    ]
+  },
   "93:11": {
     "sections": [
       {

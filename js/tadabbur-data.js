@@ -40925,6 +40925,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You did not make yourself, or choose whether to be a man or a woman; remember the One who created both, and let your effort answer to Him.",
     "lessonBn": "আপনি নিজেকে বানাননি, পুরুষ বা নারী হওয়াও নিজে বেছে নেননি। যিনি দুজনকেই সৃষ্টি করেছেন তাঁকে মনে রাখুন, আর আপনার চেষ্টা যেন তাঁর কাছে জবাবদিহি করতে পারে।"
+  },
+  "93:7": {
+    "reflectionEn": "Three favours sit side by side here: an orphan given shelter, one who did not yet know the way shown it, one in need made content. The middle word, dallan, is the delicate one. It is read as not yet knowing the Book or what faith would ask, unaware of the prophethood that was coming, and then taught. Even the best of creation is told that his guidance came from his Lord, not from himself. If that is said to him, how much more is it true of me? Whatever I know of the way, I was found without it and given it. And the surah soon turns this favour outward: the one who comes asking is not to be driven off.",
+    "reflectionBn": "এখানে তিনটি অনুগ্রহ পাশাপাশি রাখা: ইয়াতীমকে আশ্রয় দেওয়া, যে তখনো পথ জানত না তাকে পথ দেখানো, আর অভাবীকে অভাবমুক্ত করা। মাঝের শব্দটি, দাল্লান, সবচেয়ে নাজুক। এর অর্থ ধরা হয় এভাবে: তখনো কিতাব চেনা হয়নি, ঈমান কী দাবি করে তা জানা হয়নি, সামনে যে নবুওয়াত আসছে সে খবরও ছিল না। তারপর শিখিয়ে দেওয়া হলো। সৃষ্টির সেরা মানুষটিকেই বলা হচ্ছে, তাঁর হিদায়াত এসেছে তাঁর রবের কাছ থেকে, নিজের কাছ থেকে নয়। তাঁর বেলায় যদি এ কথা বলা হয়, আমার বেলায় তা আরও কত বেশি সত্য! পথের যতটুকু আমি জানি, তা ছাড়াই আমাকে পাওয়া গিয়েছিল, তারপর দেওয়া হয়েছে। আর সূরাটি একটু পরেই এই অনুগ্রহকে বাইরের দিকে ফিরিয়ে দেয়: যে চাইতে আসে, তাকে ধমকে তাড়ানো চলবে না।",
+    "pointsEn": [
+      "What do I know of faith today that I once did not know, and do I remember who taught it to me?",
+      "When I speak of my own guidance, do I speak of it as an achievement or as a gift I was given?",
+      "Who around me is still looking for the way, and how do I answer them when they ask?",
+      "Have I met someone's not-knowing with an impatience I would not have wanted when I did not know?",
+      "Which time in my own life fits this verse: a time I could not see the way and was shown it?"
+    ],
+    "pointsBn": [
+      "দ্বীনের কোন কথা আজ আমি জানি, যা একসময় জানতাম না? কে শিখিয়েছেন, তা কি আমার মনে আছে?",
+      "নিজের হিদায়াতের কথা যখন বলি, তখন কি তা নিজের কৃতিত্ব হিসেবে বলি, নাকি পাওয়া দান হিসেবে?",
+      "আমার আশপাশে কে এখনো পথ খুঁজছে? সে কিছু জিজ্ঞেস করলে আমি কীভাবে জবাব দিই?",
+      "কারও না-জানার সামনে আমি কি এমন অধৈর্য হয়েছি, যা নিজের না-জানার দিনে আমি চাইতাম না?",
+      "আমার জীবনের কোন সময়টা এ আয়াতের সঙ্গে মেলে, যখন পথ দেখতে পাচ্ছিলাম না আর আমাকে দেখিয়ে দেওয়া হলো?"
+    ],
+    "lessonEn": "Whatever guidance you have was given, not produced by yourself; remember the One who found you without it, and be gentle with those still asking the way.",
+    "lessonBn": "আপনার যা হিদায়াত আছে তা দান, নিজের তৈরি নয়। যিনি আপনাকে তা ছাড়াই পেয়ে পথ দেখিয়েছেন তাঁকে মনে রাখুন, আর যারা এখনো পথ জিজ্ঞেস করছে তাদের প্রতি কোমল হোন।"
   }
 };
 
