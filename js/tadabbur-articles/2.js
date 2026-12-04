@@ -467,6 +467,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Warning Met With a Claim",
+          "bn": "সতর্কবাণীর জবাবে দাবি"
+        },
+        "p": [
+          {
+            "en": "Wa-idha qila lahum la tufsidu fi al-ard, qalu innama nahnu muslihun: and when it is said to them, do not cause corruption on the earth, they say, we are but reformers. The verse continues the portrait that began at 2:8, of people who say they believe and do not. Al-Qurtubi notes that idha points to a time still to come and signals that the awaited act does take place: the warning is given, and the answer is sure to follow it.",
+            "bn": "ওয়া ইযা কীলা লাহুম লা তুফসিদূ ফিল আরদ, কালূ ইন্নামা নাহনু মুসলিহূন: তাদের যখন বলা হয়, পৃথিবীতে ফাসাদ সৃষ্টি করো না, তারা বলে, আমরা তো কেবল সংশোধনকারী। ২:৮ আয়াতে যে ছবি আঁকা শুরু হয়েছিল, এ আয়াত তারই ধারাবাহিকতা। সেখানে এমন লোকদের কথা, যারা মুখে ঈমানের দাবি করে অথচ মুমিন নয়। কুরতুবী বলেন, ইযা শব্দটি সামনের সময়ের দিকে ইঙ্গিত করে, আর জানিয়ে দেয় যে প্রত্যাশিত কাজটি ঘটবেই। অর্থাৎ সতর্ক করা হবে, আর জবাবও নিশ্চিত আসবে।"
+          },
+          {
+            "en": "The verb qila leaves the speaker unnamed. Al-Baghawi says it was the believers who told them, and at-Tabari, closing his discussion, also speaks of the believers who forbade them corruption. The next verse, 2:12, gives Allah's own reply: unquestionably, it is they who are the corrupters, but they perceive it not. Ma'arif al-Qur'an puts the theme plainly: what thief would call himself a thief? Order is judged by what people do, not by what they say.",
+            "bn": "কীলা ক্রিয়ায় বক্তার নাম নেই। বাগাভী বলেন, কথাটা তাদের বলেছিলেন মুমিনরা। তাবারীও আলোচনার শেষে সেই মুমিনদের কথা বলেন, যাঁরা তাদের ফাসাদ থেকে নিষেধ করতেন। পরের আয়াত ২:১২ আল্লাহর নিজের জবাব দেয়: জেনে রাখো, তারাই আসল ফাসাদকারী, কিন্তু তারা টের পায় না। মাআরিফুল কুরআন মূল কথাটা সোজা করে বলে: কোন চোর নিজেকে চোর বলে? মানুষ শৃঙ্খলার পক্ষে না বিপক্ষে, তার বিচার হয় সে কী করে তা দিয়ে, কী বলে তা দিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Yet Come, or Already Here",
+          "bn": "এখনো আসেনি, নাকি এসে গেছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens by saying that the people of interpretation differed over this verse. He reports from Salman al-Farisi (RA), through two chains reaching al-A'mash, that he said of it: the people of this verse have not come yet. Others gave a plainer answer. Through as-Suddi's chain from Ibn 'Abbas (RA), Ibn Mas'ud (RA) and a number of the Prophet's ﷺ Companions, at-Tabari reports: they are the hypocrites.",
+            "bn": "তাবারী শুরুতেই জানান, এ আয়াতের ব্যাখ্যায় মুফাসসিরদের মধ্যে মতভেদ হয়েছে। আ'মাশ পর্যন্ত পৌঁছানো দুটি সনদে তিনি সালমান ফারসী (রাঃ) থেকে বর্ণনা করেন, তিনি এ আয়াত সম্পর্কে বলেছিলেন: এ আয়াতের লোকেরা এখনো আসেনি। অন্যরা সোজা উত্তর দিয়েছেন। সুদ্দীর সনদে ইবন আব্বাস (রাঃ), ইবন মাসউদ (রাঃ) এবং নবী ﷺ-এর একদল সাহাবী থেকে তাবারী বর্ণনা করেন: এরা মুনাফিক।"
+          },
+          {
+            "en": "At-Tabari judges the second reading the more fitting. The verse came down, he says, about the hypocrites who lived in the time of the Messenger ﷺ, even though everyone of their description after them, up to the Day of Judgment, is meant by it as well. His reason is that the authorities among the commentators agree these verses describe hypocrites among the Companions in the Prophet's ﷺ time and came down about them, and an agreed reading is more fitting than a saying with no evidence from a root or a parallel.",
+            "bn": "তাবারীর বিচারে দ্বিতীয় ব্যাখ্যাটিই বেশি সংগত। তিনি বলেন, আয়াতটি নাযিল হয়েছে রাসূলুল্লাহ ﷺ-এর যুগের মুনাফিকদের সম্পর্কে। তবে তাদের পরে কিয়ামত পর্যন্ত যারাই এমন স্বভাবের হবে, তারাও এর আওতায় পড়ে। কারণ হিসেবে তিনি বলেন, মুফাসসিরদের মধ্যে যাঁদের কথা প্রমাণ হিসেবে গণ্য, তাঁরা একমত যে এ আয়াতগুলো নবী ﷺ-এর যুগে সাহাবীদের মাঝে থাকা মুনাফিকদের বর্ণনা, তাদের নিয়েই নাযিল। আর সর্বসম্মত ব্যাখ্যা এমন কথার চেয়ে উত্তম, যার পক্ষে কোনো মূল দলিল বা সমতুল্য নজির নেই।"
+          },
+          {
+            "en": "He then reconciles Salman's words instead of discarding them. Salman may have said it after those of the Prophet's ﷺ time had passed away, speaking of those still to come, not meaning that nobody of this description had yet lived. Ibn Kathir, quoting at-Tabari, words the explanation differently: Salman meant that those who come later with this description are greater in corruption. Al-Baghawi names the hypocrites, then adds, under the words it is said, that the verse speaks of the Jews.",
+            "bn": "সালমানের কথা তিনি বাদ দেন না, বরং মিলিয়ে নেন। হতে পারে নবী ﷺ-এর যুগের সেই লোকেরা দুনিয়া ছেড়ে যাওয়ার পর সালমান কথাটা বলেছিলেন। তখন তিনি বলছিলেন ভবিষ্যতে যারা আসবে তাদের কথা। তাঁর উদ্দেশ্য এটা ছিল না যে এমন স্বভাবের কেউ আগে কখনো ছিল না। ইবন কাসীর তাবারীকে উদ্ধৃত করতে গিয়ে ব্যাখ্যাটা একটু অন্যভাবে বলেন: সালমান বোঝাতে চেয়েছেন, পরে যারা এ স্বভাব নিয়ে আসবে, তারা আরও বড় ফাসাদকারী। বাগাভী মুনাফিকদের কথা বলার পর 'বলা হয়' শব্দে আরেকটি মত আনেন: আয়াতটি ইহুদিদের সম্পর্কে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning Away From the Upright",
+          "bn": "সোজা পথ ছেড়ে উল্টো দিকে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi defines the word before the verse. Fasad is the opposite of salah, soundness, and its reality is turning away from what is upright to its opposite. On the verse itself the early readings differ in emphasis. As-Suddi's chain from Ibn 'Abbas (RA), Ibn Mas'ud (RA) and the Companions says the fasad is kufr and acting in disobedience. Abu al-'Aliya, in Ibn Kathir's report, reads la tufsidu as do not disobey on the earth, and Ibn Kathir says ar-Rabi' ibn Anas and Qatada said the same.",
+            "bn": "আয়াতে যাওয়ার আগে কুরতুবী শব্দটার সংজ্ঞা দেন। ফাসাদ হলো সালাহ, অর্থাৎ সুস্থতা ও ঠিক থাকার বিপরীত। এর আসল রূপ হলো সোজা অবস্থা ছেড়ে তার উল্টো দিকে সরে যাওয়া। আয়াতের ব্যাখ্যায় প্রথম যুগের বর্ণনাগুলো জোর দেয় ভিন্ন ভিন্ন জায়গায়। ইবন আব্বাস (রাঃ), ইবন মাসউদ (রাঃ) ও সাহাবীদের থেকে সুদ্দীর সনদ বলে, ফাসাদ মানে কুফর আর গুনাহের কাজ করা। ইবন কাসীরের বর্ণনায় আবুল আলিয়া লা তুফসিদূর অর্থ করেন: পৃথিবীতে নাফরমানি করো না। ইবন কাসীর বলেন, রবী ইবন আনাস ও কাতাদাও একই কথা বলেছেন।"
+          },
+          {
+            "en": "Abu al-'Aliya gives the reason in a sentence that at-Tabari also carries through ar-Rabi': whoever disobeys Allah on the earth, or commands disobedience to Him, has caused corruption in it, because the earth and the heaven are set right by obedience. Al-Qurtubi and al-Baghawi put kufr first. Al-Qurtubi adds siding with its people and splitting people away from faith in Muhammad ﷺ and the Qur'an. Al-Baghawi adds holding people back from that faith, and records a further view that the command simply means do not disbelieve.",
+            "bn": "আবুল আলিয়া এর কারণও বলে দেন, আর তাবারীও রবীর সূত্রে কথাটা এনেছেন: যে পৃথিবীতে আল্লাহর নাফরমানি করে, কিংবা নাফরমানির হুকুম দেয়, সে পৃথিবীতে ফাসাদ ঘটায়। কেননা আসমান আর জমিন ঠিক থাকে আনুগত্যে। কুরতুবী ও বাগাভী সবার আগে রাখেন কুফরকে। কুরতুবী এর সঙ্গে যোগ করেন কাফিরদের পক্ষ নেওয়া, আর মানুষকে মুহাম্মাদ ﷺ ও কুরআনের প্রতি ঈমান থেকে সরিয়ে দেওয়া। বাগাভী যোগ করেন মানুষকে সেই ঈমান থেকে আটকে রাখা। তিনি আরেকটি মতও আনেন: হুকুমটির সোজা অর্থ, কুফরী করো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Corruption Gathered In",
+          "bn": "ফাসাদের ভেতরে যা যা ছিল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gathers the whole of it in a single definition: corruption on the earth is doing in it what Allah has forbidden, and wasting what He commanded to be kept. He draws the sense from the angels' question in 2:30, will You place on it someone who causes corruption in it, which he reads as someone who disobeys You and opposes Your command. The hypocrites, he says, are corrupters in just this sense.",
+            "bn": "তাবারী পুরো বিষয়টা একটিমাত্র সংজ্ঞায় বেঁধে দেন। পৃথিবীতে ফাসাদ মানে সেখানে এমন কাজ করা যা আল্লাহ নিষেধ করেছেন, আর যা রক্ষা করার হুকুম দিয়েছেন তা নষ্ট করা। অর্থটা তিনি নেন ২:৩০ আয়াতে ফেরেশতাদের প্রশ্ন থেকে: আপনি কি সেখানে এমন কাউকে বসাবেন যে সেখানে ফাসাদ করবে? তাঁর ব্যাখ্যায় এর মানে, এমন কাউকে যে আপনার নাফরমানি করবে, আপনার হুকুমের বিরোধিতা করবে। তিনি বলেন, মুনাফিকরা ঠিক এ অর্থেই ফাসাদকারী।"
+          },
+          {
+            "en": "They disobey their Lord on the earth and commit what He forbade. They neglect His obligations. They doubt His religion, though He accepts no deed from anyone without belief in it and certainty of its truth. They lie to the believers by claiming the opposite of the doubt they hold. And whenever they find a way, they back those who deny Allah, His books and His messengers against the friends of Allah. That, at-Tabari says, is the corruption of the hypocrites, and all the while they reckon themselves reformers.",
+            "bn": "তারা পৃথিবীতে রবের নাফরমানি করে, তিনি যা নিষেধ করেছেন তা-ই করে। তাঁর ফরজগুলো নষ্ট করে। তাঁর দীন নিয়ে সন্দেহে থাকে, অথচ সেই দীনের প্রতি বিশ্বাস আর তার সত্যতায় দৃঢ় প্রত্যয় ছাড়া আল্লাহ কারও কোনো আমল কবুল করেন না। ভেতরে সন্দেহ পুষে রেখে মুমিনদের সামনে উল্টো দাবি করে তাদের সঙ্গে মিথ্যা বলে। আর সুযোগ পেলেই আল্লাহর বন্ধুদের বিরুদ্ধে তাদের সাহায্য করে, যারা আল্লাহ, তাঁর কিতাব ও রাসূলদের অস্বীকার করে। তাবারী বলেন, এ-ই মুনাফিকদের ফাসাদ। আর এর মধ্যেও তারা নিজেদের সংশোধনকারী ভাবে।"
+          },
+          {
+            "en": "Two shorter commentaries add one more item. The Muyassar lists disbelief and sins, spreading the believers' secrets, and allying with the disbelievers; as-Sa'di likewise counts exposing the believers' secrets to their enemy, and allying with the disbelievers. Al-Qurtubi records, under the words it is said, that the earth was full of corruption before the Prophet ﷺ was sent and was set right by his sending, so that sinning afterwards is corruption after reform, and he cites 7:56: do not cause corruption on the earth after its reformation.",
+            "bn": "দুটি সংক্ষিপ্ত তাফসীর আরও একটি বিষয় যোগ করে। মুয়াসসার গুনে দেয় কুফর ও গুনাহ, মুমিনদের গোপন কথা ফাঁস করা, আর কাফিরদের সঙ্গে বন্ধুত্ব। সা'দীও একইভাবে ধরেন মুমিনদের গোপন বিষয় তাদের শত্রুর কাছে প্রকাশ করা আর কাফিরদের সঙ্গে বন্ধুত্ব রাখা। কুরতুবী 'বলা হয়' শব্দে একটি মত আনেন: নবী ﷺ প্রেরিত হওয়ার আগে পৃথিবী ফাসাদে ভরা ছিল, তাঁর আগমনে তা ঠিক হয়েছে। তাই এরপর গুনাহ করা মানে সংশোধনের পরে ফাসাদ। এর সমর্থনে তিনি ৭:৫৬ আয়াত উদ্ধৃত করেন: সংশোধনের পর পৃথিবীতে ফাসাদ করো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Weight of Innama",
+          "bn": "ইন্নামা শব্দের ভার"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an stops at their first word. Innama, it says, carries not only emphasis but exclusivity: we are nothing but reformers, and nothing we do could have anything to do with disorder. What they meant by reform is reported two ways. Ibn 'Abbas (RA), through Ibn Ishaq's chain from 'Ikrima or Sa'id ibn Jubayr, explains it as: we only want to make peace between the two parties, the believers and the People of the Book.",
+            "bn": "মাআরিফুল কুরআন তাদের প্রথম শব্দটাতেই থামে। ইন্নামা শব্দে শুধু জোর নেই, আছে সীমাবদ্ধতাও। অর্থাৎ আমরা সংশোধনকারী ছাড়া আর কিছুই নই, আমাদের কোনো কাজের সঙ্গে বিশৃঙ্খলার কোনো সম্পর্ক থাকতেই পারে না। সংশোধন বলতে তারা কী বোঝাত, সে বিষয়ে দুটি বর্ণনা আছে। ইবন ইসহাকের সনদে, ইকরিমা অথবা সাঈদ ইবন জুবাইরের মাধ্যমে, ইবন আব্বাস (রাঃ) এর ব্যাখ্যা দেন: আমরা শুধু দুই পক্ষের মধ্যে মীমাংসা চাই, মুমিনদের আর আহলে কিতাবের।"
+          },
+          {
+            "en": "At-Tabari notes that others differed with Ibn 'Abbas (RA). Mujahid, through Ibn Jurayj, says that when they committed disobedience and were told not to do this or that, they answered: we are on guidance, we are reformers. At-Tabari does not choose between the two. Whichever it was, he says, they doubtless reckoned that they were reformers in what they did, whether between the Jews and the Muslims or in their religion; they were good-doers in their own eyes and wrongdoers in Allah's sight.",
+            "bn": "তাবারী জানান, এ বিষয়ে অন্যরা ইবন আব্বাস (রাঃ)-এর সঙ্গে ভিন্নমত করেছেন। ইবন জুরাইজের সূত্রে মুজাহিদ বলেন, তারা যখন নাফরমানি করত আর তাদের বলা হতো এটা কোরো না, ওটা কোরো না, তখন তারা বলত: আমরা হিদায়াতের উপর আছি, আমরা সংশোধনকারী। তাবারী দুটির কোনোটিকে বেছে নেন না। তিনি বলেন, যেটাই হোক, ইহুদি আর মুসলমানদের মাঝে হোক কিংবা নিজেদের দীনের ব্যাপারে, তারা নিঃসন্দেহে নিজেদের সংশোধনকারী মনে করত। নিজেদের চোখে তারা ছিল সৎকর্মশীল, আর আল্লাহর কাছে অপরাধী।"
+          },
+          {
+            "en": "Here the commentators part ways on how the claim was meant. Al-Qurtubi says they said it on their own reckoning, because their corruption was reform in their eyes, and he reports from Ibn 'Abbas (RA) and others that they meant their siding with the disbelievers as reconciliation. Ma'arif reads they perceive it not in 2:12 the same way. Al-Baghawi, by contrast, says they said it as a lie, like their earlier claim we believe, and the Muyassar says they answered lying and arguing. Both readings stand as the commentators give them.",
+            "bn": "দাবিটা তারা কোন মন থেকে করত, এখানে মুফাসসিরদের পথ আলাদা হয়ে যায়। কুরতুবী বলেন, কথাটা তারা বলত নিজেদের ধারণা থেকেই, কারণ তাদের চোখে তাদের ফাসাদই ছিল সংশোধন। ইবন আব্বাস (রাঃ) ও অন্যদের থেকে তিনি আনেন, কাফিরদের পক্ষ নেওয়াকে তারা মীমাংসা বলেই ভাবত। মাআরিফ ২:১২ আয়াতের 'তারা টের পায় না' কথাটাও এভাবেই পড়ে। অন্যদিকে বাগাভী বলেন, কথাটা তারা বলত মিথ্যা হিসেবে, যেমন আগে মিথ্যা বলেছিল 'আমরা ঈমান এনেছি'। মুয়াসসারও বলে, তারা জবাব দিত মিথ্যা আর তর্কের সুরে। দুটি ব্যাখ্যাই এখানে রইল, মুফাসসিররা যেভাবে দিয়েছেন সেভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping Friends on Both Sides",
+          "bn": "দুই শিবিরেই বন্ধুত্ব রাখা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir calls at-Tabari's list good, and adds that taking the disbelievers as allies over the believers is itself a kind of corruption on the earth. He cites 8:73, which warns of turmoil and great corruption on the earth, and says Allah thereby cut alliance between believers and disbelievers; then 4:144, do not take the disbelievers as allies instead of the believers, and 4:145, on the hypocrites in the lowest depth of the Fire. He then reads the claim through it: we want to keep on good terms with both parties, and make peace with these and those.",
+            "bn": "ইবন কাসীর তাবারীর তালিকাকে ভালো বলেন, আর যোগ করেন যে মুমিনদের বাদ দিয়ে কাফিরদের বন্ধু বানানোও পৃথিবীতে ফাসাদের একটি রূপ। তিনি উদ্ধৃত করেন ৮:৭৩, যেখানে পৃথিবীতে ফিতনা আর বড় ফাসাদের সতর্কবাণী আছে, আর বলেন, এর মাধ্যমে আল্লাহ মুমিন ও কাফিরের মাঝে বন্ধুত্বের বাঁধন কেটে দিয়েছেন। তারপর ৪:১৪৪: মুমিনদের ছেড়ে কাফিরদের বন্ধু বানিয়ো না। আর ৪:১৪৫, যেখানে মুনাফিকদের ঠাঁই জাহান্নামের সর্বনিম্ন স্তরে। এরপর তিনি দাবিটার অর্থ করেন এই আলোকে: আমরা দুই পক্ষের সঙ্গেই ভালো সম্পর্ক রাখতে চাই, এদের সঙ্গেও মিটমাট, ওদের সঙ্গেও।"
+          },
+          {
+            "en": "He explains why the hypocrite in particular is the source of the harm. His outward show is faith, so the believers cannot tell what he is; he deceives them with words that have no reality behind them, and sides with the disbelievers against them. Had he stayed in his first state, Ibn Kathir says, his evil would have been lighter. And had he made his deeds sincere for Allah, with his words matching his actions, he would have succeeded.",
+            "bn": "ক্ষতির উৎস বিশেষ করে মুনাফিক কেন, ইবন কাসীর তা বুঝিয়ে বলেন। তার বাইরের চেহারা ঈমানের, তাই মুমিনরা তাকে চিনতে পারে না। ভেতরে সত্য নেই এমন কথা দিয়ে সে তাদের ধোঁকা দেয়, আর তাদের বিরুদ্ধে কাফিরদের পক্ষ নেয়। ইবন কাসীর বলেন, সে যদি আগের অবস্থাতেই থাকত, তার অনিষ্ট হালকা হতো। আর যদি আল্লাহর জন্য আমল খাঁটি করত, তার কথা আর কাজ এক হতো, তবে সে সফল হতো।"
+          },
+          {
+            "en": "At-Tabari puts the same point in terms of what was owed. Allah had obliged them, he says, as He obliged the believers, to believe in the Messenger ﷺ and what he brought, and to stand with the Muslims against the Jews then at war with them. Their meeting those Jews as allies, together with their doubt about his prophethood, was therefore the greatest corruption, though they counted it reform and guidance. This is his reading of a conflict in the Prophet's ﷺ lifetime.",
+            "bn": "তাবারী একই কথা বলেন কর্তব্যের ভাষায়। তিনি বলেন, আল্লাহ মুমিনদের মতো তাদের উপরও ফরজ করেছিলেন রাসূল ﷺ ও তাঁর আনা বিষয়ের প্রতি ঈমান আনা, আর তখন যে ইহুদিরা মুসলমানদের সঙ্গে যুদ্ধে ছিল, তাদের বিরুদ্ধে মুসলমানদের পাশে থাকা। তাই সেই ইহুদিদের সঙ্গে বন্ধুর মতো মেলামেশা, আর সঙ্গে তাঁর নবুওয়াত নিয়ে সন্দেহ, এ ছিল সবচেয়ে বড় ফাসাদ। যদিও তারা একে সংশোধন আর হিদায়াত বলেই গণ্য করত। এটি নবী ﷺ-এর জীবদ্দশার একটি নির্দিষ্ট সংঘাত নিয়ে তাঁর ব্যাখ্যা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wrong Under a Right Name",
+          "bn": "ভালো নামের আড়ালে অন্যায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di names what makes the claim so grave. They combined doing corruption with presenting it as no corruption at all but reform, turning realities upside down, and joining the doing of falsehood to the belief that it is truth. That, he says, is a greater crime than that of a person who commits a sin while believing it to be a sin. The second person is nearer to safety, and there is more hope that he will return.",
+            "bn": "দাবিটা কেন এত গুরুতর, সা'দী তা স্পষ্ট করে দেন। তারা ফাসাদ করেছে, আবার সেটাকে ফাসাদ নয় বরং সংশোধন বলে দেখিয়েছে। এতে সত্যকে উল্টে দেওয়া হয়। বাতিল কাজ করা আর সেই বাতিলকে হক বলে বিশ্বাস করা, দুটো একসঙ্গে জুড়ে যায়। সা'দী বলেন, এটা সেই মানুষের অপরাধের চেয়েও বড়, যে গুনাহ করে কিন্তু জানে এটা গুনাহ। দ্বিতীয় জন নিরাপত্তার বেশি কাছে, আর তার ফিরে আসার আশাও বেশি।"
+          },
+          {
+            "en": "At-Tabari draws a consequence from 2:12. Their reckoning that they were reformers did not lift Allah's punishment from them or lighten it. Instead He made the lowest depth of His Fire due to them, and the immediate disgrace of His own condemnation: unquestionably, it is they who are the corrupters. At-Tabari takes this as the clearest proof against a group who held that Allah's punishment is deserved only by someone who defies his Lord knowingly, after the proof has been established against him.",
+            "bn": "২:১২ আয়াত থেকে তাবারী একটি সিদ্ধান্ত টানেন। নিজেদের সংশোধনকারী ভাবার কারণে আল্লাহ তাদের শাস্তি উঠিয়ে নেননি, হালকাও করেননি। বরং তাদের জন্য জাহান্নামের সর্বনিম্ন স্তর অবধারিত করেছেন, আর দুনিয়াতেই দিয়েছেন নিজের নিন্দার লাঞ্ছনা: জেনে রাখো, তারাই আসল ফাসাদকারী। তাবারী একে একদল লোকের মতের বিরুদ্ধে সবচেয়ে স্পষ্ট দলিল মনে করেন। তাদের মত ছিল, আল্লাহর শাস্তির যোগ্য কেবল সে-ই, যে দলিল প্রতিষ্ঠিত হওয়ার পর জেনেশুনে রবের বিরুদ্ধাচরণ করে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes the same point about intention. If a person's activities result in mischief, it says, he will be called a mischief-maker even if he had no such intention. It cites 2:220, Allah knows the corrupter from the reformer, and concludes that intention alone is not enough: thought and deed must be in harmony with the Shari'ah, since even the best intentions can produce disorder without its guidance.",
+            "bn": "নিয়ত নিয়েও মাআরিফুল কুরআন একই কথা বলে। কারও কাজের ফলে যদি অনিষ্ট ঘটে, তবে তার সে নিয়ত না থাকলেও তাকে অনিষ্টকারীই বলা হবে। এরপর ২:২২০ আয়াত উদ্ধৃত হয়: আল্লাহ জানেন কে ফাসাদকারী আর কে সংশোধনকারী। মাআরিফের সিদ্ধান্ত, শুধু নিয়ত যথেষ্ট নয়। চিন্তা ও কাজ দুটোকেই শরীয়তের সঙ্গে মেলাতে হবে, কারণ তার দিশা ছাড়া সবচেয়ে ভালো নিয়তও ফাসাদ ডেকে আনতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is My Reform Really Reform?",
+          "bn": "আমার সংশোধন কি সত্যিই সংশোধন?"
+        },
+        "p": [
+          {
+            "en": "This verse describes what the text describes: the hypocrites of the Prophet's ﷺ time, and, in at-Tabari's words, anyone of their description after them, a description that rests on what is in the heart. It licenses nothing against any living person or community, and the Jews named in at-Tabari's and al-Baghawi's readings are the people of that setting, not a people to be charged today. None of the commentaries read here attaches a hadith to this verse; what they carry are the words of Companions and Successors.",
+            "bn": "এ আয়াত কেবল সেটুকুই বর্ণনা করে, যা তার শব্দে আছে: নবী ﷺ-এর যুগের মুনাফিকরা, আর তাবারীর ভাষায় তাদের পরে এমন স্বভাবের যে কেউ। এ স্বভাবের ভিত্তি অন্তরের অবস্থা। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। তাবারী ও বাগাভীর ব্যাখ্যায় যে ইহুদিদের কথা এসেছে, তারা সেই নির্দিষ্ট প্রেক্ষাপটের মানুষ, আজকের কোনো জাতির উপর তা চাপানোর সুযোগ নেই। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। তাতে আছে সাহাবী ও তাবেয়ীদের বক্তব্য।"
+          },
+          {
+            "en": "Salman's remark, as at-Tabari understood it, is a reason to look at oneself: the description outlived its first owners. The danger the verse names is not open wrongdoing. It is wrongdoing that has been given a good name. As-Sa'di's comparison cuts toward the reader: whoever knows his sin is a sin is still near the door of return. So when I am warned, the first question is not what I meant, but what I actually did.",
+            "bn": "তাবারী সালমানের কথাটা যেভাবে বুঝেছেন, তাতে নিজের দিকে তাকানোর কারণ আছে। এ স্বভাব তার প্রথম মালিকদের পরেও টিকে আছে। আয়াত যে বিপদের কথা বলে, তা প্রকাশ্য অন্যায় নয়। বিপদ হলো সেই অন্যায়, যার গায়ে ভালো নাম লাগানো হয়েছে। সা'দীর তুলনাটা পাঠকের দিকেই ফেরে: যে জানে তার গুনাহ গুনাহ, সে এখনো ফিরে আসার দরজার কাছে। তাই কেউ সতর্ক করলে প্রথম প্রশ্ন এটা নয় যে আমার নিয়ত কী ছিল, বরং আমি আসলে কী করেছি।"
+          },
+          {
+            "en": "When someone says, do not do this, it is causing harm, the verse shows the reply to avoid: an instant claim of reform, made exclusive, with no pause to look. The passage goes on, at 2:17, to a parable of a fire that was lit and then went out. For now, the verse asks the reader: before I call it reform, have I measured it against what Allah commanded?",
+            "bn": "কেউ যখন বলে, এটা কোরো না, এতে ক্ষতি হচ্ছে, তখন কোন জবাব এড়াতে হবে আয়াত তা দেখিয়ে দেয়: সঙ্গে সঙ্গে সংশোধনের দাবি, তাও একচ্ছত্র দাবি, ফিরে দেখার কোনো বিরতি ছাড়াই। সামনে ২:১৭ আয়াতে আসবে এক আগুনের উপমা, যা জ্বলে উঠে আবার নিভে যায়। আপাতত এ আয়াত পাঠককে জিজ্ঞেস করে: কোনো কাজকে সংশোধন বলার আগে আমি কি তাকে আল্লাহর হুকুমের সঙ্গে মিলিয়ে দেখেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "2:14-16": {
     "sections": [
       {

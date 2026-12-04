@@ -41225,6 +41225,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The question expects a yes: what your Lord did to the companions of the elephant is known as surely as sight, so measure every plan against Him.",
     "lessonBn": "প্রশ্নটার উত্তর হ্যাঁ: হাতিওয়ালাদের সঙ্গে আপনার রব যা করেছিলেন, তা চোখে দেখার মতোই নিশ্চিত জানা। তাই যেকোনো পরিকল্পনাকে তাঁর সামনে রেখে মাপুন।"
+  },
+  "2:11": {
+    "reflectionEn": "Someone is told plainly: stop, you are spoiling things. The answer comes back at once and with full confidence: we are only putting things right. The verse records no pause and no second look, and that is what makes it frightening. The people meant were not strangers to the idea of corruption; they simply could not imagine that it described them. The next verse answers that they are the corrupters, yet they do not perceive it. So the question turns to me. When someone warns me that what I am doing causes harm, is my first move to check, or to explain why I am the exception? A good name for an act does not make the act good. Only its truth before Allah does.",
+    "reflectionBn": "কাউকে সোজাসুজি বলা হলো: থামো, তুমি ক্ষতি করছ। জবাব আসে সঙ্গে সঙ্গে, পুরো আত্মবিশ্বাস নিয়ে: আমরা তো কেবল ঠিক করছি। আয়াতে কোনো দ্বিধা নেই, ফিরে একবার তাকানোও নেই। ভয়ের জায়গা ঠিক এখানেই। যাদের কথা বলা হচ্ছে, ফাসাদ কী জিনিস তা তারা জানত না এমন নয়। শুধু ভাবতেই পারত না যে কথাটা তাদের বেলায় খাটে। পরের আয়াত জানিয়ে দেয়, ফাসাদকারী তারাই, অথচ তারা টের পায় না। তাই প্রশ্নটা ফিরে আসে আমার দিকে। কেউ যখন সতর্ক করে যে আমার কাজে ক্ষতি হচ্ছে, আমি কি আগে যাচাই করি, নাকি বোঝাতে বসি কেন আমি ব্যতিক্রম? কাজের গায়ে ভালো নাম লাগালেই কাজ ভালো হয়ে যায় না। আল্লাহর কাছে তার আসল চেহারাই আসল।",
+    "pointsEn": [
+      "When was I last warned that something I did was causing harm, and did I examine it or defend it?",
+      "Which of my habits have I given a fine name so that I never have to call it by its real one?",
+      "Am I trying to stay on good terms with two sides in a way that costs me honesty with both?",
+      "When my intention is good, have I also measured the act against what Allah commanded, or did the intention feel like enough?",
+      "Who in my life is allowed to tell me I am wrong, and how do I treat them when they do?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কেউ আমাকে সতর্ক করেছিল যে আমার কোনো কাজে ক্ষতি হচ্ছে? তখন আমি কাজটা যাচাই করেছিলাম, নাকি তার পক্ষে সাফাই গেয়েছিলাম?",
+      "আমার কোন অভ্যাসকে আমি এমন সুন্দর নাম দিয়ে রেখেছি, যাতে তার আসল নাম কখনো মুখে আনতে না হয়?",
+      "দুই পক্ষের সঙ্গেই সম্পর্ক ঠিক রাখতে গিয়ে আমি কি দুই পক্ষের কাছেই সততা হারাচ্ছি?",
+      "নিয়ত ভালো হলে আমি কি কাজটাকেও আল্লাহর হুকুমের সঙ্গে মিলিয়ে দেখি, নাকি নিয়তটুকুই যথেষ্ট মনে হয়?",
+      "আমার জীবনে কে আমাকে বলতে পারে যে আমি ভুল করছি? আর সে বললে আমি তার সঙ্গে কেমন আচরণ করি?"
+    ],
+    "lessonEn": "When warned that you are causing harm, examine the act before defending it; calling something reform does not make it reform.",
+    "lessonBn": "কেউ যদি বলে আপনার কাজে ক্ষতি হচ্ছে, সাফাই দেওয়ার আগে কাজটা যাচাই করুন। কোনো কিছুকে সংশোধন বলে ডাকলেই তা সংশোধন হয়ে যায় না।"
   }
 };
 
