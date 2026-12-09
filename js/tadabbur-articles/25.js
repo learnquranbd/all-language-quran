@@ -3571,6 +3571,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words After the Rain",
+          "bn": "বৃষ্টির পরে সাতটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-law shi'na la-ba'athna fi kulli qaryatin nadhira: and had We willed, We would have sent into every town a warner. Seven Arabic words, and they arrive at an unexpected moment. The verses before them speak of the winds sent ahead of mercy, of pure water brought down from the sky to revive a dead land and give drink to cattle and people, and then, in 25:50, of that water itself: We have distributed it among them so that they might be reminded, but most people refuse all but disbelief.",
+            "bn": "ওয়া লাও শি'না লাবা'আসনা ফী কুল্লি কারইয়াতিন নাযীরা: আমি চাইলে প্রতিটি জনপদে একজন সতর্ককারী পাঠাতাম। আরবীতে সাতটি শব্দ, আর এগুলো আসে এমন এক জায়গায়, যেখানে পাঠক এমন কথা আশা করেন না। আগের আয়াতগুলোতে আছে রহমতের আগে পাঠানো বাতাসের কথা। আছে আকাশ থেকে নামানো পবিত্র পানির কথা, যা দিয়ে মৃত ভূমি জীবিত হয়, পশু আর মানুষ পান করে। তারপর ২৫:৫০ আয়াতে সেই পানিরই কথা: আমি তা তাদের মধ্যে বণ্টন করেছি, যাতে তারা উপদেশ নেয়। কিন্তু অধিকাংশ মানুষ কুফরি ছাড়া আর সবকিছুই প্রত্যাখ্যান করল।"
+          },
+          {
+            "en": "Then, with no new subject announced, the verse turns to warners. The next verse, 25:52, draws the consequence for the Prophet ﷺ, and its article treats the one warner for all the towns as the ground of its two commands. This article stays with the sentence itself: the will it names and then holds back, the weight of the task that followed, the rank the commentators say came with it, and the thread one of them draws back to the rain.",
+            "bn": "নতুন কোনো প্রসঙ্গের ঘোষণা ছাড়াই আয়াতটি চলে যায় সতর্ককারীদের কথায়। পরের আয়াত ২৫:৫২ নবী ﷺ-এর জন্য এর ফল টেনে আনে, আর সেই আয়াতের প্রবন্ধে সব জনপদের জন্য একজন সতর্ককারীর বিষয়টি এসেছে দুটি আদেশের ভিত্তি হিসেবে। এই প্রবন্ধ থাকবে এ আয়াতের বাক্যটির ভেতরেই। যে ইচ্ছার কথা আয়াতটি বলে আবার তুলে রাখে, তারপর যে দায়িত্বের ভার এল, মুফাসসিরদের মতে সেই ভারের সঙ্গে যে মর্যাদা এল, আর তাঁদের একজন যে সুতো টেনে বৃষ্টির সঙ্গে বেঁধে দেন, সেসব নিয়েই কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Divided as the Rain Is",
+          "bn": "বৃষ্টির মতো ভাগ করে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi is the commentator who draws that thread. He explains nadhir as a messenger who would warn them, and then adds three words: kama qasamna al-matar, just as We shared out the rain. His verb is not the one in 25:50, which says sarrafnahu, We turned it about among them, but the picture is the same. Rain is not poured on one place and withheld from the rest; it is divided across lands. Warners, al-Qurtubi suggests, could have been divided across towns in the same way, one to each, so that the burdens of prophethood would be lighter.",
+            "bn": "এই সুতোটি টানেন কুরতুবী। তিনি নাযীর শব্দের ব্যাখ্যা দেন: এমন একজন রাসূল, যিনি তাদের সতর্ক করবেন। তারপর জুড়ে দেন তিনটি শব্দ: কামা কাসামনাল মাতার, যেমন আমি বৃষ্টি ভাগ করে দিয়েছি। ২৫:৫০ আয়াতের ক্রিয়াটি অবশ্য ভিন্ন, সেখানে আছে সাররাফনাহু, আমি তা তাদের মধ্যে ঘুরিয়ে ঘুরিয়ে দিয়েছি। তবে ছবিটা একই। বৃষ্টি এক জায়গায় সবটা ঢেলে বাকি সব জায়গা থেকে আটকে রাখা হয় না, বরং নানা অঞ্চলে ভাগ হয়ে যায়। কুরতুবীর ইঙ্গিত, সতর্ককারীদেরও এভাবে জনপদে জনপদে ভাগ করা যেত, প্রতিটিতে একজন, যাতে নবুওয়াতের বোঝা হালকা হয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, explaining 25:50, describes what that sharing looks like on the ground. We keep rotating the rainfall, it says: it falls sometimes in one locality and sometimes in another, and a place may receive more rain in one year and less in the years that follow. Ma'arif then relays a remark from Ibn Abbas about how the year's rain is apportioned between lands. It gives no chain or source for the remark, so it is only mentioned here, and nothing in this article is built on it.",
+            "bn": "মাআরিফুল কুরআন ২৫:৫০ আয়াতের ব্যাখ্যায় দেখায়, মাটির উপর এই ভাগাভাগি দেখতে কেমন। সেখানে বলা হয়েছে, আমি বৃষ্টিকে ঘুরিয়ে ঘুরিয়ে দিই। কখনো তা এক এলাকায় পড়ে, কখনো আরেক এলাকায়। কোনো জায়গা এক বছর বেশি বৃষ্টি পায়, পরের বছরগুলোতে কম। এরপর মাআরিফ ইবন আব্বাস (রাঃ)-এর একটি মন্তব্য উল্লেখ করে, বছরের বৃষ্টি বিভিন্ন অঞ্চলে কীভাবে বণ্টন হয় সে বিষয়ে। মন্তব্যটির কোনো সনদ বা উৎস সেখানে দেওয়া হয়নি। তাই এখানে শুধু তার উল্লেখ রইল, এ প্রবন্ধের কোনো কথা এর উপর দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "Al-Qurtubi says no more than his three words, and they should not be stretched. What they do is keep the two verses in one frame. The water of 25:48 to 25:50 went to every land by many routes; the warning went to every land through one man. Both are gifts, and the verse before has already said how most people answered the first.",
+            "bn": "কুরতুবী তাঁর তিনটি শব্দের বাইরে আর কিছু বলেননি, তাই এগুলোকে টেনে লম্বা করা ঠিক হবে না। তবে শব্দগুলো দুটি আয়াতকে এক ফ্রেমে ধরে রাখে। ২৫:৪৮ থেকে ২৫:৫০ আয়াতের পানি প্রতিটি দেশে গেছে নানা পথে। সতর্কবাণী প্রতিটি দেশে গেছে একজন মানুষের মাধ্যমে। দুটোই দান। আর প্রথম দানের জবাব অধিকাংশ মানুষ কীভাবে দিয়েছে, আগের আয়াত তা আগেই বলে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warner Posted in Each Town",
+          "bn": "প্রতিটি জনপদে আলাদা সতর্ককারী"
+        },
+        "p": [
+          {
+            "en": "What would the other arrangement have looked like? At-Tabari expands the town of the verse into misr wa-madina, a settled centre and a city, and addresses the Prophet ﷺ by name: had We willed, O Muhammad, We would have sent into every such place a warner, to warn them of Our might for their disbelief in Us. Al-Baghawi, al-Qurtubi and as-Sa'di all explain the warner the same way, as a rasul, a messenger who warns them. As-Sa'di adds a second verb: one who warns them and cautions them.",
+            "bn": "অন্য ব্যবস্থাটা তাহলে দেখতে কেমন হতো? তাবারী আয়াতের কারইয়া শব্দকে খুলে বলেন মিসর ওয়া মাদীনা, অর্থাৎ বসতির কেন্দ্র আর শহর। আর নবী ﷺ-কে নাম ধরে সম্বোধন করেন: হে মুহাম্মাদ, আমি চাইলে এমন প্রতিটি জায়গায় একজন সতর্ককারী পাঠাতাম, যিনি আমার প্রতি তাদের কুফরির কারণে আমার শাস্তি সম্পর্কে তাদের সতর্ক করতেন। বাগাভী, কুরতুবী আর সা'দী তিনজনই নাযীরকে একইভাবে ব্যাখ্যা করেন: রাসূল, যিনি তাদের সতর্ক করেন। সা'দী এর সঙ্গে আরেকটি ক্রিয়া যোগ করেন: যিনি তাদের সতর্ক করেন এবং সাবধান করেন।"
+          },
+          {
+            "en": "Ibn Kathir and the Muyassar describe the warner's work from its other side: yad'uhum ila Allah, calling them to Allah, Mighty and Majestic. The Muyassar joins both halves in one line: calling them to Allah and warning them of His punishment. So the warner of every town is not, in their words, a figure of threat alone. He would have done what every messenger does, inviting people to their Lord and telling them plainly what waits for those who refuse. The verse imagines many such callers and then, in the same breath, sets the picture aside.",
+            "bn": "ইবন কাসীর আর মুয়াসসার সতর্ককারীর কাজকে দেখান অন্য দিক থেকে: ইয়াদ'ঊহুম ইলাল্লাহ, তিনি তাদের মহান ও প্রতাপশালী আল্লাহর দিকে ডাকবেন। মুয়াসসার এক বাক্যে দুটো দিকই জুড়ে দেয়: আল্লাহর দিকে ডাকবেন, আর তাঁর আযাব সম্পর্কে সতর্ক করবেন। তাঁদের ভাষায় তাই প্রতিটি জনপদের এই সতর্ককারী শুধু ভয় দেখানোর মানুষ নন। প্রত্যেক রাসূল যা করেন, তিনিও তা-ই করতেন। মানুষকে তাদের রবের দিকে ডাকতেন, আর যারা মুখ ফিরিয়ে নেয় তাদের জন্য কী অপেক্ষা করছে তা সোজাসুজি জানিয়ে দিতেন। আয়াতটি এমন অনেক আহ্বানকারীর ছবি আঁকে, আর একই নিঃশ্বাসে ছবিটা সরিয়ে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Will Not Short of It",
+          "bn": "যে ইচ্ছায় কোনো ঘাটতি নেই"
+        },
+        "p": [
+          {
+            "en": "Law shi'na: had We willed. The sentence names something Allah could do and, by its very form, tells the reader that He did not do it. As-Sa'di reads the verse first as a statement about that will. Allah informs us, he writes, of the nufudh of His will, its reach and its force, and that had He willed He would have sent a warner into every town. Then he adds a clause that closes off a misreading: His will is ghayr qasira, not short of that. Nothing was lacking in the power; the matter was one of choice.",
+            "bn": "লাও শি'না: আমি যদি চাইতাম। বাক্যটি এমন এক কাজের কথা বলে যা আল্লাহ করতে পারতেন, আর এর গঠন থেকেই পাঠক বোঝেন যে তিনি তা করেননি। সা'দী আয়াতটিকে প্রথমে পড়েন সেই ইচ্ছা সম্পর্কে এক ঘোষণা হিসেবে। তিনি লেখেন, আল্লাহ জানাচ্ছেন তাঁর ইচ্ছার নুফূযের কথা, অর্থাৎ তা কতদূর পৌঁছায় আর কতটা কার্যকর। জানাচ্ছেন, তিনি চাইলে প্রতিটি জনপদে সতর্ককারী পাঠাতেন। এরপর সা'দী একটি বাক্যাংশ যোগ করেন, যা ভুল বোঝার পথ বন্ধ করে দেয়: তাঁর ইচ্ছা গাইরু কাসিরা, এ কাজে অক্ষম নয়। ক্ষমতায় কোনো ঘাটতি ছিল না, প্রশ্নটা ছিল বেছে নেওয়ার।"
+          },
+          {
+            "en": "Why, then, one warner? As-Sa'di answers with two nouns: His hikma and His rahma, wisdom and mercy, required otherwise. And he says whom the mercy was for: bika wa-bil-'ibad, to you, O Muhammad, and to the servants. Together they required that he be sent to all of them, and as-Sa'di spells out the all in three pairs: their red and their black, their Arabs and their non-Arabs, their humans and their jinn. The same shape, had He willed, appears a few verses earlier, in 25:45 on the shadow; that verse is only pointed to here.",
+            "bn": "তাহলে একজনই কেন? সা'দী উত্তর দেন দুটি শব্দে: তাঁর হিকমত আর তাঁর রহমত অন্য কিছু দাবি করেছে। রহমতটা কার জন্য, তাও তিনি বলে দেন: বিকা ওয়া বিল'ইবাদ, হে মুহাম্মাদ, তোমার প্রতি এবং বান্দাদের প্রতি। এই দুইয়ের দাবি ছিল, তাঁকে পাঠানো হবে সবার কাছে। এই সবাই কারা, সা'দী তিনটি জোড়ায় তা খুলে বলেন: তাদের লাল আর কালো, তাদের আরব আর অনারব, তাদের মানুষ আর জিন। চাইলে পারতেন, বাক্যের এই একই ধাঁচ কয়েক আয়াত আগে ২৫:৪৫-এ ছায়া প্রসঙ্গেও এসেছে। সে আয়াতের দিকে এখানে শুধু ইঙ্গিত রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Weight of Every Town",
+          "bn": "সব জনপদের ভার এক কাঁধে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari turns from the will to what its choice meant for the one who was sent. Had We sent a warner to every town, he says, much of the burden, a'ba', that We placed on you would have been lightened, and a great load, mu'na 'azima, would have fallen away from you. But We loaded you with thiql nidharat jami' al-qura, the weight of warning all the towns. The picture is of a load that could have been split among many carriers and was instead given, whole, to one.",
+            "bn": "তাবারী ইচ্ছার প্রসঙ্গ থেকে যান সেই সিদ্ধান্তের দিকে, যার মানে ছিল প্রেরিত মানুষটির কাছে আলাদা কিছু। তিনি বলেন, প্রতিটি জনপদে সতর্ককারী পাঠালে তোমার উপর রাখা আ'বা, অর্থাৎ বোঝার অনেকখানি হালকা হয়ে যেত। মু'না আযীমা, এক বিরাট দায় তোমার কাঁধ থেকে নেমে যেত। কিন্তু আমি তোমার উপর চাপিয়েছি সিকলু নিযারাতি জামী'ইল কুরা, সব জনপদকে সতর্ক করার ভার। ছবিটা এমন এক বোঝার, যা অনেকে মিলে ভাগ করে বইতে পারত, অথচ পুরোটাই দেওয়া হলো একজনকে।"
+          },
+          {
+            "en": "He then gives the purpose: li-tastawjiba bi-sabrika 'alayhi in sabarta, so that by your patience over it, if you are patient, you may earn what Allah has prepared for you: karama, honour, with Him, and al-manazil ar-rafi'a, the high stations, near Him. The clause in sabarta, if you are patient, ties the reward to patience in so many words. The weight comes first, then the patience, then the honour. With that, at-Tabari moves straight into 25:52, so do not obey the disbelievers, without a break in his sentence.",
+            "bn": "এরপর তিনি উদ্দেশ্যটা বলেন: লিতাসতাওজিবা বিসাবরিকা আলাইহি ইন সাবারতা, যাতে এ ভার বহনে তোমার সবরের বিনিময়ে, যদি তুমি সবর করো, তুমি সেই প্রতিদানের হকদার হও যা আল্লাহ তোমার জন্য প্রস্তুত রেখেছেন: তাঁর কাছে কারামাহ, অর্থাৎ সম্মান, আর তাঁর সান্নিধ্যে আল মানাযিলুর রাফী'আ, উঁচু মর্যাদার স্তর। ইন সাবারতা, যদি সবর করো, এই কথাটুকু প্রতিদানকে সরাসরি সবরের সঙ্গে বেঁধে দেয়। আগে ভার, তারপর সবর, তারপর সম্মান। এরপর বাক্য না থামিয়েই তাবারী সোজা চলে যান ২৫:৫২ আয়াতে: কাফিরদের আনুগত্য করো না।"
+          },
+          {
+            "en": "Al-Baghawi says nearly the same in fewer words. Had We willed, a messenger to warn them; but We sent you to all the towns, and loaded you with the whole weight of warning, so that by your patience over it you would earn the honour and the high degree, ad-daraja ar-rafi'a, that We have prepared for you. His wording follows at-Tabari's closely. Two small differences stand out: he has no clause if you are patient, and he speaks of a single high degree where at-Tabari speaks of high stations.",
+            "bn": "বাগাভী প্রায় একই কথা বলেন আরও কম শব্দে। আমি চাইলে এমন রাসূল পাঠাতাম যিনি তাদের সতর্ক করতেন। কিন্তু আমি তোমাকে পাঠিয়েছি সব জনপদে, আর সতর্ক করার পুরো ভার তোমার উপর রেখেছি, যাতে এ ভার বহনে তোমার সবরের বিনিময়ে তুমি সেই সম্মান আর আদ দারাজাতুর রাফী'আ, উঁচু মর্যাদার হকদার হও, যা আমি তোমার জন্য প্রস্তুত রেখেছি। তাঁর ভাষা তাবারীর ভাষার খুব কাছাকাছি। দুটি ছোট পার্থক্য চোখে পড়ে। তাঁর কথায় যদি তুমি সবর করো অংশটি নেই। আর তাবারী যেখানে উঁচু স্তরগুলোর কথা বলেন, বাগাভী সেখানে বলেন একটি উঁচু মর্যাদার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised in Rank, Called to Thanks",
+          "bn": "মর্যাদা বাড়ল, ডাক এল শুকরিয়ার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi puts the same thought briefly and ends it differently. But We did not do that, he writes; We made you a warner for all, li-tartafi'a darajatuk, so that your rank would be raised. Then comes a command addressed, in his paraphrase, to the Prophet ﷺ: fa-shkur ni'mat Allah 'alayk, so give thanks for Allah's favour upon you. Where at-Tabari and al-Baghawi end on the reward that patience earns, al-Qurtubi ends on gratitude for the gift itself, the gift being the very task that might have looked like a burden.",
+            "bn": "কুরতুবী একই ভাবনা বলেন সংক্ষেপে, তবে শেষ করেন অন্যভাবে। তিনি লেখেন, কিন্তু আমি তা করিনি। বরং তোমাকে সবার জন্য সতর্ককারী করেছি, লিতারতাফি'আ দারাজাতুকা, যাতে তোমার মর্যাদা উঁচু হয়। তারপর তাঁর ব্যাখ্যায় নবী ﷺ-এর প্রতি একটি আদেশ আসে: ফাশকুর নি'মাতাল্লাহি আলাইকা, তাই তোমার উপর আল্লাহর নিয়ামতের শুকরিয়া আদায় করো। তাবারী আর বাগাভী শেষ করেন সবরের বিনিময়ে পাওয়া প্রতিদানের কথায়। কুরতুবী শেষ করেন দানটির জন্যই শুকরিয়ায়। আর সেই দান হলো ঠিক সেই দায়িত্ব, যাকে বোঝা বলে মনে হতে পারত।"
+          },
+          {
+            "en": "Al-Qurtubi does not draw the contrast, but a reader of the passage can hardly miss it. The verse before closes with most people refusing all but kufur; al-Qurtubi's comment on this verse closes with shukr. The Qur'an sets the two roots against each other elsewhere, as in 76:3: We guided him to the way, be he grateful, shakiran, or ungrateful, kafura. No commentary fetched here cites that verse; it is a reader's cross-reference only.",
+            "bn": "কুরতুবী নিজে এই বৈপরীত্য দেখাননি, তবে অংশটির পাঠকের চোখ এড়ানো কঠিন। আগের আয়াত শেষ হয় অধিকাংশ মানুষের কুফর ছাড়া সবকিছু প্রত্যাখ্যানের কথায়, আর এ আয়াতে কুরতুবীর ব্যাখ্যা শেষ হয় শুকরের কথায়। কুরআন অন্য জায়গায় এই দুই ধাতুকে মুখোমুখি দাঁড় করিয়েছে, যেমন ৭৬:৩ আয়াতে: আমি তাকে পথ দেখিয়েছি, হয় সে শাকির, কৃতজ্ঞ, নয়তো কাফূর, অকৃতজ্ঞ। এখানে পড়া তাফসীরগুলোর কোনোটি ওই আয়াতের উল্লেখ করেনি, এটি শুধু পাঠকের নিজের মিলিয়ে দেখার জন্য।"
+          },
+          {
+            "en": "Set side by side, the commentators give the choice of one warner for all several emphases, not rival answers. At-Tabari and al-Baghawi speak of a burden carried with patience and repaid with honour. Al-Qurtubi speaks of raised rank and calls for thanks. As-Sa'di speaks of wisdom, and of a mercy that reaches the people as well as the Prophet ﷺ. Ibn Kathir and the Muyassar, as the next section shows, speak of a commission given and a command to convey. None of them disputes the others, and none is preferred here.",
+            "bn": "পাশাপাশি রাখলে দেখা যায়, সবার জন্য একজন সতর্ককারী বেছে নেওয়ার ব্যাখ্যায় মুফাসসিররা ভিন্ন ভিন্ন দিকে জোর দেন, কিন্তু পরস্পরবিরোধী উত্তর দেন না। তাবারী আর বাগাভী বলেন এমন বোঝার কথা, যা সবরের সঙ্গে বইতে হয় আর যার প্রতিদান সম্মান। কুরতুবী বলেন উঁচু মর্যাদার কথা, আর ডাক দেন শুকরিয়ার। সা'দী বলেন হিকমতের কথা, আর এমন রহমতের কথা যা নবী ﷺ-এর সঙ্গে মানুষের কাছেও পৌঁছায়। ইবন কাসীর আর মুয়াসসার বলেন দায়িত্ব অর্পণ আর পৌঁছে দেওয়ার আদেশের কথা, পরের অংশে যা আসছে। কেউ অন্যদের খণ্ডন করেননি, আর এখানেও কোনোটিকে অগ্রাধিকার দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Singled Out for the Earth",
+          "bn": "গোটা পৃথিবীর জন্য বাছাই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the verse as a statement of the Prophet's commission. Had We willed, We would have sent into every town a warner calling them to Allah; but We singled you out, O Muhammad, for a mission to all the people of the earth, and commanded you to convey this Qur'an to people. The Muyassar uses almost the same sentence, with one change of verb. Where Ibn Kathir has khassasnaka, We singled you out, the Muyassar has ja'alnaka, We made you one sent to all the people of the earth.",
+            "bn": "ইবন কাসীর আয়াতটিকে পড়েন নবী ﷺ-এর দায়িত্ব অর্পণের ঘোষণা হিসেবে। আমি চাইলে প্রতিটি জনপদে একজন সতর্ককারী পাঠাতাম, যিনি তাদের আল্লাহর দিকে ডাকতেন। কিন্তু হে মুহাম্মাদ, আমি তোমাকেই বিশেষভাবে বেছে নিয়েছি পৃথিবীর সব মানুষের কাছে প্রেরণের জন্য, আর আদেশ দিয়েছি এই কুরআন মানুষের কাছে পৌঁছে দিতে। মুয়াসসার প্রায় একই বাক্য ব্যবহার করে, শুধু একটি ক্রিয়া বদলে। ইবন কাসীর যেখানে বলেন খাসসাসনাকা, আমি তোমাকে বিশেষভাবে বেছে নিয়েছি, মুয়াসসার সেখানে বলে জা'আলনাকা, আমি তোমাকে পৃথিবীর সব মানুষের কাছে প্রেরিত করেছি।"
+          },
+          {
+            "en": "Ibn Kathir backs the point with four verses. Two, 6:19 and 7:158, are discussed in the article on 25:52. The other two are only cited here. In 11:17, whoever of the factions disbelieves in the Book, the Fire is his promised destination. And he quotes wa-li-tundhira umm al-qura wa-man hawlaha, that you may warn the Mother of Cities and those around it, marked in his Arabic edition as 6:92, whose wording it matches. The phrase, without the opening wa, and, also stands in 42:7, the reference the abridged English gives.",
+            "bn": "ইবন কাসীর কথাটির পক্ষে চারটি আয়াত আনেন। এর দুটি, ৬:১৯ আর ৭:১৫৮, ২৫:৫২ আয়াতের প্রবন্ধে আলোচিত হয়েছে। বাকি দুটির এখানে শুধু উল্লেখ রইল। ১১:১৭ আয়াতে আছে, দলগুলোর মধ্যে যে কিতাবটিকে অস্বীকার করে, জাহান্নামই তার প্রতিশ্রুত ঠিকানা। আর তিনি উদ্ধৃত করেন ওয়া লিতুনযিরা উম্মাল কুরা ওয়া মান হাওলাহা, যাতে তুমি উম্মুল কুরা, অর্থাৎ জনপদসমূহের মা, ও তার চারপাশের লোকদের সতর্ক করো। তাঁর আরবী সংস্করণ এটিকে ৬:৯২ বলে চিহ্নিত করেছে, আর উদ্ধৃত শব্দগুলো ওই আয়াতের সঙ্গেই মেলে। শুরুর ওয়া, অর্থাৎ এবং, বাদ দিয়ে একই বাক্যাংশ ৪২:৭ আয়াতেও আছে, আর সংক্ষিপ্ত ইংরেজি সংস্করণ সেই নম্বরই দেয়।"
+          },
+          {
+            "en": "Ibn Kathir also cites the Two Sahihs, without numbers, for two sayings of the Prophet ﷺ: one on being sent to the red and the black, the other on earlier prophets being sent to their own people only. The second belongs to Jabir's narration of the five things, quoted in full from Sahih al-Bukhari (no. 335) under 25:52. The red-and-black wording we could confirm is in Sahih Muslim (no. 521), within that same narration from Jabir, so it is not quoted again. As-Sa'di's their red and their black names the same reach.",
+            "bn": "ইবন কাসীর নম্বর ছাড়া দুই সহীহ গ্রন্থের বরাতে নবী ﷺ-এর দুটি কথা উল্লেখ করেন। একটি লাল ও কালোর কাছে প্রেরিত হওয়া নিয়ে, অন্যটি আগের নবীদের কেবল নিজ নিজ জাতির কাছে পাঠানো নিয়ে। দ্বিতীয়টি জাবির (রাঃ)-এর পাঁচ বিষয়ের বর্ণনার অংশ, যা ২৫:৫২ আয়াতের প্রবন্ধে সহীহ বুখারী (নং ৩৩৫) থেকে পুরোটা উদ্ধৃত হয়েছে। লাল ও কালোর কথাসহ যে ভাষ্য আমরা যাচাই করতে পেরেছি, তা আছে সহীহ মুসলিমে (নং ৫২১), জাবির (রাঃ)-এর সেই একই বর্ণনায়। তাই এখানে আবার উদ্ধৃত করা হলো না। সা'দীর তাদের লাল আর তাদের কালো কথাটিও সেই একই বিস্তারের দিকে ইঙ্গিত করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Load Left Undivided",
+          "bn": "যে বোঝা ভাগ করা হয়নি"
+        },
+        "p": [
+          {
+            "en": "The verse is about the Prophet ﷺ and a choice that belonged to Allah alone. It makes no one else a prophet. The refusal mentioned in 25:50 describes what the text describes, and licenses nothing against any living person or community. What the verse gives a reader is a way of seeing his ﷺ mission: not a message that merely happened to travel far, but a weight deliberately left undivided, carried by one man for every town, and, in the commentators' words, repaid with honour and rank.",
+            "bn": "আয়াতটি নবী ﷺ সম্পর্কে, আর এমন এক সিদ্ধান্ত সম্পর্কে, যা কেবল আল্লাহর। এটি আর কাউকে নবী বানায় না। ২৫:৫০ আয়াতে যে প্রত্যাখ্যানের কথা আছে, তা কেবল আয়াতের বর্ণনা। এ থেকে আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি মেলে না। পাঠক এ আয়াত থেকে পান নবী ﷺ-এর দায়িত্বকে দেখার একটি দৃষ্টি। এ বার্তা কোনো দৈবক্রমে দূরে ছড়িয়ে পড়েনি। এ এক বোঝা, যা ইচ্ছা করেই ভাগ করা হয়নি। একজন মানুষ তা বহন করেছেন প্রতিটি জনপদের জন্য, আর মুফাসসিরদের ভাষায়, এর বিনিময়ে পেয়েছেন সম্মান আর মর্যাদা।"
+          },
+          {
+            "en": "Two lessons stay within what the sources say. The first is gratitude: the message reached each reader because Allah chose to send it to all through one Messenger, and al-Qurtubi's fa-shkur, give thanks, though said to the Prophet ﷺ, sits well on the receiver too. The second is patience under a weight that might have been shared. At-Tabari's if you are patient was said to him, yet any believer meets the pattern in smaller things. What he asked of people in return is the subject of 25:57, pointed to here only.",
+            "bn": "উৎসগুলোর সীমার ভেতরে থেকেই দুটি শিক্ষা নেওয়া যায়। প্রথমটি শুকরিয়া। বার্তাটি প্রত্যেক পাঠকের কাছে পৌঁছেছে, কারণ আল্লাহ একজন রাসূলের মাধ্যমে তা সবার কাছে পাঠাতে চেয়েছেন। কুরতুবীর ফাশকুর, শুকরিয়া আদায় করো, কথাটি নবী ﷺ-কে বলা হলেও যিনি বার্তা পেয়েছেন তাঁর বেলাতেও খাটে। দ্বিতীয়টি এমন বোঝার উপর সবর, যা ভাগ করে নেওয়া যেত। তাবারীর যদি তুমি সবর করো কথাটি তাঁকেই বলা, তবু ছোট ছোট বিষয়ে প্রত্যেক মুমিন এই ধারার মুখোমুখি হন। বিনিময়ে তিনি মানুষের কাছে কী চেয়েছিলেন, তা ২৫:৫৭ আয়াতের বিষয়। এখানে শুধু তার দিকে ইঙ্গিত রইল।"
+          }
+        ]
+      }
+    ]
+  },
   "25:52": {
     "sections": [
       {

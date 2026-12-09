@@ -49811,6 +49811,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Own your fear and your flight plainly, and name what came after as God's gift; a chapter you once ran from does not decide what He may still give you.",
     "lessonBn": "নিজের ভয় আর পালানোর কথা খোলাখুলি স্বীকার করুন, আর তার পরে যা পেয়েছেন তাকে আল্লাহর দান বলে চিনুন। যে অধ্যায় থেকে একদিন পালিয়েছিলেন, তা ঠিক করে দেয় না তিনি আপনাকে আর কী দেবেন।"
+  },
+  "25:51": {
+    "reflectionEn": "Rain is shared out: one valley this year, another the next. Straight after that sharing comes a verse that might surprise. Had Allah willed, every town would have had its own warner, a messenger close at hand, and the weight would have been spread thin. He did not will it. One man was given the warning of all the towns, and with it a load no one else carried and a rank no one else reached. The verse is about him, not me. Yet I know the wish that my own share were lighter, or handed to someone nearer the problem. Perhaps the weight I resent is the very place where my patience is meant to grow. Do I carry what has reached me?",
+    "reflectionBn": "বৃষ্টি ভাগ হয়ে আসে। এ বছর এক উপত্যকায়, পরের বছর আরেকটায়। সেই ভাগাভাগির কথার ঠিক পরেই এমন এক আয়াত, যা একটু থমকে দেয়। আল্লাহ চাইলে প্রতিটি জনপদে আলাদা সতর্ককারী পাঠাতে পারতেন। প্রত্যেকের কাছেই থাকত একজন রাসূল, আর বোঝাটা ভাগ হয়ে হালকা হয়ে যেত। তিনি তা চাননি। সব জনপদকে সতর্ক করার ভার তুলে দিলেন একজন মানুষের কাঁধে। সঙ্গে দিলেন এমন বোঝা যা আর কেউ বয়নি, আর এমন মর্যাদা যা আর কেউ পায়নি। আয়াতটি তাঁর কথা বলছে, আমার নয়। তবু নিজের ভেতরের ইচ্ছাটা আমি চিনি: আমার ভাগটা যদি আরেকটু হালকা হতো, কিংবা সমস্যার কাছের অন্য কেউ যদি দায়িত্বটা নিত! হয়তো যে বোঝাকে আমি অপছন্দ করি, সবরের চারা ঠিক সেখানেই বেড়ে ওঠার কথা। যা আমার কাছে এসে পৌঁছেছে, আমি কি তা বয়ে নিয়ে চলি?",
+    "pointsEn": [
+      "When a duty feels too heavy, do I ask Allah for patience to carry it, or only wish it had been given to someone else?",
+      "The message reached me through one Messenger sent to everyone. When did I last thank Allah for that, by name and on purpose?",
+      "Where have I treated a burden as a sign of being forgotten, when it may be the road to a higher station?",
+      "Is there someone near me who has never heard the message plainly from anyone, and could hear it, gently, from me?",
+      "When I see that Allah could have arranged something otherwise, do I look for His wisdom and mercy in the way He did arrange it?"
+    ],
+    "pointsBn": [
+      "কোনো দায়িত্ব যখন খুব ভারী লাগে, তখন কি আমি আল্লাহর কাছে তা বইবার সবর চাই, নাকি শুধু ভাবি অন্য কাউকে দিলেই ভালো হতো?",
+      "সবার জন্য পাঠানো একজন রাসূলের মাধ্যমেই বার্তাটা আমার কাছে এসেছে। শেষ কবে আমি জেনে-বুঝে, নির্দিষ্ট করে এর জন্য আল্লাহর শুকরিয়া আদায় করেছি?",
+      "কোন বোঝাকে আমি ভেবেছি ভুলে যাওয়ার আলামত, অথচ হয়তো সেটাই উঁচু মর্যাদায় পৌঁছানোর পথ?",
+      "আমার আশপাশে কি এমন কেউ আছেন, যিনি কারও কাছে বার্তাটা কখনো সোজাসুজি শোনেননি, অথচ আমার কাছ থেকে নরমভাবে শুনতে পারতেন?",
+      "আল্লাহ চাইলে কোনো কিছু অন্যভাবে সাজাতে পারতেন, এটা যখন দেখি, তখন যেভাবে তিনি সাজিয়েছেন তার ভেতরে কি তাঁর হিকমত আর রহমত খুঁজি?"
+    ],
+    "lessonEn": "Allah could have sent a warner to every town but gave one Messenger the whole task; carry your own share of the message patiently, and thank Him for its reaching you.",
+    "lessonBn": "আল্লাহ প্রতিটি জনপদে সতর্ককারী পাঠাতে পারতেন, কিন্তু পুরো দায়িত্ব দিলেন একজন রাসূলকে। বার্তার যে অংশ আপনার ভাগে পড়েছে তা সবরের সঙ্গে বয়ে নিন, আর তা আপনার কাছে পৌঁছানোর জন্য তাঁর শুকরিয়া আদায় করুন।"
   }
 };
 
