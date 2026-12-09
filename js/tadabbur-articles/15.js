@@ -4723,6 +4723,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:69": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words at a Crowded Door",
+          "bn": "ভিড় জমা দরজায় চারটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-ttaqu llaha wa la tukhzuni: and fear Allah, and do not disgrace me. These four Arabic words close the speech that begins in 15:68, where Lut (AS) tells the men at his door that the visitors are his guests and asks them not to shame him. Al-Muyassar explains the two verses in a single gloss, and as-Sa'di heads his comment as the explanation of verses 68 and 69 together. So the verse is the second half of a plea, made to men who, as 15:67 has just reported, had come to the house in high spirits.",
+            "bn": "ওয়াত্তাকুল্লাহা ওয়া লা তুখযূন: আর আল্লাহকে ভয় করো, আমাকে লাঞ্ছিত করো না। আরবিতে চারটি শব্দ। এগুলো দিয়ে শেষ হচ্ছে সেই কথা, যার শুরু ১৫:৬৮ আয়াতে। সেখানে লূত (আঃ) দরজায় জড়ো হওয়া লোকদের বলেন, আগন্তুকরা তাঁর মেহমান, তাঁকে যেন তারা অপদস্থ না করে। মুয়াসসার দুই আয়াতের ব্যাখ্যা দিয়েছে একটিমাত্র বাক্যে, আর সা'দী তাঁর আলোচনার শিরোনামই দিয়েছেন ৬৮ ও ৬৯ নম্বর আয়াতের তাফসীর। কাজেই এ আয়াত একটি আবেদনের দ্বিতীয় অর্ধেক। আর যাদের উদ্দেশে আবেদন, তারা ১৫:৬৭ অনুযায়ী মহা উৎসাহে ঘরের দিকে ছুটে এসেছিল।"
+          },
+          {
+            "en": "The verse holds one command and one prohibition, and both are addressed to the crowd. The command is plural, ittaqu, fear. The prohibition ends on a short vowel, tukhzuni, where the 'me' is carried by the final kasra alone, just as it is in tafdahuni a verse earlier. Nothing in the verse is said to the guests. No hadith is attached to this verse in the commentaries fetched for it, and none of them gives a cause of revelation, so the verse is read here through its place in the story and what the commentators say of its words.",
+            "bn": "আয়াতে একটি আদেশ আর একটি নিষেধ, দুটোই ভিড়ের উদ্দেশে। আদেশটি বহুবচনে: ইত্তাকূ, তোমরা ভয় করো। নিষেধের শব্দ তুখযূন শেষ হয়েছে একটি হ্রস্ব স্বরে। 'আমাকে' অর্থটুকু বহন করছে শুধু শেষের যের, ঠিক যেমন আগের আয়াতের তাফদাহূন শব্দে। মেহমানদের উদ্দেশে আয়াতে কোনো কথা নেই। এ আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, তার কোনোটিতে আয়াতের সঙ্গে যুক্ত কোনো হাদীস নেই, শানে নুযূলও নেই। তাই আয়াতটি এখানে পড়া হচ্ছে কাহিনিতে তার অবস্থান আর শব্দগুলো নিয়ে মুফাসসিরদের কথার আলোয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear Him for Yourselves Too",
+          "bn": "নিজেদের জন্যও তাঁকে ভয় করো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses the command in a single line: fear Allah concerning me and concerning yourselves, lest His punishment come down upon you (an yahilla bikum 'iqabuhu). The phrase has two objects. 'Concerning me' looks at Lut's own standing as the host of these guests. 'Concerning yourselves' looks at the men, and at what their act would bring down on them. Al-Muyassar keeps the second thread and states it plainly: fear the punishment of Allah, and do not interfere with them. Both commentators, then, tie the command to a consequence, and the consequence they name is His punishment.",
+            "bn": "তাবারী আদেশটির ব্যাখ্যা দেন এক লাইনে: আমার ব্যাপারে আর তোমাদের নিজেদের ব্যাপারে আল্লাহকে ভয় করো, পাছে তাঁর শাস্তি তোমাদের উপর নেমে আসে (আন ইয়াহিল্লা বিকুম ইকাবুহু)। এখানে ভয়ের বিষয় দুটি। 'আমার ব্যাপারে' কথাটি লূত (আঃ)-এর নিজের অবস্থানের দিকে ইঙ্গিত করে, তিনি এই মেহমানদের মেজবান। 'তোমাদের নিজেদের ব্যাপারে' কথাটি ইঙ্গিত করে লোকগুলোর দিকে, তাদের কাজ তাদের উপর কী ডেকে আনবে সেদিকে। মুয়াসসার দ্বিতীয় দিকটি ধরে রেখে সোজা কথায় বলে: আল্লাহর শাস্তিকে ভয় করো, মেহমানদের দিকে হাত বাড়িয়ো না। অর্থাৎ দুই মুফাসসিরই আদেশটিকে একটি পরিণামের সঙ্গে জুড়ে দেন, আর সেই পরিণাম হলো আল্লাহর শাস্তি।"
+          },
+          {
+            "en": "That reading turns the appeal outward. In at-Tabari's wording Lut (AS) is not only shielding his guests; he is warning the men for their own sake, and naming what their act would draw down upon them. The command reaches the crowd as counsel before it reaches them as a rebuke. Al-Muyassar's shorter gloss points the same way, since what he asks them to fear is Allah's punishment, not Lut's anger and not the guests' strength. Even at a door under pressure, the plea opens with what is at stake for the very people pressing against it.",
+            "bn": "এই ব্যাখ্যায় আবেদনের মুখ ঘুরে যায় বাইরের দিকে। তাবারীর ভাষায় লূত (আঃ) শুধু মেহমানদের আগলাচ্ছেন না, লোকগুলোকেও সাবধান করছেন তাদেরই ভালোর জন্য। তাদের কাজ তাদের উপর কী টেনে আনবে, সেটাও বলে দিচ্ছেন। তাই আদেশটি ভিড়ের কাছে আগে পৌঁছায় উপদেশ হয়ে, ধমক হয়ে পরে। মুয়াসসারের সংক্ষিপ্ত ব্যাখ্যাও সেদিকেই যায়। ভয় করতে বলা হচ্ছে আল্লাহর শাস্তিকে, লূত (আঃ)-এর রাগকে নয়, মেহমানদের শক্তিকেও নয়। চাপের মুখে দাঁড়ানো দরজাতেও আবেদন শুরু হয় তাদের কথা ভেবে, যারা সেই দরজায় চাপ দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abasement or Embarrassment",
+          "bn": "অপমান, নাকি লজ্জা"
+        },
+        "p": [
+          {
+            "en": "The prohibition, la tukhzuni, rests on a root that can carry two senses, and al-Qurtubi names both without choosing between them. The word may come from khizy, which he defines as dhull and hawan, abasement and humiliation. Or it may come from khazaya, which he defines as haya' and khajal, shame and embarrassment. He adds that the matter has already been discussed in Surat Hud, where the same words occur at 11:78. In the first sense Lut (AS) asks not to be brought low; in the second, he asks not to be left ashamed.",
+            "bn": "নিষেধের শব্দ লা তুখযূন এমন এক ধাতু থেকে, যার দুটি অর্থ হতে পারে। কুরতুবী দুটোই উল্লেখ করেন, কোনোটিকে বেছে নেন না। শব্দটি আসতে পারে খিযয় থেকে, যার মানে তিনি বলেন যুল্ল ও হাওয়ান, অর্থাৎ হীনতা ও অপমান। আবার আসতে পারে খাযায়া থেকে, যার মানে হায়া ও খাজাল, অর্থাৎ লজ্জা ও বিব্রত হওয়া। তিনি জানিয়ে দেন, বিষয়টি সূরা হুদে আগেই আলোচিত হয়েছে, যেখানে ১১:৭৮ আয়াতে এই একই শব্দগুলো আছে। প্রথম অর্থে লূত (আঃ) চাইছেন যেন তাঁকে হেয় করা না হয়। দ্বিতীয় অর্থে চাইছেন যেন তাঁকে লজ্জায় পড়তে না হয়।"
+          },
+          {
+            "en": "The other commentators each lean one way without arguing for it. At-Tabari glosses: do not abase me and do not demean me in them (la tudhilluni wa la tuhinuni fihim), by molesting them with what is hateful. Al-Muyassar likewise speaks of being cast into dhull and hawan, abasement and disgrace, through harm done to his guests. Al-Baghawi gives a single verb, la tukhjiluni: do not embarrass me. So at-Tabari and al-Muyassar sit near al-Qurtubi's first sense, and al-Baghawi near his second. No commentator here argues against the other sense, and the two are left side by side.",
+            "bn": "বাকি মুফাসসিররা কোনো যুক্তি না দিয়ে একেকজন একেক দিকে ঝুঁকেছেন। তাবারীর ব্যাখ্যা: মেহমানদের সঙ্গে অপ্রীতিকর আচরণ করে তাদের ব্যাপারে আমাকে হীন কোরো না, আমাকে হেয় কোরো না (লা তুযিল্লূনী ওয়া লা তুহীনূনী ফীহিম)। মুয়াসসারও বলে, মেহমানদের কষ্ট দিয়ে আমাকে যুল্ল ও হাওয়ানে, অর্থাৎ হীনতা ও অপমানে ফেলো না। বাগাভী দেন একটিমাত্র ক্রিয়া, লা তুখজিলূনী: আমাকে লজ্জায় ফেলো না। তাহলে তাবারী আর মুয়াসসার কুরতুবীর প্রথম অর্থের কাছাকাছি, বাগাভী দ্বিতীয়টির। এখানে কেউই অন্য অর্থটির বিরুদ্ধে কথা বলেননি। দুটি অর্থ পাশাপাশিই থাকছে।"
+          },
+          {
+            "en": "The verse before used a different verb, tafdahuni, do not shame me, and 15:68 is not discussed at length here. What can be said is that al-Muyassar, reading the two verses together, keeps both ideas in one sentence: the guests are under my protection, so do not shame me, and do not cast me into abasement and disgrace by harming them. In his gloss the two verbs sit side by side, and the guests' protection is the hinge between them.",
+            "bn": "আগের আয়াতে ছিল ভিন্ন এক ক্রিয়া, তাফদাহূন, আমাকে অপদস্থ কোরো না। ১৫:৬৮ আয়াত নিয়ে এখানে বিস্তারিত আলোচনা হচ্ছে না। শুধু এটুকু বলা যায়: মুয়াসসার দুই আয়াত একসঙ্গে পড়ে দুটো ভাবকেই একটি বাক্যে রেখেছে। মেহমানরা আমার আশ্রয়ে আছে, কাজেই আমাকে অপদস্থ কোরো না। আর তাদের কষ্ট দিয়ে আমাকে হীনতা ও অপমানে ফেলো না। তার ব্যাখ্যায় দুটি ক্রিয়া পাশাপাশি বসে আছে, আর দুটোকে জুড়ে রেখেছে মেহমানদের আশ্রয়ের কথাটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah First, Then His Honour",
+          "bn": "আগে আল্লাহ, তারপর মেজবানের মান"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the two verses as an appeal arranged in steps. His gloss runs: be watchful of Allah first of all (raqibu llaha awwala dhalika); and if there is no fear of Allah in you, then do not shame me in my guests by committing the foul thing against them. The command to fear Allah is the first and highest ground. The request about Lut's own honour comes second, offered for listeners in whom the first ground may find nothing to hold. In 15:69 the words already run taqwa before disgrace, and his reading turns that order into an order of appeal.",
+            "bn": "সা'দী দুই আয়াতকে পড়েন ধাপে ধাপে সাজানো এক আবেদন হিসেবে। তাঁর ব্যাখ্যা এরকম: সবার আগে আল্লাহর কথা খেয়াল রাখো (রাকিবুল্লাহা আওয়ালা যালিক)। আর যদি তোমাদের ভেতরে আল্লাহর ভয় একেবারেই না থাকে, তবে অন্তত আমার মেহমানদের সঙ্গে জঘন্য কাজটি করে আমাকে অপদস্থ কোরো না। আল্লাহকে ভয় করার আদেশ এখানে প্রথম আর সবচেয়ে উঁচু ভিত্তি। নিজের মানসম্মানের অনুরোধ আসে দ্বিতীয় স্থানে, সেসব শ্রোতার জন্য যাদের মনে প্রথম কথাটি হয়তো দাগ কাটবে না। ১৫:৬৯ আয়াতে শব্দগুলো এমনিতেই সাজানো: আগে তাকওয়া, পরে অপমানের কথা। সা'দীর পাঠে সেই ক্রমই হয়ে যায় আবেদনের ক্রম।"
+          },
+          {
+            "en": "This order is what sets the verse apart. Lut (AS) does not begin with his reputation, and he does not leave Allah's name out on the guess that it will not move them. He names Allah first, then speaks to the one bond the men might still recognise, between a host and those he shelters. The plea steps down only because the listeners have stepped down, and even then it stays a plea. It offers a pattern for anyone who must speak to people set on a wrong: the highest reason first, then whatever reason they may still hear.",
+            "bn": "আয়াতটির বিশেষত্ব এই ক্রমেই। লূত (আঃ) নিজের সুনাম দিয়ে শুরু করেননি। কথাটা হয়তো ওদের মনে লাগবে না, এই আন্দাজে আল্লাহর নামও তিনি বাদ দেননি। আগে আল্লাহর কথা বলেছেন, তারপর এমন একটি সম্পর্কের কথা তুলেছেন যা লোকগুলো হয়তো এখনো মানে: মেজবান আর তার আশ্রিত মেহমানের সম্পর্ক। আবেদন নিচে নেমেছে কেবল এ কারণে যে শ্রোতারা নিচে নেমে গেছে। তবু সেটা আবেদনই থেকেছে। অন্যায়ে অনড় মানুষের সঙ্গে যাকে কথা বলতে হয়, তার জন্য এখানে একটা ধারা আছে: আগে সবচেয়ে বড় কারণ, তারপর যে কারণ তারা হয়তো এখনো শুনবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken Before He Knew",
+          "bn": "পরিচয় জানার আগের কথা"
+        },
+        "p": [
+          {
+            "en": "When was this said? Ibn Kathir answers in one line: Lut said this to them before he knew that they were the messengers of Allah. The abridged English of his commentary adds that this is as mentioned in Surat Hud. There the order stands in the text itself. Lut (AS) is distressed on his visitors' account in 11:77, pleads with his people in 11:78, and only in 11:81 do the visitors tell him, 'O Lot, indeed we are messengers of your Lord; they will never reach you.'",
+            "bn": "কথাগুলো কখন বলা হয়েছিল? ইবন কাসীর উত্তর দেন একটিমাত্র বাক্যে: লূত (আঃ) এ কথা তাদের বলেছিলেন আগন্তুকরা যে আল্লাহর প্রেরিত দূত, তা জানার আগে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ যোগ করে, সূরা হুদে যেমন বলা হয়েছে। সেখানে ঘটনার ক্রম কুরআনের পাঠেই স্পষ্ট। ১১:৭৭ আয়াতে লূত (আঃ) আগন্তুকদের নিয়ে দুশ্চিন্তায় পড়েন। ১১:৭৮ আয়াতে নিজের কওমের কাছে অনুনয় করেন। আর কেবল ১১:৮১ আয়াতে গিয়ে আগন্তুকরা তাঁকে বলেন: ‘হে লূত! আমরা তোমার প্রতিপালকের প্রেরিত দূত, তারা কিছুতেই তোমার কাছে পৌঁছতে পারবে না।’"
+          },
+          {
+            "en": "In Surat al-Hijr the telling runs differently. The reader has already heard the guests' message to Lut in 15:63 to 15:65, and only after that does the crowd arrive. Ibn Kathir's English notes the difficulty and answers it: the conjunction wa, 'and', does not here imply the sequence of events, especially since something indicates that this is not the case. The 15:67 article, under 'Told Out of Order', has already set this out, and it is not retold here. For this verse the point is narrower: on this reading, these four words come from a host who did not yet know who his guests were.",
+            "bn": "সূরা হিজরে বর্ণনার ধারা আলাদা। ১৫:৬৩ থেকে ১৫:৬৫ আয়াতে পাঠক আগেই শুনে ফেলেছেন লূত (আঃ)-এর কাছে মেহমানদের বার্তা, আর ভিড় এসেছে তার পরে। ইবন কাসীরের ইংরেজি সংস্করণ এই খটকাটা তুলে ধরে, জবাবও দেয়: এখানে ওয়া, অর্থাৎ 'এবং', ঘটনার পরম্পরা বোঝায় না, বিশেষ করে যখন এমন ইঙ্গিত আছে যে ব্যাপারটা সে রকম নয়। ১৫:৬৭ আয়াতের প্রবন্ধে 'ঘটনার ক্রম, বর্ণনার ক্রম' অংশে বিষয়টি আগেই খুলে বলা হয়েছে, তাই এখানে আর বলা হচ্ছে না। এ আয়াতের জন্য কথাটা আরও সরু: এই পাঠ অনুযায়ী চারটি শব্দ এসেছে এমন এক মেজবানের মুখ থেকে, যিনি তখনো জানতেন না তাঁর মেহমানরা কারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hud's Fuller Wording",
+          "bn": "সূরা হুদের ভরাট বাক্য"
+        },
+        "p": [
+          {
+            "en": "Set the two passages side by side and the words nearly match. Hud 11:78 has fattaqu llaha wa la tukhzuni fi dayfi: so fear Allah and do not disgrace me concerning my guests. Al-Hijr has wa-ttaqu llaha wa la tukhzuni. The Hud verse joins the command with fa, 'so', and names the guests inside the same clause. Al-Hijr joins it with wa, 'and', and the guests were named a verse earlier, in 15:68. Hud then closes the plea with a question of its own: 'Is there not among you a man of reason?'",
+            "bn": "দুটি অংশ পাশাপাশি রাখলে শব্দগুলো প্রায় হুবহু মিলে যায়। হুদের ১১:৭৮ আয়াতে আছে ফাত্তাকুল্লাহা ওয়া লা তুখযূনি ফী দাইফী: কাজেই আল্লাহকে ভয় করো, আমার মেহমানদের ব্যাপারে আমাকে লাঞ্ছিত করো না। হিজরে আছে ওয়াত্তাকুল্লাহা ওয়া লা তুখযূন। হুদের আয়াত আদেশটি জুড়েছে ফা দিয়ে, যার মানে 'কাজেই', আর মেহমানদের কথা এনেছে একই বাক্যাংশে। হিজর জুড়েছে ওয়া দিয়ে, যার মানে 'আর', আর মেহমানদের নাম এসেছে এক আয়াত আগে, ১৫:৬৮ আয়াতে। হুদে আবেদনটি শেষ হয় একটি প্রশ্নে: ‘তোমাদের মধ্যে কি একজনও বিবেকবান মানুষ নেই?’"
+          },
+          {
+            "en": "Al-Qurtubi sends the reader back to Hud for his fuller treatment of the word, and Ibn Kathir sends the reader there for the timing; neither discussion is repeated here. What the comparison itself shows is that both tellings carry the same appeal in nearly the same words, and in the same order: fear of Allah first, the speaker's honour second. Al-Hijr's version is the barer of the two. It has four words, no closing question and no guests inside the clause, only Allah and the honour of the man who speaks.",
+            "bn": "শব্দটির বিস্তারিত আলোচনার জন্য কুরতুবী পাঠককে হুদ সূরায় ফেরত পাঠান, আর ঘটনার সময় বোঝাতে ইবন কাসীরও সেদিকেই ইশারা করেন। সেসব আলোচনা এখানে আবার আনা হচ্ছে না। তুলনাটা নিজেই যা দেখায় তা হলো, দুই বর্ণনায় একই আবেদন, প্রায় একই শব্দে, একই ক্রমে: আগে আল্লাহর ভয়, পরে বক্তার মানসম্মান। দুটির মধ্যে হিজরের রূপটি বেশি নিরাভরণ। এতে চারটি শব্দ, শেষে কোনো প্রশ্ন নেই, বাক্যের ভেতরে মেহমানদের উল্লেখও নেই। আছেন কেবল আল্লাহ, আর আছে বক্তার নিজের ইজ্জত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Guest's Harm, a Host's Shame",
+          "bn": "মেহমানের ক্ষতি, মেজবানের লজ্জা"
+        },
+        "p": [
+          {
+            "en": "Why 'disgrace me' rather than 'harm them'? The commentators answer through the bond of hospitality. Al-Muyassar has Lut (AS) say that the guests are under his protection (fi himayati), so that harming them would cast him into abasement. At-Tabari places the disgrace 'in them' (fihim): Lut is demeaned through whatever is done to his guests. As-Sa'di's wording, 'in my guests', points the same way. The guests' safety and the host's honour are a single matter seen from two sides, and the plea names the side that Lut himself could speak for.",
+            "bn": "'ওদের ক্ষতি কোরো না' না বলে কেন 'আমাকে লাঞ্ছিত কোরো না'? মুফাসসিররা এর উত্তর দেন মেহমানদারির সম্পর্ক দিয়ে। মুয়াসসারে লূত (আঃ) বলছেন, মেহমানরা আমার আশ্রয়ে আছে (ফী হিমায়াতী), তাদের কষ্ট দিলে আমি হীনতায় পড়ব। তাবারী অপমানটিকে রাখেন 'তাদের ব্যাপারে' (ফীহিম), অর্থাৎ মেহমানদের সঙ্গে যা-ই করা হোক, হেয় হবেন লূত (আঃ)। সা'দীর ভাষা 'আমার মেহমানদের ব্যাপারে'ও একই দিকে ইশারা করে। মেহমানের নিরাপত্তা আর মেজবানের সম্মান আসলে একই বিষয়, দুই দিক থেকে দেখা। আবেদনে উঠে এসেছে সেই দিকটা, যার হয়ে লূত (আঃ) নিজে কথা বলতে পারেন।"
+          },
+          {
+            "en": "The threat itself the commentators name only in general terms. At-Tabari speaks of molesting the guests with what is hateful; as-Sa'di of the foul thing (al-amr ash-shani'). This article keeps to that register. It should also be said plainly that the verse describes what the Qur'an describes about a particular people in a particular story. It licenses nothing against any living person or community, and gives no one a warrant to treat others with contempt in its name. What it holds up for the reader is a host's plea, not a verdict for readers to carry out.",
+            "bn": "হুমকিটা কী ছিল, মুফাসসিররা তা বলেন কেবল সাধারণ ভাষায়। তাবারী বলেন মেহমানদের সঙ্গে অপ্রীতিকর আচরণের কথা, সা'দী বলেন জঘন্য কাজটির কথা (আল-আমরুশ শানী)। এ প্রবন্ধও সেই সীমার ভেতরেই থাকছে। সঙ্গে এ কথাও সোজাসুজি বলা দরকার: আয়াতটি একটি নির্দিষ্ট কাহিনিতে একটি নির্দিষ্ট জাতি সম্পর্কে কুরআন যা বর্ণনা করেছে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। এর দোহাই দিয়ে কাউকে তুচ্ছতাচ্ছিল্য করার ছাড়পত্রও কারও হাতে তুলে দেয় না। পাঠকের সামনে আয়াতটি রাখে একজন মেজবানের অনুনয়, পাঠকের হাতে কার্যকর করার মতো কোনো রায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pleading With What Remains",
+          "bn": "যা অবশিষ্ট, তা দিয়েই অনুনয়"
+        },
+        "p": [
+          {
+            "en": "Read slowly, the verse asks several things of its reader. First, when you must stand between people and a wrong, begin with Allah, and, as at-Tabari reads it, do so for their sake as well as your own. Second, do not fall silent after the first appeal goes unheard; as-Sa'di's reading lets the speaker reach for whatever ground the listeners still stand on, without abandoning the first. Third, count the harm of anyone in your care as your own concern, the way al-Muyassar's Lut (AS) speaks of guests under his protection.",
+            "bn": "ধীরে পড়লে আয়াতটি পাঠকের কাছে কয়েকটি জিনিস চায়। প্রথমত, মানুষ আর অন্যায়ের মাঝে দাঁড়াতে হলে শুরু করুন আল্লাহর কথা দিয়ে। আর তাবারীর পাঠ অনুযায়ী, সেটা করুন নিজের জন্য যেমন, তাদের জন্যও তেমন। দ্বিতীয়ত, প্রথম আবেদন কেউ না শুনলেই চুপ হয়ে যাবেন না। সা'দীর পাঠে বক্তা প্রথম কথাটি না ছেড়েই শ্রোতাদের হাতে যে ভিত্তিটুকু এখনো আছে, সেটা ধরে কথা বলেন। তৃতীয়ত, আপনার দায়িত্বে যে-ই থাকুক, তার ক্ষতিকে নিজের দায় বলে ধরুন, যেমন মুয়াসসারের ব্যাখ্যায় লূত (আঃ) নিজের আশ্রয়ে থাকা মেহমানদের কথা বলেন।"
+          },
+          {
+            "en": "The plea in al-Hijr ends with this verse. The men's reply comes in 15:70, and Lut's next words in 15:71, which has its own article; the punishment that at-Tabari's gloss warns of is reported in 15:73. None of that is retold here. What stays with the reader is the shape of four words spoken at a door: an appeal to fear Allah, then an appeal to a host's honour, offered in that order by a man who, on Ibn Kathir's reading, did not yet know who was standing under his roof.",
+            "bn": "সূরা হিজরে আবেদনটি এই আয়াতেই শেষ। লোকগুলোর জবাব আসে ১৫:৭০ আয়াতে, লূত (আঃ)-এর পরের কথা ১৫:৭১ আয়াতে, যার আলাদা প্রবন্ধ আছে। তাবারীর ব্যাখ্যা যে শাস্তির ব্যাপারে সাবধান করে, তার খবর আসে ১৫:৭৩ আয়াতে। এসব এখানে আবার বলা হচ্ছে না। পাঠকের মনে যা থেকে যায় তা হলো দরজায় দাঁড়িয়ে বলা চারটি শব্দের গড়ন। আগে আল্লাহকে ভয় করার ডাক, তারপর মেজবানের ইজ্জতের দোহাই। ইবন কাসীরের পাঠ অনুযায়ী, এ দুটি কথা এই ক্রমে বলছেন এমন একজন মানুষ, যিনি তখনো জানতেন না তাঁর ছাদের নিচে কারা দাঁড়িয়ে আছেন।"
+          },
+          {
+            "en": "For most readers the door will never be under siege. The pattern still holds at a smaller scale: a newcomer mocked at work, a guest talked down at a table, a child in your care treated carelessly by others. The verse does not ask its reader to sit in judgement on the crowd. It asks whether the reader, like the host in it, will speak up when it matters, and with which reason first.",
+            "bn": "বেশির ভাগ পাঠকের দরজায় কখনো এমন ভিড় জমবে না। তবু ছোট পরিসরে ছবিটা একই থাকে। কর্মস্থলে নতুন আসা কাউকে নিয়ে ঠাট্টা, খাবারের আসরে মেহমানকে কথায় খাটো করা, আপনার দায়িত্বে থাকা কোনো শিশুর প্রতি অন্যদের অবহেলা। আয়াতটি পাঠককে ভিড়ের বিচারক বানায় না। বরং প্রশ্ন রাখে, এই মেজবানের মতো আপনিও কি দরকারের সময় মুখ খুলবেন? আর খুললে, কোন কারণটি আগে বলবেন?"
+          }
+        ]
+      }
+    ]
+  },
   "15:71": {
     "sections": [
       {

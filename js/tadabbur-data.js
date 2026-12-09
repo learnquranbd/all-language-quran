@@ -46477,6 +46477,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave what you are told to leave without turning back, walk where you can protect those weaker than you, and trust Allah with the road ahead.",
     "lessonBn": "যা ছেড়ে যেতে বলা হয়েছে তা পেছন ফিরে না তাকিয়ে ছেড়ে যান, এমন জায়গায় হাঁটুন যেখান থেকে দুর্বলদের আগলে রাখা যায়, আর সামনের পথের ভার আল্লাহর উপর ছেড়ে দিন।"
+  },
+  "15:69": {
+    "reflectionEn": "Four words, spoken at a door by a man with guests inside and a crowd outside. He has already told the crowd who the visitors are. Now he reaches for the highest thing he can name: fear Allah. Then, as if he knows that may not move them, he asks for something smaller: do not disgrace me. The guests are under his roof, so whatever is done to them is done to him. A host's honour, here, is his care for the people he has taken in. I find myself asking which appeal I lead with when I try to stop a wrong, and whether I give up when the first goes unheard. And the people in my care: do I count their harm as my own disgrace?",
+    "reflectionBn": "দরজায় দাঁড়িয়ে একজন মানুষ চারটি শব্দ বলছেন। ভেতরে তাঁর মেহমান, বাইরে উত্তেজিত ভিড়। মেহমানরা কারা, সে কথা তিনি আগেই ভিড়কে জানিয়ে দিয়েছেন। এবার তিনি তুলে ধরেন সবচেয়ে বড় কথাটি: আল্লাহকে ভয় করো। তারপর, যেন জানেন এতে হয়তো ওদের মন গলবে না, একটু ছোট অনুরোধ রাখেন: আমাকে লাঞ্ছিত করো না। মেহমানরা তাঁর ছাদের নিচে আছে, তাই তাদের সঙ্গে যা করা হবে, তা আসলে করা হবে তাঁরই সঙ্গে। এখানে মেজবানের ইজ্জত মানে আশ্রয় দেওয়া মানুষগুলোর দেখভাল। নিজেকে জিজ্ঞেস করি, কাউকে অন্যায় থেকে ফেরাতে গিয়ে আমি কোন কথা দিয়ে শুরু করি? প্রথম কথায় কাজ না হলে কি হাল ছেড়ে দিই? আর আমার দায়িত্বে যারা আছে, তাদের ক্ষতিকে কি আমি নিজের অপমান বলে মনে করি?",
+    "pointsEn": [
+      "When I try to stop a wrong, do I begin by reminding people of Allah, or only of what it will cost me?",
+      "If my first appeal goes unheard, do I give up, or look for whatever good is still left in the person I am speaking to?",
+      "Who is under my roof or in my care right now, and would I count harm done to them as my own disgrace?",
+      "Have I ever stood by while a guest, a newcomer or a stranger was mistreated, telling myself it was not my house?",
+      "Do I fear Allah's displeasure only for myself, or also for the people about to do wrong, and do I tell them so?"
+    ],
+    "pointsBn": [
+      "কাউকে অন্যায় থেকে থামাতে গিয়ে আমি কি আগে আল্লাহর কথা মনে করিয়ে দিই, নাকি শুধু বলি এতে আমার কী ক্ষতি হবে?",
+      "প্রথম আবেদন কেউ না শুনলে আমি কি হাল ছেড়ে দিই, নাকি খুঁজে দেখি সামনের মানুষটির ভেতরে এখনো কোন ভালোটুকু বেঁচে আছে?",
+      "এই মুহূর্তে কারা আমার ছাদের নিচে বা আমার দায়িত্বে আছে? তাদের কোনো ক্ষতি হলে আমি কি সেটাকে নিজের অপমান বলে ধরব?",
+      "কোনো মেহমান, নতুন আসা মানুষ বা অচেনা কারও সঙ্গে খারাপ আচরণ হতে দেখে কি কখনো চুপ থেকেছি, এই ভেবে যে ঘরটা তো আমার নয়?",
+      "আল্লাহর অসন্তুষ্টির ভয় কি শুধু নিজের জন্য করি, নাকি যারা অন্যায় করতে যাচ্ছে তাদের জন্যও করি, আর সে কথা তাদের মুখ ফুটে বলি?"
+    ],
+    "lessonEn": "When you stand between people and a wrong, remind them of Allah first, and guard those in your care as if their harm were your own disgrace.",
+    "lessonBn": "মানুষ আর অন্যায়ের মাঝখানে দাঁড়াতে হলে আগে তাদের আল্লাহর কথা মনে করিয়ে দিন, আর আপনার দায়িত্বে যারা আছে তাদের এমনভাবে আগলে রাখুন যেন তাদের ক্ষতি আপনার নিজেরই অপমান।"
   }
 };
 
