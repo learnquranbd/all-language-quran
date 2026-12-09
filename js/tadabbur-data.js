@@ -47155,6 +47155,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your guidance and your straying are your own account; no one can carry your burden for you, and the message has already reached you, so act on it.",
     "lessonBn": "আপনার হিদায়াত আর আপনার পথভ্রষ্টতা আপনার নিজেরই হিসাব। আপনার বোঝা কেউ বয়ে দেবে না, আর বার্তা তো আপনার কাছে পৌঁছেই গেছে, তাই সে অনুযায়ী আমল করুন।"
+  },
+  "16:92": {
+    "reflectionEn": "Picture hours at the spindle. Fibre is drawn out and twisted until the thread holds, and then the same hands pick it apart, strand by strand, until nothing useful is left. No one would call that sensible. Yet the verse says this is what a broken promise looks like: trust that took real labour to build, thrown away by the person who built it. The reason it names is an ordinary one. Another side looks larger, richer, more useful, so the old word is quietly let go. The verse calls that very advantage a test. Will I keep my word when a better offer appears? And will I keep it when I am strong enough to break it and no one could stop me?",
+    "reflectionBn": "টাকুর সামনে ঘণ্টার পর ঘণ্টা বসে থাকার কথা ভাবুন। আঁশ টেনে টেনে পাক দেওয়া হয়, যতক্ষণ না সুতা মজবুত হয়। তারপর সেই একই হাত পাক খুলে খুলে সুতাটাকে ছিন্নভিন্ন করে ফেলে, কাজে লাগার মতো কিছুই আর থাকে না। এমন কাজকে কেউ বুদ্ধির কাজ বলবে না। অথচ আয়াত বলছে, ভাঙা ওয়াদার চেহারা ঠিক এমনই। অনেক খেটে যে আস্থা গড়া হয়েছিল, যে গড়েছে সে নিজের হাতেই তা নষ্ট করে। কারণটাও খুব চেনা। অন্য পক্ষকে বড় দেখায়, ধনী দেখায়, বেশি কাজের মনে হয়, তাই পুরোনো কথাটা চুপচাপ ছেড়ে দেওয়া হয়। আয়াত ঠিক এই সুবিধাটাকেই পরীক্ষা বলছে। ভালো প্রস্তাব এলে আমি কি কথা রাখব? আর যখন ভাঙার শক্তি আমার আছে, কেউ ঠেকাতেও পারবে না, তখনো কি রাখব?",
+    "pointsEn": [
+      "Which promise of mine have I been quietly unpicking since something more attractive came along?",
+      "Do I keep my agreements because I honour them, or only because I am not yet strong enough to walk away?",
+      "When a bigger client, friend or group beckons, what do I tell myself about the smaller one I gave my word to?",
+      "How much trust have I spent years building that a single broken word could undo?",
+      "If the advantage in front of me is itself the test, what would passing it look like this week?"
+    ],
+    "pointsBn": [
+      "আরও লোভনীয় কিছু সামনে আসার পর থেকে আমার কোন ওয়াদাটা আমি চুপচাপ খুলে ফেলছি?",
+      "চুক্তি আমি রাখি কি তার মর্যাদা দিই বলে, নাকি শুধু এজন্য যে এখনো সরে যাওয়ার মতো জোর আমার হয়নি?",
+      "বড় কোনো ক্লায়েন্ট, বন্ধু বা দল ডাকলে, যে ছোট পক্ষকে কথা দিয়েছিলাম তার ব্যাপারে নিজেকে কী বুঝাই?",
+      "বছরের পর বছর ধরে যে আস্থা গড়েছি, একটা ভাঙা কথায় তার কতটা ভেঙে পড়তে পারে?",
+      "সামনের সুবিধাটাই যদি পরীক্ষা হয়, তবে এ সপ্তাহে সেই পরীক্ষায় উতরে যাওয়া দেখতে কেমন হবে?"
+    ],
+    "lessonEn": "Keep your word even when a stronger or richer side beckons; breaking it undoes your own work, and the advantage that tempts you is the test.",
+    "lessonBn": "শক্তিশালী বা ধনী কোনো পক্ষ ডাকলেও নিজের কথা রাখুন। কথা ভাঙা মানে নিজের হাতে গড়া জিনিস নিজেই নষ্ট করা, আর যে সুবিধা আপনাকে টানছে সেটাই আসল পরীক্ষা।"
   }
 };
 

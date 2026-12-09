@@ -6875,6 +6875,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:92": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Command, an Image",
+          "bn": "আদেশের পর একটি ছবি"
+        },
+        "p": [
+          {
+            "en": "This verse belongs to a short run that opens at 16:90, where Allah commands justice and good conduct and forbids oppression. 16:91 then takes up one duty in particular: fulfil Allah's covenant when you have made it, and do not break oaths after confirming them, since you have made Allah a surety over yourselves. 16:92 brings no new command of its own. It gives that prohibition a picture, names the motive that drives people to break their word, calls that motive a test, and closes on the Day when every disagreement is made plain.",
+            "bn": "এ আয়াত একটি ছোট ধারার অংশ, যার শুরু ১৬:৯০ আয়াতে। সেখানে আল্লাহ ন্যায়বিচার ও সদাচরণের হুকুম দেন, আর জুলুম থেকে নিষেধ করেন। ১৬:৯১ আয়াত তারপর একটি দায়িত্বকে আলাদা করে ধরে: অঙ্গীকার করলে আল্লাহর অঙ্গীকার পূর্ণ করো, শপথ পাকা করার পর তা ভেঙো না, কারণ তোমরা আল্লাহকে নিজেদের উপর জামিন বানিয়েছ। ১৬:৯২ নিজে নতুন কোনো হুকুম আনে না। ওই নিষেধকেই সে একটা ছবি দেয়। তারপর বলে, কোন টানে মানুষ কথা ভাঙে, সেই টানকে বলে পরীক্ষা, আর থামে সেই দিনের কথায়, যেদিন সব মতভেদ পরিষ্কার করে দেওয়া হবে।"
+          },
+          {
+            "en": "At-Tabari states the verse's purpose at the outset: Allah is forbidding His servants to break oaths after confirming them, commanding them to keep their covenants, and likening whoever breaks them to a woman who unpicks her yarn after twisting it firm. The middle clause, taking your oaths as dakhal between you, returns as a direct prohibition at 16:94 and is studied there. 16:93, in between, says that had Allah willed He would have made you a single community.",
+            "bn": "আয়াতের উদ্দেশ্য তাবারী শুরুতেই বলে দেন। আল্লাহ তাঁর বান্দাদের নিষেধ করছেন শপথ পাকা করার পর তা ভাঙতে, হুকুম দিচ্ছেন অঙ্গীকার পূর্ণ করতে, আর যে ভাঙে তাকে তুলনা করছেন সেই নারীর সঙ্গে, যে মজবুত করে পাকানো সুতা নিজেই খুলে ফেলে। মাঝের অংশটি, নিজেদের শপথকে পরস্পরের মধ্যে দাখাল বানানো, ১৬:৯৪ আয়াতে সরাসরি নিষেধ হয়ে ফিরে আসে, তার আলোচনাও সেখানে। মাঝখানের আয়াত ১৬:৯৩ বলে, আল্লাহ চাইলে তোমাদের একটিমাত্র উম্মাত বানিয়ে দিতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Spinner Named in Makka",
+          "bn": "মক্কার এক সুতাকাটুনি"
+        },
+        "p": [
+          {
+            "en": "Who was she? Some early authorities say she was real. At-Tabari reports, through Ibn Jurayj, that 'Abdullah ibn Kathir (not the later commentator of that name, who quotes him) said she was a kharqa', a foolish woman, in Makka, who undid her yarn after twisting it firm. As-Suddi, in a separate report, says the same, and Ibn Kathir names both men for this view. Neither, al-Qurtubi notes, gave her a name. Al-Qurtubi himself records, under the word yurwa, it is reported, that she was a foolish Makkan woman called Rayta bint 'Amr, and credits the name to al-Farra'.",
+            "bn": "সে কে ছিল? প্রথম যুগের কেউ কেউ বলেন, সে সত্যিকারের এক নারী। তাবারী ইবন জুরাইজের সূত্রে বর্ণনা করেন, আবদুল্লাহ ইবন কাসীর বলেছেন: সে ছিল মক্কার এক খারকা, অর্থাৎ নির্বোধ নারী, যে সুতা মজবুত করে পাকানোর পর আবার খুলে ফেলত। ইনি পরের যুগের তাফসীরকার ইবন কাসীর নন, যিনি তাঁর কথা উদ্ধৃত করেন। আলাদা এক বর্ণনায় সুদ্দীও একই কথা বলেন, আর ইবন কাসীর এ মতের জন্য দুজনেরই নাম নেন। কুরতুবী জানান, তাঁরা কেউ নারীটির নাম বলেননি। কুরতুবী নিজে 'বর্ণিত আছে' বলে উল্লেখ করেন, মক্কার সেই নির্বোধ নারীর নাম ছিল রায়তা বিনতে আমর, আর নামটির কৃতিত্ব দেন ফাররাকে।"
+          },
+          {
+            "en": "Al-Baghawi, citing al-Kalbi and Muqatil, gives the fullest picture: a foolish woman of Quraysh called Rayta bint 'Amr, nicknamed Ja'r, troubled by obsessive whispering. She had a spindle a cubit long and a huge whorl, spun wool, hair and camel hair, and set her slave-girls to spin from morning to midday, then ordered them to undo it all. Her lineage in al-Baghawi does not match al-Qurtubi's. These later reports come with no chain in these sources, so they stand here as the commentators' accounts, not as established fact.",
+            "bn": "সবচেয়ে বিস্তারিত ছবি দেন বাগাভী, কালবী ও মুকাতিলের বরাতে। কুরাইশের এক নির্বোধ নারী, নাম রায়তা বিনতে আমর, ডাকনাম জা'র, মনে তার ওয়াসওয়াসা লেগে থাকত। তার ছিল এক হাত লম্বা টাকু আর বিশাল এক চাকতি। পশম, চুল আর উটের লোম দিয়ে সে সুতা কাটত, দাসীদের দিয়ে সকাল থেকে দুপুর পর্যন্ত কাটাত, তারপর সব খুলে ফেলার হুকুম দিত। বাগাভীর দেওয়া বংশধারা কুরতুবীর সঙ্গে মেলে না। পরের যুগের এই বর্ণনাগুলো এসব সূত্রে কোনো সনদ ছাড়াই এসেছে। তাই এখানে এগুলো তাফসীরকারদের বয়ান হিসেবেই রইল, প্রতিষ্ঠিত ঘটনা হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or No Woman at All",
+          "bn": "নাকি কোনো নারীই নয়"
+        },
+        "p": [
+          {
+            "en": "Against them stand Mujahid, Qatadah and Ibn Zayd, whom Ibn Kathir names together: this is a likeness for whoever breaks his covenant after confirming it. Al-Qurtubi reports Mujahid and Qatadah as saying that it is a likeness struck, not about any particular woman. At-Tabari keeps Qatadah's own wording, which works by appealing to the listener's judgement. If you heard of a woman who undid her yarn after making it firm, you would say: how foolish she is! And this, Qatadah goes on, is a likeness Allah struck for whoever breaks his covenant.",
+            "bn": "অন্যদিকে আছেন মুজাহিদ, কাতাদা ও ইবন যায়দ, ইবন কাসীর যাঁদের নাম একসঙ্গে নেন। তাঁদের মতে এ হলো সেই লোকের উপমা, যে অঙ্গীকার পাকা করার পর ভেঙে ফেলে। কুরতুবী মুজাহিদ ও কাতাদার কথা আনেন এভাবে: এটি একটি উপমা, নির্দিষ্ট কোনো নারীকে নিয়ে নয়। কাতাদার নিজের ভাষা তাবারী ধরে রেখেছেন, আর সে ভাষা শ্রোতার বিচারবুদ্ধিকে ডাক দেয়। কোনো নারী মজবুত করার পর নিজের সুতা খুলে ফেলেছে শুনলে তোমরা বলতে, কী আহম্মক! কাতাদা বলেন, অঙ্গীকার যে ভাঙে, তার জন্য আল্লাহ এই উপমাই দিয়েছেন।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, describes the broken pledge in the same terms: the man who gave his word and then went back on it is like the woman who spun and then unpicked. Ibn Kathir weighs the two views and gives his judgement plainly. The second, he says, is the more likely and the more apparent, whether or not there was a woman in Makka who undid her yarn. That last clause matters. The force of the likeness does not wait on settling who she was, and the reader can leave the question where the commentators leave it.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দও ভাঙা ওয়াদাকে একইভাবে দেখেন। যে কথা দিয়ে আবার ফিরে যায়, সে ওই নারীর মতো, যে সুতা কেটে তারপর খুলে ফেলেছে। দুই মত পাশাপাশি রেখে ইবন কাসীর স্পষ্ট রায় দেন: দ্বিতীয় মতটিই বেশি অগ্রগণ্য ও বেশি স্পষ্ট, মক্কায় এমন কোনো নারী থাকুক বা না থাকুক। শেষের এই কথাটুকুর ওজন আছে। নারীটি কে ছিল, তার মীমাংসা না হলেও উপমার জোর একটুও কমে না। তাফসীরকারেরা প্রশ্নটা যেখানে রেখে গেছেন, পাঠকও সেখানেই রাখতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Firm Twist, Then Loose Strands",
+          "bn": "মজবুত পাক, তারপর আলগা আঁশ"
+        },
+        "p": [
+          {
+            "en": "Min ba'di quwwatin: after strength. At-Tabari explains it as after ibram, the firm twisting of the yarn. He adds that some scholars of Arabic took quwwa more narrowly, as thread spun on a single ply and not yet doubled; he names none of them. Mujahid, in at-Tabari, calls the spinner's thread her rope, which she undoes after making it firm and then gets no use from. The next word, ankathan, names the debris of that undoing. At-Tabari glosses it as anqad, things undone: whatever is unpicked after twisting, rope or yarn, is called ankath, and its singular is nakth.",
+            "bn": "মিন বা'দি কুওয়াতিন: শক্তির পর। তাবারী ব্যাখ্যা করেন, ইবরামের পর, অর্থাৎ সুতা মজবুত করে পাকানোর পর। তিনি জানান, আরবি ভাষার কোনো কোনো পণ্ডিত কুওয়াকে আরও সরু অর্থে নিতেন: যে সুতা একটিমাত্র পাকে কাটা হয়েছে, এখনো দুই ভাঁজ করা হয়নি। তাঁদের কারও নাম তিনি বলেন না। তাবারীর বর্ণনায় মুজাহিদ সুতাটাকে বলেন তার রশি, যা সে মজবুত করার পর খুলে ফেলে, পরে আর কোনো কাজে লাগাতে পারে না। পরের শব্দ আনকাসান সেই খুলে ফেলার পর পড়ে থাকা টুকরোর নাম। তাবারী এর অর্থ বলেন আনকাদ, খোলা টুকরো। পাক দেওয়ার পর যা-ই খুলে ফেলা হয়, রশি হোক বা সুতা, তাকে আনকাস বলে। একবচনে নাকস।"
+          },
+          {
+            "en": "A rope, he adds, is called muntakith when its strands have come apart, and here the word means the breaking of a covenant and a pact. The grammar can be heard two ways. Al-Qurtubi, treating naqd and nakth as one meaning, reads ankathan as a hal, the yarn's state as it is undone. Ibn Kathir allows either a noun standing for a verbal noun, she undid her yarn into strands, or a substitute for the predicate of kana: do not be ankath, breakers, plural of nakth, from nakith, one who breaks faith.",
+            "bn": "তিনি আরও বলেন, রশির পাক খুলে গেলে তাকে বলা হয় মুনতাকিস, আর এখানে শব্দটির উদ্দেশ্য অঙ্গীকার ও চুক্তি ভাঙা। ব্যাকরণে শব্দটিকে দুইভাবে পড়া যায়। কুরতুবী নাকদ আর নাকসকে একই অর্থ ধরেন, আর আনকাসানকে পড়েন হাল হিসেবে, যা খোলার সময় সুতার অবস্থা জানায়। ইবন কাসীরের মতে এটি মাসদারের জায়গায় বসা বিশেষ্য হতে পারে, তখন অর্থ: সে নিজের সুতা খুলে টুকরো টুকরো করল। আবার কানা ক্রিয়ার খবরের বদলও হতে পারে, তখন কথা দাঁড়ায়: তোমরা আনকাস, মানে ভঙ্গকারী, হয়ো না। শব্দটি তখন নাকসের বহুবচন, যার মূলে নাকিস, অর্থাৎ যে কথা ভাঙে।"
+          },
+          {
+            "en": "Two commentators draw out why the picture shames. Al-Baghawi: she never stopped working, and once she had worked she never stopped undoing; so too you neither refrain from covenants nor keep them once made. As-Sa'di calls it the worst and ugliest of likenesses, the likeness that most exposes the doer's folly: she wears herself out spinning and then unpicking, and gains only disappointment, toil and a foolish mind. So too, he says, whoever breaks his pledge is wrongful, ignorant and foolish, lacking in religion and in muru'a, decent conduct.",
+            "bn": "ছবিটা কেন লজ্জার, দুজন তাফসীরকার তা খুলে বলেন। বাগাভীর কথায়, সে কাজও থামাত না, আবার কাজ করার পর খুলে ফেলাও থামাত না। তোমরাও তেমনি: অঙ্গীকার করা থেকেও বিরত থাকো না, আবার করলে তা রক্ষাও করো না। সা'দীর মতে এটি সবচেয়ে মন্দ ও কুৎসিত উপমা, যে এমন করে তার নির্বুদ্ধিতা এতে সবচেয়ে বেশি ধরা পড়ে। সুতা কাটতে সে খাটে, খুলতেও খাটে, অথচ ব্যর্থতা, কষ্ট আর বুদ্ধিহীনতা ছাড়া কিছুই পায় না। তিনি বলেন, যে নিজের অঙ্গীকার ভাঙে সেও তেমনি জালিম, মূর্খ ও নির্বোধ। তার দ্বীনেও ঘাটতি, মুরুওয়াত অর্থাৎ ভদ্রতা ও মর্যাদাবোধেও ঘাটতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More in Number, or Richer",
+          "bn": "সংখ্যায় বেশি, নাকি ধনে"
+        },
+        "p": [
+          {
+            "en": "An takuna ummatun hiya arba min ummah: because one community is more than another. At-Tabari derives arba from riba, increase, the word also used of a creditor who takes back more than his capital. Ibn 'Abbas, in at-Tabari, says simply: more, people more than people. Mujahid and Qatadah give more numerous and mightier; al-Qurtubi adds, or richer. Why tie this to oaths? Mujahid, in at-Tabari, Ibn Kathir and al-Baghawi, describes a practice: they made alliances, then found others more numerous and mightier, broke with the first and allied with the second. They were forbidden this.",
+            "bn": "আন তাকূনা উম্মাতুন হিয়া আরবা মিন উম্মাহ: কারণ এক জাতি আরেক জাতির চেয়ে বেশি। তাবারী আরবা শব্দটিকে রিবা, মানে বৃদ্ধি থেকে আনেন, আর জানান, যে পাওনাদার আসলের চেয়ে বেশি ফেরত নেয়, তার বেলায়ও শব্দটি বলা হয়। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) সোজা অর্থ দেন: বেশি, একদল মানুষ আরেক দলের চেয়ে বেশি। মুজাহিদ ও কাতাদা বলেন সংখ্যায় বেশি ও বেশি প্রতাপশালী, আর কুরতুবী যোগ করেন, অথবা বেশি ধনী। কিন্তু বেশি হওয়ার সঙ্গে শপথের সম্পর্ক কী? তাবারী, ইবন কাসীর ও বাগাভীতে মুজাহিদ একটা রেওয়াজের কথা বলেন। তারা মিত্রতার চুক্তি করত, তারপর সংখ্যায় বেশি ও বেশি প্রতাপশালী আরেক দল পেলে প্রথমদের সঙ্গে চুক্তি ভেঙে দ্বিতীয়দের সঙ্গে মিত্রতা করত। এ কাজ থেকেই তাদের নিষেধ করা হয়।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, tells how it began: a people allied to another were approached by a third who said, we are more, mightier and better able to protect you, so break with them and come over to us; and they did. Al-Qurtubi gives the tribal practice as what the commentators say the verse came down about, naming Mujahid, with no chain to the Prophet ﷺ. He adds his own reading: the point is to forbid a return to disbelief because the disbelievers are many and rich. Ma'arif al-Qur'an applies it to any pact dropped for worldly gain.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ এর শুরুর কথা বলেন। এক গোত্র আরেক গোত্রের মিত্র ছিল। তৃতীয় একদল এসে বলল, আমরা সংখ্যায় বেশি, বেশি প্রতাপশালী, তোমাদের রক্ষাও বেশি করতে পারব; ওদের সঙ্গে চুক্তি ভেঙে আমাদের কাছে চলে এসো। আর তারা তা-ই করল। কুরতুবী গোত্রগুলোর এই রেওয়াজকে আয়াত নাজিলের প্রেক্ষাপট হিসেবে তাফসীরকারদের কথা বলে আনেন, মুজাহিদের নাম নিয়ে। নবী ﷺ পর্যন্ত কোনো সনদ এতে নেই। এরপর তিনি নিজের একটি ব্যাখ্যা যোগ করেন: আসল উদ্দেশ্য হলো, কাফিরদের সংখ্যা আর ধনসম্পদ বেশি দেখে আবার কুফরে ফিরে যাওয়া নিষেধ করা। মাআরিফুল কুরআন একে খাটায় দুনিয়ার লাভের আশায় ভাঙা যেকোনো চুক্তির বেলায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Treachery Barred Even When Weak",
+          "bn": "দুর্বল হলেও গাদ্দারি নিষেধ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the clause from the weaker party's side. You swear to people who outnumber you so that they feel safe with you, and when you can betray them, you do. Allah forbade this, he says, to point from the lesser case to the greater: if treachery is forbidden here, where weakness might seem an excuse, it is all the more forbidden when you hold power and means. Al-Farra', in al-Qurtubi, takes both directions: do not betray a people because they are few and you many, or you few and they many, once you have reassured them with oaths.",
+            "bn": "ইবন কাসীর অংশটি পড়েন দুর্বল পক্ষের দিক থেকে। লোকেরা তোমাদের চেয়ে সংখ্যায় বেশি হলে তোমরা তাদের কাছে শপথ করো, যাতে তারা তোমাদের উপর নিশ্চিন্ত থাকে। তারপর বিশ্বাসঘাতকতার সুযোগ পেলেই তা করো। তিনি বলেন, আল্লাহ এটা নিষেধ করেছেন ছোট দৃষ্টান্ত দিয়ে বড়টার দিকে ইশারা করতে। যে অবস্থায় দুর্বলতাকে অজুহাত মনে হতে পারে, সেখানেই যদি গাদ্দারি নিষেধ হয়, তবে ক্ষমতা ও সামর্থ্য হাতে থাকলে তা আরও বেশি নিষেধ। কুরতুবীতে ফাররা দুই দিকই ধরেন: তারা কম আর তোমরা বেশি বলে, কিংবা তোমরা কম আর তারা বেশি বলে, কোনো জাতির সঙ্গে গাদ্দারি কোরো না, যখন শপথ দিয়ে তাদের আশ্বস্ত করেছ।"
+          },
+          {
+            "en": "As-Sa'di describes the calculation from inside. Such a person contracts firm oaths and waits for openings. If weak and unable to overcome the other side, he completes the oath, not from reverence for the pact but from incapacity; if strong and seeing a worldly interest in breaking it, he breaks it, heedless of Allah's covenant and oath. All of this, as-Sa'di says, is turning with the whims of the self and setting them before what Allah wants of you, before human decency and approved conduct.",
+            "bn": "যে এই হিসাব কষে, তার ভেতর থেকে ব্যাপারটা দেখান সা'দী। এমন লোক পাকা শপথ করে, তারপর সুযোগের অপেক্ষায় থাকে। দুর্বল হলে, অন্য পক্ষকে কাবু করার সাধ্য না থাকলে, সে শপথ পুরো করে। চুক্তির প্রতি সম্মান থেকে নয়, অক্ষমতা থেকে। আর শক্তিশালী হলে, ভাঙার মধ্যে দুনিয়ার কোনো স্বার্থ দেখলে, সে ভেঙে ফেলে, আল্লাহর অঙ্গীকার আর শপথের কোনো তোয়াক্কা করে না। সা'দী বলেন, এ সবই নফসের খেয়ালখুশির সঙ্গে ঘোরা। আল্লাহ আপনার কাছে যা চান, মানুষের ভদ্রতা আর পছন্দনীয় চরিত্র, সবকিছুর আগে খেয়ালখুশিকে বসানো।"
+          },
+          {
+            "en": "Ibn Kathir recalls here a report he gave under al-Anfal. Mu'awiya had a truce with the Byzantines and marched toward their land to strike when it ended, until a rider cried, Allahu akbar, faithfulness, not treachery! It was 'Amr ibn 'Abasa. At-Tirmidhi carries the report (1580) and grades it hasan sahih; 'Amr says he heard the Messenger of Allah ﷺ say: \"Whoever has a covenant between himself and a people, let him not loosen a pact nor tighten it until its term has passed, or he throws it back to them on equal terms\" (our translation). Mu'awiya turned back with the people.",
+            "bn": "ইবন কাসীর এখানে একটি ঘটনা মনে করিয়ে দেন, যা তিনি সূরা আনফালে এনেছেন। রোমানদের সঙ্গে মুআবিয়া (রাঃ)-র সন্ধি ছিল। মেয়াদ ফুরোলেই আক্রমণ করবেন বলে তিনি তাদের দেশের দিকে এগোচ্ছিলেন। তখন এক অশ্বারোহী চেঁচিয়ে উঠলেন: আল্লাহু আকবার, ওয়াদা রক্ষা, গাদ্দারি নয়! তিনি আমর ইবন আবাসা (রাঃ)। তিরমিযী ঘটনাটি বর্ণনা করেছেন (১৫৮০) এবং একে হাসান সহীহ বলেছেন। আমর বলেন, তিনি রাসূলুল্লাহ ﷺ-কে বলতে শুনেছেন: \"কারও সঙ্গে কোনো জাতির চুক্তি থাকলে মেয়াদ শেষ না হওয়া পর্যন্ত সে যেন চুক্তির গিঁট খোলেও না, আঁটেও না, অথবা সমান সমান জানিয়ে তা তাদের দিকে ছুঁড়ে দেয়\" (আমাদের অনুবাদ)। মুআবিয়া (রাঃ) লোকজন নিয়ে ফিরে গেলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds a qualification. If the party one has a pact with commits acts contrary to Islamic law, it says, ending that pledge becomes necessary, on the condition that they are clearly forewarned that it no longer binds, as 8:58 says: throw it back to them on equal terms. The hadith's closing words use the same phrase. What the verse rules out is a pact let go in silence because a stronger or richer partner has appeared.",
+            "bn": "মাআরিফুল কুরআন একটি শর্ত যোগ করে। যাদের সঙ্গে চুক্তি, তারা যদি ইসলামী শরীয়তের পরিপন্থী কাজে লিপ্ত হয়, তবে সেই চুক্তি শেষ করা জরুরি হয়ে পড়ে। শর্ত হলো, তাদের স্পষ্ট জানিয়ে দিতে হবে যে চুক্তি আর বহাল নেই, যেমন ৮:৫৮ আয়াত বলে: সমান সমান জানিয়ে তা তাদের দিকে ছুঁড়ে দাও। হাদীসের শেষ কথাগুলোতেও ঠিক এই বাক্যাংশ। আয়াত যা নিষেধ করে, তা হলো শক্তিশালী বা ধনী নতুন সঙ্গী পেয়ে চুপিচুপি পুরোনো চুক্তি ছেড়ে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Test Inside the Advantage",
+          "bn": "সুবিধার ভেতরেই পরীক্ষা"
+        },
+        "p": [
+          {
+            "en": "Innama yablukumu Allahu bihi: Allah only tests you by it. By what? Sa'id ibn Jubayr, in a report Ibn Kathir takes from Ibn Abi Hatim, says by the abundance: the larger side's very advantage is the trial. At-Tabari reads bihi as His command to you to keep faith with His covenant, so that the obedient, who stops at His command and prohibition, is made distinct from the disobedient. Ibn Kathir quotes that view after Sa'id's, al-Baghawi gives it too, and the Muyassar says He tests you by what He commanded of keeping covenants and forbade of breaking them.",
+            "bn": "ইন্নামা ইয়াবলূকুমুল্লাহু বিহী: আল্লাহ এর দ্বারা কেবল তোমাদের পরীক্ষা করেন। কীসের দ্বারা? ইবন কাসীর ইবন আবী হাতিমের সূত্রে সাঈদ ইবন জুবাইরের কথা আনেন: সংখ্যাধিক্যের দ্বারা। অর্থাৎ বড় পক্ষের সেই সুবিধাটাই পরীক্ষা। তাবারী বিহী পড়েন আল্লাহর এই হুকুম হিসেবে যে তোমরা তাঁর অঙ্গীকার রক্ষা করো। এতে যে বান্দা তাঁর আদেশ-নিষেধে থেমে যায়, সে নাফরমান থেকে আলাদা হয়ে ধরা পড়ে। ইবন কাসীর সাঈদের মতের পর এই মতটিও আনেন, বাগাভীও এটাই বলেন। মুয়াসসার বলে, অঙ্গীকার রক্ষার যে হুকুম আর ভাঙার যে নিষেধ তিনি দিয়েছেন, তা দিয়েই তিনি তোমাদের পরীক্ষা করেন।"
+          },
+          {
+            "en": "Al-Qurtubi allows both. The pronoun may go back to the faith-keeping Allah commanded, or to the being-more; on the second, Allah tried His servants with envy of each other and the wish to rise above others, testing who struggles against his self and who follows its whims. As-Sa'di speaks of causes of trial set up to tell the truthful and faithful from the wicked. Ma'arif asks whether they will obey the self and break, or give up their selfish motives in obedience. The commentators leave the pronoun open, and so does this article.",
+            "bn": "কুরতুবী দুটোই সম্ভব বলেন। সর্বনামটি ফিরতে পারে আল্লাহর হুকুম করা ওয়াদা রক্ষার দিকে, আবার সংখ্যায় বেশি হওয়ার দিকেও। দ্বিতীয় পাঠে অর্থ দাঁড়ায়: আল্লাহ বান্দাদের পরীক্ষা করেছেন পরস্পরের প্রতি হিংসা আর একে অন্যের উপরে ওঠার বাসনা দিয়ে, দেখতে যে কে নফসের সঙ্গে লড়ে আর কে তার খেয়ালখুশির পিছে চলে। সা'দী বলেন, আল্লাহ পরীক্ষার এমন উপকরণ সাজিয়ে রাখেন, যাতে সত্যবাদী ও ওয়াদা রক্ষাকারী পাপাচারী থেকে আলাদা হয়ে যায়। মাআরিফের প্রশ্ন: তারা কি নফসের কথা মেনে ওয়াদা ভাঙবে, নাকি আনুগত্যের খাতিরে নিজের স্বার্থ ছেড়ে দেবে? সর্বনামটির মীমাংসা তাফসীরকারেরা করেননি, এ লেখাও করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Differences Settled on That Day",
+          "bn": "সেদিন মতভেদের মীমাংসা"
+        },
+        "p": [
+          {
+            "en": "And He will surely make clear to you on the Day of Resurrection what you used to differ over. At-Tabari says He makes it clear by recompensing each party for its deeds in this world, the good for their good and the evil for their evil, and that the difference was over faith itself: the believer affirmed Allah's oneness and His Prophet's prophethood, and the disbeliever denied it all. The Muyassar names the same. Al-Qurtubi says it is the resurrection and other matters. Ibn Kathir and as-Sa'di speak of recompense, and as-Sa'di adds that He will disgrace the treacherous.",
+            "bn": "আর কিয়ামতের দিন তিনি অবশ্যই তোমাদের কাছে স্পষ্ট করে দেবেন, যে বিষয়ে তোমরা মতভেদ করতে। তাবারী বলেন, তিনি স্পষ্ট করবেন প্রত্যেক দলকে দুনিয়ার আমলের প্রতিদান দিয়ে, সৎকর্মশীলকে তার সৎকর্মের, মন্দকারীকে তার মন্দের। আর মতভেদটা ছিল ঈমান নিয়েই: মুমিন আল্লাহর একত্ব আর তাঁর নবীর নবুওয়াত মানত, কাফির সবকিছু অস্বীকার করত। মুয়াসসারও একই কথা বলে। কুরতুবীর মতে বিষয়টি পুনরুত্থান ও অন্যান্য ব্যাপার। ইবন কাসীর ও সা'দী প্রতিদানের কথা বলেন, আর সা'দী যোগ করেন, তিনি বিশ্বাসঘাতককে লাঞ্ছিত করবেন।"
+          },
+          {
+            "en": "This needs saying plainly. The verse forbids a conduct, breaking a sworn word because another side is larger or richer, and names no people. It describes what the text describes and licenses nothing against any living person or community; nor does the spinner of the reports give leave to mock anyone. What it asks is close at hand: a contract kept when a bigger client calls, a promise honoured when a richer friend appears, an agreement kept with a partner grown weak. Thread spun firm takes hours to make and moments to unpick.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত একটা আচরণ নিষেধ করে: অন্য পক্ষ বড় বা ধনী বলে দেওয়া শপথ ভেঙে ফেলা। কোনো জাতির নাম সে নেয় না। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে, আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। বর্ণনার সেই সুতাকাটুনি নারীর কাহিনিও কাউকে উপহাস করার ছাড়পত্র নয়। পাঠকের কাছে আয়াতের চাওয়াটা হাতের কাছেই। বড় ক্লায়েন্ট ডাকলেও চুক্তি রাখা, ধনী বন্ধু জুটলেও ওয়াদা রাখা, সঙ্গী দুর্বল হয়ে পড়লেও তার সঙ্গে করা কথা রাখা। মজবুত সুতা কাটতে ঘণ্টার পর ঘণ্টা লাগে, খুলতে লাগে মুহূর্ত।"
+          }
+        ]
+      }
+    ]
+  },
   "16:94": {
     "sections": [
       {
