@@ -47973,6 +47973,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Garden reaches its heirs as Allah's gift, and one condition stands before it: taqwa, kept in ease and in hardship. Work at the description, and leave the verdict with Him.",
     "lessonBn": "জান্নাত ওয়ারিসদের কাছে পৌঁছায় আল্লাহর দান হয়ে, আর তার সামনে একটিই শর্ত: সুসময়ে ও দুঃসময়ে ধরে রাখা তাকওয়া। বর্ণনাটা নিজের মধ্যে গড়ে তুলুন, আর রায় তাঁর হাতে ছেড়ে দিন।"
+  },
+  "19:22": {
+    "reflectionEn": "Five words, and a whole season passes inside them. She conceived him, and she went far away with him. Nothing in it was her doing; it was Allah's decree, carried by His messenger. Yet she knew what people would say, and that they would not believe her. So she did not stand in the market to argue her case, and she did not wait to be stared at. She took what she had been given and carried it somewhere quiet. Some trusts cannot be explained to a crowd, not yet. They are carried in private until the answer comes from Allah, as it came for her a few verses later. What am I carrying that only Allah understands, and am I carrying it with Him?",
+    "reflectionBn": "মাত্র পাঁচটি শব্দ, অথচ তার ভেতরে একটা গোটা সময় পেরিয়ে যায়। তিনি তাঁকে গর্ভে ধারণ করলেন, আর তাঁকে নিয়ে দূরে চলে গেলেন। এতে তাঁর নিজের কোনো হাত ছিল না। সবই আল্লাহর ফয়সালা, তাঁর দূতের হাতে পৌঁছে দেওয়া। তবু তিনি জানতেন লোকে কী বলবে, আর এও জানতেন যে তারা তাঁর কথা বিশ্বাস করবে না। তাই তিনি বাজারে দাঁড়িয়ে নিজের পক্ষে তর্ক করেননি, মানুষের চোখের সামনে বসেও থাকেননি। যা তাঁকে দেওয়া হয়েছিল, তা নিয়ে তিনি নিরিবিলি কোথাও চলে গেলেন। কিছু আমানত আছে যা ভিড়কে বোঝানো যায় না, অন্তত এখনই না। আল্লাহর কাছ থেকে জবাব না আসা পর্যন্ত সেগুলো চুপচাপ বয়ে নিতে হয়, যেমন কয়েক আয়াত পরে তাঁর জবাব এসেছিল। আমি এমন কী বয়ে বেড়াচ্ছি যা শুধু আল্লাহই বোঝেন? আর সেটা কি তাঁর ওপর ভরসা রেখে বইছি?",
+    "pointsEn": [
+      "Is there some good that Allah has placed in my care which I hide only because I fear people will misread it?",
+      "When I expect to be misjudged, do I rush to defend myself, or do I let Allah choose the time and the manner of my answer?",
+      "When I hear a whisper against a woman's honour, do I pass it on, or do I remember how the people of a chaste woman were ready to think the worst of her?",
+      "Where do I need a quiet place this week, away from the noise, to be alone with what Allah has given me?",
+      "Do I treat the long wait between a promise and its fulfilment as wasted time, or as part of what Allah has decreed?"
+    ],
+    "pointsBn": [
+      "আল্লাহ আমার হাতে এমন কোনো কল্যাণ কি রেখেছেন, যা আমি শুধু এই ভয়ে লুকিয়ে রাখি যে লোকে ভুল বুঝবে?",
+      "যখন বুঝি আমাকে ভুল বোঝা হবে, তখন কি আমি নিজের পক্ষে সাফাই দিতে ছুটে যাই? নাকি জবাবের সময় আর ধরন আল্লাহর হাতে ছেড়ে দিই?",
+      "কোনো নারীর ইজ্জত নিয়ে কানাকানি শুনলে আমি কি তা আরও ছড়িয়ে দিই? নাকি মনে করি, এক পবিত্র নারীর নিজের লোকেরাই তাঁর সম্পর্কে সবচেয়ে খারাপটা ভাবতে তৈরি ছিল?",
+      "এ সপ্তাহে কোথায় আমার একটু নিরিবিলি জায়গা দরকার, যেখানে হট্টগোল থেকে সরে আল্লাহর দেওয়া জিনিস নিয়ে একা থাকা যায়?",
+      "প্রতিশ্রুতি আর তা পূরণ হওয়ার মাঝের দীর্ঘ অপেক্ষাকে আমি কি নষ্ট সময় ভাবি, নাকি আল্লাহর ফয়সালারই অংশ বলে মানি?"
+    ],
+    "lessonEn": "When you carry a trust from Allah that people may misjudge, carry it with dignity and patience, and leave its vindication to Him in His own time.",
+    "lessonBn": "আল্লাহর দেওয়া এমন আমানত যদি বইতে হয় যা নিয়ে লোকে ভুল বুঝতে পারে, তবে মর্যাদা আর সবরের সঙ্গে তা বয়ে নিন, আর তার সাফাইয়ের ভার তাঁর নির্ধারিত সময়ে তাঁর হাতেই ছেড়ে দিন।"
   }
 };
 

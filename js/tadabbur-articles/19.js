@@ -1663,6 +1663,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "Straight From Decree to Result",
+          "bn": "ফয়সালা থেকে সোজা ফলাফলে"
+        },
+        "p": [
+          {
+            "en": "Fa-hamalathu fa-ntabadhat bihi makanan qasiyya: so she conceived him, and withdrew with him to a far place. In Arabic the verse is five words in two short clauses, each opened by fa, and it comes straight after the angel's last sentence in 19:21, that the matter was already decreed. The announcement of 19:19 to 19:21 closes, and the very next thing the Qur'an tells us is that she was carrying him.",
+            "bn": "ফাহামালাতহু ফানতাবাযাত বিহী মাকানান কাসিয়্যা: অতঃপর তিনি তাঁকে গর্ভে ধারণ করলেন, আর তাঁকে নিয়ে দূরের এক জায়গায় সরে গেলেন। আরবিতে আয়াতটি মাত্র পাঁচ শব্দের, দুটি ছোট বাক্যাংশে ভাগ করা, আর দুটিরই শুরু ফা দিয়ে। ১৯:২১ আয়াতে ফেরেশতার শেষ কথা ছিল, ব্যাপারটি আগেই ফয়সালা হয়ে আছে। ঠিক তার পরেই এ আয়াত। ১৯:১৯ থেকে ১৯:২১ পর্যন্ত সুসংবাদের পালা শেষ হতেই কুরআন সোজা জানিয়ে দেয়, তিনি তাঁকে গর্ভে বহন করছেন।"
+          },
+          {
+            "en": "At-Tabari names what is missing. Something in this speech is left unmentioned, he writes, because what is mentioned points to it: so We breathed into her of Our spirit, with a boy, and she conceived him; and that is how the people of interpretation explained it. The breathing is told at 21:91 and 66:12. Of the moment itself, Wahb ibn Munabbih, in at-Tabari, and Ibn Kathir both report that she submitted: to Allah's command, in Wahb's words, and to His decree, in Ibn Kathir's.",
+            "bn": "কী বাদ পড়েছে, তাবারী তা বলে দেন। তাঁর ভাষায়, এ বাক্যে একটা অংশ উহ্য রাখা হয়েছে, কারণ যা বলা হয়েছে তা-ই সেদিকে ইশারা করে: অতঃপর আমি তার মধ্যে আমার রূহ থেকে ফুঁকে দিলাম একটি পুত্রসহ, আর তিনি তাঁকে গর্ভে ধারণ করলেন। তাফসীরবিদেরা এভাবেই ব্যাখ্যা করেছেন। ফুঁকে দেওয়ার কথা কুরআন নিজেই বলেছে ২১:৯১ ও ৬৬:১২ আয়াতে। আর সেই মুহূর্তে মারইয়াম (আঃ) কী করেছিলেন? তাবারীতে ওয়াহব ইবন মুনাব্বিহ এবং ইবন কাসীর দুজনেই জানান, তিনি নিজেকে সঁপে দিয়েছিলেন। ওয়াহবের ভাষায় আল্লাহর হুকুমের কাছে, ইবন কাসীরের ভাষায় আল্লাহর ফয়সালার কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Breath Reached Her",
+          "bn": "ফুঁ যেভাবে পৌঁছাল"
+        },
+        "p": [
+          {
+            "en": "The verse says only that she conceived him; how, the commentators tell in reports. Al-Muyassar puts the common account plainly: Jibril breathed into the opening of her shift, the breath reached her womb, and the pregnancy came about through it. Ibn Kathir gives the same from more than one of the scholars of the early generations, closing with the words: so she conceived the child by the leave of Allah. Wahb, in at-Tabari, says the breath went on until it reached the womb.",
+            "bn": "আয়াত শুধু বলে, তিনি তাঁকে গর্ভে ধারণ করলেন। কীভাবে, সেটা তাফসীরকারেরা বলেন, আর বলেন বর্ণনার আকারে। মুয়াসসার প্রচলিত বর্ণনাটা সহজ কথায় দেয়: জিবরীল তাঁর জামার গলার ফাঁকে ফুঁ দিলেন, সেই ফুঁ তাঁর গর্ভাশয়ে পৌঁছাল, আর তা থেকেই গর্ভ এল। ইবন কাসীর পূর্বসূরিদের একাধিক আলেম থেকে একই কথা আনেন, শেষে বলেন: আর আল্লাহর অনুমতিতে তিনি সন্তান গর্ভে ধারণ করলেন। তাবারীতে ওয়াহব বলেন, ফুঁ এগিয়ে গিয়ে গর্ভাশয় পর্যন্ত পৌঁছেছিল।"
+          },
+          {
+            "en": "The details part company. As-Suddi, in at-Tabari, says she had drawn her outer wrap over herself when Jibril spoke to her; he took her by the two sleeves and breathed into the opening of her garment, which was split at the front, and the breath entered her breast. Ibn Jurayj, also in at-Tabari, keeps a distance: they say, he reports, that it was into the opening and the sleeve. Al-Baghawi lists views in turn, each introduced as something that was said.",
+            "bn": "খুঁটিনাটিতে এসে বর্ণনাগুলো আলাদা হয়ে যায়। তাবারীতে সুদ্দীর বর্ণনা: জিবরীল যখন কথা বললেন, মারইয়াম (আঃ) তখন চাদরে নিজেকে ঢেকে নিয়েছিলেন। জিবরীল তাঁর দুই আস্তিন ধরলেন, আর জামার গলার ফাঁকে ফুঁ দিলেন। জামাটা সামনের দিকে চেরা ছিল, ফুঁ তাঁর বুকে প্রবেশ করল। ইবন জুরাইজ, তিনিও তাবারীতে, একটু দূরত্ব রেখে বলেন: লোকে বলে, ফুঁটা ছিল গলার ফাঁকে আর আস্তিনে। বাগাভী একের পর এক মত সাজান, প্রতিটির শুরুতে বলেন: বলা হয়েছে।"
+          },
+          {
+            "en": "In al-Baghawi's list, Jibril lifted her garment and breathed into its opening, and she conceived when she put it on; or he widened the opening with his finger; or breathed into her sleeve, or her mouth; or breathed from a distance and the air reached her. None of these is a word of the Prophet ﷺ, and none is ranked above the rest. All of them share what the verse needs: a messenger sent by Allah, a breath, and a child that was Allah's act alone.",
+            "bn": "বাগাভীর তালিকায় আছে: জিবরীল তাঁর জামা তুলে তার গলার ফাঁকে ফুঁ দিলেন, আর জামাটা পরতেই তিনি গর্ভবতী হলেন। অথবা আঙুল দিয়ে গলার ফাঁকটা টেনে ধরে সেখানে ফুঁ দিলেন। অথবা আস্তিনে, কিংবা মুখে ফুঁ দিলেন। অথবা দূর থেকে ফুঁ দিলেন, আর সেই বাতাস তাঁর কাছে পৌঁছাল। এর কোনোটিই নবী ﷺ-এর কথা নয়, আর কোনোটিকে অন্যগুলোর ওপরে রাখা হয়নি। আয়াতের যা দরকার, সব বর্ণনাতেই তা আছে: আল্লাহর পাঠানো দূত, একটি ফুঁ, আর এমন এক সন্তান যা পুরোপুরি আল্লাহরই কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Measure of Qasiyy",
+          "bn": "কাসিয়্য কতটা দূর"
+        },
+        "p": [
+          {
+            "en": "Fa-ntabadhat bihi, at-Tabari explains, means she withdrew with the one she carried, who is Isa (AS), and moved him aside from people to a place qasiyy: remote and far off from them. Qasin and qasiyy, he says, have one meaning, and he cites a line of a rajaz poet with the seat of the far one in it. The verb behind it is qasa al-makan, said when a place lies far off.",
+            "bn": "তাবারী ব্যাখ্যা করেন, ফানতাবাযাত বিহী মানে, যাঁকে তিনি গর্ভে বহন করছিলেন, অর্থাৎ ঈসা (আঃ)-কে নিয়ে তিনি আলাদা হয়ে গেলেন, মানুষ থেকে সরে গেলেন কাসিয়্য এক জায়গায়। কাসিয়্য মানে মানুষ থেকে দূরে, অনেক তফাতে। তাঁর মতে কাসিন আর কাসিয়্য একই অর্থের দুই রূপ, আর এর সমর্থনে তিনি এক রজয কবির পঙক্তি আনেন, যাতে দূরের লোকের বসার জায়গার কথা আছে। মূল ক্রিয়া কাসাল মাকান, জায়গাটা দূরে হলে এ কথা বলা হয়।"
+          },
+          {
+            "en": "The early glosses agree. Ibn Abbas, through at-Tabari, says a distant place; Mujahid says far off; at-Tabari adds that the people of interpretation said the like. As-Suddi, in at-Tabari, has her go out, when her time to deliver came near, to the eastern side of the prayer chamber and on to its farthest end. Al-Qurtubi and al-Baghawi bring from Ibn Abbas the far end of the valley, the valley of Bayt Lahm, and al-Qurtubi puts it four miles from Iliya.",
+            "bn": "প্রথম যুগের ব্যাখ্যাগুলো একমত। তাবারীর সূত্রে ইবন আব্বাস (রাঃ) বলেন, দূরবর্তী জায়গা। মুজাহিদ বলেন, অনেক দূরে। তাবারী জানান, তাফসীরবিদেরা এ রকমই বলেছেন। তাবারীতে সুদ্দীর বর্ণনা: প্রসবের সময় ঘনিয়ে এলে তিনি ইবাদতখানার পূর্ব পাশে বেরিয়ে গেলেন, তারপর তার একেবারে শেষ প্রান্তে পৌঁছালেন। কুরতুবী আর বাগাভী ইবন আব্বাস (রাঃ) থেকে আনেন: উপত্যকার শেষ প্রান্ত, অর্থাৎ বায়ত লাহমের উপত্যকা। কুরতুবী যোগ করেন, সেখান থেকে ঈলিয়ার দূরত্ব ৪ মাইল।"
+          },
+          {
+            "en": "The further reports of where and how long belong to 19:23 and are not repeated here. Two small words deserve a look instead. The verb is the one used in 19:16, but there she withdrew from her family, and here she withdraws bihi, with him. And qasiyy names no place, only a distance: the Qur'an tells how far she went from people and leaves the map unsaid.",
+            "bn": "কোথায় আর কতদিন, এ নিয়ে আরও বর্ণনা ১৯:২৩ আয়াতের আলোচনার বিষয়, এখানে আবার বলা হলো না। তার বদলে দুটি ছোট শব্দে একটু থামা যায়। ক্রিয়াটি সেই একই, যা ১৯:১৬ আয়াতে এসেছে। তবে সেখানে তিনি সরে গিয়েছিলেন পরিবার থেকে, আর এখানে সরে যাচ্ছেন বিহী, তাঁকে সঙ্গে নিয়ে। আর কাসিয়্য কোনো জায়গার নাম দেয় না, দেয় শুধু দূরত্ব। মানুষ থেকে তিনি কত দূরে গেলেন, কুরআন তা জানায়, মানচিত্রটা রেখে দেয় অনুক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What She Withdrew From",
+          "bn": "কীসের থেকে সরে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Why go so far? The commentators answer in nearly the same words. Al-Qurtubi says she went far in flight from her people's reproach, that she had given birth without a husband, and al-Baghawi gives the same reason inside the report from Ibn Abbas. As-Sa'di says that once she had conceived Isa (AS) she feared disgrace, and moved away from people. Ibn Kathir says that when she sensed her people's suspicion she withdrew from them, so that she would not see them nor they her.",
+            "bn": "এত দূরে কেন? তাফসীরকারদের জবাব প্রায় একই ভাষায়। কুরতুবী বলেন, স্বামী ছাড়া সন্তান জন্ম দেওয়ার জন্য তাঁর লোকেরা তাঁকে খোঁটা দেবে, সেই খোঁটা থেকে পালাতেই তিনি দূরে গিয়েছিলেন। বাগাভী ইবন আব্বাস (রাঃ)-এর বর্ণনার ভেতরেই একই কারণ দেন। সা'দী বলেন, ঈসা (আঃ)-কে গর্ভে ধারণ করার পর তিনি বদনামের ভয় পেলেন, তাই মানুষ থেকে দূরে সরে গেলেন। ইবন কাসীরের ভাষায়, নিজের লোকদের সন্দেহ টের পেয়ে তিনি তাদের থেকে সরে গেলেন, যাতে তিনি তাদের না দেখেন, তারাও তাঁকে না দেখে।"
+          },
+          {
+            "en": "Ibn Kathir also names her burden before she left. She was straitened by it, he says, and did not know what to say to people, for she knew they would not believe what she told them. He then relays from Muhammad ibn Ishaq an account of the signs of pregnancy showing on her, of talk spreading among the Children of Israel, and of her hiding from people. It is a historian's report, not a narration from the Prophet ﷺ, and its details are left aside here.",
+            "bn": "চলে যাওয়ার আগে তাঁর বুকে কী ভার ছিল, ইবন কাসীর তাও বলেন। তাঁর ভাষায়, তিনি এতে দিশেহারা হয়ে পড়েছিলেন, লোকদের কী বলবেন বুঝতে পারছিলেন না। কারণ তিনি জানতেন, তিনি যা বলবেন তারা তা বিশ্বাস করবে না। এরপর ইবন কাসীর মুহাম্মাদ ইবন ইসহাক থেকে একটি বর্ণনা আনেন: তাঁর শরীরে গর্ভের লক্ষণ দেখা দেওয়া, বনী ইসরাঈলের মধ্যে কথা ছড়িয়ে পড়া, আর তাঁর মানুষের চোখ থেকে আড়ালে চলে যাওয়া। এটি এক ইতিহাসবিদের বর্ণনা, নবী ﷺ থেকে আসা কোনো হাদীস নয়। তাই এর খুঁটিনাটি এখানে আনা হলো না।"
+          },
+          {
+            "en": "The suspicion belongs to her people, and the Qur'an reports it only to answer it: by her own words in 19:20, by the angel's in 19:21, and by the child's speech a few verses on. Her honour is never left in question. The verse describes what her people were ready to say about her, and it licenses nothing against any living person or community: not against the descendants of those people, and not against any woman whose circumstances others are quick to read the worst way.",
+            "bn": "সন্দেহটা ছিল তাঁর লোকদের, আর কুরআন সে কথা আনে কেবল তার জবাব দেওয়ার জন্য। জবাব আসে ১৯:২০ আয়াতে তাঁর নিজের কথায়, ১৯:২১ আয়াতে ফেরেশতার কথায়, আর কয়েক আয়াত পরে শিশুর মুখের কথায়। তাঁর ইজ্জত কোথাও প্রশ্নের মুখে ছেড়ে রাখা হয়নি। তাঁর লোকেরা তাঁর সম্পর্কে কী বলতে তৈরি ছিল, আয়াতটি সেটুকুই বর্ণনা করে। এর ভিত্তিতে আজকের কোনো মানুষ বা কোনো জাতির বিরুদ্ধে কিছু বলার অনুমতি নেই। সেই লোকদের বংশধরদের বিরুদ্ধেও নয়, আর এমন কোনো নারীর বিরুদ্ধেও নয়, যার অবস্থা দেখে লোকে চট করে সবচেয়ে খারাপটা ধরে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Thing by Its Measure",
+          "bn": "প্রতিটি জিনিস নিজ মাপে"
+        },
+        "p": [
+          {
+            "en": "How long lay between the two clauses? Ibn Kathir says the commentators differed: the well-known view, from the majority, is nine months, and 'Ikrima said eight. Then he brings, through Ibn Jurayj and al-Mughira ibn 'Uthman, that Ibn Abbas was asked about Maryam's pregnancy and said it was nothing but this: she conceived, and she gave birth. Ibn Kathir calls this gharib, a strange report, and suggests that Ibn Abbas took it from the outward run of the verse into 19:23.",
+            "bn": "দুই বাক্যাংশের মাঝে কতটা সময় ছিল? ইবন কাসীর বলেন, তাফসীরকারেরা এতে ভিন্নমত করেছেন। অধিকাংশের প্রসিদ্ধ মত ৯ মাস, আর ইকরিমা বলেছেন ৮ মাস। তারপর তিনি ইবন জুরাইজ ও মুগীরা ইবন উসমানের সূত্রে আনেন: ইবন আব্বাস (রাঃ)-কে মারইয়াম (আঃ)-এর গর্ভ সম্পর্কে জিজ্ঞেস করা হলে তিনি বলেছিলেন, ব্যাপারটা এটুকুই, তিনি গর্ভে ধারণ করলেন আর প্রসব করলেন। ইবন কাসীর একে গরীব, অর্থাৎ অপরিচিত বর্ণনা বলেন। তাঁর ধারণা, ইবন আব্বাস (রাঃ) এটা নিয়েছেন ১৯:২৩ পর্যন্ত আয়াতের বাহ্যিক ধারা থেকে।"
+          },
+          {
+            "en": "His answer is about grammar. The fa does mean that one thing follows another, he says, but each thing follows by its own measure. He points to 23:12 to 23:14, where the stages of the embryo are joined by fa though weeks pass between them, and to 22:63, where rain falls and the earth becomes green, again with fa. So the well-known and apparent view, he says, and Allah has power over all things, is that she carried him as women carry their children.",
+            "bn": "তাঁর জবাব ব্যাকরণ নিয়ে। তিনি বলেন, ফা অবশ্যই বোঝায় যে একটার পর আরেকটা আসছে, তবে প্রতিটি জিনিস আসে তার নিজের মাপে। প্রমাণ হিসেবে তিনি দেখান ২৩:১২ থেকে ২৩:১৪ আয়াত। সেখানে মাতৃগর্ভে ভ্রূণের স্তরগুলো ফা দিয়ে জোড়া, অথচ মাঝে সপ্তাহের পর সপ্তাহ কেটে যায়। আরও দেখান ২২:৬৩ আয়াত, যেখানে বৃষ্টি নামে আর জমিন সবুজ হয়ে ওঠে, সেখানেও ফা। তাই তাঁর মতে প্রসিদ্ধ ও বাহ্যিক কথা হলো, আর আল্লাহ সবকিছুর ওপর ক্ষমতাবান, তিনি তাঁকে সেভাবেই গর্ভে বহন করেছিলেন যেভাবে নারীরা সন্তান বহন করে।"
+          },
+          {
+            "en": "Al-Qurtubi hears the same fa the other way. He gives the report from Ibn Abbas, that she had no sooner conceived than she gave birth on the spot, and calls it the apparent sense, since Allah mentions the withdrawing straight after the conceiving. Al-Baghawi adds Muqatil ibn Sulayman: she conceived him in an hour, he was formed in an hour, and she delivered him in an hour. The two readings stand side by side. One hears the fa as immediate, the other as the next step in its natural measure.",
+            "bn": "কুরতুবী একই ফা-কে শোনেন উল্টো দিক থেকে। তিনি ইবন আব্বাস (রাঃ)-এর বর্ণনা আনেন যে গর্ভে ধারণ করতে না করতেই তিনি সঙ্গে সঙ্গে প্রসব করেছিলেন, আর একেই বলেন আয়াতের বাহ্যিক অর্থ। কারণ আল্লাহ গর্ভধারণের ঠিক পরেই সরে যাওয়ার কথা বলেছেন। বাগাভী যোগ করেন মুকাতিল ইবন সুলাইমানের মত: এক ঘণ্টায় তিনি তাঁকে গর্ভে ধারণ করেন, এক ঘণ্টায় তাঁর আকৃতি গড়া হয়, আর এক ঘণ্টায় তিনি প্রসব করেন। দুটি পাঠ পাশাপাশি থাকে। একটি ফা-কে শোনে তাৎক্ষণিক হিসেবে, অন্যটি শোনে স্বাভাবিক মাপের পরের ধাপ হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forty Days, Then Forty",
+          "bn": "চল্লিশ দিন, তারপর আবার চল্লিশ"
+        },
+        "p": [
+          {
+            "en": "No sound hadith from the Prophet ﷺ is attached to this verse in the commentaries read for it. The one sound narration in the discussion enters through Ibn Kathir's argument, and it is general, about every human being, not about Maryam (AS). Ibn Kathir says only that it is established in the two Sahihs that forty days lie between each two stages. Al-Bukhari (3208) narrates from 'Abdullah ibn Mas'ud that Allah's Messenger ﷺ, \"the true and truly inspired\", said:",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোথাও নবী ﷺ থেকে আয়াতটির সঙ্গে যুক্ত কোনো সহীহ হাদীস নেই। আলোচনায় যে একটিমাত্র সহীহ বর্ণনা আসে, তা আসে ইবন কাসীরের যুক্তির পথ ধরে। আর তা সাধারণ, প্রত্যেক মানুষ সম্পর্কে, মারইয়াম (আঃ) সম্পর্কে নয়। ইবন কাসীর শুধু বলেন, দুই সহীহ গ্রন্থে প্রমাণিত যে প্রতি দুই স্তরের মাঝে চল্লিশ দিন। বুখারী (৩২০৮) আবদুল্লাহ ইবন মাসঊদ (রাঃ) থেকে বর্ণনা করেন, সত্যবাদী ও সত্যায়িত রাসূলুল্লাহ ﷺ বলেছেন:"
+          },
+          {
+            "en": "\"(The matter of the Creation of) a human being is put together in the womb of the mother in forty days, and then he becomes a clot of thick blood for a similar period, and then a piece of flesh for a similar period.\" The hadith goes on to the angel sent to write four things. Muslim (2643) carries it from the same Ibn Mas'ud. Ibn Kathir uses it only to show that stages joined by fa can lie weeks apart; it says nothing of how long Maryam (AS) carried her son.",
+            "bn": "\"তোমাদের প্রত্যেকের সৃষ্টি মায়ের পেটে চল্লিশ দিন ধরে জমা হয়, তারপর ততদিন সে থাকে জমাট রক্ত, তারপর ততদিন মাংসপিণ্ড।\" (আমাদের অনুবাদ) হাদীসটি এরপর বলে সেই ফেরেশতার কথা, যাঁকে চারটি বিষয় লেখার জন্য পাঠানো হয়। মুসলিম (২৬৪৩)-ও একই ইবন মাসঊদ (রাঃ) থেকে এটি বর্ণনা করেছেন। ইবন কাসীর একে কাজে লাগান শুধু এটুকু দেখাতে যে ফা দিয়ে জোড়া স্তরগুলোর মাঝে সপ্তাহের ব্যবধান থাকতে পারে। মারইয়াম (আঃ) কতদিন সন্তান গর্ভে বহন করেছিলেন, হাদীসটি সে সম্পর্কে কিছুই বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Mothers at the Door",
+          "bn": "দরজায় দুই মা"
+        },
+        "p": [
+          {
+            "en": "As-Suddi, in at-Tabari, says that her sister, the wife of Zakariyya (AS), came by night to visit her; when Maryam opened the door, she embraced her and asked whether Maryam knew that she was pregnant. Maryam asked in turn whether she knew that she too was pregnant. Zakariyya's wife said she had found what was in her womb prostrating to what was in Maryam's, and as-Suddi ties this to the words confirming a word from Allah, in 3:39.",
+            "bn": "তাবারীতে সুদ্দী বলেন, রাতের বেলা মারইয়াম (আঃ)-এর বোন, যাকারিয়া (আঃ)-এর স্ত্রী, তাঁকে দেখতে এলেন। মারইয়াম দরজা খুলতেই তিনি তাঁকে জড়িয়ে ধরে জিজ্ঞেস করলেন, তুমি কি জানো আমি গর্ভবতী? মারইয়াম পাল্টা জিজ্ঞেস করলেন, আপনি কি জানেন আমিও গর্ভবতী? যাকারিয়ার স্ত্রী বললেন, আমি টের পেলাম আমার পেটে যে আছে, সে তোমার পেটে যে আছে তাকে সিজদা করছে। সুদ্দী একে যুক্ত করেন ৩:৩৯ আয়াতের কথার সঙ্গে: আল্লাহর এক কালিমার সত্যায়নকারী।"
+          },
+          {
+            "en": "Ibn Kathir tells it in his own words, adding that she disclosed her secret to that sister alone, since theirs was a house of faith and belief. He relays through Ibn Abi Hatim that Malik said: it has reached me that the two were cousins through their mothers and carried at the same time. Malik saw in the prostration Isa's (AS) precedence, since Allah gave him to raise the dead and heal the blind and the leper.",
+            "bn": "ইবন কাসীর ঘটনাটা নিজের ভাষায় বলেন, আর যোগ করেন যে মারইয়াম (আঃ) তাঁর গোপন কথা শুধু এই বোনকেই জানিয়েছিলেন, কারণ তাঁদের ঘর ছিল ঈমান আর বিশ্বাসের ঘর। ইবন আবী হাতিমের সূত্রে তিনি জানান, ইমাম মালিক বলেছেন: আমার কাছে খবর পৌঁছেছে যে দুজন ছিলেন খালাতো ভাই, আর একই সময়ে গর্ভে ছিলেন। সিজদার মধ্যে মালিক দেখেছেন ঈসা (আঃ)-এর মর্যাদার অগ্রাধিকার, কারণ আল্লাহ তাঁকে মৃতকে জীবিত করার, জন্মান্ধ আর কুষ্ঠরোগীকে সুস্থ করার ক্ষমতা দিয়েছিলেন।"
+          },
+          {
+            "en": "Ibn Kathir explains the prostration as honouring and humbling before him, and adds that prostration at greeting was lawful in their religion, as with Yusuf's (AS) family, but was made unlawful in ours to complete the reverence owed to the Lord. He also tells of Yusuf the carpenter, a righteous kinsman who served the sanctuary with her, who asked her whether a tree can grow without seed, or a child without a father. She understood, and answered that Allah created the first trees without seed, and Adam (AS) without father or mother.",
+            "bn": "ইবন কাসীর সিজদার ব্যাখ্যা দেন সম্মান আর বিনয় হিসেবে। তিনি যোগ করেন, সালামের সময় সিজদা তাদের শরীয়তে বৈধ ছিল, যেমন ইউসুফ (আঃ)-এর পরিবারের বেলায় হয়েছিল। কিন্তু রবের প্রতি সম্মান পরিপূর্ণ করার জন্য আমাদের শরীয়তে তা হারাম করা হয়েছে। তিনি আরও বলেন ইউসুফ নাজ্জারের কথা, মারইয়াম (আঃ)-এর এক নেককার আত্মীয়, যিনি তাঁর সঙ্গে বায়তুল মাকদিসের খেদমত করতেন। তিনি মারইয়ামকে জিজ্ঞেস করলেন, বীজ ছাড়া কি গাছ হয়, বাবা ছাড়া কি সন্তান হয়? মারইয়াম ইশারাটা বুঝলেন, আর জবাব দিলেন: আল্লাহ প্রথম গাছ বীজ ছাড়াই সৃষ্টি করেছেন, আর আদম (আঃ)-কে সৃষ্টি করেছেন বাবা-মা ছাড়াই।"
+          },
+          {
+            "en": "He accepted her answer, Ibn Kathir says. These are reports from the early generations, relayed without a grading and without a chain to the Prophet ﷺ. They are told here for what they show of the people around her, a household of faith and a kinsman who let her own words settle his question, and nothing in this reading of the verse rests on them.",
+            "bn": "ইবন কাসীর বলেন, তিনি তাঁর জবাব মেনে নিলেন। এগুলো প্রথম যুগের লোকদের বর্ণনা, কোনো মান নির্ণয় ছাড়া, নবী ﷺ পর্যন্ত কোনো সনদ ছাড়া এসেছে। এখানে এগুলো আনা হলো তাঁর আশপাশের মানুষদের ছবিটা দেখাতে: একটি ঈমানদার পরিবার, আর একজন আত্মীয়, যিনি তাঁর নিজের কথাতেই নিজের প্রশ্নের মীমাংসা মেনে নিলেন। আয়াতের যে পাঠ এ লেখায় দেওয়া হয়েছে, তার কিছুই এসব বর্ণনার ওপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carrying What Was Given",
+          "bn": "যা দেওয়া হলো তা বয়ে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "The verse that holds one of the greatest signs in the story is told in its plainest words. She conceived him, and she went far away with him. The commentators fill the gap with reports, and keep them as reports; the Qur'an itself keeps its eye on two things only, that the child came by Allah's decree and that she carried him away from the crowd.",
+            "bn": "কাহিনির সবচেয়ে বড় নিদর্শনগুলোর একটি যে আয়াতে, সেটি বলা হয়েছে সবচেয়ে সাদামাটা ভাষায়। তিনি তাঁকে গর্ভে ধারণ করলেন, আর তাঁকে নিয়ে দূরে চলে গেলেন। তাফসীরকারেরা ফাঁকটা ভরেন বর্ণনা দিয়ে, আর সেগুলোকে বর্ণনা হিসেবেই রাখেন। কুরআন নিজে চোখ রাখে কেবল দুটি জিনিসে: সন্তান এসেছে আল্লাহর ফয়সালায়, আর তিনি তাঁকে ভিড় থেকে দূরে বয়ে নিয়ে গেছেন।"
+          },
+          {
+            "en": "There is a lesson in that for anyone given a trust that others will misread. She did not stand among people to argue for herself, and she did not wait to be stared at. She knew, in Ibn Kathir's words, that they would not believe what she told them, so she withdrew and carried what she had been given. The answer was not hers to give. It came from Allah, a few verses on, from the child she carried.",
+            "bn": "যাঁর হাতে এমন আমানত, যা অন্যরা ভুল বুঝবে, তাঁর জন্য এখানে শিক্ষা আছে। মারইয়াম (আঃ) লোকজনের মাঝে দাঁড়িয়ে নিজের পক্ষে তর্ক করেননি, মানুষের চোখের সামনে বসেও থাকেননি। ইবন কাসীরের ভাষায়, তিনি জানতেন, তিনি যা বলবেন লোকে তা বিশ্বাস করবে না। তাই তিনি সরে গেলেন, আর যা তাঁকে দেওয়া হয়েছিল তা বয়ে নিলেন। জবাব দেওয়ার দায় তাঁর ছিল না। সেই জবাব এল আল্লাহর কাছ থেকে, কয়েক আয়াত পরে, তাঁর কোলের শিশুর মুখে।"
+          }
+        ]
+      }
+    ]
+  },
   "19:23": {
     "sections": [
       {
