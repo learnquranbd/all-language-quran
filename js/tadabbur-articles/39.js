@@ -1847,6 +1847,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Innaka to Innakum",
+          "bn": "ইন্নাকা থেকে ইন্নাকুম"
+        },
+        "p": [
+          {
+            "en": "Thumma innakum yawma al-qiyamati 'inda rabbikum takhtasimun: then indeed you, on the Day of Resurrection, before your Lord, will dispute. The verse is seven Arabic words, and its first word, thumma, then, hangs it on the verse before. There, 39:30 spoke in two halves: innaka mayyitun, you will die, said to the Prophet ﷺ, and innahum mayyitun, they too will die. Here both halves are gathered into a single plural, innakum, all of you. Each dies alone; the hearing is held together.",
+            "bn": "ছুম্মা ইন্নাকুম ইয়াওমাল কিয়ামাতি ইনদা রাব্বিকুম তাখতাসিমূন: তারপর কিয়ামতের দিন তোমরা তোমাদের রবের সামনে বাদানুবাদ করবে। আয়াতটি সাতটি আরবি শব্দের। প্রথম শব্দ ছুম্মা, অর্থাৎ তারপর, একে আগের আয়াতের সঙ্গে বেঁধে দেয়। ৩৯:৩০ আয়াতে কথা এসেছিল দুই ভাগে: ইন্নাকা মাইয়িতুন, আপনি মারা যাবেন, এ কথা নবী ﷺ-কে বলা; আর ইন্নাহুম মাইয়িতূন, তারাও মারা যাবে। এখানে দুই ভাগ মিলে গেছে এক বহুবচনে, ইন্নাকুম, তোমরা সবাই। মৃত্যু আসে যার যার একা, কিন্তু শুনানি হবে সবার একসঙ্গে।"
+          },
+          {
+            "en": "Ibn Kathir records that 39:30 was among the verses Abu Bakr (RA) recited when the Messenger of Allah ﷺ died, so that people would realise he had truly died; another he recited was 3:144. Al-Qurtubi says the announcement of death admits five purposes. The last is to teach that Allah made His creatures equal in death though they differ in other things, so that consolation grows and grief lessens. Qatada, as al-Qurtubi reports him, put it this way: the Prophet's own death was announced to him, and yours to you.",
+            "bn": "ইবন কাসীর জানান, রাসূলুল্লাহ ﷺ-এর ইন্তেকালের দিন আবু বকর (রাঃ) যে আয়াতগুলো পাঠ করেছিলেন, ৩৯:৩০ তার একটি, যাতে মানুষ বুঝতে পারে তিনি সত্যিই চলে গেছেন। আরেকটি ছিল ৩:১৪৪। কুরতুবী বলেন, মৃত্যুর এ ঘোষণার পেছনে পাঁচটি উদ্দেশ্য থাকতে পারে। শেষটি হলো এই শিক্ষা যে, অন্য বিষয়ে সৃষ্টির মধ্যে যত পার্থক্যই থাকুক, মৃত্যুতে আল্লাহ সবাইকে সমান করেছেন, যাতে সান্ত্বনা বাড়ে আর আফসোস কমে। কুরতুবীর উদ্ধৃতিতে কাতাদা কথাটা এভাবে বলেছেন: নবী ﷺ-কে তাঁর নিজের মৃত্যুর খবর দেওয়া হয়েছে, আর তোমাদের দেওয়া হয়েছে তোমাদের নিজেদের মৃত্যুর খবর।"
+          },
+          {
+            "en": "Al-Qurtubi also notes a reading of 39:30 as ma'itun and ma'ituna, which he calls a good reading and says 'Abdullah ibn az-Zubayr (RA) followed. On the familiar reading he cites al-Hasan, al-Farra' and al-Kisa'i: mayyit, with the doubled ya, is someone who has not died yet and will, while mayt is someone whose soul has already left. That, the passage concludes, is why the word is not lightened here.",
+            "bn": "কুরতুবী ৩৯:৩০-এর আরেকটি কিরাআতও উল্লেখ করেন: মা'ইতুন ও মা'ইতূন। তিনি একে ভালো কিরাআত বলেছেন, আর জানিয়েছেন যে আবদুল্লাহ ইবন যুবাইর (রাঃ) এভাবেই পড়তেন। প্রচলিত কিরাআত সম্পর্কে তিনি হাসান, ফাররা ও কিসাঈর ব্যাখ্যা আনেন: তাশদীদসহ মাইয়িত মানে যে এখনো মারা যায়নি, তবে মারা যাবে। আর তাশদীদ ছাড়া মাইত মানে যার রূহ ইতিমধ্যে বেরিয়ে গেছে। আলোচনার উপসংহার: এ কারণেই এখানে শব্দটি হালকা করে পড়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Stands on Each Side",
+          "bn": "কে কোন পক্ষে দাঁড়াবে"
+        },
+        "p": [
+          {
+            "en": "Who exactly will dispute with whom? At-Tabari reports that the people of interpretation differed. Some said the verse means believers against disbelievers, and the wronged against the wrongdoer. For this he cites Ibn 'Abbas, through 'Ali ibn Abi Talha: the truthful will dispute with the liar, the wronged with the wrongdoer, the guided with the astray, and the weak with the arrogant. Ibn Zayd said it more briefly: the people of Islam and the people of disbelief. Ibn Kathir carries the same two reports.",
+            "bn": "কে কার সঙ্গে বিবাদ করবে? তাবারী জানান, তাফসীরকারদের মধ্যে এ নিয়ে মতভেদ আছে। কেউ কেউ বলেছেন, এর অর্থ মুমিন বনাম কাফির, আর মজলুম বনাম জালিম। এ মতের পক্ষে তিনি আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন: সত্যবাদী বিবাদ করবে মিথ্যাবাদীর সঙ্গে, মজলুম জালিমের সঙ্গে, হিদায়াতপ্রাপ্ত পথভ্রষ্টের সঙ্গে, আর দুর্বল অহংকারীর সঙ্গে। ইবন যায়দ আরও সংক্ষেপে বলেছেন: ইসলামের অনুসারী আর কুফরের অনুসারী। ইবন কাসীরও এই দুই বর্ণনা এনেছেন।"
+          },
+          {
+            "en": "Others, at-Tabari continues, took it as a dispute among the people of Islam themselves, and Abu l-'Aliya said simply: they are the people of the qibla. The remaining commentators give the Ibn 'Abbas line in their own words. Al-Baghawi has him say: the party in the right and the party in the wrong, the wrongdoer and the wronged. Al-Qurtubi reports it from Ibn 'Abbas and others as the disbeliever against the believer, the wrongdoer against the wronged. Ma'arif al-Qur'an has Ibn 'Abbas include everyone in innakum, believers and disbelievers, oppressor and oppressed alike.",
+            "bn": "তাবারী আরও জানান, অন্যরা একে ইসলামের অনুসারীদের নিজেদের মধ্যকার বিবাদ বলে বুঝেছেন। আবুল আলিয়া সোজা বলেছেন: তারা কিবলার অনুসারীরা। বাকি তাফসীরকারেরা ইবন আব্বাস (রাঃ)-এর কথাটা নিজেদের ভাষায় এনেছেন। বাগাভীর বর্ণনায় তিনি বলেন: হকের পক্ষ আর বাতিলের পক্ষ, জালিম আর মজলুম। কুরতুবী ইবন আব্বাস (রাঃ) ও অন্যদের থেকে আনেন: কাফির বনাম মুমিন, জালিম বনাম মজলুম। মাআরিফুল কুরআনে ইবন আব্বাস (রাঃ)-এর মতে ইন্নাকুম শব্দে সবাই শামিল: মুমিন, কাফির, জালিম, মজলুম, কেউ বাদ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Party, No Exceptions",
+          "bn": "সব পক্ষ, কেউ বাদ নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then states the view he holds most correct. You, Muhammad, will die, and you people will die; then all of you will dispute before your Lord, believer and disbeliever, those in the right and those in the wrong, wrongdoer and wronged, until each is given the right owed him by whoever holds it. His reason: Allah addressed all His servants here and singled out none of them, so the verse stays as general as He made it. A verse may come down about a particular matter, he adds, and then everything of that kind falls under its ruling.",
+            "bn": "এরপর তাবারী জানান, তাঁর মতে কোন ব্যাখ্যাটি সবচেয়ে সঠিক। হে মুহাম্মাদ, আপনি মারা যাবেন, হে মানুষ, তোমরাও মারা যাবে। তারপর তোমরা সবাই রবের সামনে বিবাদ করবে: মুমিন ও কাফির, হকপন্থী ও বাতিলপন্থী, জালিম ও মজলুম। শেষে প্রত্যেকের পাওনা হক আদায় করে দেওয়া হবে তার কাছ থেকে, যার কাছে তা আটকে আছে। কারণ হিসেবে তিনি বলেন, আল্লাহ এখানে তাঁর সব বান্দাকে সম্বোধন করেছেন, কাউকে আলাদা করেননি। তাই আয়াতটি ততটাই ব্যাপক, যতটা তিনি রেখেছেন। তিনি আরও বলেন, আয়াত কোনো বিশেষ প্রসঙ্গে নাজিল হতে পারে, কিন্তু সে ধরনের সব বিষয়ই তখন তার বিধানের আওতায় আসে।"
+          },
+          {
+            "en": "Ibn Kathir arrives at the same place. In the English abridgement he first reads the verse as the dispute over tawhid and shirk, in which Allah saves the sincere believers and punishes those who set up partners with Him, and then adds that it also covers all disputants in this world, whose quarrels will come back to them in the Hereafter. In the Arabic he closes his comment on the verse with a sentence: we have already stated that the correct view is that it is general.",
+            "bn": "ইবন কাসীরও একই জায়গায় পৌঁছান। ইংরেজি সংক্ষিপ্ত সংস্করণে তিনি আয়াতটিকে প্রথমে তাওহীদ ও শিরক নিয়ে বিবাদ হিসেবে পড়েন। সেখানে আল্লাহ একনিষ্ঠ মুমিনদের রক্ষা করবেন, আর যারা তাঁর সঙ্গে শরিক করে তাদের শাস্তি দেবেন। তারপর যোগ করেন, দুনিয়ার সব বিবাদকারীও এর আওতায়, কারণ তাদের ঝগড়া আখিরাতে তাদের কাছে ফিরে আসবে। আরবি মূলে আয়াতের আলোচনা তিনি শেষ করেন এক বাক্যে: আমরা আগেই বলেছি, সঠিক মত হলো আয়াতটি ব্যাপক।"
+          },
+          {
+            "en": "The shorter commentaries take the general reading without arguing for it. The Muyassar addresses all people: you will contend with one another before your Lord, and He will judge between you with justice and fairness. As-Sa'di says the dispute is over whatever you differed about, that Allah will settle it by His just judgement and repay each person for what he did, and he closes with a phrase from 58:6: Allah has kept count of it, while they forgot it.",
+            "bn": "সংক্ষিপ্ত তাফসীরগুলো কোনো যুক্তিতর্ক ছাড়াই ব্যাপক অর্থটা নেয়। মুয়াসসার সব মানুষকে সম্বোধন করে বলে: তোমরা রবের সামনে পরস্পর ঝগড়া করবে, আর তিনি ন্যায় ও ইনসাফের সঙ্গে তোমাদের মধ্যে ফয়সালা করবেন। সা'দী বলেন, বিবাদ হবে সেসব বিষয়ে, যা নিয়ে তোমরা মতভেদ করেছিলে। আল্লাহ তাঁর ন্যায়ভিত্তিক হুকুমে তা মীমাংসা করবেন, আর প্রত্যেককে তার আমলের প্রতিদান দেবেন। শেষে তিনি ৫৮:৬ আয়াতের একটি অংশ আনেন: আল্লাহ তা গুনে রেখেছেন, অথচ তারা তা ভুলে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Will Our Quarrels Return?",
+          "bn": "আমাদের বিবাদ কি ফিরবে?"
+        },
+        "p": [
+          {
+            "en": "At-Tirmidhi (3236) records the question a Companion asked when the verse came down. The quranx English reads: Narrated 'Abdullah bin Az-Zubair: from his father who said: \"When (the following) was revealed: 'Then, on the Day of Resurrection, you will be disputing before your Lord (39:31).' Az-Zubair said \"O Messenger of Allah! We will repeat our disputes after what happened between us in the world?\" He said: \"Yes.\" So he said: \"Indeed this is a very serious matter.\" At-Tirmidhi grades it hasan sahih.",
+            "bn": "আয়াতটি নাজিল হলে একজন সাহাবি যে প্রশ্ন করেছিলেন, তিরমিযী (৩২৩৬) তা বর্ণনা করেছেন। আবদুল্লাহ ইবন যুবাইর (রাঃ) তাঁর পিতা থেকে বর্ণনা করেন: যখন নাজিল হলো, 'তারপর কিয়ামতের দিন তোমরা তোমাদের রবের সামনে বিবাদ করবে' (৩৯:৩১), তখন যুবাইর (রাঃ) বললেন, 'হে আল্লাহর রাসূল, দুনিয়ায় আমাদের মধ্যে যা ঘটে গেছে, তারপরও কি আমাদের সামনে বিবাদ আবার তোলা হবে?' তিনি বললেন, 'হ্যাঁ।' যুবাইর (রাঃ) বললেন, 'তাহলে তো ব্যাপারটা খুবই কঠিন।' (আমাদের অনুবাদ) তিরমিযী একে হাসান সহীহ বলেছেন।"
+          },
+          {
+            "en": "Ahmad records a longer version of the same report, which Ibn Kathir relays and al-Baghawi gives through Ahmad's chain; at-Tabari has it by a route of his own. There az-Zubayr asks whether what passed between them in this world will be gone over again along with their particular sins, and the reply runs past a single word to the settling of rights. That reply is not on any page fetched here, so it is not quoted. Ibn Kathir adds that Ahmad's version carries a second question from az-Zubayr, about 102:8.",
+            "bn": "আহমাদ একই বর্ণনার একটি দীর্ঘ রূপ এনেছেন। ইবন কাসীর সেটি উদ্ধৃত করেছেন, বাগাভী এনেছেন আহমাদেরই সনদে, আর তাবারীর কাছে আছে তাঁর নিজস্ব আরেক সূত্রে। সেখানে যুবাইর (রাঃ) জানতে চান, দুনিয়ায় তাঁদের মধ্যে যা ঘটেছে, বিশেষ বিশেষ গুনাহসহ, তা কি আবার তোলা হবে। উত্তরটা এক শব্দে থামেনি, হক আদায়ের প্রসঙ্গ পর্যন্ত গেছে। এ উত্তর এখানে দেখা কোনো পাতায় নিশ্চিত করা যায়নি, তাই উদ্ধৃত করা হলো না। ইবন কাসীর আরও জানান, আহমাদের বর্ণনায় যুবাইর (রাঃ)-এর দ্বিতীয় একটি প্রশ্নও আছে, ১০২:৮ আয়াত নিয়ে।"
+          },
+          {
+            "en": "His reaction is worth holding on to. Az-Zubayr did not ask whether the deniers would be answered for. He asked about what had passed between us, among those who had believed together, and his answer to the Yes was not relief but weight. The question turns the verse inward before it turns it outward. A believer's first thought, on hearing of that Day's hearing, is the case he may have to answer, before the case he hopes to win.",
+            "bn": "তাঁর প্রতিক্রিয়াটা মনে রাখার মতো। যুবাইর (রাঃ) জানতে চাননি অস্বীকারকারীদের জবাবদিহি হবে কি না। তিনি জিজ্ঞেস করেছেন আমাদের নিজেদের মধ্যে যা ঘটেছে তা নিয়ে, অর্থাৎ যারা একসঙ্গে ঈমান এনেছিল তাদের কথা। আর হ্যাঁ শুনে তিনি স্বস্তি পাননি, ভার অনুভব করেছেন। প্রশ্নটা আয়াতকে বাইরে ফেরানোর আগে ভেতরে ফেরায়। সেদিনের শুনানির কথা শুনে মুমিনের প্রথম ভাবনা হওয়ার কথা সেই মামলা, যার জবাব তাকে দিতে হতে পারে। যে মামলা জেতার আশা করে, সেটা পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Paid in Deeds, Not Coin",
+          "bn": "দিরহাম নয়, আমলে শোধ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a further view, introduced with it is said: their disputing means bringing their cases to Allah, who takes from the wrongdoer's good deeds by the measure of his wrong and adds them to the good deeds of the person owed. This holds, al-Qurtubi says, for every kind of wrong. He cites the hadith of the bankrupt, which al-Baghawi also gives with his own chain and Ma'arif al-Qur'an retells. Muslim (2581) records it from Abu Hurayra, and it opens with a question about who is truly poor.",
+            "bn": "কুরতুবী 'বলা হয়' কথাটি দিয়ে আরেকটি মত আনেন: তাদের বিবাদ মানে আল্লাহর কাছে বিচার নিয়ে যাওয়া। তিনি জালিমের নেকি থেকে জুলুমের পরিমাণ অনুযায়ী কেটে নেবেন, আর যার পাওনা, তার নেকির সঙ্গে জুড়ে দেবেন। কুরতুবী বলেন, সব ধরনের জুলুমেই এ কথা খাটে। প্রমাণ হিসেবে তিনি দেউলিয়া ব্যক্তির হাদীস আনেন, যা বাগাভী নিজের সনদে এনেছেন আর মাআরিফুল কুরআন নিজের ভাষায় বলেছে। মুসলিম (২৫৮১) এটি আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেছেন। হাদীসটি শুরু হয় একটি প্রশ্ন দিয়ে: আসলে গরিব কে?"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi also give a hadith that al-Bukhari records from Abu Hurayra, and Ma'arif al-Qur'an cites it from Sahih al-Bukhari. In the quranx English of al-Bukhari 2449: Allah's Messenger (ﷺ) said, \"Whoever has oppressed another person concerning his reputation or anything else, he should beg him to forgive him before the Day of Resurrection when there will be no money (to compensate for wrong deeds), but if he has good deeds, those good deeds will be taken from him according to his oppression which he has done, and if he has no good deeds, the sins of the oppressed person will be loaded on him.\"",
+            "bn": "কুরতুবী ও বাগাভী আরেকটি হাদীসও আনেন, যা বুখারী আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেছেন। মাআরিফুল কুরআনও এটি সহীহ বুখারী থেকে উদ্ধৃত করেছে। বুখারী ২৪৪৯-এ আছে, রাসূলুল্লাহ ﷺ বলেছেন: 'কারও সম্মান বা অন্য কোনো বিষয়ে কারও প্রতি যার জুলুম রয়ে গেছে, সে যেন আজই তার কাছ থেকে দায়মুক্ত হয়ে নেয়, সেদিন আসার আগে, যেদিন দিনারও থাকবে না, দিরহামও না। তার নেক আমল থাকলে জুলুমের পরিমাণ অনুযায়ী তা থেকে নেওয়া হবে। আর নেকি না থাকলে তার প্রতিপক্ষের গুনাহ থেকে নিয়ে তার উপর চাপিয়ে দেওয়া হবে।' (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, in its comment on 39:32 to 39:35, adds a limit it takes from Tafsir Mazhari. The deeds handed over in settlement are deeds other than faith, it says, because wrongs are sins and not disbelief, and faith will not be taken from the wrongdoer by force; instead the sins of those he wronged are laid on him, and after undergoing the punishment of his sins he finally enters the Garden. The author of Mazhari adds that al-Baihaqi said the same. The position is reported here as theirs, and the question is left where they leave it.",
+            "bn": "৩৯:৩২ থেকে ৩৯:৩৫ আয়াতের আলোচনায় মাআরিফুল কুরআন তাফসীরে মাযহারী থেকে একটি সীমারেখা আনে। বিনিময়ে যে আমল দেওয়া হবে, তা ঈমান ছাড়া অন্য আমল। কারণ জুলুম গুনাহ, কুফর নয়। জালিমের কাছ থেকে তার ঈমান জোর করে কেড়ে নেওয়া হবে না। তার বদলে মজলুমদের গুনাহ তার উপর চাপানো হবে, আর গুনাহের শাস্তি ভোগ করার পর শেষে সে জান্নাতে যাবে। মাযহারীর লেখক বলেন, বায়হাকীও একই কথা বলেছেন। মতটি এখানে তাঁদের মত হিসেবেই জানানো হলো। প্রশ্নটি তাঁরা যেখানে রেখেছেন, সেখানেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Here, Not Quoted",
+          "bn": "উল্লেখ আছে, উদ্ধৃতি নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gathers more reports under the verse, and here they are only named. From Ahmad's Musnad he relays a report from 'Uqba ibn 'Amir about which disputants come first on that Day, and another from Abu Sa'id about two butting sheep, noting of each that Ahmad alone narrates it. He adds a report from Abu Dharr, also in the Musnad, about two sheep. He gives these no grading, so none of them is quoted here or built upon.",
+            "bn": "ইবন কাসীর এ আয়াতের অধীনে আরও কিছু বর্ণনা এনেছেন। এখানে সেগুলোর শুধু নাম নেওয়া হচ্ছে। মুসনাদে আহমাদ থেকে তিনি উকবা ইবন আমির (রাঃ)-এর একটি বর্ণনা আনেন, সেদিন সবার আগে কোন বিবাদকারীদের মামলা উঠবে সে বিষয়ে। আবু সাঈদ (রাঃ) থেকে আরেকটি আনেন, গুঁতোগুঁতি করা দুটি ছাগল নিয়ে। দুটির ব্যাপারেই তিনি জানান, কেবল আহমাদ এগুলো বর্ণনা করেছেন। মুসনাদ থেকে আবু যার (রাঃ)-এর একটি বর্ণনাও তিনি যোগ করেন, সেটিও দুটি ছাগল নিয়ে। এগুলোর কোনো মান তিনি উল্লেখ করেননি, তাই কোনোটিই এখানে উদ্ধৃত হয়নি, কোনোটির উপর কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "Three more are set aside likewise. Ibn Kathir relays from al-Bazzar a report from Anas about a treacherous ruler and the people under him. Ma'arif al-Qur'an cites at-Tabarani for a report from Abu Ayyub about the first case to be heard, between husband and wife. And Ibn Kathir relays from Ibn Mandah's Kitab ar-Ruh a saying of Ibn 'Abbas, with a parable, that the dispute will reach even the soul and the body; al-Qurtubi mentions the same theme from an unnamed long report.",
+            "bn": "আরও তিনটি বর্ণনা একইভাবে শুধু উল্লেখ করে রেখে দেওয়া হলো। ইবন কাসীর বাযযার থেকে আনাস (রাঃ)-এর একটি বর্ণনা আনেন, এক বিশ্বাসঘাতক শাসক ও তার অধীন লোকদের নিয়ে। মাআরিফুল কুরআন তাবারানীর বরাতে আবু আইয়ুব (রাঃ)-এর একটি বর্ণনা আনে, প্রথম যে মামলার শুনানি হবে, স্বামী-স্ত্রীর মধ্যে, সে বিষয়ে। আর ইবন কাসীর ইবন মানদাহর কিতাবুর রূহ থেকে ইবন আব্বাস (রাঃ)-এর একটি উক্তি আনেন, একটি উপমাসহ: বিবাদ পৌঁছাবে রূহ আর দেহ পর্যন্ত। কুরতুবীও নাম উল্লেখ না করে একটি দীর্ঘ বর্ণনা থেকে একই প্রসঙ্গ আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recognised Among Themselves",
+          "bn": "নিজেদের মধ্যেই চেনা গেল"
+        },
+        "p": [
+          {
+            "en": "Several commentators preserve how the Companions first heard the verse. At-Tabari reports Ibn 'Umar saying it came down to them and they did not know its meaning until the fitna occurred; then they said, this is what our Lord promised us we would dispute over. In Ibn Kathir's version they had wondered whom they could dispute with, having no quarrel with the People of the Book, and he notes that an-Nasa'i also records it. In al-Qurtubi and al-Baghawi, Ibn 'Umar says he then saw some of them striking the faces of others with the sword.",
+            "bn": "সাহাবিরা আয়াতটি প্রথম শুনে কীভাবে বুঝেছিলেন, কয়েকজন তাফসীরকার তা ধরে রেখেছেন। তাবারী ইবন উমর (রাঃ)-এর কথা আনেন: আয়াতটি আমাদের উপর নাজিল হলো, অথচ ফিতনা ঘটার আগ পর্যন্ত আমরা এর ব্যাখ্যা জানতাম না। তখন আমরা বললাম, এটাই সেই বিবাদ, যার ওয়াদা আমাদের রব আমাদের দিয়েছিলেন। ইবন কাসীরের বর্ণনায় তাঁরা ভেবেছিলেন, আহলে কিতাবের সঙ্গে তো আমাদের কোনো বিবাদ নেই, তাহলে কার সঙ্গে বিবাদ করব? তিনি জানান, নাসাঈও এটি বর্ণনা করেছেন। কুরতুবী ও বাগাভীর বর্ণনায় ইবন উমর (রাঃ) বলেন, পরে তিনি দেখলেন তাঁদেরই কেউ কেউ তরবারি দিয়ে অন্যদের মুখে আঘাত করছে।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi also report Abu Sa'id al-Khudri: we used to say our Lord is one, our religion one, our Prophet one, so what is this dispute? On the day of Siffin, when some fell on others with swords, they said: yes, this is it. At-Tabari, al-Qurtubi and al-Baghawi report Ibrahim an-Nakha'i that the Companions asked how they could dispute when they were brothers, and when 'Uthman (RA) was killed they said: this is our dispute among ourselves. These are their reflections. They name no wrongdoer, and this article takes no side among the Companions.",
+            "bn": "কুরতুবী ও বাগাভী আবু সাঈদ খুদরী (রাঃ)-এর কথাও আনেন: আমরা বলতাম, আমাদের রব একই, দ্বীন একই, নবীও একই, তাহলে এ বিবাদ কিসের? তারপর সিফফীনের দিন যখন আমাদের কেউ কেউ অন্যদের উপর তরবারি নিয়ে ঝাঁপিয়ে পড়ল, তখন আমরা বললাম: হ্যাঁ, এটাই সেই বিবাদ। তাবারী, কুরতুবী ও বাগাভী ইবরাহীম নাখঈ থেকে বর্ণনা করেন: সাহাবিরা বলতেন, আমরা তো ভাই ভাই, আমাদের মধ্যে বিবাদ হবে কীভাবে? উসমান (রাঃ) নিহত হলে তাঁরা বললেন: এটাই আমাদের নিজেদের মধ্যকার বিবাদ। এগুলো তাঁদের উপলব্ধি। এতে কাউকে জালিম বলা হয়নি, আর সাহাবিদের মধ্যে এ লেখা কারও পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Case Is Called",
+          "bn": "মামলা ডাকার আগেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a hearing Allah holds on the Day of Resurrection, where He settles every claim between the truthful and the liar, the wronged and the wrongdoer, the believer and the disbeliever, the weak and the arrogant. The verdict is His alone. The verse licenses nothing against any living person or community: it gives no one the right to name another as the wrongdoer of that Day, or to act as though the judgement were already in human hands.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এমন এক শুনানির বর্ণনা দেয়, যা আল্লাহ কিয়ামতের দিন নেবেন। সেখানে তিনি সত্যবাদী ও মিথ্যাবাদী, মজলুম ও জালিম, মুমিন ও কাফির, দুর্বল ও অহংকারীর মধ্যকার প্রতিটি দাবির মীমাংসা করবেন। রায় দেওয়ার অধিকার শুধু তাঁর। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে আয়াতটি কিছুরই অনুমতি দেয় না। সেদিনের জালিম কে, তা ঘোষণা করার অধিকার এখানে কাউকে দেওয়া হয়নি। বিচার যেন মানুষের হাতে চলে এসেছে, এমন আচরণেরও কোনো সুযোগ নেই।"
+          },
+          {
+            "en": "What the verse asks of a listener is closer to home. A quarrel left open, a right withheld, a wrong never mentioned again: none of it is finished, only adjourned. Al-Bukhari's hadith gives both the remedy and the deadline, seeking release before the Day when there is no money. Hearing it now has this advantage: today a return, an apology or a plea for pardon can still settle what is owed. The surah then turns, in 39:33 and 39:34, to those who brought the truth and believed it.",
+            "bn": "শ্রোতার কাছে আয়াতটির দাবি আরও কাছের। যে ঝগড়া খোলা রেখে এসেছি, যে হক আটকে রেখেছি, যে অন্যায় আর কখনো মুখে আনিনি, তার কোনোটাই শেষ হয়নি, শুধু মুলতবি আছে। বুখারীর হাদীস প্রতিকারও বলে দেয়, সময়সীমাও: যেদিন টাকাপয়সা থাকবে না, তার আগেই দায়মুক্ত হয়ে নেওয়া। এখন শোনার সুবিধা এই যে, আজ কিছু ফেরত দিয়ে, দুঃখ প্রকাশ করে বা মাফ চেয়ে পাওনা মিটিয়ে ফেলা যায়। এরপর ৩৯:৩৩ ও ৩৯:৩৪ আয়াতে সূরাটি ফেরে তাঁদের দিকে, যাঁরা সত্য নিয়ে এসেছেন ও তা সত্য বলে মেনেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "39:32": {
     "sections": [
       {

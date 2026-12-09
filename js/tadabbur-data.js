@@ -52669,6 +52669,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Open the Qur'an knowing it is sent down from Allah, the Mighty, the Wise, and let that knowledge shape how closely you read and how readily you act.",
     "lessonBn": "কুরআন খুলুন এ কথা জেনে যে তা নাযিল হয়েছে মহাপরাক্রমশালী, প্রজ্ঞাময় আল্লাহর পক্ষ থেকে। এই জানা যেন ঠিক করে দেয় আপনি কতটা মন দিয়ে পড়বেন, আর কত তাড়াতাড়ি আমল করবেন।"
+  },
+  "39:31": {
+    "reflectionEn": "The verse before tells the Prophet ﷺ that he will die, and that they will die too. Then comes this: on the Day of Resurrection, before your Lord, you will dispute. Every argument I walked away from, every wrong I did and never mentioned again, every right I quietly kept, is not closed. It is only adjourned. The case will be heard where no voice is louder than another, no witness can be bought, and the Judge already knows. That thought frightens and steadies me at once. Whoever wronged me will answer for it, and I will answer for whoever I wronged. Which of my disputes would I rather settle here, while returning something, a word of apology or asking pardon can still pay what is owed?",
+    "reflectionBn": "আগের আয়াতে নবী ﷺ-কে জানানো হয়েছে, তিনি মারা যাবেন, তারাও মারা যাবে। তারপর এই আয়াত: কিয়ামতের দিন তোমাদের রবের সামনে তোমরা বাদানুবাদ করবে। যে তর্ক মাঝপথে ফেলে চলে এসেছি, যে অন্যায় করে আর কখনো মুখে আনিনি, যে হক চুপচাপ নিজের কাছে রেখে দিয়েছি, কোনোটাই মিটে যায়নি। শুনানি শুধু মুলতবি আছে। মামলা উঠবে এমন জায়গায়, যেখানে কারও গলা অন্যের চেয়ে উঁচু নয়, কোনো সাক্ষী কেনা যায় না, আর বিচারক আগে থেকেই সব জানেন। কথাটা একসঙ্গে ভয়ও দেখায়, ভরসাও দেয়। যে আমার উপর জুলুম করেছে, তাকে জবাব দিতে হবে। আর আমি যার উপর জুলুম করেছি, তার জবাব আমাকেও দিতে হবে। আমার কোন বিরোধগুলো আমি এখানেই মিটিয়ে নিতে চাই, যতক্ষণ কিছু ফেরত দিয়ে, দুঃখ প্রকাশ করে বা মাফ চেয়ে এখনো দেনা শোধ করা যায়?",
+    "pointsEn": [
+      "Is there a wrong I did to someone that I have filed away as finished, though I never asked them to release me from it?",
+      "When someone stronger wronged me and I could not answer, does knowing the case is still open steady me, or feed my bitterness?",
+      "Which right of another am I still holding: a debt, a share, or a word spoken against their name?",
+      "In the quarrel I am in now, am I arguing only to win, or saying what I could repeat before my Lord?",
+      "If my good deeds were handed to those I have hurt, whose names would be on the list, and what can I settle with each of them this week?"
+    ],
+    "pointsBn": [
+      "কারও উপর করা এমন কোনো অন্যায় কি আছে, যাকে আমি মিটে গেছে বলে তুলে রেখেছি, অথচ তার কাছে কখনো দায়মুক্তি চাইনি?",
+      "আমার চেয়ে শক্তিশালী কেউ যখন আমার উপর জুলুম করেছে আর আমি জবাব দিতে পারিনি, মামলা এখনো খোলা, এ কথা কি আমাকে স্থির রাখে, নাকি তিক্ততা বাড়ায়?",
+      "অন্যের কোন হক এখনো আমার কাছে আটকে আছে: কোনো ধার, কোনো ভাগ, নাকি তার নামে বলা কোনো কথা?",
+      "এখন যে ঝগড়ায় আছি, তাতে কি আমি শুধু জেতার জন্য তর্ক করছি, নাকি এমন কথা বলছি যা রবের সামনেও বলতে পারব?",
+      "আমার নেকিগুলো যদি তাদের হাতে তুলে দেওয়া হয় যাদের আমি কষ্ট দিয়েছি, তালিকায় কাদের নাম থাকবে? এ সপ্তাহে তাদের কার সঙ্গে কী মিটিয়ে নিতে পারি?"
+    ],
+    "lessonEn": "Every quarrel and wrong left unsettled will be heard again before Allah, so ask pardon and repay what you owe today, while it can still be settled.",
+    "lessonBn": "যে ঝগড়া আর অন্যায় মেটানো হয়নি, আল্লাহর সামনে তা আবার উঠবে। তাই আজই মাফ চেয়ে নিন, পাওনা শোধ করুন, যতক্ষণ মেটানোর সুযোগ আছে।"
   }
 };
 
