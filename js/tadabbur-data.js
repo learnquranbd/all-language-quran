@@ -44937,6 +44937,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The turning of night and day is open proof of the One who orders it. Do not let your desires argue you out of what you have clearly seen.",
     "lessonBn": "রাত আর দিনের পালাবদল তাঁরই স্পষ্ট প্রমাণ, যিনি এর বিধান করেন। যা স্পষ্ট দেখেছেন, নিজের খেয়ালখুশিকে তার বিরুদ্ধে তর্ক করতে দেবেন না।"
+  },
+  "10:23": {
+    "reflectionEn": "The storm passes, the ship reaches the shore, and the promise made over dark water is forgotten before the deck is dry. People who called on Allah alone, sincere for once, go straight back to overstepping on land, as if nothing had happened. Then the verse turns from them to everyone: O people, your overstepping falls only on yourselves. Whatever it wins is a little enjoyment of this short life, and after it comes the return to Allah and a full telling of what was done. I have had rescues of my own: an illness that lifted, a debt that cleared, a fear that came to nothing. What did I promise in them, and what did I do once I was safe?",
+    "reflectionBn": "ঝড় থেমে যায়, জাহাজ কূলে ভেড়ে। অন্ধকার পানির উপর দেওয়া কথাটা ভুলে যেতে ডেক শুকানো পর্যন্তও সময় লাগে না। যারা একটু আগেও একমাত্র আল্লাহকে ডেকেছিল, জীবনে হয়তো ওই একবারই খাঁটি মনে, তারা ডাঙায় নেমেই আবার সীমা ছাড়াতে শুরু করে, যেন কিছুই ঘটেনি। তারপর আয়াতটি তাদের থেকে মুখ ফিরিয়ে সবাইকে ডাকে: হে মানুষ, তোমাদের এ সীমালঙ্ঘন তোমাদের নিজেদের ঘাড়েই পড়ে। এতে যা মেলে তা এই ছোট্ট জীবনের সামান্য ভোগ। তারপর আল্লাহর কাছে ফিরে যাওয়া, আর যা করা হয়েছে তার পুরো বিবরণ শোনা। আমার জীবনেও উদ্ধার এসেছে। রোগ সেরেছে, ঋণ শোধ হয়েছে, যে ভয় পেয়েছিলাম তা কেটে গেছে। তখন আমি কী কথা দিয়েছিলাম? আর নিরাপদ হওয়ার পর কী করেছি?",
+    "pointsEn": [
+      "Which promise did I make to Allah in a hard moment that I have quietly let go since the moment passed?",
+      "Is my worship on an ordinary, comfortable day as sincere as it was on the worst day I can remember?",
+      "Where am I overstepping now, in what I take, say or hold back, while telling myself it harms no one?",
+      "What did I gain from the last wrong I did to someone, and how much of that gain is still left?",
+      "If everything I did this week were told back to me tomorrow, which part would I most want to have done differently?"
+    ],
+    "pointsBn": [
+      "কঠিন মুহূর্তে আল্লাহকে কোন কথা দিয়েছিলাম, যা মুহূর্তটা পেরিয়ে যাওয়ার পর চুপচাপ ছেড়ে দিয়েছি?",
+      "সাধারণ, আরামের দিনে আমার ইবাদত কি ততটাই খাঁটি, যতটা ছিল আমার জীবনের সবচেয়ে খারাপ দিনটিতে?",
+      "কী নিচ্ছি, কী বলছি, কী আটকে রাখছি, এর কোথায় আমি এখন সীমা ছাড়াচ্ছি, আর নিজেকে বোঝাচ্ছি যে এতে কারও ক্ষতি নেই?",
+      "শেষবার কারও উপর অন্যায় করে আমি কী পেয়েছিলাম? সেই লাভের কতটুকু এখনো হাতে আছে?",
+      "এ সপ্তাহে যা কিছু করেছি তা যদি কাল আমাকে পড়ে শোনানো হয়, কোন অংশটা অন্যভাবে করলে ভালো হতো বলে মনে হবে?"
+    ],
+    "lessonEn": "When Allah lifts a hardship, keep the promise you made inside it. Overstepping harms the one who does it and buys only a little of this passing life.",
+    "lessonBn": "আল্লাহ যখন বিপদ সরিয়ে দেন, বিপদের মধ্যে দেওয়া কথাটা রাখুন। সীমালঙ্ঘন যে করে, ক্ষতি তারই হয়, আর এর বিনিময়ে মেলে এই নশ্বর জীবনের সামান্য ভোগ মাত্র।"
   }
 };
 

@@ -1371,6 +1371,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ashore, and Overstepping at Once",
+          "bn": "কূলে উঠেই সীমালঙ্ঘন"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma anjahum idha hum yabghuna fi l-ardi bi-ghayri l-haqq: but when He saves them, at once they overstep on the earth without right. The verse finishes a scene that 10:22 began: travellers on a ship, a good wind that turns into a storm, waves from every side, and a cry to Allah alone with a promise of thanks if He saves them. This verse is the sequel, in twenty-five Arabic words. The rescue takes two of them, and the betrayal follows before the sentence has drawn breath.",
+            "bn": "ফালাম্মা আনজাহুম ইযা হুম ইয়াবগূনা ফিল আরদি বিগাইরিল হাক্ক: অতঃপর তিনি যখন তাদের বাঁচিয়ে দেন, তখনই তারা যমীনে অন্যায়ভাবে সীমা ছাড়াতে থাকে। ১০:২২ যে দৃশ্য শুরু করেছিল, এ আয়াত সেটি শেষ করে। জাহাজে যাত্রী, অনুকূল হাওয়া হঠাৎ ঝড় হয়ে গেছে, চারদিক থেকে ঢেউ আসছে। তখন তারা একমাত্র আল্লাহকে ডাকে, আর কথা দেয়, বাঁচালে কৃতজ্ঞ হয়ে থাকবে। আরবিতে পঁচিশ শব্দের এ আয়াত তারই পরের অংশ। উদ্ধারের কথা আসে প্রথম দুই শব্দে, আর বাক্যটা দম নেওয়ার আগেই শুরু হয়ে যায় বিশ্বাসভঙ্গ।"
+          },
+          {
+            "en": "At-Tabari reads the sequence as a broken promise. When Allah saved those who had thought, out at sea, that they were surrounded, and lifted the strain they were under, they went back on what they had promised Him. They overstepped on the earth, passing beyond what He had permitted them, into disbelief in Him and acting on His disobedience on its surface. Ibn Kathir describes the same turn from the other side: they carried on as if none of it had happened, and he sets beside it the words of 10:12, as if he had never called on Us for a harm that touched him.",
+            "bn": "তাবারী পুরো ঘটনাটাকে দেখেন কথা ভাঙার ঘটনা হিসেবে। সাগরে যারা ভেবেছিল চারদিক থেকে ঘেরাও হয়ে গেছে, আল্লাহ তাদের সেই কষ্ট থেকে বাঁচালেন। আর তারা আল্লাহকে দেওয়া কথা ভেঙে ফেলল। যমীনে তারা সীমা ছাড়াল। আল্লাহ যতটুকুর অনুমতি দিয়েছিলেন তা পেরিয়ে চলে গেল কুফরিতে, আর যমীনের বুকে তাঁর নাফরমানিতে। ইবন কাসীর একই মোড়টা দেখান অন্য দিক থেকে। তারা এমনভাবে চলতে থাকে, যেন এসবের কিছুই ঘটেনি। পাশে তিনি এনে রাখেন ১০:১২ আয়াতের কথা: যেন যে বিপদ তাকে ছুঁয়েছিল, তার জন্য সে আমাকে কখনো ডাকেইনি।"
+          },
+          {
+            "en": "The same pattern returns in 17:67, which Ibn Kathir's English abridgement quotes on the preceding verse: when harm touches you at sea, every other object of prayer vanishes except Him, and once He brings you safe to land, you turn away. Two verses earlier, 10:21 makes a related point about mercy after adversity, and the next verse, 10:24, moves from the ship to a field to give its parable of worldly life. Those belong to their own pages. This one stays with the rescued travellers and the sentence then addressed to everyone.",
+            "bn": "একই ধারা আবার আসে ১৭:৬৭ আয়াতে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ আগের আয়াতের আলোচনায় সেটি উদ্ধৃত করে। সাগরে বিপদ ছুঁলে তিনি ছাড়া আর যাদের ডাকা হতো, সবাই হারিয়ে যায়। আর তিনি নিরাপদে ডাঙায় পৌঁছে দিলেই মানুষ মুখ ফিরিয়ে নেয়। দুই আয়াত আগে ১০:২১ কষ্টের পর রহমত পাওয়া নিয়ে কাছাকাছি একটি কথা বলে। পরের আয়াত ১০:২৪ জাহাজ ছেড়ে চলে যায় শস্যখেতে, দুনিয়ার জীবনের দৃষ্টান্ত দিতে। সেসব যার যার নিজের পাতায় আছে। এখানে আলোচনা থাকবে উদ্ধার পাওয়া যাত্রীদের নিয়ে, আর তার পর সবাইকে উদ্দেশ করে বলা বাক্যটি নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wound Gone Bad",
+          "bn": "যে ক্ষত পেকে ওঠে"
+        },
+        "p": [
+          {
+            "en": "What is the baghy they return to? The commentators fetched for this verse give it different edges. At-Tabari, as above, makes it overstepping into disbelief and sins. Al-Muyassar and al-Qurtubi both gloss yabghuna as working corruption and sins on the earth. Al-Baghawi has them wronging and passing beyond Allah's command. The qualifier bi-ghayri l-haqq, without right, is read two ways as well: al-Baghawi explains it as by corruption, and al-Qurtubi as by denial of the truth.",
+            "bn": "যে বাগইয়ের দিকে তারা ফিরে যায়, সেটা আসলে কী? এ আয়াতের যেসব তাফসীর সামনে আছে, সেগুলো শব্দটার ভিন্ন ভিন্ন দিক তুলে ধরে। তাবারীর কথা ওপরে এসেছে: কুফরি আর গুনাহর দিকে সীমা পেরোনো। মুয়াসসার ও কুরতুবী দুজনেই ইয়াবগূনার অর্থ করেন যমীনে ফাসাদ আর গুনাহর কাজ করা। বাগাভীর মতে তারা যুলুম করে, আর আল্লাহর হুকুমের সীমা ছাড়িয়ে যায়। বিগাইরিল হাক্ক, অর্থাৎ অন্যায়ভাবে, এ শর্তটিরও দুই রকম ব্যাখ্যা আছে। বাগাভী বলেন, ফাসাদের মাধ্যমে। কুরতুবী বলেন, সত্যকে মিথ্যা বলার মাধ্যমে।"
+          },
+          {
+            "en": "Al-Qurtubi adds a note on the word itself. Baghy, he says, is corruption and shirk, taken from bagha l-jurh, said of a wound when it has gone bad. Its root sense is seeking: they seek to rise above others by means of corruption. The image is worth keeping. A wound festers when it is left untended after the first hurt, and these travellers had just been shown, in the storm, exactly who tends wounds. They walked off the ship and let the old infection back in.",
+            "bn": "শব্দটি নিয়ে কুরতুবী আলাদা একটি কথা যোগ করেন। তাঁর মতে বাগই মানে ফাসাদ ও শিরক। শব্দটি এসেছে বাগাল জুরহু থেকে, ক্ষত পেকে উঠলে আরবরা যা বলে। আর এর মূল অর্থ খোঁজা বা চাওয়া। অর্থাৎ তারা ফাসাদের পথে অন্যদের উপরে উঠতে চায়। ছবিটা মনে রাখার মতো। প্রথম আঘাতের পর যত্ন না নিলে ক্ষত পেকে ওঠে। আর ঝড়ের মধ্যে এ যাত্রীরা নিজের চোখে দেখেছিল, ক্ষতে মলম কে লাগান। তবু জাহাজ থেকে নেমেই তারা পুরোনো সংক্রমণকে আবার ঢুকতে দিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sincere Only in the Storm",
+          "bn": "খাঁটি শুধু ঝড়ের সময়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di names the overstepping most precisely. They forgot that hardship and that prayer, and what they had bound themselves to, and they associated partners with Allah, the very One they had admitted is the only one who rescues them from hardships and lifts their distress. Then he asks the question the verse leaves hanging: why did they not make their worship sincere for Allah in ease, as they made it sincere in hardship? But this baghy, he adds, brings its harm back on them, and that is why the verse goes on as it does.",
+            "bn": "সীমালঙ্ঘনটা কী, সবচেয়ে স্পষ্ট করে বলেন সা'দী। তারা সেই কষ্ট ভুলে গেল, সেই দোয়া ভুলে গেল, নিজেরা নিজেদের উপর যা বাধ্যতামূলক করে নিয়েছিল তাও ভুলে গেল। তারপর আল্লাহর সঙ্গে শরীক করল। অথচ তারা নিজেরাই মেনে নিয়েছিল, বিপদ থেকে একমাত্র তিনিই বাঁচান, সংকট একমাত্র তিনিই দূর করেন। এরপর সা'দী সেই প্রশ্নটা করেন, যা আয়াতের মধ্যে ঝুলে আছে: কষ্টের সময় যেমন ইবাদত খাঁটি করেছিল, আরামের সময় কেন তেমন করল না? তবে এ বাগইয়ের পরিণাম তাদের উপরই ফিরে আসে, তিনি বলেন। তাই আয়াতটি পরের কথাটা বলে।"
+          },
+          {
+            "en": "Ibn Kathir's English abridgement, which treats 10:21 to 10:23 together, explains what the promised thanks of 10:22 meant: we will not ascribe partners to You, and we will worship You alone afterwards as we are calling on You here and now. So the gratitude on offer was tawhid kept after the danger. The real test, then, was never the storm, where sincerity came easily because nothing else was left. It was the calm on land afterwards, when the other things came back into view.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ১০:২১ থেকে ১০:২৩ একসঙ্গে আলোচনা করে। সেখানে ১০:২২ আয়াতে দেওয়া কৃতজ্ঞতার কথার অর্থ বলা হয়েছে এভাবে: আমরা তোমার সঙ্গে কাউকে শরীক করব না, এখন যেমন একমাত্র তোমাকে ডাকছি, পরেও শুধু তোমারই ইবাদত করব। অর্থাৎ যে কৃতজ্ঞতার কথা দেওয়া হয়েছিল, তা হলো বিপদ কেটে যাওয়ার পরও তাওহীদে টিকে থাকা। আসল পরীক্ষা তাই ঝড় ছিল না। ঝড়ের মধ্যে খাঁটি হওয়া সহজ, কারণ তখন আর কিছুই বাকি থাকে না। পরীক্ষা ছিল ডাঙার শান্ত সময়টা, যখন বাকি সবকিছু আবার চোখের সামনে ফিরে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Harm Travels Inward",
+          "bn": "ক্ষতির গন্তব্য নিজের দিকে"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha n-nas: the address widens from them to O people. Innama baghyukum 'ala anfusikum: your overstepping is only against yourselves. The commentators read against as the direction in which the harm travels. Al-Muyassar, al-Baghawi and al-Qurtubi say its ill consequence returns upon you, and as-Sa'di says the same of the rescued. At-Tabari: your transgression is upon yourselves, and it is yourselves you wrong. Ibn Kathir: it is you who will taste the evil end of this overstepping, and you will harm no one besides yourselves by it.",
+            "bn": "ইয়া আইয়ুহান নাস: সম্বোধন এবার ছড়িয়ে পড়ে। আগে ছিল 'তারা', এখন 'হে মানুষ'। ইন্নামা বাগইয়ুকুম আলা আনফুসিকুম: তোমাদের সীমালঙ্ঘন কেবল তোমাদের নিজেদেরই বিরুদ্ধে। 'বিরুদ্ধে' শব্দটিকে তাফসীরকারেরা পড়েন ক্ষতির গতিপথ হিসেবে। মুয়াসসার, বাগাভী ও কুরতুবী বলেন, এর মন্দ পরিণাম তোমাদের উপরই ফিরে আসে। সা'দীও উদ্ধার পাওয়া লোকদের বেলায় একই কথা বলেন। তাবারীর ভাষায়: তোমরা যে বাড়াবাড়ি করো, তা তোমাদের নিজেদের উপর, আর যুলুম তোমরা নিজেদেরই করছ। ইবন কাসীর বলেন, এ সীমালঙ্ঘনের মন্দ ফল তোমরা নিজেরাই ভোগ করবে, এর দ্বারা নিজেদের ছাড়া আর কারও ক্ষতি করবে না।"
+          },
+          {
+            "en": "Al-Qurtubi relays from the grammarian an-Nahhas a fine distinction, which he calls a subtle point between the two meanings. If the enjoyment of worldly life is the predicate of your baghy, then against yourselves means against one another, as in 24:61, greet yourselves, and 9:128, a messenger from yourselves. If against yourselves is itself the predicate, the meaning is that your corruption returns on you, as in 17:7, and if you do evil, it is against them. The first reading names a victim among you; the second names where the account finally settles.",
+            "bn": "কুরতুবী ব্যাকরণবিদ নাহহাস থেকে একটি সূক্ষ্ম পার্থক্য তুলে আনেন। তাঁর ভাষায়, দুই অর্থের মাঝে একটা সূক্ষ্ম কথা আছে। 'দুনিয়ার জীবনের ভোগ' যদি 'তোমাদের বাগই'-এর বিধেয় হয়, তবে 'নিজেদের বিরুদ্ধে' মানে একে অপরের বিরুদ্ধে। যেমন ২৪:৬১ আয়াতে, নিজেদের সালাম দাও, আর ৯:১২৮ আয়াতে, তোমাদের নিজেদের মধ্য থেকে একজন রাসূল। আর যদি 'নিজেদের বিরুদ্ধে' কথাটাই বিধেয় হয়, তবে অর্থ দাঁড়ায়: তোমাদের ফাসাদ তোমাদের দিকেই ফিরে আসে। যেমন ১৭:৭ আয়াতে, আর মন্দ করলে তা নিজেদেরই জন্য। প্রথম পাঠ তোমাদের মধ্যেই একজন ভুক্তভোগী দেখায়। দ্বিতীয় পাঠ দেখায়, শেষ হিসাবটা কোথায় গিয়ে মেটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Sentence Breaks",
+          "bn": "বাক্য থামে কোথায়"
+        },
+        "p": [
+          {
+            "en": "That distinction turns on how mata'a l-hayati d-dunya, the enjoyment of worldly life, attaches to what comes before. One reading starts a new sentence after against yourselves. At-Tabari, in his main explanation, takes it so: this which you are in is the enjoyment of worldly life, a provision to get you through your immediate world, and he compares 46:35, balagh, meaning this is a balagh. Al-Baghawi gives the same parsing, with the same verse. Al-Qurtubi says the speech is complete at against yourselves, then begins anew: it is the enjoyment of worldly life, and it does not last.",
+            "bn": "পার্থক্যটা নির্ভর করে মাতাআল হায়াতিদ দুনইয়া, অর্থাৎ দুনিয়ার জীবনের ভোগ, কথাটা আগের অংশের সঙ্গে কীভাবে জুড়েছে তার উপর। এক পাঠে 'নিজেদের বিরুদ্ধে'-র পর নতুন বাক্য শুরু হয়। তাবারী তাঁর মূল ব্যাখ্যায় এভাবেই পড়েন: তোমরা যার মধ্যে আছ, তা দুনিয়ার জীবনের ভোগ, এ দুনিয়ায় দিন পার করার মতো সামান্য সম্বল। তুলনা হিসেবে তিনি আনেন ৪৬:৩৫ আয়াতের 'বালাগ' শব্দ, যার অর্থ: এটা এক বালাগ। বাগাভীও একই আয়াত টেনে একইভাবে বাক্য ভাগ করেন। কুরতুবী বলেন, 'নিজেদের বিরুদ্ধে'-তে কথা শেষ। তারপর নতুন করে শুরু: এটা দুনিয়ার জীবনের ভোগ, আর এর কোনো স্থায়িত্ব নেই।"
+          },
+          {
+            "en": "The other reading keeps it one sentence: your baghy is the enjoyment of worldly life. At-Tabari allows it as a second possibility: your baghy in this life is against yourselves, because by your disbelief you earn them Allah's anger, as though He had said your baghy is an enjoyment of worldly life. Al-Baghawi records it with it is said: the speech is continuous, and the sense is that your baghy is an enjoyment of this life that is no fit provision for the return, since by it you incur Allah's anger. An-Nahhas, through al-Qurtubi, parses it this way first.",
+            "bn": "অন্য পাঠে পুরোটা একটাই বাক্য: তোমাদের বাগই দুনিয়ার জীবনের ভোগ। তাবারী একে দ্বিতীয় সম্ভাবনা হিসেবে রাখেন। দুনিয়ার জীবনে তোমাদের বাগই তোমাদের নিজেদেরই বিরুদ্ধে, কারণ কুফরির মাধ্যমে তোমরা নিজেদের উপর আল্লাহর গযব টেনে আনছ। যেন বলা হলো, তোমাদের বাগই দুনিয়ার জীবনের এক ভোগমাত্র। বাগাভী 'বলা হয়' দিয়ে এ মতটি উল্লেখ করেন। তাঁর বর্ণনায় বাক্যটা টানা, আর অর্থ: তোমাদের বাগই দুনিয়ার এক ভোগ, যা আখিরাতের পাথেয় হওয়ার উপযুক্ত নয়, কারণ এর দ্বারা তোমরা আল্লাহর গযবের উপযুক্ত হয়ে পড়ো। কুরতুবীর উদ্ধৃতিতে নাহহাস প্রথমে এভাবেই বাক্য বিশ্লেষণ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi also reports from Sufyan ibn 'Uyayna that the meaning is that baghy is the enjoyment of worldly life in the sense that its punishment is hastened to its doer in this world, as the saying goes, al-baghyu masra'a, overstepping is a place of falling. As-Sa'di draws the moral without taking a side in the grammar: the most you can hope to gain by your baghy and your flight from sincerity is a scrap of the world's debris and a little standing, soon over, which you will leave against your will. The commentators do not settle on one parsing, and neither does this article.",
+            "bn": "কুরতুবী সুফিয়ান ইবন উয়াইনা থেকেও একটি মত বর্ণনা করেন। বাগই দুনিয়ার জীবনের ভোগ, মানে এর শাস্তি দুনিয়াতেই অপরাধীর কাছে আগেভাগে পৌঁছে যায়। যেমন প্রবাদ আছে, আলবাগইউ মাসরাআ, সীমালঙ্ঘন মানুষকে আছড়ে ফেলে। ব্যাকরণের কোনো পক্ষ না নিয়ে সা'দী শিক্ষাটা টেনে আনেন। বাগই করে আর আল্লাহর প্রতি খাঁটি থাকা থেকে পালিয়ে বড়জোর যা পাওয়ার আশা করা যায়, তা দুনিয়ার আবর্জনার এক টুকরো আর সামান্য মানমর্যাদা। তা দ্রুত শেষ হবে, আর অনিচ্ছা সত্ত্বেও তা ছেড়ে চলে যেতে হবে। তাফসীরকারেরা কোনো একটি বিশ্লেষণে স্থির হননি, এ লেখাও হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mata'a, With Fatha or Damma",
+          "bn": "মাতাআ: যবর, নাকি পেশ"
+        },
+        "p": [
+          {
+            "en": "One detail of reading sits under all this. The mushaf in common use, which follows the reading of Hafs, has mata'a with the accusative ending, nasb. Al-Baghawi notes that Hafs reads it with nasb and explains it as you enjoy the enjoyment of worldly life. At-Tabari, however, builds his explanation on the nominative, raf', and states that the readers read it with raf' except 'Abd Allah ibn Abi Ishaq, who read nasb, making it a circumstantial accusative: your baghy is against yourselves, as an enjoyment in this life.",
+            "bn": "এ আলোচনার নিচে কিরাআতের একটি খুঁটিনাটি আছে। প্রচলিত মুসহাফ হাফসের কিরাআত অনুসরণ করে, আর সেখানে মাতাআ শব্দের শেষে যবর, অর্থাৎ নসব। বাগাভী উল্লেখ করেন, হাফস একে নসব দিয়ে পড়েন। তার অর্থ তিনি করেন: তোমরা দুনিয়ার জীবনের ভোগ ভোগ করছ। তাবারী অবশ্য তাঁর ব্যাখ্যা দাঁড় করান পেশ, অর্থাৎ রফ'-এর উপর। তাঁর বক্তব্য, আবদুল্লাহ ইবন আবী ইসহাক ছাড়া বাকি কারীরা একে রফ' দিয়ে পড়েছেন। ইবন আবী ইসহাক পড়েছেন নসব দিয়ে, অবস্থাবাচক হিসেবে: তোমাদের বাগই তোমাদের নিজেদের বিরুদ্ধে, দুনিয়ার জীবনে এক ভোগ হিসেবে।"
+          },
+          {
+            "en": "Al-Qurtubi likewise names Ibn Abi Ishaq for the nasb, and lists ways to parse it: as a verbal noun, you enjoy an enjoyment; with a dropped preposition, for the sake of an enjoyment; as a state, enjoying; or as an adverb, in the enjoyment of this life. The count of readers is at-Tabari's, in his own words; the text recited in the Hafs mushaf carries the nasb. On either vowel the commentators draw a close sense from the phrase: what overstepping gains belongs to this world, and does not last.",
+            "bn": "কুরতুবীও নসবের পাঠ ইবন আবী ইসহাকের নামে উল্লেখ করেন, আর এর কয়েকটি ব্যাকরণগত ব্যাখ্যা দেন। ক্রিয়াবাচক বিশেষ্য হিসেবে: তোমরা ভোগ করছ। অব্যয় বাদ পড়েছে ধরে: ভোগের জন্য। অবস্থাবাচক হিসেবে: ভোগরত অবস্থায়। অথবা স্থান বা কালবাচক হিসেবে: দুনিয়ার জীবনের ভোগের মধ্যে। কারীদের সংখ্যার হিসাবটা তাবারীর, তাঁর নিজের কথায়। আর হাফসের মুসহাফে যা তিলাওয়াত হয়, তাতে নসবই আছে। যবর হোক বা পেশ, তাফসীরকারেরা কথাটা থেকে কাছাকাছি অর্থই বের করেন: সীমালঙ্ঘন যা এনে দেয়, তা এ দুনিয়ার জিনিস, আর তা টেকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sin Repaid Early",
+          "bn": "আগেভাগে পাওয়া সাজা"
+        },
+        "p": [
+          {
+            "en": "On your baghy is against yourselves, Ibn Kathir adds as comes in the hadith, without naming a collection. At-Tirmidhi records it from Abu Bakrah: \"There is no sin more worthy of Allah hastening the punishment upon its practitioner in the world – along with what is in store for him in the Hereafter – than tyranny and severing the ties of kinship.\" At-Tirmidhi grades it hasan sahih (Tirmidhi 2511). Abu Dawud (4902) and Ibn Majah (4211) carry it too. It is a general narration that Ibn Kathir brings to illustrate the clause, not one reported as attached to this verse.",
+            "bn": "'তোমাদের বাগই তোমাদের নিজেদেরই বিরুদ্ধে' কথাটির আলোচনায় ইবন কাসীর 'যেমন হাদীসে এসেছে' বলে একটি হাদীস আনেন, কোনো সংকলনের নাম না বলে। তিরমিযী আবূ বাকরা (রাঃ) থেকে হাদীসটি বর্ণনা করেছেন: \"বাগই ও আত্মীয়তার সম্পর্ক ছিন্ন করার চেয়ে বেশি উপযুক্ত এমন কোনো গুনাহ নেই, যার শাস্তি আল্লাহ দুনিয়াতেই অপরাধীকে আগেভাগে দেবেন, আখিরাতে তার জন্য যা জমা রাখেন তার সঙ্গে।\" (আমাদের অনুবাদ) তিরমিযী একে হাসান সহীহ বলেছেন (তিরমিযী ২৫১১)। আবূ দাউদ (৪৯০২) ও ইবন মাজাহ (৪২১১)-ও এটি বর্ণনা করেছেন। এটি একটি সাধারণ হাদীস। ইবন কাসীর আয়াতের এ অংশ বোঝাতে এটি এনেছেন, এ আয়াতের সঙ্গে যুক্ত করে বর্ণিত হয়নি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws from the clause that the curse of injustice is certain, and that its doer meets its consequences in this world before matters are settled in the Hereafter. It cites a related saying pairing quick reward for kindness to relatives with quick punishment for injustice and severing; Ibn Majah (4212) records a narration on that theme from 'A'isha, and Ibn Majah gives no grading. Ma'arif also relays, via Mazhari, from Abu sh-Shaykh and Ibn Marduwayh, a narration from 'A'isha about sins that recoil on whoever commits them. It is not graded there, and this article does not quote it.",
+            "bn": "মাআরিফুল কুরআন এ অংশ থেকে সিদ্ধান্ত টানে, যুলুমের অভিশাপ নিশ্চিত। আখিরাতে ফয়সালা হওয়ার অনেক আগে দুনিয়াতেই যালিমকে এর পরিণাম ভোগ করতে হয়। সেখানে একটি সম্পর্কিত হাদীসের উল্লেখ আছে, যেখানে আত্মীয়দের প্রতি সদাচরণের দ্রুত প্রতিদান আর যুলুম ও সম্পর্কচ্ছেদের দ্রুত শাস্তির কথা পাশাপাশি এসেছে। ইবন মাজাহ (৪২১২) এ বিষয়ে আয়েশা (রাঃ) থেকে একটি বর্ণনা এনেছেন, তবে ইবন মাজাহ কোনো মান উল্লেখ করেননি। মাআরিফুল কুরআন মাযহারীর সূত্রে আবুশ শাইখ ও ইবন মারদুওয়াইহ থেকে আয়েশা (রাঃ)-এর আরেকটি বর্ণনাও আনে, এমন গুনাহ নিয়ে যা কর্তার ঘাড়েই ফিরে আসে। সেখানে এর কোনো মান বলা হয়নি, আর এ লেখায় তা উদ্ধৃত করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Deed Told Back",
+          "bn": "প্রতিটি আমল ফিরে শোনানো"
+        },
+        "p": [
+          {
+            "en": "Thumma ilayna marji'ukum fa-nunabbi'ukum bima kuntum ta'malun: then to Us is your return, and We will inform you of what you used to do. At-Tabari: after that, after death, your return and destination is to Us; We will tell you on the Day of Resurrection of the disobedience you did in the world, and repay you for the deeds you sent ahead. Al-Muyassar: We will inform you of all your deeds and hold you to account for them. As-Sa'di finds in the close the utmost warning to them against carrying on as they were.",
+            "bn": "সুম্মা ইলাইনা মারজিউকুম ফানুনাব্বিউকুম বিমা কুনতুম তা'মালূন: তারপর আমার কাছেই তোমাদের ফিরে আসা, তখন আমি তোমাদের জানিয়ে দেব তোমরা কী করতে। তাবারী বলেন, এরপর, মৃত্যুর পর, আমার কাছেই তোমাদের ফেরা আর শেষ ঠিকানা। দুনিয়ায় আল্লাহর যত নাফরমানি করেছ, কিয়ামতের দিন আমি তা তোমাদের জানাব, আর আগে পাঠানো আমলের প্রতিদান দেব। মুয়াসসার বলেন, তোমাদের সব আমলের খবর দেব আর সেগুলোর হিসাব নেব। সা'দী আয়াতের এই শেষাংশে দেখেন চূড়ান্ত সতর্কবাণী, যেন তারা যা করছিল তাতে আর অটল না থাকে।"
+          },
+          {
+            "en": "Ibn Kathir closes with words of his own: We will tell you of all your deeds and pay them to you in full, so whoever finds good, let him praise Allah, and whoever finds otherwise, let him blame none but himself. The verse describes people rescued from the sea who then overstep, and it warns all people. It names nobody living and licenses nothing against any person or community today. Nobody may point at a neighbour who recovered from illness or loss and say he is among these. Its use is inward.",
+            "bn": "ইবন কাসীর শেষ করেন নিজের ভাষায়: তোমাদের সব আমলের খবর দেব, আর তার পুরো প্রতিদান দেব। তাই যে ভালো পাবে, সে আল্লাহর প্রশংসা করুক। আর যে অন্য কিছু পাবে, সে যেন নিজেকে ছাড়া আর কাউকে দোষ না দেয়। আয়াতটি সাগর থেকে উদ্ধার পেয়ে সীমা ছাড়ানো লোকদের বর্ণনা দেয়, আর সব মানুষকে সতর্ক করে। আজকের কোনো জীবিত মানুষের নাম এতে নেই। কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এটি দেয় না। রোগ বা বিপদ কাটিয়ে ওঠা কোনো প্রতিবেশীর দিকে আঙুল তুলে কেউ বলতে পারে না, এ সেই লোক। আয়াতটির কাজ ভেতরের দিকে।"
+          },
+          {
+            "en": "Most rescues in an ordinary life are not storms at sea, but the shape can be the same: a promise in the hard hour, then ease, then forgetting. So the questions are practical. What did I promise in my last hardship, and did I keep it? Is my sincerity in comfort what it was in fear? What have I gained by overstepping on someone, and how much of it is left? And when my deeds are told back to me, will I find cause to praise Allah, or only myself to blame?",
+            "bn": "সাধারণ জীবনের উদ্ধারগুলো বেশিরভাগ সময় সাগরের ঝড় নয়। তবে ধরনটা একই হতে পারে: কঠিন মুহূর্তে কথা দেওয়া, তারপর স্বস্তি, তারপর ভুলে যাওয়া। তাই প্রশ্নগুলো একেবারে বাস্তব। শেষ বিপদে আমি কী কথা দিয়েছিলাম, রেখেছি কি? ভয়ের সময় আমার যে খাঁটি ভাব ছিল, আরামের সময়ও কি তা আছে? কারও উপর সীমা ছাড়িয়ে আমি কী পেয়েছি, আর তার কতটুকু এখনো বাকি? আর আমার আমল যখন আমাকে পড়ে শোনানো হবে, তখন কি আল্লাহর প্রশংসা করার মতো কিছু পাব, নাকি দোষ দেওয়ার মতো শুধু নিজেকেই?"
+          }
+        ]
+      }
+    ]
+  },
   "10:24": {
     "sections": [
       {
