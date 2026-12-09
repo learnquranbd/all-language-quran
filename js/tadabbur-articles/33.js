@@ -3891,6 +3891,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:57": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Blessing to Its Opposite",
+          "bn": "দরুদের পরেই উল্টো কথা"
+        },
+        "p": [
+          {
+            "en": "Inna lladhina yu'dhuna llaha wa-rasulahu: indeed, those who harm Allah and His Messenger, Allah has cursed them in this world and the Hereafter, and has prepared for them a humiliating punishment. It follows directly on 33:56, in which Allah and His angels send blessings on the Prophet ﷺ and the believers are told to send blessings and peace on him. As-Sa'di ties the two together: once Allah had commanded that His Messenger be honoured and blessed, He forbade harming him and attached a threat to it.",
+            "bn": "ইন্নাল্লাযীনা ইউ'যূনাল্লাহা ওয়া রাসূলাহু: যারা আল্লাহ ও তাঁর রাসূলকে কষ্ট দেয়, আল্লাহ দুনিয়া ও আখিরাতে তাদের লানত করেছেন, আর তাদের জন্য প্রস্তুত রেখেছেন অপমানজনক শাস্তি। এর ঠিক আগে ৩৩:৫৬ আয়াত। সেখানে আল্লাহ ও তাঁর ফেরেশতারা নবী ﷺ-এর উপর দরুদ পাঠান, আর মুমিনদের বলা হয় তাঁর উপর দরুদ ও সালাম পাঠাতে। সা'দী দুটি কথাকে এক সুতোয় বাঁধেন। আল্লাহ যখন তাঁর রাসূলকে সম্মান করতে আর তাঁর উপর দরুদ পাঠাতে আদেশ দিলেন, তারপরই তাঁকে কষ্ট দিতে নিষেধ করলেন, আর তার সঙ্গে জুড়ে দিলেন কঠিন হুঁশিয়ারি।"
+          },
+          {
+            "en": "The surah has used this word before and will use it again. 33:53 has already told the believers that it is not for them to harm the Messenger of Allah, and 33:69 will tell them not to be like those who harmed Musa (AS). Here the harm is named without any qualifier. In the next verse, 33:58, harm done to believing men and women comes with one: bi-ghayri ma ktasabu, without their having earned it. Al-Qurtubi explains the difference; it is taken up near the end.",
+            "bn": "এই শব্দ সূরায় আগেও এসেছে, পরেও আসবে। ৩৩:৫৩ আয়াত আগেই মুমিনদের বলে দিয়েছে, আল্লাহর রাসূলকে কষ্ট দেওয়া তাদের কাজ নয়। আর ৩৩:৬৯ আয়াত তাদের সাবধান করবে, মূসা (আঃ)-কে যারা কষ্ট দিয়েছিল, তারা যেন তাদের মতো না হয়। এখানে কষ্টের কথা এসেছে কোনো শর্ত ছাড়া। কিন্তু পরের আয়াত ৩৩:৫৮-এ মুমিন নারী-পুরুষকে কষ্ট দেওয়ার কথা এসেছে একটি শর্তসহ: বিগাইরি মাকতাসাবূ, অর্থাৎ তারা কোনো অপরাধ না করা সত্ত্বেও। এই ছোট্ট পার্থক্যের ব্যাখ্যা কুরতুবী দিয়েছেন। লেখার শেষ দিকে সে কথায় ফিরব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Harm That Cannot Reach Him",
+          "bn": "যে কষ্ট তাঁর কাছে পৌঁছায় না"
+        },
+        "p": [
+          {
+            "en": "How can Allah be harmed at all? Al-Baghawi answers directly. Allah, he writes, is far above any harm reaching Him from anyone; He spoke of harm in the way people speak of it among themselves. In al-Baghawi's account the harm consists in going against Allah's command and committing what He has forbidden. The word, then, does not describe anything that touches Allah. It describes what the doer has done, and how gravely Allah regards it.",
+            "bn": "আল্লাহকে কষ্ট দেওয়া আবার কীভাবে সম্ভব? বাগাভী সরাসরি এর জবাব দেন। তিনি লেখেন, কারও কাছ থেকে কোনো কষ্ট আল্লাহর কাছে পৌঁছাবে, এ থেকে তিনি সম্পূর্ণ পবিত্র। মানুষ নিজেদের মধ্যে যেভাবে কষ্টের কথা বলে, আল্লাহ সেভাবেই শব্দটা ব্যবহার করেছেন। বাগাভীর ব্যাখ্যায় এই কষ্ট মানে আল্লাহর আদেশের বিরোধিতা করা আর তাঁর নিষেধ করা গুনাহে লিপ্ত হওয়া। অর্থাৎ শব্দটা আল্লাহকে স্পর্শ করে এমন কিছুর বর্ণনা নয়। এটা বলে দেয় কাজটা কী, আর আল্লাহর কাছে তা কত গুরুতর।"
+          },
+          {
+            "en": "Qatada, in at-Tabari, voices the astonishment the verse invites: glory be to Allah, ignorant people among the children of Adam went so far as to take up harming their Lord. Al-Qurtubi notes that the scholars differed over what harming Allah consists in, and sets out their views. The same usage appears in a divine saying that Ibn Kathir, al-Qurtubi and al-Baghawi all bring under this verse, in which Allah says that the son of Adam harms Him. It is quoted below.",
+            "bn": "তাবারী কাতাদার একটি উক্তি এনেছেন, আয়াতটা পড়ে মনে যে বিস্ময় জাগে, তাতে সেটাই ফুটে ওঠে: সুবহানাল্লাহ! আদমসন্তানের কিছু অজ্ঞ মানুষ এতদূর গেল যে নিজেদের রবকেই কষ্ট দিতে লেগে গেল। কুরতুবী জানান, আল্লাহকে কষ্ট দেওয়া বলতে কী বোঝায়, তা নিয়ে আলেমদের মধ্যে মতভেদ আছে। মতগুলো তিনি একে একে সাজিয়েছেন। একই ব্যবহার পাওয়া যায় এক হাদীসে কুদসীতে, যা ইবন কাসীর, কুরতুবী ও বাগাভী সবাই এ আয়াতের আলোচনায় এনেছেন। সেখানে আল্লাহ বলছেন, আদমসন্তান তাঁকে কষ্ট দেয়। হাদীসটি নিচে উদ্ধৃত হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Readings of Harming Allah",
+          "bn": "আল্লাহকে কষ্ট দেওয়ার নানা ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the first reading to the majority of scholars: Allah is harmed by disbelief, by ascribing to Him a consort, a child or a partner, and by describing Him with what does not befit Him. Al-Baghawi gives the same reading from Ibn 'Abbas, who points to particular sayings about Allah current in the Prophet's ﷺ time: that He has a son, that His hand is chained, that He is poor, that the angels are His daughters and the idols His partners. The Qur'an reports some of these words and answers them, as in 5:64 and 9:30.",
+            "bn": "প্রথম ব্যাখ্যাটিকে কুরতুবী অধিকাংশ আলেমের মত বলে উল্লেখ করেন: কুফর দিয়ে, আল্লাহর প্রতি স্ত্রী, সন্তান বা শরীক আরোপ করে, আর তাঁর শানের অনুপযুক্ত গুণে তাঁকে বর্ণনা করে আল্লাহকে কষ্ট দেওয়া হয়। বাগাভী একই ব্যাখ্যা আনেন ইবন আব্বাস (রাঃ) থেকে। নবী ﷺ-এর যুগে আল্লাহ সম্পর্কে প্রচলিত কিছু নির্দিষ্ট উক্তির দিকে তিনি ইঙ্গিত করেন: আল্লাহর পুত্র আছে, তাঁর হাত বাঁধা, তিনি দরিদ্র, ফেরেশতারা তাঁর কন্যা, মূর্তিগুলো তাঁর শরীক। এর কয়েকটি কথা কুরআন নিজেই উদ্ধৃত করে জবাব দিয়েছে, যেমন ৫:৬৪ ও ৯:৩০ আয়াতে।"
+          },
+          {
+            "en": "A second reading makes the harm disobedience. At-Tabari explains the verse as those who harm their Lord by disobeying Him and committing what He has made unlawful for them. Ibn Kathir reads it as a threat against whoever harms Allah by going against His commands and doing what He forbids, and adds: and persisting in it. The Muyassar holds the two readings together, saying they harm Allah by shirk or by other sins. Al-Baghawi, as seen above, explains the harm in the same terms.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় কষ্ট মানে নাফরমানি। তাবারীর ব্যাখ্যায় এরা সেই লোক, যারা রবের নাফরমানি করে আর তাঁর হারাম করা কাজে লিপ্ত হয়ে তাঁকে কষ্ট দেয়। ইবন কাসীর আয়াতটিকে পড়েন এক হুঁশিয়ারি হিসেবে, তাদের প্রতি যারা আল্লাহর আদেশের বিরোধিতা করে আর তাঁর নিষেধ করা কাজ করে তাঁকে কষ্ট দেয়। সঙ্গে তিনি যোগ করেন: আর তাতে অটল থাকে। মুয়াসসার দুটি ব্যাখ্যাকে একসঙ্গে ধরে রাখে: তারা আল্লাহকে কষ্ট দেয় শিরক দিয়ে, কিংবা অন্য গুনাহ দিয়ে। আগেই দেখা গেছে, বাগাভীও কষ্টের অর্থ এভাবেই ব্যাখ্যা করেন।"
+          },
+          {
+            "en": "Al-Baghawi records two further readings, each as what others said. One, introduced with it was said, is that harming Allah means deviating in His names and attributes. The other, from some scholars, supposes an elided word: those who harm the friends of Allah, just as ask the town (12:82) means ask its people. Al-Qurtubi attributes this elision to a group. Al-Baghawi supports it with a divine saying about hostility to Allah's friends, which he introduces only with we have narrated, naming no collection.",
+            "bn": "বাগাভী আরও দুটি ব্যাখ্যা উল্লেখ করেন, দুটিই অন্যদের মত হিসেবে। একটি আসে 'বলা হয়েছে' কথাটি দিয়ে: আল্লাহকে কষ্ট দেওয়া মানে তাঁর নাম ও গুণাবলিতে বিকৃতি ঘটানো। অন্যটি কিছু আলেমের মত, যাতে একটি শব্দ উহ্য ধরা হয়েছে: অর্থাৎ যারা আল্লাহর ওলিদের কষ্ট দেয়। যেমন ১২:৮২ আয়াতে 'জনপদকে জিজ্ঞেস করো' মানে জনপদের লোকদের জিজ্ঞেস করো। কুরতুবী এই মতকে একটি দলের মত বলে উল্লেখ করেন। বাগাভী এর সমর্থনে আল্লাহর ওলিদের সঙ্গে শত্রুতা নিয়ে একটি হাদীসে কুদসী আনেন। তবে তিনি শুধু বলেন 'আমরা বর্ণনা করেছি', কোনো সংকলনের নাম দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Copy His Creating",
+          "bn": "যারা তাঁর সৃষ্টির নকল করতে চায়"
+        },
+        "p": [
+          {
+            "en": "'Ikrima gave a narrower answer: those who harm Allah and His Messenger are the makers of images. At-Tabari introduces this with it has been said, records it with his chain to 'Ikrima, and gives the reason: such people attempt to form a creation like the creation of Allah. Al-Qurtubi reports 'Ikrima's meaning as image-making and taking on what only Allah does, by carving figures and the like. Ibn Kathir reports 'Ikrima as saying that the verse came down about the image-makers.",
+            "bn": "ইকরিমার জবাব আরও সংকীর্ণ: যারা আল্লাহ ও তাঁর রাসূলকে কষ্ট দেয়, তারা ছবি নির্মাতারা। তাবারী মতটি আনেন 'বলা হয়েছে' কথা দিয়ে, ইকরিমা পর্যন্ত নিজের সনদে তা বর্ণনা করেন, আর কারণও বলেন: এরা আল্লাহর সৃষ্টির মতো সৃষ্টি গড়ার চেষ্টা করে। কুরতুবীর বর্ণনায় ইকরিমার কথার অর্থ হলো ছবি বানানো, আর মূর্তি খোদাই ইত্যাদির মাধ্যমে এমন কাজে হাত দেওয়া, যা কেবল আল্লাহই করেন। ইবন কাসীর ইকরিমার বক্তব্য আনেন এভাবে: আয়াতটি ছবি নির্মাতাদের সম্পর্কে নাযিল হয়েছে।"
+          },
+          {
+            "en": "Al-Baghawi brings, through his chain to al-Bukhari, a divine saying found in Sahih al-Bukhari (7559). Abu Hurayra said he heard the Prophet ﷺ say: \"Allah, Mighty and Majestic, said: And who does greater wrong than one who sets out to create as I create? Then let them create a tiny ant, or let them create a grain, or a barley-corn\" (our translation). The challenge carries the point of 'Ikrima's reading: creating belongs to Allah alone. Which pictures are permitted is a question of law treated elsewhere, and this article gives no ruling on it.",
+            "bn": "বাগাভী নিজের সনদে বুখারী পর্যন্ত পৌঁছে একটি হাদীসে কুদসী আনেন। হাদীসটি সহীহ বুখারীতে আছে (৭৫৫৯)। আবু হুরায়রা (রাঃ) বলেন, তিনি নবী ﷺ-কে বলতে শুনেছেন: \"মহান ও পরাক্রমশালী আল্লাহ বলেন: তার চেয়ে বড় জালিম আর কে, যে আমার সৃষ্টির মতো সৃষ্টি করতে যায়? তাহলে তারা একটা ছোট্ট পিঁপড়া সৃষ্টি করুক, কিংবা একটা শস্যদানা বা একটা যবের দানা সৃষ্টি করুক\" (আমাদের অনুবাদ)। এই চ্যালেঞ্জেই ইকরিমার ব্যাখ্যার মূল কথা: সৃষ্টি করা কেবল আল্লাহর কাজ। কোন ধরনের ছবি বৈধ, সেটা ফিকহের আলাদা প্রশ্ন, অন্য জায়গায় তার আলোচনা। এ লেখা সে বিষয়ে কোনো বিধান দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cursing the Times",
+          "bn": "জমানাকে গালি দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings the divine saying that uses the verse's own verb, and says it is in the two Sahihs, by way of Sufyan from az-Zuhri from Ibn al-Musayyib from Abu Hurayra. Al-Bukhari's wording (4826) is this: Allah's Messenger (ﷺ) said, \"Allah said, 'The son of Adam hurts me for he abuses Time though I am Time: in My Hands are all things, and I cause the revolution of day and night.'\" Muslim records it as well (2246), and al-Qurtubi quotes Muslim's versions. Yu'dhini, he harms Me, is the verse's yu'dhuna.",
+            "bn": "ইবন কাসীর সেই হাদীসে কুদসীটি আনেন, যাতে আয়াতের ক্রিয়াটিই এসেছে। তিনি বলেন, এটি দুই সহীহ গ্রন্থে আছে, সুফিয়ান যুহরী থেকে, যুহরী ইবনুল মুসাইয়্যিব থেকে, আর তিনি আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেছেন। বুখারীর ভাষ্য (৪৮২৬) এরকম: আল্লাহর রাসূল ﷺ বলেছেন, \"আল্লাহ বলেন: আদমসন্তান আমাকে কষ্ট দেয়, সে জমানাকে গালি দেয়, অথচ আমিই জমানা। সব বিষয় আমার হাতে, রাত আর দিন আমিই ঘোরাই।\" মুসলিমও হাদীসটি বর্ণনা করেছেন (২২৪৬), আর কুরতুবী মুসলিমের বর্ণনাগুলো উদ্ধৃত করেন। ইউ'যীনী, সে আমাকে কষ্ট দেয়: এ সেই ক্রিয়া, যা আয়াতে এসেছে ইউ'যূনা রূপে।"
+          },
+          {
+            "en": "Ibn Kathir explains what it means. In the Jahiliyya people would say, O the ruin of time, it did such and such to us. They credited Allah's acts to time and then reviled it, when the One who did those things was Allah, and so He forbade it. Ash-Shafi'i, Abu 'Ubayd and other scholars explained it this way, he says. The Qur'an records the same habit of mind in 45:24.",
+            "bn": "ইবন কাসীর এর অর্থ খুলে বলেন। জাহিলিয়াতের লোকেরা বলত: হায় পোড়া জমানা, আমাদের সঙ্গে এই এই করল! আল্লাহর কাজগুলো তারা জমানার ঘাড়ে চাপাত, তারপর জমানাকেই গালি দিত। অথচ সেসব যিনি করেছেন, তিনি আল্লাহ। তাই তিনি এ থেকে নিষেধ করলেন। ইবন কাসীর বলেন, শাফিঈ, আবু উবাইদ ও অন্য আলেমরা এভাবেই এর ব্যাখ্যা করেছেন। একই মনোভাবের কথা কুরআন উল্লেখ করেছে ৪৫:২৪ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words, Wounds and a Marriage",
+          "bn": "কটূক্তি, আঘাত আর একটি বিয়ে"
+        },
+        "p": [
+          {
+            "en": "For the Messenger ﷺ the commentators name the harm concretely. Ibn Kathir speaks of fault-finding and belittling him. The Muyassar says by words or deeds, and as-Sa'di takes in every harm of either kind: reviling, insult, belittling him or his religion, or anything that comes back on him as harm. Al-Qurtubi divides it. The words were sorcerer, poet, soothsayer, madman. The deeds included his front tooth broken and his face cut at Uhud, and in Makka a camel's afterbirth thrown on his back while he was in prostration.",
+            "bn": "রাসূল ﷺ-এর ক্ষেত্রে তাফসীরকারেরা কষ্টের কথা বলেন একেবারে নির্দিষ্ট করে। ইবন কাসীর বলেন তাঁর দোষ ধরা আর তাঁকে খাটো করার কথা। মুয়াসসার বলে কথা বা কাজের মাধ্যমে। সা'দী দুই ধরনের সব কষ্টকেই এর মধ্যে ধরেন: গালি, কটুবাক্য, তাঁকে বা তাঁর দ্বীনকে তুচ্ছ করা, কিংবা এমন কিছু যা ঘুরে তাঁকেই কষ্ট দেয়। কুরতুবী ভাগ করে দেখান। কথাগুলো ছিল: জাদুকর, কবি, গণক, পাগল। কাজের মধ্যে ছিল উহুদের দিনে তাঁর সামনের দাঁত ভেঙে দেওয়া আর চেহারা জখম করা, আর মক্কায় সিজদারত অবস্থায় তাঁর পিঠে উটের গর্ভফুল চাপিয়ে দেওয়া।"
+          },
+          {
+            "en": "Al-Baghawi gives the Uhud wounds as Ibn 'Abbas's explanation. Another report names an occasion. Al-'Awfi relates from Ibn 'Abbas that the verse came down about those who spoke against the Prophet ﷺ when he married Safiyya bint Huyayy ibn Akhtab (RA). At-Tabari gives it with its chain, Ibn Kathir through al-'Awfi, and al-Qurtubi from Ibn 'Abbas. Qatada, in at-Tabari, says the same and adds as was mentioned, marking it as something reported to him. 'Ikrima's report, seen above, ties the verse to the image-makers instead. The two reports simply differ.",
+            "bn": "বাগাভী উহুদের জখমকে ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা হিসেবে আনেন। আরেকটি বর্ণনায় নাযিলের উপলক্ষ এসেছে। আওফী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ যখন সাফিয়্যা বিনতে হুয়াই ইবন আখতাব (রাঃ)-কে বিয়ে করেন, তখন যারা এ নিয়ে তাঁর বিরুদ্ধে কটূক্তি করেছিল, তাদের সম্পর্কে আয়াতটি নাযিল হয়। তাবারী এটি সনদসহ আনেন, ইবন কাসীর আওফীর সূত্রে, আর কুরতুবী ইবন আব্বাস (রাঃ) থেকে। তাবারীতে কাতাদাও একই কথা বলেন, তবে সঙ্গে জুড়ে দেন 'যেমন উল্লেখ করা হয়েছে', অর্থাৎ কথাটা তাঁর কাছে অন্যের মুখে পৌঁছেছে। আগে দেখা ইকরিমার বর্ণনা আবার আয়াতটিকে ছবি নির্মাতাদের সঙ্গে যুক্ত করে। দুটি বর্ণনা আলাদা।"
+          },
+          {
+            "en": "Ibn Kathir does not settle the occasion. He says the apparent sense is that the verse is general for everyone who harms the Prophet ﷺ in anything. He then cites a narration of Ahmad about harming the Prophet's Companions, which at-Tirmidhi also records with his own grading, hasan gharib, known only by this one route. It is mentioned here, and nothing is built on it.",
+            "bn": "উপলক্ষ নিয়ে ইবন কাসীর চূড়ান্ত কিছু বলেন না। তিনি বলেন, বাহ্যত আয়াতটি সাধারণ, যে-ই নবী ﷺ-কে কোনো কিছু দিয়ে কষ্ট দেয়, তার সবার জন্য। এরপর তিনি সাহাবীদের কষ্ট দেওয়া নিয়ে আহমাদের একটি বর্ণনা আনেন। তিরমিযীও সেটি বর্ণনা করেছেন, আর নিজের মান দিয়েছেন হাসান গারীব, কেবল এই একটি সূত্রেই জানা যায়। এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Usama Was Given Command",
+          "bn": "উসামা (রাঃ)-র নেতৃত্ব নিয়ে কথা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives an instance: our scholars said, he writes, that disparaging the appointment of Usama ibn Zayd was harm to him. Al-Bukhari (3730) records it from 'Abdullah ibn 'Umar: \"The Prophet (ﷺ) sent an army under the command of Usama bin Zaid. When some people criticized his leadership, the Prophet (ﷺ) said, 'If you are criticizing Usama's leadership, you used to criticize his father's leadership before. By Allah! He was worthy of leadership and was one of the dearest persons to me, and (now) this (i.e. Usama) is one of the dearest to me after him (i.e. Zaid).'\"",
+            "bn": "কুরতুবী একটি দৃষ্টান্ত দেন। তিনি লেখেন, আমাদের আলেমরা বলেছেন, উসামা ইবন যায়দ (রাঃ)-কে সেনাপতি করায় খোঁটা দেওয়া ছিল নবী ﷺ-কে কষ্ট দেওয়া। বুখারী (৩৭৩০) আবদুল্লাহ ইবন উমর (রাঃ) থেকে ঘটনাটি বর্ণনা করেন: \"নবী ﷺ একটি বাহিনী পাঠালেন, আর উসামা ইবন যায়দকে তাদের আমীর বানালেন। কিছু লোক তাঁর নেতৃত্ব নিয়ে আপত্তি তুলল। তখন নবী ﷺ বললেন, 'তোমরা যদি তার নেতৃত্ব নিয়ে আপত্তি তোলো, তবে এর আগে তোমরা তার বাবার নেতৃত্ব নিয়েও আপত্তি তুলতে। আল্লাহর কসম! সে নেতৃত্বের যোগ্য ছিল, আর আমার কাছে সবচেয়ে প্রিয় মানুষদের একজন ছিল। আর তার পরে এ (উসামা) আমার কাছে সবচেয়ে প্রিয় মানুষদের একজন।'\""
+          },
+          {
+            "en": "Al-Qurtubi says why the appointment drew talk: Usama was a mawla, of a freed man's line, and young, eighteen at the time. He then relates, without giving a source, that 'Umar set Usama's stipend above that of his own son 'Abdullah. When 'Abdullah objected, 'Umar told him that Usama had been dearer to the Messenger of Allah ﷺ than he was, and Usama's father dearer than 'Umar himself. Al-Qurtubi draws the lesson: whoever the Messenger ﷺ loved must be loved. Belittling those he honoured, on this reading, reaches him too.",
+            "bn": "নেতৃত্ব নিয়ে কথা কেন উঠেছিল, কুরতুবী তা-ও বলেন: উসামা ছিলেন মাওলা, মুক্ত করা দাসের বংশের, আর বয়সে তরুণ, তখন তাঁর বয়স আঠারো বছর। এরপর তিনি কোনো সূত্র উল্লেখ না করে বর্ণনা করেন, উমর (রাঃ) উসামার ভাতা নিজের ছেলে আবদুল্লাহর চেয়ে বেশি ধার্য করেছিলেন। আবদুল্লাহ আপত্তি করলে উমর তাঁকে বলেন, আল্লাহর রাসূল ﷺ-এর কাছে উসামা তোমার চেয়ে প্রিয় ছিল, আর তার বাবা ছিল আমার চেয়ে প্রিয়। কুরতুবী এ থেকে শিক্ষা টানেন: রাসূল ﷺ যাকে ভালোবাসতেন, তাকে ভালোবাসতে হবে। এই ব্যাখ্যায় তিনি যাদের সম্মান দিয়েছেন, তাদের তুচ্ছ করাও গিয়ে তাঁকেই কষ্ট দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left Without a Condition",
+          "bn": "যে কষ্টের কোনো শর্ত নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi notices what separates this verse from the next. Here harm to Allah and His Messenger is stated without any qualification. In 33:58 harm to believing men and women is qualified: without their having earned it. The reason, he says, is that harming Allah and His Messenger is never by right, whereas harm that falls on believers can be of either kind. The missing condition is part of the meaning.",
+            "bn": "এ আয়াত আর পরের আয়াতের মধ্যে পার্থক্য কোথায়, কুরতুবী তা লক্ষ করেন। এখানে আল্লাহ ও তাঁর রাসূলকে কষ্ট দেওয়ার কথা এসেছে কোনো শর্ত ছাড়া। আর ৩৩:৫৮ আয়াতে মুমিন নারী-পুরুষকে কষ্ট দেওয়ার কথায় শর্ত আছে: তারা কোনো অপরাধ না করা সত্ত্বেও। তাঁর মতে কারণ হলো, আল্লাহ ও তাঁর রাসূলকে কষ্ট দেওয়া কখনো ন্যায্য হয় না। কিন্তু মুমিনদের উপর যে কষ্ট আসে, তা কখনো ন্যায্য, কখনো অন্যায্য। তাই শর্ত না থাকাটাই অর্থের অংশ।"
+          },
+          {
+            "en": "As-Sa'di explains why harming the Messenger ﷺ is not like harming anyone else. No servant believes in Allah until he believes in His Messenger ﷺ, and the reverence owed to him is among the requirements of faith; that reverence demands that he not be treated like others. Ibn Kathir joins the two names from another side: whoever harms the Prophet ﷺ has harmed Allah, just as whoever obeys him has obeyed Allah. In the verse itself the two names share a single verb.",
+            "bn": "রাসূল ﷺ-কে কষ্ট দেওয়া কেন অন্য কাউকে কষ্ট দেওয়ার মতো নয়, সা'দী তা ব্যাখ্যা করেন। কোনো বান্দা আল্লাহর উপর ঈমান আনতে পারে না, যতক্ষণ না সে তাঁর রাসূল ﷺ-এর উপর ঈমান আনে। আর তাঁর প্রতি যে সম্মান প্রাপ্য, তা ঈমানেরই অপরিহার্য অংশ। সেই সম্মানই দাবি করে, তাঁকে অন্যদের মতো গণ্য করা যাবে না। ইবন কাসীর অন্য দিক থেকে দুই নামকে এক করেন: যে নবী ﷺ-কে কষ্ট দেয়, সে আল্লাহকেই কষ্ট দেয়, যেমন যে তাঁর আনুগত্য করে, সে আল্লাহরই আনুগত্য করে। আয়াতেও দুই নাম এসেছে একটিমাত্র ক্রিয়ার অধীনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Far From Every Good",
+          "bn": "সব কল্যাণ থেকে দূরে"
+        },
+        "p": [
+          {
+            "en": "La'anahumu llah: Allah has cursed them. At-Tabari explains it as Allah putting them far from His mercy in this world and the Hereafter. Al-Qurtubi says they were put far from every good, because la'n in the language means distancing, and li'an, the oath of mutual cursing, takes its name from it. The Muyassar says Allah distanced them and drove them out from every good in both worlds. On the humiliating punishment, at-Tabari says it humiliates them by their abiding in it forever, and as-Sa'di calls it a recompense for the harm: whoever harmed is harmed by a painful punishment.",
+            "bn": "লাআনাহুমুল্লাহ: আল্লাহ তাদের লানত করেছেন। তাবারীর ব্যাখ্যায় এর মানে, আল্লাহ দুনিয়া ও আখিরাতে তাদের নিজের রহমত থেকে দূরে সরিয়ে দিয়েছেন। কুরতুবী বলেন, তাদের সব কল্যাণ থেকে দূরে সরানো হয়েছে, কারণ আরবি ভাষায় লা'ন মানে দূরে সরিয়ে দেওয়া। পারস্পরিক লানতের শপথ 'লি'আন' নামটিও এখান থেকেই। মুয়াসসার বলে, আল্লাহ দুই জগতেই তাদের দূরে ঠেলে দিয়েছেন, সব কল্যাণ থেকে তাড়িয়ে দিয়েছেন। অপমানজনক শাস্তি সম্পর্কে তাবারী বলেন, তাতে চিরকাল থাকার মধ্য দিয়েই তা তাদের অপমানিত করবে। সা'দী একে বলেন কষ্টের প্রতিদান: যে কষ্ট দিয়েছে, যন্ত্রণাদায়ক শাস্তিতে তাকেই কষ্ট পেতে হবে।"
+          },
+          {
+            "en": "Some things need saying plainly. The verse names a deed, not a community: no faith community and no living person is its target, and it licenses nothing against anyone. The curse is pronounced by Allah, and the punishment is one He Himself has prepared. Jurists discuss legal consequences in their own works, and this article states none of them. Several of the readings above, disobedience persisted in, cursing time, belittling someone the Prophet ﷺ honoured, describe things a believer can fall into, and that is where the verse's lesson lands.",
+            "bn": "কিছু কথা সোজাসুজি বলা দরকার। আয়াতটি একটি কাজের নাম বলে, কোনো সম্প্রদায়ের নয়। কোনো ধর্মীয় সম্প্রদায় বা কোনো জীবিত মানুষ এর লক্ষ্য নয়, আর এ আয়াত কারও বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। লানত আল্লাহর ঘোষণা, আর শাস্তিও তিনি নিজেই প্রস্তুত রেখেছেন। ফকীহরা নিজেদের গ্রন্থে এর আইনি দিক নিয়ে আলোচনা করেন, এ লেখা তার কোনোটিই বলছে না। ওপরের কয়েকটি ব্যাখ্যা, যেমন নাফরমানিতে অটল থাকা, জমানাকে গালি দেওয়া, নবী ﷺ যাঁকে সম্মান দিয়েছেন তাঁকে তুচ্ছ করা, এমন কাজের কথা বলে যাতে একজন মুমিনও জড়িয়ে পড়তে পারে। আয়াতের শিক্ষা এসে পড়ে সেখানেই।"
+          },
+          {
+            "en": "So the verse is best read beside the command before it. The tongue that obeys 33:56 is the same tongue that can fall into what this verse warns against. Guarding it means speaking of Allah only with what befits Him, meeting His decree without cursing the days, and speaking of the Messenger ﷺ, his religion and the people he loved with the honour that faith requires.",
+            "bn": "তাই আয়াতটি পড়া ভালো তার আগের আদেশের পাশে রেখে। যে জিহ্বা ৩৩:৫৬ আয়াত মেনে দরুদ পড়ে, সেই জিহ্বাই এ আয়াতের সতর্ক করা কাজে জড়িয়ে পড়তে পারে। তাকে সামলে রাখা মানে আল্লাহর ব্যাপারে কেবল তাঁর শান অনুযায়ী কথা বলা, দিনগুলোকে গালি না দিয়ে তাঁর ফয়সালা মেনে নেওয়া, আর রাসূল ﷺ, তাঁর দ্বীন ও তাঁর প্রিয় মানুষদের কথা সেই সম্মানের সঙ্গে বলা, যা ঈমান দাবি করে।"
+          }
+        ]
+      }
+    ]
+  },
   "33:59": {
     "sections": [
       {

@@ -51549,6 +51549,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When something ends before it has really begun, let it end with a gift and a kind word, not with a quarrel, blame or a story told against the other.",
     "lessonBn": "যা ঠিকমতো শুরু হওয়ার আগেই শেষ হয়ে যায়, তার ইতি টানুন একটা উপহার আর একটা ভালো কথা দিয়ে, ঝগড়া, দোষারোপ বা অন্যের বিরুদ্ধে গল্প রটিয়ে নয়।"
+  },
+  "33:57": {
+    "reflectionEn": "The verse before this asks believers to send blessings on the Prophet ﷺ. This one turns at once to the opposite: people who harm Allah and His Messenger. No harm can reach Allah, yet He uses the word people use among themselves, so that the weight of the deed is felt. What harm is meant? Saying of Allah what does not befit Him. Persisting in what He has forbidden. Cursing \"the times\" for what He decrees. Belittling the Messenger, his religion, or those he loved. The same tongue can send blessings on him in the morning and make light of him by evening. So I ask what I have said this week about Allah's decree, and what my silence says when the Prophet ﷺ is mocked in my company.",
+    "reflectionBn": "আগের আয়াতে মুমিনদের বলা হয়েছে নবী ﷺ-এর উপর দরুদ পাঠাতে। এ আয়াত সঙ্গে সঙ্গে ঘুরে যায় ঠিক উল্টো দিকে: যারা আল্লাহ ও তাঁর রাসূলকে কষ্ট দেয়। আল্লাহর কাছে কোনো কষ্ট পৌঁছায় না। তবু মানুষ নিজেদের মধ্যে যে শব্দ ব্যবহার করে, তিনি সেটাই বলেছেন, যাতে কাজটার ভার বোঝা যায়। কোন ধরনের কষ্ট? আল্লাহর ব্যাপারে এমন কথা বলা, যা তাঁর শান নয়। যা তিনি নিষেধ করেছেন, তাতে লেগে থাকা। তাঁর ফয়সালার জন্য \"জমানা\"-কে গালি দেওয়া। রাসূল, তাঁর দ্বীন বা তাঁর প্রিয় মানুষদের তুচ্ছ করা। একই জিহ্বা সকালে তাঁর উপর দরুদ পড়ে, সন্ধ্যায় তাঁকে নিয়ে হালকা কথা বলে। তাই নিজেকে জিজ্ঞেস করি: এ সপ্তাহে আল্লাহর ফয়সালা নিয়ে আমি কী বলেছি? আর আমার সামনে নবী ﷺ-কে নিয়ে ঠাট্টা হলে আমার নীরবতা কী বলে?",
+    "pointsEn": [
+      "When something goes wrong, do I blame luck, fate or \"the times\", forgetting who turns the night and the day?",
+      "Is there anything I say about Allah, even in anger or in jest, that does not befit Him?",
+      "Which of the Prophet's ﷺ teachings do I treat as small or out of date, in what I say or in what I do?",
+      "When the Messenger ﷺ or his religion is mocked in my company, do I laugh along, stay silent, or answer with knowledge and good manners?",
+      "Do the blessings I send on him ﷺ show in how I speak of him and of the people he loved?"
+    ],
+    "pointsBn": [
+      "কিছু খারাপ হলে আমি কি ভাগ্য, কপাল বা \"জমানা\"-কে দোষ দিই, ভুলে যাই রাত আর দিন কে ঘোরান?",
+      "রাগের মাথায় বা ঠাট্টা করে আল্লাহর ব্যাপারে এমন কিছু কি বলি, যা তাঁর শান নয়?",
+      "নবী ﷺ-এর কোন শিক্ষাকে আমি মুখের কথায় বা কাজে ছোট কিংবা সেকেলে মনে করি?",
+      "আমার সামনে রাসূল ﷺ বা তাঁর দ্বীন নিয়ে ঠাট্টা হলে আমি কি সঙ্গে হাসি, চুপ থাকি, নাকি জ্ঞান আর ভদ্রতা নিয়ে জবাব দিই?",
+      "তাঁর উপর আমি যে দরুদ পড়ি, তা কি তাঁর কথা আর তাঁর প্রিয় মানুষদের কথা বলার ধরনে ফুটে ওঠে?"
+    ],
+    "lessonEn": "Guard your tongue about Allah, His decree and His Messenger ﷺ, never belittle what they honour, and let the blessings you send on the Prophet ﷺ show in how you speak of him.",
+    "lessonBn": "আল্লাহ, তাঁর ফয়সালা আর তাঁর রাসূল ﷺ সম্পর্কে জিহ্বা সামলে রাখুন। তাঁরা যা সম্মানিত করেছেন তা কখনো তুচ্ছ করবেন না। আর নবী ﷺ-এর উপর পড়া দরুদ যেন তাঁর সম্পর্কে আপনার কথাবার্তায় ফুটে ওঠে।"
   }
 };
 
