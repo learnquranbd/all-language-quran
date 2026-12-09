@@ -52649,6 +52649,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah shows everyone His signs and sends provision from the sky to all; only those who turn to Him take the reminder. So turn, and let what you see lead you to Him.",
     "lessonBn": "আল্লাহ সবাইকে তাঁর নিদর্শন দেখান, আকাশ থেকে সবার জন্য রিযিক নামান; কিন্তু উপদেশ নেয় কেবল তারাই, যারা তাঁর দিকে ফিরে আসে। তাই ফিরে আসুন, আর যা দেখছেন তা যেন আপনাকে তাঁর কাছে পৌঁছে দেয়।"
+  },
+  "39:1": {
+    "reflectionEn": "Az-Zumar does not open with a story, a warning or a command. Its first sentence settles one question before any other: where do these words come from? The sending down of the Book is from Allah, the Mighty, the Wise. Only after that does the next verse say: so worship Allah, keeping your religion sincere for Him. The order matters for anyone who opens a mushaf. These are not an adviser's words to weigh and politely set aside, nor a sound to keep in the background. The One who sent them cannot be overpowered, and nothing He says is out of place. If I truly read with that in mind, what changes in how I listen, and in what I do when a verse asks something of me?",
+    "reflectionBn": "সূরা যুমার শুরু হয় না কোনো কাহিনি, সতর্কবাণী বা হুকুম দিয়ে। প্রথম বাক্যটাই আগে একটা প্রশ্নের মীমাংসা করে দেয়: এই কথাগুলো আসছে কোথা থেকে? কিতাবের নাযিল হওয়া আল্লাহর পক্ষ থেকে, যিনি মহাপরাক্রমশালী, প্রজ্ঞাময়। এর পরেই কেবল পরের আয়াত বলে: অতএব আল্লাহর ইবাদত করো, দ্বীনকে তাঁর জন্য খাঁটি রেখে। যে মুসহাফ খোলে, তার জন্য এই ক্রমটা গুরুত্বপূর্ণ। এগুলো কোনো উপদেষ্টার কথা নয় যে ওজন করে ভদ্রভাবে সরিয়ে রাখা যায়। পেছনে বাজতে থাকা কোনো আওয়াজও নয়। যিনি পাঠিয়েছেন, তাঁকে কেউ পরাস্ত করতে পারে না, আর তাঁর কোনো কথা বেজায়গায় পড়ে না। এ কথা সত্যিই মনে রেখে পড়লে আমার শোনার ধরন কতটা বদলায়? আর কোনো আয়াত যখন আমার কাছে কিছু চায়, তখন আমি কী করি?",
+    "pointsEn": [
+      "When I open the Qur'an, do I remember, even for a moment, who sent the words in front of me?",
+      "Which verse have I heard so often that it has become a familiar sound, and I no longer stop at what it asks of me?",
+      "If someone I deeply respected wrote me a letter, how would I read it, and how does that compare with the way I read this Book?",
+      "Is there a command in the Qur'an that I keep weighing as if it were one opinion among many that I am free to decline?",
+      "What doubt about the Book have I carried quietly, without ever bringing it back to the Book itself to be answered?"
+    ],
+    "pointsBn": [
+      "কুরআন খোলার সময় আমি কি এক মুহূর্তের জন্য হলেও মনে করি, সামনের কথাগুলো কে পাঠিয়েছেন?",
+      "কোন আয়াত এত বেশি শুনেছি যে তা কেবল চেনা একটা আওয়াজ হয়ে গেছে, আর সে আমার কাছে কী চায়, তা নিয়ে আর থামি না?",
+      "যাঁকে আমি গভীরভাবে সম্মান করি, তিনি আমাকে চিঠি লিখলে আমি কীভাবে পড়তাম? এই কিতাব আমি যেভাবে পড়ি, তার সঙ্গে সেটা মিলিয়ে দেখলে কী দাঁড়ায়?",
+      "কুরআনের এমন কোনো হুকুম কি আছে, যা আমি এখনো অনেক মতের একটা মত হিসেবে ওজন করি, যেন চাইলে না মানলেও চলে?",
+      "কিতাব নিয়ে কোন সন্দেহ আমি চুপচাপ বয়ে বেড়াচ্ছি, অথচ উত্তরের জন্য কখনো কিতাবের কাছেই ফিরে যাইনি?"
+    ],
+    "lessonEn": "Open the Qur'an knowing it is sent down from Allah, the Mighty, the Wise, and let that knowledge shape how closely you read and how readily you act.",
+    "lessonBn": "কুরআন খুলুন এ কথা জেনে যে তা নাযিল হয়েছে মহাপরাক্রমশালী, প্রজ্ঞাময় আল্লাহর পক্ষ থেকে। এই জানা যেন ঠিক করে দেয় আপনি কতটা মন দিয়ে পড়বেন, আর কত তাড়াতাড়ি আমল করবেন।"
   }
 };
 

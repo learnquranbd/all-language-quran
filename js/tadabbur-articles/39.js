@@ -11,6 +11,170 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "39:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Groups and Upper Rooms",
+          "bn": "দলে দলে, আর উঁচু কক্ষ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens the surah with its name, Surat az-Zumar, and adds that it is also called Surat al-Ghuraf. Neither name is explained in the text fetched for this verse, but both words stand in the surah itself. Ghuraf, upper chambers, comes twice in 39:20, where those who feared their Lord are promised chambers with further chambers built above them. Zumaran, in companies or groups, comes in 39:71 and 39:73, where those who disbelieved are driven to Hell in groups, and those who feared their Lord to the Garden in groups.",
+            "bn": "কুরতুবী সূরাটির শুরুতে এর নাম বলেন সূরা যুমার, আর জানান যে একে সূরা গুরাফও বলা হয়। এই আয়াতের জন্য আনা তাফসীরে কোনো নামেরই ব্যাখ্যা নেই। তবে দুটি শব্দই সূরার ভেতরে আছে। গুরাফ মানে উঁচু কক্ষ। ৩৯:২০ আয়াতে শব্দটি দুবার আসে: যারা তাদের রবকে ভয় করেছে, তাদের জন্য কক্ষ, যার উপরে আরও কক্ষ নির্মিত। যুমার মানে দল। ৩৯:৭১ ও ৩৯:৭৩ আয়াতে কাফিরদের দলে দলে জাহান্নামের দিকে হাঁকিয়ে নেওয়া হয়, আর যারা রবকে ভয় করেছে তাদের নেওয়া হয় দলে দলে জান্নাতের দিকে।"
+          },
+          {
+            "en": "Al-Qurtubi also relays a saying of Wahb ibn Munabbih that commends reading the surah under this second name. It is Wahb's own statement, not a hadith, and it is only mentioned here. On length he gives two counts: seventy-five verses, and, by a view he introduces with 'it is said', seventy-two. Against that length the first verse is short, six Arabic words: tanzilu-l-kitabi mina-llahi-l-'azizi-l-hakim, the sending down of the Book is from Allah, the Mighty, the Wise.",
+            "bn": "কুরতুবী ওয়াহব ইবন মুনাব্বিহের একটি কথাও আনেন, যাতে দ্বিতীয় নামটি ধরে সূরাটি পড়ার উৎসাহ আছে। কথাটা ওয়াহবের নিজের, কোনো হাদীস নয়, তাই এখানে শুধু উল্লেখ করা হলো। আয়াতসংখ্যা নিয়ে কুরতুবী দুটি হিসাব দেন: পঁচাত্তর, আর 'বলা হয়' দিয়ে শুরু করা আরেক মতে বাহাত্তর। এত দীর্ঘ সূরার প্রথম আয়াতটি ছোট, মাত্র ছয়টি আরবি শব্দ: তানযীলুল কিতাবি মিনাল্লাহিল আযীযিল হাকীম। কিতাবের নাযিল হওয়া আল্লাহর পক্ষ থেকে, যিনি মহাপরাক্রমশালী, প্রজ্ঞাময়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Makkan, Save Disputed Verses",
+          "bn": "মাক্কী, কয়েকটি আয়াতে মতভেদ"
+        },
+        "p": [
+          {
+            "en": "On where the surah came down, al-Qurtubi records that it is Makkan in the view of al-Hasan, 'Ikrima, 'Ata' and Jabir ibn Zayd. He then gives two narrower positions. Ibn 'Abbas (RA) excepts two verses that came down in Madinah: Allahu nazzala ahsana-l-hadith, Allah has sent down the best statement (39:23), and qul ya 'ibadiya-lladhina asrafu, say, O My servants who have transgressed (39:53). Others except seven verses, from 39:53 on, which they say came down concerning Wahshi (RA) and his companions.",
+            "bn": "সূরাটি কোথায় নাযিল হয়েছে, এ নিয়ে কুরতুবী জানান: হাসান, ইকরিমা, আতা ও জাবির ইবন যায়দের মতে এটি মাক্কী। এরপর তিনি আরও সংকীর্ণ দুটি মত আনেন। ইবন আব্বাস (রাঃ) দুটি আয়াত আলাদা রাখেন, যেগুলো তাঁর মতে মদীনায় নাযিল হয়েছে। একটি আল্লাহু নাযযালা আহসানাল হাদীস, আল্লাহ নাযিল করেছেন সর্বোত্তম বাণী (৩৯:২৩)। অন্যটি কুল ইয়া ইবাদিয়াল্লাযীনা আসরাফূ, বলুন, হে আমার বান্দারা, যারা নিজেদের উপর বাড়াবাড়ি করেছ (৩৯:৫৩)। আরেকদল আলাদা রাখেন ৩৯:৫৩ থেকে সাতটি আয়াত। তাদের মতে এগুলো নাযিল হয়েছে ওয়াহশী (রাঃ) ও তাঁর সঙ্গীদের ব্যাপারে।"
+          },
+          {
+            "en": "Al-Baghawi's heading is shorter: Makkan, except 39:53. Ibn Kathir simply calls the surah Makkan. Nothing in the fetched files decides between these positions, so they are left side by side. The reports about Wahshi belong to 39:53 and are told in that verse's article, and 39:23 has an article of its own. For the present verse the point is narrower: on every view given, the opening of the surah falls within its Makkan part.",
+            "bn": "বাগাভীর শিরোনাম আরও ছোট: মাক্কী, তবে ৩৯:৫৩ বাদে। ইবন কাসীর শুধু বলেন, সূরাটি মাক্কী। আমাদের আনা তাফসীরগুলোর কোনোটি এসব মতের মধ্যে ফয়সালা করে না, তাই মতগুলো পাশাপাশিই রাখা হলো। ওয়াহশীর বর্ণনাগুলো ৩৯:৫৩ আয়াতের বিষয়, সেখানকার প্রবন্ধেই তা বলা আছে। ৩৯:২৩ আয়াতেরও আলাদা প্রবন্ধ আছে। এই আয়াতের বেলায় কথাটা আরও ছোট: যে মতই ধরা হোক, সূরার শুরুটা পড়ে মাক্কী অংশের ভেতরেই।"
+          },
+          {
+            "en": "Al-Qurtubi and Ibn Kathir both relay a report from 'A'isha (RA) about the Prophet's ﷺ recitation of this surah and of Bani Isra'il, that is al-Isra', at night: al-Qurtubi through at-Tirmidhi, Ibn Kathir through an-Nasa'i. At-Tirmidhi's entry (2920) was fetched, and he grades it hasan gharib. The an-Nasa'i wording was not confirmed on a fetched page. So the report is only mentioned, and nothing here is built on it. No fetched commentary attaches another hadith to this verse or gives an occasion for its revelation.",
+            "bn": "কুরতুবী ও ইবন কাসীর দুজনেই আয়েশা (রাঃ) থেকে একটি বর্ণনা আনেন। এর বিষয় রাতে নবী ﷺ-এর এই সূরা আর বনী ইসরাঈল, অর্থাৎ সূরা ইসরা, তিলাওয়াত। কুরতুবী এনেছেন তিরমিযীর সূত্রে, ইবন কাসীর নাসাঈর সূত্রে। তিরমিযীর বর্ণনাটি (২৯২০) আমরা খুলে দেখেছি, তিনি একে হাসান গরীব বলেছেন। নাসাঈর শব্দ কোনো খোলা পাতায় যাচাই করা যায়নি। তাই বর্ণনাটি এখানে শুধু উল্লেখ করা হলো, এর উপর কিছুই দাঁড় করানো হয়নি। আমাদের আনা কোনো তাফসীর এ আয়াতের সঙ্গে অন্য কোনো হাদীস জোড়েনি, নাযিলের প্রেক্ষাপটও বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Sentence Puts Its News",
+          "bn": "বাক্যের খবরটা কোথায়"
+        },
+        "p": [
+          {
+            "en": "The commentators parse the opening in two ways, and the choice changes what the sentence reports. On the first, tanzil, sending down, is the subject, the mubtada', and its predicate, the khabar, is mina-llahi-l-'azizi-l-hakim. Al-Qurtubi gives this analysis first. At-Tabari makes it his own, and his paraphrase turns the sentence round to show it: from Allah, the Mighty, the Wise, is the sending down of the Book. Al-Baghawi records it as a second view, introduced with qila, it is said.",
+            "bn": "আয়াতের শুরুটা তাফসীরকারেরা দুইভাবে বিশ্লেষণ করেন। কোনটা ধরা হলো, তার উপর নির্ভর করে বাক্যটা আসলে কী খবর দিচ্ছে। প্রথম বিশ্লেষণে তানযীল, অর্থাৎ নাযিল করা, হলো উদ্দেশ্য (মুবতাদা)। আর তার বিধেয় (খাবার) হলো মিনাল্লাহিল আযীযিল হাকীম। কুরতুবী এটি আগে বলেন। তাবারী এটিকেই নিজের মত হিসেবে নেন, আর বাক্যটা উল্টে দিয়ে অর্থ দেখিয়ে দেন: মহাপরাক্রমশালী, প্রজ্ঞাময় আল্লাহর পক্ষ থেকেই কিতাবের নাযিল। বাগাভী এটিকে দ্বিতীয় মত হিসেবে আনেন, কীলা অর্থাৎ 'বলা হয়' দিয়ে।"
+          },
+          {
+            "en": "On the second analysis a subject is understood but not spoken: hadha, this. The sentence then runs, this is the sending down of the Book from Allah. Al-Qurtubi gives this view in the name of al-Farra'. Al-Baghawi puts it first, glossing the verse as hadha tanzilu-l-kitabi mina-llah. At-Tabari allows it as well. The difference lies in weight. On the first parsing, the news the sentence delivers is the Book's source. On the second, the sentence first points at the Book and then names it as something sent down.",
+            "bn": "দ্বিতীয় বিশ্লেষণে উদ্দেশ্যটা উহ্য থাকে, মুখে বলা হয় না: হাযা, অর্থাৎ এটি। তখন বাক্যটা দাঁড়ায়: এটি আল্লাহর পক্ষ থেকে কিতাবের নাযিল। কুরতুবী এ মত আনেন ফাররার নামে। বাগাভী এটিকেই প্রথমে রাখেন, আর আয়াতের ব্যাখ্যা দেন হাযা তানযীলুল কিতাবি মিনাল্লাহ বলে। তাবারীও একে জায়েয বলেন। পার্থক্যটা ভারের। প্রথম বিশ্লেষণে বাক্যের আসল খবর হলো কিতাবের উৎস। দ্বিতীয়টিতে বাক্য আগে কিতাবের দিকে ইশারা করে, তারপর জানায়, এ জিনিস নাযিল হয়ে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Annexed to a Definite Noun",
+          "bn": "নির্দিষ্ট শব্দের সঙ্গে জোড়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains why he prefers the first parsing here. He cites suratun anzalnaha, a surah which We have sent down (24:1), as an example of a noun raised by an unspoken 'this'. Then he compares the two openings. Tanzil, though it names an act, comes close to being definite, because it is annexed to a definite noun, al-kitab; so it reads well as a subject with what follows as its predicate. Surah is indefinite, and the same construction does not read well there.",
+            "bn": "এখানে প্রথম বিশ্লেষণটি কেন ভালো, তাবারী তার কারণ বলেন। তিনি উদাহরণ আনেন সূরাতুন আনযালনাহা, একটি সূরা যা আমি নাযিল করেছি (২৪:১)। সেখানে উহ্য 'এটি' ধরে শব্দটি পড়া হয়। তারপর তিনি দুই সূচনা পাশাপাশি রাখেন। তানযীল একটা কাজের নাম হলেও নির্দিষ্ট বিশেষ্যের কাছাকাছি, কারণ এটি জুড়ে আছে একটি নির্দিষ্ট শব্দ, আল-কিতাবের সঙ্গে। তাই একে উদ্দেশ্য আর পরের অংশকে তার বিধেয় ধরা সুন্দর হয়। সূরা শব্দটি অনির্দিষ্ট, সেখানে এমন গঠন সুন্দর হয় না।"
+          },
+          {
+            "en": "Al-Qurtubi adds a further possibility from the grammarians. Al-Kisa'i and al-Farra' both allowed tanzila, with an accusative ending, as the object of an unstated verb. Al-Kisa'i supplies the verb as follow and read: follow and read the sending down of the Book. Al-Farra' takes it as ighra', urging, like kitaba-llahi 'alaykum, the decree of Allah upon you (4:24), meaning hold to it. This is a grammarians' allowance. The text does not call it a recited reading, and it is not offered as such here.",
+            "bn": "কুরতুবী ব্যাকরণবিদদের আরেকটি সম্ভাবনার কথাও আনেন। কিসাঈ ও ফাররা দুজনেই তানযীলা পড়াকে, অর্থাৎ যবর দিয়ে, জায়েয ধরেছেন। তখন এটি উহ্য কোনো ক্রিয়ার কর্ম। কিসাঈ ক্রিয়াটি ধরেন অনুসরণ করো ও পড়ো: কিতাবের নাযিল অনুসরণ করো, পড়ো। ফাররা একে ধরেন ইগরা হিসেবে, মানে উৎসাহ দিয়ে আঁকড়ে ধরতে বলা। যেমন কিতাবাল্লাহি আলাইকুম, তোমাদের উপর আল্লাহর বিধান (৪:২৪), অর্থাৎ একে ধরে থাকো। এটা ব্যাকরণবিদদের দেওয়া অবকাশ মাত্র। পাঠে একে তিলাওয়াতের কোনো কিরাআত বলা হয়নি, এখানেও তা বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Written, and From No Other",
+          "bn": "লিখিত, আর অন্য কারও নয়"
+        },
+        "p": [
+          {
+            "en": "What al-kitab names here is not left open. Al-Qurtubi says the Book is the Qur'an, and gives the reason for the word: it is so called because it is maktub, written. Ibn Kathir opens the same way: Allah informs that the sending down of this Book, the mighty Qur'an, is from Him. At-Tabari's paraphrase turns the verse towards its first hearer: the Book which We have sent down to you, O Muhammad ﷺ, is from Allah, the Mighty, the Wise.",
+            "bn": "আল-কিতাব বলতে এখানে কী বোঝানো হয়েছে, তা খোলা রাখা হয়নি। কুরতুবী বলেন, কিতাব মানে কুরআন। শব্দটির কারণও তিনি বলেন: একে কিতাব বলা হয়, কারণ তা মাকতূব, লিখিত। ইবন কাসীরও শুরু করেন একইভাবে: আল্লাহ জানাচ্ছেন, এই কিতাব, অর্থাৎ মহান কুরআনের নাযিল তাঁরই পক্ষ থেকে। তাবারীর ব্যাখ্যা আয়াতটিকে ফিরিয়ে দেয় তার প্রথম শ্রোতার দিকে: হে মুহাম্মাদ ﷺ, যে কিতাব আমি তোমার উপর নাযিল করেছি, তা মহাপরাক্রমশালী, প্রজ্ঞাময় আল্লাহর পক্ষ থেকে।"
+          },
+          {
+            "en": "Several of them then draw the same consequence. At-Tabari adds la min ghayrihi, not from anyone else, and then fa-la takunanna fi shakkin min dhalik, so do not be in any doubt of that. Al-Baghawi closes with the same three words: from Allah, not from anyone else. Ibn Kathir says it is the truth in which there is no uncertainty and no doubt. The Muyassar builds the point into its wording with innama: the sending down of the Qur'an is only from Allah.",
+            "bn": "এরপর তাঁদের কয়েকজন একই সিদ্ধান্ত টানেন। তাবারী যোগ করেন লা মিন গাইরিহী, অন্য কারও কাছ থেকে নয়। তারপর বলেন ফালা তাকূনান্না ফী শাক্কিম মিন যালিক, কাজেই এ ব্যাপারে কোনো সন্দেহে থেকো না। বাগাভীও শেষ করেন সেই তিনটি শব্দ দিয়ে: আল্লাহর পক্ষ থেকে, অন্য কারও কাছ থেকে নয়। ইবন কাসীর বলেন, এটি সেই সত্য, যাতে কোনো সংশয় নেই, কোনো সন্দেহ নেই। মুয়াসসার কথাটা বসিয়ে দেয় নিজের বাক্যের গঠনেই, ইন্নামা শব্দ দিয়ে: কুরআনের নাযিল কেবল আল্লাহরই পক্ষ থেকে।"
+          },
+          {
+            "en": "Put together, the glosses agree on what the verse is doing. Before the surah asks anything of its hearers, it says whose words these are, and denies them any other source. The command in 39:2, so worship Allah, sincere to Him in religion, reaches a hearer who has already been told where it comes from, and the doubt that at-Tabari's paraphrase rules out is doubt about that very source.",
+            "bn": "সব মিলিয়ে ব্যাখ্যাগুলো একটা বিষয়ে একমত: আয়াতটি আসলে কী করছে। শ্রোতার কাছে কিছু চাওয়ার আগেই সূরা জানিয়ে দেয়, কথাগুলো কার। অন্য কোনো উৎসের সম্ভাবনাও নাকচ করে দেয়। ৩৯:২ আয়াতের হুকুম, অতএব দ্বীনকে তাঁর জন্য খাঁটি রেখে আল্লাহর ইবাদত করো, এমন শ্রোতার কাছে পৌঁছায়, যাকে আগেই বলে দেওয়া হয়েছে হুকুমটা কোথা থেকে আসছে। তাবারীর ব্যাখ্যা যে সন্দেহ দূর করে, তা ঠিক এই উৎস নিয়েই সন্দেহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glosses on Two Closing Names",
+          "bn": "শেষের দুই নামের ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Each commentator glosses the closing names in his own words. For al-'Aziz, the Mighty, at-Tabari says mighty in His vengeance on His enemies. Ibn Kathir says al-mani'u-l-janab, whose side cannot be breached. The Muyassar joins two ideas: mighty in His power and His vengeance. As-Sa'di speaks of al-'izza allati qahara biha kulla makhluq, the might by which He has subdued every created thing, and before which everything is humbled.",
+            "bn": "শেষের নাম দুটির ব্যাখ্যা প্রত্যেকে দেন নিজের ভাষায়। আল-আযীয, মহাপরাক্রমশালী: তাবারী বলেন, শত্রুদের কাছ থেকে প্রতিশোধ নেওয়ায় পরাক্রমশালী। ইবন কাসীর বলেন আল-মানীউল জানাব, যাঁর সীমানা কেউ ভেদ করতে পারে না। মুয়াসসার দুটি ভাব এক করে: নিজের ক্ষমতায় ও প্রতিশোধে পরাক্রমশালী। সা'দী বলেন আল-ইযযাতুল্লাতী কাহারা বিহা কুল্লা মাখলূক, সেই পরাক্রম যা দিয়ে তিনি প্রতিটি সৃষ্টিকে বশ করেছেন, যার সামনে সবকিছু নত।"
+          },
+          {
+            "en": "For al-Hakim, the Wise, at-Tabari says wise in His tadbir, His management of His creation. The Muyassar says wise in His management and His rulings. Ibn Kathir widens the field: wise in His sayings and His acts, His law and His decree. As-Sa'di says wise in His creation and His command. None of them sets his gloss against another's; they differ in reach, not substance. The same two names close 45:2 and 46:2, whose articles weigh these glosses at more length.",
+            "bn": "আল-হাকীম, প্রজ্ঞাময়: তাবারী বলেন, সৃষ্টির তদবীরে, অর্থাৎ ব্যবস্থাপনায় প্রজ্ঞাময়। মুয়াসসার বলে, তাঁর ব্যবস্থাপনায় ও বিধানে প্রজ্ঞাময়। ইবন কাসীর পরিসর বাড়িয়ে দেন: তাঁর কথায় ও কাজে, তাঁর শরীয়তে ও তাকদীরে প্রজ্ঞাময়। সা'দী বলেন, সৃষ্টিতে ও আদেশে প্রজ্ঞাময়। কেউ নিজের ব্যাখ্যাকে অন্যের বিপরীতে দাঁড় করান না। পার্থক্য পরিসরে, মূল কথায় নয়। এই দুটি নাম দিয়েই ৪৫:২ ও ৪৬:২ আয়াত শেষ হয়। সেখানকার প্রবন্ধে এসব ব্যাখ্যা আরও বিস্তারে ওজন করা হয়েছে।"
+          },
+          {
+            "en": "At-Tabari's word 'enemies' needs one plain sentence. It describes an attribute of Allah; the verse names no people, and the gloss is not a label for any reader to place on anyone living. Who opposes Allah, and what becomes of them, is His to judge. What the name gives the reader is narrower and nearer: the One who sent the Book cannot be overpowered, so nothing in it can be overruled by anyone.",
+            "bn": "তাবারীর 'শত্রু' শব্দটি নিয়ে একটা কথা সোজাসুজি বলা দরকার। শব্দটি আল্লাহর একটি গুণের বর্ণনা। আয়াতে কোনো জাতির নাম নেই, আর এ ব্যাখ্যা কোনো জীবিত মানুষের গায়ে লাগানোর তকমা নয়। কে আল্লাহর বিরোধিতা করে আর তার কী পরিণতি, সে বিচার তাঁর। পাঠকের জন্য নামটির শিক্ষা বরং আরও কাছের: যিনি কিতাব পাঠিয়েছেন, তাঁকে কেউ পরাস্ত করতে পারে না। তাই কিতাবের কোনো কথা কেউ বাতিল করে দিতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speech Follows the Speaker",
+          "bn": "কথা চলে বক্তার পিছু"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse as Allah informing about the greatness of the Qur'an and the majesty of the One who spoke it and from whom it came down. He glosses the name Allah as the One whose attribute is divinity over creation, by reason of His greatness and perfection. Then he gives a short argument of his own. The Qur'an comes down from One so described, and wa-l-kalamu wasfun li-l-mutakallim, wa-l-wasfu yatba'u-l-mawsuf: speech is an attribute of the one who speaks, and an attribute follows what it describes.",
+            "bn": "সা'দী আয়াতটিকে পড়েন এভাবে: আল্লাহ জানাচ্ছেন কুরআনের মহত্ত্বের কথা, আর তাঁর মহিমার কথা, যিনি এ কালাম বলেছেন এবং যাঁর কাছ থেকে তা নাযিল হয়েছে। আল্লাহ নামের ব্যাখ্যায় তিনি বলেন, তিনিই সেই সত্তা, সৃষ্টির উপর উলূহিয়্যাত যাঁর গুণ, তাঁর মহত্ত্ব ও পূর্ণতার কারণে। তারপর তিনি নিজের একটি ছোট যুক্তি দেন। কুরআন এসেছে এমন গুণের অধিকারীর কাছ থেকে। ওয়াল কালামু ওয়াসফুন লিল মুতাকাল্লিম, ওয়াল ওয়াসফু ইয়াতবাউল মাওসূফ: কথা বক্তার গুণ, আর গুণ চলে যার গুণ তার অনুসরণে।"
+          },
+          {
+            "en": "So, he goes on, just as Allah is perfect in every respect, with nothing like Him, His speech too is perfect in every respect, with nothing like it. This alone, he says, is enough to describe the Qur'an, and it shows its rank. It is given here as his reasoning on this verse. Read beside the verse, it suggests why the sender is named before anything else is said about the Book; that link is drawn here, not by him.",
+            "bn": "তিনি বলে চলেন, আল্লাহ যেমন সব দিক থেকে পূর্ণ, যাঁর কোনো তুলনা নেই, তেমনি তাঁর কালামও সব দিক থেকে পূর্ণ, তারও কোনো তুলনা নেই। তাঁর মতে কুরআনের পরিচয়ের জন্য এটুকুই যথেষ্ট, আর এটাই তার মর্যাদা দেখিয়ে দেয়। এখানে তা রাখা হলো এ আয়াতের উপর তাঁর নিজের যুক্তি হিসেবে। আয়াতের পাশে রেখে পড়লে এখান থেকে একটা কারণ আন্দাজ করা যায়, কেন কিতাব নিয়ে আর কিছু বলার আগে প্রেরকের নাম আসে। তবে এ সংযোগ আমাদের টানা, তাঁর নয়।"
+          },
+          {
+            "en": "He then adds two further marks of the Book's perfection, and both lean on the next verse. One is the one it was sent down upon, Muhammad ﷺ, whom he calls the noblest of creation, from which he concludes that it is the noblest of books. The other is what it was sent down with: al-haqq, the truth, which 39:2 names outright. Those points belong to 39:2 and are only pointed to here.",
+            "bn": "এরপর তিনি কিতাবের পূর্ণতার আরও দুটি চিহ্ন যোগ করেন, আর দুটিই পরের আয়াতের উপর ভর দেয়। একটি হলো, কার উপর তা নাযিল হয়েছে: মুহাম্মাদ ﷺ, যাঁকে তিনি সৃষ্টির শ্রেষ্ঠ বলেন। এ থেকে তিনি সিদ্ধান্ত টানেন, এটিও সব কিতাবের মধ্যে শ্রেষ্ঠ। অন্যটি হলো, কী নিয়ে তা নাযিল হয়েছে: আল-হাক, অর্থাৎ সত্য, যা ৩৯:২ আয়াত স্পষ্ট ভাষায় বলে। এ কথাগুলো ৩৯:২ আয়াতের বিষয়, এখানে কেবল সেদিকে ইশারা করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Opening, Heard Again",
+          "bn": "একই সূচনা, বারবার"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets the verse beside two passages that speak of the Qur'an in similar terms. In 26:192 to 26:195 it is the sending down of the Lord of the worlds, brought by the trustworthy Spirit upon the Prophet's ﷺ heart in a clear Arabic tongue. In 41:41 and 41:42 it is a mighty Book, kitabun 'aziz, that falsehood cannot reach from before it or behind it, a sending down from the Wise, the Praiseworthy. He cites both without comment, and so does this article.",
+            "bn": "ইবন কাসীর আয়াতটির পাশে এমন দুটি অংশ রাখেন, যেগুলো কুরআনের কথা বলে কাছাকাছি ভাষায়। ২৬:১৯২ থেকে ২৬:১৯৫ আয়াতে তা জগতসমূহের রবের নাযিল করা বাণী, যা বিশ্বস্ত রূহ নিয়ে এসেছেন নবী ﷺ-এর অন্তরে, স্পষ্ট আরবি ভাষায়। ৪১:৪১ ও ৪১:৪২ আয়াতে তা এক মহিমান্বিত কিতাব, কিতাবুন আযীয। মিথ্যা তার কাছে আসতে পারে না, সামনে থেকেও না, পেছন থেকেও না। তা প্রজ্ঞাময়, প্রশংসিত সত্তার পক্ষ থেকে নাযিল। তিনি আয়াতগুলো শুধু উদ্ধৃত করেন, এ প্রবন্ধও তা-ই করে।"
+          },
+          {
+            "en": "The Qur'an itself repeats the opening. The same six words begin 45:2 and 46:2, each after the letters Ha Mim, and 40:2 begins the same way but closes on al-'alim, the Knowing. In mushaf order az-Zumar is the first place the sentence stands. It also follows directly on the close of Sad, where the Qur'an is called a reminder to the worlds (38:87). One surah ends by saying what the Book is for; the next begins by saying where it comes from.",
+            "bn": "কুরআন নিজেই এই সূচনাটি ফিরিয়ে আনে। হুবহু এই ছয়টি শব্দ দিয়ে শুরু হয় ৪৫:২ ও ৪৬:২ আয়াত, দুই জায়গাতেই হা-মীম হরফের পরে। ৪০:২ আয়াতও একইভাবে শুরু হয়, তবে শেষ হয় আল-আলীম, সর্বজ্ঞ নামে। মুসহাফের ক্রমে বাক্যটি প্রথম আসে সূরা যুমারে। এর ঠিক আগে সূরা সোয়াদ শেষ হয়েছে কুরআনকে জগতবাসীর জন্য উপদেশ বলে (৩৮:৮৭)। একটি সূরা শেষ হয় কিতাব কীসের জন্য তা বলে, পরেরটি শুরু হয় কিতাব কোথা থেকে এসেছে তা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pause Before the Page",
+          "bn": "পাতা খোলার আগে একটু থামা"
+        },
+        "p": [
+          {
+            "en": "The verse asks nothing of its hearer in so many words; its work is to settle standing. What follows in az-Zumar is demanding: sincere worship in 39:2 and 39:3, the case against taking protectors besides Allah, and later the call to servants who have wronged themselves in 39:53. Each of these lands differently on a reader who has first accepted the sentence about the source.",
+            "bn": "আয়াতটি সরাসরি শ্রোতার কাছে কিছু চায় না। এর কাজ মর্যাদাটা আগে ঠিক করে দেওয়া। সূরা যুমারে এর পরে যা আসে, তা ভারী দাবি: ৩৯:২ ও ৩৯:৩ আয়াতে খাঁটি ইবাদত, আল্লাহকে বাদ দিয়ে অভিভাবক ধরার বিরুদ্ধে যুক্তি, আর পরে ৩৯:৫৩ আয়াতে নিজের উপর জুলুম করা বান্দাদের প্রতি ডাক। যে পাঠক আগে উৎসের কথাটা মেনে নিয়েছে, তার কাছে এর প্রতিটি কথা অন্যভাবে পৌঁছায়।"
+          },
+          {
+            "en": "In practice this can be as small as a pause before reading: these words are from Allah, the Mighty, so nothing in them can be overruled; and from the Wise, so nothing in them is misplaced. The commentators' glosses give the two names that content, might whose side cannot be breached, and wisdom in what He says and does, ordains and decrees. A reader who carries those two thoughts onto a page will find it harder to treat a command as a suggestion, or a warning as noise.",
+            "bn": "বাস্তবে এটা হতে পারে পড়ার আগে ছোট্ট একটা বিরতি: এ কথাগুলো মহাপরাক্রমশালী আল্লাহর, তাই এর কোনো কিছু কেউ বাতিল করতে পারে না। আর প্রজ্ঞাময়ের কথা, তাই এর কোনো কিছুই বেজায়গায় নেই। তাফসীরকারদের ব্যাখ্যা নাম দুটিকে এই অর্থই দেয়: এমন পরাক্রম যার সীমানা ভেদ করা যায় না, আর এমন প্রজ্ঞা যা আছে তাঁর কথায়, কাজে, বিধানে ও তাকদীরে। এই দুটি ভাবনা নিয়ে যে পাতায় চোখ রাখে, তার পক্ষে হুকুমকে নিছক পরামর্শ, কিংবা সতর্কবাণীকে নিছক আওয়াজ ভাবা কঠিন হয়ে যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "39:3": {
     "sections": [
       {
