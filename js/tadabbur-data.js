@@ -51111,6 +51111,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You were made from dust and set loose to build and travel by Allah's power; let that keep you humble before Him and certain that He can raise you again.",
     "lessonBn": "আল্লাহ আপনাকে মাটি থেকে বানিয়ে গড়ার ও চলার শক্তি দিয়ে পৃথিবীতে ছড়িয়ে দিয়েছেন। এ কথা আপনাকে তাঁর সামনে বিনয়ী রাখুক, আর নিশ্চিত রাখুক যে তিনি আপনাকে আবারও ওঠাতে পারেন।"
+  },
+  "29:59": {
+    "reflectionEn": "The sentence began in the verse before: excellent is the reward of the workers. Then five words say who those workers are, and they name no deed at all. Those who were patient, and who rely upon their Lord. The first verb is finished, as if looking back over what has already been carried: harm from people, the long discipline of worship, a home left behind. The second keeps going, as if facing what has not yet come: tomorrow's provision, the good deed still unfinished. Patience holds what lies behind me; reliance looks down the road ahead. So I ask where mine stand today. Am I bearing what has come, and handing what is coming to Him?",
+    "reflectionBn": "বাক্যটা শুরু হয়েছিল আগের আয়াতে: আমলকারীদের প্রতিদান কতই না উত্তম! তারপর পাঁচটি শব্দ জানিয়ে দেয় সেই আমলকারীরা কারা। আশ্চর্যের ব্যাপার, সেখানে কোনো আমলের নাম নেই। আছে শুধু দুটি অবস্থা: যারা সবর করেছে, আর যারা নিজেদের রবের উপর ভরসা রাখে। প্রথম ক্রিয়াটি অতীতের। যেন পেছনে ফিরে দেখা, কত কিছু বয়ে আসা হয়েছে: মানুষের দেওয়া কষ্ট, ইবাদাতের লম্বা অভ্যাস, ছেড়ে আসা ঘরবাড়ি। দ্বিতীয়টি চলমান। যেন সামনে তাকানো, যা এখনো আসেনি তার দিকে: কালকের রুটি-রুজি, শুরু করে শেষ না করা নেক কাজ। সবর আগলে রাখে পেছনের দিক, তাওয়াক্কুল তাকিয়ে থাকে সামনের পথে। তাই নিজেকে জিজ্ঞেস করি, আজ আমার এ দুটো কোথায় দাঁড়িয়ে? যা এসে গেছে, তা কি বহন করছি? আর যা আসছে, তা কি তাঁর হাতে ছেড়ে দিচ্ছি?",
+    "pointsEn": [
+      "What is my patience actually holding on to right now: a wrong done to me, a duty that tires me, or something I gave up for Allah?",
+      "Where does my reliance on Allah stop: at my income, or does it reach the good deed I keep meaning to finish?",
+      "Which small part of my worship have I let slip because a voice told me it would not matter?",
+      "When I picture the people of Paradise, do I see only their deeds, or also what they endured and whom they leaned on?",
+      "What do I fear will escape me if I hold to what Allah asks, and do I believe that what is apportioned for me will reach me?"
+    ],
+    "pointsBn": [
+      "এ মুহূর্তে আমার সবর আসলে কী আঁকড়ে আছে? আমার উপর হওয়া কোনো অন্যায়, ক্লান্ত করে দেওয়া কোনো দায়িত্ব, নাকি আল্লাহর জন্য ছেড়ে দেওয়া কোনো কিছু?",
+      "আল্লাহর উপর আমার ভরসা কোথায় গিয়ে থেমে যায়? শুধু আয়-রোজগারে, নাকি যে নেক কাজটা শেষ করব বলে ভাবছি, সে পর্যন্তও পৌঁছায়?",
+      "'এটুকু বাদ দিলে কিছু হবে না', মনের এমন কথায় ইবাদাতের কোন ছোট্ট অংশটা আমি ঢিলে করে ফেলেছি?",
+      "জান্নাতবাসীদের কথা ভাবলে আমি কি শুধু তাদের আমল দেখি, নাকি এটাও দেখি যে তারা কী সহ্য করেছে আর কার উপর ভর দিয়েছে?",
+      "আল্লাহ যা চান তা আঁকড়ে থাকলে কী হাতছাড়া হয়ে যাবে বলে আমি ভয় পাই? আমার ভাগে যা লেখা আছে তা আমার কাছে পৌঁছাবেই, এ কথা কি আমি সত্যিই বিশ্বাস করি?"
+    ],
+    "lessonEn": "Carry with patience what has already come to you, and lean on your Lord for what is still to come; these are the two marks of the workers promised Paradise.",
+    "lessonBn": "যা এসে গেছে তা সবরের সঙ্গে বহন করুন, আর যা সামনে আসছে তার জন্য আপনার রবের উপর ভর করুন। জান্নাতের প্রতিশ্রুতি পাওয়া আমলকারীদের চিহ্ন এই দুটোই।"
   }
 };
 

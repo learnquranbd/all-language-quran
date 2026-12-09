@@ -3847,6 +3847,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "29:59": {
+    "sections": [
+      {
+        "h": {
+          "en": "Who the Workers Are",
+          "bn": "আমলকারী কারা"
+        },
+        "p": [
+          {
+            "en": "The sentence starts in the verse before. In 29:58 Allah promises those who believed and did righteous deeds lofty chambers in Paradise with rivers flowing beneath, to abide in forever, and closes: ni'ma ajru l-'amilin, excellent is the reward of the workers. Then come five words: alladhina sabaru wa-'ala rabbihim yatawakkalun, those who were patient and upon their Lord rely. On its own the verse is not a full sentence. It completes the verse before by saying who the workers are.",
+            "bn": "বাক্যটার শুরু আগের আয়াতে। ২৯:৫৮ আয়াতে আল্লাহ ওয়াদা করছেন, যারা ঈমান এনেছে আর নেক আমল করেছে, তাদের তিনি জান্নাতের সুউচ্চ প্রাসাদে জায়গা দেবেন, যার নিচ দিয়ে নদী বয়ে যায়, আর সেখানে তারা চিরকাল থাকবে। আয়াতের শেষ কথা: নি'মা আজরুল আমিলীন, আমলকারীদের প্রতিদান কতই না উত্তম! এরপর আসে পাঁচটি শব্দ: আল্লাযীনা সাবারু ওয়া আলা রাব্বিহিম ইয়াতাওয়াক্কালূন, যারা সবর করেছে আর নিজেদের রবের উপর ভরসা রাখে। একা দাঁড়ালে আয়াতটি পূর্ণ বাক্য হয় না। আমলকারী কারা, সে কথা জানিয়ে সে আগের বাক্যটাকেই পূর্ণ করে।"
+          },
+          {
+            "en": "Al-Qurtubi's whole comment on the verse is one line: He described them, na'atahum, with His words, those who were patient and upon their Lord rely. The five words are a na't, a description attached to the workers just named. The Muyassar reads the two verses as one statement: those gardens are for the believers who were patient. Ibn Kathir's abridged English runs the same way: the chambers reward the good deeds of the believers, those who are patient.",
+            "bn": "এ আয়াতে কুরতুবীর পুরো মন্তব্য একটিমাত্র বাক্য: আল্লাহ তাদের গুণ বর্ণনা করলেন, না'আতাহুম, নিজের এই বাণী দিয়ে, যারা সবর করেছে আর নিজেদের রবের উপর ভরসা রাখে। অর্থাৎ পাঁচটি শব্দ একটি না'ত, এইমাত্র যে আমলকারীদের কথা এল তাদের গুণের বর্ণনা। মুয়াসসার দুই আয়াতকে পড়ে এক বক্তব্য হিসেবে: উল্লিখিত ওই জান্নাতগুলো সেই মুমিনদের জন্য, যারা সবর করেছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও একই পথে চলে: প্রাসাদগুলো মুমিনদের নেক আমলের প্রতিদান, যারা ধৈর্যশীল তাদের।"
+          },
+          {
+            "en": "So the reward of the workers is not tied here to a list of works. The verse names no prayer, no charity, no particular deed. It names two states that mostly live out of sight: holding firm under what comes, and leaning on the Lord for what is needed. It also leaves two questions open, patient under what and relying for what, and the commentators do not all answer them alike.",
+            "bn": "তাহলে আমলকারীদের প্রতিদান এখানে আমলের কোনো তালিকার সঙ্গে বাঁধা হয়নি। আয়াতে নামাযের নাম নেই, সদকার নাম নেই, বিশেষ কোনো আমলেরই নাম নেই। আছে দুটি অবস্থা, যা বেশির ভাগ সময় চোখের আড়ালে থাকে: যা আসে তার নিচে অটল থাকা, আর যা দরকার তার জন্য রবের উপর ভর করা। আয়াত দুটি প্রশ্নও খোলা রেখে দেয়: সবর কীসের উপর, আর ভরসা কীসের জন্য। তাফসীরকারেরা এর উত্তর দেন, তবে সবাই একভাবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb Behind, One Ahead",
+          "bn": "এক ক্রিয়া পেছনে, এক সামনে"
+        },
+        "p": [
+          {
+            "en": "Look at the shape of the five words. Sabaru, they were patient, is a past verb. Yatawakkalun, they rely, is in the imperfect, the form Arabic uses for what is ongoing or habitual. And the Arabic names whom they rely on before the verb itself: wa-'ala rabbihim, and upon their Lord, then yatawakkalun. None of the commentaries read for this verse stops on either feature, so this is our observation of the wording, not a reading drawn from them.",
+            "bn": "পাঁচটি শব্দের গড়নটা লক্ষ করুন। সাবারু, তারা সবর করেছে, অতীত কালের ক্রিয়া। ইয়াতাওয়াক্কালূন, তারা ভরসা রাখে, মুদারি' রূপে, আর আরবিতে এ রূপ বোঝায় চলমান বা অভ্যাসগত কাজ। তা ছাড়া যাঁর উপর ভরসা, আরবি বাক্য ক্রিয়ার আগেই তাঁর নাম আনে: ওয়া আলা রাব্বিহিম, আর নিজেদের রবের উপর, তারপর ইয়াতাওয়াক্কালূন। এ আয়াতের জন্য পড়া কোনো তাফসীরই এ দুই বৈশিষ্ট্যে থামেনি। তাই কথাটা শব্দের গড়ন নিয়ে আমাদের নিজের পর্যবেক্ষণ, তাঁদের কারও ব্যাখ্যা থেকে নেওয়া নয়।"
+          },
+          {
+            "en": "Some of their glosses, though, fall along that line. Al-Baghawi's patience looks back: they did not abandon their religion for any hardship that struck them. At-Tabari's reliance looks forward: they trusted that what had been apportioned to them of provision would not escape them. As-Sa'di's reliance looks forward as well, to a good opinion of Allah that He will bring about and complete the deeds they have resolved on. Patience bears what has come; reliance faces what is still to come.",
+            "bn": "তবে তাঁদের কিছু ব্যাখ্যা ঠিক এই রেখা ধরেই চলে। বাগাভীর সবর পেছনে তাকায়: যে কষ্টই তাদের উপর এসে পড়েছে, তার কারণে তারা দ্বীন ছেড়ে দেয়নি। তাবারীর তাওয়াক্কুল সামনে তাকায়: তাদের আস্থা ছিল, তাদের ভাগে যে রিযক বণ্টন করা আছে তা হাতছাড়া হবে না। সা'দীর তাওয়াক্কুলও সামনের দিকে, আল্লাহর প্রতি সুধারণার দিকে: যে আমলের সংকল্প তারা করেছে, তিনি তা বাস্তবে ঘটাবেন আর পূর্ণ করে দেবেন। সবর বহন করে যা এসে গেছে, আর তাওয়াক্কুল মুখোমুখি হয় যা এখনো আসেনি তার।"
+          },
+          {
+            "en": "The same five Arabic words stand at 16:42, right after 16:41 promises a good settlement in this world to those who emigrated for Allah after they had been wronged. There too they follow a promise, and there too the passage speaks of leaving home for Allah, as 29:56 does here with its call that Allah's earth is spacious. The English translation in this app gives the verb as 'relied' there and 'rely' here, though the Arabic is identical.",
+            "bn": "হুবহু এই পাঁচটি আরবি শব্দ আছে ১৬:৪২ আয়াতেও। তার ঠিক আগে ১৬:৪১ আয়াতের ওয়াদা, যারা জুলুমের শিকার হওয়ার পর আল্লাহর জন্য হিজরত করেছে, দুনিয়াতেই তাদের উত্তম আবাস দেওয়া হবে। সেখানেও শব্দগুলো আসে এক ওয়াদার পরে, আর সেখানেও আশপাশের আয়াতে আল্লাহর জন্য নিজের দেশ ছাড়ার কথা, যেমন এখানে ২৯:৫৬ আয়াত ডাক দেয়: আল্লাহর যমীন প্রশস্ত। এ অ্যাপের ইংরেজি অনুবাদ ক্রিয়াটিকে সেখানে অতীত কালে (relied) আর এখানে বর্তমান কালে (rely) দিয়েছে, যদিও আরবি হুবহু এক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patient Under Which Weight",
+          "bn": "কোন বোঝার নিচে সবর"
+        },
+        "p": [
+          {
+            "en": "Sabaru names patience and stops; it does not say on what. At-Tabari supplies three objects. They were patient under the harm of the idolaters in this world and whatever they used to meet from them; in acting in obedience to Allah and in what pleases Him; and in striving against His enemies. The first looks at pressure from outside, the second at the steady discipline of obedience, and the third at a struggle the first believers faced.",
+            "bn": "সাবারু শব্দটি সবরের কথা বলেই থেমে যায়, কীসের উপর সবর তা বলে না। তাবারী তিনটি ক্ষেত্র জুড়ে দেন। দুনিয়াতে মুশরিকদের দেওয়া কষ্টে, আর তাদের হাতে যা কিছু সইতে হতো তাতে তারা সবর করেছে। আল্লাহর আনুগত্যের আমলে, আর যাতে তিনি সন্তুষ্ট হন তাতে সবর করেছে। আর তাঁর শত্রুদের বিরুদ্ধে জিহাদে সবর করেছে। প্রথমটির চোখ বাইরের চাপের দিকে, দ্বিতীয়টির চোখ আনুগত্যের নিয়মিত অনুশীলনের দিকে, আর তৃতীয়টির চোখ প্রথম যুগের মুমিনদের সামনে আসা এক সংগ্রামের দিকে।"
+          },
+          {
+            "en": "The others take one of these directions, or add another. Al-Baghawi, as noted, reads it as patience under hardships without abandoning the religion. The Muyassar places it on the worship of Allah and holding fast to their religion; as-Sa'di gives the same object, the worship of Allah. Ibn Kathir reads it through the passage's setting: patient on their religion, emigrating to Allah, and parting from family and kin seeking His face.",
+            "bn": "অন্য তাফসীরকারেরা এগুলোর কোনো একটি দিক ধরেন, কিংবা আরেকটি দিক যোগ করেন। বাগাভী, আগেই যেমন এসেছে, একে পড়েন কষ্ট-বিপদে সবর হিসেবে, দ্বীন না ছেড়ে। মুয়াসসার সবরকে রাখে আল্লাহর ইবাদাতে আর নিজেদের দ্বীন আঁকড়ে থাকায়। সা'দীও একই ক্ষেত্রের কথা বলেন: আল্লাহর ইবাদাত। ইবন কাসীর আয়াতটি পড়েন এ অংশের প্রেক্ষাপট দিয়ে: নিজেদের দ্বীনের উপর সবর, আল্লাহর দিকে হিজরত, আর আল্লাহর সন্তুষ্টির আশায় পরিবার-পরিজন ছেড়ে আসা।"
+          },
+          {
+            "en": "None of them argues against the others here, and this article ranks none of them. They simply place the weight in different spots: on what others inflict, on the daily cost of obedience, on the price of leaving home. A reader can ask which of these their own patience is carrying now: a wrong done to them, perhaps, or the plain tiredness of keeping a duty that no one sees.",
+            "bn": "এখানে কেউই অন্যদের বিরুদ্ধে যুক্তি দেননি, আর এ লেখাও তাঁদের কাউকে কারও উপরে রাখছে না। তাঁরা শুধু ভারটা রাখেন ভিন্ন ভিন্ন জায়গায়: অন্যের দেওয়া আঘাতে, আনুগত্যের রোজকার মূল্যে, ঘর ছাড়ার দামে। পাঠক নিজেকে জিজ্ঞেস করতে পারেন, এ মুহূর্তে তাঁর সবর এগুলোর কোনটা বয়ে বেড়াচ্ছে। হয়তো তাঁর উপর হওয়া কোনো অন্যায়। কিংবা এমন কোনো দায়িত্ব টেনে চলার সাদামাটা ক্লান্তি, যা কেউ দেখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaning on the Lord for What",
+          "bn": "রবের উপর ভর, কীসের জন্য"
+        },
+        "p": [
+          {
+            "en": "The second half raises the same question, and at-Tabari answers it most fully. They rely on their Lord in their provision and in striving against their enemies, so they do not shrink back from them, out of confidence that Allah raises His word and weakens the plot of the disbelievers, and that what has been apportioned to them of provision will not escape them. His phrase for weakening the plot is the wording of 8:18, where Allah says He will weaken the plot of the disbelievers.",
+            "bn": "দ্বিতীয় অংশেও একই প্রশ্ন ওঠে, আর তাবারী এর উত্তর দেন সবচেয়ে বিস্তারিতভাবে। তারা রবের উপর ভরসা রাখে রিযকের ব্যাপারে আর শত্রুদের বিরুদ্ধে জিহাদের ব্যাপারে। তাই তারা শত্রুর সামনে থেকে পিছিয়ে আসে না। তাদের আস্থা, আল্লাহ তাঁর বাণীকে উঁচু রাখবেন আর কাফিরদের চক্রান্ত দুর্বল করে দেবেন, আর তাদের ভাগে বণ্টিত রিযক কখনো হাতছাড়া হবে না। চক্রান্ত দুর্বল করার কথাটা তিনি বলেন ৮:১৮ আয়াতের ভাষাতেই, যেখানে আল্লাহ বলেন, তিনি কাফিরদের চক্রান্ত দুর্বল করে দেবেন।"
+          },
+          {
+            "en": "The Muyassar gives the same pair: they depend on Allah in their provision and in striving against their enemies. Ibn Kathir opens it wide: in all their states, in their religion and their world. As-Sa'di narrows it to fi dhalik, in that, meaning the worship on which they are patient. Al-Baghawi glosses the verb and stops: ya'tamidun, they depend. The range runs from provision and danger, through every state of life, to the act of worship itself.",
+            "bn": "মুয়াসসার একই জোড়া দেয়: রিযকের ব্যাপারে আর শত্রুদের বিরুদ্ধে জিহাদের ব্যাপারে তারা আল্লাহর উপর নির্ভর করে। ইবন কাসীর পরিসরটা খুলে দেন: তাদের সব অবস্থায়, দ্বীনে আর দুনিয়ায়। সা'দী একে গুটিয়ে আনেন ফী যালিক, তাতে, এই কথায়, অর্থাৎ যে ইবাদাতে তারা সবর করে সেই ইবাদাতে। বাগাভী ক্রিয়াটির অর্থ বলেই থামেন: ইয়া'তামিদূন, তারা নির্ভর করে। ফলে পরিসরটা রিযক আর বিপদ থেকে শুরু হয়ে জীবনের সব অবস্থা পেরিয়ে ইবাদাতের আমল পর্যন্ত গিয়ে পৌঁছায়।"
+          },
+          {
+            "en": "At-Tabari's words about enemies and striving, like the idolaters in his first gloss, describe the first believers and those who harmed them, as he describes them. They give no licence for any political or military act today, and this article draws none from them. What a reader can carry from them is an inner posture: not shrinking back from what is right, and trusting that what is apportioned will arrive.",
+            "bn": "শত্রু আর জিহাদ নিয়ে তাবারীর কথাগুলো, তাঁর প্রথম ব্যাখ্যার মুশরিকদের মতোই, প্রথম যুগের মুমিনদের আর তাদের যারা কষ্ট দিয়েছিল তাদের বর্ণনা, ঠিক যেভাবে তিনি বর্ণনা করেছেন। আজকের কোনো রাজনৈতিক বা সামরিক পদক্ষেপের অনুমতি এগুলো দেয় না, আর এ লেখাও এগুলো থেকে তেমন কিছু টানে না। পাঠক এখান থেকে যা নিতে পারেন, তা ভেতরের এক অবস্থা: সঠিক পথ থেকে পিছিয়ে না আসা, আর এই আস্থা যে ভাগে যা আছে তা আসবেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A War Inside Worship",
+          "bn": "ইবাদাতের ভেতরের লড়াই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads both halves as worship and then says what each demands. Their patience in worshipping Allah requires spending their effort and their capacity in it, and a great war against Satan, who calls them ila l-ikhlal bi-shay'in min dhalik, to falling short in something of it. The war he describes is fought inside the practice of worship, and the call he names is to let some part go, not necessarily the whole.",
+            "bn": "সা'দী দুই অংশকেই ইবাদাতের কথা হিসেবে পড়েন, তারপর বলেন প্রত্যেকটি কী দাবি করে। আল্লাহর ইবাদাতে তাদের সবর দাবি করে এতে নিজেদের সব চেষ্টা আর সামর্থ্য ঢেলে দেওয়া, আর শয়তানের বিরুদ্ধে এক বড় লড়াই। শয়তান তাদের ডাকে ইলাল ইখলালি বি-শাইয়িন মিন যালিক, অর্থাৎ এর কোনো কিছুতে ত্রুটি করার দিকে। যে লড়াইয়ের কথা তিনি বলেন, তা চলে ইবাদাতের ভেতরেই। আর তাঁর বলা ডাকটা কোনো একটা অংশ ছেড়ে দেওয়ার, পুরোটা ছাড়ার ডাক হওয়া জরুরি নয়।"
+          },
+          {
+            "en": "That makes patience less a matter of one great test than of many small ones. As-Sa'di gives no examples, and a reader can supply their own: the prayer pushed to the edge of its time, the recitation cut short, the remembrance skipped because the day was long. Each is a small instance of the falling short he names. Read this way, the patience the verse praises is the steady refusal to let such pieces fall away, day after day, often with nobody watching.",
+            "bn": "এভাবে দেখলে সবর একটি বড় পরীক্ষার চেয়ে বরং অনেক ছোট ছোট পরীক্ষার ব্যাপার। সা'দী কোনো উদাহরণ দেননি, পাঠক নিজেই তা খুঁজে নিতে পারেন: নামায ঠেলে নেওয়া হলো ওয়াক্তের একেবারে শেষ মাথায়, তিলাওয়াত ছোট হয়ে গেল, দিনটা লম্বা ছিল বলে জিকির বাদ পড়ল। প্রতিটিই তাঁর বলা সেই ত্রুটির ছোট এক নমুনা। এভাবে পড়লে আয়াত যে সবরের প্রশংসা করে, তা হলো এসব টুকরো খসে পড়তে না দেওয়ার অবিচল দৃঢ়তা, দিনের পর দিন, প্রায়ই কারও চোখের আড়ালে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Trusting Him to Finish It",
+          "bn": "শেষ করানোর ভার তাঁর হাতে"
+        },
+        "p": [
+          {
+            "en": "Then the second demand. Their reliance, as-Sa'di says, requires the strength of their dependence on Allah and their good opinion of Him: that He will bring about the deeds they have resolved on, and complete them. Here reliance faces the deed before it is done. Someone resolves to pray at night, to repay a debt, to keep a promise, and cannot know whether the resolve will hold. On as-Sa'di's reading, the believer hands that uncertainty to Allah with a good opinion of Him.",
+            "bn": "এরপর দ্বিতীয় দাবি। সা'দী বলেন, তাদের তাওয়াক্কুল দাবি করে আল্লাহর উপর তাদের নির্ভরতার দৃঢ়তা আর তাঁর প্রতি সুধারণা: যে আমলের সংকল্প তারা করেছে, তিনি তা বাস্তবে ঘটাবেন আর পূর্ণ করে দেবেন। এখানে তাওয়াক্কুলের মুখ আমলের দিকে, আমলটা হয়ে যাওয়ার আগেই। কেউ সংকল্প করে রাতে নামায পড়বে, ঋণ শোধ করবে, কথা রাখবে, অথচ জানে না সংকল্পটা টিকবে কি না। সা'দীর ব্যাখ্যায় মুমিন সেই অনিশ্চয়তা আল্লাহর হাতে তুলে দেয়, তাঁর প্রতি সুধারণা নিয়ে।"
+          },
+          {
+            "en": "Set beside at-Tabari, the difference is clear and worth keeping. For at-Tabari, reliance faces what the believer needs from the world: provision that will not escape them, and firmness before their enemies. For as-Sa'di, it faces what the believer means to do for Allah. Neither cancels the other. Read together, they suggest that the worker of 29:58 leans on the Lord twice over: for the provision that keeps them alive, and for the strength to finish the good they began.",
+            "bn": "তাবারীর পাশে রাখলে পার্থক্যটা পরিষ্কার, আর পার্থক্যটা রেখে দেওয়ার মতো। তাবারীর কাছে তাওয়াক্কুলের মুখ দুনিয়া থেকে মুমিনের যা দরকার তার দিকে: এমন রিযক যা হাতছাড়া হবে না, আর শত্রুর সামনে অটল থাকা। সা'দীর কাছে তার মুখ সেদিকে, আল্লাহর জন্য মুমিন যা করতে চায়। কোনোটি অন্যটিকে বাতিল করে না। দুটো একসঙ্গে পড়লে মনে হয়, ২৯:৫৮ আয়াতের আমলকারী রবের উপর ভর করে দুবার: যে রিযক তাকে বাঁচিয়ে রাখে তার জন্য, আর শুরু করা নেক কাজ শেষ করার শক্তির জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Reliance Is Named Apart",
+          "bn": "তাওয়াক্কুলের আলাদা উল্লেখ কেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then answers a question a careful reader might raise. If reliance is already part of patience, why name it separately? He grants the premise: reliance is included in patience. Yet it is stated explicitly, he says, because it is needed in every act that is commanded and in every leaving that is commanded, and none of these is complete without it. On his account, patience is the whole posture, and reliance is needed at every single point within it.",
+            "bn": "এরপর সা'দী এমন এক প্রশ্নের জবাব দেন, যা মনোযোগী পাঠকের মনে আসতে পারে। তাওয়াক্কুল যদি সবরেরই অংশ হয়, তবে আলাদা করে তার নাম কেন? তিনি মেনে নেন যে তাওয়াক্কুল সবরের ভেতরেই পড়ে। তবু তার নাম স্পষ্ট করে আনা হয়েছে, তিনি বলেন, কারণ যে কাজ করার হুকুম আছে তার প্রতিটিতে, আর যা ছাড়ার হুকুম আছে তার প্রতিটিতে তাওয়াক্কুল লাগে, আর এর কোনোটিই তাওয়াক্কুল ছাড়া পূর্ণ হয় না। তাঁর ব্যাখ্যায় সবর পুরো অবস্থানটা, আর তাওয়াক্কুল লাগে তার প্রতিটি বিন্দুতে।"
+          },
+          {
+            "en": "His pairing of doing and leaving covers the two shapes a command takes. Some commands ask for an act: pray, give, speak the truth. Others ask for an abstention: leave the lie, the unlawful gain, the company that pulls away from Allah. Both are hard to keep, and by as-Sa'di's reading neither is completed without reliance. The five words list patience first and reliance second, but on his account the second runs through the first from start to finish.",
+            "bn": "করা আর ছাড়া, তাঁর এই জোড়ায় হুকুমের দুটি রূপই ধরা পড়ে। কিছু হুকুম কাজ চায়: নামায পড়া, দান করা, সত্য বলা। কিছু হুকুম চায় বিরত থাকা: মিথ্যা থেকে, হারাম উপার্জন থেকে, আর যে সঙ্গ আল্লাহ থেকে দূরে টেনে নেয় তা থেকে। দুটোই টিকিয়ে রাখা কঠিন, আর সা'দীর ব্যাখ্যায় তাওয়াক্কুল ছাড়া কোনোটিই পূর্ণ হয় না। পাঁচটি শব্দে সবর আগে, তাওয়াক্কুল পরে। কিন্তু তাঁর ব্যাখ্যায় দ্বিতীয়টি প্রথমটির ভেতর দিয়ে শুরু থেকে শেষ পর্যন্ত বয়ে চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighing What Is Narrated Here",
+          "bn": "এখানে বর্ণিত কথার ওজন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, after the words those who are patient, relays through Ibn Abi Hatim a report from Abu Malik al-Ash'ari (RA), raised to the Prophet ﷺ, about chambers in Paradise and those they are prepared for. The fetched text gives only Ibn Abi Hatim's chain, with no collection and no grading, and its Arabic and English editions differ in the wording and in one narrator's name. It is mentioned here, and nothing is built on it.",
+            "bn": "'যারা সবর করেছে' কথাটির পর ইবন কাসীর ইবন আবী হাতিমের সূত্রে আবু মালিক আল-আশআরী (রাঃ) থেকে একটি বর্ণনা আনেন, যা নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে। তার বিষয় জান্নাতের প্রাসাদ, আর সেগুলো কাদের জন্য প্রস্তুত। যে পাঠ আমরা পেয়েছি, তাতে শুধু ইবন আবী হাতিমের সনদ আছে, কোনো সংকলনের নাম নেই, মানের কোনো বিচারও নেই। আর আরবি ও ইংরেজি সংস্করণে এর শব্দে এবং একজন বর্ণনাকারীর নামে অমিল আছে। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছুই দাঁড় করানো হচ্ছে না।"
+          },
+          {
+            "en": "None of the tafsirs read for this verse attaches a sound hadith to it, so one sound narration is offered as a general word, not a comment on this verse. Al-Bukhari (6472) records from Ibn 'Abbas (RA) that Allah's Messenger ﷺ said: “Seventy thousand people of my followers will enter Paradise without accounts, and they are those who do not practice Ar-Ruqya and do not see an evil omen in things, and put their trust in their Lord.” Al-Bukhari gives it no separate grading. Its closing Arabic words, wa-'ala rabbihim yatawakkalun, are the second half of this verse exactly.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। তাই একটি সহীহ বর্ণনা এখানে রাখা হলো সাধারণ কথা হিসেবে, এ আয়াতের ব্যাখ্যা হিসেবে নয়। বুখারী (৬৪৭২) ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: “আমার উম্মতের সত্তর হাজার মানুষ বিনা হিসাবে জান্নাতে প্রবেশ করবে। তারা সেই লোক, যারা ঝাড়ফুঁক চায় না, কোনো কিছুকে অশুভ লক্ষণ মনে করে না, আর নিজেদের রবের উপর ভরসা রাখে।” (আমাদের অনুবাদ)। বুখারী আলাদা করে এর কোনো মান উল্লেখ করেননি। হাদীসটির শেষ আরবি শব্দগুলো, ওয়া আলা রাব্বিহিম ইয়াতাওয়াক্কালূন, হুবহু এ আয়াতের দ্বিতীয় অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Into the Verse of Provision",
+          "bn": "রিযকের আয়াতের দিকে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's last clause, that what was apportioned to them of provision will not escape them, opens straight onto the next verse. 29:60 speaks of how many a creature carries not its own provision, and says that Allah provides for it and for you. Ma'arif al-Qur'an, on 29:58 and 29:59, likewise turns here to the emigrant's worry about sustenance in a strange land, and says the next verses answer it. The reliance named in this verse finds its grounds in the verse that follows.",
+            "bn": "তাবারীর শেষ কথাটি, তাদের ভাগে বণ্টিত রিযক তাদের হাতছাড়া হবে না, সোজা পরের আয়াতের দরজা খুলে দেয়। ২৯:৬০ আয়াত বলে, কত প্রাণী আছে যারা নিজের রিযক বয়ে বেড়ায় না, আল্লাহই তাদের রিযক দেন, আর তোমাদেরও। মাআরিফুল কুরআনও ২৯:৫৮ ও ২৯:৫৯ আয়াতের আলোচনায় এখানে এসে বিদেশ-বিভুঁইয়ে মুহাজিরের জীবিকার দুশ্চিন্তার দিকে ফেরে, আর বলে পরের আয়াতগুলো এর জবাব দেয়। এ আয়াতে যে তাওয়াক্কুলের নাম এল, তার ভিত্তি মেলে ঠিক পরের আয়াতেই।"
+          },
+          {
+            "en": "So the five words leave the reader with two questions rather than an answer. What is my patience holding on to: a wrong done to me, the daily cost of obedience, or something given up for Allah? And how far does my reliance reach: only to provision, or also to the good deed I have resolved on and fear I will not finish? The workers of 29:58 are known by both. Their reward, the verse before has already said, is excellent.",
+            "bn": "তাই পাঁচটি শব্দ পাঠকের হাতে কোনো উত্তর না দিয়ে দুটি প্রশ্ন রেখে যায়। আমার সবর কী আঁকড়ে আছে: আমার উপর হওয়া কোনো অন্যায়, আনুগত্যের রোজকার মূল্য, নাকি আল্লাহর জন্য ছেড়ে দেওয়া কিছু? আর আমার তাওয়াক্কুল কত দূর পৌঁছায়: শুধু রিযক পর্যন্ত, নাকি সেই নেক কাজ পর্যন্তও, যার সংকল্প করেছি অথচ শেষ করতে পারব কি না সে ভয় থাকে? ২৯:৫৮ আয়াতের আমলকারীদের চেনা যায় এ দুটো দিয়েই। আর তাদের প্রতিদান যে কতই না উত্তম, তা আগের আয়াতই বলে দিয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "29:60": {
     "sections": [
       {
