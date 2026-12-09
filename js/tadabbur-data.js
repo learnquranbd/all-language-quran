@@ -45977,6 +45977,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Bring your need honestly, admit how little you have to offer, and ask freely of the One who rewards the generous; then measure generously for others who come with little.",
     "lessonBn": "নিজের প্রয়োজনের কথা সততার সঙ্গে বলুন, আপনার পুঁজি যে সামান্য তা স্বীকার করুন, আর যিনি দানশীলদের প্রতিদান দেন তাঁর কাছে নিঃসংকোচে চান। তারপর অল্প নিয়ে যে আপনার কাছে আসে, তাকে উদার হাতে মেপে দিন।"
+  },
+  "12:99": {
+    "reflectionEn": "The brothers who once left with a secret now come back with the whole household. The boy they sold into a caravan now holds office in this land. The first thing he does is not to take his seat above them. He draws his parents in to himself. Then he tells them to enter Egypt safe, and even that he ties to Allah's will, though the doors stand open for them already. Rank did not change his order of things: parents first, and every security named as Allah's gift, not his own. So I ask what I do on the day things finally go my way. Whom do I draw close first? And do I still say in sha'a llah once I feel I hold the keys?",
+    "reflectionBn": "যে ভাইয়েরা একদিন একটা গোপন কথা বুকে নিয়ে ফিরে গিয়েছিল, তারা এবার এল ঘরের সবাইকে সঙ্গে নিয়ে। যে ছেলেকে তারা কাফেলার হাতে বেচে দিয়েছিল, সে আজ এ দেশের বড় পদে বসা। তার প্রথম কাজ কিন্তু উঁচু আসনে গিয়ে বসা নয়। সে বাবা-মাকে টেনে নেয় নিজের বুকের কাছে। তারপর বলে, নিরাপদে মিসরে প্রবেশ করুন, আর এ কথাটুকুও সে আল্লাহর ইচ্ছার সঙ্গে বেঁধে দেয়, যদিও দরজা তাদের জন্য আগেই খোলা। পদমর্যাদা তার অগ্রাধিকার বদলায়নি: আগে বাবা-মা, আর যত নিরাপত্তা, সবই আল্লাহর দান, নিজের নয়। তাই নিজেকে জিজ্ঞেস করি, যেদিন সবকিছু শেষ পর্যন্ত আমার মনমতো হয়, সেদিন আমি কী করি? সবার আগে কাকে কাছে টানি? আর চাবি হাতে এসে গেছে মনে হলেও কি এখনো ইনশাআল্লাহ বলি?",
+    "pointsEn": [
+      "When something I waited years for finally arrives, who is the first person I turn towards?",
+      "As my position has grown, do my parents, or those who stood in their place for me, feel closer to me or further away?",
+      "Where have I stopped saying in sha'a llah because a matter already looks settled and in my hands?",
+      "When I give someone safety or relief, do I present it as my favour or as Allah's?",
+      "Whom could I welcome this week so that they feel safe with me, not merely received?"
+    ],
+    "pointsBn": [
+      "বছরের পর বছর যার অপেক্ষায় ছিলাম, তা যখন শেষমেশ হাতে আসে, তখন সবার আগে আমি কার দিকে ফিরি?",
+      "আমার পদ আর অবস্থান যত বেড়েছে, বাবা-মা কিংবা যাঁরা আমার জন্য তাঁদের জায়গায় দাঁড়িয়েছিলেন, তাঁরা কি আমার আরও কাছে এসেছেন, নাকি দূরে সরে গেছেন?",
+      "কোন কাজে আমি ইনশাআল্লাহ বলা ছেড়ে দিয়েছি, শুধু এ কারণে যে ব্যাপারটা মনে হচ্ছে পাকা আর আমার হাতের মুঠোয়?",
+      "কাউকে নিরাপত্তা বা স্বস্তি দিলে আমি কি সেটাকে নিজের দয়া বলে দেখাই, নাকি আল্লাহর দান বলে?",
+      "এ সপ্তাহে কাকে এমনভাবে বরণ করতে পারি, যাতে সে শুধু আপ্যায়ন নয়, আমার কাছে নিরাপদও বোধ করে?"
+    ],
+    "lessonEn": "Honour your parents most when you are strongest, and even when a matter already seems settled in your hands, tie it to Allah's will.",
+    "lessonBn": "যখন আপনি সবচেয়ে ক্ষমতাবান, তখনই বাবা-মাকে সবচেয়ে বেশি সম্মান দিন, আর কোনো ব্যাপার হাতের মুঠোয় পাকা মনে হলেও তা আল্লাহর ইচ্ছার সঙ্গে বেঁধে রাখুন।"
   }
 };
 

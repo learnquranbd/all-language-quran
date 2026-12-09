@@ -7527,6 +7527,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:99": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Whole Household Arrives",
+          "bn": "গোটা পরিবার এসে পৌঁছাল"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma dakhalu 'ala Yusufa awa ilayhi abawayhi wa qala udkhulu Misra in sha'a llahu aminin: and when they entered upon Yusuf, he took his parents to himself and said, Enter Egypt, if Allah wills, safe. Fourteen Arabic words close a journey that began with a command in 12:93, bring me your family all together, and passed through Ya'qub's (AS) promise in 12:98 to ask his Lord to forgive his sons. At-Tabari names who came: Ya'qub, his sons and their families.",
+            "bn": "ফালাম্মা দাখালূ আলা ইউসুফা আওয়া ইলাইহি আবাওয়াইহি ওয়া কালাদখুলূ মিসরা ইন শা-আল্লাহু আমিনীন: তারা যখন ইউসুফের কাছে প্রবেশ করল, তিনি পিতা-মাতাকে নিজের কাছে টেনে নিলেন এবং বললেন, আল্লাহ চাইলে নিরাপদে মিসরে প্রবেশ করুন। আরবিতে চৌদ্দটি শব্দ। এতে শেষ হয় এক যাত্রা, যার শুরু ১২:৯৩ আয়াতের আদেশে: তোমাদের পরিবারের সবাইকে আমার কাছে নিয়ে এসো। পথে পড়ে ১২:৯৮ আয়াত, যেখানে ইয়াকুব (আঃ) ছেলেদের জন্য রবের কাছে মাগফিরাত চাওয়ার ওয়াদা করেন। কারা এসেছিল, তাবারী তা জানিয়ে দেন: ইয়াকুব, তাঁর ছেলেরা আর তাদের পরিবার-পরিজন।"
+          },
+          {
+            "en": "Ibn Kathir sets the scene before the words. When Yusuf (AS) was told they were near, he went out to meet them, and the king ordered his commanders and the leading people to go out with him to receive Allah's prophet Ya'qub. He adds that it is said the king himself came out as well, and calls that the likelier account. The Muyassar keeps to the bare line: Ya'qub and his family set out for Egypt seeking Yusuf, and when they reached him he drew his parents to himself.",
+            "bn": "শব্দগুলোর আগে ইবন কাসীর দৃশ্যটা সাজিয়ে দেন। ইউসুফ (আঃ) যখন খবর পেলেন তারা কাছে এসে গেছে, তিনি তাদের এগিয়ে আনতে বেরিয়ে পড়লেন। বাদশাহ তাঁর আমির আর গণ্যমান্য লোকদের হুকুম দিলেন, তারাও যেন তাঁর সঙ্গে গিয়ে আল্লাহর নবী ইয়াকুবকে বরণ করে। ইবন কাসীর আরও বলেন, কথিত আছে বাদশাহ নিজেও বেরিয়েছিলেন, আর তাঁর মতে এটাই বেশি সম্ভাব্য। মুয়াসসার শুধু মূল কথাটুকু রাখে: ইয়াকুব ও তাঁর পরিবার ইউসুফের উদ্দেশে মিসরের পথে বের হলেন, আর তাঁর কাছে পৌঁছালে তিনি পিতা-মাতাকে নিজের কাছে টেনে নিলেন।"
+          },
+          {
+            "en": "Older reports fill the scene with numbers, and none is raised to the Prophet ﷺ. At-Tabari carries from Hajjaj, who says only that it reached him, that Yusuf and the king went out with 4,000, and from Farqad as-Sabakhi, a Successor, an account of Ya'qub walking with a son and of a greeting between father and son. Al-Qurtubi has Yusuf send 200 mounts with the bearer of good news, under it is said. Ma'arif al-Qur'an numbers the family at 72 by one narration, 93 by another. Nothing below rests on these reports.",
+            "bn": "পুরোনো কিছু বর্ণনা দৃশ্যটাকে সংখ্যায় ভরে দেয়, তবে কোনোটাই নবী ﷺ পর্যন্ত পৌঁছায় না। তাবারী হাজ্জাজ থেকে আনেন, যিনি শুধু বলেন কথাটা তাঁর কানে এসেছে, যে ইউসুফ আর বাদশাহ ৪,০০০ জন নিয়ে বেরিয়েছিলেন। তাবিঈ ফারকাদ আস-সাবাখী থেকে আনেন এক ছেলের সঙ্গে ইয়াকুবের হেঁটে আসা আর পিতা-পুত্রের সালাম বিনিময়ের এক বিবরণ। কুরতুবী 'বলা হয়' বলে আনেন, ইউসুফ সুসংবাদবাহকের সঙ্গে ২০০ সওয়ারি পাঠিয়েছিলেন। মাআরিফুল কুরআন জানায়, একটি বর্ণনায় পরিবারের লোক ছিল ৭২ জন, আরেকটি বর্ণনায় ৯৩। নিচের কোনো কথা এসব বর্ণনার উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Awa: Gathered In and Sheltered",
+          "bn": "আওয়া: বুকে টানা, আশ্রয়ে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "The verb awa carries the verse. At-Tabari glosses it as damma ilayhi, he gathered them to himself, and al-Baghawi, al-Qurtubi and the Muyassar use the same word. As-Sa'di fills it out: he drew the two of them close, singled them out with nearness to himself, and showed them dutifulness, honour, reverence and esteem in great measure. Read with his gloss, the man of rank, once his family stood before him, turns first to his father and mother, before any formal reception.",
+            "bn": "আয়াতের ভার বহন করছে আওয়া ক্রিয়াটি। তাবারী এর অর্থ করেন দাম্মা ইলাইহি, অর্থাৎ নিজের সঙ্গে জড়িয়ে নিলেন। বাগাভী, কুরতুবী আর মুয়াসসারও একই শব্দ ব্যবহার করেন। সা'দী ব্যাখ্যাটা আরও ভরাট করেন: তিনি দুজনকে কাছে টেনে নিলেন, নিজের নৈকট্যে তাঁদের আলাদা করে রাখলেন, আর তাঁদের প্রতি দেখালেন বিপুল সদাচার, সম্মান, শ্রদ্ধা আর মর্যাদা। তাঁর ব্যাখ্যা ধরে পড়লে দেখা যায়, পরিবার সামনে এসে দাঁড়াতেই উঁচু পদের মানুষটি আনুষ্ঠানিক অভ্যর্থনার আগে সবার আগে ফেরেন বাবা-মায়ের দিকে।"
+          },
+          {
+            "en": "Ibn Kathir hears a place in the verb. Iwa', he says, happens in a dwelling, as in 12:69, when the brothers came in and Yusuf took his brother to himself. He also cites a hadith phrase built on the verb without naming its source, so it is only noted here. Al-Qurtubi also puts the scene indoors: they entered upon him means a palace he had there. Ma'arif al-Qur'an has the family enter Yusuf's home, where he lodged his parents with him.",
+            "bn": "ইবন কাসীর এ ক্রিয়ার ভেতরে একটা জায়গার আভাস পান। তাঁর মতে ঈওয়া ঘটে ঘরের ভেতরে। প্রমাণ হিসেবে তিনি দেখান ১২:৬৯ আয়াত, যেখানে ভাইয়েরা ঢুকলে ইউসুফ নিজের ভাইকে কাছে টেনে নিয়েছিলেন, সেখানেও একই ক্রিয়া। এ ক্রিয়া দিয়ে গড়া একটি হাদীসের বাক্যও তিনি আনেন, তবে উৎস না বলে, তাই এখানে শুধু তার উল্লেখটুকু থাকল। কুরতুবীও দৃশ্যটা ঘরের ভেতরে রাখেন: তাঁর মতে তাঁর কাছে প্রবেশ করল মানে সেখানে তাঁর যে প্রাসাদ ছিল, তাতে। মাআরিফুল কুরআনের বর্ণনায় পরিবার মিসরে পৌঁছে ইউসুফের বাড়িতে ঢোকে, আর তিনি পিতা-মাতাকে নিজের কাছে থাকার জায়গা দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told to Enter After Entering",
+          "bn": "ঢোকার পর ঢোকার আহ্বান"
+        },
+        "p": [
+          {
+            "en": "The commentators see a difficulty and say so. At-Tabari puts it as a question: how could Yusuf tell them to enter Egypt after they had entered it, when Allah reports that he said this once they had come in upon him and he had gathered his parents to himself? Ibn Kathir writes that the words troubled many commentators. Al-Baghawi raises the same objection and adds a second: why make the entry depend on Allah's will once it had already happened? Three answers come back, and this page settles none of them.",
+            "bn": "মুফাসসিরেরা জটটা লক্ষ করেন এবং খোলাখুলি বলেন। তাবারী প্রশ্নের আকারে তোলেন: আল্লাহ জানাচ্ছেন, তারা ইউসুফের কাছে প্রবেশ করার পর আর তিনি পিতা-মাতাকে কাছে টেনে নেওয়ার পর এ কথা বলেছেন। তাহলে মিসরে ঢুকে পড়ার পর তিনি কীভাবে বলেন, মিসরে প্রবেশ করুন? ইবন কাসীর লেখেন, কথাটা অনেক মুফাসসিরকে ভাবিয়েছে। বাগাভীও একই আপত্তি তোলেন, সঙ্গে আরেকটি: প্রবেশ যখন ঘটেই গেছে, তখন তাকে আল্লাহর ইচ্ছার শর্তে বাঁধা কেন? উত্তর এসেছে তিনটি, আর এ লেখা কোনোটির পক্ষে রায় দেয় না।"
+          },
+          {
+            "en": "The first is as-Suddi's. In his report at at-Tabari, when the family drew near, Yusuf spoke to the king above him, and he went out with the rulers to receive them. At-Tabari reads the view this way: Yusuf met his father before he entered Egypt, to honour him, took him to himself, and only then told him and those with him to enter. At-Tabari chooses it because that is what the plain wording gives. Al-Baghawi gives the same answer first: Yusuf said it when he met them, before they entered Egypt.",
+            "bn": "প্রথম উত্তর সুদ্দীর। তাবারীর আনা তাঁর বর্ণনায়, পরিবার কাছে এলে ইউসুফ তাঁর উপরের বাদশাহর সঙ্গে কথা বলেন, আর তিনি শাসকদের সঙ্গে নিয়ে তাদের বরণ করতে বেরিয়ে আসেন। তাবারী মতটা বোঝান এভাবে: মিসরে ঢোকার আগেই ইউসুফ সম্মান জানাতে পিতাকে এগিয়ে আনেন, তাঁকে কাছে টেনে নেন, তারপর তাঁকে আর সঙ্গীদের বলেন প্রবেশ করুন। তাবারী এ মতই বেছে নেন, কারণ আয়াতের বাহ্যিক ভাষা এটাই দেয়। বাগাভীও প্রথমে এ উত্তরটি দেন: ইউসুফ কথাটা বলেছিলেন তাদের এগিয়ে আনার সময়, মিসরে ঢোকার আগে।"
+          },
+          {
+            "en": "The second is Ibn Jurayj's, also at at-Tabari: in sha'a llah belongs to Ya'qub's sentence in 12:98, I will ask my Lord to forgive you, if Allah wills, with other words of the Qur'an standing between. An-Nahhas, quoted by al-Qurtubi, gives the motive: Ibn Jurayj took it that they had already entered Egypt. At-Tabari rejects the reading. Nothing proves it, he says, and nothing in Allah's Book may be moved forward or back from its place without clear proof. Ibn Kathir records that rejection and says at-Tabari did well.",
+            "bn": "দ্বিতীয় উত্তর ইবন জুরাইজের, এটিও তাবারীতে আছে। তাঁর মতে ইন শা-আল্লাহ অংশটি ১২:৯৮ আয়াতে ইয়াকুবের বাক্যের সঙ্গে যুক্ত: আমি আমার রবের কাছে তোমাদের জন্য মাগফিরাত চাইব, ইন শা-আল্লাহ। মাঝখানে কুরআনের অন্য কথা এসে পড়েছে। কুরতুবীর উদ্ধৃতিতে নাহহাস কারণটা খুলে বলেন: ইবন জুরাইজ ধরে নিয়েছিলেন, তারা আগেই মিসরে ঢুকে গেছে। তাবারী এ পাঠ নাকচ করেন। তাঁর কথা, এর পক্ষে কোনো প্রমাণ নেই, আর স্পষ্ট দলিল ছাড়া আল্লাহর কিতাবের কোনো অংশ তার জায়গা থেকে আগে-পিছে সরানো চলে না। ইবন কাসীর এ নাকচের কথা উল্লেখ করে বলেন, তাবারী ভালো করেছেন।"
+          },
+          {
+            "en": "The third is Ibn Kathir's own. He finds as-Suddi's view open to question too, since iwa' happens in a dwelling, not on the road. What prevents, he asks, that Yusuf said it after they had come in and he had sheltered them, enter Egypt meaning settle in Egypt? So the commentators stand three ways: words spoken before the gates, a phrase displaced from 12:98, or a call to make Egypt home. The question stays open.",
+            "bn": "তৃতীয় উত্তর ইবন কাসীরের নিজের। সুদ্দীর মতটিও তাঁর কাছে প্রশ্নসাপেক্ষ, কারণ ঈওয়া ঘটে ঘরে, পথে নয়। তিনি প্রশ্ন রাখেন, এমন হতে বাধা কোথায় যে তারা ঢুকে পড়ার আর তিনি তাদের আশ্রয় দেওয়ার পরই কথাটা বলেছিলেন? তখন মিসরে প্রবেশ করুন কথার ভেতরে থাকে মিসরে বসবাস করুন অর্থ। তাহলে মুফাসসিরদের অবস্থান তিনটি। কারও মতে কথাটা বলা হয়েছিল শহরের ফটকের বাইরে, কারও মতে অংশটি ১২:৯৮ থেকে সরে এসেছে, কারও মতে এটি মিসরকে ঘর বানানোর আহ্বান। প্রশ্নটা খোলাই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Allah Wills, at the Gate",
+          "bn": "দরজায় দাঁড়িয়ে ইনশাআল্লাহ"
+        },
+        "p": [
+          {
+            "en": "Whatever the order of the words, in sha'a llah stands inside Yusuf's sentence, and the commentators ask what it conditions. Al-Qurtubi gives the simplest answer, under it is said: he said it for blessing and to make the matter firm. Al-Baghawi ties it to the safety, not the entry: before Yusuf, people entered Egypt only with a pass from its kings, and the condition governs being safe from that. He sets beside it 48:27: you will enter the Sacred Mosque, if Allah wills, safe.",
+            "bn": "শব্দের ক্রম যেভাবেই ধরা হোক, ইন শা-আল্লাহ রয়েছে ইউসুফের বাক্যের ভেতরেই। মুফাসসিরেরা তাই জানতে চান, এটি কিসের শর্ত। কুরতুবী 'বলা হয়' বলে সবচেয়ে সহজ উত্তরটি দেন: তিনি কথাটা বলেছিলেন বরকতের জন্য আর বিষয়টিকে পাকা করতে। বাগাভী শর্তটিকে প্রবেশের সঙ্গে নয়, নিরাপত্তার সঙ্গে জোড়েন। ইউসুফের আগে সেখানকার রাজাদের অনুমতিপত্র ছাড়া কেউ মিসরে ঢুকতে পারত না, আর শর্তটি সেই অনুমতিপত্রের দায় থেকে নিরাপদ থাকার। পাশে তিনি রাখেন ৪৮:২৭ আয়াত, যেখানে মুমিনদের বলা হয়েছে, আল্লাহ চাইলে তোমরা নিরাপদে মসজিদুল হারামে প্রবেশ করবে।"
+          },
+          {
+            "en": "Al-Qurtubi has a version close to al-Baghawi's: safe from famine, or safe from Pharaoh, since they entered the land only with his pass. Al-Baghawi then records one more reading, that in here means idh, since: enter, since Allah has willed it. He compares 3:139, you will be uppermost if you are believers, which he takes as since you are believers. None of these readings turns the phrase into doubt about an arrival already under way; each names whose will stood behind it.",
+            "bn": "কুরতুবীর একটি ব্যাখ্যা বাগাভীর কাছাকাছি: দুর্ভিক্ষ থেকে নিরাপদ, অথবা ফিরআউন থেকে নিরাপদ, কারণ তার অনুমতিপত্র ছাড়া তারা ও দেশে ঢুকতে পারত না। বাগাভী আরেকটি পাঠও লিখে রাখেন: এখানে ইন মানে ইয, অর্থাৎ যেহেতু। তখন অর্থ দাঁড়ায়, প্রবেশ করুন, যেহেতু আল্লাহ তা চেয়েছেন। তুলনায় তিনি আনেন ৩:১৩৯ আয়াত, তোমরাই বিজয়ী হবে যদি মুমিন হও, আর সেখানেও অর্থ করেন যেহেতু তোমরা মুমিন। এর কোনো পাঠই বাক্যটিকে চলমান আগমন নিয়ে সংশয়ে পরিণত করে না। প্রতিটি পাঠ শুধু দেখায়, এর পেছনে কার ইচ্ছা কাজ করছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Aminin: Safe From What?",
+          "bn": "আমিনীন: কিসের থেকে নিরাপদ?"
+        },
+        "p": [
+          {
+            "en": "Aminin, safe, is the verse's last word, and the commentators supply its object differently. At-Tabari: safe from the drought and famine you suffered in your desert home. Ibn Kathir: from the hardship and famine you were in. The Muyassar gives a narrow and a wide object together: safe from hardship and famine, and from everything hateful. As-Sa'di keeps it wide, safe from all things hateful and feared, and pictures them entering in that glad state, with toil and a hard living gone and happiness in their place.",
+            "bn": "আমিনীন, অর্থাৎ নিরাপদ, আয়াতের শেষ শব্দ। কিসের থেকে নিরাপদ, মুফাসসিরেরা তা ভিন্ন ভিন্নভাবে পূরণ করেন। তাবারীর মতে, মরু অঞ্চলে যে খরা আর দুর্ভিক্ষে তোমরা ছিলে, তা থেকে। ইবন কাসীরের মতে, যে কষ্ট আর দুর্ভিক্ষে তোমরা ছিলে, তা থেকে। মুয়াসসার সংকীর্ণ আর প্রশস্ত দুই অর্থই একসঙ্গে রাখে: কষ্ট ও দুর্ভিক্ষ থেকে, আর সব অপ্রীতিকর জিনিস থেকে। সা'দী অর্থটা প্রশস্তই রাখেন: সব অপছন্দনীয় আর ভীতিকর জিনিস থেকে। তাঁর চোখে তারা প্রবেশ করে খুশির হালে, ক্লান্তি আর টানাটানির জীবন পেছনে ফেলে, আনন্দ নিয়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads it another way: they were to enter by Allah's will without fear or restriction, free of the usual restrictions placed on travellers who enter another country. That sits close to al-Baghawi's pass and al-Qurtubi's word on Pharaoh. So the word is read as relief from hunger, freedom from every fear, or release from a stranger's restrictions. The readings differ in scope without excluding each other, but each belongs to the scholar who gives it.",
+            "bn": "মাআরিফুল কুরআন শব্দটিকে আরেক দিকে নেয়: আল্লাহর ইচ্ছায় তারা প্রবেশ করবে ভয় আর বাধা ছাড়া, ভিনদেশে ঢোকা মুসাফিরদের উপর সাধারণত যে বিধিনিষেধ থাকে, তা থেকে মুক্ত হয়ে। এ ব্যাখ্যা বাগাভীর অনুমতিপত্র আর ফিরআউন নিয়ে কুরতুবীর কথার কাছাকাছি। ফলে শব্দটির পাঠ দাঁড়ায় তিনটি: ক্ষুধা থেকে স্বস্তি, সব ভয় থেকে মুক্তি, কিংবা পরদেশির বিধিনিষেধ থেকে ছাড়। পাঠগুলোর পরিসর আলাদা, একটি আরেকটিকে বাদ দেয় না। তবে প্রতিটি পাঠ যে আলেমের, তাঁর নামেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Years Like Yusuf's",
+          "bn": "ইউসুফের সাত বছরের মতো"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir adds a report under it is said, and closes it with Allah knows best: that Allah lifted the remaining years of drought from the people of Egypt by the blessing of Ya'qub's arrival. He compares it with the drought the Prophet ﷺ prayed for against the people of Makka, which was lifted after they humbled themselves, sought his intercession and sent Abu Sufyan, and he prayed for them. The Egyptian half of this has no named source. The Makkan half can be checked.",
+            "bn": "ইবন কাসীর 'বলা হয়' বলে একটি বর্ণনা যোগ করেন, আর শেষ করেন আল্লাহই ভালো জানেন বলে: ইয়াকুবের আগমনের বরকতে আল্লাহ মিসরবাসীর উপর থেকে খরার বাকি বছরগুলো তুলে নিয়েছিলেন। তুলনায় তিনি আনেন মক্কার সেই খরার কথা, যা নবী ﷺ মক্কাবাসীর বিরুদ্ধে দোয়া করে চেয়েছিলেন। পরে তারা নত হয়ে তাঁর সুপারিশ চায়, আবূ সুফিয়ানকে পাঠায়, আর তিনি তাদের জন্য দোয়া করলে খরা উঠে যায়। এর মিসরের অংশের কোনো উৎসের নাম নেই। মক্কার অংশটি যাচাই করা যায়।"
+          },
+          {
+            "en": "Sahih al-Bukhari 4824 carries it from 'Abdullah. When the Messenger of Allah ﷺ saw Quraysh standing against him, he said, \"O Allah! Help me against them by afflicting them with seven years of famine similar to the seven years (of famine) of Joseph.\" A year of drought followed. Then Abu Sufyan came and said, \"O Muhammad! Your people are on the verge of destruction! Please invoke Allah to relieve them.\" So the Prophet ﷺ invoked Allah for them. Al-Bukhari places it in his Sahih and adds no further grading.",
+            "bn": "সহীহ বুখারীর ৪৮২৪ নম্বর হাদীসে আবদুল্লাহ (রাঃ) বর্ণনা করেন: কুরাইশদের বিরোধিতায় অনড় দেখে রাসূলুল্লাহ ﷺ বললেন, \"হে আল্লাহ, ইউসুফের সাতটি বছরের মতো সাতটি বছর দিয়ে তাদের বিরুদ্ধে আমাকে সাহায্য করুন।\" (আমাদের অনুবাদ) এরপর এল এক বছরের খরা। তখন আবূ সুফিয়ান এসে বলল, \"হে মুহাম্মাদ, আপনার কওম তো ধ্বংস হয়ে গেল, আল্লাহর কাছে দোয়া করুন যেন তিনি তাদের থেকে এ বিপদ সরিয়ে দেন।\" (আমাদের অনুবাদ) তখন নবী ﷺ তাদের জন্য দোয়া করলেন। বুখারী হাদীসটি তাঁর সহীহ গ্রন্থে এনেছেন, আলাদা কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "None of the commentators fetched attaches this narration to 12:99; Ibn Kathir uses it only as a parallel. It tells of one episode with one tribe, and licenses nothing against any people or person today. It shows only that Yusuf's seven years served the Prophet ﷺ as a known measure of hardship, and that relief followed his prayer. Whether Egypt's famine ended early remains where Ibn Kathir left it: it is said.",
+            "bn": "যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ হাদীসকে ১২:৯৯ আয়াতের সঙ্গে যুক্ত করেনি। ইবন কাসীর এটি এনেছেন কেবল তুলনা হিসেবে। এতে আছে এক গোত্রের সঙ্গে ঘটা একটি ঘটনার কথা, আর আজকের কোনো জাতি বা মানুষের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। এটুকুই বোঝা যায় যে নবী ﷺ-এর কাছে ইউসুফের সাতটি বছর ছিল কষ্টের এক পরিচিত মাপকাঠি, আর তাঁর দোয়ার পরেই স্বস্তি এসেছিল। মিসরের দুর্ভিক্ষ আগেভাগে শেষ হয়েছিল কি না, সে প্রশ্ন থাকে যেখানে ইবন কাসীর রেখেছেন: বলা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mother, Aunt, or Mother Restored",
+          "bn": "মা, খালা, নাকি ফিরে পাওয়া মা"
+        },
+        "p": [
+          {
+            "en": "Abawayhi, his parents, opens the widest disagreement. Ibn Ishaq, at at-Tabari, says: his father and his mother. At-Tabari prefers this because it is how people commonly use the word, unless proof that must be accepted shows that Yusuf's mother had died before. Ibn Kathir quotes him: no evidence has been established for her death, and the plain sense of the Qur'an indicates she was alive. He calls it the supported view, the one the context points to. Al-Baghawi reports the same from al-Hasan.",
+            "bn": "আবাওয়াইহি, অর্থাৎ তাঁর পিতা-মাতা, শব্দটি নিয়েই মতভেদ সবচেয়ে বড়। তাবারীর আনা বর্ণনায় ইবন ইসহাক বলেন: তাঁর বাবা আর তাঁর মা। তাবারী এ মতকে অগ্রাধিকার দেন, কারণ মানুষ শব্দটি সাধারণত এ অর্থেই বলে। তবে যদি মেনে নিতে বাধ্য করে এমন দলিলে প্রমাণ হয় যে ইউসুফের মা আগেই মারা গিয়েছিলেন, তাহলে ভিন্ন কথা। ইবন কাসীর তাঁকে উদ্ধৃত করেন: তাঁর মৃত্যুর পক্ষে কোনো প্রমাণ দাঁড়ায়নি, আর কুরআনের বাহ্যিক অর্থ বলে তিনি জীবিত ছিলেন। ইবন কাসীর একে সমর্থিত মত বলেন, প্রসঙ্গ যার দিকে ইঙ্গিত করে। বাগাভীও হাসান থেকে একই মত আনেন।"
+          },
+          {
+            "en": "As-Suddi, at at-Tabari, says: his father and his maternal aunt. Ibn Kathir names 'Abd ar-Rahman ibn Zayd ibn Aslam with him, saying the mother had died long before. At-Tabari explains that those who held this said Ya'qub had married her sister after her. Al-Baghawi says most commentators held it, naming the aunt Liya and the mother Rahil, who died in childbirth with Binyamin. Al-Qurtubi gives father and aunt as well, with the mother dying when Binyamin was born.",
+            "bn": "তাবারীর আনা বর্ণনায় সুদ্দী বলেন: তাঁর বাবা আর তাঁর খালা। ইবন কাসীর তাঁর সঙ্গে আবদুর রহমান ইবন যায়দ ইবন আসলামের নামও বলেন, আর জানান মা অনেক আগেই মারা গিয়েছিলেন। তাবারী ব্যাখ্যা করেন, এ মতের লোকেরা বলতেন, স্ত্রীর মৃত্যুর পর ইয়াকুব তাঁর বোনকে বিয়ে করেছিলেন। বাগাভী বলেন, বেশির ভাগ মুফাসসির এ মতের। তিনি খালার নাম বলেন লিয়া, আর মায়ের নাম রাহীল, যিনি বিনইয়ামীনের জন্মের সময় মারা যান। কুরতুবীও বাবা আর খালার কথা বলেন, মায়ের মৃত্যু বিনইয়ামীনের জন্মের সময়।"
+          },
+          {
+            "en": "A third view has the mother raised to life. Al-Qurtubi relays, under it is said, that Allah revived her so the dream would be fulfilled and she would prostrate to him, and names al-Hasan for it; al-Baghawi has it from some tafsirs, that she came with Ya'qub to Egypt. So the two works give al-Hasan different views. Ma'arif al-Qur'an's editor, Muhammad Taqi Usmani, notes that no authentic report exists on the matter, and that the Isra'ili reports which do exist contradict each other. The question is left where the sources leave it.",
+            "bn": "তৃতীয় এক মতে মাকে আবার জীবিত করা হয়েছিল। কুরতুবী 'বলা হয়' বলে আনেন, স্বপ্ন সত্য হওয়ার জন্য আল্লাহ তাঁকে জীবিত করেন, যাতে তিনিও ইউসুফকে সিজদা করেন, আর কথাটি তিনি হাসানের বলে উল্লেখ করেন। বাগাভী কিছু তাফসীরের বরাতে আনেন, মা ইয়াকুবের সঙ্গে মিসরে এসেছিলেন। ফলে দুই গ্রন্থে হাসানের নামে দুই রকম মত পাওয়া যায়। মাআরিফুল কুরআনের সম্পাদক মুহাম্মাদ তাকী উসমানী লেখেন, এ বিষয়ে কোনো সহীহ বর্ণনা নেই। ইসরাঈলি বর্ণনা আছে, তবে সেগুলোও পরস্পরবিরোধী। প্রশ্নটি তাই থাকে সেখানেই, যেখানে উৎসগুলো রেখে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Holding Them First",
+          "bn": "আগে বাবা-মাকে বুকে"
+        },
+        "p": [
+          {
+            "en": "Read as the verse tells it, the order is plain. The household came; he drew his parents in; he spoke of a safe entry and set Allah's will over it. As-Sa'di's gloss, dutifulness, honour and reverence, shows a man of standing who gave the first moment of reunion to his parents. His own words of thanks come in 12:100, and in 12:102 the Qur'an turns to the Prophet ﷺ: this is news of the unseen.",
+            "bn": "আয়াত যেভাবে বলে, সেভাবে পড়লে ক্রমটা সোজা। পরিবার এল, তিনি পিতা-মাতাকে কাছে টানলেন, তারপর নিরাপদ প্রবেশের কথা বললেন আর তার উপর আল্লাহর ইচ্ছাকে রাখলেন। সা'দীর ব্যাখ্যায় সদাচার, সম্মান আর শ্রদ্ধার যে কথা, তাতে ফুটে ওঠে এক পদস্থ মানুষের ছবি, যিনি মিলনের প্রথম মুহূর্তটা দিলেন বাবা-মাকে। তাঁর নিজের কৃতজ্ঞতার কথা আসে ১২:১০০ আয়াতে, আর ১২:১০২ আয়াতে কুরআন নবী ﷺ-কে বলে: এ হলো গায়েবের খবর।"
+          },
+          {
+            "en": "Two habits follow for a reader. The first is to bring parents closer, not further, as a person's standing rises, and to let them feel it before anyone else does. The second is to keep in sha'a llah on the tongue even when a matter looks finished, so that safety, work, a home or a reunion is named as Allah's gift. Whichever reading of the word order is followed, the verse joins the two in a single breath: an embrace, and a welcome placed under Allah's will.",
+            "bn": "পাঠকের জন্য এখান থেকে দুটি অভ্যাস বেরিয়ে আসে। প্রথমটি হলো, অবস্থান যত উঁচু হয়, বাবা-মাকে তত কাছে টানা, দূরে নয়, আর সবার আগে তাঁরাই যেন তা টের পান। দ্বিতীয়টি হলো, কোনো কাজ শেষ হয়ে গেছে মনে হলেও মুখে ইনশাআল্লাহ রাখা, যাতে নিরাপত্তা, কাজ, ঘর কিংবা প্রিয়জনের সঙ্গে মিলন, সবকিছুকে আল্লাহর দান বলে চেনা যায়। শব্দের ক্রম নিয়ে যে পাঠই মানা হোক, আয়াতটি এ দুটিকে এক নিঃশ্বাসে জুড়ে দেয়: বুকে জড়ানো, আর আল্লাহর ইচ্ছার অধীনে রাখা এক স্বাগত।"
+          }
+        ]
+      }
+    ]
+  },
   "12:101": {
     "sections": [
       {
