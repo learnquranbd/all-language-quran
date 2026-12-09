@@ -4431,6 +4431,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:66": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words, Then the Spectacle",
+          "bn": "দুই শব্দ, তারপর তামাশা"
+        },
+        "p": [
+          {
+            "en": "Qala bal alqu: he said, rather, you throw. The sorcerers had offered Musa (AS) the choice of throwing first or letting them begin (20:65), and his whole answer is two words. The bal sets their offer aside and the command hands them the opening move. Then the verse leaps. Al-Qurtubi notes that something is left unsaid between the two clauses, namely so they threw, and that the sense points to it. Al-Baghawi calls it an idmar, a word held in mind, and as-Sa'di simply supplies it: so they threw their ropes and their staffs.",
+            "bn": "কালা বাল আলকূ: তিনি বললেন, বরং তোমরাই নিক্ষেপ কর। যাদুকরেরা মূসা (আঃ)-কে বেছে নিতে বলেছিল, তিনি আগে নিক্ষেপ করবেন, নাকি তারা শুরু করবে (২০:৬৫)। তাঁর পুরো জবাব মাত্র দুই শব্দের। 'বাল' দিয়ে তিনি তাদের প্রস্তাব পাশে সরিয়ে রাখলেন, আর আদেশসূচক ক্রিয়া দিয়ে প্রথম চালটা তাদের হাতেই তুলে দিলেন। এরপর আয়াতটি এক লাফে সামনে চলে যায়। কুরতুবী বলেন, দুই অংশের মাঝে একটি কথা উহ্য আছে: অতঃপর তারা নিক্ষেপ করল। অর্থই সেদিকে ইঙ্গিত করে। বাগাভী একে বলেন ইদমার, মনে মনে ধরে নেওয়া শব্দ। আর সা'দী সরাসরি কথাটা বসিয়ে দেন: অতঃপর তারা তাদের রশি আর লাঠিগুলো ছুড়ে দিল।"
+          },
+          {
+            "en": "What remains after the gap is the sight itself. Fa-idha hibaluhum wa-'isiyyuhum: and there were their ropes and their staffs. The translation used here renders it and suddenly, the sense of something met all at once. The verse gives no account of the throwing, the sorcerers' gestures or their arrangement on the field. It moves straight from the permission to the result as it appeared, and then it chooses its verb with care: yukhayyalu ilayhi, it was made to seem to him. Almost everything the commentators go on to say turns on that one verb.",
+            "bn": "উহ্য কথার পর যা থাকে, তা হলো দৃশ্যটা নিজেই। ফা-ইযা হিবালুহুম ওয়া ইসিয়্যুহুম: আর তখনই দেখা গেল তাদের রশি আর লাঠিগুলো। এখানে ব্যবহৃত অনুবাদ একে বলেছে 'আর হঠাৎ', যেন এক পলকে সামনে এসে পড়া কোনো দৃশ্য। নিক্ষেপের বিবরণ, যাদুকরদের অঙ্গভঙ্গি, মাঠে তাদের সাজানো সারি, কিছুই আয়াতে নেই। অনুমতি থেকে সরাসরি চলে আসে ফলাফলে, যেমনটা তা চোখে পড়েছিল। তারপর ক্রিয়াটা বেছে নেয় খুব যত্নে: ইউখাইয়্যালু ইলাইহি, তাঁর কাছে এমন মনে হচ্ছিল। তাফসীরকারেরা এরপর যা কিছু বলেন, তার প্রায় সবই এই একটি ক্রিয়াকে ঘিরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Giving Them the First Throw",
+          "bn": "প্রথম নিক্ষেপ তাদের হাতে"
+        },
+        "p": [
+          {
+            "en": "Why let the sorcerers begin? Ibn Kathir answers in a single line: you go first, so that what you produce of magic may be seen, and so that the plain truth of their affair may become clear to the people. The abridged English gives the same two purposes. On this reading the order of the contest served the watching crowd. The sorcerers' craft was to be laid out in full and in the open before anything was set against it, so that the people could see it for what it was rather than hear about it afterwards.",
+            "bn": "যাদুকরদের আগে শুরু করতে দেওয়া কেন? ইবন কাসীর এক বাক্যে উত্তর দেন: তোমরাই আগে, যাতে দেখা যায় তোমরা যাদুর কী কারবার দেখাও, আর যাতে মানুষের সামনে তাদের ব্যাপারটা পরিষ্কার হয়ে যায়। সংক্ষিপ্ত ইংরেজি সংস্করণেও এই দুই উদ্দেশ্যই আছে। এভাবে পড়লে প্রতিযোগিতার এই ক্রম ছিল উপস্থিত জনতার স্বার্থে। যাদুকরদের কারসাজি পুরোটা, প্রকাশ্যে, সবার চোখের সামনে মেলে ধরা হবে, তার বিপরীতে কিছু আসার আগেই। মানুষ যেন পরে কারও মুখে শুনে নয়, নিজের চোখে দেখে বুঝে নিতে পারে এটা আসলে কী।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an finds several reasons in the choice and lists four. First, the sorcerers had shown a kind of courage in offering Musa (AS) the opening, and such an offer called for an equally generous reply. Second, the offer displayed their confidence, as though the contest were already won. Third, by turning it back to them he conveyed that he too regarded the result as settled, in his own favour. Fourth, he wished to see their tricks before deciding his own move. These sit beside Ibn Kathir's reason rather than against it; his looks to the crowd, theirs to the contest.",
+            "bn": "মাআরিফুল কুরআন এই সিদ্ধান্তের পেছনে কয়েকটি কারণ খুঁজে পায়, আর গুনে গুনে চারটি বলে। প্রথমত, মূসা (আঃ)-কে শুরু করার সুযোগ দিয়ে যাদুকরেরা এক ধরনের সাহস দেখিয়েছিল, আর এমন প্রস্তাবের জবাবও হওয়া চাই সমান উদার। দ্বিতীয়ত, প্রস্তাবটা ছিল তাদের আত্মবিশ্বাসের প্রকাশ, যেন জয় আগেই হাতে এসে গেছে। তৃতীয়ত, প্রস্তাবটা ফিরিয়ে দিয়ে তিনি বুঝিয়ে দিলেন, ফলাফল তাঁর কাছেও নিশ্চিত, তবে তাঁর নিজের পক্ষে। চতুর্থত, নিজের পদক্ষেপ ঠিক করার আগে তিনি তাদের কৌশলগুলো দেখে নিতে চেয়েছিলেন। এ কারণগুলো ইবন কাসীরের কারণের বিরোধী নয়, পাশাপাশি চলে। তাঁর দৃষ্টি জনতার দিকে, এগুলোর দৃষ্টি প্রতিযোগিতার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Valley Thick With Ropes",
+          "bn": "রশিতে ঠাসা উপত্যকা"
+        },
+        "p": [
+          {
+            "en": "How many threw? The sources do not agree, and nothing in this verse decides it. At-Tabari, commenting on the verse before, 20:65, gathers reports of seventy thousand (al-Qasim ibn Abi Bazza), thirty-odd thousand (as-Suddi), fifteen thousand (Wahb ibn Munabbih, in a report Ibn Ishaq says reached him at second hand), and 900, given by Ibn Jurayj as 300 from al-'Arish and 300 from Fayyum, with doubt over another 300 from Alexandria. Ibn Kathir relays through Ibn Abi Hatim that Ibn Abbas (RA) put them at seventy men. The spread is recorded here, not settled.",
+            "bn": "কতজন নিক্ষেপ করেছিল? সূত্রগুলো একমত নয়, আর এই আয়াতেও এর কোনো মীমাংসা নেই। তাবারী আগের আয়াত, ২০:৬৫-এর আলোচনায় কয়েকটি বর্ণনা জড়ো করেছেন। কাসিম ইবন আবী বাযযার বর্ণনায় সত্তর হাজার, সুদ্দীর বর্ণনায় ত্রিশ হাজারের কিছু বেশি। ওয়াহব ইবন মুনাব্বিহের বর্ণনায় পনেরো হাজার, তবে ইবন ইসহাক বলেন কথাটা তাঁর কাছে পৌঁছেছে অন্যের মাধ্যমে। আর ৯০০, যা ইবন জুরাইজ ভাগ করে বলেন: ৩০০ আরীশ থেকে, ৩০০ ফাইয়ুম থেকে, আর আলেকজান্দ্রিয়ার আরও ৩০০ নিয়ে সংশয় আছে। ইবন কাসীর ইবন আবী হাতিমের সূত্রে আনেন, ইবন আব্বাস (রাঃ)-এর মতে তারা ছিল সত্তরজন। এখানে মতভেদটা শুধু লিখে রাখা হলো, মীমাংসা নয়।"
+          },
+          {
+            "en": "Whatever the count, Ibn Kathir stresses the scale. They were a vast throng, he says, each of them threw a staff and a rope, until the valley was full of snakes riding one upon another. He sets beside this verse two others that tell the same moment from other sides. In 26:44 the sorcerers throw with an oath: by the might of Pharaoh, we shall surely be the victors. In 7:116 they bewitched the eyes of the people, struck terror into them and brought a mighty magic. This surah tells the moment as it seemed to Musa (AS).",
+            "bn": "সংখ্যা যা-ই হোক, ইবন কাসীর জোর দেন আয়োজনের বিশালতায়। তিনি বলেন, তারা ছিল বিরাট এক দল। প্রত্যেকে একটি লাঠি আর একটি রশি ছুড়ল, শেষে গোটা উপত্যকা ভরে গেল সাপে, একটা আরেকটার গায়ে চড়ে আছে। একই মুহূর্তকে অন্য দিক থেকে বলা আরও দুটি আয়াত তিনি এর পাশে রাখেন। ২৬:৪৪ আয়াতে যাদুকরেরা কসম খেয়ে নিক্ষেপ করে: ফেরাউনের ইজ্জতের কসম, আমরাই বিজয়ী হব। ৭:১১৬ আয়াতে তারা মানুষের চোখে যাদু করল, তাদের মনে আতঙ্ক ঢুকিয়ে দিল, আর নিয়ে এল এক বিরাট যাদু। আর এই সূরা মুহূর্তটা বলে মূসা (আঃ)-এর চোখে যেমন মনে হয়েছিল, তেমনভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Quicksilver Under the Sun",
+          "bn": "রোদে তপ্ত পারদ"
+        },
+        "p": [
+          {
+            "en": "What made the ropes and staffs seem to move? Here the commentators give different accounts, and this article keeps them apart. Ibn Kathir's Arabic says the sorcerers had put quicksilver into them, enough to make them stir, tremble and sway, so that to anyone watching they seemed to be moving of their own will. Then he adds the phrase that governs the whole account: it was only a hila, a contrivance. The abridged English passes over the quicksilver and keeps only the scale and the cross-references, so this detail rests on the Arabic text alone.",
+            "bn": "রশি আর লাঠিগুলো নড়ছে বলে মনে হলো কেন? এখানে তাফসীরকারদের ব্যাখ্যা ভিন্ন ভিন্ন, আর এই লেখা সেগুলো আলাদা আলাদা রাখছে। ইবন কাসীরের আরবি তাফসীর বলে, যাদুকরেরা সেগুলোর ভেতরে পারদ ভরে দিয়েছিল। পারদের পরিমাণ এতটা ছিল যে সেগুলো নড়ত, কাঁপত, দুলত। ফলে যে-ই তাকাত, তার মনে হতো ওগুলো নিজের ইচ্ছায় চলছে। তারপর তিনি এমন একটি কথা যোগ করেন, যা পুরো ব্যাখ্যার সুর বেঁধে দেয়: এটা ছিল নিছক হীলা, একটা কৌশল। সংক্ষিপ্ত ইংরেজি সংস্করণে পারদের কথা নেই, আছে শুধু আয়োজনের বিশালতা আর অন্য আয়াতের উল্লেখ। তাই এই খুঁটিনাটির ভিত্তি কেবল আরবি পাঠ।"
+          },
+          {
+            "en": "Al-Qurtubi gives a fuller form of the same explanation, without naming anyone for it. They smeared the staffs with quicksilver, he says, and when the heat of the sun struck them they quivered and shook. On this account the motion in the field was real, produced by a substance and the sun, and the deception lay in what the watchers took that motion to be. Ibn Kathir's own wording points the same way: they moved, trembled and swayed, so that it seemed to the onlooker they were going of their own choice. The trick was in the reading of the motion.",
+            "bn": "কুরতুবী একই ব্যাখ্যা আরেকটু বিস্তারে দেন, তবে কারও নাম উল্লেখ না করে। তিনি বলেন, তারা লাঠিগুলোতে পারদ মাখিয়ে দিয়েছিল। সূর্যের তাপ লাগতেই সেগুলো থরথর করে কাঁপতে আর দুলতে লাগল। এই ব্যাখ্যা অনুযায়ী মাঠের নড়াচড়াটা সত্যিই ঘটছিল, পারদ আর রোদের কারণে। ধোঁকাটা ছিল দর্শকেরা সেই নড়াচড়াকে কী ভেবে নিল, তাতে। ইবন কাসীরের ভাষাও একই দিকে ইশারা করে: সেগুলো নড়ছিল, কাঁপছিল, দুলছিল, ফলে দর্শকের মনে হচ্ছিল ওগুলো নিজের ইচ্ছায় চলছে। কৌশলটা ছিল নড়াচড়ার ভুল অর্থ বোঝানোয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Eyes Are Seized",
+          "bn": "যখন চোখই বন্দি হয়"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi tells it another way, under the words in the story, fi l-qissa, which marks it as narrative tradition rather than his own finding. When they threw the ropes and staffs, he says, they seized the eyes of the people. Musa (AS) and the people saw it as though the earth had filled with snakes, which had taken up a mile on every side, and they saw them moving. Here the trick sits not in the ropes but in the eyes. The account echoes the words of 7:116, they bewitched the eyes of the people, a verse Ibn Kathir sets beside ours.",
+            "bn": "বাগাভী ঘটনাটা বলেন অন্যভাবে, 'ফিল কিসসা', অর্থাৎ 'কাহিনিতে আছে' বলে। এতে বোঝা যায় এটা বর্ণনার ধারা থেকে নেওয়া, তাঁর নিজের সিদ্ধান্ত নয়। তিনি বলেন, তারা যখন রশি আর লাঠি ছুড়ল, মানুষের চোখ বন্দি করে ফেলল। মূসা (আঃ) আর লোকেরা দেখল, যেন গোটা মাটি সাপে ভরে গেছে, চারদিকে এক মাইল জুড়ে ছড়িয়ে আছে, আর সেগুলো ছুটছে। এই বর্ণনায় কৌশলটা রশিতে নয়, চোখে। ৭:১১৬ আয়াতের কথার সঙ্গে এর মিল আছে: তারা মানুষের চোখে যাদু করল। ইবন কাসীর এই আয়াতটিকেই আমাদের আয়াতের পাশে রেখেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi keeps a third note, from al-Kalbi: it was made to seem to Musa that the ground was snakes, moving on their bellies. Ma'arif al-Qur'an takes the eye-centred view furthest. It reads the verse as showing that the sorcerers had cast a hypnotic spell on the onlookers, to whom it appeared that the staffs and ropes had become snakes running about, whereas in fact no such transformation had taken place. Quicksilver in the staffs, or a spell on the watchers: the sources give both, and this article does not choose between them.",
+            "bn": "কুরতুবী তৃতীয় একটি কথা রেখে দেন কালবীর সূত্রে: মূসার কাছে মনে হচ্ছিল, গোটা মাটিটাই সাপ, আর সেগুলো পেটে ভর দিয়ে চলছে। চোখকেন্দ্রিক ব্যাখ্যাকে সবচেয়ে দূর পর্যন্ত নিয়ে যায় মাআরিফুল কুরআন। তার মতে আয়াতটি দেখায়, যাদুকরেরা দর্শকদের উপর সম্মোহনের জাদু চালিয়েছিল। তাদের চোখে লাঠি আর রশিগুলো সাপ হয়ে ছুটোছুটি করছিল, অথচ বাস্তবে কোনো রূপান্তরই ঘটেনি। লাঠিতে পারদ, নাকি দর্শকের চোখে যাদু? সূত্রগুলো দুটোই বলে। এই লেখা তাদের কোনো একটিকে বেছে নিচ্ছে না।"
+          },
+          {
+            "en": "What the sources share matters more than where they part. Ibn Kathir calls the thing a contrivance. Ma'arif says plainly that no transformation took place. Al-Baghawi's people saw it as though the earth were full of snakes. As-Sa'di and the Muyassar speak of the ropes as snakes that appeared to be moving, and the verse's own verb, from takhyil, means making something seem. None of them says that a rope became a living thing. The question they leave open is only the means: whether the motion was produced in the objects or in the watching eyes.",
+            "bn": "সূত্রগুলো কোথায় আলাদা, তার চেয়ে বড় কথা তারা কোথায় একমত। ইবন কাসীর একে বলেন কৌশল। মাআরিফ স্পষ্ট বলে, কোনো রূপান্তর ঘটেনি। বাগাভীর বর্ণনায় লোকেরা দেখেছিল 'যেন' মাটি সাপে ভরা। সা'দী আর মুয়াসসার রশিগুলোকে বলেন এমন সাপ, যেগুলো ছুটছে বলে মনে হচ্ছিল। আর আয়াতের নিজের ক্রিয়াটি এসেছে তাখয়ীল থেকে, যার মানে কোনো কিছুকে অন্যরকম দেখানো। এদের কেউই বলেননি যে কোনো রশি জীবন্ত প্রাণী হয়ে গিয়েছিল। খোলা প্রশ্ন কেবল মাধ্যম নিয়ে: নড়াচড়া তৈরি হয়েছিল বস্তুগুলোর ভেতরে, নাকি দর্শকের চোখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb, Read Three Ways",
+          "bn": "এক ক্রিয়া, তিন পাঠ"
+        },
+        "p": [
+          {
+            "en": "The verb is read three ways. Most read yukhayyalu, referring it, al-Baghawi says, to the plot and the magic. Al-Qurtubi names Ibn Abbas, Abu Haywa, Ibn Dhakwan and Rawh from Ya'qub for tukhayyalu, referring it to the ropes and staffs; al-Baghawi credits Ibn Amir and Ya'qub. Al-Qurtubi also records nukhayyilu, making Allah the one who caused it to seem, as a trial. For annaha tas'a he gives az-Zajjaj's view that it is the subject, its moving was made to seem, and al-Farra''s that a dropped bi stands before it. Al-Hasan read 'usiyyuhum, the Banu Tamim form.",
+            "bn": "ক্রিয়াটির তিনটি পাঠ আছে। অধিকাংশ পড়েন ইউখাইয়্যালু। বাগাভী বলেন, এতে ক্রিয়াটির সম্পর্ক চক্রান্ত আর যাদুর সঙ্গে। কুরতুবী তুখাইয়্যালু পাঠের জন্য ইবন আব্বাস, আবূ হাইওয়া, ইবন যাকওয়ান আর ইয়াকূবের সূত্রে রাওহের নাম করেন। এতে সম্পর্ক রশি আর লাঠির সঙ্গে। বাগাভী এ পাঠ দেন ইবন আমির ও ইয়াকূবের নামে। কুরতুবী নুখাইয়্যিলু পাঠটিও লিখে রাখেন, যাতে আল্লাহই পরীক্ষা হিসেবে এমন দেখাচ্ছেন। 'আন্নাহা তাসআ' নিয়ে তিনি আনেন যাজ্জাজের মত, এটি কর্তা, অর্থাৎ তাদের ছুটে চলাটাই মনে হচ্ছিল। আর ফাররার মত, এর আগে একটি 'বি' উহ্য। হাসান পড়েছেন উসিয়্যুহুম, বনু তামীমের উচ্চারণে।"
+          },
+          {
+            "en": "Tas'a itself al-Qurtubi glosses simply as tamshi, it walks. As-Sa'di fills in what the watchers took the objects for, snakes on the move, and calls the magic baligh, consummate in its craft. The verb is ordinary: it names what any creature does when it goes on its way. Its weight here comes from being attached to things that cannot walk at all. Rope and wood were credited with a living creature's motion, and the verse names the source of that credit twice over: it was made to seem, and it came min sihrihim, from their magic.",
+            "bn": "কুরতুবী 'তাসআ' শব্দের সোজা অর্থ দেন তামশী, অর্থাৎ হাঁটে বা চলে। সা'দী জানিয়ে দেন দর্শকেরা জিনিসগুলোকে কী ভেবেছিল: চলন্ত সাপ। আর যাদুটাকে তিনি বলেন 'বালীগ', কারিগরিতে পাকা। ক্রিয়াটা খুবই সাধারণ, যেকোনো প্রাণী পথ চলতে গিয়ে যা করে। এর ভার আসে এমন জিনিসের সঙ্গে জুড়ে যাওয়ায়, যাদের চলার কোনো ক্ষমতাই নেই। রশি আর কাঠের উপর চাপানো হলো জীবন্ত প্রাণীর চলন। আয়াতটি এর উৎস দুবার বলে দেয়: এমন মনে হচ্ছিল, আর তা এসেছিল মিন সিহরিহিম, তাদের যাদু থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen by Him, Not Ruling Him",
+          "bn": "চোখে দেখা, মনের শাসন নয়"
+        },
+        "p": [
+          {
+            "en": "The verse says the sight was made to seem ilayhi, to him, and as-Sa'di specifies: to Musa. The verb is passive and stays on the surface of things. It reports what appeared to the eye; it says nothing about the appearance governing his judgement or his certainty in his Lord. The sources hold the same line. Ibn Kathir calls the whole thing a contrivance, and Ma'arif speaks of what the onlookers were shown. What he sensed within himself is the subject of the next verse, 20:67, and Allah's answer comes in 20:68. Those verses carry their own discussion.",
+            "bn": "আয়াত বলছে, দৃশ্যটা মনে হচ্ছিল ইলাইহি, তাঁর কাছে। সা'দী খুলে বলেন: মূসার কাছে। ক্রিয়াটি কর্মবাচ্য, আর তা জিনিসের বাইরের চেহারাতেই থেমে থাকে। চোখে কী ভেসে উঠেছিল, আয়াত শুধু সেটুকু জানায়। সেই চেহারা তাঁর বিচারবুদ্ধি বা রবের প্রতি তাঁর দৃঢ় বিশ্বাসের উপর কর্তৃত্ব করেছিল, এমন কিছু বলে না। সূত্রগুলোও একই সীমা মেনে চলে। ইবন কাসীর পুরো ব্যাপারটাকে বলেন কৌশল, আর মাআরিফ বলে দর্শকদের কী দেখানো হয়েছিল তার কথা। তিনি মনে মনে কী অনুভব করেছিলেন, তা পরের আয়াত ২০:৬৭-এর বিষয়। আর আল্লাহর জবাব আসে ২০:৬৮ আয়াতে। সে আলোচনা সেই আয়াতগুলোর।"
+          },
+          {
+            "en": "This also needs saying plainly. The verse describes the sorcerers of one contest, gathered by Pharaoh's court to defeat a messenger of Allah, and it says what the text says about their craft. It licenses nothing against any living person or community, and gives no warrant to brand anyone today a sorcerer on the strength of this scene. The same men, a few verses later, fell down in prostration (20:70). That alone is reason to read them as people in a story whose end the Qur'an tells, and not as a type to be hunted.",
+            "bn": "আরেকটি কথা সোজাসুজি বলা দরকার। আয়াতটি একটি নির্দিষ্ট প্রতিযোগিতার যাদুকরদের বর্ণনা দেয়, যাদের ফেরাউনের দরবার জড়ো করেছিল আল্লাহর এক রাসূলকে হারানোর জন্য। তাদের কারসাজি নিয়ে পাঠ যা বলে, আয়াত শুধু তা-ই বলে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুরই অনুমতি দেয় না। এই দৃশ্যের জোরে আজ কাউকে যাদুকর বলে দাগিয়ে দেওয়ার সনদও দেয় না। এই লোকেরাই কয়েক আয়াত পরে সাজদায় লুটিয়ে পড়েছিল (২০:৭০)। শুধু এ কারণেই তাদের দেখা উচিত এমন এক কাহিনির মানুষ হিসেবে, যার পরিণতি কুরআন নিজেই জানিয়েছে, শিকার করার মতো কোনো ছাঁচ হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Motion With No Life Inside",
+          "bn": "নড়াচড়া আছে, প্রাণ নেই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted attaches a hadith to this verse, and the lesson here is drawn from its wording. The scene sets two things side by side: a great deal of motion, and no life in any of it. Ropes and staffs covered the ground, the crowd was gripped, and the watchers saw snakes. Yet what the verse records is a seeming, produced by a craft, and nothing in its wording grants that seeming any life of its own. The ropes stayed rope and the staffs stayed wood, however fast they appeared to go.",
+            "bn": "যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এই আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই এখানকার শিক্ষা নেওয়া হয়েছে আয়াতের শব্দ থেকেই। দৃশ্যটা দুটি জিনিস পাশাপাশি রাখে: প্রচুর নড়াচড়া, অথচ তার কোথাও প্রাণ নেই। মাঠ ঢেকে গেল রশি আর লাঠিতে, জনতা স্তব্ধ, দর্শকেরা দেখল সাপ। তবু আয়াত যা লিখে রাখে তা একটি 'মনে হওয়া', যা বানানো হয়েছিল কারিগরি দিয়ে। আয়াতের ভাষায় সেই 'মনে হওয়া'-র নিজের কোনো প্রাণ স্বীকার করা হয়নি। যত দ্রুতই ছুটুক বলে মনে হোক, রশি রশিই ছিল, লাঠি কাঠই ছিল।"
+          },
+          {
+            "en": "Much of what presses on us works the same way. A campaign, a fashion, a confident voice, a crowd that seems to agree: each can look alive, fast and everywhere at once. The verse does not ask us to deny what we see, for Musa (AS) saw it too. It asks us to keep its verb in mind, made to seem, and to ask what is actually moving and by whose power. It also shows a calm confidence in letting falsehood speak first. A truth from Allah has no need to rush the stage; it can let the show run its course.",
+            "bn": "আমাদের উপর যা চেপে বসে, তার অনেক কিছুই এভাবেই কাজ করে। কোনো প্রচারণা, কোনো হুজুগ, আত্মবিশ্বাসী কোনো কণ্ঠ, কিংবা এমন জনতা যাদের দেখে মনে হয় সবাই একমত। এগুলো জীবন্ত, দ্রুত আর সর্বত্র বিরাজমান দেখাতে পারে। আয়াত আমাদের চোখের দেখা অস্বীকার করতে বলে না, মূসা (আঃ)-ও তো দেখেছিলেন। বলে, ক্রিয়াটা মনে রাখুন: এমন মনে হচ্ছিল। আর জিজ্ঞেস করুন, আসলে নড়ছে কী, আর কার শক্তিতে। আয়াতটি আরও দেখায়, বাতিলকে আগে কথা বলতে দেওয়ার মধ্যে এক শান্ত আস্থা আছে। আল্লাহর দেওয়া সত্যের মঞ্চে ছুটে ওঠার তাড়া নেই। প্রদর্শনী শেষ হওয়া পর্যন্ত সে অপেক্ষা করতে পারে।"
+          },
+          {
+            "en": "There is a practical habit in this. Before reacting to something loud and fast, let it show what it has. Look at it in daylight, as the crowd at that feast looked at the field. Ask, as the commentators asked, whether the motion comes from within the thing or from what is being done to your eyes. Then return to what Allah has said, which does not change with the size of the show. The next verses tell how the contest ended, and the ending is theirs to tell; this verse teaches only how to watch.",
+            "bn": "এখান থেকে একটা কাজের অভ্যাস তৈরি হয়। জোরালো আর দ্রুত কোনো কিছুর জবাব দেওয়ার আগে তাকে তার সবটুকু দেখাতে দিন। দিনের আলোয় তাকিয়ে দেখুন, যেমন সেই উৎসবের দিনে জনতা তাকিয়ে ছিল মাঠের দিকে। তাফসীরকারেরা যেমন প্রশ্ন করেছেন, আপনিও করুন: নড়াচড়াটা কি জিনিসটার ভেতর থেকে আসছে, নাকি আপনার চোখের সঙ্গে কিছু করা হচ্ছে? তারপর ফিরে আসুন আল্লাহর কথায়, যা প্রদর্শনীর আকার দেখে বদলায় না। প্রতিযোগিতা কীভাবে শেষ হলো, তা বলবে পরের আয়াতগুলো। এই আয়াত শেখায় শুধু দেখার নিয়ম।"
+          }
+        ]
+      }
+    ]
+  },
   "20:69": {
     "sections": [
       {

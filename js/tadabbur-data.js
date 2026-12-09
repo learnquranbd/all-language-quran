@@ -48233,6 +48233,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A question can carry a refusal. Ask about faith in order to learn, own your Lord as yours, and know that standing faithfully beside the one who speaks is a share in the work.",
     "lessonBn": "প্রশ্নের ভেতরেও অস্বীকার লুকিয়ে থাকতে পারে। ঈমান নিয়ে প্রশ্ন করুন শেখার জন্য, রবকে নিজের রব বলে মানুন, আর জেনে রাখুন, যিনি কথা বলছেন তাঁর পাশে বিশ্বস্তভাবে দাঁড়িয়ে থাকাও কাজের অংশ।"
+  },
+  "20:66": {
+    "reflectionEn": "Rather, you throw. Musa (AS) lets the sorcerers go first, and the ground fills with ropes and staffs that seem to crawl. The verse is careful with its verb: they were made to seem to him to be moving. Nothing in that heap had come alive. The show was huge, the crowd was watching, and every rope was still a rope. Falsehood is often allowed to perform first, and it can look like life itself, quick, everywhere and hard to look away from. The verse does not ask me to deny what my eyes report. It asks me to remember that seeming is not being, and to wait on what Allah has said rather than on the crowd's verdict. What in my own life only seems to move?",
+    "reflectionBn": "‘বরং তোমরাই নিক্ষেপ কর।’ মূসা (আঃ) যাদুকরদের আগে সুযোগ দিলেন। মুহূর্তে মাঠ ভরে গেল রশি আর লাঠিতে, মনে হলো সেগুলো যেন বুকে ভর দিয়ে ছুটছে। আয়াতের ক্রিয়াটি মেপে বসানো: তাঁর কাছে মনে হচ্ছিল যে সেগুলো ছুটছে। ওই স্তূপের কোনো কিছুতেই প্রাণ আসেনি। আয়োজন বিশাল, জনতা তাকিয়ে আছে, তবু প্রতিটি রশি রশিই থেকে গেছে। বাতিলকে অনেক সময় আগে মঞ্চে ওঠার সুযোগ দেওয়া হয়। তখন তাকে জীবন্তই দেখায়: দ্রুত, সবখানে, চোখ ফেরানো কঠিন। আয়াতটি আমাকে চোখের দেখা অস্বীকার করতে বলে না। বলে, মনে হওয়া আর আসলে হওয়া এক জিনিস নয়। জনতার রায়ের দিকে না তাকিয়ে আল্লাহ কী বলেছেন, সেদিকে তাকিয়ে থাকতে হবে। আমার নিজের জীবনে কোন জিনিসগুলো শুধু নড়ছে বলে মনে হয়?",
+    "pointsEn": [
+      "When a show is staged against what I know to be true, do I weigh it by its size or by what it really is?",
+      "Which things in my life look alive and busy, yet would hold nothing of their own if the light changed?",
+      "Can I let the other side speak first, calmly, trusting that a plain truth has no need to rush?",
+      "When my eyes and the crowd agree on something, do I still ask what Allah has said about it?",
+      "Where have I been impressed by the number of ropes, without asking whether any of them could move by itself?"
+    ],
+    "pointsBn": [
+      "আমি যা সত্য বলে জানি, তার বিরুদ্ধে যখন কোনো জমকালো আয়োজন সাজানো হয়, আমি কি তাকে মাপি তার আকার দিয়ে, নাকি তার আসল চেহারা দিয়ে?",
+      "আমার জীবনে কোন জিনিসগুলো জীবন্ত আর ব্যস্ত দেখায়, অথচ আলো একটু বদলালেই তাদের নিজের বলে কিছু থাকবে না?",
+      "আমি কি শান্ত মনে প্রতিপক্ষকে আগে বলতে দিতে পারি, এই ভরসায় যে স্পষ্ট সত্যের তাড়াহুড়ো করার দরকার হয় না?",
+      "আমার চোখ আর জনতা যখন কোনো বিষয়ে একমত, তখনও কি আমি খোঁজ করি আল্লাহ সে বিষয়ে কী বলেছেন?",
+      "কোথায় আমি রশির সংখ্যা দেখেই মুগ্ধ হয়ে গেছি, অথচ একবারও জিজ্ঞেস করিনি এগুলোর কোনোটা কি নিজে নড়তে পারে?"
+    ],
+    "lessonEn": "Do not mistake a large, moving show for reality. Let falsehood display itself, hold to what Allah has said, and remember that what only seems alive cannot last.",
+    "lessonBn": "বড় আর চলমান কোনো প্রদর্শনীকে বাস্তব ভেবে ভুল করবেন না। বাতিলকে নিজেকে মেলে ধরতে দিন, আল্লাহর কথা আঁকড়ে থাকুন, আর মনে রাখুন, যা শুধু জীবন্ত বলে মনে হয় তা টেকে না।"
   }
 };
 
