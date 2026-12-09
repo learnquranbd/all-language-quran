@@ -3999,6 +3999,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:54": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Reply in the Guests' Verb",
+          "bn": "অতিথিদের ক্রিয়াতেই জবাব"
+        },
+        "p": [
+          {
+            "en": "The visit in al-Hijr moves quickly. In 15:52 the guests enter and greet Ibrahim (AS) with peace, and he tells them he is afraid of them. In 15:53 they answer the fear and give him good news of a knowing boy. Our verse is his reply, eight Arabic words: qala a-bashshartumuni 'ala an massaniya al-kibaru fa-bima tubashshirun. He said: have you given me good news, although old age has touched me? Then of what do you give news? The fear and the boy belong to the two verses before it.",
+            "bn": "সূরা হিজরে সাক্ষাতের বর্ণনা দ্রুত এগোয়। ১৫:৫২ আয়াতে অতিথিরা ঢুকে ইবরাহীম (আঃ)-কে সালাম দেন, আর তিনি জানান, তিনি তাঁদের দেখে শঙ্কিত। ১৫:৫৩ আয়াতে তাঁরা সেই শঙ্কার জবাব দেন এবং এক জ্ঞানী পুত্রের সুসংবাদ শোনান। আমাদের আয়াতটি তাঁর উত্তর, আরবিতে আটটি শব্দ: কালা আবাশশারতুমূনী 'আলা আন মাসসানিয়াল কিবারু ফাবিমা তুবাশশিরূন। তিনি বললেন: বার্ধক্য আমাকে ছুঁয়ে গেছে, তবু তোমরা আমাকে সুসংবাদ দিলে? তাহলে কীসের সুসংবাদ দিচ্ছ? শঙ্কা আর পুত্রের কথা আগের দুই আয়াতের বিষয়।"
+          },
+          {
+            "en": "The reply has three parts: a question, a clause about his age, and a second question. The root b-sh-r, of good news, opens it and closes it. The guests had said nubashshiruka, we give you good news, in the present tense. He takes their verb up twice: first in the past, a-bashshartumuni, have you given me good news, and then in the present, tubashshirun, do you give good news. The news he speaks of is theirs. What he sets between the two questions is a fact of his own: massaniya al-kibar.",
+            "bn": "উত্তরটির তিনটি অংশ: একটি প্রশ্ন, বয়স নিয়ে একটি বাক্যাংশ, তারপর আরেকটি প্রশ্ন। শুরু আর শেষ দুটোই সুসংবাদের ধাতু ব-শ-র দিয়ে। অতিথিরা বলেছিলেন নুবাশশিরুকা, আমরা তোমাকে সুসংবাদ দিচ্ছি, বর্তমান কালে। তিনি তাঁদের ক্রিয়াটিই দুবার ফিরিয়ে আনেন। প্রথমে অতীত কালে, আবাশশারতুমূনী, তোমরা কি আমাকে সুসংবাদ দিলে। তারপর বর্তমান কালে, তুবাশশিরূন, তোমরা সুসংবাদ দিচ্ছ। যে খবরের কথা তিনি বলছেন, তা অতিথিদেরই আনা। দুই প্রশ্নের মাঝখানে তিনি রাখেন নিজের জীবনের একটি সত্য: মাসসানিয়াল কিবার।"
+          },
+          {
+            "en": "The commentaries fetched for this verse are brief on it, at-Tabari's the longest. He sets the frame: Ibrahim said to the angels who had given him good news of a knowing boy. Where they part is on three smaller things: the little word 'ala that joins his age to the question, the kind of question fa-bima asks, and how the last word was read. Each has a section below, after the clause about his age.",
+            "bn": "এ আয়াতে যেসব তাফসীর দেখা হয়েছে, সেগুলোর আলোচনা সংক্ষিপ্ত। সবচেয়ে দীর্ঘ তাবারীরটা। তিনি শুরুতেই মূল কাঠামো ঠিক করে দেন: যে ফেরেশতারা তাঁকে জ্ঞানী পুত্রের সুসংবাদ দিয়েছিলেন, ইবরাহীম তাঁদের বললেন। মতের ভিন্নতা তিনটি ছোট জায়গায়। বয়সকে প্রশ্নের সঙ্গে জুড়ে দেওয়া ছোট্ট শব্দ 'আলা, ফাবিমা দিয়ে শুরু প্রশ্নটি কোন ধরনের, আর আয়াতের শেষ শব্দটি কীভাবে পড়া হয়েছে। বয়সের বাক্যাংশের পর নিচে এগুলোর প্রত্যেকটি নিয়ে আলাদা অংশ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Old Age Reaches Out",
+          "bn": "বার্ধক্য যখন ছুঁয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "Massaniya al-kibaru: old age has touched me. The verb is massa, to touch, and al-kibar, old age, is its subject, so in the Arabic it is age that reaches him. The same verb was used six verses earlier, of the Garden: la yamassuhum fiha nasab, no fatigue will touch them therein (15:48). There nothing wearing touches them; here, in this world, the years touch a prophet, and he tells his guests so. Al-Muyassar puts the clause in plain words: and I am old, and my wife likewise.",
+            "bn": "মাসসানিয়াল কিবারু: বার্ধক্য আমাকে ছুঁয়েছে। ক্রিয়াটি মাসসা, ছোঁয়া, আর তার কর্তা আল-কিবার, বার্ধক্য। অর্থাৎ আরবি বাক্যে বয়সই এসে তাঁকে ছুঁয়ে যায়। ছয়টি আয়াত আগে জান্নাতের বর্ণনায় এই ক্রিয়াটিই এসেছিল: লা ইয়ামাসসুহুম ফীহা নাসাব, সেখানে কোনো ক্লান্তি তাদের ছোঁবে না (১৫:৪৮)। সেখানে ক্লান্তিকর কিছুই জান্নাতবাসীদের ছোঁয় না। আর এখানে, এই দুনিয়ায়, বছরের পর বছর একজন নবীকে ছুঁয়ে যায়, আর তিনি অতিথিদের কাছে সে কথা খোলাখুলি বলেন। মুয়াসসার বাক্যাংশটিকে সহজ ভাষায় বলেন: আমি বৃদ্ধ, আমার স্ত্রীও তাই।"
+          },
+          {
+            "en": "Another prophet, given news of a son, names the same fact with a different verb. Zakariyya (AS) says in 3:40: anna yakunu li ghulamun wa-qad balaghaniya al-kibar, how will I have a boy when old age has reached me, and my wife is barren? In 19:8 he says he has reached extreme old age, again naming his wife barren. Both times her state comes in the same breath. In 15:54 Ibrahim (AS) speaks only of his own age; the commentators, as the next sections show, supply the rest.",
+            "bn": "আরেকজন নবীও পুত্রের সুসংবাদ পেয়ে একই সত্যের কথা বলেন, তবে ভিন্ন ক্রিয়ায়। ৩:৪০ আয়াতে যাকারিয়া (আঃ) বলেন: আন্না ইয়াকূনু লী গুলামুন ওয়া কাদ বালাগানিয়াল কিবার, আমার পুত্র হবে কীভাবে, বার্ধক্য তো আমার কাছে পৌঁছে গেছে, আর আমার স্ত্রী বন্ধ্যা। ১৯:৮ আয়াতে বলেন, তিনি বার্ধক্যের শেষ সীমায় পৌঁছেছেন, আর স্ত্রী বন্ধ্যা। দুবারই স্ত্রীর অবস্থার কথা আসে একই নিঃশ্বাসে। ১৫:৫৪ আয়াতে ইবরাহীম (আঃ) শুধু নিজের বয়সের কথা বলেন। বাকিটা জুড়ে দেন তাফসীরকারেরা, যেমনটা পরের অংশগুলোতে দেখা যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Little 'Ala Carries",
+          "bn": "ছোট্ট 'আলা শব্দের ভার"
+        },
+        "p": [
+          {
+            "en": "The clause about his age is joined to the question by 'ala, a word that usually means upon. Taken word for word, a-bashshartumuni 'ala an massaniya al-kibar would be: have you given me good news upon old age having touched me? At-Tabari explains the sense twice over: li-an massaniya al-kibar and bi-an massaniya al-kibar, because old age has touched me, or with old age having touched me. On his reading the clause names the circumstance against which the news arrives.",
+            "bn": "বয়সের বাক্যাংশটি প্রশ্নের সঙ্গে যুক্ত হয়েছে 'আলা দিয়ে, যার সাধারণ অর্থ উপরে। শব্দে শব্দে ধরলে আবাশশারতুমূনী 'আলা আন মাসসানিয়াল কিবার দাঁড়ায়: বার্ধক্য আমাকে ছুঁয়ে যাওয়ার উপর তোমরা কি আমাকে সুসংবাদ দিলে? তাবারী অর্থটা দুইভাবে খুলে বলেন: লি-আন মাসসানিয়াল কিবার আর বি-আন মাসসানিয়াল কিবার। মানে, বার্ধক্য আমাকে ছুঁয়েছে বলে, কিংবা বার্ধক্য ছুঁয়ে যাওয়া অবস্থায়। তাঁর ব্যাখ্যায় বাক্যাংশটি জানায়, কোন পরিস্থিতিতে খবরটি এসে পৌঁছাল।"
+          },
+          {
+            "en": "He supports the reading with two parallels. The first is a verse, haqiqun 'ala an la aqula 'ala Allahi illa al-haqq, where, he says, 'ala an la aqula means bi-an la aqula. He gives no verse number; the words are Musa's (AS) to Pharaoh at 7:105: obligated to say nothing about Allah but the truth. The second comes from ordinary speech: ataytuka annaka tu'ti, fa-lam ajidka tu'ti, I came to you because you give, and did not find you giving. In both, the clause after an gives the ground.",
+            "bn": "এই ব্যাখ্যার পক্ষে তিনি দুটি দৃষ্টান্ত দেন। প্রথমটি একটি আয়াত: হাকীকুন 'আলা আন লা আকূলা 'আলাল্লাহি ইল্লাল হাক্ক। তাঁর মতে সেখানে 'আলা আন লা আকূলা মানে বি-আন লা আকূলা। আয়াত নম্বর তিনি দেন না। কথাগুলো ৭:১০৫ আয়াতে, ফিরআউনের সামনে মূসা (আঃ)-এর মুখে: আল্লাহর ব্যাপারে সত্য ছাড়া কিছু না বলা আমার কর্তব্য। দ্বিতীয়টি সাধারণ কথাবার্তা থেকে: আতাইতুকা আন্নাকা তু'তী, ফালাম আজিদকা তু'তী। তুমি দান করো বলে তোমার কাছে এলাম, কিন্তু দেখলাম তুমি দাও না। দুই জায়গাতেই আন-এর পরের অংশটি ভিত্তি জানায়।"
+          },
+          {
+            "en": "Al-Qurtubi parses it another way. He calls an here masdariyya, the particle that turns the verb after it into a verbal noun, and rewrites the phrase as 'ala massi al-kibari iyyaya wa-zawjati: upon old age touching me and my wife. Al-Baghawi glosses it as 'ala hal al-kibar, in the state of old age. The three explanations stand close together. At-Tabari names a cause, al-Qurtubi a verbal noun after upon, al-Baghawi a state, and in all three the clause sets his age as the backdrop of the news.",
+            "bn": "কুরতুবী ব্যাকরণটা ভিন্নভাবে বিশ্লেষণ করেন। তাঁর মতে এখানে আন হলো মাসদারিয়্যা, অর্থাৎ যে অব্যয় পরের ক্রিয়াকে ক্রিয়াবাচক বিশেষ্যে পরিণত করে। তাই তিনি বাক্যাংশটি লেখেন এভাবে: 'আলা মাসসিল কিবারি ইয়্যায়া ওয়া যাওজাতী, আমাকে ও আমার স্ত্রীকে বার্ধক্য ছুঁয়ে যাওয়ার উপর। বাগাভীর ব্যাখ্যা: 'আলা হালিল কিবার, বার্ধক্যের অবস্থায়। তিনটি ব্যাখ্যা কাছাকাছি। তাবারী বলেন কারণের কথা, কুরতুবী 'আলার পরে ক্রিয়াবাচক বিশেষ্যের কথা, বাগাভী অবস্থার কথা। তিনটিতেই বাক্যাংশটি তাঁর বয়সকে খবরের পটভূমি হিসেবে দাঁড় করায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wife This Telling Leaves Out",
+          "bn": "এ বর্ণনায় অনুপস্থিত স্ত্রী"
+        },
+        "p": [
+          {
+            "en": "Al-Hijr tells this visit without Ibrahim's wife. From 15:51 to 15:60 the only woman mentioned is the wife of Lut, in 15:60, who is decreed to stay behind. The verse itself speaks of one old age: massaniya, it has touched me. Yet the commentators bring his wife in at once. At-Tabari reports from Mujahid, through four chains that meet at Ibn Abi Najih and a fifth, giving the like, through Ibn Jurayj: 'ajiba min kibarihi wa-kibari imra'atihi, he wondered at his own old age and at his wife's.",
+            "bn": "সূরা হিজর এই সাক্ষাতের কথা বলে ইবরাহীম (আঃ)-এর স্ত্রীর উল্লেখ ছাড়াই। ১৫:৫১ থেকে ১৫:৬০ পর্যন্ত একজন নারীরই উল্লেখ আছে, তিনি লূত (আঃ)-এর স্ত্রী, ১৫:৬০ আয়াতে, যার পেছনে থেকে যাওয়া নির্ধারিত ছিল। আয়াতটি নিজেও একজনেরই বার্ধক্যের কথা বলে: মাসসানিয়া, আমাকে ছুঁয়েছে। তবু তাফসীরকারেরা সঙ্গে সঙ্গে তাঁর স্ত্রীকে আলোচনায় আনেন। তাবারী মুজাহিদের বক্তব্য আনেন চারটি সনদে, যেগুলো ইবনে আবী নাজীহের কাছে গিয়ে মিলেছে, আর পঞ্চম একটি সনদে ইবনে জুরাইজ হয়ে, একই কথা: 'আজিবা মিন কিবারিহী ওয়া কিবারিমরা'আতিহী। তিনি নিজের বার্ধক্যে আর স্ত্রীর বার্ধক্যে বিস্মিত হয়েছিলেন।"
+          },
+          {
+            "en": "The others follow the same line. Ibn Kathir says he spoke in wonder at his old age and the old age of his wife. Al-Muyassar's paraphrase reads: and I am old, and my wife likewise. Al-Qurtubi folds her into his grammar: upon old age touching me and my wife. Then he adds, wa-qad taqaddama fi Hud wa-Ibrahim, and this has come before, in Hud and Ibrahim. He names the two surahs and no verse, so the verses cited next are the reader's guide to where the theme appears, not his.",
+            "bn": "অন্যরাও একই পথে চলেন। ইবনে কাসীর বলেন, তিনি কথাটি বলেছিলেন নিজের ও স্ত্রীর বার্ধক্যে বিস্মিত হয়ে। মুয়াসসারের ভাষ্য: আমি বৃদ্ধ, আমার স্ত্রীও তাই। কুরতুবী স্ত্রীকে তাঁর ব্যাকরণের ব্যাখ্যার ভেতরেই নিয়ে আসেন: আমাকে ও আমার স্ত্রীকে বার্ধক্য ছুঁয়ে যাওয়ার উপর। তারপর যোগ করেন, ওয়া কাদ তাকাদ্দামা ফী হূদ ওয়া ইবরাহীম, এ আলোচনা আগে সূরা হূদ ও সূরা ইবরাহীমে এসেছে। তিনি সূরা দুটির নাম বলেন, কোনো আয়াতের নম্বর দেন না। তাই এরপর যে আয়াতগুলোর উল্লেখ আসছে, সেগুলো পাঠকের সুবিধার জন্য, কুরতুবীর দেওয়া নয়।"
+          },
+          {
+            "en": "In Surah Hud the wonder is voiced by the wife herself, with her husband beside her: a-alidu wa-ana 'ajuzun wa-hadha ba'li shaykha, shall I give birth when I am an old woman, and this husband of mine an old man? (11:72). In 51:29 she says two words, 'ajuzun 'aqim, an old woman, barren. In Surah Ibrahim it is his thanks at 14:39: praise be to Allah, who granted me, 'ala al-kibar, in old age, Isma'il and Ishaq. Al-Hijr gives the reply one speaker; the commentators set her age beside his.",
+            "bn": "সূরা হূদে বিস্ময় প্রকাশ করেন স্ত্রী নিজেই, স্বামীকে পাশে রেখে: আআলিদু ওয়া আনা 'আজূযুন ওয়া হাযা বা'লী শাইখা, আমি সন্তান জন্ম দেব, অথচ আমি বৃদ্ধা আর আমার এই স্বামীও বৃদ্ধ? (১১:৭২)। ৫১:২৯ আয়াতে তিনি বলেন মাত্র দুটি শব্দ: 'আজূযুন 'আকীম, বৃদ্ধা, বন্ধ্যা। সূরা ইবরাহীমে আছে ১৪:৩৯ আয়াতে ইবরাহীম (আঃ)-এর কৃতজ্ঞতা: সব প্রশংসা আল্লাহর, যিনি আমাকে 'আলাল কিবার, বার্ধক্যে, ইসমাঈল ও ইসহাককে দান করেছেন। সূরা হিজরে জবাবের বক্তা একজনই। তাফসীরকারেরা তাঁর বয়সের পাশে স্ত্রীর বয়সটাও রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question of Wonder, or Asking",
+          "bn": "বিস্ময়ের প্রশ্ন, নাকি জানতে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-bima tubashshirun: then with what do you give good news? Bima is bi, with, joined to ma, what. At-Tabari and al-Baghawi both render it fa-bi-ayyi shay'in tubashshirun, with what thing, then, do you give news? Al-Muyassar sharpens the noun: fa-bi-ayyi u'jubatin tubashshirunani, with what marvel do you give me news? As-Sa'di turns it to the manner of the thing: 'ala ayyi wajhin tubashshirun wa-qad 'udimat al-asbab, in what way do you give news, when the means have ceased to be?",
+            "bn": "ফাবিমা তুবাশশিরূন: তাহলে কীসের সুসংবাদ দিচ্ছ? বিমা গঠিত হয়েছে বি, সঙ্গে, আর মা, কী, এই দুইয়ে মিলে। তাবারী ও বাগাভী দুজনেই অর্থ করেন ফাবিআইয়ি শাইয়িন তুবাশশিরূন, তাহলে কোন জিনিসের সুসংবাদ দিচ্ছ? মুয়াসসার শব্দটিকে আরও ধারালো করেন: ফাবিআইয়ি উ'জূবাতিন তুবাশশিরূনানী, কোন আজব ব্যাপারের সুসংবাদ আমাকে দিচ্ছ? সা'দী প্রশ্নটিকে নিয়ে যান ঘটনার ধরনের দিকে: 'আলা আইয়ি ওয়াজহিন তুবাশশিরূন ওয়া কাদ 'উদিমাতিল আসবাব। উপায়-উপকরণ যখন আর নেই, তখন কোন পথে এই সুসংবাদ?"
+          },
+          {
+            "en": "What kind of question is it? Al-Qurtubi records two answers and does not choose between them. First, istifham ta'ajjub, a question of wonder, which voices amazement. Then, introduced with qila, it is said: istifham haqiqi, a real question, which seeks an answer. Three others speak only of wonder. Al-Baghawi says Ibrahim (AS) spoke 'ala tariq at-ta'ajjub, by way of wonder, and al-Muyassar and as-Sa'di both open their paraphrase with muta'ajjiban, in wonder. None of the fetched commentators argues against the second view; it is simply not taken up.",
+            "bn": "প্রশ্নটি কোন ধরনের? কুরতুবী দুটি উত্তর উল্লেখ করেন, কোনোটিকে বেছে নেন না। প্রথমটি ইস্তিফহামু তা'আজ্জুব, বিস্ময়ের প্রশ্ন, যা অবাক হওয়াকে প্রকাশ করে। এরপর কীলা, বলা হয়, দিয়ে আনেন দ্বিতীয়টি: ইস্তিফহামুন হাকীকী, সত্যিকারের প্রশ্ন, যা উত্তর জানতে চায়। অন্য তিনজন শুধু বিস্ময়ের কথা বলেন। বাগাভী বলেন, ইবরাহীম (আঃ) কথাটি বলেছিলেন 'আলা তারীকিত তা'আজ্জুব, বিস্ময়ের ভঙ্গিতে। মুয়াসসার ও সা'দী দুজনেই তাঁদের ব্যাখ্যা শুরু করেন মুতা'আজ্জিবান, বিস্মিত হয়ে, এই শব্দে। দেখা তাফসীরগুলোর কেউ দ্বিতীয় মতের বিরুদ্ধে যুক্তি দেন না, শুধু সেটি নিয়ে আলোচনা করেন না।"
+          },
+          {
+            "en": "Ibn Kathir's sentence carries two motives at once. Ibrahim spoke muta'ajjiban min kibarihi wa-kibari zawjatihi wa-mutahaqqiqan li-l-wa'd: in wonder at his old age and his wife's, and seeking to make certain of the promise. The abridged English renders the second part as asking for confirmation. So the commentators are left as they stand: al-Qurtubi with two views of the question, Ibn Kathir with wonder joined to a wish for certainty, the others with wonder alone. This article reports each and does not decide between them.",
+            "bn": "ইবনে কাসীরের একটি বাক্যেই দুটি উদ্দেশ্য একসঙ্গে আছে। ইবরাহীম কথাটি বলেছিলেন মুতা'আজ্জিবান মিন কিবারিহী ওয়া কিবারি যাওজাতিহী ওয়া মুতাহাক্কিকান লিল ওয়া'দ: নিজের ও স্ত্রীর বার্ধক্যে বিস্মিত হয়ে, আর প্রতিশ্রুতিটি নিশ্চিত করে নিতে চেয়ে। সংক্ষিপ্ত ইংরেজি তাফসীরে দ্বিতীয় অংশটি এসেছে নিশ্চয়তা চাওয়া হিসেবে। তাফসীরকারেরা তাই যার যার জায়গায় থাকেন। কুরতুবীর কাছে প্রশ্নটির দুটি ব্যাখ্যা, ইবনে কাসীরের কাছে বিস্ময়ের সঙ্গে নিশ্চয়তার আকাঙ্ক্ষা, আর বাকিদের কাছে শুধু বিস্ময়। এই লেখা প্রত্যেকের কথা তুলে ধরে, কারও পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Means Had Run Out",
+          "bn": "উপায় যেখানে ফুরিয়ে গিয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Between the two halves of the verse, as-Sa'di adds a clause that needs care. After 'ala an massaniya al-kibar he writes: wa-sara naw'u iyasin minhu, and a kind of hopelessness of it had set in. The pronoun minhu, of it, points back to the child he named a moment before, bil-walad. The qualifier naw', a kind of, is his own, and the object is a child in old age.",
+            "bn": "সা'দী আয়াতের দুই অংশের মাঝখানে একটি বাক্যাংশ জুড়ে দেন, যা সাবধানে পড়া দরকার। 'আলা আন মাসসানিয়াল কিবার-এর পর তিনি লেখেন: ওয়া সারা নাও'উ ইয়াসিন মিনহু, আর এ ব্যাপারে এক ধরনের নিরাশা এসে গিয়েছিল। মিনহু, এ ব্যাপারে, সর্বনামটি ফিরে যায় একটু আগে তাঁর উল্লেখ করা বিল ওয়ালাদ, সন্তানের দিকে। নাও', এক ধরনের, শব্দটি তাঁর নিজের, আর বিষয় হলো বৃদ্ধ বয়সে সন্তান।"
+          },
+          {
+            "en": "The article reports his words and goes no further. None of the commentators fetched for this verse says that Ibrahim (AS) doubted the power of Allah or the truth of the promise, and at-Tabari, Ibn Kathir, al-Qurtubi, al-Baghawi and al-Muyassar say nothing of hopelessness here at all. The guests' reply in 15:55, that the news is given in truth, and Ibrahim's own words in 15:56 on the mercy of his Lord are set out in the 15:56 article. They are only pointed to here.",
+            "bn": "এই লেখা সা'দীর কথাটুকু তুলে ধরে, এর বেশি কিছু বলে না। এ আয়াতে দেখা তাফসীরগুলোর কেউ বলেন না যে ইবরাহীম (আঃ) আল্লাহর কুদরত বা প্রতিশ্রুতির সত্যতা নিয়ে সংশয়ে পড়েছিলেন। তাবারী, ইবনে কাসীর, কুরতুবী, বাগাভী ও মুয়াসসার এখানে নিরাশার কোনো কথাই তোলেন না। ১৫:৫৫ আয়াতে অতিথিদের জবাব, খবরটি সত্যসহ দেওয়া হয়েছে, আর ১৫:৫৬ আয়াতে রবের রহমত নিয়ে ইবরাহীম (আঃ)-এর নিজের কথা, দুটোই ১৫:৫৬ আয়াতের লেখায় আলোচিত হয়েছে। এখানে শুধু সেদিকে ইঙ্গিত করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tubashshiruna, Tubashshiruni, Tubashshirunni",
+          "bn": "তুবাশশিরূনা, তুবাশশিরূনি, তুবাশশিরূন্নি"
+        },
+        "p": [
+          {
+            "en": "The verse's last word was read in several ways, and al-Qurtubi and al-Baghawi both record it. The readers not named, al-baqun in al-Qurtubi and al-akharun in al-Baghawi, read tubashshiruna, the final nun with a and nothing joined to it. Nafi' read tubashshiruni, with a light i on the nun, and al-Qurtubi names Shayba with him. Ibn Kathir, and in al-Qurtubi's list Ibn Muhaysin, read tubashshirunni, with the nun doubled and given i. This Ibn Kathir is a Qur'an reader, not the commentator quoted above.",
+            "bn": "আয়াতের শেষ শব্দটি একাধিকভাবে পড়া হয়েছে, কুরতুবী ও বাগাভী দুজনেই তা উল্লেখ করেন। যাঁদের নাম আলাদা করে বলা হয়নি, কুরতুবীর ভাষায় আল-বাকূন আর বাগাভীর ভাষায় আল-আখারূন, তাঁরা পড়েছেন তুবাশশিরূনা, শেষ নূনে যবর দিয়ে, সঙ্গে আর কিছু জোড়া ছাড়াই। নাফে' পড়েছেন তুবাশশিরূনি, নূনে হালকা যের দিয়ে। কুরতুবী তাঁর সঙ্গে শাইবার নামও বলেন। ইবনে কাসীর, আর কুরতুবীর তালিকায় ইবনে মুহাইসিনও, পড়েছেন তুবাশশিরূন্নি, নূনে তাশদীদ আর যের দিয়ে। এই ইবনে কাসীর কুরআনের কারী, উপরে উদ্ধৃত তাফসীরকার নন।"
+          },
+          {
+            "en": "Both commentators explain what the i carries. Al-Baghawi says that in the doubled reading the nun of the plural verb was merged into the nun that marks me. Al-Qurtubi writes out the full form, tubashshirunani, and says one nun was assimilated into the other. For the light reading he compares a-tuhajjunni, do you argue with me, the form at 6:80, and says its reasoning was given earlier. So two readings say: of what do you give me news? The rest say: of what do you give news?",
+            "bn": "যেরটি কী বহন করে, দুজনেই তা ব্যাখ্যা করেন। বাগাভী বলেন, তাশদীদের পাঠে বহুবচন ক্রিয়ার নূন মিশে গেছে আমাকে বোঝানো নূনের সঙ্গে। কুরতুবী পূর্ণ রূপটি লিখে দেখান, তুবাশশিরূনানী, আর বলেন একটি নূন অন্যটির মধ্যে মিলিয়ে দেওয়া হয়েছে। হালকা পাঠের ক্ষেত্রে তিনি তুলনা করেন আতুহাজ্জুন্নী, তোমরা কি আমার সঙ্গে বিতর্ক করছ, এই শব্দের সঙ্গে, যা আছে ৬:৮০ আয়াতে। সঙ্গে জানান, এর কারণ আগেই বলা হয়েছে। ফলে দুটি পাঠের অর্থ: আমাকে কীসের সুসংবাদ দিচ্ছ? বাকিদের পাঠে: কীসের সুসংবাদ দিচ্ছ?"
+          },
+          {
+            "en": "Al-Qurtubi's list carries two more readings, and both are brief. Al-A'mash read bashshartumuni, without the alif, so the word lacks the opening a- that makes the question. And al-Hasan read tujal, with u on the first letter, which is the guests' word la tawjal in 15:53, noted here in passing. Al-Qurtubi lists these without comment on their standing, and the article builds nothing on them.",
+            "bn": "কুরতুবীর তালিকায় আরও দুটি পাঠ আছে, দুটিই সংক্ষেপে। আ'মাশ পড়েছেন বাশশারতুমূনী, আলিফ ছাড়া, ফলে শব্দের শুরুতে প্রশ্নবোধক আ-টি থাকে না। আর হাসান পড়েছেন তূজাল, প্রথম অক্ষরে পেশ দিয়ে। এটি ১৫:৫৩ আয়াতে অতিথিদের শব্দ লা তাওজাল, যার কথা কুরতুবী এখানে প্রসঙ্গক্রমে বলেন। এসব পাঠের মান নিয়ে কুরতুবী কোনো মন্তব্য করেন না, আর এই লেখাও এগুলোর উপর কিছু দাঁড় করায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming the Years, Then Asking",
+          "bn": "বয়সের কথা বলে, তারপর প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "No commentary fetched for this verse attaches a hadith to it or gives an occasion of revelation, so none is quoted here. What the sources give instead is a man in a particular moment. He has received strangers, told them he was afraid of them, and heard from them that a son is coming. He answers with the plainest fact of his life, his age, and with a question.",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীরে এর সঙ্গে যুক্ত কোনো হাদীস বা নাযিলের প্রেক্ষাপট নেই, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি। তার বদলে উৎসগুলো দেখায় এক বিশেষ মুহূর্তের একজন মানুষকে। তিনি অচেনা অতিথিদের ঘরে নিয়েছেন, তাঁদের বলেছেন যে তিনি শঙ্কিত, আর তাঁদের মুখেই শুনেছেন, তাঁর ছেলে আসছে। জবাবে তিনি বলেন নিজের জীবনের সবচেয়ে সাদামাটা সত্য, তাঁর বয়স, আর করেন একটি প্রশ্ন।"
+          },
+          {
+            "en": "That moment is open to any reader. The Qur'an records Ibrahim (AS) and Zakariyya (AS) each naming old age aloud when news of a son arrived, and it keeps their words. A believer may likewise say: this is where my life stands, and I do not see how. The verse shows the question asked, with the facts laid on the table and nothing hidden. The next two verses show the news confirmed and where his heart stood; here it is enough to see that he asked.",
+            "bn": "এ মুহূর্ত যেকোনো পাঠকের জন্যই খোলা। পুত্রের সুসংবাদ আসার পর ইবরাহীম (আঃ) ও যাকারিয়া (আঃ) দুজনেই মুখ ফুটে বার্ধক্যের কথা বলেছেন, আর কুরআন তাঁদের সেই কথা সংরক্ষণ করেছে। একজন মুমিনও তেমনি বলতে পারেন: আমার জীবন এখন এই জায়গায়, আর কীভাবে হবে, আমি বুঝতে পারছি না। আয়াতটি দেখায় প্রশ্নটি করা হয়েছে, বাস্তবতা সামনে রেখে, কিছু না লুকিয়ে। খবরটি আবার নিশ্চিত করা আর ইবরাহীম (আঃ)-এর অন্তরের অবস্থান পরের দুই আয়াতের বিষয়। এখানে এটুকু দেখাই যথেষ্ট যে তিনি প্রশ্ন করেছিলেন।"
+          }
+        ]
+      }
+    ]
+  },
   "15:56": {
     "sections": [
       {

@@ -46557,6 +46557,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Satan has no authority over Allah's servants except those who follow him: refuse to follow, seek refuge with Allah, and if you slip, return to Him at once in repentance.",
     "lessonBn": "যারা শয়তানের পিছু নেয় তারা ছাড়া আল্লাহর বান্দাদের উপর তার কোনো আধিপত্য নেই। তাই তার পিছু নেবেন না, আল্লাহর আশ্রয় চান, আর পা পিছলে গেলে সঙ্গে সঙ্গে তওবা করে তাঁর দিকে ফিরে আসুন।"
+  },
+  "15:54": {
+    "reflectionEn": "Strangers have just told an old man that he will have a son. He does not pretend the years away. He names them: have you given me this news, when old age has touched me? Then of what are you giving me news? The verse keeps his honesty and his wonder side by side. He does not hide the facts to sound more hopeful, and he does not let the facts end the conversation. He asks, and lets the answer come. That is one way to receive news that seems too large for one's life. When something good reaches me, do I wave it away as impossible, or do I bring my question to the One who sent it?",
+    "reflectionBn": "অচেনা কয়েকজন অতিথি এক বৃদ্ধ মানুষকে এইমাত্র জানিয়েছে, তাঁর ছেলে হবে। তিনি বয়সটাকে চাপা দেন না। মুখ ফুটে বলেন: বার্ধক্য আমাকে ছুঁয়ে গেছে, তবু তোমরা আমাকে এই সুসংবাদ দিচ্ছ? তাহলে কীসের সুসংবাদ দিচ্ছ? আয়াতটি তাঁর সততা আর বিস্ময় পাশাপাশি রেখে দেয়। বেশি আশাবাদী শোনাতে তিনি বাস্তবতা লুকান না। আবার বাস্তবতাকেও কথার শেষ বলে মেনে নেন না। প্রশ্ন করেন, তারপর উত্তর আসতে দেন। জীবনের তুলনায় বড় মনে হয় এমন খবর গ্রহণ করার এ এক ধরন। ভালো কিছু যখন আমার কাছে আসে, আমি কি অসম্ভব বলে উড়িয়ে দিই, নাকি আমার প্রশ্নটা নিয়ে যাই তাঁর কাছে, যিনি খবরটা পাঠিয়েছেন?",
+    "pointsEn": [
+      "What good thing have I stopped asking Allah for because the usual means seem to have run out?",
+      "When I describe the hard facts of my situation, do I say them as a question to my Lord or as a final verdict?",
+      "Can I hold honesty and wonder together, without hiding my limits to look more faithful?",
+      "When someone brings me unexpected good news, do I ask to understand it, or dismiss it before they finish?",
+      "What would change if I remembered that my age and my circumstances are already known to the One who gives?"
+    ],
+    "pointsBn": [
+      "চেনা উপায়গুলো ফুরিয়ে গেছে মনে করে আল্লাহর কাছে কোন ভালো জিনিস চাওয়া আমি ছেড়ে দিয়েছি?",
+      "নিজের অবস্থার কঠিন দিকগুলো যখন বলি, তখন কি রবের কাছে প্রশ্ন হিসেবে বলি, নাকি শেষ রায় হিসেবে?",
+      "নিজের সীমাবদ্ধতা লুকিয়ে বেশি ঈমানদার দেখানোর চেষ্টা না করে, আমি কি সততা আর বিস্ময় একসঙ্গে ধরে রাখতে পারি?",
+      "কেউ যখন অপ্রত্যাশিত সুখবর আনে, আমি কি বুঝে নিতে প্রশ্ন করি, নাকি তার কথা শেষ হওয়ার আগেই উড়িয়ে দিই?",
+      "যদি মনে রাখতাম, আমার বয়স আর আমার অবস্থা দাতার আগে থেকেই জানা, তাহলে আমার মধ্যে কী বদলাত?"
+    ],
+    "lessonEn": "Name the facts of your situation honestly, but do not let them close the door: bring your wonder to Allah as a question, and let His answer come.",
+    "lessonBn": "নিজের অবস্থার বাস্তবতা সৎভাবে স্বীকার করুন, কিন্তু তা দিয়ে দরজা বন্ধ করে দেবেন না। বিস্ময়টুকু প্রশ্ন হয়ে আল্লাহর কাছে যাক, আর তাঁর উত্তর আসতে দিন।"
   }
 };
 
