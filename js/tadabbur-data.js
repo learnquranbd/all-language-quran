@@ -48873,6 +48873,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your deeds confirm the faith you claim, hold to it in ease and hardship, and hope for the Garden as Allah's gift, for He does whatever He intends.",
     "lessonBn": "যে ঈমানের দাবি করেন, আমল দিয়ে তা সত্য প্রমাণ করুন, সুখে-দুঃখে তার উপর অটল থাকুন, আর জান্নাতকে আল্লাহর দান হিসেবে আশা করুন, কারণ তিনি যা চান তা-ই করেন।"
+  },
+  "22:34": {
+    "reflectionEn": "Every community of believers before us was given a rite, and the verse names its purpose in one clause: that they mention the name of Allah over the animals He provided. The law, the place and the form changed from one messenger to the next. The name did not. Then the verse turns to me: your god is one God, so submit to Him, and give good tidings to the humble. A rite can be kept with the hands while the heart is elsewhere, and the name can be said out of habit. The verse ties the act to the name and the name to submission. When I give, do I remember who gave it to me first? And whose approval am I really after?",
+    "reflectionBn": "আমাদের আগের প্রতিটি মুমিন সম্প্রদায়কে একটা করে কুরবানীর নিয়ম দেওয়া হয়েছিল। আয়াত তার উদ্দেশ্য বলে দেয় এক বাক্যে: আল্লাহ যে পশু রিযক হিসেবে দিয়েছেন, তার উপর যেন তারা তাঁর নাম নেয়। এক রাসূল থেকে আরেক রাসূলে শরীয়ত বদলেছে, জায়গা বদলেছে, পদ্ধতিও বদলেছে। নামটা বদলায়নি। তারপর আয়াত আমার দিকে ফেরে: তোমাদের ইলাহ একমাত্র ইলাহ, কাজেই তাঁর কাছেই আত্মসমর্পণ করো, আর বিনীতদের সুসংবাদ দাও। হাত দিয়ে আমল করা যায়, অথচ মন পড়ে থাকে অন্য কোথাও। আল্লাহর নামও মুখে আসে নিছক অভ্যাসে। আয়াতটি কাজকে বাঁধে নামের সাথে, আর নামকে বাঁধে আত্মসমর্পণের সাথে। আমি যখন কিছু দিই, মনে কি থাকে যে প্রথমে দিয়েছেন তিনিই? আর আসলে আমি কার সন্তুষ্টি চাইছি?",
+    "pointsEn": [
+      "When I eat, spend or give from what I have, do I say His name over it as the Provider, or only out of habit?",
+      "Which act of worship do I keep in its outward form while my heart has drifted from the One it is for?",
+      "Do I let differences of form between communities hide from me the one God they were all called to?",
+      "Where do I still stand on the high ground of pride when the verse asks for the low ground of humility?",
+      "When I am wronged, can I answer without becoming a wrongdoer myself?"
+    ],
+    "pointsBn": [
+      "নিজের সম্পদ থেকে যখন খাই, খরচ করি বা দান করি, তখন কি রিযকদাতা হিসেবে তাঁর নাম নিই, নাকি নামটা আসে শুধু অভ্যাসে?",
+      "কোন ইবাদতের বাইরের চেহারাটা আমি ধরে রেখেছি, অথচ যাঁর জন্য সে ইবাদত, মন তাঁর কাছ থেকে সরে গেছে?",
+      "সম্প্রদায়ে সম্প্রদায়ে পদ্ধতির ফারাক দেখে আমি কি ভুলে যাই যে সবাইকে একই ইলাহর দিকে ডাকা হয়েছিল?",
+      "আয়াত চায় বিনয়ের নিচু জমি, অথচ কোথায় আমি এখনো অহংকারের উঁচু জায়গায় দাঁড়িয়ে আছি?",
+      "কেউ আমার উপর অন্যায় করলে আমি কি নিজে অন্যায়কারী না হয়ে জবাব দিতে পারি?"
+    ],
+    "lessonEn": "Every rite was given so that Allah's name be mentioned over His provision. Say His name over what He gives you, submit to Him alone, and keep your heart low before Him.",
+    "lessonBn": "প্রতিটি কুরবানীর নিয়ম দেওয়া হয়েছে যাতে আল্লাহর দেওয়া রিযকের উপর তাঁর নাম নেওয়া হয়। তিনি যা দেন তার উপর তাঁর নাম নিন, শুধু তাঁরই কাছে আত্মসমর্পণ করুন, আর তাঁর সামনে মনকে নত রাখুন।"
   }
 };
 

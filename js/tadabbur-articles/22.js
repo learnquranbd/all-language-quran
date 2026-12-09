@@ -2103,6 +2103,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:34": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Rite in Every Community",
+          "bn": "প্রতিটি উম্মতের কুরবানী"
+        },
+        "p": [
+          {
+            "en": "The verses just before this one speak of the animals brought to the Ancient House: there are benefits in them until a set term, and then their place of sacrifice is at the House (22:33). Al-Qurtubi joins the two passages. Having mentioned the animals of sacrifice, he says, Allah made clear that no community was ever without them. Ibn Kathir opens the same way: Allah is telling us that slaughtering the rites and shedding blood in His name has always been prescribed in every religion. The rite taught at the House had a long ancestry.",
+            "bn": "এর ঠিক আগের আয়াতগুলোর বিষয় প্রাচীন ঘরের দিকে নিয়ে যাওয়া পশু। নির্দিষ্ট সময় পর্যন্ত তাতে নানা উপকার আছে, তারপর সেগুলোর কুরবানীর জায়গা সেই ঘরের কাছে (২২:৩৩)। কুরতুবী দুই অংশকে জোড়া দেন। তাঁর কথায়, কুরবানীর পশুর কথা বলার পর আল্লাহ জানিয়ে দিলেন, কোনো উম্মতই এ থেকে খালি ছিল না। ইবন কাসীরও শুরু করেন একইভাবে: আল্লাহ জানাচ্ছেন, কুরবানী করা আর তাঁর নামে রক্ত প্রবাহিত করা সব ধর্মেই সবসময় বিধিবদ্ধ ছিল। প্রাচীন ঘরে যে আমল শেখানো হচ্ছিল, তার শিকড় অনেক পুরোনো।"
+          },
+          {
+            "en": "Who is meant by every umma? At-Tabari answers: every group of the people of faith in Allah who went before among you, O people. The Muyassar says every believing group that went before, and al-Baghawi says a believing community that went before you. Al-Qurtubi first defines the word, an umma being a people gathered on one way, and then glosses it the same: every believing community. As-Sa'di writes every umma of the earlier nations. On this reading the verse is speaking of believers, not of every crowd that ever slaughtered an animal.",
+            "bn": "প্রতিটি উম্মত বলতে কাদের বোঝানো হয়েছে? তাবারী বলেন: হে মানুষ, তোমাদের আগে আল্লাহর উপর ঈমান আনা যত দল গত হয়েছে, তাদের প্রত্যেকটি। মুয়াসসারের ভাষায়, আগে চলে যাওয়া প্রতিটি মুমিন দল। বাগাভী বলেন, তোমাদের আগে গত হওয়া মুমিন সম্প্রদায়। কুরতুবী আগে শব্দটির সংজ্ঞা দেন: উম্মত হলো এক পথের উপর একত্র হওয়া জনগোষ্ঠী। তারপর তিনিও একই ব্যাখ্যা দেন, প্রতিটি মুমিন সম্প্রদায়। সা'দী লেখেন, আগের জাতিগুলোর প্রতিটি উম্মত। এ পাঠ অনুযায়ী আয়াতের কথা মুমিনদের নিয়ে, পশু জবাই করা যেকোনো জনসমষ্টি নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Mansak Can Mean",
+          "bn": "মানসাক শব্দের নানা অর্থ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi starts from the root. The verb nasaka is used when someone slaughters; the slaughtered animal is a nasika, its plural nusuk, as in or a charity or a sacrifice (2:196). Nusk also means obedience. Then the readings of mansak here. Mujahid said it is the shedding of blood, and at-Tabari relays this from him through several chains, giving his own gloss as a slaughter whose blood they shed. Ibn Kathir records 'Ikrima saying simply: a slaughter. On this side, the rite given to every community is the sacrifice itself.",
+            "bn": "কুরতুবী শুরু করেন ধাতু থেকে। কেউ জবাই করলে বলা হয় নাসাকা। জবাই করা পশুকে বলে নাসীকা, বহুবচনে নুসুক, যেমন আছে 'অথবা সাদাকা কিংবা কুরবানী' (২:১৯৬)। আবার নুসক অর্থ আনুগত্যও। এরপর আসে এ আয়াতে মানসাকের ব্যাখ্যা। মুজাহিদ বলেছেন, এর অর্থ রক্ত প্রবাহিত করা। তাবারী একাধিক সূত্রে তাঁর এ কথা বর্ণনা করেন, আর নিজের ব্যাখ্যায় বলেন: এমন জবাই, যার রক্ত তারা প্রবাহিত করে। ইবন কাসীর ইকরিমার কথা আনেন এক শব্দে: জবাই। এ পক্ষের মতে প্রতিটি উম্মতকে দেওয়া নিয়মটি স্বয়ং কুরবানী।"
+          },
+          {
+            "en": "Others heard a wider word. Ibn Kathir records, through 'Ali ibn Abi Talha, that Ibn 'Abbas said: a festival, and al-Qurtubi gives the same gloss from al-Farra'. Qatada said: Hajj, according to al-Qurtubi, and Ma'arif al-Qur'an reports him as meaning the rites of pilgrimage. Al-Qurtubi also records why the rites of Hajj are called manasik: people return to them again and again, the standing at 'Arafa, the stoning of the pillars, the walking between the hills. Ibn 'Arafa read it as a way of obedience to Allah, since one says that a man followed his people's nusk when he took their way.",
+            "bn": "অন্যরা শব্দটিকে আরও প্রশস্ত অর্থে নিয়েছেন। ইবন কাসীর আলী ইবন আবী তালহার সূত্রে আনেন, ইবন আব্বাস (রাঃ) বলেছেন: ঈদ। কুরতুবী একই ব্যাখ্যা দেন ফাররার নামে। কুরতুবীর বর্ণনায় কাতাদা বলেছেন: হজ্জ। মাআরিফুল কুরআন তাঁর মত তুলে ধরে হজ্জের আনুষ্ঠানিকতা হিসেবে। হজ্জের আমলগুলোকে মানাসিক কেন বলা হয়, সে ব্যাখ্যাও কুরতুবী উল্লেখ করেন: মানুষ বারবার এগুলোর কাছে ফিরে আসে। আরাফায় অবস্থান, জামরায় পাথর মারা, সাঈ। ইবন আরাফা এর অর্থ নিয়েছেন আল্লাহর আনুগত্যের পথ। কারণ কেউ নিজের লোকদের পথ ধরলে আরবরা বলে, সে তাদের নুসক অনুসরণ করেছে।"
+          },
+          {
+            "en": "A third group heard a place. Al-Azhari, in al-Qurtubi's report, held that mansak here points to the place of slaughter, meaning the place of the rite. Al-Farra' said that in Arab speech a mansak is the place a person habitually frequents, for good or for evil. Zayd ibn Aslam went furthest, in Ibn Kathir's record: it is Makka, and Allah never appointed any other mansak for any community. None of these scholars is arguing about what happened. They are asking which sense of a many-sided word this sentence carries.",
+            "bn": "আরেক দল শব্দটিতে দেখেছেন একটি জায়গা। কুরতুবীর বর্ণনায় আযহারীর মত হলো, এখানে মানসাক বলতে জবাইয়ের জায়গা বোঝায়, অর্থাৎ আমল পালনের স্থান। ফাররা বলেছেন, আরবদের ভাষায় মানসাক হলো সেই জায়গা, যেখানে মানুষ ভালো বা মন্দের জন্য নিয়মিত যাতায়াত করে। সবচেয়ে দূরে গেছেন যায়দ ইবন আসলাম। ইবন কাসীরের বর্ণনায় তিনি বলেছেন: এটি মক্কা, আল্লাহ কোনো উম্মতের জন্য এ ছাড়া অন্য কোনো মানসাক কখনো নির্ধারণ করেননি। এই আলেমদের কেউ কী ঘটেছিল তা নিয়ে তর্ক করছেন না। প্রশ্নটা হলো, বহু অর্থের একটি শব্দের কোন অর্থ এই বাক্যে বসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Clause That Tips It",
+          "bn": "যে বাক্যে পাল্লা ঝোঁকে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi does not leave the list open. After setting out the readings he says that the first, Mujahid's, is the clearer, and he gives his reason from the verse itself: that they may mention the name of Allah over what He has provided them of the cattle, which he glosses as over the slaughter of what He provided. For al-Qurtubi the purpose clause tells us which rite is meant.",
+            "bn": "কুরতুবী তালিকাটা খোলা রেখে দেন না। মতগুলো সাজানোর পর তিনি বলেন, প্রথম মত, অর্থাৎ মুজাহিদের মত, বেশি স্পষ্ট। কারণটা তিনি আয়াত থেকেই দেন: যাতে তারা আল্লাহর দেওয়া চতুষ্পদ জন্তুর উপর তাঁর নাম নেয়। তাঁর ব্যাখ্যায় এর মানে, তিনি যা রিযক দিয়েছেন তা জবাইয়ের সময়। কুরতুবীর কাছে উদ্দেশ্য বোঝানো বাক্যটিই বলে দেয়, কোন আমলের কথা হচ্ছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an keeps the word wide. It says mansak can mean the sacrifice of animals, the rites of pilgrimage or the worship of Allah, and that here it can carry all three. It then spells out each. On Mujahid's reading, the sacrifice placed on this umma is nothing new, since earlier peoples were bound to it too. On Qatada's, the rites of pilgrimage were obligatory on earlier ages as well. On Ibn 'Arafa's, worship was owed by every past people, its forms differing while its essence stayed the same. We report al-Qurtubi's preference and Ma'arif's breadth, and settle nothing beyond them.",
+            "bn": "মাআরিফুল কুরআন শব্দটিকে প্রশস্তই রাখে। সেখানে বলা হয়েছে, মানসাক অর্থ হতে পারে পশু কুরবানী, হজ্জের আনুষ্ঠানিকতা কিংবা আল্লাহর ইবাদত, আর এখানে শব্দটি তিনটি অর্থই বহন করতে পারে। তারপর প্রতিটির ফল খুলে বলা হয়েছে। মুজাহিদের ব্যাখ্যায়, এ উম্মতের উপর কুরবানীর দায়িত্ব নতুন কিছু নয়, আগের জাতিগুলোর উপরও তা ছিল। কাতাদার ব্যাখ্যায়, হজ্জের আনুষ্ঠানিকতা আগের যুগের মানুষের উপরও ফরয ছিল। ইবন আরাফার ব্যাখ্যায়, অতীতের সব জাতির উপর ইবাদত ছিল ফরয। ধরন আলাদা ছিল, মূল ছিল একই। আমরা কুরতুবীর পছন্দ আর মাআরিফের প্রশস্ত পাঠ তুলে ধরলাম, এর বাইরে কোনো ফয়সালা দিচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mansak or Mansik",
+          "bn": "মানসাক নাকি মানসিক"
+        },
+        "p": [
+          {
+            "en": "The word has also been recited in two ways. Al-Qurtubi says mansak and mansik are two dialect forms and that the verse has been read with both: the Kufan readers other than 'Asim read the sin with kasra, the rest with fatha. Al-Baghawi names those readers, Hamza and al-Kisa'i, and gives the sense of each. Mansik, like masjid and matla', is a noun of place: a place of slaughter, where the offering is made. Mansak, like madkhal and makhraj, is a verbal noun: the shedding of blood and the slaughter of offerings.",
+            "bn": "শব্দটি দুইভাবে তিলাওয়াতও করা হয়েছে। কুরতুবী বলেন, মানসাক আর মানসিক একই শব্দের দুটি আঞ্চলিক রূপ, আর আয়াতটি দুইভাবেই পড়া হয়েছে। আসিম ছাড়া কুফার কারীরা সীন হরফে যের দিয়ে পড়েছেন, বাকিরা যবর দিয়ে। বাগাভী সেই কারীদের নাম বলেন, হামযা ও কিসাঈ, আর দুই পাঠের অর্থও দেন। মানসিক হলো স্থানবাচক বিশেষ্য, যেমন মাসজিদ ও মাতলা: জবাইয়ের জায়গা, যেখানে কুরবানী দেওয়া হয়। মানসাক হলো ক্রিয়াবাচক বিশেষ্য, যেমন মাদখাল ও মাখরাজ: রক্ত প্রবাহিত করা আর কুরবানীর পশু জবাই করা।"
+          },
+          {
+            "en": "So the two recitations line up with two of the senses already met: the kasra leans toward the place, the fatha toward the act. Al-Baghawi adds that Hamza and al-Kisa'i read the word the same way at the end of the sura, which points to 22:67, where the same phrase returns: for every umma We appointed a mansak which they perform. That verse belongs to its own place in the sura. Here it is enough to see that both recitations keep the slaughter and the name of Allah in view.",
+            "bn": "ফলে দুই তিলাওয়াত আগে দেখা দুটি অর্থের সাথে মিলে যায়। যের ঝোঁকে জায়গার দিকে, যবর ঝোঁকে কাজের দিকে। বাগাভী যোগ করেন, সূরার শেষ দিকেও হামযা ও কিসাঈ শব্দটি একইভাবে পড়েছেন। এতে ২২:৬৭ আয়াতের দিকে ইঙ্গিত মেলে, যেখানে একই কথা ফিরে আসে: প্রতিটি উম্মতের জন্য আমি একটি মানসাক নির্ধারণ করেছি, যা তারা পালন করে। সে আয়াতের আলোচনা তার নিজের জায়গায়। এখানে এটুকু দেখাই যথেষ্ট যে দুই তিলাওয়াতেই জবাই আর আল্লাহর নাম চোখের সামনে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name Over the Provision",
+          "bn": "রিযকের উপর আল্লাহর নাম"
+        },
+        "p": [
+          {
+            "en": "Li-yadhkuru, that they may mention: the verse names the purpose of the rite. As-Sa'di says the wisdom in giving every umma a mansak is to establish His remembrance and to turn people toward thanking Him. The Muyassar reads it the same way: that they mention Allah's name when slaughtering what He provided of these animals, and thank Him. Al-Qurtubi adds the reason the name is owed. Allah commanded that He be mentioned at the slaughter and that the slaughter be for Him, because He is the one who provided it.",
+            "bn": "লি-ইয়াযকুরূ, যাতে তারা উচ্চারণ করে: আয়াত নিজেই আমলের উদ্দেশ্য বলে দেয়। সা'দী বলেন, প্রতিটি উম্মতকে মানসাক দেওয়ার হিকমত হলো আল্লাহর জিকির কায়েম রাখা আর মানুষকে তাঁর শুকরিয়ার দিকে ফেরানো। মুয়াসসারও একইভাবে পড়ে: তিনি যে পশু রিযক দিয়েছেন, তা জবাইয়ের সময় যেন তারা আল্লাহর নাম নেয় আর তাঁর শুকরিয়া আদায় করে। নাম কেন তাঁরই প্রাপ্য, কুরতুবী সে কারণটা যোগ করেন। আল্লাহ হুকুম দিয়েছেন, জবাইয়ের সময় তাঁকে স্মরণ করতে হবে আর জবাই হতে হবে তাঁরই জন্য, কারণ তিনিই এর রিযকদাতা।"
+          },
+          {
+            "en": "The animals are bahimat al-an'am, the beasts of the grazing livestock. At-Tabari explains the restriction: there are beasts that are not livestock, such as horses, mules and donkeys. Al-Baghawi says the same and adds that these may not be brought as offerings. Both record that beasts are called baha'im because they do not speak, at-Tabari introducing it with it is said. The same naming over the same provided animals appears in 22:28, tied there to appointed days, and that verse is read in its own place.",
+            "bn": "পশুগুলো হলো বাহীমাতুল আনআম, গৃহপালিত চতুষ্পদ জন্তু। তাবারী এই সীমা টানার কারণ বলেন: এমন জন্তুও আছে যা আনআম নয়, যেমন ঘোড়া, খচ্চর ও গাধা। বাগাভীও তাই বলেন, আর যোগ করেন যে এগুলো কুরবানীতে চলে না। দুজনেই উল্লেখ করেন, জন্তুগুলোকে বাহাইম বলা হয় কারণ তারা কথা বলে না। তাবারী কথাটি আনেন 'বলা হয়' দিয়ে। দেওয়া পশুর উপর একই নাম নেওয়ার কথা ২২:২৮ আয়াতেও আছে, সেখানে নির্দিষ্ট দিনগুলোর সাথে যুক্ত। সে আয়াতের আলোচনা তার নিজের জায়গায়।"
+          },
+          {
+            "en": "Ibn Kathir illustrates the naming with the report of Anas found in both Sahihs. Sahih Muslim (1966) records it: \"Anas reported that Allah's Messenger (ﷺ) sacrificed with his own hands two horned rams which were white with black markings reciting the name of Allah and glorifying Him (saying Allah-o-Akbar). He placed his foot on their sides (while sacrificing).\" Al-Bukhari (5565) has it too. It records his practice, not an occasion of revelation. Ibn Kathir also relays from Ahmad and Ibn Majah a report of Zayd ibn Arqam on the udhiya's origin and reward; the fetched files give it no grading, so we only mention it.",
+            "bn": "নাম নেওয়ার দৃষ্টান্ত হিসেবে ইবন কাসীর আনাস (রাঃ)-এর বর্ণনা আনেন, যা দুই সহীহ গ্রন্থেই আছে। সহীহ মুসলিম (১৯৬৬) এভাবে বর্ণনা করে: \"আনাস (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ নিজ হাতে শিংওয়ালা দুটি দুম্বা কুরবানী করলেন, যেগুলো ছিল সাদা, গায়ে কালো ছোপ। তিনি আল্লাহর নাম নিলেন আর তাঁর বড়ত্ব ঘোষণা করলেন (আল্লাহু আকবার বলে)। তিনি সেগুলোর পাঁজরের উপর পা রাখলেন (জবাইয়ের সময়)।\" বুখারীতেও (৫৫৬৫) এটি আছে। এ বর্ণনা তাঁর আমলের কথা বলে, আয়াত নাযিলের উপলক্ষ নয়। ইবন কাসীর আহমাদ ও ইবন মাজাহ থেকে যায়দ ইবন আরকাম (রাঃ)-এর একটি বর্ণনাও আনেন, যার বিষয় কুরবানীর সূচনা আর তার সওয়াব। আমাদের সংগৃহীত তাফসীরে এর কোনো মান উল্লেখ নেই, তাই শুধু উল্লেখ করে রাখলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Laws Many, Lord One",
+          "bn": "শরীয়ত অনেক, ইলাহ একজন"
+        },
+        "p": [
+          {
+            "en": "Fa-ilahukum ilahun wahid: for your god is one God. Al-Qurtubi notices the turn. The speech moves from reporting about the past communities to addressing those present: the God is one for all of you, so the sacrifice too should be devoted to Him alone. Al-Baghawi draws the practical line: name only Allah over the sacrifices, since your god is one God. At-Tabari ties the clause further back, to avoiding the filth of idols and false speech (22:30): your god has no partner, so worship Him alone.",
+            "bn": "ফা-ইলাহুকুম ইলাহুন ওয়াহিদ: কারণ তোমাদের ইলাহ একমাত্র ইলাহ। কুরতুবী এখানে কথার মোড় ঘোরা লক্ষ করেন। আগের উম্মতদের খবর দেওয়া থেকে কথা ঘুরে যায় উপস্থিত শ্রোতাদের দিকে: তোমাদের সবার ইলাহ একজনই, তাই কুরবানীও শুধু তাঁর জন্যই হওয়া উচিত। বাগাভী এর ব্যবহারিক দিকটা বলেন: কুরবানীর পশুর উপর শুধু আল্লাহর নাম নাও, কারণ তোমাদের ইলাহ একমাত্র ইলাহ। তাবারী বাক্যটিকে আরও পেছনে বাঁধেন, মূর্তির অপবিত্রতা আর মিথ্যা কথা বর্জনের আদেশের সাথে (২২:৩০): তোমাদের ইলাহর কোনো শরীক নেই, তাই শুধু তাঁরই ইবাদত করো।"
+          },
+          {
+            "en": "Ibn Kathir reads the clause as the thread through every law. Your object of worship is one, he says, even though the laws of the prophets varied and some abrogated others; all of them called people to worship Allah alone, with no partner, and he cites 21:25 for it. As-Sa'di says the same in his own words: though the kinds of law differ, they all agree on this root, the divinity of Allah, singling Him out in worship and leaving shirk. The rites changed shape; the One they were for did not.",
+            "bn": "ইবন কাসীর বাক্যটিকে দেখেন সব শরীয়তের ভেতর দিয়ে চলা এক সুতা হিসেবে। তাঁর কথায়, নবীদের শরীয়ত ভিন্ন ভিন্ন ছিল, একটি আরেকটিকে রহিতও করেছে, তবু তোমাদের মাবুদ একজনই। তাঁরা সবাই মানুষকে ডেকেছেন শরীকবিহীন এক আল্লাহর ইবাদতের দিকে। এর সমর্থনে তিনি ২১:২৫ আয়াত উল্লেখ করেন। সা'দী নিজের ভাষায় একই কথা বলেন: শরীয়তের ধরন আলাদা হলেও সবগুলো এই মূলনীতিতে একমত, আল্লাহর উলূহিয়্যাত, ইবাদতে তাঁকে একক রাখা আর শিরক বর্জন। আমলের রূপ বদলেছে, যাঁর জন্য আমল তিনি বদলাননি।"
+          },
+          {
+            "en": "Then fa-lahu aslimu: so to Him submit. As-Sa'di keeps the exclusivity: yield and submit to Him, not to another, for submission to Him is a road to the Abode of Peace. At-Tabari: humble yourselves to your God in obedience, and lower yourselves before Him by acknowledging servitude. Ibn Kathir: be sincere, and yield to His ruling and His obedience. Al-Qurtubi offers two senses: believe and submit for His right, for His sake and for His favour; or simply obey and comply. The Muyassar adds the command of His Messenger.",
+            "bn": "তারপর ফা-লাহূ আসলিমূ: কাজেই তাঁর কাছেই আত্মসমর্পণ করো। সা'দী একক রাখার দিকটা ধরে রাখেন: অনুগত হও, আত্মসমর্পণ করো তাঁরই কাছে, অন্য কারও কাছে নয়, কারণ তাঁর কাছে আত্মসমর্পণই দারুস সালামে পৌঁছার পথ। তাবারীর ভাষায়: আনুগত্যে তোমাদের ইলাহর সামনে বিনত হও, বান্দা হওয়ার স্বীকৃতি দিয়ে তাঁর সামনে নিজেকে নিচু করো। ইবন কাসীর বলেন: ইখলাস রাখো, তাঁর হুকুম আর আনুগত্যের কাছে নিজেকে সঁপে দাও। কুরতুবী দুটি অর্থ দেন: তাঁর হকের জন্য, তাঁর ওয়াস্তে আর তাঁর নিয়ামতের জন্য ঈমান আনো ও আত্মসমর্পণ করো, অথবা শুধু আনুগত্য করো ও মেনে চলো। মুয়াসসার যোগ করে তাঁর রাসূলের আদেশও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Land That Lies Low",
+          "bn": "নিচু হয়ে থাকা জমি"
+        },
+        "p": [
+          {
+            "en": "The verse closes: wa-bashshiri l-mukhbitin, give good tidings to the humble. Al-Qurtubi gives the root: khabt is land that lies low; al-Baghawi calls it low, settled ground, and Ma'arif al-Qur'an a depressed tract of land, the mukhbit being a person who counts himself lowly. Al-Qurtubi defines him as the humble, reverent believer. At-Tabari's own gloss joins three things: those humbled before Allah in obedience, yielding to Him in servitude, turning back to Him in repentance. He then notes that the interpreters differed over who is meant here.",
+            "bn": "আয়াতের শেষ কথা: ওয়া বাশশিরিল মুখবিতীন, বিনীতদের সুসংবাদ দাও। কুরতুবী শব্দের মূল বলেন: খাবত হলো নিচু হয়ে থাকা জমি। বাগাভী বলেন নিচু, স্থির ভূমি, আর মাআরিফুল কুরআন বলে নিম্নভূমি। মুখবিত হলো সে, যে নিজেকে নিচু মনে করে। কুরতুবীর সংজ্ঞায় মুখবিত হলো বিনয়ী, খুশুওয়ালা মুমিন। তাবারী নিজের ব্যাখ্যায় তিনটি দিক একসাথে আনেন: যারা আনুগত্যে আল্লাহর সামনে বিনত, বান্দা হিসেবে তাঁর কাছে অনুগত, আর তওবা করে তাঁর দিকে ফেরে। তারপর তিনি জানান, এখানে কারা উদ্দেশ্য, তা নিয়ে মুফাসসিরদের মধ্যে মতভেদ আছে।"
+          },
+          {
+            "en": "The early glosses each catch a different side. Mujahid: those at rest in Allah, carried by at-Tabari and al-Baghawi. Qatada: the humble, joined by ad-Dahhak in Ibn Kathir and by Ibn 'Abbas in al-Baghawi. As-Suddi: the fearful. Al-Akhfash: the reverent. An-Nakha'i: the sincere. Al-Kalbi: those whose hearts are soft. Ath-Thawri, in Ibn Kathir: those at rest, content with Allah's decree, surrendered to Him; Ma'arif gives Sufyan's gloss as content with Allah's will in comfort and trouble, poverty and plenty.",
+            "bn": "প্রথম যুগের ব্যাখ্যাগুলো প্রত্যেকটি আলাদা একটি দিক ধরে। মুজাহিদ: যারা আল্লাহতে প্রশান্ত। তাবারী ও বাগাভী তা বর্ণনা করেন। কাতাদা: বিনয়ী। ইবন কাসীরে তাঁর সাথে আছেন দাহহাক, বাগাভীতে ইবন আব্বাস (রাঃ)। সুদ্দী: যারা ভীত। আখফাশ: যারা খুশুওয়ালা। নাখঈ: যারা মুখলিস। কালবী: যাদের অন্তর নরম। ইবন কাসীরে সাওরীর ব্যাখ্যা: যারা প্রশান্ত, আল্লাহর ফয়সালায় সন্তুষ্ট, তাঁর কাছে আত্মসমর্পিত। মাআরিফুল কুরআন সুফইয়ানের ব্যাখ্যা দেয় এভাবে: স্বস্তি ও কষ্টে, অভাব ও প্রাচুর্যে আল্লাহর ইচ্ছায় যারা সন্তুষ্ট।"
+          },
+          {
+            "en": "At-Tabari, al-Qurtubi, al-Baghawi, Ibn Kathir and Ma'arif al-Qur'an all carry the gloss of 'Amr ibn Aws: the mukhbitun are those who do no wrong, and when they are wronged do not take revenge. Ibn Kathir then prefers to let the next verse define them, 22:35, which lists their marks and is read in its own place. As to what the tidings bring, al-Qurtubi says abundant reward, while as-Sa'di and the Muyassar say the good of this world and the next.",
+            "bn": "তাবারী, কুরতুবী, বাগাভী, ইবন কাসীর আর মাআরিফুল কুরআন, সবাই আমর ইবন আওসের ব্যাখ্যা এনেছেন: মুখবিত তারা, যারা অন্যায় করে না, আর তাদের উপর অন্যায় হলে প্রতিশোধ নেয় না। ইবন কাসীর এরপর পরের আয়াত দিয়েই তাদের পরিচয় দেওয়া পছন্দ করেন, ২২:৩৫, যেখানে তাদের গুণগুলো গোনা হয়েছে, আর তার আলোচনা সেখানেই। সুসংবাদটা কিসের, সে প্রশ্নে কুরতুবী বলেন বিপুল সওয়াব, আর সা'দী ও মুয়াসসার বলেন দুনিয়া ও আখিরাতের কল্যাণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Earlier Believers, No Verdict Today",
+          "bn": "পূর্বসূরিদের কথা, আজকের রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The commentators read every umma as the believing communities that went before, and the verse describes the rite given to them. It passes no verdict on any community living today and licenses nothing against any person or people. Ibn Kathir's remark that the laws of the prophets varied and abrogated one another is a statement about law, not a warrant for contempt toward anyone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। মুফাসসিররা প্রতিটি উম্মত বলতে বুঝেছেন আগে গত হওয়া মুমিন সম্প্রদায়গুলো, আর আয়াতটি তাদের দেওয়া আমলের বর্ণনা দেয়। আজ বেঁচে থাকা কোনো সম্প্রদায় সম্পর্কে এটি কোনো রায় দেয় না, কোনো মানুষ বা জাতির বিরুদ্ধে কিছু করার অনুমতিও দেয় না। নবীদের শরীয়ত ভিন্ন ছিল আর একটি আরেকটিকে রহিত করেছে, ইবন কাসীরের এ কথা শরীয়ত সম্পর্কে। কাউকে তুচ্ছ করার ছাড়পত্র এতে নেই।"
+          },
+          {
+            "en": "What the verse leaves the reader is a short chain. The rite was given so that the name would be said; the name is said because He is the Provider; the Provider is one God, so submission belongs to Him alone; and the tidings go to those whose hearts have settled low before Him. Each of us can ask which link we keep only in form, and which we have let go.",
+            "bn": "আয়াতটি পাঠকের হাতে ছোট একটি শিকল রেখে যায়। আমল দেওয়া হয়েছে যাতে নাম নেওয়া হয়। নাম নেওয়া হয় কারণ তিনিই রিযকদাতা। রিযকদাতা একমাত্র ইলাহ, তাই আত্মসমর্পণ শুধু তাঁরই প্রাপ্য। আর সুসংবাদ তাদের জন্য, যাদের অন্তর তাঁর সামনে নিচু হয়ে স্থির হয়েছে। আমরা প্রত্যেকে নিজেকে জিজ্ঞেস করতে পারি, কোন কড়াটা আমি শুধু বাইরের রূপে ধরে রেখেছি, আর কোনটা হাত থেকে ছেড়ে দিয়েছি।"
+          }
+        ]
+      }
+    ]
+  },
   "22:35": {
     "sections": [
       {
