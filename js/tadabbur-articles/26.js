@@ -7103,6 +7103,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:105": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Story Named in Advance",
+          "bn": "আগেভাগে দেওয়া শিরোনাম"
+        },
+        "p": [
+          {
+            "en": "Kadhdhabat qawmu Nuhin al-mursalin: the people of Nuh denied the messengers. The surah has just closed the account of Ibrahim (AS) with its refrain, that in this is a sign, and that your Lord is the Exalted in Might, the Merciful (26:103 and 26:104). With no word of transition, four Arabic words open the next account. They name a people, a prophet and what the people did. Nuh (AS) himself does not speak until 26:106, yet the outcome of his mission is already on the page.",
+            "bn": "কাযযাবাত কাওমু নূহিনিল মুরসালীন: নূহের কওম রাসূলদের মিথ্যাবাদী বলেছিল। ইবরাহীম (আঃ)-এর কাহিনি সূরাটি সবেমাত্র শেষ করেছে তার চেনা ধুয়া দিয়ে: এতে নিদর্শন আছে, আর আপনার রব মহাপরাক্রমশালী, পরম দয়ালু (২৬:১০৩ ও ২৬:১০৪)। কোনো ভূমিকা ছাড়াই আরবি চারটি শব্দ পরের কাহিনির দরজা খুলে দেয়। শব্দগুলোতে আছে একটি কওম, একজন নবী, আর সেই কওম যা করেছিল তার কথা। নূহ (আঃ) নিজে মুখ খুলবেন ২৬:১০৬ আয়াতে গিয়ে। অথচ তাঁর দাওয়াতের পরিণাম এর আগেই পাঠকের সামনে লেখা হয়ে গেছে।"
+          },
+          {
+            "en": "As-Sa'di reads the verse as the heading of all that follows. Here, he says, Allah mentions the denial of Nuh's people of their messenger Nuh, what he answered them and what they answered him, and the outcome of them all. The account that runs to 26:122 has those three parts. There is the denial, named here. There is the exchange, from Nuh's first question in 26:106 to his prayer in 26:117 and 26:118. And there is the end: the ship and the drowning in 26:119 and 26:120, closed by the same refrain.",
+            "bn": "সা'দী আয়াতটিকে পড়েন পরের পুরো অংশের শিরোনাম হিসেবে। তাঁর কথায়, এখানে আল্লাহ উল্লেখ করছেন নূহের কওম কীভাবে তাদের রাসূল নূহকে মিথ্যাবাদী বলেছিল, তিনি তাদের কী জবাব দিয়েছিলেন আর তারা তাঁকে কী জবাব দিয়েছিল, এবং শেষে সবার পরিণাম কী হয়েছিল। ২৬:১২২ পর্যন্ত চলা কাহিনিতে এই তিনটি ভাগই আছে। প্রথমে প্রত্যাখ্যান, যার নাম এই আয়াতেই। তারপর কথা চালাচালি: ২৬:১০৬ আয়াতে নূহের প্রথম প্রশ্ন থেকে ২৬:১১৭ ও ২৬:১১৮ আয়াতে তাঁর দোয়া পর্যন্ত। আর শেষে পরিণাম: ২৬:১১৯ ও ২৬:১২০ আয়াতে নৌকা আর ডুবে যাওয়া, যার পরে আবার সেই একই ধুয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Brother, Many Messengers",
+          "bn": "ভাই একজন, রাসূল অনেক"
+        },
+        "p": [
+          {
+            "en": "The next verse names the one they faced: their brother Nuh (26:106), a single man from among them. Yet the object of the verb here is al-mursalin, the messengers, in the plural. At-Tabari's gloss keeps the plural exactly as it stands: the people of Nuh denied the messengers of Allah whom He sent to them. He does not stop to say how many were sent, or why the word is plural. The question is left open, and the other commentaries fetched for this verse take it up.",
+            "bn": "পরের আয়াতেই জানা যায় তাদের সামনে কে ছিলেন: তাদের ভাই নূহ (২৬:১০৬), তাদেরই মধ্য থেকে একজন মানুষ। অথচ এখানে ক্রিয়ার কর্ম আল-মুরসালীন, রাসূলগণ, বহুবচনে। তাবারী তাঁর ব্যাখ্যায় বহুবচনটা যেমন আছে তেমনই রেখে দেন: নূহের কওম আল্লাহর সেই রাসূলদের মিথ্যাবাদী বলেছিল, যাঁদের তিনি তাদের কাছে পাঠিয়েছিলেন। কতজন পাঠানো হয়েছিল, বা শব্দটা কেন বহুবচন, সে কথায় তিনি থামেন না। প্রশ্নটা খোলা থেকে যায়, আর এই আয়াতের জন্য সংগ্রহ করা অন্য তাফসীরগুলো সেটাই হাতে নেয়।"
+          },
+          {
+            "en": "Al-Qurtubi's note opens with a point of grammar. The verb kadhdhabat carries a feminine ending although qawm, people, is masculine, and he settles it in one clause: the sense is that the company of Nuh's people denied. The article on 26:123 dwells on that point, so it is left there. Al-Qurtubi also says the matter has been treated before, in Surat al-Furqan, where 25:37 speaks of Nuh's people denying the messengers. The rest of his note on this verse is about the plural, and it is the fullest of the answers.",
+            "bn": "কুরতুবীর আলোচনা শুরু হয় ব্যাকরণের একটি কথা দিয়ে। কাওম শব্দটি পুংলিঙ্গ, তবু ক্রিয়া কাযযাবাত এসেছে স্ত্রীলিঙ্গের চিহ্ন নিয়ে। তিনি এর মীমাংসা করেন এক বাক্যে: অর্থ হলো, নূহের কওমের জামাআত, অর্থাৎ গোটা দলটি মিথ্যাবাদী বলেছিল। ২৬:১২৩ আয়াতের প্রবন্ধে এ নিয়ে বিস্তারিত কথা আছে, তাই এখানে আর নয়। কুরতুবী আরও জানান, বিষয়টি আগেই সূরা আল-ফুরকানে আলোচিত হয়েছে, যেখানে ২৫:৩৭ আয়াত নূহের কওমের রাসূলদের মিথ্যাবাদী বলার কথা বলে। এই আয়াতে তাঁর বাকি আলোচনা বহুবচন নিয়ে, আর জবাবগুলোর মধ্যে সেটাই সবচেয়ে পূর্ণাঙ্গ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Command to Believe the Rest",
+          "bn": "বাকিদের মেনে নেওয়ার আদেশ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's first answer is the one he gives without any qualifying word. The verse says al-mursalin, he writes, because whoever denies a messenger has denied the messengers, since every messenger commands belief in all the messengers. On this reading the link runs through a command. Nuh (AS) did not only call his people to worship Allah alone; part of what he told them was to believe every messenger Allah sends. Reject him, and that instruction falls with him, and with it every name it covers.",
+            "bn": "কুরতুবীর প্রথম জবাবটি তিনি দেন কোনো শর্ত বা সংশয়ের শব্দ ছাড়াই। তিনি লেখেন, আয়াতে আল-মুরসালীন বলা হয়েছে, কারণ যে একজন রাসূলকে মিথ্যাবাদী বলে, সে আসলে সব রাসূলকেই মিথ্যাবাদী বলে। কেননা প্রত্যেক রাসূলই সব রাসূলকে সত্য বলে মেনে নেওয়ার আদেশ দেন। এই পাঠে যোগসূত্রটা একটি আদেশ। নূহ (আঃ) তাঁর কওমকে শুধু এক আল্লাহর ইবাদতের দিকেই ডাকেননি। তাঁর কথার একটা অংশ ছিল এই যে, আল্লাহ যত রাসূল পাঠান, সবাইকে বিশ্বাস করো। তাঁকে ফিরিয়ে দিলে সেই আদেশও ফিরে যায়, আর তার সঙ্গে ফিরে যান আদেশের আওতায় থাকা প্রত্যেকে।"
+          },
+          {
+            "en": "Al-Muyassar gives the same reason in almost the same words. The people of Nuh, it says, denied the message of their prophet, and by this they were deniers of all the messengers, because every messenger commands belief in all of them. Ibn Kathir phrases the result in a different register. Their denial of Nuh, he writes, is set in the position of a denial of all the messengers, bi-manzilat, and that is why Allah said the messengers. His wording is about standing: the one denial is counted as the whole.",
+            "bn": "মুয়াসসার প্রায় একই ভাষায় একই কারণ দেয়। তার কথায়, নূহের কওম তাদের নবীর রিসালাত, অর্থাৎ বার্তাকে মিথ্যা বলেছিল, আর এর মধ্য দিয়েই তারা হয়ে গিয়েছিল সব রাসূলের প্রত্যাখ্যানকারী। কারণ প্রত্যেক রাসূল সবাইকে সত্য বলে মানার আদেশ দেন। ইবন কাসীর ফলটা বলেন অন্য সুরে। তিনি লেখেন, নূহকে তাদের মিথ্যাবাদী বলা সব রাসূলকে মিথ্যাবাদী বলার মানযিলায়, অর্থাৎ সেই স্থানে বসানো হয়েছে, আর এ কারণেই আল্লাহ বলেছেন রাসূলগণ। তাঁর শব্দ মর্যাদা বা স্থানের কথা বলে: একটি প্রত্যাখ্যানকে গণ্য করা হয়েছে পুরোটার সমান।"
+          },
+          {
+            "en": "As-Sa'di reaches the same conclusion from a different ground. He explains al-mursalin as all of them, and says Allah made the denial of Nuh like the denial of all the messengers, because they all agreed on one call and on the same reports. So the denial of one of them is a denial of all the truth they brought. Here the link is not an instruction that one messenger gives about the others. It is the sameness of what they all carried, and a refusal of it anywhere refuses it everywhere.",
+            "bn": "সা'দী একই সিদ্ধান্তে পৌঁছান ভিন্ন পথে। তিনি আল-মুরসালীনের ব্যাখ্যা দেন 'তাঁদের সবাই' বলে। তাঁর কথায়, আল্লাহ নূহকে মিথ্যাবাদী বলাকে সব রাসূলকে মিথ্যাবাদী বলার মতো গণ্য করেছেন, কারণ তাঁরা সবাই একই দাওয়াত আর একই সংবাদের উপর একমত ছিলেন। তাই তাঁদের একজনকে মিথ্যাবাদী বলা মানে তাঁরা যত সত্য এনেছেন, তার সবটাকেই মিথ্যা বলা। এখানে যোগসূত্রটা এক রাসূলের মুখে অন্য রাসূলদের সম্পর্কে দেওয়া কোনো আদেশ নয়। যোগসূত্র হলো তাঁরা যা বহন করেছেন, তার অভিন্নতা। কোথাও সেটা ফিরিয়ে দিলে সব জায়গাতেই ফিরিয়ে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Put to al-Hasan",
+          "bn": "হাসান বসরীর সামনে এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi relays the puzzle as it was put to al-Hasan al-Basri. Someone said to him: Abu Sa'id, what do you say about His words, the people of Nuh denied the messengers, and 'Ad denied the messengers, and Thamud denied the messengers, when only one messenger was sent to them? The questioner had noticed that the line is not peculiar to this verse. He quoted it three times, from 26:105, 26:123 and 26:141, and asked about all of them at once.",
+            "bn": "বাগাভী জানান, এই প্রশ্নটা একবার হাসান বসরীর সামনে রাখা হয়েছিল। একজন তাঁকে বলল: হে আবু সাঈদ, আল্লাহর এই কথাগুলো সম্পর্কে আপনি কী বলেন: নূহের কওম রাসূলদের মিথ্যাবাদী বলেছিল, আদ রাসূলদের মিথ্যাবাদী বলেছিল, সামূদ রাসূলদের মিথ্যাবাদী বলেছিল? অথচ তাদের প্রত্যেকের কাছে পাঠানো হয়েছিল একজনমাত্র রাসূল। প্রশ্নকর্তা লক্ষ করেছিলেন, এই বাক্য শুধু এই আয়াতের নয়। তিনি তিনবার তা উদ্ধৃত করেন, ২৬:১০৫, ২৬:১২৩ ও ২৬:১৪১ থেকে, আর তিনটির কথাই একসঙ্গে জিজ্ঞেস করেন।"
+          },
+          {
+            "en": "Al-Hasan's answer is two sentences. The later one came with what the first came with; so when they denied one, they denied the messengers, all of them together. He does not appeal to a command that one messenger gives about another. He appeals to sequence and sameness: what the first brought passed to the later without change, so a people who refused the one man in front of them refused what every one of the others carried. His answer stands closest to as-Sa'di's, in fewer words.",
+            "bn": "হাসান বসরীর জবাব দুই বাক্যের। পরে যিনি এসেছেন, তিনি তা-ই এনেছেন যা প্রথমজন এনেছিলেন। কাজেই তারা যখন একজনকে মিথ্যাবাদী বলল, তখন সব রাসূলকে একসঙ্গেই মিথ্যাবাদী বলল। এক রাসূল অন্য রাসূলদের বিষয়ে যে আদেশ দেন, তিনি সেদিকে যান না। তাঁর যুক্তি ধারাবাহিকতা আর অভিন্নতার। প্রথমজন যা এনেছিলেন, পরের জনের হাতে তা অবিকল পৌঁছেছে। তাই যে কওম সামনে দাঁড়ানো একজন মানুষকে ফিরিয়ে দিল, সে ফিরিয়ে দিল অন্য প্রত্যেকে যা বহন করেছেন সেটাই। তাঁর জবাব সবচেয়ে কাছাকাছি সা'দীর ব্যাখ্যার, শুধু কথা আরও কম।"
+          },
+          {
+            "en": "Applied to Nuh's people, the formula runs in an unusual direction. 'Ad, the Qur'an says, came as successors after the people of Nuh (7:69), so for them a messenger had already gone before Hud (AS), and what he brought was already in the world. Nuh's people were drowned (26:120) and never met the messengers who came after him. Whatever the later one means for them lies ahead of them, not behind. That is where al-Qurtubi's second answer becomes interesting, because it turns on the future.",
+            "bn": "নূহের কওমের বেলায় এই সূত্র চলে অস্বাভাবিক এক দিকে। কুরআন বলছে, আদ জাতি এসেছিল নূহের কওমের পরে, তাদের স্থলাভিষিক্ত হয়ে (৭:৬৯)। তাই তাদের বেলায় হূদ (আঃ)-এর আগেই একজন রাসূল চলে গিয়েছিলেন, আর তাঁর আনা বার্তা আগে থেকেই দুনিয়ায় ছিল। নূহের কওম ডুবে গিয়েছিল (২৬:১২০), তাঁর পরে আসা রাসূলদের তারা দেখেনি। তাই তাদের জন্য 'পরে যিনি এসেছেন' কথাটার অর্থ খুঁজতে হয় সামনে, পেছনে নয়। ঠিক এখানেই কুরতুবীর দ্বিতীয় জবাব মনোযোগ কাড়ে, কারণ সেটা ভবিষ্যৎকে ঘিরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Messengers Not Yet Sent",
+          "bn": "যাঁরা তখনো আসেননি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi introduces his second answer with qila, it was said. On this view they denied Nuh in his prophethood and in what he told them of the coming of messengers after him. The plural is then meant literally, but it reaches forward in time. On this reading Nuh (AS) had told them that others would be sent, and in calling him a liar they called that news a lie as well. In one act they refused the man before them and the messengers he said would follow.",
+            "bn": "কুরতুবী দ্বিতীয় জবাবটি আনেন 'কীলা', অর্থাৎ 'বলা হয়েছে' শব্দ দিয়ে। এই মতে তারা নূহকে মিথ্যাবাদী বলেছিল দুই বিষয়ে: তাঁর নবুওয়াতে, আর তাঁর পরে রাসূলদের আগমন সম্পর্কে তিনি তাদের যে খবর দিয়েছিলেন, তাতে। তখন বহুবচনটা আক্ষরিক অর্থেই, তবে তা সময়ের সামনের দিকে প্রসারিত। এই পাঠ অনুযায়ী নূহ (আঃ) তাদের বলেছিলেন, আরও রাসূল পাঠানো হবে। তাঁকে মিথ্যাবাদী বলে তারা সেই খবরটাকেও মিথ্যা বলল। একই কাজে তারা ফিরিয়ে দিল সামনে দাঁড়ানো মানুষটিকে, আর তিনি যাঁদের আসার কথা বলেছিলেন, তাঁদেরও।"
+          },
+          {
+            "en": "Al-Qurtubi does not name who held this view, and he quotes nothing Nuh said about later messengers. It is recorded as one opinion among three and is kept here at that weight. What it adds is still worth noticing. To call a truthful informant a liar is not to dispute only what he says about the present. Whoever calls a messenger a liar has called his promises and his warnings lies too, including the ones that have not yet come due.",
+            "bn": "এই মত কার, কুরতুবী তা বলেননি। পরের রাসূলদের নিয়ে নূহ ঠিক কী বলেছিলেন, তারও কোনো উদ্ধৃতি তিনি দেননি। মতটি এসেছে তিনটি মতের একটি হিসেবে, এখানেও সেটুকু ওজনেই রাখা হলো। তবু এর সংযোজনটুকু খেয়াল করার মতো। একজন সত্যবাদী সংবাদদাতাকে মিথ্যাবাদী বলা মানে শুধু বর্তমান নিয়ে তাঁর কথায় আপত্তি তোলা নয়। যে একজন রাসূলকে মিথ্যাবাদী বলে, সে তাঁর প্রতিশ্রুতি আর সতর্কবাণীকেও মিথ্যা বলে, যেগুলোর সময় এখনো আসেনি সেগুলোসহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Kind Named, One Man Meant",
+          "bn": "নাম শ্রেণির, উদ্দেশ্য একজন"
+        },
+        "p": [
+          {
+            "en": "The third answer, also introduced with it was said, is the plainest. The genus is mentioned, al-Qurtubi records, and Nuh (AS) is the one meant. On this reading al-mursalin names the class to which the man belonged, the sent ones, and points to the single member of it who stood before them. The verse would then say that they denied a messenger, and would name him by the rank he held rather than by a count. Nothing is claimed about all the messengers.",
+            "bn": "তৃতীয় জবাবটিও এসেছে 'বলা হয়েছে' দিয়ে, আর সেটাই সবচেয়ে সরল। কুরতুবী উল্লেখ করেন, এখানে জাতিবাচক শব্দ বলা হয়েছে, কিন্তু উদ্দেশ্য নূহ (আঃ)। এই পাঠে আল-মুরসালীন শব্দটি সেই শ্রেণির নাম, যার একজন ছিলেন তিনি: প্রেরিতজনেরা। আর শব্দটি ইঙ্গিত করছে সেই শ্রেণির একজনমাত্র সদস্যের দিকে, যিনি তাদের সামনে দাঁড়িয়েছিলেন। তখন আয়াতের কথা দাঁড়ায়: তারা একজন রাসূলকে মিথ্যাবাদী বলেছিল। সংখ্যা দিয়ে নয়, তাঁর পদমর্যাদা দিয়ে তাঁকে চেনানো হচ্ছে। সব রাসূল সম্পর্কে এখানে কোনো দাবি নেই।"
+          },
+          {
+            "en": "The three answers do not collapse into one. The first enlarges the denial to every messenger, because each commands belief in the rest. The second extends it forward, to the messengers Nuh announced. The third keeps it to Nuh alone and reads the plural as naming his kind. Al-Qurtubi states the first without qualification and gives the other two as what was said, and he does not argue between them. They are left here as he left them, side by side, with no verdict on which is right.",
+            "bn": "তিনটি জবাব মিলে একটি হয়ে যায় না। প্রথমটি প্রত্যাখ্যানকে ছড়িয়ে দেয় প্রত্যেক রাসূল পর্যন্ত, কারণ প্রত্যেকে বাকিদের মেনে নেওয়ার আদেশ দেন। দ্বিতীয়টি তাকে টেনে নেয় সামনের দিকে, নূহ যাঁদের আসার খবর দিয়েছিলেন তাঁদের পর্যন্ত। তৃতীয়টি তাকে নূহের মধ্যেই সীমিত রাখে, আর বহুবচনকে পড়ে তাঁর শ্রেণির নাম হিসেবে। কুরতুবী প্রথমটি বলেন কোনো শর্ত ছাড়া, বাকি দুটি দেন 'বলা হয়েছে' হিসেবে, আর এগুলোর মধ্যে কোনো বিতর্কে যান না। এখানেও সেগুলো রাখা হলো তিনি যেভাবে রেখেছেন: পাশাপাশি, কোনটি ঠিক সে রায় ছাড়াই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Judged Untrue",
+          "bn": "কোনটিকে তারা মিথ্যা ঠাওরাল"
+        },
+        "p": [
+          {
+            "en": "The verb itself deserves a moment. Kadhdhaba means to call someone a liar, to declare what he says untrue. It is not the word for ignoring a speaker or failing to hear him. Nuh's people listened, answered and argued, as the verses that follow show, and their verdict was a judgement on his truthfulness. The commentaries fetched for this verse differ, slightly but tellingly, on what that judgement fell on, and each of them names a different object for the verb.",
+            "bn": "ক্রিয়াটি নিয়েই একটু থামা দরকার। কাযযাবা মানে কাউকে মিথ্যাবাদী বলা, তার কথাকে অসত্য ঘোষণা করা। বক্তাকে উপেক্ষা করা বা তার কথা কানে না তোলার জন্য এ শব্দ নয়। পরের আয়াতগুলো দেখায়, নূহের কওম শুনেছে, জবাব দিয়েছে, তর্ক করেছে। তাদের রায়টা ছিল তাঁর সত্যবাদিতার উপর। এই আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোতে সেই রায় ঠিক কিসের উপর পড়েছিল, তা নিয়ে সূক্ষ্ম কিন্তু অর্থবহ পার্থক্য আছে। প্রত্যেকে ক্রিয়াটির আলাদা আলাদা কর্ম চিহ্নিত করে।"
+          },
+          {
+            "en": "Al-Muyassar says they denied the message of their prophet, risalat nabiyyihim, so the object is what he carried. Al-Qurtubi's second answer says they denied him in his prophethood and in his news of messengers to come: the man's claim to be sent, together with what he foretold. Ibn Kathir says his people denied him and carried on in the foul practices of their idol worship, so the denial shows itself as staying where they were. As-Sa'di names the widest object: all that the messengers brought of the truth.",
+            "bn": "মুয়াসসার বলে, তারা তাদের নবীর রিসালাতকে মিথ্যা বলেছিল। এখানে কর্ম তিনি যা বহন করেছিলেন, সেই বার্তা। কুরতুবীর দ্বিতীয় জবাব বলে, তারা তাঁকে মিথ্যাবাদী বলেছিল তাঁর নবুওয়াতে, আর পরে রাসূলদের আসার যে খবর তিনি দিয়েছিলেন তাতে। অর্থাৎ প্রেরিত হওয়ার দাবি, আর সেই সঙ্গে তাঁর আগাম খবর। ইবন কাসীর বলেন, তাঁর কওম তাঁকে মিথ্যাবাদী বলল আর মূর্তিপূজার জঘন্য কাজকর্মে লেগে রইল। এখানে প্রত্যাখ্যানের চেহারা হলো যেখানে ছিল সেখানেই থেকে যাওয়া। সা'দী সবচেয়ে বড় কর্মটির নাম বলেন: রাসূলরা যত সত্য এনেছেন, তার সবটা।"
+          },
+          {
+            "en": "Taken together, these glosses describe one act from four sides. It is a verdict on a message, on a man's claim to be sent, on a way of life the people would not leave, and finally on the truth itself. None of them treats the denial as a misunderstanding. And on the first two of al-Qurtubi's answers, the plural makes the same point from outside: what was refused in that one exchange was more than the people who refused it could measure.",
+            "bn": "সব মিলিয়ে এই ব্যাখ্যাগুলো একটি কাজকে দেখায় চারটি দিক থেকে। রায়টা পড়েছিল একটি বার্তার উপর, একজন মানুষের প্রেরিত হওয়ার দাবির উপর, এমন এক জীবনধারার উপর যা কওমটি ছাড়তে রাজি ছিল না, আর শেষ পর্যন্ত খোদ সত্যের উপর। কোনো ব্যাখ্যাই একে ভুল বোঝাবুঝি বলে না। কুরতুবীর প্রথম দুই জবাব অনুযায়ী বহুবচনটাও বাইরে থেকে একই কথা বলে: সেই একটি কথোপকথনে যা ফিরিয়ে দেওয়া হয়েছিল, তা ছিল অনেক বড়, যারা ফিরিয়ে দিয়েছিল তারা যতটা আন্দাজ করতে পেরেছিল তার চেয়েও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted by What It Contained",
+          "bn": "যা ফিরিয়েছে, হিসাব তারই"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a hadith to it, and none is offered here. One thing also needs saying plainly. The verse describes what Nuh's people did, in one story, and the surah records what followed. It licenses nothing against any living person or community: not against people who do not believe today, and not against anyone a reader dislikes. The judgement on Nuh's people was Allah's, made known by revelation, and no reader inherits the right to pass it on anyone.",
+            "bn": "এই আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, এখানেও তাই কোনো হাদীস আনা হলো না। আরেকটা কথা সোজাসুজি বলা দরকার। আয়াতটি একটিমাত্র কাহিনিতে নূহের কওমের কাজের বর্ণনা দেয়, আর তারপর কী হয়েছিল সূরাটি তা লিখে রাখে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। আজ যারা ঈমান আনেনি তাদের বিরুদ্ধেও নয়, পাঠক যাকে অপছন্দ করেন তার বিরুদ্ধেও নয়। নূহের কওমের উপর রায় ছিল আল্লাহর, ওহীর মাধ্যমে জানানো। কোনো পাঠক উত্তরাধিকার সূত্রে কারও উপর সেই রায় দেওয়ার অধিকার পান না।"
+          },
+          {
+            "en": "Turned inward, the plural asks a hard question. Few people think of themselves as deniers of the messengers. They think they are declining one reminder, from one person, on one day, for reasons that feel sufficient. The verse counts such a refusal by what it contained rather than by how small it felt. On al-Qurtubi's first answer and on al-Hasan's, whoever turns away one truthful bearer of Allah's message has turned away that message, wherever else it is found.",
+            "bn": "নিজের দিকে ফেরালে বহুবচনটা একটা কঠিন প্রশ্ন তোলে। খুব কম মানুষই নিজেকে রাসূলদের প্রত্যাখ্যানকারী ভাবে। তারা ভাবে, একজন মানুষের মুখ থেকে আসা একটা উপদেশ, একটা দিনে, যথেষ্ট কারণ দেখিয়েই তো ফিরিয়ে দিয়েছি। আয়াতটি এমন প্রত্যাখ্যানের হিসাব করে তার ভেতরে কী ছিল তা দিয়ে, সেটাকে কত ছোট মনে হয়েছিল তা দিয়ে নয়। কুরতুবীর প্রথম জবাব আর হাসান বসরীর জবাব অনুযায়ী, যে আল্লাহর বার্তার একজন সত্যবাদী বাহককে ফিরিয়ে দেয়, সে সেই বার্তাটাকেই ফিরিয়ে দেয়, অন্য যেখানেই তা পাওয়া যাক।"
+          },
+          {
+            "en": "The surah does not stop at the denial. After it come Nuh's question, will you not fear Allah, the long exchange that follows, and at the end the refrain that closes the account: your Lord is the Exalted in Might, the Merciful (26:122). Every reader of the verse stands where Nuh's people stood before 26:106, with the call made and not yet answered. The verse has already told how they answered it. How each reader answers it is still open.",
+            "bn": "সূরাটি প্রত্যাখ্যানের কথা বলেই থেমে যায় না। এরপর আসে নূহের প্রশ্ন, তোমরা কি আল্লাহকে ভয় করবে না, তারপর দীর্ঘ কথা চালাচালি, আর শেষে কাহিনি বন্ধ করা সেই ধুয়া: আপনার রব মহাপরাক্রমশালী, পরম দয়ালু (২৬:১২২)। এ আয়াতের প্রত্যেক পাঠক দাঁড়িয়ে আছেন সেখানে, যেখানে ২৬:১০৬ আয়াতের আগে নূহের কওম দাঁড়িয়েছিল: ডাক এসে গেছে, জবাব তখনো দেওয়া হয়নি। তারা কী জবাব দিয়েছিল, আয়াতটি তা আগেই জানিয়ে দিয়েছে। প্রত্যেক পাঠক কী জবাব দেবেন, সেটা এখনো খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "26:106": {
     "sections": [
       {

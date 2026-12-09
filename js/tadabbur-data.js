@@ -50071,6 +50071,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Want the Garden more than what this world holds and work for it now, obeying Allah and leaving what He forbids; on that Day it is brought near to those who did.",
     "lessonBn": "দুনিয়ার সবকিছুর চেয়ে জান্নাতকে বেশি চান, আর আজই তার জন্য কাজ করুন: আল্লাহর হুকুম মানুন, তাঁর নিষেধ ছাড়ুন। সেদিন জান্নাতকে কাছে আনা হবে তাদেরই জন্য, যারা তা করেছে।"
+  },
+  "26:105": {
+    "reflectionEn": "Four words open the story of Nuh: his people denied the messengers. Only one man had stood before them, their own brother, yet the verse counts them as having refused many. The plural is a question in itself, and it has more than one answer. One: every messenger told his hearers to believe the others. Another: the later ones brought what the first had brought. A third: with Nuh they refused the messengers he said would follow him. However it is read, the refusal reached further than the people who made it could see. When I wave away one truthful word, what else am I turning away with it, and whom will I have to refuse next, when they come saying the same?",
+    "reflectionBn": "নূহের কাহিনি শুরু হয় চারটি শব্দে: তাঁর কওম রাসূলদের মিথ্যাবাদী বলেছিল। অথচ তাদের সামনে দাঁড়িয়েছিলেন একজন মানুষ, তাদেরই ভাই। আয়াত তবু বলছে, তারা অনেককে ফিরিয়ে দিয়েছে। এই বহুবচনটাই একটা প্রশ্ন, আর তার জবাব একাধিক। এক জবাব: প্রত্যেক রাসূল তাঁর শ্রোতাদের বলেছেন বাকি সবাইকে বিশ্বাস করতে। আরেক জবাব: পরে যাঁরা এসেছেন, তাঁরা এনেছেন প্রথমজনের আনা কথাই। তৃতীয় জবাব: নূহকে ফেরানোর সময় তারা সেই রাসূলদেরও ফিরিয়ে দিয়েছিল, যাঁদের আসার খবর তিনি দিয়েছিলেন। যেভাবেই পড়া হোক, যারা প্রত্যাখ্যান করেছিল, তাদের চোখ যতদূর যায়, প্রত্যাখ্যানটা গিয়ে পৌঁছেছিল তার চেয়েও দূরে। একটা সত্য কথাকে যখন আমি হাত নেড়ে সরিয়ে দিই, তার সঙ্গে আর কী কী সরিয়ে দিচ্ছি? আর একই কথা নিয়ে পরে যে আসবে, তাকেও কি ফিরিয়ে দিতে হবে?",
+    "pointsEn": [
+      "When I dismiss a reminder, am I judging what was said, or only the person who said it?",
+      "Is there a truth I refused once and then found myself refusing again, when someone else repeated it?",
+      "If the warning I keep turning away came from someone I admire, would I still call it untrue?",
+      "What would it cost me today, in habit or in standing, to admit that something I have been told is true?",
+      "Do I read the story of Nuh's people as theirs alone, or as a mirror held up to my own refusals?"
+    ],
+    "pointsBn": [
+      "কোনো উপদেশ যখন উড়িয়ে দিই, তখন কি কথাটার বিচার করি, নাকি শুধু যে বলল তার?",
+      "এমন কোনো সত্য কি আছে, যা একবার ফিরিয়ে দিয়েছি, পরে অন্য কেউ একই কথা বললে আবারও ফিরিয়ে দিয়েছি?",
+      "যে সতর্কবাণী বারবার সরিয়ে রাখছি, সেটা যদি আমার শ্রদ্ধার কারও মুখ থেকে আসত, তখনও কি তাকে মিথ্যা বলতাম?",
+      "যা শুনেছি তা সত্য বলে মেনে নিলে আজ আমার কী হারাতে হবে: কোনো অভ্যাস, নাকি লোকের চোখে আমার জায়গা?",
+      "নূহের কওমের কাহিনি কি আমি শুধু তাদের গল্প হিসেবে পড়ি, নাকি নিজের প্রত্যাখ্যানগুলো দেখার আয়না হিসেবে?"
+    ],
+    "lessonEn": "Refusing one truthful word refuses more than one speaker: all that the word carries, and all who will repeat it. Weigh what you are turning away before you turn.",
+    "lessonBn": "একটি সত্য কথা ফিরিয়ে দেওয়া মানে শুধু একজন বক্তাকে ফেরানো নয়, সেই কথার ভেতরের সবকিছু আর যারা তা আবার বলবে তাদের সবাইকে ফেরানো। ফেরানোর আগে ওজন করে দেখুন কী ফেরাচ্ছেন।"
   }
 };
 
