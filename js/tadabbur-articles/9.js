@@ -2251,6 +2251,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "After a Saying With No Proof",
+          "bn": "প্রমাণহীন কথার পরে"
+        },
+        "p": [
+          {
+            "en": "Yuriduna an yutfi'u nura llahi bi-afwahihim: they want to put out the light of Allah with their mouths. The verse sits in a run of al-Tawba, a Madinan surah, that turns to the People of the Book. 9:30 reports two claims of a son for Allah and calls them their saying with their mouths; 9:31 says they took their rabbis and monks as lords besides Allah, and the Messiah son of Maryam (AS) too. Then 9:33 gives the answer: He sent His Messenger with guidance and the religion of truth.",
+            "bn": "ইউরীদূনা আন ইউতফিউ নূরাল্লাহি বিআফওয়াহিহিম: তারা মুখ দিয়ে আল্লাহর আলো নিভিয়ে দিতে চায়। আয়াতটি মাদানী সূরা আত-তাওবার সেই অংশে, যেখানে কথা ঘুরেছে আহলে কিতাবের দিকে। ৯:৩০ আয়াত আল্লাহর পুত্র থাকার দুটি দাবির কথা জানায়, আর বলে, এ তাদের মুখের কথা। ৯:৩১ আয়াত বলে, তারা আল্লাহকে ছেড়ে নিজেদের আলিম ও দরবেশদের রব বানিয়েছে, মারইয়াম-পুত্র মাসীহ (আঃ)-কেও। তারপর ৯:৩৩ আয়াতে আসে জবাব: তিনিই তাঁর রসূলকে পাঠিয়েছেন হিদায়াত আর সত্য দ্বীন দিয়ে।"
+          },
+          {
+            "en": "As-Sa'di spells out the link. Once it was clear that they had no proof for what they said and no demonstration for what they built on, only a bare saying and a fabrication, Allah told that by this they want to put out His light. At-Tabari reads the subject from the verse before: those who took their rabbis, their monks and the Messiah as lords. Ibn Kathir widens it to the disbelievers among the mushrikun and the People of the Book, and as-Sa'di names the Jews and the Christians and the mushrikun who resembled them.",
+            "bn": "সা'দী যোগসূত্রটা খুলে বলেন। যা তারা বলেছে তার পক্ষে তাদের কোনো দলিল নেই, যার উপর তারা ভিত গেড়েছে তারও কোনো প্রমাণ নেই। এ শুধু মুখের কথা আর বানানো মিথ্যা। এটা স্পষ্ট হওয়ার পর আল্লাহ জানালেন, এর মাধ্যমে তারা তাঁর আলো নেভাতে চায়। তাবারী 'তারা' কারা, তা আগের আয়াত থেকে নেন: যারা নিজেদের আলিম, দরবেশ আর মাসীহকে রব বানিয়েছে। ইবন কাসীর পরিসর বাড়িয়ে বলেন মুশরিক ও আহলে কিতাবের কাফিরদের কথা। আর সা'দী নাম ধরে বলেন ইয়াহুদি, খ্রিস্টান এবং তাদের মতো কথা বলা মুশরিকদের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wanting Met by a Refusal",
+          "bn": "এক চাওয়া, এক অস্বীকৃতি"
+        },
+        "p": [
+          {
+            "en": "Yuriduna, they want, and then wa-ya'ba llahu, and Allah refuses: the verse sets a will against a will. Ibn Kathir says the second half was said muqabilan lahum, set over against them in what they aimed at and wanted. As-Suddi, in at-Tabari's report, puts the first half in plain words: they want to put out Islam with their talk. At-Tabari himself says they try, by denying the religion and turning people from it with their tongues, to bring it to nothing.",
+            "bn": "ইউরীদূনা, তারা চায়। তারপর ওয়া ইয়াবাল্লাহু, আর আল্লাহ অস্বীকার করেন। আয়াতটি এক ইচ্ছার সামনে আরেক ইচ্ছাকে দাঁড় করায়। ইবন কাসীর বলেন, দ্বিতীয় অংশটি এসেছে মুকাবিলান লাহুম, অর্থাৎ তারা যা চেয়েছে আর যার পেছনে ছুটেছে, তার মুখোমুখি জবাব হিসেবে। তাবারীর বর্ণনায় সুদ্দী প্রথম অংশটা সহজ কথায় বলেন: তারা তাদের কথা দিয়ে ইসলামকে নিভিয়ে দিতে চায়। তাবারী নিজে বলেন, দ্বীনকে মিথ্যা বলে আর জিভ দিয়ে মানুষকে তা থেকে ফিরিয়ে তারা একে বাতিল করে দিতে চায়।"
+          },
+          {
+            "en": "Bi-afwahihim, with their mouths. Al-Qurtubi notes that the plural is built on the word's original shape: the base of fam, mouth, is fuh, so its plural is afwah, as hawd gives ahwad. As-Sa'di draws the thread through: they want to put the light out by their bare sayings, on which there is no evidence at all. Ibn Kathir says the same of their means: nothing but their disputing and their fabrication.",
+            "bn": "বিআফওয়াহিহিম, তাদের মুখ দিয়ে। কুরতুবী জানান, বহুবচনটি গড়া হয়েছে শব্দের মূল গঠনের উপর। ফাম মানে মুখ, তার মূল রূপ ফূহ, তাই বহুবচন আফওয়াহ, যেমন হাওদ থেকে আহওয়াদ। সা'দী সুতোটা টেনে আনেন এখানে: তারা আলো নেভাতে চায় নিছক কিছু কথা দিয়ে, যার পেছনে আদৌ কোনো দলিল নেই। তাদের উপায় নিয়ে ইবন কাসীরও একই কথা বলেন: কেবল তর্ক আর বানোয়াট কথা।"
+          },
+          {
+            "en": "Wa-ya'ba llahu illa an yutimma nurahu: and Allah refuses anything except to complete His light. Al-Qurtubi records the grammarians' question of how illa can follow a verb with no negation in it; az-Zajjaj answers that something is left unsaid, Allah refuses everything except completing His light, while 'Ali b. Sulayman holds that aba, being a refusal, comes close to a negation. The closing word al-kafirun, says Ibn Kathir, names one who covers a thing over: night is called kafir because it covers things, and so is the sower, who covers the seed in the soil, and he cites 57:20.",
+            "bn": "ওয়া ইয়াবাল্লাহু ইল্লা আন ইউতিম্মা নূরাহু: আর আল্লাহ তাঁর আলো পূর্ণ করা ছাড়া আর সবকিছু অস্বীকার করেন। বাক্যে কোনো না-বোধক শব্দ নেই, তবু ইল্লা এল কীভাবে, ব্যাকরণবিদদের এ প্রশ্ন কুরতুবী উল্লেখ করেন। যাজ্জাজের জবাব, এখানে একটা অংশ উহ্য আছে: আল্লাহ তাঁর আলো পূর্ণ করা ছাড়া সবকিছুই অস্বীকার করেন। আর আলী ইবন সুলায়মানের মতে আবা মানে অস্বীকার, তাই তা না-বোধকের কাছাকাছি। শেষ শব্দ আল-কাফিরূন। ইবন কাসীর বলেন, কাফির মানে যে কোনো কিছু ঢেকে দেয়। রাতকে কাফির বলা হয়, কারণ সে সবকিছু ঢেকে ফেলে। চাষিকেও বলা হয়, কারণ সে বীজ মাটিতে ঢেকে দেয়। এর সাক্ষ্যে তিনি ৫৭:২০ আয়াত আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Religion, Proofs, or the Book",
+          "bn": "দ্বীন, দলিল, নাকি কিতাব"
+        },
+        "p": [
+          {
+            "en": "What is the light? At-Tabari answers: Allah's religion, with which He sent His Messenger, the light He made a radiance for His creation. Its completion, he says, is that His religion rises, His word prevails, and the truth He sent Muhammad ﷺ with is made whole. Al-Baghawi agrees, and Ma'arif al-Qur'an names the light the religion of Islam. As-Sa'di explains why a religion is called light at all: by it the way is found in the darknesses of ignorance and of false religions, for it is knowledge of the truth and action by the truth.",
+            "bn": "আলোটা কী? তাবারীর জবাব: আল্লাহর দ্বীন, যা দিয়ে তিনি তাঁর রসূলকে পাঠিয়েছেন। এ সেই আলো, যা তিনি তাঁর সৃষ্টির জন্য দীপ্তি বানিয়েছেন। তাঁর মতে এ আলো পূর্ণ হওয়া মানে আল্লাহর দ্বীন উঁচুতে ওঠা, তাঁর বাণী প্রকাশ পাওয়া, আর যে সত্য দিয়ে তিনি মুহাম্মাদ ﷺ-কে পাঠিয়েছেন তা পূর্ণতা পাওয়া। বাগাভীও তাই বলেন, আর মাআরিফুল কুরআন আলোটিকে বলে দ্বীন ইসলাম। দ্বীনকে আলো বলা হলো কেন, সা'দী তার কারণ দেখান। অজ্ঞতা আর বাতিল ধর্মের অন্ধকারে এর সাহায্যেই পথ দেখা যায়। কারণ এ দ্বীন মানে সত্যকে জানা আর সত্য অনুযায়ী আমল করা।"
+          },
+          {
+            "en": "Al-Qurtubi opens with a different reading. The light is Allah's evidence and His proofs of His oneness; He made the proofs stand in the place of light because of the clarity in them. He then adds, with it is said, that the meaning is the light of Islam: that they would smother Allah's religion by their denial. Al-Muyassar holds both together. The disbelievers, it says, want by their denial to bring to nothing the religion of Islam, and to bring to nothing Allah's arguments and proofs of His oneness, which Muhammad ﷺ brought.",
+            "bn": "কুরতুবী শুরু করেন ভিন্ন এক ব্যাখ্যা দিয়ে। আলো মানে আল্লাহর তাওহীদের পক্ষে তাঁর নিদর্শন আর দলিল-প্রমাণ। প্রমাণগুলোকে আলোর জায়গায় বসানো হয়েছে, কারণ এগুলোতে আছে স্পষ্টতা। এরপর তিনি 'বলা হয়' কথাটি দিয়ে যোগ করেন, অর্থ হলো ইসলামের আলো, অর্থাৎ মিথ্যা বলে তারা আল্লাহর দ্বীনকে নিভিয়ে দিতে চায়। মুয়াসসার দুটো একসঙ্গে ধরে রাখে। তার ভাষায়, কাফিররা অস্বীকারের মাধ্যমে দ্বীন ইসলামকে বাতিল করতে চায়। আর বাতিল করতে চায় আল্লাহর তাওহীদের সেই দলিল ও প্রমাণগুলো, যা মুহাম্মাদ ﷺ নিয়ে এসেছেন।"
+          },
+          {
+            "en": "Al-Baghawi then relays from al-Kalbi a further reading: the light is the Qur'an, which they want to push back with their tongues by calling it a lie. None of the commentators fetched here argues these readings against each other, and the verse does not force a choice. A religion, the proofs that show it true and the Book that carries it can be read as a single light. A mouth can deny each of them; it can undo none of them.",
+            "bn": "বাগাভী এরপর কালবী থেকে আরেকটি ব্যাখ্যা বর্ণনা করেন: আলো মানে কুরআন, যাকে তারা মিথ্যা বলে জিভের জোরে ফিরিয়ে দিতে চায়। এখানে যাদের তাফসীর দেখা হয়েছে, তাঁদের কেউ এ ব্যাখ্যাগুলোকে পরস্পরের বিরুদ্ধে দাঁড় করান না, আয়াতও কোনো একটি বেছে নিতে বাধ্য করে না। দ্বীন, তার সত্যতার প্রমাণ, আর যে কিতাব তা বহন করে, সবগুলোকে মিলিয়ে এক আলো হিসেবেই পড়া যায়। মুখ দিয়ে এর প্রতিটিকে অস্বীকার করা যায়, কিন্তু কোনোটিকেই মুছে ফেলা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blowing at the Sun's Rays",
+          "bn": "সূর্যের রশ্মিতে ফুঁ"
+        },
+        "p": [
+          {
+            "en": "Their likeness, says Ibn Kathir, is that of someone who wants to put out the rays of the sun or the light of the moon by blowing at them, and there is no way to that; just so, what Allah sent His Messenger with must be completed and must appear. Ma'arif al-Qur'an calls the sentence a similitude and reads the effort as an error laid on top of the one named in 9:31; blowing out this light, it adds, is something they cannot do.",
+            "bn": "ইবন কাসীর বলেন, তাদের উদাহরণ সেই লোকের মতো, যে ফুঁ দিয়ে সূর্যের রশ্মি বা চাঁদের আলো নেভাতে চায়। এর কোনো পথ নেই। ঠিক তেমনি, আল্লাহ তাঁর রসূলকে যা দিয়ে পাঠিয়েছেন, তা পূর্ণ হবেই, প্রকাশ পাবেই। মাআরিফুল কুরআন বাক্যটিকে বলে একটি উপমা। ৯:৩১ আয়াতে যে ভুলের কথা এসেছে, এ চেষ্টাকে সে দেখে তার উপর চাপানো আরেক ভুল হিসেবে। আর এ আলো ফুঁ দিয়ে নেভানো, সে যোগ করে, তাদের সাধ্যের বাইরে।"
+          },
+          {
+            "en": "As-Sa'di gives the reason the refusal holds. This is the dazzling light that all creation, were they to gather to put it out, could not put out. He who sent it down holds every servant's forelock in His hand, and He has taken on its protection from everyone who wants it harm. So let them strive as far as they can to push it back and undo it, he says; their striving does the truth no harm at all. The confidence rests on the Sender, not on the believers.",
+            "bn": "অস্বীকৃতিটা কেন টিকে থাকে, সা'দী তার কারণ বলেন। এ এমন উজ্জ্বল আলো, সমস্ত সৃষ্টি একজোট হয়ে নেভাতে চাইলেও নেভাতে পারবে না। যিনি তা নাযিল করেছেন, প্রতিটি বান্দার কপালের চুল তাঁর হাতে। আর যে-ই এর অনিষ্ট চায়, তার হাত থেকে একে রক্ষার দায়িত্ব তিনি নিজে নিয়েছেন। তাই তারা যত পারে চেষ্টা করুক একে ফিরিয়ে দিতে, বাতিল করতে, তিনি বলেন, তাদের চেষ্টা সত্যের কোনো ক্ষতিই করতে পারে না। এ ভরসা মু'মিনদের উপর নয়, যিনি আলো পাঠিয়েছেন তাঁর উপর।"
+          },
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to it; the narrations Ibn Kathir brings on how far the religion will reach stand under 9:33 and belong to that verse. The guarantee, though, is given to the light, not to any person who carries it. Allah's refusal secures His religion. It does not promise that I will stay inside its glow, nor make whatever I say in the religion's name part of the light.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদিস যুক্ত করেনি। দ্বীন কতদূর পৌঁছাবে, সে বিষয়ে ইবন কাসীর যে বর্ণনাগুলো আনেন, সেগুলো ৯:৩৩ আয়াতের অধীনে, আর সেগুলো সে আয়াতেরই প্রাপ্য। তবে নিশ্চয়তা দেওয়া হয়েছে আলোকে, আলো বহনকারী কোনো মানুষকে নয়। আল্লাহর অস্বীকৃতি তাঁর দ্বীনকে সুরক্ষিত রাখে। কিন্তু আমি যে সে আলোর ভেতরেই থাকব, এমন কথা দেয় না। দ্বীনের নামে আমি যা বলি, তাকেও আলোর অংশ বানিয়ে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Breath, Another Surah",
+          "bn": "একই ফুঁ, অন্য সূরায়"
+        },
+        "p": [
+          {
+            "en": "61:8 repeats this verse almost word for word, with two differences anyone can see on the page. It reads li-yutfi'u where this verse has an yutfi'u, and in place of Allah refuses anything except to complete His light it says wa-llahu mutimmu nurihi, Allah is the completer of His light, a noun where this verse has a verb. Then 61:9 follows exactly as 9:33 follows here: He sent His Messenger with guidance and the religion of truth.",
+            "bn": "৬১:৮ আয়াত প্রায় হুবহু এ আয়াতেরই পুনরাবৃত্তি, শুধু দুটি পার্থক্য পাতায় চোখে পড়ে। এখানে আছে আন ইউতফিউ, সেখানে লিইউতফিউ। আর এখানে যেখানে বলা হয়েছে, আল্লাহ তাঁর আলো পূর্ণ করা ছাড়া সব অস্বীকার করেন, সেখানে আছে ওয়াল্লাহু মুতিম্মু নূরিহি, আল্লাহ তাঁর আলোর পূর্ণতাদানকারী। এখানে ক্রিয়া, সেখানে বিশেষ্য। এরপর ৯:৩৩ যেমন এ আয়াতের পরে আসে, ঠিক তেমনি ৬১:৯ আসে সেখানে: তিনি তাঁর রসূলকে পাঠিয়েছেন হিদায়াত আর সত্য দ্বীন দিয়ে।"
+          },
+          {
+            "en": "The mouth recurs as the organ of empty speech. 9:30 calls the claims about a son their saying with their mouths. 18:5 says of a like claim that they have no knowledge of it, nor had their fathers; grave is the word that comes out of their mouths. 3:167 says of the hypocrites before a battle that they say with their mouths what is not in their hearts. Across these verses, a saying of the mouth is a saying with nothing beneath it: no knowledge, no proof, and sometimes not even belief.",
+            "bn": "অসার কথার বাহন হিসেবে মুখের কথা বারবার ফিরে আসে। ৯:৩০ আয়াত পুত্র-দাবিকে বলে তাদের মুখের কথা। ১৮:৫ আয়াত এমনই এক দাবি নিয়ে বলে, এ বিষয়ে তাদের কোনো জ্ঞান নেই, তাদের বাপ-দাদারও ছিল না। তাদের মুখ থেকে বের হওয়া কথাটা বড় সাংঘাতিক। আর ৩:১৬৭ আয়াত এক যুদ্ধের আগে মুনাফিকদের নিয়ে বলে, তারা মুখে এমন কথা বলে যা তাদের অন্তরে নেই। এসব আয়াতে মুখের কথা মানে এমন কথা, যার নিচে কিছু নেই। জ্ঞান নেই, প্রমাণ নেই, কখনো বিশ্বাসটুকুও নেই।"
+          },
+          {
+            "en": "24:15 uses the same phrase of believers: you said with your mouths that of which you had no knowledge and thought it a light matter, while with Allah it was grave. 14:1 gives the light its work: a Book sent down to bring people out of the darknesses into the light, by their Lord's leave. The light is meant to be walked by, not only defended.",
+            "bn": "২৪:১৫ আয়াত একই শব্দবন্ধ ব্যবহার করে মু'মিনদের বেলায়: তোমরা মুখে এমন কথা বলছিলে, যার কোনো জ্ঞান তোমাদের ছিল না, আর একে হালকা ভেবেছিলে, অথচ আল্লাহর কাছে তা ছিল গুরুতর। ১৪:১ আয়াত আলোর কাজটা বলে দেয়: মানুষকে তাদের রবের অনুমতিতে অন্ধকার থেকে আলোয় বের করে আনার জন্য নাযিল হওয়া এক কিতাব। আলোর কাজ পথ দেখানো, শুধু তাকে রক্ষা করার তর্ক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Portrait, Then a Mirror",
+          "bn": "আগে প্রতিচ্ছবি, তারপর আয়না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes those the commentators name, the People of the Book and the mushrikun who set their words against the message when it came. It licenses nothing against any living person or community, and it gives no one the right to cast a group of today as those blowing at the light. Nor does the promise of completion belong to anyone's worldly plans. At-Tabari reads it as Allah's religion rising and His truth made whole, and that is Allah's work.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাফসীরকারেরা যাদের নাম নেন, আয়াতটি তাদেরই বর্ণনা দেয়: আহলে কিতাব আর মুশরিকরা, যারা বার্তা আসার সময় তার বিরুদ্ধে নিজেদের কথা দাঁড় করিয়েছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের কোনো দলকে আলোয় ফুঁ দেওয়া লোক বলে দাগিয়ে দেওয়ার অধিকারও কাউকে দেয় না। পূর্ণতার প্রতিশ্রুতিও কারও দুনিয়াবি পরিকল্পনার সম্পত্তি নয়। তাবারী একে পড়েন আল্লাহর দ্বীনের উঁচুতে ওঠা আর তাঁর সত্যের পূর্ণ হওয়া হিসেবে, আর সেটা আল্লাহরই কাজ।"
+          },
+          {
+            "en": "The phrase that reaches the reader is bi-afwahihim. 24:15 has shown that believers too can say with their mouths what they have no knowledge of, so the verse's sharpest use is on oneself. When a truth reaches me that I dislike, an obligation, a correction, a ruling that costs me, I can catch myself producing words against it: that was for another age, it is too hard, it surely means something else. Is there any proof under the words, or only the wish not to change?",
+            "bn": "পাঠকের কাছে যে শব্দবন্ধটা সরাসরি পৌঁছায়, তা হলো বিআফওয়াহিহিম। ২৪:১৫ আয়াত দেখিয়েছে, মু'মিনরাও না জেনে মুখে কথা বলতে পারে। তাই আয়াতটির সবচেয়ে ধারালো ব্যবহার নিজের উপর। যে সত্য আমার ভালো লাগে না, কোনো দায়িত্ব, কোনো সংশোধন, এমন কোনো বিধান যার দাম আমাকে দিতে হয়, তা সামনে এলে আমি টের পাই আমার মুখ তার বিরুদ্ধে কথা বানাচ্ছে। ওটা অন্য যুগের জন্য ছিল, এটা খুব কঠিন, এর মানে নিশ্চয়ই অন্য কিছু। প্রশ্নটা তাহলে দাঁড়ায়: কথাগুলোর নিচে কি কোনো প্রমাণ আছে, নাকি শুধু না বদলানোর ইচ্ছা?"
+          },
+          {
+            "en": "In practice this is a small discipline. Before arguing against something I have been told comes from Allah or His Messenger ﷺ, I ask what I am standing on, and if it is only dislike, I go and learn before I speak. When the religion is mocked around me, I do not panic or reach for anger, since the light is not mine to save; I answer calmly, if at all, and keep my own lamp lit with prayer and practice.",
+            "bn": "বাস্তবে এর মানে ছোট্ট এক অনুশীলন। আল্লাহ বা তাঁর রসূল ﷺ-এর কাছ থেকে এসেছে বলে যা শুনেছি, তার বিরুদ্ধে তর্কে নামার আগে নিজেকে জিজ্ঞেস করি, আমি কিসের উপর দাঁড়িয়ে আছি। শুধু অপছন্দ হলে আগে শিখি, তারপর কথা বলি। চারপাশে কেউ দ্বীন নিয়ে বিদ্রূপ করলে আতঙ্কিত হই না, রাগের দিকেও হাত বাড়াই না। এ আলো বাঁচানোর দায় তো আমার নয়। জবাব দিলে শান্তভাবে দিই, আর নামাজ ও আমল দিয়ে নিজের প্রদীপটা জ্বালিয়ে রাখি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Our Lord, Complete Our Light",
+          "bn": "রব্বানা, আমাদের নূর পূর্ণ করুন"
+        },
+        "p": [
+          {
+            "en": "The Qur'an itself supplies a prayer built on the same verb. In 66:8 the believers, with their light running before them and on their right, say: Rabbana atmim lana nurana wa-ghfir lana, innaka 'ala kulli shay'in qadir. Our Lord, perfect for us our light and forgive us; indeed You are over all things competent. In this verse Allah completes His light in the world; in that one the believers ask Him to complete their own share of it. It can be asked for now, before that Day.",
+            "bn": "কুরআন নিজেই একই ক্রিয়া দিয়ে গড়া একটি দোয়া শিখিয়ে দেয়। ৬৬:৮ আয়াতে মু'মিনদের নূর তাদের সামনে আর ডান দিকে ছুটে চলবে, আর তারা বলবে: রব্বানা আতমিম লানা নূরানা ওয়াগফির লানা, ইন্নাকা আলা কুল্লি শাইয়িন কাদীর। হে আমাদের রব, আমাদের নূর আমাদের জন্য পূর্ণ করে দিন আর আমাদের ক্ষমা করুন। নিশ্চয়ই আপনি সবকিছুর উপর ক্ষমতাবান। এ আয়াতে আল্লাহ দুনিয়ায় তাঁর আলো পূর্ণ করেন। সে আয়াতে মু'মিনরা তাদের নিজেদের ভাগের আলোটুকু পূর্ণ করে দিতে চায়। সেদিনের আগে, আজই একজন মু'মিন এ দোয়া করতে পারেন।"
+          },
+          {
+            "en": "A short supplication in the verse's own vocabulary, ours and not a narrated du'a: O Allah, You refuse anything except to complete Your light. Complete it in my heart. Keep my mouth from ever speaking against it, and let no dislike of mine stand between me and any truth You send. Make me one who walks by Your light, not one who argues about it from the dark, and forgive me every word I said without knowledge. Amin.",
+            "bn": "আয়াতের নিজের শব্দে গড়া একটি ছোট দোয়া। এটি আমাদের লেখা, কোনো বর্ণিত দোয়া নয়: হে আল্লাহ, আপনি আপনার আলো পূর্ণ করা ছাড়া আর সব অস্বীকার করেন। আমার অন্তরে সে আলো পূর্ণ করে দিন। আমার মুখকে কখনো তার বিরুদ্ধে কথা বলতে দেবেন না। আপনার পাঠানো কোনো সত্য আর আমার মাঝে আমার অপছন্দকে দেয়াল হতে দেবেন না। আমাকে এমন বানান, যে আপনার আলোয় পথ চলে, অন্ধকারে বসে তা নিয়ে তর্ক করে না। আর না জেনে বলা আমার প্রতিটি কথা ক্ষমা করে দিন। আমীন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questions About My Own Breath",
+          "bn": "নিজের ফুঁ নিয়ে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Which truth have I been arguing against lately, not because I found it false but because it asks something of me? When I wave away something I dislike, can I name the proof I am standing on, or only the feeling behind it? Have I ever repeated a doubt about the religion that I had not checked, because it gave me room to do as I liked? And when I hear the religion mocked, is my first reaction fear for it, or trust in Him who sent it down?",
+            "bn": "ইদানীং কোন সত্যের বিরুদ্ধে আমি তর্ক করছি, তা মিথ্যা মনে হয়েছে বলে নয়, বরং আমার কাছে কিছু চায় বলে? অপছন্দের কিছু উড়িয়ে দেওয়ার সময় আমি কি বলতে পারি কোন প্রমাণের উপর দাঁড়িয়ে আছি, নাকি পেছনে কেবল মনের ভাব? দ্বীন নিয়ে কোনো সন্দেহ যাচাই না করেই কি কখনো অন্যকে শুনিয়েছি, শুধু নিজের ইচ্ছামতো চলার সুযোগ দেয় বলে? আর দ্বীন নিয়ে বিদ্রূপ শুনলে আমার প্রথম প্রতিক্রিয়া কী হয়, দ্বীনের জন্য ভয়, নাকি যিনি তা নাযিল করেছেন তাঁর উপর ভরসা?"
+          },
+          {
+            "en": "If Allah completes His light with or without me, what would it take for my own days to be lit by it rather than merely near it? What did I say this week with my mouth alone that I could not stand behind before Allah? And when did I last ask Him, in the words of 66:8, to complete my light and forgive me?",
+            "bn": "আল্লাহ তো তাঁর আলো পূর্ণ করবেনই, আমি থাকি বা না থাকি। তাহলে আমার দিনগুলো কেবল সে আলোর কাছাকাছি না থেকে তাতে আলোকিত হবে কীভাবে? এ সপ্তাহে শুধু মুখের জোরে এমন কী বলেছি, যার দায় আল্লাহর সামনে নিতে পারব না? আর ৬৬:৮ আয়াতের ভাষায় শেষ কবে তাঁর কাছে চেয়েছি, তিনি যেন আমার নূর পূর্ণ করে দেন আর আমাকে ক্ষমা করেন?"
+          }
+        ]
+      }
+    ]
+  },
   "9:34": {
     "sections": [
       {

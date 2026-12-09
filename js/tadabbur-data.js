@@ -44637,6 +44637,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep kindness and ties with every relative, but let no bond, however close, become the voice that decides your obedience to Allah.",
     "lessonBn": "প্রত্যেক আত্মীয়ের সঙ্গে সদ্ব্যবহার আর সম্পর্ক বজায় রাখুন, তবে কোনো বন্ধন, যত কাছেরই হোক, আল্লাহর আনুগত্যের সিদ্ধান্ত নেওয়ার কণ্ঠ হয়ে উঠতে দেবেন না।"
+  },
+  "9:32": {
+    "reflectionEn": "A breath can put out a candle. Here the Qur'an pictures people trying to put out the light of Allah with their mouths: with denial and argument, and no proof behind any of it. Blowing at a candle works; blowing at the sun changes nothing, and the verse answers that Allah refuses anything except to bring His light to completion, however much it is disliked. The light does not need me to guard it. The harder question is about my own mouth. When a truth reaches me that I would rather not hear, a duty, a correction, a verse that costs me something, what comes out first? Do I talk it down with words I could never prove, or do I let it in and walk by its light?",
+    "reflectionBn": "এক ফুঁয়ে মোমবাতি নিভে যায়। এ আয়াত এমন লোকদের ছবি আঁকে, যারা মুখের ফুঁ দিয়ে আল্লাহর আলো নেভাতে চায়। তাদের হাতিয়ার অস্বীকার আর তর্ক, পেছনে কোনো প্রমাণ নেই। মোমবাতিতে ফুঁ কাজ করে, সূর্যে করে না। আয়াতও জবাব দেয়: আল্লাহ তাঁর আলো পূর্ণ না করে ছাড়বেন না, কেউ যত অপছন্দই করুক। এ আলোর পাহারায় আমাকে লাগে না। কঠিন প্রশ্নটা বরং আমার নিজের মুখ নিয়ে। যে সত্য শুনতে আমার ভালো লাগে না, কোনো দায়িত্ব, কোনো সংশোধন, কোনো আয়াত যা আমার কাছে কিছু দাবি করে, তা সামনে এলে আমার মুখ থেকে প্রথমে কী বের হয়? এমন কথায় কি তাকে উড়িয়ে দিই, যার কোনো প্রমাণ আমি দিতে পারব না? নাকি তাকে ভেতরে আসতে দিই আর তার আলোয় পথ চলি?",
+    "pointsEn": [
+      "Which truth have I been arguing against lately, not because I found it false, but because it asks something of me?",
+      "When I wave away something I dislike, can I name the proof I am standing on, or only the feeling?",
+      "Have my words ever turned someone away from a good they were already moving toward?",
+      "If Allah completes His light with or without me, what would it take for my own days to be lit by it rather than merely near it?",
+      "What did I say this week with my mouth alone, that I could not stand behind before Allah?"
+    ],
+    "pointsBn": [
+      "ইদানীং কোন সত্যের বিরুদ্ধে আমি তর্ক করে চলেছি? সেটা কি মিথ্যা বলে, নাকি আমার কাছে কিছু চায় বলে?",
+      "অপছন্দের কিছু উড়িয়ে দেওয়ার সময় আমি কি বলতে পারি কোন প্রমাণের উপর দাঁড়িয়ে আছি? নাকি পেছনে শুধু মনের ভাব?",
+      "আমার কথায় কি কখনো কেউ এমন কোনো ভালো কাজ থেকে ফিরে গেছে, যার দিকে সে এগোচ্ছিল?",
+      "আল্লাহ তো তাঁর আলো পূর্ণ করবেনই, আমি থাকি বা না থাকি। তাহলে আমার দিনগুলো শুধু সে আলোর কাছাকাছি না থেকে তাতে আলোকিত হবে কীভাবে?",
+      "এ সপ্তাহে শুধু মুখের জোরে এমন কী বলেছি, যার দায় আল্লাহর সামনে নিতে পারব না?"
+    ],
+    "lessonEn": "Allah's light needs no one to guard it and fears no one's breath; watch your own mouth instead, and never talk down a truth only because it asks something of you.",
+    "lessonBn": "আল্লাহর আলোর পাহারাদার লাগে না, কারও ফুঁকে সে ভয় পায় না। বরং নিজের মুখ সামলান, আর কোনো সত্য আপনার কাছে কিছু চায় বলেই তাকে কথার জোরে উড়িয়ে দেবেন না।"
   }
 };
 
