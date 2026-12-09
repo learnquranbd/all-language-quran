@@ -51529,6 +51529,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let what Allah has made lawful steady you against people's talk, and never call something a fault that He has not called one.",
     "lessonBn": "আল্লাহ যা হালাল করেছেন, লোকের কথার সামনে তা-ই হোক আপনার ভরসা। আর আল্লাহ যাকে দোষ বলেননি, তাকে কখনো দোষ বলবেন না।"
+  },
+  "33:49": {
+    "reflectionEn": "A contract is signed, two families are pleased, and then, before the couple have shared a home, it ends. The verse spends no word on blame. It settles three things instead. She owes him no waiting, so her life is her own again at once. She leaves with something in her hand. And the parting itself must be beautiful. Nothing had been built yet, and still Allah asks for grace. Endings that come early are often the most bitter, because the hopes were high and little was given. I end things too: a promise, a partnership, a plan made with someone. When I walk away, do I leave a gift and a good word, or a grievance and a story told against them?",
+    "reflectionBn": "আকদ হয়ে গেছে, দুই পরিবারই খুশি। তারপর একসঙ্গে সংসার শুরুর আগেই সব শেষ। আয়াতটি দোষ খোঁজায় একটি শব্দও খরচ করে না। বরং তিনটি বিষয় মিটিয়ে দেয়। মেয়েটিকে তার জন্য কোনো ইদ্দত গুনতে হবে না, তার জীবন সঙ্গে সঙ্গে আবার তার নিজের। সে খালি হাতে ফিরবে না। আর বিদায়টাও হতে হবে সুন্দর। কিছুই তো তখনো গড়ে ওঠেনি, তবু আল্লাহ সৌজন্য চাইছেন। শুরুতেই যা ভেঙে যায়, তার তিক্ততা প্রায়ই সবচেয়ে বেশি, কারণ আশা ছিল অনেক আর দেওয়া হয়েছে সামান্য। আমিও তো অনেক কিছুর ইতি টানি: কোনো কথা দেওয়া, কোনো অংশীদারি, কারও সঙ্গে করা কোনো পরিকল্পনা। সরে আসার সময় আমি কী রেখে আসি? একটা উপহার আর একটা ভালো কথা, নাকি একরাশ অভিযোগ আর তার বিরুদ্ধে বলা কোনো গল্প?",
+    "pointsEn": [
+      "Is there something in my life, a deal, an engagement, a friendship, that ended and that I have still not closed with a good word?",
+      "When a hope falls through early, do I go looking for someone to blame, or for a way to part well?",
+      "The gift in this verse is measured by what the giver has; what could I give, from what I have, to someone I am leaving or who is leaving me?",
+      "After a parting, do I speak of the other person the way I would want to be spoken of?",
+      "Am I still holding someone to a claim that is no longer mine, keeping them waiting on me when they are already free?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে কি এমন কিছু আছে, কোনো লেনদেন, কোনো বাগদান, কোনো বন্ধুত্ব, যা শেষ হয়ে গেছে অথচ একটা ভালো কথা দিয়ে আমি এখনো তার ইতি টানিনি?",
+      "কোনো আশা শুরুতেই ভেঙে গেলে আমি কি দোষ চাপানোর লোক খুঁজি, নাকি সুন্দরভাবে বিদায় নেওয়ার পথ?",
+      "এ আয়াতের উপহার মাপা হয় দাতার সামর্থ্য দিয়ে। যাকে ছেড়ে যাচ্ছি বা যে আমাকে ছেড়ে যাচ্ছে, আমার যা আছে তা থেকে তাকে কী দিতে পারি?",
+      "বিচ্ছেদের পর অন্য মানুষটির কথা কি আমি সেভাবেই বলি, যেভাবে নিজের সম্পর্কে শুনতে চাইতাম?",
+      "যে দাবি আর আমার নয়, তা দিয়ে কি এখনো কাউকে আটকে রেখেছি? সে মুক্ত হয়ে গেছে, তবু কি তাকে আমার অপেক্ষায় বসিয়ে রেখেছি?"
+    ],
+    "lessonEn": "When something ends before it has really begun, let it end with a gift and a kind word, not with a quarrel, blame or a story told against the other.",
+    "lessonBn": "যা ঠিকমতো শুরু হওয়ার আগেই শেষ হয়ে যায়, তার ইতি টানুন একটা উপহার আর একটা ভালো কথা দিয়ে, ঝগড়া, দোষারোপ বা অন্যের বিরুদ্ধে গল্প রটিয়ে নয়।"
   }
 };
 

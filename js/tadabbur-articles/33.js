@@ -3291,6 +3291,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:49": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Rule Set Before His Rules",
+          "bn": "তাঁর বিধানের আগে সবার বিধান"
+        },
+        "p": [
+          {
+            "en": "The verse just before this one closes a passage spoken to the Prophet ﷺ: 'And do not obey the disbelievers and the hypocrites and disregard their annoyance, and rely upon Allāh. And sufficient is Allāh as Disposer of affairs' (33:48). Then the address changes: ya ayyuha alladhina amanu, O you who have believed. The verse after it, 33:50, turns back to the Prophet ﷺ and the marriages permitted to him alone. A ruling for every believer thus sits between two passages about him, and the commentators ask why it stands here.",
+            "bn": "এর ঠিক আগের আয়াতে নবী ﷺ-কে সম্বোধন করা একটি অংশ শেষ হয়েছে: 'তুমি কাফির ও মুনাফিকদের কথা মান্য করো না। তাদের যন্ত্রণাকে মনে স্থান দিও না, আর নির্ভর কর আল্লাহর উপর, কার্যনির্বাহীরূপে আল্লাহ্ই যথেষ্ট' (৩৩:৪৮)। এরপর সম্বোধন বদলে যায়: ইয়া আইয়ুহাল্লাযীনা আমানূ, হে মু'মিনগণ। পরের আয়াত ৩৩:৫০ আবার নবী ﷺ-এর দিকে ফেরে, সেই বিয়েগুলোর কথায়, যা কেবল তাঁর জন্যই বৈধ। ফলে প্রত্যেক মু'মিনের জন্য একটি বিধান বসে আছে তাঁকে নিয়ে দুটি অংশের মাঝখানে। তাফসীরকারেরা তাই জিজ্ঞেস করেন, বিধানটি এখানে কেন।"
+          },
+          {
+            "en": "They give two answers. Al-Qurtubi ties the verse to the story of Zayd and Zaynab, told in 33:37. That marriage had been consummated, and after Zayd divorced her, Allah addressed the believers with the ruling for a wife divorced before consummation and made it plain for the whole community. Ma'arif al-Qur'an reads the order another way. Having spoken of the Prophet's ﷺ special eminence, the surah is about to give rules in marriage and divorce that belong to him alone, and before them it sets down, as a prologue, a general rule for all Muslims.",
+            "bn": "তাঁরা দুটি উত্তর দেন। কুরতুবী আয়াতটিকে জুড়ে দেন ৩৩:৩৭-এ বলা যায়দ ও যায়নাবের ঘটনার সঙ্গে। সে বিয়েতে দাম্পত্য মিলন হয়েছিল। যায়দ তাঁকে তালাক দেওয়ার পর আল্লাহ মু'মিনদের সম্বোধন করে জানিয়ে দিলেন, মিলনের আগে তালাক পাওয়া স্ত্রীর বিধান কী, আর গোটা উম্মাতের কাছে তা স্পষ্ট করলেন। মাআরিফুল কুরআন বিন্যাসটা পড়ে অন্যভাবে। নবী ﷺ-এর বিশেষ মর্যাদার কথা বলার পর সূরাটি এখন বিয়ে ও তালাকের এমন কিছু বিধান দিতে যাচ্ছে, যা কেবল তাঁর। সেগুলোর আগে ভূমিকা হিসেবে সব মুসলমানের জন্য একটি সাধারণ বিধান রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Nikah Means the Contract",
+          "bn": "নিকাহ যখন শুধুই আকদ"
+        },
+        "p": [
+          {
+            "en": "Idha nakahtum al-mu'minat thumma tallaqtumuhunna min qabli an tamassuhunna: when you marry believing women and then divorce them before you have touched them. Ibn Kathir says the verse holds many rulings, and the first is that nikah is used here for the contract alone; no verse in the Qur'an, he says, is clearer on this. Scholars differ on what the word means in itself, he notes, with three views: the contract, intercourse, or both. The Qur'an's usage, in his account, is the contract followed by intercourse, except in this verse, where marriage and divorce both come before any touching.",
+            "bn": "ইযা নাকাহতুমুল মু'মিনাতি সুম্মা তাল্লাকতুমূহুন্না মিন কাবলি আন তামাসসূহুন্না: তোমরা যখন মু'মিন নারীদের বিয়ে কর, তারপর তাদের স্পর্শ করার আগেই তালাক দাও। ইবন কাসীর বলেন, এ আয়াতে অনেক বিধান আছে। প্রথমটি হলো, এখানে নিকাহ শব্দটি এসেছে কেবল আকদ, অর্থাৎ বিয়ের চুক্তি অর্থে। তাঁর ভাষায়, এ বিষয়ে কুরআনে এর চেয়ে স্পষ্ট আয়াত আর নেই। শব্দটির মূল অর্থ নিয়ে আলিমদের তিনটি মত তিনি উল্লেখ করেন: শুধু আকদ, শুধু মিলন, অথবা দুটোই। তাঁর বিবরণে কুরআন শব্দটি ব্যবহার করে আকদ আর তার পরের মিলন মিলিয়ে। ব্যতিক্রম এই আয়াত, কারণ এখানে বিয়ে ও তালাক দুটোই ঘটছে স্পর্শের আগে।"
+          },
+          {
+            "en": "Al-Qurtubi starts from the other end. In its proper sense, he says, nikah means intercourse, and the contract borrows the name because it is the road to it, just as wine is called ithm, sin, because it leads to sin. Yet in the Book of Allah, he adds, the word occurs only in the sense of the contract, for it is part of the Qur'an's courtesy to speak of intercourse by allusion: mulamasa and mumassa, touching, qurban, nearing, taghashshi, covering, and ityan, coming to. They agree on this verse and differ over the rest of the Qur'an.",
+            "bn": "কুরতুবী শুরু করেন উল্টো দিক থেকে। তাঁর মতে নিকাহর আসল অর্থ মিলন। আকদকে নিকাহ বলা হয়, কারণ আকদই সেখানে পৌঁছানোর পথ। যেমন মদকে ইসম বা গুনাহ বলা হয়, কারণ তা গুনাহের দিকে টেনে নেয়। তবু তিনি যোগ করেন, আল্লাহর কিতাবে শব্দটি এসেছে কেবল আকদের অর্থেই। কারণ মিলনের কথা ইঙ্গিতে বলা কুরআনের আদবের অংশ: মুলামাসা ও মুমাসসা, অর্থাৎ স্পর্শ; কুরবান, কাছে যাওয়া; তাগাশশী, ঢেকে নেওয়া; আর ইতয়ান, আসা। এই আয়াতে দুজন একমত, মতভেদ কুরআনের বাকি জায়গাগুলো নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Touch, or a Closed Door?",
+          "bn": "স্পর্শ, নাকি বন্ধ দরজা?"
+        },
+        "p": [
+          {
+            "en": "Al-mu'minat, believing women, describes the usual case, Ibn Kathir explains: by agreement, a woman of the People of the Book falls under the same ruling. He also draws from the verse that divorcing a woman before consummation is permitted. As-Sa'di finds the permission of divorce itself in the verse's tone: Allah tells of it among the believers without blaming or rebuking them, and opens by addressing them as believers. Then comes the condition, min qabli an tamassuhunna, before you have touched them. At-Tabari, al-Baghawi and al-Muyassar all gloss it as before you have intercourse with them.",
+            "bn": "আল-মু'মিনাত, মু'মিন নারী, কথাটি এসেছে সাধারণ অবস্থা হিসেবে, ইবন কাসীর ব্যাখ্যা করেন। এ বিধানে আহলে কিতাবের নারীও একই রকম, এতে সবাই একমত। আয়াত থেকে তিনি এটাও বের করেন যে মিলনের আগে স্ত্রীকে তালাক দেওয়া জায়েয। সা'দী তালাক জায়েয হওয়ার কথাটি পান আয়াতের সুর থেকে। আল্লাহ মু'মিনদের এ কাজের কথা জানাচ্ছেন, অথচ তাদের দোষ দিচ্ছেন না, ভর্ৎসনাও করছেন না। আয়াত শুরুই হয়েছে তাদের মু'মিন বলে ডেকে। এরপর আসে শর্তটি: মিন কাবলি আন তামাসসূহুন্না, তাদের স্পর্শ করার আগে। তাবারী, বাগাভী ও মুয়াসসার তিনজনই এর অর্থ করেন: তাদের সঙ্গে মিলনের আগে।"
+          },
+          {
+            "en": "As-Sa'di says that touching means intercourse is agreed, then asks the question the word leaves open: does seclusion count as well, when a husband has been alone with his wife and nothing passed between them? His answer is yes, as the Rightly Guided Caliphs ruled, 'and it is the correct view': whoever was alone with her, whether he lay with her or not, the waiting period falls on her. Ma'arif al-Qur'an holds the same under the name al-khalwa as-sahiha, valid privacy: a meeting alone, with no fear of anyone entering and nothing to prevent intimacy, carries the legal consequences of intercourse.",
+            "bn": "সা'দী বলেন, স্পর্শ মানে মিলন, এতে ঐকমত্য আছে। তারপর তিনি সেই প্রশ্ন তোলেন, যা শব্দটি খোলা রেখে দেয়: স্বামী যদি স্ত্রীর সঙ্গে একান্তে থেকে থাকে, অথচ মিলন হয়নি, সেই নির্জনতাও কি গণ্য হবে? তাঁর উত্তর, হ্যাঁ। খুলাফায়ে রাশিদীন এমনই ফতোয়া দিয়েছিলেন, 'আর এটাই সঠিক।' যে স্বামী স্ত্রীর সঙ্গে নির্জনে থেকেছে, মিলন হোক বা না হোক, স্ত্রীর উপর ইদ্দত ওয়াজিব। মাআরিফুল কুরআনের মতও এটাই, সেখানে এর নাম আল-খালওয়া আস-সহীহা, বৈধ নির্জনতা। কারও ঢুকে পড়ার আশঙ্কা নেই, ঘনিষ্ঠতায় কোনো বাধাও নেই, এমন একান্ত সাক্ষাতের আইনি ফল মিলনেরই মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Days Left to Count",
+          "bn": "গোনার মতো কোনো দিন নেই"
+        },
+        "p": [
+          {
+            "en": "Fa-ma lakum 'alayhinna min 'iddatin ta'taddunaha: then you have no waiting period to count against them. At-Tabari explains: no tally of menstrual cycles and no months reckoned against them. Ibn 'Abbas, in his report there, says that a single divorce parts her from him; she has no waiting and may marry whom she wishes. Ibn Kathir calls this agreed among the scholars: she may go and marry at once. Al-Qurtubi says the same, by the text of the Book and the consensus of the community, and adds that once a marriage has been consummated, the waiting is owed, also by consensus.",
+            "bn": "ফামা লাকুম আলাইহিন্না মিন ইদ্দাতিন তা'তাদ্দূনাহা: তখন তাদের ব্যাপারে তোমাদের গোনার মতো কোনো ইদ্দত নেই। তাবারী বুঝিয়ে বলেন: হায়েযের হিসাব নেই, তাদের উপর গুনে রাখার মতো মাসও নেই। সেখানে ইবন আব্বাস (রাঃ)-এর বর্ণনায় আছে, একটি তালাকেই সে স্বামী থেকে আলাদা হয়ে যায়। তার কোনো ইদ্দত নেই, যাকে ইচ্ছা বিয়ে করতে পারে। ইবন কাসীর বলেন, এ বিষয়ে আলিমরা একমত: সে চাইলে তখনই গিয়ে বিয়ে করতে পারে। কুরতুবীও তা-ই বলেন, কিতাবের স্পষ্ট বক্তব্য আর উম্মাতের ইজমার ভিত্তিতে। তিনি যোগ করেন, বিয়েতে মিলন হয়ে গেলে ইদ্দত ওয়াজিব, এটাও ইজমা।"
+          },
+          {
+            "en": "Ibn Kathir names a single exception, again by consensus: a widow keeps a waiting period of four months and ten days even if the marriage was never consummated. As-Sa'di draws something from the small word lakum, for you. The waiting is the husband's right, and the verse implies that had he divorced her after touching her, that right over her would have been his. Al-Qurtubi notes that this verse narrows two others, the three-period waiting of 2:228 and the three months of 65:4, which are treated in their own places.",
+            "bn": "ইবন কাসীর একটিমাত্র ব্যতিক্রমের কথা বলেন, সেটিও ইজমার ভিত্তিতে: যে নারীর স্বামী মারা গেছে, মিলন না হলেও তাকে ৪ মাস ১০ দিন ইদ্দত পালন করতে হয়। সা'দী ছোট্ট শব্দ লাকুম, তোমাদের জন্য, থেকে একটি কথা বের করেন। ইদ্দত স্বামীর হক। আয়াতের ইঙ্গিত হলো, স্পর্শের পর তালাক দিলে স্ত্রীর উপর এ হক তারই থাকত। কুরতুবী লক্ষ করেন, এ আয়াত আরও দুটি আয়াতের বিধানকে সীমিত করে: ২:২২৮-এর তিনটি কুরু আর ৬৫:৪-এর তিন মাস। সেগুলোর আলোচনা নিজ নিজ জায়গায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Marriage First, Then Divorce",
+          "bn": "আগে বিয়ে, তারপর তালাক"
+        },
+        "p": [
+          {
+            "en": "The word thumma, then, opened a long debate. Can a man pronounce a divorce on a woman before he has married her, for example by saying, if I marry so-and-so, she is divorced? A large group answered no, arguing from the order of the verse: Allah placed divorce after marriage, so before marriage a divorce has nowhere to fall. Ibn Kathir names Ibn 'Abbas, Sa'id ibn al-Musayyib, al-Hasan al-Basri, 'Ali ibn al-Husayn Zayn al-'Abidin and a group of the early generations, and says this is the position of ash-Shafi'i, Ahmad ibn Hanbal and many others.",
+            "bn": "সুম্মা, তারপর, এই ছোট্ট শব্দ থেকে দীর্ঘ এক বিতর্ক শুরু হয়েছে। বিয়ের আগেই কি কোনো পুরুষ কোনো নারীকে তালাক দিতে পারে? যেমন কেউ বলল, অমুককে বিয়ে করলে সে তালাক। একটি বড় দল বলেছে, না। তাদের দলিল আয়াতের বিন্যাস: আল্লাহ তালাককে রেখেছেন বিয়ের পরে, তাই বিয়ের আগে তালাক পড়ার কোনো জায়গাই নেই। ইবন কাসীর নাম নেন ইবন আব্বাস, সাঈদ ইবনুল মুসাইয়্যিব, হাসান বসরী, আলী ইবনুল হুসাইন যাইনুল আবিদীন আর পূর্বসূরিদের একটি দলের। তিনি বলেন, এটিই শাফিঈ, আহমাদ ইবন হাম্বল এবং আরও অনেকের মাযহাব।"
+          },
+          {
+            "en": "Al-Baghawi's list is longer: among the Companions 'Ali, Ibn 'Abbas, Jabir, Mu'adh and 'A'isha; after them Sa'id ibn al-Musayyib, 'Urwa, Shurayh, Sa'id ibn Jubayr, Tawus, 'Ikrima, 'Ata', Mujahid, ash-Sha'bi, Qatada and others, with most scholars and ash-Shafi'i. Al-Qurtubi counts more than thirty Companions, Successors and imams, and says al-Bukhari named twenty-two of them. As-Sa'di carries the reasoning further. If divorce, a complete separation, cannot fall before marriage, then a lesser prohibition such as zihar or ila' cannot either, and he calls this the sounder of the two views.",
+            "bn": "বাগাভীর তালিকা আরও লম্বা। সাহাবীদের মধ্যে আলী, ইবন আব্বাস, জাবির, মুআয ও আয়েশা (রাঃ); তাঁদের পরে সাঈদ ইবনুল মুসাইয়্যিব, উরওয়া, শুরাইহ, সাঈদ ইবন জুবাইর, তাউস, ইকরিমা, আতা, মুজাহিদ, শা'বী, কাতাদা প্রমুখ; সঙ্গে অধিকাংশ আলিম ও শাফিঈ। কুরতুবীর হিসাবে সাহাবী, তাবেঈ ও ইমাম মিলিয়ে এ মতের লোক ত্রিশজনেরও বেশি, যাঁদের বাইশজনের নাম বুখারী উল্লেখ করেছেন। সা'দী যুক্তিটাকে আরও এগিয়ে নেন। তালাক মানে পূর্ণ বিচ্ছেদ। সেটাই যদি বিয়ের আগে না পড়ে, তবে জিহার বা ঈলার মতো আংশিক নিষেধ বিয়ের আগে পড়বে না, এ তো আরও সহজে বোঝা যায়। তাঁর মতে আলিমদের দুই মতের মধ্যে এটিই বিশুদ্ধতর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Woman, Any Woman",
+          "bn": "নির্দিষ্ট নারী, নাকি যে কেউ"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi records a report from Ibn Mas'ud that such a divorce does take effect, and calls it the view of Ibrahim an-Nakha'i and the jurists known as ashab ar-ra'y. Rabi'a, Malik and al-Awza'i drew a line: if the man names a particular woman, it takes effect; if he speaks in general, it does not. Ibn Kathir sets out how Malik and Abu Hanifa split. Both held that 'if I marry so-and-so, she is divorced' takes effect when he marries her. For 'every woman I marry is divorced', Malik required a named woman; Abu Hanifa held it reached every woman he married afterwards.",
+            "bn": "অন্য পক্ষের কথাও বাগাভী উল্লেখ করেন, ইবন মাসউদ (রাঃ) থেকে বর্ণিত আছে যে এমন তালাক কার্যকর হয়। তাঁর ভাষায় এটি ইবরাহীম নাখঈ ও আসহাবুর রায় নামে পরিচিত ফকীহদের মত। রাবীআ, মালিক ও আওযাঈ মাঝখানে একটি রেখা টেনেছেন: নির্দিষ্ট কোনো নারীর নাম নিলে তালাক কার্যকর, সাধারণভাবে বললে নয়। মালিক ও আবু হানীফার মতভেদ ইবন কাসীর এভাবে দেখান। দুজনেই মনে করতেন, 'অমুককে বিয়ে করলে সে তালাক' বললে বিয়ের সঙ্গে সঙ্গে তালাক পড়ে যায়। কিন্তু 'যাকেই বিয়ে করি সে তালাক' বললে মালিক নির্দিষ্ট নারীর শর্ত রাখেন। আবু হানীফার মতে এরপর সে যাকেই বিয়ে করবে, সে-ই তালাক হয়ে যাবে।"
+          },
+          {
+            "en": "Al-Qurtubi records that Malik, all his companions and a great body of scholars held such a divorce binding when it named a person, a tribe or a town, and explains why a general statement binds nothing: holding him to it would bar him from marriage and push him into hardship. The sharpest reply comes from Ibn 'Abbas, through 'Ikrima, in al-Baghawi: 'They lied about Ibn Mas'ud. If he said it, it is a scholar's slip,' about the man who says, if I marry so-and-so, she is divorced. 'Allah says, when you marry believing women then divorce them; He did not say, when you divorce them then marry them.'",
+            "bn": "কুরতুবী লিখে রাখেন, মালিক, তাঁর সব শিষ্য এবং আলিমদের এক বিরাট দল মনে করতেন, কোনো ব্যক্তি, গোত্র বা শহর নির্দিষ্ট করে বিয়ের আগে দেওয়া তালাক বাধ্যকর। সাধারণভাবে বলা কথায় কেন কিছুই বাধ্যকর হয় না, তারও কারণ তিনি দেন: তা মানতে বাধ্য করলে লোকটির বিয়ের পথ বন্ধ হয়ে যেত, আর সে কষ্টে পড়ত। সবচেয়ে কড়া জবাব আসে ইবন আব্বাস (রাঃ) থেকে, ইকরিমার সূত্রে, বাগাভীতে: 'তারা ইবন মাসউদের নামে মিথ্যা বলেছে। তিনি যদি বলেও থাকেন, তবে সেটা এক আলিমের পদস্খলন।' কথাটা সেই লোককে নিয়ে, যে বলে, অমুককে বিয়ে করলে সে তালাক। 'আল্লাহ বলেছেন, যখন তোমরা মু'মিন নারীদের বিয়ে কর, তারপর তালাক দাও। তিনি বলেননি, যখন তালাক দাও, তারপর বিয়ে কর।'"
+          },
+          {
+            "en": "Al-Qurtubi also takes up cases the verse does not name, such as a man who takes his wife back during her waiting and then parts from her before touching her; Dawud, 'Ata' and Malik answer it differently. Every position above belongs to the scholar named and is reported as he gave it. This article settles none of them, gives no ruling for any present-day marriage, court or country, and licenses nothing against any woman or man.",
+            "bn": "আয়াতে নেই এমন কিছু অবস্থাও কুরতুবী আলোচনা করেন। যেমন কেউ ইদ্দতের মধ্যে স্ত্রীকে ফিরিয়ে নিল, তারপর স্পর্শ না করেই আলাদা হয়ে গেল। এ প্রশ্নে দাউদ, আতা ও মালিকের উত্তর ভিন্ন ভিন্ন। ওপরের প্রতিটি মত যাঁর নামে এসেছে তাঁরই, আর যেভাবে তিনি বলেছেন সেভাবেই তুলে ধরা হলো। এ লেখা এর কোনোটির মীমাংসা করে না। আজকের কোনো বিয়ে, আদালত বা দেশের জন্য কোনো বিধান দেয় না, আর কোনো নারী বা পুরুষের বিরুদ্ধে কিছুর অনুমতিও দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing He Does Not Own",
+          "bn": "যা তার মালিকানায় নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir adds that a hadith has come to the same effect, from 'Amr ibn Shu'ayb, from his father, from his grandfather, recorded by Ahmad, Abu Dawud, at-Tirmidhi and Ibn Majah. At-Tirmidhi's wording (1181) is: \"There is no vow for the son of Adam over what he has no control, and there is no emancipating he can do for one whom he does not own, and there is no divorce for him regarding that which he has no control over.\" At-Tirmidhi's own page (1181) grades it hasan sahih.",
+            "bn": "ইবন কাসীর যোগ করেন, এ অর্থে একটি হাদীসও এসেছে, আমর ইবন শুআইব থেকে, তিনি তাঁর পিতা থেকে, তিনি তাঁর দাদা থেকে। আহমাদ, আবু দাউদ, তিরমিযী ও ইবন মাজাহ এটি বর্ণনা করেছেন। তিরমিযীর (১১৮১) ভাষ্য: \"যে বিষয়ে আদম সন্তানের কোনো অধিকার নেই, তাতে তার মানত চলে না; যার সে মালিক নয়, তাকে সে আযাদ করতে পারে না; আর যার উপর তার কোনো অধিকার নেই, তাতে তার তালাকও চলে না।\" তিরমিযীর নিজের পাতায় (১১৮১) এর মান হাসান সহীহ।"
+          },
+          {
+            "en": "Ibn Kathir also cites Ibn Majah. From 'Ali (2049) Ibn Majah records: \"There is no divorce before marriage.\" From al-Miswar ibn Makhrama (2048) he records a version that adds manumission. Ibn Majah grades neither. Al-Baghawi relays a report on the same subject from Jabir through his own chain; no collector grades it here, so it is only mentioned. These narrations speak of divorce in general. None of the commentators presents them as the occasion of this verse; they bring them in support of the ruling drawn from thumma.",
+            "bn": "ইবন কাসীর ইবন মাজাহর বর্ণনাও উল্লেখ করেন। আলী (রাঃ) থেকে ইবন মাজাহ (২০৪৯) বর্ণনা করেন: \"বিয়ের আগে কোনো তালাক নেই।\" মিসওয়ার ইবন মাখরামা থেকে (২০৪৮) তিনি এমন একটি ভাষ্য আনেন, যাতে দাস আযাদ করার কথাও যুক্ত। ইবন মাজাহ এর কোনোটিরই মান বলেননি। বাগাভী নিজের সনদে জাবির (রাঃ) থেকে এ বিষয়ে একটি বর্ণনা আনেন। কোনো সংকলক এখানে তার মান বলেননি, তাই শুধু উল্লেখ করা হলো। এসব বর্ণনা তালাক নিয়ে সাধারণ কথা বলে। কোনো তাফসীরকার এগুলোকে এ আয়াত নাযিলের প্রেক্ষাপট হিসেবে আনেননি। এনেছেন সুম্মা থেকে পাওয়া বিধানের সমর্থনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Half the Dower, or a Gift?",
+          "bn": "অর্ধেক মোহর, নাকি উপহার?"
+        },
+        "p": [
+          {
+            "en": "Fa-matti'uhunna, so provide for them: give them something to enjoy, goods or property, at-Tabari explains. Whether the gift is still owed when a dower was named is disputed; the main debate, with the report of Umayma bint Sharahil that Ibn Kathir cites here, is told at 2:236. On this verse, at-Tabari reports through Qatada that Sa'id ibn al-Musayyib held the gift abrogated by 2:237, which gives half a named dower. Al-Qurtubi cites Sa'id for this too, and al-Baghawi gives it as Qatada's view.",
+            "bn": "ফামাত্তিঊহুন্না, তাই তাদের কিছু সামগ্রী দাও। তাবারীর ব্যাখ্যায়: তাদের এমন কিছু দাও যা তারা ভোগ করতে পারে, পণ্য হোক বা নগদ সম্পদ। মোহর ধার্য থাকলেও এ উপহার পাওনা কি না, তা নিয়ে মতভেদ আছে। মূল বিতর্ক, আর ইবন কাসীর এখানে উমাইমা বিনতে শারাহীলের যে বর্ণনা আনেন, দুটোই ২:২৩৬-এর আলোচনায় বলা হয়েছে। এ আয়াতে তাবারী কাতাদার সূত্রে সাঈদ ইবনুল মুসাইয়্যিবের মত আনেন: এখানকার উপহারের বিধান রহিত হয়েছে ২:২৩৭ দিয়ে, যেখানে ধার্য মোহরের অর্ধেক দেওয়ার কথা আছে। কুরতুবীও সাঈদের নামে এটি আনেন, আর বাগাভী একে কাতাদার মত বলেন।"
+          },
+          {
+            "en": "Ibn 'Abbas, in at-Tabari and Ibn Kathir, divides the cases: if a dower was named, she has only the half; if not, he gives her a gift by his means, and that is the gracious release. Al-Baghawi adds a view, given as 'it is said', that the gift is a recommendation alongside the half, and another that it is owed in every case, by the verse's outward wording. As-Sa'di takes the division: the halved dower suffices in place of the gift. Ibn Kathir reads mut'a here as wider than the half or the gift alone, covering both.",
+            "bn": "ইবন আব্বাস (রাঃ), তাবারী ও ইবন কাসীরের বর্ণনায়, অবস্থাকে দুই ভাগ করেন। মোহর ধার্য থাকলে সে কেবল অর্ধেক পাবে। না থাকলে স্বামী নিজের সামর্থ্য অনুযায়ী তাকে উপহার দেবে, আর সেটাই সুন্দর বিদায়। বাগাভী 'বলা হয়' বলে একটি মত আনেন, যাতে অর্ধেক মোহরের সঙ্গে উপহারটি মুস্তাহাব। আরেকটি মতে আয়াতের বাহ্যিক ভাষা অনুযায়ী উপহার সব অবস্থাতেই পাওনা। সা'দী ভাগ করার মতটি নেন: অর্ধেক মোহরই উপহারের জায়গা পূরণ করে। ইবন কাসীরের পাঠে এখানকার মুত'আ শুধু অর্ধেক মোহর বা শুধু উপহারের চেয়ে প্রশস্ত, দুটোকেই তা ধারণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Parting Without a Quarrel",
+          "bn": "ঝগড়া ছাড়াই বিদায়"
+        },
+        "p": [
+          {
+            "en": "Wa-sarrihuhunna sarahan jamilan, and release them with a gracious release. At-Tabari: let them go their way in what is fair. Al-Qurtubi gives two readings and a third: for Ibn 'Abbas, the gift by the man's means; for Qatada, divorcing her while she is pure, without intercourse; and, as 'it is said', sending them back to their families, so that the man and the divorced woman do not stay in one place. Al-Muyassar says the gift mends their hearts, and they go with gracious discretion, without hurt or harm.",
+            "bn": "ওয়া সাররিহূহুন্না সারাহান জামীলা, আর তাদের বিদায় দাও উত্তম বিদায়ে। তাবারী: ন্যায়সংগতভাবে তাদের পথ ছেড়ে দাও। কুরতুবী দুটি ব্যাখ্যা দেন, সঙ্গে তৃতীয় একটি। ইবন আব্বাস (রাঃ)-এর মতে এটি স্বামীর সামর্থ্য অনুযায়ী উপহার। কাতাদার মতে, স্ত্রী পবিত্র অবস্থায় থাকতে মিলন ছাড়াই তালাক দেওয়া। আর 'বলা হয়' বলে আনা মতে, তাদের নিজ পরিবারের কাছে ফিরিয়ে দেওয়া, যাতে পুরুষটি আর তালাকপ্রাপ্তা নারী এক জায়গায় না থাকে। মুয়াসসার বলে, উপহারটি তাদের মনের কষ্ট লাঘব করে, আর তারা বিদায় নেয় সুন্দর আড়াল রেখে, কোনো কষ্ট বা ক্ষতি ছাড়া।"
+          },
+          {
+            "en": "As-Sa'di gives the phrase its widest reach. The parting should come without dispute, insults or claims; whoever parts from a wife, before consummation or after it, should part beautifully, each praising the other, because an ugly parting breeds much harm as each runs the other down. Ma'arif al-Qur'an adds that the command bars even harsh words and taunts. Whatever the legal details, the manner asked for is plain: an ending that leaves her free, puts something in her hand, and leaves no story told against anyone.",
+            "bn": "সা'দী কথাটিকে সবচেয়ে দূর পর্যন্ত নিয়ে যান। বিচ্ছেদ হবে বিবাদ ছাড়া, গালাগাল ছাড়া, দাবি-দাওয়া ছাড়া। মিলনের আগে হোক বা পরে, যে-ই স্ত্রী থেকে আলাদা হয়, তার বিদায় হওয়া চাই সুন্দর, যেখানে দুজনই একে অপরের প্রশংসা করে। কুৎসিত বিচ্ছেদে অনেক অনিষ্ট জন্মায়, কারণ তখন দুজনই একে অপরের নিন্দা করে বেড়ায়। মাআরিফুল কুরআন যোগ করে, এ আদেশ কটু কথা আর খোঁটাও নিষেধ করে। আইনের খুঁটিনাটি যেমনই হোক, চাওয়া আচরণটি স্পষ্ট: এমন বিদায়, যা তাকে মুক্ত করে দেয়, তার হাতে কিছু তুলে দেয়, আর কারও বিরুদ্ধে কোনো গল্প রেখে যায় না।"
+          }
+        ]
+      }
+    ]
+  },
   "33:50": {
     "sections": [
       {
