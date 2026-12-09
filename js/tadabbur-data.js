@@ -44299,6 +44299,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Name Allah as your protector first; then look honestly at whatever else you call upon, and see that it cannot help you, nor even itself.",
     "lessonBn": "আগে আল্লাহকে নিজের অভিভাবক বলে মেনে নিন। তারপর আর যা কিছুকে ডাকেন, সেগুলোর দিকে সৎভাবে তাকান: তারা আপনাকে সাহায্য করতে পারে না, নিজেদেরও না।"
+  },
+  "7:203": {
+    "reflectionEn": "They had already been shown signs, and still they named a new one and waited for it. When it did not come, their verdict was ready: why did you not make one up yourself? The demand hid a charge. Either the signs were his own invention, or he could fetch them whenever he liked. The reply refuses both. He follows only what his Lord reveals to him, and he does not run ahead of Him. Then the verse points to what was already in their hands: this recitation, insight from your Lord, guidance and mercy for people who believe. Proof had been given. What was missing was the will to look. Do I also set terms before I will listen?",
+    "reflectionBn": "নিদর্শন তারা আগেও দেখেছিল। তবু নতুন একটার নাম ধরে ফরমায়েশ দিত, তারপর অপেক্ষা করত। সেটা না এলে রায় তৈরিই থাকত: নিজে বানিয়ে আনলে না কেন? এই দাবির ভেতরে লুকিয়ে ছিল একটা অভিযোগ। হয় নিদর্শনগুলো তাঁর নিজের বানানো, নয়তো তিনি যখন খুশি তা হাজির করতে পারেন। জবাব দুটোকেই নাকচ করে দেয়। রব তাঁর কাছে যা ওয়াহী পাঠান, তিনি কেবল তারই অনুসরণ করেন, রবের আগে আগে চলেন না। তারপর আয়াত দেখিয়ে দেয়, যা তাদের হাতেই ছিল: এই কুরআন, তোমাদের রবের পক্ষ থেকে অন্তর্দৃষ্টি, আর বিশ্বাসী লোকদের জন্য হিদায়াত ও রহমত। প্রমাণ দেওয়া হয়েছিল। ঘাটতি ছিল দেখতে চাওয়ার ইচ্ছায়। আমিও কি শোনার আগে শর্ত জুড়ে দিই?",
+    "pointsEn": [
+      "What sign am I still waiting for before I give the Qur'an my full attention?",
+      "Have I made my obedience depend on Allah answering me in the way I chose?",
+      "When something I asked for is withheld, do I treat the delay as an argument against the One who withheld it?",
+      "How much of the Qur'an have I read with the aim of seeing by it, and not only of finishing it?",
+      "Do I follow what has been revealed even where it is not what I would have picked?"
+    ],
+    "pointsBn": [
+      "কুরআনের দিকে পুরো মনোযোগ দেওয়ার আগে আমি এখনো কোন নিদর্শনের অপেক্ষায় আছি?",
+      "আমার আনুগত্য কি এই শর্তে বেঁধে রেখেছি যে আল্লাহ আমার পছন্দমতো সাড়া দেবেন?",
+      "যা চেয়েছিলাম তা না পেলে আমি কি দেরিটাকেই যিনি দেননি তাঁর বিরুদ্ধে যুক্তি বানিয়ে ফেলি?",
+      "কুরআনের কতটুকু আমি পড়েছি তা দিয়ে দেখতে শেখার জন্য, শুধু শেষ করার জন্য নয়?",
+      "যা নাযিল হয়েছে, তা আমার পছন্দের সঙ্গে না মিললেও কি আমি তার অনুসরণ করি?"
+    ],
+    "lessonEn": "Do not set terms for the sign you will accept; the Qur'an you already have is insight from your Lord, so follow it as the Prophet ﷺ did.",
+    "lessonBn": "কোন নিদর্শন মানবেন, তার শর্ত নিজে ঠিক করে দেবেন না। যে কুরআন আপনার হাতে আছে, তা-ই আপনার রবের পক্ষ থেকে অন্তর্দৃষ্টি। নবী ﷺ যেভাবে তার অনুসরণ করেছেন, আপনিও তেমনি করুন।"
   }
 };
 

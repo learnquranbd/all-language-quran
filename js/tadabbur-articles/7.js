@@ -16267,6 +16267,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:203": {
+    "sections": [
+      {
+        "h": {
+          "en": "When No Sign Arrived",
+          "bn": "নিদর্শন না এলে যা বলত"
+        },
+        "p": [
+          {
+            "en": "Al-A'raf is drawing to its close. The verses just before this one speak to the Prophet ﷺ about conduct under pressure: when Satan prods, seek refuge (7:200); the God-fearing remember and then they see (7:201); others are drawn further into error and do not stop short (7:202). Wa-idha lam ta'tihim bi-ayatin qalu lawla jtabaytaha: and whenever you did not bring them a sign, they said, why have you not picked one out?",
+            "bn": "সূরা আ'রাফ শেষের দিকে এসে পড়েছে। ঠিক আগের আয়াতগুলো চাপের মুখে আচরণ নিয়ে নবী ﷺ-কে কথা বলে: শয়তান খোঁচা দিলে আল্লাহর আশ্রয় চাও (৭:২০০); মুত্তাকীরা স্মরণ করে, তারপর তাদের চোখ খুলে যায় (৭:২০১); অন্যরা আরও গভীর ভ্রান্তিতে টানা খায় আর থামে না (৭:২০২)। ওয়া ইযা লাম তা'তিহিম বিআয়াতিন কালূ লাওলাজতাবাইতাহা: আর যখনই তুমি তাদের কাছে কোনো নিদর্শন আনো না, তারা বলে, তুমি একটা বেছে নিলে না কেন?"
+          },
+          {
+            "en": "Qatada, in a report at-Tabari gives, says plainly: this is the saying of the disbelievers of Quraysh. Al-Baghawi relays from al-Kalbi that the people of Makka used to ask the Prophet ﷺ for signs out of obstinacy, and when a sign was slow in coming they accused him and said these words. As-Sa'di: those who deny him stay set in stubbornness, and even when signs pointing to guidance reach them, they do not yield.",
+            "bn": "তাবারীর উদ্ধৃত এক বর্ণনায় কাতাদা সোজাসুজি বলেন: এ কুরাইশের কাফিরদের কথা। বাগাভী কালবী থেকে বর্ণনা করেন, মক্কার লোকেরা জেদ করে নবী ﷺ-এর কাছে নিদর্শন চাইত। কোনোটা আসতে দেরি হলে তাঁকে দোষারোপ করত আর এই কথাটাই বলত। সা'দী বলেন, যারা তাঁকে মিথ্যা বলে, তারা গোঁ ধরেই থাকে। হিদায়াতের দিকে ইশারা করা নিদর্শন এসে পৌঁছালেও তারা মাথা নোয়ায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Miracle, Demand or Recitation",
+          "bn": "মুজিযা, ফরমায়েশ, না তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "What was the ayah they wanted? The commentators give three answers. Ibn Kathir takes it as a miracle, a breach of the ordinary, and points to 26:4, where Allah says He could send down a sign from the sky before which their necks would stay bowed. As-Sa'di narrows it to the signs of proposal, the particular wonders they themselves named in advance.",
+            "bn": "তারা কোন আয়াত চাইত? তাফসীরকারেরা তিনটি উত্তর দেন। ইবন কাসীর একে ধরেন মুজিযা হিসেবে, স্বাভাবিক নিয়ম ভাঙা ঘটনা। তিনি ২৬:৪ আয়াতের দিকে ইঙ্গিত করেন, যেখানে আল্লাহ বলেন, চাইলে তিনি আকাশ থেকে এমন নিদর্শন নামাতে পারেন, যার সামনে তাদের ঘাড় নত হয়ে থাকবে। সা'দী এর পরিসর ছোট করে আনেন ফরমায়েশি নিদর্শনে, অর্থাৎ যে বিশেষ অলৌকিক ঘটনাগুলোর নাম তারা নিজেরাই আগে থেকে ঠিক করে দিত।"
+          },
+          {
+            "en": "Al-Qurtubi reads it differently: if you did not bring them a verse, one that you recite to them. On his reading the ayah is a passage of revelation, and he states what the reply teaches them: that the verses come from Allah, and that the Prophet ﷺ recites to them only what has been sent down to him. Either way, the answer that follows is the same.",
+            "bn": "কুরতুবী পড়েন অন্যভাবে: তুমি যদি তাদের কাছে এমন আয়াত না আনো, যা তাদের পড়ে শোনাবে। তাঁর পাঠে আয়াত মানে ওয়াহীর অংশ। জবাব তাদের কী শেখায়, তাও তিনি বলে দেন: আয়াত আসে আল্লাহর কাছ থেকে, আর নবী ﷺ তাদের সামনে কেবল তা-ই পড়েন যা তাঁর উপর নাযিল হয়েছে। যে অর্থই নেওয়া হোক, এর পরের জবাব একই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains why the demand had no standing, with an analogy from the courtroom. A plaintiff proves his claim through trustworthy evidence, and the other side does not challenge it. No court would then let that side say it will accept the claim only if particular people of its choosing testify. Ma'arif's point is that they had already seen many clear miracles, so insisting on a miracle of their own ordering was an act of hostility, not an inquiry.",
+            "bn": "দাবিটার যে কোনো ভিত্তি ছিল না, মাআরিফুল কুরআন তা বোঝায় আদালতের এক উপমা দিয়ে। বাদী নির্ভরযোগ্য সাক্ষ্য দিয়ে নিজের দাবি প্রমাণ করল, অপর পক্ষ সে সাক্ষ্যে কোনো আপত্তি তুলল না। এরপর অপর পক্ষ যদি বলে, আমাদের বেছে দেওয়া বিশেষ কয়েকজন সাক্ষ্য দিলে তবেই দাবি মানব, দুনিয়ার কোনো আদালত তা মেনে নেবে না। মাআরিফের কথা হলো, তারা আগেই বহু স্পষ্ট মুজিযা দেখেছিল। তাই নিজেদের ফরমায়েশ মতো মুজিযার জন্য জেদ ধরা ছিল শত্রুতা, জানতে চাওয়া নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ijtaba, a Verb of Picking",
+          "bn": "ইজতাবা: বেছে তোলার ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Lawla here, al-Qurtubi says, means halla, why not, and in this sense only a verb follows it, stated or understood. The verb is ijtaba. At-Tabari glosses it first as to choose and select, the sense it has in 3:179. Read that way, the taunt is: why did you not choose a sign? As-Sa'di draws out what that assumes: as though you were the one who sends down the signs and arranges all created things, not knowing that nothing of the matter is yours.",
+            "bn": "কুরতুবী বলেন, এখানে লাওলা মানে হাল্লা, অর্থাৎ কেন নয়। এ অর্থে এর পরে কেবল ক্রিয়াই আসে, সরাসরি বা উহ্য। ক্রিয়াটি হলো ইজতাবা। তাবারী প্রথমে এর অর্থ করেন বাছাই করা, বেছে নেওয়া। ৩:১৭৯ আয়াতেও শব্দটি এই অর্থে এসেছে। এভাবে পড়লে খোঁচাটা দাঁড়ায়: একটা নিদর্শন বেছে নিলে না কেন? এর পেছনের ধারণাটা সা'দী খুলে দেখান। যেন তুমিই নিদর্শন নাযিল করো, তুমিই সব সৃষ্টির ব্যবস্থাপক। অথচ তারা জানত না, এ বিষয়ের কিছুই তোমার হাতে নেই।"
+          },
+          {
+            "en": "The word had a second use in Arabic speech. At-Tabari relays from al-Farra' that ijtabaytu l-kalam, like ikhtalaqtuhu and irtajaltuhu, is said when you make speech up from yourself, and from Abu 'Ubayda that Abu Zayd said the Arabs use it for speech a man starts without having prepared it beforehand. Al-Qurtubi gives the same: improvised, fabricated, invented, brought from yourself. So one short verb could carry either choosing or composing on the spot.",
+            "bn": "আরবদের মুখে শব্দটির আরেকটি ব্যবহার ছিল। তাবারী ফাররা থেকে বর্ণনা করেন, ইজতাবাইতুল কালাম কথাটা ইখতালাকতুহু আর ইরতাজালতুহু-র মতো, অর্থাৎ নিজের পক্ষ থেকে কথা বানিয়ে বলা। আবু উবায়দা থেকে তিনি আনেন যে আবু যায়দ বলতেন, আগে থেকে মনে প্রস্তুত না রেখে কেউ যে কথা হঠাৎ শুরু করে, আরবরা তাকেই এ নামে ডাকে। কুরতুবীও একই কথা বলেন: তাৎক্ষণিক বলা, বানানো, উদ্ভাবন করা, নিজের কাছ থেকে আনা। ফলে ছোট্ট একটি ক্রিয়ার ভেতরেই দুই অর্থ ধরা যায়: বেছে নেওয়া, অথবা মুখে মুখে রচনা করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Up, or Fetched Down",
+          "bn": "নিজে বানানো, নাকি নামিয়ে আনা"
+        },
+        "p": [
+          {
+            "en": "That double sense divided the early commentators, and at-Tabari lays out the two camps with their reports. The first reads: why have you not fabricated it from yourself? Mujahid: lawla qtadabtaha, by which, he says, they meant, bring it out of yourself. Ibn Zayd: why have you not made it up and brought it yourself? As-Suddi: why have you not originated it? Qatada, through Sa'id, and again through Ma'mar in 'Abd ar-Razzaq's chain: why did you not bring it from yourself?",
+            "bn": "এই দুই অর্থ নিয়েই আগের যুগের মুফাসসিররা দুই ভাগ হয়ে যান। তাবারী বর্ণনাসহ দুই পক্ষকেই সাজিয়ে দেখান। প্রথম পক্ষের পাঠ: নিজের কাছ থেকে বানিয়ে আনলে না কেন? মুজাহিদ বলেন: লাওলাকতাদাবতাহা, আর তাঁর ব্যাখ্যায় তাদের কথার মানে ছিল, নিজের ভেতর থেকে বের করে আনো। ইবন যায়দ: নিজে বানিয়ে নিয়ে এলে না কেন? সুদ্দী: নিজে উদ্ভাবন করলে না কেন? কাতাদা থেকে সাঈদের সূত্রে, আবার আবদুর রাযযাকের সনদে মা'মারের সূত্রে: নিজের কাছ থেকে আনলে না কেন?"
+          },
+          {
+            "en": "The second camp reads: why have you not received it from your Lord and taken it from Him? Ibn 'Abbas, in the report through al-'Awfi that both at-Tabari and Ibn Kathir carry: why have you not accepted it from Allah? Qatada again, through Ma'mar in Ibn Thawr's chain: why have you not received it from your Lord? Ad-Dahhak: why did you not take it yourself and bring it from the sky?",
+            "bn": "দ্বিতীয় পক্ষের পাঠ: তোমার রবের কাছ থেকে তা গ্রহণ করে নিলে না কেন? আওফীর সূত্রে ইবন আব্বাস (রাঃ)-এর যে বর্ণনা তাবারী ও ইবন কাসীর দুজনেই এনেছেন, তাতে আছে: আল্লাহর কাছ থেকে তা কবুল করে আনলে না কেন? কাতাদা থেকে আবারও, এবার ইবন সাওরের সনদে মা'মারের সূত্রে: তোমার রবের কাছ থেকে তা গ্রহণ করলে না কেন? দাহহাক: তুমি নিজে গিয়ে আকাশ থেকে নিয়ে এলে না কেন?"
+          },
+          {
+            "en": "The camps do not divide neatly by name. 'Ali ibn Abi Talha's report from Ibn 'Abbas gives both senses: lawla talaqqaytaha, why have you not received it, and on another occasion, lawla ahdathtaha fa-ansha'taha, why have you not originated and composed it. Qatada, as seen, is reported on both sides. As-Sa'di puts the choosing sense first and then adds the other as a second possibility: or the meaning is, why have you not invented it from yourself.",
+            "bn": "নাম ধরে পক্ষ দুটো পরিষ্কার আলাদা করা যায় না। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর বর্ণনায় দুটো অর্থই আছে। একবার: লাওলা তালাক্কাইতাহা, তা গ্রহণ করলে না কেন। আরেকবার: লাওলা আহদাসতাহা ফাআনশা'তাহা, নিজে উদ্ভাবন করে রচনা করলে না কেন। কাতাদার নামও দেখা গেল দুই পক্ষেই। সা'দী বেছে নেওয়ার অর্থটা আগে রাখেন, তারপর দ্বিতীয় সম্ভাবনা হিসেবে অন্যটা যোগ করেন: অথবা অর্থ হলো, নিজের কাছ থেকে উদ্ভাবন করলে না কেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where at-Tabari Comes Down",
+          "bn": "তাবারী কোন পাঠ বেছে নেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the matter open. The more correct of the two readings, he says, is: why have you not originated it from yourself? His reason comes from inside the verse. Allah commands His Prophet ﷺ to answer with a statement about himself, that he only follows what his Lord sends down and reveals to him. It answers a charge of invention: it says he does not originate speech from himself, compose it, and then call people to it.",
+            "bn": "তাবারী বিষয়টা খোলা রেখে দেন না। তিনি বলেন, দুই পাঠের মধ্যে বেশি সঠিক হলো: নিজের কাছ থেকে উদ্ভাবন করলে না কেন? তাঁর যুক্তি আয়াতের ভেতর থেকেই আসে। আল্লাহ তাঁর নবী ﷺ-কে নির্দেশ দেন নিজের সম্পর্কে একটা কথা জানিয়ে জবাব দিতে: তাঁর রব যা নাযিল করেন ও ওয়াহী করেন, তিনি কেবল তারই অনুসরণ করেন। এ জবাব সরাসরি মিলে যায় বানিয়ে বলার অভিযোগের সঙ্গে। এতে বলা হচ্ছে, তিনি নিজে থেকে কোনো কথা উদ্ভাবন করেন না, রচনা করেন না, তারপর মানুষকে সেদিকে ডাকেনও না।"
+          },
+          {
+            "en": "Ibn Kathir reports the same line-up: Mujahid's sense was also held by Qatada, as-Suddi and Ibn Zayd, and Ibn Jarir, that is at-Tabari, chose it. The Muyassar, al-Baghawi and al-Qurtubi all gloss the word as making it up yourself. Yet Ibn Kathir also sets down the receiving reading from al-'Awfi and ad-Dahhak, and as-Sa'di puts choosing first. At-Tabari's preference is argued from the reply; the other reading keeps its early authorities.",
+            "bn": "ইবন কাসীরও একই সারি দেখান: মুজাহিদের অর্থটাই নিয়েছেন কাতাদা, সুদ্দী ও ইবন যায়দ, আর ইবন জারীর, অর্থাৎ তাবারী, এটাই বেছে নিয়েছেন। মুয়াসসার, বাগাভী ও কুরতুবী সবাই শব্দটির ব্যাখ্যা করেন নিজে বানিয়ে আনা অর্থে। তবু ইবন কাসীর আওফী ও দাহহাক থেকে গ্রহণ করার পাঠটাও লিখে রাখেন, আর সা'দী বেছে নেওয়ার অর্থকে আগে রাখেন। তাবারীর পছন্দের যুক্তি জবাব থেকে নেওয়া। অন্য পাঠের পেছনেও আগের যুগের প্রামাণ্য ব্যক্তিরা আছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Running Ahead of Him",
+          "bn": "রবের আগে আগে নয়"
+        },
+        "p": [
+          {
+            "en": "Qul innama attabi'u ma yuha ilayya min rabbi: say, I only follow what is revealed to me from my Lord. At-Tabari gives the reply in the Prophet's ﷺ voice: that is not mine, and it is not permitted for me to do, because Allah has commanded me to follow what is revealed to me from Him; I am His servant, to His command I end, and Him I obey. Al-Qurtubi: from my Lord means from Allah, not from myself.",
+            "bn": "কুল ইন্নামা আত্তাবিউ মা ইউহা ইলাইয়া মির রাব্বী: বলো, আমার রবের পক্ষ থেকে আমার কাছে যা ওয়াহী করা হয়, আমি কেবল তারই অনুসরণ করি। তাবারী জবাবটা খুলে বলেন নবী ﷺ-এর নিজের জবানিতে: সেটা আমার এখতিয়ারে নেই, আমার জন্য তা করা বৈধও নয়। কারণ আল্লাহ আমাকে আদেশ দিয়েছেন তাঁর কাছ থেকে আমার প্রতি যা ওয়াহী আসে তার অনুসরণ করতে। আমি তাঁর বান্দা, তাঁর আদেশেই আমি থামি, আর তাঁরই আনুগত্য করি। কুরতুবী বলেন, আমার রবের পক্ষ থেকে মানে আল্লাহর কাছ থেকে, আমার নিজের কাছ থেকে নয়।"
+          },
+          {
+            "en": "Ibn Kathir: I do not go ahead of Him in anything; I follow what He commands me and carry out what He reveals. If He sends a sign, I accept it; if He withholds it, I do not ask Him for it on my own initiative, unless He gives me leave, for He is Wise and Knowing. As-Sa'di: I am a servant who follows and is directed, and it is Allah who sends down the signs, as His praise requires and His far-reaching wisdom calls for.",
+            "bn": "ইবন কাসীর বলেন: আমি কোনো ব্যাপারেই তাঁর আগে আগ বাড়াই না। তিনি যা আদেশ করেন তার অনুসরণ করি, যা ওয়াহী করেন তা পালন করি। তিনি নিদর্শন পাঠালে আমি তা গ্রহণ করি। না পাঠালে আমি নিজে থেকে তা চাই না, যদি না তিনি সে অনুমতি দেন। কারণ তিনি প্রজ্ঞাময়, সর্বজ্ঞ। সা'দী বলেন: আমি অনুসরণকারী বান্দা, যাকে পরিচালনা করা হয়। নিদর্শন নাযিল করেন ও পাঠান আল্লাহই, তাঁর প্রশংসার দাবি আর তাঁর পরিপূর্ণ প্রজ্ঞা যেভাবে চায় সেভাবে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives the same answer in terms of his mission: it did not call for showing miracles on his own; it was to follow the commands sent to him by revelation and to convey them, and he was busy with what he had been assigned. Earlier in the sura, 7:188 makes a related point in the Prophet's ﷺ own words; here the stress falls on following, and on the One who decides when a sign is sent.",
+            "bn": "মাআরিফুল কুরআন একই জবাব দেয় তাঁর দায়িত্বের ভাষায়। নিজে থেকে মুজিযা দেখানো তাঁর দায়িত্বের অংশ ছিল না। দায়িত্ব ছিল ওয়াহীর মাধ্যমে পাঠানো আদেশ মেনে চলা আর তা মানুষের কাছে পৌঁছে দেওয়া। যে কাজ তাঁকে দেওয়া হয়েছিল, তিনি তাতেই ব্যস্ত ছিলেন। এ সূরারই আগের আয়াত ৭:১৮৮ নবী ﷺ-এর নিজের মুখে কাছাকাছি একটা কথা বলে। এখানে জোরটা অনুসরণের উপর, আর তাঁর উপর, যিনি ঠিক করেন কখন নিদর্শন পাঠানো হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Basa'ir, the Things Seen By",
+          "bn": "বাসাইর: যা দিয়ে দেখা যায়"
+        },
+        "p": [
+          {
+            "en": "Hadha basa'iru min rabbikum: this is insight from your Lord. At-Tabari says hadha is this Qur'an and the revelation I recite to you, and basa'ir are proofs against you and clarification for you from your Lord; its singular is basira, as in 45:20, which uses nearly the same words. He also settles a small point of grammar: hadha is singular although basa'ir is plural, because what is meant is the Qur'an and the revelation.",
+            "bn": "হাযা বাসাইরু মির রাব্বিকুম: এ তোমাদের রবের পক্ষ থেকে অন্তর্দৃষ্টি। তাবারী বলেন, হাযা মানে এই কুরআন আর এই ওয়াহী, যা আমি তোমাদের পড়ে শোনাই। বাসাইর মানে তোমাদের বিরুদ্ধে দলিল আর তোমাদের জন্য তোমাদের রবের পক্ষ থেকে স্পষ্ট বর্ণনা। এর একবচন বাসীরা, যেমন ৪৫:২০ আয়াতে, যার শব্দ প্রায় হুবহু এক। ব্যাকরণের একটা ছোট প্রশ্নেরও তিনি মীমাংসা করেন। বাসাইর বহুবচন হলেও হাযা একবচন, কারণ উদ্দেশ্য কুরআন ও ওয়াহী।"
+          },
+          {
+            "en": "The commentators give the word different shades. For al-Qurtubi a basira is a proof and a lesson, something seen by; he relays az-Zajjaj that basa'ir are paths, the paths of the religion. Al-Baghawi: proofs, clarification and demonstration, and he traces the word to its root: a basira is a thing's becoming apparent and firm until a person sees it and is guided by it.",
+            "bn": "শব্দটির নানা রং তাফসীরকারদের কাছে ধরা পড়ে। কুরতুবীর কাছে বাসীরা মানে দলিল ও শিক্ষা, যা দিয়ে মানুষ দেখতে পায়। তিনি যাজ্জাজ থেকে আনেন, বাসাইর মানে পথ, দ্বীনের পথ। বাগাভী বলেন: দলিল, বর্ণনা আর প্রমাণ। শব্দের মূলেও তিনি ফিরে যান। বাসীরার আসল অর্থ, কোনো জিনিস এমনভাবে প্রকাশ পাওয়া আর মজবুত হওয়া যে মানুষ তা দেখতে পায় এবং তা দিয়ে পথ পায়।"
+          },
+          {
+            "en": "Ibn Kathir reads the phrase as Allah guiding them to the real miracle: this Qur'an is the greatest of miracles, the clearest of indications, the truest of proofs. As-Sa'di: if you want a sign that does not fade over the passing of the ages, and a proof that is never voided at any moment, then this Qur'an is insight from your Lord. It gives sight in every question about Allah and every human aim, and it is both the proof and the thing proved.",
+            "bn": "ইবন কাসীর বাক্যটিকে পড়েন আল্লাহর পক্ষ থেকে আসল মুজিযার দিকে পথ দেখানো হিসেবে: এই কুরআনই সবচেয়ে বড় মুজিযা, সবচেয়ে স্পষ্ট নিদর্শন, সবচেয়ে সত্য দলিল। সা'দী বলেন, যদি এমন নিদর্শন চাও, যুগের পর যুগ পেরোলেও যা মিলিয়ে যায় না, আর এমন দলিল, যা কোনো মুহূর্তেই বাতিল হয় না, তবে এই কুরআনই তোমাদের রবের পক্ষ থেকে অন্তর্দৃষ্টি। আল্লাহ সম্পর্কে প্রতিটি প্রশ্নে আর মানুষের প্রতিটি লক্ষ্যে এ দিয়ে দেখা যায়। তাঁর ভাষায়, এ নিজেই দলিল, আবার নিজেই সেই দলিলের প্রমাণিত বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proof for All, Mercy for Some",
+          "bn": "দলিল সবার, রহমত বিশ্বাসীর"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an adds the Qur'an's challenge: it asked the whole world to produce one short sura like it, and the world could not, which shows it is not human speech. Ma'arif also says the Prophet ﷺ was given many miracles, established by the Qur'an and authentic reports, and names as-Suyuti's two-volume al-Khasa'is al-Kubra as a known work on them; no list is drawn from it here. No commentary fetched for this verse attaches a hadith to it, so none is brought.",
+            "bn": "মাআরিফুল কুরআন কুরআনের চ্যালেঞ্জের কথাও যোগ করে। গোটা দুনিয়াকে সে ডাক দিয়েছিল তার মতো একটি ছোট সূরা বানিয়ে আনতে, আর দুনিয়া পারেনি। এতেই বোঝা যায়, এ মানুষের কথা নয়। মাআরিফ আরও বলে, নবী ﷺ-কে বহু মুজিযা দেওয়া হয়েছিল, যা কুরআন ও সহীহ বর্ণনায় প্রমাণিত। এ বিষয়ে পরিচিত গ্রন্থ হিসেবে সে সুয়ূতীর দুই খণ্ডের আল-খাসাইসুল কুবরার নাম নেয়। সেখান থেকে কোনো তালিকা এখানে আনা হয়নি। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস আনা হলো না।"
+          },
+          {
+            "en": "Then the last clause: wa-hudan wa-rahmatun li-qawmin yu'minun, and guidance and mercy for a people who believe. At-Tabari: guidance is a clarification that leads the believers to the straight path, and mercy is Allah's mercy on His believing servants, by which He rescued them from error and ruin. It is this, he says, for whoever affirms that the Qur'an is Allah's revelation and acts on what is in it, not for whoever denies it.",
+            "bn": "তারপর শেষ অংশ: ওয়া হুদাও ওয়া রাহমাতুল লিকাওমিই ইউ'মিনূন, আর বিশ্বাসী লোকদের জন্য হিদায়াত ও রহমত। তাবারী বলেন, হিদায়াত মানে এমন বর্ণনা, যা মু'মিনদের সরল পথে নিয়ে যায়। রহমত মানে মু'মিন বান্দাদের উপর আল্লাহর দয়া, যা দিয়ে তিনি তাদের ভ্রষ্টতা ও ধ্বংস থেকে উদ্ধার করেছেন। তাঁর মতে, কুরআন এমনটা হয় তার জন্য, যে স্বীকার করে এ আল্লাহর নাযিল করা ওয়াহী এবং এর ভেতরের কথামতো আমল করে। যে অস্বীকার করে, তার জন্য নয়।"
+          },
+          {
+            "en": "As-Sa'di draws the distinction sharply. By the Qur'an the proof stands against everyone it reaches, but most people do not believe; whoever does believe, it is guidance for him out of error and mercy for him out of wretchedness. Ma'arif makes the same division: the Qur'an is a proof of the truth for the whole world, but a guide to life's purpose and a means to Allah's mercy only for those who believe in it.",
+            "bn": "সা'দী পার্থক্যটা টানেন তীক্ষ্ণভাবে। কুরআন যার কাছেই পৌঁছায়, তার বিরুদ্ধে দলিল কায়েম হয়ে যায়। কিন্তু বেশিরভাগ মানুষ ঈমান আনে না। যে ঈমান আনে, কুরআন তার জন্য ভ্রষ্টতা থেকে বের করে আনা হিদায়াত আর দুর্ভাগ্য থেকে বাঁচানো রহমত। মাআরিফও একইভাবে ভাগ করে দেখায়। কুরআন গোটা দুনিয়ার জন্য সত্যের দলিল, কিন্তু জীবনের উদ্দেশ্যের দিকে পথপ্রদর্শক আর আল্লাহর রহমত পাওয়ার মাধ্যম কেবল তাদের জন্য, যারা এতে ঈমান আনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Demand of That Day",
+          "bn": "সেদিনের এক ফরমায়েশ"
+        },
+        "p": [
+          {
+            "en": "It needs saying plainly. The verse reports a demand made by particular deniers in the Prophet's ﷺ own time, the disbelievers of Quraysh in Qatada's words, made out of obstinacy in al-Kalbi's account as al-Baghawi relays it. It describes what they said and how they were answered. It licenses nothing against any living person or community, and nothing against anyone who asks sincere questions about faith; an honest question is not the taunt this verse records.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর নিজের যুগের নির্দিষ্ট কিছু অস্বীকারকারীর দাবির খবর দেয়। কাতাদার ভাষায় তারা কুরাইশের কাফির, আর বাগাভীর উদ্ধৃত কালবীর বর্ণনায় দাবিটা ছিল জেদ থেকে। আয়াত বলে তারা কী বলেছিল আর তাদের কী জবাব দেওয়া হয়েছিল, এর বেশি কিছু নয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। ঈমান নিয়ে আন্তরিক প্রশ্ন যে করে, তার বিরুদ্ধেও নয়। সৎ প্রশ্ন আর এই আয়াতে উদ্ধৃত খোঁচা এক জিনিস নয়।"
+          },
+          {
+            "en": "What remains for a reader is the shape of the reply. The demanders wanted a sign on their own terms; the answer pointed them to what they already had. The next verse, 7:204, tells listeners to attend in silence when the Qur'an is recited, and 7:205 closes the sura with quiet remembrance. In this verse the Prophet ﷺ sets no terms for his Lord and offers instead a recitation that is insight, guidance and mercy. The question it leaves is whether we are reading it.",
+            "bn": "পাঠকের জন্য যা থেকে যায়, তা হলো জবাবের ধরন। দাবিদাররা চেয়েছিল নিজেদের শর্তে নিদর্শন। জবাব তাদের দেখিয়ে দিল, যা আগে থেকেই তাদের হাতে ছিল। পরের আয়াত ৭:২০৪ বলে, কুরআন পড়া হলে শ্রোতারা যেন চুপ করে মন দিয়ে শোনে। আর ৭:২০৫ সূরাটি শেষ করে নীরব জিকিরের কথায়। এ আয়াতে নবী ﷺ তাঁর রবের জন্য কোনো শর্ত ঠিক করেন না, বরং সামনে রাখেন এমন এক তিলাওয়াত, যা অন্তর্দৃষ্টি, হিদায়াত ও রহমত। আয়াত যে প্রশ্নটা রেখে যায় তা হলো, আমি কি সেটা পড়ছি?"
+          }
+        ]
+      }
+    ]
+  },
   "7:205": {
     "sections": [
       {
