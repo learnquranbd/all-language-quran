@@ -5839,6 +5839,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:76": {
+    "sections": [
+      {
+        "h": {
+          "en": "Straight After the Praise",
+          "bn": "প্রশংসার ঠিক পরেই"
+        },
+        "p": [
+          {
+            "en": "The scene opens at 11:69, when Our messengers come to Ibrahim (AS) with good tidings, and at 11:70 they tell him they have been sent to the people of Lut. At 11:74, once his fright has gone and the tidings have reached him, he begins to plead with Us concerning Lut's people. The reports of how that pleading went belong to that verse and are not retold here. Then 11:75 pauses the story for a verdict on him: Indeed, Abraham was forbearing, grieving and [frequently] returning [to Allah].",
+            "bn": "দৃশ্যটা শুরু ১১:৬৯ আয়াতে। আমার প্রেরিত দূতেরা সুসংবাদ নিয়ে ইবরাহীম (আঃ)-এর কাছে আসেন, আর ১১:৭০ আয়াতে জানান, তাঁদের পাঠানো হয়েছে লূতের সম্প্রদায়ের কাছে। ১১:৭৪ আয়াতে তাঁর ভয় কেটে যায়, সুসংবাদও পৌঁছে যায়, আর তিনি লূতের সম্প্রদায়ের ব্যাপারে আমার কাছে আর্জি নিয়ে তর্ক শুরু করেন। সেই আর্জি কীভাবে এগিয়েছিল, তার বর্ণনাগুলো ওই আয়াতের আলোচনার বিষয়, এখানে আবার বলা হচ্ছে না। তারপর ১১:৭৫ আয়াত কাহিনি থামিয়ে তাঁর সম্পর্কে রায় দেয়: অবশ্যই ইবরাহীম ছিল বড়ই সহিষ্ণু, কোমল হৃদয় আর আল্লাহমুখী।"
+          },
+          {
+            "en": "The abridged English Ibn Kathir calls that verse a commendation for Ibrahim because of these beautiful characteristics. Only then comes 11:76: his name, and an instruction to leave the matter. The order is worth holding on to. Praise stands between the plea and the halt, so a reader who hears the halt as a reprimand has to step over the verse placed directly before it. After this the story turns to Lut (AS) himself at 11:77, and what came to the town is told at 11:81 and 11:82.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ওই আয়াতকে বলেছে ইবরাহীমের সুন্দর গুণগুলোর জন্য তাঁর প্রশংসা। এর পরেই আসে ১১:৭৬: তাঁর নাম ধরে ডাক, আর বিষয়টা ছেড়ে দেওয়ার নির্দেশ। এই ক্রমটা মনে রাখার মতো। আর্জি আর থামার নির্দেশের মাঝখানে দাঁড়িয়ে আছে প্রশংসা। তাই কেউ যদি এই নির্দেশকে তিরস্কার বলে শোনে, তাকে ঠিক আগের আয়াতটা ডিঙিয়ে যেতে হবে। এরপর ১১:৭৭ আয়াতে কাহিনি চলে যায় লূত (আঃ)-এর কাছে, আর জনপদের উপর যা নেমেছিল তা বলা হয়েছে ১১:৮১ ও ১১:৮২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Name, Three Clauses",
+          "bn": "এক নাম, তিন বাক্যাংশ"
+        },
+        "p": [
+          {
+            "en": "The verse runs to fourteen Arabic words in three clauses. Ya Ibrahim, a'rid 'an hadha: a call by name and an imperative, O Ibrahim, turn aside from this. Innahu qad ja'a amru rabbika: an emphatic inna with qad and a past verb, so the command is reported as having already come. Wa innahum atihim 'adhabun ghayru mardud: a second inna, then an active participle, atihim, coming to them, and a passive participle, mardud, turned back, negated by ghayru. The first clause gives the instruction; the other two give its reason.",
+            "bn": "আয়াতটি আরবিতে চৌদ্দ শব্দের, ভাগ তিনটি বাক্যাংশে। ইয়া ইবরাহীমু আ'রিদ 'আন হাযা: প্রথমে নাম ধরে ডাক, তারপর আদেশ, হে ইবরাহীম, এ থেকে সরে আসো। ইন্নাহু কাদ জা'আ আমরু রাব্বিকা: জোর দেওয়ার ইন্না, সঙ্গে কাদ আর অতীতের ক্রিয়া। অর্থাৎ হুকুম এসে পড়েছে, খবরটা দেওয়া হচ্ছে এভাবেই। ওয়া ইন্নাহুম আতীহিম 'আযাবুন গাইরু মারদূদ: আবার ইন্না। আতীহিম মানে তাদের দিকে যা আসছে। মারদূদ মানে যা ফিরিয়ে দেওয়া হয়, আর আগের গাইরু শব্দটা সেটাকে নাকচ করে। প্রথম বাক্যাংশে নির্দেশ, বাকি দুটিতে তার কারণ।"
+          },
+          {
+            "en": "His name is called this way, Ya Ibrahim, in four places in the Qur'an. His father uses it at 19:46 and his people at 21:62, both as a challenge. At 37:104 Allah calls him by it, and the next verse, 37:105, tells him: You have fulfilled the vision. Here at 11:76 it opens the words that end his plea. In the last two the name comes at a moment when a matter is declared finished, and in neither does a word of blame follow it.",
+            "bn": "ইয়া ইবরাহীম, নাম ধরে এই ডাক কুরআনে আছে চারটি জায়গায়। ১৯:৪৬ আয়াতে ডাকে তাঁর পিতা, ২১:৬২ আয়াতে তাঁর সম্প্রদায়, দুটিই চ্যালেঞ্জের সুরে। ৩৭:১০৪ আয়াতে আল্লাহ নিজে তাঁকে এই নামে ডাকেন, আর পরের আয়াত ৩৭:১০৫ বলে: স্বপ্নে দেওয়া আদেশ তুমি সত্যে পরিণত করেছ। আর এখানে ১১:৭৬ আয়াতে এই ডাক দিয়েই শুরু হয় সেই কথা, যা তাঁর আর্জির ইতি টানে। শেষের দুই জায়গাতেই নামটা আসে এমন মুহূর্তে, যখন কোনো বিষয় শেষ বলে ঘোষণা করা হচ্ছে। আর কোনোটিতেই এর পরে দোষারোপের একটি কথাও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Says It to Him",
+          "bn": "কথাগুলো কে বলছেন"
+        },
+        "p": [
+          {
+            "en": "The verse does not open with they said, so the commentators supply the speaker, and they do not all supply the same one. At-Tabari reads it as Allah reporting the words of His messengers to Ibrahim, words they said to him when he argued with them about Lut's people. Al-Muyassar opens the same way: the messengers of Allah said. As-Sa'di writes only fa-qila lahu, and it was said to him, a passive that names nobody. The English translation puts [The angels said] in brackets, which marks it as an addition.",
+            "bn": "আয়াতটি 'তারা বলল' দিয়ে শুরু হয়নি। তাই বক্তা কে, তাফসীরকারেরা তা নিজেরাই জুড়ে দেন, আর সবাই একই বক্তার কথা বলেন না। তাবারীর পাঠে আল্লাহ এখানে ইবরাহীমের উদ্দেশে তাঁর দূতদের কথা জানাচ্ছেন। লূতের সম্প্রদায় নিয়ে ইবরাহীম যখন তাঁদের সঙ্গে তর্ক করছিলেন, তখন তাঁরা এ কথা বলেন। মুয়াসসারও শুরু করে একইভাবে: আল্লাহর দূতেরা বললেন। সা'দী লেখেন শুধু ফা-কীলা লাহু, তাঁকে বলা হলো। এখানে কর্তার নাম নেই। ইংরেজি অনুবাদে [The angels said] কথাটা বন্ধনীতে রাখা, অর্থাৎ এটা অনুবাদকের সংযোজন। উপরের বাংলা অনুবাদে বক্তার উল্লেখ নেই।"
+          },
+          {
+            "en": "The abridged English Ibn Kathir introduces the verse with Then Allah says and quotes it, without naming an immediate speaker. So two of the commentaries give the words to the messengers, one leaves them unassigned, and one passes over the question. The verse itself names nobody, and this article settles no more than it does. What does not move with the speaker is the content: the plea is to stop, the command has come, and what is coming will not be turned back.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ আয়াতটি উদ্ধৃত করার আগে শুধু বলে, তারপর আল্লাহ বলেন। সরাসরি বক্তা কে, তা সেখানে বলা নেই। তাহলে দাঁড়াল এই: দুটি তাফসীর কথাগুলো দূতদের মুখে দেয়, একটি কারও নাম নেয় না, আর একটি প্রশ্নটাই তোলে না। আয়াত নিজে কারও নাম বলে না, আর এ লেখাও আয়াতের চেয়ে বেশি কিছু স্থির করছে না। বক্তা যে-ই হোন, কথার সারবস্তু বদলায় না: আর্জি থামাতে হবে, হুকুম এসে গেছে, আর যা আসছে তা ফেরানো যাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turn Aside From This",
+          "bn": "এ থেকে সরে আসো"
+        },
+        "p": [
+          {
+            "en": "A'rid 'an hadha: turn aside from this. On what this points to, the commentators agree. At-Tabari glosses the words as the messengers telling him to leave off the arguing over their matter and the disputing about it, da' 'anka al-jidala fi amrihim wa-l-khusumata fih. Al-Qurtubi has almost the same: leave off arguing about the people of Lut. Al-Baghawi gives it twice over: turn aside from this talk, al-maqal, and leave off the arguing. All of them read hadha as the pleading itself.",
+            "bn": "আ'রিদ 'আন হাযা: এ থেকে সরে আসো। 'এ' বলতে কী বোঝানো হয়েছে, সে ব্যাপারে তাফসীরকারেরা একমত। তাবারী ব্যাখ্যা করেন, দূতেরা তাঁকে বলছেন ওদের ব্যাপারে তর্ক আর বিবাদ ছেড়ে দিতে: দা' 'আনকাল জিদালা ফী আমরিহিম ওয়াল খুসূমাতা ফীহ। কুরতুবীর কথাও প্রায় একই: লূতের সম্প্রদায় নিয়ে তর্ক ছেড়ে দাও। বাগাভী কথাটা দুইভাবে বলেন: এই কথা, আল-মাকাল, থেকে সরে আসো, আর তর্ক ছেড়ে দাও। সবার পাঠেই হাযা মানে আর্জিটাই।"
+          },
+          {
+            "en": "Al-Muyassar gives the clause a second object, which changes the scene. Turn aside, it says, from this arguing about the affair of Lut's people and from seeking mercy for them, iltimas ar-rahmati lahum. That names what the pleading was: a request for mercy, made on behalf of others. As-Sa'di supplies the single word al-jidal after hadha, and at the close gives the reason in four words: fa-la fa'idata fi jidalik, so there is no benefit in your arguing.",
+            "bn": "মুয়াসসার বাক্যাংশটিতে আরেকটি বিষয় যোগ করে, আর তাতে দৃশ্যের রং বদলে যায়। সেখানে বলা হয়েছে: লূতের সম্প্রদায়ের ব্যাপারে এই তর্ক থেকে সরে আসো, আর তাদের জন্য রহমত চাওয়া থেকেও, ইলতিমাসুর রাহমাতি লাহুম। এতে আর্জিটার পরিচয় স্পষ্ট হয়ে যায়: এ ছিল অন্যদের জন্য রহমতের প্রার্থনা। সা'দী হাযা-র পরে শুধু আল-জিদাল শব্দটা বসিয়ে দেন, আর শেষে চারটি শব্দে কারণ বলেন: ফালা ফাইদাতা ফী জিদালিক, তাই তোমার তর্কে কোনো লাভ নেই।"
+          },
+          {
+            "en": "The same three Arabic words, a'rid 'an hadha, appear in only one other place in the Qur'an. At 12:29 they are said to Yusuf (AS), Joseph, ignore this, and the same verse goes on to tell the woman to ask forgiveness for her sin. There the man addressed by the phrase is the innocent party, and the fault is named, for someone else, in the next clause. The phrase, in other words, carries no blame by itself. It asks a person to let a matter drop; whether anyone was at fault is said, if at all, elsewhere.",
+            "bn": "আ'রিদ 'আন হাযা, এই তিনটি আরবি শব্দ কুরআনে আর একটিমাত্র জায়গায় এসেছে। ১২:২৯ আয়াতে এ কথা বলা হয় ইউসুফ (আঃ)-কে: ইউসুফ, ব্যাপারটা উপেক্ষা করো। আর ওই আয়াতেই এর পরে মহিলাকে বলা হয় নিজের অপরাধের জন্য ক্ষমা চাইতে। সেখানে যাঁকে এ কথা বলা হচ্ছে, তিনিই নির্দোষ পক্ষ, আর দোষের কথা পরের বাক্যাংশে আসে অন্যজনের নামে। অর্থাৎ কথাটার নিজের মধ্যে কোনো দোষারোপ নেই। এটা কাউকে একটা বিষয় ছেড়ে দিতে বলে। কারও দোষ ছিল কি না, তা বলার হলে বলা হয় অন্য কোথাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Plea Closed, Not Faulted",
+          "bn": "আর্জি থামল, দোষ নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse calls the pleading a wrong, and none treats the instruction as a reproach. The reason each gives for the halt is in the verse's own next clause: the command has come. As-Sa'di's no benefit is a statement about outcome, not about worth; the arguing could change nothing because the matter was already decided. Between the plea at 11:74 and the halt at 11:76 the Qur'an placed 11:75, three qualities praised in the man who pleaded, and nothing in the verse that follows withdraws them.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো সংগ্রহ করা হয়েছে, তার কোনোটিই আর্জিটাকে অন্যায় বলেনি, কোনোটিই নির্দেশটাকে তিরস্কার হিসেবে পড়েনি। থামার কারণ হিসেবে সবাই আয়াতের পরের বাক্যাংশটাই দেখান: হুকুম এসে গেছে। সা'দীর 'কোনো লাভ নেই' কথাটা ফল নিয়ে, আর্জির মূল্য নিয়ে নয়। বিষয়টার ফয়সালা আগেই হয়ে গিয়েছিল, তাই তর্কে কিছুই বদলাত না। ১১:৭৪ আয়াতের আর্জি আর ১১:৭৬ আয়াতের থামার মাঝখানে কুরআন বসিয়েছে ১১:৭৫, যেখানে আর্জি জানানো মানুষটির তিনটি গুণের প্রশংসা। পরের আয়াতের কোনো কথা সেই প্রশংসা ফিরিয়ে নেয় না।"
+          },
+          {
+            "en": "Another verse sets the same pattern beside this one. At 9:114, Ibrahim's request of forgiveness for his father was only because of a promise he had made to him, and when it became apparent to him that his father was an enemy to Allah, he disassociated himself from him. Then: Indeed was Abraham compassionate and patient. The two words there, awwah and halim, are two of the three in 11:75. In both places a plea made for others stops once the matter is made clear, and in both the Qur'an closes on praise of his heart.",
+            "bn": "আরেকটি আয়াতে একই ধরন দেখা যায়। ৯:১১৪ আয়াত বলে, পিতার জন্য ইবরাহীমের ক্ষমা চাওয়া ছিল কেবল পিতাকে দেওয়া এক প্রতিশ্রুতির কারণে। যখন তাঁর কাছে স্পষ্ট হলো যে পিতা আল্লাহর শত্রু, তিনি তার থেকে সম্পর্ক ছিন্ন করলেন। তারপর: ইবরাহীম ছিল অতি কোমল হৃদয়, সহিষ্ণু। সেখানকার দুটি শব্দ, আওওয়াহ আর হালীম, ১১:৭৫ আয়াতের তিনটি শব্দের মধ্যে দুটি। দুই জায়গাতেই অন্যের জন্য করা আর্জি থামে বিষয়টা স্পষ্ট হওয়ার পর, আর দুই জায়গাতেই কুরআন কথা শেষ করে তাঁর হৃদয়ের প্রশংসায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Lord's Command Has Come",
+          "bn": "রবের হুকুম এসে গেছে"
+        },
+        "p": [
+          {
+            "en": "Amru rabbika, the command of your Lord, is glossed in several ways, and the glosses sit close together. At-Tabari gives three phrasings in a row: your Lord's command for their punishment has come, the word of punishment has become due upon them, and the decree of their destruction has gone through upon them. Al-Qurtubi keeps it short: His punishment of them. Al-Baghawi pairs two nouns, the punishment of your Lord and the judgment of your Lord, 'adhabu rabbika wa hukmu rabbika.",
+            "bn": "আমরু রাব্বিকা, তোমার রবের হুকুম। এর ব্যাখ্যা কয়েক রকম, তবে সবগুলোই কাছাকাছি। তাবারী পরপর তিনটি কথায় বলেন: তাদের শাস্তির ব্যাপারে তোমার রবের হুকুম এসে গেছে, শাস্তির বাণী তাদের উপর অবধারিত হয়েছে, আর তাদের ধ্বংসের ফয়সালা তাদের উপর কার্যকর হয়ে গেছে। কুরতুবী সংক্ষেপে বলেন: তাদের জন্য তাঁর শাস্তি। বাগাভী দুটি শব্দ পাশাপাশি রাখেন: তোমার রবের শাস্তি আর তোমার রবের বিধান, 'আযাবু রাব্বিকা ওয়া হুকমু রাব্বিক।"
+          },
+          {
+            "en": "Al-Muyassar joins command and decree: the punishment has become due upon them, and the command of your Lord has come, which He decreed for them, their destruction. Ibn Kathir, in the Arabic, writes that the decree has been carried out upon them, nafadha fihim al-qada', and the word of destruction has become due against them. Command, punishment, judgment, decree: the commentators reach for different nouns, but none reports a disagreement, and a reader loses nothing by holding them together.",
+            "bn": "মুয়াসসার হুকুম আর তাকদীরকে এক সঙ্গে আনে: শাস্তি তাদের উপর অবধারিত হয়েছে, আর তোমার রবের সেই হুকুম এসে গেছে, যা তিনি তাদের ধ্বংস হিসেবে নির্ধারণ করে রেখেছিলেন। ইবন কাসীর আরবি তাফসীরে লেখেন, ফয়সালা তাদের উপর কার্যকর হয়ে গেছে, নাফাযা ফীহিমুল কাদা', আর ধ্বংসের বাণী তাদের বিরুদ্ধে অবধারিত হয়েছে। হুকুম, শাস্তি, বিধান, ফয়সালা: তাফসীরকারেরা ভিন্ন ভিন্ন শব্দ বেছে নেন, কিন্তু কেউ কোনো মতভেদের কথা বলেন না। সবগুলো একসঙ্গে ধরে রাখলে পাঠকের কিছুই হারায় না।"
+          },
+          {
+            "en": "The phrase itself, ja'a amr, the command came, runs through Surah Hud: at 11:40 for Nuh, 11:58 for Hud, 11:66 for Salih, 11:82 for Lut's town, 11:94 for Shu'ayb, and 11:101 at the close of the stories, seven places counting this verse. Everywhere else in the surah it is narration, mostly in Allah's own voice, Our command. Here it arrives as news inside a conversation, spoken to a prophet the command was not aimed at. When the same verb returns at 11:82, the event itself follows.",
+            "bn": "জা'আ আমর, হুকুম এল, এই কথাটা সূরা হূদ জুড়ে ফিরে ফিরে আসে: ১১:৪০ আয়াতে নূহের কাহিনিতে, ১১:৫৮ আয়াতে হূদের, ১১:৬৬ আয়াতে সালিহের, ১১:৮২ আয়াতে লূতের জনপদের, ১১:৯৪ আয়াতে শু'আইবের, আর কাহিনিগুলোর শেষে ১১:১০১ আয়াতে। এই আয়াত ধরলে মোট সাতটি জায়গা। সূরার অন্য সব জায়গায় এটা বর্ণনা, বেশির ভাগ আল্লাহর নিজের ভাষায়, আমার হুকুম। এখানে তা আসে কথোপকথনের ভেতরে খবর হিসেবে, এমন এক নবীকে বলা, যাঁকে লক্ষ্য করে হুকুমটা আসেনি। ১১:৮২ আয়াতে একই ক্রিয়া যখন ফিরে আসে, তখন ঘটনাটাই ঘটে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Turns It Back",
+          "bn": "যা আর ফেরানো যায় না"
+        },
+        "p": [
+          {
+            "en": "Wa innahum atihim: and indeed, coming to them. Al-Qurtubi and al-Baghawi both gloss atihim as nazilun bihim, descending upon them, and at-Tabari spells out who is meant: Lut's people, upon whom a punishment from Allah is descending. For ghayru mardud the glosses again agree. Al-Qurtubi and al-Muyassar write ghayru masrufin 'anhum wa la madfu', not turned away from them and not repelled. Al-Baghawi keeps only the first half, not turned away from them; at-Tabari keeps only the second, not repelled.",
+            "bn": "ওয়া ইন্নাহুম আতীহিম: আর নিশ্চয়ই তাদের দিকে আসছে। কুরতুবী আর বাগাভী দুজনেই আতীহিম-এর ব্যাখ্যা দেন নাযিলুন বিহিম, তাদের উপর নেমে আসছে। তাবারী স্পষ্ট করে দেন কারা উদ্দিষ্ট: লূতের সম্প্রদায়, যাদের উপর আল্লাহর পক্ষ থেকে শাস্তি নেমে আসছে। গাইরু মারদূদ-এর ব্যাখ্যাতেও সবাই একমত। কুরতুবী আর মুয়াসসার লেখেন গাইরু মাসরূফিন 'আনহুম ওয়া লা মাদফূ', তাদের থেকে সরানো হবে না, ঠেকানোও যাবে না। বাগাভী রাখেন শুধু প্রথম অংশ, তাদের থেকে সরানো হবে না। তাবারী রাখেন শুধু দ্বিতীয়টি, ঠেকানো যাবে না।"
+          },
+          {
+            "en": "Ibn Kathir, in the Arabic, closes his short entry on the descent of the might that is not turned back from the criminal people, al-ba's alladhi la yuraddu 'an al-qawm al-mujrimin. He cites no verse for it, but the description is the Qur'an's own: at 15:58 and again at 51:32 the messengers tell Ibrahim, Indeed, we have been sent to a people of criminals. The root of mardud, r-d-d, returns elsewhere in a near phrase: at 13:11, when Allah intends for a people ill, there is no repelling it, and at 30:43 and 42:47, of a Day from Allah of which there is no repelling.",
+            "bn": "ইবন কাসীর আরবি তাফসীরে তাঁর ছোট্ট আলোচনা শেষ করেন সেই আঘাতের নেমে আসার কথায়, যা অপরাধী সম্প্রদায় থেকে ফেরানো হয় না: আল-বা'সুল্লাযী লা ইউরাদ্দু 'আনিল কাওমিল মুজরিমীন। তিনি কোনো আয়াতের উদ্ধৃতি দেন না, তবে বর্ণনাটা কুরআনেরই। ১৫:৫৮ আয়াতে, আবার ৫১:৩২ আয়াতে দূতেরা ইবরাহীমকে বলেন: আমাদের এক অপরাধী জাতির কাছে পাঠানো হয়েছে। মারদূদ শব্দের ধাতু র-দ-দ কুরআনের অন্য জায়গায় কাছাকাছি কথায় ফিরে আসে। ১৩:১১ আয়াতে: আল্লাহ কোনো সম্প্রদায়ের অকল্যাণ চাইলে তা রদ করার কেউ নেই। আর ৩০:৪৩ ও ৪২:৪৭ আয়াতে: আল্লাহর পক্ষ থেকে এমন এক দিন, যা ফেরানোর কেউ নেই।"
+          },
+          {
+            "en": "No hadith is attached to this verse in any of the commentaries fetched for it, and none is added here. At-Tabari ends his entry by noting that the reports bearing on what he has said were already mentioned; they sit with 11:74, where the pleading is narrated, and that is where they belong. The Qur'an gives a line of what Ibrahim raised in its own words, at 29:31 and 29:32: Indeed, within it is Lot. The reply he received there, and the reports around it, are also a matter for 11:74.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীরে এর সঙ্গে কোনো হাদীস যুক্ত নেই, এখানেও কোনো হাদীস যোগ করা হয়নি। তাবারী তাঁর আলোচনা শেষ করেন এই বলে যে, তাঁর কথার পক্ষের বর্ণনাগুলো আগেই উল্লেখ করা হয়েছে। সেগুলো আছে ১১:৭৪ আয়াতের আলোচনায়, যেখানে আর্জির বিবরণ এসেছে, আর সেখানেই সেগুলোর জায়গা। ইবরাহীম কী তুলেছিলেন, তার একটি কথা কুরআন নিজের ভাষায় দিয়েছে ২৯:৩১ ও ২৯:৩২ আয়াতে: ওখানে তো লূত আছে। সেখানে তিনি যে জবাব পান, আর তাকে ঘিরে থাকা বর্ণনাগুলো, সেগুলোও ১১:৭৪ আয়াতের আলোচনার বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pleading, Then Yielding",
+          "bn": "আর্জির পর মেনে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "This needs to be said plainly. The verse describes what the text describes: a punishment decreed for the people of Lut, a people long gone, announced to Ibrahim (AS) before it fell on them. It is not a forecast about anyone alive today, and it licenses nothing against any living person or community. No one now holds the messengers' knowledge that a people's end has been decided. And the person the verse praises, in the verse just before it, is the man who pleaded for mercy, not anyone who wished punishment on others.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি শুধু সেটুকুই বর্ণনা করে, যা পাঠে আছে: লূতের সম্প্রদায়ের জন্য নির্ধারিত শাস্তি, যে জাতি বহু আগেই বিলুপ্ত, আর সে শাস্তি নেমে আসার আগে ইবরাহীম (আঃ)-কে তা জানানো হয়েছিল। এটা আজকের কোনো জীবিত মানুষ সম্পর্কে ভবিষ্যদ্বাণী নয়। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কোনো জাতির পরিণতি স্থির হয়ে গেছে, দূতদের সেই জ্ঞান আজ কারও কাছে নেই। আর ঠিক আগের আয়াতে যাঁর প্রশংসা, তিনি রহমতের জন্য আর্জি জানিয়েছিলেন, অন্যের উপর শাস্তি কামনা করেননি।"
+          },
+          {
+            "en": "What the verse keeps for a reader is a sequence. Pleading for others, even for people a warning is aimed at, comes here from a heart the Qur'an has just called forbearing, tender and turning back to Allah. The instruction that follows concerns the arguing, as every commentator fetched here reads it, and nothing in its words asks that heart to harden. The asking was his to do. The decree was not his to make, and when it had come, the asking stopped.",
+            "bn": "পাঠকের জন্য আয়াতটি রেখে যায় একটা ক্রম। অন্যের জন্য আর্জি, এমনকি যাদের দিকে সতর্কবাণী তাক করা তাদের জন্যও, এখানে আসে এমন এক হৃদয় থেকে, যাকে কুরআন এইমাত্র সহিষ্ণু, কোমল আর আল্লাহমুখী বলেছে। এর পরের নির্দেশ তর্ক নিয়ে, এখানে সংগ্রহ করা প্রতিটি তাফসীর এভাবেই পড়ে। সেই হৃদয়কে শক্ত হতে বলে, এমন কোনো কথা এতে নেই। চাওয়ার কাজটা ছিল তাঁর। ফয়সালা করার কাজ তাঁর ছিল না। আর ফয়সালা যখন এসে গেল, চাওয়াও থেমে গেল।"
+          },
+          {
+            "en": "Most people meet a smaller version of this moment. Someone is prayed for through a long illness and dies anyway; a door is knocked on for years and stays shut. The verse does not say the prayers were wasted, and as-Sa'di's no benefit was spoken of a decree already made, not of prayer in general. What it offers is a shape: plead fully while a matter is open, accept it when it is closed, and do not let the closing harden the heart that did the pleading.",
+            "bn": "এই মুহূর্তের ছোট একটা রূপ বেশির ভাগ মানুষের জীবনেই আসে। দীর্ঘ অসুখে কারও জন্য দোয়া চলে, তবু সে মারা যায়। বছরের পর বছর কোনো দরজায় কড়া নাড়া হয়, দরজা বন্ধই থাকে। আয়াতটি বলে না যে দোয়াগুলো বৃথা গেছে। সা'দীর 'কোনো লাভ নেই' কথাটাও বলা হয়েছিল আগেই হয়ে যাওয়া এক ফয়সালা প্রসঙ্গে, সাধারণভাবে দোয়া নিয়ে নয়। আয়াতটি বরং একটা ছাঁচ দেখায়: বিষয় যতক্ষণ খোলা, পুরো মন দিয়ে আর্জি জানান। বন্ধ হয়ে গেলে মেনে নিন। আর বন্ধ হওয়ার ধাক্কায় যে হৃদয় আর্জি জানিয়েছিল, তাকে শক্ত হতে দেবেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "11:78": {
     "sections": [
       {

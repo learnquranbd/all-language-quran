@@ -45537,6 +45537,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah sends proof plain enough for an honest heart. When the truth is clear, look at it honestly and follow it, not the command of whoever holds power around you.",
     "lessonBn": "আল্লাহ এমন প্রমাণ পাঠান, যা সৎ মনের কাছে পরিষ্কার। সত্য স্পষ্ট হলে খোলা চোখে তা দেখুন এবং সেটাই মানুন, আশপাশের ক্ষমতাবান কারও হুকুম নয়।"
+  },
+  "11:76": {
+    "reflectionEn": "Just before this, Allah praises Ibrahim (AS) as forbearing, tender-hearted and always turning back to Him. His pleading for Lut's people came from exactly that kind of heart. Then he is called by name and told to leave it: the command of your Lord has come, and what is coming to them will not be turned back. Nothing in the words scolds him. They tell him the matter is no longer open. That is a hard place to stand, and a common one. I can plead for people, pray for them, ask for more time. There may come a point where the outcome is already settled, and the work left is to accept it without letting my heart go hard.",
+    "reflectionBn": "এর ঠিক আগের আয়াতে আল্লাহ ইবরাহীম (আঃ)-এর প্রশংসা করেছেন। তিনি সহিষ্ণু, কোমল হৃদয়ের মানুষ, বারবার আল্লাহর দিকে ফেরেন। লূতের সম্প্রদায়ের জন্য তাঁর আর্জি এসেছিল ঠিক এমন একটা হৃদয় থেকেই। তারপর তাঁকে নাম ধরে ডাকা হয়, বলা হয় এ প্রসঙ্গ ছেড়ে দিতে। তোমার রবের হুকুম এসে গেছে, আর তাদের উপর যা আসছে তা আর ফেরানো যাবে না। কথাগুলোর মধ্যে কোনো ভর্ৎসনা নেই। শুধু জানিয়ে দেওয়া হচ্ছে, ব্যাপারটার মীমাংসা হয়ে গেছে। এমন জায়গায় দাঁড়ানো কঠিন, অথচ জীবনে এমন জায়গা প্রায়ই আসে। মানুষের জন্য আমি আর্জি জানাতে পারি, দোয়া করতে পারি, আরেকটু সময় চাইতে পারি। কিন্তু এমন মুহূর্তও আসে, যখন ফল আগেই স্থির হয়ে গেছে। তখন বাকি কাজ হলো সেটা মেনে নেওয়া, আর মনটাকে শক্ত হয়ে যেতে না দেওয়া।",
+    "pointsEn": [
+      "Whom have I stopped praying for because I decided they were past hope, when nothing had told me so?",
+      "When an outcome I pleaded against is settled, can I accept it without deciding that my pleading was wasted?",
+      "Is my concern for others as persistent as the plea in these verses, or do I give up at the first refusal?",
+      "When I am told a matter is closed, can I hear that as news rather than as an accusation?",
+      "Which warning have I been treating as something that can always be put off until later?"
+    ],
+    "pointsBn": [
+      "কাউকে আশার বাইরে ধরে নিয়ে কার জন্য দোয়া করা আমি ছেড়ে দিয়েছি, অথচ কেউ আমাকে তেমন কিছু বলেনি?",
+      "যে ফলের বিরুদ্ধে আমি আর্জি জানিয়েছিলাম, তা স্থির হয়ে গেলে কি আমি মেনে নিতে পারি, আর্জিটাকে বৃথা না ভেবে?",
+      "অন্যের জন্য আমার চিন্তা কি এ আয়াতগুলোর আর্জির মতো লেগে থাকে, নাকি প্রথম না শুনেই হাল ছেড়ে দিই?",
+      "কোনো ব্যাপার মীমাংসা হয়ে গেছে শুনলে আমি কি সেটাকে খবর হিসেবে নিতে পারি, অভিযোগ হিসেবে নয়?",
+      "কোন সতর্কবাণীকে আমি এমন কিছু ভেবে রেখেছি, যা সবসময় পরে দেখা যাবে?"
+    ],
+    "lessonEn": "Plead for people while the matter is open. When Allah's decree has come, accept it, and keep the tender heart that pleaded.",
+    "lessonBn": "ব্যাপারটা যতক্ষণ খোলা, মানুষের জন্য আর্জি জানান। আল্লাহর ফয়সালা এসে গেলে তা মেনে নিন, আর যে কোমল হৃদয় আর্জি জানিয়েছিল সেটাকে ধরে রাখুন।"
   }
 };
 
