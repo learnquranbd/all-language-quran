@@ -9,5 +9,7 @@ const order = ['tools/tadabbur-targets.json', 'tools/tadabbur-targets-2.json', '
   .flatMap(f => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8')).order);
 const span = k => { const m = k.match(/^(\d+):(\d+)(?:-(\d+))?$/); if (!m) return []; const r = []; for (let a = +m[2]; a <= (+m[3] || +m[2]); a++) r.push(m[1] + ':' + a); return r; };
 const cov = new Set(have.flatMap(span));
-const left = order.filter(k => !span(k).some(v => cov.has(v)));
+// skip.json: targets dropped because shipped neighbours already used their material
+const SKIP = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'skip.json'), 'utf8')); } catch (e) { return []; } })();
+const left = order.filter(k => !SKIP.includes(k) && !span(k).some(v => cov.has(v)));
 console.log(`${have.length} shipped, ${left.length} targets left. Next: ${left.slice(0, N).join(' ')}`);
