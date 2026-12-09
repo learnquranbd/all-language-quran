@@ -2911,6 +2911,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:34": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Debate's Closing Sentence",
+          "bn": "বিতর্কের শেষ বাক্য"
+        },
+        "p": [
+          {
+            "en": "The exchange between Nuh (AS) and his people runs from 11:25. In 11:32 the chiefs end it from their side: O Nuh, you have disputed with us and multiplied the dispute, so bring us what you threaten us with, if you are of the truthful. In 11:33 he answers that only Allah brings it, if He wills, and that they cannot escape Him. This verse is the rest of that same answer, joined to it by wa, and. After it comes 11:35, and then the revelation of 11:36 turns the story towards the ark.",
+            "bn": "নূহ (আঃ) আর তাঁর কওমের কথোপকথন শুরু হয়েছে ১১:২৫ থেকে। ১১:৩২ আয়াতে নেতারা নিজেদের দিক থেকে আলোচনার ইতি টানে: হে নূহ, তুমি আমাদের সঙ্গে তর্ক করেছ, অনেক বেশি তর্ক করেছ; সত্যবাদী হলে যার ভয় দেখাচ্ছ তা নিয়ে এসো। ১১:৩৩ আয়াতে তিনি জবাব দেন, তা আনবেন কেবল আল্লাহ, যদি তিনি চান, আর তোমরা তাঁকে এড়িয়ে যেতে পারবে না। এ আয়াত সেই একই জবাবের বাকি অংশ। ওয়া, অর্থাৎ 'আর' শব্দ দিয়ে তা আগের কথার সঙ্গে জোড়া। এর পরে আসে ১১:৩৫, তারপর ১১:৩৬ আয়াতের ওহি কাহিনিকে নৌকার দিকে ঘুরিয়ে দেয়।"
+          },
+          {
+            "en": "Where 11:33 dealt with the punishment they had demanded, this verse deals with the advice they had refused. Together the two verses lift from Nuh (AS) two loads that do not belong to a warner. The first was laid on him by his people: bring the punishment yourself, or be called a liar. The second a warner can lay on himself: the thought that a better argument would have won them. The first verse set the punishment with Allah. This verse sets the outcome of the advice there too.",
+            "bn": "১১:৩৩ আয়াতের বিষয় ছিল তাদের দাবি করা শাস্তি। এ আয়াতের বিষয় তাদের ফিরিয়ে দেওয়া নসিহত। দুটি আয়াত মিলে নূহ (আঃ)-এর কাঁধ থেকে এমন দুটি বোঝা নামিয়ে দেয়, যা কোনো সতর্ককারীর বহন করার কথা নয়। প্রথম বোঝা চাপিয়েছিল তাঁর কওম: শাস্তি নিজে এনে দেখাও, নইলে তুমি মিথ্যাবাদী। দ্বিতীয়টি সতর্ককারী নিজেই নিজের উপর চাপাতে পারেন: আরও ভালো যুক্তি দিলে হয়তো ওরা মেনে নিত। আগের আয়াত শাস্তির ভার রেখেছিল আল্লাহর হাতে। এ আয়াত নসিহতের ফলাফলও সেখানেই রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ifs Behind One Result",
+          "bn": "এক ফলের পেছনে দুই শর্ত"
+        },
+        "p": [
+          {
+            "en": "Wa la yanfa'ukum nushi in aradtu an ansaha lakum in kana Allahu yuridu an yughwiyakum: and my advice will not benefit you, if I wish to advise you, if Allah intends to put you in error. The verse has eighteen Arabic words, and the first fourteen hold an unusual shape: one statement followed by two conditions, each opened by in, if. The first condition concerns the will of Nuh (AS), the second the will of Allah, and one root, r-w-d, to want, serves both: aradtu, I wished, and yuridu, He intends.",
+            "bn": "ওয়া লা ইয়ানফাউকুম নুসহী ইন আরাদতু আন আনসাহা লাকুম ইন কানাল্লাহু ইউরীদু আন ইউগউইয়াকুম: আমি তোমাদের নসিহত করতে চাইলেও আমার নসিহত তোমাদের কোনো উপকারে আসবে না, যদি আল্লাহ তোমাদের পথহারা করতে চান। আয়াতে আরবি শব্দ আঠারোটি। প্রথম চৌদ্দটির গড়ন একটু অন্যরকম। শুরুতে একটি কথা, তারপর পরপর দুটি শর্ত, দুটিই শুরু হয়েছে ইন, অর্থাৎ 'যদি' দিয়ে। প্রথম শর্ত নূহ (আঃ)-এর ইচ্ছা নিয়ে, দ্বিতীয়টি আল্লাহর ইচ্ছা নিয়ে। দুটোতেই একই ধাতু, র-ও-দ, যার অর্থ চাওয়া: আরাদতু, আমি চেয়েছি; ইউরীদু, তিনি চান।"
+          },
+          {
+            "en": "The first condition is no doubt about his own intent: since 11:25 he has done nothing but advise them. The second is also put as a condition. Nuh (AS) does not announce what Allah has decreed for these people, only what follows if error is His intent for them; he had told them in 11:31 that he does not know the unseen. The last four words then change direction. Huwa rabbukum wa ilayhi turja'un: He is your Lord, and to Him you will be returned. A sentence that began with what Nuh cannot do ends with Allah.",
+            "bn": "প্রথম শর্তে নিজের নিয়ত নিয়ে কোনো সংশয় নেই। ১১:২৫ থেকে তিনি নসিহত ছাড়া আর কিছুই করেননি। দ্বিতীয় কথাটিও শর্ত আকারেই এসেছে। আল্লাহ এই লোকদের জন্য কী নির্ধারণ করেছেন, নূহ (আঃ) তা ঘোষণা করছেন না। তিনি শুধু বলছেন, পথহারা রাখাই যদি আল্লাহর ইচ্ছা হয়, তবে কী ঘটে। ১১:৩১ আয়াতেই তিনি তাদের বলেছিলেন, তিনি গায়েব জানেন না। শেষের চারটি শব্দে কথার মোড় ঘুরে যায়। হুওয়া রাব্বুকুম ওয়া ইলাইহি তুরজাঊন: তিনিই তোমাদের রব, আর তাঁর কাছেই তোমাদের ফিরিয়ে নেওয়া হবে। যে বাক্য শুরু হয়েছিল নূহ কী পারেন না তা দিয়ে, তা শেষ হয় আল্লাহকে দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nush, Counsel Without Alloy",
+          "bn": "নুসহ, খাদহীন কল্যাণকামনা"
+        },
+        "p": [
+          {
+            "en": "What is the nush that will not benefit them? The commentators gloss it with the work Nuh (AS) had actually been doing. Al-Baghawi gives the plain noun, nasihati, my counsel. Al-Qurtubi: iblaghi wa ijtihadi fi imanikum, my conveying the message and my striving for your faith. The Muyassar is close to him: my counsel and my striving in calling you to faith. Ibn Kathir lists three things, iblaghi lakum wa indhari iyyakum wa nushi, my conveying to you, my warning you and my counsel, and asks what any of it could avail them.",
+            "bn": "যে নুসহ তাদের কাজে আসবে না, তা আসলে কী? তাফসীরকারেরা এর ব্যাখ্যা দেন নূহ (আঃ) বাস্তবে যে কাজ করে যাচ্ছিলেন তা দিয়েই। বাগাভী সোজা বিশেষ্যটাই বলেন: নাসীহাতী, আমার নসিহত। কুরতুবী বলেন: ইবলাগী ওয়া ইজতিহাদী ফী ঈমানিকুম, আমার বাণী পৌঁছে দেওয়া আর তোমাদের ঈমানের জন্য আমার প্রাণপণ চেষ্টা। মুয়াসসারের কথাও কাছাকাছি: আমার নসিহত, আর তোমাদের ঈমানের দাওয়াতে আমার চেষ্টা। ইবন কাসীর তিনটি জিনিস গুনে বলেন: ইবলাগী লাকুম ওয়া ইনযারী ইয়্যাকুম ওয়া নুসহী, তোমাদের কাছে পৌঁছে দেওয়া, তোমাদের সতর্ক করা আর তোমাদের নসিহত করা। তারপর প্রশ্ন রাখেন, এর কোনটা তোমাদের কী কাজে আসবে?"
+          },
+          {
+            "en": "At-Tabari gives the word its sharpest content. For him the nush is tahdhiri 'uqubatahu, my warning you of His punishment and of His might coming down on you for your disbelief. That reading ties the verse tightly to 11:33: the punishment they dared him to bring is the very thing his counsel had been warning them about. On every gloss, though, the counsel is given for their sake. None of it is for Nuh himself, who had already told them in 11:29 that he asks them for no wealth in return.",
+            "bn": "শব্দটিকে সবচেয়ে ধারালো অর্থ দেন তাবারী। তাঁর মতে এই নুসহ হলো তাহযীরী উকূবাতাহু: আল্লাহর শাস্তি সম্পর্কে, আর তোমাদের কুফরির কারণে তোমাদের উপর তাঁর প্রবল আঘাত নেমে আসা সম্পর্কে আমার সতর্কবাণী। এ ব্যাখ্যা আয়াতটিকে ১১:৩৩ আয়াতের সঙ্গে শক্ত করে বেঁধে দেয়। যে শাস্তি এনে দেখাতে তারা নূহকে চ্যালেঞ্জ করেছিল, সেটার কথাই তো তাঁর নসিহত এতদিন বলে আসছিল। তবে যে ব্যাখ্যাই ধরা হোক, নসিহতটা দেওয়া হচ্ছিল তাদেরই ভালোর জন্য। এর কিছুই নূহের নিজের জন্য নয়। ১১:২৯ আয়াতেই তিনি জানিয়ে দিয়েছিলেন, এর বিনিময়ে তিনি তাদের কাছে কোনো ধন-সম্পদ চান না।"
+          },
+          {
+            "en": "Al-Qurtubi does not define the word here. He sends the reader back to his comment in Surat at-Tawba, where on 9:91 he writes: an-nush ikhlas al-'amal min al-ghishsh, counsel is keeping an action clear of anything false, and from it comes tawba nasuh, sincere repentance. He cites Niftawayh: nasaha ash-shay' is said when a thing is pure, and nasaha lahu al-qawl means he made his words to him sincere. Read that way, counsel is less a technique of persuasion than a purity of intent: wanting the other person's good with nothing of the adviser's own mixed in.",
+            "bn": "কুরতুবী এখানে শব্দটির সংজ্ঞা দেন না। তিনি পাঠককে পাঠিয়ে দেন সূরা তাওবায় তাঁর আলোচনার দিকে। সেখানে ৯:৯১ আয়াতে তিনি লেখেন: আন-নুসহু ইখলাসুল আমালি মিনাল গিশশ, অর্থাৎ নুসহ মানে কাজকে সব রকম ভেজাল আর প্রতারণা থেকে মুক্ত রাখা। তাওবায়ে নাসূহ, মানে খাঁটি তওবা, এসেছে এখান থেকেই। তিনি নিফতাওয়াইহের কথা উদ্ধৃত করেন: কোনো জিনিস খাঁটি হলে বলা হয় নাসাহাশ শাইউ, আর নাসাহা লাহুল কাওলা মানে সে তার প্রতি নিজের কথাকে আন্তরিক করেছে। এভাবে দেখলে নসিহত মানুষকে রাজি করানোর কৌশল নয়। এ হলো নিয়তের খাঁটিত্ব: নিজের কোনো স্বার্থ না মিশিয়ে অন্যের ভালো চাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Good Counsel Stops Working",
+          "bn": "ভালো নসিহত যেখানে থেমে যায়"
+        },
+        "p": [
+          {
+            "en": "Why would sincere counsel fail to benefit? At-Tabari answers inside his paraphrase of the first condition: if I wish to advise you in warning you of that, my advice will not benefit you, li-annakum la taqbalunahu, because you do not accept it. Al-Qurtubi gives the same reason in nearly the same words: because you do not accept counsel. Both commentators place the failure on the side of those receiving it. Advice is a gift that only does its work once it is taken, and these people had closed their hands.",
+            "bn": "খাঁটি নসিহত কেন উপকারে আসবে না? প্রথম শর্তের ব্যাখ্যার ভেতরেই তাবারী এর জবাব দেন: সে বিষয়ে সতর্ক করতে গিয়ে আমি যদি তোমাদের নসিহত করতেও চাই, আমার নসিহত তোমাদের কাজে আসবে না, লি-আন্নাকুম লা তাকবালূনাহু, কারণ তোমরা তা গ্রহণ করো না। কুরতুবী প্রায় একই ভাষায় একই কারণ বলেন: কারণ তোমরা নসিহত গ্রহণ করো না। দুজনেই ব্যর্থতার জায়গাটা দেখান গ্রহীতার দিকে। নসিহত এমন উপহার, যা হাতে নিলে তবেই কাজ করে। আর এই লোকেরা হাত গুটিয়ে নিয়েছিল।"
+          },
+          {
+            "en": "As-Sa'di frames the condition as a concession: even if I strove to the limit of my effort and advised you with the most complete counsel, it would not benefit you at all. Then he inserts a clause of his own, wa huwa qad fa'ala 'alayhi as-salam: and he did do so, peace be upon him. The aside closes off a misreading. Nuh (AS) is not confessing that his counsel was thin. He gave it in full, and Surat Nuh records him telling his Lord in 71:5 that he called his people night and day.",
+            "bn": "সা'দী শর্তটিকে পড়েন ছাড় দিয়ে বলা কথা হিসেবে: আমি যদি সাধ্যের শেষ সীমা পর্যন্ত চেষ্টা করি আর সবচেয়ে পূর্ণাঙ্গ নসিহতও করি, তবু তা তোমাদের কোনো কাজে আসবে না। এরপর তিনি নিজের পক্ষ থেকে ছোট্ট একটি বাক্য জুড়ে দেন: ওয়া হুওয়া কাদ ফাআলা আলাইহিস সালাম, আর তিনি তা করেছিলেনও, তাঁর উপর শান্তি বর্ষিত হোক। এই ছোট্ট সংযোজন একটি ভুল পাঠের পথ বন্ধ করে দেয়। নূহ (আঃ) এখানে স্বীকার করছেন না যে তাঁর নসিহতে ঘাটতি ছিল। তিনি তা পুরোপুরিই দিয়েছিলেন। সূরা নূহের ৭১:৫ আয়াতে তিনি তাঁর রবকে বলেন, তিনি তাঁর কওমকে রাতদিন ডেকেছেন।"
+          },
+          {
+            "en": "The same word recurs on the lips of other prophets in Surat al-A'raf. Nuh (AS) says there in 7:62, I convey to you the messages of my Lord and I advise you. Hud (AS) tells 'Ad in 7:68 that he is a trustworthy adviser to them. Salih (AS), turning from his destroyed people in 7:79, says he conveyed his Lord's message and advised them, but you do not like advisers. That last phrase names the same obstacle at-Tabari and al-Qurtubi name here: counsel offered in full to people who would not take it.",
+            "bn": "সূরা আ'রাফে অন্য নবীদের মুখেও একই শব্দ বারবার এসেছে। সেখানে ৭:৬২ আয়াতে নূহ (আঃ) বলেন, আমি তোমাদের কাছে আমার রবের বার্তা পৌঁছে দিই আর তোমাদের নসিহত করি। ৭:৬৮ আয়াতে হূদ (আঃ) আদ জাতিকে বলেন, তিনি তাদের বিশ্বস্ত হিতাকাঙ্ক্ষী। ধ্বংস হয়ে যাওয়া কওম থেকে মুখ ফিরিয়ে সালিহ (আঃ) ৭:৭৯ আয়াতে বলেন, আমি তোমাদের কাছে রবের বার্তা পৌঁছে দিয়েছি, তোমাদের নসিহত করেছি, কিন্তু তোমরা হিতাকাঙ্ক্ষীদের পছন্দ করো না। শেষ কথাটিতে সেই একই বাধার নাম, যা এখানে তাবারী ও কুরতুবী দেখান: পুরো নসিহত দেওয়া হয়েছে এমন লোকদের, যারা তা নিতে রাজি ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Led Astray, or Laid Low",
+          "bn": "পথহারা, নাকি ধ্বংসপ্রাপ্ত"
+        },
+        "p": [
+          {
+            "en": "The commentators part ways at an yughwiyakum. Al-Qurtubi and al-Baghawi gloss it with a single word, yudillakum, to lead you astray. On this reading the clause is about guidance: if Allah intends that you stay lost, no counsel will find you. The translation quoted above follows this sense, if Allah should intend to put you in error. The verb comes from the root gh-w-y, whose noun ghayy stands opposite rushd, right direction, in 2:256, so this reading keeps close to the word's familiar sense.",
+            "bn": "আন ইউগউইয়াকুম শব্দে এসে তাফসীরকারদের পথ আলাদা হয়ে যায়। কুরতুবী ও বাগাভী এর ব্যাখ্যা দেন এক শব্দে: ইউদিল্লাকুম, তোমাদের পথহারা করা। এ পাঠে বাক্যটির বিষয় হেদায়াত। আল্লাহ যদি চান তোমরা পথহারাই থাকো, তবে কোনো নসিহত তোমাদের নাগাল পাবে না। উপরে যে অনুবাদ দেওয়া হয়েছে, তা এই অর্থই অনুসরণ করে। ক্রিয়াটি গ-ও-ই ধাতু থেকে এসেছে। ২:২৫৬ আয়াতে এর বিশেষ্য গাই দাঁড়িয়েছে রুশদ, মানে সঠিক পথের বিপরীতে। তাই এ ব্যাখ্যা শব্দটির পরিচিত অর্থের খুব কাছেই থাকে।"
+          },
+          {
+            "en": "At-Tabari reads it differently: in kana Allahu yuridu an yuhlikakum bi-'adhabihi, if Allah intends to destroy you with His punishment. He supports the sense from Arab usage. The tribe of Tayy, he reports, say asbaha fulan ghawiyan, meaning so-and-so became ill. Others were heard to say aghwaytu fulanan for I destroyed him, and ghawiya al-fasil of a weaned young camel that lost its milk and died. He adds that ghayy in 19:59, they will meet ghayy, was said to mean destruction. On his reading, to Him you will be returned means after the destruction.",
+            "bn": "তাবারী একে ভিন্নভাবে পড়েন: ইন কানাল্লাহু ইউরীদু আন ইউহলিকাকুম বি-আযাবিহী, যদি আল্লাহ তাঁর শাস্তি দিয়ে তোমাদের ধ্বংস করতে চান। এ অর্থের পক্ষে তিনি আরবদের ব্যবহার থেকে সাক্ষ্য আনেন। তিনি জানান, তাই গোত্রের লোকেরা বলে আসবাহা ফুলানুন গাবিয়ান, মানে অমুক অসুস্থ হয়ে পড়েছে। অন্যদের মুখে শোনা গেছে আগওয়াইতু ফুলানান, অর্থাৎ আমি তাকে ধ্বংস করেছি। দুধ ছাড়ানো উটের বাচ্চা দুধ না পেয়ে মারা গেলে বলা হয় গাবিয়াল ফাসীল। তিনি আরও বলেন, ১৯:৫৯ আয়াতে 'তারা গাই-এর সম্মুখীন হবে' কথাটির গাই মানে ধ্বংস, এমন বলা হয়েছে। তাঁর পাঠে 'তাঁর কাছেই তোমাদের ফিরিয়ে নেওয়া হবে' মানে ধ্বংসের পরে।"
+          },
+          {
+            "en": "The others do not simply pick a side. Al-Qurtubi gives astray as his gloss, then records under qila, it has been said, that it means to destroy you, because leading astray ends in destruction, and he relays at-Tabari's Tayy usage and 19:59 by name. Ibn Kathir joins the two in a single phrase, ighwa'akum wa damarakum, your being led astray and your ruin. The Muyassar does the same: yudillakum wa yuhlikakum. So the readings are three: straying (al-Qurtubi, al-Baghawi), destruction (at-Tabari), and both together (Ibn Kathir, the Muyassar). The article leaves them standing as they are.",
+            "bn": "অন্যরা সরাসরি কোনো এক পক্ষ বেছে নেন না। কুরতুবী নিজের ব্যাখ্যায় পথহারা করার অর্থই দেন। তারপর 'কীলা', অর্থাৎ 'বলা হয়েছে' দিয়ে উল্লেখ করেন, এর মানে তোমাদের ধ্বংস করা, কারণ পথভ্রষ্টতার শেষ পরিণতি ধ্বংস। তাবারীর নাম নিয়ে তিনি তাই গোত্রের ব্যবহার আর ১৯:৫৯ আয়াতের কথাও উদ্ধৃত করেন। ইবন কাসীর দুটিকে এক বাক্যে জুড়ে দেন: ইগওয়াআকুম ওয়া দামারাকুম, তোমাদের পথভ্রষ্টতা আর তোমাদের বিনাশ। মুয়াসসারও তাই করে: ইউদিল্লাকুম ওয়া ইউহলিকাকুম। তাহলে পাঠ দাঁড়াল তিনটি: পথহারা করা (কুরতুবী, বাগাভী), ধ্বংস করা (তাবারী), আর দুটি একসঙ্গে (ইবন কাসীর, মুয়াসসার)। এ লেখা তিনটিকেই যেমন আছে তেমন রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Will That Prevails",
+          "bn": "যে ইচ্ছা সবকিছুর উপরে"
+        },
+        "p": [
+          {
+            "en": "Read as straying, the clause says something about Allah's will, and two commentators draw it out. As-Sa'di opens with inna iradat Allah ghaliba, the will of Allah prevails: if He intends to leave you astray, li-raddikum al-haqq, for your rejecting the truth, then even my utmost counsel will not help you. Al-Qurtubi reads huwa rabbukum in the same light: fa-ilayhi al-ighwa' wa ilayhi al-hidaya, so leading astray is His, and guidance is His. He notes that the same verb is ascribed to Allah in Iblis's words in 7:16, because You have put me in error.",
+            "bn": "পথহারা করার অর্থে পড়লে বাক্যটি আল্লাহর ইচ্ছা সম্পর্কে একটি কথা বলে, আর দুজন তাফসীরকার তা খুলে দেখান। সা'দী শুরু করেন এভাবে: ইন্না ইরাদাতাল্লাহি গালিবা, আল্লাহর ইচ্ছাই প্রবল। তোমরা সত্যকে ফিরিয়ে দিয়েছ বলে, লি-রাদ্দিকুমুল হাক্ক, তিনি যদি তোমাদের পথহারা রাখতে চান, তবে আমার সর্বোচ্চ নসিহতও তোমাদের কাজে আসবে না। কুরতুবী হুওয়া রাব্বুকুম অংশটি একই আলোয় পড়েন: ফা-ইলাইহিল ইগওয়া ওয়া ইলাইহিল হিদায়া, পথহারা করাও তাঁর হাতে, হেদায়াতও তাঁর হাতে। তিনি দেখান, ৭:১৬ আয়াতে ইবলিসের কথাতেও একই ক্রিয়া আল্লাহর দিকে সম্পর্কিত হয়েছে: যেহেতু আপনি আমাকে পথভ্রষ্ট করেছেন।"
+          },
+          {
+            "en": "As-Sa'di's short phrase carries the weight of the verse. The will is Allah's, and the cause lies with the people: in his wording the straying is tied to their rejection of the truth. The Qur'an states that order elsewhere, in 61:5: when they swerved, Allah made their hearts swerve. And the Prophet ﷺ is told in 28:56 that he does not guide whom he loves, but Allah guides whom He wills. The verse holds both halves together, and this article takes no side in the arguments theologians later built around how they meet.",
+            "bn": "সা'দীর ছোট্ট বাক্যাংশটিই আয়াতের ভার বহন করে। ইচ্ছা আল্লাহর, আর কারণ রয়েছে মানুষের দিকে। তাঁর ভাষায় পথহারা থাকা জুড়ে আছে সত্যকে ফিরিয়ে দেওয়ার সঙ্গে। কুরআন অন্য জায়গাতেও এই ক্রম বলে দিয়েছে, ৬১:৫ আয়াতে: তারা যখন বাঁকা পথ ধরল, আল্লাহ তাদের অন্তর বাঁকা করে দিলেন। আর ২৮:৫৬ আয়াতে নবী ﷺ-কে বলা হয়েছে, আপনি যাকে ভালোবাসেন তাকে হেদায়াত দিতে পারেন না, বরং আল্লাহ যাকে চান হেদায়াত দেন। আয়াতটি দুটি দিককে একসঙ্গে ধরে রাখে। এ দুটি কীভাবে মেলে, তা নিয়ে পরে ধর্মতাত্ত্বিকেরা যে বিতর্ক গড়ে তুলেছেন, এ লেখা তাতে কোনো পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Lord Who Does Not Wrong",
+          "bn": "যে রব জুলুম করেন না"
+        },
+        "p": [
+          {
+            "en": "Huwa rabbukum, He is your Lord. Ibn Kathir unpacks the title: malik azimmat al-umur, He who holds the reins of all affairs and disposes of them, al-hakim al-'adil alladhi la yajur, the just judge who does not wrong. His are the creation and the command, He begins creation and brings it back, and He owns this world and the next. Al-Baghawi says lahu al-hukm wa al-amr, His is the judgement and the command. As-Sa'di: He does with you what He wills and rules over you as He intends. The Muyassar: He is your owner.",
+            "bn": "হুওয়া রাব্বুকুম, তিনিই তোমাদের রব। ইবন কাসীর এই পরিচয় খুলে বলেন: মালিকু আযিম্মাতিল উমূর, সব বিষয়ের লাগাম যাঁর হাতে, যিনি সবকিছু পরিচালনা করেন। আল-হাকিমুল আদিলুল্লাযী লা ইয়াজূর, তিনি এমন ন্যায়বিচারক যিনি জুলুম করেন না। সৃষ্টি তাঁর, হুকুমও তাঁর। তিনিই প্রথমবার সৃষ্টি করেন, আবার ফিরিয়ে আনেন। দুনিয়া ও আখিরাত দুটোরই মালিক তিনি। বাগাভী বলেন: লাহুল হুকমু ওয়াল আমর, ফয়সালা আর নির্দেশ তাঁরই। সা'দী বলেন: তিনি তোমাদের সঙ্গে যা ইচ্ছা করেন, আর তোমাদের ব্যাপারে যেমন চান তেমন ফয়সালা দেন। মুয়াসসার বলে: তিনিই তোমাদের মালিক।"
+          },
+          {
+            "en": "Wa ilayhi turja'un, and to Him you will be returned. Al-Baghawi and as-Sa'di gloss it alike: He will repay you for your deeds. The Muyassar places the return in the Hereafter, for the reckoning and the recompense. At-Tabari, as noted, sets it after the destruction, and al-Qurtubi calls the phrase tahdid wa wa'id, a threat and a warning. Coming straight after a clause about Allah's intent, Ibn Kathir's words who does not wrong carry weight: whatever is decided for these people comes from a just judge. Nuh (AS) threatens them with nothing of his own.",
+            "bn": "ওয়া ইলাইহি তুরজাঊন, আর তাঁর কাছেই তোমাদের ফিরিয়ে নেওয়া হবে। বাগাভী ও সা'দী একই ব্যাখ্যা দেন: তিনি তোমাদের আমলের প্রতিদান দেবেন। মুয়াসসার এই ফেরাকে রাখে আখিরাতে, হিসাব আর প্রতিদানের জন্য। আগেই বলা হয়েছে, তাবারী একে রাখেন ধ্বংসের পরে। কুরতুবী কথাটিকে বলেন তাহদীদ ওয়া ওয়াঈদ, হুমকি আর শাস্তির সতর্কবাণী। আল্লাহর ইচ্ছা নিয়ে বাক্যটির ঠিক পরেই ইবন কাসীরের 'যিনি জুলুম করেন না' কথাটির ওজন অনেক। এই লোকদের ব্যাপারে যে ফয়সালাই হোক, তা আসবে এক ন্যায়বিচারকের কাছ থেকে। নূহ (আঃ) নিজের পক্ষ থেকে তাদের কোনো হুমকি দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counsel Left in His Hands",
+          "bn": "ফল তাঁর হাতে রেখে নসিহত"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith or an occasion of revelation to it. One general narration bears on its key word, and al-Qurtubi quotes it on 9:91, the passage he points to from here. Muslim records it in his Sahih (55): It is narrated on the authority of Tamim ad-Dari that the Prophet (ﷺ) said: \"The Religion is sincerity.\" We said, \"To whom?\" He said \"To Allah, to His Book, To His Messenger, and to the leaders of the Muslims and their masses.\" The word rendered sincerity is an-nasiha. The narration is not attached to this verse.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস বা শানে নুযূল যুক্ত করেনি। তবে একটি সাধারণ বর্ণনা আয়াতের মূল শব্দটির সঙ্গে সম্পর্ক রাখে। এখান থেকে কুরতুবী যে আলোচনার দিকে পাঠান, ৯:৯১ আয়াতের সেই আলোচনায় তিনি বর্ণনাটি উদ্ধৃত করেছেন। মুসলিম তাঁর সহীহ গ্রন্থে (৫৫) তা এনেছেন: তামীম আদ-দারী (রাঃ) থেকে বর্ণিত, নবী ﷺ বলেছেন, 'দ্বীন হলো নসিহত।' আমরা বললাম, 'কার জন্য?' তিনি বললেন, 'আল্লাহর জন্য, তাঁর কিতাবের জন্য, তাঁর রাসূলের জন্য, মুসলিমদের নেতাদের জন্য এবং তাদের সাধারণ মানুষের জন্য।' এখানে নসিহতের আরবি শব্দ আন-নাসীহা। বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়।"
+          },
+          {
+            "en": "The verse describes what the text describes: a past people who refused their prophet's counsel, and his last word to them in this exchange. It licenses nothing against any living person or community, and it gives nobody the right to announce that Allah intends a particular person's error; Nuh (AS) himself put that clause only as a condition. What it leaves the reader is two tasks. Give counsel as al-Qurtubi defines it, clear of anything of your own, and leave its outcome with Him who guides. And when counsel comes to you, look first at the receiving side.",
+            "bn": "আয়াতটি শুধু সেটুকুই বলে, যা তাতে বলা আছে: অতীতের এক জাতি তাদের নবীর নসিহত ফিরিয়ে দিয়েছিল, আর এ কথোপকথনে এটাই ছিল তাদের প্রতি তাঁর শেষ কথা। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আল্লাহ কোনো নির্দিষ্ট মানুষকে পথহারা রাখতে চান, এমন ঘোষণা দেওয়ার অধিকারও কাউকে দেয় না। নূহ (আঃ) নিজেই কথাটি বলেছিলেন কেবল শর্ত আকারে। পাঠকের জন্য আয়াতটি রেখে যায় দুটি কাজ। কুরতুবীর সংজ্ঞা মেনে নসিহত দিন, নিজের কোনো স্বার্থ না মিশিয়ে, আর ফলাফল ছেড়ে দিন হেদায়াতের মালিকের হাতে। আর নসিহত যখন আপনার কাছে আসে, তখন আগে দেখুন গ্রহীতার দিকটা।"
+          }
+        ]
+      }
+    ]
+  },
   "11:36": {
     "sections": [
       {

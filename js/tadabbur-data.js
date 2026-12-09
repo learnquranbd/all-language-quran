@@ -45457,6 +45457,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A god that people make and name is a fiction, however strong its worshippers. Serve the One who has no rival, and question whatever you have named and then begun to obey.",
     "lessonBn": "মানুষের বানানো আর নাম দেওয়া উপাস্য একটা বানোয়াট জিনিস, তার পূজারিরা যত শক্তিশালীই হোক। যাঁর কোনো শরীক নেই, ইবাদত তাঁরই করুন, আর নিজের দেওয়া যে নামের হুকুম মানতে শুরু করেছেন, তাকে প্রশ্ন করুন।"
+  },
+  "11:34": {
+    "reflectionEn": "Nuh (AS) had warned and pleaded until his people told him to stop arguing and bring the punishment. His reply carries no bitterness. My advice will not benefit you, he says, though I want to advise you, if Allah intends to leave you astray. He does not say his counsel fell short; he gave it in full. He says that counsel cannot open a heart set on staying shut, and that the One who guides is not the one who advises. Then he points them to their Lord and their return. Some advice I give is refused, and some I am given I refuse. Do I keep giving mine sincerely, without claiming the outcome? And when the counsel is meant for me, have I decided not to hear it?",
+    "reflectionBn": "নূহ (আঃ) সতর্ক করেছেন, অনুনয় করেছেন। শেষে তাঁর কওম বলল, তর্ক থামাও, পারলে শাস্তি এনে দেখাও। তাঁর জবাবে কোনো তিক্ততা নেই। তিনি বলেন, আমি তোমাদের ভালো চাইলেও আমার নসিহত তোমাদের কাজে আসবে না, যদি আল্লাহ তোমাদের পথহারা রাখতে চান। নিজের নসিহতে কমতি ছিল, এমন কথা তিনি বলেন না। নসিহত তিনি পুরোপুরিই দিয়েছেন। তিনি বলেন, যে অন্তর বন্ধ থাকবে বলে ঠিক করে ফেলেছে, নসিহত তা খুলতে পারে না। পথ দেখানোর মালিক নসিহতকারী নন, আল্লাহ। এরপর তিনি তাদের মনে করিয়ে দেন তাদের রবের কথা, আর তাঁর কাছে ফেরার কথা। আমার দেওয়া কোনো নসিহত ফিরিয়ে দেওয়া হয়, আবার আমাকে দেওয়া কোনো নসিহত আমি নিজেই ফিরিয়ে দিই। ফল নিজের দাবি না করে আমি কি আন্তরিকভাবে নসিহত দিয়ে যাই? আর নসিহতটা যখন আমার জন্য, তখন কি না শোনার সিদ্ধান্ত আগেই নিয়ে বসে আছি?",
+    "pointsEn": [
+      "Whose counsel have I turned away so often that I no longer hear it as counsel at all?",
+      "When my advice is not taken, does my care for the person stay, or does it sour into contempt?",
+      "Do I judge whether I was sincere by whether I was obeyed?",
+      "Have I ever decided that someone is beyond guidance, a verdict that is Allah's alone?",
+      "If I am returning to my Lord, what will I wish I had done with the warnings I was given?"
+    ],
+    "pointsBn": [
+      "কার নসিহত আমি এতবার ফিরিয়ে দিয়েছি যে এখন তাকে আর নসিহত বলেই মনে হয় না?",
+      "আমার কথা কেউ না মানলে মানুষটার প্রতি আমার দরদ কি থেকে যায়, নাকি তা তাচ্ছিল্যে বদলে যায়?",
+      "আমার কথা মানা হলো কি না, তা দিয়েই কি আমি মাপি আমি আন্তরিক ছিলাম কি না?",
+      "কাউকে কি কখনো মনে মনে হেদায়াতের বাইরে ঘোষণা করেছি, অথচ এ রায় দেওয়ার অধিকার শুধু আল্লাহর?",
+      "আমি যদি আমার রবের কাছেই ফিরছি, তবে যেসব সতর্কবাণী আমি পেয়েছি, সেগুলো নিয়ে কী করলে সেদিন খুশি হব?"
+    ],
+    "lessonEn": "Give counsel sincerely and in full, then leave its outcome with Allah. Guidance is His to give, and whoever refuses it will answer to Him.",
+    "lessonBn": "আন্তরিকভাবে পুরো নসিহত দিন, তারপর ফলাফল আল্লাহর হাতে ছেড়ে দিন। হেদায়াত দেওয়ার মালিক তিনিই, আর যে তা ফিরিয়ে দেয় সে জবাব দেবে তাঁরই কাছে।"
   }
 };
 
