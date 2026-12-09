@@ -48033,6 +48033,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer harshness with a word of safety and a prayer for the one who wronged you, resting your hope on the Lord who has always been gracious to you.",
     "lessonBn": "কঠোরতার জবাব দিন নিরাপত্তার আশ্বাস আর অন্যায়কারীর জন্য দোয়া দিয়ে। আশা রাখুন সেই রবের উপর, যিনি সবসময় আপনার প্রতি মেহেরবান।"
+  },
+  "19:90": {
+    "reflectionEn": "The heavens almost tear, the earth almost splits, the mountains almost come down in ruin, and all of it over one sentence said about the Most Merciful. The verse does not say they did. It says they nearly did, and the world still stands. That nearness tells me two things. Words about Allah are never light, whatever the speaker thinks of them; creation itself feels their weight. And the sky that nearly broke is the same sky still held over those who said it, while the call to turn back is never withdrawn. Do I speak of Allah with the care this verse asks for? And when I hear such words, does my reverence grow, or only my anger?",
+    "reflectionBn": "আকাশ প্রায় ফেটে যায়, পৃথিবী প্রায় চৌচির হয়, পাহাড় প্রায় ধসে পড়ে। আর সবই দয়াময়ের ব্যাপারে বলা একটি মাত্র কথার কারণে। আয়াত বলছে না যে এসব ঘটে গেছে। বলছে, ঘটার উপক্রম হয়েছিল, অথচ জগৎ আজও টিকে আছে। এই 'প্রায়' আমাকে দুটো কথা শেখায়। আল্লাহকে নিয়ে বলা কথা কখনো হালকা নয়, বক্তা যত হালকাভাবেই বলুক। সৃষ্টিজগৎ নিজেই তার ভার টের পায়। আবার যে আকাশ প্রায় ভেঙে পড়ছিল, সেই আকাশই আজও তাদের মাথার উপর ধরে রাখা, যারা কথাটা বলেছে। ফিরে আসার ডাকও কখনো তুলে নেওয়া হয়নি। আল্লাহর কথা বলতে গিয়ে আমি কি সেই সাবধানতা রাখি, যা এ আয়াত চায়? আর এমন কথা কানে এলে আমার ভেতরে কি আল্লাহর প্রতি ভক্তি বাড়ে, নাকি শুধু রাগ?",
+    "pointsEn": [
+      "When did I last speak of Allah carelessly, in an oath, a joke or a complaint, and did I feel any of the weight this verse describes?",
+      "If the heavens nearly split at a false word about Him, what should the true word, there is no god but Allah, mean on my tongue each day?",
+      "When I hear something said about Allah that grieves me, does it move me to reverence and sincere counsel, or only to contempt for the speaker?",
+      "Do I truly believe the call to repent reaches everyone who turns, even after the gravest words, and do I answer it for myself?",
+      "Who near me is ill or close to death, and have I gently helped them keep the testimony of tawhid on their tongue?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আমি আল্লাহকে নিয়ে বেখেয়ালে কিছু বলেছি, কসম খেতে গিয়ে, ঠাট্টায় বা নালিশের সুরে? তখন কি এ আয়াতের সেই ভারের এতটুকুও টের পেয়েছিলাম?",
+      "তাঁর সম্পর্কে একটি মিথ্যা কথায় যদি আকাশ ফেটে যাওয়ার উপক্রম হয়, তবে সত্য কথাটি, লা ইলাহা ইল্লাল্লাহ, রোজ আমার মুখে কতটা ওজন বহন করা উচিত?",
+      "আল্লাহর ব্যাপারে কষ্টদায়ক কোনো কথা শুনলে তা কি আমাকে ভক্তি আর আন্তরিক নসিহতের দিকে নেয়, নাকি শুধু বক্তার প্রতি তাচ্ছিল্যের দিকে?",
+      "আমি কি সত্যিই বিশ্বাস করি, যে ফিরে আসে তার কাছে তওবার ডাক পৌঁছায়, সবচেয়ে ভয়ানক কথার পরেও? আর নিজের বেলায় আমি কি সে ডাকে সাড়া দিই?",
+      "আমার আশেপাশে কে অসুস্থ বা মৃত্যুর কাছাকাছি? তার মুখে তাওহীদের কালিমা ধরে রাখতে আমি কি কোমলভাবে সাহায্য করেছি?"
+    ],
+    "lessonEn": "Weigh your words about Allah, for creation nearly breaks at a false one; keep the testimony of His Oneness on your tongue, and never think the door of repentance closed.",
+    "lessonBn": "আল্লাহকে নিয়ে কথা বলার আগে ওজন করে নিন, কারণ একটি মিথ্যা কথায় সৃষ্টিজগৎ প্রায় ভেঙে পড়ে। তাঁর একত্বের সাক্ষ্য মুখে ধরে রাখুন, আর তওবার দরজা কখনো বন্ধ ভাববেন না।"
   }
 };
 

@@ -6579,6 +6579,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:90": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Verbs Under One Almost",
+          "bn": "এক 'প্রায়'-এর নিচে তিন ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Takadu as-samawatu yatafattarna minhu, wa tanshaqqu al-ardu, wa takhirru al-jibalu hadda: the heavens almost split from it, the earth splits open and the mountains fall in ruin. The sentence is not complete on its own. Its 'it' is the claim quoted in 19:88 and judged in 19:89, and its cause is named in 19:91, which already sets out why creation recoils. This reading does not retell that. It stays with the verse's own words: its verbs, its readings and its last word, hadda.",
+            "bn": "তাকাদুস সামাওয়াতু ইয়াতাফাত্তারনা মিনহু, ওয়া তানশাক্কুল আরদু, ওয়া তাখিররুল জিবালু হাদ্দা: এতে আকাশ ফেটে পড়ার উপক্রম হয়, পৃথিবী বিদীর্ণ হয়, আর পাহাড় ধসে পড়ে চূর্ণ হয়ে। বাক্যটি এখানে একা সম্পূর্ণ নয়। 'এতে' বলতে সেই দাবি, যা ১৯:৮৮ আয়াতে উদ্ধৃত আর ১৯:৮৯ আয়াতে যার উপর রায় দেওয়া হয়েছে। কারণটা বলা হয়েছে ১৯:৯১ আয়াতে, আর সৃষ্টিজগৎ কেন এভাবে কেঁপে ওঠে, সে আলোচনা সেখানেই হয়ে গেছে। এখানে তার পুনরাবৃত্তি হবে না। আমরা থাকব আয়াতের নিজের শব্দের কাছে: এর ক্রিয়াগুলো, এর কিরাআত, আর শেষ শব্দ হাদ্দা।"
+          },
+          {
+            "en": "One verb governs the whole picture. At-Tabari paraphrases the first clause, the heavens almost split into pieces from their saying, and then carries the same takadu into the next two: the earth almost splits and is cracked by it, and the mountains almost fall, one part upon another. So nothing in the verse actually happens. Heaven, earth and mountain are each brought to the edge of ruin and held there. The order runs from overhead, to underfoot, to what rises between.",
+            "bn": "পুরো ছবিটা একটি ক্রিয়ার অধীনে। তাবারী প্রথম অংশের ব্যাখ্যা দেন এভাবে: তাদের কথায় আকাশ টুকরো টুকরো হয়ে ফেটে যাওয়ার উপক্রম হয়। তারপর একই তাকাদু তিনি টেনে নেন পরের দুই অংশেও। পৃথিবী ফেটে চৌচির হওয়ার উপক্রম হয়, পাহাড়গুলো একটার উপর আরেকটা ভেঙে পড়ার উপক্রম হয়। অর্থাৎ আয়াতে আসলে কিছুই ঘটে যায়নি। আকাশ, পৃথিবী আর পাহাড়, প্রত্যেককে ধ্বংসের কিনারায় এনে সেখানে ধরে রাখা হয়েছে। ক্রমটাও লক্ষ করার মতো: মাথার উপরের আকাশ, পায়ের নিচের মাটি, তারপর মাঝখানে মাথা তুলে দাঁড়ানো পাহাড়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ya or Ta, Tafattur or Infitar",
+          "bn": "ইয়া না তা, তাফাত্তুর না ইনফিতার"
+        },
+        "p": [
+          {
+            "en": "The first two words were read in more than one way, and the two commentators who report the readings do not list the readers identically. Al-Qurtubi says the general reading, here and in ash-Shura (42:5), is takadu, with ta; Nafi', Yahya and al-Kisa'i read yakadu, with ya, because the verb comes before its subject. Al-Baghawi names Nafi' alone for yakadu, in both places, for the same reason, and explains the others' ta by the feminine of as-samawat. Both give a grammatical reason, not a difference of sense.",
+            "bn": "প্রথম দুটি শব্দ একাধিকভাবে পড়া হয়েছে। যে দুজন তাফসীরকার কিরাআতগুলো উল্লেখ করেন, কারীদের নামের তালিকায় তাঁরা হুবহু মেলেন না। কুরতুবী বলেন, এখানে এবং সূরা শূরায় (৪২:৫) সাধারণ কিরাআত হলো তা দিয়ে তাকাদু। নাফি', ইয়াহইয়া ও কিসাঈ পড়েছেন ইয়া দিয়ে ইয়াকাদু, কারণ ক্রিয়াটি কর্তার আগে এসেছে। বাগাভী ইয়াকাদু কিরাআতের জন্য দুই জায়গাতেই শুধু নাফি'-র নাম নেন, একই কারণ দেখিয়ে। আর বাকিদের তা-এর কারণ বলেন আস-সামাওয়াত শব্দের স্ত্রীলিঙ্গ। দুজনের কারণই ব্যাকরণগত, অর্থের কোনো পার্থক্য তাঁরা দেখান না।"
+          },
+          {
+            "en": "The second word divides further. Yatafattarna, from tafattur, is the reading of Nafi', Ibn Kathir (the Makkan reader, not the commentator), Hafs and others, according to al-Qurtubi; yanfatirna, from infitar, is read by Abu 'Amr, Abu Bakr and al-Mufaddal in both surahs, while Hamza and Ibn 'Amir read it here but follow the others in ash-Shura. Al-Baghawi's list for yanfatirna in both places is Abu 'Amr, Abu Bakr and Ya'qub, with Ibn 'Amir and Hamza joining them here only. So the two agree on the split and differ on one name: al-Mufaddal in one, Ya'qub in the other.",
+            "bn": "দ্বিতীয় শব্দে ভাগটা আরও সূক্ষ্ম। কুরতুবীর বর্ণনায় তাফাত্তুর থেকে ইয়াতাফাত্তারনা পড়েছেন নাফি', ইবন কাসীর (মক্কার কারী, তাফসীরকার নন), হাফস ও আরও অনেকে। ইনফিতার থেকে ইয়ানফাতিরনা পড়েছেন আবু আমর, আবু বকর ও মুফাদ্দাল, দুই সূরাতেই। হামযা ও ইবন আমির এখানে এভাবে পড়েছেন, কিন্তু সূরা শূরায় অন্যদের সঙ্গে গেছেন। বাগাভীর তালিকায় দুই জায়গাতেই ইয়ানফাতিরনা পড়েছেন আবু আমর, আবু বকর ও ইয়াকুব, আর ইবন আমির ও হামযা তাঁদের সঙ্গে আছেন শুধু এখানে। তাহলে বিভাজনে দুজন একমত, তফাত শুধু একটি নামে: একজনের তালিকায় মুফাদ্দাল, অন্যজনের তালিকায় ইয়াকুব।"
+          },
+          {
+            "en": "Al-Qurtubi reports that infitar was the choice of Abu 'Ubayd, because of two other verses: idha as-sama'u infatarat, when the sky is cleft apart (82:1), and as-sama'u munfatirun bihi, the sky will split by it (73:18). Al-Baghawi cites the same two verses for those who read it so, and then settles the matter of sense: the meaning of the two is one; one says infatara ash-shay'u and tafattara, meaning it split. At-Tabari, who gives no readings in this place, offers the same root from usage: it is said fatarna bihi when a thing has split.",
+            "bn": "কুরতুবী জানান, আবু উবাইদ ইনফিতার কিরাআতকে বেছে নিয়েছিলেন অন্য দুটি আয়াতের কারণে: ইযাস সামাউন ফাতারাত, যখন আকাশ বিদীর্ণ হবে (৮২:১), আর আস-সামাউ মুনফাতিরুম বিহি, সেদিন আকাশ বিদীর্ণ হবে (৭৩:১৮)। বাগাভীও এই কিরাআতের পক্ষে একই দুই আয়াত আনেন, তারপর অর্থের প্রশ্নের মীমাংসা করে দেন: দুটির অর্থ একই। ইনফাতারাশ শাইউ আর তাফাত্তারা, দুটোই বলা হয় কোনো কিছু ফেটে গেলে। তাবারী এখানে কিরাআতের আলোচনায় যান না। তবে ভাষার ব্যবহার থেকে একই ধাতুর সাক্ষ্য দেন: কোনো কিছু ফেটে গেলে বলা হয় ফাতারনা বিহি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cracked, Rent and Levelled",
+          "bn": "ফাটল, চিড় আর মাটিতে মিশে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Each commentator renders the three verbs in his own words. At-Tabari has the heavens split into pieces and the earth crack open. As-Sa'di glosses tanshaqq as tatasadda'u wa tanfatiru, it cracks and is rent, and the mountains' fall as tandakk, they are levelled flat. The Muyassar has the mountains fall with a severe falling. Al-Baghawi's first gloss on the earth and the mountains, before the literal reading already reported at 19:91, is the shortest of all: tankasiru kasran, they break apart utterly.",
+            "bn": "তিনটি ক্রিয়াকে প্রত্যেক তাফসীরকার নিজের ভাষায় খুলে বলেন, আর সব মিলিয়ে ছবিটা আরও স্পষ্ট হয়। তাবারীর ভাষায় আকাশ টুকরো টুকরো হয়ে ফাটে, আর মাটিতে চিড় ধরে। সা'দী তানশাক্কু-র অর্থ করেন তাতাসাদ্দাউ ওয়া তানফাতিরু, মাটি ফাটে আর বিদীর্ণ হয়। পাহাড়ের পতনকে তিনি বলেন তানদাক্কু, মাটির সঙ্গে সমান হয়ে যাওয়া। মুয়াসসার বলে, পাহাড় পড়ে প্রচণ্ড পতনে। পৃথিবী আর পাহাড় নিয়ে বাগাভীর প্রথম ব্যাখ্যাটাই সবচেয়ে ছোট: তানকাসিরু কাসরান, পুরোপুরি ভেঙে চুরমার হয়। (তাঁর আক্ষরিক ব্যাখ্যাটি ১৯:৯১ আয়াতে আগেই এসেছে।)"
+          },
+          {
+            "en": "Three different images, then, are kept apart: a splitting from above, a cracking underfoot, and the collapse of what is heaviest and most fixed. Mountains, which the eye takes as the very image of what stays put, are here the ones that come down. The verse leaves the reader to weigh what kind of word could bring the steadiest things in creation that close to ruin. The commentators, in different words, agree on what the grammar gives: it nearly happened, and did not.",
+            "bn": "তিনটি আলাদা ছবি তাই আলাদাই থাকে: উপর থেকে ফেটে পড়া, পায়ের নিচে চিড় ধরা, আর সবচেয়ে ভারী ও অটল জিনিসটির ধসে পড়া। চোখে যে পাহাড়কে মনে হয় স্থিরতার প্রতীক, এখানে সেই পাহাড়ই ভেঙে পড়ছে। কেমন কথা হলে সৃষ্টির সবচেয়ে মজবুত জিনিসগুলো ধ্বংসের এত কাছে পৌঁছে যায়, তা পাঠকের ভেবে দেখার জন্য রেখে দেওয়া হয়েছে। তাফসীরকারদের শব্দ ভিন্ন, তবে ব্যাকরণ যে দুটি সত্য দেয়, তাতে সবাই একমত: ঘটনাটা ঘটার উপক্রম হয়েছিল, আর ঘটেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word Hadd and Its Echo",
+          "bn": "হাদ্দ শব্দ ও তার প্রতিধ্বনি"
+        },
+        "p": [
+          {
+            "en": "The last word, hadda, is where al-Qurtubi lingers. His report from Ibn Abbas (RA), demolition, comes with an explanation that adds sound to the meaning: they fall with a violent noise. Then come the lexicographers. Shamir, from Ahmad ibn Ghiyath al-Marwazi: al-hadd is demolition, and al-hadda is the ground sinking. Al-Layth, as al-Harawi relays him: severe demolition, like a wall brought down all at once, and the Arabs say hadda-ni al-amr, the matter broke me. Al-Jawhari: hadda al-bina', he broke and shook the building; haddat-hu al-musiba, the calamity weakened his pillar; inhadda al-jabal, the mountain broke.",
+            "bn": "শেষ শব্দ হাদ্দা নিয়ে কুরতুবী অনেকক্ষণ থামেন। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন, হাদ্দা মানে ধসে পড়া। সঙ্গের ব্যাখ্যায় অর্থের সঙ্গে আওয়াজও যুক্ত হয়: প্রচণ্ড শব্দ করে ভেঙে পড়া। তারপর আসেন অভিধানবিদেরা। শামির, আহমাদ ইবন গিয়াস আল-মারওয়াযী থেকে: আল-হাদ্দ মানে ভেঙে ফেলা, আর আল-হাদ্দা মানে মাটি দেবে যাওয়া। লাইস, হারাভীর বর্ণনায়: প্রচণ্ড ভাঙন, যেমন দেয়াল এক ধাক্কায় ধসে পড়ে। আরবরা বলে হাদ্দানিল আমর, ব্যাপারটা আমাকে ভেঙে দিল। জাওহারীর ভাষায় হাদ্দাল বিনা মানে দালান ভেঙে নড়বড়ে করে দেওয়া। হাদ্দাতহুল মুসীবা, বিপদ তার খুঁটি দুর্বল করে দিল। আর ইনহাদ্দাল জাবাল, পাহাড় ভেঙে পড়ল।"
+          },
+          {
+            "en": "Two of them carry the word into human character. Al-Asma'i says al-hadd is a weak man: a man warning another says, I am no hadd, meaning no weakling. Ibn al-A'rabi reports the opposite: al-hadd among men is the generous and noble, and it is the cowardly weakling who is al-hidd, with a kasra, and he cites a line of poetry in which warriors are praised as no weaklings in war. Al-Qurtubi then returns to sound. Al-hadda is the crash of a falling wall, and al-had is a roar the people of the coast hear coming from the sea, booming in the ground, from which an earthquake sometimes follows.",
+            "bn": "দুজন অভিধানবিদ শব্দটাকে মানুষের চরিত্রেও টেনে আনেন। আসমাঈ বলেন, আল-হাদ্দ মানে দুর্বল লোক। তাই কাউকে হুঁশিয়ার করতে গিয়ে লোকে বলে, আমি হাদ্দ নই, মানে দুর্বল নই। ইবনুল আ'রাবী বলেন উল্টো কথা: পুরুষদের মধ্যে আল-হাদ্দ হলো দানশীল, সম্মানিত মানুষ। ভীরু দুর্বল লোককে বলা হয় আল-হিদ্দ, কাসরা দিয়ে। প্রমাণে তিনি কবিতার একটি পঙ্‌ক্তি আনেন, যেখানে যোদ্ধাদের প্রশংসা করা হয়েছে এই বলে যে যুদ্ধে তারা দুর্বল নয়। এরপর কুরতুবী আবার আওয়াজের কথায় ফেরেন। আল-হাদ্দা হলো দেয়াল ধসে পড়ার শব্দ। আর আল-হাদ হলো এক গর্জন, যা উপকূলের মানুষ সাগরের দিক থেকে আসতে শোনে। মাটির ভেতর গমগম করে, আর কখনো কখনো তার পরেই ভূমিকম্প হয়।"
+          },
+          {
+            "en": "On grammar, al-Qurtubi gives two views. An-Nahhas takes hadda as a verbal noun, because takhirru, they fall, carries the sense of tuhaddu, they are demolished; others take it as a state, mahduda, demolished. Al-Qurtubi also notes that the word occurs in a supplication for refuge, which he introduces only as 'in the hadith', naming no collection and giving no grading. It could not be confirmed on a page fetched for this verse, so this reading mentions it and does not quote it.",
+            "bn": "ব্যাকরণ নিয়ে কুরতুবী দুটি মত দেন। নাহহাসের মতে হাদ্দা ক্রিয়াবাচক বিশেষ্য, কারণ তাখিররু, পড়ে যায়, কথাটার মধ্যেই আছে তুহাদ্দু, ধসিয়ে দেওয়া হয়, এর অর্থ। অন্যদের মতে এটি অবস্থাবাচক, মাহদূদা, অর্থাৎ ধসে পড়া অবস্থায়। কুরতুবী আরও জানান, শব্দটি আশ্রয় চাওয়ার এক দোয়ায় এসেছে। তিনি শুধু 'হাদীসে আছে' বলে তা আনেন, কোনো সংকলনের নাম বা মান উল্লেখ করেন না। এ আয়াতের জন্য খুঁজে দেখা কোনো পাতায় দোয়াটি নিশ্চিত করা যায়নি। তাই এখানে শুধু তার উল্লেখ থাকল, উদ্ধৃতি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prompting the Dying",
+          "bn": "মৃত্যুপথযাত্রীকে কালিমা মনে করানো"
+        },
+        "p": [
+          {
+            "en": "The report of Ibn Abbas (RA) through 'Ali ibn Abi Talha, carried by at-Tabari and Ibn Kathir, ends with a hope for the people of tawhid that 19:91 has already noted. In at-Tabari's chain it then goes further, to words raised to the Prophet ﷺ on prompting the dying with the testimony of tawhid and on that testimony's weight in the Balance. At-Tabari gives it no grading. Ibn Kathir, after quoting it, says only that this is how Ibn Jarir narrated it, and that the hadith of the card, al-bitaqa, bears witness to it. This reading mentions it and does not quote it.",
+            "bn": "আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর যে বর্ণনা তাবারী ও ইবন কাসীর দুজনেই এনেছেন, তার শেষে তাওহীদপন্থীদের জন্য একটি আশার কথা আছে। সেটা ১৯:৯১ আয়াতের আলোচনায় এসে গেছে। তাবারীর সনদে বর্ণনাটি এরপর আরও এগোয়। নবী ﷺ-এর নামে কিছু কথা আসে: মৃত্যুপথযাত্রীকে তাওহীদের সাক্ষ্য মনে করিয়ে দেওয়া নিয়ে, আর মীযানে সেই সাক্ষ্যের ওজন নিয়ে। তাবারী এর কোনো মান উল্লেখ করেন না। ইবন কাসীর তা উদ্ধৃত করে শুধু বলেন, ইবন জারীর এভাবেই বর্ণনা করেছেন, আর বিতাকা বা কার্ডের হাদীস এর পক্ষে সাক্ষ্য দেয়। তাই এখানে শুধু এর উল্লেখ থাকল, উদ্ধৃতি নয়।"
+          },
+          {
+            "en": "One part of that topic stands in a sound collection on its own. Sahih Muslim (916) has it in these words: \"Abu Sa'id al-Khudri reported Allah's Messenger (ﷺ) as saying: Exhort to recite 'There is no god but Allah' to those of you who are dying.\" Muslim gives it no grading beyond placing it in his Sahih. It is a general narration, not attached to this verse by the commentators consulted; it is quoted here only because at-Tabari's report raises its topic, and this is where that topic has a sound footing.",
+            "bn": "ওই প্রসঙ্গের একটি অংশ অবশ্য আলাদাভাবে একটি সহীহ সংকলনে আছে। সহীহ মুসলিমে (৯১৬) আবু সাঈদ খুদরী (রাঃ) থেকে বর্ণিত, রাসূলুল্লাহ ﷺ বলেছেন: \"তোমাদের মধ্যে যারা মৃত্যুর মুখে, তাদের 'লা ইলাহা ইল্লাল্লাহ' পড়তে উৎসাহ দাও।\" (আমাদের অনুবাদ) মুসলিম একে নিজের সহীহতে স্থান দেওয়া ছাড়া আর কোনো মান উল্লেখ করেননি। এটি সাধারণ বর্ণনা, যেসব তাফসীর দেখা হয়েছে সেগুলো একে এ আয়াতের সঙ্গে জোড়েনি। এখানে আনা হলো শুধু এ কারণে যে তাবারীর বর্ণনা প্রসঙ্গটা তোলে, আর সেই প্রসঙ্গের নির্ভরযোগ্য ভিত্তি এখানেই পাওয়া যায়।"
+          },
+          {
+            "en": "Set beside the verse, this reading offers a contrast of its own. The same creation that nearly breaks at the false sentence is founded, in Ibn Kathir's words already given at 19:91, upon the true one: that there is no god but He. And the true sentence is the one the Prophet ﷺ asked to be placed on the tongue of the dying. One sentence about Allah brings the mountains to the edge of falling; the other is the last thing a believer is helped to say.",
+            "bn": "আয়াতের পাশে রাখলে এখানে একটা বৈপরীত্য চোখে পড়ে, যা আমাদের নিজস্ব ভাবনা। যে সৃষ্টিজগৎ মিথ্যা কথায় প্রায় ভেঙে পড়ে, ইবন কাসীরের ভাষায় (১৯:৯১ আয়াতে যা এসেছে) সেই সৃষ্টির ভিতই সত্য কথার উপর: তিনি ছাড়া কোনো ইলাহ নেই। আর এই সত্য কথাটিই নবী ﷺ চেয়েছেন মৃত্যুপথযাত্রীর মুখে তুলে দিতে। আল্লাহকে নিয়ে একটি কথা পাহাড়কে ধসের কিনারায় নিয়ে যায়। অন্যটি এমন কথা, যা জীবনের শেষ মুহূর্তে মুমিনকে বলতে সাহায্য করা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angered, Yet Still Invited",
+          "bn": "ক্রোধের পরেও তওবার ডাক"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd, in at-Tabari, reads the mountains' fall as anger for Allah, and then turns at once to mercy. Those who made this claim, he says, the ones whose saying angered the heavens, the earth and the mountains, Allah still called to repentance. He cites the verses of al-Ma'ida: they have disbelieved who say that Allah is the third of three, and there is no god but One God (5:73), and on to: will they not turn to Allah and seek His forgiveness? And Allah is Forgiving, Merciful (5:74).",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ পাহাড়ের ধসে পড়াকে আল্লাহর জন্য ক্রোধ হিসেবে দেখেন, আর সঙ্গে সঙ্গেই রহমতের দিকে ফেরেন। তিনি বলেন, যাদের কথায় আকাশ, পৃথিবী আর পাহাড় ক্রুদ্ধ হয়েছিল, তাদেরকেও আল্লাহ তওবার দিকে ডেকেছেন। প্রমাণে তিনি সূরা মায়িদার আয়াত আনেন: যারা বলে আল্লাহ তিনজনের একজন, তারা কুফরি করেছে, অথচ এক ইলাহ ছাড়া কোনো ইলাহ নেই (৫:৭৩)। তারপর পরের আয়াত পর্যন্ত: তারা কি আল্লাহর দিকে ফিরে আসবে না, তাঁর কাছে ক্ষমা চাইবে না? আল্লাহ তো ক্ষমাশীল, পরম দয়ালু (৫:৭৪)।"
+          },
+          {
+            "en": "The gravest saying the passage knows is met in this verse with creation's near-collapse, and in al-Ma'ida with a question that is also an invitation: will they not turn? The anger is real and the door is real, and in Ibn Zayd's reading neither cancels the other. His point is not that the saying is light. It is that the One the saying is about still calls its speakers back.",
+            "bn": "এই ক্রমটা নিয়ে একটু থামা দরকার। এ অংশে সবচেয়ে গুরুতর যে কথা, তার জবাবে এই আয়াতে আসে সৃষ্টিজগতের প্রায় ভেঙে পড়া। আর সূরা মায়িদায় আসে এমন এক প্রশ্ন, যা আসলে আমন্ত্রণ: তারা কি ফিরে আসবে না? ক্রোধও সত্য, দরজাও সত্য। ইবন যায়দের পাঠে একটি অন্যটিকে বাতিল করে না। কথাটা হালকা, এমন দাবি তিনি করেন না। তাঁর কথা হলো, যাঁর সম্পর্কে কথাটা বলা হয়েছে, তিনিই বক্তাদের ফিরে আসতে ডাকেন।"
+          },
+          {
+            "en": "A further echo is this reading's own observation, not any commentator's. The same opening, takadu as-samawatu yatafattarna, returns in 42:5, where the heavens almost split from above them, and that verse goes on to the angels glorifying their Lord and asking forgiveness for those on earth, ending: surely Allah is the Forgiving, the Merciful. And 17:44, which Ma'arif al-Qur'an links to this passage, ends: He is ever Forbearing, Forgiving. In both places, creation's awe at His majesty sits beside His forgiveness.",
+            "bn": "আরেকটি প্রতিধ্বনি আমাদের নিজস্ব পর্যবেক্ষণ, কোনো তাফসীরকারের কথা নয়। একই শুরু, তাকাদুস সামাওয়াতু ইয়াতাফাত্তারনা, আবার আসে ৪২:৫ আয়াতে। সেখানে আকাশ উপর থেকে ফেটে পড়ার উপক্রম হয়। তারপর আয়াতটি ফেরেশতাদের কথা বলে, যারা রবের প্রশংসাসহ তাসবীহ পড়ে আর পৃথিবীবাসীর জন্য ক্ষমা চায়। শেষ হয়: জেনে রাখো, আল্লাহই ক্ষমাশীল, পরম দয়ালু। আর ১৭:৪৪, যাকে মাআরিফুল কুরআন এ অংশের সঙ্গে জোড়ে, শেষ হয় এভাবে: তিনি সহনশীল, ক্ষমাশীল। দুই জায়গাতেই তাঁর মহিমার সামনে সৃষ্টির ভয়ের পাশে রাখা আছে তাঁর ক্ষমা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Left at the Margin",
+          "bn": "প্রান্তে রেখে দেওয়া বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "The commentators also carry reports that go beyond what the verse says. At-Tabari, through Mujahid, has it mentioned that Ka'b used to speak of the angels' anger and the Fire blazing up when the saying was made. Al-Qurtubi gives an unnamed man of ash-Sham, met in the mosque at Mina and relayed by Ghalib ibn 'Ajrad, on the earth and its trees, and joins to it reports from Ibn Abbas and Ka'b about thorns and a parched earth. None of these is from the Prophet ﷺ, and the verse itself says none of it. This reading notes them and builds nothing on them.",
+            "bn": "তাফসীরকারেরা এমন কিছু বর্ণনাও এনেছেন, যা আয়াতের কথার বাইরে যায়। তাবারী মুজাহিদের সূত্রে আনেন, কা'ব নাকি বলতেন, কথাটা যখন বলা হলো তখন ফেরেশতারা ক্রুদ্ধ হলেন আর জাহান্নাম জ্বলে উঠল। কুরতুবী আনেন শামের এক অজ্ঞাতনামা লোকের কথা, মিনার মসজিদে যার সঙ্গে দেখা, গালিব ইবন আজরাদের মাধ্যমে বর্ণিত। কথাটা পৃথিবী আর তার গাছপালা নিয়ে। তার সঙ্গে তিনি জোড়েন ইবন আব্বাস ও কা'ব থেকে কাঁটা আর শুকিয়ে যাওয়া মাটি নিয়ে কিছু বর্ণনা। এর কোনোটিই নবী ﷺ থেকে নয়, আর আয়াত নিজে এসবের কিছুই বলে না। আমরা শুধু এগুলোর উল্লেখ করলাম, এর উপর কিছু দাঁড় করাচ্ছি না।"
+          },
+          {
+            "en": "One plain sentence is also owed here. The verse describes what the text describes, the gravity of a saying about Allah, and it licenses nothing against any living person or community: no insult, no harm and no withholding of any right. 19:91 sets this out at length. The point here is only that a verse about reverence cannot be turned into a warrant for contempt, and that its weight falls first on the reader's own tongue.",
+            "bn": "এখানে একটি কথা সোজাসুজি বলে রাখা দরকার। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে: আল্লাহকে নিয়ে বলা এক কথার গুরুত্ব। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। গালি নয়, ক্ষতি নয়, কারও কোনো হক আটকে রাখা নয়। ১৯:৯১ আয়াতের আলোচনায় কথাটা বিস্তারিত এসেছে। এখানে শুধু এটুকু: ভক্তির আয়াতকে তাচ্ছিল্যের সনদ বানানো যায় না। এর ভার সবার আগে পড়ে পাঠকের নিজের জিহ্বার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing the Crash Before Speaking",
+          "bn": "কথা বলার আগে ধসের শব্দ শোনা"
+        },
+        "p": [
+          {
+            "en": "Kada, the verb behind takadu, speaks of nearness without arrival. The heavens did not split, the earth did not open, the mountains are still standing. The verse itself presents that nearness as the measure of how grave the saying is, so their standing is no sign that the saying was light. This reading takes it, rather, as a sign of Him who holds His creation in place, and holds the speakers within it, with time to turn, as Ibn Zayd's verses from al-Ma'ida invite them to.",
+            "bn": "তাকাদু-র মূল ক্রিয়া কাদা এমন এক ক্রিয়া, যা কাছে পৌঁছানোর কথা বলে, পৌঁছে যাওয়ার কথা নয়। আকাশ ফেটে যায়নি, মাটি দু'ভাগ হয়নি, পাহাড় আজও দাঁড়িয়ে। আয়াত নিজেই এই 'প্রায়'-কে কথাটার ভয়াবহতার মাপকাঠি বানিয়েছে। কাজেই এসব টিকে আছে বলে কথাটা হালকা ছিল, তা নয়। আমরা বরং একে দেখি তাঁর নিদর্শন হিসেবে, যিনি সৃষ্টিকে জায়গামতো ধরে রেখেছেন, আর বক্তাদেরও তার ভেতরে রেখেছেন, ফিরে আসার সময় দিয়ে। ইবন যায়দ সূরা মায়িদার যে আয়াত আনেন, সেখানে সেই ফিরে আসারই ডাক।"
+          },
+          {
+            "en": "For a believer the verse turns inward. Hadda, in the lexicographers' account, is the crash of a wall coming down and the roar from the sea that the coast hears before the ground shakes. Words about Allah carry that kind of weight whether or not the speaker hears it. The verse asks for ears that hear it before the tongue moves, a tongue kept for the true sentence, and, where a wrong word about Him has slipped out, the quick return that 5:74 holds open.",
+            "bn": "মুমিনের জন্য আয়াতটা ভেতরের দিকে ফেরে। অভিধানবিদদের বর্ণনায় হাদ্দা হলো ধসে পড়া দেয়ালের শব্দ, আর সাগর থেকে আসা সেই গর্জন, মাটি কাঁপার আগে উপকূলের মানুষ যা শুনতে পায়। আল্লাহকে নিয়ে বলা কথার ভারও এমনই, বক্তা তা শুনুক বা না শুনুক। আয়াত চায় এমন কান, যা জিহ্বা নড়ার আগেই সেই শব্দ শোনে। চায় এমন জিহ্বা, যা সত্য কথার জন্য সংরক্ষিত। আর তাঁকে নিয়ে কোনো ভুল কথা মুখ ফসকে বেরিয়ে গেলে চায় দ্রুত ফিরে আসা, যার দরজা ৫:৭৪ আয়াত খোলা রেখেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "19:91": {
     "sections": [
       {
