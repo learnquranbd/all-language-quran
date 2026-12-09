@@ -1179,6 +1179,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "41:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Thamud, Named Second",
+          "bn": "দ্বিতীয় নামটি সামূদ"
+        },
+        "p": [
+          {
+            "en": "Two peoples were named together in 41:13, where the Prophet ﷺ is told to warn those who turn away of a sa'iqa like theirs. 'Ad were taken up first, in 41:15 and 41:16, under fa-amma 'Adun, as for 'Ad. Now the second name returns with the matching particle: wa-amma Thamudu, and as for Thamud. The verse is short, fourteen Arabic words, and it moves in four steps: We guided them; they preferred blindness; the sa'iqa seized them; all for what they used to earn.",
+            "bn": "৪১:১৩ আয়াতে দুটি জাতির নাম একসঙ্গে এসেছিল। সেখানে নবী ﷺ-কে বলা হয়, যারা মুখ ফিরিয়ে নেয় তাদের ওই দুই জাতির মতো সা‘ইকার ভয় দেখাতে। ‘আদের কথা আগে বলা হয়ে গেছে, ৪১:১৫ ও ৪১:১৬ আয়াতে, ফাআম্মা ‘আদুন দিয়ে শুরু করে: আর ‘আদের ব্যাপার হলো। এবার দ্বিতীয় নামটি ফিরে আসে সেই একই জোড়া অব্যয় নিয়ে: ওয়া আম্মা সামূদু, আর সামূদের ব্যাপার হলো। আয়াতটি ছোট, আরবিতে চৌদ্দটি শব্দ। এগোয় চারটি ধাপে। আমি তাদের পথ দেখালাম। তারা অন্ধত্ব পছন্দ করল। সা‘ইকা তাদের পাকড়াও করল। আর সবই তাদের কামাইয়ের কারণে।"
+          },
+          {
+            "en": "As-Sa'di says who they were: the well-known tribe who lived in al-Hijr and the country around it, to whom Allah sent Salih (AS) to call them to the tawhid of their Lord and to forbid them shirk. Allah gave them the she-camel as a great sign. She had her turn at the water and they had theirs, each on a known day; on her day they drank her milk, and on theirs they drank the water. They spent nothing on her, for she grazed on Allah's earth. The Muyassar names them simply as the people of Salih.",
+            "bn": "তারা কারা, সা'দী তা জানান। সামূদ সেই পরিচিত গোত্র, যারা হিজর ও তার আশপাশের এলাকায় থাকত। আল্লাহ তাদের কাছে সালিহ (আঃ)-কে পাঠিয়েছিলেন। তিনি তাদের ডাকতেন রবের তাওহীদের দিকে, আর শিরক করতে নিষেধ করতেন। আল্লাহ তাদের দিয়েছিলেন উটনী, এক মহা নিদর্শন। পানির পালা ভাগ করা ছিল, নির্দিষ্ট দিনে উটনীর পালা, আরেক দিনে তাদের। উটনীর দিনে তারা তার দুধ পান করত, নিজেদের দিনে পানি। তার জন্য তাদের কিছুই খরচ করতে হতো না, সে আল্লাহর জমিনে চরে খেত। মুয়াসসার শুধু এটুকু বলে: সামূদ, সালিহের কওম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Clear, Called, Pointed",
+          "bn": "স্পষ্ট করা, ডাকা, চেনানো"
+        },
+        "p": [
+          {
+            "en": "Fa-hadaynahum: so We guided them. Ibn Kathir gathers the early glosses in a single line: Ibn 'Abbas, Abu l-'Aliyah, Sa'id ibn Jubayr, Qatada, as-Suddi and Ibn Zayd all said bayyanna lahum, We made it clear to them. Ath-Thawri, he adds, said da'awnahum, We called them. Al-Baghawi gives that same 'We called them' from Mujahid, and from Ibn 'Abbas, We made clear to them the way of guidance. A further reading he introduces with 'it is said': We pointed them to good and to evil, like the verse 'We guided him to the way' (76:3).",
+            "bn": "ফাহাদাইনাহুম: আমি তাদের পথ দেখিয়েছিলাম। প্রথম যুগের ব্যাখ্যাগুলো ইবন কাসীর এক বাক্যে জড়ো করেন। ইবন আব্বাস, আবুল আলিয়া, সাঈদ ইবন জুবাইর, কাতাদা, সুদ্দী ও ইবন যায়দ সবাই বলেছেন: বাইয়ান্না লাহুম, আমি তাদের কাছে স্পষ্ট করে দিয়েছিলাম। তিনি আরও জানান, সাওরীর ব্যাখ্যা ছিল দা‘আওনাহুম, আমি তাদের ডেকেছিলাম। বাগাভী ‘ডেকেছিলাম’ অর্থটি আনেন মুজাহিদের নামে। ইবন আব্বাসের নামে আনেন: আমি তাদের সামনে হিদায়াতের পথ স্পষ্ট করেছিলাম। আরেকটি ব্যাখ্যা তিনি আনেন ‘বলা হয়’ বলে: আমি তাদের ভালো ও মন্দ চিনিয়ে দিয়েছিলাম। যেমন অন্য আয়াতে আছে: আমি তাকে পথ দেখিয়ে দিয়েছি (৭৬:৩)।"
+          },
+          {
+            "en": "At-Tabari's own gloss is fuller: We made clear to them the way of truth and the road of right conduct, the same words the Muyassar uses. He then gives the early authorities with their chains. Ibn 'Abbas, through 'Ali ibn Abi Talhah, says: We made it clear to them. Qatada, in one report, says: We made clear to them the way of good and of evil; as-Suddi says: We made it clear to them. Ibn Zayd spells it out in three steps: We taught them guidance and misguidance, forbade them to follow misguidance, and commanded them to follow guidance.",
+            "bn": "তাবারী নিজের ভাষায় আরেকটু খুলে বলেন: আমি তাদের সামনে সত্যের পথ আর সঠিক চলার রাস্তা স্পষ্ট করে দিয়েছিলাম। মুয়াসসারেও ঠিক এই কথাগুলো আছে। এরপর তিনি সনদসহ প্রথম যুগের মনীষীদের কথা আনেন। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস বলেন: আমি তাদের কাছে স্পষ্ট করেছিলাম। কাতাদার একটি বর্ণনায় আছে: আমি তাদের সামনে ভালো ও মন্দের পথ স্পষ্ট করেছিলাম। সুদ্দীও বলেন: স্পষ্ট করেছিলাম। ইবন যায়দ ব্যাপারটা তিনটি ধাপে ভেঙে বলেন। আমি তাদের হিদায়াত ও গোমরাহি দুটোই জানিয়েছিলাম। গোমরাহির পেছনে চলতে নিষেধ করেছিলাম। আর হিদায়াতের পথে চলতে আদেশ করেছিলাম।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same from Ibn 'Abbas and others: We made clear to them guidance and misguidance. Through a second chain, at-Tabari carries a report from Ibn 'Abbas with a different emphasis: Allah sent messengers to them with the guidance, and they preferred blindness over guidance. The plural is worth noticing. At-Tabari, on the last words of the verse, speaks of their denying His messengers, and the Muyassar does the same, while 41:14 had described the messengers coming to them from before them and from behind them.",
+            "bn": "কুরতুবীও ইবন আব্বাস ও অন্যদের সূত্রে একই কথা আনেন: আমি তাদের সামনে হিদায়াত ও গোমরাহি স্পষ্ট করেছিলাম। তাবারী আরেকটি সনদে ইবন আব্বাসের এমন এক বর্ণনা আনেন, যার জোর একটু অন্য জায়গায়। আল্লাহ তাদের কাছে হিদায়াত দিয়ে রাসূলদের পাঠিয়েছিলেন, আর তারা হিদায়াতের চেয়ে অন্ধত্বকে বেশি পছন্দ করেছিল। বহুবচনটা খেয়াল করার মতো। আয়াতের শেষ অংশের ব্যাখ্যায় তাবারী বলেন তাঁর রাসূলদের মিথ্যা বলার কথা, মুয়াসসারও তাই বলে। আর ৪১:১৪ আয়াত আগেই জানিয়েছিল, রাসূলরা তাদের কাছে এসেছিলেন সামনে থেকে, পেছন থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sign Seen by All",
+          "bn": "সবার চোখে দেখা নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "Every destroyed nation had been shown the way, so why does this verse attach guidance to Thamud in particular? As-Sa'di takes up the question himself. All the nations that were destroyed, he says, had the proof established against them and had received clear explanation. Thamud are named here because their sign was dazzling, seen by their young and their old, their men and their women: a sign that could be seen with the eyes. For that reason Allah singled them out with added explanation and guidance.",
+            "bn": "ধ্বংস হওয়া প্রতিটি জাতিকেই তো পথ দেখানো হয়েছিল। তাহলে এ আয়াত বিশেষ করে সামূদের সঙ্গে হিদায়াতের কথা জুড়ল কেন? প্রশ্নটা সা'দী নিজেই তোলেন। তাঁর কথায়, যত জাতি ধ্বংস হয়েছে, সবার বিরুদ্ধেই প্রমাণ প্রতিষ্ঠিত হয়েছিল, সবাই স্পষ্ট বর্ণনা পেয়েছিল। তবু এখানে আলাদা করে সামূদের নাম আসার কারণ তাদের নিদর্শন। সেটা ছিল চোখ ধাঁধানো, তাদের ছোট-বড়, নারী-পুরুষ সবাই তা দেখেছিল। নিদর্শনটা ছিল চোখে দেখার জিনিস। এ কারণেই আল্লাহ বাড়তি বর্ণনা ও হিদায়াত দিয়ে তাদের আলাদা করেছেন।"
+          },
+          {
+            "en": "Ibn Kathir names the means. We showed them, he writes, made it clear to them and set the truth out plainly for them on the tongue of their prophet Salih (AS); but they opposed him, denied him and hamstrung the she-camel of Allah, which He had made a sign and a token of their prophet's truthfulness. At-Tabari, while discussing how the name Thamud is read, quotes in passing another verse that calls the camel a visible sign (17:59). The guidance came, then, by two routes at once: a messenger's words, and a sign set before the eyes.",
+            "bn": "কোন পথে সেই হিদায়াত এসেছিল, ইবন কাসীর তা বলেন। আমি তাদের দেখিয়েছিলাম, স্পষ্ট করেছিলাম, তাদের নবী সালিহ (আঃ)-এর মুখ দিয়ে সত্যকে খোলাখুলি তুলে ধরেছিলাম। কিন্তু তারা তাঁর বিরোধিতা করল, তাঁকে মিথ্যাবাদী বলল, আর আল্লাহর উটনীর পায়ের রগ কেটে দিল। অথচ আল্লাহ সেই উটনীকে বানিয়েছিলেন তাদের নবীর সত্যবাদিতার নিদর্শন ও আলামত। সামূদ নামটি কীভাবে পড়া হয়, সে আলোচনায় তাবারী প্রসঙ্গক্রমে আরেকটি আয়াত উদ্ধৃত করেন, যেখানে উটনীকে বলা হয়েছে চোখে দেখার মতো নিদর্শন (১৭:৫৯)। তাহলে হিদায়াত এসেছিল একসঙ্গে দুই পথে: রাসূলের মুখের কথায়, আর চোখের সামনে রাখা নিদর্শনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guidance That Was Refused",
+          "bn": "যে হিদায়াত ফিরিয়ে দেওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di names the kind of guidance meant: hidayat bayan, the guidance of explanation. The glosses gathered above point the same way: a road was made plain, a call was made, good and evil were told apart. Then the next word of the verse reports a people turning away from what they had been shown, and the fa that joins the clauses fixes the order. The showing came first, and the preferring followed it. Whatever Thamud did with the road, it had not been hidden from them.",
+            "bn": "এখানে কোন হিদায়াতের কথা, সা'দী তার নাম দেন: হিদায়াতে বায়ান, অর্থাৎ বুঝিয়ে দেওয়ার হিদায়াত। ওপরের ব্যাখ্যাগুলোও একই দিকে ইশারা করে। পথ স্পষ্ট করা হয়েছিল, ডাক দেওয়া হয়েছিল, ভালো আর মন্দ আলাদা করে চেনানো হয়েছিল। তারপর আয়াতের ঠিক পরের শব্দটি জানায়, যা দেখানো হয়েছিল তা থেকে তারা মুখ ফিরিয়ে নিল। দুই অংশের মাঝের ‘ফা’ ক্রমটা বেঁধে দেয়। আগে দেখানো, তারপর অন্য কিছুকে বেশি পছন্দ করা। পথ নিয়ে সামূদ যা-ই করুক, পথটা তাদের কাছে গোপন ছিল না।"
+          },
+          {
+            "en": "At-Tabari relays that Ibn Zayd, on the words they preferred blindness, recited 6:108 and 35:8, verses about deeds being made to seem fair, and commented that Thamud's ugly deed was made to seem fair to them. As-Sa'di says they preferred blindness out of their own wrongdoing and evil, and he ends the verse with: not as a wrong from Allah to them. How Allah's will and a people's choice meet is a question theologians have argued at length. The verse states the showing, the preference and the punishment for what was earned, and these commentators leave it there.",
+            "bn": "তাবারী জানান, ‘তারা অন্ধত্ব পছন্দ করল’ কথাটির ব্যাখ্যায় ইবন যায়দ ৬:১০৮ ও ৩৫:৮ আয়াত পড়েছিলেন। দুটোতেই আছে আমলকে সুন্দর করে দেখানোর কথা। ইবন যায়দের নিজের মন্তব্য: সামূদের কাছে তাদের কুৎসিত আমলকে সুন্দর করে দেখানো হয়েছিল। অন্যদিকে সা'দী বলেন, তারা অন্ধত্ব পছন্দ করেছিল নিজেদের জুলুম আর মন্দ স্বভাবের কারণে। আয়াতের শেষে তিনি জুড়ে দেন: এটা আল্লাহর পক্ষ থেকে তাদের ওপর কোনো জুলুম ছিল না। আল্লাহর ইচ্ছা আর মানুষের বেছে নেওয়া কোথায় মেলে, এ নিয়ে আকীদার আলেমরা দীর্ঘ বিতর্ক করেছেন। আয়াতটি বলে দেখানোর কথা, পছন্দের কথা, আর কামাইয়ের বদলে শাস্তির কথা। এই তাফসীরকারেরা সেখানেই থামেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blindness Held Dearer",
+          "bn": "অন্ধত্বকেই বেশি আপন করা"
+        },
+        "p": [
+          {
+            "en": "Fa-stahabbu al-'ama 'ala al-huda: but they preferred blindness over guidance. The verb is built on hubb, love, and the commentators gloss it with a plainer word, ikhtaru, they chose. Al-Qurtubi and al-Baghawi both read it as choosing disbelief over faith. The Muyassar keeps the verse's own terms: they chose blindness over guidance. As-Sa'di unpacks both sides of the comparison: the blindness is disbelief and misguidance, and the guidance is knowledge and faith.",
+            "bn": "ফাসতাহাব্বুল ‘আমা ‘আলাল হুদা: কিন্তু তারা হিদায়াতের চেয়ে অন্ধত্বকে বেশি পছন্দ করল। ক্রিয়াটির ভিত্তি হুব্ব, মানে ভালোবাসা। তাফসীরকারেরা এর ব্যাখ্যা দেন আরও সহজ শব্দে: ইখতারূ, তারা বেছে নিল। কুরতুবী ও বাগাভী দুজনেই বলেন, তারা ঈমানের বদলে কুফর বেছে নিয়েছিল। মুয়াসসার আয়াতের নিজের শব্দই রাখে: তারা হিদায়াতের বদলে অন্ধত্ব বেছে নিল। সা'দী তুলনার দুই দিকই খুলে বলেন। অন্ধত্ব মানে কুফর ও গোমরাহি, আর হিদায়াত মানে ইলম ও ঈমান।"
+          },
+          {
+            "en": "Others name the blindness differently. Abu l-'Aliyah, in al-Qurtubi, says they chose blindness over clear explanation, setting 'ama against bayan, from the same root as the bayyanna of the early glosses. As-Suddi appears in both sources: in al-Qurtubi he says they chose disobedience over obedience, and in at-Tabari, misguidance and blindness over guidance. Ibn Zayd, in at-Tabari, says misguidance over guidance. Qatada's second report there joins the two halves of the clause: We made it clear to them, and they preferred blindness over guidance.",
+            "bn": "অন্ধত্বের নাম অন্যরা অন্যভাবে দেন। কুরতুবীতে আবুল আলিয়ার কথা: তারা স্পষ্ট বর্ণনার বদলে অন্ধত্ব বেছে নিয়েছিল। এখানে ‘আমার বিপরীতে তিনি রাখেন বায়ান। প্রথম যুগের ব্যাখ্যায় হাদাইনা বোঝাতে যে বাইয়ান্না এসেছিল, শব্দটি সেই ধাতুরই। সুদ্দীর কথা দুই কিতাবেই আছে। কুরতুবীতে তিনি বলেন, তারা আনুগত্যের বদলে নাফরমানি বেছে নিয়েছিল। তাবারীতে বলেন, হিদায়াতের বদলে গোমরাহি আর অন্ধত্ব। তাবারীতে ইবন যায়দের কথাও আছে: হিদায়াতের বদলে গোমরাহি। সেখানে কাতাদার দ্বিতীয় বর্ণনা বাক্যের দুই অংশকে জুড়ে দেয়: আমি তাদের কাছে স্পষ্ট করেছিলাম, আর তারা হিদায়াতের চেয়ে অন্ধত্বকে বেশি পছন্দ করল।"
+          },
+          {
+            "en": "At-Tabari's own wording ties the verse together. They chose blindness over the explanation I had made plain to them and the guidance I had made known to them, he writes, by taking the road of error instead; and what had been made plain was the tawhid of Allah. The people of interpretation, he adds, said much the same. Read side by side, the glosses describe a choice made by people who could see: disbelief over faith, disobedience over obedience, error over a road already shown. That is why the verse can call it a preference.",
+            "bn": "তাবারী নিজের ভাষায় পুরো বাক্যটা এক সুতোয় গাঁথেন। আমি তাদের সামনে যা স্পষ্ট করেছিলাম, যে হিদায়াত চিনিয়েছিলাম, তার বদলে তারা অন্ধত্ব বেছে নিল। আর তা করল হিদায়াত ছেড়ে গোমরাহির পথ ধরে। কী স্পষ্ট করা হয়েছিল, সেটাও তিনি বলেন: আল্লাহর তাওহীদ। তাঁর কথায়, তাফসীরের আলেমরাও প্রায় এ কথাই বলেছেন। ব্যাখ্যাগুলো পাশাপাশি রাখলে দেখা যায়, এ এমন মানুষের বাছাই, যাদের দেখার ক্ষমতা ছিল। ঈমানের বদলে কুফর, আনুগত্যের বদলে নাফরমানি, দেখানো পথের বদলে ভুল পথ। এ জন্যই আয়াত একে পছন্দ বলতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thamudu, Thamudun or Thamuda",
+          "bn": "সামূদু, সামূদুন না সামূদা"
+        },
+        "p": [
+          {
+            "en": "The opening words raise a question of reading. At-Tabari reports that most readers in the cities, apart from al-A'mash and Ibn Abi Ishaq, read Thamudu in the nominative and without tanwin, taking it as the name of the nation known by it. Al-A'mash is reported to have given it tanwin throughout the Qur'an except at 17:59, because the mushaf writes it there without an alif; he took Thamud as the name of a known man or a known generation. Ibn Abi Ishaq read it in the accusative, Thamuda. Al-Qurtubi gives the accusative from al-Hasan, Ibn Abi Ishaq and others.",
+            "bn": "আয়াতের প্রথম শব্দগুলোতেই কিরাআতের একটি প্রশ্ন আছে। তাবারী জানান, আ'মাশ ও ইবন আবী ইসহাক ছাড়া বিভিন্ন শহরের অধিকাংশ কারী সামূদু পড়েছেন রফ দিয়ে, তানউইন ছাড়া। কারণ শব্দটি ওই নামে পরিচিত জাতির নাম। আ'মাশ সম্পর্কে বর্ণিত আছে, তিনি পুরো কুরআনে শব্দটি তানউইন দিয়ে পড়তেন, শুধু ১৭:৫৯ আয়াত ছাড়া। সেখানে মুসহাফে শব্দটি আলিফ ছাড়া লেখা। তিনি সামূদকে ধরতেন পরিচিত এক ব্যক্তির নাম, কিংবা পরিচিত এক প্রজন্মের নাম হিসেবে। ইবন আবী ইসহাক পড়তেন নাসব দিয়ে: সামূদা। কুরতুবী নাসবের কিরাআত আনেন হাসান, ইবন আবী ইসহাক ও অন্যদের নামে।"
+          },
+          {
+            "en": "At-Tabari grants that the accusative has a known basis in Arabic, but judges the nominative more eloquent and more correct. Amma, he argues, looks for nouns after it, and a verb does not come directly after it; nobody says wa-amma hadayna fa-Thamud, as one says wa-amma Thamudu fa-hadaynahum. A verb placed after a noun governs it only where it could also stand before it. His own choice is the nominative without tanwin: nominative for that reason, and without tanwin because the word names a nation.",
+            "bn": "তাবারী মানেন, আরবিতে নাসবের একটা পরিচিত ভিত্তি আছে। তবু তাঁর বিচারে রফই বেশি বিশুদ্ধ, ব্যাকরণেও বেশি সঠিক। তাঁর যুক্তি হলো, আম্মার পরে আসে বিশেষ্য, ক্রিয়া সরাসরি তার পরে বসে না। কেউ বলে না ওয়া আম্মা হাদাইনা ফাসামূদ, যেমন বলা হয় ওয়া আম্মা সামূদু ফাহাদাইনাহুম। বিশেষ্যের পরে বসা ক্রিয়া তাকে প্রভাবিত করে কেবল তখনই, যখন ক্রিয়াটিকে বিশেষ্যের আগেও বসানো যায়। তাই তাঁর পছন্দ রফ, তানউইন ছাড়া। রফ ওই কারণে, আর তানউইন নেই কারণ শব্দটি একটি জাতির নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Blow Whose Name Is Abasement",
+          "bn": "যে আঘাতের নাম লাঞ্ছনা"
+        },
+        "p": [
+          {
+            "en": "Fa-akhadhathum sa'iqatu al-'adhabi al-hun: so the sa'iqa of the punishment of abasement seized them. Ma'arif al-Qur'an, in its note on the group 41:16 to 41:18, written about 'Ad's storm, says the word sa'iqa originally means something that renders a person unconscious, so that a thunderbolt is called by it, and so is any sudden calamity. Ibn Kathir lists what came upon Thamud: Allah sent against them a shout and a quake, humiliation and abasement, punishment and an exemplary penalty. Al-Baghawi glosses the sa'iqa of the punishment as the destruction it brought.",
+            "bn": "ফাআখাযাতহুম সা‘ইকাতুল ‘আযাবিল হূন: তখন লাঞ্ছনার শাস্তির সা‘ইকা তাদের পাকড়াও করল। মাআরিফুল কুরআন ৪১:১৬ থেকে ৪১:১৮ আয়াতের সম্মিলিত আলোচনায়, ‘আদের ঝড়ের প্রসঙ্গে, বলে: সা‘ইকা শব্দের মূল অর্থ এমন কিছু, যা মানুষকে বেহুঁশ করে দেয়। এ জন্যই বজ্রপাতকে সা‘ইকা বলা হয়, আর হঠাৎ নেমে আসা যেকোনো বিপর্যয়কেও। সামূদের ওপর কী নেমেছিল, ইবন কাসীর তার তালিকা দেন। আল্লাহ তাদের ওপর পাঠালেন বিকট আওয়াজ ও ভূকম্পন, অপমান ও লাঞ্ছনা, শাস্তি ও দৃষ্টান্তমূলক সাজা। বাগাভী শাস্তির সা‘ইকার ব্যাখ্যা দেন: শাস্তির ধ্বংসলীলা।"
+          },
+          {
+            "en": "Al-Qurtubi explains why the words are joined as they are. Al-hun, with a damma, is hawan, abasement. Sa'iqa is annexed to the punishment because it names whatever annihilates and destroys, so the phrase amounts to the destroying punishment. Al-hun is a verbal noun meaning humiliation, and humiliation is itself a punishment, so either may be made to describe the other, much as one may say 'ilm al-yaqin or al-'ilm al-yaqin, both meaning certain knowledge. Or, he adds, the sense is the punishment that carries abasement, which is also how al-Baghawi reads it.",
+            "bn": "শব্দগুলো এভাবে জোড়া লাগল কেন, কুরতুবী তা বোঝান। পেশযুক্ত হূন মানে হাওয়ান, লাঞ্ছনা। শাস্তির সঙ্গে সা‘ইকাকে সম্বন্ধযুক্ত করা হয়েছে, কারণ সা‘ইকা সেই জিনিসের নাম, যা নিশ্চিহ্ন করে, ধ্বংস করে। ফলে অর্থ দাঁড়ায় ধ্বংসকারী শাস্তি। আবার হূন ক্রিয়াবাচক বিশেষ্য, যার অর্থ অপমান। অপমান নিজেই এক শাস্তি, তাই একটিকে অন্যটির বিশেষণ করা চলে। যেমন বলা যায় ‘ইলমুল ইয়াকীন, আবার আল-ইলমুল ইয়াকীন, দুটোরই মানে নিশ্চিত জ্ঞান। তিনি আরও বলেন, অর্থ এমনও হতে পারে: লাঞ্ছনাওয়ালা শাস্তি। বাগাভীও এভাবেই পড়েন।"
+          },
+          {
+            "en": "He also allows hun to be a noun like dun, low, so that 'adhab hun means a humiliating punishment, as in 'they would not have remained in the humiliating punishment' (34:14). At-Tabari renders the clause as a destroying blow from the abasing, humiliating punishment that laid them low and disgraced them, and relays from as-Suddi that hun means hawan. A people who preferred not to see were not only destroyed; the verse names the manner of it as abasement.",
+            "bn": "কুরতুবী এটাও মানেন যে হূন দূন, অর্থাৎ নিচু, শব্দের মতো একটি বিশেষ্য হতে পারে। তখন ‘আযাবে হূন মানে লাঞ্ছনাকর শাস্তি, যেমন আয়াতে আছে: তারা লাঞ্ছনাকর শাস্তিতে পড়ে থাকত না (৩৪:১৪)। তাবারী বাক্যটির অর্থ করেন এভাবে: অপমানকর, লাঞ্ছনাকর শাস্তির এক ধ্বংসকারী আঘাত তাদের শেষ করে দিল, তাদের হীন ও অপদস্থ করল। সুদ্দীর সূত্রে তিনি জানান, হূন মানে হাওয়ান। যারা না দেখাকেই বেছে নিয়েছিল, তারা শুধু ধ্বংসই হয়নি। ধ্বংসের ধরনটাকেও আয়াত নাম দিয়েছে লাঞ্ছনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Kept Earning",
+          "bn": "যা তারা কামাই করে চলেছিল"
+        },
+        "p": [
+          {
+            "en": "Bima kanu yaksibun: for what they used to earn. Al-Qurtubi names it: their denial of Salih (AS) and their hamstringing of the camel. At-Tabari reads it more widely: the sins they had earned through their disbelief in Allah before that, their opposition to Him and their denial of His messengers. Ibn Kathir says their denial and their rejection; the Muyassar, the sins they committed by disbelieving in Allah and denying His messengers. The punishment answered what they had done.",
+            "bn": "বিমা কানূ ইয়াকসিবূন: তারা যা কামাই করত, তার কারণে। কুরতুবী তা নির্দিষ্ট করে বলেন: সালিহ (আঃ)-কে মিথ্যাবাদী বলা আর উটনীর পায়ের রগ কেটে দেওয়া। তাবারী এর অর্থ আরও বড় পরিসরে দেখেন। এর আগে আল্লাহর সঙ্গে কুফরি, তাঁর বিরোধিতা আর তাঁর রাসূলদের মিথ্যা বলার মধ্য দিয়ে তারা যত গুনাহ কামাই করেছিল, সবই এর ভেতরে। ইবন কাসীর বলেন: অস্বীকার আর প্রত্যাখ্যান। মুয়াসসার বলে: আল্লাহর সঙ্গে কুফরি ও তাঁর রাসূলদের মিথ্যা বলার মাধ্যমে তারা যেসব গুনাহ করত। শাস্তি এসেছিল তাদের নিজেদের কাজের জবাব হয়ে।"
+          },
+          {
+            "en": "The next verse, 41:18, completes the scene: those who believed and used to fear Allah were saved. Ibn Kathir notes that they were saved along with their prophet Salih (AS), and that no harm reached them. None of the commentaries fetched for this verse attaches a hadith to it, so none is quoted here. And this needs saying plainly: the verse describes what happened to Thamud as the text describes it, and it licenses nothing against any living person or community.",
+            "bn": "পরের আয়াত, ৪১:১৮, দৃশ্যটা পূর্ণ করে: যারা ঈমান এনেছিল আর আল্লাহকে ভয় করে চলত, তাদের বাঁচানো হয়েছিল। ইবন কাসীর জানান, তাদের নবী সালিহ (আঃ)-এর সঙ্গে তারাও রক্ষা পেয়েছিল, কোনো ক্ষতি তাদের ছুঁতে পারেনি। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি। আর কথাটা সোজাসুজি বলা দরকার। আয়াতটি সামূদের পরিণতির বর্ণনা দেয়, ঠিক যেভাবে পাঠে আছে। বর্তমানের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না।"
+          },
+          {
+            "en": "What the verse leaves with its reader is a question about preference. Thamud were not short of light; as-Sa'di's point is that they were given more of it than the others. What the verse names is not ignorance but a liking for not seeing, kept up until it became what they had earned. Every reader has been shown something clearly. The verse asks what we have come to hold dearer than that clarity, and whether we would rather keep it than see.",
+            "bn": "শেষ পর্যন্ত আয়াতটি পাঠকের হাতে তুলে দেয় পছন্দের এক প্রশ্ন। সামূদের আলোর অভাব ছিল না। সা'দীর কথার মর্মই তো এই যে, তারা অন্যদের চেয়ে বেশি আলো পেয়েছিল। আয়াত যে দোষের নাম নেয়, তা অজ্ঞতা নয়। তা হলো না দেখাকে ভালোবাসা, আর সেই ভালোবাসা ধরে রাখা, যতক্ষণ না তা তাদের কামাই হয়ে দাঁড়ায়। প্রত্যেক পাঠককেই কোনো না কোনো কিছু স্পষ্ট করে দেখানো হয়েছে। আয়াত জানতে চায়, সেই স্পষ্টতার চেয়ে কোন জিনিস আমরা বেশি আপন করে ফেলেছি। আর দেখার চেয়ে সেটা ধরে রাখাই কি আমাদের বেশি পছন্দ?"
+          }
+        ]
+      }
+    ]
+  },
   "41:20": {
     "sections": [
       {

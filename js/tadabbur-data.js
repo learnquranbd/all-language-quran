@@ -53229,6 +53229,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stay firm on 'our Lord is Allah', keep company that makes good look beautiful, and let your desires lean toward what is promised in the Garden.",
     "lessonBn": "‘আমাদের রব আল্লাহ’ কথাটায় অটল থাকুন, এমন সঙ্গ বেছে নিন যা ভালোকে সুন্দর করে দেখায়, আর আপনার চাওয়াগুলোকে জান্নাতের প্রতিশ্রুতির দিকে ঝুঁকিয়ে দিন।"
+  },
+  "41:17": {
+    "reflectionEn": "Thamud were not left in the dark. A messenger came to them, and with him a sign so plain that young and old, men and women, all saw with their own eyes. The verse says it in one word: We guided them. Then comes the turn: they preferred blindness over guidance. It was not that they could not see; they liked not seeing better. The road was laid out in front of them, and they chose to keep their eyes shut. What seized them in the end was a punishment of abasement, for what they had earned. The question the verse leaves with me is not whether I have been shown the way. I have. It is what I have come to love more than seeing it.",
+    "reflectionBn": "সামূদকে অন্ধকারে ফেলে রাখা হয়নি। তাদের কাছে রাসূল এসেছিলেন, সঙ্গে এমন এক নিদর্শন, যা ছোট-বড়, নারী-পুরুষ সবাই নিজের চোখে দেখেছিল। আয়াত সেটা এক শব্দে বলে দেয়: আমি তাদের পথ দেখিয়েছিলাম। তারপরই মোড় ঘোরে: তারা হিদায়াতের চেয়ে অন্ধত্বকেই বেশি পছন্দ করল। দেখার ক্ষমতা ছিল না, ব্যাপারটা তা নয়। না দেখাটাই তাদের বেশি ভালো লেগেছিল। পথ চোখের সামনে খোলা ছিল, তারা চোখ বন্ধ রাখাই বেছে নিল। শেষে লাঞ্ছনার শাস্তি তাদের পাকড়াও করল, নিজেদের কামাইয়ের কারণেই। আয়াতটা আমার সামনে যে প্রশ্ন রেখে যায়, তা এই নয় যে আমাকে পথ দেখানো হয়েছে কি না। হয়েছে। প্রশ্ন হলো, দেখার চেয়ে কোন জিনিসটা আমি বেশি ভালোবেসে ফেলেছি।",
+    "pointsEn": [
+      "Where has the truth already been made clear to me, while I keep asking for more proof only to put off acting on it?",
+      "Is there a habit I hold on to because it lets me avoid seeing what I would otherwise have to change?",
+      "What sign has Allah set plainly in front of me this year, and what did I actually do with it?",
+      "Do I talk about my choices as though they simply happened to me, when the verse speaks of what people earn?",
+      "Whose company do I seek when I want to look away, and who helps me keep my eyes open?"
+    ],
+    "pointsBn": [
+      "কোন বিষয়ে সত্য আমার কাছে আগেই পরিষ্কার হয়ে গেছে, অথচ আমল পিছিয়ে দিতে আমি আরও প্রমাণ চেয়ে যাচ্ছি?",
+      "এমন কোনো অভ্যাস কি আঁকড়ে আছি, যা ধরে রাখলে সেই জিনিসটা আর চোখে পড়ে না, যা দেখলে আমাকে বদলাতে হতো?",
+      "এ বছর আল্লাহ কোন নিদর্শন আমার চোখের সামনে স্পষ্ট করে রেখেছেন, আর সেটা নিয়ে আমি আসলে কী করেছি?",
+      "আমার সিদ্ধান্তগুলোর কথা কি এমনভাবে বলি, যেন সেগুলো আপনা থেকেই ঘটে গেছে? অথচ আয়াত বলে মানুষ যা কামাই করে তার কথা।",
+      "যখন চোখ ফিরিয়ে নিতে চাই, তখন কার সঙ্গ খুঁজি? আর কে আমাকে চোখ খোলা রাখতে সাহায্য করে?"
+    ],
+    "lessonEn": "Being shown the right way is a gift; never hold blindness dearer than what you have been shown, because what you choose becomes what you earn.",
+    "lessonBn": "সঠিক পথ দেখতে পাওয়া আল্লাহর দান। যা দেখানো হয়েছে তার চেয়ে অন্ধত্বকে কখনো বেশি আপন করবেন না, কারণ আপনি যা বেছে নেন, সেটাই হয়ে যায় আপনার কামাই।"
   }
 };
 
