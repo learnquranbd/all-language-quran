@@ -459,6 +459,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where Musa's Story Opens",
+          "bn": "যেখান থেকে মূসার কাহিনি শুরু"
+        },
+        "p": [
+          {
+            "en": "Idh ra'a naran: when he saw a fire. Verse 20:9 asked whether the story of Musa (AS) had reached the Prophet ﷺ, and this verse is where that story actually begins. Eighteen Arabic words hold a whole scene: a man sees a fire, turns to his family, tells them to stay, names what he has seen and says what he hopes to bring back. The call itself waits for 20:11.",
+            "bn": "ইয রাআ নারান: যখন সে আগুন দেখল। ২০:৯ আয়াতে নবী ﷺ-কে জিজ্ঞেস করা হয়েছিল, মূসা (আঃ)-এর কাহিনি কি তাঁর কাছে পৌঁছেছে? কাহিনিটা আসলে শুরু হচ্ছে এই আয়াত থেকে। আরবিতে মাত্র আঠারোটি শব্দ, অথচ তাতে পুরো একটা দৃশ্য ধরা আছে। একজন মানুষ আগুন দেখলেন, পরিবারের দিকে ফিরলেন, তাদের থাকতে বললেন, যা দেখেছেন তা জানালেন, আর কী নিয়ে ফেরার আশা করছেন তাও বললেন। আসল ডাকটা আসবে ২০:১১ আয়াতে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains why the story is told here: so that the Prophet ﷺ would know the trials that befall prophets in carrying their mission, and be prepared for his own. It cites 11:120, where Allah says He narrates the accounts of the messengers to strengthen his heart. The Muyassar gives the verse in plain words: he saw a lit fire in the night and told his family to wait; perhaps he would bring them a flame to warm themselves and kindle another fire, or find beside it a guide to show them the road.",
+            "bn": "কাহিনিটা এখানে কেন বলা হলো, মাআরিফুল কুরআন তা ব্যাখ্যা করে। নবীরা দাওয়াতের দায়িত্ব পালন করতে গিয়ে কী কী পরীক্ষার মুখে পড়েন, নবী ﷺ যেন তা জানেন এবং নিজের দায়িত্বের জন্য প্রস্তুত হন। এর সমর্থনে মাআরিফ ১১:১২০ আয়াত উল্লেখ করে, যেখানে আল্লাহ বলছেন, রাসূলদের বৃত্তান্ত তিনি শোনান তাঁর অন্তরকে মজবুত করার জন্য। মুয়াসসার আয়াতটা সহজ কথায় বলে দেয়: রাতে তিনি একটা জ্বলন্ত আগুন দেখলেন, পরিবারকে অপেক্ষা করতে বললেন। হয়তো সেখান থেকে একটা শিখা আনবেন, যাতে তারা গা গরম করতে পারে আর আরেকটা আগুন জ্বালাতে পারে। নয়তো সেখানে এমন কাউকে পাবেন, যে পথ দেখিয়ে দেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Night the Reports Describe",
+          "bn": "বর্ণনায় সেই রাতের ছবি"
+        },
+        "p": [
+          {
+            "en": "The commentators fill in that night from reports, none of which they grade. Musa (AS) had completed the term agreed with his father-in-law (Ibn 'Abbas through as-Suddi in at-Tabari; Ibn Kathir; al-Qurtubi) and set out with his family for Egypt (al-Qurtubi, from Ibn 'Abbas and others; Ibn Kathir, under 'it is said', adds that he had been away more than ten years). It was winter (Ibn 'Abbas in at-Tabari), a Friday night according to Muqatil in al-Qurtubi. He had lost the road, and his flint would not strike however long he worked it (Wahb ibn Munabbih in at-Tabari; Ibn Kathir).",
+            "bn": "সেই রাতের খুঁটিনাটি তাফসীরকারেরা জুড়েছেন বিভিন্ন বর্ণনা থেকে, আর তাঁদের কেউই এসব বর্ণনার মান যাচাই করে কোনো রায় দেননি। শ্বশুরের সঙ্গে স্থির করা মেয়াদ মূসা (আঃ) পূর্ণ করেছিলেন (তাবারীতে সুদ্দীর সূত্রে ইবন আব্বাস (রাঃ); ইবন কাসীর; কুরতুবী)। তারপর পরিবার নিয়ে মিসরের পথে রওনা দেন (কুরতুবী, ইবন আব্বাস (রাঃ) ও অন্যদের থেকে)। ইবন কাসীর 'বলা হয়' বলে যোগ করেন, ১০ বছরেরও বেশি তিনি মিসরের বাইরে ছিলেন। সময়টা ছিল শীতকাল (তাবারীতে ইবন আব্বাস (রাঃ))। কুরতুবীতে মুকাতিলের বর্ণনায় রাতটা ছিল জুমার রাত। তিনি পথ হারিয়েছিলেন। চকমকি ঠুকতে ঠুকতে ক্লান্ত হয়ে গেলেন, তবু আগুন জ্বলল না (তাবারীতে ওয়াহব ইবন মুনাব্বিহ; ইবন কাসীর)।"
+          },
+          {
+            "en": "On the details the reports pull apart. The purpose of the journey was to see his mother, in Wahb's account in al-Qurtubi; his mother and sister, in al-Baghawi and in Ma'arif citing al-Bahr al-Muhit. Al-Baghawi and Ma'arif have him leave the main road for fear of the kings of Sham, with his wife in labour that night; Wahb, in al-Qurtubi, says a boy was born to him on the way. Al-Qurtubi relays from Ibn 'Abbas and others, and al-Baghawi under 'it is said', that he was a protective man who travelled with caravans by night and left them by day so that his wife would not be seen.",
+            "bn": "খুঁটিনাটিতে এসে বর্ণনাগুলো আলাদা হয়ে যায়। কুরতুবীতে ওয়াহবের বর্ণনায় সফরের উদ্দেশ্য ছিল মায়ের সঙ্গে দেখা করা। বাগাভী এবং আল-বাহরুল মুহীতের বরাতে মাআরিফ বলে, মা ও বোন দুজনের সঙ্গেই। বাগাভী ও মাআরিফের বর্ণনায় শামের রাজাদের ভয়ে তিনি মূল রাস্তা ছেড়ে অন্য পথ ধরেছিলেন, আর সেই রাতেই স্ত্রীর প্রসববেদনা ওঠে। অন্যদিকে কুরতুবীতে ওয়াহব বলেন, পথেই তাঁর একটি ছেলে জন্মেছিল। কুরতুবী ইবন আব্বাস (রাঃ) ও অন্যদের থেকে, আর বাগাভী 'বলা হয়' বলে আনেন যে তিনি স্ত্রীর ব্যাপারে খুব আত্মমর্যাদাসম্পন্ন ছিলেন। রাতে কাফেলার সঙ্গে চলতেন, দিনে আলাদা হয়ে যেতেন, যাতে কেউ তাঁর স্ত্রীকে দেখতে না পায়।"
+          },
+          {
+            "en": "Ma'arif adds, again from al-Bahr al-Muhit, that the wife's presence is well established, that some reports put a servant with him, and that others mention companions separated from him when the way was lost. None of this is in the Qur'an's words. The verse gives a fire, a family and a hope; the rest are reports, good for picturing the night and not to be leaned on for more. This article settles none of the differences between them.",
+            "bn": "মাআরিফ আবারও আল-বাহরুল মুহীতের বরাতে বলে, সফরে স্ত্রীর উপস্থিতি সুপ্রতিষ্ঠিত। কিছু বর্ণনায় সঙ্গে একজন খাদেমও ছিল। আবার কেউ কেউ বলেন, আরও কয়েকজন সঙ্গী ছিল, পথ হারানোর সময় যারা আলাদা হয়ে পড়ে। এর কোনোটাই কুরআনের শব্দে নেই। আয়াত শুধু দেয় একটা আগুন, একটা পরিবার আর একটা আশা। বাকিটা বর্ণনা। রাতটা কল্পনা করতে এগুলো কাজে আসে, কিন্তু এর উপর এর বেশি ভর দেওয়া যায় না। বর্ণনাগুলোর মধ্যকার পার্থক্যের কোনোটারই মীমাংসা এই লেখা করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cold, Dark and Off the Road",
+          "bn": "শীত, অন্ধকার, হারানো পথ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the night out of the verse's own words rather than out of the reports. Bi-qabas, a burning brand, shows that it was dark. In the parallel at 28:29 Musa (AS) adds la'allakum tastalun, that you may warm yourselves, which shows that it was cold. Aw ajidu 'ala an-nari huda, or find at the fire some guidance, shows that he had strayed from the road. In 28:29 the brand is called jadhwa, which Ibn Kathir explains as an ember that still carries a flame.",
+            "bn": "ইবন কাসীর রাতটার ছবি নেন বর্ণনা থেকে নয়, আয়াতের নিজের শব্দ থেকে। বিকাবাস, জ্বলন্ত কাঠ, এই শব্দ বলে দেয় চারপাশে অন্ধকার ছিল। ২৮:২৯ আয়াতে একই ঘটনায় মূসা (আঃ) যোগ করেন, লাআল্লাকুম তাসতালূন, যাতে তোমরা আগুন পোহাতে পারো। এতে বোঝা যায় শীত ছিল। আও আজিদু আলান নারি হুদা, কিংবা আগুনের কাছে পথের সন্ধান পাব, এ কথায় বোঝা যায় তিনি পথ হারিয়েছিলেন। ২৮:২৯ আয়াতে জ্বলন্ত কাঠের নাম জাযওয়া। ইবন কাসীর এর ব্যাখ্যা দেন এমন অঙ্গার হিসেবে, যাতে তখনো শিখা জ্বলছে।"
+          },
+          {
+            "en": "He supports the last point with Ibn 'Abbas, through Sufyan ath-Thawri and 'Ikrima: someone to guide me to the road. They were cold, Ibn Kathir goes on, and had lost their way, and when he saw the fire he said: if I find no one to guide me to the road, I will bring you fire to kindle.",
+            "bn": "শেষ কথাটার পক্ষে তিনি আনেন সুফিয়ান সাওরী ও ইকরিমার সূত্রে ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা: এমন কেউ, যে আমাকে পথ দেখাবে। ইবন কাসীর আরও বলেন, তারা শীতে কষ্ট পাচ্ছিলেন আর পথ হারিয়ে ফেলেছিলেন। আগুন দেখে তিনি বললেন, পথ দেখানোর কাউকে না পেলেও অন্তত তোমাদের জন্য আগুন নিয়ে আসব, যা দিয়ে তোমরা আগুন জ্বালাতে পারবে।"
+          },
+          {
+            "en": "Where the fire stood is told differently. Ibn Kathir says it appeared from the side of the mountain, to his right. As-Sa'di places the event on the right side of at-Tur. Al-Baghawi first says the journey brought him to the western, right side of at-Tur, and then, in the second account he gives, that he saw the fire far off, to the left of the road, on the side of at-Tur. Wahb, in al-Qurtubi, also says to the left of the road. The sources do not reconcile right and left.",
+            "bn": "আগুনটা ঠিক কোথায় ছিল, তা নিয়ে বর্ণনা এক নয়। ইবন কাসীর বলেন, পাহাড়ের দিক থেকে তাঁর ডান পাশে আগুন দেখা দিয়েছিল। সা'দী ঘটনাটা রাখেন তূর পাহাড়ের ডান পাশে। বাগাভী প্রথমে বলেন, পথ চলতে চলতে তিনি তূরের পশ্চিম দিকের ডান পাশে এসে পৌঁছান। তারপর তাঁর দেওয়া দ্বিতীয় বর্ণনায় বলেন, তিনি দূরে রাস্তার বাঁ দিকে, তূরের পাশে আগুন দেখেছিলেন। কুরতুবীতে ওয়াহবও বলেন রাস্তার বাঁ দিকের কথা। ডান আর বাঁয়ের এই পার্থক্য সূত্রগুলো মেলায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wait Here, Not Settle Here",
+          "bn": "থামো, ঘর বেঁধো না"
+        },
+        "p": [
+          {
+            "en": "Fa-qala li-ahlihi mkuthu: and he said to his family, stay. Al-Qurtubi points to the choice of verb. The verse says umkuthu and not aqimu, because iqama implies permanence and mukth does not. It is a wait, not a settlement. Al-Baghawi glosses it as stay, and al-Qurtubi as stay in your place. One reading touches these two words: Hamza reads li-ahlihu mkuthu, with damma on the pronoun, here and in al-Qasas. Al-Qurtubi relays an-Nahhas that this is the original form and permissible, though Hamza departs from his own rule in these two places only.",
+            "bn": "ফাকালা লিআহলিহিমকুসূ: সে তার পরিবারকে বলল, থাকো। কুরতুবী ক্রিয়াপদের বাছাইয়ের দিকে দৃষ্টি আকর্ষণ করেন। আয়াতে উমকুসূ বলা হয়েছে, আকীমূ নয়। কারণ ইকামা শব্দে স্থায়ীভাবে থেকে যাওয়ার ভাব আছে, মুকসে তা নেই। এটা অপেক্ষা, বসতি নয়। বাগাভী এর অর্থ করেন থাকো, কুরতুবী করেন নিজের জায়গায় থাকো। এই দুই শব্দে কিরাআতেরও একটা বিষয় আছে। হামযা এখানে এবং সূরা কাসাসে সর্বনামে পেশ দিয়ে পড়েন লিআহলিহু-মকুসূ। কুরতুবী নাহহাসের বরাতে বলেন, এটাই মূল রূপ এবং তা জায়েয। তবে হামযা নিজের সাধারণ নিয়ম থেকে সরে এসেছেন কেবল এই দুই জায়গায়।"
+          },
+          {
+            "en": "The command is plural: stay, all of you. Ma'arif, from al-Bahr al-Muhit, says that in the reports which put a servant with him, the servant is also addressed. The Qur'an names no one beyond his ahl, his family. What the verse shows is a man who, before going towards something he cannot yet explain, settles the people in his care where they are. He goes alone into what is unknown, and they wait in a place he has chosen for them.",
+            "bn": "আদেশটা বহুবচনে: তোমরা সবাই থাকো। আল-বাহরুল মুহীতের বরাতে মাআরিফ বলে, যেসব বর্ণনায় সঙ্গে একজন খাদেমের কথা আছে, সেগুলো অনুযায়ী তাকেও এখানে সম্বোধন করা হয়েছে। কুরআন অবশ্য তাঁর আহল, অর্থাৎ পরিবার ছাড়া আর কারও নাম নেয়নি। আয়াতে যা দেখা যায় তা হলো: যে জিনিসের ব্যাখ্যা তিনি এখনো জানেন না, সেদিকে যাওয়ার আগে দায়িত্বে থাকা মানুষদের তিনি যেখানে আছে সেখানেই স্থির করে যান। অজানার দিকে যান একা। আর তারা অপেক্ষা করে তাঁর ঠিক করে দেওয়া জায়গায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Perceived Before It Was Reached",
+          "bn": "পৌঁছানোর আগে অনুভব"
+        },
+        "p": [
+          {
+            "en": "Inni anastu naran: I have perceived a fire. The verse opened with the plain ra'a, he saw; now Musa (AS) uses another verb. At-Tabari glosses anastu as wajadtu, I found, and quotes an Arab proverb, ba'da ttila'in inas, after looking out comes perceiving; the word, he says, is taken from al-uns. As-Sa'di and al-Baghawi gloss it as absartu, I saw, and al-Qurtubi relays the same from Ibn al-A'rabi. Every one of them keeps the verb close to the senses: something registered, not yet reached.",
+            "bn": "ইন্নী আনাসতু নারান: আমি একটা আগুন দেখতে পেয়েছি। আয়াতের শুরুতে সাধারণ ক্রিয়া রাআ, সে দেখল। এবার মূসা (আঃ) ব্যবহার করছেন অন্য একটি ক্রিয়া। তাবারী আনাসতু-র অর্থ করেন ওয়াজাদতু, আমি পেলাম। সঙ্গে আরবদের একটি প্রবাদ আনেন: বা'দাত তিলাই ইনাস, উঁকি দেওয়ার পর আসে দেখতে পাওয়া। তাঁর মতে শব্দটি এসেছে উনস থেকে। সা'দী ও বাগাভী এর অর্থ করেন আবসারতু, আমি দেখলাম। কুরতুবী একই কথা আনেন ইবনুল আরাবী থেকে। সবার ব্যাখ্যাতেই ক্রিয়াটা থাকে ইন্দ্রিয়ের কাছাকাছি: কিছু একটা ধরা পড়েছে, কিন্তু সেখানে এখনো পৌঁছানো হয়নি।"
+          },
+          {
+            "en": "Al-Qurtubi widens the word's range with two more uses. In 4:6, fa-in anastum minhum rushdan, said of orphans reaching maturity, it means you know: you have come to recognise sound judgement in them. And anastu as-sawt means I heard the sound. Seeing, hearing and knowing all fall under it. Musa (AS) does not tell his family that he knows what the fire is, or that he has reached it. He tells them exactly what he has, a fire perceived from a distance.",
+            "bn": "কুরতুবী শব্দটির পরিসর আরও দুটি ব্যবহার দিয়ে দেখান। ৪:৬ আয়াতে ইয়াতীমদের প্রাপ্তবয়স্ক হওয়ার প্রসঙ্গে আছে ফাইন আনাসতুম মিনহুম রুশদান। সেখানে এর মানে তোমরা জানতে পারো, অর্থাৎ তাদের মধ্যে বুদ্ধির পরিপক্বতা চিনতে পারো। আর আনাসতুস সাওত মানে আমি আওয়াজটা শুনলাম। দেখা, শোনা, জানা সবই এর আওতায় পড়ে। মূসা (আঃ) পরিবারকে বলছেন না যে আগুনটা কী তা তিনি জানেন, কিংবা সেখানে পৌঁছে গেছেন। তাঁর কাছে যা আছে ঠিক ততটুকুই বলছেন: দূর থেকে দেখা একটা আগুন, এর বেশি কিছু নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Flame on a Reed's Tip",
+          "bn": "নলের মাথায় এক শিখা"
+        },
+        "p": [
+          {
+            "en": "La'alli atikum minha bi-qabas: perhaps I will bring you a brand from it. At-Tabari defines qabas as fire at the end of a stick or a reed: one person says to another, aqbisni naran, give me a light, and is handed fire on the tip of a stick. Al-Baghawi calls it a piece of fire taken on the end of a pole from the main blaze; al-Qurtubi, a flame of fire, as is the miqbas. At-Tabari says Musa (AS) meant it so they could warm themselves by it.",
+            "bn": "লাআল্লী আতীকুম মিনহা বিকাবাস: হয়তো সেখান থেকে তোমাদের জন্য একটা জ্বলন্ত কাঠ নিয়ে আসব। তাবারী কাবাসের সংজ্ঞা দেন এভাবে: কাঠি বা নলের মাথায় লাগানো আগুন। একজন আরেকজনকে বলে, আকবিসনী নারান, আমাকে একটু আগুন দাও। তখন সে কাঠির মাথায় করে আগুন তুলে দেয়। বাগাভী বলেন, বড় আগুন থেকে লাঠির মাথায় তুলে নেওয়া আগুনের টুকরো। কুরতুবী বলেন আগুনের শিখা, যেমন মিকবাস। তাবারী বলেন, মূসা (আঃ)-এর উদ্দেশ্য ছিল যাতে তারা এর তাপে গা গরম করতে পারে।"
+          },
+          {
+            "en": "Al-Qurtubi adds a point of usage. One says qabastu minhu naran, I took fire from him, and in the same way iqtabastu minhu 'ilman, I took knowledge from him. Al-Yazidi kept one verb form for knowledge and another for fire; al-Kisa'i said either form serves for both. The language already carries fire and knowledge on a single root. Note also the la'alli, perhaps, that governs both hopes. He does not promise warmth; he promises to try, and at-Tabari's paraphrase keeps the hedge: perhaps I will come to you with a flame.",
+            "bn": "কুরতুবী ভাষার একটা ব্যবহারও দেখান। বলা হয় কাবাসতু মিনহু নারান, আমি তার কাছ থেকে আগুন নিলাম। ঠিক তেমনি বলা হয় ইকতাবাসতু মিনহু ইলমান, আমি তার কাছ থেকে জ্ঞান নিলাম। ইয়াযীদী জ্ঞানের জন্য ক্রিয়ার এক রূপ আর আগুনের জন্য আরেক রূপ রাখতেন। কিসাঈ বলেন, দুটো রূপই দুই ক্ষেত্রে চলে। অর্থাৎ আরবি ভাষা একই ধাতুতে আগুন ও জ্ঞান দুটোকেই ধারণ করে। আরেকটা জিনিস লক্ষ করুন: লাআল্লী, হয়তো। দুটো আশার উপরেই এই শব্দের ছায়া। তিনি উষ্ণতার নিশ্চয়তা দিচ্ছেন না, দিচ্ছেন চেষ্টার কথা। তাবারীর ব্যাখ্যাতেও এই সতর্কতা রয়ে গেছে: হয়তো তোমাদের কাছে একটা শিখা নিয়ে আসব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Someone at the Fire to Ask",
+          "bn": "আগুনের পাশে পথ জানা কেউ"
+        },
+        "p": [
+          {
+            "en": "Aw ajidu 'ala an-nari huda: or find at the fire some guidance. Most of the early glosses make huda a person. At-Tabari relays from Ibn 'Abbas, through 'Ali ibn Abi Talha, someone who points to the road; from Mujahid, a guide to show him the road; and from Qatada, guides to show him the road and, in another chain, someone to guide me to the road. Al-Qurtubi glosses it hadiyan, a guide, as does the Muyassar, and al-Baghawi says: I will find beside the fire someone to point me to the road.",
+            "bn": "আও আজিদু আলান নারি হুদা: কিংবা আগুনের কাছে কোনো পথনির্দেশ পাব। প্রথম যুগের বেশিরভাগ ব্যাখ্যায় হুদা মানে একজন মানুষ। তাবারী আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন: এমন কেউ, যে রাস্তা বাতলে দেয়। মুজাহিদ থেকে: একজন পথপ্রদর্শক, যে তাঁকে রাস্তা দেখাবে। কাতাদা থেকে: পথপ্রদর্শকেরা, যারা তাঁকে রাস্তা দেখাবে। অন্য এক সূত্রে কাতাদারই কথা: এমন কেউ, যে আমাকে রাস্তা দেখাবে। কুরতুবী অর্থ করেন হাদিয়ান, একজন পথপ্রদর্শক, মুয়াসসারও তাই বলে। আর বাগাভী বলেন: আগুনের কাছে এমন কাউকে পাব, যে আমাকে রাস্তা বলে দেবে।"
+          },
+          {
+            "en": "At-Tabari's own wording is wider. Huda for him is a dalala, an indication of the road they had lost, either from the report of a guide who would lead them to it, or from some clear sign and knowledge by which they would recognise it; he adds that the people of interpretation said the like. Wahb's gloss, also in at-Tabari, runs close to it: guidance about the road they had lost, by a description given in a report.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা আরও প্রশস্ত। তাঁর কাছে হুদা মানে দালালা, হারানো পথের এমন নিশানা যা দুভাবে আসতে পারে। হয় কোনো পথপ্রদর্শকের মুখের খবর থেকে, যে সেই পথে নিয়ে যাবে। নয়তো এমন কোনো স্পষ্ট চিহ্ন ও জ্ঞান থেকে, যা দেখে তারা পথ চিনে নেবে। তিনি যোগ করেন, তাফসীরবিদেরাও এরকমই বলেছেন। তাবারীতে ওয়াহবের ব্যাখ্যাও এর কাছাকাছি: হারানো পথ সম্পর্কে নির্দেশনা, কোনো খবরে দেওয়া বর্ণনার মাধ্যমে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fire to Him, Light in Truth",
+          "bn": "তাঁর চোখে আগুন, আসলে নূর"
+        },
+        "p": [
+          {
+            "en": "The verse names it fire three times, twice in the words of Musa (AS). Some commentators say what it was. At-Tabari relays from Ibn 'Abbas, through as-Suddi: a fire was raised up for them, and when he saw it he thought it was a fire, and it was of the light of Allah. Al-Qurtubi relays al-Mawardi: to Musa it was a fire, and with Allah it was light. Ma'arif says he saw on the mount a light which was in fact the Nur. Al-Qurtubi also relays reports naming the tree the fire was in; they belong to the arrival in 20:11 and 20:12.",
+            "bn": "আয়াতে তিনবার একে আগুন বলা হয়েছে, তার দুবার মূসা (আঃ)-এর নিজের মুখে। আসলে সেটা কী ছিল, কয়েকজন তাফসীরকার তা জানান। তাবারী সুদ্দীর সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন: তাদের সামনে একটা আগুন দেখা দিল। তিনি দেখে ভাবলেন এটা আগুন, অথচ তা ছিল আল্লাহর নূরের অংশ। কুরতুবী মাওয়ার্দী থেকে আনেন: মূসার কাছে তা ছিল আগুন, আর আল্লাহর কাছে তা ছিল নূর। মাআরিফ বলে, পাহাড়ের উপর তিনি যে আলো দেখেছিলেন তা আসলে ছিল নূর। আগুনটা কোন গাছে ছিল, সে বিষয়ে কুরতুবী আরও কিছু বর্ণনা আনেন। সেগুলোর জায়গা পৌঁছানোর মুহূর্তে, ২০:১১ ও ২০:১২ আয়াতে।"
+          },
+          {
+            "en": "As-Sa'di draws the lesson in a few lines. What Musa (AS) went out for was sensory light and sensory guidance. What he found there was light of meaning, the light of revelation by which spirits and hearts are lit, and true guidance, the guidance of the straight path that leads to the gardens of bliss. Something came to him, he says, that was not in his reckoning and had not crossed his mind. The man went for a brand and a direction, and was given what neither word had reached for.",
+            "bn": "সা'দী কয়েক লাইনে শিক্ষাটা বের করে আনেন। মূসা (আঃ) খুঁজতে গিয়েছিলেন চোখে দেখা আলো আর রাস্তা চেনার দিশা। সেখানে গিয়ে পেলেন অন্তরের আলো, ওয়াহীর নূর, যাতে রূহ আর অন্তর আলোকিত হয়। আর পেলেন আসল হেদায়াত, সিরাতুল মুস্তাকীমের হেদায়াত, যা নিয়ে যায় নেয়ামতে ভরা জান্নাতে। সা'দী বলেন, তিনি এমন কিছু পেলেন যা তাঁর হিসাবে ছিল না, মনেও আসেনি কখনো। গিয়েছিলেন একটা জ্বলন্ত কাঠ আর পথের খোঁজে। পেলেন এমন কিছু, যার নাগাল ওই দুই শব্দের কোনোটাই পায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Road Lost Towards a Call",
+          "bn": "হারানো পথ, পাওয়া ডাক"
+        },
+        "p": [
+          {
+            "en": "Losing the road is not told against him. The sources that narrate it frame it as part of what Allah intended. Wahb, in at-Tabari, says it was the night on which Allah willed to honour Musa (AS) and begin his prophethood and His speech with him, and on that night he lost the way. Al-Qurtubi says he missed the caravan by what had gone before in Allah's knowledge; al-Baghawi, that he lost the road because Allah willed to honour him. None of the tafsir fetched for this verse attaches a hadith of the Prophet ﷺ to it.",
+            "bn": "পথ হারানোর কথাটা তাঁর বিরুদ্ধে বলা হয়নি। যেসব সূত্র ঘটনাটা বর্ণনা করে, তারা একে আল্লাহর ইচ্ছারই অংশ হিসেবে দেখায়। তাবারীতে ওয়াহব বলেন, সেটা ছিল সেই রাত, যে রাতে আল্লাহ মূসা (আঃ)-কে সম্মানিত করতে, তাঁর নবুওয়াত আর তাঁর সঙ্গে কথা বলার সূচনা করতে চাইলেন। আর সেই রাতেই তিনি পথ হারালেন। কুরতুবী বলেন, আল্লাহর জ্ঞানে আগে থেকে যা স্থির ছিল, সে কারণেই তিনি কাফেলা থেকে বিচ্ছিন্ন হন। বাগাভী বলেন, আল্লাহ তাঁকে সম্মানিত করতে চেয়েছিলেন বলেই তিনি পথ হারান। এই আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "What remains is the shape of an ordinary errand. A man responsible for others meets a hard night, leaves them where they are safe, and goes towards the one light he can see. He tells them the truth about what he saw and hopes for, and qualifies it with perhaps. The reader who goes out each day for small, necessary things might carry the same care, the same honesty, and the same readiness to receive more than was sought.",
+            "bn": "যা থাকে, তা এক সাধারণ কাজে বের হওয়ার ছবি। অন্যদের দায়িত্ব যাঁর কাঁধে, তিনি এক কঠিন রাতের মুখোমুখি হলেন। তাদের নিরাপদ জায়গায় রেখে চোখে পড়া একমাত্র আলোর দিকে এগোলেন। যা দেখেছেন আর যা আশা করছেন, তা সত্যি করে জানালেন, সঙ্গে জুড়ে দিলেন 'হয়তো'। আমরাও রোজ ছোট ছোট দরকারে বের হই। সঙ্গে নিতে পারি সেই একই যত্ন, একই সততা, আর যা খুঁজতে গেছি তার চেয়ে বেশি কিছু পাওয়ার জন্য তৈরি একটা মন।"
+          }
+        ]
+      }
+    ]
+  },
   "20:12": {
     "sections": [
       {

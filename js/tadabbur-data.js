@@ -48093,6 +48093,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Guard your heart from voices that deny the Last Day and live by desire; their doubts spread quietly, and losing your readiness for the Hour is the real ruin.",
     "lessonBn": "যারা শেষ দিন অস্বীকার করে আর খেয়ালখুশিমতো চলে, তাদের কণ্ঠ থেকে নিজের মনকে আগলে রাখুন। তাদের সন্দেহ চুপিসারে ছড়ায়, আর কিয়ামতের প্রস্তুতি হারানোই আসল সর্বনাশ।"
+  },
+  "20:10": {
+    "reflectionEn": "A man is lost with his family on a cold, dark night, and the flint in his hand will not strike. Then, far off, a fire. He does not march everyone towards the unknown. He tells them to wait where they are, and goes himself. He promises only what he can: perhaps a burning brand to warm them, or perhaps someone at the fire who knows the road. He went out for warmth and directions. What waited at that fire was his Lord's call, and a guidance far larger than any road. I too go out each day for small, necessary things. Do I go as he did, carrying my people's need and modest in what I promise? And am I ready to find more than I went for?",
+    "reflectionBn": "শীতের অন্ধকার রাত। পরিবার নিয়ে একজন মানুষ পথ হারিয়েছেন, হাতের চকমকি থেকে একটা স্ফুলিঙ্গও বেরোয় না। তারপর দূরে দেখা দিল আগুন। সবাইকে টেনে নিয়ে অচেনার দিকে তিনি রওনা দেননি। বললেন, তোমরা এখানেই থাকো, আর নিজে এগোলেন। কথা দিলেন ততটুকুই, যতটুকু দিতে পারেন: হয়তো গা গরম করার মতো একটা জ্বলন্ত কাঠ আনব, হয়তো আগুনের কাছে এমন কাউকে পাব যে পথ চেনে। তিনি বেরিয়েছিলেন একটু উষ্ণতা আর পথের খোঁজে। সেই আগুনের কাছে তাঁর জন্য অপেক্ষা করছিল রবের ডাক, আর এমন হেদায়াত যা কোনো রাস্তার চেয়ে অনেক বড়। আমিও রোজ ছোট ছোট দরকারে ঘর থেকে বের হই। আমি কি তাঁর মতো আপনজনের প্রয়োজন কাঁধে নিয়ে বের হই, প্রতিশ্রুতিতে সংযত থেকে? আর যা খুঁজতে গেছি তার চেয়ে বড় কিছু পেলে কি তা চিনে নেওয়ার জন্য আমি প্রস্তুত?",
+    "pointsEn": [
+      "When I lose my way, on a road or in a decision, do I stop and look for a sign, or keep walking in the dark rather than admit I am lost?",
+      "Do I promise the people who depend on me only what I can actually bring, and say 'perhaps' where that is the honest word?",
+      "When I go out to meet a need, do I first leave the people in my care safe where they are?",
+      "Have I ever gone out for something small and been given something far greater, and did I recognise it when it came?",
+      "Whom do I ask for directions, and am I willing to be guided by someone who knows the road better than I do?"
+    ],
+    "pointsBn": [
+      "রাস্তায় হোক বা কোনো সিদ্ধান্তে, পথ হারালে আমি কি থেমে কোনো নিশানা খুঁজি? নাকি পথ হারিয়েছি স্বীকার না করে অন্ধকারেই হাঁটতে থাকি?",
+      "যারা আমার উপর ভরসা করে, তাদের কি আমি শুধু ততটুকুই কথা দিই যতটুকু সত্যিই আনতে পারব? যেখানে 'হয়তো' বলাটাই সৎ, সেখানে কি তা-ই বলি?",
+      "কোনো প্রয়োজনে বের হওয়ার আগে কি আমি আমার দায়িত্বে থাকা মানুষদের নিরাপদ জায়গায় রেখে যাই?",
+      "ছোট কিছুর খোঁজে বেরিয়ে কি কখনো অনেক বড় কিছু পেয়েছি? যখন পেয়েছি, তখন কি তা চিনতে পেরেছি?",
+      "পথ জানতে আমি কার কাছে যাই? যে আমার চেয়ে পথ ভালো চেনে, তার দেখানো পথে চলতে কি আমি রাজি?"
+    ],
+    "lessonEn": "Care for those in your charge and promise them only what you can; go out for the small need, and stay open to the greater guidance Allah may place on your road.",
+    "lessonBn": "যারা আপনার দায়িত্বে, তাদের যত্ন নিন, আর যা দিতে পারবেন শুধু ততটুকুরই কথা দিন। ছোট প্রয়োজনে বের হোন, কিন্তু আল্লাহ পথে যে বড় হেদায়াত রেখে দিতে পারেন, তার জন্য মন খোলা রাখুন।"
   }
 };
 
