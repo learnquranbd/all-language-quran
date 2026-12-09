@@ -2411,6 +2411,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Forefather Called as Witness",
+          "bn": "সাক্ষী হয়ে এলেন পূর্বপুরুষ"
+        },
+        "p": [
+          {
+            "en": "The verses before this one end on a hard sentence: after a list of blessings that no one can count, man is called most unjust and most ungrateful. Then the surah turns, with wa-idh, and when, to a scene from long ago. At-Tabari supplies the unspoken verb: and remember, O Muhammad, when Ibrahim said. As-Sa'di gives the scene its tone: remember Ibrahim, upon him be blessings and peace, in this beautiful state. What follows is a prayer, the first of the supplications that carry the surah on to 14:41.",
+            "bn": "আগের আয়াতগুলো শেষ হয়েছে কঠিন এক বাক্যে। অগণিত নেয়ামতের তালিকার পর বলা হয়েছে, মানুষ বড়ই যালিম, বড়ই অকৃতজ্ঞ। এরপর সূরাটি ওয়া ইয, অর্থাৎ 'আর যখন', শব্দে মোড় নিয়ে চলে যায় বহু আগের এক দৃশ্যে। না-বলা ক্রিয়াটি তাবারী পূরণ করে দেন: হে মুহাম্মাদ, স্মরণ করো, যখন ইবরাহীম বলেছিলেন। সা'দী দৃশ্যটির সুর ধরিয়ে দেন: ইবরাহীম (আঃ)-কে স্মরণ করো তাঁর এই সুন্দর অবস্থায়। এরপর যা আসে তা একটি দোয়া। সূরাটি এখান থেকে ১৪:৪১ পর্যন্ত যে দোয়াগুলো বয়ে নিয়ে যায়, এটি তার প্রথমটি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, drawing on al-Bahr al-Muhit, explains why the story comes here. A few verses earlier, 14:28 spoke of those who exchanged Allah's favour for disbelief, and Ma'arif places them among the disbelievers of Makkah who had traded tawhid for shirk because that was what their forefathers had done. People so eager to follow their ancestors are now shown the belief and conduct of their own patriarch, in the hope, Ma'arif says, that they would look at this model and give up their disbelief.",
+            "bn": "গল্পটি ঠিক এখানে কেন এল, মাআরিফুল কুরআন আল-বাহরুল মুহীতের সূত্রে তার ব্যাখ্যা দেয়। কয়েক আয়াত আগে ১৪:২৮ আয়াতে বলা হয়েছে তাদের কথা, যারা আল্লাহর নেয়ামতের বদলে কুফরি বেছে নিয়েছে। মাআরিফের মতে এরা মক্কার সেই কাফেরদের দল, যারা তাওহীদ ছেড়ে শিরক ধরেছিল কেবল এই যুক্তিতে যে বাপ-দাদারা তা-ই করত। পূর্বপুরুষের অনুসরণে যাদের এত আগ্রহ, তাদের সামনে এবার তুলে ধরা হলো তাদেরই আদি পিতার বিশ্বাস আর আচরণ। মাআরিফ বলে, আশা ছিল এই আদর্শের দিকে তাকিয়ে তারা কুফরি ছেড়ে দেবে।"
+          },
+          {
+            "en": "Ibn Kathir reads the scene as an argument pointed the same way. Allah mentions it here, he says, as proof against the Arab idolaters that the sacred city of Makkah was founded, from its very beginning, on the worship of Allah alone with no partner, and that Ibrahim (AS), through whom it came to be inhabited and peopled, declared himself free of everyone who worshipped other than Allah. On this reading, the idolaters' own city testified against them: the man who first peopled it had prayed to be kept far from idols.",
+            "bn": "ইবন কাসীরও দৃশ্যটিকে একই দিকে তাক করা যুক্তি হিসেবে পড়েন। তাঁর ভাষায়, আল্লাহ এখানে আরবের মুশরিকদের বিরুদ্ধে প্রমাণ দাঁড় করাচ্ছেন। পবিত্র নগরী মক্কার ভিত্তিই পড়েছিল একমাত্র আল্লাহর ইবাদতের উপর, যাঁর কোনো শরিক নেই। আর যে ইবরাহীম (আঃ)-এর উসিলায় নগরীটি আবাদ হলো, মানুষে ভরে উঠল, তিনি আল্লাহ ছাড়া অন্য কারও ইবাদতকারী সবার সঙ্গে সম্পর্কচ্ছেদ ঘোষণা করেছিলেন। এই পাঠে মুশরিকদের নিজেদের নগরীই তাদের বিরুদ্ধে সাক্ষী। যাঁর উসিলায় সেখানে প্রথম জনবসতি গড়ে উঠল, তিনি নিজেই মূর্তি থেকে দূরে থাকার দোয়া করেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A City Already Standing",
+          "bn": "নগরী তখন গড়ে উঠেছে"
+        },
+        "p": [
+          {
+            "en": "Rabbi-j'al hadha al-balada aminan: my Lord, make this city secure. Ibrahim (AS) makes a prayer close to this one at 2:126, with one difference the commentators notice. There the word is baladan, a city, without the article; here it is al-balad, the city, made definite. Ma'arif al-Qur'an, again citing al-Bahr al-Muhit, explains the difference by time. The earlier prayer belonged to a moment when Makkah was not yet inhabited, so its wording was general: make this a city of peace. The later one came when Makkah was already a populated city, and so it names the city.",
+            "bn": "রব্বিজ'আল হাযাল বালাদা আমিনা: হে আমার রব, এ নগরীকে নিরাপদ করো। প্রায় এমনই একটি দোয়া ইবরাহীম (আঃ) করেছিলেন ২:১২৬ আয়াতে। তবে তাফসীরকারেরা দুটোর মধ্যে একটা পার্থক্য লক্ষ করেন। সেখানে শব্দটি বালাদান, আলিফ-লাম ছাড়া, মানে কোনো এক নগরী। এখানে আল-বালাদ, নির্দিষ্ট করে বলা, মানে এই নগরী। মাআরিফুল কুরআন আবারও আল-বাহরুল মুহীতের সূত্রে পার্থক্যটা বোঝায় সময় দিয়ে। আগের দোয়ার সময় মক্কায় তখনো জনবসতি হয়নি, তাই কথাগুলো ছিল সাধারণ: একে শান্তির নগরী বানাও। পরের দোয়া এসেছে যখন মক্কা জনপদে পরিণত হয়েছে, তাই এখানে নগরীটিকে নির্দিষ্ট করেই ডাকা হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir reaches the same order by another path. Ibrahim made the city definite here, he says, as if he prayed this after it was built, and he finds the clue a few verses on, at 14:39, where Ibrahim praises Allah for giving him Isma'il and Ishaq in old age. It is well known, Ibn Kathir adds, that Isma'il was thirteen years older than Ishaq, so this prayer comes after both sons were given. The earlier prayer, made when he took Isma'il and his mother to the site while the boy was still nursing, is the one at 2:126.",
+            "bn": "ইবন কাসীর ভিন্ন পথে একই ক্রমে পৌঁছান। তাঁর মতে ইবরাহীম (আঃ) এখানে নগরীকে নির্দিষ্ট করেছেন, যেন দোয়াটি তিনি করেছেন নগরী গড়ে ওঠার পরে। সূত্রটা তিনি পান কয়েক আয়াত পরে, ১৪:৩৯ আয়াতে। সেখানে ইবরাহীম (আঃ) বার্ধক্যে ইসমাঈল ও ইসহাককে দান করার জন্য আল্লাহর প্রশংসা করছেন। ইবন কাসীর যোগ করেন, এটা সুবিদিত যে ইসমাঈল ইসহাকের চেয়ে তেরো বছরের বড় ছিলেন। কাজেই এ দোয়া এসেছে দুই ছেলেকেই পাওয়ার পরে। আর আগের দোয়াটি, যা তিনি করেছিলেন দুধের শিশু ইসমাঈল আর তাঁর মাকে ওই জায়গায় নিয়ে যাওয়ার সময়, সেটিই ২:১২৬ আয়াতে।"
+          },
+          {
+            "en": "Al-Muyassar frames the moment more simply: Ibrahim prayed this after he had settled his son Isma'il and Isma'il's mother Hajar in the valley of Makkah, and it does not say how long after. The story of that settling, and of the valley without crops, has its own place at 14:37. Here it is enough to see what the small word al- carries for Ibn Kathir and Ma'arif. A request first made over an empty site is made again over a living town, and the man through whom it was peopled still asks for the same security.",
+            "bn": "মুয়াসসার মুহূর্তটিকে আরও সহজভাবে ধরে। তার ভাষ্যে ইবরাহীম (আঃ) এ দোয়া করেছিলেন ছেলে ইসমাঈল আর তাঁর মা হাজেরাকে মক্কার উপত্যকায় বসিয়ে আসার পরে। কত দিন পরে, তা মুয়াসসার বলে না। সেই বসিয়ে আসার কাহিনি আর ফসলহীন উপত্যকার কথা আছে ১৪:৩৭ আয়াতে, নিজের জায়গায়। এখানে শুধু এটুকু দেখার আছে যে ইবন কাসীর ও মাআরিফের কাছে ছোট্ট 'আল' কতখানি বহন করে। খালি এক প্রান্তরের উপর প্রথম যে আরজি করা হয়েছিল, প্রাণবন্ত এক জনপদের উপর তা আবার করা হলো। যাঁকে ঘিরে এ জনপদ গড়ে উঠেছে, তিনি এখনো সেই একই নিরাপত্তা চাইছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safety Asked, Then Given",
+          "bn": "নিরাপত্তা চাওয়া, নিরাপত্তা পাওয়া"
+        },
+        "p": [
+          {
+            "en": "What kind of security is asked for? The commentators gloss aminan in slightly different terms. At-Tabari: a city whose people and inhabitants are safe. Al-Baghawi: a place possessing safety, in which people are kept safe. Al-Muyassar: a city of security, in which everyone within it is safe. At-Tabari, al-Baghawi and as-Sa'di identify the city as al-Haram, the sanctuary, while al-Qurtubi and al-Muyassar simply name Makkah, al-Qurtubi adding that the matter was discussed under al-Baqarah. Ibn Kathir says plainly that Allah answered the prayer, and cites 29:67 and 3:96 and 3:97, which speak of the sanctuary as secure.",
+            "bn": "কোন ধরনের নিরাপত্তা চাওয়া হচ্ছে? আমিনান শব্দের ব্যাখ্যা তাফসীরকারেরা দেন সামান্য ভিন্ন ভাষায়। তাবারী: এমন নগরী, যার অধিবাসী ও বাসিন্দারা নিরাপদ। বাগাভী: নিরাপত্তাওয়ালা জায়গা, যেখানে মানুষকে নিরাপদ রাখা হয়। মুয়াসসার: নিরাপত্তার নগরী, যার ভেতরে যে-ই থাকুক, সে নিরাপদ। তাবারী, বাগাভী ও সা'দী নগরীটিকে চিহ্নিত করেন আল-হারাম, অর্থাৎ সংরক্ষিত পবিত্র এলাকা বলে। কুরতুবী আর মুয়াসসার সরাসরি মক্কার নাম নেন, আর কুরতুবী জানিয়ে দেন, বিষয়টি সূরা বাকারায় আলোচিত হয়েছে। ইবন কাসীর সাফ জানান, আল্লাহ এ দোয়া কবুল করেছেন। প্রমাণ হিসেবে তিনি উল্লেখ করেন ২৯:৬৭ আর ৩:৯৬ ও ৩:৯৭ আয়াত, যেখানে হারামকে নিরাপদ বলা হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di divides the answer in two. Allah granted the prayer, he writes, both in His law and in His decree. In the law, He made the sanctuary sacred. In the decree, He made easy the means that guard its sanctity, as is well known, so that no wrongdoer has intended it with harm without Allah breaking him, as He did with the People of the Elephant and others. One answer lives in rulings that people are told to keep; the other in what Allah brings about in events.",
+            "bn": "সা'দী জবাবটিকে দুই ভাগে দেখেন। তিনি লেখেন, আল্লাহ দোয়াটি কবুল করেছেন শরীয়তেও, তাকদীরেও। শরীয়তে তিনি হারামকে পবিত্র ও সংরক্ষিত ঘোষণা করেছেন। তাকদীরে তিনি এর মর্যাদা রক্ষার উপায়গুলো সহজ করে দিয়েছেন, যা সবার জানা। এমনকি কোনো জালিম খারাপ উদ্দেশ্যে এর দিকে হাত বাড়ালে আল্লাহ তাকে চূর্ণ করে দিয়েছেন, যেমন করেছেন হস্তীবাহিনীর সঙ্গে, আর অন্যদের সঙ্গেও। একটি জবাব থাকে বিধানে, যা মানুষকে মেনে চলতে বলা হয়েছে। অন্যটি থাকে ঘটনার ভেতরে, যা আল্লাহ নিজে ঘটান।"
+          },
+          {
+            "en": "Mujahid, in a report that at-Tabari carries with its chain, gives a list of what was answered. Allah made this city safe, provided its people with fruits, made Ibrahim an imam, made from his offspring those who establish the prayer, accepted his supplication, showed him his rites of worship and turned to him in mercy. The list gathers requests from several of Ibrahim's prayers in the Qur'an, not this verse alone. Mujahid's point is that none of them went unheard.",
+            "bn": "মুজাহিদের একটি বর্ণনা তাবারী সনদসহ এনেছেন। তাতে কবুল হওয়া দোয়াগুলোর একটা তালিকা আছে। আল্লাহ এ নগরীকে নিরাপদ করেছেন, এর অধিবাসীদের ফলমূল দিয়ে রিযিক দিয়েছেন, ইবরাহীম (আঃ)-কে ইমাম বানিয়েছেন, তাঁর বংশধরদের মধ্যে নামায কায়েমকারী রেখেছেন, তাঁর দোয়া কবুল করেছেন, তাঁকে ইবাদতের নিয়মকানুন দেখিয়েছেন আর রহমতের সঙ্গে তাঁর দিকে ফিরেছেন। তালিকাটিতে শুধু এই আয়াত নয়, কুরআনে ইবরাহীম (আঃ)-এর কয়েকটি দোয়ার আরজি একসঙ্গে জড়ো হয়েছে। মুজাহিদ বোঝাতে চান, এর একটিও অশ্রুত থাকেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept on the Far Side",
+          "bn": "দূরের পাশে সরিয়ে রাখা"
+        },
+        "p": [
+          {
+            "en": "Wa-jnubni wa-baniyya an na'buda al-asnam: and keep me and my sons away from worshipping idols. At-Tabari sets out the verb in three forms, janaba, jannaba and ajnaba, all meaning to keep someone away from a harm, and glosses the prayer as: put me and my sons far from the worship of idols. For the light form he quotes a line about a mother: she shakes out his cradle in tenderness for him, and keeps our unruly young she-camels away from him (our translation). Al-Qurtubi's gloss is close: make me stand to one side of their worship.",
+            "bn": "ওয়াজনুবনী ওয়া বানিয়্যা আন না'বুদাল আসনাম: আর আমাকে ও আমার ছেলেদের প্রতিমা পূজা থেকে দূরে রাখো। তাবারী ক্রিয়াটির তিনটি রূপ দেখান, জানাবা, জান্নাবা আর আজনাবা। তিনটিরই মানে কাউকে কোনো ক্ষতি থেকে দূরে রাখা। দোয়াটির ব্যাখ্যা তিনি করেন এভাবে: আমাকে আর আমার ছেলেদের মূর্তিপূজা থেকে দূরে সরিয়ে দাও। হালকা রূপটির সাক্ষী হিসেবে তিনি এক মায়ের কথা বলা একটি পঙক্তি আনেন: মমতায় সে শিশুর দোলনা ঝেড়ে দেয়, আর আমাদের অবাধ্য তরুণী উটনীগুলোকে তার কাছ থেকে দূরে রাখে (আমাদের অনুবাদ)। কুরতুবীর ব্যাখ্যাও কাছাকাছি: আমাকে এর ইবাদত থেকে এক পাশে সরিয়ে রাখো।"
+          },
+          {
+            "en": "Al-Qurtubi records that al-Jahdari and 'Isa read wa-ajnibni, with the hamza pronounced, and says the meaning is the same; al-Baghawi likewise lists the forms as one in sense, and a note in the printed at-Tabari mentions al-Farra' on regional usage. Then the object. Asnam is the plural of sanam, which at-Tabari defines as the fashioned image, and Mujahid, in the report at-Tabari carries, draws a line: the sanam is the shaped image, and whatever is not such an image is a wathan. The prayer itself names the act, that we worship, so the distance asked for is from the worship.",
+            "bn": "কুরতুবী জানান, জাহদারী ও ঈসা পড়েছেন ওয়া আজনিবনী, হামযা উচ্চারণ করে, আর অর্থ একই। বাগাভীও রূপগুলোকে এক অর্থের বলে তালিকা দেন। তাবারীর ছাপা সংস্করণের এক টীকায় আঞ্চলিক ব্যবহার নিয়ে ফাররা-র কথাও আছে। এবার বস্তুটির কথা। আসনাম শব্দটি সানামের বহুবচন। তাবারী সানামের সংজ্ঞা দেন: গড়ে তোলা প্রতিমূর্তি। তাবারীর আনা বর্ণনায় মুজাহিদ একটা সীমারেখা টানেন। সানাম হলো আকৃতি দেওয়া মূর্তি, আর যা তেমন মূর্তি নয়, সেটা ওয়াসান। তবে দোয়াটি নিজেই কাজটির নাম বলে দেয়: যেন আমরা ইবাদত না করি। কাজেই দূরত্বটা চাওয়া হয়েছে ইবাদত থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Land and the Heart Together",
+          "bn": "ভূমি আর অন্তর একসঙ্গে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di notices how the two halves of the verse are joined. Having prayed for the city's safety, he writes, Ibrahim (AS) prayed for safety for himself and his sons: make me and them stand on a far side from the worship of idols, and from al-ilmam bi-ha, any coming near to them. The first half asks that the people of the place be safe from harm. The second asks that they be safe in their worship, and on as-Sa'di's reading the same word, amn, safety, stretches to cover both requests.",
+            "bn": "আয়াতের দুই অংশ কীভাবে জোড়া লেগেছে, সা'দী তা লক্ষ করেন। তিনি লেখেন, নগরীর নিরাপত্তার দোয়া করার পর ইবরাহীম (আঃ) নিজের আর ছেলেদের জন্যও নিরাপত্তা চাইলেন। আমাকে আর তাদেরকে মূর্তিপূজা থেকে দূরের এক পাশে রাখো, এমনকি এর ধারেকাছে যাওয়া থেকেও। প্রথম অংশের চাওয়া, জায়গাটির মানুষেরা যেন বিপদ থেকে নিরাপদ থাকে। দ্বিতীয় অংশের চাওয়া, তারা যেন তাদের ইবাদতে নিরাপদ থাকে। সা'দীর পাঠে একই শব্দ, আমন বা নিরাপত্তা, দুটো চাওয়াকেই ধারণ করে।"
+          },
+          {
+            "en": "As-Sa'di then names what made Ibrahim (AS) afraid for himself and his sons: the great number of people who had been tempted and tried by the worship of idols, which the next verse states. Ibn Kathir reads that verse the same way, as Ibrahim noting that multitudes were seduced by idols and declaring himself free of those who worshipped them. Verse 14:36 and its closing appeal to Allah's forgiveness belong to their own study. Here they show only that the request in this verse is not abstract: it comes from a man who knew how idols had led whole peoples astray.",
+            "bn": "এরপর সা'দী বলে দেন, নিজের আর ছেলেদের ব্যাপারে ইবরাহীম (আঃ)-এর ভয়ের কারণ কী ছিল। কারণ, বহু মানুষ মূর্তিপূজার ফিতনায় পড়েছে, তার পরীক্ষায় হেরেছে, আর পরের আয়াত সে কথাই বলে। ইবন কাসীরও সেই আয়াত একইভাবে পড়েন। ইবরাহীম (আঃ) জানাচ্ছেন যে অগণিত মানুষ মূর্তির মোহে পড়েছে, আর যারা তার পূজা করে তাদের সঙ্গে তিনি সম্পর্ক ছিন্ন করছেন। ১৪:৩৬ আয়াত আর তার শেষে আল্লাহর ক্ষমার দিকে ফেরার কথা আলাদা আলোচনার বিষয়। এখানে শুধু এটুকু বোঝা যায় যে এ আয়াতের চাওয়াটা কোনো তাত্ত্বিক কথা নয়। এটা এমন এক মানুষের দোয়া, যিনি জানতেন মূর্তি কীভাবে গোটা জাতিকে পথভ্রষ্ট করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Safe After the Friend?",
+          "bn": "খলীলের পরে কে নিশ্চিন্ত?"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi raises the obvious question himself. Ibrahim (AS) was protected from the worship of idols, so how does such a request make sense? His answer: for Ibrahim the prayer was for an increase in that protection and in steadiness. Ma'arif al-Qur'an starts from the same ground, that prophets are protected by Allah, so shirk, idol worship or sin cannot issue from them. It offers two reasons why Ibrahim named himself: either prophets too live under a constant fear, or his main concern was his children, and he included himself to impress on them how grave the matter was.",
+            "bn": "স্পষ্ট প্রশ্নটা বাগাভী নিজেই তোলেন। ইবরাহীম (আঃ) তো মূর্তিপূজা থেকে সুরক্ষিত ছিলেন, তাহলে এমন চাওয়ার মানে কী? তাঁর জবাব: ইবরাহীম (আঃ)-এর বেলায় এ দোয়া ছিল সেই হেফাজত আরও বাড়ানোর আর দৃঢ়তা চাওয়ার জন্য। মাআরিফুল কুরআনও একই জায়গা থেকে শুরু করে। নবীদের আল্লাহ হেফাজত করেন, তাই শিরক, মূর্তিপূজা বা গুনাহ তাঁদের থেকে প্রকাশ পেতে পারে না। দোয়ায় ইবরাহীম (আঃ) নিজের নাম কেন রাখলেন, মাআরিফ তার দুটি কারণ বলে। হয় নবীরাও সব সময় এক ধরনের ভয়ের মধ্যে থাকেন, নয়তো তাঁর আসল চিন্তা ছিল সন্তানদের নিয়ে। বিষয়টা কত গুরুতর, তা সন্তানদের মনে গেঁথে দিতেই তিনি নিজেকেও দোয়ায় শামিল করেছিলেন।"
+          },
+          {
+            "en": "Ibrahim at-Taymi, who used to preach to people, drew a lesson for his hearers from the verse. At-Tabari and al-Qurtubi both record his words: who is safe from trial after Allah's Friend Ibrahim, when he says, keep me and my sons away from worshipping idols? Al-Qurtubi's version ends with the phrase as my father and my people worshipped them. At-Taymi's point is about the listener, not about Ibrahim (AS). If the one Allah took as His Friend asked to be kept, no one else can treat his own steadiness as something owed to him.",
+            "bn": "ইবরাহীম আত-তাইমী মানুষকে ওয়াজ-নসীহত করতেন। এ আয়াত থেকে তিনি শ্রোতাদের জন্য একটা শিক্ষা বের করেছিলেন। তাবারী ও কুরতুবী দুজনেই তাঁর কথাটি লিখে রেখেছেন: আল্লাহর খলীল ইবরাহীম যখন বলেন, আমাকে আর আমার ছেলেদের প্রতিমা পূজা থেকে দূরে রাখো, তখন তাঁর পরে আর কে বিপদ থেকে নিশ্চিন্ত থাকতে পারে? কুরতুবীর বর্ণনায় কথাটির শেষে আছে: যেমন আমার পিতা আর আমার জাতি তার পূজা করেছিল। আত-তাইমীর কথাটা শ্রোতাকে নিয়ে, ইবরাহীম (আঃ)-কে নিয়ে নয়। আল্লাহ যাঁকে খলীল হিসেবে গ্রহণ করেছেন, তিনিই যদি টিকে থাকার জন্য দোয়া করেন, তবে আর কেউ নিজের দৃঢ়তাকে নিজের পাওনা ভাবতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Own Sons, or His Line?",
+          "bn": "নিজের ছেলেরা, নাকি গোটা বংশ?"
+        },
+        "p": [
+          {
+            "en": "Who are the sons in baniyya? Al-Baghawi states the difficulty: many of Ibrahim's descendants did worship idols, so where is the answer? His reply is that Ibrahim meant the sons of his own loins, and none of them worshipped an idol. Al-Qurtubi says the same and counts them as eight. Mujahid, in at-Tabari, says that Allah answered the prayer in his children, and none of them worshipped an idol after it. Under it is said, al-Baghawi adds that the prayer was for the believers among his sons, and al-Qurtubi that it was for those Allah willed him to pray for.",
+            "bn": "বানিয়্যা, আমার ছেলেরা, বলতে কারা? জটিলতাটা বাগাভী খুলে বলেন। ইবরাহীম (আঃ)-এর বংশধরদের অনেকেই তো মূর্তিপূজা করেছে, তাহলে দোয়া কবুল হলো কোথায়? তাঁর জবাব, ইবরাহীম (আঃ) বুঝিয়েছেন নিজের ঔরসের ছেলেদের, আর তাদের কেউ মূর্তিপূজা করেনি। কুরতুবীও একই কথা বলেন, আর জানান, তারা ছিল মোট ৮ জন। তাবারীর আনা বর্ণনায় মুজাহিদ বলেন, আল্লাহ তাঁর সন্তানদের ব্যাপারে দোয়াটি কবুল করেছেন, তাই দোয়ার পর তাদের কেউ মূর্তিপূজা করেনি। 'বলা হয়' কথাটি জুড়ে দুটি মতও এসেছে। বাগাভীর বর্ণনায়, দোয়াটি ছিল তাঁর বংশের ঈমানদারদের জন্য। কুরতুবীর বর্ণনায়, আল্লাহ যাদের জন্য তাঁকে দোয়া করাতে চেয়েছেন, তাদের জন্য।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes up the harder case of Makkah, whose people were largely Ibrahim's descendants and among whom idol worship was widespread. Through al-Bahr al-Muhit it relays an answer from Sufyan ibn 'Uyayna: none of Isma'il's line truly took to idol worship. When Jurhum took Makkah and drove them from the Haram, they carried stones from it out of love for the sacred place, and kept them before them in worship or went around them, at first with no wish to turn from Allah. In time that very practice became the cause of idol worship. These readings differ, and none of them is settled here.",
+            "bn": "মাআরিফুল কুরআন কঠিনতর প্রশ্নটা তোলে মক্কা নিয়ে। সেখানকার মানুষ বেশির ভাগই ইবরাহীম (আঃ)-এর বংশধর, অথচ তাদের মধ্যে মূর্তিপূজা ছিল ব্যাপক। আল-বাহরুল মুহীতের সূত্রে মাআরিফ সুফিয়ান ইবন উয়াইনার একটি জবাব আনে: ইসমাঈল (আঃ)-এর বংশের কেউ আসলে মূর্তিপূজা গ্রহণ করেনি। জুরহুম গোত্র মক্কা দখল করে তাদের হারাম থেকে বের করে দিলে তারা পবিত্র জায়গার প্রতি ভালোবাসা থেকে সেখানকার কিছু পাথর সঙ্গে নিয়ে যায়। ইবাদতের সময় তারা সেগুলো সামনে রাখত, বা সেগুলোর চারপাশে তাওয়াফ করত। শুরুতে আল্লাহ থেকে মুখ ফেরানোর কোনো ইচ্ছা তাদের ছিল না। সময়ের পরিক্রমায় সেই রীতিই মূর্তিপূজার কারণ হয়ে দাঁড়ায়। মতগুলো ভিন্ন, আর এখানে কোনোটির পক্ষে রায় দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praying Over the Whole House",
+          "bn": "গোটা পরিবারের জন্য দোয়া"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir draws one practical rule from the verse: it is fitting for everyone who supplicates to pray for himself, his parents and his offspring. Ibrahim (AS) does exactly that across this passage. Here he asks for himself and his sons; at 14:37 he asks for the family he settled by the House, and at 14:40 and 14:41, which have their own article, for his line and his parents. The verse teaches by example: a prayer for one's children's faith, made with oneself inside it.",
+            "bn": "এ আয়াত থেকে ইবন কাসীর একটি কাজের নিয়ম বের করেন: যে-ই দোয়া করে, তার উচিত নিজের জন্য, বাবা-মায়ের জন্য আর সন্তানদের জন্য দোয়া করা। এই অংশজুড়ে ইবরাহীম (আঃ) ঠিক তা-ই করেছেন। এখানে চাইছেন নিজের আর ছেলেদের জন্য। ১৪:৩৭ আয়াতে চেয়েছেন ঘরের পাশে বসিয়ে আসা পরিবারের জন্য। আর ১৪:৪০ ও ১৪:৪১ আয়াতে, যাদের আলাদা আলোচনা আছে, চেয়েছেন বংশধর আর বাবা-মায়ের জন্য। আয়াতটি শেখায় উদাহরণ দিয়ে: সন্তানের ঈমানের জন্য দোয়া, যার ভেতরে দোয়াকারী নিজেও আছেন।"
+          },
+          {
+            "en": "No commentary fetched for this verse attaches a sound hadith to it. Sahih Muslim (202) records the Prophet ﷺ reciting Ibrahim's words from the next verse, together with those of 'Isa (AS) in 5:118, then raising his hands and weeping for his Umma; that report belongs to 14:36. One thing remains to be said plainly. The verse describes a prophet's prayer against idol worship, and it licenses nothing against any living person or community. Its whole demand falls on the one who prays it, and on his own house.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। সহীহ মুসলিমে (২০২) আছে, নবী ﷺ পরের আয়াতে ইবরাহীম (আঃ)-এর কথা আর ৫:১১৮ আয়াতে ঈসা (আঃ)-এর কথা তিলাওয়াত করলেন, তারপর দুই হাত তুলে নিজের উম্মতের জন্য কাঁদলেন। সেই বর্ণনা ১৪:৩৬ আয়াতের। শেষে একটা কথা সোজাসুজি বলা দরকার। আয়াতটি মূর্তিপূজার বিরুদ্ধে একজন নবীর দোয়ার বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না। এর পুরো দাবি যে দোয়া করে তার নিজের উপর, আর তার নিজের ঘরের উপর।"
+          }
+        ]
+      }
+    ]
+  },
   "14:37": {
     "sections": [
       {

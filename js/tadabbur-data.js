@@ -46277,6 +46277,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you are wronged, take it to Allah and wait for His decision, and guard yourself against the arrogance that turns from the truth and dares its consequence.",
     "lessonBn": "অন্যায়ের শিকার হলে বিষয়টা আল্লাহর কাছে সোপর্দ করুন আর তাঁর ফায়সালার অপেক্ষা করুন। আর সেই অহংকার থেকে নিজেকে বাঁচান, যা সত্য থেকে মুখ ফিরিয়ে তার পরিণামকেই চ্যালেঞ্জ করে।"
+  },
+  "14:35": {
+    "reflectionEn": "Ibrahim (AS) stands in a city that was once an empty valley and asks for two kinds of safety. The first is for the place: make this city secure. The second reaches further: keep me and my sons away from worshipping idols. This is the prophet who broke idols with his own hands, and still he asks his Lord for that protection, and asks it for his children in the same breath. A safe house is worth little if the hearts inside it drift. So the verse turns back on me. When I pray for my home, do I ask only that it be guarded from harm, or also that the people in it be kept in the worship of Allah alone?",
+    "reflectionBn": "এক সময়ের জনশূন্য উপত্যকা এখন নগরী। সেখানে দাঁড়িয়ে ইবরাহীম (আঃ) দুই রকম নিরাপত্তা চান। প্রথমটা জায়গার জন্য: এ নগরীকে নিরাপদ করো। দ্বিতীয়টা আরও গভীরে যায়: আমাকে আর আমার ছেলেদের প্রতিমা পূজা থেকে দূরে রাখো। যিনি নিজ হাতে মূর্তি ভেঙেছিলেন, সেই নবীই রবের কাছে এই হেফাজত চাইছেন, আর একই নিঃশ্বাসে চাইছেন সন্তানদের জন্যও। ঘর নিরাপদ, অথচ ভেতরের মানুষগুলোর অন্তর পথ হারাচ্ছে, এমন নিরাপত্তার দাম সামান্য। তাই আয়াতটা আমার দিকেই ফিরে আসে। ঘরের জন্য দোয়া করার সময় আমি কি শুধু বিপদ থেকে বাঁচার কথা বলি? নাকি এটাও চাই, ঘরের মানুষগুলো যেন কেবল আল্লাহরই ইবাদতে টিকে থাকে?",
+    "pointsEn": [
+      "When I make du'a for my home, how much of it is about safety and comfort, and how much about the faith of the people in it?",
+      "Is there anything in my faith I treat as settled for good, though I have never once asked Allah to keep it for me?",
+      "Do my children ever hear me ask for their guidance, or do they only see me worry about their prospects?",
+      "What is slowly taking a place in my life that belongs to Allah alone, even though I would never call it an idol?",
+      "When I ask for protection, do I include myself, or do I only pray it over others?"
+    ],
+    "pointsBn": [
+      "ঘরের জন্য যখন দোয়া করি, তার কতটা জুড়ে থাকে নিরাপত্তা আর আরাম, আর কতটা ঘরের মানুষগুলোর ঈমান?",
+      "ঈমানের এমন কিছু কি আছে যাকে আমি চিরস্থায়ী ধরে নিয়েছি, অথচ একবারও আল্লাহর কাছে চাইনি যেন তিনি তা ধরে রাখেন?",
+      "আমার সন্তানেরা কি কখনো আমাকে তাদের হেদায়াতের জন্য দোয়া করতে শোনে, নাকি শুধু তাদের ভবিষ্যৎ নিয়ে দুশ্চিন্তা করতে দেখে?",
+      "আমার জীবনে কোন জিনিস ধীরে ধীরে এমন জায়গা দখল করছে যা কেবল আল্লাহর, যদিও আমি কখনো তাকে মূর্তি বলব না?",
+      "হেফাজত চাওয়ার সময় আমি কি নিজেকেও তাতে রাখি, নাকি শুধু অন্যদের জন্য চাই?"
+    ],
+    "lessonEn": "Ask Allah to keep you and your children firm in worshipping Him alone, and pray for the faith of your household as earnestly as for its safety.",
+    "lessonBn": "আল্লাহর কাছে চান, তিনি যেন আপনাকে আর আপনার সন্তানদের কেবল তাঁরই ইবাদতে অটল রাখেন। ঘরের নিরাপত্তার জন্য যেমন দোয়া করেন, ঘরের মানুষের ঈমানের জন্যও তেমনি মন দিয়ে দোয়া করুন।"
   }
 };
 
