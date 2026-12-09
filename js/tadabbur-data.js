@@ -53369,6 +53369,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every good you do benefits your own soul and every wrong harms it; your Lord wrongs no one, so own your deeds instead of looking for someone to blame.",
     "lessonBn": "আপনার প্রতিটি ভালো কাজ আপনার নিজের নফসের উপকারে আসে, প্রতিটি অন্যায় তারই ক্ষতি করে। আপনার রব কারও প্রতি যুলম করেন না, তাই দোষ চাপানোর লোক না খুঁজে নিজের আমলের দায় নিজে নিন।"
+  },
+  "43:17": {
+    "reflectionEn": "News comes that a daughter is born, and the verse calls it glad tidings. Yet the man who hears it goes dark in the face and holds his grief inside. He is the same man who says the Most Merciful has daughters. What he cannot welcome under his own roof, he assigns to his Lord. The verse sets that darkened face before us as the picture of a contradiction: a gift received as a loss, and a claim about Allah built on a measure its speaker would never accept for himself. It blames the reaction, never the child. So I ask whether my welcome for what Allah sends depends on my having chosen it, and whether I hold anyone to a measure I would refuse for myself.",
+    "reflectionBn": "খবর আসে, ঘরে মেয়ে জন্মেছে। আয়াত এই খবরের নাম দিয়েছে সুসংবাদ। অথচ যে শোনে, তার মুখ কালো হয়ে যায়, দুঃখটা সে ভেতরে চেপে রাখে। এই লোকই আবার বলে, দয়াময়ের নাকি কন্যা আছে। নিজের ঘরে যাকে সে হাসিমুখে বরণ করতে পারে না, তাকেই সে জুড়ে দেয় নিজের রবের সঙ্গে। কালো হয়ে যাওয়া সেই মুখ আয়াত আমাদের সামনে রাখে এক স্ববিরোধের ছবি হিসেবে। এসেছিল উপহার, সে নিয়েছে লোকসান হিসেবে। আর আল্লাহ সম্পর্কে দাবি করেছে এমন মাপে, যে মাপ নিজের বেলায় সে কখনো মানত না। আয়াতের নিন্দা ওই প্রতিক্রিয়ার, সন্তানের কখনো নয়। তাই নিজেকে জিজ্ঞেস করি: আল্লাহ যা পাঠান, তা খুশিমনে নেওয়া কি নির্ভর করে আমি নিজে সেটা বেছে নিয়েছি কি না তার উপর? আর নিজের বেলায় যে মাপ মানতাম না, সেই মাপে কি আমি কাউকে মাপি?",
+    "pointsEn": [
+      "When something arrives that I did not ask for, is my first thought that Allah sent it, or that I have lost something?",
+      "Is my joy at the birth of a girl, in my own family or a friend's, as full and as openly spoken as my joy at a boy?",
+      "Is there anything I would be ashamed to have said about me that I am still willing to say about someone else?",
+      "What do I believe or repeat about Allah that comes from my own habits rather than from what He has said of Himself?",
+      "When I have no answer to give, do I go quiet and nurse a grievance, or do I let the truth change my mind?"
+    ],
+    "pointsBn": [
+      "না চাইতে যখন কিছু এসে পড়ে, আমার প্রথম ভাবনা কোনটা: আল্লাহ এটা পাঠিয়েছেন, নাকি আমার কিছু খোয়া গেল?",
+      "নিজের পরিবারে বা বন্ধুর ঘরে মেয়ে জন্মালে আমার আনন্দ কি ততটাই পূর্ণ আর ততটাই খোলাখুলি, ছেলে জন্মালে যতটা হয়?",
+      "নিজের সম্পর্কে যে কথা শুনলে আমি লজ্জা পেতাম, এমন কোনো কথা কি এখনো অন্যের সম্পর্কে বলতে আমার বাধে না?",
+      "আল্লাহ সম্পর্কে আমি যা বিশ্বাস করি বা মুখে বলি, তার কতটা আসে তিনি নিজের সম্পর্কে যা বলেছেন সেখান থেকে, আর কতটা আমার নিজের অভ্যাস থেকে?",
+      "দেওয়ার মতো জবাব যখন থাকে না, আমি কি চুপ হয়ে মনে ক্ষোভ পুষে রাখি, নাকি সত্যকে আমার মত বদলাতে দিই?"
+    ],
+    "lessonEn": "Welcome what Allah sends as the glad news He calls it, and never say of Him, or of anyone, what you would refuse to have said of yourself.",
+    "lessonBn": "আল্লাহ যা পাঠান, তিনি যে নামে ডেকেছেন সেই সুসংবাদ হিসেবেই তা গ্রহণ করুন। আর নিজের সম্পর্কে যে কথা শুনতে রাজি নন, তা আল্লাহ সম্পর্কে বা অন্য কারও সম্পর্কে কখনো বলবেন না।"
   }
 };
 

@@ -1035,6 +1035,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Tidings That Darkened a Face",
+          "bn": "যে সুসংবাদে মুখ কালো হলো"
+        },
+        "p": [
+          {
+            "en": "Wa idha bushshira ahaduhum bima daraba li-r-Rahmani mathalan zalla wajhuhu muswaddan wa huwa kazim: and when one of them is given tidings of what he has set forth for the Most Merciful as a likeness, his face becomes dark, and he suppresses grief. The verse follows straight on from the question of 43:16: has He taken daughters from what He creates, and chosen sons for you? Ibn Kathir introduces this verse as tamam al-inkar, the completion of the rebuke, and the question is now pressed home with a picture of the man himself.",
+            "bn": "ওয়া ইযা বুশশিরা আহাদুহুম বিমা দারাবা লির-রাহমানি মাসালান যাল্লা ওয়াজহুহু মুসওয়াদ্দান ওয়া হুয়া কাযীম: তাদের কোনো একজনকে যখন সেই জিনিসের সুসংবাদ দেওয়া হয়, যাকে সে দয়াময়ের জন্য উপমা বানিয়েছে, তখন তার মুখ কালো হয়ে যায়, আর সে দুঃখ চেপে রাখে। ঠিক আগের আয়াত ৪৩:১৬ প্রশ্ন তুলেছিল: তিনি কি নিজের সৃষ্টি থেকে কন্যা নিয়েছেন, আর তোমাদের জন্য বেছে রেখেছেন পুত্র? ইবন কাসীর এ আয়াতের পরিচয় দেন তামামুল ইনকার বলে, অর্থাৎ ভর্ৎসনার পূর্ণতা। প্রশ্নটা এবার শেষ পর্যন্ত পৌঁছে যায় খোদ লোকটার ছবি এঁকে।"
+          },
+          {
+            "en": "Who is the one? At-Tabari says: one of these associators who made for Allah a portion of His servants, that is, the people of 43:15. Ibn Kathir says: one of these, when he is given news of what they assigned to Allah of daughters. So the verse narrows from a crowd to a single man. Until now the passage has spoken of them together, as those who assigned and those for whom sons were chosen. Here one of them is alone with a piece of news, and his face gives him away before he says a word.",
+            "bn": "কে সেই একজন? তাবারী বলেন: এই মুশরিকদেরই একজন, যারা আল্লাহর বান্দাদের একাংশকে তাঁর অংশ বানিয়েছিল, মানে ৪৩:১৫ আয়াতের লোকেরা। ইবন কাসীর বলেন: এদেরই কেউ, যখন তাকে সেই কন্যার খবর দেওয়া হয়, যা তারা আল্লাহর নামে আরোপ করেছিল। আয়াত এভাবে ভিড় থেকে নেমে আসে একজন মানুষে। এতক্ষণ কথা চলছিল দল ধরে: তারা আরোপ করেছে, তাদের জন্য পুত্র বাছাই হয়েছে। এখানে তাদের একজন একা দাঁড়িয়ে একটা খবরের মুখোমুখি। মুখে কিছু বলার আগেই তার চেহারা তাকে ধরিয়ে দেয়।"
+          },
+          {
+            "en": "The verb is bushshira, the verb of good news, and the translation keeps that sense: is given good tidings. The commentators keep the same root even while describing the reaction. At-Tabari and Ibn Kathir both speak of su' ma bushshira bihi, the evil of what he was given tidings of. The Muyassar speaks of su' al-bishara bi-l-untha, the evil of the tidings of the female. The word for the news stays glad throughout. It is the hearer who receives it as an evil.",
+            "bn": "ক্রিয়াটি বুশশিরা, যা সুখবর দেওয়ার ক্রিয়া, আর অনুবাদেও সে অর্থ রাখা হয়েছে: সুসংবাদ দেওয়া হয়। প্রতিক্রিয়ার বর্ণনা দিতে গিয়েও তাফসীরকারেরা একই ধাতু ধরে রাখেন। তাবারী আর ইবন কাসীর দুজনেই বলেন সূউ মা বুশশিরা বিহি, যে সুসংবাদ তাকে দেওয়া হলো তার মন্দ দিক। মুয়াসসার বলে সূউল বিশারাতি বিল-উনসা, কন্যার সুসংবাদের মন্দ দিক। খবরের নাম কিন্তু শেষ পর্যন্ত সুসংবাদই থাকে। মন্দ বলে তাকে গ্রহণ করে শ্রোতা নিজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Likeness Set for the Merciful",
+          "bn": "দয়াময়ের জন্য গড়া উপমা"
+        },
+        "p": [
+          {
+            "en": "Bima daraba li-r-Rahmani mathalan: of what he set forth for the Most Merciful as a likeness. At-Tabari explains it as what he likened to Allah, so that he made a resemblance for Him, and that, he says, is what this man described Him with: that He has daughters. He then gives two early glosses with their chains. From Mujahid, through Ibn Abi Najih: a child. From Qatada: what he assigned to Allah. The two do not compete. One names the thing, and the other names the act.",
+            "bn": "বিমা দারাবা লির-রাহমানি মাসালান: যাকে সে দয়াময়ের জন্য উপমা বানিয়েছে। তাবারী এর ব্যাখ্যা করেন এভাবে: সে আল্লাহর সঙ্গে যার তুলনা টেনেছে, তাঁর জন্য একটা সাদৃশ্য দাঁড় করিয়েছে। তাঁর ভাষায় সেটা হলো লোকটার সেই বর্ণনা যে তাঁর কন্যা আছে। এরপর তিনি সনদসহ প্রথম যুগের দুটি ব্যাখ্যা আনেন। ইবন আবী নাজীহের সূত্রে মুজাহিদ বলেন: সন্তান। কাতাদা বলেন: যা সে আল্লাহর জন্য নির্ধারণ করেছে। দুটো ব্যাখ্যায় বিরোধ নেই। একটি জিনিসটার নাম বলে, অন্যটি কাজটার।"
+          },
+          {
+            "en": "Why call a child a likeness? Al-Baghawi answers in one clause: what he made as a shabah, a resemblance, for Allah, because the child of every thing resembles it. Al-Qurtubi gives the same reasoning at more length: whoever allows that the angels are daughters of Allah has made the angels a likeness of Allah, because a child is of the same kind as its parent and resembles it. On their reasoning, to ascribe a child to Allah is already to ascribe to Him something like Himself, and that is where the claim breaks.",
+            "bn": "সন্তানকে উপমা বলা হলো কেন? বাগাভী এক বাক্যে জবাব দেন: আল্লাহর জন্য সে একটা শাবাহ, মানে সাদৃশ্য বানিয়েছে, কারণ প্রত্যেক জিনিসের সন্তান সেই জিনিসের মতোই হয়। কুরতুবী একই যুক্তি আরেকটু খুলে বলেন। যে ফেরেশতাদের আল্লাহর কন্যা হওয়া মেনে নেয়, সে ফেরেশতাদের আল্লাহর সদৃশ বানিয়ে ফেলল। কারণ সন্তান পিতার জাতেরই হয়, তার মতোই হয়। তাঁদের যুক্তিতে আল্লাহর প্রতি সন্তান আরোপ করা মানেই তাঁর মতো কিছু তাঁর প্রতি আরোপ করা। দাবিটা ভেঙে পড়ে ঠিক সেখানেই।"
+          },
+          {
+            "en": "Ibn Kathir, the Muyassar and as-Sa'di go straight to what the likeness was: daughters, the female. Al-Qurtubi opens his entry in the same way: the news is that a daughter has been born to him. So the commentators agree on the referent and differ only in how much they draw from the word. Notice too the name in the sentence. It is not lillah, for Allah, but li-r-Rahman, for the Most Merciful, a name that comes again in 43:19 and 43:20. The man gives to the Most Merciful a child he himself cannot receive with a glad face.",
+            "bn": "ইবন কাসীর, মুয়াসসার আর সা'দী সরাসরি বলে দেন উপমাটা কী: কন্যা সন্তান। কুরতুবীও তাঁর আলোচনা শুরু করেন এভাবেই: খবর এসেছে, তার একটি মেয়ে জন্মেছে। তাহলে কীসের কথা হচ্ছে, তাতে তাফসীরকারেরা একমত। পার্থক্য কেবল শব্দটা থেকে কে কতটা বের করে আনেন তাতে। আয়াতের নামটাও লক্ষ করার মতো। লিল্লাহ, আল্লাহর জন্য নয়, বরং লির-রাহমান, দয়াময়ের জন্য। এই নাম আবার আসে ৪৩:১৯ ও ৪৩:২০ আয়াতে। যে সন্তানকে লোকটা নিজে হাসিমুখে গ্রহণ করতে পারে না, তাকেই সে জুড়ে দেয় দয়াময়ের নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Darkened at What, Exactly",
+          "bn": "মুখ কালো হলো ঠিক কীসে"
+        },
+        "p": [
+          {
+            "en": "Zalla wajhuhu muswaddan: his face becomes dark. Al-Qurtubi glosses zalla as sara, became, and offers two reasons for the darkness, each introduced with qila, it is said. One: because the likeness he set forth is shown to be void. The other: because of the female he was told of, and for this he points to Surat an-Nahl, where 16:58 reads: and when one of them is informed of the female, his face becomes dark. He lists both and does not choose between them.",
+            "bn": "যাল্লা ওয়াজহুহু মুসওয়াদ্দান: তার মুখ কালো হয়ে যায়। কুরতুবী যাল্লার অর্থ করেন সারা, অর্থাৎ হয়ে গেল। মুখ কালো হওয়ার দুটি কারণ তিনি দেন, দুটিই কীলা, মানে 'বলা হয়' দিয়ে। একটি হলো: সে যে উপমা দাঁড় করিয়েছিল, তা অসার প্রমাণিত হয়েছে বলে। অন্যটি: কন্যার যে খবর তাকে দেওয়া হলো, সে কারণে। দ্বিতীয়টির পক্ষে তিনি সূরা নাহলের দিকে ইঙ্গিত করেন। সেখানে ১৬:৫৮ আয়াত বলছে: তাদের কাউকে যখন কন্যার খবর দেওয়া হয়, তার মুখ কালো হয়ে যায়। দুটি মতই তিনি রাখেন, কোনোটিকে বেছে নেন না।"
+          },
+          {
+            "en": "The others give the second reason without mentioning the first. At-Tabari: the face stays dark from the evil of what he was told of, the daughters. Ibn Kathir: he disdains it to the utmost, and gloom comes over him. The Muyassar: from the evil of the tidings of the female. As-Sa'di: from his dislike and the intensity of his hatred of it. So the two explanations sit side by side in al-Qurtubi alone, and he leaves them there. This article leaves them there too, without settling between them.",
+            "bn": "বাকিরা প্রথম কারণের উল্লেখই করেন না, সরাসরি দ্বিতীয়টি বলেন। তাবারী: কন্যার যে খবর তাকে দেওয়া হলো, তার মন্দত্বে মুখ কালো হয়ে থাকে। ইবন কাসীর: সে চরম ঘৃণায় নাক সিটকায়, আর তাকে বিষণ্নতা ঘিরে ধরে। মুয়াসসার: কন্যার সুসংবাদের মন্দত্বে। সা'দী: তার অপছন্দ আর তীব্র বিদ্বেষের কারণে। দুটি ব্যাখ্যা তাহলে পাশাপাশি আছে কেবল কুরতুবীর কাছে, আর তিনি সেভাবেই রেখে দেন। এ লেখাও দুটির কোনোটির পক্ষে রায় না দিয়ে সেভাবেই রাখছে।"
+          },
+          {
+            "en": "Al-Qurtubi also describes how such men behaved at such a birth. When one of them was told that a female had been born to him, he became distressed, his face turned ashen with anger and regret, and he was full of anguish. He then notes, without naming any reader, that the word was also read muswaddun and muswaaddun, and he sets out more than one way of parsing the sentence. These are recorded here as he gives them, and nothing in this reflection is built on them.",
+            "bn": "এমন জন্মের সময় এ লোকেরা কেমন আচরণ করত, কুরতুবী তারও বর্ণনা দেন। তাদের কোনো একজনকে যখন বলা হতো তার মেয়ে হয়েছে, সে মনমরা হয়ে যেত। রাগে আর আক্ষেপে তার মুখ ছাইরঙা হয়ে উঠত, বুক ভরে যেত যন্ত্রণায়। এরপর তিনি কোনো কারীর নাম না নিয়ে জানান, শব্দটি মুসওয়াদ্দুন ও মুসওয়াআদ্দুন রূপেও পড়া হয়েছে। বাক্যটির ব্যাকরণগত বিশ্লেষণের একাধিক পথও তিনি দেখান। এগুলো এখানে তাঁর দেওয়া রূপেই উল্লেখ করা হলো। এ লেখার কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kazim: Grief Held Down",
+          "bn": "কাযীম: চেপে রাখা দুঃখ"
+        },
+        "p": [
+          {
+            "en": "Wa huwa kazim: and he suppresses grief. At-Tabari glosses it with one word, hazin, grieved, and supports it from Qatada through his chain: that is, grieved. Al-Qurtubi gives three glosses. Grieved, from Qatada. Makrub, distressed, from 'Ikrima. And, under it is said, sakit, silent. He then explains the silence: it comes from the corruption of his likeness and the falsity of his argument. On that gloss the man is quiet because he has nothing he can say.",
+            "bn": "ওয়া হুয়া কাযীম: আর সে দুঃখ চেপে রাখে। তাবারী একটিমাত্র শব্দে এর অর্থ করেন: হাযীন, দুঃখিত। পক্ষে সনদসহ আনেন কাতাদার কথা: অর্থাৎ দুঃখিত। কুরতুবী তিনটি অর্থ দেন। দুঃখিত, কাতাদার মতে। মাকরূব, যন্ত্রণাকাতর, ইকরিমার মতে। আর 'বলা হয়' দিয়ে তৃতীয়টি: সাকিত, নীরব। নীরবতার কারণও তিনি বলে দেন: তার উপমা বিকৃত, তার যুক্তি অসার। এই অর্থ ধরলে লোকটা চুপ, কারণ তার বলার মতো কিছুই নেই।"
+          },
+          {
+            "en": "The Muyassar: grieved, and filled with worry and distress. Al-Baghawi, after quoting 16:58, adds: from grief and rage. Ibn Kathir describes the same man from the outside: he hides from the people out of his shame at it, words that echo 16:59, he hides himself from the people because of the ill of which he has been informed. Read together, the glosses show one man from several sides at once: grief, distress, anger, silence and shame, all at a single piece of news.",
+            "bn": "মুয়াসসার বলে: দুঃখিত, দুশ্চিন্তা আর যন্ত্রণায় ভরা। বাগাভী ১৬:৫৮ আয়াত উদ্ধৃত করে যোগ করেন: দুঃখে ও ক্রোধে। ইবন কাসীর একই মানুষকে দেখেন বাইরে থেকে: লজ্জায় সে মানুষের কাছ থেকে লুকিয়ে থাকে। কথাটায় ১৬:৫৯ আয়াতের প্রতিধ্বনি, যেখানে বলা হয়েছে, যে খারাপ খবর তাকে দেওয়া হয়েছে তার কারণে সে লোকজন থেকে মুখ লুকায়। সব ব্যাখ্যা একসঙ্গে পড়লে একজন মানুষকেই নানা দিক থেকে দেখা যায়। দুঃখ, যন্ত্রণা, রাগ, নীরবতা আর লজ্জা, সবই একটিমাত্র খবরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Loathed at Home, Ascribed Above",
+          "bn": "ঘরে অপছন্দ, অথচ রবের নামে"
+        },
+        "p": [
+          {
+            "en": "Then the argument. Ibn Kathir draws out the question the verse is putting: so how do you disdain that, and ascribe it to Allah? The Muyassar asks: how can they accept for Allah what they do not accept for themselves? Exalted and hallowed is Allah, far above what the disbelievers say. As-Sa'di counts this among the faults of their claim and ends with his own question: so how do they make for Allah what they hate? Three commentators, three wordings, one charge of inconsistency.",
+            "bn": "এবার মূল যুক্তি। আয়াত যে প্রশ্ন তুলছে, ইবন কাসীর তা খুলে বলেন: যা তোমরা নিজেরা ঘৃণা করো, তা আল্লাহর প্রতি আরোপ করো কীভাবে? মুয়াসসারের প্রশ্ন: নিজেদের জন্য যা তারা পছন্দ করে না, আল্লাহর জন্য তা পছন্দ করে কী করে? কাফিররা যা বলে, আল্লাহ তা থেকে বহু ঊর্ধ্বে, পবিত্র। সা'দী একে তাদের দাবির দোষগুলোর একটি হিসেবে গোনেন, আর শেষ করেন নিজের প্রশ্ন দিয়ে: যা তারা অপছন্দ করে, তা আল্লাহর জন্য নির্ধারণ করে কেমন করে? তিনজন তাফসীরকার, তিন রকম ভাষা, কিন্তু অভিযোগ একটাই: স্ববিরোধ।"
+          },
+          {
+            "en": "As-Sa'di's wording is that the kind they ascribed to Allah, the daughters, was adwan as-sinfayn wa akrahuhuma lahum: the lower of the two kinds and the more hateful of them to them. The argument takes the ranking as these men held it and turns it on them. It does not adopt it. The Qur'an gives its own verdict on that ranking in the verse after the parallel in an-Nahl, once the man has weighed keeping the child in humiliation or burying it: evil is what they decide (16:59).",
+            "bn": "সা'দীর ভাষায়, তারা আল্লাহর প্রতি যে শ্রেণি আরোপ করেছিল, অর্থাৎ কন্যা, তা ছিল আদওয়ানুস সিনফাইনি ওয়া আকরাহুহুমা লাহুম: দুই শ্রেণির মধ্যে নিচু, আর তাদের কাছে বেশি অপছন্দের। যুক্তিটা ওই লোকদের নিজেদের মাপকাঠি তুলে নিয়ে তাদের দিকেই ঘুরিয়ে দেয়। মাপকাঠিটা নিজে গ্রহণ করে না। সে মাপের উপর কুরআনের নিজের রায় এসেছে নাহলের সমান্তরাল আয়াতের ঠিক পরেরটিতে। লোকটা যখন ভাবছে মেয়েকে অপমান সয়ে রেখে দেবে, নাকি মাটিতে পুঁতে ফেলবে, তখন আয়াত বলে: কত জঘন্য তাদের সিদ্ধান্ত (১৬:৫৯)।"
+          },
+          {
+            "en": "Al-Qurtubi frames the same point as an argument from the lesser to the greater. A man whose face darkens when something he does not accept is attached to him has all the more reason for his face to darken at attaching the like of it to one greater than himself; how much more, then, to Allah, Mighty and Majestic. The man's own darkened face is the evidence against him. He has already judged the thing unfit for himself, and he cannot then call it fit for his Lord.",
+            "bn": "কুরতুবী একই কথা সাজান ছোট থেকে বড়র দিকে যাওয়া যুক্তিতে। অপছন্দের কিছু নিজের সঙ্গে জুড়ে দেওয়া হলে যার মুখ কালো হয়ে যায়, নিজের চেয়ে মহান কারও সঙ্গে একই জিনিস জুড়ে দিতে তার মুখ আরও বেশি কালো হওয়ার কথা। তাহলে মহিমাময় আল্লাহর বেলায় কী বলা যায়! লোকটার কালো হয়ে যাওয়া মুখটাই তার বিরুদ্ধে সাক্ষী। জিনিসটা নিজের জন্য অযোগ্য, এ রায় সে আগেই দিয়ে ফেলেছে। এরপর আর সেটাকে নিজের রবের যোগ্য বলার পথ তার থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Scene in An-Nahl",
+          "bn": "নাহলে একই দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both send the reader to 16:58, and the two verses share their opening and their close almost word for word: when one of them is given tidings, his face becomes dark, and he suppresses grief. The difference is in the middle. An-Nahl names the news plainly, bi-l-untha, of the female. Here the news is named by what the man himself had said: what he set forth for the Most Merciful as a likeness. The same birth is now tied to his own claim, so his grief testifies against his creed.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই পাঠককে পাঠান ১৬:৫৮ আয়াতে। দুই আয়াতের শুরু আর শেষ প্রায় হুবহু এক: তাদের কাউকে যখন সুসংবাদ দেওয়া হয়, তার মুখ কালো হয়ে যায়, আর সে দুঃখ চেপে রাখে। পার্থক্য মাঝখানে। নাহল খবরটার নাম সোজাসুজি বলে: বিল-উনসা, কন্যার। আর এখানে খবরটার পরিচয় দেওয়া হয়েছে লোকটার নিজের কথা দিয়ে: যাকে সে দয়াময়ের জন্য উপমা বানিয়েছে। একই জন্মের খবর এবার জুড়ে গেছে তার নিজের দাবির সঙ্গে। ফলে তার দুঃখটাই তার আকীদার বিরুদ্ধে সাক্ষ্য দেয়।"
+          },
+          {
+            "en": "An-Nahl goes on in 16:59 to the man hiding from people and weighing what to do with the child. This verse stops at the suppressed grief, and 43:18 moves on to a further question about what they ascribe to Him. Ibn Kathir, in the abridged English, reads the whole passage beside two other verses: 6:136, where the associators set aside shares of crops and livestock, part for Allah and part for their partners, and 53:21 and 53:22: is the male for you and for Him the female? That, then, is an unjust division.",
+            "bn": "নাহল ১৬:৫৯ আয়াতে আরও এগিয়ে যায়: লোকটা মানুষের কাছ থেকে মুখ লুকায়, আর ভাবে সন্তানটাকে নিয়ে কী করবে। এ আয়াত থেমে যায় চেপে রাখা দুঃখে। তারপর ৪৩:১৮ আয়াত তারা তাঁর প্রতি যা আরোপ করে, সে বিষয়ে আরেকটি প্রশ্ন তোলে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ গোটা অংশটা পড়ে আরও দুই জায়গার পাশে রেখে। একটি ৬:১৩৬, যেখানে মুশরিকরা ফসল আর গবাদি পশুর ভাগ করে, এক ভাগ আল্লাহর, আরেক ভাগ তাদের শরিকদের। অন্যটি ৫৩:২১ ও ৫৩:২২: তোমাদের জন্য পুত্র আর তাঁর জন্য কন্যা? এ তো এক অন্যায় বণ্টন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Story Told Without Chain",
+          "bn": "সনদ ছাড়া বলা এক কাহিনি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a story without any chain. An Arab, he says, whose wife gave birth to a girl, stayed away from the house in which she was, and she answered him with lines of verse that begin ma li-Abi Hamza la ya'tina, what is the matter with Abu Hamza that he does not come to us. It is a story he relays with no chain at all, and nothing in this reflection rests on it. It shows only how the commentators pictured the behaviour the verse describes.",
+            "bn": "কুরতুবী কোনো সনদ ছাড়াই একটা কাহিনি যোগ করেন। এক আরবের স্ত্রী মেয়ে জন্ম দিলে সে যে ঘরে স্ত্রী ছিল, সেই ঘরে যাওয়া ছেড়ে দেয়। স্ত্রী তখন কবিতায় জবাব দেন, যার শুরু মা লি-আবী হামযা লা ইয়া'তীনা: আবূ হামযার কী হলো যে আমাদের কাছে আসে না? এ কাহিনি তিনি শুধু উল্লেখ করেন, এর কোনো সনদ দেন না। এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। আয়াত যে আচরণের ছবি আঁকে, তাফসীরকারেরা সেটাকে কীভাবে কল্পনা করেছেন, কাহিনিটা শুধু তা-ই দেখায়।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none gives an occasion of revelation, so the verse is read in its place, in the run of argument from 43:15 to 43:20. That run continues past this verse, and 43:20 brings the associators' next reply. What 43:17 adds to the run is a single human face. The verses around it argue in plurals and questions; this one shows what the claim looks like on the evening a daughter is born.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটি এর সঙ্গে কোনো হাদীস যুক্ত করেনি, কোনোটি নাযিলের প্রেক্ষাপটও দেয়নি। তাই আয়াতটি পড়তে হয় তার নিজের জায়গায়, ৪৩:১৫ থেকে ৪৩:২০ পর্যন্ত চলা যুক্তির ধারায়। ধারাটা এ আয়াতের পরেও চলতে থাকে, আর ৪৩:২০ আয়াতে আসে মুশরিকদের পরের জবাব। এ ধারায় ৪৩:১৭ যোগ করে একটি মানুষের মুখ। আশপাশের আয়াতগুলো যুক্তি দেয় বহুবচনে আর প্রশ্নে। এই আয়াত দেখায়, মেয়ে জন্মের সন্ধ্যায় সেই দাবির চেহারা কেমন হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faulting the Face, Not the Daughter",
+          "bn": "দোষ মুখের, মেয়ের নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse blames a reaction and a claim. It does not lower daughters, and it passes no judgement on women; the dark face is held up as the fault, not the child whose birth was announced. The verse describes what certain associators felt and said, and it licenses nothing against any living person or community. Whatever ranking of sons over daughters those men held belongs to them, and the passage brings it up only to turn it against them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত দোষ দিচ্ছে একটি প্রতিক্রিয়াকে আর একটি দাবিকে। কন্যাকে এখানে ছোট করা হয়নি, নারীদের সম্পর্কেও কোনো রায় দেওয়া হয়নি। দোষ হিসেবে সামনে আনা হয়েছে ওই কালো মুখ, যে সন্তানের জন্মের খবর এল সে নয়। কিছু মুশরিক যা অনুভব করেছিল আর যা বলেছিল, আয়াত শুধু তারই বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। ছেলেকে মেয়ের উপরে রাখার যে মাপ ওই লোকদের ছিল, তা তাদেরই। আয়াত তা তুলে আনে কেবল তাদের বিরুদ্ধে ঘুরিয়ে দিতে।"
+          },
+          {
+            "en": "What does the verse ask of a reader? First, to receive what Allah sends under the name He gives it: the birth was bishara, and the failure was in the hearing. Second, to test every claim about Allah against a plain question, would I accept this for myself? If the answer is no, al-Qurtubi's argument already says what follows. Third, to notice the silence the verse describes, the quiet of someone with no case, and to let such a silence end in correction rather than in sulking.",
+            "bn": "পাঠকের কাছে আয়াত কী চায়? প্রথমত, আল্লাহ যা পাঠান, তিনি যে নামে ডেকেছেন সেই নামেই তা গ্রহণ করা। জন্মটা ছিল বিশারা, সুসংবাদ। ভুল ছিল শোনার মধ্যে। দ্বিতীয়ত, আল্লাহ সম্পর্কে যেকোনো দাবিকে একটা সহজ প্রশ্নে যাচাই করা: নিজের জন্য কি আমি এটা মেনে নিতাম? উত্তর যদি না হয়, তবে এরপর কী দাঁড়ায়, কুরতুবীর যুক্তিই তা বলে দিয়েছে। তৃতীয়ত, আয়াতে যে নীরবতার কথা আছে, যার পক্ষে কোনো যুক্তি নেই তার চুপ থাকা, সেটা চিনে নেওয়া। আর এমন নীরবতাকে গোমড়া মুখে শেষ হতে না দিয়ে নিজেকে শুধরে নেওয়ায় শেষ হতে দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "43:19": {
     "sections": [
       {
