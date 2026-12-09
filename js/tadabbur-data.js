@@ -44977,6 +44977,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep walking with the truth when the road turns hard, and ask Allah to turn to you before your heart swerves; even the best of His servants needed that turning.",
     "lessonBn": "পথ কঠিন হলেও সত্যের সঙ্গে হাঁটা থামাবেন না। মন বেঁকে যাওয়ার আগেই আল্লাহর কাছে চান, তিনি যেন আপনার দিকে ফেরেন; তাঁর শ্রেষ্ঠ বান্দাদেরও সেই ফিরে তাকানোর প্রয়োজন ছিল।"
+  },
+  "10:13": {
+    "reflectionEn": "Ruins are easy to read as someone else's story. This verse will not let me. It speaks of generations destroyed before us, and it keeps the order plain: they wronged, their messengers came with clear proofs, and still they would not believe. The proof came first; the end came after. Then one short line turns the history into a rule: thus do We recompense the criminal people. The verse describes past nations and a warning to those who denied the Prophet ﷺ in his day, and it gives no licence against anyone living. Its question is for me. Which proofs have already reached me, and what have I done with them? Is my long respite a sign that I am safe, or only time still left to turn back?",
+    "reflectionBn": "ধ্বংসস্তূপ দেখলে মনে হয় এ অন্য কারও গল্প। এ আয়াত সে সুযোগ দেয় না। আমাদের আগের বহু জাতির ধ্বংসের কথা বলে, আর ক্রমটা পরিষ্কার রাখে: তারা যুলুম করেছে, রসূলেরা সুস্পষ্ট প্রমাণ নিয়ে এসেছেন, তবু তারা ঈমান আনেনি। প্রমাণ এসেছে আগে, পরিণতি এসেছে পরে। তারপর ছোট্ট একটি বাক্য ইতিহাসকে নিয়মে বদলে দেয়: এভাবেই আমি অপরাধী জাতিকে প্রতিদান দিই। আয়াতটি অতীতের জাতিগুলোর কথা বলে, আর নবী ﷺ-এর যুগে যারা তাঁকে অস্বীকার করেছিল তাদের সতর্ক করে। আজকের কোনো মানুষের বিরুদ্ধে এতে কোনো অনুমতি নেই। প্রশ্নটা বরং আমার জন্য। কোন কোন প্রমাণ আমার কাছে ইতিমধ্যে পৌঁছেছে, আর সেগুলো নিয়ে আমি কী করেছি? এই দীর্ঘ অবকাশ কি আমার নিরাপদ থাকার আলামত, নাকি শুধু ফিরে আসার জন্য বাকি থাকা সময়?",
+    "pointsEn": [
+      "Which clear proof have I already been given that I still treat as not quite enough?",
+      "When I read about a people who were destroyed, do I look at them, or at myself?",
+      "Is there a wrong I keep returning to only because nothing has happened to me yet?",
+      "If I stand in the land after others who were removed from it, what would the One who sees how I act find in my week?",
+      "What would turning back look like for me today, while the time is still open?"
+    ],
+    "pointsBn": [
+      "কোন সুস্পষ্ট প্রমাণ আমি আগেই পেয়ে গেছি, অথচ এখনো মনে করি তা যথেষ্ট নয়?",
+      "ধ্বংস হয়ে যাওয়া কোনো জাতির কথা পড়ার সময় আমি কি তাদের দিকে তাকাই, নাকি নিজের দিকে?",
+      "এমন কোনো গুনাহ কি আছে, যেটায় বারবার ফিরে যাই শুধু এই ভরসায় যে এখনো কিছু হয়নি?",
+      "যাদের সরিয়ে দেওয়া হয়েছে, তাদের পরে আমি এ জমিনে দাঁড়িয়ে আছি। আমি কেমন আমল করি তা যিনি দেখেন, তিনি আমার এ সপ্তাহে কী পাবেন?",
+      "সময় যখন এখনো খোলা, আজ আমার জন্য ফিরে আসা দেখতে কেমন হবে?"
+    ],
+    "lessonEn": "Those before you were destroyed after clear proofs reached them, not before. Do not mistake delay for safety: answer the proofs you already have, and turn back while there is time.",
+    "lessonBn": "আগের জাতিগুলো ধ্বংস হয়েছে সুস্পষ্ট প্রমাণ পৌঁছানোর পরে, আগে নয়। অবকাশকে নিরাপত্তা ভাববেন না। যে প্রমাণ হাতে আছে তার জবাব দিন, আর সময় থাকতেই ফিরে আসুন।"
   }
 };
 

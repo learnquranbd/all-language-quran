@@ -923,6 +923,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "From One Man to Nations",
+          "bn": "এক মানুষ থেকে বহু জাতি"
+        },
+        "p": [
+          {
+            "en": "The verse before this one, 10:12, draws a single human being. Affliction touches him and he calls on Allah lying on his side, sitting or standing; once it is lifted he passes on as if he had never called. Ma'arif al-Qur'an reads 10:13 as the same subject pressed from a different angle. Respite, it says, should lead no one to miscalculate that punishment cannot come in this world, since the history of past peoples shows punishments of different kinds reaching them here, for their obstinacy and disobedience.",
+            "bn": "আগের আয়াত, ১০:১২, একজন মানুষের ছবি আঁকে। বিপদ ছুঁলে সে শুয়ে, বসে, দাঁড়িয়ে আল্লাহকে ডাকে। বিপদ সরে গেলে এমনভাবে চলে যায় যেন কখনো ডাকেইনি। মাআরিফুল কুরআনের মতে ১০:১৩ একই বিষয়কে ভিন্ন দিক থেকে জোর দিয়ে বলছে। অবকাশ পেয়ে কেউ যেন ভুল হিসাব না করে যে দুনিয়াতে শাস্তি আসতে পারে না। অতীতের জাতিগুলোর ইতিহাস দেখায়, তাদের একগুঁয়েমি আর নাফরমানির কারণে নানা রকম শাস্তি এই দুনিয়াতেই তাদের উপর নেমেছে।"
+          },
+          {
+            "en": "Then the view widens from one person to whole generations, and the address turns to 'you'. At-Tabari makes the 'you' explicit: We destroyed the nations that denied the messengers of Allah before you, O you who associate partners with your Lord. Al-Qurtubi says the nations meant are those who came before the people of Makka, and both he and al-Baghawi name the purpose in the same words: He warns the disbelievers of Makka with the punishment of the nations that went before. It is a warning in the middle of an argument, not a chronicle.",
+            "bn": "এরপর দৃষ্টি এক মানুষ থেকে ছড়িয়ে পড়ে গোটা প্রজন্মের উপর, আর সম্বোধন ঘুরে যায় 'তোমাদের' দিকে। তাবারী এই 'তোমাদের' খুলে বলেন: হে তোমরা যারা নিজেদের রবের সঙ্গে শরীক কর, তোমাদের আগে যে জাতিগুলো আল্লাহর রসূলদের মিথ্যা বলেছিল, আমি তাদের ধ্বংস করেছি। কুরতুবী বলেন, এখানে উদ্দেশ্য মক্কাবাসীর আগের জাতিগুলো। তিনি আর বাগাভী উদ্দেশ্যটাও একই ভাষায় বলেন: আল্লাহ মক্কার কাফিরদের অতীত জাতিগুলোর শাস্তির ভয় দেখাচ্ছেন। তাই আয়াতটি কোনো ইতিহাসের খাতা নয়। একটা চলমান বিতর্কের মাঝখানে এটি এসেছে সতর্কবাণী হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who the Qurun Were",
+          "bn": "কুরূন বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "The verse has seventeen Arabic words, and in them Allah speaks of Himself as 'We' twice: ahlakna, We destroyed, and najzi, We recompense. The first verb is in the past, the second in the present. Between them sit three short clauses: the cause, the coming of the messengers, and the refusal. The shape says something before any commentator does. One thing was done once, to them; another is still being done, to whoever fits the description in the closing words.",
+            "bn": "আয়াতে আরবি শব্দ সতেরোটি। তার মধ্যে দুবার আল্লাহ নিজের কথা বলেন 'আমি' হিসেবে: আহলাকনা, আমি ধ্বংস করেছি, আর নাজযী, আমি প্রতিদান দিই। প্রথম ক্রিয়া অতীত কালের, দ্বিতীয়টি বর্তমানের। মাঝখানে তিনটি ছোট বাক্যাংশ: কারণ, রসূলদের আগমন আর প্রত্যাখ্যান। কোনো তাফসীরকারের কথায় যাওয়ার আগেই গঠনটা কিছু বলে দেয়। একটা কাজ একবার ঘটে গেছে, তাদের সঙ্গে। আরেকটা এখনো ঘটে চলেছে, শেষ বাক্যের বর্ণনার সঙ্গে যে-ই মিলে যায় তার সঙ্গে।"
+          },
+          {
+            "en": "Al-qurun, translated generations, is glossed by the commentators as umam, nations. At-Tabari specifies them as the nations that denied the messengers of Allah, and the Muyassar repeats his wording. Al-Qurtubi and as-Sa'di call them the past nations, and Ibn Kathir speaks of what Allah brought upon the bygone generations for denying the messengers. None of these texts names the nations here. The verse leaves them as a class, marked out by what they did rather than by where or when they lived.",
+            "bn": "আল-কুরূন শব্দের অনুবাদ প্রজন্ম, আর তাফসীরকারেরা এর ব্যাখ্যা দেন উমাম, অর্থাৎ জাতিসমূহ। তাবারী তাদের চিহ্নিত করেন সেই জাতিগুলো হিসেবে যারা আল্লাহর রসূলদের মিথ্যা বলেছিল। মুয়াসসার তাঁর কথাই পুনরাবৃত্তি করে। কুরতুবী আর সা'দী তাদের বলেন অতীতের জাতিসমূহ। ইবন কাসীর বলেন, রসূলদের অস্বীকারের কারণে বিগত প্রজন্মগুলোর উপর আল্লাহ যা নামিয়েছিলেন তার কথা। এখানে এই তাফসীরগুলোর কোনোটিই জাতিগুলোর নাম বলে না। আয়াত তাদের রেখে দেয় একটা শ্রেণি হিসেবে। তারা কোথায় বা কখন ছিল তা দিয়ে নয়, তারা কী করেছিল তা দিয়েই তাদের চেনা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wrong Done to Themselves",
+          "bn": "নিজেদের উপরই যুলুম"
+        },
+        "p": [
+          {
+            "en": "Lamma zalamu: when they wronged. Every commentator fetched for this verse reads the wrong as the gravest one. At-Tabari: when they associated partners with Allah and opposed His command and His prohibition. Al-Baghawi and the Muyassar give a single word, ashraku, they associated partners. Al-Qurtubi: they disbelieved and associated partners. As-Sa'di folds the two into one phrase, by their wrongdoing and their disbelief. By these readings, the wrong that brought the end was shirk and the refusal that went with it, not first a quarrel between neighbours.",
+            "bn": "লাম্মা যালামূ: যখন তারা যুলুম করল। এ আয়াতের জন্য যে তাফসীরগুলো সংগ্রহ করা হয়েছে, তার প্রতিটিই এই যুলুমকে সবচেয়ে বড় যুলুম হিসেবে পড়ে। তাবারী বলেন: যখন তারা শিরক করল এবং আল্লাহর আদেশ ও নিষেধের বিরোধিতা করল। বাগাভী আর মুয়াসসার একটি শব্দেই বলে: আশরাকূ, তারা শিরক করল। কুরতুবী বলেন: তারা কুফরি করল ও শিরক করল। সা'দী দুটি বিষয়কে এক বাক্যে মেলান: তাদের যুলুম আর কুফরির কারণে। এই ব্যাখ্যা অনুযায়ী যে যুলুম তাদের শেষ ডেকে এনেছিল তা আসলে শিরক আর তার সঙ্গী প্রত্যাখ্যান, প্রতিবেশীর সঙ্গে ঝগড়া নয়।"
+          },
+          {
+            "en": "Closing his comment, at-Tabari, turning back to the Makkans, names three strands of the past nations' wrong: their wronging of themselves, their denial of their messengers, and their rejection of the messengers' sincere counsel. He then speaks of the Makkans' own wrong in the same terms, your wronging of yourselves by your shirk. The harm of shirk is placed on the one who commits it. The rejected counsel matters too: a messenger in his reading comes as one who advises, and turning his advice away is counted among the causes of the end.",
+            "bn": "ব্যাখ্যার শেষে মক্কাবাসীর দিকে ফিরে তাবারী অতীত জাতিগুলোর যুলুমের তিনটি দিক উল্লেখ করেন: নিজেদের উপর যুলুম, নিজেদের রসূলদের মিথ্যা বলা, আর রসূলদের আন্তরিক নসীহত ফিরিয়ে দেওয়া। এরপর মক্কাবাসীর নিজেদের অপরাধও তিনি একই ভাষায় বলেন: শিরক করে তোমরা নিজেদের উপরই যুলুম করছ। শিরকের ক্ষতি গিয়ে পড়ে শিরককারীর ঘাড়েই। নসীহত ফিরিয়ে দেওয়ার কথাটাও গুরুত্বপূর্ণ। তাঁর ব্যাখ্যায় রসূল আসেন একজন হিতাকাঙ্ক্ষী হয়ে। তাঁর উপদেশ ঠেলে দেওয়াকেও ধ্বংসের কারণগুলোর মধ্যে গণ্য করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proof Before the End",
+          "bn": "ধ্বংসের আগে প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Wa ja'athum rusuluhum bi-l-bayyinat: and their messengers had come to them with clear proofs. At-Tabari defines al-bayyinat as the signs and arguments that make plain the truthfulness of whoever brings them, and paraphrases: their messengers came with signs that were clear in showing they were true. The Muyassar speaks of clear miracles and of arguments showing the bringer's truth. Al-Qurtubi has clear miracles and luminous proofs, and Ibn Kathir clear signs and evident arguments. At-Tabari and the Muyassar tie the proofs to the messenger himself: they showed that he was who he said he was.",
+            "bn": "ওয়া জাআতহুম রুসুলুহুম বিল-বাইয়্যিনাত: আর তাদের রসূলেরা সুস্পষ্ট প্রমাণ নিয়ে তাদের কাছে এসেছিলেন। তাবারীর সংজ্ঞায় বাইয়্যিনাত হল সেসব নিদর্শন ও যুক্তি, যা বাহকের সত্যবাদিতা খোলাখুলি দেখিয়ে দেয়। তাঁর ব্যাখ্যায়, রসূলেরা এমন নিদর্শন নিয়ে এসেছিলেন যা পরিষ্কার জানিয়ে দিত যে সেগুলো সত্য। মুয়াসসার বলে সুস্পষ্ট মু'জিযা আর বাহকের সত্যতা প্রমাণকারী যুক্তির কথা। কুরতুবী বলেন সুস্পষ্ট মু'জিযা ও উজ্জ্বল দলিলের কথা, আর ইবন কাসীর সুস্পষ্ট নিদর্শন ও পরিষ্কার যুক্তির কথা। তাবারী আর মুয়াসসার প্রমাণগুলোকে রসূলের নিজের সঙ্গে জুড়ে দেন। সেগুলো দেখিয়ে দিত, তিনি যা দাবি করছেন তিনি তা-ই।"
+          },
+          {
+            "en": "As-Sa'di fixes the order in time. Allah destroyed the past nations, he writes, after the clear proofs had come to them at the hands of the messengers and the truth had become plain, and still they did not submit to it and did not believe. In his telling, the destruction did not fall on people who had never been shown anything. It came after the showing, and after the refusal. The Muyassar puts the consequence in a short clause: so they deserved destruction.",
+            "bn": "সা'দী সময়ের ক্রমটা নির্দিষ্ট করে দেন। তিনি লেখেন, রসূলদের হাতে সুস্পষ্ট প্রমাণ তাদের কাছে পৌঁছেছিল, সত্য পরিষ্কার হয়ে গিয়েছিল, তারপরও তারা তার কাছে নত হয়নি, ঈমানও আনেনি। এর পরেই আল্লাহ অতীতের জাতিগুলোকে ধ্বংস করেছেন। তাঁর বর্ণনায় ধ্বংস এমন মানুষের উপর নামেনি যাদের কখনো কিছু দেখানো হয়নি। দেখানোর পরে এসেছে, প্রত্যাখ্যানের পরে এসেছে। মুয়াসসার পরিণতিটা বলে ছোট্ট এক বাক্যে: তাই তারা ধ্বংসের যোগ্য হয়ে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Going to Believe",
+          "bn": "ঈমান আনার লোক ছিল না"
+        },
+        "p": [
+          {
+            "en": "The clause wa ma kanu li-yu'minu, but they were not to believe, carries the verse's hardest question, and the commentators fetched here do not read it one way. At-Tabari takes it as a description of the nations themselves: these peoples whom We destroyed were not going to believe their messengers, or accept what the messengers called them to, the oneness of Allah and worship made sincere for Him. The Muyassar follows the same line: they were not going to believe their messengers and yield to them.",
+            "bn": "ওয়া মা কানূ লিয়ু'মিনূ, তারা ঈমান আনার ছিল না। আয়াতের সবচেয়ে কঠিন প্রশ্নটা এই বাক্যাংশেই, আর এখানে সংগৃহীত তাফসীরকারেরা এটাকে এক রকমভাবে পড়েন না। তাবারী একে জাতিগুলোর নিজেদের অবস্থার বর্ণনা ধরেন। যাদের আমি ধ্বংস করেছি, তারা নিজেদের রসূলদের উপর ঈমান আনার লোক ছিল না। রসূলেরা তাদের যে দিকে ডেকেছিলেন, অর্থাৎ আল্লাহর তাওহীদ আর তাঁর জন্য খাঁটি ইবাদতের দিকে, সেটাও তারা মেনে নেওয়ার ছিল না। মুয়াসসারও একই পথে: তারা রসূলদের বিশ্বাস করে তাঁদের অনুগত হওয়ার ছিল না।"
+          },
+          {
+            "en": "Al-Qurtubi gives two readings. The first, in his own voice: We destroyed them because We knew that they would not believe. Then, introduced with 'it was said', a second: the clause means that He recompensed them for their disbelief by sealing their hearts, and the evidence for it is the words that follow, thus do We recompense the criminal people. In the first reading the clause gives the reason for the destruction; in the second, the not-believing is itself part of the recompense. He sets them side by side without weighing them, and this article leaves them there.",
+            "bn": "কুরতুবী দুটি ব্যাখ্যা দেন। প্রথমটি তাঁর নিজের ভাষায়: আমি তাদের ধ্বংস করেছি, কারণ আমি জানতাম তারা ঈমান আনবে না। তারপর 'বলা হয়েছে' দিয়ে দ্বিতীয়টি আনেন: এর অর্থ, আল্লাহ তাদের কুফরির প্রতিদান দিয়েছেন তাদের অন্তরে মোহর মেরে। এর প্রমাণ হিসেবে তিনি পরের কথাটা দেখান, এভাবেই আমি অপরাধী জাতিকে প্রতিদান দিই। প্রথম ব্যাখ্যায় বাক্যাংশটি ধ্বংসের কারণ বলে দেয়। দ্বিতীয়টিতে ঈমান না আনাটাই প্রতিদানের অংশ। কুরতুবী দুটোকে পাশাপাশি রেখেছেন, কোনোটিকে অগ্রাধিকার দেননি। এই লেখাও সেভাবেই রেখে দিচ্ছে।"
+          },
+          {
+            "en": "Between the two readings al-Qurtubi places one line of creed: this verse, he says, answers the people of error who hold that guidance and faith are of the servant's own making. We note it and go no further. What the positions share is plainer. The refusal was real, it came after the proof, and no commentator fetched here suggests that the messengers' proofs were too weak to be believed. What failed in these nations was not the evidence.",
+            "bn": "দুই ব্যাখ্যার মাঝখানে কুরতুবী আকীদার একটি বাক্য রাখেন। তাঁর মতে এ আয়াত সেই পথভ্রষ্টদের জবাব, যারা বলে হিদায়াত আর ঈমান বান্দা নিজেই সৃষ্টি করে। আমরা কথাটা উল্লেখ করেই থামছি। সব মতের মধ্যে যে মিলটুকু আছে তা আরও সোজা। প্রত্যাখ্যান ছিল সত্যিকারের, তা এসেছিল প্রমাণের পরে। আর এখানে সংগৃহীত কোনো তাফসীরকার বলেন না যে রসূলদের প্রমাণ বিশ্বাস করার মতো জোরালো ছিল না। এই জাতিগুলোর ব্যর্থতা প্রমাণের ঘাটতিতে ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Makka Was Given Time",
+          "bn": "মক্কা কেন সময় পেল"
+        },
+        "p": [
+          {
+            "en": "If past nations were destroyed for denying their messengers, why were the Makkans who denied Muhammad ﷺ not destroyed at once? Al-Qurtubi answers the question in a paraphrase spoken in Allah's voice: We are able to destroy these people for their denial of Muhammad ﷺ, but We give them respite, because We know that among them are some who will believe, or that from their loins will come those who believe. The delay, in his reading, is held open for people not yet turned and for people not yet born.",
+            "bn": "অতীতের জাতিগুলো যদি রসূলদের অস্বীকার করে ধ্বংস হয়ে থাকে, তবে মুহাম্মাদ ﷺ-কে যারা অস্বীকার করল, মক্কার সেই লোকেরা সঙ্গে সঙ্গে ধ্বংস হল না কেন? কুরতুবী এর উত্তর দেন আল্লাহর জবানিতে সাজানো এক ব্যাখ্যায়। মুহাম্মাদ ﷺ-কে অস্বীকার করার কারণে এদের ধ্বংস করতে আমি সক্ষম। কিন্তু আমি তাদের অবকাশ দিই, কারণ আমি জানি তাদের মধ্যে কেউ কেউ ঈমান আনবে, কিংবা তাদের ঔরস থেকে এমন লোক আসবে যারা ঈমান আনবে। তাঁর ব্যাখ্যায় এই বিলম্ব খোলা রাখা হয়েছে তাদের জন্য, যারা এখনো ফেরেনি, আর যারা এখনো জন্মায়নি।"
+          },
+          {
+            "en": "At-Tabari makes the warning conditional. As I destroyed these generations before you, O you who associate partners, for wronging themselves, denying their messengers and rejecting their counsel, so will I do with you, and destroy you as I destroyed them, for denying your messenger Muhammad ﷺ and wronging yourselves by your shirk, if you do not turn and repent to Allah from it. He ends on the rule behind the threat: part of the disbeliever's recompense is that Allah destroys him by His anger in this world and brings him to the Fire in the next.",
+            "bn": "তাবারী সতর্কবাণীটিকে শর্তের সঙ্গে বাঁধেন। হে শরীককারীরা, তোমাদের আগের এই প্রজন্মগুলোকে যেমন আমি ধ্বংস করেছি তাদের নিজেদের উপর যুলুম, রসূলদের মিথ্যা বলা আর তাঁদের নসীহত ফিরিয়ে দেওয়ার কারণে, তোমাদের সঙ্গেও তেমনই করব। তোমাদের রসূল মুহাম্মাদ ﷺ-কে মিথ্যা বলা আর শিরক করে নিজেদের উপর যুলুমের কারণে তাদের মতোই তোমাদের ধ্বংস করব, যদি তোমরা শিরক ছেড়ে আল্লাহর দিকে ফিরে না আস, তওবা না কর। শেষে তিনি সতর্কবাণীর পেছনের নিয়মটি বলেন: কাফিরের প্রতিদানের একটি অংশ হল, আল্লাহ তাকে নিজের ক্রোধে দুনিয়াতে ধ্বংস করেন আর আখিরাতে জাহান্নামে পৌঁছান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rule Across Nations",
+          "bn": "সব জাতির জন্য এক নিয়ম"
+        },
+        "p": [
+          {
+            "en": "Kadhalika najzi l-qawma l-mujrimin: thus do We recompense the criminal people. The commentators draw the circle of 'the criminal people' at different widths. Al-Baghawi reads najzi as We punish and destroy, and al-mujrimin as the disbelievers who deny Muhammad ﷺ, with the Makkans again in view. The Muyassar widens it to every criminal who oversteps the bounds of Allah. As-Sa'di speaks of His punishment, which is not turned back from any criminal who dares to break what Allah has made sacred, and he adds: this is His way among all nations.",
+            "bn": "কাযালিকা নাজযিল কাওমাল মুজরিমীন: এভাবেই আমি অপরাধী জাতিকে প্রতিদান দিই। 'অপরাধী জাতি'র পরিধি তাফসীরকারেরা ভিন্ন ভিন্ন মাপে টানেন। বাগাভী নাজযী অর্থ করেন, আমি শাস্তি দিই ও ধ্বংস করি। আর মুজরিমীন বলতে বোঝান সেই কাফিরদের, যারা মুহাম্মাদ ﷺ-কে মিথ্যা বলে। এখানেও তাঁর চোখ মক্কাবাসীর দিকে। মুয়াসসার পরিধিটা বাড়িয়ে আনে আল্লাহর সীমা লঙ্ঘনকারী প্রত্যেক অপরাধী পর্যন্ত। সা'দী বলেন আল্লাহর এমন শাস্তির কথা, যা আল্লাহর হারাম করা বিষয়ে দুঃসাহস দেখানো কোনো অপরাধীর উপর থেকে ফেরানো যায় না। তারপর যোগ করেন: সব জাতির মধ্যে এটাই তাঁর সুন্নাহ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an carries the line into the present with care. Allah has promised, it says, that no mass punishment will come upon the Muslim ummah, in consideration of the honour of the Prophet ﷺ. Yet this very indulgence has made people bold enough to invite, even demand, divine punishment. Indifference to that punishment, it warns, is not proper in any condition, even for Muslims: the promise covers the ummah and the world as a whole, while punishment reaching particular individuals and nations remains possible even now.",
+            "bn": "মাআরিফুল কুরআন কথাটাকে সাবধানে বর্তমান পর্যন্ত টেনে আনে। এর বক্তব্য, নবী ﷺ-এর মর্যাদার খাতিরে আল্লাহ প্রতিশ্রুতি দিয়েছেন যে মুসলিম উম্মাহর উপর সর্বগ্রাসী শাস্তি আসবে না। কিন্তু আল্লাহর এই উদারতার সুযোগেই মানুষ এতটা দুঃসাহসী হয়ে উঠেছে যে শাস্তিকে ডেকে আনে, এমনকি দাবি করে বসে। মাআরিফ সতর্ক করে, শাস্তির ব্যাপারে উদাসীন থাকা কোনো অবস্থাতেই ঠিক নয়, মুসলমানদের জন্যও নয়। প্রতিশ্রুতিটা গোটা উম্মাহ আর গোটা দুনিয়ার ব্যাপারে। নির্দিষ্ট কিছু ব্যক্তি বা জাতির উপর শাস্তি আসা এখনো সম্ভব।"
+          },
+          {
+            "en": "That last sentence needs a boundary of its own. The verse describes what it describes: generations destroyed in the past after rejecting their messengers, and a warning to the Makkan mushrikun who denied the Prophet ﷺ in his lifetime. It licenses nothing against any living person or community. It gives no one the right to read a flood, a war or a collapse in our own time as proof that those who suffered were criminals. Ma'arif's warning points inward, against feeling safe, not outward, against others.",
+            "bn": "শেষ কথাটার জন্য আলাদা একটা সীমারেখা টানা দরকার। আয়াতটি ঠিক ততটুকুই বর্ণনা করে, যতটুকু এতে আছে: রসূলদের প্রত্যাখ্যান করার পর অতীতে ধ্বংস হয়ে যাওয়া প্রজন্মগুলো, আর নবী ﷺ-এর জীবদ্দশায় তাঁকে অস্বীকারকারী মক্কার মুশরিকদের প্রতি সতর্কবাণী। আজ বেঁচে থাকা কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আমাদের সময়ের কোনো বন্যা, যুদ্ধ বা বিপর্যয় দেখে ভুক্তভোগীদের অপরাধী সাব্যস্ত করার অধিকার এটি কাউকে দেয় না। মাআরিফের সতর্কবাণীর মুখ নিজের দিকে, নিজেকে নিরাপদ ভাবার বিরুদ্ধে। অন্যের দিকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heirs Under Observation",
+          "bn": "উত্তরসূরিদের উপর দৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "The next verse, 10:14, completes the thought: then We made you successors in the land after them, so that We may observe how you will do. Ibn Kathir, who comments on the two verses together, puts it plainly: Allah made this nation successors after the past generations and sent them a Messenger to test their obedience to Him and their following of His Messenger. Under the pair he brings a hadith whose wording belongs to 10:14 more than to 10:13, and here it serves only as a bridge.",
+            "bn": "পরের আয়াত, ১০:১৪, কথাটা সম্পূর্ণ করে: তারপর তাদের পরে আমি তোমাদের জমিনে স্থলাভিষিক্ত করেছি, যাতে দেখি তোমরা কেমন আমল কর। ইবন কাসীর দুই আয়াতের ব্যাখ্যা একসঙ্গে দেন, আর কথাটা সোজা করে বলেন: অতীত প্রজন্মগুলোর পরে আল্লাহ এই উম্মতকে তাদের স্থলাভিষিক্ত করেছেন, আর তাদের কাছে একজন রসূল পাঠিয়েছেন। উদ্দেশ্য, তারা আল্লাহর আনুগত্য আর তাঁর রসূলের অনুসরণ কতটা করে তা পরীক্ষা করা। এই দুই আয়াতের অধীনে তিনি একটি হাদীস আনেন, যার শব্দ ১০:১৩-এর চেয়ে ১০:১৪-এর সঙ্গেই বেশি মেলে। এখানে হাদীসটি শুধু দুই আয়াতের মধ্যে সেতুর কাজ করছে।"
+          },
+          {
+            "en": "Muslim records it from Abu Nadra from Abu Sa'id al-Khudri (RA), from Allah's Messenger ﷺ; its English on quranx reads: \"The world is sweet and green (alluring) and verily Allah is going to install you as vicegerent in it in order to see how you act. So avoid the allurement of women: verily, the first trial for the people of Isra'il was caused by women.\" It is Sahih Muslim 2742, and Muslim adds no grading of his own. His Arabic also has fa-ttaqu d-dunya, \"so be wary of the world\" (our translation), before the line on women, which that English passes over.",
+            "bn": "ইমাম মুসলিম হাদীসটি এনেছেন আবু নাদরার সূত্রে, আবু সাঈদ খুদরী (রাঃ) থেকে। রসূলুল্লাহ ﷺ বলেছেন: \"দুনিয়া মিষ্টি ও সবুজ-শ্যামল। আল্লাহ তোমাদের এতে প্রতিনিধি বানাবেন, তারপর দেখবেন তোমরা কেমন আমল কর। সুতরাং দুনিয়া থেকে সাবধান থাকো, নারীদের ব্যাপারে সাবধান থাকো। কারণ বনী ইসরাঈলের প্রথম ফিতনা ছিল নারীদের নিয়ে।\" (আমাদের অনুবাদ) এটি সহীহ মুসলিমের ২৭৪২ নম্বর হাদীস। ইমাম মুসলিম আলাদা কোনো মান উল্লেখ করেননি। কুরআনএক্স-এর ইংরেজি অনুবাদে 'দুনিয়া থেকে সাবধান থাকো' অংশটি বাদ পড়েছে, তবে মুসলিমের আরবি পাঠে তা আছে।"
+          },
+          {
+            "en": "Ibn Kathir also relays, from Ibn Jarir through Ibn Abi Layla, a report about a dream 'Awf ibn Malik (RA) told Abu Bakr (RA), retold to 'Umar (RA) after he became caliph, in which 10:14 is recited. It comes there without a grading and concerns the next verse, so we only mention it. None of the commentators fetched for 10:13 gives an occasion of revelation for it; its setting is its place straight after 10:12.",
+            "bn": "ইবন কাসীর ইবন জারীর থেকে, ইবন আবী লায়লার সূত্রে, আরও একটি বর্ণনা আনেন। আওফ ইবন মালিক (রাঃ) একটি স্বপ্নের কথা আবু বকর (রাঃ)-কে বলেছিলেন, পরে উমর (রাঃ) খলীফা হলে সেটি তাঁকেও শোনানো হয়, আর তাতে ১০:১৪ আয়াত পড়া হয়। সেখানে এর কোনো মান উল্লেখ নেই, আর বিষয়টি পরের আয়াতের। তাই আমরা শুধু উল্লেখ করে রাখছি। ১০:১৩-এর জন্য সংগৃহীত কোনো তাফসীরে এর শানে নুযূল নেই। এর প্রেক্ষাপট হল ১০:১২-এর ঠিক পরে এর অবস্থান।"
+          },
+          {
+            "en": "Read this way, 10:13 is less about ruins than about inheritance. It asks what proofs have already reached you, not whether more will come. It asks whether a long absence of punishment has begun to feel like approval. It asks whether the wrong in your own life is the same wrong those generations were destroyed for, or something you have learned to call small. The verse answers none of these for you. It only reminds you that He who removed them is watching how you act.",
+            "bn": "এভাবে পড়লে ১০:১৩ ধ্বংসস্তূপের চেয়ে উত্তরাধিকারের কথাই বেশি বলে। আরও প্রমাণ আসবে কি না, সে প্রশ্ন এটি তোলে না। প্রশ্ন তোলে, কোন প্রমাণ আপনার কাছে ইতিমধ্যে পৌঁছেছে। দীর্ঘদিন শাস্তি না আসায় সেটাকে কি আপনি সম্মতি ভাবতে শুরু করেছেন? আপনার জীবনের গুনাহটা কি সেই গুনাহ, যার জন্য ওই প্রজন্মগুলো ধ্বংস হয়েছিল, নাকি এমন কিছু যাকে আপনি ছোট বলে ডাকতে শিখে গেছেন? এসব প্রশ্নের উত্তর আয়াত আপনার হয়ে দেয় না। শুধু মনে করিয়ে দেয়, যিনি তাদের সরিয়ে দিয়েছেন, তিনি দেখছেন আপনি কেমন আমল করেন।"
+          }
+        ]
+      }
+    ]
+  },
   "10:15": {
     "sections": [
       {
