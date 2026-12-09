@@ -2243,6 +2243,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reply Held in Reserve",
+          "bn": "সময়মতো জবাবের জন্য রাখা"
+        },
+        "p": [
+          {
+            "en": "Wa-la ya'tunaka bi-mathalin illa ji'naka bil-haqqi wa-ahsana tafsira: and they do not come to you with a mathal except that We bring you the truth and the best explanation. The verse completes a reply that begins in 25:32. There the disbelievers asked why the Qur'an was not sent down to him all at once, and the answer was that it came this way so that Allah might make the Prophet's heart ﷺ firm. As-Sa'di opens his comment on this verse with wa-li-hadha, 'and for this reason', binding the two into one argument.",
+            "bn": "ওয়ালা ইয়াতূনাকা বিমাসালিন ইল্লা জি'নাকা বিলহাক্কি ওয়া আহসানা তাফসীরা: তারা তোমার কাছে যে মাসালই নিয়ে আসুক, আমি তোমার কাছে নিয়ে আসি সত্য আর সবচেয়ে সুন্দর ব্যাখ্যা। ২৫:৩২ আয়াতে যে জবাব শুরু হয়েছিল, এ আয়াতে তা পূর্ণ হয়। সেখানে কাফিররা প্রশ্ন তুলেছিল, পুরো কুরআন তাঁর উপর একবারে নাযিল হলো না কেন। জবাব ছিল, এভাবে নাযিল হয়েছে যাতে আল্লাহ নবী ﷺ-এর হৃদয়কে মজবুত রাখেন। সা'দী এ আয়াতের ব্যাখ্যা শুরু করেন ওয়া লিহাযা দিয়ে, মানে 'আর এ কারণেই'। তাঁর কাছে দুই আয়াত একই যুক্তির দুই অংশ।"
+          },
+          {
+            "en": "Al-Qurtubi gives the link in Allah's voice. Had We sent the Qur'an down to you all at once, and then they questioned you, you would have had nothing to answer with; instead We hold it back for you, and when they ask, you answer. Ma'arif al-Qur'an reads the verse the same way: it supports the wisdom of gradual revelation, and it promises Allah's support whenever the disbelievers pressed awkward questions on him. On this reading, the spacing of the revelation was itself part of the reply.",
+            "bn": "কুরতুবী এই যোগসূত্রটা বলেন আল্লাহর জবানিতে। পুরো কুরআন যদি তোমার উপর একবারে নাযিল করতাম, তারপর তারা তোমাকে প্রশ্ন করত, তখন জবাব দেওয়ার মতো কিছুই তোমার হাতে থাকত না। বরং আমি তা তোমার জন্য রেখে দিই, তারা প্রশ্ন করলে তুমি জবাব দাও। মাআরিফুল কুরআনও আয়াতটি এভাবেই পড়ে। ধাপে ধাপে নাযিলের হিকমতকে এ আয়াত আরও মজবুত করে। আর কাফিররা যখনই কঠিন ও বিব্রতকর প্রশ্ন নিয়ে আসত, তখন আল্লাহর সাহায্যের প্রতিশ্রুতি দেয়। এ পাঠে নাযিলের মাঝের বিরতিগুলোও জবাবেরই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mathal Struck to Undo",
+          "bn": "যে মাসাল তারা নিয়ে আসত"
+        },
+        "p": [
+          {
+            "en": "The word at the centre is mathal, a likeness or a parable. At-Tabari keeps that sense: these idolaters do not come to you, O Muhammad, with a mathal that they strike. Al-Baghawi says what the striking was for: a mathal they strike to void your mission. Then he pairs the verse's two key terms. What they bring forward of doubts, he says, is called a mathal, and what repels those doubts is called the truth. The opening noun names the attack, and the reply names what turns it back.",
+            "bn": "আয়াতের কেন্দ্রে আছে মাসাল শব্দটি, সাধারণ অর্থে উপমা বা দৃষ্টান্ত। তাবারী এই অর্থই ধরে রাখেন: হে মুহাম্মাদ, এই মুশরিকরা তোমার কাছে যে মাসাল বানিয়ে আনে। বাগাভী বলে দেন, এই মাসাল বানানোর উদ্দেশ্য ছিল তোমার দাওয়াতকে বাতিল প্রমাণ করা। তারপর তিনি আয়াতের দুটি মূল শব্দকে জোড়া বাঁধেন। তারা যে সংশয় হাজির করে, তার নাম মাসাল। আর যা দিয়ে সেই সংশয় ঠেকানো হয়, তার নাম হক। শুরুর শব্দটি আক্রমণের নাম, আর জবাবের শব্দটি তার নাম, যা সেই আক্রমণ ফিরিয়ে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir and al-Muyassar gloss the word by what it does rather than by its form. For Ibn Kathir, a mathal here is a hujja and a shubha, an argument and a doubt, and he widens it to any word they say to oppose the truth. Al-Muyassar puts it as an argument or a doubt that the idolaters bring to the Messenger. As-Sa'di names the aim: a mathal with which they oppose the truth and push back against your message. Across these readings, a mathal is whatever is set up against the message.",
+            "bn": "ইবন কাসীর আর মুয়াসসার শব্দটির ব্যাখ্যা দেন তার চেহারা দিয়ে নয়, তার কাজ দিয়ে। ইবন কাসীরের কাছে এখানে মাসাল মানে হুজ্জাত ও শুবহা, যুক্তি আর সংশয়। তিনি পরিধি আরও বাড়িয়ে বলেন, সত্যের মোকাবিলায় তারা যে কথাই বলে, সবই এর মধ্যে পড়ে। মুয়াসসার বলে, মুশরিকরা রসূলের কাছে যে যুক্তি বা সংশয় নিয়ে আসে। সা'দী উদ্দেশ্যটা স্পষ্ট করেন: এমন মাসাল, যা দিয়ে তারা সত্যের বিরোধিতা করে আর তোমার রিসালাতকে ঠেলে সরাতে চায়। সব মিলিয়ে, বার্তার বিরুদ্ধে যা-ই দাঁড় করানো হয়, তা-ই মাসাল।"
+          },
+          {
+            "en": "Ibn Kathir also relays an explanation from Ibn 'Abbas (RA), through Sa'id ibn Jubayr. The mathal, in that report, is whatever they look for in order to find fault with the Qur'an and with the Messenger. And illa ji'naka bil-haqq means: except that Jibril came down from Allah with their answer. The report ties the reply to revelation itself. The answer to their fault-finding came down with the angel, and that is what links this verse back to the question of stages in 25:32.",
+            "bn": "ইবন কাসীর সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ)-এর ব্যাখ্যাও উদ্ধৃত করেন। সেই বর্ণনায় মাসাল মানে কুরআন আর রসূলের দোষ ধরতে তারা যা কিছু খুঁজে বেড়ায়। আর ইল্লা জি'নাকা বিলহাক্ক মানে: জিবরীল আল্লাহর কাছ থেকে তাদের জবাব নিয়ে নেমে আসেন। বর্ণনাটি জবাবকে বেঁধে দেয় ওহীর সঙ্গেই। দোষ খোঁজার জবাব এসেছে ফেরেশতার হাত ধরে। এ কারণেই আয়াতটি ফিরে যায় ২৫:৩২ আয়াতের সেই প্রশ্নে, কুরআন কেন ধাপে ধাপে এল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truth That Undoes the Doubt",
+          "bn": "সংশয় ভাঙে যে সত্য"
+        },
+        "p": [
+          {
+            "en": "Illa ji'naka bil-haqq: except that We bring you the truth. The verse sets two comings side by side. They come to the Prophet ﷺ with their mathal, and Allah comes to him with the truth. At-Tabari reads the truth as that by which We void what they brought. Ibn Jurayj, in a report at-Tabari gives, names it outright: the Book, with which you turn back the likenesses they came with. Al-Baghawi agrees, glossing it as that with which you rebut what they brought and void it.",
+            "bn": "ইল্লা জি'নাকা বিলহাক্ক: তবে আমি তোমার কাছে নিয়ে আসি সত্য। আয়াতটি দুই রকম আগমনকে পাশাপাশি রাখে। তারা নবী ﷺ-এর কাছে আসে তাদের মাসাল নিয়ে, আর আল্লাহ তাঁর কাছে আনেন সত্য। তাবারীর ব্যাখ্যায় এই সত্য হলো তা-ই, যা দিয়ে আমি তাদের আনা কথা বাতিল করে দিই। তাবারী ইবন জুরাইজের যে বর্ণনা আনেন, তাতে সরাসরি নাম বলা আছে: কিতাব, যা দিয়ে তুমি তাদের আনা উপমাগুলো ফিরিয়ে দাও। বাগাভীও একমত। তাঁর ব্যাখ্যায় এ সেই জিনিস, যা দিয়ে তুমি তাদের আনা কথা খণ্ডন করো, বাতিল করো।"
+          },
+          {
+            "en": "Ibn Kathir adds a qualifier worth noticing. The answer, he says, is what is the truth fi nafs al-amr, in the reality of the matter, and it is plainer, clearer and more eloquent than their talk. Al-Muyassar keeps it brief: Allah brings the true answer and the best explanation of it. Each gloss puts its stress first on whether the reply is true, and only then on how well it is put. Clarity, on their reading, serves the truth; it does not replace it.",
+            "bn": "এখানে ইবন কাসীরের একটা সংযোজন খেয়াল করার মতো। তিনি বলেন, জবাব হলো তা-ই, যা ফী নাফসিল আমর, মানে বাস্তবেই সত্য। আর তা তাদের কথার চেয়ে বেশি স্পষ্ট, বেশি পরিষ্কার, বেশি প্রাঞ্জল। মুয়াসসার সংক্ষেপে বলে: আল্লাহ আনেন সত্য জবাব আর তার সবচেয়ে সুন্দর ব্যাখ্যা। প্রতিটি ব্যাখ্যায় প্রথম প্রশ্ন হলো, জবাবটা সত্য কি না। কত সুন্দর করে বলা হলো, সে প্রশ্ন আসে তার পরে। তাঁদের পাঠে স্পষ্টতা সত্যের সেবা করে, সত্যের জায়গা দখল করে না।"
+          },
+          {
+            "en": "Al-Qurtubi records two further views, each under qila, 'it was said', without a name. In the first, the idolaters drew on the People of the Book, whose material, the view says, had become mixed through alteration; so what the Prophet ﷺ brought was better in explanation than what they had, because pure truth is better than truth mixed with falsehood. He cites 2:42, do not mix the truth with falsehood. The second illustrates a mathal with an argument about the birth of 'Isa (AS), answered by the creation of Adam (AS); he gives it only as an example.",
+            "bn": "কুরতুবী আরও দুটি মত উল্লেখ করেন। দুটিই 'কীলা', মানে 'বলা হয়েছে', কারও নাম ছাড়া। প্রথম মতে মুশরিকরা আহলে কিতাবের কাছ থেকে কথা ধার করত। এই মত বলে, সেসব কথায় বিকৃতি ঢুকে সত্য আর মিথ্যা মিশে গিয়েছিল। তাই নবী ﷺ যা আনলেন, তা ব্যাখ্যায় তাদের কাছে থাকা কথার চেয়ে উত্তম, কারণ খাঁটি সত্য মিথ্যা-মেশানো সত্যের চেয়ে উত্তম। এর সমর্থনে তিনি ২:৪২ আয়াত আনেন: সত্যকে মিথ্যার সঙ্গে মিশিয়ো না। দ্বিতীয় মত মাসালের উদাহরণ দেয় ঈসা (আঃ)-এর জন্ম নিয়ে এক যুক্তি দিয়ে, যার জবাব আদম (আঃ)-এর সৃষ্টিতে। তিনি এটি শুধু উদাহরণ হিসেবেই আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Uncovering What Was Covered",
+          "bn": "ঢাকা জিনিসের পর্দা খোলা"
+        },
+        "p": [
+          {
+            "en": "Wa-ahsana tafsira: and the best explanation. The early glosses at-Tabari gathers turn on two words. Ibn 'Abbas (RA), in a report at-Tabari carries from Muhammad ibn Sa'd through his family, said: better in tafsil, in detail. Ad-Dahhak said the same: tafsil. Mujahid, through Ibn Jurayj, said: bayan, clear statement. At-Tabari folds both into his own reading, better than the mathal they brought in bayan and in tafsil, and adds that the people of interpretation said much the same.",
+            "bn": "ওয়া আহসানা তাফসীরা: আর সবচেয়ে সুন্দর ব্যাখ্যা। তাবারী যে প্রাচীন ব্যাখ্যাগুলো জড়ো করেন, সেগুলো দুটি শব্দকে ঘিরে ঘোরে। মুহাম্মাদ ইবন সা'দের পারিবারিক সূত্রে তাবারী ইবন আব্বাস (রাঃ)-এর বক্তব্য আনেন: বিস্তারিত বর্ণনায় উত্তম, মানে তাফসীল। দাহহাকও একই কথা বলেন: তাফসীল। ইবন জুরাইজের সূত্রে মুজাহিদ বলেন: বায়ান, মানে স্পষ্ট বর্ণনা। তাবারী দুটোকেই নিজের ব্যাখ্যায় মিলিয়ে নেন: তাদের আনা মাসালের চেয়ে বায়ান আর তাফসীল, দুদিকেই উত্তম। তিনি আরও বলেন, তাফসীরবিদরাও মোটামুটি এ কথাই বলেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi notices something left unsaid. The meaning, he writes, is better than their mathal in detail, and 'than their mathal' was dropped because the hearer already knows it. Al-Baghawi turns to the word itself. Tafsir, he says, is on the pattern taf'il, from al-fasr, which is kashf ma qad ghuttiya, the uncovering of what has been covered. Read with that root in mind, the phrase pictures a reply that lifts a cover off the matter rather than laying another one over it.",
+            "bn": "কুরতুবী এমন একটা জিনিস ধরিয়ে দেন, যা আয়াতে উচ্চারিত হয়নি। তাঁর মতে অর্থ হলো, তাদের মাসালের চেয়ে বিস্তারিত বর্ণনায় উত্তম। 'তাদের মাসালের চেয়ে' অংশটা বাদ পড়েছে, কারণ শ্রোতা তা আগে থেকেই জানে। বাগাভী নজর দেন শব্দটির গড়নে। তিনি বলেন, তাফসীর শব্দটি তাফ'ঈল ওজনে, এসেছে আল-ফাসর থেকে, যার মানে কাশফু মা কাদ গুত্তিয়া: যা ঢাকা পড়েছিল তা খুলে দেখানো। এই মূল মাথায় রেখে পড়লে বাক্যাংশটি এমন জবাবের ছবি আঁকে, যা বিষয়ের উপর থেকে পর্দা সরায়, নতুন পর্দা চাপায় না।"
+          },
+          {
+            "en": "As-Sa'di reads the phrase as a description of the Qur'an as a whole. Allah sent down a Qur'an, he says, that gathers the truth in its meanings and full clarity in its words. Its meanings are all truth and honesty, with no falsehood or doubt mixed into them in any way; its words, and the bounds it sets for things, are the clearest wording and the best explanation. Where at-Tabari, Ibn Kathir and al-Qurtubi measure the reply against the objectors' words, as-Sa'di's stress falls on the Book's own clarity.",
+            "bn": "সা'দী বাক্যাংশটিকে পড়েন গোটা কুরআনের পরিচয় হিসেবে। তিনি বলেন, আল্লাহ এমন কুরআন নাযিল করেছেন, যার অর্থে সত্যের সমাবেশ আর শব্দে পূর্ণ স্পষ্টতা। এর সব অর্থই হক ও সত্য, কোনোভাবেই তাতে বাতিল বা সংশয়ের মিশেল নেই। এর শব্দ, আর বিভিন্ন বিষয়ের যে সীমারেখা এটি টানে, তা সবচেয়ে স্পষ্ট শব্দ আর সবচেয়ে সুন্দর ব্যাখ্যা। তাবারী, ইবন কাসীর ও কুরতুবী জবাবকে মাপেন আপত্তিকারীদের কথার পাশে রেখে। সা'দীর জোর পড়ে কিতাবের নিজস্ব স্পষ্টতার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Question Answered, a Sign",
+          "bn": "প্রতিটি প্রশ্নের জবাবই নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then quotes an-Nahhas, who saw a proof in the pattern itself. That was among the signs of prophethood, an-Nahhas says, because they asked about nothing without being answered, and that could only come from a prophet. So it was a firming of his heart and of their hearts, and the verse, the passage adds, points to it. On that reading, 25:32 and 25:33 explain each other: the firming of the heart named in the first is carried out through the answers promised in the second.",
+            "bn": "এরপর কুরতুবী নাহহাসের বক্তব্য আনেন, যিনি এই ধারার ভেতরেই প্রমাণ দেখেছিলেন। নাহহাস বলেন, এটি নবুওয়াতের আলামতগুলোর একটি। কারণ তারা যা-ই জিজ্ঞেস করত, তার জবাব পেত, আর এমনটা নবী ছাড়া আর কারও পক্ষে সম্ভব নয়। এভাবে তা তাঁর হৃদয়কে মজবুত করেছে, তাদের হৃদয়কেও। এ অংশ আরও বলে, এ আয়াতই সেদিকে ইঙ্গিত করে। এ পাঠে ২৫:৩২ ও ২৫:৩৩ একে অপরকে ব্যাখ্যা করে। প্রথম আয়াতে যে হৃদয় মজবুত করার কথা, দ্বিতীয় আয়াতে প্রতিশ্রুত জবাবগুলোর ভেতর দিয়েই তা ঘটে।"
+          },
+          {
+            "en": "The passage in al-Qurtubi goes on to further reasons for the stages. Sent down all at once with all its obligations, it would have weighed heavily on them; Allah knew the good lay in sending it in parts, so that they would be alerted by it time after time, and a single descent would have removed that repeated alerting. It also holds abrogating and abrogated rulings: they would practise a thing until a time Allah had fixed, and then the abrogation would come down. It could not, the passage says, come down at once saying do this and do not.",
+            "bn": "কুরতুবীর এ অংশে ধাপে ধাপে নাযিলের আরও কারণ আসে। সব ফরজ বিধান নিয়ে একবারে নাযিল হলে তা তাদের উপর ভারী হয়ে যেত। আল্লাহ জানতেন, কল্যাণ আছে খণ্ড খণ্ড করে নাযিলে, যাতে তা দিয়ে তারা বারবার সজাগ হয়। একবারে এলে বারবার সজাগ করার সেই অর্থটাই আর থাকত না। এতে নাসিখ ও মানসূখ বিধানও আছে। তারা কোনো আমল করত আল্লাহর ঠিক করে রাখা সময় পর্যন্ত, তারপর রহিতকারী বিধান নাযিল হতো। এ অংশ বলে, একসঙ্গে 'এটা করো' আর 'এটা করো না' নিয়ে নাযিল হওয়া অসম্ভব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Revelation by Night and Day",
+          "bn": "দিনে রাতে, ঘরে সফরে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir finds in the verse a great mark of care, owed to the honour of the Messenger ﷺ. Revelation came to him from Allah with the Qur'an morning and evening, by night and by day, on journeys and at home. Each time the angel brought him Qur'an, he writes, it was like the sending down of an earlier scripture. He calls the Qur'an the noblest Book Allah has sent down.",
+            "bn": "ইবন কাসীর এ আয়াতে দেখেন রসূল ﷺ-এর মর্যাদার খাতিরে আল্লাহর বিশেষ যত্ন। সকাল-সন্ধ্যা, রাতে-দিনে, সফরে আর ঘরে, আল্লাহর কাছ থেকে কুরআন নিয়ে তাঁর কাছে ওহী আসত। তিনি লেখেন, প্রতিবার ফেরেশতা যখন কুরআন নিয়ে আসতেন, তা যেন আগের যুগের কোনো কিতাব নাযিল হওয়ার মতো। তাঁর মতে কুরআন আল্লাহর নাযিল করা সবচেয়ে সম্মানিত কিতাব।"
+          },
+          {
+            "en": "He then shows that, on his reading, the Qur'an had both. Allah, he says, joined the two qualities for it. In the highest assembly it was sent down whole from the Preserved Tablet to the House of Might in the lowest heaven, and after that it came down to earth in parts, according to events and happenings. He cites a report from Ibn 'Abbas (RA), through an-Nasa'i, on this two-stage descent; it was not found on a collection page fetched for this verse, so it is noted here and not relied on. He sets 17:106 beside the verse.",
+            "bn": "তারপর তিনি দেখান, তাঁর পাঠে কুরআনের ক্ষেত্রে দুটোই সত্য। তিনি বলেন, আল্লাহ কুরআনের জন্য দুই বৈশিষ্ট্যই একত্র করেছেন। ঊর্ধ্বজগতে তা পুরোটা একসঙ্গে নাযিল হয় লাওহে মাহফূয থেকে দুনিয়ার আসমানে বাইতুল ইযযাহতে। তারপর ঘটনা ও পরিস্থিতি অনুযায়ী তা খণ্ড খণ্ড হয়ে পৃথিবীতে নামে। এই দুই ধাপের নাযিল নিয়ে তিনি নাসাঈর সূত্রে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা উল্লেখ করেন। এ আয়াতের জন্য খোঁজা কোনো হাদীস সংকলনের পাতায় সেটি পাওয়া যায়নি, তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি। আয়াতটির পাশে তিনি রাখেন ১৭:১০৬।"
+          },
+          {
+            "en": "None of the commentaries read for this verse attaches a sound hadith to it. A general report in Sahih al-Bukhari, which none of them ties to this verse, shows the steady flow Ibn Kathir describes. Anas ibn Malik (RA) said: 'Allah sent down His Divine Inspiration to His Apostle continuously and abundantly during the period preceding his death till He took him unto Him. That was the period of the greatest part of revelation; and Allah's Messenger (ﷺ) died after that.' (Sahih al-Bukhari 4982)",
+            "bn": "এ আয়াতের জন্য পড়া তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস জোড়েনি। সহীহ বুখারীতে একটি সাধারণ বর্ণনা আছে, যা তাঁদের কেউ এ আয়াতের সঙ্গে যুক্ত করেননি। তবে ইবন কাসীর যে অবিরাম ধারার কথা বলেন, তা এতে দেখা যায়। আনাস ইবন মালিক (রাঃ) বলেন: 'আল্লাহ তাঁর রসূল ﷺ-এর ইন্তিকালের আগে তাঁর উপর একটানা ওহী পাঠাতে থাকেন, তাঁকে তুলে নেওয়া পর্যন্ত। সে সময়েই ওহী এসেছিল সবচেয়ে বেশি। তারপর রসূলুল্লাহ ﷺ ইন্তিকাল করেন।' (আমাদের অনুবাদ) (সহীহ বুখারী ৪৯৮২)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Fitted to Its Hour",
+          "bn": "সময়ের সঙ্গে মিলিয়ে কথা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a working lesson from the verse. Whoever speaks on matters of knowledge, he says, whether hadith narrator, teacher or preacher, should take his Lord as his model in how He handled the situation of His Messenger. Whenever something arises that calls for a word, or a season comes round, he should bring what fits it from the verses of the Qur'an, the hadiths of the Prophet and the admonitions that suit the moment. Revelation answered each occasion; on his reading, those who teach it should try to do the same.",
+            "bn": "সা'দী আয়াতটি থেকে কাজের একটা শিক্ষা বের করেন। তিনি বলেন, ইলম নিয়ে যে কথা বলে, সে মুহাদ্দিস হোক, শিক্ষক হোক বা ওয়ায়েজ, আল্লাহ তাঁর রসূলের অবস্থা যেভাবে সামলেছেন, সেটাকেই তার আদর্শ বানানো উচিত। যখনই এমন কিছু ঘটে যা কথার দাবি রাখে, কিংবা কোনো মৌসুম আসে, তখন সে কুরআনের আয়াত, নবীজির হাদীস আর সময়োপযোগী নসীহত থেকে মানানসই কথাটা আনবে। ওহী প্রতিটি উপলক্ষে জবাব দিয়েছে। তাঁর পাঠে, যারা তা শেখায়, তাদেরও সেই চেষ্টাই করা উচিত।"
+          },
+          {
+            "en": "The verse also needs a plain boundary. It describes the idolaters who brought objections against the Prophet ﷺ, and the answers revelation gave him. It says what the text says about them, and it licenses nothing against any living person or community. Nor does it turn everyone who asks a hard question into an opponent. A mathal here is an objection raised to void a mission. A sincere question asked in order to understand is a different thing, and the verse's own reply even to hostility was truth and clarity, not abuse.",
+            "bn": "একটা সীমারেখা এখানে স্পষ্ট করে বলা দরকার। আয়াতটি সেই মুশরিকদের কথা বলে, যারা নবী ﷺ-এর বিরুদ্ধে আপত্তি তুলত, আর বলে ওহী তাঁকে কী জবাব দিয়েছিল। তাদের সম্পর্কে পাঠ যতটুকু বলে, আয়াত ততটুকুই বলে। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কঠিন প্রশ্ন করলেই কেউ প্রতিপক্ষ হয়ে যায় না। এখানে মাসাল মানে দাওয়াত বাতিল করার জন্য তোলা আপত্তি। বুঝতে চেয়ে আন্তরিকভাবে করা প্রশ্ন আলাদা জিনিস। আর শত্রুতার জবাবেও আয়াতের নিজের উত্তর ছিল সত্য ও স্পষ্টতা, গালমন্দ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bringing My Doubts to It",
+          "bn": "নিজের সংশয় নিয়ে কুরআনের কাছে"
+        },
+        "p": [
+          {
+            "en": "The verse is addressed to the Prophet ﷺ, but its shape speaks to any reader. Something is brought, and something better is brought in return. Doubts still arrive, from other people and from within, and the commentators' glosses suggest how to meet them: look first for what is true in the matter, then for the clearest statement of it, before reaching for the sharpest retort. Al-Baghawi's root image fits here. A good explanation does not pile more words on a doubt; it lifts the cover and lets the reader see.",
+            "bn": "আয়াতের সম্বোধন নবী ﷺ-এর প্রতি, কিন্তু এর গড়ন যেকোনো পাঠকের সঙ্গে কথা বলে। কিছু একটা আনা হয়, আর জবাবে আসে তার চেয়ে ভালো কিছু। সংশয় আজও আসে, অন্যের কাছ থেকে, নিজের ভেতর থেকেও। তাফসীরকারদের ব্যাখ্যা থেকে বোঝা যায় কীভাবে তার মোকাবিলা করতে হয়। আগে খুঁজুন বিষয়টার মধ্যে সত্য কী, তারপর তার সবচেয়ে পরিষ্কার প্রকাশ, ধারালো পাল্টা কথার দিকে হাত বাড়ানোর আগেই। বাগাভীর শব্দমূলের ছবিটা এখানে মানায়। ভালো ব্যাখ্যা সংশয়ের উপর আরও কথার স্তূপ চাপায় না। পর্দা সরিয়ে দেয়, যাতে পাঠক নিজেই দেখতে পান।"
+          },
+          {
+            "en": "The surah moves on at once. 25:34 turns to those gathered on their faces to Hell, and the story of Musa (AS) and Harun (AS) begins at 25:35, with the people of Nuh (AS) following at 25:37. For the reader, the verse leaves a standing invitation. Bring the question to the Book, read it slowly and in its setting, and come back for the answer, trusting that what it gives is the truth and the clearest account of it, better than any mathal set against it.",
+            "bn": "সূরা এরপর সঙ্গে সঙ্গেই সামনে এগোয়। ২৫:৩৪ আয়াত বলে তাদের কথা, যাদের মুখের ভরে জাহান্নামের দিকে জড়ো করা হবে। ২৫:৩৫ আয়াতে শুরু হয় মূসা (আঃ) ও হারূন (আঃ)-এর কাহিনি, তারপর ২৫:৩৭ আয়াতে নূহ (আঃ)-এর কওম। পাঠকের জন্য আয়াতটি রেখে যায় এক স্থায়ী আমন্ত্রণ। প্রশ্নটা নিয়ে কিতাবের কাছে আসুন, ধীরে ধীরে আর প্রসঙ্গসহ পড়ুন, তারপর জবাবের জন্য ফিরে আসুন। ভরসা রাখুন, সেখানে যা মেলে তা-ই সত্য, আর তার সবচেয়ে পরিষ্কার ব্যাখ্যা, তার বিরুদ্ধে দাঁড় করানো যেকোনো মাসালের চেয়ে উত্তম।"
+          }
+        ]
+      }
+    ]
+  },
   "25:35": {
     "sections": [
       {

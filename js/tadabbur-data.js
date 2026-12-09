@@ -49731,6 +49731,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Regret on the Day of Judgment bites its own hands and changes nothing. Take your way with the Messenger ﷺ now, while the road is open and the choice is still yours.",
     "lessonBn": "বিচার দিবসের আফসোস নিজের হাত কামড়ায়, কিছুই বদলাতে পারে না। পথ খোলা থাকতে, বেছে নেওয়ার সুযোগ হাতে থাকতেই রাসূল ﷺ-এর সঙ্গে নিজের পথ ধরে নিন।"
+  },
+  "25:33": {
+    "reflectionEn": "They kept arriving with something: a jibe, a comparison, a reason why this man could not be a messenger. The verse says that every time they came, God came too, with the truth and the clearest account of it. The answer did not run ahead of the question, and it did not lag behind; it came down in its hour. There is comfort here for anyone whose faith has been questioned, and a test as well. The answer is not cleverness or a louder voice. It is the truth, made plain. So when a doubt arrives, someone else's or my own, do I go hunting for a sharper retort, or do I return to the Book and let it uncover what the doubt was hiding?",
+    "reflectionBn": "তারা একের পর এক কিছু না কিছু নিয়ে হাজির হতো। কখনো খোঁচা, কখনো তুলনা, কখনো এমন যুক্তি যে এই মানুষ রসূল হতেই পারেন না। আয়াত বলছে, যতবার তারা এসেছে, ততবার আল্লাহও এনেছেন সত্য, আর সেই সত্যের সবচেয়ে পরিষ্কার ব্যাখ্যা। জবাব প্রশ্নের আগে ছুটে আসেনি, পিছিয়েও পড়েনি। এসেছে ঠিক সময়মতো। যার ঈমান নিয়ে কেউ প্রশ্ন তুলেছে, তার জন্য এখানে সান্ত্বনা আছে, পরীক্ষাও আছে। জবাব মানে চালাকি নয়, গলার জোরও নয়। জবাব মানে সত্য, খোলাখুলি করে বলা। তাই সংশয় যখন আসে, অন্যের হোক বা নিজের, আমি কি আরও ধারালো কোনো পাল্টা কথা খুঁজি? নাকি কিতাবের কাছে ফিরে যাই, যাতে সংশয়ের আড়ালে যা লুকিয়ে ছিল তা খুলে যায়?",
+    "pointsEn": [
+      "When someone mocks or questions my faith, is my first move to win the argument, or to find out what is actually true?",
+      "Which doubt have I been carrying quietly that I have never once taken back to the Qur'an itself?",
+      "When I teach or advise someone, do I bring the verse that fits their moment, or only the one I happen to know best?",
+      "Do I trust that the truth, explained plainly, is enough, or do I feel I must dress it up before it can win?",
+      "When a question unsettles me, can I wait for a clear answer instead of grabbing the first reply that sounds clever?"
+    ],
+    "pointsBn": [
+      "কেউ যখন আমার ঈমান নিয়ে ঠাট্টা করে বা প্রশ্ন তোলে, আমার প্রথম চেষ্টা কি তর্কে জেতা, নাকি আসলে সত্যটা কী তা খুঁজে বের করা?",
+      "কোন সংশয় আমি চুপচাপ বয়ে বেড়াচ্ছি, অথচ একবারও কুরআনের কাছে নিয়ে যাইনি?",
+      "কাউকে শেখানোর বা উপদেশ দেওয়ার সময় আমি কি তার অবস্থার সঙ্গে মেলে এমন আয়াতটা আনি, নাকি শুধু সেটাই আনি যেটা আমার সবচেয়ে চেনা?",
+      "সত্যকে সোজা ভাষায় বলাই যথেষ্ট, এ ভরসা কি আমার আছে? নাকি মনে হয়, জেতাতে হলে তাকে আগে সাজিয়ে-গুছিয়ে নিতে হবে?",
+      "কোনো প্রশ্ন মনকে নাড়িয়ে দিলে আমি কি পরিষ্কার জবাবের অপেক্ষা করতে পারি, নাকি চালাক শোনায় এমন প্রথম উত্তরটাই আঁকড়ে ধরি?"
+    ],
+    "lessonEn": "Whatever doubt or objection comes your way, take it back to the Qur'an: its answer is the truth, set out more clearly than any argument raised against it.",
+    "lessonBn": "যে সংশয় বা আপত্তিই আসুক, তা কুরআনের কাছে নিয়ে যান। তার জবাবই সত্য, আর তার বিরুদ্ধে তোলা যেকোনো যুক্তির চেয়ে বেশি পরিষ্কার করে বলা।"
   }
 };
 
