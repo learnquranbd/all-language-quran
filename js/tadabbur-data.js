@@ -44657,6 +44657,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's light needs no one to guard it and fears no one's breath; watch your own mouth instead, and never talk down a truth only because it asks something of you.",
     "lessonBn": "আল্লাহর আলোর পাহারাদার লাগে না, কারও ফুঁকে সে ভয় পায় না। বরং নিজের মুখ সামলান, আর কোনো সত্য আপনার কাছে কিছু চায় বলেই তাকে কথার জোরে উড়িয়ে দেবেন না।"
+  },
+  "9:49": {
+    "reflectionEn": "A man asks to stay home, and his reason sounds almost devout: do not put me to trial. He presents his absence as caution, as if staying behind were the careful, God-fearing choice. The verse answers in three words: into trial they have already fallen. The danger he named was far off and imagined; the one he walked into was certain and immediate, a duty refused and a call left unanswered. Excuses rarely come dressed as laziness. They come dressed as wisdom, as protecting oneself, as avoiding harm. The question the verse leaves me with is not whether a risk is real, but whether I am weighing it honestly, or reaching for it because I had already decided not to go.",
+    "reflectionBn": "একজন লোক ঘরে থেকে যাওয়ার অনুমতি চায়। তার যুক্তিটা প্রায় দ্বীনদারির মতো শোনায়: আমাকে ফিতনায় ফেলবেন না। নিজের না যাওয়াকে সে দেখায় সাবধানতা হিসেবে, যেন পেছনে থাকাটাই আল্লাহভীরু মানুষের সতর্ক সিদ্ধান্ত। আয়াতের জবাব ছোট্ট: জেনে রাখো, ফিতনায় তারা পড়েই গেছে। যে বিপদের কথা সে বলেছিল তা দূরের, কল্পনার। আর যেটাতে সে পা দিল তা নিশ্চিত, সামনেই: ফরজ দায়িত্ব ফিরিয়ে দেওয়া, ডাকে সাড়া না দেওয়া। অজুহাত সাধারণত অলসতার পোশাকে আসে না। আসে বুদ্ধিমত্তার পোশাকে, নিজেকে বাঁচানোর কথা বলে, ক্ষতি এড়ানোর কথা বলে। আয়াতটি আমার সামনে যে প্রশ্ন রেখে যায় তা এই নয় যে ঝুঁকিটা সত্যি কি না। প্রশ্ন হলো, আমি কি সৎভাবে ওজন করছি, নাকি না যাওয়ার সিদ্ধান্ত আগেই নিয়ে রেখে এখন ঝুঁকিটাকে ঢাল বানাচ্ছি?",
+    "pointsEn": [
+      "Which duty am I avoiding right now with a reason that sounds more religious than it really is?",
+      "When I say I am protecting myself from harm, have I set the harm of staying away on the same scale?",
+      "Is the danger I keep naming certain, or only possible, and is the harm of refusing any less certain?",
+      "Did I decide first and look for the excuse afterwards, and how would I tell the difference honestly?",
+      "Where has a fear of falling into one wrong already led me into another?"
+    ],
+    "pointsBn": [
+      "কোন দায়িত্ব থেকে আমি এখন সরে আছি এমন এক যুক্তি দিয়ে, যা আসলে যতটা দ্বীনি তার চেয়ে বেশি দ্বীনি শোনায়?",
+      "ক্ষতি থেকে নিজেকে বাঁচাচ্ছি বলে যখন দাবি করি, তখন দূরে সরে থাকার ক্ষতিটাও কি একই পাল্লায় তুলেছি?",
+      "যে বিপদের কথা বারবার বলছি তা কি নিশ্চিত, নাকি শুধু সম্ভাব্য? আর ফিরিয়ে দেওয়ার ক্ষতি কি তার চেয়ে কম নিশ্চিত?",
+      "আমি কি আগে সিদ্ধান্ত নিয়ে পরে অজুহাত খুঁজেছি? সৎভাবে এ দুইয়ের পার্থক্য আমি কীভাবে বুঝব?",
+      "একটা গুনাহে পড়ার ভয় আমাকে কোথায় আগেই আরেকটা গুনাহে ঠেলে দিয়েছে?"
+    ],
+    "lessonEn": "Test your pious-sounding excuses: the harm you claim to avoid may be imagined, while the harm of refusing the duty is certain and already done.",
+    "lessonBn": "দ্বীনি শোনায় এমন অজুহাত যাচাই করুন। যে ক্ষতি এড়ানোর কথা বলছেন তা হয়তো কল্পনার, অথচ দায়িত্ব ফিরিয়ে দেওয়ার ক্ষতি নিশ্চিত এবং তা ঘটেই গেছে।"
   }
 };
 

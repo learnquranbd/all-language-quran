@@ -3295,6 +3295,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:49": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Voice From the Group",
+          "bn": "দলের ভেতর থেকে একটি কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "The verses before this one speak of those who stayed behind from the expedition as a group: their asking leave, their lack of any preparation. Here the passage narrows to a single speaker. Wa minhum man yaqul: and among them is one who says. At-Tabari reads minhum as of the hypocrites, and The request has two halves: i'dhan li, give me leave, which at-Tabari paraphrases as let me stay and not set out with you, and wa la taftinni, do not put me to trial.",
+            "bn": "এর আগের আয়াতগুলো অভিযান থেকে পিছিয়ে থাকা লোকদের কথা বলে দল হিসেবে: তাদের অনুমতি চাওয়া, কোনো প্রস্তুতি না নেওয়া। এখানে এসে আলোচনা একজন বক্তায় এসে থামে। ওয়া মিনহুম মান ইয়াকূল: তাদের মধ্যে এমন একজন আছে যে বলে। তাবারী মিনহুম-এর অর্থ করেন মুনাফিকদের মধ্য থেকে। অনুরোধটির দুই অংশ। ইযান লী, আমাকে অনুমতি দিন, তাবারীর ভাষায়: আমি থেকে যাই, আপনার সঙ্গে বের হব না। আর ওয়া লা তাফতিন্নী, আমাকে ফিতনায় ফেলবেন না।"
+          },
+          {
+            "en": "The verse answers in two sentences. The first, ala fi l-fitnati saqatu, turns his own word back on him: into fitna they have fallen. The second, wa inna jahannama la-muhitatun bil-kafirin, says where that road ends. The speaker is one, but the reply is plural, and at-Tabari closes by naming the man of the reports together with those like him among the hypocrites. The verse is about a kind of excuse and those who give it, not only about one man.",
+            "bn": "আয়াত জবাব দেয় দুই বাক্যে। প্রথমটি, আলা ফিল ফিতনাতি সাকাতূ, তার নিজের শব্দটাই তার দিকে ফিরিয়ে দেয়: জেনে রাখো, ফিতনাতেই তারা পড়ে গেছে। দ্বিতীয়টি, ওয়া ইন্না জাহান্নামা লামুহীতাতুম বিলকাফিরীন, বলে দেয় সেই পথ শেষ হয় কোথায়। বক্তা একজন, কিন্তু জবাব বহুবচনে। তাবারী তাঁর ব্যাখ্যার শেষে বর্ণনায় আসা লোকটির নাম নেন, আর তার সঙ্গে জুড়ে দেন তার মতো অন্য মুনাফিকদের। আয়াতটি তাই এক ধরনের অজুহাত আর যারা তা দেয় তাদের নিয়ে, শুধু একজন মানুষকে নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Man the Reports Name",
+          "bn": "বর্ণনায় যার নাম আসে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says it is mentioned that the verse came down about al-Jadd ibn Qays, and Ibn Kathir says the same was reported from Ibn 'Abbas, Mujahid and others. The fullest account is a sira report from Ibn Ishaq, through az-Zuhri, Yazid ibn Ruman, 'Abdullah ibn Abi Bakr and 'Asim ibn 'Umar ibn Qatada, which at-Tabari and Ibn Kathir carry. As the army prepared, the Prophet ﷺ raised the campaign against the Banu l-Asfar, the Byzantines, with al-Jadd of Banu Salima. Al-Jadd answered that his people knew no man fonder of women than he, and that if he saw their women he feared he would not hold back.",
+            "bn": "তাবারী বলেন, উল্লেখ আছে যে আয়াতটি নাযিল হয়েছিল জাদ্দ ইবন কাইসকে নিয়ে। ইবন কাসীর বলেন, ইবন আব্বাস (রাঃ), মুজাহিদ ও আরও অনেকের কাছ থেকে একই কথা বর্ণিত। সবচেয়ে পূর্ণ বিবরণটি সীরাতের বর্ণনা, ইবন ইসহাকের। তিনি তা এনেছেন যুহরী, ইয়াযীদ ইবন রূমান, আবদুল্লাহ ইবন আবী বকর ও আসিম ইবন উমার ইবন কাতাদা থেকে, আর তাবারী ও ইবন কাসীর তা উদ্ধৃত করেছেন। বাহিনী যখন প্রস্তুত হচ্ছিল, নবী ﷺ বনু সালিমার জাদ্দের কাছে বনুল আসফার, অর্থাৎ বাইজান্টাইনদের বিরুদ্ধে অভিযানের কথা তোলেন। জাদ্দ জবাব দেয়, তার গোত্রের লোকেরা জানে নারীর প্রতি তার চেয়ে বেশি আসক্ত কেউ নেই। ওদের নারীদের দেখলে নিজেকে সামলাতে পারবে না, এই তার ভয়।"
+          },
+          {
+            "en": "The report has the Prophet ﷺ turn away from him and give the leave he asked for. Ibn 'Abbas, through Ibn Jurayj in at-Tabari, has al-Jadd add an offer: but I will help you with my wealth; al-Qurtubi and al-Baghawi carry the same offer. At-Tabari keeps two other narrations, from Mujahid and from Ibn Zayd, that frame the exchange around captives to be taken. Mujahid's is mursal, both put words in the Prophet's ﷺ mouth that no collection we fetched confirms, and we do not quote them.",
+            "bn": "বর্ণনা অনুযায়ী নবী ﷺ তার দিক থেকে মুখ ফিরিয়ে নেন এবং যে অনুমতি সে চেয়েছিল তা দিয়ে দেন। তাবারীতে ইবন জুরাইজের সূত্রে ইবন আব্বাস (রাঃ)-এর বর্ণনায় জাদ্দ একটা প্রস্তাবও যোগ করে: তবে আমি আমার সম্পদ দিয়ে আপনাকে সাহায্য করব। কুরতুবী ও বাগাভীতেও এই প্রস্তাব আছে। তাবারী মুজাহিদ ও ইবন যায়দ থেকে আরও দুটি বর্ণনা রাখেন, যেখানে কথোপকথনটা সাজানো বন্দি পাওয়ার প্রসঙ্গে। মুজাহিদের বর্ণনাটি মুরসাল। দুটিতেই নবী ﷺ-এর মুখে এমন কথা আছে যা আমাদের দেখা কোনো হাদীস সংকলনে মেলেনি, তাই আমরা তা উদ্ধৃত করছি না।"
+          },
+          {
+            "en": "Ibn 'Atiyya, as al-Qurtubi quotes him, calls that second framing a different angle from the first, nearer to hypocrisy and open defiance, and he finds a weakness in the first account. No tafsir we fetched attaches a sound hadith from the six collections to this verse. Ibn Kathir adds a report he places in the Sahih, on the Banu Salima being asked who their chief was; we could not find it in those collections, so we mention it only. The verse itself names nobody; the name comes from the reports.",
+            "bn": "কুরতুবী ইবন আতিয়্যার কথা উদ্ধৃত করেন। তাঁর মতে দ্বিতীয় ধরনের বর্ণনাটি প্রথমটি থেকে আলাদা এক দৃষ্টিকোণ, যা নিফাক আর প্রকাশ্য বিরোধিতার বেশি কাছাকাছি। প্রথম বর্ণনাতেও তিনি এক দুর্বলতা দেখেন। আমাদের দেখা কোনো তাফসীর এ আয়াতের সঙ্গে ছয়টি হাদীস সংকলনের কোনো সহীহ হাদীস যুক্ত করেনি। ইবন কাসীর একটি বর্ণনা আনেন, যা তাঁর মতে সহীহতে আছে: বনু সালিমাকে জিজ্ঞেস করা হয়েছিল তাদের নেতা কে। ওই সংকলনগুলোতে আমরা এটি খুঁজে পাইনি, তাই শুধু উল্লেখ করে রাখছি। আয়াত নিজে কারও নাম নেয় না। নামটা আসে বর্ণনা থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Temptation, or Tight Straits",
+          "bn": "প্রলোভন, নাকি সংকট"
+        },
+        "p": [
+          {
+            "en": "What did he mean by la taftinni? At-Tabari's main line: do not test me with the sight of the women of the Banu l-Asfar and their daughters, for I am infatuated with women, and I would go out and sin by it. Ibn Kathir: do not tempt me by going out with you, because of the women. Al-Qurtubi: do not tempt me with the fairness of their faces. The Muyassar: do not make me fall into the trial of women that would meet me if I went out.",
+            "bn": "লা তাফতিন্নী বলে সে কী বোঝাতে চেয়েছিল? তাবারীর মূল ব্যাখ্যা: বনুল আসফারের নারী আর মেয়েদের দেখিয়ে আমাকে পরীক্ষায় ফেলবেন না। আমি নারীতে আসক্ত, বের হলে গুনাহে জড়িয়ে পড়ব। ইবন কাসীরের কথায়: আপনার সঙ্গে বের করে নারীদের কারণে আমাকে ফিতনায় ফেলবেন না। কুরতুবী বলেন: তাদের চেহারার সৌন্দর্য দিয়ে আমাকে প্রলুব্ধ করবেন না। মুয়াসসারের ভাষায়: বের হলে নারীদের যে ফিতনা সামনে আসবে, তাতে আমাকে ফেলবেন না।"
+          },
+          {
+            "en": "Two early readers give the word a wider sense. Ibn 'Abbas, through 'Ali ibn Abi Talha in at-Tabari, glosses it: give me leave and do not put me in haraj, a tight and painful spot. Qatada, in at-Tabari and al-Baghawi, has: do not make me sin. So the request is heard three ways: as a plea against temptation by women, as a plea against hardship, and as a plea against being made to sin. At-Tabari sets the first as the reading on which, he says, the reports of the interpreters agree; the glosses of Ibn 'Abbas and Qatada leave the occasion unnamed and keep only the claimed danger.",
+            "bn": "প্রথম যুগের দুজন শব্দটির অর্থ আরও প্রশস্ত করে নেন। তাবারীতে আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) ব্যাখ্যা করেন: আমাকে অনুমতি দিন, আমাকে হারাজে ফেলবেন না। হারাজ মানে কষ্টকর সংকট, এমন জায়গা যেখানে দম আটকে আসে। তাবারী ও বাগাভীতে কাতাদার ব্যাখ্যা: আমাকে গুনাহগার বানাবেন না। ফলে অনুরোধটা তিনটি অর্থে পড়া যায়। নারীর প্রলোভন থেকে বাঁচার আবেদন, কষ্ট থেকে বাঁচার আবেদন, আর গুনাহে পড়া থেকে বাঁচার আবেদন। তাবারী প্রথমটিকে মূল অর্থ ধরেন, আর বলেন তাফসীরকারদের বর্ণনা এতে একমত। ইবন আব্বাস (রাঃ) ও কাতাদার ব্যাখ্যায় উপলক্ষের নাম নেই, আছে শুধু দাবি করা বিপদটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fallen In While Asking Out",
+          "bn": "বাঁচতে চেয়েই পতন"
+        },
+        "p": [
+          {
+            "en": "Ala fi l-fitnati saqatu: into fitna they have fallen. The reply takes the word he used and hands it back. Ibn Kathir says they fell into fitna by this very statement of theirs. Each reading of the request returns in the answer: for Ibn 'Abbas, he asked to be spared haraj and into haraj they fell; for Qatada, he asked not to be made to sin and into sin they fell. The thing he named as the danger ahead is what the request itself brought about.",
+            "bn": "আলা ফিল ফিতনাতি সাকাতূ: জেনে রাখো, ফিতনাতেই তারা পড়ে গেছে। সে যে শব্দ ব্যবহার করেছিল, জবাবে সেটাই তাকে ফেরত দেওয়া হলো। ইবন কাসীর বলেন, এই কথা বলেই তারা ফিতনায় পড়েছে। অনুরোধের প্রতিটি ব্যাখ্যা জবাবেও ফিরে আসে। ইবন আব্বাস (রাঃ)-এর মতে সে হারাজ থেকে রেহাই চেয়েছিল, আর হারাজেই তারা পড়ল। কাতাদার মতে সে গুনাহ থেকে বাঁচতে চেয়েছিল, আর গুনাহতেই পড়ল। সামনের যে বিপদের নাম সে নিয়েছিল, অনুরোধটা নিজেই সেই বিপদ ঘটিয়ে দিল।"
+          },
+          {
+            "en": "Others name what the fitna was. Al-Baghawi: they fell into shirk and sin through their hypocrisy and their going against the command of Allah and the command of His Messenger. Al-Qurtubi: into sin and disobedience, and that is hypocrisy and staying behind from the Prophet ﷺ. The Muyassar calls it the great fitna of hypocrisy. They differ in weight, but all three tie the fitna to the refusal to march, not to the women he spoke of.",
+            "bn": "অন্যরা বলে দেন ফিতনাটা আসলে কী। বাগাভী: নিফাক আর আল্লাহ ও তাঁর রাসূলের আদেশের বিরোধিতার মধ্য দিয়ে তারা শিরক ও গুনাহে পড়েছে। কুরতুবী: তারা গুনাহ আর নাফরমানিতে পড়েছে, আর তা হলো নিফাক এবং নবী ﷺ থেকে পিছিয়ে থাকা। মুয়াসসার একে বলে নিফাকের বড় ফিতনা। তাঁদের কথার ওজনে পার্থক্য আছে, কিন্তু তিনজনই ফিতনাটাকে বাঁধেন অভিযানে যেতে অস্বীকারের সঙ্গে, সে যে নারীদের কথা বলেছিল তাদের সঙ্গে নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an puts the irony plainly. Such people, it says, were not very clever: they tried to hide behind an imaginary ordeal, not realising that they had already fallen into a certain ordeal, acting against the command of Allah and His Messenger and deserting the effort, right on the spot. The verb is in the past. The reply is not a warning of what might follow if he stays; it reports what has already happened by the time he finishes speaking.",
+            "bn": "মাআরিফুল কুরআন বিদ্রূপটা সোজাসুজি বলে দেয়। এরা খুব চালাক ছিল না। কাল্পনিক এক পরীক্ষার আড়ালে লুকাতে চেয়েছিল, অথচ টেরই পায়নি যে নিশ্চিত এক পরীক্ষায় তারা আগেই পড়ে গেছে: আল্লাহ ও তাঁর রাসূলের আদেশের বিরুদ্ধে চলা আর জিহাদের প্রচেষ্টা ছেড়ে দেওয়া, তখনই, সেখানেই। ক্রিয়াটি অতীতকালের। জবাবটা তাই এমন সতর্কবাণী নয় যে থেকে গেলে পরে কী হতে পারে। তার কথা শেষ হওয়ার আগেই যা ঘটে গেছে, জবাব সেটারই খবর দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certain Harm Against Imagined Harm",
+          "bn": "নিশ্চিত ক্ষতি বনাম কল্পিত ক্ষতি"
+        },
+        "p": [
+          {
+            "en": "Ibn Ishaq closes his report with a gloss that at-Tabari and Ibn Kathir both keep. If what al-Jadd feared was fitna from the women, and that was not really in him, then the fitna he fell into by staying behind from the Messenger ﷺ and preferring himself over him was the greater one. The excuse, on this reading, was a smaller danger offered in place of a larger one.",
+            "bn": "ইবন ইসহাক তাঁর বর্ণনা শেষ করেন একটি ব্যাখ্যা দিয়ে, যা তাবারী ও ইবন কাসীর দুজনেই রেখেছেন। জাদ্দ যদি নারীদের থেকে ফিতনার ভয়ই করে থাকে, আর আসলে তার মধ্যে সে দুর্বলতা না থাকে, তবে রাসূল ﷺ থেকে পিছিয়ে থেকে আর তাঁর চেয়ে নিজেকে বেশি প্রাধান্য দিয়ে সে যে ফিতনায় পড়ল, সেটাই বড়। এ ব্যাখ্যায় অজুহাতটা ছিল বড় এক বিপদের জায়গায় ছোট একটা বিপদকে সামনে রাখা।"
+          },
+          {
+            "en": "As-Sa'di calls it a strange excuse and reads it as show and hypocrisy dressed as good intention: as if he were saying that in going out there is fitna and exposure to evil, and in staying there is safety and a keeping back from evil. Then he weighs it. Even supposing the speaker were sincere in what he claimed, staying behind holds a great harm and a great fitna that is certain: disobeying Allah and His Messenger and daring a grave sin. Going out held a small harm by comparison, and an imagined harm.",
+            "bn": "সা'দী একে বলেন এক আজব অজুহাত। তাঁর মতে এটা লোক দেখানো আর নিফাক, ভালো নিয়তের পোশাক পরানো। যেন সে বলছে: বের হলে ফিতনা আর অনিষ্টের মুখে পড়ার ভয়, না বের হলে নিরাপত্তা, অনিষ্ট থেকে দূরে থাকা। তারপর তিনি দুটোকে ওজন করেন। ধরে নেওয়া যাক বক্তা তার দাবিতে সত্যবাদী। তবুও পিছিয়ে থাকার মধ্যে আছে বড় ক্ষতি আর বড় ফিতনা, যা নিশ্চিত: আল্লাহ ও তাঁর রাসূলের নাফরমানি, আর কবীরা গুনাহর দুঃসাহস। তুলনায় বের হওয়ার ক্ষতি ছিল সামান্য, আর তাও কল্পিত।"
+          },
+          {
+            "en": "He adds one more line: the speaker's real aim was simply to stay behind, nothing else. That gives two separate tests. One is the weighing: set the harm you fear beside the harm of refusing, and ask which is larger and which is certain. The other is the order of things: did the reason produce the decision, or was the decision made first and the reason fetched to cover it? A caution can be real and still lose the first test, and it fails the second whenever it was chosen after the answer.",
+            "bn": "তিনি আরেকটি কথা যোগ করেন: বক্তার আসল উদ্দেশ্য ছিল শুধু পিছিয়ে থাকা, আর কিছু নয়। এখান থেকে দুটি আলাদা যাচাই পাওয়া যায়। একটি হলো ওজন করা। যে ক্ষতির ভয় করছেন, তার পাশে রাখুন দায়িত্ব ফিরিয়ে দেওয়ার ক্ষতি, তারপর দেখুন কোনটা বড়, কোনটা নিশ্চিত। অন্যটি হলো আগে-পরে। কারণটা থেকে কি সিদ্ধান্ত এসেছে, নাকি সিদ্ধান্ত আগে নিয়ে তা ঢাকতে কারণ খুঁজে আনা হয়েছে? সতর্কতা সত্যি হয়েও প্রথম যাচাইয়ে হেরে যেতে পারে। আর উত্তর ঠিক করার পরে বেছে নেওয়া হলে দ্বিতীয়টিতে তো হারবেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fire Drawn Round Them",
+          "bn": "চারদিক ঘিরে রাখা আগুন"
+        },
+        "p": [
+          {
+            "en": "Wa inna jahannama la-muhitatun bil-kafirin: and Hell surrounds the disbelievers. At-Tabari explains: the Fire encircles whoever disbelieved in Allah, denied His signs and called His messengers liars, closing round them and gathering them all on the Day of Resurrection. It is disgrace enough, he adds, for al-Jadd and those like him among the hypocrites that they will burn in it. Al-Baghawi has it closed over them and gathering them within it. Ibn Kathir: there is no turning from it for them, no way round it and no escape.",
+            "bn": "ওয়া ইন্না জাহান্নামা লামুহীতাতুম বিলকাফিরীন: নিশ্চয় জাহান্নাম কাফিরদের ঘিরে রেখেছে। তাবারী ব্যাখ্যা করেন: যে আল্লাহকে অস্বীকার করেছে, তাঁর আয়াতগুলো প্রত্যাখ্যান করেছে আর তাঁর রাসূলদের মিথ্যাবাদী বলেছে, আগুন তাকে চারদিক থেকে ঘিরে ধরবে, কিয়ামতের দিন তাদের সবাইকে এক জায়গায় জড়ো করবে। তিনি যোগ করেন, জাদ্দ আর তার মতো মুনাফিকদের অপমানের জন্য এটুকুই যথেষ্ট যে তারা তাতে দগ্ধ হবে। বাগাভীর ভাষায় আগুন তাদের উপর বন্ধ হয়ে থাকবে, ভেতরে সবাইকে জড়ো করে। ইবন কাসীর বলেন: তা থেকে ফেরার, পাশ কাটানোর বা পালানোর কোনো পথ তাদের নেই।"
+          },
+          {
+            "en": "As-Sa'di uses four words in a row for the same closed door: no flight, no escape, no release, no deliverance. The Muyassar says not one of them will slip away. Ma'arif al-Qur'an then offers two meanings. Hell may encircle them in the Hereafter. Or the very chain of causes now carrying them toward Hell, which has them encircled already, is itself called Hell, so that even now they stand inside its circle. Al-Qurtubi's gloss leans the same way: their course is toward the Fire, and so it surrounds them.",
+            "bn": "সা'দী একই বন্ধ দরজার জন্য পরপর চারটি শব্দ ব্যবহার করেন: পালানোর জায়গা নেই, রেহাই নেই, মুক্তি নেই, নিস্তার নেই। মুয়াসসার বলে, তাদের একজনও ফসকে বের হতে পারবে না। মাআরিফুল কুরআন এরপর দুটি অর্থের কথা বলে। হতে পারে আখিরাতে জাহান্নাম তাদের ঘিরে ধরবে। আবার হতে পারে, যে কার্যকারণের শিকল এখনই তাদের জাহান্নামের দিকে টেনে নিচ্ছে আর তাদের ঘিরে রেখেছে, সেটাকেই জাহান্নাম বলা হয়েছে। তাহলে তারা এখনই তার বৃত্তের ভেতরে দাঁড়িয়ে। কুরতুবীর ব্যাখ্যাও এদিকে ঝোঁকে: তাদের গন্তব্য আগুনের দিকে, তাই আগুন তাদের ঘিরে আছে।"
+          },
+          {
+            "en": "Both readings stand, with their names. At-Tabari reads the encircling as what will gather them on the Day, al-Baghawi as the Fire closing over them. Ma'arif's second meaning, with al-Qurtubi's gloss close to it, reads it as a present fact, the causes already around them. On either reading the last clause answers the second: the man who thought he was stepping out of a trial had stepped into a worse trial, and its end is described as already closing.",
+            "bn": "দুটো ব্যাখ্যাই থাকল, যাঁদের কথা তাঁদের নামসহ। তাবারী এই ঘিরে রাখাকে পড়েন কিয়ামতের দিন জড়ো করার অর্থে, বাগাভী পড়েন তাদের উপর আগুন বন্ধ হয়ে আসার অর্থে। মাআরিফুল কুরআনের দ্বিতীয় অর্থ, আর তার কাছাকাছি কুরতুবীর ব্যাখ্যা, একে পড়ে বর্তমানের বাস্তবতা হিসেবে: কার্যকারণগুলো এখনই তাদের চারপাশে। যেভাবেই পড়া হোক, শেষ বাক্যটি দ্বিতীয় বাক্যেরই জবাব। যে লোক ভেবেছিল পরীক্ষা থেকে বেরিয়ে যাচ্ছে, সে আসলে আরও কঠিন পরীক্ষায় ঢুকে পড়েছে, আর তার পরিণতিকে বলা হয়েছে এমনভাবে যেন তা এখনই চারদিক থেকে বন্ধ হয়ে আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Fault Lay in the Excuse",
+          "bn": "দোষটা ছিল অজুহাতে"
+        },
+        "p": [
+          {
+            "en": "This verse describes what its text describes: one kind of excuse given by hypocrites at the time of one campaign, and what the excuse amounted to. The name al-Jadd ibn Qays comes from the reports, not from the verse, and it licenses nothing against any living person or community. Banu l-Asfar is simply the name the reports use for the Byzantines; the verse says nothing about them, and nothing about the women of any people. The fault the commentators find lies in the man's use of an excuse, not in the people he named.",
+            "bn": "এ আয়াত বর্ণনা করে শুধু ততটুকু, যতটুকু তার শব্দে আছে: একটি অভিযানের সময় মুনাফিকদের দেওয়া এক ধরনের অজুহাত, আর সেই অজুহাতের আসল চেহারা। জাদ্দ ইবন কাইসের নাম আসে বর্ণনা থেকে, আয়াত থেকে নয়। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। বনুল আসফার নামটা বর্ণনাগুলোতে বাইজান্টাইনদের বোঝাতে এসেছে মাত্র। আয়াত তাদের সম্পর্কে কিছু বলে না, কোনো জাতির নারীদের সম্পর্কেও কিছু বলে না। তাফসীরকারেরা দোষ খুঁজে পান লোকটির অজুহাত ব্যবহারে, সে যাদের নাম নিয়েছিল তাদের মধ্যে নয়।"
+          },
+          {
+            "en": "Nor does the verse blame care about temptation as such. Guarding oneself from what one knows one cannot handle is not what is reproached. What is reproached is that caution offered as a reason to refuse a plain command, by a man whom as-Sa'di judges to have wanted only to stay behind. Here the subject is the excuse, and the person who most needs the verse is whoever is holding one.",
+            "bn": "প্রলোভন থেকে সাবধান থাকাকেও আয়াত দোষ দেয় না। যা সামলানো যাবে না বলে মানুষ জানে, তা থেকে নিজেকে বাঁচানো তিরস্কারের বিষয় নয়। তিরস্কার করা হয়েছে সেই সতর্কতাকে, যা একটি স্পষ্ট আদেশ ফিরিয়ে দেওয়ার কারণ হিসেবে পেশ করা হয়েছে, এমন একজনের মুখে যার সম্পর্কে সা'দীর বিচার, সে শুধু পেছনে থাকতেই চেয়েছিল। এখানে বিষয় অজুহাত। আর এ আয়াত সবচেয়ে বেশি দরকার তার, যার হাতে এখন একটা অজুহাত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Excuses in Devout Clothing",
+          "bn": "দ্বীনের পোশাকে অজুহাত"
+        },
+        "p": [
+          {
+            "en": "This excuse borrows the language of piety. He does not say he is tired, busy or afraid; he says he wants to be spared a trial. Most of us have used a version of it: I won't take on that responsibility, it might corrupt my intention; I won't go to that gathering, it might lead to argument; I won't speak up, it might cause fitna. Sometimes these are true. The verse asks that they be weighed, not merely said.",
+            "bn": "এ অজুহাত দ্বীনদারির ভাষা ধার করে। সে বলে না যে সে ক্লান্ত, ব্যস্ত বা ভীত। সে বলে, পরীক্ষা থেকে রেহাই চাই। আমরা অনেকেই এর কোনো না কোনো রূপ ব্যবহার করেছি। ওই দায়িত্ব নেব না, নিয়ত নষ্ট হতে পারে। ওই মজলিসে যাব না, তর্ক বাধতে পারে। মুখ খুলব না, ফিতনা হতে পারে। কখনো কখনো এগুলো সত্যিও হয়। আয়াত চায় কথাগুলো শুধু বলে ফেলা নয়, ওজন করে দেখা হোক।"
+          },
+          {
+            "en": "As-Sa'di's two tests travel well. First, which harm is certain and which is only possible, and how large is each? The harm of leaving a clear duty undone is rarely imagined; the harm we fear from doing it often is. Second, did the reason come before the decision or after it? If I would have found some other reason had this reason not been available, it is not the cause. Into fitna they have fallen is said of people who were sure they were avoiding it.",
+            "bn": "সা'দীর দুটি যাচাই যে কোনো জায়গায় খাটে। প্রথমত, কোন ক্ষতি নিশ্চিত আর কোনটা শুধু সম্ভাব্য, আর কোনটা কত বড়? স্পষ্ট দায়িত্ব পালন না করার ক্ষতি সাধারণত কাল্পনিক হয় না। কিন্তু দায়িত্ব পালন করলে যে ক্ষতির ভয় করি, তা প্রায়ই কাল্পনিক। দ্বিতীয়ত, কারণটা কি সিদ্ধান্তের আগে এসেছে, নাকি পরে? এ কারণটা হাতের কাছে না থাকলে যদি অন্য কোনো কারণ খুঁজে নিতাম, তবে এটা আসল কারণ নয়। ফিতনাতেই তারা পড়ে গেছে, কথাটা বলা হয়েছে এমন লোকদের সম্পর্কে, যারা নিশ্চিত ছিল যে তারা ফিতনা এড়িয়ে চলছে।"
+          }
+        ]
+      }
+    ]
+  },
   "9:51": {
     "sections": [
       {
