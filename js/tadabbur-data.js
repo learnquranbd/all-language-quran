@@ -53269,6 +53269,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an was sent down from the Entirely Merciful, the Especially Merciful; open it as a mercy addressed to you, and look in it for guidance, light and healing.",
     "lessonBn": "কুরআন নাযিল হয়েছে পরম দয়াময়, পরম দয়ালুর কাছ থেকে। একে আপনার প্রতি পাঠানো রহমত হিসেবে খুলুন, আর এর মধ্যে খুঁজুন হিদায়াত, নূর ও শিফা।"
+  },
+  "41:10": {
+    "reflectionEn": "Before anyone was born to ask for bread, its measure had already been laid in the ground. The verse names three things done to the earth: firm mountains set on its back, a blessing put into it, and its provisions measured out within it. Those provisions were not spread evenly. One land has what another lacks, so people must travel, trade and depend on one another for what their own soil does not give. The verse then closes on those who ask. My worry about provision begins with what I lack today. This verse begins earlier, with what was set aside before I asked, and with the neighbours that my need ties me to. Do I receive it with thanks, and do I remember whom to ask?",
+    "reflectionBn": "রুটি চাওয়ার জন্য কেউ জন্মানোর আগেই মাটির ভেতরে তার মাপ রাখা হয়ে গিয়েছিল। আয়াতটি পৃথিবীর বেলায় তিনটি কাজের কথা বলে। তার পিঠে বসানো হয়েছে মজবুত পাহাড়, তাতে রাখা হয়েছে বরকত, আর তার ভেতরেই মেপে রাখা হয়েছে তার খাদ্য। সেই খাদ্য সব জায়গায় সমান ছড়ানো নয়। এক দেশে যা আছে, আরেক দেশে তা নেই। তাই মানুষকে সফর করতে হয়, কেনাবেচা করতে হয়, নিজের মাটি যা দেয় না তার জন্য অন্যের উপর নির্ভর করতে হয়। তারপর আয়াত শেষ হয় প্রশ্নকারীদের কথা বলে। রিজিক নিয়ে আমার দুশ্চিন্তা সাধারণত শুরু হয় আজ কী নেই তা দিয়ে। এ আয়াত শুরু করে অনেক আগে থেকে: আমি চাওয়ার আগেই যা আলাদা করে রাখা হয়েছে, আর আমার প্রয়োজন যে প্রতিবেশীদের সঙ্গে আমাকে বেঁধে দেয়, তাদের কথা দিয়ে। আমি কি তা শোকরের সঙ্গে গ্রহণ করি? আর কার কাছে চাইতে হয়, তা কি মনে রাখি?",
+    "pointsEn": [
+      "When I worry about provision, do I remember that its measure was set in the earth long before I was born?",
+      "What did I eat or wear today that came from a land I have never seen, and have I thanked the One who placed it there?",
+      "Does my need of other people and other lands make me fair and humble in my dealings, or only resentful of depending on them?",
+      "When I pass a mountain or a field ready for seed, does it turn my mind to the One who set it there, or to nothing at all?",
+      "Whom do I ask first when I am in need, and does my asking show that I know where provision is measured?"
+    ],
+    "pointsBn": [
+      "রিজিক নিয়ে যখন দুশ্চিন্তা করি, তখন কি মনে পড়ে যে আমার জন্মের বহু আগেই মাটির ভেতরে তার মাপ ঠিক করা হয়ে গেছে?",
+      "আজ যা খেয়েছি বা পরেছি, তার কোনটা এমন দেশ থেকে এসেছে যা আমি কখনো দেখিনি? যিনি তা সেখানে রেখেছেন, তাঁর শোকর কি আদায় করেছি?",
+      "অন্য মানুষ আর অন্য দেশের উপর আমার নির্ভরতা কি লেনদেনে আমাকে বিনয়ী ও ন্যায়পরায়ণ করে, নাকি শুধু বিরক্ত করে?",
+      "পাহাড় বা বীজ বোনার জন্য তৈরি কোনো খেতের পাশ দিয়ে যাওয়ার সময় মন কি তাঁর দিকে যায় যিনি তা সেখানে বসিয়েছেন, নাকি কোথাও যায় না?",
+      "প্রয়োজনে পড়লে প্রথমে কার কাছে চাই? আমার চাওয়া কি দেখায় যে রিজিক কোথায় মাপা হয়, তা আমি জানি?"
+    ],
+    "lessonEn": "Your provision was measured in the earth before you asked for it; seek it from Allah alone, take it with thanks, and deal fairly with the people your need ties you to.",
+    "lessonBn": "আপনি চাওয়ার আগেই আপনার রিজিক মাটির ভেতরে মেপে রাখা হয়েছে। তা শুধু আল্লাহর কাছে চান, শোকরের সঙ্গে গ্রহণ করুন, আর যাদের সঙ্গে প্রয়োজন আপনাকে বেঁধে দেয়, তাদের সঙ্গে ন্যায্য আচরণ করুন।"
   }
 };
 

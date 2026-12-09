@@ -591,6 +591,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "41:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Earth Before the Turn",
+          "bn": "আকাশের আগে পৃথিবীর কথা"
+        },
+        "p": [
+          {
+            "en": "Wa ja'ala fiha rawasiya min fawqiha: and He placed in it firm mountains above it. The verse continues a passage that opens in 41:9, where the Prophet ﷺ is told to ask those who disbelieve in Him who created the earth in two days, and who set up rivals to Him. Before the passage turns to the sky in 41:11, it stays with the earth a little longer. Three verbs carry this verse: He placed, He blessed, He measured.",
+            "bn": "ওয়া জা'আলা ফীহা রাওয়াসিয়া মিন ফাওকিহা: আর তিনি তাতে স্থাপন করেছেন মজবুত পাহাড়, তার উপরিভাগে। কথাটা শুরু হয়েছিল ৪১:৯ আয়াতে। সেখানে নবী ﷺ-কে বলা হয়েছে, যারা দুই দিনে পৃথিবী সৃষ্টিকারীকে অস্বীকার করে আর তাঁর সমকক্ষ দাঁড় করায়, তাদের প্রশ্ন করুন। এ আয়াত সেই কথারই ধারাবাহিকতা। ৪১:১১ আয়াতে আলোচনা আকাশের দিকে ফেরার আগে পৃথিবীর কথাই আরেকটু চলে। এখানে তিনটি ক্রিয়া: তিনি স্থাপন করলেন, বরকত দিলেন, মেপে দিলেন।"
+          },
+          {
+            "en": "At-Tabari reads the opening as a plain continuation: He placed in the earth, which He had created in two days, mountains that stay fixed. Read with 41:9, the four days of this verse include those two, as the Muyassar and Ibn Kathir both say; how the days are counted across the whole passage is set out in the article on 41:12 and is not repeated here. This article follows the three verbs in turn, then the closing phrase about those who ask.",
+            "bn": "তাবারী শুরুটা সরল ধারাবাহিকতা হিসেবেই পড়েন: যে পৃথিবী তিনি দুই দিনে সৃষ্টি করেছিলেন, তাতে তিনি স্থির পাহাড় বসিয়ে দিলেন। ৪১:৯ আয়াতের সঙ্গে মিলিয়ে পড়লে এ আয়াতে উল্লিখিত চারটি দিনের মধ্যে ওই দুই দিনও ধরা আছে। মুয়াসসার আর ইবন কাসীর দুজনেই তা বলেন। পুরো অংশে দিনগুলো কীভাবে গোনা হয়, সে আলোচনা ৪১:১২ আয়াতের প্রবন্ধে আছে, এখানে আর তোলা হচ্ছে না। এ লেখা একে একে তিনটি ক্রিয়া ধরে এগোবে, তারপর প্রশ্নকারীদের নিয়ে শেষের বাক্যাংশে যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fixed Upon Its Back",
+          "bn": "পৃথিবীর পিঠে গাঁথা পাহাড়"
+        },
+        "p": [
+          {
+            "en": "Rawasi are things that stay put. At-Tabari glosses the word as al-thawabit, the firm ones, and explains min fawqiha as from above the earth, on its back. Al-Baghawi and the Muyassar likewise speak of firm mountains set on the earth. As-Sa'di names their work: they anchor the earth against passing away, against quaking, and against having no settled rest. The commentators read it as steadiness given to the ground on which people live, sow and build.",
+            "bn": "রাওয়াসী মানে যা নিজের জায়গায় অটল থাকে। তাবারী শব্দটির ব্যাখ্যা দেন আস-সাওয়াবিত, অর্থাৎ যা স্থির। আর মিন ফাওকিহা মানে পৃথিবীর উপর থেকে, তার পিঠের উপরে। বাগাভী আর মুয়াসসারও পৃথিবীর উপর বসানো মজবুত পাহাড়ের কথাই বলেন। পাহাড়ের কাজ কী, সা'দী তা বলে দেন। পাহাড় পৃথিবীকে নোঙরের মতো ধরে রাখে, যাতে তা সরে না যায়, কেঁপে না ওঠে, অস্থির না থাকে। তাফসীরকারেরা কথাটাকে পড়েন সেই মাটির স্থিরতা হিসেবে, যার উপর মানুষ বাস করে, চাষ করে, ঘর তোলে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an asks why the verse says above it at all. The mountains, it reasons, could have been placed inside the earth; raising them so high, mostly beyond the reach of people and animals, brought the earth's inhabitants benefits beyond counting, so the words towering above it point to a particular blessing. That is Ma'arif's own reflection. The article reads no claim of earth science into the word rawasi, nor does any commentary consulted here.",
+            "bn": "মাআরিফুল কুরআন প্রশ্ন তোলে, আয়াতে 'তার উপরিভাগে' কথাটা কেন। তার যুক্তি হলো, পাহাড় মাটির ভেতরেও রাখা যেত। কিন্তু সেগুলোকে এত উঁচু করে তোলা হয়েছে যে সাধারণত মানুষ ও পশুর নাগালের বাইরে থাকে, আর তাতে পৃথিবীবাসীর অগণিত উপকার হয়েছে। তাই 'উপরিভাগে' শব্দটি এক বিশেষ নিয়ামতের দিকে ইঙ্গিত করে। এটা মাআরিফুল কুরআনের নিজের চিন্তা। রাওয়াসী শব্দ থেকে এ লেখা ভূবিজ্ঞানের কোনো দাবি বের করে না। যেসব তাফসীর দেখা হয়েছে, সেগুলোর কোনোটিও তা করেনি।"
+          },
+          {
+            "en": "Al-Qurtubi also relays an account from Wahb that, when the earth was created, it swayed on the face of the water until it was made firm with the mountains. That is Wahb's report, not a saying of the Prophet ﷺ; al-Qurtubi gives it no chain and no grading, and the article mentions it only to set it aside. What the commentators agree on is simpler: He placed the mountains, and the ground holds.",
+            "bn": "কুরতুবী ওয়াহবের একটি বর্ণনাও এনেছেন: পৃথিবী সৃষ্টির পর তা পানির উপর দুলছিল, পরে পাহাড় দিয়ে তাকে স্থির করা হয়। এটা ওয়াহবের বর্ণনা, নবী ﷺ-এর কথা নয়। কুরতুবী এর কোনো সনদ দেননি, মানও বলেননি। এ লেখা বর্ণনাটির উল্লেখ করছে শুধু একপাশে সরিয়ে রাখার জন্য। তাফসীরকারেরা যে কথায় একমত, তা আরও সরল। পাহাড় তিনিই বসিয়েছেন, আর মাটি টিকে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground Made Ready to Give",
+          "bn": "দেওয়ার জন্য প্রস্তুত মাটি"
+        },
+        "p": [
+          {
+            "en": "Wa baraka fiha: and He blessed it. At-Tabari's gloss is that He made the earth a place of lasting good for its people, da'imat al-khayr, and the Muyassar uses the same words. Others name what the blessing holds. As-Suddi, reported by at-Tabari and al-Qurtubi, says He made its trees grow. In al-Qurtubi the blessing lies in the benefits He created in it. Al-Baghawi lists them: the seas, the rivers, the trees and the fruits.",
+            "bn": "ওয়া বারাকা ফীহা: আর তিনি তাতে বরকত দিয়েছেন। তাবারীর ব্যাখ্যা হলো, তিনি পৃথিবীকে এমন করেছেন যে তার অধিবাসীদের জন্য কল্যাণ সেখানে স্থায়ী থাকে, দাইমাতুল খাইর। মুয়াসসারও একই শব্দ ব্যবহার করে। কেউ কেউ বরকতের ভেতরে কী আছে, তার নাম বলেন। তাবারী ও কুরতুবী সুদ্দীর কথা আনেন: তিনি তাতে গাছপালা জন্মিয়েছেন। কুরতুবীর তাফসীরে বরকত হলো তাতে সৃষ্টি করা নানা উপকার। বাগাভী তালিকা দেন: সাগর, নদী, গাছ আর ফল।"
+          },
+          {
+            "en": "Ibn Kathir's gloss looks at the earth's readiness rather than its stock: He made it blessed, open to good, to the seed and to the planting of trees. That reading sits well with the order of the verse. The blessing is named before the provisions are measured, as though the ground were first made able to give and then each part of it assigned what it would give. A field is not yet bread. Someone must still sow it, but the capacity was there before any sower came.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা পৃথিবীর মজুদের চেয়ে তার প্রস্তুতির দিকে তাকায়। তিনি একে বরকতময় করেছেন, কল্যাণ গ্রহণের উপযোগী করেছেন, বীজ বোনা আর চারা লাগানোর যোগ্য করেছেন। আয়াতের ক্রমের সঙ্গে এ পাঠ বেশ মেলে। খাদ্য মেপে দেওয়ার কথা আসার আগেই বরকতের কথা এসেছে। যেন মাটিকে আগে দেওয়ার ক্ষমতা দেওয়া হলো, তারপর ঠিক করে দেওয়া হলো তার কোন অংশ কী দেবে। খেত এখনো রুটি নয়। কাউকে বীজ বুনতে হবে। কিন্তু দেওয়ার সেই ক্ষমতা কোনো চাষি আসার আগেই মাটিতে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Answers on Aqwat",
+          "bn": "আকওয়াত নিয়ে পাঁচ জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa qaddara fiha aqwataha: and He measured in it its provisions. Aqwat is the plural of qut, food or sustenance; Ma'arif al-Qur'an, citing Abu 'Ubaid through Ibn al-Jawzi's Zad al-Masir, takes it to include the common necessities of human life. At-Tabari sets out five answers on what was measured. The first is the provisions of the earth's people, their sustenance and livelihoods: al-Hasan, Ibn Zayd and as-Suddi. The second is what keeps the earth itself sound, salahuha, from Qatada.",
+            "bn": "ওয়া কাদ্দারা ফীহা আকওয়াতাহা: আর তিনি তাতে তার খাদ্য মেপে দিয়েছেন। আকওয়াত হলো কূত শব্দের বহুবচন, মানে খাবার বা জীবিকা। মাআরিফুল কুরআন ইবনুল জাওযীর যাদুল মাসীরের মাধ্যমে আবু উবাইদের কথা এনে বলে, মানুষের জীবনের সাধারণ প্রয়োজনগুলোও এর মধ্যে পড়ে। ঠিক কী মাপা হয়েছিল, সে প্রশ্নে তাবারী পাঁচটি জবাব সাজিয়ে দেন। প্রথমটি হলো পৃথিবীর অধিবাসীদের রিজিক ও জীবিকা। এ মত হাসান, ইবন যায়দ আর সুদ্দীর। দ্বিতীয়টি কাতাদার: যা দিয়ে পৃথিবী নিজে ঠিক থাকে, সালাহুহা।"
+          },
+          {
+            "en": "The third, also from Qatada through another chain, is the earth's mountains, rivers, seas and trees, and all the creatures that live on it. The fourth, from Mujahid, is its provision from the rain. The fifth is that each land was given what was not placed in another, so that people live from each other by trade between lands; for this at-Tabari cites 'Ikrimah, Mujahid and ad-Dahhak. Ibn Kathir's own gloss: what its people need of provision, and the places where crops are sown and trees planted.",
+            "bn": "তৃতীয় জবাবও কাতাদার, তবে ভিন্ন সনদে: পৃথিবীর পাহাড়, নদী, সাগর, গাছপালা আর তাতে বাস করা সব প্রাণী। চতুর্থটি মুজাহিদের: বৃষ্টি থেকে আসা রিজিক। পঞ্চমটি হলো, প্রতিটি দেশকে এমন কিছু দেওয়া হয়েছে যা অন্য দেশে রাখা হয়নি, যাতে মানুষ এক দেশ থেকে আরেক দেশে ব্যবসা করে একে অপরের মাধ্যমে বাঁচে। এর পক্ষে তাবারী ইকরিমা, মুজাহিদ আর দাহহাকের কথা আনেন। ইবন কাসীরের নিজের ব্যাখ্যায় আকওয়াত হলো অধিবাসীদের প্রয়োজনের রিজিক, আর সেই জায়গাগুলো যেখানে ফসল বোনা হয় ও গাছ লাগানো হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gold Traded for Salt",
+          "bn": "লবণের বদলে সমান ওজনের সোনা"
+        },
+        "p": [
+          {
+            "en": "The fifth answer comes with examples. In one of at-Tabari's chains, 'Ikrimah says a land holds a provision or a thing that no other land has: do you not see that Saburi garments come only from Sabur, and 'asb only from Yemen? Mujahid and ad-Dahhak add the tayalisah garments of Rayy. Al-Qurtubi reports from 'Ikrimah and ad-Dahhak that this was so people would live from one another by trade and travel between lands, and from 'Ikrimah that in some lands gold was exchanged for salt, weight for weight.",
+            "bn": "পঞ্চম জবাবের সঙ্গে উদাহরণও আছে। তাবারীর একটি সনদে ইকরিমা বলেন, কোনো দেশে এমন খাদ্য বা জিনিস থাকে যা অন্য দেশে নেই। দেখো না, সাবূরী পোশাক শুধু সাবূরেই হয়, আর আসব শুধু ইয়ামানে? মুজাহিদ ও দাহহাক এর সঙ্গে যোগ করেন রায় শহরের তায়ালিসা পোশাক। কুরতুবী ইকরিমা ও দাহহাক থেকে আনেন, এর উদ্দেশ্য ছিল মানুষ যেন এক দেশ থেকে আরেক দেশে ব্যবসা আর সফরের মাধ্যমে একে অপরের সাহায্যে বাঁচে। ইকরিমা থেকে তিনি এ কথাও আনেন যে কোনো কোনো দেশে লবণের বদলে সমান ওজনের সোনা বিনিময় হতো।"
+          },
+          {
+            "en": "Al-Baghawi brings a plainer list from al-Kalbi: bread measured out for the people of one region, dates for another, millet for another, fish for another. Ma'arif al-Qur'an, after reporting 'Ikrimah and ad-Dahhak, concludes that no region is independent of the others, and that mutual want is the firm ground of cooperation between lands. On this reading the unevenness is part of the design. Salt worth its weight in gold is not a fault in the measuring. It is the reason a caravan sets out.",
+            "bn": "বাগাভী কালবী থেকে আরও সাদামাটা একটি তালিকা আনেন: এক অঞ্চলের মানুষের জন্য রুটি মাপা হয়েছে, আরেক অঞ্চলের জন্য খেজুর, কারও জন্য জোয়ার, কারও জন্য মাছ। মাআরিফুল কুরআন ইকরিমা ও দাহহাকের কথা উল্লেখ করে এই সিদ্ধান্ত টানে: কোনো অঞ্চলই অন্যদের থেকে স্বাধীন নয়। পারস্পরিক অভাবই দেশে দেশে সহযোগিতার মজবুত ভিত্তি। এ পাঠে অসমতা নকশারই অংশ। লবণের দাম সোনার সমান হওয়া মাপজোখের কোনো ত্রুটি নয়। এ কারণেই তো কাফেলা পথে নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not One Provision but All",
+          "bn": "একটি নয়, সব রকমের রিজিক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not pick one of the five. Allah, he says, measured in the earth the provisions of its people: what feeds them and what keeps their living sound. He did not single out one provision over another but made the statement general. Some of what sustains people suits them as nothing else does, and that comes only through rain and through moving between lands for what was given to some and not to others, and from gems drawn out of the mountains and food and ornament out of the sea.",
+            "bn": "তাবারী পাঁচটির কোনো একটিকে বেছে নেন না। তাঁর কথা হলো, আল্লাহ পৃথিবীতে তার অধিবাসীদের রিজিক মেপে দিয়েছেন। তাতে আছে তাদের খাবার, আর যা দিয়ে তাদের জীবনযাত্রা ঠিক থাকে। তিনি এক রিজিককে বাদ দিয়ে আরেকটিকে আলাদা করেননি, কথাটা সবকিছুর জন্য রেখেছেন। মানুষকে বাঁচিয়ে রাখে এমন কিছু খাবার আছে যার বিকল্প হয় না। তা আসে বৃষ্টির মাধ্যমে, আর দেশে দেশে চলাফেরার মাধ্যমে, কারণ একেক দেশকে একেক জিনিস দেওয়া হয়েছে। আসে পাহাড় থেকে তোলা রত্ন থেকে, সাগর থেকে তোলা খাবার আর অলংকার থেকে।"
+          },
+          {
+            "en": "No reading, at-Tabari concludes, is sounder than the verse's own general words. Al-Baghawi reports a related gloss from al-Hasan and Muqatil: He divided out in the earth the provisions of the servants and of the beasts, so that animals too are counted among the provided for. At-Tabari also records, with the passive it is mentioned and no chain, a different wording for this phrase reported from Ibn Mas'ud (RA). The article does not quote it or build on it.",
+            "bn": "তাবারীর উপসংহার: আয়াতের নিজের এই ব্যাপক কথার চেয়ে বিশুদ্ধ কোনো ব্যাখ্যা নেই। বাগাভী হাসান ও মুকাতিল থেকে কাছাকাছি একটি ব্যাখ্যা আনেন: তিনি পৃথিবীতে বান্দাদের আর পশুদের রিজিক ভাগ করে দিয়েছেন। অর্থাৎ পশুপাখিও রিজিকপ্রাপ্তদের মধ্যে গোনা। তাবারী আরও উল্লেখ করেন, এ বাক্যাংশের একটি ভিন্ন শব্দরূপ ইবন মাসঊদ (রাঃ) থেকে বর্ণিত বলে শোনা যায়। এর জন্য তিনি 'বলা হয়েছে' ধরনের কর্মবাচ্য ব্যবহার করেন, কোনো সনদ দেন না। এ লেখা তা উদ্ধৃত করে না, তার উপর কিছু দাঁড় করায়ও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer to Whoever Asks",
+          "bn": "যে জানতে চায়, তার জবাব"
+        },
+        "p": [
+          {
+            "en": "Fi arba'ati ayyamin sawa'an lil-sa'ilin: in four days, alike, for those who ask. The closing words are few, and the commentators read them in four ways. In the first, they answer a question about the span itself. At-Tabari reports from Qatada that whoever asks about it will find it as Allah said, and from as-Suddi that whoever asks, so the matter stands. Al-Baghawi gives the same pair: four days, no more and no less, answering anyone who asks how many days the earth and its provisions took.",
+            "bn": "ফী আরবা'আতি আইয়ামিন সাওয়াআন লিস-সাইলীন: চারটি দিনে, সমান, প্রশ্নকারীদের জন্য। শব্দ কয়টি, কিন্তু তাফসীরকারেরা এগুলো চারভাবে পড়েছেন। প্রথম পাঠে এটি সময়কাল নিয়েই একটি প্রশ্নের জবাব। তাবারী কাতাদা থেকে আনেন, যে এ নিয়ে জানতে চাইবে, সে আল্লাহ যেমন বলেছেন তেমনই পাবে। সুদ্দী থেকে আনেন, যে জিজ্ঞেস করবে, তার জন্য ব্যাপারটা এমনই। বাগাভীও এ দুজনের কথাই দেন: চার দিন, কমও নয় বেশিও নয়। পৃথিবী আর তার খাদ্য কত দিনে সৃষ্টি হয়েছে, কেউ জানতে চাইলে এটাই তার উত্তর।"
+          },
+          {
+            "en": "Ibn Kathir adds Ibn 'Abbas (RA) to Qatada and as-Suddi here, and he and the Muyassar phrase it: for whoever wants to ask about that, so that he may know. As-Sa'di adds a phrase from 35:14, none can inform you like One who is aware: this, he says, is the true report, with nothing added and nothing missing. The second reading, which al-Qurtubi gives from al-Hasan, also keeps sawa'an with the days: four days, level and complete. Ma'arif al-Qur'an says most commentators tie the word to the days in this way.",
+            "bn": "ইবন কাসীর এ পাঠের পক্ষে কাতাদা ও সুদ্দীর সঙ্গে ইবন আব্বাস (রাঃ)-এর নামও নেন। তিনি আর মুয়াসসার কথাটা বলেন এভাবে: যে এ বিষয়ে জানতে চায়, যাতে সে জানতে পারে। সা'দী ৩৫:১৪ আয়াতের একটি অংশ যোগ করেন: সর্বজ্ঞের মতো কেউ তোমাকে খবর দিতে পারে না। তাঁর ভাষায়, এ হলো সত্য সংবাদ, এতে কিছু বাড়তি নেই, কিছু কমতিও নেই। দ্বিতীয় পাঠটি কুরতুবী আনেন হাসান থেকে। এ পাঠেও সাওয়াআন দিনগুলোর সঙ্গে যুক্ত: চারটি দিন, সমান ও পূর্ণ। মাআরিফুল কুরআন বলে, অধিকাংশ তাফসীরকার শব্দটিকে এভাবে দিনগুলোর সঙ্গেই যুক্ত করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked For, Not Only Asked About",
+          "bn": "শুধু প্রশ্ন নয়, প্রার্থনাও"
+        },
+        "p": [
+          {
+            "en": "The third reading moves the phrase from the days to the provisions. Ibn Zayd, in at-Tabari, says He measured them according to what people would ask, knowing before any of it existed all that they would ask for. Al-Qurtubi reports from al-Farra that the words stand out of their natural order, so the sense is: He measured its provisions alike for those in need; and al-Qurtubi adds that at-Tabari chose this. At-Tabari's own paraphrase leans that way: provisions measured alike for those who ask, according to their need.",
+            "bn": "তৃতীয় পাঠে বাক্যাংশটি দিনগুলো থেকে সরে খাদ্যের সঙ্গে যুক্ত হয়। তাবারীতে ইবন যায়দ বলেন, মানুষ যা চাইবে সে অনুযায়ীই তিনি তা মেপে দিয়েছেন। কিছু অস্তিত্বে আসার আগেই তিনি জানতেন তারা কী কী চাইবে। কুরতুবী ফাররা থেকে আনেন, এখানে শব্দগুলো স্বাভাবিক ক্রম থেকে আগে-পিছে হয়েছে। অর্থ দাঁড়ায়: তিনি অভাবীদের জন্য সমানভাবে তার খাদ্য মেপে দিয়েছেন। কুরতুবী জানান, তাবারী এ মতই গ্রহণ করেছেন। তাবারীর নিজের ব্যাখ্যাও সেদিকে ঝোঁকে: যারা চায়, তাদের প্রয়োজন অনুযায়ী সমানভাবে মাপা খাদ্য।"
+          },
+          {
+            "en": "Ibn Kathir likens Ibn Zayd's reading to 14:34, and He gave you of all that you asked of Him. The fourth, which al-Qurtubi gives from ahl al-ma'ani, reads it as for those who ask and those who do not: He created the earth and what is in it for both, and He gives to both. The vowel on the word itself is reported three ways. Most readers say sawa'an. Abu Ja'far reads sawa'un, and al-Hasan sawa'in, which al-Qurtubi and al-Baghawi also give from Ya'qub.",
+            "bn": "ইবন কাসীর ইবন যায়দের এ পাঠকে ১৪:৩৪ আয়াতের সঙ্গে তুলনা করেন: আর তোমরা তাঁর কাছে যা চেয়েছ, তার সবকিছু থেকেই তিনি তোমাদের দিয়েছেন। চতুর্থ পাঠটি কুরতুবী আনেন আহলুল মাআনী থেকে। তাঁদের মতে কথাটার মানে, যারা চায় আর যারা চায় না, দুই দলের জন্যই। তিনি পৃথিবী আর তার ভেতরের সবকিছু দুই দলের জন্যই সৃষ্টি করেছেন, আর দুই দলকেই দেন। শব্দটির শেষ স্বরও তিনটি রূপে বর্ণিত। অধিকাংশ কারী পড়েন সাওয়াআন। আবু জা'ফর পড়েন সাওয়াউন। হাসান পড়েন সাওয়াইন, আর কুরতুবী ও বাগাভী এ পাঠ ইয়াকুব থেকেও আনেন।"
+          },
+          {
+            "en": "The grammarians tie the senses to these vowels. With sawa'in the word describes the days, four complete days. With sawa'an some grammarians in at-Tabari, and al-Baghawi too, read a verbal noun: it levelled out evenly. At-Tabari instead makes it describe the provisions. With sawa'un it opens its own clause: it is alike, for those who ask. The commentators lay the four senses side by side. This article settles none of them, and it does not rank the readings.",
+            "bn": "ব্যাকরণবিদেরা অর্থগুলোকে এই স্বরের সঙ্গে মিলিয়ে দেখান। সাওয়াইন পড়লে শব্দটি দিনগুলোর বিশেষণ, মানে পূর্ণ চার দিন। সাওয়াআন পড়লে তাবারীতে উল্লিখিত কিছু ব্যাকরণবিদ, আর বাগাভীও, একে ক্রিয়াবাচক বিশেষ্য ধরেন: তা পুরোপুরি সমান হয়ে গেল। তাবারী নিজে অবশ্য একে খাদ্যের অবস্থা বর্ণনাকারী ধরেন। সাওয়াউন পড়লে এটি আলাদা একটি বাক্য শুরু করে: তা সমান, প্রশ্নকারীদের জন্য। তাফসীরকারেরা চারটি অর্থই পাশাপাশি রেখেছেন। এ লেখা কোনোটির পক্ষে রায় দেয় না, পাঠগুলোর মধ্যে ছোট-বড়ও করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Table Laid Before the Guest",
+          "bn": "অতিথি আসার আগেই সাজানো দস্তরখান"
+        },
+        "p": [
+          {
+            "en": "No tafsir consulted here attaches a sound hadith to this verse. At-Tabari, explaining the four days, refers back to a report he narrated earlier from Ibn 'Abbas (RA), raised to the Prophet ﷺ, on the days of the earth's making. He gives it no grading in this passage. The article on 41:12 sets out Ibn Kathir's caution about a report from Ibn 'Abbas on the days of creation that he quotes from at-Tabari. Nothing here is built on either.",
+            "bn": "যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। চারটি দিনের ব্যাখ্যায় তাবারী আগে বর্ণনা করা একটি রিওয়ায়াতের দিকে ইঙ্গিত করেন। সেটি ইবন আব্বাস (রাঃ) থেকে নবী ﷺ পর্যন্ত পৌঁছানো, বিষয় পৃথিবী সৃষ্টির দিনগুলো। এ অংশে তিনি এর কোনো মান উল্লেখ করেননি। ৪১:১২ আয়াতের প্রবন্ধে আছে, সৃষ্টির দিনগুলো নিয়ে ইবন আব্বাস থেকে তাবারীর বর্ণিত এক রিওয়ায়াত সম্পর্কে ইবন কাসীর কতটা সতর্ক ছিলেন। এখানে এর কোনোটির উপর কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "What remains is the shape of the verse. Before anyone was born to be hungry, the ground had been steadied, blessed and measured. The provisions were spread unevenly, so that no people could live without another. Then the closing words turn to those who ask, whether they ask how long it took, ask for what they need, or do not ask at all. In every reading the asker arrives late. What he asks about, or asks for, was measured before he came.",
+            "bn": "শেষে থাকে আয়াতের গড়ন। ক্ষুধার্ত হওয়ার জন্য কেউ জন্মানোর আগেই মাটিকে স্থির করা হয়েছে, বরকত দেওয়া হয়েছে, মেপে দেওয়া হয়েছে। রিজিক সমানভাবে ছড়ানো হয়নি, যাতে কোনো জাতি অন্যকে ছাড়া চলতে না পারে। তারপর শেষের শব্দগুলো প্রশ্নকারীদের দিকে ফেরে। তারা জানতে চাক কত দিন লেগেছে, কিংবা নিজের প্রয়োজনের জিনিস চাক, কিংবা কিছুই না চাক। প্রতিটি পাঠেই প্রশ্নকারী আসে দেরিতে। সে যা নিয়ে জিজ্ঞেস করে, বা যা চায়, তা তার আসার আগেই মেপে রাখা হয়েছিল।"
+          },
+          {
+            "en": "That gives the question of 41:9 its weight. In its setting it was put to those who set up rivals to Him; it describes them, and it licenses nothing against any person or community living now. Read today, it turns on the reader instead. Whom do I thank for bread grown in a land I have never seen, and whom do I ask when it runs short? The warning of 41:13 comes next; this verse ends on a table already laid.",
+            "bn": "এ কারণেই ৪১:৯ আয়াতের প্রশ্নটা এত ভারী। নিজের প্রেক্ষাপটে প্রশ্নটা করা হয়েছিল তাদের, যারা তাঁর সমকক্ষ দাঁড় করাত। আয়াত তাদের অবস্থাই বর্ণনা করে। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। আজ পড়লে প্রশ্নটা বরং পাঠকের দিকেই ফেরে। যে দেশ কখনো দেখিনি, সেখানে জন্মানো রুটির জন্য আমি কার শোকর করি? আর রুটি কমে গেলে কার কাছে চাই? ৪১:১৩ আয়াতের সতর্কবাণী আসছে পরে। এ আয়াত শেষ হয় আগে থেকেই সাজানো এক দস্তরখানে।"
+          }
+        ]
+      }
+    ]
+  },
   "41:11": {
     "sections": [
       {
