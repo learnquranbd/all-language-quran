@@ -167,6 +167,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last of Three Commands",
+          "bn": "তিনটি আদেশের শেষ কথা"
+        },
+        "p": [
+          {
+            "en": "Wa tawakkal 'ala Allah, wa kafa bi-llahi wakila: and rely upon Allah, and sufficient is Allah as Disposer of affairs. Six Arabic words close the surah's opening run of commands to the Prophet ﷺ. In 33:1 he is told to fear Allah and not to obey the disbelievers and the hypocrites; in 33:2, to follow what is revealed to him from his Lord; and here, to rely upon Allah. Ibn Kathir's English abridgment sets all three verses under a single heading: the command to defy the disbelievers and hypocrites by following the revelation of Allah and putting one's trust in Him.",
+            "bn": "ওয়া তাওয়াক্কাল আলাল্লাহ, ওয়া কাফা বিল্লাহি ওয়াকীলা: আর আল্লাহর উপর ভরসা করো, কাজের ভার নেওয়ার জন্য আল্লাহই যথেষ্ট। সূরার শুরুতে নবী ﷺ-কে পরপর কয়েকটি আদেশ দেওয়া হয়েছে, আর সেই সারি শেষ হয়েছে আরবি ছয়টি শব্দে। ৩৩:১ আয়াতে তাঁকে বলা হয় আল্লাহকে ভয় করতে, কাফির ও মুনাফিকদের কথা না মানতে। ৩৩:২ আয়াতে বলা হয় রবের কাছ থেকে যা ওহি আসে তা অনুসরণ করতে। আর এখানে, আল্লাহর উপর ভরসা করতে। ইবন কাসীরের ইংরেজি সংক্ষেপ তিনটি আয়াতকেই একটিমাত্র শিরোনামের নিচে রাখে: আল্লাহর ওহি অনুসরণ করে আর তাঁর উপর ভরসা রেখে কাফির ও মুনাফিকদের অগ্রাহ্য করার আদেশ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an calls this last statement a complement of the same order. Its paraphrase runs: pay no heed to what they say and, to succeed in your objective, trust no one but Allah, for He, in Himself and by Himself, is the ultimate doer, maker and fixer of all matters and things. With Him there, you do not need to acquiesce in the opinion of anyone. Ibn Kathir runs the close of 33:2 straight into it: nothing at all is hidden from Him, and put your trust in Allah. First a refusal, then a guide, then a support to lean on.",
+            "bn": "মাআরিফুল কুরআন এই শেষ বাক্যটিকে একই আদেশের পরিপূরক বলে। তার ব্যাখ্যা মোটামুটি এ রকম: ওরা কী বলে তাতে কান দিয়ো না। লক্ষ্যে পৌঁছাতে আল্লাহ ছাড়া কারও উপর ভরসা কোরো না, কারণ সব বিষয়ের আসল কর্তা, গড়ে তোলার মালিক আর সব কিছু ঠিক করে দেওয়ার মালিক তিনিই, নিজেই এবং নিজের শক্তিতেই। তিনি যখন আছেন, কারও মতের কাছে মাথা নোয়ানোর দরকার নেই। ইবন কাসীর ৩৩:২-এর শেষাংশকে সরাসরি এ আয়াতের সঙ্গে জুড়ে দেন: তাঁর কাছে কিছুই গোপন নয়, তাই আল্লাহর উপর ভরসা করো। প্রথমে প্রত্যাখ্যান, তারপর পথনির্দেশ, তারপর ভর দেওয়ার খুঁটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Verbs for One Command",
+          "bn": "এক আদেশে তিন ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Tawakkal 'ala is a command, and the commentators explain it with different verbs. At-Tabari uses two: fawwid ila Allahi amraka ya Muhammad, wa thiq bihi, hand your affair over to Allah, O Muhammad, and trust Him. Al-Baghawi keeps only the second, thiq bi-llah, trust Allah. Al-Qurtubi reaches for another: i'tamid 'alayhi, depend on Him, put your weight on Him. The Muyassar joins two of them: depend on your Lord, and hand all your affairs over to Him.",
+            "bn": "তাওয়াক্কাল আলা আদেশসূচক ক্রিয়া। তাফসীরকারেরা এর ব্যাখ্যায় ভিন্ন ভিন্ন ক্রিয়া বেছে নেন। তাবারী আনেন দুটি: ফাউয়িদ ইলাল্লাহি আমরাকা ইয়া মুহাম্মাদ, ওয়া সিক বিহি। অর্থাৎ হে মুহাম্মাদ, তোমার বিষয় আল্লাহর হাতে সঁপে দাও, আর তাঁর উপর আস্থা রাখো। বাগাভী রাখেন শুধু দ্বিতীয়টি: সিক বিল্লাহ, আল্লাহর উপর আস্থা রাখো। কুরতুবী বেছে নেন আরেকটি: ই'তামিদ আলাইহি, তাঁর উপর নির্ভর করো, নিজের ভার তাঁর উপর রাখো। মুয়াসসার দুটিকে একসঙ্গে আনে: তোমার রবের উপর নির্ভর করো, আর তোমার সব বিষয় তাঁর হাতে সঁপে দাও।"
+          },
+          {
+            "en": "Each verb catches a different side of the act. Tafwid is the handing over: the matter passes out of your hands into His. Thiqa is the confidence that goes with it, the settled heart of someone who knows where the matter now rests. I'timad is the weight: what you lean on is what holds you up. The glosses do not compete; they widen. Together they describe a person who has passed the matter on, is at ease about it, and stands on that ease while still at work.",
+            "bn": "প্রতিটি ক্রিয়া কাজটার আলাদা আলাদা দিক ধরে। তাফউয়ীদ মানে হাতবদল: বিষয়টা আপনার হাত থেকে তাঁর হাতে চলে যায়। সিকা মানে তার সঙ্গে থাকা আস্থা। বিষয়টা এখন কোথায় আছে, যে জানে, তার মন স্থির থাকে। ই'তিমাদ মানে ভার: যার উপর ভর দেন, সে-ই আপনাকে দাঁড় করিয়ে রাখে। ব্যাখ্যাগুলো একে অপরের সঙ্গে লড়ে না, বরং পরিধি বাড়ায়। সব মিলিয়ে ছবিটা এমন মানুষের, যিনি বিষয়টা সঁপে দিয়েছেন, তা নিয়ে নিশ্চিন্ত আছেন, আর কাজে লেগে থেকেও সেই নিশ্চিন্ততার উপর দাঁড়িয়ে আছেন।"
+          },
+          {
+            "en": "The commentators also measure how far the command reaches. Al-Qurtubi says fi kulli ahwalik, in all your states; Ibn Kathir, in all your affairs and states; the Muyassar, all your affairs. Al-Jalalayn ties it to the moment: put your trust in God regarding this affair of yours. The readings sit together. The command came inside a particular trial, the pressure named in 33:1, and those who widen it keep it for every state that follows.",
+            "bn": "আদেশটা কতদূর পৌঁছায়, তাফসীরকারেরা তাও মেপে দেখেন। কুরতুবী বলেন ফী কুল্লি আহওয়ালিক, তোমার সব অবস্থায়। ইবন কাসীর বলেন, তোমার সব বিষয়ে ও সব অবস্থায়। মুয়াসসার বলে, তোমার সব বিষয়। জালালাইন আদেশটাকে সেই মুহূর্তের সঙ্গে বাঁধে: তোমার এই বিষয়টিতে আল্লাহর উপর ভরসা করো। পাঠগুলো পাশাপাশি টিকে থাকে। আদেশটা এসেছিল নির্দিষ্ট এক পরীক্ষার ভেতরে, ৩৩:১ আয়াতে বলা চাপের মুখে। আর যাঁরা এর পরিধি বাড়ান, তাঁরা পরের প্রতিটি অবস্থার জন্যও তা রেখে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Fears Answered in Advance",
+          "bn": "আগেভাগেই দুই ভয়ের জবাব"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's comment on this verse begins at the end of his remarks on 33:2, and it names what the reliance is for. If it occurs in your heart, he writes, that by not obeying them in their misleading desires some harm will reach you from them, or some shortfall will come in guiding people, push that away from yourself. Use what resists it and resists everything else: tawakkul on Allah, depending on your Lord as a person depends who owns no harm or benefit for himself, no death, no life and no raising.",
+            "bn": "এ আয়াত নিয়ে সা'দীর আলোচনা শুরু হয় ৩৩:২-এর ব্যাখ্যার শেষ দিকে, আর সেখানেই তিনি বলে দেন ভরসাটা কীসের জন্য। তিনি লেখেন, তোমার মনে যদি আসে যে ওদের বিপথগামী খেয়ালখুশি না মানলে ওদের দিক থেকে কোনো ক্ষতি তোমার উপর আসবে, কিংবা মানুষকে পথ দেখানোর কাজে ঘাটতি দেখা দেবে, তবে সে চিন্তা নিজের থেকে সরিয়ে দাও। এমন জিনিস কাজে লাগাও, যা এর মোকাবিলা করে, অন্য সব কিছুরও মোকাবিলা করে। সেটা আল্লাহর উপর তাওয়াক্কুল। রবের উপর এমনভাবে নির্ভর করো, যেমন নির্ভর করে সেই মানুষ, যে নিজের জন্য কোনো ক্ষতি বা উপকারের মালিক নয়, মৃত্যু, জীবন বা পুনরুত্থানেরও মালিক নয়।"
+          },
+          {
+            "en": "He then names the two things that reliance is for: your safety from their evil, and the establishing of the religion you were commanded. On 33:3 itself he continues: trust Allah that this will come about, whatever its state. The two fears deserve a second look. The first is for oneself. The second is for the mission: if I refuse them, perhaps fewer people will be guided. That fear sounds the more righteous of the two, and as-Sa'di answers it with the same reliance.",
+            "bn": "তারপর তিনি বলেন, ভরসাটা দুটি জিনিসের জন্য: ওদের অনিষ্ট থেকে তোমার নিরাপত্তা, আর যে দ্বীন কায়েমের আদেশ তোমাকে দেওয়া হয়েছে, তার প্রতিষ্ঠা। ৩৩:৩ আয়াতে এসে তিনি বলেন, অবস্থা যেমনই হোক, বিষয়টা যে ঘটবে, সে ব্যাপারে আল্লাহর উপর আস্থা রাখো। দুই ভয়ের দিকে আরেকবার তাকানো দরকার। প্রথমটা নিজেকে নিয়ে। দ্বিতীয়টা দাওয়াতের কাজ নিয়ে: আমি ওদের ফিরিয়ে দিলে হয়তো কম মানুষ হিদায়াত পাবে। দুটির মধ্যে এই ভয়টাই বেশি নেক শোনায়। অথচ সা'দী এর জবাবও দেন সেই একই ভরসা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enough for What He Asks",
+          "bn": "যা আদেশ করেন, তাতেই যথেষ্ট"
+        },
+        "p": [
+          {
+            "en": "Wa kafa bi-llahi wakila. At-Tabari paraphrases: wa hasbuka bi-llahi fima ya'muruka wakilan wa hafizan bika, Allah is enough for you, in what He commands you, as Wakil and as guardian over you. The phrase fima ya'muruka sets the sufficiency inside a task. The person promised that Allah is enough is carrying out an order just given: refuse the opponents, follow the revelation. Al-Qurtubi adds the grammar in a line: bi-llah stands as the subject, and wakilan is accusative as a specification or a state.",
+            "bn": "ওয়া কাফা বিল্লাহি ওয়াকীলা। তাবারী ব্যাখ্যা করেন: ওয়া হাসবুকা বিল্লাহি ফীমা ইয়া'মুরুকা ওয়াকীলান ওয়া হাফীযান বিকা। অর্থাৎ আল্লাহ তোমাকে যা আদেশ করেন, তাতে কার্যনির্বাহক ও তোমার রক্ষক হিসেবে তিনিই তোমার জন্য যথেষ্ট। ফীমা ইয়া'মুরুকা, যা তিনি আদেশ করেন তাতে, এ কথাটুকু যথেষ্ট হওয়াকে একটা দায়িত্বের ভেতরে বসিয়ে দেয়। আল্লাহ যথেষ্ট, এই আশ্বাস যিনি পাচ্ছেন, তিনি সদ্য পাওয়া আদেশ পালন করছেন: বিরোধীদের কথা না মানা, ওহি অনুসরণ করা। কুরতুবী এক লাইনে ব্যাকরণটাও বলে দেন: বিল্লাহ এখানে কর্তা, আর ওয়াকীলান মানসূব, হয় বিষয়টা খোলাসা করতে, নয়তো অবস্থা বোঝাতে।"
+          },
+          {
+            "en": "Maududi, in Tafhim al-Qur'an, builds his reading of the verse on the same link. The Prophet ﷺ is told: carry out the duty that is being entrusted to you with full confidence in Allah, and do not care at all even if the whole world turns hostile to you. When a man comes to know with certainty that a command is from Allah, Maududi writes, it is not for him to see and understand its wisdom, but he should carry it out with full confidence in Allah. He is enough for his guidance as well as help.",
+            "bn": "মওদূদী তাফহীমুল কুরআনে আয়াতটির পাঠ এই সংযোগের উপরই দাঁড় করান। নবী ﷺ-কে বলা হচ্ছে: তোমার উপর যে দায়িত্ব অর্পণ করা হচ্ছে, আল্লাহর উপর পূর্ণ আস্থা রেখে তা পালন করো, গোটা দুনিয়া শত্রু হয়ে গেলেও একটুও পরোয়া কোরো না। মওদূদী লেখেন, কোনো আদেশ আল্লাহর কাছ থেকে এসেছে, এ কথা কেউ নিশ্চিতভাবে জানলে তার হিকমত দেখে বুঝে নেওয়া তার কাজ নয়। বরং আল্লাহর উপর পূর্ণ আস্থা রেখে সে তা পালন করবে। তার পথনির্দেশের জন্যও তিনি যথেষ্ট, সাহায্যের জন্যও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeper, Guarantor, Helper",
+          "bn": "রক্ষক, জামিন, সাহায্যকারী"
+        },
+        "p": [
+          {
+            "en": "What the Wakil does for whoever relies on Him, the glosses spell out in several ways. Al-Qurtubi and al-Baghawi both say hafiz, a keeper; al-Baghawi has hafizan laka, keeping you, and al-Jalalayn, Guardian to preserve you. Al-Baghawi then adds a reading introduced by qila, it is said: kafilan bi-rizqik, a guarantor of your provision. Tanwir al-Miqbas, the commentary attributed to Ibn 'Abbas, reads it as sufficient to fulfil His promise to you, to give you victory and the upper hand, and, it is also said, sufficient to protect you from them.",
+            "bn": "যে তাঁর উপর ভরসা করে, তার জন্য ওয়াকীল কী করেন, ব্যাখ্যাগুলো তা নানাভাবে খুলে বলে। কুরতুবী ও বাগাভী দুজনেই বলেন হাফীয, রক্ষক। বাগাভীর ভাষায় হাফীযান লাকা, তোমার রক্ষাকারী। জালালাইন বলে, তোমাকে রক্ষা করার অভিভাবক। এরপর বাগাভী 'কীলা', অর্থাৎ 'বলা হয়' কথাটি দিয়ে আরেকটি পাঠ আনেন: কাফীলান বিরিযকিক, তোমার রিজিকের জামিন। ইবন আব্বাস (রাঃ)-এর নামে প্রচলিত তাফসীর তানবীরুল মিকবাস বলে, তোমাকে দেওয়া প্রতিশ্রুতি পূরণে তিনি যথেষ্ট: তোমাকে বিজয় ও প্রাধান্য দেবেন। সেখানে এও বলা হয়েছে যে, ওদের হাত থেকে তোমাকে রক্ষা করতে তিনি যথেষ্ট।"
+          },
+          {
+            "en": "Al-Qurtubi, in a passage taken up below, glosses it as kafiyan laka ma takhafuhu minhum, sufficing you against what you fear from them. Ibn Kathir and the Muyassar add whom the promise is for: li-man tawakkala 'alayhi wa anaba ilayh, whoever relies on Him and turns to Him. Set side by side, the glosses answer what pressure from opponents usually threatens: safety, provision, the outcome of a person's work. Each is named here as His to keep, and turning to Him is the way in.",
+            "bn": "নিচে যে বর্ণনার কথা আসবে, সেখানে কুরতুবী একে ব্যাখ্যা করেন কাফিয়ান লাকা মা তাখাফুহু মিনহুম বলে। অর্থাৎ ওদের কাছ থেকে তুমি যা ভয় করো, তার মোকাবিলায় তিনি তোমার জন্য যথেষ্ট। ইবন কাসীর ও মুয়াসসার জুড়ে দেন প্রতিশ্রুতিটা কার জন্য: লিমান তাওয়াক্কালা আলাইহি ওয়া আনাবা ইলাইহ, যে তাঁর উপর ভরসা করে আর তাঁর দিকে ফিরে আসে। ব্যাখ্যাগুলো পাশাপাশি রাখলে দেখা যায়, বিরোধীদের চাপ সাধারণত যেসব জিনিসের ভয় দেখায়, তারই জবাব এখানে: নিরাপত্তা, রিজিক আর কাজের পরিণাম। প্রতিটিই এখানে তাঁর হেফাজতে। আর সেখানে ঢোকার পথ হলো তাঁর দিকে ফিরে আসা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kinder Than One's Parents",
+          "bn": "বাবা-মায়ের চেয়েও দয়ালু"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains why He is enough. Affairs are entrusted to Him, and He takes them up, together with what is best for the servant. He gives three grounds. Allah knows His servant's good from where the servant does not know it. He has the power to bring it to him from where the servant has no power. And He is more merciful to His servant than the servant's own self and his parents, and kinder to him than anyone else.",
+            "bn": "তিনি কেন যথেষ্ট, সা'দী তা ব্যাখ্যা করেন। বিষয়গুলো তাঁর হাতে সঁপে দেওয়া হয়, আর তিনি সেগুলোর দায়িত্ব নেন, সঙ্গে নেন বান্দার জন্য যা সবচেয়ে কল্যাণকর তারও ভার। এর পেছনে সা'দী তিনটি কারণ দেখান। বান্দার কল্যাণ কোথায়, আল্লাহ তা জানেন এমন দিক থেকে, যেদিক থেকে বান্দা জানে না। সেই কল্যাণ তার কাছে পৌঁছে দেওয়ার ক্ষমতা তাঁর আছে এমন পথে, যে পথে বান্দার কোনো সাধ্য নেই। আর বান্দার প্রতি তিনি তার নিজের চেয়ে, তার বাবা-মায়ের চেয়েও বেশি দয়ালু, অন্য যে কারও চেয়ে বেশি মমতাময়।"
+          },
+          {
+            "en": "He then draws a closer circle: especially His chosen servants, whom He never ceases to nurture with His kindness and on whom He pours His blessings, outward and inward; and especially, as in this verse, when He has commanded the servant to cast his affairs onto Him and has promised him. Mercy is what makes the other two safe to lean on. Knowledge and power could belong to someone indifferent to you. As-Sa'di's point is that He to whom the matter is entrusted wants your good more than you do.",
+            "bn": "এরপর তিনি বৃত্তটা আরও কাছে টেনে আনেন: বিশেষ করে তাঁর খাস বান্দারা, যাঁদের তিনি অনবরত নিজের অনুগ্রহে লালন করেন, যাঁদের উপর ঢেলে দেন প্রকাশ্য ও গোপন বরকত। আর বিশেষ করে তখন, যখন তিনি বান্দাকে আদেশ করেছেন নিজের বিষয়গুলো তাঁর উপর ছেড়ে দিতে, আর প্রতিশ্রুতিও দিয়েছেন, যেমনটি এই আয়াতে। দয়ার কারণেই বাকি দুটির উপর নিশ্চিন্তে ভর দেওয়া যায়। জ্ঞান আর ক্ষমতা এমন কারও থাকতে পারে, যে আপনার ব্যাপারে উদাসীন। সা'দীর কথার সারমর্ম হলো, যাঁর হাতে বিষয়টা সঁপে দিলেন, তিনি আপনার কল্যাণ আপনার চেয়েও বেশি চান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Weak Servant Carries",
+          "bn": "দুর্বল বান্দা যা বয়ে নেয়"
+        },
+        "p": [
+          {
+            "en": "Then as-Sa'di describes what follows. Fa-hunaka, there, he says, do not ask about every matter that becomes easy: the hard thing made simple, the grave matter made light, the distress that passes, the states and needs that are met, the blessings that come down, the afflictions held back and the evils lifted away. The list runs in both directions, what reliance brings into a life and what it keeps out of it, and it reaches past inner calm to outward affairs.",
+            "bn": "তারপর সা'দী বলেন, এর পরে কী ঘটে। ফা-হুনাকা, তখন, তিনি বলেন, জিজ্ঞেসই কোরো না কত বিষয় সহজ হয়ে যায়। কঠিন কাজ সহজ হয়, বড় বড় বিপদ হালকা হয়, দুশ্চিন্তা কেটে যায়। নানা অবস্থা সামলে যায়, প্রয়োজন পূরণ হয়, বরকত নেমে আসে। বালা-মুসিবত ঠেকে যায়, অনিষ্ট সরে যায়। তালিকাটা চলে দুই দিকেই। ভরসা জীবনে কী নিয়ে আসে আর কী দূরে রাখে, দুটোই এতে আছে। আর তা শুধু মনের প্রশান্তিতে থেমে থাকে না, বাইরের কাজকর্ম পর্যন্ত পৌঁছায়।"
+          },
+          {
+            "en": "Then comes his image. Wa hunaka tara al-'abda ad-da'if: there you see the weak servant who handed his affair to his Master, having carried matters that a whole community of people could not carry, and Allah has made easy for him what was hard for the strongest of men. He closes: wa bi-llahi al-musta'an, and it is Allah whose help is sought. The servant stays weak in the sentence. What has changed is who carries the matter.",
+            "bn": "তারপর আসে তাঁর আঁকা ছবিটা। ওয়া হুনাকা তারাল আবদাদ দাঈফ: তখন তুমি দেখবে সেই দুর্বল বান্দাকে, যে নিজের বিষয় তার মনিবের হাতে সঁপে দিয়েছে। গোটা এক জনগোষ্ঠী যা বইতে পারত না, সে তা বয়ে নিয়েছে। আর যা বড় বড় বীরপুরুষের পক্ষেও কঠিন ছিল, আল্লাহ তার জন্য তা সহজ করে দিয়েছেন। তিনি শেষ করেন এই বলে: ওয়া বিল্লাহিল মুসতাআন, আর সাহায্য চাওয়া হয় আল্লাহরই কাছে। বাক্যের ভেতরে বান্দা দুর্বলই থেকে যায়। বদলেছে শুধু এটুকু: বিষয়টার ভার এখন কার কাঁধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settings Offered, None Graded",
+          "bn": "প্রেক্ষাপট আছে, সনদ নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a report he gives from an unnamed shaykh of the people of ash-Sham: a delegation of Thaqif asked the Prophet ﷺ to let them keep their idol al-Lat for a year, and the verse came down. It is there that he gives the gloss quoted above. The report has no chain and no collection, and none of the fetched sources grades it, so this article mentions it and builds nothing on it. Maududi ties the opening verses to a different moment: the command told in 33:37, which, in his account, the disbelievers and the hypocrites stood ready to turn into a campaign against the Prophet ﷺ.",
+            "bn": "কুরতুবী নাম না জানা এক শামী শায়খের সূত্রে একটি বর্ণনা যোগ করেন: সাকীফ গোত্রের এক প্রতিনিধিদল নবী ﷺ-এর কাছে আবেদন করেছিল, তাদের মূর্তি লাতকে যেন এক বছরের জন্য রেখে দিতে দেওয়া হয়, আর তখন আয়াতটি নাযিল হয়। ওপরে উদ্ধৃত ব্যাখ্যাটি কুরতুবী সেখানেই দেন। বর্ণনাটির কোনো সনদ নেই, কোনো হাদীসগ্রন্থেও তা নেই, আর সংগৃহীত কোনো উৎস এর মান যাচাই করেনি। তাই এ লেখা শুধু এর উল্লেখ করে, এর উপর কিছু দাঁড় করায় না। মওদূদী সূরার শুরুর আয়াতগুলো জোড়েন অন্য এক সময়ের সঙ্গে: ৩৩:৩৭ আয়াতে বলা সেই আদেশ, যা নিয়ে তাঁর বর্ণনায় কাফির ও মুনাফিকরা নবী ﷺ-এর বিরুদ্ধে প্রচারণা চালাতে তৈরি ছিল।"
+          },
+          {
+            "en": "None of the fetched commentaries attaches a hadith to this verse, and the article on 33:1 has already weighed the other reported occasions. What is certain is the verse's place, closing three commands. Ma'arif al-Qur'an draws a ruling of its own from it, that consulting disbelievers in religious matters is not permissible while technical or practical matters carry no harm; this article gives no ruling. The verse describes those who opposed the Prophet ﷺ in his own time and licenses nothing against any living person or community.",
+            "bn": "সংগৃহীত কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। নাযিলের অন্য যেসব প্রেক্ষাপট বর্ণিত আছে, ৩৩:১ আয়াতের প্রবন্ধে সেগুলো আগেই যাচাই করা হয়েছে। নিশ্চিত শুধু আয়াতের অবস্থান: তিনটি আদেশের সমাপ্তি। মাআরিফুল কুরআন এ থেকে নিজস্ব বিধান বের করে: দ্বীনি বিষয়ে কাফিরদের সঙ্গে পরামর্শ করাও জায়েয নয়, তবে প্রযুক্তিগত বা ব্যবহারিক বিষয়ে তাতে দোষ নেই। এ লেখা কোনো বিধান দেয় না। আয়াতটি বলছে নবী ﷺ-এর নিজের যুগে যারা তাঁর বিরোধিতা করেছিল তাদের কথা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুরই অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Words Return",
+          "bn": "যেখানে কথাগুলো ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "The closing words, wa kafa bi-llahi wakila, occur five times in the Qur'an: 4:81, 4:132, 4:171, 33:3 and 33:48. In three of them, 4:81, 33:3 and 33:48, they follow the same command, wa tawakkal 'ala Allah, and each time a word about setting opponents aside comes first. In 4:81 people pledge obedience to the Prophet ﷺ, then a party of them plots by night, and he is told to turn away from them. Here the reliance follows do not obey the disbelievers and the hypocrites. In 33:48 that prohibition returns word for word, joined to leave their harm.",
+            "bn": "শেষের কথাটুকু, ওয়া কাফা বিল্লাহি ওয়াকীলা, কুরআনে পাঁচ জায়গায় এসেছে: ৪:৮১, ৪:১৩২, ৪:১৭১, ৩৩:৩ ও ৩৩:৪৮। এর তিনটিতে, ৪:৮১, ৩৩:৩ ও ৩৩:৪৮ আয়াতে, কথাটির আগে আছে একই আদেশ: ওয়া তাওয়াক্কাল আলাল্লাহ। আর প্রতিবার তারও আগে আসে বিরোধীদের পাশ কাটিয়ে চলার কথা। ৪:৮১ আয়াতে কিছু লোক নবী ﷺ-এর সামনে আনুগত্যের কথা বলে, তারপর তাদের একদল রাতে বসে উল্টো পরিকল্পনা করে। তাঁকে বলা হয় ওদের থেকে মুখ ফিরিয়ে নিতে। এখানে ভরসার আদেশ এসেছে কাফির ও মুনাফিকদের কথা না মানার নিষেধের পরে। ৩৩:৪৮ আয়াতে সেই নিষেধ হুবহু ফিরে আসে, সঙ্গে যোগ হয়: ওদের দেওয়া কষ্ট উপেক্ষা করো।"
+          },
+          {
+            "en": "The pattern carries into an ordinary life. Refusing a pressure leaves a gap: the safety, approval or help the other side was offering is no longer coming. Reliance is what the verse puts in that gap, beside the revelation to follow. A believer facing a decision where the right course will cost something can take the passage's three steps in order. Whose voice am I declining? What has Allah said about this? And on whom am I leaning for what happens next?",
+            "bn": "এই ধারা সাধারণ জীবনেও খাটে। কোনো চাপ ফিরিয়ে দিলে একটা ফাঁকা জায়গা তৈরি হয়। অন্য পক্ষ যে নিরাপত্তা, সমর্থন বা সাহায্য দিচ্ছিল, তা আর আসবে না। ওহির অনুসরণের পাশাপাশি আয়াতটি সেই ফাঁকে বসিয়ে দেয় ভরসা। সঠিক পথে চলতে গেলে কিছু হারাতে হবে, এমন সিদ্ধান্তের মুখে মুমিন এই অংশের তিনটি ধাপ পরপর পার হতে পারেন। কার কথা আমি ফিরিয়ে দিচ্ছি? এ বিষয়ে আল্লাহ কী বলেছেন? আর এরপর যা ঘটবে, তার জন্য আমি কার উপর ভর দিচ্ছি?"
+          }
+        ]
+      }
+    ]
+  },
   "33:4": {
     "sections": [
       {

@@ -51429,6 +51429,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count wisdom and every gift as given by Allah: thank Him for them and act on what you know, for the good of that thanks comes back to you.",
     "lessonBn": "প্রজ্ঞা আর প্রতিটি নিয়ামতকে আল্লাহর দান বলে জানুন। এর জন্য তাঁর শোকর করুন, যা জানেন তা আমলে আনুন, কারণ সেই শোকরের লাভ আপনার কাছেই ফিরে আসে।"
+  },
+  "33:3": {
+    "reflectionEn": "Six words close a short run of commands. Fear Allah and do not obey the disbelievers and the hypocrites; follow what is revealed to you from your Lord; and rely upon Allah, for He is enough as the One your affairs are entrusted to. The order matters. Reliance comes after the refusal and after the guidance, as the support that lets a person keep to both. Pressure to bend usually speaks of safety, livelihood or results, and the verse places each of these in His hands. So the question is less whether I trust Allah in general, and more where I am trimming what I know is right for fear of what people will do, and whether I have handed that fear to the One who is enough.",
+    "reflectionBn": "কয়েকটি আদেশের ছোট্ট একটা সারি শেষ হয়েছে মাত্র ছয়টি শব্দে। আল্লাহকে ভয় করো, কাফির আর মুনাফিকদের কথা মেনো না। তোমার রবের কাছ থেকে যা ওহি হয়, তা মেনে চলো। আর আল্লাহর উপর ভরসা করো, কাজের ভার নেওয়ার জন্য আল্লাহই যথেষ্ট। ক্রমটা লক্ষ করার মতো। ভরসার কথা এসেছে অস্বীকারের পরে, পথনির্দেশের পরে। এটাই সেই খুঁটি, যা ধরে মানুষ দুটোতেই অটল থাকতে পারে। নত হওয়ার চাপ সাধারণত আসে নিরাপত্তা, রুজি বা ফলাফলের ভয় দেখিয়ে। আয়াতটি এর প্রতিটিই তাঁর হাতে তুলে দেয়। তাই আসল প্রশ্ন এটা নয় যে মোটের উপর আমি আল্লাহর উপর ভরসা করি কি না। প্রশ্ন হলো, মানুষ কী করবে সেই ভয়ে সঠিক জেনেও কোথায় আমি কাটছাঁট করছি? আর সেই ভয়টা কি আমি যথেষ্ট যিনি, তাঁর হাতে সঁপে দিয়েছি?",
+    "pointsEn": [
+      "Which decision this month am I shaping around what people might say, rather than around what I know Allah asks of me?",
+      "When I say I rely on Allah, is it for doing what He has commanded, or only for getting what I want?",
+      "What fear, for my safety, my income or my standing, makes the easy compromise look sensible to me?",
+      "Whose advice do I lean on in matters of my religion, and would I set it aside if it pulled me away from the revelation?",
+      "What duty have I left undone because it felt too heavy for me, without first handing its weight to the One who is enough?"
+    ],
+    "pointsBn": [
+      "এ মাসে কোন সিদ্ধান্তটা আমি সাজাচ্ছি লোকে কী বলবে তা ভেবে, অথচ জানি আল্লাহ আমার কাছে কী চান?",
+      "আল্লাহর উপর ভরসার কথা যখন বলি, তা কি তাঁর আদেশ পালনের জন্য, নাকি শুধু নিজের চাওয়া পাওয়ার জন্য?",
+      "নিজের নিরাপত্তা, রুজি বা মর্যাদা হারানোর কোন ভয়টা সহজ আপসকে আমার চোখে বুদ্ধিমানের কাজ বানিয়ে দেয়?",
+      "দ্বীনের ব্যাপারে আমি কার পরামর্শের উপর ভর দিই? সে পরামর্শ ওহি থেকে দূরে টানলে কি আমি তা ছেড়ে দিতে প্রস্তুত?",
+      "কোন দায়িত্বটা ভারী মনে হয়েছে বলে ফেলে রেখেছি, অথচ যিনি যথেষ্ট, তাঁর হাতে আগে তার ভার তুলে দিইনি?"
+    ],
+    "lessonEn": "Refuse the pull away from Allah's command, follow His revelation, and lean the outcome on Him: He is enough as the One your affairs are entrusted to.",
+    "lessonBn": "আল্লাহর আদেশ থেকে যা দূরে টানে তা প্রত্যাখ্যান করুন, তাঁর ওহি মেনে চলুন, আর ফলাফলের ভার তাঁর উপর ছেড়ে দিন। কাজের ভার নেওয়ার জন্য তিনিই যথেষ্ট।"
   }
 };
 
