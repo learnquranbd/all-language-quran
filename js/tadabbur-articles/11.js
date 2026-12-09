@@ -5703,6 +5703,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:69": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Thamud, a Guest House",
+          "bn": "সামূদের পর এক মেহমানখানা"
+        },
+        "p": [
+          {
+            "en": "The account of Thamud closes in 11:68 with a curse: away with Thamud. Then: wa-laqad ja'at rusuluna Ibrahima bil-bushra, and Our messengers certainly came to Ibrahim (AS) with glad tidings. Fifteen Arabic words carry four moves: the arrival, their greeting, his reply, and a roasted calf brought without delay. Al-Qurtubi heads the passage as the story of Lut (AS), whom he calls Ibrahim's paternal cousin, Lut's towns lying in the region of Sham and Ibrahim living in Palestine.",
+            "bn": "১১:৬৮ আয়াতে সামূদের কাহিনি শেষ হয় অভিশাপ দিয়ে: ধ্বংস হোক সামূদ। তারপরই দৃশ্য বদলে যায়: ওয়া লাকাদ জাআত রুসুলুনা ইবরাহীমা বিলবুশরা, আমার দূতেরা ইবরাহীম (আঃ)-এর কাছে সুসংবাদ নিয়ে এসেছিল। আরবিতে পনেরো শব্দের আয়াত, তাতে চারটি ধাপ: আগমন, তাদের সালাম, তাঁর জবাব, আর দেরি না করে আনা ভুনা বাছুর। কুরতুবী এ অংশের শিরোনাম দেন লূত (আঃ)-এর কাহিনি। তাঁর বর্ণনায় লূত ছিলেন ইবরাহীমের চাচাতো ভাই। লূতের জনপদ ছিল শামের দিকে, আর ইবরাহীম থাকতেন ফিলিস্তিনে।"
+          },
+          {
+            "en": "Al-Qurtubi explains the route. When Allah sent the angels down with the punishment of Lut's people, they passed by Ibrahim (AS) and stopped with him, and since he treated well everyone who stopped with him, he took them for guests. As-Sa'di puts it as an instruction: Allah sent them to destroy Lut's people and told them to pass by Ibrahim and give him the tidings of Ishaq. Ma'arif al-Qur'an adds that they came in human form, which is why he received them as ordinary guests.",
+            "bn": "পথটা কেমন ছিল, কুরতুবী তা বুঝিয়ে বলেন। আল্লাহ যখন লূতের কওমের শাস্তি দিয়ে ফেরেশতাদের পাঠালেন, তারা পথে ইবরাহীম (আঃ)-এর কাছে থামল। যে-ই তাঁর কাছে আসত, তিনি তাকে ভালোভাবে আপ্যায়ন করতেন। তাই এদেরও তিনি মেহমান ভেবেছিলেন। সা'দী কথাটা বলেন আদেশের আকারে: আল্লাহ তাদের পাঠিয়েছিলেন লূতের কওমকে ধ্বংস করতে, আর বলে দিয়েছিলেন ইবরাহীমের পাশ দিয়ে যেতে এবং তাঁকে ইসহাকের সুসংবাদ দিতে। মাআরিফুল কুরআন যোগ করে, তারা এসেছিল মানুষের চেহারায়। সে কারণেই তিনি তাদের সাধারণ মেহমান হিসেবে গ্রহণ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Many Stood at the Door",
+          "bn": "দরজায় কতজন দাঁড়িয়েছিলেন"
+        },
+        "p": [
+          {
+            "en": "Rusul here means angels. Ibn Kathir says so plainly, and at-Tabari glosses the word as messengers of the angels. How many came, the verse does not say; the plural is all it gives. At-Tabari writes that they were, as has been mentioned, Jibril and two other angels, and adds, under it is said, that the two were Mika'il and Israfil. Al-Baghawi records that the commentators differed over the number. Ibn 'Abbas and 'Ata' said three: Jibril, Mika'il and Israfil. Al-Qurtubi gives the same three from Ibn 'Abbas.",
+            "bn": "এখানে রুসুল মানে ফেরেশতা। ইবন কাসীর সোজাসুজি তা-ই বলেন, আর তাবারী শব্দটির ব্যাখ্যা দেন ফেরেশতাদের মধ্য থেকে আসা দূত। কতজন এসেছিলেন, আয়াত তা বলে না। বহুবচনের শব্দটুকুই শুধু আছে। তাবারী লেখেন, যেমনটা বর্ণিত আছে, তারা ছিলেন জিবরীল আর আরও দুজন ফেরেশতা। তারপর 'বলা হয়' বলে যোগ করেন, সেই দুজন ছিলেন মীকাঈল ও ইসরাফীল। বাগাভী জানান, সংখ্যা নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। ইবন আব্বাস ও আতা বলেছেন তিনজন: জিবরীল, মীকাঈল ও ইসরাফীল। কুরতুবীও ইবন আব্বাস থেকে এই তিনজনের কথাই আনেন।"
+          },
+          {
+            "en": "Other counts run higher. Ad-Dahhak said nine, in both al-Baghawi and al-Qurtubi. Muqatil said twelve, and Muhammad ibn Ka'b said Jibril with seven others, both in al-Baghawi. As-Suddi said eleven, in the form of young men with radiant faces. These are reports the commentators relay side by side, and none of them is settled here. The verse's own detail is enough for the scene: they came looking like men, and he received them as men.",
+            "bn": "অন্য বর্ণনায় সংখ্যা আরও বেশি। দাহহাক বলেছেন নয়জন, বাগাভী ও কুরতুবী দুজনেই তা এনেছেন। মুকাতিল বলেছেন ১২ জন, আর মুহাম্মাদ ইবন কা'ব বলেছেন জিবরীল আর তাঁর সঙ্গে সাতজন। এ দুটি মত বাগাভীতে আছে। সুদ্দী বলেছেন ১১ জন, উজ্জ্বল চেহারার তরুণদের আকৃতিতে। তাফসীরকারেরা এসব বর্ণনা পাশাপাশি রেখেছেন, এখানে কোনোটির পক্ষে রায় দেওয়া হচ্ছে না। দৃশ্যটা বোঝার জন্য আয়াতের নিজের কথাই যথেষ্ট: তারা এসেছিল মানুষের বেশে, আর তিনি তাদের মানুষ হিসেবেই গ্রহণ করেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glad Tidings of What",
+          "bn": "কিসের সুসংবাদ"
+        },
+        "p": [
+          {
+            "en": "Bil-bushra: with glad tidings. Of what? At-Tabari reports that the commentators differed. Some said it was the news of Ishaq, others the news of the destruction of Lut's people, and he records the two views without choosing between them. Ibn Kathir gives both and says that 11:74 testifies for the first. There the fright leaves Ibrahim (AS), the same bushra reaches him, and he begins to plead concerning Lut's people.",
+            "bn": "বিলবুশরা: সুসংবাদ নিয়ে। কিসের সুসংবাদ? তাবারী জানান, তাফসীরকারেরা এ নিয়ে একমত নন। কেউ বলেছেন ইসহাকের সুসংবাদ, কেউ বলেছেন লূতের কওমের ধ্বংসের খবর। তাবারী দুটি মতই উল্লেখ করেন, কোনোটিকে বেছে নেন না। ইবন কাসীরও দুটি মত আনেন, তবে বলেন ১১:৭৪ আয়াত প্রথম মতের পক্ষে সাক্ষ্য দেয়। সেখানে ইবরাহীম (আঃ)-এর ভয় কেটে যায়, সেই বুশরাই তাঁর কাছে পৌঁছে, আর তিনি লূতের কওম নিয়ে আবেদন-নিবেদন শুরু করেন।"
+          },
+          {
+            "en": "Those who name the child differ in how far the tidings reach. As-Sa'di says the tidings of a son, Ishaq. Al-Muyassar has the angels bring the news to Ibrahim and his wife together, of Ishaq and of Ya'qub after him, and al-Baghawi likewise names Ishaq and Ya'qub, then lists the destruction of Lut's people under it is said. Al-Qurtubi gives three views: a child, the destruction, or the news that they were Allah's messengers and he had nothing to fear. The tidings themselves are spoken in 11:71.",
+            "bn": "যারা সন্তানের কথা বলেন, তাদের মধ্যেও তফাত আছে সুসংবাদ কতদূর গড়ায় তা নিয়ে। সা'দী বলেন, এক পুত্রের সুসংবাদ, ইসহাক। মুয়াসসারের বর্ণনায় ফেরেশতারা ইবরাহীম ও তাঁর স্ত্রী দুজনকেই সুসংবাদ দেন, ইসহাকের এবং তাঁর পরে ইয়া'কূবের। বাগাভীও ইসহাক ও ইয়া'কূবের নাম নেন, তারপর 'বলা হয়' বলে লূতের কওমের ধ্বংসের মতটি আনেন। কুরতুবী তিনটি মত দেন: সন্তান, ধ্বংস, অথবা এই খবর যে তারা আল্লাহর প্রেরিত দূত, তাঁর ভয়ের কিছু নেই। সুসংবাদের আসল কথাগুলো আসে ১১:৭১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Salaman, Then Salamun",
+          "bn": "সালামান, তারপর সালামুন"
+        },
+        "p": [
+          {
+            "en": "Qalu salaman, qala salamun: they said peace, he said peace. In the Arabic the two words do not match. Theirs is accusative; at-Tabari takes it as the object of they said, as if they spoke a word and greeted him with a greeting, and al-Qurtubi notes that this is at-Tabari's choice. His reply is nominative. At-Tabari reads it as upon you be peace, or as peace from you. Al-Qurtubi gives two ways: an implied subject, it is peace, or a greeting whose predicate, upon you, is left unsaid.",
+            "bn": "কালু সালামান, কালা সালামুন: তারা বলল সালাম, তিনি বললেন সালাম। আরবিতে শব্দ দুটি হুবহু এক নয়। তাদেরটা যবরযুক্ত। তাবারীর মতে শব্দটি 'তারা বলল' ক্রিয়ার কর্ম, যেন তারা একটি কথা বলল আর সালাম জানাল। কুরতুবী উল্লেখ করেন, এটি তাবারীর পছন্দের ব্যাখ্যা। ইবরাহীম (আঃ)-এর জবাবটা পেশযুক্ত। তাবারী এর অর্থ করেন 'তোমাদের উপর সালাম', অথবা 'তোমাদের পক্ষ থেকে সালাম'। কুরতুবী দুটি ব্যাখ্যা দেন। হয় উদ্দেশ্য উহ্য আছে, অর্থাৎ এটা শান্তি। নয়তো এটা অভিবাদন, যার বিধেয় 'তোমাদের উপর' কথাটা বলা হয়নি।"
+          },
+          {
+            "en": "Why the change of case? Ibn Kathir reports the scholars of bayan: his reply was better than their greeting, because the nominative indicates firmness and permanence. As-Sa'di makes the point through sentence types. Their greeting was a verbal clause, indicating renewal; his was a nominal clause, indicating constancy, so the reply should outdo the greeting. He also draws from the exchange that salam is prescribed, that it was always part of the way of Ibrahim (AS), and that salam comes before speech. Adh-Dhariyat gives the same two words in 51:25.",
+            "bn": "রূপটা বদলাল কেন? ইবন কাসীর অলংকারশাস্ত্রবিদদের মত উদ্ধৃত করেন: ইবরাহীমের জবাব তাদের সালামের চেয়ে উত্তম, কারণ পেশযুক্ত রূপ স্থায়িত্ব ও দৃঢ়তা বোঝায়। সা'দী কথাটা বলেন বাক্যের গঠন দিয়ে। তাদের সালাম ক্রিয়াবাচক বাক্য, যা নতুন করে ঘটা বোঝায়। তাঁর জবাব নামবাচক বাক্য, যা স্থিরতা বোঝায়। তাই জবাব হওয়া উচিত সালামের চেয়ে বেশি অর্থবহ। এই বিনিময় থেকে সা'দী আরও বের করেন: সালাম শরীয়তসম্মত, ইবরাহীম (আঃ)-এর মিল্লাতে তা সবসময় ছিল, আর কথার আগে সালাম। সূরা যারিয়াতের ৫১:২৫ আয়াতেও এই দুটি শব্দই এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Silm, the Kufan Reading",
+          "bn": "সিলম: কূফার কিরাআত"
+        },
+        "p": [
+          {
+            "en": "There is also a difference of reading. Al-Baghawi records that Hamza and al-Kisa'i read silm, with a kasra and no alif, here and in adh-Dhariyat. At-Tabari calls it the reading of most Kufan readers, while most readers of the Hijaz and Basra read salam. Some said silm means the same as salam, the way Arabs say hill and halal; al-Qurtubi relays that from al-Farra'. Others, in at-Tabari and al-Baghawi, said it means we are at peace with you, the opposite of being at war.",
+            "bn": "এখানে কিরাআতের একটি পার্থক্যও আছে। বাগাভী জানান, হামযা ও কিসাঈ এখানে এবং সূরা যারিয়াতে পড়েছেন 'সিলম', সীনের নিচে যের দিয়ে, আলিফ ছাড়া। তাবারী বলেন, এটি কূফার অধিকাংশ কারীর কিরাআত। আর হিজায ও বসরার অধিকাংশ কারী পড়েছেন 'সালাম'। কেউ বলেছেন সিলম আর সালাম একই অর্থের, যেমন আরবরা বলে হিল্ল ও হালাল। কুরতুবী এ কথা আনেন ফাররা থেকে। অন্যরা বলেছেন, এর অর্থ আমরা তোমাদের সঙ্গে সন্ধিতে আছি, যুদ্ধে নয়। এ মত তাবারী ও বাগাভী দুজনেই উল্লেখ করেন।"
+          },
+          {
+            "en": "At-Tabari settles this question, and says so. The two readings are close in meaning, since silm can mean salam, and salam implies silm, because greetings are hardly exchanged except between people at peace, not between enemies. When one party greets another and is answered, he adds, that shows each is at peace with the other. Both readings were recited by readers who are followed in recitation, so whichever a reciter uses, he is correct.",
+            "bn": "এ প্রশ্নে তাবারী নিজের মত স্পষ্ট করে দেন। দুই কিরাআতের অর্থ কাছাকাছি। সিলম সালামের অর্থ দিতে পারে, আর সালামের ভেতরে সিলম আছেই। কারণ সালাম বিনিময় হয় সাধারণত তাদের মধ্যে, যারা পরস্পর শান্তিতে আছে, শত্রুদের মধ্যে নয়। তিনি যোগ করেন, একটি দল আরেক দলকে সালাম দিলে আর তারা জবাব দিলে বোঝা যায়, উভয়ে উভয়ের সঙ্গে শান্তিতে আছে। দুটি কিরাআতই পড়েছেন অনুসরণযোগ্য কারীরা। তাই যে কারী যেটাই পড়ুন, তিনি সঠিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Roasted on Heated Stones",
+          "bn": "তপ্ত পাথরে ভুনা"
+        },
+        "p": [
+          {
+            "en": "Fa-ma labitha an ja'a bi-'ijlin hanidh: and he did not linger before he brought a roasted calf. Ibn Kathir paraphrases it as he went quickly and brought them hospitality; as-Sa'di as he hurried to his house and fetched a calf for his guests. Al-Qurtubi relays from Ibn al-'Arabi that leading grammarians read an here as until: he did not linger until he came.",
+            "bn": "ফামা লাবিসা আন জাআ বিইজলিন হানীয: তিনি দেরি করলেন না, ভুনা বাছুর নিয়ে এলেন। ইবন কাসীর এর অর্থ করেন, তিনি দ্রুত গেলেন আর তাদের জন্য মেহমানদারি নিয়ে এলেন। সা'দীর ভাষায়, তিনি ছুটে ঘরে গেলেন আর মেহমানদের জন্য একটা বাছুর হাজির করলেন। কুরতুবী ইবনুল আরাবী থেকে জানান, বড় নাহুবিদদের মতে এখানে 'আন' মানে 'যতক্ষণ না': তিনি থামলেন না, যতক্ষণ না নিয়ে এলেন।"
+          },
+          {
+            "en": "'Ijl is the young of cattle; Mujahid, in at-Tabari, calls it the calf of a cow. Hanidh stands for mahnudh, a thing roasted. At-Tabari lists what the early commentators said. Ibn 'Abbas: well cooked. Qatada and ad-Dahhak: the same. Mujahid: roasted through, cooked with stones. As-Suddi: he slaughtered it, then roasted it on heated stones. Shamir ibn 'Atiyya: roasted and dripping with its juices. Wahb ibn Munabbih: roasted. At-Tabari's verdict is that the sayings of the linguists and the commentators are close in meaning to one another.",
+            "bn": "ইজল মানে গরুর বাচ্চা। তাবারীতে মুজাহিদ একে বলেন গাভীর বাছুর। হানীয শব্দটি মাহনূয অর্থে, অর্থাৎ যা ভুনা করা হয়েছে। প্রথম যুগের তাফসীরকারেরা কী বলেছেন, তাবারী তার তালিকা দেন। ইবন আব্বাস: ভালোভাবে পাকানো। কাতাদা ও দাহহাকও একই কথা বলেন। মুজাহিদ: পুরোপুরি ভুনা, পাথর দিয়ে পাকানো। সুদ্দী: তিনি জবাই করে তপ্ত পাথরের উপর ভুনা করলেন। শামির ইবন আতিয়্যা: ভুনা, যা থেকে রস ঝরে। ওয়াহব ইবন মুনাব্বিহ: ভুনা করা। তাবারীর সিদ্ধান্ত, ভাষাবিদ ও তাফসীরকারদের এসব কথার অর্থ একে অপরের কাছাকাছি।"
+          },
+          {
+            "en": "Al-Baghawi describes hanidh as meat roasted on stones in a trench dug in the ground, and says the calf was fat and dripping with grease, as another verse puts it: he brought a fat calf, in 51:26. Al-Qurtubi adds, under it is said, that it was roasted by the heat of the stones without the fire touching it. Why a calf? Qatada said, in al-Baghawi, that most of Ibrahim's wealth was cattle, and al-Qurtubi gives the same reason. He gave from what he had most of.",
+            "bn": "বাগাভীর বর্ণনায় হানীয হলো মাটিতে খোঁড়া গর্তে পাথরের উপর ভুনা করা মাংস। তিনি বলেন, বাছুরটি ছিল মোটাতাজা, চর্বি ঝরছিল। অন্য আয়াতেও তা-ই আছে: তিনি একটি মোটাতাজা বাছুর নিয়ে এলেন, ৫১:২৬ আয়াতে। কুরতুবী 'বলা হয়' বলে যোগ করেন, আগুনের ছোঁয়া ছাড়াই শুধু পাথরের তাপে তা ভুনা হয়েছিল। বাছুর কেন? বাগাভীতে কাতাদা বলেন, ইবরাহীমের সম্পদের বেশির ভাগই ছিল গরু। কুরতুবীও একই কারণ উল্লেখ করেন। যা তাঁর সবচেয়ে বেশি ছিল, তা থেকেই তিনি দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Host Owes",
+          "bn": "মেজবানের দায় কতটুকু"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his comment with one line: this verse contains the etiquette of hosting in many respects. Al-Qurtubi spells it out. Part of a host's courtesy is to hurry the guest's food, setting out what is ready and easy at once, then following it with more if he has the means, without burdening himself with what harms him. Hospitality, he says, belongs to noble character, to the manners of Islam and to the conduct of the prophets and the righteous, and Ibrahim (AS) was the first to host guests.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শেষ করেন এক বাক্যে: এ আয়াতে নানা দিক থেকে মেহমানদারির আদব আছে। কুরতুবী তা খুলে বলেন। মেজবানের ভদ্রতার একটা অংশ হলো মেহমানের খাবার দ্রুত আনা। হাতের কাছে যা তৈরি আর সহজ, তা সঙ্গে সঙ্গে সামনে দেওয়া, তারপর সামর্থ্য থাকলে আরও কিছু আনা। তবে এমন কষ্ট করা নয়, যা নিজের ক্ষতি করে। তিনি বলেন, মেহমানদারি উত্তম চরিত্রের অংশ, ইসলামের আদবের অংশ, নবী ও নেককারদের স্বভাবের অংশ। আর ইবরাহীম (আঃ)-ই প্রথম মেহমানদারি করেছিলেন।"
+          },
+          {
+            "en": "Whether hospitality is obligatory is a disagreement al-Qurtubi records with names. Most scholars, he says, hold that it is not, citing the hadith on the days of hospitality quoted below. Al-Layth held it obligatory, relying on a narration that makes the guest's night a right. Malik said town-dwellers owe no hospitality, and Sahnun said it falls on villagers, since in a town there is an inn where the traveller can stay. Ash-Shafi'i and Muhammad ibn 'Abd al-Hakam held that it is addressed to both town and country.",
+            "bn": "মেহমানদারি ওয়াজিব কি না, এ নিয়ে মতভেদ কুরতুবী নাম ধরে উল্লেখ করেন। তাঁর ভাষায় অধিকাংশ আলেম একে ওয়াজিব মনে করেন না। তাঁদের দলিল মেহমানদারির দিনগুলো নিয়ে সেই হাদীস, যা নিচে উদ্ধৃত হয়েছে। লাইস একে ওয়াজিব মনে করতেন। তাঁর ভিত্তি এমন এক বর্ণনা, যা মেহমানের রাতকে তার হক বলে। মালিক বলেছেন, শহরবাসীর উপর মেহমানদারির দায় নেই। সাহনূন বলেছেন, এ দায় গ্রামবাসীর, কারণ শহরে মুসাফিরের থাকার সরাইখানা আছে। শাফিঈ ও মুহাম্মাদ ইবন আব্দিল হাকাম বলেছেন, শহর ও গ্রাম দুই জায়গার লোকই এর আওতায় পড়ে।"
+          },
+          {
+            "en": "Ibn al-'Arabi, in al-Qurtubi, takes a third line: hospitality is in truth a communal obligation, and toward a stranger it is a duty. He points to Abu Sa'id al-Khudri's account, which al-Bukhari records at 2276, of Companions on a journey whom an Arab tribe refused to host: had hospitality been a right, he argues, the Prophet ﷺ would have blamed those who refused. The positions stand here as al-Qurtubi recorded them, with none settled.",
+            "bn": "কুরতুবীতে ইবনুল আরাবী তৃতীয় একটি পথ নেন: মেহমানদারি আসলে ফরযে কিফায়া, আর অচেনা মুসাফিরের বেলায় তা ফরয। তিনি আবু সাঈদ খুদরী (রাঃ)-এর বর্ণনার দিকে ইঙ্গিত করেন, যা বুখারী ২২৭৬ নম্বরে এনেছেন। সফরে থাকা কয়েকজন সাহাবীকে এক আরব গোত্র মেহমান হিসেবে গ্রহণ করতে অস্বীকার করেছিল। তাঁর যুক্তি, মেহমানদারি হক হলে নবী ﷺ অস্বীকারকারীদের তিরস্কার করতেন। মতগুলো এখানে সেভাবেই থাকল, যেভাবে কুরতুবী লিখেছেন, কোনোটির পক্ষে রায় ছাড়াই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Days, Then Charity",
+          "bn": "তিন দিন, তারপর সদাকা"
+        },
+        "p": [
+          {
+            "en": "The hadith on three days is general, not tied to this verse. Al-Bukhari records it at 6135, from Abu Shuraih al-Ka'bi: Allah's Messenger ﷺ said, “Whoever believes in Allah and the Last Day, should serve his guest generously. The guest's reward is: To provide him with a superior type of food for a night and a day and a guest is to be entertained with food for three days, and whatever is offered beyond that, is regarded as something given in charity. And it is not lawful for a guest to stay with his host for such a long period so as to put him in a critical position.”",
+            "bn": "তিন দিনের হাদীসটি সাধারণ, এ আয়াতের সঙ্গে বিশেষভাবে যুক্ত নয়। বুখারী ৬১৩৫ নম্বরে আবু শুরাইহ কা'বী (রাঃ) থেকে এনেছেন, আল্লাহর রাসূল ﷺ বলেছেন: “যে আল্লাহ ও শেষ দিবসে ঈমান রাখে, সে যেন তার মেহমানের সম্মান করে। তার বিশেষ আপ্যায়ন এক দিন ও এক রাত, আর মেহমানদারি তিনটি দিন। এর পরে যা দেওয়া হয়, তা সদাকা। আর মেহমানের জন্য বৈধ নয় মেজবানের কাছে এতদিন থেকে যাওয়া, যাতে সে বিপাকে পড়ে।” (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "No commentary consulted for this verse attaches a hadith to it as an occasion of revelation. The narration divides the duty across the threshold: the host owes his best for a day and a night and hospitality for three days in all, and the guest may not stay on until he becomes a burden. The narration al-Layth relied on, that a guest's night is his right, is recorded by Abu Dawud at 3750 from Abu Karimah, with no grading of his own.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই কোনো হাদীসকে এর শানে নুযূল হিসেবে যুক্ত করেনি। হাদীসটি দায়িত্ব ভাগ করে দেয় দরজার দুই পাশে। মেজবানের দায় এক দিন ও এক রাত সেরা আপ্যায়ন, আর সব মিলিয়ে তিনটি দিন মেহমানদারি। মেহমানের জন্য বৈধ নয় বোঝা হয়ে যাওয়া পর্যন্ত থেকে যাওয়া। লাইস যে বর্ণনার উপর ভর করেছিলেন, অর্থাৎ মেহমানের এক রাত তার হক, তা আবু দাউদ ৩৭৫০ নম্বরে আবু কারীমা থেকে এনেছেন, নিজে কোনো মান নির্ধারণ না করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before He Knew Who Came",
+          "bn": "কারা এসেছে জানার আগেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays one more rebuke from Ibn al-'Arabi. Some scholars had said that Ibrahim's hospitality was small, and that the Beloved accepted it with thanks from His beloved. That, Ibn al-'Arabi says, is judging by conjecture where certainty is needed, and by analogy where transmission is needed: how did anyone know it was small? The commentators report three guests, and a calf for three is a great deal. He calls it the blameworthy kind of interpretation by opinion, and tells the reader to avoid it.",
+            "bn": "কুরতুবী ইবনুল আরাবীর আরও একটি তিরস্কার উল্লেখ করেন। কিছু আলেম বলেছিলেন, ইবরাহীমের মেহমানদারি ছিল সামান্য, আর পরম প্রিয় তাঁর প্রিয়জনের কাছ থেকে তা কৃতজ্ঞতার সঙ্গে কবুল করেছেন। ইবনুল আরাবী বলেন, এটা অকাট্য জ্ঞানের জায়গায় ধারণা দিয়ে, আর বর্ণনার জায়গায় কিয়াস দিয়ে রায় দেওয়া। সামান্য ছিল, কে জানল? তাফসীরকারেরা তো তিনজন মেহমানের কথা বলেছেন, আর তিনজনের জন্য একটা আস্ত বাছুর অনেক। তিনি একে নিন্দিত মনগড়া তাফসীর বলেন, আর পাঠককে এ থেকে দূরে থাকতে বলেন।"
+          },
+          {
+            "en": "The verse ends at the meal set down. The next verse turns on it: when he saw their hands not reaching for it, he distrusted them and felt a fear of them. That fear, and what the guests then say about themselves, belong to 11:70. What 11:69 holds is the moment before any of that: angels in the form of men, a greeting returned in fuller form, and a host who gave his best without yet knowing who had come.",
+            "bn": "আয়াত শেষ হয় খাবার সামনে রাখার মুহূর্তে। পরের আয়াত মোড় নেয় এখান থেকেই: তিনি যখন দেখলেন তাদের হাত খাবারের দিকে যাচ্ছে না, তাদের অচেনা মনে হলো, মনে ভয় জাগল। সেই ভয় আর মেহমানেরা নিজেদের পরিচয় নিয়ে যা বলে, তা ১১:৭০ আয়াতের বিষয়। ১১:৬৯ ধরে রাখে তার আগের মুহূর্তটুকু: মানুষের রূপে ফেরেশতা, আরও পূর্ণ করে ফিরিয়ে দেওয়া সালাম, আর এক মেজবান, যিনি কারা এসেছে না জেনেই নিজের সেরাটা এগিয়ে দিয়েছেন।"
+          },
+          {
+            "en": "The verse describes one visit, by angels sent on a mission, and the destruction named among the readings of the tidings concerns Lut's people as the Qur'an describes them. It licenses nothing against any living person or community. What it leaves the reader is a manner: a greeting answered with something fuller, food brought before the questions, and what was at hand given quickly, without burdening the giver.",
+            "bn": "আয়াতটি একটি সফরের বর্ণনা, দায়িত্ব নিয়ে পাঠানো ফেরেশতাদের। সুসংবাদের ব্যাখ্যায় যে ধ্বংসের কথা এসেছে, তা লূতের কওমের, কুরআন তাদের যেভাবে বর্ণনা করেছে সেভাবে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। পাঠকের জন্য এখানে থাকে একটা আচরণের ধরন: সালামের জবাব আরও পূর্ণ করে দেওয়া, প্রশ্নের আগে খাবার, আর হাতের কাছে যা আছে তা দ্রুত দেওয়া, নিজেকে কষ্টে না ফেলে।"
+          }
+        ]
+      }
+    ]
+  },
   "11:71": {
     "sections": [
       {

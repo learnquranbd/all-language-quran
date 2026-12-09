@@ -45637,6 +45637,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your prayer reach your dealings: what you earn, weigh and spend is not outside your worship, and a sincere person's devotion is never something to mock.",
     "lessonBn": "নামাযকে লেনদেন পর্যন্ত পৌঁছাতে দিন। কী আয় করেন, কীভাবে মাপেন, কোথায় খরচ করেন, এর কোনোটাই ইবাদতের বাইরে নয়। আর কারও আন্তরিক ইবাদত কখনো ঠাট্টার বিষয় নয়।"
+  },
+  "11:69": {
+    "reflectionEn": "Strangers stand at the door of an old man, and before anyone has said who they are, they say peace. He gives it back in a fuller form. Then he is gone, and back again sooner than seems possible, carrying a whole calf roasted for them. He did not ask their names first, or weigh what the meal would cost him. They were guests, and the honouring came before the questions. The verse stops there, with the food set down. What comes next is still hidden from him: who they really are, and what news they carry. Do I return the greetings I receive as fully as they were given? And do I offer what I already have, quickly, or wait until I have something to impress with?",
+    "reflectionBn": "এক বৃদ্ধের দরজায় কয়েকজন অচেনা মানুষ এসে দাঁড়িয়েছে। তারা কারা, সে কথা ওঠার আগেই তারা সালাম দেয়। তিনি সালামের জবাব দেন আরও পূর্ণ করে। তারপর তিনি চলে যান, আর ভাবার আগেই ফিরে আসেন আস্ত একটা ভুনা বাছুর নিয়ে। তাদের নাম জিজ্ঞেস করেননি, খাবারে কত খরচ হলো সে হিসাবও কষেননি। তারা মেহমান, তাই সম্মান আগে, প্রশ্ন পরে। আয়াত থেমে যায় ঠিক সেখানে, খাবারটা সামনে রাখার মুহূর্তে। এরপর কী আসছে, তিনি তখনো জানেন না: এরা আসলে কারা, আর কী খবর নিয়ে এসেছে। আমাকে যে সালাম দেয়, আমি কি তাকে ততটাই পূর্ণ জবাব দিই? আর হাতে যা আছে তা কি দেরি না করে এগিয়ে দিই, নাকি অপেক্ষা করি কবে লোককে তাক লাগানোর মতো কিছু জোগাড় হবে?",
+    "pointsEn": [
+      "When someone greets me, does my reply come back fuller than theirs, or thinner?",
+      "Who last arrived at my door or my table without warning, and what did my face tell them before my words did?",
+      "Do I hold back hospitality until I can offer something impressive, when what is already at hand would honour a guest today?",
+      "Have I ever called someone's generosity small without knowing what it cost them?",
+      "Is there a stranger near me, without food or a place to stay, whom I have quietly assumed someone else will look after?"
+    ],
+    "pointsBn": [
+      "কেউ আমাকে সালাম দিলে আমার জবাব কি তার সালামের চেয়ে ভরাট হয়, নাকি আরও ফিকে?",
+      "শেষবার কে না জানিয়ে আমার দরজায় বা দস্তরখানে এসেছিল? মুখে কিছু বলার আগে আমার চেহারা তাকে কী বলেছিল?",
+      "চমক লাগানোর মতো কিছু না জোটা পর্যন্ত কি আমি মেহমানদারি ফেলে রাখি, অথচ হাতের কাছে যা আছে তা দিয়েই আজ মেহমানের সম্মান করা যেত?",
+      "কারও আপ্যায়নকে কি কখনো সামান্য বলে খাটো করেছি, তার কত কষ্ট হয়েছে তা না জেনেই?",
+      "আমার আশপাশে কি এমন কোনো মুসাফির আছে, যার খাবার বা থাকার জায়গা নেই, আর আমি চুপচাপ ধরে নিয়েছি অন্য কেউ তার খোঁজ নেবে?"
+    ],
+    "lessonEn": "Return a greeting fuller than it came, and honour a guest quickly with what you have, before you know who they are or what they bring.",
+    "lessonBn": "সালামের জবাব দিন তার চেয়ে পূর্ণ করে, আর মেহমান কে বা কী নিয়ে এসেছে তা জানার আগেই হাতে যা আছে তা দিয়ে দ্রুত তার সম্মান করুন।"
   }
 };
 
