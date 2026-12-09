@@ -443,6 +443,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words Closing a List",
+          "bn": "তিন শব্দে তালিকার ইতি"
+        },
+        "p": [
+          {
+            "en": "Ula'ika humu l-warithun: those are the inheritors. In Arabic the verse is three words, as short as the verse that opened the passage, qad aflaha l-mu'minun, the believers have succeeded (23:1), which is also three. Between those two short verses stands the list of what the believers do. This verse adds no new quality to it. It turns round, points back over everything said so far, and gives the people of that list a name they have not yet been given.",
+            "bn": "উলাইকা হুমুল ওয়ারিসূন: তারাই উত্তরাধিকারী। আরবিতে আয়াতটি তিনটি শব্দের। এ অংশের প্রথম আয়াত কাদ আফলাহাল মুমিনূন, মুমিনরা সফল হয়ে গেছে (২৩:১), সেটিও তিনটি শব্দের। এই দুই ছোট আয়াতের মাঝখানে দাঁড়িয়ে আছে মুমিনদের আমলের তালিকা। এ আয়াত তালিকায় নতুন কোনো গুণ যোগ করে না। বরং ঘুরে দাঁড়িয়ে এতক্ষণ যা বলা হলো সবকিছুর দিকে ইশারা করে, আর তালিকার মানুষদের এমন এক নাম দেয় যা আগে দেওয়া হয়নি।"
+          },
+          {
+            "en": "The next verse names the estate, al-Firdaws, and the article on 23:11 sets out what the commentators make of it and of why a reward should be called an inheritance. That ground is not walked again here. This article stays with the three words themselves: whom the word those points to, what the list it points over asks of a reader, and the few things said on this verse that the article on 23:11 did not tell.",
+            "bn": "পরের আয়াতে সম্পদটির নাম আসে, আল-ফিরদাউস। তাফসীরকারেরা তা নিয়ে কী বলেন, আর পুরস্কারকে উত্তরাধিকার বলা হলো কেন, সে আলোচনা আছে ২৩:১১-এর প্রবন্ধে। সে পথে এখানে আর হাঁটা হবে না। এ প্রবন্ধ থাকবে এই তিনটি শব্দের সঙ্গেই। 'তারাই' কাদের দিকে ইশারা করে, যে তালিকার উপর দিয়ে ইশারাটা যায় তা পাঠকের কাছে কী চায়, আর এ আয়াত নিয়ে এমন কয়েকটি কথা যা ২৩:১১-এর প্রবন্ধে আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Pointer Lands",
+          "bn": "ইশারা গিয়ে থামে যেখানে"
+        },
+        "p": [
+          {
+            "en": "Ula'ika is a pointing word, and the commentators agree on where it points: back down the list. They differ only in the word each chooses for what it reaches. As-Sa'di glosses it as those described by those qualities. Al-Baghawi says the people of this description. Neither names a group or a lineage; both name a set of traits. On their reading the verse awards its title to a portrait, and anyone who comes to match the portrait is covered by it.",
+            "bn": "উলাইকা ইশারার শব্দ। কোন দিকে ইশারা, তা নিয়ে তাফসীরকারেরা একমত: তালিকার দিকে, পেছনে। পার্থক্য শুধু এতে, ইশারা যা ছোঁয় তাকে কে কোন শব্দে বলেন। সা'দী ব্যাখ্যা করেন: ওই গুণাবলিতে যাদের বর্ণনা দেওয়া হয়েছে। বাগাভী বলেন: এই বর্ণনার মানুষেরা। কেউই কোনো দল বা বংশের নাম নেন না, দুজনেই বলেন কিছু বৈশিষ্ট্যের কথা। তাঁদের পাঠে আয়াতটি উপাধি দেয় একটা ছবিকে। যে-ই সে ছবির সঙ্গে মিলে যায়, উপাধিটা তার।"
+          },
+          {
+            "en": "Al-Qurtubi puts it as action: whoever acts on what is mentioned in these verses, they are the inheritors. His whoever leaves the door open to anyone at all, and his acts makes the qualities things done, not merely admired. The Muyassar reads it the other way round, from the opening word of the surah: these believers are the ones who inherit the Garden. One commentator looks at the deeds, another at the faith they come from, and the list itself holds both.",
+            "bn": "কুরতুবী একে বলেন আমলের ভাষায়: এ আয়াতগুলোতে যা বলা হয়েছে, যে তা আমল করে, তারাই উত্তরাধিকারী। তাঁর 'যে' শব্দটি দরজা খুলে রাখে যে কারও জন্য, আর 'আমল করে' কথাটি গুণগুলোকে শুধু প্রশংসার বিষয় না রেখে করার কাজ বানিয়ে দেয়। মুয়াসসার পড়ে উল্টো দিক থেকে, সূরার প্রথম শব্দ ধরে: এই মুমিনরাই জান্নাতের উত্তরাধিকারী। একজনের নজর আমলে, আরেকজনের নজর সেই ঈমানে যেখান থেকে আমল আসে। আর তালিকা নিজেই দুটোকে ধারণ করে।"
+          },
+          {
+            "en": "At-Tabari's gloss puts two times into one sentence: these, whose description in this world is this, are the inheritors on the Day of Resurrection. The description belongs to now, and the estate to later. The name heirs is given in the present, to people still living, while what they inherit waits beyond death. That gap between the naming and the receiving is where the whole of the list has to be lived, and where it can still be kept or let go.",
+            "bn": "তাবারীর ব্যাখ্যা একটি বাক্যে দুটি সময় ধরে রাখে: দুনিয়ায় যাদের বর্ণনা এই, কিয়ামতের দিন তারাই উত্তরাধিকারী। বর্ণনাটা এখনকার, সম্পদটা পরের। উত্তরাধিকারী নামটা দেওয়া হচ্ছে বর্তমানে, জীবিত মানুষদের। আর তারা যা পাবে, তা অপেক্ষা করছে মৃত্যুর ওপারে। নাম পাওয়া আর সম্পদ হাতে পাওয়ার মাঝখানের এই ফাঁকেই গোটা তালিকা মেনে চলতে হয়। এখানেই তা ধরে রাখা যায়, আবার হাতছাড়াও হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Frame, Two Endings",
+          "bn": "একই গড়ন, দুই পরিণাম"
+        },
+        "p": [
+          {
+            "en": "The list has used this frame once already. Of whoever seeks beyond the bounds that 23:6 sets, it says fa-ula'ika humu l-'adun, then those are the transgressors (23:7); 23:6 and its closing clause have their own article. The construction is the same: those, then hum, then a noun naming a kind of person. Once it names those who step outside the description, and once, at the close, those who keep it to the end.",
+            "bn": "এই গড়ন তালিকায় আগে একবার এসেছে। ২৩:৬ যে সীমা টেনে দেয়, তার বাইরে যে কিছু খোঁজে, তার সম্পর্কে বলা হয়েছে: ফাউলাইকা হুমুল আদূন, তবে তারাই সীমালঙ্ঘনকারী (২৩:৭)। ২৩:৬ আর তার শেষ বাক্য নিয়ে আলাদা প্রবন্ধ আছে। বাক্যের গঠন হুবহু এক: উলাইকা, তারপর হুম, তারপর এক ধরনের মানুষের নাম। একবার তা চিনিয়ে দেয় যারা বর্ণনার বাইরে পা রাখে তাদের, আর শেষে একবার, যারা শেষ পর্যন্ত বর্ণনাটা ধরে রাখে তাদের।"
+          },
+          {
+            "en": "Both verdicts fall on a description, not on a name. Whoever seeks beyond: those are the transgressors. Whoever bears these qualities: those are the heirs. The sentence is the same, and what fills it depends on what a person does. Ma'arif al-Qur'an, on 23:10 and 23:11 together, counts seven qualities in the list before the heirs are named. Read this way, the passage sets two doors at the end of one corridor and leaves the reader to see which he is walking towards.",
+            "bn": "দুটি রায়ই পড়ে একটি বর্ণনার উপর, কোনো নামের উপর নয়। যে সীমার বাইরে খোঁজে, সে সীমালঙ্ঘনকারী। যার মধ্যে এই গুণগুলো আছে, সে উত্তরাধিকারী। বাক্য একই, তাতে কী বসবে তা নির্ভর করে মানুষের আমলের উপর। মাআরিফুল কুরআন ২৩:১০ ও ২৩:১১ একসঙ্গে আলোচনা করে জানায়, উত্তরাধিকারীদের নাম আসার আগে তালিকায় সাতটি গুণ গোনা যায়। এভাবে পড়লে অংশটি একই করিডোরের শেষে দুটি দরজা বসিয়ে দেয়। পাঠক কোনটির দিকে হাঁটছে, তা দেখার ভার তার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Zakah Named in a Makkan Surah",
+          "bn": "মক্কী সূরায় যাকাতের উল্লেখ"
+        },
+        "p": [
+          {
+            "en": "Among the qualities those reaches back over is 23:4: wa-lladhina hum li-z-zakati fa'ilun, and they who are observant of zakah. Ibn Kathir, in the English abridgment that treats 23:1 to 23:10 as one passage, raises a question of timing. Most commentators, he says, take this to be the zakah paid on wealth, even though the verse was revealed in Makkah and zakah was ordained in Madinah in the second year after the Hijrah. How can a Makkan verse praise a duty not yet fixed?",
+            "bn": "'তারাই' যে গুণগুলোর দিকে ফিরে তাকায়, তার একটি ২৩:৪: ওয়াল্লাযীনা হুম লিয যাকাতি ফাইলূন, আর যারা যাকাত দানে সক্রিয়। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ ২৩:১ থেকে ২৩:১০ পর্যন্ত একটি অংশ হিসেবে আলোচনা করে। সেখানে তিনি সময়ের একটি প্রশ্ন তোলেন। তিনি বলেন, বেশিরভাগ তাফসীরকার একে সম্পদের যাকাত ধরেছেন, অথচ আয়াতটি নাযিল হয়েছে মক্কায়, আর যাকাত ফরজ হয়েছে মদীনায়, হিজরতের দ্বিতীয় বছরে। যে দায়িত্ব তখনো নির্দিষ্ট হয়নি, মক্কার আয়াত তার প্রশংসা করে কীভাবে?"
+          },
+          {
+            "en": "His answer is that what was instituted in Madinah was zakah with its minimum thresholds and fixed amounts, while the basic principle of giving had already been enjoined in Makkah. He points to 6:141, from another Makkan surah: pay its due on the day of its harvest. Then he opens a second meaning. Zakah here could be the purification of the soul from shirk and filth, as in 91:9 and 91:10: he has succeeded who purifies it, and he has failed who corrupts it.",
+            "bn": "তাঁর জবাব হলো, মদীনায় যা প্রতিষ্ঠিত হয়েছিল তা যাকাতের নিসাব আর নির্দিষ্ট পরিমাণের বিধান। দান করার মূল নীতি মক্কাতেই দেওয়া হয়েছিল। প্রমাণ হিসেবে তিনি আরেকটি মক্কী সূরার আয়াত ৬:১৪১ দেখান: ফসল কাটার দিন তার হক আদায় করো। এরপর তিনি দ্বিতীয় একটি অর্থের দরজা খোলেন। এখানে যাকাত মানে হতে পারে শিরক আর নোংরামি থেকে আত্মার পবিত্রতা, যেমন ৯১:৯ ও ৯১:১০-এ: সে সফল, যে তাকে পবিত্র করল, আর সে ব্যর্থ, যে তাকে কলুষিত করল।"
+          },
+          {
+            "en": "He then allows that both may be meant, purifying the soul and purifying wealth, because cleansing wealth is part of cleansing the soul, and the true believer attends to both. He ends: and Allah knows best. The article on 23:1 to 23:3 notes his pairing of this verse with 91:9. Here the point is the reach of the word. Fa'ilun, the doers, asks for zakah done, and in his third reading the doing covers the purse and the self together.",
+            "bn": "এরপর তিনি বলেন, দুটো অর্থই উদ্দেশ্য হতে পারে, আত্মার পবিত্রতা আর সম্পদের পবিত্রতা। কারণ সম্পদ পবিত্র করা আত্মা পবিত্র করারই অংশ, আর খাঁটি মুমিন দুদিকেই নজর রাখে। শেষে তিনি বলেন: আল্লাহই ভালো জানেন। ৯১:৯-এর সঙ্গে এ আয়াতকে তাঁর মিলিয়ে পড়ার কথা ২৩:১ থেকে ২৩:৩-এর প্রবন্ধে আছে। এখানে দেখার বিষয় শব্দটির বিস্তার। ফাইলূন, যারা করে, শব্দটি চায় যাকাত বাস্তবে আদায় হোক। আর তাঁর তৃতীয় পাঠে সে আদায় থলি আর আত্মা দুটোকেই ছুঁয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guarding the Body, Guarding the Hours",
+          "bn": "দেহের পাহারা, সময়ের পাহারা"
+        },
+        "p": [
+          {
+            "en": "Two more qualities share a root. 23:5 reads wa-lladhina hum li-furujihim hafizun, and they who guard their private parts; 23:9 reads wa-lladhina hum 'ala salawatihim yuhafizun, and they who carefully maintain their prayers. Hafizun and yuhafizun both come from h-f-z, to guard. Ibn Kathir explains the first: they protect their private parts from what is unlawful, do not do what Allah has forbidden, and approach no one but those Allah has made permissible to them. The bounds themselves belong to 23:6.",
+            "bn": "আরও দুটি গুণ একই ধাতু থেকে এসেছে। ২৩:৫: ওয়াল্লাযীনা হুম লিফুরূজিহিম হাফিযূন, যারা নিজেদের লজ্জাস্থান হেফাজত করে। ২৩:৯: ওয়াল্লাযীনা হুম আলা সালাওয়াতিহিম ইউহাফিযূন, যারা নিজেদের নামাযের ব্যাপারে যত্নবান। হাফিযূন আর ইউহাফিযূন দুটোই এসেছে হ-ফ-য ধাতু থেকে, যার অর্থ পাহারা দেওয়া। প্রথমটির ব্যাখ্যায় ইবন কাসীর বলেন: তারা লজ্জাস্থানকে হারাম থেকে রক্ষা করে, আল্লাহ যা নিষেধ করেছেন তা করে না, আর আল্লাহ যাদের হালাল করেছেন তারা ছাড়া কারও কাছে যায় না। সীমার বিস্তারিত আলোচনা ২৩:৬-এর।"
+          },
+          {
+            "en": "On 23:9 Ibn Kathir says they persistently offer their prayers at their appointed times, and he brings a question that 'Abdullah ibn Mas'ud (RA) put to the Prophet ﷺ, recorded, he says, in the two Sahihs. It is a general narration about deeds, not one said about this verse. Set beside it, though, it shows where the guarding of 23:9 stands among the deeds Allah loves.",
+            "bn": "২৩:৯ প্রসঙ্গে ইবন কাসীর বলেন, তারা নির্ধারিত সময়ে নিয়মিত নামায আদায় করে। সঙ্গে তিনি আনেন নবী ﷺ-কে করা আবদুল্লাহ ইবন মাসউদের (রাঃ) একটি প্রশ্ন, যা তাঁর ভাষায় দুই সহীহ গ্রন্থে আছে। এটি আমল নিয়ে একটি সাধারণ বর্ণনা, এ আয়াত প্রসঙ্গে বলা নয়। তবু পাশাপাশি রাখলে বোঝা যায়, আল্লাহর প্রিয় আমলগুলোর মধ্যে ২৩:৯-এর হেফাজতের জায়গা কোথায়।"
+          },
+          {
+            "en": "Al-Bukhari's wording, from his Sahih (527): \"Narrated `Abdullah: I asked the Prophet (ﷺ) \"Which deed is the dearest to Allah?\" He replied, \"To offer the prayers at their early stated fixed times.\" I asked, \"What is the next (in goodness)?\" He replied, \"To be good and dutiful to your parents\" I again asked, \"What is the next (in goodness)?\" He replied, 'To participate in Jihad (religious fighting) in Allah's cause.\" `Abdullah added, \"I asked only that much and if I had asked more, the Prophet (ﷺ) would have told me more.\"\"",
+            "bn": "বুখারীর সহীহ গ্রন্থের ভাষ্য (৫২৭): আবদুল্লাহ বলেন, আমি নবী ﷺ-কে জিজ্ঞেস করলাম, কোন আমল আল্লাহর কাছে সবচেয়ে প্রিয়? তিনি বললেন: \"সময়মতো নামায।\" আমি বললাম, তারপর কোনটি? তিনি বললেন: \"তারপর পিতামাতার সঙ্গে সদ্ব্যবহার।\" আমি বললাম, তারপর কোনটি? তিনি বললেন: \"আল্লাহর পথে জিহাদ।\" আবদুল্লাহ বলেন, তিনি আমাকে এগুলোই বলেছেন, আরও জানতে চাইলে আরও বলতেন। (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Dwellings and Two Families",
+          "bn": "দুটি ঘর, দুটি পরিবার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, through Ibn Jurayj, carries Mujahid's explanation of this verse in a fuller form than the familiar one, and one clause in it is easy to pass over. The one among the people of the Garden inherits his own family and the family of another, and the dwelling of those who belong to the people of the Fire. So they have two dwellings in the Garden, and two families: fa-lahum manzilani fi l-jannati wa ahlani.",
+            "bn": "তাবারী ইবন জুরাইজের সূত্রে এ আয়াত নিয়ে মুজাহিদের ব্যাখ্যার আরও পূর্ণ রূপ আনেন। তার একটি অংশ সহজেই চোখ এড়িয়ে যায়। জান্নাতবাসীদের মধ্যে যে আছে, সে উত্তরাধিকার পায় নিজের পরিবারের, অন্যের পরিবারেরও, আর জাহান্নামবাসীদের ঘরের। ফলে জান্নাতে তাদের থাকে দুটি ঘর আর দুটি পরিবার: ফালাহুম মানযিলানি ফিল জান্নাতি ওয়া আহলানি।"
+          },
+          {
+            "en": "Ibn Jurayj then gives the same from Layth ibn Abi Sulaym, from Mujahid. These are Mujahid's own words of explanation, not a narration from the Prophet ﷺ, and he does not say more about who the second family is. Ibn Kathir, after quoting Mujahid, adds only that something similar is reported from Sa'id ibn Jubayr, and gives none of Sa'id's words. The article does not fill that silence in.",
+            "bn": "এরপর ইবন জুরাইজ লাইস ইবন আবী সুলাইমের সূত্রে মুজাহিদ থেকে একই কথা আনেন। এগুলো মুজাহিদের নিজের ব্যাখ্যা, নবী ﷺ থেকে বর্ণিত কোনো হাদীস নয়। দ্বিতীয় পরিবারটি কারা, সে বিষয়ে তিনি আর কিছু বলেন না। মুজাহিদের কথা উদ্ধৃত করার পর ইবন কাসীর শুধু যোগ করেন, সাঈদ ইবন জুবাইর থেকেও এমন কথা বর্ণিত আছে। সাঈদের নিজের শব্দ তিনি দেন না। এ প্রবন্ধও সেই নীরবতা নিজে থেকে ভরাট করবে না।"
+          },
+          {
+            "en": "Al-Baghawi adds a view he gives to some, without names: inheritance here means that their affair comes to rest in the Garden and they attain it, the way the affair of an estate comes to rest with the heir. It sits close to a reading al-Qurtubi also allows. On this view the word speaks less of whose place is taken than of where the believer's whole story finally settles.",
+            "bn": "বাগাভী নাম ছাড়া কয়েকজনের একটি মত আনেন: এখানে উত্তরাধিকার মানে তাদের ব্যাপারটা শেষে গিয়ে জান্নাতে থামে আর তারা তা লাভ করে, যেমন মীরাসের ব্যাপারটা শেষে গিয়ে থামে উত্তরাধিকারীর হাতে। কুরতুবীও এর কাছাকাছি একটি পাঠ মেনে নেন। এ মত অনুযায়ী শব্দটি কার জায়গা কে নিল সে কথা যতটা বলে, তার চেয়ে বেশি বলে মুমিনের গোটা জীবনকাহিনি শেষে কোথায় গিয়ে থিতু হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report Sworn Three Times",
+          "bn": "তিনবার কসম করানো বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir goes one step further. Having explained how the believers come by the share of others, he writes: rather, something more far-reaching than this, and cites Sahih Muslim, through Abu Burda from his father, Abu Musa (RA). The report concerns the Day of Resurrection, the forgiveness of Muslims, and the Jews and Christians in the Fire. Muslim records it (2767) in several wordings, and in one of them a narrator notes his own doubt over part of it.",
+            "bn": "ইবন কাসীর আরও এক ধাপ এগোন। মুমিনরা কীভাবে অন্যদের অংশ পায় তা বোঝানোর পর তিনি লেখেন: বরং এর চেয়েও বড় কথা আছে। তারপর তিনি সহীহ মুসলিম থেকে আবু বুরদার সূত্রে তাঁর পিতা আবু মূসার (রাঃ) একটি বর্ণনা আনেন। বর্ণনাটির বিষয় কিয়ামতের দিন, মুসলিমদের ক্ষমা, আর জাহান্নামে ইহুদি ও খ্রিস্টানদের কথা। মুসলিম একে (২৭৬৭) কয়েকটি ভাষ্যে এনেছেন। তার একটিতে একজন বর্ণনাকারী নিজেই জানিয়েছেন, এর একটি অংশ নিয়ে তাঁর সংশয় আছে।"
+          },
+          {
+            "en": "This article does not quote it. None of the commentaries read for this verse explains how it is to be understood, and a report on so grave a matter should not stand bare. One detail, though, Muslim records and Ibn Kathir keeps: 'Umar ibn 'Abd al-'Aziz made Abu Burda swear three times, by Allah besides whom there is no god, that his father had told it to him from the Messenger of Allah ﷺ, and he swore.",
+            "bn": "এ প্রবন্ধ বর্ণনাটি উদ্ধৃত করছে না। এ আয়াতের জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এর অর্থ কীভাবে বুঝতে হবে তা ব্যাখ্যা করেনি। আর এত গুরুতর বিষয়ের বর্ণনা ব্যাখ্যা ছাড়া একা দাঁড় করিয়ে রাখা উচিত নয়। তবে একটি খুঁটিনাটি মুসলিম লিপিবদ্ধ করেছেন, ইবন কাসীরও রেখেছেন। উমর ইবন আব্দুল আযীয আবু বুরদাকে তিনবার কসম করিয়েছিলেন, সেই আল্লাহর নামে যিনি ছাড়া কোনো ইলাহ নেই, যে তাঁর পিতা সত্যিই রাসূলুল্লাহ ﷺ থেকে এটি তাঁকে শুনিয়েছেন। তিনি কসম করেছিলেন।"
+          },
+          {
+            "en": "A ruler who heard a weighty report about the Unseen neither waved it away nor passed it on lightly; he made the narrator stand behind it under oath. And this needs saying plainly. These reports, and the verse they are brought under, describe what Allah does on the Day of Resurrection, which no one sees now. They license nothing against any Jew, Christian or other person or community alive today, and they hand no Muslim a guarantee: the heirs are named by a description that each has still to live up to.",
+            "bn": "অদৃশ্য জগৎ নিয়ে এমন ভারী বর্ণনা শুনে একজন শাসক তা উড়িয়েও দেননি, হালকাভাবে ছড়িয়েও দেননি। বর্ণনাকারীকে কসম খাইয়ে তার দায় নিতে বলেছেন। আর একটা কথা সোজাসুজি বলা দরকার। এসব বর্ণনা, আর যে আয়াতের অধীনে এগুলো আনা হয়েছে, বলছে কিয়ামতের দিন আল্লাহ কী করবেন, যা আজ কেউ দেখে না। আজকের কোনো জীবিত ইহুদি, খ্রিস্টান বা অন্য কোনো মানুষ ও সম্প্রদায়ের বিরুদ্ধে এগুলো কোনো কিছুর অনুমতি দেয় না। কোনো মুসলিমকেও নিশ্চয়তা দেয় না। উত্তরাধিকারীদের চেনানো হয়েছে একটি বর্ণনা দিয়ে, যার মাপে প্রত্যেককে এখনো পৌঁছাতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heirs Named Before the Estate",
+          "bn": "সম্পদের আগেই উত্তরাধিকারী"
+        },
+        "p": [
+          {
+            "en": "Look at how the list names its people. Each quality is given as a word for the one who does it: fa'ilun, hafizun, ra'un, and at the end a present-tense verb, yuhafizun. Al-warithun, the inheritors, is the same kind of word. The verse does not say they will be made heirs one day; it calls them heirs now, as a description of who they are, while at-Tabari's gloss keeps the receiving for the Day of Resurrection.",
+            "bn": "তালিকা তার মানুষদের কীভাবে নাম দেয়, খেয়াল করুন। প্রতিটি গুণ এসেছে কাজের কর্তাকে বোঝানো শব্দে: ফাইলূন, হাফিযূন, রাঊন, আর শেষে বর্তমান কালের ক্রিয়া ইউহাফিযূন। আল-ওয়ারিসূন, উত্তরাধিকারীরা, একই ধরনের শব্দ। আয়াত বলে না যে একদিন তাদের উত্তরাধিকারী বানানো হবে। তাদের এখনই উত্তরাধিকারী বলা হচ্ছে, তারা কেমন মানুষ তার বর্ণনা হিসেবে। আর তাবারীর ব্যাখ্যা প্রাপ্তিটা রেখে দেয় কিয়ামতের দিনের জন্য।"
+          },
+          {
+            "en": "So the reader is not told whether he is an heir. He is told what an heir looks like, and given nine verses to measure himself against. As-Sa'di's those described puts the weight on the description; al-Qurtubi's whoever acts opens it to anyone who acts. Neither hands out the title in advance. The verse leaves one question standing: when those is read aloud, would it reach me, and which line of the list would it have to pass over?",
+            "bn": "তাই পাঠককে বলা হয় না সে উত্তরাধিকারী কি না। বলা হয় উত্তরাধিকারী দেখতে কেমন, আর নিজেকে মেপে দেখার জন্য হাতে দেওয়া হয় নয়টি আয়াত। সা'দীর 'যাদের বর্ণনা দেওয়া হয়েছে' কথাটি ভার রাখে বর্ণনার উপর। কুরতুবীর 'যে আমল করে' কথাটি দরজা খুলে দেয় যে-ই আমল করে তার জন্য। কেউই আগেভাগে উপাধি বিলিয়ে দেন না। আয়াত একটি প্রশ্নই রেখে যায়: 'তারাই' শব্দটি পড়া হলে তা কি আমার কাছে পৌঁছাবে, আর তালিকার কোন লাইনে এসে আমাকে পাশ কাটিয়ে যাবে?"
+          },
+          {
+            "en": "The answer is not given in this life, and the verse does not ask the reader to guess it. It asks him to keep at the list: the prayer attended to, the empty word let pass, the zakah done, the body guarded, the trust returned, the promise kept, the prayer held to its time. The heirs in this verse are those whom the description still fits when their time in this world ends. What is opened to them then is with Allah.",
+            "bn": "এ জীবনে উত্তরটা জানানো হয় না, আর আয়াতও পাঠককে তা আন্দাজ করতে বলে না। বলে তালিকাটা আঁকড়ে থাকতে: মনোযোগী নামায, অনর্থক কথা এড়িয়ে যাওয়া, যাকাত আদায়, দেহের হেফাজত, আমানত ফিরিয়ে দেওয়া, ওয়াদা রক্ষা, সময়মতো নামায। এ আয়াতের উত্তরাধিকারী তারা, দুনিয়ার সময় ফুরোনোর মুহূর্তেও বর্ণনাটা যাদের সঙ্গে মিলে যায়। তখন তাদের জন্য কী খোলা হবে, তা আল্লাহর হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "23:11": {
     "sections": [
       {

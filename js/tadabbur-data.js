@@ -48893,6 +48893,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every rite was given so that Allah's name be mentioned over His provision. Say His name over what He gives you, submit to Him alone, and keep your heart low before Him.",
     "lessonBn": "প্রতিটি কুরবানীর নিয়ম দেওয়া হয়েছে যাতে আল্লাহর দেওয়া রিযকের উপর তাঁর নাম নেওয়া হয়। তিনি যা দেন তার উপর তাঁর নাম নিন, শুধু তাঁরই কাছে আত্মসমর্পণ করুন, আর তাঁর সামনে মনকে নত রাখুন।"
+  },
+  "23:10": {
+    "reflectionEn": "Three Arabic words close a long description: those are the inheritors. The word those reaches back over everything just listed: prayer held with humility, empty talk let pass, zakah given, desire kept within its bounds, trusts and promises kept, prayers guarded at their times. The verse names no tribe, family or school. It points at a description and calls whoever fits it an heir. Earlier in the same list, the same kind of sentence names the transgressors. One frame, two ends, and the deeds decide which one a person stands in. So the verse is less a certificate than a mirror. If those were said today, would it reach me? And which line of the list would it have to pass over?",
+    "reflectionBn": "তিনটি আরবি শব্দে একটা লম্বা বর্ণনার ইতি: তারাই উত্তরাধিকারী। 'তারাই' শব্দটি পেছনে ফিরে সবকিছু ছুঁয়ে যায়, যা এইমাত্র বলা হলো: বিনয়ে ভরা নামায, অনর্থক কথা এড়িয়ে চলা, যাকাত দেওয়া, কামনাকে সীমার ভেতরে রাখা, আমানত ও ওয়াদা রক্ষা, সময়মতো নামাযের হেফাজত। আয়াতটি কোনো গোত্র, পরিবার বা দলের নাম নেয় না। একটা বর্ণনার দিকে ইশারা করে, আর যে সে বর্ণনায় মেলে, তাকেই উত্তরাধিকারী বলে। এই তালিকাতেই আগে একই ধাঁচের বাক্য সীমালঙ্ঘনকারীদের চিনিয়ে দিয়েছে। গড়ন একটাই, পরিণাম দুটি, আর মানুষ কোনটিতে গিয়ে দাঁড়াবে তা ঠিক করে তার আমল। তাই আয়াতটি সনদপত্র নয়, আয়না। আজ যদি 'তারাই' বলা হতো, ইশারাটা কি আমার কাছে পৌঁছাত? তালিকার কোন লাইনে এসে সেটা আমাকে পাশ কাটিয়ে যেত?",
+    "pointsEn": [
+      "Reading 23:1 to 23:9 slowly, which qualities would the word those find in me today, and which would it have to skip?",
+      "Do I hold my prayers to their times, or fit them into whatever gaps the day leaves?",
+      "Is there something in my wealth, or in my self, that the word zakah is still asking me to clean?",
+      "When I think of the Garden, do I think of it as owed to my name or my family, or as promised to a description I have still to grow into?",
+      "The same kind of sentence that names the heirs names the transgressors in 23:7. Which of the two am I moving towards this week?"
+    ],
+    "pointsBn": [
+      "২৩:১ থেকে ২৩:৯ ধীরে পড়লে 'তারাই' শব্দটি আজ আমার মধ্যে কোন কোন গুণ খুঁজে পাবে, আর কোনগুলো ডিঙিয়ে যেতে হবে?",
+      "আমি কি নামাযকে তার সময়ে বেঁধে রাখি, নাকি দিনের ফাঁকফোকরে যেখানে জায়গা মেলে সেখানে গুঁজে দিই?",
+      "আমার সম্পদে বা আমার নিজের ভেতরে এমন কিছু কি আছে, যা পরিষ্কার করতে যাকাত শব্দটি এখনো তাগাদা দিচ্ছে?",
+      "জান্নাতের কথা ভাবলে আমি কি একে আমার নাম বা বংশের পাওনা মনে করি, নাকি এমন এক বর্ণনার প্রতিশ্রুতি, যার মাপে আমাকে এখনো বেড়ে উঠতে হবে?",
+      "যে ধাঁচের বাক্য উত্তরাধিকারীদের নাম ঘোষণা করে, ২৩:৭-এ সেই ধাঁচেই সীমালঙ্ঘনকারীদের কথা এসেছে। এ সপ্তাহে আমি কোন দিকে এগোচ্ছি?"
+    ],
+    "lessonEn": "The word those points back to a description, not a name. Keep to the qualities of 23:1-9 until the end, and leave the inheritance with Allah.",
+    "lessonBn": "'তারাই' শব্দটি ইশারা করে একটি বর্ণনার দিকে, কোনো নামের দিকে নয়। শেষ পর্যন্ত ২৩:১ থেকে ২৩:৯-এর গুণগুলো আঁকড়ে থাকুন, আর উত্তরাধিকারের ফয়সালা আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 
