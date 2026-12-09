@@ -6751,6 +6751,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:94": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Ways Divided",
+          "bn": "পথ ভাগ হওয়ার পর"
+        },
+        "p": [
+          {
+            "en": "Fa-man ya'mal mina s-salihati wa huwa mu'minun fa-la kufrana li-sa'yihi wa inna lahu katibun: so whoever does righteous deeds while he is a believer, there will be no denial of his effort, and We are recording it for him. The verse has twelve Arabic words and opens with fa, so it follows on from something. That something is 21:92 and 21:93: the one religion of all the prophets, the people who cut their affair into pieces among themselves, and the closing line that all of them are returning to Us.",
+            "bn": "ফামাই ইয়া'মাল মিনাস সালিহাতি ওয়া হুয়া মু'মিনুন ফালা কুফরানা লিসা'য়িহি ওয়া ইন্না লাহু কাতিবূন: কাজেই যে মু'মিন অবস্থায় সৎকাজ করে, তার চেষ্টাকে অস্বীকার করা হবে না, আর আমি তা তার জন্য লিখে রাখছি। আয়াতে আরবি শব্দ বারোটি। শুরু 'ফা' দিয়ে, অর্থাৎ আগের কোনো কথার ধারাবাহিকতায় এর আসা। সেই আগের কথা ২১:৯২ ও ২১:৯৩ আয়াতে। সেখানে আছে সব নবীর একই দ্বীনের কথা, তারপর মানুষ কীভাবে নিজেদের মধ্যে সেই দ্বীনকে টুকরো টুকরো করে ফেলেছে, আর শেষ বাক্য: সবাই আমার কাছেই ফিরে আসছে।"
+          },
+          {
+            "en": "As-Sa'di reads this verse as the unpacking of that return. Having said that all will come back, Allah then set out their requital in detail, he writes, both by what is stated and by what is implied. At-Tabari makes the link through the subject of the sentence. His paraphrase begins: whoever of these who split up in their religion does the righteous deed that Allah commanded him. On his reading the person this verse describes is one of the very people of 21:93, not someone standing outside the quarrel.",
+            "bn": "সা'দী আয়াতটিকে দেখেন সেই ফিরে আসার খোলাসা হিসেবে। সবাই ফিরবে, এ কথা বলার পর আল্লাহ তাদের প্রতিদানের বিস্তারিত দিলেন। সা'দীর ভাষায়, কিছু কথা স্পষ্ট শব্দে, কিছু তার অন্তর্নিহিত ইঙ্গিতে। তাবারী যোগসূত্রটা ধরেন বাক্যের কর্তা দিয়ে। তাঁর ব্যাখ্যা শুরু হয় এভাবে: দ্বীনে যারা বিভক্ত হয়ে গেছে, তাদের মধ্যে যে আল্লাহর আদেশমতো সৎকাজ করে। তাঁর পাঠে এ আয়াতের মানুষটি ২১:৯৩ আয়াতের সেই লোকদেরই একজন, বিবাদের বাইরে দাঁড়ানো কেউ নয়।"
+          },
+          {
+            "en": "Ibn Kathir's abridged English glosses all will return as the Day of Resurrection, when each person is requited by his deeds, rewarded if they were good and punished if they were evil. His Arabic opens this verse with the words: for this reason He said. Ma'arif al-Qur'an, commenting on 21:92 to 21:94 together, steps further back. The surah so far has told the prophets' stories, it says, and the basic beliefs, the oneness of God, prophethood and the Day of Resurrection, are common to all the prophets and the foundation of their call.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ 'সবাই ফিরবে' কথাটির ব্যাখ্যা দেয় কিয়ামতের দিন দিয়ে। সেদিন প্রত্যেককে তার আমল অনুযায়ী প্রতিদান দেওয়া হবে। আমল ভালো হলে পুরস্কার, মন্দ হলে শাস্তি। তাঁর আরবি তাফসীর এ আয়াত শুরু করে এই কথায়: এ কারণেই তিনি বললেন। মাআরিফুল কুরআন ২১:৯২ থেকে ২১:৯৪ পর্যন্ত একসঙ্গে আলোচনা করে, আর আরও বড় পরিসরে তাকায়। এ পর্যন্ত সূরাটি নবীদের কাহিনি বলেছে। আর মৌলিক আকীদাগুলো, অর্থাৎ আল্লাহর একত্ব, নবুওয়াত ও কিয়ামত, সব নবীর মধ্যে এক, তাঁদের দাওয়াতের ভিত্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Share of the Good",
+          "bn": "নেক আমলের একটি অংশ"
+        },
+        "p": [
+          {
+            "en": "Mina s-salihat: of the righteous deeds. Al-Qurtubi stops on the small word min. It is partitive here, he says, and not the min that names a whole kind, because no one under obligation has the ability to perform every act of obedience, the obligatory and the voluntary alike. So the meaning is: whoever does something of the acts of obedience, obligatory or voluntary, while he holds to Allah's oneness and is a Muslim. On that reading the verse does not demand the whole catalogue of good before it promises anything.",
+            "bn": "মিনাস সালিহাত: সৎকাজগুলোর মধ্য থেকে। কুরতুবী থামেন ছোট্ট শব্দ 'মিন'-এর উপর। তাঁর মতে এখানে এটি অংশ বোঝায়, পুরো জাত বোঝায় না। কারণ শরীয়তের দায়িত্বপ্রাপ্ত কোনো মানুষের পক্ষে ফরয-নফল মিলিয়ে সব ইবাদত পালন করা সম্ভব নয়। তাই অর্থ দাঁড়ায়: যে তাওহীদে বিশ্বাসী মুসলিম হয়ে ফরয বা নফল ইবাদতের কিছু অংশ পালন করে। এই পাঠ অনুযায়ী অঙ্গীকার দেওয়ার আগে আয়াত সব রকম নেক আমলের পুরো তালিকা দাবি করে না।"
+          },
+          {
+            "en": "Al-Muyassar reaches a similar sense by a plainer road. Its paraphrase speaks of the one who holds fast to faith in Allah and His messengers and does what he is able of righteous deeds, in obedience to Allah and as worship of Him. What he is able: the measure is set by the person's capacity. Neither commentator turns this into a reason to do little. The verb is still ya'mal, he does, and both writers speak of real deeds done, only not of every deed there is.",
+            "bn": "মুয়াসসার আরও সহজ পথে প্রায় একই অর্থে পৌঁছায়। তার ব্যাখ্যায় আছে সেই মানুষের কথা, যে আল্লাহ ও তাঁর রাসূলদের প্রতি ঈমান আঁকড়ে থাকে, আর আল্লাহর আনুগত্যে ও তাঁর ইবাদত হিসেবে যতটুকু পারে নেক আমল করে। 'যতটুকু পারে', মানে মাপকাঠি মানুষের নিজের সামর্থ্য। তবে কম করার অজুহাত হিসেবে কেউই একে দাঁড় করান না। ক্রিয়াটা তো 'ইয়া'মাল', অর্থাৎ সে করে। দুজনেই বাস্তবে করা আমলের কথা বলেন, শুধু দুনিয়ার সব আমলের কথা বলেন না।"
+          },
+          {
+            "en": "What counts as righteous? As-Sa'di defines as-salihat as the deeds that the messengers laid down as law and that the revealed books urged. At-Tabari's paraphrase says much the same in his own terms: the one who does the righteous deed that Allah commanded him and obeys Him in what He commands and forbids. In both, the standard comes from revelation rather than from a person's private sense of what is good, and the deed is measured against what Allah asked, not against what impressed the people watching.",
+            "bn": "সৎকাজ বলতে কী বোঝায়? সা'দীর সংজ্ঞায় 'সালিহাত' সেই আমল, যা রাসূলগণ শরীয়ত হিসেবে দিয়ে গেছেন আর আসমানি কিতাবগুলো যার প্রতি উৎসাহ দিয়েছে। তাবারীর ব্যাখ্যাও নিজের ভাষায় প্রায় একই কথা বলে: আল্লাহ যে সৎকাজের আদেশ দিয়েছেন তা করা, আর তাঁর আদেশ-নিষেধে তাঁর আনুগত্য করা। দুজনের কাছেই মাপকাঠি আসে ওহী থেকে, কারও নিজস্ব ভালো লাগা থেকে নয়। আমল মাপা হয় আল্লাহ যা চেয়েছেন তা দিয়ে, দর্শকদের মুগ্ধ করল কি না তা দিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glossing the Word Believer",
+          "bn": "মু'মিন শব্দের নানা ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Wa huwa mu'min: while he is a believer. The clause describes the doer at the moment of doing, and the commentators fill it in differently. At-Tabari gives the fullest description: he affirms the oneness of Allah, believes in His promise and His threat, and disowns all rivals and gods. Ibn Kathir puts it in the language of the heart: his heart affirms, and he did a righteous deed. Al-Qurtubi's own gloss is short: a monotheist, a Muslim.",
+            "bn": "ওয়া হুয়া মু'মিন: এমন অবস্থায় যে সে মু'মিন। বাক্যাংশটি আমল করার মুহূর্তে আমলকারীর অবস্থা জানায়। তাফসীরকারেরা এর ব্যাখ্যা দেন ভিন্ন ভিন্ন শব্দে। সবচেয়ে বিস্তারিত বিবরণ তাবারীর: সে আল্লাহর একত্ব স্বীকার করে, তাঁর পুরস্কারের প্রতিশ্রুতি ও শাস্তির সতর্কবাণী সত্য বলে মানে, আর সব শরিক ও উপাস্য থেকে নিজেকে মুক্ত ঘোষণা করে। ইবন কাসীর কথাটা বলেন অন্তরের ভাষায়: তার অন্তর সত্য বলে মেনে নেয়, আর সে নেক আমল করে। কুরতুবীর নিজের ব্যাখ্যা সংক্ষিপ্ত: তাওহীদে বিশ্বাসী একজন মুসলিম।"
+          },
+          {
+            "en": "Al-Qurtubi then adds a report from Ibn Abbas (RA): believing in Muhammad ﷺ. As-Sa'di widens the object of faith to Allah, His messengers and what they brought, and al-Muyassar speaks of holding fast to faith in Allah and His messengers. Set side by side, these wordings do not contradict one another. One stresses rejecting rivals, one the heart, one the final Messenger, and two the whole line of messengers whose stories fill this surah.",
+            "bn": "এরপর কুরতুবী ইবন আব্বাস (রাঃ)-এর একটি বক্তব্য আনেন: মুহাম্মাদ ﷺ-কে সত্য বলে বিশ্বাস করা। সা'দী ঈমানের পরিসর বাড়িয়ে বলেন আল্লাহ, তাঁর রাসূলগণ ও তাঁরা যা নিয়ে এসেছেন, সবকিছুর প্রতি ঈমান। মুয়াসসার বলে আল্লাহ ও তাঁর রাসূলদের প্রতি ঈমান আঁকড়ে থাকার কথা। বিবরণগুলো পাশাপাশি রাখলে কোনোটির সঙ্গে কোনোটির বিরোধ দেখা যায় না। একটির জোর শরিক বর্জনে, একটির অন্তরে, একটির শেষ রাসূল ﷺ-এর উপর। আর দুটির জোর রাসূলদের পুরো ধারার উপর, যাঁদের কাহিনিতে এ সূরা ভরা।"
+          },
+          {
+            "en": "As-Sa'di also draws out what the verse implies without saying. Whoever does not do righteous deeds, or does them while he is not a believer, is deprived, a loser in his religion and in his worldly life. Theologians have long argued over how faith and deeds stand to each other; the commentaries fetched for this verse do not use it for that argument, and this article does not either. Nor does the sentence license anyone to pronounce on a living person's deeds: the account it describes is Allah's alone.",
+            "bn": "আয়াত যা মুখে বলেনি অথচ ইঙ্গিত দিয়েছে, সা'দী তাও বের করে আনেন। যে সৎকাজ করে না, কিংবা করে কিন্তু মু'মিন নয়, সে বঞ্চিত। তার দ্বীন ও দুনিয়া দুটোতেই সে ক্ষতিগ্রস্ত। ঈমান ও আমলের সম্পর্ক নিয়ে আলেমদের মধ্যে দীর্ঘ বিতর্ক আছে। এ আয়াতের যেসব তাফসীর আমরা পড়েছি, সেগুলো আয়াতটিকে ওই বিতর্কে টেনে নেয় না, এ লেখাও নেবে না। জীবিত কোনো মানুষের আমল নিয়ে রায় দেওয়ার অনুমতিও এ বাক্য কাউকে দেয় না। যে হিসাবের কথা এখানে, তা শুধুই আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kufran, a Favour Unacknowledged",
+          "bn": "কুফরান: উপকার না মানা"
+        },
+        "p": [
+          {
+            "en": "Fa-la kufrana li-sa'yihi: there will be no kufran for his effort. The noun chosen is not the everyday word for loss or waste. At-Tabari explains it as a verbal noun from the common saying kafartu fulanan ni'matahu, I denied so-and-so his favour, with the forms akfuruhu kufran wa kufranan. In that ordinary use the word is about a favour received and then left unacknowledged, the conduct of a person who benefits from another and behaves as if nothing had been given.",
+            "bn": "ফালা কুফরানা লিসা'য়িহি: তার চেষ্টার বেলায় কোনো কুফরান হবে না। এখানে বেছে নেওয়া শব্দটা ক্ষতি বা অপচয়ের সাধারণ শব্দ নয়। তাবারী বলেন, এটি মাসদার, এসেছে আরবদের প্রচলিত কথা 'কাফারতু ফুলানান নি'মাতাহু' থেকে, অর্থাৎ আমি অমুকের উপকার অস্বীকার করলাম। রূপগুলোও তিনি দেন: আকফুরুহু কুফরান ওয়া কুফরানান। সাধারণ ব্যবহারে শব্দটা এমন উপকারের কথা বলে, যা পাওয়ার পর স্বীকার করা হয়নি। কেউ অন্যের কাছ থেকে উপকার পেয়েও এমন আচরণ করে, যেন কিছুই পায়নি।"
+          },
+          {
+            "en": "He supports the reading with a line of poetry: min an-nasi nasun ma tanamu khududuhum, wa khaddi, wa la kufrana lillahi, na'imu. Among people are people whose cheeks do not sleep, while my cheek, and no ingratitude to Allah, sleeps (our translation). The aside in the middle uses the same two words as the verse, la kufrana, and uses them for a man acknowledging a blessing he has been given. At-Tabari offers the line as linguistic evidence for the noun, and the article claims nothing more from it.",
+            "bn": "এ ব্যাখ্যার পক্ষে তিনি একটি কবিতার চরণ আনেন: মিনান নাসি নাসুন মা তানামু খুদূদুহুম, ওয়া খাদ্দী, ওয়া লা কুফরানা লিল্লাহি, নাইমু। মানুষের মধ্যে এমন লোক আছে যাদের গাল ঘুমায় না, আর আমার গাল, আল্লাহর প্রতি কোনো অকৃতজ্ঞতা নয়, ঘুমিয়ে থাকে (আমাদের অনুবাদ)। মাঝখানের কথাটিতে আয়াতের সেই দুটি শব্দই আছে, 'লা কুফরানা'। কবি তা বলছেন নিজের পাওয়া এক নিয়ামতের স্বীকৃতি দিতে গিয়ে। তাবারী চরণটি আনেন শব্দটির ভাষাগত প্রমাণ হিসেবে। এ লেখাও এর বেশি কিছু দাবি করে না।"
+          },
+          {
+            "en": "Al-Qurtubi sets out both senses of the root. Kufr is the opposite of iman, faith, and kufr is also the denial of a favour, the opposite of shukr, thanks; he gives the forms kafarahu kufuran wa kufranan. He then notes that in the harf of Ibn Mas'ud (RA) the phrase reads fa-la kufra li-sa'yihi. That is a variant wording reported from a Companion, and it is mentioned here only as such; the text recited is fa-la kufrana, and al-Qurtubi's own list shows both nouns belong to the same verb.",
+            "bn": "কুরতুবী ধাতুটির দুটি অর্থই তুলে ধরেন। কুফর ঈমানের বিপরীত, আবার কুফর মানে উপকার অস্বীকার করাও, যা শুকর বা কৃতজ্ঞতার বিপরীত। রূপ হিসেবে তিনি দেন: কাফারাহু কুফূরান ওয়া কুফরানান। এরপর তিনি জানান, ইবন মাসঊদ (রাঃ)-এর হারফে বাক্যটি এসেছে 'ফালা কুফরা লিসা'য়িহি' রূপে। এটি একজন সাহাবী থেকে বর্ণিত ভিন্ন শব্দরূপ, আর এখানে শুধু সেভাবেই উল্লেখ করা হলো। তিলাওয়াত করা হয় 'ফালা কুফরানা'। কুরতুবীর নিজের দেওয়া রূপগুলো থেকেই দেখা যায়, দুটি শব্দই একই ক্রিয়ার মাসদার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Effort That Meets Thanks",
+          "bn": "চেষ্টার জবাবে কদর"
+        },
+        "p": [
+          {
+            "en": "If kufran is the failure to acknowledge, its negation points to the opposite, and at-Tabari says so directly. Allah thanks the deed that the person did for Him, obeying Him and believing in Him, and rewards him in the Hereafter with the reward He promised to those who obey Him. He does not deny it, at-Tabari continues, and so does not deprive him of the reward for his righteous deed. Al-Baghawi compresses the same thought: his effort is not denied and not nullified; it is thanked and rewarded.",
+            "bn": "কুফরান যদি হয় স্বীকৃতি না দেওয়া, তবে তার নাকচ উল্টো দিকটাই দেখায়। তাবারী কথাটা সরাসরি বলেন। বান্দা আল্লাহর জন্য, তাঁর আনুগত্য করে ও তাঁর প্রতি ঈমান রেখে যে আমল করেছে, আল্লাহ সেই আমলের কদর করেন। আর আখিরাতে তাকে সেই প্রতিদান দেন, যার ওয়াদা তিনি তাঁর অনুগতদের দিয়েছেন। তাবারী আরও বলেন, তিনি তা অস্বীকার করেন না, তাই নেক আমলের প্রতিদান থেকে তাকে বঞ্চিতও করেন না। বাগাভী একই কথা সংক্ষেপে বলেন: তার চেষ্টা অস্বীকার করা হবে না, বাতিলও হবে না। বরং তার কদর হবে, প্রতিদান মিলবে।"
+          },
+          {
+            "en": "What does it mean for Allah to thank? Al-Baghawi records, under the words it is said, that thanks from Allah means recompense. Ibn Kathir makes the same move through another verse. He sets this phrase beside 18:30, inna la nudi'u ajra man ahsana 'amala, We do not let the reward of one who did well be lost. He glosses sa'y as the person's deed, and says it is not denied but thanked, so that he is not wronged by even the weight of a speck.",
+            "bn": "আল্লাহর কৃতজ্ঞতা বা কদর বলতে কী বোঝায়? বাগাভী 'বলা হয়' কথাটি দিয়ে একটি মত উল্লেখ করেন: আল্লাহর পক্ষ থেকে শুকর মানে প্রতিদান দেওয়া। ইবন কাসীর একই কথায় পৌঁছান আরেকটি আয়াতের মাধ্যমে। তিনি এ বাক্যকে মিলিয়ে দেখান ১৮:৩০ আয়াতের সঙ্গে: ইন্না লা নুদীউ আজরা মান আহসানা আমালা, যে ভালোভাবে আমল করেছে আমি তার প্রতিদান নষ্ট করি না। তাঁর ব্যাখ্যায় 'সা'য়' মানে মানুষের আমল। সেই আমল অস্বীকার করা হবে না, বরং কদর করা হবে। এক কণা পরিমাণও তার উপর জুলুম হবে না।"
+          },
+          {
+            "en": "Al-Qurtubi gives the plainest gloss: no denial for his deed, meaning its recompense is not lost and not covered over. As-Sa'di and al-Muyassar then carry the line one step further. We do not let his effort be lost or nullify it, as-Sa'di writes; rather We multiply it for him many times over. Al-Muyassar says nearly the same of all of it: Allah does not waste it or nullify it but multiplies all of it many times. Read together, the commentators move from not denied, to thanked, to rewarded, to multiplied.",
+            "bn": "সবচেয়ে সাদামাটা ব্যাখ্যা কুরতুবীর: তার আমলের কোনো অস্বীকার নেই, অর্থাৎ তার প্রতিদান নষ্ট হবে না, ঢাকা পড়েও থাকবে না। সা'দী ও মুয়াসসার কথাটাকে আরও এক ধাপ এগিয়ে নেন। সা'দী লেখেন, আমি তার চেষ্টা নষ্ট করি না, বাতিলও করি না, বরং তার জন্য তা বহু গুণ বাড়িয়ে দিই। মুয়াসসারও প্রায় একই কথা বলে পুরো আমল সম্পর্কে: আল্লাহ তা নষ্ট করেন না, বাতিল করেন না, বরং সবটাই বহু গুণ বাড়িয়ে দেন। সব একসঙ্গে পড়লে তাফসীরকারদের কথা এগোয় এক ধারায়: অস্বীকার নয়, কদর, প্রতিদান, তারপর বহু গুণ বৃদ্ধি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Written Down, Small and Great",
+          "bn": "ছোট-বড় সবই লিখে রাখা"
+        },
+        "p": [
+          {
+            "en": "Wa inna lahu katibun: and indeed We are writing it for him. At-Tabari paraphrases: We write down all of his righteous deeds and leave none of them out, so that We may repay him for the small and the great of it, the little and the much. Ibn Kathir says that all of his deed is written, and nothing of it is lost to him. Al-Qurtubi and al-Baghawi use the same short gloss in nearly the same words: for his deed We are guardians, hafizun, keeping it safe.",
+            "bn": "ওয়া ইন্না লাহু কাতিবূন: আর নিশ্চয়ই আমি তা তার জন্য লিখে রাখছি। তাবারীর ব্যাখ্যা: আমি তার সব নেক আমল লিখে রাখি, একটিও বাদ দিই না, যাতে তার ছোট-বড়, কম-বেশি সব আমলের প্রতিদান দিতে পারি। ইবন কাসীর বলেন, তার সব আমল লেখা হয়, তার কিছুই হারিয়ে যায় না। কুরতুবী ও বাগাভী প্রায় হুবহু একই সংক্ষিপ্ত ব্যাখ্যা দেন: তার আমলের জন্য আমি 'হাফিযূন', অর্থাৎ সংরক্ষণকারী, তা নিরাপদে রাখি।"
+          },
+          {
+            "en": "As-Sa'di names where the record is kept: it is established in the Preserved Tablet, and in the scrolls that are with the guardian angels. The translation printed with the verse adds in brackets that We here means Our angels, which sits close to the second half of his gloss. Al-Muyassar looks to the end of the record rather than its place: the person will find what he did in his book on the day he is raised after his death. Writing, in these readings, is for keeping, and for returning to its owner.",
+            "bn": "রেকর্ডটা কোথায় রাখা হয়, সা'দী তা বলে দেন: লাওহে মাহফূযে তা সংরক্ষিত, আর হেফাজতকারী ফেরেশতাদের কাছে থাকা খাতায়ও। আয়াতের সঙ্গে ছাপা ইংরেজি অনুবাদ বন্ধনীতে যোগ করেছে যে 'আমি' মানে এখানে 'আমার ফেরেশতারা'। এ কথা সা'দীর ব্যাখ্যার দ্বিতীয় অংশের কাছাকাছি। মুয়াসসার জায়গার চেয়ে রেকর্ডের পরিণতির দিকে তাকায়: মৃত্যুর পর যেদিন তাকে ওঠানো হবে, সেদিন সে নিজের আমলনামায় তার সব কাজ পাবে। এসব ব্যাখ্যায় লিখে রাখার উদ্দেশ্য সংরক্ষণ, আর শেষে মালিকের হাতে তা ফিরিয়ে দেওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi adds a parallel from 3:195, where Allah answers those who called on Him: I do not let the deed of any worker among you be lost, male or female. All of that, he concludes, is preserved so that it may be repaid. The article cites the parallel as he gives it and builds nothing further on it. Within this verse, the condition named is faith, and what is promised safekeeping is sa'y, effort, which Ibn Kathir glosses simply as the person's deed, his 'amal.",
+            "bn": "কুরতুবী একটি সমান্তরাল আয়াত আনেন, ৩:১৯৫, যেখানে আল্লাহ তাঁকে ডাকা মানুষদের জবাব দেন: তোমাদের কোনো আমলকারীর আমল আমি নষ্ট করি না, পুরুষ হোক বা নারী। তাঁর উপসংহার: এর সবকিছুই সংরক্ষিত, যাতে তার প্রতিদান দেওয়া যায়। কুরতুবী যেভাবে আয়াতটি এনেছেন, এ লেখা সেভাবেই উল্লেখ করল, এর উপর আর কিছু দাঁড় করাল না। আমাদের আয়াতে উল্লিখিত শর্ত হলো ঈমান। আর যা সংরক্ষণের অঙ্গীকার পেল, তা 'সা'য়', অর্থাৎ চেষ্টা। ইবন কাসীর এর সোজা ব্যাখ্যা দেন: মানুষের আমল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Among Warnings",
+          "bn": "সতর্কবাণীর মাঝে এক অঙ্গীকার"
+        },
+        "p": [
+          {
+            "en": "No commentary fetched for this verse attaches a hadith or an occasion of revelation to it, so the article quotes none. What they bring is the Qur'an itself, 18:30 and 3:195, cited above. The neighbours carry the rest of the scene. The next verse, 21:95, turns to towns that were destroyed, and 21:97 and 21:100, treated on their own pages, describe the disbelievers' horror and the Fire. Set among those warnings, this verse is where the returning believer is described.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস বা শানে নুযূল যুক্ত করেনি। তাই এ লেখাও কোনোটি উদ্ধৃত করেনি। তাফসীরকারেরা এনেছেন কুরআনেরই আয়াত, ১৮:৩০ ও ৩:১৯৫, যা উপরে উল্লেখ করা হয়েছে। বাকি দৃশ্যটা পাশের আয়াতগুলোর। পরের আয়াত ২১:৯৫ ধ্বংস হয়ে যাওয়া জনপদের কথা বলে। ২১:৯৭ ও ২১:১০০, যাদের আলোচনা আলাদা পাতায় আছে, কাফিরদের আতঙ্ক আর জাহান্নামের ছবি আঁকে। এসব সতর্কবাণীর মাঝখানে এই আয়াতই বলে ফিরে আসা মু'মিনের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Effort Nobody Else Noticed",
+          "bn": "যে চেষ্টা কারও চোখে পড়েনি"
+        },
+        "p": [
+          {
+            "en": "Most effort in a life goes unacknowledged by people. The night prayer, the patience at home, the quiet help that no one mentions again. This verse answers that silence with a word of acknowledgement. Whatever share of good a believer manages, the commentators say, is not denied, not lost and not covered over. It is thanked, written down and returned to its owner.",
+            "bn": "জীবনের বেশির ভাগ চেষ্টার স্বীকৃতি মানুষ দেয় না। রাতের নামাজ, ঘরের ভেতরের সবর, চুপচাপ করা সাহায্য, যার কথা পরে আর কেউ তোলে না। এই নীরবতার জবাবে আয়াতটি স্বীকৃতির কথা শোনায়। তাফসীরকারেরা বলেন, মু'মিন যতটুকু ভালো কাজ করতে পারে, তা অস্বীকার করা হয় না, হারায় না, ঢাকাও পড়ে না। বরং তার কদর হয়, তা লেখা থাকে, আর শেষে মালিকের হাতেই ফিরে আসে।"
+          },
+          {
+            "en": "So the verse asks two things of a reader. First, keep the faith alive behind the deeds, since that is the condition it names. Second, do the share of good that is within reach, without waiting to manage all of it. The record, at-Tabari says, keeps the small with the great, and He who keeps it is not ungrateful.",
+            "bn": "তাই আয়াতটি পাঠকের কাছে দুটি জিনিস চায়। প্রথমত, আমলের পেছনে ঈমানকে জীবন্ত রাখা, কারণ আয়াত এই শর্তটাই দিয়েছে। দ্বিতীয়ত, পুরোটা পারার অপেক্ষায় না থেকে নাগালের মধ্যে যতটুকু ভালো কাজ আছে, তা করে ফেলা। তাবারী বলেন, আমলনামায় ছোট আমলও বড় আমলের সঙ্গে লেখা থাকে। আর যিনি তা লিখে রাখেন, তিনি কখনো অকৃতজ্ঞ নন।"
+          }
+        ]
+      }
+    ]
+  },
   "21:96": {
     "sections": [
       {

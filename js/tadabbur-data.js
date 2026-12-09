@@ -48733,6 +48733,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Patience is not only enduring hardship; it is keeping what you took on, obeying and refraining, even on tired days that no one sees.",
     "lessonBn": "সবর কেবল কষ্ট সহ্য করা নয়; যা কাঁধে নিয়েছেন তা রক্ষা করা, আনুগত্য করা আর বিরত থাকা, এমনকি সেই ক্লান্ত দিনেও যা কেউ দেখে না।"
+  },
+  "21:94": {
+    "reflectionEn": "The verses before this one say that people cut their single religion into pieces, and that all of them will come back to Allah. This verse says what happens to one of them when he arrives. If he did righteous deeds while he believed, his effort will meet no kufran. That is the word for ingratitude, for a favour left unacknowledged. So the promise is more than not losing the deed: it is that the deed will be noticed, valued and written down. I think of the work no one thanked: a prayer in the dark, patience at home, help given quietly and forgotten. Am I still waiting for people to notice, when the One who records it all never misses a line?",
+    "reflectionBn": "আগের আয়াতগুলো বলে, মানুষ তাদের একটিমাত্র দ্বীনকে টুকরো টুকরো করে ফেলেছে, আর তারা সবাই আল্লাহর কাছেই ফিরবে। এ আয়াত জানায়, ফিরে আসা সেই মানুষদের একজনের কী হবে। ঈমান রেখে যে সৎকাজ করেছে, তার চেষ্টার বেলায় কোনো 'কুফরান' হবে না। শব্দটা অকৃতজ্ঞতার, উপকার পেয়ে তা না মানার। তাই অঙ্গীকারটা শুধু আমল হারিয়ে না যাওয়ার নয়। আমলটা চোখে পড়বে, তার কদর হবে, আর তা লিখে রাখা হবে। আমার মনে পড়ে সেই কাজগুলোর কথা, যার জন্য কেউ ধন্যবাদ দেয়নি: অন্ধকারে পড়া নামাজ, ঘরের ভেতরের সবর, চুপচাপ করা সাহায্য, যা সবাই ভুলে গেছে। যিনি সব লিখে রাখেন, একটা লাইনও যাঁর চোখ এড়ায় না, তিনি থাকতে আমি কি এখনো মানুষের নজরে পড়ার অপেক্ষায় বসে আছি?",
+    "pointsEn": [
+      "Which good deed do I keep postponing because I cannot do all of it, when doing some of it is what the verse names?",
+      "What effort of mine went unthanked this month, and did it make me slow down or give up?",
+      "Is the faith behind my deeds alive in my heart, or have the deeds become habits that run on without it?",
+      "If every small and great deed of mine is being written, what would I want added to the page before tonight?",
+      "Whose effort around me have I failed to acknowledge, and how can I thank them this week?"
+    ],
+    "pointsBn": [
+      "পুরোটা পারব না বলে কোন ভালো কাজটা আমি বারবার পিছিয়ে দিচ্ছি, অথচ আয়াত তো সৎকাজের কিছু অংশ করার কথাই বলছে?",
+      "এ মাসে আমার কোন চেষ্টার জন্য কেউ ধন্যবাদ দেয়নি? তাতে কি আমি ঢিলে হয়ে গেছি, নাকি হাল ছেড়ে দিয়েছি?",
+      "আমার আমলের পেছনের ঈমান কি অন্তরে জীবন্ত আছে, নাকি আমলগুলো অভ্যাস হয়ে গেছে, ঈমান ছাড়াই চলছে?",
+      "আমার ছোট-বড় সব আমল যদি লেখা হতে থাকে, আজ রাতের আগে ওই পাতায় আমি কী যোগ করতে চাই?",
+      "আশপাশের কার চেষ্টাকে আমি স্বীকৃতি দিইনি, আর এ সপ্তাহে কীভাবে তাকে ধন্যবাদ জানাতে পারি?"
+    ],
+    "lessonEn": "Do the good you can, with faith, even when no one notices; Allah leaves no believer's effort unacknowledged, and every deed is written down.",
+    "lessonBn": "ঈমান রেখে যতটুকু ভালো কাজ পারেন করুন, কেউ খেয়াল না করলেও। মু'মিনের কোনো চেষ্টাকে আল্লাহ অস্বীকার করেন না, আর প্রতিটি আমল লিখে রাখা হয়।"
   }
 };
 
