@@ -14687,6 +14687,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:212": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Third Reason Lands",
+          "bn": "তৃতীয় কারণ যেখানে এসে থামে"
+        },
+        "p": [
+          {
+            "en": "Innahum 'ani s-sam'i la-ma'zulun: indeed they, from the hearing, are kept away. Four Arabic words finish an answer that began two verses earlier. In 26:210 the surah denied that the devils brought the Qur'an down, and 26:211 added: it is not allowable for them, nor would they be able. This verse gives the last reason, and gives it weight. Inna stands at its head and la- is fixed to its final word, two marks of emphasis in a sentence of four words. That final word is passive: the devils are not said to keep away, but to be kept away.",
+            "bn": "ইন্নাহুম আনিস সাম'ই লামা'যূলূন: নিশ্চয় শোনা থেকে তাদের দূরে সরিয়ে রাখা হয়েছে। দুই আয়াত আগে যে জবাবের শুরু, তা শেষ হয় মাত্র চারটি আরবি শব্দে। ২৬:২১০ আয়াতে সূরাটি অস্বীকার করেছে যে শয়তানরা কুরআন নিয়ে নেমেছে। ২৬:২১১ তার সঙ্গে যোগ করেছে: এ কাজ তাদের জন্য সংগত নয়, আর তারা তা পারেও না। এ আয়াত দেয় শেষ কারণটি, আর দেয় জোর দিয়ে। বাক্যের মাথায় ইন্না, শেষ শব্দের গায়ে লা। চারটি শব্দের বাক্যে জোরের দুটি চিহ্ন। শেষ শব্দটির গড়নও খেয়াল করার মতো। শয়তানরা নিজেরা দূরে থাকে, এমন বলা হয়নি। বলা হয়েছে, তাদের দূরে রাখা হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir reads the three verses as a run of concessions. Having said that the work does not befit them and is beyond them, Allah then makes clear, he writes, that even if it did befit them and they were able to carry it and deliver it, they still would not have reached it, because they were kept at a remove from hearing the Qur'an while it was coming down. The argument did not need this step, since either of the first two would have closed it. The third leaves the rumour no ground at all.",
+            "bn": "ইবন কাসীর তিনটি আয়াতকে পড়েন একের পর এক ছাড় দিয়ে যাওয়ার মতো করে। এ কাজ তাদের সাজে না, তাদের সাধ্যেও নেই, এটুকু বলার পর আল্লাহ স্পষ্ট করে দেন, তিনি লেখেন: ধরা যাক তাদের সাজত, আর তারা এটা বয়ে নিয়ে পৌঁছে দিতেও পারত, তবু তারা এর নাগাল পেত না। কারণ কুরআন যখন নামছিল, তখন তা শোনা থেকেই তাদের দূরে রাখা হয়েছিল। যুক্তির জন্য এ ধাপের দরকার ছিল না, প্রথম দুটির যেকোনোটিই যথেষ্ট ছিল। তৃতীয়টি গুজবের পায়ের নিচে আর কোনো মাটিই রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Hearing Is Meant?",
+          "bn": "কোন শোনার কথা হচ্ছে?"
+        },
+        "p": [
+          {
+            "en": "The verse says the hearing, with the definite article, and leaves its object unstated. At-Tabari supplies it in his own gloss: the devils are kept away from hearing the Qur'an from the place in heaven where it is, so how could they be able to bring it down? The question at the end of his sentence carries the whole argument. Whoever would carry a message down must first have heard it. A would-be carrier who never reached the source has nothing to carry, whatever he wishes and however strong he is.",
+            "bn": "আয়াত বলে আস-সাম', নির্দিষ্ট করে সেই শোনা, কিন্তু কী শোনা, তা খুলে বলে না। তাবারী নিজের ব্যাখ্যায় সেই ফাঁকটা পূরণ করেন। আকাশে কুরআন যেখানে আছে, সেখান থেকে তা শোনা থেকে শয়তানদের দূরে রাখা হয়েছে। তাহলে তারা এটা নিয়ে নামবে কী করে? তাঁর বাক্যের শেষের এই প্রশ্নেই পুরো যুক্তিটা ধরা আছে। কোনো বার্তা নিয়ে নামতে হলে আগে তা শুনতে হয়। যে উৎস পর্যন্ত পৌঁছাতেই পারেনি, তার বইবার মতো কিছুই নেই, সে যত চাক আর যত শক্তিই রাখুক।"
+          },
+          {
+            "en": "At-Tabari then cites Qatada, and here the reports divide on one word. Through al-Hasan, from 'Abd ar-Razzaq, from Ma'mar, Qatada says of this verse: from the hearing of the sky. Through al-Qasim, from al-Husayn, from Abu Sufyan, from Ma'mar, the report runs the same way, except that, at-Tabari notes, he said: from the hearing of the Qur'an. At-Tabari does not say which wording Qatada actually used, and nothing fetched for this verse settles it. The difference lies between the two chains, not between two scholars.",
+            "bn": "এরপর তাবারী কাতাদার কথা আনেন, আর এখানে বর্ণনা দুটি একটা শব্দে আলাদা হয়ে যায়। হাসান, আবদুর রাযযাক ও মা'মারের সূত্রে কাতাদা এ আয়াত সম্পর্কে বলেন: আকাশের কথা শোনা থেকে। কাসিম, হুসাইন, আবু সুফিয়ান ও মা'মারের সূত্রেও বর্ণনাটি একই রকম, শুধু তাবারী জানান, সেখানে তিনি বলেছেন: কুরআন শোনা থেকে। কাতাদা আসলে কোন শব্দটি বলেছিলেন, তাবারী তা বলেন না। এ আয়াতের জন্য যা সংগ্রহ করা হয়েছে, তার কিছুই প্রশ্নটার মীমাংসা করে না। পার্থক্যটা দুই সূত্রের মধ্যে, দুই আলিমের মধ্যে নয়।"
+          },
+          {
+            "en": "The other commentators fall on either side of that word. The Muyassar, writing on 26:211 and 26:212 together, speaks of the Qur'an: the devils are screened from hearing the Qur'an from heaven, pelted with shooting stars. Ibn Kathir also names the Qur'an, and the time of its coming down. Al-Baghawi speaks of the sky: the hearing means stealing a hearing from the sky, istiraq as-sam' min as-sama', and kept away means screened by the shooting stars and pelted. Al-Qurtubi names neither, and says only that it is by the throwing of shooting stars, as he explained in Surat al-Hijr.",
+            "bn": "বাকি তাফসীরকারেরা ওই শব্দের কেউ এ পাশে, কেউ ও পাশে। মুয়াসসার ২৬:২১১ ও ২৬:২১২ একসঙ্গে ব্যাখ্যা করে, আর কথা বলে কুরআন নিয়ে: আকাশ থেকে কুরআন শোনার পথ শয়তানদের জন্য আড়াল করা, উল্কা ছুড়ে তাদের তাড়ানো হয়। ইবন কাসীরও কুরআনের নাম নেন, সঙ্গে তার নাজিলের সময়ের। বাগাভী কথা বলেন আকাশ নিয়ে। তাঁর মতে শোনা মানে আকাশ থেকে চুরি করে শোনা, ইস্তিরাকুস সাম'ই মিনাস সামা। আর দূরে রাখা মানে উল্কা দিয়ে আড়াল করা, ঢিল ছুড়ে তাড়ানো। কুরতুবী কোনোটারই নাম নেন না। তিনি শুধু বলেন, এটা উল্কা নিক্ষেপের মাধ্যমে, যার ব্যাখ্যা সূরা হিজরে আগেই দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Sky and Qur'an Meet",
+          "bn": "আকাশ আর কুরআন যেখানে মেলে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, at least, does not treat the two wordings as rivals. He introduces both of Qatada's reports with the formula that the people of interpretation said something like what he himself had said, and his own gloss already holds both words: the hearing of the Qur'an, from its place in heaven. One report names what was guarded and the other names where. Either way, the devils could not get to the one place where they would have had to listen, and the verse's conclusion stands on both readings alike.",
+            "bn": "অন্তত তাবারী দুই শব্দকে প্রতিদ্বন্দ্বী হিসেবে দেখেন না। কাতাদার দুটি বর্ণনাই তিনি আনেন এই কথা বলে যে, ব্যাখ্যাকারেরা তাঁর নিজের বলা কথার কাছাকাছি কথাই বলেছেন। আর তাঁর নিজের ব্যাখ্যায় দুটো শব্দই আগে থেকে ধরা আছে: আকাশে কুরআন যেখানে আছে, সেখান থেকে কুরআন শোনা। একটি বর্ণনা বলে কী পাহারায় ছিল, অন্যটি বলে কোথায়। যেভাবেই পড়ুন, শুনতে হলে যে একমাত্র জায়গায় পৌঁছাতে হতো, শয়তানরা সেখানে পৌঁছাতে পারেনি। আয়াতের সিদ্ধান্ত দুই পাঠেই সমানভাবে টিকে থাকে।"
+          },
+          {
+            "en": "The word as-sam' runs through the passages the commentators point to. Al-Qurtubi's note refers to Surat al-Hijr without naming a verse; in that surah, 15:18 makes a single exception to the guarded heaven: except one who steals a hearing, istaraqa as-sam', and a clear flame pursues him. Al-Baghawi's istiraq as-sam' is that same verb turned into a noun, with the same object. In 72:9, which Ibn Kathir cites, the jinn recall sitting in stations lis-sam', for hearing. Later in this surah, 26:223 speaks of passing on as-sam', what is heard. Each of those verses has its own context, and is only pointed to here.",
+            "bn": "আস-সাম' শব্দটা ঘুরে ঘুরে আসে সেই সব আয়াতে, যেদিকে তাফসীরকারেরা ইঙ্গিত করেন। কুরতুবী সূরা হিজরের কথা বলেন, কোনো আয়াতের নাম না করে। সেই সূরার ১৫:১৮ আয়াতে পাহারা দেওয়া আকাশের একটিমাত্র ব্যতিক্রম: তবে যে চুরি করে শুনতে চায়, ইস্তারাকাস সাম'আ, একটি উজ্জ্বল শিখা তার পিছু নেয়। বাগাভীর ইস্তিরাকুস সাম' ওই ক্রিয়াটিকেই বিশেষ্য বানিয়ে নেওয়া, পাশে সেই একই আস-সাম'। ৭২:৯ আয়াতে, যা ইবন কাসীর উদ্ধৃত করেন, জিনেরা স্মরণ করে কীভাবে তারা লিস-সাম', শোনার জন্য, ঘাঁটি গেড়ে বসত। আর এ সূরারই পরে ২৬:২২৩ আয়াতে আছে আস-সাম', যা শোনা হয়েছে, তা অন্যের কাছে পৌঁছে দেওয়ার কথা। এসব আয়াতের প্রত্যেকটির নিজস্ব প্রসঙ্গ আছে, এখানে শুধু ইঙ্গিত দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guarded for a Season?",
+          "bn": "পাহারা কি এক মৌসুমের?"
+        },
+        "p": [
+          {
+            "en": "When was the hearing barred, and for how long? Ibn Kathir gives the barrier a time. The devils were kept from hearing the Qur'an at the time of its coming down, he says, because the sky was filled with stern guards and flames fi muddati inzal al-Qur'an, during the span in which the Qur'an was being sent down upon His Messenger, so that no devil got through to hear a single letter of it. He then cites the jinn's own words in 72:8 to 72:10 as a parallel. His frame is the period of revelation.",
+            "bn": "শোনার পথ কবে বন্ধ হলো, আর কত দিনের জন্য? ইবন কাসীর এই আড়ালের একটা সময় বেঁধে দেন। তিনি বলেন, কুরআন যখন নামছিল, তখন তা শোনা থেকে শয়তানদের দূরে রাখা হয়েছিল। কারণ ফী মুদ্দাতি ইনযালিল কুরআন, অর্থাৎ রাসূলের উপর কুরআন নাজিলের সেই পুরো সময়টায় আকাশ কড়া প্রহরী আর শিখায় ভরে দেওয়া হয়েছিল। ফলে কোনো শয়তান এর একটি হরফও শুনতে পৌঁছাতে পারেনি। এরপর তিনি তুলনা হিসেবে ৭২:৮ থেকে ৭২:১০ আয়াতে জিনদের নিজেদের কথা উদ্ধৃত করেন। তাঁর কাঠামো ওহি নাজিলের কাল।"
+          },
+          {
+            "en": "As-Sa'di's note names no period. They have been put far from it, he writes, and missiles have been made ready against them to guard it; then he likens the verse to 15:9: indeed it is We who sent down the Reminder, and indeed We are its guardians. He does not spell out the likeness. One link is visible on the page: the last clause of 15:9, wa-inna lahu la-hafizun, is built like this verse, with inna at its head and la- on a plural participle at its end, guardians there and kept away here. And 15:9, like his note, sets no term to the guarding.",
+            "bn": "সা'দীর ব্যাখ্যায় কোনো সময়ের উল্লেখ নেই। তিনি লেখেন, তাদের এ থেকে দূরে সরিয়ে দেওয়া হয়েছে, আর একে হেফাজত করতে তাদের জন্য নিক্ষেপের অস্ত্র তৈরি রাখা হয়েছে। তারপর তিনি আয়াতটিকে তুলনা করেন ১৫:৯ আয়াতের সঙ্গে: নিশ্চয় আমিই এই জিকির নাজিল করেছি, আর অবশ্যই আমি এর হেফাজতকারী। মিলটা কোথায়, তিনি খুলে বলেন না। একটা মিল অবশ্য চোখেই পড়ে। ১৫:৯ আয়াতের শেষ অংশ, ওয়া ইন্না লাহূ লাহাফিযূন, গড়া এ আয়াতের মতো করেই: মাথায় ইন্না, শেষে লা জোড়া বহুবচনের শব্দ। সেখানে হেফাজতকারীরা, এখানে দূরে রাখা লোকেরা। আর তাঁর ব্যাখ্যার মতো ১৫:৯ আয়াতও হেফাজতের কোনো মেয়াদ বেঁধে দেয় না।"
+          },
+          {
+            "en": "This page sets the two side by side and leaves the difference as it stands. Ibn Kathir measures the barrier by the span of revelation; as-Sa'di gives it no measure, and pairs it with a verse about guarding the Reminder. Neither is offered here as the full account of what lies beyond sight, and nothing is added to either. What both affirm is the verse's own claim: the devils did not hear the Qur'an as it came down, and what they never heard they could not have carried.",
+            "bn": "এ লেখা দুটি মতকে পাশাপাশি রাখে, আর পার্থক্যটা যেমন আছে তেমনই থাকতে দেয়। ইবন কাসীর আড়ালটাকে মাপেন ওহি নাজিলের সময় দিয়ে। সা'দী কোনো মাপ দেন না, বরং একে জুড়ে দেন জিকির হেফাজতের আয়াতের সঙ্গে। চোখের আড়ালের জগতের পূর্ণ বিবরণ হিসেবে এখানে কোনোটিকেই পেশ করা হচ্ছে না, কোনোটির সঙ্গে কিছু যোগও করা হচ্ছে না। দুজনেই যা মানেন, তা আয়াতের নিজের দাবি। কুরআন যখন নামছিল, শয়তানরা তা শোনেনি। আর যা তারা কখনো শোনেইনি, তা নিয়ে নামার প্রশ্নই ওঠে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried Beyond Their Reach",
+          "bn": "নাগালের বাইরের বাহক"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not stop at the barrier. After saying that the devils were put far from the hearing and that missiles were readied to guard it, he names who carried the Qur'an down: Jibril (AS), the strongest of the angels, whom no devil is able to come near, or even to hover around his precinct. His note thus guards the Qur'an on two sides. The devils were kept away from where the words were heard, and the one who carried them down was one no devil could approach.",
+            "bn": "সা'দী শুধু আড়ালের কথা বলেই থামেন না। শয়তানদের শোনা থেকে দূরে সরিয়ে দেওয়া হয়েছে, আর হেফাজতের জন্য নিক্ষেপের অস্ত্র তৈরি রাখা হয়েছে, এ কথা বলার পর তিনি জানান কুরআন নিয়ে কে নেমেছেন। তিনি জিবরাঈল (আঃ), ফেরেশতাদের মধ্যে সবচেয়ে শক্তিশালী। কোনো শয়তান তাঁর কাছে ঘেঁষতে পারে না, তাঁর আঙিনার চারপাশে ঘুরঘুর করার সাধ্যও তার নেই। তাঁর ব্যাখ্যায় কুরআনের পাহারা তাই দুই দিক থেকে। যেখানে কথাগুলো শোনা যেত, সেখান থেকে শয়তানদের দূরে রাখা হয়েছে। আর যিনি সেগুলো বয়ে নামিয়েছেন, তিনি এমন একজন, যাঁর ধারেকাছে কোনো শয়তান যেতে পারে না।"
+          },
+          {
+            "en": "The surah has already named that carrier. In 26:193 the Qur'an is brought down by the trustworthy Spirit, and that verse has its own page. Read beside it, this verse completes a picture the passage has been drawing since then: the only carrier was one the devils could not come near, and what he carried they could not hear. Ibn Kathir, writing on this verse, calls the barrier part of Allah's support for His Book and for His Messenger. The two are named together, the message and the man who received it.",
+            "bn": "এই বাহকের নাম সূরাটি আগেই বলে দিয়েছে। ২৬:১৯৩ আয়াতে বিশ্বস্ত রূহ কুরআন নিয়ে নামেন, সে আয়াতের আলাদা লেখা আছে। পাশাপাশি পড়লে বোঝা যায়, তখন থেকে এই অংশটি যে ছবি আঁকছিল, এ আয়াত তা পূর্ণ করে। একমাত্র বাহক ছিলেন এমন একজন, যাঁর কাছে শয়তানরা ঘেঁষতে পারে না। আর তিনি যা বয়ে আনছিলেন, তা তারা শুনতেও পায়নি। এ আয়াতের ব্যাখ্যায় ইবন কাসীর এই আড়ালকে বলেন আল্লাহর কিতাব ও রাসূলের প্রতি তাঁর সমর্থনের অংশ। দুটিকে তিনি একসঙ্গে বলেন: বার্তা, আর যিনি তা গ্রহণ করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lest the Matter Be Confused",
+          "bn": "যাতে কিছু গুলিয়ে না যায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the purpose of the barrier in a short clause: li-alla yashtabih al-amr, lest the matter be confused. He does not spell out the confusion, but it is not hard to picture. Had a devil caught even a letter, the message would have reached people mixed, a word from heaven with something else beside it, and no hearer able to tell which was which. The barrier spared the hearer from having to sift true from false in the very words that were sent to sift true from false for him.",
+            "bn": "আড়ালের উদ্দেশ্য ইবন কাসীর বলেন ছোট্ট একটি বাক্যাংশে: লিআল্লা ইয়াশতাবিহাল আমর, যাতে বিষয়টা গুলিয়ে না যায়। কী গুলিয়ে যেত, তা তিনি খুলে বলেন না, তবে কল্পনা করা কঠিন নয়। কোনো শয়তান যদি একটি হরফও ধরে ফেলত, বার্তাটা মানুষের কাছে পৌঁছাত মিশেল হয়ে। আসমানের কথার পাশে থাকত অন্য কিছু, আর কোনটা কোনটা, কোনো শ্রোতা তা আলাদা করতে পারত না। যে কথা পাঠানো হয়েছে শ্রোতাকে সত্য-মিথ্যা চিনিয়ে দিতে, সেই কথার ভেতরেই সত্য-মিথ্যা বাছাইয়ের ঝামেলা থেকে আড়ালটা তাকে বাঁচিয়ে দিয়েছে।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and this page brings none. The surah offers its own contrast instead. In 26:222 and 26:223 the devils descend on every sinful liar, what is heard is passed on, and most of them are liars; the page on 26:222 shows how a single stolen word can carry many lies along with it. This verse describes the opposite: a speech into which no stolen word was ever let. Ibn Kathir names what that is: mercy from Allah to His servants, and the keeping of His law.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, এ লেখাও কোনো হাদীস আনছে না। সূরাটি বরং নিজেই একটা বৈপরীত্য দেখায়। ২৬:২২২ ও ২৬:২২৩ আয়াতে শয়তানরা নামে প্রত্যেক পাপী মিথ্যাবাদীর উপর, যা শোনা হয়েছে তা পৌঁছে দেওয়া হয়, আর তাদের বেশির ভাগই মিথ্যাবাদী। ২৬:২২২ আয়াতের লেখায় দেখানো হয়েছে, চুরি করা একটি শব্দ কীভাবে নিজের সঙ্গে অনেক মিথ্যা টেনে আনে। এ আয়াত বলে ঠিক উল্টোটা: এমন এক বাণী, যার ভেতরে চুরি করা একটি শব্দও কখনো ঢুকতে পারেনি। ইবন কাসীর এর নাম দেন: বান্দাদের প্রতি আল্লাহর রহমত, আর তাঁর শরীয়তের হেফাজত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Barrier, Not a Label",
+          "bn": "আড়াল, গায়ে সাঁটার তকমা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of devils and of what they were kept from, and it describes what the text describes. It names no living person, and it gives no reader licence to call a critic of the Qur'an, a doubter or a questioner a devil, or to treat an honest question as eavesdropping. The surah's way with the charge answered from 26:210 onwards was to meet it with reasons a hearer could weigh, three of them in a row, not to brand the people who made it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি শয়তানদের কথা বলে, আর তাদের কী থেকে দূরে রাখা হয়েছে, সে কথা। আয়াত যা বর্ণনা করে, শুধু সেটুকুই বর্ণনা করে। আজকের কোনো মানুষের নাম এতে নেই। কুরআনের সমালোচক, সন্দেহকারী বা প্রশ্নকারী কাউকে শয়তান বলার, কিংবা সৎ প্রশ্নকে আড়ি পাতা ভাবার কোনো অনুমতি এ আয়াত কোনো পাঠককে দেয় না। ২৬:২১০ থেকে যে অভিযোগের জবাব চলছে, সূরাটি তার মোকাবিলা করেছে এমন যুক্তি দিয়ে, যা যেকোনো শ্রোতা মেপে দেখতে পারে। পরপর তিনটি যুক্তি, অভিযোগকারীদের গায়ে কোনো ছাপ মারা নয়।"
+          },
+          {
+            "en": "The same care applies to the picture of guards and flames. The commentators draw it from the Qur'an itself, and Ibn Kathir from the jinn's words in 72:8 to 72:10; this page keeps to their picture and goes no further. It makes no claim about what any light in the night sky is, and it does not turn the verse into a lesson in astronomy. What the verse asks a reader to accept is narrower and weightier than any such claim: the Qur'an came down without any devil having heard it.",
+            "bn": "প্রহরী আর শিখার ছবির বেলায়ও একই সতর্কতা দরকার। তাফসীরকারেরা ছবিটা নেন কুরআন থেকেই, আর ইবন কাসীর নেন ৭২:৮ থেকে ৭২:১০ আয়াতে জিনদের কথা থেকে। এ লেখা তাঁদের ছবির মধ্যেই থাকে, এর বাইরে যায় না। রাতের আকাশের কোনো আলো আসলে কী, সে বিষয়ে এখানে কোনো দাবি নেই, আয়াতটিকে জ্যোতির্বিদ্যার পাঠ বানানোও হচ্ছে না। আয়াত পাঠকের কাছে যা মেনে নিতে বলে, তা এর চেয়ে সংকীর্ণ, আবার অনেক বেশি ভারী: কুরআন নেমেছে এমনভাবে যে কোনো শয়তান তা শুনতে পায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Letter Within Reach",
+          "bn": "প্রতিটি হরফ হাতের কাছে"
+        },
+        "p": [
+          {
+            "en": "Turned towards the reader, the verse holds a reversal. What the devils tried to overhear, and could not reach even a letter of, now lies open on a shelf, in a bag, on a phone. In 72:9 the jinn sat in stations for hearing and found a flame lying in wait; we are invited, and often do not come. The barrier was raised against thieves, never against listeners. The question the verse leaves is not whether the Qur'an can be heard. It is whether we are listening.",
+            "bn": "পাঠকের দিকে ফেরালে আয়াতটির ভেতরে একটা উল্টো ছবি দেখা যায়। শয়তানরা যা আড়ি পেতে শুনতে চেয়েছিল, যার একটি হরফেরও নাগাল পায়নি, তা আজ খোলা পড়ে আছে তাকে, ব্যাগে, ফোনে। ৭২:৯ আয়াতে জিনেরা শোনার জন্য ঘাঁটি গেড়ে বসত, আর দেখল ওত পেতে আছে শিখা। আমাদের ডাকা হচ্ছে, অথচ আমরা প্রায়ই আসি না। আড়ালটা তোলা হয়েছিল চোরদের বিরুদ্ধে, শ্রোতাদের বিরুদ্ধে কখনো নয়। আয়াত যে প্রশ্ন রেখে যায়, তা এই নয় যে কুরআন শোনা যায় কি না। প্রশ্নটা হলো, আমরা শুনছি কি না।"
+          },
+          {
+            "en": "It also shapes how we hear. If the words reached the Prophet ﷺ unmixed, as Ibn Kathir's clause says they did, a reader can bring to them a different attention from what is given to rumour or to news: not the half-trust that waits to sift, but the full trust of someone receiving what was guarded for him. That trust is not passivity. It is a readiness to let the words do the sifting in us, and to let them correct what we arrived with.",
+            "bn": "আমরা কীভাবে শুনব, আয়াতটি তাও গড়ে দেয়। ইবন কাসীরের বাক্যাংশ যেমন বলে, কথাগুলো যদি নবী ﷺ-এর কাছে কোনো মিশেল ছাড়াই পৌঁছে থাকে, তবে পাঠক এগুলোর কাছে আসতে পারেন অন্য রকম মনোযোগ নিয়ে। গুজব বা খবরের বেলায় আমরা যে আধা-আস্থা নিয়ে ছেঁকে দেখার অপেক্ষায় থাকি, তেমন নয়। বরং যাঁর জন্য কিছু যত্ন করে আগলে রাখা হয়েছে, তাঁর পূর্ণ আস্থা নিয়ে। এ আস্থা মানে হাত গুটিয়ে বসে থাকা নয়। এর মানে কথাগুলোকে আমাদের ভেতরটা ছেঁকে দেখতে দেওয়া, আর যা নিয়ে এসেছিলাম, তা শুধরে দিতে দেওয়া।"
+          },
+          {
+            "en": "And it turns back on our own ears. The verse is about a hearing that was guarded; most of what reaches our hearing is not. Voices that mix one true thing with many false ones are never hard to find. The surah's answer is not to stop listening, but to know where unmixed speech is found and to give it the first and longest hearing of the day. Whoever wants words that no devil overheard already has them, open at every hour.",
+            "bn": "শেষে আয়াতটি ফিরে আসে আমাদের নিজেদের কানের দিকে। আয়াতের বিষয় এমন এক শোনা, যা পাহারায় ছিল। আমাদের কানে যা পৌঁছায়, তার বেশির ভাগই তেমন নয়। একটা সত্যের সঙ্গে অনেক মিথ্যা মেশানো আওয়াজ খুঁজে পেতে কখনো কষ্ট হয় না। সূরার জবাব শোনা বন্ধ করা নয়। জবাব হলো, মিশেলহীন কথা কোথায় পাওয়া যায় তা জানা, আর দিনের প্রথম ও সবচেয়ে লম্বা শোনাটা তাকেই দেওয়া। যে এমন কথা চায় যা কোনো শয়তান আড়ি পেতে শোনেনি, তার কাছে তা আগে থেকেই আছে, প্রতিটি প্রহরে খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "26:214": {
     "sections": [
       {

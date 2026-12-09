@@ -50331,6 +50331,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Fear and thank the One who made you and every generation before you: worship Him alone, and deal with His creatures knowing you will soon join those who went before.",
     "lessonBn": "যিনি আপনাকে আর আপনার আগের সব প্রজন্মকে বানিয়েছেন, তাঁকেই ভয় করুন, তাঁরই শোকর করুন। ইবাদত করুন শুধু তাঁর, আর তাঁর সৃষ্টির সঙ্গে লেনদেন করুন এই কথা মনে রেখে যে শিগগিরই আপনিও আগের মানুষদের দলে গিয়ে মিলবেন।"
+  },
+  "26:212": {
+    "reflectionEn": "Three verses answer one rumour, that devils brought the Qur'an down. It would not suit them. They could not do it. And this verse shuts the last door: they are kept away from the hearing. Whatever passed as this Book came down, no devil got near enough to hear it. Now turn the picture around. The words they tried to overhear lie open in front of me, every letter of them, at any hour I choose. They came to listen and were driven off. I am invited, and often do not come. What was guarded so carefully deserves more than a glance between other things. When did I last give it a full hearing, with nothing else competing for my ear?",
+    "reflectionBn": "একটা গুজবের জবাবে পরপর তিনটি আয়াত এসেছে। গুজবটা ছিল, শয়তানরাই নাকি কুরআন নিয়ে নেমেছে। এ কাজ তাদের সাজে না। তারা এটা পারেও না। আর এ আয়াত শেষ দরজাটাও বন্ধ করে দেয়: শোনা থেকেই তাদের দূরে সরিয়ে রাখা হয়েছে। এ কিতাব যখন নামছিল, কোনো শয়তান কান পাতার মতো কাছেও ঘেঁষতে পারেনি। এবার ছবিটা উল্টে দেখুন। যে কথা তারা আড়ি পেতে শুনতে চেয়েছিল, তার প্রতিটি হরফ আজ আমার সামনে খোলা, যখন খুশি পড়তে পারি। তারা শুনতে এসে তাড়া খেয়েছে। আমাকে ডাকা হচ্ছে, অথচ আমি প্রায়ই সাড়া দিই না। এত যত্নে যা আগলে রাখা হয়েছে, অন্য কাজের ফাঁকে এক ঝলক দেখার চেয়ে অনেক বেশি তার পাওনা। শেষ কবে অন্য সব আওয়াজ থামিয়ে আমি পুরো মন দিয়ে এটা শুনেছি?",
+    "pointsEn": [
+      "What was kept from those who tried to steal a hearing is open to me; what is keeping me from opening it today?",
+      "When I read or hear the Qur'an, do I give it the attention owed to something guarded, or the same half-attention I give everything else?",
+      "Which voices do I let into my hearing most freely, and do they mix a little truth with a great deal that is not?",
+      "If something I hear claims to come from above, do I measure it against the Book that came down unmixed?",
+      "What would change in my week if the Qur'an had the first and longest hearing instead of the leftover minutes?"
+    ],
+    "pointsBn": [
+      "যারা চুরি করে শুনতে চেয়েছিল, তাদের জন্য যা বন্ধ ছিল, আমার জন্য তা খোলা। আজ সেটা খুলতে আমাকে কিসে আটকে রাখছে?",
+      "কুরআন পড়ার বা শোনার সময় আমি কি একে আগলে রাখা জিনিসের মর্যাদা দিই, নাকি আর সবকিছুর মতো আধখানা মনোযোগ দিয়েই সারি?",
+      "কোন কোন আওয়াজকে আমি সবচেয়ে অবাধে কানে ঢুকতে দিই? সেগুলো কি সামান্য সত্যের সঙ্গে অনেকখানি অসত্য মিশিয়ে দেয়?",
+      "কোনো কথা যদি দাবি করে যে তা উপর থেকে এসেছে, আমি কি তাকে সেই কিতাবের সঙ্গে মিলিয়ে দেখি, যা কোনো মিশেল ছাড়াই নেমেছে?",
+      "বেঁচে যাওয়া মিনিটগুলো নয়, প্রথম আর সবচেয়ে লম্বা সময়টা যদি কুরআনকে দিতাম, আমার সপ্তাহে কী বদলাত?"
+    ],
+    "lessonEn": "The words no devil could overhear lie open in your hands. Do not leave what was so carefully guarded unheard; give it your first and fullest attention.",
+    "lessonBn": "যে কথা কোনো শয়তান আড়ি পেতেও শুনতে পায়নি, তা আজ আপনার হাতে খোলা। এত যত্নে আগলে রাখা জিনিসকে না শুনে ফেলে রাখবেন না, একে দিন আপনার প্রথম ও পূর্ণ মনোযোগ।"
   }
 };
 
