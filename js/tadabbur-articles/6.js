@@ -7807,6 +7807,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:105": {
+    "sections": [
+      {
+        "h": {
+          "en": "Straight After the Insights",
+          "bn": "অন্তর্দৃষ্টির ঠিক পরেই"
+        },
+        "p": [
+          {
+            "en": "The previous verse announced that basa'ir, insights, had come from your Lord, and that the Prophet ﷺ is no guardian over those who stay blind. Then 6:105 opens with wa-kadhalika, and thus, in eight Arabic words. At-Tabari reads that 'thus' as pointing back over the surah: as I have turned the signs about for you in this surah, on My oneness and the truth of My Messenger and Book, so I make them clear in whatever of My command and prohibition you did not know.",
+            "bn": "আগের আয়াতে ঘোষণা এসেছে, তোমাদের রবের কাছ থেকে বাসাইর, অর্থাৎ অন্তর্দৃষ্টির আলো এসে গেছে, আর যারা অন্ধ থেকে যায়, নবী ﷺ তাদের পাহারাদার নন। এরপর ৬:১০৫ শুরু হয় ওয়া কাযালিকা দিয়ে: আর এভাবেই। আরবিতে আয়াতটি মাত্র আটটি শব্দের। তাবারী এই 'এভাবেই'-কে সূরার দিকেই ফিরিয়ে পড়েন। আল্লাহ যেন বলছেন: এই সূরায় আমার একত্ব, আমার রাসূল আর কিতাবের সত্যতা নিয়ে যেভাবে নিদর্শন নানাভাবে তোমাদের সামনে রেখেছি, সেভাবেই আমার আদেশ-নিষেধের যা কিছু তোমরা জানতে না, সেখানেও তা স্পষ্ট করে দিই।"
+          },
+          {
+            "en": "Ibn Kathir draws the same line back: as We set out the signs in this surah, explaining tawhid, so We make them plain in every setting, to answer the ignorance of the ignorant. Ma'arif al-Qur'an likewise takes the reference to be the arguments for the oneness of Allah and for prophethood just before. The next verse, 6:106, then tells the Prophet ﷺ to follow what is revealed to him and to turn away from the mushrikun.",
+            "bn": "ইবন কাসীরও একই রেখা পেছনে টানেন। এই সূরায় যেভাবে তাওহীদ খুলে বলা হয়েছে, সেভাবেই প্রতিটি জায়গায় আয়াতগুলো পরিষ্কার করে দেওয়া হয়, যাতে অজ্ঞদের অজ্ঞতার জবাব মেলে। মাআরিফুল কুরআনও মনে করে, ইঙ্গিতটা ঠিক আগের আয়াতগুলোর দিকে, যেখানে আল্লাহর একত্ব আর নবুওয়াতের পক্ষে যুক্তি এসেছে। পরের আয়াত ৬:১০৬ নবী ﷺ-কে বলে, তাঁর কাছে যা ওয়াহী আসে তা মেনে চলতে আর মুশরিকদের থেকে মুখ ফিরিয়ে নিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned From Every Side",
+          "bn": "নানা দিক থেকে ঘুরিয়ে বলা"
+        },
+        "p": [
+          {
+            "en": "Nusarrifu is the verb for this turning. Al-Baghawi glosses it: We set them out in detail and make them clear from every side. Al-Qurtubi names some of those sides: as We turned the verses about in promise and threat, admonition and warning, in this surah, so We turn them about in others. The surah has already shown the method, speaking through the rain and palms of 6:99, the dawn and night of 6:96, and the reply in 6:100 and 6:101 to those who gave Allah sons and daughters.",
+            "bn": "এই ঘুরিয়ে বলার ক্রিয়াটি হলো নুসাররিফু। বাগাভীর ব্যাখ্যা: আমি আয়াতগুলো খুঁটিনাটিসহ সাজাই আর সব দিক থেকে স্পষ্ট করি। কুরতুবী সেই দিকগুলোর কয়েকটির নাম বলেন। এই সূরায় যেভাবে প্রতিশ্রুতি আর সতর্কবাণী, উপদেশ আর সজাগ করার কথায় আয়াত ঘুরিয়ে ঘুরিয়ে এসেছে, অন্য সূরাতেও সেভাবে আসে। পদ্ধতিটা সূরাটি নিজেই দেখিয়ে দিয়েছে: ৬:৯৯-এ বৃষ্টি আর খেজুরগাছ, ৬:৯৬-এ ভোর আর রাত, আর ৬:১০০ ও ৬:১০১-এ তাদের জবাব, যারা আল্লাহর জন্য পুত্র-কন্যা বানিয়েছিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an widens the view. It counts miracles, signs and proofs as aids to guidance, and with them the sight of an unlettered man, an ummi, speaking with an eloquence no one could match even for one short surah. Such a store of truth, it says, should have brought the hardest denier to the Prophet's ﷺ feet. Instead, people set in crooked ways answered with one word, darasta: you have been tutored.",
+            "bn": "মাআরিফুল কুরআন দৃষ্টিটা আরও প্রসারিত করে। মুজিযা, নিদর্শন আর প্রমাণকে সে হিদায়াতের সহায় বলে গণ্য করে। সঙ্গে ছিল আরেক দৃশ্য: একজন উম্মি, যিনি পড়তে-লিখতে জানতেন না, এমন অলংকারে কথা বলছেন যে একটি ছোট সূরার সমানও কেউ বানাতে পারেনি। মাআরিফুল কুরআনের ভাষায়, সত্যের এমন ভান্ডার দেখে সবচেয়ে কট্টর অস্বীকারকারীরও নবী ﷺ-এর পায়ে লুটিয়ে পড়ার কথা ছিল। তা না করে বাঁকা পথে অভ্যস্ত লোকেরা একটি শব্দে জবাব দিল: দারাসতা, তোমাকে কেউ শিখিয়ে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Threshed Grain and Worn Cloth",
+          "bn": "মাড়াই করা শস্য, জীর্ণ কাপড়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi traces every reading of the word to one root sense: softening and subduing. Darasa, he says, is to read something over to another person, and darastuhu is said to mean I subdued it by much reading. He gives the origin as darasa at-ta'am, to thresh grain. Another account takes it from darastu ath-thawb, I wore the garment out, which he says also returns to being made pliant. A further sense is darasa al-manzil, said when a dwelling's traces are effaced.",
+            "bn": "কুরতুবী শব্দটির সব কিরাআতকে একটি মূল অর্থে ফিরিয়ে নেন: নরম করা, বশে আনা। তিনি বলেন, দারাসা মানে অন্যকে কোনো কিছু পড়ে শোনানো। আরও বলা হয়, দারাসতুহু মানে বারবার পড়ে আমি তাকে আয়ত্তে এনেছি। মূলটা তিনি খুঁজে পান দারাসাত-তাআম কথায়, অর্থাৎ শস্য মাড়াই করা। আরেক মতে শব্দটা এসেছে দারাসতুস-সাওব থেকে: কাপড় পরে পরে জীর্ণ করে ফেলা। তাঁর মতে এটাও শেষে নরম হয়ে যাওয়ার অর্থেই ফেরে। আরেকটি অর্থ দারাসাল-মানযিল: বসতির চিহ্ন মুছে যাওয়া।"
+          },
+          {
+            "en": "That range explains why the readings below differ so much. A studied text is gone over again and again, as grain is trodden or a garment worn soft; said of a dwelling, the same verb means its traces have faded. The accusers' word could mean 'you learned this by going over it' or 'this is old and worn'. Either way, it places the verses' origin somewhere other than with Allah.",
+            "bn": "অর্থের এই বিস্তার থেকেই বোঝা যায়, নিচের কিরাআতগুলোর মানে এত আলাদা কেন। যে লেখা অধ্যয়ন করা হয়, তা বারবার ঘাঁটা হয়, যেমন শস্য পায়ে মাড়ানো হয় বা কাপড় পরে পরে নরম হয়। আবার বসতির বেলায় একই ক্রিয়ার মানে, তার চিহ্ন মিলিয়ে গেছে। অভিযোগকারীদের শব্দটির মানে হতে পারে 'বারবার ঘেঁটে তুমি এটা শিখেছ', আবার হতে পারে 'এ তো পুরোনো, জীর্ণ কথা'। দুই অর্থেই শব্দটা আয়াতের উৎসকে আল্লাহ ছাড়া অন্য কোথাও বসিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Darasta, Dārasta, Darasat",
+          "bn": "এক শব্দ, তিন কিরাআত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi counts seven readings of the word; he and al-Baghawi tie three to named readers. Darasta, you studied, is the reading of Madinah and Kufa per at-Tabari, and of 'the rest' per al-Qurtubi. Dārasta, you studied with others, is read by Ibn Kathir and Abu Amr; this Ibn Kathir is the reciter named beside Abu Amr, not the commentator quoted here. Al-Qurtubi adds Ibn Abbas, Sa'id b. Jubayr and Mujahid. Darasat, it has grown old, is read by Ibn Amir, with Ya'qub in al-Baghawi's list.",
+            "bn": "কুরতুবী শব্দটির সাতটি কিরাআত গোনেন। তিনি আর বাগাভী এর তিনটিকে নির্দিষ্ট কারীদের নামে উল্লেখ করেন। প্রথমটি দারাসতা: তুমি অধ্যয়ন করেছ। তাবারীর মতে এটি মদীনা আর কূফার কিরাআত, কুরতুবীর ভাষায় 'বাকিদের'। দ্বিতীয়টি দা-রাসতা: তুমি অন্যদের সঙ্গে মিলে পড়েছ। এটি ইবন কাসীর ও আবু আমরের কিরাআত। এখানকার ইবন কাসীর হলেন আবু আমরের পাশে উল্লিখিত কারী, এই লেখায় উদ্ধৃত তাফসীরকার নন। কুরতুবী এর সঙ্গে ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবাইর আর মুজাহিদের নাম যোগ করেন। তৃতীয়টি দারাসাত: পুরোনো হয়ে গেছে। এটি ইবন আমিরের কিরাআত, বাগাভীর তালিকায় সঙ্গে ইয়াকূবও আছেন।"
+          },
+          {
+            "en": "Each reading carries its own meaning. For darasta, at-Tabari relays Ibn Abbas: 'you read and learned', adding that Quraysh said it; Mujahid and ad-Dahhak say nearly the same, and as-Suddi 'you read the books'. For dārasta, Mujahid has 'you read to the Jews and they read to you'. Ibn Abbas, through Amr b. Kaysan, gives three verbs: you recited, you disputed, you argued. At-Tabari notes that the reports from Ibn Abbas differ, and he appears under both readings. For darasat, al-Hasan says: it has grown old and been effaced.",
+            "bn": "প্রতিটি কিরাআতের নিজস্ব অর্থ আছে। দারাসতা প্রসঙ্গে তাবারী ইবন আব্বাস (রাঃ)-এর কথা আনেন: 'তুমি পড়েছ আর শিখেছ', সঙ্গে জানান, কথাটা কুরাইশের। মুজাহিদ আর দাহহাক প্রায় একই কথা বলেন, আর সুদ্দী বলেন: 'তুমি কিতাবগুলো পড়েছ'। দা-রাসতা প্রসঙ্গে মুজাহিদের ব্যাখ্যা: 'তুমি ইহুদিদের পড়ে শুনিয়েছ, তারাও তোমাকে পড়ে শুনিয়েছে'। আমর ইবন কাইসানের সূত্রে ইবন আব্বাস (রাঃ) তিনটি ক্রিয়া বলেন: তুমি তিলাওয়াত করেছ, ঝগড়া করেছ, তর্ক করেছ। তাবারী জানান, ইবন আব্বাস (রাঃ) থেকে আসা বর্ণনাগুলো এক নয়। সত্যিই তাঁর নাম দুই কিরাআতের নিচেই পাওয়া যায়। দারাসাত প্রসঙ্গে হাসান বলেন: পুরোনো হয়ে মুছে গেছে।"
+          },
+          {
+            "en": "Qatada is reported to have read a fourth form, the passive durisat, it was read out. At-Tabari prefers darasta, you read and learned, because that is what the mushrikun used to say to the Prophet ﷺ, as Allah reports in 16:103, where they claim a human teaches him. He judges it closer to the truth than dārasta, which he glosses as you read with them and disputed with them. That is one scholar's preference; the readings tied to named readers stand side by side, and this article chooses none.",
+            "bn": "কাতাদা থেকে চতুর্থ একটি রূপও বর্ণিত: কর্মবাচ্যে দুরিসাত, অর্থাৎ এটা পড়ে শোনানো হয়েছে। তাবারীর পছন্দ দারাসতা, 'তুমি পড়েছ আর শিখেছ' অর্থে। কারণ মুশরিকরা নবী ﷺ-কে ঠিক এ কথাই বলত। আল্লাহ ১৬:১০৩-এ তাদের সে কথা জানিয়েছেন, যেখানে তারা দাবি করে, একজন মানুষ তাঁকে শেখায়। তাঁর বিচারে এটা দা-রাসতার চেয়ে সত্যের বেশি কাছাকাছি, যার ব্যাখ্যা তিনি দেন: তুমি তাদের সঙ্গে পড়েছ আর বিতর্ক করেছ। এটা একজন আলিমের পছন্দ। নির্দিষ্ট কারীদের নামে আসা কিরাআতগুলো পাশাপাশিই আছে, আর এই লেখা তাদের কোনোটিকে বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Tutor Found for Him",
+          "bn": "তাঁর জন্য খুঁজে আনা শিক্ষক"
+        },
+        "p": [
+          {
+            "en": "Whom did the accusers have in mind? The commentators give two answers. Al-Baghawi relays from Ibn Abbas that the people of Makkah, when the Prophet ﷺ recited the Qur'an to them, said: you learned it from Yasar and Jabr, two slaves taken captive from the Romans, and then you recite it to us claiming it is from Allah. Al-Qurtubi names the same two, Jabr and Yasar, as Christian slave youths in Makkah, and says the people of Makkah claimed that he learned from them.",
+            "bn": "অভিযোগকারীরা কার কথা ভাবছিল? তাফসীরকারেরা দুই রকম উত্তর দেন। বাগাভী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: নবী ﷺ যখন মক্কাবাসীকে কুরআন পড়ে শোনাতেন, তারা বলত, তুমি এটা শিখেছ ইয়াসার আর জাবরের কাছে। এরা দুজন ছিল রোমানদের থেকে বন্দি হয়ে আসা দাস। তারপর তুমি আমাদের পড়ে শোনাও আর দাবি করো, এটা আল্লাহর কাছ থেকে এসেছে। কুরতুবীও এই দুজনের নাম নেন, জাবর ও ইয়াসার। তাঁর বর্ণনায় তারা ছিল মক্কার দুই খ্রিস্টান দাস-তরুণ, আর মক্কাবাসী দাবি করত, তিনি তাদের কাছ থেকে শেখেন।"
+          },
+          {
+            "en": "The other answer is broader. Al-Baghawi relays al-Farra': they say you learned from the Jews. Ibn Kathir's own gloss has the mushrikun say: you studied with the People of the Book before you and learned from them. Al-Qurtubi links the dārasta reading to 25:4, where the disbelievers say others helped him with it, and remarks that all of this is the saying of the mushrikun. Ibn Kathir also cites 25:4 and 25:5, and 74:18 to 74:25, the man who thought and measured and then said this is only the word of a human.",
+            "bn": "অন্য উত্তরটা আরও ব্যাপক। বাগাভী ফাররার কথা আনেন: তারা বলত, তুমি ইহুদিদের কাছে শিখেছ। ইবন কাসীরের নিজের ব্যাখ্যায় মুশরিকরা বলছে: তোমার আগের আহলে কিতাবের সঙ্গে বসে তুমি অধ্যয়ন করেছ, তাদের কাছে শিখেছ। কুরতুবী দা-রাসতা কিরাআতকে ২৫:৪-এর সঙ্গে মেলান, যেখানে কাফিররা বলে, অন্য লোকেরা তাঁকে এ কাজে সাহায্য করেছে। তিনি মন্তব্য করেন, এর সবটাই মুশরিকদের কথা। ইবন কাসীর ২৫:৪ ও ২৫:৫ উদ্ধৃত করেন, আরও উদ্ধৃত করেন ৭৪:১৮ থেকে ৭৪:২৫। সেখানে এক লোক ভাবল, মাপজোখ করল, তারপর বলল, এ তো মানুষের কথা মাত্র।"
+          },
+          {
+            "en": "The answer to the charge is in the verse at-Tabari cites, 16:103: the tongue of the man they point to is foreign, and this is clear Arabic. This verse reports what the mushrikun of Makkah said against the Prophet ﷺ in his lifetime, and it licenses nothing against any living person or community. Nor does it put any charge on the two slaves named in the reports: the claim was made about them, not by them.",
+            "bn": "অভিযোগের জবাব তাবারীর উদ্ধৃত আয়াত ১৬:১০৩-এই আছে। তারা যার দিকে ইঙ্গিত করে, তার ভাষা অনারব, আর এ কুরআন স্পষ্ট আরবি। এই আয়াত জানায়, মক্কার মুশরিকরা নবী ﷺ-এর জীবদ্দশায় তাঁর বিরুদ্ধে কী বলেছিল। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। বর্ণনায় যে দুই দাসের নাম এসেছে, তাদের ঘাড়েও কোনো দোষ চাপে না। দাবিটা তোলা হয়েছিল তাদের নিয়ে, তারা নিজেরা তোলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So That, or So It Ended",
+          "bn": "উদ্দেশ্য, নাকি পরিণতি"
+        },
+        "p": [
+          {
+            "en": "The middle clause, wa-li-yaqulu darasta, raises a weighty question. Read flatly, 'so that they will say' could sound as if the verses were turned about in order to draw the accusation. Al-Baghawi gives two views, each introduced as 'it is said'. The first takes it as li-alla yaqulu, so that they not say it. As-Suddi, through at-Tabari, says the same, and at-Tabari's own gloss follows: We turn the verses about so that they will not claim he learned it from the People of the Book, and so stop denying him.",
+            "bn": "আয়াতের মাঝের অংশ, ওয়া লিয়াকূলূ দারাসতা, এক ভারী প্রশ্ন তোলে। সোজাসুজি পড়লে 'যাতে তারা বলে' শুনে মনে হতে পারে, অভিযোগটা টেনে আনার জন্যই আয়াত ঘুরিয়ে বলা হয়েছে। বাগাভী দুটি মত দেন, দুটিই 'বলা হয়' দিয়ে। প্রথম মতে অর্থ লিআল্লা ইয়াকূলূ: যাতে তারা এ কথা না বলে। তাবারীর সূত্রে সুদ্দীও তাই বলেন, আর তাবারীর নিজের ব্যাখ্যাও এই পথে। আমি আয়াত ঘুরিয়ে বলি, যাতে তারা দাবি না করে যে তিনি আহলে কিতাবের কাছে শিখেছেন, আর তাঁকে মিথ্যা বলা ছেড়ে দেয়।"
+          },
+          {
+            "en": "The second view calls it a lam of outcome, lam al-aqiba. Al-Baghawi illustrates it with 28:8: Pharaoh's household picked Musa (AS) up 'to be to them an enemy and a grief', though plainly they did not pick him up for that; that is how their affair turned out. Al-Qurtubi calls it lam as-sayrura and relays az-Zajjaj's comparison: so-and-so wrote this letter to his own death, that is, there his affair ended. So when the verses were turned about, their affair ended in their saying: you studied.",
+            "bn": "দ্বিতীয় মতে এই লাম পরিণতির লাম, লামুল আকিবা। বাগাভী উদাহরণ দেন ২৮:৮ দিয়ে। ফিরাউনের পরিবার মূসা (আঃ)-কে তুলে নিয়েছিল, 'যাতে তিনি তাদের শত্রু ও দুঃখের কারণ হন'। অথচ সবাই জানে, তারা সেজন্য তাঁকে তোলেনি। ব্যাপারটা শেষে সেদিকে গড়িয়েছিল, এই যা। কুরতুবী একে বলেন লামুস সাইরুরা, আর যাজ্জাজের একটি তুলনা আনেন: অমুক এই চিঠি লিখেছে নিজের মৃত্যুর জন্য, অর্থাৎ তার ব্যাপারটা শেষে সেখানে গিয়ে ঠেকেছে। তেমনি আয়াত যখন ঘুরিয়ে বলা হলো, তাদের ব্যাপারটা গিয়ে ঠেকল এই কথায়: তুমি অধ্যয়ন করেছ।"
+          },
+          {
+            "en": "Al-Qurtubi also relays a third meaning from an-Nahhas, who calls it good: We bring verse after verse so that they say 'you have read this to us', recalling the first by the last. An-Nahhas calls this the literal sense and az-Zajjaj's the figurative. On every reading, the accusation is the accusers' own. Ibn Kathir places the verse within Allah's complete wisdom, in leaving those people astray and in making the truth clear to these, and the verse's closing words take up the second.",
+            "bn": "কুরতুবী নাহহাস থেকে তৃতীয় একটি অর্থও আনেন, যাকে নাহহাস ভালো বলেছেন। আমি একের পর এক আয়াত আনি, যাতে তারা বলে, 'তুমি তো এটা আমাদের পড়ে শুনিয়েছ', আর পরেরটা দিয়ে আগেরটা মনে করে। নাহহাসের মতে এটাই আক্ষরিক অর্থ, আর যাজ্জাজের ব্যাখ্যা রূপক। যে ব্যাখ্যাই ধরা হোক, অভিযোগটা অভিযোগকারীদের নিজেদের। ইবন কাসীর আয়াতটিকে আল্লাহর পরিপূর্ণ হিকমাহর ভেতরে রাখেন: ওদের পথভ্রষ্ট থাকতে দেওয়াতেও, এদের কাছে সত্য স্পষ্ট করাতেও। আয়াতের শেষ কথাগুলো দ্বিতীয় দিকটাই তুলে ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clear to a People Who Know",
+          "bn": "যারা জানে, তাদের কাছে স্পষ্ট"
+        },
+        "p": [
+          {
+            "en": "Wa-li-nubayyinahu li-qawmin ya'lamun: and so that We make it clear for a people who know. Al-Qurtubi says the pronoun may refer to the saying and the turning, or to the Qur'an. At-Tabari reads it as making the truth clear to people who know it once it is shown them, and so follow and accept it, unlike those who go blind to it and only grow further from understanding. Ibn Kathir's gloss: a people who know the truth and follow it, and know falsehood and avoid it.",
+            "bn": "ওয়া লিনুবাইয়িনাহু লিকাওমিন ইয়ালামূন: আর যাতে আমি তা স্পষ্ট করি এমন লোকদের জন্য যারা জানে। কুরতুবী বলেন, সর্বনামটি বোঝাতে পারে ওই কথা আর ঘুরিয়ে বলাকে, অথবা কুরআনকে। তাবারীর পাঠে এর মানে, সত্যকে স্পষ্ট করা তাদের জন্য, যারা দেখানো হলেই সত্য চিনে নেয়, তারপর তা মানে ও গ্রহণ করে। তারা ওদের মতো নয়, যারা সত্যের সামনে অন্ধ হয়ে যায় আর বোঝা থেকে আরও দূরে সরে যায়। ইবন কাসীরের ব্যাখ্যা: এমন লোক, যারা সত্য চেনে আর তা অনুসরণ করে, মিথ্যা চেনে আর তা থেকে দূরে থাকে।"
+          },
+          {
+            "en": "Al-Baghawi relays from Ibn Abbas that these are Allah's allies, whom He guided aright, and records a further view: the turning of the verses makes one people wretched and another happy, so whoever says darasta is wretched and whoever has the truth made clear to him is happy. The Muyassar names them as the believers in the Messenger ﷺ and in what was sent down to him. Ibn Kathir sets the verse beside others where one revelation guides some and leaves others astray, such as 2:26, 17:82 and 41:44.",
+            "bn": "বাগাভী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এরা আল্লাহর আওলিয়া, যাদের তিনি সঠিক পথ দেখিয়েছেন। সঙ্গে আরেকটি মতও আনেন: আয়াতের এই ঘুরিয়ে বলাতেই একদল হয় হতভাগা, আরেকদল সৌভাগ্যবান। যে বলে 'দারাসতা', সে হতভাগা। আর যার সামনে সত্য স্পষ্ট হয়ে যায়, সে সৌভাগ্যবান। মুয়াসসার তাদের পরিচয় দেয়: যারা রাসূল ﷺ-এর উপর আর তাঁর কাছে যা নাযিল হয়েছে তার উপর ঈমান এনেছে। ইবন কাসীর আয়াতটিকে রাখেন সেই আয়াতগুলোর পাশে, যেখানে একই ওয়াহী কাউকে পথ দেখায়, কাউকে পথহারা রেখে দেয়, যেমন ২:২৬, ১৭:৮২ আর ৪১:৪৪।"
+          },
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to it. Ibn Kathir relays, from Ibn Mardawayh and from al-Hakim's Mustadrak, a report through Ubayy b. Ka'b about how the Prophet ﷺ taught him to recite this word. It reaches us here only as a relayed report, so it is mentioned and nothing is built on it. A sound narration that is not about this verse does, however, use the very verb at issue, in the same form as the reading dārasta.",
+            "bn": "এই আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না। ইবন কাসীর ইবন মারদুয়াহ আর হাকিমের মুসতাদরাক থেকে উবাই ইবন কাব (রাঃ)-এর সূত্রে একটি বর্ণনা আনেন। বিষয়: নবী ﷺ তাঁকে এই শব্দটি কীভাবে পড়তে শিখিয়েছিলেন। এখানে বর্ণনাটি শুধু অন্যের মাধ্যমে উদ্ধৃত হয়ে এসেছে, তাই কেবল উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি। তবে এই আয়াতের সঙ্গে যুক্ত নয় এমন একটি সহীহ বর্ণনায় ঠিক এই ক্রিয়াটিই এসেছে, দা-রাসতা কিরাআতের একই রূপে।"
+          },
+          {
+            "en": "Al-Bukhari records it as hadith 6, from Ibn Abbas: 'Allah's Messenger (ﷺ) was the most generous of all the people, and he used to reach the peak in generosity in the month of Ramadan when Gabriel met him. Gabriel used to meet him every night of Ramadan to teach him the Qur'an. Allah's Messenger (ﷺ) was the most generous person, even more generous than the strong uncontrollable wind (in readiness and haste to do charitable deeds).' The Arabic behind 'to teach him the Qur'an' is fa-yudarisuhu al-Qur'an: Jibril went over the Qur'an with him.",
+            "bn": "বুখারী ৬ নম্বর হাদীসে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: 'রাসূলুল্লাহ ﷺ ছিলেন মানুষের মধ্যে সবচেয়ে দানশীল। আর তাঁর দানশীলতা সবচেয়ে বেশি হতো রমযানে, যখন জিবরীল তাঁর সঙ্গে সাক্ষাৎ করতেন। রমযানের প্রতি রাতে জিবরীল তাঁর সঙ্গে দেখা করতেন আর তাঁর সঙ্গে কুরআন দাওর করতেন। কল্যাণের কাজে রাসূলুল্লাহ ﷺ ছিলেন মুক্ত বাতাসের চেয়েও বেশি দানশীল।' 'কুরআন দাওর করতেন' কথাটির আরবি হলো ফাইউদারিসুহুল কুরআন: জিবরীল তাঁর সঙ্গে কুরআন মিলিয়ে পড়তেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Verse Feels Old",
+          "bn": "আয়াত যখন পুরোনো লাগে"
+        },
+        "p": [
+          {
+            "en": "The reading darasat holds up a mirror the accusers never intended. At-Tabari glosses it: what you recite to us passed by us long ago, and its time has grown long. A believer who has heard a surah a hundred times can slip into that posture without a word: the verse begins, the mind supplies the ending, and nothing is learned. Yet this verse calls the turning of the signs a means of making things clear. The repetition is the method, not filler.",
+            "bn": "দারাসাত কিরাআতটা এমন এক আয়না সামনে ধরে, যা অভিযোগকারীরা কখনো চায়নি। তাবারী এর ব্যাখ্যা দেন: তুমি আমাদের যা পড়ে শোনাও, তা অনেক আগেই আমাদের সামনে দিয়ে চলে গেছে, তার সময় অনেক দীর্ঘ হয়ে গেছে। যে মুমিন একটি সূরা শতবার শুনেছে, সে মুখে কিছু না বলেও এই ভঙ্গিতে ঢুকে পড়তে পারে। আয়াত শুরু হয়, মন নিজেই শেষটা জুগিয়ে দেয়, শেখা হয় না কিছুই। অথচ এই আয়াত নিদর্শন ঘুরিয়ে বলাকেই স্পষ্ট করার উপায় বলছে। পুনরাবৃত্তি এখানে পদ্ধতি, বাড়তি কথা নয়।"
+          },
+          {
+            "en": "The accusation also shows a habit worth unlearning. The accusers never asked whether what was recited was true; they asked where he got it, and answered with a tutor. At-Tabari's people who know do the opposite: when the truth is made clear, they follow and accept it. Put that test to yourself with any verse. Pause at a passage you could recite half asleep, ask what it makes clear today, and ask Allah to place you among those for whom the turning ends in clarity.",
+            "bn": "অভিযোগটা এমন এক অভ্যাসও দেখায়, যা ছাড়া দরকার। যা পড়ে শোনানো হচ্ছিল তা সত্য কি না, অভিযোগকারীরা সে প্রশ্ন তোলেনি। তারা জানতে চেয়েছে, তিনি এটা কোথা থেকে পেলেন, আর উত্তরে একজন শিক্ষক বানিয়ে নিয়েছে। তাবারীর বর্ণনায় যারা জানে, তারা করে ঠিক উল্টো। সত্য স্পষ্ট হলে তারা তা মানে, গ্রহণ করে। যেকোনো আয়াতে নিজেকে এই পরীক্ষায় ফেলুন। আধো ঘুমেও পড়ে ফেলতে পারেন এমন কোনো অংশে থামুন। ভাবুন, আজ সে কী স্পষ্ট করছে। আর আল্লাহর কাছে চান, তিনি যেন আপনাকে তাদের দলে রাখেন, ঘুরিয়ে বলা যাদের কাছে শেষ পর্যন্ত স্পষ্টতা আনে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:107": {
     "sections": [
       {

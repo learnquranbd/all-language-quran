@@ -43499,6 +43499,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Treat your faith as a life and a light Allah gave you, walk by it among people, and ask whether your deeds look good only because they were made to seem so.",
     "lessonBn": "ঈমানকে আল্লাহর দেওয়া জীবন আর আলো হিসেবে দেখুন, মানুষের মাঝে সেই আলোয় চলুন, আর যাচাই করুন আপনার আমল আপনার চোখে ভালো লাগছে শুধু সাজিয়ে দেখানো হয়েছে বলেই কি না।"
+  },
+  "6:105": {
+    "reflectionEn": "Allah turns His signs over and over, from one side and then another: the rain and the palm, the dawn and the night, the answer to those who gave Him sons and daughters. The same verses reach two kinds of listener. One says: you studied this, you learned it from someone. The other, a people who know, find the matter made clear. Nothing in the verses changed between the two; the listener did. One reading of their word means worn out with age, as if they had heard it all before. That is a trap for a believer too. When a familiar verse comes round again, do I let it teach me, or wave it off because I already know it?",
+    "reflectionBn": "আল্লাহ তাঁর নিদর্শনগুলো বারবার ঘুরিয়ে বলেন, কখনো এক দিক থেকে, কখনো আরেক দিক থেকে। কোথাও বৃষ্টি আর খেজুরগাছ, কোথাও ভোর আর রাত, কোথাও তাদের জবাব যারা তাঁর জন্য পুত্র-কন্যা বানিয়েছিল। একই আয়াত পৌঁছায় দুই রকম শ্রোতার কাছে। একদল বলে: এসব তুমি পড়ে শিখেছ, কারও কাছ থেকে নিয়েছ। আরেক দল, যারা জানে, তাদের কাছে বিষয়টা স্পষ্ট হয়ে যায়। দুইয়ের মাঝে আয়াত বদলায়নি, বদলেছে শ্রোতা। তাদের মুখের শব্দটির এক কিরাআতে অর্থ দাঁড়ায়: পুরোনো হয়ে জীর্ণ, যেন সব আগেই শোনা। মুমিনের জন্যও এ এক ফাঁদ। চেনা কোনো আয়াত যখন আবার সামনে আসে, আমি কি তাকে কিছু শেখাতে দিই, নাকি জানা কথা বলে পাশ কাটিয়ে যাই?",
+    "pointsEn": [
+      "Which verse do I know so well that I no longer listen to it, and what might it say if I heard it as new?",
+      "When the Qur'an repeats a point, do I ask why it is being repeated to me, or treat the repetition as filler?",
+      "Have I ever brushed aside something true by asking where the speaker got it from, instead of asking whether it is true?",
+      "Am I among the people who know, ready to follow the truth once it is clear, or do I wait until it suits me?",
+      "Which passage could I read slowly this week, as someone being taught it for the first time?"
+    ],
+    "pointsBn": [
+      "কোন আয়াত আমার এত চেনা যে এখন আর মন দিয়ে শুনি না? নতুন করে শুনলে সে আমাকে কী বলত?",
+      "কুরআন যখন একই কথা আবার বলে, আমি কি ভাবি কেন কথাটা আমাকে আবার বলা হচ্ছে, নাকি পুনরাবৃত্তিকে বাড়তি কথা ধরে নিই?",
+      "কোনো সত্য কথা সত্য কি না তা না ভেবে, বক্তা কোথা থেকে পেল সেই প্রশ্ন তুলে কি কখনো তা উড়িয়ে দিয়েছি?",
+      "আমি কি তাদের দলে, যারা জানে এবং সত্য স্পষ্ট হলেই তা মেনে নেয়, নাকি নিজের সুবিধামতো সময়ের অপেক্ষায় থাকি?",
+      "এ সপ্তাহে কোন অংশটা ধীরে পড়তে পারি, যেন প্রথমবার কেউ আমাকে শেখাচ্ছে?"
+    ],
+    "lessonEn": "When the Qur'an turns a point over once more, listen as someone being taught, not as someone who has heard it all before.",
+    "lessonBn": "কুরআন যখন কোনো কথা আরেকবার ঘুরিয়ে বলে, সব আগেই শোনা লোকের মতো নয়, শিখতে বসা মানুষের মতো শুনুন।"
   }
 };
 
