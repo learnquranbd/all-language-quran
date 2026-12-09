@@ -48053,6 +48053,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh your words about Allah, for creation nearly breaks at a false one; keep the testimony of His Oneness on your tongue, and never think the door of repentance closed.",
     "lessonBn": "আল্লাহকে নিয়ে কথা বলার আগে ওজন করে নিন, কারণ একটি মিথ্যা কথায় সৃষ্টিজগৎ প্রায় ভেঙে পড়ে। তাঁর একত্বের সাক্ষ্য মুখে ধরে রাখুন, আর তওবার দরজা কখনো বন্ধ ভাববেন না।"
+  },
+  "19:59": {
+    "reflectionEn": "One verse earlier, the favoured prophets fell down weeping when the verses of the Most Merciful were recited to them. Then the sentence turns: after them came successors who lost the prayer and followed their appetites. Nothing dramatic is described. No idol is raised, no war declared. The loss happens quietly: a prayer pushed to the edge of its time, a bow rushed through, a mosque left for the shop, a want allowed to walk in front. The warning is set right beside the praise, so that I can measure the distance between the two pictures. Which of them does my ordinary day resemble? And the very next verse keeps a door open for whoever turns back, believes and does good.",
+    "reflectionBn": "ঠিক আগের আয়াতে অনুগ্রহপ্রাপ্ত নবীরা দয়াময়ের আয়াত শুনে কাঁদতে কাঁদতে সাজদায় লুটিয়ে পড়েছিলেন। তারপরই বাক্য মোড় নেয়: তাঁদের পরে এল এমন উত্তরসূরিরা, যারা নামায হারাল আর লালসার পেছনে ছুটল। এখানে নাটকীয় কিছু নেই। কোনো মূর্তি দাঁড় করানো হয়নি, কোনো যুদ্ধও ঘোষণা হয়নি। ক্ষতিটা ঘটে চুপিসারে। নামায ঠেলে দেওয়া হয় ওয়াক্তের একেবারে কিনারায়, রুকু সারা হয় তাড়াহুড়ায়, মসজিদ ফেলে মানুষ দোকানে বসে থাকে, কোনো এক চাওয়া সবার আগে আগে হাঁটে। প্রশংসার ঠিক পাশেই সতর্কবাণীটা রাখা, যাতে দুই ছবির মাঝের দূরত্ব আমি নিজেই মেপে দেখতে পারি। আমার সাধারণ একটা দিন কোন ছবির মতো? আর পরের আয়াতটাই দরজা খোলা রাখে: যে ফিরে আসে, ঈমান আনে আর নেক আমল করে, তার জন্য।",
+    "pointsEn": [
+      "Which of my prayers this week was prayed at the very edge of its time, and what did I let go ahead of it?",
+      "When I bow and prostrate, do I stay still long enough for it to be prayer, or do I only pass through the positions?",
+      "Which desire has quietly earned the right to set my timetable before the prayer does?",
+      "If the prayer is the pillar of the religion, what else in my religion is sagging because that pillar is weak?",
+      "Do I read a warning like this one about other people, or do I let it read me first?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমার কোন নামাযটা ওয়াক্তের একেবারে শেষ কিনারায় পড়েছি, আর তার আগে কোন কাজটাকে জায়গা ছেড়ে দিয়েছি?",
+      "রুকু আর সাজদায় গিয়ে কি আমি এতটা স্থির থাকি যে সেটা সত্যিই নামায হয়, নাকি শুধু ভঙ্গিগুলো পার হয়ে যাই?",
+      "কোন চাওয়াটা চুপচাপ এমন জায়গা করে নিয়েছে যে আমার দিনের সময়সূচি নামাযের আগে সে-ই ঠিক করে দেয়?",
+      "নামায যদি দ্বীনের খুঁটি হয়, তবে সেই খুঁটি দুর্বল বলে আমার দ্বীনের আর কোন কোন দিক হেলে পড়ছে?",
+      "এমন সতর্কবাণী কি আমি অন্যদের নিয়ে পড়ি, নাকি আগে তাকে আমার নিজের হিসাব নিতে দিই?"
+    ],
+    "lessonEn": "Guard the prayer in its time and in its stillness, and never let an appetite walk ahead of it; losing the prayer is how the rest of the religion is lost.",
+    "lessonBn": "নামাযকে তার ওয়াক্তে আর তার স্থিরতায় আগলে রাখুন, কোনো লালসাকে তার আগে হাঁটতে দেবেন না। নামায হারালেই দ্বীনের বাকি সব একে একে হারিয়ে যায়।"
   }
 };
 

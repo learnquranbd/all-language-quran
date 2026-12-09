@@ -4551,6 +4551,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:59": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Sentence Turns Downward",
+          "bn": "বাক্যের মোড় নিচের দিকে"
+        },
+        "p": [
+          {
+            "en": "The verse before this one closes the surah's roll of prophets with a picture of what revelation did to them (19:58). This verse opens with fa, and the line breaks: fa-khalafa min ba'dihim khalf, then there came after them successors. At-Tabari reads it as evil successors arising on the earth after the favoured prophets whom the surah has named and described. Ibn Kathir sets the two parties side by side: once Allah has described the blessed, who kept His limits and did what He commanded, He mentions other generations who came after them.",
+            "bn": "আগের আয়াতে সূরার নবী-তালিকা শেষ হয়েছে একটা ছবি দিয়ে: ওহি তাঁদের উপর কী প্রভাব ফেলত (১৯:৫৮)। এ আয়াত শুরু হয় ফা দিয়ে, আর সেখানেই ধারা ভেঙে যায়: ফাখালাফা মিম বা'দিহিম খালফ, অতঃপর তাঁদের পরে এল উত্তরসূরিরা। তাবারীর ব্যাখ্যায়, এ সূরা যে অনুগ্রহপ্রাপ্ত নবীদের নাম নিয়েছে আর গুণ বর্ণনা করেছে, তাঁদের পরে জমিনে মন্দ উত্তরসূরিদের উদ্ভব হলো। ইবন কাসীর দুই দলকে পাশাপাশি দাঁড় করান। আল্লাহ আগে সৌভাগ্যবানদের কথা বলেছেন, যারা তাঁর সীমা রক্ষা করত আর হুকুম পালন করত। তারপর বলছেন পরে আসা অন্য প্রজন্মগুলোর কথা।"
+          },
+          {
+            "en": "One vowel separates praise from blame in the noun: al-Baghawi notes that khalaf, with a fatha, is a righteous successor and khalf, without one, a corrupt one, and Ma'arif al-Qur'an gives the same from al-Mazhari. Al-Qurtubi glosses the word here as bad offspring and refers its fuller discussion back to al-A'raf. As-Sa'di hears the root itself in it: those who came after went back, to what lies behind, and exchanged what they had been commanded for something else.",
+            "bn": "বিশেষ্যটিতে একটিমাত্র স্বরচিহ্নের ফারাকে প্রশংসা আর নিন্দা আলাদা হয়ে যায়। বাগাভী জানান, লামে যবর দিয়ে খালাফ মানে নেককার উত্তরসূরি, আর সাকিন দিয়ে খালফ মানে অসৎ উত্তরসূরি। মাআরিফুল কুরআনও মাযহারী থেকে একই কথা আনে। কুরতুবী এখানে শব্দটির অর্থ করেন মন্দ সন্তান, আর বিস্তারিত আলোচনার জন্য সূরা আ'রাফে তাঁর আগের কথার দিকে ফিরিয়ে দেন। সা'দী শব্দের মূলেই অর্থটা শুনতে পান: পরে যারা এল, তারা পেছনের দিকে ফিরে গেল, আর যে হুকুম পেয়েছিল তা বদলে ফেলল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming the Later Generation",
+          "bn": "পরের প্রজন্মটি কারা"
+        },
+        "p": [
+          {
+            "en": "Who these successors were is disputed. Al-Baghawi reports as-Suddi: the Jews and those who joined them. Al-Qurtubi reports Mujahid saying the Christians, who came after the Jews. A further view places them in this umma at the end of time. At-Tabari and Ibn Kathir give it from Mujahid, who pictures the Hour drawing near and the righteous of Muhammad's umma gone, with people falling on each other in the lanes, which his transmitters gloss as fornication. They add 'Ikrima and 'Ata', and al-Baghawi adds Qatada.",
+            "bn": "এই উত্তরসূরিরা কারা, তা নিয়ে মতভেদ আছে। বাগাভী সুদ্দী থেকে আনেন: ইহুদিরা আর যারা তাদের সঙ্গে মিশেছিল। কুরতুবী মুজাহিদ থেকে আনেন: খ্রিস্টানরা, যারা ইহুদিদের পরে এসেছিল। আরেক মত তাদের রাখে এই উম্মতের ভেতরে, শেষ যামানায়। তাবারী ও ইবন কাসীর মতটা আনেন মুজাহিদ থেকে। তাঁর বর্ণনায় কিয়ামত কাছে এসে গেছে, মুহাম্মাদ ﷺ-এর উম্মতের নেককারেরা চলে গেছেন, আর মানুষ গলিপথে একে অপরের উপর চড়াও হচ্ছে। বর্ণনাকারীরা এর ব্যাখ্যা করেছেন যিনা বলে। তাঁরা এ মতে ইকরিমা ও আতাকেও যোগ করেন, আর বাগাভী যোগ করেন কাতাদাকে।"
+          },
+          {
+            "en": "Al-Qurtubi lists Muhammad ibn Ka'b al-Qurazi with Mujahid and 'Ata' for that view, then qualifies it: people of this description will exist in this umma, not that they are the ones the verse means. At-Tabari reads the successors as disbelievers, because the next verse excepts whoever repents and believes (19:60); had they been believers, he argues, the exception would not single out those who came to believe. Ibn Kathir also relays, from Ibn Abi Hatim and Ahmad, a narration from Abu Sa'id al-Khudri raised to the Prophet ﷺ on these successors; it is not graded there, so it is only mentioned.",
+            "bn": "কুরতুবী এই মতে মুজাহিদ ও আতার সঙ্গে মুহাম্মাদ ইবন কা'ব কুরাযীর নামও রাখেন। তারপর একটা শর্ত জুড়ে দেন: এর মানে এই উম্মতে এমন গুণের লোক থাকবে, এ নয় যে আয়াতটি তাদেরকেই বোঝাচ্ছে। তাবারী এই উত্তরসূরিদের কাফির বলে পড়েন। কারণ পরের আয়াত ব্যতিক্রম করেছে তাদের, যারা তওবা করে আর ঈমান আনে (১৯:৬০)। তাঁর যুক্তি, বর্ণিত লোকেরা মুমিন হলে ব্যতিক্রমে ঈমান আনাদের আলাদা করে বলার দরকার পড়ত না। ইবন কাসীর ইবন আবী হাতিম ও আহমাদ থেকে আবু সাঈদ খুদরী (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনাও আনেন এই উত্তরসূরিদের প্রসঙ্গে। সেখানে এর কোনো মান নির্ণয় নেই, তাই এখানে শুধু উল্লেখটুকু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abandoned, or Pushed Late",
+          "bn": "একেবারে ছাড়া, নাকি পিছিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir first says why the charge weighs so much: whoever loses the prayer, the pillar of the religion and the best of deeds, loses the other obligations more. As-Sa'di says the same, and 'Umar wrote it to his governors (Ma'arif al-Qur'an, from Malik's Muwatta'). Al-Qurtubi calls the verse a plain text that losing the prayer is a ruinous major sin, with no disagreement on it, and notes that Ibn Mas'ud and al-Hasan read al-salawat, in the plural.",
+            "bn": "ইবন কাসীর আগে বলে নেন, অভিযোগটা কেন এত ভারী। নামায দ্বীনের খুঁটি আর আমলের মধ্যে সেরা, তাই যে তা নষ্ট করে, সে বাকি ফরযগুলো আরও বেশি নষ্ট করে। সা'দীও একই কথা বলেন, আর উমর (রাঃ) তাঁর গভর্নরদের কাছে এ কথাই লিখেছিলেন (মাআরিফুল কুরআন, মুয়াত্তা মালিক থেকে)। কুরতুবী বলেন, এ আয়াত স্পষ্ট দলিল যে নামায নষ্ট করা ধ্বংসকারী কবীরা গুনাহ, আর এতে কোনো মতভেদ নেই। তিনি আরও জানান, ইবন মাসঊদ (রাঃ) ও হাসান পড়েছেন বহুবচনে, আস-সালাওয়াত।"
+          },
+          {
+            "en": "Then the commentators divide over what ada'u, they lost, means. Some say it is abandoning the prayer altogether. Ibn Kathir names Muhammad ibn Ka'b al-Qurazi, Ibn Zayd and as-Suddi, and says Ibn Jarir chose it. At-Tabari draws his reason again from the exception in the next verse: those described were disbelievers who did not pray to Allah or carry out any obligation for Him, sinners who had preferred their own desires to obeying Him. Al-Qurtubi reports al-Qurazi's view more sharply still, as a losing that was disbelief and denial of the prayer.",
+            "bn": "এরপর তাফসীরকারেরা ভাগ হয়ে যান আদাউ, অর্থাৎ তারা হারাল, শব্দের অর্থ নিয়ে। এক পক্ষ বলেন, এর মানে নামায একেবারে ছেড়ে দেওয়া। ইবন কাসীর এ মতে মুহাম্মাদ ইবন কা'ব কুরাযী, ইবন যায়দ ও সুদ্দীর নাম নেন, আর বলেন ইবন জারীর এটিই বেছে নিয়েছেন। তাবারী আবার পরের আয়াতের ব্যতিক্রম থেকেই যুক্তি টানেন। তাঁর মতে বর্ণিত লোকেরা ছিল কাফির, তারা আল্লাহর জন্য নামায পড়ত না, তাঁর কোনো ফরয আদায় করত না। তারা ছিল ফাসিক, আল্লাহর আনুগত্যের চেয়ে নিজের লালসাকে বড় করে দেখেছিল। কুরতুবী কুরাযীর মতটা আরও কড়া ভাষায় আনেন: এ ছিল কুফর আর নামাযকে অস্বীকার করার মতো নষ্ট করা।"
+          },
+          {
+            "en": "The other side says they lost its times. Al-Qasim ibn Mukhaymira, in at-Tabari and Ibn Kathir: they only lost the times, and had it been leaving it, it would have been kufr. Ibn Mas'ud was told that Allah mentions prayer often, as in 107:5, 70:23 and 23:9; he said these mean its times, and when they said they had taken them to mean leaving it, he replied that this would be kufr. Masruq called its neglect delaying it past its time. Al-Baghawi adds Ibrahim, and Sa'id ibn al-Musayyib's example: not praying zuhr until 'asr arrives, nor 'asr until sunset.",
+            "bn": "অন্য পক্ষ বলেন, তারা নামাযের ওয়াক্ত হারিয়েছিল। তাবারী ও ইবন কাসীরে কাসিম ইবন মুখাইমিরার কথা: তারা কেবল ওয়াক্তগুলো নষ্ট করেছিল, ছেড়ে দেওয়া হলে তো তা কুফর হতো। ইবন মাসঊদ (রাঃ)-কে বলা হলো, আল্লাহ কুরআনে নামাযের কথা অনেকবার বলেছেন, যেমন ১০৭:৫, ৭০:২৩ ও ২৩:৯ আয়াতে। তিনি বললেন, এসবের মানে ওয়াক্তমতো পড়া। লোকেরা বলল, আমরা তো ভেবেছিলাম এর মানে ছেড়ে দেওয়া। তিনি জবাব দিলেন, সেটা তো কুফর। মাসরূক বলেছেন, নামাযে অবহেলা মানে ওয়াক্ত পেরিয়ে পিছিয়ে দেওয়া। বাগাভী যোগ করেন ইবরাহীমকে, আর সাঈদ ইবনুল মুসায়্যিবের উদাহরণ: আসর না আসা পর্যন্ত যোহর না পড়া, সূর্য না ডোবা পর্যন্ত আসর না পড়া।"
+          },
+          {
+            "en": "At-Tabari keeps a small scene behind this view. 'Umar ibn 'Abd al-'Aziz sent a man to Egypt on business that was urgent for the Muslims. It was a Friday, and he told him not to leave before he had prayed, and not to let the urgency of his errand make him delay the prayer past its time, since he would be praying it in any case. Then he recited this verse and said that their losing it was not leaving it; they lost the time. Ma'arif al-Qur'an counts delay as the view of most commentators.",
+            "bn": "এই মতের পেছনে তাবারী একটা ছোট দৃশ্য ধরে রেখেছেন। উমর ইবন আবদুল আযীয মুসলমানদের এক জরুরি কাজে এক লোককে মিসরে পাঠাচ্ছিলেন। দিনটা ছিল জুমুআর। তিনি লোকটিকে বললেন, নামায না পড়ে রওনা দেবে না। যে কাজে পাঠাচ্ছি তার তাড়ায় নামাযকে ওয়াক্ত পার করে পিছিয়ে দিও না, কারণ পড়তে তো তোমাকে হবেই। তারপর তিনি এ আয়াত তিলাওয়াত করে বললেন, তাদের নামায নষ্ট করা মানে ছেড়ে দেওয়া ছিল না, তারা ওয়াক্ত নষ্ট করেছিল। মাআরিফুল কুরআন জানায়, বেশির ভাগ তাফসীরকারের মত এই পিছিয়ে দেওয়ার পক্ষেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prayed, Yet Never Prayed",
+          "bn": "পড়েও যে নামায হয়নি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi widens the second view and calls it the sound view: losing the prayer is losing its times and failing to give it its due, so that a prayer performed with its due left out is not valid and does not suffice. His first proof is the man in Muslim's Sahih who prayed, came and greeted the Prophet ﷺ, and was sent back three times because he had not prayed, until he asked to be taught and was told to settle into stillness in his bowing, his standing and his prostration.",
+            "bn": "কুরতুবী দ্বিতীয় মতটিকে আরও প্রশস্ত করেন এবং একেই সঠিক বলেন। তাঁর মতে নামায নষ্ট করা মানে ওয়াক্ত নষ্ট করা আর নামাযের হক আদায় না করা। হক বাদ দিয়ে পড়া নামায শুদ্ধ হয় না, যথেষ্টও হয় না। তাঁর প্রথম দলিল সহীহ মুসলিমের সেই লোক, যিনি নামায পড়ে এসে নবী ﷺ-কে সালাম দিলেন। নবী ﷺ তাঁকে তিনবার ফেরত পাঠালেন, কারণ তাঁর নামায হয়নি। শেষে তিনি শিখিয়ে দেওয়ার অনুরোধ করলেন। তখন তাঁকে বলা হলো রুকুতে, দাঁড়ানোতে আর সাজদায় ধীরস্থির হয়ে থামতে।"
+          },
+          {
+            "en": "He then cites at-Tirmidhi, from Abu Mas'ud al-Ansari, that Allah's Messenger ﷺ said: \"The Salat is not acceptable if a man is not at rest - meaning his back - while bowing and prostrating.\" At-Tirmidhi grades it hasan sahih and says the people of knowledge among the Companions and after them acted on it; ash-Shafi'i, Ahmad and Ishaq held such a prayer invalid. Al-Qurtubi's summing up runs as a chain: whoever does not guard its wudu', its bowing and its prostration has not guarded it, and whoever has not guarded it has lost it.",
+            "bn": "এরপর তিনি তিরমিযী থেকে আনেন আবু মাসঊদ আনসারী (রাঃ)-এর বর্ণনা, আল্লাহর রাসূল ﷺ বলেছেন: \"যে নামাযে মানুষ রুকু ও সাজদায় তার পিঠ সোজা করে স্থির করে না, সে নামায যথেষ্ট হয় না।\" (আমাদের অনুবাদ) তিরমিযী একে হাসান সহীহ বলেছেন। তিনি জানান, সাহাবি ও তাঁদের পরের আলেমদের আমল এর উপরেই, আর শাফেঈ, আহমাদ ও ইসহাকের মতে এমন নামায বাতিল। কুরতুবীর সারকথা শিকলের মতো গাঁথা: যে নামাযের ওযু, রুকু আর সাজদা রক্ষা করে না, সে নামায রক্ষা করেনি। আর যে নামায রক্ষা করেনি, সে তা নষ্ট করেছে।"
+          },
+          {
+            "en": "Hudhayfa's word, which al-Qurtubi gives from al-Bukhari, is his own as a Companion. In al-Bukhari he sees a man not completing his bowing and prostration and tells him he has not prayed, and that if he died he would die off the natural way on which Allah fashioned Muhammad ﷺ; an-Nasa'i's wording, which al-Qurtubi follows, adds that the man had prayed so for forty years. Ma'arif al-Qur'an adds, from al-Qurtubi and al-Bahr al-Muhit, praying at home instead of in congregation. Al-Muyassar holds three meanings together: leaving it, missing its time, or dropping its pillars.",
+            "bn": "হুযায়ফা (রাঃ)-এর কথাটি কুরতুবী আনেন বুখারী থেকে, আর তা একজন সাহাবির নিজের কথা। বুখারীর বর্ণনায় তিনি দেখলেন এক লোক রুকু-সাজদা পুরো করছে না। তিনি বললেন, তোমার নামায হয়নি, আর এ অবস্থায় মারা গেলে তুমি মারা যাবে সেই ফিতরাতের বাইরে, যার উপর আল্লাহ মুহাম্মাদ ﷺ-কে সৃষ্টি করেছেন। কুরতুবী নাসাঈর শব্দ অনুসরণ করেন, তাতে আছে লোকটি চল্লিশ বছর ধরে এভাবে নামায পড়ছিল। মাআরিফুল কুরআন কুরতুবী ও আল-বাহরুল মুহীত থেকে আনে জামাআত ছেড়ে ঘরে নামায পড়ার মত। মুয়াসসার তিনটি অর্থই একসঙ্গে ধরে: একেবারে ছেড়ে দেওয়া, ওয়াক্ত হারানো, অথবা রুকনগুলো বাদ দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Appetite Walking in Front",
+          "bn": "লালসা যখন সামনে হাঁটে"
+        },
+        "p": [
+          {
+            "en": "Wa-ttaba'u sh-shahawat: and they followed desires. Al-Baghawi glosses it as sins and drinking wine, meaning they preferred their own desires to obeying Allah, the phrase at-Tabari also uses. As-Sa'di makes it the cause of the first charge: their aims turned toward their desires and were set ahead of Allah's rights, so they took whatever appeared to them by whatever way it came, and the losing of His rights grew out of that. Ibn Kathir pictures them turning to the world's pleasures, content with this life and at ease in it.",
+            "bn": "ওয়াত্তাবাউশ শাহাওয়াত: আর তারা লালসার অনুসরণ করল। বাগাভীর ব্যাখ্যায় এ হলো গুনাহ আর মদপান। অর্থাৎ তারা আল্লাহর আনুগত্যের চেয়ে নিজের লালসাকে বড় করে দেখেছিল। তাবারীও একই শব্দ ব্যবহার করেন। সা'দী একে প্রথম অভিযোগের কারণ বানান। তাদের মনোযোগ ঘুরে গিয়েছিল নিজেদের খায়েশের দিকে, আর সেগুলোকে তারা আল্লাহর হকের আগে বসিয়েছিল। ফলে যা সামনে পড়ত, যেভাবে পারত হাতিয়ে নিত। আল্লাহর হক নষ্ট হওয়া জন্ম নিয়েছিল সেখান থেকেই। ইবন কাসীরের ছবিতে তারা দুনিয়ার ভোগের দিকে ঝুঁকে পড়েছে, এই জীবনেই খুশি আর এতেই নিশ্চিন্ত।"
+          },
+          {
+            "en": "Al-Qurtubi defines shahawat as whatever suits a person and pleases him and from which he does not guard himself. He reports from 'Ali that it is building tall, riding what draws the eye and dressing to be noticed, a report Ma'arif al-Qur'an repeats, and calls 'Ali's list one part of that wider meaning. Al-Hasan al-Basri said they left the mosques idle and clung to their estates and crafts.",
+            "bn": "কুরতুবী শাহাওয়াতের সংজ্ঞা দেন এভাবে: যা মানুষের মনমতো, যা তাকে খুশি করে আর যা থেকে সে নিজেকে বাঁচিয়ে চলে না। তিনি আলী (রাঃ) থেকে আনেন: উঁচু দালান গড়া, চোখ টানে এমন বাহনে চড়া আর লোকের নজরে পড়ার মতো পোশাক পরা। মাআরিফুল কুরআনও এ বর্ণনা আনে। কুরতুবী বলেন, আলী (রাঃ)-এর তালিকা ওই বড় অর্থেরই একটা অংশ। হাসান বসরী বলেছেন, তারা মসজিদ খালি ফেলে রেখে নিজেদের জমিজমা আর কারবারে লেগে থাকল।"
+          },
+          {
+            "en": "Al-Qurtubi ties the word to a report he says is in the Sahih. Muslim records it from Anas, that Allah's Messenger ﷺ said: \"The Paradise is surrounded by hardships and the Hell-Fire is surrounded by temptations.\" Muslim places it in his Sahih without further comment. Set beside the verse, the report gives the two charges a common shape: what the successors let go asked something hard of the self, and what they followed was what the self wanted.",
+            "bn": "কুরতুবী শব্দটিকে জুড়ে দেন এমন এক বর্ণনার সঙ্গে, যা তাঁর ভাষায় সহীহতে আছে। মুসলিম তা আনাস (রাঃ) থেকে বর্ণনা করেছেন, আল্লাহর রাসূল ﷺ বলেছেন: \"জান্নাতকে ঘিরে রাখা হয়েছে কষ্টকর জিনিস দিয়ে, আর জাহান্নামকে ঘিরে রাখা হয়েছে লালসার জিনিস দিয়ে।\" (আমাদের অনুবাদ) মুসলিম এটি তাঁর সহীহতে রেখেছেন, আলাদা কোনো মন্তব্য করেননি। আয়াতের পাশে রাখলে হাদীসটি দুই অভিযোগকে এক ছাঁচে ফেলে। উত্তরসূরিরা যা ছেড়ে দিল, তা নফসের কাছে কঠিন কিছু দাবি করত। আর যার পেছনে ছুটল, তা ছিল নফসের চাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ghayy, a Valley and a Loss",
+          "bn": "গাই: উপত্যকা, আবার ক্ষতিও"
+        },
+        "p": [
+          {
+            "en": "Fa-sawfa yalqawna ghayya: so they will meet ghayy. The word's ordinary sense is straying, and Ma'arif al-Qur'an notes it is the opposite of rushd, right guidance. Many early authorities took it here as a place. At-Tabari gives Ibn Mas'ud's words through Abu 'Ubayda: a river in Jahannam, foul in taste and far in depth, and in other chains a valley. He adds 'Abdullah ibn 'Amr: a valley in Jahannam. Ibn Kathir adds Abu 'Iyad, a valley of pus and blood, and al-Baghawi gives Wahb and 'Ata' in much the same terms.",
+            "bn": "ফাসাওফা ইয়ালকাওনা গাইয়া: অচিরেই তারা গাই-এর সম্মুখীন হবে। শব্দটির সাধারণ অর্থ পথভ্রষ্টতা। মাআরিফুল কুরআন জানায়, এটি রুশদ, অর্থাৎ সঠিক পথের উল্টো। পূর্বসূরিদের অনেকে এখানে শব্দটিকে একটি জায়গার নাম ধরেছেন। তাবারী আবু উবায়দার সূত্রে ইবন মাসঊদ (রাঃ)-এর কথা আনেন: জাহান্নামের একটি নদী, যার স্বাদ জঘন্য আর গভীরতা অনেক দূর। অন্য সূত্রে তিনি বলেছেন একটি উপত্যকা। তাবারী আবদুল্লাহ ইবন আমর (রাঃ)-এর কথাও আনেন: জাহান্নামের একটি উপত্যকা। ইবন কাসীর যোগ করেন আবু ইয়াযকে, পুঁজ আর রক্তের উপত্যকা। বাগাভী প্রায় একই ভাষায় ওয়াহব ও আতার কথা আনেন।"
+          },
+          {
+            "en": "Others read it as an outcome. Ibn 'Abbas, through 'Ali ibn Abi Talha, said loss, and al-Baghawi gives ad-Dahhak with the same; Ibn Kathir's own gloss is loss on the Day of Resurrection. Ibn Zayd and Qatada said evil. As-Sa'di says a doubled, severe punishment; al-Muyassar joins several: evil, misguidance and disappointment in Jahannam. At-Tabari will not set these against each other. They are all close in meaning, he says, for whoever comes to the place described and enters it has met loss and evil, and that is evil enough.",
+            "bn": "অন্যরা একে পরিণাম হিসেবে পড়েছেন। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেছেন ক্ষতি, আর বাগাভী যাহহাক থেকেও একই কথা আনেন। ইবন কাসীরের নিজের ব্যাখ্যা: কিয়ামতের দিনের ক্ষতি। ইবন যায়দ ও কাতাদা বলেছেন অনিষ্ট। সা'দী বলেন দ্বিগুণ, কঠিন শাস্তি। মুয়াসসার কয়েকটি অর্থ একসঙ্গে জুড়ে দেয়: জাহান্নামে অনিষ্ট, পথভ্রষ্টতা আর ব্যর্থতা। তাবারী এগুলোকে পরস্পরের বিরুদ্ধে দাঁড় করান না। তাঁর মতে সবগুলোর অর্থ কাছাকাছি। কারণ যে ওই বর্ণিত জায়গায় পৌঁছে তাতে ঢোকে, সে ক্ষতি আর অনিষ্টের মুখোমুখি হয়েছে, আর অনিষ্ট হিসেবে সেটাই যথেষ্ট।"
+          },
+          {
+            "en": "Al-Qurtubi gives the linguists' reading, they will meet this ghayy, as 25:68 speaks of meeting athaam, and judges it more apparent that Ghayy is a valley's name, called so because those who stray end up there. Al-Baghawi adds a point on the verb: yalqawna does not mean only that they will see it, but that they will be joined with it. At-Tabari also gives, with his own chain, a narration from Abu Umama raised to the Prophet ﷺ naming Ghayy; Ibn Kathir calls it gharib and its being raised to the Prophet munkar, so it is only mentioned.",
+            "bn": "কুরতুবী ভাষাবিদদের পাঠ আনেন, তারা এই গাই-এর সম্মুখীন হবে, যেমন ২৫:৬৮ আয়াতে আসামের সম্মুখীন হওয়ার কথা আছে। তারপর তাঁর বিচারে বেশি স্পষ্ট হলো, গাই একটি উপত্যকার নাম। নামটা এসেছে কারণ পথভ্রষ্টরা শেষে সেখানেই গিয়ে পৌঁছায়। বাগাভী ক্রিয়াটি নিয়ে একটি কথা যোগ করেন: ইয়ালকাওনা মানে শুধু তারা তা দেখবে এমন নয়, তারা তার সঙ্গে মিলিত হবে আর তাতে জড়িয়ে পড়বে। তাবারী নিজের সনদে আবু উমামা (রাঃ) থেকে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনাও আনেন, যাতে গাই-এর নাম আছে। ইবন কাসীর একে গরীব বলেছেন এবং নবী ﷺ পর্যন্ত পৌঁছানোকে মুনকার বলেছেন, তাই এখানে শুধু উল্লেখটুকু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Against Myself First",
+          "bn": "আগে নিজের হিসাব"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes, a generation the commentators identify in different ways, and it licenses nothing against any living person or community. It gives no list of which Muslims today are the khalf, and no licence to pin that name on any group, country or neighbour. Even those who place the khalf in this umma speak of a description found in it, not a register of names. What the sources leave open, no reader should settle for others.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে: এমন এক প্রজন্ম, যাদের পরিচয় তাফসীরকারেরা ভিন্ন ভিন্নভাবে দিয়েছেন। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের কোন মুসলমানরা সেই খালফ, তার কোনো তালিকা এ আয়াত দেয় না। কোনো দল, দেশ বা প্রতিবেশীর গায়ে এ নাম সেঁটে দেওয়ার অনুমতিও দেয় না। যাঁরা খালফকে এই উম্মতের ভেতরে রাখেন, তাঁরাও কথা বলেন এমন এক বৈশিষ্ট্য নিয়ে যা উম্মতে পাওয়া যাবে, নামের কোনো খাতা নিয়ে নয়। উৎসগুলো যা খোলা রেখেছে, কোনো পাঠক তা অন্যের জন্য মীমাংসা করে দেবেন না।"
+          },
+          {
+            "en": "What the verse hands the reader instead is a measure for his own prayers: left, delayed, rushed or kept from the mosque, and which appetite sets their pace. The next verse leaves the door open for whoever repents, believes and acts rightly (19:60), and the Garden that follows is promised to the God-fearing (19:63). The successors lost the prayer quietly, excuse by excuse, and it is kept the same way, prayer by prayer, in its time and in its stillness.",
+            "bn": "আয়াতটি পাঠকের হাতে বরং তুলে দেয় নিজের নামায মাপার একটা মাপকাঠি। নামায কি ছেড়ে দেওয়া হচ্ছে, পিছিয়ে দেওয়া হচ্ছে, তাড়াহুড়ায় সারা হচ্ছে, নাকি মসজিদ থেকে দূরে রাখা হচ্ছে? আর কোন লালসা তার গতি ঠিক করে দিচ্ছে? পরের আয়াত দরজা খোলা রাখে তার জন্য, যে তওবা করে, ঈমান আনে আর নেক আমল করে (১৯:৬০)। তারপর যে জান্নাতের কথা আসে, তার প্রতিশ্রুতি মুত্তাকীদের জন্য (১৯:৬৩)। উত্তরসূরিরা নামায হারিয়েছিল চুপিসারে, অজুহাতের পর অজুহাতে। নামায রক্ষাও হয় তেমনি, নামাযের পর নামাযে, তার ওয়াক্তে আর তার স্থিরতায়।"
+          }
+        ]
+      }
+    ]
+  },
   "19:62": {
     "sections": [
       {
