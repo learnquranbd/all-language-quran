@@ -46937,6 +46937,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never trade truthfulness about Allah for a passing gain: whatever such a lie brings is a little enjoyment, and what follows it is never called little.",
     "lessonBn": "ক্ষণিকের লাভের বিনিময়ে আল্লাহ সম্পর্কে সত্যবাদিতা ছাড়বেন না। এমন মিথ্যা যা এনে দেয় তা সামান্য ভোগ, আর এর পরে যা আসে তাকে কখনো সামান্য বলা হয়নি।"
+  },
+  "17:21": {
+    "reflectionEn": "Look around any room and the gaps are plain. One person has more money, another more health, another a face people turn to see. One child is buried young while an old man outlives all his friends. The verse does not hide these differences. It tells us to look at them, and then to look past them: the Hereafter is greater in degrees and greater in distinction. The gaps of this world are real, but they shift; one person is given plenty for a time and another is held short. The gaps that come later are shared out once, by what each person did, and what is missed there is not made up. So when I measure myself against others, which gap am I measuring?",
+    "reflectionBn": "যে কোনো ঘরে চোখ বোলালেই ফারাকগুলো স্পষ্ট দেখা যায়। কারও টাকা বেশি, কারও স্বাস্থ্য ভালো, কারও চেহারার দিকে লোকে ফিরে তাকায়। কোনো শিশুকে অল্প বয়সেই কবরে নামাতে হয়, আবার কোনো বৃদ্ধ সব বন্ধুকে বিদায় দিয়েও বেঁচে থাকেন। আয়াতটি এই ফারাক লুকায় না। বরং বলে, তাকিয়ে দেখো। তারপর এর ওপারে তাকাতে বলে: আখিরাত মর্যাদার স্তরে আরও বড়, শ্রেষ্ঠত্বেও আরও বড়। দুনিয়ার ফারাক সত্যি, তবে তা বদলায়। কেউ কিছুদিন প্রাচুর্য পায়, কারও হাত কিছুদিন টানাটানিতে থাকে। পরের ফারাক কিন্তু ভাগ হবে একবারই, প্রত্যেকের আমল অনুযায়ী। সেখানে যা ছুটে যায়, তা আর পূরণ হয় না। তাই অন্যের সঙ্গে নিজেকে মাপার সময় প্রশ্নটা হলো, আমি কোন ফারাকটা মাপছি?",
+    "pointsEn": [
+      "When I compare myself with someone who has more, what exactly am I measuring, and would it count for anything on the Day all is shared out again?",
+      "Whose poverty, plain looks or short life have I quietly read as a sign of their worth before Allah?",
+      "If the gap in the Hereafter is far wider than any gap here, how much of my envy, and how much of my effort, is spent on the wrong one?",
+      "Which advantage I hold today, in money, time or knowledge, could I turn this week into a deed that counts there?"
+    ],
+    "pointsBn": [
+      "যার বেশি আছে তার সঙ্গে নিজেকে মেলানোর সময় আমি আসলে কী মাপি? সবকিছু যেদিন নতুন করে ভাগ হবে, সেদিন কি এর কোনো দাম থাকবে?",
+      "কার দারিদ্র্য, সাধারণ চেহারা বা অল্প আয়ুকে আমি মনে মনে আল্লাহর কাছে তার মর্যাদার আলামত বলে ধরে নিয়েছি?",
+      "আখিরাতের ফারাক যদি দুনিয়ার যে কোনো ফারাকের চেয়ে অনেক বড় হয়, তবে আমার হিংসা আর আমার চেষ্টার কতটা ভুল ফারাকের পেছনে খরচ হচ্ছে?",
+      "টাকা, সময় বা জ্ঞানে আজ আমার যে সুবিধা আছে, তার কোনটাকে এ সপ্তাহেই এমন আমলে বদলাতে পারি, যা সেখানে কাজে আসবে?"
+    ],
+    "lessonEn": "The gaps between people here are real but passing; the Hereafter's degrees are greater and decided by deeds, so spend your envy and effort on the rank that lasts.",
+    "lessonBn": "দুনিয়ায় মানুষে মানুষে ফারাক সত্যি, তবে তা ক্ষণিকের। আখিরাতের স্তর আরও বড়, আর তা ঠিক হয় আমল দিয়ে। তাই হিংসা আর চেষ্টা খরচ করুন সেই মর্যাদার জন্য, যা টিকে থাকে।"
   }
 };
 

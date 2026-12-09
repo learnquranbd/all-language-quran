@@ -1183,6 +1183,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "Told to Look Closely",
+          "bn": "ভালো করে দেখার আদেশ"
+        },
+        "p": [
+          {
+            "en": "The verse opens with a single command: unzur, look. It follows straight on from 17:20, where Allah says that to each group, these and those, He extends from the gift of your Lord, and that His gift is never restricted. Ibn Kathir, in the abridged English, glosses that last clause as a gift no one can withhold or prevent. Having said that both groups are given, the next verse turns to how they are given, and the answer is: not equally. The order to look sits at the hinge between the two statements.",
+            "bn": "আয়াতটি শুরু হয় একটিমাত্র আদেশে: উনযুর, দেখো। ঠিক আগের আয়াত ১৭:২০-এ আল্লাহ বলেছেন, এদের আর ওদের, প্রত্যেক দলকেই তিনি তোমার রবের দান থেকে দিয়ে যান, আর সে দান কখনো আটকে রাখা হয় না। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ শেষ অংশটির ব্যাখ্যা দেয় এভাবে: এমন দান, যা কেউ ঠেকাতে বা আটকাতে পারে না। দুই দলই পায়, এ কথা বলার পর পরের আয়াত দেখায় কীভাবে পায়। উত্তর হলো, সমানভাবে নয়। দেখার আদেশটি তাই দুই কথার সংযোগস্থলে দাঁড়িয়ে।"
+          },
+          {
+            "en": "Three of the commentators name who is addressed. At-Tabari supplies the name: look, O Muhammad, with the eye of your heart, bi-'ayni qalbika. Al-Baghawi likewise inserts \"O Muhammad\" after the verb. Al-Muyassar renders the command as ta'ammal, reflect, O Messenger. So the looking asked for is not a passing glance at a crowd. It is a considered look at a pattern, and the verse asks about its manner as well as its fact: kayfa, how We have favoured some of them over others.",
+            "bn": "কাকে বলা হচ্ছে, তিনজন তাফসীরকার তা স্পষ্ট করে দেন। তাবারী নামটা জুড়ে দেন: হে মুহাম্মাদ, তোমার অন্তরের চোখ দিয়ে দেখো, বি-আইনি কালবিকা। বাগাভীও ক্রিয়ার পরে 'হে মুহাম্মাদ' যোগ করেন। মুয়াসসার আদেশটিকে প্রকাশ করে তাআম্মাল শব্দে, অর্থাৎ ভেবে দেখো, হে রাসূল। কাজেই এখানে ভিড়ের দিকে একঝলক চোখ ফেলার কথা নয়। কথা হলো একটি ধারা মন দিয়ে লক্ষ করার। আয়াতটি শুধু ঘটনাটা নয়, তার ধরনও দেখতে বলে: কাইফা, কীভাবে আমি তাদের কাউকে কারও উপর শ্রেষ্ঠত্ব দিয়েছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unequal Shares of This World",
+          "bn": "দুনিয়ার ভাগে কমবেশি"
+        },
+        "p": [
+          {
+            "en": "Who are \"some of them\" and \"others\"? Most of the commentators read the phrase as people at large, in this world. Ibn Kathir fills it with three pairs: among them the rich and the poor and those between; the fair and the plain and those between; the one who dies young and the one who lives on into great old age, and those between. As-Sa'di widens the list: breadth and narrowness of provision, ease and hardship, knowledge and ignorance, sound sense and folly, and other matters in which Allah has favoured some servants over others.",
+            "bn": "\"তাদের কেউ\" আর \"অন্যরা\" বলতে কারা? বেশির ভাগ তাফসীরকারের মতে এখানে দুনিয়ার সাধারণ মানুষের কথা। ইবন কাসীর তিনটি জোড়া উদাহরণে কথাটা ভরে দেন। তাদের মধ্যে আছে ধনী, আছে গরিব, আর আছে মাঝামাঝি। আছে সুন্দর, আছে কুশ্রী, আর আছে মাঝামাঝি। একজন অল্প বয়সে মারা যায়, আরেকজন বেঁচে থাকে অতি বৃদ্ধ বয়স পর্যন্ত, কেউ থাকে মাঝখানে। সা'দী তালিকা আরও বড় করেন: রিযিকের প্রাচুর্য ও টানাটানি, সচ্ছলতা ও কষ্ট, জ্ঞান ও অজ্ঞতা, বুদ্ধি ও নির্বুদ্ধিতা, আর এমন আরও বহু বিষয়, যাতে আল্লাহ বান্দাদের কাউকে কারও উপর শ্রেষ্ঠত্ব দিয়েছেন।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Muyassar compress it into two words: in provision and in deed, fi'r-rizqi wa'l-'amal. Al-Qurtubi adds that some have little and some have much, muqillun wa-mukthir. Qatadah, as at-Tabari relays him, says only: in this world. Notice what Ibn Kathir's pairs include. Looks and length of life are not earned by anyone; nobody chooses to die young. On this reading the verse points to gaps that Allah Himself sets, faddalna, We have favoured, and asks the reader to see them for what they are.",
+            "bn": "কুরতুবী ও মুয়াসসার কথাটা দুই শব্দে গুটিয়ে আনেন: রিযিকে ও আমলে, ফির-রিযকি ওয়াল-আমাল। কুরতুবী যোগ করেন, কারও আছে অল্প, কারও অনেক, মুকিল্লুন ওয়া মুকসির। তাবারীর বর্ণনায় কাতাদা শুধু বলেন: দুনিয়াতে। ইবন কাসীরের জোড়াগুলোর দিকে খেয়াল করুন। চেহারা বা আয়ু কেউ উপার্জন করে না। অল্প বয়সে মারা যাওয়া কেউ বেছে নেয় না। এ ব্যাখ্যায় আয়াতটি এমন ফারাকের দিকে আঙুল তোলে, যা আল্লাহ নিজেই রেখেছেন, ফাদ্দালনা, আমি শ্রেষ্ঠত্ব দিয়েছি। আর পাঠককে বলে এগুলোর আসল চেহারাটা চিনে নিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Seekers Set Side by Side",
+          "bn": "দুই সন্ধানী, মুখোমুখি"
+        },
+        "p": [
+          {
+            "en": "Two commentators read the pronoun differently. For at-Tabari, \"them\" are the two parties just described in 17:18 and 17:19: one wants the hasty abode, seeks it and works for it; the other wants the Hereafter and strives for it, certain of Allah's reward for his striving. Al-Baghawi says the same in a phrase: the seeker of the fleeting and the seeker of the Hereafter. On this reading the comparison is not between the rich and the poor at all. It is between two kinds of wanting, and the favour lies in which way a person is turned.",
+            "bn": "দুজন তাফসীরকার সর্বনামটি অন্যভাবে পড়েন। তাবারীর মতে \"তাদের\" বলতে ১৭:১৮ ও ১৭:১৯ আয়াতে বর্ণিত দুই দল। একজন চায় তাড়াহুড়ার দুনিয়া, তা-ই খোঁজে, তার জন্যই কাজ করে। অন্যজন চায় আখিরাত, তার জন্য চেষ্টা করে, নিজের চেষ্টার জন্য আল্লাহর পুরস্কারে পূর্ণ বিশ্বাস রেখে। বাগাভী একই কথা বলেন এক বাক্যাংশে: নগদের সন্ধানী আর আখিরাতের সন্ধানী। এ পাঠে তুলনাটা ধনী-গরিবের মধ্যে নয়। তুলনা দুই রকম চাওয়ার মধ্যে, আর অনুগ্রহটা হলো মানুষটির মুখ কোন দিকে ফেরানো, সেখানে।"
+          },
+          {
+            "en": "At-Tabari then answers the verse's \"how\" in his own order. We favoured one party over the other in that We made this one see his right course, guided him to the path that is most upright, and eased him toward what is better guided and more sound; and We forsook the other, led him astray from the way of truth, and covered his sight from the path of right conduct. His phrase for the first, the path that is most upright, echoes the word aqwam that 17:9 uses of what the Qur'an guides to.",
+            "bn": "এরপর আয়াতের \"কীভাবে\" প্রশ্নের জবাব তাবারী দেন নিজের ক্রমে। আমি একটি দলকে অন্য দলের উপর শ্রেষ্ঠত্ব দিয়েছি এভাবে: এ জনকে তার সঠিক পথ দেখিয়েছি, সবচেয়ে সরল পথে চালিয়েছি, আর যা বেশি হেদায়েতপূর্ণ ও বেশি সঠিক, তার দিকে তার জন্য সহজ করে দিয়েছি। আর অন্যজনকে আমি সাহায্যহীন ছেড়ে দিয়েছি, সত্যের পথ থেকে বিপথে নিয়েছি, আর সঠিক আচরণের পথ থেকে তার দৃষ্টি ঢেকে দিয়েছি। প্রথমজনের জন্য তাঁর শব্দ, সবচেয়ে সরল পথ, মনে করিয়ে দেয় আকওয়াম শব্দটি, যা ১৭:৯ আয়াতে কুরআনের দেখানো পথের বেলায় এসেছে।"
+          },
+          {
+            "en": "Both readings stand in the sources, and this article keeps both without choosing. Ibn Kathir, as-Sa'di, al-Qurtubi and al-Muyassar read worldly provision and circumstance; at-Tabari and al-Baghawi read the two seekers of the verses before. At-Tabari's account names guidance and forsaking as Allah's acts, in the order given above. Theologians have long debated how such statements sit with human choice; that debate lies outside this verse, and we report his words as he gives them and take no side in it.",
+            "bn": "সূত্রে দুই পাঠই আছে, আর এ লেখা কোনোটিকে বেছে না নিয়ে দুটোই রাখে। ইবন কাসীর, সা'দী, কুরতুবী ও মুয়াসসার পড়েন দুনিয়ার রিযিক ও অবস্থার কথা। তাবারী ও বাগাভী পড়েন আগের আয়াতের দুই সন্ধানীর কথা। তাবারীর বর্ণনায় হেদায়েত দেওয়া আর সাহায্যহীন ছেড়ে দেওয়া দুটোই আল্লাহর কাজ, উপরের ক্রমে। মানুষের ইচ্ছার সঙ্গে এমন কথা কীভাবে মেলে, তা নিয়ে আলেমদের মধ্যে দীর্ঘ আলোচনা আছে। সে আলোচনা এ আয়াতের বাইরে। আমরা তাঁর কথা যেমন আছে তেমনই জানাই, কোনো পক্ষ নিই না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Steps Up and Steps Down",
+          "bn": "উপরে ধাপ, নিচে খাদ"
+        },
+        "p": [
+          {
+            "en": "The second half reads: wa-la'l-akhiratu akbaru darajatin wa-akbaru tafdila, and the Hereafter is greater in degrees and greater in distinction. Greater for whom? Al-Qurtubi and al-Muyassar answer in two words: for the believers. At-Tabari, keeping to his two parties, says the party that wants the Hereafter is greater in degrees in the next abode, one above another, because their stations in Paradise differ by their deeds; and greater in distinction than the favour given the other party in this world, in what was spread out for them there.",
+            "bn": "আয়াতের দ্বিতীয় অংশ: ওয়া লাল-আখিরাতু আকবারু দারাজাতিন ওয়া আকবারু তাফদীলা, আর আখিরাত মর্যাদার স্তরে আরও বড়, শ্রেষ্ঠত্বেও আরও বড়। কার জন্য বড়? কুরতুবী ও মুয়াসসার দুই শব্দে উত্তর দেন: মু'মিনদের জন্য। তাবারী তাঁর দুই দলের পাঠেই থাকেন। তাঁর মতে আখিরাত-প্রত্যাশী দলের মর্যাদার স্তর পরকালে বড়, একজন আরেকজনের উপরে, কারণ জান্নাতে তাদের অবস্থান আমল অনুযায়ী ভিন্ন। আর তাদের শ্রেষ্ঠত্ব বড় সেই অনুগ্রহের চেয়ে, যা অন্য দলকে দুনিয়াতে দেওয়া হয়েছিল, যা তাদের জন্য সেখানে ছড়িয়ে দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "Qatadah, in at-Tabari's report, says the same of Paradise alone: the believers have stations there, and merits according to their deeds. Ibn Kathir measures a wider span. Their difference in the Hereafter, he says, is greater than in this world, for some will be in the darakat, the levels of Hell, with its chains and fetters, and some in the lofty darajat, the degrees of Paradise, with its bliss and joy. Then he adds a second step: the people of the levels differ among themselves, just as the people of the degrees do.",
+            "bn": "তাবারীর বর্ণনায় কাতাদাও শুধু জান্নাতের কথাই বলেন: সেখানে মু'মিনদের আছে নানা অবস্থান, আর আমল অনুযায়ী নানা মর্যাদা। ইবন কাসীর মাপেন আরও বড় পরিসর। তাঁর মতে আখিরাতে মানুষে মানুষে ফারাক দুনিয়ার চেয়ে বড়। কেউ থাকবে জাহান্নামের দারাকাতে, তার নিচের স্তরগুলোতে, শিকল আর বেড়ির মধ্যে। কেউ থাকবে জান্নাতের উঁচু দারাজাতে, তার নিয়ামত আর আনন্দের মধ্যে। এরপর তিনি আরেক ধাপ যোগ করেন: নিচের স্তরের লোকেরাও নিজেদের মধ্যে ভিন্ন, ঠিক যেমন উপরের স্তরের লোকেরা।"
+          },
+          {
+            "en": "As-Sa'di takes the same wide view and states it as a rule: there is no ratio at all, in any respect, between the delight of this world and that of the Hereafter. How far apart, he asks, is the person in the high chambers, amid varied pleasures, joy and good things, from the person turning over in the Blaze under painful punishment, on whom the anger of the Merciful Lord has fallen. And within each of the two abodes, he adds, the disparity among its people is more than anyone could count.",
+            "bn": "সা'দীও এই বড় পরিসরটাই দেখেন, আর একে নিয়মের মতো বলেন: দুনিয়ার নিয়ামত ও স্বাদের সঙ্গে আখিরাতের কোনো দিক থেকেই কোনো তুলনা চলে না। তিনি প্রশ্ন রাখেন, উঁচু প্রাসাদে নানা স্বাদ, আনন্দ আর কল্যাণের মধ্যে থাকা মানুষটি থেকে জাহান্নামে যন্ত্রণাদায়ক শাস্তিতে ছটফট করা মানুষটির দূরত্ব কত, যার উপর দয়াময় রবের ক্রোধ নেমে এসেছে? তিনি যোগ করেন, দুই জগতের প্রত্যেকটির ভেতরেও বাসিন্দাদের মধ্যে এত ফারাক, যা কেউ গুনে শেষ করতে পারবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shared Out Only Once",
+          "bn": "ভাগ হবে একবারই"
+        },
+        "p": [
+          {
+            "en": "So the commentators measure two different spans. Al-Qurtubi, al-Muyassar and at-Tabari speak of the degrees among the believers; Ibn Kathir and as-Sa'di stretch the measure from the top of Paradise to the depths of Hell. The verse's comparison reads differently in each, and this article keeps both measures side by side. What al-Qurtubi adds next gives the verse its edge, whichever span a reader prefers, because it says why the second gap matters more than the first.",
+            "bn": "তাহলে তাফসীরকারেরা দুটি আলাদা পরিসর মাপছেন। কুরতুবী, মুয়াসসার ও তাবারী বলেন মু'মিনদের পরস্পরের স্তরের কথা। ইবন কাসীর ও সা'দী মাপটা টেনে নেন জান্নাতের চূড়া থেকে জাহান্নামের গভীর পর্যন্ত। দুই পাঠে আয়াতের তুলনাটা দুইভাবে শোনায়, আর এ লেখা দুটো মাপই পাশাপাশি রাখে। এরপর কুরতুবী যা যোগ করেন, তা যে পরিসরই ধরা হোক, আয়াতের ধার বাড়িয়ে দেয়। কারণ তিনি বলেন, দ্বিতীয় ফারাকটা কেন প্রথমটার চেয়ে বেশি গুরুত্বপূর্ণ।"
+          },
+          {
+            "en": "His words: the disbeliever, even if he is given ample provision in this world for a time, and the believer is kept short for a time, the Hereafter is divided only once, according to their deeds; and whoever misses anything of it will not make it up there. The worldly shares come round again and again; a person can be poor at thirty and comfortable at fifty. The share of the Hereafter has no second round. That is why the verse can call the first gap real and still call the second greater.",
+            "bn": "তাঁর কথা: কাফিরকে দুনিয়াতে কোনো এক সময় রিযিকে প্রশস্ততা দেওয়া হলেও, আর মু'মিনকে কোনো এক সময় টানাটানিতে রাখা হলেও, আখিরাত ভাগ হয় একবারই, তাদের আমল অনুযায়ী। আর সেখানে যার কিছু ছুটে যায়, সে তা আর ফিরে পায় না। দুনিয়ার ভাগ ঘুরে ঘুরে আসে। ত্রিশে যে গরিব, পঞ্চাশে সে সচ্ছল হতে পারে। আখিরাতের ভাগে দ্বিতীয় দফা নেই। এ কারণেই আয়াত প্রথম ফারাককে সত্যি বলেও দ্বিতীয়টিকে বলতে পারে আরও বড়।"
+          },
+          {
+            "en": "The wording itself sets up the comparison. The verse uses one root, f-d-l, for both halves: faddalna, We have favoured, for this world, and tafdila, distinction, for the next. It then repeats akbaru, greater, twice, once for degrees and once for distinction. The reader is asked to set a favour beside a favour of the same kind, and to find the second larger in both its steps and its scale. The worldly gap is not denied; it is placed beside a bigger one.",
+            "bn": "শব্দগুলোই তুলনাটা সাজিয়ে দেয়। দুই অংশেই আয়াত ব্যবহার করে একই ধাতু, ফ-দ-ল। দুনিয়ার জন্য ফাদ্দালনা, আমি শ্রেষ্ঠত্ব দিয়েছি। আখিরাতের জন্য তাফদীলা, শ্রেষ্ঠত্ব। তারপর আকবারু, আরও বড়, শব্দটি আসে দুবার, একবার স্তরের জন্য, একবার শ্রেষ্ঠত্বের জন্য। পাঠককে বলা হয় একই জাতের দুই অনুগ্রহ পাশাপাশি রাখতে, আর দেখতে যে দ্বিতীয়টি ধাপেও বড়, মাপেও বড়। দুনিয়ার ফারাক অস্বীকার করা হয়নি। তাকে রাখা হয়েছে আরও বড় এক ফারাকের পাশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Star Low on the Horizon",
+          "bn": "দিগন্তের দূর তারা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir supports the size of that gap with two narrations. The first he gives without naming a source: Paradise has a hundred degrees, and between every two of them is as between heaven and earth. That saying is in Sahih al-Bukhari (2790), from Abu Hurayra (RA), where the Prophet ﷺ says the hundred degrees are prepared by Allah for those who strive in His cause, and tells his listeners that when they ask Allah, they should ask for al-Firdaus. Al-Bukhari does not place it under this verse; Ibn Kathir brings it here.",
+            "bn": "ফারাকটা কত বড়, ইবন কাসীর তা বোঝাতে দুটি বর্ণনা আনেন। প্রথমটি তিনি কোনো সূত্রের নাম না নিয়ে বলেন: জান্নাতের একশটি স্তর, আর প্রতি দুই স্তরের মাঝে আসমান-জমিনের দূরত্ব। কথাটি সহীহ বুখারীতে (২৭৯০) আছে, আবু হুরায়রা (রাঃ) থেকে। সেখানে নবী ﷺ বলেন, এই একশ স্তর আল্লাহ প্রস্তুত রেখেছেন তাঁর পথে সংগ্রামকারীদের জন্য। আর শ্রোতাদের বলেন, আল্লাহর কাছে চাইলে ফিরদাউস চাইবে। বুখারী একে এ আয়াতের অধীনে আনেননি, ইবন কাসীর এনেছেন এখানে।"
+          },
+          {
+            "en": "The second he says is in the two Sahihs, about the people of Paradise seeing those above them like a distant star. The wording confirmed here is al-Bukhari's (3256), from Abu Sa'id al-Khudri (RA). The Prophet (ﷺ) said, \"The people of Paradise will look at the dwellers of the lofty mansions (i.e. a superior place in Paradise) in the same way as one looks at a brilliant star far away in the East or in the West on the horizon; all that is because of their superiority over one another (in rewards).\"",
+            "bn": "দ্বিতীয়টি, তাঁর ভাষায়, দুই সহীহ গ্রন্থে আছে: জান্নাতবাসীরা তাদের উপরের লোকদের দেখবে দূরের তারার মতো। এখানে যে শব্দরূপ যাচাই করা হয়েছে, তা বুখারীর (৩২৫৬), আবু সাঈদ খুদরী (রাঃ) থেকে। নবী ﷺ বলেছেন, \"জান্নাতবাসীরা তাদের উপরের সুউচ্চ প্রাসাদের বাসিন্দাদের এমনভাবে দেখবে, যেমন কেউ পূর্ব বা পশ্চিম দিগন্তে দূরে মিলিয়ে যেতে থাকা একটি উজ্জ্বল তারা দেখে। এ তাদের পরস্পরের মর্যাদার ফারাকের কারণে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The hadith continues: 'On that the people said, \"O Allah's Messenger (ﷺ)! Are these lofty mansions for the prophets which nobody else can reach? The Prophet (ﷺ) replied,\" No! \"By Allah in whose Hands my life is, these are for the men who believed in Allah and also believed in the Apostles.\"' It is in al-Bukhari's Sahih, and he does not tie it to this verse. Its reason clause, li-tafadul ma baynahum, uses the verse's own root. At-Tabari also relays from Qatadah a report \"mentioned to us\" on the same theme, without a chain to the Prophet ﷺ; we only note it.",
+            "bn": "হাদীসটি এগিয়ে চলে: লোকেরা বলল, \"হে আল্লাহর রাসূল, এগুলো তো নবীদের মর্যাদা, অন্য কেউ সেখানে পৌঁছাতে পারবে না।\" তিনি বললেন, \"পারবে। যাঁর হাতে আমার প্রাণ, তাঁর কসম, তারা এমন মানুষ, যারা আল্লাহর উপর ঈমান এনেছে আর রাসূলদের সত্য বলে মেনেছে।\" (আমাদের অনুবাদ) হাদীসটি বুখারীর সহীহ গ্রন্থে আছে, তবে তিনি একে এ আয়াতের সঙ্গে জোড়েননি। এর কারণ-বাক্য, লি-তাফাদুলি মা বাইনাহুম, আয়াতের ধাতুটিই ব্যবহার করে। তাবারী কাতাদা থেকে এ বিষয়ে 'আমাদের জানানো হয়েছে' বলে একটি বর্ণনাও আনেন, নবী ﷺ পর্যন্ত কোনো সনদ ছাড়া। আমরা শুধু এর উল্লেখ করছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rank Here Is No Verdict",
+          "bn": "দুনিয়ার পদ কোনো রায় নয়"
+        },
+        "p": [
+          {
+            "en": "A verse that sets the favoured beside those given less is easy to misread, so this needs saying plainly. Worldly rank says nothing about a person's worth before Allah. Al-Qurtubi's own line grants that the disbeliever may be given more in this world for a time and the believer less. Ibn Kathir's and as-Sa'di's lists, wealth and poverty, beauty and plainness, long life and short, knowledge and ignorance, are things Allah distributes. They are not presented as signs of who is dear to Him.",
+            "bn": "যে আয়াত বেশি পাওয়া মানুষকে কম পাওয়া মানুষের পাশে দাঁড় করায়, তার ভুল পাঠ সহজ। তাই কথাটা সোজাসুজি বলা দরকার। দুনিয়ার পদমর্যাদা আল্লাহর কাছে কারও মূল্য সম্পর্কে কিছুই বলে না। কুরতুবীর নিজের কথাতেই আছে, কোনো এক সময় কাফিরকে দুনিয়ায় বেশি দেওয়া হতে পারে, আর মু'মিনকে কম। ইবন কাসীর ও সা'দীর তালিকার জিনিসগুলো, ধন ও দারিদ্র্য, সৌন্দর্য ও সাধারণ চেহারা, দীর্ঘ ও অল্প আয়ু, জ্ঞান ও অজ্ঞতা, এগুলো আল্লাহর বণ্টন। কে তাঁর প্রিয়, এগুলোকে তার আলামত হিসেবে পেশ করা হয়নি।"
+          },
+          {
+            "en": "The verse therefore licenses nothing against anyone. It gives no ground to look down on the poor, the plain, the slow learner or the family that buried a child young, and none to label any living person or community as high or low before Allah on the strength of what they hold. Nor, on at-Tabari's reading, does it let anyone name another as among the forsaken; that knowledge belongs to Allah. The look the verse commands is turned first on the pattern, and then on oneself.",
+            "bn": "কাজেই এ আয়াত কারও বিরুদ্ধে কোনো অনুমতি দেয় না। গরিব, সাধারণ চেহারার মানুষ, ধীরে শেখা মানুষ, কিংবা যে পরিবার অল্প বয়সে সন্তান হারিয়েছে, তাদের ছোট করে দেখার কোনো ভিত্তি এতে নেই। কারও হাতে কী আছে, তা দেখে জীবিত কোনো মানুষ বা জনগোষ্ঠীকে আল্লাহর কাছে উঁচু বা নিচু বলে চিহ্নিত করারও কোনো সুযোগ নেই। তাবারীর পাঠেও কেউ অন্য কাউকে সাহায্যবঞ্চিতদের দলে ফেলতে পারে না। সে জ্ঞান আল্লাহর। আয়াত যে দেখার আদেশ দেয়, তা আগে পড়ে ধারাটির উপর, তারপর নিজের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measuring the Wider Gap",
+          "bn": "বড় ফারাকটার মাপ"
+        },
+        "p": [
+          {
+            "en": "Most of us make the comparison this verse describes every day without meaning to: a salary, a house, a child's marks, how someone else looks in a photograph. The verse does not call those gaps imaginary. It says, look how We have favoured some over others. What it adds is a second and larger measure, and an order of looking: first see the gaps of this world for what they are, then lift the eye to the ones that will not shift.",
+            "bn": "এ আয়াত যে তুলনার কথা বলে, আমাদের বেশির ভাগই না চাইতেও তা রোজ করি: বেতন, বাড়ি, সন্তানের পরীক্ষার নম্বর, ছবিতে অন্য কাউকে কেমন দেখায়। আয়াত এসব ফারাককে কাল্পনিক বলে না। বলে, দেখো, আমি কীভাবে কাউকে কারও উপর শ্রেষ্ঠত্ব দিয়েছি। সঙ্গে যোগ করে আরও বড় এক মাপকাঠি, আর দেখার একটা ক্রম। আগে দুনিয়ার ফারাকগুলোকে তাদের আসল রূপে দেখুন, তারপর চোখ তুলুন সেই ফারাকের দিকে, যা আর বদলাবে না।"
+          },
+          {
+            "en": "If as-Sa'di is right that there is no ratio between the two, then envy spent on the worldly gap is aimed at the smaller thing, and the larger gap is still open while deeds can be done. The verse that follows, 17:22, turns at once to a command: set up no other god beside Allah. Whoever has more here holds a trust, and whoever has less has not been judged. The degrees that last are still being earned, and the verse asks where one's eyes are fixed.",
+            "bn": "সা'দীর কথা মতো দুইয়ের মধ্যে যদি কোনো তুলনাই না চলে, তবে দুনিয়ার ফারাক নিয়ে যত হিংসা, সবই ছোট জিনিসের পেছনে খরচ হচ্ছে। আর বড় ফারাকটা এখনো খোলা, যতক্ষণ আমল করার সময় আছে। পরের আয়াত ১৭:২২ সঙ্গে সঙ্গে চলে যায় এক আদেশে: আল্লাহর সঙ্গে অন্য কোনো ইলাহ স্থির কোরো না। এখানে যার বেশি আছে, সে একটি আমানত বহন করছে। যার কম আছে, তার বিচার হয়ে যায়নি। টিকে থাকা স্তরগুলো এখনো অর্জনের সময় চলছে। আয়াত জানতে চায়, আপনার চোখ কোথায় স্থির।"
+          }
+        ]
+      }
+    ]
+  },
   "17:23-24": {
     "sections": [
       {
