@@ -159,6 +159,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last Line of the Call",
+          "bn": "ডাকের শেষ বাক্য"
+        },
+        "p": [
+          {
+            "en": "Surah Hud opens with a Book whose verses were made firm and then set out in detail (11:1, which this app takes up on its own). The next two verses give what that detail says, in a messenger's voice: worship none but Allah, for I am to you from Him a warner and a bringer of good news; seek your Lord's forgiveness, then turn to Him. Then comes the promise of good enjoyment, and the fear voiced for those who turn away (11:2 and 11:3).",
+            "bn": "সূরা হুদ শুরু হয় এমন এক কিতাবের কথা দিয়ে, যার আয়াতগুলো সুদৃঢ় করা হয়েছে, তারপর খুলে খুলে বলা হয়েছে (১১:১, এই অ্যাপে আয়াতটির আলাদা আলোচনা আছে)। পরের দুই আয়াতে সেই বিস্তারিত কথাটা আসে এক রাসূলের মুখে। আল্লাহ ছাড়া কারও ইবাদত কোরো না, আমি তাঁর পক্ষ থেকে তোমাদের জন্য সতর্ককারী ও সুসংবাদদাতা। তোমাদের রবের কাছে ক্ষমা চাও, তারপর তাঁর দিকে ফিরে এসো। এরপর আসে সুন্দর ভোগের প্রতিশ্রুতি, আর যারা মুখ ফিরিয়ে নেবে তাদের জন্য আশঙ্কার কথা (১১:২ ও ১১:৩)।"
+          },
+          {
+            "en": "Ila llahi marji'ukum wa huwa 'ala kulli shay'in qadir: to Allah is your return, and He is able over all things. This is the last sentence of that speech. The English rendering shown with these verses marks it so, opening its quotation at 11:2 and closing it only after this verse. At-Tabari reads it the same way, putting a vocative into his paraphrase, O people, so that the messenger is still addressing those he called.",
+            "bn": "ইলাল্লাহি মারজিউকুম ওয়া হুয়া আলা কুল্লি শাইয়িন কাদীর: তোমাদের ফিরে যাওয়া আল্লাহরই কাছে, আর তিনি সব কিছুর উপর ক্ষমতাবান। রাসূলের সেই বক্তব্যের এটিই শেষ বাক্য। আয়াতের সঙ্গে দেখানো ইংরেজি অনুবাদেও তাই বোঝা যায়: উদ্ধৃতিচিহ্ন খোলে ১১:২ আয়াতে, বন্ধ হয় এই আয়াতের পরে। তাবারীও এভাবেই পড়েন। তাঁর ব্যাখ্যার ভেতরে তিনি সম্বোধন জুড়ে দেন, হে লোকসকল। অর্থাৎ রাসূল তখনো তাদের সঙ্গেই কথা বলছেন, যাদের তিনি ডেকেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eight Words, One Destination",
+          "bn": "আটটি শব্দ, একটাই গন্তব্য"
+        },
+        "p": [
+          {
+            "en": "The verse is short: eight Arabic words in two clauses. The first clause sets ila llah, to Allah, at its head, before the word for return, so the destination is heard before the journey. The Bengali rendering shown with the verse carries that weight with an emphatic particle on to Allah. The second clause, and He is able over all things, is a phrase the Qur'an uses often; here every commentator here who glosses it reads it as bearing on the return.",
+            "bn": "আয়াতটি ছোট। আরবিতে আটটি শব্দ, দুটি বাক্যাংশ। প্রথম অংশের শুরুতেই বসেছে ইলাল্লাহ, আল্লাহর কাছে। ফিরে যাওয়ার শব্দটি আসে তার পরে, ফলে যাত্রার আগেই কানে আসে গন্তব্যের নাম। আয়াতের সঙ্গে দেখানো বাংলা অনুবাদও এই জোরটা ধরে রেখেছে, আল্লাহর কাছে কথাটার শেষে জোর দেওয়ার প্রত্যয় যোগ করে। দ্বিতীয় অংশ, তিনি সব কিছুর উপর ক্ষমতাবান, কুরআনে বহুবার এসেছে। তবে এখানে যে তাফসীরকারেরা এর ব্যাখ্যা দিয়েছেন, তাঁরা সবাই একে পড়েছেন ফিরে যাওয়ার প্রসঙ্গের সঙ্গে জুড়ে।"
+          },
+          {
+            "en": "Marji' is the noun of returning, and the commentators gloss it each with his own word. At-Tabari gives two, ma'ab and masir: your place of coming back and your final destination. Ibn Kathir uses ma'ad, the return, and fixes it on the Day of Resurrection. The Muyassar uses ruju', a going back, and adds after your death, all of you. Al-Qurtubi gives only after death. Al-Baghawi's text for this verse repeats the verse itself and adds no comment, so he is not cited on it here.",
+            "bn": "মারজি মানে ফিরে যাওয়া, আর তাফসীরকারেরা প্রত্যেকে নিজের শব্দে এর ব্যাখ্যা দেন। তাবারী দেন দুটি শব্দ, মাআব আর মাসীর: তোমাদের ফিরে আসার জায়গা আর শেষ গন্তব্য। ইবন কাসীর বলেন মাআদ, প্রত্যাবর্তন, আর একে বেঁধে দেন কিয়ামতের দিনের সঙ্গে। মুয়াসসার বলে রুজু, ফিরে যাওয়া, সঙ্গে যোগ করে: মৃত্যুর পর, তোমরা সবাই। কুরতুবী শুধু বলেন, মৃত্যুর পর। বাগাভীর লেখায় এই আয়াতের জায়গায় শুধু আয়াতটিই আছে, কোনো ব্যাখ্যা নেই। তাই এখানে তাঁর নামে কিছু বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Grave to the Day",
+          "bn": "কবর থেকে সেই দিন পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "So the glosses place the return at different points. For al-Qurtubi and the Muyassar it is what follows death. For Ibn Kathir it is the Day of Resurrection. At-Tabari names no moment at all but an end point, the place where the road stops. The Muyassar's all of you also matters: nobody addressed is left out of the return, whether he accepted the call or refused it.",
+            "bn": "তাহলে ব্যাখ্যাগুলো ফিরে যাওয়াকে রাখছে ভিন্ন ভিন্ন জায়গায়। কুরতুবী আর মুয়াসসারের কাছে এটা মৃত্যুর পরের ব্যাপার। ইবন কাসীরের কাছে কিয়ামতের দিন। তাবারী কোনো মুহূর্তের নাম নেন না, তিনি বলেন শেষ গন্তব্যের কথা, যেখানে পথটা থামে। মুয়াসসারের তোমরা সবাই কথাটাও গুরুত্বপূর্ণ। যাদের সম্বোধন করা হয়েছে, তাদের কেউ এই ফিরে যাওয়ার বাইরে নয়, ডাক কবুল করুক বা ফিরিয়ে দিক।"
+          },
+          {
+            "en": "These are not rival readings, and none of the commentators fetched here disputes another on this clause. Read side by side, one names the threshold and another the Day on which the return reaches its end. Ma'arif al-Qur'an puts the force of it plainly: let man do what he elects to, let him live the way he fancies, but ultimately, once dead, he has to return to Him. The freedom of this life is real, and the verse does not withdraw it. It only says where that freedom comes out.",
+            "bn": "এগুলো পরস্পরবিরোধী ব্যাখ্যা নয়। এখানে যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এই অংশ নিয়ে অন্যটির সঙ্গে দ্বিমত করেনি। পাশাপাশি রাখলে দেখা যায়, একটি বলছে দরজাটার কথা, আরেকটি সেই দিনের কথা যেদিন ফিরে যাওয়া পূর্ণ হয়। মাআরিফুল কুরআন কথাটার ভার সোজাসুজি বলে দেয়। মানুষ যা খুশি বেছে নিক, যেমন খুশি জীবন কাটাক, শেষ পর্যন্ত মৃত্যুর পর তাকে তাঁর কাছেই ফিরতে হবে। এই জীবনের স্বাধীনতা সত্যি, আয়াত তা কেড়ে নেয় না। শুধু জানিয়ে দেয়, সেই স্বাধীনতার পথ গিয়ে কোথায় শেষ হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fact That Carries a Warning",
+          "bn": "যে সত্যের ভেতরে সতর্কবার্তা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the first clause as a bare fact. His paraphrase runs: to Allah, O people, is your place of return and your destination, so beware His punishment if you turn away from what I call you to, repentance to Him from your worship of gods and idols. The Muyassar draws the same consequence in fewer words: your return is to Him after your death, all of you, so beware His punishment. For both, the line is a reason attached to the call of 11:3, not a new topic.",
+            "bn": "প্রথম অংশটিকে তাবারী নিছক একটা তথ্য হিসেবে রেখে দেন না। তাঁর ব্যাখ্যা এরকম: হে লোকসকল, আল্লাহর কাছেই তোমাদের ফিরে আসার জায়গা, সেখানেই তোমাদের শেষ গন্তব্য। কাজেই আমি তোমাদের যেদিকে ডাকছি, অর্থাৎ দেবদেবী আর মূর্তির পূজা ছেড়ে তাঁর কাছে তওবা, তা থেকে মুখ ফিরিয়ে নিলে তাঁর শাস্তিকে ভয় করো। মুয়াসসারও অল্প কথায় একই সিদ্ধান্তে পৌঁছায়: মৃত্যুর পর তোমরা সবাই তাঁর কাছেই ফিরবে, তাই তাঁর শাস্তিকে ভয় করো। দুজনের কাছেই এই বাক্য ১১:৩ আয়াতের ডাকের সঙ্গে জোড়া এক কারণ, নতুন কোনো প্রসঙ্গ নয়।"
+          },
+          {
+            "en": "At-Tabari goes on to say what lies behind the warning: He will make them abide in the Fire of Jahannam if they perish on their shirk before repenting to Him. His sentence describes the people the messenger was addressing and what would follow if they died that way. It licenses nothing against any living person or community. It gives no reader grounds to name others as the ones who will die on shirk, or to pronounce on anyone's end. The warning is put in the messenger's mouth, spoken to his hearers' faces, while they could still answer it.",
+            "bn": "সতর্কবাণীর পেছনে কী আছে, তাবারী তাও বলেন। তাঁর কাছে তওবা করার আগেই যদি তারা শিরকের উপর মারা যায়, তবে তিনি তাদের জাহান্নামের আগুনে চিরকাল রাখবেন। তাবারীর এই কথা সেই লোকদের সম্পর্কে, যাদের রাসূল সম্বোধন করছিলেন, আর ওভাবে মারা গেলে তাদের কী পরিণতি হবে সে সম্পর্কে। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ কথা কোনো অনুমতি দেয় না। কে শিরকের উপর মারা যাবে বলে অন্যদের চিহ্নিত করা, কিংবা কারও শেষ পরিণতি ঘোষণা করার কোনো ভিত্তি পাঠক এখানে পান না। সতর্কবাণীটা এসেছে রাসূলের মুখে, শ্রোতাদের সামনাসামনি, যখন তাদের সাড়া দেওয়ার সময় তখনো ছিল।"
+          },
+          {
+            "en": "Notice the condition inside his sentence: before repenting. The warning is pinned to the door that 11:3 has just opened, the command to seek forgiveness and turn back. The return itself is fixed for everyone, believer and refuser alike. What a person meets at it is still being decided while he lives and can still turn. It tells the hearer the time is limited, and leaves the door where 11:3 put it.",
+            "bn": "তাবারীর বাক্যের ভেতরের শর্তটা খেয়াল করুন: তওবা করার আগেই। সতর্কবাণীটা বাঁধা আছে সেই দরজার সঙ্গে, যা ১১:৩ আয়াত এইমাত্র খুলে দিয়েছে, অর্থাৎ ক্ষমা চাওয়া আর ফিরে আসার আদেশ। ফিরে যাওয়াটা সবার জন্য নির্ধারিত, ঈমানদার হোক বা অস্বীকারকারী। কিন্তু সেখানে গিয়ে কে কী পাবে, সেটা এখনো ঠিক হচ্ছে, যতদিন মানুষ বেঁচে আছে আর ফিরে আসার সুযোগ আছে। শ্রোতাকে শুধু জানিয়ে দেয়, সময় সীমিত। দরজাটা ১১:৩ যেখানে রেখেছে, সেখানেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Able to Raise, Able to Repay",
+          "bn": "জীবিত করতে সক্ষম, প্রতিদানে সক্ষম"
+        },
+        "p": [
+          {
+            "en": "Wa huwa 'ala kulli shay'in qadir. Placed straight after the return, the general statement is read by each commentator as aimed at it. At-Tabari: He is able to bring you to life after your death, to punish you for associating idols with Him, and to do whatever else He wills with you and with others. The Muyassar: He is able to raise you, to gather you and to recompense you. Al-Qurtubi compresses it into two words, reward and punishment, as what the power here is over.",
+            "bn": "ওয়া হুয়া আলা কুল্লি শাইয়িন কাদীর। ফিরে যাওয়ার কথার ঠিক পরেই বসেছে বলে এই সাধারণ বাক্যটিকে প্রত্যেক তাফসীরকার পড়েছেন সেদিকে লক্ষ্য করেই। তাবারী বলেন, মৃত্যুর পর তোমাদের আবার জীবিত করতে তিনি সক্ষম, তাঁর সঙ্গে মূর্তিকে শরিক করার শাস্তি দিতেও সক্ষম, আর তোমাদের ও অন্যদের নিয়ে আর যা কিছু তিনি চান, তাও করতে সক্ষম। মুয়াসসার বলে, তোমাদের পুনরুত্থান ঘটাতে, একত্র করতে আর প্রতিফল দিতে তিনি সক্ষম। কুরতুবী একে দুটি শব্দে গুটিয়ে আনেন: সওয়াব আর শাস্তি। এখানে ক্ষমতার কথা এ দুটোরই উপর।"
+          },
+          {
+            "en": "Ibn Kathir widens the frame. He is able to do what He wills: His kindness to His friends, the awliya', His vengeance on His enemies, and bringing the creatures back again on the Day of Resurrection. His list sets mercy first and holds both outcomes in one sentence. The phrase is not a new topic tacked onto the return; for every commentator here who glosses it, it explains how the return can happen and what can be met there.",
+            "bn": "ইবন কাসীর পরিসরটা আরও বড় করেন। তিনি যা চান তা করতে সক্ষম: তাঁর বন্ধুদের, অর্থাৎ আউলিয়াদের প্রতি অনুগ্রহ, তাঁর শত্রুদের থেকে প্রতিশোধ, আর কিয়ামতের দিন সৃষ্টিকে আবার ফিরিয়ে আনা। তাঁর তালিকায় অনুগ্রহ আগে এসেছে, আর দুই পরিণতিই একই বাক্যে ধরা আছে। কাজেই ফিরে যাওয়ার কথার সঙ্গে এটা জুড়ে দেওয়া আলাদা কোনো প্রসঙ্গ নয়। এখানে যাঁরা এর ব্যাখ্যা দিয়েছেন, তাঁদের প্রত্যেকের কাছে এই বাক্য বুঝিয়ে দেয়, ফিরে যাওয়া কীভাবে সম্ভব, আর সেখানে গিয়ে কী পাওয়া যেতে পারে।"
+          },
+          {
+            "en": "Seen this way, the clause answers both halves of 11:3. That verse promised good enjoyment to those who turn and grace to every possessor of grace; a promise needs a Giver able to give. It also voiced fear of a great Day for those who turn away; a warning needs a Lord able to bring what it warns of. Ibn Kathir's pairing of kindness and vengeance holds both sides in the power named here.",
+            "bn": "এভাবে দেখলে এই অংশ ১১:৩ আয়াতের দুই দিকেরই জবাব দেয়। সে আয়াত যারা ফেরে তাদের সুন্দর ভোগের প্রতিশ্রুতি দিয়েছিল, আর অনুগ্রহের যোগ্য প্রত্যেককে তার অনুগ্রহ দেওয়ার কথা বলেছিল। প্রতিশ্রুতির জন্য চাই এমন দাতা, যিনি দিতে সক্ষম। আবার যারা মুখ ফিরিয়ে নেয়, তাদের জন্য সে আয়াত এক মহাদিনের আশঙ্কার কথা বলেছিল। সতর্কবাণীর জন্য চাই এমন সত্তা, যিনি সতর্ক করা বিষয়টা ঘটাতে সক্ষম। ইবন কাসীর অনুগ্রহ আর প্রতিশোধকে যেভাবে জোড়া বেঁধেছেন, তাতে এখানে বলা ক্ষমতার মধ্যে দুই দিকই ধরা পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proof Inside the Power",
+          "bn": "ক্ষমতার ভেতরেই প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "The comment of as-Sa'di filed under this verse concerns its second clause, and he reads it as an argument. In the words and He is able over all things, he says, there is something like a proof of Allah's reviving the dead: He is able over everything, and among those things is reviving the dead. And He has told of it, and He is the most truthful of speakers. So, he concludes, its happening is binding, by reason and by report.",
+            "bn": "এই আয়াতের জায়গায় সা'দীর যে আলোচনা আছে, তা এর দ্বিতীয় অংশ নিয়ে, আর তিনি একে পড়েন একটি যুক্তি হিসেবে। তিনি বলেন, তিনি সব কিছুর উপর ক্ষমতাবান কথাটির মধ্যে আল্লাহর মৃতকে জীবিত করার যেন এক প্রমাণ আছে। তিনি সব কিছুর উপর ক্ষমতাবান, আর মৃতকে জীবিত করাও সেই সব কিছুরই একটি। তার উপর তিনি নিজেই এর খবর দিয়েছেন, আর তিনি সবচেয়ে সত্যবাদী বক্তা। তাই সা'দীর সিদ্ধান্ত: যুক্তি দিয়েও, বর্ণনা দিয়েও, এটা ঘটা অবধারিত।"
+          },
+          {
+            "en": "The two supports are distinct, and each stands alone. Reason: whatever falls under everything cannot lie beyond Him, and raising the dead falls under it. Report: the most truthful of speakers has said it will happen. Ma'arif al-Qur'an makes the same point in plainer terms. It is not at all difficult for Him, it says, to have each particle a man is made of reassembled after he has died and become dust, and to raise the man he was, all over again.",
+            "bn": "দুটি ভিত্তি আলাদা, আর প্রতিটিই নিজের জোরে দাঁড়িয়ে আছে। যুক্তির দিক: যা কিছু সব কিছুর মধ্যে পড়ে, তা তাঁর ক্ষমতার বাইরে থাকতে পারে না, আর মৃতকে জীবিত করাও তার মধ্যেই পড়ে। বর্ণনার দিক: সবচেয়ে সত্যবাদী বক্তা নিজে বলেছেন, এটা ঘটবে। মাআরিফুল কুরআন একই কথা আরও সহজ ভাষায় বলে। মানুষ মারা গিয়ে মাটি হয়ে যাওয়ার পর তার শরীরের প্রতিটি কণা আবার জোড়া লাগানো, আর ঠিক আগের মানুষটিকেই নতুন করে দাঁড় করানো, তাঁর পক্ষে মোটেই কঠিন কিছু নয়।"
+          },
+          {
+            "en": "The need for such a proof shows up three verses later. In 11:7, when told they will be raised after death, those who disbelieve answer that this is nothing but plain magic. Here it is enough to see the order: 11:4 states the return and the power behind it before the denial is ever voiced, so the reader meets the answer first and the objection afterward.",
+            "bn": "এমন প্রমাণের দরকার কেন, তা দেখা যায় তিনটি আয়াত পরে। ১১:৭ আয়াতে মৃত্যুর পর আবার উঠানো হবে শুনে কাফিররা বলে, এ তো স্পষ্ট জাদু ছাড়া কিছু নয়। এখানে শুধু ক্রমটা লক্ষ্য করার মতো। অস্বীকারের কথা মুখে আসার আগেই ১১:৪ ফিরে যাওয়ার কথা আর তার পেছনের ক্ষমতার কথা বলে দিয়েছে। ফলে পাঠক আগে পান জবাব, আপত্তিটা আসে পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope Offered, Then Fear",
+          "bn": "আগে আশা, তারপর ভয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir names the arrangement of these verses. Right after glossing this verse, he says: this is the station of tarhib, stirring fear, just as the first is the station of targhib, stirring hope. The first is 11:3's promise of good enjoyment until a named term and of grace for every possessor of grace. The second is this verse, which completes the turning away that 11:3 ended on: if you turn away, I fear for you the punishment of a great Day; to Allah is your return.",
+            "bn": "এই আয়াতগুলোর বিন্যাসের নাম দিয়েছেন ইবন কাসীর। এই আয়াতের ব্যাখ্যার ঠিক পরেই তিনি বলেন, এটা তারহীবের জায়গা, অর্থাৎ ভয় জাগানোর। যেমন আগেরটা ছিল তারগীবের জায়গা, অর্থাৎ আশা জাগানোর। আগেরটা হলো ১১:৩ আয়াতের প্রতিশ্রুতি: নির্দিষ্ট সময় পর্যন্ত সুন্দর ভোগ, আর অনুগ্রহের যোগ্য প্রত্যেককে অনুগ্রহ। পরেরটা এই আয়াত। ১১:৩ যেখানে মুখ ফিরিয়ে নেওয়ার কথায় থেমেছিল, এই আয়াত সেখান থেকেই কথাটা পূর্ণ করে: মুখ ফিরিয়ে নিলে আমি তোমাদের জন্য এক মহাদিনের শাস্তির আশঙ্কা করি, আর তোমাদের ফিরে যাওয়া আল্লাহরই কাছে।"
+          },
+          {
+            "en": "The pairing was announced in 11:2, where the messenger calls himself a warner and a bringer of good news. Ibn Kathir glosses those two words there: a warner of the punishment if you oppose Him, and a bringer of the good news of reward if you obey Him. Read with his later remark, 11:3 carries the good news and 11:4 seals the warning. A reader who keeps only the promise, or only the threat, has kept half of what was said.",
+            "bn": "এই জোড়ার ঘোষণা এসেছিল ১১:২ আয়াতেই, যেখানে রাসূল নিজেকে বলেছেন সতর্ককারী ও সুসংবাদদাতা। ইবন কাসীর সেখানে এই দুটি শব্দের ব্যাখ্যা দেন: তাঁর বিরুদ্ধাচরণ করলে শাস্তির সতর্ককারী, আর তাঁর আনুগত্য করলে প্রতিদানের সুসংবাদদাতা। পরের মন্তব্যটির সঙ্গে মিলিয়ে পড়লে ১১:৩ বহন করে সুসংবাদ, আর ১১:৪ সতর্কবাণীতে সিলমোহর দেয়। যে পাঠক শুধু প্রতিশ্রুতিটা রাখেন, কিংবা শুধু হুমকিটা, তিনি যা বলা হয়েছে তার অর্ধেকটাই রাখলেন।"
+          },
+          {
+            "en": "Under the word warner in 11:2, Ibn Kathir cites what he calls the authentic hadith of as-Safa. In al-Bukhari's Sahih (no. 4971), Ibn 'Abbas (RA) narrates that when 26:214 was revealed, the Messenger of Allah ﷺ climbed as-Safa and called out, and when the people gathered he said: \"Do you see? If I inform you that cavalrymen are proceeding up the side of this mountain, will you believe me?\" They said, \"We have never heard you telling a lie.\" Then he said, \"I am a plain warner to you of a coming severe punishment.\"",
+            "bn": "১১:২ আয়াতের সতর্ককারী শব্দের আলোচনায় ইবন কাসীর সাফা পাহাড়ের যে হাদীস আনেন, তাকে তিনি সহীহ বলেছেন। বুখারীর সহীহ গ্রন্থে (নং ৪৯৭১) ইবন আব্বাস (রাঃ) বর্ণনা করেন, ২৬:২১৪ আয়াত নাযিল হলে আল্লাহর রাসূল ﷺ সাফা পাহাড়ে উঠে লোকদের ডাক দিলেন। লোকেরা জড়ো হলে তিনি বললেন: \"বলো তো, আমি যদি তোমাদের বলি যে এই পাহাড়ের পাদদেশ থেকে একদল অশ্বারোহী বেরিয়ে আসছে, তোমরা কি আমাকে বিশ্বাস করবে?\" তারা বলল, \"তোমার মুখে আমরা কখনো মিথ্যা শুনিনি।\" তিনি বললেন, \"তাহলে শোনো, আমি তোমাদের সামনে আসন্ন এক কঠিন শাস্তির সতর্ককারী।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Its place in al-Bukhari's Sahih is its grading. Ibn Kathir's wording differs in places, and the wording given here is al-Bukhari's. It is attached by Ibn Kathir to 11:2, not to this verse, and no commentary fetched for 11:4 attaches any hadith to it. Beside these verses it shows what a warner's word is for: it comes ahead of the punishment, while those who hear it can still act on it.",
+            "bn": "বুখারীর সহীহ গ্রন্থে থাকাটাই এর মান নির্ধারণ করে। ইবন কাসীরের উদ্ধৃতির শব্দ কিছু জায়গায় আলাদা, এখানে বুখারীর শব্দই নেওয়া হয়েছে। ইবন কাসীর হাদীসটি জুড়েছেন ১১:২ আয়াতের সঙ্গে, এই আয়াতের সঙ্গে নয়। ১১:৪ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। তবু এই আয়াতগুলোর পাশে রাখলে হাদীসটি দেখিয়ে দেয়, সতর্ককারীর কথা কিসের জন্য। শাস্তি আসার আগেই সে কথা আসে, যখন শ্রোতারা তখনো সে অনুযায়ী কিছু করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living Toward the Meeting",
+          "bn": "সাক্ষাতের দিকে জীবন"
+        },
+        "p": [
+          {
+            "en": "The verse speaks in the second person: your return. At-Tabari's O people keeps it addressed to listeners, not to a category. Heard today, it is addressed to whoever hears it, and the reader comes first. It tells nobody where someone else will end up. It tells each listener where his own road ends, and that the Lord waiting at the end of it is able over all things.",
+            "bn": "আয়াতটি কথা বলে সরাসরি সম্বোধনে: তোমাদের ফিরে যাওয়া। তাবারীর হে লোকসকল কথাটিও একে রেখেছে শ্রোতাদের উদ্দেশে, কোনো শ্রেণির উদ্দেশে নয়। আজ যে শোনে, আয়াতটি তারই উদ্দেশে, আর প্রথমে পাঠক নিজে। অন্য কে কোথায় গিয়ে পৌঁছাবে, আয়াত তা কাউকে বলে না। বলে প্রত্যেক শ্রোতার নিজের পথ কোথায় শেষ হয়, আর সেই পথের শেষে যিনি আছেন, তিনি সব কিছুর উপর ক্ষমতাবান।"
+          },
+          {
+            "en": "Taken together, the two clauses ask something practical. Because the return is to Allah, the hours and choices of a life are heading somewhere and will be met there. Because He is able over all things, nothing in that meeting is beyond Him: not raising a body that has become dust, not the good enjoyment and grace promised in 11:3, not the account. The commentators found kindness and vengeance, reward and punishment, in that one power, and the reader is asked to carry both.",
+            "bn": "দুটি অংশ মিলিয়ে পড়লে একটা বাস্তব দাবি সামনে আসে। ফিরে যাওয়া যেহেতু আল্লাহর কাছে, তাই জীবনের প্রতিটি ঘণ্টা আর প্রতিটি সিদ্ধান্ত কোথাও না কোথাও গিয়ে পৌঁছাচ্ছে, আর সেখানে তার মুখোমুখি হতে হবে। তিনি যেহেতু সব কিছুর উপর ক্ষমতাবান, তাই সেই সাক্ষাতের কোনো কিছুই তাঁর সাধ্যের বাইরে নয়। মাটি হয়ে যাওয়া দেহকে আবার উঠানো নয়, ১১:৩ আয়াতে প্রতিশ্রুত সুন্দর ভোগ আর অনুগ্রহ নয়, হিসাব নেওয়াও নয়। তাফসীরকারেরা একই ক্ষমতার মধ্যে অনুগ্রহ আর প্রতিশোধ, সওয়াব আর শাস্তি দুটোই পেয়েছেন। পাঠকের কাছেও চাওয়া, দুটোকেই সঙ্গে রাখা।"
+          },
+          {
+            "en": "A few verses on, the surah describes people who, when punishment is held back for a time, ask what is keeping it (11:8, taken up separately in this app). This verse has already given the ground for answering such a question: the return is fixed, and He to whom it leads is able over everything. For a reader, the practical upshot is what at-Tabari's condition pointed to. The repentance of 11:3 is not something to defer because the end seems far away.",
+            "bn": "কয়েক আয়াত পরে সূরাটি এমন লোকদের কথা বলে, শাস্তি কিছুদিনের জন্য পিছিয়ে দিলে যারা জিজ্ঞেস করে, কিসে সেটাকে আটকে রেখেছে (১১:৮, এই অ্যাপে আলাদাভাবে আলোচিত)। এমন প্রশ্নের জবাবের ভিত্তি এই আয়াত আগেই দিয়ে রেখেছে। ফিরে যাওয়া নির্ধারিত, আর যাঁর কাছে ফিরে যাওয়া, তিনি সব কিছুর উপর ক্ষমতাবান। পাঠকের জন্য এর বাস্তব শিক্ষা সেটাই, যেদিকে তাবারীর শর্তটা ইঙ্গিত করেছিল। শেষটা অনেক দূরে মনে হয় বলে ১১:৩ আয়াতের তওবাকে পিছিয়ে রাখার কিছু নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "11:6": {
     "sections": [
       {

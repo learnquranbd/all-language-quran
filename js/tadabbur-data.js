@@ -45237,6 +45237,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call on Allah alone. Nothing besides Him can bring you benefit or keep harm away, and turning your hope or fear elsewhere wrongs no one so much as yourself.",
     "lessonBn": "শুধু আল্লাহকেই ডাকুন। তিনি ছাড়া কেউ আপনার উপকার এনে দিতে বা ক্ষতি ঠেকাতে পারে না। আশা বা ভয় অন্য দিকে ফেরালে সবচেয়ে বড় অন্যায়টা হয় নিজের উপরই।"
+  },
+  "11:4": {
+    "reflectionEn": "The call in these verses asks for worship of Allah alone, then forgiveness and a turning back, with a promise of good living for those who turn and a fear voiced for those who turn away. Then it ends in eight words: to Allah is your return, and He has power over everything. Death is familiar to everyone; this line goes past it. The road does not stop at a grave or fade into nothing. It stops before Him, and He is able to raise, to reward and to call to account. If every day I live is a step toward that door, what am I carrying toward it, and what should I put down before I arrive?",
+    "reflectionBn": "এই আয়াতগুলোর ডাক হলো এক আল্লাহর ইবাদত, তারপর ক্ষমা চাওয়া আর তাঁর দিকে ফিরে আসা। যে ফেরে তার জন্য আছে সুন্দর জীবনের প্রতিশ্রুতি, আর যে মুখ ফিরিয়ে নেয় তার জন্য আছে আশঙ্কার কথা। তারপর ডাকটা শেষ হয় আটটি শব্দে: তোমাদের ফিরে যাওয়া আল্লাহরই কাছে, আর তিনি সব কিছুর উপর ক্ষমতাবান। মৃত্যুর কথা সবাই জানে। এই বাক্য মৃত্যুর ওপারে চলে যায়। পথটা কবরে গিয়ে থেমে যায় না, শূন্যে মিলিয়েও যায় না। থামে তাঁর সামনে গিয়ে, যিনি আবার জীবিত করতে পারেন, প্রতিদান দিতে পারেন, হিসাব নিতে পারেন। আমার প্রতিটি দিন যদি সেই দরজার দিকে এক কদম হয়, তাহলে আমি সঙ্গে করে কী বয়ে নিয়ে যাচ্ছি? আর পৌঁছানোর আগেই কোন বোঝাটা নামিয়ে রাখা দরকার?",
+    "pointsEn": [
+      "If I truly lived as one whose return is to Allah, which habit of this week would I change first?",
+      "When I hear that He has power over everything, do I hear comfort, warning, or nothing at all?",
+      "When I picture the end of my life, does the picture stop at the grave, or does it reach the meeting with my Lord?",
+      "Have I let hope make me careless, or fear make me despair, when the two were sent to me together?",
+      "Which repentance have I been putting off as though the return were far away?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কাছেই ফিরে যেতে হবে, এ কথা মেনে সত্যিই যদি চলতাম, তাহলে এ সপ্তাহের কোন অভ্যাসটা সবার আগে বদলাতাম?",
+      "তিনি সব কিছুর উপর ক্ষমতাবান, এ কথা শুনলে আমার মনে কী জাগে? সান্ত্বনা, সতর্কতা, নাকি কিছুই না?",
+      "নিজের জীবনের শেষটা কল্পনা করলে ছবিটা কি কবরে গিয়েই থেমে যায়, নাকি রবের সঙ্গে সাক্ষাৎ পর্যন্ত পৌঁছায়?",
+      "আশা আর ভয় তো একসঙ্গে এসেছে। আমি কি আশার জোরে গাফেল হয়ে গেছি, কিংবা ভয়ের চাপে নিরাশ?",
+      "ফিরে যাওয়ার দিনটা যেন অনেক দূরে, এই ভেবে কোন তওবাটা আমি দিনের পর দিন পিছিয়ে রেখেছি?"
+    ],
+    "lessonEn": "Your road ends with Allah, who is able to raise and to repay. Let that ending shape today: repent while there is time, and keep hope and fear together.",
+    "lessonBn": "আপনার পথের শেষ আল্লাহর কাছে, যিনি আবার জীবিত করতে আর প্রতিদান দিতে সক্ষম। সেই শেষটাই আজকের দিনকে গড়ে তুলুক: সময় থাকতে তওবা করুন, আর আশা ও ভয় দুটোকেই সঙ্গে রাখুন।"
   }
 };
 
