@@ -48913,6 +48913,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The word those points back to a description, not a name. Keep to the qualities of 23:1-9 until the end, and leave the inheritance with Allah.",
     "lessonBn": "'তারাই' শব্দটি ইশারা করে একটি বর্ণনার দিকে, কোনো নামের দিকে নয়। শেষ পর্যন্ত ২৩:১ থেকে ২৩:৯-এর গুণগুলো আঁকড়ে থাকুন, আর উত্তরাধিকারের ফয়সালা আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "22:44": {
+    "reflectionEn": "The roll of deniers names one people after another as the ones who denied. Then it changes shape: and Musa was denied. His own people are not blamed here; the refusal came from Pharaoh and his court. Next comes a word for time given: I let the disbelievers go on. No punishment fell the moment the truth was turned away. Then I seized them, and the verse asks the hearer to look at how complete the change was: plenty turned to scarcity, life to death, homes to ruins. The verse accuses no one living. It asks about me. What wrong in my life has gone on so long without consequence that I have started to call it safe, and what am I doing with the time I have been given?",
+    "reflectionBn": "অস্বীকারকারীদের তালিকায় একের পর এক জাতির নাম আসে, প্রত্যেকেই অস্বীকার করেছিল। তারপর বাক্যের ধরন বদলে যায়: আর মূসাকে অস্বীকার করা হল। এখানে তাঁর নিজের কওমকে দোষ দেওয়া হয়নি। অস্বীকার এসেছিল ফিরআউন আর তার লোকজনের কাছ থেকে। এরপর আসে সময় দেওয়ার কথা: আমি কাফিরদের ঢিল দিয়েছিলাম। সত্যকে ফিরিয়ে দেওয়ার সঙ্গে সঙ্গে শাস্তি নামেনি। তারপর আমি তাদের পাকড়াও করলাম। আয়াত শ্রোতাকে বলে, দেখো বদলটা কত পুরোপুরি ছিল: প্রাচুর্য হয়ে গেল অভাব, জীবন হয়ে গেল মৃত্যু, ভরা ঘরবাড়ি হয়ে গেল বিরান। আয়াতটি কোনো জীবিত মানুষকে দোষী বানায় না। প্রশ্নটা আমাকে নিয়ে। আমার জীবনের কোন অন্যায় এত দিন বিনা পরিণামে চলছে যে আমি তাকে নিরাপদ ভাবতে শুরু করেছি? আর যে সময়টুকু আমাকে দেওয়া হয়েছে, তা দিয়ে আমি কী করছি?",
+    "pointsEn": [
+      "Is there a wrong I keep returning to only because nothing has happened to me yet?",
+      "How do I read the patience Allah shows me: as permission to carry on, or as time to turn back?",
+      "Which blessing in my life have I started to treat as mine by right, forgetting that He can change it?",
+      "When someone else's wrong seems to go unanswered, do I gloat or despair, or do I leave the timing to Allah and look at myself?",
+      "The truth was refused by the powerful and accepted by the oppressed. Which side of that line would my choices this week put me on?"
+    ],
+    "pointsBn": [
+      "এমন কোনো অন্যায় কি আছে, যাতে আমি বারবার ফিরে যাই শুধু এই কারণে যে এখনো আমার কিছু হয়নি?",
+      "আল্লাহ আমার প্রতি যে ধৈর্য দেখান, আমি তা কীভাবে বুঝি: চালিয়ে যাওয়ার অনুমতি হিসেবে, নাকি ফিরে আসার সময় হিসেবে?",
+      "আমার জীবনের কোন নিয়ামতকে আমি নিজের পাওনা ভাবতে শুরু করেছি, ভুলে গিয়ে যে তিনি চাইলে তা বদলে দিতে পারেন?",
+      "অন্যের অন্যায়ের কোনো জবাব আসছে না দেখলে আমি কি খুশি হই বা হতাশ হই, নাকি সময়ের ভার আল্লাহর উপর ছেড়ে নিজের দিকে তাকাই?",
+      "ক্ষমতাবানেরা সত্যকে ফিরিয়ে দিয়েছিল, আর নিপীড়িতরা তা গ্রহণ করেছিল। এ সপ্তাহে আমার সিদ্ধান্তগুলো আমাকে কোন পাশে দাঁড় করাবে?"
+    ],
+    "lessonEn": "Allah's delay is respite, not approval. Use the time you are given to turn back before the seizure comes, and never mistake His patience for indifference.",
+    "lessonBn": "আল্লাহর দেরি মানে ঢিল, সম্মতি নয়। পাকড়াও আসার আগেই দেওয়া সময়টুকু কাজে লাগিয়ে ফিরে আসুন, আর তাঁর ধৈর্যকে কখনো উদাসীনতা ভাববেন না।"
   }
 };
 

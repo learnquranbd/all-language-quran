@@ -2995,6 +2995,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "Madyan Closes the Roll",
+          "bn": "মাদইয়ানে এসে তালিকা শেষ"
+        },
+        "p": [
+          {
+            "en": "Wa-ashabu Madyana, wa-kudhdhiba Musa, fa-amlaytu lil-kafirina thumma akhadhtuhum, fa-kayfa kana nakir: and the people of Madyan; and Musa was denied; so I gave the disbelievers respite, then I seized them, and how was My nakir! The sentence began two verses earlier. Verse 22:42 opened with and if they deny you, naming the people of Nuh (AS), Ad and Thamud; 22:43 added the people of Ibrahim (AS) and of Lut (AS). Those verses carry the consolation; this verse closes the roll and gives the outcome.",
+            "bn": "ওয়া আসহাবু মাদইয়ানা, ওয়া কুযযিবা মূসা, ফা-আমলাইতু লিল-কাফিরীনা সুম্মা আখাযতুহুম, ফা-কাইফা কানা নাকীর: আর মাদইয়ানবাসীরাও; আর মূসাকে অস্বীকার করা হয়েছিল; তখন আমি কাফিরদের অবকাশ দিলাম, তারপর তাদের পাকড়াও করলাম, তো কেমন ছিল আমার নাকীর! বাক্যটা শুরু হয়েছিল দুই আয়াত আগে। ২২:৪২ আয়াত খুলেছিল এই কথায়: তারা যদি তোমাকে অস্বীকার করে। সেখানে নাম এসেছে নূহ (আঃ)-এর কওম, আদ ও সামূদের। ২২:৪৩ আয়াত যোগ করেছে ইবরাহীম (আঃ) ও লূত (আঃ)-এর কওমকে। সান্ত্বনার কথা ওই আয়াতগুলোর। এ আয়াত তালিকাটা শেষ করে, আর জানিয়ে দেয় পরিণাম কী হয়েছিল।"
+          },
+          {
+            "en": "At-Tabari identifies the people of Madyan as the people of Shu'ayb (AS) and sums up the list: each of these peoples denied its messengers. As-Sa'di, commenting on 22:42 to 22:44 as a group, also glosses Madyan as Shu'ayb's people and frames the passage as Allah telling His Prophet ﷺ: if these idolaters deny you, you are not the first messenger denied, nor are they the first nation to deny its messenger. The Muyassar, grouping 22:43 with 22:44, calls Madyan those who denied Shu'ayb.",
+            "bn": "তাবারী জানান, মাদইয়ানবাসী হল শুআইব (আঃ)-এর কওম। তারপর পুরো তালিকাটা তিনি সংক্ষেপে গুটিয়ে আনেন: এরা প্রত্যেকে নিজ নিজ রাসূলকে অস্বীকার করেছিল। সা'দী ২২:৪২ থেকে ২২:৪৪ পর্যন্ত একসঙ্গে ব্যাখ্যা করেন। তিনিও মাদইয়ান বলতে শুআইবের কওম বোঝান। তাঁর ভাষ্যে পুরো অংশটা আল্লাহর পক্ষ থেকে তাঁর নবী ﷺ-কে বলা কথা: এই মুশরিকরা যদি তোমাকে অস্বীকার করে, তবে তুমি প্রথম রাসূল নও যাঁকে অস্বীকার করা হল, আর তারাও প্রথম জাতি নয় যারা নিজেদের রাসূলকে অস্বীকার করল। মুয়াসসার ২২:৪৩ ও ২২:৪৪ একসঙ্গে ধরে, আর মাদইয়ানবাসীর পরিচয় দেয় শুআইবকে অস্বীকারকারী হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Turned Passive",
+          "bn": "কর্মবাচ্যে ঘুরে যাওয়া ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Read the list again and an entry breaks the pattern. Every earlier name is a people standing as the subject of kadhdhabat, they denied: Nuh's people, Ad, Thamud, Ibrahim's people, Lut's people, Madyan. The verse does not go on with wa-qawmu Musa, and the people of Musa. It repeats the verb in the passive, kudhdhiba, was denied, and names Musa (AS) as the person refused. At-Tabari and al-Qurtubi both stop on this change and explain it.",
+            "bn": "তালিকাটা আবার পড়লে দেখা যায়, একটি জায়গায় ধারা ভেঙে গেছে। আগের প্রতিটি নাম একেকটি কওম, আর তারাই কাযযাবাত ক্রিয়ার কর্তা, অর্থাৎ তারা অস্বীকার করেছিল: নূহের কওম, আদ, সামূদ, ইবরাহীমের কওম, লূতের কওম, মাদইয়ানবাসী। এরপর আয়াত বলে না ওয়া কওমু মূসা, অর্থাৎ মূসার কওম। ক্রিয়াটা আবার আসে, তবে কর্মবাচ্যে: কুযযিবা, অস্বীকার করা হয়েছিল। আর মূসা (আঃ) বসেন প্রত্যাখ্যাত ব্যক্তির জায়গায়। তাবারী ও কুরতুবী দুজনেই এই বদলে থেমে তার কারণ ব্যাখ্যা করেছেন।"
+          },
+          {
+            "en": "At-Tabari gives the reason in his own voice: it did not say and the people of Musa, because his people are the Children of Israel, who answered his call and did not deny him; only Pharaoh and his people from the Copts denied him. Al-Qurtubi says the same more briefly: Pharaoh and his people denied him, while the Children of Israel did not, and that is why it was not joined to what came before as and the people of Musa.",
+            "bn": "তাবারী কারণটা বলেন নিজের ভাষ্য হিসেবে। এখানে মূসার কওম বলা হয়নি, কেননা মূসার কওম হল বনী ইসরাঈল। তারা তাঁর ডাকে সাড়া দিয়েছিল, তাঁকে অস্বীকার করেনি। তাঁকে অস্বীকার করেছিল কেবল ফিরআউন আর কিবতীদের মধ্য থেকে তার লোকজন। কুরতুবী একই কথা বলেন আরও সংক্ষেপে: ফিরআউন ও তার লোকেরা তাঁকে অস্বীকার করেছিল। আর বনী ইসরাঈল তাঁকে অস্বীকার করেনি। এ কারণেই আগের নামগুলোর সঙ্গে জুড়ে মূসার কওম বলা হয়নি।"
+          },
+          {
+            "en": "At-Tabari then records a second explanation, introduced with wa-qad qila, it has been said: the wording came this way because Musa was born among them, as the Prophet ﷺ was born among the people of Makka. He sets it down without weighing or expanding it; the first reason is the reading he states as his own. Al-Qurtubi gives only that first reason. The Muyassar, without discussing the grammar, puts the plain sense into its paraphrase: Pharaoh and his people denied Musa.",
+            "bn": "এরপর তাবারী আরেকটি ব্যাখ্যা উল্লেখ করেন, ওয়া কাদ কীলা দিয়ে, অর্থাৎ বলা হয়েছে: শব্দগুলো এভাবে এসেছে, কারণ মূসা তাদের মধ্যেই জন্মেছিলেন, যেমন নবী ﷺ জন্মেছিলেন মক্কাবাসীদের মধ্যে। তাবারী কথাটা শুধু উল্লেখ করেন। একে যাচাই করেন না, বিস্তারও করেন না। নিজের মত হিসেবে তিনি বলেছেন প্রথম কারণটাই। কুরতুবী কেবল সেই প্রথম কারণ দেন। মুয়াসসার ব্যাকরণের আলোচনায় যায় না, তবে তার ব্যাখ্যায় সরল অর্থটা বসিয়ে দেয়: ফিরআউন ও তার লোকেরা মূসাকে অস্বীকার করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Respite for Every Name",
+          "bn": "সব নামের জন্য একই অবকাশ"
+        },
+        "p": [
+          {
+            "en": "Lil-kafirin, to the disbelievers, reaches wider than the passive clause before it. At-Tabari glosses it as the people of disbelief in Allah from these nations. The Muyassar: I did not hasten these nations with punishment but gave them time, then I seized each of them. As-Sa'di glosses the disbelievers as those who denied, and Ibn Kathir's abridged English commentary adds that they denied despite all the clear signs and evidence the messengers brought. The respite and the seizure cover every name on the roll, six peoples and a king's court gathered under a single word.",
+            "bn": "লিল-কাফিরীন, কাফিরদের জন্য: শব্দটা আগের কর্মবাচ্য বাক্যের চেয়ে অনেক বড় পরিসর ধরে। তাবারীর ব্যাখ্যায় এর অর্থ এই জাতিগুলোর মধ্যে যারা আল্লাহকে অস্বীকার করেছিল। মুয়াসসার বলে: এই জাতিগুলোকে আমি তাড়াতাড়ি শাস্তি দিইনি, বরং সময় দিয়েছি, তারপর প্রত্যেককে পাকড়াও করেছি। সা'দী কাফিরদের অর্থ করেন অস্বীকারকারীরা। আর ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর যোগ করে, রাসূলেরা যে সব স্পষ্ট নিদর্শন ও প্রমাণ এনেছিলেন, তা সত্ত্বেও তারা অস্বীকার করেছিল। তাই অবকাশ আর পাকড়াও তালিকার প্রতিটি নামের উপর প্রযোজ্য, নূহের কওম থেকে ফিরআউন ও তার লোকজন পর্যন্ত। ছয়টি জাতি আর এক রাজার দরবার, সবাইকে আয়াত একটি শব্দের নিচে জড়ো করেছে।"
+          },
+          {
+            "en": "The speaker changes with it. The roll was told about others: they denied, he was denied. Now Allah speaks of Himself as I, three times in a few words: amlaytu, I gave respite; akhadhtuhum, I seized them; nakiri, My nakir. At-Tabari makes the address explicit at the last phrase, turning it to the Prophet ﷺ: so look, O Muhammad. The history of the deniers has become His own account of what He did with them.",
+            "bn": "সঙ্গে বদলে যায় বক্তার স্বরও। তালিকাটা বলা হয়েছিল অন্যদের বিবরণ হিসেবে: তারা অস্বীকার করল, তাঁকে অস্বীকার করা হল। এবার আল্লাহ নিজের কথা বলেন 'আমি' বলে, অল্প কয়েকটি শব্দে তিনবার: আমলাইতু, আমি অবকাশ দিলাম; আখাযতুহুম, আমি তাদের পাকড়াও করলাম; নাকীরি, আমার নাকীর। শেষ শব্দে পৌঁছে তাবারী সম্বোধনটা খুলে বলেন, নবী ﷺ-কে উদ্দেশ করে: অতএব দেখো, হে মুহাম্মাদ। অস্বীকারকারীদের ইতিহাস এখানে হয়ে উঠেছে তাঁর নিজের বিবরণ: তাদের সঙ্গে তিনি কী করেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Time Was Used For",
+          "bn": "সময় পেয়ে তারা যা করল"
+        },
+        "p": [
+          {
+            "en": "Fa-amlaytu, so I gave respite. The glosses are near synonyms. Ibn Kathir: I granted them time and deferred them. Al-Baghawi: I granted them time and deferred their punishment. Al-Qurtubi: I put the punishment off from them. At-Tabari: I granted time to the people of disbelief and did not hasten vengeance and punishment upon them. The Muyassar agrees. Each gloss describes a delay that Allah chose; none suggests an oversight, or that the refusal went unseen.",
+            "bn": "ফা-আমলাইতু, তখন আমি অবকাশ দিলাম। তাফসীরকারেরা ক্রিয়াটার ব্যাখ্যা দেন কাছাকাছি অর্থের শব্দে। ইবন কাসীর: আমি তাদের সময় দিলাম, পিছিয়ে রাখলাম। বাগাভী: আমি তাদের সময় দিলাম, তাদের শাস্তি পিছিয়ে দিলাম। কুরতুবী: আমি তাদের থেকে শাস্তি সরিয়ে রাখলাম। তাবারী: কুফরকারীদের আমি সময় দিলাম, তাদের উপর প্রতিশোধ ও শাস্তি তাড়াতাড়ি নামাইনি। মুয়াসসারও একই কথা বলে। প্রতিটি ব্যাখ্যাই এমন দেরির কথা বলে, যা আল্লাহ নিজে বেছে নিয়েছিলেন। কোনোটিই বলে না যে কিছু নজর এড়িয়ে গিয়েছিল বা প্রত্যাখ্যানটা অদেখা থেকে গিয়েছিল।"
+          },
+          {
+            "en": "As-Sa'di goes one step further and says what the deniers did with that time. I did not hasten their punishment, he writes, but gave them respite, until they carried on wandering blindly in their transgression and kept increasing in their disbelief and evil. In his reading the respite was not wasted on them by accident. It became the space in which the refusal grew. The time that could have been used to turn back was used to go further in the same direction. Verse 22:48 later applies the same pair of verbs, respite and then seizure, to towns left uncounted.",
+            "bn": "সা'দী আরও এক ধাপ এগিয়ে বলেন, অস্বীকারকারীরা সেই সময় দিয়ে কী করেছিল। তাঁর ভাষায়: আমি তাদের শাস্তি তাড়াতাড়ি দিইনি, বরং অবকাশ দিয়েছি। আর এর মধ্যে তারা নিজেদের সীমালঙ্ঘনে অন্ধের মতো ঘুরপাক খেতে থাকল, কুফর আর মন্দে বাড়তেই থাকল। তাঁর পাঠে অবকাশটা হঠাৎ করে নষ্ট হয়নি। বরং ওই সময়টুকুর ভেতরেই প্রত্যাখ্যান আরও বেড়ে উঠেছিল। যে সময় ফিরে আসার কাজে লাগতে পারত, তা খরচ হয়েছিল একই পথে আরও দূরে যেতে। পরে ২২:৪৮ আয়াত একই জোড়া ক্রিয়া, প্রথমে অবকাশ তারপর পাকড়াও, অগণিত জনপদের ক্ষেত্রে ব্যবহার করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Grip That Followed",
+          "bn": "অবকাশের পরে পাকড়াও"
+        },
+        "p": [
+          {
+            "en": "Thumma akhadhtuhum, then I seized them. At-Tabari: then I brought the punishment down on them after the respite. Al-Baghawi and al-Qurtubi gloss it in a word: I punished them. As-Sa'di adds how: with punishment, akhdha 'azizin muqtadir, the seizing of the Mighty, the Able. Those three words are the Qur'an's own, from 54:42, where they describe the seizing of Pharaoh's people after they denied all Allah's signs; as-Sa'di borrows them for every people on this roll.",
+            "bn": "সুম্মা আখাযতুহুম, তারপর আমি তাদের পাকড়াও করলাম। তাবারী: অবকাশের পর আমি তাদের উপর শাস্তি নামিয়ে দিলাম। বাগাভী ও কুরতুবী ছোট্ট কথায় ব্যাখ্যা করেন: আমি তাদের শাস্তি দিলাম। সা'দী বলেন কীভাবে: শাস্তি দিয়ে, আখযা আযীযিন মুকতাদির, অর্থাৎ পরাক্রমশালী, সর্বশক্তিমানের পাকড়াও। এই তিনটি শব্দ কুরআনেরই, ৫৪:৪২ আয়াত থেকে নেওয়া। সেখানে শব্দগুলো এসেছে ফিরআউনের লোকজনের পাকড়াওয়ের বর্ণনায়, যারা আল্লাহর সব নিদর্শন অস্বীকার করেছিল। সা'দী সেই বাক্যাংশ ধার করে এই তালিকার প্রতিটি জাতির পরিণাম বোঝান।"
+          },
+          {
+            "en": "He then lists the forms it took: some He drowned, some the Cry took, some the barren wind destroyed, some the earth swallowed, and on some He sent the punishment of the Day of the Canopy, a phrase the Qur'an uses in 26:189. He does not pair each fate with a name here, and this article does not pair them for him. His list shows a single verb, I seized them, covering endings as different as water, sound, wind and earth.",
+            "bn": "এরপর তিনি পাকড়াওয়ের রূপগুলো গুনে দেখান: কাউকে তিনি ডুবিয়ে দিয়েছেন, কাউকে ধরেছে বিকট আওয়াজ, কাউকে ধ্বংস করেছে বন্ধ্যা বাতাস, কাউকে মাটি গিলে নিয়েছে, আর কারও উপর পাঠিয়েছেন ছায়ার দিনের শাস্তি। এই শেষ কথাটা কুরআন ২৬:১৮৯ আয়াতে ব্যবহার করেছে। এ আলোচনায় সা'দী কোন পরিণাম কোন জাতির, তা মিলিয়ে দেননি, আর এই প্রবন্ধও তাঁর হয়ে মেলাচ্ছে না। তাঁর তালিকা যা দেখায় তা হল, আমি তাদের পাকড়াও করলাম, এই একটি ক্রিয়ার ভেতরে ধরা আছে পানি, শব্দ, বাতাস আর মাটির মতো এত ভিন্ন ভিন্ন পরিণতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Disapproval and Reversal",
+          "bn": "অসন্তোষ ও পালাবদল"
+        },
+        "p": [
+          {
+            "en": "Fa-kayfa kana nakir: and how was My nakir? The word has two shades, and the commentators lean to either. Ibn Kathir: how was My inkar, My disapproval, against them, and My punishing of them. Al-Baghawi: how I disapproved of their denial, through punishment and destruction; by this, he adds, Allah warns whoever opposes and denies the Prophet ﷺ. As-Sa'di: My disapproval of their disbelief and denial, the severest of punishments and the most dreadful of exemplary penalties.",
+            "bn": "ফা-কাইফা কানা নাকীর: তো কেমন ছিল আমার নাকীর? শব্দটার দুটি রং আছে, আর তাফসীরকারেরা এই দুই দিকে ভাগ হয়েছেন। ইবন কাসীর: তাদের বিরুদ্ধে আমার ইনকার, অর্থাৎ অসন্তোষ, আর তাদের প্রতি আমার শাস্তি কেমন ছিল। বাগাভী: আমার ইনকার, মানে তারা যে অস্বীকার করেছিল, শাস্তি আর ধ্বংস দিয়ে আমি তার প্রতি কীভাবে অসন্তোষ জানালাম। তিনি যোগ করেন, এ দিয়ে আল্লাহ সতর্ক করেন নবী ﷺ-এর বিরোধিতাকারী ও তাঁকে অস্বীকারকারীদের। সা'দী: তাদের কুফর আর অস্বীকারের প্রতি আমার অসন্তোষ, যা ছিল সবচেয়ে কঠিন শাস্তি, সবচেয়ে ভয়াবহ দৃষ্টান্তমূলক সাজা।"
+          },
+          {
+            "en": "At-Tabari and al-Qurtubi read the word as change. At-Tabari: look, O Muhammad, how I changed the blessing they were in and turned from the kindness I had shown them. Did I not exchange their great numbers for few, their life for death and destruction, their flourishing land for ruin? Al-Qurtubi calls it a question meaning change: how I changed their blessings into punishment and destruction. He cites the lexicographer al-Jawhari: nakir and inkar are the changing of the munkar, what is wrong.",
+            "bn": "তাবারী ও কুরতুবী শব্দটা পড়েন পরিবর্তন অর্থে। তাবারী: দেখো, হে মুহাম্মাদ, তারা যে নিয়ামতের মধ্যে ছিল, আমি তা কেমন বদলে দিলাম, তাদের প্রতি যে দয়া দেখাতাম, তা থেকে কেমন মুখ ফিরিয়ে নিলাম। আমি কি তাদের সংখ্যার প্রাচুর্যকে স্বল্পতায়, জীবনকে মৃত্যু ও ধ্বংসে, আর আবাদ জনপদকে বিরানে বদলে দিইনি? কুরতুবী বলেন, বাক্যটা প্রশ্নের আকারে এসেছে, অর্থ পরিবর্তন: দেখো, তারা যে নিয়ামতে ছিল, আমি তা কীভাবে শাস্তি আর ধ্বংসে বদলে দিলাম। এর সমর্থনে তিনি আনেন অভিধানবিদ জাওহারীর কথা: নাকীর আর ইনকার মানে মুনকার, অর্থাৎ অন্যায়কে বদলে দেওয়া।"
+          },
+          {
+            "en": "The two sides do not collide, and the Muyassar holds both in a single sentence: how was My disapproval of their disbelief and denial, and My replacing of their blessing with punishment and destruction? Disapproval names the judgment; change names what the judgment did to their world. Both start from a refusal that was seen in full, and both end in a blessing that did not last.",
+            "bn": "দুই পক্ষের মধ্যে সংঘাত নেই। মুয়াসসার দুটোকে এক বাক্যে ধরে রাখে: তাদের কুফর আর অস্বীকারের প্রতি আমার অসন্তোষ, আর তাদের নিয়ামতকে শাস্তি ও ধ্বংসে বদলে দেওয়া, কেমন ছিল? অসন্তোষ বলে রায়ের কথা। পরিবর্তন বলে, সেই রায় তাদের দুনিয়াকে কী করেছিল। দুটোরই শুরু একই জায়গা থেকে, এমন এক প্রত্যাখ্যান যা পুরোপুরি দেখা হয়েছিল। আর দুটোরই শেষ একই জায়গায়, এমন এক নিয়ামতে যা টিকে থাকেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Respite on the Prophet's Tongue",
+          "bn": "রাসূলের ﷺ মুখে অবকাশের কথা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir attaches a hadith to this verse, saying it is in the two Sahihs from Abu Musa. Al-Bukhari records it (4686): \"Narrated Abu Musa: Allah's Messenger (ﷺ) said, 'Allah gives respite to the oppressor, but when He takes him over, He never releases him.' Then he recited:-- 'Such is the seizure of your Lord when He seizes (population of) towns in the midst of their wrong: Painful indeed, and severe is His seizure.' (11:102)\" Muslim records it as well (2583), through the same Abu Mu'awiya and Burayd from Abu Burda.",
+            "bn": "ইবন কাসীর এ আয়াতের সঙ্গে একটি হাদীস যুক্ত করেন, আর বলেন তা আবূ মূসা (রাঃ) থেকে দুই সহীহ গ্রন্থে আছে। বুখারী তা বর্ণনা করেছেন (৪৬৮৬): \"আবূ মূসা (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: আল্লাহ জালিমকে অবকাশ দেন, কিন্তু যখন তাকে পাকড়াও করেন, তখন আর ছাড়েন না। তারপর তিনি তিলাওয়াত করলেন: এরকমই তোমার রবের পাকড়াও, যখন তিনি জনপদগুলোকে পাকড়াও করেন তাদের অন্যায়ে লিপ্ত থাকা অবস্থায়। নিশ্চয়ই তাঁর পাকড়াও যন্ত্রণাদায়ক, কঠিন। (১১:১০২)\" (আমাদের অনুবাদ) মুসলিমও হাদীসটি বর্ণনা করেছেন (২৫৮৩), একই আবূ মুআবিয়া ও বুরাইদ থেকে, আবূ বুরদার সূত্রে।"
+          },
+          {
+            "en": "The Prophet's ﷺ word yumli is the verb of amlaytu in this verse, and 11:102, which he recited, joins the seizing to wrong still in progress. The hadith carries both halves of 22:44: time is granted, and when the seizing comes there is no slipping out of it. Neither half cancels the other. Read beside the roll of peoples, it turns their history into a rule about how Allah deals with wrong.",
+            "bn": "অবকাশ দেওয়ার জন্য রাসূল ﷺ যে শব্দ বলেছেন, ইউমলী, এই আয়াতের আমলাইতু সেই একই ক্রিয়া। আর তিনি যে আয়াত তিলাওয়াত করেছেন, ১১:১০২, তা পাকড়াওকে জুড়ে দেয় চলমান অন্যায়ের সঙ্গে। তাই হাদীসটি ২২:৪৪-এর দুই অংশই বহন করে: সময় দেওয়া হয়, আর পাকড়াও যখন আসে, তখন তা থেকে আর ফসকে যাওয়া যায় না। কোনো অংশ অন্যটিকে বাতিল করে না। জাতিগুলোর তালিকার পাশে রেখে পড়লে হাদীসটি তাদের ইতিহাসকে অন্যায়ের ব্যাপারে আল্লাহর আচরণের এক নিয়মে পরিণত করে।"
+          },
+          {
+            "en": "Ibn Kathir also relays, from some of the early generations whom he does not name, an estimate of the years that passed between Pharaoh's claim in 79:24, I am your lord, the most high, and his destruction. He gives no source or chain for it, and nothing here rests on the figure. The verse itself sets no length for any respite on its roll. What it fixes is the sequence, and the hadith confirms that sequence from the Prophet ﷺ himself.",
+            "bn": "ইবন কাসীর আরও উল্লেখ করেন, পূর্বসূরিদের কেউ কেউ, যাঁদের নাম তিনি বলেননি, ফিরআউনের দাবি আর তার ধ্বংসের মাঝে কত বছর কেটেছিল তার একটা হিসাব দিয়েছেন। দাবিটা ৭৯:২৪ আয়াতে: আমিই তোমাদের সর্বোচ্চ রব। এই হিসাবের কোনো উৎস বা সনদ তিনি দেননি, আর এখানে কোনো কথা সেই সংখ্যার উপর দাঁড়িয়ে নেই। আয়াত নিজেও তার তালিকার কোনো অবকাশের মেয়াদ বলে না। আয়াত যা নির্দিষ্ট করে তা হল ক্রম, আর হাদীসটি সেই ক্রমকে নিশ্চিত করে রাসূল ﷺ-এর নিজের মুখ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Kept, Not a Map",
+          "bn": "পূর্ণ হওয়া ওয়াদা, মানচিত্র নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes with the verse's purpose for its first hearer. So will I do with those of Quraysh who deny you, Allah says in his paraphrase: even if I give them respite until their appointed terms, I will fulfil My promise to you concerning them, as I fulfilled My promise to others of My messengers concerning their nations; I destroyed those nations and saved the messengers from among them. Al-Qurtubi says the same in one line: so will I do with the deniers from Quraysh.",
+            "bn": "আয়াতটি প্রথম যাঁকে শোনানো হয়েছিল, তাঁর জন্য এর উদ্দেশ্য কী, তা দিয়ে তাবারী শেষ করেন। তাঁর ব্যাখ্যায় আল্লাহ বলছেন: কুরাইশের যারা তোমাকে অস্বীকার করে, তাদের সঙ্গেও আমি এমনই করব। তাদের নির্ধারিত মেয়াদ পর্যন্ত অবকাশ দিলেও তাদের ব্যাপারে তোমাকে দেওয়া ওয়াদা আমি পূর্ণ করব, যেমন আমার অন্য রাসূলদের তাঁদের জাতির ব্যাপারে দেওয়া ওয়াদা পূর্ণ করেছি। সেই জাতিগুলোকে ধ্বংস করেছি, আর রাসূলদের তাদের মাঝখান থেকে উদ্ধার করেছি। কুরতুবী একই কথা বলেন এক বাক্যে: কুরাইশের অস্বীকারকারীদের সঙ্গেও আমি এমনই করব।"
+          },
+          {
+            "en": "As-Sa'di turns the verse into a warning for the deniers of the Prophet's ﷺ own time: let them take a lesson from those peoples, lest what struck them strike these, for they are no better than them, and no immunity has been written for them in the revealed books. His wording echoes 54:43. At-Tabari, al-Qurtubi and as-Sa'di all apply the verse to the Prophet's ﷺ opponents in his own lifetime, within a promise that Allah kept, and that is where this article leaves it.",
+            "bn": "সা'দী আয়াতটিকে নবী ﷺ-এর সমকালীন অস্বীকারকারীদের জন্য সতর্কবাণী বানান: ওই জাতিগুলো থেকে তারা শিক্ষা নিক, পাছে তাদের উপর যা এসেছিল তা এদের উপরও আসে। কেননা এরা তাদের চেয়ে ভালো নয়, আর আল্লাহর নাযিল করা কিতাবগুলোতে এদের জন্য কোনো দায়মুক্তিও লেখা হয়নি। তাঁর কথায় ৫৪:৪৩ আয়াতের প্রতিধ্বনি শোনা যায়। তাবারী, কুরতুবী ও সা'দী তিনজনই আয়াতটি প্রয়োগ করেছেন নবী ﷺ-এর জীবদ্দশার বিরোধীদের উপর, এমন এক ওয়াদার প্রসঙ্গে যা আল্লাহ পূর্ণ করেছেন। এই প্রবন্ধও আয়াতটিকে সেখানেই রাখছে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse speaks of the people of Madyan, of Pharaoh and his people, and of those it calls the disbelievers, and of what Allah did to them. It describes what the text describes. It licenses nothing against any living person or community: not against those who live today where Madyan or Pharaoh's land once lay, and not against anyone a reader might be tempted to call a disbeliever. The seizing in this verse belongs to Allah, who speaks in it as I; no human being is handed it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলে মাদইয়ানবাসীর কথা, ফিরআউন ও তার লোকজনের কথা, আর যাদের সে কাফির বলেছে তাদের কথা, এবং আল্লাহ তাদের সঙ্গে কী করেছিলেন সেই কথা। পাঠ যা বর্ণনা করে, আয়াত শুধু তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। মাদইয়ান বা ফিরআউনের দেশ যেখানে ছিল, আজ সেখানে যারা থাকে তাদের বিরুদ্ধেও নয়। পাঠকের মন যাকে কাফির বলে চিহ্নিত করতে চায়, তার বিরুদ্ধেও নয়। এ আয়াতের পাকড়াও কেবল তাঁর, যিনি 'আমি' বলে কথা বলছেন। কোনো মানুষের হাতে তা তুলে দেওয়া হয়নি।"
+          },
+          {
+            "en": "What the verse does hand the reader is a way to read quiet in his own life. A wrong that has brought no consequence yet has not been approved; as-Sa'di's gloss shows how a respite can be spent going further in the same direction. The time between amlaytu and akhadhtu is the time in which turning back is still possible. The question the verse leaves is not about Madyan or Pharaoh but about the reader: what is being done with the time already given.",
+            "bn": "আয়াত পাঠকের হাতে যা দেয়, তা হল নিজের জীবনের নীরবতা পড়ার একটা উপায়। যে অন্যায়ের এখনো কোনো পরিণাম আসেনি, তা অনুমোদন পেয়ে যায়নি। সা'দীর ব্যাখ্যা দেখায়, অবকাশের সময়টা কীভাবে একই পথে আরও দূরে যেতে খরচ হয়ে যেতে পারে। আমলাইতু আর আখাযতু, এই দুইয়ের মাঝের সময়টাই ফিরে আসার সময়। আয়াত যে প্রশ্ন রেখে যায়, তা মাদইয়ান বা ফিরআউনকে নিয়ে নয়, পাঠককে নিয়ে: যে সময় ইতিমধ্যে দেওয়া হয়েছে, তা দিয়ে কী করা হচ্ছে?"
+          }
+        ]
+      }
+    ]
+  },
   "22:45": {
     "sections": [
       {
