@@ -50231,6 +50231,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No one who enjoys a garden or a spring made it. Treat every comfort as a gift pointing to its Giver, and let it turn you to fear and thank Him.",
     "lessonBn": "বাগান বা ঝর্ণা যে ভোগ করে, সে নিজে তা বানায়নি। প্রতিটি আরামকে দেখুন দাতার দিকে ইশারা করা দান হিসেবে, আর সেই দান যেন আপনাকে তাঁর ভয় ও শুকরিয়ার দিকে ফিরিয়ে আনে।"
+  },
+  "26:168": {
+    "reflectionEn": "They gave him two choices: stop, or be driven out of the town. A man standing alone before the people who could do it might have softened his words, or gone quiet until things cooled. He did neither. His reply was four words in Arabic: toward what you do, I am among those who detest it. He raised no hand and took nothing into his own grip. He said where he stood, and then he turned to his Lord. Their threat asked for his silence, and it drew out his plainest sentence. Where am I asked to keep quiet about a wrong so that I can keep my place? And when I do speak, is my aim the deed, or the people?",
+    "reflectionBn": "তারা তাঁর সামনে দুটো পথই খোলা রাখল: হয় থামো, নয়তো জনপদ ছেড়ে বের হয়ে যাও। যারা কথাটা কাজে পরিণত করতে পারে, তাদের সামনে একা দাঁড়ানো মানুষ হয়তো সুর নরম করত, কিংবা হাওয়া ঠান্ডা না হওয়া পর্যন্ত চুপ থাকত। তিনি এর কোনোটাই করলেন না। আরবিতে তাঁর জবাব মাত্র চারটি শব্দ: তোমাদের এই কাজের ব্যাপারে আমি ঘৃণাকারীদেরই একজন। কারও দিকে তিনি হাত তোলেননি, কিছুই নিজের হাতে তুলে নেননি। নিজের অবস্থান জানিয়ে দিয়েছেন, তারপর ফিরেছেন রবের দিকে। হুমকিটা চেয়েছিল তাঁর নীরবতা, পেল তাঁর সবচেয়ে স্পষ্ট বাক্যটি। নিজের জায়গা ধরে রাখতে কোথায় আমাকে কোনো অন্যায় দেখেও চুপ থাকতে বলা হচ্ছে? আর যখন মুখ খুলি, আমার লক্ষ্য কি কাজটা, নাকি মানুষগুলো?",
+    "pointsEn": [
+      "Where am I being pressed to stay quiet about a wrong so that I can keep my place, my friends or my ease?",
+      "When I object to something, do I name the deed itself, as this verse does, or do my words slide into contempt for the people?",
+      "Has a small threat, a lost friendship or a cold look, ever changed what I was willing to call wrong?",
+      "After I have said where I stand, do I leave the outcome with Allah, or do I reach to settle it myself?",
+      "Is my disapproval something I could say calmly to the people concerned, or only something I mutter among those who already agree?"
+    ],
+    "pointsBn": [
+      "নিজের জায়গা, বন্ধুমহল বা স্বস্তি ধরে রাখতে কোথায় আমার উপর চাপ আসছে কোনো অন্যায় দেখেও চুপ থাকার?",
+      "কোনো কিছুর প্রতিবাদ করলে আমি কি এ আয়াতের মতো কাজটার নাম ধরে বলি, নাকি আমার কথা গড়িয়ে গিয়ে মানুষগুলোর প্রতি তাচ্ছিল্যে গিয়ে ঠেকে?",
+      "ছোট্ট কোনো হুমকি, একটা বন্ধুত্ব হারানোর ভয় বা কারও শীতল চাহনি কি কখনো বদলে দিয়েছে, কোন জিনিসকে আমি অন্যায় বলতে রাজি?",
+      "নিজের অবস্থান জানিয়ে দেওয়ার পর আমি কি ফলাফল আল্লাহর হাতে ছেড়ে দিই, নাকি নিজেই মীমাংসা করতে হাত বাড়াই?",
+      "আমার আপত্তি কি সংশ্লিষ্ট মানুষদের সামনে শান্তভাবে বলার মতো, নাকি শুধু যারা আগে থেকেই একমত তাদের মাঝে বিড়বিড় করার মতো?"
+    ],
+    "lessonEn": "When pressure asks you to fall silent about a wrong, say plainly where you stand, aim your words at the deed, and leave the outcome to Allah.",
+    "lessonBn": "চাপ যখন কোনো অন্যায় নিয়ে আপনাকে চুপ করিয়ে দিতে চায়, নিজের অবস্থান সোজাসুজি জানিয়ে দিন, কথার লক্ষ্য রাখুন কাজটার দিকে, আর ফলাফল ছেড়ে দিন আল্লাহর হাতে।"
   }
 };
 

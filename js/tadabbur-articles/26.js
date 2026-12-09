@@ -11471,6 +11471,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:168": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words Against Eviction",
+          "bn": "চার শব্দে উচ্ছেদের জবাব"
+        },
+        "p": [
+          {
+            "en": "The verse before this one closes on a threat. They said, 'If you do not desist, O Lot, you will surely be of those evicted' (26:167). As-Sa'di explains the eviction as being put out of the town. The reply follows at once: qala inni li-'amalikum mina l-qalin, 'He said, Indeed, I am, toward your deed, of those who detest it.' Leave aside the word for 'he said', and the reply itself is four Arabic words. It retracts nothing, bargains for nothing and asks for no delay.",
+            "bn": "আগের আয়াতটি শেষ হয়েছে এক হুমকিতে। তারা বলল, ‘হে লূত! তুমি যদি বিরত না হও তবে তুমি অবশ্য অবশ্যই বহিস্কৃত হবে’ (২৬:১৬৭)। সা'দী এই বহিষ্কারের ব্যাখ্যা দেন জনপদ থেকে বের করে দেওয়া বলে। জবাব আসে সঙ্গে সঙ্গে: কালা ইন্নী লি-আমালিকুম মিনাল কালীন, ‘লূত বলল, তোমাদের এ কাজের ব্যাপারে আমি ঘৃণাকারীদেরই একজন।’ ‘সে বলল’ শব্দটি বাদ দিলে আসল জবাবটি আরবিতে মাত্র চারটি শব্দ। তিনি কিছুই ফিরিয়ে নেননি, কোনো দরকষাকষি করেননি, একটু সময়ও চাননি।"
+          },
+          {
+            "en": "The verse stands between the threat and a prayer. In the next verse he turns from his people to his Lord: 'My Lord, save me and my family from what they do' (26:169). Ibn Kathir reads the passage as that sequence: Lut declared where he stood, and then he called on Allah against them. This article follows the verse through the questions the commentaries answer: what the word al-qalin means, what it is aimed at, when it was said, and what Lut (AS) did with it.",
+            "bn": "আয়াতটির জায়গা হুমকি আর দোয়ার মাঝখানে। পরের আয়াতেই তিনি সম্প্রদায়ের দিক থেকে মুখ ফিরিয়ে রবকে ডাকেন: ‘হে আমার প্রতিপালক! তারা যা করে তা থেকে তুমি আমাকে ও আমার পরিবারবর্গকে রক্ষা কর’ (২৬:১৬৯)। ইবন কাসীর পুরো অংশটা এই ক্রমেই পড়েন: আগে লূত নিজের অবস্থান ঘোষণা করলেন, তারপর তাদের বিরুদ্ধে আল্লাহর কাছে দোয়া করলেন। এ লেখা আয়াতটিকে অনুসরণ করবে সেই প্রশ্নগুলো ধরে, যেগুলোর উত্তর তাফসীরে মেলে: আলকালীন শব্দের মানে কী, তার নিশানা কী, কথাটা কখন বলা হয়েছিল, আর লূত (আঃ) সেই ঘৃণা নিয়ে কী করেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Al-Qila Means",
+          "bn": "আলকিলা শব্দের মানে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi defines the word directly. Al-qalin, he says, are al-mubghidin, the haters, and al-qila is al-bughd, hatred. He then gives the forms of the verb: qalaytuhu, aqlihi, qilan wa-qala'an, I detested him, I detest him, with two forms of the verbal noun. The verse itself uses the plural active participle, al-qalin: those who detest. Nothing in the gloss softens the word into mild dislike; at its root it is plain hatred.",
+            "bn": "কুরতুবী শব্দটির সংজ্ঞা দেন সরাসরি। তাঁর ভাষায় আলকালীন মানে আলমুবগিদীন, ঘৃণাকারীরা, আর আলকিলা মানে আলবুগদ, ঘৃণা। এরপর তিনি ক্রিয়ার রূপগুলো দেন: কালাইতুহু, আকলীহি, কিলান ওয়া কালাআন। অর্থাৎ আমি তাকে ঘৃণা করেছি, ঘৃণা করি, সঙ্গে ক্রিয়াবাচক বিশেষ্যের দুটি রূপ। আয়াতে এসেছে কর্তাবাচক বহুবচন, আলকালীন: যারা ঘৃণা করে। তাঁর ব্যাখ্যায় শব্দটিকে হালকা অপছন্দে নামিয়ে আনার কিছু নেই। মূলে এ সোজা ঘৃণা।"
+          },
+          {
+            "en": "Al-Qurtubi supports the meaning with poetry. The first line, credited in the printed text to Imru' al-Qays, runs: saraftu l-hawa 'anhunna min khashyati r-rada, fa-lastu bi-maqliyyi l-khilali wa-la qali. 'I turned my desire away from them for fear of ruin, so I am neither one whose friendship is detested nor one who detests' (our translation). The second half uses both sides of the root at once: maqliyy, the one detested, and qali, the one who detests. Al-Qurtubi adds a line from an unnamed poet as well; one is enough here.",
+            "bn": "অর্থের সমর্থনে কুরতুবী কবিতা আনেন। প্রথম চরণটি ছাপা গ্রন্থে ইমরুল কায়সের নামে আছে: সারাফতুল হাওয়া আনহুন্না মিন খাশইয়াতির রাদা, ফালাসতু বিমাকলিয়্যিল খিলালি ওয়ালা কালী। মানে, ‘ধ্বংসের ভয়ে ওদের দিক থেকে আমি মনের টান সরিয়ে নিয়েছি। তাই আমি এমন একজন নই যার বন্ধুত্ব ঘৃণিত, আবার নিজেও ঘৃণা করি না’ (আমাদের অনুবাদ)। চরণের দ্বিতীয় অর্ধে ধাতুটির দুই দিকই একসঙ্গে এসেছে: মাকলিয়্য, যাকে ঘৃণা করা হয়, আর কালী, যে ঘৃণা করে। কুরতুবী আরেক কবির একটি চরণও যোগ করেন, যাঁর নাম তিনি বলেননি। এখানে একটিই যথেষ্ট।"
+          },
+          {
+            "en": "The word is rare in the Qur'an. In the word-by-word corpus this app uses, its root q-l-y occurs in only one other place, 93:3: ma wadda'aka rabbuka wa-ma qala, 'Your Lord has not taken leave of you, nor has He detested you.' There the hatred is denied of Allah toward His Prophet ﷺ; here a prophet affirms it of himself toward a deed. None of the commentaries fetched for this verse draws the two places together; the comparison is offered only as a note on how sparingly the Qur'an uses the word.",
+            "bn": "কুরআনে শব্দটি বিরল। এই অ্যাপ যে শব্দভিত্তিক কর্পাস ব্যবহার করে, তাতে ক-ল-ই ধাতু আর মাত্র একটি জায়গায় আছে, ৯৩:৩ আয়াতে: মা ওয়াদ্দাআকা রাব্বুকা ওয়ামা কালা, ‘তোমার প্রতিপালক তোমাকে কক্ষনো পরিত্যাগ করেননি, আর তিনি অসন্তুষ্টও নন।’ সেখানে আল্লাহ তাঁর নবী ﷺ-এর প্রতি এই ঘৃণার কথা নাকচ করছেন। এখানে একজন নবী নিজের সম্পর্কে তা স্বীকার করছেন, আর তা একটি কাজের প্রতি। এ আয়াতের জন্য আনা কোনো তাফসীর দুটি জায়গাকে মিলিয়ে দেখেনি। তুলনাটা এখানে শুধু এটুকু দেখাতে যে কুরআন শব্দটি কত কম ব্যবহার করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far the Hatred Reaches",
+          "bn": "ঘৃণা কতদূর গড়ায়"
+        },
+        "p": [
+          {
+            "en": "The fetched commentaries agree on the sense of al-qalin and differ only in how much they unfold it. Al-Baghawi's entire note is a single word: al-mubghidin, the haters. Ibn Kathir begins with the same word and adds, in Lut's voice, 'I do not love it and I am not pleased with it.' Al-Muyassar gives it weight: hating it with an intense hatred, bughdan shadidan. The English abridgement of Ibn Kathir renders the verse as 'of those who disapprove with severe anger and fury', and glosses it as 'Of those who are outraged'.",
+            "bn": "আলকালীনের অর্থ নিয়ে যেসব তাফসীর আনা হয়েছে, সেগুলো একমত। তফাত শুধু কে কতটা খুলে বলেছেন তাতে। বাগাভীর পুরো টীকা একটিমাত্র শব্দ: আলমুবগিদীন, ঘৃণাকারীরা। ইবন কাসীরও একই শব্দে শুরু করেন, তারপর লূতের মুখে যোগ করেন: ‘আমি এটা ভালোবাসি না, এতে আমি রাজিও নই।’ মুয়াসসার শব্দটিকে ভারী করে: তীব্র ঘৃণায় ঘৃণা করা, বুগদান শাদীদা। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ আয়াতটির অনুবাদ করে প্রচণ্ড ক্ষোভ ও রোষে অসম্মতি জানানো লোকদের একজন হিসেবে, আর ব্যাখ্যায় বলে: যারা ক্ষুব্ধ, তাদেরই একজন।"
+          },
+          {
+            "en": "At-Tabari and as-Sa'di carry the word out into speech. At-Tabari explains al-qalin as al-mubghidin, al-munkirin fi'lahu: the haters, those who denounce the doing of it. As-Sa'di gives three participles in a row: al-mubghidin lahu, an-nahin 'anhu, al-muhadhdhirin, those who hate it, those who forbid it, those who warn. In both, the hatred does not stay shut inside the chest. It is said aloud, as rejection in at-Tabari's wording and as forbidding and warning in as-Sa'di's.",
+            "bn": "তাবারী আর সা'দী শব্দটিকে মুখের কথা পর্যন্ত টেনে আনেন। তাবারীর ব্যাখ্যায় আলকালীন হলো আলমুবগিদীন, আলমুনকিরীনা ফিলাহু: যারা ঘৃণা করে, যারা কাজটির নিন্দা জানায়। সা'দী পরপর তিনটি কর্তাবাচক শব্দ দেন: আলমুবগিদীনা লাহু, আননাহীনা আনহু, আলমুহাযযিরীন। অর্থাৎ যারা একে ঘৃণা করে, এ থেকে নিষেধ করে, আর সতর্ক করে। দুজনের ব্যাখ্যাতেই ঘৃণা বুকের ভেতর আটকে থাকে না। তা উচ্চারিত হয়: তাবারীর ভাষায় প্রত্যাখ্যান হয়ে, সা'দীর ভাষায় নিষেধ আর সতর্কবাণী হয়ে।"
+          },
+          {
+            "en": "Set side by side, these are degrees of one meaning rather than rival readings, and there is no disagreement here to keep. The plainest gloss names a feeling; the fuller ones add its strength and its voice. None of the commentaries fetched for this verse attaches a hadith to it, so the article stays with their glosses and with the verses around it. Ma'arif al-Qur'an treats this verse together with its neighbours, but its whole comment on that group concerns 26:166, so it is not drawn on here.",
+            "bn": "পাশাপাশি রাখলে এগুলো একই অর্থের নানা মাত্রা, পরস্পরবিরোধী পাঠ নয়। তাই এখানে টিকিয়ে রাখার মতো কোনো মতভেদও নেই। সবচেয়ে সাদামাটা ব্যাখ্যা একটি অনুভূতির নাম বলে দেয়। বিস্তারিত ব্যাখ্যাগুলো তাতে যোগ করে তার তীব্রতা আর তার উচ্চারণ। এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই এ লেখা তাফসীরের ব্যাখ্যা আর আশপাশের আয়াতের মধ্যেই থাকছে। মাআরিফুল কুরআন এ আয়াতকে প্রতিবেশী আয়াতগুলোর সঙ্গে একসঙ্গে আলোচনা করেছে, কিন্তু সেখানে পুরো আলোচনাই ২৬:১৬৬ নিয়ে। তাই এখানে তা থেকে কিছু নেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Aimed at Your Deed",
+          "bn": "নিশানা তোমাদের কাজ"
+        },
+        "p": [
+          {
+            "en": "What does he detest? The verse names it: li-'amalikum, toward your deed. At-Tabari spells it out as 'your deed which you do', the act with males that 26:165 had already named, and al-Muyassar repeats that wording almost exactly. Al-Qurtubi identifies the deed in two words, ya'ni al-liwat. In the Arabic order the deed is mentioned before the word for detesting: inni, then li-'amalikum, then mina l-qalin. The object of the hatred is set out before the hatred itself is named.",
+            "bn": "তিনি কী ঘৃণা করেন? আয়াত নিজেই তা বলে দেয়: লি-আমালিকুম, তোমাদের কাজের প্রতি। তাবারী খুলে বলেন, ‘তোমাদের সেই কাজ যা তোমরা করো’, অর্থাৎ পুরুষদের সঙ্গে সেই আচরণ, যার কথা ২৬:১৬৫ আয়াতে আগেই এসেছে। মুয়াসসারও প্রায় হুবহু একই কথা বলে। কুরতুবী কাজটির পরিচয় দেন দুই শব্দে: ইয়ানিল লিওয়াত। আরবি বাক্যে ঘৃণার শব্দের আগেই কাজের উল্লেখ এসেছে: প্রথমে ইন্নী, তারপর লি-আমালিকুম, তারপর মিনাল কালীন। ঘৃণার নাম আসার আগেই তার লক্ষ্যটা সামনে রাখা হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir takes a further step that the other commentaries on this verse do not. After 'I do not love it and I am not pleased with it', he adds wa-inni bari'un minkum, 'and I am free of you'. The English abridgement gives this as 'I have nothing to do with you', and it introduces the whole verse with the words 'he declared his innocence of them'. In Ibn Kathir's reading, then, the hatred of the deed is joined by a disavowal of the people who persisted in it.",
+            "bn": "ইবন কাসীর এক ধাপ এগিয়ে যান, যা এ আয়াতের অন্য তাফসীরগুলোতে নেই। ‘আমি এটা ভালোবাসি না, এতে আমি রাজিও নই’ বলার পর তিনি যোগ করেন: ওয়া ইন্নী বারীউম মিনকুম, ‘আর আমি তোমাদের থেকে সম্পর্কমুক্ত।’ সংক্ষিপ্ত ইংরেজি সংস্করণে কথাটি এসেছে এভাবে: তোমাদের সঙ্গে আমার কোনো সম্পর্ক নেই। পুরো আয়াতের আগে সেখানে ভূমিকাও দেওয়া হয়েছে এই বলে যে তিনি তাদের থেকে নিজের দায়মুক্তি ঘোষণা করলেন। ইবন কাসীরের পাঠে তাই কাজের প্রতি ঘৃণার সঙ্গে যুক্ত হয়েছে সেই লোকদের থেকে সম্পর্কচ্ছেদ, যারা কাজটি আঁকড়ে ছিল।"
+          },
+          {
+            "en": "Both layers belong in the account: the verse's own object, the deed, and Ibn Kathir's disavowal of those who would not leave it. Whether disowning should reach the person or stop at the deed is a question the article on 26:216 lays out, where Ibn Kathir and as-Sa'di answer it differently; it is not reopened here. None of the commentaries on this verse draws that lesson from it, and this article does not draw it on their behalf.",
+            "bn": "দুটি স্তরই বিবরণে থাকা দরকার: আয়াতের নিজের লক্ষ্য, অর্থাৎ কাজটি, আর যারা কাজটি ছাড়েনি তাদের থেকে ইবন কাসীরের বর্ণিত সম্পর্কচ্ছেদ। সম্পর্কচ্ছেদ মানুষ পর্যন্ত পৌঁছাবে, নাকি কাজেই থেমে যাবে, এ প্রশ্ন ২৬:২১৬ আয়াতের লেখায় তুলে ধরা হয়েছে। সেখানে ইবন কাসীর আর সা'দী ভিন্ন ভিন্ন উত্তর দেন। এখানে সেই আলোচনা আবার খোলা হচ্ছে না। এ আয়াতের কোনো তাফসীর এখান থেকে সে শিক্ষা টানেনি, আর এ লেখাও তাঁদের হয়ে তা টানছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Once the Ultimatum Came",
+          "bn": "চরম হুমকির পরে বলা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di places the sentence at a precise moment. Lut (AS), he writes, did not cease forbidding them until they said to him the words of 26:167, which he glosses as eviction 'from the town'. Then, when he saw their persistence in it, he said this verse. The English abridgement of Ibn Kathir gives the same timing: 'When he saw that they would not give up their ways, and that they were persisting in their misguidance, he declared his innocence of them.' Ibn Kathir also sets the threat beside 27:56.",
+            "bn": "সা'দী বাক্যটিকে একটি নির্দিষ্ট মুহূর্তে বসান। তিনি লেখেন, লূত (আঃ) তাদের নিষেধ করেই যাচ্ছিলেন, শেষে তারা তাঁকে ২৬:১৬৭ আয়াতের কথাগুলো বলল। সেখানকার বহিষ্কারকে তিনি ব্যাখ্যা করেন জনপদ থেকে বের করে দেওয়া বলে। এরপর যখন তিনি দেখলেন তারা এতে অটল, তখন এ আয়াতের কথা বললেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও একই সময়ের কথা: যখন তিনি দেখলেন তারা নিজেদের পথ ছাড়বে না, গোমরাহিতেই লেগে থাকবে, তখন তাদের থেকে নিজের দায়মুক্তি ঘোষণা করলেন। ইবন কাসীর হুমকিটিকে ২৭:৫৬ আয়াতের পাশেও রাখেন।"
+          },
+          {
+            "en": "So this is not a first protest but the reply given once the call had been met with a threat. The article on 26:165 dwells on the long forbidding itself; this verse is the point where it was answered with eviction. Their threat began lam tantahi, if you do not desist, a verb from the root n-h-y. As-Sa'di glosses al-qalin with an-nahin 'anhu, those who forbid it, from that same root. He does not remark on the echo, but it sits in his words: they demanded that Lut stop himself, and the reply he explains has Lut still forbidding.",
+            "bn": "অর্থাৎ এ প্রথম প্রতিবাদ নয়। দাওয়াতের জবাবে যখন হুমকি এল, এ তার উত্তর। দীর্ঘ দিনের নিষেধের কথা ২৬:১৬৫ আয়াতের লেখায় আছে। এ আয়াত সেই জায়গা, যেখানে সেই নিষেধের জবাব এসেছিল বহিষ্কারের হুমকি হয়ে। তাদের হুমকি শুরু হয়েছিল লাম তানতাহি দিয়ে, যদি তুমি বিরত না হও। ক্রিয়াটি ন-হ-ই ধাতুর। সা'দী আলকালীনের ব্যাখ্যায় বলেন আননাহীনা আনহু, যারা এ থেকে নিষেধ করে। শব্দটি সেই একই ধাতুর। এই মিলের কথা তিনি নিজে বলেননি, তবে তাঁর শব্দেই তা আছে। ওরা চেয়েছিল লূত নিজে থেমে যান, আর সা'দীর ব্যাখ্যায় লূতের জবাব হলো, তিনি নিষেধ করেই যাবেন।"
+          },
+          {
+            "en": "The surah has heard this demand before. Nuh's people put it to him in nearly the same words: 'If you do not desist, O Noah, you will surely be of those who are stoned' (26:116). Nuh answered by turning to his Lord, in 26:117 and 26:118. Lut answers his people first, to their faces, and turns to his Lord in the verse that follows. The two prophets answer differently in form, yet neither answers the demand to desist by desisting.",
+            "bn": "এই দাবি সূরাটিতে আগেও এসেছে। নূহের সম্প্রদায় তাঁকে প্রায় একই কথা বলেছিল: ‘হে নূহ! তুমি যদি বিরত না হও, তাহলে তুমি নিশ্চিতই প্রস্তরাঘাতে নিহত হবে’ (২৬:১১৬)। নূহ (আঃ) জবাবে রবের দিকে ফিরেছিলেন, ২৬:১১৭ ও ২৬:১১৮ আয়াতে। লূত (আঃ) আগে সম্প্রদায়কে মুখের উপর জবাব দেন, তারপর পরের আয়াতে রবের দিকে ফেরেন। দুই নবীর জবাবের ধরন আলাদা। কিন্তু বিরত হওয়ার দাবির উত্তরে দুজনের কেউই বিরত হননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted Among the Detesters",
+          "bn": "ঘৃণাকারীদের দলে নিজের নাম"
+        },
+        "p": [
+          {
+            "en": "The verse does not say simply 'I hate your deed'. It opens with inni, the emphatic 'indeed, I', and then says that he is mina l-qalin, of those who detest it. None of the commentaries fetched for this verse comments on why it is phrased this way rather than with a plain verb; they gloss the word and move on. This article will not supply a reason they did not give. The construction is noted, and it is left as the text has it.",
+            "bn": "আয়াতটি শুধু ‘আমি তোমাদের কাজ ঘৃণা করি’ বলে থামেনি। শুরু হয়েছে ইন্নী দিয়ে, জোর দিয়ে বলা ‘নিশ্চয়ই আমি’। তারপর বলা হয়েছে, তিনি মিনাল কালীন, যারা এ কাজ ঘৃণা করে তাদের একজন। সরাসরি একটি ক্রিয়া না বলে কেন এভাবে বলা হলো, এ আয়াতের জন্য আনা কোনো তাফসীর সে বিষয়ে কিছু বলেনি। তাঁরা শব্দের অর্থ বলে সামনে এগিয়ে গেছেন। তাঁরা যে কারণ দেননি, এ লেখা তা বানিয়ে নেবে না। গড়নটা শুধু চোখে পড়ার মতো, আর তা যেমন আছে তেমনই রাখা হলো।"
+          },
+          {
+            "en": "What anyone can see in the text, without a commentary, is how the reply matches the threat. They told him la-takunanna mina l-mukhrajin, you will surely be of those evicted. He answered inni li-'amalikum mina l-qalin, I am, toward your deed, of those who detest it. Both sentences end on min and a plural participle. Their sentence would place him among the evicted; his places him among the detesters. The pattern is plain in the Arabic, and no meaning beyond that is claimed for it here.",
+            "bn": "তাফসীর ছাড়াই আরবি পাঠে যে জিনিসটা দেখা যায়, তা হলো জবাবটা হুমকির সঙ্গে কেমন মিলে যায়। তারা বলেছিল, লাতাকূনান্না মিনাল মুখরাজীন, তুমি অবশ্যই বহিষ্কৃতদের একজন হবে। তিনি জবাব দিলেন, ইন্নী লি-আমালিকুম মিনাল কালীন, তোমাদের কাজের ব্যাপারে আমি ঘৃণাকারীদের একজন। আরবিতে দুটি বাক্যই শেষ হয়েছে মিন আর একটি বহুবচন কর্তাবাচক শব্দে। ওদের বাক্য তাঁকে বহিষ্কৃতদের দলে ফেলতে চায়। তাঁর বাক্য তাঁকে রাখে ঘৃণাকারীদের দলে। মিলটা আরবিতে স্পষ্ট, এর বাইরে কোনো অর্থ এখানে দাবি করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words and a Prayer, Nothing More",
+          "bn": "কথা আর দোয়া, এর বেশি নয়"
+        },
+        "p": [
+          {
+            "en": "What did Lut (AS) do with this hatred? Every gloss above keeps it within the heart and the tongue: hating, denouncing, forbidding, warning. Ibn Kathir says that he then called on Allah against them, and quotes the next verse, whose own words ask for rescue: 'My Lord, save me and my family from what they do' (26:169). What came upon the town afterwards came from Allah, as 26:172 and 26:173 record. Nothing in the passage has Lut raise a hand against anyone or punish anyone himself.",
+            "bn": "এই ঘৃণা নিয়ে লূত (আঃ) কী করেছিলেন? ওপরের কোনো ব্যাখ্যাই একে মন আর মুখের সীমার বাইরে নেয়নি: ঘৃণা করা, নিন্দা জানানো, নিষেধ করা, সতর্ক করা। ইবন কাসীর বলেন, এরপর তিনি তাদের বিরুদ্ধে আল্লাহর কাছে দোয়া করেন, আর উদ্ধৃত করেন পরের আয়াত, যার নিজের শব্দগুলো মুক্তি চায়: ‘হে আমার প্রতিপালক! তারা যা করে তা থেকে তুমি আমাকে ও আমার পরিবারবর্গকে রক্ষা কর’ (২৬:১৬৯)। পরে জনপদের উপর যা নেমে এসেছিল, তা এসেছিল আল্লাহর পক্ষ থেকে, ২৬:১৭২ ও ২৬:১৭৩ আয়াত যেমন জানায়। পুরো অংশে কোথাও নেই যে লূত কারও দিকে হাত তুলেছেন বা নিজে কাউকে শাস্তি দিয়েছেন।"
+          },
+          {
+            "en": "This needs saying plainly. The verse tells of the people of Lut and of what the text describes them doing, and it licenses nothing against any person or community living now. A prophet's hatred of a deed is no warrant for hostility, contempt or harm toward anyone. His own stance, as this passage shows it, was words and prayer only, and the judgment was left with Allah. Whoever takes this verse as permission for anything more has stepped outside what the verse says.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি লূতের সম্প্রদায়ের কথা বলে, আর বলে কুরআন তাদের যে কাজের বর্ণনা দিয়েছে তার কথা। আজ বেঁচে থাকা কোনো মানুষ বা কোনো গোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কোনো কাজের প্রতি একজন নবীর ঘৃণা কারও প্রতি শত্রুতা, তাচ্ছিল্য বা ক্ষতির ছাড়পত্র নয়। এই অংশে তাঁর নিজের অবস্থান ছিল শুধু কথা আর দোয়া। বিচার তিনি ছেড়ে দিয়েছিলেন আল্লাহর হাতে। যে এ আয়াতকে এর বেশি কিছুর অনুমতি ধরে নেয়, সে আয়াতের কথার সীমা পেরিয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Silence Is the Price",
+          "bn": "নীরবতাই যখন দাম"
+        },
+        "p": [
+          {
+            "en": "Few readers will be threatened with eviction from a town. The pressure usually comes quieter: a friendship that cools, a seat at the table that depends on laughing along, an ease at work that seems to require looking away. The shape is the same as in 26:167: stop, or lose your place. The verse shows a reply that neither withdraws the truth nor swells into rage. It says, calmly and in four words, where the speaker stands toward the deed.",
+            "bn": "জনপদ থেকে উচ্ছেদের হুমকি খুব কম পাঠকই পাবেন। চাপ সাধারণত আসে আরও নিঃশব্দে। কোনো বন্ধুত্ব ঠান্ডা হয়ে আসে। আড্ডায় জায়গা টিকে থাকে সবার সঙ্গে হেসে যাওয়ার শর্তে। কাজের জায়গায় স্বস্তি পেতে হলে যেন চোখ ফিরিয়ে রাখতে হয়। চেহারাটা কিন্তু ২৬:১৬৭ আয়াতেরই: থামো, নইলে জায়গা হারাও। আয়াতটি এমন এক জবাব দেখায়, যা সত্য ফিরিয়েও নেয় না, আবার রাগে ফেটেও পড়ে না। শান্তভাবে, চারটি শব্দে, শুধু জানিয়ে দেয় কাজটির ব্যাপারে বক্তা কোথায় দাঁড়িয়ে।"
+          },
+          {
+            "en": "Earlier in the passage Lut (AS) had given his people his credentials: a trustworthy messenger who asked them for no wage (26:162 to 26:164). This verse is where that standing was put at risk, and he did not trade it for safety. For the reader the verse sets a measure: say plainly where you stand, aim the words where the verse aims them, at the deed, and then turn, as Lut did in the next breath, to the Lord who alone can save.",
+            "bn": "এই অংশের শুরুতেই লূত (আঃ) সম্প্রদায়ের সামনে নিজের পরিচয় রেখেছিলেন: তিনি বিশ্বস্ত রসূল, তাদের কাছে কোনো প্রতিদান চান না (২৬:১৬২ থেকে ২৬:১৬৪)। এ আয়াতে এসে সেই অবস্থানটাই ঝুঁকিতে পড়ল, আর তিনি নিরাপত্তার বিনিময়ে তা বেচে দেননি। পাঠকের জন্য আয়াতটি একটি মাপকাঠি রেখে যায়। নিজের অবস্থান সোজাসুজি বলুন। কথার নিশানা রাখুন সেখানে, যেখানে আয়াত রেখেছে, অর্থাৎ কাজটির দিকে। তারপর লূতের মতো পরের নিঃশ্বাসেই ফিরে যান সেই রবের দিকে, যিনি একাই রক্ষা করতে পারেন।"
+          }
+        ]
+      }
+    ]
+  },
   "26:170": {
     "sections": [
       {
