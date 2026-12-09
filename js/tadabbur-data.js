@@ -49591,6 +49591,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "God eases the duty of covering for elderly women, on condition of no display, and calls restraint better; take His eases with thanks and leave others' to them.",
     "lessonBn": "আল্লাহ বয়স্কা নারীদের জন্য আবরণের দায় সহজ করেছেন, সাজ দেখানো যাবে না এই শর্তে, আর সংযমকে বলেছেন উত্তম। তাঁর দেওয়া সহজতা শুকরিয়ার সঙ্গে নিন, আর অন্যের ছাড় তার নিজের কাছেই থাকতে দিন।"
+  },
+  "25:2": {
+    "reflectionEn": "The verse before this praised the One who sent down the Criterion. This verse says who He is. The heavens and the earth are His, and His command runs through every part of them. He has taken no son, and no one shares what He owns. He created every thing and then measured it: its form, its place, what it is for. So nothing I hold is mine in the way it is His, and nothing in me was put together by chance. Whose approval, then, am I really living for? And if every thing was measured, my strengths and my limits were measured too. Do I meet my portion with trust, or resent it and forget who set it?",
+    "reflectionBn": "আগের আয়াতে প্রশংসা ছিল তাঁর, যিনি ফুরকান নাযিল করেছেন। এ আয়াত জানায় তিনি কে। আসমান ও যমীন তাঁর, আর তাঁর হুকুম চলে এর প্রতিটি কোণে। তিনি কোনো সন্তান গ্রহণ করেননি, তাঁর মালিকানায় কেউ অংশীদার নেই। তিনি সবকিছু সৃষ্টি করেছেন, তারপর প্রত্যেকটির মাপ ঠিক করে দিয়েছেন: তার গড়ন, তার জায়গা, তার কাজ। তাহলে আমার হাতে যা আছে, তা তাঁর মতো করে আমার নয়। আর আমার ভেতরের কিছুই এলোমেলোভাবে জোড়া লাগেনি। তবে আমি আসলে কার সন্তুষ্টির জন্য বাঁচছি? সবকিছুর মাপ যদি ঠিক করা থাকে, তবে আমার শক্তি আর আমার সীমাও মেপেই দেওয়া। নিজের ভাগটাকে আমি কি ভরসা নিয়ে গ্রহণ করি, নাকি অভিযোগ করি আর ভুলে যাই মাপটা কে ঠিক করেছেন?",
+    "pointsEn": [
+      "If the heavens and the earth belong to Allah, what am I holding on to as though it were mine alone?",
+      "Is there anyone whose anger I fear, or whose pleasure I chase, in a way only the Owner of everything deserves?",
+      "Can I take one ordinary thing today, my hand, a glass of water, the air I breathe, and see how exactly it was measured for its work?",
+      "Which limit in my life do I resent, and could I see it as something measured rather than something overlooked?",
+      "When I succeed, do I speak as if my own skill brought it into being, or do I remember who created both me and the skill?"
+    ],
+    "pointsBn": [
+      "আসমান ও যমীন যদি আল্লাহর হয়, তবে কোন জিনিসটা আমি এমনভাবে আঁকড়ে আছি যেন তা শুধুই আমার?",
+      "এমন কেউ কি আছে, যার রাগকে আমি ভয় করি বা যার খুশির পেছনে ছুটি এমনভাবে, যা কেবল সবকিছুর মালিকেরই প্রাপ্য?",
+      "আজ কি একটা সাধারণ জিনিস হাতে নিয়ে দেখতে পারি, আমার হাত, এক গ্লাস পানি বা যে বাতাসে শ্বাস নিই, কাজের জন্য তা কত নিখুঁত মাপে গড়া?",
+      "জীবনের কোন সীমাটা নিয়ে আমার মনে ক্ষোভ? সেটাকে কি অবহেলা না ভেবে মেপে দেওয়া জিনিস হিসেবে দেখতে পারি?",
+      "সফল হলে আমি কি এমনভাবে কথা বলি যেন আমার দক্ষতাই সবকিছু ঘটিয়েছে, নাকি মনে রাখি আমাকে আর আমার দক্ষতাকে কে সৃষ্টি করেছেন?"
+    ],
+    "lessonEn": "Everything belongs to Allah, who has taken no son and has no partner, and He measured each thing He made; worship Him alone and trust the measure He set.",
+    "lessonBn": "সবকিছুর মালিক আল্লাহ, তাঁর কোনো সন্তান নেই, কোনো অংশীদারও নেই। যা কিছু তিনি সৃষ্টি করেছেন, প্রত্যেকটির মাপ তিনিই ঠিক করেছেন। তাই কেবল তাঁরই ইবাদত করুন, আর তাঁর ঠিক করে দেওয়া মাপে ভরসা রাখুন।"
   }
 };
 

@@ -175,6 +175,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "The One the Blessing Names",
+          "bn": "বরকতের প্রশংসা যাঁর"
+        },
+        "p": [
+          {
+            "en": "The surah opened with Tabaraka, praise for the One who sent down the Criterion upon His servant (25:1). This verse does not begin a new sentence. It begins with alladhi, the One who, and at-Tabari reads it as a second description of that same One. Both words stand in the nominative, he explains: the first because Tabaraka is said of it, the second as an attribute of the first. The verse is therefore the content of the blessing. The One praised for the Book is the One to whom the heavens and the earth belong.",
+            "bn": "সূরার শুরু তাবারাকা দিয়ে, তাঁর প্রশংসায় যিনি নিজের বান্দার উপর ফুরকান নাযিল করেছেন (২৫:১)। এ আয়াত নতুন বাক্য শুরু করে না। এর প্রথম শব্দ আল্লাযী, অর্থাৎ যিনি। তাবারী একে পড়েন সেই একই সত্তার দ্বিতীয় বিশেষণ হিসেবে। তাঁর ব্যাখ্যায় দুটি শব্দই কর্তৃকারকে আছে। প্রথমটি, কারণ তাবারাকা তার সম্পর্কেই বলা হয়েছে। দ্বিতীয়টি, কারণ সেটি প্রথমটিরই গুণ। তাই এ আয়াত আসলে সেই বরকতের বিবরণ। কিতাব নাযিলের জন্য যাঁর প্রশংসা, আসমান ও যমীন তাঁরই।"
+          },
+          {
+            "en": "Four statements follow, each joined to the last by and: He owns the dominion of the heavens and the earth; He has not taken a son; He has no partner in the dominion; He created every thing and measured it out. Al-Qurtubi's gloss on the first clause is short: here Allah magnifies Himself. Ibn Kathir, in his Arabic text, reads the middle two as one move, in which Allah declares Himself free of a son and of a partner, and then tells us that He created everything. The verse moves from what He owns, to what He is not, to what He made.",
+            "bn": "এরপর চারটি কথা, প্রতিটি আগেরটির সঙ্গে 'এবং' দিয়ে জোড়া। আসমান ও যমীনের রাজত্ব তাঁর। তিনি কোনো সন্তান গ্রহণ করেননি। রাজত্বে তাঁর কোনো অংশীদার নেই। তিনি সবকিছু সৃষ্টি করেছেন, তারপর প্রত্যেকটির মাপ ঠিক করেছেন। প্রথম অংশ নিয়ে কুরতুবীর মন্তব্য ছোট: এখানে আল্লাহ নিজের মহত্ত্ব ঘোষণা করছেন। ইবন কাসীর তাঁর আরবি তাফসীরে মাঝের দুটি কথাকে তিনি একটিই ঘোষণা হিসেবে পড়েন। আল্লাহ নিজেকে সন্তান ও অংশীদার থেকে পবিত্র ঘোষণা করেছেন, তারপর জানিয়েছেন যে সবকিছু তিনিই সৃষ্টি করেছেন। আয়াতের গতি তাই এমন: তিনি কীসের মালিক, তিনি কী নন, আর তিনি কী গড়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Command That Reaches Everywhere",
+          "bn": "যে হুকুম সবখানে পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the dominion of the heavens and the earth as authority, sultan, over them: His command and His decree are carried out in all of them, and His rulings take effect throughout. From that he draws a duty. Whoever holds such authority has the right to be obeyed by the people of his kingdom and by all under his rule, and not to be disobeyed. He then turns it to the listeners: so do not disobey My warner to you, O people; follow him, and act on the truth he has brought you.",
+            "bn": "তাবারী আসমান ও যমীনের রাজত্বের ব্যাখ্যা দেন সুলতান শব্দ দিয়ে, অর্থাৎ এ দুইয়ের উপর কর্তৃত্ব। এর সবখানে তাঁর হুকুম আর ফয়সালা কার্যকর হয়, তাঁর বিধান চলে সর্বত্র। এখান থেকে তিনি একটি দায়িত্বের কথা বের করেন। যাঁর এমন কর্তৃত্ব, তাঁর রাজ্যের লোকেরা আর তাঁর অধীন সবাই তাঁর আনুগত্য করবে, নাফরমানি করবে না, এটাই তাঁর হক। তারপর কথাটা তিনি শ্রোতাদের দিকে ফেরান: হে মানুষ, তোমাদের কাছে পাঠানো আমার সতর্ককারীর অবাধ্য হয়ো না। তাঁর অনুসরণ করো, আর তিনি যে সত্য এনেছেন সে অনুযায়ী আমল করো।"
+          },
+          {
+            "en": "As-Sa'di describes ownership that is exercised. The dominion means that He alone disposes of the heavens and the earth, and that everyone in them is owned and a servant: yielding to His greatness, submitting to His lordship, in need of His mercy. Ibn Kathir's Arabic says much the same from the other side. Everything is under His subjugation and His subjection, His management and His measuring. Three commentators, then, read al-mulk not as a title held at a distance but as authority at work in every corner of creation.",
+            "bn": "সা'দী এমন মালিকানার কথা বলেন, যা কেবল কাগজে নয়, কাজে চলে। রাজত্বের অর্থ, আসমান ও যমীনে একমাত্র তিনিই যেমন ইচ্ছা পরিচালনা করেন। এর ভেতরে যারা আছে, সবাই তাঁর মালিকানাধীন, তাঁর বান্দা। তাঁর মহত্ত্বের সামনে তারা নত, তাঁর রুবুবিয়্যাতের কাছে অনুগত, তাঁর রহমতের মুখাপেক্ষী। ইবন কাসীরের আরবি তাফসীর একই কথা বলে উল্টো দিক থেকে। সবকিছুই তাঁর দাপট আর নিয়ন্ত্রণের অধীন, তাঁর পরিচালনা আর পরিমাপের অধীন। তিনজন তাফসীরকারের কাছেই আল-মুলক দূরে রাখা কোনো উপাধি নয়। সৃষ্টির প্রতিটি কোণে সক্রিয় কর্তৃত্ব।"
+          },
+          {
+            "en": "The point is plain enough to be missed. Human ownership is partial and on loan. A farmer owns a field but not the rain that falls on it; a ruler commands a city but not the hearts inside it. In the verse's picture nothing in the heavens or the earth stands outside His authority, and that is why at-Tabari passes straight from the dominion to obedience. A king whose orders stop at the border is owed only so much. But the King whose command reaches everything is owed everything, by everything.",
+            "bn": "কথাটা এত সোজা যে সহজেই চোখ এড়িয়ে যায়। মানুষের মালিকানা আংশিক, আর ধার করা। কৃষক জমির মালিক, কিন্তু জমিতে পড়া বৃষ্টির মালিক নন। শাসক শহরে হুকুম চালান, কিন্তু শহরের মানুষের মনের উপর তাঁর হুকুম চলে না। আয়াতের ছবিতে আসমান-যমীনের কিছুই তাঁর কর্তৃত্বের বাইরে নেই। তাবারী তাই রাজত্বের কথা থেকে সোজা আনুগত্যের কথায় চলে যান। যে রাজার হুকুম সীমান্তে গিয়ে থেমে যায়, তাঁর প্রাপ্যও সীমিত। যাঁর হুকুম সবকিছুতে পৌঁছায়, সবকিছুর কাছ থেকে সবকিছুই তাঁর প্রাপ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Son He Never Took",
+          "bn": "সন্তান তিনি নেননি"
+        },
+        "p": [
+          {
+            "en": "Wa-lam yattakhidh waladan: and He has not taken a son. At-Tabari reads the clause as a denial aimed at those who ascribed offspring to Him and said that the angels are the daughters of Allah. He who sent down the Criterion upon His servant, he writes, has taken no child, and whoever attributes a child to Him has lied and invented a falsehood against his Lord. The charge is put in strong terms. To speak of a son for Allah is not treated as a slip in wording but as a lie about Him.",
+            "bn": "ওয়া লাম ইয়াত্তাখিয ওয়ালাদা: আর তিনি কোনো সন্তান গ্রহণ করেননি। তাবারীর মতে এ অংশ তাদের কথা খণ্ডন করে, যারা আল্লাহর প্রতি সন্তান আরোপ করত আর বলত ফেরেশতারা আল্লাহর কন্যা। তিনি লেখেন, যিনি নিজের বান্দার উপর ফুরকান নাযিল করেছেন, তিনি কোনো সন্তান গ্রহণ করেননি। যে তাঁর প্রতি সন্তান আরোপ করে, সে মিথ্যা বলেছে, নিজের রবের নামে মিথ্যা রটিয়েছে। অভিযোগটা কঠিন ভাষায় আনা হয়েছে। আল্লাহর সন্তানের কথা বলাকে শব্দের সামান্য ভুল ধরা হয়নি। ধরা হয়েছে তাঁর সম্পর্কে মিথ্যা হিসেবে।"
+          },
+          {
+            "en": "Al-Qurtubi widens the list of claims the clause answers. Allah, he says, declares Himself free of the saying that the angels are His children, meaning His daughters; of the saying that 'Uzayr is the son of Allah; and of the saying that the Messiah is the son of Allah. After each he adds a short glorification of Allah, such as exalted is Allah above that. For him the clause is not a reply to one audience only. It answers each of these claims in turn, though they were made by different people, in different words, about different figures.",
+            "bn": "কুরতুবী তালিকাটা আরও লম্বা করেন। তাঁর মতে আল্লাহ এখানে নিজেকে পবিত্র ঘোষণা করছেন কয়েকটি দাবি থেকে। একটি দাবি, ফেরেশতারা তাঁর সন্তান, মানে তাঁর কন্যা। আরেকটি, উযাইর আল্লাহর পুত্র। আরেকটি, মাসীহ আল্লাহর পুত্র। প্রতিটির পরে তিনি আল্লাহর পবিত্রতার ছোট্ট একটি ঘোষণা জুড়ে দেন, যেমন: আল্লাহ এর বহু ঊর্ধ্বে। তাঁর কাছে এ অংশ শুধু এক দল শ্রোতার জবাব নয়। দাবিগুলো তুলেছিল ভিন্ন ভিন্ন লোক, ভিন্ন ভাষায়, ভিন্ন ভিন্ন সত্তাকে নিয়ে। এ অংশ এদের প্রত্যেকটির জবাব দেয়।"
+          },
+          {
+            "en": "As-Sa'di turns the denial into a question. How could He have a son or a partner, when He is the Owner and everything else is owned, He is the Subduer and everything else is subdued, and He is self-sufficient in every respect while creatures need Him in their very being, in every respect? Read this way, the first clause of the verse already answers the second. What is owned cannot stand beside its Owner as His offspring, and what needs Him for its existence cannot share in what He is.",
+            "bn": "সা'দী অস্বীকারটাকে একটা প্রশ্নে রূপ দেন। তাঁর সন্তান বা অংশীদার কীভাবে থাকবে? তিনি মালিক, বাকি সব মালিকানাধীন। তিনি পরাক্রমশালী, বাকি সব তাঁর কাছে পরাভূত। তিনি নিজ সত্তায় সব দিক থেকে অমুখাপেক্ষী, আর সৃষ্টি তার অস্তিত্বের গোড়া থেকেই সব দিক থেকে তাঁর মুখাপেক্ষী। এভাবে পড়লে আয়াতের প্রথম কথাই দ্বিতীয় কথার জবাব দিয়ে দেয়। যে মালিকানাধীন, সে মালিকের পাশে তাঁর সন্তান হয়ে দাঁড়াতে পারে না। অস্তিত্বের জন্য যে তাঁর মুখাপেক্ষী, তাঁর সত্তায় তার কোনো ভাগ থাকতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Except a Partner You Own",
+          "bn": "যে শরীকের মালিক তুমিই"
+        },
+        "p": [
+          {
+            "en": "Wa-lam yakun lahu sharikun fi l-mulk: and He has no partner in the dominion. At-Tabari reads this as a denial aimed at the idolaters among the Arabs, who ascribed divinity to idols and worshipped them besides Allah. He quotes the words of their talbiya, the pilgrim's call: Here I am; You have no partner, except a partner who is Yours, whom You own along with all he owns. Those who said this lied, at-Tabari writes. Allah had no partner in His dominion and His authority who might fittingly be worshipped besides Him.",
+            "bn": "ওয়া লাম ইয়াকুল লাহূ শারীকুন ফিল মুলক: আর রাজত্বে তাঁর কোনো অংশীদার নেই। তাবারীর মতে এ অংশ আরবের মুশরিকদের কথা খণ্ডন করে। তারা মূর্তিকে ইলাহ বানাত, আল্লাহকে বাদ দিয়ে তাদের ইবাদত করত। তিনি তাদের তালবিয়ার শব্দগুলো উদ্ধৃত করেন, হাজীর সেই ডাক: হাজির আমি, তোমার কোনো শরীক নেই, তবে এমন এক শরীক আছে যে তোমারই। তুমি তার মালিক, আর সে যা কিছুর মালিক তারও মালিক তুমি। তাবারী লেখেন, যারা এ কথা বলত তারা মিথ্যা বলেছে। আল্লাহর রাজত্বে ও কর্তৃত্বে এমন কোনো শরীক ছিল না, যার ইবাদত তাঁকে বাদ দিয়ে করা চলে।"
+          },
+          {
+            "en": "The talbiya shows how the confusion worked. Its speakers did not deny that Allah owned the partner; they said so in the same breath. Yet they gave the owned thing a share of worship. At-Tabari answers by pressing the point they had already granted. Single out your Lord, who sent the Criterion to His servant Muhammad ﷺ, as the only God, and make your worship sincerely His, apart from every god you worship besides Him: idols, angels, jinn or humans. All of that is His creation and within His dominion, so worship is fit for Allah alone, the Owner of it all.",
+            "bn": "তালবিয়ার শব্দেই বোঝা যায় গোলমালটা কোথায়। যারা এটা বলত, তারা অস্বীকার করত না যে ওই শরীকের মালিক আল্লাহ। এক নিঃশ্বাসেই তা স্বীকার করত। তবু মালিকানাধীন জিনিসকে তারা ইবাদতের ভাগ দিত। তাবারী তাদের নিজেদের মেনে নেওয়া কথাটাই সামনে আনেন। তোমাদের রব, যিনি নিজের বান্দা মুহাম্মাদ ﷺ-এর উপর ফুরকান নাযিল করেছেন, তাঁকেই একমাত্র ইলাহ মানো। তাঁকে বাদ দিয়ে যাদের ইবাদত করো, মূর্তি, ফেরেশতা, জিন কিংবা মানুষ, সবাইকে ছেড়ে ইবাদত খাঁটিভাবে তাঁর জন্যই করো। এরা সবাই তাঁর সৃষ্টি, তাঁর রাজত্বের অধীন। তাই ইবাদত কেবল আল্লাহরই প্রাপ্য, যিনি এদের সবার মালিক।"
+          },
+          {
+            "en": "As-Sa'di adds a picture. How could He have a partner in the dominion, when the forelocks of all His servants are in His hand, and they do not move, rest or act except by His leave? Whoever says such a thing, he writes, has not estimated Allah as He deserves. His phrase, lam yaqdiruhu haqqa qadrihi, shares its root, q-d-r, with the word that closes the verse, the measuring out. The next verse names those whom people set beside Him: gods that create nothing while they themselves are created (25:3).",
+            "bn": "সা'দী একটা ছবি যোগ করেন। রাজত্বে তাঁর শরীক কীভাবে থাকবে, যখন সব বান্দার কপালের চুল তাঁর হাতে? তাঁর অনুমতি ছাড়া তারা নড়তে পারে না, থামতে পারে না, কিছু করতেও পারে না। তিনি লেখেন, যে এমন কথা বলে, সে আল্লাহর যথাযথ কদর করেনি। তাঁর বাক্যাংশ 'লাম ইয়াকদিরহু হাক্কা কাদরিহী' এসেছে ক-দ-র ধাতু থেকে। আয়াতের শেষে যে শব্দে মাপ ঠিক করার কথা, তারও ধাতু এটাই। পরের আয়াত জানিয়ে দেয় মানুষ কাদের তাঁর পাশে বসিয়েছিল: এমন সব ইলাহ, যারা কিছুই সৃষ্টি করে না, বরং নিজেরাই সৃষ্ট (২৫:৩)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Every Thing Ends",
+          "bn": "সবকিছু মানে কতটুকু"
+        },
+        "p": [
+          {
+            "en": "Wa-khalaqa kulla shay': and He created every thing. As-Sa'di says the phrase takes in the upper world and the lower, with their animals, plants and lifeless things. Al-Baghawi draws its boundary: every thing to which the description of being created applies. Ibn Kathir's Arabic says it outright: everything other than Him is created and under His lordship, and He is its Creator, Lord, Sovereign and God. Ma'arif al-Qur'an defines the verb itself: to create is to bring a thing into being from nothing, with no substance before it.",
+            "bn": "ওয়া খালাকা কুল্লা শাইয়িন: আর তিনি সবকিছু সৃষ্টি করেছেন। সা'দী বলেন, এ কথার ভেতরে আছে ঊর্ধ্বজগৎ আর নিম্নজগৎ, তাদের প্রাণী, উদ্ভিদ আর জড়বস্তু সব। বাগাভী এর সীমা টেনে দেন: যা কিছুর উপর সৃষ্ট হওয়ার গুণ খাটে, তার সবই। ইবন কাসীরের আরবি তাফসীর কথাটা খোলাখুলি বলে। তিনি ছাড়া বাকি সবকিছু সৃষ্ট, তাঁর রুবুবিয়্যাতের অধীন। তিনিই সবকিছুর স্রষ্টা, রব, অধিপতি ও ইলাহ। মাআরিফুল কুরআন ক্রিয়াটিরই সংজ্ঞা দেয়: সৃষ্টি মানে শূন্য থেকে কোনো কিছুকে অস্তিত্বে আনা, যার আগে কোনো উপাদানই ছিল না।"
+          },
+          {
+            "en": "At-Tabari again draws the practical line. All things are His creation and His property, and the owned owe their owner obedience and service, to him and to no one else; in his paraphrase Allah says: I am your Creator and your Owner, so make your worship sincerely Mine. Al-Qurtubi reads the clause as a reply to two further claims. One held that Satan, or darkness, creates some things. The other, voiced by some theologians, held that a created being has its own power to bring things into existence. The verse, he says, answers both.",
+            "bn": "তাবারী এখানেও বাস্তব দিকটা টেনে আনেন। সব জিনিস তাঁর সৃষ্টি, তাঁর মালিকানা। আর মালিকানাধীনদের কর্তব্য মালিকের আনুগত্য আর সেবা, শুধু তাঁরই, আর কারও নয়। তাঁর ব্যাখ্যায় আল্লাহর কথাটা দাঁড়ায় এমন: আমিই তোমাদের স্রষ্টা, তোমাদের মালিক, তাই ইবাদত খাঁটিভাবে আমারই করো। কুরতুবী এ অংশকে আরও দুটি দাবির জবাব হিসেবে পড়েন। একটি দাবি ছিল, শয়তান বা অন্ধকার কিছু কিছু জিনিস সৃষ্টি করে। অন্যটি এসেছিল কিছু কালামশাস্ত্রবিদের কাছ থেকে: সৃষ্ট সত্তার নিজেরই অস্তিত্ব দানের ক্ষমতা আছে। তাঁর মতে আয়াত দুটিরই জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measured in Form or in Span",
+          "bn": "মাপ গড়নে, না মেয়াদে"
+        },
+        "p": [
+          {
+            "en": "Fa-qaddarahu taqdira: and measured it out precisely. Here the commentators differ over what the measuring is. Several read it as fashioning. At-Tabari: He made each thing even and prepared it for what suits it, with no flaw in it and no disparity. Al-Baghawi gives the same gloss first. Al-Muyassar: He shaped it in what suits it, as His wisdom requires, without deficiency or flaw. As-Sa'di: He gave each creature the form that befits it and that His wisdom calls for.",
+            "bn": "ফা কাদ্দারাহূ তাকদীরা: তারপর তিনি প্রত্যেকটির যথাযথ মাপ ঠিক করেছেন। এখানে এসে তাফসীরকারদের মত দুই ভাগ হয়ে যায়: মাপ ঠিক করা বলতে কী বোঝায়? অনেকের মতে এর অর্থ গড়ে তোলা। তাবারী বলেন, প্রতিটি জিনিসকে তিনি সুঠাম করেছেন, যে কাজের উপযোগী সে কাজের জন্য প্রস্তুত করেছেন। তাতে কোনো ত্রুটি নেই, কোনো অসামঞ্জস্য নেই। বাগাভীর প্রথম ব্যাখ্যাও হুবহু এটাই। মুয়াসসার বলে, তাঁর হিকমত যা দাবি করে সে অনুযায়ী প্রত্যেকটিকে তিনি মানানসই করে গড়েছেন, কোনো কমতি বা ত্রুটি ছাড়া। সা'দী বলেন, প্রতিটি সৃষ্টিকে তিনি সেই গড়ন দিয়েছেন যা তার জন্য শোভন, যা তাঁর হিকমতের দাবি।"
+          },
+          {
+            "en": "The other reading makes it a decree. Al-Baghawi records it with 'it is said': He set for each thing a measure of term and provision, and the measures ran on what He created. Al-Qurtubi gives this reading in his own voice. Allah measured each thing by His wisdom as He willed, not out of heedlessness, and the measures run on what He created until the Day of Resurrection and beyond it; He is the Creator and the Measurer, so worship Him. One reading looks at a thing's form, the other at its course, and the commentators leave both standing.",
+            "bn": "অন্য মতে এর অর্থ তাকদীর বা নির্ধারণ। বাগাভী 'বলা হয়' কথাটি দিয়ে এ মত উল্লেখ করেন: প্রতিটি জিনিসের জন্য তিনি মেয়াদ ও রিযিকের মাপ ঠিক করে দিয়েছেন, আর তাঁর সৃষ্টির উপর সে মাপ চলেছে। কুরতুবী এ মত দেন নিজের ভাষায়। আল্লাহ নিজের হিকমত দিয়ে, নিজের ইচ্ছামতো প্রতিটি জিনিসের মাপ ঠিক করেছেন, অমনোযোগ বা গাফিলতি থেকে নয়। কিয়ামত পর্যন্ত, এমনকি তার পরেও, তাঁর সৃষ্টির উপর সেই মাপ চলতে থাকবে। তিনিই স্রষ্টা, তিনিই মাপ নির্ধারণকারী, তাই তাঁরই ইবাদত করো। একটি মত তাকায় জিনিসের গড়নের দিকে, অন্যটি তার চলার পথের দিকে। তাফসীরকারেরা দুটিকেই রেখে দিয়েছেন।"
+          },
+          {
+            "en": "As-Sa'di presses the first reading to its edge. Each creature is so fitted that a sound mind cannot picture it otherwise than in the form we see, and each part and limb of a single creature suits no place but the one it holds. He sets two verses beside this one: glorify the name of your Lord, the Most High, who created and proportioned, and who measured and guided (87:1 to 87:3), and our Lord is He who gave each thing its form and then guided it (20:50).",
+            "bn": "সা'দী প্রথম মতটিকে একেবারে শেষ সীমা পর্যন্ত নিয়ে যান। প্রতিটি সৃষ্টিকে এমনভাবে মানানসই করা হয়েছে যে সুস্থ বিবেক তাকে চোখে দেখা গড়ন ছাড়া অন্য কোনো রূপে কল্পনাই করতে পারে না। একটি সৃষ্টির প্রতিটি অংশ আর অঙ্গ যেখানে আছে, তার জন্য সে জায়গা ছাড়া আর কোনো জায়গা মানায় না। এর পাশে তিনি দুটি আয়াত রাখেন। আপনার সুমহান রবের নামের পবিত্রতা ঘোষণা করুন, যিনি সৃষ্টি করেছেন ও সুঠাম করেছেন, যিনি মাপ ঠিক করেছেন ও পথ দেখিয়েছেন (৮৭:১ থেকে ৮৭:৩)। আর: আমাদের রব তিনি, যিনি প্রতিটি জিনিসকে তার আকৃতি দিয়েছেন, তারপর পথ দেখিয়েছেন (২০:৫০)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Firm Ground, Flowing Water",
+          "bn": "শক্ত মাটি, বহমান পানি"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an notes that the measuring is named after the creating, and explains it as making each thing's parts, appearance and properties suit the purpose for which it was made. Its examples are close at hand. The earth is not liquid, so that whatever is placed on it would sink, nor hard like steel or concrete, so that it could not be dug. It is firm enough to build on, and it yields to whoever digs for water.",
+            "bn": "মাআরিফুল কুরআন খেয়াল করিয়ে দেয়, মাপ ঠিক করার কথা এসেছে সৃষ্টির কথার পরে। এর ব্যাখ্যা: প্রতিটি জিনিসের উপাদান, আকৃতি আর বৈশিষ্ট্যকে সেই উদ্দেশ্যের উপযোগী করা, যার জন্য তাকে সৃষ্টি করা হয়েছে। উদাহরণগুলো একেবারে হাতের কাছের। মাটি তরল নয় যে তার উপর যা রাখা হবে তা-ই ডুবে যাবে। আবার ইস্পাত বা কংক্রিটের মতো এত শক্তও নয় যে খোঁড়া যাবে না। তার উপর ঘর তোলা যায়, আবার পানির খোঁজে কেউ খুঁড়লে সে পথও দেয়।"
+          },
+          {
+            "en": "Water is given a liquid form, yet it does not reach every place it is needed by itself; people must bring skill and labour to carry it there. Air, by contrast, reaches everywhere without any effort from us, and it would take effort to keep it out. Describing such wisdom, Ma'arif says, would fill volumes, and it mentions a book al-Ghazali wrote on the subject, al-Hikma fi Makhluqat Allah.",
+            "bn": "পানিকে দেওয়া হয়েছে তরল রূপ। তবু যেখানে দরকার, সেখানে সে নিজে থেকে পৌঁছায় না। মানুষকে দক্ষতা আর শ্রম খাটিয়ে তাকে সেখানে নিয়ে যেতে হয়। বাতাস ঠিক উল্টো। আমাদের কোনো চেষ্টা ছাড়াই সে সবখানে পৌঁছে যায়, বরং তাকে ঠেকাতে চাইলেই চেষ্টা লাগে। মাআরিফুল কুরআন বলে, এ রকম হিকমতের বর্ণনা দিতে গেলে খণ্ডের পর খণ্ড লাগবে। সেখানে উল্লেখ আছে, এ বিষয়ে গাযালী একটি বই লিখেছেন, আল-হিকমা ফী মাখলূকাতিল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owned, and Cared For",
+          "bn": "মালিকানাধীন, তবু যত্নে রাখা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains how this verse leads into the next. Once the passage has shown His perfection, His greatness and the abundance of His goodness, it follows that He alone is to be loved, worshipped and magnified, singled out for sincere devotion with no partner; so the passage turns next to the falsity of worshipping anything else. None of the commentators fetched for this verse attaches a hadith or an occasion of revelation to it.",
+            "bn": "সা'দী দেখান, এ আয়াত কীভাবে পরের আয়াতে গিয়ে মেশে। আল্লাহর পূর্ণতা, মহত্ত্ব আর অঢেল অনুগ্রহের কথা বলার পর স্বাভাবিকভাবেই দাবি দাঁড়ায়: ভালোবাসা, ইবাদত আর সম্মান কেবল তাঁর, ইখলাস কেবল তাঁর জন্য, তাঁর কোনো শরীক নেই। তাই এর পরেই আসে অন্য কিছুর ইবাদত যে বাতিল, সে কথা। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস বা শানে নুযূল জোড়েনি।"
+          },
+          {
+            "en": "The verse rejects beliefs, and the commentators name those who held them. It describes what the text describes and licenses nothing against any living person or community; its own way is argument, set out for anyone to weigh. What it asks of its reader is closer to home. If every thing was measured, then so were my span, my provision and my form. Do I live as one who is owned and cared for, or as if I owned myself?",
+            "bn": "আয়াতটি কিছু বিশ্বাসকে প্রত্যাখ্যান করে, আর তাফসীরকারেরা জানান কারা সেগুলো পোষণ করত। আয়াত যা বর্ণনা করে, কেবল তা-ই বর্ণনা করে। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এর নিজের পথ যুক্তি, যা যে কেউ সামনে রেখে বিচার করে দেখতে পারে। পাঠকের কাছে এর চাওয়াটা বরং ঘরের কাছের। সবকিছুর মাপ যদি ঠিক করা থাকে, তবে আমার আয়ু, আমার রিযিক, আমার গড়নও মেপেই দেওয়া। আমি কি এমন একজনের মতো বাঁচি, যে মালিকানাধীন আর যত্নে রাখা? নাকি এমনভাবে, যেন নিজের মালিক আমি নিজেই?"
+          }
+        ]
+      }
+    ]
+  },
   "25:4": {
     "sections": [
       {
