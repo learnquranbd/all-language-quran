@@ -5179,6 +5179,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:78": {
+    "sections": [
+      {
+        "h": {
+          "en": "Pursuit, Then the Covering",
+          "bn": "ধাওয়া, তারপর ঢেকে ফেলা"
+        },
+        "p": [
+          {
+            "en": "The verse is eight Arabic words and two movements, each opened by the particle fa. Fa-atba'ahum fir'awnu bi-junudih: so Pharaoh pursued them with his troops. Fa-ghashiyahum mina l-yammi ma ghashiyahum: and there covered them from the sea what covered them. The first half has a named subject, a king and his army. The second has a subject that is barely named at all. Before it, 20:77 gives the command to set out by night and strike a dry road through the sea; after it, 20:79 tells how Pharaoh led his people astray.",
+            "bn": "আয়াতটি আরবিতে আটটি শব্দ, আর তাতে দুটি গতি। দুটোই শুরু হয়েছে ফা অব্যয় দিয়ে। ফা-আতবা‘আহুম ফির‘আউনু বি-জুনূদিহ: অতঃপর ফেরাউন তার সৈন্যদের নিয়ে তাদের পিছু নিল। ফা-গাশিয়াহুম মিনাল ইয়াম্মি মা গাশিয়াহুম: অতঃপর সমুদ্র থেকে তাদের ঢেকে নিল যা ঢেকে নিল। প্রথম অংশের কর্তার নাম স্পষ্ট, এক রাজা আর তার বাহিনী। দ্বিতীয় অংশের কর্তার প্রায় কোনো নামই নেই। এর আগে ২০:৭৭ আয়াতে আদেশ এসেছে রাতে বেরিয়ে পড়ার আর সমুদ্রের ভেতর শুকনো পথ বের করার। পরে ২০:৭৯ আয়াত জানায়, ফেরাউন কীভাবে নিজের জাতিকে পথভ্রষ্ট করল।"
+          },
+          {
+            "en": "The speed is part of the meaning. There is no account here of the march, the shore or the hours between; the pursuit and its end sit side by side in a single breath. Other surahs tell the approach at length, and 26:61 to 26:63 records the moment the two hosts saw each other. In this verse the reader is handed the result almost before the chase has begun. A pursuit that the pursuer expected to end in capture ends, within the same sentence, in his own undoing.",
+            "bn": "এই দ্রুততাও অর্থের অংশ। যাত্রার কথা, তীরের কথা, মাঝের সময়ের কথা এখানে কিছুই নেই। ধাওয়া আর তার পরিণতি পাশাপাশি বসে আছে একই নিঃশ্বাসে। অন্য সূরায় এগিয়ে আসার ঘটনা বিস্তারিত এসেছে। ২৬:৬১ থেকে ২৬:৬৩ আয়াতে আছে সেই মুহূর্ত, যখন দুই দল একে অপরকে দেখতে পেল। কিন্তু এ আয়াতে ধাওয়া প্রায় শুরু হওয়ার আগেই পাঠকের হাতে ফলাফল তুলে দেওয়া হয়। যে ধাওয়াকারী ভেবেছিল শিকার ধরা পড়বে, একই বাক্যের ভেতরে সে নিজেই শেষ হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Followed, Driving His Troops",
+          "bn": "সৈন্য হাঁকিয়ে পিছু নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reads atba'ahum as followed them, with his troops beside him, and says tabi'a, atba'a, lahiqa and alhaqa share a single meaning. He records the reading fa-ttaba'ahum, with a doubled t, in which the bi of bi-junudih carries the verb on to a second object, as one says the emir rode with his sword. With atba'a, he allows that the bi may be redundant, and he takes bi-junudih as a state: he followed them, driving his troops. Al-Baghawi glosses the verb as lahiqahum, he caught up with them, and records under qila that Pharaoh ordered his troops to follow, the bi redundant, and he was among them.",
+            "bn": "কুরতুবী আতবা‘আহুম পড়েন এভাবে: সে তাদের পিছু নিল, সঙ্গে তার সৈন্যরা। তাঁর মতে তাবি‘আ, আতবা‘আ, লাহিকা আর আলহাকা একই অর্থের শব্দ। তিনি আরেকটি কিরাআত উল্লেখ করেন: ফাত্তাবা‘আহুম, তা-তে তাশদীদসহ। সেখানে বি-জুনূদিহ-এর বি ক্রিয়াটাকে দ্বিতীয় কর্ম পর্যন্ত টেনে নেয়, যেমন বলা হয়, আমীর তলোয়ার নিয়ে সওয়ার হলেন। আতবা‘আ পড়লে বি অতিরিক্ত হতে পারে বলে তিনি মানেন। আর বি-জুনূদিহ-কে তিনি অবস্থা হিসেবে ধরেন: সে তাদের পিছু নিল সৈন্যদের হাঁকিয়ে নিয়ে। বাগাভী ক্রিয়াটার ব্যাখ্যা দেন লাহিকাহুম, সে তাদের ধরে ফেলল। তারপর ‘বলা হয়’ বলে আনেন: ফেরাউন সৈন্যদের হুকুম দিল পিছু নিতে, বি অতিরিক্ত, আর সে নিজেও তাদের মধ্যে ছিল।"
+          },
+          {
+            "en": "As-Sa'di, who comments on 20:77 to 20:79 together, gives the pursuit its occasion. When the people of Egypt woke and found not one of the Children of Isra'il left among them, Pharaoh was enraged. He sent men into the cities to gather the people and urge them out after the fugitives, meaning to fall on them and vent his fury; and Allah, as-Sa'di adds, prevails over His affair. Ibn Kathir's English abridgement tells it the same way and quotes Pharaoh's own words from 26:54 and 26:55: these are but a small band, and they have enraged us.",
+            "bn": "সা'দী ২০:৭৭ থেকে ২০:৭৯ আয়াত একসঙ্গে ব্যাখ্যা করেন, আর ধাওয়ার পটভূমিটা জানিয়ে দেন। মিসরের লোকেরা সকালে উঠে দেখল, বনী ইসরাঈলের একজনও আর সেখানে নেই। ফেরাউন রাগে জ্বলে উঠল। শহরে শহরে লোক পাঠাল, যাতে মানুষ জড়ো করে তাদের পেছনে বের হতে উসকে দেয়। উদ্দেশ্য ছিল তাদের উপর হামলা করে নিজের ক্রোধ মেটানো। সা'দী সঙ্গে যোগ করেন, আল্লাহ তাঁর কাজে সর্বদা বিজয়ী। ইবন কাসীরের ইংরেজি সংক্ষেপও ঘটনাটা একইভাবে বলে, আর ২৬:৫৪ ও ২৬:৫৫ থেকে ফেরাউনের নিজের কথা উদ্ধৃত করে: এরা তো ছোট্ট একটা দল, আর এরা আমাদের ক্ষেপিয়ে তুলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Clause That Names Nothing",
+          "bn": "যে কথা কিছুর নাম বলে না"
+        },
+        "p": [
+          {
+            "en": "The second half is the verse's real subject, and its wording is deliberately open. Ma ghashiyahum, what covered them, repeats the verb of its own sentence and fills the place of the subject with a relative pronoun instead of a noun. Ibn Kathir explains the device. Al-yamm is the sea, and ma ghashiyahum means that which is known and famous; this, he says, is how a well-known matter is spoken of. He sets beside it 53:53 and 53:54, on the overturned cities: fa-ghashshaha ma ghashsha, so there covered them what covered them.",
+            "bn": "আয়াতের আসল বিষয় দ্বিতীয় অংশটাই, আর তার ভাষা ইচ্ছা করেই খোলা রাখা। মা গাশিয়াহুম, যা তাদের ঢেকে নিল। একই বাক্যের ক্রিয়াটা এখানে আবার এসেছে, আর কর্তার জায়গায় কোনো বিশেষ্য নেই, আছে শুধু একটা সম্বন্ধবাচক সর্বনাম। ইবন কাসীর কৌশলটা খুলে বলেন। আল-ইয়াম্ম মানে সমুদ্র। আর মা গাশিয়াহুম মানে যা সবার জানা, সুপরিচিত। তাঁর কথায়, সুপরিচিত ব্যাপারের কথা এভাবেই বলা হয়। এর পাশে তিনি রাখেন ৫৩:৫৩ ও ৫৩:৫৪ আয়াত, উল্টে দেওয়া জনপদের কথা: ফা-গাশশাহা মা গাশশা, অতঃপর তাকে ঢেকে নিল যা ঢেকে নিল।"
+          },
+          {
+            "en": "He adds a line of verse as a witness to the idiom: ana Abu n-Najm wa-shi'ri shi'ri, I am Abu n-Najm and my poetry is my poetry, meaning the poetry that everybody knows. The repetition does not empty the phrase; it points at something too familiar to need describing. Al-Qurtubi reaches the same place in his own terms. He glosses the clause as what struck them from the sea and drowned them, and says the words were repeated for the sense of magnifying the event and of its being a known matter.",
+            "bn": "রীতিটার সাক্ষী হিসেবে তিনি এক কবির পঙক্তি আনেন: আনা আবুন নাজমি ওয়া শি‘রী শি‘রী, আমি আবুন নাজম, আর আমার কবিতা তো আমার কবিতাই। মানে, যে কবিতা সবাই চেনে। শব্দটার পুনরাবৃত্তি কথাটাকে ফাঁপা করে না। বরং এমন কিছুর দিকে ইশারা করে, যা এত পরিচিত যে বর্ণনার দরকার পড়ে না। কুরতুবীও নিজের ভাষায় একই জায়গায় পৌঁছান। তাঁর ব্যাখ্যায় বাক্যটির মানে: সমুদ্র থেকে তাদের উপর এমন কিছু এসে পড়ল যা তাদের ডুবিয়ে দিল। তিনি বলেন, কথাটা দ্বিতীয়বার আনা হয়েছে ঘটনার বিশালতা বোঝাতে, আর বোঝাতে যে ব্যাপারটা সবার জানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Fully to Allah Alone",
+          "bn": "যার পুরো রূপ আল্লাহই জানেন"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar reads the same open clause from another side. In its gloss, the water overwhelmed them with what none knows the full reality of but Allah, and they all drowned, while Musa (AS) and his people were saved. Ibn Kathir and al-Qurtubi hear in the relative pronoun a matter so well known that it need not be named; al-Muyassar hears in it a matter whose depth no account can reach. The two glosses look in different directions, and neither commentator answers the other. They are set side by side here, as the sources leave them.",
+            "bn": "মুয়াসসার একই খোলা বাক্যটাকে পড়ে অন্য দিক থেকে। তার ব্যাখ্যায় পানি তাদের এমন কিছু দিয়ে ঢেকে ফেলল, যার আসল রূপ আল্লাহ ছাড়া কেউ জানে না। তারা সবাই ডুবে গেল, আর মূসা (আঃ) ও তাঁর লোকেরা বেঁচে গেলেন। ইবন কাসীর আর কুরতুবী এই সর্বনামের মধ্যে শোনেন এমন ব্যাপার, যা এত পরিচিত যে নাম নেওয়ার দরকার নেই। মুয়াসসার শোনে এমন ব্যাপার, যার গভীরে কোনো বিবরণ পৌঁছাতে পারে না। দুটো ব্যাখ্যা দুই দিকে তাকায়, আর কোনো তাফসীরকার অন্যজনের জবাব দেন না। উৎসগুলো যেভাবে রেখেছে, এখানেও পাশাপাশি সেভাবেই রাখা হলো।"
+          },
+          {
+            "en": "Al-Baghawi first says plainly what covered them: it was the drowning. He then records two further readings, each under qila, it was said. In the first, ghashiyahum means it rose over them and hid them, and what did so was some of the sea's water, not all of it. In the second, there covered them from the sea what had covered Musa's people; yet Pharaoh's army drowned, and Musa and his people were saved. Al-Baghawi gives both and weighs neither, and they are left here as he left them.",
+            "bn": "বাগাভী প্রথমে সোজা কথায় বলে দেন কী তাদের ঢেকে নিয়েছিল: ডুবে যাওয়া। এরপর ‘বলা হয়’ কথাটি দিয়ে তিনি আরও দুটি মত আনেন। প্রথম মতে গাশিয়াহুম মানে পানি তাদের উপরে উঠে তাদের আড়াল করে ফেলল। আর যে পানি এটা করল, তা সমুদ্রের পুরো পানি নয়, তার কিছু অংশ। দ্বিতীয় মতে সমুদ্র থেকে তাদের ঢেকে নিল সেই পানি, যা মূসার লোকদেরও ঢেকে রেখেছিল। তবু ফেরাউনের বাহিনী ডুবে গেল, আর মূসা ও তাঁর লোকেরা বেঁচে গেলেন। বাগাভী দুটোই উল্লেখ করেন, কোনোটাকে প্রাধান্য দেন না। এখানেও সেগুলো তাঁর রেখে যাওয়া অবস্থাতেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Twelve Roads, Then Closing Water",
+          "bn": "বারোটি পথ, তারপর ফিরে আসা পানি"
+        },
+        "p": [
+          {
+            "en": "Most of the crossing belongs to 20:77, but as-Sa'di's account runs into this verse, so its outline is needed. When the two hosts saw each other, Musa's companions were afraid, with the sea before them and Pharaoh behind. Musa (AS), as-Sa'di says, was calm, trusting his Lord's promise. Allah revealed to him to strike the sea with his staff, and it parted into twelve roads, the water standing like high mountains to their right and left, and Allah dried the roads it had left bare. Ibn Kathir's English abridgement adds that Allah sent a wind which dried the sea-bed like the ground on land.",
+            "bn": "সমুদ্র পার হওয়ার বেশির ভাগ কথা ২০:৭৭ আয়াতের, তবে সা'দীর বর্ণনা এ আয়াত পর্যন্ত গড়িয়ে আসে, তাই তার মোটা দাগটা জানা দরকার। দুই দল যখন একে অপরকে দেখতে পেল, মূসার সাথিরা ভয় পেয়ে গেল। সামনে সমুদ্র, পেছনে ফেরাউন। সা'দী বলেন, মূসা (আঃ) তখন শান্ত, রবের ওয়াদার উপর ভরসা রেখে নিশ্চিন্ত। আল্লাহ তাঁকে ওয়াহী করলেন লাঠি দিয়ে সমুদ্রে আঘাত করতে। সমুদ্র ভাগ হয়ে বারোটি পথ হয়ে গেল। ডানে-বাঁয়ে পানি দাঁড়িয়ে রইল উঁচু পাহাড়ের মতো, আর পানি সরে যাওয়া পথগুলো আল্লাহ শুকিয়ে দিলেন। ইবন কাসীরের ইংরেজি সংক্ষেপ যোগ করে, আল্লাহ এক বাতাস পাঠালেন, যা সমুদ্রের তলা শুকিয়ে ডাঙার মাটির মতো করে দিল।"
+          },
+          {
+            "en": "Then Pharaoh and his troops came and took the roads behind them. As-Sa'di marks the moment exactly: when Musa's people had all come out and Pharaoh's people had all gone in, Allah commanded the sea and it crashed in upon them, and there covered them from the sea what covered them. They drowned, all of them, and none escaped, while the Children of Isra'il looked on at their enemy. What that sight meant for those who watched it is the subject of 20:80, and is not retold here.",
+            "bn": "এরপর ফেরাউন আর তার সৈন্যরা এল, আর তাদের পেছনে সেই পথগুলোতে নেমে পড়ল। সা'দী মুহূর্তটা ঠিকঠাক চিহ্নিত করেন। মূসার লোকেরা যখন সবাই বেরিয়ে এল আর ফেরাউনের লোকেরা সবাই ভেতরে ঢুকে গেল, তখন আল্লাহ সমুদ্রকে হুকুম দিলেন, আর সমুদ্র তাদের উপর আছড়ে পড়ল। সমুদ্র থেকে তাদের ঢেকে নিল যা ঢেকে নিল। তারা সবাই ডুবে গেল, কেউ রেহাই পেল না। আর বনী ইসরাঈল তাকিয়ে দেখছিল তাদের শত্রুকে। যারা দেখছিল, তাদের জন্য সেই দৃশ্যের অর্থ কী ছিল, তা ২০:৮০ আয়াতের বিষয়। এখানে আর তা বলা হলো না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing Ruh al-Ma'ani, records what Pharaoh told his men at the water's edge. Seeing the dry paths, he was frightened, but urged his army on by declaring that the river had stopped flowing in awe of him. Then he spurred his horse in and ordered them to follow, and when they were all in the middle, the water was commanded to flow again. Ma'arif also gives very large numbers for the Children of Isra'il, and itself says such figures come from Isra'ilite traditions and may be exaggerated. They are left out here, with its figure for Pharaoh's horsemen.",
+            "bn": "মাআরিফুল কুরআন রূহুল মাআনীর বরাতে জানায়, পানির কিনারে দাঁড়িয়ে ফেরাউন তার লোকদের কী বলেছিল। শুকনো পথগুলো দেখে সে ভয় পেয়েছিল। তবু বাহিনীকে সামনে ঠেলে দিল এই বলে যে, নদী তাকে দেখে ভয়ে থমকে গেছে। তারপর ঘোড়া ছুটিয়ে নিজে নেমে পড়ল, আর সৈন্যদের হুকুম দিল পেছনে আসতে। তারা সবাই যখন মাঝখানে, তখন পানিকে আবার বইতে হুকুম দেওয়া হলো। মাআরিফ বনী ইসরাঈলের সংখ্যা নিয়েও বিশাল কিছু অঙ্ক দেয়। তবে নিজেই বলে, এসব অঙ্ক ইসরাঈলী বর্ণনা থেকে নেওয়া, আর তাতে অতিরঞ্জন থাকতে পারে। ফেরাউনের ঘোড়সওয়ারদের সংখ্যাসহ সেগুলো এখানে বাদ রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ahead of Them, Then and After",
+          "bn": "তখনও সামনে, পরেও সামনে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir does not stop at the shore. He draws a line from this verse to the next life. Just as Pharaoh went ahead of his people, took them down into the sea, misled them and did not guide them to the path of right conduct, so he will go before his people on the Day of Resurrection and lead them down into the Fire, and evil is the place to which they are led. The words for the Day are 11:98 itself, which he quotes. His phrase about misleading and not guiding echoes 20:79, the verse that follows this one.",
+            "bn": "ইবন কাসীর তীরে এসে থামেন না। এ আয়াত থেকে তিনি আখিরাত পর্যন্ত একটা রেখা টানেন। ফেরাউন যেমন নিজের জাতির আগে আগে চলেছিল, তাদের নিয়ে সমুদ্রে নেমেছিল, তাদের পথভ্রষ্ট করেছিল আর সঠিক পথ দেখায়নি, তেমনি কিয়ামতের দিনও সে নিজের জাতির আগে আগে চলবে আর তাদের নিয়ে জাহান্নামে নামবে। আর কত নিকৃষ্ট সেই ঘাট, যেখানে তাদের নামানো হবে। কিয়ামতের দিনের কথাগুলো হুবহু ১১:৯৮ আয়াত, তিনি সেটাই উদ্ধৃত করেন। পথভ্রষ্ট করা আর পথ না দেখানোর কথাটা এসেছে ২০:৭৯ থেকে, যা এ আয়াতের ঠিক পরের আয়াত।"
+          },
+          {
+            "en": "In his reading the two scenes mirror each other. In the sea, the king walked first and the army followed him into what covered them; on the Day, the order of leader and led is the same. As-Sa'di names what lies under the whole passage. Right after the drowning he writes that this is the end of kufr and misguidance, and of refusing to be guided by the guidance of Allah. Only then does he turn to how Pharaoh misled his people, which is the business of 20:79 and is left to that verse.",
+            "bn": "তাঁর পড়ায় দুটি দৃশ্য একে অপরের প্রতিচ্ছবি। সমুদ্রে রাজা আগে হেঁটেছিল, আর বাহিনী তার পেছনে পেছনে গিয়ে পড়েছিল সেই জিনিসের মধ্যে, যা তাদের ঢেকে নিল। কিয়ামতের দিনও নেতা আর অনুসারীর সেই একই ক্রম। পুরো অংশটার তলায় কী আছে, সা'দী তার নাম বলে দেন। ডুবে যাওয়ার কথা বলেই তিনি লেখেন, এটাই কুফর আর গোমরাহির পরিণাম, আল্লাহর হিদায়াত গ্রহণ না করার পরিণাম। এরপরই তিনি যান ফেরাউন কীভাবে নিজের জাতিকে পথভ্রষ্ট করল সেই আলোচনায়। সেটা ২০:৭৯ আয়াতের কাজ, তাই সেখানেই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Without Gloating",
+          "bn": "উল্লাস নয়, ভয় নিয়ে পড়া"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted for this verse attaches a hadith to it, so none is quoted here. What the verse itself shows is restraint. As-Sa'di says Allah cooled the eyes of the rescued with their enemy's ruin; they were a people who, he notes, had long endured Pharaoh's harm. Yet the verse does not linger over the dying. It gives no cries, no count and no picture of bodies, only a single open clause drawn across the scene like a veil. A reader who comes away from it eager for someone else's destruction has read it against its own manner.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদিস যুক্ত করেনি, তাই এখানে কোনো হাদিস উদ্ধৃত হয়নি। আয়াত নিজে যা দেখায় তা হলো সংযম। সা'দী বলেন, শত্রুর ধ্বংস দেখিয়ে আল্লাহ উদ্ধার পাওয়া মানুষদের চোখ জুড়িয়ে দিলেন। তিনি আগেই জানিয়েছেন, এরা দীর্ঘদিন ফেরাউনের অত্যাচার সয়ে এসেছিল। তবু আয়াতটি মৃত্যুপথযাত্রীদের উপর থেমে থাকে না। কোনো আর্তনাদ নেই, কোনো গোনা নেই, লাশের কোনো ছবি নেই। আছে শুধু একটা খোলা বাক্য, দৃশ্যটার উপর পর্দার মতো টেনে দেওয়া। কেউ যদি এ আয়াত পড়ে অন্যের ধ্বংসের জন্য উৎসুক হয়ে ওঠে, তবে সে আয়াতের নিজের ধরনের উল্টো পড়ল।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes Allah's judgment on Pharaoh and the army that followed him, as the Qur'an tells it. It describes what the text describes and licenses nothing against any living person or community. It names no present nation, and it gives no one a warrant to cast a people of today as Pharaoh's army, or to call the sea down on them. The judgment was Allah's, carried out by Allah, on those He named; its lesson is turned on the reader's own soul.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। কুরআন যেভাবে বলেছে, আয়াতটি সেভাবেই ফেরাউন আর তার পেছনে চলা বাহিনীর উপর আল্লাহর ফয়সালার বর্ণনা দেয়। পাঠ যা বর্ণনা করে, আয়াত শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটা কোনো কিছুরই অনুমতি দেয় না। এখানে বর্তমানের কোনো জাতির নাম নেই। আজকের কোনো জনগোষ্ঠীকে ফেরাউনের বাহিনী বানিয়ে দেওয়ার, বা তাদের উপর সমুদ্র নেমে আসার কামনা করার কোনো ছাড়পত্র কাউকে দেওয়া হয়নি। ফয়সালা ছিল আল্লাহর, কার্যকরও করেছেন আল্লাহ, তাঁর চিহ্নিত লোকদের উপর। এর শিক্ষা ফিরে আসে পাঠকের নিজের দিকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Following Into the Water",
+          "bn": "পিছু পিছু পানিতে নামা"
+        },
+        "p": [
+          {
+            "en": "What, then, does the verse ask of a reader now? It begins with a pursuit, and a pursuit is also a choice of whom to follow. The troops in the verse did not part the sea or decide on their own to enter it; they went where their king went. The reading al-Baghawi records under qila, Pharaoh ordering his troops to follow and going among them, makes the chain of command visible. In Ibn Kathir's reading of 11:98 the same order of leader and led does not end at the shore. Whose road am I on, and do I know where it ends?",
+            "bn": "তাহলে আজকের পাঠকের কাছে আয়াতটি কী চায়? শুরু হয় ধাওয়া দিয়ে, আর ধাওয়া মানে কার পেছনে চলব সেই বাছাইও। আয়াতের সৈন্যরা সমুদ্র ভাগ করেনি, নিজেরা ঠিকও করেনি যে ভেতরে নামবে। রাজা যেখানে গেছে, তারাও সেখানে গেছে। বাগাভী ‘বলা হয়’ বলে যে মত আনেন, তাতে ফেরাউন সৈন্যদের পিছু নেওয়ার হুকুম দেয় আর নিজেও তাদের মধ্যে থাকে। এতে হুকুমের শিকলটা চোখের সামনে চলে আসে। ১১:৯৮ আয়াতের আলোকে ইবন কাসীরের পড়ায় নেতা আর অনুসারীর এই ক্রম তীরে এসে শেষ হয় না। আমি কার পথে চলছি, আর সে পথ কোথায় গিয়ে থামে, তা কি জানি?"
+          },
+          {
+            "en": "The verse also turns pursuit upside down. Pharaoh set out to overtake, and in the same sentence he was overtaken. As-Sa'di's phrase fits the whole scene: Allah prevails over His affair. Power that could empty the cities and fill the roads behind a fleeing people had no reach at all over the water it walked into. For anyone who has felt the wrong closing in from behind, with no way forward, the verse keeps the account open: the chase and its ending are only a few words apart, and the ending is not the pursuer's to write.",
+            "bn": "আয়াতটি ধাওয়ার হিসাবও উল্টে দেয়। ফেরাউন বেরিয়েছিল ধরে ফেলতে, আর একই বাক্যে সে নিজেই ধরা পড়ল। সা'দীর কথাটা পুরো দৃশ্যের সঙ্গে মিলে যায়: আল্লাহ তাঁর কাজে সর্বদা বিজয়ী। যে ক্ষমতা শহরগুলো খালি করে পালিয়ে যাওয়া মানুষের পেছনের পথ ভরে দিতে পারে, যে পানিতে সে নিজে নামল তার উপর তার কোনো জোরই চলল না। পেছন থেকে অন্যায় ঘনিয়ে আসছে আর সামনে পথ নেই, এমন অনুভূতি যার হয়েছে, তার জন্য আয়াতটি হিসাবটা খোলা রাখে। ধাওয়া আর তার পরিণতির মাঝে মাত্র কয়েকটা শব্দ। আর সেই পরিণতি লেখার ক্ষমতা ধাওয়াকারীর হাতে নেই।"
+          },
+          {
+            "en": "Last, the open clause itself. Ibn Kathir and al-Qurtubi hear in it a matter too famous to need telling; al-Muyassar hears in it what only Allah fully knows. A reader can take from both a habit of reverence. There are things the Qur'an chooses not to paint, and its restraint is itself a teaching. Rather than filling that silence with detail borrowed from elsewhere, let it do its work: the sea came back, the pursuit was over, and what covered them is left with Allah, who alone knows its whole measure.",
+            "bn": "শেষে খোলা বাক্যটার কথা। ইবন কাসীর আর কুরতুবী এতে শোনেন এমন ব্যাপার, যা এত বিখ্যাত যে বলার দরকার নেই। মুয়াসসার এতে শোনে এমন ব্যাপার, যার পুরোটা শুধু আল্লাহ জানেন। দুটো থেকেই পাঠক একটা অভ্যাস নিতে পারেন: ভক্তিভরা সমীহ। কিছু জিনিসের ছবি কুরআন ইচ্ছা করেই আঁকে না, আর এই সংযমও এক শিক্ষা। অন্য কোথাও থেকে ধার করা বিবরণ দিয়ে সেই নীরবতা ভরিয়ে না দিয়ে তাকে কাজ করতে দিন। সমুদ্র ফিরে এল, ধাওয়া শেষ হলো। আর যা তাদের ঢেকে নিল, তা রইল আল্লাহর কাছে, যিনি একাই তার পুরো মাপ জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "20:80": {
     "sections": [
       {

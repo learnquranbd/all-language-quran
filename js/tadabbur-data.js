@@ -48253,6 +48253,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not mistake a large, moving show for reality. Let falsehood display itself, hold to what Allah has said, and remember that what only seems alive cannot last.",
     "lessonBn": "বড় আর চলমান কোনো প্রদর্শনীকে বাস্তব ভেবে ভুল করবেন না। বাতিলকে নিজেকে মেলে ধরতে দিন, আল্লাহর কথা আঁকড়ে থাকুন, আর মনে রাখুন, যা শুধু জীবন্ত বলে মনে হয় তা টেকে না।"
+  },
+  "20:78": {
+    "reflectionEn": "Pharaoh set out after a people he thought were trapped, the sea ahead of them and his army behind. He followed them down the dry road, and the water came back over him. The verse does not describe the drowning. It says only that there covered them from the sea what covered them, and leaves the rest to the reader's awe. The man who chased was the man overtaken, and the troops who followed him went where he went. This is told as Allah's judgment on that army, not as a warrant against anyone alive today. It is a mirror for me. Whom am I following, and down which road? And when I feel like the pursuer, what might already be closing over me?",
+    "reflectionBn": "ফেরাউন যাদের পিছু নিল, ভেবেছিল তারা ফাঁদে পড়ে গেছে: সামনে সমুদ্র, পেছনে তার বাহিনী। শুকনো পথ ধরে সে তাদের পেছনে নামল, আর পানি ফিরে এসে তাকেই ঢেকে দিল। ডুবে যাওয়ার কোনো বিবরণ আয়াতটি দেয় না। শুধু বলে, সমুদ্র থেকে তাদের ঢেকে নিল যা ঢেকে নেওয়ার ছিল। বাকিটা পাঠকের ভয় আর বিস্ময়ের হাতে ছেড়ে দেয়। যে ধাওয়া করছিল, ধরা পড়ল সে-ই। আর যে সৈন্যরা তার পেছনে ছিল, তারাও গেল সেখানেই, যেখানে সে গেল। এ হলো সেই বাহিনীর উপর আল্লাহর ফয়সালার বিবরণ। আজকের কোনো মানুষের বিরুদ্ধে এটা কোনো ছাড়পত্র নয়। এ বরং আমার জন্য এক আয়না। আমি কার পেছনে চলছি, কোন পথে? আর যখন নিজেকে ধাওয়াকারী মনে হয়, তখন কী জিনিস হয়তো চুপচাপ আমার উপর ঘনিয়ে আসছে?",
+    "pointsEn": [
+      "Whom do I follow so closely that I would walk after them into a place I do not understand?",
+      "Where am I chasing something with all my strength, sure that I am the one in control?",
+      "When the Qur'an leaves a thing undescribed, do I let that silence work on me, or hurry past it?",
+      "Have I ever read of a wrongdoer's ruin with satisfaction rather than with fear for my own soul?",
+      "Who walks behind me, and where am I leading them?"
+    ],
+    "pointsBn": [
+      "কার এত কাছাকাছি পেছনে চলি যে, না বুঝেও তার পিছু পিছু যেকোনো জায়গায় নেমে যেতে পারি?",
+      "কোথায় আমি সমস্ত শক্তি দিয়ে কোনো কিছুর পেছনে ছুটছি, এই ভেবে যে নিয়ন্ত্রণ আমার হাতেই?",
+      "কুরআন যখন কোনো কিছুর বিবরণ না দিয়ে চুপ থাকে, সেই নীরবতাকে কি মনের উপর কাজ করতে দিই, নাকি তাড়াহুড়ো করে পার হয়ে যাই?",
+      "কোনো জালিমের ধ্বংসের কথা পড়ে কি কখনো খুশি হয়েছি, নিজের পরিণাম নিয়ে ভয় না পেয়ে?",
+      "আমার পেছনে কারা হাঁটছে, আর আমি তাদের কোন দিকে নিয়ে যাচ্ছি?"
+    ],
+    "lessonEn": "Choose with care whom you follow, for followers go where their leader goes, and never mistake the power to pursue for safety from what Allah decrees.",
+    "lessonBn": "কার পেছনে চলবেন তা ভেবেচিন্তে বাছুন, কারণ অনুসারীরা সেখানেই যায় যেখানে নেতা যায়। আর ধাওয়া করার শক্তিকে কখনো আল্লাহর ফয়সালা থেকে নিরাপত্তা ভাববেন না।"
   }
 };
 
