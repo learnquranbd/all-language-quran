@@ -2395,6 +2395,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:33-34": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Day He Named Again",
+          "bn": "আগের দিনটিরই নতুন নাম"
+        },
+        "p": [
+          {
+            "en": "Yawma tuwalluna mudbirin: the Day you turn your backs, fleeing. The sentence does not begin afresh. The believing man of Fir'awn's household has just told his people, in 40:32, that he fears for them the Day of Calling, and al-Qurtubi reads the yawm that opens 40:33 as a substitute (badal) for that Day, so the new verse describes the same Day. As-Sa'di catches the tone: the man frightened them with that terrible Day, and grieved for them that they would meet it still holding to their idolatry.",
+            "bn": "ইয়াওমা তুওয়াল্লূনা মুদবিরীন: যেদিন তোমরা পিঠ ফিরিয়ে পালাবে। বাক্যটা নতুন করে শুরু হয়নি। ফিরআউনের পরিবারের সেই মুমিন ব্যক্তি এর ঠিক আগে, ৪০:৩২ আয়াতে, বলেছেন যে তিনি তাদের জন্য ইয়াওমুত তানাদ, অর্থাৎ ডাকাডাকির দিনের ভয় করেন। কুরতুবী ৪০:৩৩-এর শুরুর 'ইয়াওম' শব্দটিকে সেই দিনেরই বদল (স্থলাভিষিক্ত শব্দ) হিসেবে পড়েন। ফলে নতুন আয়াত সেই দিনেরই ছবি আঁকে। সা'দী কথার সুরটা ধরিয়ে দেন। লোকটি তাদের সেই ভয়ংকর দিনের ভয় দেখালেন, আর তাদের জন্য ব্যথিত হলেন, কারণ শিরক আঁকড়ে ধরেই তারা সে দিনের মুখোমুখি হতে চলেছে।"
+          },
+          {
+            "en": "Who is speaking? Al-Qurtubi gives two views on 40:33: Musa (AS), or the believing man of Fir'awn's people, and he calls the second the more apparent. On 40:34 he reports the same pair with 'it is said', adding that if the believing man is the speaker, he is completing his admonition by reminding them of their old defiance of the prophets. He goes no further, and neither does this article. The earlier steps of the plea, the day of the companies and the way of Nuh's people, belong to 40:30 and 40:31.",
+            "bn": "কথাটা কার মুখে? ৪০:৩৩ আয়াত নিয়ে কুরতুবী দুটি মত দেন: বক্তা মূসা (আঃ), অথবা ফিরআউনের লোকদের সেই মুমিন ব্যক্তি। দ্বিতীয় মতটিকেই তিনি বেশি স্পষ্ট বলেন। ৪০:৩৪ আয়াতেও তিনি 'বলা হয়' দিয়ে একই দুই মত আনেন। সঙ্গে যোগ করেন, বক্তা মুমিন ব্যক্তি হলে নবীদের বিরুদ্ধে তাদের পুরোনো ঔদ্ধত্যের কথা মনে করিয়ে তিনি নিজের উপদেশ শেষ করছেন। কুরতুবী এর বেশি এগোননি, এ লেখাও এগোবে না। উপদেশের আগের ধাপগুলো, দলগুলোর দিন আর নূহের কওমের ধারা, ৪০:৩০ ও ৪০:৩১ আয়াতের আলোচনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Backs Turned, but Toward What",
+          "bn": "পিঠ ফেরানো, কিন্তু কোন দিকে"
+        },
+        "p": [
+          {
+            "en": "What does the turning look like? At-Tabari sets out two answers. The first follows a report he ascribes to the Prophet ﷺ and had cited earlier: on that reading they turn and flee across the earth, in dread of Allah's punishment, once they see Jahannam. The second follows Qatada's account of the Day of Calling: they turn away from the place of reckoning towards Jahannam. Qatada's own words on this verse, in at-Tabari's chain, are brief: being taken off to the Fire.",
+            "bn": "পিঠ ফেরানোর চেহারাটা কেমন? তাবারী দুটি উত্তর সাজান। প্রথমটি এমন এক বর্ণনার উপর দাঁড়ানো, যা তিনি নবী ﷺ-এর বলে উল্লেখ করেন এবং আগেই এনেছেন। সে অনুযায়ী জাহান্নাম চোখে দেখার পর আল্লাহর শাস্তির ভয়ে তারা পৃথিবীময় দিগ্বিদিক পালাবে। দ্বিতীয়টি ডাকাডাকির দিন সম্পর্কে কাতাদার ব্যাখ্যা অনুসারে: তারা হিসাবের জায়গা থেকে মুখ ফিরিয়ে জাহান্নামের দিকে যাবে। এ আয়াতে তাবারীর সনদে কাতাদার নিজের কথা খুব ছোট: তোমাদের নিয়ে যাওয়া হচ্ছে আগুনের দিকে।"
+          },
+          {
+            "en": "At-Tabari then weighs them. The sounder of the two, he says, is the one narrated from the Prophet ﷺ, though Qatada's is not far from the truth. A group of interpreters held it, he adds, and under that heading he cites Mujahid: fleeing, unable to escape. Al-Baghawi gives Qatada's picture in his own voice, turned from the place of reckoning to the Fire, and then quotes Mujahid separately. As-Sa'di's gloss runs with Qatada too: you have already been taken off to the Fire.",
+            "bn": "এরপর তাবারী দুটিকে ওজন করেন। তাঁর মতে বেশি সঠিক সেটি, যা নবী ﷺ থেকে বর্ণিত। তবে কাতাদার কথাও সত্য থেকে দূরে নয়। তিনি যোগ করেন, মুফাসসিরদের একটি দল এ মত পোষণ করেছেন, আর সে শিরোনামের নিচে মুজাহিদের কথা আনেন: পালাবে, কিন্তু পার পাবে না। বাগাভী কাতাদার ছবিটাই নিজের ভাষায় দেন: হিসাবের জায়গা থেকে আগুনের দিকে ফিরিয়ে নেওয়া। তারপর আলাদা করে মুজাহিদের কথা উদ্ধৃত করেন। সা'দীর ব্যাখ্যাও কাতাদার পথে: তোমাদের তো আগুনের দিকে নিয়ে যাওয়াই হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir and the Muyassar keep to the plain sense: going off, running away. Ibn Kathir sets beside it 75:11 and 75:12, No! There is no refuge; to your Lord, that Day, is the place of settlement, and then reads the next clause through it: for this reason He said, you will have no protector from Allah. Ma'arif al-Qur'an, drawing on Thanawi's Bayan al-Qur'an, gives the reckoning-to-Fire picture with reference to al-Baghawi. Of the commentators fetched, only at-Tabari ranks the readings.",
+            "bn": "ইবন কাসীর আর মুয়াসসার সরল অর্থেই থাকেন: চলে যাওয়া, পালিয়ে যাওয়া। ইবন কাসীর এর পাশে রাখেন ৭৫:১১ ও ৭৫:১২ আয়াত: কখনো না, কোনো আশ্রয় নেই; সেদিন ঠাঁই তোমার রবেরই কাছে। তারপর সে আলোয় পরের বাক্যটি পড়েন: এ কারণেই আল্লাহ বলেছেন, আল্লাহর হাত থেকে তোমাদের রক্ষা করার কেউ থাকবে না। মাআরিফুল কুরআন থানভীর বায়ানুল কুরআনের সূত্রে বাগাভীর বরাত দিয়ে হিসাবের জায়গা থেকে আগুনের দিকে যাওয়ার ছবিটিই দেয়। যে তাফসীরগুলো দেখা হয়েছে, তার মধ্যে কেবল তাবারীই মতগুলোর মধ্যে একটিকে এগিয়ে রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Running When the Horn Sounds",
+          "bn": "শিঙ্গার ফুঁকে দিশেহারা দৌড়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an records a further view from some commentators: the scene belongs to this world, at the first blowing of the Horn, when the earth splits open and people run this way and that, only to find angels at every outlet and no way of escape. On this view the Day of Calling in 40:32 is that same moment, with cries coming from every side.",
+            "bn": "মাআরিফুল কুরআন কিছু মুফাসসিরের আরেকটি মত উল্লেখ করে। তাঁদের মতে দৃশ্যটি এই দুনিয়ারই, শিঙ্গায় প্রথম ফুঁ দেওয়ার সময়ের। তখন মাটি ফেটে যাবে, মানুষ এদিক-ওদিক ছুটবে, কিন্তু প্রতিটি পথের মুখে থাকবেন ফেরেশতারা, পালানোর কোনো উপায় থাকবে না। এ মত অনুযায়ী ৪০:৩২ আয়াতের ডাকাডাকির দিনও সেই মুহূর্ত, যখন চারদিক থেকে চিৎকার উঠবে।"
+          },
+          {
+            "en": "The verse names the day at-tanad, the Day of Calling, in 40:32. Ma'arif also mentions a long hadith on the blowings of the Horn, which Tafsir Mazhari relays from Abu Hurayra with reference to Ibn Jarir, the Musnad of Abu Ya'la, al-Bayhaqi and 'Abd ibn Humayd. Ibn Jarir is at-Tabari himself, and this is the report behind the reading he preferred.",
+            "bn": "আয়াত ৪০:৩২-এ দিনটির নাম আত-তানাদ, অর্থাৎ ডাকাডাকির দিন। মাআরিফ শিঙ্গার ফুঁক নিয়ে একটি দীর্ঘ হাদীসের কথাও বলে। তাফসীরে মাযহারী সেটি আবূ হুরায়রা (রাঃ) থেকে এনেছে, বরাত দিয়েছে ইবন জারীর, মুসনাদে আবূ ইয়া'লা, বায়হাকী ও আবদ ইবন হুমাইদের। ইবন জারীর মানে তাবারী নিজেই, আর তাঁর পছন্দের ব্যাখ্যাটি এ বর্ণনার উপরই দাঁড়ানো।"
+          },
+          {
+            "en": "Neither Ma'arif nor at-Tabari, in the texts fetched for these verses, records a grading for it, so its wording is not quoted here and nothing is built on it. Beyond it, no tafsir fetched attaches a sound hadith to 40:33 or 40:34, and none names an occasion of revelation for them. The verses are read where they stand, inside the believing man's plea.",
+            "bn": "এ বিষয়ে যে লেখাগুলো আনা হয়েছে, তাতে মাআরিফ বা তাবারী কেউই এ হাদীসের মান উল্লেখ করেননি। তাই এর শব্দ এখানে উদ্ধৃত করা হলো না, এর উপর কিছু দাঁড় করানোও হলো না। এর বাইরে দেখা কোনো তাফসীর ৪০:৩৩ বা ৪০:৩৪ আয়াতের সঙ্গে কোনো সহীহ হাদীস জোড়েনি, নাযিলের কোনো উপলক্ষও বলেনি। আয়াত দুটি তাই নিজের জায়গাতেই পড়া হচ্ছে, মুমিন ব্যক্তির উপদেশের ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Strength Nor Helper",
+          "bn": "নিজের শক্তিও নেই, সাহায্যকারীও নেই"
+        },
+        "p": [
+          {
+            "en": "Ma lakum mina llahi min 'asim: you will have no protector from Allah. At-Tabari glosses it as nobody to hold you back from Allah and no helper to help you, and he cites Qatada: no helper. Ibn Kathir: nothing to keep Allah's might and His punishment from you. Al-Baghawi: none to protect you from His punishment. The Muyassar joins at-Tabari's pair, a preventer and a helper, in a single line. Every gloss names what will be missing, and none of them leaves any shelter standing.",
+            "bn": "মা লাকুম মিনাল্লাহি মিন আসিম: আল্লাহর হাত থেকে তোমাদের রক্ষা করার কেউ থাকবে না। তাবারীর ব্যাখ্যা: আল্লাহর কাছ থেকে তোমাদের আগলে রাখার কেউ নেই, সাহায্য করার মতো সাহায্যকারীও নেই। কাতাদা থেকে তিনি আনেন: কোনো সাহায্যকারী নেই। ইবন কাসীর বলেন, আল্লাহর পাকড়াও আর শাস্তি তোমাদের থেকে ঠেকিয়ে রাখার কিছু নেই। বাগাভী বলেন, তাঁর শাস্তি থেকে তোমাদের বাঁচানোর কেউ নেই। মুয়াসসার তাবারীর জোড়া শব্দ, বাধাদানকারী আর সাহায্যকারী, এক লাইনে এনেছে। প্রতিটি ব্যাখ্যাই বলে কী থাকবে না। আর কোনো ব্যাখ্যাই কোনো আশ্রয় অবশিষ্ট রাখে না।"
+          },
+          {
+            "en": "As-Sa'di divides the missing protection into two: no strength in yourselves to push Allah's punishment away, and no helper besides Him to stand for you. He sets beside it 86:9 and 86:10, the Day when secrets are laid bare and a person has neither strength nor helper. Those are the two shelters people lean on in this world, their own power and their allies. Fir'awn's people had both in plenty, as the believing man himself had granted in 40:29: sovereignty is yours today, dominant in the land.",
+            "bn": "সা'দী না-থাকা সুরক্ষাটাকে দুই ভাগে দেখান। নিজেদের ভেতরে এমন শক্তি থাকবে না, যা দিয়ে আল্লাহর শাস্তি ঠেকানো যায়। আর তাঁকে ছাড়া এমন কোনো সাহায্যকারীও থাকবে না, যে পাশে দাঁড়াবে। এর পাশে তিনি রাখেন ৮৬:৯ ও ৮৬:১০ আয়াত: যেদিন গোপন সব কিছু প্রকাশ পাবে, সেদিন মানুষের না থাকবে কোনো শক্তি, না কোনো সাহায্যকারী। দুনিয়াতে মানুষ এ দুটির উপরই ভর দেয়: নিজের ক্ষমতা আর মিত্রদের উপর। ফিরআউনের লোকদের দুটোই ছিল প্রচুর। মুমিন ব্যক্তি নিজেই ৪০:২৯ আয়াতে তা মেনে নিয়েছিলেন: আজ রাজত্ব তোমাদের, দেশে তোমরাই প্রবল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Yusuf Came to Them",
+          "bn": "কোন ইউসুফ এসেছিলেন"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad ja'akum Yusufu min qablu bil-bayyinat: and Yusuf came to you before, with clear proofs. The commentators identify him as Yusuf (AS) son of Ya'qub, sent before Musa (AS). At-Tabari says so and cites as-Suddi: before Musa. Ibn Kathir, al-Baghawi, as-Sa'di and the Muyassar agree. Ibn Kathir adds that the address is to the people of Egypt, where Yusuf (AS) was the 'Aziz and also a messenger, calling his nation, the Copts, to Allah.",
+            "bn": "ওয়া লাকাদ জাআকুম ইউসুফু মিন কাবলু বিল বায়্যিনাত: এর আগে ইউসুফ সুস্পষ্ট প্রমাণ নিয়ে তোমাদের কাছে এসেছিলেন। মুফাসসিররা তাঁকে ইয়াকুব (আঃ)-এর পুত্র ইউসুফ (আঃ) বলে চিহ্নিত করেন, যাঁকে মূসা (আঃ)-এর আগে পাঠানো হয়েছিল। তাবারী তা-ই বলেন এবং সুদ্দী থেকে আনেন: মূসার আগে। ইবন কাসীর, বাগাভী, সা'দী ও মুয়াসসারও একই কথা বলেন। ইবন কাসীর যোগ করেন, এখানে সম্বোধন মিসরবাসীদের প্রতি। ইউসুফ (আঃ) সেখানে ছিলেন আযীয, আবার রাসূলও। নিজের জাতি কিবতীদের তিনি আল্লাহর দিকে ডাকতেন।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same identification, then sets four further reports beside it. Ibn Jurayj: it is Yusuf son of Ya'qub, whom Allah sent as a messenger to the Copts after the king died, before Musa, and his clear proofs were the dream. Ibn 'Abbas: it is Yusuf son of Ifra'im son of Yusuf son of Ya'qub, who stayed among them as a prophet for twenty years. An-Naqqash relays from ad-Dahhak that Allah sent them a messenger from the jinn named Yusuf. That report is recorded here, not adopted.",
+            "bn": "কুরতুবীও একই পরিচয় দেন, তারপর পাশে আরও চারটি বর্ণনা রাখেন। ইবন জুরাইজ বলেন, তিনি ইয়াকুবের পুত্র ইউসুফ। রাজা মারা যাওয়ার পর, মূসার আগে, আল্লাহ তাঁকে কিবতীদের কাছে রাসূল করে পাঠান, আর তাঁর সুস্পষ্ট প্রমাণ ছিল সেই স্বপ্ন। ইবন আব্বাস (রাঃ) বলেন, তিনি ইউসুফ ইবন ইফরাঈম ইবন ইউসুফ ইবন ইয়াকুব, যিনি নবী হিসেবে তাদের মধ্যে বিশ বছর ছিলেন। নাক্কাশ দাহহাক থেকে বর্ণনা করেন, আল্লাহ তাদের কাছে জিনদের মধ্য থেকে ইউসুফ নামের এক রাসূল পাঠিয়েছিলেন। বর্ণনাটি এখানে শুধু উল্লেখ করা হলো, গ্রহণ করা হলো না।"
+          },
+          {
+            "en": "The fourth concerns the king. Wahb ibn Munabbih held that the Fir'awn of Musa was the Fir'awn of Yusuf, granted a long life; others, al-Qurtubi notes, say he was another man. An-Nahhas replies that nothing in the verse shows it was the same ruler: a prophet who brings clear proofs brings them to those with him and to those after him alike, and all of them owe him belief. Al-Qurtubi, for his part, takes the 'you' who stayed in doubt to mean their forebears.",
+            "bn": "চতুর্থ বর্ণনাটি রাজাকে নিয়ে। ওয়াহব ইবন মুনাব্বিহের মতে মূসার ফিরআউন আর ইউসুফের ফিরআউন একই ব্যক্তি, যে দীর্ঘ আয়ু পেয়েছিল। কুরতুবী জানান, অন্যরা বলেন সে ছিল ভিন্ন লোক। নাহহাস জবাব দেন, আয়াতে এমন কিছু নেই যা দেখায় যে শাসক একই। কারণ কোনো নবী সুস্পষ্ট প্রমাণ নিয়ে এলে তা যেমন তাঁর সমকালীনদের কাছে আসে, তেমনি পরের লোকদের কাছেও। তাই তাঁকে সত্য বলে মানা সবারই কর্তব্য। কুরতুবী নিজে সন্দেহে থাকা 'তোমরা' বলতে তাদের পূর্বপুরুষদের বোঝান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clear Proofs, Unending Doubt",
+          "bn": "সুস্পষ্ট প্রমাণ, অশেষ সন্দেহ"
+        },
+        "p": [
+          {
+            "en": "What were the clear proofs? Al-Baghawi names Yusuf's words to his fellow prisoners in 12:39: are separate lords better, or Allah, the One, the Prevailing? Al-Qurtubi points to the same words, and Ibn Jurayj, as he relays him, names the dream. At-Tabari keeps it general: the plain arguments of Allah. As-Sa'di and the Muyassar speak of signs showing that Yusuf (AS) was truthful, and both add that he commanded them to worship their Lord alone, with no partner.",
+            "bn": "সুস্পষ্ট প্রমাণগুলো কী ছিল? বাগাভী ইউসুফ (আঃ)-এর সেই কথা দেখান, যা তিনি কারাগারের সঙ্গীদের বলেছিলেন, ১২:৩৯ আয়াতে: ভিন্ন ভিন্ন বহু রব ভালো, নাকি একমাত্র, মহাপরাক্রমশালী আল্লাহ? কুরতুবীও এ কথার দিকেই ইঙ্গিত করেন। আর তাঁর বর্ণনায় ইবন জুরাইজ বলেন, প্রমাণ ছিল সেই স্বপ্ন। তাবারী কথাটা সাধারণ রাখেন: আল্লাহর সুস্পষ্ট যুক্তি-প্রমাণ। সা'দী ও মুয়াসসার বলেন, এগুলো ছিল তাঁর সত্যবাদিতার নিদর্শন। দুজনেই যোগ করেন, তিনি তাদের নির্দেশ দিয়েছিলেন শরীকহীনভাবে কেবল নিজেদের রবের ইবাদত করতে।"
+          },
+          {
+            "en": "Fa-ma ziltum fi shakkin mimma ja'akum bih: you never ceased to doubt what he brought you. At-Tabari: you went on uncertain about what Yusuf brought from your Lord, your hearts never sure of its truth. Al-Baghawi relays from Ibn 'Abbas what the doubt concerned: the worship of Allah alone, with no partner. As-Sa'di and the Muyassar mark a sequence. The doubt held all through his lifetime, and when he died it grew, and their idolatry grew with it.",
+            "bn": "ফামা যিলতুম ফী শাক্কিম মিম্মা জাআকুম বিহী: তিনি যা এনেছিলেন, তা নিয়ে তোমাদের সন্দেহ কখনো কাটেনি। তাবারী বলেন, তোমাদের রবের কাছ থেকে ইউসুফ যা এনেছিলেন, তা নিয়ে তোমরা দোটানায়ই রয়ে গেলে, তার সত্যতায় তোমাদের অন্তর কখনো নিশ্চিত হয়নি। বাগাভী ইবন আব্বাস (রাঃ) থেকে জানান, সন্দেহটা ছিল কিসে: শরীকহীনভাবে কেবল আল্লাহর ইবাদতে। সা'দী ও মুয়াসসার একটা ক্রম দেখান। তাঁর জীবদ্দশা জুড়ে সন্দেহ টিকে ছিল। তিনি মারা গেলে সন্দেহ আরও বাড়ল, আর তার সঙ্গে বাড়ল শিরকও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When He Died, a Verdict",
+          "bn": "তাঁর মৃত্যুর পর এক রায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir adds a pointed remark: in his day they did obey Yusuf (AS), but only for his ministerial office and worldly standing, not in the worship he called them to. Hatta idha halaka: until, when he died. At-Tabari and al-Baghawi both gloss halaka simply as died. Qultum lan yab'atha llahu min ba'dihi rasula: you said, Allah will never send a messenger after him. Ibn Kathir reads this as despair voiced as wishful hope, and ties it to their disbelief and denial.",
+            "bn": "ইবন কাসীর একটি তীক্ষ্ণ কথা যোগ করেন। ইউসুফ (আঃ)-এর সময়ে তারা তাঁর আনুগত্য করত ঠিকই, তবে শুধু তাঁর মন্ত্রিত্ব আর দুনিয়াবি মর্যাদার কারণে, তিনি যে ইবাদতের দিকে ডাকতেন তাতে নয়। হাত্তা ইযা হালাকা: অবশেষে যখন তিনি মারা গেলেন। তাবারী ও বাগাভী দুজনেই হালাকার অর্থ করেন সোজা মৃত্যু। কুলতুম লাই ইয়াবআসাল্লাহু মিম বা'দিহী রাসূলা: তোমরা বললে, তাঁর পরে আল্লাহ আর কোনো রাসূল পাঠাবেন না। ইবন কাসীরের মতে এ ছিল হতাশা, যা মুখে এল আশার সুরে। এর কারণ হিসেবে তিনি দেখান তাদের কুফর আর অস্বীকার।"
+          },
+          {
+            "en": "Al-Baghawi reads a settled stance: you stayed on your disbelief and supposed that Allah would not renew His proof against you. As-Sa'di is sharper. This was their false thought, he says, unworthy of Allah, who does not leave His creation untended, without command or prohibition, but sends them His messengers. Al-Qurtubi glosses the messenger they ruled out as anyone claiming the message. The doubt that never settled while Yusuf (AS) lived became, after him, a door shut in advance.",
+            "bn": "বাগাভী এতে দেখেন এক স্থির অবস্থান: তোমরা কুফরেই অটল রইলে আর ধরে নিলে যে আল্লাহ তোমাদের সামনে আর নতুন করে প্রমাণ দাঁড় করাবেন না। সা'দী আরও কড়া। তাঁর মতে এ ছিল তাদের বাতিল ধারণা, যা আল্লাহর শানে মানায় না। কারণ আল্লাহ তাঁর সৃষ্টিকে আদেশ-নিষেধহীন অবস্থায় অযত্নে ফেলে রাখেন না, বরং তাদের কাছে রাসূল পাঠান। কুরতুবী এখানে রাসূলের ব্যাখ্যা করেন: রিসালাতের দাবিদার যে কেউ। ইউসুফ (আঃ)-এর জীবদ্দশায় যে সন্দেহ কখনো মেটেনি, তাঁর পরে সেটাই হয়ে উঠল আগেভাগে বন্ধ করে দেওয়া এক দরজা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Transgressor Who Keeps Doubting",
+          "bn": "সীমালঙ্ঘনকারী, সন্দেহে অটল"
+        },
+        "p": [
+          {
+            "en": "Kadhalika yudillu llahu man huwa musrifun murtab: thus Allah leaves astray whoever is a transgressor and a doubter. Al-Baghawi glosses musrif as an idolater and murtab as a doubter. At-Tabari: whoever disbelieves in Him and doubts the truth of what His messengers report, and such a person Allah turns away from reaching the truth. Al-Qurtubi and the Muyassar make it doubt about Allah's oneness. As-Sa'di says this was their own true description, which they had unjustly pinned on Musa (AS); compare the wording of 40:28.",
+            "bn": "কাযালিকা ইউদিল্লুল্লাহু মান হুয়া মুসরিফুম মুরতাব: যে সীমালঙ্ঘনকারী আর সন্দেহবাদী, আল্লাহ তাকে এভাবেই পথভ্রষ্ট করেন। বাগাভী মুসরিফের অর্থ করেন মুশরিক, আর মুরতাবের অর্থ সন্দেহকারী। তাবারীর মতে, যে আল্লাহকে অস্বীকার করে আর তাঁর রাসূলদের দেওয়া খবরের সত্যতায় সন্দেহ করে, আল্লাহ তাকে সত্যে পৌঁছানো থেকে ফিরিয়ে রাখেন। কুরতুবী ও মুয়াসসার সন্দেহটাকে বোঝেন আল্লাহর তাওহীদ নিয়ে সন্দেহ হিসেবে। সা'দী বলেন, এ ছিল তাদের নিজেদেরই আসল পরিচয়, যা তারা অন্যায়ভাবে মূসা (আঃ)-এর উপর চাপিয়েছিল। ৪০:২৮ আয়াতের শব্দগুলো মিলিয়ে দেখা যায়।"
+          },
+          {
+            "en": "How the leaving astray happens is worded differently, and the differences are kept. At-Tabari, on 40:33: Allah forsakes him and does not grant him success toward his right course. Al-Qurtubi: Allah creates misguidance in his heart. The abridged English Ibn Kathir: such is the state of whoever Allah sends astray because of his sinful actions and the doubts in his heart. As-Sa'di: guidance is in Allah's hand, and He withholds it, knowing the servant unfit for it, as requital for rejecting a truth he had come to know. He cites 61:5 and 6:110.",
+            "bn": "পথভ্রষ্ট করার ব্যাপারটা মুফাসসিররা ভিন্ন ভিন্ন ভাষায় বলেছেন, আর সে পার্থক্যগুলো এখানে রেখে দেওয়া হলো। ৪০:৩৩ আয়াতে তাবারী বলেন, আল্লাহ তাকে সাহায্য থেকে বঞ্চিত করেন, সঠিক পথের তাওফীক দেন না। কুরতুবী বলেন, আল্লাহ তার অন্তরে গোমরাহি সৃষ্টি করেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে আছে, আল্লাহ যাকে পথভ্রষ্ট করেন তার এ দশা হয় তার গুনাহর কাজ আর অন্তরের সন্দেহের কারণে। সা'দী বলেন, হিদায়াত আল্লাহর হাতে। বান্দাকে এর অযোগ্য জেনে তিনি তা আটকে রাখেন, জেনেবুঝে সত্য প্রত্যাখ্যান করার প্রতিফল হিসেবে। তিনি ৬১:৫ ও ৬:১১০ আয়াত উদ্ধৃত করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where a Long Doubt Leads",
+          "bn": "দীর্ঘ সন্দেহের শেষ ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "These verses describe what they describe: a warning spoken in Fir'awn's court, and a people's long doubt about Yusuf (AS) and about any messenger after him. They license nothing against any living person or community, and give no reader leave to brand a neighbour musrif or murtab. The commentators' words above are set side by side as theirs; no creedal position is taken here. Whoever the speaker, he was pleading with his hearers out of fear for them, and the verses are best heard in that voice.",
+            "bn": "আয়াত দুটি যা বলে, শুধু তা-ই বলে: ফিরআউনের দরবারে উচ্চারিত এক সতর্কবাণী, আর ইউসুফ (আঃ) ও তাঁর পরের যে কোনো রাসূল নিয়ে এক জাতির দীর্ঘ সন্দেহ। আজকের কোনো ব্যক্তি বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশীকে মুসরিফ বা মুরতাব বলে দাগিয়ে দেওয়ার অধিকারও কাউকে দেয় না। উপরে মুফাসসিরদের কথাগুলো তাঁদের কথা হিসেবেই পাশাপাশি রাখা হয়েছে, আকীদার কোনো পক্ষ এখানে নেওয়া হয়নি। বক্তা যিনিই হোন, শ্রোতাদের জন্য ভয় পেয়েই তিনি তাদের কাছে মিনতি করছিলেন। আয়াতগুলো সেই কণ্ঠেই সবচেয়ে ভালো শোনা যায়।"
+          },
+          {
+            "en": "Read as a mirror, they trace a quiet path. Doubt that is never brought to the evidence does not stay idle. It shapes what a person expects, until the expectation itself becomes a refusal: no messenger after him. The question left for the reader is which truth is being kept at a distance now, and what shelter would remain on the Day when, as 40:33 says, there is no protector from Allah.",
+            "bn": "আয়না হিসেবে পড়লে আয়াত দুটি একটা নীরব পথ দেখায়। যে সন্দেহকে কখনো প্রমাণের সামনে আনা হয় না, তা বসে থাকে না। মানুষ কী আশা করবে, সেটাই তা গড়ে দেয়। শেষে সেই প্রত্যাশাই হয়ে ওঠে প্রত্যাখ্যান: তাঁর পরে আর কোনো রাসূল নয়। পাঠকের জন্য প্রশ্ন তাই এই: কোন সত্যকে আমি এখন দূরে সরিয়ে রেখেছি? আর ৪০:৩৩ আয়াত যে দিনের কথা বলে, যেদিন আল্লাহর হাত থেকে রক্ষা করার কেউ নেই, সেদিন আমার কোন আশ্রয় অবশিষ্ট থাকবে?"
+          }
+        ]
+      }
+    ]
+  },
   "40:36": {
     "sections": [
       {

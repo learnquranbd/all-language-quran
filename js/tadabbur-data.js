@@ -52849,6 +52849,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Listen when the Qur'an is recited and let its clear signs reach you; this verse shows where rejecting them ends, as a warning to heed, not a label to hand out.",
     "lessonBn": "কুরআন তিলাওয়াত হলে মন দিয়ে শুনুন, তার স্পষ্ট নিদর্শনকে অন্তরে পৌঁছাতে দিন। সেগুলো অস্বীকারের পরিণাম এ আয়াত দেখায় সতর্ক হওয়ার জন্য, কারও গায়ে তকমা লাগানোর জন্য নয়।"
+  },
+  "40:33-34": {
+    "reflectionEn": "A believing man in Fir'awn's court warns his people of a Day when they will turn their backs and run, with nothing to shield them from Allah. Then he turns to their past. Yusuf (AS) came to you before with clear proofs, he says, and you never stopped doubting what he brought, until he died and you said: Allah will never send a messenger after him. The doubt outlived the man. It only changed its shape, from questioning the messenger who came to ruling out any who might come next. The verse names where that road ends: this is how Allah leaves astray whoever oversteps and keeps doubting. It asks me what truth I am holding at arm's length today, waiting for a certainty that may arrive too late.",
+    "reflectionBn": "ফিরআউনের দরবারে এক মুমিন ব্যক্তি নিজের লোকদের এমন এক দিনের ভয় দেখাচ্ছেন, যেদিন তারা পিঠ ফিরিয়ে পালাবে, অথচ আল্লাহর হাত থেকে বাঁচানোর কেউ থাকবে না। তারপর তিনি তাদের নিজেদের অতীত টেনে আনেন। ইউসুফ (আঃ) এর আগেও তোমাদের কাছে সুস্পষ্ট প্রমাণ নিয়ে এসেছিলেন। তিনি যা এনেছিলেন, তা নিয়ে তোমাদের সন্দেহ কখনো কাটেনি। তারপর তিনি মারা গেলে তোমরা বললে, আল্লাহ তাঁর পরে আর কোনো রাসূল পাঠাবেন না। মানুষটি চলে গেলেন, সন্দেহটা রয়ে গেল। বদলাল শুধু তার চেহারা: আগে প্রশ্ন ছিল যিনি এসেছেন তাঁকে নিয়ে, পরে রায় হলো আর কেউ আসবে না। এ পথ কোথায় গিয়ে থামে, আয়াত তাও বলে দেয়: যে সীমা ছাড়ায় আর সন্দেহে ডুবে থাকে, আল্লাহ তাকে এভাবেই পথহারা করেন। আমার কাছে তাই প্রশ্ন: কোন সত্যকে আমি আজ দূরে সরিয়ে রেখেছি, এমন নিশ্চয়তার অপেক্ষায় যা হয়তো বড় দেরিতে আসবে?",
+    "pointsEn": [
+      "What clear truth have I kept at arm's length for years, neither denying it outright nor living by it?",
+      "When someone who taught me good is gone, do I hold on to what they taught, or quietly let it lapse?",
+      "Is my doubt a question I am honestly trying to answer, or a habit that spares me from changing?",
+      "Do I respect some people for their position while paying no attention to the truth they bring?",
+      "If I stood on that Day with nothing to shield me, what would I wish I had settled now?"
+    ],
+    "pointsBn": [
+      "কোন সুস্পষ্ট সত্যকে আমি বছরের পর বছর দূরে সরিয়ে রেখেছি, সোজাসুজি অস্বীকারও করিনি, আবার সে অনুযায়ী চলিও না?",
+      "যে মানুষটি আমাকে ভালো কিছু শিখিয়েছিলেন, তিনি চলে যাওয়ার পর আমি কি সে শিক্ষা আঁকড়ে আছি, নাকি চুপচাপ ছেড়ে দিয়েছি?",
+      "আমার সন্দেহ কি এমন প্রশ্ন, যার উত্তর আমি সত্যিই খুঁজছি? নাকি এ এক অভ্যাস, যা আমাকে বদলানোর দায় থেকে রেহাই দেয়?",
+      "কাউকে কি আমি শুধু তার পদের জন্য সম্মান করি, অথচ সে যে সত্য নিয়ে আসে তার দিকে ফিরেও তাকাই না?",
+      "যেদিন আড়াল করার কেউ থাকবে না, সেদিন দাঁড়িয়ে আমি কোন বিষয়টা আজই মিটিয়ে রাখতে চাইতাম?"
+    ],
+    "lessonEn": "Settle your doubts about the truth while it is in front of you. Doubt nursed too long hardens into refusal, and on that Day nothing shields anyone from Allah.",
+    "lessonBn": "সত্য যখন সামনে আছে, তখনই সন্দেহের মীমাংসা করে নিন। দীর্ঘদিন লালন করা সন্দেহ একসময় অস্বীকারে জমাট বাঁধে, আর সেদিন আল্লাহর হাত থেকে কেউ কাউকে আড়াল করতে পারবে না।"
   }
 };
 
