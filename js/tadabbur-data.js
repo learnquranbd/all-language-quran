@@ -46037,6 +46037,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Everything in the heavens and the earth bows to Allah, even the shadows; let your own prostration be the willing kind, given gladly rather than drawn out of you.",
     "lessonBn": "আসমান ও যমীনের সবকিছু, এমনকি ছায়াও, আল্লাহর প্রতি নত হয়। আপনার সিজদা হোক স্বেচ্ছার সিজদা, যা খুশি মনে দেওয়া হয়, জোর করে আদায় করা নয়।"
+  },
+  "13:6": {
+    "reflectionEn": "They did not ask for rain, or ease, or a sign of mercy. They asked for the punishment, and they asked for it first: if this is the truth, rain stones down on us. The same verse that records their dare answers it twice. Before them, whole nations had already been turned into examples. And their Lord holds forgiveness for people even while they do wrong, though He is also severe in penalty. The delay they laughed at was not weakness; it was a door left open. I may never dare Allah aloud, yet I can still read His patience with me as proof that all is well. How am I using the time I have been given?",
+    "reflectionBn": "তারা বৃষ্টি চায়নি, স্বস্তি চায়নি, রহমতের কোনো নিদর্শনও চায়নি। তারা চেয়েছিল শাস্তি, আর সেটাই চেয়েছিল সবার আগে: এটাই যদি সত্য হয়, তবে আমাদের উপর আকাশ থেকে পাথর বর্ষণ করো। যে আয়াত তাদের এই স্পর্ধার কথা জানায়, সেই আয়াতই দুবার তার জবাব দেয়। তাদের আগে বহু জাতি শিক্ষণীয় দৃষ্টান্ত হয়ে গেছে। আর মানুষ জুলুম করতে থাকলেও তাদের রব মাগফিরাতের মালিক, আবার তিনি শাস্তিদানেও কঠোর। যে বিলম্ব নিয়ে তারা ঠাট্টা করত, তা দুর্বলতা ছিল না। ফিরে আসার দরজাটা খোলা রাখা হয়েছিল। আমি হয়তো মুখে কখনো আল্লাহকে এমন চ্যালেঞ্জ দেব না। তবু আমার প্রতি তাঁর ধৈর্যকে আমি ধরে নিতে পারি সব ঠিক আছে বলে। যে সময়টুকু আমাকে দেওয়া হয়েছে, তা আমি কীভাবে কাজে লাগাচ্ছি?",
+    "pointsEn": [
+      "Where have I taken the absence of any consequence as a sign that what I am doing must be acceptable?",
+      "Which examples, in history or in my own life, am I walking past without stopping to learn from them?",
+      "When I think of Allah's forgiveness, does it move me to turn back to Him now, or to put turning back off?",
+      "Do I keep hope and fear side by side, or has one of them quietly pushed the other out?",
+      "What would it look like this week to use the respite I have been given instead of spending it?"
+    ],
+    "pointsBn": [
+      "কোনো পরিণাম দেখা যাচ্ছে না বলে কোন কাজটাকে আমি ধরে নিয়েছি যে ওটা নিশ্চয়ই ঠিক আছে?",
+      "ইতিহাসে বা আমার নিজের জীবনে কোন দৃষ্টান্তগুলোর পাশ দিয়ে আমি থেমে শিক্ষা না নিয়েই চলে যাচ্ছি?",
+      "আল্লাহর মাগফিরাতের কথা ভাবলে তা কি আমাকে এখনই তাঁর দিকে ফেরায়, নাকি ফেরাটাকে আরও পিছিয়ে দিতে শেখায়?",
+      "আশা আর ভয় কি আমার ভেতরে পাশাপাশি আছে, নাকি একটা চুপিচুপি অন্যটাকে সরিয়ে দিয়েছে?",
+      "আমাকে যে অবকাশ দেওয়া হয়েছে, এ সপ্তাহে তা খরচ না করে কাজে লাগানো আমার বেলায় দেখতে কেমন হবে?"
+    ],
+    "lessonEn": "Read Allah's patience with you as an open door to return, not as proof that you are safe, and keep hope in His forgiveness beside fear of His penalty.",
+    "lessonBn": "আপনার প্রতি আল্লাহর ধৈর্যকে নিরাপদ থাকার প্রমাণ ভাববেন না, বরং ফিরে আসার খোলা দরজা ভাবুন। আর তাঁর মাগফিরাতের আশার পাশে তাঁর শাস্তির ভয়ও ধরে রাখুন।"
   }
 };
 

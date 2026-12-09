@@ -315,6 +315,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asking for the Blow First",
+          "bn": "আগে আঘাতটাই চাওয়া"
+        },
+        "p": [
+          {
+            "en": "The preceding verse, 13:5, reported the deniers' scoffing question: once we are dust, will we really be a new creation? This verse adds a second thing they said and did: wa-yasta'jilunaka bi-s-sayyi'ati qabla l-hasana, they urge you to hasten the evil before the good. Al-Baghawi defines isti'jal as seeking to bring a matter forward before its time has come. The verb carries the whole posture: not asking whether a warning is true, but demanding that it arrive now, as if its arrival were in their gift.",
+            "bn": "আগের আয়াত ১৩:৫ জানিয়েছিল, অস্বীকারকারীরা ঠাট্টার সুরে প্রশ্ন করত: মাটি হয়ে যাওয়ার পর আমরা কি সত্যিই নতুন সৃষ্টি হব? এ আয়াত তাদের আরেকটি কথা ও আচরণ যোগ করে: ওয়া ইয়াসতা'জিলূনাকা বিস-সাইয়্যিআতি কাবলাল হাসানাহ, তারা কল্যাণের আগে অকল্যাণ নিয়ে আসার জন্য তোমাকে তাড়া দেয়। বাগাভী ইসতি'জালের সংজ্ঞা দেন এভাবে: কোনো বিষয়ের সময় আসার আগেই তাকে এগিয়ে আনতে চাওয়া। পুরো মনোভাবটা এই ক্রিয়ার ভেতরেই আছে। সতর্কবাণী সত্য কি না, তারা সে প্রশ্ন করছে না। তারা দাবি করছে, ওটা এখনই আসুক, যেন আসা না-আসা তাদের হাতে।"
+          },
+          {
+            "en": "What are the evil and the good? At-Tabari answers that the idolaters of the Prophet's own people sought affliction and punishment before ease and well-being. Qatada, in a report at-Tabari gives, puts it more briefly: punishment before well-being. Al-Baghawi says the same plainly: the sayyi'a here is punishment and the hasana is well-being. Ibn Kathir glosses the evil simply as the punishment. The sayyi'a here is not a sin they committed but a calamity they requested.",
+            "bn": "অকল্যাণ আর কল্যাণ বলতে কী বোঝানো হয়েছে? তাবারীর জবাব: নবী ﷺ-এর নিজ কওমের মুশরিকরা স্বস্তি ও নিরাপত্তার আগে বিপদ আর শাস্তি চাইত। তাবারী কাতাদার যে বর্ণনা আনেন, তাতে কথাটা আরও ছোট: নিরাপত্তার আগে শাস্তি। বাগাভীও সোজাসুজি বলেন, এখানে সাইয়্যিআ মানে শাস্তি, আর হাসানা মানে নিরাপদ সুস্থ অবস্থা। ইবন কাসীর অকল্যাণের ব্যাখ্যা দেন শুধু শাস্তি বলে। তাহলে সাইয়্যিআ এখানে তাদের করা কোনো গুনাহ নয়, বরং তাদের নিজেদের চেয়ে নেওয়া বিপদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rain Stones Down on Us",
+          "bn": "আমাদের উপর পাথর বর্ষাও"
+        },
+        "p": [
+          {
+            "en": "Several commentators give the request its words from another surah. At-Tabari says they would say: O Allah, if this is the truth from You, rain stones down on us from the sky or bring us a painful punishment, the prayer recorded in 8:32. Qatada's report in at-Tabari names them as the idolaters of the Arabs and quotes the same verse. Al-Baghawi and as-Sa'di cite it too. Al-Qurtubi gives it more cautiously, under qila, it is said.",
+            "bn": "বেশ কয়েকজন তাফসীরকার এই দাবির ভাষা আনেন আরেক সূরা থেকে। তাবারী বলেন, তারা বলত: হে আল্লাহ, এটা যদি তোমার পক্ষ থেকে সত্য হয়, তবে আমাদের উপর আকাশ থেকে পাথর বর্ষণ করো, অথবা আমাদের উপর যন্ত্রণাদায়ক শাস্তি নিয়ে এসো। এই দোআ আছে ৮:৩২ আয়াতে। তাবারীর আনা কাতাদার বর্ণনায় তাদের পরিচয় আরবের মুশরিকরা, আর সেখানেও একই আয়াত উদ্ধৃত। বাগাভী আর সা'দীও এটি উল্লেখ করেন। কুরতুবী এটা আনেন আরও সাবধানে, 'কীলা', অর্থাৎ 'বলা হয়' দিয়ে।"
+          },
+          {
+            "en": "Why would anyone pray for their own ruin? The commentators read different motives into it. Al-Baghawi says the idolaters of Makka asked for punishment in place of well-being out of mockery. Ibn Kathir traces it to the depth of their denial, disbelief and stubbornness. As-Sa'di sees a reasoning error underneath: they had been warned and shown proofs, and they took Allah's forbearance with them, His not seizing them at once for their sins, as evidence that they were in the right.",
+            "bn": "নিজের সর্বনাশের জন্য কেউ দোআ করে কেন? তাফসীরকারেরা এর পেছনে ভিন্ন ভিন্ন কারণ দেখেন। বাগাভী বলেন, মক্কার মুশরিকরা ঠাট্টা করেই নিরাপত্তার বদলে শাস্তি চাইত। ইবন কাসীর এর মূল খোঁজেন তাদের অস্বীকার, কুফর আর একগুঁয়েমির তীব্রতায়। সা'দী এর নিচে একটা ভুল যুক্তি দেখতে পান। তাদের উপদেশ দেওয়া হয়েছিল, প্রমাণও দেখানো হয়েছিল। কিন্তু আল্লাহ তাদের প্রতি সহনশীল ছিলেন, গুনাহের জন্য সঙ্গে সঙ্গে পাকড়াও করেননি। এই সহনশীলতাকেই তারা ধরে নিল নিজেদের সত্যে থাকার প্রমাণ বলে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the dare as a sign that they took divine punishment to be very far off, or practically impossible, and answers from the verse itself: punishments have already struck peoples before them, so why treat this one as remote? Mockery, stubbornness, false inference, disbelief in the threat: the motives differ, but they meet in a single behaviour, treating a warning as a bluff to be called.",
+            "bn": "মাআরিফুল কুরআন এই স্পর্ধায় দেখে, আল্লাহর শাস্তিকে তারা ভাবত অনেক দূরের, কার্যত অসম্ভব ব্যাপার। জবাবও সে দেয় আয়াত থেকেই: তাদের আগের জাতিগুলোর উপর শাস্তি তো সত্যিই এসেছে, তাহলে এটাকে দূরের ভাবা কেন? ঠাট্টা, একগুঁয়েমি, ভুল সিদ্ধান্ত, হুমকিতে অবিশ্বাস: কারণগুলো ভিন্ন, কিন্তু সব মিলে যায় একই আচরণে। সতর্কবাণীকে ফাঁকা হুমকি ধরে নিয়ে তাকে পরীক্ষা করতে চাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ahead of Which Good",
+          "bn": "কোন কল্যাণের আগে"
+        },
+        "p": [
+          {
+            "en": "The commentators part ways on what the hasana is that the evil was asked to come ahead of. For at-Tabari, Qatada and al-Baghawi it is well-being, 'afiya: they wanted the blow before the safety. Al-Muyassar reads it differently: the deniers hasten the punishment that Allah has not hurried upon them, before the faith by which safety and good deeds are hoped for. Al-Qurtubi records this second reading too, with qila. On it, the good they skipped past was their own believing, which would have made the punishment unnecessary.",
+            "bn": "কোন হাসানার আগে অকল্যাণ চাওয়া হয়েছিল, এ নিয়ে তাফসীরকারদের পথ আলাদা হয়ে যায়। তাবারী, কাতাদা আর বাগাভীর মতে এটা 'আফিয়া, নিরাপদ সুস্থ অবস্থা। তারা নিরাপত্তার আগে আঘাত চেয়েছিল। মুয়াসসার পড়ে অন্যভাবে। অস্বীকারকারীরা সেই শাস্তির জন্য তাড়াহুড়া করে, যা আল্লাহ তাদের উপর তাড়াতাড়ি নামাননি, আর তা চায় ঈমানের আগে, যে ঈমানের মাধ্যমে নিরাপত্তা আর নেক আমলের আশা করা যায়। কুরতুবীও 'কীলা' দিয়ে এই দ্বিতীয় ব্যাখ্যাটি রাখেন। এ পাঠে তারা যে কল্যাণ ডিঙিয়ে গেল, তা ছিল তাদের নিজেদের ঈমান আনা, যা শাস্তিকেই অপ্রয়োজনীয় করে দিত।"
+          },
+          {
+            "en": "Both readings keep the contrast between what they demanded and what was on offer, and the verse does not force a choice. Al-Qurtubi's report from Qatada adds a remark: they sought punishment before well-being, and Allah has ruled that punishment for this community is deferred to the Day of Resurrection. On that view the dare asked for something already set at another time, much as al-Muyassar speaks of a punishment Allah has not hurried upon them.",
+            "bn": "দুই ব্যাখ্যাতেই বৈপরীত্যটা থেকে যায়: তারা যা দাবি করছিল, আর তাদের সামনে যা রাখা ছিল। আয়াত কোনো একটিকে বেছে নিতে বাধ্য করে না। কুরতুবীর আনা কাতাদার বর্ণনায় আরেকটি মন্তব্যও আছে: তারা নিরাপত্তার আগে শাস্তি চেয়েছিল, আর আল্লাহ ফায়সালা করে রেখেছেন যে এই উম্মতের শাস্তি কিয়ামত দিবস পর্যন্ত পিছিয়ে থাকবে। এ দৃষ্টিতে তাদের চ্যালেঞ্জ এমন জিনিস চাইছিল, যার সময় আগেই অন্যত্র ঠিক করা। মুয়াসসারও তো বলে, এ শাস্তি আল্লাহ তাদের উপর তাড়াতাড়ি নামাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Dare, Elsewhere",
+          "bn": "একই স্পর্ধা, অন্য সূরায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir does not treat the demand as a lone outburst; he gathers verses where the same people make it in other words. In 15:6 to 15:8 they call the Prophet ﷺ mad and ask why he brings no angels, and hear that angels descend only with the truth, and then there is no respite. In 29:53 and 29:54 they ask him to hasten the punishment; but for a term already named, it would have come. In 70:1 a questioner asks about a punishment bound to fall.",
+            "bn": "ইবন কাসীর এই দাবিকে একবারের উত্তেজনা হিসেবে দেখেন না। তিনি এমন কয়েকটি আয়াত একত্র করেন, যেখানে একই লোকেরা অন্য ভাষায় একই দাবি তোলে। ১৫:৬ থেকে ১৫:৮ আয়াতে তারা নবী ﷺ-কে পাগল বলে, জানতে চায় তিনি ফেরেশতা নিয়ে আসেন না কেন। জবাব আসে: ফেরেশতা নামে কেবল সত্যসহ, আর তখন আর অবকাশ থাকে না। ২৯:৫৩ ও ২৯:৫৪ আয়াতে তারা শাস্তি তাড়াতাড়ি আনতে বলে, আর তাদের জানানো হয়, আগে থেকে নির্ধারিত মেয়াদ না থাকলে তা এসেই যেত। ৭০:১ আয়াতে এক প্রশ্নকারী এমন শাস্তির কথা জিজ্ঞেস করে, যা আসবেই।"
+          },
+          {
+            "en": "Two more complete the list. In 38:16 they say: our Lord, hasten our share to us before the Day of Reckoning, which Ibn Kathir glosses as our reckoning and our punishment. And 42:18 sets the two kinds of people side by side: those who do not believe in the Hour seek to hasten it, while the believers fear it and know it is the truth. The same coming event breeds impatience in the denier and a sober fear in the believer.",
+            "bn": "তাঁর তালিকা পূর্ণ হয় আরও দুটি আয়াতে। ৩৮:১৬ আয়াতে তারা বলে: হে আমাদের রব, হিসাবের দিনের আগেই আমাদের প্রাপ্য আমাদের দিয়ে দাও। ইবন কাসীর এর ব্যাখ্যা দেন: আমাদের হিসাব আর আমাদের শাস্তি। আর ৪২:১৮ আয়াত দুই ধরনের মানুষকে পাশাপাশি দাঁড় করায়। যারা কিয়ামতে বিশ্বাস করে না, তারা তা তাড়াতাড়ি চায়। আর মুমিনরা তাকে ভয় করে এবং জানে তা সত্য। একই আসন্ন ঘটনা অস্বীকারকারীর মনে জাগায় অধৈর্য, আর বিশ্বাসীর মনে জাগায় সংযত ভয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Punishments That Became Lessons",
+          "bn": "শাস্তি যখন শিক্ষা হয়ে থাকে"
+        },
+        "p": [
+          {
+            "en": "The verse's first answer is wa-qad khalat min qablihimu l-mathulat: and exemplary punishments have already passed before them. At-Tabari defines al-mathulat as punishments that make an example of those they strike, and says the deniers knew what had befallen earlier nations that disobeyed their Lord and called their messengers liars. He lists them: a nation transformed into apes and another into swine, a nation destroyed by the quake, and another by the swallowing of the earth. These, he says, are the mathulat Allah meant.",
+            "bn": "আয়াতের প্রথম জবাব: ওয়া কাদ খালাত মিন কাবলিহিমুল মাসুলাত, তাদের আগে দৃষ্টান্তমূলক শাস্তিগুলো তো ঘটে গেছে। তাবারী আল-মাসুলাতের সংজ্ঞা দেন এমন শাস্তি হিসেবে, যা যাদের উপর আসে তাদের দৃষ্টান্ত বানিয়ে দেয়। তিনি বলেন, যে জাতিগুলো রবের নাফরমানি করেছিল আর রাসূলদের মিথ্যা বলেছিল, তাদের কী পরিণতি হয়েছিল, অস্বীকারকারীরা তা জানত। তিনি গুনে দেখান: এক জাতিকে বানর আর আরেক জাতিকে শূকরে রূপান্তরিত করা হয়েছিল, এক জাতি ধ্বংস হয়েছিল ভূমিকম্পে, আরেক জাতি মাটিতে ধসে গিয়ে। তাঁর মতে আল্লাহ মাসুলাত বলতে এগুলোকেই বুঝিয়েছেন।"
+          },
+          {
+            "en": "The early authorities at-Tabari cites do not all say the same thing. Qatada calls the mathulat Allah's blows among the nations, and in another report simply the punishments. Ibn Zayd says they are the torment by which Allah made examples of nations when they disobeyed Him and His messengers, and that its news had reached the deniers. Mujahid glosses the word as al-amthal, likenesses or examples, a wider sense. Ash-Sha'bi narrows it sharply: the apes and the swine, he says, are the mathulat.",
+            "bn": "তাবারী যে পূর্বসূরিদের কথা আনেন, তাঁরা সবাই এক কথা বলেন না। কাতাদা মাসুলাতকে বলেন জাতিগুলোর উপর আল্লাহর আঘাত, আরেক বর্ণনায় শুধু শাস্তিগুলো। ইবন যায়দ বলেন, এটা সেই আযাব, যা দিয়ে আল্লাহ জাতিগুলোকে দৃষ্টান্ত বানিয়েছেন, যখন তারা তাঁর ও তাঁর রাসূলদের নাফরমানি করেছিল, আর সে খবর অস্বীকারকারীদের কাছে পৌঁছেও গিয়েছিল। মুজাহিদ শব্দটির ব্যাখ্যা দেন আল-আমসাল, অর্থাৎ উপমা বা দৃষ্টান্ত, যা আরও প্রশস্ত অর্থ। শা'বী অর্থটাকে একেবারে সরু করে আনেন: তাঁর মতে বানর আর শূকরই হল মাসুলাত।"
+          },
+          {
+            "en": "The later commentators keep the sense of a lesson. Ibn Kathir has Allah say, in effect, that He brought His vengeance on past nations and made them a mathula, a warning and an admonition for anyone who would take heed. As-Sa'di calls them Allah's dealings and days among the nations that denied, and asks: will these people not reflect on what happened to them and leave their ignorance? Ma'arif al-Qur'an defines the word as a punishment that disgraces its object before everyone and becomes a lesson for all others.",
+            "bn": "পরের তাফসীরকারেরা শিক্ষার অর্থটা ধরে রাখেন। ইবন কাসীরের ব্যাখ্যায় আল্লাহ যেন বলছেন: আগের জাতিগুলোর উপর আমি আমার প্রতিশোধ নামিয়েছি, আর তাদের বানিয়েছি মাসুলা, যে উপদেশ নিতে চায় তার জন্য সতর্কবাণী আর নসিহত। সা'দী এগুলোকে বলেন অস্বীকারকারী জাতিগুলোর উপর আল্লাহর ঘটনাবলি ও দিনগুলো। তারপর প্রশ্ন করেন: এরা কি তাদের অবস্থা নিয়ে ভাববে না, নিজেদের অজ্ঞতা ছাড়বে না? মাআরিফুল কুরআন শব্দটির সংজ্ঞা দেয় এমন শাস্তি হিসেবে, যা শাস্তিপ্রাপ্তকে সবার সামনে লাঞ্ছিত করে আর বাকি সবার জন্য শিক্ষা হয়ে থাকে।"
+          },
+          {
+            "en": "A note on the word's form. The singular of the common reading is mathula, like saduqa with its plural saduqat; at-Tabari, al-Baghawi and al-Qurtubi all give this. At-Tabari and al-Qurtubi report that the tribe of Tamim say muthulat, with the singular muthla, as ghurfa becomes ghurufat. Al-Qurtubi, quoting an-Nahhas, adds that al-A'mash is reported to have read muthlat and also mathlat. The variants touch the vowels only; the meaning, punishments that make an example, is not changed by any of them.",
+            "bn": "শব্দটির গঠন নিয়ে ছোট্ট একটা কথা। প্রচলিত পাঠে একবচন মাসুলা, যেমন সাদুকা থেকে বহুবচন সাদুকাত। তাবারী, বাগাভী আর কুরতুবী সবাই এটা বলেন। তাবারী আর কুরতুবী জানান, তামীম গোত্র বলে মুসুলাত, যার একবচন মুসলা, যেমন গুরফা থেকে গুরুফাত। কুরতুবী নাহহাসের বরাতে যোগ করেন, আ'মাশ মুসলাত এবং মাসলাত, এই দুভাবেও পড়েছেন বলে বর্ণিত। এসব ভিন্নতা কেবল স্বরচিহ্নের। দৃষ্টান্তমূলক শাস্তি, এই অর্থ কোনোটিতেই বদলায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiving Despite Their Wrong",
+          "bn": "জুলুম সত্ত্বেও মাগফিরাত"
+        },
+        "p": [
+          {
+            "en": "Then comes the second answer, and it surprises: wa-inna rabbaka la-dhu maghfiratin li-n-nasi 'ala zulmihim, and indeed your Lord is the possessor of forgiveness for people despite their wrongdoing. At-Tabari carries a report from Ibn Abbas that reads the opening wa-inna here as but: but your Lord. The deniers had demanded the blow; the reply first speaks of covering. Al-Qurtubi relays from Ibn Abbas that this is the most hope-giving verse in the Book of Allah. The commentators then divide over how that forgiveness reaches people who are still doing wrong.",
+            "bn": "তারপর আসে দ্বিতীয় জবাব, আর তা চমকে দেয়: ওয়া ইন্না রাব্বাকা লাযূ মাগফিরাতিন লিন-নাসি 'আলা যুলমিহিম, নিশ্চয়ই তোমার রব মানুষের জুলুম সত্ত্বেও তাদের প্রতি মাগফিরাতের মালিক। তাবারী ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন, যাতে এখানকার শুরুর 'ওয়া ইন্না' পড়া হয়েছে 'কিন্তু' অর্থে: কিন্তু তোমার রব। অস্বীকারকারীরা আঘাত চেয়েছিল, অথচ জবাব প্রথমে ঢেকে রাখার কথা বলে। কুরতুবী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এটি আল্লাহর কিতাবে সবচেয়ে বেশি আশা জাগানো আয়াত। তবে যারা এখনো জুলুম করে যাচ্ছে, তাদের কাছে এই মাগফিরাত কীভাবে পৌঁছায়, সে প্রশ্নে তাফসীরকারেরা ভাগ হয়ে যান।"
+          },
+          {
+            "en": "Some tie the forgiveness to turning back. At-Tabari says your Lord covers the sins of whoever repents of them, leaving him unexposed on the Day of Resurrection and pardoning their punishment now and later; 'ala zulmihim means despite their having done what they did without His permission. Al-Muyassar likewise speaks of forgiving whoever repents: Allah opens the door of forgiveness and invites people in while they wrong themselves. Al-Qurtubi names two groups: the idolaters when they believe, and sinners when they repent.",
+            "bn": "কেউ কেউ মাগফিরাতকে বাঁধেন ফিরে আসার সঙ্গে। তাবারী বলেন, মানুষের মধ্যে যে তার গুনাহ থেকে তওবা করে, তোমার রব তার গুনাহ ঢেকে রাখেন। কিয়ামতের দিন তাকে লাঞ্ছিত করেন না, আর দুনিয়ায় ও আখিরাতে সে গুনাহের শাস্তি মাফ করে দেন। তাঁর ব্যাখ্যায় 'আলা যুলমিহিম মানে, অনুমতি ছাড়াই তারা যা করেছে, তা সত্ত্বেও। মুয়াসসারও বলে, যে তওবা করে তার গুনাহ মাফের কথা। সে যোগ করে, মানুষ যখন নিজের উপর জুলুম করছে, তখনো আল্লাহ তাদের জন্য মাগফিরাতের দরজা খুলে দেন আর তাদের ডাকেন। কুরতুবী দুটি দলের নাম নেন: মুশরিকরা, যখন ঈমান আনে, আর গুনাহগাররা, যখন তওবা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beloved, or Physician",
+          "bn": "প্রিয়জন, নয়তো চিকিৎসক"
+        },
+        "p": [
+          {
+            "en": "Others stress a forbearance that holds back punishment while the wrong goes on. Ibn Kathir says that but for His forbearance and pardon Allah would have hastened their punishment, citing 35:45: were Allah to take people to task for what they earned, He would not leave a creature on the earth's surface. He is pardoning and covering for people though they wrong and err by night and by day. This article takes no position on the theological question of forgiveness without repentance; the commentators' own words are reported as they stand.",
+            "bn": "অন্যরা জোর দেন সেই সহনশীলতায়, যা জুলুম চলতে থাকার মধ্যেও শাস্তি আটকে রাখে। ইবন কাসীর বলেন, আল্লাহর সহনশীলতা আর ক্ষমা না থাকলে তিনি তাদের শাস্তি তাড়াতাড়িই দিতেন। এখানে তিনি ৩৫:৪৫ আয়াত আনেন: আল্লাহ যদি মানুষকে তাদের কৃতকর্মের জন্য পাকড়াও করতেন, তবে পৃথিবীর বুকে কোনো প্রাণীকেই ছাড়তেন না। তাঁর ভাষায় আল্লাহ মানুষকে ক্ষমা করেন, তাদের দোষ ঢেকে রাখেন, যদিও তারা দিনরাত জুলুম আর ভুল করে চলে। তওবা ছাড়া মাগফিরাত হয় কি না, এই আকীদাগত প্রশ্নে এ লেখা কোনো পক্ষ নেয় না। তাফসীরকারদের নিজেদের কথা যেমন আছে, তেমনই তুলে ধরা হল।"
+          },
+          {
+            "en": "As-Sa'di holds both sides together in one picture. His good, kindness and pardon never stop descending to His servants, while their evil and disobedience never stop rising to Him. They disobey Him and He calls them to His door; they commit crimes and He does not cut off His goodness. If they repent, he says, He is their beloved, since He loves those who repent; if they do not, He is their physician, testing them with hardships to cleanse them of their faults. He then quotes 39:53: do not despair of the mercy of Allah.",
+            "bn": "সা'দী দুই দিককে একই ছবিতে ধরে রাখেন। তাঁর কল্যাণ, অনুগ্রহ আর ক্ষমা বান্দাদের দিকে নামতেই থাকে, আর তাদের মন্দ আর নাফরমানি তাঁর দিকে উঠতেই থাকে। তারা তাঁর নাফরমানি করে, তিনি তাদের ডাকেন নিজের দরজায়। তারা অপরাধ করে, তিনি তাঁর কল্যাণ বন্ধ করেন না। সা'দী বলেন, তারা তওবা করলে তিনি তাদের প্রিয়জন, কারণ তিনি তওবাকারীদের ভালোবাসেন। আর তওবা না করলে তিনি তাদের চিকিৎসক। বিপদ দিয়ে তিনি তাদের পরীক্ষা করেন, যাতে তাদের দোষ থেকে পবিত্র করেন। এরপর তিনি ৩৯:৫৩ আয়াত উদ্ধৃত করেন: আল্লাহর রহমত থেকে নিরাশ হয়ো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Severe, Set Beside Forgiving",
+          "bn": "ক্ষমার পাশেই কঠোরতা"
+        },
+        "p": [
+          {
+            "en": "The verse closes on wa-inna rabbaka la-shadidu l-'iqab: and indeed your Lord is severe in penalty. At-Tabari applies it to whoever perishes persisting in his sins, at the Resurrection if it is not hastened in this world, or in both. Though the sentence is shaped as information, he says, it is a threat to the idolaters of the Prophet's people, if they do not turn and repent before His vengeance falls. Al-Qurtubi, al-Muyassar and as-Sa'di likewise aim the severity at those who persist.",
+            "bn": "আয়াত শেষ হয় এ কথায়: ওয়া ইন্না রাব্বাকা লাশাদীদুল 'ইকাব, আর নিশ্চয়ই তোমার রব শাস্তিদানে কঠোর। তাবারী এটি প্রয়োগ করেন তার উপর, যে গুনাহে অটল থেকে মারা যায়। দুনিয়ায় শাস্তি তাড়াতাড়ি না এলে কিয়ামতে আসবে, নয়তো দুই জায়গাতেই। তিনি বলেন, বাক্যটি খবরের আকারে এলেও আসলে এটা নবী ﷺ-এর কওমের মুশরিকদের প্রতি হুমকি, যদি তারা আল্লাহর প্রতিশোধ নেমে আসার আগে ফিরে না আসে আর তওবা না করে। কুরতুবী, মুয়াসসার আর সা'দীও কঠোরতার লক্ষ্য বানান তাদের, যারা জিদ ধরে থাকে।"
+          },
+          {
+            "en": "Ibn Kathir explains why the two sentences sit together: so that hope and fear stay in balance. He points to verses built the same way, 6:147, 7:167, and 15:49 and 15:50, and says there are many more. Ma'arif al-Qur'an draws the warning out: people should not misread Allah's forgiveness and mercy and conclude that punishment cannot reach them. That is the deniers' own mistake in a gentler form, since they too had read His delay as safety.",
+            "bn": "ইবন কাসীর বুঝিয়ে দেন, বাক্য দুটি কেন পাশাপাশি: যাতে আশা আর ভয়ের ভারসাম্য থাকে। তিনি একই গড়নের আয়াত দেখান, ৬:১৪৭, ৭:১৬৭, আর ১৫:৪৯ ও ১৫:৫০, এবং বলেন এমন আয়াত আরও অনেক। মাআরিফুল কুরআন সতর্কবাণীটা খুলে বলে: আল্লাহর মাগফিরাত আর রহমতকে ভুল বুঝে কেউ যেন ধরে না নেয় যে শাস্তি তার কাছে পৌঁছাতেই পারে না। এটা অস্বীকারকারীদের ভুলেরই নরম চেহারা। তারাও তো তাঁর বিলম্বকে নিরাপত্তা ধরে নিয়েছিল।"
+          },
+          {
+            "en": "No commentator fetched here attaches a sound hadith to this verse. Ibn Kathir, via Ibn Abi Hatim, and al-Qurtubi relay a report from Sa'id ibn al-Musayyab setting words of the Prophet ﷺ on pardon and threat; neither grades it, so it is only mentioned. A general narration, not tied to the verse, keeps that balance. Muslim records in his Sahih (2755), from Abu Hurayra, that the Prophet ﷺ said: \"If the believer knew the punishment that is with Allah, no one would hope for His Garden; and if the disbeliever knew the mercy that is with Allah, no one would despair of His Garden\" (our translation).",
+            "bn": "এখানে যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না। ইবন কাসীর ইবন আবী হাতিমের সূত্রে, আর কুরতুবীও, সাঈদ ইবনুল মুসাইয়্যিবের একটি বর্ণনা আনেন, যাতে ক্ষমা ও হুমকির এই জোড়া নিয়ে নবী ﷺ-এর কথা বলে উল্লেখ আছে। তাঁরা কেউ এর মান নির্ধারণ করেননি, তাই এখানে শুধু উল্লেখ করা হল। এ আয়াতের সঙ্গে যুক্ত নয়, এমন একটি সাধারণ হাদীস একই ভারসাম্য ধরে রাখে। মুসলিম তাঁর সহীহ গ্রন্থে (২৭৫৫) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"আল্লাহর কাছে কী শাস্তি আছে তা যদি মুমিন জানত, তবে কেউ তাঁর জান্নাতের আশা করত না। আর আল্লাহর কাছে কী রহমত আছে তা যদি কাফির জানত, তবে কেউ তাঁর জান্নাত থেকে নিরাশ হত না\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what particular deniers demanded and the answer they received; it licenses nothing against any living person or community, and no one may point at people today as those the mathulat await. Its demand falls on the reader instead. Where I have taken His patience with me for approval, the delay is room to return, a theme 12:110 and 13:11 take up from other sides. The verse asks me to turn back while forgiveness is still on offer.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নির্দিষ্ট কিছু অস্বীকারকারীর দাবি আর তাদের পাওয়া জবাবের বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আজকের কোনো মানুষকে দেখিয়ে কেউ বলতে পারে না যে মাসুলাত এদের জন্য অপেক্ষা করছে। আয়াতের দাবিটা বরং পাঠকের উপর। আমার প্রতি তাঁর ধৈর্যকে যদি আমি সম্মতি ভেবে থাকি, তবে এই বিলম্ব আসলে ফিরে আসার সুযোগ। ১২:১১০ আর ১৩:১১ আয়াত ভিন্ন দিক থেকে এ প্রসঙ্গ ছুঁয়ে যায়। মাগফিরাত এখনো যখন সামনে রাখা, তখনই ফিরে আসতে আয়াতটি আমাকে ডাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "13:8": {
     "sections": [
       {
