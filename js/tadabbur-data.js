@@ -50271,6 +50271,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A warning is the punishment's own words spoken in advance. Take heed while it is still a warning, and do not let what most people do decide whether you believe.",
     "lessonBn": "সতর্কবাণী মানে আযাবেরই কথা, আগেভাগে বলে রাখা। সতর্কবাণী থাকতে থাকতেই শিক্ষা নিন, আর বেশির ভাগ মানুষ কী করছে, তা দিয়ে নিজের ঈমানের ফয়সালা করবেন না।"
+  },
+  "26:174": {
+    "reflectionEn": "The account of Lut (AS) closes with a rain upon those who had been warned, and then the surah steps back and says a sentence it has said before: in that is a sign, but most of them were not believers. Nothing is added to the ruin. The weight moves to whoever is listening. A sign does not work by being heard about; it works when someone takes it to heart and turns. Most who heard of this one did not. The verse names no one for me to count among the many. It sets the same words in front of me and leaves a question in my hands: when I hear of another's fall, do I take a warning for myself, or only a story about them?",
+    "reflectionBn": "লূত (আঃ)-এর কাহিনি শেষ হয় সতর্ক করা লোকদের উপর এক বর্ষণে। তারপর সূরা একটু থেমে এমন এক বাক্য বলে, যা আগেও বলেছে: এতে অবশ্যই নিদর্শন আছে, কিন্তু তাদের অধিকাংশই মুমিন ছিল না। ধ্বংসের বর্ণনায় আর কিছু যোগ হয় না। ভারটা গিয়ে পড়ে যে শুনছে তার উপর। নিদর্শনের কথা কানে এলেই কাজ হয় না। কাজ হয় তখন, যখন কেউ তা মনে গেঁথে নেয় আর পথ ঘোরায়। এ নিদর্শনের কথা যারা শুনেছিল, তাদের বেশির ভাগই ঘোরায়নি। আয়াত কারও নাম বলে না, যাকে আমি সেই বেশির ভাগের দলে গুনে ফেলতে পারি। একই কথা আমার সামনে রেখে দেয়, আর হাতে ধরিয়ে দেয় একটা প্রশ্ন: অন্যের পতনের খবর শুনে আমি কি নিজের জন্য সতর্কবাণী নিই, নাকি শুধু তাদের নিয়ে একটা গল্প?",
+    "pointsEn": [
+      "When I hear of someone's downfall, does my mind go first to their fault or to my own course?",
+      "Which warning have I heard so often that it now sounds to me like a story about other people?",
+      "What sign in my own life have I explained away instead of letting it change me?",
+      "Do I ever feel safe in a choice simply because most of the people around me have made it?",
+      "If one household had to stand apart in a whole town, what would it take for mine to be that household?"
+    ],
+    "pointsBn": [
+      "কারও পতনের খবর শুনলে আমার মন আগে কোথায় যায়, তার দোষের দিকে, নাকি নিজের চলার পথের দিকে?",
+      "কোন সতর্কবাণী এত বেশিবার শুনেছি যে এখন সেটাকে অন্য লোকদের গল্প বলে মনে হয়?",
+      "নিজের জীবনের কোন নিদর্শনকে আমি যুক্তি দিয়ে উড়িয়ে দিয়েছি, তাকে আমাকে বদলাতে দিইনি?",
+      "শুধু আশপাশের বেশির ভাগ মানুষ একই পথ ধরেছে বলে কোনো সিদ্ধান্তে কি আমি নিজেকে নিরাপদ ভাবি?",
+      "গোটা জনপদে যদি একটিমাত্র পরিবারকে আলাদা হয়ে দাঁড়াতে হয়, আমার পরিবার সেই পরিবার হতে হলে কী লাগবে?"
+    ],
+    "lessonEn": "A warning does its work only in the one who takes it to heart; when you hear of another's ruin, look first at your own course, not at their fault.",
+    "lessonBn": "সতর্কবাণী কাজ করে কেবল তার ভেতরে, যে তা মনে গেঁথে নেয়। অন্যের ধ্বংসের কথা শুনলে আগে নিজের পথের দিকে তাকান, তাদের দোষের দিকে নয়।"
   }
 };
 

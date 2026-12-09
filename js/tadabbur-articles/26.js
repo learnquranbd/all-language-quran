@@ -12051,6 +12051,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:174": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Sentence After the Stones",
+          "bn": "পাথরের পরের বাক্য"
+        },
+        "p": [
+          {
+            "en": "Inna fi dhalika la-ayatan, wa ma kana aktharuhum mu'minin: indeed in that is a sign, but most of them were not believers. The account of Lut (AS) in this surah opens at 26:160 with his people denying the messengers, and it reaches its end at 26:173, with a rain upon those who had been warned. Then the telling stops. This verse adds nothing to what happened. It turns from the event to what the event is, and 26:175 follows with the names of the Lord who brought it about.",
+            "bn": "ইন্না ফী যালিকা লা-আয়াতান, ওয়া মা কানা আকসারুহুম মু'মিনীন: নিশ্চয়ই এতে নিদর্শন আছে, কিন্তু তাদের অধিকাংশই মুমিন ছিল না। এ সূরায় লূত (আঃ)-এর কাহিনি শুরু হয় ২৬:১৬০ আয়াতে, যেখানে তাঁর কওম রসূলদের মিথ্যাবাদী বলে। শেষ হয় ২৬:১৭৩ আয়াতে, সতর্ক করা লোকদের উপর এক বর্ষণে। এরপর বর্ণনা থেমে যায়। ঘটনায় এ আয়াত নতুন কিছু যোগ করে না। ঘটনা থেকে সরে এসে বলে, ঘটনাটা আসলে কী। তার পরেই ২৬:১৭৫ আয়াত সেই রবের নাম নেয়, যিনি এটা ঘটিয়েছেন।"
+          },
+          {
+            "en": "The wording is compact, eight words in the Arabic. The first clause is a statement made doubly firm: it opens with inna, indeed, and the word for sign carries a further la-, surely. Dhalika, that, points back, and the commentators below say to what. Ayatan comes without the definite article: a sign, not the sign. The second clause is set in the past with ma kana, they were not, and it too is read below, from different sides.",
+            "bn": "আরবিতে বাক্যটি আটটি শব্দের, খুবই আঁটসাঁট। প্রথম অংশ দাবিটাকে দুই দিক থেকে মজবুত করে। শুরু ইন্না দিয়ে, মানে নিশ্চয়ই। তার উপর নিদর্শন শব্দের আগে বাড়তি লা, মানে অবশ্যই। যালিকা, অর্থাৎ ওটা, পেছনের দিকে ইশারা করে। কীসের দিকে, তা নিচে তাফসীরকারদের কথায় আসবে। আয়াতান শব্দে নির্দিষ্টবাচক আল নেই, তাই মানে দাঁড়ায় একটি নিদর্শন, বিশেষ কোনো 'সেই নিদর্শন' নয়। দ্বিতীয় অংশ অতীত কালে, মা কানা, অর্থাৎ তারা ছিল না। এর পাঠও নিচে আসবে, ভিন্ন ভিন্ন দিক থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pointing Back at the Ruin",
+          "bn": "যে ধ্বংসের দিকে ইশারা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari spells out what dhalika points to. In Our destroying the people of Lut, he paraphrases, with the destruction We have described, because they denied Our messenger, there is a lesson and an admonition. The reason his sentence gives is their denial of the messenger. Al-Muyassar puts it more briefly: in that punishment which came down upon the people of Lut is a lesson and an admonition. Both take that to be the end just told, and both open the single word ayah into the same pair, 'ibra and maw'iza.",
+            "bn": "যালিকা কীসের দিকে ইশারা করে, তাবারী তা খুলে বলেন। তাঁর ভাষ্যে কথাটা এমন: লূতের কওম আমার রসূলকে মিথ্যাবাদী বলেছিল, আর সে কারণে আমি তাদের যেভাবে ধ্বংস করেছি বলে বর্ণনা দিলাম, সেই ধ্বংসে আছে শিক্ষা ও উপদেশ। তাঁর বাক্যে কারণ হিসেবে এসেছে রসূলকে অস্বীকার করা। মুয়াসসার আরও সংক্ষেপে বলে: লূতের কওমের উপর যে শাস্তি নেমেছিল, তাতে আছে শিক্ষা ও উপদেশ। দুজনেই 'ওটা' বলতে বোঝেন এইমাত্র বলা পরিণতি। আর দুজনেই আয়াত শব্দটিকে খুলে দেন একই জোড়া শব্দে: ইবরা ও মাও'ইযা।"
+          },
+          {
+            "en": "Ibn Kathir does not pause at this verse. His Arabic commentary on this stretch, which the quran.com data files under 26:173, says that Allah sent down upon them the punishment that took in all of them. It then quotes from then We destroyed the others to and your Lord is the Mighty, the Merciful, with the word until in between. The abridged English of his commentary runs the same way, so for him 26:172 to 26:175 is a single passage, read without a break.",
+            "bn": "ইবন কাসীর এ আয়াতে এসে থামেন না। এ অংশের উপর তাঁর আরবি তাফসীর quran.com-এর ডেটায় রাখা আছে ২৬:১৭৩ আয়াতের ঘরে। সেখানে তিনি বলেন, আল্লাহ তাদের উপর এমন শাস্তি নামালেন, যা তাদের সবাইকে ঘিরে ফেলল। তারপর তিনি উদ্ধৃত করেন 'অতঃপর অন্যদের ধ্বংস করলাম' থেকে 'তোমার রব মহাপরাক্রমশালী, পরম দয়ালু' পর্যন্ত, মাঝখানে শুধু 'পর্যন্ত' শব্দটি বসিয়ে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও একইভাবে এগোয়। ফলে তাঁর কাছে ২৬:১৭২ থেকে ২৬:১৭৫ একটানা এক অংশ, মাঝে কোনো বিরতি নেই।"
+          },
+          {
+            "en": "As-Sa'di and al-Baghawi, in the text fetched for this verse, give its words and nothing more. Their silence is no gap to be filled. The verse rests its weight on what came before it, and those who comment at all speak about that: the end of a people who denied their messenger, told so that someone else might take note. Whatever the sign is, it is not new information. It is the old account turned toward a listener.",
+            "bn": "এ আয়াতের জন্য যে পাঠ আনা হয়েছে, তাতে সা'দী ও বাগাভী শুধু আয়াতের শব্দগুলোই দিয়েছেন, এর বেশি কিছু নয়। তাঁদের এই নীরবতা ভরাট করার মতো কোনো ফাঁক নয়। আয়াতের পুরো ভার আগের কথাগুলোর উপর। যাঁরা কিছু বলেছেন, তাঁরা বলেছেন সেই প্রসঙ্গেই: যে কওম তাদের রসূলকে অস্বীকার করেছিল, তাদের পরিণতি, যা শোনানো হয়েছে যাতে অন্য কেউ শিক্ষা নেয়। নিদর্শনটা তাই নতুন কোনো খবর নয়। পুরনো কাহিনিটাই এখানে শ্রোতার দিকে মুখ ফিরিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words for One Sign",
+          "bn": "এক নিদর্শন, দুই শব্দ"
+        },
+        "p": [
+          {
+            "en": "The pair the two glosses share is worth a moment. 'Ibra is a lesson, and in both glosses it is a lesson drawn from what befell another people. Maw'iza is an admonition, a warning. Neither word describes the ruin itself; each describes what the ruin is meant to do to the person who hears of it. On this reading a sign is not a monument standing on its own. It is a message with an address, and it is complete only when it arrives.",
+            "bn": "দুই ব্যাখ্যায় যে জোড়া শব্দ মিলে যায়, সেখানে একটু থামা দরকার। ইবরা মানে শিক্ষা, আর দুই ব্যাখ্যাতেই সেই শিক্ষা নেওয়া হয় অন্য এক কওমের পরিণতি থেকে। মাও'ইযা মানে উপদেশ, সতর্কবাণী। কোনো শব্দই ধ্বংসটা কেমন ছিল তা বলে না। দুটোই বলে, যে শোনে তার উপর খবরটার কী কাজ করার কথা। এ পাঠে নিদর্শন নিজে নিজে দাঁড়িয়ে থাকা কোনো স্মৃতিস্তম্ভ নয়। এ এক বার্তা, যার একটা ঠিকানা আছে। ঠিকানায় পৌঁছালে তবেই তার কাজ পূর্ণ হয়।"
+          },
+          {
+            "en": "Both then use the same verb for the receiving. At-Tabari says the Prophet's people are to yatta'izun biha, take admonition by it; al-Muyassar says the deniers yatta'izu biha. It is a verb of taking to oneself: the hearer lets himself be warned, and nobody can do that on his behalf. That is why the second clause matters. The sign was given in full, and the taking is reported as mostly absent: most of them were not believers.",
+            "bn": "এরপর গ্রহণ করার কথা বলতে দুজনেই একই ক্রিয়া ব্যবহার করেন। তাবারী বলেন, নবী ﷺ-এর কওম ইয়াত্তা'ইযূনা বিহা, অর্থাৎ এ থেকে উপদেশ নেবে। মুয়াসসার বলে, মিথ্যারোপকারীরা ইয়াত্তা'ইযু বিহা। ক্রিয়াটি নিজের উপর নেওয়ার: শ্রোতা নিজেকে সতর্ক হতে দেয়। তার হয়ে এ কাজ আর কেউ করে দিতে পারে না। এ কারণেই আয়াতের দ্বিতীয় অংশটি গুরুত্বপূর্ণ। নিদর্শন পুরোপুরি দেওয়া হয়েছিল, কিন্তু গ্রহণের ঘরটা প্রায় খালি: তাদের অধিকাংশই মুমিন ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mirror Held to Makkah",
+          "bn": "মক্কার সামনে ধরা আয়না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names who the lesson is for: your people, O Muhammad. They are to take admonition by it in their denying you, and in their turning back on you the truth you brought them from your Lord. His sentence uses the same word, takdhib, denial, for both peoples. Lut's people were destroyed for denying Our messenger; the Prophet's people are warned in their denying him. The old story is laid beside the listeners' own conduct, so that they might see the likeness in time.",
+            "bn": "শিক্ষাটা কার জন্য, তাবারী তা নাম ধরে বলেন: হে মুহাম্মাদ, তোমার কওমের জন্য। তারা তোমাকে মিথ্যাবাদী বলছে, তুমি তোমার রবের কাছ থেকে যে সত্য এনেছ তা ফিরিয়ে দিচ্ছে। এ কাজের মধ্যেই তারা যেন এ থেকে উপদেশ নেয়। দুই কওমের বেলায় তাঁর বাক্যে একই শব্দ: তাকযীব, অর্থাৎ মিথ্যারোপ। লূতের কওম ধ্বংস হয়েছিল আমার রসূলকে মিথ্যারোপ করার কারণে। নবী ﷺ-এর কওমকে সতর্ক করা হচ্ছে তাঁকে মিথ্যারোপ করার মধ্যেই। পুরনো কাহিনিটা শ্রোতাদের নিজেদের আচরণের পাশে রাখা হয়েছে, যাতে সময় থাকতেই তারা মিলটা দেখতে পায়।"
+          },
+          {
+            "en": "The Qur'an itself speaks to that audience about the same ruins. In 37:137 and 37:138, after Lut's story is told again, it says: and indeed, you pass by them in the morning, and at night; then will you not use reason? The ruin was no tale from far away. Those first hearers travelled past it. Set beside at-Tabari's sentence, the sign becomes a question about what they would do with something they had already seen.",
+            "bn": "কুরআন নিজেও সেই শ্রোতাদের সঙ্গে একই ধ্বংসস্তূপ নিয়ে কথা বলে। ৩৭:১৩৭ ও ৩৭:১৩৮ আয়াতে লূতের কাহিনি আবার বলার পর আসে: তোমরা তো সকালে তাদের পাশ দিয়ে যাতায়াত কর, আর রাতেও। তবু কি তোমরা বুঝবে না? ধ্বংসস্তূপটা দূর দেশের কোনো গল্প ছিল না। প্রথম শ্রোতারা তার পাশ দিয়েই পথ চলত। তাবারীর বাক্যের পাশে রাখলে নিদর্শনটা হয়ে দাঁড়ায় একটা প্রশ্ন: যা তারা আগেই দেখেছে, তা নিয়ে তারা কী করবে?"
+          },
+          {
+            "en": "Al-Muyassar draws the circle wider. His sign is for al-mukadhdhibun, the deniers, and his sentence names no particular people or time. The two readings do not quarrel. At-Tabari names the first listeners, and al-Muyassar names the kind of listener the warning is for. A Makkan who denied, and anyone after him who denies, stands in the place the verse is speaking into, and the sign is addressed to the very people who most resist it.",
+            "bn": "মুয়াসসার বৃত্তটা আরও বড় করে আঁকে। তার ব্যাখ্যায় নিদর্শন আল-মুকায্যিবীনের জন্য, অর্থাৎ যারা মিথ্যারোপ করে। বাক্যে কোনো নির্দিষ্ট কওম বা কালের নাম নেই। দুটি পাঠে কোনো বিরোধ নেই। তাবারী নাম নেন প্রথম শ্রোতাদের, আর মুয়াসসার বলে কোন ধরনের শ্রোতার জন্য এই সতর্কবাণী। মক্কার যে লোক মিথ্যারোপ করেছিল, আর তার পরে যে-ই মিথ্যারোপ করে, সবাই দাঁড়িয়ে আছে সেই জায়গায়, যেখানে আয়াতের কথা গিয়ে পৌঁছায়। নিদর্শনের ঠিকানা ঠিক তারাই, যারা একে সবচেয়ে বেশি ঠেকিয়ে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One House in the Town",
+          "bn": "গোটা জনপদে একটি ঘর"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives this verse a single line, and it looks at the town rather than at the listeners: there was no believer in it except the house of Lut, and his two daughters. Ibn Kathir's phrase for the punishment points the same way, since it took in all of them. The Qur'an says something close in another telling of the story, 51:35 and 51:36: so We brought out whoever was in them of the believers, and We found not within them other than a single house of Muslims.",
+            "bn": "কুরতুবী এ আয়াতে একটিমাত্র বাক্য বলেন, আর তাঁর দৃষ্টি শ্রোতাদের দিকে নয়, জনপদের দিকে: সেখানে লূতের ঘর আর তাঁর দুই মেয়ে ছাড়া কোনো মুমিন ছিল না। শাস্তির বর্ণনায় ইবন কাসীরের শব্দও একই দিকে ইঙ্গিত করে, কারণ শাস্তি তাদের সবাইকে ঘিরে ফেলেছিল। একই কাহিনির আরেক বর্ণনায় কুরআনও কাছাকাছি কথা বলে, ৫১:৩৫ ও ৫১:৩৬ আয়াতে: সেখানে যত মুমিন ছিল, আমি তাদের বের করে আনলাম। আর সেখানে মুসলিমদের একটিমাত্র ঘর ছাড়া আর কিছু পেলাম না।"
+          },
+          {
+            "en": "Read beside the verse, that line changes how the sign looks. A whole town heard a messenger, and the faithful could be counted within a single doorway. The point is not to make the believers seem small. It is to keep any listener from mistaking numbers for truth. A messenger can be right and stand nearly alone, and a crowd can be wrong together. In this story the measure was never the count of heads; it was the answer each person gave.",
+            "bn": "আয়াতের পাশে রাখলে কুরতুবীর এই বাক্য নিদর্শনের চেহারাই বদলে দেয়। গোটা জনপদ একজন রসূলের ডাক শুনেছিল, অথচ ঈমানদারদের গোনা যেত একটা দরজার ভেতরেই। এতে মুমিনদের ছোট করে দেখানোর কিছু নেই। কথাটা বরং শ্রোতাকে সাবধান করে, যেন সে সংখ্যাকে সত্যের মাপকাঠি না ভাবে। রসূল সত্যের উপর থেকেও প্রায় একা দাঁড়াতে পারেন, আর গোটা জনতা একসঙ্গে ভুল পথে থাকতে পারে। এ কাহিনিতে মাপকাঠি কখনো মাথা গোনা ছিল না। মাপকাঠি ছিল প্রত্যেকের নিজের জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose 'Most' Is Meant",
+          "bn": "কাদের অধিকাংশ"
+        },
+        "p": [
+          {
+            "en": "Who, then, are the most of them in the second clause? The commentators fetched here look from different sides. In at-Tabari's sentence the people just named are the Prophet's people, the ones being warned, and the clause follows straight after them. His fuller comment on the same words at 26:121 is treated in its own article. Al-Qurtubi's line looks at Lut's town, where no believer was found but a single household. Al-Muyassar repeats the clause and names no one.",
+            "bn": "তাহলে দ্বিতীয় অংশের 'তাদের অধিকাংশ' কারা? এখানে আনা তাফসীরগুলো দেখে ভিন্ন ভিন্ন দিক থেকে। তাবারীর বাক্যে এইমাত্র যাদের নাম এসেছে, তারা নবী ﷺ-এর কওম, যাদের সতর্ক করা হচ্ছে। অংশটি আসে ঠিক তাদের পরেই। একই কথার উপর ২৬:১২১ আয়াতে তাঁর আরও বিস্তারিত মন্তব্য নিয়ে সে আয়াতের নিজস্ব প্রবন্ধে আলোচনা আছে। কুরতুবীর বাক্য তাকায় লূতের জনপদের দিকে, যেখানে একটিমাত্র পরিবার ছাড়া কোনো মুমিন মেলেনি। মুয়াসসার অংশটি হুবহু তুলে দেয়, কারও নাম নেয় না।"
+          },
+          {
+            "en": "This article keeps both sides as they are given. One reading faces the hearers in Makkah, the other faces the town itself, and in the text fetched here neither commentator says how his line meets the other's. Nothing more is drawn from the difference, and neither side is chosen. What the two share is that the clause reports a response, not a shortage of evidence. The sign was there; the believing, for the most part, was not.",
+            "bn": "এ প্রবন্ধ দুটো দিককেই যেভাবে এসেছে সেভাবেই রাখে। একটি পাঠ তাকায় মক্কার শ্রোতাদের দিকে, অন্যটি সেই জনপদের দিকে। আর এখানে আনা পাঠে কোনো তাফসীরকারই বলেননি, তাঁর কথা অন্যজনের কথার সঙ্গে কীভাবে মেলে। এ পার্থক্য থেকে এখানে আর কিছু টানা হয়নি, কোনো পক্ষও বেছে নেওয়া হয়নি। দুই পাঠে যা মিলে যায় তা এই: অংশটি সাড়ার হিসাব দেয়, প্রমাণের ঘাটতির নয়। নিদর্শন ছিল, কিন্তু বেশির ভাগের ঈমান ছিল না।"
+          },
+          {
+            "en": "At-Tabari adds four words to the clause: fi sabiq 'ilm Allah, in Allah's prior knowledge. He says no more about them here, and this article says no more for him. What his sentence does hold together is plain enough. The destruction came, he says, because they denied Our messenger, and the admonition is aimed at people who were still denying. He names Allah's knowledge, in the same sentence he names their denial, and he leaves the two side by side.",
+            "bn": "অংশটির সঙ্গে তাবারী চারটি শব্দ যোগ করেন: ফী সাবিকি ইলমিল্লাহ, অর্থাৎ আল্লাহর পূর্বজ্ঞানে। এখানে এ নিয়ে তিনি আর কিছু বলেন না, এ প্রবন্ধও তাঁর হয়ে কিছু বাড়িয়ে বলবে না। তবে তাঁর বাক্য যা একসঙ্গে ধরে রাখে, তা স্পষ্ট। তাঁর কথায় ধ্বংস এসেছিল, কারণ তারা আমার রসূলকে মিথ্যারোপ করেছিল। আর উপদেশটা তাক করা হয়েছে তাদের দিকে, যারা তখনো মিথ্যারোপ করে যাচ্ছিল। তিনি আল্লাহর জ্ঞানের কথা বলেন, একই বাক্যে তাদের মিথ্যারোপের কথাও বলেন, আর দুটি কথাকে পাশাপাশি রেখে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Named for Their Hearers",
+          "bn": "নিদর্শন কার জন্য"
+        },
+        "p": [
+          {
+            "en": "The same sentence closes eight passages of this surah, a count the article on 26:120 has already set out, and here it closes the seventh. It is worth seeing where it first stands. At 26:8 it follows no ruin at all, but the earth: did they not look at the earth, how much We have produced therein from every noble kind (26:7)? Just before Lut's story it stands over 'Ad at 26:139 and Thamud at 26:158. Words said over a field in growth are said again over Lut's town. A sign can come as a gift or as a ruin.",
+            "bn": "একই বাক্য এ সূরার আটটি অংশের শেষে আসে, সে হিসাব ২৬:১২০ আয়াতের প্রবন্ধে আগেই দেওয়া আছে, আর এখানে আসে সপ্তম বার। বাক্যটা প্রথম কোথায় বসেছে, তা দেখার মতো। ২৬:৮ আয়াতে এর আগে কোনো ধ্বংস নেই, আছে পৃথিবী: তারা কি যমীনের দিকে তাকায় না, আমি তাতে কত রকমের উৎকৃষ্ট উদ্ভিদ জন্মিয়েছি (২৬:৭)? লূতের কাহিনির ঠিক আগে এটি দাঁড়িয়েছে আদের কাহিনির শেষে ২৬:১৩৯ আয়াতে, সামূদের কাহিনির শেষে ২৬:১৫৮ আয়াতে। ফসলে ভরা মাঠের উপর যে কথা বলা হয়েছিল, সেই কথাই আবার বলা হলো লূতের জনপদের উপর। নিদর্শন আসতে পারে দান হয়ে, আবার ধ্বংস হয়েও।"
+          },
+          {
+            "en": "Lut's story is told elsewhere in the Qur'an, and those tellings name whom the sign is for. In 15:75 there are signs for those who discern, and in 15:77 a sign for the believers. In 29:35 it is a sign as clear evidence for a people who use reason, and in 51:37 a sign for those who fear the painful punishment. Here the verse names no one. It says only that most of them were not believers, and it leaves the reader to ask which of those descriptions fits.",
+            "bn": "লূতের কাহিনি কুরআনের অন্য জায়গাতেও আছে, আর সেসব বর্ণনা বলে দেয় নিদর্শন কাদের জন্য। ১৫:৭৫ আয়াতে নিদর্শন অন্তর্দৃষ্টিসম্পন্নদের জন্য, ১৫:৭৭ আয়াতে মুমিনদের জন্য। ২৯:৩৫ আয়াতে তা বুদ্ধি খাটায় এমন সম্প্রদায়ের জন্য সুস্পষ্ট নিদর্শন। ৫১:৩৭ আয়াতে নিদর্শন তাদের জন্য, যারা যন্ত্রণাদায়ক শাস্তিকে ভয় করে। এখানে আয়াত কারও নাম নেয় না। শুধু বলে, তাদের অধিকাংশই মুমিন ছিল না। পাঠকের সামনে প্রশ্ন থেকে যায়, ওই বর্ণনাগুলোর কোনটা তার সঙ্গে মেলে।"
+          },
+          {
+            "en": "Read together, these verses say a single thing from several sides. The sign is set before everyone, but it is taken up by those who look with discernment, reason and fear. That is the quiet edge of this refrain. A sign in which most did not believe is not a weaker sign. It is a sign kept at arm's length and heard as a story about someone else. Lut's own story in this surah opens, at 26:160, with a people who did just that with the messengers.",
+            "bn": "এই আয়াতগুলো একসঙ্গে পড়লে কয়েক দিক থেকে একটাই কথা বেরিয়ে আসে। নিদর্শন রাখা হয় সবার সামনে, কিন্তু তা তুলে নেয় তারাই, যাদের চোখে অন্তর্দৃষ্টি, মাথায় বুদ্ধি আর মনে ভয় আছে। বারবার ফিরে আসা এই বাক্যের ধারালো দিকটা এখানেই। যে নিদর্শনে অধিকাংশ মানুষ ঈমান আনেনি, তা দুর্বল নিদর্শন নয়। তাকে দূরে ঠেলে রাখা হয়েছে, অন্যের গল্প বলে শোনা হয়েছে। এ সূরায় লূতের নিজের কাহিনিই শুরু হয় ২৬:১৬০ আয়াতে, এমন এক কওম দিয়ে, যারা রসূলদের সঙ্গে ঠিক তা-ই করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taking the Warning Home",
+          "bn": "নিজের জন্য সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse describes what the text describes: the people of Lut, in one story, who denied the messenger who lived among them and were destroyed by the decree of Allah. It licenses nothing against any living person or community. No earthquake, storm or other disaster of our own time may be read from it as Allah's verdict on anyone. The Qur'an named that town and its end; it has named no town of ours, and no reader may do so in its place.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি শুধু তা-ই বর্ণনা করে, যা পাঠে আছে: একটি কাহিনির লূতের কওম, যারা নিজেদের মাঝে বাস করা রসূলকে মিথ্যাবাদী বলেছিল, আর আল্লাহর ফয়সালায় ধ্বংস হয়েছিল। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আমাদের সময়ের কোনো ভূমিকম্প, ঝড় বা অন্য দুর্যোগকে এ আয়াত দিয়ে কারও উপর আল্লাহর রায় বলে পড়া যায় না। কুরআন সেই জনপদ আর তার পরিণতির কথা বলেছে। আমাদের কোনো জনপদের নাম সে নেয়নি, আর কোনো পাঠক তার হয়ে সে নাম নিতে পারে না।"
+          },
+          {
+            "en": "Nor does the verse hand the reader a sign to aim at others. Both glosses use a verb of taking: the hearer takes the admonition to himself. Whoever hears this refrain and thinks first of someone else's ruin has turned a warning into a verdict, and has kept the sign at the very distance the verse describes. None of the commentaries fetched attaches a hadith to this verse, and none is used here.",
+            "bn": "নিদর্শনটা অন্যের দিকে তাক করার জন্যও আয়াত পাঠকের হাতে তুলে দেয় না। দুই ব্যাখ্যাতেই গ্রহণের ক্রিয়া: শ্রোতা উপদেশটা নিজের উপর নেয়। যে এই বারবার ফিরে আসা বাক্য শুনে আগে অন্যের ধ্বংসের কথা ভাবে, সে সতর্কবাণীকে রায় বানিয়ে ফেলে। নিদর্শনকে সে ঠিক ততটা দূরেই রাখে, যতটা দূরে রাখার কথা আয়াত বলছে। যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস আনা হয়নি।"
+          },
+          {
+            "en": "Then 26:175 closes the passage: and indeed, your Lord, He is the Exalted in Might, the Merciful. The sign has been given, most did not believe, and the names that follow hold might and mercy together. For a reader who has heard Lut's town described, what lies in reach is the first act of a believer: to let the warning land on oneself while it is still a warning, and to be found, if it ever comes to that, inside the single house.",
+            "bn": "এরপর ২৬:১৭৫ আয়াত অংশটি শেষ করে: নিশ্চয়ই তোমার রব, তিনিই মহাপরাক্রমশালী, পরম দয়ালু। নিদর্শন দেওয়া হয়ে গেছে, অধিকাংশ ঈমান আনেনি, আর পরের নাম দুটো পরাক্রম ও দয়াকে একসঙ্গে ধরে রাখে। লূতের জনপদের কথা যে পাঠক শুনেছেন, তাঁর নাগালে আছে মুমিনের প্রথম কাজটি: সতর্কবাণী যতক্ষণ সতর্কবাণী, ততক্ষণেই তাকে নিজের উপর নামতে দেওয়া। আর কখনো যদি সে পরিস্থিতি আসে, তবে নিজেকে খুঁজে পাওয়া সেই একটিমাত্র ঘরের ভেতরে।"
+          }
+        ]
+      }
+    ]
+  },
   "26:176": {
     "sections": [
       {
