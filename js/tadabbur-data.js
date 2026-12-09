@@ -52589,6 +52589,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you earn comes back to you, so never take wealth or delay as a sign of safety: turn back to Allah and set your wrongs right while there is time.",
     "lessonBn": "মানুষ যা কামায় তা তার কাছেই ফিরে আসে। তাই ধনসম্পদ বা পরিণামের দেরিকে নিরাপত্তার আলামত ভাববেন না। সময় থাকতেই আল্লাহর দিকে ফিরে আসুন, আর নিজের অন্যায়গুলো শুধরে নিন।"
+  },
+  "39:55": {
+    "reflectionEn": "After the call not to despair come three commands: turn back to your Lord, submit to Him, and now, follow the best of what was sent down to you from Him, before the punishment comes suddenly while you do not perceive. All of what was sent down is good, so many commentators read the best not as a page to pick but as the command obeyed and the prohibition kept. One reading fills it in: love, fear and hope of Allah, goodwill toward His servants, and the prayer, fasting and charity of the hands. No date is given for the deadline, and that is the point. If I knew it was tomorrow, I would begin tonight. Not knowing, what am I waiting for?",
+    "reflectionBn": "নিরাশ না হওয়ার ডাকের পর পরপর তিনটি আদেশ আসে: রবের দিকে ফিরে এসো, তাঁর কাছে আত্মসমর্পণ করো, আর এবার রবের কাছ থেকে তোমাদের প্রতি যা নাযিল হয়েছে তার উত্তমটির অনুসরণ করো। সময়সীমাও বলে দেওয়া আছে: আযাব আসার আগে, যা আসবে হঠাৎ, তোমরা টেরও পাবে না। নাযিল হওয়া সবটাই তো উত্তম। তাই অনেক মুফাসসির উত্তম বলতে বেছে নেওয়ার মতো কোনো পাতা বোঝেননি। বুঝেছেন পালন করা আদেশ আর মেনে চলা নিষেধ। একটি ব্যাখ্যা তালিকাটা ভরিয়ে দেয়: আল্লাহর প্রতি ভালোবাসা, ভয় আর আশা, তাঁর বান্দাদের কল্যাণকামনা, আর হাতের নামায, রোযা, সদকা। শেষ সময়ের কোনো তারিখ দেওয়া নেই, আসল কথা সেখানেই। যদি জানতাম কালই, আজ রাতেই শুরু করতাম। না জেনে তাহলে আমি কিসের অপেক্ষায় আছি?",
+    "pointsEn": [
+      "Which command of the Qur'an do I already know well and have still not acted on?",
+      "Is there something it forbids that I keep doing because the warning feels far away?",
+      "Of love, fear and hope of Allah, which has grown thin in me lately, and what would feed it?",
+      "What am I postponing on the quiet assumption that I will get notice before the end?",
+      "When I read the Qur'an, do I read to follow it, or only to finish my portion?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন আদেশটা আমি ভালো করেই জানি, অথচ এখনো আমল করিনি?",
+      "কুরআন নিষেধ করেছে এমন কোন কাজ আমি করেই যাচ্ছি, শুধু এই ভেবে যে সতর্কবাণীটা অনেক দূরের?",
+      "আল্লাহর প্রতি ভালোবাসা, ভয় আর আশা, এর কোনটা ইদানীং আমার ভেতরে শুকিয়ে এসেছে? কী দিলে তা আবার সজীব হবে?",
+      "শেষ সময়ের আগে খবর পাব, মনে মনে এমন ধরে নিয়ে কোন কাজটা আমি পিছিয়ে রাখছি?",
+      "কুরআন পড়ার সময় আমি কি মেনে চলার জন্য পড়ি, নাকি কেবল নির্ধারিত অংশটুকু শেষ করার জন্য?"
+    ],
+    "lessonEn": "Act now on the best of what Allah sent down, obeying what He commands and leaving what He forbids, because what is coming will give no notice.",
+    "lessonBn": "আল্লাহ যা নাযিল করেছেন তার উত্তমটির উপর এখনই আমল করুন: তাঁর আদেশ মানুন, নিষেধ ছেড়ে দিন। কারণ যা আসছে, তা আগাম খবর দিয়ে আসবে না।"
   }
 };
 

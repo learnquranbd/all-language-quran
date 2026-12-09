@@ -3007,6 +3007,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:55": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Third Command After Mercy",
+          "bn": "রহমতের ডাকের পর তৃতীয় আদেশ"
+        },
+        "p": [
+          {
+            "en": "Wa-ttabi'u ahsana ma unzila ilaykum min rabbikum: and follow the best of what was sent down to you from your Lord. The verse is sixteen words in Arabic, and it completes a sequence. 39:53 tells those who have transgressed against themselves not to despair of Allah's mercy. 39:54 then gives two commands, turn back to your Lord and submit to Him, before the punishment comes upon you, then you will not be helped. This verse adds a third verb, follow, and sets it under the same limit.",
+            "bn": "ওয়াত্তাবিউ আহসানা মা উনযিলা ইলাইকুম মির রাব্বিকুম: আর তোমাদের রবের কাছ থেকে তোমাদের প্রতি যা নাযিল হয়েছে, তার উত্তমটির অনুসরণ করো। আরবিতে আয়াতটি ১৬টি শব্দের, আর এখানে এসে একটা ধারাবাহিকতা পূর্ণ হয়। যারা নিজেদের উপর বাড়াবাড়ি করেছে, ৩৯:৫৩ তাদের বলে আল্লাহর রহমত থেকে নিরাশ না হতে। তারপর ৩৯:৫৪ দুটি আদেশ দেয়: রবের দিকে ফিরে এসো, তাঁর কাছে আত্মসমর্পণ করো, আযাব আসার আগে, এলে আর কোনো সাহায্য পাবে না। এই আয়াত যোগ করে তৃতীয় ক্রিয়া, অনুসরণ করো। সেটাকেও বেঁধে দেয় একই সময়সীমায়।"
+          },
+          {
+            "en": "As-Sa'di reads the verse as the content of those earlier commands. He introduces it with fa-ajaba ta'ala bi-qawlihi, so He answered, exalted is He, with His words, treating it as a reply that follows on from what came before. He closes his account of the best with a sentence that loops back: whoever follows his Lord's commands in these matters and their like is al-munib al-muslim, he who turns back and submits. Those are the two words of 39:54. On his reading, following the best is what turning back and submitting consist of.",
+            "bn": "সা'দী আয়াতটিকে পড়েন আগের আদেশগুলোর ভেতরের কথা হিসেবে। তিনি শুরু করেন ফাআজাবা তাআলা বিকাওলিহী দিয়ে: তখন মহান আল্লাহ তাঁর এই বাণী দিয়ে জবাব দিলেন। অর্থাৎ আয়াতটি আগের কথারই জবাব, সেখান থেকেই তার শুরু। উত্তমের ব্যাখ্যা তিনি শেষ করেন এমন এক বাক্যে, যা ঘুরে আবার পেছনে ফেরে: এসব বিষয়ে আর এ রকম আরও বিষয়ে যে নিজের রবের আদেশ মেনে চলে, সে-ই আল-মুনীব আল-মুসলিম, ফিরে আসা ও আত্মসমর্পণকারী বান্দা। ৩৯:৫৪-এর দুটি শব্দই এ দুটি। তাঁর পাঠে উত্তমের অনুসরণই হল ফিরে আসা আর আত্মসমর্পণের আসল চেহারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If All of It Is Good",
+          "bn": "সবটাই যদি উত্তম হয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses the command plainly: follow, O people, what your Lord commanded you in His revelation, and avoid what He forbade you in it; that is the best of what was sent down to us from our Lord. Then he raises the obvious objection himself, in the form if someone were to say: is there anything in the Qur'an better than something else in it? His reply opens with a principle: al-Qur'an kulluhu hasan, the Qur'an is good, all of it, and the meaning is not what you imagined.",
+            "bn": "তাবারী আদেশটির সোজা ব্যাখ্যা দেন: হে লোকসকল, তোমাদের রব তাঁর নাযিল করা বাণীতে তোমাদের যা আদেশ করেছেন তা মেনে চলো, আর যা নিষেধ করেছেন তা থেকে দূরে থাকো। আমাদের রবের কাছ থেকে আমাদের প্রতি নাযিল হওয়া বাণীর উত্তম অংশ এটাই। তারপর স্বাভাবিক আপত্তিটা তিনি নিজেই তোলেন, কেউ যদি বলে এই ঢঙে: কুরআনের কোনো অংশ কি অন্য অংশের চেয়ে উত্তম? তাঁর জবাবের শুরু একটি মূলনীতি দিয়ে: আল-কুরআনু কুল্লুহু হাসান, কুরআনের সবটাই উত্তম। তুমি যা ভেবেছ, অর্থ তা নয়।"
+          },
+          {
+            "en": "He then lists what was sent down: command and prohibition, report and parable, stories and argument, promise and threat. The best of all that, he says, is to carry out His command and stop at what He forbade. His reason is short. The prohibition is itself part of what was sent down in the Book, so if people acted on what they were forbidden, they would be acting on its ugliest, bi-aqbahihi. On his reading the superlative does not rank the verses against each other. It ranks what a person does with them.",
+            "bn": "এরপর তিনি গুনে দেখান কী কী নাযিল হয়েছে: আদেশ ও নিষেধ, সংবাদ ও উপমা, কাহিনি ও যুক্তিতর্ক, প্রতিশ্রুতি ও সতর্কবাণী। তাঁর মতে এসবের মধ্যে উত্তম হল তাঁর আদেশ পালন করা, আর যা নিষেধ করেছেন সেখানে থেমে যাওয়া। কারণটা ছোট। নিষেধও কিতাবে নাযিল হওয়া বাণীরই অংশ। তাই মানুষ যদি নিষিদ্ধ কাজে আমল করে, তবে সে আমল করল এর সবচেয়ে মন্দ অংশের উপর, বি-আকবাহিহী। তাঁর পাঠে উত্তম শব্দটি আয়াতগুলোর মধ্যে ছোট-বড় ভাগ করে না। ভাগ করে মানুষ আয়াত নিয়ে কী করে, সেটাকে।"
+          },
+          {
+            "en": "He adds that the people of interpretation said much the same, and brings one of them through his chain: as-Suddi, by way of Asbat, who glosses the best as ma umirtum bihi fi al-kitab, what you were commanded in the Book. Al-Baghawi and al-Qurtubi report as-Suddi in almost the same words: the best is what Allah commanded in His Book. On this line the verse is not asking which page to open first. It is asking which way to act once the page is open.",
+            "bn": "তিনি বলেন, তাফসীরকারেরাও প্রায় একই কথা বলেছেন, আর নিজের সনদে তাঁদের একজনের বক্তব্য আনেন: আসবাতের সূত্রে সুদ্দী। সুদ্দী উত্তমের ব্যাখ্যা দেন মা উমিরতুম বিহী ফিল কিতাব, কিতাবে তোমাদের যা আদেশ করা হয়েছে। বাগাভী আর কুরতুবীও সুদ্দী থেকে প্রায় একই ভাষায় বর্ণনা করেন: উত্তম হল আল্লাহ তাঁর কিতাবে যা আদেশ করেছেন। এই ধারায় আয়াতটি জানতে চায় না, কোন পাতা আগে খুলবেন। জানতে চায়, পাতা খোলার পর কোন পথে চলবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ugly, Lesser and Best",
+          "bn": "মন্দ, নিম্নতর আর উত্তম"
+        },
+        "p": [
+          {
+            "en": "Most of the commentaries begin by naming what was sent down. Ibn Kathir's Arabic says it is al-Qur'an al-'azim, the mighty Qur'an, and the Muyassar, al-Baghawi and al-Qurtubi also say the Qur'an. Al-Baghawi adds at once that the Qur'an is good, all of it, and gives the verse's meaning in the words of al-Hasan: iltazimu ta'atahu wa-jtanibu ma'siyatahu, hold fast to obedience and keep away from disobedience. Al-Qurtubi reports the same sentence from al-Hasan, and the Muyassar says it without a name: so carry out its commands and avoid its prohibitions.",
+            "bn": "বেশির ভাগ তাফসীর শুরুতেই বলে দেয়, কী নাযিল হয়েছে। ইবন কাসীরের আরবি তাফসীর বলে, তা আল-কুরআনুল আযীম, মহান কুরআন। মুয়াসসার, বাগাভী আর কুরতুবীও বলেন, কুরআন। বাগাভী সঙ্গে সঙ্গে যোগ করেন, কুরআনের সবটাই উত্তম, আর আয়াতের অর্থ দেন হাসানের ভাষায়: ইলতাযিমূ তাআতাহু ওয়াজতানিবূ মা'সিয়াতাহু, আনুগত্য আঁকড়ে ধরো, নাফরমানি থেকে দূরে থাকো। কুরতুবীও হাসান থেকে একই বাক্য বর্ণনা করেন। আর মুয়াসসার কারও নাম না নিয়ে কথাটা বলে: তাই এর আদেশগুলো পালন করো, নিষেধগুলো এড়িয়ে চলো।"
+          },
+          {
+            "en": "Al-Baghawi then gives a reason of his own. The Qur'an mentions the ugly, al-qabih, so that you avoid it; it mentions the lesser, al-adwan, so that you do not desire it; and it mentions the best, al-ahsan, so that you prefer it. At-Tabari's scale had two ends, the commanded and the forbidden. Al-Baghawi's has a middle step between the ugly and the best, which the reader is told not to desire. He gives no examples for any of the three, so the triad is best kept as he states it.",
+            "bn": "এরপর বাগাভী নিজের একটি কারণ দেখান। কুরআন মন্দের কথা বলে, আল-কাবীহ, যাতে আপনি তা এড়িয়ে চলেন। নিম্নতরের কথা বলে, আল-আদওয়ান, যাতে আপনি তার প্রতি আকৃষ্ট না হন। আর উত্তমের কথা বলে, আল-আহসান, যাতে আপনি সেটাকেই বেছে নেন। তাবারীর মাপকাঠির ছিল দুটি প্রান্ত: আদেশ আর নিষেধ। বাগাভীর মাপকাঠিতে মন্দ আর উত্তমের মাঝখানে আরেকটি ধাপ আছে, যার প্রতি আকৃষ্ট না হতে বলা হয়েছে। তিনটির কোনোটিরই উদাহরণ তিনি দেননি। তাই তিন ভাগের কথাটা তাঁর ভাষাতেই রেখে দেওয়া ভালো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Best Is Meant",
+          "bn": "উত্তম বলতে কোনটি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gathers the widest range of answers. After al-Hasan and as-Suddi he reports Ibn Zayd: it means al-muhkamat, the verses of settled meaning, wa-kilu 'ilma al-mutashabihi ila 'ilmihi, and leave the knowledge of the ambiguous to His knowledge. The pair of terms is the Qur'an's own. 3:7 divides the Book into muhkamat and mutashabihat, and uses this verse's verb for those with deviation in their hearts, who follow what is ambiguous in it. On Ibn Zayd's reading, the best to be followed is the clear.",
+            "bn": "সবচেয়ে বেশি উত্তর জড়ো করেছেন কুরতুবী। হাসান আর সুদ্দীর পর তিনি আনেন ইবন যায়দের মত: এর অর্থ আল-মুহকামাত, যেসব আয়াতের অর্থ স্থির ও স্পষ্ট। ওয়া কিলূ ইলমাল মুতাশাবিহি ইলা ইলমিহী, আর মুতাশাবিহের জ্ঞান তাঁর জ্ঞানের উপর ছেড়ে দাও। পরিভাষা দুটি কুরআনেরই। ৩:৭ কিতাবকে মুহকামাত আর মুতাশাবিহাতে ভাগ করে, আর এই আয়াতের ক্রিয়াটিই ব্যবহার করে তাদের বেলায়, যাদের অন্তরে বক্রতা আছে: তারা এর অস্পষ্ট অংশের পেছনে চলে। ইবন যায়দের পাঠে তাই অনুসরণের যোগ্য উত্তম হল স্পষ্ট অংশ।"
+          },
+          {
+            "en": "Al-Qurtubi goes on with wa qala, and he said, giving no new name, so the next statement continues Ibn Zayd's: Allah sent down the Torah, the Injil and the Zabur, then sent down the Qur'an and commanded that it be followed, so it is the best, and it is the inimitable. Ma'arif al-Qur'an, citing al-Qurtubi, takes the same line. The whole Qur'an is ahsan, it says, and it can be called the best and most perfect also in the sense that, of all the scriptures revealed by Allah, it is the best.",
+            "bn": "এরপর কুরতুবী লেখেন ওয়া কালা, আর তিনি বললেন। নতুন কোনো নাম নেই, তাই পরের কথাটিও ইবন যায়দেরই: আল্লাহ তাওরাত, ইনজীল ও যাবুর নাযিল করেছেন, তারপর নাযিল করেছেন কুরআন এবং তার অনুসরণের আদেশ দিয়েছেন। তাই কুরআনই উত্তম, আর কুরআনই অলৌকিক, যার মতো কিছু আনা যায় না। মাআরিফুল কুরআন কুরতুবীর বরাতে একই পথে চলে। তার ভাষায়, গোটা কুরআনই আহসান। আর আল্লাহর নাযিল করা সব কিতাবের মধ্যে কুরআন সর্বোত্তম ও পূর্ণতম, এই অর্থেও তাকে উত্তম বলা যায়।"
+          },
+          {
+            "en": "Four more views come under qila, it is said, with no one named. The Qur'an is the best because it abrogates and judges over the earlier books. Or the best is pardon, because Allah gave His Prophet ﷺ the choice between pardon and retaliation. Or what Allah taught the Prophet ﷺ that is not Qur'an is good, and what He revealed to him as Qur'an is the best. Or the best of what was sent down is the reports of past nations. Al-Qurtubi sets them side by side and chooses none, and neither does this article.",
+            "bn": "আরও চারটি মত আসে কীলা দিয়ে, অর্থাৎ বলা হয়েছে, কারও নাম ছাড়া। কুরআন উত্তম, কারণ তা আগের কিতাবগুলোর বিধান রহিত করে এবং সেগুলোর উপর ফয়সালা দেয়। অথবা উত্তম হল ক্ষমা, কারণ আল্লাহ তাঁর নবী ﷺ-কে ক্ষমা আর কিসাসের মধ্যে বেছে নেওয়ার এখতিয়ার দিয়েছিলেন। অথবা আল্লাহ নবী ﷺ-কে কুরআন ছাড়া যা শিখিয়েছেন তা ভালো, আর কুরআন হিসেবে যা ওহী করেছেন তা সর্বোত্তম। অথবা নাযিল হওয়া বাণীর উত্তম অংশ হল অতীত জাতিগুলোর সংবাদ। কুরতুবী মতগুলো পাশাপাশি রাখেন, কোনোটিকে বেছে নেন না। এই লেখাও বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Love Within, Prayer Without",
+          "bn": "ভেতরে ভালোবাসা, বাইরে নামায"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di fills the phrase with deeds. The best of what was sent down, he says, is what Allah commanded of the inner actions, al-a'mal al-batina: love of Allah, khashya and khawf, both of them fear of Him, hope in Him, sincere goodwill toward His servants and loving good for them, and leaving whatever opposes these. And of the outer actions, al-a'mal az-zahira: prayer, zakat, fasting, hajj, charity, and the many kinds of ihsan, of doing good. That, he says, is the best of what was sent down to us from our Lord.",
+            "bn": "সা'দী কথাটিকে আমল দিয়ে ভরে তোলেন। তাঁর মতে নাযিল হওয়া বাণীর উত্তম অংশ হল আল্লাহ যেসব আমলের আদেশ দিয়েছেন সেগুলো। ভেতরের আমল, আল-আমালুল বাতিনা: আল্লাহকে ভালোবাসা, খাশইয়া ও খাওফ, দুটোই তাঁকে ভয় করা, তাঁর কাছে আশা রাখা, তাঁর বান্দাদের প্রতি আন্তরিক কল্যাণকামনা ও তাদের জন্য ভালো চাওয়া, আর এসবের বিপরীত সবকিছু ছেড়ে দেওয়া। আর বাইরের আমল, আল-আমালুয যাহিরা: নামায, যাকাত, রোযা, হজ্জ, সদকা, আর নানা রকম ইহসান বা সৎকর্ম। তিনি বলেন, আমাদের রবের কাছ থেকে আমাদের প্রতি নাযিল হওয়া বাণীর উত্তম অংশ এটাই।"
+          },
+          {
+            "en": "Set beside at-Tabari, the readings meet: for both, the best is a matter of commands carried out, not a section of the text. As-Sa'di's list adds the heart's work, and it counts goodwill toward people among the commands. That changes how the verse is heard. The best of what was sent down includes things nobody else can check: whether love of Allah is growing, whether fear of Him is real, whether a person truly wishes good for others. Only Allah sees whether these are being followed.",
+            "bn": "তাবারীর পাশে রাখলে দুই পাঠ এক জায়গায় মেলে। দুজনের কাছেই উত্তম মানে পালন করা আদেশ, লেখার কোনো অংশ নয়। সা'দীর তালিকা যোগ করে অন্তরের কাজ, আর মানুষের প্রতি কল্যাণকামনাকেও আদেশের মধ্যে গোনে। এতে আয়াতটা শোনার ধরন বদলে যায়। নাযিল হওয়া বাণীর উত্তম অংশে এমন জিনিসও আছে, যা অন্য কেউ যাচাই করতে পারে না: আল্লাহর প্রতি ভালোবাসা বাড়ছে কি না, তাঁর ভয় খাঁটি কি না, অন্যের জন্য সত্যিই ভালো চাওয়া হচ্ছে কি না। এগুলো মানা হচ্ছে কি না, তা দেখেন কেবল আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Covered Before It Is Known",
+          "bn": "জানার আগেই যা ঢেকে ফেলে"
+        },
+        "p": [
+          {
+            "en": "Min qabli an ya'tiyakumu al-'adhabu baghtatan wa antum la tash'urun: before the punishment comes upon you suddenly while you do not perceive. At-Tabari brings as-Suddi's gloss: before Allah's punishment comes upon you fuj'atan, all at once, and wa antum la tash'urun means you do not know of it hatta yaghshakum, until it covers you. The Muyassar says the same in fewer words: fuj'atan, and you do not know of it. Al-Baghawi and al-Qurtubi quote the clause and add no gloss to it.",
+            "bn": "মিন কাবলি আন ইয়াতিয়াকুমুল আযাবু বাগতাতাও ওয়া আনতুম লা তাশউরূন: তোমাদের উপর আযাব হঠাৎ এসে পড়ার আগে, যখন তোমরা টেরও পাবে না। তাবারী সুদ্দীর ব্যাখ্যা আনেন: আল্লাহর আযাব ফুজআতান, আচমকা এসে পড়ার আগে। আর ওয়া আনতুম লা তাশউরূন মানে, তোমরা তা জানবে না, হাত্তা ইয়াগশাকুম, যতক্ষণ না তা তোমাদের ঢেকে ফেলে। মুয়াসসার কম কথায় একই কথা বলে: ফুজআতান, আর তোমরা তা জানবে না। বাগাভী ও কুরতুবী বাক্যাংশটি উদ্ধৃত করেন, কোনো ব্যাখ্যা যোগ করেন না।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic turns the clause another way: min haythu la ta'lamuna wa la tash'urun, from where you neither know nor perceive, and the abridged English has without you realizing it. As-Suddi's gloss looks at the moment of arrival; Ibn Kathir's looks at its direction, the side it comes from. None of the commentaries fetched says which punishment is meant, whether in this world or the next, so the question is left open here as they leave it.",
+            "bn": "ইবন কাসীরের আরবি তাফসীর বাক্যাংশটিকে অন্য দিক থেকে দেখে: মিন হাইসু লা তা'লামূনা ওয়া লা তাশউরূন, এমন দিক থেকে, যা তোমরা জানো না, টেরও পাও না। সংক্ষিপ্ত ইংরেজি সংস্করণে আছে: তোমাদের বুঝতে না দিয়েই। সুদ্দীর ব্যাখ্যার নজর আসার মুহূর্তের দিকে। ইবন কাসীরের নজর তার দিকের প্রতি, কোন দিক থেকে তা আসে। কোন আযাবের কথা বলা হচ্ছে, দুনিয়ার না আখিরাতের, সংগৃহীত তাফসীরগুলোর কোনোটিই তা বলে না। তাই এখানেও প্রশ্নটা খোলা থাকে, যেমন তাঁরা রেখেছেন।"
+          },
+          {
+            "en": "Set against 39:54, the wording shifts. There the punishment comes and then you will not be helped; here the same clause returns, and the warning moves from its outcome to its manner: suddenly, while you do not perceive. As-Sa'di closes his comment on the verse with one sentence: wa kullu hadha haththun 'ala al-mubadara wa-ntihazi al-fursa, all of this urges hastening and seizing the opportunity. The word baghtatan has fuller treatment in the articles on 6:47, 12:107 and 26:202.",
+            "bn": "৩৯:৫৪-এর পাশে রাখলে শব্দের বদলটা চোখে পড়ে। সেখানে আযাব আসে, তারপর আর সাহায্য মেলে না। এখানে একই বাক্যাংশ ফিরে আসে, আর সতর্কবাণীর নজর পরিণতি থেকে সরে যায় আসার ধরনে: হঠাৎ, তোমরা টেরও পাবে না। সা'দী আয়াতটির আলোচনা শেষ করেন একটি বাক্যে: ওয়া কুল্লু হাযা হাসসুন আলাল মুবাদারাতি ওয়ান্তিহাযিল ফুরসা, এসবই তাড়াতাড়ি এগিয়ে যাওয়ার আর সুযোগ কাজে লাগানোর তাগিদ। বাগতাতান শব্দের বিস্তারিত আলোচনা আছে ৬:৪৭, ১২:১০৭ ও ২৬:২০২ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ahsan Elsewhere in Az-Zumar",
+          "bn": "যুমারের অন্য আয়াতে আহসান"
+        },
+        "p": [
+          {
+            "en": "The surah has used this superlative twice before. 39:18 praises those who listen to speech and follow the best of it, fa-yattabi'una ahsanahu: the same verb and the same word, there describing people Allah has guided, here addressed as a command. 39:23 says that Allah has sent down ahsana al-hadith, the best statement, a consistent Book; that verse has its own article. Read together, the three verses move from what was sent down, to the people who follow its best, to the instruction to be among them.",
+            "bn": "এই সূরায় শব্দটি এর আগে দুবার এসেছে। ৩৯:১৮ প্রশংসা করে তাদের, যারা কথা শোনে এবং তার উত্তমটির অনুসরণ করে, ফাইয়াত্তাবিঊনা আহসানাহু। একই ক্রিয়া, একই শব্দ। সেখানে তা আল্লাহর হিদায়াত পাওয়া মানুষের বর্ণনা, এখানে সরাসরি আদেশ। ৩৯:২৩ বলে, আল্লাহ নাযিল করেছেন আহসানাল হাদীস, সর্বোত্তম বাণী, সামঞ্জস্যপূর্ণ এক কিতাব। সে আয়াতের আলাদা লেখা আছে। তিনটি আয়াত একসঙ্গে পড়লে একটা ধারা দেখা যায়: যা নাযিল হয়েছে, যারা তার উত্তমটির অনুসরণ করে, আর তাদের দলে থাকার আদেশ।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it or names an occasion of revelation for it, so it is read here through its own wording and its place in the passage. That place matters for whom it addresses. At-Tabari's gloss speaks to ayyuha an-nas, O people, in general. The passage itself began in 39:53 with ya 'ibadiya, O My servants who have transgressed against themselves. Either way, the hearer is not a third party being described, but the person being spoken to.",
+            "bn": "এই আয়াতের জন্য সংগৃহীত তাফসীরগুলোর কোনোটি এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো উপলক্ষও বলেনি। তাই এখানে আয়াতটি পড়া হচ্ছে তার নিজের শব্দ আর আলোচনায় তার অবস্থান দিয়ে। কাকে সম্বোধন করা হচ্ছে, সে প্রশ্নে অবস্থানটা জরুরি। তাবারীর ব্যাখ্যা সম্বোধন করে আইয়্যুহান নাস, হে লোকসকল, অর্থাৎ সবাইকে। আর আলোচনাটির শুরু ৩৯:৫৩-এ, ইয়া ইবাদিয়া দিয়ে: হে আমার বান্দারা, যারা নিজেদের উপর বাড়াবাড়ি করেছ। যেভাবেই পড়ুন, শ্রোতা এখানে দূরের কোনো তৃতীয় পক্ষ নয়। সম্বোধন তাকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read as Addressed to Me",
+          "bn": "নিজেকে উদ্দেশ করে পড়া"
+        },
+        "p": [
+          {
+            "en": "That is also why the verse must not be turned outward. It addresses those who have transgressed against themselves and warns of a punishment that comes without notice. It describes what the text describes and licenses nothing against any living person or community. It gives nobody the right to name a calamity that has struck someone as this punishment, or to say of anyone that it reached them unaware. Its warning is for the listener about the listener, and its remedy, following the best, is the listener's work too.",
+            "bn": "এ কারণেই আয়াতটিকে অন্যের দিকে ঘুরিয়ে দেওয়া চলে না। আয়াতটি সম্বোধন করে তাদের, যারা নিজেদের উপর বাড়াবাড়ি করেছে, আর সতর্ক করে এমন আযাব সম্পর্কে, যা খবর দিয়ে আসে না। আয়াতের ভাষা যা বর্ণনা করে, আয়াত শুধু সেটুকুই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি তা দেয় না। কারও উপর নেমে আসা বিপদকে এই আযাব বলে চিহ্নিত করার, কিংবা কারও সম্পর্কে এ কথা বলার যে আযাব তাকে বেখবর অবস্থায় ধরেছে, কোনো অধিকার এ আয়াত কাউকে দেয় না। এর সতর্কবাণী শ্রোতার জন্য, শ্রোতার নিজের সম্পর্কে। আর এর প্রতিকার, উত্তমের অনুসরণ, সেটাও শ্রোতারই কাজ।"
+          },
+          {
+            "en": "What the verse leaves, then, is a practical question: which command, already known, is still waiting? On at-Tabari's reading, following the best means doing what was commanded and stopping at what was forbidden. On as-Sa'di's, it also means love, fear and hope of Allah, and goodwill toward His servants. Both can begin today in a small, fixed form: an obligation done on time, a forbidden habit set down, a kindness given without being asked. The verse names no date for what is coming, and that silence is the reason not to wait.",
+            "bn": "তাহলে আয়াতটি হাতে রেখে যায় একটা বাস্তব প্রশ্ন: কোন আদেশটা জানা থাকা সত্ত্বেও এখনো অপেক্ষায় পড়ে আছে? তাবারীর পাঠে উত্তমের অনুসরণ মানে আদেশ পালন আর নিষেধের সীমায় থেমে যাওয়া। সা'দীর পাঠে এর সঙ্গে আছে আল্লাহর প্রতি ভালোবাসা, ভয় ও আশা, আর তাঁর বান্দাদের কল্যাণকামনা। দুটোই আজ শুরু করা যায়, ছোট আর নির্দিষ্ট কোনো রূপে: সময়মতো আদায় করা একটা ফরয, ছেড়ে দেওয়া একটা নিষিদ্ধ অভ্যাস, না চাইতেই করা একটা উপকার। যা আসছে, আয়াত তার কোনো তারিখ বলে না। অপেক্ষা না করার কারণ ওই নীরবতাই।"
+          }
+        ]
+      }
+    ]
+  },
   "39:56": {
     "sections": [
       {
