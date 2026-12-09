@@ -7875,6 +7875,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:109": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Builders, One Question",
+          "bn": "দুই নির্মাতা, এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The verse follows the command of 9:108, which barred the Prophet ﷺ from ever standing in the mosque built for harm and pointed him to a mosque founded on taqwa from its first day. Now the comparison is turned into a question. As-Sa'di introduces it this way: having forbidden the one mosque, Allah then ranked mosques against each other according to the aims of the people who built them and how far those aims agreed with His pleasure.",
+            "bn": "৯:১০৮ আয়াতে নবী ﷺ-কে ক্ষতির উদ্দেশ্যে বানানো মাসজিদে কখনো দাঁড়াতে নিষেধ করা হয়েছে, আর দেখিয়ে দেওয়া হয়েছে সেই মাসজিদ, যার ভিত প্রথম দিন থেকেই তাকওয়ার উপর। এ আয়াত সেখান থেকেই শুরু, তবে তুলনাটা এবার প্রশ্নের আকারে। সা'দী প্রসঙ্গটা এভাবে ধরান: একটি মাসজিদ নিষিদ্ধ করার পর আল্লাহ মাসজিদগুলোর মর্যাদায় পার্থক্য টানলেন। মাপকাঠি হলো নির্মাতাদের উদ্দেশ্য, আর সে উদ্দেশ্য তাঁর সন্তুষ্টির সঙ্গে কতটা মেলে।"
+          },
+          {
+            "en": "Al-Qurtubi classes the opening a-fa-man as a question whose meaning is affirmation: the listener is not asked for information but led to state the answer himself. Ibn Kathir gives that answer outright. The man who founded his building on fear of Allah and His pleasure is not equal to the man who built a mosque for harm and for the other aims that 9:107 has already named. Those builders, he says, laid their building on the edge of a bank about to collapse.",
+            "bn": "শুরুর আফামান শব্দটিকে কুরতুবী এমন প্রশ্ন বলেন, যার অর্থ স্বীকারোক্তি আদায়। শ্রোতার কাছে তথ্য চাওয়া হচ্ছে না, তাকে দিয়ে উত্তরটা বলিয়ে নেওয়া হচ্ছে। ইবন কাসীর উত্তরটা সরাসরি দিয়ে দেন। যে আল্লাহর ভয় আর তাঁর সন্তুষ্টির উপর ভিত গেঁথেছে, আর যে মাসজিদ বানিয়েছে ক্ষতির জন্য এবং ৯:১০৭ আয়াতে বলা বাকি উদ্দেশ্যগুলোর জন্য, এ দুজন সমান নয়। তাঁর ভাষায়, ওরা ঘর তুলেছে ধসে পড়ার মুখে থাকা পাড়ের কিনারায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Founder Named or Building Named",
+          "bn": "কর্তার নাম, নাকি ঘরের নাম"
+        },
+        "p": [
+          {
+            "en": "The first verb is read two ways. Al-Baghawi reports that Nafi' and Ibn 'Amir read ussisa bunyanuhu, with the verb passive and building in the nominative in both halves: whose building was founded. The others read assasa bunyanahu, active, with the man as founder. Al-Qurtubi lists the reader Ibn Kathir, Abu 'Amr, Hamza and al-Kisa'i for the active form, and gives it as the choice of Abu 'Ubayd, because so many read it and because it names the doer. At-Tabari credits the passive to some readers of Madinah.",
+            "bn": "প্রথম ক্রিয়াটি দুইভাবে পড়া হয়। বাগাভী জানান, নাফি' ও ইবন আমির পড়েছেন উস্সিসা বুনইয়ানুহু: ক্রিয়া কর্মবাচ্যে, আর দুই অংশেই ঘর শব্দটি কর্তার অবস্থানে। মানে, যার ঘরের ভিত গাঁথা হলো। বাকিরা পড়েছেন আস্সাসা বুনইয়ানাহু, কর্তৃবাচ্যে, যেখানে মানুষটি নিজেই ভিত গাঁথে। কুরতুবী এ পাঠের কারীদের নাম দেন: কারী ইবন কাসীর, আবু আমর, হামযা ও কিসাঈ। তিনি জানান, আবু উবাইদ এ পাঠটিই বেছে নিয়েছেন, কারণ অনেকে এভাবে পড়েছেন আর এতে কাজের কর্তার নাম আছে। তাবারী কর্মবাচ্যের পাঠকে মদীনার কিছু কারীর বলে উল্লেখ করেন।"
+          },
+          {
+            "en": "Both readings, at-Tabari says, agree in meaning, so whichever a reciter follows, he is right; yet the reading that turns the verb onto the man, since he is the founder, pleases him more. Al-Qurtubi records rarer forms too: Nasr ibn 'Asim's variants, which put a noun for foundation before bunyanihi, and a sixth reading from Abu Hatim. He notes that Sibawayh relayed 'Isa ibn 'Umar's taqwan, with tanwin, and rejected it, saying he did not know its grounds.",
+            "bn": "তাবারী বলেন, দুই পাঠের অর্থ একই, তাই কারী যেটাই পড়ুন, ঠিকই পড়লেন। তবু যে পাঠে ক্রিয়াটি মানুষটির দিকে ফেরে, কারণ ভিত তো সে-ই গাঁথে, সেটাই তাঁর বেশি পছন্দ। কুরতুবী আরও কিছু বিরল পাঠ লিখে রাখেন। নাসর ইবন আসিমের কয়েকটি পাঠে বুনইয়ানিহি শব্দের আগে ভিত অর্থের একটি বিশেষ্য বসে, আর আবু হাতিম ষষ্ঠ একটি পাঠ বর্ণনা করেন। তিনি এটাও জানান যে সীবাওয়াইহ ঈসা ইবন উমারের তানউইনসহ তাকওয়ান পাঠটি উল্লেখ করে প্রত্যাখ্যান করেছেন, বলেছেন এর কোনো ভিত্তি তাঁর জানা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sincerity Joined to Following",
+          "bn": "ইখলাসের সঙ্গে অনুসরণ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari paraphrases it as a question to the listeners: which of these builders of mosques is better in your eyes? Those who began their mosque on fear of Allah, by obeying Him in the building and performing what He made obligatory, with Allah pleased with what they built and did; or those who began theirs on the edge of a crumbling bank? Al-Baghawi reads it as seeking taqwa and the pleasure of Allah.",
+            "bn": "তাবারী আয়াতটিকে শ্রোতাদের সামনে রাখা প্রশ্ন হিসেবে খুলে বলেন: হে লোকেরা, তোমাদের বিচারে মাসজিদ নির্মাতাদের মধ্যে কারা উত্তম? যারা মাসজিদের গোড়াপত্তন করেছে আল্লাহকে ভয় করে, নির্মাণে তাঁর আনুগত্য করে, তাঁর ফরজগুলো আদায় করে, আর আল্লাহও তাদের গড়া ঘর ও কাজে সন্তুষ্ট? নাকি যারা গোড়াপত্তন করেছে ধসে পড়া পাড়ের কিনারায়? বাগাভীর ব্যাখ্যায় এর অর্থ তাকওয়া আর আল্লাহর সন্তুষ্টির খোঁজ।"
+          },
+          {
+            "en": "As-Sa'di separates the two nouns and gives each its own work. Taqwa from Allah, he says, means a sound intention and sincerity. Ridwan means that the building agreed with His command. So the builder joined in his deed ikhlas and mutaba'a, sincerity and following. Read this way, the verse sets two conditions, not one. It follows that a deed may be done for Allah and yet not in the way He asked, or shaped exactly as He asked and done for someone else.",
+            "bn": "সা'দী দুটি শব্দকে আলাদা করে প্রত্যেকটির কাজ বুঝিয়ে দেন। তাঁর মতে আল্লাহর পক্ষ থেকে তাকওয়া মানে নেক নিয়ত ও ইখলাস। আর রিদওয়ান মানে নির্মাণটা আল্লাহর হুকুমের সঙ্গে মিলে যাওয়া। ফলে নির্মাতা তার আমলে দুটো জিনিস একত্র করেছে: ইখলাস আর মুতাবা'আ, অর্থাৎ খাঁটি নিয়ত আর অনুসরণ। এভাবে পড়লে আয়াতে শর্ত একটি নয়, দুটি। তাহলে এমনও হতে পারে যে কোনো আমল আল্লাহর জন্যই করা হলো, কিন্তু তিনি যেভাবে বলেছেন সেভাবে নয়। আবার হুবহু তাঁর বলা পদ্ধতিতে হলো, কিন্তু অন্য কারও জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bank the Floods Ate",
+          "bn": "স্রোতে খাওয়া পাড়"
+        },
+        "p": [
+          {
+            "en": "Shafa is the lip or rim: at-Tabari glosses it as the edge, al-Qurtubi as the border and limit. At-Tabari defines juruf, among wells, as a well whose sides have not been built up with a lining, and al-Baghawi likewise calls it the well that has not been lined. Al-Baghawi then quotes Abu 'Ubayda: it is the hollow, and what the torrent tears from the valleys, so that the ground is washed out and left weak. Al-Qurtubi adds that its root is jarf, uprooting a thing from its base.",
+            "bn": "শাফা মানে কিনারা। তাবারী একে বলেন প্রান্ত, কুরতুবী বলেন ধার ও সীমা। তাবারী জুরুফের সংজ্ঞা দেন কুয়ার ভাষায়: যে কুয়ার পাড় গেঁথে বাঁধানো হয়নি। বাগাভীও বলেন, এটা সেই কুয়া যার পাড় বাঁধানো নয়। এরপর তিনি আবু উবাইদার কথা আনেন: জুরুফ হলো গর্ত, আর উপত্যকার যে অংশ ঢলের পানি টেনে নিয়ে যায়। পানিতে মাটি সরে গিয়ে জায়গাটা দুর্বল হয়ে পড়ে থাকে। কুরতুবী যোগ করেন, এর মূল জারফ, অর্থাৎ কোনো কিছুকে গোড়া থেকে উপড়ে নেওয়া।"
+          },
+          {
+            "en": "Al-Baghawi reports juruf read with a still ra', jurf, by Abu 'Amr, Hamza and Abu Bakr, and with a vowel by the rest; both, he says, are dialects. Al-Qurtubi names Abu Bakr and Hamza for jurf. Then har, collapsing. At-Tabari and al-Baghawi explain it as ha'ir with its letters turned round, as Arabs say both shaki and sha'ik of a man bristling with weapons; al-Qurtubi gives the same from az-Zajjaj. Abu Hatim, he adds, took the base as hawir; al-Kisa'i allowed both waw and ya'.",
+            "bn": "বাগাভী জানান, আবু আমর, হামযা ও আবু বকর জুরুফকে রা সাকিন দিয়ে জুরফ পড়েছেন, বাকিরা রা-তে পেশ দিয়ে। তাঁর মতে দুটোই আরবদের দুই উপভাষা। কুরতুবী জুরফ পাঠের জন্য আবু বকর ও হামযার নাম নেন। এরপর হার, অর্থাৎ ধসে পড়া। তাবারী ও বাগাভী বলেন, শব্দটি আসলে হাইর, অক্ষর উল্টে হার হয়েছে। যেমন অস্ত্রসজ্জিত লোককে আরবরা শাকি ও শাইক দুটোই বলে। কুরতুবী একই কথা যাজ্জাজ থেকে আনেন। তিনি আরও জানান, আবু হাতিমের মতে মূল রূপ হাভির, আর কিসাঈর মতে শব্দটি ওয়াও ও ইয়া দুই ধাতুতেই পাওয়া যায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws the picture for a modern reader. The ground under the second building has been eaten away from inside by flowing water, while its surface looks solid and smooth. Whoever builds there will see the whole thing come down at once. As-Sa'di's gloss of har is worn out, already giving way to ruin, and the Muyassar's is the edge of a pit ready to fall. In each account, the danger is invisible from where the builder stands.",
+            "bn": "মাআরিফুল কুরআন আজকের পাঠকের জন্য ছবিটা এঁকে দেয়। দ্বিতীয় ঘরের নিচের মাটি ভেতর থেকে বয়ে চলা পানিতে ক্ষয়ে গেছে, অথচ উপরটা দেখতে শক্ত আর সমান। ওখানে কেউ ঘর তুললে পুরোটাই একসঙ্গে ভেঙে পড়বে, এটা জানা কথা। সা'দীর ব্যাখ্যায় হার মানে জীর্ণ, ভেঙে পড়ার পথে। মুয়াসসার বলে, এমন গর্তের কিনারা যা পড়ে যেতে বসেছে। প্রতিটি বর্ণনায় বিপদটা নির্মাতার দাঁড়ানোর জায়গা থেকে চোখে পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Building Without Insight",
+          "bn": "দৃষ্টি ছাড়াই গাঁথুনি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari calls this a mathal, a parable. Which of the two parties is better, he asks, and which of the two buildings is firmer? The man who began his foundation on obedience to Allah, knowing that his building is obedience and that Allah is pleased with it; or the man who began it on hypocrisy and misguidance, without insight into whether his act is right or wrong, so that he never knows when its error and his great sin will become plain to him and bring it down?",
+            "bn": "তাবারী একে বলেন মাসাল, অর্থাৎ উপমা। তাঁর প্রশ্ন: দুই দলের মধ্যে কোনটি উত্তম, আর দুই ঘরের কোনটি বেশি মজবুত? যে আল্লাহর আনুগত্যের উপর ভিত শুরু করেছে, জেনে-বুঝে যে তার এ নির্মাণ আনুগত্য আর আল্লাহ এতে সন্তুষ্ট, সে? নাকি যে শুরু করেছে নিফাক আর গোমরাহির উপর? তার কাজ ঠিক না ভুল, সে বিষয়ে তার কোনো অন্তর্দৃষ্টি নেই। তাই সে জানে না কখন তার কাজের ভুল আর গুনাহর বিশালতা তার সামনে খুলে যাবে, আর ঘরটা ধসিয়ে দেবে।"
+          },
+          {
+            "en": "His image completes the thought. Such a man is like one building on the bank of a well with nothing to hold back the floodwater, its soil damp and loose, which the torrents will not leave standing long before they demolish and scatter it. Al-Qurtubi frames the same parable in one line: is he who founded his building on Islam better, or he who founded it on shirk and hypocrisy? Al-Baghawi relays from Ibn 'Abbas that it was hypocrisy which brought them to the Fire.",
+            "bn": "তাঁর উপমা কথাটা পূর্ণ করে। এমন লোক যেন কুয়ার পাড়ে ঘর তুলছে, যেখানে ঢলের পানি আটকানোর কিছু নেই। মাটি ভেজা আর ঝুরঝুরে, ঢল বেশিদিন ঘরটাকে দাঁড়িয়ে থাকতে দেবে না, ভেঙে ছড়িয়ে দেবে। কুরতুবী একই উপমা এক বাক্যে বলেন: যে ইসলামের উপর ভিত গেঁথেছে সে উত্তম, নাকি যে শিরক আর নিফাকের উপর গেঁথেছে? বাগাভী ইবন আব্বাস (রাঃ)-এর কথা আনেন: নিফাকই তাদের আগুনে পৌঁছে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fell With the Builder",
+          "bn": "নির্মাতাকে নিয়েই পতন"
+        },
+        "p": [
+          {
+            "en": "Fa-nhara bihi: so it collapsed with him. Al-Qurtubi gives two ways to read it. In the first, the bank is the subject: the bank collapsed with the building into the Fire, the pronoun being masculine because jurf is masculine. In the second, the pronoun in bihi returns to the man, the builder: it collapsed with the man who founded his building on something other than taqwa. At-Tabari takes the first, the crumbling bank scattering with its building into the Fire of Jahannam. Al-Baghawi takes the second: it fell with the builder.",
+            "bn": "ফানহারা বিহি: অতঃপর তা তাকে নিয়ে ধসে পড়ল। কুরতুবী এর দুটি পড়া দেখান। প্রথমটিতে কর্তা হলো পাড়: পাড়টি ঘরসহ আগুনে ধসে পড়ল। সর্বনামটি পুংলিঙ্গ, কারণ জুরফ শব্দটি পুংলিঙ্গ। দ্বিতীয়টিতে বিহি-র সর্বনাম ফেরে মানুষটির দিকে, মানে নির্মাতার দিকে: পাড় ধসে পড়ল তাকে নিয়েই, যে তাকওয়া ছাড়া অন্য কিছুর উপর ভিত গেঁথেছিল। তাবারী প্রথম পড়াটি নেন: ঝুরঝুরে পাড়টি তার ঘরসহ জাহান্নামের আগুনে ছড়িয়ে পড়ল। বাগাভী নেন দ্বিতীয়টি: নির্মাতাকে নিয়ে পড়ে গেল।"
+          },
+          {
+            "en": "At-Tabari adds early glosses. Ibn 'Abbas said that bihi here means its foundations: it was the base itself that went into the Fire. Ad-Dahhak said it means it fell down with it. Qatada, in at-Tabari's chain, swore: by Allah, it did not stop short of falling into the Fire. Al-Baghawi sums up the picture: building this mosque of harm was like building on the brink of Jahannam, which then caves in with its people inside.",
+            "bn": "তাবারী প্রথম যুগের কিছু ব্যাখ্যাও আনেন। ইবন আব্বাস (রাঃ) বলেছেন, এখানে বিহি মানে তার ভিতগুলো: আগুনে নেমে গেছে খোদ গোড়াটাই। দাহহাক বলেছেন, এর অর্থ তাকে নিয়ে হুড়মুড়িয়ে পড়ল। তাবারীর সনদে কাতাদা কসম খেয়ে বলেছেন: আল্লাহর কসম, আগুনে না পড়া পর্যন্ত তা থামেনি। বাগাভী পুরো ছবিটা এভাবে গুছিয়ে দেন: ক্ষতির এ মাসজিদ বানানো ছিল জাহান্নামের কিনারায় ঘর তোলার মতো, যা ভেতরের লোকজনসহ তাতে ধসে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Real Fire or a Figure",
+          "bn": "সত্যিকার আগুন, নাকি রূপক"
+        },
+        "p": [
+          {
+            "en": "Was the fall into Jahannam real or a figure of speech? Al-Qurtubi gives his fifth point to the question and reports two views among scholars. On the first it is real. He relays from Sa'id ibn Jubayr that when the Prophet ﷺ sent men to the mosque and it was pulled down, smoke was seen coming from it; from some that a man would push a palm frond into it and draw it out black and burnt; and from the commentators that the spot where it collapsed was dug and smoke came out.",
+            "bn": "জাহান্নামে এ পতন কি সত্যিকারের, নাকি কথার রূপক? কুরতুবী তাঁর পঞ্চম আলোচনা এ প্রশ্নেই রাখেন, আর জানান যে আলিমদের দুটি মত আছে। প্রথম মতে এটা সত্যিকারের। তিনি সাঈদ ইবন জুবাইর থেকে বর্ণনা করেন: নবী ﷺ লোক পাঠিয়ে মাসজিদটি ভেঙে দেওয়ার পর তা থেকে ধোঁয়া বের হতে দেখা গেছে। কারও কারও কথা আনেন যে কেউ খেজুরের ডাল ভেতরে ঢুকিয়ে বের করলে তা কালো আর পোড়া হয়ে বেরোত। আর তাফসীরকারদের কথা আনেন যে ধসে পড়া জায়গাটা খুঁড়লে ধোঁয়া বের হতো।"
+          },
+          {
+            "en": "He adds, through 'Asim from Zirr ibn Hubaysh, that Ibn Mas'ud said Jahannam is in the earth and then recited this verse. On the second view it is figurative: the building came to be in the Fire, as though it collapsed toward it and dropped in, like fa-ummuhu hawiya in 101:9. Al-Qurtubi then leans: the apparent sense is the first, since nothing makes it impossible. Ma'arif al-Qur'an gives both, the figure being that it smoothed its makers' way to Jahannam, and ends: Allah knows best.",
+            "bn": "তিনি আসিম থেকে, তিনি যির ইবন হুবাইশ থেকে বর্ণনা আনেন যে ইবন মাসউদ (রাঃ) বলেছেন, জাহান্নাম মাটিতেই আছে, তারপর এ আয়াতটি তিলাওয়াত করেছেন। দ্বিতীয় মতে কথাটা রূপক: ঘরটা গিয়ে পৌঁছাল আগুনে, যেন তার দিকে ধসে পড়ে তাতে তলিয়ে গেল। যেমন ১০১:৯ আয়াতে ফাউম্মুহু হাবিয়াহ। এরপর কুরতুবী নিজের ঝোঁক জানান: বাহ্যিক অর্থ প্রথমটি, কারণ এতে অসম্ভব কিছু নেই। মাআরিফুল কুরআন দুটো মতই উল্লেখ করে। রূপক অর্থে, এটা নির্মাতাদের জন্য জাহান্নামের পথ সহজ করে দিয়েছে। শেষে বলে: আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "The report most repeated is Jabir ibn 'Abdullah's: \"I saw the mosque that was built for harm with smoke coming out of it in the time of the Prophet ﷺ\" (our translation). At-Tabari carries it by two chains from Talq ibn Habib, and Ibn Kathir, al-Baghawi and al-Qurtubi relay it. It is a Companion describing what he saw, not a saying of the Prophet ﷺ. Qatada and Ibn Jurayj say only that it was mentioned to them that men dug there and saw smoke. None of the fetched commentaries attaches a sound hadith of the Prophet ﷺ to this verse.",
+            "bn": "তাফসীরগুলোতে সবচেয়ে বেশি যে বর্ণনা ফিরে ফিরে আসে, তা জাবির ইবন আবদুল্লাহ (রাঃ)-এর: \"নবী ﷺ-এর যুগে আমি ক্ষতির উদ্দেশ্যে বানানো মাসজিদটি থেকে ধোঁয়া বের হতে দেখেছি\" (আমাদের অনুবাদ)। তাবারী তালক ইবন হাবীব থেকে দুটি সনদে এটি আনেন, আর ইবন কাসীর, বাগাভী ও কুরতুবীও তা উল্লেখ করেন। এটা একজন সাহাবীর নিজের চোখে দেখা ঘটনার বিবরণ, নবী ﷺ-এর বাণী নয়। কাতাদা ও ইবন জুরাইজ শুধু এটুকু বলেন যে তাদের কাছে বলা হয়েছে, লোকেরা সেখানে খুঁড়ে ধোঁয়া দেখেছে। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো সহীহ হাদীস যুক্ত করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Granted Success in Deeds",
+          "bn": "আমলে তাওফীক মেলে না"
+        },
+        "p": [
+          {
+            "en": "The verse closes: and Allah does not guide the wrongdoing people. At-Tabari reads the guidance as success in action. Allah does not grant right conduct in his deeds to anyone who builds outside the place where building is his right, or who is a hypocrite whose act opposes the command of Allah and His Messenger. Ibn Kathir: He does not set right the work of those who spread corruption. As-Sa'di: He does not guide them to what holds their good in religion and in this world.",
+            "bn": "আয়াত শেষ হয় এভাবে: আর আল্লাহ যালিম সম্প্রদায়কে হিদায়াত দেন না। তাবারী এখানে হিদায়াত বলতে কাজে সঠিক পথের তাওফীক বোঝেন। যে এমন জায়গায় ঘর তোলে যেখানে তোলার হক তার নেই, কিংবা যে মুনাফিক, যার কাজ আল্লাহ ও তাঁর রসূলের হুকুমের উল্টো, আল্লাহ তাকে তার কাজে সঠিক পথে চলার তাওফীক দেন না। ইবন কাসীরের ব্যাখ্যা: ফাসাদকারীদের আমল তিনি শুধরে দেন না। সা'দীর ব্যাখ্যা: যাতে তাদের দ্বীন ও দুনিয়ার কল্যাণ, সেদিকে তিনি তাদের পথ দেখান না।"
+          },
+          {
+            "en": "The next verse shows what this looks like from inside: the building they built will not cease to be a doubt in their hearts until their hearts are cut. Ibn Kathir, there, compares it with how love of the calf was made to sink into its worshippers. That belongs to 9:110. Here it is enough to see that a wrong foundation does not stay outside the builder. What he built goes on shaping him.",
+            "bn": "পরের আয়াত দেখায় ভেতর থেকে এর চেহারা কেমন: তাদের গড়া ঘরটি তাদের অন্তরে সন্দেহ হয়ে থাকবে, যতক্ষণ না তাদের হৃদয় টুকরো টুকরো হয়ে যায়। ইবন কাসীর সেখানে বাছুরপূজারীদের কথা তোলেন, যাদের অন্তরে বাছুরের প্রেম গেঁথে দেওয়া হয়েছিল। সে আলোচনা ৯:১১০ আয়াতের। এখানে এটুকু দেখাই যথেষ্ট যে ভুল ভিত নির্মাতার বাইরে পড়ে থাকে না। যা সে গড়েছে, তা-ই তাকে গড়তে থাকে।"
+          },
+          {
+            "en": "This must be said plainly. The verse describes the builders of one mosque in Madinah, a group whose purpose revelation itself exposed. It licenses nothing against any mosque, group or community today, and it gives no one the right to call another person's building a bank about to fall. No revelation now testifies to what lies in another heart, and without that testimony the verse's verdict falls on no one living. What its image can still do is send each reader to inspect the ground under his own work.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি মদীনার একটি মাসজিদের নির্মাতাদের কথা বলে, যাদের উদ্দেশ্য স্বয়ং ওহী ফাঁস করে দিয়েছিল। আজকের কোনো মাসজিদ, দল বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। অন্য কারও গড়া ঘরকে ধসে পড়া পাড় বলার অধিকারও কাউকে দেয় না। অন্যের অন্তরে কী আছে, সে বিষয়ে এখন আর কোনো ওহী সাক্ষ্য দেয় না। সে সাক্ষ্য ছাড়া আয়াতের রায় জীবিত কারও উপর বর্তায় না। তবে এর ছবিটা এখনো একটা কাজ করতে পারে: প্রত্যেক পাঠককে পাঠাতে পারে নিজের আমলের নিচের মাটি যাচাই করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Begun for Him Remains",
+          "bn": "তাঁর জন্য শুরু, তাই টিকে থাকে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's fourth point is where the verse opens beyond its first occasion. The verse, he says, is evidence that everything begun with the intention of fearing Allah and aiming at His noble Face is what remains, what brings its owner happiness, and what rises to Allah and is raised to Him. On one of two readings, he says, this is what is meant in 55:27, and there remains the Face of your Lord. He links it as well to the lasting good deeds of 18:46.",
+            "bn": "কুরতুবীর চতুর্থ আলোচনায় আয়াতটি তার প্রথম প্রেক্ষাপট ছাড়িয়ে খুলে যায়। তিনি বলেন, এ আয়াত প্রমাণ করে, যে কাজ আল্লাহর তাকওয়ার নিয়তে আর তাঁর সম্মানিত চেহারার উদ্দেশ্যে শুরু হয়, সেটাই টিকে থাকে। তা দিয়েই তার মালিক সৌভাগ্যবান হয়, আর সেটাই আল্লাহর দিকে ওঠে ও তাঁর কাছে তুলে নেওয়া হয়। তাঁর মতে দুই ব্যাখ্যার একটি অনুযায়ী ৫৫:২৭ আয়াতে এ কথাই বলা হয়েছে: আর টিকে থাকবে তোমার রবের চেহারা। তিনি একে ১৮:৪৬ আয়াতের স্থায়ী নেক আমলের সঙ্গেও যুক্ত করেন।"
+          },
+          {
+            "en": "That turns the verse's question toward the reader. A building here can be any work raised over time: a household, a trade, a reputation, a habit of worship. As-Sa'di's two conditions supply the test, sincerity of intention and agreement with what Allah commanded. At-Tabari's warning supplies the risk: the builder on bad ground does not know when the error will show. Better to look under the foundation now, while it can still be laid again, than to learn about the water on the day the bank goes.",
+            "bn": "এভাবে আয়াতের প্রশ্নটা পাঠকের দিকে ফেরে। এখানে ঘর মানে সময় নিয়ে গড়ে তোলা যেকোনো কাজ: সংসার, ব্যবসা, সুনাম, ইবাদাতের অভ্যাস। যাচাইয়ের মাপকাঠি দেয় সা'দীর দুই শর্ত: নিয়তের ইখলাস আর আল্লাহর হুকুমের সঙ্গে মিল। ঝুঁকিটা ধরিয়ে দেয় তাবারীর সতর্কবাণী: দুর্বল মাটিতে যে গাঁথে, সে জানে না ভুলটা কবে সামনে আসবে। পাড় যেদিন ধসে পড়বে, সেদিন পানির খবর পাওয়ার চেয়ে ভালো এখনই ভিতের নিচে তাকানো, যখন তা নতুন করে গাঁথার সুযোগ আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "9:111-112": {
     "sections": [
       {

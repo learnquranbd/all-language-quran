@@ -44837,6 +44837,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hardness grows with distance from revelation and from good company. Close that distance wherever you live, and never turn this verse into contempt for any people.",
     "lessonBn": "ওহি আর ভালো মানুষের সঙ্গ থেকে যত দূরে, অন্তর তত কঠিন হয়। যেখানেই থাকুন, সেই দূরত্ব কমান, আর এ আয়াতকে কখনো কোনো জনগোষ্ঠীকে তুচ্ছ করার হাতিয়ার বানাবেন না।"
+  },
+  "9:109": {
+    "reflectionEn": "Two builders, two foundations, and one question: which of them is better? One laid his building on fear of Allah and the search for His pleasure. The other laid his on the lip of a bank that the water had already hollowed from beneath. From above, that ground looked as firm as any other. The building stood for a while, then the bank gave way and carried it, and its builder, down into the Fire. The verse was said about one mosque built for harm, yet the question reaches every builder. Whatever I raise each day, a habit, a household, a name, a deed done in public, rests on something. I rarely look underneath. Is it resting on Allah, or on ground that only looks solid?",
+    "reflectionBn": "দুজন নির্মাতা, দুটি ভিত, আর একটি প্রশ্ন: এদের মধ্যে কে উত্তম? একজন তার ঘরের ভিত গেঁথেছে আল্লাহর ভয় আর তাঁর সন্তুষ্টির খোঁজের উপর। অন্যজন গেঁথেছে এমন এক পাড়ের কিনারায়, যার নিচের মাটি পানি আগেই খেয়ে ফেলেছে। উপর থেকে দেখলে সে জমি আর দশটা জমির মতোই শক্ত। ঘরটা কিছুদিন দাঁড়িয়ে ছিল। তারপর পাড় ধসে গেল, ঘর আর ঘরের মালিক দুটোকেই নিয়ে নেমে গেল জাহান্নামের আগুনে। আয়াতটি নাজিল হয়েছিল ক্ষতির উদ্দেশ্যে বানানো একটি মাসজিদ নিয়ে, কিন্তু প্রশ্নটা পৌঁছায় প্রত্যেক নির্মাতার কাছে। প্রতিদিন আমি যা গড়ি, একটা অভ্যাস, একটা সংসার, একটা সুনাম, লোকের সামনে করা কোনো আমল, সবই কিছু একটার উপর দাঁড়িয়ে আছে। নিচে তাকিয়ে দেখা আমার খুব কমই হয়। এর ভর কি আল্লাহর উপর, নাকি এমন জমির উপর যা শুধু দেখতেই শক্ত?",
+    "pointsEn": [
+      "Which thing I am building now, at work, at home or in worship, would I be uneasy to have its foundation dug up and looked at?",
+      "When I do a good deed, do I ask both questions: is it for Allah alone, and is it done the way He asked?",
+      "What in my life looks solid from above only because I have never checked what the water has done underneath?",
+      "Have I kept going with something I suspected was wrong, simply because I had already built so much on top of it?",
+      "Which one deed this week can I begin with a clear intention for Allah, so that it becomes something that lasts?"
+    ],
+    "pointsBn": [
+      "কাজে, ঘরে বা ইবাদাতে এখন যা গড়ছি, তার মধ্যে কোনটার ভিত খুঁড়ে কেউ দেখতে চাইলে আমি অস্বস্তিতে পড়ব?",
+      "কোনো নেক আমল করার সময় আমি কি দুটো প্রশ্নই করি: এটা কি শুধু আল্লাহর জন্য, আর এটা কি তিনি যেভাবে বলেছেন সেভাবে হচ্ছে?",
+      "আমার জীবনের কোন জিনিসটা উপর থেকে শক্ত দেখায় শুধু এজন্য যে নিচে পানি কী করে গেছে তা আমি কখনো খুঁজে দেখিনি?",
+      "ভুল হতে পারে বলে সন্দেহ হওয়ার পরও কি আমি কোনো কিছু চালিয়ে গেছি, কেবল এজন্য যে তার উপর অনেক কিছু গড়ে ফেলেছি?",
+      "এ সপ্তাহে কোন একটা আমল আমি আল্লাহর জন্য পরিষ্কার নিয়তে শুরু করতে পারি, যাতে সেটা টিকে থাকার মতো কিছু হয়?"
+    ],
+    "lessonEn": "What lasts is what is founded on fear of Allah and the search for His pleasure. Check the ground beneath your deeds before you build higher on them.",
+    "lessonBn": "যা টিকে থাকে, তার ভিত আল্লাহর ভয় আর তাঁর সন্তুষ্টির খোঁজ। আমলের উপর আরও কিছু গড়ার আগে তার নিচের মাটিটা যাচাই করে নিন।"
   }
 };
 
