@@ -46517,6 +46517,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Distance from mercy followed a refusal that was held onto: turn back quickly when you have refused Allah, seek refuge from Satan, and keep curses off your own tongue.",
     "lessonBn": "রহমত থেকে দূরত্ব এসেছিল আঁকড়ে রাখা অস্বীকারের পরে। আল্লাহর আদেশ অমান্য করলে দ্রুত ফিরে আসুন, শয়তান থেকে আশ্রয় চান, আর নিজের জিহ্বাকে অভিশাপ থেকে দূরে রাখুন।"
+  },
+  "15:76": {
+    "reflectionEn": "After the ruin comes a remark about its address. The overturned town, the verse says, lies on a road that still stands, a way people keep travelling. The warning was not hidden in some empty desert; it sat beside the route of ordinary business, in view of everyone who passed. That is unsettling, because it means that seeing was never the difficulty. A traveller could pass the same marks morning after morning and talk only of prices and weather. The sign stayed fixed in its place; it was the attention that moved on. So the verse turns its question on me. What lies on the roads I travel every day, quietly waiting to be read, and do I ever slow down long enough to read it?",
+    "reflectionBn": "ধ্বংসের বর্ণনার পরে আসে তার ঠিকানার কথা। আয়াত বলছে, উল্টে দেওয়া জনপদটি এমন এক পথের ধারে, যে পথ আজও টিকে আছে, মানুষ যাতায়াত করেই চলেছে। সতর্কবাণী কোনো জনমানবহীন মরুভূমিতে লুকানো ছিল না। ছিল রোজকার ব্যবসা-বাণিজ্যের রাস্তার পাশে, যে-ই যেত তার চোখের সামনে। কথাটা অস্বস্তির, কারণ এর মানে দেখতে পাওয়া কখনো সমস্যা ছিল না। একজন পথিক সকালের পর সকাল একই চিহ্নের পাশ দিয়ে যেতে পারে, আর মুখে থাকে শুধু দরদাম আর আবহাওয়ার কথা। নিদর্শন নিজের জায়গায় ঠায় দাঁড়িয়ে ছিল। সরে গিয়েছিল মানুষের মনোযোগ। তাই প্রশ্নটা এবার আমার দিকে ফেরে। যে পথে আমি রোজ চলি, তার ধারে কী পড়ে আছে, চুপচাপ পড়ার অপেক্ষায়? আর তা পড়ার মতো করে কখনো কি আমি একটু থামি?",
+    "pointsEn": [
+      "Which reminders of endings do I pass every day, a graveyard, a hospital, an empty house, without a single thought?",
+      "When a warning lies right on my path, do I treat it as scenery or as a message addressed to me?",
+      "What lesson have I seen so many times that I no longer notice it at all?",
+      "When I visit a place where people once suffered, do I go there to look, or to learn and be humbled?",
+      "Who walks my roads with me, and have I ever helped them read what we pass together?"
+    ],
+    "pointsBn": [
+      "কবরস্থান, হাসপাতাল, খালি পড়ে থাকা কোনো বাড়ি: শেষের কথা মনে করিয়ে দেয় এমন কোন কোন জিনিসের পাশ দিয়ে আমি রোজ যাই, অথচ একবারও ভাবি না?",
+      "সতর্কবাণী যখন ঠিক আমার চলার পথেই পড়ে থাকে, আমি কি তাকে নিছক দৃশ্য মনে করি, নাকি আমাকে লেখা বার্তা?",
+      "কোন শিক্ষা আমি এত বার দেখেছি যে এখন আর চোখেই পড়ে না?",
+      "যেখানে একসময় মানুষ বিপদে পড়েছিল, এমন জায়গায় গেলে আমি কি শুধু দেখতে যাই, নাকি শিক্ষা নিতে আর বিনয়ী হতে?",
+      "আমার পথে কারা আমার সঙ্গে চলে? যা আমরা একসঙ্গে পেরিয়ে যাই, তা পড়তে আমি কি কখনো তাদের সাহায্য করেছি?"
+    ],
+    "lessonEn": "Warnings often lie beside the roads you already travel. Slow down and read what you pass every day, instead of letting familiarity turn a sign into scenery.",
+    "lessonBn": "সতর্কবাণী প্রায়ই পড়ে থাকে আপনার রোজকার পথের ধারেই। চেনা হয়ে যাওয়ায় নিদর্শনকে নিছক দৃশ্য বানিয়ে ফেলবেন না; একটু থামুন, যা রোজ পেরিয়ে যান তা পড়ুন।"
   }
 };
 

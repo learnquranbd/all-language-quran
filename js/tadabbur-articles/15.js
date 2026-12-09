@@ -5303,6 +5303,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:76": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words Between Two Signs",
+          "bn": "দুই নিদর্শনের মাঝে তিন শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-innaha la-bi-sabilin muqim: and it lies on a road that stands. The verse is three Arabic words long, and it sits between two verses about signs. 15:75 says that in what befell Lut's people there are signs, in the plural, for those who read marks; 15:77 says that in it there is a sign for the believers. Between the two, the surah pauses to give the ruin an address. The destruction itself is told in 15:73 and 15:74, and the article on 15:74 reads it; this verse turns to where the remains lie.",
+            "bn": "ওয়া ইন্নাহা লাবিসাবীলিম মুকীম: আর তা রয়েছে এক টিকে থাকা পথের ধারে। আরবিতে আয়াতটি মাত্র তিনটি শব্দের, আর এর দুই পাশে দুটি আয়াত নিদর্শন নিয়ে। ১৫:৭৫ বলে, লূত (আঃ)-এর কওমের উপর যা ঘটেছে তাতে চিহ্ন পড়তে জানা লোকদের জন্য অনেক নিদর্শন আছে, বহুবচনে। ১৫:৭৭ বলে, এতে মু'মিনদের জন্য একটি নিদর্শন আছে। এ দুয়ের মাঝখানে সূরা একটু থেমে ধ্বংসস্তূপের ঠিকানা জানিয়ে দেয়। ধ্বংসের ঘটনা বলা হয়েছে ১৫:৭৩ ও ১৫:৭৪ আয়াতে, আর ১৫:৭৪-এর প্রবন্ধে তা পড়া হয়েছে। এ আয়াতের নজর ধ্বংসাবশেষ কোথায় আছে, সেদিকে।"
+          },
+          {
+            "en": "The sentence is affirmed twice over, by inna at its head and by the la- on its predicate, and what it affirms is neither a miracle nor a date but a location. Al-Muyassar reads 15:75 to 15:77 in one breath: in what struck them are lessons for those who look and take heed; their towns lie on a fixed road that travellers see as they pass; and in destroying them is a clear proof for those who believe and act by Allah's law. In that reading the road is the hinge between the two signs.",
+            "bn": "বাক্যটিতে জোর দেওয়া হয়েছে দুবার: শুরুতে ইন্না, আর বিধেয়ের গায়ে লা। আর যে কথায় এই জোর, তা কোনো অলৌকিক ঘটনা নয়, কোনো তারিখও নয়, একটা অবস্থান। মুয়াসসার ১৫:৭৫ থেকে ১৫:৭৭ এক নিঃশ্বাসে পড়ে। তাদের উপর যা এসেছে তাতে উপদেশ আছে তাদের জন্য, যারা তাকিয়ে দেখে আর শিক্ষা নেয়। তাদের জনপদগুলো এক স্থায়ী পথের উপর, পথিকেরা যাওয়ার সময় সেগুলো দেখতে পায়। আর তাদের ধ্বংস করার মধ্যে স্পষ্ট প্রমাণ আছে তাদের জন্য, যারা বিশ্বাস করে আর আল্লাহর বিধান মেনে চলে। এ পাঠে পথটাই দুই নিদর্শনের মাঝের জোড়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sadum, or Lut's Towns",
+          "bn": "সাদূম, নাকি লূতের জনপদ"
+        },
+        "p": [
+          {
+            "en": "The verse opens on a pronoun, the -ha of innaha, and the commentators first settle what it points back to. At-Tabari says: this city, the city of Sadum. Ibn Kathir names the same place, the town of Sadum, and describes it as the town that suffered what it suffered: overturned in form and in meaning, pelted with stones, until it became a foul and putrid lake. As-Sa'di gives no name and says simply the city of Lut's people.",
+            "bn": "আয়াতের শুরুতেই একটি সর্বনাম, ইন্নাহা-র হা। তাফসীরকারেরা প্রথমে ঠিক করে নেন, এটি কোন দিকে ইঙ্গিত করছে। তাবারী বলেন: এই নগরী, অর্থাৎ সাদূম নগরী। ইবন কাসীরও একই জায়গার নাম নেন, সাদূম জনপদ। তিনি বলেন, এ সেই জনপদ যার উপর যা নামার তা নেমেছিল: বাইরের চেহারায় আর ভেতরের অবস্থায় দুইভাবেই তা উল্টে গিয়েছিল, পাথর বর্ষণ হয়েছিল, শেষে তা এক দুর্গন্ধময় নোংরা হ্রদে পরিণত হয়। সা'দী কোনো নাম নেন না, শুধু বলেন লূতের কওমের নগরী।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both say, in the same words, that it means the towns of Lut's people, in the plural, and al-Muyassar says their towns. This is not a dispute. The commentators gloss the one pronoun as one city or as a group of towns, and none of them argues against another. The article on 15:74 noticed the same drift between land, towns and a city in their glosses on the overturning; here it simply continues, and the place they all mean is the same.",
+            "bn": "কুরতুবী আর বাগাভী হুবহু একই কথায় বলেন, এর মানে লূতের কওমের জনপদগুলো, বহুবচনে। মুয়াসসারও বলে তাদের জনপদগুলো। এখানে কোনো মতভেদ নেই। একই সর্বনামকে কেউ একটি নগরী ধরেছেন, কেউ কয়েকটি জনপদের সমষ্টি, আর কেউ অন্যের বিরুদ্ধে তর্ক তোলেননি। জনপদ উল্টে দেওয়ার ব্যাখ্যায় ভূমি, জনপদ আর নগরীর মধ্যে এই হালকা দোলাচল ১৫:৭৪-এর প্রবন্ধেও চোখে পড়েছিল। এখানে সেটাই চলতে থাকে। আর সবাই যে জায়গার কথা বলছেন, তা একটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen by Whoever Passes",
+          "bn": "পথিক মাত্রই যা দেখে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives the fullest gloss of the verse. This city, he says, lies on a clear road, muqim, which whoever crosses that way can see; there is nothing hidden about it, and it does not leave its place. Then he gives the purpose of that permanence: so that no one with understanding could be ignorant of what happened to it, and of the outcome of disobeying Allah and disbelieving in Him. He adds that the people of interpretation said the like, and then names them with their chains.",
+            "bn": "আয়াতের সবচেয়ে পূর্ণ ব্যাখ্যা দেন তাবারী। তিনি বলেন, এই নগরী এক স্পষ্ট পথের ধারে, মুকীম। ওই পথ দিয়ে যে-ই পার হয়, তা দেখতে পায়। এতে লুকানো কিছু নেই, আর তা নিজের জায়গা ছেড়ে কোথাও যায় না। তারপর তিনি এই স্থায়িত্বের উদ্দেশ্যও বলে দেন: যাতে বুদ্ধিমান কেউ জানতে বাকি না থাকে নগরীটির কী হয়েছিল, আর আল্লাহর নাফরমানি ও তাঁকে অস্বীকার করার পরিণাম কী। এরপর তিনি জানান, তাফসীরের আলেমরাও এমনই বলেছেন, আর সনদসহ তাঁদের নাম উল্লেখ করেন।"
+          },
+          {
+            "en": "His gloss holds two things together in the one word muqim. The road is lasting: it does not shift, wear away or become hidden. And because the road stays, what it shows stays too. On that reading, a sign seen once and then gone could be doubted or forgotten by the next generation, while a sign beside a road that people keep travelling is shown again to every traveller. At-Tabari's concern is not the map for its own sake but the person of understanding who walks past.",
+            "bn": "মুকীম, এই একটি শব্দের ভেতরে তাঁর ব্যাখ্যা দুটি কথা একসঙ্গে ধরে রাখে। পথটি স্থায়ী: সরে যায় না, ক্ষয়ে যায় না, ঢাকা পড়ে না। আর পথ টিকে আছে বলে তার পাশে যা দেখা যায়, সেটাও টিকে থাকে। এভাবে পড়লে বোঝা যায়, একবার দেখা দিয়ে মিলিয়ে যাওয়া নিদর্শন নিয়ে পরের প্রজন্ম সন্দেহ করতে পারত, ভুলেও যেতে পারত। কিন্তু মানুষ যে পথে অনবরত যাতায়াত করে, তার ধারের নিদর্শন প্রত্যেক পথিকের সামনে নতুন করে হাজির হয়। তাবারীর মনোযোগ মানচিত্রে নয়, পাশ দিয়ে হেঁটে যাওয়া বুদ্ধিমান মানুষটির দিকে।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar keep the traveller in view as well. As-Sa'di says the road is there for those who travel it, and is known to everyone who goes back and forth in those lands. Al-Muyassar says the towns lie on a fixed road, and that travellers passing by see them. Neither adds a place name, and neither needs to: the weight of the verse falls on the passer-by, who has been shown the remains and cannot say that no one showed him.",
+            "bn": "সা'দী আর মুয়াসসারও পথিককেই সামনে রাখেন। সা'দী বলেন, পথটি পথচারীদের জন্য, আর ওই অঞ্চলে যারা আসা-যাওয়া করে তারা সবাই একে চেনে। মুয়াসসার বলে, জনপদগুলো এক স্থায়ী পথের উপর, পথিকেরা পাশ দিয়ে যেতে যেতে সেগুলো দেখে। কেউই কোনো জায়গার নাম যোগ করেন না, দরকারও পড়ে না। আয়াতের ভার এসে পড়ে পথচারীর উপর। ধ্বংসাবশেষ তাকে দেখানো হয়েছে, কেউ দেখায়নি বলে অজুহাত দেওয়ার উপায় তার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Marked, Plain, Not Hidden",
+          "bn": "চিহ্নিত, স্পষ্ট, অগোপন"
+        },
+        "p": [
+          {
+            "en": "The early glosses that at-Tabari lists are short. Mujahid, through Ibn Abi Najih by several routes and again through Ibn Jurayj, said: bi-tariqin mu'lam, on a marked road, a road with signs along it. Ad-Dahhak said the same, a marked road, in a report at-Tabari introduces with the words I was told, without naming who told him. Ibn Kathir reports Mujahid and ad-Dahhak together with the single word mu'lam.",
+            "bn": "তাবারী আগের যুগের যে ব্যাখ্যাগুলো তুলে ধরেন, সেগুলো ছোট ছোট। মুজাহিদ, ইবন আবী নাজীহের সূত্রে কয়েকটি পথে এবং আবার ইবন জুরাইজের সূত্রে, বলেছেন: বিতারীকিম মু'লাম, চিহ্নিত পথের ধারে, যে পথের পাশে পাশে চিহ্ন আছে। দাহহাকও একই কথা বলেছেন, চিহ্নিত পথ। এই বর্ণনাটি তাবারী শুরু করেন 'আমাকে জানানো হয়েছে' বলে, কে জানিয়েছে তার নাম না নিয়ে। ইবন কাসীর মুজাহিদ আর দাহহাককে একসঙ্গে উল্লেখ করেন একটিমাত্র শব্দে: মু'লাম।"
+          },
+          {
+            "en": "Qatadah, through Sa'id, said bi-tariqin wadih, on a clear road. Ibn Kathir carries a second gloss from Qatadah as well: bi-suq'in mina l-ardi wahid, in one tract of land, a gloss about the place rather than the path. Ibn Zayd, through Ibn Wahb, kept it plainest of all: a road; as-sabil is the road. Al-Baghawi gives a clear road as his own gloss, and then adds from Mujahid a fuller wording: a marked road, not hidden and not passing away.",
+            "bn": "কাতাদা, সাঈদের সূত্রে, বলেছেন বিতারীকিন ওয়াদিহ, স্পষ্ট পথের ধারে। ইবন কাসীর কাতাদা থেকে আরেকটি ব্যাখ্যাও আনেন: বিসুক'ইম মিনাল আরদি ওয়াহিদ, ভূমির একই অঞ্চলে। এ ব্যাখ্যা পথ নিয়ে নয়, জায়গা নিয়ে। ইবন যায়দ, ইবন ওয়াহবের সূত্রে, কথাটা রেখেছেন সবচেয়ে সাদামাটা: পথ; সাবীল মানে পথ। বাগাভী নিজের ব্যাখ্যা হিসেবে বলেন স্পষ্ট পথ। তারপর মুজাহিদ থেকে আরও পূর্ণ এক ভাষ্য যোগ করেন: চিহ্নিত পথ, যা গোপনও নয়, মুছেও যায় না।"
+          },
+          {
+            "en": "Set side by side, the early glosses describe one road from several angles. Marked says it carries signs, clear says it is easy to see, not hidden says it cannot be missed, and not passing away gives muqim its sense of staying put. None is a rival to the others; each picks out one quality of the same road, and Qatadah's second gloss alone moves the eye from the road to the land around it. Two Arabic words, sabil muqim, hold what the commentators needed a list to unpack.",
+            "bn": "পাশাপাশি রাখলে দেখা যায়, আগের যুগের ব্যাখ্যাগুলো একই পথকে কয়েক দিক থেকে দেখছে। চিহ্নিত বলছে, পথে নিশানা আছে। স্পষ্ট বলছে, সহজেই চোখে পড়ে। গোপন নয় বলছে, তা এড়িয়ে যাওয়া যায় না। আর মুছে যায় না কথাটি মুকীম শব্দে টিকে থাকার অর্থটা ফুটিয়ে তোলে। কোনোটিই অন্যটির প্রতিদ্বন্দ্বী নয়, প্রতিটি একই পথের একেকটি গুণ তুলে ধরে। শুধু কাতাদার দ্বিতীয় ব্যাখ্যা চোখকে পথ থেকে সরিয়ে আশপাশের ভূমিতে নিয়ে যায়। সাবীল মুকীম, আরবির এই দুই শব্দে যা ধরা আছে, তা খুলে বলতে তাফসীরকারদের একটা তালিকা লেগেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Clear Book, Says as-Suddi",
+          "bn": "সুদ্দীর পাঠে স্পষ্ট কিতাব"
+        },
+        "p": [
+          {
+            "en": "One early reading goes in another direction. Ibn Kathir reports that as-Suddi said bi-kitabin mubin, in a clear book, meaning it in the sense of 36:12: wa-kulla shay'in ahsaynahu fi imamin mubin, and everything We have counted in a clear register. On that reading the point of the verse would be a record kept rather than a road travelled: the matter of these towns is written and preserved, whether or not anyone passes by them.",
+            "bn": "আগের যুগের একটি ব্যাখ্যা অন্য দিকে যায়। ইবন কাসীর জানান, সুদ্দী বলেছেন বিকিতাবিম মুবীন, স্পষ্ট কিতাবে। তিনি কথাটা নিয়েছেন ৩৬:১২ আয়াতের অর্থে: ওয়া কুল্লা শাইয়িন আহসাইনাহু ফী ইমামিম মুবীন, আর সবকিছু আমি গুনে রেখেছি এক স্পষ্ট দফতরে। এই পাঠ মানলে আয়াতের মূল কথা হয়ে দাঁড়ায় সংরক্ষিত এক লিপি, চলার পথ নয়। অর্থাৎ এই জনপদগুলোর ঘটনা লেখা আছে, সংরক্ষিত আছে, কেউ তাদের পাশ দিয়ে যাক বা না যাক।"
+          },
+          {
+            "en": "Ibn Kathir does not let it stand. Having quoted it, he says: but the meaning here is not as he said, and Allah knows best. None of the other commentators fetched for this verse mentions as-Suddi's reading, and at-Tabari's list of the people of interpretation gives only the road. The two positions are set down here as Ibn Kathir sets them down: as-Suddi's gloss, and Ibn Kathir's judgement that it does not fit this place. The phrase imam mubin does occur nearby, in 15:79, which the article on 15:78 reads.",
+            "bn": "ইবন কাসীর এ ব্যাখ্যা মেনে নেন না। উদ্ধৃত করার পরই তিনি বলেন: কিন্তু এখানে অর্থ তিনি যেমন বলেছেন তেমন নয়, আর আল্লাহই ভালো জানেন। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার আর কোনোটিতে সুদ্দীর এ পাঠের উল্লেখ নেই। তাবারীর তালিকায়ও তাফসীরের আলেমদের মুখে শুধু পথের কথা। দুটি অবস্থান এখানে রাখা হলো ঠিক যেভাবে ইবন কাসীর রেখেছেন: সুদ্দীর ব্যাখ্যা, আর ইবন কাসীরের রায় যে এ জায়গায় তা খাটে না। ইমামিম মুবীন কথাটি অবশ্য কাছেই আছে, ১৫:৭৯ আয়াতে। সে আয়াত পড়া হয়েছে ১৫:৭৮-এর প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On Your People's Road",
+          "bn": "আপনার কওমের চলার পথে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the road a destination and a set of travellers. Wa-innaha, he says, means the towns of Lut's people, and la-bi-sabilin muqim means on the road of your people, O Muhammad, to ash-Sham. The words are turned to the Prophet ﷺ: on this gloss the ruins are not on some distant road known only from reports, but on a route his own people used. The warning lay within reach of the very audience that first heard the surah.",
+            "bn": "কুরতুবী পথটির একটা গন্তব্য আর একদল পথিকও চিনিয়ে দেন। তিনি বলেন, ওয়া ইন্নাহা মানে লূতের কওমের জনপদগুলো, আর লাবিসাবীলিম মুকীম মানে: হে মুহাম্মাদ, শামের দিকে আপনার কওমের যাওয়ার পথে। কথাটা নবী ﷺ-কে সম্বোধন করে বলা। এ ব্যাখ্যায় ধ্বংসাবশেষ দূরের এমন কোনো পথে নয়, যার কথা লোকে শুধু শুনেছে। তা আছে তাঁর নিজের কওমের চলাচলের পথে। যারা প্রথম এ সূরা শুনেছিল, সতর্কবাণী ছিল তাদেরই হাতের নাগালে।"
+          },
+          {
+            "en": "Ibn Kathir, as already quoted, says the town became a foul and putrid lake, and adds that it lies on a broad road whose paths continue to this day. He sets the verse beside 37:137 and 37:138: you pass by them in the morning, and at night; will you not then reason? The abridged English edition of his commentary adds the words the Dead Sea in brackets after the lake. The Arabic text fetched for this verse names no sea; it says only a foul lake, on a road travelled until today.",
+            "bn": "আগেই বলা হয়েছে, ইবন কাসীরের মতে জনপদটি এক দুর্গন্ধময় নোংরা হ্রদে পরিণত হয়েছিল। তিনি যোগ করেন, তা এমন এক প্রশস্ত পথের উপর, যার রাস্তাগুলো আজও চালু। আয়াতটিকে তিনি রাখেন ৩৭:১৩৭ ও ৩৭:১৩৮ আয়াতের পাশে: তোমরা সকালে আর রাতে তাদের পাশ দিয়ে যাও, তবুও কি বুঝবে না? তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ হ্রদের পরে বন্ধনীতে 'মৃত সাগর' কথাটি জুড়ে দেয়। কিন্তু এ আয়াতের জন্য আনা আরবি পাঠে কোনো সাগরের নাম নেই। সেখানে আছে শুধু এক দুর্গন্ধময় হ্রদ, যার পাশের পথে আজও লোক চলে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, which reads 15:75 and 15:76 together, says the ruined cities fall on the main road from Arabia to Syria, and that the site is still present near Jordan: a wilderness below sea level, over which flows water in which sea life cannot survive, and which is therefore called the Dead Sea or the Sea of Lut. It also cites 28:58: not lived in after them except a little. These are the commentators' identifications, reported as theirs; this article adds no map of its own.",
+            "bn": "মাআরিফুল কুরআন ১৫:৭৫ ও ১৫:৭৬ একসঙ্গে পড়ে। সেখানে বলা হয়েছে, ধ্বংস হওয়া নগরীগুলো আরব থেকে সিরিয়া যাওয়ার প্রধান পথের উপর পড়ে। জায়গাটি আজও জর্ডানের কাছে রয়েছে: সমুদ্রপৃষ্ঠের নিচে এক বিরান ভূমি, যার উপর দিয়ে এমন পানি বয়ে যায় যাতে সামুদ্রিক প্রাণী বাঁচতে পারে না। তাই এর নাম মৃত সাগর বা লূত সাগর। মাআরিফুল কুরআন ২৮:৫৮ আয়াতও উল্লেখ করে: তাদের পরে সেখানে সামান্যই বসতি হয়েছে। এগুলো তাফসীরকারদের শনাক্তকরণ, তাঁদের কথা হিসেবেই জানানো হলো। এ প্রবন্ধ নিজের পক্ষ থেকে কোনো মানচিত্র যোগ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Head Covered, Pace Quickened",
+          "bn": "মাথা ঢেকে, দ্রুত পার হয়ে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws a rule of conduct from these verses. It says that whenever the Prophet ﷺ passed by such sites, he was overcome by awe of Allah, his head lowered, and he made his mount hasten through; it names no collection for this. No tafsir fetched for this verse attaches a sound hadith to 15:76 itself. The conduct Ma'arif describes is, however, recorded by al-Bukhari, at a different ruin and as a general narration not attached to this verse.",
+            "bn": "মাআরিফুল কুরআন এ আয়াতগুলো থেকে আচরণের একটি নিয়ম বের করে। সেখানে বলা হয়েছে, এমন জায়গার পাশ দিয়ে যাওয়ার সময় নবী ﷺ আল্লাহর ভয়ে অভিভূত হয়ে পড়তেন, তাঁর মাথা নিচু হয়ে যেত, আর তিনি সওয়ারিকে দ্রুত চালিয়ে জায়গাটি পার হতেন। কোন হাদীসগ্রন্থে এটি আছে, তা মাআরিফুল কুরআন বলে না। এ আয়াতের জন্য দেখা কোনো তাফসীর ১৫:৭৬-এর সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয় না। তবে মাআরিফুল কুরআন যে আচরণের কথা বলে, বুখারী তা বর্ণনা করেছেন অন্য এক ধ্বংসস্থানের প্রসঙ্গে, সাধারণ বর্ণনা হিসেবে, এ আয়াতের সঙ্গে যুক্ত করে নয়।"
+          },
+          {
+            "en": "Al-Bukhari records at 4419 from Ibn 'Umar: When the Prophet (ﷺ) passed by Al-Hijr, he said, \"Do not enter the dwelling places of those people who were unjust to themselves unless you enter in a weeping state lest the same calamity as of theirs should befall you.\" Then he covered his head and made his speed fast till he crossed the valley. Al-Hijr is the home of Thamud, the people of 15:80, not the towns of Lut; the article on 15:83 quotes a related report at 433.",
+            "bn": "বুখারী ৪৪১৯ নম্বরে ইবন উমার (রাঃ) থেকে বর্ণনা করেন: নবী ﷺ যখন হিজর অতিক্রম করছিলেন, তিনি বললেন, \"যারা নিজেদের উপর জুলুম করেছিল, তাদের বাসস্থানে কাঁদতে কাঁদতে ছাড়া প্রবেশ কোরো না, যাতে তাদের উপর যা এসেছিল তা তোমাদের উপরও না আসে।\" তারপর তিনি মাথা ঢেকে নিলেন এবং দ্রুত চলে উপত্যকাটি পার হয়ে গেলেন। (আমাদের অনুবাদ) হিজর হলো সামূদের বাসভূমি, ১৫:৮০ আয়াতের সেই কওম; লূতের জনপদ নয়। ১৫:৮৩-এর প্রবন্ধে এর সঙ্গে সম্পর্কিত ৪৩৩ নম্বরের বর্ণনা উদ্ধৃত হয়েছে।"
+          },
+          {
+            "en": "Ma'arif's corollary is pointed. In its words, this conduct established that making sites hit by Divine punishment a place of picnic and amusement is hard-heartedness at its ugliest, and that the way to learn from them is to feel Allah's power there and tremble at His punishment. Whatever the reach of that rule, its edge points at the visitor. The question it leaves is not what others do at such places, but how I carry myself when I stand where a warning was written.",
+            "bn": "মাআরিফুল কুরআনের সিদ্ধান্তটি তীক্ষ্ণ। তার ভাষায়, এ আচরণ থেকে সুন্নাহ দাঁড়িয়েছে যে আল্লাহর আযাবে বিধ্বস্ত জায়গাকে পিকনিক আর আমোদ-ফুর্তির স্থান বানানো চরম কুৎসিত পাষাণহৃদয়তা। সেখান থেকে শিক্ষা নেওয়ার একমাত্র পথ হলো, সেই জায়গায় দাঁড়িয়ে আল্লাহর পরিপূর্ণ কুদরত অনুভব করা আর তাঁর আযাবের ভয়ে কেঁপে ওঠা। এ নিয়মের পরিসর যতদূরই হোক, এর ধার ফেরানো দর্শনার্থীর দিকে। প্রশ্নটা তাই অন্যরা এমন জায়গায় কী করে তা নয়। প্রশ্ন হলো, যেখানে একদিন সতর্কবাণী লেখা হয়েছিল, সেখানে দাঁড়িয়ে আমি নিজে কেমন আচরণ করি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still Read on the Hundredth Pass",
+          "bn": "শততম বার পেরোনোর সময়ও পড়া"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the Qur'an describes: a people of the past, the end that came upon them, and the remains of their town beside a road. It licenses nothing against any living person or community, including whoever lives in or near that land today, and it makes no reader a judge of who resembles Lut's people now. The commentators gloss a road and a ruin; none of them turns the verse into a charge against anyone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। কুরআন যা বর্ণনা করে, আয়াতটি ঠিক তা-ই বর্ণনা করে: অতীতের একটি কওম, তাদের উপর নেমে আসা পরিণতি, আর পথের ধারে তাদের জনপদের ধ্বংসাবশেষ। আজ বেঁচে থাকা কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না, ওই ভূমিতে বা তার আশপাশে যারা আজ বাস করে তাদের বিরুদ্ধেও না। কে আজ লূতের কওমের মতো, সে বিচার করার অধিকারও কোনো পাঠককে দেয় না। তাফসীরকারেরা একটি পথ আর একটি ধ্বংসস্তূপের ব্যাখ্যা দেন, কেউই আয়াতটিকে কারও বিরুদ্ধে অভিযোগ বানান না।"
+          },
+          {
+            "en": "What the verse does ask is turned towards the traveller. The ruin stayed in its place, marked and plain, and the road stayed open, so the only thing left to change was the one passing by. Every life has roads like that, walked so often that what lies beside them turns into scenery: a grave by the path, a house that was once full, a reminder heard and set aside. 15:77 calls what lies there a sign for the believers. The test is whether the believer, passing for the hundredth time, still reads it.",
+            "bn": "আয়াতটি যা চায়, তা পথিকের দিকে ফেরানো। ধ্বংসাবশেষ নিজের জায়গায় থেকে গেছে, চিহ্নিত আর স্পষ্ট হয়ে, আর পথও খোলা থেকেছে। তাহলে বদলানোর মতো বাকি থাকে কেবল যে পাশ দিয়ে যায় সে। প্রত্যেকের জীবনে এমন পথ আছে, এত বার হাঁটা যে তার ধারের জিনিসগুলো নিছক দৃশ্য হয়ে গেছে: পথের পাশে একটা কবর, একসময় মানুষে ভরা একটা বাড়ি, শুনে পাশে সরিয়ে রাখা কোনো উপদেশ। ১৫:৭৭ সেখানে পড়ে থাকা জিনিসকে বলে মু'মিনদের জন্য নিদর্শন। পরীক্ষা হলো, শততম বার পাশ দিয়ে যাওয়ার সময়ও মু'মিন তা পড়ে কি না।"
+          }
+        ]
+      }
+    ]
+  },
   "15:78": {
     "sections": [
       {
