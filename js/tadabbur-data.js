@@ -43719,6 +43719,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every verse that reaches you asks for an answer; meet it with belief in the heart and obedience in the deed, never with denial or pride.",
     "lessonBn": "যে আয়াতই আপনার কাছে পৌঁছায়, তা একটা জবাব চায়। অস্বীকার বা অহংকার দিয়ে নয়, অন্তরের ঈমান আর আমলের আনুগত্য দিয়ে তার জবাব দিন।"
+  },
+  "7:48": {
+    "reflectionEn": "From the heights between the two abodes, a voice calls down to men in the Fire, men it knows on sight. In this world they were the ones others gathered around: a following behind them, wealth in their hands, a name that opened doors. Now the question is short. What did your gathering do for you, and all that looking down on others? The verse simply shows them standing without them. Everything they amassed was real, and none of it came with them. So I count what I am gathering now: money, followers, standing, people who always agree with me. What will any of it do for me on that Day? And when the truth reaches me through someone I think beneath me, do I hear it?",
+    "reflectionBn": "দুই আবাসের মাঝখানের উঁচু জায়গা থেকে একটি কণ্ঠ নিচে আগুনের ভেতরের কিছু লোককে ডাকছে। দেখামাত্রই সে তাদের চেনে। দুনিয়াতে এরাই ছিল সেই লোক, যাদের ঘিরে মানুষ জড়ো হতো। পেছনে অনুসারীর দল, হাতে সম্পদ, আর এমন নাম যা শুনলে দরজা খুলে যেত। এখন প্রশ্নটা ছোট্ট: তোমাদের দলবল তোমাদের কী কাজে এল? আর অন্যদের তুচ্ছ করার সেই অহংকার? আয়াত শুধু দেখিয়ে দেয়, তারা দাঁড়িয়ে আছে ভিড় ছাড়া। যা কিছু তারা জমিয়েছিল সবই সত্যি ছিল, কিন্তু তার কিছুই সঙ্গে আসেনি। তাই আমি হিসাব করি, এখন আমি কী জমাচ্ছি: টাকা, অনুসারী, মর্যাদা, সবসময় সায় দেওয়া কিছু মানুষ। সেদিন এর কোনটা আমার কাজে আসবে? আর যাকে আমি নিজের চেয়ে ছোট ভাবি, তার মুখে সত্য এলে আমি কি তা শুনি?",
+    "pointsEn": [
+      "If my money, my circle and my reputation were taken from me tomorrow, what would still be standing in me before Allah?",
+      "Whose advice do I wave away because of who they are, rather than because of what they said?",
+      "Which of the things I am gathering now am I gathering for that Day, and which only for this one?",
+      "When did I last feel safe because of the people around me rather than because of my Lord?",
+      "Is there someone I quietly look down on, and what would change if I treated them as I will want to be treated on that Day?"
+    ],
+    "pointsBn": [
+      "কাল যদি আমার টাকা, আমার চেনাজানা মহল আর সুনাম কেড়ে নেওয়া হয়, আল্লাহর সামনে আমার ভেতরে তখন কী টিকে থাকবে?",
+      "কার পরামর্শ আমি উড়িয়ে দিই তার কথার কারণে নয়, সে কে তা দেখে?",
+      "এখন যা কিছু জমাচ্ছি, তার কোনটা সেদিনের জন্য, আর কোনটা শুধু এই দুনিয়ার জন্য?",
+      "শেষ কবে আমি নিজেকে নিরাপদ ভেবেছি আমার রবের কারণে নয়, আশপাশের লোকজনের কারণে?",
+      "এমন কেউ কি আছে যাকে আমি মনে মনে তুচ্ছ করি? সেদিন আমি নিজের সঙ্গে যেমন আচরণ চাইব, তার সঙ্গে তেমন আচরণ করলে কী বদলাত?"
+    ],
+    "lessonEn": "Numbers, wealth and standing will not avail you on that Day, nor will pride against the truth and its people, so stay humble and gather what lasts.",
+    "lessonBn": "দলবল, সম্পদ আর পদমর্যাদা সেদিন কোনো কাজে আসবে না, সত্য ও সত্যের লোকদের প্রতি অহংকারও নয়। তাই বিনয়ী থাকুন, আর এমন কিছু জমান যা টিকে থাকে।"
   }
 };
 

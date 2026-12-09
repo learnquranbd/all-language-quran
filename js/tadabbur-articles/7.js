@@ -3559,6 +3559,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:48": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Everyone to a Few",
+          "bn": "সবার কথা থেকে কয়েকজনের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-nada ashab al-a'raf rijalan ya'rifunahum bi-simahum: and the people of the Heights call out to men whom they know by their marks. The scene was set two verses earlier: a barrier between the two abodes, and on al-A'raf men who know everyone by their marks (7:46). In 7:47 their eyes were turned towards the people of the Fire, and they asked their Lord not to place them with the wrongdoing people. Now they speak to some of those they see.",
+            "bn": "ওয়া নাদা আসহাবুল আ'রাফি রিজালান ইয়া'রিফূনাহুম বিসীমাহুম: আ'রাফের লোকেরা কিছু মানুষকে ডেকে বলবে, যাদের তারা চিহ্ন দেখে চেনে। দৃশ্যটা সাজানো হয়েছিল দুই আয়াত আগে। দুই আবাসের মাঝে একটি আড়াল, আর আ'রাফের উপর কিছু মানুষ, যারা সবাইকে তাদের চিহ্ন দেখে চেনে (৭:৪৬)। ৭:৪৭ আয়াতে তাদের চোখ ফেরানো হলো আগুনের বাসিন্দাদের দিকে, আর তারা রবের কাছে চাইল, তিনি যেন তাদের জালিমদের সঙ্গী না করেন। এবার যাদের দেখছে, তাদের কয়েকজনের সঙ্গে তারা কথা বলে।"
+          },
+          {
+            "en": "As-Sa'di names the move in a phrase: the specific after the general. In 7:46 the people of the Heights know all by their marks, the people of the Garden and of the Fire alike. Here they single out particular men and speak to them about what they had been. The rebuke itself has two parts: ma aghna 'ankum jam'ukum wa ma kuntum tastakbirun, your gathering availed you nothing, nor your arrogance. The commentators spend most of their effort on what those two things were.",
+            "bn": "সা'দী এক কথায় এই মোড়টার নাম দেন: সাধারণের পর বিশেষ। ৭:৪৬ আয়াতে আ'রাফের লোকেরা সবাইকে চিহ্ন দেখে চেনে, জান্নাতের লোক হোক বা আগুনের। এখানে তারা নির্দিষ্ট কিছু লোককে আলাদা করে ডাকে, আর দুনিয়ায় তারা কী ছিল তা নিয়ে কথা বলে। ভর্ৎসনার দুটি অংশ: মা আগনা আনকুম জাম'উকুম ওয়ামা কুনতুম তাসতাকবিরূন। তোমাদের দলবল তোমাদের কোনো কাজে আসেনি, তোমাদের অহংকারও নয়। তাফসীরকারদের মূল মনোযোগ এই দুটি জিনিস আসলে কী ছিল, তার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Voice From the Wall",
+          "bn": "প্রাচীরের উপর থেকে ডাক"
+        },
+        "p": [
+          {
+            "en": "Who is speaking? Most of the commentators read the verse as it sounds. Ibn Kathir calls it the rebuke of the people of al-A'raf to men they know in the Fire, and as-Sa'di, the Muyassar and al-Baghawi likewise make the people of the Heights the speakers. As-Suddi, in a report at-Tabari carries, pictures a passing: some of the tyrants went by the people of the Heights, who knew them by their marks and said to them, your gathering availed you nothing.",
+            "bn": "কথা বলছে কারা? বেশির ভাগ তাফসীরকার আয়াতটা যেমন শোনায় তেমনই পড়েন। ইবন কাসীর একে বলেন আগুনে থাকা চেনা লোকদের প্রতি আ'রাফবাসীদের ভর্ৎসনা। সা'দী, মুয়াসসার আর বাগাভীও বক্তা হিসেবে আ'রাফের লোকদেরই ধরেন। তাবারী সুদ্দীর একটি বর্ণনা আনেন, যেখানে ছবিটা পাশ দিয়ে চলে যাওয়ার। কয়েকজন জবরদস্ত অত্যাচারী আ'রাফবাসীদের পাশ দিয়ে যাচ্ছিল। আ'রাফের লোকেরা চিহ্ন দেখে তাদের চিনে ফেলে বলল: তোমাদের দলবল তোমাদের কোনো কাজে আসেনি।"
+          },
+          {
+            "en": "At-Tabari also carries two reports from Abu Mijlaz which read it differently. In one, Abu Mijlaz says that the angels called to men in the Fire whom they knew by their marks, and he runs the verse straight on into the next. In the other he says this happens when the people of Paradise have entered Paradise; asked whether he had that from Ibn Abbas, he answered: no, from someone else.",
+            "bn": "তাবারী আবু মিজলায থেকেও দুটি বর্ণনা আনেন, যেখানে পাঠটা ভিন্ন। একটিতে আবু মিজলায বলেন, ফেরেশতারা আগুনের ভেতরের কিছু লোককে ডেকেছিল, যাদের তারা চিহ্ন দেখে চিনত। তারপর তিনি আয়াতটা থামিয়ে না রেখে সোজা পরের আয়াতে চলে যান। অন্যটিতে তিনি বলেন, এটা ঘটবে যখন জান্নাতবাসীরা জান্নাতে ঢুকে যাবে। জিজ্ঞেস করা হলো, এটা কি ইবন আব্বাস থেকে? তিনি বললেন: না, অন্য কারও কাছ থেকে।"
+          },
+          {
+            "en": "The article sets the two readings side by side and settles neither. Who the people of the Heights are is a further question, and the article on 7:46 has already laid out the views on it without choosing. It is not reopened here. For this verse their place is what counts: on the heights between the two abodes, looking at both groups, as 7:46 and 7:47 describe, and not yet inside the Garden.",
+            "bn": "এ লেখা দুটি পাঠই পাশাপাশি রাখে, কোনোটির পক্ষে রায় দেয় না। আ'রাফের লোকেরা কারা, সেটা আলাদা প্রশ্ন। ৭:৪৬ আয়াতের লেখায় সে বিষয়ের মতগুলো তুলে ধরা হয়েছে, কোনো একটি বেছে না নিয়ে। এখানে সে আলোচনা আবার খোলা হচ্ছে না। এ আয়াতে যা গুরুত্বপূর্ণ তা হলো তাদের অবস্থান। দুই আবাসের মাঝের উঁচু জায়গায় তারা দাঁড়িয়ে, দুই দলকেই দেখছে, যেমনটা ৭:৪৬ ও ৭:৪৭ বলে, আর জান্নাতে তখনো ঢোকেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chiefs Known on Sight",
+          "bn": "দেখেই চেনা সর্দারেরা"
+        },
+        "p": [
+          {
+            "en": "Rijalan: men. Every commentator fetched for this verse places them in the Fire. Ibn Abbas, in a report at-Tabari carries, glosses the word with a phrase: in the Fire. Al-Qurtubi says from the people of the Fire, and at-Tabari explains bi-simahum as the marks of the people of the Fire. What those marks look like is treated in the article on 7:46. The point here is that the marks are enough: the people of the Heights know who these men are.",
+            "bn": "রিজালান: কিছু পুরুষ। এ আয়াতের জন্য যত তাফসীর দেখা হয়েছে, সবগুলোই তাদের আগুনের ভেতরে রাখে। তাবারী ইবন আব্বাসের একটি বর্ণনা আনেন, সেখানে শব্দটার ব্যাখ্যা ছোট্ট: আগুনের ভেতরে। কুরতুবী বলেন, তারা আগুনের বাসিন্দাদের অন্তর্ভুক্ত। আর তাবারী বিসীমাহুম-এর ব্যাখ্যা দেন আগুনের বাসিন্দাদের চিহ্ন দিয়ে। সে চিহ্ন দেখতে কেমন, তার আলোচনা আছে ৭:৪৬ আয়াতের লেখায়। এখানে কথাটা হলো, চিহ্নই যথেষ্ট। এরা কারা, আ'রাফের লোকেরা তা জানে।"
+          },
+          {
+            "en": "Who are they? The commentators describe a class of people rather than give a list. Ibn Kathir calls them the sanadid of the idolaters and their leaders, their stalwarts and chiefs. The Muyassar says leaders of the disbelievers who are in the Fire. As-Suddi, as above, calls them some of the tyrants, al-jabbarin. Ibn Zayd, in at-Tabari, says the men are great ones of the people of this world, and al-Baghawi likewise describes them as people who were great in this world.",
+            "bn": "এরা কারা? তাফসীরকারেরা নামের তালিকা দেন না, একটা শ্রেণির বর্ণনা দেন। ইবন কাসীর তাদের বলেন মুশরিকদের সানাদীদ ও নেতা, অর্থাৎ তাদের মাথা আর সর্দার। মুয়াসসার বলে, কাফিরদের নেতাদের কেউ কেউ, যারা এখন আগুনে। সুদ্দী, আগেই যেমন এসেছে, তাদের বলেন জাব্বার, জবরদস্ত অত্যাচারী। তাবারীতে ইবন যায়দ বলেন, এরা দুনিয়াবাসীদের মধ্যে বড় বড় লোক। বাগাভীও তাদের বর্ণনা দেন এমন লোক হিসেবে, যারা দুনিয়াতে বড় ছিল।"
+          },
+          {
+            "en": "As-Sa'di fills in what that greatness had been: in this world they had splendour and honour, wealth and children. Ibn Zayd adds two remarks. It was by such signs, he says, that the people of the Heights told the people of the Garden from the people of the Fire; and the verse mentions this for the time when the leader of the people of good and the leader of the people of evil go their ways on the Day of Resurrection.",
+            "bn": "সেই বড়ত্ব কেমন ছিল, সা'দী তা খুলে বলেন। দুনিয়াতে তাদের ছিল জাঁকজমক আর সম্মান, সম্পদ আর সন্তান। ইবন যায়দ আরও দুটি কথা যোগ করেন। তাঁর মতে এমন চিহ্ন দেখেই আ'রাফের লোকেরা জান্নাতবাসীদের আগুনের বাসিন্দাদের থেকে আলাদা করে চিনেছিল। আর আয়াতটি এ কথা বলছে সেই সময়ের প্রসঙ্গে, যখন কিয়ামতের দিন ভালো লোকদের নেতা আর মন্দ লোকদের নেতা যার যার পথে যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report That Gives Names",
+          "bn": "যে বর্ণনায় নাম আসে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi relays a fuller picture as a saying of al-Kalbi. In it the people of the Heights call out from the wall to particular men by name, al-Walid ibn al-Mughira and Abu Jahl ibn Hisham among them. Then they look towards the Garden and see in it the poor and the weak whom those men used to mock, and al-Kalbi names Salman, Suhayb, Khabbab and Bilal and others like them. None of the other commentators fetched for this verse carries this account.",
+            "bn": "বাগাভী কালবীর বক্তব্য হিসেবে একটি বিস্তারিত ছবি আনেন। সেখানে আ'রাফের লোকেরা প্রাচীরের উপর থেকে নির্দিষ্ট কিছু লোককে নাম ধরে ডাকে, তাদের মধ্যে ওয়ালীদ ইবনুল মুগীরা আর আবু জাহল ইবন হিশাম। তারপর তারা জান্নাতের দিকে তাকিয়ে সেখানে সেই গরিব আর দুর্বল মানুষদের দেখে, যাদের নিয়ে ওই লোকেরা ঠাট্টা করত। কালবী তাদের মধ্যে সালমান, সুহাইব, খাব্বাব আর বিলালের নাম নেন, সঙ্গে তাদের মতো আরও অনেকে। এ আয়াতের জন্য দেখা অন্য কোনো তাফসীরে এ বর্ণনা নেই।"
+          },
+          {
+            "en": "It is al-Kalbi's account, and it is mentioned here only so the reader knows it exists; nothing below is built on the names. The verse itself names no one. It describes what the text describes: men of standing, in the Fire, rebuked for what they had relied on. It licenses nothing against any living person or community, and gives no reader the right to point at anyone today and say that he is one of them. Its warning is addressed to the reader.",
+            "bn": "এটা কালবীর বর্ণনা। এখানে শুধু জানিয়ে রাখা হলো যে এমন একটি বর্ণনা আছে, নামগুলোর উপর এর পরের কোনো কথা দাঁড়িয়ে নেই। আয়াত নিজে কারও নাম নেয় না। আয়াত শুধু ততটুকুই বলে, যতটুকু তার শব্দে আছে: আগুনের ভেতরে কিছু প্রভাবশালী লোক, যাদের তিরস্কার করা হচ্ছে তারা যার উপর ভরসা করেছিল সেই জিনিসের জন্য। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজ কাউকে আঙুল দিয়ে দেখিয়ে 'এ তাদেরই একজন' বলার অধিকারও কোনো পাঠকের নেই। এর সতর্কবাণী পাঠকের নিজের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Gathering Was",
+          "bn": "দলবল বলতে কী বোঝায়"
+        },
+        "p": [
+          {
+            "en": "Jam'ukum: your gathering. The commentators take it as people, as possessions, or both. Ibn Kathir reads it as your numbers, kathratukum. At-Tabari makes it what you used to gather in this world of wealth and of numbers. The Muyassar says the wealth and the men you gathered; al-Baghawi, wealth and children; al-Qurtubi ties it to this world, a gathering made for the dunya. The pairing keeps returning: people and possessions, the two things a man of standing collects around himself.",
+            "bn": "জাম'উকুম: তোমাদের জমায়েত। তাফসীরকারেরা শব্দটা নেন মানুষ অর্থে, সম্পদ অর্থে, কিংবা দুটোই একসঙ্গে। ইবন কাসীর বলেন, তোমাদের সংখ্যার আধিক্য। তাবারীর মতে, দুনিয়াতে তোমরা যে ধনসম্পদ আর লোকবল জড়ো করতে। মুয়াসসার বলে, যে সম্পদ আর লোকজন তোমরা জমিয়েছিলে। বাগাভী বলেন, সম্পদ আর সন্তান। কুরতুবী একে জুড়ে দেন দুনিয়ার সঙ্গে, দুনিয়ার জন্যই এই জমায়েত। জোড়াটা বারবার ফিরে আসে: মানুষ আর সম্পদ। প্রভাবশালী লোক নিজের চারপাশে এই দুটি জিনিসই জড়ো করে।"
+          },
+          {
+            "en": "As-Sa'di explains what the gathering was for. It was what they used in this world to push away what they disliked and to reach what they wanted; today it has melted away and availed them nothing. Ma'arif al-Qur'an says much the same: the wealth and power they depended on, and which made them proud, did not work for them at their hour of need. In this world the gathering was both a shield and a ladder. On that Day it is neither.",
+            "bn": "এই জমায়েত কী কাজে লাগত, সা'দী তা বুঝিয়ে দেন। দুনিয়াতে এ দিয়েই তারা অপছন্দের জিনিস ঠেকাত, আর যা চাইত তার কাছে পৌঁছাত। আজ তা গলে মিলিয়ে গেছে, কোনো কাজেই আসেনি। মাআরিফুল কুরআনও প্রায় একই কথা বলে। যে ধন আর ক্ষমতার উপর তারা ভরসা করেছিল, যার জোরে তারা দাম্ভিক হয়েছিল, প্রয়োজনের মুহূর্তে তা তাদের কোনো কাজে লাগেনি। দুনিয়াতে এই দলবল ছিল একাধারে ঢাল আর সিঁড়ি। সেদিন তা কোনোটাই নয়।"
+          },
+          {
+            "en": "Ibn Kathir turns the sentence into a flat statement: neither your numbers nor your gatherings profit you against Allah's punishment, and you have come to what you have come to. As-Sa'di, on the second half, makes it a question: what did your arrogance profit you? The answer is the same. The Qur'an uses the verb elsewhere for the same loss: his wealth will not avail him, nor what he gained (111:2); my wealth has not availed me, my authority has gone from me (69:28 and 69:29).",
+            "bn": "ইবন কাসীর বাক্যটাকে সোজা বিবৃতি হিসেবে পড়েন: তোমাদের সংখ্যা বা তোমাদের দলবল আল্লাহর শাস্তি থেকে তোমাদের কোনো উপকার করে না, যেখানে পৌঁছানোর ছিল সেখানেই পৌঁছে গেছ। সা'দী দ্বিতীয় অংশে এসে একে প্রশ্ন বানান: তোমাদের অহংকার তোমাদের কী উপকার করল? উত্তর একটাই। একই ক্ষতির কথা বলতে কুরআন অন্য জায়গাতেও এই ক্রিয়া ব্যবহার করে: তার ধনসম্পদ আর তার উপার্জন তার কোনো কাজে আসবে না (১১১:২)। আমার সম্পদ আমার কোনো কাজে এল না, আমার ক্ষমতাও আমার কাছ থেকে হারিয়ে গেছে (৬৯:২৮ ও ৬৯:২৯)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pride Aimed at Something",
+          "bn": "অহংকারের নিশানা"
+        },
+        "p": [
+          {
+            "en": "Wa ma kuntum tastakbirun: and what you used to be arrogant. At-Tabari turns the clause into a noun, your arrogance, the arrogance you used to show in this world. The commentators then ask whom it was aimed at. Al-Qurtubi and al-Baghawi both say it was arrogance against faith. The Muyassar puts it as rising above belief in Allah and above accepting the truth. In each of these readings the pride is not a mood that stayed inside; it stood in the way of something.",
+            "bn": "ওয়ামা কুনতুম তাসতাকবিরূন: আর তোমরা যে অহংকার করতে। তাবারী বাক্যাংশটাকে একটা বিশেষ্যে পরিণত করেন: তোমাদের অহংকার, যে অহংকার তোমরা দুনিয়াতে দেখাতে। এরপর তাফসীরকারেরা জিজ্ঞেস করেন, এই অহংকার কার বিরুদ্ধে ছিল? কুরতুবী আর বাগাভী দুজনেই বলেন, ঈমানের বিরুদ্ধে। মুয়াসসার বলে, আল্লাহর প্রতি ঈমান আনা আর সত্য মেনে নেওয়ার চেয়ে নিজেদের উঁচু ভাবা। এর কোনো ব্যাখ্যাতেই অহংকার শুধু মনের ভেতরের একটা ভাব হয়ে থাকেনি। তা কোনো না কোনো কিছুর পথ আটকে দাঁড়িয়েছিল।"
+          },
+          {
+            "en": "As-Sa'di widens the target to three: arrogance against the truth, against the one who brought it, and against whoever followed it. Ibn Zayd, in at-Tabari, names a single target: against the people of obedience to Allah. Earlier in the surah the same verb marked those who are arrogant towards Allah's verses. They are the people of the Fire (7:36), and for them the gates of heaven will not be opened (7:40). The pride rebuked from the wall is that same refusal, seen at its end.",
+            "bn": "সা'দী নিশানাটা ছড়িয়ে দেন তিনটি দিকে: সত্যের বিরুদ্ধে অহংকার, সত্য যিনি নিয়ে এসেছেন তাঁর বিরুদ্ধে, আর যে তা মেনে চলেছে তার বিরুদ্ধে। তাবারীতে ইবন যায়দ একটিমাত্র নিশানার কথা বলেন: আল্লাহর আনুগত্যকারীদের বিরুদ্ধে। এ সূরাতেই আগে একই ক্রিয়া দিয়ে তাদের চিহ্নিত করা হয়েছে, যারা আল্লাহর আয়াতের প্রতি অহংকার দেখায়। তারাই আগুনের বাসিন্দা (৭:৩৬), আর তাদের জন্য আসমানের দরজা খোলা হবে না (৭:৪০)। প্রাচীরের উপর থেকে যে অহংকারের তিরস্কার, তা সেই প্রত্যাখ্যানই, এবার তার শেষ পরিণতিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refusing Truth, Scorning People",
+          "bn": "সত্য ঠেলে দেওয়া, মানুষকে তুচ্ছ করা"
+        },
+        "p": [
+          {
+            "en": "No commentator fetched for this verse attaches a hadith to it. A sound narration, not attached to the verse, names the vice it rebukes. In Sahih Muslim (91), 'Abdullah ibn Mas'ud reports that the Messenger of Allah ﷺ said: He who has in his heart the weight of a mustard seed of pride shall not enter Paradise. A man said that a person loves his clothes and his shoes to be fine. He replied: Verily, Allah is Graceful and He loves Grace. Pride is disdaining the truth (out of self-conceit) and contempt for the people.",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীরকার এর সঙ্গে কোনো হাদীস যুক্ত করেননি। তবে একটি সহীহ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়, আয়াতে তিরস্কৃত দোষটির পরিচয় দেয়। সহীহ মুসলিমে (৯১) আবদুল্লাহ ইবন মাসউদ (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: যার অন্তরে সরিষার দানা পরিমাণ অহংকার আছে, সে জান্নাতে প্রবেশ করবে না। এক ব্যক্তি বলল, মানুষ তো চায় তার কাপড় সুন্দর হোক, জুতা সুন্দর হোক। তিনি বললেন: আল্লাহ সুন্দর, তিনি সৌন্দর্য ভালোবাসেন। অহংকার হলো দম্ভভরে সত্যকে অগ্রাহ্য করা আর মানুষকে তুচ্ছ করা।"
+          },
+          {
+            "en": "The narration also guards the verse against a misreading. The men on the wall do not rebuke anyone for owning wealth or having a following; the same hadith says Allah loves beauty. They rebuke reliance on these things, and the pride that used them. The two halves of the definition match the readings above: disdain for the truth, which al-Qurtubi and al-Baghawi call arrogance against faith, and contempt for people, which Ibn Zayd and as-Sa'di locate in the treatment of those who obeyed and followed.",
+            "bn": "এই হাদীস আয়াতটিকে একটি ভুল পাঠ থেকেও রক্ষা করে। প্রাচীরের লোকেরা কাউকে সম্পদের মালিক হওয়া বা অনুসারী থাকার জন্য তিরস্কার করছে না। একই হাদীস বলছে, আল্লাহ সৌন্দর্য ভালোবাসেন। তিরস্কার হচ্ছে এসবের উপর ভরসা করার জন্য, আর এসবকে কাজে লাগিয়ে যে অহংকার করা হয়েছে তার জন্য। সংজ্ঞার দুই অংশ ওপরের ব্যাখ্যাগুলোর সঙ্গে মিলে যায়। সত্যকে অগ্রাহ্য করা, যাকে কুরতুবী ও বাগাভী বলেন ঈমানের বিরুদ্ধে অহংকার। আর মানুষকে তুচ্ছ করা, যা ইবন যায়দ ও সা'দী দেখেন আনুগত্যকারী আর অনুসারীদের প্রতি আচরণে।"
+          },
+          {
+            "en": "The Qur'an shows that contempt from the other side as well. The people of the Fire ask: why do we not see men whom we used to count among the worst? Did we take them in ridicule, or have our eyes missed them? (38:62 and 38:63). And in 83:29 to 83:34, those who used to laugh at the believers and exchange glances when they passed them find that on that Day the believers, on their couches, laugh at them. In 7:48 the scorners are the ones being looked at.",
+            "bn": "সেই তুচ্ছতাচ্ছিল্যের অন্য দিকটাও কুরআন দেখায়। আগুনের বাসিন্দারা বলবে: কী হলো, যাদের আমরা সবচেয়ে খারাপ লোক বলে গণ্য করতাম, তাদের তো দেখছি না? আমরা কি তাদের নিয়ে অযথা ঠাট্টা করতাম, নাকি আমাদের চোখ তাদের খুঁজে পাচ্ছে না? (৩৮:৬২ ও ৩৮:৬৩)। আর ৮৩:২৯ থেকে ৮৩:৩৪ আয়াতে, যারা ঈমানদারদের নিয়ে হাসত আর পাশ দিয়ে যাওয়ার সময় চোখ টিপে ইশারা করত, সেদিন দেখা যায় ঈমানদাররাই আসনে বসে তাদের নিয়ে হাসছে। ৭:৪৮ আয়াতে যারা অন্যদের তুচ্ছ করত, এবার তারাই অন্যের চোখের সামনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left Without a Helper",
+          "bn": "সাহায্যকারীহীন একা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a detail the verse leaves to be inferred: the people of the Heights speak when they see these men alone in the punishment, with no helper and no one to answer their cry. Those who had a crowd around them now have none. The Qur'an says the same of every soul: you have come to Us alone, as We created you the first time, and left behind you what We had bestowed on you (6:94); and all of them will come to Him on the Day of Resurrection alone (19:95).",
+            "bn": "সা'দী একটা খুঁটিনাটি যোগ করেন, যা আয়াত থেকে বুঝে নিতে হয়। আ'রাফের লোকেরা কথা বলে তখন, যখন দেখে এরা শাস্তির মধ্যে একা, কোনো সাহায্যকারী নেই, ফরিয়াদ শোনার কেউ নেই। যাদের চারপাশে ভিড় লেগে থাকত, এখন তাদের পাশে কেউ নেই। প্রত্যেক মানুষের ব্যাপারেই কুরআন এ কথা বলে: তোমরা আমার কাছে এসেছ একা একা, যেমন আমি তোমাদের প্রথমবার সৃষ্টি করেছিলাম, আর যা কিছু তোমাদের দিয়েছিলাম তা পেছনে ফেলে এসেছ (৬:৯৪)। আর কিয়ামতের দিন তাদের প্রত্যেকেই তাঁর কাছে আসবে একা (১৯:৯৫)।"
+          },
+          {
+            "en": "The same loss is foretold of a gathering in this world. Of those who boast, we are a united body that will prevail (54:44), the next verse answers: the gathering will be routed, and they will turn their backs (54:45). The address in 7:48 does not end there either. Abu Mijlaz runs straight on into 7:49: are these the ones you swore Allah would never reach with mercy? Who is meant in that verse belongs to its own discussion. And 7:51 goes on to describe those who took their religion as amusement and play.",
+            "bn": "দুনিয়ার এক জমায়েতের ব্যাপারেও একই পরিণতির খবর দেওয়া হয়েছে। যারা বড়াই করে বলে, আমরা এক জোট, আমরাই জিতব (৫৪:৪৪), পরের আয়াতই তাদের জবাব দেয়: এই দল পরাজিত হবে, আর তারা পিঠ দেখিয়ে পালাবে (৫৪:৪৫)। ৭:৪৮ আয়াতের সম্বোধনও এখানে থামে না। আবু মিজলায সোজা চলে যান ৭:৪৯ আয়াতে: এরাই কি তারা, যাদের ব্যাপারে তোমরা কসম খেয়ে বলতে যে আল্লাহ তাদের কোনো রহমত দেবেন না? সেখানে কারা উদ্দেশ্য, তা সেই আয়াতের নিজস্ব আলোচনার বিষয়। আর ৭:৫১ আয়াত তাদের কথা বলে, যারা নিজেদের দ্বীনকে খেলা আর তামাশা বানিয়ে নিয়েছিল।"
+          },
+          {
+            "en": "For those addressed on that Day, the question comes too late to change anything. For the reader it comes early enough. Everyone is gathering something: money, followers, a reputation, a circle that agrees with him. What fails is relying on it in place of Allah, and the pride that uses it to wave away the truth and the people who carry it. The test is simple to state: when the gathering is gone, what will still be standing?",
+            "bn": "সেদিন যাদের ডাকা হবে, তাদের জন্য প্রশ্নটা আসে এমন সময়ে, যখন আর কিছুই বদলানো যায় না। পাঠকের জন্য প্রশ্নটা আসছে এখনই, সময় থাকতে। প্রত্যেকেই কিছু না কিছু জমাচ্ছে: টাকা, অনুসারী, সুনাম, এমন একটা মহল যারা সব কথায় সায় দেয়। ব্যর্থ হয় আল্লাহর বদলে এসবের উপর ভরসা করা, আর সেই অহংকার, যা এসবের জোরে সত্যকে আর সত্যের বাহকদের উড়িয়ে দেয়। পরীক্ষাটা বলা সহজ: জমায়েত যখন থাকবে না, তখন কী টিকে থাকবে?"
+          }
+        ]
+      }
+    ]
+  },
   "7:50": {
     "sections": [
       {
