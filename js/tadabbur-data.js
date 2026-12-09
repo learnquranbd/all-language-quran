@@ -45417,6 +45417,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you are mocked for doing right, do not mock back. Keep working, and leave it to Allah to show whom disgrace will reach and on whom the lasting punishment will settle.",
     "lessonBn": "সঠিক কাজের জন্য ঠাট্টার শিকার হলে পাল্টা ঠাট্টা করবেন না। কাজ চালিয়ে যান। লাঞ্ছনা কার কাছে পৌঁছাবে আর স্থায়ী শাস্তি কার উপর নামবে, তা দেখানোর ভার আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "11:42": {
+    "reflectionEn": "The ship runs through waves the size of mountains, and in the same verse a father calls out. One of his sons is standing apart, not on board. Nuh (AS) does not lecture him or list his faults. He calls: O my son, come aboard with us, and do not be with the disbelievers. Two short commands, one to come near and one to step away. The next verse gives the son's answer and the wave that came between them. The verse describes one moment in one story and passes no verdict on any family today. It leaves a mirror instead. Who am I still calling, and in what voice? And when someone calls me toward safety, do I hear the care inside the call?",
+    "reflectionBn": "পাহাড়ের মতো উঁচু ঢেউয়ের ভেতর দিয়ে নৌকা বয়ে চলেছে, আর একই আয়াতে এক বাবার ডাক শোনা যায়। তাঁর এক ছেলে দূরে আলাদা দাঁড়িয়ে, নৌকায় ওঠেনি। নূহ (আঃ) তাকে উপদেশের লম্বা ফিরিস্তি শোনাননি, দোষও গুনে দেননি। শুধু ডেকেছেন: হে আমার বাছা, আমাদের সঙ্গে উঠে এসো, কাফিরদের সঙ্গে থেকো না। ছোট্ট দুটি আদেশ। একটি কাছে আসার, অন্যটি সরে আসার। ছেলের জবাব আর মাঝখানে এসে পড়া ঢেউয়ের কথা আছে পরের আয়াতে। আয়াতটি একটি কাহিনির একটি মুহূর্তের বর্ণনা, আজকের কোনো পরিবারের ব্যাপারে রায় নয়। বরং আমাদের সামনে একটা আয়না রেখে যায়। আমি এখনো কাকে ডাকছি, আর কোন সুরে ডাকছি? আর কেউ যখন আমাকে নিরাপদ পথের দিকে ডাকে, তার ডাকের ভেতরের দরদটুকু কি আমি শুনতে পাই?",
+    "pointsEn": [
+      "Is there someone I have stopped calling because I already decided the answer would be no?",
+      "When I call someone back toward Allah, does my voice sound like 'O my son', or like a verdict?",
+      "Where am I standing apart myself, close enough to hear the call but not yet on board?",
+      "What mountain of my own am I counting on to keep me safe, instead of the One who keeps the ship?",
+      "Do I treat a closing door as something far away, while the water is already rising?"
+    ],
+    "pointsBn": [
+      "এমন কেউ কি আছে, যাকে ডাকা আমি ছেড়ে দিয়েছি, কারণ আগেই ধরে নিয়েছি সে সাড়া দেবে না?",
+      "কাউকে আল্লাহর দিকে ফিরে আসতে ডাকলে আমার গলায় কি 'হে আমার বাছা'-র সুর থাকে, নাকি রায় শোনানোর সুর?",
+      "আমি নিজে কোথায় আলাদা হয়ে দাঁড়িয়ে আছি, ডাক শোনার মতো কাছে, অথচ এখনো নৌকায় উঠিনি?",
+      "যিনি নৌকাকে রক্ষা করেন তাঁর বদলে নিজের কোন পাহাড়ের ভরসায় আমি নিরাপদ থাকার আশা করছি?",
+      "পানি যখন বাড়ছেই, তখনো কি আমি বন্ধ হয়ে আসা দরজাটাকে অনেক দূরের ব্যাপার ভাবছি?"
+    ],
+    "lessonEn": "Call the people you love toward safety while the door is open, and call them tenderly. The outcome is Allah's alone, who decides whom He saves.",
+    "lessonBn": "দরজা খোলা থাকতেই প্রিয় মানুষদের নিরাপদ পথের দিকে ডাকুন, আর দরদ দিয়ে ডাকুন। ফল কেবল আল্লাহর হাতে, কাকে বাঁচাবেন তা তিনিই ঠিক করেন।"
   }
 };
 

@@ -3535,6 +3535,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Ship Already Under Way",
+          "bn": "নৌকা তখন চলতে শুরু করেছে"
+        },
+        "p": [
+          {
+            "en": "The verse before ours closed with Nuh (AS) telling those with him to embark, in the name of Allah its course and its anchorage (11:41). Our verse opens on the result: wa hiya tajri bihim, and it was running with them. As-Sa'di introduces it with a remark about the telling itself: then He described its running as though we were watching it. In nineteen Arabic words the verse holds two scenes, a ship carrying its few through the water and a son still standing on the land.",
+            "bn": "আগের আয়াতটি শেষ হয়েছে নূহ (আঃ)-এর কথায়। তিনি সঙ্গীদের বলেছিলেন নৌকায় উঠতে, আল্লাহর নামেই এর চলা আর এর থামা (১১:৪১)। আমাদের আয়াত শুরু হয় তার ফল দিয়ে: ওয়া হিয়া তাজরী বিহিম, আর নৌকা তাদের নিয়ে বয়ে চলছিল। সা'দী এখানে বর্ণনার ধরনটাই খেয়াল করেন। তিনি বলেন, এরপর আল্লাহ নৌকার চলার এমন বর্ণনা দিলেন, যেন আমরা তা চোখের সামনে দেখছি। উনিশটি আরবি শব্দের ভেতরে দুটি দৃশ্য। একদিকে নৌকা তার অল্প কজন যাত্রী নিয়ে পানির বুকে, অন্যদিকে এক ছেলে তখনো ডাঙায় দাঁড়িয়ে।"
+          },
+          {
+            "en": "The verses behind it have been about a people: told that no more of them would believe, the ship built under watch, the oven welling, the pairs and the few believers loaded. Here the story narrows to one household and one voice. The next verse, 11:43, gives the son's answer and its end: and the waves came between them, and he was among the drowned. Nuh's plea about his son and the reply he received come later, at 11:45 and 11:46, and this article leaves them there.",
+            "bn": "এর আগের আয়াতগুলোর বিষয় ছিল গোটা এক জাতি। নূহ (আঃ)-কে জানানো হলো, তাদের আর কেউ ঈমান আনবে না। তারপর তত্ত্বাবধানে নৌকা তৈরি হলো, তন্দুর উথলে উঠল, জোড়া জোড়া প্রাণী আর অল্প কজন মুমিন নৌকায় উঠল। এখানে এসে কাহিনি ছোট হয়ে আসে একটি পরিবারে, একটি কণ্ঠে। পরের আয়াত ১১:৪৩ জানায় ছেলের জবাব আর তার পরিণতি: ঢেউ তাদের দুজনের মাঝে আড়াল হয়ে দাঁড়াল, আর সে ডুবে যাওয়াদের একজন হলো। ছেলের ব্যাপারে নূহ (আঃ)-এর আবেদন আর তার জবাব আসে পরে, ১১:৪৫ ও ১১:৪৬ আয়াতে। এ লেখা সেগুলো সেখানেই রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Water Piled Like Mountains",
+          "bn": "পাহাড়ের মতো উঁচু পানি"
+        },
+        "p": [
+          {
+            "en": "Fi mawjin ka-l-jibal, through waves like mountains. Al-Qurtubi defines mawj as the plural of mawja: what rises out of a great body of water when the wind blows hard. Al-Baghawi gives nearly the same definition and adds why the comparison fits: Allah likened the waves to mountains in their size and in how high they stood above the water. Al-Qurtubi notes that the ka is the particle of likeness and that the phrase describes the waves. The Muyassar paraphrases: waves that climb and rise until they become like mountains in their height.",
+            "bn": "ফী মাওজিন কাল-জিবাল, পাহাড়ের মতো ঢেউয়ের ভেতর দিয়ে। কুরতুবী বলেন, মাওজ শব্দটি মাওজার বহুবচন। প্রচণ্ড বাতাস বইলে বিপুল জলরাশি থেকে যা উঁচু হয়ে ওঠে, সেটাই মাওজ। বাগাভীর সংজ্ঞাও প্রায় একই। সঙ্গে তিনি বলে দেন তুলনাটা কেন খাটে: বিশালতায় আর পানির ওপরে কতটা উঁচু হয়ে উঠেছিল, সে বিচারে আল্লাহ ঢেউকে পাহাড়ের সঙ্গে তুলনা করেছেন। কুরতুবী আরও জানান, 'কা' অক্ষরটি উপমার জন্য, আর পুরো অংশটি ঢেউয়ের বিশেষণ। মুয়াসসার সহজ কথায় বলে: ঢেউ উঠছিল, উঁচু হচ্ছিল, শেষে উচ্চতায় পাহাড়ের মতো হয়ে গেল।"
+          },
+          {
+            "en": "How deep was the water? The verse gives no figure, and the commentators who do give a figure present it as report. Al-Qurtubi writes that it has come in the tafsir that the water rose fifteen cubits above everything. Ibn Kathir says the water covered the whole earth until the ship floated over the mountain tops, the water standing fifteen cubits above them, and adds, under it is said, eighty miles. Ma'arif al-Qur'an cites historical reports of fifteen yards above the highest peak, and others of forty. None of these is the verse's own claim.",
+            "bn": "পানি কত গভীর হয়েছিল? আয়াতে কোনো মাপ নেই। যে মুফাসসিররা মাপ দেন, তাঁরাও তা দেন বর্ণনা হিসেবে। কুরতুবী লেখেন, তাফসীরে এসেছে যে পানি সবকিছু ছাড়িয়ে পনেরো হাত উপরে উঠেছিল। ইবন কাসীর বলেন, পানি গোটা পৃথিবী ঢেকে ফেলেছিল, শেষে নৌকা পাহাড়ের চূড়াগুলোর ওপর দিয়ে ভেসে চলছিল, আর পানি চূড়া ছাড়িয়ে পনেরো হাত উঁচু ছিল। 'বলা হয়' কথাটি জুড়ে তিনি আশি মাইলের কথাও আনেন। মাআরিফুল কুরআন ঐতিহাসিক বর্ণনার বরাতে বলে, সবচেয়ে উঁচু চূড়ার পনেরো গজ উপরে, আর কিছু বর্ণনায় চল্লিশ গজ। এর কোনোটিই আয়াতের নিজের কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried Under His Guarding",
+          "bn": "তাঁর পাহারায় ভেসে চলা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads bihim plainly: the ship was running with Nuh and those with him in it. Ibn Kathir dwells on what held it up. The ship on the face of the water, he writes, travelled by Allah's leave, under His shelter, His care, His guarding and His favour. He then sets two other passages beside this verse, 69:11 and 69:12, and 54:13 to 54:15, both of which speak of the same carrying. As-Sa'di puts it in four words of his own, inserted straight after the waves: and Allah was guarding it and guarding its people.",
+            "bn": "তাবারী 'বিহিম' শব্দটি সোজাসুজি পড়েন: নৌকা নূহ আর তাঁর সঙ্গে যারা ছিল তাদের নিয়ে চলছিল। ইবন কাসীর থামেন নৌকাকে কে ভাসিয়ে রেখেছিল সেই প্রশ্নে। তিনি লেখেন, পানির ওপর দিয়ে নৌকা চলছিল আল্লাহর অনুমতিতে, তাঁর আশ্রয়ে, তাঁর যত্নে, তাঁর পাহারায় আর তাঁর অনুগ্রহে। এরপর তিনি পাশে রাখেন আরও দুটি জায়গা, ৬৯:১১ ও ৬৯:১২ এবং ৫৪:১৩ থেকে ৫৪:১৫, যেখানে একই বয়ে নেওয়ার কথা আছে। সা'দী ঢেউয়ের কথার ঠিক পরেই নিজের চারটি শব্দ বসিয়ে দেন: আর আল্লাহ নৌকাটিকে রক্ষা করছিলেন, রক্ষা করছিলেন তার যাত্রীদেরও।"
+          },
+          {
+            "en": "Put the two halves of that first clause side by side. The waves are compared to mountains, the largest fixed thing a person can see, and they are moving. The ship is small by comparison and it keeps running. What keeps it running, in Ibn Kathir's and as-Sa'di's reading, is Allah's leave and Allah's guarding, the same One who had ordered it built. The same comparison returns in the next verse from the other side, when the son proposes a real mountain as his refuge from the water.",
+            "bn": "প্রথম অংশটির দুই দিক পাশাপাশি রেখে দেখুন। ঢেউকে তুলনা করা হয়েছে পাহাড়ের সঙ্গে। মানুষের চোখে দেখা সবচেয়ে বড় অনড় জিনিস পাহাড়, অথচ এ পাহাড়গুলো নড়ছে। তার তুলনায় নৌকা ছোট, তবু তা চলতেই থাকে। ইবন কাসীর আর সা'দীর পাঠে নৌকাকে চালু রাখছে আল্লাহর অনুমতি আর আল্লাহর পাহারা। নৌকাটি বানানোর আদেশও তিনিই দিয়েছিলেন। পরের আয়াতে একই তুলনা ফিরে আসে উল্টো দিক থেকে। ছেলে সেখানে পানি থেকে বাঁচতে সত্যিকারের এক পাহাড়ে আশ্রয় নেওয়ার কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yam, Kan'an or Sam",
+          "bn": "ইয়াম, কিনআন নাকি সাম"
+        },
+        "p": [
+          {
+            "en": "The verse says only ibnahu, his son, and gives no name. The commentators supply three. At-Tabari glosses the word with a single name, Yam. Ibn Kathir says this was the fourth son, named Yam, and that he was a disbeliever. Al-Qurtubi gives both under it is said: he was a disbeliever named Kan'an, or he was Yam. Al-Baghawi names him Kan'an, records that 'Ubayd ibn 'Umayr said Sam, and adds that he was a disbeliever. Ma'arif al-Qur'an says his name has been reported as Kan'an. The verse settles none of these, and nor does this article.",
+            "bn": "আয়াতে আছে শুধু 'ইবনাহু', তাঁর ছেলে। কোনো নাম নেই। মুফাসসিররা তিনটি নাম আনেন। তাবারী শব্দটির ব্যাখ্যায় একটিমাত্র নাম বসান: ইয়াম। ইবন কাসীর বলেন, এ ছিল চতুর্থ ছেলে, নাম ইয়াম, আর সে কাফির ছিল। কুরতুবী 'বলা হয়' কথাটি দিয়ে দুটিই আনেন: সে ছিল কাফির, নাম কিনআন; আবার বলা হয়, ইয়াম। বাগাভী তার নাম বলেন কিনআন। সঙ্গে জানান, উবাইদ ইবন উমাইর বলেছেন সাম, আর যোগ করেন যে সে কাফির ছিল। মাআরিফুল কুরআন বলে, তার নাম কিনআন বলে বর্ণিত হয়েছে। আয়াত এর কোনোটির পক্ষে রায় দেয় না, এ লেখাও দেয় না।"
+          },
+          {
+            "en": "Al-Qurtubi also records a reading of the verse with ibnaha, her son, in place of ibnahu, and he classes it as shadh, outside the accepted readings. It is narrated, he says, from 'Ali ibn Abi Talib and 'Urwa ibn az-Zubayr. Abu Hatim claimed it could also be voiced with the alif dropped, still meaning ibnaha, just as the waw of ibnahu is dropped in speech. An-Nahhas answered that on Sibawayh's view this cannot be, since an alif is light and may not be dropped. Whose son he was is the question of 11:46, and it stays there.",
+            "bn": "কুরতুবী আরও একটি পাঠের কথা লেখেন, যেখানে 'ইবনাহু'-র জায়গায় আছে 'ইবনাহা', অর্থাৎ তার (স্ত্রীর) ছেলে। তিনি এটিকে শায পাঠ বলেন, মানে স্বীকৃত পাঠগুলোর বাইরে। তাঁর ভাষ্যে, এটি আলী ইবন আবী তালিব আর উরওয়া ইবনুয যুবাইর থেকে বর্ণিত। আবু হাতিমের দাবি, আলিফটি বাদ দিয়েও এটি উচ্চারণ করা যায়, অর্থ তখনো 'ইবনাহা'-ই থাকবে। উচ্চারণে যেমন 'ইবনাহু'-র ওয়াও বাদ পড়ে, তেমনি। নাহহাস জবাবে বলেন, সিবাওয়াইহির মত অনুযায়ী তা হয় না, কারণ আলিফ হালকা, তা বাদ দেওয়া চলে না। ছেলেটি কার ছিল, সে প্রশ্ন ১১:৪৬ আয়াতের, আর সেখানেই থাকুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Apart, but From What",
+          "bn": "আলাদা, কিন্তু কিসের থেকে"
+        },
+        "p": [
+          {
+            "en": "Wa kana fi ma'zil: and he was in a place apart. The commentators disagree on what he was apart from. At-Tabari says apart from him, from Nuh, and explains: he had not boarded the ship with him. Al-Baghawi gives the same reading in nearly the same words, apart from him, not having boarded the ship. Al-Qurtubi puts a different sense first, apart from his father's religion, and only then adds, under it is said, apart from the ship. One reading measures the distance in ground, the other in belief.",
+            "bn": "ওয়া কানা ফী মা'যিল: আর সে ছিল আলাদা এক জায়গায়। কিসের থেকে আলাদা, তা নিয়ে মুফাসসিরদের মত এক নয়। তাবারী বলেন, তাঁর থেকে, অর্থাৎ নূহ (আঃ) থেকে আলাদা। ব্যাখ্যাও দেন: সে তাঁর সঙ্গে নৌকায় ওঠেনি। বাগাভীও প্রায় একই কথায় একই পাঠ দেন: তাঁর থেকে আলাদা, নৌকায় ওঠেনি। কুরতুবী প্রথমে আনেন ভিন্ন এক অর্থ: বাবার দ্বীন থেকে আলাদা। তারপর 'বলা হয়' বলে যোগ করেন: নৌকা থেকে আলাদা। এক পাঠে দূরত্বটা মাটির, অন্য পাঠে দূরত্বটা বিশ্বাসের।"
+          },
+          {
+            "en": "Two other commentators sit between those positions. The Muyassar describes a place in which he had cut himself off from the believers, which is distance of ground chosen for the sake of distance from people. As-Sa'di places the scene at the boarding: the son was apart from them when they embarked, keeping his distance, and Nuh wanted him to come near so that he could board. On every reading, though, the father can still see him and can still be heard. The call in the second half of the verse depends on that.",
+            "bn": "আরও দুজন মুফাসসির এ দুই মতের মাঝামাঝি দাঁড়ান। মুয়াসসার বলে, সে ছিল এমন এক জায়গায়, যেখানে সে নিজেকে মুমিনদের থেকে আলাদা করে রেখেছিল। দূরত্বটা মাটির, তবে বেছে নেওয়া হয়েছে মানুষ থেকে দূরে থাকার জন্য। সা'দী দৃশ্যটা রাখেন নৌকায় ওঠার মুহূর্তে। সবাই যখন উঠছিল, ছেলে তখন দূরে সরে ছিল। আর নূহ (আঃ) চাইছিলেন সে কাছে আসুক, যাতে উঠতে পারে। তবে যে পাঠই নিন, বাবা তখনো ছেলেকে দেখতে পাচ্ছেন, তাঁর ডাকও তার কানে পৌঁছাচ্ছে। আয়াতের দ্বিতীয় অংশের ডাকটি দাঁড়িয়ে আছে এর ওপরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whether the Father Knew",
+          "bn": "বাবা কি জানতেন"
+        },
+        "p": [
+          {
+            "en": "The last clause, and do not be with the disbelievers, raises a question the commentators answer differently: did Nuh (AS) know where his son stood? Al-Qurtubi records, under it is said, that he did not know his son was a disbeliever and thought him a believer, which is why he told him not to be with the disbelievers, and he says the matter will come up again later. Ma'arif al-Qur'an says that in all likelihood he did not know, and that if he did, his counsel was a call to repent from disbelief and enter the fold of faith.",
+            "bn": "শেষ অংশটি, 'কাফিরদের সঙ্গে থেকো না', একটি প্রশ্ন তোলে, আর মুফাসসিররা তার জবাব দেন ভিন্ন ভিন্নভাবে। ছেলে কোথায় দাঁড়িয়ে আছে, নূহ (আঃ) কি তা জানতেন? কুরতুবী 'বলা হয়' বলে একটি মত আনেন: নূহ (আঃ) জানতেন না যে তাঁর ছেলে কাফির। তিনি তাকে মুমিন ভেবেছিলেন, তাই বলেছিলেন কাফিরদের সঙ্গে থেকো না। কুরতুবী এ-ও বলেন, বিষয়টি পরে আবার আসবে। মাআরিফুল কুরআনের মতে, খুব সম্ভবত তিনি জানতেন না। আর যদি জেনেও থাকেন, তবু তাঁর এ উপদেশ ছিল কুফর থেকে তওবা করে ঈমানের ছায়ায় ফিরে আসার ডাক।"
+          },
+          {
+            "en": "Ibn Kathir reads the call as an invitation to faith from the start. His father, he writes, called him at the boarding of the ship to believe and to board with them, and not to drown as the disbelievers would drown. Ibn Kathir and al-Baghawi both state that the son was a disbeliever. Al-Qurtubi adds a note on timing: this call came before the people were certain of drowning and before they had seen despair. It was at the very first welling of the oven, when the sign had appeared to Nuh (AS).",
+            "bn": "ইবন কাসীর ডাকটিকে শুরু থেকেই ঈমানের দাওয়াত হিসেবে পড়েন। তিনি লেখেন, নৌকায় ওঠার সময় বাবা তাকে ডেকেছিলেন, যেন সে ঈমান আনে, তাঁদের সঙ্গে নৌকায় ওঠে, আর কাফিররা যেভাবে ডুবছে সেভাবে না ডোবে। ইবন কাসীর আর বাগাভী দুজনেই বলেন, ছেলেটি কাফির ছিল। কুরতুবী সময় নিয়ে একটি কথা যোগ করেন। এ ডাক এসেছিল লোকেরা ডুবে যাওয়ার ব্যাপারে নিশ্চিত হওয়ার আগে, হতাশা চোখে দেখার আগে। তন্দুর যখন সবে উথলে উঠেছে আর নূহ (আঃ)-এর সামনে আলামত প্রকাশ পেয়েছে, ঠিক তখন।"
+          },
+          {
+            "en": "So the commentators give two pictures, a father calling a son he believed to be with him, and a father calling a son he knew was not, to turn back while there was time. This article keeps both and chooses neither. What Nuh (AS) then asked of his Lord, and the answer, belong to 11:45 to 11:47, where the Qur'an itself takes the matter up. In this verse he does one thing only, and the verse gives it in his own words: he calls his child to come aboard.",
+            "bn": "তাহলে মুফাসসিরদের কাছে দুটি ছবি পাওয়া যায়। এক ছবিতে বাবা এমন ছেলেকে ডাকছেন, যাকে তিনি নিজের পথের সঙ্গী ভেবেছিলেন। অন্য ছবিতে বাবা জানেন ছেলে সে পথে নেই, তবু সময় থাকতে ফিরে আসার ডাক দিচ্ছেন। এ লেখা দুটিই রাখে, কোনোটিকে বেছে নেয় না। এরপর নূহ (আঃ) তাঁর রবের কাছে কী চেয়েছিলেন আর কী জবাব পেয়েছিলেন, তা ১১:৪৫ থেকে ১১:৪৭ আয়াতের বিষয়। কুরআন নিজেই সেখানে প্রসঙ্গটি তুলেছে। এ আয়াতে তিনি একটি কাজই করেন, আর আয়াত তা জানায় তাঁর নিজের ভাষায়: নিজের সন্তানকে নৌকায় উঠে আসতে ডাকেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Vowels on Bunayya",
+          "bn": "বুনাইয়্যার দুই স্বর"
+        },
+        "p": [
+          {
+            "en": "The call itself is ya bunayya, built on the diminutive of ibn, son, with my attached. Al-Qurtubi spells out the form: in full the word would carry three ya letters, the ya of the diminutive, the last root letter, and the ya meaning my. 'Asim reads ya bunayya with a fatha on the final ya; the other readers give it a kasra. On the kasra, al-Qurtubi explains, the ya meaning my has been dropped. On the fatha, it was first turned into an alif, being lighter, and the alif was then dropped.",
+            "bn": "ডাকটি হলো 'ইয়া বুনাইয়্যা'। শব্দটি গড়া 'ইবন', অর্থাৎ ছেলে, শব্দের ক্ষুদ্রতাবাচক রূপ থেকে, সঙ্গে যুক্ত 'আমার'। কুরতুবী রূপটি খুলে বলেন। পুরোপুরি লিখলে এতে তিনটি ইয়া থাকত: ক্ষুদ্রতাবাচক ইয়া, ধাতুর শেষ অক্ষর, আর 'আমার' অর্থের ইয়া। আসিম শেষ ইয়াতে যবর দিয়ে পড়েন 'ইয়া বুনাইয়্যা', অন্য কারীরা পড়েন যের দিয়ে। কুরতুবীর ব্যাখ্যায়, যেরের পাঠে 'আমার' অর্থের ইয়াটি বাদ পড়েছে। যবরের পাঠে সেটি আগে হালকা হওয়ার জন্য আলিফে বদলেছে, তারপর আলিফটি বাদ পড়েছে।"
+          },
+          {
+            "en": "'Asim's fatha drew a long grammatical discussion, which al-Qurtubi relays. An-Nahhas called it difficult. Abu Hatim said the intention is ya bunayyah, with the alif then dropped, while an-Nahhas reports that 'Ali ibn Sulayman held this impermissible, since the alif is light. An-Nahhas knew of no grammarian who allowed it except Abu Ishaq, who found two routes to the fatha and two to the kasra. Al-Baghawi adds a reading on the next words: Ibn 'Amir, Hamza, 'Asim and Ya'qub pronounce the ba of irkab ma'ana, while the others merge it into the mim.",
+            "bn": "আসিমের যবর নিয়ে ব্যাকরণবিদদের মধ্যে লম্বা আলোচনা হয়েছে, কুরতুবী তা তুলে ধরেন। নাহহাস এ পাঠকে জটিল বলেছেন। আবু হাতিমের মতে মূল উদ্দেশ্য 'ইয়া বুনাইয়্যাহ', পরে আলিফটি বাদ পড়েছে। অথচ নাহহাস জানান, আলী ইবন সুলাইমান একে অচল মনে করতেন, কারণ আলিফ হালকা। নাহহাসের জানামতে আবু ইসহাক ছাড়া কোনো ব্যাকরণবিদ এটি বৈধ বলেননি। আবু ইসহাক যবরের পক্ষে দুটি পথ দেখান, যেরের পক্ষেও দুটি। পরের শব্দগুলো নিয়ে বাগাভী আরেকটি পাঠের কথা জানান। ইবন আমির, হামযা, আসিম আর ইয়াকুব 'ইরকাব মাআনা'-র বা অক্ষরটি স্পষ্ট উচ্চারণ করেন, অন্যরা সেটিকে মীমের সঙ্গে মিলিয়ে দেন।"
+          },
+          {
+            "en": "Each commentator finishes the father's sentence with its consequence. The Muyassar: and do not be with those who disbelieve in Allah, lest you drown. Al-Baghawi: lest you perish. As-Sa'di: lest what strikes them strike you. Ma'arif al-Qur'an says he called out of his paternal compassion. None of the tafsir texts fetched for this verse attaches a hadith to it, and none reports an occasion of revelation; the verse stands inside the continuous telling of Nuh's story in Surah Hud.",
+            "bn": "প্রত্যেক মুফাসসির বাবার বাক্যটি শেষ করেন তার পরিণতি দিয়ে। মুয়াসসার: আল্লাহকে অস্বীকারকারীদের সঙ্গে থেকো না, নইলে ডুবে যাবে। বাগাভী: নইলে ধ্বংস হবে। সা'দী: নইলে তাদের যা হবে, তোমারও তা-ই হবে। মাআরিফুল কুরআন বলে, তিনি ডেকেছিলেন পিতৃস্নেহ থেকে। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো হাদীস যুক্ত করে না, নাযিলের কোনো প্রেক্ষাপটও জানায় না। আয়াতটি সূরা হূদে নূহ (আঃ)-এর ধারাবাহিক কাহিনিরই একটি অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict on Any Household",
+          "bn": "কোনো পরিবারের ওপর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes one son in one story, and a people the Qur'an reports as drowned. It names nobody living and licenses nothing against any person or community today. No one may point at a neighbour, a relative or a nation and call them Nuh's son or the people of the flood. Nor is the verse a verdict on families in which a child has drifted from the faith of the parents. It records a father's call, and the outcome it reports belongs to Allah's decree in that story.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটি কাহিনির একজন ছেলের বর্ণনা দেয়, আর এমন এক জাতির, যাদের ডুবে যাওয়ার কথা কুরআন জানিয়েছে। আজকের কোনো জীবিত মানুষের নাম এতে নেই। কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। কেউ যেন কোনো প্রতিবেশী, আত্মীয় বা জাতির দিকে আঙুল তুলে তাদের নূহের ছেলে বা প্লাবনের লোক না বলে। যে পরিবারের কোনো সন্তান বাবা-মায়ের দ্বীন থেকে সরে গেছে, সে পরিবারের ব্যাপারেও আয়াতটি কোনো রায় নয়। এখানে আছে এক বাবার ডাক, আর যে পরিণতির কথা আসে তা সেই কাহিনিতে আল্লাহর ফয়সালা।"
+          },
+          {
+            "en": "What the verse does show is how a call can sound. Ya bunayya is the word of a parent, not of a judge. The first command draws the son near, irkab ma'ana, come aboard with us, and the second asks him only to step away from the company he is in. In the verse's own words there is no list of grievances and no old argument revived. Whatever Nuh (AS) knew, he spoke while there was still time to answer, and the outcome was decided by Allah, not by the caller.",
+            "bn": "আয়াতটি যা দেখায়, তা হলো ডাকের সুর কেমন হতে পারে। 'ইয়া বুনাইয়্যা' বাবার মুখের কথা, বিচারকের নয়। প্রথম আদেশ ছেলেকে কাছে টানে: ইরকাব মাআনা, আমাদের সঙ্গে উঠে এসো। দ্বিতীয় আদেশ শুধু বলে, যাদের সঙ্গে আছ তাদের কাছ থেকে সরে এসো। আয়াতের নিজের কথায় পুরোনো অভিযোগের কোনো তালিকা নেই, পুরোনো তর্ক নতুন করে তোলাও নেই। নূহ (আঃ) যা-ই জেনে থাকুন, তিনি কথা বলেছেন সাড়া দেওয়ার সময় থাকতে থাকতে। আর পরিণতি যিনি ঠিক করেছেন, তিনি ডাকদাতা নন, তিনি আল্লাহ।"
+          },
+          {
+            "en": "Three questions to carry from here. Is there someone you stopped calling long ago because you settled in advance how they would answer, and can that settling be undone? When you do call someone toward Allah, does it come out as ya bunayya, near and warm, or as a sentence read aloud? And where are you yourself standing fi ma'zil, apart, close enough to hear a call but still on the shore, counting on some mountain of your own?",
+            "bn": "এখান থেকে সঙ্গে নেওয়ার মতো তিনটি প্রশ্ন। এমন কেউ কি আছে, যাকে আপনি অনেক আগেই ডাকা ছেড়ে দিয়েছেন, কারণ তার জবাব কী হবে তা আগেভাগেই ঠিক করে নিয়েছিলেন? সেই আগাম সিদ্ধান্ত কি এখন ফিরিয়ে নেওয়া যায়? কাউকে আল্লাহর দিকে ডাকলে আপনার ডাক কি 'ইয়া বুনাইয়্যা'-র মতো কাছের আর উষ্ণ শোনায়, নাকি জোরে পড়ে শোনানো রায়ের মতো? আর আপনি নিজে কোথায় 'ফী মা'যিল', আলাদা হয়ে দাঁড়িয়ে আছেন? ডাক শোনার মতো কাছে, অথচ এখনো তীরে, নিজের কোনো পাহাড়ের ভরসায়?"
+          }
+        ]
+      }
+    ]
+  },
   "11:44": {
     "sections": [
       {
