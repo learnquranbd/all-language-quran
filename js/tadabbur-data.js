@@ -53389,6 +53389,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Welcome what Allah sends as the glad news He calls it, and never say of Him, or of anyone, what you would refuse to have said of yourself.",
     "lessonBn": "আল্লাহ যা পাঠান, তিনি যে নামে ডেকেছেন সেই সুসংবাদ হিসেবেই তা গ্রহণ করুন। আর নিজের সম্পর্কে যে কথা শুনতে রাজি নন, তা আল্লাহ সম্পর্কে বা অন্য কারও সম্পর্কে কখনো বলবেন না।"
+  },
+  "43:20": {
+    "reflectionEn": "They had made the angels into daughters and then worshipped them, and when challenged they reached for the most pious-sounding answer they had: if the Most Merciful had willed, we would not have worshipped them. Every word of it sounds devout, and nothing does happen outside His will. Yet the verse calls the claim guesswork with no knowledge behind it, because what He lets happen is not the same as what He asks of us, and what He asks had already come through His messengers. The same move lives close to home: blaming the decree for a habit I keep choosing, or reading a long respite as a sign that all is well. Do I invoke Allah's will to understand my choices, or to excuse them?",
+    "reflectionBn": "তারা ফেরেশতাদের বানিয়েছিল কন্যা, তারপর তাদেরই পূজা করেছে। প্রশ্নের মুখে পড়ে তারা হাতের কাছে সবচেয়ে ধার্মিক শোনায় এমন জবাবটাই তুলে নিল: দয়াময় চাইলে আমরা এদের পূজা করতাম না। কথাটা শুনতে খাঁটি, আর সত্যিই তাঁর ইচ্ছার বাইরে কিছু ঘটে না। তবু আয়াত একে বলছে জ্ঞানহীন আন্দাজ। কারণ তিনি যা ঘটতে দেন আর তিনি আমাদের কাছে যা চান, দুটো এক কথা নয়। আর তিনি কী চান, তা তাঁর রাসূলদের মাধ্যমে আগেই এসে গেছে। একই চাল আমাদের খুব কাছেও ঘোরে। যে অভ্যাস আমি নিজেই বারবার বেছে নিই, তার দায় তাকদীরের ঘাড়ে চাপাই। কিংবা লম্বা অবকাশকে ধরে নিই সব ঠিক থাকার আলামত। আল্লাহর ইচ্ছার কথা তুলে আমি কি নিজের সিদ্ধান্ত বুঝতে চাই, নাকি তার অজুহাত খুঁজি?",
+    "pointsEn": [
+      "Which habit of mine do I explain with 'it was written', though I have never seriously tried to leave it?",
+      "Have I ever taken the fact that nothing bad followed a wrong as proof that the wrong was acceptable?",
+      "When I speak about what Allah wants, do I have His word for it, or only my own guess?",
+      "Do I hold other people to their choices while handing my own over to the decree?",
+      "What has Allah already told me through His messengers that I am still waiting to be moved into doing?"
+    ],
+    "pointsBn": [
+      "আমার কোন অভ্যাসকে আমি 'কপালে লেখা ছিল' বলে ব্যাখ্যা করি, অথচ সেটা ছাড়ার জন্য কখনো মন দিয়ে চেষ্টাই করিনি?",
+      "কোনো অন্যায়ের পরে খারাপ কিছু ঘটেনি বলে কি কখনো ধরে নিয়েছি যে অন্যায়টা চলে?",
+      "আল্লাহ কী চান, সে বিষয়ে যখন কথা বলি, তখন কি আমার হাতে তাঁর বাণী থাকে, নাকি কেবল নিজের আন্দাজ?",
+      "অন্যদের সিদ্ধান্তের দায় আমি তাদের উপরই চাপাই, অথচ নিজের সিদ্ধান্তগুলো কি তাকদীরের হাতে তুলে দিই?",
+      "আল্লাহ তাঁর রাসূলদের মাধ্যমে আমাকে যা আগেই জানিয়ে দিয়েছেন, তার কোনটা করার জন্য আমি এখনো কোনো ধাক্কার অপেক্ষায় বসে আছি?"
+    ],
+    "lessonEn": "Allah's will does not excuse what He has forbidden: learn what He wants from His revelation, not from what He lets happen, and never use the decree to defend a wrong.",
+    "lessonBn": "আল্লাহর ইচ্ছা তাঁর নিষেধ করা কাজের অজুহাত নয়। তিনি কী চান তা জানুন তাঁর ওহী থেকে, তিনি যা ঘটতে দেন তা থেকে নয়, আর কোনো অন্যায়ের পক্ষে তাকদীরকে ঢাল বানাবেন না।"
   }
 };
 

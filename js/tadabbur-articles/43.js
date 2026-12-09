@@ -1327,6 +1327,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Daughters, an Excuse",
+          "bn": "কন্যার দাবির পরে অজুহাত"
+        },
+        "p": [
+          {
+            "en": "Wa qalu law sha'a ar-Rahmanu ma 'abadnahum: and they said, had the Most Merciful willed, we would not have worshipped them. The passage has been building a case against its speakers. In 43:15 they assigned Him a portion from among His own servants; in 43:16 the Qur'an asks whether He took daughters for Himself and chose sons for them; in 43:19 they made the angels, servants of the Most Merciful, female. Now the speakers stop describing and start defending. They do not deny the worship. They explain it, and the explanation they reach for is Allah's own will.",
+            "bn": "ওয়া কালূ লাও শা-আর রাহমানু মা আবাদনাহুম: তারা বলে, দয়াময় চাইলে আমরা এদের পূজা করতাম না। আগের আয়াতগুলো ধাপে ধাপে এই বক্তাদের বিরুদ্ধে অভিযোগ সাজিয়ে এনেছে। ৪৩:১৫ আয়াতে তারা আল্লাহর বান্দাদের একাংশকে তাঁর অংশ বানিয়েছে। ৪৩:১৬ আয়াতে কুরআন জানতে চায়, তিনি কি নিজের জন্য কন্যা নিলেন আর তোমাদের জন্য বেছে দিলেন পুত্র? ৪৩:১৯ আয়াতে দয়াময়ের বান্দা ফেরেশতাদের তারা নারী বানিয়েছে। এবার বক্তারা বর্ণনা থামিয়ে আত্মপক্ষ সমর্থনে নামে। পূজার কথা তারা অস্বীকার করে না, বরং তার কারণ দেখায়। আর কারণ হিসেবে টেনে আনে খোদ আল্লাহর ইচ্ছাকে।"
+          },
+          {
+            "en": "Who said it? At-Tabari and al-Muyassar open their comment on the verse the same way: these polytheists of Quraysh said it. The Qur'an's reply comes in two short clauses: ma lahum bi-dhalika min 'ilm, they have no knowledge of that, and in hum illa yakhrusun, they do nothing but guess. None of the commentaries fetched for this verse attaches a hadith to it, so everything that follows rests on the verse itself, on its neighbours, and on what the commentators say about its words.",
+            "bn": "কথাটা কাদের মুখের? তাবারী আর মুয়াসসার দুজনেই আয়াতের আলোচনা শুরু করেন একই কথায়: কুরাইশের এই মুশরিকরা এ কথা বলেছিল। কুরআনের জবাব আসে দুটি ছোট বাক্যে। মা লাহুম বিযালিকা মিন ইলম: এ বিষয়ে তাদের কোনো জ্ঞান নেই। ইন হুম ইল্লা ইয়াখরুসূন: তারা কেবল আন্দাজে কথা বলে। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি। তাই সামনের সব আলোচনা দাঁড়িয়ে আছে আয়াতটির উপর, তার আশপাশের আয়াতের উপর, আর এর শব্দগুলো নিয়ে তাফসীরকারদের বক্তব্যের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Them: Angels, Idols, or Both",
+          "bn": "এরা কারা: ফেরেশতা, মূর্তি, না দুটোই"
+        },
+        "p": [
+          {
+            "en": "The pronoun in 'abadnahum, we worshipped them, carries no name, and the commentators fill it in differently. Al-Baghawi says it means the angels, giving that view from Qatada, Muqatil and al-Kalbi. As-Sa'di reads it the same way: they argued for their worship of the angels from the divine will. Al-Qurtubi's paraphrase also puts the angels in their mouths: had the Most Merciful willed, as you claim, we would not have worshipped these angels. On this reading the pronoun picks up the angels named in the verse before.",
+            "bn": "আবাদনাহুম, আমরা এদের পূজা করেছি: সর্বনামটির সঙ্গে কোনো নাম জোড়া নেই, আর তাফসীরকারেরা শূন্যস্থানটা ভরেছেন ভিন্ন ভিন্নভাবে। বাগাভী বলেন, এখানে উদ্দেশ্য ফেরেশতারা, আর মতটি তিনি আনেন কাতাদা, মুকাতিল ও কালবী থেকে। সা'দীও একইভাবে পড়েন: ফেরেশতাপূজার পক্ষে তারা দলিল দিয়েছিল আল্লাহর ইচ্ছা দিয়ে। কুরতুবীর ব্যাখ্যাতেও তাদের মুখে ফেরেশতাদের কথা: তোমাদের দাবিমতো দয়াময় চাইলে আমরা এই ফেরেশতাদের পূজা করতাম না। এ পাঠে সর্বনামটি ফিরে যায় আগের আয়াতে বলা ফেরেশতাদের দিকে।"
+          },
+          {
+            "en": "Mujahid reads it otherwise. At-Tabari carries his gloss through a chain from Ibn Abi Najih: the pronoun is for the idols. At-Tabari's own paraphrase follows the same line, having the speakers say, had the Most Merciful willed, we would not have worshipped our idols which we worship besides Him. Al-Baghawi sets Mujahid's view, the idols, beside the first without choosing between them. Al-Muyassar leaves the pronoun wide: had the Most Merciful willed, we would not have worshipped anyone besides Him.",
+            "bn": "মুজাহিদের পাঠ আলাদা। তাবারী ইবন আবী নাজীহের সূত্রে তাঁর ব্যাখ্যা আনেন: সর্বনামটি মূর্তিগুলোর জন্য। তাবারীর নিজের ব্যাখ্যাও এই পথে চলে। তাঁর ভাষায় বক্তারা বলছে, দয়াময় চাইলে আমরা আমাদের সেই মূর্তিগুলোর পূজা করতাম না, যাদের আমরা তাঁকে ছেড়ে পূজা করি। বাগাভী প্রথম মতের পাশেই মুজাহিদের মতটি, অর্থাৎ মূর্তি, রেখে দেন, কোনোটিকে বেছে নেন না। মুয়াসসার সর্বনামটিকে খোলা রাখেন: দয়াময় চাইলে আমরা তাঁকে ছাড়া আর কারও পূজা করতাম না।"
+          },
+          {
+            "en": "Ibn Kathir joins the two. In his paraphrase the speakers mean these idols, which are made in the image of the angels, the angels being, in their belief, the daughters of Allah. The commentators leave the disagreement standing, and so does this article. Whichever object of worship the pronoun names, the excuse attached to it is the same: they placed the responsibility for their worship on the will of the Most Merciful, and that excuse is what the rest of the verse answers.",
+            "bn": "ইবন কাসীর দুটিকে মিলিয়ে দেন। তাঁর ব্যাখ্যায় বক্তারা বোঝাচ্ছে এই মূর্তিগুলো, যেগুলো বানানো হয়েছে ফেরেশতাদের আকৃতিতে। আর ফেরেশতারা তাদের বিশ্বাসে আল্লাহর কন্যা। তাফসীরকারেরা মতভেদটা যেমন আছে তেমনই রেখে দিয়েছেন, এ লেখাও তাই রাখছে। সর্বনামটি যাকেই বোঝাক, তার সঙ্গে জোড়া অজুহাতটা এক। নিজেদের পূজার দায় তারা চাপিয়েছে দয়াময়ের ইচ্ছার উপর। আয়াতের বাকি অংশ জবাব দেয় ঠিক এই অজুহাতেরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left Alone, So Approved?",
+          "bn": "ছাড় পেয়েছি, তাই সম্মতি?"
+        },
+        "p": [
+          {
+            "en": "What did they think the sentence proved? At-Tabari spells out the inference hidden inside it. Their claim, in his paraphrase, ran like this: had the Most Merciful willed, we would not have worshipped our idols, and the only reason He has not brought punishment down on us for worshipping them is that He is pleased with our worship of them. Al-Baghawi gives the same reasoning in nearly the same words: He has not hastened our punishment for this worship only because He is pleased with it.",
+            "bn": "বাক্যটা দিয়ে তারা আসলে কী প্রমাণ করতে চেয়েছিল? ভেতরে লুকানো যুক্তিটা তাবারী খুলে দেখান। তাঁর ব্যাখ্যায় তাদের দাবি দাঁড়ায় এমন: দয়াময় চাইলে আমরা আমাদের মূর্তিগুলোর পূজা করতাম না। এই পূজার জন্য তিনি যে আমাদের উপর কোনো শাস্তি নামাননি, তার একটাই কারণ, আমাদের পূজায় তিনি সন্তুষ্ট। বাগাভী প্রায় একই ভাষায় একই যুক্তি দেন: এই পূজার জন্য তিনি আমাদের শাস্তি দিতে তাড়াহুড়া করেননি, কারণ এতে তিনি সন্তুষ্ট।"
+          },
+          {
+            "en": "Al-Qurtubi records the same line among their arguments: part of what they said was that Allah had commanded this of them, or was pleased with it, and that is why He had neither forbidden them nor hurried punishment upon them. Ibn Kathir's paraphrase frames it as knowledge and consent: had Allah wanted, He would have come between us and the worship of these idols; He knows of it, and He keeps us upon it. In every version, a respite from punishment is being read as a verdict of approval.",
+            "bn": "কুরতুবীও তাদের যুক্তির তালিকায় একই কথা রাখেন। তাদের কথার মধ্যে এটাও ছিল যে আল্লাহই তাদের এর আদেশ দিয়েছেন, কিংবা এতে খুশি হয়েছেন। সে কারণেই তিনি তাদের নিষেধও করেননি, দ্রুত শাস্তিও দেননি। ইবন কাসীরের ব্যাখ্যায় দাবিটা জানা আর মেনে নেওয়ার রূপ নেয়: আল্লাহ চাইলে আমাদের আর এই মূর্তিপূজার মাঝখানে আড়াল হয়ে দাঁড়াতেন। তিনি তো সবই জানেন, আর আমাদের এর উপরই রেখে দিয়েছেন। প্রতিটি ভাষ্যেই শাস্তি না আসাকে পড়া হচ্ছে সম্মতির রায় হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truth Spoken Toward Falsehood",
+          "bn": "সত্য বাক্য, বাতিল মতলব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi hears a different tone in the sentence. The polytheists, he says, spoke by way of mockery and ridicule: had the Most Merciful willed, as you claim, we would not have worshipped these angels. The words 'as you claim' turn the sentence back on the believers, so that it lands as a taunt aimed at them rather than as any kind of confession. His judgement on it fits into one short formula: this was, coming from them, a word of truth by which falsehood was intended.",
+            "bn": "কুরতুবী বাক্যটার মধ্যে আরেকটা সুর শুনতে পান। তাঁর মতে মুশরিকরা কথাটা বলেছিল ঠাট্টা আর বিদ্রূপের ভঙ্গিতে: তোমাদের দাবিমতো দয়াময় চাইলে আমরা এই ফেরেশতাদের পূজা করতাম না। 'তোমাদের দাবিমতো' কথাটুকুই বাক্যটাকে ঘুরিয়ে দেয় মুমিনদের দিকে। ফলে এটা কোনো স্বীকারোক্তি থাকে না, হয়ে দাঁড়ায় তাদের প্রতি খোঁচা। কুরতুবীর রায় একটিমাত্র ছোট সূত্রে বাঁধা: তাদের মুখে এটি ছিল সত্য কথা, কিন্তু উদ্দেশ্য ছিল বাতিল।"
+          },
+          {
+            "en": "The truth in it he grants at once. Everything happens by Allah's will, and His will must come to pass, as must what He knows; therefore, he says, no one can use it as an argument. What runs contrary to what He knows and wills, he adds, still lies within His power, even though it does not happen. Then he turns the excuse around: had they worshipped Allah in place of the idols, we would know that Allah had willed from them what came from them.",
+            "bn": "সত্যের অংশটুকু তিনি সঙ্গে সঙ্গেই মেনে নেন। সবকিছুই আল্লাহর ইচ্ছায় ঘটে। তাঁর ইচ্ছা বাস্তবায়িত হবেই, তাঁর জ্ঞানও তেমনই। তাই, তিনি বলেন, একে দলিল বানানোর কোনো উপায় নেই। তিনি আরও যোগ করেন, আল্লাহ যা জানেন ও চান তার বিপরীতটাও তাঁর কুদরতের ভেতরেই থাকে, যদিও তা ঘটে না। তারপর তিনি অজুহাতটাকে উল্টে দেন: তারা যদি মূর্তির বদলে আল্লাহর ইবাদত করত, তাহলেও আমরা জানতাম, তাদের কাছ থেকে যা ঘটেছে আল্লাহ তা-ই চেয়েছিলেন।"
+          },
+          {
+            "en": "On his account, then, the will gives them no argument in either direction, because it would have covered the opposite choice just as surely. He also notes that he has already treated this meaning in two earlier places: under 6:148 in Surat al-An'am, where the polytheists say that had Allah willed they would not have associated partners, and under 36:47 in Ya Sin, which he quotes: shall we feed one whom Allah would have fed, had He willed?",
+            "bn": "তাঁর হিসাবে তাই এই ইচ্ছা তাদের কোনো দিকেই দলিল জোগায় না। কারণ তারা উল্টো পথ বেছে নিলেও তা একইভাবে তাঁর ইচ্ছার আওতায় পড়ত। কুরতুবী এটাও জানান যে একই অর্থ নিয়ে তিনি আগে দুই জায়গায় আলোচনা করেছেন। একটি সূরা আনআমের ৬:১৪৮ আয়াতে, যেখানে মুশরিকরা বলে, আল্লাহ চাইলে আমরা শিরক করতাম না। অন্যটি সূরা ইয়াসীনের ৩৬:৪৭ আয়াতে, যার অংশ তিনি উদ্ধৃত করেন: আমরা কি তাকে খাওয়াব, আল্লাহ চাইলে যাকে নিজেই খাওয়াতেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unsound in Reason and Revelation",
+          "bn": "যুক্তিতেও অচল, শরীয়তেও"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di calls this an argument the polytheists have never stopped resorting to, and he judges it void in itself on two counts: in reason and in the Shari'a. On reason, he says that no person of sense accepts an appeal to the decree, and that anyone who took that road in any one of his own affairs would not be able to keep his footing on it. The excuse, on this account, cannot be lived by consistently, not even by the one who offers it.",
+            "bn": "সা'দী বলেন, এটি এমন এক যুক্তি, যার কাছে মুশরিকরা বারবার ফিরে আসে, কখনো ছাড়ে না। তাঁর বিচারে যুক্তিটা নিজেই অচল, দুই দিক থেকে: বুদ্ধির দিক থেকে আর শরীয়তের দিক থেকে। বুদ্ধির কথায় তিনি বলেন, কোনো বিবেকবান মানুষ তাকদীরের দোহাই মেনে নেয় না। আর কেউ যদি নিজের জীবনের কোনো একটি ব্যাপারেও এই পথ ধরে, সে পথে তার পা টিকবে না। মানে, যে এই অজুহাত দেয়, সে নিজেও একে ধারাবাহিকভাবে মেনে চলতে পারে না।"
+          },
+          {
+            "en": "On the Shari'a, as-Sa'di says that Allah has voided this argument and reports it only from those who associate partners with Him and deny His messengers. He has established the proof over His servants, so that no one is left with any argument against Him at all, and that is why the verse answers as it does. Al-Muyassar makes the same point through the messengers: Allah established the proof over His servants by sending messengers and sending down books, so appealing to the decree after the messengers have warned is the most void of everything void.",
+            "bn": "শরীয়তের কথায় সা'দী বলেন, আল্লাহ এই যুক্তিকে বাতিল করে দিয়েছেন। কুরআনে তিনি এটি উল্লেখ করেছেন কেবল তাদের মুখে, যারা তাঁর সঙ্গে শরিক করে আর তাঁর রাসূলদের মিথ্যা বলে। বান্দাদের উপর তিনি দলিল কায়েম করে দিয়েছেন, ফলে তাঁর বিরুদ্ধে কারও হাতে কোনো দলিলই বাকি নেই। এ কারণেই আয়াত এভাবে জবাব দেয়। মুয়াসসার একই কথা বলেন রাসূলদের প্রসঙ্গ টেনে: রাসূল পাঠিয়ে আর কিতাব নাজিল করে আল্লাহ বান্দাদের উপর দলিল কায়েম করেছেন। তাই রাসূলদের সতর্কবাণী আসার পরে কাযা-কদরের দোহাই দেওয়া বাতিলের মধ্যেও সবচেয়ে বাতিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Errors in One Stance",
+          "bn": "এক অবস্থানে চারটি ভুল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir counts four errors gathered in their position. First, they ascribed a child to Allah, who is exalted and sanctified far above that. Second, they claimed He had chosen daughters over sons, and made the angels, who are servants of the Most Merciful, female. Third, they worshipped them with no evidence, no proof and no permission from Allah, on nothing but opinions and desires, the imitation of forebears, elders and fathers, and blind stumbling in the deepest ignorance.",
+            "bn": "ইবন কাসীর তাদের অবস্থানে জড়ো হওয়া চারটি ভুল গুনে দেখান। প্রথমত, তারা আল্লাহর জন্য সন্তান সাব্যস্ত করেছে, অথচ তিনি এর বহু ঊর্ধ্বে, পবিত্র ও মহান। দ্বিতীয়ত, তারা দাবি করেছে, তিনি পুত্রের বদলে কন্যা বেছে নিয়েছেন, আর দয়াময়ের বান্দা ফেরেশতাদের বানিয়েছে নারী। তৃতীয়ত, তারা এদের পূজা করেছে কোনো দলিল, কোনো প্রমাণ বা আল্লাহর কোনো অনুমতি ছাড়াই। ভিত্তি ছিল কেবল মনগড়া মত আর খেয়ালখুশি, পূর্বপুরুষ, মুরুব্বি ও বাপদাদার অন্ধ অনুকরণ, আর ঘোর জাহিলিয়াতে অন্ধের মতো হাতড়ে বেড়ানো।"
+          },
+          {
+            "en": "Fourth, they argued from the fact that the decree had left them in that state, when proof comes only through the Shari'a. In this argument, Ibn Kathir says, they showed great ignorance, because Allah has rejected it in the strongest terms. Ever since He first sent messengers and revealed books, He has commanded that He alone be worshipped, with no partner, and forbidden the worship of anything besides Him. He cites 16:36 and 43:45 for this, the second from later in this same surah.",
+            "bn": "চতুর্থত, তাকদীর তাদের ওই অবস্থায় রেখে দিয়েছে, এটাকেই তারা দলিল বানিয়েছে। অথচ দলিল আসে কেবল শরীয়ত থেকে। ইবন কাসীর বলেন, এই যুক্তি দিয়ে তারা মস্ত অজ্ঞতার পরিচয় দিয়েছে। কারণ আল্লাহ একে সবচেয়ে কঠোর ভাষায় প্রত্যাখ্যান করেছেন। প্রথম রাসূল পাঠানো আর প্রথম কিতাব নাজিলের সময় থেকেই তিনি আদেশ দিয়ে আসছেন, ইবাদত হবে একমাত্র তাঁরই, তাঁর কোনো শরিক নেই। আর নিষেধ করে আসছেন তাঁকে ছাড়া অন্য কিছুর ইবাদত। এর পক্ষে তিনি ১৬:৩৬ ও ৪৩:৪৫ আয়াত আনেন, যার দ্বিতীয়টি এই সূরারই সামনের অংশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge of Which Claim",
+          "bn": "জ্ঞান নেই কোন দাবিতে"
+        },
+        "p": [
+          {
+            "en": "Ma lahum bi-dhalika min 'ilm: they have no knowledge of that. What does 'that' reach back to? Al-Qurtubi refers it past the excuse to 43:19: they have no knowledge behind their saying that the angels are Allah's daughters, the view he gives from Qatada, Muqatil and al-Kalbi. Mujahid and Ibn Jurayj, he reports, take it to mean the idols: they have no knowledge behind their worship of them. He also notes that the min before 'ilm is a connective particle, a sila.",
+            "bn": "মা লাহুম বিযালিকা মিন ইলম: এ বিষয়ে তাদের কোনো জ্ঞান নেই। 'এ বিষয়' বলতে কোন কথার দিকে ইশারা? কুরতুবী একে অজুহাতটা পেরিয়ে নিয়ে যান ৪৩:১৯ আয়াতে। অর্থাৎ ফেরেশতারা আল্লাহর কন্যা, তাদের এই কথার পেছনে কোনো জ্ঞান নেই। মতটি তিনি আনেন কাতাদা, মুকাতিল ও কালবী থেকে। তিনি আরও জানান, মুজাহিদ ও ইবন জুরাইজ এর অর্থ নেন মূর্তি: মূর্তিপূজার পেছনে তাদের কোনো জ্ঞান নেই। সঙ্গে তিনি লক্ষ করেন, ইলম শব্দের আগের মিন এখানে সংযোজক অব্যয়, যাকে বলে সিলা।"
+          },
+          {
+            "en": "Others tie it to the excuse just spoken. At-Tabari reads it as no knowledge of the truth of what they say, the claim he had already unpacked as a claim of His pleasure: they say it as conjecture and falsehood, because they have no report from Me about it and no proof, only supposition and reckoning. Al-Muyassar keeps that wording, speaking of no report from Allah and no proof. Ibn Kathir makes it no knowledge of the soundness of what they said and argued from.",
+            "bn": "অন্যরা একে জুড়ে দেন সদ্য বলা অজুহাতটার সঙ্গে। তাবারীর পাঠে অর্থ হলো, তারা যা বলছে তার বাস্তবতা সম্পর্কে তাদের কোনো জ্ঞান নেই। আর এই দাবিকে তিনি আগেই খুলে দেখিয়েছেন আল্লাহর সন্তুষ্টির দাবি হিসেবে। তাঁর ভাষায়, তারা কথাটা বলে আন্দাজে আর মিথ্যা বানিয়ে, কারণ এ ব্যাপারে আমার পক্ষ থেকে তাদের কাছে কোনো খবর নেই, কোনো প্রমাণও নেই, আছে কেবল ধারণা আর অনুমান। মুয়াসসারও প্রায় এ ভাষাই রাখেন: আল্লাহর পক্ষ থেকে কোনো খবর নেই, প্রমাণও নেই। ইবন কাসীরের ভাষায়, তারা যা বলেছে আর যা দিয়ে দলিল দিয়েছে, তার শুদ্ধতা সম্পর্কে তাদের কোনো জ্ঞান নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yakhrusun: Guessing in the Dark",
+          "bn": "ইয়াখরুসূন: অন্ধকারে ঢিল ছোড়া"
+        },
+        "p": [
+          {
+            "en": "In hum illa yakhrusun: they do nothing but guess. Al-Baghawi keeps both claims in view here. They are only lying, he says, in their saying that Allah is pleased with their worship; and, under 'it was said', the guess is their saying that the angels are female and the daughters of Allah. Al-Qurtubi glosses the verb as surmising and lying, Ibn Kathir as lying and inventing speech, and as-Sa'di as a guess with no evidence for it, a stumbling about like a night-blind camel.",
+            "bn": "ইন হুম ইল্লা ইয়াখরুসূন: তারা কেবল আন্দাজে কথা বলে। বাগাভী এখানে দুটি দাবিই চোখের সামনে রাখেন। তাঁর মতে, আল্লাহ তাদের পূজায় সন্তুষ্ট, এ কথায় তারা নিছক মিথ্যা বলছে। আর 'বলা হয়' কথাটি জুড়ে তিনি আরেকটি মত আনেন: আন্দাজটা হলো তাদের এই দাবি যে ফেরেশতারা নারী, আল্লাহর কন্যা। ক্রিয়াটির অর্থ কুরতুবী করেন আন্দাজ করা ও মিথ্যা বলা। ইবন কাসীর করেন মিথ্যা বলা ও কথা বানানো। সা'দীর ভাষায়, এমন আন্দাজ যার পক্ষে কোনো দলিল নেই, রাতকানা উটনীর মতো এলোমেলো হোঁচট খাওয়া।"
+          },
+          {
+            "en": "Mujahid adds a gloss of another kind, which at-Tabari carries on the closing clause and Ibn Kathir on the two clauses together: they do not know Allah's power over that. Where the other readings ask what they lack knowledge of, this gloss points to whose power they do not know. The very next verse, 43:21, takes up the question of sources from another side, asking whether they were given a book before it to which they are holding fast.",
+            "bn": "মুজাহিদ আরেক ধরনের ব্যাখ্যা যোগ করেন। তাবারী তা আনেন শেষ বাক্যটির ব্যাখ্যায়, আর ইবন কাসীর দুটি বাক্য একসঙ্গে ধরে: এ বিষয়ে আল্লাহর কুদরত তারা জানে না। অন্য ব্যাখ্যাগুলো প্রশ্ন তোলে, কোন বিষয়ে তাদের জ্ঞান নেই। এ ব্যাখ্যা দেখিয়ে দেয়, কার কুদরত তারা জানে না। ঠিক পরের আয়াত, ৪৩:২১, উৎসের প্রশ্নটা তোলে আরেক দিক থেকে: এর আগে কি তাদের কোনো কিতাব দেওয়া হয়েছিল, যা তারা আঁকড়ে ধরে আছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Excuse Is Ours",
+          "bn": "অজুহাত যখন নিজের মুখে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what the idolaters of Quraysh said, as at-Tabari and al-Muyassar identify the speakers, together with the Qur'an's answer to them. It describes their claim and the reply, nothing more. It licenses nothing against any living person or community, and it gives no one a warrant to brand others as the people of this verse. Its use for a reader lies elsewhere: in checking whether the same reasoning has found its way into one's own speech.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায় কুরাইশের মূর্তিপূজারিরা কী বলেছিল, আর তার জবাবে কুরআন কী বলেছে। বক্তাদের এভাবেই চিহ্নিত করেন তাবারী ও মুয়াসসার। আয়াত তাদের দাবি আর তার জবাবটুকুই বর্ণনা করে, এর বেশি কিছু নয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। কাউকে এই আয়াতের লোক বলে দেগে দেওয়ার অধিকারও কাউকে দেয় না। পাঠকের কাজ বরং নিজের দিকে তাকানো: একই যুক্তি কি চুপিচুপি আমার নিজের কথাতেও ঢুকে পড়েছে?"
+          },
+          {
+            "en": "Put al-Qurtubi beside al-Muyassar and Ibn Kathir, and the line they draw is clear. Whatever happens, Allah has willed; what He commands is known from His messengers and His books, not read off the course of events. As-Sa'di's remark about reason can be tested at home. People rarely accept 'it was decreed' when someone else wrongs them. The harder question is whether I offer it when the wrong is mine, or take a long respite as a sign that He is pleased.",
+            "bn": "কুরতুবীকে মুয়াসসার আর ইবন কাসীরের পাশে রাখলে তাঁদের টানা রেখাটা পরিষ্কার হয়ে যায়। যা-ই ঘটে, আল্লাহর ইচ্ছাতেই ঘটে। কিন্তু তিনি কী আদেশ দেন, তা জানা যায় তাঁর রাসূল আর কিতাব থেকে, ঘটনার গতি দেখে নয়। বুদ্ধি নিয়ে সা'দীর কথাটা ঘরে বসেই যাচাই করা যায়। অন্য কেউ আমার উপর অন্যায় করে 'কপালে ছিল' বললে আমরা কমই তা মেনে নিই। আসল প্রশ্ন হলো, অন্যায়টা যখন আমার, তখন কি আমি নিজেই এই কথা বলি? কিংবা লম্বা অবকাশকে ধরে নিই তাঁর সন্তুষ্টির আলামত?"
+          }
+        ]
+      }
+    ]
+  },
   "43:22": {
     "sections": [
       {
