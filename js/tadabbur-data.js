@@ -47095,6 +47095,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hand your affairs to Allah alone, and lean on no one besides Him as though they held what only He holds.",
     "lessonBn": "নিজের সব কাজ শুধু আল্লাহর হাতে সঁপে দিন। তাঁকে ছাড়া আর কারও উপর এমনভাবে ভর দেবেন না, যেন যা কেবল তাঁর হাতে তা তাদের হাতে।"
+  },
+  "17:51": {
+    "reflectionEn": "They were told: be stone, be iron, be whatever looms largest in your minds, and you will still be brought back. Their reply was not an argument but a question: who will restore us? The answer points to something they could not deny, the One who made them the first time. So they shook their heads and asked when. The verse gives no date. It says only that it may well be near. I notice how often I, too, meet a truth I cannot refute by asking about its timing, as if delay were a defence. If the return is certain, the useful question is not when it comes. It is whether I would be ready if it came today.",
+    "reflectionBn": "ওদের বলা হয়েছিল: পাথর হয়ে যাও, লোহা হয়ে যাও, মনের ভেতর যা সবচেয়ে বড় মনে হয় তা-ই হয়ে যাও, তবু তোমাদের ফিরিয়ে আনা হবে। উত্তরে ওরা কোনো যুক্তি দেয়নি, শুধু প্রশ্ন করেছে: কে আমাদের ফিরিয়ে আনবে? জবাবটা এমন এক জিনিসের দিকে আঙুল তোলে যা ওরা অস্বীকার করতে পারত না। যিনি প্রথমবার বানিয়েছেন, তিনিই। তখন ওরা মাথা নেড়ে জানতে চাইল, সেটা কবে? আয়াত কোনো তারিখ দেয় না। শুধু বলে, হতে পারে তা খুব কাছেই। নিজের দিকে তাকালে দেখি, যে সত্যের জবাব আমার কাছে নেই, তাকে আমিও কতবার এড়িয়ে যাই সময়ের প্রশ্ন তুলে, যেন দেরিটাই আমার বাঁচার পথ। ফেরা যদি নিশ্চিত হয়, তবে আসল প্রশ্ন সেটা কবে আসবে তা নয়। আসল প্রশ্ন হলো, আজ এলে আমি কি তৈরি?",
+    "pointsEn": [
+      "What looms so large in my mind that I quietly assume Allah's power stops short of it?",
+      "When a truth makes me uncomfortable, do I answer it honestly, or shake my head and change the subject?",
+      "If the One who made me from nothing can make me again, what in my own life am I still treating as beyond His reach?",
+      "Am I using the question of when as a reason to put off something I already know I should do?",
+      "If my return were nearer than I think, what would I want to put right first?"
+    ],
+    "pointsBn": [
+      "মনের ভেতর কোন জিনিসটাকে এত বড় করে দেখি যে চুপচাপ ধরে নিই, আল্লাহর ক্ষমতা সেখানে পৌঁছায় না?",
+      "কোনো সত্য অস্বস্তি দিলে আমি কি সৎভাবে তার মুখোমুখি হই, নাকি মাথা নেড়ে প্রসঙ্গ বদলে ফেলি?",
+      "যিনি আমাকে শূন্য থেকে বানিয়েছেন তিনি যদি আবার বানাতে পারেন, তবে নিজের জীবনের কোন জিনিসটাকে এখনো তাঁর নাগালের বাইরে ভাবছি?",
+      "কবে হবে, এই প্রশ্নকে কি আমি এমন কোনো কাজ পিছিয়ে দেওয়ার অজুহাত বানাচ্ছি, যা করা উচিত বলে আগে থেকেই জানি?",
+      "আমার ফেরার দিন যদি ভাবনার চেয়েও কাছে হয়, তবে সবার আগে কোনটা ঠিক করে নিতে চাইব?"
+    ],
+    "lessonEn": "The One who made you the first time will bring you back; instead of asking when, spend your days getting ready for a return that may be nearer than you think.",
+    "lessonBn": "যিনি প্রথমবার আপনাকে সৃষ্টি করেছেন, তিনিই আপনাকে ফিরিয়ে আনবেন। কবে, সে প্রশ্ন না করে দিনগুলো কাজে লাগান সেই ফেরার প্রস্তুতিতে, যা হয়তো ভাবনার চেয়েও কাছে।"
   }
 };
 

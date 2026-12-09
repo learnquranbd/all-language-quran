@@ -3367,6 +3367,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Dare Pressed Further",
+          "bn": "চ্যালেঞ্জ আরও এক ধাপ"
+        },
+        "p": [
+          {
+            "en": "This verse finishes a sentence that 17:50 began. Say: be stones or iron, aw khalqan mimma yakburu fi sudurikum, or some creation of what is great in your breasts. The deniers' question about bones and crumbled dust in 17:49, and the first answer to it, belong to that verse and stay there. Here the dare is pressed a step further, and then the exchange that followed is recorded. It moves in three steps: the greater thing, the question of who will restore them, and the question of when.",
+            "bn": "এ আয়াত সেই বাক্যটি শেষ করে, যার শুরু ১৭:৫০ আয়াতে: বলো, তোমরা পাথর হও কিংবা লোহা, আও খালকাম মিম্মা ইয়াকবুরু ফী সুদূরিকুম, অথবা এমন কোনো সৃষ্টি যা তোমাদের বুকে খুব বড়। হাড় আর গুঁড়ো মাটি নিয়ে অস্বীকারকারীদের প্রশ্ন এবং তার প্রথম জবাব ১৭:৪৯ আয়াতের বিষয়, সেগুলো সেখানেই থাক। এখানে চ্যালেঞ্জটা আরও এক ধাপ এগোয়, তারপর আসে তার পরের কথোপকথন। আয়াতের তিনটি ধাপ: বড় সেই জিনিস, কে ফিরিয়ে আনবে সেই প্রশ্ন, আর কবে সেই প্রশ্ন।"
+          },
+          {
+            "en": "As-Sa'di, whose comment covers 17:50 and 17:51 together, reads the command against the deniers' own claim. Become stone, iron or whatever is greatest in your breasts, so that on your reckoning you would be safe from Allah's power reaching you or His will taking effect in you. You cannot escape Allah, he says, in any state you are in or any form you change into. You have no say over yourselves in life or after death, so leave the disposing to Him who has power over everything.",
+            "bn": "সা'দী ১৭:৫০ ও ১৭:৫১ আয়াতের ব্যাখ্যা একসঙ্গে দিয়েছেন। তিনি আদেশটিকে পড়েন অস্বীকারকারীদের নিজেদের দাবির বিপরীতে। পাথর হও, লোহা হও, কিংবা বুকে যা সবচেয়ে বড় মনে হয় তা-ই হও, যাতে তোমাদের হিসাবে আল্লাহর কুদরত তোমাদের নাগাল না পায়, তাঁর ইচ্ছা তোমাদের উপর না খাটে। তিনি বলেন, যে অবস্থাতেই থাকো, যে রূপেই বদলে যাও, আল্লাহকে তোমরা ঠেকাতে পারবে না। জীবনে বা মৃত্যুর পরে নিজেদের উপর তোমাদের কোনো হাত নেই। তাই সব কিছুর ব্যবস্থাপনা ছেড়ে দাও তাঁর হাতে, যিনি সব কিছুর উপর ক্ষমতাবান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Looms Larger Than Death",
+          "bn": "মৃত্যুর চেয়ে বড় কিছু নেই"
+        },
+        "p": [
+          {
+            "en": "Most of the early reports take the greater thing to be death itself. Ibn Kathir has Mujahid asking Ibn 'Abbas about the phrase, and Ibn 'Abbas answering: it is death. At-Tabari gives the same from Ibn 'Abbas by another chain, with the gloss: if you were death, I would give you life. From Ibn 'Umar, through 'Atiyyah, both carry: if you were dead, I would bring you to life. At-Tabari has Abu Salih and al-Hasan say simply: death. Ad-Dahhak turns it round: if you were death, I would make you die.",
+            "bn": "প্রথম যুগের বেশির ভাগ বর্ণনায় সেই বড় জিনিসটি হলো মৃত্যু নিজেই। ইবন কাসীর জানান, মুজাহিদ এ অংশ সম্পর্কে ইবন আব্বাস (রাঃ)-কে জিজ্ঞেস করেছিলেন, আর তিনি উত্তর দিয়েছিলেন: এটা মৃত্যু। তাবারী অন্য এক সনদে ইবন আব্বাস (রাঃ) থেকে একই কথা আনেন, সঙ্গে এই ব্যাখ্যা: তোমরা যদি মৃত্যুও হও, আমি তোমাদের জীবন দেব। আতিয়্যার সূত্রে ইবন উমর (রাঃ) থেকে দুজনেই আনেন: তোমরা মৃত হলেও আমি তোমাদের জীবিত করব। তাবারীর বর্ণনায় আবু সালিহ আর হাসান শুধু একটি শব্দ বলেন: মৃত্যু। দাহহাক কথাটা উল্টে দেন: তোমরা মৃত্যু হলে আমি তোমাদের মৃত্যু ঘটাব।"
+          },
+          {
+            "en": "Sa'id ibn Jubayr's words in at-Tabari are the sharpest: be death if you can, for death will die. He also gives the reason for the reading: there is nothing greater in the soul of the son of Adam than death. Al-Qurtubi gives that reason too and widens the list of those who held it: Ibn 'Abbas, Ibn 'Umar, 'Abdullah ibn 'Amr ibn al-'As, Ibn Jubayr, Mujahid as well, 'Ikrimah, Abu Salih and ad-Dahhak. Al-Baghawi credits it to Mujahid, 'Ikrimah and most of the commentators.",
+            "bn": "তাবারীতে সাঈদ ইবন জুবাইরের কথাটাই সবচেয়ে ধারালো: পারলে মৃত্যুই হয়ে যাও, কারণ মৃত্যুরও মৃত্যু হবে। এ ব্যাখ্যার কারণও তিনি বলে দেন: আদমসন্তানের মনে মৃত্যুর চেয়ে বড় আর কিছু নেই। কুরতুবীও একই কারণ দেখান, আর এ মতের লোকদের তালিকা আরও লম্বা করেন: ইবন আব্বাস (রাঃ), ইবন উমর (রাঃ), আবদুল্লাহ ইবন আমর ইবনুল আস (রাঃ), ইবন জুবাইর, মুজাহিদও, ইকরিমা, আবু সালিহ ও দাহহাক। বাগাভী এ মতকে মুজাহিদ, ইকরিমা আর অধিকাংশ মুফাসসিরের মত বলে উল্লেখ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi cites a line of Umayya ibn Abi s-Salt for the feeling behind it: death has a frightful form in the souls. Then he paraphrases the divine speech: if you were created of stone or iron, or were death itself, I would make you die and raise you, because the power by which I first made you is the power by which I restore you. Ibn Kathir puts the logic plainly. Suppose you became death, the very opposite of life: Allah would still give you life when He willed, for nothing He wills is beyond Him.",
+            "bn": "এর পেছনের অনুভূতিটা বোঝাতে কুরতুবী উমাইয়া ইবন আবিস সালতের একটি পঙক্তি আনেন: মানুষের মনে মৃত্যুর চেহারা বড় ভয়ংকর। তারপর তিনি আল্লাহর কথার মর্ম খুলে বলেন: তোমাদের যদি পাথর বা লোহা দিয়েও গড়া হতো, কিংবা তোমরা মৃত্যুই হতে, তবু আমি তোমাদের মৃত্যু দিতাম, তারপর আবার ওঠাতাম। কারণ যে কুদরতে আমি প্রথমবার তোমাদের বানিয়েছি, সেই কুদরতেই ফিরিয়ে আনব। ইবন কাসীর যুক্তিটা সোজা করে বলেন। ধরো তোমরা মৃত্যুই হয়ে গেলে, যা জীবনের ঠিক উল্টো। তবু আল্লাহ যখন চাইবেন তোমাদের জীবন দেবেন, কারণ তিনি যা চান তা তাঁর সাধ্যের বাইরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sky, Mountains, or Anything at All",
+          "bn": "আসমান, পাহাড়, নাকি যা খুশি"
+        },
+        "p": [
+          {
+            "en": "A second reading looks outward. Al-Qurtubi gives it from Mujahid: the heavens, the earth and the mountains, because of how great they are in people's souls. Ibn Kathir also reports Mujahid saying heavens, earth and mountains, and at-Tabari has the same three from Qatadah, through Ma'mar. Al-Baghawi mentions it with \"it is said\", before naming death as the view of most. On this reading the scale climbs from stone and iron to the largest things a person can see.",
+            "bn": "দ্বিতীয় এক ব্যাখ্যা চোখ ফেরায় বাইরের দিকে। কুরতুবী মুজাহিদ থেকে আনেন: আসমান, জমিন আর পাহাড়, কারণ মানুষের মনে এগুলো বিশাল। ইবন কাসীরও মুজাহিদ থেকে আসমান, জমিন আর পাহাড়ের কথা বর্ণনা করেন, আর তাবারী মা'মারের সূত্রে কাতাদা থেকে আনেন এই তিনটিই। বাগাভী এ মত আনেন 'বলা হয়' দিয়ে, তারপর মৃত্যুকে বলেন অধিকাংশের মত। এ পাঠে মাপটা ধাপে ধাপে বাড়ে: পাথর ও লোহা থেকে মানুষের চোখে দেখা সবচেয়ে বড় জিনিস পর্যন্ত।"
+          },
+          {
+            "en": "A third reading names nothing. At-Tabari reports Mujahid, by two chains: be whatever you wish, and Allah will restore you as you were. Ibn Kathir has this as another report from him. From Qatadah, through Sa'id, at-Tabari has: anything of Allah's creation, for Allah will make you die and then raise you as a new creation. So Mujahid and Qatadah each appear on more than one side, and Ibn Kathir even lists Qatadah with those who said death. Al-Qurtubi adds a fourth, with \"it is said\", from al-Kalbi: the resurrection itself, the greatest thing in their breasts.",
+            "bn": "তৃতীয় ব্যাখ্যা কিছুরই নাম নেয় না। তাবারী দুটি সনদে মুজাহিদ থেকে আনেন: যা খুশি হয়ে যাও, আল্লাহ তোমাদের আগের মতোই ফিরিয়ে আনবেন। ইবন কাসীর এটাকে তাঁর আরেক বর্ণনা হিসেবে উল্লেখ করেন। সাঈদের সূত্রে কাতাদা থেকে তাবারী আনেন: আল্লাহর সৃষ্টির যেকোনো কিছু, কারণ আল্লাহ তোমাদের মৃত্যু দেবেন, তারপর নতুন সৃষ্টি করে ওঠাবেন। ফলে মুজাহিদ আর কাতাদা দুজনকেই একাধিক মতের পক্ষে পাওয়া যায়। ইবন কাসীর তো কাতাদাকে মৃত্যু-মতের লোকদের মধ্যেও গুনেছেন। কুরতুবী 'বলা হয়' দিয়ে কালবী থেকে চতুর্থ একটি মত আনেন: পুনরুত্থান নিজেই, কারণ ওদের বুকে সেটাই ছিল সবচেয়ে বড়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Declines to Choose",
+          "bn": "তাবারী একটি বেছে নেন না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets the readings side by side and then declines to choose. The most correct thing to say, in his view, is simply what Allah said. It may mean death, because death is immense in the breasts of the children of Adam. It may mean the heavens and the earth. It may mean something else. No statement makes it clearer than Allah's own: it is everything that is great in the breasts of the children of Adam, since He did not single out one thing over another.",
+            "bn": "তাবারী মতগুলো পাশাপাশি রাখেন, তারপর কোনো একটিকে বেছে নেন না। তাঁর মতে সবচেয়ে সঠিক কথা হলো, আল্লাহ যা বলেছেন ঠিক সেটাই বলা। এর মানে মৃত্যু হতে পারে, কারণ আদমসন্তানের বুকে মৃত্যু বিরাট। আসমান-জমিনও হতে পারে। অন্য কিছুও হতে পারে। আল্লাহ নিজে যা বলেছেন, তার চেয়ে স্পষ্ট ব্যাখ্যা আর নেই: আদমসন্তানের বুকে যা কিছু বড়, সবই এর মধ্যে পড়ে। কারণ তিনি একটিকে বাদ দিয়ে আরেকটিকে আলাদা করে বলেননি।"
+          },
+          {
+            "en": "The Muyassar, which names no one, words it from the listener's side: become a creation that is great, and that your minds find too remote to accept. That sits close to at-Tabari's open reading. The phrase is measured less by size than by what the listener finds hard to believe. Whatever a person's own mind holds to be the final barrier, the verse names it in advance and says the restoring reaches past it. The commentators differ on the example; none of them doubts the claim.",
+            "bn": "মুয়াসসার কারও নাম নেয় না, কথাটা বলে শ্রোতার দিক থেকে: এমন কোনো সৃষ্টি হয়ে যাও যা বিশাল, আর তোমাদের বুদ্ধি যাকে মেনে নিতে পারে না, অসম্ভব মনে করে। তাবারীর খোলা ব্যাখ্যার সঙ্গে এর মিল আছে। এখানে মাপকাঠি আকার যতটা, তার চেয়ে বেশি হলো শ্রোতার কাছে কোনটা অবিশ্বাস্য। মানুষের মন যাকে শেষ দেয়াল বলে ধরে, আয়াত আগেই তার নাম নিয়ে রাখে আর জানায়, ফিরিয়ে আনার কুদরত তাও পেরিয়ে যায়। উদাহরণ নিয়ে মুফাসসিরদের মতভেদ আছে, মূল দাবি নিয়ে কারও সন্দেহ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ram Named Death",
+          "bn": "মৃত্যু নামের এক ভেড়া"
+        },
+        "p": [
+          {
+            "en": "Those who read the greater thing as death sometimes add a scene. At-Tabari gives it as the words of 'Abdullah ibn 'Umar: death will be brought on the Day of Resurrection like a black-and-white ram, kabsh amlah, placed between Paradise and the Fire, and a caller will announce that this is death, which is about to be destroyed. He gives a similar saying from 'Abdullah ibn 'Amr ibn al-'As, in which the ram is to be slaughtered and both peoples are told to be certain of eternity. Neither report, as at-Tabari gives it, says the Prophet ﷺ said it.",
+            "bn": "যাঁরা বড় জিনিসটিকে মৃত্যু বলে পড়েন, তাঁদের কেউ কেউ এর সঙ্গে একটি দৃশ্য জুড়ে দেন। তাবারী এটি আনেন আবদুল্লাহ ইবন উমর (রাঃ)-এর নিজের কথা হিসেবে: কিয়ামতের দিন মৃত্যুকে আনা হবে সাদা-কালো এক ভেড়ার মতো করে, যাকে বলে কাবশ আমলাহ। তাকে রাখা হবে জান্নাত ও জাহান্নামের মাঝখানে, আর এক ঘোষক জানাবে, এই হলো মৃত্যু, একে এখন শেষ করে দেওয়া হবে। আবদুল্লাহ ইবন আমর ইবনুল আস (রাঃ) থেকেও তিনি কাছাকাছি একটি কথা আনেন, যেখানে ভেড়াটিকে জবাই করা হবে, আর দুই দলকেই বলা হবে চিরস্থায়িত্বের ব্যাপারে নিশ্চিত হতে। তাবারীর বর্ণনায় দুটির কোনোটিতেই বলা নেই যে নবী ﷺ এ কথা বলেছেন।"
+          },
+          {
+            "en": "Ibn Kathir notes only that Ibn Jarir mentioned the hadith here, and al-Qurtubi introduces it with \"in the hadith\". The Prophet's ﷺ words are in Sahih al-Bukhari (4730), from Abu Sa'id al-Khudri: death is brought in the shape of a black and white ram, both peoples recognise it, it is slaughtered, and both are told of eternity with no death; then the Prophet ﷺ recited 19:39. It is narrated with that verse, not this one. Ibn Kathir also mentions a report traced to the Prophet ﷺ in the tafsir transmitted from Malik through az-Zuhri, without wording or grading, so nothing is built on it here.",
+            "bn": "ইবন কাসীর শুধু এটুকু জানান যে ইবন জারীর এখানে হাদীসটি উল্লেখ করেছেন, আর কুরতুবী একে আনেন 'হাদীসে আছে' বলে। নবী ﷺ-এর নিজের কথা আছে সহীহ বুখারীতে (৪৭৩০), আবু সাঈদ খুদরী (রাঃ) থেকে। তার সারকথা: মৃত্যুকে আনা হবে সাদা-কালো এক ভেড়ার আকারে, দুই দলই তাকে চিনবে, তারপর তাকে জবাই করা হবে, আর দুই দলকেই জানানো হবে, চিরকাল থাকবে, আর মৃত্যু নেই। এরপর নবী ﷺ ১৯:৩৯ আয়াত তিলাওয়াত করেন। হাদীসটি বর্ণিত হয়েছে সেই আয়াতের সঙ্গে, এই আয়াতের সঙ্গে নয়। ইবন কাসীর আরও উল্লেখ করেন, যুহরীর সূত্রে মালিক থেকে বর্ণিত তাফসীরে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা আছে। কিন্তু তার শব্দ বা মান কিছুই দেওয়া নেই, তাই এখানে তার উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Will Bring Us Back?",
+          "bn": "কে আমাদের ফিরিয়ে আনবে"
+        },
+        "p": [
+          {
+            "en": "Fa-sayaquluna man yu'iduna: then they will say, who will restore us? At-Tabari spells it out: who will bring us back as a new creation, if we are stones or iron or some creation great in our breasts? Ibn Kathir has: if we were stone or iron or some other hard creation. Al-Baghawi puts it simply: who will raise us after death? The reply is short, qul alladhi fatarakum awwala marrah: say, He who originated you the first time.",
+            "bn": "ফাসাইয়াকূলূনা মান ইউঈদুনা: তখন তারা বলবে, কে আমাদের ফিরিয়ে আনবে? তাবারী প্রশ্নটা খুলে বলেন: আমরা যদি পাথর হই, লোহা হই, কিংবা বুকে বড় মনে হওয়া কোনো সৃষ্টি হই, তবে কে আমাদের নতুন করে সৃষ্টি করে ফিরিয়ে আনবে? ইবন কাসীরের ভাষায়: আমরা পাথর বা লোহা বা অন্য কোনো শক্ত সৃষ্টি হয়ে গেলে। বাগাভী সহজ করে বলেন: মৃত্যুর পর কে আমাদের ওঠাবে? জবাব ছোট্ট, কুলিল্লাযী ফাতারাকুম আওয়ালা মাররাহ: বলো, যিনি প্রথমবার তোমাদের সৃষ্টি করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi, and Qatadah in at-Tabari, gloss fatarakum as \"created you\". At-Tabari draws out the content: He will restore you as you were before you became stone or iron, living human beings, He who created you from nothing the first time. Al-Baghawi states the principle: whoever had power to originate has power to restore. Ibn Kathir sets 30:27 beside it, He originates creation and then repeats it, and that is easier for Him; as-Sa'di sets 21:104 beside it. The parallel in 36:78 belongs to the article on 17:49.",
+            "bn": "কুরতুবী, আর তাবারীর বর্ণনায় কাতাদা, ফাতারাকুম শব্দের অর্থ করেন: তোমাদের সৃষ্টি করেছেন। তাবারী এর ভেতরের কথাটা বের করে আনেন: পাথর বা লোহা হওয়ার আগে তোমরা যেমন জীবিত মানুষ ছিলে, তিনি তোমাদের তেমনই ফিরিয়ে আনবেন, যিনি প্রথমবার শূন্য থেকে তোমাদের বানিয়েছেন। বাগাভী মূলনীতিটা বলে দেন: যিনি শুরু করে বানাতে পেরেছেন, তিনি ফিরিয়েও আনতে পারেন। ইবন কাসীর এর পাশে রাখেন ৩০:২৭: তিনিই সৃষ্টির সূচনা করেন, তারপর তা আবার করবেন, আর সেটা তাঁর জন্য আরও সহজ। সা'দী পাশে রাখেন ২১:১০৪। ৩৬:৭৮ আয়াতের মিলটা ১৭:৪৯-এর প্রবন্ধে আলোচিত হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heads Tossed Up and Down",
+          "bn": "মাথা ওঠানামার ভঙ্গি"
+        },
+        "p": [
+          {
+            "en": "Fa-sayunghiduna ilayka ru'usahum: then they will move their heads at you. Ibn Kathir has Ibn 'Abbas and Qatadah say they move them in mockery, and at-Tabari gives the Ibn 'Abbas gloss by several chains; one adds that they mock as they say, when is it? Qatadah, in another chain, says in disbelief and mockery. As-Sa'di reads the gesture as denial and astonishment at what was said, and the Muyassar as mockery and wonder. Ibn Kathir says the reading of Ibn 'Abbas and Qatadah is what the Arabs understand from their language.",
+            "bn": "ফাসাইউনগিদূনা ইলাইকা রুঊসাহুম: তখন তারা তোমার দিকে মাথা নাড়বে। ইবন কাসীর জানান, ইবন আব্বাস (রাঃ) ও কাতাদার মতে তারা ঠাট্টা করে মাথা নাড়ে। তাবারী ইবন আব্বাস (রাঃ)-এর এ ব্যাখ্যা কয়েকটি সনদে আনেন। তার একটিতে আছে, তারা ঠাট্টা করে আর বলে, সেটা কবে? আরেক সনদে কাতাদা বলেন, মিথ্যা মনে করে আর বিদ্রূপ করে। সা'দীর মতে ভঙ্গিটা অস্বীকার আর বিস্ময়ের, যা বলা হলো তা শুনে। মুয়াসসারের মতে বিদ্রূপ আর অবাক হওয়ার। ইবন কাসীর বলেন, ইবন আব্বাস (রাঃ) ও কাতাদার এ ব্যাখ্যাই আরবরা নিজেদের ভাষা থেকে বোঝে।"
+          },
+          {
+            "en": "The word itself carries the picture. At-Tabari defines naghd in Arabic speech as movement up and then down, or down and then up. The ostrich, az-zalim, is called naghd, he says, because when it hurries it rises and falls and moves its head; and of a loose tooth one says naghadat sinnuhu, it moved and rose from its root, with a rajaz line about teeth worked loose by old age. Ibn Kathir repeats the ostrich and the tooth. Al-Qurtubi adds, from al-Akhfash, that the verb is used with and without an object.",
+            "bn": "ছবিটা শব্দের ভেতরেই আছে। তাবারী বলেন, আরবি ভাষায় নাগদ মানে এমন নড়াচড়া, যা আগে ওঠে পরে নামে, কিংবা আগে নামে পরে ওঠে। উটপাখিকে, যাকে বলে যালীম, নাগদ বলা হয় এ কারণেই। তাড়াতাড়ি হাঁটার সময় সে ওঠে-নামে আর মাথা দোলায়। নড়বড়ে দাঁতের বেলায় বলা হয় নাগাদাত সিন্নুহু, অর্থাৎ দাঁতটা নড়ে গোড়া থেকে উঠে এসেছে। এর সাক্ষী হিসেবে তিনি রজয ছন্দের একটি চরণ আনেন, বার্ধক্যে যার দাঁত নড়ে গেছে তাকে নিয়ে। ইবন কাসীরও উটপাখি আর দাঁতের কথা বলেন। কুরতুবী আখফাশ থেকে যোগ করেন, ক্রিয়াটি কর্মসহ এবং কর্ম ছাড়া, দুইভাবেই ব্যবহৃত হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Perhaps, When Allah Says It",
+          "bn": "আল্লাহ যখন বলেন হয়তো"
+        },
+        "p": [
+          {
+            "en": "Wa yaquluna mata huwa: and they say, when is it? At-Tabari: when is the resurrection, and in what state and at what time will He restore us? Ibn Kathir reads it as their declaring the thing far-fetched, and sets beside it 67:25, they say when is this promise if you are truthful, and 42:18, those who do not believe in it seek to hasten it. As-Sa'di is blunter: the question is no admission that the resurrection is real, only folly on their part and a taunt.",
+            "bn": "ওয়া ইয়াকূলূনা মাতা হুয়া: আর তারা বলে, সেটা কবে? তাবারীর ব্যাখ্যা: পুনরুত্থান কবে, কোন অবস্থায় আর কোন সময়ে তিনি আমাদের ফিরিয়ে আনবেন? ইবন কাসীর এ প্রশ্নকে দেখেন ব্যাপারটাকে অসম্ভব ঠাওরানো হিসেবে। এর পাশে তিনি রাখেন ৬৭:২৫, তারা বলে, তোমরা সত্যবাদী হলে এ প্রতিশ্রুতি কবে পূরণ হবে, আর ৪২:১৮, যারা এতে বিশ্বাস করে না তারাই একে তাড়াতাড়ি চায়। সা'দী আরও সোজাসুজি বলেন: এ প্রশ্ন পুনরুত্থানকে মেনে নেওয়া নয়। এ শুধু ওদের নির্বুদ্ধিতা আর খোঁচা।"
+          },
+          {
+            "en": "The reply is qul 'asa an yakuna qariba: say, perhaps it will be near. At-Tabari, al-Qurtubi and al-Baghawi make the same point about the word: 'asa here is binding, so the meaning is, it is near. Al-Qurtubi and al-Baghawi point to 33:63, perhaps the Hour is near, and al-Qurtubi also to 42:17. Ibn Kathir reads it as a warning: beware, it is near to you and will certainly come. The Muyassar keeps the tentative turn: what do you know, perhaps it is near.",
+            "bn": "জবাব: কুল আসা আঁই ইয়াকূনা কারীবা, বলো, হয়তো তা কাছেই। তাবারী, কুরতুবী আর বাগাভী শব্দটি নিয়ে একই কথা বলেন: এখানে আসা মানে নিশ্চিত, তাই অর্থ দাঁড়ায়, তা কাছেই। কুরতুবী আর বাগাভী দেখান ৩৩:৬৩, হয়তো কিয়ামত কাছেই, আর কুরতুবী ৪২:১৭ আয়াতও দেখান। ইবন কাসীর একে পড়েন সতর্কবাণী হিসেবে: সাবধান, তা তোমাদের কাছেই, আসবেই। মুয়াসসার অনিশ্চয়তার সুরটা রেখে দেয়: তোমরা কী জানো, হয়তো তা কাছেই।"
+          },
+          {
+            "en": "At-Tabari supports the meaning with words of the Prophet ﷺ, and al-Bukhari records them (6503) from Sahl: Allah's Messenger (ﷺ) said, \"I have been sent and the Hour (is at hand) as these two,\" showing his two fingers and sticking (separating) them out. At-Tabari's wording names the index and middle fingers. The hadith is in al-Bukhari's Sahih, and it is a general narration, not narrated about this verse. What at-Tabari takes from it is the nearness of the Hour, already declared in the Prophet's ﷺ own time.",
+            "bn": "তাবারী এ অর্থের পক্ষে নবী ﷺ-এর কথা আনেন, আর বুখারী তা সাহল (রাঃ) থেকে বর্ণনা করেছেন (৬৫০৩): আল্লাহর রাসূল ﷺ বলেছেন, \"আমাকে পাঠানো হয়েছে আর কিয়ামত (এসে গেছে) এই দুটির মতো\", এই বলে তিনি দুই আঙুল দেখালেন আর সেগুলো মেলে ধরলেন (আমাদের অনুবাদ)। তাবারীর বর্ণনায় আঙুল দুটির নাম আছে: শাহাদাত আঙুল আর মধ্যমা। হাদীসটি সহীহ বুখারীতে আছে। তবে এটি সাধারণ বর্ণনা, এই আয়াত প্রসঙ্গে বর্ণিত নয়। তাবারী এ থেকে যা নেন তা হলো কিয়ামতের নৈকট্য, যা নবী ﷺ-এর নিজের সময়েই ঘোষিত হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left Undated, Declared Near",
+          "bn": "তারিখ নেই, তবু কাছে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the practical point. There is no benefit in fixing its time; the benefit, and what everything turns on, is establishing it, affirming it and holding it true, and in any case everything that is coming is near. Al-Qurtubi closes with nearly the same phrase. The next verse, 17:52, describes the Day He calls them; that belongs to its own place. Here the date is left unsaid and the nearness affirmed.",
+            "bn": "সা'দী এখান থেকে কাজের কথাটা বের করেন। এর সময় নির্দিষ্ট করায় কোনো লাভ নেই। লাভ, আর সব কিছু যার উপর ঘোরে, তা হলো একে প্রতিষ্ঠিত করা, মেনে নেওয়া আর সত্য বলে ধরে রাখা। নইলে যা আসছে, তা তো কাছেই। কুরতুবীও প্রায় একই কথায় শেষ করেন। পরের আয়াত, ১৭:৫২, সেই দিনের কথা বলে যেদিন তিনি তাদের ডাকবেন। সে আলোচনা তার নিজের জায়গায়। এখানে তারিখ বলা হয়নি, অথচ নৈকট্য জোর দিয়ে বলা হয়েছে।"
+          },
+          {
+            "en": "The verse reports what deniers of the resurrection said to the Prophet ﷺ in his time, and the answer he was told to give. It describes them and licenses nothing against any living person or community. Its question turns back on the reader. Many who would never shake their heads at the resurrection still treat it as far off, and let \"when\" become a reason for delay. The verse's reply to that is the same as to them: it may well be near, so make ready now.",
+            "bn": "আয়াতটি জানায়, নবী ﷺ-এর সময়ে পুনরুত্থান অস্বীকারকারীরা তাঁকে কী বলেছিল, আর তাঁকে কী জবাব দিতে বলা হয়েছিল। এটি ওদেরই বর্ণনা। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। এর প্রশ্নটা বরং পাঠকের দিকেই ফিরে আসে। পুনরুত্থানের কথায় যারা কখনো মাথা নাড়বে না, তাদের অনেকেও একে দূরের ব্যাপার ভাবে, আর 'কবে' প্রশ্নটাকে দেরির অজুহাত বানায়। তাদের জন্যও আয়াতের জবাব একই: হতে পারে তা খুব কাছে, তাই এখনই তৈরি হোন।"
+          }
+        ]
+      }
+    ]
+  },
   "17:53": {
     "sections": [
       {
