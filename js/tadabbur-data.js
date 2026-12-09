@@ -46297,6 +46297,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah to keep you and your children firm in worshipping Him alone, and pray for the faith of your household as earnestly as for its safety.",
     "lessonBn": "আল্লাহর কাছে চান, তিনি যেন আপনাকে আর আপনার সন্তানদের কেবল তাঁরই ইবাদতে অটল রাখেন। ঘরের নিরাপত্তার জন্য যেমন দোয়া করেন, ঘরের মানুষের ঈমানের জন্যও তেমনি মন দিয়ে দোয়া করুন।"
+  },
+  "15:20": {
+    "reflectionEn": "Eight Arabic words, and two kinds of provision. We made for you in the earth ways of living: food and drink, clothing, the farming, herding and trade by which a life is kept going. And We placed in it those you do not provide for: the animals you ride and eat from and, some commentators add, the dependants who eat at your table. You use them and you benefit from them, but their sustenance was never yours to give. So I look at my wage, my harvest, my shop, and ask who placed them there. And I look at the mouths I think I feed, a child, a worker, the birds in the yard, and ask whether I am their provider or only the hand their provision passes through.",
+    "reflectionBn": "আরবিতে মাত্র আটটি শব্দ, অথচ তাতে দুই রকম রিযিকের কথা। আল্লাহ বলছেন, পৃথিবীতে তোমাদের জন্য জীবন ধারণের উপকরণ রেখেছি: খাবার-পানীয়, পোশাক, চাষাবাদ, পশুপালন আর ব্যবসা, যা দিয়ে জীবন চলে। আর তাতে রেখেছি তাদেরও, যাদের রিযিকদাতা তোমরা নও: যে পশুতে তোমরা চড়ো আর যার গোশত খাও, আর কোনো কোনো তাফসীরকারের মতে তোমাদের ঘরের সেই মানুষগুলো, যারা তোমাদের দস্তরখানে খায়। এদের কাছ থেকে উপকার আপনি নেন, কিন্তু এদের খাবার জোগানোর ভার কখনো আপনার ছিল না। তাই নিজের বেতন, ফসল আর দোকানের দিকে তাকিয়ে আমি জিজ্ঞেস করি, এগুলো এখানে কে রেখেছেন? আর যাদের মুখে খাবার তুলে দিচ্ছি বলে ভাবি, সন্তান, কর্মচারী, উঠোনের পাখি, তাদের দিকে তাকিয়ে জিজ্ঞেস করি: আমি কি তাদের রিযিকদাতা, নাকি শুধু সেই হাত, যার ভেতর দিয়ে তাদের রিযিক পৌঁছায়?",
+    "pointsEn": [
+      "Which part of my living do I speak of as if I built it alone, and what would change if I said it was placed there for me?",
+      "Whom do I think of as depending on me, and how would I treat them if I remembered that Allah, not I, provides for them?",
+      "When money is short, how much of my worry comes from believing that every mouth in my home is fed by me alone?",
+      "Which person or creature do I benefit from every day without once thinking about who feeds it?",
+      "How does my thanks for my own living show in the way I treat those who work for me or live under my care?"
+    ],
+    "pointsBn": [
+      "আমার রুজির কোন অংশের কথা আমি এমনভাবে বলি, যেন সবটাই নিজের হাতে গড়েছি? যদি বলতাম, এটা আমার জন্য রেখে দেওয়া হয়েছিল, তাহলে কী বদলাত?",
+      "কাদের আমি নিজের উপর নির্ভরশীল বলে ভাবি? যদি মনে রাখতাম যে তাদের রিযিক দেন আল্লাহ, আমি নই, তাহলে তাদের সঙ্গে আমার আচরণ কেমন হত?",
+      "টানাটানির সময় আমার দুশ্চিন্তার কতটা আসে এই ধারণা থেকে যে ঘরের প্রতিটি মুখের খাবার একা আমিই জোগাই?",
+      "কোন মানুষ বা কোন প্রাণী থেকে আমি রোজ উপকার নিই, অথচ একবারও ভাবি না তাকে খাওয়ায় কে?",
+      "নিজের রুজির জন্য আমার শোকর কি দেখা যায় তাদের সঙ্গে আচরণে, যারা আমার কাজ করে বা আমার তত্ত্বাবধানে থাকে?"
+    ],
+    "lessonEn": "Allah placed your living in the earth, and He provides for everyone who depends on you: earn with thanks, and treat your dependants as His, not as yours to feed.",
+    "lessonBn": "আপনার রুজি আল্লাহই পৃথিবীতে রেখেছেন, আর আপনার উপর যারা নির্ভর করে তাদের রিযিকও তিনিই দেন। শোকরের সঙ্গে উপার্জন করুন, আর নির্ভরশীলদের নিজের পোষ্য নয়, তাঁর বান্দা ও সৃষ্টি হিসেবে দেখুন।"
   }
 };
 

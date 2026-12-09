@@ -1167,6 +1167,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Measured Growth to You",
+          "bn": "মাপা ফসল থেকে মানুষের দিকে"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'alna lakum fiha ma'ayisha wa-man lastum lahu bi-raziqin: and We have made for you therein means of living, and those for whom you are not providers. In Arabic it is eight words. It sits in a run of verses in Surat al-Hijr that answer people who wanted a sign from the sky. The passage first points upward, to the great stars of the sky and its guarding, then down to the earth, spread out, steadied with mountains and grown with every weighed thing (15:19).",
+            "bn": "ওয়া জাআলনা লাকুম ফীহা মাআয়িশা ওয়া মান লাসতুম লাহু বিরাযিকীন: আর তাতে তোমাদের জন্য জীবন ধারণের উপকরণ রেখেছি, আর তাদেরও, যাদের রিযিকদাতা তোমরা নও। আরবিতে মোট আটটি শব্দ। সূরা হিজরের এই অংশের আয়াতগুলো জবাব দিচ্ছে সেই লোকদের, যারা আকাশ থেকে নিদর্শন চেয়েছিল। আলোচনা প্রথমে চোখ তোলে উপরের দিকে, আকাশের বড় বড় নক্ষত্র আর তার পাহারার দিকে। তারপর নামে জমিনে: বিছিয়ে দেওয়া পৃথিবী, পাহাড় দিয়ে স্থির করা, আর তাতে মাপমতো উদগত সবকিছু (১৫:১৯)।"
+          },
+          {
+            "en": "This verse takes the next step. Having described the earth itself, it turns to who lives from it, and it names two groups. The first is the people addressed, you, given ma'ayish in the earth. The second is described only by what the addressees are not: those you do not provide for. The verse after it widens the frame again: there is nothing whose treasuries are not with Allah, and He sends it down only in a known measure (15:21). The earth is the place; the stores are His.",
+            "bn": "এ আয়াত আরেক ধাপ এগোয়। পৃথিবীর বর্ণনা শেষ, এবার কথা তাদের নিয়ে যারা পৃথিবী থেকে জীবন পায়। আয়াত দুটি দলের কথা বলে। প্রথম দল সম্বোধিত মানুষেরা, যাদের জন্য জমিনে মাআয়িশ রাখা হয়েছে। দ্বিতীয় দলের পরিচয় শুধু এতটুকু যে সম্বোধিতরা তাদের রিযিকদাতা নয়। পরের আয়াত আবার দৃষ্টি প্রসারিত করে: এমন কিছু নেই যার ভান্ডার আল্লাহর কাছে নেই, আর তিনি তা নামান কেবল নির্দিষ্ট পরিমাণে (১৫:২১)। জমিন হলো জায়গা, ভান্ডার তাঁর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Food, Drink or Clothing",
+          "bn": "খাবার, পানীয় না পোশাক"
+        },
+        "p": [
+          {
+            "en": "Ma'ayish is the plural of ma'isha, that by which one lives; at-Tabari and al-Baghawi both open with that plain note. Al-Qurtubi gives the first content: al-mata'im wal-masharib allati ya'ishuna biha, the foods and drinks by which they live. He adds that the singular is ma'isha with a quiescent ya, that its underlying pattern is maf'ila, refers the reader back to his discussion in al-A'raf, and quotes a line by the poet Jarir in which the word appears.",
+            "bn": "মাআয়িশ হলো মাঈশার বহুবচন, অর্থাৎ যা দিয়ে মানুষ বাঁচে। তাবারী ও বাগাভী দুজনেই এই সাদামাটা কথা দিয়ে শুরু করেন। কুরতুবী প্রথম যে অর্থ দেন তা হলো আল-মাতাইম ওয়াল-মাশারিব, অর্থাৎ যে খাবার ও পানীয় দিয়ে মানুষ জীবন ধারণ করে। তিনি আরও বলেন, একবচন মাঈশা, ইয়া সাকিন সহ, আর মূল গঠন মাফআলা। এ নিয়ে সূরা আরাফে আগেই আলোচনা হয়েছে বলে পাঠককে সেখানে ফেরান, আর কবি জারীরের একটি পঙক্তি উদ্ধৃত করেন, যেখানে শব্দটি এসেছে।"
+          },
+          {
+            "en": "Al-Qurtubi then records a second view, introduced with 'it is said': that ma'ayish means clothing, and he names al-Hasan as its source. Al-Baghawi joins the two, again under 'it is said': foods, drinks and clothing, which is what a human being lives by in this world. So the list in these readings is the immediate means of survival, what goes into the mouth and what goes onto the body. The word itself does not confine it to these, and the next readings push it wider.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' বলে দ্বিতীয় একটি মত আনেন: মাআয়িশ মানে পোশাক। এ মতের উৎস হিসেবে তিনি হাসানের নাম বলেন। বাগাভী দুটিকে এক করেন, তিনিও 'বলা হয়' বলে: খাবার, পানীয় আর পোশাক, দুনিয়াতে মানুষ যা দিয়ে বেঁচে থাকে। এসব ব্যাখ্যায় তালিকাটা তাই বেঁচে থাকার একেবারে প্রথম প্রয়োজন: যা মুখে যায় আর যা গায়ে ওঠে। তবে শব্দটি নিজে এর মধ্যে আটকে থাকে না। পরের ব্যাখ্যাগুলো একে আরও ছড়িয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Living Worked Out Over Years",
+          "bn": "সারা জীবনের উপার্জন"
+        },
+        "p": [
+          {
+            "en": "A third reading in al-Qurtubi moves from things to activity. Ma'ayish, on this view, is at-tasarruf fi asbab ar-rizq muddat al-hayat: going about in the means of provision for the length of a lifetime. Al-Qurtubi cites al-Mawardi's judgement that this is the apparent meaning, az-zahir. The livelihood is then not only the bread but the work that brings it: the trade, the craft, the field, the herd, and the whole span of years in which a person earns.",
+            "bn": "কুরতুবীর কাছে তৃতীয় আরেকটি ব্যাখ্যা আছে, যা জিনিস থেকে সরে কাজের দিকে যায়। এই মতে মাআয়িশ হলো সারা জীবন ধরে রিযিকের উপায়-উপকরণে চলাফেরা ও লেনদেন করা। কুরতুবী মাওয়ারদীর মত উদ্ধৃত করেন যে এটাই আয়াতের বাহ্যিক অর্থ, আয-যাহির। তাহলে জীবিকা শুধু রুটি নয়, রুটি যে কাজে আসে সেটাও: ব্যবসা, হাতের কাজ, খেত, পশুর পাল, আর উপার্জনে কাটানো জীবনের পুরো সময়টা।"
+          },
+          {
+            "en": "Ibn Kathir reads it the same way in his own words: Allah mentions that He set them about in the earth in kinds of means and livelihoods. He then names the purpose as a reminder of favour: Allah is reminding them of the ways of earning He made easy for them. As-Sa'di lists the content plainly as tillage, livestock, and kinds of earnings and trades. The Muyassar gives nearly the same list, the crops, the herds and kinds of earnings, and adds 'and other things'.",
+            "bn": "ইবন কাসীরও নিজের ভাষায় একই কথা বলেন: আল্লাহ জানাচ্ছেন, তিনি মানুষকে পৃথিবীতে নানা উপায় ও জীবিকার পথে চালিত করেছেন। এর উদ্দেশ্যও তিনি বলে দেন: আল্লাহ তাদের সেই উপার্জনের পথগুলোর কথা মনে করিয়ে দিয়ে অনুগ্রহের কথা জানাচ্ছেন, যা তিনি সহজ করে দিয়েছেন। সা'দী সোজাসুজি তালিকা দেন: চাষাবাদ, গবাদি পশু, আর নানা রকম উপার্জন ও পেশা। মুয়াসসারের তালিকাও প্রায় একই, ফসল, পশুপাল আর নানা রকম উপার্জন, সঙ্গে যোগ করে 'ও অন্যান্য'।"
+          },
+          {
+            "en": "These are differences of emphasis, and nothing in the fetched texts sets one against another. Al-Qurtubi and al-Baghawi keep food, drink and clothing before the eye. Al-Mawardi, as al-Qurtubi relays him, together with Ibn Kathir, as-Sa'di and the Muyassar, keep the work of a lifetime. The verse uses one plural and lets it hold all of these, and the article leaves them side by side. A reader can give thanks for the bread and for the work that earned it.",
+            "bn": "এগুলো জোর দেওয়ার পার্থক্য। হাতের তাফসীরগুলোর কোনোটি অন্যটির বিরুদ্ধে দাঁড়ায় না। কুরতুবী ও বাগাভী খাবার, পানীয় আর পোশাককে সামনে রাখেন। কুরতুবীর বর্ণনায় মাওয়ারদী, আর সঙ্গে ইবন কাসীর, সা'দী ও মুয়াসসার, সামনে রাখেন জীবনভর উপার্জনের কাজকে। আয়াত একটিমাত্র বহুবচন ব্যবহার করে আর তাতে সবকটিকেই ধরে রাখে। আমরাও মতগুলো পাশাপাশি রেখে দিচ্ছি। পাঠক রুটির জন্যও শোকর করতে পারেন, যে কাজে রুটি এল তার জন্যও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those You Do Not Feed",
+          "bn": "যাদের খাবার আপনি জোগান না"
+        },
+        "p": [
+          {
+            "en": "The second half is where the commentators genuinely differ. Wa-man lastum lahu bi-raziqin: and those for whom you are not providers. Who are they? At-Tabari opens by saying that the people of interpretation differed over it. The first view he records, through several chains, is Mujahid's: ad-dawabb wal-an'am, the riding beasts and the cattle. Ibn Kathir quotes the same words from Mujahid, and al-Qurtubi relays them too, naming Mujahid as their source.",
+            "bn": "আয়াতের দ্বিতীয় অংশে এসে তাফসীরকারদের মধ্যে সত্যিকারের মতভেদ দেখা দেয়। ওয়া মান লাসতুম লাহু বিরাযিকীন: আর তাদেরও, যাদের রিযিকদাতা তোমরা নও। এরা কারা? তাবারী শুরুতেই জানান, ব্যাখ্যাকারেরা এ নিয়ে ভিন্নমত পোষণ করেছেন। প্রথম যে মত তিনি কয়েকটি সনদে আনেন তা মুজাহিদের: আদ-দাওয়াব্ব ওয়াল-আনআম, বাহনের পশু আর গবাদি পশু। ইবন কাসীর মুজাহিদ থেকে হুবহু এই কথাই উদ্ধৃত করেন, আর কুরতুবীও মুজাহিদের নাম নিয়ে তা বর্ণনা করেন।"
+          },
+          {
+            "en": "A second view narrows the group. At-Tabari records from Mansur, through Shu'ba, a one-word answer, al-wahsh, the wild animals, and files it under those who said the wild animals specifically. Al-Qurtubi relays the same word from Mansur. These are the creatures nobody pens, herds or feeds at all, and yet they live on the same earth and find their food in it. On this view the verse points past the farm to the open country.",
+            "bn": "দ্বিতীয় মত দলটিকে ছোট করে আনে। তাবারী শু'বার সূত্রে মানসূর থেকে এক শব্দের একটি জবাব বর্ণনা করেন: আল-ওয়াহশ, অর্থাৎ বন্য প্রাণী। এ মতকে তিনি রাখেন তাদের দলে, যারা বলেছেন, এখানে বিশেষভাবে বন্য প্রাণীই উদ্দেশ্য। কুরতুবীও মানসূর থেকে একই শব্দ বর্ণনা করেন। এরা এমন প্রাণী, যাদের কেউ খোঁয়াড়ে রাখে না, চরায় না, খাওয়ায়ও না। তবু এরা একই পৃথিবীতে বাঁচে, সেখান থেকেই খাবার খুঁজে নেয়। এই মতে আয়াত খামার পেরিয়ে খোলা প্রান্তরের দিকে ইশারা করে।"
+          },
+          {
+            "en": "Al-Qurtubi also records from Mujahid a different list: slaves and children, those of whom Allah said, We provide for them and for you, the words of 17:31. On this reading the verse reaches into the household, the people who depend on a man for their food, and tells him that he is not their real provider. The Muyassar's paraphrase combines the human and the animal: offspring, servants and beasts that you benefit from, whose provision is not on you.",
+            "bn": "কুরতুবী মুজাহিদ থেকে আরেকটি তালিকাও বর্ণনা করেন: দাস ও সন্তান, যাদের সম্পর্কে আল্লাহ বলেছেন, আমিই তাদের রিযিক দিই এবং তোমাদেরও, এ হলো ১৭:৩১ আয়াতের কথা। এই ব্যাখ্যায় আয়াত পৌঁছে যায় ঘরের ভেতরে, সেই মানুষগুলোর কাছে যারা খাবারের জন্য গৃহকর্তার উপর নির্ভর করে। আয়াত তাকে জানিয়ে দেয়, আসল রিযিকদাতা সে নয়। মুয়াসসার তার ব্যাখ্যায় মানুষ ও পশু দুটোকেই একসঙ্গে আনে: সন্তান, খাদেম আর পশু, যাদের থেকে তোমরা উপকার পাও, অথচ তাদের রিযিকের দায় তোমাদের উপর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Pronoun for a Mixed Household",
+          "bn": "মিশ্র ঘরের জন্য এক সর্বনাম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari states his own preference: the most correct and best reading is slaves, bondwomen, beasts and cattle together. His reason lies in the Arabic. Man is normally used for beings who reason; ma is the usual word for animals and things. The Arabs, he says, use man when they speak of animals together with human beings, so one man can cover both. Ibn Kathir quotes Ibn Jarir's list and builds on it, and as-Sa'di's gloss names the same kinds: slaves, bondwomen and cattle.",
+            "bn": "তাবারী নিজের পছন্দও জানান: সবচেয়ে সঠিক ও উত্তম ব্যাখ্যা হলো দাস, দাসী, বাহনের পশু ও গবাদি পশু, সবাই একসঙ্গে। এর কারণ আরবি ভাষার রীতি। 'মান' সাধারণত বুদ্ধিসম্পন্ন সত্তার জন্য বসে, আর পশু বা বস্তুর জন্য সাধারণ শব্দ 'মা'। তাবারী বলেন, আরবরা যখন মানুষের সঙ্গে মিলিয়ে পশুর কথা বলে, তখন 'মান' ব্যবহার করে, ফলে এক 'মান'-এর ভেতরে দুটোই আসে। ইবন কাসীর ইবন জারীরের (তাবারী) এই তালিকা উদ্ধৃত করে তার উপরই ব্যাখ্যা দাঁড় করান। সা'দীর ব্যাখ্যাতেও একই শ্রেণিগুলো: দাস, দাসী আর গবাদি পশু।"
+          },
+          {
+            "en": "Al-Qurtubi states the principle behind this in general form: when those who reason and those who do not are gathered together, the ones who reason prevail in the wording. So man can take in slaves and beasts when they come together. Where these commentators list slaves and bondwomen, they are describing the households of their own age, in which such people ate from the master's provision. It is their gloss for their time, and it is reported here as theirs.",
+            "bn": "কুরতুবী এর পেছনের নিয়মটি সাধারণভাবে বলে দেন: বুদ্ধিসম্পন্ন আর বুদ্ধিহীন একসঙ্গে এলে শব্দ বাছাইয়ে বুদ্ধিসম্পন্নরাই প্রাধান্য পায়। তাই দাস আর পশু একসঙ্গে থাকলে 'মান' দুটোকেই ধরতে পারে। এই তাফসীরকারেরা যেখানে দাস-দাসীর কথা বলেন, সেখানে তাঁরা নিজেদের যুগের ঘরসংসারের ছবি আঁকছেন, যেখানে এমন মানুষেরা গৃহকর্তার রিযিক থেকে খেত। এটা তাঁদের যুগের জন্য তাঁদের ব্যাখ্যা, আর এখানে তা তাঁদের কথা হিসেবেই উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Joined to Which Word?",
+          "bn": "কোন শব্দের সঙ্গে জোড়া"
+        },
+        "p": [
+          {
+            "en": "A small grammatical question sits under these readings: what is man attached to? On at-Tabari's reading it is accusative, joined to ma'ayish: We made for you in it livelihoods, and We made for you in it those you do not provide for. Al-Qurtubi says that Mujahid and others gave this sense. On another reading man is genitive, joined to the 'you' in lakum: We made livelihoods in it for you and for those you do not provide for.",
+            "bn": "এসব ব্যাখ্যার নিচে ব্যাকরণের ছোট একটি প্রশ্ন আছে: 'মান' কোন শব্দের সঙ্গে যুক্ত? তাবারীর ব্যাখ্যায় এটি যবরযুক্ত, মাআয়িশের সঙ্গে জোড়া। তখন অর্থ দাঁড়ায়: তাতে তোমাদের জন্য জীবিকা রেখেছি, আর তাতে তোমাদের জন্য তাদেরও রেখেছি যাদের রিযিকদাতা তোমরা নও। কুরতুবী বলেন, মুজাহিদ ও অন্যরা এই অর্থই দিয়েছেন। আরেক ব্যাখ্যায় 'মান' যেরযুক্ত, লাকুম শব্দের 'তোমাদের'-এর সঙ্গে জোড়া। তখন অর্থ: তাতে জীবিকা রেখেছি তোমাদের জন্য, আর তাদের জন্যও যাদের রিযিকদাতা তোমরা নও।"
+          },
+          {
+            "en": "At-Tabari thinks Mansur's 'wild animals' was meant in this second way, and on that view man stands for ma, which he says is rare in Arab speech. He calls the construction possible but far-fetched: the Arabs hardly join a noun to a pronoun in the genitive without repeating the preposition, except when a poet is forced to. Al-Qurtubi says the Basran grammarians find it ugly for the same reason and allow it only in poetry.",
+            "bn": "তাবারীর ধারণা, মানসূর 'বন্য প্রাণী' বলে এই দ্বিতীয় অর্থই বুঝিয়েছেন। সে ক্ষেত্রে 'মান' দাঁড়ায় 'মা'-এর জায়গায়, আর তাবারী বলেন, আরবদের কথায় এমনটা কম। গঠনটি সম্ভব, তবে তাঁর মতে দূরবর্তী। কারণ যেরযুক্ত সর্বনামের সঙ্গে কোনো বিশেষ্য জুড়তে আরবরা সাধারণত অব্যয়টি আবার বসায়। না বসালে তা প্রায় দেখা যায় না, কেবল কবিতায় ছন্দের দায়ে আসে। কুরতুবী বলেন, একই কারণে বসরার ব্যাকরণবিদেরা এ গঠনকে অসুন্দর মনে করেন এবং কেবল কবিতায় তা অনুমোদন করেন।"
+          },
+          {
+            "en": "Al-Baghawi lists the options without ranking them: man meaning ma, as in 24:45, 'and of them are some that crawl on their bellies'; man kept in its usual sense, because owned people are meant along with the beasts; or the genitive, joined to lakum. For the reader the meaning shifts little. Either these creatures were placed in the earth for you, or the livelihoods were placed for them as well. On every option their provision is not yours.",
+            "bn": "বাগাভী বিকল্পগুলো ক্রম না করে পাশাপাশি রাখেন। এক, 'মান' এখানে 'মা'-এর অর্থে, যেমন ২৪:৪৫ আয়াতে: তাদের কেউ পেটে ভর দিয়ে চলে। দুই, 'মান' তার স্বাভাবিক অর্থেই আছে, কারণ পশুর সঙ্গে মালিকানাধীন মানুষও উদ্দেশ্য। তিন, যেরযুক্ত, লাকুমের সঙ্গে জোড়া। পাঠকের জন্য অর্থে তেমন ফারাক হয় না। হয় এই প্রাণীগুলোকে পৃথিবীতে রাখা হয়েছে আপনার জন্য, নয়তো জীবিকা রাখা হয়েছে তাদের জন্যও। যে বিকল্পই নিন, তাদের রিযিক আপনার দায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Provision Kept by Its Giver",
+          "bn": "রিযিকের দায় দাতার হাতে"
+        },
+        "p": [
+          {
+            "en": "Under all these readings the commentators agree on one point, and they put it in nearly the same words. Ibn Kathir: their provision is on their Creator, not on them, so to them belongs the benefit and the provision is on Allah. As-Sa'di: Allah granted them to you and took upon Himself their provision. Al-Baghawi: We made them for you and spared you their provision. The Muyassar: it is on Allah, Lord of the worlds, out of His favour and generosity.",
+            "bn": "এত মতের ভেতরেও একটি জায়গায় তাফসীরকারেরা একমত, আর প্রায় একই ভাষায় তা বলেন। ইবন কাসীর: তাদের রিযিক তাদের স্রষ্টার দায়িত্বে, মানুষের উপর নয়, ফলে উপকার মানুষের আর রিযিকের দায় আল্লাহর। সা'দী: আল্লাহ এদের তোমাদের হাতে দিয়েছেন, আর তাদের রিযিকের ভার নিজে নিয়েছেন। বাগাভী: এদের তোমাদের জন্য বানিয়েছি, আর তাদের রিযিকের ঝামেলা থেকে তোমাদের মুক্ত রেখেছি। মুয়াসসার: তা আল্লাহর দায়িত্বে, যিনি জগৎসমূহের রব, তাঁর অনুগ্রহ ও বদান্যতা থেকে।"
+          },
+          {
+            "en": "That is the verse's quiet correction. A herder feeds his flock, a father feeds his children, an employer pays a wage, and each can come to think that the lives in his care stand on him. The verse does not deny the work. It denies that the provision belongs to whoever hands it over. The beast you ride was given to you, and its fodder was given to it. The next verse names the source outright: the treasuries of every thing are with Allah (15:21).",
+            "bn": "এখানেই আয়াতের নীরব সংশোধন। রাখাল তার পাল চরায়, বাবা সন্তানকে খাওয়ান, মালিক মজুরি দেন। প্রত্যেকেই ভাবতে শুরু করতে পারেন, তাঁর তত্ত্বাবধানে থাকা জীবনগুলো তাঁর উপরই দাঁড়িয়ে আছে। আয়াত পরিশ্রমকে অস্বীকার করে না। অস্বীকার করে এই ধারণাকে যে, রিযিক তার, যার হাত দিয়ে তা পৌঁছায়। যে পশুতে আপনি চড়েন, তাকে আপনাকে দেওয়া হয়েছে, আর তার ঘাস তাকে দেওয়া হয়েছে। পরের আয়াত উৎসটা সরাসরি বলে দেয়: সবকিছুর ভান্ডার আল্লাহর কাছে (১৫:২১)।"
+          },
+          {
+            "en": "None of the tafsirs fetched for this verse attaches a hadith to it, and none of them gives an occasion of revelation. What carries the meaning is the verse's own wording, set between the weighed growth of 15:19 and the treasuries of 15:21, and read through the commentators named above. That placing matters: the verse is not a stray remark about animals but one link in an argument from the earth to the One who stocks it.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো প্রেক্ষাপটও উল্লেখ করেনি। অর্থ বহন করে আয়াতের নিজের শব্দ, যা বসেছে ১৫:১৯ আয়াতের মাপা ফসল আর ১৫:২১ আয়াতের ভান্ডারের মাঝখানে, আর ওপরে যাঁদের নাম এল সেই তাফসীরকারদের ব্যাখ্যা। এই অবস্থানটা গুরুত্বপূর্ণ। আয়াতটি পশুপাখি নিয়ে বিচ্ছিন্ন কোনো মন্তব্য নয়। এটি এক যুক্তির একটি কড়া, যা পৃথিবী থেকে শুরু হয়ে পৌঁছায় সেই সত্তার কাছে, যিনি পৃথিবী ভরে রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hand It Passes Through",
+          "bn": "যে হাত দিয়ে রিযিক পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "Ja'alna, We made, governs both halves of the verse. My livelihood was placed in the earth before I reached for it, and on al-Mawardi's reading the work I do to earn it is itself among the ma'ayish. That takes some of the pride out of earning. It also takes some of the fear out of it: if the means were placed, they were placed by Him who knows the measure, and my part is to go out and work in them honestly.",
+            "bn": "জাআলনা, আমি রেখেছি, এই ক্রিয়াই আয়াতের দুই অংশকে ধরে রেখেছে। আমি হাত বাড়ানোর আগেই আমার জীবিকা পৃথিবীতে রাখা ছিল। আর মাওয়ারদীর ব্যাখ্যা ধরলে উপার্জনের জন্য যে কাজ করি, সেটাও মাআয়িশেরই অংশ। এতে উপার্জনের অহংকার কিছুটা কমে। ভয়ও কিছুটা কমে। উপকরণগুলো যদি রাখা হয়ে থাকে, তবে রেখেছেন এমন এক সত্তা যিনি পরিমাণ জানেন। আমার কাজ শুধু বেরিয়ে পড়া আর সততার সঙ্গে সেখানে খেটে যাওয়া।"
+          },
+          {
+            "en": "The second half speaks to anyone who feeds others. The child at my table, the worker on my wage, the animal in my yard: in some reading or other the commentators count each of them among those I do not provide for. I am the hand their provision passes through, not its source. That should make me gentler with them, since I am passing on what was given for them, and less anxious, since their lives do not rest on my strength.",
+            "bn": "আয়াতের দ্বিতীয় অংশ কথা বলে তাদের সঙ্গে, যারা অন্যকে খাওয়ায়। আমার দস্তরখানের সন্তান, আমার মজুরিতে চলা কর্মচারী, আমার উঠোনের পশু: কোনো না কোনো ব্যাখ্যায় তাফসীরকারেরা এদের প্রত্যেককে গণ্য করেছেন তাদের মধ্যে, যাদের রিযিকদাতা আমি নই। আমি সেই হাত, যার ভেতর দিয়ে তাদের রিযিক যায়, রিযিকের উৎস নই। এ কথা আমাকে তাদের প্রতি নরম করা উচিত, কারণ তাদের জন্য যা দেওয়া হয়েছে আমি শুধু তা পৌঁছে দিচ্ছি। দুশ্চিন্তাও কমা উচিত, কারণ তাদের জীবন আমার শক্তির উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "It should also make me thankful for the creatures I barely notice. The wild animals of Mansur's reading live on the same earth, fed without any of us. The verse asks the reader to look at the whole table: what feeds me, whom I feed, and who feeds us all. The fitting reply is the one these verses keep pointing to: to see the earth as laid out by Allah, and to take one's living from it with thanks.",
+            "bn": "যেসব প্রাণীকে আমি প্রায় খেয়ালই করি না, তাদের জন্যও শোকর জাগা উচিত। মানসূরের ব্যাখ্যার বন্য প্রাণীরা এই একই পৃথিবীতে বাঁচে, আমাদের কারও হাত ছাড়াই তারা খাবার পায়। আয়াত পাঠককে পুরো দস্তরখানের দিকে তাকাতে বলে: কী আমাকে খাওয়ায়, আমি কাকে খাওয়াই, আর আমাদের সবাইকে খাওয়ান কে। এ আয়াতগুলো বারবার যে জবাবের দিকে ইশারা করে, সেটাই যথাযথ জবাব: পৃথিবীকে আল্লাহর বিছিয়ে দেওয়া হিসেবে দেখা, আর শোকরের সঙ্গে সেখান থেকে নিজের রুজি নেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "15:22": {
     "sections": [
       {
