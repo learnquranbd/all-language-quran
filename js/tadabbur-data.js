@@ -53489,6 +53489,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask what you want from each deed and aim it at the Hereafter's harvest, for that field is increased, while the world comes only in its measure.",
     "lessonBn": "প্রতিটি কাজে নিজেকে জিজ্ঞেস করুন আপনি কী চান, আর লক্ষ্য রাখুন আখিরাতের ফসলে। সে ক্ষেতে বাড়তি দেওয়া হয়, আর দুনিয়া আসে শুধু তার মাপমতো।"
+  },
+  "42:17": {
+    "reflectionEn": "Allah sent down the Book with the truth, and with it the Balance. The Book tells me what is right; the Balance asks whether I keep to it when I weigh, judge and deal. Then the verse turns without a pause: and what would let you know? Perhaps the Hour is near. No date is given, and none is needed. A scale is worth something only if it is used before the reckoning, not after it. I give full measure in some places and a little less in others: at work, in what I say about people, in what I owe the people at home. If the Hour came today, which of my scales would I least want examined?",
+    "reflectionBn": "আল্লাহ কিতাব নাযিল করেছেন সত্যসহ, আর সঙ্গে নাযিল করেছেন মীযান, ন্যায়ের দাঁড়িপাল্লা। কিতাব আমাকে বলে দেয় কোনটা ঠিক। পাল্লা জানতে চায়, মাপার সময়, বিচারের সময়, লেনদেনের সময় আমি সেই ঠিকটা ধরে রাখি কি না। তারপর একটুও না থেমে আয়াত মোড় নেয়: তোমাকে কিসে জানাবে? হয়তো কিয়ামত কাছেই। কোনো তারিখ বলা হয়নি, দরকারও নেই। পাল্লার দাম তখনই, যখন হিসাবের দিনের আগে তা কাজে লাগে। পরে আর নয়। কোথাও আমি পুরো মেপে দিই, কোথাও একটু কম। কাজের জায়গায়, মানুষকে নিয়ে বলা কথায়, ঘরের মানুষের পাওনায়। আজই যদি কিয়ামত এসে পড়ে, আমার কোন পাল্লাটা কেউ পরখ করুক, তা আমি সবচেয়ে কম চাইব?",
+    "pointsEn": [
+      "Where in my dealings this week did I take a little more than my due, or give a little less than I owed?",
+      "When I judge between two people, my children, colleagues or friends, do I weigh by what Allah's Book asks or by whom I like more?",
+      "Do I read the Qur'an only as truth to believe, or also as a balance to use in what I actually decide?",
+      "Since no one knows when the Hour comes, what am I putting off as though I had plenty of time?",
+      "When the Hour comes to mind, is my first question when, or what I have ready for it?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহের লেনদেনে কোথায় আমি নিজের পাওনার চেয়ে একটু বেশি নিয়েছি, কিংবা যা দেওয়ার কথা তার চেয়ে একটু কম দিয়েছি?",
+      "দুজনের মাঝে যখন ফয়সালা করি, হোক তারা আমার সন্তান, সহকর্মী বা বন্ধু, তখন কি আল্লাহর কিতাবের দাবি দিয়ে মাপি, নাকি কাকে বেশি পছন্দ করি তা দিয়ে?",
+      "কুরআনকে কি আমি শুধু বিশ্বাস করার মতো সত্য হিসেবে পড়ি, নাকি সিদ্ধান্ত নেওয়ার সময় হাতে রাখার পাল্লা হিসেবেও?",
+      "কিয়ামত কখন আসবে কেউ জানে না। তবু কোন কাজটা আমি এমনভাবে ফেলে রাখছি, যেন হাতে অঢেল সময়?",
+      "কিয়ামতের কথা মনে এলে আমার প্রথম প্রশ্ন কী হয়: কবে আসবে, নাকি তার জন্য আমার কী তৈরি আছে?"
+    ],
+    "lessonEn": "Weigh every dealing and judgement by the justice Allah sent down with His Book, and do it now, for no one knows how near the Hour is.",
+    "lessonBn": "প্রতিটি লেনদেন আর প্রতিটি বিচার মাপুন সেই ইনসাফ দিয়ে, যা আল্লাহ তাঁর কিতাবের সঙ্গে নাযিল করেছেন। আর তা করুন এখনই, কারণ কিয়ামত কত কাছে কেউ জানে না।"
   }
 };
 

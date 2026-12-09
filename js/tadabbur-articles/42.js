@@ -1211,6 +1211,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Root of Every Proof",
+          "bn": "সব দলিলের গোড়া"
+        },
+        "p": [
+          {
+            "en": "Allahu lladhi anzala l-kitaba bil-haqqi wal-mizan, wa ma yudrika la'alla s-sa'ata qarib: It is Allah who sent down the Book with the truth, and the Balance; and what would let you know? Perhaps the Hour is near. Eleven Arabic words in two halves: what Allah sent down, then a day no one can date. The verse before it, 42:16, says that those who argue about Allah after He has been answered have an argument void with their Lord.",
+            "bn": "আল্লাহুল্লাযী আনযালাল কিতাবা বিলহাক্কি ওয়াল মীযান, ওয়া মা ইউদরীকা লাআল্লাস সাআতা কারীব: আল্লাহই সেই সত্তা, যিনি সত্যসহ কিতাব নাযিল করেছেন, আর মীযানও। আর তোমাকে কিসে জানাবে? হয়তো কিয়ামত কাছেই। আরবিতে ১১টি শব্দ, দুই ভাগে: আল্লাহ কী নাযিল করেছেন, তারপর এমন এক দিন, যার তারিখ কেউ বলতে পারে না। ঠিক আগের আয়াত ৪২:১৬ বলে, আল্লাহর ডাকে সাড়া দেওয়ার পরও যারা তাঁকে নিয়ে তর্ক করে, তাদের যুক্তি তাদের রবের কাছে অসার।"
+          },
+          {
+            "en": "As-Sa'di explains the order. Having said that Allah's proofs are so clear that everyone with any good in him answered them, Allah now names their root and foundation, indeed the root of every proof He has brought to His servants: the Book and the Balance. In 42:15 the Prophet ﷺ was told to say that he believes in whatever Book Allah sent down and is commanded to be just among them. Both words, Book and justice, return here.",
+            "bn": "সা'দী এই ক্রমের ব্যাখ্যা দেন। আল্লাহ আগে জানিয়েছেন, তাঁর দলিলগুলো এত স্পষ্ট যে যার মধ্যে সামান্য কল্যাণও আছে, সে-ই তাতে সাড়া দিয়েছে। এবার তিনি জানাচ্ছেন সেই দলিলের গোড়া ও ভিত্তি কী, বরং বান্দাদের কাছে পৌঁছানো সব দলিলের গোড়া: কিতাব আর মীযান। ৪২:১৫-এ নবী ﷺ-কে বলতে বলা হয়েছিল, আল্লাহ যে কিতাবই নাযিল করেছেন তিনি তাতে ঈমান এনেছেন, আর তাদের মাঝে ইনসাফ করতে তিনি আদিষ্ট। কিতাব আর ইনসাফ, দুটি কথাই এখানে ফিরে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Book, Sent With What",
+          "bn": "কোন কিতাব, কিসের সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "The commentators draw al-kitab at different widths. At-Tabari glosses it as this Book, meaning the Qur'an, and as-Sa'di likewise says the Book is this great Qur'an. Ibn Kathir takes it as the Books sent down from Him upon His prophets. Al-Qurtubi and al-Muyassar hold both together: the Qur'an and the rest of the revealed Books. Ma'arif al-Qur'an says the same in English, the Qur'an and all the previous revealed Books. None of them argues against another here; they simply draw the circle at different sizes.",
+            "bn": "আল-কিতাব শব্দের পরিধি তাফসীরকারেরা একেকজন একেক মাপে টানেন। তাবারীর ব্যাখ্যায় এটা এই কিতাব, অর্থাৎ কুরআন। সা'দীও বলেন, কিতাব মানে এই মহান কুরআন। ইবন কাসীর ধরেন আল্লাহর কাছ থেকে তাঁর নবীদের উপর নাযিল হওয়া সব কিতাব। কুরতুবী ও মুয়াসসার দুটোকে একসঙ্গে রাখেন: কুরআন আর নাযিল হওয়া বাকি সব কিতাব। মাআরিফুল কুরআনও ইংরেজিতে একই কথা বলে, কুরআন এবং আগের সব আসমানী কিতাব। এখানে কেউ কারও বিরুদ্ধে যুক্তি দেননি। বৃত্তটা শুধু কেউ ছোট করে আঁকেন, কেউ বড় করে।"
+          },
+          {
+            "en": "Bil-haqq, with the truth, is glossed just as variously. Al-Qurtubi and al-Muyassar both say bi-s-sidq, with truthfulness. As-Sa'di gives the fullest gloss: the Qur'an came down with the truth and contains truth, truthfulness and certainty; all of it is clear signs and plain proofs for every question about Allah and every article of belief, so it brought the best of questions and the clearest of evidence. Ma'arif al-Qur'an takes truth here to mean the divine religion mentioned above in the passage.",
+            "bn": "বিলহাক্ক, অর্থাৎ সত্যসহ, এর ব্যাখ্যাও নানা রকম। কুরতুবী ও মুয়াসসার দুজনেই বলেন বিস-সিদক, মানে সত্যবাদিতার সঙ্গে। সবচেয়ে বিস্তারিত ব্যাখ্যা সা'দীর। তাঁর মতে কুরআন নাযিল হয়েছে সত্য নিয়ে, আর এর ভেতরে আছে সত্য, সততা ও নিশ্চিত জ্ঞান। এর পুরোটাই স্পষ্ট নিদর্শন আর পরিষ্কার দলিল, আল্লাহ সম্পর্কে প্রতিটি প্রশ্নে আর দ্বীনের প্রতিটি আকীদায়। তাই এ কিতাব এনেছে সবচেয়ে উত্তম বিষয় আর সবচেয়ে উজ্জ্বল প্রমাণ। মাআরিফুল কুরআনের মতে এখানে সত্য মানে আগের আয়াতগুলোতে বলা আল্লাহর দ্বীন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Justice Called a Scale",
+          "bn": "ইনসাফকে কেন পাল্লা বলা হয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads wal-mizan as a second thing sent down: and He sent down the mizan, which is justice, so that judgement among people is given with fairness and they are ruled by the ruling of Allah that He commanded in His Book. He adds that the people of interpretation said the same, and gives two chains. Mujahid, through Ibn Abi Najih, said of the phrase: justice. Qatada, through Ma'mar, said: the mizan is justice. Ibn Kathir names the same pair, Mujahid and Qatada, for justice and fairness.",
+            "bn": "তাবারী ওয়াল মীযানকে পড়েন নাযিল হওয়া দ্বিতীয় জিনিস হিসেবে: আর তিনি নাযিল করেছেন মীযান, যা হলো ইনসাফ, যেন মানুষের মাঝে ন্যায্যভাবে ফয়সালা হয়, আর আল্লাহ তাঁর কিতাবে যে বিধানের হুকুম দিয়েছেন, সে বিধানেই তাদের বিচার হয়। তিনি যোগ করেন, তাফসীরের আলেমরাও একই কথা বলেছেন। প্রমাণে আনেন দুটি সনদ। ইবন আবী নাজীহের সূত্রে মুজাহিদ এই অংশ সম্পর্কে বলেছেন: ইনসাফ। মা'মারের সূত্রে কাতাদা বলেছেন: মীযান হলো ইনসাফ। ইবন কাসীরও এই দুজনের নাম নেন, মুজাহিদ ও কাতাদা, অর্থ দেন ইনসাফ ও ন্যায্যতা।"
+          },
+          {
+            "en": "Al-Qurtubi assigns justice to Ibn 'Abbas and most commentators, and explains the name: justice is called a mizan because a scale is the instrument of fairness and justice. Al-Baghawi gives the same explanation, with equal treatment in place of justice, from Qatada, Mujahid and Muqatil, and adds from Ibn 'Abbas: Allah commanded full measure and forbade short-changing. Al-Muyassar keeps it brief: the mizan is justice, so that people are judged with fairness. Ma'arif al-Qur'an gives the word's literal sense, a weighing balance, and reports Ibn 'Abbas as taking it to mean equity and justice.",
+            "bn": "কুরতুবী ইনসাফের অর্থটি ইবন আব্বাস (রাঃ) ও অধিকাংশ তাফসীরকারের বলে উল্লেখ করেন, আর নামের কারণও বলেন: ইনসাফকে মীযান বলা হয়, কারণ দাঁড়িপাল্লা হলো ন্যায্যতা ও ইনসাফের যন্ত্র। বাগাভী কাতাদা, মুজাহিদ ও মুকাতিল থেকে একই ব্যাখ্যা আনেন, শুধু ইনসাফের জায়গায় বলেন সমান আচরণ। সঙ্গে ইবন আব্বাস (রাঃ) থেকে যোগ করেন: আল্লাহ পুরো মাপে দেওয়ার হুকুম দিয়েছেন, কম দেওয়া নিষেধ করেছেন। মুয়াসসার সংক্ষেপে বলে: মীযান হলো ইনসাফ, যেন মানুষের বিচার ন্যায্যভাবে হয়। মাআরিফুল কুরআন শব্দটির আক্ষরিক অর্থ জানায়, ওজনের পাল্লা, আর বলে ইবন আব্বাস (রাঃ) এর অর্থ ধরেছেন ন্যায্যতা ও ইনসাফ।"
+          },
+          {
+            "en": "Ibn Kathir then sets two other verses beside this verse. 57:25 says Allah sent His messengers with clear proofs and sent down with them the Book and the Balance so that people would uphold justice. 55:7 to 55:9 say He raised the heaven and set the Balance, so that people would not transgress in the balance, but keep the weight with equity and not make the balance fall short. Al-Qurtubi cites 57:25 as well. There, as here, the Book and the Balance arrive together.",
+            "bn": "এরপর ইবন কাসীর এ আয়াতের পাশে আরও দুটি আয়াত রাখেন। ৫৭:২৫ বলে, আল্লাহ তাঁর রাসূলদের স্পষ্ট প্রমাণসহ পাঠিয়েছেন, আর তাঁদের সঙ্গে নাযিল করেছেন কিতাব ও মীযান, যেন মানুষ ইনসাফের উপর দাঁড়িয়ে থাকে। ৫৫:৭ থেকে ৫৫:৯ বলে, তিনি আকাশকে উঁচু করেছেন আর পাল্লা স্থাপন করেছেন, যেন মানুষ মাপে সীমা না ছাড়ায়, বরং ন্যায্যভাবে ওজন ঠিক রাখে আর পাল্লায় কম না দেয়। কুরতুবীও ৫৭:২৫ উদ্ধৃত করেন। সেখানেও, এখানকার মতোই, কিতাব আর মীযান একসঙ্গে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recompense, Scale, or Messenger",
+          "bn": "প্রতিদান, পাল্লা, নাকি রাসূল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then records further readings, each introduced with it is said. In one, the mizan is what the Books set out that a person must act on; Qatada is quoted beside it, justice in what Allah commanded and forbade, and al-Qurtubi calls these sayings close in meaning. In another, the mizan is the recompense: reward for obedience and punishment for disobedience. In a third, backed with 57:25, it is the actual scale people weigh with, sent down from the sky and taught to His servants so that there be no wronging and short-changing among them.",
+            "bn": "এরপর কুরতুবী আরও কয়েকটি মত উল্লেখ করেন, প্রতিটির শুরুতে 'বলা হয়েছে'। একটি মতে মীযান হলো কিতাবগুলোতে বর্ণিত সেই বিষয়, যার উপর আমল করা মানুষের জন্য জরুরি। এর পাশে কাতাদার কথা: আল্লাহ যা আদেশ করেছেন আর যা নিষেধ করেছেন, তাতে ইনসাফ। কুরতুবী বলেন, এ কথাগুলোর অর্থ কাছাকাছি। আরেক মতে মীযান হলো প্রতিদান: আনুগত্যের জন্য পুরস্কার, নাফরমানির জন্য শাস্তি। তৃতীয় এক মতে, যার সমর্থনে তিনি ৫৭:২৫ আনেন, এটা আসল দাঁড়িপাল্লা, যা দিয়ে মানুষ ওজন করে। আল্লাহ তা আকাশ থেকে নামিয়েছেন আর বান্দাদের এর ব্যবহার শিখিয়েছেন, যেন তাদের মাঝে জুলুম আর কম দেওয়ার কারবার না থাকে।"
+          },
+          {
+            "en": "For that reading he quotes Mujahid: it is what people weigh with. Sending it down, he explains, means Allah inspiring His creation to know it and act by it. His last reading is that the mizan is Muhammad ﷺ, judging among you by Allah's Book. So Mujahid appears on two sides: at-Tabari gives him, with a chain, as saying justice; al-Qurtubi, as saying the scale itself; Ma'arif al-Qur'an, as saying full payment of everyone's rights and doing justice. The sources leave these readings side by side, and so does this article.",
+            "bn": "এ মতের পক্ষে তিনি মুজাহিদের কথা আনেন: এটা সেই জিনিস, যা দিয়ে মানুষ ওজন করে। নাযিল করার অর্থ, তাঁর ব্যাখ্যায়, আল্লাহ সৃষ্টির অন্তরে ঢেলে দিয়েছেন যেন তারা এটা চেনে আর এ অনুযায়ী কাজ করে। তাঁর উল্লেখ করা শেষ মত হলো, মীযান মানে মুহাম্মাদ ﷺ, যিনি আল্লাহর কিতাব দিয়ে তোমাদের মাঝে ফয়সালা করেন। ফলে মুজাহিদের নাম দুই দিকেই পাওয়া যায়। তাবারী সনদসহ তাঁর কথা আনেন: ইনসাফ। কুরতুবীর বর্ণনায় তিনি বলেন: স্বয়ং দাঁড়িপাল্লা। মাআরিফুল কুরআনে তাঁর ব্যাখ্যা: প্রত্যেককে তার হক পুরোপুরি দেওয়া আর ইনসাফ করা। সংগৃহীত তাফসীরগুলো মতগুলোকে পাশাপাশিই রেখে দেয়, এই লেখাও তাই করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighing What Seems Unclear",
+          "bn": "অস্পষ্ট বিষয় মাপার পাল্লা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the mizan most widely. It is justice, he says, and also judging by sound analogy and weighty reason. Every rational proof falls inside it: the signs in the horizons and in the self, the considerations the Shari'a weighs, the fit between rulings and their causes, the rulings and their wisdoms. All of this belongs to the mizan that Allah sent down and set among His servants, so that they weigh with it whatever seems unclear, and recognise the truth of what He told them and what His messengers told them.",
+            "bn": "মীযানকে সবচেয়ে বিস্তৃত অর্থে পড়েন সা'দী। তাঁর মতে এটা ইনসাফ, আবার সঠিক কিয়াস আর ভারী যুক্তি দিয়ে বিচার করাও। বুদ্ধি দিয়ে বোঝা যায় এমন প্রতিটি দলিল এর ভেতরে পড়ে: দিগন্তে ছড়ানো নিদর্শন, মানুষের নিজের ভেতরের নিদর্শন, শরীয়ত যেসব দিক বিবেচনায় রাখে, বিধান আর তার কারণের মধ্যকার মিল, বিধান আর তার হিকমত। এর সবই সেই মীযানের অংশ, যা আল্লাহ নাযিল করেছেন আর বান্দাদের মাঝে স্থাপন করেছেন। উদ্দেশ্য, যা কিছু অস্পষ্ট লাগে তা যেন তারা এ দিয়ে মেপে নেয়, আর আল্লাহ ও তাঁর রাসূলগণ যা জানিয়েছেন তার সত্যতা যেন চিনে নিতে পারে।"
+          },
+          {
+            "en": "Then comes a hard line. Whatever falls outside the Book and the Mizan yet is called a proof, a demonstration or an evidence is, in his words, false and self-contradicting, its roots corrupt and its structure fallen. That is clear, he says, to whoever has tested questions and their sources and can tell weightier proofs from weaker ones, and a proof from a mere doubt. As for whoever is taken in by ornate wording and gilded phrases, whose insight never reached the intended meaning, he is not of this field, and his agreement and disagreement count the same.",
+            "bn": "এরপর তিনি একটি কঠিন কথা বলেন। কিতাব আর মীযানের বাইরে যা কিছুকে দলিল, প্রমাণ বা যুক্তি বলে চালানো হয়, তাঁর ভাষায় তা বাতিল ও স্ববিরোধী। এর শিকড় পচে গেছে, কাঠামো ভেঙে পড়েছে। তিনি বলেন, এটা সে-ই বোঝে, যে প্রশ্নগুলো আর সেগুলোর উৎস যাচাই করে দেখেছে, ভারী দলিল আর হালকা দলিলের পার্থক্য বোঝে, দলিল আর নিছক সংশয়ের তফাত ধরতে পারে। আর যে চাকচিক্যময় শব্দ আর রং চড়ানো বাক্যে ভুলে যায়, যার অন্তর্দৃষ্টি আসল অর্থ পর্যন্ত পৌঁছায় না, সে এ ময়দানের লোক নয়। সে একমত হোক বা দ্বিমত করুক, দুটোই সমান।"
+          },
+          {
+            "en": "As-Sa'di names nobody in this passage, and this article aims his words at no school or group. Read as he frames them, they turn back on the reader: am I weighing a claim, or being carried along by how it sounds? Ma'arif al-Qur'an offers a different pairing of the verse's words. Truth, it says, points to Allah's rights over His servants, and the Balance to the rights human beings hold over each other. On that reading the verse covers both kinds of debt in a single breath.",
+            "bn": "এ অংশে সা'দী কারও নাম নেননি, আর এই লেখাও তাঁর কথা কোনো মতবাদ বা দলের দিকে তাক করে না। তিনি যেভাবে বলেছেন সেভাবে পড়লে কথাগুলো পাঠকের দিকেই ফিরে আসে: আমি কি দাবিটা মেপে দেখছি, নাকি শুনতে ভালো লাগছে বলে ভেসে যাচ্ছি? মাআরিফুল কুরআন আয়াতের শব্দগুলোকে অন্যভাবে জোড়া বাঁধে। তার মতে সত্য শব্দটি বান্দার উপর আল্লাহর হকের দিকে ইঙ্গিত করে, আর মীযান ইঙ্গিত করে মানুষের উপর মানুষের হকের দিকে। এভাবে পড়লে এক আয়াতেই দুই ধরনের দেনার কথা এসে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near, While You Do Not Know",
+          "bn": "কাছেই, অথচ তুমি জানো না"
+        },
+        "p": [
+          {
+            "en": "Wa ma yudrika: at-Tabari renders it as and what thing lets you know and informs you; perhaps the Hour, in which the Resurrection is established, is near. Al-Muyassar says the same in nearly the same words. Al-Qurtubi puts the point bluntly: He did not tell him of it. As-Sa'di draws the consequence: its time is not known, nor when it will be established, so it is expected at every moment and its falling is feared.",
+            "bn": "ওয়া মা ইউদরীকা: তাবারীর ভাষ্যে এর অর্থ, কোন জিনিস তোমাকে জানাবে, তোমাকে অবগত করবে? হয়তো সেই সময়, যখন কিয়ামত কায়েম হবে, কাছেই। মুয়াসসার প্রায় একই শব্দে একই কথা বলে। কুরতুবী কথাটা সরাসরি বলেন: আল্লাহ তাঁকে এর খবর দেননি। সা'দী এর ফলটা বলে দেন: এর সময় জানা নেই, কখন কায়েম হবে তাও জানা নেই। তাই প্রতিটি মুহূর্তেই এর আগমনের আশঙ্কা থাকে, এর আঘাতকে ভয় করতে হয়।"
+          },
+          {
+            "en": "Al-Qurtubi also explains why the Hour follows the Balance. The phrase urges the listener to act by the Book, by justice and by fair dealing, and to act by the revealed laws, before the Day comes suddenly on which there is reckoning and the weighing of deeds, when full measure is paid to whoever gave full measure and short measure to whoever gave short. Then he glosses the closing words: near to you, while you do not know. His bridge runs from the mizan sent down now to the weighing of deeds on that Day.",
+            "bn": "মীযানের পরেই কেন কিয়ামতের কথা, কুরতুবী তারও ব্যাখ্যা দেন। এ কথা শ্রোতাকে তাগিদ দেয় কিতাব অনুযায়ী, ইনসাফ আর সমতা অনুযায়ী আমল করতে, শরীয়তের বিধান মেনে চলতে, সেই দিন হঠাৎ এসে পড়ার আগেই, যেদিন হিসাব হবে আর আমল ওজন করা হবে। সেদিন যে পুরো মেপে দিয়েছে তাকে পুরো দেওয়া হবে, আর যে কম দিয়েছে তাকে কম। তারপর তিনি শেষ শব্দগুলোর ব্যাখ্যা দেন: তোমার কাছেই, অথচ তুমি জানো না। তাঁর এই সেতু এখন নাযিল হওয়া মীযান থেকে সেদিনের আমল ওজন পর্যন্ত বিস্তৃত।"
+          },
+          {
+            "en": "As-Sa'di says the words were spoken to frighten those who hasten the Hour and deny it, the people 42:18 goes on to describe. Ibn Kathir finds three things in the phrase: encouragement towards the Hour, a warning of it, and a loosening of the world's hold; the abridged English has advice to think little of this world. None of the commentators offers a time, and the verse gives none. Their emphasis falls on the listener instead.",
+            "bn": "সা'দী বলেন, এ কথা বলা হয়েছে তাদের ভয় দেখাতে, যারা কিয়ামতকে তাড়াতাড়ি ডেকে আনতে চায় আর একে অস্বীকার করে। ৪২:১৮ পরে এদের কথাই বলে। ইবন কাসীর এ বাক্যে তিনটি জিনিস দেখেন: কিয়ামতের দিকে আগ্রহ জাগানো, এ নিয়ে সতর্ক করা, আর দুনিয়ার প্রতি টান কমানো। সংক্ষিপ্ত ইংরেজি সংস্করণে শেষটি হলো দুনিয়াকে তুচ্ছ ভাবার উপদেশ। কোনো তাফসীরকার কোনো সময় বলেননি, আয়াতও বলেনি। তাঁদের মনোযোগ বরং শ্রোতার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qarib, Not Qariba",
+          "bn": "কারীবা নয়, কারীব"
+        },
+        "p": [
+          {
+            "en": "A small grammatical question sits in the last word. As-sa'a, the Hour, is feminine, yet the word describing it is qarib, masculine, not qariba. Al-Qurtubi gives az-Zajjaj's answer: its feminine is not a real one, because the Hour is like the word time. So the sense is: perhaps the raising, or perhaps the coming of the Hour, is near. Al-Baghawi says much the same in fewer words: its feminine is not real, and the figure behind it is the time. He also quotes al-Kisa'i as saying: its coming is near.",
+            "bn": "শেষ শব্দে একটি ছোট ব্যাকরণগত প্রশ্ন আছে। আস-সাআ, অর্থাৎ কিয়ামতের ক্ষণ, শব্দটি স্ত্রীলিঙ্গ। অথচ তার বিশেষণ কারীব, পুংলিঙ্গ, কারীবা নয়। কুরতুবী যাজ্জাজের জবাব উদ্ধৃত করেন: এর স্ত্রীলিঙ্গ আসল নয়, কারণ সাআ শব্দটি সময় অর্থের শব্দের মতো। তাই অর্থ দাঁড়ায়: হয়তো পুনরুত্থান, কিংবা কিয়ামতের আগমন, কাছেই। বাগাভী আরও কম কথায় প্রায় একই কথা বলেন: এর স্ত্রীলিঙ্গ আসল নয়, আর এর পেছনের রূপকটি হলো সময়। তিনি কিসাঈর কথাও আনেন: এর আগমন কাছে।"
+          },
+          {
+            "en": "Al-Qurtubi reports al-Kisa'i differently: qarib is a description used for masculine, feminine and plural alike, with one meaning and one form. His evidence is 7:56, inna rahmata llahi qaribun mina l-muhsinin, the mercy of Allah is near to those who do good, where rahma is feminine and the word is still qarib, and a line of poetry in which a group says of itself, we were qarib. The point is small, but the commentators weigh even a letter left off.",
+            "bn": "কুরতুবী কিসাঈর মত অন্যভাবে উল্লেখ করেন: কারীব এমন বিশেষণ, যা পুংলিঙ্গ, স্ত্রীলিঙ্গ আর বহুবচন সবার জন্য একই অর্থে, একই রূপে ব্যবহৃত হয়। প্রমাণ হিসেবে তিনি আনেন ৭:৫৬, ইন্না রাহমাতাল্লাহি কারীবুম মিনাল মুহসিনীন: আল্লাহর রহমত সৎকর্মশীলদের কাছেই। সেখানে রাহমা শব্দটি স্ত্রীলিঙ্গ, তবু বিশেষণ কারীব। আরও আনেন একটি কবিতার চরণ, যেখানে একদল লোক নিজেদের সম্পর্কে বলে, আমরা ছিলাম কারীব। বিষয়টা ছোট, কিন্তু তাফসীরকারেরা বাদ পড়া একটি বর্ণকেও মেপে দেখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked When, Answered How",
+          "bn": "প্রশ্ন কবে, উত্তর প্রস্তুতি"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi records from Muqatil, with no chain, that the Prophet ﷺ mentioned the Hour while some mushrikun were with him; they asked in denial when it would be, and Allah sent down this verse. It appears in none of the other commentaries fetched for this verse, so it stays a report Muqatil gives, not an established occasion of revelation. The people in it, like the hasteners of 42:18, are described as the text describes them, and that description licenses nothing against any living person or community.",
+            "bn": "বাগাভী মুকাতিলের বরাতে, কোনো সনদ ছাড়া, উল্লেখ করেন: নবী ﷺ কিয়ামতের কথা বলছিলেন, তখন তাঁর কাছে কয়েকজন মুশরিক ছিল। তারা অস্বীকারের সুরে জিজ্ঞেস করল, কিয়ামত কবে হবে? তখন আল্লাহ এ আয়াত নাযিল করেন। এ আয়াতের জন্য সংগৃহীত অন্য কোনো তাফসীরে এ বর্ণনা নেই। তাই এটা মুকাতিলের দেওয়া একটি বর্ণনা হিসেবেই থাকে, প্রতিষ্ঠিত শানে নুযূল হিসেবে নয়। এতে যাদের কথা এসেছে, তারা আর ৪২:১৮-এর তাড়াহুড়াকারীরা, বর্ণনায় যেমন আছে, তেমনভাবেই উল্লেখিত। এ বর্ণনা জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না।"
+          },
+          {
+            "en": "Ibn Kathir, in his grouped commentary on 42:16 to 42:18, comments on the believers knowing the Hour is true and adds that many chains, reaching mutawatir, report a man asking the Messenger ﷺ when it would come. Al-Bukhari 6171 has, in the Dar-us-Salam English: \"Narrated Anas bin Malik: A man asked the Prophet (ﷺ) \"When will the Hour be established O Allah's Messenger (ﷺ)?\" The Prophet (ﷺ) said, \"What have you prepared for it?\" The man said, \"I haven't prepared for it much of prayers or fast or alms, but I love Allah and His Apostle.\" The Prophet (ﷺ) said, \"You will be with those whom you love.\"\"",
+            "bn": "ইবন কাসীর ৪২:১৬ থেকে ৪২:১৮ পর্যন্ত আয়াতগুলোর সম্মিলিত তাফসীরে, মুমিনরা কিয়ামতকে সত্য বলে জানে, এ কথার পাশে উল্লেখ করেন: বহু সনদে, মুতাওয়াতিরের স্তরে পৌঁছে বর্ণিত হয়েছে যে, এক ব্যক্তি রাসূল ﷺ-কে জিজ্ঞেস করেছিল কিয়ামত কবে আসবে। বুখারীর ৬১৭১ নম্বর বর্ণনায় আছে: আনাস ইবন মালিক (রাঃ) বলেন, এক ব্যক্তি নবী ﷺ-কে জিজ্ঞেস করল: হে আল্লাহর রাসূল, কিয়ামত কবে কায়েম হবে? নবী ﷺ বললেন: তুমি এর জন্য কী প্রস্তুতি নিয়েছ? লোকটি বলল: এর জন্য বেশি নামায, রোযা বা সাদাকা জোগাড় করিনি, তবে আমি আল্লাহ ও তাঁর রাসূলকে ভালোবাসি। নবী ﷺ বললেন: তুমি যাকে ভালোবাসো, তার সঙ্গেই থাকবে (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Al-Bukhari placed it in his Sahih, and that is the grading. Ibn Kathir draws the lesson in his own words: the point is that the Prophet ﷺ did not answer the question about when the Hour would happen, but commanded the man to prepare for it. He adds the shorter saying, \"A man will be with those whom he loves,\" and calls it mutawatir beyond doubt; al-Bukhari 6168 has it as \"Everyone will be with those whom he loves.\" The report concerns the Hour in general and is not tied to this verse's revelation. 42:20, on the two harvests, carries the thread on.",
+            "bn": "বুখারী এটিকে তাঁর সহীহ গ্রন্থে রেখেছেন, এটাই এর মান। ইবন কাসীর নিজের ভাষায় শিক্ষাটা বের করেন: মূল কথা হলো, কিয়ামত কবে হবে, নবী ﷺ সে প্রশ্নের জবাব দেননি, বরং লোকটিকে এর জন্য প্রস্তুত হতে বলেছেন। তিনি ছোট আরেকটি বাণীও আনেন, মানুষ তার সঙ্গেই থাকবে যাকে সে ভালোবাসে, আর একে নিঃসন্দেহে মুতাওয়াতির বলেন। বুখারীর ৬১৬৮ নম্বরে তা এসেছে এভাবে: প্রত্যেকে তার সঙ্গেই থাকবে, যাকে সে ভালোবাসে (আমাদের অনুবাদ)। বর্ণনাটি সাধারণভাবে কিয়ামত নিয়ে, এ আয়াতের নাযিলের সঙ্গে বাঁধা নয়। দুই ফসলের কথা বলে ৪২:২০ এ সূত্রটিকে সামনে এগিয়ে নেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "42:19": {
     "sections": [
       {
