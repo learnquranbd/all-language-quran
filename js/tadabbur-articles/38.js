@@ -2407,6 +2407,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:45": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Generations, One Command",
+          "bn": "তিন প্রজন্ম, একটি হুকুম"
+        },
+        "p": [
+          {
+            "en": "Wa-dhkur 'ibadana Ibrahima wa-Ishaqa wa-Ya'quba uli l-aydi wa-l-absar: and remember Our servants Ibrahim, Ishaq and Ya'qub, possessors of hands and of sight. In Arabic it is eight words. The story of Ayyub (AS) has just closed at 38:44 with the praise ni'ma l-'abd, an excellent servant, and the surah now turns from one servant to three. The same command, wa-dhkur, opened that story at 38:41, where Ayyub is called 'abdana, Our servant. Here the word is plural, at least in the reading most people know; a second reading is weighed below.",
+            "bn": "ওয়াযকুর ইবাদানা ইবরাহীমা ওয়া ইসহাকা ওয়া ইয়াকুবা উলিল আইদী ওয়াল আবসার: আর স্মরণ করো আমার বান্দা ইবরাহীম, ইসহাক ও ইয়াকুবকে, যাঁরা ছিলেন হাত ও দৃষ্টির অধিকারী। আরবিতে আয়াতটি আটটি শব্দের। এর ঠিক আগে ৩৮:৪৪ আয়াতে আইয়ুব (আঃ)-এর কাহিনি শেষ হয়েছে নি'মাল আবদ, কত উত্তম বান্দা, এই প্রশংসা দিয়ে। এবার সূরা একজন বান্দা থেকে তিনজনের দিকে ফেরে। ওয়াযকুর, স্মরণ করো, এই একই হুকুম দিয়ে ৩৮:৪১ আয়াতে সে কাহিনি শুরু হয়েছিল, আর সেখানে আইয়ুবকে বলা হয়েছে আবদানা, আমার বান্দা। এখানে শব্দটি বহুবচন, অন্তত বেশির ভাগ মানুষ যে পাঠ চেনে তাতে। আরেকটি পাঠও আছে, সেটা নিচে আলোচনা করা হবে।"
+          },
+          {
+            "en": "Who is told to remember? The Muyassar answers: you, O Messenger; remember Our servants and Our prophets. Ibn Kathir opens by saying that Allah is telling of the virtues of His servants the messengers and of His prophets who worship Him. As-Sa'di spells out the line of descent: Ibrahim the Khalil, his son Ishaq, and his son's son Ya'qub. He describes them as servants who made their worship sincerely Allah's, to be given a fine remembrance. So the verse holds three generations of one house, father, son and grandson, under a single description.",
+            "bn": "স্মরণ করতে বলা হচ্ছে কাকে? মুয়াসসারের জবাব: হে রাসূল, আপনাকে; আমার বান্দা ও নবীদের স্মরণ করুন। ইবন কাসীর শুরুতেই বলেন, আল্লাহ এখানে তাঁর রাসূল বান্দাদের আর ইবাদতগুজার নবীদের মর্যাদার খবর দিচ্ছেন। সাদী বংশধারাটা খুলে বলেন: খলীল ইবরাহীম, তাঁর পুত্র ইসহাক, আর পুত্রের পুত্র ইয়াকুব। তাঁর বর্ণনায় এঁরা সেই বান্দা, যাঁরা ইবাদত খাঁটিভাবে আল্লাহর জন্য করেছিলেন, তাই তাঁদের সুন্দরভাবে স্মরণ করার কথা। ফলে আয়াতটি একই পরিবারের তিনটি প্রজন্মকে, বাবা, ছেলে আর নাতিকে, এক বর্ণনার নিচে জড়ো করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Abdana or 'Ibadana",
+          "bn": "আবদানা, নাকি ইবাদানা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records a difference over how this word is read. The readers of the great cities generally read 'ibadana, Our servants, in the plural. Ibn Kathir is the exception: it is reported of him that he read 'abdana, Our servant, in the singular. This is the Qur'an reader of that name, whose reading at-Tabari and al-Baghawi report, not the commentator Ibn Kathir quoted elsewhere in this study. At-Tabari explains what the singular does: it seems to direct the sentence toward Ishaq and Ya'qub being Ibrahim's offspring, who are mentioned after him.",
+            "bn": "শব্দটি কীভাবে পড়া হবে, তা নিয়ে মতভেদের কথা তাবারী লিখে রেখেছেন। বড় বড় শহরের কারীরা সাধারণত পড়েছেন ইবাদানা, আমার বান্দারা, বহুবচনে। ব্যতিক্রম ইবন কাসীর। তাঁর সম্পর্কে বর্ণিত আছে যে তিনি পড়তেন আবদানা, আমার বান্দা, একবচনে। ইনি সেই নামের কারী, তাবারী ও বাগাভী যাঁর পাঠ উল্লেখ করেছেন। এই আলোচনায় অন্যত্র যে মুফাসসির ইবন কাসীরের কথা আসে, তিনি নন। একবচন পাঠে কী দাঁড়ায়, তাবারী তা বুঝিয়ে দেন: কথাটা যেন এদিকে ইঙ্গিত করে যে ইসহাক ও ইয়াকুব ইবরাহীমের বংশধর, তাঁর পরে তাঁদের নাম এসেছে।"
+          },
+          {
+            "en": "The singular has an early voice behind it. At-Tabari gives a chain from Ibn 'Uyayna, from 'Amr, from 'Ata', who heard Ibn 'Abbas (RA) recite wa-dhkur 'abdana Ibrahim and then say: He mentioned only Ibrahim, and then his offspring were mentioned after him. Al-Qurtubi gives the reading through the same chain, Ibn 'Uyayna from 'Amr from 'Ata', and says that Ibn 'Abbas read it this way with a sound chain. He adds that it is also the reading of Mujahid, Humayd, Ibn Muhaysin and Ibn Kathir.",
+            "bn": "একবচন পাঠের পেছনে প্রথম যুগের সাক্ষ্য আছে। তাবারী একটি সনদ দেন ইবন উয়াইনা থেকে, তিনি আমর থেকে, তিনি আতা থেকে। আতা শুনেছেন, ইবন আব্বাস (রাঃ) পড়ছেন ওয়াযকুর আবদানা ইবরাহীম, তারপর বলছেন: তিনি শুধু ইবরাহীমের কথা বলেছেন, তারপর তাঁর পরে তাঁর সন্তানদের কথা এসেছে। কুরতুবীও পাঠটি আনেন একই সনদে, ইবন উয়াইনা, আমর ও আতার সূত্রে, আর বলেন, ইবন আব্বাস এভাবে পড়েছেন সহীহ সনদে। তিনি যোগ করেন, এটি মুজাহিদ, হুমাইদ, ইবন মুহাইসিন ও ইবন কাসীরেরও পাঠ।"
+          },
+          {
+            "en": "The plural has the larger body behind it. At-Tabari holds it to be the correct reading, with Ibrahim, Ishaq and Ya'qub standing as a clarification of the servants, a naming of who they are, because the authoritative body of readers agree on it. Al-Qurtubi calls the plural the clearer of the two and says it was the choice of Abu 'Ubayd and Abu Hatim. Al-Baghawi simply sets them side by side: Ibn Kathir read the singular, and the others the plural. Neither reading takes anyone out of the verse; the difference lies in how the names attach to the word before them.",
+            "bn": "বহুবচনের পেছনে আছেন বেশির ভাগ কারী। তাবারী এটাকেই সঠিক পাঠ মনে করেন। এতে ইবরাহীম, ইসহাক ও ইয়াকুব বান্দাদের পরিচয় খুলে বলে, তারা কারা সেটা নাম ধরে জানায়। কারণ হিসেবে তিনি বলেন, নির্ভরযোগ্য কারীরা এ পাঠে একমত। কুরতুবী বহুবচনকে দুটির মধ্যে বেশি স্পষ্ট বলেন, আর জানান এটি আবু উবাইদ ও আবু হাতিমের পছন্দ। বাগাভী শুধু দুটি পাশাপাশি রাখেন: ইবন কাসীর একবচনে পড়েছেন, অন্যরা বহুবচনে। কোনো পাঠই কাউকে আয়াত থেকে বাদ দেয় না। তফাত শুধু এখানে যে নামগুলো আগের শব্দটির সঙ্গে কীভাবে জুড়ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Zayd Alone, or All Three",
+          "bn": "শুধু যায়দ, নাকি তিনজনই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets out the grammar. On the singular reading, Ibrahim is a badal, a noun standing in apposition to 'abdana, and Ishaq and Ya'qub are joined to it by 'and'. On the plural reading, Ibrahim and the names after him all stand in apposition to 'ibadana. He then quotes an-Nahhas, who shows the difference with an ordinary sentence. Say, I saw our companions, Zayd, 'Amr and Khalid, and all three are the companions. Say, I saw our companion Zayd, and 'Amr and Khalid, and Zayd alone is the companion.",
+            "bn": "কুরতুবী ব্যাকরণটা খুলে বলেন। একবচন পাঠে ইবরাহীম হলেন বদল, অর্থাৎ আবদানা শব্দের জায়গায় বসা নাম, আর ইসহাক ও ইয়াকুব 'এবং' দিয়ে তার সঙ্গে যুক্ত। বহুবচন পাঠে ইবরাহীম আর তাঁর পরের সব নামই ইবাদানা শব্দের বদল। এরপর তিনি নাহহাসের কথা উদ্ধৃত করেন, যিনি তফাতটা দেখান রোজকার একটি বাক্য দিয়ে। যদি বলেন, আমি আমাদের সাথীদের দেখলাম, যায়দ, আমর ও খালিদকে, তবে তিনজনই সাথী। আর যদি বলেন, আমি আমাদের সাথী যায়দকে দেখলাম, আর আমর ও খালিদকে, তবে সাথী শুধু যায়দ।"
+          },
+          {
+            "en": "In the second sentence, an-Nahhas explains, 'Amr and Khalid are joined to our companion without being placed inside the companionship, unless some other evidence places them there. Then he adds the point that settles the matter for this verse: it is already known that Ishaq and Ya'qub are included in servanthood. So the singular reading does not deny that the son and the grandson were Allah's servants. It only lets the word 'abdana fall on Ibrahim, with the other two named beside him.",
+            "bn": "নাহহাস বুঝিয়ে দেন, দ্বিতীয় বাক্যে আমর ও খালিদ 'আমাদের সাথী'র সঙ্গে জুড়েছে ঠিকই, কিন্তু সাথী হওয়ার মধ্যে ঢোকেনি, যদি না অন্য কোনো প্রমাণ তাদের সেখানে ঢোকায়। তারপর তিনি এমন কথা যোগ করেন, যা এ আয়াতের প্রশ্নটা মিটিয়ে দেয়: ইসহাক ও ইয়াকুব যে বান্দা হওয়ার মর্যাদায় শামিল, তা আগে থেকেই জানা। তাই একবচন পাঠ এ কথা অস্বীকার করে না যে ছেলে ও নাতি আল্লাহর বান্দা ছিলেন। এ পাঠে শুধু আবদানা শব্দটা পড়ে ইবরাহীমের উপর, আর বাকি দুজনের নাম আসে তাঁর পাশে।"
+          },
+          {
+            "en": "Al-Qurtubi records one further use made of this verse. Those who hold that the son Ibrahim was commanded to sacrifice was Ishaq, not Isma'il, cited it as evidence, and he says that this is the correct view, as he set out in his book al-I'lam bi-mawlid an-nabi. He gives no argument for it here, and this study adds none. Which son it was is a real disagreement among the scholars. It is set out with both sides at 37:102, 37:107 and 37:112, and it is left there unsettled.",
+            "bn": "কুরতুবী এ আয়াতের আরও একটি ব্যবহারের কথা লিখে রাখেন। যাঁরা মনে করেন, ইবরাহীম (আঃ) যে ছেলেকে কুরবানি করার আদেশ পেয়েছিলেন তিনি ইসহাক, ইসমাঈল নন, তাঁরা এ আয়াতকে দলিল হিসেবে পেশ করেছেন। কুরতুবী বলেন, এটাই সঠিক মত, যেমন তিনি তাঁর আল-ই'লাম বি-মাওলিদিন নাবী গ্রন্থে আলোচনা করেছেন। এখানে তিনি এর পক্ষে কোনো যুক্তি দেননি, এই আলোচনাও কোনো যুক্তি যোগ করছে না। ছেলেটি কে ছিলেন, তা নিয়ে আলেমদের মধ্যে সত্যিকারের মতভেদ আছে। দুই পক্ষের কথাসহ বিষয়টি ৩৭:১০২, ৩৭:১০৭ ও ৩৭:১১২ আয়াতের আলোচনায় তুলে ধরা হয়েছে, আর সেখানে প্রশ্নটি খোলাই রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hand That Seizes",
+          "bn": "যে হাতে ধরা হয়"
+        },
+        "p": [
+          {
+            "en": "Uli l-aydi wa-l-absar: literally, owners of hands and of eyes, as Ma'arif al-Qur'an renders the phrase before explaining it. At-Tabari gives his own reading first. By the hands, he says, strength is meant: they were people of strength in worshipping Allah and obeying Him. By the eyes is meant the sight of hearts, that is, minds that see the truth. Then he raises the objection a reader might put to him. Aydi is the plural of yad, a limb of the body, and absar the plural of basar, the eye's sight: what has either to do with strength or with minds?",
+            "bn": "উলিল আইদী ওয়াল আবসার: শব্দে শব্দে, হাত ও চোখের মালিক। মাআরিফুল কুরআন ব্যাখ্যার আগে বাক্যাংশটির এই আক্ষরিক অর্থই দেয়। তাবারী আগে নিজের ব্যাখ্যা বলেন। তাঁর মতে হাত বলে বোঝানো হয়েছে শক্তি: তাঁরা ছিলেন আল্লাহর ইবাদত ও আনুগত্যে শক্তিমান। আর চোখ বলে বোঝানো হয়েছে অন্তরের দৃষ্টি, অর্থাৎ এমন বুদ্ধি যা সত্যকে দেখে। এরপর তিনি একটি আপত্তি তোলেন, যা পাঠকের মনে আসতে পারে। আইদী তো ইয়াদের বহুবচন, আর ইয়াদ শরীরের একটা অঙ্গ। আবসারও বাসারের বহুবচন, মানে চোখের দেখা। তাহলে শক্তি বা বুদ্ধির সঙ্গে এদের সম্পর্ক কী?"
+          },
+          {
+            "en": "His answer is that the phrase is a figure. With the hand comes seizing, al-batsh, and by seizing the strength of a strong man is known, so a strong man is called dhu yad, one who has a hand. As for basar, what is meant is the sight of the heart, by which knowledge of things is reached; so a man who knows a thing well is called basir bihi, one who sees it. In this reading the hands are where a servant's strength shows itself, and the eyes stand for the understanding that guides it.",
+            "bn": "তাঁর জবাব, এটা উপমা। হাত দিয়েই মানুষ জোরে আঁকড়ে ধরে, আরবিতে আল-বাতশ। আর এই আঁকড়ে ধরা দিয়েই শক্তিমানের শক্তি চেনা যায়। তাই শক্তিমানকে বলা হয় যু ইয়াদ, অর্থাৎ হাত আছে এমন একজন। আর বাসার বলে বোঝানো হয়েছে অন্তরের দৃষ্টি, যা দিয়ে জিনিসপত্রের জ্ঞান অর্জিত হয়। সেজন্য কোনো বিষয় ভালো জানে এমন লোককে বলা হয় বাসীরুন বিহি, সে বিষয়টা দেখতে পায়। এই ব্যাখ্যায় হাত সেই জায়গা যেখানে বান্দার শক্তি প্রকাশ পায়, আর চোখ সেই বোঝাপড়া, যা শক্তিকে পথ দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength in Allah's Affair",
+          "bn": "আল্লাহর কাজে শক্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then names the early voices who read it as he did. Through 'Ali ibn Abi Talha, Ibn 'Abbas says the aydi are strength and worship, and the absar understanding in the religion. Through a second chain, from Muhammad ibn Sa'd and his forebears, Ibn 'Abbas says they were favoured with strength and worship. Mansur says simply: strength. Mujahid, by several chains, says strength in Allah's affair, or strength in obeying Allah; for the absar he says minds, or sight in the truth. Ibn Kathir carries the 'Ali ibn Abi Talha report in a shorter form: strength, and understanding in the religion.",
+            "bn": "এরপর তাবারী প্রথম যুগের সেই কণ্ঠগুলোর নাম বলেন, যাঁরা তাঁর মতোই বুঝেছেন। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, আইদী মানে শক্তি ও ইবাদত, আর আবসার মানে দ্বীনের গভীর বুঝ। মুহাম্মাদ ইবন সা'দ ও তাঁর পূর্বপুরুষদের আরেক সনদে ইবন আব্বাস বলেন, শক্তি ও ইবাদত দিয়ে তাঁদের শ্রেষ্ঠত্ব দেওয়া হয়েছিল। মানসূর সংক্ষেপে বলেন: শক্তি। মুজাহিদ কয়েকটি সনদে বলেন, আল্লাহর কাজে শক্তি, কিংবা আল্লাহর আনুগত্যে শক্তি। আবসারের অর্থ তিনি বলেন বুদ্ধি, কিংবা সত্যের ব্যাপারে দৃষ্টি। ইবন কাসীর আলী ইবন আবী তালহার বর্ণনাটি আনেন একটু ছোট আকারে: শক্তি, আর দ্বীনের বুঝ।"
+          },
+          {
+            "en": "Qatada, in both at-Tabari and Ibn Kathir, says they were given strength in worship and insight in the religion; al-Baghawi gives the same words from Qatada and Mujahid together. As-Suddi says the hands are strength in obeying Allah, and the eyes are sight with their minds in their religion. Al-Baghawi has Ibn 'Abbas say strength in obedience to Allah, and sight in knowing Allah, that is, insight in the religion. The Muyassar gathers all of this into one line: they were people of strength in obedience to Allah and of insight in His religion.",
+            "bn": "কাতাদা, তাবারী ও ইবন কাসীর দুজনের কাছেই, বলেন: তাঁদের দেওয়া হয়েছিল ইবাদতে শক্তি আর দ্বীনে অন্তর্দৃষ্টি। বাগাভী একই কথা কাতাদা ও মুজাহিদ দুজনের নামে একসাথে আনেন। সুদ্দী বলেন, হাত মানে আল্লাহর আনুগত্যে শক্তি, আর চোখ মানে নিজেদের দ্বীনের ব্যাপারে বুদ্ধি দিয়ে দেখা। বাগাভীর বর্ণনায় ইবন আব্বাস বলেন, আল্লাহর আনুগত্যে শক্তি, আর আল্লাহকে চেনার ব্যাপারে দৃষ্টি, অর্থাৎ দ্বীনের অন্তর্দৃষ্টি। মুয়াসসার সবটা এক লাইনে গুছিয়ে দেয়: তাঁরা ছিলেন আল্লাহর আনুগত্যে শক্তিমান, আর তাঁর দ্বীনের ব্যাপারে অন্তর্দৃষ্টির অধিকারী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hands as Favours Received",
+          "bn": "হাত মানে পাওয়া অনুগ্রহ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi quotes an-Nahhas on how far the two words are agreed. On the absar there is agreement: they mean insight in the religion and in knowledge. On the aydi there is disagreement. The people of tafsir, an-Nahhas says, take them as strength in the religion. A group takes aydi as the plural of yad in its other sense, a favour: so these are people of favours, those on whom Allah bestowed His favour. A further view, introduced with it is said, makes them people of favours and of doing good, because they did good and sent good ahead.",
+            "bn": "দুটি শব্দের অর্থে কতটা মিল, সে বিষয়ে কুরতুবী নাহহাসের কথা উদ্ধৃত করেন। আবসার নিয়ে সবাই একমত: এর মানে দ্বীন ও জ্ঞানের ব্যাপারে অন্তর্দৃষ্টি। আইদী নিয়ে মতভেদ আছে। নাহহাস বলেন, তাফসীরবিদরা এর অর্থ করেন দ্বীনের ব্যাপারে শক্তি। একদল আইদীকে ধরেন ইয়াদের অন্য অর্থের বহুবচন হিসেবে, আর সে অর্থ হলো অনুগ্রহ। তাহলে তাঁরা অনুগ্রহপ্রাপ্ত মানুষ, আল্লাহ যাঁদের উপর অনুগ্রহ করেছেন। 'বলা হয়' দিয়ে আনা আরেকটি মতে তাঁরা অনুগ্রহ ও সৎকর্মের মানুষ, কারণ তাঁরা ভালো কাজ করেছেন আর কল্যাণ আগেই পাঠিয়ে রেখেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi's text closes that last view with the words: this is at-Tabari's choice. The at-Tabari text read for this verse puts it differently. It leads with strength as the meaning, and only afterwards adds, as something that may be meant, that the phrase could mean owners of hands with Allah through righteous deeds. Allah made the good deeds they did in this world hands for them with Him, likening them to the favour one man holds with another. Both books are reported here as they read, and at-Tabari's own order puts strength first.",
+            "bn": "কুরতুবীর লেখায় শেষ মতটির পরে আছে: এটাই তাবারীর পছন্দ। অথচ এ আয়াতের জন্য পড়া তাবারীর লেখায় কথাটা অন্যভাবে আছে। তিনি শুরুতেই অর্থ বলেন শক্তি। তারপর 'হতে পারে' বলে আরেকটি সম্ভাবনা যোগ করেন: আল্লাহর কাছে সৎকর্মের মাধ্যমে হাতের মালিক। দুনিয়াতে তাঁরা যে নেক আমল করেছেন, আল্লাহ সেগুলোকে তাঁর কাছে তাঁদের জন্য হাত বানিয়ে দিয়েছেন। একজন মানুষের কাছে অন্য মানুষের যে অনুগ্রহ জমা থাকে, আমলকে তিনি তার সঙ্গে তুলনা করেছেন। এখানে দুটি বইয়ের কথাই যেমন আছে তেমন তুলে ধরা হলো। আর তাবারীর নিজের ক্রমে শক্তিই আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Ayd, With the Ya' Dropped",
+          "bn": "ইয়া ছাড়া উলিল আইদ"
+        },
+        "p": [
+          {
+            "en": "Some read the word without its final ya'. At-Tabari says it is mentioned of 'Abdullah that he read uli l-ayd. That, he says, may come from ta'yid, strengthening, or it may be the same word aydi with the ya' dropped, as in yawma yunadi l-munad at 50:41, where al-munadi loses its final ya'. Al-Qurtubi names al-A'mash, 'Abd al-Warith, al-Hasan and 'Isa ath-Thaqafi as reading uli l-ayd without the ya', both when joining and when pausing, with the meaning: owners of strength in obedience to Allah.",
+            "bn": "কেউ কেউ শব্দটি শেষের ইয়া ছাড়া পড়েছেন। তাবারী বলেন, আবদুল্লাহ সম্পর্কে উল্লেখ আছে যে তিনি পড়তেন উলিল আইদ। তাবারীর মতে এটা তা'য়ীদ, অর্থাৎ শক্তি জোগানো থেকে আসতে পারে। আবার হতে পারে শব্দটা আইদীই, শুধু ইয়াটি ফেলে দেওয়া হয়েছে। যেমন ৫০:৪১ আয়াতে ইয়াওমা ইউনাদিল মুনাদ, সেখানে আল-মুনাদী শব্দের শেষের ইয়া পড়ে গেছে। কুরতুবী জানান, আ'মাশ, আবদুল ওয়ারিস, হাসান ও ঈসা আস-সাকাফী উলিল আইদ পড়েছেন ইয়া ছাড়া, মিলিয়ে পড়ার সময়ও, থামার সময়ও। তাঁদের পাঠে অর্থ: আল্লাহর আনুগত্যে শক্তির অধিকারী।"
+          },
+          {
+            "en": "He adds that it may also carry the same meaning as the majority's reading, the ya' dropped only to lighten the word. Either way the sense of strength survives. The form is not new to this surah: at 38:17 Dawud (AS) is called dha l-ayd, in the same shape. The commentaries read for this verse do not link the two, so the match is only noted here as wording. What all these readings share is plain: whether the word means hands or strength, the praise is for power put to work for Allah.",
+            "bn": "কুরতুবী যোগ করেন, এর অর্থ বেশির ভাগ কারীর পাঠের মতোও হতে পারে, শব্দটা হালকা করতে শুধু ইয়া বাদ পড়েছে। যেভাবেই পড়া হোক, শক্তির অর্থটা থেকে যায়। এই রূপটি সূরায় নতুনও নয়। ৩৮:১৭ আয়াতে দাউদ (আঃ)-কে বলা হয়েছে যাল আইদ, ঠিক এই আকারেই। তবে এ আয়াতের জন্য পড়া তাফসীরগুলো দুটিকে মেলায়নি, তাই মিলটা এখানে শুধু শব্দের মিল হিসেবেই উল্লেখ করা হলো। সব পাঠের অভিন্ন কথাটা পরিষ্কার: শব্দের অর্থ হাতই হোক বা শক্তি, প্রশংসাটা আল্লাহর কাজে লাগানো সামর্থ্যের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Limbs Spent in Obedience",
+          "bn": "আনুগত্যে খরচ হওয়া অঙ্গ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads four things into the two words: righteous deeds, beneficial knowledge, strength in worship and penetrating insight. As-Sa'di folds them into two: Allah described them with beneficial knowledge and much righteous deed. The pairing runs through every reading above, with the hands standing for deeds and the strength to do them, and the eyes for knowledge and the insight to use it. Ma'arif al-Qur'an says that they devoted their physical and their intellectual energies to remaining obedient to Allah.",
+            "bn": "ইবন কাসীর দুটি শব্দের ভেতরে চারটি জিনিস পড়েন: নেক আমল, উপকারী জ্ঞান, ইবাদতে শক্তি আর তীক্ষ্ণ অন্তর্দৃষ্টি। সাদী সেগুলোকে দুটিতে গুটিয়ে আনেন: আল্লাহ তাঁদের গুণ বর্ণনা করেছেন উপকারী জ্ঞান আর প্রচুর নেক আমল দিয়ে। উপরের সব ব্যাখ্যাতেই এই জোড়টা আছে। হাত মানে আমল আর তা করার শক্তি, চোখ মানে জ্ঞান আর তা কাজে লাগানোর অন্তর্দৃষ্টি। মাআরিফুল কুরআন বলে, তাঁরা শরীর ও বুদ্ধির সব শক্তি আল্লাহর আনুগত্যে টিকে থাকার কাজে লাগিয়েছিলেন।"
+          },
+          {
+            "en": "Ma'arif then draws a hint from this, in strong words that are its own. The real end use of the body's parts, it says, is that they be spent in obedience to the divine commands, and as for a part of the body not used in it, its existence and its non-existence are equal. The next verses, 38:46 and 38:47, say what set these three apart, and are left to their own studies. No hadith in the commentaries read for this verse attaches to it.",
+            "bn": "মাআরিফুল কুরআন এখান থেকে একটি ইঙ্গিত বের করে, আর কথাগুলো কড়া, তার নিজের। তার ভাষায়, মানুষের অঙ্গপ্রত্যঙ্গের আসল ব্যবহার হলো আল্লাহর হুকুম মানার কাজে সেগুলো খরচ করা। আর শরীরের যে অঙ্গ এ কাজে লাগে না, সেটা থাকা আর না থাকা সমান। পরের দুই আয়াত, ৩৮:৪৬ ও ৩৮:৪৭, বলে দেয় এই তিনজনকে কোন জিনিস আলাদা করেছিল। সেগুলোর আলোচনা তাদের নিজস্ব জায়গার জন্য রেখে দেওয়া হলো। এ আয়াতের জন্য পড়া তাফসীরগুলোতে আয়াতটির সঙ্গে যুক্ত কোনো হাদীস নেই।"
+          },
+          {
+            "en": "The verse leaves a measure that needs no prophet's rank to use. Hands and eyes are given to everyone; the question is what they are put to. Does the strength of the body reach prayer, fasting and the service of others? Are the eyes, and the mind behind them, turned toward understanding the religion? Strength without insight goes astray, and insight without strength stands still. Three generations are remembered here for holding both, and that is the remembrance this verse asks us to keep.",
+            "bn": "আয়াতটি এমন এক মাপকাঠি রেখে যায়, যা ব্যবহার করতে নবীর মর্যাদা লাগে না। হাত আর চোখ সবাইকেই দেওয়া হয়েছে। প্রশ্ন হলো, সেগুলো কোন কাজে লাগছে। শরীরের শক্তি কি নামাজ, রোজা আর মানুষের খেদমত পর্যন্ত পৌঁছায়? চোখ, আর চোখের পেছনের বুদ্ধি, কি দ্বীন বোঝার দিকে ফেরানো? অন্তর্দৃষ্টি ছাড়া শক্তি পথ হারায়, আর শক্তি ছাড়া অন্তর্দৃষ্টি এক জায়গায় দাঁড়িয়ে থাকে। তিনটি প্রজন্মকে এখানে স্মরণ করা হয়েছে দুটোই ধরে রাখার জন্য। আয়াতটি আমাদের কাছে সেই স্মরণটাই চায়।"
+          }
+        ]
+      }
+    ]
+  },
   "38:48": {
     "sections": [
       {

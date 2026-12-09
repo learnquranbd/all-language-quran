@@ -52409,6 +52409,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer a call by weighing what it says against the evidence, not by guessing at the caller's motive, and make sure your patience is spent on what is true.",
     "lessonBn": "কোনো দাওয়াতের জবাব দিন তার কথাকে প্রমাণের সঙ্গে মিলিয়ে, ডাকদাতার নিয়ত আন্দাজ করে নয়। আর খেয়াল রাখুন, আপনার ধৈর্য যেন সত্যের পেছনে খরচ হয়।"
+  },
+  "38:45": {
+    "reflectionEn": "A father, his son and his son's son, named in one breath and remembered for two things: hands and eyes. The hands are strength spent in worship; the eyes are sight that reaches the truth. Each falls short without the other. Strength without insight labours hard in the wrong direction, and insight without strength sees the road and never walks it. Ibrahim, Ishaq and Ya'qub are praised for holding both, and the command to remember them is an invitation to measure myself beside them. What did my hands do with their strength today, and how much of it reached my Lord? What did my eyes look at, and what did they understand? If a limb never serves Him, what was it given to me for?",
+    "reflectionBn": "বাবা, ছেলে আর নাতি, এক নিঃশ্বাসে তিনজনের নাম। তাঁদের মনে রাখা হচ্ছে দুটি জিনিসের জন্য: হাত আর চোখ। হাত মানে ইবাদতে খরচ হওয়া শক্তি, চোখ মানে এমন দৃষ্টি যা সত্য পর্যন্ত পৌঁছায়। একটা ছাড়া অন্যটা অপূর্ণ। দৃষ্টি না থাকলে শক্তি ভুল দিকে খেটে মরে। আর শক্তি না থাকলে দৃষ্টি পথটা দেখে ঠিকই, কিন্তু সে পথে পা বাড়ায় না। ইবরাহীম, ইসহাক ও ইয়াকুব দুটোই ধরে রেখেছিলেন, তাই তাঁদের প্রশংসা। তাঁদের স্মরণ করার হুকুম আসলে নিজেকে তাঁদের পাশে দাঁড় করিয়ে মেপে দেখার ডাক। আজ আমার হাত তার শক্তি দিয়ে কী করল, তার কতটুকু আমার রবের কাছে পৌঁছল? আমার চোখ কী দেখল, আর কী বুঝল? যে অঙ্গ কখনো তাঁর কাজে লাগে না, সেটা তাহলে আমাকে দেওয়া হলো কীসের জন্য?",
+    "pointsEn": [
+      "How much of my body's strength this week went into prayer, fasting or serving someone for Allah's sake, and how much simply drained away?",
+      "When a new question about my religion comes up, can I see the right course for myself, or do I only repeat what I have heard?",
+      "Which do I lack more: the strength to act on what I already know, or the understanding to know what to act on?",
+      "What will my children and grandchildren remember of my worship, the way a father, a son and a grandson are remembered together here?",
+      "Is there a limb or a sense I use every day that has not yet served Allah in anything?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমার শরীরের শক্তির কতটুকু গেল নামাজে, রোজায় বা আল্লাহর জন্য কারও খেদমতে, আর কতটুকু এমনি এমনি ফুরিয়ে গেল?",
+      "দ্বীনের ব্যাপারে নতুন কোনো প্রশ্ন সামনে এলে আমি কি নিজে সঠিক পথটা দেখতে পাই, নাকি শুধু শোনা কথাই আওড়াই?",
+      "আমার ঘাটতি কোথায় বেশি: যা জানি তার উপর আমল করার শক্তিতে, নাকি কী নিয়ে আমল করব সেটা বোঝার মধ্যে?",
+      "বাবা, ছেলে আর নাতিকে এখানে যেমন একসাথে স্মরণ করা হয়েছে, আমার সন্তান আর নাতি-নাতনিরা আমার ইবাদতের কী মনে রাখবে?",
+      "রোজ ব্যবহার করি এমন কোনো অঙ্গ বা ইন্দ্রিয় কি আছে, যা এখনো কোনো কিছুতেই আল্লাহর কাজে লাগেনি?"
+    ],
+    "lessonEn": "Spend your body's strength in worship and your heart's sight on understanding the faith; Allah praises His chosen servants for knowledge and deeds held together.",
+    "lessonBn": "শরীরের শক্তি খরচ করুন ইবাদতে, আর অন্তরের দৃষ্টি লাগান দ্বীন বোঝায়। আল্লাহ তাঁর বাছাই করা বান্দাদের প্রশংসা করেন জ্ঞান আর আমল একসাথে ধরে রাখার জন্য।"
   }
 };
 
