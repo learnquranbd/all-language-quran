@@ -4927,6 +4927,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:59": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Signs, the Stories",
+          "bn": "নিদর্শনের পর কাহিনি"
+        },
+        "p": [
+          {
+            "en": "Laqad arsalna Nuhan ila qawmihi: We had certainly sent Nuh to his people. The verses before this were about signs in creation, from the making of the heavens and earth to the winds that carry rain and the dead land brought back to life (7:54 to 7:58). Now the surah turns from creation to history. As-Sa'di explains the turn: having set out a sound body of proofs that Allah alone is God, He backs them with what happened to the prophets who called to that oneness, and with how their calls agreed on one religion and one creed.",
+            "bn": "লাকাদ আরসালনা নূহান ইলা কওমিহী: আমি নূহকে তার কওমের কাছে পাঠিয়েছিলাম। এর আগের আয়াতগুলো ছিল সৃষ্টির নিদর্শন নিয়ে। আসমান-জমিনের সৃষ্টি, বৃষ্টি বয়ে আনা বাতাস, মরা জমিনে আবার প্রাণ ফেরা (৭:৫৪ থেকে ৭:৫৮)। এখান থেকে সূরা সৃষ্টির কথা ছেড়ে ইতিহাসের দিকে ফেরে। সা'দী এই মোড়ের ব্যাখ্যা দেন। আল্লাহ একাই ইলাহ, এর পক্ষে যথেষ্ট প্রমাণ পেশ করার পর তিনি সেগুলোকে মজবুত করেছেন সেই নবীদের ঘটনা দিয়ে, যাঁরা এই তাওহীদের দিকে ডেকেছিলেন। দেখিয়েছেন, তাঁদের সবার দাওয়াত ছিল একই দ্বীন আর একই আকীদার দিকে।"
+          },
+          {
+            "en": "As-Sa'di adds what those stories show: how Allah supported the people of tawhid and destroyed those who stubbornly resisted them. Al-Qurtubi says the same in fewer words: having shown that He is the Creator, able to do all things, Allah turns to the stories of nations and the warning they hold for those who disbelieve. Ma'arif al-Qur'an notes that this run of prophets fills about fourteen sections, nearly to the surah's end. Why it begins with Nuh (AS), and how its four missions echo one another, the articles on 7:61 and 7:65 set out.",
+            "bn": "সা'দী আরও বলেন, এসব কাহিনিতে দেখা যায় আল্লাহ কীভাবে তাওহীদের লোকদের সাহায্য করেছেন, আর যারা জেদ ধরে তাঁদের বিরোধিতা করেছে তাদের ধ্বংস করেছেন। কুরতুবী একই কথা বলেন আরও সংক্ষেপে। আল্লাহ যে স্রষ্টা, সবকিছুর উপর ক্ষমতাবান, তা দেখানোর পর তিনি জাতিগুলোর কাহিনি আনেন, যাতে কাফিরদের জন্য সতর্কবাণী আছে। মাআরিফুল কুরআন জানায়, নবীদের এই ধারাবাহিক বর্ণনা প্রায় চৌদ্দটি রুকু জুড়ে, সূরার প্রায় শেষ পর্যন্ত চলে। ধারাটা কেন নূহ (আঃ)-কে দিয়ে শুরু, আর চারজন রসূলের মিশন কীভাবে একে অন্যের প্রতিধ্বনি, তা ৭:৬১ ও ৭:৬৫ আয়াতের প্রবন্ধে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Oath Before the Story",
+          "bn": "কাহিনির আগে কসম"
+        },
+        "p": [
+          {
+            "en": "The verse opens with laqad. At-Tabari reads it as an oath: our Lord, he says, swore to those addressed by this verse that He sent Nuh to his people to warn them of His might and make them fear His displeasure at their worship of others. Al-Qurtubi gives the grammar behind it: the lam of laqad is for emphasis and points to an oath. Then fa-qala, so he said, where the fa, al-Qurtubi notes, shows that the second came after the first: the sending, then the speech. Ya qawmi, O my people, he calls a vocative joined to a possessive.",
+            "bn": "আয়াতের শুরু লাকাদ দিয়ে। তাবারী একে কসম হিসেবে পড়েন। তাঁর ভাষায়, আমাদের রব এ আয়াতের শ্রোতাদের সামনে কসম করে বলছেন যে তিনি নূহকে তার কওমের কাছে পাঠিয়েছিলেন। উদ্দেশ্য ছিল, তাঁকে ছেড়ে অন্যের ইবাদত করার কারণে তাদের তাঁর পাকড়াও সম্পর্কে সতর্ক করা আর তাঁর অসন্তোষের ভয় দেখানো। কুরতুবী এর পেছনের ব্যাকরণ দেখান: লাকাদের লাম জোর দেওয়ার জন্য, আর তা কসমের দিকে ইঙ্গিত করে। তারপর ফাকালা, অতঃপর সে বলল। কুরতুবী বলেন, এই ফা বোঝায় দ্বিতীয়টি প্রথমটির পরে এসেছে: আগে পাঠানো, তারপর কথা। ইয়া কওমি, হে আমার কওম, তাঁর মতে এটি সম্বন্ধযুক্ত সম্বোধন।"
+          },
+          {
+            "en": "The name itself drew comment. Al-Qurtubi relays an-Nahhas that Nuh may come from naha, yanuhu, to lament, and al-Baghawi reports from Ibn 'Abbas, as Ibn Kathir does from Yazid ar-Raqashi, that he was so named for how much he lamented over himself. Al-Baghawi then lists reasons others gave for that lament; they are not taken up here. Ma'arif al-Qur'an adds that some narrations give his real name as Shakir, others as Sakan or 'Abd al-Ghaffar. None of this is settled, and the verse rests on none of it.",
+            "bn": "নামটি নিয়েও আলোচনা আছে। কুরতুবী নাহহাসের বরাতে বলেন, নূহ শব্দটি নাহা-ইয়ানূহু থেকে আসতে পারে, যার অর্থ বিলাপ করা। বাগাভী ইবন আব্বাস (রাঃ) থেকে, আর ইবন কাসীর ইয়াযীদ আর-রাকাশী থেকে বর্ণনা করেন যে নিজের জন্য অনেক বেশি বিলাপ করতেন বলে তাঁর নাম নূহ। বাগাভী এরপর সেই বিলাপের কিছু কারণ উল্লেখ করেন, যা অন্যরা বলেছেন। সেগুলো এখানে আনা হলো না। মাআরিফুল কুরআন যোগ করে, কোনো কোনো বর্ণনায় তাঁর আসল নাম শাকির, কোনোটিতে সাকান বা আবদুল গাফফার। এর কোনোটিই মীমাংসিত নয়, আর আয়াতের বক্তব্য এর কোনোটির উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worship, Then Its Ground",
+          "bn": "আগে ইবাদত, তারপর তার ভিত্তি"
+        },
+        "p": [
+          {
+            "en": "U'budu Allah, worship Allah. At-Tabari spells out what the command asks: worship Allah, to whom worship belongs; humble yourselves before Him in obedience, submit to Him in lowliness, and leave the worship of the rivals and gods you take besides Him. Al-Muyassar names the aim of the mission as calling them to the oneness of Allah and to making worship purely His. Al-Muyassar and as-Sa'di both gloss the command as worship Him alone. The word alone is not in the command itself; the next clause supplies it.",
+            "bn": "উ'বুদুল্লাহ, আল্লাহর ইবাদত কর। এই আদেশ কী চায়, তাবারী তা খুলে বলেন। ইবাদত কর আল্লাহর, ইবাদত যাঁর প্রাপ্য। আনুগত্যে তাঁর সামনে নত হও, বিনয়ে তাঁর কাছে মাথা নোয়াও, আর তাঁকে ছেড়ে যেসব শরীক ও উপাস্য ধরেছ, তাদের ইবাদত ছেড়ে দাও। মুয়াসসার মিশনের লক্ষ্য বলে দেয়: তাদের আল্লাহর তাওহীদ আর খাঁটিভাবে তাঁরই ইবাদতের দিকে ডাকা। মুয়াসসার ও সা'দী দুজনেই আদেশটির অর্থ করেন, একমাত্র তাঁরই ইবাদত কর। একমাত্র শব্দটি আদেশের ভেতরে নেই। পরের বাক্যাংশ সেটি পূরণ করে দেয়।"
+          },
+          {
+            "en": "Ma lakum min ilahin ghayruhu, you have no god other than Him. At-Tabari paraphrases: there is no object of worship for you, with a right to your worship, other than He. As-Sa'di gives the reason: He is the Creator and the Provider, and He manages every affair, and everything besides Him is created and managed, owning nothing of the matter. Ma'arif al-Qur'an reads the call as three sentences with three tasks: the first gives the essence, worship of Allah; the second turns them from shirk and disbelief, which had spread among them like an epidemic; the third warns.",
+            "bn": "মা লাকুম মিন ইলাহিন গাইরুহু, তিনি ছাড়া তোমাদের কোনো ইলাহ নেই। তাবারীর ভাষ্যে: তিনি ছাড়া তোমাদের এমন কোনো মাবুদ নেই, যার ইবাদত তোমাদের উপর তার হক। সা'দী কারণটা বলেন। তিনিই স্রষ্টা, তিনিই রিজিকদাতা, সব কাজের পরিচালক তিনিই। তিনি ছাড়া যা কিছু আছে, সবই সৃষ্ট আর পরিচালিত, ক্ষমতার কিছুই তাদের হাতে নেই। মাআরিফুল কুরআন দাওয়াতটিকে তিনটি বাক্যে ভাগ করে, প্রতিটির আলাদা কাজ। প্রথমটি মূল কথা দেয়: আল্লাহর ইবাদত। দ্বিতীয়টি তাদের শিরক ও কুফর থেকে ফেরায়, যা তাদের মধ্যে মহামারির মতো ছড়িয়ে পড়েছিল। তৃতীয়টি সতর্ক করে।"
+          },
+          {
+            "en": "Two readings of the word are recorded: most read ghayruhu, in the nominative, al-Qurtubi naming Nafi', Abu 'Amr, 'Asim and Hamza, while al-Kisa'i, and in al-Baghawi's list Abu Ja'far too, read ghayrihi, in the genitive, as a description of ilah. At-Tabari, al-Qurtubi and al-Baghawi each give the grammar of both readings. The force of the negation, and as-Sa'di's joining of the command to its proof, are drawn out in the article on 7:65.",
+            "bn": "শব্দটির দুটি কিরাআত বর্ণিত আছে। বেশিরভাগ কারী পড়েন গাইরুহু, পেশ দিয়ে; কুরতুবী তাঁদের মধ্যে নাফি', আবু আমর, আসিম ও হামযার নাম বলেন। আর কিসাঈ, বাগাভীর তালিকায় আবু জা'ফরও, পড়েন গাইরিহি, যের দিয়ে, ইলাহ শব্দের বিশেষণ হিসেবে। তাবারী, কুরতুবী ও বাগাভী প্রত্যেকেই দুই কিরাআতের ব্যাকরণ ব্যাখ্যা করেন। নাফির জোর কতখানি, আর সা'দী কীভাবে আদেশটিকে তার প্রমাণের সঙ্গে জুড়ে দেন, তা ৭:৬৫ আয়াতের প্রবন্ধে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Day, and Whose Fear",
+          "bn": "কোন দিন, কার ভয়"
+        },
+        "p": [
+          {
+            "en": "The verse closes inni akhafu 'alaykum 'adhaba yawmin 'azim, indeed I fear for you the punishment of a tremendous Day. The commentators do not name the day alike. Ibn Kathir says it is the punishment of the Day of Resurrection, if you meet Allah while associating others with Him, and al-Muyassar also names the Day of Resurrection. At-Tabari keeps to a description: a day on which your affliction grows great, when it comes upon you with your Lord's displeasure. Ma'arif al-Qur'an, citing Tafsir Kabir, keeps two senses open: the punishment of the Hereafter, and the Flood in this world too.",
+            "bn": "আয়াতের শেষ অংশ: ইন্নী আখাফু আলাইকুম আযাবা ইয়াওমিন আযীম, আমি তোমাদের জন্য এক মহাদিনের শাস্তির আশঙ্কা করি। দিনটির পরিচয় তাফসীরকারেরা একভাবে দেন না। ইবন কাসীর বলেন, এটি কিয়ামত দিবসের শাস্তি, যদি তোমরা আল্লাহর সঙ্গে শরীক করা অবস্থায় তাঁর সামনে হাজির হও। মুয়াসসারও কিয়ামতের দিনের কথাই বলে। তাবারী নাম না দিয়ে শুধু বর্ণনা দেন: এমন এক দিন, যেদিন তোমাদের রবের অসন্তোষ নিয়ে তা তোমাদের উপর আসবে, আর তোমাদের বিপদ হবে বিশাল। মাআরিফুল কুরআন তাফসীরে কাবীরের বরাতে দুটি অর্থই খোলা রাখে: আখিরাতের শাস্তি, আবার দুনিয়ায় প্লাবনের শাস্তিও।"
+          },
+          {
+            "en": "As-Sa'di looks at the speaker rather than the day. This fear, he says, comes from Nuh's sincere counsel and his compassion for them, since he feared for them an everlasting punishment and unending misery, like his brothers among the messengers, whose compassion for people is greater than that of their own fathers and mothers. Al-Baghawi supplies the condition left unspoken: if you do not believe. So the warning is not a threat thrown at opponents. It is a fear carried on their behalf, by someone who wanted them spared.",
+            "bn": "সা'দী দিনটির চেয়ে বক্তার দিকে বেশি তাকান। তিনি বলেন, এই ভয় নূহ (আঃ)-এর আন্তরিক কল্যাণকামনা আর তাদের প্রতি মমতা থেকে এসেছে। তিনি তাদের জন্য চিরস্থায়ী আযাব আর অশেষ দুর্ভোগের ভয় করছিলেন, ঠিক তাঁর রসূল ভাইদের মতো, মানুষের প্রতি যাঁদের মমতা তাদের নিজের বাবা-মায়ের মমতার চেয়েও বেশি। বাগাভী না-বলা শর্তটা জুড়ে দেন: যদি তোমরা ঈমান না আনো। তাই এ সতর্কবাণী প্রতিপক্ষের দিকে ছুড়ে দেওয়া হুমকি নয়। এ এমন এক ভয়, যা তিনি বহন করছেন তাদেরই হয়ে, কারণ তিনি চাইছিলেন তারা বেঁচে যাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Idris Before Him, or After",
+          "bn": "ইদরীস (আঃ) আগে, না পরে"
+        },
+        "p": [
+          {
+            "en": "The commentaries on this verse carry an old question: who came first, Nuh or Idris (AS)? Ibn Kathir gives the lineage as Ibn Ishaq and other imams of genealogy give it: Nuh son of Lamak son of Mattushalakh son of Khanukh, and Khanukh, he adds, fima yaz'umun, as they claim, is the Prophet Idris, the first to write with the pen. Al-Baghawi gives the same line, says that Akhnukh is Idris, and calls Nuh the first prophet sent after Idris. On this account Idris is Nuh's forefather and came before him.",
+            "bn": "এ আয়াতের তাফসীরে একটি পুরোনো প্রশ্ন উঠে আসে: আগে কে, নূহ (আঃ) নাকি ইদরীস (আঃ)? ইবন কাসীর বংশধারাটি দেন ইবন ইসহাক ও অন্যান্য বংশবিশারদ ইমামদের বর্ণনা অনুযায়ী: নূহ, লামাকের পুত্র, তিনি মাত্তুশালাখের পুত্র, তিনি খানূখের পুত্র। এরপর যোগ করেন, ফীমা ইয়ায'উমূন, তাদের দাবি অনুযায়ী এই খানূখই নবী ইদরীস, যিনি প্রথম কলম দিয়ে লিখেছিলেন। বাগাভীও একই ধারা দেন, বলেন আখনূখই ইদরীস, আর নূহকে বলেন ইদরীসের পরে প্রেরিত প্রথম নবী। এই হিসাবে ইদরীস (আঃ) নূহের পূর্বপুরুষ, তাঁর আগে এসেছেন।"
+          },
+          {
+            "en": "Ibn al-'Arabi, quoted by al-Qurtubi, rejects that: any historian who put Idris before Nuh was mistaken. His proof is the hadith of the Night Journey, a narration not about this verse. In al-Bukhari's Sahih (349), Adam (AS) greets the Prophet ﷺ, in the quranx English, with \"Welcome! O pious Prophet and pious son,\" while Idris (AS) says, \"Welcome! O pious Prophet and pious brother.\" Had Idris been Nuh's forefather, Ibn al-'Arabi argues, he too would have said son. Qadi 'Iyad, also in al-Qurtubi, notes the same pattern: the forefathers say son, and brother comes from those agreed not to be forefathers.",
+            "bn": "কুরতুবী ইবনুল আরাবীর যে মত উদ্ধৃত করেন, তাতে এই বক্তব্য প্রত্যাখ্যাত: যে ঐতিহাসিক ইদরীসকে নূহের আগে রেখেছেন, তিনি ভুল করেছেন। তাঁর দলিল মি'রাজের হাদীস, যা এ আয়াত সম্পর্কে নয়। বুখারীর সহীহ গ্রন্থে (৩৪৯) আদম (আঃ) নবী ﷺ-কে স্বাগত জানান এ কথায়: \"স্বাগতম, হে সৎ নবী ও সৎ পুত্র\" (আমাদের অনুবাদ)। আর ইদরীস (আঃ) বলেন: \"স্বাগতম, হে সৎ নবী ও সৎ ভাই\" (আমাদের অনুবাদ)। ইবনুল আরাবীর যুক্তি, ইদরীস যদি নূহের পূর্বপুরুষ হতেন, তিনিও পুত্র বলতেন। কুরতুবীতে কাযী ইয়াযও একই ধারা লক্ষ করেন: পূর্বপুরুষেরা বলেন পুত্র, আর ভাই বলেন তাঁরা, যাঁরা সর্বসম্মতভাবে পূর্বপুরুষ নন।"
+          },
+          {
+            "en": "Others reconcile rather than reject. Al-Mazari, in al-Qurtubi, notes the historians' claim that Idris was Nuh's grandfather: if proof showed that Idris too was sent as a messenger, the genealogists' order could not stand; if not, their view could hold, with Idris a prophet who was not a messenger. Ma'arif al-Qur'an, citing al-Bahr al-Muhit, reports that most of the Companions placed Nuh before Idris. The sources leave the question open, and so does this article.",
+            "bn": "কেউ কেউ প্রত্যাখ্যান না করে দুই মতের মধ্যে মিল খোঁজেন। কুরতুবীতে মাযিরী উল্লেখ করেন, ঐতিহাসিকেরা ইদরীসকে নূহের দাদা বলেছেন। যদি প্রমাণ মেলে যে ইদরীসও রসূল হিসেবে প্রেরিত হয়েছিলেন, তাহলে বংশবিশারদদের এই ক্রম টেকে না। আর প্রমাণ না মিললে তাঁদের কথা টিকতে পারে, সেক্ষেত্রে ইদরীস ছিলেন নবী, রসূল নন। মাআরিফুল কুরআন আল-বাহরুল মুহীতের বরাতে জানায়, বেশিরভাগ সাহাবী নূহকে ইদরীসের আগে রেখেছেন। সূত্রগুলো প্রশ্নটি খোলা রেখেছে, এ প্রবন্ধও খোলা রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His People, or the Whole Earth",
+          "bn": "নিজের কওম, নাকি গোটা পৃথিবী"
+        },
+        "p": [
+          {
+            "en": "Al-Mazari's argument leans on words found in al-Bukhari, in the long hadith of intercession, which is also not about this verse. In Anas's narration (Bukhari 4476), people come to Adam (AS) on the Day of Resurrection, and he tells them, in the quranx English: \"Go to Noah, for he was the first Apostle, Allah sent to the inhabitants of the earth.\" Al-Qurtubi's own note on the verse is close to it, calling Nuh the first of the messengers to the earth after Adam, and adds that he was the first sent with the prohibition of marrying daughters, sisters and aunts.",
+            "bn": "মাযিরীর যুক্তি ভর করে বুখারীতে থাকা কিছু কথার উপর, শাফাআতের দীর্ঘ হাদীসে, যা-ও এ আয়াত সম্পর্কে নয়। আনাস (রাঃ)-এর বর্ণনায় (বুখারী ৪৪৭৬) কিয়ামতের দিন মানুষ আদম (আঃ)-এর কাছে আসবে, আর তিনি তাদের বলবেন: \"তোমরা নূহের কাছে যাও, কেননা তিনিই প্রথম রসূল, যাঁকে আল্লাহ পৃথিবীবাসীর কাছে পাঠিয়েছেন\" (আমাদের অনুবাদ)। এ আয়াতে কুরতুবীর নিজের টীকাও এর কাছাকাছি। তিনি নূহকে বলেন আদমের পরে পৃথিবীতে প্রেরিত প্রথম রসূল, আর যোগ করেন, কন্যা, বোন, ফুফু ও খালাকে বিয়ে করা হারাম হওয়ার বিধান নিয়ে প্রথম প্রেরিত হন তিনিই।"
+          },
+          {
+            "en": "What, then, does the people of the earth mean? Qadi 'Iyad reconciles it like this: Nuh's sending was specific to all the people of the earth, as our Prophet ﷺ was sent to all, while Idris was sent to his own people, like Musa, Hud, Salih and Lut. Ibn 'Atiyya reconciles it differently: Nuh's was the well-known mission to set people right and bring them to faith through punishment and destruction, so he is the first prophet sent in that manner.",
+            "bn": "তাহলে পৃথিবীবাসী বলতে কী বোঝায়? কাযী ইয়ায এক ভাবে মেলান। নূহের প্রেরণ ছিল বিশেষভাবে পৃথিবীর সব মানুষের জন্য, যেমন আমাদের নবী ﷺ সবার জন্য প্রেরিত। আর ইদরীস প্রেরিত হন নিজের কওমের কাছে, মূসা, হূদ, সালিহ ও লূতের মতো। ইবন আতিয়্যা মেলান অন্যভাবে। নূহের মিশন ছিল সেই সুপরিচিত মিশন, যার লক্ষ্য মানুষকে সংশোধন করা এবং আযাব ও ধ্বংসের মাধ্যমে তাদের ঈমানের দিকে আনা। তাই এই ধরনের প্রেরণে তিনিই প্রথম নবী।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes the other side of Qadi 'Iyad's view. The words ila qawmihi, to his people, show, it says, that Nuh was sent as a prophet only to his own people, who lived in Iraq, and not to the whole world. The article on 7:65 gives Jabir's hadith that each earlier prophet was sent to his own people. Both positions are held by named scholars, and this article leaves them side by side.",
+            "bn": "মাআরিফুল কুরআন কাযী ইয়াযের মতের বিপরীত দিকে। তার মতে ইলা কওমিহী, তার কওমের কাছে, এই শব্দগুলো প্রমাণ করে যে নূহ (আঃ) নবী হিসেবে প্রেরিত হয়েছিলেন কেবল নিজের কওমের কাছে, যারা থাকত ইরাকে, গোটা দুনিয়ার কাছে নয়। আগের প্রত্যেক নবী নিজের কওমের কাছে প্রেরিত হতেন, জাবির (রাঃ)-এর এই হাদীস ৭:৬৫ আয়াতের প্রবন্ধে আছে। দুটি মতই নামধারী আলিমদের, আর এ প্রবন্ধ দুটিকে পাশাপাশি রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten Qarn, All on Islam",
+          "bn": "ইসলামের উপর দশ কার্ন"
+        },
+        "p": [
+          {
+            "en": "Between Adam and Nuh, Ibn Kathir reports from 'Abdullah ibn 'Abbas, there were 10 qarn, all of them on Islam. Ma'arif al-Qur'an describes that age in its own terms: Adam (AS) was the first prophet, but his was not a time of confrontation with disbelief, which did not yet exist, and most of what was given to him concerned settling the earth and meeting human needs. The struggle against kufr and shirk began with Nuh, which is why Ma'arif calls him, in mission and code, the first messenger. How the idols then began is told in the article on 7:61.",
+            "bn": "ইবন কাসীর আবদুল্লাহ ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, আদম ও নূহের মাঝে ছিল ১০ কার্ন, তাদের সবাই ছিল ইসলামের উপর। মাআরিফুল কুরআন সেই যুগকে নিজের ভাষায় বর্ণনা করে। আদম (আঃ) প্রথম নবী, কিন্তু তাঁর সময়টা কুফরের মোকাবিলার সময় ছিল না, কারণ কুফর তখনো দেখা দেয়নি। তাঁকে দেওয়া বিধানের বেশিরভাগই ছিল জমিন আবাদ করা আর মানুষের প্রয়োজন মেটানো নিয়ে। কুফর ও শিরকের বিরুদ্ধে লড়াই শুরু হয় নূহ (আঃ)-কে দিয়ে। এ কারণেই মাআরিফ তাঁকে মিশন ও শরীয়তের দিক থেকে প্রথম রসূল বলে। মূর্তিপূজা এরপর কীভাবে শুরু হলো, তা ৭:৬১ আয়াতের প্রবন্ধে আছে।"
+          },
+          {
+            "en": "On his age when he was sent, the reports scatter. Al-Baghawi gives fifty without a name, forty from Ibn 'Abbas, 100 from Muqatil and 250 as a further view. Al-Qurtubi gives forty from Ibn 'Abbas, fifty from Wahb and 350 from 'Awn ibn Shaddad, and relays from al-Kalbi that he came 800 years after Adam. Ma'arif al-Qur'an also relays reports from al-Hakim and at-Tabarani on the span between Adam and Nuh and on his age; they are only mentioned here. None of this is settled.",
+            "bn": "প্রেরণের সময় তাঁর বয়স নিয়ে বর্ণনাগুলো নানা দিকে ছড়ানো। বাগাভী নাম ছাড়া বলেন পঞ্চাশ, ইবন আব্বাস (রাঃ) থেকে চল্লিশ, মুকাতিল থেকে ১০০, আর আরেক মতে ২৫০। কুরতুবী বলেন ইবন আব্বাস (রাঃ) থেকে চল্লিশ, ওয়াহব থেকে পঞ্চাশ, আর আওন ইবন শাদ্দাদ থেকে ৩৫০। কালবী থেকে তিনি আরও বর্ণনা করেন যে নূহ এসেছিলেন আদমের ৮০০ বছর পরে। মাআরিফুল কুরআন আদম ও নূহের মাঝের সময় আর তাঁর বয়স নিয়ে হাকিম ও তাবারানীর কিছু বর্ণনাও আনে। এখানে সেগুলোর শুধু উল্লেখ রইল। এর কোনোটিই মীমাংসিত নয়।"
+          },
+          {
+            "en": "What the Qur'an itself gives is the length of the call: he remained among them a thousand years less fifty (29:14), and al-Qurtubi has Ibn 'Abbas point to the revelation for it. Ibn Kathir carries a line from Ibn Ishaq that no prophet met harm from his people like Nuh, except a prophet who was killed. Our verse gives the opening words of that call as this surah tells it.",
+            "bn": "কুরআন নিজে যা জানায় তা দাওয়াতের দৈর্ঘ্য: তিনি তাদের মাঝে ছিলেন পঞ্চাশ কম এক হাজার বছর (২৯:১৪)। কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) এ কথার জন্য এই আয়াতই উল্লেখ করেন। ইবন কাসীর ইবন ইসহাকের একটি কথা আনেন: কোনো নবী নিজের কওমের হাতে নূহের মতো কষ্ট পাননি, কেবল সেই নবী ছাড়া যাঁকে হত্যা করা হয়েছে। এ সূরা সেই দাওয়াতের যে শুরুর কথাগুলো শোনায়, আমাদের আয়াত সেগুলোই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Starting Where He Started",
+          "bn": "যেখান থেকে তিনি শুরু করেছিলেন"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what one messenger said to his own people, and 7:64 describes what became of those who denied him. It licenses nothing against any living person or community: it names no one today as the people of Nuh, and gives no one the right to declare others doomed. The fetched tafsirs attach no hadith to the verse itself; the two above were brought into the question of his rank.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে একজন রসূল তাঁর নিজের কওমকে কী বলেছিলেন, আর ৭:৬৪ জানায় যারা তাঁকে অস্বীকার করেছিল তাদের কী পরিণতি হয়েছিল। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের কাউকে এটি নূহের কওম বলে চিহ্নিত করে না, কাউকে অন্যদের ধ্বংসপ্রাপ্ত ঘোষণা করার অধিকারও দেয় না। সংগৃহীত তাফসীরগুলো আয়াতটির সঙ্গে সরাসরি কোনো হাদীস জোড়েনি। উপরের দুটি হাদীস এসেছে তাঁর মর্যাদা নিয়ে আলোচনায়।"
+          },
+          {
+            "en": "What the verse offers is an order of speaking. Nuh (AS) begins with Allah, gives the ground for worship, and only then warns, and his warning is phrased as fear for them. Many of us reverse that order, opening with what others do wrong. The verse asks something of the reader first: ma lakum min ilahin ghayruhu is a sentence to test against one's own reliances, and the tremendous Day is one the reader will meet too. In 7:71 another people refuses the same call, and the warning falls due.",
+            "bn": "আয়াতটি আমাদের দেয় কথা বলার একটা ক্রম। নূহ (আঃ) শুরু করেন আল্লাহকে দিয়ে, তারপর ইবাদতের ভিত্তি বলেন, আর তার পরেই কেবল সতর্ক করেন। সেই সতর্কবাণীও আসে তাদের জন্য ভয় হয়ে। আমরা অনেকেই ক্রমটা উল্টে দিই, অন্যরা কী ভুল করছে তা দিয়ে শুরু করি। তবে আয়াতটি আগে পাঠকের কাছেই কিছু চায়। মা লাকুম মিন ইলাহিন গাইরুহু এমন এক বাক্য, যা দিয়ে নিজের ভরসার জায়গাগুলো যাচাই করা যায়। আর সেই মহাদিনের মুখোমুখি পাঠককেও হতে হবে। ৭:৭১ আয়াতে আরেক কওম একই দাওয়াত ফিরিয়ে দেয়, আর তার পরিণাম এসে পড়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "7:61": {
     "sections": [
       {

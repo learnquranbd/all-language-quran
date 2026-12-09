@@ -43859,6 +43859,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look at how wrongdoing ends, not as a spectator but as someone who could take the same road, and let the looking make you humbler and quicker to turn back.",
     "lessonBn": "অন্যায়ের পরিণতি দেখুন দর্শক হয়ে নয়, এমন একজন হয়ে যে নিজেও ওই পথে হাঁটতে পারে। সেই দেখা যেন আপনাকে আরও বিনয়ী করে, আর ফিরে আসতে আরও তাড়াতাড়ি।"
+  },
+  "7:59": {
+    "reflectionEn": "Twenty Arabic words, and with them the first messenger in this run of the surah opens his mission to a people who had drifted into idols. He does not begin with their faults or their statues. He begins with the One they should serve, then the reason, then speaks a fear that is for them, not against them: I fear for you. Around him the reports disagree, on how old he was when he was sent, on who came before him, on how far his message reached. On the sentence nobody disagrees, and every messenger after him in the surah repeats it. So I ask what my own call sounds like. When I speak about faith to the people closest to me, do they hear blame first, or care?",
+    "reflectionBn": "আরবিতে মাত্র বিশটি শব্দ। এ শব্দগুলো দিয়েই সূরার এই অংশের প্রথম রসূল তাঁর দাওয়াত শুরু করেন, এমন এক কওমের কাছে যারা মূর্তির দিকে সরে গিয়েছিল। তিনি তাদের দোষ দিয়ে শুরু করেন না, তাদের মূর্তির কথা দিয়েও না। শুরু করেন তাঁকে দিয়ে, যাঁর ইবাদত তাদের করা উচিত। তারপর কারণটা বলেন। তারপর বলেন এক আশঙ্কার কথা, যা তাদের বিরুদ্ধে নয়, তাদেরই জন্য: আমি তোমাদের জন্য ভয় করি। তাঁকে ঘিরে বর্ণনাগুলোতে অনেক মতভেদ আছে। পাঠানোর সময় তাঁর বয়স কত ছিল, তাঁর আগে কে এসেছিলেন, তাঁর বাণী কত দূর পৌঁছেছিল। কিন্তু বাক্যটি নিয়ে কারও দ্বিমত নেই, আর সূরায় তাঁর পরের প্রত্যেক রসূল এটিই আবার বলেন। তাই নিজেকে জিজ্ঞেস করি, আমার দাওয়াত শুনতে কেমন? সবচেয়ে কাছের মানুষদের সঙ্গে যখন দ্বীনের কথা বলি, তারা আগে কী শোনে, দোষারোপ নাকি মমতা?",
+    "pointsEn": [
+      "If the people closest to me repeated the first thing I usually say about faith, would it be about Allah, or a complaint about them?",
+      "Is there anything I lean on as if it could provide for me, protect me or decide my affairs, in the way only Allah can?",
+      "When I warn someone, does my tone tell them I fear for them, or that I am glad to have been right?",
+      "Which day am I really preparing for: the one in front of me, or the tremendous Day this verse names?",
+      "Whom have I stopped calling to good after a few tries, when the first messenger kept calling his people for centuries?"
+    ],
+    "pointsBn": [
+      "দ্বীন নিয়ে আমি সাধারণত প্রথমে যা বলি, কাছের মানুষেরা যদি তা হুবহু বলে দেয়, শোনা যাবে কি আল্লাহর কথা, নাকি তাদের বিরুদ্ধে আমার অভিযোগ?",
+      "এমন কিছু কি আছে, যার উপর আমি এমনভাবে ভরসা করি যেন সে-ই আমাকে রিজিক দেবে, রক্ষা করবে বা আমার ব্যাপারে ফয়সালা করবে, যা কেবল আল্লাহই পারেন?",
+      "কাউকে সতর্ক করার সময় আমার সুর কী বোঝায়: আমি তার জন্য ভয় পাচ্ছি, নাকি নিজে ঠিক প্রমাণিত হয়ে খুশি?",
+      "আসলে কোন দিনের প্রস্তুতি নিচ্ছি: সামনের এই দিনটির, নাকি আয়াতে বলা সেই মহাদিনের?",
+      "কয়েকবার চেষ্টার পর কাকে ভালোর দিকে ডাকা ছেড়ে দিয়েছি? অথচ প্রথম রসূল শতাব্দীর পর শতাব্দী তাঁর কওমকে ডেকে গেছেন।"
+    ],
+    "lessonEn": "Begin every call with Allah alone, give the reason for it, and let any warning you give come from real care for the people you warn.",
+    "lessonBn": "যেকোনো দাওয়াত শুরু করুন একমাত্র আল্লাহকে দিয়ে, সঙ্গে কারণটাও বলুন, আর সতর্ক করলে তা যেন আসে যাদের সতর্ক করছেন তাদের প্রতি সত্যিকার মমতা থেকে।"
   }
 };
 
