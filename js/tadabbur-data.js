@@ -47593,6 +47593,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold firmly to what Allah has made certain, the rising of the dead and the Hour, and leave to Him the details only He knows, instead of quarrelling over them.",
     "lessonBn": "আল্লাহ যা নিশ্চিত করে দিয়েছেন, মৃতের পুনরুত্থান আর কিয়ামত, তা শক্ত করে ধরুন। আর যে খুঁটিনাটি শুধু তিনিই জানেন, তা নিয়ে ঝগড়া না করে তাঁর হাতেই ছেড়ে দিন।"
+  },
+  "18:85": {
+    "reflectionEn": "Two Arabic words: so he followed a means. The verse before has just listed what he was given, a firm footing on the earth and, of everything, a means. Now comes the shortest possible report of what he did with it. He did not sit with his gifts or count them. He chose one road and set out. Some read the verb as walking after the road, others as catching up with it; either way, the gift became a journey. Much of what I have been given is still lying where I put it: a skill, some time, a door someone once opened for me. The verse does not ask how much I hold. It asks which of it I have actually followed.",
+    "reflectionBn": "আরবিতে মাত্র দুটি শব্দ: অতঃপর সে এক উপায় অনুসরণ করল। আগের আয়াতে শোনানো হয়েছে তাকে কী দেওয়া হয়েছিল: পৃথিবীতে শক্ত অবস্থান, আর সব কিছুর উপায়। এবার আসে সবচেয়ে ছোট খবর, সে এসব দিয়ে কী করল। দানগুলো নিয়ে বসে থাকেনি, গুনেও দেখেনি। একটা পথ বেছে নিয়ে বেরিয়ে পড়েছে। কেউ ক্রিয়াটি পড়েন পথের পেছনে পেছনে চলা অর্থে, কেউ পড়েন পথ ধরে ফেলা অর্থে। যেভাবেই পড়া হোক, দানটা যাত্রায় পরিণত হয়েছে। আমাকে যা দেওয়া হয়েছে তার অনেকটাই যেখানে রেখেছিলাম সেখানেই পড়ে আছে: কোনো দক্ষতা, কিছু সময়, কারও খুলে দেওয়া কোনো দরজা। আয়াতটি জানতে চায় না আমার হাতে কতটা আছে। জানতে চায়, তার কোনটা ধরে আমি সত্যিই পথে নেমেছি।",
+    "pointsEn": [
+      "Which gift in my life, a skill, a chance or someone's trust, have I admired for years without once acting on it?",
+      "When several roads are open, do I choose one and start, or wait until I can take them all at once?",
+      "Is the effort I give to the means I have equal to the effort I spend wishing for means I do not have?",
+      "What would it look like this week to take up one thing I was given seriously and diligently, rather than in passing?",
+      "As I set out on anything, do I remember that the road itself, and my strength to walk it, were given to me?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন দান, কোনো দক্ষতা, কোনো সুযোগ বা কারও আস্থা, বছরের পর বছর শুধু মুগ্ধ হয়ে দেখেছি, একবারও কাজে লাগাইনি?",
+      "কয়েকটা পথ খোলা থাকলে আমি কি একটা বেছে নিয়ে শুরু করি, নাকি সবগুলো একসঙ্গে ধরার অপেক্ষায় বসে থাকি?",
+      "হাতে যা আছে তার পেছনে যতটা খাটি, যা নেই তার জন্য আফসোসে কি তার চেয়ে বেশি সময় যায়?",
+      "এ সপ্তাহে আমাকে দেওয়া একটা জিনিস হালকাভাবে নয়, মন দিয়ে আর পরিশ্রম করে কাজে লাগালে সেটা দেখতে কেমন হবে?",
+      "কোনো কাজে বের হওয়ার সময় কি মনে রাখি যে পথটাও দান, আর সে পথে হাঁটার শক্তিটাও?"
+    ],
+    "lessonEn": "Means are given to be used. Choose the road in front of you, take it up with diligence, and remember that both the road and the strength to walk it came from Allah.",
+    "lessonBn": "উপায় দেওয়া হয় কাজে লাগানোর জন্য। সামনের পথটা বেছে নিন, পরিশ্রম দিয়ে তা ধরে চলুন, আর মনে রাখুন পথ আর পথে চলার শক্তি দুটোই আল্লাহর দান।"
   }
 };
 

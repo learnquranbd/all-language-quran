@@ -6075,6 +6075,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:85": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words After a Gift",
+          "bn": "দানের পরে দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-atba'a sababa: so he followed a means. The verse is two Arabic words long, and it is the hinge between what Dhul-Qarnayn was given and where he went. The verse before it closes on the same noun: wa ataynahu min kulli shay'in sababa, and We gave him of everything a means (18:84). Here the word comes back, still indefinite, but now it is the object of his own verb. The giving was Allah's; the following is his. The small fa, so, joins the two with no pause between them, as though the gift and the departure were a single movement.",
+            "bn": "ফাআতবাআ সাবাবা: অতঃপর তিনি এক উপায় অনুসরণ করলেন। আরবিতে আয়াতটি মাত্র দুই শব্দের। যুলকারনাইনকে যা দেওয়া হয়েছিল আর তিনি যেদিকে গেলেন, এ দুইয়ের মাঝখানে এ আয়াতটিই কবজার কাজ করে। আগের আয়াত শেষ হয়েছে এই একই বিশেষ্যে: ওয়া আতাইনাহু মিন কুল্লি শাইয়িন সাবাবা, আর আমি তাঁকে সব কিছুর উপায় দিয়েছিলাম (১৮:৮৪)। শব্দটি এখানে আবার এসেছে, তখনও অনির্দিষ্ট, কিন্তু এবার তাঁর নিজের ক্রিয়ার কর্ম হয়ে। দেওয়া ছিল আল্লাহর কাজ, ধরে চলা তাঁর। ছোট্ট ‘ফা’ অক্ষরটি দুটোকে জুড়ে দেয় কোনো বিরতি ছাড়া। যেন দান পাওয়া আর রওনা হওয়া একটাই চলা।"
+          },
+          {
+            "en": "As-Sa'di explains 18:84 and 18:85 in one comment, and his gloss on these two words is brief: he acted on the means Allah had given him, that is, he used them in the way they were meant to be used. Ma'arif al-Qur'an comes at it from another side. His means reached everything, it says, even what would open his way to every region of the world, and yet the first thing he did was to use them to travel towards the west. Where that road ended is the subject of 18:86. This verse only sets him on it.",
+            "bn": "সা'দী ১৮:৮৪ ও ১৮:৮৫ একসঙ্গে এক আলোচনায় ব্যাখ্যা করেন। এই দুই শব্দের ব্যাখ্যা তাঁর কাছে ছোট: আল্লাহ যে উপায়গুলো দিয়েছিলেন, তিনি সেগুলো কাজে লাগালেন, মানে যেভাবে কাজে লাগানোর কথা সেভাবেই লাগালেন। মাআরিফুল কুরআন একই কথায় পৌঁছায় অন্য দিক থেকে। তাঁর উপায় ছিল সব কিছুর, এমনকি দুনিয়ার প্রতিটি অঞ্চলে যাওয়ার পথ খুলে দেওয়ার মতো উপায়ও। তবু প্রথমেই তিনি সেগুলো ব্যবহার করলেন পশ্চিম দিকে সফরের জন্য। সেই পথ কোথায় গিয়ে শেষ হলো, তা ১৮:৮৬ আয়াতের বিষয়। এ আয়াত শুধু তাঁকে পথে নামিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Hamza, Two Verbs",
+          "bn": "এক হামযায় দুই ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "The two words are recited in two ways, and the difference is a single letter. At-Tabari reports that most of the readers of Madina and Basra read fa-ttaba'a, joining the alif and doubling the ta. In that form, he says, the verb means he took a path and travelled, as when one says, I followed so-and-so's track: I went after him and walked behind him. Most of the readers of Kufa read fa-atba'a, with a hamza and a single, light ta, and in their reading, at-Tabari says, the verb means he caught up.",
+            "bn": "এই দুই শব্দ দুইভাবে পড়া হয়, আর পার্থক্যটা মাত্র একটি অক্ষরের। তাবারী জানান, মদীনা ও বসরার অধিকাংশ কারী পড়েছেন ‘ফাত্তাবাআ’: আলিফ যুক্ত করে আর তা অক্ষরে তাশদীদ দিয়ে। তাঁর ব্যাখ্যায় এ রূপে ক্রিয়াটির অর্থ, তিনি পথ ধরলেন ও চললেন। যেমন কেউ বলে, আমি অমুকের পায়ের চিহ্ন ধরে চলেছি, অর্থাৎ তার পিছু পিছু হেঁটেছি। কুফার অধিকাংশ কারী পড়েছেন ‘ফাআতবাআ’: হামযা দিয়ে, তা অক্ষর হালকা রেখে। তাবারী বলেন, এ পাঠে অর্থ দাঁড়ায়: তিনি গিয়ে ধরে ফেললেন।"
+          },
+          {
+            "en": "Al-Qurtubi names the readers. Ibn Amir, Asim, Hamza and al-Kisa'i read the hamza form, and the people of Madina and Abu Amr read the joined form. Al-Baghawi assigns the joined, doubled reading to the people of the Hijaz and Basra and the hamza reading to the rest, and he gives the same split for the later thumma atba'a. The Arabic text shown with this verse carries the hamza form. Both readings are recited, so the question the commentators raise is not which is permitted, but what each one says: did the verb describe a journey, or an arrival?",
+            "bn": "কুরতুবী কারীদের নাম বলেন। ইবন আমির, আসিম, হামযা ও কিসাঈ পড়েছেন হামযাওয়ালা রূপে, আর মদীনার কারীরা ও আবু আমর পড়েছেন যুক্ত রূপে। বাগাভী যুক্ত ও তাশদীদওয়ালা পাঠটি হিজায ও বসরার কারীদের বলে উল্লেখ করেন, আর হামযার পাঠটি বাকিদের। পরের আয়াতগুলোর ‘সুম্মা আতবাআ’-তেও তিনি একই ভাগ দেখান। এখানে আয়াতের যে আরবি পাঠ দেখানো হয়েছে, তাতে হামযার রূপটি আছে। দুটো পাঠই তিলাওয়াত করা হয়। তাই মুফাসসিরদের প্রশ্ন কোনটা জায়েয তা নিয়ে নয়, প্রতিটি পাঠ কী বলে তা নিয়ে। ক্রিয়াটি কি একটি সফরের বর্ণনা, নাকি গন্তব্যে পৌঁছানোর?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Travelling, or Catching Up",
+          "bn": "পথ চলা, না ধরে ফেলা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari judges the joined reading, fa-ttaba'a, the more correct of the two. His reason is what the verse is reporting. It is Allah's account of Dhul-Qarnayn's journey through the land in which He had established him, he says, not an account of his catching up with the sabab; and that, he adds, is how the people of interpretation explained it. Then he gives their glosses, and every one describes a road being walked. For at-Tabari the meaning decides the reading: the verse describes a man travelling, so the travelling verb is the one that fits.",
+            "bn": "তাবারীর বিচারে দুই পাঠের মধ্যে যুক্ত রূপ ‘ফাত্তাবাআ’ বেশি সঠিক। কারণ হিসেবে তিনি দেখান আয়াতটি কী খবর দিচ্ছে। তাঁর ভাষায়, এ হলো আল্লাহর দেওয়া খবর যুলকারনাইনের সফর নিয়ে, সেই ভূমিতে যেখানে আল্লাহ তাঁকে প্রতিষ্ঠা দিয়েছিলেন। সাবাবকে ধরে ফেলার খবর এটি নয়। তিনি যোগ করেন, তাফসীরের আলেমরাও এভাবেই ব্যাখ্যা করেছেন। এরপর তিনি তাঁদের ব্যাখ্যাগুলো আনেন, আর প্রতিটিতেই আছে হেঁটে পার হওয়া এক পথের ছবি। তাবারীর কাছে অর্থই পাঠ ঠিক করে দেয়। আয়াত একজন পথিকের কথা বলছে, তাই চলার ক্রিয়াটিই মানানসই।"
+          },
+          {
+            "en": "Al-Baghawi records that it is said the two readings mean the same, and then states that the sound view is that they differ. With the hamza the sense is he reached and overtook; with the doubled ta it is he travelled. He gives an idiom to show the gap: ma ziltu attabi'uhu hatta atba'tuhu, I kept walking behind him until I caught him. Al-Akhfash, as al-Qurtubi quotes him, holds the opposite: tabi'tuhu and atba'tuhu mean the same, like radiftuhu and ardaftuhu. He cites fa-atba'ahu shihabun thaqib, and a piercing flame pursues him (37:10).",
+            "bn": "বাগাভী ‘বলা হয়’ বলে একটি মত আনেন যে দুই পাঠের অর্থ একই। তারপর বলেন, সঠিক মত হলো দুটোর অর্থ আলাদা। হামযার পাঠে অর্থ: পেয়ে গেলেন, ধরে ফেললেন। তাশদীদের পাঠে অর্থ: চললেন। পার্থক্যটা বোঝাতে তিনি আরবদের একটি কথা আনেন: মা যিলতু আত্তাবিউহু হাত্তা আতবা'তুহু, আমি তার পেছনে পেছনে চলতেই থাকলাম, শেষে তাকে ধরে ফেললাম। কুরতুবীর উদ্ধৃতিতে আখফাশের মত উল্টো। তাঁর কাছে তাবি'তুহু আর আতবা'তুহু একই অর্থের, যেমন রাদিফতুহু আর আরদাফতুহু। প্রমাণ হিসেবে তিনি আনেন: ফাআতবাআহু শিহাবুন সাকিব, তখন এক জ্বলন্ত উল্কা তার পিছু নেয় (৩৭:১০)।"
+          },
+          {
+            "en": "An-Nahhas, as al-Qurtubi quotes him, reports that Abu Ubayd chose the Kufan reading because it belongs to travel, and that Abu Ubayd and al-Asma'i both related a distinction: tabi'ahu and ittaba'ahu when one goes behind without overtaking, atba'ahu when one overtakes. Abu Ubayd set beside it fa-atba'uhum mushriqin, so they pursued them at sunrise (26:60). An-Nahhas would not accept the distinction without a reason or a proof. Nothing in the account of 26:60, he says, has Pharaoh's men catching up; the sea closed over them. All three forms, in his view, mean travel, with or without catching up. The commentators leave the dispute open, and so does this page.",
+            "bn": "কুরতুবী নাহহাসের বরাতে জানান, আবু উবাইদ কুফার পাঠটি বেছে নিয়েছিলেন, কারণ তাঁর মতে সেটি সফরের অর্থ বহন করে। আবু উবাইদ ও আসমাঈ দুজনেই একটি পার্থক্যের কথা বর্ণনা করেছেন: না ধরে শুধু পেছনে চললে বলা হয় তাবিআহু বা ইত্তাবাআহু, আর ধরে ফেললে আতবাআহু। আবু উবাইদ এর পাশে রাখেন: ফাআতবাউহুম মুশরিকীন, তারা সূর্যোদয়ের সময় তাদের পিছু ধাওয়া করল (২৬:৬০)। নাহহাস কোনো কারণ বা প্রমাণ ছাড়া এ পার্থক্য মানতে রাজি নন। তিনি বলেন, ২৬:৬০ আয়াতের ঘটনায় এমন কিছু নেই যে ফিরআউনের লোকেরা তাদের ধরে ফেলেছিল। সমুদ্রই তাদের উপর বন্ধ হয়ে গিয়েছিল। তাঁর মতে তিনটি রূপই সফরের অর্থে, তাতে ধরে ফেলা থাকতেও পারে, না-ও পারে। মুফাসসিররা বিতর্কটা খোলা রেখেছেন, এ লেখাও তা-ই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stations Between East and West",
+          "bn": "পূর্ব-পশ্চিমের মাঝের মনজিল"
+        },
+        "p": [
+          {
+            "en": "What was the sabab he followed? On this verse most of the early glosses are about ground. At-Tabari carries from Ibn Abbas that the sabab is the manzil, the station or stopping place, and al-Baghawi and Ibn Kathir give the same word from him. Mujahid, by two of at-Tabari's chains, said a station and a road between the east and the west; by a third, a road in the earth. Qatada said he followed the stations of the earth and its landmarks, and in Ma'mar's report from him, simply the stations of the earth. Ad-Dahhak said: the stations.",
+            "bn": "যে সাবাবের পেছনে তিনি চললেন, তা কী ছিল? এ আয়াতে প্রথম যুগের ব্যাখ্যাগুলোর বেশিরভাগই মাটির পথ নিয়ে। তাবারী ইবন আব্বাস (রাঃ) থেকে আনেন: সাবাব মানে মনজিল, যাত্রাপথের থামার জায়গা। বাগাভী ও ইবন কাসীরও তাঁর থেকে একই শব্দ আনেন। তাবারীর দুটি সনদে মুজাহিদের কথা: পূর্ব ও পশ্চিমের মাঝে এক মনজিল ও এক পথ। তৃতীয় সনদে: পৃথিবীতে একটি পথ। কাতাদা বলেছেন, তিনি পৃথিবীর মনজিলগুলো আর তার চিহ্নগুলো ধরে চলেছেন। মা'মারের বর্ণনায় কাতাদার কথা আরও ছোট: পৃথিবীর মনজিলগুলো। দাহহাক বলেছেন: মনজিলগুলো।"
+          },
+          {
+            "en": "Ibn Zayd drew the sense from another verse. These, he said, are the asbab of roads, as when Pharaoh said, O Haman, build me a tower that I may reach the ways, the ways of the heavens (40:36 and 40:37); and those, he said, are the roads of the heavens. Al-Baghawi's own gloss is the plainest of all: sababa, that is, a road. So the word that 18:84 used for the gift is read here, by most who comment on it, as a route. The verse pictures a man moving from one stopping place to the next along marks that could be found and followed.",
+            "bn": "ইবন যায়দ অর্থটা নিয়েছেন আরেক আয়াত থেকে। তিনি বলেন, এগুলো পথের আসবাব। যেমন ফিরআউন বলেছিল, হে হামান, আমার জন্য এক উঁচু প্রাসাদ বানাও, যাতে আমি পৌঁছাতে পারি পথগুলোতে, আসমানের পথগুলোতে (৪০:৩৬ ও ৪০:৩৭)। ইবন যায়দের মতে সেখানে অর্থ আসমানের রাস্তা। বাগাভীর নিজের ব্যাখ্যা সবচেয়ে সরল: সাবাবা, অর্থাৎ একটি পথ। তাহলে ১৮:৮৪ আয়াতে যে শব্দ দানের কথা বলেছিল, এখানে বেশিরভাগ ব্যাখ্যাকারের কাছে তা হয়ে গেছে চলার রাস্তা। আয়াতের ছবিটা এমন এক মানুষের, যিনি এক মনজিল থেকে আরেক মনজিলে যাচ্ছেন, এমন সব চিহ্ন ধরে যা খুঁজে পাওয়া যায়, অনুসরণ করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Road Made of Knowing",
+          "bn": "জানার ভেতর দিয়ে পথ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets a second group of readings beside these. Sa'id ibn Jubayr said of fa-atba'a sababa: knowledge. Ibn Kathir adds that Ikrima, Ubayd ibn Ya'la and as-Suddi said the same. On this reading the thing he followed was not first a track on the ground but something he knew, and the travel came out of it. Matar gave a reading that stands between the two groups: landmarks and traces that were there before. On that reading he went by what was already marked on the land.",
+            "bn": "ইবন কাসীর এগুলোর পাশে আরেক দল ব্যাখ্যা রাখেন। সাঈদ ইবন জুবাইর ফাআতবাআ সাবাবা সম্পর্কে বলেছেন: জ্ঞান। ইবন কাসীর যোগ করেন, ইকরিমা, উবাইদ ইবন ইয়া'লা ও সুদ্দীও একই কথা বলেছেন। এ ব্যাখ্যায় তিনি যা অনুসরণ করেছেন তা প্রথমে মাটির উপরের কোনো রাস্তা নয়, বরং এমন কিছু যা তিনি জানতেন। সফর এসেছে সেই জানা থেকে। মাতারের ব্যাখ্যা দুই দলের মাঝামাঝি: আগে থেকে থাকা চিহ্ন আর নিদর্শন। এ ব্যাখ্যায় তিনি চলেছেন ভূমিতে আগে থেকেই আঁকা চিহ্ন ধরে।"
+          },
+          {
+            "en": "These readings do not clash as sharply as the two readings of the verb. A road on the ground and a knowledge of the way are two sides of one journey. No one crosses a land without knowing where its stations lie, and knowing them helps no one who never sets out. 18:84 has already set out why so many read the gift itself as knowledge. On this verse the question is narrower, what he took hold of when he moved, and the commentators answer with a track, a station, a landmark or a piece of knowledge.",
+            "bn": "ক্রিয়ার দুই পাঠের মতো এই ব্যাখ্যাগুলোর মধ্যে তেমন টানাপোড়েন নেই। মাটির উপরের পথ আর পথের জ্ঞান একই সফরের দুই দিক। কোথায় কোথায় মনজিল, তা না জেনে কেউ কোনো দেশ পার হতে পারে না। আবার যে কখনো বের হয় না, এই জানা তার কোনো কাজে আসে না। দানটাকেই কেন এত জন জ্ঞান বলে পড়েছেন, সে আলোচনা ১৮:৮৪ আয়াতে হয়ে গেছে। এ আয়াতে প্রশ্নটা আরও সরু: চলার সময় তিনি কী ধরে এগোলেন? মুফাসসিরদের উত্তরে আসে একটি রাস্তা, একটি মনজিল, একটি চিহ্ন, কিংবা এক টুকরো জ্ঞান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Means Among Many",
+          "bn": "অনেক উপায়ের মধ্যে একটি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi, glossing the joined reading, writes: he followed a sabab from among the asbab he had been given. The wording of the two verses bears this out. In 18:84 the means are of everything; here he follows a means, one. He held more roads than he took, and he took one at a time. The Muyassar says what kind of following it was: he took up those means and roads bi-jiddin wa-jtihad, with diligence and effort. The verb does not describe drifting. It describes a man who chose a route and kept to it with his whole strength.",
+            "bn": "কুরতুবী যুক্ত পাঠের ব্যাখ্যায় লেখেন: তাঁকে যে আসবাব দেওয়া হয়েছিল, তার মধ্য থেকে একটি সাবাব তিনি অনুসরণ করলেন। দুই আয়াতের শব্দও এ কথার সাক্ষী। ১৮:৮৪ আয়াতে উপায় ছিল সব কিছুর, আর এখানে তিনি অনুসরণ করছেন একটি উপায়। তাঁর হাতে যত পথ ছিল, সবগুলো তিনি ধরেননি, ধরেছেন একবারে একটি। মুয়াসসার বলে দেয় সে চলা কেমন ছিল: তিনি সেই উপায় আর পথগুলো ধরেছিলেন বিজিদ্দিন ওয়াজতিহাদ, অর্থাৎ নিষ্ঠা আর পরিশ্রম নিয়ে। ক্রিয়াটি উদ্দেশ্যহীন ঘোরাঘুরির ছবি নয়। এ এমন এক মানুষের ছবি, যিনি একটা পথ বেছে নিয়ে সর্বশক্তি দিয়ে তাতে লেগে থেকেছেন।"
+          },
+          {
+            "en": "As-Sa'di's comment on the pair, which 18:84 treats at length, rests on two conditions: ability over the true means, and acting on it. Where both meet, he says, the aim is reached, and where either is missing it is not. This verse is the moment the second condition is met. The man has been given; now he stands up and goes. Ma'arif al-Qur'an marks the same moment by its order: of all the means he held, the first he put to use was the road west. A gift held and never used is, in as-Sa'di's terms, an aim not reached.",
+            "bn": "দুই আয়াত নিয়ে সা'দীর যে আলোচনা ১৮:৮৪ আয়াতে বিস্তারিত এসেছে, তার ভিত্তি দুটি শর্ত: আসল উপায়ের উপর সামর্থ্য, আর সে অনুযায়ী কাজ। দুটো একসঙ্গে হলে লক্ষ্য অর্জিত হয়। দুটো না থাকলে, কিংবা একটিও না থাকলে, হয় না। এ আয়াত সেই মুহূর্ত, যখন দ্বিতীয় শর্তটা পূরণ হয়। মানুষটিকে দেওয়া হয়ে গেছে, এবার তিনি উঠে দাঁড়িয়ে রওনা দেন। মাআরিফুল কুরআন একই মুহূর্ত চিহ্নিত করে ঘটনার ক্রম দিয়ে: তাঁর হাতের সব উপায়ের মধ্যে প্রথম যেটা কাজে লাগল, তা পশ্চিমের পথ। সা'দীর ভাষায় ভাবলে, হাতে পাওয়া কিন্তু কখনো কাজে না লাগানো দান মানে এমন লক্ষ্য, যা অর্জিত হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Phrase That Comes Back",
+          "bn": "যে বাক্য বারবার ফেরে"
+        },
+        "p": [
+          {
+            "en": "The same two words return twice more, each time opened by thumma, then: thumma atba'a sababa at 18:89, before the journey to the rising of the sun in 18:90, and again at 18:92, before the third journey. Al-Baghawi's note on the readings already reaches the later thumma atba'a. The repetition gives the story its frame: three journeys, each begun with the same short sentence, so that a listener learns to hear it as the sound of setting out. What happens at the end of each road belongs to the verses that follow it, not to this one.",
+            "bn": "এই দুই শব্দ আরও দুবার ফিরে আসে, প্রতিবার ‘সুম্মা’, অর্থাৎ তারপর, দিয়ে শুরু হয়ে। ১৮:৮৯ আয়াতে সুম্মা আতবাআ সাবাবা আসে ১৮:৯০ আয়াতের সূর্যোদয়ের স্থানের সফরের আগে। আবার আসে ১৮:৯২ আয়াতে, তৃতীয় সফরের আগে। পাঠভেদ নিয়ে বাগাভীর আলোচনা পরের ‘সুম্মা আতবাআ’ পর্যন্ত গড়ায়। এই পুনরাবৃত্তিই কাহিনিকে কাঠামো দেয়: তিনটি সফর, প্রতিটির শুরুতে একই ছোট বাক্য। ফলে শ্রোতা বাক্যটি শুনলেই বুঝে নেয়, আবার যাত্রা শুরু হলো। প্রতিটি পথের শেষে কী ঘটল, তা এ আয়াতের বিষয় নয়, পরের আয়াতগুলোর।"
+          },
+          {
+            "en": "The verse gives no distance, no date and no route that could be drawn on a map, and the commentaries fetched for it add none. Nor do they attach any hadith to these two words, so there is no sound narration on this verse to report. Who Dhul-Qarnayn was is taken up under 18:84 and left unsettled there; nothing here settles it. The verse reports one man's journey within his own story and licenses no claim over any land or people today. What it does give is enough for a reader: a man who was given much, and went.",
+            "bn": "আয়াতটি কোনো দূরত্ব, কোনো তারিখ বা মানচিত্রে আঁকার মতো কোনো রাস্তা দেয় না। এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, সেগুলোও তা যোগ করে না। এই দুই শব্দের সঙ্গে তারা কোনো হাদীসও জোড়েনি, তাই এ আয়াত নিয়ে বলার মতো কোনো সহীহ বর্ণনা নেই। যুলকারনাইন কে ছিলেন, সে প্রশ্ন ১৮:৮৪ আয়াতের আলোচনায় এসেছে এবং সেখানে অমীমাংসিত রয়ে গেছে। এখানেও তার মীমাংসা নেই। আয়াতটি তাঁর নিজের কাহিনির ভেতরে একজন মানুষের সফরের খবর দেয়। আজকের কোনো ভূমি বা জাতির উপর কোনো দাবির অনুমতি তা দেয় না। পাঠকের জন্য যা দেয় তা-ই যথেষ্ট: অনেক কিছু পাওয়া একজন মানুষ, যিনি রওনা হলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking What You Were Given",
+          "bn": "যা পেয়েছেন, তা নিয়ে হাঁটুন"
+        },
+        "p": [
+          {
+            "en": "The order of the two verses is the order of most good work. First comes what is given: health, a skill, a teacher, an opening, the time to use it. Then comes the choice of one road among the many that the gift makes possible, and the effort to keep to it. The Muyassar's word diligence matters here. It is easy to admire one's means, or to wait until all of them can be used at once. The verse records neither of those. It records a man taking up one means and going, and the next verse finds him far along it.",
+            "bn": "এই দুই আয়াতের ক্রমই বেশিরভাগ ভালো কাজের ক্রম। প্রথমে আসে দান: সুস্থতা, কোনো দক্ষতা, একজন শিক্ষক, একটা সুযোগ, সেটা কাজে লাগানোর সময়। তারপর আসে বাছাই। দান যত পথ খুলে দেয়, তার মধ্য থেকে একটি বেছে নিতে হয়, আর তাতে লেগে থাকার পরিশ্রম করতে হয়। মুয়াসসারের ‘নিষ্ঠা’ শব্দটি এখানে গুরুত্বপূর্ণ। নিজের উপায়গুলো দেখে মুগ্ধ হওয়া সহজ। সবগুলো একসঙ্গে কাজে লাগানোর অপেক্ষায় বসে থাকাও সহজ। আয়াত এর কোনোটার কথা বলে না। বলে এমন একজনের কথা, যিনি একটি উপায় হাতে নিয়ে রওনা দিলেন। আর পরের আয়াতে দেখা যায়, সে পথে তিনি অনেক দূর এগিয়ে গেছেন।"
+          },
+          {
+            "en": "The dispute over the reading adds its own reflection without being settled. Read with at-Tabari, the verse dwells on the walking: he went after the road. Read with al-Baghawi's sense of the hamza, it dwells on the reaching: he caught up with it. A believer needs both, the patience to walk behind a means for a long time and the readiness to take hold of it when it comes within reach. Under either reading, the means were given first. Whatever road we take, we walk it by a leave that came before our first step.",
+            "bn": "পাঠ নিয়ে মতভেদের মীমাংসা না করেও তা থেকে একটা ভাবনা আসে। তাবারীর পাঠে আয়াতের জোর চলার উপর: তিনি পথের পেছনে চললেন। হামযার পাঠে বাগাভী যে অর্থ দেন, তাতে জোর পৌঁছানোর উপর: তিনি পথটা ধরে ফেললেন। মুমিনের দুটোই লাগে। লম্বা সময় ধরে কোনো উপায়ের পেছনে ধৈর্য নিয়ে হাঁটা, আর নাগালে এলে তা আঁকড়ে ধরার প্রস্তুতি। যে পাঠই ধরুন, উপায়গুলো দেওয়া হয়েছিল আগে। আমরা যে পথেই চলি, চলি এমন এক অনুমতিতে, যা আমাদের প্রথম কদমের আগেই এসে গেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "18:87": {
     "sections": [
       {
