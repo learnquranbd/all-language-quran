@@ -6903,6 +6903,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:93": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Debate Gives Way",
+          "bn": "তর্ক থেমে দোয়ার শুরু"
+        },
+        "p": [
+          {
+            "en": "Qul rabbi imma turiyanni ma yu'adun: say, my Lord, if You should show me what they are promised. The verse is six Arabic words and only half a sentence; its answer stands in the next verse. It follows a passage of argument. Verse 23:91 denied that Allah took a son or had any god beside Him, and 23:92 closed on Him as Knower of the unseen and the witnessed, exalted above what they associate with Him. The debate ends there, and a prayer begins.",
+            "bn": "কুল রাব্বি ইম্মা তুরিয়ান্নী মা ইউআদূন: বলো, হে আমার রব, তুমি যদি আমাকে দেখাও যার প্রতিশ্রুতি তাদের দেওয়া হচ্ছে। আরবিতে আয়াতটি মাত্র ছয়টি শব্দের, আর বাক্যটিও অর্ধেক। বাকি অংশ, অর্থাৎ শর্তের জবাব, আছে পরের আয়াতে। এর আগে চলেছে একটানা যুক্তির পালা। ২৩:৯১ আয়াত নাকচ করেছে যে আল্লাহ কোনো সন্তান নিয়েছেন বা তাঁর সঙ্গে আর কোনো ইলাহ আছে। ২৩:৯২ আয়াত শেষ হয়েছে এই কথায় যে তিনি গায়েব ও দৃশ্যমান সবকিছুর জ্ঞানী, তারা যা শরীক করে তার বহু ঊর্ধ্বে। তর্ক সেখানেই শেষ। এবার শুরু হয় দোয়া।"
+          },
+          {
+            "en": "As-Sa'di, who explains 23:93 and 23:94 together, describes the turn. When Allah had set out His great proofs against the deniers, and they neither paid attention to them nor yielded, the punishment became due upon them and they were promised its coming down. Then Allah directed His Messenger to say these words. At-Tabari reads the opening plainly as Allah speaking to His Prophet Muhammad ﷺ: say, O Muhammad. The instruction is addressed to one man, and it reaches every reader through the recitation.",
+            "bn": "সা'দী ২৩:৯৩ ও ২৩:৯৪ আয়াত একসঙ্গে ব্যাখ্যা করেন, আর এই মোড়টা তিনি এভাবে দেখান। আল্লাহ অস্বীকারকারীদের সামনে তাঁর বড় বড় প্রমাণ দাঁড় করালেন। তারা সেদিকে ফিরেও তাকাল না, মেনেও নিল না। ফলে শাস্তি তাদের প্রাপ্য হয়ে গেল, আর তা নেমে আসার প্রতিশ্রুতি তাদের দেওয়া হলো। তখন আল্লাহ তাঁর রাসূলকে এই কথাগুলো বলতে শেখালেন। তাবারীর কাছে শুরুটা সোজা: আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে বলছেন, হে মুহাম্মাদ, তুমি বলো। নির্দেশ একজনকে দেওয়া, কিন্তু তিলাওয়াতের মধ্য দিয়ে তা পৌঁছে যায় প্রত্যেক পাঠকের কাছে।"
+          },
+          {
+            "en": "Al-Qurtubi gives the reason for the opening command in a short clause: He is teaching him what to pray with. Ibn Kathir names the moment the prayer is for: Allah commands His Prophet to make this supplication when punishments descend. So the words are not the Prophet's ﷺ own reaction to his opponents, and not a request he composed for himself. Allah supplies the very phrasing, and the person addressed has only to say it. That changes how the rest of the verse should be heard.",
+            "bn": "শুরুর এই 'বলো' কেন, কুরতুবী তা ছোট্ট এক বাক্যে বলে দেন: আল্লাহ তাঁকে শেখাচ্ছেন কী বলে দোয়া করতে হবে। দোয়াটি কোন সময়ের জন্য, ইবন কাসীর তা জানান। শাস্তি যখন নেমে আসে, তখন এই দোয়া করতে আল্লাহ তাঁর নবীকে আদেশ দিচ্ছেন। কাজেই কথাগুলো প্রতিপক্ষের প্রতি নবী ﷺ-এর নিজের প্রতিক্রিয়া নয়, তাঁর নিজের বানানো আবেদনও নয়। শব্দগুলো আল্লাহই জুগিয়ে দিচ্ছেন। যাঁকে বলা হচ্ছে, তাঁর কাজ শুধু তা উচ্চারণ করা। আয়াতের বাকি অংশ শুনতে হবে এই কথা মাথায় রেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Condition Left Open",
+          "bn": "খোলা রেখে দেওয়া শর্ত"
+        },
+        "p": [
+          {
+            "en": "The prayer opens with rabbi, my Lord, and al-Qurtubi glosses it as ya rabb, O Lord. It is a direct call, with nothing standing between the caller and the Lord called. The same word opens 23:94, so each half of the one request begins by calling Him. Then imma turiyanni. Al-Qurtubi and al-Baghawi both explain it as in araytani, if You show me, using the plain word for if. The verse sets a condition, and the speaker is the one who may be shown.",
+            "bn": "দোয়ার শুরু 'রাব্বি' দিয়ে, অর্থাৎ হে আমার রব। কুরতুবী এর ব্যাখ্যা দেন 'ইয়া রাব্ব', হে রব। সরাসরি ডাক, যে ডাকছে আর যাঁকে ডাকা হচ্ছে, তাঁদের মাঝে কেউ নেই। ২৩:৯৪ আয়াতও শুরু হয়েছে এই একই শব্দে। ফলে একটি আবেদনের দুই অংশই শুরু হয় তাঁকে ডেকে। এরপর 'ইম্মা তুরিয়ান্নী'। কুরতুবী ও বাগাভী দুজনেই এর ব্যাখ্যা করেন 'ইন আরাইতানী', অর্থাৎ যদি তুমি আমাকে দেখাও। এখানে 'যদি' বোঝাতে সাধারণ শব্দটিই তাঁরা ব্যবহার করেন। আয়াতটি একটি শর্ত বসায়, আর দেখানো হতে পারে স্বয়ং বক্তাকে।"
+          },
+          {
+            "en": "As-Sa'di widens the condition into time: at whatever moment You show me their punishment and bring me to witness it. Ibn Kathir explains it as: if You punish them while I am witnessing that. Neither reading says that he will see it. The condition is left open, and nothing in the six words promises the Prophet ﷺ a view of his opponents' end. He is taught what to ask if it should happen while he is present, and the timing stays with the Lord who is being asked.",
+            "bn": "সা'দী শর্তটিকে সময়ের দিকে ছড়িয়ে দেন: যে মুহূর্তেই তুমি আমাকে তাদের শাস্তি দেখাও এবং আমাকে তার সাক্ষী বানাও। ইবন কাসীরের ব্যাখ্যা: তুমি যদি তাদের শাস্তি দাও আর আমি তা চোখের সামনে দেখি। দুই ব্যাখ্যার কোনোটিই বলে না যে তিনি তা দেখবেনই। শর্তটা খোলা রাখা হয়েছে। প্রতিপক্ষের পরিণতি নিজের চোখে দেখার কোনো প্রতিশ্রুতি এই ছয়টি শব্দে নবী ﷺ-কে দেওয়া হয়নি। তাঁকে শুধু শেখানো হচ্ছে, তিনি উপস্থিত থাকতেই যদি তা ঘটে, তখন কী চাইতে হবে। আর কবে ঘটবে, সে ফয়সালা তাঁরই হাতে, যাঁর কাছে চাওয়া হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Promised, With No Promiser Named",
+          "bn": "প্রতিশ্রুতি আছে, দাতার নাম নেই"
+        },
+        "p": [
+          {
+            "en": "Ma yu'adun: what they are promised. The verb is passive, and the verse says neither who made the promise nor what it holds. The commentators fill both gaps in the same way. At-Tabari: what You promise them of Your punishment. Al-Baghawi: what You have threatened them with of punishment. Al-Qurtubi: what they are promised of the punishment. The Muyassar follows at-Tabari almost word for word. In every gloss the one who promised is Allah, and what was promised is punishment.",
+            "bn": "মা ইউআদূন: যার প্রতিশ্রুতি তাদের দেওয়া হচ্ছে। ক্রিয়াটিতে কর্তার নাম নেই। কে প্রতিশ্রুতি দিল আর তাতে কী আছে, আয়াত কোনোটাই বলে না। তাফসীরকারেরা দুটো ফাঁকই একইভাবে পূরণ করেন। তাবারী বলেন: তোমার যে শাস্তির প্রতিশ্রুতি তুমি তাদের দিচ্ছ। বাগাভী বলেন: যে শাস্তির ভয় তুমি তাদের দেখিয়েছ। কুরতুবী বলেন: শাস্তির যে প্রতিশ্রুতি তাদের দেওয়া হচ্ছে। মুয়াসসার প্রায় হুবহু তাবারীর কথাই বলে। প্রতিটি ব্যাখ্যায় প্রতিশ্রুতিদাতা আল্লাহ, আর প্রতিশ্রুত বিষয় শাস্তি।"
+          },
+          {
+            "en": "Two verses on, the passive is resolved by the speaker Himself. Wa inna 'ala an nuriyaka ma na'iduhum la-qadirun: and indeed, We are able to show you what We promise them (23:95). What the Prophet ﷺ was taught to call what they are promised comes back as what We promise them. The One who teaches the prayer is the One who made the promise, and He answers in the first person. The words of the request and the words of the reply come from the same Lord.",
+            "bn": "দুই আয়াত পরে বক্তা নিজেই সেই না-বলা কর্তার পরিচয় দেন। ওয়া ইন্না আলা আন নুরিয়াকা মা নাইদুহুম লাকাদিরূন: আর আমি তাদের যার প্রতিশ্রুতি দিই, তা তোমাকে দেখাতে আমি অবশ্যই সক্ষম (২৩:৯৫)। নবী ﷺ-কে যা বলতে শেখানো হয়েছিল 'তাদের যার প্রতিশ্রুতি দেওয়া হচ্ছে', সেটাই ফিরে আসে 'আমি তাদের যার প্রতিশ্রুতি দিই' হয়ে। যিনি দোয়া শেখান, প্রতিশ্রুতিও তাঁরই। জবাবও তিনি দেন নিজেই, 'আমি' বলে। আবেদনের শব্দ আর জবাবের শব্দ, দুটোই আসে একই রবের কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Answer Waiting in 23:94",
+          "bn": "জবাব অপেক্ষা করছে ২৩:৯৪-এ"
+        },
+        "p": [
+          {
+            "en": "A condition needs its answer, and 23:94 gives it: rabbi fa-la taj'alni fi al-qawmi az-zalimin, my Lord, then do not place me among the wrongdoing people. Ibn Kathir joins the two in one paraphrase: if You punish them while I am witnessing that, then do not make me one of them. The request is not to be shown the punishment, and not to have it hastened. The one thing asked for is to be outside it when it falls.",
+            "bn": "শর্ত থাকলে তার জবাবও থাকে, আর সেটা দেয় ২৩:৯৪: রাব্বি ফালা তাজআলনী ফিল কাওমিয যালিমীন, তাহলে হে আমার রব, আমাকে যালিম সম্প্রদায়ের মধ্যে রেখো না। ইবন কাসীর দুই আয়াতকে এক বাক্যে জুড়ে দেন: তুমি যদি তাদের শাস্তি দাও আর আমি তা দেখি, তাহলে আমাকে তাদের একজন কোরো না। এখানে শাস্তি দেখতে চাওয়া হচ্ছে না, তা তাড়াতাড়ি আনার আবদারও নেই। চাওয়া একটাই: শাস্তি যখন নামবে, তিনি যেন তার বাইরে থাকেন।"
+          },
+          {
+            "en": "At-Tabari spells out what being placed among them would mean. Do not destroy me with what You destroy them with; rescue me from Your punishment and Your displeasure; do not place me among the polytheist people; but make me one of those You are pleased with, among Your friends. The Muyassar, which explains 23:93 and 23:94 as one unit, keeps the same steps and calls the people the polytheist, wrongdoing people. Both close on a request for a place among those He is pleased with.",
+            "bn": "তাদের মধ্যে রাখার মানে কী, তাবারী তা খুলে বলেন। যা দিয়ে তুমি তাদের ধ্বংস করবে, তা দিয়ে আমাকে ধ্বংস কোরো না। তোমার শাস্তি ও তোমার অসন্তোষ থেকে আমাকে বাঁচাও। মুশরিক সম্প্রদায়ের মধ্যে আমাকে রেখো না। বরং তোমার বন্ধুদের মধ্যে যাদের উপর তুমি সন্তুষ্ট, আমাকে তাদের একজন করো। মুয়াসসার ২৩:৯৩ ও ২৩:৯৪ আয়াতকে এক সঙ্গে ব্যাখ্যা করে, ধাপগুলোও রাখে একই, আর সম্প্রদায়টিকে বলে মুশরিক যালিম সম্প্রদায়। দুই ব্যাখ্যাই শেষ হয় একটি চাওয়ায়: যাদের উপর তিনি সন্তুষ্ট, তাদের মাঝে একটু জায়গা।"
+          },
+          {
+            "en": "That last clause adds something the verse leaves unsaid. The words of 23:94 only ask not to be put in one company; at-Tabari and the Muyassar read them as asking also to be put in another. Safety in their reading is not a gap between two groups but a belonging. To be kept away from those who earned the punishment is to be counted with those who earned His pleasure, and the prayer, as they paraphrase it, asks for both together.",
+            "bn": "শেষের এই অংশটা আয়াতে সরাসরি বলা নেই, ব্যাখ্যায় যোগ হয়েছে। ২৩:৯৪ আয়াতের শব্দ শুধু একটি দলের মধ্যে না রাখার আবেদন জানায়। তাবারী ও মুয়াসসার তা পড়েন আরেক দলে ঠাঁই পাওয়ার আবেদন হিসেবেও। তাঁদের পাঠে নিরাপত্তা মানে দুই দলের মাঝখানে ঝুলে থাকা নয়, কোনো এক দলের হয়ে যাওয়া। যারা শাস্তির যোগ্য হয়েছে তাদের থেকে আলাদা থাকা মানেই যারা তাঁর সন্তুষ্টি পেয়েছে তাদের সঙ্গে গোনা হওয়া। তাঁদের ব্যাখ্যায় দোয়াটি দুটোই একসঙ্গে চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Punishment Spreads Wide",
+          "bn": "শাস্তি যখন সবাইকে ছোঁয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads 'do not place me among them' in two layers. Protect me and have mercy on me, he paraphrases, from the sins with which You have tried them, the sins that bring punishments down; and shield me as well from the punishment that comes down on them. He gives the reason in one clause: a general punishment, when it descends, takes in the disobedient and others with them. The request covers the cause and the consequence together.",
+            "bn": "'আমাকে তাদের মধ্যে রেখো না' কথাটি সা'দী দুই স্তরে পড়েন। প্রথমত, যেসব গুনাহ দিয়ে তুমি তাদের পরীক্ষায় ফেলেছ, যে গুনাহ শাস্তি ডেকে আনে, তা থেকে আমাকে রক্ষা করো, আমার উপর রহম করো। দ্বিতীয়ত, তাদের উপর যে শাস্তি নামবে, তা থেকেও আমাকে আগলে রাখো। কারণটা তিনি বলেন একটি বাক্যেই: ব্যাপক শাস্তি যখন নামে, তখন নাফরমান আর অন্যদের, সবাইকেই ঘিরে ফেলে। ফলে আবেদনটা কারণ আর পরিণতি, দুটোকেই একসঙ্গে ধরে।"
+          },
+          {
+            "en": "This reading needs careful handling. Nothing here suggests that the Prophet ﷺ could be counted among the wrongdoers. Al-Qurtubi's note frames the verse from its first word: Allah is teaching him what to pray with. The words are a supplication given by his Lord, the speech of a servant before the One he serves, and what they contain is a request for protection. Nothing in them is a confession, and none of the commentators read here treats them as one.",
+            "bn": "এই ব্যাখ্যা সাবধানে ধরতে হয়। নবী ﷺ যালিমদের দলে গণ্য হতে পারতেন, এমন ইঙ্গিত এখানে কোথাও নেই। কুরতুবীর মন্তব্য প্রথম শব্দ থেকেই আয়াতটিকে একটা কাঠামোয় বসিয়ে দেয়: আল্লাহ তাঁকে শেখাচ্ছেন কী বলে দোয়া করতে হবে। কথাগুলো তাঁর রবেরই দেওয়া দোয়া। মনিবের সামনে বান্দার কথা, আর তার বিষয় হলো হেফাজতের আবেদন। এতে কোনো দোষ স্বীকার নেই। এখানে যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই একে দোষ স্বীকার হিসেবে পড়েনি।"
+          },
+          {
+            "en": "What as-Sa'di's clause gives every other reader is the shape of the danger. A punishment that falls on a whole people does not sort them one by one as it lands. That is why the prayer, in his reading, asks for two protections at once: from the wrongdoing that invites it, and from what it brings when it comes. Someone who avoids a community's sins but never asks to be shielded from its fate has prayed only half of what he finds here.",
+            "bn": "সা'দীর এই কথা থেকে বাকি সব পাঠক বিপদের চেহারাটা চিনে নিতে পারেন। গোটা জাতির উপর যে শাস্তি নামে, তা নামার সময় একজন একজন করে বেছে নেয় না। তাই তাঁর ব্যাখ্যায় দোয়াটি একসঙ্গে দুটো হেফাজত চায়। এক, যে অন্যায় শাস্তি ডেকে আনে তা থেকে। দুই, শাস্তি এসে পড়লে যা ঘটে তা থেকে। কেউ যদি সমাজের গুনাহ এড়িয়ে চলে, অথচ সেই সমাজের পরিণতি থেকে বাঁচার দোয়া কখনো না করে, তবে সা'দী এখানে যা দেখান, তার অর্ধেকই সে চাইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taken Before the Trial",
+          "bn": "ফিতনার আগেই তুলে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir supports his reading with a narration which, he says, Imam Ahmad and at-Tirmidhi recorded and at-Tirmidhi graded sahih. Ahmad's wording was not checked for this page. At-Tirmidhi's is in his Jami', number 3235, from Mu'adh ibn Jabal (RA). It is a long report: the Prophet ﷺ came late to the dawn prayer, and afterwards told the people what he had seen when sleep overtook him in his night prayer. Near its end he is told to ask.",
+            "bn": "ইবন কাসীর তাঁর ব্যাখ্যার পক্ষে একটি বর্ণনা আনেন। তিনি বলেন, ইমাম আহমাদ ও তিরমিযী এটি বর্ণনা করেছেন, আর তিরমিযী একে সহীহ বলেছেন। আহমাদের শব্দগুলো এই লেখার জন্য যাচাই করা হয়নি। তিরমিযীর বর্ণনাটি তাঁর জামি' গ্রন্থে, ৩২৩৫ নম্বরে, মুআয ইবন জাবাল (রাঃ) থেকে। দীর্ঘ বর্ণনা। নবী ﷺ ফজরের নামাজে আসতে দেরি করেছিলেন। পরে তিনি লোকদের জানান, রাতের নামাজে তন্দ্রা এসে গেলে তিনি কী দেখেছিলেন। বর্ণনার শেষ দিকে তাঁকে বলা হয়, চাও।"
+          },
+          {
+            "en": "In at-Tirmidhi's wording: \"He said: 'Ask.' I said: 'O Allah! I ask of you the doing of the good deeds, avoiding the evil deeds, loving the poor, and that You forgive me, and have mercy upon me. And when You have willed Fitnah in the people, then take me without the Fitnah.'\" The prayer then goes on to ask for His love. At-Tirmidhi grades the hadith hasan sahih.",
+            "bn": "তিরমিযীর ভাষায়: \"তিনি বললেন: চাও। আমি বললাম: হে আল্লাহ, আমি তোমার কাছে চাই ভালো কাজ করা, মন্দ কাজ ছেড়ে দেওয়া, মিসকীনদের ভালোবাসা, আর চাই তুমি আমাকে মাফ করো, আমার উপর রহম করো। আর যখন তুমি কোনো জাতিকে ফিতনায় ফেলতে চাও, তখন ফিতনায় না পড়া অবস্থায় আমাকে তুলে নিও।\" (আমাদের অনুবাদ) এরপর দোয়াটি এগিয়ে যায় তাঁর ভালোবাসা চাওয়ার দিকে। তিরমিযী হাদীসটিকে হাসান সহীহ বলেছেন।"
+          },
+          {
+            "en": "Two cautions keep the narration in its place. Ibn Kathir's wording, fa-tawaffani ilayka ghayra maftun, differs slightly from at-Tirmidhi's, which reads fa-tawaffani ghayra maftun; the quotation above is at-Tirmidhi's alone. And the report is not about this verse. It is not given as the occasion of 23:93, and no tafsir fetched for the verse names an occasion at all. Ibn Kathir brings it as a parallel: in both, the person praying asks to be kept apart when trial or punishment falls on others.",
+            "bn": "বর্ণনাটিকে তার জায়গায় রাখতে দুটি সতর্কতা দরকার। ইবন কাসীরের উদ্ধৃতিতে আছে 'ফাতাওয়াফফানী ইলাইকা গাইরা মাফতূন', আর তিরমিযীর শব্দ 'ফাতাওয়াফফানী গাইরা মাফতূন'। পার্থক্য সামান্য, তবে উপরের উদ্ধৃতি শুধু তিরমিযীর। দ্বিতীয়ত, বর্ণনাটি এই আয়াত নিয়ে নয়। ২৩:৯৩ নাযিলের উপলক্ষ হিসেবে একে আনা হয়নি, আর এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই নাযিলের কোনো উপলক্ষ উল্লেখ করে না। ইবন কাসীর এটি আনেন সমান্তরাল দোয়া হিসেবে। দুটোতেই দোয়াকারী চায়, অন্যদের উপর ফিতনা বা শাস্তি নামলে সে যেন আলাদা থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Able to Show, Free to Wait",
+          "bn": "দেখাতে সক্ষম, দেরিতেও স্বাধীন"
+        },
+        "p": [
+          {
+            "en": "The reply comes at once in 23:95: and indeed, We are able to show you what We promise them. Ibn Kathir explains it: if We willed, We could show you the punishment and the test that We will send upon them. The reply settles the ability and leaves the choice open. It does not say when, and it does not promise that he will see it. Nothing stands between the promise and its fulfilment except the will of Him who made it.",
+            "bn": "জবাব আসে সঙ্গে সঙ্গে, ২৩:৯৫ আয়াতে: আর আমি তাদের যার প্রতিশ্রুতি দিই, তা তোমাকে দেখাতে আমি অবশ্যই সক্ষম। ইবন কাসীর এর ব্যাখ্যা দেন: আমি চাইলে তাদের উপর যে শাস্তি ও পরীক্ষা পাঠাব, তা তোমাকে দেখাতে পারি। জবাবটি সক্ষমতার প্রশ্ন মিটিয়ে দেয়, কিন্তু সিদ্ধান্ত খোলা রাখে। কবে, তা বলে না। তিনি দেখবেনই, এমন কথাও দেয় না। প্রতিশ্রুতি আর তার পূরণের মাঝে আছে কেবল প্রতিশ্রুতিদাতার ইচ্ছা।"
+          },
+          {
+            "en": "Then, without a pause, the passage turns from the deniers' end to the Prophet's ﷺ own conduct. Verse 23:96 tells him to repel evil with what is better, and Ibn Kathir there cites 41:34 and 41:35; 23:97 and 23:98 teach refuge from the devils. Those verses have their own pages. Here it is enough to see the order: a prayer for safety from the punishment, a reassurance that Allah is able, and then an instruction on how to meet the very people who are threatened.",
+            "bn": "এরপর কোনো বিরতি ছাড়াই আলোচনা অস্বীকারকারীদের পরিণতি থেকে ঘুরে যায় নবী ﷺ-এর নিজের আচরণের দিকে। ২৩:৯৬ আয়াত তাঁকে বলে মন্দকে প্রতিহত করতে যা উত্তম তা দিয়ে, আর ইবন কাসীর সেখানে ৪১:৩৪ ও ৪১:৩৫ আয়াত উল্লেখ করেন। ২৩:৯৭ ও ২৩:৯৮ আয়াত শেখায় শয়তানদের থেকে আশ্রয় চাওয়া। এসব আয়াতের আলোচনা আলাদা পাতায় আছে। এখানে শুধু ক্রমটা খেয়াল করার মতো। প্রথমে শাস্তি থেকে হেফাজতের দোয়া, তারপর আশ্বাস যে আল্লাহ সক্ষম, তারপর নির্দেশ: যাদের সতর্ক করা হচ্ছে, সেই মানুষদের সঙ্গেই কেমন আচরণ করতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Threat Was Spoken To",
+          "bn": "সতর্কবাণী কাদের উদ্দেশে"
+        },
+        "p": [
+          {
+            "en": "The people this verse speaks of are named by its context. At-Tabari and the Muyassar call them these polytheists, and as-Sa'di calls them the deniers before whom the proofs were set out. Verse 23:90 has just given the charge: rather, We have brought them the truth, and indeed they are liars. The verse describes a threat to those who denied the Messenger in his own time. It names no one living, and it licenses no one to declare any present community the object of that promise.",
+            "bn": "এ আয়াত কাদের কথা বলছে, তা প্রসঙ্গ থেকেই বোঝা যায়। তাবারী ও মুয়াসসার তাদের বলেন 'এই মুশরিকরা'। সা'দী বলেন সেই অস্বীকারকারীরা, যাদের সামনে প্রমাণ তুলে ধরা হয়েছিল। অভিযোগটা ঠিক আগে ২৩:৯০ আয়াতে এসেছে: বরং আমি তাদের কাছে সত্য নিয়ে এসেছি, আর তারা অবশ্যই মিথ্যাবাদী। আয়াতটি বর্ণনা করে রাসূলের সময়ে তাঁকে যারা অস্বীকার করেছিল, তাদের প্রতি একটি সতর্কবাণী। আজকের কোনো জীবিত মানুষের নাম এতে নেই। বর্তমানের কোনো সম্প্রদায়কে সেই প্রতিশ্রুত শাস্তির লক্ষ্য ঘোষণা করার অনুমতিও এ আয়াত কাউকে দেয় না।"
+          },
+          {
+            "en": "Nor does it hand the reader a wish to see others destroyed. The Prophet ﷺ was not taught to ask for the punishment, or to ask to watch it, or to ask that it hurry. Everything the commentators draw out of these two verses is a request about himself: keep me from their sins, keep me from their fate, place me among those You are pleased with. A believer who borrows the prayer borrows its direction too, turned inward rather than outward.",
+            "bn": "অন্যের ধ্বংস দেখার ইচ্ছাও এ আয়াত পাঠকের হাতে তুলে দেয় না। নবী ﷺ-কে শাস্তি চাইতে শেখানো হয়নি, তা নিজের চোখে দেখতে চাইতে বা তাড়াতাড়ি আনার কথা বলতেও শেখানো হয়নি। এই দুই আয়াত থেকে তাফসীরকারেরা যা বের করেন, তার সবই নিজের ব্যাপারে আবেদন। তাদের গুনাহ থেকে আমাকে বাঁচাও, তাদের পরিণতি থেকে আমাকে বাঁচাও, যাদের উপর তুমি সন্তুষ্ট তাদের মধ্যে আমাকে রাখো। যে মুমিন এই দোয়া নিজের করে নেয়, সে এর দিকটাও নেয়। দৃষ্টি বাইরের দিকে নয়, নিজের দিকে।"
+          },
+          {
+            "en": "The prayer fits any time when wrongdoing grows common and its consequences seem near. Its two halves can be said as the Qur'an gives them: a condition left in Allah's hands, and a request for one's own safety. As-Sa'di's two protections also give a usable test. Am I asking to be kept from what brings the punishment, as well as from the punishment itself? The verse's own answer is to keep calling Him my Lord, twice, and leave the timing to Him.",
+            "bn": "অন্যায় যখন সাধারণ ব্যাপার হয়ে যায় আর তার পরিণতি কাছে এসে গেছে মনে হয়, তখন এ দোয়া খাটে। কুরআন যেভাবে দিয়েছে, দুই অংশ সেভাবেই বলা যায়। একটি শর্ত, যা আল্লাহর হাতে ছেড়ে দেওয়া। আর একটি আবেদন, নিজের নিরাপত্তার জন্য। সা'দীর দুই হেফাজত থেকে নিজেকে যাচাইয়ের একটা প্রশ্নও পাওয়া যায়। আমি কি শুধু শাস্তি থেকে বাঁচতে চাইছি, নাকি যা শাস্তি ডেকে আনে তা থেকেও? আয়াতের নিজের জবাব হলো, দুবার তাঁকে 'আমার রব' বলে ডাকা, আর কবে কী ঘটবে, তা তাঁর হাতেই ছেড়ে দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "23:96": {
     "sections": [
       {

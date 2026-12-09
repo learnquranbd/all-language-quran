@@ -49311,6 +49311,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The truth has already been brought to you; let what you worship and how you live agree with what you confess about Allah, not with inherited habit.",
     "lessonBn": "সত্য আপনার কাছে আগেই পৌঁছে গেছে। আল্লাহর ব্যাপারে মুখে যা স্বীকার করেন, আপনার ইবাদত আর জীবনযাপন যেন তার সঙ্গেই মেলে, বাপ-দাদার অভ্যাসের সঙ্গে নয়।"
+  },
+  "23:93": {
+    "reflectionEn": "Six Arabic words, and only half a sentence: say, my Lord, if You should show me what they are promised. The other half waits in the next verse: then, my Lord, do not place me among the wrongdoing people. The case against the deniers has been made in full, and now the Messenger is given words to pray, not words to argue. He does not ask to see the punishment, or to have it hurried. He asks only to be kept out of it when it comes, since a punishment that falls on a whole people can sweep up more than its targets. When I watch wrong spread around me, what do I ask for: to see others fall, or to be kept apart from it?",
+    "reflectionBn": "আরবিতে মাত্র ছয়টি শব্দ, তাও পুরো বাক্য নয়: বলো, হে আমার রব, তুমি যদি আমাকে দেখাও যার প্রতিশ্রুতি তাদের দেওয়া হচ্ছে। বাক্যের বাকি অর্ধেক পরের আয়াতে: তাহলে হে আমার রব, আমাকে যালিম সম্প্রদায়ের মধ্যে রেখো না। অস্বীকারকারীদের সামনে যুক্তি-প্রমাণ পুরোপুরি তুলে ধরা শেষ। এবার রাসূলকে তর্কের কথা নয়, দোয়ার কথা শেখানো হলো। তিনি শাস্তি দেখতে চাননি, তাড়াতাড়ি আসুক তাও চাননি। চেয়েছেন শুধু এটুকু: যখন আসবে, তিনি যেন তার বাইরে থাকেন। কারণ গোটা জাতির উপর নেমে আসা শাস্তি শুধু লক্ষ্যবস্তুকে ধরে না, আশেপাশের মানুষকেও ভাসিয়ে নিতে পারে। চারপাশে অন্যায় ছড়াতে দেখলে আমি কী চাই? অন্যদের পতন দেখতে, নাকি নিজেকে তা থেকে দূরে রাখতে?",
+    "pointsEn": [
+      "When I see people around me heading towards ruin, is my first prayer for them, for myself, or am I only watching?",
+      "Do I ever want to see the downfall of those who wronged me more than I want to be kept safe from wrongdoing myself?",
+      "Which wrongs that are common around me have I stopped noticing, and could they draw me in along with everyone else?",
+      "Have I asked Allah this week, in my own words, to keep me out of a trial I can already see coming?",
+      "If He delays what He has promised, can I keep calling Him my Lord without demanding a date?"
+    ],
+    "pointsBn": [
+      "চারপাশের মানুষকে ধ্বংসের দিকে যেতে দেখলে আমার প্রথম দোয়া কার জন্য: তাদের জন্য, নিজের জন্য, নাকি আমি শুধু তাকিয়েই থাকি?",
+      "যারা আমার উপর অন্যায় করেছে, তাদের পতন দেখার ইচ্ছা কি কখনো নিজেকে অন্যায় থেকে বাঁচানোর ইচ্ছার চেয়ে বড় হয়ে ওঠে?",
+      "চারপাশে চালু হয়ে যাওয়া কোন কোন অন্যায় আমার চোখে আর পড়ে না? সবার সঙ্গে সেগুলো কি আমাকেও টেনে নিতে পারে?",
+      "যে পরীক্ষা আসছে বলে এখনই দেখতে পাচ্ছি, তা থেকে আমাকে দূরে রাখার জন্য এ সপ্তাহে কি নিজের ভাষায় আল্লাহর কাছে চেয়েছি?",
+      "তিনি তাঁর প্রতিশ্রুতি পূরণে দেরি করলে, দিন-তারিখ দাবি না করে আমি কি তাঁকে 'আমার রব' বলে ডেকে যেতে পারব?"
+    ],
+    "lessonEn": "When wrongdoing and its consequences spread around you, ask Allah not to let you watch others fall, but to keep you out of the wrong and out of what it brings.",
+    "lessonBn": "চারপাশে অন্যায় আর তার পরিণাম ছড়িয়ে পড়লে অন্যের পতন দেখার জন্য নয়, বরং সেই অন্যায় ও তার ডেকে আনা বিপদ থেকে নিজেকে দূরে রাখার জন্য আল্লাহর কাছে চান।"
   }
 };
 
