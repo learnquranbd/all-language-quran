@@ -771,6 +771,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "29:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Offer Answered in Kind",
+          "bn": "প্রস্তাবের জবাব একই ক্রিয়ায়"
+        },
+        "p": [
+          {
+            "en": "The verse before this one records an offer. Those who disbelieve say to those who believe, follow our way, and we will carry your sins. The reply comes at once: they will not carry anything of their sins; indeed, they are liars (29:12). Ibn Kathir, commenting on the pair, places the scene among the deniers of Quraysh, urging those who had followed the truth to return to the old religion. Their words, he says, are like a man telling another: do this, and the sin will be on my shoulders.",
+            "bn": "এর আগের আয়াতে একটি প্রস্তাবের কথা আছে। কাফিররা মু’মিনদের বলে: আমাদের পথ ধরো, তোমাদের গুনাহ আমরা বয়ে নেব। জবাব আসে সঙ্গে সঙ্গে: তাদের গুনাহের কিছুই এরা বইবে না, এরা নিশ্চয়ই মিথ্যাবাদী (২৯:১২)। ইবনে কাসীর দুটি আয়াত একসঙ্গে ব্যাখ্যা করে দৃশ্যটি রাখেন কুরাইশের অস্বীকারকারীদের মধ্যে। যারা সত্যের পথ ধরেছিল, তাদের তারা পুরোনো ধর্মে ফিরে আসতে চাপ দিচ্ছিল। তাঁর মতে তাদের কথাটা ঠিক এমন, যেন কেউ কাউকে বলছে: কাজটা করে ফেলো, গুনাহ হলে আমার ঘাড়ে।"
+          },
+          {
+            "en": "Then comes this verse: wa-la-yahmilunna athqalahum wa-athqalan ma'a athqalihim, and they will surely carry their own loads, and loads along with their loads. In eleven Arabic words the boast is answered with its own verb. They offered to carry; they will carry, but not what they offered. Ma'arif al-Qur'an compares a similar bargain recorded at 53:33 and 53:34. The article on 29:14 has already shown how the surah moves on from here to Noah's long mission, so the setting needs no longer telling.",
+            "bn": "এরপর এই আয়াত: ওয়া লাইয়াহমিলুন্না আসকালাহুম ওয়া আসকালান মাআ আসকালিহিম, তারা অবশ্যই নিজেদের বোঝা বইবে, আর নিজেদের বোঝার সঙ্গে আরও বোঝা। আরবিতে মাত্র ১১টি শব্দে ওই দম্ভের জবাব দেওয়া হয়েছে তাদেরই ক্রিয়া দিয়ে। তারা বইতে চেয়েছিল। বইবে ঠিকই, তবে যা বইবে বলেছিল তা নয়। মাআরিফুল কুরআন এর পাশে রাখে ৫৩:৩৩ ও ৫৩:৩৪ আয়াতে বর্ণিত এমনই এক লেনদেন। সূরাটি এখান থেকে কীভাবে নূহ (আঃ)-এর দীর্ঘ দাওয়াতের দিকে এগোয়, তা ২৯:১৪ আয়াতের প্রবন্ধে আগেই এসেছে। তাই প্রেক্ষাপট এখানে আর লম্বা করার দরকার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Sins to Loads",
+          "bn": "গুনাহ থেকে বোঝা"
+        },
+        "p": [
+          {
+            "en": "The offer spoke of khataya, sins or faults. The answer speaks of athqal, loads, things heavy to bear. The commentators bring the word straight back to sin. Qatada, in at-Tabari's report, explains their loads as their awzar, their burdens. Al-Baghawi takes them as the burdens of the deeds they did themselves, and as-Sa'di as the weight of the sins they themselves committed. The first half of the sentence is plain justice, then: each of them carries what he did, and nobody else is asked to.",
+            "bn": "প্রস্তাবে শব্দ ছিল খাতায়া, মানে গুনাহ বা ভুল। জবাবে শব্দ এল আসকাল, মানে বোঝা, যা বইতে ভারী লাগে। তাফসীরকারেরা শব্দটিকে সোজা গুনাহের অর্থেই ফিরিয়ে আনেন। তাবারীর বর্ণনায় কাতাদা ‘তাদের বোঝা’ বলতে বুঝিয়েছেন তাদের আওযার, অর্থাৎ গুনাহের ভার। বাগাভীর মতে এ হলো তাদের নিজেদের করা আমলের ভার, আর সা’দীর মতে নিজেদের করা গুনাহের বোঝা। বাক্যের প্রথম অংশ তাই সোজা ইনসাফের কথা। প্রত্যেকে নিজের কাজের ভার নিজেই বইবে, অন্য কাউকে তা বইতে বলা হবে না।"
+          },
+          {
+            "en": "Both verbs carry the heavy emphasis of Arabic, a lam at the front and a doubled nun at the end: la-yahmilunna, they will surely carry, and la-yus'alunna, they will surely be questioned. Two certainties answer one empty promise. Ma'arif al-Qur'an explains what lay behind that promise. The deniers told the Muslims there would be no punishment in the Hereafter at all, and offered, if it did come, to bear it on their behalf. The verse answers both claims: there will be a Day, and a questioning on it.",
+            "bn": "আয়াতের দুটি ক্রিয়াতেই আরবির জোরালো তাগিদ আছে: শুরুতে একটি লাম, শেষে তাশদীদযুক্ত নূন। লাইয়াহমিলুন্না, তারা অবশ্যই বইবে। লাইউসআলুন্না, তাদের অবশ্যই জিজ্ঞাসা করা হবে। একটা ফাঁপা প্রতিশ্রুতির জবাবে দুটি নিশ্চিত ঘোষণা। প্রতিশ্রুতির পেছনে কী ছিল, মাআরিফুল কুরআন তা খুলে বলে। কাফিররা মুসলমানদের বলত, আখিরাতে কোনো শাস্তিই নেই। আর যদি থাকেও, তারা নিজেরাই মুসলমানদের হয়ে তা ভোগ করবে। আয়াত দুটো দাবিরই জবাব দেয়: সেই দিন আসবে, আর সেদিন জিজ্ঞাসাও হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Loads Ride Along",
+          "bn": "কার বোঝা সঙ্গে চাপে"
+        },
+        "p": [
+          {
+            "en": "Whose, then, are the other loads? Most of the commentators read here answer: the sins of the people they misled. At-Tabari, in his own voice, says these polytheists will carry the burdens of their own selves, and with them the burdens of those they led astray and barred from the way of Allah. He reports the same from Qatada, who glossed the added loads as the burdens of those they misled, and from Ibn Zayd, who recited 16:25 and said: this is His saying, loads along with their loads.",
+            "bn": "তাহলে বাড়তি বোঝাগুলো কার? এখানে পড়া অধিকাংশ তাফসীরের উত্তর: যাদের তারা পথভ্রষ্ট করেছে, তাদের গুনাহ। তাবারী নিজের ভাষায় বলেন, এই মুশরিকরা নিজেদের গুনাহের ভার বইবে। সঙ্গে বইবে তাদের ভারও, যাদের তারা বিপথে নিয়েছে আর আল্লাহর পথ থেকে আটকে রেখেছে। একই কথা তিনি বর্ণনা করেন কাতাদা থেকে, যিনি বাড়তি বোঝা বলতে পথভ্রষ্টদের গুনাহের ভার বুঝিয়েছেন। ইবনে যায়েদ থেকেও বর্ণনা করেন। তিনি ১৬:২৫ আয়াত পড়ে বলেছিলেন: এটাই হলো ‘নিজেদের বোঝার সঙ্গে আরও বোঝা’।"
+          },
+          {
+            "en": "Ibn Kathir reads the verse as news about the callers to disbelief and misguidance. On the Day they carry their own sins and other sins besides, because of the people they misled, with nothing taken off the burdens of those people. He too brings 16:25, as does al-Baghawi: the misleaders bear their own burdens in full, and some of the burdens of those they misled without knowledge. Al-Muyassar keeps to the plain line and adds the same proviso, that nothing is reduced from the burdens of their followers.",
+            "bn": "ইবনে কাসীর আয়াতটিকে পড়েন কুফর ও গোমরাহির দিকে আহ্বানকারীদের সম্পর্কে এক সংবাদ হিসেবে। কিয়ামতের দিন তারা নিজেদের গুনাহ বইবে, আর যাদের বিপথে নিয়েছে তাদের কারণে বইবে আরও গুনাহ। অথচ ওই লোকদের বোঝা থেকে কিছুই কমবে না। তিনিও ১৬:২৫ আয়াত আনেন, বাগাভীও আনেন। সেখানে পথভ্রষ্টকারীরা নিজেদের ভার পুরোপুরি বয়, সঙ্গে বয় তাদের ভারের একাংশ, যাদের তারা জ্ঞান ছাড়াই বিপথে নিয়েছে। মুয়াসসারও সাদামাটা ব্যাখ্যায় থাকে, আর একই শর্ত জুড়ে দেয়: অনুসারীদের বোঝা থেকে কিছুই কমে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws the lesson in its own words. The deniers cannot relieve anyone by taking on his sins, it says, but their effort to lead others off the right path is itself a great sin, loaded on them on top of their own. Invitation to sin is also a sin, it adds, with the same punishment as committing it, and the verse shows that whoever invites others to sin, or helps them commit it, is as much a criminal as the doer himself.",
+            "bn": "মাআরিফুল কুরআন শিক্ষাটা নিজের ভাষায় বের করে আনে। অন্যের গুনাহ নিজের কাঁধে তুলে কাউকে হালকা করার সাধ্য কাফিরদের নেই। কিন্তু মানুষকে সঠিক পথ থেকে সরিয়ে নেওয়ার যে চেষ্টা তারা করে, সেটাই এক বড় গুনাহ, যা তাদের নিজেদের গুনাহের ওপর চাপানো হবে। গুনাহের দিকে ডাকাও গুনাহ, আর তার শাস্তি গুনাহ করার শাস্তির মতোই। এ আয়াত থেকে স্পষ্ট হয়, যে অন্যকে গুনাহের দিকে ডাকে বা গুনাহে সাহায্য করে, সে-ও আসল গুনাহগারের মতোই অপরাধী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Paid Out to the Wronged",
+          "bn": "মজলুমের পাওনা মেটানো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens with a different reading. The added loads, he says, are the evil deeds of those they wronged, loaded on them once their own good deeds are used up. Its meaning, he says, is reported from the Prophet ﷺ, and he had treated it earlier in his commentary on Al Imran. On this reading the extra weight is not the sin of a follower but the sin of a victim, passed across in payment for a wrong that was left unsettled.",
+            "bn": "কুরতুবী শুরু করেন ভিন্ন এক ব্যাখ্যা দিয়ে। তাঁর মতে বাড়তি বোঝা হলো তাদের জুলুমের শিকার মানুষদের গুনাহ, যা তাদের ঘাড়ে চাপানো হবে নিজেদের নেকি ফুরিয়ে যাওয়ার পর। তিনি বলেন, এর মর্ম নবী ﷺ থেকে বর্ণিত, আর সূরা আলে ইমরানের তাফসীরে তিনি আগেই তা আলোচনা করেছেন। এই ব্যাখ্যায় বাড়তি ভারটা কোনো অনুসারীর গুনাহ নয়, মজলুমের গুনাহ। যে অন্যায়ের মীমাংসা হয়নি, তার দাম হিসেবেই তা এসে পড়ে জালিমের ঘাড়ে।"
+          },
+          {
+            "en": "One report raised to the Prophet ﷺ bears on this reading. Ibn Kathir relays it from Ibn Abi Hatim, from Abu Umama (RA), on the settling of wrongs on the Day, and it ends with this verse; al-Qurtubi gives a shorter form from Abu Umama. Neither grades it, and Ibn Kathir says only that it has a supporting witness in the Sahih by another route, without naming it. It is mentioned here, not quoted. The sound narration of the bankrupt in Muslim (2581) describes the same settling; the articles on 26:183 and 5:29 quote it in full, and none of the commentaries read here names it on this verse.",
+            "bn": "এই ব্যাখ্যার সঙ্গে সম্পর্কিত একটি বর্ণনা আছে, যা নবী ﷺ পর্যন্ত পৌঁছানো। ইবনে কাসীর তা আনেন ইবনে আবী হাতিম থেকে, তিনি আবু উমামা (রাঃ) থেকে। বিষয়: কিয়ামতের দিন জুলুমের হিসাব মেটানো, আর বর্ণনাটি শেষ হয় এই আয়াতে এসে। কুরতুবী আবু উমামা থেকে এর সংক্ষিপ্ত রূপ দেন। দুজনের কেউই এর মান উল্লেখ করেননি। ইবনে কাসীর শুধু বলেন, সহীহে ভিন্ন সূত্রে এর একটি সমর্থক বর্ণনা আছে, তবে কোনটি তা বলেননি। তাই এখানে কেবল উল্লেখ, উদ্ধৃতি নয়। মুসলিমে (২৫৮১) দেউলিয়া ব্যক্তির সহীহ হাদীস একই হিসাব মেটানোর কথা বলে। ২৬:১৮৩ ও ৫:২৯ আয়াতের প্রবন্ধে তা পুরো উদ্ধৃত আছে। তবে এখানে পড়া কোনো তাফসীর এ আয়াতে সেটির নাম নেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Helpers, Followers, Founders",
+          "bn": "সহযোগী, অনুসৃত, প্রবর্তক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then gathers further views, each brought in with the words it has been said. The ones meant are the helpers of oppressors, says one. They are those followed in an innovation, once others take it up after them, says another. A third has them as the people who start new practices that those after them go on to act upon. He closes the list with a judgement of his own: the meaning of these is close, and the hadith gathers all of it.",
+            "bn": "এরপর কুরতুবী আরও কয়েকটি মত জড়ো করেন, প্রতিটির শুরুতে ‘বলা হয়েছে’। একটি মত: এখানে উদ্দেশ্য জালিমদের সহযোগীরা। আরেক মত: বিদআতে যাদের অনুসরণ করা হয়, পরে অন্যরা তা গ্রহণ করলে তারাই উদ্দেশ্য। তৃতীয় মত: যারা নতুন রীতি চালু করে, আর পরের লোকেরা তার ওপর আমল করে। তালিকা শেষে তিনি নিজের রায় দেন: এগুলোর অর্থ কাছাকাছি, আর হাদীস এর সবকিছুকেই ধারণ করে।"
+          },
+          {
+            "en": "Which hadith? Al-Qurtubi first gives Qatada's wording: whoever calls to misguidance bears its burden and the burden of those who act on it, with nothing reduced from theirs. Beside it he sets the saying on whoever starts an evil practice in Islam, which he says is reported from Abu Hurayra and others; Muslim records it from Jarir ibn Abdullah (RA), at 1017, and the article on 7:80 quotes it. He adds a narration from al-Hasan that he himself calls mursal, carrying the meaning of Abu Hurayra's hadith in Muslim, and a version from Anas (RA) that he says Ibn Majah records.",
+            "bn": "কোন হাদীস? কুরতুবী প্রথমে আনেন কাতাদার কথা: যে গোমরাহির দিকে ডাকে, তার ঘাড়ে থাকে সেই গুনাহের ভার, আর যারা তাতে আমল করে তাদের ভারও, অথচ তাদের ভার থেকে কিছুই কমে না। এর পাশে রাখেন ইসলামে মন্দ রীতি চালুকারীর হাদীস, যা তাঁর কথায় আবু হুরায়রা (রাঃ) ও অন্যদের থেকে বর্ণিত। মুসলিম তা বর্ণনা করেছেন জারীর ইবনে আবদুল্লাহ (রাঃ) থেকে (১০১৭), আর ৭:৮০ আয়াতের প্রবন্ধে তা উদ্ধৃত আছে। এরপর তিনি হাসান থেকে একটি বর্ণনা আনেন, যাকে তিনি নিজেই মুরসাল বলেন এবং মুসলিমে আবু হুরায়রার হাদীসের সমার্থক বলেন। আনাস (রাঃ)-এর একটি বর্ণনাও আনেন, যা তাঁর কথায় ইবনে মাজাহ সংকলন করেছেন।"
+          },
+          {
+            "en": "Ibn Kathir brings two narrations from the Sahih. One is the hadith on whoever calls to guidance and whoever calls to misguidance, which Muslim records from Abu Hurayra (2674) and which the article on 28:41 and 28:42 has already set out. The other is the hadith on the first son of Adam's share in every unjust killing, which al-Bukhari records (3335) and 5:29 quotes. Three readings, then, stand in the commentaries: the misled, the wronged, and the wider circle of helpers and founders. The commentators leave them side by side, and so does this article.",
+            "bn": "ইবনে কাসীর সহীহ থেকে দুটি বর্ণনা আনেন। একটি হলো হেদায়াতের দিকে আহ্বানকারী ও গোমরাহির দিকে আহ্বানকারীর হাদীস, যা মুসলিম আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেছেন (২৬৭৪)। ২৮:৪১ ও ২৮:৪২ আয়াতের প্রবন্ধে তা আগেই এসেছে। অন্যটি হলো প্রতিটি অন্যায় হত্যায় আদম (আঃ)-এর প্রথম পুত্রের ভাগের হাদীস, যা বুখারী বর্ণনা করেছেন (৩৩৩৫) এবং ৫:২৯ আয়াতের প্রবন্ধে উদ্ধৃত আছে। তাহলে তাফসীরে তিনটি ব্যাখ্যা দাঁড়াল: পথভ্রষ্ট অনুসারী, জুলুমের শিকার মানুষ, আর সহযোগী ও প্রবর্তকদের বৃহত্তর পরিসর। তাফসীরকারেরা এগুলো পাশাপাশি রেখেছেন, এই প্রবন্ধও তাই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Share by Causing",
+          "bn": "কারণ হওয়ার ভাগ"
+        },
+        "p": [
+          {
+            "en": "Here a reader may pause. The verse before said the deniers will carry nothing of the believers' sins; this verse says they will carry loads beside their own. As-Sa'di's short gloss loosens the knot. The added loads, he says, are the sins that came about through them and on their account. The sin a follower commits is his, and the person he followed has a share in it too: the follower because he did it and committed it, the leader because he caused it and called to it.",
+            "bn": "এখানে পাঠক থমকে যেতে পারেন। আগের আয়াত বলেছে, কাফিররা মু’মিনদের গুনাহের কিছুই বইবে না। আর এই আয়াত বলছে, নিজেদের বোঝার সঙ্গে তারা আরও বোঝা বইবে। সা’দীর ছোট্ট ব্যাখ্যা গিঁটটা খুলে দেয়। তাঁর মতে বাড়তি বোঝা হলো সেইসব গুনাহ, যা তাদের মাধ্যমে আর তাদের কারণে ঘটেছে। অনুসারী যে গুনাহ করে, তা তার নিজের। আবার যার পেছনে সে চলেছে, তারও তাতে ভাগ আছে। অনুসারীর ভাগ, কারণ সে নিজে কাজটা করেছে। অনুসৃত ব্যক্তির ভাগ, কারণ সে এর কারণ ঘটিয়েছে আর এর দিকে ডেকেছে।"
+          },
+          {
+            "en": "Nothing, then, moves from one back to another. The follower's load is not lightened at all. Nor is the caller punished for someone else's deed; he answers for his own, and his deed was the calling. Ma'arif al-Qur'an adds, on 29:12, that once the deniers saw the severity of the punishment they would not dare take on anyone's share, and that even were they willing, Allah would not allow it, since making one person suffer for a crime another committed is against justice.",
+            "bn": "তাহলে একজনের পিঠ থেকে কিছুই আরেকজনের পিঠে সরছে না। অনুসারীর ভার এতটুকুও হালকা হয় না। আহ্বানকারীকেও অন্যের কাজের শাস্তি দেওয়া হচ্ছে না। সে জবাব দিচ্ছে নিজের কাজের, আর তার কাজটা ছিল ডাকা। ২৯:১২ আয়াতের আলোচনায় মাআরিফুল কুরআন যোগ করে, শাস্তির ভয়াবহতা দেখলে কাফিররা কারও ভাগ নিজের ঘাড়ে নেওয়ার সাহসই পাবে না। আর নিতে চাইলেও আল্লাহ তা হতে দেবেন না, কারণ একজনের অপরাধে আরেকজনকে শাস্তি দেওয়া ইনসাফের পরিপন্থী।"
+          },
+          {
+            "en": "As-Sa'di does not stop at sin. In the same way, he says, when a follower does a good deed, he has its reward for doing it, and whoever called him to it has a reward for causing it. The rule works for good just as it does for sin. The article on 35:18 takes up the same question from another source. What as-Sa'di adds is a precise word for the link: the caller's share comes by causing, and nothing at all is lifted from the doer.",
+            "bn": "সা’দী শুধু গুনাহে থামেন না। তিনি বলেন, একইভাবে অনুসারী যখন কোনো নেক আমল করে, নিজে করার কারণে সে তার সওয়াব পায়। আর যে তাকে সেদিকে ডেকেছে, সে সওয়াব পায় কারণ হওয়ার জন্য। নিয়মটা দুদিকেই খাটে। একই প্রশ্ন ভিন্ন এক সূত্র ধরে ৩৫:১৮ আয়াতের প্রবন্ধে আলোচিত হয়েছে। সা’দী যা যোগ করেন, তা হলো সম্পর্কটার জন্য একটি নিখুঁত শব্দ: আহ্বানকারীর ভাগ আসে কারণ হওয়ার সূত্রে, আর যে কাজটা করেছে তার ভার থেকে কিছুই নামানো হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questioned About the Lie",
+          "bn": "মিথ্যার জন্য জবাবদিহি"
+        },
+        "p": [
+          {
+            "en": "Wa-la-yus'alunna yawma l-qiyamati 'amma kanu yaftarun: and they will surely be questioned on the Day of Resurrection about what they used to invent. At-Tabari says the invention is the lie they told the believers in this world: the false promises they made them, and their very words, follow our way and we will carry your sins. As-Sa'di names the evil they invented and the way they dressed it up, and then that same saying. Ibn Kathir speaks of their lying and the slander they made up, al-Muyassar of the lies they fabricated.",
+            "bn": "ওয়া লাইউসআলুন্না ইয়াওমাল কিয়ামাতি আম্মা কানূ ইয়াফতারূন: আর তারা যা উদ্ভাবন করত, সে বিষয়ে কিয়ামতের দিন অবশ্যই তাদের জিজ্ঞাসা করা হবে। তাবারী বলেন, এই উদ্ভাবন হলো দুনিয়ায় মু’মিনদের কাছে বলা তাদের মিথ্যা: যেসব ভুয়া প্রতিশ্রুতি তারা দিয়েছিল, আর তাদের সেই কথাটাই, আমাদের পথ ধরো, তোমাদের গুনাহ আমরা বইব। সা’দী বলেন মন্দ কাজ আর তাকে সাজিয়ে-গুছিয়ে পেশ করার কথা, তারপর ওই একই উক্তির কথা। ইবনে কাসীর বলেন তাদের মিথ্যা বলা আর অপবাদ বানানোর কথা, মুয়াসসার বলে বানানো মিথ্যার কথা।"
+          },
+          {
+            "en": "Al-Baghawi adds a word on the kind of question it is: su'al tawbikh wa-taqri', a question of rebuke and reproach. Ibn Kathir closes his comment with another report he relays from Ibn Abi Hatim, from Mu'adh (RA), on the questioning of the believer on the Day; he gives it no grading, and it too is only mentioned here. The promise cost them nothing to make. On the Day it becomes the very thing they are asked about, and on al-Baghawi's reading the question is itself a reproach.",
+            "bn": "বাগাভী প্রশ্নটির ধরন নিয়ে একটি কথা যোগ করেন: এটি সুআলু তাওবীখ ওয়া তাকরী’, অর্থাৎ ভর্ৎসনা ও তিরস্কারের প্রশ্ন। ইবনে কাসীর তাঁর আলোচনা শেষ করেন ইবনে আবী হাতিম থেকে আনা আরেকটি বর্ণনা দিয়ে, মুআয (রাঃ) থেকে, কিয়ামতের দিন মু’মিনকে জিজ্ঞাসাবাদ প্রসঙ্গে। তিনি এর কোনো মান উল্লেখ করেননি, তাই এটিও এখানে কেবল উল্লেখ করা হলো। ওই প্রতিশ্রুতি দিতে তাদের কিছুই খরচ হয়নি। সেদিন সেটাই হয়ে দাঁড়াবে জিজ্ঞাসার বিষয়। আর বাগাভীর ব্যাখ্যায় প্রশ্নটাই এক তিরস্কার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Group Named Today",
+          "bn": "আজকের কোনো দলের নাম নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse answers particular men, the deniers of Quraysh who made that offer to the believers, and it describes what the text describes about them. It licenses nothing against any living person or community. Al-Qurtubi's list speaks of those followed in an innovation without naming any group, and this article names none either. No reader may point at a group today and call it the callers to misguidance on the strength of this verse.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জবাব দিচ্ছে নির্দিষ্ট কিছু মানুষকে, কুরাইশের সেই অস্বীকারকারীদের, যারা মু’মিনদের সামনে ওই প্রস্তাব রেখেছিল। তাদের সম্পর্কে পাঠ যা বর্ণনা করে, আয়াত সেটুকুই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। কুরতুবীর তালিকায় বিদআতে অনুসৃতদের কথা আছে, কিন্তু কোনো দলের নাম নেই, এই প্রবন্ধেও নেই। এই আয়াতের জোরে আজকের কোনো দলের দিকে আঙুল তুলে তাদের ‘গোমরাহির দিকে আহ্বানকারী’ বলার অধিকার কোনো পাঠকের নেই।"
+          },
+          {
+            "en": "What the verse leaves with every reader is a question about influence. Do it, the sin is on me, is still said, and examples are still copied without a word being spoken. As-Sa'di's rule means that what we set going in others never belongs to them alone, whether it is a wrong or a good. A believer cannot carry anyone's sins, and should not try to lay his own on someone else. What he can choose is what his example sets moving, and he can hope that his share in it will be reward.",
+            "bn": "প্রত্যেক পাঠকের হাতে আয়াতটি রেখে যায় প্রভাব নিয়ে একটি প্রশ্ন। ‘করে ফেলো, গুনাহ আমার’ কথাটা আজও শোনা যায়। আর মুখে কিছু না বলেও মানুষ অন্যের দৃষ্টান্ত নকল করে। সা’দীর নিয়ম মনে করিয়ে দেয়, অন্যের মধ্যে আমরা যা চালু করি, তা কখনো কেবল তাদের একার থাকে না, ভালো হোক বা মন্দ। মু’মিন কারও গুনাহ বইতে পারে না, নিজের গুনাহও অন্যের ঘাড়ে চাপানোর চেষ্টা তার করা উচিত নয়। সে বেছে নিতে পারে তার দৃষ্টান্ত কী চালু করবে, আর আশা রাখতে পারে যে তাতে তার ভাগটা হবে সওয়াব।"
+          }
+        ]
+      }
+    ]
+  },
   "29:14": {
     "sections": [
       {

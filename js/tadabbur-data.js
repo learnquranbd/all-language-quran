@@ -50951,6 +50951,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Arrogance grows where the return to Allah is forgotten. Keep the meeting with Him in view, and let it hold you back from looking down on the truth or on people.",
     "lessonBn": "আল্লাহর কাছে ফেরার কথা ভুলে গেলেই অহংকার বাড়ে। তাঁর সঙ্গে সাক্ষাতের কথা চোখের সামনে রাখুন, আর সেই চিন্তাই আপনাকে সত্য বা মানুষকে তুচ্ছ করা থেকে ফিরিয়ে রাখুক।"
+  },
+  "29:13": {
+    "reflectionEn": "Do it, and the sin is on me. People still say it to a friend wavering at the edge of something wrong, as if guilt were a parcel that could be handed across. The verse before this one has the deniers make that very offer to the believers, and calls them liars. This verse says what they will truly carry: their own loads, and more loads beside them. Nothing comes off the shoulders of the one who followed; the one who urged him on takes up a weight of his own for the urging. Then they are questioned about the lie itself. Whose choices have I pushed with a promise like that? And whose example am I hiding behind?",
+    "reflectionBn": "‘তুমি করো, গুনাহ হলে আমার ঘাড়ে।’ কথাটা মানুষ আজও বলে, বিশেষ করে যখন কোনো বন্ধু অন্যায়ের কিনারে দাঁড়িয়ে দোটানায় ভোগে। যেন গুনাহ একটা পোঁটলা, হাতবদল করলেই দায় শেষ। ঠিক আগের আয়াতে কাফিররা মু’মিনদের সামনে এই প্রস্তাবই রেখেছিল, আর আল্লাহ তাদের মিথ্যাবাদী বলেছেন। এ আয়াত জানিয়ে দেয় তারা আসলে কী বইবে: নিজেদের বোঝা, আর তার সঙ্গে আরও বোঝা। যে পেছনে চলেছে, তার কাঁধ থেকে কিছুই নামে না। আর যে উসকে দিয়েছে, উসকানির দায়ে সে নিজের আলাদা বোঝা তুলে নেয়। তারপর ওই মিথ্যা কথাটা নিয়েই তাদের জিজ্ঞাসা করা হবে। এমন আশ্বাস দিয়ে আমি কার সিদ্ধান্তে চাপ দিয়েছি? আর কার দৃষ্টান্তের আড়ালে আমি নিজে লুকিয়ে আছি?",
+    "pointsEn": [
+      "When did I last tell someone, in words or by my example, that a wrong was nothing and that I would answer for it?",
+      "Is there a choice I made only because someone else said they would take the blame, and do I still think the blame went with them?",
+      "Which of my habits might others pick up and keep going after me, and would I want a share in what they do with them?",
+      "What good could I start this week that others might follow, so that the share I carry for causing it is reward and not a load?",
+      "When I reassure someone about the next life, am I speaking from knowledge, or making up a comfort?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কাউকে, মুখে বা নিজের দৃষ্টান্তে, বুঝিয়েছি যে অন্যায়টা কিছুই না, দায় আমার?",
+      "অন্য কেউ দোষ নিজের ঘাড়ে নেবে বলেছিল বলেই কি আমি কোনো সিদ্ধান্ত নিয়েছি? আমি কি এখনো ভাবি, দোষটা তার সঙ্গেই চলে গেছে?",
+      "আমার কোন অভ্যাস অন্যরা তুলে নিয়ে আমার পরেও চালিয়ে যেতে পারে? তারা তা দিয়ে যা করবে, তার ভাগ কি আমি চাই?",
+      "এ সপ্তাহে কোন ভালো কাজ শুরু করতে পারি, যা দেখে অন্যরাও করবে, যাতে কারণ হওয়ার যে ভাগ আমার হিসাবে আসে তা বোঝা না হয়ে সওয়াব হয়?",
+      "আখিরাত নিয়ে কাউকে আশ্বাস দেওয়ার সময় আমি কি জেনে বলি, নাকি মনগড়া সান্ত্বনা বানাই?"
+    ],
+    "lessonEn": "No one can carry your sins for you, yet whoever urges another into wrong carries a load of his own for it; so guard both what you follow and what you invite to.",
+    "lessonBn": "আপনার গুনাহ কেউ আপনার হয়ে বইতে পারবে না। তবে যে অন্যকে অন্যায়ে ঠেলে দেয়, সে এর জন্য নিজের বোঝা বয়। তাই কার পেছনে চলছেন আর কাকে কিসের দিকে ডাকছেন, দুটোই সামলে রাখুন।"
   }
 };
 
