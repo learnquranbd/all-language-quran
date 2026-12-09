@@ -3491,6 +3491,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:48": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Years Called Shidad",
+          "bn": "শিদাদ: সাতটি কঠিন বছর"
+        },
+        "p": [
+          {
+            "en": "Thumma ya'ti min ba'di dhalika sab'un shidad: then, after that, will come seven hard ones. The sentence carries on Yusuf's (AS) answer from 12:47, where seven years of steady sowing were foretold and the harvest was to be left in its ears. At-Tabari spells out the link: after the seven years in which you sow continuously, there will come seven years that are shidad. The verse gives the number and leaves the noun unsaid, and the Muyassar supplies it: seven years of severe drought, coming after the fertile years.",
+            "bn": "ছুম্মা ইয়া'তী মিন বা'দি যালিকা সাব'উন শিদাদ: তারপর এর পরে আসবে সাতটি কঠিন (বছর)। ইউসুফ (আঃ)-এর যে জবাব ১২:৪৭ আয়াতে শুরু হয়েছিল, এ বাক্য তারই ধারাবাহিকতা। সেখানে বলা হয়েছিল সাত বছর একটানা চাষের কথা, আর কাটা ফসল শিষের ভেতরেই রেখে দেওয়ার কথা। তাবারী যোগসূত্রটা খুলে বলেন: যে সাত বছর তোমরা একটানা চাষ করবে, তারপর আসবে সাতটি শিদাদ বছর। আয়াতে সংখ্যাটা আছে, কিন্তু 'বছর' শব্দটা উহ্য। মুয়াসসার সেটা পূরণ করে দেয়: উর্বর বছরগুলোর পর আসবে প্রচণ্ড খরার সাতটি বছর।"
+          },
+          {
+            "en": "What makes those years hard is drought. At-Tabari glosses shidad as judub qahita, barren years of dearth, and Qatada, in two reports he records, calls them al-judub al-muhul, the years of drought and barrenness. As-Sa'di says mujdibat jiddan, extremely barren. Al-Baghawi gives the reason for the name: the barren years are called shidad because of how hard they are on people. The hardness lies in what people go through, and that prepares the figure of speech which follows.",
+            "bn": "বছরগুলো কঠিন হবে খরার কারণে। তাবারী শিদাদ শব্দের ব্যাখ্যা দেন জুদূব কাহিতা দিয়ে, অর্থাৎ অনাবৃষ্টি আর আকালের বছর। তিনি কাতাদা থেকে দুটি বর্ণনা আনেন, যেখানে কাতাদা এগুলোকে বলেন আল-জুদূব আল-মুহূল, খরা আর ফসলহীনতার বছর। সা'দী বলেন, মুজদিবাত জিদ্দান, ভীষণ অনুর্বর। বাগাভী নামকরণের কারণটাও জানান: অনুর্বর বছরগুলোকে শিদাদ বলা হয়েছে মানুষের উপর সেগুলো কতটা কঠিন, সে কারণে। কাঠিন্যটা তাই মানুষের ভোগান্তিতে, আর পরের অংশের রূপক কথাটার ভিত এখানেই তৈরি হয়।"
+          },
+          {
+            "en": "The dream itself is not retold here: the king saw it in 12:43, and the freed man carried it to the prison in 12:46. This verse answers its second half, the lean cows and the dry ears. Ibn Kathir's abridged English, which treats 12:43 to 12:49 as one passage, reads the seven lean cows eating the seven fat ones as the drought years living on the harvest the fertile years had gathered, and ties the dry ears of the dream to those same years.",
+            "bn": "স্বপ্নটি এখানে আবার বলা হচ্ছে না। রাজা তা দেখেছিলেন ১২:৪৩ আয়াতে, আর মুক্তি পাওয়া লোকটি তা কারাগারে বয়ে নিয়ে গিয়েছিল ১২:৪৬ আয়াতে। এ আয়াত জবাব দিচ্ছে স্বপ্নের দ্বিতীয় অর্ধেকের, অর্থাৎ শীর্ণ গাভী আর শুকনো শিষের। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর ১২:৪৩ থেকে ১২:৪৯ পর্যন্ত একটি অংশ হিসেবে পড়ে। সেখানে সাতটি মোটা গাভীকে সাতটি শীর্ণ গাভীর খেয়ে ফেলার অর্থ করা হয়েছে এভাবে: খরার বছরগুলো চলবে উর্বর বছরগুলোর তোলা ফসলের উপর। স্বপ্নের শুকনো শিষগুলোকেও তিনি সেই বছরগুলোর সঙ্গেই মিলিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Years That Have No Mouths",
+          "bn": "যে বছরের মুখ নেই"
+        },
+        "p": [
+          {
+            "en": "Ya'kulna ma qaddamtum lahunna: they will eat what you sent ahead for them. The subject of the verb is the years, and years eat nothing. At-Tabari stops on this. Allah described the years as eating, he says, while the meaning is that the people of that region eat in them. He sets beside it a line of Arabic verse addressed to a heedless man: your day, O deluded one, is forgetfulness and neglect, your night is sleep, and ruin clings to you.",
+            "bn": "ইয়া'কুলনা মা কাদ্দামতুম লাহুন্না: তোমরা তাদের জন্য যা আগে পাঠিয়েছ, তারা তা খেয়ে ফেলবে। ক্রিয়ার কর্তা এখানে বছরগুলো, অথচ বছর কিছুই খায় না। তাবারী এ জায়গায় থামেন। তিনি বলেন, আল্লাহ বছরগুলোকে খাওয়ার গুণে বর্ণনা করেছেন, কিন্তু অর্থ হলো, সে অঞ্চলের মানুষ ওই বছরগুলোতে খাবে। পাশে তিনি এক গাফেল মানুষকে উদ্দেশ করে লেখা আরবি কবিতার একটি চরণ উদ্ধৃত করেন: হে প্রতারিত, তোমার দিন ভুল আর উদাসীনতা, তোমার রাত ঘুম, আর ধ্বংস তোমার পিছু ছাড়ে না।"
+          },
+          {
+            "en": "A day does not forget and a night does not sleep, at-Tabari explains; one forgets during the day and sleeps at night, and the poet can speak this way because his listeners know what he means. Al-Qurtubi makes the same point in one word, majaz, a figure, and quotes the same line. Al-Baghawi glosses ya'kulna as they use up and destroy, then explains that people will eat in those years what was prepared for them, the eating being assigned to the years by tawassu', a widening of usage.",
+            "bn": "তাবারী ব্যাখ্যা করেন, দিন কিছু ভোলে না, রাতও ঘুমায় না। মানুষ দিনে ভোলে আর রাতে ঘুমায়। শ্রোতারা অর্থটা জানে বলেই কবি এভাবে বলতে পারেন। কুরতুবী একই কথা বলেন এক শব্দে: মাজায, অর্থাৎ রূপক। তিনিও ওই একই চরণ উদ্ধৃত করেন। বাগাভী ইয়া'কুলনা-র অর্থ করেন, সেগুলো নিঃশেষ করবে, ধ্বংস করবে। তারপর বলেন, তাদের জন্য যা প্রস্তুত রাখা হয়েছিল, ওই বছরগুলোতে মানুষ তা খাবে। খাওয়ার কাজটা বছরের উপর আরোপ করা হয়েছে তাওয়াস্সু' হিসেবে, অর্থাৎ ভাষার প্রশস্ত ব্যবহারে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains why the figure fits here. In the dream seven lean cows ate seven fat ones, so in giving its meaning Yusuf (AS) found it apt to say that the famine years would eat what had been stored over the earlier years. A year is not something that eats, Ma'arif adds; the sense is that people and animals will eat up, during the famine, whatever grain was laid by before. On this the commentators fetched for the verse agree, and none of them treats it as a point of dispute.",
+            "bn": "রূপকটা এখানে কেন মানায়, মাআরিফুল কুরআন তা বুঝিয়ে দেয়। স্বপ্নে সাতটি শীর্ণ গাভী সাতটি মোটা গাভীকে খেয়েছিল। তাই ব্যাখ্যা দিতে গিয়ে ইউসুফ (আঃ) বলাটাই সংগত মনে করলেন যে আকালের বছরগুলো আগের বছরের জমানো সব খেয়ে ফেলবে। মাআরিফ যোগ করে, বছর এমন কিছু নয় যা খায়। অর্থ হলো, আকালের সময় মানুষ আর পশু আগে জমানো সব শস্য খেয়ে শেষ করবে। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, সেগুলো এ বিষয়ে একমত। কেউই একে মতভেদের প্রশ্ন বানায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stores Sent Ahead",
+          "bn": "আগেভাগে পাঠানো সঞ্চয়"
+        },
+        "p": [
+          {
+            "en": "Ma qaddamtum lahunna names what is eaten. The verb qaddama is to put forward or send ahead, and the stores are spoken of as something sent ahead for the years, lahunna, for them. At-Tabari reads it as what you put forward when you prepared for them, in the seven fertile years, food and provisions. Al-Qurtubi has what you stored up for their sake. Qatada, in the report that reaches at-Tabari through Ma'mar, says they will eat the provision you had set aside for them.",
+            "bn": "মা কাদ্দামতুম লাহুন্না বলে দেয় কী খাওয়া হবে। কাদ্দামা মানে সামনে এগিয়ে দেওয়া, আগেভাগে পাঠানো। সঞ্চয়ের কথা বলা হয়েছে এমনভাবে, যেন তা বছরগুলোর জন্যই আগে পাঠিয়ে রাখা হয়েছে, লাহুন্না, তাদের জন্য। তাবারীর ব্যাখ্যায়, সাতটি উর্বর বছরে তোমরা যে খাদ্য আর রসদ তাদের জন্য প্রস্তুত করে আগে রেখেছিলে। কুরতুবী বলেন, যা তোমরা তাদের জন্য জমিয়ে রেখেছিলে। মা'মারের সূত্রে তাবারীর কাছে কাতাদার যে বর্ণনা পৌঁছেছে, তাতে আছে: তাদের জন্য যে খাদ্য তোমরা সরিয়ে রেখেছিলে, তা তারা খাবে।"
+          },
+          {
+            "en": "As-Sa'di puts weight on the verb: they will eat all that you stored, even if it was a great deal. Ibn Kathir's abridged English draws the farming picture behind it. In those years, it says, what remains will produce nothing, and whatever they try to plant will yield no harvest, so the people live on the grain gathered earlier. The years of plenty are not only followed by the years of want; in this plan they are made to feed them.",
+            "bn": "সা'দী ক্রিয়াটির উপর জোর দেন: তোমরা যা জমিয়েছ, তা অনেক হলেও, তারা সবটাই খেয়ে ফেলবে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর এর পেছনের কৃষির ছবিটা আঁকে। সেখানে বলা হয়েছে, ওই বছরগুলোতে বাকি যা থাকবে তাতে কিছু ফলবে না। নতুন করে যা-ই বোনা হোক, ফসল উঠবে না। তাই মানুষকে চলতে হবে আগে তোলা শস্যের উপর। প্রাচুর্যের বছরের পর শুধু অভাবের বছর আসে, তা-ই নয়। এ পরিকল্পনায় প্রাচুর্যের বছরগুলোকেই কাজে লাগানো হয়েছে অভাবের বছরগুলোর মুখে খাবার তুলে দিতে।"
+          },
+          {
+            "en": "Read with 12:47, the plan has two halves. The first verse orders the harvest left in its ears and only a little eaten; this verse says where that saving goes. Ibn Kathir's English, explaining 12:47, has Yusuf (AS) urge them to stay away from extravagance so that what remains serves the years of drought; that advice belongs to the earlier verse and is only pointed to here. What this verse adds is the reckoning: the stores will be eaten, nearly all of them.",
+            "bn": "১২:৪৭ আয়াতের সঙ্গে মিলিয়ে পড়লে পরিকল্পনার দুটি ভাগ চোখে পড়ে। আগের আয়াত বলে, ফসল শিষের ভেতরেই রেখে দাও, খাও সামান্যই। আর এ আয়াত বলে, সেই জমানো শস্য কোথায় যাবে। ১২:৪৭ আয়াতের ব্যাখ্যায় ইবন কাসীরের ইংরেজি তাফসীরে ইউসুফ (আঃ) তাদেরকে অপচয় থেকে দূরে থাকতে বলেন, যাতে বাকি ফসল খরার বছরগুলোতে কাজে আসে। সে উপদেশ আগের আয়াতের, এখানে শুধু তার দিকে ইশারা করা হলো। এ আয়াত যা যোগ করে, তা হলো হিসাবটা: জমানো প্রায় সবটুকুই খাওয়া হয়ে যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grain Behind Fortress Walls",
+          "bn": "দুর্গের দেয়ালের আড়ালে শস্য"
+        },
+        "p": [
+          {
+            "en": "Illa qalilan mimma tuhsinun: except a little of what you tuhsinun. At-Tabari first glosses it as except a small amount of what you secure, and then explains the word itself. Ihsan, he says, is placing a thing in a hisn, a fortress, and what is meant by it here is securing, ihraz. The picture under the verb is of grain behind walls, and the verse uses it for the little that the hungry years are not to reach.",
+            "bn": "ইল্লা কালীলাম মিম্মা তুহসিনূন: তবে তোমরা যা তুহসিনূন করবে, তার সামান্য অংশ ছাড়া। তাবারী প্রথমে এর অর্থ করেন, তোমরা যা সুরক্ষিত করে রাখবে তার অল্প কিছু ছাড়া। তারপর শব্দটা নিজেই খুলে বলেন। ইহসান মানে কোনো জিনিসকে হিসনে, অর্থাৎ দুর্গে ঢোকানো। আর এখানে এর উদ্দেশ্য ইহরায, মানে নিরাপদে আগলে রাখা। ক্রিয়াটির নিচে লুকিয়ে আছে দেয়ালঘেরা শস্যের ছবি। আয়াত এ শব্দ ব্যবহার করেছে সেই সামান্য অংশের জন্য, ক্ষুধার্ত বছরগুলোর হাত যেখানে পৌঁছাবে না।"
+          },
+          {
+            "en": "The early glosses at-Tabari gathers all circle that sense. From Ibn Abbas, through 'Ali ibn Abi Talha, takhzunun, you store; from Ibn Abbas again, through Ibn Jurayj, tuhrizun, you secure; from Qatada, tadda'khirun, you lay by; from as-Suddi, tarfa'un, you put away. At-Tabari closes with his own judgement on them: though the wordings of those who gave these explanations differ, their meanings are close, and the root of the word and its sense are as he has already set out.",
+            "bn": "তাবারী পূর্বসূরিদের যে ব্যাখ্যাগুলো জড়ো করেছেন, সবই এই অর্থের চারপাশে ঘোরে। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস থেকে: তাখযুনূন, তোমরা মজুত করবে। ইবন জুরাইজের সূত্রে আবার ইবন আব্বাস থেকে: তুহরিযূন, তোমরা সুরক্ষিত রাখবে। কাতাদা থেকে: তাদ্দাখিরূন, তোমরা সঞ্চয় করবে। সুদ্দী থেকে: তারফাঊন, তোমরা তুলে রাখবে। শেষে তাবারী নিজের মত দেন। যাঁরা এসব ব্যাখ্যা দিয়েছেন, তাঁদের শব্দ আলাদা হলেও অর্থ কাছাকাছি। আর শব্দের মূল ও তার মর্ম তা-ই, যা তিনি আগেই বুঝিয়ে বলেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi records two of the same glosses, Abu 'Ubayda's tuhrizun and Qatada's tadda'khirun, and says that the meaning is one. Whatever the wording, then, the glosses agree on the action: a portion is taken out of the common stock and protected, so that it is still there when everything around it has been eaten. Where the commentators part a little is over what that protected portion is for.",
+            "bn": "কুরতুবী এর মধ্যে দুটি ব্যাখ্যা উল্লেখ করেন: আবু উবাইদার তুহরিযূন আর কাতাদার তাদ্দাখিরূন। তারপর বলেন, অর্থ একটাই। শব্দ যা-ই হোক, কাজটা নিয়ে সবাই একমত। সাধারণ মজুত থেকে একটা অংশ আলাদা করে আগলে রাখা হয়, যাতে আশপাশের সব খাওয়া হয়ে গেলেও সেটুকু থেকে যায়। ব্যাখ্যাকারদের মধ্যে সামান্য পার্থক্য দেখা দেয় একটা প্রশ্নে: আগলে রাখা অংশটা কীসের জন্য?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Back as Seed",
+          "bn": "বীজের জন্য তুলে রাখা"
+        },
+        "p": [
+          {
+            "en": "On that question the commentators lean two ways without contradicting each other. In the glosses at-Tabari gathers, the guarded little is simply what is kept in store. Others name its purpose. The Muyassar: except a little of what you keep and store so that it will be seed for planting. Al-Baghawi: what you secure and lay by for seed. Al-Qurtubi: what you hold back in order to sow, because in keeping the seed back lies the securing of the food supply.",
+            "bn": "এ প্রশ্নে ব্যাখ্যাকারেরা দুই দিকে ঝুঁকেছেন, তবে একে অপরকে খণ্ডন না করে। তাবারীর জড়ো করা ব্যাখ্যাগুলোতে আগলে রাখা সামান্য অংশটা নিছক মজুত। অন্যরা এর উদ্দেশ্যও বলে দেন। মুয়াসসারে আছে: তবে সামান্য অংশ, যা তোমরা আগলে ও জমিয়ে রাখবে, যাতে তা চাষের বীজ হয়। বাগাভী বলেন: যা তোমরা বীজের জন্য সুরক্ষিত করে সঞ্চয় করবে। কুরতুবী বলেন: যা তোমরা বুনবে বলে আটকে রাখবে। কারণ বীজ বাঁচিয়ে রাখার মধ্যেই খাদ্যের জোগান নিরাপদ হয়।"
+          },
+          {
+            "en": "As-Sa'di looks at it from the side of spending: tuhsinun is what you withhold from putting forward for those years, the part not handed over to them. Ibn Kathir's abridged English renders it that which you have guarded, stored. None of these commentators argues against the others. One line of explanation leaves the guarded portion general; the other gives it a task, to be sown when the land can bear again. The article records both and does not choose between them.",
+            "bn": "সা'দী বিষয়টা দেখেন খরচের দিক থেকে। তাঁর মতে তুহসিনূন হলো সেই অংশ, যা তোমরা ওই বছরগুলোর জন্য এগিয়ে দেওয়া থেকে বিরত রাখবে, অর্থাৎ যা তাদের হাতে তুলে দেওয়া হবে না। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর এর অর্থ করে, যা তোমরা আগলে বা মজুত করে রেখেছ। এঁদের কেউ অন্যের মতের বিরোধিতা করেননি। এক ব্যাখ্যায় আগলে রাখা অংশটা সাধারণ মজুত। অন্য ব্যাখ্যায় তার একটা কাজ আছে: জমি আবার ফসল দেওয়ার উপযোগী হলে তা বোনা হবে। এ লেখা দুটোই উল্লেখ করছে, কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Holding Food Until the Need",
+          "bn": "প্রয়োজনের দিন পর্যন্ত খাদ্য রাখা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws two rulings from this verse. The first follows straight from his gloss on tuhsinun. Having said that the different explanations come to one meaning, he adds that the verse indicates the permissibility of ihtikar of food until the time of need. He uses the word ihtikar, and his sentence fixes its sense: holding food back so that it is there when the need arrives, which is what Yusuf (AS) told the land to do. That is the whole of his remark.",
+            "bn": "কুরতুবী এ আয়াত থেকে দুটি বিধান বের করেন। প্রথমটি সরাসরি তুহসিনূন-এর ব্যাখ্যা থেকে আসে। বিভিন্ন ব্যাখ্যার অর্থ যে একই, এ কথা বলার পর তিনি যোগ করেন: প্রয়োজনের সময় পর্যন্ত খাদ্যের ইহতিকার জায়েয, আয়াতটি তার প্রমাণ বহন করে। তিনি ইহতিকার শব্দটা ব্যবহার করেছেন, আর তাঁর বাক্যই শব্দটার অর্থ বেঁধে দেয়। খাদ্য ধরে রাখা, যাতে প্রয়োজন এলে তা হাতের কাছে থাকে। ইউসুফ (আঃ) দেশকে ঠিক এটাই করতে বলেছিলেন। তাঁর মন্তব্য এটুকুই।"
+          },
+          {
+            "en": "It helps to be careful with that line. Al-Qurtubi is speaking of a stock kept against a famine that has been foretold, not of markets, prices or any present-day policy, and this article draws no such application from it. Al-Qurtubi also relays, from Zayd ibn Aslam on the authority of his father, a story about how Yusuf (AS) recognised the first day of the seven hard years. It is a report about Yusuf (AS), not a saying of the Prophet ﷺ, and nothing here is built on it.",
+            "bn": "এ বাক্যটা সাবধানে পড়া দরকার। কুরতুবী কথা বলছেন আগে থেকে জানানো এক দুর্ভিক্ষের জন্য রাখা মজুত নিয়ে। বাজার, দাম বা আজকের কোনো নীতি নিয়ে নয়। এ লেখাও তাঁর কথা থেকে তেমন কোনো প্রয়োগ টানছে না। কুরতুবী যায়দ ইবন আসলাম থেকে, তিনি তাঁর পিতা থেকে, একটি ঘটনাও বর্ণনা করেন। বিষয় হলো, সাতটি কঠিন বছরের প্রথম দিনটি ইউসুফ (আঃ) কীভাবে চিনেছিলেন। এটি ইউসুফ (আঃ) সম্পর্কে একটি বর্ণনা, নবী ﷺ-এর কোনো বাণী নয়। এখানে এর উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A True Dream, a Prophet's Sign",
+          "bn": "সত্য স্বপ্ন, নবীর নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's second ruling looks back at the dream that this verse interprets. The verse, he says, is a basis for holding that a disbeliever's dream can be true and turn out as it was seen, especially when it concerns a believer. How much more so, he continues, when it is a sign for a prophet, a miracle for a messenger, a confirmation of someone chosen to convey the message, and a proof for him who stands between Allah and His servants.",
+            "bn": "কুরতুবীর দ্বিতীয় বিধানটি ফিরে তাকায় সেই স্বপ্নের দিকে, এ আয়াত যার ব্যাখ্যা দিচ্ছে। তিনি বলেন, এ আয়াত প্রমাণ করে যে কাফিরের স্বপ্নও সত্য হতে পারে, আর যেমন দেখা হয়েছে তেমনই ঘটতে পারে। বিশেষ করে স্বপ্নটি যদি কোনো মুমিনের সঙ্গে জড়িত হয়। তিনি আরও বলেন, তাহলে সেই স্বপ্নের কথা কী, যা কোনো নবীর জন্য নিদর্শন, রাসূলের জন্য মুজিযা, বার্তা পৌঁছানোর জন্য বাছাই করা মানুষের সত্যায়ন, আর আল্লাহ ও তাঁর বান্দাদের মাঝে মাধ্যম যিনি, তাঁর পক্ষে দলিল?"
+          },
+          {
+            "en": "The weight in al-Qurtubi's words falls on what the dream served. A king saw cows and ears of grain; the seven years of plenty and seven of want came as he saw them; and the meaning was given by a prisoner, which brought that prisoner's knowledge before the court. Ibn Kathir notes that Yusuf (AS) gave the meaning without reproaching the man who had forgotten him and without first making his release a condition. That answer belongs to 12:46 and is only pointed to here.",
+            "bn": "কুরতুবীর কথার ভার পড়েছে স্বপ্নটি কোন কাজে লেগেছে, তার উপর। একজন রাজা গাভী আর শস্যের শিষ দেখলেন। প্রাচুর্যের সাতটি বছর আর অভাবের সাতটি বছর ঠিক তেমনই এল, যেমন তিনি দেখেছিলেন। আর অর্থটা বলে দিলেন একজন বন্দী, ফলে সেই বন্দীর জ্ঞান রাজদরবারের সামনে এসে গেল। ইবন কাসীর লক্ষ করেন, যে লোকটি তাঁকে ভুলে গিয়েছিল, ইউসুফ (আঃ) তাকে কোনো তিরস্কার না করে, আর আগে মুক্তির শর্ত না জুড়ে, স্বপ্নের অর্থ বলে দিয়েছিলেন। সে জবাবের প্রসঙ্গ ১২:৪৬ আয়াতের। এখানে শুধু তার দিকে ইশারা করা হলো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an marks what the Qur'an leaves out next. From the course of the story, it says, the man went back to the king with the interpretation, and the king was pleased with it and convinced of the intellectual and spiritual excellence of Yusuf (AS). The Qur'an does not mention these things, Ma'arif says, because they are self-explanatory. The king's summons and Yusuf's (AS) reply are told in 12:50. None of the commentaries fetched for this verse attaches a hadith to it or names an occasion of revelation.",
+            "bn": "এরপর কুরআন কী বাদ দিয়ে যায়, মাআরিফুল কুরআন সেদিকে দৃষ্টি দেয়। কাহিনির গতি থেকে বোঝা যায়, লোকটি ব্যাখ্যা নিয়ে রাজার কাছে ফিরে গিয়েছিল। রাজা তাতে খুশি হন, আর ইউসুফ (আঃ)-এর জ্ঞান ও আধ্যাত্মিক মর্যাদার ব্যাপারে নিশ্চিত হন। মাআরিফ বলে, কুরআন এসব উল্লেখ করেনি, কারণ এগুলো আপনা থেকেই বোঝা যায়। রাজার ডেকে পাঠানো আর ইউসুফ (আঃ)-এর জবাব এসেছে ১২:৫০ আয়াতে। এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, শানে নুযূলও উল্লেখ করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Lean Years Leave",
+          "bn": "অভাবের বছর যা রেখে যায়"
+        },
+        "p": [
+          {
+            "en": "The verse ends on that guarded little, and the next one opens on relief. In 12:49 Yusuf (AS) adds a year in which the people are given rain and in which they press. Ibn Kathir's Arabic under this verse's slot already turns to it, explaining the pressing as of oil and the like, and recording from Ibn Abbas, through 'Ali ibn Abi Talha, that ya'sirun means they milk. Here it simply marks the end of the hard seven.",
+            "bn": "আয়াতটি শেষ হয় ওই আগলে রাখা সামান্য অংশে, আর পরের আয়াত শুরু হয় স্বস্তির খবরে। ১২:৪৯ আয়াতে ইউসুফ (আঃ) আরও একটি বছরের কথা বলেন, যে বছরে মানুষ বৃষ্টি পাবে আর নিংড়ে রস বের করবে। এ আয়াতের ঘরে রাখা ইবন কাসীরের আরবি তাফসীর আগেই সেদিকে চলে গেছে। তিনি নিংড়ানোর ব্যাখ্যা দেন তেল ও এ জাতীয় জিনিস দিয়ে, আর আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস থেকে আনেন যে ইয়া'সিরূন মানে তারা দুধ দোহাবে। এখানে তা শুধু কঠিন সাতটি বছরের শেষ চিহ্নিত করে।"
+          },
+          {
+            "en": "Read slowly, the verse gives hardship a shape that people can plan for. It has a length, seven years, and a cause, the drought. It has an appetite, since the years eat what was sent ahead for them, and it has a limit, since a little survives because someone guarded it. The commentaries keep all this within a plan for Egypt's grain, and so does this article. Still, anyone who has lived through a hard year will recognise the pattern: what helps in want is mostly what was put aside in plenty.",
+            "bn": "ধীরে পড়লে দেখা যায়, আয়াতটি কষ্টের সময়কে এমন একটা আকার দিয়েছে, যার জন্য মানুষ পরিকল্পনা করতে পারে। তার একটা মেয়াদ আছে, সাতটি বছর। একটা কারণ আছে, খরা। তার ক্ষুধাও আছে, কারণ বছরগুলো আগে পাঠানো সব খেয়ে ফেলে। আবার তার একটা সীমাও আছে, কারণ কেউ আগলে রেখেছিল বলে সামান্য কিছু টিকে যায়। তাফসীরগুলো এ সব কথা মিসরের শস্যের পরিকল্পনার ভেতরেই রেখেছে, এ লেখাও তা-ই রাখছে। তবু কঠিন একটা বছর যে পার করেছে, সে নকশাটা চিনবে। অভাবের দিনে যা কাজে আসে, তার বেশিরভাগই প্রাচুর্যের দিনে তুলে রাখা।"
+          }
+        ]
+      }
+    ]
+  },
   "12:50": {
     "sections": [
       {

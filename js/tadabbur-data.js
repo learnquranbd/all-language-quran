@@ -45777,6 +45777,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an is clear to those who read it to reflect. Leave what is hidden with Allah, and take from every story something to act on.",
     "lessonBn": "যে ভেবে ভেবে পড়ে, কুরআন তার কাছে স্পষ্ট। যা গোপন, তা আল্লাহর কাছে ছেড়ে দিন, আর প্রতিটি কাহিনি থেকে আমল করার মতো কিছু নিয়ে নিন।"
+  },
+  "12:48": {
+    "reflectionEn": "Seven hard years are coming, and Yusuf (AS) speaks of them as if they had mouths. They will eat what you sent ahead for them, all of it except a little you keep guarded. The years themselves eat nothing; people eat in them, and what they eat is whatever was set aside while the harvests were good. So the hardship is foretold together with its answer. Plenty is not only for enjoying. Part of it belongs to a day that has not come yet, and part must be kept back even through that day. When my years are easy, what am I sending ahead? And is there anything I am keeping that hardship cannot eat?",
+    "reflectionBn": "সাতটি কঠিন বছর আসছে, আর ইউসুফ (আঃ) সেগুলোর কথা বলছেন যেন তাদের মুখ আছে। তাদের জন্য আগে থেকে যা জমিয়ে রাখা হয়েছে, সবই তারা খেয়ে ফেলবে, শুধু আগলে রাখা সামান্য অংশটুকু ছাড়া। বছর তো আসলে কিছু খায় না। খায় মানুষ, সেই বছরগুলোর ভেতরে। আর খায় সেটাই, যা ফসলের ভালো দিনগুলোতে সরিয়ে রাখা হয়েছিল। তাই কষ্টের খবরটা এসেছে তার জবাব সঙ্গে নিয়েই। প্রাচুর্য কেবল ভোগের জন্য নয়। তার একটা ভাগ এমন দিনের জন্য, যা এখনো আসেনি। আর একটা ভাগ সেই দিনেও ধরে রাখতে হয়। সহজ বছরগুলোতে আমি সামনে কী পাঠাচ্ছি? আর এমন কিছু কি আমার কাছে আছে, যা কঠিন দিনও খেয়ে শেষ করতে পারবে না?",
+    "pointsEn": [
+      "What part of my present ease am I setting aside for a harder season I can already see coming?",
+      "If lean years arrived tomorrow, what would they find stored up, and what would they find already spent?",
+      "What is the little I must guard even when everything else is being used up?",
+      "When I am warned of hardship, do I only worry about it, or do I take the practical steps the warning makes possible?",
+      "Whom could I help to prepare, the way Yusuf (AS) gave a whole land a plan and not only a prediction?"
+    ],
+    "pointsBn": [
+      "আমার আজকের স্বচ্ছলতার কোন অংশটা আমি সামনের কঠিন সময়ের জন্য সরিয়ে রাখছি, যে সময়টা এখনই দেখতে পাচ্ছি?",
+      "অভাবের বছর কাল এসে পড়লে আমার ঘরে সে কী জমানো পাবে, আর কী পাবে আগেই খরচ হয়ে যাওয়া?",
+      "সব কিছু ফুরিয়ে যেতে থাকলেও কোন সামান্য জিনিসটুকু আমাকে আগলে রাখতেই হবে?",
+      "বিপদের আগাম খবর পেলে আমি কি শুধু দুশ্চিন্তা করি, নাকি সেই খবর যে বাস্তব প্রস্তুতির সুযোগ দেয় তা কাজে লাগাই?",
+      "ইউসুফ (আঃ) গোটা একটা দেশকে শুধু ভবিষ্যদ্বাণী নয়, একটা পরিকল্পনাও দিয়েছিলেন। আমি কাকে এভাবে প্রস্তুত হতে সাহায্য করতে পারি?"
+    ],
+    "lessonEn": "Use the good years to prepare for the hard ones: live with restraint in plenty, set aside for the coming need, and keep a little guarded that hardship cannot consume.",
+    "lessonBn": "ভালো বছরগুলোকে কঠিন বছরের প্রস্তুতিতে কাজে লাগান: প্রাচুর্যের দিনেও সংযমী থাকুন, সামনের প্রয়োজনের জন্য সরিয়ে রাখুন, আর অল্প কিছু এমনভাবে আগলে রাখুন যা অভাবও খেয়ে শেষ করতে না পারে।"
   }
 };
 
