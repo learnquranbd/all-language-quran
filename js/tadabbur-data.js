@@ -45157,6 +45157,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the truth reaches you, look at what it contains before you name it. A label can end an argument, but it cannot make falsehood last.",
     "lessonBn": "সত্য আপনার কাছে এলে নাম দেওয়ার আগে দেখুন তার ভেতরে কী আছে। তকমা দিয়ে তর্ক থামানো যায়, কিন্তু মিথ্যাকে টিকিয়ে রাখা যায় না।"
+  },
+  "10:97": {
+    "reflectionEn": "The sentence begins in the verse before: those against whom the word of your Lord has become due will not believe. This verse finishes it: even if every sign should come to them, until they see the painful punishment. What it describes is not a shortage of evidence. Proof after proof arrives and changes nothing, and belief comes only when the punishment is already in view, when it can no longer help. The verse speaks of a people of the past, yet it holds a question for anyone who has been reminded often. What am I still waiting to see before I act on what I already know? The sign I keep putting off is not waiting for me; I am the one being tested by it.",
+    "reflectionBn": "বাক্যটা শুরু হয়েছে আগের আয়াতে: যাদের ব্যাপারে তোমার রবের বাণী সাব্যস্ত হয়ে গেছে, তারা ঈমান আনবে না। এই আয়াত বাক্যটা শেষ করে: তাদের কাছে প্রত্যেকটি নিদর্শন এলেও, যতক্ষণ না তারা যন্ত্রণাদায়ক শাস্তি দেখে। গোলমালটা প্রমাণের অভাবে নয়। একের পর এক প্রমাণ আসে, কিছুই বদলায় না। ঈমান আসে কেবল তখন, যখন শাস্তি চোখের সামনে এসে দাঁড়িয়েছে আর ঈমান কোনো কাজে আসে না। আয়াতটি অতীতের এক জাতির কথা বলে। তবু যাকে বারবার মনে করিয়ে দেওয়া হয়েছে, তার জন্যও এখানে একটা প্রশ্ন রাখা আছে। যা আমি আগেই জানি, সে অনুযায়ী আমল করার আগে আর কী দেখার অপেক্ষায় আছি? যে নিদর্শনকে আমি ফেলে রাখছি, সে আমার জন্য বসে নেই। পরীক্ষা চলছে আমারই।",
+    "pointsEn": [
+      "Which reminder have I heard so many times that it no longer moves me at all?",
+      "What am I asking more proof about, when what I already have is enough to act on?",
+      "Is there a change I keep promising to make only once a crisis forces my hand?",
+      "When the truth first reached me on some matter, did I accept it or argue with it, and has that first answer hardened since?",
+      "Do I leave to Allah the question of who is beyond guidance, or do I quietly decide it about people I know?"
+    ],
+    "pointsBn": [
+      "কোন নসিহত এত বার শুনেছি যে এখন আর তা আমাকে একটুও নাড়া দেয় না?",
+      "হাতে যা আছে তা-ই আমলের জন্য যথেষ্ট, তবু কোন বিষয়ে আমি আরও প্রমাণ চেয়ে বসে আছি?",
+      "এমন কোন পরিবর্তন আছে, যা করব বলে কথা দিই, কিন্তু কোনো বিপদ এসে বাধ্য না করা পর্যন্ত করি না?",
+      "কোনো বিষয়ে সত্য প্রথম যখন আমার কাছে পৌঁছেছিল, আমি কি তা মেনে নিয়েছিলাম, নাকি তর্ক জুড়েছিলাম? সেই প্রথম জবাব কি পরে আরও শক্ত হয়ে বসেছে?",
+      "কে হিদায়াতের বাইরে চলে গেছে, সে প্রশ্ন কি আমি আল্লাহর হাতে ছেড়ে দিই, নাকি চেনা মানুষদের ব্যাপারে মনে মনে নিজেই রায় দিয়ে ফেলি?"
+    ],
+    "lessonEn": "Many signs cannot help a heart that has already turned away. Answer the truth the first time it reaches you, while belief still benefits, not when the punishment is in view.",
+    "lessonBn": "যে হৃদয় আগেই মুখ ফিরিয়ে নিয়েছে, অসংখ্য নিদর্শনও তার কাজে আসে না। সত্য প্রথম যেদিন আপনার কাছে পৌঁছায়, সেদিনই সাড়া দিন, যখন ঈমান এখনো উপকারে আসে; শাস্তি চোখের সামনে আসার পরে নয়।"
   }
 };
 

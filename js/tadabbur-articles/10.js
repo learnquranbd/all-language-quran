@@ -6715,6 +6715,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:97": {
+    "sections": [
+      {
+        "h": {
+          "en": "Half of One Sentence",
+          "bn": "একটি বাক্যের দ্বিতীয় অর্ধেক"
+        },
+        "p": [
+          {
+            "en": "Surah Yunus is nearing its close, and after the story of Musa (AS) and Pharaoh it turns back to the Prophet ﷺ and the people who heard him. 10:94 and 10:95 warn against doubt and against denial, and 10:96 opens a sentence: inna lladhina haqqat 'alayhim kalimatu rabbika la yu'minun, those against whom the word of your Lord has become due will not believe. Our verse is the second half of that sentence, and it cannot be read on its own. Every commentary fetched for it reads the two verses together, and as-Sa'di heads his comment as the explanation of verses 96 and 97.",
+            "bn": "সূরা ইউনুস শেষের দিকে এসে পৌঁছেছে। মূসা (আঃ) আর ফিরআউনের কাহিনির পর সূরাটি আবার ফিরে আসে নবী ﷺ আর তাঁর শ্রোতাদের কাছে। ১০:৯৪ ও ১০:৯৫ সন্দেহ আর অস্বীকারের বিরুদ্ধে সতর্ক করে। তারপর ১০:৯৬ একটা বাক্য শুরু করে: ইন্নাল্লাযীনা হাক্কাত আলাইহিম কালিমাতু রব্বিকা লা ইউমিনূন, যাদের ব্যাপারে তোমার রবের বাণী সাব্যস্ত হয়ে গেছে, তারা ঈমান আনবে না। আমাদের আয়াত সেই বাক্যেরই বাকি অর্ধেক, একে আলাদা করে পড়া যায় না। এ আয়াতের জন্য যত তাফসীর আনা হয়েছে, সবগুলোই দুই আয়াতকে একসঙ্গে পড়ে। সা'দী তো তাঁর আলোচনার শিরোনামই দিয়েছেন ৯৬ ও ৯৭ আয়াতের তাফসীর।"
+          },
+          {
+            "en": "Wa-law ja'athum kullu ayatin hatta yarawu al-'adhaba al-alim: even if every sign should come to them, until they see the painful punishment. Ma'arif al-Qur'an treats 10:95 to 10:97 as one passage and says the same subject finds support and emphasis there while carrying a warning to those who are heedless. Ibn Kathir, in the abridged English that covers 10:94 to 10:97, introduces the pair with the word therefore, right after describing people of earlier scripture who are as certain that the Prophet ﷺ is written of in their books as they are of their own children, and still hide it and distort it.",
+            "bn": "ওয়া লাও জাআতহুম কুল্লু আয়াতিন হাত্তা ইয়ারাউল আযাবাল আলীম: তাদের কাছে প্রত্যেকটি নিদর্শন এলেও, যতক্ষণ না তারা যন্ত্রণাদায়ক শাস্তি দেখে। মাআরিফুল কুরআন ১০:৯৫ থেকে ১০:৯৭ পর্যন্ত একটি অংশ ধরে পড়ে। তার মতে এখানে একই বিষয় আরও সমর্থন ও জোর পায়, সঙ্গে থাকে উদাসীনদের জন্য সতর্কবাণী। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ১০:৯৪ থেকে ১০:৯৭ একসঙ্গে আলোচনা করে। সেখানে তিনি আগের কিতাবধারীদের কথা বলেন, নবী ﷺ-এর কথা যে তাদের কিতাবে লেখা আছে, সে ব্যাপারে তারা নিজেদের সন্তানকে চেনার মতোই নিশ্চিত, তবু তা গোপন করে ও বিকৃত করে। ঠিক এর পরেই 'এ কারণেই' বলে তিনি আয়াত দুটি আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eight Words, Then a Limit",
+          "bn": "আট শব্দ, তারপর এক সীমা"
+        },
+        "p": [
+          {
+            "en": "In the Arabic the verse is eight words, and three of them carry its shape. Wa-law, even if, grants a supposition and leaves the verdict of 10:96 standing: suppose the sign is given, the refusal remains. Kullu ayatin, every sign, is as wide as the language allows; nothing that could be shown is left out. Then hatta, until, sets a limit. The refusal runs right up to one point, the seeing of the painful punishment, and stops there. What waits on the far side of that limit is what the commentators go on to explain, and it is not a rescue.",
+            "bn": "আরবিতে আয়াতটিতে আটটি শব্দ। এর গড়ন ধরে রেখেছে তিনটি শব্দ। ওয়া লাও, অর্থাৎ যদিও, একটা ধরে নেওয়া কথা মেনে নেয়, অথচ ১০:৯৬-এর রায় যেমন ছিল তেমনই থাকে। ধরা যাক নিদর্শন এল, অস্বীকার তবু থেকেই যায়। কুল্লু আয়াতিন, প্রত্যেকটি নিদর্শন, ভাষা যতটা বিস্তৃত হতে পারে ততটাই। দেখানো যায় এমন কিছুই বাদ পড়ে না। তারপর হাত্তা, যতক্ষণ না, একটা সীমা টেনে দেয়। অস্বীকার চলতে থাকে ঠিক এক জায়গা পর্যন্ত: যন্ত্রণাদায়ক শাস্তি চোখে দেখা। সেখানে গিয়ে থামে। সীমার ওপারে কী আছে, তাফসীরকারেরা পরে তা খুলে বলেন। সেটা উদ্ধারের খবর নয়।"
+          },
+          {
+            "en": "One point of grammar caught two of the commentators. The verb ja'athum carries a feminine ending, though its subject is kull, every, which is not feminine in form. Al-Qurtubi says kull was treated as feminine by its meaning, since the sense is even if the signs came to them. Al-Baghawi cites al-Akhfash for a different reason: the verb was made feminine because kull is joined to a feminine noun, aya, and the word kull itself serves masculine and feminine alike. The two explanations differ in their route, and both leave the same picture: every sign, all of them, arriving.",
+            "bn": "ব্যাকরণের একটা খুঁটিনাটি দুজন তাফসীরকারের নজরে পড়েছে। জাআতহুম ক্রিয়াটির শেষে স্ত্রীলিঙ্গের চিহ্ন আছে, অথচ এর কর্তা কুল্লু, অর্থাৎ প্রত্যেক, যা গঠনে স্ত্রীলিঙ্গ নয়। কুরতুবী বলেন, অর্থের দিক থেকে কুল্লুকে স্ত্রীলিঙ্গ ধরা হয়েছে, কারণ কথাটার মানে দাঁড়ায়: নিদর্শনগুলো যদি তাদের কাছে আসত। বাগাভী আখফাশের বরাতে অন্য কারণ দেখান। তাঁর মতে কুল্লু একটি স্ত্রীলিঙ্গ শব্দ আয়াতের সঙ্গে যুক্ত, তাই ক্রিয়াও স্ত্রীলিঙ্গ হয়েছে। আর কুল্লু শব্দটা পুংলিঙ্গ ও স্ত্রীলিঙ্গে একই রকম চলে। দুই ব্যাখ্যার পথ আলাদা, তবে ছবিটা একই থাকে: সব নিদর্শন, একটিও বাদ না দিয়ে, এসে হাজির।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Displeasure Earned by Disobeying",
+          "bn": "নাফরমানির দামে অসন্তোষ"
+        },
+        "p": [
+          {
+            "en": "Whose word is it, and what did it decide? At-Tabari, after giving his own reading, cites the people of interpretation on the opening of 10:96. From Mujahid, through Ibn Abi Najih, and from Qatada, through Ma'mar, he reports the same sentence: Allah's displeasure became due upon them because they disobeyed Him. On this reading the word is sakhat, displeasure, and its cause sits inside the same short clause as its effect: bima 'asawhu, because they disobeyed Him. The verdict in 10:96 has a reason, and the reason is something they did.",
+            "bn": "বাণীটা কার, আর তা কী স্থির করেছে? তাবারী নিজের ব্যাখ্যা দেওয়ার পর ১০:৯৬-এর শুরুর অংশ নিয়ে তাফসীরবিদদের মত উদ্ধৃত করেন। ইবন আবী নাজীহের সূত্রে মুজাহিদ থেকে, আর মা'মারের সূত্রে কাতাদা থেকে তিনি একই কথা বর্ণনা করেন: তারা আল্লাহর নাফরমানি করেছিল, তাই তাদের উপর আল্লাহর অসন্তোষ অবধারিত হয়ে গেছে। এ ব্যাখ্যায় বাণী মানে সাখাত, অর্থাৎ অসন্তোষ। আর তার কারণ ফলাফলের সঙ্গে একই ছোট বাক্যে বসানো: বিমা আসাওহু, কারণ তারা তাঁর নাফরমানি করেছিল। ১০:৯৬-এর রায়ের পেছনে কারণ আছে, আর সে কারণ তাদের নিজেদের কাজ।"
+          },
+          {
+            "en": "As-Sa'di gives the fuller picture, and he holds two things together. First, he says these are among the misguided and the errant, the people of the Fire, who must come to what Allah has decreed and determined; so they will not believe though every sign came to them, and the signs only add to their transgression and their error. Second, and at once, he says that Allah did not wrong them. They wronged themselves, by rejecting the truth when it came to them the first time.",
+            "bn": "সা'দী ছবিটা আরও পূর্ণ করে দেন, আর দুটি কথা একসঙ্গে ধরে রাখেন। প্রথমত তিনি বলেন, এরা পথভ্রষ্ট ও বিপথগামী, জাহান্নামের অধিবাসী। আল্লাহ যা নির্ধারণ ও ফয়সালা করে রেখেছেন, সেখানেই তাদের পৌঁছতে হবে। তাই সব নিদর্শন এলেও তারা ঈমান আনবে না, নিদর্শন বরং তাদের সীমালঙ্ঘন আর গোমরাহি কেবল বাড়িয়েই দেয়। দ্বিতীয়ত, সঙ্গে সঙ্গেই তিনি বলেন, আল্লাহ তাদের উপর জুলুম করেননি। তারা নিজেরাই নিজেদের উপর জুলুম করেছে। সত্য যখন প্রথমবার তাদের কাছে এসেছিল, তারা তা ফিরিয়ে দিয়েছিল।"
+          },
+          {
+            "en": "Then he states the order. Because they rejected it, Allah punished them by setting a seal on their hearts, their hearing and their sight, so that they do not believe until they see the painful punishment they were promised. The rejection comes first and the sealing follows it, as a punishment. The article keeps that order and goes no further into the old questions about decree, which this verse does not settle and the commentators fetched here do not argue. As-Sa'di's phrase, the first time, is also the Qur'an's own wording in 6:110.",
+            "bn": "তারপর তিনি ক্রমটা বলে দেন। তারা সত্য ফিরিয়ে দিয়েছিল বলে আল্লাহ তাদের শাস্তি দিলেন: তাদের অন্তর, কান আর চোখে মোহর মেরে দিলেন। ফলে যে যন্ত্রণাদায়ক শাস্তির ওয়াদা তাদের দেওয়া হয়েছিল, তা না দেখা পর্যন্ত তারা ঈমান আনে না। প্রত্যাখ্যান আগে, মোহর পরে, আর মোহরটা শাস্তি হিসেবে। এই লেখা সেই ক্রমই ধরে রাখে, তাকদীর নিয়ে পুরোনো বিতর্কে আর ঢোকে না। এ আয়াত সে বিতর্কের মীমাংসা করে না, আর এখানে আনা তাফসীরগুলোও তা নিয়ে তর্ক করে না। সা'দীর 'প্রথমবার' কথাটা কুরআনেরই শব্দ, ৬:১১০ আয়াতে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proofs, Warnings and Lessons",
+          "bn": "প্রমাণ, উপদেশ আর শিক্ষা"
+        },
+        "p": [
+          {
+            "en": "The commentators read aya, sign, broadly. At-Tabari glosses the refusal first: they will not affirm Allah's proofs, nor acknowledge the oneness of their Lord, nor accept that you are Allah's messenger. Then the sign itself: every aya, every admonition and lesson, even if they saw it with their own eyes. Al-Muyassar keeps the same pair, every admonition and lesson. Al-Baghawi gives a single word, dalala, an indication that points beyond itself to what it proves. Al-Qurtubi's gloss is simply the signs, in the plural, with nothing narrowing them.",
+            "bn": "তাফসীরকারেরা আয়াত বা নিদর্শন শব্দটা ব্যাপক অর্থে পড়েন। তাবারী আগে অস্বীকারটা খুলে বলেন: তারা আল্লাহর প্রমাণগুলো সত্য বলে মানবে না, নিজেদের রবের একত্ব স্বীকার করবে না, আর আপনি যে আল্লাহর রসূল, তাও মানবে না। তারপর নিদর্শনের কথা: প্রত্যেকটি আয়াত, প্রত্যেকটি উপদেশ ও শিক্ষা, নিজের চোখে দেখলেও। মুয়াসসারও এই জোড়াই রাখে: প্রত্যেক উপদেশ ও শিক্ষা। বাগাভী এক শব্দে বলেন দালালাহ, এমন ইঙ্গিত যা নিজেকে ছাড়িয়ে যা প্রমাণ করে তার দিকে দেখিয়ে দেয়। কুরতুবীর ব্যাখ্যা শুধু বহুবচনে নিদর্শনগুলো, কোনো কিছু দিয়ে সীমিত না করে।"
+          },
+          {
+            "en": "On these glosses the verse is not only about the wonders people sometimes demand. It covers argument, warning and example, everything that might move a person who was willing to be moved. Ibn Kathir sets beside it 6:111, where angels sent down, the dead speaking to them and all things gathered before their eyes would still not bring such people to believe, unless Allah willed. As-Sa'di says what the signs do to them instead: they add transgression, and error on top of the error they already had. More light falls on the same closed eyes.",
+            "bn": "এসব ব্যাখ্যা ধরলে আয়াতটি কেবল সেই অলৌকিক ঘটনার কথা বলছে না, যা মানুষ কখনো কখনো দাবি করে বসে। এর মধ্যে যুক্তি, সতর্কবাণী, দৃষ্টান্ত সবই আছে। নড়তে রাজি এমন মানুষকে নাড়া দিতে পারে, এমন সব কিছু। ইবন কাসীর এর পাশে ৬:১১১ রাখেন। সেখানে ফেরেশতা নাজিল হলেও, মৃতেরা তাদের সঙ্গে কথা বললেও, সব কিছু চোখের সামনে জড়ো করা হলেও, এমন লোকেরা ঈমান আনত না, যদি না আল্লাহ চাইতেন। সা'দী বলেন নিদর্শন তাদের বেলায় উল্টো কী করে: সীমালঙ্ঘন বাড়ায়, আগের গোমরাহির উপর আরও গোমরাহি চাপায়। আলো বাড়ে, চোখ বন্ধই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith That Arrives Too Late",
+          "bn": "সময় পেরিয়ে আসা ঈমান"
+        },
+        "p": [
+          {
+            "en": "Hatta yarawu al-'adhaba al-alim: until they see the painful punishment. Here the commentators agree, and they say it in nearly the same words. Al-Muyassar: when they see it with their own eyes they will believe, and their faith will not benefit them. Al-Qurtubi: then they will believe, and it will not benefit them. Ibn Kathir: they will not believe with a belief that benefits them, but only at the time when a soul's faith does not benefit it. That last phrase, la yanfa'u nafsan imanuha, is the wording of 6:158.",
+            "bn": "হাত্তা ইয়ারাউল আযাবাল আলীম: যতক্ষণ না তারা যন্ত্রণাদায়ক শাস্তি দেখে। এখানে তাফসীরকারেরা একমত, প্রায় একই ভাষায় কথাটা বলেন। মুয়াসসার: নিজের চোখে দেখার পর তারা ঈমান আনবে, কিন্তু সে ঈমান তাদের কাজে আসবে না। কুরতুবী: তখন তারা ঈমান আনবে, কিন্তু তাতে লাভ হবে না। ইবন কাসীর: যে ঈমান উপকারে আসে, তেমন ঈমান তারা আনবে না। আনবে কেবল তখন, যখন কারও ঈমান তার কোনো কাজে আসে না। এই শেষ কথাটা, লা ইয়ানফাউ নাফসান ঈমানুহা, ৬:১৫৮ আয়াতের ভাষা।"
+          },
+          {
+            "en": "At-Tabari gives the case the surah has just told. Pharaoh and his chiefs, he says, did not believe, since the word of your Lord had become due upon them, until they saw the painful punishment with their own eyes; then Pharaoh said the words recorded in 10:90, at a time when his saying did not benefit him. Then at-Tabari applies it to the Prophet's own setting: so too those of your people against whom the word is due, the idol-worshippers and others, will not believe in you and follow you except at the time when their faith does not benefit them.",
+            "bn": "সূরাটি এইমাত্র যে ঘটনা শুনিয়েছে, তাবারী সেটাই দৃষ্টান্ত হিসেবে আনেন। তিনি বলেন, ফিরআউন ও তার পারিষদবর্গের উপর তোমার রবের বাণী সাব্যস্ত হয়ে গিয়েছিল, তাই যন্ত্রণাদায়ক শাস্তি নিজের চোখে না দেখা পর্যন্ত তারা ঈমান আনেনি। তখন ফিরআউন সেই কথা বলল, যা ১০:৯০ আয়াতে লেখা আছে, কিন্তু তখন তার কথা আর কোনো কাজে আসেনি। এরপর তাবারী কথাটা নবী ﷺ-এর নিজের সময়ের উপর প্রয়োগ করেন: তেমনি আপনার কওমের মূর্তিপূজারি ও অন্যদের মধ্যে যাদের উপর বাণী সাব্যস্ত হয়েছে, তারা আপনার উপর ঈমান এনে আপনার অনুসরণ করবে না, করবে কেবল তখন, যখন ঈমান তাদের আর কোনো উপকারে আসবে না।"
+          },
+          {
+            "en": "As-Sa'di describes what the seeing does to the mind. At that point, he says, they know with the certainty of truth itself, haqq al-yaqin, that what they were on was misguidance and that what the messengers brought them was the truth, but at a time when their faith avails them nothing. He closes the thought with the words of 30:57: on that day their excuse will not benefit those who did wrong, nor will they be asked to make amends. Knowledge arrives in full, and it arrives too late to count for them.",
+            "bn": "দেখার পর মনের অবস্থা কী দাঁড়ায়, সা'দী তা বর্ণনা করেন। তিনি বলেন, তখন তারা হাক্কুল ইয়াকীন দিয়ে, একেবারে নিশ্চিত সত্য হিসেবে জানবে যে তারা যে পথে ছিল তা গোমরাহি, আর রসূলেরা যা এনেছিলেন তা-ই সত্য। কিন্তু তখন তাদের ঈমান তাদের কোনো কাজে আসবে না। ভাবনাটা তিনি শেষ করেন ৩০:৫৭ আয়াতের শব্দে: সেদিন জালিমদের ওজর-আপত্তি কোনো কাজে আসবে না, আর তাদের কাছে সন্তুষ্টি অর্জনের সুযোগও চাওয়া হবে না। জ্ঞান পুরোপুরিই আসে, কিন্তু এত দেরিতে যে তা আর তাদের হিসাবে গণ্য হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Words Heard Before",
+          "bn": "চারটি শব্দ, আগেও শোনা"
+        },
+        "p": [
+          {
+            "en": "The four closing words, hatta yarawu al-'adhaba al-alim, appeared nine verses earlier, at the end of the prayer of Musa (AS) in 10:88: fa-la yu'minu hatta yarawu al-'adhaba al-alim, so that they will not believe until they see the painful punishment. Ibn Kathir joins the two verses explicitly and brings 10:88 in as an example of what our verse states. That prayer is read in its own place. Here it is enough to notice that the surah uses one phrase for Pharaoh's court and for the deniers among those who heard the Prophet ﷺ.",
+            "bn": "শেষের চারটি শব্দ, হাত্তা ইয়ারাউল আযাবাল আলীম, নয়টি আয়াত আগেও এসেছে, ১০:৮৮ আয়াতে মূসা (আঃ)-এর দোয়ার শেষে: ফালা ইউমিনূ হাত্তা ইয়ারাউল আযাবাল আলীম, যাতে তারা যন্ত্রণাদায়ক শাস্তি না দেখা পর্যন্ত ঈমান না আনে। ইবন কাসীর স্পষ্টভাবে দুই আয়াতকে জুড়ে দেন। আমাদের আয়াত যা বলে, ১০:৮৮-কে তিনি তার দৃষ্টান্ত হিসেবে আনেন। সেই দোয়ার আলোচনা তার নিজের জায়গায়। এখানে শুধু এটুকু লক্ষ করাই যথেষ্ট: ফিরআউনের দরবারের জন্য আর নবী ﷺ-এর শ্রোতাদের মধ্যে যারা অস্বীকার করেছিল তাদের জন্য সূরাটি একই কথা ব্যবহার করেছে।"
+          },
+          {
+            "en": "The verse after ours, 10:98, names the one exception: a township whose belief did benefit it, the people of Yunus (AS). That too is read in its own place. And 10:101, four verses on, restates our verse as a general rule: signs and warners avail nothing for a people who do not believe. So within a few lines the surah gives the rule, the exception and the rule again. The exception keeps the rule from sounding like fate without a door, and the restatement keeps the exception from sounding like a promise to everyone.",
+            "bn": "আমাদের আয়াতের পরের আয়াত, ১০:৯৮, একমাত্র ব্যতিক্রমের নাম বলে: এমন এক জনপদ, যাদের ঈমান তাদের কাজে এসেছিল, ইউনুস (আঃ)-এর কওম। সে আলোচনাও তার নিজের জায়গায়। আর চারটি আয়াত পরে ১০:১০১ আমাদের আয়াতের কথাটাই সাধারণ নিয়ম হিসেবে আবার বলে: যারা ঈমান আনে না, তাদের জন্য নিদর্শন আর সতর্ককারী কোনো কাজে আসে না। অল্প কয়েক আয়াতের মধ্যে সূরাটি নিয়ম দেয়, ব্যতিক্রম দেয়, তারপর নিয়মটা আবার শোনায়। ব্যতিক্রম থাকায় নিয়মটা দরজাহীন নিয়তির মতো শোনায় না। আবার নিয়মের পুনরাবৃত্তি থাকায় ব্যতিক্রমটা সবার জন্য প্রতিশ্রুতি হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody Named Under This Word",
+          "bn": "এ বাণীর নিচে কারও নাম নেই"
+        },
+        "p": [
+          {
+            "en": "None of the eight commentaries fetched for this verse attaches a hadith to it, and none gives an occasion of revelation, so the article adds neither. Their reading rests on the Qur'an itself: Pharaoh's words in 10:90, the prayer in 10:88, the parallel in 6:111, and the closing words of 30:57 and 50:37. That limit is worth stating plainly, because a verse about sealed hearts invites stories about particular people, and the sources consulted here offer none and authorise none.",
+            "bn": "এ আয়াতের জন্য আনা আটটি তাফসীরের কোনোটিই এর সঙ্গে কোনো হাদীস জোড়েনি, কোনোটিই শানে নুযূলও উল্লেখ করেনি। তাই এই লেখাতেও দুটোর কোনোটি যোগ করা হয়নি। তাফসীরগুলোর ব্যাখ্যা দাঁড়িয়ে আছে কুরআনের উপরেই: ১০:৯০ আয়াতে ফিরআউনের কথা, ১০:৮৮ আয়াতের দোয়া, ৬:১১১ আয়াতের সমান্তরাল বক্তব্য, আর ৩০:৫৭ ও ৫০:৩৭ আয়াতের শব্দ। এই সীমাটা খোলাখুলি বলা দরকার। মোহর পড়া অন্তরের কথা শুনলে নির্দিষ্ট মানুষদের নিয়ে গল্প বানানোর ঝোঁক জাগে। এখানে দেখা উৎসগুলো তেমন কোনো গল্প দেয় না, অনুমতিও দেয় না।"
+          },
+          {
+            "en": "The verse describes what it describes: people against whom Allah's word had become due, who would not believe before the punishment. At-Tabari applies it to the idol-worshippers among the Prophet's own people, in that time. It licenses nothing against any living person or community. No reader knows on whom the word is due, and no reader is given the right to decide it about a neighbour, a relative or a nation. The person written off today may be the person whose heart opens tomorrow; the verse leaves that knowledge with Allah alone.",
+            "bn": "আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: এমন লোক, যাদের উপর আল্লাহর বাণী সাব্যস্ত হয়ে গিয়েছিল, শাস্তির আগে যারা ঈমান আনবে না। তাবারী একে প্রয়োগ করেছেন সে যুগে নবী ﷺ-এর নিজের কওমের মূর্তিপূজারিদের উপর। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে আয়াতটি কিছুরই অনুমতি দেয় না। কার উপর বাণী সাব্যস্ত হয়েছে, কোনো পাঠক তা জানে না। প্রতিবেশী, আত্মীয় বা কোনো জাতির ব্যাপারে সে রায় দেওয়ার অধিকারও কাউকে দেওয়া হয়নি। আজ যাকে বাতিলের খাতায় ফেলা হচ্ছে, কাল হয়তো তার অন্তরই খুলে যাবে। সে জ্ঞান আয়াতটি কেবল আল্লাহর কাছেই রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Heart the Signs Reach",
+          "bn": "যে হৃদয়ে নিদর্শন পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his comment with the other side, and that is where the reader comes in. As for the signs, he says, they benefit whoever has a heart, or who gives ear while present. The words are those of 50:37. The same signs that add nothing to one person are a reminder to another, and the difference does not lie in the sign. It lies in whether there is a heart there to receive it, and whether the listening is attentive rather than absent while the words go past.",
+            "bn": "সা'দী তাঁর আলোচনা শেষ করেন অন্য দিকটা দিয়ে, আর পাঠকের জায়গা সেখানেই। তিনি বলেন, নিদর্শন উপকার করে তার, যার অন্তর আছে, অথবা যে মন দিয়ে, হাজির থেকে কান পাতে। কথাগুলো ৫০:৩৭ আয়াতের। যে নিদর্শন একজনের কিছুই বাড়ায় না, সেটাই আরেকজনের জন্য নসিহত। তফাতটা নিদর্শনে নয়। তফাত হলো, তা গ্রহণ করার মতো অন্তর সেখানে আছে কি না, আর শোনার সময় মন উপস্থিত থাকে কি না, নাকি কথাগুলো পাশ কাটিয়ে চলে যায়।"
+          },
+          {
+            "en": "Read this way, the verse becomes a test a reader can apply at home. The danger it names is not a lack of evidence; it is having evidence and postponing. A reminder heard for the tenth time and set aside, a known duty left for a calmer season, a fault someone has pointed out that you plan to mend later: none of these is the verse's punishment, and none places a person among those it describes. But each is practice in the habit it warns about, answering only when made to. The remedy is to act on what you already know, today.",
+            "bn": "এভাবে পড়লে আয়াতটি এমন এক পরীক্ষা হয়ে দাঁড়ায়, যা পাঠক নিজের ঘরেই নিজের উপর চালাতে পারেন। এখানে যে বিপদের কথা, তা প্রমাণের অভাব নয়। প্রমাণ হাতে থাকা সত্ত্বেও ফেলে রাখা। দশমবার শোনা নসিহত, যা আবার সরিয়ে রাখা হলো। জানা দায়িত্ব, যা তোলা রইল কোনো শান্ত সময়ের জন্য। কেউ ধরিয়ে দিয়েছে এমন দোষ, যা পরে শোধরানোর ইচ্ছা। এর কোনোটাই আয়াতের শাস্তি নয়, কোনোটা কাউকে আয়াতে বর্ণিত লোকদের দলে ফেলেও না। তবু প্রতিটি সেই অভ্যাসের মহড়া, যার বিরুদ্ধে আয়াতটি সতর্ক করে: বাধ্য না হলে সাড়া না দেওয়া। প্রতিকার হলো, যা জানা আছে, আজই সে অনুযায়ী আমল করা।"
+          },
+          {
+            "en": "A supplication can be shaped from the verse's own words, offered as our wording and not as a transmitted du'a: O Allah, give me a heart that Your signs reach, and let me answer the truth the first time it comes to me. Then the questions to carry away. What have I been shown so often that one more sign would change nothing? What am I waiting to see before I act? And when I think of someone as beyond guidance, have I taken for myself a judgement that belongs to Allah?",
+            "bn": "আয়াতের নিজের শব্দ থেকে একটা দোয়া গড়ে নেওয়া যায়। এটা আমাদের ভাষা, বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, আমাকে এমন অন্তর দিন, যেখানে আপনার নিদর্শন পৌঁছায়। সত্য প্রথম যেদিন আমার কাছে আসে, সেদিনই যেন সাড়া দিতে পারি। তারপর কয়েকটা প্রশ্ন সঙ্গে নিয়ে যাওয়ার। কোন জিনিস আমাকে এত বার দেখানো হয়েছে যে আরেকটা নিদর্শনেও কিছু বদলাবে না? আমল করার আগে আমি আর কী দেখার অপেক্ষায় আছি? আর কাউকে যখন হিদায়াতের বাইরে ভাবি, তখন কি আল্লাহর হাতের ফয়সালা নিজের হাতে তুলে নিই?"
+          }
+        ]
+      }
+    ]
+  },
   "10:99": {
     "sections": [
       {
