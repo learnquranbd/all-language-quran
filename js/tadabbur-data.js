@@ -50851,6 +50851,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The question on that Day is what you answered the messengers, and that answer is being given now, in how you respond whenever their message reaches you.",
     "lessonBn": "সেদিনের প্রশ্ন হলো, রসূলদের আপনি কী জবাব দিয়েছিলেন। সে জবাব দেওয়া হচ্ছে এখনই, যখনই তাঁদের বার্তা আপনার কাছে পৌঁছায়, তখন আপনি কীভাবে সাড়া দেন তা দিয়ে।"
+  },
+  "28:35": {
+    "reflectionEn": "Musa had named two fears: that they would kill him, and that they would call him a liar. The reply meets both, without a word of blame. Your arm will be made strong through your brother. The two of you will be given an authority they cannot get past. You and those who follow you will prevail. The strength comes as a person standing beside him, and the protection comes as signs and proof, not soldiers. And the promise is spoken to a man alone in a valley, far from the brother he asked for, who would see it kept step by step. When I ask Allah for help, do I recognise the shape His answer takes? Can I keep walking while it unfolds?",
+    "reflectionBn": "মূসা (আঃ) দুটি ভয়ের কথা বলেছিলেন: ওরা তাঁকে মেরে ফেলবে, আর তাঁকে মিথ্যাবাদী বলবে। জবাবে দুটিরই উত্তর আসে, কোনো ভর্ৎসনা ছাড়াই। তোমার ভাইকে দিয়ে তোমার বাহু শক্ত করব। তোমাদের দুজনকে এমন ক্ষমতা দেব যা পেরিয়ে ওরা তোমাদের কাছে পৌঁছাতে পারবে না। তোমরা আর তোমাদের অনুসারীরাই বিজয়ী হবে। শক্তি আসে পাশে দাঁড়ানো একজন মানুষের রূপে, আর নিরাপত্তা আসে নিদর্শন ও প্রমাণের রূপে, সৈন্যসামন্ত দিয়ে নয়। আর প্রতিশ্রুতিটা দেওয়া হচ্ছে উপত্যকায় একা দাঁড়ানো এক মানুষকে। যে ভাইকে তিনি চেয়েছেন, সে তখনো বহু দূরে। এ কথা পূরণ হতে তিনি দেখবেন ধাপে ধাপে। আল্লাহর কাছে সাহায্য চাইলে তাঁর জবাব কোন চেহারায় আসে, আমি কি তা চিনতে পারি? জবাবটা ধীরে ধীরে খুলতে থাকলে আমি কি পথ চলা থামিয়ে দিই, নাকি এগিয়ে যাই?",
+    "pointsEn": [
+      "Who has Allah already placed beside me to strengthen my arm, and when did I last thank Him for that person?",
+      "When a task frightens me, do I name the fear honestly to Allah and then go, or do I let the fear decide for me?",
+      "Where do I look for safety: in numbers, rank and backing, or in the truth and the One who sends it?",
+      "Whose arm could I strengthen this week, simply by standing beside them in something good?",
+      "Can I trust a promise that unfolds slowly, without demanding to see its end first?"
+    ],
+    "pointsBn": [
+      "আমার বাহু শক্ত করতে আল্লাহ ইতোমধ্যে কাকে আমার পাশে রেখেছেন? সেই মানুষটির জন্য শেষ কবে তাঁর শোকর আদায় করেছি?",
+      "কোনো দায়িত্ব ভয় ধরালে আমি কি ভয়টা খোলাখুলি আল্লাহকে বলে তারপর এগিয়ে যাই, নাকি ভয়কেই আমার হয়ে সিদ্ধান্ত নিতে দিই?",
+      "নিরাপত্তা আমি কোথায় খুঁজি: লোকবল, পদমর্যাদা আর পৃষ্ঠপোষকতায়, নাকি সত্যে আর সেই সত্য যিনি পাঠান তাঁর কাছে?",
+      "এ সপ্তাহে কোনো ভালো কাজে কার পাশে দাঁড়িয়ে আমি তার বাহু শক্ত করতে পারি?",
+      "যে প্রতিশ্রুতি ধীরে ধীরে পূর্ণ হয়, তার শেষটা আগে দেখতে না চেয়ে আমি কি তার উপর ভরসা রাখতে পারি?"
+    ],
+    "lessonEn": "Bring your fears to Allah and expect His help in the form He chooses: a companion beside you, a clear truth to stand on, and an outcome that unfolds in His time.",
+    "lessonBn": "নিজের ভয়গুলো আল্লাহর কাছে নিয়ে যান, আর তাঁর সাহায্য আশা করুন তিনি যে রূপে দেন সে রূপেই: পাশে একজন সঙ্গী, পায়ের নিচে স্পষ্ট সত্য, আর তাঁর ঠিক করা সময়ে পূর্ণ হওয়া পরিণতি।"
   }
 };
 

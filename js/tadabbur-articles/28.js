@@ -2507,6 +2507,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Fears, Then the Reply",
+          "bn": "দুই ভয়ের পরে জবাব"
+        },
+        "p": [
+          {
+            "en": "Qala sa-nashuddu 'adudaka bi-akhika: He said, We will strengthen your arm through your brother. The reply comes straight after two fears. In 28:33 Musa (AS) said, my Lord, I killed one of them, and I fear they will kill me; in 28:34 he asked for Harun (AS) as a helper, fearing that they would deny him. Fifteen Arabic words answer him. The first clause speaks to Musa alone: your arm. From the second clause on, every 'you' is dual: lakuma, ilaykuma, antuma, ittaba'akuma.",
+            "bn": "কালা সানাশুদ্দু আদুদাকা বিআখীকা: তিনি বললেন, তোমার ভাইকে দিয়ে আমি তোমার বাহু শক্ত করব। জবাবটা আসে দুটি ভয়ের ঠিক পরেই। ২৮:৩৩ আয়াতে মূসা (আঃ) বলেছিলেন, হে আমার রব, আমি তাদের একজনকে হত্যা করেছি, তাই ভয় হয় তারা আমাকে মেরে ফেলবে। ২৮:৩৪ আয়াতে তিনি হারূন (আঃ)-কে সাহায্যকারী হিসেবে চেয়েছিলেন, কারণ আশঙ্কা ছিল তারা তাঁকে মিথ্যাবাদী বলবে। উত্তর এল আরবিতে ১৫টি শব্দে। প্রথম বাক্যাংশ শুধু মূসাকে উদ্দেশ করে: তোমার বাহু। দ্বিতীয় বাক্যাংশ থেকে সম্বোধন দুজনকে: লাকুমা, ইলাইকুমা, আনতুমা, ইত্তাবাআকুমা।"
+          },
+          {
+            "en": "As-Sa'di reads the verse as an answer given point by point. Of the first clause he says, fa-ajabahu Allahu ila su'alihi, Allah granted him his request, and glosses it nu'awinuka bihi wa nuqawwika: We will help you by him and make you strong. Then, thumma azala 'anhu mahdhur al-qatl, He removed from him the dreaded killing, with the words and We will give you both a sultan. So the request of 28:34 is granted first, and the fear of 28:33 is met next.",
+            "bn": "সা'দী আয়াতটিকে পড়েন ধাপে ধাপে দেওয়া জবাব হিসেবে। প্রথম বাক্যাংশ সম্পর্কে তিনি বলেন, ফাআজাবাহুল্লাহু ইলা সুআলিহি: আল্লাহ তাঁর আবেদন মঞ্জুর করলেন। অর্থ করেন, নুআবিনুকা বিহি ওয়া নুকাওয়্যিকা: তাকে দিয়ে তোমাকে সাহায্য করব, শক্তি দেব। তারপর, ছুম্মা আযালা আনহু মাহযূরাল কাতল: এরপর তিনি তাঁর উপর থেকে হত্যার আশঙ্কা দূর করলেন, এই বলে যে তোমাদের দুজনকে সুলতান দেব। এভাবে ২৮:৩৪ আয়াতের আবেদন আগে মঞ্জুর হয়, তারপর আসে ২৮:৩৩ আয়াতের ভয়ের জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Upper Arm Behind the Hand",
+          "bn": "হাতের পেছনে বাহুর জোর"
+        },
+        "p": [
+          {
+            "en": "'Adud is the upper arm. Al-Qurtubi glosses the clause as nuqawwika bihi, We will make you strong by him, and then explains the image: wa hadha tamthil, this is a figure of speech, li-anna quwwata al-yadi bil-'adud, because the strength of the hand comes from the upper arm. The hand does the visible work, but its force comes from behind it. He quotes a line of Tarafa built on the same picture: sons of Lubayna, you are no hand at all, unless a hand that has no upper arm (our translation).",
+            "bn": "আদুদ মানে বাহু, হাতের উপরের অংশ। কুরতুবী বাক্যাংশটির অর্থ করেন নুকাওয়্যিকা বিহি: তাকে দিয়ে তোমাকে শক্তিশালী করব। তারপর ছবিটা খুলে বলেন: ওয়া হাযা তামছীল, এটি একটি উপমা, লিআন্না কুওয়্যাতাল ইয়াদি বিলআদুদ, কারণ হাতের শক্তি আসে বাহু থেকে। কাজটা চোখে পড়ে হাতে, কিন্তু জোরটা আসে পেছন থেকে। একই ছবির উপর গড়া তারাফার একটি পঙক্তি তিনি উদ্ধৃত করেন: হে লুবাইনার সন্তানেরা, তোমরা কোনো হাতই নও, যদি না এমন হাত হও যার কোনো বাহু নেই (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Al-Qurtubi then gives the phrase as it lived in Arab speech. In a prayer for good, people say, shadda Allahu 'adudak, may Allah strengthen your arm, and for the opposite, fatta Allahu fi 'adudik, may Allah crumble your arm. Ibn Kathir carries the image from the body to a person's standing: sa-nuqawwi amraka wa nu'izzu janibaka bi-akhika, We will strengthen your cause and make your side mighty through your brother. Al-Muyassar keeps it plain: sa-nuqawwika bi-akhika, We will make you strong through your brother.",
+            "bn": "এরপর কুরতুবী দেখান, আরবদের মুখে কথাটা কীভাবে চলত। কারও কল্যাণ চেয়ে দোয়া করলে বলা হয়, শাদ্দাল্লাহু আদুদাক: আল্লাহ তোমার বাহু শক্ত করুন। আর উল্টোটা চাইলে, ফাত্তাল্লাহু ফী আদুদিক: আল্লাহ তোমার বাহু চূর্ণ করুন। ইবন কাসীর ছবিটাকে শরীর থেকে মানুষের অবস্থানে নিয়ে যান: সানুকাওয়্যী আমরাকা ওয়া নুইয্যু জানিবাকা বিআখীকা, তোমার ভাইকে দিয়ে তোমার কাজকে শক্ত করব, তোমার পক্ষকে মর্যাদাবান করব। মুয়াসসার সোজা কথায় থামে: সানুকাওয়্যীকা বিআখীকা, তোমার ভাইকে দিয়ে তোমাকে শক্তিশালী করব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Idiom of Honour and Shelter",
+          "bn": "সম্মান আর আশ্রয়ের বাগধারা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses the clause as nuqawwika wa nu'inuka bi-akhika, We will strengthen you and aid you through your brother, and then shows where the idiom comes from. The Arabs say, he writes, when a man honours another, helps him and shields him from someone who means him wrong: qad shadda fulan 'ala 'adudi fulan, so-and-so has braced so-and-so's arm. From the same root comes 'adadahu 'ala amrihi, he backed him in his affair, said when one man has helped another.",
+            "bn": "তাবারী বাক্যাংশটির অর্থ করেন নুকাওয়্যীকা ওয়া নুঈনুকা বিআখীকা: তোমার ভাইকে দিয়ে তোমাকে শক্তি দেব, সাহায্য করব। তারপর দেখান বাগধারাটা কোথা থেকে এসেছে। তিনি লেখেন, কেউ যখন আরেকজনকে সম্মান দেয়, সাহায্য করে, আর যে তার উপর জুলুম করতে চায় তার হাত থেকে তাকে আগলে রাখে, তখন আরবরা বলে: কাদ শাদ্দা ফুলানুন আলা আদুদি ফুলান, অমুক অমুকের বাহু শক্ত করে ধরেছে। একই ধাতু থেকে আসে আদাদাহু আলা আমরিহি: সে তার কাজে তার পাশে দাঁড়িয়েছে। একজন আরেকজনকে সাহায্য করলে এ কথা বলা হয়।"
+          },
+          {
+            "en": "He then cites a line of Ibn Muqbil about a bow and explains it: the poet means a bow 'adadaha bi-sahm, which he backed with an arrow. He also lists the ways the noun is voweled, four in all, and ranks them: al-'adud is the best, then al-'add, then al-'udud and al-'udd, each with the plural a'dad. Al-Baghawi adds a detail none of the others gives: wa kana Harunu yawma'idhin bi-Misr, Harun was in Egypt on that day. The arm was promised a support who was still far away.",
+            "bn": "এরপর তিনি ধনুক নিয়ে ইবন মুকবিলের একটি পঙক্তি উদ্ধৃত করে তার ব্যাখ্যা দেন: কবি বোঝাতে চেয়েছেন এমন ধনুক, আদাদাহা বিসাহম, যার পাশে তিনি তীর জুড়ে দিয়েছেন। শব্দটির উচ্চারণের চারটি রূপও তিনি তালিকা করেন, আর মান অনুযায়ী সাজান: সবচেয়ে ভালো আল-আদুদ, তারপর আল-আদ্দ, তারপর আল-উদুদ ও আল-উদ্দ। সবগুলোর বহুবচন আ'দাদ। বাগাভী এমন একটি তথ্য যোগ করেন যা আর কেউ দেননি: ওয়া কানা হারূনু ইয়াওমাইযিন বিমিসর, হারূন সেদিন মিসরে ছিলেন। অর্থাৎ বাহুকে যে সহায়ের প্রতিশ্রুতি দেওয়া হলো, তিনি তখনো বহু দূরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proof That Overpowers",
+          "bn": "যে প্রমাণ পরাভূত করে"
+        },
+        "p": [
+          {
+            "en": "Wa naj'alu lakuma sultanan: and We will give you both a sultan. The word is often rendered as power or supremacy, and the commentators read it first as proof. At-Tabari glosses it with a single word, hujja, and gives the same gloss from Mujahid by two routes, through Ibn Abi Najih and through Ibn Jurayj, and from as-Suddi, who says: as-sultan al-hujja, the sultan is the proof. Al-Muyassar names whom it is aimed at: a proof against Pharaoh and his people.",
+            "bn": "ওয়া নাজআলু লাকুমা সুলতানান: আর তোমাদের দুজনকে দেব সুলতান। শব্দটির অনুবাদ প্রায়ই হয় ক্ষমতা বা আধিপত্য, কিন্তু তাফসীরকারেরা প্রথমে একে প্রমাণ অর্থে পড়েন। তাবারী একটিমাত্র শব্দে অর্থ দেন: হুজ্জাহ, প্রমাণ। একই অর্থ তিনি মুজাহিদ থেকে আনেন দুটি সূত্রে, ইবন আবী নাজীহের মাধ্যমে আর ইবন জুরাইজের মাধ্যমে। আনেন সুদ্দী থেকেও, যিনি বলেন: আসসুলতানু আলহুজ্জাহ, সুলতান মানে প্রমাণ। মুয়াসসার বলে দেয় প্রমাণটা কার বিরুদ্ধে: ফেরাউন ও তার জাতির বিরুদ্ধে।"
+          },
+          {
+            "en": "The others sharpen the word. Ibn Kathir calls it hujja qahira, a proof that overpowers. Al-Qurtubi and al-Baghawi pair two words: hujja wa-burhan, an argument and a demonstration. As-Sa'di widens it beyond debate. Sultan for him is tasallut wa tamakkun min ad-da'wa, command of the call and a firm footing in it, bil-hujja, through the proof, wa-l-hayba al-ilahiyya, and through a God-given awe that their enemy would feel towards the two of them. Put simply, the proof answers what the enemy says, and the awe holds back what he would do.",
+            "bn": "অন্যরা শব্দটাকে আরও ধারালো করেন। ইবন কাসীর বলেন হুজ্জাহ কাহিরাহ: এমন প্রমাণ যা পরাভূত করে। কুরতুবী আর বাগাভী দুটি শব্দ পাশাপাশি রাখেন: হুজ্জাহ ওয়া বুরহান, যুক্তি ও সুস্পষ্ট প্রমাণ। সা'দী অর্থটাকে তর্কের বাইরে নিয়ে যান। তাঁর কাছে সুলতান মানে তাসাল্লুত ওয়া তামাক্কুন মিনাদ দাওয়াহ: দাওয়াতের কাজে কর্তৃত্ব আর পায়ের নিচে শক্ত মাটি। সেটা আসে প্রমাণ দিয়ে, আর আল-হাইবাতুল ইলাহিয়্যাহ দিয়ে, অর্থাৎ আল্লাহপ্রদত্ত এমন ভীতি যা শত্রুর মনে তাঁদের দুজনের জন্য জাগবে। সোজা কথায়, প্রমাণ জবাব দেয় শত্রুর কথার, আর ভীতি আটকে রাখে তার হাত।"
+          },
+          {
+            "en": "The grant is dual: lakuma, to you two. Musa (AS) had asked for a helper at his back; he is given a partner in the authority itself. It belongs to both. The next verse shows the proof in use and its reception: when Musa came to them with Our signs as clear evidences, they said, this is nothing but invented magic (28:36). The sultan did not compel belief. What the verse goes on to promise is that they would not reach the two.",
+            "bn": "দানটাও দুজনের জন্য: লাকুমা, তোমাদের দুজনকে। মূসা (আঃ) চেয়েছিলেন পেছনে দাঁড়ানো একজন সাহায্যকারী। পেলেন কর্তৃত্বেরই একজন অংশীদার। প্রমাণটা দুজনেরই। পরের আয়াতে দেখা যায় প্রমাণ কাজে লাগানো হলো, আর তার কী জবাব এল: মূসা যখন আমার সুস্পষ্ট নিদর্শনগুলো নিয়ে তাদের কাছে এলেন, তারা বলল, এ তো বানানো জাদু ছাড়া কিছু নয় (২৮:৩৬)। সুলতান কাউকে ঈমান আনতে বাধ্য করেনি। আয়াতটি এরপর যে প্রতিশ্রুতি দেয় তা হলো, ওরা তাঁদের দুজনের কাছে পৌঁছাতে পারবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beyond Their Reach",
+          "bn": "ওদের নাগালের বাইরে"
+        },
+        "p": [
+          {
+            "en": "Fa-la yasiluna ilaykuma: so they will not reach you two. The commentators supply what would have reached. At-Tabari and al-Muyassar say bi-su', with harm; al-Qurtubi says bil-adha, with injury; al-Baghawi says bi-qatlin wa la su', with neither killing nor harm. The promise is not that Pharaoh would agree; the verses that follow bring denial and boasting (28:36 to 28:38). It is that their hands would not reach the two.",
+            "bn": "ফালা ইয়াসিলূনা ইলাইকুমা: ফলে ওরা তোমাদের দুজনের কাছে পৌঁছাতে পারবে না। কী পৌঁছাত, তাফসীরকারেরা তা খুলে বলেন। তাবারী ও মুয়াসসার বলেন বিসূ', মন্দ নিয়ে। কুরতুবী বলেন বিলআযা, কষ্ট নিয়ে। বাগাভী বলেন বিকাতলিন ওয়ালা সূ', না হত্যা নিয়ে, না কোনো মন্দ নিয়ে। প্রতিশ্রুতিটা এই নয় যে ফেরাউন মেনে নেবে। পরের আয়াতগুলোতে আসে অস্বীকার আর দম্ভ (২৮:৩৬ থেকে ২৮:৩৮)। প্রতিশ্রুতিটা হলো, ওদের হাত তাঁদের দুজনের নাগাল পাবে না।"
+          },
+          {
+            "en": "Ibn Kathir ties the safety to the work. La sabila lahum ila al-wusuli ila adhakuma bi-sababi iblaghikuma ayati Allah: they will have no way to harm you, because you are conveying the signs of Allah. He sets beside it two verses about messengers. O Messenger, convey what has been sent down to you from your Lord, with its promise, and Allah will protect you from the people (5:67). Those who convey the messages of Allah and fear Him and fear none but Allah, and sufficient is Allah as reckoner (33:39). Sufficient, he adds, as helper, supporter and backer.",
+            "bn": "ইবন কাসীর নিরাপত্তাকে জুড়ে দেন দায়িত্বের সঙ্গে। লা সাবীলা লাহুম ইলাল উসূলি ইলা আযাকুমা বিসাবাবি ইবলাগিকুমা আয়াতিল্লাহ: তোমাদের কষ্ট দেওয়ার কোনো পথ ওদের থাকবে না, কারণ তোমরা আল্লাহর আয়াত পৌঁছে দিচ্ছ। পাশে তিনি রাখেন রাসূলদের নিয়ে দুটি আয়াত। হে রাসূল, আপনার রবের কাছ থেকে যা নাযিল হয়েছে তা পৌঁছে দিন, আর তার প্রতিশ্রুতি: আল্লাহ আপনাকে মানুষ থেকে রক্ষা করবেন (৫:৬৭)। যারা আল্লাহর বার্তা পৌঁছায়, তাঁকে ভয় করে, আর আল্লাহ ছাড়া কাউকে ভয় করে না, হিসাব নেওয়ার জন্য আল্লাহই যথেষ্ট (৩৩:৩৯)। তিনি যোগ করেন, যথেষ্ট সাহায্যকারী, সহায় ও শক্তিদাতা হিসেবেও।"
+          },
+          {
+            "en": "As-Sa'di places the protection in the signs themselves: bi-sababi ayatina, because of Our signs, wa ma dallat 'alayhi min al-haqq, and the truth they point to, wa ma az'ajat bihi man basharaha wa nazara ilayha, and the alarm they stirred in whoever met them and looked on them. Through them, he says, the sultan came to the two, and their enemy's plot was turned back from them. The signs became for them ablagh min al-junud uli al-'adad wa-l-'udad, more effective than armies of great number and equipment.",
+            "bn": "সা'দী নিরাপত্তার উৎস দেখেন নিদর্শনগুলোর ভেতরেই: বিসাবাবি আয়াতিনা, আমার নিদর্শনের কারণে; ওয়া মা দাল্লাত আলাইহি মিনাল হাক্ক, আর সেগুলো যে সত্যের দিকে ইশারা করে তার কারণে; ওয়া মা আয‘আজাত বিহি মান বাশারাহা ওয়া নাযারা ইলাইহা, আর যে সেগুলোর মুখোমুখি হয়েছে ও তাকিয়ে দেখেছে, তার মনে সেগুলো যে অস্থিরতা জাগিয়েছে তার কারণে। তিনি বলেন, এগুলো দিয়েই দুজনের হাতে সুলতান এসেছে, শত্রুর চক্রান্ত তাঁদের উপর থেকে সরে গেছে। নিদর্শনগুলো তাঁদের জন্য হয়ে উঠেছে আবলাগা মিনাল জুনূদি উলিল আদাদি ওয়াল উদাদ: বিপুল সংখ্যা আর সরঞ্জামের বাহিনীর চেয়েও বেশি কার্যকর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Clause Holds Bi-Ayatina",
+          "bn": "বিআয়াতিনা কোন বাক্যের সঙ্গী"
+        },
+        "p": [
+          {
+            "en": "One short phrase carries the verse's real dispute: bi-ayatina, by Our signs. The commentators differ over whether it belongs with the clause before it or the one after. Ibn Kathir's own reading ties it backward: they will not reach you, because you are conveying Our signs. Al-Baghawi agrees in sense: li-makani ayatina, on account of Our signs. Al-Qurtubi glosses it as tamtani'ani minhum bi-ayatina, you are shielded from them by Our signs, and adds that one may pause at ilaykuma, with something in the wording brought forward and something held back.",
+            "bn": "আয়াতের আসল মতভেদ জমা হয়েছে ছোট্ট একটি শব্দগুচ্ছে: বিআয়াতিনা, আমার নিদর্শন দিয়ে। এটি আগের বাক্যের অংশ, নাকি পরের, তা নিয়ে তাফসীরকারদের মত আলাদা। ইবন কাসীরের নিজের ব্যাখ্যা একে পেছনের দিকে জোড়ে: ওরা তোমাদের কাছে পৌঁছাতে পারবে না, কারণ তোমরা আমার আয়াত পৌঁছে দিচ্ছ। বাগাভীর অর্থও একই: লিমাকানি আয়াতিনা, আমার নিদর্শনের কারণে। কুরতুবী অর্থ করেন তামতানিআনি মিনহুম বিআয়াতিনা: আমার নিদর্শনের জোরে তোমরা ওদের থেকে সুরক্ষিত। তিনি যোগ করেন, ইলাইকুমা শব্দে থামা যায়, তবে তখন ধরে নিতে হয় বাক্যের কিছু অংশ আগে এসেছে আর কিছু পরে।"
+          },
+          {
+            "en": "At-Tabari ties it forward: fa-l-ba' fi qawlihi bi-ayatina min silat ghalibun, the ba' of bi-ayatina belongs with victors. The sense becomes: you two and those who follow you will overcome Pharaoh and his chiefs by Our signs, that is, by Our proof and the authority We give you. Ibn Kathir reports this as the construction of Ibn Jarir, at-Tabari, with a pause after ilaykuma. Al-Qurtubi gives the same order from al-Akhfash and at-Tabari, then al-Mahdawi's objection: it puts the sila before its mawsul, unless one supplies antuma ghaliban bi-ayatina, you two are victors by Our signs.",
+            "bn": "তাবারী একে জোড়েন সামনের দিকে: ফালবা-উ ফী কাওলিহি বিআয়াতিনা মিন সিলাতি গালিবূন, বিআয়াতিনার 'বা' অক্ষরটি গালিবূন অর্থাৎ বিজয়ী শব্দের সঙ্গে যুক্ত। তখন অর্থ দাঁড়ায়: তোমরা দুজন ও তোমাদের অনুসারীরা আমার নিদর্শন দিয়ে ফেরাউন ও তার পারিষদদের উপর বিজয়ী হবে, অর্থাৎ আমার প্রমাণ আর তোমাদের যে সুলতান দেব তা দিয়ে। ইবন কাসীর একে ইবন জারীর, অর্থাৎ তাবারীর বাক্যগঠন বলে উল্লেখ করেন, যেখানে থামতে হয় ইলাইকুমা শব্দে। কুরতুবী একই ক্রম আনেন আখফাশ ও তাবারী থেকে। তারপর মাহদাভীর আপত্তি: এতে সিলাহ তার মাওসূলের আগে চলে আসে, যদি না মাঝে ধরে নেওয়া হয় আনতুমা গালিবানি বিআয়াতিনা, তোমরা দুজন আমার নিদর্শন দিয়ে বিজয়ী।"
+          },
+          {
+            "en": "Al-Baghawi adds a third arrangement under wa-qila: We give you both a sultan by Our signs, meaning the miracles We grant you, so they will not reach you. Ibn Kathir weighs at-Tabari's reading without rejecting it. La shakka anna hadha al-ma'na sahih, he says, the meaning is no doubt sound, but it already follows from the first reading, fa-la hajata ila hadha, so there is no need for it. Whichever way the phrase is tied, al-Qurtubi says the signs meant are all of his miracles. The commentators keep the readings side by side, and so does this article.",
+            "bn": "বাগাভী 'ওয়া কীলা', বলা হয়েছে, দিয়ে তৃতীয় একটি বিন্যাস আনেন: আমার নিদর্শন দিয়ে তোমাদের দুজনকে সুলতান দেব, অর্থাৎ তোমাদের যে মুজিযা দেব তা দিয়ে, ফলে ওরা তোমাদের কাছে পৌঁছাতে পারবে না। ইবন কাসীর তাবারীর ব্যাখ্যা ওজন করেন, তবে বাতিল করেন না। তিনি বলেন, লা শাক্কা আন্না হাযাল মা'না সহীহ: এ অর্থ যে সঠিক তাতে সন্দেহ নেই। কিন্তু প্রথম ব্যাখ্যা থেকেই তা পাওয়া যায়, ফালা হাজাতা ইলা হাযা: তাই এর দরকার নেই। শব্দগুচ্ছটি যেদিকেই জোড়া হোক, কুরতুবী বলেন নিদর্শন বলতে বোঝানো হয়েছে মূসা (আঃ)-এর সব মুজিযা। তাফসীরকারেরা মতগুলো পাশাপাশি রেখেছেন, এ লেখাও তা-ই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Alone When the Promise Came",
+          "bn": "প্রতিশ্রুতির দিনে তিনি একা"
+        },
+        "p": [
+          {
+            "en": "Antuma wa man ittaba'akuma al-ghalibun: you two and those who follow you are the victors. Al-Muyassar names the parties: you two, O Musa and Harun, and whoever believed in you, are the ones victorious over Pharaoh and his people, because of Our signs and the truth they point to. Al-Baghawi says it in a line: the upper hand over Pharaoh and his people is yours and your followers'. Ibn Kathir widens the horizon. Al-'aqiba, the outcome, is theirs and their followers', fi ad-dunya wa-l-akhira, in this world and the next.",
+            "bn": "আনতুমা ওয়া মানিত্তাবাআকুমাল গালিবূন: তোমরা দুজন আর তোমাদের অনুসারীরাই বিজয়ী। মুয়াসসার পক্ষগুলোর নাম বলে দেয়: হে মূসা ও হারূন, তোমরা দুজন আর যারা তোমাদের উপর ঈমান এনেছে, তারাই ফেরাউন ও তার জাতির উপর বিজয়ী, আমার নিদর্শন আর সেগুলো যে সত্যের দিকে ইশারা করে তার কারণে। বাগাভী এক বাক্যে বলেন: ফেরাউন ও তার জাতির উপর প্রাধান্য তোমাদের আর তোমাদের অনুসারীদের। ইবন কাসীর দিগন্তটা আরও বড় করেন। আল-আকিবাহ, শেষ পরিণাম, তাঁদের ও তাঁদের অনুসারীদের, ফিদ্দুনইয়া ওয়াল আখিরাহ, দুনিয়াতে আর আখিরাতে।"
+          },
+          {
+            "en": "He sets two promises beside it. Allah has written: I will surely prevail, I and My messengers (58:21). And: We will surely help Our messengers and those who believe, in the life of this world and on the day the witnesses stand (40:51), with the verse after it (40:52). The second names messengers together with those who believe, the same circle as man ittaba'akuma here. The victory in this verse is not promised to the two brothers alone; it is promised to everyone who followed them.",
+            "bn": "পাশে তিনি রাখেন আরও দুটি প্রতিশ্রুতি। আল্লাহ লিখে দিয়েছেন: আমি ও আমার রাসূলরাই অবশ্যই বিজয়ী হব (৫৮:২১)। আরেকটি: আমি অবশ্যই আমার রাসূলদের ও মুমিনদের সাহায্য করব দুনিয়ার জীবনে, আর যেদিন সাক্ষীরা দাঁড়াবে সেদিনও (৪০:৫১), সঙ্গে তার পরের আয়াত (৪০:৫২)। দ্বিতীয় আয়াতে রাসূলদের সঙ্গে আছেন মুমিনরাও, ঠিক যেমন এখানে মানিত্তাবাআকুমা। এ আয়াতের বিজয় তাই শুধু দুই ভাইয়ের জন্য নয়, যারা তাঁদের অনুসরণ করেছে তাদের সবার জন্য।"
+          },
+          {
+            "en": "As-Sa'di notices when the promise was given. Hadha wa'dun li-Musa fi dhalika al-waqt, he writes, this was a promise to Musa at that time, wa huwa wahdahu farid, when he was alone and by himself, having come back to his land after he had been a fugitive. Fa-lam tazal al-ahwal tatatawwar: conditions kept developing and matters kept moving, until Allah fulfilled His promise to him, and the upper hand and the ascendancy became his and his followers'. The verdict was spoken long before anything around him looked like it.",
+            "bn": "প্রতিশ্রুতিটা কখন দেওয়া হলো, সা'দী সেদিকে নজর দেন। তিনি লেখেন, হাযা ওয়া'দুন লিমূসা ফী যালিকাল ওয়াকত: এ ছিল সেই সময়ে মূসার প্রতি এক প্রতিশ্রুতি। ওয়া হুয়া ওয়াহদাহু ফারীদ: তখন তিনি একা, নিঃসঙ্গ। পলাতক জীবন কাটিয়ে সবে নিজের দেশে ফিরেছেন। ফালাম তাযালিল আহওয়ালু তাতাতাওয়ার: অবস্থা বদলাতেই থাকল, ঘটনা এগোতেই থাকল, যতক্ষণ না আল্লাহ তাঁর প্রতিশ্রুতি পূরণ করলেন, আর প্রাধান্য ও বিজয় এল তাঁর ও তাঁর অনুসারীদের হাতে। চারপাশের কোনো কিছু এর সঙ্গে মেলার অনেক আগেই ঘোষণাটা এসে গিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Kept Within Its Story",
+          "bn": "নিজের কাহিনিতেই পূরণ হওয়া প্রতিশ্রুতি"
+        },
+        "p": [
+          {
+            "en": "Al-ghalibun is a promise made to Musa and Harun (AS) and to those who followed them, inside their story, and the story records it kept. It is not a banner for any present-day group, cause or army, and no political or military claim can be drawn from it. Pharaoh and his people appear here as the Qur'an describes them in this account; the verse describes what the text describes and licenses nothing against any living person or community. None of the fetched commentaries attaches a hadith to this verse.",
+            "bn": "আল-গালিবূন একটি প্রতিশ্রুতি, যা দেওয়া হয়েছিল মূসা ও হারূন (আঃ) এবং তাঁদের অনুসারীদের, তাঁদের নিজেদের কাহিনির ভেতরে। কাহিনিটাই জানায় তা পূরণ হয়েছিল। আজকের কোনো দল, আন্দোলন বা বাহিনীর পতাকা এটা নয়, এ থেকে কোনো রাজনৈতিক বা সামরিক দাবি টানা যায় না। ফেরাউন ও তার জাতি এখানে এসেছে কুরআনের এই বিবরণে যেভাবে আছে সেভাবেই। আয়াতটি কেবল সেটুকুই বলে যা পাঠে আছে, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "What the verse leaves for a reader is the shape of the help, and its timing. Musa (AS) voiced two fears, and the answer came in forms he could use: a brother at his side, and signs and proof in place of soldiers. It came, in as-Sa'di's words, to a man still alone, with the brother he had asked for still in Egypt, as al-Baghawi has it, and the arrogance of 28:39 still ahead. Whoever has asked Allah for help and seen only the first word of an answer stands where he stood: promised, and still walking.",
+            "bn": "পাঠকের জন্য আয়াতটি রেখে যায় সাহায্যের চেহারা আর তার সময়। মূসা (আঃ) দুটি ভয়ের কথা বলেছিলেন, আর জবাব এল এমন রূপে যা তাঁর কাজে লাগে: পাশে একজন ভাই, আর সৈন্যের জায়গায় নিদর্শন ও প্রমাণ। সা'দীর ভাষায়, জবাবটা এল এমন এক মানুষের কাছে যিনি তখনো একা। বাগাভীর বর্ণনা অনুযায়ী, যে ভাইকে চেয়েছিলেন তিনি তখনো মিসরে, আর ২৮:৩৯ আয়াতের অহংকার তখনো সামনে। আল্লাহর কাছে সাহায্য চেয়ে যিনি জবাবের কেবল প্রথম কথাটুকু দেখেছেন, তিনি দাঁড়িয়ে আছেন মূসা (আঃ)-এর সেই জায়গায়: প্রতিশ্রুতি পেয়েছেন, পথ এখনো চলছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "28:38": {
     "sections": [
       {
