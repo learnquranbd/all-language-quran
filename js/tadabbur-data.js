@@ -50791,6 +50791,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave the last verdict on what people dispute to Allah, who judges by His own judgement and knows every motive; seek the truth now, and hold your own reasons to account.",
     "lessonBn": "মানুষ যা নিয়ে বিবাদ করে, তার শেষ রায় আল্লাহর হাতে ছেড়ে দিন। তিনি নিজের বিধানে ফয়সালা করেন আর প্রতিটি নিয়ত জানেন। আপনি এখনই সত্য খুঁজুন, আর নিজের উদ্দেশ্যের হিসাব নিজেই নিন।"
+  },
+  "28:72-73": {
+    "reflectionEn": "Picture a day that never ends. The sun stays where it is, the work never stops, and no evening comes to let the body lie down. Then you are asked: who, besides Allah, could bring the night back? The verses pose the question and then answer it themselves. Out of His mercy He made both, the night to rest in and the day to seek His bounty, so that we might be grateful. Most of us have never lived a day that had no night after it, so we almost never give thanks for one. The test is simple: picture the blessing gone, then look at it again. What have I stopped seeing only because it has never once failed me?",
+    "reflectionBn": "এমন একটা দিনের কথা ভাবুন, যা কখনো ফুরায় না। সূর্য যেখানে আছে সেখানেই দাঁড়িয়ে থাকে, কাজ থামে না, শরীরটা এলিয়ে দেওয়ার মতো কোনো সন্ধ্যা নামে না। এবার প্রশ্নটা আসে: আল্লাহ ছাড়া আর কে আছে, যে রাতটা ফিরিয়ে আনতে পারে? আয়াত দুটি প্রশ্নটা তোলে, তারপর উত্তরও নিজেই দেয়। তিনি নিজের রহমতে দুটোই বানিয়েছেন: রাত, যাতে আমরা বিশ্রাম পাই; দিন, যাতে তাঁর অনুগ্রহ খুঁজি; আর যাতে আমরা শুকরিয়া আদায় করি। আমাদের প্রায় কেউই এমন দিন কাটাইনি, যার পরে রাত আসেনি। তাই রাতের জন্য শুকরিয়ার কথা মনেও পড়ে না। পরীক্ষাটা সহজ: নিয়ামতটা নেই ধরে নিন, তারপর আবার সেটার দিকে তাকান। কোন জিনিসটা আমার চোখে আর পড়ে না, শুধু এ জন্য যে তা কখনো একবারও আমাকে ফাঁকি দেয়নি?",
+    "pointsEn": [
+      "Which blessing in my day have I never once thought about, simply because it has never once been missing?",
+      "If tonight's rest were taken from me, to whom would I turn, and do I turn to Him now, while I still have it?",
+      "When I miss a good deed in the day, do I make it up at night, or do I just let it go?",
+      "When something in my life goes right, whom do I thank first, and does any part of that thanks go to someone who never gave it?",
+      "When I watch the light turn to dark, do I see a sign from Allah, or only the time on a clock?"
+    ],
+    "pointsBn": [
+      "আমার দিনের কোন নিয়ামতটার কথা আমি কখনো একবারও ভাবিনি, শুধু এ জন্য যে সেটা কখনো একবারও হাতছাড়া হয়নি?",
+      "আজ রাতের ঘুম যদি কেড়ে নেওয়া হয়, আমি কার কাছে ছুটব? আর এখন, যখন ঘুমটা আছে, তখন কি তাঁর কাছেই ফিরি?",
+      "দিনে কোনো নেক আমল ছুটে গেলে আমি কি রাতে তা পুষিয়ে নিই, নাকি এমনিই ছেড়ে দিই?",
+      "জীবনে কিছু ঠিকঠাক হলে আমি প্রথমে কার শুকরিয়া করি? সেই শুকরিয়ার কোনো ভাগ কি এমন কারও কাছে যায়, যে আসলে কিছুই দেয়নি?",
+      "আলো যখন অন্ধকারে মিলিয়ে যায়, আমি কি তাতে আল্লাহর নিদর্শন দেখি, নাকি শুধু ঘড়ির কাঁটা?"
+    ],
+    "lessonEn": "Weigh each everyday blessing against its absence. Night and day are a mercy you did not make, so give the thanks and the worship to Him alone.",
+    "lessonBn": "প্রতিদিনের প্রতিটি নিয়ামতকে তার না থাকার সঙ্গে মিলিয়ে দেখুন। রাত আর দিন এমন রহমত, যা আপনি বানাননি; তাই শুকরিয়া আর ইবাদত শুধু তাঁরই প্রাপ্য।"
   }
 };
 

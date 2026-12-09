@@ -4287,6 +4287,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:72-73": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Questions Facing Each Other",
+          "bn": "মুখোমুখি দুই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Surah al-Qasas has just set out a creed in 28:70: He is Allah, there is no deity but Him, all praise and the decision are His, and to Him is the return. Two questions follow, built on one frame. Say: have you considered, if Allah made the night everlasting over you until the Day of Resurrection, what god besides Allah could bring you light? Will you not hear? That is 28:71. Then 28:72 turns the frame over: if He made the day everlasting, who could bring you a night to rest in? Will you not see?",
+            "bn": "২৮:৭০ আয়াতে সূরা কাসাস সবে এক আকীদা ঘোষণা করেছে: তিনিই আল্লাহ, তিনি ছাড়া কোনো ইলাহ নেই, সব প্রশংসা আর ফয়সালা তাঁরই, আর তাঁর কাছেই সবাইকে ফিরে যেতে হবে। এরপর আসে দুটি প্রশ্ন, একই ছাঁচে গড়া। বলুন, তোমরা কি ভেবে দেখেছ, আল্লাহ যদি কিয়ামতের দিন পর্যন্ত তোমাদের উপর রাতকে স্থায়ী করে দেন, তবে আল্লাহ ছাড়া কোন ইলাহ তোমাদের আলো এনে দেবে? তবুও কি তোমরা শুনবে না? এ হলো ২৮:৭১। তারপর ২৮:৭২ ছাঁচটা উল্টে দেয়: তিনি যদি দিনকে স্থায়ী করে দেন, তবে কে তোমাদের এমন রাত এনে দেবে, যাতে তোমরা বিশ্রাম নিতে পার? তবুও কি তোমরা দেখবে না?"
+          },
+          {
+            "en": "At-Tabari names the first hearers: say, O Muhammad, to the idolaters of your people. The argument was put to people who worshipped others beside Allah. It names no group living today, and its question reaches every reader who has slept through a night without a thought for who brought it. Then 28:73 stops asking and states the answer: out of His mercy He made for you the night and the day. The next verse, 28:74, returns to the Day when the partners are called for. None of the commentaries consulted for these two verses attaches a hadith to them.",
+            "bn": "প্রথম শ্রোতা কারা, তাবারী তা বলে দেন: হে মুহাম্মাদ, আপনার কওমের মুশরিকদের বলুন। আল্লাহ যুক্তিটা রেখেছিলেন এমন লোকদের সামনে, যারা তাঁর পাশাপাশি অন্যদের ইবাদত করত। আজকের কোনো দলের নাম এ আয়াতে নেই। এর প্রশ্নটা বরং পৌঁছে যায় প্রত্যেক পাঠকের কাছে, যে পুরো একটা রাত ঘুমিয়ে কাটিয়েছে অথচ একবারও ভাবেনি রাতটা কে এনে দিল। তারপর ২৮:৭৩ প্রশ্ন থামিয়ে উত্তরটা বলে দেয়: তিনি নিজের রহমতে তোমাদের জন্য রাত ও দিন বানিয়েছেন। পরের আয়াত, ২৮:৭৪, আবার ফিরে যায় সেই দিনে, যেদিন শরিকদের ডাকা হবে। এ দুই আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটিই এদের সঙ্গে কোনো হাদীস জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Day With No Evening",
+          "bn": "সন্ধ্যাহীন এক দিন"
+        },
+        "p": [
+          {
+            "en": "Sarmadan is the word that carries the weight. At-Tabari glosses it as lasting, with no night alongside it, ever. Al-Baghawi puts it in fewer words: with no night in it. The Muyassar renders it simply as lasting, and Ibn Kathir as lasting and continuous. The limit placed on it is the Day of Resurrection. Nobody is told the day would hold for a season or a year; it would hold for as long as this world does, with no evening anywhere in it.",
+            "bn": "পুরো ভারটা বইছে একটি শব্দ: সারমাদান। তাবারী এর অর্থ করেন, স্থায়ী, যার সঙ্গে কখনোই কোনো রাত থাকবে না। বাগাভী আরও সংক্ষেপে বলেন: যাতে কোনো রাত নেই। মুয়াসসার শুধু বলে, স্থায়ী; আর ইবন কাসীর বলেন, স্থায়ী ও অবিরাম। এর সীমা টানা আছে কিয়ামতের দিনে। দিনটা এক মৌসুম বা এক বছর টিকবে, এমন কথা আয়াত বলে না। টিকবে যতদিন এ দুনিয়া টিকে থাকে, আর তার কোথাও কোনো সন্ধ্যা থাকবে না।"
+          },
+          {
+            "en": "Ibn Kathir spells out what that would mean. Had the day been made lasting and continuous until the Day of Resurrection, it would harm people, and their bodies would tire and grow weary from so much movement and work. That, he says, is why the verse goes on to ask who could bring a night in which you rest. The abridged English Ibn Kathir reads the two verses together as a reminder that night and day are among the blessings of Allah and signs of His oneness, and gives the endless night of 28:71 its own harm: boredom and stress.",
+            "bn": "এর মানে কী দাঁড়াত, ইবন কাসীর তা খুলে বলেন। দিনকে যদি কিয়ামত পর্যন্ত স্থায়ী ও অবিরাম করে দেওয়া হতো, তাতে মানুষের ক্ষতি হতো; এত চলাফেরা আর কাজের চাপে শরীর ক্লান্ত হয়ে অবসন্ন হয়ে পড়ত। তিনি বলেন, এ কারণেই আয়াত এরপর জিজ্ঞেস করে: কে এমন রাত এনে দেবে, যাতে তোমরা বিশ্রাম নেবে? তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ দুই আয়াতকে একসঙ্গে পড়ে, এ কথা মনে করাতে যে রাত ও দিন আল্লাহর নিয়ামত এবং তাঁর একত্বের নিদর্শন। সেখানে ২৮:৭১-এর অন্তহীন রাতেরও নিজস্ব ক্ষতি আছে: একঘেয়েমি আর মানসিক চাপ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Night to Settle In",
+          "bn": "থিতু হওয়ার রাত"
+        },
+        "p": [
+          {
+            "en": "Man ilahun ghayru Llah: who is a god other than Allah? At-Tabari renders ilah as one who is worshipped, and sets it against the One to whom the worship of everything belongs. The question has an edge. If no other worshipped being can bring back the dark, then whatever worship it receives is spent on something that can deliver nothing. Ya'tikum bi-laylin taskununa fihi: bring you a night in which you would settle. At-Tabari and the Muyassar gloss taskununa as settling down and growing calm in it.",
+            "bn": "মান ইলাহুন গাইরুল্লাহ: আল্লাহ ছাড়া কোন ইলাহ? তাবারী ইলাহ শব্দের অর্থ করেন মাবুদ, যার ইবাদত করা হয়। আর তাকে দাঁড় করান সেই সত্তার মুখোমুখি, সবকিছুর ইবাদত যাঁর প্রাপ্য। প্রশ্নটার একটা ধার আছে। অন্য কোনো মাবুদ যদি অন্ধকার ফিরিয়ে আনতে না পারে, তবে তার পেছনে যত ইবাদত খরচ হয়, সবই যায় এমন কিছুর কাছে, যার দেওয়ার কিছুই নেই। ইয়া'তীকুম বিলাইলিন তাসকুনূনা ফীহি: তোমাদের এমন রাত এনে দেবে, যাতে তোমরা থিতু হবে। তাবারী আর মুয়াসসার তাসকুনূনার অর্থ করেন, রাতে স্থির হয়ে শান্ত হয়ে যাওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi adds what the rest is from: you settle in it from fatigue. Ibn Kathir has you rest from your movements and your work. Ma'arif al-Qur'an notices a difference between the two verses. Here the night is named together with its benefit, rest. In 28:71 the light is asked for with no benefit attached, because, it says, the benefits of daylight are so many and so well known that listing them was not needed, while the darkness of night has no benefit besides giving rest to everything. So the night is named by its one gift.",
+            "bn": "কুরতুবী যোগ করেন বিশ্রামটা কিসের থেকে: ক্লান্তি থেকে রাতে তোমরা স্থির হবে। ইবন কাসীরের ভাষায়, চলাফেরা আর কাজকর্ম থেকে তোমরা বিশ্রাম নেবে। মাআরিফুল কুরআন দুই আয়াতের মধ্যে একটা পার্থক্য খেয়াল করে। এখানে রাতের সঙ্গে তার উপকারের নামও এসেছে: বিশ্রাম। কিন্তু ২৮:৭১-এ আলো চাওয়া হয়েছে কোনো উপকারের উল্লেখ ছাড়াই। মাআরিফের ব্যাখ্যা, দিনের আলোর উপকার এত বেশি আর এত জানা যে সেগুলো গুনিয়ে বলার দরকার ছিল না। অথচ সবকিছুকে বিশ্রাম দেওয়া ছাড়া রাতের অন্ধকারের আর কোনো উপকার নেই। তাই রাতকে চেনানো হয়েছে তার একমাত্র দানের নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Eyes Are Asked",
+          "bn": "চোখের কাছে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "A-fala tubsirun: will you not see? See what, the commentators ask, and they answer in more than one way. At-Tabari keeps the eyes literal: do you not see with your own eyes the alternation of night and day upon you, a mercy from Allah to you and a proof from Him against you? From that, he says, you would know that worship befits only the One who blessed you with it, and no other, the One who has the power by which He made the two differ. The Muyassar asks the same question about the eyes in plainer words.",
+            "bn": "আফালা তুবসিরূন: তবুও কি তোমরা দেখবে না? কী দেখবে, তাফসীরকারেরা জিজ্ঞেস করেন, আর উত্তর দেন একাধিকভাবে। তাবারী চোখকে চোখের অর্থেই রাখেন। তোমরা কি নিজের চোখে দেখ না, তোমাদের উপর রাত আর দিন কেমন পালাক্রমে আসে? এ তোমাদের প্রতি আল্লাহর রহমত, আবার তোমাদের বিরুদ্ধে তাঁর দলিলও। তাবারী বলেন, এ থেকেই তোমরা বুঝতে পারতে যে ইবাদত কেবল তাঁরই প্রাপ্য, যিনি তোমাদের এ নিয়ামত দিয়েছেন, অন্য কারও নয়; যাঁর সেই ক্ষমতা আছে, যা দিয়ে তিনি দুটিকে আলাদা করেছেন। মুয়াসসারও চোখ নিয়ে একই প্রশ্ন তোলে, আরও সহজ কথায়।"
+          },
+          {
+            "en": "Al-Qurtubi turns the seeing back on the hearers: will you not see the error you are in by worshipping other than Him? If you admit that none but He can bring night and day, then why do you associate partners with Him? Al-Baghawi gives the short form: will you not see the error you are upon. As-Sa'di widens it: will you not see the places of lesson and the sites of the signs, so that your inner sight is lit and you take the straight road. One reading looks up at the sky; the others look back at the one who is looking.",
+            "bn": "কুরতুবী দেখার প্রশ্নটা ঘুরিয়ে দেন শ্রোতাদের নিজেদের দিকে: অন্যের ইবাদত করে তোমরা যে ভুলে আছ, তা কি দেখবে না? তোমরা যদি মেনে নাও যে রাত আর দিন আনার ক্ষমতা তিনি ছাড়া আর কারও নেই, তবে তাঁর সঙ্গে শরিক কর কেন? বাগাভী একই কথা ছোট করে বলেন: তোমরা যে ভুলের উপর আছ, তা কি দেখবে না? সা'দী পরিধিটা বাড়িয়ে দেন: শিক্ষা নেওয়ার জায়গা আর নিদর্শনের ক্ষেত্রগুলো কি দেখবে না, যাতে তোমাদের অন্তর্দৃষ্টি আলোকিত হয় আর তোমরা সরল পথে চল? এক পাঠ চোখ তোলে আকাশের দিকে; বাকিগুলো ফিরে তাকায় যে দেখছে, তার নিজের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing by Night, Sight by Day",
+          "bn": "রাতে কান, দিনে চোখ"
+        },
+        "p": [
+          {
+            "en": "Why does the endless night close with will you not hear, and the endless day with will you not see? Two answers are on record, and they reason from different sides. As-Sa'di says it is because the power of hearing is stronger at night than the power of sight, and by day the reverse. In the dark you hear what you cannot see. On 28:71 he also says what the hearing should be: hearing the admonitions and signs of Allah with understanding, acceptance and compliance. On his reading, each closing word suits the hour it describes.",
+            "bn": "অন্তহীন রাতের আয়াত কেন শেষ হয় 'তবুও কি তোমরা শুনবে না' দিয়ে, আর অন্তহীন দিনের আয়াত 'তবুও কি তোমরা দেখবে না' দিয়ে? দুটি উত্তর পাওয়া যায়, আর দুটির যুক্তি দুই দিক থেকে আসে। সা'দী বলেন, কারণ রাতে শোনার শক্তি দেখার শক্তির চেয়ে বেশি কাজ করে, আর দিনে ঠিক উল্টো। অন্ধকারে যা দেখা যায় না, তা শোনা যায়। ২৮:৭১ প্রসঙ্গে তিনি এটাও বলেন, শোনাটা কেমন হওয়া চাই: আল্লাহর উপদেশ আর নিদর্শন এমনভাবে শোনা, যাতে বোঝা থাকে, কবুল থাকে, মেনে চলা থাকে। তাঁর পাঠে প্রতিটি শেষ শব্দ যে সময়ের ছবি আঁকে, তার সঙ্গেই মানানসই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing al-Mazhari, reasons from the benefits instead. The benefits of the day are so many that they cannot be seen, only heard of, so the verse about bringing back the light closes with hearing; most of what people know, it adds, has reached them through hearing and very little through seeing. The benefits of the night are far fewer and can be seen, so the verse about bringing back the night closes with sight. Neither source mentions the other's reason; the two stand side by side.",
+            "bn": "মাআরিফুল কুরআন মাযহারীর বরাতে যুক্তি টানে উপকারের দিক থেকে। দিনের উপকার এত বেশি যে তা চোখে দেখা যায় না, কেবল শুনে জানা যায়। তাই আলো ফিরিয়ে আনার আয়াত শেষ হয় শোনার কথায়। মাআরিফ আরও বলে, মানুষ যা জেনেছে তার বেশির ভাগ এসেছে শুনে, দেখে এসেছে খুব সামান্য। রাতের উপকার তুলনায় অনেক কম, আর সেগুলো দেখা যায়। তাই রাত ফিরিয়ে আনার আয়াত শেষ হয় দেখার কথায়। কোনো সূত্রই অন্যটির যুক্তির উল্লেখ করে না; দুটি পাশাপাশি থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Folded, Then Spread Out",
+          "bn": "আগে ভাঁজ, পরে মেলে ধরা"
+        },
+        "p": [
+          {
+            "en": "Then 28:73 drops the supposition. Wa-min rahmatihi: and out of His mercy He made for you the night and the day. At-Tabari locates the mercy in the difference itself. He made the two differ: He made this night dark so that you settle and grow calm in it, resting your bodies from the toil of going about by day for your livelihood; and He made this day bright so that you see in it and go about by your sight, seeking the provision He divided among you by His bounty.",
+            "bn": "এরপর ২৮:৭৩ আর 'যদি' দিয়ে কথা বলে না। ওয়া মিন রাহমাতিহী: আর তিনি নিজের রহমতে তোমাদের জন্য রাত ও দিন বানিয়েছেন। তাবারী রহমতটা খুঁজে পান পার্থক্যের মধ্যেই। তিনি দুটিকে আলাদা করেছেন। রাতকে করেছেন অন্ধকার, যাতে তোমরা তাতে থিতু হও, শান্ত হও, আর দিনভর রুজির খোঁজে ছোটাছুটির ক্লান্তি থেকে শরীরকে বিশ্রাম দাও। আর দিনকে করেছেন আলোকিত, যাতে তাতে দেখতে পাও, চোখের আলোয় চলাফেরা করতে পার, আর তাঁর অনুগ্রহে তোমাদের মধ্যে যে রিজিক তিনি ভাগ করে দিয়েছেন, তা খুঁজে নিতে পার।"
+          },
+          {
+            "en": "Ibn Kathir calls the verse's shape laff wa-nashr, a folding and an unfolding. Night and day are named together first; then rest goes back to the night, and the seeking of His bounty to the day, by travel and journeying, movement and work. Al-Baghawi and the Muyassar divide it the same way. As-Sa'di calls the verse a reminder of favour, by which Allah calls His servants to thank Him and to carry out His worship and His right; by night, he adds, bodies and souls alike rest from the toil of the day. Then he asks: is anyone able to do any of that?",
+            "bn": "ইবন কাসীর আয়াতের এ গঠনকে বলেন লাফ্ফ ওয়া নাশর, অর্থাৎ আগে ভাঁজ করে রাখা, পরে মেলে ধরা। প্রথমে রাত আর দিন একসঙ্গে আসে। তারপর বিশ্রাম ফিরে যায় রাতের কাছে, আর তাঁর অনুগ্রহ খোঁজা যায় দিনের কাছে: সফর, যাত্রা, চলাফেরা আর কাজকর্মের মাধ্যমে। বাগাভী আর মুয়াসসারও আয়াতটা একইভাবে ভাগ করে দেখায়। সা'দীর মতে আয়াতটি আল্লাহর অনুগ্রহের স্মরণ, যা দিয়ে তিনি বান্দাদের ডাকেন তাঁর শুকরিয়া করতে, তাঁর ইবাদত আর হক আদায় করতে। তিনি আরও বলেন, রাতে দিনের খাটুনি থেকে শরীর আর মন দুটিই বিশ্রাম পায়। তারপর তিনি প্রশ্ন রাখেন: এর কোনো একটিও কি কেউ করতে পারে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Pronoun, Two Times",
+          "bn": "এক সর্বনাম, দুই সময়"
+        },
+        "p": [
+          {
+            "en": "A small word holds a real question. Li-taskunu fihi: that you may rest in it. In what? Ibn Kathir and al-Baghawi answer plainly: in the night. At-Tabari gives two ways of reading the pronoun. In the first it refers to the night alone, and a second pronoun is understood for the day, along with the seeking. In the second it refers to both night and day, and stays singular for the reason Arabs say your coming and your going troubles me: coming and going are acts, and an act is spoken of in the singular, whether much or little.",
+            "bn": "ছোট্ট একটি শব্দে লুকিয়ে আছে সত্যিকারের একটা প্রশ্ন। লিতাসকুনূ ফীহি: যাতে তোমরা তাতে বিশ্রাম নাও। কিসে? ইবন কাসীর আর বাগাভী সোজা উত্তর দেন: রাতে। তাবারী সর্বনামটা পড়ার দুটি পথ দেখান। প্রথম পথে এটি শুধু রাতকে বোঝায়, আর দিনের বেলায় অনুগ্রহ খোঁজার সঙ্গে দ্বিতীয় আরেকটি সর্বনাম উহ্য ধরা হয়। দ্বিতীয় পথে এটি রাত ও দিন দুটিকেই বোঝায়, তবু একবচন থাকে। আরবরা যেমন বলে, ইকবালুকা ওয়া ইদবারুকা ইউ'যীনী, তোমার আসা আর যাওয়া আমাকে কষ্ট দেয়; জিনিস দুটি, অথচ আরবিতে ক্রিয়া একবচন। কারণ আসা-যাওয়া হলো কাজ, আর কাজ বেশি হোক বা কম, একবচনেই বলা হয়।"
+          },
+          {
+            "en": "Al-Qurtubi reads it as in both of them, and adds a view introduced with it is said: that the pronoun refers to time, which is the night and the day together. For the seeking he supplies that you seek of His provision in it, meaning in the day, with the in it left out of the wording. The commentators leave the matter open between them, and this article leaves it open too. Under every reading the gift in view is the same: two times, from one Giver, each with its use.",
+            "bn": "কুরতুবী একে পড়েন 'দুটিতেই' অর্থে, আর 'বলা হয়' কথাটি দিয়ে আরেকটি মত আনেন: সর্বনামটা সময়কে বোঝায়, আর সময় মানে রাত ও দিন একসঙ্গে। অনুগ্রহ খোঁজার অংশে তিনি একটি শব্দ পূরণ করে নেন: যাতে তাতে, অর্থাৎ দিনে, তাঁর রিজিক খোঁজ; এখানে 'তাতে' শব্দটা বাক্য থেকে বাদ পড়েছে। তাফসীরকারেরা বিষয়টি নিজেদের মধ্যে খোলা রেখেছেন, এ লেখাও খোলা রাখছে। যে পাঠই নেওয়া হোক, দানটা একই: দুটি সময়, একই দাতার কাছ থেকে, প্রতিটির নিজস্ব কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise With No Partner",
+          "bn": "শরিকহীন প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "Wa-la'allakum tashkurun: and so that you may be grateful. At-Tabari ties the thanks to the question of partners. He did all this for you, he says, so that you single Him out with thanks and make praise purely His, because no partner shared with Him in this favour to you; and so there ought to be no partner with Him in the praise for it. The question that opened with what god besides Allah closes here. The One who gave alone is the One to be thanked alone.",
+            "bn": "ওয়া লাআল্লাকুম তাশকুরূন: আর যাতে তোমরা শুকরিয়া আদায় কর। তাবারী শুকরিয়াকে জুড়ে দেন শরিকের প্রশ্নের সঙ্গে। তিনি বলেন, আল্লাহ তোমাদের জন্য এসব করেছেন, যাতে তোমরা শুকরিয়ায় তাঁকে একক রাখ আর প্রশংসা খাঁটিভাবে তাঁর জন্যই রাখ। কারণ তোমাদের প্রতি এ অনুগ্রহে কোনো শরিক তাঁর সঙ্গে ভাগ বসায়নি। তাই এর প্রশংসাতেও তাঁর কোনো শরিক থাকা উচিত নয়। আল্লাহ ছাড়া কোন ইলাহ, এই প্রশ্ন দিয়ে যা শুরু হয়েছিল, তা এখানে এসে শেষ হয়। যিনি একাই দিয়েছেন, শুকরিয়াও একমাত্র তাঁরই।"
+          },
+          {
+            "en": "Ibn Kathir gives the thanks a shape in practice. You thank Allah with the kinds of worship in the night and the day, and whoever misses something by night makes it up by day, or misses it by day and makes it up by night. He joins this to 25:62: and it is He who has made the night and the day in succession for whoever desires to remember or desires gratitude. Al-Baghawi names what the thanks is for, the blessings of Allah, and the Muyassar reads it as thanks to Him for His favour in all this.",
+            "bn": "ইবন কাসীর শুকরিয়াকে আমলের রূপ দেন। রাতে আর দিনে নানা রকম ইবাদত দিয়ে তোমরা আল্লাহর শুকরিয়া আদায় করবে। রাতে কারও কিছু ছুটে গেলে সে দিনে তা পুষিয়ে নেবে, আর দিনে ছুটে গেলে রাতে। এর সঙ্গে তিনি জুড়ে দেন ২৫:৬২: আর তিনিই রাত ও দিনকে করেছেন একের পর এক আসা-যাওয়াকারী, তার জন্য যে উপদেশ নিতে চায় কিংবা শুকরিয়া আদায় করতে চায়। বাগাভী বলেন শুকরিয়াটা কিসের জন্য: আল্লাহর নিয়ামতের জন্য। আর মুয়াসসারের পাঠে এ হলো এ সবকিছুতে তাঁর অনুগ্রহের জন্য তাঁর শুকরিয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighed Against Its Absence",
+          "bn": "না থাকার পাল্লায় মাপা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws one lesson from these verses that reaches well past them. A servant ought to reflect on the blessings of Allah upon him, look into them with insight, and measure each one against the state of its absence. When he weighs the time it is present against the time it is gone, his mind wakes to where the favour lies. The two questions of 28:71 and 28:72 carry out exactly that weighing for the reader, once with the night and once with the day.",
+            "bn": "সা'দী এ আয়াতগুলো থেকে এমন একটি শিক্ষা বের করেন, যা এদের সীমা ছাড়িয়ে অনেক দূর যায়। বান্দার উচিত নিজের উপর আল্লাহর নিয়ামতগুলো নিয়ে ভাবা, অন্তর্দৃষ্টি দিয়ে সেগুলোর দিকে তাকানো, আর প্রতিটি নিয়ামতকে তার না থাকার অবস্থার সঙ্গে মেপে দেখা। নিয়ামত থাকার সময় আর না থাকার সময়, দুটিকে যখন সে পাল্লায় তোলে, তখন তার বুদ্ধি জেগে ওঠে, সে বুঝতে পারে অনুগ্রহটা কোথায়। ২৮:৭১ আর ২৮:৭২ আয়াতের দুই প্রশ্ন পাঠকের হয়ে ঠিক এই মাপজোখটাই করে দেয়, একবার রাত দিয়ে, একবার দিন দিয়ে।"
+          },
+          {
+            "en": "He describes the opposite case as well: the one who runs along with habit and sees all this as something that has always continued and always will. His heart is blind to praising Allah for His blessings, and to seeing how much he needs them at every moment, and such a state stirs in him no thought of thanks or remembrance. Night has fallen over each of us thousands of times. The verses ask whether any one of those nights was ever received as a gift.",
+            "bn": "উল্টো অবস্থার কথাও তিনি বলেন। কেউ অভ্যাসের স্রোতে গা ভাসিয়ে চলে, আর ভাবে, এ তো সবসময় এভাবেই চলে এসেছে, সবসময় এভাবেই চলবে। আল্লাহর নিয়ামতের জন্য তাঁর প্রশংসা করতে তার অন্তর অন্ধ। প্রতি মুহূর্তে সে যে এসবের মুখাপেক্ষী, তা দেখতেও সে অন্ধ। এমন অবস্থা তার মনে শুকরিয়া বা জিকিরের কোনো ভাবনাই জাগায় না। আমাদের প্রত্যেকের উপর হাজার হাজারবার রাত নেমেছে। আয়াতগুলো জানতে চায়, সেই রাতগুলোর একটিকেও কি কখনো দান হিসেবে গ্রহণ করা হয়েছে?"
+          }
+        ]
+      }
+    ]
+  },
   "28:75": {
     "sections": [
       {
