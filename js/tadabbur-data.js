@@ -49611,6 +49611,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Everything belongs to Allah, who has taken no son and has no partner, and He measured each thing He made; worship Him alone and trust the measure He set.",
     "lessonBn": "সবকিছুর মালিক আল্লাহ, তাঁর কোনো সন্তান নেই, কোনো অংশীদারও নেই। যা কিছু তিনি সৃষ্টি করেছেন, প্রত্যেকটির মাপ তিনিই ঠিক করেছেন। তাই কেবল তাঁরই ইবাদত করুন, আর তাঁর ঠিক করে দেওয়া মাপে ভরসা রাখুন।"
+  },
+  "25:7": {
+    "reflectionEn": "They did not dispute what he said. They disputed that he ate. A man who claimed to bring word from God was seen buying bread and walking through the market, and to them that settled it: a true messenger would be an angel, or would at least live like a king, and would never stand in the crowd needing what they needed. The verses that follow give the reply. What stays with me is how familiar their reasoning feels. I too can weigh a message by the clothes, accent or income of the one who brings it, and never hear what he says. And I can forget that eating, earning and walking among people is where faith is lived, not a step down from it.",
+    "reflectionBn": "তাঁর কথার বিরুদ্ধে তারা কোনো যুক্তি তোলেনি। আপত্তি ছিল, তিনি খাবার খান। যে মানুষ বলছেন আল্লাহর বাণী নিয়ে এসেছেন, তাঁকে দেখা যায় রুটি কিনতে, হাটে-বাজারে হেঁটে বেড়াতে। তাদের কাছে এতেই ফয়সালা হয়ে গেল। সত্যিকারের রসূল হলে তো ফেরেশতা হতেন, নিদেনপক্ষে রাজার মতো থাকতেন। তাদের মতো অভাব নিয়ে ভিড়ের মধ্যে দাঁড়াতেন না। জবাব আসে পরের আয়াতগুলোতে। আমাকে যা ভাবায়, তা হলো এই যুক্তি কত চেনা। আমিও তো বাণীর ওজন মাপি বাহকের পোশাক, উচ্চারণ বা রোজগার দেখে, আর তাঁর আসল কথাটা কানেই ঢোকে না। আমিও ভুলে যাই, খাওয়া, রোজগার আর মানুষের মাঝে চলাফেরা ঈমানের নিচে নামা নয়, বরং ঈমান যাপনের জায়গা এটাই।",
+    "pointsEn": [
+      "When did I last wave away a true word because the person who said it seemed too ordinary to me?",
+      "Do I treat the honest work I do for a living as part of my faith, or as something that stands outside it?",
+      "If someone watched how I buy, sell and bargain this week, would my voice, patience and fairness tell them what I believe?",
+      "What sign or proof am I still waiting for before I act on guidance I already have?",
+      "Whom do I look down on for needing the very things I need myself?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কারও সত্য কথা উড়িয়ে দিয়েছি শুধু এই কারণে যে মানুষটা আমার চোখে বড় সাধারণ?",
+      "জীবিকার জন্য যে হালাল কাজ করি, তাকে কি আমার দ্বীনের অংশ মনে করি, নাকি দ্বীনের বাইরের কিছু?",
+      "এ সপ্তাহে আমার কেনাবেচা আর দরদাম কেউ খেয়াল করলে আমার গলার স্বর, ধৈর্য আর ইনসাফ কি তাকে বলে দেবে আমি কিসে বিশ্বাস করি?",
+      "যে হিদায়াত হাতে আছে, তার উপর আমল করার আগে আমি আর কোন নিদর্শন বা প্রমাণের অপেক্ষায় বসে আছি?",
+      "যে জিনিসের অভাব আমার নিজেরও আছে, সেই অভাবের জন্য আমি কাকে ছোট চোখে দেখি?"
+    ],
+    "lessonEn": "A messenger who ate bread and walked the markets lost nothing by it. Weigh a message by its truth, not its bearer's wealth, and let your daily work carry your faith.",
+    "lessonBn": "যে রসূল রুটি খেতেন আর বাজারে হাঁটতেন, তাতে তাঁর মর্যাদা একটুও কমেনি। বাণীকে মাপুন তার সত্য দিয়ে, বাহকের ধনসম্পদ দিয়ে নয়, আর আপনার রোজকার কাজেই ঈমানকে বয়ে নিন।"
   }
 };
 

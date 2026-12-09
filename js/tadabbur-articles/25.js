@@ -463,6 +463,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Book to the Man",
+          "bn": "কিতাব থেকে বাহকের দিকে"
+        },
+        "p": [
+          {
+            "en": "The verses just before this were about the Book. In 25:4 and 25:5 the deniers called the Qur'an a lie he had invented with others' help, and old legends read out to him morning and evening; 25:6 answered that it was sent down by Him who knows every secret in the heavens and the earth. Now wa-qalu, and they said, opens a new front. Al-Qurtubi calls it another of their attacks and says the pronoun refers to Quraysh. The target is no longer the message but the man who brings it.",
+            "bn": "আগের আয়াতগুলোর বিষয় ছিল কিতাব। ২৫:৪ ও ২৫:৫ আয়াতে অস্বীকারকারীরা বলেছিল, কুরআন তাঁর বানানো মিথ্যা, অন্যরা এতে সাহায্য করেছে, এ হলো সকাল-সন্ধ্যা পড়ে শোনানো আগের যুগের কাহিনি। ২৫:৬ আয়াত জবাব দিয়েছে, এটি নাযিল করেছেন তিনি, যিনি আসমান ও যমীনের সব গোপন কথা জানেন। এবার ওয়া কালূ, অর্থাৎ 'আর তারা বলল', দিয়ে শুরু হলো নতুন আক্রমণ। কুরতুবী একে বলেন তাদের আরেকটি আঘাত, আর জানান যে এখানে 'তারা' মানে কুরাইশ। নিশানা এখন আর বাণী নয়, বাণীর বাহক।"
+          },
+          {
+            "en": "At-Tabari and al-Muyassar call the speakers the idolaters, al-mushrikun, and both gloss this messenger with the scorn it carried: this one who claims to be God's messenger, or in at-Tabari's words, who claims that God sent him to us. As-Sa'di hears the same note. The words ma li-hadha ar-rasul, he says, were spoken tahakkuman minhum wa-istihza'an, in mockery and ridicule, as if to say: what is the matter with this one who has claimed the mission? They give him the title of messenger only in order to throw it back at him.",
+            "bn": "তাবারী ও মুয়াসসার বক্তাদের বলেন মুশরিক, আর দুজনেই 'এই রসূল' কথাটার ব্যাখ্যায় এর ভেতরের তাচ্ছিল্যটা খুলে দেন: এই লোক, যে নিজেকে আল্লাহর রসূল বলে দাবি করে। তাবারীর ভাষায়, যে দাবি করে আল্লাহ তাকে আমাদের কাছে পাঠিয়েছেন। সা'দীও একই সুর শোনেন। তাঁর মতে মা লি-হাযার রসূল কথাটা তারা বলেছিল ঠাট্টা আর বিদ্রূপ করে, তাহাক্কুমান মিনহুম ওয়াস্তিহযাআন। ভাবখানা এমন: যে লোক রিসালাতের দাবি করেছে, তার আবার হলোটা কী? রসূল উপাধিটা তারা মুখে আনে শুধু তাঁর দিকে ছুড়ে মারার জন্য।"
+          },
+          {
+            "en": "Ibn Kathir names what lies under the complaint. God is telling us, he writes, of the disbelievers' obstinacy, their stubbornness and their denial of the truth with no proof or evidence on their side; they merely made excuses with these words, innama ta'allalu. The difference matters for reading the verse. An argument can be weighed and answered on its merits. A pretext is offered by someone who has already decided, and its real work is to cover a refusal that came before it.",
+            "bn": "অভিযোগের নিচে কী আছে, ইবন কাসীর তার নাম বলে দেন। তিনি লেখেন, আল্লাহ এখানে কাফিরদের জেদ, একগুঁয়েমি আর সত্যকে মিথ্যা বলার কথা জানাচ্ছেন। তাদের হাতে কোনো প্রমাণ বা দলিল ছিল না। এ কথাগুলো ছিল নিছক বাহানা, ইন্নামা তাআল্লালূ। আয়াতটা বুঝতে এই পার্থক্য জরুরি। যুক্তি হলে তা ওজন করা যায়, জবাব দেওয়া যায়। বাহানা আসে তার কাছ থেকে, যে আগেই মন ঠিক করে ফেলেছে। আগে থেকে নেওয়া অস্বীকারটাকে ঢেকে রাখাই বাহানার আসল কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gathering Behind the Ka'ba",
+          "bn": "কাবার পেছনে এক বৈঠক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens with a report he introduces as dhukira, it is mentioned: that this verse and the next came down about what the idolaters of his people said to the Prophet ﷺ on the night their nobles gathered behind the Ka'ba, put proposals to him and asked him for signs. He gives it a chain through Ibn Ishaq to Ibn 'Abbas, and the chain as he writes it carries a doubt over one link, from Sa'id ibn Jubayr or 'Ikrima. At-Tabari attaches no grading to it.",
+            "bn": "তাবারী শুরু করেন একটি বর্ণনা দিয়ে, যার ভূমিকায় তিনি লেখেন যুকিরা, অর্থাৎ 'উল্লেখ করা হয়'। বর্ণনাটি বলে, এ আয়াত ও পরের আয়াত নাযিল হয়েছিল এক রাতের প্রসঙ্গে। সে রাতে কাবার পেছনে তাঁর কওমের মুশরিক নেতারা জড়ো হয়ে নবী ﷺ-এর সামনে নানা প্রস্তাব রাখে এবং নিদর্শন চায়। তাবারী এর সনদ দেন ইবন ইসহাক হয়ে ইবন আব্বাস (রাঃ) পর্যন্ত। তাঁর লেখা সনদেই এক জায়গায় সংশয় আছে: সাঈদ ইবন জুবাইর, নাকি ইকরিমা। তাবারী বর্ণনাটির মান নিয়ে কিছু বলেননি।"
+          },
+          {
+            "en": "The topic of that report is a list of demands. Beside the signs they had asked for, which at-Tabari says God mentions in Surat Bani Isra'il, that is 17:90 to 17:93, they told him to ask his Lord for an angel to confirm him, and for palaces, gardens and treasures, since he stood in the markets seeking a living as they did. The report then records his answer. Because it reaches us only through this ungraded chain, we leave his words unquoted and build nothing on them.",
+            "bn": "সেই বর্ণনার বিষয় একগুচ্ছ দাবি। যেসব নিদর্শন তারা চেয়েছিল, তাবারী বলেন সেগুলোর কথা আল্লাহ সূরা বনী ইসরাঈলে উল্লেখ করেছেন, অর্থাৎ ১৭:৯০ থেকে ১৭:৯৩ আয়াতে। তার সঙ্গে তারা বলে, আপনার রবের কাছে চান যেন তিনি আপনাকে সত্যায়ন করার জন্য একজন ফেরেশতা পাঠান, আর প্রাসাদ, বাগান ও ধনভান্ডার দেন। কারণ আপনি তো আমাদের মতোই জীবিকার খোঁজে বাজারে দাঁড়ান। এরপর বর্ণনায় তাঁর জবাবও আছে। কিন্তু তা আমাদের কাছে এসেছে কেবল এই মানহীন সনদে, তাই তাঁর কথাগুলো আমরা উদ্ধৃত করছি না, তার উপর কিছু দাঁড় করাচ্ছিও না।"
+          },
+          {
+            "en": "Al-Qurtubi tells the setting from another source. Quraysh, he says, had a well-known session with the Prophet ﷺ, related by Ibn Ishaq in the Sira and by others. In its gist their chiefs, 'Utba ibn Rabi'a among them, offered to make him their leader if he wanted rank, and to pool their wealth for him if he wanted money. When he refused, they turned to arguing and said: what is wrong with you, God's messenger, that you eat food and stand in the markets? None of the tafsir here attaches a sound hadith to the verse; these reports give its setting only.",
+            "bn": "কুরতুবী প্রেক্ষাপটটা বলেন আরেক সূত্র থেকে। তিনি জানান, নবী ﷺ-এর সঙ্গে কুরাইশের একটি বৈঠক প্রসিদ্ধ ছিল, যা ইবন ইসহাক সীরাতে এবং আরও অনেকে বর্ণনা করেছেন। তার সারকথা হলো, উতবা ইবন রাবীআসহ তাদের সর্দাররা প্রস্তাব দেয়: নেতৃত্ব চাইলে আপনাকে আমাদের নেতা বানাব, সম্পদ চাইলে সবার সম্পদ জড়ো করে আপনাকে দেব। তিনি রাজি না হওয়ায় তারা তর্কে নামে আর বলে, আপনি আল্লাহর রসূল হয়ে খাবার খান, বাজারে দাঁড়ান, আপনার হলোটা কী? এখানকার কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জোড়েনি। এসব বর্ণনা শুধু প্রেক্ষাপট জানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hunger Held Against Him",
+          "bn": "খিদেও হলো অভিযোগ"
+        },
+        "p": [
+          {
+            "en": "Ya'kulu at-ta'am, he eats food. Every commentator here hears in it the same comparison. At-Tabari: he eats food as we eat. Al-Baghawi: as we ourselves eat. Al-Muyassar: he eats food like us. Ibn Kathir completes the thought: they meant that he eats as we eat, and needs food as we need it. The complaint is not that eating is shameful in itself. It is that need sets him on their level, and they could not picture a messenger of God standing there.",
+            "bn": "ইয়া'কুলুত তাআম, সে খাবার খায়। এখানকার সব তাফসীরকার এতে একই তুলনা শোনেন। তাবারী বলেন, আমরা যেমন খাই, সেও তেমন খায়। বাগাভী বলেন, ঠিক যেমন আমরা নিজেরা খাই। মুয়াসসারের কথায়, আমাদের মতোই খাবার খায়। ইবন কাসীর কথাটা পূর্ণ করেন: তারা বোঝাতে চেয়েছিল, সে আমাদের মতো খায়, আর আমাদের মতোই খাবারের মুখাপেক্ষী। খাওয়াটা নিজে লজ্জার, আপত্তি সেটা নয়। আপত্তি হলো, অভাব তাঁকে তাদের সারিতে নামিয়ে আনে। আল্লাহর রসূল সেই সারিতে দাঁড়িয়ে আছেন, এ ছবি তারা কল্পনাই করতে পারত না।"
+          },
+          {
+            "en": "As-Sa'di and al-Qurtubi say what they wanted instead. Eating, as-Sa'di writes, is one of the marks of human beings, so why was he not an angel who eats no food and needs none of what people need? Al-Qurtubi gives the same reason for the reproach: they wanted the messenger to be an angel. So the first half of the verse is a refusal of a human messenger as such. What a mother, a farmer or a beggar shares with him, the need to eat, was offered as proof that he could not be sent.",
+            "bn": "তারা আসলে কী চেয়েছিল, সা'দী ও কুরতুবী তা বলেন। সা'দী লেখেন, খাবার খাওয়া মানুষের বৈশিষ্ট্য। তাই তাদের প্রশ্ন, সে কেন ফেরেশতা হলো না, যে খায় না, মানুষের কোনো প্রয়োজনই যার নেই? কুরতুবীও খাওয়া নিয়ে খোঁটার একই কারণ দেন: তারা চেয়েছিল রসূল হবেন ফেরেশতা। অর্থাৎ আয়াতের প্রথম অংশে তারা মানুষ রসূলকেই নাকচ করছে। একজন মা, একজন কৃষক বা একজন ভিখারির সঙ্গে তাঁর যা মিল, সেই খাবারের প্রয়োজনকেই তারা দেখাল প্রমাণ হিসেবে যে তাঁকে পাঠানো হতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Conduct of Kings",
+          "bn": "রাজাদের রীতি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reads the market clause through power. They faulted his walking in the markets, he says, because they saw that the Chosroes, the Caesars and the tyrant kings held themselves above markets, while he mixed with people in their markets, commanding and forbidding them. So they reasoned: this man is seeking to rule over us, so why does he break with the conduct of kings? On this reading they took his call for a bid to rule, and then faulted him for not ruling in the manner of rulers.",
+            "bn": "বাজারের কথাটা কুরতুবী পড়েন ক্ষমতার চোখে। তিনি বলেন, বাজারে হাঁটা নিয়ে তারা দোষ ধরেছিল, কারণ তারা দেখত পারস্যের কিসরা, রোমের কায়সার আর দাম্ভিক রাজারা বাজার থেকে নিজেদের দূরে রাখে। আর তিনি লোকের বাজারে তাদের সঙ্গে মিশে চলতেন, তাদের আদেশ-নিষেধ করতেন। তাই তাদের হিসাব ছিল: এ লোক আমাদের উপর কর্তৃত্ব চায়, তাহলে রাজাদের রীতি ভাঙে কেন? এই ব্যাখ্যায় তারা তাঁর দাওয়াতকে ধরে নিয়েছিল শাসনের দাবি বলে, তারপর দোষ দিয়েছিল যে তিনি শাসকদের মতো চলেন না।"
+          },
+          {
+            "en": "Al-Baghawi puts the same thought into two Arabic words that differ by one vowel. They used to say to him, he reports, you are neither a malak nor a malik: not an angel, because you eat and an angel does not eat; and not a king, because a king does not go to market, while you go to market and do your own plain errands, tatabadhdhal. As-Sa'di holds both expectations together: they objected that he was not malakan aw malikan, an angel or a sovereign, or else a man helped by an angel.",
+            "bn": "একই ভাবনা বাগাভী ধরেন এমন দুটি আরবি শব্দে, যাদের তফাত মাত্র একটি স্বরধ্বনির। তিনি জানান, তারা তাঁকে বলত: তুমি মালাকও নও, মালিকও নও। মালাক অর্থাৎ ফেরেশতা নও, কারণ তুমি খাও, আর ফেরেশতা খায় না। মালিক অর্থাৎ রাজাও নও, কারণ রাজা বাজারে যায় না, অথচ তুমি বাজারে যাও, নিজের সাধারণ কাজ নিজেই সারো, তাতাবাযযাল। সা'দী দুটো প্রত্যাশাকে একসঙ্গে রাখেন। তাঁর মতে তাদের আপত্তি ছিল, তিনি কেন মালাকান আও মালীকান, ফেরেশতা বা বাদশাহ হলেন না, অথবা কেন কোনো ফেরেশতা তাঁর সাহায্যকারী হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Angel Walking Beside Him",
+          "bn": "পাশে হাঁটা এক ফেরেশতা"
+        },
+        "p": [
+          {
+            "en": "Lawla unzila ilayhi malakun: why has no angel been sent down to him? Ibn Kathir, at-Tabari and al-Qurtubi all gloss lawla as halla, a word of demand, why not. Al-Qurtubi adds that fa-yakuna ma'ahu nadhiran is the answer to that question, the result that would follow if the angel came. What would the angel do? For Ibn Kathir he would be a witness to the truth of what the Prophet claimed, and al-Muyassar says the same. At-Tabari makes him a warner to the people who confirms the Prophet in what he says. Al-Baghawi glosses nadhiran as da'iyan, a caller.",
+            "bn": "লাওলা উনযিলা ইলাইহি মালাকুন: তার কাছে কোনো ফেরেশতা নামানো হলো না কেন? ইবন কাসীর, তাবারী ও কুরতুবী তিনজনই লাওলা-র অর্থ করেন হাল্লা, অর্থাৎ দাবির সুরে 'কেন নয়'। কুরতুবী যোগ করেন, ফা-ইয়াকূনা মাআহু নাযীরা হলো সেই প্রশ্নের জওয়াব, মানে ফেরেশতা এলে যা ঘটত। ফেরেশতা এসে কী করতেন? ইবন কাসীরের মতে তিনি হতেন সাক্ষী, যে নবী ﷺ-এর দাবি সত্য। মুয়াসসারও তা-ই বলেন। তাবারীর মতে তিনি হতেন মানুষের জন্য সতর্ককারী, যিনি নবী ﷺ-এর কথাকে সত্যায়ন করবেন। বাগাভী নাযীর-এর অর্থ করেন দাঈ, অর্থাৎ আহ্বানকারী।"
+          },
+          {
+            "en": "As-Sa'di reads more into the request. They wanted an angel to help and assist him, he says, because in their claim he was not sufficient for the mission, and carrying it was beyond his capacity and strength. So the demand doubts the man's ability as much as his truth. Ibn Kathir sets it beside Pharaoh's words in 43:53, why were bracelets of gold not put on him, or angels sent along with him, and says the two spoke alike because their hearts were alike. The next verse, 25:8, carries the same list on, with a treasure and a garden.",
+            "bn": "সা'দী দাবিটার ভেতরে আরও একটু দেখেন। তাঁর মতে তারা চেয়েছিল এমন ফেরেশতা, যে তাঁকে সাহায্য করবে, তাঁর পাশে দাঁড়াবে। কারণ তাদের ধারণায় তিনি একা রিসালাতের জন্য যথেষ্ট নন, এ দায়িত্ব বয়ে নেওয়ার সাধ্য ও শক্তি তাঁর নেই। তাহলে এ দাবি তাঁর সত্যতার মতো তাঁর সামর্থ্য নিয়েও সন্দেহ তোলে। ইবন কাসীর একে রাখেন ৪৩:৫৩ আয়াতে ফিরআউনের কথার পাশে: তাকে সোনার কাঁকন দেওয়া হলো না কেন, কিংবা তার সঙ্গে ফেরেশতারা এল না কেন? তিনি বলেন, দুই দলের কথা মিলে যায়, কারণ তাদের অন্তর একই রকম। পরের আয়াত ২৫:৮ একই তালিকা এগিয়ে নেয় ধনভান্ডার আর বাগানের দাবি দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Human by Nature, Humble by Choice",
+          "bn": "স্বভাবে মানুষ, স্বেচ্ছায় বিনয়ী"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi does not leave the taunt standing. What they said, he writes, is fasid, unsound: his eating food is because he is a human being, and his walking in the markets is out of his humility, li-tawadu'ihi. That was a quality of his, and none of it is at odds with prophethood. In two clauses each half of the charge is turned around. The eating shows what he was, a man among men, and the market shows how he chose to carry himself among them. Neither is a lack in him; both are part of his honour.",
+            "bn": "বাগাভী খোঁটাটাকে টিকতে দেন না। তিনি লেখেন, তাদের কথা ফাসিদ, অচল। তিনি খাবার খান, কারণ তিনি মানুষ। আর বাজারে হাঁটেন বিনয়ের কারণে, লি-তাওয়াদুইহী। এ ছিল তাঁর স্বভাবের গুণ, আর এর কোনোটাই নবুওয়াতের সঙ্গে সাংঘর্ষিক নয়। দুই বাক্যে অভিযোগের দুটো অংশই উল্টে যায়। খাওয়া দেখায় তিনি কী ছিলেন: মানুষের মাঝে একজন মানুষ। আর বাজার দেখায় তাদের মাঝে তিনি নিজেকে কীভাবে রাখতে বেছে নিয়েছিলেন। এর কোনোটাই তাঁর ঘাটতি নয়, দুটোই তাঁর মর্যাদার অংশ।"
+          },
+          {
+            "en": "As-Sa'di answers from the Qur'an itself. In their claim, he says, walking the markets to buy and sell did not befit a messenger, yet God has said that He sent no messenger before who did not eat food and walk in the markets. That reply is 25:20, and its own article treats it at length, so it is enough here to point to it. The surah lets the complaint stand at 25:7 and 25:8, calls it a striking of likenesses that led them astray at 25:9, and at 25:10 says God could, if He willed, give him better than all they named.",
+            "bn": "সা'দী জবাব দেন কুরআন থেকেই। তিনি বলেন, তাদের দাবি অনুযায়ী কেনাবেচার জন্য বাজারে হাঁটা রসূলের শোভা পায় না। অথচ আল্লাহ বলেছেন, তাঁর আগে যত রসূল পাঠানো হয়েছে, সবাই খাবার খেতেন, বাজারে হাঁটতেন। এই জবাব ২৫:২০ আয়াতে, আর সে আয়াতের নিজস্ব প্রবন্ধে বিস্তারিত আলোচনা আছে, তাই এখানে শুধু ইঙ্গিত দেওয়াই যথেষ্ট। সূরাটি অভিযোগকে ২৫:৭ ও ২৫:৮ আয়াতে বলতে দেয়। ২৫:৯ আয়াতে বলে, তারা তাঁর জন্য নানা উপমা গড়েছে, ফলে পথ হারিয়েছে। আর ২৫:১০ আয়াতে বলে, আল্লাহ চাইলে তাদের দাবির চেয়েও উত্তম কিছু তাঁকে দিতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gentle Amid the Noise",
+          "bn": "হট্টগোলের মাঝে কোমল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a ruling from the verse. Entering markets is permitted, he says, for trade and for seeking a living. The Prophet ﷺ entered them for his own needs, and also to remind people of God's command and His call, and to present himself to the tribes there, in the hope that God would bring them back to the truth. On this account the market was not only where he bought what he needed. It was also one of the places where he delivered his message.",
+            "bn": "কুরতুবী আয়াত থেকে একটি বিধান বের করেন। তিনি বলেন, ব্যবসা ও জীবিকার খোঁজে বাজারে যাওয়া জায়েয। নবী ﷺ নিজের প্রয়োজনে বাজারে যেতেন। আবার যেতেন মানুষকে আল্লাহর হুকুম ও তাঁর দাওয়াতের কথা মনে করিয়ে দিতে, আর সেখানে আসা গোত্রগুলোর সামনে নিজেকে পেশ করতে, এই আশায় যে আল্লাহ হয়তো তাদের সত্যের দিকে ফিরিয়ে আনবেন। তাহলে বাজার শুধু তাঁর কেনাকাটার জায়গা ছিল না। বাণী পৌঁছে দেওয়ারও একটা জায়গা ছিল।"
+          },
+          {
+            "en": "Al-Qurtubi then cites al-Bukhari on how the Prophet ﷺ was described. The report is not tied to this verse; al-Qurtubi brings it to show him in the market. Al-Bukhari records in his Sahih (no. 2125) that 'Ata' ibn Yasar asked 'Abdullah ibn 'Amr ibn al-'As (RA) about the Prophet's description in the Torah, and he recited part of it: \"You are neither discourteous, harsh Nor a noisemaker in the markets And you do not do evil to those Who do evil to you, but you deal With them with forgiveness and kindness.\"",
+            "bn": "এরপর কুরতুবী বুখারী থেকে নবী ﷺ-এর বর্ণিত গুণের কথা আনেন। বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়। বাজারে তিনি কেমন ছিলেন, তা দেখাতেই কুরতুবী এটি আনেন। বুখারী তাঁর সহীহ গ্রন্থে (নং ২১২৫) বর্ণনা করেন, আতা ইবন ইয়াসার আবদুল্লাহ ইবন আমর ইবনুল আস (রাঃ)-কে তাওরাতে নবী ﷺ-এর বর্ণনা সম্পর্কে জিজ্ঞেস করেন। তিনি তার কিছু অংশ শোনান: \"তিনি রূঢ় নন, কঠোর নন, বাজারে চেঁচামেচি করেন না। মন্দের জবাব মন্দ দিয়ে দেন না, বরং মাফ করে দেন, ক্ষমা করেন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Notice what the description takes for granted. It does not say he kept away from markets; it says how he was in them: not coarse, not harsh, not raising his voice over the din of buying and selling. Al-Qurtubi adds that the Companions' trade in the markets was well known, the Muhajirun's especially, and cites Abu Hurayra (RA) in al-Bukhari (no. 118), who said that his brothers among the Muhajirun were kept busy by their dealings in the market. The place the deniers thought beneath a messenger was where his followers earned their bread.",
+            "bn": "খেয়াল করুন, বর্ণনাটি কোন কথা ধরে নিয়েছে। এতে বলা হয়নি যে তিনি বাজার এড়িয়ে চলতেন। বলা হয়েছে বাজারে তিনি কেমন ছিলেন: রূঢ় নন, কঠোর নন, কেনাবেচার হট্টগোলে গলা চড়ান না। কুরতুবী যোগ করেন, বাজারে সাহাবীদের ব্যবসা সুপরিচিত ছিল, বিশেষ করে মুহাজিরদের। তিনি বুখারী (নং ১১৮) থেকে আবু হুরায়রা (রাঃ)-এর কথা আনেন: তাঁর মুহাজির ভাইয়েরা বাজারে কেনাবেচায় ব্যস্ত থাকতেন। অস্বীকারকারীরা যে জায়গাকে রসূলের অযোগ্য ভাবত, সেখানেই তাঁর অনুসারীরা রুটি-রুজি কামাতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Scale Am I Using?",
+          "bn": "আমি কার দাঁড়িপাল্লায় মাপি?"
+        },
+        "p": [
+          {
+            "en": "It should be said plainly what the verse describes and what it does not. It reports a stance taken by the deniers of Quraysh in Makkah towards the Prophet ﷺ, and the surah answers that stance in its own words. It names no one living and licenses nothing against any person or community today: no contempt for those who doubt a message, and no habit of calling every questioner obstinate. Its lesson faces inward, at the scale each of us uses when a true word reaches us.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার, আয়াত কী বর্ণনা করে আর কী করে না। এটি জানায় মক্কায় কুরাইশের অস্বীকারকারীরা নবী ﷺ-এর ব্যাপারে কোন অবস্থান নিয়েছিল, আর সূরাটি নিজের ভাষায় তার জবাব দেয়। এতে আজকের কোনো জীবিত মানুষের নাম নেই। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। কোনো বাণী নিয়ে যার সন্দেহ আছে, তাকে তুচ্ছ করার অনুমতি নেই, প্রশ্ন করলেই কাউকে জেদি বলার অভ্যাসেরও নয়। এর শিক্ষা ভেতরের দিকে: সত্য কথা কানে এলে আমরা প্রত্যেকে কোন পাল্লায় তা মাপি।"
+          },
+          {
+            "en": "That scale is easy to recognise. The deniers measured a messenger by his distance from need: an angel who never eats, a king who never shops. We still measure people by clothes, title, accent and income, and still listen less closely to a person who works with his hands. The verse invites the opposite habit. Eating is what a human being does, and walking the market humbly is part of what made the Prophet ﷺ an example within reach. The question it leaves is whether I can hear the truth from someone who needs bread as I do.",
+            "bn": "পাল্লাটা চিনতে কষ্ট হয় না। অস্বীকারকারীরা রসূলকে মেপেছিল অভাব থেকে তাঁর দূরত্ব দিয়ে: এমন ফেরেশতা, যে কখনো খায় না, এমন রাজা, যে কখনো বাজারে যায় না। আমরাও আজ মানুষকে মাপি পোশাক, পদবি, উচ্চারণ আর আয় দিয়ে। যে নিজের হাতে খেটে খায়, তার কথায় মনোযোগ দিই কম। আয়াত উল্টো অভ্যাসের দিকে ডাকে। খাওয়া মানুষের কাজ। আর বিনয়ের সঙ্গে বাজারে হাঁটা সেই গুণের অংশ, যা নবী ﷺ-কে নাগালের মধ্যের আদর্শ বানিয়েছে। প্রশ্ন থেকে যায়: যে মানুষ আমার মতোই রুটির মুখাপেক্ষী, তার মুখ থেকে কি আমি সত্য শুনতে পারি?"
+          }
+        ]
+      }
+    ]
+  },
   "25:8": {
     "sections": [
       {
