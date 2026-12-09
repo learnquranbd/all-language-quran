@@ -2815,6 +2815,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:40": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words Answering Five",
+          "bn": "পাঁচ শব্দের জবাবে পাঁচ শব্দ"
+        },
+        "p": [
+          {
+            "en": "Qala 'amma qalilin la-yusbihunna nadimin: He said, after a little they will surely become regretful. In the Arabic the verse is five words, and so is the plea it answers. In 23:39 the messenger sent to a generation raised up after the people of Nuh (AS) said: My Lord, help me, because they have denied me. Those are the very words Nuh (AS) himself had prayed in 23:26, letter for letter, so a reader meeting them a second time already knows that a plea in this form is heard.",
+            "bn": "কালা আম্মা কালীলিন লাইউসবিহুন্না নাদিমীন: তিনি বললেন, অল্প কিছুকাল পরেই তারা অবশ্যই অনুতপ্ত হবে। আরবিতে আয়াতটি পাঁচ শব্দের, আর যে ফরিয়াদের জবাবে এটি এসেছে, সেটিও পাঁচ শব্দের। নূহ (আঃ)-এর জাতির পরে যে প্রজন্ম এসেছিল, তাদের কাছে পাঠানো রাসূল ২৩:৩৯ আয়াতে বলেছিলেন: হে আমার রব, আমাকে সাহায্য কর, কারণ তারা আমাকে মিথ্যাবাদী বলেছে। হুবহু এই কথাগুলোই নূহ (আঃ) নিজে বলেছিলেন ২৩:২৬ আয়াতে, অক্ষরে অক্ষরে। তাই দ্বিতীয়বার কথাগুলো পড়ার সময় পাঠক আগেই জানেন, এভাবে করা ফরিয়াদ শোনা হয়।"
+          },
+          {
+            "en": "The verse does not name its speaker. It opens with qala, he said, and the English translation has to supply Allah in brackets. The commentators supply the same, and they supply the relation as well. At-Tabari begins: Allah said to him, answering him in what he had asked of Him. Al-Muyassar and as-Sa'di each open with one phrase, Allah said, answering his prayer. So these five words are not a narrator's remark on the story. They are the reply itself, given to the messenger who asked.",
+            "bn": "আয়াতে বক্তার নাম নেই। শুরু হয়েছে শুধু 'কালা' দিয়ে, অর্থাৎ তিনি বললেন। ইংরেজি অনুবাদে তাই বন্ধনীর ভেতরে আল্লাহর নাম বসাতে হয়েছে। তাফসীরকারেরাও একই কথা বলেন, সঙ্গে জানিয়ে দেন কথাটা কিসের জবাব। তাবারী শুরু করেন এভাবে: আল্লাহ তাঁকে বললেন, তিনি যা চেয়েছিলেন তার জবাব দিয়ে। মুয়াসসার আর সা'দী দুজনেই একই বাক্যে শুরু করেন: আল্লাহ তাঁর দোয়ার জবাবে বললেন। কাজেই এই পাঁচটি শব্দ কাহিনির উপর কোনো বর্ণনাকারীর মন্তব্য নয়। এগুলোই সেই জবাব, যা দেওয়া হয়েছিল সাহায্যপ্রার্থী রাসূলকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Where a Command Stood",
+          "bn": "আদেশের জায়গায় এক প্রতিশ্রুতি"
+        },
+        "p": [
+          {
+            "en": "Set beside the first time these words were prayed, the reply takes a different shape. When Nuh (AS) said them, the next verse brought an instruction: So We inspired to him, Construct the ship under Our observation and Our inspiration (23:27). He was given work to do, and the rescue came by way of it. Here no instruction is recorded. This messenger is told nothing to build and nowhere to go. He is told only what is about to happen to the people who denied him, and when: after a little.",
+            "bn": "প্রথমবার যখন এই কথাগুলো দোয়া হিসেবে উচ্চারিত হয়েছিল, তার সঙ্গে মিলিয়ে দেখলে এবারের জবাবের চেহারা আলাদা। নূহ (আঃ) যখন এগুলো বলেছিলেন, পরের আয়াতেই এসেছিল এক নির্দেশ: আমি তাঁর কাছে ওহি পাঠালাম, আমার চোখের সামনে আর আমার ওহি অনুযায়ী নৌকা বানাও (২৩:২৭)। তাঁকে একটা কাজ দেওয়া হয়েছিল, আর উদ্ধার এসেছিল সেই কাজের পথ ধরে। এখানে তেমন কোনো নির্দেশের উল্লেখ নেই। এই রাসূলকে কিছু বানাতে বলা হয়নি, কোথাও যেতেও বলা হয়নি। তাঁকে শুধু জানানো হয়েছে, যারা তাঁকে মিথ্যাবাদী বলেছে তাদের কী হতে যাচ্ছে, আর কবে: অল্প কিছুকাল পরে।"
+          },
+          {
+            "en": "The contrast says something about being answered. The help asked for in 23:39 did not arrive first as a change in the messenger's circumstances. It arrived as a word about time. Nothing in the verse changes where he stands; what changes is that his waiting now has an end, and the end is sworn. For anyone who has asked Allah for help and seen nothing move yet, the verse is a reminder that a reply can reach a person before its fulfilment does.",
+            "bn": "এই তুলনা জবাব পাওয়া সম্পর্কেও কিছু বলে। ২৩:৩৯ আয়াতে যে সাহায্য চাওয়া হয়েছিল, তা প্রথমে রাসূলের অবস্থার কোনো বদল হয়ে আসেনি। এসেছিল সময় নিয়ে একটি কথা হয়ে। আয়াতে তাঁর অবস্থান বদলায় না। বদলায় এটুকু যে তাঁর অপেক্ষার এখন একটা শেষ আছে, আর সেই শেষের কথা কসম খেয়ে বলা। যে আল্লাহর কাছে সাহায্য চেয়েছে কিন্তু এখনো কিছু নড়তে দেখেনি, আয়াতটি তাকে মনে করিয়ে দেয়: জবাব কখনো কখনো তার বাস্তবায়নের আগেই মানুষের কাছে পৌঁছে যায়।"
+          },
+          {
+            "en": "Who was he? At-Tabari, on this verse, addresses him by name inside his paraphrase: after a little, O Salih, those of your people who deny you will become regretful. Who this generation was is taken up where the passage introduces them, at 23:32, and is not reopened here. Ibn Kathir, in the abridged English, describes the plea of 23:39 plainly: the messenger prayed against his people and asked his Lord to help him against them. His Lord, he continues, answered his prayer, and he quotes this verse as the answer.",
+            "bn": "তিনি কে ছিলেন? তাবারী এই আয়াতের ব্যাখ্যায় নিজের ভাষ্যের ভেতরেই তাঁকে নাম ধরে সম্বোধন করেন: হে সালিহ, অল্প কিছুকাল পরেই তোমার জাতির যারা তোমাকে মিথ্যাবাদী বলছে, তারা অনুতপ্ত হবে। এই প্রজন্ম আসলে কারা ছিল, সে আলোচনা আছে যেখানে অংশটি তাদের পরিচয় দিয়েছে, ২৩:৩২ আয়াতে। এখানে তা আর নতুন করে তোলা হচ্ছে না। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ২৩:৩৯ আয়াতের ফরিয়াদকে সোজা ভাষায় বর্ণনা করে: রাসূল তাঁর জাতির বিরুদ্ধে দোয়া করলেন, তাদের মোকাবিলায় রবের সাহায্য চাইলেন। এরপর তিনি বলেন, তাঁর রব সে দোয়া কবুল করলেন, আর জবাব হিসেবে উদ্ধৃত করেন এই আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Small a Little Is",
+          "bn": "অল্প মানে কতটুকু"
+        },
+        "p": [
+          {
+            "en": "'Amma qalilin: after a little. Two commentators take the phrase apart, and they agree. Al-Qurtubi says it means 'an qalilin, and that the ma in it is za'idah mu'akkidah, an addition that strengthens. Al-Baghawi says the same in his own term: the meaning is 'an qalilin, and the ma is a silah, a connective. Neither reads the ma as bringing a new meaning into the phrase. In both readings it adds weight to the meaning already there, so that the little is underlined.",
+            "bn": "আম্মা কালীলিন: অল্প কিছুকাল পরে। দুজন তাফসীরকার শব্দবন্ধটি খুলে দেখান, আর দুজনের কথা মিলে যায়। কুরতুবী বলেন, এর অর্থ আন কালীলিন, আর এখানে 'মা' হলো যায়েদা মুআক্কিদা, অর্থাৎ বাড়তি শব্দ, যা জোর বাড়ায়। বাগাভী নিজের পরিভাষায় একই কথা বলেন: অর্থ আন কালীলিন, আর 'মা' এখানে সিলা, সংযোগের শব্দ। দুজনের কেউই 'মা'-কে নতুন কোনো অর্থের বাহক মনে করেন না। দুই ব্যাখ্যাতেই তা আগের অর্থটাকেই ভারী করে। ফলে 'অল্প' কথাটার নিচে যেন দাগ টেনে দেওয়া হয়।"
+          },
+          {
+            "en": "Al-Muyassar turns the phrase into time: after a near time, these deniers will become regretful. At-Tabari keeps the Qur'an's own words, 'an qalilin, and does not measure them. Nor does the Qur'an. The next verse, 23:41, opens with fa, so, and moves straight to the seizing. The little is left without a number, and that is part of its weight. A messenger who has been mocked is told that the wait will be short, without being told its length, and the reply is spoken to him, not to them.",
+            "bn": "মুয়াসসার শব্দবন্ধটিকে সময়ের ভাষায় বলেন: অল্প দিনের মধ্যেই এই মিথ্যাবাদীরা অনুতপ্ত হবে। তাবারী কুরআনের নিজের শব্দ, আন কালীলিন, রেখে দেন, কোনো মাপ বলেন না। কুরআনও বলে না। পরের আয়াত, ২৩:৪১, শুরু হয় 'ফা' দিয়ে, অর্থাৎ অতঃপর, আর সরাসরি চলে যায় পাকড়াও হওয়ার কথায়। 'অল্প'-এর গায়ে কোনো সংখ্যা বসানো হয়নি। এর ভারের একটা অংশ সেখানেই। উপহাসের শিকার রাসূলকে জানানো হলো অপেক্ষা দীর্ঘ হবে না, কিন্তু কতদিন, তা বলা হলো না। আর জবাবটা বলা হলো তাঁকে, তাদেরকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Oath Before the Verb",
+          "bn": "ক্রিয়ার আগে কসমের লাম"
+        },
+        "p": [
+          {
+            "en": "La-yusbihunna: they will surely become. Al-Qurtubi identifies the lam at its head as lam al-qasam, the lam of an oath, and spells out what it carries: wa-llahi la-yusbihunna, by Allah, they will become. The verb then closes with a doubled nun, which in Arabic marks emphasis. So the reply to a mocked messenger is not framed as a forecast that might or might not come true. It comes as an oath, with the outcome stated as though it were already fixed, and the little wait is the only thing left open.",
+            "bn": "লাইউসবিহুন্না: তারা অবশ্যই হয়ে যাবে। কুরতুবী শুরুর লামটিকে চিহ্নিত করেন লামুল কাসাম হিসেবে, অর্থাৎ কসমের লাম। এটি কী বহন করে, তাও তিনি খুলে বলেন: ওয়াল্লাহি লাইউসবিহুন্না, আল্লাহর কসম, তারা হয়ে যাবে। ক্রিয়াটির শেষে আছে দ্বিত্ব নূন, যা আরবিতে জোর বোঝায়। তাই উপহাসের শিকার রাসূলকে দেওয়া জবাব এমন কোনো ভবিষ্যদ্বাণী নয়, যা ফলতেও পারে, না-ও ফলতে পারে। জবাব এসেছে কসমের আকারে। পরিণতির কথা বলা হয়েছে এমনভাবে, যেন তা আগেই স্থির হয়ে আছে। খোলা আছে শুধু ওই অল্প অপেক্ষাটুকু।"
+          },
+          {
+            "en": "Al-Baghawi glosses the verb itself: la-yusbihunna means la-yasirunna, they will surely become. The verb shares its root with subh, morning, and could be heard as they will wake up regretful, but al-Baghawi reads it as a verb of becoming, a change of state whatever the hour. The same verb carries that plain sense in 46:25, which Ibn Kathir quotes in this passage: fa-asbahu la yura illa masakinuhum, so they became such that nothing could be seen except their dwellings.",
+            "bn": "বাগাভী ক্রিয়াটির অর্থ বলে দেন: লাইউসবিহুন্না মানে লাইয়াসীরুন্না, তারা অবশ্যই হয়ে যাবে। ক্রিয়াটির ধাতু আর সুবহ, অর্থাৎ ভোর, একই। তাই একে শোনা যেত এভাবেও: তারা অনুতাপ নিয়ে ভোরে জেগে উঠবে। কিন্তু বাগাভী একে পড়েন 'হয়ে যাওয়া' অর্থের ক্রিয়া হিসেবে, অবস্থার বদল, সময় যা-ই হোক। একই ক্রিয়া এই সাদামাটা অর্থে এসেছে ৪৬:২৫ আয়াতে, যা ইবন কাসীর এই অংশের আলোচনায় উদ্ধৃত করেন: ফাআসবাহু লা ইউরা ইল্লা মাসাকিনুহুম, ফলে তারা এমন হয়ে গেল যে তাদের ঘরবাড়ি ছাড়া আর কিছুই দেখা যাচ্ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sorry for What, Exactly",
+          "bn": "আফসোস ঠিক কিসের জন্য"
+        },
+        "p": [
+          {
+            "en": "Nadimin: regretful. The commentators agree on what the regret will be about, and none of them ties it to lost homes or goods. Ibn Kathir, in the Arabic, says: for opposing you, and for their stubbornness over what you brought them. At-Tabari says: regretful for their denial of you. Al-Qurtubi says: for their disbelief. Al-Baghawi joins them: for their disbelief and their denial. The object of the regret is the same each time. It is the answer they had given to the messenger.",
+            "bn": "নাদিমীন: অনুতপ্ত। আফসোসটা কী নিয়ে হবে, এ ব্যাপারে তাফসীরকারেরা একমত। তাঁদের কেউই একে হারানো ঘরবাড়ি বা সম্পদের সঙ্গে জোড়েন না। ইবন কাসীর আরবি তাফসীরে বলেন: তোমার বিরোধিতা করার জন্য, আর তুমি যা এনেছিলে তার ব্যাপারে তাদের জেদের জন্য। তাবারী বলেন: তোমাকে মিথ্যাবাদী বলার জন্য তারা অনুতপ্ত হবে। কুরতুবী বলেন: তাদের কুফরির জন্য। বাগাভী দুটো কথা একসঙ্গে বলেন: তাদের কুফরি আর মিথ্যা প্রতিপন্ন করার জন্য। প্রতিবার আফসোসের বিষয় একটাই। তা হলো রাসূলকে তারা যে জবাব দিয়েছিল।"
+          },
+          {
+            "en": "That agreement shapes the verse. The chiefs had called their messenger only a man who invented a lie about Allah (23:38), and had insisted there was nothing beyond this life (23:37). The regret promised is regret for exactly that verdict. It is the moment when the people who said he lied know that he did not. Nothing else in the reply is described, neither how it will come nor what will be left. The verse speaks only of what they will feel, and of what the feeling will be about.",
+            "bn": "এই ঐকমত্যই আয়াতটিকে আকার দেয়। সর্দারেরা তাদের রাসূলকে বলেছিল, সে তো আল্লাহর নামে মিথ্যা বানানো এক মানুষ মাত্র (২৩:৩৮)। জোর দিয়ে বলেছিল, এই জীবনের পরে আর কিছু নেই (২৩:৩৭)। যে আফসোসের ওয়াদা দেওয়া হলো, তা ঠিক ওই রায়ের জন্যই। এ সেই মুহূর্ত, যখন যারা তাঁকে মিথ্যাবাদী বলেছিল, তারা জেনে যায় তিনি মিথ্যা বলেননি। জবাবে আর কিছুরই বিবরণ নেই। কীভাবে আসবে, কী বাকি থাকবে, কিছুই না। আয়াত শুধু বলে তারা কী অনুভব করবে, আর সেই অনুভূতি কিসের জন্য।"
+          },
+          {
+            "en": "There is a mirror inside the exchange. The plea of 23:39 gave its reason in one word: bima kadhdhabun, because they have denied me. At-Tabari's paraphrase of the answer returns to that word: they will become regretful for their denial of you, 'ala takdhibihim iyyaka, and al-Baghawi names the denial too. The cause the messenger brought before his Lord is the very thing his deniers will wish undone. He asked for help against a denial, and was told that the denial itself would become their regret.",
+            "bn": "এই কথোপকথনের ভেতরে একটা প্রতিচ্ছবি আছে। ২৩:৩৯ আয়াতের ফরিয়াদ কারণ বলেছিল এক শব্দে: বিমা কাযযাবূন, কারণ তারা আমাকে মিথ্যাবাদী বলেছে। জবাবের ব্যাখ্যায় তাবারী ফিরে যান ঠিক ওই শব্দেই: আলা তাকযীবিহিম ইয়্যাকা, তোমাকে মিথ্যাবাদী বলার জন্য তারা অনুতপ্ত হবে। বাগাভীও মিথ্যা প্রতিপন্ন করার কথা আলাদা করে বলেন। রাসূল যে কারণ নিয়ে রবের দরবারে গিয়েছিলেন, ঠিক সেটাই তাঁর অস্বীকারকারীরা একদিন ফিরিয়ে নিতে চাইবে। তিনি সাহায্য চেয়েছিলেন এক অস্বীকারের মোকাবিলায়। জবাবে জানলেন, ওই অস্বীকারই তাদের আফসোস হয়ে দাঁড়াবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remorse That Comes Too Late",
+          "bn": "সময় ফুরোনোর পরের অনুতাপ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari adds the one note of timing that turns the reply from a threat into a lesson: that will be when Our fitnah, Our trial, comes down on them, and then regret will not benefit them. The regret is real, but it arrives together with the consequence, not before it. It cannot be put to use. It cannot reverse a decision, or send them back to the messenger they had refused. It is knowledge that comes after the door has closed, and that is why the verse is heavy rather than triumphant.",
+            "bn": "তাবারী সময়ের একটা ইঙ্গিত যোগ করেন, আর তাতেই জবাবটা হুমকি থেকে শিক্ষা হয়ে যায়: তা হবে যখন আমার ফিতনা, অর্থাৎ পরীক্ষা, তাদের উপর নেমে আসবে, আর তখন অনুতাপ তাদের কোনো কাজে আসবে না। আফসোসটা সত্যি, কিন্তু আসে পরিণতির সঙ্গে, তার আগে নয়। তাকে কোনো কাজে লাগানো যায় না। কোনো সিদ্ধান্ত উল্টানো যায় না, যে রাসূলকে ফিরিয়ে দেওয়া হয়েছিল তাঁর কাছে ফেরাও যায় না। দরজা বন্ধ হওয়ার পরে আসা জ্ঞান এটা। আয়াতটি তাই বিজয়ের সুরে নয়, ভারী সুরে বাজে।"
+          },
+          {
+            "en": "The Qur'an speaks of such regret elsewhere, and the shape holds. Of the son of Adam who killed his brother it uses this very pairing: and he became of the regretful (5:31), after the deed, when nothing could undo it. Of those who wronged it says, they will confide regret when they see the punishment (10:54). Later in this same surah, a man facing death asks, My Lord, send me back, that I might do righteousness (23:99 and 23:100), and is told no. Each time, the regret comes after its moment.",
+            "bn": "কুরআনের অন্য জায়গাতেও এমন আফসোসের কথা আছে, আর প্রতিবার ছবিটা একই। আদমের যে সন্তান নিজের ভাইকে হত্যা করেছিল, তার বেলায় এসেছে ঠিক এই ক্রিয়া আর এই শব্দের জোড়া: সে অনুতপ্তদের দলভুক্ত হলো (৫:৩১)। কাজটা হয়ে যাওয়ার পরে, যখন তা আর ফেরানো যায় না। যারা জুলুম করেছিল, তাদের সম্পর্কে বলা হয়েছে: শাস্তি দেখে তারা মনে মনে অনুতাপ লুকাবে (১০:৫৪)। এই সূরাতেই সামনে মৃত্যুর মুখে দাঁড়ানো এক ব্যক্তি বলে: হে আমার রব, আমাকে ফেরত পাঠাও, যাতে আমি নেক আমল করতে পারি (২৩:৯৯ ও ২৩:১০০)। তাকে বলা হয়, কখনো না। প্রতিবারই আফসোস আসে তার সময় পার হয়ে যাওয়ার পরে।"
+          },
+          {
+            "en": "Against these stands a verse that turns the same pair of words into advice. Believers are told to verify a report brought by a disobedient person, lest they harm a people out of ignorance and become, over what they have done, regretful (49:6). There the regret is named in advance, so that it never has to be felt. The difference is not in the feeling but in its timing. Regret foreseen can still steer a choice; the regret promised in this verse comes after every choice has been made.",
+            "bn": "এর বিপরীতে আছে এমন এক আয়াত, যেখানে একই শব্দজোড়া উপদেশ হয়ে এসেছে। মুমিনদের বলা হয়েছে, কোনো ফাসিক খবর আনলে যাচাই করে নাও, নইলে না জেনে কোনো সম্প্রদায়ের ক্ষতি করে বসবে, তারপর নিজেদের কাজের জন্য অনুতপ্ত হবে (৪৯:৬)। সেখানে আফসোসের কথা আগেভাগে বলে দেওয়া হয়েছে, যাতে তা কখনো অনুভব করতে না হয়। পার্থক্য অনুভূতিতে নয়, তার সময়ে। আগে থেকে দেখা আফসোস এখনো সিদ্ধান্ত ঘোরাতে পারে। আর এই আয়াতে যে আফসোসের ওয়াদা, তা আসে সব সিদ্ধান্ত নেওয়া হয়ে যাওয়ার পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to Him, Not to Us",
+          "bn": "কথাটা তাঁকে বলা, আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: a reply Allah gave to one messenger, about one people who had denied him, in a story the Qur'an has already closed. It licenses nothing against any living person or community. It is not a line for anyone to speak over people who reject what they say, nor a promise anyone may claim for their own quarrels. The reply was spoken to a messenger about the people who denied him, and its words are Allah's alone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা এর পাঠে আছে: একজন রাসূলকে দেওয়া আল্লাহর জবাব, এমন এক জাতি সম্পর্কে যারা তাঁকে মিথ্যাবাদী বলেছিল, এমন এক কাহিনিতে যা কুরআন আগেই শেষ করে দিয়েছে। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কেউ নিজের কথা না মানলে তাদের উপর এই বাক্য উচ্চারণ করার জিনিস এটা নয়। নিজের ঝগড়ায় দাবি করার মতো প্রতিশ্রুতিও নয়। জবাবটা বলা হয়েছিল এক রাসূলকে, তাঁকে যারা অস্বীকার করেছিল তাদের সম্পর্কে। এর প্রতিটি শব্দ কেবল আল্লাহর।"
+          },
+          {
+            "en": "Nor is there anything to gloat over in it. What the verse promises is regret, and regret that comes too late is a grief, not a victory for anyone watching. None of the commentaries fetched for this verse attaches a hadith to it, and this reading quotes none. The next verse, 23:41, records how the little ended, and has its own page here. This verse stops at the threshold, with the messenger told only that the wait would be short and that the outcome was sworn.",
+            "bn": "এতে উল্লাস করার মতোও কিছু নেই। আয়াত যার ওয়াদা দেয়, তা হলো আফসোস। আর দেরিতে আসা আফসোস দুঃখের জিনিস, দর্শকের কারও জন্য বিজয় নয়। এই আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, এই আলোচনাও কোনো হাদীস উদ্ধৃত করছে না। পরের আয়াত, ২৩:৪১, জানায় সেই 'অল্প' কীভাবে শেষ হলো, আর তার আলোচনা এখানে আলাদা পাতায় আছে। এই আয়াত থেমে যায় দোরগোড়ায়। রাসূলকে শুধু জানানো হয়, অপেক্ষা দীর্ঘ হবে না, আর পরিণতির কথা কসম খেয়ে বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Little I Am Given",
+          "bn": "আমার হাতে যে অল্প সময়"
+        },
+        "p": [
+          {
+            "en": "So the verse turns to the person reading it. Every life runs on a little whose length nobody is told. The people in this story had a messenger from among themselves, a plain message and time to weigh it, and they spent the time calling him a liar. Their regret, when it came, was real and of no use to them. The question the verse leaves is not about them. It is whether my own regret, when it comes, will come while it can still do something.",
+            "bn": "তাই আয়াতটি ফিরে আসে পাঠকের দিকে। প্রতিটি জীবন চলে এমন এক 'অল্প'-এর উপর, যার দৈর্ঘ্য কাউকে বলা হয় না। এই কাহিনির লোকদের কাছে তাদেরই মধ্য থেকে রাসূল এসেছিলেন, স্পষ্ট বার্তা এসেছিল, ভেবে দেখার সময়ও ছিল। সেই সময় তারা খরচ করেছে তাঁকে মিথ্যাবাদী বলে। যখন আফসোস এল, তা সত্যিই এল, কিন্তু কোনো কাজে এল না। আয়াত যে প্রশ্ন রেখে যায়, তা তাদের নিয়ে নয়। প্রশ্নটা হলো, আমার নিজের আফসোস যখন আসবে, তখনো কি তা দিয়ে কিছু করার সুযোগ থাকবে?"
+          },
+          {
+            "en": "There is a regret that still has a future. It is the ache of having wronged someone, or of having refused something true, felt while the door is open: while the person can still be faced, the prayer still offered, the habit still left, and the whole of it turned into a return to Allah. That regret is worth having early. The verse shows the other kind, sworn and certain, arriving with the consequence. Between them lies the little I have been given, and it is not yet spent.",
+            "bn": "এক ধরনের আফসোস আছে, যার সামনে এখনো পথ খোলা। কারও উপর অন্যায় করেছি, বা কোনো সত্যকে ফিরিয়ে দিয়েছি, এই বেদনা যখন দরজা খোলা থাকতেই আসে। তখনো মানুষটার মুখোমুখি হওয়া যায়, নামাজটা পড়া যায়, অভ্যাসটা ছাড়া যায়, আর পুরো ব্যাপারটাকে আল্লাহর দিকে ফিরে আসায়, তওবায় বদলে দেওয়া যায়। এমন আফসোস যত আগে আসে, তত ভালো। আয়াত দেখায় অন্য ধরনটা, কসম খেয়ে বলা, নিশ্চিত, পরিণতির সঙ্গে আসা। দুটোর মাঝখানে আছে আমার হাতে দেওয়া সেই অল্প সময়। আর তা এখনো ফুরিয়ে যায়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "23:41": {
     "sections": [
       {

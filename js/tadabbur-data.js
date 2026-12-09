@@ -49131,6 +49131,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ease is Allah's gift and a test. Do not let comfort, or forgetting that you will meet Him, make you scorn a true reminder because its bearer is ordinary.",
     "lessonBn": "সচ্ছলতা আল্লাহর দান, আবার পরীক্ষাও। আরাম কিংবা তাঁর সঙ্গে সাক্ষাতের কথা ভুলে থাকা যেন আপনাকে এমন অবস্থায় না নেয় যে বাহক সাধারণ মানুষ বলে সত্য উপদেশকে তুচ্ছ করেন।"
+  },
+  "23:40": {
+    "reflectionEn": "A messenger has been called a liar by his own people, and he asks his Lord for help in five words. The answer comes back in five words of its own: after a little, they will surely become regretful. No date is given, only a little. The reply is sworn, so the outcome is settled, and what it promises is regret. That is the hard part. Not every regret is a mercy. The regret promised here arrives when it can no longer change anything. So the verse asks me about my own little while. What am I being warned about now, while turning back still helps? Or am I waiting to feel sorry when feeling sorry is all that is left?",
+    "reflectionBn": "নিজের জাতি এক রাসূলকে মিথ্যাবাদী বলেছে। তিনি পাঁচ শব্দে রবের কাছে সাহায্য চাইলেন। জবাবও এল পাঁচ শব্দে: অল্প কিছুকাল পরেই তারা অবশ্যই অনুতপ্ত হবে। দিন-তারিখের কোনো উল্লেখ নেই, আছে শুধু ওই 'অল্প'। জবাবটা কসমের ভাষায় বলা, তাই পরিণতি স্থির হয়ে আছে। আর যার ওয়াদা দেওয়া হলো, তা হলো আফসোস। কঠিন কথাটা এখানেই। সব আফসোস রহমত নয়। এখানে যে আফসোসের কথা, তা আসে তখন, যখন আর কিছুই বদলানো যায় না। তাই আয়াতটি আমাকে আমার নিজের 'অল্প সময়' নিয়ে প্রশ্ন করে। এখন, যখন ফিরে আসা এখনো কাজে লাগে, কোন বিষয়ে আমাকে সতর্ক করা হচ্ছে? নাকি আমি সেই সময়ের অপেক্ষায় আছি, যখন আফসোস ছাড়া হাতে আর কিছুই থাকবে না?",
+    "pointsEn": [
+      "Is there a warning I keep putting off simply because no date was attached to it?",
+      "If my own little while ended this week, what would I most regret, and what can I change about it today?",
+      "When I have been wronged or not believed, do I leave the outcome with God, or do I catch myself wishing regret on people?",
+      "Which regret do I already carry that could still become a turning back, if I acted on it now?",
+      "What do I treat as far away that may be much nearer than I think?"
+    ],
+    "pointsBn": [
+      "কোনো দিন-তারিখ বলা হয়নি বলেই কি কোনো সতর্কবাণী আমি বারবার পিছিয়ে রাখছি?",
+      "এ সপ্তাহেই যদি আমার নিজের 'অল্প সময়' ফুরিয়ে যায়, সবচেয়ে বেশি আফসোস হবে কোন জিনিসের জন্য? আজই তার কী বদলাতে পারি?",
+      "কেউ আমার উপর অন্যায় করলে বা আমার কথা বিশ্বাস না করলে আমি কি পরিণতি আল্লাহর হাতে ছেড়ে দিই, নাকি মনে মনে চাই তারা আফসোস করুক?",
+      "যে আফসোস আমি এখনই বয়ে বেড়াচ্ছি, তার কোনটা এখনো ফিরে আসার পথ হতে পারে, যদি আজই সে অনুযায়ী কাজ করি?",
+      "কোন জিনিসকে আমি অনেক দূরের ভাবি, অথচ তা হয়তো আমার ধারণার চেয়ে অনেক কাছে?"
+    ],
+    "lessonEn": "Regret that comes in time can still turn you back; regret that comes with the reckoning cannot. Heed the warning during your little while, and wish that end on no one.",
+    "lessonBn": "সময়মতো আসা আফসোস এখনো আপনাকে ফিরিয়ে আনতে পারে, কিন্তু হিসাবের সঙ্গে আসা আফসোস পারে না। নিজের অল্প সময়ের মধ্যেই সতর্কবাণীতে কান দিন, আর ওই পরিণতি কারও জন্য কামনা করবেন না।"
   }
 };
 
