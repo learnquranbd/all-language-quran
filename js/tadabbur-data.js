@@ -45517,6 +45517,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The verse lets you hear the Fire through the breathing of its people. Take the warning while breath is easy, seek refuge with Allah, and call no one wretched.",
     "lessonBn": "আয়াতটি জাহান্নামকে শোনায় তার বাসিন্দাদের নিঃশ্বাসের আওয়াজে। নিঃশ্বাস সহজ থাকতেই সতর্ক হোন, আল্লাহর কাছে আশ্রয় চান, আর কাউকে হতভাগা বলে দাগাবেন না।"
+  },
+  "11:96": {
+    "reflectionEn": "Madyan has just been sent away, and the next verse opens on another messenger: We sent Musa with Our signs and a clear authority. Nothing in those six words belongs to Musa himself. The sending is Allah's, and so are the signs. He did not come with an opinion to defend, but with proof plain enough for anyone who looked at it with an honest heart. The next verse names who received it, Pharaoh and his chiefs, and what they did: they followed Pharaoh's command instead. The proof did not fail them; they turned their backs on it. I am not short of signs either. The question is whether I look at what is plain with a sound heart, or with the answer I already prefer.",
+    "reflectionBn": "মাদইয়ানকে এইমাত্র দূরে সরিয়ে দেওয়া হলো। পরের আয়াতেই আরেক রাসূলের কথা: আমি মূসাকে পাঠিয়েছিলাম আমার নিদর্শন আর স্পষ্ট প্রমাণ দিয়ে। এই ছয়টি শব্দে মূসা (আঃ)-এর নিজের বলে কিছু নেই। পাঠানো আল্লাহর, নিদর্শনও তাঁর। তিনি নিজের কোনো মত রক্ষা করতে আসেননি। এনেছিলেন এমন প্রমাণ, যা খোলা মন নিয়ে তাকালে যে কারও চোখে পরিষ্কার। পরের আয়াত বলে দেয় প্রমাণটা কাদের কাছে গেল: ফিরআউন আর তার প্রধানদের কাছে। আর তারা কী করল, তাও বলে: তারা ফিরআউনের হুকুমই মেনে চলল। প্রমাণ তাদের ব্যর্থ করেনি, তারাই প্রমাণ থেকে মুখ ফিরিয়েছে। আমার কাছেও নিদর্শনের অভাব নেই। প্রশ্ন হলো, যা পরিষ্কার, তার দিকে আমি সুস্থ মন নিয়ে তাকাই, নাকি আগে থেকে পছন্দ করে রাখা উত্তর নিয়ে?",
+    "pointsEn": [
+      "Which truth have I already seen clearly enough, yet I still wait for one more proof before acting on it?",
+      "When I weigh an argument, do I look at it with a sound heart, or with the conclusion I already want?",
+      "In practice, whose word carries more weight with me: what has been made plain, or what the powerful around me prefer?",
+      "When I speak for what is right, do I lean on my own standing, or on what actually makes it clear?",
+      "Which signs in my own life this year have I treated as ordinary and walked past?"
+    ],
+    "pointsBn": [
+      "কোন সত্যটা আমি যথেষ্ট পরিষ্কারভাবে দেখে ফেলেছি, তবু সে অনুযায়ী চলার আগে আরও একটা প্রমাণের অপেক্ষায় বসে আছি?",
+      "কোনো যুক্তি যাচাই করার সময় আমি কি সুস্থ মন নিয়ে তাকাই, নাকি যে সিদ্ধান্ত আগে থেকেই চাই, সেটা মাথায় নিয়ে?",
+      "বাস্তবে কার কথার ওজন আমার কাছে বেশি: যা স্পষ্ট করে দেখানো হয়েছে তার, নাকি আশপাশের ক্ষমতাবানরা যা পছন্দ করে তার?",
+      "সঠিক কথার পক্ষে দাঁড়ালে আমি কি নিজের মর্যাদার উপর ভর দিই, নাকি যা কথাটাকে সত্যিই পরিষ্কার করে, তার উপর?",
+      "এ বছর আমার নিজের জীবনের কোন নিদর্শনগুলোকে আমি সাধারণ ব্যাপার ভেবে পাশ কাটিয়ে গেছি?"
+    ],
+    "lessonEn": "Allah sends proof plain enough for an honest heart. When the truth is clear, look at it honestly and follow it, not the command of whoever holds power around you.",
+    "lessonBn": "আল্লাহ এমন প্রমাণ পাঠান, যা সৎ মনের কাছে পরিষ্কার। সত্য স্পষ্ট হলে খোলা চোখে তা দেখুন এবং সেটাই মানুন, আশপাশের ক্ষমতাবান কারও হুকুম নয়।"
   }
 };
 

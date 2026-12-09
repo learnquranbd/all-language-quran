@@ -7099,6 +7099,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:96": {
+    "sections": [
+      {
+        "h": {
+          "en": "Madyan Closed, Musa Opened",
+          "bn": "মাদইয়ানের পর মূসা (আঃ)"
+        },
+        "p": [
+          {
+            "en": "11:95 closes the account of Madyan with a farewell: away with Madyan, as Thamud was taken away. The very next verse starts afresh, with a new messenger: wa-laqad arsalna Musa bi-ayatina wa-sultanin mubin, and We did certainly send Musa (AS) with Our signs and a clear authority. It is the opening line of the last account in the surah's run of prophets. That account takes four verses, 11:96 to 11:99, before 11:100 says that these are from the news of the towns.",
+            "bn": "১১:৯৫ আয়াতে মাদইয়ানের কাহিনি শেষ হয় বিদায়ের এক বাক্যে: ধ্বংস মাদইয়ানের জন্য, যেমন ধ্বংস হয়েছিল সামূদ। ঠিক পরের আয়াতেই নতুন করে শুরু, নতুন রাসূলের নাম নিয়ে: ওয়া লাকাদ আরসালনা মূসা বিআয়াতিনা ওয়া সুলতানিম মুবীন, আর আমি অবশ্যই মূসা (আঃ)-কে পাঠিয়েছিলাম আমার নিদর্শন আর স্পষ্ট প্রমাণ দিয়ে। নবীদের যে ধারাবাহিক কাহিনি এই সূরা শুনিয়ে এসেছে, তার শেষ কাহিনির প্রথম লাইন এটি। কাহিনিটা চারটি আয়াতের, ১১:৯৬ থেকে ১১:৯৯ পর্যন্ত। তারপর ১১:১০০ আয়াত জানিয়ে দেয়, এগুলো জনপদসমূহের খবর।"
+          },
+          {
+            "en": "The verse cannot stand alone. It names the messenger and what he carried, but not where he was sent. 11:97 completes the sentence: ila Fir'awna wa-mala'ihi, to Pharaoh and his chiefs; fa-ttaba'u amra Fir'awn, but they followed the command of Pharaoh; wa-ma amru Fir'awna bi-rashid, and the command of Pharaoh was not sound. Where that following led is told in 11:98 and 11:99, and this module reflects on it at 11:99. This article stays with the question the verse itself raises: what was Musa (AS) sent with?",
+            "bn": "আয়াতটি একা দাঁড়াতে পারে না। কে পাঠানো হলেন আর কী নিয়ে, তা বলে, কিন্তু কার কাছে, তা বলে না। বাক্যটা পূর্ণ হয় ১১:৯৭ আয়াতে: ইলা ফিরআউনা ওয়া মালাইহী, ফিরআউন আর তার প্রধানদের কাছে। ফাত্তাবাউ আমরা ফিরআউন, কিন্তু তারা ফিরআউনের হুকুমই মানল। ওয়া মা আমরু ফিরআউনা বিরাশীদ, আর ফিরআউনের হুকুম সঠিক ছিল না। এই অনুসরণ তাদের কোথায় নিয়ে গেল, তা বলা আছে ১১:৯৮ ও ১১:৯৯ আয়াতে, আর এই মডিউলে ১১:৯৯ আয়াতের আলোচনায় তা নিয়ে ভাবা হয়েছে। এই লেখা থাকবে আয়াতের নিজের প্রশ্নটা নিয়ে: মূসা (আঃ)-কে কী দিয়ে পাঠানো হয়েছিল?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Six Words, Two Things Carried",
+          "bn": "ছয় শব্দে দুটি সম্বল"
+        },
+        "p": [
+          {
+            "en": "In the Arabic the verse runs six words. It opens with wa-laqad, the emphatic start that the translation renders did certainly. Then comes the verb arsalna, We sent, with Allah as the sender and Musa (AS) as the one sent. Then come the two things he was sent with, joined by wa, and. The first is ayatina, Our signs, a plural tied to Allah by the pronoun. The second is sultanin mubin, an authority that is clear: singular, without the definite article, and given a description of its own.",
+            "bn": "আরবিতে আয়াতটি ছয়টি শব্দের। শুরু ওয়া লাকাদ দিয়ে, জোর দিয়ে বলার সূচনা, অনুবাদে যা এসেছে 'অবশ্যই' হয়ে। তারপর ক্রিয়া আরসালনা, আমি পাঠিয়েছি। যিনি পাঠান তিনি আল্লাহ, আর যাঁকে পাঠানো হলো তিনি মূসা (আঃ)। এরপর ওয়া, অর্থাৎ 'আর' দিয়ে জোড়া দুটি জিনিস, যা দিয়ে তাঁকে পাঠানো হয়েছিল। প্রথমটি আয়াতিনা, আমার নিদর্শনসমূহ। শব্দটি বহুবচন, সর্বনাম দিয়ে আল্লাহর সঙ্গে যুক্ত। দ্বিতীয়টি সুলতানিম মুবীন, স্পষ্ট প্রমাণ। এটি একবচন, নির্দিষ্টবাচক আল ছাড়া, আর এর সঙ্গে আছে আলাদা একটি বিশেষণ।"
+          },
+          {
+            "en": "Notice what the wording leaves out. No word in it speaks of Musa's own eloquence or effort. The signs are called Ours, and the sending is Ours. Five verses earlier, in 11:91, Shu'ayb's people had weighed their messenger by his standing and his clan: we see you weak among us, and were it not for your family we would have stoned you. The verse about Musa (AS) weighs a messenger by something else, by what Allah sent with him. That contrast is this article's reading; no commentary consulted here draws it.",
+            "bn": "শব্দগুলো কী বাদ রেখেছে, সেটাও লক্ষ করার মতো। মূসা (আঃ)-এর নিজের বাগ্মিতা বা চেষ্টার কথা এখানে একটিও নেই। নিদর্শন 'আমার', পাঠানোও 'আমার'। পাঁচ আয়াত আগে, ১১:৯১ আয়াতে, শুআইব (আঃ)-এর কওম তাদের রাসূলকে মেপেছিল তাঁর সামাজিক অবস্থান আর গোত্র দিয়ে: আমরা তোমাকে আমাদের মধ্যে দুর্বল দেখি, তোমার স্বজনেরা না থাকলে তোমাকে পাথর মেরে শেষ করতাম। মূসা (আঃ)-এর আয়াত রাসূলকে মাপে অন্য মাপকাঠিতে: আল্লাহ তাঁকে কী দিয়ে পাঠিয়েছেন। এই তুলনাটা এই লেখার নিজের পাঠ। এখানে দেখা কোনো তাফসীর এটা টানেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Torah, Wonders, or Proofs",
+          "bn": "তাওরাত, মুজিযা, নাকি দলিল"
+        },
+        "p": [
+          {
+            "en": "What were Our signs? Al-Qurtubi answers first: bi-ayatina, ay bi-t-Tawrat, that is, with the Torah. Then he records a second view under qila, it is said: with the miracles. As-Sa'di takes the second line and gives it content. The signs, he says, point to the truthfulness of what Musa (AS) brought, ka-l-'asa wa-l-yad, like the staff and the hand and the like, signs that Allah caused to happen at his hands. In his wording the sign is seen in Musa's hand, but it is Allah who makes it happen.",
+            "bn": "'আমার নিদর্শন' মানে কী? কুরতুবী প্রথমে বলেন: বিআয়াতিনা, অর্থাৎ তাওরাত দিয়ে। তারপর 'কীলা', বলা হয়, শব্দে দ্বিতীয় একটি মত আনেন: মুজিযাসমূহ দিয়ে। সা'দী এই দ্বিতীয় পথ ধরে তাতে বিষয়বস্তু যোগ করেন। তাঁর ভাষায়, এই নিদর্শনগুলো মূসা (আঃ) যা এনেছিলেন তার সত্যতার প্রমাণ বহন করে, যেমন লাঠি, হাত এবং এ ধরনের আরও কিছু। আল্লাহ এগুলো ঘটিয়েছিলেন মূসা (আঃ)-এর হাতে। সা'দীর কথায় নিদর্শন দেখা যায় মূসা (আঃ)-এর হাতে, কিন্তু ঘটান আল্লাহ।"
+          },
+          {
+            "en": "At-Tabari reads the word by its purpose: bi-adillatina 'ala tawhidina, with Our proofs of Our oneness. Al-Muyassar repeats the same words. Here the signs are named not by what they were but by what they point to, and what they point to is that Allah is One. Ibn Kathir's Arabic on the verse is a single sentence: Allah tells of sending Musa bi-ayatihi wa-dalalatihi al-bahira, with His signs and His dazzling indications. His abridged English, on 11:96 to 11:99 together, has His signs and clear proofs, sent to Pharaoh, the king of the Coptic people, and his chiefs.",
+            "bn": "তাবারী শব্দটি পড়েন তার উদ্দেশ্য দিয়ে: বিআদিল্লাতিনা আলা তাওহীদিনা, আমার একত্বের পক্ষে আমার দলিলগুলো দিয়ে। মুয়াসসার হুবহু একই কথা বলে। এখানে নিদর্শনের পরিচয় সেগুলো কী ছিল তা দিয়ে নয়, সেগুলো কীসের দিকে ইশারা করে তা দিয়ে। আর ইশারাটা এই যে আল্লাহ এক। আয়াতটির উপর ইবন কাসীরের আরবি মন্তব্য মাত্র একটি বাক্য: আল্লাহ জানাচ্ছেন, তিনি মূসাকে পাঠিয়েছেন তাঁর নিদর্শন আর চোখ ধাঁধানো প্রমাণাদি দিয়ে। ১১:৯৬ থেকে ১১:৯৯ একসঙ্গে ধরে তাঁর সংক্ষিপ্ত ইংরেজি তাফসীরে আছে: তাঁর নিদর্শন ও স্পষ্ট প্রমাণ, যা পাঠানো হয়েছিল কিবতিদের রাজা ফিরআউন আর তার প্রধানদের কাছে।"
+          },
+          {
+            "en": "So three answers sit side by side. The signs are a book, the Torah; or the wonders shown at Musa's hands, the staff and the hand; or proofs whose work is to establish that Allah is One. Al-Qurtubi gives the Torah first and records the miracles as another view, without arguing between them. At-Tabari does not raise the Torah at all, and as-Sa'di does not raise it either. None of them refutes the others, and this article leaves the three readings as they stand.",
+            "bn": "তাহলে তিনটি উত্তর পাশাপাশি দাঁড়াল। নিদর্শন মানে একটি কিতাব, তাওরাত। অথবা মূসা (আঃ)-এর হাতে দেখানো অলৌকিক ঘটনা, লাঠি আর হাত। অথবা এমন দলিল, যার কাজ আল্লাহর একত্ব প্রতিষ্ঠা করা। কুরতুবী আগে তাওরাতের কথা বলেন, মুজিযার মতটা আনেন আরেকটি মত হিসেবে, দুটোর মধ্যে কোনো তর্ক না তুলে। তাবারী তাওরাতের প্রসঙ্গই তোলেন না, সা'দীও না। কেউ কারও মত খণ্ডন করেননি। এই লেখাও তিনটি পাঠ যেমন আছে তেমনই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proof Plain as Sunlight",
+          "bn": "সূর্যের মতো স্পষ্ট দলিল"
+        },
+        "p": [
+          {
+            "en": "Then the second gift, sultanin mubin. Al-Baghawi's whole comment on it is two words: hujja bayyina, a clear proof. Al-Qurtubi uses the same two words and then names the thing: ya'ni al-'asa, meaning the staff. For the word sultan itself, its sense and its derivation, he sends the reader back to what he wrote in Al 'Imran and declines to repeat it, since he has already explained it. This article does not supply that discussion from elsewhere.",
+            "bn": "এবার দ্বিতীয় জিনিস, সুলতানিম মুবীন। এ নিয়ে বাগাভীর পুরো মন্তব্য দুই শব্দের: হুজ্জাতুন বাইয়িনা, স্পষ্ট দলিল। কুরতুবীও একই দুই শব্দ ব্যবহার করেন, তারপর জিনিসটার নাম বলে দেন: অর্থাৎ লাঠি। আর সুলতান শব্দটির অর্থ ও উৎপত্তির জন্য তিনি পাঠককে ফেরত পাঠান সূরা আলে ইমরানে তাঁর আগের আলোচনায়। সেখানে বলা হয়ে গেছে বলে এখানে আর পুনরাবৃত্তি করেন না। সেই আলোচনা এই লেখা অন্য কোথাও থেকে এনে জুড়ে দিচ্ছে না।"
+          },
+          {
+            "en": "As-Sa'di gives the clarity an image: hujja zahira bayyina, zaharat zuhur ash-shams, a manifest, clear proof that showed itself as the sun shows itself. He names no object for it, as al-Qurtubi did; what he describes is how plainly it appears. One can take the image a step further, as a reflection and not as his claim. The sun needs no argument to be seen. It needs only an eye that is open and a face that is not turned away from it.",
+            "bn": "সা'দী এই স্পষ্টতাকে একটা ছবি দেন: হুজ্জাতুন যাহিরাতুন বাইয়িনা, যাহারাত যুহূরাশ শামস। অর্থাৎ প্রকাশ্য, স্পষ্ট দলিল, যা প্রকাশ পেয়েছিল সূর্যের প্রকাশ পাওয়ার মতো। কুরতুবীর মতো তিনি এর কোনো নির্দিষ্ট বস্তুর নাম বলেন না। তিনি বর্ণনা করেন, দলিলটা কতটা খোলাখুলি দেখা দেয়। ছবিটাকে আরেকটু এগিয়ে নেওয়া যায়, তবে সেটা আমাদের ভাবনা, তাঁর দাবি নয়। সূর্যকে দেখতে কোনো যুক্তি লাগে না। লাগে শুধু খোলা চোখ, আর এমন মুখ, যা তার দিক থেকে ফেরানো নয়।"
+          },
+          {
+            "en": "At-Tabari gives the longest account, and al-Muyassar follows it closely. The sultan is a hujja, a proof, that makes plain li-man 'ayanaha wa-ta'ammalaha bi-qalbin sahih, to whoever saw it with his own eyes and reflected on it with a sound heart, that it points to Allah's oneness and to the lie of everyone who claimed lordship besides Him. At-Tabari adds a third thing it shows: the falsity of the claim of anyone who set up another beside Allah in divinity. Al-Muyassar stops after the second.",
+            "bn": "সবচেয়ে বিস্তারিত ব্যাখ্যা তাবারীর, আর মুয়াসসার তাঁকে কাছ থেকে অনুসরণ করে। তাঁদের ভাষায় সুলতান এমন এক হুজ্জাত বা দলিল, যা নিজের চোখে দেখেছে আর সুস্থ অন্তর নিয়ে ভেবেছে এমন যে কারও কাছে পরিষ্কার করে দেয় যে এটি আল্লাহর একত্বের দিকে ইশারা করে। সঙ্গে এটাও পরিষ্কার করে যে তাঁকে বাদ দিয়ে যে-ই রব হওয়ার দাবি করেছে, সে মিথ্যাবাদী। তাবারী তৃতীয় আরেকটি বিষয় যোগ করেন: আল্লাহর সঙ্গে উপাস্য হওয়ায় অন্য কাউকে যে শরিক করে, তার কথাও বাতিল। মুয়াসসার দ্বিতীয়টিতে এসে থেমে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Gifts, or One Described",
+          "bn": "দুটি জিনিস, নাকি একটির বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Are the signs and the authority two things, or the same thing named twice? The verse joins them with wa, and, and the commentators read that join differently. Al-Qurtubi gives each word its own referent: the Torah, or the miracles, for the first, and the staff for the second, a single sign singled out by name. As-Sa'di places the staff under the first word, beside the hand, and gives the second no object of its own. For him it is a proof described by how plainly it shows.",
+            "bn": "নিদর্শন আর স্পষ্ট প্রমাণ কি দুটি আলাদা জিনিস, নাকি একই জিনিসের দুই নাম? আয়াত দুটিকে জুড়েছে ওয়া, অর্থাৎ 'আর' দিয়ে। এই জোড়াকে তাফসীরকারেরা পড়েছেন ভিন্ন ভিন্নভাবে। কুরতুবী প্রতিটি শব্দকে আলাদা বস্তু দিয়েছেন। প্রথমটি তাওরাত, অথবা মুজিযাসমূহ। দ্বিতীয়টি লাঠি, নাম ধরে আলাদা করে বলা একটি নিদর্শন। সা'দী লাঠিকে রাখেন প্রথম শব্দের অধীনে, হাতের পাশে। দ্বিতীয় শব্দটির জন্য তিনি আলাদা কোনো বস্তু দেন না। তাঁর কাছে এটি এমন দলিল, যার পরিচয় সে কত খোলাখুলি দেখা দেয় তা দিয়ে।"
+          },
+          {
+            "en": "At-Tabari and al-Muyassar gloss the first as proofs, adilla, and the second as a proof, hujja, and spend nearly all their words on what the second does in the person who looks at it. Ibn Kathir's single Arabic line pairs His signs with His dazzling indications. Whether the sultan is a further gift, or the signs themselves seen from the side of their force, is where these readings part. None of them argues against the others, and this article does not settle the matter for them.",
+            "bn": "তাবারী ও মুয়াসসার প্রথমটির ব্যাখ্যা করেন দলিলসমূহ, আদিল্লা দিয়ে, আর দ্বিতীয়টির হুজ্জাত দিয়ে। তাঁদের প্রায় সব কথা খরচ হয় দ্বিতীয়টি নিয়ে: যে তার দিকে তাকায়, তার ভেতরে সে কী কাজ করে। ইবন কাসীরের একমাত্র আরবি বাক্যে নিদর্শনের পাশে আছে চোখ ধাঁধানো প্রমাণাদি। সুলতান কি বাড়তি আরেকটি দান, নাকি নিদর্শনগুলোকেই তাদের শক্তির দিক থেকে দেখা? এখানেই পাঠগুলো আলাদা হয়ে যায়। কেউ কারও বিরুদ্ধে যুক্তি দেননি। এই লেখাও তাঁদের হয়ে বিষয়টার মীমাংসা করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Pairing Returns",
+          "bn": "একই জোড়া আবার যেখানে"
+        },
+        "p": [
+          {
+            "en": "The Qur'an uses this pairing for Musa (AS) in other places. 40:23 has the same six words, letter for letter: wa-laqad arsalna Musa bi-ayatina wa-sultanin mubin. 23:45 has it with his brother: then We sent Musa and his brother Harun (AS) with Our signs and a clear authority. 43:46 keeps the signs and drops the authority. 51:38 keeps the authority, bi-sultanin mubin, and drops the signs. And after the staff in 28:31 and the shining hand in 28:32, the two are called burhanan, two proofs from your Lord to Pharaoh and his chiefs.",
+            "bn": "মূসা (আঃ)-এর বেলায় কুরআন এই জোড়া আরও কয়েক জায়গায় ব্যবহার করেছে। ৪০:২৩ আয়াতে হুবহু একই ছয়টি শব্দ, অক্ষরে অক্ষরে: ওয়া লাকাদ আরসালনা মূসা বিআয়াতিনা ওয়া সুলতানিম মুবীন। ২৩:৪৫ আয়াতে একই কথা, সঙ্গে তাঁর ভাই: অতঃপর আমি মূসা ও তাঁর ভাই হারূন (আঃ)-কে পাঠালাম আমার নিদর্শন আর স্পষ্ট প্রমাণ দিয়ে। ৪৩:৪৬ আয়াতে নিদর্শন আছে, প্রমাণের কথা নেই। ৫১:৩৮ আয়াতে আছে শুধু প্রমাণ, বিসুলতানিম মুবীন, নিদর্শনের কথা নেই। আর ২৮:৩১ আয়াতে লাঠি ও ২৮:৩২ আয়াতে উজ্জ্বল হাতের পর দুটিকে বলা হয়েছে বুরহানান: ফিরআউন ও তার প্রধানদের কাছে তোমার রবের পক্ষ থেকে দুটি প্রমাণ।"
+          },
+          {
+            "en": "What each passage says next is worth setting side by side. After 40:23, in 40:24, Pharaoh, Haman and Qarun answer: a magician, a liar. After 23:45, in 23:46, Pharaoh and his chiefs grew arrogant and were a haughty people. After 51:38, in 51:39, Pharaoh turned away with his supporters and said: a magician or a madman. After our verse, in 11:97, the chiefs followed the command of Pharaoh. The sending is the same each time. Each passage names a different face of the refusal: a label, pride, turning away, obedience to a ruler.",
+            "bn": "প্রতিটি অংশের ঠিক পরের আয়াতে কী আছে, তা পাশাপাশি রাখলে কিছু চোখে পড়ে। ৪০:২৩ আয়াতের পর ৪০:২৪ আয়াতে ফিরআউন, হামান আর কারূনের জবাব: জাদুকর, মিথ্যাবাদী। ২৩:৪৫ আয়াতের পর ২৩:৪৬ আয়াতে ফিরআউন ও তার প্রধানেরা অহংকার করল, তারা ছিল উদ্ধত এক জাতি। ৫১:৩৮ আয়াতের পর ৫১:৩৯ আয়াতে ফিরআউন দলবল নিয়ে মুখ ফিরিয়ে বলল: জাদুকর, নয়তো পাগল। আর আমাদের আয়াতের পর ১১:৯৭ আয়াতে প্রধানেরা ফিরআউনের হুকুম মেনে চলল। পাঠানো প্রতিবার একই। প্রত্যাখ্যানের চেহারা প্রতিবার আলাদা: কোথাও তকমা লাগানো, কোথাও অহংকার, কোথাও মুখ ফেরানো, কোথাও শাসকের হুকুম মানা।"
+          },
+          {
+            "en": "This comparison is the article's own; none of the commentaries consulted on 11:96 draws it. It shows something the single verse cannot show alone. A clear proof can be answered in many ways without ever being answered at all. Calling the messenger a magician is a reply to the man, not to the sign. Surah Hud, which has spent its stories on peoples who heard and refused, gives Pharaoh's chiefs the plainest of these refusals here: they did not argue, they simply followed.",
+            "bn": "এই তুলনা এই লেখার নিজের। ১১:৯৬ আয়াতের উপর দেখা কোনো তাফসীর এটি টানেনি। তবে এতে এমন কিছু ধরা পড়ে, যা একটি আয়াত একা দেখাতে পারে না। স্পষ্ট প্রমাণের জবাব নানাভাবে দেওয়া যায়, অথচ আসল জবাবটা কখনো দেওয়াই হয় না। রাসূলকে জাদুকর বলা মানুষটার জবাব, নিদর্শনের জবাব নয়। সূরা হূদ তার কাহিনিগুলো খরচ করেছে এমন সব জাতির কথায়, যারা শুনেছে আর ফিরিয়ে দিয়েছে। এখানে ফিরআউনের প্রধানদের জন্য সে বেছে নিয়েছে সবচেয়ে সাদামাটা প্রত্যাখ্যান: তারা তর্কও করেনি, শুধু পিছু নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Excuse Taken Away",
+          "bn": "সব অজুহাত সরিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens his comment with the thread that ties this verse to everything before it. Allah, he says, made prophet follow prophet li-iqamat al-hujja wa-izahat kull 'illa, to establish the proof and to remove every excuse. In Surah Hud the line has run from Nuh through Hud, Salih, Ibrahim and Lut to Shu'ayb (AS), and the verse adds Musa (AS) to it. Read this way, the clear authority is not a display. It is the closing of a door through which a people might have said: no one ever showed us.",
+            "bn": "কুরতুবী তাঁর মন্তব্য শুরু করেন এমন এক সূত্র দিয়ে, যা আয়াতটিকে আগের সবকিছুর সঙ্গে বেঁধে দেয়। তিনি বলেন, আল্লাহ নবীর পর নবী পাঠিয়েছেন দলিল প্রতিষ্ঠার জন্য আর সব অজুহাত দূর করার জন্য। সূরা হূদে এই ধারা চলে এসেছে নূহ (আঃ) থেকে হূদ, সালিহ, ইবরাহীম ও লূত হয়ে শুআইব (আঃ) পর্যন্ত, আর এই আয়াত তাতে যোগ করে মূসা (আঃ)-কে। এভাবে পড়লে স্পষ্ট প্রমাণ কোনো প্রদর্শনী নয়। এটি সেই দরজা বন্ধ করে দেওয়া, যেখান দিয়ে কোনো জাতি বলতে পারত: আমাদের তো কেউ কখনো দেখায়নি।"
+          },
+          {
+            "en": "At-Tabari's phrase puts a condition on the side of the one who looks. The proof makes plain to whoever sees it and reflects on it bi-qalbin sahih, with a sound heart. The proof is complete, but seeing it is not automatic. His wording does not say that the chiefs lacked evidence; 11:97 says what they did with it. Ibn Kathir's abridged English, on 11:96 to 11:99 together, follows Pharaoh to the Fire and sets 73:16 and 79:21 to 79:26 beside it. Those belong to the verses after ours, and are only noted here.",
+            "bn": "তাবারীর বাক্যে একটা শর্ত আছে, যে তাকায় তার দিকে। দলিল পরিষ্কার করে দেয় তাকে, যে নিজে দেখেছে আর সুস্থ অন্তর নিয়ে ভেবেছে। দলিল পূর্ণ, কিন্তু দেখতে পাওয়া আপনাআপনি হয় না। প্রধানদের কাছে প্রমাণ ছিল না, এমন কথা তাঁর ভাষায় নেই। প্রমাণ নিয়ে তারা কী করল, তা বলে ১১:৯৭ আয়াত। ১১:৯৬ থেকে ১১:৯৯ একসঙ্গে ধরে ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর ফিরআউনকে অনুসরণ করে জাহান্নাম পর্যন্ত যায়, পাশে রাখে ৭৩:১৬ এবং ৭৯:২১ থেকে ৭৯:২৬ আয়াত। সেগুলো আমাদের আয়াতের পরের আয়াতগুলোর বিষয়, তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "No commentary consulted on 11:96 attaches a hadith to it or reports an occasion of revelation, so none is offered here. And this verse describes what the text describes: a messenger sent with proof to Pharaoh and his chiefs, people of a past age whom the Qur'an names. It licenses nothing against any living person or community, the people of Egypt today included. It gives no reader the right to cast an opponent as Pharaoh or his followers as Pharaoh's chiefs. The judgement on those who refused belongs to Allah alone.",
+            "bn": "১১:৯৬ আয়াতের উপর দেখা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, নাজিলের কোনো প্রেক্ষাপটও বলেনি। তাই এখানে কোনোটিই আনা হলো না। আর আয়াতটি শুধু তা-ই বর্ণনা করে, যা পাঠে আছে: অতীত যুগের ফিরআউন ও তার প্রধানদের কাছে প্রমাণসহ পাঠানো এক রাসূলের কথা, যাদের নাম কুরআন নিজেই বলেছে। আজকের জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না, আজকের মিসরের মানুষও এর বাইরে নয়। প্রতিপক্ষকে ফিরআউন আর তার অনুসারীদের ফিরআউনের প্রধান বানানোর অধিকারও এটি কাউকে দেয় না। যারা প্রত্যাখ্যান করেছিল, তাদের বিচার একমাত্র আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking With a Sound Heart",
+          "bn": "সুস্থ অন্তরে তাকানো"
+        },
+        "p": [
+          {
+            "en": "Most readers will never be shown a staff. What they are shown is quieter: an argument they cannot answer, a reminder that lands too exactly, a verse heard at the very moment it was needed. At-Tabari's condition can be carried home as a reflection: nothing looks plain to a heart that has decided in advance. The chiefs in 11:97 were not short of evidence. They were committed to a command that was not sound. The test is the same now: when something has been made plain, whose command decides whether I act on it?",
+            "bn": "আমাদের বেশির ভাগকে কখনো কোনো লাঠি দেখানো হবে না। যা দেখানো হয় তা আরও নিঃশব্দ: এমন যুক্তি, যার জবাব দিতে পারি না; এমন উপদেশ, যা ঠিক জায়গায় গিয়ে লাগে; এমন আয়াত, যা কানে আসে ঠিক যখন দরকার ছিল। তাবারীর শর্তটা ভাবনা হিসেবে নিজের ঘরে নিয়ে আসা যায়: আগে থেকে সিদ্ধান্ত নিয়ে বসে থাকা মনের কাছে কিছুই পরিষ্কার লাগে না। ১১:৯৭ আয়াতের প্রধানদের প্রমাণের অভাব ছিল না। তারা বাঁধা ছিল এমন এক হুকুমে, যা সঠিক ছিল না। পরীক্ষা আজও একই: কোনো কিছু যখন পরিষ্কার করে দেখানো হয়, সে অনুযায়ী চলব কি না, তা ঠিক করে কার হুকুম?"
+          },
+          {
+            "en": "The verse speaks to the one who reminds others as well. Musa's strength in it was not his eloquence or his standing but what Allah sent with him. Whoever speaks for the truth does best to lean on what is clear, not on the force of his own personality, and to leave the response to Allah. A short prayer, composed here and not a transmitted du'a: O Allah, show me the truth as truth and give me a sound heart to see it, and let no command but Yours stand between me and following it.",
+            "bn": "যে অন্যকে উপদেশ দেয়, আয়াতটি তার সঙ্গেও কথা বলে। এখানে মূসা (আঃ)-এর শক্তি তাঁর বাগ্মিতা বা মর্যাদা ছিল না, ছিল আল্লাহ তাঁকে যা দিয়ে পাঠিয়েছেন তা। সত্যের পক্ষে যে কথা বলে, তার জন্য ভালো হলো যা স্পষ্ট তার উপর ভর দেওয়া, নিজের ব্যক্তিত্বের জোরের উপর নয়, আর সাড়া দেওয়ার ব্যাপারটা আল্লাহর হাতে ছেড়ে দেওয়া। একটি ছোট দোয়া, এখানে রচিত, বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, আমাকে সত্যকে সত্য হিসেবে দেখাও, তা দেখার মতো সুস্থ অন্তর দাও, আর তোমার হুকুম ছাড়া অন্য কারও হুকুম যেন আমার আর সেই সত্যের অনুসরণের মাঝে দাঁড়াতে না পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "11:99": {
     "sections": [
       {
