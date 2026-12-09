@@ -7691,6 +7691,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:103": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words, One Exodus",
+          "bn": "নয় শব্দে এক মহাযাত্রা"
+        },
+        "p": [
+          {
+            "en": "Fa-arada an yastafizzahum mina al-ardi fa-aghraqnahu wa man ma'ahu jami'an: so he intended to drive them from the land, but We drowned him and those with him, all together. In Arabic it is nine words, and it comes straight out of an exchange. In 17:101 Allah gives Moses (AS) nine clear signs and Pharaoh calls him bewitched; in 17:102 Moses answers that Pharaoh knows full well who sent the signs down, and that he thinks Pharaoh is mathbur. The fa- that opens this verse marks what Pharaoh did next.",
+            "bn": "ফা-আরাদা আন ইয়াসতাফিযযাহুম মিনাল আরদি ফা-আগরাকনাহু ওয়া মান মাআহু জামীআ: সে তাদের দেশ থেকে উচ্ছেদ করতে চাইল, কিন্তু আমি তাকে আর তার সঙ্গীদের সবাইকে ডুবিয়ে দিলাম। আরবিতে মোট নয়টি শব্দ। আয়াতটি এসেছে সরাসরি এক কথোপকথনের পিঠে। ১৭:১০১ আয়াতে আল্লাহ মূসা (আঃ)-কে নয়টি স্পষ্ট নিদর্শন দেন, আর ফেরাউন তাঁকে যাদুগ্রস্ত বলে। ১৭:১০২ আয়াতে মূসা (আঃ) জবাব দেন: নিদর্শনগুলো কে নাযিল করেছেন, ফেরাউন তা ভালো করেই জানে। তিনি আরও বলেন, ফেরাউনকে তিনি মাসবূর মনে করেন। এ আয়াতের শুরুর ফা অক্ষরটি জানিয়ে দেয়, এরপর ফেরাউন কী করল।"
+          },
+          {
+            "en": "What the verse leaves out is striking. It names no sea, no march by night, no parting of the water, no pursuit. Other surahs tell those moments at length: in 26:63 to 26:66 the sea parts at the stroke of the staff, Moses and those with him are saved and the others are drowned, and 20:78 has Pharaoh following with his soldiers until the sea covers them. Here only the intention and the outcome remain. At-Tabari and al-Muyassar supply the one missing setting, writing that the drowning was in the sea.",
+            "bn": "আয়াতটি কী কী বাদ দিয়েছে, সেটাই চোখে পড়ার মতো। এতে সমুদ্রের নাম নেই, রাতের যাত্রা নেই, পানি দুভাগ হওয়ার কথা নেই, পিছু ধাওয়ার কথাও নেই। অন্য সূরাগুলো এসব মুহূর্ত বিস্তারিত বলে। ২৬:৬৩ থেকে ২৬:৬৬ আয়াতে লাঠির আঘাতে সমুদ্র ভাগ হয়, মূসা (আঃ) ও তাঁর সঙ্গীরা রক্ষা পান, অন্যরা ডোবে। ২০:৭৮ আয়াতে ফেরাউন সৈন্যদের নিয়ে পিছু নেয়, শেষে সমুদ্র তাদের ঢেকে ফেলে। এখানে টিকে আছে শুধু ইচ্ছা আর পরিণতি। হারিয়ে যাওয়া একমাত্র পটভূমিটুকু জুড়ে দেন তাবারী ও মুয়াসসার: ডুবানো হয়েছিল সমুদ্রে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unsettle, Empty, Drive Out",
+          "bn": "অস্থির করা, খালি করা, তাড়ানো"
+        },
+        "p": [
+          {
+            "en": "The verb is yastafizzahum, and each commentator glosses it in his own words. Ibn Kathir, in the Arabic, writes yukhlihum minha wa yuziluhum 'anha: to empty the land of them and remove them from it. His English abridgement has it as wanting to expel them and drive them out. As-Sa'di gives yujlihum wa yukhrijuhum, to evacuate them and drive them out. Al-Baghawi's gloss is the shortest: yukhrijahum, to expel them. At-Tabari keeps the Qur'an's own verb and spends his words on naming whom Pharaoh meant to move.",
+            "bn": "ক্রিয়াটি ইয়াসতাফিযযাহুম, আর প্রত্যেক তাফসীরকার নিজের ভাষায় এর ব্যাখ্যা দেন। ইবন কাসীর আরবি তাফসীরে লেখেন ইউখলীহিম মিনহা ওয়া ইউযীলুহুম আনহা: দেশটাকে তাদের থেকে খালি করা, সেখান থেকে তাদের সরিয়ে দেওয়া। তাঁর ইংরেজি সংক্ষেপে কথাটা দাঁড়ায়, তাদের বহিষ্কার করে তাড়িয়ে দিতে চাওয়া। সা'দী বলেন ইউজলীহিম ওয়া ইউখরিজুহুম, তাদের সরিয়ে নিয়ে বের করে দেওয়া। বাগাভীর ব্যাখ্যা সবচেয়ে ছোট: ইউখরিজাহুম, তাদের বের করে দেওয়া। তাবারী কুরআনের নিজের ক্রিয়াটিই রেখে দেন। তাঁর শব্দ খরচ হয় শুধু এটুকু বলতে যে ফেরাউন কাদের সরাতে চেয়েছিল।"
+          },
+          {
+            "en": "Al-Muyassar adds a step before the expulsion. Pharaoh wanted an yuz'ija Musa wa yukhrijahu, to unsettle Moses and drive him out together with the Children of Israel. Yuz'ij is to unsettle and disturb, so the plan in this gloss begins with pressure before it reaches removal. Read side by side, the glosses look at one aim from different angles: unsettling them, emptying the land of them, driving them out. In every one of them the subject is the ruler, and the people are the ones to be moved.",
+            "bn": "মুয়াসসার বহিষ্কারের আগে আরেকটি ধাপ জুড়ে দেন। ফেরাউন চেয়েছিল আন ইউযইজা মূসা ওয়া ইউখরিজাহু: মূসা (আঃ)-কে অস্থির করে তুলতে, আর বানী ইসরাঈলসহ তাঁকে বের করে দিতে। ইউযইজ মানে অস্থির করা, উত্যক্ত করা। ফলে এই ব্যাখ্যায় পরিকল্পনার শুরু চাপ দিয়ে, উচ্ছেদ আসে তার পরে। ব্যাখ্যাগুলো পাশাপাশি রাখলে দেখা যায়, সবাই একই লক্ষ্যকে দেখছেন ভিন্ন ভিন্ন দিক থেকে। কেউ বলছেন অস্থির করা, কেউ দেশ খালি করা, কেউ তাড়িয়ে দেওয়া। প্রতিটিতেই কর্তা শাসক নিজে, আর সরানোর বস্তু মানুষগুলো।"
+          },
+          {
+            "en": "The same verb returns elsewhere in this surah. In 17:64 Iblis is told wa-stafziz, in the command form, and in 17:76 the Prophet's opponents nearly la-yastafizzunaka mina al-ardi, nearly drove him from the land. Ibn Kathir reads that parallel with 17:76 as glad tidings for the Prophet ﷺ; his reading is set out on the page for 17:104, and 17:77, which completes the thought, is left for its own. Here it is enough to notice one verb used for Iblis's work, for Pharaoh's plan and for the attempt on the Prophet ﷺ.",
+            "bn": "একই ক্রিয়া এ সূরার অন্য জায়গাতেও ফিরে আসে। ১৭:৬৪ আয়াতে ইবলীসকে আদেশের রূপে বলা হয় ওয়াসতাফযিয। আর ১৭:৭৬ আয়াতে নবী ﷺ-এর বিরোধীরা প্রায় লা-ইয়াসতাফিযযূনাকা মিনাল আরদি, প্রায় তাঁকে দেশ থেকে উৎখাত করে ফেলেছিল। ১৭:৭৬-এর সঙ্গে এই মিলকে ইবন কাসীর নবী ﷺ-এর জন্য সুসংবাদ হিসেবে পড়েন। তাঁর সেই ব্যাখ্যা ১৭:১০৪ আয়াতের পাতায় আলোচিত হয়েছে, আর কথাটা যে আয়াতে পূর্ণ হয়, সেই ১৭:৭৭ রইল তার নিজের পাতার জন্য। এখানে শুধু এটুকু লক্ষ করাই যথেষ্ট: একই ক্রিয়া ইবলীসের কাজে, ফেরাউনের পরিকল্পনায় আর নবী ﷺ-কে উৎখাতের চেষ্টায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Killing or Banishment",
+          "bn": "হত্যা কিংবা নির্বাসন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's gloss stands apart from the rest. He writes that Pharaoh wanted to drive Moses and the Children of Israel out of the land of Egypt bil-qatli aw al-ib'ad, by killing or by banishment. The other commentators speak of expelling, emptying and evicting, words that picture a people sent away. Al-Qurtubi allows that the removal Pharaoh had in mind could have been the removal of their lives. He says it in a single clause and moves on, adding only fa-ahlakahu Allah, and Allah destroyed him.",
+            "bn": "কুরতুবীর ব্যাখ্যাটি আলাদা হয়ে চোখে পড়ে। তিনি লেখেন, ফেরাউন চেয়েছিল মূসা (আঃ) ও বানী ইসরাঈলকে মিসরের ভূমি থেকে বের করে দিতে, বিল-কাতলি আও আল-ইবআদ: হত্যা করে, নয়তো দূরে নির্বাসনে পাঠিয়ে। অন্য তাফসীরকারেরা বলেন বহিষ্কার, খালি করা, উচ্ছেদ। এসব শব্দে ছবি ফোটে এমন এক জাতির, যাদের অন্যত্র পাঠিয়ে দেওয়া হচ্ছে। কুরতুবী সুযোগ রাখেন যে ফেরাউনের মাথায় যে সরানো ছিল, তা প্রাণ কেড়ে নিয়েও হতে পারত। কথাটা তিনি এক বাক্যাংশেই সেরে এগিয়ে যান। সঙ্গে শুধু যোগ করেন ফা-আহলাকাহুল্লাহ: আর আল্লাহ তাকে ধ্বংস করলেন।"
+          },
+          {
+            "en": "The Qur'an records elsewhere what Pharaoh had already done. In 28:4 he exalted himself in the land, split its people into factions and held one group of them down, slaughtering their sons and sparing their women. Al-Qurtubi does not cite that verse here, and the link is ours, but it shows that his gloss does not run against the record. This verse itself names no method. It states the aim, to be rid of them, and leaves the means unsaid, which is why a commentator can name two.",
+            "bn": "ফেরাউন এর আগেই কী করেছিল, কুরআন অন্য জায়গায় তা লিখে রেখেছে। ২৮:৪ আয়াতে সে দেশে উদ্ধত হয়ে উঠেছিল, দেশের মানুষকে নানা দলে ভাগ করেছিল, আর একটি দলকে দাবিয়ে রেখে তাদের ছেলেদের জবাই করত, মেয়েদের বাঁচিয়ে রাখত। কুরতুবী এখানে সে আয়াতের উল্লেখ করেননি। যোগসূত্রটা আমাদের টানা। তবে এতে বোঝা যায়, তাঁর ব্যাখ্যা কুরআনের দলিলের বিপরীতে যায় না। এ আয়াত নিজে কোনো পদ্ধতির নাম নেয় না। সে শুধু লক্ষ্যটা বলে, তাদের হাত থেকে রেহাই পাওয়া। উপায় নিয়ে চুপ থাকে, আর এ কারণেই একজন তাফসীরকার দুটি উপায়ের নাম নিতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Egypt, the Ground He Ruled",
+          "bn": "মিসর, তার শাসনের মাটি"
+        },
+        "p": [
+          {
+            "en": "Mina al-ardi, from the land. Three commentators name it. Al-Qurtubi writes ard Misr, the land of Egypt; al-Baghawi says ya'ni ard Misr, meaning the land of Egypt; al-Muyassar also has the land of Egypt. Ibn Kathir, as-Sa'di and at-Tabari keep the Qur'an's own word, the land, without naming it. Among those who do specify, there is no disagreement. The ground in this verse is the country Pharaoh ruled, which he wanted emptied of a people he no longer wished to have in it.",
+            "bn": "মিনাল আরদি, দেশ থেকে। তিনজন তাফসীরকার দেশটির নাম বলেন। কুরতুবী লেখেন আরদু মিসর, মিসরের ভূমি। বাগাভী বলেন ইয়া'নী আরদা মিসর, অর্থাৎ মিসরের ভূমি। মুয়াসসারেও আছে মিসরের ভূমি। ইবন কাসীর, সা'দী ও তাবারী কুরআনের শব্দটিই রেখে দেন, নাম বলেন না। যাঁরা নির্দিষ্ট করেছেন, তাঁদের মধ্যে কোনো মতভেদ নেই। এ আয়াতের মাটি সেই দেশ, যা ফেরাউন শাসন করত। যে জাতিকে সে আর নিজের দেশে রাখতে চাইছিল না, তাদের থেকে সে দেশটাকেই খালি করতে চেয়েছিল।"
+          },
+          {
+            "en": "The same word comes again in the very next verse, where the Children of Israel are told uskunu al-arda, dwell in the land, and there the commentators do differ over which land is meant. That question belongs to 17:104 and is taken up on its page. What matters here is the turn the two verses make together. Pharaoh wanted his land rid of them. The following verse opens with them being told to dwell, and the man who wanted them gone is himself gone.",
+            "bn": "ঠিক পরের আয়াতেই শব্দটা আবার আসে। সেখানে বানী ইসরাঈলকে বলা হয় উসকুনুল আরদা, দেশে বসবাস করো। আর সেখানে কোন দেশ বোঝানো হয়েছে, তা নিয়ে তাফসীরকারদের সত্যিই মতভেদ আছে। সে প্রশ্ন ১৭:১০৪ আয়াতের, তার পাতাতেই আলোচিত। এখানে দেখার বিষয় হলো, দুই আয়াত মিলে কোন মোড় নেয়। ফেরাউন চেয়েছিল তার দেশ তাদের থেকে খালি হোক। পরের আয়াত শুরু হয় তাদের বসবাসের আদেশ দিয়ে, আর যে তাদের সরাতে চেয়েছিল, সে নিজেই সরে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Intended, We Drowned",
+          "bn": "সে চাইল, আমি ডোবালাম"
+        },
+        "p": [
+          {
+            "en": "Look at who acts in the verse. The first verb, arada, he intended, has Pharaoh as its subject; at-Tabari, al-Qurtubi, as-Sa'di, al-Baghawi and al-Muyassar all write his name in. The second, aghraqnahu, We drowned him, is Allah speaking in the first person plural. Both clauses open with fa-, and the second follows the first with nothing between them. The verse reports Pharaoh's intention but never its execution. The only thing carried out in these nine words is what Allah did.",
+            "bn": "আয়াতে কে কাজ করছে, খেয়াল করুন। প্রথম ক্রিয়া আরাদা, সে চাইল। এর কর্তা ফেরাউন, আর তাবারী, কুরতুবী, সা'দী, বাগাভী ও মুয়াসসার সবাই তার নামটা লিখে দেন। দ্বিতীয় ক্রিয়া আগরাকনাহু, আমি তাকে ডুবিয়ে দিলাম। এখানে কথা বলছেন আল্লাহ নিজে, নিজের সম্পর্কে 'আমি' বলে। দুটো বাক্যাংশই শুরু হয় ফা দিয়ে, আর মাঝখানে কিছু না রেখেই দ্বিতীয়টা প্রথমটার পিছু নেয়। আয়াত ফেরাউনের ইচ্ছার খবর দেয়, কিন্তু সেই ইচ্ছা কার্যকর হওয়ার কোনো খবর দেয় না। এই নয়টি শব্দে বাস্তবে যা ঘটেছে, তা কেবল আল্লাহর কাজ।"
+          },
+          {
+            "en": "The commentators fill in the drowning briefly. At-Tabari: We drowned him in the sea, and those with him of his troops, all of them. Al-Muyassar: We drowned him and those with him of his soldiers in the sea, 'iqaban lahum, as a punishment for them. Al-Qurtubi compresses the whole clause into Allah destroyed him. In the verse before, Moses (AS) had told Pharaoh he thought him mathbur, which Ibn Kathir, citing Mujahid and Qatadah, glosses as bound to be destroyed. This verse is that destruction.",
+            "bn": "ডুবানোর ঘটনা তাফসীরকারেরা অল্প কথায় পূরণ করেন। তাবারী: আমি তাকে সমুদ্রে ডুবিয়ে দিলাম, আর তার সঙ্গে থাকা তার সৈন্যদেরও, সবাইকে। মুয়াসসার: আমি তাকে আর তার সঙ্গী সৈন্যদের সমুদ্রে ডুবিয়ে দিলাম, ইকাবান লাহুম, তাদের শাস্তি হিসেবে। কুরতুবী পুরো বাক্যাংশটি গুটিয়ে আনেন এক কথায়: আল্লাহ তাকে ধ্বংস করলেন। আগের আয়াতে মূসা (আঃ) ফেরাউনকে বলেছিলেন, তিনি তাকে মাসবূর মনে করেন। ইবন কাসীর মুজাহিদ ও কাতাদার বরাতে শব্দটির অর্থ করেন, যার ধ্বংস অবধারিত। এ আয়াত সেই ধ্বংসেরই বিবরণ।"
+          },
+          {
+            "en": "One more word repays attention. The Qur'an uses the same verb of willing when it tells Pharaoh's story in 28:5: wa nuridu an namunna, and We wanted to confer favour on those who were held down in the land, and to make them inheritors. Set beside this verse, the two intentions meet. Pharaoh's will is stated in 17:103 and comes to nothing; Allah's will is stated in 28:5 and is carried out. The pairing is our own reading of the two texts, not a commentator's.",
+            "bn": "আরেকটি শব্দ একটু থেমে দেখার মতো। ফেরাউনের কাহিনি বলতে গিয়ে ২৮:৫ আয়াতে কুরআন ইচ্ছার সেই একই ক্রিয়া ব্যবহার করে: ওয়া নুরীদু আন নামুন্না, আর দেশে যাদের দাবিয়ে রাখা হয়েছিল, আমি চাইলাম তাদের প্রতি অনুগ্রহ করতে, তাদের উত্তরাধিকারী বানাতে। এ আয়াতের পাশে রাখলে দুই ইচ্ছা মুখোমুখি হয়। ফেরাউনের ইচ্ছার কথা আছে ১৭:১০৩ আয়াতে, আর তা ব্যর্থ হয়। আল্লাহর ইচ্ছার কথা আছে ২৮:৫ আয়াতে, আর তা পূর্ণ হয়। এই জোড়া মেলানোটা দুই আয়াত থেকে আমাদের নিজেদের পাঠ, কোনো তাফসীরকারের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those With Him, Every One",
+          "bn": "তার সঙ্গীরা, একজনও বাদ নয়"
+        },
+        "p": [
+          {
+            "en": "Wa man ma'ahu jami'an, and those with him, all together. At-Tabari and al-Muyassar both name them: min jundihi, of his troops, his soldiers. The word jami'an leaves no exception among them. The verse ties the army's end to its master's. Those who went out to carry out his intention shared its outcome, and the verse does not separate the man who gave the order from those who marched with him to fulfil it.",
+            "bn": "ওয়া মান মাআহু জামীআ, আর তার সঙ্গীদের সবাইকে। তাবারী ও মুয়াসসার দুজনেই তাদের পরিচয় দেন: মিন জুনদিহি, তার বাহিনীর লোকেরা, তার সৈন্যরা। জামীআ শব্দটি তাদের কাউকে বাদ রাখে না। আয়াত বাহিনীর পরিণতিকে তাদের মনিবের পরিণতির সঙ্গে বেঁধে দেয়। তার ইচ্ছা পূরণ করতে যারা বেরিয়েছিল, পরিণতিও তারা ভাগ করে নিল। যে হুকুম দিয়েছিল আর যারা সেই হুকুম তামিল করতে তার সঙ্গে চলেছিল, আয়াত তাদের আলাদা করে না।"
+          },
+          {
+            "en": "The other company is not named in the verse at all, and two commentators write it in. At-Tabari closes his gloss with wa najjayna Musa wa bani Isra'il, and We saved Moses and the Children of Israel; al-Baghawi with wa najjayna Musa wa qawmahu, and We saved Moses and his people. Surah ash-Shu'ara' says it in its own words in 26:65 and 26:66: We saved Moses and those with him, all together, then We drowned the others. There, those with him are Moses's company. Here, they are Pharaoh's.",
+            "bn": "অন্য দলটির কথা আয়াতে একেবারেই নেই, দুজন তাফসীরকার তা জুড়ে দেন। তাবারী তাঁর ব্যাখ্যা শেষ করেন ওয়া নাজ্জাইনা মূসা ওয়া বানী ইসরাঈল দিয়ে: আর আমি মূসা ও বানী ইসরাঈলকে রক্ষা করলাম। বাগাভী শেষ করেন ওয়া নাজ্জাইনা মূসা ওয়া কাওমাহু দিয়ে: আর আমি মূসা ও তাঁর কওমকে রক্ষা করলাম। সূরা আশ-শুআরা নিজের ভাষায় কথাটা বলে ২৬:৬৫ ও ২৬:৬৬ আয়াতে: আমি মূসা ও তাঁর সঙ্গীদের সবাইকে রক্ষা করলাম, তারপর অন্যদের ডুবিয়ে দিলাম। সেখানে 'তাঁর সঙ্গীরা' মূসা (আঃ)-এর দল। এখানে 'তার সঙ্গীরা' ফেরাউনের।"
+          },
+          {
+            "en": "As-Sa'di adds one clause on what followed: wa awrathna bani Isra'ila ardahum wa diyarahum, and We made the Children of Israel inherit their land and their homes. Ibn Kathir cites 26:59 for the same: thus We caused the Children of Israel to inherit it. The land Pharaoh meant to empty of them passed into their hands after him. How that inheritance is to be read, and which land it means, is the subject of 17:104, and the page for that verse takes it up.",
+            "bn": "এরপর কী হলো, সা'দী তা এক বাক্যাংশে যোগ করেন: ওয়া আওরাসনা বানী ইসরাঈলা আরদাহুম ওয়া দিয়ারাহুম, আর আমি বানী ইসরাঈলকে তাদের ভূমি ও ঘরবাড়ির উত্তরাধিকারী করলাম। ইবন কাসীর একই কথার জন্য ২৬:৫৯ উদ্ধৃত করেন: এভাবেই আমি বানী ইসরাঈলকে এর উত্তরাধিকারী করলাম। যে দেশ ফেরাউন তাদের থেকে খালি করতে চেয়েছিল, তার পরে সে দেশ তাদেরই হাতে এল। সেই উত্তরাধিকার কীভাবে পড়তে হবে, কোন ভূমির কথা, সেটা ১৭:১০৪ আয়াতের বিষয়, আর সে আয়াতের পাতাতেই তার আলোচনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Record, Not a Warrant",
+          "bn": "ইতিহাস, ছাড়পত্র নয়"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. This verse describes what it describes: a ruler who set out to drive Moses (AS) and the Children of Israel from his land, and the drowning of that ruler and his army. It licenses nothing against any living person or community. Egyptians today are not Pharaoh's army, and no one alive now answers for his plan. Nor does the verse settle any modern dispute over a land or a people. It is the record of Allah's rescue of the oppressed and of the end of a tyrant's plan.",
+            "bn": "একটি কথা সোজাসুজি বলা দরকার। এ আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: এক শাসক মূসা (আঃ) ও বানী ইসরাঈলকে তার দেশ থেকে তাড়াতে চেয়েছিল, আর সেই শাসক ও তার বাহিনী ডুবে মরেছিল। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের মিসরীয়রা ফেরাউনের বাহিনী নয়, আর আজ বেঁচে থাকা কেউ তার পরিকল্পনার দায় বহন করে না। কোনো ভূমি বা কোনো জাতিকে নিয়ে আধুনিক কালের কোনো বিরোধেরও মীমাংসা এ আয়াত করে না। এ হলো আল্লাহর হাতে মজলুমদের উদ্ধার আর এক জালিমের পরিকল্পনা ভেস্তে যাওয়ার দলিল।"
+          },
+          {
+            "en": "The sources are honest about their silences as well. None of the eight commentaries consulted for this verse attaches a hadith to it, and none reports an occasion of revelation for it. The one narration in the grouped pages, carried by Ma'arif al-Qur'an, concerns the nine signs of 17:101, not this verse. What is drawn in the closing section rests on the verse, its neighbours and the commentators' glosses alone, with nothing added from any report.",
+            "bn": "উৎসগুলো কোথায় চুপ, সে ব্যাপারেও সৎ থাকা দরকার। এ আয়াতের জন্য দেখা আটটি তাফসীরের কোনোটিই এর সঙ্গে কোনো হাদিস যুক্ত করে না, আর কোনোটিই এর নাযিলের কোনো উপলক্ষ বর্ণনা করে না। একসঙ্গে কয়েকটি আয়াত নিয়ে লেখা পাতায় মাআরিফুল কুরআন একটিমাত্র বর্ণনা আনে, তবে তা ১৭:১০১ আয়াতের নয়টি নিদর্শন নিয়ে, এ আয়াত নিয়ে নয়। শেষ অংশে যা বলা হবে, তার ভিত্তি শুধু আয়াতটি, তার আশপাশের আয়াত আর তাফসীরকারদের ব্যাখ্যা। কোনো বর্ণনা থেকে কিছু যোগ করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Removing Instead of Answering",
+          "bn": "জবাবের বদলে উচ্ছেদ"
+        },
+        "p": [
+          {
+            "en": "In 17:102 Moses (AS) had told Pharaoh that he already knew who had sent the signs down. Pharaoh's next move was not an argument. It was a plan to remove the people who had brought the argument to his door. That reflex is not his alone. A family, a workplace or a community can find it easier to push out the person whose truth unsettles it than to answer what that person said. The verse shows where the reflex ended for the man who carried it furthest, and it was not where he intended.",
+            "bn": "১৭:১০২ আয়াতে মূসা (আঃ) ফেরাউনকে বলেছিলেন, নিদর্শনগুলো কে নাযিল করেছেন, তা সে আগে থেকেই জানে। ফেরাউনের পরের পদক্ষেপ কোনো যুক্তি ছিল না। ছিল এক পরিকল্পনা: যুক্তিটা যারা তার দরজায় বয়ে এনেছে, তাদেরই সরিয়ে দেওয়া। এ ঝোঁক শুধু তার একার নয়। একটা পরিবার, একটা কর্মস্থল, একটা সমাজও কখনো কখনো দেখে, যার সত্য কথা অস্বস্তি জাগায়, তার কথার জবাব দেওয়ার চেয়ে তাকেই ঠেলে বের করে দেওয়া সহজ। যে মানুষ এই ঝোঁককে সবচেয়ে দূর পর্যন্ত টেনে নিয়েছিল, আয়াত দেখায় তার শেষটা কোথায় হলো। সে যেখানে চেয়েছিল, সেখানে নয়।"
+          },
+          {
+            "en": "For anyone on the other side of such a plan, the verse is spare and steady. Pharaoh's intention was real, and al-Qurtubi's gloss allows that it reached as far as killing. He had an army with him. The verse needs a single clause to end it all. That is not a promise of a timetable for every wrong. It is a statement of who holds the last verb. The believer under pressure keeps to patience and du'a, and checks, too, that he is not himself a smaller Pharaoh to someone weaker.",
+            "bn": "যে মানুষ এমন পরিকল্পনার শিকার, তার জন্য আয়াতটি অল্প কথার, কিন্তু অটল। ফেরাউনের ইচ্ছা ছিল সত্যিকারের, আর কুরতুবীর ব্যাখ্যা অনুযায়ী তা হত্যা পর্যন্ত গড়াতে পারত। তার সঙ্গে ছিল গোটা একটা বাহিনী। অথচ সব শেষ করতে আয়াতের লাগে একটিমাত্র বাক্যাংশ। এটা প্রতিটি অন্যায়ের শেষ হওয়ার কোনো সময়সূচির প্রতিশ্রুতি নয়। এটা জানিয়ে দেয়, শেষ ক্রিয়াটি কার হাতে। চাপের মুখে মুমিন সবর আর দুআ আঁকড়ে থাকে। সঙ্গে নিজেকেও যাচাই করে, নিজের চেয়ে দুর্বল কারও কাছে সে নিজেই ছোটখাটো এক ফেরাউন হয়ে বসেনি তো?"
+          }
+        ]
+      }
+    ]
+  },
   "17:104": {
     "sections": [
       {

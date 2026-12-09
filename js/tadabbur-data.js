@@ -47315,6 +47315,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No gathering of humans and jinn can produce the like of the Qur'an. Give it the attention its Speaker deserves, and let the Book itself, not side questions, settle your certainty.",
     "lessonBn": "সব মানুষ আর জিন মিলেও কুরআনের মতো কিছু আনতে পারে না। যিনি এ কথা বলেছেন, তাঁর মর্যাদা অনুযায়ী এতে মন দিন, আর আশপাশের প্রশ্ন নয়, কিতাবটিকেই আপনার বিশ্বাসের ভিত হতে দিন।"
+  },
+  "17:103": {
+    "reflectionEn": "Nine Arabic words carry a whole exodus. Pharaoh had seen the signs and heard the warning, and his answer was not a reply but a removal: he set out to drive Moses and his people from the land. The verse gives his plan one clause and its end the next: We drowned him and those with him, all together. The sea is not even named. What the verse dwells on is the change of speaker, from what he intended to what Allah did. Every tyrant's plan sits under that second verb. Yet the verse also turns to me. When a truth unsettles me, do I answer it, or do I look for a way to push the one who brought it out of my room, my circle, my life?",
+    "reflectionBn": "আরবির নয়টি শব্দে গোটা এক মহাযাত্রা। ফেরাউন নিদর্শন দেখেছিল, সতর্কবাণীও শুনেছিল। তবু তার জবাব যুক্তি দিয়ে আসেনি, এসেছে উচ্ছেদের পরিকল্পনা হয়ে: সে মূসা (আঃ) ও তাঁর লোকদের দেশছাড়া করতে চাইল। আয়াত তার পরিকল্পনাকে দেয় একটি বাক্যাংশ, আর পরেরটিতেই তার শেষ: আমি তাকে আর তার সঙ্গীদের সবাইকে ডুবিয়ে দিলাম। সমুদ্রের নামটা পর্যন্ত নেই। আয়াত থেমে থাকে বক্তার বদলে যাওয়ায়: সে যা চেয়েছিল, তারপর আল্লাহ যা করলেন। প্রত্যেক জালিমের পরিকল্পনা ওই দ্বিতীয় ক্রিয়াটির নিচেই পড়ে থাকে। তবে আয়াত আমার দিকেও আঙুল তোলে। কোনো সত্য যখন আমাকে অস্থির করে, আমি কি তার জবাব দিই? নাকি যে সেটা বয়ে এনেছে, তাকে আমার ঘর, আমার মহল, আমার জীবন থেকে ঠেলে বের করার পথ খুঁজি?",
+    "pointsEn": [
+      "Whose presence have I tried to push out of a room or a group because what they said unsettled me, when I could have answered it instead?",
+      "When someone stronger presses on me, do I remember that their intention is not the last word, and turn to Allah rather than to despair?",
+      "Have I ever helped carry out someone else's wrong plan and told myself I was only standing with him?",
+      "Where do I treat my own intention as if it were already the outcome, forgetting that every plan, mine included, waits on Allah's decree?"
+    ],
+    "pointsBn": [
+      "কারও কথা আমাকে অস্থির করেছে বলে তাকে কোনো ঘর বা দল থেকে বের করে দিতে চেয়েছি, অথচ চাইলে তার কথার জবাব দিতে পারতাম, এমন কেউ কি আছে?",
+      "আমার চেয়ে শক্তিশালী কেউ যখন চাপ দেয়, আমার কি মনে থাকে যে তার ইচ্ছাই শেষ কথা নয়? আমি কি তখন হতাশার বদলে আল্লাহর দিকে ফিরি?",
+      "অন্য কারও অন্যায় পরিকল্পনা বাস্তবায়নে কি কখনো হাত লাগিয়েছি, আর নিজেকে বুঝিয়েছি যে আমি তো শুধু তার সঙ্গে ছিলাম?",
+      "কোথায় আমি নিজের ইচ্ছাকে এমনভাবে ধরে নিই যেন ফল হয়েই গেছে, ভুলে যাই যে আমার পরিকল্পনাসহ সব পরিকল্পনাই আল্লাহর ফয়সালার অপেক্ষায়?"
+    ],
+    "lessonEn": "A tyrant's intention is never the last word; Allah's decree is. Trust Him under pressure, and never be the one who removes a truth's bearer instead of answering it.",
+    "lessonBn": "জালিমের ইচ্ছা কখনো শেষ কথা নয়, শেষ কথা আল্লাহর ফয়সালা। চাপের মুখে তাঁর উপর ভরসা রাখুন, আর সত্যের জবাব না দিয়ে সত্যবাহককে সরিয়ে দেওয়ার লোক কখনো হবেন না।"
   }
 };
 
