@@ -7487,6 +7487,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:100": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Rest of a Deathbed Plea",
+          "bn": "মৃত্যুশয্যার মিনতির বাকিটা"
+        },
+        "p": [
+          {
+            "en": "This verse finishes a sentence that 23:99 begins: until, when death comes to one of them, he says, My Lord, send me back. La'alli a'malu salihan fima taraktu: that I might do righteousness in what I left. Kalla: no. Innaha kalimatun huwa qa'iluha: it is only a word he is saying. Wa-min wara'ihim barzakhun ila yawmi yub'athun: and behind them is a barrier until the Day they are raised. Sixteen Arabic words hold a request, a refusal and a threshold.",
+            "bn": "এ আয়াত সেই বাক্যটি শেষ করে, যার শুরু ২৩:৯৯ আয়াতে: এমনকি যখন তাদের কারো কাছে মৃত্যু এসে যায়, সে বলে, হে আমার রব, আমাকে ফিরিয়ে পাঠাও। লা'আল্লী আ'মালু সালিহান ফীমা তারাকতু: যাতে যা ছেড়ে এসেছি তাতে আমি নেক আমল করতে পারি। কাল্লা: কক্ষনো না। ইন্নাহা কালিমাতুন হুয়া কাইলুহা: এ তো একটা কথা মাত্র, যা সে বলছে। ওয়া মিন ওয়ারাইহিম বারযাখুন ইলা ইয়াওমি ইউব'আসূন: আর তাদের সামনে এক আড়াল, যে দিন তারা পুনরুত্থিত হবে সে দিন পর্যন্ত। ষোলোটি আরবি শব্দে ধরা আছে একটি আবেদন, একটি প্রত্যাখ্যান আর একটি সীমানা।"
+          },
+          {
+            "en": "Who is speaking? Ibn Kathir says the verse describes a person at the point of death, a disbeliever or someone negligent of Allah's command, asking to return to set right what he had spoiled. As-Sa'di speaks of the negligent wrongdoers, who regret when they see where they are heading and the ugliness of their deeds. Ad-Dahhak, in at-Tabari, says the passage means the people of shirk. Ibn Zayd fixes the moment: still in this life, when the world is cut off and he sees the hereafter, before he tastes death.",
+            "bn": "কথাটা কার মুখে? ইবন কাসীর বলেন, আয়াতটি মৃত্যুর মুখোমুখি মানুষের অবস্থা জানায়। সে কাফিরদের কেউ হতে পারে, আবার আল্লাহর হুকুমে অবহেলাকারীদের কেউও হতে পারে। সে দুনিয়ায় ফিরে যেতে চায়, যাতে যা নষ্ট করেছে তা শুধরে নিতে পারে। সা'দী বলেন অবহেলাকারী যালিমদের কথা: নিজের পরিণতি চোখে পড়লে আর নিজের আমলের কদর্যতা দেখে ফেললে সে অনুতপ্ত হয়। তাবারীর বর্ণনায় দাহহাক বলেন, এখানে মুশরিকদের কথা বলা হয়েছে। ইবন যায়দ মুহূর্তটা চিহ্নিত করেন: এটা তখনো দুনিয়ার জীবনেই, যখন দুনিয়া ছিন্ন হয়ে যায় আর সে আখিরাত দেখতে পায়, মৃত্যুর স্বাদ নেওয়ার আগেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Lord, Then a Plural",
+          "bn": "এক রব, তারপর বহুবচন"
+        },
+        "p": [
+          {
+            "en": "Rabbi rji'un: the call is to one Lord, yet the verb, send me back, is plural. At-Tabari explains: the speech opens by addressing Allah because they cry to Him for help, then turns to asking the angels taking their souls to return them to the world. He links this to a report through Ibn Jurayj attributing words on the matter to the Prophet ﷺ; at-Tabari gives it no grading, so we only mention it. He also records a Kufan grammarian's view, that the plural follows the way Allah speaks of Himself in many places in the Qur'an.",
+            "bn": "রাব্বির জি'ঊন: ডাকা হচ্ছে একজন রবকে, আমার রব বলে। অথচ ক্রিয়াটি, আমাকে ফিরিয়ে পাঠাও, বহুবচনে। তাবারী এ বাঁকের ব্যাখ্যা দেন। কথা শুরু হয় আল্লাহকে সম্বোধন করে, কারণ তারা তাঁর কাছেই সাহায্যের ফরিয়াদ করে। তারপর তারা ফেরে সেই ফেরেশতাদের দিকে, যাঁরা তাদের রূহ কবজ করছেন, আর তাঁদের কাছে দুনিয়ায় ফেরত যাওয়ার আবদার জানায়। এর সমর্থনে তিনি ইবন জুরাইজের সূত্রে একটি বর্ণনা আনেন, যাতে এ বিষয়ে কিছু কথা নবী ﷺ-এর বলে উল্লেখ আছে। তাবারী এর কোনো মান নির্ণয় করেননি, তাই আমরা শুধু উল্লেখ করেই থামছি। কুফার এক ব্যাকরণবিদের মতও তিনি লেখেন: কুরআনের বহু জায়গায় আল্লাহ নিজের কথা যে ধরনে বলেন, এই বহুবচন সেই ধারাতেই এসেছে।"
+          },
+          {
+            "en": "At-Tabari also relays that Muhammad ibn Ka'b al-Qurazi would recite this passage and ask: to what does he want to go back? To gather wealth, plant trees, put up buildings or dig channels? Then he would read on, that I might do righteousness in what I left, and say that the Compeller answers: kalla. Ibn Kathir carries the same line from him. The question bites because the plea names nothing that most lives are spent chasing.",
+            "bn": "তাবারী আরও জানান, মুহাম্মাদ ইবন কা'ব কুরাযী এ আয়াতগুলো তিলাওয়াত করতেন আর প্রশ্ন করতেন: সে কীসের দিকে ফিরতে চায়? সম্পদ জমানো? গাছ লাগানো? দালান তোলা? নালা কাটা? তারপর তিনি পড়ে যেতেন, যাতে যা ছেড়ে এসেছি তাতে নেক আমল করতে পারি, আর বলতেন, মহাপরাক্রমশালী জবাব দেন: কাল্লা। ইবন কাসীরও তাঁর কাছ থেকে একই কথা এনেছেন। প্রশ্নটা গায়ে লাগে এ কারণে যে, বেশির ভাগ মানুষ জীবনভর যার পেছনে ছোটে, এ মিনতিতে তার একটারও নাম নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Left Behind",
+          "bn": "যা পেছনে পড়ে রইল"
+        },
+        "p": [
+          {
+            "en": "Fima taraktu, in what I left. At-Tabari reads it as the deeds he left before this day, which he wasted and neglected, and says the people of interpretation held the same. Al-Muyassar: that I might make up the faith and obedience I lost. As-Sa'di: of deeds, where I fell short in what was due to Allah, adding that he does not ask to return to enjoy the world's pleasures or pluck its desires. Al-Qurtubi: what I wasted and left undone of acts of obedience.",
+            "bn": "ফীমা তারাকতু, যা ছেড়ে এসেছি তাতে। তাবারীর ব্যাখ্যায় এ হলো আজকের দিনের আগে ফেলে আসা আমল, যা সে নষ্ট করেছে আর যাতে অবহেলা করেছে। তিনি বলেন, তাফসীরকারেরাও এ কথাই বলেছেন। মুয়াসসার বলে: যে ঈমান ও আনুগত্য হারিয়েছি, তা যেন পুষিয়ে নিতে পারি। সা'দী বলেন: আমলের যে কমতি রেখেছি, আল্লাহর হকে যে ত্রুটি করেছি। তিনি যোগ করেন, দুনিয়ার স্বাদ উপভোগ করতে বা তার কামনা-বাসনা মেটাতে সে ফিরতে চায় না। কুরতুবী বলেন: আনুগত্যের যেসব কাজ নষ্ট করেছি আর করিনি।"
+          },
+          {
+            "en": "Al-Qurtubi relays a narrower reading from Ibn 'Abbas (RA): he means, I will bear witness that there is no god but Allah. Al-Baghawi's first gloss is the same, that I say la ilaha illa Allah, and then, under it is said, to act in obedience to Allah. A third reading al-Qurtubi gives with no name: the wealth I left, so that I give it in charity. It echoes 63:10, which Ibn Kathir cites first: My Lord, if only You would delay me a little while, so I would give charity.",
+            "bn": "কুরতুবী ইবন আব্বাস (রাঃ) থেকে আরও সংকীর্ণ এক ব্যাখ্যা আনেন: তার উদ্দেশ্য, আমি সাক্ষ্য দেব যে আল্লাহ ছাড়া কোনো ইলাহ নেই। বাগাভীর প্রথম ব্যাখ্যাও তাই: যাতে লা ইলাহা ইল্লাল্লাহ বলতে পারি। এরপর তিনি 'বলা হয়' বলে আনেন: যাতে আল্লাহর আনুগত্যের কাজ করতে পারি। তৃতীয় একটি ব্যাখ্যা কুরতুবী আনেন কারও নাম ছাড়া: যে সম্পদ রেখে এসেছি, তা থেকে যেন সদকা করতে পারি। এর প্রতিধ্বনি শোনা যায় ৬৩:১০ আয়াতে, যা ইবন কাসীর সবার আগে উল্লেখ করেন: হে আমার রব, আমাকে আরও কিছু সময় অবকাশ দিলে না কেন, তাহলে সদকা করতাম।"
+          },
+          {
+            "en": "So what he left is read three ways: neglected obedience (at-Tabari, al-Muyassar, as-Sa'di, al-Qurtubi); the testimony of faith (Ibn 'Abbas in al-Qurtubi, and al-Baghawi's first gloss); or wealth left unspent (al-Qurtubi, giving no name). Ibn Kathir's wording holds all three: he wants to put right what he spoiled. And 63:11 carries the reply: Allah will not delay a soul when its term has come.",
+            "bn": "তাহলে 'যা ছেড়ে এসেছি' কথাটির তিন রকম পাঠ দাঁড়াল। এক, অবহেলায় ফেলে রাখা আনুগত্য: তাবারী, মুয়াসসার, সা'দী ও কুরতুবী। দুই, ঈমানের সাক্ষ্য: কুরতুবীতে ইবন আব্বাস (রাঃ), আর বাগাভীর প্রথম ব্যাখ্যা। তিন, খরচ না করে রেখে আসা সম্পদ: কুরতুবী, কারও নাম ছাড়া। ইবন কাসীরের কথায় তিনটিই ধরে যায়: জীবনে যা বিগড়ে ফেলেছে, সে তা ঠিক করতে চায়। আর ৬৩:১১ আয়াত জবাবটাও দিয়ে রেখেছে: কারো নির্ধারিত সময় এসে গেলে আল্লাহ তাকে আর অবকাশ দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Perhaps, From a Certain Man",
+          "bn": "নিশ্চিত মানুষের মুখে 'হয়তো'"
+        },
+        "p": [
+          {
+            "en": "La'alli, perhaps I, carries hesitation, al-Qurtubi notes. Yet the man asking to return has become certain of the punishment and is resolving on good deeds firmly, without any hesitation. So where does the doubt sit? Al-Qurtubi answers that it goes back either to whether he will be returned to the world at all, or to tawfiq, Allah's enabling: I will do good if You grant me that success, since he cannot be sure, were he returned, that the ability and the enabling would be there.",
+            "bn": "লা'আল্লী, মানে হয়তো আমি। কুরতুবী লক্ষ করেন, শব্দটির মধ্যে দ্বিধা আছে। অথচ যে লোক ফিরে যেতে চাইছে, আযাব সম্পর্কে সে এখন নিশ্চিত, আর কোনো দ্বিধা ছাড়াই নেক আমলের জন্য মন স্থির করে ফেলেছে। তাহলে সন্দেহটা কোথায়? কুরতুবীর জবাব: হয় দুনিয়ায় আদৌ ফেরত পাঠানো হবে কি না তা নিয়ে, নয়তো তাওফীক নিয়ে। অর্থাৎ, তুমি তাওফীক দিলে আমি নেক আমল করব। কারণ ফেরত পাঠানো হলেও সামর্থ্য আর তাওফীক যে থাকবেই, এ ব্যাপারে সে নিশ্চিত নয়।"
+          },
+          {
+            "en": "The second answer is worth keeping. Even at that moment of clarity, doing good is not wholly in his hands; it waits on Allah's help. Whoever puts off good while healthy is wagering twice: on the time, and on being granted the will and strength to use it. The dying man can promise neither, and admits as much with the word perhaps. The living reader has more time than he does, but the same dependence.",
+            "bn": "দ্বিতীয় জবাবটা মনে রাখার মতো। স্পষ্ট সেই মুহূর্তেও নেক কাজ পুরোপুরি তার নিজের হাতে নেই, আল্লাহর সাহায্যের অপেক্ষায় থাকে। সুস্থ অবস্থায় যে ভালো কাজ পিছিয়ে দেয়, সে আসলে দুবার বাজি ধরে: সময়ের ওপর, আর সে সময় কাজে লাগানোর ইচ্ছা ও শক্তি পাওয়ার ওপর। মৃত্যুপথযাত্রী এর কোনোটারই নিশ্চয়তা দিতে পারে না, 'হয়তো' শব্দেই তা স্বীকার করে নেয়। জীবিত পাঠকের হাতে সময় তার চেয়ে বেশি, কিন্তু নির্ভরতা একই।"
+          },
+          {
+            "en": "Ibn Kathir lines this plea up with others: 14:44, 7:53, 32:12, 6:27 and 6:28, 42:44, 40:11 and 35:37. They ask to be returned, he says, and are not answered: at the point of death, on the Day of rising, when presented before the Compeller, when shown the Fire, and in the depths of Hell's punishment. The request recurs at every stage; the reply never changes.",
+            "bn": "ইবন কাসীর এ মিনতির পাশে আরও কয়েকটি আয়াত সাজান: ১৪:৪৪, ৭:৫৩, ৩২:১২, ৬:২৭ ও ৬:২৮, ৪২:৪৪, ৪০:১১ এবং ৩৫:৩৭। তাঁর সারকথা: তারা ফেরত চায়, কিন্তু সাড়া পায় না: মৃত্যুর মুহূর্তে, পুনরুত্থানের দিনে, মহাপরাক্রমশালীর সামনে হাজির করার সময়, জাহান্নামের সামনে দাঁড় করানোর সময়, আর জাহান্নামের আযাবের গভীরে থাকা অবস্থায়। প্রতিটি ধাপে আবেদনটা ফিরে আসে, জবাব কখনো বদলায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kalla, and Whose Word",
+          "bn": "কাল্লা, আর কথাটা কার"
+        },
+        "p": [
+          {
+            "en": "Kalla is a particle of deterrence and rebuke, Ibn Kathir says, meaning: We will not answer him in what he asked, nor accept it from him. At-Tabari: the matter is not as this polytheist said; he will not be returned to the world. Al-Qurtubi calls it a word of refusal: things are not as he supposes, that he will be granted a return; it is speech blown away on the wind. Ibn Kathir also relays 'Umar ibn 'Abd Allah, the freedman of Ghufra: whenever you hear Allah say kalla, He is saying, he has lied.",
+            "bn": "ইবন কাসীর বলেন, কাল্লা হলো ধমক আর তিরস্কারের শব্দ। অর্থাৎ, সে যা চেয়েছে তাতে আমি সাড়া দেব না, তার কাছ থেকে তা কবুলও করব না। তাবারী বলেন: এই মুশরিক যেমন বলেছে, ব্যাপারটা তেমন নয়, তাকে দুনিয়ায় ফেরানো হবে না। কুরতুবীর ভাষায় এটি প্রত্যাখ্যানের শব্দ: সে যেমন ভাবছে যে ফেরার আবেদন মঞ্জুর হবে, তেমন নয়, এ কথা বাতাসে উড়ে যাবে। ইবন কাসীর গুফরার আযাদকৃত গোলাম উমর ইবন আবদুল্লাহর কথাও আনেন: আল্লাহকে যখনই কাল্লা বলতে শুনবে, বুঝবে তিনি বলছেন, সে মিথ্যা বলেছে।"
+          },
+          {
+            "en": "Then innaha kalimatun huwa qa'iluha, it is a word he is saying, and here the readings part. The first is Ibn Zayd's, carried by at-Tabari and Ibn Kathir: he must say it. In Ibn Kathir's wording, every dying wrongdoer is bound to say it, without fail. At-Tabari explains the word as his own send me back, a word this polytheist utters. Al-Qurtubi adds, under it is said, that he says it at death but it does not benefit him. On this reading the phrase describes the scene: the plea is as certain as the death that draws it out.",
+            "bn": "এরপর ইন্নাহা কালিমাতুন হুয়া কাইলুহা, এ এমন এক কথা যা সে বলছে। এখানে ব্যাখ্যা আলাদা হয়ে যায়। প্রথমটি ইবন যায়দের, তাবারী ও ইবন কাসীর দুজনেই তা এনেছেন: কথাটা তাকে বলতেই হবে। ইবন কাসীরের ভাষায়, মৃত্যুর মুখে প্রত্যেক যালিম অবধারিতভাবে এ কথা বলবেই। তাবারী কথাটিকে চিহ্নিত করেন তার ওই 'আমাকে ফিরিয়ে পাঠাও' আবেদন হিসেবে, যা এই মুশরিক মুখে উচ্চারণ করে। কুরতুবী 'বলা হয়' বলে যোগ করেন: মৃত্যুর সময় সে এ কথা বলে, কিন্তু তাতে কোনো লাভ হয় না। এ পাঠে বাক্যটি দৃশ্যের বর্ণনা: যে মৃত্যু এ মিনতি টেনে বের করে, মিনতিটাও তেমনই নিশ্চিত।"
+          },
+          {
+            "en": "The second reading makes the phrase the reason for kalla. Ibn Kathir offers it as a possibility: his asking is only talk with no deed behind it, and were he sent back he would not do good, as 6:28 says: if they were returned, they would go back to what they were forbidden. Al-Muyassar and as-Sa'di agree: mere words of the tongue, bringing only regret, and untruthful besides; al-Qurtubi gives it under it is said. A third reading, also in al-Qurtubi, refers the word to Allah: His word does not fail.",
+            "bn": "দ্বিতীয় পাঠে বাক্যটি কাল্লার কারণ। ইবন কাসীর একে একটি সম্ভাবনা হিসেবে আনেন: তার এ আবেদন শুধু মুখের বুলি, পেছনে কোনো আমল নেই। ফেরত পাঠালেও সে নেক আমল করত না, যেমন ৬:২৮ আয়াতে আছে: তাদের ফিরিয়ে দিলেও যা থেকে নিষেধ করা হয়েছিল তারা আবার তা-ই করত। মুয়াসসার আর সা'দীর মতও এটাই: নিছক জিহ্বার কথা, যা আফসোস ছাড়া কিছু দেয় না, তার ওপর এতে সে সত্যবাদীও নয়। কুরতুবী এটি আনেন 'বলা হয়' বলে। তৃতীয় এক পাঠ, সেটিও কুরতুবীতে, কথাটিকে আল্লাহর দিকে ফেরায়: তাঁর কথার কোনো নড়চড় হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ahead of Them, or Behind",
+          "bn": "সামনে, নাকি পেছনে"
+        },
+        "p": [
+          {
+            "en": "Wa-min wara'ihim: wara' usually means behind, but here most of the commentators read it as ahead. Ibn Kathir relays from Abu Salih and others that it means before them. At-Tabari, as-Sa'di and al-Baghawi say the same: in front of them. Al-Qurtubi gives that first and then, under it is said, behind them. Ibn Kathir finds a threat in the phrase, of punishment in the barzakh for the wrongdoers at death, and sets the same word beside it in 45:10, ahead of them is Hell, and 14:17, and ahead of him is a harsh punishment.",
+            "bn": "ওয়া মিন ওয়ারাইহিম: 'ওয়ারা' শব্দের সাধারণ অর্থ পেছন। কিন্তু এখানে বেশির ভাগ তাফসীরকার এর অর্থ নিয়েছেন সামনে। ইবন কাসীর আবু সালিহ ও অন্যদের থেকে বর্ণনা করেন: অর্থাৎ তাদের সামনে। তাবারী, সা'দী আর বাগাভীও তাই বলেন: তাদের সম্মুখে। কুরতুবী প্রথমে এ অর্থটিই দেন, তারপর 'বলা হয়' বলে আনেন: তাদের পেছনে। ইবন কাসীর বাক্যটিতে একটি হুঁশিয়ারি দেখেন: মৃত্যুর মুখে থাকা যালিমদের জন্য বারযাখের আযাবের হুঁশিয়ারি। পাশে তিনি একই শব্দের দুটি আয়াত রাখেন, ৪৫:১০: তাদের সামনে জাহান্নাম, আর ১৪:১৭: তার সামনে রয়েছে কঠোর আযাব।"
+          },
+          {
+            "en": "Barzakh is any barrier between two things. Al-Qurtubi quotes the lexicographer al-Jawhari for this, and as-Sa'di gives the same definition, then applies it: here it is the barrier between this world and the next. Ma'arif al-Qur'an says it means anything that comes between two conditions, and so the interval between death and the Day of Judgment. At-Tabari's own gloss is a barrier ahead of them that keeps them from returning, until the Day they are raised from their graves; barzakh, barrier and respite, he says, are close in meaning.",
+            "bn": "দুই জিনিসের মাঝখানের যেকোনো আড়ালই বারযাখ। কুরতুবী এ সংজ্ঞা দেন অভিধানকার জাওহারীর উদ্ধৃতি দিয়ে। সা'দীও একই সংজ্ঞা দিয়ে তা এখানে প্রয়োগ করেন: এখানে বারযাখ মানে দুনিয়া ও আখিরাতের মাঝখানের আড়াল। মাআরিফুল কুরআন বলে, দুই অবস্থার মাঝে যা আসে তা-ই বারযাখ, তাই মৃত্যু থেকে বিচারদিবস পর্যন্ত সময়কেও বারযাখ বলা হয়। তাবারীর নিজের ব্যাখ্যা: তাদের সামনে এমন এক আড়াল, যা ফিরে যাওয়ার পথ আটকে রাখে, কবর থেকে উঠানোর দিন পর্যন্ত। তিনি বলেন, বারযাখ, আড়াল আর অবকাশ, এ তিন শব্দের অর্থ কাছাকাছি।"
+          },
+          {
+            "en": "On what the barrier is, the reports differ. The span from death to the raising: Mujahid and Ibn Zayd in at-Tabari, with ad-Dahhak in al-Qurtubi and al-Baghawi. A veil between the dead and any return: Mujahid again; Ibn 'Abbas (RA) in al-Qurtubi says simply, a veil. The rest of the world's time: Qatadah. A term: as-Suddi in al-Qurtubi, and Ibn 'Abbas in at-Tabari. The graves: Abu Sakhr in Ibn Kathir, and al-Baghawi under it is said. Al-Kalbi, in al-Qurtubi: the span between the two blasts, forty years. Al-Qurtubi calls these views close.",
+            "bn": "আড়ালটা আসলে কী, এ নিয়ে বর্ণনা ভিন্ন ভিন্ন। মৃত্যু থেকে পুনরুত্থান পর্যন্ত সময়: তাবারীতে মুজাহিদ ও ইবন যায়দ, আর কুরতুবী ও বাগাভীতে দাহহাক। মৃত ব্যক্তি আর দুনিয়ায় ফেরার মাঝে এক পর্দা: আবারও মুজাহিদ। কুরতুবীতে ইবন আব্বাস (রাঃ) শুধু বলেন: পর্দা। দুনিয়ার বাকি সময়: কাতাদা। একটি মেয়াদ: কুরতুবীতে সুদ্দী, আর তাবারীতে ইবন আব্বাস (রাঃ)। কবরস্থান: ইবন কাসীরে আবু সাখর, আর বাগাভীতে 'বলা হয়' বলে। কুরতুবীতে কালবী: দুই ফুঁৎকারের মাঝের মেয়াদ, যার দৈর্ঘ্য চল্লিশ বছর। কুরতুবী বলেন, এ মতগুলো পরস্পরের কাছাকাছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither This World Nor the Next",
+          "bn": "দুনিয়াও নয়, আখিরাতও নয়"
+        },
+        "p": [
+          {
+            "en": "Some early scholars describe the barzakh as a state in between. Muhammad ibn Ka'b, in Ibn Kathir: they are not with the people of this world, eating and drinking, nor with the people of the hereafter, being repaid for their deeds. In al-Qurtubi, a man said before ash-Sha'bi: may Allah have mercy on so-and-so, he has joined the people of the hereafter. Ash-Sha'bi answered: no, he has joined the people of the barzakh, belonging neither to this world nor to the next.",
+            "bn": "প্রথম যুগের কয়েকজন আলিম বারযাখকে দেখেছেন মাঝামাঝি এক অবস্থা হিসেবে। ইবন কাসীরে মুহাম্মাদ ইবন কা'ব বলেন: তারা দুনিয়াবাসীর সঙ্গে নেই যে খাবে আর পান করবে, আবার আখিরাতবাসীর সঙ্গেও নেই যে আমলের প্রতিদান পাবে। কুরতুবী বর্ণনা করেন, শা'বীর সামনে এক লোক বলল: আল্লাহ অমুকের ওপর রহম করুন, সে তো আখিরাতবাসী হয়ে গেছে। শা'বী জবাব দিলেন: আখিরাতবাসী হয়নি, হয়েছে বারযাখবাসী। সে এখন না দুনিয়ার, না আখিরাতের।"
+          },
+          {
+            "en": "At-Tabari relays that Abu Umamah (RA), at a funeral, watched the body laid in its niche in the grave and said: this is a barzakh until the Day they are raised. Al-Qurtubi draws the plain conclusion: whoever has died has entered the barzakh. As-Sa'di says what takes place there. In this barzakh the obedient are given bliss and the disobedient are punished, from their death until the Day they are raised; so, he says, let them prepare for it and make ready.",
+            "bn": "তাবারী বর্ণনা করেন, আবু উমামা (রাঃ) এক জানাযায় গিয়েছিলেন। লাশ যখন কবরের লাহদে রাখা হলো, তিনি বললেন: এই হলো বারযাখ, পুনরুত্থানের দিন পর্যন্ত। কুরতুবী সোজা সিদ্ধান্ত টানেন: যে মারা গেছে, সে বারযাখে প্রবেশ করেছে। সেখানে কী ঘটে, সা'দী তা বলেন। এই বারযাখে আনুগত্যকারীরা নিয়ামত ভোগ করে আর নাফরমানরা আযাব পায়, মৃত্যু থেকে পুনরুত্থানের দিন পর্যন্ত। তাই, তিনি বলেন, তারা যেন এর জন্য প্রস্তুতি নেয়, পাথেয় জোগাড় করে রাখে।"
+          },
+          {
+            "en": "No graded hadith on this verse appears in the files we fetched. Ibn Kathir relays, through Ibn Abi Hatim, two reports about punishment in the grave, from Abu Hurayra and from 'A'isha (RA); they are their own statements, ungraded there, and we do not build on them. He also cites a hadith fragment on continuing punishment without naming its source, and at-Tabari's report through Ibn Jurayj is likewise ungraded. We mention these and leave them there.",
+            "bn": "আমরা যে তাফসীরগুলো সংগ্রহ করেছি, তাতে এ আয়াতের সঙ্গে যুক্ত মান নির্ণীত কোনো হাদীস নেই। ইবন কাসীর ইবন আবী হাতিমের সূত্রে কবরের আযাব নিয়ে দুটি বর্ণনা আনেন, আবু হুরায়রা (রাঃ) ও আয়েশা (রাঃ) থেকে। এগুলো তাঁদের নিজেদের কথা, সেখানে কোনো মান নির্ণয় নেই, তাই আমরা এর ওপর কিছু দাঁড় করাই না। চলমান আযাব সম্পর্কে তিনি একটি হাদীসের খণ্ডাংশও আনেন, কিন্তু উৎসের নাম দেন না। ইবন জুরাইজের সূত্রে তাবারীর বর্ণনাটিও মান নির্ণয়হীন। আমরা এগুলো শুধু উল্লেখ করলাম, এর বেশি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Acting on Another Man's Wish",
+          "bn": "অন্যের আকাঙ্ক্ষায় আজকের আমল"
+        },
+        "p": [
+          {
+            "en": "Qatadah draws the lesson. By Allah, he did not wish to return to family or kin, but to act in obedience to Allah; so look at the negligent disbeliever's wish, he says in Ibn Kathir, and act on it. In al-Baghawi: may Allah have mercy on a person who acts on what the disbeliever wishes for when he sees the punishment. Qatadah also relays al-'Ala' ibn Ziyad: let each of you imagine death has come, he asked his Lord for respite and was granted it; so let him act in obedience to Allah.",
+            "bn": "শিক্ষাটা টানেন কাতাদা। আল্লাহর কসম, সে পরিবার বা আত্মীয়স্বজনের কাছে ফিরতে চায়নি, চেয়েছে ফিরে গিয়ে আল্লাহর আনুগত্য করতে। ইবন কাসীরের বর্ণনায় তিনি বলেন: তাই অবহেলাকারী কাফিরের আকাঙ্ক্ষাটা দেখো, আর সে অনুযায়ী আমল করো। বাগাভীতে তাঁর কথা এভাবে: আল্লাহ রহম করুন সেই মানুষের ওপর, যে আযাব দেখার মুহূর্তে কাফির যা কামনা করে, তা আজই আমল করে নেয়। কাতাদা আলা ইবন যিয়াদের কথাও বর্ণনা করেন: তোমাদের প্রত্যেকে কল্পনা করুক, মৃত্যু এসে গেছে, সে রবের কাছে অবকাশ চেয়েছে আর তা পেয়েছে। এখন সে যেন আল্লাহর আনুগত্যে আমল করে।"
+          },
+          {
+            "en": "The verse describes, as Ibn Kathir puts it, the dying disbeliever or the one negligent of Allah's command. It names no one, and it gives no one licence to point at a living person or community and declare them that man, or to read a stranger's deathbed. Its address runs inward. The reader who hears this plea still holds what the speaker begged for, and the only use of hearing it is to spend that today.",
+            "bn": "ইবন কাসীরের ভাষায়, আয়াতটি মৃত্যুপথযাত্রী কাফির অথবা আল্লাহর হুকুমে অবহেলাকারীর অবস্থা বর্ণনা করে। এতে কারও নাম নেই। কোনো জীবিত মানুষ বা সম্প্রদায়ের দিকে আঙুল তুলে 'এই সেই লোক' বলার, কিংবা অচেনা কারও মৃত্যুশয্যা দেখে রায় দেওয়ার কোনো অনুমতি এ আয়াত দেয় না। এর ডাক নিজের ভেতরের দিকে। যে পাঠক এ মিনতি শোনে, মিনতিকারী যা ভিক্ষা চেয়েছিল তা এখনো তার হাতে আছে। শোনার একমাত্র লাভ, সেটা আজই কাজে লাগানো।"
+          }
+        ]
+      }
+    ]
+  },
   "23:101": {
     "sections": [
       {

@@ -49391,6 +49391,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never voice a charge against anyone's chastity that you cannot prove; the burden lies on the one who speaks, and an unproven accusation is itself a grave sin.",
     "lessonBn": "কারও চরিত্রের বিরুদ্ধে এমন অভিযোগ কখনো মুখে আনবেন না যা প্রমাণ করতে পারবেন না। প্রমাণের দায় যে বলে তার, আর প্রমাণহীন অভিযোগ নিজেই এক কবিরা গুনাহ।"
+  },
+  "23:100": {
+    "reflectionEn": "A man feels the world slipping out of his hands and, for the first time in years, asks for something plainly: send me back, so that I might do good in what I left. He does not ask for his house, his money or his people. He asks for the obedience he kept putting off. The answer is one word: no. What he said is only a word, and before him stands a barrier that holds until the Day of rising. His plea is told to me so that I can act on it now, while I still can. Whatever he would go back for is within my reach today. What am I leaving undone that I would one day beg to return for?",
+    "reflectionBn": "একজন মানুষ টের পাচ্ছে, দুনিয়া তার হাত থেকে ফসকে যাচ্ছে। বহু বছর পর এই প্রথম সে স্পষ্ট করে কিছু চাইছে: আমাকে ফিরিয়ে দাও, যা ছেড়ে এসেছি তাতে যেন ভালো কাজ করতে পারি। বাড়ি, টাকা বা আপনজনের কথা সে বলে না। সে চায় সেই আনুগত্য, যা বারবার পিছিয়ে রেখেছিল। জবাব এক শব্দের: কক্ষনো না। এ তো তার মুখের একটা কথা মাত্র, আর তার সামনে এক আড়াল, যা থাকবে পুনরুত্থানের দিন পর্যন্ত। তার এই মিনতি আমাকে শোনানো হলো, যাতে সময় থাকতেই আমি সে অনুযায়ী আমল করি। সে যার জন্য ফিরে আসতে চায়, তা আজ আমার নাগালের মধ্যেই। কোন কাজ আমি অসমাপ্ত রেখে যাচ্ছি, যার জন্য একদিন ফিরে আসার মিনতি করতে হবে?",
+    "pointsEn": [
+      "If I were given one more year and knew it was the last, what would I do first, and why have I not started it already?",
+      "Which good deed am I keeping for later, as though later had been promised to me?",
+      "When I resolve to change, is it a word I say, or a step I take on the same day?",
+      "What would I want to have left behind on the day I can no longer add anything to it?",
+      "Do I think of the time after death as far away, or as a door I may pass through at any hour?"
+    ],
+    "pointsBn": [
+      "যদি আমাকে আর এক বছর সময় দেওয়া হয়, আর আমি জানি এটাই শেষ বছর, তাহলে প্রথমে কী করব? আর সেটা এখনো শুরু করিনি কেন?",
+      "কোন নেক কাজটা আমি পরে করব বলে রেখে দিয়েছি, যেন পরের সময়টা আমাকে কেউ লিখে দিয়েছে?",
+      "নিজেকে বদলানোর সংকল্প যখন করি, সেটা কি শুধু মুখের কথা, নাকি সেদিনই নেওয়া একটা পদক্ষেপ?",
+      "যেদিন আর কিছুই যোগ করতে পারব না, সেদিন পেছনে কী রেখে যেতে চাইব?",
+      "মৃত্যুর পরের সময়টাকে কি আমি অনেক দূরের ব্যাপার ভাবি, নাকি এমন এক দরজা, যা দিয়ে যেকোনো মুহূর্তে পার হয়ে যেতে পারি?"
+    ],
+    "lessonEn": "The dying man begs for one more chance to do good; you still have that chance, so do today what he would ask to go back for.",
+    "lessonBn": "মৃত্যুপথযাত্রী মানুষটি নেক কাজের জন্য আর একটা সুযোগ ভিক্ষা চায়। সেই সুযোগ এখনো আপনার হাতে, তাই সে যার জন্য ফিরে আসতে চাইবে, তা আজই করুন।"
   }
 };
 
