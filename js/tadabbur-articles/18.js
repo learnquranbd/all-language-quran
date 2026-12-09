@@ -3715,6 +3715,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:69": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ten Words at the Threshold",
+          "bn": "যাত্রার মুখে দশটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Qala satajiduni in sha' Allahu sabiran wa la a'si laka amra: he said, you will find me, if Allah wills, patient, and I will not disobey you in any command. In the Arabic it is ten words, and it is the whole of Musa's (AS) answer to the double warning al-Khidr had just given him in 18:67 and 18:68: you will never manage patience with me, and how could you, over what your knowledge does not encompass? Musa does not dispute the forecast. He answers it with a promise in two parts.",
+            "bn": "কালা সাতাজিদুনী ইন শা-আল্লাহু সাবিরান ওয়া লা আ'সী লাকা আমরা: তিনি বললেন, আল্লাহ চাইলে আপনি আমাকে ধৈর্যশীল পাবেন, আর আমি আপনার কোনো নির্দেশ অমান্য করব না। আরবিতে মাত্র দশটি শব্দ। ১৮:৬৭ ও ১৮:৬৮ আয়াতে খিযির দুই দফা সতর্ক করেছিলেন: আমার সঙ্গে আপনি কিছুতেই ধৈর্য রাখতে পারবেন না, আর যে বিষয় আপনার জ্ঞানের আয়ত্তে নেই, তাতে ধৈর্য রাখবেনই বা কীভাবে? মূসা (আঃ)-এর পুরো জবাব এই দশটি শব্দ। ভবিষ্যদ্বাণী নিয়ে তিনি তর্কে যাননি। জবাব দিয়েছেন দুই অংশের এক ওয়াদায়।"
+          },
+          {
+            "en": "Al-Qurtubi glosses each part in a single phrase. The first means: I will be patient by the will of Allah. The second means: I have bound myself to obey you. The Muyassar joins them in a single plain sentence: you will find me patient over what I see from you, and I will not go against any command you give me. Set between al-Khidr's warning and the condition he lays down in 18:70, the verse is the answer on which the whole journey opens.",
+            "bn": "কুরতুবী দুই অংশের প্রতিটি ব্যাখ্যা করেন এক বাক্যে। প্রথমটির মানে: আল্লাহর ইচ্ছায় আমি ধৈর্য ধরব। দ্বিতীয়টির মানে: আপনার আনুগত্য আমি নিজের উপর বাধ্যতামূলক করে নিয়েছি। মুয়াসসার দুটোকে জুড়ে দেয় সাদামাটা এক বাক্যে: আপনার কাছ থেকে যা দেখব তাতে আমাকে ধৈর্যশীল পাবেন, আর আপনি যে নির্দেশ দেবেন তার বিরুদ্ধে যাব না। একদিকে খিযিরের সতর্কবাণী, অন্যদিকে ১৮:৭০ আয়াতে তাঁর বেঁধে দেওয়া শর্ত। মাঝখানের এই জবাবের উপর দাঁড়িয়েই পুরো যাত্রা শুরু হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bearing What Looks Wrong",
+          "bn": "ভুল মনে হলেও সয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss makes the promise heavier than it first sounds. You will find me patient, he has Musa mean, over what I see from you, even if it is contrary to what I hold to be right. And I will not disobey you: I will stop at what you command me, even if it does not agree with my own wish. On this reading Musa is not promising to agree with al-Khidr. He is promising, in advance, to bear what his own judgement may reject, and to hold back where his inclination pulls.",
+            "bn": "তাবারীর ব্যাখ্যায় ওয়াদাটা প্রথম শোনার চেয়ে অনেক ভারী হয়ে ওঠে। তাঁর মতে মূসার কথার অর্থ: আপনার কাছ থেকে যা দেখব, তা আমার কাছে সঠিক মনে হওয়া বিষয়ের বিপরীত হলেও আমাকে ধৈর্যশীল পাবেন। আর অমান্য করব না মানে: আপনি যা বলবেন, তা আমার মনের চাওয়ার সঙ্গে না মিললেও সেখানেই থেমে যাব। এ ব্যাখ্যায় মূসা খিযিরের সঙ্গে একমত হওয়ার কথা দিচ্ছেন না। কথা দিচ্ছেন, নিজের বিচারবুদ্ধি যা মেনে নেবে না তাও সইবেন, আর মন যেদিকে টানে সেখানে নিজেকে সামলাবেন।"
+          },
+          {
+            "en": "Ibn Kathir reads the two clauses the same way and adds what followed. You will find me patient, with whatever I see of your affairs; and I will not disobey you means, I will not go against you in anything. At that point, he says, al-Khidr set a condition. In his ordering the promise draws the condition out. Musa offered obedience in general terms, and al-Khidr named the one form it would have to take on this road: ask me about nothing until I speak of it first (18:70).",
+            "bn": "ইবন কাসীরও দুই অংশ একইভাবে পড়েন, আর জুড়ে দেন পরে কী হলো। আপনার যেকোনো কাজ দেখে আমাকে ধৈর্যশীল পাবেন। আর অমান্য করব না মানে, কোনো কিছুতেই আপনার বিরোধিতা করব না। তিনি বলেন, ঠিক তখনই খিযির শর্ত জুড়ে দিলেন। তাঁর সাজানো ক্রমে ওয়াদাটাই শর্তকে টেনে আনে। মূসা আনুগত্যের কথা দিয়েছিলেন সাধারণভাবে। খিযির বলে দিলেন এই পথে সেই আনুগত্য কোন রূপ নেবে: আমি নিজে না বলা পর্যন্ত আমাকে কিছু জিজ্ঞেস করবেন না (১৮:৭০)।"
+          },
+          {
+            "en": "Two kinds of patience meet in these glosses. One is the patience everyone knows: bearing loss, pain or delay. The other is rarer, patience with what one's own conscience reads as wrong. At-Tabari's wording puts Musa's promise in the second kind, and the reflection on 18:68 has already shown why that would weigh on a prophet sent with the law. What this verse adds is where the exception stands. In sha' Allah is attached to exactly the patience that would cost him most.",
+            "bn": "এই ব্যাখ্যাগুলোতে দুই রকম ধৈর্য মুখোমুখি হয়। এক রকম ধৈর্য সবার চেনা: ক্ষতি, কষ্ট বা দেরি সয়ে যাওয়া। অন্যটা বিরল। নিজের বিবেক যাকে অন্যায় বলে পড়ছে, তার সামনে ধৈর্য রাখা। তাবারীর ভাষায় মূসার ওয়াদা এই দ্বিতীয় রকমের। শরীয়ত নিয়ে প্রেরিত একজন নবীর উপর তা কেন এত ভারী, ১৮:৬৮ আয়াতের আলোচনায় তা আগেই এসেছে। এ আয়াত যোগ করে ইনশাআল্লাহর অবস্থান। যে ধৈর্যের দাম তাঁকে সবচেয়ে বেশি দিতে হবে, ঠিক তার সঙ্গেই কথাটা জোড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reply in the Prophet's Telling",
+          "bn": "নবী ﷺ-এর বর্ণনায় এই জবাব"
+        },
+        "p": [
+          {
+            "en": "The Prophet ﷺ narrated this meeting himself, and the verse's words sit inside his telling. In Sahih al-Bukhari (122), Ubayy ibn Ka'b reports it: after al-Khidr's warning, and his words about the two shares of knowledge quoted under 18:68, Musa answers, \"Allah willing, you will find me patient and I will disobey no order of yours.\" The narration moves straight on: \"So both of them set out walking along the seashore, as they did not have a boat.\" Al-Bukhari placed it in his Sahih.",
+            "bn": "এই সাক্ষাতের কাহিনি নবী ﷺ নিজে বর্ণনা করেছেন, আর আয়াতের কথাগুলো তাঁর বর্ণনার ভেতরেই আছে। সহীহ বুখারীতে (১২২) উবাই ইবন কা'ব (রাঃ) এটি বর্ণনা করেন। খিযিরের সতর্কবাণী আর দুই রকম জ্ঞানের ভাগ নিয়ে তাঁর কথার পর (যা ১৮:৬৮ আয়াতের আলোচনায় উদ্ধৃত), মূসা জবাব দেন: \"আল্লাহ চাইলে আপনি আমাকে ধৈর্যশীল পাবেন, আর আমি আপনার কোনো নির্দেশ অমান্য করব না।\" বর্ণনা তারপর সোজা এগিয়ে যায়: \"তারপর দুজনে সাগরের তীর ধরে হাঁটতে লাগলেন, কারণ তাঁদের কোনো নৌকা ছিল না।\" বুখারী এটি তাঁর সহীহ গ্রন্থে রেখেছেন।"
+          },
+          {
+            "en": "The same collection carries the story again in its chapter on this surah (4725), and there al-Khidr's condition of 18:70 comes between the promise and the walk along the shore, as it does in the Qur'an. Beyond these tellings of the whole story, none of the fetched commentaries attaches a hadith to this verse's words in particular. The narration's later lines, that Musa's first objection was forgetfulness and the Prophet's ﷺ wish that he had been more patient, belong to 18:74 and 18:77.",
+            "bn": "একই সংকলনে এই সূরার অধ্যায়ে (৪৭২৫) কাহিনিটি আবার এসেছে। সেখানে ওয়াদা আর তীর ধরে হাঁটার মাঝখানে আসে ১৮:৭০ আয়াতে খিযিরের শর্ত, কুরআনে যেমন আছে। পুরো কাহিনির এই বর্ণনাগুলো ছাড়া সংগৃহীত তাফসীরগুলোর কোনোটিই বিশেষভাবে এ আয়াতের কথার সঙ্গে কোনো হাদীস যুক্ত করেনি। বর্ণনার পরের অংশ, অর্থাৎ মূসার প্রথম আপত্তি ছিল ভুলে যাওয়া, আর নবী ﷺ-এর আকাঙ্ক্ষা যে তিনি যদি আরও ধৈর্য ধরতেন, তার আলোচনা ১৮:৭৪ ও ১৮:৭৭ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far the Exception Reaches",
+          "bn": "ইনশাআল্লাহ কতদূর ছড়ায়"
+        },
+        "p": [
+          {
+            "en": "In sha' Allah stands after the first clause, between you will find me and patient. Does it also govern the second, and I will not disobey you? Al-Qurtubi records that this was disputed. One view says it does, and compares 33:35: wa-dh-dhakirina-llaha kathiran wa-dh-dhakirat, the men who remember Allah much and the women who remember. There the object, Allah much, is said once and serves both. So here, on this view, the one exception said once stands over both halves of the promise.",
+            "bn": "ইন শা-আল্লাহ বসেছে প্রথম অংশের ভেতরে, আপনি আমাকে পাবেন আর ধৈর্যশীল, এ দুয়ের মাঝখানে। দ্বিতীয় অংশ, আমি আপনার কোনো নির্দেশ অমান্য করব না, সেটাও কি এর আওতায়? কুরতুবী জানান, এ নিয়ে মতভেদ আছে। একটা মত বলে, হ্যাঁ, আওতায় আছে। তুলনা হিসেবে আনা হয় ৩৩:৩৫: ওয়াযযাকিরীনাল্লাহা কাসীরান ওয়াযযাকিরাত, আল্লাহকে বেশি বেশি স্মরণকারী পুরুষ ও স্মরণকারী নারী। সেখানে আল্লাহকে বেশি বেশি কথাটা একবারই এসেছে, কিন্তু দুই দিকেই খাটে। এই মতে এখানেও একবার বলা ইনশাআল্লাহ ওয়াদার দুই অংশেই খাটে।"
+          },
+          {
+            "en": "The other view, as al-Qurtubi relays it, says he made the exception in patience, and was patient; he did not make it in I will not disobey you, and so he objected and asked. On this reading the questions that follow on the ship, at the boy and at the wall fall under the clause he left without an exception, not under the clause he tied to Allah's will. Al-Qurtubi sets the two views side by side, and the second needs explaining, which is where he turns next.",
+            "bn": "কুরতুবীর বর্ণনায় অন্য মতটি বলে: তিনি ধৈর্যের বেলায় ইনশাআল্লাহ বলেছিলেন, আর ধৈর্য ধরেছিলেনও। অমান্য করব না, এ কথার বেলায় ইনশাআল্লাহ বলেননি, তাই আপত্তি তুলেছেন, প্রশ্ন করেছেন। এ ব্যাখ্যায় নৌকায়, বালকের সামনে আর দেয়ালের পাশে পরের প্রশ্নগুলো পড়ে সেই অংশে, যেখানে কোনো ইনশাআল্লাহ ছিল না। আল্লাহর ইচ্ছার সঙ্গে বাঁধা অংশে নয়। কুরতুবী দুই মত পাশাপাশি রাখেন। দ্বিতীয় মতের পেছনের যুক্তিটা ব্যাখ্যা দাবি করে, আর তিনি এরপর সেদিকেই যান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Resolve Now, Patience Ahead",
+          "bn": "আজকের সংকল্প, কালকের ধৈর্য"
+        },
+        "p": [
+          {
+            "en": "Why would anyone attach the exception to one promise and not the other? Al-Qurtubi gives the answer of those he calls our scholars. Patience is a matter of the future, and a person does not know what his state will be when it comes. Not disobeying, by contrast, is something resolved upon and present now. To add an exception to it would undercut the resolve itself, as though one said, I am determined, unless I am not. The first promise looks ahead; the second is made in the present.",
+            "bn": "একটি অঙ্গীকারে ইনশাআল্লাহ জুড়ে অন্যটিতে না জোড়ার কারণ কী? কুরতুবী যাঁদের বলেন আমাদের আলিমগণ, তাঁদের জবাব আনেন। ধৈর্য ভবিষ্যতের বিষয়। সময় এলে মানুষের অবস্থা কেমন হবে, সে জানে না। অমান্য না করার ব্যাপারটা আলাদা। এর সংকল্প এখনই করা হয়ে গেছে, এখনই হাজির। এতে ইনশাআল্লাহ জুড়ে দিলে সংকল্পটাই নড়বড়ে হয়ে যায়, যেন কেউ বলছে, আমি দৃঢ়প্রতিজ্ঞ, যদি না হই। প্রথম অঙ্গীকার সামনের দিকে তাকিয়ে, দ্বিতীয়টি বর্তমানে দাঁড়িয়ে।"
+          },
+          {
+            "en": "He then offers a second way to tell the two apart. Patience is not something we acquire by our own doing, whereas committing disobedience and leaving it are both within what we acquire. One reason turns on time, the other on what lies in a person's power, and he closes, Allah knows best. Neither reason settles the first disagreement. Both are offered for the second view, and the first, that one exception covers both clauses as in 33:35, stands beside it in his commentary unrefuted.",
+            "bn": "এরপর দুটোকে আলাদা করার আরেকটা পথ তিনি দেখান। ধৈর্য এমন কিছু নয় যা আমরা নিজেদের চেষ্টায় অর্জন করি। কিন্তু নাফরমানি করা বা তা ছেড়ে দেওয়া, দুটোই আমাদের অর্জনের আওতায়। একটি যুক্তি দাঁড়িয়ে আছে সময়ের উপর, অন্যটি মানুষের সাধ্যের উপর। শেষে তিনি বলেন, আল্লাহই ভালো জানেন। কোনো যুক্তিই প্রথম মতভেদের মীমাংসা করে না। দুটোই দ্বিতীয় মতের পক্ষে আনা। আর প্রথম মত, অর্থাৎ ৩৩:৩৫ আয়াতের মতো একবারের ইনশাআল্লাহ দুই অংশেই খাটে, তাঁর তাফসীরে খণ্ডন ছাড়াই পাশে দাঁড়িয়ে থাকে।"
+          },
+          {
+            "en": "Without choosing between the views, a reader can still keep the distinction al-Qurtubi draws. Some things are in reach today: a decision not to disobey, not to cheat, not to walk away. Others come as states we cannot order up in advance, like composure on the day a shock arrives. Whatever view a reader takes of the exception, these are not alike. A decision can be made now and held firmly; a state can only be hoped for, and asked of Allah, who gives it when the day comes.",
+            "bn": "কোন মত ঠিক, তা না বেছেও কুরতুবীর টানা পার্থক্যটা পাঠক মনে রাখতে পারেন। কিছু জিনিস আজই হাতের নাগালে: নাফরমানি না করার, প্রতারণা না করার, পালিয়ে না যাওয়ার সিদ্ধান্ত। আর কিছু জিনিস আসে এমন অবস্থা হয়ে, যা আগে থেকে হুকুম দিয়ে আনা যায় না। যেমন আঘাত আসার দিনে মনের স্থিরতা। ইনশাআল্লাহর আওতা নিয়ে যে মতই হোক, দুটো এক জিনিস নয়। সিদ্ধান্ত এখনই নেওয়া যায়, শক্ত করে ধরে রাখা যায়। অবস্থার জন্য কেবল আশা করা যায়, আর আল্লাহর কাছে চাওয়া যায়। সেদিন এলে তিনিই তা দান করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Vouching for Himself",
+          "bn": "নিজের জিম্মাদার না হওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi gives the reason for the exception in one line: he made it because he did not trust himself with patience. That is no confession of weak sincerity. It is a man who has just been told twice what lies ahead declining to vouch for a state he has not yet met. The surah had already taught the same courtesy to the Prophet ﷺ in 18:23 and 18:24: never say of anything, I will do that tomorrow, without adding, if Allah wills. Musa's (AS) answer shows that teaching on a prophet's lips.",
+            "bn": "বাগাভী ইনশাআল্লাহ বলার কারণ জানান এক বাক্যে: তিনি নিজের ধৈর্যের উপর ভরসা পাননি, তাই বলেছেন। এটা আন্তরিকতার দুর্বলতার স্বীকারোক্তি নয়। সামনে কী আছে, তা একজন মানুষকে মাত্র দুবার শোনানো হয়েছে। যে অবস্থার মুখোমুখি তিনি এখনো হননি, তার জিম্মাদারি নিতে তিনি রাজি নন। এই সূরা আগেই ১৮:২৩ ও ১৮:২৪ আয়াতে নবী ﷺ-কে একই আদব শিখিয়েছে: কোনো কাজ সম্পর্কে কখনো বলবেন না, আমি কাল এটা করব, ইনশাআল্লাহ না বলে। মূসা (আঃ)-এর জবাবে সেই শিক্ষাই দেখা যায় এক নবীর মুখে।"
+          },
+          {
+            "en": "As-Sa'di separates two things the verse holds together. This, he says, was a resolve from Musa, made before the thing he would be tested with had come into being; and resolve is one thing, while the existence of patience is another. That is why, in as-Sa'di's words, Musa (AS) did not remain patient when the matter occurred. He is not calling the promise hollow. He is marking the distance between deciding today to be patient and finding patience present on the day.",
+            "bn": "আয়াত যে দুটো জিনিস একসঙ্গে ধরে রেখেছে, সা'দী সেগুলো আলাদা করে দেখান। তিনি বলেন, এটি ছিল মূসার সংকল্প, আর তা করা হয়েছিল যে বিষয় দিয়ে তাঁকে পরীক্ষা করা হবে তা ঘটার আগেই। সংকল্প একটা জিনিস, আর ধৈর্যের বাস্তবে থাকা আরেকটা জিনিস। সা'দীর ভাষায়, এ কারণেই ঘটনা যখন ঘটল, মূসা (আঃ) ধৈর্য ধরে থাকেননি। তিনি ওয়াদাকে ফাঁপা বলছেন না। দেখাচ্ছেন দুইয়ের মাঝের দূরত্ব: আজ ধৈর্য ধরার সিদ্ধান্ত নেওয়া, আর সেদিন ধৈর্যকে হাতের কাছে পাওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi's first gloss, I will be patient by the will of Allah, sits on the same line. Read together, the three commentators describe a promise that knows its limits. Musa (AS) gave everything that was his to give at that moment: a resolve, an open admission that patience was not in his keeping, and a request, folded into in sha' Allah, that Allah grant it. What the coming days would bring was left where his own words had placed it, with Allah.",
+            "bn": "কুরতুবীর প্রথম ব্যাখ্যা, আল্লাহর ইচ্ছায় আমি ধৈর্য ধরব, একই সুরে বাঁধা। তিনজন তাফসীরকারকে একসঙ্গে পড়লে এমন এক ওয়াদা চোখে পড়ে, যা নিজের সীমা জানে। সেই মুহূর্তে মূসা (আঃ)-এর হাতে যা ছিল, সবটাই তিনি দিয়েছেন। দিয়েছেন সংকল্প। খোলাখুলি মেনে নিয়েছেন যে ধৈর্য তাঁর নিজের জিম্মায় নেই। আর ইনশাআল্লাহর ভেতরে রেখে দিয়েছেন এক প্রার্থনা, আল্লাহ যেন তা দান করেন। সামনের দিনগুলো কী আনবে, তা রইল সেখানেই, যেখানে তাঁর নিজের কথা রেখে গিয়েছিল: আল্লাহর হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Made Under Orders",
+          "bn": "আদেশে আসা মানুষের ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an explains how such a promise could be given at all. Musa (AS) had been sent to al-Khidr by none but Allah, so he was at first at peace, hoping that nothing al-Khidr did would truly run against the Shari'ah, even if he could not understand it outwardly. So he promised patience. Otherwise, the tafsir adds, such a promise is not permissible for any scholar of the religion; the reflection on 18:68 takes up that point. Here what matters is where the promise drew its confidence from.",
+            "bn": "এমন ওয়াদা আদৌ কীভাবে দেওয়া গেল, মাআরিফুল কুরআন তা ব্যাখ্যা করে। মূসা (আঃ)-কে খিযিরের কাছে পাঠিয়েছিলেন আল্লাহ নিজে। তাই শুরুতে তাঁর মন ছিল নিশ্চিন্ত। আশা ছিল, খিযির যা করবেন তা বাইরে থেকে বোঝা না গেলেও আসলে শরীয়তের বিরুদ্ধে যাবে না। তাই তিনি ধৈর্যের কথা দিলেন। তাফসীরটি যোগ করে, অন্যথায় দ্বীনের কোনো আলিমের জন্য এমন ওয়াদা জায়েয নয়। সে প্রসঙ্গ ১৮:৬৮ আয়াতের আলোচনায় এসেছে। এখানে দেখার বিষয়, ওয়াদাটি ভরসা পেয়েছিল কোথা থেকে।"
+          },
+          {
+            "en": "It drew it from Him who sent him. Musa's (AS) patience was promised not on the strength of his temper but on trust in the errand Allah had given him. Then, Ma'arif continues, overtaken by his strong sense of honour for the Shari'ah, he later forgot the promise. It adds that the first event was not really that serious, since the loss to the boat's people and the risk of sinking stayed an impending danger, removed afterwards. The objections, it says earlier, came from the dictates of his mission as a prophet.",
+            "bn": "ভরসা এসেছিল যিনি পাঠিয়েছেন, তাঁর কাছ থেকে। মূসা (আঃ) ধৈর্যের কথা দিয়েছিলেন নিজের মেজাজের জোরে নয়, আল্লাহর দেওয়া দায়িত্বের উপর আস্থা রেখে। মাআরিফ এরপর বলে, শরীয়তের প্রতি তাঁর গভীর মর্যাদাবোধ তাঁকে পেয়ে বসেছিল, ফলে পরে তিনি ওয়াদার কথা ভুলে যান। সঙ্গে জানায়, প্রথম ঘটনাটা আসলে তেমন গুরুতর ছিল না। নৌকার লোকদের আর্থিক ক্ষতি বা ডুবে যাওয়ার আশঙ্কা ছিল কেবল আসন্ন বিপদ, যা পরে কেটে যায়। আর তাফসীরটি আগেই বলেছে, তাঁর আপত্তিগুলো এসেছিল নবী হিসেবে তাঁর দায়িত্বের তাগিদ থেকে।"
+          },
+          {
+            "en": "So the commentators name what followed in their own terms, and none of them calls the promise insincere. As-Sa'di says he did not remain patient once the matter came; Ma'arif says zeal for the law made him forget; on the second view al-Qurtubi relays, he kept the patience he tied to Allah's will and objected under the clause he had not. Musa's (AS) own words in 18:73 ask not to be taken to task for what he forgot. The later objections belong to 18:74 and 18:76.",
+            "bn": "পরে যা ঘটল, তাফসীরকারেরা নিজ নিজ ভাষায় তার নাম দিয়েছেন, তবে কেউই ওয়াদাকে অন্তরহীন বলেননি। সা'দী বলেন, ঘটনা আসার পর তিনি ধৈর্য ধরে থাকেননি। মাআরিফ বলে, শরীয়তের জন্য তাঁর আবেগ তাঁকে ভুলিয়ে দিয়েছিল। আর কুরতুবীর উদ্ধৃত দ্বিতীয় মতে, আল্লাহর ইচ্ছার সঙ্গে বাঁধা ধৈর্য তিনি রক্ষা করেছেন, আপত্তি তুলেছেন সেই অংশে, যেখানে ইনশাআল্লাহ ছিল না। ১৮:৭৩ আয়াতে মূসা (আঃ)-এর নিজের কথা: যা ভুলে গেছি তার জন্য আমাকে পাকড়াও করবেন না। পরের আপত্তিগুলোর আলোচনা ১৮:৭৪ ও ১৮:৭৬ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Promising Inside His Will",
+          "bn": "তাঁর ইচ্ছার ভেতরে ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif calls this a unique situation, with prophets on both sides, and says that whatever al-Khidr did, he did only by revelation. That shapes the second half of the promise. I will not disobey you was said by one prophet to a servant Allah Himself had sent him to, on an errand Allah had set. It gives no teacher, guide or leader today a claim to obedience that overrides the law, and no follower a reason to silence his conscience before what is plainly wrong. The verse records one promise, not a rule of command.",
+            "bn": "মাআরিফ একে বলে এক অনন্য পরিস্থিতি, যেখানে দুই দিকেই ছিলেন নবী। আরও বলে, খিযির যা করেছেন, কেবল ওহীর নির্দেশেই করেছেন। ওয়াদার দ্বিতীয় অংশ বুঝতে এ কথা জরুরি। আমি আপনার কোনো নির্দেশ অমান্য করব না, কথাটা একজন নবী বলেছিলেন এমন এক বান্দাকে, যাঁর কাছে আল্লাহ নিজে তাঁকে পাঠিয়েছিলেন, আল্লাহরই ঠিক করা এক কাজে। আজকের কোনো উস্তাদ, পীর বা নেতাকে এ আয়াত শরীয়তের উপরে আনুগত্য দাবির অধিকার দেয় না। কোনো অনুসারীকেও স্পষ্ট অন্যায়ের সামনে বিবেক চুপ করিয়ে রাখার অজুহাত দেয় না। আয়াতে আছে একটি ওয়াদার বিবরণ, হুকুম চালানোর কোনো নিয়ম নয়।"
+          },
+          {
+            "en": "What the verse does give every reader is a way to promise. Musa (AS) did not meet the warning with bravado, and he did not turn back from the road because it would be hard. He took on the commitment, at-Tabari's even if it differs from what I hold right included, and handed its keeping to Allah in two words. That is how a believer can promise what he cannot yet see: resolving fully, and confessing just as fully that the strength to keep it will come from Him.",
+            "bn": "তবে প্রত্যেক পাঠকের হাতে আয়াতটি তুলে দেয় ওয়াদা করার একটা ধরন। মূসা (আঃ) সতর্কবাণীর জবাবে বড়াই করেননি। পথ কঠিন হবে বলে ফিরেও যাননি। তাবারীর ভাষায়, আমার কাছে যা সঠিক তার বিপরীত হলেও, সেই শর্তসহ পুরো দায়িত্ব কাঁধে নিয়েছেন। তারপর ইন শা-আল্লাহ, এই দুই শব্দে তা রক্ষার ভার তুলে দিয়েছেন আল্লাহর হাতে। যা এখনো চোখে দেখেনি, তার ওয়াদা একজন মুমিন এভাবেই করতে পারে। সংকল্প করবে পুরোপুরি, আর ততটাই খোলাখুলি স্বীকার করবে যে তা রক্ষার শক্তি আসবে তাঁর কাছ থেকে।"
+          }
+        ]
+      }
+    ]
+  },
   "18:71": {
     "sections": [
       {

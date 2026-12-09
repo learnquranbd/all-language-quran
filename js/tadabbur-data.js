@@ -47373,6 +47373,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you have done what you can and asked Allah for mercy, trust that His answer may come as rest and shelter rather than the outcome you pictured.",
     "lessonBn": "সাধ্যমতো চেষ্টা করে আল্লাহর কাছে রহমত চাওয়ার পর ভরসা রাখুন, তাঁর জবাব হয়তো আসবে বিশ্রাম আর আশ্রয় হয়ে, আপনার কল্পনার ফল হয়ে নয়।"
+  },
+  "18:69": {
+    "reflectionEn": "Musa has just been told twice that he will not manage. You will never have patience with me, and how could you, over what your knowledge does not reach? He answers in ten words: you will find me, if Allah wills, patient, and I will not disobey you in anything. He does not argue with the warning. He sets his resolve against it and places that resolve inside the will of Allah. A few verses later the trial arrives, and the story shows how hard such a promise is to carry. Resolve is mine today; patience on the day itself is a gift I must ask for. When I promise to bear what I cannot yet see, whose strength am I leaning on?",
+    "reflectionBn": "মূসা (আঃ)-কে পরপর দুবার শুনতে হলো, আপনি পারবেন না। আমার সঙ্গে আপনি ধৈর্য রাখতে পারবেন না, আর যে বিষয় আপনার জ্ঞানের নাগালের বাইরে, তাতে ধৈর্য রাখবেনই বা কীভাবে? তিনি জবাব দিলেন দশটি শব্দে: আল্লাহ চাইলে আপনি আমাকে ধৈর্যশীল পাবেন, আর আমি আপনার কোনো নির্দেশ অমান্য করব না। সতর্কবাণী নিয়ে তিনি তর্ক করেননি। তার সামনে নিজের সংকল্প দাঁড় করিয়েছেন, আর সেই সংকল্প রেখে দিয়েছেন আল্লাহর ইচ্ছার ভেতরে। কয়েক আয়াত পরেই পরীক্ষা আসে, আর কাহিনি দেখিয়ে দেয় এমন ওয়াদা বয়ে নেওয়া কত কঠিন। সংকল্প আজ আমার হাতে। কিন্তু সেদিনের ধৈর্য এক দান, যা চেয়ে নিতে হয়। যা এখনো দেখিনি তা সইবার কথা দেওয়ার সময় আমি আসলে কার শক্তির উপর ভর করি?",
+    "pointsEn": [
+      "What have I promised lately about a future I cannot see, and was in sha' Allah in my heart or only on my tongue?",
+      "Where am I mistaking a firm resolve today for the patience I will need when the moment actually comes?",
+      "When someone warns me that I will not cope, do I argue with them, or do I ask Allah for what I lack?",
+      "Which commitment do I keep only while it suits my wishes, and which would I keep even when it does not?",
+      "When I fall short of something I promised, do I own it and ask to be excused, or act as though it was never said?"
+    ],
+    "pointsBn": [
+      "যে ভবিষ্যৎ দেখতে পাই না, তা নিয়ে সম্প্রতি কী ওয়াদা করেছি? ইনশাআল্লাহ কি তখন মনে ছিল, নাকি শুধু মুখে?",
+      "আজকের দৃঢ় সংকল্পকে কোথায় আমি ভুল করে ভাবছি সেই ধৈর্য, যা আসল মুহূর্তে লাগবে?",
+      "কেউ যখন সতর্ক করে যে আমি সামলাতে পারব না, তখন কি তার সঙ্গে তর্কে নামি, নাকি যা আমার নেই তা আল্লাহর কাছে চাই?",
+      "কোন অঙ্গীকার আমি রাখি কেবল যতক্ষণ তা আমার মনমতো, আর কোনটা রাখব মনের বিরুদ্ধে গেলেও?",
+      "দেওয়া কথা রাখতে না পারলে আমি কি তা স্বীকার করে মাফ চাই, নাকি এমন ভাব করি যেন কথাটা কখনো বলাই হয়নি?"
+    ],
+    "lessonEn": "Make your promises about the future within Allah's will: the resolve is yours today, but the patience to keep it when the moment comes is His to give.",
+    "lessonBn": "ভবিষ্যৎ নিয়ে ওয়াদা করুন আল্লাহর ইচ্ছার ভেতরে থেকে। সংকল্প আজ আপনার হাতে, কিন্তু সময় এলে তা রক্ষার ধৈর্য দেওয়ার মালিক তিনি।"
   }
 };
 
