@@ -50771,6 +50771,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do good without bargaining, carry yourself with modesty and dignity, and when a frightened person tells you their story, let your first words bring them calm.",
     "lessonBn": "দর কষাকষি ছাড়াই ভালো কাজ করুন, চলাফেরায় লজ্জা আর মর্যাদা ধরে রাখুন, আর ভীত কেউ নিজের কথা খুলে বললে আপনার প্রথম কথাটা যেন তাকে স্বস্তি দেয়।"
+  },
+  "27:78": {
+    "reflectionEn": "Some arguments do not end in this life. Two camps read the same scripture, each certain, and the years pass with nothing settled. Two verses back, the surah said the Qur'an tells the Children of Israel most of what they differ over. This verse speaks of what remains: your Lord will judge between them by His own judgement, and He is the Mighty, the Knowing. Mighty, so no one can turn His verdict back. Knowing, so He sees not only what each side said but where it came from and what it was after. That lifts a weight: I do not have to win every dispute now. It also warns me, because my motives will be weighed along with my positions.",
+    "reflectionBn": "কিছু বিতর্ক এ জীবনে শেষ হয় না। দুই দল একই কিতাব পড়ে, দুই দলই নিশ্চিত, আর বছরের পর বছর গড়িয়ে যায়, মীমাংসা আর হয় না। দুই আয়াত আগে সূরাটি জানিয়েছে, বানী ইসরাঈল যেসব বিষয়ে মতভেদ করে, কুরআন তার বেশিরভাগই তাদের সামনে খুলে বলে। এ আয়াত বলছে বাকিটুকুর কথা: তোমার প্রতিপালক তাঁর বিধান অনুযায়ী তাদের মধ্যে ফয়সালা করে দেবেন, আর তিনি প্রবল পরাক্রান্ত, সর্বজ্ঞানের অধিকারী। পরাক্রান্ত, তাই তাঁর রায় কেউ ফেরাতে পারে না। সর্বজ্ঞ, তাই কে কী বলেছে শুধু তা-ই নয়, কথাটা কোথা থেকে এল আর কীসের আশায় বলা হলো, তাও তিনি দেখেন। এতে বুক থেকে একটা ভার নামে: সব বিতর্কে আমাকে এখনই জিততে হবে না। আবার সতর্কও করে, কারণ আমার অবস্থানের সঙ্গে আমার নিয়তও মাপা হবে।",
+    "pointsEn": [
+      "Which disagreement am I carrying as though its final verdict depended on me?",
+      "If the real reasons behind a position I hold were laid open, would I be glad for them to be seen?",
+      "Where the Qur'an has already spoken on something I dispute, do I let it settle the matter, or keep arguing?",
+      "Do I ever pronounce on the final standing of another person or community, a verdict that belongs to Allah alone?",
+      "When I cannot tell who is right, do I ask Allah to guide me to the truth, or only to prove me right?"
+    ],
+    "pointsBn": [
+      "কোন বিতর্কটা আমি এমনভাবে বয়ে বেড়াচ্ছি, যেন তার শেষ রায় আমার উপরই নির্ভর করছে?",
+      "আমি যে অবস্থান আঁকড়ে আছি, তার পেছনের আসল কারণগুলো খুলে দেখানো হলে আমি কি খুশি হব?",
+      "যে বিষয়ে কুরআন আগেই কথা বলে দিয়েছে, সেখানে আমি কি তাকে মীমাংসা করতে দিই, নাকি তর্ক চালিয়েই যাই?",
+      "অন্য কোনো মানুষ বা সম্প্রদায়ের শেষ পরিণতি নিয়ে আমি কি কখনো রায় দিয়ে ফেলি, যে রায় দেওয়ার অধিকার কেবল আল্লাহর?",
+      "কে ঠিক তা বুঝতে না পারলে আমি কি আল্লাহর কাছে সত্যের দিশা চাই, নাকি শুধু চাই তিনি আমাকেই ঠিক প্রমাণ করুন?"
+    ],
+    "lessonEn": "Leave the last verdict on what people dispute to Allah, who judges by His own judgement and knows every motive; seek the truth now, and hold your own reasons to account.",
+    "lessonBn": "মানুষ যা নিয়ে বিবাদ করে, তার শেষ রায় আল্লাহর হাতে ছেড়ে দিন। তিনি নিজের বিধানে ফয়সালা করেন আর প্রতিটি নিয়ত জানেন। আপনি এখনই সত্য খুঁজুন, আর নিজের উদ্দেশ্যের হিসাব নিজেই নিন।"
   }
 };
 

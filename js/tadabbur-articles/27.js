@@ -5759,6 +5759,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:78": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Book Has Spoken",
+          "bn": "কিতাব বলার পর"
+        },
+        "p": [
+          {
+            "en": "Inna rabbaka yaqdi baynahum bi-hukmihi, wa huwa al-'Azizu al-'Alim: indeed, your Lord will judge between them by His judgement, and He is the Mighty, the Knowing. Two verses earlier the subject was a book: in 27:76 this Qur'an relates to the Children of Israel most of what they differ over, and in 27:77 it is guidance and mercy for the believers. Here the subject of the sentence changes, from inna hadha al-Qur'ana, indeed this Qur'an, to inna rabbaka, indeed your Lord.",
+            "bn": "ইন্না রাব্বাকা ইয়াকদী বাইনাহুম বিহুকমিহী, ওয়া হুওয়াল আযীযুল আলীম: তোমার প্রতিপালক তাঁর বিধান অনুযায়ী তাদের মধ্যে ফয়সালা করে দেবেন, আর তিনি প্রবল পরাক্রান্ত, সর্বজ্ঞানের অধিকারী। দুই আয়াত আগে কথা চলছিল একটি কিতাব নিয়ে। ২৭:৭৬ আয়াত বলেছে, বানী ইসরাঈল যেসব বিষয়ে মতভেদ করে, এই কুরআন তার বেশিরভাগই তাদের কাছে বর্ণনা করে। ২৭:৭৭ বলেছে, মুমিনদের জন্য তা হিদায়াত ও রহমত। এবার বাক্যের কর্তা বদলে যায়। সেখানে ছিল ইন্না হাযাল কুরআন, নিশ্চয় এই কুরআন। এখানে ইন্না রাব্বাকা, নিশ্চয় তোমার প্রতিপালক।"
+          },
+          {
+            "en": "Read in order, the verses share out the work. The word akthar, most, in 27:76 left a remainder, and this verse says who holds it: what the telling does not settle, the Lord who sent the book will decide. That is a reading of the sequence, not a line any commentator here writes, though three of them name the 'them' as the Children of Israel. The 'your' is singular, addressed to the Prophet ﷺ.",
+            "bn": "আয়াতগুলো পরপর পড়লে কাজটা যেন ভাগ হয়ে যায়। ২৭:৭৬ আয়াতের আকসার, অর্থাৎ বেশিরভাগ, শব্দটি কিছু বাকি রেখে গিয়েছিল। এ আয়াত জানিয়ে দেয় সেই বাকিটুকু কার হাতে। কিতাবের বর্ণনায় যার মীমাংসা হয়নি, কিতাব যিনি পাঠিয়েছেন সেই প্রতিপালকই তার ফয়সালা করবেন। এটা আয়াতের ক্রম থেকে আমাদের পড়া, এখানকার কোনো তাফসীরকার ঠিক এ কথা লেখেননি। তবে তাঁদের তিনজন এ আয়াতের 'তাদের' বলতে স্পষ্ট করেই বানী ইসরাঈলকে বোঝান। আর 'তোমার' সম্বোধনটি একবচন, বলা হচ্ছে নবী ﷺ-কে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Parties Left Unnamed",
+          "bn": "নামহীন পক্ষগুলো"
+        },
+        "p": [
+          {
+            "en": "Baynahum, between them, carries no name, and the commentators draw its circle at different widths. At-Tabari: between al-mukhtalifin min Bani Isra'il, those of the Children of Israel who differ. Al-Qurtubi says the same and adds the field: in what they differed over. Al-Muyassar keeps the Children of Israel and widens the circle with one word, wa-ghayrihim, and others. Al-Baghawi names no people at all: bayna al-mukhtalifin fi ad-din, between those who differ in religion.",
+            "bn": "বাইনাহুম, তাদের মধ্যে। শব্দটিতে কারও নাম নেই, আর তাফসীরকারেরা এর বৃত্ত আঁকেন ভিন্ন ভিন্ন মাপে। তাবারীর কাছে এরা আল-মুখতালিফীনা মিন বানী ইসরাঈল, বানী ইসরাঈলের মধ্যে যারা মতভেদ করেছে। কুরতুবীও একই কথা বলেন, সঙ্গে বিষয়টাও জুড়ে দেন: তারা যা নিয়ে মতভেদ করেছে, তাতে। মুয়াসসার বানী ইসরাঈলকে রেখেই একটি শব্দে বৃত্তটা বড় করে দেয়: ওয়া গাইরিহিম, এবং অন্যরাও। বাগাভী কোনো জাতির নামই নেন না: বাইনাল মুখতালিফীনা ফিদ্দীন, দ্বীনের ব্যাপারে যারা মতভেদ করে তাদের মধ্যে।"
+          },
+          {
+            "en": "As-Sa'di keeps the frame general: Allah will separate between the parties and judge between those who differ, with no people named. Even at-Tabari widens his circle when he reaches the two names: the Lord is Mighty in His vengeance on whoever is in falsehood among them, wa-min ghayrihim, and among others. So the pronoun looks back first to the people of 27:76, and several commentators let the principle run past them to all who differ over religion. Ibn Kathir names no parties; his note concerns the time.",
+            "bn": "সা'দী কথাটা শুরু থেকেই সাধারণ রাখেন: আল্লাহ পক্ষগুলোর মধ্যে বিচ্ছেদ টানবেন, মতভেদকারীদের মধ্যে রায় দেবেন। কোনো জাতির নাম তিনি নেন না। তাবারীও আল্লাহর দুই নামের ব্যাখ্যায় পৌঁছে বৃত্তটা বাড়িয়ে দেন। তিনি বলেন, তোমার রব পরাক্রান্ত, তাদের মধ্যে যে বাতিলের উপর আছে তার থেকে প্রতিশোধ নেওয়ায়, ওয়া মিন গাইরিহিম, আর অন্যদের মধ্যেও। তাহলে সর্বনামটি প্রথমে ফিরে তাকায় ২৭:৭৬ আয়াতের মানুষদের দিকে। তারপর কয়েকজন তাফসীরকার মূলনীতিটাকে তাদের ছাড়িয়ে দ্বীন নিয়ে মতভেদকারী সবার কাছে পৌঁছে দেন। ইবন কাসীর কোনো পক্ষের নাম নেন না, তাঁর মনোযোগ সময়ের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Verdict Falls",
+          "bn": "রায় নামবে কখন"
+        },
+        "p": [
+          {
+            "en": "When does the judging happen? Ibn Kathir answers with yawm al-qiyamah, and the abridged English keeps it: meaning, on the Day of Resurrection. Al-Baghawi writes the same words. Al-Qurtubi gives it as his first reading: He judges between the Children of Israel in what they differed over fi al-akhirah, in the Hereafter, requiting whoever was in the right and whoever was in falsehood. On this reading the verse points to a court that has not yet sat, where every question still open now will be heard.",
+            "bn": "ফয়সালাটা হবে কখন? ইবন কাসীরের জবাব: ইয়াওমাল কিয়ামাহ, কিয়ামতের দিন। সংক্ষিপ্ত ইংরেজি সংস্করণেও কথাটা তেমনই আছে। বাগাভীও ওই একই শব্দ লেখেন। কুরতুবী এটিকে প্রথম মত হিসেবে আনেন: বানী ইসরাঈল যা নিয়ে মতভেদ করেছে, ফিল আখিরাহ, আখিরাতে আল্লাহ তাতে তাদের মধ্যে ফয়সালা করবেন। যে হকের উপর ছিল আর যে বাতিলের উপর, দুজনকেই তিনি প্রতিদান দেবেন। এ পাঠে আয়াতটি এমন এক আদালতের দিকে ইশারা করে, যা এখনো বসেনি। আজ যত প্রশ্ন খোলা পড়ে আছে, সবগুলোর শুনানি হবে সেখানে।"
+          },
+          {
+            "en": "Al-Qurtubi then adds a second view, introduced with qila, it is said: He judges between them in this world, fa-yuzhiru ma harrafuhu, by bringing into the open what they had altered. On that view the judging is a disclosure made here, close to the telling of 27:76. At-Tabari names no time; he describes the judgement and its outcome, not its date. Yaqdi is an imperfect verb, the form Arabic uses for present and future alike, so grammar alone does not close the question. Al-Qurtubi keeps both views, and so does this page.",
+            "bn": "তারপর কুরতুবী 'কীলা', অর্থাৎ 'বলা হয়' বলে দ্বিতীয় একটি মত আনেন: আল্লাহ দুনিয়াতেই তাদের মধ্যে ফয়সালা করেন, ফা-ইউযহিরু মা হাররাফূহু, তারা যা বিকৃত করেছিল তা প্রকাশ করে দিয়ে। এ মতে ফয়সালা মানে এখানেই সত্য উন্মোচন, যা ২৭:৭৬ আয়াতের বর্ণনার কাছাকাছি। তাবারী কোনো সময়ের কথা বলেন না। তিনি ফয়সালা আর তার ফলাফল বর্ণনা করেন, তারিখ নয়। ইয়াকদী ক্রিয়াটি মুদারি', আরবিতে এ রূপ বর্তমান আর ভবিষ্যৎ দুই কালেই চলে। তাই শুধু ব্যাকরণ দিয়ে প্রশ্নটার মীমাংসা হয় না। কুরতুবী দুটি মতই রেখে দিয়েছেন, এ লেখাও তাই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By a Ruling Wholly His",
+          "bn": "রায়টা পুরোপুরি তাঁর"
+        },
+        "p": [
+          {
+            "en": "Bi-hukmihi, by His judgement. The possessive carries weight: the verdict is not borrowed from either side's case, nor from the larger party or the louder voice. Al-Baghawi calls it bi-hukmihi al-haqq, His true judgement. As-Sa'di describes it twice over: bi-hukmihi al-'adl wa-qada'ihi al-qist, by His just judgement and His equitable decree. The verse already joins two words, yaqdi and hukm, to decide and to judge, and as-Sa'di's gloss keeps both, a hukm that is just and a qada' that is fair.",
+            "bn": "বিহুকমিহী, তাঁর বিধান অনুযায়ী। এই 'তাঁর' শব্দটার ওজন আছে। রায়টা কোনো পক্ষের যুক্তি থেকে ধার করা হবে না। কোন দলে লোক বেশি, কার গলা বেশি উঁচু, তা দেখেও হবে না। বাগাভী একে বলেন বিহুকমিহিল হাক্ক, তাঁর সত্য বিধানে। সা'দী দুইভাবে বলেন: বিহুকমিহিল আদলি ওয়া কাদাইহিল কিস্ত, তাঁর ন্যায়সঙ্গত বিধানে আর তাঁর ইনসাফপূর্ণ ফয়সালায়। আয়াত নিজেই দুটি শব্দ পাশাপাশি রেখেছে, ইয়াকদী আর হুকম, মীমাংসা করা আর বিধান দেওয়া। সা'দীর ব্যাখ্যাও দুটিকেই ধরে রাখে: ন্যায়ের হুকম, ইনসাফের কাদা।"
+          },
+          {
+            "en": "At-Tabari and al-Muyassar describe the judgement by what it does. He takes vengeance on al-mubtil, whoever is in falsehood, and rewards al-muhsin, whoever did good; at-Tabari adds that this doer of good is al-muhiqq, in the right, and is given his due reward. Al-Qurtubi puts it in a single clause: He requites both the man in the right and the man in falsehood. So the judgement does not end at a finding. Both sides meet its consequences, each by what his place in the dispute has earned.",
+            "bn": "তাবারী আর মুয়াসসার রায়টা বোঝান তার কাজ দিয়ে। আল-মুবতিল, অর্থাৎ যে বাতিলের উপর আছে, তার থেকে তিনি প্রতিশোধ নেবেন। আর আল-মুহসিন, অর্থাৎ যে সৎকর্ম করেছে, তাকে প্রতিদান দেবেন। তাবারী যোগ করেন, এই সৎকর্মশীল আল-মুহিক্ক, হকের উপর আছে, আর সে তার প্রাপ্য প্রতিদান পাবে। কুরতুবী কথাটা এক বাক্যেই সারেন: হকপন্থী আর বাতিলপন্থী, দুজনকেই তিনি প্রতিদান দেবেন। তাই এ ফয়সালা কে ঠিক তা ঘোষণা করেই থেমে যায় না। দুই পক্ষই এর ফল ভোগ করবে, বিবাদে যার যে অবস্থান ছিল, সে অনুযায়ী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Proof Lies Hidden",
+          "bn": "প্রমাণ যখন আড়ালে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a line the others lack. Matters may become mushtabih, unclear, among those who differ in this world, he writes, li-khafa' ad-dalil aw li-ba'd al-maqasid, because the proof is hidden or for certain purposes; yet Allah will make plain in them al-haqq al-mutabiq li-l-waqi', the truth that matches what really is, when He judges. The first cause is honest: the evidence was hard to see. The second he leaves brief; beside his later words on the aims behind what the differing say, it most naturally means their own purposes, though he does not spell it out.",
+            "bn": "সা'দী এমন একটি কথা যোগ করেন, যা অন্যদের কাছে নেই। তিনি লেখেন, দুনিয়াতে মতভেদকারীদের মধ্যে বিষয়গুলো মুশতাবিহ, অর্থাৎ অস্পষ্ট হয়ে যেতে পারে, লিখাফাইদ দালীলি আও লিবা'দিল মাকাসিদ, প্রমাণ আড়ালে থাকার কারণে, কিংবা কোনো কোনো উদ্দেশ্যের কারণে। তবু আল্লাহ যখন ফয়সালা করবেন, তখন তাতে স্পষ্ট করে দেবেন আল-হাক্কাল মুতাবিকা লিল ওয়াকি', সেই সত্য যা বাস্তবের সঙ্গে হুবহু মেলে। প্রথম কারণে কোনো অসততা নেই, প্রমাণটাই চোখে পড়া কঠিন ছিল। দ্বিতীয়টি তিনি সংক্ষেপে রাখেন। মতভেদকারীদের কথার পেছনের লক্ষ্য নিয়ে তিনি পরে যা বলেন, তার পাশে রাখলে এর স্বাভাবিক অর্থ দাঁড়ায় তাদের নিজেদের উদ্দেশ্য। যদিও তিনি তা খুলে বলেননি।"
+          },
+          {
+            "en": "No commentator here attaches a hadith to this verse. A general narration, Sahih al-Bukhari (7169), gives the human side: the Prophet ﷺ said, \"I am only a human being, and you people (opponents) come to me with your cases; and it may be that one of you can present his case eloquently in a more convincing way than the other, and I give my verdict according to what I hear. So if ever I judge (by error) and give the right of a brother to his other (brother) then he (the latter) should not take it, for I am giving him only a piece of Fire.\"",
+            "bn": "এখানকার কোনো তাফসীরকার এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেননি। তবে একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়, ছবির মানবিক দিকটা দেখায়। সহীহ বুখারীতে (৭১৬৯) আছে, নবী ﷺ বলেছেন: \"আমি তো একজন মানুষ মাত্র। তোমরা তোমাদের বিবাদ নিয়ে আমার কাছে আসো। হতে পারে তোমাদের একজন নিজের যুক্তি অন্যজনের চেয়ে বেশি গুছিয়ে বলতে পারে, আর আমি যা শুনি সে অনুযায়ী ফয়সালা করি। তাই আমি যদি কাউকে তার ভাইয়ের হক থেকে কিছু দিয়ে ফয়সালা করি, সে যেন তা না নেয়। কেননা আমি তো তাকে আগুনের একটা টুকরাই কেটে দিচ্ছি।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "In this report from Umm Salamah (RA), the Prophet ﷺ names what any human verdict rests on: what is heard. The more eloquent party may carry a case, yet a verdict won that way gives the winner nothing that is truly his. As-Sa'di's phrase describes the other kind of verdict. Allah's judgement does not rest on who argued better; it matches what really is, and a party whose proof stayed hidden loses nothing by that when He judges.",
+            "bn": "উম্মু সালামা (রাঃ)-এর এই বর্ণনায় নবী ﷺ বলে দেন, মানুষের রায় দাঁড়িয়ে থাকে শোনা কথার উপর। যে বেশি গুছিয়ে বলতে পারে, মামলা তার দিকে যেতে পারে। তবু এভাবে জেতা রায় বিজয়ীকে এমন কিছু দেয় না, যা সত্যিই তার। সা'দীর কথা ঠিক অন্য ধরনের রায়ের ছবি আঁকে। কে কত ভালো যুক্তি দিল, আল্লাহর ফয়সালা তার উপর নির্ভর করে না। তা মেলে বাস্তবের সঙ্গে। যার প্রমাণ আড়ালে রয়ে গেছে, আল্লাহ যখন ফয়সালা করবেন, সে কারণে তার কিছুই হারাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mighty, So It Stands",
+          "bn": "পরাক্রান্ত, তাই রায় টেকে"
+        },
+        "p": [
+          {
+            "en": "The verse closes on two names, and every commentator here glosses both. Al-'Aziz first. Ibn Kathir: fi intiqamihi, in His vengeance. At-Tabari: no one can stop Him from taking vengeance when He takes it. Al-Muyassar: al-ghalib, the Prevailing, fa-la yuraddu qada'uhu, so His decree is not turned back. Al-Baghawi: al-mani', the unassailable, so no command of His is refused; al-Qurtubi joins the two, al-mani' al-ghalib, whose command is not turned back. As-Sa'di: He who subdued creation, so that they yielded to Him.",
+            "bn": "আয়াতটি শেষ হয় আল্লাহর দুটি নামে, আর এখানকার প্রত্যেক তাফসীরকার দুটিরই ব্যাখ্যা দেন। প্রথমে আল-আযীয। ইবন কাসীর: ফী ইনতিকামিহী, তাঁর প্রতিশোধ গ্রহণে। তাবারী: তিনি যখন প্রতিশোধ নেন, কেউ তাঁকে ঠেকাতে পারে না। মুয়াসসার: আল-গালিব, সবার উপর বিজয়ী, ফালা ইউরাদ্দু কাদাউহু, তাই তাঁর ফয়সালা ফেরানো যায় না। বাগাভী: আল-মানী', যাঁর নাগাল কেউ পায় না, তাই তাঁর কোনো আদেশ ফিরিয়ে দেওয়া যায় না। কুরতুবী দুটিকে একসঙ্গে রাখেন: আল-মানী'উল গালিব, যাঁর আদেশ ফেরানো যায় না। সা'দী: যিনি সৃষ্টিকুলকে বশে এনেছেন, ফলে তারা তাঁর সামনে মাথা নুইয়েছে।"
+          },
+          {
+            "en": "In a passage about disputes, that is the might that matters. Human verdicts are appealed, evaded, outlived or ignored, and a losing side can wait for another court or another generation. These glosses close those doors in turn. No one stops Him, His decree is not turned back, His command is not refused. What the differing parties never settled among themselves will be settled, and it will stand.",
+            "bn": "বিবাদের প্রসঙ্গে এই পরাক্রমই আসল কথা। মানুষের রায়ের বিরুদ্ধে আপিল হয়। কেউ রায় এড়িয়ে যায়, কেউ বিচারকের চেয়ে বেশি দিন বাঁচে, কেউ সোজা অগ্রাহ্য করে। হেরে যাওয়া পক্ষ অপেক্ষা করতে পারে অন্য আদালতের, অন্য প্রজন্মের। তাফসীরকারদের এসব ব্যাখ্যা দরজাগুলো একে একে বন্ধ করে দেয়। কেউ তাঁকে ঠেকাতে পারে না, তাঁর ফয়সালা ফেরানো যায় না, তাঁর আদেশ প্রত্যাখ্যান করা যায় না। মতভেদকারীরা নিজেরা যার মীমাংসা কখনো করতে পারেনি, তার মীমাংসা হবেই, আর তা টিকে থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing Where Words Come From",
+          "bn": "কথার উৎস যিনি জানেন"
+        },
+        "p": [
+          {
+            "en": "Then al-'Alim, the Knowing. Ibn Kathir: bi-af'al 'ibadihi wa-aqwalihim, of His servants' deeds and words; the abridged English has Who knows all that His servants do and say. Al-Muyassar: fa-la yaltabisu 'alayhi haqqun bi-batil, no truth is confused for Him with falsehood. Al-Baghawi: of their states, so nothing is hidden from Him; al-Qurtubi: He from whom nothing is hidden. At-Tabari makes it particular: He knows who among these differing people was in the right and doing good in what they differed over, and who, among others too, was in falsehood and astray from guidance.",
+            "bn": "তারপর আল-আলীম, সর্বজ্ঞ। ইবন কাসীর: বিআফআলি ইবাদিহী ওয়া আকওয়ালিহিম, তাঁর বান্দাদের কাজ ও কথা সম্পর্কে। সংক্ষিপ্ত ইংরেজি সংস্করণে আছে: তাঁর বান্দারা যা করে আর যা বলে, তিনি সব জানেন। মুয়াসসার: ফালা ইয়ালতাবিসু আলাইহি হাক্কুন বিবাতিল, তাঁর কাছে কোনো হক বাতিলের সঙ্গে গুলিয়ে যায় না। বাগাভী: তাদের অবস্থা সম্পর্কে, তাঁর কাছে কিছুই গোপন নয়। কুরতুবী: যাঁর কাছে কোনো কিছুই লুকানো নেই। তাবারী কথাটা নির্দিষ্ট করেন। এই মতভেদকারীদের মধ্যে মতভেদের বিষয়ে কে হকের উপর ছিল আর সৎকর্ম করেছে, তিনি জানেন। অন্যদের মধ্যেও কে বাতিলের উপর ছিল আর হিদায়াত থেকে বিপথে গেছে, তাও জানেন।"
+          },
+          {
+            "en": "As-Sa'di goes furthest. Al-'Alim, he says, of all things, and al-'Alim of the words of those who differ: from what they issued, and their ends and aims, wa-sa-yujazi kullan bima 'alimahu fihi, and He will requite each by what He knows of him. The Knower is then the judge of motives and not only of positions. Two people can stand on the same side of a dispute, one because the evidence convinced him and one because the side served him. A listener sees one position. The Judge of this verse sees two people.",
+            "bn": "সা'দী সবচেয়ে দূর পর্যন্ত যান। তিনি বলেন, আল্লাহ সব কিছু জানেন, আর জানেন মতভেদকারীদের কথাও: সে কথা কোথা থেকে বেরিয়েছে, তার লক্ষ্য আর উদ্দেশ্য কী। ওয়া সাইউজাযী কুল্লান বিমা আলিমাহু ফীহি, আর প্রত্যেককে তিনি প্রতিদান দেবেন তার ব্যাপারে যা জানেন সে অনুযায়ী। তাহলে সর্বজ্ঞ কেবল অবস্থানের নয়, নিয়তেরও বিচারক। একই বিবাদে দুজন মানুষ একই পক্ষে দাঁড়াতে পারে। একজন দাঁড়িয়েছে, কারণ প্রমাণ তাকে মানিয়েছে। আরেকজন দাঁড়িয়েছে, কারণ পক্ষটা তার কাজে লেগেছে। শ্রোতা দেখে একটি অবস্থান। এ আয়াতের বিচারক দেখেন দুজন মানুষ।"
+          },
+          {
+            "en": "That cuts both ways. It consoles whoever argued honestly and lost the room, for his intent is known. It warns whoever is right on paper, for standing on the correct side to win, to belong or to wound is not the same as being in the right. The two names hold the halves together: Knowing, so nothing is misjudged; Mighty, so nothing judged is undone.",
+            "bn": "কথাটা দুই দিকেই কাটে। যে সৎভাবে যুক্তি দিয়েও আসরে হেরে গেছে, তার জন্য এতে সান্ত্বনা, কারণ তার নিয়ত আল্লাহ জানেন। আর যে কাগজে-কলমে ঠিক, তার জন্য এতে সতর্কবার্তা। জেতার জন্য, দলে থাকার জন্য, কিংবা কাউকে আঘাত করার জন্য সঠিক পক্ষে দাঁড়ানো আর সত্যিই হকের উপর থাকা এক কথা নয়। দুটি নাম এই দুই দিককে একসঙ্গে ধরে রাখে। তিনি সর্বজ্ঞ, তাই কোনো কিছুর বিচার ভুল হয় না। তিনি পরাক্রান্ত, তাই যার বিচার হলো, তা আর উল্টানো যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Seat for Us",
+          "bn": "এ আসন আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. At-Tabari, al-Qurtubi and al-Muyassar read the 'them' as the Children of Israel, whom Ibn Kathir's grouped commentary calls the bearers of the Torah and the Gospel, and al-Muyassar adds others with them. The verse describes a judgement that is Allah's alone, made by His own judgement at the time He has set. It licenses no verdict, from any reader, on Jews, Christians or any person or community living today, and it invites no one to sit in that judgement on His behalf. Pronouncing the final standing of others takes a seat this verse reserves for Him.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাবারী, কুরতুবী আর মুয়াসসার আয়াতের 'তাদের' বলতে বানী ইসরাঈলকে বোঝেন। ইবন কাসীরের সম্মিলিত ব্যাখ্যায় তারা তাওরাত ও ইঞ্জিলের বাহক। মুয়াসসার তাদের সঙ্গে অন্যদেরও যোগ করে। আয়াতটি এমন এক ফয়সালার কথা বলে, যা কেবল আল্লাহর, তাঁর নিজের বিধানে, তাঁর ঠিক করা সময়ে। কোনো পাঠককে এ আয়াত ইহুদি, খ্রিস্টান বা আজ বেঁচে থাকা কোনো মানুষ কিংবা সম্প্রদায়ের উপর রায় দেওয়ার অনুমতি দেয় না। তাঁর হয়ে সেই বিচারের আসনে বসতেও কাউকে ডাকে না। অন্যদের চূড়ান্ত পরিণতি ঘোষণা করা মানে সেই আসনে বসা, যা এ আয়াত কেবল আল্লাহর জন্য রেখেছে।"
+          },
+          {
+            "en": "The passage itself shows where a believer stands. Its 'your Lord' is said to the Prophet ﷺ, and the next verse tells him what to do with it: fa-tawakkal 'ala Allah, innaka 'ala al-haqqi al-mubin, so rely upon Allah; indeed, you are upon the clear truth (27:79). The one on the clear truth is told to rely on Allah, and the final verdict between the disputing parties stays with his Lord. A believer's part in a dispute over religion is to say the truth as clearly as he can, and then to leave the last word where the verse leaves it.",
+            "bn": "গোটা অংশটাই দেখিয়ে দেয় একজন মুমিন কোথায় দাঁড়ান। 'তোমার প্রতিপালক' কথাটি নবী ﷺ-কে বলা, আর পরের আয়াত তাঁকে জানিয়ে দেয় এরপর কী করতে হবে: ফাতাওয়াক্কাল আলাল্লাহ, ইন্নাকা আলাল হাক্কিল মুবীন, কাজেই তুমি আল্লাহর উপর নির্ভর কর, তুমি তো সুস্পষ্ট সত্যের উপর আছ (২৭:৭৯)। যিনি সুস্পষ্ট সত্যের উপর আছেন, তাঁকেও বলা হলো আল্লাহর উপর নির্ভর করতে। বিবদমান পক্ষগুলোর চূড়ান্ত রায় রইল তাঁর রবের হাতেই। দ্বীন নিয়ে বিবাদে একজন মুমিনের কাজ যতটা পারা যায় স্পষ্ট করে সত্য বলা। তারপর শেষ কথাটা সেখানেই ছেড়ে দেওয়া, যেখানে আয়াত তা ছেড়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer for the Meantime",
+          "bn": "অপেক্ষার সময়ের দোয়া"
+        },
+        "p": [
+          {
+            "en": "A second general narration, also not attached to this verse, shows what to do while the verdict waits. In Sahih Muslim (770), A'isha (RA) describes how the Prophet ﷺ opened his prayer when he rose at night: \"O Allah, Lord of Gabriel, and Michael, and Israfil, the Creator of the heavens and the earth, Who knowest the unseen and the seen; Thou decidest amongst Thy servants concerning their differences. Guide me with Thy permission in the divergent views (which the people) hold about Truth, for it is Thou Who guidest whom Thou wilt to the Straight Path.\"",
+            "bn": "আরেকটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়, দেখায় রায় আসা পর্যন্ত কী করতে হয়। সহীহ মুসলিমে (৭৭০) আয়েশা (রাঃ) জানান, নবী ﷺ রাতে উঠে নামায শুরু করতেন এভাবে: \"হে আল্লাহ, জিবরাঈল, মীকাঈল ও ইসরাফীলের রব, আসমান ও যমীনের স্রষ্টা, গায়েব ও প্রকাশ্যের জ্ঞানী। তোমার বান্দারা যে বিষয়ে মতভেদ করত, তুমিই তাদের মধ্যে ফয়সালা কর। যে সত্য নিয়ে মতভেদ হয়েছে, তোমার অনুমতিতে আমাকে সেদিকে পথ দেখাও। নিশ্চয় তুমি যাকে চাও সরল পথে পরিচালিত কর।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The supplication sets the verse's truth beside a request. It tells Allah that He decides between His servants in their differences, which is what 27:78 affirms, and then asks to be guided, with His permission, to the truth in what is disputed. It does not ask to be proved right. That is the posture the verse leaves with its reader: carry the disagreement honestly, seek the truth within it, and leave the last verdict to the Mighty, the Knowing.",
+            "bn": "দোয়াটি আয়াতের সত্যের পাশে একটি চাওয়া রাখে। এতে আল্লাহকে বলা হয়, বান্দাদের মতভেদে তিনিই তাদের মধ্যে ফয়সালা করেন, ২৭:৭৮ আয়াতও এ কথাই বলে। তারপর চাওয়া হয়, যা নিয়ে বিবাদ, তার ভেতরের সত্যের দিকে তিনি যেন নিজের অনুমতিতে পথ দেখান। নিজেকে ঠিক প্রমাণ করে দেওয়ার কোনো আরজি এতে নেই। পাঠকের হাতে আয়াতটি এই অবস্থানটাই রেখে যায়: মতভেদটা সততার সঙ্গে বহন করুন, তার ভেতরে সত্য খুঁজুন, আর শেষ রায় ছেড়ে দিন সেই পরাক্রান্ত, সর্বজ্ঞের হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "27:80": {
     "sections": [
       {
