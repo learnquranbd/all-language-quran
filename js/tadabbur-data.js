@@ -49531,6 +49531,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "If you cannot yet marry, keep chaste and trust Allah's bounty; and where another's freedom or honour depends on you, help them towards it and never profit from their weakness.",
     "lessonBn": "বিয়ের সামর্থ্য না থাকলে সংযমী থাকুন, আর আল্লাহর অনুগ্রহের উপর ভরসা রাখুন। কারও মুক্তি বা সম্মান যদি আপনার উপর নির্ভর করে, তাকে সেদিকে এগিয়ে দিন, তার দুর্বলতা থেকে কখনো লাভ তুলবেন না।"
+  },
+  "24:37": {
+    "reflectionEn": "The verse does not praise people who have left the market. It praises people standing in it, with goods on the counter and a sale half made, for whom the call to prayer still weighs more than the next customer. Trade is named, and then selling, the business that fills most working days. What holds them is not dislike of earning but fear of a Day when hearts and eyes turn over, unsure which way they will be led. That fear is what makes the leaving light. So I ask where my hands are when the call comes. Do I finish the deal, the message, the page first, and pray in whatever time is left? Or does the prayer shape the hour, and the work fit around it?",
+    "reflectionBn": "এ আয়াত বাজার ছেড়ে চলে যাওয়া লোকদের প্রশংসা করে না। প্রশংসা করে তাদের, যারা বাজারের ভেতরেই দাঁড়িয়ে আছে। সামনে পণ্য সাজানো, একটা বেচাকেনা আধাআধি হয়ে আছে, তবু আযানের ডাক তাদের কাছে পরের খদ্দেরের চেয়ে ভারী। আগে ব্যবসার কথা এসেছে, তারপর আলাদা করে বেচাকেনার, যা বেশির ভাগ মানুষের কাজের দিন ভরে রাখে। তাদের ধরে রাখে উপার্জনের প্রতি বিরক্তি নয়, বরং এমন এক দিনের ভয়, যেদিন অন্তর আর চোখ উল্টেপাল্টে যাবে, কেউ জানবে না তাকে কোন দিকে নেওয়া হবে। এই ভয়ই ছেড়ে ওঠাকে হালকা করে দেয়। তাই নিজেকে জিজ্ঞেস করি, ডাক যখন আসে, আমার হাত তখন কোথায়? আগে লেনদেন, মেসেজ, পাতাটা শেষ করি, তারপর যেটুকু সময় বাকি থাকে তাতে নামায পড়ি? নাকি নামাযই সময়টাকে সাজায়, আর কাজ তার চারপাশে জায়গা করে নেয়?",
+    "pointsEn": [
+      "When the call to prayer reaches me at work, what is the first thing I insist on finishing, and does it really need finishing before I go?",
+      "Which quick gain in my day most often pushes a prayer to the edge of its time?",
+      "Do I treat my work as something Allah permits and sees, or as a separate world where His remembrance has no place?",
+      "How often do I think of the Day when hearts and eyes turn over, and does that thought make it easier for me to stand up and leave?",
+      "Who around me keeps the prayer whole in the middle of a busy trade, and what can I learn from how they arrange their day?"
+    ],
+    "pointsBn": [
+      "কাজের মাঝে যখন আযানের ডাক কানে আসে, কোন কাজটা আগে শেষ করতেই হবে বলে আমি জেদ ধরি? যাওয়ার আগে সেটা কি সত্যিই শেষ করা দরকার?",
+      "আমার দিনের কোন তাৎক্ষণিক লাভটা প্রায়ই নামাযকে তার ওয়াক্তের একেবারে শেষ প্রান্তে ঠেলে দেয়?",
+      "আমার কাজকে কি আমি এমন কিছু মনে করি যা আল্লাহ বৈধ করেছেন এবং দেখছেন? নাকি আলাদা এক জগৎ, যেখানে তাঁর জিকিরের কোনো জায়গা নেই?",
+      "যেদিন অন্তর আর চোখ উল্টেপাল্টে যাবে, সেদিনের কথা আমি কতবার ভাবি? সে ভাবনা কি আমার জন্য উঠে চলে যাওয়া সহজ করে?",
+      "আমার আশপাশে কে ব্যস্ত ব্যবসার মাঝেও নামায পুরোপুরি ঠিক রাখে? সে কীভাবে তার দিন সাজায়, তা থেকে আমি কী শিখতে পারি?"
+    ],
+    "lessonEn": "Work and trade freely, but let the call to prayer outrank the next sale, and keep the Day when hearts and eyes turn over in view so that leaving feels light.",
+    "lessonBn": "নিশ্চিন্তে কাজ আর ব্যবসা করুন, তবে আযানের ডাককে পরের বেচাকেনার চেয়ে আগে রাখুন। আর যেদিন অন্তর ও চোখ উল্টেপাল্টে যাবে, সেদিনকে চোখের সামনে রাখুন, তাহলে ছেড়ে ওঠা হালকা লাগবে।"
   }
 };
 

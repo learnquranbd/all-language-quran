@@ -2703,6 +2703,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:37": {
+    "sections": [
+      {
+        "h": {
+          "en": "Who Fills the Raised Houses",
+          "bn": "সমুন্নত ঘরগুলো যাদের দিয়ে ভরা"
+        },
+        "p": [
+          {
+            "en": "Rijalun la tulhihim tijaratun wa la bay'un 'an dhikri llah: men whom neither trade nor sale distracts from the remembrance of Allah. The sentence does not begin here. 24:36 has just named the houses which Allah permitted to be raised, with His name remembered in them and glorification there in the mornings and the evenings. This verse says who does the glorifying, and 24:38 completes the thought: that Allah may reward them for the best of what they did and give them more from His bounty.",
+            "bn": "রিজালুন লা তুলহীহিম তিজারাতুন ওয়ালা বাইউন আন যিকরিল্লাহ: এমন পুরুষেরা, ব্যবসা বা বেচাকেনা যাদের আল্লাহর জিকির থেকে ভুলিয়ে রাখে না। বাক্যটা কিন্তু এখান থেকে শুরু হয়নি। ঠিক আগে ২৪:৩৬ আয়াতে সেই ঘরগুলোর কথা এসেছে, আল্লাহ যেগুলোকে উঁচু করার অনুমতি দিয়েছেন, যেখানে তাঁর নাম নেওয়া হয়, সকাল-সন্ধ্যায় তাঁর তাসবীহ পড়া হয়। কারা সেই তাসবীহ পড়ে, এ আয়াত তা বলে দেয়। আর ২৪:৩৮ কথাটা শেষ করে: যাতে আল্লাহ তাদের সেরা আমলের প্রতিদান দেন এবং নিজ অনুগ্রহে আরও বাড়িয়ে দেন।"
+          },
+          {
+            "en": "As-Sa'di reads the link plainly: Allah is glorified in those houses by men who do not prefer to their Lord a world of pleasures, or a trade and earnings that keep them from Him. At-Tabari says the same: these are the men who pray in the mosques Allah permitted to be raised. Ibn Kathir, in the abridged English, reads the lamp before this as the believer's heart, and says Allah then states where it belongs: in the mosques.",
+            "bn": "সা'দী সংযোগটা সহজভাবে পড়েন: ওই ঘরগুলোতে আল্লাহর তাসবীহ পড়ে এমন পুরুষেরা, যারা ভোগে ভরা দুনিয়াকে, কিংবা তাঁর কাছ থেকে সরিয়ে রাখে এমন ব্যবসা আর রোজগারকে নিজের রবের উপরে স্থান দেয় না। তাবারীও একই কথা বলেন: এরা সেই লোক, যারা আল্লাহর অনুমতিতে উঁচু করা মসজিদগুলোতে নামায পড়ে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ আগের প্রদীপটিকে মুমিনের অন্তর হিসেবে পড়ে। তারপর বলে, আল্লাহ এবার জানিয়ে দিলেন সেই অন্তরের ঠিকানা কোথায়: মসজিদে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Word Is Men",
+          "bn": "শব্দটা কেন পুরুষ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a ruling from rijal: because Allah named men and singled them out, women have no share in the mosques in this sense, since neither the Friday prayer nor the congregation is required of them, and their prayer at home is better. He cites Abu Dawud: \"‘Abd Allah (b. Mas’ud) reported the prophet (ﷺ) as saying; it is more excellent for a woman to pray in her house than in her courtyard, and more excellent for her to pray in her private chamber than in her house.\" Abu Dawud (570) gives it no grading.",
+            "bn": "রিজাল শব্দ থেকে কুরতুবী একটি বিধান বের করেন। আল্লাহ পুরুষদের নাম নিয়ে তাদের আলাদা করে উল্লেখ করেছেন, তাই তাঁর মতে এই অর্থে মসজিদে নারীদের কোনো অংশ নেই। কারণ জুমা বা জামাআত তাদের উপর বাধ্যতামূলক নয়, আর ঘরে নামায পড়াই তাদের জন্য উত্তম। সমর্থনে তিনি আবু দাউদের বর্ণনা আনেন। আবদুল্লাহ ইবন মাসউদ (রাঃ) নবী ﷺ থেকে বর্ণনা করেন: \"নারীর জন্য তার উঠানে নামায পড়ার চেয়ে ঘরে পড়া উত্তম, আর ঘরে পড়ার চেয়ে তার নিভৃত কামরায় পড়া উত্তম।\" (আমাদের অনুবাদ) আবু দাউদ (৫৭০) এর কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "Al-Baghawi gives the same reason under \"it is said\". Ma'arif al-Qur'an reads a hint in the word and relays a narration from Umm Salama through Ahmad and al-Bayhaqi, which is only mentioned here. A few entries earlier, Abu Dawud (567) records, with no grading, a narration no tafsir here attaches to this verse: \"Ibn ‘Umar reported the Messenger of Allah (ﷺ) as saying; Do not prevent your women from visiting the mosque; but their houses are better for them (for praying).\" These are readings of one word, about what is required and what is preferred. The verse licenses no one to bar a woman from a mosque.",
+            "bn": "বাগাভী \"বলা হয়\" বলে একই কারণ দেন। মাআরিফুল কুরআন শব্দটিতে ইঙ্গিত দেখে, আর আহমাদ ও বায়হাকীর সূত্রে উম্মে সালামা (রাঃ)-এর একটি বর্ণনা আনে। এখানে সেটি কেবল উল্লেখ করা হলো। এর কয়েকটি বর্ণনা আগে আবু দাউদ (৫৬৭) কোনো মান উল্লেখ না করে আরেকটি হাদীস এনেছেন, যা এখানকার কোনো তাফসীর এ আয়াতের সঙ্গে যুক্ত করেনি। ইবন উমার (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"তোমাদের নারীদের মসজিদে যেতে বাধা দিয়ো না, তবে তাদের ঘরই তাদের জন্য উত্তম।\" (আমাদের অনুবাদ) এগুলো একটি শব্দের ব্যাখ্যা, কী বাধ্যতামূলক আর কী উত্তম সে আলোচনা। কোনো নারীকে মসজিদে যেতে বাধা দেওয়ার অনুমতি এ আয়াত কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Trade Named, Then Sale",
+          "bn": "আগে ব্যবসা, তারপর বেচাকেনা"
+        },
+        "p": [
+          {
+            "en": "Why both words, when trade already includes selling? Al-Qurtubi and al-Baghawi both say trade is singled out because it is the greatest thing that occupies a person away from prayer. Each then answers that trade here means buying, since selling is named after it. Al-Qurtubi reports this from al-Waqidi, and both point to 62:11, where people saw a trade or an amusement and broke away towards it; al-Baghawi says that trade too means buying. A second answer divides the people rather than the deal.",
+            "bn": "ব্যবসার মধ্যে তো বিক্রিও পড়ে, তাহলে দুটো শব্দ কেন? কুরতুবী ও বাগাভী দুজনেই বলেন, ব্যবসাকে আলাদা করে বলা হয়েছে কারণ মানুষকে নামায থেকে সবচেয়ে বেশি আটকে রাখে এটাই। তারপর দুজনেরই জবাব, এখানে ব্যবসা মানে কেনা, কারণ বিক্রির কথা পরে আলাদা এসেছে। কুরতুবী কথাটা ওয়াকিদী থেকে বর্ণনা করেন। দুজনেই ৬২:১১ আয়াতের দিকে ইঙ্গিত করেন, যেখানে লোকেরা ব্যবসা বা তামাশা দেখে সেদিকে ছুটে গিয়েছিল। বাগাভী বলেন, সেখানেও ব্যবসা মানে কেনা। দ্বিতীয় জবাবটি লেনদেনকে নয়, মানুষকে ভাগ করে।"
+          },
+          {
+            "en": "Al-Kalbi, in al-Qurtubi, says the traders are importers who travel with goods and the sellers are those who stay put; al-Baghawi gives al-Farra' in nearly the same terms. As-Sa'di reads it as general then particular: trade covers every earning that seeks a return, and sale is named on its own because it occupies people most. Ma'arif al-Qur'an adds that a trade venture may bring its profit late, while a sale puts the gain in the hand at once, so even the quickest gain does not outweigh prayer for these men.",
+            "bn": "কুরতুবীতে কালবীর মত হলো, তাজির মানে যারা পণ্য নিয়ে সফর করে বাইরে থেকে আসে, আর বিক্রেতা মানে যারা এক জায়গায় থাকে। বাগাভী ফাররার কথা আনেন প্রায় একই ভাষায়। সা'দী একে পড়েন আগে সাধারণ, পরে বিশেষ হিসেবে। বিনিময়ের আশায় যত রোজগার, সবই ব্যবসার মধ্যে পড়ে। আর বেচাকেনার কথা আলাদা করে এসেছে, কারণ মানুষ সবচেয়ে বেশি ব্যস্ত থাকে এতেই। মাআরিফুল কুরআন যোগ করে, ব্যবসার লাভ অনেক সময় আসে দেরিতে, কিন্তু বিক্রিতে লাভ সঙ্গে সঙ্গে হাতে আসে। তবু সবচেয়ে তাড়াতাড়ি আসা লাভও এই লোকদের কাছে নামাযের চেয়ে ভারী নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Earning Without Being Held",
+          "bn": "রোজগার আছে, বাঁধন নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di is direct: even if these men trade, buy and sell, there is nothing wrong in that. What the verse denies is that they put trade first and prefer it to the remembrance of Allah, the prayer and the zakah. They made obedience to Allah the goal of what they want, and pushed away whatever stood between them and it. Ibn Kathir sets the verse beside 63:9, let not your wealth and children distract you from the remembrance of Allah, and 62:9, hasten to the remembrance of Allah and leave off selling.",
+            "bn": "সা'দী সোজা কথা বলেন: এই লোকেরা ব্যবসা করলেও, কেনাবেচা করলেও তাতে কোনো দোষ নেই। আয়াত যা অস্বীকার করছে তা হলো, তারা ব্যবসাকে আল্লাহর জিকির, নামায আর যাকাতের আগে রাখে না, এর উপরে প্রাধান্য দেয় না। আল্লাহর আনুগত্যকেই তারা নিজেদের চাওয়ার লক্ষ্য বানিয়েছে, আর মাঝখানে যা-ই বাধা হয়ে দাঁড়িয়েছে, ঠেলে সরিয়ে দিয়েছে। ইবন কাসীর আয়াতটিকে রাখেন ৬৩:৯ আয়াতের পাশে, যেখানে বলা হয়েছে, ধনসম্পদ আর সন্তান যেন তোমাদের আল্লাহর জিকির থেকে ভুলিয়ে না রাখে। আর ৬২:৯ আয়াতের পাশে: আল্লাহর জিকিরের দিকে দ্রুত যাও, বেচাকেনা ছেড়ে দাও।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing Ruh al-Ma'ani, says most of the Companions worked as traders or craftsmen, since the quality only means something for people in the market. Ibn Kathir relays from Ibn Abi Hatim a saying of Abu d-Darda': he stood on these steps trading, earning 300 dinars a day, and attended the prayer in the mosque daily; he did not say that was unlawful, but he loved to be among those Allah described here. Matar al-Warraq, in Ibn Kathir, says that when one of them heard the call with his scale in his hand, he lowered it and came to the prayer.",
+            "bn": "রূহুল মাআনীর বরাতে মাআরিফুল কুরআন বলে, সাহাবীদের বেশির ভাগই ছিলেন ব্যবসায়ী বা কারিগর, কারণ এই গুণের অর্থ থাকে কেবল বাজারে কাজ করা মানুষের বেলায়। ইবন কাসীর ইবন আবী হাতিম থেকে আবুদ দারদা (রাঃ)-এর একটি উক্তি আনেন। তিনি এই সিঁড়ির উপর দাঁড়িয়ে ব্যবসা করতেন, দিনে ৩০০ দিনার লাভ করতেন, আর প্রতিদিন মসজিদে নামাযে হাজির থাকতেন। তিনি বলেছেন, আমি এটাকে হারাম বলছি না, তবে আমি চাই তাদের একজন হতে, যাদের কথা আল্লাহ এখানে বলেছেন। ইবন কাসীরে মাতার আল-ওয়াররাকের কথাও আছে: কারও হাতে দাঁড়িপাল্লা থাকা অবস্থায় আযান শুনলে সে তা নামিয়ে রেখে নামাযে চলে আসত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shutters Down at the Iqama",
+          "bn": "ইকামতে দোকানের ঝাঁপ বন্ধ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives, through 'Amr ibn Dinar from Salim, that 'Abdullah ibn 'Umar was in the market when the prayer was called; the people closed their shops and went into the mosque, and Ibn 'Umar said: about them it came down. Ibn Kathir names Ibn Abi Hatim and Ibn Jarir for it, al-Baghawi and al-Qurtubi carry it too, and none of them grades it. In the at-Tabari text fetched for this verse, though, the report through 'Amr is Salim's own remark on seeing the market rise for the prayer: these are the ones Allah mentioned in His Book.",
+            "bn": "ইবন কাসীর আমর ইবন দীনার থেকে, তিনি সালিম থেকে বর্ণনা করেন: আবদুল্লাহ ইবন উমার (রাঃ) একবার বাজারে ছিলেন। নামাযের ইকামত হলো, লোকেরা দোকান বন্ধ করে মসজিদে ঢুকে গেল। ইবন উমার (রাঃ) বললেন, এদের ব্যাপারেই আয়াতটি নাযিল হয়েছে। ইবন কাসীর এর উৎস হিসেবে ইবন আবী হাতিম ও ইবন জারীরের নাম নেন। বাগাভী ও কুরতুবীতেও বর্ণনাটি আছে, কেউই এর মান উল্লেখ করেননি। তবে এ আয়াতের জন্য সংগ্রহ করা তাবারীর লেখায় আমরের সূত্রের বর্ণনাটি সালিমের নিজের কথা। বাজারের লোকদের নামাযের জন্য উঠে যেতে দেখে তিনি বলেছিলেন, এরাই তারা, যাদের কথা আল্লাহ তাঁর কিতাবে বলেছেন।"
+          },
+          {
+            "en": "Ibn 'Umar's words are a Companion's comment given without grading, so this article does not treat them as an established occasion of revelation; the verse's place is already fixed by 24:36. At-Tabari and Ibn Kathir carry a similar remark from Ibn Mas'ud through a link left unnamed. Al-Qurtubi relays, with no source, words raised to the Prophet ﷺ about travellers seeking Allah's bounty, and under \"it is said\" a story of a seller and a swordsmith in the Prophet's time. These are only noted. No tafsir fetched attaches a sound hadith to this part of the verse.",
+            "bn": "ইবন উমার (রাঃ)-এর কথাটি এক সাহাবীর মন্তব্য, মান ছাড়াই এসেছে। তাই এ লেখা একে প্রতিষ্ঠিত শানে নুযূল হিসেবে ধরছে না। আয়াতের অবস্থান তো ২৪:৩৬ আয়াতেই ঠিক হয়ে আছে। তাবারী ও ইবন কাসীর ইবন মাসউদ (রাঃ) থেকেও একই রকম মন্তব্য আনেন, তবে মাঝের বর্ণনাকারীর নাম নেই। কুরতুবী কোনো সূত্র ছাড়া নবী ﷺ-এর নামে একটি কথা আনেন, আল্লাহর অনুগ্রহের খোঁজে সফরকারীদের ব্যাপারে। আবার \"বলা হয়\" বলে নবীযুগের এক বিক্রেতা ও এক তলোয়ার-কারিগরের কাহিনিও আনেন। এগুলো শুধু উল্লেখ করা হলো। সংগৃহীত কোনো তাফসীর আয়াতের এ অংশের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remembrance or the Prayer Itself",
+          "bn": "জিকির, নাকি স্বয়ং নামায"
+        },
+        "p": [
+          {
+            "en": "What is the remembrance of Allah here? At-Tabari and Ibn Kathir give Ibn 'Abbas, through 'Ali ibn Abi Talha: the prescribed prayer. Ibn Kathir adds ar-Rabi' ibn Anas and Muqatil ibn Hayyan for the same, and as-Suddi: the prayer in congregation. Al-Qurtubi calls the phrase disputed. 'Ata' said it means attending the prayer, and Ibn 'Abbas said so too, adding: the prescribed prayer. Yahya ibn Sallam mentioned the call to prayer. Another view is remembering Him by His most beautiful names, affirming His oneness and glorifying Him.",
+            "bn": "এখানে আল্লাহর জিকির বলতে কী বোঝানো হয়েছে? তাবারী ও ইবন কাসীর আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর মত আনেন: ফরয নামায। ইবন কাসীর যোগ করেন, রাবী ইবন আনাস ও মুকাতিল ইবন হাইয়ানেরও এ মত, আর সুদ্দী বলেছেন: জামাআতের নামায। কুরতুবী বলেন, এ অংশের অর্থ নিয়ে মতভেদ আছে। আতার মতে এর মানে নামাযে হাজির হওয়া, ইবন আব্বাস (রাঃ)-ও তা বলেছেন, সঙ্গে যোগ করেছেন: ফরয নামায। ইয়াহইয়া ইবন সাল্লাম উল্লেখ করেছেন আযানের কথা। আরেক মত হলো, তাঁর সুন্দরতম নামগুলো দিয়ে তাঁকে স্মরণ করা, তাঁর একত্ব ঘোষণা আর মহিমা বর্ণনা করা।"
+          },
+          {
+            "en": "Then al-Qurtubi argues from the next words, wa iqami s-salah: their presence shows the remembrance meant is something other than the prayer, or the verse would repeat itself. Al-Baghawi reads it the other way. For him the remembrance is the five prayers, and the prayer is named again because iqam means guarding the appointed times: whoever delays the prayer past its time is not among those who establish it. At-Tabari reads iqam as performing the prayer with its limits in its times. The two readings stand side by side.",
+            "bn": "এরপর কুরতুবী পরের শব্দ ওয়া ইকামিস সালাহ থেকে যুক্তি দেন। এ শব্দ থাকায় বোঝা যায়, এখানে জিকির বলতে নামায ছাড়া অন্য কিছু বোঝানো হয়েছে, নইলে একই কথার পুনরাবৃত্তি হতো। বাগাভী পড়েন উল্টো দিক থেকে। তাঁর মতে জিকির মানে পাঁচ ওয়াক্ত নামায। নামাযের কথা আবার এসেছে, কারণ ইকাম মানে নির্ধারিত ওয়াক্তের হেফাজত। যে নামাযকে ওয়াক্ত পার করে পিছিয়ে দেয়, সে নামায কায়েমকারীদের মধ্যে গণ্য নয়। তাবারী ইকামের অর্থ করেন, নামাযকে তার সীমারেখাসহ ওয়াক্তমতো আদায় করা। দুটি ব্যাখ্যাই পাশাপাশি থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Zakah With an Empty Purse",
+          "bn": "খালি থলেতেও যাকাত"
+        },
+        "p": [
+          {
+            "en": "Wa ita'i z-zakah: and the giving of zakah. Al-Qurtubi gives al-Hasan's view that this is the obligatory zakah. Al-Baghawi reads it the same way and relays from Ibn 'Abbas that when the time for paying it came, they did not hold it back; he adds, under \"it is said\", that it means righteous deeds. The Muyassar keeps to the plain sense: giving zakah to those entitled to it. On this reading the verse pictures men with money passing through their hands who still pay what is due.",
+            "bn": "ওয়া ঈতাইয যাকাহ: আর যাকাত প্রদান। কুরতুবী হাসানের মত আনেন, এটি ফরয যাকাত। বাগাভীও তাই পড়েন এবং ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: যাকাত আদায়ের সময় এলে তারা তা আটকে রাখত না। \"বলা হয়\" বলে তিনি আরেকটি মতও আনেন, এর মানে সৎকর্ম। মুয়াসসার সরল অর্থেই থাকে: হকদারদের কাছে যাকাত পৌঁছে দেওয়া। এ ব্যাখ্যায় আয়াতের ছবি হলো, যাদের হাত দিয়ে টাকা আসা-যাওয়া করে, তারাও পাওনা যাকাত ঠিকঠাক আদায় করে।"
+          },
+          {
+            "en": "At-Tabari opens differently: it is said that it means making obedience to Allah sincere. He brings Ibn 'Abbas, through 'Ali ibn Abi Talha, gathering verses where zakah appears, among them 19:55, 19:31, 24:21 and 19:13, and saying that by zakah he means obedience to Allah and sincerity. Al-Qurtubi gives Ibn 'Abbas the same sense with a reason: since not every believer has wealth. So al-Baghawi on one side, and at-Tabari and al-Qurtubi on the other, relay Ibn 'Abbas in two directions; this article leaves the reports as they stand.",
+            "bn": "তাবারী শুরু করেন ভিন্নভাবে: বলা হয়, এর অর্থ আল্লাহর আনুগত্যকে খাঁটি করা। তিনি আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন। ইবন আব্বাস যাকাত শব্দ আছে এমন কয়েকটি আয়াত একসঙ্গে উল্লেখ করেন, যেমন ১৯:৫৫, ১৯:৩১, ২৪:২১ ও ১৯:১৩, তারপর বলেন, যাকাত বলতে আল্লাহর আনুগত্য ও ইখলাস বোঝানো হয়েছে। কুরতুবীও ইবন আব্বাস (রাঃ) থেকে একই অর্থ আনেন, সঙ্গে কারণও দেন: সব মুমিনের তো সম্পদ থাকে না। ফলে একদিকে বাগাভী, অন্যদিকে তাবারী ও কুরতুবী ইবন আব্বাস (রাঃ)-কে দুই রকমভাবে বর্ণনা করেন। এ লেখা বর্ণনাগুলোকে যেমন আছে তেমনই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Day That Overturns Hearts",
+          "bn": "যেদিন অন্তর উল্টে যায়"
+        },
+        "p": [
+          {
+            "en": "Yakhafuna yawman tataqallabu fihi l-qulubu wa l-absar: they fear a Day in which hearts and eyes turn about. At-Tabari, with Zayd ibn Aslam, says it is the Day of Resurrection: hearts turn from its terror between hope of rescue and dread of ruin, and eyes look to which side they will be taken, right or left, and from which side their books will come. The Muyassar says much the same. Ibn Kathir ties it to the force of the fright, beside 40:18, hearts at the throats, and 14:42, eyes that stare.",
+            "bn": "ইয়াখাফূনা ইয়াওমান তাতাকাল্লাবু ফীহিল কুলূবু ওয়াল আবসার: তারা ভয় করে এমন এক দিনকে, যেদিন অন্তর আর দৃষ্টি উল্টেপাল্টে যাবে। তাবারী, যায়দ ইবন আসলামের সঙ্গে, বলেন এটি কিয়ামতের দিন। সেদিনের বিভীষিকায় অন্তর দোল খাবে মুক্তির আশা আর ধ্বংসের ভয়ের মাঝে। চোখ খুঁজবে, তাদের কোন দিকে নেওয়া হবে, ডানে না বামে, আর আমলনামা আসবে কোন দিক থেকে। মুয়াসসারও প্রায় একই কথা বলে। ইবন কাসীর একে আতঙ্কের তীব্রতার সঙ্গে যুক্ত করেন, পাশে রাখেন ৪০:১৮, যেখানে অন্তর কণ্ঠনালীতে এসে ঠেকে, আর ১৪:৪২, যেখানে চোখ স্থির হয়ে থাকে।"
+          },
+          {
+            "en": "Al-Qurtubi says the hearts and eyes meant are the disbelievers': hearts torn up to the throats, neither going back nor coming out, eyes blind after seeing. Al-Baghawi gives a similar picture under \"it is said\". Both also give a reading of realisation. In al-Baghawi, hearts turn from the shirk and disbelief they held, and eyes open from their coverings; in al-Qurtubi, the doubters see certainty, like 50:22, though it will not help them then. He adds the sense of being turned over on the Fire, after 33:66 and 6:110. Whose hearts, and what turns them, is left open here.",
+            "bn": "কুরতুবী বলেন, এখানে কাফিরদের অন্তর ও চোখের কথা। তাদের অন্তর উপড়ে কণ্ঠনালী পর্যন্ত উঠে আসবে, ফিরেও যাবে না, বেরিয়েও যাবে না। আর চোখ দেখতে দেখতে অন্ধ হয়ে যাবে। বাগাভীও \"বলা হয়\" বলে একই রকম ছবি দেন। দুজনেই আরেকটি ব্যাখ্যা দেন, যেখানে পরিবর্তনটা উপলব্ধির। বাগাভীতে, দুনিয়ায় যে শিরক আর কুফর অন্তরে ছিল তা থেকে অন্তর ফিরে যাবে, চোখের পর্দা খুলে যাবে। কুরতুবীতে, সন্দেহকারীরা সুনিশ্চিত সত্য দেখবে, যেমন ৫০:২২ আয়াতে আছে, তবে তখন তাতে লাভ হবে না। তিনি আগুনের উপর উল্টানোর অর্থও আনেন, ৩৩:৬৬ ও ৬:১১০ আয়াতের আলোকে। কাদের অন্তর আর কী তাকে উল্টায়, সে প্রশ্ন এখানে খোলাই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear That Lightens the Leaving",
+          "bn": "যে ভয় ছেড়ে ওঠা সহজ করে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains why the fear is named at all. Leaving the world is hard for most souls, the love of earning through every kind of trade is dear to them, and putting Allah's right ahead of it takes effort. So Allah mentioned what would call them to it, by hope and by warning: they fear a Day that turns hearts and eyes from the force of its terror. Because they feared that Day, he says, the work became easy for them, and so did leaving whatever distracts from it.",
+            "bn": "ভয়ের কথা কেন এল, সা'দী তা ব্যাখ্যা করেন। দুনিয়া ছাড়া বেশির ভাগ মানুষের জন্য কঠিন। নানা রকম ব্যবসায় রোজগারের ভালোবাসা মনের কাছে প্রিয়, আর তার আগে আল্লাহর হককে রাখতে কষ্ট করতে হয়। তাই আল্লাহ এমন কিছুর কথা বললেন, যা তাদের সেদিকে ডাকে, আশা জাগিয়ে আর সতর্ক করে: তারা এমন এক দিনকে ভয় করে, যার প্রচণ্ড বিভীষিকায় অন্তর আর চোখ উল্টে যায়। সা'দী বলেন, সেই দিনকে তারা ভয় করেছিল বলেই আমল তাদের কাছে সহজ হয়ে গেছে, আর যা আমল থেকে ভুলিয়ে রাখে তা ছেড়ে দেওয়াও।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds that these men, though busy with obedience and remembrance, do not grow careless or think themselves free of fear; the fear of the reckoning stays with them, the fruit of the light of guidance named in 24:35. Ibn Kathir sets beside the verse 76:8 to 76:12, those who feed others for Allah's Face and say they fear from their Lord a grim, distressful Day. And 24:38 shows where the fear leads: reward for the best of what they did, and more. A few verses on, 24:41 widens the glorifying to all in the heavens and the earth.",
+            "bn": "মাআরিফুল কুরআন যোগ করে, আনুগত্য আর জিকিরে ব্যস্ত থেকেও এই লোকেরা গাফেল হয় না, নিজেদের ভয়মুক্তও মনে করে না। হিসাবের ভয় তাদের মনে থেকেই যায়, আর এটাই ২৪:৩৫ আয়াতে বলা হেদায়াতের আলোর ফল। ইবন কাসীর আয়াতটির পাশে রাখেন ৭৬:৮ থেকে ৭৬:১২, যেখানে কিছু লোক আল্লাহর সন্তুষ্টির জন্য অন্যকে খাওয়ায় আর বলে, তারা তাদের রবের কাছ থেকে এক ভয়ংকর, কঠিন দিনের ভয় করে। আর ২৪:৩৮ দেখায়, এই ভয় কোথায় নিয়ে যায়: সেরা আমলের প্রতিদানে, তারও বেশি কিছুতে। কয়েক আয়াত পরে ২৪:৪১ তাসবীহের দৃশ্যকে আসমান ও যমীনের সবার মধ্যে ছড়িয়ে দেবে।"
+          }
+        ]
+      }
+    ]
+  },
   "24:39": {
     "sections": [
       {
