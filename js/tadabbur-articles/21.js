@@ -2631,6 +2631,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:37": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Jibe and the Dare",
+          "bn": "বিদ্রূপ আর চ্যালেঞ্জের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "This verse stands between two scenes. In 21:36 the disbelievers see the Prophet ﷺ and mock him: is this the man who speaks of your gods? In 21:38 they ask, when is this promise, if you are truthful? Between the jibe and the dare come eight Arabic words: man was created of haste; I will show you My signs, so do not ask Me to hurry. The Muyassar names the setting: Quraysh hastened the punishment and found it slow, so Allah warned them that He would show them what they were hurrying.",
+            "bn": "আয়াতটি দাঁড়িয়ে আছে দুটি দৃশ্যের মাঝখানে। ২১:৩৬ আয়াতে কাফিররা নবী ﷺ-কে দেখে তাঁকে নিয়ে তামাশা করে: এ-ই কি সে, যে তোমাদের দেবতাদের কথা বলে বেড়ায়? ২১:৩৮ আয়াতে তারা জিজ্ঞেস করে: তোমরা সত্যবাদী হলে বলো, এই প্রতিশ্রুতি কবে আসবে? ঠাট্টা আর চ্যালেঞ্জের মাঝখানে আসে আরবির আটটি শব্দ: মানুষকে সৃষ্টি করা হয়েছে তাড়াহুড়া দিয়ে; শীঘ্রই আমি তোমাদের আমার নিদর্শন দেখাব, কাজেই আমাকে তাড়া দিয়ো না। মুয়াসসার প্রেক্ষাপটটা সোজা ভাষায় বলে দেয়। কুরাইশ আযাবের জন্য তাড়াহুড়া করছিল, আর আযাব আসতে দেরি হচ্ছে বলে মনে করছিল। তাই আল্লাহ তাদের সতর্ক করলেন, যার জন্য তারা তাড়া দিচ্ছে, তা তিনি তাদের দেখাবেনই।"
+          },
+          {
+            "en": "No established occasion of revelation comes with the verse in the commentaries read for it. Al-Baghawi and al-Qurtubi each report, under the words it is said, that it came down about an-Nadr ibn al-Harith, and al-Baghawi's main line is simply that the idolaters used to hasten the punishment, saying, rain stones on us from the sky. So the verse is best read where it sits, as Allah's reply inside a running exchange. Its first half names something in the one who asks, and its second half answers the asking.",
+            "bn": "এ আয়াতের জন্য পড়া তাফসীরগুলোতে নাযিলের কোনো প্রতিষ্ঠিত উপলক্ষ পাওয়া যায় না। বাগাভী আর কুরতুবী দুজনেই 'বলা হয়' কথাটি জুড়ে দিয়ে আনেন যে আয়াতটি নাদর ইবনুল হারিসকে নিয়ে নাযিল হয়েছিল। বাগাভীর মূল কথা অবশ্য এটুকুই: মুশরিকরা আযাব নিয়ে তাড়াহুড়া করত, আর বলত, আকাশ থেকে আমাদের উপর পাথর বর্ষণ করো। তাই আয়াতটিকে তার নিজের জায়গাতেই পড়া ভালো। চলমান এক কথোপকথনের ভেতরে এটি আল্লাহর জবাব। প্রথম অর্ধেক প্রশ্নকারীর ভেতরের একটা জিনিসের নাম বলে দেয়, আর দ্বিতীয় অর্ধেক তার প্রশ্নের জবাব দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Built Upon Hurry",
+          "bn": "তাড়ার উপর গড়া স্বভাব"
+        },
+        "p": [
+          {
+            "en": "The first reading takes min 'ajal as a description of temperament. Qatada, in at-Tabari's chain, says simply: he was created hasty. Al-Qurtubi explains the turn of phrase. Man was built upon haste and so created hasty, just as 30:54 says Allah created you from weakness, meaning weak. The Arabs, he adds, say a man was created of evil when they want to stress how evil he is,. Al-Baghawi gives the same idiom: one says you were created of play, or of anger, to describe someone overflowing with it.",
+            "bn": "প্রথম ব্যাখ্যায় মিন আজাল কথাটি মানুষের মেজাজের বর্ণনা। তাবারীর সনদে কাতাদা ছোট্ট করে বলেন: তাকে তাড়াহুড়াপ্রবণ করে সৃষ্টি করা হয়েছে। বাকরীতিটা কুরতুবী খুলে বলেন। মানুষকে গড়া হয়েছে তাড়ার উপর, ফলে সে জন্ম থেকেই তাড়াহুড়াপ্রবণ। যেমন ৩০:৫৪ আয়াত বলছে, আল্লাহ তোমাদের সৃষ্টি করেছেন দুর্বলতা থেকে, অর্থাৎ দুর্বল করে। তিনি আরও বলেন, আরবরা কাউকে খুব মন্দ বোঝাতে বলে, তাকে মন্দ দিয়ে গড়া হয়েছে। বাগাভীও একই বাকরীতি আনেন। কারও মধ্যে খেলা বা রাগ উপচে পড়লে বলা হয়, তোমাকে খেলা দিয়ে, কিংবা রাগ দিয়ে গড়া হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir and al-Baghawi both pair the verse with 17:11, and man is ever hasty; Ibn Kathir adds, in all matters. As-Sa'di and the Muyassar gloss it in near-identical words: created hasty, rushing at things and hurrying their arrival. Al-Qurtubi draws out the cost. Haste is man's nature, he says, so he hurries after many things even when they harm him.",
+            "bn": "ইবন কাসীর আর বাগাভী দুজনেই আয়াতটিকে ১৭:১১ আয়াতের পাশে রাখেন: মানুষ বড়ই তাড়াহুড়াপ্রবণ। ইবন কাসীর যোগ করেন, সব ব্যাপারেই। সা'দী আর মুয়াসসার প্রায় একই ভাষায় ব্যাখ্যা দেন। মানুষ তাড়াহুড়াপ্রবণ, সবকিছুর দিকে ছুটে যায়, আর চায় সব তাড়াতাড়ি ঘটুক। এর মাশুল কী, কুরতুবী তা দেখিয়ে দেন। তাড়াহুড়া মানুষের স্বভাব, তাই ক্ষতিকর হলেও অনেক কিছুর পেছনে সে তাড়াহুড়া করে ছোটে।"
+          },
+          {
+            "en": "Al-Qurtubi says this reading means man was made a creature who cannot hold himself back, and points to a saying of the Prophet ﷺ. Muslim records a hadith with that phrase, from Anas, in his Sahih (2611): \"When Allah fashioned Adam in Paradise, He left him as He liked him to leave. Then Iblis roamed round him to see what actually that was and when he found him hollow from within, he recognised that he had been created with a disposition that he would not have control over himself.\" It is a general narration, not attached to this verse.",
+            "bn": "কুরতুবী বলেন, এ ব্যাখ্যার অর্থ হলো মানুষকে এমন সৃষ্টি বানানো হয়েছে, যে নিজেকে সামলে রাখতে পারে না। এখানে তিনি নবী ﷺ-এর একটি বাণীর দিকে ইঙ্গিত করেন। ওই কথাটি আছে এমন একটি হাদীস মুসলিম তাঁর সহীহ গ্রন্থে আনাস (রাঃ) থেকে বর্ণনা করেছেন (২৬১১): \"আল্লাহ যখন জান্নাতে আদমের আকৃতি গড়লেন, যতদিন চাইলেন তাঁকে সেভাবে রেখে দিলেন। ইবলীস তাঁর চারপাশে ঘুরে দেখতে লাগল জিনিসটা কী। যখন দেখল ভেতরটা ফাঁপা, তখন বুঝে নিল, এমন এক সৃষ্টি বানানো হয়েছে যে নিজেকে সামলাতে পারে না।\" (আমাদের অনুবাদ) এটি একটি সাধারণ বর্ণনা, এ আয়াতের সঙ্গে যুক্ত করে বলা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Spirit Reached His Feet",
+          "bn": "রূহ পা পর্যন্ত পৌঁছানোর আগে"
+        },
+        "p": [
+          {
+            "en": "A second line of reports reads al-insan as Adam (AS) himself, and places the haste at the moment he was given life. At-Tabari says man here means Adam. He relays from as-Suddi that when the spirit entered Adam's head he sneezed; the angels told him to say al-hamdu lillah, he said it, and Allah answered, your Lord has had mercy on you. When the spirit entered his eyes he looked at the fruits of the Garden, and when it entered his belly he desired food. Then he leapt toward the fruits before the spirit had reached his legs.",
+            "bn": "দ্বিতীয় এক ধারার বর্ণনায় আল-ইনসান মানে স্বয়ং আদম (আঃ), আর তাড়াহুড়ার ঘটনাটা ঘটে তাঁকে প্রাণ দেওয়ার মুহূর্তে। তাবারী বলেন, এখানে মানুষ মানে আদম। তিনি সুদ্দী থেকে বর্ণনা করেন, রূহ যখন আদমের মাথায় প্রবেশ করল, তিনি হাঁচি দিলেন। ফেরেশতারা বললেন, আলহামদুলিল্লাহ বলুন। তিনি বললেন। আল্লাহ জবাব দিলেন, তোমার রব তোমার উপর রহম করেছেন। রূহ চোখে প্রবেশ করলে তিনি জান্নাতের ফলের দিকে তাকালেন। পেটে প্রবেশ করলে খাবারের ইচ্ছা জাগল। আর রূহ পা পর্যন্ত পৌঁছানোর আগেই তিনি ফলের দিকে লাফিয়ে উঠলেন।"
+          },
+          {
+            "en": "As-Suddi closes: that is when He says, man was created of haste, meaning created hasty. A shorter report in at-Tabari, from Sa'id, says that when the spirit reached his knees he went to rise. Al-Qurtubi and al-Baghawi give the fruit report under the names of Sa'id ibn Jubayr and as-Suddi; al-Baghawi adds that he fell, and that Adam passed haste on to his children. These are reports from the generation after the Companions, not words of the Prophet ﷺ. They describe a body coming to life, and they bring no charge against Adam (AS).",
+            "bn": "সুদ্দী শেষ করেন এভাবে: এ কারণেই তিনি বলছেন, মানুষকে সৃষ্টি করা হয়েছে তাড়াহুড়া দিয়ে, অর্থাৎ তাড়াহুড়াপ্রবণ করে। তাবারীতে সাঈদ থেকে আরও ছোট একটি বর্ণনা আছে: রূহ যখন হাঁটু পর্যন্ত পৌঁছাল, তিনি উঠে দাঁড়াতে গেলেন। কুরতুবী আর বাগাভী ফলের বর্ণনাটি আনেন সাঈদ ইবন জুবায়র ও সুদ্দীর নামে। বাগাভী যোগ করেন, তিনি পড়ে গেলেন, আর আদম তাঁর সন্তানদের মধ্যে তাড়াহুড়ার স্বভাব রেখে গেলেন। এগুলো সাহাবীদের পরের প্রজন্মের বর্ণনা, নবী ﷺ-এর বাণী নয়। এগুলো প্রাণ পাওয়া এক দেহের ছবি আঁকে, আদম (আঃ)-এর বিরুদ্ধে কোনো অভিযোগ তোলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Racing the Friday Sunset",
+          "bn": "জুমার সূর্যাস্তের আগে"
+        },
+        "p": [
+          {
+            "en": "Others, in at-Tabari's account, read min 'ajal as speed in the act of creating. Allah made Adam at the end of the day on Friday, and his making was hurried to finish before the sun went down. Mujahid, by several chains, says it was Adam's own plea: when the spirit had given life to his eyes, his tongue and his head but had not reached his lower half, he said, my Lord, hasten my creation before the sun sets. Ibn Zayd joins both senses: Adam was made in haste at the end of that day, and made hasty.",
+            "bn": "তাবারীর বিবরণে আরেক দল মিন আজালকে পড়েন সৃষ্টির কাজের দ্রুততা হিসেবে। আল্লাহ আদমকে বানিয়েছেন জুমার দিনের শেষ ভাগে, আর সূর্য ডোবার আগে শেষ করতে তাঁর সৃষ্টি দ্রুত সারা হয়েছিল। মুজাহিদ একাধিক সনদে বলেন, এটা ছিল আদমের নিজের আরজি। রূহ যখন তাঁর চোখ, জিভ আর মাথায় প্রাণ এনেছে, কিন্তু নিচের অংশে পৌঁছায়নি, তিনি বললেন: হে রব, সূর্য ডোবার আগেই আমার সৃষ্টি তাড়াতাড়ি শেষ করুন। ইবন যায়দ দুই অর্থ একসঙ্গে ধরেন। ওই দিনের শেষে আদমকে তাড়াতাড়ি বানানো হয়েছে, আর তাঁকে তাড়াহুড়াপ্রবণও করা হয়েছে।"
+          },
+          {
+            "en": "This is the reading at-Tabari calls correct in his view: man was created in haste because his creation was hurried toward sunset in the last hour of Friday, when the spirit was breathed into him. His proof is the second half, I will show you My signs, so do not ask Me to hurry, and he paraphrases: created of haste, and that is why he asks his Lord to hasten the punishment. Al-Qurtubi reads the same words the other way, as strengthening the first reading, that haste is man's nature. Two mufassirun lean on one clause for different conclusions.",
+            "bn": "তাবারী নিজের মতে এ ব্যাখ্যাকেই সঠিক বলেন। মানুষকে তাড়াতাড়ি সৃষ্টি করা হয়েছে, কারণ জুমার দিনের শেষ প্রহরে সূর্যাস্তের দিকে তাঁর সৃষ্টি দ্রুত এগিয়ে নেওয়া হয়েছিল, আর তখনই তাঁর মধ্যে রূহ ফুঁকে দেওয়া হয়। তাঁর দলিল আয়াতের দ্বিতীয় অর্ধেক: শীঘ্রই আমি তোমাদের আমার নিদর্শন দেখাব, কাজেই আমাকে তাড়া দিয়ো না। তাঁর ভাষ্যে পুরো কথাটা দাঁড়ায়: মানুষকে তাড়াহুড়া দিয়ে সৃষ্টি করা হয়েছে, তাই সে রবের কাছে আযাব তাড়াতাড়ি চায়। কুরতুবী একই কথাকে পড়েন উল্টো দিক থেকে। তাঁর মতে এটি প্রথম ব্যাখ্যাকেই জোরালো করে, অর্থাৎ তাড়াহুড়া মানুষের স্বভাব। একই বাক্যের উপর ভর দিয়ে দুই মুফাসসির পৌঁছান দুই সিদ্ধান্তে।"
+          },
+          {
+            "en": "Al-Qurtubi lists the Friday report too, under it is said, from al-Kalbi, Mujahid and others: once Allah had given life to Adam's head he grew impatient and asked that the spirit be completed before sunset. Al-Baghawi records a further sense, also under it is said: Adam was created swiftly, without the stages through which the rest of humankind is formed, from drop to clinging clot to lump. The verse's wording leaves room for each reading.",
+            "bn": "কুরতুবী জুমার বর্ণনাটিও আনেন, 'বলা হয়' কথাটি দিয়ে, কালবী, মুজাহিদ ও অন্যদের সূত্রে। আল্লাহ যখন আদমের মাথায় প্রাণ দিলেন, তিনি অধৈর্য হয়ে পড়লেন, আর চাইলেন সূর্য ডোবার আগেই রূহ ফুঁকে দেওয়া পূর্ণ হোক। বাগাভী আরেকটি অর্থ আনেন, সেটাও 'বলা হয়' দিয়ে: আদমকে সৃষ্টি করা হয়েছে দ্রুত। বাকি মানুষ যে ধাপ পেরিয়ে গড়ে ওঠে, শুক্রবিন্দু, জমাট রক্ত, মাংসপিণ্ড, তিনি সেই ক্রম মেনে গড়া হননি। আয়াতের শব্দ প্রতিটি ব্যাখ্যার জন্যই জায়গা রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clay, Command or Inversion",
+          "bn": "কাদা, আদেশ, নাকি উল্টো বাক্য"
+        },
+        "p": [
+          {
+            "en": "Three further readings come with a grammarian's argument. Abu 'Ubayda and many scholars of meanings, says al-Qurtubi, held that 'ajal means clay in the dialect of Himyar, and cite a line of verse: the palm grows between water and 'ajal. Al-Baghawi gives the same line for some who said, from clay. Al-Qurtubi joins this to a report in the tafsir of Ibn Abbas that al-insan here is an-Nadr ibn al-Harith: it does not befit one created of lowly clay to mock the signs of Allah and His messengers.",
+            "bn": "আরও তিনটি ব্যাখ্যা আসে ব্যাকরণবিদদের যুক্তি সঙ্গে নিয়ে। কুরতুবী বলেন, আবু উবায়দা ও অর্থবিদদের অনেকে মনে করতেন, হিময়ারের উপভাষায় আজাল মানে কাদামাটি। প্রমাণ হিসেবে তাঁরা একটি কবিতার চরণ আনেন: খেজুরগাছ জন্মায় পানি আর আজালের মাঝে। বাগাভীও একই চরণ আনেন একদলের মত হিসেবে, যাঁরা বলেন, কাদা থেকে। কুরতুবী এর সঙ্গে জোড়েন ইবন আব্বাসের তাফসীর থেকে একটি বর্ণনা, যাতে এখানে মানুষ বলতে নাদর ইবনুল হারিস। তুচ্ছ কাদা থেকে যাকে গড়া হয়েছে, আল্লাহর আয়াত আর তাঁর রাসূলদের নিয়ে ঠাট্টা করা তাকে মানায় না।"
+          },
+          {
+            "en": "A Basran grammarian, says at-Tabari, held that created of haste means created by the command be, and it is; al-Qurtubi names al-Akhfash for this, and reads the second half to match: the One who says be is not unable to bring what they hurry. At-Tabari rejects it. On that account, he argues, everything Allah made was made of haste, since all of it came by be. So why single out man? That man is singled out, he says, is itself clear evidence that the meaning lies elsewhere.",
+            "bn": "তাবারী বলেন, বসরার একজন ব্যাকরণবিদের মতে তাড়াহুড়া দিয়ে সৃষ্টি মানে 'হও' আদেশে সৃষ্টি, আর তা হয়ে যায়। কুরতুবী এ মতের জন্য আখফাশের নাম নেন। দ্বিতীয় অর্ধেকও তিনি সেভাবে পড়েন: যিনি কোনো কিছুকে বলেন 'হও', তারা যা নিয়ে তাড়া দিচ্ছে তা হাজির করতে তিনি অক্ষম নন। তাবারী এ মত নাকচ করেন। তাঁর যুক্তি, তাহলে আল্লাহর সব সৃষ্টিই তাড়াহুড়া দিয়ে সৃষ্টি, কারণ সবই এসেছে 'হও' দিয়ে। তবে আলাদা করে মানুষের কথা কেন? মানুষকে যে আলাদা করে বলা হলো, সেটাই তাঁর মতে স্পষ্ট প্রমাণ যে অর্থটা অন্য কিছু।"
+          },
+          {
+            "en": "Others called the phrase an inversion: haste was created from man, as in 28:76, where the keys weigh down a band of strong men, meaning the men were weighed down by them. At-Tabari answers that the mufassirun's consensus against this reading is enough to show it unsound. Al-Qurtubi files the inversion too under Abu 'Ubayda, and quotes an-Nahhas: this is not an answer to give about the Book of Allah, since inversion occurs in poetry only by necessity.",
+            "bn": "অন্যরা বাক্যটিকে উল্টো গঠনের বাক্য বলেছেন: আসলে মানুষ থেকে তাড়াহুড়া সৃষ্টি হয়েছে। তুলনা হিসেবে আনেন ২৮:৭৬ আয়াত, যেখানে বাহ্যত চাবিগুলো শক্তিশালী একদল লোককে ভারে নুইয়ে দেয়, অর্থাৎ লোকগুলোই চাবির ভারে নুয়ে পড়ে। তাবারীর জবাব, মুফাসসিরদের ঐকমত্য এ মতের বিপক্ষে, এর অসারতা বোঝাতে এটুকুই যথেষ্ট। কুরতুবী উল্টো বাক্যের মতটিও আবু উবায়দার নামে রাখেন, আর নাহহাসের কথা আনেন: আল্লাহর কিতাবের ব্যাপারে এ জবাব দেওয়া চলে না, কারণ উল্টো গঠন কেবল কবিতায় ঠেকায় পড়ে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Salam and the Hour",
+          "bn": "ইবন সালাম ও জুমার প্রহর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari backs his choice with a report from Abu Hurayrah on the hour of Friday in which prayers are answered, followed by words of Abdullah ibn Salam; Ibn Kathir relays a fuller version through Ibn Abi Hatim. Neither commentary gives the chain a collection number or a grading. Ibn Salam's own remark is this: he said he knew the hour, the last hour of the day on Friday, and in Ibn Kathir's version the hour in which Allah created Adam; then he recited this verse. The link to the verse is Ibn Salam's, not the Prophet's ﷺ.",
+            "bn": "তাবারী তাঁর মতের সমর্থনে আবু হুরায়রা (রাঃ) থেকে একটি বর্ণনা আনেন, জুমার দিনের সেই প্রহর নিয়ে যখন দোয়া কবুল হয়। এর পরে আছে আবদুল্লাহ ইবন সালাম (রাঃ)-এর কথা। ইবন কাসীর ইবন আবী হাতিমের সূত্রে আরও বিস্তারিত একটি রূপ আনেন। কোনো তাফসীরেই সনদটির জন্য হাদীসগ্রন্থের নম্বর বা মান দেওয়া নেই। দুটোতেই ইবন সালামের নিজের যে কথা আছে তা এই: তিনি বললেন, প্রহরটা তিনি জানেন, জুমার দিনের শেষ প্রহর। ইবন কাসীরের রূপে যোগ আছে, এই সেই প্রহর যখন আল্লাহ আদমকে সৃষ্টি করেছেন। তারপর তিনি এ আয়াত পাঠ করলেন। আয়াতের সঙ্গে সংযোগটা ইবন সালামের, নবী ﷺ-এর নয়।"
+          },
+          {
+            "en": "The hour itself is confirmed in al-Bukhari (935), from Abu Hurayrah: \"Allah's Messenger (ﷺ) (p.b.u.h) talked about Friday and said, \"There is an hour (opportune time) on Friday and if a Muslim gets it while praying and asks something from Allah, then Allah will definitely meet his demand.\" And he (the Prophet) pointed out the shortness of that time with his hands.\" Muslim (854) records, from Abu Hurayrah, that Friday is the best day on which the sun has risen and that Adam was created on it. Neither names the hour of Adam's creation or mentions this verse.",
+            "bn": "প্রহরটির কথা নিশ্চিতভাবে আছে বুখারীতে (৯৩৫), আবু হুরায়রা (রাঃ) থেকে: \"আল্লাহর রাসূল ﷺ জুমার দিনের কথা বললেন। তিনি বললেন, এ দিনে একটি প্রহর আছে। কোনো মুসলিম বান্দা নামাযে দাঁড়ানো অবস্থায় যদি সে প্রহর পায় আর আল্লাহর কাছে কিছু চায়, আল্লাহ তাকে তা অবশ্যই দেন। আর তিনি হাত দিয়ে ইশারা করে বোঝালেন, সময়টা খুব অল্প।\" (আমাদের অনুবাদ) মুসলিম (৮৫৪) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, সূর্য ওঠা দিনগুলোর মধ্যে জুমাই শ্রেষ্ঠ, আর এ দিনেই আদমকে সৃষ্টি করা হয়েছে। এর কোনোটিতেই আদম সৃষ্টির প্রহরের কথা নেই, এ আয়াতের উল্লেখও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Signs Were Promised",
+          "bn": "কোন নিদর্শনের প্রতিশ্রুতি"
+        },
+        "p": [
+          {
+            "en": "Sa-urikum ayati: I will show you My signs. The mufassirun differ over which signs. Ibn Kathir reads them as My vengeance, My ruling and My power over those who disobey Me; as-Sa'di as My vengeance on whoever disbelieves in Me and disobeys Me; the Muyassar as the punishment they were hurrying. Al-Qurtubi gives first the miracles that showed Muhammad ﷺ to be truthful and the praiseworthy outcome Allah granted him, and then, under it is said, the punishment they demanded when they asked, when is this promise.",
+            "bn": "সাউরীকুম আয়াতী: শীঘ্রই আমি তোমাদের আমার নিদর্শন দেখাব। কোন নিদর্শন, তা নিয়ে মুফাসসিরদের মত আলাদা। ইবন কাসীরের মতে এগুলো হলো, যারা আমার নাফরমানি করে তাদের উপর আমার প্রতিশোধ, আমার ফয়সালা আর আমার ক্ষমতা। সা'দীর মতে, যে আমাকে অস্বীকার করে আর আমার অবাধ্য হয় তার উপর আমার প্রতিশোধ। মুয়াসসারের মতে, যে আযাবের জন্য তারা তাড়া দিচ্ছিল সেটাই। কুরতুবী প্রথমে আনেন সেসব মুজিযা, যা মুহাম্মাদ ﷺ-এর সত্যতা দেখিয়েছে, আর আল্লাহ তাঁকে যে প্রশংসনীয় পরিণতি দিয়েছেন তা। তারপর 'বলা হয়' দিয়ে আনেন তাদের চাওয়া সেই আযাব, যখন তারা বলেছিল, এই প্রতিশ্রুতি কবে?"
+          },
+          {
+            "en": "Al-Baghawi glosses ayati as My promises: do not seek the punishment before its time, and Allah showed it to them on the day of Badr; he also notes a view that they were hurrying the Hour itself. Ma'arif al-Qur'an, citing al-Qurtubi, reads the signs as the miracles and events that bore witness to the Prophet's ﷺ honesty, and says these came about at Badr, when Muslims thought weak won a great victory. The word ayat can carry each reading.",
+            "bn": "বাগাভী আয়াতীর অর্থ করেন আমার প্রতিশ্রুতিগুলো। সময়ের আগে আযাব চেয়ো না, আর আল্লাহ বদরের দিন তা তাদের দেখিয়ে দিয়েছেন। তিনি এ মতও উল্লেখ করেন যে তারা কিয়ামতকেই তাড়াতাড়ি চাইছিল। মাআরিফুল কুরআন কুরতুবীর বরাতে নিদর্শন বলতে বোঝায় সেসব মুজিযা ও ঘটনা, যা নবী ﷺ-এর সততার সাক্ষ্য দিয়েছে। বলে, এগুলো ঘটেছে বদরে, যখন দুর্বল ও তুচ্ছ বলে গণ্য মুসলিমরা বিরাট বিজয় পেয়েছিলেন। আয়াত শব্দটি প্রতিটি মতকেই ধারণ করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Impatience on Both Sides",
+          "bn": "দুই পক্ষেরই অধৈর্য"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains why haste is mentioned at this point. Once the mockers of the Messenger had been described, hearts wanted swift revenge on them and wished it sooner. So Allah says, man was created of haste, because He gives the wrongdoer respite until, when He seizes him, He does not let him go: He delays, then hastens; He waits, then does not postpone. On this reading the verse checks the believers' impatience as well as the deniers' dare.",
+            "bn": "এ জায়গায় তাড়াহুড়ার কথা কেন এল, ইবন কাসীর তা ব্যাখ্যা করেন। রাসূলকে নিয়ে যারা ঠাট্টা করত তাদের কথা আসার পর মানুষের মনে জাগল তাদের উপর দ্রুত প্রতিশোধের ইচ্ছা, আর চাইল সেটা তাড়াতাড়ি হোক। তাই আল্লাহ বললেন, মানুষকে সৃষ্টি করা হয়েছে তাড়াহুড়া দিয়ে। কারণ তিনি জালিমকে অবকাশ দেন, কিন্তু যখন ধরেন, আর ছাড়েন না। তিনি দেরি করেন, তারপর তাড়াতাড়ি করেন; অপেক্ষা করেন, তারপর আর পেছান না। এ ব্যাখ্যায় আয়াতটি অস্বীকারকারীদের চ্যালেঞ্জের পাশাপাশি মুমিনদের অধৈর্যকেও থামায়।"
+          },
+          {
+            "en": "As-Sa'di lays the two kinds of hurry side by side. The believers hasten Allah's punishment of the disbelievers and find it slow; the disbelievers turn away and hasten the punishment out of denial and stubbornness, saying, when is this promise. Allah, he says, grants respite but does not neglect; He is forbearing and sets them a fixed term, and he cites the Qur'an's words that when their term comes they cannot delay it by an hour or bring it forward. One wants justice early, the other dares it to come; both are told to wait.",
+            "bn": "সা'দী দুই রকম তাড়াকে পাশাপাশি রাখেন। মুমিনরা কাফিরদের উপর আল্লাহর শাস্তি তাড়াতাড়ি চান, আর সেটা দেরিতে আসছে বলে মনে করেন। কাফিররা মুখ ফিরিয়ে নেয়, আর অস্বীকার ও জেদের বশে আযাব তাড়াতাড়ি চায়, বলে: এই প্রতিশ্রুতি কবে? তিনি বলেন, আল্লাহ অবকাশ দেন, কিন্তু অবহেলা করেন না। তিনি সহনশীল, আর তাদের জন্য একটি নির্দিষ্ট মেয়াদ ঠিক করে রাখেন। এখানে তিনি কুরআনের সেই কথা আনেন: যখন তাদের মেয়াদ এসে যায়, তারা এক মুহূর্তও পেছাতে পারে না, এগোতেও পারে না। একপক্ষ ন্যায়বিচার আগেভাগে চায়, অন্যপক্ষ চ্যালেঞ্জ দেয়, আসুক তো। দুই পক্ষকেই বলা হলো অপেক্ষা করতে।"
+          },
+          {
+            "en": "The people the verse answers are the Quraysh who demanded the punishment, among them, in the reports al-Qurtubi and al-Baghawi give, an-Nadr ibn al-Harith. The verse describes what the text describes, their dare and the respite they were given, and it licenses nothing against any living person or community. It gives no one a warrant to wish ruin on those who mock today. Read with Ibn Kathir, it points the other way, at the believer's own impatience: the haste to be checked first is one's own.",
+            "bn": "আয়াতটি জবাব দিচ্ছে সেই কুরাইশদের, যারা আযাব দাবি করেছিল। কুরতুবী ও বাগাভীর আনা বর্ণনায় তাদের একজন নাদর ইবনুল হারিস। পাঠ যা বর্ণনা করে, আয়াত তা-ই বর্ণনা করে: তাদের চ্যালেঞ্জ আর তাদের দেওয়া অবকাশ। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আজ যারা ঠাট্টা করে, তাদের ধ্বংস কামনার সনদও এটি কাউকে দেয় না। ইবন কাসীরের ব্যাখ্যায় বরং আঙুল উঠে যায় অন্য দিকে, মুমিনের নিজের অধৈর্যের দিকে। প্রথমে যে তাড়াকে সামলাতে হবে, সেটা নিজের।"
+          }
+        ]
+      }
+    ]
+  },
   "21:39": {
     "sections": [
       {

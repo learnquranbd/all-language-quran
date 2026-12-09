@@ -48573,6 +48573,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The steady ground and the roads through the mountains are gifts you did not make; let every journey you finish also lead your heart to the One who laid the way.",
     "lessonBn": "স্থির মাটি আর পাহাড়ের ভেতর দিয়ে চলার পথ, কোনোটাই আপনার বানানো নয়। প্রতিটি সফর শেষে মনটাকেও সেই সত্তার দিকে নিয়ে যান, যিনি পথ বিছিয়ে দিয়েছেন।"
+  },
+  "21:37": {
+    "reflectionEn": "They mocked the Messenger and dared the punishment to come. The believers, stung by the mockery, wished it would come quickly too. Into that double impatience the verse drops one line: man was created of haste. It names a trait before it names any fault. The same hurry that snatches at what is not yet ripe also demands that justice arrive on its own schedule. Then comes the promise: I will show you My signs, so do not ask Me to hurry. The delay is not neglect, and the respite has its term. The verse asks me to see my own haste for what it is. What am I rushing that Allah has already timed? And can I hold my wanting still long enough to trust His timing over mine?",
+    "reflectionBn": "তারা রাসূলকে ঠাট্টা করত, আর আযাবকে চ্যালেঞ্জ দিত: আসুক তো দেখি! ঠাট্টায় আহত মুমিনরাও মনে মনে চাইতেন, শাস্তিটা তাড়াতাড়ি আসুক। দুই দিকের এই অস্থিরতার মাঝখানে আয়াতটি একটি কথা রাখে: মানুষকে সৃষ্টি করা হয়েছে তাড়াহুড়া দিয়ে। দোষ ধরার আগে আয়াত একটা স্বভাব চিনিয়ে দেয়। যে তাড়া কাঁচা ফলের দিকে হাত বাড়ায়, সেই তাড়াই চায় ন্যায়বিচার আসুক নিজের সময়সূচি মেনে। তারপর আসে প্রতিশ্রুতি: শীঘ্রই আমি তোমাদের আমার নিদর্শন দেখাব, কাজেই আমাকে তাড়া দিয়ো না। দেরি মানে অবহেলা নয়। অবকাশেরও একটা মেয়াদ আছে। আয়াতটি আমাকে নিজের তাড়াহুড়াটা চিনতে বলে। আল্লাহ যার সময় আগেই ঠিক করে রেখেছেন, আমি তার কোনটা নিয়ে তাড়াহুড়া করছি? নিজের চাওয়াকে কি এতক্ষণ থামিয়ে রাখতে পারি, যাতে আমার সময়ের চেয়ে তাঁর সময়ের উপর ভরসা রাখা যায়?",
+    "pointsEn": [
+      "What am I asking Allah to hurry right now, and have I stopped to ask whether it is ready?",
+      "When I see a wrong go unpunished, do I read the delay as His neglect or as His respite?",
+      "Which decision did I make too fast this month, and what did the haste cost me or someone else?",
+      "When I wish to see someone punished, is that really about justice, or about my own impatience?",
+      "How do I tell eagerness for good, done in its proper time, from the haste that wants things before their time?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আল্লাহর কাছে কোন জিনিসটা তাড়াতাড়ি চাইছি? একটু থেমে কি ভেবেছি, ওটার সময় হয়েছে কি না?",
+      "কোনো অন্যায়ের শাস্তি হচ্ছে না দেখলে আমি দেরিটাকে কী মনে করি: তাঁর অবহেলা, নাকি তাঁর দেওয়া অবকাশ?",
+      "এ মাসে কোন সিদ্ধান্তটা খুব তাড়াহুড়া করে নিয়েছি? সেই তাড়ার দাম আমাকে বা অন্য কাউকে কী দিতে হয়েছে?",
+      "কারও শাস্তি দেখতে চাইলে সেটা কি সত্যিই ন্যায়বিচারের জন্য, নাকি আমার নিজের অধৈর্যের জন্য?",
+      "নেক কাজে আগ্রহ, যা ঠিক সময়ে করা হয়, আর সেই তাড়াহুড়া, যা সময়ের আগেই সব পেতে চায়: দুটোর তফাত আমি কীভাবে চিনি?"
+    ],
+    "lessonEn": "Haste is part of human nature, so hold it in check: Allah's signs and His justice come at the time He sets, not the time we demand.",
+    "lessonBn": "তাড়াহুড়া মানুষের স্বভাবের অংশ, তাই একে সামলে রাখুন। আল্লাহর নিদর্শন আর তাঁর ন্যায়বিচার আসে তাঁর ঠিক করা সময়ে, আমাদের দাবি করা সময়ে নয়।"
   }
 };
 
