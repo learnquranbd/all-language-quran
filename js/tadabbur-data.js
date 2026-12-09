@@ -46177,6 +46177,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Read the heavens and the earth as made for a purpose, and hold your place in the world as a trust, knowing that Allah needs no one of us.",
     "lessonBn": "আসমান-যমীনকে উদ্দেশ্য নিয়ে বানানো সৃষ্টি হিসেবে পড়ুন, আর দুনিয়ায় নিজের জায়গাকে আমানত হিসেবে ধরে রাখুন। মনে রাখুন, আল্লাহ আমাদের কারও মুখাপেক্ষী নন।"
+  },
+  "14:11": {
+    "reflectionEn": "The doubters thought they had found the flaw: you are only human, like us. The messengers did not argue the point. Yes, they said, we are only human like you. Then came the turn: but Allah confers favour on whom He wills of His servants. Shared humanity was never the real question; what mattered was who had sent them and what they carried. They also refused a claim they could not keep. A sign on demand was not theirs to produce, only Allah's to permit. And they closed by sending every believer to the same place of reliance. How often do I dismiss a true word because the one saying it looks too ordinary? And how often do I promise what only Allah can grant?",
+    "reflectionBn": "সন্দেহকারীরা ভেবেছিল, খুঁতটা তারা ধরে ফেলেছে: তোমরা তো আমাদেরই মতো মানুষ। রসূলগণ এ নিয়ে তর্কে যাননি। হ্যাঁ, তাঁরা বললেন, আমরা তোমাদের মতোই মানুষ। তারপর এল মোড়: কিন্তু আল্লাহ তাঁর বান্দাদের মধ্যে যাকে চান তাকে অনুগ্রহ করেন। মানুষ হওয়াটা আসল প্রশ্নই ছিল না। আসল কথা ছিল, কে তাঁদের পাঠিয়েছেন আর তাঁরা কী নিয়ে এসেছেন। যে দাবি রাখা যায় না, সেটাও তাঁরা করেননি। ফরমায়েশমতো নিদর্শন হাজির করা তাঁদের হাতে ছিল না, তা আল্লাহর অনুমতির ব্যাপার। আর শেষে সব মুমিনকে তাঁরা পাঠিয়ে দিলেন ভরসার একই ঠিকানায়। বলার লোকটাকে সাধারণ মনে হয়েছে বলে আমি কতবার সত্য কথা উড়িয়ে দিয়েছি? আর যা কেবল আল্লাহ দিতে পারেন, তার প্রতিশ্রুতি আমি নিজে কতবার দিয়ে বসেছি?",
+    "pointsEn": [
+      "Whose sound advice have I waved away lately because the speaker seemed too ordinary to be worth hearing?",
+      "When someone reminds me that I am only human, can I grant it calmly, without rushing to defend myself?",
+      "What have I promised someone that, in truth, only Allah could bring about?",
+      "Which favour of Allah in my life have I quietly explained as my own effort or merit?",
+      "In the matter that worries me most this week, where is my reliance actually resting?"
+    ],
+    "pointsBn": [
+      "বক্তাকে সাধারণ মনে হয়েছে বলে সম্প্রতি কার ভালো পরামর্শ আমি শোনার যোগ্য মনে করিনি?",
+      "কেউ যখন মনে করিয়ে দেয় যে আমি মানুষ বৈ কিছু নই, তখন কি আত্মপক্ষ সমর্থনে না ছুটে শান্তভাবে মেনে নিতে পারি?",
+      "এমন কী প্রতিশ্রুতি আমি কাউকে দিয়েছি, যা আসলে কেবল আল্লাহই পূরণ করতে পারেন?",
+      "আমার জীবনে আল্লাহর কোন অনুগ্রহকে আমি চুপচাপ নিজের চেষ্টা বা যোগ্যতার ফল বলে ধরে নিয়েছি?",
+      "এ সপ্তাহে যে বিষয়টা আমাকে সবচেয়ে বেশি ভাবাচ্ছে, তাতে আমার ভরসা আসলে কিসের উপর দাঁড়িয়ে আছে?"
+    ],
+    "lessonEn": "Weigh a message by what it says and who sent it, not by how ordinary its bearer looks, and rest your affairs on Allah rather than on yourself.",
+    "lessonBn": "বার্তাকে মাপুন তার কথা আর প্রেরক দিয়ে, বাহককে কতটা সাধারণ দেখায় তা দিয়ে নয়। আর নিজের কাজের ভার নিজের উপর নয়, আল্লাহর উপর রাখুন।"
   }
 };
 

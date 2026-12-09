@@ -919,6 +919,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Answer Comes Back",
+          "bn": "এবার জবাবের পালা"
+        },
+        "p": [
+          {
+            "en": "Qalat lahum rusuluhum: their messengers said to them. The verse is the second half of an exchange that 14:10 began. There the peoples had raised two things against their messengers: you are only humans like us, and so bring us a clear authority. Here the messengers take up both, in the same order, and add a third line of their own about reliance on Allah. As-Sa'di frames the whole verse as a reply, saying the messengers spoke answering their peoples' proposal and their objection.",
+            "bn": "কালাত লাহুম রুসুলুহুম: তাদের রসূলগণ তাদের বললেন। যে কথোপকথন ১৪:১০ আয়াতে শুরু হয়েছিল, এ আয়াত তার দ্বিতীয় অংশ। সেখানে জাতিগুলো রসূলদের বিরুদ্ধে দুটো কথা তুলেছিল। এক, তোমরা আমাদের মতোই মানুষ। দুই, তাহলে আমাদের কাছে সুস্পষ্ট প্রমাণ নিয়ে এসো। এখানে রসূলগণ একই ক্রমে দুটোরই জবাব দেন, তারপর আল্লাহর উপর ভরসা নিয়ে নিজেদের পক্ষ থেকে তৃতীয় একটি কথা যোগ করেন। সা'দী পুরো আয়াতটিকে জবাব হিসেবেই পড়েন। তাঁর ভাষায়, জাতিগুলোর ফরমায়েশ আর আপত্তির উত্তরে রসূলগণ এ কথা বলেছিলেন।"
+          },
+          {
+            "en": "The Muyassar sets the scene the same way: when the messengers heard what their peoples said, they answered them. At-Tabari speaks of the nations to whom the messengers came, without naming any one people. The passage keeps that breadth. Verse 14:9 had listed the people of Nuh (AS), 'Ad and Thamud and those after them whom only Allah knows, so the reply in this verse is the voice of many messengers gathered in one sentence, not the words of a single prophet in a single town.",
+            "bn": "মুয়াসসারও দৃশ্যটা এভাবেই সাজায়: জাতিগুলো যা বলল, রসূলগণ তা শুনে তাদের জবাব দিলেন। তাবারী কথা বলেন সেই জাতিগুলোকে নিয়ে, যাদের কাছে রসূলগণ এসেছিলেন। আলাদা করে কোনো একটি জাতির নাম তিনি নেন না। পুরো অংশটাও এই ব্যাপ্তি ধরে রাখে। ১৪:৯ আয়াতে নূহ (আঃ)-এর জাতি, আদ, সামূদ আর তাদের পরের সেই সব জাতির কথা এসেছে, যাদের আল্লাহ ছাড়া কেউ জানে না। তাই এ আয়াতের জবাব কোনো এক জনপদের এক নবীর কথা নয়। এখানে বহু রসূলের কণ্ঠ এক বাক্যে এসে মিলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yes, Human Like You",
+          "bn": "হ্যাঁ, তোমাদেরই মতো মানুষ"
+        },
+        "p": [
+          {
+            "en": "In nahnu illa basharun mithlukum: we are nothing but humans like you. The messengers repeat the peoples' own phrase from 14:10, changing only the pronoun. Every commentator fetched who glosses the phrase reads it as a concession. At-Tabari has them say: you spoke truly in what you said; we are nothing but humans of the children of Adam, people like you. Ibn Kathir: it is true that we are humans like you in humanity. As-Sa'di: it is true and real that we are humans like you. The Muyassar: truly, as you said.",
+            "bn": "ইন নাহনু ইল্লা বাশারুম মিসলুকুম: আমরা তোমাদের মতো মানুষ ছাড়া আর কিছু নই। ১৪:১০ আয়াতে জাতিগুলো যে কথা বলেছিল, রসূলগণ সেটাই ফিরিয়ে বলেন, কেবল সর্বনামটা বদলে। দেখা তাফসীরগুলোর মধ্যে যাঁরা কথাটির ব্যাখ্যা দিয়েছেন, সবাই একে মেনে নেওয়া হিসেবেই পড়েন। তাবারীর বর্ণনায় রসূলগণ বলছেন: তোমরা ঠিকই বলেছ, আমরা আদম সন্তানদেরই মানুষ, তোমাদের মতো। ইবন কাসীর বলেন: সত্যিই, মানুষ হওয়ার দিক থেকে আমরা তোমাদের মতো। সা'দীর ভাষায়: সত্যি এবং বাস্তবেই আমরা তোমাদের মতো মানুষ। মুয়াসসার বলে: তোমরা যেমন বলেছ, সত্যিই তাই।"
+          },
+          {
+            "en": "Two of them mark how far the likeness reaches. Ibn Kathir limits it to being human, humanity as such. Al-Qurtubi limits it to form and appearance, as you said. Neither reads the concession as lowering the messengers' standing. The likeness lies in the human frame they share with their hearers, and the same sentence goes on to say what sets them apart. A reader should not take 'humans like you' as the messengers belittling themselves. In the commentaries it is a plain admission of shared humanity, made to move the argument to the point that mattered.",
+            "bn": "মিলটা কতদূর পর্যন্ত, দুজন তা বেঁধে দেন। ইবন কাসীর একে সীমিত রাখেন ফিল বাশারিয়্যাহ, অর্থাৎ মানুষ হওয়ার মধ্যে। কুরতুবী সীমিত রাখেন আকৃতি ও চেহারায়, যেমনটা তোমরা বলেছ। কেউই এ স্বীকারোক্তিকে রসূলদের মর্যাদা কমানো হিসেবে পড়েন না। মিল শুধু সেই মানবদেহে, যা শ্রোতাদের সঙ্গে তাঁদের অভিন্ন। আর তাঁদের আলাদা করে কী, একই বাক্য সামনে গিয়ে তা বলে দেয়। তাই 'তোমাদের মতো মানুষ' কথাটাকে রসূলদের আত্মলাঘব ভাবা ঠিক হবে না। তাফসীরে এটি অভিন্ন মানবসত্তার সোজা স্বীকৃতি, যাতে আলোচনা আসল প্রশ্নে গিয়ে পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hinge Word Lakinna",
+          "bn": "লাকিন্না: মোড় ঘোরানো শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-lakinna: but. As-Sa'di makes this word carry the argument. Being human like you, he has the messengers say, contains nothing that would repel the truth we brought, for Allah confers favour on whom He wills of His servants. If Allah has favoured us with His revelation and His message, that is His grace and His kindness, and no one has the right to restrict Allah's grace or keep Him from bestowing it. The objection assumed that a human could not be chosen; the reply places the choosing with Allah.",
+            "bn": "ওয়া লাকিন্না: কিন্তু। সা'দীর কাছে পুরো যুক্তির ভার এই শব্দের উপর। তাঁর বর্ণনায় রসূলগণ বলছেন, তোমাদের মতো মানুষ হওয়ায় এমন কিছু নেই, যা আমাদের আনা সত্যকে ঠেকিয়ে দেয়। কারণ আল্লাহ তাঁর বান্দাদের মধ্যে যাকে চান অনুগ্রহ করেন। তিনি যদি আমাদের ওহী আর রিসালাত দিয়ে অনুগ্রহ করে থাকেন, সেটা তাঁর দয়া ও ইহসান। আল্লাহর অনুগ্রহে বেড়া দেওয়ার বা তাঁকে দান থেকে আটকানোর অধিকার কারও নেই। আপত্তির ভেতরে ধরে নেওয়া ছিল, মানুষকে বাছাই করা যায় না। জবাব বাছাইয়ের ভার রাখে আল্লাহর হাতে।"
+          },
+          {
+            "en": "As-Sa'di then draws out what the messengers ask of their hearers. Look at what we have brought you, he has them say: if it is true, accept it, and if it is otherwise, reject it, but do not make our condition an argument for rejecting what we brought. The test he sets is the content of the message, not the ordinariness of those who carry it. On this reading the messengers ask for no special regard for their persons. They ask only that the message be judged as a message, on what it says.",
+            "bn": "এরপর সা'দী দেখান, রসূলগণ শ্রোতাদের কাছে আসলে কী চাইছেন। তাঁর বর্ণনায় তাঁরা বলছেন: আমরা যা এনেছি তা দেখো। সত্য হলে গ্রহণ করো, অন্য কিছু হলে ফিরিয়ে দাও। কিন্তু আমাদের অবস্থাকে আমাদের আনা জিনিস প্রত্যাখ্যানের যুক্তি বানিয়ো না। সা'দী যে মানদণ্ড দাঁড় করান, তা বার্তার বিষয়বস্তু, বাহকেরা কতটা সাধারণ তা নয়। এ পাঠে রসূলগণ নিজেদের জন্য বাড়তি কোনো খাতির চান না। তাঁদের চাওয়া একটাই: বার্তাকে বার্তা হিসেবে বিচার করা হোক, তার কথা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming the Favour Conferred",
+          "bn": "অনুগ্রহটির নাম কী"
+        },
+        "p": [
+          {
+            "en": "Yamunnu 'ala man yasha'u min 'ibadihi: He confers favour on whom He wills of His servants. The commentators agree that the favour is Allah's to give, and differ on how to name it. Ibn Kathir names it messengership and prophethood. The Muyassar says Allah bestows His blessing on whom He wills and selects them for His message. Al-Baghawi names prophethood and wisdom. As-Sa'di, as above, speaks of His revelation and His message. In a reply about messengers, these readings tie the favour to the very office the doubters had questioned.",
+            "bn": "ইয়ামুন্নু আলা মাই ইয়াশাউ মিন ইবাদিহী: তিনি তাঁর বান্দাদের মধ্যে যাকে চান অনুগ্রহ করেন। অনুগ্রহ দেওয়ার মালিক আল্লাহ, এ নিয়ে তাফসীরকারদের মধ্যে কোনো দ্বিমত নেই। দ্বিমত তার নাম নিয়ে। ইবন কাসীর বলেন, এ অনুগ্রহ রিসালাত ও নবুওয়াত। মুয়াসসার বলে, আল্লাহ যাকে চান নিয়ামত দেন এবং তাঁর বার্তার জন্য বেছে নেন। বাগাভী বলেন নবুওয়াত ও হিকমাহর কথা। সা'দী, আগেই যেমন দেখা গেল, বলেন ওহী আর রিসালাতের কথা। জবাবটা যেহেতু রসূলদের নিয়েই, এ পাঠগুলো অনুগ্রহকে জুড়ে দেয় ঠিক সেই পদের সঙ্গে, যা নিয়ে সন্দেহকারীরা প্রশ্ন তুলেছিল।"
+          },
+          {
+            "en": "At-Tabari words it more widely. Allah, he says, grants His bounty to whom He wills of His creation, guiding him, granting him success towards the truth, and preferring him over many of His creation. Al-Qurtubi gives prophethood first. He then records, under the words it is said, that the favour is success granted by Allah, wisdom, knowledge and guidance. He adds the view of Sahl ibn 'Abdullah, that it is reciting the Qur'an and understanding what is in it, and remarks that this is a good saying. The commentaries leave these readings side by side, and so does this article.",
+            "bn": "তাবারী কথাটা আরও বিস্তৃত করে বলেন। তাঁর ভাষায়, আল্লাহ তাঁর সৃষ্টির মধ্যে যাকে চান অনুগ্রহ দান করেন: তাকে হিদায়াত দেন, হকের পথে তাওফীক দেন, আর তাঁর বহু সৃষ্টির উপর তাকে মর্যাদা দেন। কুরতুবী প্রথমে বলেন নবুওয়াতের কথা। তারপর 'বলা হয়' কথাটি জুড়ে উল্লেখ করেন, অনুগ্রহটি হলো তাওফীক, হিকমাহ, মারিফাহ ও হিদায়াত। সাহল ইবন আবদুল্লাহর মতও তিনি আনেন: কুরআন তিলাওয়াত আর তার ভেতরের কথা বোঝা। কুরতুবী বলেন, এটি উত্তম কথা। তাফসীরগুলো এই মতগুলো পাশাপাশি রেখে দিয়েছে। এ লেখাও কোনোটিকে চূড়ান্ত বলে না।"
+          },
+          {
+            "en": "Al-Qurtubi follows Sahl's view with a narration from Ibn 'Umar, who asked Abu Dharr for counsel, raised to the Prophet ﷺ and concerning the favours Allah bestows on His servants. He names at-Tabari as its transmitter and gives no grading, so it is mentioned here only and nothing is built on it. None of the commentaries fetched for this verse attaches a sound hadith to it. What the verse itself states is enough for the point being made: favour comes from Allah, and He gives it to whom He wills.",
+            "bn": "সাহলের মতের পর কুরতুবী ইবন উমার (রাঃ)-এর একটি বর্ণনা আনেন। তিনি আবূ যার (রাঃ)-এর কাছে উপদেশ চেয়েছিলেন, আর বর্ণনাটি নবী ﷺ পর্যন্ত পৌঁছানো, বিষয় বান্দাদের উপর আল্লাহর অনুগ্রহ। কুরতুবী এর বর্ণনাকারী হিসেবে তাবারীর নাম নেন, কিন্তু কোনো মান উল্লেখ করেন না। তাই এখানে শুধু উল্লেখটুকু রইল, এর উপর কিছু দাঁড় করানো হলো না। এ আয়াতের যত তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। আয়াত নিজে যা বলে, এখানকার কথার জন্য সেটুকুই যথেষ্ট: অনুগ্রহ আসে আল্লাহর কাছ থেকে, আর তিনি যাকে চান তাকেই দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sultan in the Reply",
+          "bn": "জবাবের মুখে সুলতান"
+        },
+        "p": [
+          {
+            "en": "Wa-ma kana lana an na'tiyakum bi-sultanin: it has never been for us to bring you a sultan. The word picks up the peoples' demand in 14:10, fa'tuna bi-sultanin mubin. At this verse at-Tabari reads it as an argument and a proof for what we call you to. He then relays from Mujahid, on the words of that demand, that the clear sultan is proof and evidence, and the same from Mujahid on the phrase ma lam yunazzil bihi sultanan, found at 3:151 and 22:71: evidence and proof. Al-Qurtubi reads sultan here as a proof and a sign.",
+            "bn": "ওয়ামা কানা লানা আন না'তিয়াকুম বিসুলতান: তোমাদের কাছে কোনো সুলতান নিয়ে আসা আমাদের কাজ কখনো ছিল না। শব্দটি ফিরে যায় ১৪:১০ আয়াতে জাতিগুলোর দাবির দিকে: ফা'তূনা বিসুলতানিম মুবীন। এ আয়াতে তাবারী একে পড়েন সেই যুক্তি ও প্রমাণ হিসেবে, যা আমরা যেদিকে তোমাদের ডাকছি তার পক্ষে। তারপর তিনি দাবির ওই শব্দগুলো নিয়ে মুজাহিদের কথা আনেন: সুস্পষ্ট সুলতান মানে প্রমাণ ও দলীল। মা লাম ইউনাযযিল বিহী সুলতানা কথাটি নিয়েও মুজাহিদ একই কথা বলেন, যা ৩:১৫১ ও ২২:৭১ আয়াতে আছে: দলীল ও প্রমাণ। কুরতুবী এখানে সুলতানকে পড়েন প্রমাণ ও নিদর্শন হিসেবে।"
+          },
+          {
+            "en": "Ibn Kathir narrows the word to the peoples' own terms. The messengers say they cannot bring an authority 'ala wafqi ma sa'altum, matching what you asked. The English abridgement of his commentary has an authority according to your choice, and describes the demand as a call for a miracle of their own choosing. The Muyassar likewise ties it to what was asked: the clear proof you demanded, we cannot bring. So the readings differ in scope. At-Tabari and al-Qurtubi read the word as proof in general; Ibn Kathir and the Muyassar tie it to the thing the doubters had demanded.",
+            "bn": "ইবন কাসীর শব্দটিকে জাতিগুলোর নিজেদের শর্তের মধ্যে বেঁধে দেন। রসূলগণ বলছেন, আলা ওয়াফকি মা সাআলতুম, অর্থাৎ তোমাদের চাওয়ামতো কোনো প্রমাণ আমরা আনতে পারি না। তাঁর তাফসীরের ইংরেজি সংক্ষিপ্ত রূপে আছে, তোমাদের পছন্দমতো প্রমাণ। সেখানে দাবিটাকেও বলা হয়েছে তাদের নিজেদের বেছে নেওয়া মুজিযার দাবি। মুয়াসসারও একে জুড়ে দেয় তাদের চাওয়ার সঙ্গে: যে সুস্পষ্ট প্রমাণ তোমরা চেয়েছ, তা আনা আমাদের সাধ্যে নেই। ফলে পাঠগুলোর পরিধি আলাদা। তাবারী ও কুরতুবী শব্দটিকে পড়েন সাধারণ প্রমাণ হিসেবে। ইবন কাসীর ও মুয়াসসার একে বাঁধেন সন্দেহকারীদের দাবি করা জিনিসটির সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not in the Messengers' Hands",
+          "bn": "রসূলদের হাতে নয়"
+        },
+        "p": [
+          {
+            "en": "Illa bi-idhni llah: except by Allah's permission. At-Tabari reads it as except by Allah's command to us to do so. Ibn Kathir describes a sequence: after we ask Him, and He gives us leave for it; the English abridgement has after we beg Him and He provides us with a miracle. The Muyassar joins permission to help: we cannot, and are not able to, bring it except by Allah's permission and the success He grants. Each reading puts the decision outside the messengers. In Ibn Kathir's wording they keep one part, which is to ask.",
+            "bn": "ইল্লা বিইযনিল্লাহ: আল্লাহর অনুমতি ছাড়া। তাবারী এর অর্থ করেন, আল্লাহ আমাদের সে আদেশ না দিলে। ইবন কাসীর একটা ধারাবাহিকতা দেখান: আমরা তাঁর কাছে চাওয়ার পর, আর তিনি অনুমতি দেওয়ার পর। ইংরেজি সংক্ষিপ্ত রূপে আছে, আমরা তাঁর কাছে মিনতি করলে তিনি মুজিযা দেন। মুয়াসসার অনুমতির সঙ্গে সাহায্যকেও জুড়ে দেয়: আল্লাহর অনুমতি আর তাওফীক ছাড়া তা আনা আমাদের পক্ষে সম্ভব নয়, আমাদের সে সাধ্যও নেই। প্রতিটি পাঠই সিদ্ধান্তটা রসূলদের হাতের বাইরে রাখে। ইবন কাসীরের ভাষায় তাঁদের ভাগে থাকে শুধু একটা কাজ: চাওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi adds a point of grammar. He reads the permission as Allah's will, and says that it is not within our power: we cannot bring a proof such as you demand except by His command and His power. Then he notes that the wording has the form of a statement while its meaning is a denial. The messengers are not saying they are forbidden to bring a sign. He gives the reason: no one is forbidden what he has no power to do. The sentence simply states what lies beyond them.",
+            "bn": "কুরতুবী এখানে ব্যাকরণের একটা কথা যোগ করেন। অনুমতি বলতে তিনি বোঝেন আল্লাহর ইচ্ছা, আর বলেন, এটা আমাদের সাধ্যের মধ্যে নেই। তোমরা যেমন প্রমাণ চাইছ, তাঁর আদেশ ও কুদরত ছাড়া তেমন কিছু আনার ক্ষমতা আমাদের নেই। এরপর তিনি দেখান, বাক্যের গঠন সংবাদের, কিন্তু অর্থ না-বাচক। রসূলগণ বলছেন না যে নিদর্শন আনা তাঁদের জন্য নিষিদ্ধ। কারণটাও কুরতুবী বলে দেন: যার ক্ষমতা কারও নেই, তা তার জন্য নিষিদ্ধ করার প্রশ্নও ওঠে না। বাক্যটি শুধু জানিয়ে দেয়, কোন জিনিস তাঁদের সাধ্যের বাইরে।"
+          },
+          {
+            "en": "As-Sa'di turns this back on the demand itself. Your saying, bring us a clear authority: that, he has the messengers reply, is not in our hands, and we have nothing of the matter. It is Allah who, if He wills, brings it to you, and if He wills, does not; and He does only what His wisdom and mercy require. The messengers thereby decline to bargain. They will not stake their message on a wonder they cannot command, and they do not pretend to a power they lack.",
+            "bn": "সা'দী কথাটা দাবির দিকেই ঘুরিয়ে দেন। তাঁর বর্ণনায় রসূলগণ বলছেন: তোমরা যে সুস্পষ্ট প্রমাণ চাইছ, তা আমাদের হাতে নেই, এ ব্যাপারে আমাদের কোনো এখতিয়ারও নেই। আল্লাহ চাইলে তা তোমাদের কাছে আনবেন, না চাইলে আনবেন না। আর তিনি তা-ই করেন, যা তাঁর হিকমাহ ও রহমতের দাবি। ফলে রসূলগণ দর-কষাকষিতে নামেন না। যে মুজিযা তাঁদের হুকুমে আসে না, তার উপর তাঁরা নিজেদের বার্তার ভাগ্য ঝুলিয়ে দেন না। যে ক্ষমতা তাঁদের নেই, তার ভানও করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Believers Rest Their Weight",
+          "bn": "মুমিনের ভরসার ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "Wa-'ala llahi fal-yatawakkali l-mu'minun: and upon Allah let the believers rely. At-Tabari reads it: in Allah, then, let whoever has believed in Him and obeyed Him place his trust, for we trust in Him and rely on Him. In his wording the messengers speak of their own reliance even as they call others to it. Ibn Kathir adds the reach of the command, in all their affairs, and the Muyassar says the same: upon Allah alone the believers depend in all their affairs. Al-Qurtubi notes only that its meaning has been explained before.",
+            "bn": "ওয়া আলাল্লাহি ফালইয়াতাওয়াক্কালিল মু'মিনূন: আর মুমিনরা যেন আল্লাহরই উপর ভরসা করে। তাবারী এভাবে পড়েন: যে আল্লাহর উপর ঈমান এনেছে আর তাঁর আনুগত্য করেছে, সে যেন তাঁর উপরই আস্থা রাখে, কারণ আমরাও তাঁর উপর আস্থা রাখি, তাঁরই উপর ভরসা করি। তাঁর ভাষায় রসূলগণ অন্যদের ডাকার সময় নিজেদের ভরসার কথাও বলছেন। ইবন কাসীর আদেশের পরিধি জুড়ে দেন: তাদের সব কাজে। মুয়াসসারও একই কথা বলে: মুমিনরা তাদের সব কাজে কেবল আল্লাহর উপরই নির্ভর করে। কুরতুবী শুধু বলেন, এর অর্থ আগেই আলোচিত হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di reads the order of the words: 'ala llahi, upon Allah, and not upon any other. The believers depend on Him in bringing about what benefits them and warding off what harms them, because they know His complete sufficiency, His perfect power and His all-embracing kindness, and they trust Him to make it easy. Then he adds a measure: their reliance is in proportion to the faith they have. Reliance, on his reading, is not a mood that sits beside faith. It rises and falls with faith itself.",
+            "bn": "সা'দী শব্দের ক্রম থেকে অর্থ বের করেন: আলাল্লাহ, আল্লাহরই উপর, অন্য কারও উপর নয়। যা তাদের উপকার করে তা পেতে আর যা ক্ষতি করে তা ঠেকাতে মুমিনরা তাঁর উপর নির্ভর করে। কারণ তারা জানে, তিনি পুরোপুরি যথেষ্ট, তাঁর কুদরত পরিপূর্ণ, তাঁর ইহসান সবকিছু ঘিরে আছে। কাজটা সহজ করে দেওয়ার ব্যাপারেও তারা তাঁর উপর আস্থা রাখে। এরপর সা'দী একটা মাপকাঠি দেন: যার ঈমান যতটুকু, তার তাওয়াক্কুলও ততটুকু। তাঁর পাঠে তাওয়াক্কুল ঈমানের পাশে বসে থাকা কোনো মেজাজ নয়। ঈমান বাড়লে তা বাড়ে, কমলে কমে।"
+          },
+          {
+            "en": "From this he draws a ruling. Reliance is therefore obligatory; it is a requirement of faith and one of the great acts of worship that Allah loves and is pleased with, because every other act of worship depends on it. The next verse, 14:12, carries the messengers' own reliance further and belongs to its own reading. Here the line closes a reply about proof. The messengers could not produce a sign at will, so they point themselves and the believers to the One who can.",
+            "bn": "এখান থেকে সা'দী একটা বিধান টানেন। তাওয়াক্কুল তাই ওয়াজিব। এটি ঈমানের অপরিহার্য দাবি, আর আল্লাহ যেসব বড় ইবাদত ভালোবাসেন ও যাতে সন্তুষ্ট হন, তার একটি। কারণ বাকি সব ইবাদত এর উপর নির্ভর করে। পরের আয়াত, ১৪:১২, রসূলদের নিজেদের তাওয়াক্কুলের কথা আরও এগিয়ে নেয়। সে আলোচনা সেই আয়াতের জায়গায়। এখানে লাইনটি প্রমাণ নিয়ে দেওয়া এক জবাবের সমাপ্তি টানে। ইচ্ছেমতো নিদর্শন হাজির করা রসূলদের সাধ্যে ছিল না। তাই তাঁরা নিজেদের আর মুমিনদের দেখিয়ে দেন তাঁর দিকে, যিনি তা পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Reply Leaves Us",
+          "bn": "জবাবটি আমাদের যা দিয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what messengers said to the nations who disbelieved in them, and the doubt those nations voiced. It describes what the text describes. It licenses nothing against any person or community living now, and no one may be cast as those nations on its strength. Nor do the commentators give any ground for reading 'humans like you' as lowering the messengers. They read it as an admission of shared humanity, and the favour that follows as the very thing that sets the messengers apart.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যেসব জাতি রসূলদের অস্বীকার করেছিল, তাদের উদ্দেশে রসূলগণ কী বলেছিলেন আর সেই জাতিগুলো কী সন্দেহ প্রকাশ করেছিল, আয়াতটি তারই বিবরণ। পাঠ যা বর্ণনা করে, আয়াত তা-ই বর্ণনা করে। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। এর জোরে কাউকে সেই জাতিগুলোর জায়গায় বসানোও চলে না। 'তোমাদের মতো মানুষ' কথাটিকে রসূলদের মর্যাদা খাটো করা হিসেবে পড়ার কোনো সুযোগও তাফসীরকারেরা রাখেননি। তাঁদের কাছে এটি অভিন্ন মানবসত্তার স্বীকৃতি, আর পরের অনুগ্রহটাই রসূলদের আলাদা করে।"
+          },
+          {
+            "en": "What remains for the reader is a pair of habits. The first is to weigh a message by what it says and who sent it, the test as-Sa'di has the messengers set, rather than by how ordinary its bearer looks. The second is the messengers' honesty about their limits: they promised no sign they could not command, and named Allah's permission as the only way one could come. Both end where the verse ends, with reliance placed upon Allah, and not upon oneself or upon the wonders one might wish to show.",
+            "bn": "পাঠকের জন্য থেকে যায় দুটো অভ্যাস। প্রথমটি হলো বার্তাকে মাপা তার কথা আর প্রেরক দিয়ে, বাহককে কতটা সাধারণ দেখায় তা দিয়ে নয়। সা'দীর বর্ণনায় রসূলগণ এই মানদণ্ডই দিয়েছিলেন। দ্বিতীয়টি নিজের সীমা নিয়ে রসূলদের সততা। যে নিদর্শন তাঁদের হুকুমে আসে না, তার প্রতিশ্রুতি তাঁরা দেননি। নিদর্শন আসার একমাত্র পথ হিসেবে দেখিয়েছেন আল্লাহর অনুমতি। দুটো অভ্যাসই শেষ হয় সেখানে, যেখানে আয়াত শেষ হয়: ভরসা থাকবে আল্লাহর উপর, নিজের উপর নয়, দেখাতে চাওয়া কোনো অলৌকিক কাণ্ডের উপরও নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "14:13": {
     "sections": [
       {
