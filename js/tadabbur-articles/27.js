@@ -5763,6 +5763,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:84": {
+    "sections": [
+      {
+        "h": {
+          "en": "Arriving to Be Asked",
+          "bn": "জিজ্ঞাসার জন্য হাজির"
+        },
+        "p": [
+          {
+            "en": "Hatta idha ja'u: until, when they come. The verse opens in the middle of a movement that began in 27:83: 'And the Day when We will gather from every nation a company of those who deny Our signs, and they will be driven in rows.' The word until carries the reader to the end of that march. At-Tabari and al-Muyassar spell out the link: when a company from every nation of those who denied Our signs has come and been gathered together, Allah will say to them what follows. Al-Baghawi names the time plainly: on the Day of Resurrection.",
+            "bn": "হাত্তা ইযা জাউ: অবশেষে যখন তারা এসে পৌঁছাবে। আয়াতটি শুরু হয় এমন এক যাত্রার মাঝখান থেকে, যার সূচনা ২৭:৮৩ আয়াতে: 'যেদিন আমি প্রত্যেক জাতি থেকে একেকটি দলকে সমবেত করব, যারা আমার নিদর্শনগুলোকে মিথ্যা বলত, তারপর তাদের সারিবদ্ধ করে হাঁকিয়ে নেওয়া হবে।' 'অবশেষে' শব্দটি পাঠককে সেই যাত্রার শেষ মাথায় নিয়ে যায়। তাবারী ও মুয়াসসার যোগসূত্রটা খুলে বলেন: প্রত্যেক জাতির অস্বীকারকারীদের দল যখন এসে একত্র হবে, তখন আল্লাহ তাদের পরের কথাগুলো বলবেন। বাগাভী সময়টা সোজা কথায় বলে দেন: কিয়ামতের দিন।"
+          },
+          {
+            "en": "Ibn Kathir describes the arrival as a halt. They are made to stand before Allah, Mighty and Majestic, in the place of questioning, maqam al-musa'ala, a station whose whole purpose is that those who stand in it are asked. Within this verse nothing is yet said of fire or scales. What meets the deniers on arrival is a question, and the question concerns the very thing they did in the world with what Allah had shown them. The verdict comes later; first comes the asking.",
+            "bn": "ইবন কাসীর এই পৌঁছানোকে দেখান থেমে দাঁড়ানো হিসেবে। তাদের দাঁড় করানো হবে মহিমাময় আল্লাহর সামনে, জিজ্ঞাসার স্থানে, মাকামুল মুসাআলায়। জায়গাটার কাজই হলো, সেখানে যে দাঁড়ায় তাকে প্রশ্ন করা হয়। এই আয়াতে আগুন বা দাঁড়িপাল্লার কথা এখনো আসেনি। পৌঁছানোমাত্র অস্বীকারকারীদের সামনে আসে একটা প্রশ্ন। আর প্রশ্নটা ঠিক সেই বিষয়ে, আল্লাহ যা তাদের দেখিয়েছিলেন, দুনিয়ায় তারা তা নিয়ে কী করেছিল। রায় আসবে পরে, আগে জিজ্ঞাসা।"
+          },
+          {
+            "en": "The order of the passage is worth seeing whole. In 27:83 the company is gathered and driven; here it arrives and is addressed; in 27:85 the word falls due on them and they do not speak. Across these three verses this is the only point at which anyone speaks to the deniers, and what is spoken is a question, not a sentence. Even at the threshold of judgement, the text sets their own conduct before them as something they must answer for. None of the commentaries read for this verse attaches a hadith to it, so the passage is read from its own words and its neighbours.",
+            "bn": "অংশটির ক্রম একসঙ্গে দেখলে কথাটা আরও পরিষ্কার হয়। ২৭:৮৩ আয়াতে দলটিকে সমবেত করে হাঁকিয়ে আনা হয়। এখানে তারা পৌঁছায় আর তাদের সম্বোধন করা হয়। ২৭:৮৫ আয়াতে তাদের উপর কথা অবধারিত হয়ে যায়, তারা আর কিছু বলতে পারে না। এই তিনটি আয়াতের মধ্যে কেবল এখানেই কেউ অস্বীকারকারীদের সঙ্গে কথা বলেন, আর যা বলা হয় তা রায় নয়, প্রশ্ন। বিচারের দোরগোড়াতেও আয়াতটি তাদের সামনে রাখে তাদেরই কাজ, যার জবাব তাদের নিজেদের দিতে হবে। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। তাই আয়াতটি পড়া হচ্ছে তার নিজের শব্দ আর আশপাশের আয়াতের আলোয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Called His Own",
+          "bn": "যে নিদর্শন তাঁর নিজের"
+        },
+        "p": [
+          {
+            "en": "A-kadhdhabtum bi-ayati: did you deny My signs? The signs are named as His. At-Tabari glosses them as My proofs and My evidences. Al-Qurtubi and al-Muyassar divide the word into two kinds: the signs I sent down upon My messengers, and the signs I set up as evidence of My oneness. Al-Muyassar extends the second kind: evidence of My oneness and that I alone deserve to be worshipped. On their reading the deniers are asked about both at once, what the messengers brought them and what had been placed before them as proof.",
+            "bn": "আকাযযাবতুম বিআয়াতী: তোমরা কি আমার নিদর্শনগুলোকে মিথ্যা বলেছিলে? নিদর্শনগুলোকে এখানে তাঁর নিজের বলে উল্লেখ করা হয়েছে। তাবারী এর ব্যাখ্যা দেন: আমার দলিল-প্রমাণ। কুরতুবী ও মুয়াসসার শব্দটিকে দুই ভাগে দেখেন। এক, যে আয়াত আমি আমার রাসূলদের উপর নাযিল করেছি। দুই, যে নিদর্শন আমি আমার একত্বের প্রমাণ হিসেবে দাঁড় করিয়েছি। মুয়াসসার দ্বিতীয়টিকে আরেকটু বাড়িয়ে বলেন: আমার একত্বের এবং কেবল আমিই যে ইবাদতের হকদার, তার প্রমাণ। তাঁদের পাঠে অস্বীকারকারীদের জিজ্ঞেস করা হচ্ছে দুটো বিষয়ে একসঙ্গে: রাসূলরা যা এনেছিলেন, আর প্রমাণ হিসেবে যা তাদের সামনে রাখা হয়েছিল।"
+          },
+          {
+            "en": "The question is not a request for information. As-Sa'di says Allah addresses them rebuking and reproaching, muwabbikhan wa-muqarri'an, and al-Qurtubi gives the same two roots, as nouns, for the verse's closing question. Ibn Kathir's English abridgement describes the whole scene as Allah asking them about what they did in this world, rebuking, scolding and belittling them. Allah lacks no fact about them. The asking makes the deniers face, from His side, what they had made of signs that were His and never theirs to dismiss.",
+            "bn": "প্রশ্নটা কিছু জানার জন্য নয়। সা'দী বলেন, আল্লাহ তাদের সম্বোধন করবেন তিরস্কার ও ভর্ৎসনার সুরে, মুওয়াব্বিখান ওয়া মুকাররিআন। আয়াতের শেষ প্রশ্নটির বেলায় কুরতুবীও একই দুই ধাতুর শব্দ আনেন, বিশেষ্য রূপে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ গোটা দৃশ্যটা এভাবে বর্ণনা করে: দুনিয়ায় তারা কী করেছিল, আল্লাহ তা তাদের জিজ্ঞেস করবেন তিরস্কার করে, ধমক দিয়ে, তুচ্ছ করে। তাদের কোনো খবরই আল্লাহর অজানা নয়। জিজ্ঞাসাটা বরং তাদের দাঁড় করায় নিজেদের কাজের সামনে: যে নিদর্শন তাঁর, যা উড়িয়ে দেওয়ার অধিকার তাদের কখনো ছিল না, সেগুলো নিয়ে তারা কী করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge of What, Exactly",
+          "bn": "জ্ঞান, কিন্তু কিসের"
+        },
+        "p": [
+          {
+            "en": "Then the clause on which the verse turns: wa-lam tuhitu biha 'ilman, while you did not encompass them in knowledge. The commentators read here agree that the deniers lacked knowledge, but they differ over knowledge of what. At-Tabari takes it as knowledge of the signs themselves: you did not know them as they deserve to be known, lam ta'rifuha haqqa ma'rifatiha. Al-Baghawi gives the same words. On this reading the fault is a thin acquaintance. The signs reached them, and they denied without ever knowing them as they should have.",
+            "bn": "এরপর সেই বাক্যাংশ, যার উপর আয়াতটি ঘোরে: ওয়া লাম তুহীতূ বিহা ইলমা, অথচ তোমরা জ্ঞান দিয়ে সেগুলোকে বেষ্টন করোনি। এখানে পড়া তাফসীরকারেরা একমত যে অস্বীকারকারীদের জ্ঞানের ঘাটতি ছিল। মতভেদ হলো, কিসের জ্ঞান। তাবারীর মতে নিদর্শনগুলোরই জ্ঞান: সেগুলোকে যেভাবে চেনা উচিত ছিল, তোমরা সেভাবে চেনোনি, লাম তা'রিফূহা হাক্কা মা'রিফাতিহা। বাগাভীও একই কথা বলেন। এই পাঠে দোষটা ভাসা ভাসা পরিচয়ের। নিদর্শন তাদের কাছে পৌঁছেছিল, কিন্তু যেভাবে চেনা দরকার ছিল সেভাবে না চিনেই তারা অস্বীকার করেছে।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Muyassar read the clause another way. For them the missing knowledge is knowledge of the signs' falsity, bi-butlaniha. You had encompassed no knowledge that they were false, al-Qurtubi explains, such that you should turn away from them; rather, you denied them in ignorance, not seeking any proof, jahilina ghayra mustadillin. Al-Muyassar frames it the same way: you had no knowledge of their falsity that would justify turning from them and denying them. On this reading the fault is a missing case. They rejected without any grounds for rejecting.",
+            "bn": "কুরতুবী ও মুয়াসসার বাক্যাংশটি পড়েন অন্যভাবে। তাঁদের মতে যে জ্ঞান ছিল না, তা নিদর্শনগুলো বাতিল হওয়ার জ্ঞান, বিবুতলানিহা। কুরতুবী ব্যাখ্যা করেন, সেগুলো যে মিথ্যা, এমন কোনো জ্ঞান তোমাদের ছিল না যার জোরে মুখ ফিরিয়ে নিতে পারো। বরং তোমরা অজ্ঞ অবস্থায়, কোনো প্রমাণ না খুঁজেই অস্বীকার করেছ, জাহিলীনা গাইরা মুসতাদিল্লীন। মুয়াসসারের কাঠামোও এক: সেগুলো বাতিল বলে এমন জ্ঞান তোমাদের ছিল না, যা দিয়ে মুখ ফেরানো আর মিথ্যা বলা চলে। এই পাঠে দোষটা যুক্তির অভাবের। প্রত্যাখ্যানের কোনো ভিত্তি ছাড়াই তারা প্রত্যাখ্যান করেছে।"
+          },
+          {
+            "en": "Al-Baghawi then gives the meaning of the whole verse in a sentence that touches both readings: did you deny My signs without knowing them, and without reflecting on whether they were sound; rather, you denied them in ignorance? The difference between the two glosses stands, and this article does not settle it. The first places the failure in how little the deniers knew of the signs, the other in how little they had against them. Both glosses agree on what the denial lacked: it rested on no knowledge.",
+            "bn": "এরপর বাগাভী গোটা আয়াতের অর্থ এক বাক্যে বলেন, যা দুই পাঠকেই ছুঁয়ে যায়: তোমরা কি আমার নিদর্শনগুলো না জেনে, সেগুলো সঠিক কি না তা না ভেবেই মিথ্যা বলেছিলে? বরং তোমরা অজ্ঞ অবস্থায় সেগুলোকে মিথ্যা বলেছ। ব্যাখ্যা দুটির পার্থক্য রয়েই যায়, আর এ লেখা তার মীমাংসা করে না। প্রথমটি ব্যর্থতা দেখে নিদর্শন সম্পর্কে অস্বীকারকারীদের জানার স্বল্পতায়, অন্যটি দেখে সেগুলোর বিরুদ্ধে তাদের হাতে কিছু না থাকায়। তবে অস্বীকারের পেছনে কী ছিল না, সে বিষয়ে দুটিই একমত: কোনো জ্ঞান ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Duty to Hold Back",
+          "bn": "থেমে থাকার দায়িত্ব"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the clause as a duty the deniers had broken. The obligation on you, he explains, was to hold back until the truth was laid bare to you, and not to speak except with knowledge. So how did you deny a matter you had not encompassed in knowledge? His gloss puts the weight on the order of things. Knowledge comes first and speech after it. They reversed that order: they spoke where they should have waited, and decided before they had looked.",
+            "bn": "সা'দী বাক্যাংশটিকে পড়েন এমন এক দায়িত্ব হিসেবে, যা অস্বীকারকারীরা ভেঙেছিল। তিনি ব্যাখ্যা করেন, তোমাদের কর্তব্য ছিল সত্য স্পষ্ট হয়ে না ওঠা পর্যন্ত থেমে থাকা, আর জ্ঞান ছাড়া মুখ না খোলা। তাহলে যে বিষয়কে তোমরা জ্ঞান দিয়ে বেষ্টনই করোনি, তা মিথ্যা বললে কীভাবে? তাঁর ব্যাখ্যায় জোর পড়ে কাজের ক্রমের উপর। আগে জ্ঞান, তারপর কথা। তারা ক্রমটা উল্টে দিয়েছিল। যেখানে অপেক্ষা করার কথা, সেখানে তারা মুখ খুলেছে, আর দেখার আগেই রায় দিয়ে বসেছে।"
+          },
+          {
+            "en": "The principle is worth carrying out of the scene. Hold back until the truth is clear; speak only with knowledge. As-Sa'di states it as the duty these deniers neglected, and it also describes a discipline open to anyone now: not dismissing a verse, a ruling or another person's account in the moment it first feels uncomfortable. Rejection is quick and costs nothing. Knowing a thing well enough to reject it honestly takes patience and work, and on as-Sa'di's reading that patience is exactly what the deniers lacked.",
+            "bn": "নীতিটা দৃশ্যের বাইরেও বয়ে নেওয়ার মতো। সত্য স্পষ্ট না হওয়া পর্যন্ত থামুন, জ্ঞান নিয়ে তবেই কথা বলুন। সা'দী একে বলেছেন সেই অস্বীকারকারীদের অবহেলা করা দায়িত্ব হিসেবে। কিন্তু আজ যে কেউ এই অভ্যাস চর্চা করতে পারেন। কোনো আয়াত, কোনো বিধান বা অন্যের কোনো কথা প্রথম শুনে অস্বস্তি লাগল বলেই তা উড়িয়ে দেবেন না। প্রত্যাখ্যান করা সহজ, তাতে কিছু খরচ হয় না। কিন্তু সৎভাবে প্রত্যাখ্যান করার মতো করে কোনো কিছু জানতে ধৈর্য ও পরিশ্রম লাগে। সা'দীর ব্যাখ্যায়, ঠিক এই ধৈর্যটুকুই তাদের ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denial Without Thought, Doubled",
+          "bn": "না ভেবে অস্বীকার, দ্বিগুণ অপরাধ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws a gradation from the same clause. There is an allusion in the verse, it says, that falsifying the message of Allah is by itself a great sin, and when someone falsifies it without giving it any consideration or thought, the crime is doubled. From this it infers that where a matter has been duly considered and thought over and the person still could not reach the truth, the intensity of the crime is reduced. The gradation is Ma'arif's own inference, and it is reported here as such.",
+            "bn": "মাআরিফুল কুরআন একই বাক্যাংশ থেকে একটি স্তরভেদ টানে। তার ভাষ্য, আয়াতে ইঙ্গিত আছে যে আল্লাহর বাণীকে মিথ্যা বলা নিজেই এক বড় গুনাহ। আর কেউ যদি তা নিয়ে কোনো বিবেচনা বা চিন্তা না করেই মিথ্যা বলে, তবে অপরাধ দ্বিগুণ হয়ে যায়। এখান থেকে সে এই সিদ্ধান্তে আসে: কোনো বিষয় যথাযথভাবে বিবেচনা ও চিন্তা করার পরও কেউ যদি সত্যে পৌঁছাতে না পারে, তবে অপরাধের তীব্রতা কমে আসে। এই স্তরভেদ মাআরিফুল কুরআনের নিজস্ব সিদ্ধান্ত, এখানে সেভাবেই উল্লেখ করা হলো।"
+          },
+          {
+            "en": "It sets a firm limit straight after. The denial of the existence of Allah and His oneness, Ma'arif says, would not save anyone from disbelief and the wrong path, and would lead to perpetual torment, because these are such self-evident matters that no mistake of judgement is allowed in them. The gradation is drawn inside that boundary. This article goes no further than what Ma'arif wrote. It does not use the passage to decide who, in any time or place, is excused, and none of the commentaries read here attempts that either.",
+            "bn": "ঠিক পরেই সে একটি শক্ত সীমা টেনে দেয়। মাআরিফুল কুরআন বলে, আল্লাহর অস্তিত্ব ও তাঁর একত্ব অস্বীকার কাউকে কুফর ও ভুল পথ থেকে বাঁচাবে না, বরং তা চিরস্থায়ী শাস্তির দিকে নিয়ে যাবে। কারণ বিষয় দুটি এতই স্বতঃসিদ্ধ যে এতে বিচারের ভুলের কোনো অবকাশ নেই। স্তরভেদটা তাই এই সীমার ভেতরে। মাআরিফুল কুরআন যতটুকু লিখেছে, এ লেখা তার বাইরে যায় না। কোন যুগে বা কোন জায়গায় কার ওজর গ্রহণযোগ্য, তা ঠিক করতে এ লেখা অংশটিকে ব্যবহার করে না। এখানে পড়া কোনো তাফসীরও তা করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Else Filled the Days",
+          "bn": "দিনগুলো তবে কী দিয়ে ভরা"
+        },
+        "p": [
+          {
+            "en": "Am madha kuntum ta'malun: or what was it you were doing? At-Tabari reads it as a question about their dealings with the signs: what did you do with them, deny them or affirm them? Al-Baghawi ties it to the failure before it: what were you doing, when you did not reflect on them? Al-Qurtubi calls the question taqri' and tawbikh, rebuke and reproach, and fills it out: what were you doing when you did not search the signs out, nor reflect on what is in them?",
+            "bn": "আম্মাযা কুনতুম তা'মালূন: নাকি তোমরা আর কী করছিলে? তাবারী একে পড়েন নিদর্শনের সঙ্গে তাদের আচরণ নিয়ে প্রশ্ন হিসেবে: সেগুলো নিয়ে তোমরা কী করেছিলে, মিথ্যা বলেছিলে নাকি সত্য বলে মেনেছিলে? বাগাভী একে জুড়ে দেন আগের ব্যর্থতার সঙ্গে: যখন সেগুলো নিয়ে ভাবোনি, তখন তোমরা কী করছিলে? কুরতুবী প্রশ্নটিকে বলেন তাকরী ও তাওবীখ, অর্থাৎ তিরস্কার ও ভর্ৎসনা। তারপর তিনি তা খুলে বলেন: যখন তোমরা নিদর্শনগুলো খুঁজে দেখোনি, তার ভেতরে কী আছে তা নিয়ে চিন্তা করোনি, তখন তোমরা কী করছিলে?"
+          },
+          {
+            "en": "Ibn Kathir, in Arabic and in the English abridgement, widens the frame: they are asked about their beliefs and their deeds. As-Sa'di says the same with his own pair of words, their knowledge and their action, and then tells what the questioning finds. In their knowledge it finds denial of the truth; in their action it finds deeds done for other than Allah, or not upon the sunna of their messenger. On this reading the second half of the verse opens the whole of a life to inspection, not only its verdict on the signs.",
+            "bn": "ইবন কাসীর, আরবি মূলে এবং সংক্ষিপ্ত ইংরেজি সংস্করণে, পরিসরটা বাড়িয়ে দেন: তাদের জিজ্ঞেস করা হবে বিশ্বাস ও আমল দুটো সম্পর্কেই। সা'দী একই কথা বলেন নিজের জোড়া শব্দে, তাদের ইলম ও তাদের আমল। তারপর জানান, জিজ্ঞাসায় কী বেরিয়ে আসে। ইলমের ঘরে পাওয়া যায় সত্যকে মিথ্যা বলা। আমলের ঘরে পাওয়া যায় আল্লাহ ছাড়া অন্যের জন্য করা কাজ, কিংবা নিজেদের রাসূলের সুন্নাতের বাইরে করা কাজ। এই পাঠে আয়াতের দ্বিতীয় অংশ নিদর্শন নিয়ে তাদের রায়টুকুই নয়, গোটা জীবনটাকেই খুলে দেখায়।"
+          },
+          {
+            "en": "The verse's own wording adds a quiet force. The first question names a deed, denial; the second leaves the deed blank for them to fill. If they did not spend their lives weighing the signs, on what did they spend them? Whatever the answer, the question already sets it beside the matter they neglected. The same words, kuntum ta'malun, return in 27:90, where those who come with evil deeds hear: are you recompensed except for what you used to do? That verse will have its own reading.",
+            "bn": "আয়াতের নিজের শব্দবিন্যাসেও একটা নীরব জোর আছে। প্রথম প্রশ্ন একটা কাজের নাম বলে দেয়, মিথ্যা বলা। দ্বিতীয় প্রশ্ন কাজের জায়গাটা খালি রেখে দেয়, তাদেরই তা পূরণ করতে হবে। জীবনটা যদি নিদর্শন নিয়ে ভেবে না কাটে, তবে কাটল কী নিয়ে? উত্তর যা-ই হোক, প্রশ্নটা আগেই তাকে বসিয়ে দেয় অবহেলা করা বিষয়টির পাশে। একই শব্দ, কুনতুম তা'মালূন, ফিরে আসে ২৭:৯০ আয়াতে, যেখানে মন্দ কাজ নিয়ে আসা লোকেরা শুনবে: তোমরা যা করতে, তার প্রতিদানই কি তোমাদের দেওয়া হচ্ছে না? সে আয়াতের আলোচনা আলাদা জায়গায় হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proof Without an Excuse",
+          "bn": "প্রমাণ দাঁড়াল, ওজর রইল না"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir states what the questioning settles. They were not among the people of felicity, he writes, and they were as Allah describes the man of 75:31 and 75:32, who neither believed nor prayed, but denied and turned away. At that point, he says, the proof stood against them, qamat 'alayhim al-hujja, and they had no excuse left to offer. He sets 77:35 and 77:36 beside it: a Day on which they will not speak, nor be permitted to make excuses. On his reading the question opens no hearing for a defence; it is what leaves them without a plea.",
+            "bn": "এ জিজ্ঞাসা শেষে কী দাঁড়ায়, ইবন কাসীর তা বলে দেন। তারা সৌভাগ্যবানদের দলে ছিল না। আল্লাহ ৭৫:৩১ ও ৭৫:৩২ আয়াতে যে লোকের কথা বলেছেন, তারা ছিল তারই মতো: সে ঈমান আনেনি, নামাযও পড়েনি, বরং মিথ্যা বলেছে আর মুখ ফিরিয়ে নিয়েছে। তখনই, ইবন কাসীরের ভাষায়, তাদের বিরুদ্ধে প্রমাণ প্রতিষ্ঠিত হয়ে গেল, কামাত আলাইহিমুল হুজ্জাহ। পেশ করার মতো কোনো ওজর তাদের হাতে রইল না। পাশে তিনি রাখেন ৭৭:৩৫ ও ৭৭:৩৬ আয়াত: সেদিন তারা কথা বলবে না, ওজর পেশের অনুমতিও পাবে না। তাঁর পাঠে প্রশ্নটা আত্মপক্ষ সমর্থনের সুযোগ নয়। প্রশ্নটাই তাদের ওজরহীন করে দেয়।"
+          },
+          {
+            "en": "The next verse records the outcome: 'And the decree will befall them for the wrong they did, and they will not speak' (27:85). Ibn Kathir's English abridgement, which treats 27:83 to 27:86 together, joins the two verses: they will be stunned and speechless, unable to give any answer, because they wronged themselves in the world and have returned to Him who sees the unseen and the seen, from whom nothing can be hidden. Al-Muyassar, glossing 27:84 and 27:85 together, says they will utter no argument to defend themselves. The question is asked, and no answer comes.",
+            "bn": "পরিণতির কথা আসে পরের আয়াতে: 'তাদের অন্যায়ের কারণে তাদের উপর কথা অবধারিত হয়ে যাবে, আর তারা কিছুই বলতে পারবে না' (২৭:৮৫)। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ২৭:৮৩ থেকে ২৭:৮৬ একসঙ্গে আলোচনা করে, আর দুই আয়াতকে জুড়ে দেয়। তারা হতভম্ব হয়ে নির্বাক হয়ে যাবে, কোনো জবাব দিতে পারবে না। কারণ দুনিয়ায় তারা নিজেদের উপর জুলুম করেছে, আর এখন ফিরে এসেছে তাঁর কাছে, যিনি গোপন ও প্রকাশ্য সবই দেখেন, যাঁর কাছে কিছুই লুকানো থাকে না। মুয়াসসার ২৭:৮৪ ও ২৭:৮৫ একসঙ্গে ধরে ব্যাখ্যা করেন। তাঁর ভাষায়, নিজেদের বাঁচানোর মতো কোনো যুক্তিই তারা মুখে আনতে পারবে না। প্রশ্ন করা হয়, কিন্তু উত্তর আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question to Answer Now",
+          "bn": "যে প্রশ্নের উত্তর এখনই"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. The verse describes the deniers gathered on the Day of Resurrection and the question Allah puts to them there. The questioning is His, and it belongs to that Day. Nothing in the verse gives any person the right to put it to someone else now, or to decide who among the living belongs to that company. This article names no one today as its object: the verse describes what it describes, and it licenses nothing against any living person or community.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে কিয়ামতের দিন সমবেত অস্বীকারকারীদের কথা, আর সেখানে আল্লাহ তাদের যে প্রশ্ন করবেন, সে কথা। জিজ্ঞাসাটা আল্লাহর, আর তা সেই দিনের। আজ অন্য কাউকে এই প্রশ্নের মুখে দাঁড় করানোর অধিকার আয়াতটি কাউকে দেয় না। জীবিতদের মধ্যে কে সেই দলের লোক, তা ঠিক করার অধিকারও দেয় না। এ লেখা আজকের কোনো মানুষকে এর লক্ষ্য বানায় না। আয়াত যা বর্ণনা করে, কেবল তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          },
+          {
+            "en": "What the verse does give the reader is the shape of the question, and time to meet it. Both halves can be asked of oneself long before that Day. Have I rejected something of the faith that I never took the trouble to know? And what, honestly, have I been doing with my days? As-Sa'di's principle supplies the habit: hold back until the truth is clear, and speak only with knowledge. The deniers meet the question once, at the end, with nothing to say. The reader can meet it now, while an answer can still be prepared.",
+            "bn": "পাঠকের হাতে আয়াতটি তুলে দেয় প্রশ্নের কাঠামো, আর তার মুখোমুখি হওয়ার সময়। সেই দিনের অনেক আগেই প্রশ্নের দুটো অংশ নিজেকে করা যায়। দ্বীনের এমন কিছু কি আমি প্রত্যাখ্যান করেছি, যা জানার কষ্টটুকুও কখনো করিনি? আর সত্যি বলতে, আমার দিনগুলো আমি কী কাজে কাটাচ্ছি? অভ্যাসটা মেলে সা'দীর নীতিতে: সত্য স্পষ্ট না হওয়া পর্যন্ত থামুন, আর জ্ঞান নিয়ে তবেই কথা বলুন। অস্বীকারকারীরা প্রশ্নটার মুখোমুখি হবে একবারই, একেবারে শেষে, আর তখন তাদের বলার কিছু থাকবে না। পাঠক তার মুখোমুখি হতে পারেন এখনই, উত্তর তৈরির সময় যখন এখনো হাতে আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "27:87": {
     "sections": [
       {

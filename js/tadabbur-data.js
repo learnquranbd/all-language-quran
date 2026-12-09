@@ -50591,6 +50591,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Speak of what you have been given as Allah's evident bounty, not your own achievement, and care most for the inheritance no will can divide: faith, knowledge and good conduct.",
     "lessonBn": "যা পেয়েছেন তার কথা বলুন আল্লাহর সুস্পষ্ট অনুগ্রহ হিসেবে, নিজের কৃতিত্ব হিসেবে নয়। আর সবচেয়ে বেশি যত্ন নিন সেই উত্তরাধিকারের, যা কোনো অসিয়ত ভাগ করতে পারে না: ঈমান, জ্ঞান আর সুন্দর আচরণ।"
+  },
+  "27:84": {
+    "reflectionEn": "A company from every nation of those who denied is brought forward, and when they arrive the questioning begins. It is not only: did you deny? It is: did you deny My signs while you never came to know them? The charge is rejecting what was never examined. Then a second question, perhaps harder: or what was it you were doing? If not weighing the signs, what filled your days? The verse speaks of the deniers on that Day and points at nobody living. But it lets me ask myself early. What have I waved aside without honestly looking at it? And when my hours are reviewed, what will I say I was doing?",
+    "reflectionBn": "প্রত্যেক জাতি থেকে অস্বীকারকারীদের একেকটা দলকে হাজির করা হবে, আর তারা পৌঁছানোমাত্র জিজ্ঞাসা শুরু হবে। প্রশ্নটা কেবল এই নয় যে, তোমরা কি অস্বীকার করেছিলে? প্রশ্ন হলো, আমার নিদর্শনগুলোকে তোমরা কি মিথ্যা বলেছিলে, অথচ সেগুলো চেনার চেষ্টাই করোনি? অভিযোগটা তাই যা কখনো যাচাই করা হয়নি, তাকে ছুড়ে ফেলার। তারপর দ্বিতীয় প্রশ্ন, হয়তো আরও কঠিন: নাকি তোমরা আর কী করছিলে? নিদর্শন নিয়ে ভাবা না হলে দিনগুলো ভরেছিল কী দিয়ে? আয়াতটি সেদিনের অস্বীকারকারীদের কথা বলে, আজকের কোনো মানুষের দিকে আঙুল তোলে না। তবে নিজেকে আগেভাগে প্রশ্ন করার সুযোগ দেয়। কোন জিনিসটা আমি মন দিয়ে না দেখেই উড়িয়ে দিয়েছি? আর যখন আমার সময়ের হিসাব নেওয়া হবে, তখন কী বলব, আমি কী করছিলাম?",
+    "pointsEn": [
+      "Is there a verse or a teaching I have waved aside without ever studying it with care?",
+      "When something in the faith unsettles me, do I search it out, or close the door before I understand it?",
+      "Do I hold back my judgement until I know, or do I speak first and learn later, if at all?",
+      "If I were asked today what I was doing with my hours, what would the honest answer be?",
+      "Which of the signs I live among every day have I stopped noticing altogether?"
+    ],
+    "pointsBn": [
+      "এমন কোনো আয়াত বা শিক্ষা কি আছে, যা আমি কখনো যত্ন নিয়ে না পড়েই সরিয়ে রেখেছি?",
+      "দ্বীনের কোনো কথা মনে অস্বস্তি জাগালে আমি কি তা খুঁজে দেখি, নাকি বোঝার আগেই দরজা বন্ধ করে দিই?",
+      "না জানা পর্যন্ত আমি কি রায় দেওয়া থেকে বিরত থাকি, নাকি আগে বলে ফেলি আর পরে জানি, কিংবা কখনোই জানি না?",
+      "আজ যদি জিজ্ঞেস করা হয়, আমার সময়গুলো আমি কী কাজে লাগাচ্ছিলাম, তবে সৎ উত্তরটা কী হবে?",
+      "প্রতিদিন যে নিদর্শনগুলোর মধ্যে বাস করি, তার কোনগুলো আমার চোখে পড়াই বন্ধ হয়ে গেছে?"
+    ],
+    "lessonEn": "Do not reject what you have never honestly examined. Look into Allah's signs now, and spend your days so that you have an answer when asked what you were doing.",
+    "lessonBn": "যা কখনো সৎভাবে যাচাই করেননি, তা প্রত্যাখ্যান করবেন না। এখনই আল্লাহর নিদর্শনগুলো নিয়ে ভাবুন, আর দিনগুলো এমনভাবে কাটান যেন জিজ্ঞেস করা হলে বলতে পারেন আপনি কী করছিলেন।"
   }
 };
 
