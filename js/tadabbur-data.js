@@ -45177,6 +45177,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Many signs cannot help a heart that has already turned away. Answer the truth the first time it reaches you, while belief still benefits, not when the punishment is in view.",
     "lessonBn": "যে হৃদয় আগেই মুখ ফিরিয়ে নিয়েছে, অসংখ্য নিদর্শনও তার কাজে আসে না। সত্য প্রথম যেদিন আপনার কাছে পৌঁছায়, সেদিনই সাড়া দিন, যখন ঈমান এখনো উপকারে আসে; শাস্তি চোখের সামনে আসার পরে নয়।"
+  },
+  "10:61": {
+    "reflectionEn": "Whatever I am busy with, whatever I recite of the Qur'an, whatever I do: the verse says Allah is witness over it at the very moment I press into it. Not an atom's weight escapes Him, in the earth or in the sky, nothing smaller and nothing larger, and all of it is in a clear Book. The address opens to the Prophet ﷺ alone and then widens to everyone, so it reaches me too. It is comfort before it is warning. The one who stood alone against mockery was told that nothing done to him, or by him, went unseen. Yet the same sentence covers my private hours, my half-hearted work and the pages I skip. Do I live as someone who is seen?",
+    "reflectionBn": "আমি যে কাজেই ব্যস্ত থাকি, কুরআনের যা-ই তিলাওয়াত করি, যে আমলই করি, আয়াত বলছে, ঠিক যে মুহূর্তে আমি তাতে ডুবে যাই, আল্লাহ তখনই তার সাক্ষী। জমিনে হোক বা আকাশে, অণু পরিমাণ কিছুও তাঁর কাছ থেকে আড়াল হয় না। তার চেয়ে ছোটও না, বড়ও না, আর সবই আছে এক সুস্পষ্ট কিতাবে। কথা শুরু হয় একা নবী ﷺ-কে ডেকে, তারপর ছড়িয়ে যায় সবার দিকে। তাই এ ডাক আমার কাছেও পৌঁছায়। এখানে সতর্কবাণীর আগে আছে সান্ত্বনা। যিনি একা দাঁড়িয়ে উপহাস সহ্য করছিলেন, তাঁকে জানানো হলো: তাঁর সঙ্গে যা করা হচ্ছে, আর তিনি যা করছেন, কিছুই অদেখা থাকছে না। আবার এই একই বাক্যের আওতায় পড়ে আমার একান্ত সময়, আমার দায়সারা কাজ, আর যে পাতাগুলো আমি পড়ি না। আমি কি এমন মানুষের মতো বাঁচি, যাকে দেখা হচ্ছে?",
+    "pointsEn": [
+      "What am I busy with today that I would do differently if I remembered, at the moment of starting it, that it is being witnessed?",
+      "When I recite the Qur'an, do I recite as one who is being heard, or as one who is finishing a portion?",
+      "Which small deed have I dismissed as too light to matter, when the verse counts even the weight of a tiny ant?",
+      "When people misjudge or wrong me, can I rest in knowing that none of it is hidden from my Lord?",
+      "Is there something I do only because no one is watching, and what would change if I believed that Someone is?"
+    ],
+    "pointsBn": [
+      "আজ আমি এমন কোন কাজে ব্যস্ত, যা শুরু করার মুহূর্তে সাক্ষী থাকার কথা মনে পড়লে অন্যভাবে করতাম?",
+      "কুরআন তিলাওয়াতের সময় আমি কি এমনভাবে পড়ি যেন কেউ শুনছেন, নাকি শুধু নির্ধারিত অংশটা শেষ করি?",
+      "কোন ছোট আমলকে আমি তুচ্ছ বলে বাদ দিয়েছি, অথচ আয়াত ছোট্ট একটা পিঁপড়ার ওজনও হিসাবে ধরে?",
+      "মানুষ যখন আমাকে ভুল বোঝে বা আমার উপর অন্যায় করে, তখন কি এ কথায় আমি শান্তি পাই যে আমার রবের কাছে এর কিছুই গোপন নয়?",
+      "এমন কিছু কি আছে যা আমি করি শুধু কেউ দেখছে না বলে? যদি বিশ্বাস করতাম যে একজন দেখছেন, তাহলে কী বদলাত?"
+    ],
+    "lessonEn": "Nothing you do or recite escapes Allah's witness, down to an atom's weight. Begin each deed as one who is seen, and take comfort that nothing done to you goes unseen.",
+    "lessonBn": "আপনি যা করেন বা তিলাওয়াত করেন, অণু পরিমাণ হলেও তার কিছুই আল্লাহর সাক্ষ্যের বাইরে নয়। প্রতিটি আমল শুরু করুন এমনভাবে যেন আপনাকে দেখা হচ্ছে, আর সান্ত্বনা নিন যে আপনার সঙ্গে যা করা হয় তাও অদেখা থাকে না।"
   }
 };
 

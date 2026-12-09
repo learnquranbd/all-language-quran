@@ -4411,6 +4411,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:61": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Invented Rulings to Witness",
+          "bn": "মনগড়া হালাল-হারাম থেকে সাক্ষ্যে"
+        },
+        "p": [
+          {
+            "en": "The verses before this one press a charge. In 10:59 the Prophet ﷺ is told to ask whether Allah gave leave for what people declared lawful and unlawful, or whether they invent things about Allah, and 10:60 asks what those inventors expect on the Day of Resurrection. Then the address turns to him. Wa ma takunu fi sha'n: you are in no affair, you recite nothing of the Qur'an, and you people do no deed, but We are witnesses over you when you press into it.",
+            "bn": "এর আগের আয়াতগুলো একটা অভিযোগ তুলে ধরে। ১০:৫৯ আয়াতে নবী ﷺ-কে বলা হয় জিজ্ঞেস করতে: মানুষ যা হালাল আর যা হারাম বানিয়ে নিয়েছে, আল্লাহ কি তার অনুমতি দিয়েছেন, নাকি তারা আল্লাহর নামে মিথ্যা রটাচ্ছে? ১০:৬০ আয়াত প্রশ্ন করে, এই মিথ্যা রচনাকারীরা কিয়ামাতের দিন সম্পর্কে কী ধারণা রাখে। এরপর কথার মুখ ঘুরে যায় তাঁর দিকে। ওয়া মা তাকূনু ফী শা'ন: তুমি যে অবস্থাতেই থাকো, কুরআনের যা-ই তিলাওয়াত করো, আর তোমরা যে আমলই করো, তাতে যখন ডুবে থাকো, আমি তখন তোমাদের উপর সাক্ষী।"
+          },
+          {
+            "en": "The verse runs to 42 Arabic words and ends on the widest claim in the passage: not an atom's weight is absent from your Lord, in the earth or in the heaven, nothing smaller and nothing greater, but it is in a clear Book. Ma'arif al-Qur'an reads the placement as tender. As it seems to its author, Allah's all-encompassing knowledge is described here to console the Prophet ﷺ: his enemies cannot harm him in any way, for he is under Allah's protection.",
+            "bn": "আয়াতটি আরবিতে ৪২ শব্দের, আর শেষ হয় এই অংশের সবচেয়ে বিস্তৃত দাবিতে: জমিনে হোক বা আসমানে, অণু পরিমাণ কিছুও তোমার রবের কাছ থেকে আড়াল থাকে না। তার চেয়ে ছোটও না, বড়ও না, সবই আছে এক সুস্পষ্ট কিতাবে। মাআরিফুল কুরআন এই স্থাপনায় কোমলতা দেখে। লেখকের মনে হয়েছে, ঠিক এখানে আল্লাহর সর্বব্যাপী জ্ঞানের কথা আনার উদ্দেশ্য নবী ﷺ-কে সান্ত্বনা দেওয়া। তাঁর শত্রুরা তাঁর কোনো ক্ষতিই করতে পারবে না, কারণ তিনি আল্লাহর হেফাজতে আছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Addressed, Then Many",
+          "bn": "প্রথমে একজন, তারপর সবাই"
+        },
+        "p": [
+          {
+            "en": "The grammar shifts in mid-sentence. Ma takunu and ma tatlu are singular: you, one man, are in an affair, you recite. La ta'malun is plural: you, many, do a deed. At-Tabari supplies a call for each part, 'O Muhammad' for the first two and 'O people' for the third, whether the deed is good or evil. Al-Baghawi says it in a phrase: then He addressed him and his ummah. The Muyassar makes the deed that of anyone in this ummah.",
+            "bn": "বাক্যের মাঝখানেই ব্যাকরণ বদলে যায়। মা তাকূনু আর মা তাতলূ একবচন: তুমি, একজন মানুষ, কোনো কাজে আছ, তিলাওয়াত করছ। লা তা'মালূন বহুবচন: তোমরা, অনেকে, আমল করছ। তাবারী প্রতিটি অংশের সঙ্গে সম্বোধন জুড়ে দেন। প্রথম দুটিতে 'হে মুহাম্মাদ', আর তৃতীয়টিতে 'হে মানুষ', আমল ভালো হোক বা মন্দ। বাগাভী এক কথায় বলেন: এরপর তিনি তাঁকে আর তাঁর উম্মতকে সম্বোধন করলেন। মুয়াসসার আমলকে বানায় এই উম্মতের যে কারও আমল।"
+          },
+          {
+            "en": "At-Tabari defends the shift with a parallel. In 65:1 Allah says ya ayyuha n-nabiyyu idha tallaqtumu n-nisa': O Prophet, when you (plural) divorce women. The call goes to the Prophet ﷺ alone, and the plural that follows is, he says, a clear sign that the address has turned to the community, with the Prophet among them. Al-Qurtubi reads the singular parts the same way: the words are addressed to him, but he and his ummah are meant, since the Messenger is sometimes addressed when he and his followers are intended.",
+            "bn": "এই বদলের পক্ষে তাবারী একটা সমান্তরাল উদাহরণ দেন। ৬৫:১ আয়াতে আল্লাহ বলেন, ইয়া আইয়ুহান নাবিয়্যু ইযা তাল্লাকতুমুন নিসা: হে নবী, তোমরা যখন স্ত্রীদের তালাক দাও। ডাকটা একা নবী ﷺ-কে, অথচ পরের ক্রিয়া বহুবচনে। তাবারীর মতে এটাই স্পষ্ট প্রমাণ যে সম্বোধন ঘুরে গেছে মুসলিমদের গোটা জামাতের দিকে, আর নবী ﷺ তাদের মধ্যেই আছেন। কুরতুবীও একবচনের অংশগুলো এভাবেই পড়েন। কথা তাঁকে বলা হচ্ছে, কিন্তু উদ্দেশ্য তিনি আর তাঁর উম্মত। কারণ কখনো রাসূলকে ডাকা হয়, অথচ বোঝানো হয় তাঁকে আর তাঁর অনুসারীদের।"
+          },
+          {
+            "en": "Al-Qurtubi also records, under qila, it is said, that the plural means the disbelievers of Quraysh, and he gives it without weighing it. Whichever group is meant, the verse states Allah's witness over people in that hour; it licenses nothing against any living person or community. Ibn Kathir's wording is the broadest: Allah tells His Prophet that He knows all his states, and those of his ummah and of every creature, in every hour, moment and glance.",
+            "bn": "কুরতুবী 'কীলা', অর্থাৎ 'বলা হয়' শব্দে আরেকটি মতও আনেন: বহুবচন দিয়ে কুরাইশের কাফিরদের বোঝানো হয়েছে। মতটি তিনি কোনো বিচার ছাড়াই উল্লেখ করেন। যে দলই উদ্দেশ্য হোক, আয়াত শুধু সেই সময়ের মানুষের উপর আল্লাহর সাক্ষ্যের কথা বলে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। সবচেয়ে বিস্তৃত কথা ইবন কাসীরের: আল্লাহ তাঁর নবীকে জানাচ্ছেন, তিনি তাঁর সব অবস্থা জানেন, জানেন তাঁর উম্মতের আর সব সৃষ্টির অবস্থাও, প্রতিটি ঘণ্টায়, মুহূর্তে, পলকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Any Affair, and the Recitation",
+          "bn": "যেকোনো কাজ, আর তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "Sha'n is the first net cast. At-Tabari glosses it as any work among works, and al-Baghawi says the same, adding that its plural is shu'un. Al-Qurtubi calls it a matter or affair, whether worship or anything else, and cites al-Akhfash on the Arab idiom ma sha'antu sha'nahu, I did not do what he did. As-Sa'di makes it a state: any of the Prophet's conditions, religious or worldly. Between them the word covers whatever occupies a person, the weighty and the routine alike.",
+            "bn": "শা'ন শব্দটাই প্রথম জাল, যা সবকিছু ঘিরে ফেলে। তাবারী এর অর্থ করেন যেকোনো কাজ, আর বাগাভীও তাই বলেন, সঙ্গে জানান এর বহুবচন শুয়ূন। কুরতুবীর কাছে শা'ন মানে বিষয় বা ব্যাপার, ইবাদত হোক বা অন্য কিছু। তিনি আখফাশ থেকে আরবদের একটি বাগধারা আনেন: মা শা'আনতু শা'নাহু, অর্থাৎ সে যা করেছে আমি তা করিনি। সা'দী একে বলেন অবস্থা: নবী ﷺ-এর দ্বীনি বা দুনিয়াবি যেকোনো অবস্থা। সব মিলিয়ে শব্দটা মানুষকে ব্যস্ত রাখা সবকিছুকেই ধরে, ভারী কাজ থেকে রোজকার কাজ পর্যন্ত।"
+          },
+          {
+            "en": "Wa ma tatlu minhu min qur'an then singles out one occupation, recitation, and the commentators differ over what minhu, 'of it', points back to. At-Tabari says Allah's Book: whatever you recite of the Book of Allah. Al-Baghawi's main gloss is close: from Allah. Al-Qurtubi reports al-Farra' and az-Zajjaj taking it back to the sha'n: an affair arises and Qur'an is recited because of it, so that its ruling is known, or Qur'an is revealed about it and recited. Al-Baghawi gives that view too, under qila. Al-Qurtubi adds that min qur'an restates the reference for emphasis, as in inni ana Allah.",
+            "bn": "এরপর ওয়া মা তাতলূ মিনহু মিন কুরআন সব কাজের ভেতর থেকে একটি কাজকে আলাদা করে: তিলাওয়াত। মিনহু, 'তা থেকে', এই সর্বনাম কার দিকে ফেরে, তা নিয়ে মুফাসসিরদের মতভেদ আছে। তাবারী বলেন, আল্লাহর কিতাবের দিকে: আল্লাহর কিতাব থেকে যা-ই তুমি পড়ো। বাগাভীর মূল ব্যাখ্যাও কাছাকাছি: আল্লাহর পক্ষ থেকে। কুরতুবী জানান, ফাররা আর যাজ্জাজ সর্বনামটিকে শা'ন-এর দিকে ফেরান। কোনো ঘটনা ঘটে, তার কারণে কুরআন পড়া হয় যাতে তার বিধান জানা যায়, অথবা সে বিষয়ে কুরআন নাযিল হয় আর তা পড়া হয়। বাগাভীও 'কীলা' বলে এই মতটি আনেন। কুরতুবী আরও বলেন, মিন কুরআন কথাটা আবার আনা হয়েছে গুরুত্ব বোঝাতে, যেমন ইন্নী আনা আল্লাহ বাক্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pressing Into the Deed",
+          "bn": "আমলের ভেতরে ডুবে থাকা"
+        },
+        "p": [
+          {
+            "en": "Idh tufiduna fihi, when you are engaged in it, is the clause argued over most. At-Tabari gives three explanations. Ibn Abbas, through 'Ali ibn Abi Talha: when you do it. Ad-Dahhak, in a report at-Tabari opens with 'I was told': when you spread lies about the Qur'an. Mujahid, by three chains: in the truth, whatever it is. Al-Qurtubi gives ad-Dahhak's line too, noting that he took the pronoun back to the Qur'an, where al-Qurtubi's main gloss takes it back to the deed.",
+            "bn": "ইয তুফীদূনা ফীহি, যখন তোমরা তাতে লিপ্ত থাকো, এই অংশ নিয়েই সবচেয়ে বেশি মতভেদ। তাবারী তিনটি ব্যাখ্যা উল্লেখ করেন। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) সোজা বলেছেন: যখন তোমরা তা করো। দাহহাক বলেছেন, যখন তোমরা কুরআন নিয়ে মিথ্যা ছড়াও। তাবারী এই বর্ণনা শুরু করেন 'আমাকে জানানো হয়েছে' বলে। আর মুজাহিদ তিনটি সূত্রে বলেছেন: সত্যের মধ্যে, তা যা-ই হোক। কুরতুবীও দাহহাকের মত আনেন, আর এর ব্যাকরণ খুলে বলেন: দাহহাক সর্বনামকে কুরআনের দিকে ফিরিয়েছেন, অথচ কুরতুবীর মূল ব্যাখ্যায় তা ফেরে আমলের দিকে।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi add the language. Arabs say afada fi l-hadith wa l-'amal of someone who launches into talk or work and pushes on in it. Al-Qurtubi gives al-Akhfash's 'you speak', Ibn Zayd's 'you plunge' and Ibn Kaysan's 'you spread talk'. Al-Baghawi has 'you enter and plunge into it', Ibn al-Anbari's 'you press forward in it' and, under qila, 'you do much of it', ifada being a pushing out in abundance. As-Sa'di fixes the time: the moment you begin a deed, and while you continue in it.",
+            "bn": "কুরতুবী আর বাগাভী ভাষার দিকটা যোগ করেন। কেউ কথায় বা কাজে ঝাঁপিয়ে পড়ে এগিয়ে গেলে আরবরা বলে, আফাদা ফিল হাদীসি ওয়াল আমাল। কুরতুবী আখফাশ থেকে আনেন 'তোমরা কথা বলো', ইবন যায়দ থেকে 'তোমরা ডুবে যাও', আর ইবন কায়সান থেকে 'তোমরা কথা ছড়াও'। বাগাভীর কাছে অর্থ 'তোমরা তাতে প্রবেশ করো ও ডুবে যাও'। তিনি ইবনুল আনবারী থেকে আনেন 'তোমরা তাতে সামনে এগিয়ে যাও', আর 'কীলা' বলে 'তোমরা তা বেশি বেশি করো'। তাঁর মতে ইফাদা মানে প্রাচুর্যের সঙ্গে ঠেলে বেরোনো। সা'দী সময়টা ঠিক করে দেন: যখন তোমরা আমল শুরু করো, আর যতক্ষণ তাতে লেগে থাকো।"
+          },
+          {
+            "en": "At-Tabari prefers the first view and gives his reason. Allah has just said His servants do no deed without His witnessing it, so idh tufiduna tells the time of their doing, not of the Prophet's recitation. Had it meant the deniers spreading lies about the Qur'an, he argues, it would read yufiduna, they; had it meant the Prophet ﷺ alone, the verb would be singular, as tatlu is. The plural shows the address has widened. The argument is his own, and ad-Dahhak's and Mujahid's lines stand beside it.",
+            "bn": "তাবারী প্রথম মতটি গ্রহণ করেন, আর কারণও দেখান। আল্লাহ এইমাত্র বলেছেন, তাঁর বান্দারা এমন কোনো আমল করে না যার তিনি সাক্ষী নন। তাই ইয তুফীদূন বলছে তাদের আমলের সময়ের কথা, নবী ﷺ-এর তিলাওয়াতের সময়ের কথা নয়। তাঁর যুক্তি, অস্বীকারকারীদের কুরআন নিয়ে মিথ্যা ছড়ানো বোঝালে শব্দটা হতো ইউফীদূন, অর্থাৎ 'তারা'। আবার শুধু নবী ﷺ-কে বোঝালে ক্রিয়া হতো একবচন, কারণ তিনি একজন, যেমন তাতলূ। বহুবচনই দেখায়, সম্বোধন ছড়িয়ে গেছে। এ যুক্তি তাবারীর নিজের। দাহহাক আর মুজাহিদের মতও পাশাপাশি থেকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Herdsman Away With His Flock",
+          "bn": "পাল নিয়ে দূরে থাকা রাখাল"
+        },
+        "p": [
+          {
+            "en": "Wa ma ya'zubu 'an rabbika: and nothing is absent from your Lord. At-Tabari traces the verb to a concrete scene, 'azaba r-rajulu 'an ahlihi fi mashiyatih, a man away from his family out with his livestock, absent from them while among his flock. Ibn Abbas, by two chains in at-Tabari, glosses it as 'is not hidden from Him'. Al-Qurtubi gives Ibn Abbas as 'is hidden', Abu Rawq as 'is far' and Ibn Kaysan as 'goes away'.",
+            "bn": "ওয়া মা ইয়া'যুবু আন রাব্বিকা: তোমার রবের কাছ থেকে কিছুই অনুপস্থিত থাকে না। তাবারী ক্রিয়াটির মূল খুঁজে পান একটা চোখে দেখা দৃশ্যে: আযাবার রাজুলু আন আহলিহী ফী মাশিয়াতিহী। লোকটি তার পশুপাল নিয়ে পরিবার থেকে দূরে আছে, পালের মধ্যে থেকে তাদের কাছ থেকে অনুপস্থিত। তাবারীতে দুটি সূত্রে ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা: তাঁর কাছ থেকে গোপন থাকে না। কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন 'গোপন থাকে', আবু রাওক বলেন 'দূরে থাকে', আর ইবন কায়সান বলেন 'চলে যায়'।"
+          },
+          {
+            "en": "The verb has two vowelings. At-Tabari calls ya'zubu and ya'zibu two sound dialects, each read by a group of readers; whoever reads either is right, since the meanings agree, though he leans to the damma as the more common among the well-known readers. Al-Qurtubi and al-Baghawi name al-Kisa'i for the kasra, with the rest reading damma. As-Sa'di widens the gloss: nothing is absent from His knowledge, His hearing, His sight and His witnessing. The herdsman can be far from his family; nothing is far from Allah.",
+            "bn": "ক্রিয়াটির দুই রকম উচ্চারণ আছে। তাবারী বলেন, ইয়া'যুবু আর ইয়া'যিবু দুটোই বিশুদ্ধ আঞ্চলিক রূপ, প্রতিটিই এক দল কারী পড়েছেন। যে-ই যেটা পড়ুক, ঠিকই পড়ে, কারণ অর্থ এক। তবু তিনি পেশ-এর দিকে ঝোঁকেন, কারণ প্রসিদ্ধ কারীদের মধ্যে সেটাই বেশি চলে। কুরতুবী আর বাগাভী জানান, যের দিয়ে পড়েন কিসাঈ, বাকিরা পড়েন পেশ দিয়ে। সা'দী ব্যাখ্যাটা আরও প্রসারিত করেন: তাঁর জ্ঞান, শ্রবণ, দৃষ্টি আর প্রত্যক্ষ দেখা থেকে কিছুই অনুপস্থিত নয়। রাখাল পরিবার থেকে দূরে থাকতে পারে। আল্লাহর কাছ থেকে কিছুই দূরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Ant's Weight, or Less",
+          "bn": "পিঁপড়ার ওজন, বা তার চেয়েও কম"
+        },
+        "p": [
+          {
+            "en": "Min mithqali dharratin: of the weight of a dharra. At-Tabari explains mithqal as weight, quoting the Arab saying 'take this, it is lighter in mithqal than that', and gives dharra as the singular of dharr, the small ants. Al-Qurtubi has a small red ant, al-Baghawi a small reddish ant, and the Muyassar a small ant; it is kept here as their gloss. Al-Qurtubi and al-Baghawi call the min a connective, so the sense is: not an ant's weight escapes Him.",
+            "bn": "মিন মিসকালি যাররাতিন: এক যাররার ওজন পরিমাণ। তাবারী মিসকালের অর্থ করেন ওজন, আর আরবদের একটি কথা উদ্ধৃত করেন: 'এটা নাও, ওটার চেয়ে এর মিসকাল হালকা।' তাঁর ব্যাখ্যায় যাররা হলো যার্র-এর একবচন, আর যার্র মানে ছোট পিঁপড়া। কুরতুবী বলেন ছোট লাল পিঁপড়া, বাগাভী বলেন ছোট লালচে পিঁপড়া, আর মুয়াসসার বলে ছোট পিঁপড়ার ওজন। এটা তাঁদের ব্যাখ্যা হিসেবেই এখানে রাখা হলো। কুরতুবী ও বাগাভী দুজনেই বলেন, এখানে মিন অব্যয়টি সংযোজক। অর্থ দাঁড়ায়: একটা পিঁপড়ার ওজনও তাঁর কাছ থেকে সরে যায় না।"
+          },
+          {
+            "en": "Wa la asghara min dhalika wa la akbar carries a reading difference. Most readers, at-Tabari says, read both words with fatha, as genitives joined to dharra, the fatha standing in because they take no tanwin. Some Kufans, in his words, read them with damma, joined to the sense of mithqal, which is nominative once min is set aside; al-Qurtubi and al-Baghawi name Hamza and Ya'qub for it. Al-Qurtubi adds that az-Zajjaj allowed it as the start of a clause whose predicate is 'in a clear Book'.",
+            "bn": "ওয়া লা আসগারা মিন যালিকা ওয়া লা আকবার, এখানে কিরাআতের পার্থক্য আছে। তাবারী বলেন, অধিকাংশ কারী দুটি শব্দই যবর দিয়ে পড়েন। তখন শব্দ দুটি যাররার সঙ্গে যুক্ত হয়ে যের-অবস্থায় থাকে, আর তানবীন না নেওয়ায় যেরের জায়গায় যবর আসে। তাঁর ভাষায় কিছু কূফী কারী পড়েন পেশ দিয়ে, মিসকালের অর্থের সঙ্গে যুক্ত করে, কারণ মিন সরিয়ে দিলে মিসকাল পেশ-অবস্থায় থাকে। কুরতুবী আর বাগাভী এই কিরাআতের কারী হিসেবে হামযা ও ইয়াকুবের নাম বলেন। কুরতুবী আরও জানান, যাজ্জাজ একে নতুন বাক্যের শুরু ধরার অনুমতি দিয়েছেন, যার বিধেয় 'সুস্পষ্ট কিতাবে'।"
+          },
+          {
+            "en": "At-Tabari prefers the fatha as the reading of the great cities and the sounder in Arabic, while granting the other a known basis; the Hafs text used here has the fatha. Then he spells out what Allah is telling His creation. Nothing is hidden from Allah, not the smallest thing however light, nor the largest however heavy. So let your work, O people, be in what pleases your Lord, for We are witnesses of your deeds; We count them and will repay you for them.",
+            "bn": "তাবারী যবরের কিরাআতকেই অগ্রাধিকার দেন, কারণ বড় বড় শহরের কারীরা এভাবেই পড়েন, আর আরবি ব্যাকরণেও এটা বেশি শুদ্ধ। তবে অন্য কিরাআতেরও যে পরিচিত ভিত্তি আছে, তা তিনি মানেন। এখানে ব্যবহৃত হাফসের পাঠে যবরই আছে। তারপর তিনি খুলে বলেন, আল্লাহ তাঁর সৃষ্টিকে কী বলছেন। আল্লাহর কাছে কিছুই গোপন নয়, সবচেয়ে ছোট জিনিস যত হালকাই হোক, সবচেয়ে বড় জিনিস যত ভারীই হোক। তাই হে মানুষ, তোমাদের আমল হোক এমন, যাতে তোমাদের রব সন্তুষ্ট হন। কারণ আমি তোমাদের আমলের সাক্ষী, আমি তা গুনে রাখছি আর এর প্রতিদান দেব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted in a Clear Book",
+          "bn": "সুস্পষ্ট কিতাবে গোনা আছে"
+        },
+        "p": [
+          {
+            "en": "Illa fi kitabin mubin: but it is in a clear Book. Al-Qurtubi identifies it as al-Lawh al-Mahfuz, the Preserved Tablet, together with Allah's knowledge of it, and al-Baghawi and Ma'arif al-Qur'an name the Tablet too. At-Tabari describes it without naming it: a Book with Allah, clear about the truth of His report to whoever looks into it, in which He has counted everything that has been or will be. The Muyassar adds that His knowledge encompasses it and His pen has run with it.",
+            "bn": "ইল্লা ফী কিতাবিম মুবীন: বরং তা আছে এক সুস্পষ্ট কিতাবে। কুরতুবী একে চিহ্নিত করেন লাওহে মাহফূয বলে, সংরক্ষিত ফলক, সঙ্গে আল্লাহর সে বিষয়ে জ্ঞান। বাগাভী আর মাআরিফুল কুরআনও লাওহে মাহফূযের কথাই বলে। তাবারী নাম না নিয়ে এর বর্ণনা দেন: আল্লাহর কাছে রাখা এক কিতাব, যে তাতে তাকায় তার কাছে আল্লাহর দেওয়া খবরের সত্যতা যা স্পষ্ট করে দেয়। যা কিছু হয়েছে বা হবে, সবই আল্লাহ তাতে গুনে রেখেছেন। মুয়াসসার যোগ করে: তাঁর জ্ঞান একে ঘিরে রেখেছে, আর তাঁর কলম তা লিখে ফেলেছে।"
+          },
+          {
+            "en": "As-Sa'di uses the same pair of phrases, His knowledge has encompassed it and His pen has run with it, and adds a point of belief. These two, he says, are among the levels of qada' and qadar: knowledge that encompasses all things, and the writing that encompasses all events, and Allah often pairs them, as in 22:70. He states the pairing and moves on, and so does this page. Al-Qurtubi also records al-Jurjani's view that illa here works like wa: and it is in a clear Book.",
+            "bn": "সা'দীও এই জোড়া কথা ব্যবহার করেন: তাঁর জ্ঞান একে ঘিরে রেখেছে, তাঁর কলম তা লিখে রেখেছে। তারপর আকীদার একটি কথা যোগ করেন। তাঁর মতে এই দুটি কাযা ও কদরের স্তরগুলোর মধ্যে পড়ে। একটি সবকিছুকে ঘিরে থাকা জ্ঞান, অন্যটি সব ঘটনাকে ঘিরে থাকা লেখা। আল্লাহ প্রায়ই এ দুটিকে একসঙ্গে উল্লেখ করেন, যেমন ২২:৭০ আয়াতে। সা'দী জোড়াটির কথা বলে এগিয়ে যান, এই লেখাও সেখানেই থামছে। কুরতুবী জুরজানীর একটি মতও আনেন: এখানে ইল্লা কাজ করছে ওয়া-র মতো, অর্থাৎ: আর তা আছে এক সুস্পষ্ট কিতাবে।"
+          },
+          {
+            "en": "Ibn Kathir sets the verse beside 6:59, which closes on the same words: not a leaf falls but He knows it, nor a grain in the darkness of the earth, nothing fresh or dry, but it is in a clear Book. Then he argues from the lesser to the greater. If this is His knowledge of the movement of trees, lifeless things and grazing beasts, how then of those commanded to worship Him? The leaf and the ant bring the reader back to himself.",
+            "bn": "ইবন কাসীর আয়াতটিকে রাখেন ৬:৫৯ আয়াতের পাশে, যা শেষ হয় এই একই শব্দে: একটি পাতাও ঝরে না যা তিনি জানেন না, মাটির অন্ধকারে একটি দানাও না, ভেজা বা শুকনো কিছুই না, বরং সবই আছে এক সুস্পষ্ট কিতাবে। তারপর তিনি ছোট থেকে বড়র দিকে যুক্তি টানেন। গাছ, প্রাণহীন বস্তু আর চরে বেড়ানো পশুর নড়াচড়ার খবর যদি তিনি এভাবে রাখেন, তাহলে যাদের ইবাদতের আদেশ দেওয়া হয়েছে, তাদের খবর কেমন রাখেন? পাতা আর পিঁপড়া পাঠককে ফিরিয়ে আনে নিজের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worship as One Who Is Seen",
+          "bn": "দৃষ্টির সামনে থেকে ইবাদত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his comment on this verse with the Prophet's answer when Jibril asked him about ihsan, without naming a collection. It is in Sahih al-Bukhari (50), from Abu Hurayrah, in a gathering where Jibril asked about faith, Islam, ihsan and the Hour. In the quranx English: Then he further asked, \"What is Ihsan (perfection)?\" Allah's Messenger (ﷺ) replied, \"To worship Allah as if you see Him, and if you cannot achieve this state of devotion then you must consider that He is looking at you.\"",
+            "bn": "ইবন কাসীর এ আয়াতের আলোচনা শেষ করেন নবী ﷺ-এর সেই উত্তর দিয়ে, যা তিনি জিবরীল (আঃ)-এর ইহসান বিষয়ক প্রশ্নের জবাবে দিয়েছিলেন। তিনি কোনো হাদীসগ্রন্থের নাম বলেন না। হাদীসটি সহীহ বুখারীতে আছে (৫০), আবু হুরায়রা (রাঃ) থেকে। এক মজলিসে জিবরীল (আঃ) ঈমান, ইসলাম, ইহসান আর কিয়ামাত সম্পর্কে প্রশ্ন করেছিলেন। সেখানে আছে: তারপর তিনি জিজ্ঞেস করলেন, ইহসান কী? আল্লাহর রাসূল ﷺ বললেন: \"আল্লাহর ইবাদত করবে এমনভাবে যেন তুমি তাঁকে দেখছ। আর যদি তুমি তাঁকে না দেখো, তবে তিনি তো তোমাকে দেখছেন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The hadith does not mention this verse and is not reported as its occasion of revelation; Ibn Kathir brings it because both rest on one fact, that Allah sees. None of the commentaries fetched for this verse names an occasion of revelation for it. The narration adds the inward side. The verse says He witnesses every deed as it is done; the answer says what to do with that knowledge: worship as one who sees, and failing that, as one who knows he is seen.",
+            "bn": "হাদীসটিতে এ আয়াতের উল্লেখ নেই, আর এটি আয়াত নাযিলের উপলক্ষ হিসেবেও বর্ণিত হয়নি। ইবন কাসীর এখানে এনেছেন কারণ দুটোই একই সত্যের উপর দাঁড়িয়ে: আল্লাহ দেখেন। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর নাযিলের উপলক্ষ উল্লেখ করেনি। হাদীসটি যোগ করে ভেতরের দিকটা। আয়াত বলে, প্রতিটি আমল যখন করা হয়, তিনি তখনই তার সাক্ষী। উত্তরটি বলে দেয় এ জ্ঞান নিয়ে কী করতে হবে: ইবাদত করো যেন তুমি দেখছ, তা না পারলে এ কথা জেনে যে তোমাকে দেখা হচ্ছে।"
+          },
+          {
+            "en": "As-Sa'di draws the practical line from the verse itself. Since Allah witnesses a deed from its start and throughout, be watchful of Him in your deeds, he says; do them sincerely and with real effort, and beware of what He dislikes, for He knows what you show and what you hide. Read beside Ma'arif's note on consolation, the verse does two things: it steadies the wronged who feel unseen, and it straightens the person who acts as if nobody were looking.",
+            "bn": "সা'দী আয়াত থেকেই বাস্তব শিক্ষাটা টানেন। তাঁর কথা, আমল শুরু থেকে শেষ পর্যন্ত আল্লাহ তা দেখছেন। তাই আমলে আল্লাহকে মনে রাখো, তা আন্তরিকতা আর পূর্ণ চেষ্টা দিয়ে করো। আর আল্লাহ যা অপছন্দ করেন তা থেকে বেঁচে থাকো, কারণ তিনি তোমাদের বাইরের আর ভেতরের সবই জানেন। মাআরিফুল কুরআনের সান্ত্বনার কথাটা পাশে রেখে পড়লে আয়াতটি দুটি কাজ করে। যার উপর অন্যায় হচ্ছে আর যে ভাবছে কেউ দেখছে না, তাকে সে স্থির করে। আর যে এমনভাবে আমল করে যেন কেউ তাকাচ্ছে না, তাকে সে সোজা করে।"
+          }
+        ]
+      }
+    ]
+  },
   "10:62-64": {
     "sections": [
       {
