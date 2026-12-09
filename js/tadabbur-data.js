@@ -50191,6 +50191,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What Allah made lawful is a gift your Lord made for you. Value it, keep within its bounds, and do not walk past it to cross the line He drew.",
     "lessonBn": "আল্লাহ যা হালাল করেছেন, তা আপনার রবের দেওয়া উপহার, আপনারই জন্য বানানো। তার কদর করুন, তার সীমার ভেতরে থাকুন, আর তা পাশ কাটিয়ে তাঁর টানা সীমা পেরিয়ে যাবেন না।"
+  },
+  "26:145": {
+    "reflectionEn": "Salih stands before a people who lack nothing: gardens and springs, fields and date-palms, houses cut into the mountains. He has just told them to fear Allah and obey him. Then he says what no man with an eye on that wealth could ever say: I ask you no wage for it; my wage is only with the Lord of the worlds. Only after that does he speak of their gardens, and he speaks of them as gifts, not as a bill. Counsel that wants nothing from you leaves you no excuse to wave it away. When I advise someone, what am I quietly hoping to collect? And when good advice reaches me, do I dismiss it by guessing at the motive behind it?",
+    "reflectionBn": "সালিহ (আঃ) দাঁড়িয়ে আছেন এমন এক জাতির সামনে, যাদের কিছুরই অভাব নেই। বাগান আর ঝর্ণা, শস্যক্ষেত আর খেজুরবাগান, পাহাড় কুঁদে বানানো ঘরবাড়ি। একটু আগেই তিনি বলেছেন, আল্লাহকে ভয় করো, আমার কথা মানো। এরপর তিনি এমন কথা বলেন, যা ওই সম্পদের দিকে চোখ রাখা কোনো মানুষ কখনো বলতে পারত না: এর জন্য আমি তোমাদের কাছে কোনো পারিশ্রমিক চাই না, আমার পারিশ্রমিক তো কেবল বিশ্বজগতের প্রতিপালকের কাছে। এ কথা বলার পরেই তিনি তাদের বাগানের প্রসঙ্গ তোলেন, আর তোলেন দান হিসেবে, পাওনার হিসাব হিসেবে নয়। যে উপদেশ আপনার কাছে কিছুই চায় না, তাকে উড়িয়ে দেওয়ার অজুহাতও আর থাকে না। কাউকে উপদেশ দিলে আমি মনে মনে কী আদায়ের আশা রাখি? আর ভালো পরামর্শ কানে এলে, বক্তার মতলব আন্দাজ করে কি তা ঝেড়ে ফেলি?",
+    "pointsEn": [
+      "When I give someone advice, what do I quietly expect back: thanks, agreement, a little more standing in their eyes?",
+      "Could I say of the good I pass on that I ask nothing for it, and mean it even if it is refused?",
+      "Have I ever waved away sound counsel by deciding that the person giving it must want something from me?",
+      "Which of the things I hold most securely have I stopped seeing as gifts?",
+      "In the good I do where others can see it, whose reward am I really working for?"
+    ],
+    "pointsBn": [
+      "কাউকে উপদেশ দিলে বিনিময়ে মনে মনে কী আশা করি: ধন্যবাদ, সায়, নাকি তার চোখে একটু বাড়তি মর্যাদা?",
+      "যে ভালো কথা অন্যকে পৌঁছে দিই, তার বেলায় কি বলতে পারি যে এর জন্য কিছুই চাই না? কথাটা ফিরিয়ে দিলেও কি মন থেকে তা-ই বলব?",
+      "বক্তা নিশ্চয়ই আমার কাছে কিছু চায়, এই ভেবে কি কখনো খাঁটি পরামর্শ উড়িয়ে দিয়েছি?",
+      "যেসব জিনিস সবচেয়ে নিশ্চিন্তে ভোগ করি, তার কোনগুলোকে দান বলে দেখা ছেড়ে দিয়েছি?",
+      "লোকে দেখতে পায় এমন যে ভালো কাজ করি, তার প্রতিদান আসলে কার কাছে চাই?"
+    ],
+    "lessonEn": "Give good counsel without sending a bill, so that nothing stands between people and the truth; and when counsel reaches you, weigh the word, not the motive you suspect behind it.",
+    "lessonBn": "ভালো পরামর্শ দিন বিনিময়ের দাবি ছাড়া, যাতে মানুষ আর সত্যের মাঝে কিছু না দাঁড়ায়। আর পরামর্শ পেলে সন্দেহ করা মতলব নয়, কথাটাই ওজন করুন।"
   }
 };
 

@@ -9875,6 +9875,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:145": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eleven Words, Said Again",
+          "bn": "একই এগারো শব্দ আবার"
+        },
+        "p": [
+          {
+            "en": "Thamud denied the messengers (26:141), and the surah then lets their brother Salih (AS) speak in four short steps. First a question: will you not fear Allah? (26:142). Then a credential: indeed, I am to you a trustworthy messenger (26:143). Then a command: so fear Allah and obey me (26:144). And then this verse, eleven Arabic words: wa-ma as'alukum 'alayhi min ajr, in ajriya illa 'ala rabbi l-'alamin, and I do not ask you for it any payment; my payment is only from the Lord of the worlds.",
+            "bn": "সামূদ রসূলদের প্রত্যাখ্যান করল (২৬:১৪১)। এরপর সূরাটি তাদের ভাই সালিহ (আঃ)-এর কথা তুলে ধরে চারটি ছোট ধাপে। প্রথমে প্রশ্ন: তোমরা কি আল্লাহকে ভয় করবে না? (২৬:১৪২)। তারপর পরিচয়: আমি তোমাদের জন্য বিশ্বস্ত রসূল (২৬:১৪৩)। তারপর আদেশ: কাজেই আল্লাহকে ভয় করো আর আমার আনুগত্য করো (২৬:১৪৪)। আর তারপর এই আয়াত, আরবিতে ১১টি শব্দ: ওয়া মা আসআলুকুম আলাইহি মিন আজর, ইন আজরিয়া ইল্লা আলা রাব্বিল আলামীন। এর জন্য আমি তোমাদের কাছে কোনো পারিশ্রমিক চাই না, আমার পারিশ্রমিক কেবল বিশ্বজগতের প্রতিপালকের কাছে।"
+          },
+          {
+            "en": "The sentence is not new by the time Salih says it. Nuh (AS) said it in exactly these words at 26:109, and Hud (AS) at 26:127; Lut (AS) will say it at 26:164, and Shu'ayb (AS) at 26:180. Five messengers, one sentence, and not a letter changed. A people of gardens hears the same terms that a people of the flood heard. The only other place this surah uses the word ajr is the magicians' question to Pharaoh at 26:41, taken up under 26:42. What follows keeps to what the commentaries fetched for this verse say about Salih's turn.",
+            "bn": "সালিহ (আঃ) যখন কথাটি বলেন, তখন তা আর নতুন নয়। হুবহু এই শব্দেই নূহ (আঃ) বলেছিলেন ২৬:১০৯ আয়াতে, হূদ (আঃ) বলেছিলেন ২৬:১২৭ আয়াতে। লূত (আঃ) বলবেন ২৬:১৬৪ আয়াতে, শুআইব (আঃ) ২৬:১৮০ আয়াতে। পাঁচজন রসূল, একটাই বাক্য, একটি হরফও বদলায়নি। প্লাবনে ডোবা জাতি যে শর্ত শুনেছিল, বাগান-ঝর্ণার জাতিও শোনে সেই একই শর্ত। এ সূরায় আজর শব্দটি আর মাত্র এক জায়গায় এসেছে, ফেরাউনের কাছে জাদুকরদের প্রশ্নে (২৬:৪১), আর সে প্রসঙ্গ ২৬:৪২-এর আলোচনায় এসেছে। এখানে আমরা দেখব, এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলো সালিহ (আঃ)-এর এই পালা নিয়ে আসলে কী বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Advice, Warning, Guidance, Call",
+          "bn": "উপদেশ, সতর্কবাণী, পথনির্দেশ, দাওয়াত"
+        },
+        "p": [
+          {
+            "en": "The small word 'alayhi, for it, leaves something unnamed: payment for what? At-Tabari supplies the object at once. Wa-ma as'alukum 'ala nushi iyyakum wa-indhari, he paraphrases: I do not ask you, for my sincere advice to you and my warning you, any recompense. Two things, then, are being given free of charge. Nush is counsel offered in good faith, for the good of the one who hears it. Indhar is warning, telling people of a danger before it reaches them. In the verses around this one, Salih is doing both.",
+            "bn": "আলাইহি, অর্থাৎ 'এর জন্য', ছোট্ট শব্দটি একটা জিনিস না বলে রেখে দেয়: কীসের পারিশ্রমিক? তাবারী সঙ্গে সঙ্গে সেটা পূরণ করে দেন। তাঁর ব্যাখ্যায় কথাটা দাঁড়ায়: ওয়া মা আসআলুকুম আলা নুসহী ইয়্যাকুম ওয়া ইনযারী, তোমাদের প্রতি আমার আন্তরিক উপদেশ আর তোমাদের সতর্ক করার বিনিময়ে আমি কোনো প্রতিদান চাই না। তাহলে দুটি জিনিস দেওয়া হচ্ছে বিনা মূল্যে। নুসহ হলো শুভকামনা থেকে দেওয়া পরামর্শ, যা শ্রোতার কল্যাণের জন্যই। ইনযার হলো বিপদ আসার আগেই মানুষকে সে সম্পর্কে সাবধান করা। আশপাশের আয়াতগুলোতে সালিহ (আঃ) এ দুটোই করে চলেছেন।"
+          },
+          {
+            "en": "Al-Muyassar, in a single comment that covers 26:142 to 26:145 together, names a slightly different pair: wa-ma atlubu minkum 'ala nushi wa-irshadi lakum ayya jaza', I seek from you no recompense of any kind for my advice and my guiding you. The first word is at-Tabari's, nush. The second has moved from warning to irshad, showing the way. In the same comment al-Muyassar describes the messenger of 26:143 as hafiz, a guardian of this message, keeping it just as he received it from Allah.",
+            "bn": "মুয়াসসার ২৬:১৪২ থেকে ২৬:১৪৫ পর্যন্ত চারটি আয়াত এক মন্তব্যে একসাথে ব্যাখ্যা করে, আর সেখানে জোড়াটা একটু অন্যরকম: তোমাদের প্রতি আমার উপদেশ আর তোমাদের পথ দেখানোর বিনিময়ে আমি তোমাদের কাছে কোনো রকম প্রতিদানই চাই না। প্রথম শব্দটি তাবারীরই, নুসহ। দ্বিতীয়টি সতর্ক করা থেকে সরে এসেছে ইরশাদে, মানে পথ দেখিয়ে দেওয়ায়। একই মন্তব্যে মুয়াসসার ২৬:১৪৩ আয়াতের রসূলকে বলেছে হাফীয, এই বার্তার রক্ষক: আল্লাহর কাছ থেকে যেমন পেয়েছেন, ঠিক তেমনই আগলে রাখেন।"
+          },
+          {
+            "en": "Ibn Kathir puts it more broadly still. In his account Salih told them that he sought no wage from them bi-da'watihim, for calling them, and that he sought the reward for it from Allah. The abridged English renders it: he did not seek any reward from them for his call to them. Advice, warning, guidance, call: the commentators do not quarrel here. Each names one side of the same work, and the verse turns down payment for all of it at once.",
+            "bn": "ইবন কাসীর কথাটা আরও বিস্তৃত করে বলেন। তাঁর বর্ণনায় সালিহ (আঃ) জানিয়ে দেন, তাদের দাওয়াত দেওয়ার বিনিময়ে তিনি তাদের কাছে কোনো পারিশ্রমিক চান না, এর সওয়াব তিনি চান আল্লাহর কাছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও একই কথা: তাদের প্রতি তাঁর আহ্বানের জন্য তিনি তাদের কাছে কোনো প্রতিদান চাননি। উপদেশ, সতর্কবাণী, পথনির্দেশ, দাওয়াত: এখানে তাফসীরকারদের মধ্যে কোনো বিরোধ নেই। প্রত্যেকে একই কাজের একেকটা দিক দেখান, আর আয়াতটি পুরো কাজের বিনিময়ই একসাথে ফিরিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recompense and Reward Relocated",
+          "bn": "প্রতিদান ও সওয়াবের নতুন ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "What exactly is refused? At-Tabari answers with two nouns: min jaza' wa-la thawab, neither recompense nor reward. Then he glosses the second half of the verse with the very same pair: in jaza'i wa-thawabi illa 'ala rabbi l-'alamin, my recompense and my reward are only with the Lord of the worlds. The two words he takes away from the people in the first clause, he places with Allah in the second. Nothing is struck out of the account. Only the payer has changed.",
+            "bn": "ঠিক কী প্রত্যাখ্যান করা হচ্ছে? তাবারী জবাব দেন দুটি শব্দে: মিন জাযা' ওয়া লা সাওয়াব, প্রতিদানও নয়, পুরস্কারও নয়। তারপর আয়াতের দ্বিতীয় অংশের ব্যাখ্যায় তিনি হুবহু সেই জোড়াটাই আনেন: ইন জাযাঈ ওয়া সাওয়াবী ইল্লা আলা রাব্বিল আলামীন, আমার প্রতিদান ও পুরস্কার কেবল বিশ্বজগতের প্রতিপালকের কাছে। প্রথম বাক্যে যে দুটি শব্দ তিনি মানুষের কাছ থেকে সরিয়ে নেন, দ্বিতীয় বাক্যে ঠিক সেগুলোই রাখেন আল্লাহর কাছে। হিসাব থেকে কিছুই কাটা পড়ে না। শুধু যিনি দেবেন, তিনি বদলে যান।"
+          },
+          {
+            "en": "Al-Muyassar makes the refusal total with ayya jaza', any recompense at all, so that min ajr leaves no small fee standing. Al-Qurtubi, whose gloss on the same words is discussed under 26:109, reads the first half as la tama'a li fi malikum, I have no greed for your wealth, and the second as ma jaza'i, my recompense is only with the Lord of the worlds. So three commentators reach for one word, jaza', to explain ajr: what comes back to a person in return for what he has done.",
+            "bn": "মুয়াসসার অস্বীকারটাকে পূর্ণ করে দেয় আইয়া জাযা' বলে, যেকোনো রকম প্রতিদান। ফলে মিন আজর কোনো ছোটখাটো পাওনাও বাকি রাখে না। একই শব্দগুলোর যে ব্যাখ্যা কুরতুবী দেন, তার আলোচনা ২৬:১০৯-এ এসেছে: প্রথম অংশ তাঁর কাছে লা তামাআ লী ফী মালিকুম, তোমাদের সম্পদে আমার কোনো লোভ নেই। দ্বিতীয় অংশকে তিনি বলেন মা জাযাঈ, আমার প্রতিদান কেবল বিশ্বজগতের প্রতিপালকের কাছে। তাহলে তিনজন তাফসীরকারই আজর বোঝাতে একই শব্দ বেছে নেন, জাযা': মানুষ যা করে, তার বদলে তার কাছে যা ফিরে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Excuse in Their Mouths",
+          "bn": "তাদের মুখে বসানো অজুহাত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse by giving the hearers a line of their own. After the words min ajr he adds: fa-taqulun: yamna'una min ittiba'ika annaka turidu akhdha amwalina, a wage that would let you say, what keeps us from following you is that you want to take our wealth. The sentence is theirs, a reason they could have offered for staying put. Salih answers it before they can speak it. On as-Sa'di's reading, refusing a wage is less a claim about his own purity than the removal of their easiest excuse.",
+            "bn": "সা'দী আয়াতটি পড়েন শ্রোতাদের মুখে একটা কথা বসিয়ে দিয়ে। মিন আজর শব্দের পরে তিনি জুড়ে দেন: ফাতাকূলূন, ইয়ামনাউনা মিন ইত্তিবাইকা আন্নাকা তুরীদু আখযা আমওয়ালিনা। অর্থাৎ এমন কোনো পারিশ্রমিক চাই না, যার কারণে তোমরা বলবে: তোমার অনুসরণ থেকে আমাদের আটকে রাখছে এই যে, তুমি আমাদের সম্পদ নিয়ে নিতে চাও। কথাটা তাদেরই, যেখানে আছে সেখানে থেকে যাওয়ার একটা কারণ হিসেবে যা তারা দেখাতে পারত। তারা মুখ খোলার আগেই সালিহ (আঃ) জবাব দিয়ে রাখেন। সা'দীর পাঠে পারিশ্রমিক না চাওয়াটা যতটা না নিজের সততার দাবি, তার চেয়ে বেশি তাদের সবচেয়ে সহজ অজুহাতটা সরিয়ে দেওয়া।"
+          },
+          {
+            "en": "Notice the word as-Sa'di chooses: ittiba', following. It answers the command in the verse before, fear Allah and obey me (26:144). Salih has asked them to follow him, and in the next breath he removes the objection that would have set their property against that following. Ibn Kathir places the line after the refusal had already begun: they refused him, denied him and opposed him, and then he told them he sought no wage. In that order the words are spoken to people already turning away, and Salih is still clearing their path.",
+            "bn": "সা'দী কোন শব্দটা বেছে নিয়েছেন, খেয়াল করুন: ইত্তিবা', অনুসরণ। ঠিক আগের আয়াতের আদেশের সঙ্গে এটি মিলে যায়: আল্লাহকে ভয় করো আর আমার আনুগত্য করো (২৬:১৪৪)। সালিহ (আঃ) তাদের অনুসরণ করতে বলেছেন, আর পরের নিঃশ্বাসেই সরিয়ে দিয়েছেন সেই আপত্তি, যা তাদের সম্পদকে অনুসরণের পথে দাঁড় করাত। ইবন কাসীর আবার কথাটা বসান প্রত্যাখ্যান শুরু হওয়ার পরে: তারা তাঁকে মানতে অস্বীকার করল, মিথ্যাবাদী বলল, তাঁর বিরোধিতা করল, আর তখন তিনি জানালেন যে কোনো পারিশ্রমিক চান না। এই ক্রমে কথাগুলো বলা হচ্ছে মুখ ফিরিয়ে নিতে থাকা মানুষদের, তবু সালিহ (আঃ) তাদের পথ পরিষ্কার করে চলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everything Between Heaven and Earth",
+          "bn": "আসমান, জমিন ও মাঝের সবকিছু"
+        },
+        "p": [
+          {
+            "en": "Where, then, is the wage kept? With rabb al-'alamin, the Lord of the worlds, and at-Tabari spells out how far that title reaches: the Lord of all that is in the heavens, in the earth and between them, of created things. As-Sa'di says the same from Salih's side: la atlubu al-thawaba illa minhu, I seek the reward from none but Him. The verse names no sum. It names a payer, and at-Tabari's gloss makes that payer the owner of everything the hearers could ever have offered.",
+            "bn": "তাহলে পারিশ্রমিক জমা আছে কোথায়? রাব্বুল আলামীনের কাছে, বিশ্বজগতের প্রতিপালকের কাছে। এই উপাধি কতদূর বিস্তৃত, তাবারী তা খুলে বলেন: আসমানে যা কিছু আছে, জমিনে যা কিছু আছে, আর দুয়ের মাঝে যত সৃষ্টি আছে, সবকিছুর প্রতিপালক। সা'দী একই কথা বলেন সালিহ (আঃ)-এর দিক থেকে: লা আতলুবুস সাওয়াবা ইল্লা মিনহু, সওয়াব আমি কেবল তাঁর কাছেই চাই। আয়াত কোনো অঙ্কের কথা বলে না। বলে, কে দেবেন। আর তাবারীর ব্যাখ্যায় সেই দাতা এমন যে, শ্রোতারা যা কিছু দিতে পারত, তার সবকিছুর মালিক তিনিই।"
+          },
+          {
+            "en": "Set that beside the people being addressed. The verses that follow will list what Thamud held: gardens and springs, crops and date-palms, houses cut from the mountains (26:146 to 26:149). Measured against at-Tabari's definition, all of it is one corner of what the Lord of the worlds already owns. A messenger who wanted their wealth would have been asking for a small share of his own Lord's property. Salih's line keeps his eyes on the One who holds the whole, not on the few who hold a part of it.",
+            "bn": "এবার যাদের উদ্দেশে কথাটা বলা হচ্ছে, তাদের দিকে তাকান। পরের আয়াতগুলো গুনে গুনে বলবে সামূদের হাতে কী ছিল: বাগান ও ঝর্ণা, শস্যক্ষেত ও খেজুরবাগান, পাহাড় কেটে বানানো ঘর (২৬:১৪৬ থেকে ২৬:১৪৯)। তাবারীর সংজ্ঞার পাশে রাখলে এর সবটাই বিশ্বজগতের প্রতিপালকের মালিকানার এক কোণ মাত্র। যে রসূল তাদের সম্পদ চাইতেন, তিনি আসলে চাইতেন নিজের রবেরই সম্পত্তির সামান্য ভাগ। সালিহ (আঃ)-এর কথায় তাঁর দৃষ্টি থাকে তাঁর দিকে, যিনি পুরোটার মালিক। যারা তার সামান্য একটা অংশ ধরে আছে, তাদের দিকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then He Named Their Blessings",
+          "bn": "তারপর নিয়ামতের কথা তুললেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's short comment on this verse ends on a turn. After the refusal of any wage he writes: thumma dhakkarahum ala'a Allahi 'alayhim, then he reminded them of Allah's favours upon them, and he moves straight into the next verses. The abridged English keeps the same turn: then he reminded them of the blessings of Allah. In Ibn Kathir's order the story moves in four steps: the call to worship Allah alone and obey His messenger, the refusal, the line about the wage, and then the reminder.",
+            "bn": "এ আয়াতে ইবন কাসীরের ছোট মন্তব্যটি শেষ হয় এক মোড়ে। পারিশ্রমিক না চাওয়ার কথার পর তিনি লেখেন: সুম্মা যাক্কারাহুম আলাআল্লাহি আলাইহিম, তারপর তিনি তাদের ওপর আল্লাহর নিয়ামতগুলো স্মরণ করিয়ে দিলেন। এরপর তিনি সোজা পরের আয়াতগুলোতে চলে যান। সংক্ষিপ্ত ইংরেজি সংস্করণেও একই মোড়: তারপর তিনি তাদের আল্লাহর নিয়ামতের কথা মনে করিয়ে দিলেন। ইবন কাসীরের ক্রমে কাহিনি এগোয় চারটি ধাপে। প্রথমে এক আল্লাহর ইবাদত আর তাঁর রসূলের আনুগত্যের দাওয়াত, তারপর প্রত্যাখ্যান, তারপর পারিশ্রমিকের কথা, আর শেষে নিয়ামতের স্মরণ।"
+          },
+          {
+            "en": "The surah's own shape shows the same turn. In Nuh's story the command fear Allah and obey me comes back at once, in the very next verse (26:110). In Salih's it comes back only at 26:150, and the four verses in between are about Thamud's own land and homes. This verse is the door into that passage. What the passage says about the gardens, the softened fruit and the carved houses belongs to 26:146, 26:148 and the verses near them; here it is enough to see where it begins.",
+            "bn": "সূরার নিজের গঠনেও এই মোড় চোখে পড়ে। নূহ (আঃ)-এর কাহিনিতে 'আল্লাহকে ভয় করো আর আমার আনুগত্য করো' আদেশটি ফিরে আসে ঠিক পরের আয়াতেই (২৬:১১০)। সালিহ (আঃ)-এর কাহিনিতে তা ফেরে ২৬:১৫০ আয়াতে গিয়ে, আর মাঝের চারটি আয়াত সামূদের নিজেদের জমি আর ঘরবাড়ি নিয়ে। এই আয়াতটিই সে অংশে ঢোকার দরজা। বাগান, নরম পাকা খেজুর আর পাহাড় কাটা ঘরের কথা ২৬:১৪৬, ২৬:১৪৮ আর আশপাশের আয়াতের আলোচনার বিষয়। এখানে শুধু এটুকু দেখাই যথেষ্ট যে অংশটা শুরু হয় কোথা থেকে।"
+          },
+          {
+            "en": "Read in that order, the sequence has a logic of its own. A man who wanted a share of their wealth could hardly be trusted to talk about their wealth, since every mention of their gardens would sound like an estimate of his fee. Having first said that he wants nothing of theirs, Salih can point to all they have and call it what it is, Allah's gift. The reminder comes from someone with no claim on the blessings he names. That is a different thing from a creditor reading out a list of assets.",
+            "bn": "এই ক্রমে পড়লে ঘটনাটার নিজস্ব একটা যুক্তি ধরা পড়ে। যে লোক তাদের সম্পদের ভাগ চায়, সে তাদের সম্পদ নিয়ে কথা বললে কে বিশ্বাস করবে? বাগানের প্রতিটি উল্লেখ তখন শোনাত তার পাওনার হিসাবের মতো। আগে জানিয়ে দিয়েছেন যে তাদের কিছুই তিনি চান না, তাই সালিহ (আঃ) এখন তাদের সবকিছুর দিকে আঙুল তুলে বলতে পারেন এগুলো আসলে কী: আল্লাহর দান। নিয়ামতের কথা মনে করিয়ে দিচ্ছেন এমন একজন, যাঁর ওই নিয়ামতে কোনো দাবি নেই। পাওনাদার যখন দেনাদারের সম্পত্তির ফর্দ পড়ে শোনায়, সেটা একেবারে আলাদা ব্যাপার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Hadith, No Licence",
+          "bn": "হাদীস নেই, কারও বিরুদ্ধে সনদ নেই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, so this article quotes none. Al-Baghawi does no more than repeat the verse, and the others keep to the short glosses given above. Nor do they use the verse to settle the later question of whether payment may be taken for teaching the religion; that question is raised in the article on 26:109, not here. Nothing about it should be drawn from Salih's sentence on the strength of these commentaries, which say nothing on it.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীরই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এ লেখাতেও কোনো হাদীস উদ্ধৃত হয়নি। বাগাভী শুধু আয়াতটি আবার উল্লেখ করেছেন, আর বাকিরা ওপরের সংক্ষিপ্ত ব্যাখ্যাতেই থেমেছেন। দ্বীন শেখানোর বিনিময়ে পারিশ্রমিক নেওয়া যায় কি না, পরবর্তী কালের সেই প্রশ্নও তাঁরা এখানে তোলেননি। প্রশ্নটি এসেছে ২৬:১০৯-এর আলোচনায়, এখানে নয়। এই তাফসীরগুলো সে ব্যাপারে কিছুই বলে না, তাই সালিহ (আঃ)-এর এই বাক্য থেকে সে বিষয়ে কোনো সিদ্ধান্ত টেনে বের করা ঠিক হবে না।"
+          },
+          {
+            "en": "The Qur'an names Thamud as a people who denied, and a few verses on the punishment seized them (26:158). This verse records what their prophet said to them before that, and it holds nothing but an offer of counsel without charge. It describes what the text describes, and it licenses nothing against any living person or community. No one may name a present-day people as Thamud on its strength, or treat those who turn down a reminder today as already judged. The verdict on Thamud was Allah's, not a reader's.",
+            "bn": "কুরআন সামূদকে প্রত্যাখ্যানকারী জাতি বলে উল্লেখ করেছে, আর কয়েক আয়াত পরেই আযাব তাদের পাকড়াও করে (২৬:১৫৮)। এ আয়াতে আছে তার আগে তাদের নবী তাদের যা বলেছিলেন, বিনা মূল্যে উপদেশের প্রস্তাব ছাড়া আর কিছু নয়। কুরআন যা বর্ণনা করে, আয়াতটি কেবল সেটুকুই বর্ণনা করে। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এর জোরে আজকের কোনো জাতিকে সামূদ বলে চিহ্নিত করার অধিকার কারও নেই। আজ যারা উপদেশ ফিরিয়ে দেয়, তাদের বিচার আগেই হয়ে গেছে, এমন ভাবারও অধিকার নেই। সামূদের ব্যাপারে রায় ছিল আল্লাহর, কোনো পাঠকের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Invoice We Attach",
+          "bn": "উপদেশের সঙ্গে গোপন বিল"
+        },
+        "p": [
+          {
+            "en": "Few of us call whole nations, but most of us give advice: to a child, a colleague, a friend who is drifting. The verse asks what we attach to it. Usually not money. More often the fee is quieter: thanks, agreement, the pleasure of having been right, a little more standing in the other person's eyes. Salih's sentence sets out a test anyone can apply. Could I say of this piece of counsel, I ask you nothing for it, and mean it, even if the counsel is refused?",
+            "bn": "আমাদের মধ্যে খুব কম মানুষই গোটা জাতিকে দাওয়াত দেন, কিন্তু উপদেশ দেন প্রায় সবাই: সন্তানকে, সহকর্মীকে, পথ থেকে সরে যেতে থাকা বন্ধুকে। আয়াতটি জানতে চায়, উপদেশের সঙ্গে আমরা কী জুড়ে দিই। সাধারণত টাকা নয়। বেশির ভাগ সময় দাবিটা নীরব: একটু কৃতজ্ঞতা, সায়, নিজে ঠিক প্রমাণ হওয়ার তৃপ্তি, কিংবা অন্যের চোখে খানিকটা বাড়তি মর্যাদা। সালিহ (আঃ)-এর বাক্য এমন এক পরীক্ষা সামনে রাখে, যা যে কেউ নিজের ওপর চালাতে পারেন। এই উপদেশের বেলায় কি আমি বলতে পারি, এর জন্য তোমার কাছে কিছুই চাই না? আর উপদেশটা ফিরিয়ে দিলেও কি কথাটা মন থেকেই বলব?"
+          },
+          {
+            "en": "The verse also speaks to the person who receives counsel. As-Sa'di's imagined objection, that the man only wants our wealth, is still the easiest way to wave advice aside: decide what the adviser is after, and the advice no longer needs weighing. Salih closed that door by asking for nothing. When a reminder reaches us from someone with nothing to gain from it, the excuse is gone, and only the word itself is left to answer. Even when we are unsure of the motive, the word can still be weighed on its merits.",
+            "bn": "উপদেশ যে পায়, আয়াতটি তার সঙ্গেও কথা বলে। সা'দীর সেই কল্পিত আপত্তি, লোকটা আসলে আমাদের সম্পদ চায়, আজও পরামর্শ উড়িয়ে দেওয়ার সবচেয়ে সহজ উপায়। উপদেষ্টা কী চায় সেটা ধরে নিলেই আর উপদেশটা ওজন করে দেখার দরকার পড়ে না। সালিহ (আঃ) কিছুই না চেয়ে সেই দরজাটা বন্ধ করে দিয়েছিলেন। যার কোনো লাভ নেই, এমন কারও কাছ থেকে উপদেশ এলে অজুহাতটা আর থাকে না। তখন জবাব দেওয়ার বাকি থাকে শুধু কথাটা। আর মতলব নিয়ে নিশ্চিত না হলেও কথাটা তার নিজের গুণেই ওজন করা যায়।"
+          },
+          {
+            "en": "And there is the order in Ibn Kathir's account. Having asked for nothing, Salih turned to what his people already had and named it as gift. That may be the best shape counsel can take: first asking nothing for oneself, then pointing past oneself to the Giver. Before reminding anyone of their blessings, it is worth asking whether I want any share of those blessings. If I do, my reminder will be heard as a bill. If I do not, it has a better chance of being heard as a reminder.",
+            "bn": "আর আছে ইবন কাসীরের বর্ণনার সেই ক্রম। কিছুই না চেয়ে সালিহ (আঃ) ফিরলেন তাঁর জাতির হাতে আগে থেকে যা ছিল তার দিকে, আর সেগুলোকে বললেন দান। উপদেশের সবচেয়ে সুন্দর রূপ হয়তো এটাই: আগে নিজের জন্য কিছু না চাওয়া, তারপর নিজেকে ছাড়িয়ে দাতার দিকে ইশারা করা। কাউকে তার নিয়ামতের কথা মনে করিয়ে দেওয়ার আগে নিজেকে জিজ্ঞেস করা ভালো, ওই নিয়ামতের কোনো ভাগ কি আমি নিজে চাই? যদি চাই, আমার কথা শোনাবে পাওনার দাবির মতো। যদি না চাই, তবে কথাটা স্মরণ করিয়ে দেওয়া হিসেবেই শোনার সম্ভাবনা বেশি।"
+          }
+        ]
+      }
+    ]
+  },
   "26:146": {
     "sections": [
       {
