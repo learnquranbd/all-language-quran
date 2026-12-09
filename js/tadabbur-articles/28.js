@@ -4155,6 +4155,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:65": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Same Call, Another Question",
+          "bn": "একই ডাক, ভিন্ন প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Wa-yawma yunadihim fa-yaqulu madha ajabtumu l-mursalin: and the Day He calls them and says, what did you answer the messengers? The verse is six words in Arabic, and its first three are the first three of 28:62. There the same call ended in a question about partners: where are My partners whom you used to claim? Here the call comes back with a different object. It no longer asks about what they set up beside Allah. It asks about the messengers who came to them, and about the reply they gave.",
+            "bn": "ওয়া ইয়াওমা ইউনাদীহিম ফাইয়াকূলু মাযা আজাবতুমুল মুরসালীন: আর যেদিন তিনি তাদের ডাকবেন এবং বলবেন, রসূলদের তোমরা কী জবাব দিয়েছিলে? আরবিতে আয়াতটিতে শব্দ মাত্র ছয়টি, আর তার প্রথম তিনটি শব্দ হুবহু ২৮:৬২ আয়াতের প্রথম তিন শব্দ। সেখানে এই একই ডাক শেষ হয়েছিল শরীকদের নিয়ে প্রশ্নে: কোথায় আমার সেই শরীকরা, যাদের তোমরা দাবি করতে? এখানে ডাকটি ফিরে আসে, কিন্তু প্রশ্নের বিষয় বদলে যায়। আল্লাহর পাশে তারা কী দাঁড় করিয়েছিল, সে কথা আর নয়। এবার প্রশ্ন সেই রসূলদের নিয়ে, যাঁরা তাদের কাছে এসেছিলেন, আর তাঁদের তারা কী জবাব দিয়েছিল তা নিয়ে।"
+          },
+          {
+            "en": "Who is being called? At-Tabari and the Muyassar begin the same way: on that Day Allah calls these idolaters, ha'ula'i l-mushrikin, the people the passage has been describing since 28:62. Al-Baghawi glosses the call itself as a question: that is, Allah asks the disbelievers. The summons is not an invitation but an interrogation, and its subject is no longer the partners. The verse records the question and no reply. What follows is told in the next verse, and Ibn Kathir, as we will see, reads the silence there as the only answer they have.",
+            "bn": "কাকে ডাকা হচ্ছে? তাবারী ও মুয়াসসার একইভাবে শুরু করেন: সেদিন আল্লাহ এই মুশরিকদের ডাকবেন, হা-উলাইল মুশরিকীন, অর্থাৎ ২৮:৬২ থেকে যাদের কথা চলছে। বাগাভী ডাকটিকেই প্রশ্ন হিসেবে ব্যাখ্যা করেন: অর্থাৎ আল্লাহ কাফিরদের জিজ্ঞেস করবেন। এ ডাক তাই দাওয়াত নয়, জেরা। আর এর বিষয় এখন আর শরীকরা নয়। আয়াতটি প্রশ্নটুকু লিখে রাখে, কোনো জবাব লেখে না। এরপর কী ঘটে, তা বলে পরের আয়াত। ইবন কাসীর সেখানকার নীরবতাকেই তাদের একমাত্র জবাব হিসেবে পড়েন, সে কথায় আমরা পরে আসব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Oneness to the Messengers",
+          "bn": "তাওহীদের পর রিসালাত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's Arabic draws the line between the two calls in a single sentence. The first call, he says, was about the question of tawhid, the oneness of Allah; this one carries ithbat an-nubuwwat, the affirming of the prophethoods. He then restates the verse as two questions of his own: what was your answer to the messengers sent to you, and how was your state with them? The second widens the first. It asks not only about a reply given once, but about the whole way these people stood towards those who were sent to them.",
+            "bn": "ইবন কাসীর তাঁর আরবি তাফসীরে একটি বাক্যেই দুই ডাকের পার্থক্য টেনে দেন। তিনি বলেন, প্রথম ডাক ছিল তাওহীদ, অর্থাৎ আল্লাহর একত্ব নিয়ে প্রশ্ন। আর এই ডাকে আছে ইসবাতুন নুবুওয়াত, নবুওয়াতের প্রতিষ্ঠা। এরপর তিনি আয়াতটিকে নিজের ভাষায় দুটি প্রশ্নে বলেন: তোমাদের কাছে যে রসূলদের পাঠানো হয়েছিল, তাঁদের তোমরা কী জবাব দিয়েছিলে? আর তাঁদের সঙ্গে তোমাদের অবস্থা কেমন ছিল? দ্বিতীয় প্রশ্নটি প্রথমটিকে আরও প্রশস্ত করে। একবার দেওয়া কোনো জবাবের কথাই শুধু নয়, প্রেরিতদের প্রতি এই লোকেরা গোটা জীবন কীভাবে দাঁড়িয়েছিল, সেটাও জানতে চায়।"
+          },
+          {
+            "en": "The abridged English of Ibn Kathir runs the two clauses together, saying that the first call concerns tawhid, 'which includes evidences of the prophethood', as though one question held both. The Arabic keeps them apart: one call for oneness, then this one for the messengers. Ma'arif al-Qur'an, whose commentary takes 28:61 to 28:67 together, likewise makes the very first question one about shirk. And the affirming Ibn Kathir names lies inside the question itself: no one can be asked what he answered the messengers unless messengers came to him.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ দুটি অংশকে মিলিয়ে ফেলেছে। সেখানে বলা হয়েছে, প্রথম ডাক তাওহীদ নিয়ে, 'যার মধ্যে নবুওয়াতের প্রমাণও আছে', যেন একটি প্রশ্নের ভেতরেই দুটো ধরা। আরবি মূলে দুটি আলাদা: একটি ডাক একত্বের জন্য, তারপর এটি রসূলদের জন্য। মাআরিফুল কুরআন ২৮:৬১ থেকে ২৮:৬৭ পর্যন্ত আয়াতগুলোর তাফসীর একসঙ্গে করেছে। সেখানেও একেবারে প্রথম প্রশ্নটি শিরক নিয়ে। আর ইবন কাসীর যে প্রতিষ্ঠার কথা বলেন, তা প্রশ্নটির ভেতরেই আছে। রসূল না এলে কাউকে জিজ্ঞেস করা যায় না, রসূলদের সে কী জবাব দিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Question, Five Glosses",
+          "bn": "এক প্রশ্ন, পাঁচ ভাষ্য"
+        },
+        "p": [
+          {
+            "en": "At-Tabari spells out what the messengers were sent with. Allah says to these idolaters, in his paraphrase: what did you answer the messengers in what We sent them with to you, min du'a'ikum ila tawhidina wa-l-bara'ati mina l-awthani wa-l-asnam, calling you to Our oneness and to disowning the idols and the images. On his reading the message had two sides, one to accept and one to renounce. To answer the messengers rightly was to say yes to the first and to walk away from the second, and the question covers both.",
+            "bn": "রসূলদের কী দিয়ে পাঠানো হয়েছিল, তাবারী তা খুলে বলেন। তাঁর ব্যাখ্যায় আল্লাহ এই মুশরিকদের বলবেন: আমি রসূলদের যা দিয়ে তোমাদের কাছে পাঠিয়েছিলাম, তাতে তোমরা তাঁদের কী জবাব দিয়েছিলে? মিন দুআইকুম ইলা তাওহীদিনা ওয়াল বারাআতি মিনাল আওসানি ওয়াল আসনাম: তাঁরা তোমাদের ডেকেছিলেন আমার একত্বের দিকে, আর মূর্তি ও প্রতিমা থেকে সম্পর্কচ্ছেদের দিকে। তাঁর পাঠে বার্তার দুটি দিক ছিল। একটি গ্রহণ করার, অন্যটি বর্জন করার। রসূলদের ঠিক জবাব দেওয়া মানে প্রথমটিতে হ্যাঁ বলা আর দ্বিতীয়টি ছেড়ে চলে আসা। প্রশ্নটি দুটোকেই ধরে।"
+          },
+          {
+            "en": "Al-Qurtubi keeps the question in Allah's own voice: what was your answer to those of the prophets who were sent to you, when they conveyed My messages to you? The possessive in risalati, My messages, keeps the Sender in view; what the prophets carried was His. The Muyassar sharpens the interrogative. Its madha becomes bi-ayyi shay'in: with what thing did you answer the messengers, in what We sent them with to you? It asks for the content of the reply, as one might ask a witness what exactly was said.",
+            "bn": "কুরতুবী প্রশ্নটিকে আল্লাহর নিজের কণ্ঠেই রাখেন: নবীদের মধ্যে যাঁদের তোমাদের কাছে পাঠানো হয়েছিল, তাঁরা যখন আমার রিসালাত তোমাদের কাছে পৌঁছে দিলেন, তখন তাঁদের প্রতি তোমাদের জবাব কী ছিল? রিসালাতী, আমার বার্তা, এই সম্বন্ধপদ প্রেরণকারীকে চোখের সামনে রাখে। নবীরা যা বহন করেছিলেন, তা ছিল তাঁরই। মুয়াসসার প্রশ্নবোধক শব্দটিকে আরও ধারালো করে। মাযা হয়ে যায় বিআইয়ি শাইয়িন: আমি রসূলদের যা দিয়ে তোমাদের কাছে পাঠিয়েছিলাম, তাতে কী দিয়ে তোমরা তাঁদের জবাব দিয়েছিলে? একজন সাক্ষীকে যেমন জিজ্ঞেস করা হয় ঠিক কী বলা হয়েছিল, এখানেও প্রশ্ন জবাবের বিষয়বস্তু নিয়ে।"
+          },
+          {
+            "en": "As-Sa'di turns the question into a choice between two answers: did you believe them, or did you deny them and oppose them? Al-Baghawi's note stays with the scene: it is Allah who asks the disbelievers. None of the five disagrees with another on what the verse means. Their wordings lean in different directions: at-Tabari towards the message, al-Qurtubi towards its delivery and its Sender, the Muyassar towards the content of the reply, and as-Sa'di towards the only two replies that were possible.",
+            "bn": "সা'দী প্রশ্নটিকে দুই জবাবের মধ্যে বেছে নেওয়ার প্রশ্নে পরিণত করেন: তোমরা কি তাঁদের সত্য বলে মেনেছিলে, নাকি মিথ্যা বলে প্রত্যাখ্যান করে তাঁদের বিরোধিতা করেছিলে? বাগাভীর টীকা দৃশ্যটির সঙ্গেই থাকে: জিজ্ঞেস করছেন আল্লাহ, আর জিজ্ঞাসিত হচ্ছে কাফিররা। আয়াতের অর্থ নিয়ে এই পাঁচজনের কেউ অন্যজনের সঙ্গে দ্বিমত করেন না। তবে প্রত্যেকের ভাষা একেক দিকে ঝোঁকে। তাবারী বার্তার দিকে, কুরতুবী তা পৌঁছানো আর প্রেরণকারীর দিকে, মুয়াসসার জবাবের বিষয়বস্তুর দিকে, আর সা'দী সম্ভাব্য দুটিমাত্র জবাবের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked About a Reply",
+          "bn": "প্রশ্নটা জবাব নিয়ে"
+        },
+        "p": [
+          {
+            "en": "The verb is ajabtum, from ajaba, to answer, the root j-w-b of jawab, a reply. The verse does not ask what they knew of the messengers or what they heard from them. It asks what they gave back. The same root sat in the verse before: fa-da'awhum fa-lam yastajibu lahum, they called on their partners, and the partners did not respond to them (28:64). People whose own call met no response are now asked about a call that was made to them, and how they responded to it.",
+            "bn": "ক্রিয়াটি আজাবতুম, এসেছে আজাবা থেকে, যার অর্থ জবাব দেওয়া। এর ধাতু জ-ও-ব, জওয়াব শব্দটিও এখান থেকে। আয়াতটি জানতে চায় না রসূলদের সম্পর্কে তারা কী জানত, বা তাঁদের কাছ থেকে কী শুনেছিল। জানতে চায় তারা কী ফিরিয়ে দিয়েছিল। ঠিক আগের আয়াতেও এই ধাতু ছিল: ফাদাআওহুম ফালাম ইয়াসতাজীবূ লাহুম, তারা নিজেদের শরীকদের ডাকল, কিন্তু শরীকরা তাদের ডাকে সাড়া দিল না (২৮:৬৪)। যাদের নিজেদের ডাক কোনো সাড়া পায়নি, এবার তাদেরই জিজ্ঞেস করা হচ্ছে তাদের কাছে আসা এক ডাকের কথা, আর সে ডাকে তারা কীভাবে সাড়া দিয়েছিল।"
+          },
+          {
+            "en": "Every gloss quoted above assumes that the call arrived. At-Tabari speaks of what We sent them with to you, al-Qurtubi of the prophets sent to you who conveyed My messages, and Ibn Kathir of the messengers sent to you. Nothing is asked about the messengers' side of the exchange. The surah has already said that no town is destroyed before a messenger recites Allah's verses in its mother town (28:59). What remains open is the hearers' side. The reply was theirs to give, and it is the one thing they are asked about.",
+            "bn": "ওপরে যত ব্যাখ্যা এসেছে, সবগুলোই ধরে নেয় যে ডাকটি পৌঁছেছিল। তাবারী বলেন, আমি তাঁদের যা দিয়ে তোমাদের কাছে পাঠিয়েছিলাম। কুরতুবী বলেন, তোমাদের কাছে প্রেরিত নবীরা, যাঁরা আমার রিসালাত পৌঁছে দিয়েছিলেন। ইবন কাসীর বলেন, তোমাদের কাছে পাঠানো রসূলগণ। রসূলদের দিকের দায় নিয়ে এখানে কোনো প্রশ্ন নেই। সূরাটি আগেই বলে দিয়েছে, কোনো জনপদের কেন্দ্রে আল্লাহর আয়াত পড়ে শোনানোর জন্য রসূল না পাঠিয়ে সে জনপদ ধ্বংস করা হয় না (২৮:৫৯)। খোলা থাকে কেবল শ্রোতাদের দিক। জবাব দেওয়ার দায় ছিল তাদের, আর তাদের জিজ্ঞেসও করা হচ্ছে একমাত্র সেটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questioned as in the Grave",
+          "bn": "কবরের জিজ্ঞাসার মতো"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir then makes a comparison. This, he writes, is as the servant is asked in his grave: who is your Lord, who is your prophet, and what is your religion? As for the believer, he testifies that there is no god but Allah and that Muhammad is the servant of Allah and His Messenger. As for the disbeliever, he says: hah, hah, I do not know. The abridged English renders the cry as 'Oh, oh'. The believer's reply is a testimony; the disbeliever's is a sound, followed by an admission that he does not know.",
+            "bn": "এরপর ইবন কাসীর একটি তুলনা টানেন। তিনি লেখেন, এ ঠিক তেমন, যেমন বান্দাকে তার কবরে জিজ্ঞেস করা হয়: তোমার রব কে? তোমার নবী কে? তোমার দ্বীন কী? মুমিন সাক্ষ্য দেয় যে আল্লাহ ছাড়া কোনো ইলাহ নেই, আর মুহাম্মাদ আল্লাহর বান্দা ও তাঁর রসূল। আর কাফির বলে: হা-হ, হা-হ, আমি জানি না। সংক্ষিপ্ত ইংরেজি সংস্করণে এই আর্তস্বর এসেছে 'ওহ, ওহ' হয়ে। মুমিনের জবাব একটি সাক্ষ্য। কাফিরের জবাব কেবল একটা আওয়াজ, তারপর না জানার স্বীকারোক্তি।"
+          },
+          {
+            "en": "The comparison sets two questionings side by side, one in the grave and one on the Day of Resurrection. The grave asks about the Lord, the prophet and the religion; this verse asks what reply was given to the messengers. In each, as Ibn Kathir presents them, the believer answers with a testimony, and the disbeliever has only a sound and an admission of not knowing. His next sentence, taken up below, explains why the second has nothing more to say: what is missing at the questioning was missing before it.",
+            "bn": "তুলনাটি দুটি জিজ্ঞাসাকে পাশাপাশি রাখে, একটি কবরে, অন্যটি কিয়ামতের দিন। কবরে প্রশ্ন হয় রব, নবী আর দ্বীন নিয়ে। এই আয়াতে প্রশ্ন হয় রসূলদের কী জবাব দেওয়া হয়েছিল তা নিয়ে। ইবন কাসীর যেভাবে দুটিকে সাজান, দুই জায়গাতেই মুমিন জবাব দেয় সাক্ষ্য দিয়ে, আর কাফিরের হাতে থাকে কেবল একটা আওয়াজ আর না জানার স্বীকারোক্তি। তাঁর পরের বাক্যটি, যা নিচে আসছে, ব্যাখ্যা করে কেন দ্বিতীয়জনের আর কিছু বলার থাকে না: জিজ্ঞাসার সময় যা নেই, তা আগেও ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Times, I Do Not Know",
+          "bn": "তিনবার, আমি জানি না"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir names no collection for the grave's questions here. Sunan Abi Dawud (4753) records a long report from al-Bara' ibn 'Azib (RA). He recalls going out with the Messenger of Allah ﷺ behind the bier of a man of the Ansar. The grave was not yet dug, so the Prophet ﷺ sat down, and they sat around him as if birds were over their heads. He told them, twice or three times, to seek refuge with Allah from the punishment of the grave, and went on to describe the believer's questioning and then the disbeliever's.",
+            "bn": "কবরের প্রশ্নগুলোর জন্য ইবন কাসীর এখানে কোনো গ্রন্থের নাম বলেননি। সুনান আবী দাঊদে (৪৭৫৩) বারা ইবন আযিব (রাঃ) থেকে একটি দীর্ঘ বর্ণনা আছে। তিনি স্মরণ করেন, আনসারের এক ব্যক্তির জানাযার পেছনে তাঁরা আল্লাহর রসূল ﷺ-এর সঙ্গে বের হয়েছিলেন। কবর তখনো খোঁড়া শেষ হয়নি। তাই নবী ﷺ বসে পড়লেন, আর তাঁরাও তাঁর চারপাশে এমনভাবে বসলেন, যেন মাথার ওপর পাখি বসে আছে। তিনি দুই বা তিনবার তাঁদের বললেন কবরের আযাব থেকে আল্লাহর কাছে আশ্রয় চাইতে। তারপর তিনি মুমিনের জিজ্ঞাসার বর্ণনা দিলেন, এরপর কাফিরের।"
+          },
+          {
+            "en": "Of the disbeliever the report says: 'His spirit will be restored to his body, two angels will come to him, make him sit up and ask him: Who is your Lord? He will reply: Alas, alas! I do not know. They will ask him: What is your religion? He will reply: Alas, alas! I do not know. They will ask: Who was the man who was sent on a mission among you? He will reply: Alas, alas! I do not know.' Abu Dawud adds no grading of his own.",
+            "bn": "কাফির সম্পর্কে বর্ণনাটি বলে: 'তার রূহ তার দেহে ফিরিয়ে দেওয়া হবে। দুজন ফেরেশতা তার কাছে আসবেন, তাকে উঠিয়ে বসাবেন এবং জিজ্ঞেস করবেন: তোমার রব কে? সে বলবে: হায়, হায়! আমি জানি না। তাঁরা জিজ্ঞেস করবেন: তোমার দ্বীন কী? সে বলবে: হায়, হায়! আমি জানি না। তাঁরা জিজ্ঞেস করবেন: তোমাদের মধ্যে যে ব্যক্তিকে পাঠানো হয়েছিল, তিনি কে? সে বলবে: হায়, হায়! আমি জানি না।' আবূ দাঊদ নিজে এর কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "The report concerns the grave and is not attached to this verse; the link is Ibn Kathir's comparison, not the narration's. The English 'Alas, alas!' renders the same hah that Ibn Kathir quotes. In Abu Dawud's wording the third question asks about the man who was sent among you, which Ibn Kathir's summary gives as who is your prophet. The believer's side of the questioning, with al-Bukhari's narrations on it, is taken up under 14:27, where Allah makes firm those who believe with the firm word.",
+            "bn": "বর্ণনাটি কবর নিয়ে, এ আয়াতের সঙ্গে এর সরাসরি কোনো সম্পর্ক বর্ণিত নেই। যোগসূত্রটি ইবন কাসীরের তুলনা, বর্ণনাটির নিজের নয়। ওপরে যা 'হায়, হায়!' হয়ে এসেছে, আরবিতে তা সেই একই হা-হ, যা ইবন কাসীর উদ্ধৃত করেন। আবূ দাঊদের ভাষায় তৃতীয় প্রশ্নটি তোমাদের মধ্যে প্রেরিত ব্যক্তিকে নিয়ে। ইবন কাসীরের সারসংক্ষেপে সেটিই এসেছে, তোমার নবী কে, এই রূপে। জিজ্ঞাসার মুমিনের দিকটি, বুখারীর বর্ণনাগুলোসহ, আলোচিত হয়েছে ১৪:২৭ আয়াতে, যেখানে আল্লাহ মুমিনদের দৃঢ় বাণী দিয়ে অটল রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Left but Silence",
+          "bn": "নীরবতা ছাড়া কিছু নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's next sentence draws the conclusion. For this reason, he writes, the disbeliever has no answer on the Day of Resurrection except silence, because whoever is blind in this world is blind in the Hereafter and further astray from the way. The words he borrows are those of 17:72. He then joins them to the verse after ours with wa-li-hadha qala ta'ala, and for this the Exalted said: fa-'amiyat 'alayhimu l-anba'u yawma'idhin fa-hum la yatasa'alun, the news is blinded to them that Day, so they do not ask one another (28:66).",
+            "bn": "ইবন কাসীরের পরের বাক্যে আসে উপসংহার। তিনি লেখেন, এ কারণেই কিয়ামতের দিন কাফিরের কাছে নীরবতা ছাড়া কোনো জবাব থাকবে না। কেননা যে এই দুনিয়ায় অন্ধ, সে আখিরাতেও অন্ধ, আর পথ থেকে আরও বেশি বিচ্যুত। তিনি যে শব্দগুলো ধার নেন, তা ১৭:৭২ আয়াতের। এরপর ওয়া লিহাযা কালা তাআলা, আর এজন্যই মহান আল্লাহ বলেছেন, এই কথা দিয়ে তিনি সেগুলোকে জুড়ে দেন আমাদের আয়াতের পরের আয়াতের সঙ্গে: ফাআমিয়াত আলাইহিমুল আমবাউ ইয়াওমাইযিন ফাহুম লা ইয়াতাসাআলূন, সেদিন সব খবর তাদের কাছে অন্ধকার হয়ে যাবে, ফলে তারা একজন আরেকজনকে জিজ্ঞেসও করবে না (২৮:৬৬)।"
+          },
+          {
+            "en": "The two verses he joins share a root. A'ma in 17:72, blind, and 'amiyat in 28:66, made blind, both come from '-m-y, blindness. Ibn Kathir's sentence runs from one to the other: blindness towards the message in this world becomes, on the Day, blindness in the reply. Our verse asks its question, and what comes back is the silence he describes. The six words end in a question, and the surah lets the next verse explain why no answer is heard. The verse's own silence about a reply is part of what it says.",
+            "bn": "তিনি যে দুটি আয়াত জুড়ে দেন, সেগুলোর ধাতু এক। ১৭:৭২ আয়াতের আ'মা, অন্ধ, আর ২৮:৬৬ আয়াতের আমিয়াত, অন্ধ করে দেওয়া হলো, দুটোই এসেছে আ-ম-ই ধাতু থেকে, যার অর্থ অন্ধত্ব। ইবন কাসীরের বাক্য একটি থেকে অন্যটিতে গড়িয়ে যায়। দুনিয়ায় বার্তার প্রতি যে অন্ধত্ব, সেদিন তা হয়ে দাঁড়ায় জবাবের অন্ধত্ব। আমাদের আয়াত প্রশ্ন করে, আর ফিরে আসে সেই নীরবতা, যার কথা তিনি বলেন। ছয়টি শব্দের আয়াতটি শেষ হয় একটি প্রশ্নে। কেন কোনো জবাব শোনা যায় না, তা ব্যাখ্যার ভার সূরাটি ছেড়ে দেয় পরের আয়াতের ওপর। জবাব নিয়ে আয়াতের নিজের নীরবতাও তার বক্তব্যেরই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Still Being Given",
+          "bn": "যে জবাব এখনো চলছে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: those who associated partners with Allah, called on the Day of Resurrection and asked what they answered the messengers. The question is Allah's, put on His Day. It names no living person and no community today, and it licenses nothing against anyone: no verdict on a neighbour, no label for another people, no harm of any kind. Ibn Kathir's comparison with the grave is no warrant either. No one can say of anyone who will testify there and who will say I do not know.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, কেবল তা-ই বর্ণনা করে: যারা আল্লাহর সঙ্গে শরীক করেছিল, কিয়ামতের দিন তাদের ডাকা হবে আর জিজ্ঞেস করা হবে, রসূলদের তারা কী জবাব দিয়েছিল। প্রশ্নটি আল্লাহর, আর তা করা হবে তাঁরই দিনে। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের নাম এতে নেই। কারও বিরুদ্ধে কোনো কিছুর অনুমতিও আয়াতটি দেয় না: প্রতিবেশীর ওপর রায় দেওয়ার নয়, অন্য কোনো জাতির গায়ে তকমা লাগানোর নয়, কোনো ধরনের ক্ষতি করার তো নয়ই। কবরের সঙ্গে ইবন কাসীরের তুলনাও এমন কোনো সনদ নয়। কে সেখানে সাক্ষ্য দেবে আর কে বলবে আমি জানি না, তা কেউ কারও সম্পর্কে বলতে পারে না।"
+          },
+          {
+            "en": "What the verse leaves the reader is its grammar. It asks about a reply, and a reply is given by the one who hears, at the time of hearing. As-Sa'di's two answers, belief on one side, denial and opposition on the other, are not reserved for that Day; they are what anyone does with the message each time it reaches them. On Ibn Kathir's reasoning, the sight a person has on that Day is the sight he had here. The reply heard there will be the reply that was given here.",
+            "bn": "আয়াতটি পাঠকের হাতে রেখে যায় তার ব্যাকরণ। প্রশ্নটি জবাব নিয়ে, আর জবাব দেয় সে-ই, যে শোনে, এবং দেয় শোনার সময়েই। সা'দী যে দুই জবাবের কথা বলেন, একদিকে সত্য বলে মেনে নেওয়া, অন্যদিকে মিথ্যা বলা আর বিরোধিতা করা, তা কেবল সেদিনের জন্য তোলা নেই। বার্তা যতবার কারও কাছে পৌঁছায়, ততবার সে এ দুয়ের একটিই করে। ইবন কাসীরের যুক্তিতে, সেদিন মানুষের যে দৃষ্টি থাকবে, তা এখানকারই দৃষ্টি। সেখানে যে জবাব শোনা যাবে, তা এখানে দেওয়া জবাবই।"
+          },
+          {
+            "en": "So the question can be put to oneself now. When an instruction of the Messenger ﷺ reaches me, what do I answer: a hearing that becomes doing, or a hearing set aside for later? A reply is not only words. It is the prayer kept or delayed, the wrong left or continued, the truth spoken or held back once the message has been heard. Madha ajabtum: on that Day it will be asked in the past tense. Here it can still be asked of an answer that is not yet finished.",
+            "bn": "তাই প্রশ্নটি এখনই নিজেকে করা যায়। রসূল ﷺ-এর কোনো নির্দেশ যখন আমার কাছে পৌঁছায়, আমি কী জবাব দিই? শোনাটা কি কাজে পরিণত হয়, নাকি পরের জন্য তুলে রাখি? জবাব কেবল মুখের কথা নয়। নামাজ সময়মতো পড়া বা পিছিয়ে দেওয়া, অন্যায় ছেড়ে দেওয়া বা চালিয়ে যাওয়া, বার্তা শোনার পর সত্য বলা বা চেপে যাওয়া, এ সবই জবাব। মাযা আজাবতুম: সেদিন প্রশ্নটি আসবে অতীত কালে। এখানে তা এখনো করা যায় এমন এক জবাব সম্পর্কে, যা এখনো শেষ হয়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "28:67": {
     "sections": [
       {

@@ -50831,6 +50831,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Fear ingratitude more than the cost of obedience. Thank Allah for your livelihood instead of swaggering over it, because all you hold returns to Him, its only lasting Heir.",
     "lessonBn": "আনুগত্যের দামের চেয়ে অকৃতজ্ঞতাকে বেশি ভয় করুন। জীবিকা নিয়ে দম্ভ না করে আল্লাহর শুকরিয়া আদায় করুন, কারণ আপনার হাতে যা আছে সবই শেষে তাঁর কাছে ফিরে যায়, তিনিই একমাত্র স্থায়ী উত্তরাধিকারী।"
+  },
+  "28:65": {
+    "reflectionEn": "Six words, and none of them asks what you knew. On that Day the question does not ask whether the messengers spoke clearly or whether their message arrived; it takes both for granted. It asks what you answered. Those being questioned had called on partners who never replied, and now they are asked about a call that came to them and that they never returned. Their answer is not composed on the Day. It was given long before, in every hearing and every turning away, and on the Day it is only read back to them. My own reply to the messengers is being written now, less in what I say about them than in what I do when their word reaches me.",
+    "reflectionBn": "আয়াতটি মাত্র ছয় শব্দের, আর তার কোনোটিই জানতে চায় না আপনি কী জানতেন। সেদিন প্রশ্ন এটা নয় যে রসূলগণ স্পষ্ট করে বলেছিলেন কি না, কিংবা তাঁদের বার্তা পৌঁছেছিল কি না। দুটোই সেখানে ধরে নেওয়া। প্রশ্ন শুধু একটাই: আপনি কী জবাব দিয়েছিলেন? যাদের জিজ্ঞেস করা হচ্ছে, তারা এমন শরীকদের ডেকেছিল যারা কখনো সাড়া দেয়নি। এখন তাদেরই জিজ্ঞেস করা হচ্ছে সেই ডাকের কথা, যা তাদের কাছে এসেছিল আর যার জবাব তারা দেয়নি। এ জবাব সেদিন বসে তৈরি হয় না। তা দেওয়া হয়ে গেছে অনেক আগেই, প্রতিবার শোনায় আর প্রতিবার মুখ ফিরিয়ে নেওয়ায়। সেদিন কেবল তা পড়ে শোনানো হবে। রসূলদের প্রতি আমার নিজের জবাবও লেখা হচ্ছে এখনই। তাঁদের সম্পর্কে আমি কী বলি তার চেয়ে বেশি লেখা হচ্ছে, তাঁদের কথা কানে এলে আমি কী করি তা দিয়ে।",
+    "pointsEn": [
+      "If I were asked today what I answered the messengers, what would my last week say on my behalf?",
+      "Which instruction of the Prophet ﷺ have I heard many times and still not answered with action?",
+      "Do I treat the message as something to know about, or as a call that is still waiting for my reply?",
+      "When a verse unsettles one of my habits, is my first response to obey it, to postpone it, or to explain it away?",
+      "What would I want to be able to say, without hesitating, about how I met the call when it came?"
+    ],
+    "pointsBn": [
+      "আজই যদি আমাকে জিজ্ঞেস করা হয়, রসূলদের আমি কী জবাব দিয়েছি, তাহলে আমার গত সপ্তাহটা আমার হয়ে কী সাক্ষ্য দেবে?",
+      "নবী ﷺ-এর কোন নির্দেশ আমি বহুবার শুনেছি, অথচ আমলে এখনো তার জবাব দিইনি?",
+      "এই বার্তাকে আমি কি কেবল জানার বিষয় মনে করি, নাকি এমন এক ডাক, যা এখনো আমার জবাবের অপেক্ষায় আছে?",
+      "কোনো আয়াত যখন আমার কোনো অভ্যাসে নাড়া দেয়, আমার প্রথম সাড়া কী হয়: মেনে নেওয়া, পিছিয়ে দেওয়া, নাকি ব্যাখ্যা দিয়ে পাশ কাটিয়ে যাওয়া?",
+      "ডাক যখন এসেছিল, তাতে আমি কীভাবে সাড়া দিয়েছিলাম, সে সম্পর্কে কোনো দ্বিধা ছাড়া আমি কী বলতে পারতে চাই?"
+    ],
+    "lessonEn": "The question on that Day is what you answered the messengers, and that answer is being given now, in how you respond whenever their message reaches you.",
+    "lessonBn": "সেদিনের প্রশ্ন হলো, রসূলদের আপনি কী জবাব দিয়েছিলেন। সে জবাব দেওয়া হচ্ছে এখনই, যখনই তাঁদের বার্তা আপনার কাছে পৌঁছায়, তখন আপনি কীভাবে সাড়া দেন তা দিয়ে।"
   }
 };
 
