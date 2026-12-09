@@ -2935,6 +2935,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "41:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eleven Words on the Cost",
+          "bn": "এগারো শব্দে দামের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa ma yulaqqaha illa alladhina sabaru, wa ma yulaqqaha illa dhu hazzin 'azim: none is granted it except those who were patient, and none is granted it except the owner of a great portion. The verse is eleven Arabic words long, and it answers the verse before it. 41:34 has just said that the good deed and the bad are not equal, told the reader to repel the bad with what is better, and promised that an enemy may then become as though a close friend. Here the Qur'an names who actually manages that.",
+            "bn": "ওয়া মা ইউলাক্কাহা ইল্লাল্লাযীনা সাবারু, ওয়া মা ইউলাক্কাহা ইল্লা যূ হাযযিন আযীম: এ গুণ কেবল তারাই পায় যারা ধৈর্য ধরেছে, আর এ গুণ কেবল সে-ই পায় যে মহা ভাগ্যবান। আরবিতে আয়াতটি মাত্র ১১টি শব্দের, আর এটি আগের আয়াতেরই জের। ৪১:৩৪ সবে বলেছে, ভালো আর মন্দ সমান নয়। সেখানে আদেশ এসেছে মন্দকে উত্তম দিয়ে ঠেকাতে, আর আশ্বাস এসেছে যে তখন শত্রুও যেন অন্তরঙ্গ বন্ধু হয়ে যাবে। কাজটা আসলে কারা পারে, এ আয়াত সেটাই জানিয়ে দেয়।"
+          },
+          {
+            "en": "Both halves open with the same words, wa ma yulaqqaha illa, and each closes on a different condition. The first names a practice, patience, and puts it in a past-tense verb: those who have been patient. The second names something possessed, a great hazz, a portion or share. None of the commentaries fetched here remarks on the repetition as such; read plainly, it sets effort and endowment side by side without ranking them. The next verse, 41:36, turns to the prompting of Shaytan and the refuge from it.",
+            "bn": "দুই অংশই শুরু হয় একই কথায়, ওয়া মা ইউলাক্কাহা ইল্লা, তবে শেষ হয় দুই আলাদা শর্তে। প্রথম শর্ত একটি চর্চা, ধৈর্য। ক্রিয়াটিও অতীতের: যারা ধৈর্য ধরে এসেছে। দ্বিতীয় শর্ত এমন কিছু যা মানুষের থাকে, এক বিরাট হাযয, মানে ভাগ বা অংশ। এখানে আনা তাফসীরগুলোর কোনোটিই এ পুনরাবৃত্তি নিয়ে আলাদা মন্তব্য করেনি। সাদা চোখে পড়লে দেখা যায়, আয়াতটি চেষ্টা আর প্রাপ্তিকে পাশাপাশি রেখেছে, কোনোটিকে আগে-পিছে করেনি। পরের আয়াত, ৪১:৩৬, চলে যায় শয়তানের উসকানি আর তা থেকে আশ্রয় চাওয়ার কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given, or Taken Up?",
+          "bn": "দেওয়া হয়, নাকি নিতে হয়?"
+        },
+        "p": [
+          {
+            "en": "The verb yulaqqa is passive: a person is made to receive something, and the verb leaves the giver unnamed. The commentators fill in that receiving in different ways. At-Tabari's paraphrase opens with yu'ta, is given: none is given the repelling of the bad deed by the good except those who were patient for Allah. The Muyassar and as-Sa'di both use yuwaffaq: none is granted success in, or enabled to, this praiseworthy trait except the patient. On both readings the trait is something that comes to a person.",
+            "bn": "ইউলাক্কা ক্রিয়ার গড়নটাই এমন যে মানুষ এখানে নিজে নেয় না, তাকে দেওয়া হয়। আর কে দিচ্ছেন, ক্রিয়াটি তা বলে না। এই পাওয়াটাকে তাফসীরকারেরা একাধিকভাবে খুলে বলেন। তাবারীর ব্যাখ্যা শুরু হয় ইউ'তা দিয়ে, মানে দেওয়া হয়: মন্দকে ভালো দিয়ে ঠেকানোর ক্ষমতা কাউকে দেওয়া হয় না, আল্লাহর জন্য যারা ধৈর্য ধরেছে তারা ছাড়া। মুয়াসসার ও সা'দী দুজনেই বলেন ইউওয়াফফাক: এই প্রশংসনীয় গুণের তাওফীক কেউ পায় না, ধৈর্যশীলেরা ছাড়া। দুই ব্যাখ্যাতেই গুণটি মানুষের কাছে আসে দান হয়ে।"
+          },
+          {
+            "en": "Ibn Kathir explains the same verb from the receiver's side. None accepts this counsel and acts on it, he says, except one who has been patient in it, since it is hard on souls. Here the verse is a piece of advice that reaches everyone who hears it, and what differs is who takes it up. The files do not set the two framings against each other, and neither does this article: a trait that is given, in at-Tabari, the Muyassar and as-Sa'di, and a counsel that is accepted, in Ibn Kathir.",
+            "bn": "ইবন কাসীর একই ক্রিয়া ব্যাখ্যা করেন গ্রহীতার দিক থেকে। তাঁর ভাষায়, এই উপদেশ কেউ গ্রহণ করে না, মেনেও চলে না, যে এতে ধৈর্য ধরেছে সে ছাড়া, কারণ কাজটি মনের উপর ভারী। এ ব্যাখ্যায় আয়াতটি এক উপদেশ, যা প্রত্যেক শ্রোতার কানে পৌঁছায়। তফাত হয় কে তা তুলে নেয় তাতে। দুই ব্যাখ্যাকে তাফসীরগুলো মুখোমুখি দাঁড় করায় না, এ লেখাও করবে না। তাবারী, মুয়াসসার ও সা'দীর কাছে এটি দেওয়া গুণ, আর ইবন কাসীরের কাছে গ্রহণ করা উপদেশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Yulaqqaha, Not Yulaqqahu",
+          "bn": "ইউলাক্কাহু নয় কেন"
+        },
+        "p": [
+          {
+            "en": "Yulaqqaha ends in -ha, a feminine pronoun, and at-Tabari stops on it. The verse said yulaqqaha and not yulaqqahu, he notes, because the meaning of the sentence is: none receives this fa'la, this deed, of repelling the bad deed with what is better. The pronoun looks back, in other words, to a feminine word for the deed, understood though not spoken. Al-Baghawi supplies a different feminine noun with the same content: none receives this khasla, this trait, and the trait is repelling the bad with the good.",
+            "bn": "ইউলাক্কাহা শব্দের শেষে আছে 'হা', যা স্ত্রীলিঙ্গ সর্বনাম। তাবারী এখানে থেমে ব্যাখ্যা দেন। আয়াতে ইউলাক্কাহা বলা হয়েছে, ইউলাক্কাহু নয়, কারণ বাক্যের অর্থ হল: মন্দকে উত্তম দিয়ে ঠেকানোর এই ফা'লা, অর্থাৎ এই কাজটি কেউ পায় না। মানে সর্বনামটি ফিরে যায় কাজ বোঝানো এক স্ত্রীলিঙ্গ শব্দের দিকে, যা উহ্য, মুখে বলা হয়নি। বাগাভী একই বক্তব্যে অন্য একটি স্ত্রীলিঙ্গ শব্দ বসান: এই খাসলা, অর্থাৎ এই গুণ কেউ পায় না। আর গুণটি হল মন্দকে ভালো দিয়ে ঠেকানো।"
+          },
+          {
+            "en": "Al-Qurtubi joins the two words: none receives this noble deed and this honourable trait except those who were patient. The Muyassar and as-Sa'di speak of this praiseworthy trait. Then al-Qurtubi records a second reading under it was said: the pronoun refers to the Garden, so that none receives the Garden except the patient. He does not dismiss it, and adds that the meaning is close. Two referents therefore stand in the files, the deed commanded in 41:34 or the Garden itself, and the files leave both standing.",
+            "bn": "কুরতুবী দুটো শব্দই একসঙ্গে আনেন: এই মহৎ কাজ ও এই সম্মানিত গুণ কেউ পায় না, ধৈর্যশীলেরা ছাড়া। মুয়াসসার ও সা'দী বলেন এই প্রশংসনীয় গুণের কথা। এরপর কুরতুবী 'বলা হয়' কথাটি জুড়ে দ্বিতীয় এক মত আনেন: সর্বনামটি জান্নাতকে বোঝায়, অর্থাৎ জান্নাত কেউ পায় না, ধৈর্যশীলেরা ছাড়া। মতটি তিনি বাতিল করেন না, বরং বলেন, অর্থ কাছাকাছি। ফলে তাফসীরে দুটি লক্ষ্যই রয়ে যায়: ৪১:৩৪-এর আদেশ করা কাজ, অথবা স্বয়ং জান্নাত। তাফসীরগুলো দুটোকেই দাঁড়িয়ে থাকতে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patient Over What, for Whom",
+          "bn": "কীসে ধৈর্য, কার জন্য"
+        },
+        "p": [
+          {
+            "en": "Alladhina sabaru, those who were patient: the files agree on the virtue and differ on where it is spent. At-Tabari keeps it broad, those who were patient for Allah over things disliked and matters that are hard. The words for Allah give the patience an address, so that it is borne for Someone and not only endured. Al-Qurtubi and al-Baghawi narrow it to the situation 41:34 describes: patience in kazm al-ghayz, restraining anger, and in bearing harm, or in al-Baghawi's word, bearing what is disliked. Their reading keeps the eye on the person just wronged.",
+            "bn": "আল্লাযীনা সাবারু, যারা ধৈর্য ধরেছে। গুণটি নিয়ে তাফসীরগুলো একমত, তফাত শুধু ধৈর্য কোথায় খাটে তা নিয়ে। তাবারী কথাটা প্রশস্ত রাখেন: অপ্রিয় বিষয় আর কঠিন কাজে যারা আল্লাহর জন্য ধৈর্য ধরেছে। 'আল্লাহর জন্য' কথাটি ধৈর্যকে একটা ঠিকানা দেয়। ধৈর্য তখন কেবল সয়ে যাওয়া নয়, কারও জন্য সওয়া। কুরতুবী ও বাগাভী কথাটিকে নিয়ে আসেন ৪১:৩৪-এ বলা পরিস্থিতিতে: কাযমুল গাইয, মানে রাগ গিলে ফেলায় ধৈর্য, আর কষ্ট সহ্য করায় ধৈর্য। বাগাভীর শব্দে, অপ্রিয় জিনিস সহ্য করা। তাঁদের ব্যাখ্যায় নজর থাকে সদ্য অন্যায়ের শিকার মানুষটির উপর।"
+          },
+          {
+            "en": "The Muyassar and as-Sa'di share one sentence: they held their souls patient over what those souls dislike, and compelled them to what Allah loves. Patience in this wording runs in two directions, a restraint and a push. Holding back the reply is one half. Making oneself do the good that the soul resists is the other, and the command of 41:34, which asks for something better and not merely for silence, needs both. As-Sa'di then goes further than the Muyassar and explains why the soul resists at all.",
+            "bn": "মুয়াসসার ও সা'দীর বাক্য একই: তারা নিজেদের মনকে অপছন্দের বিষয়ে ধৈর্যে বেঁধে রেখেছে, আর আল্লাহ যা ভালোবাসেন তাতে মনকে বাধ্য করেছে। এখানে ধৈর্যের দুটি দিক, এক দিকে লাগাম, অন্য দিকে ঠেলা। মুখে এসে যাওয়া জবাব আটকে রাখা অর্ধেক কাজ। মন যে ভালো কাজে বাধা দেয়, নিজেকে দিয়ে তা করিয়ে নেওয়া বাকি অর্ধেক। ৪১:৩৪-এর আদেশ শুধু চুপ থাকতে বলে না, বলে আরও ভালো কিছু দিয়ে জবাব দিতে, তাই দুটোই লাগে। এরপর সা'দী মুয়াসসারের চেয়ে এক ধাপ এগিয়ে ব্যাখ্যা করেন, মন আদৌ কেন বাধা দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Self Pulls Back",
+          "bn": "মন কেন পিছিয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "Souls, as-Sa'di writes, are built to meet a wrongdoer with his own wrong and not to pardon him, so how much harder is it to do him good? He does not present the difficulty as a rare flaw in some people. It is the ordinary setting of the self, the default the verse asks a person to override, and that is why the first condition is patience. The trait in 41:34 runs against the grain of the soul before it can run with it, and as-Sa'di's explanation begins by admitting that plainly.",
+            "bn": "সা'দী লেখেন, মানুষের মন এমনভাবে গড়া যে অন্যায়কারীকে সে তার অন্যায় দিয়েই ফিরিয়ে দিতে চায়, ক্ষমা করতে চায় না। তাহলে তার প্রতি ভালো করা আরও কত কঠিন! এ কাঠিন্যকে তিনি কিছু মানুষের বিরল দোষ হিসেবে দেখান না। এ হল মনের স্বাভাবিক গড়ন, আর আয়াত চায় মানুষ সেই গড়নকে ডিঙিয়ে যাক। এ কারণেই প্রথম শর্ত ধৈর্য। ৪১:৩৪-এর গুণটি শুরুতে মনের স্রোতের উল্টো দিকে চলে, পরে গিয়ে স্রোতের সঙ্গে মেলে। সা'দীর ব্যাখ্যা শুরুই হয় এ কথা খোলাখুলি মেনে নিয়ে।"
+          },
+          {
+            "en": "Then he names what changes the matter. When a person holds himself patient, obeys his Lord's command, knows how great the reward is, and understands that answering the wrongdoer in kind brings him no benefit and only makes the enmity fiercer, and that his doing good to him does not lower his own standing, the matter becomes light for him. He then does it, as-Sa'di says, with relish, finding it sweet. The list moves from obedience, to reward, to a plain reckoning of what retaliation actually achieves.",
+            "bn": "তারপর তিনি বলেন, কোন কোন জিনিস পরিস্থিতি বদলে দেয়। মানুষ নিজেকে ধৈর্যে ধরে রাখে, রবের আদেশ মেনে নেয়, জানে প্রতিদান কত বিশাল। সে বোঝে, অন্যায়কারীকে একই রকম জবাব দিলে তার কোনো লাভ নেই, শত্রুতা শুধু আরও তীব্র হয়। আরও বোঝে, তার প্রতি ভালো করলে নিজের মর্যাদা কমে না। এসব যখন একসঙ্গে আসে, সা'দী বলেন, কাজটি তার কাছে হালকা হয়ে যায়। তখন সে তা করে স্বাদ নিয়ে, মিষ্টি মনে করে। তালিকাটি এগোয় আনুগত্য থেকে প্রতিদানে, তারপর প্রতিশোধে আসলে কী মেলে তার সোজা হিসাবে।"
+          },
+          {
+            "en": "On the fear of lost standing, as-Sa'di adds a sentence in his own wording: rather, whoever humbles himself for Allah, He raises him. The file gives it with no source, so it is presented here as his phrasing and not as a quoted narration. Its work in his argument is clear. Someone who answers an insult with kindness may feel he has made himself small. As-Sa'di's reply is that the lowering is done for Allah, and the raising is Allah's to give.",
+            "bn": "মর্যাদা হারানোর ভয় নিয়ে সা'দী নিজের ভাষায় একটি বাক্য যোগ করেন: বরং যে আল্লাহর জন্য বিনয়ী হয়, তিনি তাকে উঁচু করেন। তাফসীরে বাক্যটির কোনো সূত্র দেওয়া নেই, তাই এখানে এটি এসেছে তাঁর নিজের কথা হিসেবে, উদ্ধৃত কোনো বর্ণনা হিসেবে নয়। তাঁর যুক্তিতে বাক্যটির কাজ পরিষ্কার। অপমানের জবাবে যে দয়া দেখায়, তার মনে হতে পারে সে নিজেকে ছোট করে ফেলল। সা'দীর উত্তর: নিচু হওয়াটা আল্লাহর জন্য, আর উঁচু করার ভার আল্লাহর হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Share Across Both Lives",
+          "bn": "দুই জীবন জুড়ে বড় ভাগ"
+        },
+        "p": [
+          {
+            "en": "Dhu hazzin 'azim, the owner of a great portion, is where the files divide most clearly. A first line of explanation reads the portion as a share of good that covers both lives. Al-Qurtubi, citing Ibn 'Abbas, glosses it as an ample share of good. Ibn Kathir and the Muyassar both say an ample share of happiness in this world and the next. Al-Baghawi puts it as great in good and in reward. On this reading whoever answers wrong with good is fortunate already, before any reckoning, and is rewarded after it.",
+            "bn": "যূ হাযযিন আযীম, মহা ভাগ্যবান। এখানে এসে তাফসীরগুলো সবচেয়ে স্পষ্টভাবে দুই ভাগ হয়ে যায়। এক ধারার ব্যাখ্যায় এই ভাগ হল কল্যাণের অংশ, যা দুই জীবনেই ছড়ানো। কুরতুবী ইবন আব্বাস (রাঃ)-এর বরাতে বলেন: কল্যাণের প্রচুর অংশ। ইবন কাসীর ও মুয়াসসার দুজনেই বলেন: দুনিয়া ও আখিরাতে সৌভাগ্যের প্রচুর অংশ। বাগাভীর ভাষায়, কল্যাণে ও সওয়াবে বিরাট। এ ব্যাখ্যায় যে মন্দের জবাব ভালো দিয়ে দেয়, হিসাবের দিনের আগেই সে সৌভাগ্যবান, আর হিসাবের পরও পুরস্কৃত।"
+          },
+          {
+            "en": "At-Tabari's own gloss adds time: one with a great portion and a jadd, a fortune, that went before him in good deeds. The portion is something already laid down for him, a prior lot in righteous works. He supports the word with as-Suddi, who says simply: dhu jadd, one possessed of fortune. As-Sa'di gives a reason rather than a synonym. The trait is great, he says, because it is among the traits of the elite of creation, by which a servant attains elevation in this world and the next, and among the greatest traits of noble character.",
+            "bn": "তাবারীর নিজের ব্যাখ্যায় যোগ হয় সময়ের মাত্রা: যার আছে বিরাট অংশ আর জাদ্দ, মানে সৌভাগ্য, যা নেক আমলে তার জন্য আগে থেকেই এগিয়ে আছে। অর্থাৎ ভাগটি তার জন্য আগেই রাখা, সৎকর্মে এক পূর্ব-বরাদ্দ। শব্দটির সমর্থনে তিনি আনেন সুদ্দীর কথা, যিনি সংক্ষেপে বলেন: যূ জাদ্দ, সৌভাগ্যের অধিকারী। সা'দী সমার্থক শব্দ না দিয়ে কারণ দেখান। গুণটি মহান, কারণ তা সৃষ্টির বিশিষ্টজনদের গুণ, যা দিয়ে বান্দা দুনিয়া ও আখিরাতে উঁচু মর্যাদা পায়। আর এটি উত্তম চরিত্রের সবচেয়ে বড় গুণগুলোর একটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or the Garden, Named Outright",
+          "bn": "নাকি সরাসরি জান্নাত"
+        },
+        "p": [
+          {
+            "en": "The other line of explanation names the portion outright: it is the Garden. At-Tabari introduces it with it was said and then lists who said it. Qatada says: the great portion is the Garden. Al-Baghawi gives Qatada's words with an explanation, that none receives the trait except one for whom the Garden has become due. Al-Qurtubi gives the same gloss from Qatada and Mujahid together, and then a sentence from al-Hasan, spoken under oath: by Allah, no portion was ever great short of the Garden.",
+            "bn": "অন্য ধারার ব্যাখ্যা ভাগটির নাম সরাসরি বলে দেয়: তা হল জান্নাত। তাবারী মতটি আনেন 'বলা হয়' দিয়ে, তারপর জানান কারা তা বলেছেন। কাতাদা বলেন: মহা ভাগ হল জান্নাত। বাগাভী কাতাদার কথাটি এনে খুলে বলেন: এ গুণ কেবল সে-ই পায়, যার জন্য জান্নাত অবধারিত হয়ে গেছে। কুরতুবী একই ব্যাখ্যা আনেন কাতাদা ও মুজাহিদ দুজনের নামে। তারপর আনেন হাসানের কসম খেয়ে বলা এক বাক্য: আল্লাহর কসম, জান্নাতের চেয়ে কম কোনো ভাগ কখনো মহান হয়নি।"
+          },
+          {
+            "en": "At-Tabari also gives, through 'Ali ibn Abi Talha, a report from Ibn 'Abbas on the whole verse: those for whom Allah has prepared the Garden. Ibn 'Abbas therefore appears on both sides of this question, in al-Qurtubi for an ample share of good and in at-Tabari for the Garden, and each is reported here as that commentator gives it. None of the files weighs the two readings against each other, and this article does not choose between a share of good in both worlds and the Garden named alone.",
+            "bn": "তাবারী আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে পুরো আয়াতের এক ব্যাখ্যাও আনেন: যাদের জন্য আল্লাহ জান্নাত প্রস্তুত করে রেখেছেন। ফলে এ প্রশ্নে ইবন আব্বাস (রাঃ)-কে দুই পক্ষেই পাওয়া যায়। কুরতুবীতে তিনি বলেন কল্যাণের প্রচুর অংশের কথা, তাবারীতে জান্নাতের কথা। এখানে প্রত্যেকটি এসেছে সংশ্লিষ্ট তাফসীর যেভাবে দিয়েছে সেভাবে। কোনো তাফসীরই দুই ব্যাখ্যাকে পাল্লায় তুলে মাপেনি। দুই জগতের কল্যাণের ভাগ, নাকি শুধু জান্নাত, এ লেখাও তার মীমাংসা করবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report Without Its Chain",
+          "bn": "সনদহীন একটি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "One narration about the Prophet ﷺ appears in the files on this verse. At-Tabari places it after Qatada's gloss, and Qatada introduces it with dhukira lana, it was mentioned to us. It concerns Abu Bakr being reviled by a man while the Prophet ﷺ was present, and words of the Prophet ﷺ afterwards about anger and answering back. It comes with no chain between Qatada and the event, and with no grading, so it is mentioned here only, and nothing in this article is built on it.",
+            "bn": "এ আয়াতের তাফসীরে নবী ﷺ সম্পর্কে একটিমাত্র বর্ণনা পাওয়া যায়। তাবারী সেটি রাখেন কাতাদার ব্যাখ্যার পরে, আর কাতাদা তা শুরু করেন 'যুকিরা লানা' দিয়ে, মানে আমাদের কাছে উল্লেখ করা হয়েছে। বিষয়বস্তু হল, নবী ﷺ-এর উপস্থিতিতে এক লোক আবু বকর (রাঃ)-কে গালি দেয়, আর পরে রাগ ও পাল্টা জবাব নিয়ে নবী ﷺ কিছু কথা বলেন। কাতাদা আর ঘটনার মাঝখানে কোনো বর্ণনাকারীর নাম নেই, কোনো মানও দেওয়া নেই। তাই এখানে শুধু উল্লেখ করা হল, এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "Beyond that report, none of the commentaries fetched for this verse attaches a sound Prophetic hadith to it, and none gives an occasion of revelation. The verse is read in its place, as the second half of the instruction that begins in 41:34. The Companion sayings on answering insults that these files share with 41:34, such as Ibn 'Abbas's call to patience at anger, were set out in the article on that verse and are not retold here. In Ibn Kathir that saying ends with Allah protecting such people from Shaytan, which is where 41:36 picks up.",
+            "bn": "এই বর্ণনা ছাড়া, এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিই আয়াতের সঙ্গে নবী ﷺ-এর কোনো সহীহ হাদীস যুক্ত করেনি, নাযিলের কোনো উপলক্ষও বলেনি। আয়াতটি তাই পড়া হয় নিজের জায়গায়, ৪১:৩৪-এ শুরু হওয়া নির্দেশের দ্বিতীয় অংশ হিসেবে। অপমানের জবাব নিয়ে সাহাবীদের যে কথাগুলো এ তাফসীরগুলোতে ৪১:৩৪-এর সঙ্গে মিলে যায়, যেমন রাগের সময় ধৈর্য নিয়ে ইবন আব্বাস (রাঃ)-এর উক্তি, সেগুলো ওই আয়াতের লেখায় এসে গেছে, এখানে আর বলা হল না। ইবন কাসীরে সেই উক্তি শেষ হয় এ কথায় যে আল্লাহ এমন মানুষকে শয়তান থেকে রক্ষা করেন। ৪১:৩৬ সেখান থেকেই কথা তোলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Trait, Not a Title",
+          "bn": "গুণ, কোনো খেতাব নয়"
+        },
+        "p": [
+          {
+            "en": "The verse names a trait and the kind of person who receives it; it names no one. It gives nobody licence to certify a living person as the one of great portion, or to deny that portion to anyone, and the enemy who becomes as though a close friend in 41:34 is no particular individual or community. A reader who has managed one patient answer has not earned a title by it, and a reader who has failed has not been handed a verdict. The verse describes, and leaves the judging to Allah.",
+            "bn": "আয়াতটি একটি গুণের কথা বলে, আর বলে কেমন মানুষ তা পায়। কারও নাম বলে না। জীবিত কাউকে মহা ভাগ্যবান বলে সনদ দেওয়ার, কিংবা কাউকে সেই ভাগ থেকে বাদ ঘোষণা করার কোনো অনুমতি এ আয়াত দেয় না। ৪১:৩৪-এ যে শত্রু অন্তরঙ্গ বন্ধুর মতো হয়ে যায়, সে-ও নির্দিষ্ট কোনো ব্যক্তি বা গোষ্ঠী নয়। যে পাঠক একবার ধৈর্য ধরে জবাব দিতে পেরেছেন, তিনি তাতে কোনো খেতাব অর্জন করেননি। আর যিনি পারেননি, তাঁর বিরুদ্ধেও কোনো রায় হয়ে যায়নি। আয়াত বর্ণনা করে, বিচারের ভার রাখে আল্লাহর হাতে।"
+          },
+          {
+            "en": "What the commentators leave the reader with is practical. Holding the soul patient over what it dislikes, and pushing it toward what Allah loves, is the condition named first, and it can be practised in small matters long before a large wrong arrives. As-Sa'di's account suggests where to begin: weigh the reward, and look honestly at what answering in kind has achieved before. The verb that frames both conditions is passive, so whatever the portion is, a share of good or the Garden, it is received rather than seized, and what is received can be asked for.",
+            "bn": "তাফসীরকারেরা পাঠকের হাতে যা রেখে যান, তা একেবারে কাজের জিনিস। অপছন্দের বিষয়ে মনকে ধৈর্যে বেঁধে রাখা আর আল্লাহ যা ভালোবাসেন সেদিকে ঠেলে দেওয়া, এটাই প্রথম শর্ত। এর চর্চা ছোটখাটো ব্যাপারেই শুরু করা যায়, বড় কোনো আঘাত আসার অনেক আগে। কোথা থেকে শুরু করবেন, সা'দীর ব্যাখ্যা তার ইঙ্গিত দেয়: প্রতিদানের হিসাব করুন, আর সৎভাবে দেখুন, আগে একই রকম জবাব দিয়ে কী পেয়েছেন। দুই শর্তকে ঘিরে থাকা ক্রিয়াটি বলে, মানুষ এখানে পায়, কেড়ে নেয় না। তাই ভাগটি কল্যাণের অংশ হোক বা জান্নাত, তা আল্লাহর কাছে চেয়ে নেওয়া যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "41:37": {
     "sections": [
       {

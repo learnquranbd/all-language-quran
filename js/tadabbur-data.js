@@ -53289,6 +53289,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your provision was measured in the earth before you asked for it; seek it from Allah alone, take it with thanks, and deal fairly with the people your need ties you to.",
     "lessonBn": "আপনি চাওয়ার আগেই আপনার রিজিক মাটির ভেতরে মেপে রাখা হয়েছে। তা শুধু আল্লাহর কাছে চান, শোকরের সঙ্গে গ্রহণ করুন, আর যাদের সঙ্গে প্রয়োজন আপনাকে বেঁধে দেয়, তাদের সঙ্গে ন্যায্য আচরণ করুন।"
+  },
+  "41:35": {
+    "reflectionEn": "The verse before asks for something few people manage: answer the one who wronged you with something better, and watch hostility soften into closeness. This verse is frank about the cost. Twice it says that none is granted this, first except those who were patient, then except one with a great portion. The better answer does not come from deciding once. It comes to people who have already practised holding back anger, swallowing the reply that was ready, and doing good to someone who had not earned it. And it is granted, a gift as much as an effort. So the question is not whether I am the forgiving type. It is whether I am practising patience, and asking for the portion.",
+    "reflectionBn": "আগের আয়াত এমন এক কাজ চেয়েছে যা খুব কম মানুষ পারে। যে আপনার সঙ্গে মন্দ করেছে, তাকে আরও ভালো কিছু দিয়ে জবাব দিন, দেখবেন শত্রুতা গলে গিয়ে আপনজনের মতো হয়ে উঠছে। এ আয়াত খোলাখুলি জানিয়ে দেয়, এর দাম কত। দুবার বলে, এ জিনিস কেউ পায় না। প্রথমবার, যারা ধৈর্য ধরেছে তারা ছাড়া। দ্বিতীয়বার, মহা ভাগ্যবান ছাড়া। একবার মন ঠিক করে ফেললেই উত্তম জবাব হাতে আসে না। আসে তাদের কাছে, যারা আগে থেকেই রাগ চেপে রাখতে, মুখে এসে যাওয়া কথাটা গিলে ফেলতে আর অযোগ্য লোকের প্রতিও সদয় হতে অভ্যস্ত। তার উপর এ গুণ দানও বটে, শুধু চেষ্টার ফল নয়। তাই প্রশ্নটা এ নয় যে আমি ক্ষমাশীল স্বভাবের মানুষ কি না। প্রশ্ন হল, আমি কি ধৈর্যের চর্চা করছি, আর সেই ভাগ্যটুকু আল্লাহর কাছে চাইছি?",
+    "pointsEn": [
+      "Whose last wrong against me am I still waiting to answer, and what would a better answer actually look like?",
+      "When anger rises, what do I tell myself I would lose by returning good instead, and is that loss real?",
+      "Am I practising patience in small things, so that it is there when a large wrong arrives?",
+      "Do I ask Allah for the ability to answer well, or only for the other person to change?",
+      "When I do manage to forgive, do I quietly count myself among the people of a great portion?"
+    ],
+    "pointsBn": [
+      "কার শেষ অন্যায়ের জবাব দেওয়ার জন্য আমি এখনো ওত পেতে আছি? তাকে এর চেয়ে ভালো জবাব দিতে হলে বাস্তবে আমাকে কী করতে হবে?",
+      "রাগ উঠলে নিজেকে কী বোঝাই, মন্দের বদলে ভালো ফিরিয়ে দিলে আমার কী হারাবে? সেই ক্ষতি কি সত্যিই ক্ষতি?",
+      "ছোটখাটো ব্যাপারে আমি কি ধৈর্যের অভ্যাস করছি, যাতে বড় কোনো আঘাত এলে ধৈর্যটা হাতের কাছে পাই?",
+      "আমি কি আল্লাহর কাছে সুন্দর জবাব দেওয়ার তাওফীক চাই, নাকি শুধু চাই অন্যজন বদলে যাক?",
+      "কখনো ক্ষমা করতে পারলে মনে মনে কি নিজেকে মহা ভাগ্যবানদের দলে গুনে ফেলি?"
+    ],
+    "lessonEn": "Answering wrong with good is granted to the patient: practise holding back your anger in small things, and ask Allah for the trait, since it is given to those of a great portion.",
+    "lessonBn": "মন্দের জবাবে ভালো করার গুণ পায় ধৈর্যশীলেরা। ছোটখাটো ব্যাপারে রাগ চেপে রাখার অভ্যাস করুন, আর আল্লাহর কাছে গুণটি চান, কারণ তা দেওয়া হয় মহা ভাগ্যবানদেরই।"
   }
 };
 
