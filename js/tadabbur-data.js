@@ -51649,6 +51649,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah alone provides for you from the sky and the earth; when you call others to Him, set out the proof gently and let the listener reach the verdict.",
     "lessonBn": "আকাশ ও জমিন থেকে আপনাকে রিযিক দেন একমাত্র আল্লাহ। অন্যকে তাঁর দিকে ডাকার সময় নরম ভাষায় প্রমাণ সামনে রাখুন, আর রায়ে পৌঁছানোর ভার শ্রোতাকেই দিন।"
+  },
+  "34:47": {
+    "reflectionEn": "Say: whatever wage I have asked of you, it is yours. Doubting a speaker's motive is an old way of refusing a message without hearing it. Here that doubt is answered before it is voiced: no fee was taken, and had one been, it would be handed back. The reward is sought elsewhere, from Allah, and He is witness over all things, over what the caller says and over what the hearers do with it. The verse asks me two things. When I speak up for what is right, is there something I quietly hope to collect? And when I hear what is right, do I hide behind a guess about what the speaker gains?",
+    "reflectionBn": "বলো, আমি তোমাদের কাছে যে পারিশ্রমিকই চেয়ে থাকি, তা তোমাদেরই। কোনো বার্তা না শুনেই ফিরিয়ে দেওয়ার পুরোনো কৌশল হলো বক্তার মতলব নিয়ে সন্দেহ তোলা। এখানে সেই সন্দেহের জবাব মুখে আসার আগেই দেওয়া হয়ে গেছে। কোনো পারিশ্রমিক নেওয়া হয়নি, আর নেওয়া হলেও তা ফিরিয়ে দেওয়া হতো। প্রতিদান খোঁজা হচ্ছে অন্য জায়গায়, আল্লাহর কাছে। আর তিনি সব কিছুর সাক্ষী: আহ্বানকারী কী বলছেন তারও, আর শ্রোতারা সে কথা নিয়ে কী করছে তারও। আয়াতটি আমার কাছে দুটো কথা জানতে চায়। ভালো কথার পক্ষে মুখ খোলার সময় আমি কি মনে মনে কিছু আদায়ের আশা রাখি? আর ভালো কথা কানে এলে আমি কি বক্তার লাভ নিয়ে আন্দাজের আড়ালে লুকিয়ে পড়ি?",
+    "pointsEn": [
+      "When I give advice or help, what do I quietly hope to get back, and would I give it the same way if nothing came?",
+      "Have I ever waved away something true by guessing at what the speaker stood to gain from saying it?",
+      "Which of my good habits would stop if nobody thanked me, noticed me or paid me for them?",
+      "How would my words change today if I kept in mind that Allah witnesses both what I say and what I do with what I hear?",
+      "Whom could I help this week in a way that leaves them owing me nothing afterwards?"
+    ],
+    "pointsBn": [
+      "কাউকে পরামর্শ বা সাহায্য দেওয়ার সময় মনে মনে কী ফেরত পাওয়ার আশা করি? কিছুই না এলেও কি একইভাবে দিতাম?",
+      "বক্তা কথাটা বলে কী লাভ তুলছে, এমন আন্দাজ করে আমি কি কখনো কোনো সত্য কথা উড়িয়ে দিয়েছি?",
+      "কেউ ধন্যবাদ না দিলে, খেয়াল না করলে বা টাকা না দিলে আমার কোন ভালো অভ্যাসগুলো থেমে যেত?",
+      "আমি যা বলি, আর যা শুনি তা নিয়ে যা করি, দুটোরই সাক্ষী আল্লাহ। কথাটা মনে রাখলে আজ আমার কথাবার্তা কতটা বদলে যেত?",
+      "এ সপ্তাহে কাকে এমনভাবে সাহায্য করতে পারি, যাতে পরে আমার কাছে তার কোনো দায় না থাকে?"
+    ],
+    "lessonEn": "Do good for Allah's reward rather than for what people give, and never refuse a truth by guessing at the speaker's gain; Allah witnesses what each side is upon.",
+    "lessonBn": "ভালো কাজ করুন আল্লাহর প্রতিদানের আশায়, মানুষ কী দেবে সে আশায় নয়। আর বক্তার লাভ আন্দাজ করে কোনো সত্য ফিরিয়ে দেবেন না; কে কোন অবস্থায় আছে, আল্লাহ তার সাক্ষী।"
   }
 };
 

@@ -2963,6 +2963,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "34:47": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Charge of Madness",
+          "bn": "পাগলামির অভিযোগের পর"
+        },
+        "p": [
+          {
+            "en": "Qul ma sa'altukum min ajrin fa-huwa lakum: say, whatever wage I have asked of you, it is yours. The verse sits inside a run of five verses, 34:46 to 34:50, each opening with the command qul, say. The run answers the charges set out in 34:43, where the Prophet ﷺ was called a man who wants to turn people from what their fathers worshipped, and what he recited was called a lie invented and plain magic. Just before it, 34:46 has declared that there is no madness in their companion.",
+            "bn": "কুল মা সাআলতুকুম মিন আজরিন ফাহুয়া লাকুম: বলো, আমি তোমাদের কাছে যে পারিশ্রমিকই চেয়ে থাকি, তা তোমাদেরই। ৩৪:৪৬ থেকে ৩৪:৫০ পর্যন্ত পরপর পাঁচটি আয়াত শুরু হয়েছে একই আদেশে: কুল, বলো। এই ধারাটি জবাব দিচ্ছে ৩৪:৪৩ আয়াতের অভিযোগগুলোর। সেখানে নবী ﷺ সম্পর্কে বলা হয়েছিল, লোকটা মানুষকে বাপদাদার উপাস্য থেকে ফিরিয়ে নিতে চায়। তিনি যা তিলাওয়াত করতেন, তাকে বলা হয়েছিল বানানো মিথ্যা আর স্পষ্ট জাদু। ঠিক আগের আয়াত, ৩৪:৪৬, জানিয়ে দিয়েছে যে তাদের সঙ্গীর মধ্যে কোনো পাগলামি নেই।"
+          },
+          {
+            "en": "Who is being told? Ibn Kathir says Allah is commanding His Messenger to say it to the mushrikun, those who set partners beside Him. At-Tabari names them more closely: your people who deny you and reject what you brought them from your Lord. Al-Muyassar says simply, to the disbelievers. As-Sa'di reads the verse as clearing another obstacle that keeps souls from following the caller to the truth: that he takes the wealth of those who answer him, and a fee for his call. Allah, he says, made plain His Messenger's ﷺ freedom from that.",
+            "bn": "কথাটা কাদের বলা হচ্ছে? ইবন কাসীর বলেন, আল্লাহ তাঁর রাসূলকে আদেশ দিচ্ছেন মুশরিকদের এ কথা বলতে, অর্থাৎ যারা তাঁর সঙ্গে শরিক করে। তাবারী আরেকটু খুলে বলেন: তোমার সেই কওমকে, যারা তোমাকে মিথ্যাবাদী বলে আর তোমার রবের কাছ থেকে আনা বাণী ফিরিয়ে দেয়। মুয়াসসার শুধু বলে, কাফিরদের। সা'দী আয়াতটিকে দেখেন আরেকটি বাধা সরানোর কাজ হিসেবে। সত্যের দিকে আহ্বানকারীর অনুসরণ থেকে মানুষের মনকে যা আটকে রাখে, তার একটি হলো এই ধারণা যে তিনি সাড়াদানকারীদের সম্পদ নেন, দাওয়াতের বিনিময়ে মজুরি নেন। তাঁর ভাষায়, আল্লাহ এ থেকে তাঁর রাসূল ﷺ-এর পবিত্রতা স্পষ্ট করে দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Fee Would Cover",
+          "bn": "ফি হলে কিসের বিনিময়ে"
+        },
+        "p": [
+          {
+            "en": "The commentators read ajr here as a ju'l, a fee. Qatada, in the report at-Tabari gives, glosses it with that word, and al-Qurtubi and al-Baghawi use it too; the article on 52:40 works through this vocabulary, so it is not repeated here. Ibn Kathir's phrase reaches a step further: I want from you neither a fee nor a gift, ju'lan wa la 'ata'an. On his reading the refusal covers what might be handed over freely, not only what might be charged as a price.",
+            "bn": "তাফসীরকারেরা এখানে আজর শব্দটি পড়েন জু'ল অর্থে, মানে ফি বা পারিশ্রমিক। তাবারীর আনা বর্ণনায় কাতাদা এ শব্দ দিয়েই এর ব্যাখ্যা দেন। কুরতুবী আর বাগাভীও একই শব্দ ব্যবহার করেন। এসব শব্দের আলোচনা আছে ৫২:৪০ আয়াতের প্রবন্ধে, তাই এখানে আর টানা হলো না। ইবন কাসীর এক ধাপ এগিয়ে বলেন: আমি তোমাদের কাছে কোনো ফি চাই না, কোনো উপহারও না, জু'লান ওয়ালা আতাআন। তাঁর পাঠে প্রত্যাখ্যানটা শুধু দাম হিসেবে চাওয়া জিনিসের বেলায় নয়, খুশি হয়ে হাতে তুলে দেওয়া জিনিসের বেলায়ও।"
+          },
+          {
+            "en": "A fee is always a fee for something, and the commentators name the work. At-Tabari lists it in full: for my warning you of Allah's punishment and making you fear His might, and for my sincere counsel in commanding you to believe in Allah and act in obedience to Him. Ibn Kathir's list runs close to his: for conveying Allah's message to you, my counsel to you, and my commanding you to worship Allah. Al-Qurtubi and al-Baghawi keep to a single item, the conveying of the message, and Qatada puts it in a word: I did not ask you a fee for Islam.",
+            "bn": "ফি সব সময় কোনো কাজের বিনিময়ে হয়, আর তাফসীরকারেরা সেই কাজের নামও বলে দেন। তাবারী পুরো তালিকা দেন: আল্লাহর আজাব সম্পর্কে তোমাদের সতর্ক করা, তাঁর পাকড়াওয়ের ভয় দেখানো, আর আল্লাহর প্রতি ঈমান আনতে ও তাঁর আনুগত্যে আমল করতে বলে তোমাদের প্রতি আমার আন্তরিক নসিহত। ইবন কাসীরের তালিকা প্রায় একই রকম: আল্লাহর রিসালাত তোমাদের কাছে পৌঁছে দেওয়া, তোমাদের নসিহত করা, আর আল্লাহর ইবাদতের আদেশ দেওয়া। কুরতুবী ও বাগাভী থামেন শুধু রিসালাত পৌঁছে দেওয়ায়। আর কাতাদা পুরো কথাটা এক কথায় বলেন: ইসলামের জন্য আমি তোমাদের কাছে কোনো ফি চাইনি।"
+          },
+          {
+            "en": "Two glosses place the fee elsewhere. As-Sa'di attaches it to the hearers' side of the exchange: a wage for your following the truth. Al-Muyassar attaches it to what was delivered: a wage for the good I have brought you. Laid side by side, the lists describe work of real worth: warning, counsel, the conveying of a message, and the good it carries. Nothing worthless is being offered free here. The work could have commanded a price, and the verse still sets none.",
+            "bn": "দুটি ব্যাখ্যা ফি-টিকে অন্য জায়গায় বসায়। সা'দী একে জুড়ে দেন শ্রোতাদের দিকের সঙ্গে: তোমাদের সত্য অনুসরণের বিনিময়ে মজুরি। মুয়াসসার জুড়ে দেয় যা পৌঁছে দেওয়া হয়েছে তার সঙ্গে: তোমাদের কাছে যে কল্যাণ নিয়ে এসেছি, তার বিনিময়ে মজুরি। তালিকাগুলো পাশাপাশি রাখলে বোঝা যায়, কাজটা মোটেও তুচ্ছ নয়। সতর্ক করা, নসিহত, বাণী পৌঁছানো, আর সে বাণীর ভেতরের কল্যাণ। মূল্যহীন কিছু এখানে বিনা পয়সায় দেওয়া হচ্ছে না। এমন কাজের দাম চাওয়াই যেত, তবু আয়াতটি কোনো দাম ধরে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yours, With No Need of It",
+          "bn": "তোমাদেরই, আমার দরকার নেই"
+        },
+        "p": [
+          {
+            "en": "Then comes fa-huwa lakum, then it is yours, and these words appear nowhere else in the Qur'an. Read flatly, they sound like a refund, as though money had changed hands. At-Tabari reads them otherwise: it is yours, I have no need of it. Then he restates the verse in plain terms: say to them, I did not ask you a fee for that, which would give you cause to suspect me and think I called you to follow me only for money I would take from you. The people of interpretation, he adds, said the same.",
+            "bn": "তারপর আসে ফাহুয়া লাকুম, তবে তা তোমাদেরই। কুরআনের আর কোথাও এ কথাটি নেই। সোজাসুজি পড়লে মনে হয় টাকা ফেরত দেওয়ার ঘোষণা, যেন আগে টাকা হাতবদল হয়েছিল। তাবারী তা পড়েন অন্যভাবে: তা তোমাদেরই, আমার এর কোনো দরকার নেই। তারপর গোটা আয়াতটা তিনি সহজ কথায় আবার বলেন: তাদের বলো, এর জন্য আমি তোমাদের কাছে কোনো ফি চাইনি। চাইলে তোমরা আমাকে সন্দেহ করার সুযোগ পেতে, ভাবতে যে তোমাদের কাছ থেকে কিছু টাকা নেব বলেই আমি তোমাদের আমার অনুসরণে ডেকেছি। তিনি যোগ করেন, তাফসীরের আলেমরাও এমনটাই বলেছেন।"
+          },
+          {
+            "en": "Al-Baghawi gives the same sense and then explains the idiom. The meaning of it is yours, he says, is that I asked you for nothing, as someone says: whatever of this is mine, I have given it to you, meaning there is nothing of mine in it. The phrase hands over a share that does not exist, and in doing so it says that no claim is being kept back. The article on 12:104 takes up at-Tabari's gloss about suspicion there. What this verse adds is the idiom.",
+            "bn": "বাগাভীও একই অর্থ দেন, তারপর বাগধারাটা খুলে বলেন। তাঁর মতে 'তা তোমাদেরই' মানে, আমি তোমাদের কাছে কিছুই চাইনি। যেমন কেউ বলে: এর মধ্যে আমার যা আছে, তা তোমাকে দিয়ে দিলাম। মানে, এতে আমার কিছুই নেই। কথাটা এমন এক ভাগ হাতে তুলে দেয়, যার কোনো অস্তিত্বই নেই। আর এভাবেই জানিয়ে দেয় যে কোনো দাবি হাতে রেখে দেওয়া হচ্ছে না। সন্দেহ নিয়ে তাবারীর ব্যাখ্যা আলোচিত হয়েছে ১২:১০৪ আয়াতের প্রবন্ধে। এ আয়াতে নতুন যা যোগ হলো, তা এই বাগধারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wage Supposed, Then Returned",
+          "bn": "কল্পিত মজুরি, ফিরিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi supplies the missing condition: that fee is yours, if I had asked it of you. As-Sa'di frames the words as a declaration before witnesses: I call you to witness that that wage, on the supposition, is yours. His phrase 'ala at-taqdir, on the supposition, marks the wage as hypothetical. No fee exists. If it did, it would already belong to the people it was supposedly taken from, and they themselves are called to witness the handing over.",
+            "bn": "কুরতুবী না-বলা শর্তটা জুড়ে দেন: সেই ফি তোমাদেরই, যদি আমি তা তোমাদের কাছে চেয়ে থাকি। সা'দী কথাটাকে সাজান সাক্ষী রেখে দেওয়া ঘোষণা হিসেবে: আমি তোমাদের সাক্ষী রাখছি, সেই মজুরি, ধরে নিলেও, তোমাদেরই। তাঁর 'আলাত তাকদীর' কথাটি, মানে ধরে নিলে, মজুরিটাকে নিছক কল্পিত বলে চিহ্নিত করে। কোনো ফি আসলে নেই। থাকলেও তা আগে থেকেই তাদের, যাদের কাছ থেকে তা নেওয়া হয়েছে বলে ধরা হচ্ছে। আর হাতবদলের সাক্ষী হতে ডাকা হচ্ছে তাদেরকেই।"
+          },
+          {
+            "en": "These readings widen each other rather than compete. At-Tabari has a man with no need of the money; al-Baghawi has an idiom of disowning; al-Qurtubi has a condition never met; as-Sa'di has a supposed wage returned under witness. All of them arrive at the same place: nothing was asked, and nothing is owed. As-Sa'di's I call you to witness also leans towards the verse's last clause, where the witness named is Allah. A promise made before people is about to be placed before Him.",
+            "bn": "এ ব্যাখ্যাগুলো একে অন্যের সঙ্গে লড়ে না, বরং একে অন্যকে প্রশস্ত করে। তাবারীর পাঠে এমন এক মানুষ, যাঁর ওই টাকার কোনো দরকার নেই। বাগাভীর পাঠে দায় ঝেড়ে ফেলার এক বাগধারা। কুরতুবীর পাঠে এমন শর্ত, যা কখনো পূরণ হয়নি। সা'দীর পাঠে সাক্ষী রেখে ফিরিয়ে দেওয়া এক কল্পিত মজুরি। সবগুলো এসে মেলে একই জায়গায়: কিছুই চাওয়া হয়নি, কারও কাছে কিছু পাওনাও নেই। সা'দীর 'সাক্ষী রাখছি' কথাটা আয়াতের শেষ অংশের দিকেও ঝুঁকে আছে, যেখানে সাক্ষী হিসেবে নাম এসেছে আল্লাহর। মানুষের সামনে দেওয়া কথা এবার রাখা হচ্ছে তাঁর সামনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Word, Twice",
+          "bn": "একই শব্দ, দুই অর্থে"
+        },
+        "p": [
+          {
+            "en": "In ajriya illa 'ala Allah: my wage is only upon Allah. The word ajr comes twice in this short verse, and the commentators gloss it differently each time. The first, the wage not asked of people, at-Tabari, al-Qurtubi and al-Baghawi call a ju'l, a fee. The second, the wage awaited from Allah, at-Tabari and al-Baghawi call thawabi, my reward, and Ibn Kathir says: I seek the reward of that only from Allah. The same word names a fee when people would pay it and a reward when Allah gives it.",
+            "bn": "ইন আজরিয়া ইল্লা আলাল্লাহ: আমার পারিশ্রমিক কেবল আল্লাহর কাছে। এই ছোট আয়াতে আজর শব্দটি এসেছে দুবার, আর তাফসীরকারেরা দুই জায়গায় দুই রকম ব্যাখ্যা দেন। প্রথমটি, যে পারিশ্রমিক মানুষের কাছে চাওয়া হয়নি, তাকে তাবারী, কুরতুবী ও বাগাভী বলেন জু'ল, মানে ফি। দ্বিতীয়টি, যে পারিশ্রমিকের অপেক্ষা আল্লাহর কাছে, তাকে তাবারী ও বাগাভী বলেন সাওয়াবী, আমার প্রতিদান। আর ইবন কাসীর বলেন: এর প্রতিদান আমি কেবল আল্লাহর কাছেই চাই। একই শব্দ মানুষ দিলে হয় ফি, আর আল্লাহ দিলে হয় প্রতিদান।"
+          },
+          {
+            "en": "At-Tabari also says what the reward is for: my calling you to faith in Allah and to acting in obedience to Him, and my conveying His message to you. That is the very work for which no fee was taken from the people. The work does not change; only the payer does. He and al-Baghawi both render the Arabic in with ma, a plain negation, so the sense is: there is no reward of mine except with Allah. Al-Muyassar calls it the wage I await.",
+            "bn": "প্রতিদান কিসের, তাবারী সেটাও বলেন: আল্লাহর প্রতি ঈমান আর তাঁর আনুগত্যে আমলের দিকে তোমাদের ডাকা, আর তাঁর রিসালাত তোমাদের কাছে পৌঁছে দেওয়া। মানুষের কাছ থেকে যে কাজের জন্য কোনো ফি নেওয়া হয়নি, এটা ঠিক সেই কাজই। কাজ বদলায় না, বদলায় শুধু কে তার দাম দেবেন। তাবারী ও বাগাভী দুজনেই আরবি 'ইন' শব্দটিকে ব্যাখ্যা করেন 'মা' দিয়ে, যা সোজা না-বোধক। তাই অর্থ দাঁড়ায়: আল্লাহর কাছে ছাড়া আমার কোনো প্রতিদান নেই। মুয়াসসার একে বলে: যে মজুরির অপেক্ষায় আমি আছি।"
+          },
+          {
+            "en": "The line has a near twin in the Qur'an. In 10:72 Nuh (AS) tells his people: fa-ma sa'altukum min ajrin, in ajriya illa 'ala Allah, no wage have I asked of you; my wage is only upon Allah. The verb and its past form are the same, and so is the second sentence. Here the Prophet ﷺ is told to say those words and add two things: fa-huwa lakum, and the witness. The articles on 26:109, 12:104, 52:40, 25:57, 11:29 and 6:90 work through the no-wage line itself, and the one on 42:23 takes up a claim linking that verse to this; here the focus is what 34:47 adds.",
+            "bn": "কুরআনে এ কথার প্রায় হুবহু আরেকটি রূপ আছে। ১০:৭২ আয়াতে নূহ (আঃ) তাঁর কওমকে বলেন: ফামা সাআলতুকুম মিন আজরিন, ইন আজরিয়া ইল্লা আলাল্লাহ, আমি তোমাদের কাছে কোনো পারিশ্রমিক চাইনি; আমার পারিশ্রমিক কেবল আল্লাহর কাছে। ক্রিয়াটি একই, তার অতীত কালের রূপও একই, দ্বিতীয় বাক্যটিও হুবহু। এখানে নবী ﷺ-কে সেই কথাগুলো বলতে বলা হয়েছে, সঙ্গে দুটি জিনিস যোগ করে: ফাহুয়া লাকুম, আর সাক্ষীর কথা। পারিশ্রমিক না চাওয়ার কথাটি নিয়ে আলোচনা আছে ২৬:১০৯, ১২:১০৪, ৫২:৪০, ২৫:৫৭, ১১:২৯ ও ৬:৯০ আয়াতের প্রবন্ধে। ৪২:২৩ আয়াতের প্রবন্ধে আছে এমন এক দাবির আলোচনা, যা সে আয়াতকে এ আয়াতের সঙ্গে জোড়ে। এখানে মনোযোগ ৩৪:৪৭ নতুন যা যোগ করে, তার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Witness for the Caller",
+          "bn": "আহ্বানকারীর পক্ষে সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "Wa huwa 'ala kulli shay'in shahid: and He is, over all things, witness. At-Tabari reads it as testimony for the speaker: Allah is witness to the truth of what I say to you, testifying for me to it, and over everything else besides. Ibn Kathir says He knows all matters: what I am upon in telling of Him that He sent me to you, and what you are upon. The abridged English of Ibn Kathir puts it this way: \"He knows everything about me and the manner in which I am conveying the Message to you, and He knows all about you.\"",
+            "bn": "ওয়া হুয়া আলা কুল্লি শাইয়িন শাহীদ: আর তিনি সব কিছুর উপর সাক্ষী। তাবারী একে পড়েন বক্তার পক্ষে সাক্ষ্য হিসেবে: আমি তোমাদের যা বলছি, তার সত্যতার সাক্ষী আল্লাহ। তিনি আমার পক্ষে তার সাক্ষ্য দেন, আর এর বাইরের সব কিছুরও তিনি সাক্ষী। ইবন কাসীর বলেন, তিনি সব বিষয় জানেন। তিনি আমাকে তোমাদের কাছে পাঠিয়েছেন, তাঁর পক্ষ থেকে এ সংবাদ দিতে গিয়ে আমি কোন অবস্থায় আছি, তা তিনি জানেন। তোমরা কোন অবস্থায় আছ, তাও জানেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে কথাটি এমন: আমার সম্পর্কে সব কিছু, আর আমি কীভাবে তোমাদের কাছে বাণী পৌঁছে দিচ্ছি, সবই তিনি জানেন, আর তোমাদের সম্পর্কেও সব জানেন।"
+          },
+          {
+            "en": "As-Sa'di draws the consequence. His knowledge encompasses what I call to, he says, so if I were lying, He would seize me with His punishment. In his reading the clause works as evidence. A man who asks no fee has left himself no worldly gain from the message, and a man who calls Allah to witness it has made himself answerable for it before Him. The hearers are not asked to trust the speaker's word alone; the word is set before the Witness.",
+            "bn": "সা'দী এর ফলটা টেনে বলেন: আমি যেদিকে ডাকছি, তাঁর জ্ঞান তা ঘিরে আছে। তাই আমি মিথ্যাবাদী হলে তিনি আমাকে তাঁর শাস্তিতে পাকড়াও করতেন। তাঁর পাঠে এ অংশটা নিজেই এক প্রমাণ। যে কোনো ফি চায় না, এ বার্তা থেকে দুনিয়ার কোনো লাভ সে নিজের জন্য রাখেনি। আর যে আল্লাহকে এর সাক্ষী বানায়, সে তাঁর সামনে এর দায় নিজের কাঁধে তুলে নিয়েছে। শ্রোতাদের শুধু বক্তার মুখের কথায় ভরসা করতে বলা হচ্ছে না। কথাটা রাখা হয়েছে সেই সাক্ষীর সামনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Watching Both Sides' Deeds",
+          "bn": "দুই পক্ষের আমলের সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "Other commentators turn the witness towards deeds on both sides. Al-Qurtubi glosses shahid with three words, raqib, 'alim and hadir: watchful, knowing and present to my deeds and your deeds; nothing is hidden from Him, so He repays all. Al-Muyassar ties the same thought to the reward clause: my wage that I await is only from Allah, who looks upon my deeds and yours; nothing is hidden from Him, and He repays everyone as each deserves. As-Sa'di's second half meets them: He is witness over your deeds too; He will keep them against you, then repay you for them.",
+            "bn": "অন্য তাফসীরকারেরা সাক্ষ্যকে ঘুরিয়ে দেন দুই পক্ষের আমলের দিকে। কুরতুবী শাহীদের ব্যাখ্যা দেন তিনটি শব্দে: রাকীব, আলীম, হাযির। অর্থাৎ আমার আমল আর তোমাদের আমলের উপর তিনি নজর রাখেন, তা জানেন, তার সামনে উপস্থিত থাকেন। তাঁর কাছে কিছুই গোপন নয়, তাই তিনি সবাইকে প্রতিদান দেবেন। মুয়াসসার একই ভাবনা জুড়ে দেয় প্রতিদানের অংশের সঙ্গে: যে মজুরির অপেক্ষায় আছি, তা কেবল আল্লাহর কাছে, যিনি আমার আমল আর তোমাদের আমল দেখেন। তাঁর কাছে কিছুই লুকানো নেই, তিনি প্রত্যেককে তার প্রাপ্য অনুযায়ী প্রতিদান দেবেন। সা'দীর ব্যাখ্যার দ্বিতীয় অংশও এখানে এসে মেলে: তিনি তোমাদের আমলেরও সাক্ষী, তা তোমাদের বিরুদ্ধে সংরক্ষণ করবেন, তারপর তার প্রতিদান দেবেন।"
+          },
+          {
+            "en": "So the witness faces two ways, and the commentators keep both. Towards the Messenger ﷺ it vouches for his truthfulness and holds his reward. Towards the hearers it records what they do with the call. Ibn Kathir's phrase holds both in a single breath: what I am upon, and what you are upon. The verse that declined a fee from people closes by naming who keeps the account, for the caller and for those who are called.",
+            "bn": "তাহলে সাক্ষ্যের মুখ দুই দিকে, আর তাফসীরকারেরা দুটোই ধরে রাখেন। রাসূল ﷺ-এর দিকে তা তাঁর সত্যবাদিতার পক্ষে সাক্ষ্য দেয়, তাঁর প্রতিদান জমা রাখে। শ্রোতাদের দিকে তা লিখে রাখে, দাওয়াত পেয়ে তারা কী করল। ইবন কাসীরের কথায় দুটো এসেছে এক নিঃশ্বাসে: আমি কিসের উপর আছি, আর তোমরা কিসের উপর আছ। যে আয়াত মানুষের কাছ থেকে ফি নিতে অস্বীকার করল, তার শেষে জানিয়ে দেওয়া হলো হিসাব রাখছেন কে, যিনি ডাকছেন তাঁর জন্যও, যাদের ডাকা হচ্ছে তাদের জন্যও।"
+          },
+          {
+            "en": "The next verse carries the thought on: qul inna rabbi yaqdhifu bil-haqqi 'allamu al-ghuyub, say, indeed my Lord casts the truth, Knower of the unseen. In the grouped passage of his English abridgement that covers 34:47 to 34:50, Ibn Kathir compares it to 40:15, quoted there as \"He sends the Revelation by His command to any of His servants He wills\", and explains that He sends the angel to whomsoever He wills. He who witnesses all things is also He who sends the truth down.",
+            "bn": "পরের আয়াত ভাবনাটা আরও এগিয়ে নেয়: কুল ইন্না রাব্বী ইয়াকযিফু বিলহাক্কি আল্লামুল গুয়ূব, বলো, আমার রব সত্য নিক্ষেপ করেন, তিনি অদৃশ্যের মহাজ্ঞানী। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে ৩৪:৪৭ থেকে ৩৪:৫০ একসঙ্গে আলোচিত হয়েছে। সেখানে তিনি এ আয়াতকে মিলিয়ে দেখেন ৪০:১৫ আয়াতের সঙ্গে, যার উদ্ধৃতি সেখানে এভাবে: তিনি নিজের আদেশে তাঁর বান্দাদের মধ্যে যার কাছে ইচ্ছা ওহি পাঠান। ব্যাখ্যায় বলেন, যার কাছে ইচ্ছা তিনি ফেরেশতা পাঠান। যিনি সব কিছুর সাক্ষী, সত্য নাজিলও করেন তিনিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked of Every Reader",
+          "bn": "প্রত্যেক পাঠকের কাছে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none gives an occasion of revelation. The grouped passage of Ibn Kathir that covers it does carry narrations, but they belong to 34:49 and 34:50, not to this verse, so none is used here. The verse was spoken to the deniers of Makkah, the mushrikun in Ibn Kathir's word. It reports what they were told, and it licenses nothing against any living person or community.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীরই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, নাজিলের কোনো উপলক্ষও বলেনি। ইবন কাসীরের যে সম্মিলিত অংশে এ আয়াত আছে, তাতে কিছু বর্ণনা আছে ঠিকই, কিন্তু সেগুলো ৩৪:৪৯ ও ৩৪:৫০ আয়াতের, এ আয়াতের নয়। তাই এখানে কোনোটিই নেওয়া হয়নি। আয়াতটি বলা হয়েছিল মক্কার অস্বীকারকারীদের, ইবন কাসীরের ভাষায় মুশরিকদের। তাদের যা বলা হয়েছিল, আয়াতটি তা-ই জানায়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না।"
+          },
+          {
+            "en": "As-Sa'di's obstacle is a statement about the Messenger ﷺ and the suspicion his own people could have held. Whether a teacher, an imam or a preacher today may take a salary is a separate question of law. None of the commentaries fetched here raises it at this verse, and this article does not settle it from these words. What the verse does give every reader is a question to turn inward rather than outward, towards their own motives.",
+            "bn": "সা'দী যে বাধার কথা বলেছেন, তা রাসূল ﷺ আর তাঁর নিজের কওমের মনে জাগতে পারা সন্দেহ নিয়ে। আজকের কোনো শিক্ষক, ইমাম বা বক্তা বেতন নিতে পারেন কি না, সেটা ফিকহের আলাদা প্রশ্ন। এখানে সংগ্রহ করা কোনো তাফসীর এ আয়াতে সে প্রশ্ন তোলেনি, আর এ প্রবন্ধও এ আয়াতের কথা দিয়ে তার মীমাংসা করছে না। তবে আয়াতটি প্রত্যেক পাঠকের হাতে একটা প্রশ্ন তুলে দেয়। সে প্রশ্ন অন্যের দিকে নয়, নিজের নিয়তের দিকে ঘোরানোর।"
+          },
+          {
+            "en": "When I speak for what is right, the verse asks what I stand to collect, in money, in thanks or in standing, and whether I would say it the same way with nothing to collect. When I hear what is right, it asks whether I have used a guess about the speaker's gain as a reason not to listen. Here the motive was laid bare before it could be doubted. And over both the speaker and the hearer stands the Witness, who knows what each is upon.",
+            "bn": "ভালো কথা বলার সময় আয়াতটি আমাকে জিজ্ঞেস করে: এতে আমি কী আদায় করতে চাই, টাকা, ধন্যবাদ, নাকি মর্যাদা? আদায়ের কিছু না থাকলেও কি একইভাবে বলতাম? আর ভালো কথা শোনার সময় জিজ্ঞেস করে: বক্তার লাভ নিয়ে আন্দাজকে কি আমি না শোনার অজুহাত বানিয়েছি? এখানে মতলবটা সন্দেহ জাগার আগেই খোলাখুলি জানিয়ে দেওয়া হয়েছিল। আর বক্তা ও শ্রোতা দুজনের উপরেই আছেন সেই সাক্ষী, যিনি জানেন কে কোন অবস্থায় আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "34:49": {
     "sections": [
       {
