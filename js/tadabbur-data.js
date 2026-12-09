@@ -49291,6 +49291,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh a truth by what it says, not by whether you like where it leads, and never discredit the messenger to escape the message.",
     "lessonBn": "সত্যকে মাপুন তার কথা দিয়ে, সেটা আপনাকে কোথায় নিয়ে যায় তা পছন্দ হলো কি না দিয়ে নয়। আর বার্তা এড়াতে বার্তাবাহককে কখনো ছোট করবেন না।"
+  },
+  "23:90": {
+    "reflectionEn": "Three times they were asked, and three times they gave the right answer: the earth, the heavens and the rule over every thing belong to Allah. Then, in five words, the verse says something startling about the people who answered so well. We brought them the truth, and they are liars. Their tongues had spoken truly about who owns the world, yet their worship told another story, and the lie lived in the gap between the two. They did not have to search for the truth; it was brought to them. Nothing stood in its place but inherited habit and claims without proof. I am left asking where my own confession and my own living quietly part ways.",
+    "reflectionBn": "তিনবার তাদের প্রশ্ন করা হয়েছে, তিনবারই তারা ঠিক উত্তর দিয়েছে: পৃথিবী, আকাশমণ্ডলী আর সবকিছুর কর্তৃত্ব আল্লাহর। তারপর মাত্র পাঁচ শব্দে আয়াতটি এমন লোকদের সম্পর্কে এক চমকে দেওয়া কথা বলে, যারা এত সুন্দর উত্তর দিয়েছিল। আমি তাদের কাছে সত্য নিয়ে এসেছি, আর তারা নিশ্চয়ই মিথ্যাবাদী। দুনিয়ার মালিক কে, সে প্রশ্নে তাদের মুখ সত্য বলেছিল। কিন্তু তাদের ইবাদত বলছিল উল্টো কথা। মিথ্যাটা বাস করছিল এই দুইয়ের মাঝখানের ফাঁকে। সত্য খুঁজে বের করার দায়ও তাদের ছিল না, সত্য নিজেই তাদের দুয়ারে পৌঁছেছিল। তার জায়গায় ছিল শুধু বাপ-দাদার অভ্যাস আর প্রমাণহীন দাবি। প্রশ্নটা তাই আমার দিকেই ফেরে: আমার মুখের স্বীকারোক্তি আর আমার জীবনযাপন চুপিচুপি কোথায় আলাদা হয়ে গেছে?",
+    "pointsEn": [
+      "Which of my beliefs or habits could I defend with nothing more than 'this is how it was always done'?",
+      "Where does what I say about Allah differ from where I actually turn when I am afraid or in need?",
+      "When a truth reaches me plainly, do I acknowledge it, or start looking for a reason it does not apply to me?",
+      "What have I put in the place of something I know is right, and is it anything better than a story I tell myself?",
+      "Through whom did the truth reach me, and have I thanked Allah that I did not have to find it alone?"
+    ],
+    "pointsBn": [
+      "আমার কোন বিশ্বাস বা অভ্যাসের পক্ষে 'সবসময় তো এভাবেই হয়ে আসছে' ছাড়া আর কোনো যুক্তি আমার কাছে নেই?",
+      "আল্লাহর ব্যাপারে আমি মুখে যা বলি, আর ভয় বা প্রয়োজনের মুহূর্তে আসলে যার দিকে ছুটে যাই, এ দুটো কোথায় মেলে না?",
+      "কোনো সত্য যখন স্পষ্ট হয়ে আমার কাছে আসে, আমি কি তা মেনে নিই, নাকি খুঁজতে থাকি কেন সেটা আমার বেলায় খাটে না?",
+      "যা ঠিক বলে জানি, তার জায়গায় আমি কী বসিয়ে রেখেছি? নিজেকে শোনানো একটা গল্পের চেয়ে ভালো কিছু কি সেটা?",
+      "সত্য আমার কাছে কার মাধ্যমে পৌঁছেছে? একা একা খুঁজে বের করতে হয়নি বলে আমি কি আল্লাহর শুকরিয়া আদায় করেছি?"
+    ],
+    "lessonEn": "The truth has already been brought to you; let what you worship and how you live agree with what you confess about Allah, not with inherited habit.",
+    "lessonBn": "সত্য আপনার কাছে আগেই পৌঁছে গেছে। আল্লাহর ব্যাপারে মুখে যা স্বীকার করেন, আপনার ইবাদত আর জীবনযাপন যেন তার সঙ্গেই মেলে, বাপ-দাদার অভ্যাসের সঙ্গে নয়।"
   }
 };
 

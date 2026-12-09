@@ -6611,6 +6611,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:90": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words After the Spell",
+          "bn": "জাদুর প্রশ্নের পর পাঁচ শব্দ"
+        },
+        "p": [
+          {
+            "en": "The passage before this verse is a chain of questions and confessions. Who owns the earth? Who is Lord of the seven heavens and the Throne? In whose hand is the dominion of every thing? Each is answered 'To Allah', and each answer is followed by a rebuke, the last of them asking how they are bewitched (23:84 to 23:89). Those verses have their own articles. Here the passage reaches its verdict, in five Arabic words: bal ataynahum bil-haqqi wa innahum la-kadhibun. Rather, We have brought them the truth, and indeed they are liars.",
+            "bn": "এ আয়াতের আগের অংশটি প্রশ্ন আর স্বীকারোক্তির এক ধারাবাহিক শিকল। পৃথিবীর মালিক কে? সাতটি আসমান ও আরশের রব কে? প্রতিটি জিনিসের কর্তৃত্ব কার হাতে? প্রতিবার উত্তর আসে, আল্লাহর। আর প্রতিটি উত্তরের পর আসে একটি তিরস্কার, যার শেষটি জানতে চায়: তাহলে কীভাবে তোমরা জাদুগ্রস্ত হচ্ছ? (২৩:৮৪ থেকে ২৩:৮৯)। সেই আয়াতগুলোর আলোচনা আলাদা প্রবন্ধে আছে। এখানে পুরো আলোচনা তার রায়ে পৌঁছায়, মাত্র পাঁচটি আরবি শব্দে: বাল আতাইনাহুম বিলহাক্কি ওয়া ইন্নাহুম লাকাযিবূন। বরং আমি তাদের কাছে সত্য নিয়ে এসেছি, আর নিশ্চয়ই তারা মিথ্যাবাদী।"
+          },
+          {
+            "en": "Something has changed in the voice. In each of the six verses before, the Prophet ﷺ is told qul, say, and the deniers' replies are foretold for him. This verse carries no 'say'. Allah speaks of them directly, in the plural of majesty, and they are now spoken about rather than spoken to. The sentence also falls into two halves: one about what Allah did, one about what they are. This article takes the halves in turn, sets the commentators' readings side by side, and then asks what the pairing of truth and lie leaves for a reader today.",
+            "bn": "কণ্ঠস্বরে একটা বদল এসেছে। আগের ছয়টি আয়াতের প্রতিটিতে নবী ﷺ-কে বলা হয়েছে কুল, বলুন। অস্বীকারকারীরা কী উত্তর দেবে, তাও তাঁকে আগেই জানিয়ে দেওয়া হয়েছে। এ আয়াতে 'বলুন' নেই। আল্লাহ এখানে সরাসরি তাদের কথা বলছেন, সম্মানসূচক বহুবচনে। তাদের আর সম্বোধন করা হচ্ছে না, তাদের সম্পর্কে বলা হচ্ছে। বাক্যটি দুই ভাগে বিভক্ত। এক ভাগে আল্লাহ কী করেছেন, অন্য ভাগে তারা কী। এ প্রবন্ধ ভাগ দুটো একে একে দেখবে, তাফসীরকারদের ব্যাখ্যা পাশাপাশি রাখবে, তারপর ভাববে সত্য আর মিথ্যার এই জোড়া আজকের পাঠকের জন্য কী রেখে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Bal Turns Aside",
+          "bn": "'বরং' যা সরিয়ে দেয়"
+        },
+        "p": [
+          {
+            "en": "The verse opens with bal, rather, a word that sets something aside before it states what holds. At-Tabari names what is set aside. His paraphrase begins: the matter is not as these polytheists claim, that the angels are the daughters of Allah, and that the gods and idols are gods besides Allah. Only after that denial does he give the clause, We brought them the truth. On his reading, bal answers a claim the verse does not voice in its own words, and the truth arrives as the replacement for that claim.",
+            "bn": "আয়াতটি শুরু হয় বাল দিয়ে, যার অর্থ বরং। শব্দটি আগে কিছু একটা সরিয়ে দেয়, তারপর বলে আসল কথা কী। কী সরানো হলো, তাবারী তা স্পষ্ট করে বলেন। তাঁর ব্যাখ্যার শুরু এরকম: ব্যাপারটা তেমন নয়, যেমন এই মুশরিকরা দাবি করে যে ফেরেশতারা আল্লাহর কন্যা, আর দেবদেবী ও মূর্তিগুলো আল্লাহ ছাড়া আরও উপাস্য। এই অস্বীকারের পরেই তিনি আনেন বাক্যাংশটি: আমি তাদের কাছে সত্য এনেছি। তাঁর পাঠে বাল এমন এক দাবির জবাব, যা আয়াত নিজের ভাষায় উচ্চারণ করেনি। আর সত্য আসে সেই দাবির বদলি হয়ে।"
+          },
+          {
+            "en": "The other Arabic commentaries fetched for this verse do not spell out what bal turns away from. Ibn Kathir introduces it simply with 'then the Exalted said', straight after his comment on how are you bewitched, and moves at once to what the truth is. Al-Muyassar and as-Sa'di restate the clause with the same word and go on: rather, We brought these deniers the truth. Al-Qurtubi and al-Baghawi do the same. Nothing in their wording contradicts at-Tabari; they let the word carry the passage from rebuke to verdict.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত বাকি আরবি তাফসীরগুলো বাল কী থেকে মুখ ফেরাচ্ছে, তা আলাদা করে বলে না। ইবন কাসীর 'তারপর মহান আল্লাহ বললেন' বলেই আয়াতটি আনেন, ঠিক জাদুগ্রস্ত হওয়ার প্রশ্নের আলোচনার পর। তারপর সরাসরি চলে যান সত্যটা কী, সেই কথায়। মুয়াসসার ও সাদী একই শব্দ রেখে বাক্যটি নতুন করে বলেন: বরং আমি এই অস্বীকারকারীদের কাছে সত্য এনেছি। কুরতুবী ও বাগাভীও তাই করেন। তাঁদের কথায় তাবারীর বিপরীত কিছু নেই। শব্দটিকে তাঁরা কাজ করতে দেন তিরস্কার থেকে রায়ে পৌঁছানোর সেতু হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Truth Was Brought",
+          "bn": "কোন সত্য তাদের কাছে এল"
+        },
+        "p": [
+          {
+            "en": "What is al-haqq here? Ibn Kathir answers with content: it is the declaration that there is no god but Allah, together with the proofs Allah set up for it, which he calls sound, clear and decisive. At-Tabari first glosses al-haqq as al-yaqin, the certain, and then identifies it: the religion with which Allah sent His Prophet ﷺ, which is Islam, and that nothing is to be worshipped besides Allah, because there is no god other than Him. For both, the truth brought is above all the oneness of the One who deserves worship.",
+            "bn": "এখানে আল-হাক্ক মানে কী? ইবন কাসীর উত্তর দেন বিষয়বস্তু দিয়ে: আল্লাহ ছাড়া কোনো ইলাহ নেই, এই ঘোষণা, আর তার পক্ষে আল্লাহ যে প্রমাণগুলো দাঁড় করিয়েছেন। প্রমাণগুলোকে তিনি বলেন সঠিক, স্পষ্ট ও চূড়ান্ত। তাবারী প্রথমে আল-হাক্কের অর্থ করেন আল-ইয়াকীন, অর্থাৎ নিশ্চিত সত্য। তারপর চিনিয়ে দেন সেটা কী: সেই দ্বীন, যা দিয়ে আল্লাহ তাঁর নবী ﷺ-কে পাঠিয়েছেন, আর তা হলো ইসলাম। সঙ্গে এ কথা যে আল্লাহ ছাড়া আর কিছুর ইবাদত হবে না, কারণ তিনি ছাড়া কোনো ইলাহ নেই। দুজনের কাছেই যে সত্য আনা হয়েছে, তার মূল কথা ইবাদতের একমাত্র হকদারের একত্ব।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi read the word from another side. For them bil-haqq means with what is true in speech: al-Qurtubi says bil-qawl as-sidq, with the true word, and al-Baghawi gives the single word bis-sidq. Al-Qurtubi then names what this true word stands against: not what the disbelievers say in affirming a partner and denying the resurrection. On this reading al-haqq is truthfulness itself, the plain opposite of a lie, and so the first half of the verse already points towards the word that closes the second.",
+            "bn": "কুরতুবী ও বাগাভী শব্দটি পড়েন অন্য দিক থেকে। তাঁদের কাছে বিলহাক্ক মানে কথার সত্যতা। কুরতুবী বলেন বিলকাওলিস সিদক, সত্য কথাসহ। বাগাভী এক শব্দে বলেন বিসসিদক, সত্যসহ। কুরতুবী আরও বলে দেন এই সত্য কথা কীসের বিপরীতে দাঁড়িয়ে: কাফিররা যা বলে, শরীক সাব্যস্ত করা আর পুনরুত্থান অস্বীকার করা, সেটা নয়। এই পাঠে আল-হাক্ক মানে খোদ সত্যবাদিতা, মিথ্যার সরাসরি উল্টো। ফলে আয়াতের প্রথম ভাগই ইঙ্গিত দিয়ে রাখে দ্বিতীয় ভাগ কোন শব্দে শেষ হবে।"
+          },
+          {
+            "en": "As-Sa'di widens the word. The truth brought to these deniers, he says, contains truthfulness in its reports and justice in its commands and prohibitions. It has two faces, then: whatever it reports is true, and whatever it commands or forbids is fair. Al-Muyassar ties the truth to its carrier: We brought these deniers the truth in what We sent Muhammad ﷺ with. The readings differ in emphasis rather than in substance, and a reader can hold them together: the creed, the religion, the true word, and a message both truthful and just.",
+            "bn": "সাদী শব্দটিকে আরও প্রশস্ত করেন। তাঁর ভাষায়, এই অস্বীকারকারীদের কাছে যে সত্য আনা হয়েছে, তাতে আছে খবরের সত্যতা আর আদেশ-নিষেধের ন্যায়। অর্থাৎ সত্যের দুটি দিক। সে যে সংবাদ দেয় তা সত্য, আর যা করতে বলে বা যা থেকে নিষেধ করে তা ন্যায্য। মুয়াসসার সত্যকে জুড়ে দেন তার বাহকের সঙ্গে: মুহাম্মাদ ﷺ-কে যা দিয়ে পাঠিয়েছি, তার মাধ্যমে আমি এই অস্বীকারকারীদের কাছে সত্য এনেছি। ব্যাখ্যাগুলোর পার্থক্য জোরের জায়গায়, মূল কথায় নয়। পাঠক এগুলো একসঙ্গে ধরে রাখতে পারেন: আকীদা, দ্বীন, সত্য কথা, আর এমন এক বার্তা যা একাধারে সত্য ও ন্যায়ভিত্তিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Delivered to Their Door",
+          "bn": "সত্য পৌঁছেছে তাদের দুয়ারে"
+        },
+        "p": [
+          {
+            "en": "The verb matters as much as the noun. Ataynahum means We brought to them, We came to them with; the truth is not pictured as something they had to dig out for themselves. The passage shows it reaching them more than once. Their own answers in the verses before show that its first premise was already on their tongues. Al-Muyassar names the main route: what Muhammad ﷺ was sent with. And Ibn Kathir joins the proofs to the declaration, so that the truth arrived carrying its evidence, not as a bare assertion.",
+            "bn": "বিশেষ্যটির মতো ক্রিয়াটিও গুরুত্বপূর্ণ। আতাইনাহুম মানে আমি তাদের কাছে নিয়ে এসেছি, তাদের কাছে নিয়ে হাজির হয়েছি। সত্যকে এখানে এমন কিছু হিসেবে দেখানো হয়নি, যা তাদের নিজেদের খুঁড়ে বের করতে হতো। আলোচনাটি দেখায়, সত্য তাদের কাছে একাধিক পথে পৌঁছেছে। আগের আয়াতগুলোতে তাদের নিজেদের উত্তরই বলে দেয়, এর প্রথম ভিত্তিটা আগে থেকেই তাদের মুখে ছিল। মুয়াসসার প্রধান পথটির নাম বলেন: মুহাম্মাদ ﷺ যা নিয়ে প্রেরিত হয়েছেন। আর ইবন কাসীর ঘোষণার সঙ্গে প্রমাণকে জুড়ে দেন। ফলে সত্য এসেছে নিজের দলিল সঙ্গে নিয়ে, খালি দাবি হয়ে নয়।"
+          },
+          {
+            "en": "As-Sa'di turns this into a question. Having said that the truth brought to them is truthful in its reports and just in its rulings, he asks: what is the matter with them that they do not acknowledge it, when it has the greater right to be followed? The question does not ask whether they had heard. It takes for granted that they had. What it leaves open is why a truth that has arrived, that is truthful and just, and that is owed acknowledgement, is still refused. The verse gives its answer in the second half.",
+            "bn": "সাদী এখান থেকে একটি প্রশ্ন তোলেন। যে সত্য তাদের কাছে এসেছে, তা খবরে সত্য আর বিধানে ন্যায্য, এ কথা বলার পর তিনি জিজ্ঞেস করেন: তাদের হলো কী, তারা কেন একে মেনে নেয় না, অথচ অনুসরণের অধিকার তো এরই বেশি? প্রশ্নটা জানতে চায় না তারা শুনেছিল কি না। শুনেছিল, এটা ধরে নিয়েই প্রশ্ন। খোলা থাকে শুধু এটুকু: যে সত্য এসে পৌঁছেছে, যা সত্য ও ন্যায্য, যার স্বীকৃতি তার প্রাপ্য, তবু কেন তা প্রত্যাখ্যাত? আয়াত এর উত্তর দেয় তার দ্বিতীয় ভাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Liars, but in Which Claim",
+          "bn": "মিথ্যাবাদী, কিন্তু কোন দাবিতে"
+        },
+        "p": [
+          {
+            "en": "Wa innahum la-kadhibun: and indeed they are liars. The clause is stressed twice, by inna at its head and by the la- fixed to its last word, and that last word is a noun of description, liars, rather than a verb, they lied. What the verse does not state is the lie itself. The commentators supply it, and here they genuinely part ways. Ibn Kathir says they are liars in their worship of others alongside Allah, for which they have no proof. Al-Baghawi says briefly: in the partner they claim.",
+            "bn": "ওয়া ইন্নাহুম লাকাযিবূন: আর নিশ্চয়ই তারা মিথ্যাবাদী। বাক্যাংশটিতে দুবার জোর দেওয়া হয়েছে, শুরুতে ইন্না দিয়ে আর শেষ শব্দের গায়ে লাগানো লা দিয়ে। শেষ শব্দটিও ক্রিয়া নয়, বিশেষণবাচক বিশেষ্য: 'তারা মিথ্যা বলেছে' নয়, 'তারা মিথ্যাবাদী'। মিথ্যাটা ঠিক কী, আয়াত তা বলেনি। তাফসীরকাররা তা পূরণ করেন, আর এখানে তাঁদের মত সত্যিই ভিন্ন। ইবন কাসীর বলেন, আল্লাহর সঙ্গে অন্যের ইবাদত করার ব্যাপারে তারা মিথ্যাবাদী, যার পক্ষে তাদের কোনো প্রমাণ নেই। বাগাভী সংক্ষেপে বলেন: তারা যে শরীকের দাবি করে, তাতে।"
+          },
+          {
+            "en": "At-Tabari, in line with his reading of bal, says they are liars in what they attribute to Allah and ascribe to Him of a child and a partner. Al-Qurtubi divides the verse between two claims. He sets the true word against their affirming a partner and denying the resurrection, and then gives the lie of the second half as their saying that the angels are the daughters of Allah. Al-Muyassar names two things together: they are liars in their shirk and in their denial of the Resurrection.",
+            "bn": "তাবারী বাল-এর যে পাঠ দিয়েছিলেন, তার সঙ্গে মিলিয়েই বলেন: আল্লাহর প্রতি তারা যে সন্তান ও শরীক আরোপ করে, সে ব্যাপারে তারা মিথ্যাবাদী। কুরতুবী আয়াতটিকে দুই দাবির মধ্যে ভাগ করেন। সত্য কথাকে তিনি দাঁড় করান শরীক সাব্যস্ত করা আর পুনরুত্থান অস্বীকারের বিপরীতে। তারপর দ্বিতীয় ভাগের মিথ্যা হিসেবে উল্লেখ করেন তাদের এই কথা যে ফেরেশতারা আল্লাহর কন্যা। মুয়াসসার দুটো বিষয় একসঙ্গে বলেন: তাদের শিরকে আর পুনরুত্থান অস্বীকারে তারা মিথ্যাবাদী।"
+          },
+          {
+            "en": "So the lie is placed in worship without proof, in a claimed partner, in a claimed child and partner, in the claim that the angels are daughters, or in shirk joined to the denial of the Return. The commentators name these sides, and this article does not choose between them. The surrounding verses give room to more than one: 23:91 goes straight on to deny a child and a partner, and the denial of being raised was voiced earlier in the surah, at 23:82.",
+            "bn": "তাহলে মিথ্যার জায়গা কোথায়? প্রমাণহীন ইবাদতে, দাবি করা শরীকে, দাবি করা সন্তান ও শরীকে, ফেরেশতাদের কন্যা বলার দাবিতে, নাকি পুনরুত্থান অস্বীকারের সঙ্গে জোড়া শিরকে? তাফসীরকাররা এই দিকগুলো আলাদা করে বলেছেন, আর এ প্রবন্ধ এর কোনোটিকে বেছে নিচ্ছে না। আশপাশের আয়াতগুলোতেও একটিমাত্র পাঠ নয়, একাধিক পাঠের জায়গা আছে। ২৩:৯১ আয়াত সঙ্গে সঙ্গেই সন্তান ও শরীক অস্বীকার করে। আর পুনরুত্থান অস্বীকারের কথা সূরার আগের দিকে, ২৩:৮২ আয়াতে, উঠে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "True Answers, False Worship",
+          "bn": "সত্য উত্তর, মিথ্যা ইবাদত"
+        },
+        "p": [
+          {
+            "en": "There is a puzzle here. The same people whose replies were foretold three times, To Allah, are now called liars, and those replies were true. Ibn Kathir, in his comment on the group 23:84 to 23:90 in the abridged English edition, resolves it by separating two things. They acknowledged Allah's lordship, that He alone creates, owns and controls. Yet they ascribed partners to Him in divinity and worshipped others besides Him, though they knew those others could create nothing, owned nothing and controlled nothing.",
+            "bn": "এখানে একটা ধাঁধা আছে। যাদের উত্তর তিনবার আগেই জানিয়ে দেওয়া হয়েছিল, আল্লাহর, তাদেরকেই এখন মিথ্যাবাদী বলা হচ্ছে। অথচ সেই উত্তরগুলো ছিল সত্য। ২৩:৮৪ থেকে ২৩:৯০ আয়াতগুচ্ছের ওপর ইবন কাসীরের আলোচনায়, সংক্ষিপ্ত ইংরেজি সংস্করণে, ধাঁধাটির সমাধান আসে দুটি বিষয় আলাদা করে। তারা আল্লাহর রুবূবিয়্যাত মানত: তিনিই একা সৃষ্টি করেন, তিনিই মালিক, তিনিই পরিচালক। তবু উলূহিয়্যাতে তাঁর শরীক বানাত, তাঁকে ছাড়া অন্যদের ইবাদত করত। অথচ তারা জানত, ওরা কিছুই সৃষ্টি করতে পারে না, কিছুর মালিক নয়, কোনো কিছুর ওপর ওদের হাত নেই।"
+          },
+          {
+            "en": "Then what did they hope for from those others? Ibn Kathir quotes their own explanation from 39:3: we worship them only so that they may bring us near to Allah. On his reading the lie is not in the answer about ownership. It lies in the worship built beside that answer. He frames the passage's whole argument this way: knowing that Allah alone creates and controls should lead a person to see that none is to be worshipped but Him. To grant the first and withhold the second is, for Ibn Kathir, the contradiction the verse exposes.",
+            "bn": "তাহলে ওদের কাছে তারা কী আশা করত? ইবন কাসীর ৩৯:৩ আয়াত থেকে তাদের নিজেদের ব্যাখ্যাই তুলে আনেন: আমরা তো ওদের ইবাদত করি শুধু এজন্য যে ওরা আমাদের আল্লাহর নিকটবর্তী করে দেবে। তাঁর পাঠে মিথ্যাটা মালিকানার প্রশ্নের উত্তরে নয়। মিথ্যা হলো সেই উত্তরের পাশে গড়ে তোলা ইবাদতে। পুরো আলোচনাটাকেই তিনি এভাবে সাজান: আল্লাহই একা সৃষ্টি করেন ও পরিচালনা করেন, এ কথা জানা মানুষকে এ উপলব্ধিতে পৌঁছে দেওয়ার কথা যে ইবাদত শুধু তাঁরই। প্রথমটা মেনে দ্বিতীয়টা না মানা, ইবন কাসীরের মতে এই স্ববিরোধই আয়াতটি উন্মোচন করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing in Their Hands",
+          "bn": "তাদের হাতে কিছুই নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir adds that they have no proof for their worship, and points to the end of this same surah, 23:117: whoever calls on another god alongside Allah, for which he has no proof, his reckoning is with his Lord alone. The polytheists, he says, do not act from a proof that led them to their falsehood and straying. They act in following their fathers and forebears, who were confused and ignorant, as such people say in 43:23 that they found their fathers on a way and are following in their footsteps.",
+            "bn": "ইবন কাসীর আরও বলেন, তাদের এই ইবাদতের পক্ষে কোনো প্রমাণ নেই। তিনি দেখিয়ে দেন এই সূরারই শেষ দিকের ২৩:১১৭ আয়াত: যে আল্লাহর সঙ্গে অন্য কোনো ইলাহকে ডাকে, যার পক্ষে তার কোনো প্রমাণ নেই, তার হিসাব তার রবের কাছেই। তাঁর ভাষায়, মুশরিকরা এমন কোনো প্রমাণের ভিত্তিতে চলে না, যা তাদের এই মিথ্যা আর গোমরাহির দিকে নিয়ে গেছে। তারা চলে বাপ-দাদা আর পূর্বপুরুষদের অনুসরণে, যারা ছিল দিশাহারা ও অজ্ঞ। ৪৩:২৩ আয়াতে এমন লোকেরাই বলে, আমরা আমাদের বাপ-দাদাকে একটা পথে পেয়েছি, আর আমরা তাদের পদচিহ্নই অনুসরণ করছি।"
+          },
+          {
+            "en": "As-Sa'di closes the same gap from the other side. They have nothing with them to put in place of the truth, he says, except lying and wrongdoing, and for this reason Allah said: and they are liars. His two descriptions sit side by side. The truth was truthful in its reports and just in its commands; what stood in its place was a lie and a wrong. As-Sa'di does not spell out the symmetry, but his own words lay the two pairs next to each other, and the verse's single word, liars, names the first of them.",
+            "bn": "সাদী একই ফাঁক দেখান অন্য দিক থেকে। তিনি বলেন, সত্যের বদলে বসানোর মতো মিথ্যা আর জুলুম ছাড়া তাদের কাছে আর কিছুই নেই। এজন্যই আল্লাহ বলেছেন: আর নিশ্চয়ই তারা মিথ্যাবাদী। তাঁর দুটি বর্ণনা পাশাপাশি রাখলে একটা মিল চোখে পড়ে। সত্য ছিল খবরে সত্যবাদী, আদেশে ন্যায্য। তার জায়গা নিয়েছিল মিথ্যা আর জুলুম। সাদী নিজে এই মিলটা খুলে বলেননি, কিন্তু তাঁর শব্দগুলোই জোড়া দুটোকে পাশাপাশি দাঁড় করায়। আর আয়াতের একটিমাত্র শব্দ, মিথ্যাবাদী, প্রথম জোড়াটির নাম ধরে ডাকে।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none reports an occasion of revelation; it is read through its place in the passage. That place is short. The next two verses, 23:91 and 23:92, deny a child and a partner and exalt Allah above what they associate with Him. Then 23:93 turns from the deniers to the Prophet's ﷺ own prayer, which belongs to its own reflection.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, কোনো শানে নুযূলও বর্ণনা করেনি। আয়াতটি বোঝা হয় আলোচনায় তার অবস্থান থেকে। অবস্থানটিও ছোট। পরের দুই আয়াত, ২৩:৯১ ও ২৩:৯২, সন্তান ও শরীক অস্বীকার করে, আর তারা যা শরীক করে তার ঊর্ধ্বে আল্লাহর মহিমা ঘোষণা করে। তারপর ২৩:৯৩ আয়াত অস্বীকারকারীদের থেকে মুখ ফিরিয়ে আসে নবী ﷺ-এর নিজের দোয়ায়, যার আলোচনা তার নিজের জায়গায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Tongue and the Life",
+          "bn": "মুখের কথা ও জীবনের কথা"
+        },
+        "p": [
+          {
+            "en": "The verdict has an address. At-Tabari speaks of these polytheists, al-Muyassar and as-Sa'di of these deniers: the idolaters of Makkah whom the passage questions. The verse describes what the text describes, a people who heard the truth, confessed its premise and kept their idols. It names no one living, and it licenses no one to call any present person or community liars on its strength. Its verdict stays where the verse placed it.",
+            "bn": "রায়টির একটা ঠিকানা আছে। তাবারী বলেন এই মুশরিকরা, মুয়াসসার ও সাদী বলেন এই অস্বীকারকারীরা। অর্থাৎ মক্কার সেই মূর্তিপূজারীরা, যাদের এই আলোচনায় প্রশ্ন করা হয়েছে। আয়াত শুধু তা-ই বর্ণনা করে, যা পাঠে আছে: এমন এক সম্প্রদায়, যারা সত্য শুনেছে, তার মূল ভিত্তি মুখে স্বীকার করেছে, তবু মূর্তি ছাড়েনি। আয়াতটি কোনো জীবিত মানুষের নাম নেয় না। এর জোরে বর্তমানের কোনো ব্যক্তি বা সম্প্রদায়কে মিথ্যাবাদী বলার অনুমতিও কাউকে দেয় না। আয়াত রায়টি যেখানে রেখেছে, সেখানেই তা থাকে।"
+          },
+          {
+            "en": "What the verse does leave a reader is a question about the self. The deniers' fault was not ignorance, for their answers were right. It lay in the distance between a true confession and the life arranged around it, and in a habit inherited and held without proof. A believer who says there is no god but Allah can still ask where fear, hope and reliance actually go on an ordinary day, and whether some practice is kept only because it was found already in place.",
+            "bn": "তবে পাঠকের জন্য আয়াতটি নিজের দিকে তাকানোর একটা প্রশ্ন রেখে যায়। অস্বীকারকারীদের দোষ অজ্ঞতা ছিল না, তাদের উত্তর তো সঠিকই ছিল। দোষ ছিল সত্য স্বীকারোক্তি আর তার চারপাশে সাজানো জীবনের মধ্যকার দূরত্বে। আর প্রমাণ ছাড়া আঁকড়ে রাখা উত্তরাধিকারের অভ্যাসে। যে মুমিন বলে আল্লাহ ছাড়া কোনো ইলাহ নেই, সেও নিজেকে জিজ্ঞেস করতে পারে: সাধারণ একটা দিনে আমার ভয়, আশা আর ভরসা আসলে কোথায় যায়? কোনো আমল কি শুধু এজন্যই ধরে রেখেছি যে আগে থেকেই চলে আসছিল বলে পেয়েছি?"
+          },
+          {
+            "en": "As-Sa'di's question can be turned inward too: what is the matter with me, that I hold back from a truth I know has the greater right to be followed? For the deniers, the verse's answer was a hard word. For a reader who can still respond, the same five words become an invitation. The truth has already been brought, with its proofs, through the Messenger ﷺ. What remains is to let the life agree with the tongue.",
+            "bn": "সাদীর প্রশ্নটা নিজের দিকেও ঘোরানো যায়: আমার হলো কী, যে সত্যের অনুসরণের অধিকার বেশি বলে জানি, তা থেকেও আমি পিছিয়ে থাকি? অস্বীকারকারীদের জন্য আয়াতের উত্তর ছিল একটা কঠিন শব্দ। কিন্তু যে পাঠক এখনো সাড়া দিতে পারেন, তাঁর জন্য একই পাঁচ শব্দ হয়ে ওঠে একটা আমন্ত্রণ। সত্য আগেই এসে গেছে, প্রমাণসহ, রাসূল ﷺ-এর মাধ্যমে। বাকি শুধু এটুকু: জীবনকে মুখের কথার সঙ্গে মিলিয়ে নেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "23:91": {
     "sections": [
       {
