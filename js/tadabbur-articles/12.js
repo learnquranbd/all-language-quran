@@ -6471,6 +6471,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:84": {
+    "sections": [
+      {
+        "h": {
+          "en": "He Turned His Face Away",
+          "bn": "তিনি মুখ ফিরিয়ে নিলেন"
+        },
+        "p": [
+          {
+            "en": "Wa-tawalla 'anhum: and he turned away from them. The sons have come back from Egypt with the report of 12:81 and 12:82, that Binyamin is held for theft and the eldest has stayed behind, and in 12:83 Ya'qub (AS) has answered them with patience. Now he turns aside. At-Tabari, Ibn Kathir and al-Qurtubi all gloss tawalla with a'rada, he turned from them, and the Muyassar adds the state behind the movement: his chest had grown tight at what they said.",
+            "bn": "ওয়া তাওয়াল্লা আনহুম: আর তিনি তাদের থেকে মুখ ফিরিয়ে নিলেন। ছেলেরা মিসর থেকে ফিরে ১২:৮১ ও ১২:৮২ আয়াতের খবর শুনিয়েছে: চুরির দায়ে বিনইয়ামীন আটক, বড় ভাই সেখানেই রয়ে গেছে। ১২:৮৩ আয়াতে ইয়াকুব (আঃ) সবরের কথা বলে তাদের জবাব দিয়েছেন। এবার তিনি সরে যান। তাবারী, ইবন কাসীর ও কুরতুবী তিনজনই তাওয়াল্লার অর্থ করেন আ'রাদা, অর্থাৎ তাদের দিক থেকে মুখ ঘুরিয়ে নিলেন। মুয়াসসার এর পেছনের অবস্থাটাও বলে দেয়: তাদের কথায় তাঁর বুক সংকুচিত হয়ে গিয়েছিল।"
+          },
+          {
+            "en": "Why the turning? Ibn Ishaq, in at-Tabari, says his grief came to its full measure and he reached the limit of what he could bear when Yusuf's brother followed Yusuf into loss, and that this stirred up his grief over Yusuf. Al-Baghawi and al-Qurtubi draw the same picture in almost the same words. Ma'arif al-Qur'an reads the turning as closing the subject with his sons and turning to his Lord with his complaint, which 12:86 will put into words.",
+            "bn": "কেন এই মুখ ফেরানো? তাবারীর বর্ণনায় ইবন ইসহাক বলেন, ইউসুফের ভাইও যখন ইউসুফের মতো হারিয়ে গেল, তখন তাঁর শোক পূর্ণ মাত্রায় পৌঁছল, সহ্যের শেষ সীমায় এসে দাঁড়ালেন। আর এ ঘটনা ইউসুফের জন্য তাঁর পুরোনো শোক উসকে দিল। বাগাভী ও কুরতুবী প্রায় একই শব্দে একই ছবি আঁকেন। মাআরিফুল কুরআনের পাঠে এ মুখ ফেরানো মানে ছেলেদের সঙ্গে এ প্রসঙ্গে কথা বন্ধ করে নিজের রবের দিকে ফেরা, তাঁর কাছেই নালিশ জানানো। সে নালিশের ভাষা আসবে ১২:৮৬ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Old Name on His Lips",
+          "bn": "মুখে পুরোনো সেই নাম"
+        },
+        "p": [
+          {
+            "en": "The son he has just lost is Binyamin, yet the name he speaks is Yusuf's. Al-Qurtubi, from Ibn Abbas, notes exactly this: he said O my sorrow for Yusuf, and forgot his son Binyamin and did not mention him. Ibn Kathir's Arabic explains the cry as remembering the old, first grief over Yusuf: the grief over the two sons renewed for him the buried grief. The fresh loss did not take the place of the old. It opened it again.",
+            "bn": "সদ্য হারিয়েছেন বিনইয়ামীনকে, অথচ মুখে এল ইউসুফের নাম। কুরতুবী ইবন আব্বাস (রাঃ) থেকে ঠিক এ কথাটাই আনেন: তিনি বললেন, হায় ইউসুফের জন্য আমার আফসোস, আর ছেলে বিনইয়ামীনের কথা ভুলে গেলেন, তার নামও নিলেন না। ইবন কাসীরের আরবি তাফসীর এ আর্তনাদের ব্যাখ্যা দেয় ইউসুফের সেই পুরোনো, প্রথম শোক মনে পড়ে যাওয়া দিয়ে। দুই ছেলের শোক তাঁর বুকের চাপা পড়া শোককে নতুন করে জাগিয়ে দিল। নতুন ক্ষতি পুরোনোটার জায়গা নেয়নি, বরং সেটাকেই আবার খুলে দিয়েছে।"
+          },
+          {
+            "en": "As-Sa'di describes it most gently. In his reading, what had lain hidden came into the open: the old worry and the longing that had never left him. This new affliction, light beside the first, reminded him of the first. Anyone who has mourned knows the pattern, a smaller loss that unlocks a larger one. The verse does not treat the old grief's return as a lapse. It sets it down as part of a father's love, in the words of a prophet.",
+            "bn": "সা'দী কথাটা বলেন সবচেয়ে কোমলভাবে। তাঁর পাঠে, এতদিন যা লুকিয়ে ছিল তা বেরিয়ে এল: পুরোনো দুশ্চিন্তা আর এমন এক টান, যা কখনো তাঁকে ছেড়ে যায়নি। প্রথম বিপদের তুলনায় এই নতুন বিপদ হালকা, তবু তা প্রথমটাকেই মনে করিয়ে দিল। যিনি কখনো শোক করেছেন, তিনি জানেন ব্যাপারটা কেমন। ছোট একটা ক্ষতি বড় একটা ক্ষতির দরজা খুলে দেয়। পুরোনো শোকের এই ফিরে আসাকে আয়াত কোনো বিচ্যুতি হিসেবে দেখায় না। বরং এক নবীর মুখের কথায় একে লিখে রাখে বাবার ভালোবাসার অংশ হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asaf in the Early Glosses",
+          "bn": "পূর্বসূরিদের চোখে আসাফ"
+        },
+        "p": [
+          {
+            "en": "What does ya asafa mean? Most of the early glosses in at-Tabari say ya huzna, O grief: Ibn Abbas, Qatada through three chains, ad-Dahhak through three, and Mujahid in one report. Other routes from Mujahid give ya jaza'ah instead, O my anguish, and one of them joins the two: ya jaza'ah huznan, O my anguish in grief. Al-Qurtubi divides the sides the same way, naming Qatada and al-Hasan for grief, and Mujahid and ad-Dahhak for anguish.",
+            "bn": "ইয়া আসাফা কথাটার মানে কী? তাবারীর আনা প্রাচীন ব্যাখ্যাগুলোর বেশিরভাগ বলে, ইয়া হুযনা, হায় শোক! ইবন আব্বাস (রাঃ), তিনটি সনদে কাতাদা, তিনটি সনদে দাহহাক, আর মুজাহিদের একটি বর্ণনা এ কথাই বলে। মুজাহিদের অন্য সূত্রগুলোতে আছে ইয়া জাযাআহ, হায় আমার অস্থিরতা! তার একটিতে দুটো একসঙ্গে: ইয়া জাযাআহ হুযনান, শোকে হায় আমার অস্থিরতা! কুরতুবীও দুই দিক এভাবেই ভাগ করেন। শোকের অর্থে তিনি নাম নেন কাতাদা ও হাসানের, অস্থিরতার অর্থে মুজাহিদ ও দাহহাকের।"
+          },
+          {
+            "en": "At-Tabari's own gloss is ya hazana 'alayh, O grief for him, and he adds, with the words it is said, that asaf is the most intense grief and remorse. Al-Baghawi states it flatly: al-asaf is the severest grief. Al-Qurtubi narrows it to the intensity of grief over what has slipped away. The Muyassar renders the cry ya hasrata, O my regret. So the word is no ordinary sadness. Grief, anguish or regret, each gloss names sorrow at its height, and the article keeps them side by side.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা: ইয়া হাযানা আলাইহি, হায় তার জন্য শোক! সঙ্গে 'বলা হয়' কথাটি জুড়ে তিনি আনেন যে আসাফ হলো সবচেয়ে তীব্র শোক ও অনুতাপ। বাগাভী সোজাসুজি বলেন: আসাফ মানে কঠিনতম শোক। কুরতুবী অর্থটা আরও নির্দিষ্ট করেন: যা হাতছাড়া হয়ে গেছে, তার জন্য শোকের তীব্রতা। মুয়াসসার আর্তনাদটিকে বলে ইয়া হাসরাতা, হায় আমার আক্ষেপ! বোঝা গেল, শব্দটি সাধারণ মন খারাপ নয়। শোক, অস্থিরতা বা আক্ষেপ, যে অর্থই ধরা হোক, প্রতিটি ব্যাখ্যা দুঃখের চূড়ান্ত অবস্থাকেই বোঝায়। এ লেখায় সবগুলোই পাশাপাশি রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Come, Grief, This Is Your Hour",
+          "bn": "এসো শোক, এ তোমার সময়"
+        },
+        "p": [
+          {
+            "en": "There is grammar inside the cry as well. Ya asafa is a call, and a call is made to someone who can come. Al-Qurtubi explains it this way: the address means, come, O grief, for this is one of your times. Sorrow is spoken to as if it could hear, summoned because the hour belongs to it. He quotes a line of the poet Kuthayyir that opens with the same cry, fa-ya asafa, setting the verse's cry beside a poet's.",
+            "bn": "আর্তনাদটির ভেতরে ব্যাকরণও আছে। ইয়া আসাফা একটি ডাক, আর ডাক দেওয়া হয় এমন কাউকে, যে আসতে পারে। কুরতুবী ব্যাখ্যা করেন এভাবে: সম্বোধনের মানে হলো, এসো হে শোক, এ তো তোমারই সময়। শোককে এমনভাবে ডাকা হচ্ছে, যেন সে শুনতে পায়। ডাকা হচ্ছে, কারণ এই মুহূর্তটা তারই। কুরতুবী কবি কুসাইয়িরের একটি পঙক্তি উদ্ধৃত করেন, যার শুরুও একই ডাকে, ফা ইয়া আসাফা। আয়াতের ডাকের পাশে তিনি কবির ডাকটি রেখে দেখান।"
+          },
+          {
+            "en": "Az-Zajjaj, as al-Qurtubi relays him, explains the form. The word was originally ya asafi, O my grief, with the ya' of possession; that ya' was exchanged for an alif because of the lightness of the fatha. So the cry keeps the sense of my grief, though it ends on an open vowel: a call, and a sorrow that is his own. The grammarian's note changes nothing in the meaning. It shows how much one short word was made to carry when the old loss returned.",
+            "bn": "কুরতুবীর বর্ণনায় যাজ্জাজ শব্দটির গঠন ব্যাখ্যা করেন। মূলে এটি ছিল ইয়া আসাফী, হায় আমার শোক! শেষে ছিল 'আমার' বোঝানো ইয়া হরফ। যবর উচ্চারণে হালকা, তাই সেই ইয়া বদলে আলিফ করা হয়েছে। ফলে আওয়াজ খোলা স্বরে শেষ হলেও অর্থে 'আমার শোক' কথাটা রয়ে গেছে। এ যেমন ডাক, তেমনি একান্ত নিজের দুঃখ। ব্যাকরণবিদের এই টীকা অর্থে কিছু বদলায় না। তবে বোঝা যায়, পুরোনো ক্ষতি যখন ফিরে এল, তখন ছোট্ট একটি শব্দকে কতটা ভার বইতে হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eyes Gone White With Weeping",
+          "bn": "কেঁদে কেঁদে সাদা চোখ"
+        },
+        "p": [
+          {
+            "en": "Wa-byaddat 'aynahu mina l-huzn: and his eyes turned white from grief. The Muyassar explains the whiteness as the blackness of the eyes departing through the severity of grief. Al-Baghawi says plainly that his sight went blind, and quotes Muqatil: he did not see with them for six years. Al-Qurtubi gives the same report from Muqatil, that he did not see for six years and was blind, and Ma'arif al-Qur'an cites Muqatil for six years in which his eyesight had nearly gone.",
+            "bn": "ওয়াবইয়াদ্দাত আইনাহু মিনাল হুযন: আর শোকে তাঁর দুই চোখ সাদা হয়ে গেল। মুয়াসসার বলে, তীব্র শোকে চোখের কালো অংশ চলে গিয়ে সাদা হয়ে গিয়েছিল। বাগাভী সোজাসুজি বলেন, তাঁর দৃষ্টি অন্ধ হয়ে গিয়েছিল, আর মুকাতিলের কথা আনেন: ছয়টি বছর তিনি সে দুই চোখে দেখেননি। কুরতুবীও মুকাতিল থেকে একই বর্ণনা দেন যে ছয় বছর তিনি দেখেননি, অন্ধ ছিলেন। মাআরিফুল কুরআনও মুকাতিলের নাম নিয়ে বলে, ছয় বছর এমন অবস্থা ছিল যে তাঁর দৃষ্টি প্রায় চলে গিয়েছিল।"
+          },
+          {
+            "en": "Not every commentator made it total blindness. Al-Qurtubi adds, under it is said, that an eye may whiten while some sight remains, and closes with: Allah knows best the state of Ya'qub. Ma'arif al-Qur'an keeps both in one sentence: he lost his eyesight, or it became very weak. On the cause, al-Qurtubi is exact. The eyes whitened from weeping, but the cause of the weeping was grief, which is why the verse says from grief. As-Sa'di likewise speaks of the grief in his heart that brought on much weeping.",
+            "bn": "সব তাফসীরকার অবশ্য একে পুরো অন্ধত্ব ধরেননি। কুরতুবী 'বলা হয়' দিয়ে আরেকটি মত আনেন: চোখ সাদা হয়ে গেলেও কিছুটা দৃষ্টি থেকে যেতে পারে। শেষে বলেন, ইয়াকুবের প্রকৃত অবস্থা আল্লাহই ভালো জানেন। মাআরিফুল কুরআন দুটো সম্ভাবনাই একটি বাক্যে রাখে: তাঁর দৃষ্টি চলে গিয়েছিল, কিংবা খুব দুর্বল হয়ে পড়েছিল। কারণ নিয়ে কুরতুবী সূক্ষ্ম কথা বলেন। চোখ সাদা হয়েছিল কান্নায়, কিন্তু কান্নার কারণ ছিল শোক, তাই আয়াত বলছে, শোকে। সা'দীও বলেন হৃদয়ের সেই শোকের কথা, যা তাঁকে অনেক কাঁদিয়েছিল।"
+          },
+          {
+            "en": "How long did it last? Al-Baghawi reports al-Hasan saying that eighty years passed between Yusuf leaving his father's care and the day they met, and that Ya'qub's eyes never dried in that time; the article on 12:86 and 12:87 gives al-Hasan's fuller words. Ma'arif al-Qur'an says some narrations make the separation forty years and others eighty. The texts fix no single figure, and none is fixed here. The surah returns to these eyes in 12:96, when his sight comes back to him.",
+            "bn": "এ অবস্থা কতদিন ছিল? বাগাভী হাসানের কথা আনেন: বাবার কোল থেকে ইউসুফের চলে যাওয়া আর আবার দেখা হওয়ার দিনের মাঝে আশি বছর কেটেছিল, আর এই পুরো সময় ইয়াকুবের চোখ শুকায়নি। হাসানের আরও বিস্তারিত কথা আছে ১২:৮৬ ও ১২:৮৭ আয়াতের প্রবন্ধে। মাআরিফুল কুরআন বলে, কোনো বর্ণনায় বিচ্ছেদ চল্লিশ বছরের, কোনোটায় আশি বছরের। বর্ণনাগুলো কোনো একটি সংখ্যায় স্থির হয়নি, এখানেও কোনোটি স্থির করা হলো না। সূরাটি এই চোখের কাছে আবার ফিরে আসে ১২:৯৬ আয়াতে, যখন তাঁর দৃষ্টি ফিরে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kazim: Filled, Then Sealed",
+          "bn": "কাযীম: ভরা, তবু বন্ধ"
+        },
+        "p": [
+          {
+            "en": "Then the closing words: fa-huwa kazim. At-Tabari explains them as makzum, held in over grief: filled with it, holding on to it, not disclosing it. The passive sense, he notes, was cast into the pattern fa'il, and he points to wal-kazimina l-ghayz in 3:134, those who restrain anger. Al-Baghawi gives the same: makzum, filled with grief, holding on to it, not spreading it. The Muyassar says his heart was full of grief but he kept it deeply hidden, and as-Sa'di: his heart was filled with intense grief.",
+            "bn": "এরপর শেষ কথা: ফাহুয়া কাযীম। তাবারী এর অর্থ করেন মাকযূম, শোক যার ভেতরে চেপে রাখা: শোকে ভরা, তা আঁকড়ে আছেন, প্রকাশ করছেন না। তিনি বলেন, কর্মবাচ্যের অর্থটি ফাঈল রূপে ঢালা হয়েছে, আর উদাহরণ দেন ৩:১৩৪ আয়াতের ওয়াল কাযিমীনাল গাইয দিয়ে, অর্থাৎ যারা রাগ সংবরণ করে। বাগাভীও একই কথা বলেন: মাকযূম, শোকে ভরা, তা ধরে রেখেছেন, ছড়িয়ে দিচ্ছেন না। মুয়াসসার বলে, তাঁর হৃদয় শোকে ভরা ছিল, কিন্তু তিনি তা গভীরভাবে গোপন রাখতেন। সা'দীর কথায়, তীব্র শোকে তাঁর হৃদয় ভরে গিয়েছিল।"
+          },
+          {
+            "en": "Al-Qurtubi follows the same line and widens it. The makzum is the one whose path for his grief has been blocked; the word comes from kazm al-ghayz, which is hiding anger. He sets beside it 68:48, idh nada wa huwa makzum, when he called out filled with distress. He also allows the passive to carry the active sense, one who keeps his grief wrapped within him. And he relays an-Nahhas: either form of the word is said of a grieving man who does not complain of his grief.",
+            "bn": "কুরতুবী একই পথে চলেন, তবে আলোচনা আরও ছড়িয়ে দেন। মাকযূম সেই মানুষ, যার শোক বেরোনোর পথ বন্ধ করে দেওয়া হয়েছে। শব্দটি এসেছে কাযমুল গাইয থেকে, যার মানে রাগ গোপন রাখা। পাশে তিনি রাখেন ৬৮:৪৮ আয়াত, ইয নাদা ওয়া হুয়া মাকযূম, যখন তিনি ডেকেছিলেন কষ্টে ভরা অবস্থায়। তিনি এটাও সম্ভব মনে করেন যে কর্মবাচ্য শব্দটি কর্তার অর্থ বহন করছে: যিনি নিজের শোককে ভেতরে জড়িয়ে রেখেছেন। নাহহাসের কথাও তিনি আনেন: শব্দের দুই রূপই এমন শোকাতুর মানুষের জন্য বলা হয়, যে নিজের শোকের নালিশ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Silent, Choked or Grieved?",
+          "bn": "নীরব, রুদ্ধ, নাকি শোকাতুর?"
+        },
+        "p": [
+          {
+            "en": "The early glosses pull the word in several directions. Qatada, in at-Tabari, says his grief went back and forth inside him and he spoke no evil; in another chain, held in over grief, he said nothing amiss; in a third, he said nothing but good. Ibn Kathir gives it from Qatada and others: silent, not complaining of his state to any created being. Ibn Zayd hears silence of a harder kind: the kazim is the man who does not speak, and grief reached him until he would not speak to them.",
+            "bn": "প্রাচীন ব্যাখ্যাগুলো শব্দটিকে কয়েক দিকে টানে। তাবারীর বর্ণনায় কাতাদা বলেন, শোক তাঁর ভেতরেই ঘুরপাক খেত, তিনি কোনো মন্দ কথা বলেননি। আরেক সনদে: শোক চেপে রেখেছিলেন, অসংগত কিছু বলেননি। তৃতীয় সনদে: ভালো ছাড়া কিছুই বলেননি। ইবন কাসীর কাতাদা ও অন্যদের থেকে আনেন: নীরব, নিজের অবস্থার নালিশ কোনো সৃষ্টির কাছে করেননি। ইবন যায়দ এখানে আরও কঠিন এক নীরবতা দেখেন। তাঁর মতে কাযীম সে, যে কথা বলে না। শোক তাঁকে এমন জায়গায় নিয়ে গিয়েছিল যে তিনি ছেলেদের সঙ্গে কথাই বলতেন না।"
+          },
+          {
+            "en": "Others name the feeling rather than the silence. Ad-Dahhak, in three chains in at-Tabari, says kamid, and Ibn Kathir has him say kamid and grieving; al-Qurtubi quotes al-Jawhari that kamad is concealed grief. 'Ata' al-Khurasani says makrub, weighed down with distress. Al-Qurtubi relays from Ibn Abbas, by different routes, maghmum, makrub and kamid, the last explained as knowing Yusuf was alive but not where he was. Mujahid says held in over grief, and in one route makmud. As-Suddi says only min al-ghayz, using the word of 3:134.",
+            "bn": "অন্যরা নীরবতার বদলে অনুভূতিটার নাম দেন। তাবারীতে তিনটি সনদে দাহহাক বলেন, কামীদ। ইবন কাসীরের বর্ণনায় তাঁর কথা: কামীদ, শোকাতুর। কুরতুবী জাওহারী থেকে আনেন, কামাদ মানে চাপা শোক। আতা আল-খুরাসানী বলেন, মাকরূব, কষ্টে ভারাক্রান্ত। কুরতুবী ইবন আব্বাস (রাঃ) থেকে ভিন্ন ভিন্ন সূত্রে আনেন মাগমূম, মাকরূব ও কামিদ। শেষটির ব্যাখ্যা: তিনি জানতেন ইউসুফ বেঁচে আছেন, কিন্তু কোথায় আছেন জানতেন না। মুজাহিদ বলেন, শোক চেপে রাখা, আর একটি সূত্রে মাকমূদ। সুদ্দী শুধু বলেন, মিনাল গাইয, ৩:১৩৪ আয়াতের সেই শব্দ দিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Successor on the Istirja'",
+          "bn": "ইস্তিরজা নিয়ে এক তাবিঈ"
+        },
+        "p": [
+          {
+            "en": "Sa'id ibn Jubayr, through 'Abd ar-Razzaq in at-Tabari and Ibn Kathir, said: no one but this Ummah was given the istirja'; do you not hear what Ya'qub said, O my sorrow for Yusuf? The istirja' is the formula of 2:156, inna lillahi wa inna ilayhi raji'un, to Allah we belong and to Him we return. Al-Qurtubi gives Sa'id's remark in another form: Ya'qub did not have what our Book has of the istirja', and had he had it, he would not have said these words.",
+            "bn": "সাঈদ ইবন জুবাইর বলেছেন, আব্দুর রাযযাকের সূত্রে তাবারী ও ইবন কাসীর তা এনেছেন: এই উম্মত ছাড়া আর কাউকে ইস্তিরজা দেওয়া হয়নি। তোমরা কি শোনোনি ইয়াকুব কী বলেছিলেন, হায় ইউসুফের জন্য আমার আফসোস? ইস্তিরজা হলো ২:১৫৬ আয়াতের বাক্য, ইন্না লিল্লাহি ওয়া ইন্না ইলাইহি রাজিউন: আমরা আল্লাহরই, আর তাঁর কাছেই ফিরে যাব। কুরতুবী সাঈদের কথাটি আনেন আরেক রূপে: আমাদের কিতাবে ইস্তিরজার যে বাক্য আছে, তা ইয়াকুবের কাছে ছিল না। থাকলে তিনি এ কথা বলতেন না।"
+          },
+          {
+            "en": "This is a Successor's observation about a gift to this Ummah, and it should be read as that. It is no measure of Ya'qub's patience, which the Qur'an itself calls beautiful in 12:83 and which takes its complaint to Allah alone in 12:86. Ma'arif al-Qur'an calls the saying a hadith and says al-Bayhaqi has it from Ibn Abbas in Shu'ab al-Iman. It gives no grading, the report was not confirmed for this article, and at-Tabari's text gives the words as Sa'id's own.",
+            "bn": "কথাটি একজন তাবিঈর পর্যবেক্ষণ, এই উম্মতকে দেওয়া এক উপহার নিয়ে। একে সেভাবেই পড়া উচিত। ইয়াকুব (আঃ)-এর সবর মাপার মানদণ্ড এটি নয়। সেই সবরকে কুরআন নিজেই ১২:৮৩ আয়াতে সুন্দর বলেছে, আর ১২:৮৬ আয়াতে সে সবর নালিশ নিয়ে যায় কেবল আল্লাহর কাছে। মাআরিফুল কুরআন কথাটিকে হাদীস বলে, আর জানায় বায়হাকী শুআবুল ঈমানে ইবন আব্বাস (রাঃ) থেকে এটি এনেছেন। কোনো মান সেখানে বলা হয়নি, এ লেখার জন্য বর্ণনাটি যাচাইও করা যায়নি। আর তাবারীর পাঠে কথাটি সাঈদের নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grief Within Its Limits",
+          "bn": "সীমার ভেতরে শোক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi raises the question many readers ask: why did a prophet grieve so much? He relays an-Nahhas, who reports three answers from the scholars. One: knowing that Yusuf was alive, Ya'qub feared for his religion, and his grief grew for that. Two, under it is said: he grieved because he had handed Yusuf to them while young, and regretted it. Three, which an-Nahhas calls the clearest: grief is not forbidden; what is forbidden is wailing, tearing one's clothes, and speaking as one should not.",
+            "bn": "অনেক পাঠকের মনে যে প্রশ্ন জাগে, কুরতুবী সেটাই তোলেন: একজন নবী এত গভীর শোক করলেন কেন? তিনি নাহহাসের কথা আনেন, যিনি আলেমদের তিনটি জবাব উল্লেখ করেন। এক: ইউসুফ বেঁচে আছেন জেনে ইয়াকুব তাঁর দ্বীন নিয়ে ভয় পাচ্ছিলেন, তাই শোক বেড়ে গিয়েছিল। দুই, 'বলা হয়' দিয়ে: ছোট অবস্থায় ইউসুফকে ভাইদের হাতে তুলে দিয়েছিলেন বলে তিনি দুঃখ পেয়েছিলেন, আক্ষেপ করেছিলেন। তিন, নাহহাসের মতে যেটি সবচেয়ে স্পষ্ট: শোক নিষিদ্ধ নয়। নিষিদ্ধ হলো বিলাপ করা, জামা ছেঁড়া আর অনুচিত কথা বলা।"
+          },
+          {
+            "en": "Al-Qurtubi supports the third answer with a saying of the Prophet ﷺ, naming no collection. Al-Bukhari has it in his Sahih (1303), from Anas ibn Malik. Ibrahim, the Prophet's son, was in his last breaths, and the Prophet's eyes shed tears. To 'Abd ar-Rahman ibn 'Awf he said, 'O Ibn `Auf, this is mercy.' Then he wept more and said, 'The eyes are shedding tears and the heart is grieved, and we will not say except what pleases our Lord, O Ibrahim! Indeed we are grieved by your separation.'",
+            "bn": "তৃতীয় জবাবের পক্ষে কুরতুবী নবী ﷺ-এর একটি বাণী আনেন, কোনো হাদীসগ্রন্থের নাম না নিয়ে। বুখারী তাঁর সহীহে (১৩০৩) আনাস ইবন মালিক (রাঃ) থেকে এটি এনেছেন। নবীর ছেলে ইবরাহীম তখন শেষ নিঃশ্বাস নিচ্ছেন, আর নবী ﷺ-এর চোখ বেয়ে পানি পড়ছে। আব্দুর রহমান ইবন আউফ (রাঃ)-কে তিনি বললেন, 'হে ইবন আউফ, এ তো রহমত।' তারপর আরও কাঁদলেন এবং বললেন, 'চোখ অশ্রু ঝরায়, হৃদয় ব্যথিত হয়, তবু আমরা কেবল তা-ই বলি যাতে আমাদের রব সন্তুষ্ট হন। হে ইবরাহীম! তোমার বিচ্ছেদে আমরা সত্যিই শোকাহত।' (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "That narration concerns the Prophet's own son and is not attached to this verse; al-Qurtubi reads fa-huwa kazim as Allah making the same limit plain in Ya'qub. No tafsir fetched for this verse attaches a sound hadith to it. Ibn Kathir relays from Ibn Abi Hatim a report raised to the Prophet ﷺ about Dawud and the trials of the patriarchs, and himself calls it mursal and objectionable, likely taken from Israelite sources; it is not relied on here. The verse is enough: eyes that wept until they whitened, and a tongue that, in Qatada's words, said nothing but good.",
+            "bn": "বর্ণনাটি নবী ﷺ-এর নিজের ছেলেকে নিয়ে, এ আয়াতের সঙ্গে যুক্ত নয়। কুরতুবীর পাঠে ফাহুয়া কাযীম কথাটির মাধ্যমে আল্লাহ ইয়াকুবের মধ্যেও সেই একই সীমা স্পষ্ট করে দিয়েছেন। এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। ইবন কাসীর ইবন আবী হাতিম থেকে দাউদ (আঃ) ও পূর্বের নবীদের পরীক্ষা নিয়ে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা আনেন। তিনি নিজেই একে মুরসাল ও আপত্তিকর বলেন, সম্ভবত ইসরাঈলী উৎস থেকে নেওয়া। এখানে এর উপর নির্ভর করা হয়নি। আয়াতটিই যথেষ্ট: কাঁদতে কাঁদতে সাদা হয়ে যাওয়া দুই চোখ, আর এমন এক জিভ, কাতাদার ভাষায় যা ভালো ছাড়া কিছু বলেনি।"
+          }
+        ]
+      }
+    ]
+  },
   "12:86-87": {
     "sections": [
       {

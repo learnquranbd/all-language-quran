@@ -45937,6 +45937,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Receive the Qur'an's stories as true news from Allah that steadies the heart, and remember that no plan made in secret is hidden from Him.",
     "lessonBn": "কুরআনের কাহিনিগুলোকে আল্লাহর পাঠানো সত্য খবর হিসেবে গ্রহণ করুন, যা মনকে স্থির করে। আর মনে রাখুন, গোপনে করা কোনো পরিকল্পনাই তাঁর কাছে গোপন নয়।"
+  },
+  "12:84": {
+    "reflectionEn": "The sons bring a second piece of bad news, and their father does not argue. He turns his face away. The name that comes out of him is not the son just lost but Yusuf, a loss many years old, suddenly as raw as the first day: O my sorrow for Yusuf. His eyes have gone white from weeping, and still the verse closes on one word, kazim: a heart filled to the brim and held shut. He grieves fully and voices no complaint against anyone. Grief here is no failure of faith; it sits inside a prophet's patience. What do I do with a sorrow that has run out of words? Do I pour it over those around me, or carry it to the One who can lift it?",
+    "reflectionBn": "ছেলেরা দ্বিতীয়বার দুঃসংবাদ নিয়ে এসেছে। বাবা তাদের সঙ্গে তর্কে যান না, শুধু মুখ ফিরিয়ে নেন। তাঁর মুখে যে নাম আসে, তা সদ্য হারানো ছেলের নয়, ইউসুফের। বহু বছরের পুরোনো ক্ষত হঠাৎ প্রথম দিনের মতো তাজা হয়ে ওঠে: হায় ইউসুফের জন্য আমার আফসোস! কাঁদতে কাঁদতে চোখ সাদা হয়ে গেছে, তবু আয়াত শেষ হয় একটি শব্দে, কাযীম: কানায় কানায় ভরা এক হৃদয়, যার মুখ বন্ধ। তিনি শোক করেন পুরোপুরি, অথচ কারও বিরুদ্ধে নালিশ মুখে আনেন না। শোক এখানে ঈমানের ঘাটতি নয়, এক নবীর সবরের ভেতরেই তার জায়গা। যে দুঃখের আর কোনো ভাষা নেই, তা নিয়ে আমি কী করি? চারপাশের মানুষের উপর ঢেলে দিই, নাকি নিয়ে যাই তাঁর কাছে, যিনি তা হালকা করতে পারেন?",
+    "pointsEn": [
+      "Which old grief of mine wakes up whenever a new loss arrives, and have I ever brought it to Allah by name?",
+      "When I weep over a loss, do I count my tears as a failure of faith, or let them stand beside patience as they do here?",
+      "What words come out of me in the first moment of a loss, and would I be content for my Lord to hear them?",
+      "When people bring me news that hurts, do I answer them with blame, or step aside and hold my tongue until I can speak well?",
+      "Is someone near me carrying a grief in silence, someone I could sit with without asking them to explain it?"
+    ],
+    "pointsBn": [
+      "নতুন কোনো ক্ষতি এলেই আমার কোন পুরোনো দুঃখটা জেগে ওঠে? সেটার নাম ধরে আমি কি কখনো আল্লাহর কাছে বলেছি?",
+      "কোনো ক্ষতিতে কাঁদলে আমি কি চোখের পানিকে ঈমানের দুর্বলতা ভাবি, নাকি এখানে যেমন, সবরের পাশে তাকেও জায়গা দিই?",
+      "বিপদের প্রথম মুহূর্তে আমার মুখ থেকে কী কথা বের হয়? সে কথা আমার রব শুনলে কি আমি খুশি থাকতে পারব?",
+      "কেউ কষ্টের খবর নিয়ে এলে আমি কি তাকে দোষারোপ করে জবাব দিই, নাকি একটু সরে গিয়ে জিভ সামলে রাখি, যতক্ষণ না ভালো কথা বলতে পারি?",
+      "আমার কাছের কেউ কি চুপচাপ কোনো শোক বয়ে বেড়াচ্ছে, যার পাশে আমি কিছু জানতে না চেয়েই একটু বসতে পারি?"
+    ],
+    "lessonEn": "Let your grief be real and your tongue restrained: tears and a heavy heart do not cancel patience, so long as you say nothing that displeases your Lord.",
+    "lessonBn": "শোক সত্যিকারের হোক, কিন্তু জিভ থাকুক সংযত। চোখের পানি আর ভারী হৃদয় সবরকে নষ্ট করে না, যদি রবকে অসন্তুষ্ট করে এমন কিছু মুখে না আনেন।"
   }
 };
 
