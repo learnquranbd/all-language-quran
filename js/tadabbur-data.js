@@ -51091,6 +51091,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Protect those who come under your roof as far as your strength reaches, hand the rest to Allah, and never let others' wrongs harden your heart against them.",
     "lessonBn": "সাধ্য যতদূর যায়, ততদূর আপনার ছাদের নিচে আসা মানুষদের আগলে রাখুন, বাকিটা আল্লাহর হাতে ছেড়ে দিন, আর অন্যের অন্যায় যেন কখনো তাদের প্রতি আপনার মন কঠিন করে না দেয়।"
+  },
+  "30:20": {
+    "reflectionEn": "Pick up a handful of earth from beside a path. It has no sense, no sight and no wish of its own, and it does not even move unless something moves it. Among His signs, the verse says, is that He created you from that, and then, all at once, you are human beings spreading out across the earth: building, travelling, trading, arguing, thinking. The distance between that dust and the person reading these words is the sign. It answers pride, because no one chose their own material. It answers despair, because the One who drew speech and thought out of soil is not strained by doing it again. Do I read my own life as one of His signs, or only as my own achievement?",
+    "reflectionBn": "পথের ধার থেকে এক মুঠো মাটি তুলে নিন। তার অনুভূতি নেই, চোখ নেই, নিজের কোনো ইচ্ছাও নেই। কেউ না নাড়ালে সে নড়েও না। আয়াত বলছে, তাঁর নিদর্শনের একটি হলো, তিনি তোমাদের এই মাটি থেকে সৃষ্টি করেছেন, তারপর দেখতে দেখতে তোমরা মানুষ হয়ে পৃথিবীজুড়ে ছড়িয়ে পড়ছ। মানুষ ঘর তোলে, সফর করে, কেনাবেচা করে, তর্ক করে, চিন্তা করে। ওই মাটি আর এই লেখা যিনি পড়ছেন, এ দুয়ের মাঝের দূরত্বটাই নিদর্শন। এতে অহংকারের জবাব আছে, কারণ নিজের উপাদান কেউ নিজে বেছে নেয়নি। হতাশারও জবাব আছে, কারণ যিনি মাটি থেকে কথা আর চিন্তা বের করে এনেছেন, আবার তা করা তাঁর জন্য ভারী কিছু নয়। আমি কি নিজের জীবনকে তাঁর এক নিদর্শন হিসেবে পড়ি, নাকি কেবল নিজের কৃতিত্ব হিসেবে?",
+    "pointsEn": [
+      "When I am pleased with something I built or earned, do I remember what I was made from, and who gave that dust the power to build?",
+      "Is there anyone I look down on for their family, colour or station, forgetting that we were all raised from the same ground?",
+      "The verse moves from dust to people spreading out to seek their living. How much of my running about this week was done with the One who set me moving in mind?",
+      "If He made me once from earth, what exactly am I doubting when I doubt that He will raise me from it again?",
+      "What would change in how I spend today if I truly believed I was not created in vain?"
+    ],
+    "pointsBn": [
+      "নিজের গড়া বা উপার্জন করা কিছু নিয়ে যখন তৃপ্তি পাই, তখন কি মনে পড়ে আমি কী থেকে তৈরি, আর মাটির তৈরি এই আমাকে গড়ার ক্ষমতা কে দিয়েছেন?",
+      "কারও বংশ, গায়ের রং বা পদমর্যাদা দেখে আমি কি তাকে ছোট চোখে দেখি, অথচ আমরা সবাই একই মাটি থেকে উঠে এসেছি?",
+      "আয়াতটি মাটি থেকে শুরু হয়ে থামে জীবিকার খোঁজে ছড়িয়ে পড়া মানুষে। এ সপ্তাহের ছোটাছুটির কতটুকু আমি করেছি তাঁকে মনে রেখে, যিনি আমাকে চলার শক্তি দিয়েছেন?",
+      "তিনি যদি একবার আমাকে মাটি থেকে বানিয়ে থাকেন, তবে সেই মাটি থেকে আবার ওঠানোর ব্যাপারে আমার সন্দেহটা আসলে কোথায়?",
+      "আমাকে অনর্থক সৃষ্টি করা হয়নি, এ কথা সত্যিই বিশ্বাস করলে আজকের দিনটা কাটানোয় কী বদলাত?"
+    ],
+    "lessonEn": "You were made from dust and set loose to build and travel by Allah's power; let that keep you humble before Him and certain that He can raise you again.",
+    "lessonBn": "আল্লাহ আপনাকে মাটি থেকে বানিয়ে গড়ার ও চলার শক্তি দিয়ে পৃথিবীতে ছড়িয়ে দিয়েছেন। এ কথা আপনাকে তাঁর সামনে বিনয়ী রাখুক, আর নিশ্চিত রাখুক যে তিনি আপনাকে আবারও ওঠাতে পারেন।"
   }
 };
 

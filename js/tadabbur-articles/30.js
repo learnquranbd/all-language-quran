@@ -891,6 +891,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "Proofs Laid Before the Doubter",
+          "bn": "সন্দিহানের সামনে প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Wa min ayatihi an khalaqakum min turabin thumma idha antum basharun tantashirun: and of His signs is that He created you from dust; then, suddenly, you were human beings spreading out. It follows 30:19, which ends: and thus will you be brought out. That verse spoke of the living brought out of the dead and of dead earth given life. This verse turns to the listener's own beginning. Its subject is not something in the sky or in the field but the person hearing it.",
+            "bn": "ওয়া মিন আয়াতিহী আন খালাকাকুম মিন তুরাবিন সুম্মা ইযা আনতুম বাশারুন তানতাশিরূন: তাঁর নিদর্শনের মধ্যে আছে এই যে, তিনি তোমাদের মাটি থেকে সৃষ্টি করেছেন, তারপর হঠাৎই তোমরা মানুষ হয়ে ছড়িয়ে পড়ছ। আয়াতটি এসেছে ৩০:১৯-এর ঠিক পরে, যার শেষ কথা: আর এভাবেই তোমাদের বের করা হবে। আগের আয়াতে ছিল মৃত থেকে জীবিত বের করার কথা, মরা মাটিকে প্রাণ দেওয়ার কথা। এ আয়াত চোখ ফেরায় শ্রোতার নিজের শুরুর দিকে। এর বিষয় আকাশের বা খেতের কোনো জিনিস নয়, যে শুনছে সে নিজেই।"
+          },
+          {
+            "en": "At-Tabari glosses ayatihi as His hujaj, His proofs, and says what they prove: that He is able to do whatever He wills, O people, of bringing into being and causing to pass away, of creating and annihilating. Al-Qurtubi calls them marks of His lordship and His oneness. Ibn Kathir and al-Muyassar use one phrase: signs that point to His greatness and the perfection of His power. As-Sa'di notes that the enumeration of His signs begins here; the articles on 30:21 and 30:22 follow the rest.",
+            "bn": "আয়াতিহী শব্দের ব্যাখ্যায় তাবারী বলেন হুজাজ, অর্থাৎ তাঁর প্রমাণসমূহ। এসব প্রমাণ কী প্রমাণ করে, তাও তিনি বলে দেন: হে মানুষ, অস্তিত্বে আনা আর বিলীন করা, সৃষ্টি করা আর নিশ্চিহ্ন করা, যা-ই তিনি চান, সবই তিনি করতে পারেন। কুরতুবী এগুলোকে বলেন তাঁর রুবুবিয়্যাত ও একত্বের চিহ্ন। ইবন কাসীর আর মুয়াসসারের ভাষা একই: এমন নিদর্শন, যা দেখিয়ে দেয় তাঁর মহত্ত্ব আর তাঁর ক্ষমতার পূর্ণতা। সা'দী জানান, তাঁর নিদর্শনগুলোর গণনা এখান থেকেই শুরু। সেই ধারার বাকিটা ৩০:২১ ও ৩০:২২ আয়াতের আলোচনায় আগেই এসেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an places the verse inside the surah's argument. After the opening account of the war between the Romans and the Persians, it says, the surah named excessive love of material life as the cause of heedlessness, cleared away misgivings about the resurrection and the reckoning, and urged the reader to look first within himself and then at what became of those who lived before. Then come six manifestations of Allah's power and wisdom. Here, it says, signs means signs of divine omnipotence, and this verse gives the first.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে সূরার যুক্তির ধারায় বসিয়ে দেখে। সূরার শুরুতে রোম ও পারস্যের যুদ্ধের খবর। তারপর, মাআরিফুল কুরআনের ভাষায়, সূরাটি বলেছে মানুষের গাফলতির কারণ দুনিয়ার জীবনের প্রতি অতিরিক্ত ভালোবাসা। পুনরুত্থান আর হিসাব নিয়ে সংশয় দূর করেছে। পাঠককে বলেছে আগে নিজের ভেতরে তাকাতে, তারপর আগের লোকদের পরিণতির দিকে। এরপর আসে আল্লাহর ক্ষমতা ও প্রজ্ঞার ছয়টি প্রকাশ। এখানে নিদর্শন মানে ঐশী ক্ষমতার নিদর্শন, আর এ আয়াতে আছে তার প্রথমটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to You, Done to Adam",
+          "bn": "বলা তোমাদের, করা আদমের সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Who was made from dust? Every commentary gathered for this verse gives the same answer: Adam (AS). At-Tabari reports it from Qatada, the creation of Adam from dust. Ibn Kathir and al-Muyassar write that He created your father Adam from dust. Al-Baghawi says He created your origin, meaning Adam; as-Sa'di, the origin of the progeny. There is no dispute on the point. What the commentators take time to explain is why a deed done to one man is addressed to all his descendants as you.",
+            "bn": "মাটি থেকে কাকে বানানো হয়েছিল? এ আয়াতের জন্য সংগৃহীত সব তাফসীরের উত্তর এক: আদম (আঃ)-কে। তাবারী কাতাদা থেকে বর্ণনা করেন, এ হলো মাটি থেকে আদমের সৃষ্টি। ইবন কাসীর ও মুয়াসসার লেখেন, তিনি তোমাদের পিতা আদমকে মাটি থেকে সৃষ্টি করেছেন। বাগাভী বলেন, তোমাদের মূলকে, অর্থাৎ আদমকে। সা'দীর ভাষায়, বংশধারার মূলকে। এ নিয়ে কোনো মতভেদ নেই। তাফসীরকারেরা যেটা খুলে বলেন তা হলো, একজন মানুষের সঙ্গে করা কাজ কেন তাঁর সব বংশধরকে 'তোমাদের' বলে শোনানো হলো।"
+          },
+          {
+            "en": "At-Tabari's answer is a habit of Arabic speech. He described them as created from dust, he says, because that was His act with their father Adam, in the way the Arabs address a person with what was done to his forebears, saying: we did to you, and we did. In that idiom, what was done to the forebears is told to their descendants as done to them, because the line is one. At-Tabari adds that he has explained this manner of address earlier.",
+            "bn": "তাবারীর উত্তর আরবদের কথা বলার এক রীতি। তিনি বলেন, তাদের মাটি থেকে সৃষ্টি বলা হয়েছে, কারণ কাজটি আল্লাহ করেছিলেন তাদের পিতা আদমের সঙ্গে। আরবরা কাউকে সম্বোধন করে তার পূর্বপুরুষের সঙ্গে যা করা হয়েছে তা দিয়ে, যেমন তারা বলে: আমরা তোমাদের সঙ্গে এই করেছি, ওই করেছি। বংশধারা যেহেতু একটাই, বাপ-দাদার সঙ্গে যা ঘটেছে তা বংশধরদের শোনানো হয় তাদের নিজেদের ঘটনা হিসেবে। তাবারী জানান, এ ধরনের সম্বোধনের ব্যাখ্যা তিনি তাঁর তাফসীরে আগেই দিয়েছেন।"
+          },
+          {
+            "en": "Al-Qurtubi makes the same point in a short clause: wa-l-far'u ka-l-asl, and the branch is like the root. For the fuller discussion he sends the reader back to Surah al-An'am, where 6:2 says it is He who created you from clay. He also parses the sentence. An khalaqakum, that He created you, stands in the nominative as its subject, the mubtada', and he says the same of an khalaqa lakum in the next verse. Read that way, what the sentence calls a sign is neither the dust nor Adam but an act: that He created.",
+            "bn": "কুরতুবী একই কথা বলেন ছোট্ট এক বাক্যে: ওয়াল ফারউ কাল আসল, শাখা মূলেরই মতো। বিস্তারিত আলোচনার জন্য তিনি পাঠককে পাঠান সূরা আনআমে, যেখানে ৬:২ আয়াত বলছে, তিনিই তোমাদের মাটি থেকে সৃষ্টি করেছেন। বাক্যের গঠনও তিনি খুলে দেখান। আন খালাকাকুম, অর্থাৎ 'তিনি তোমাদের সৃষ্টি করেছেন', এ অংশটিই বাক্যের মুবতাদা, যাকে নিয়ে কথা। পরের আয়াতের আন খালাকা লাকুম সম্পর্কেও তাঁর একই কথা। তাহলে বাক্যটি যাকে নিদর্শন বলছে, তা মাটিও নয়, আদমও নয়। নিদর্শন হলো একটি কাজ: তাঁর সৃষ্টি করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Earth, the Lowliest Element",
+          "bn": "সবচেয়ে নিচু উপাদান মাটি"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an finds the sign in the material itself. Man, the most distinguished of creatures, whom it calls the ruler of the universe, is made from the most inferior of the elements. Of the four well-known elements, water, fire, air and earth, earth alone has not the slightest sense, sensation or movement; the others at least move. Yet this, it says, is the element Allah chose for the creation of human beings. The verse sets the most honoured creature beside the humblest stuff, and lets the gap speak.",
+            "bn": "মাআরিফুল কুরআন নিদর্শনটা খোঁজে উপাদানের ভেতরেই। মানুষ সৃষ্টির মধ্যে সবচেয়ে মর্যাদাবান, মাআরিফুল কুরআনের ভাষায় বিশ্বজগতের শাসক। অথচ তাকে বানানো হয়েছে সবচেয়ে নিচু উপাদান থেকে। পরিচিত চারটি উপাদান হলো পানি, আগুন, বাতাস আর মাটি। এর মধ্যে কেবল মাটিরই সামান্যতম অনুভূতি, চেতনা বা নড়াচড়া নেই। বাকিগুলো অন্তত নড়ে। তবু মানুষ সৃষ্টির জন্য আল্লাহ বেছে নিয়েছেন এই উপাদানটিকেই। আয়াতটি সবচেয়ে সম্মানিত সৃষ্টিকে দাঁড় করায় সবচেয়ে সাধারণ উপাদানের পাশে, আর মাঝের ব্যবধানটাই কথা বলে।"
+          },
+          {
+            "en": "The same passage turns to Iblis. He was misled by his arrogance, Ma'arif says, regarding himself as superior to man because he was made of fire. What he failed to understand was that greatness and superiority are awarded by Allah, who is free to give them to whomever He chooses. The Qur'an records the claim in 7:12: I am better than him; You created me from fire and created him from clay. On Ma'arif's reading the rank was never in the material at all, but in Allah's choice.",
+            "bn": "একই আলোচনায় আসে ইবলীসের কথা। মাআরিফুল কুরআন বলে, অহংকারই তাকে পথভ্রষ্ট করেছিল। আগুনের তৈরি বলে সে নিজেকে মানুষের চেয়ে শ্রেষ্ঠ ভেবেছিল। সে বোঝেনি যে মর্যাদা আর শ্রেষ্ঠত্ব আল্লাহর দান, যাকে খুশি তিনি তা দেন। কুরআন ৭:১২ আয়াতে তার দাবিটা তুলে ধরেছে: আমি তার চেয়ে উত্তম, আমাকে সৃষ্টি করেছ আগুন থেকে আর তাকে সৃষ্টি করেছ কাদা থেকে। মাআরিফুল কুরআনের ব্যাখ্যায় মর্যাদা কখনো উপাদানে ছিলই না, ছিল আল্লাহর বেছে নেওয়ায়।"
+          },
+          {
+            "en": "Ma'arif then gives two ways of reading you. Creation from earth is obvious with reference to Adam, the father of all mankind: he was made from clay, so all his progeny are created from it indirectly. It may also be said of every man and woman directly, since each is created from a drop whose ingredients have their origin, for the most part, in the earth. On either reading the verse speaks to each listener about their own body. The stages between the drop and the child are traced in 22:5 and 40:67.",
+            "bn": "এরপর মাআরিফুল কুরআন 'তোমাদের' শব্দটি পড়ার দুটি পথ দেখায়। আদমের দিক থেকে মাটি থেকে সৃষ্টির কথা স্পষ্ট। তিনি সব মানুষের পিতা, তাঁকে বানানো হয়েছিল কাদা থেকে, তাই তাঁর বংশধরেরাও পরোক্ষভাবে কাদা থেকেই সৃষ্ট। আবার প্রত্যেক নারী-পুরুষের বেলায়ও কথাটা সরাসরি খাটে। প্রত্যেকের সৃষ্টি এমন এক বিন্দু থেকে, যার উপাদানের বেশিরভাগের উৎস মাটি। যেভাবেই পড়া হোক, আয়াতটি প্রত্যেক শ্রোতাকে তার নিজের দেহের কথাই বলছে। বিন্দু থেকে শিশু পর্যন্ত ধাপগুলোর বিবরণ আছে ২২:৫ ও ৪০:৬৭ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then, All at Once, Spreading",
+          "bn": "তারপর হঠাৎ ছড়িয়ে পড়া"
+        },
+        "p": [
+          {
+            "en": "Thumma idha antum basharun tantashirun. The English translation printed with the verse renders the opening then, suddenly; Ibn Kathir's abridged English has and then, behold. The commentators gloss the last verb in different words. At-Tabari says tatasarrafun, you move about and go about your affairs, and applies it to the offspring of the man made from dust; Qatada, in the report he cites, says simply: his offspring. Al-Baghawi says tanbasituna fi l-ard, you spread out in the earth.",
+            "bn": "সুম্মা ইযা আনতুম বাশারুন তানতাশিরূন। আয়াতের সঙ্গে ছাপা ইংরেজি অনুবাদে শুরুটা এসেছে 'তারপর হঠাৎ' অর্থে, আর ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে 'তারপর দেখো'। শেষ ক্রিয়াটির ব্যাখ্যা তাফসীরকারেরা দেন ভিন্ন ভিন্ন শব্দে। তাবারী বলেন তাতাসাররাফূন: তোমরা চলাফেরা করো, নিজেদের কাজকর্মে লেগে থাকো। কথাটা তিনি খাটান মাটি থেকে সৃষ্ট সেই মানুষের বংশধরদের ওপর। তাঁর উদ্ধৃত বর্ণনায় কাতাদা শুধু বলেন: তাঁর বংশধরেরা। বাগাভী বলেন তানবাসিতূনা ফিল আরদ: তোমরা পৃথিবীতে ছড়িয়ে পড়ো।"
+          },
+          {
+            "en": "Al-Muyassar adds a purpose: then you are human beings who multiply, spreading out in the earth, seeking of Allah's bounty. Its wording looks ahead to 30:23, where the seeking of His bounty is itself named a sign. As-Sa'di dwells on the unity behind the spread: the One who created you from a single origin and a single material, and scattered you through the regions of the earth and its corners. The glosses differ in emphasis, not in meaning; number, movement and livelihood all fit a single verb.",
+            "bn": "মুয়াসসার এতে একটি উদ্দেশ্য যোগ করে: তারপর তোমরা মানুষ, বংশবৃদ্ধি করে পৃথিবীতে ছড়িয়ে পড়ছ, আল্লাহর অনুগ্রহ খুঁজে বেড়াচ্ছ। ৩০:২৩-এ অনুগ্রহ খোঁজাকেই আলাদা একটি নিদর্শন বলা হয়েছে, মুয়াসসারের ভাষা সেদিকেই আগাম ইশারা দেয়। সা'দী জোর দেন ছড়িয়ে পড়ার পেছনের ঐক্যের ওপর: যিনি তোমাদের এক মূল আর এক উপাদান থেকে সৃষ্টি করেছেন, আর ছড়িয়ে দিয়েছেন পৃথিবীর নানা অঞ্চলে, তার আনাচে-কানাচে। এসব ব্যাখ্যার পার্থক্য জোরের, অর্থের নয়। সংখ্যায় বাড়া, চলাফেরা আর জীবিকা, সবই এক ক্রিয়ার ভেতরে ধরে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Weak Infant to Builder",
+          "bn": "দুর্বল শিশু থেকে নগরের নির্মাতা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir draws the widest picture of the spreading. He names the dust and the stages after it, then stays with life after birth. The child leaves its mother's womb small, weak in strength and movement. The longer it lives, the more its powers are completed, until it builds cities and fortresses, travels the regions of the earth, rides the backs of the seas, goes round the world, earns and gathers wealth. It has thought and depth, shrewdness and cunning, opinion and knowledge, and breadth in the affairs of this world and the next, each by his own measure.",
+            "bn": "ছড়িয়ে পড়ার সবচেয়ে বড় ছবিটা আঁকেন ইবন কাসীর। মাটি থেকে শুরু আর তার পরের ধাপগুলোর উল্লেখ করে তিনি থামেন জন্মের পরের জীবনে। শিশু মায়ের পেট থেকে বের হয় ছোট্ট হয়ে, শক্তিতে আর নড়াচড়ায় দুর্বল। যত দিন বাঁচে, তার শক্তি তত পূর্ণ হয়। একসময় সে নগর আর দুর্গ গড়ে, দেশ-দেশান্তরে সফর করে, সাগরের পিঠে চড়ে, পৃথিবী ঘুরে বেড়ায়, উপার্জন করে, সম্পদ জমায়। তার থাকে চিন্তা আর গভীরতা, বুদ্ধির ধার আর কৌশল, মত আর জ্ঞান, দুনিয়া ও আখিরাতের কাজে প্রশস্ততা, প্রত্যেকের নিজ নিজ মাপে।"
+          },
+          {
+            "en": "Then he turns the picture into praise: glory to Him who empowered them, set them moving, put them to their tasks and turned them about in the many kinds of livelihood and earning, and made them differ in knowledge and thought, in beauty and ugliness, in wealth and poverty, in felicity and wretchedness. That is why, he says, Allah said: and of His signs is that He created you from dust. On his reading the sign is not only that dust became a person, but that it became so many different people.",
+            "bn": "তারপর ছবিটাকে তিনি তাসবীহে পরিণত করেন: পবিত্র তিনি, যিনি তাদের সক্ষম করেছেন, চলার পথে নামিয়েছেন, কাজে লাগিয়েছেন, জীবিকা আর উপার্জনের নানা পথে ঘুরিয়েছেন। আর তাদের মধ্যে পার্থক্য রেখেছেন জ্ঞানে ও চিন্তায়, সৌন্দর্যে ও কদর্যতায়, প্রাচুর্যে ও দারিদ্র্যে, সৌভাগ্যে ও দুর্ভাগ্যে। এ জন্যই, তিনি বলেন, আল্লাহ বলেছেন: তাঁর নিদর্শনের মধ্যে আছে এই যে, তিনি তোমাদের মাটি থেকে সৃষ্টি করেছেন। তাঁর পাঠে নিদর্শন শুধু এটুকু নয় যে মাটি মানুষ হলো। নিদর্শন এও যে, সেই মাটি হলো এত রকমের মানুষ।"
+          },
+          {
+            "en": "Ibn Kathir then cites the narration of Abu Musa (RA) about a handful taken from the whole earth, recorded by Ahmad, Abu Dawud and at-Tirmidhi, who grades it hasan sahih; the article on 15:28 quotes it in full from at-Tirmidhi. Neither the narration nor Ibn Kathir's list gives anyone licence to rank people by colour, lineage or looks. He names the differences as Allah's doing and a reason to glorify Him, not a scale for people to measure each other by. The article on 30:22 closes on the same point.",
+            "bn": "এরপর ইবন কাসীর আবু মূসা (রাঃ)-এর সেই বর্ণনাটি আনেন, যেখানে আছে সারা পৃথিবী থেকে নেওয়া এক মুঠো মাটির কথা। আহমাদ, আবু দাউদ ও তিরমিযী এটি বর্ণনা করেছেন, আর তিরমিযী একে হাসান সহীহ বলেছেন। ১৫:২৮ আয়াতের আলোচনায় তিরমিযী থেকে পুরো বর্ণনাটি উদ্ধৃত আছে। এ বর্ণনা বা ইবন কাসীরের তালিকা, কোনোটাই গায়ের রং, বংশ বা চেহারা দিয়ে মানুষকে ছোট-বড় করার অনুমতি দেয় না। ইবন কাসীর পার্থক্যগুলোকে বলেন আল্লাহর কাজ, তাঁর তাসবীহের কারণ। একে অন্যকে মাপার দাঁড়িপাল্লা হিসেবে নয়। ৩০:২২ আয়াতের আলোচনাও শেষ হয়েছে এই কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Created for Nothing",
+          "bn": "অনর্থক সৃষ্টি নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reads tantashirun from yet another side. Then you are, he says, 'uqala' natiqun, reasoning and speaking beings, going about what sustains your living. In his gloss the spreading is not of bodies alone. What rose out of the earth can think, speak and manage its own life, and the earth it came from can do none of these. From that he draws a conclusion in two steps: so He would not create you in vain; and whoever is able to do this is worthy of worship and of tasbih.",
+            "bn": "কুরতুবী তানতাশিরূন শব্দটি পড়েন আরেক দিক থেকে। তাঁর ব্যাখ্যা: তারপর তোমরা উকালা নাতিকূন, বুদ্ধিসম্পন্ন ও বাকশক্তিসম্পন্ন মানুষ, যা দিয়ে তোমাদের জীবিকা টিকে থাকে সেসব কাজে তোমরা ব্যস্ত। তাঁর ব্যাখ্যায় ছড়িয়ে পড়া কেবল দেহের নয়। মাটি থেকে যা উঠে এসেছে, তা চিন্তা করে, কথা বলে, নিজের জীবন নিজে চালায়। অথচ যে মাটি থেকে সে এসেছে, তা এর কোনোটাই পারে না। এখান থেকে তিনি দুই ধাপে সিদ্ধান্ত টানেন। তিনি তোমাদের অনর্থক সৃষ্টি করার নন। আর যিনি এটা করতে পারেন, ইবাদত আর তাসবীহ তাঁরই প্রাপ্য।"
+          },
+          {
+            "en": "That last word reaches back to 30:17, just above: so exalted is Allah when you reach the evening and when you reach the morning, a call to tasbih that 30:18 carries on with praise throughout the heavens and the earth. Al-Qurtubi's gloss supplies a reason for that call. The glorifying asked for at the turns of the day is owed to the One who brought reasoning, speaking people out of dust, and the verse gives that ground before the next sign is named.",
+            "bn": "তাসবীহ শব্দটি ফিরিয়ে নিয়ে যায় একটু আগের ৩০:১৭ আয়াতে: অতএব আল্লাহর পবিত্রতা ঘোষণা করো যখন তোমরা সন্ধ্যায় উপনীত হও আর যখন সকালে। ৩০:১৮ আয়াত সেই ডাকের সঙ্গে জুড়ে দেয় আসমান ও যমীনজুড়ে তাঁর প্রশংসার কথা। কুরতুবীর ব্যাখ্যা সেই ডাকের একটা কারণ জুগিয়ে দেয়। দিনের নানা প্রহরে যে তাসবীহ চাওয়া হয়েছে, তা প্রাপ্য তাঁরই, যিনি মাটি থেকে চিন্তাশীল, কথা বলা মানুষ বের করে এনেছেন। পরের নিদর্শনের নাম আসার আগেই আয়াতটি সেই কারণ জানিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Back Out of the Same Ground",
+          "bn": "একই মাটি থেকে আবার"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di names what the sign is for. His opening lists what these signs point to: that Allah alone is God, the perfection of His greatness, the reach of His will, the strength of His power, the beauty of His making and the breadth of His mercy and kindness. On this verse he says that in it are signs that He who brought you into being from this origin and spread you through the regions of the earth is the worshipped Lord, the praised King, the Merciful, the Loving, who will bring you back by the raising after death.",
+            "bn": "নিদর্শনটি কীসের জন্য, সা'দী তা বলে দেন। শুরুতেই তিনি জানান এসব নিদর্শন কী দেখায়: উপাস্য হিসেবে আল্লাহর একক হওয়া, তাঁর মহত্ত্বের পূর্ণতা, তাঁর ইচ্ছার কার্যকারিতা, তাঁর ক্ষমতার জোর, তাঁর সৃষ্টির সৌন্দর্য, আর তাঁর রহমত ও অনুগ্রহের প্রশস্ততা। এ আয়াত সম্পর্কে তিনি বলেন, এতে নিদর্শন আছে যে, যিনি এই মূল থেকে তোমাদের অস্তিত্বে এনেছেন আর পৃথিবীর নানা অঞ্চলে ছড়িয়ে দিয়েছেন, তিনিই উপাস্য রব, প্রশংসিত বাদশাহ, পরম দয়ালু, প্রেমময়। মৃত্যুর পর পুনরুত্থানের মাধ্যমে তিনিই তোমাদের আবার ফিরিয়ে আনবেন।"
+          },
+          {
+            "en": "The verse sits between two statements of that return. Before it, 30:19 says: and thus will you be brought out. The run of signs ends at 30:25 with a call from the earth and the same turn of phrase, idha antum: at once you come forth. That verse is taken up in its own place. Then 30:27, already in this series, says He begins creation and then repeats it, and that is easier for Him. Dust that became a people once is the reader's evidence that it can again.",
+            "bn": "আয়াতটি বসে আছে সেই ফিরে আসার দুটি ঘোষণার মাঝখানে। আগে ৩০:১৯ বলেছে: আর এভাবেই তোমাদের বের করা হবে। নিদর্শনের ধারা শেষ হয় ৩০:২৫-এ, যেখানে আছে মাটি থেকে এক ডাকের কথা, আর সেই একই শব্দবন্ধ, ইযা আনতুম: অমনি তোমরা বেরিয়ে আসবে। সে আয়াতের আলোচনা হবে তার নিজের জায়গায়। এরপর ৩০:২৭, যার আলোচনা এ সিরিজে আগেই এসেছে, বলছে: তিনিই সৃষ্টির সূচনা করেন, তারপর আবার তা করবেন, আর তা তাঁর জন্য আরও সহজ। যে মাটি একবার মানুষ হয়েছে, তা যে আবারও হতে পারে, পাঠক নিজেই তার প্রমাণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sign Closest to Home",
+          "bn": "সবচেয়ে কাছের নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "Several signs in this run ask the reader to look outward, at the heavens, at lightning and rain. This first sign asks him to look at himself. The commentators agree on its plain sense and dwell on what follows from it: at-Tabari on the power to bring into being and to end, al-Qurtubi on purpose, as-Sa'di on the return, Ma'arif on the lowliness of the material, and Ibn Kathir on the reach of human ability and the glory of Him who gave it.",
+            "bn": "এ ধারার কয়েকটি নিদর্শন পাঠককে বাইরে তাকাতে বলে: আসমানের দিকে, বিদ্যুৎ আর বৃষ্টির দিকে। প্রথম এই নিদর্শনটি বলে নিজের দিকে তাকাতে। এখানে সংগৃহীত তাফসীরগুলো এর সরল অর্থে একমত। তাদের মনোযোগ এর পরিণতিতে। তাবারী বলেন অস্তিত্বে আনা আর শেষ করে দেওয়ার ক্ষমতার কথা, কুরতুবী উদ্দেশ্যের কথা, সা'দী ফিরে আসার কথা। মাআরিফুল কুরআন বলে উপাদানের তুচ্ছতার কথা, আর ইবন কাসীর বলেন মানুষের সামর্থ্যের বিস্তার আর যিনি তা দিয়েছেন তাঁর মহিমার কথা।"
+          },
+          {
+            "en": "Each of those readings becomes a question for the reader. A city, a ship, a fortune and a clever plan all began in a handful of earth that could not move by itself, so none of them is ground for the pride Ma'arif saw in Iblis. If He made thinking, speaking people out of that, He did not make them in vain, and bringing them back is no harder for Him. Tasbih at morning and evening is a fitting answer to a sign each person carries in their own body.",
+            "bn": "প্রতিটি ব্যাখ্যা পাঠকের সামনে একেকটা প্রশ্ন হয়ে দাঁড়ায়। নগর, জাহাজ, ধনসম্পদ, চতুর পরিকল্পনা, সবকিছুর শুরু এক মুঠো মাটিতে, যা নিজে নড়তেও পারত না। তাই এর কোনোটাই সেই অহংকারের কারণ হতে পারে না, যা মাআরিফুল কুরআন ইবলীসের মধ্যে দেখেছে। যিনি সেই মাটি থেকে চিন্তাশীল, কথা বলা মানুষ বানিয়েছেন, তিনি তাদের অনর্থক বানাননি। তাদের ফিরিয়ে আনাও তাঁর জন্য কঠিন নয়। নিজের দেহে বয়ে বেড়ানো এ নিদর্শনের যথাযথ জবাব সকাল-সন্ধ্যার তাসবীহ।"
+          }
+        ]
+      }
+    ]
+  },
   "30:21": {
     "sections": [
       {
