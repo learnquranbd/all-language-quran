@@ -46097,6 +46097,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep faith and keep working when Allah's help seems late, for it comes at its appointed time, and treat any respite you are given as time to turn back.",
     "lessonBn": "আল্লাহর সাহায্য দেরিতে আসছে মনে হলেও ঈমান ধরে রাখুন, কাজ চালিয়ে যান, কারণ তা আসে তার নির্ধারিত সময়েই। আর নিজে অবকাশ পেলে সেটাকে ফিরে আসার সময় হিসেবে কাজে লাগান।"
+  },
+  "13:35": {
+    "reflectionEn": "Everything I enjoy here comes with its ending built in. The meal is finished, the fruit goes out of season, and the shade I sit in slides away as the sun moves. This verse describes the Garden promised to those who are mindful of Allah, and it picks out exactly those things: rivers running beneath it, food that lasts, and shade that lasts too. Then it sets two endings side by side in one line, the Garden for the mindful and the Fire for the disbelievers. The description is not there to make me daydream; it is there to make me choose. If what I chase today will end, and what is offered will not, which of the two deserves my best hours?",
+    "reflectionBn": "এখানে যা কিছু উপভোগ করি, তার শেষটাও সঙ্গে নিয়েই আসে। খাবার ফুরিয়ে যায়, ফলের মৌসুম চলে যায়, আর যে ছায়ায় বসে আছি, সূর্য সরলে সেটাও সরে যায়। এ আয়াত মুত্তাকীদের জন্য ওয়াদা করা জান্নাতের বর্ণনা দেয়, আর বেছে নেয় ঠিক এ জিনিসগুলোই: তার তলদেশে বয়ে চলা নদী, কখনো না ফুরানো খাবার, আর তেমনি স্থায়ী ছায়া। তারপর এক লাইনেই পাশাপাশি রাখে দুটি পরিণাম: মুত্তাকীদের জন্য জান্নাত, কাফিরদের জন্য আগুন। এ বর্ণনা দিবাস্বপ্ন দেখানোর জন্য নয়, বেছে নিতে শেখানোর জন্য। আজ যার পেছনে ছুটছি তা যদি শেষ হয়ে যায়, আর যা দেওয়ার কথা বলা হচ্ছে তা যদি কখনো শেষ না হয়, তাহলে আমার দিনের সেরা সময়টুকু কোনটার পাওনা?",
+    "pointsEn": [
+      "Which pleasure that I know will end am I giving more effort this week than the Garden whose food and shade last?",
+      "When I picture the Garden, do I let the picture pull me toward obedience, or do I only let it comfort me?",
+      "Being mindful of Allah means leaving what He forbade and not falling short in what He commanded: which of the two am I weaker in right now?",
+      "The verse puts both endings in a single line. Do I keep the warning in view along with the hope, or has one of them gone quiet in me?",
+      "What small deed could I do today simply because its reward waits in a place that does not end?"
+    ],
+    "pointsBn": [
+      "যে আনন্দ শেষ হয়ে যাবে বলে জানি, এ সপ্তাহে তার পেছনে কি আমি সেই জান্নাতের চেয়ে বেশি খাটছি, যার খাবার আর ছায়া চিরস্থায়ী?",
+      "জান্নাতের ছবি মনে আনলে সে ছবি কি আমাকে আনুগত্যের দিকে টানে, নাকি শুধু একটু সান্ত্বনা দিয়েই থেমে যায়?",
+      "তাকওয়া মানে আল্লাহ যা নিষেধ করেছেন তা ছেড়ে দেওয়া, আর যা আদেশ করেছেন তাতে কমতি না রাখা। এ দুইয়ের কোনটায় এখন আমি বেশি দুর্বল?",
+      "আয়াতটি দুটি পরিণামই এক লাইনে রেখেছে। আশার পাশাপাশি সতর্কবাণীটাও কি আমি চোখের সামনে রাখি, নাকি এর কোনো একটি আমার ভেতরে চুপ হয়ে গেছে?",
+      "আজ কোন ছোট্ট আমলটা করতে পারি শুধু এ কারণে যে, তার প্রতিদান অপেক্ষা করছে এমন জায়গায়, যার কোনো শেষ নেই?"
+    ],
+    "lessonEn": "Spend your best effort on the Garden whose food and shade never end, rather than on pleasures that are already running out.",
+    "lessonBn": "যে আনন্দ এখনই ফুরিয়ে আসছে তার বদলে আপনার সেরা চেষ্টাটুকু ঢালুন সেই জান্নাতের জন্য, যার খাবার আর ছায়া কখনো শেষ হয় না।"
   }
 };
 

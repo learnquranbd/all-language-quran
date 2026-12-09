@@ -2239,6 +2239,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "Set Beside the Harder Punishment",
+          "bn": "কঠিনতর শাস্তির ঠিক পাশেই"
+        },
+        "p": [
+          {
+            "en": "The previous verse closes on a warning: punishment for the deniers in this world, a harder punishment in the Hereafter, and none to shield them from Allah (13:34). Then, without a pause, a different picture opens. Ibn Kathir explains the order briefly: for this reason He joined this to that. Allah, he adds, often sets the Garden's description beside the Fire's, to draw people to the first and warn them from the second, and he cites 59:20: the companions of the Fire and of the Garden are not equal.",
+            "bn": "আগের আয়াতটি (১৩:৩৪) শেষ হয়েছে এক সতর্কবাণীতে। অস্বীকারকারীদের জন্য দুনিয়াতেও শাস্তি, আখিরাতে তার চেয়ে কঠিন শাস্তি, আর আল্লাহর পাকড়াও থেকে তাদের বাঁচানোর কেউ নেই। তারপর কোনো বিরতি ছাড়াই খুলে যায় সম্পূর্ণ আরেক ছবি। ইবন কাসীর এই ক্রমের কারণ বলেন অল্প কথায়: এ জন্যই তিনি এটিকে ওটির সঙ্গে জুড়ে দিয়েছেন। তাঁর মতে আল্লাহ প্রায়ই জান্নাতের বর্ণনার পাশে জাহান্নামের বর্ণনা রাখেন, যাতে জান্নাতের প্রতি আগ্রহ জাগে আর জাহান্নাম সম্পর্কে মানুষ সাবধান হয়। সঙ্গে তিনি উল্লেখ করেন ৫৯:২০: আগুনের অধিবাসী আর জান্নাতের অধিবাসী সমান নয়।"
+          },
+          {
+            "en": "So the verse is meant to be read against its neighbour. It names the Garden promised to al-muttaqun, gives it three features, rivers beneath it, lasting food and lasting shade, and then states two outcomes together. Who are the muttaqun? As-Sa'di defines them as those who left what Allah forbade them and did not fall short in what He commanded them. At-Tabari, at the verse's close, describes them as those who were mindful of Allah, so avoided disobeying Him and performed what He made obligatory. The Muyassar says simply: those who fear Him.",
+            "bn": "তাই আয়াতটি পড়তে হয় পাশের আয়াতের সঙ্গে মিলিয়ে। প্রথমে মুত্তাকীদের জন্য ওয়াদা করা জান্নাতের কথা, তারপর তার তিনটি বৈশিষ্ট্য: তলদেশে নদী, চিরস্থায়ী খাবার আর চিরস্থায়ী ছায়া। শেষে এক নিঃশ্বাসে দুটি পরিণাম। মুত্তাকী কারা? সা'দী বলেন, যারা আল্লাহর নিষেধ করা জিনিস ছেড়ে দিয়েছে, আর তাঁর আদেশ পালনে কোনো কমতি রাখেনি। তাবারী আয়াতের শেষাংশে তাদের পরিচয় দেন এভাবে: যারা আল্লাহকে ভয় করেছে, তাই তাঁর নাফরমানি থেকে দূরে থেকেছে আর তাঁর ফরজগুলো আদায় করেছে। মুয়াসসার সংক্ষেপে বলে: যারা তাঁকে ভয় করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Likeness, Description or Emphasis",
+          "bn": "উপমা, বর্ণনা, নাকি জোর দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Mathal usually means a likeness, and grammarians differed over the sentence built on it. A Basran grammarian in at-Tabari takes it as sifa, description, citing 30:27, to Him belongs the highest mathal, meaning the highest description; al-Khalil, in al-Qurtubi, says the same, and al-Baghawi, Ibn Kathir and as-Sa'di gloss it as description too. Sibawayh, also in al-Qurtubi, holds that its predicate is left unsaid: among what is recited to you is the description of the Garden. Al-Farra' treats mathal as an added word for emphasis, as in 42:11, and al-Baghawi reports a view that it is a connective.",
+            "bn": "আয়াতের প্রথম শব্দ মাসাল, যার সাধারণ অর্থ উপমা বা সদৃশ। এ শব্দ ঘিরে বাক্যটির গঠন নিয়ে ব্যাকরণবিদদের মধ্যে মতভেদ আছে। তাবারী এক বসরী ব্যাকরণবিদের মত আনেন: মাসাল এখানে সিফা, অর্থাৎ বর্ণনা। তাঁর দলিল ৩০:২৭, ওয়া লাহুল মাসালুল আ'লা, যার অর্থ সর্বোচ্চ গুণ-বর্ণনা তাঁরই। কুরতুবীর বর্ণনায় খলীলও একই কথা বলেন, আর বাগাভী, ইবন কাসীর ও সা'দী শব্দটির ব্যাখ্যা দেন বর্ণনা হিসেবেই। কুরতুবীতেই সীবাওয়াইহের মত: বাক্যের বিধেয় উহ্য, অর্থাৎ তোমাদের কাছে যা পাঠ করা হয় তার মধ্যে আছে জান্নাতের বর্ণনা। ফাররার মতে মাসাল শব্দটি বাড়তি, জোর দেওয়ার জন্য, যেমন ৪২:১১-এ। বাগাভী একটি মত উল্লেখ করেন যে শব্দটি সংযোগসূচক মাত্র।"
+          },
+          {
+            "en": "Az-Zajjaj, in al-Qurtubi, says Allah likened for us what is hidden from us to what we can see: the likeness of the Garden is a garden beneath which rivers flow. Abu 'Ali rejects both that reading and mathal as description, arguing that the rivers are in the Garden itself, not in its description. Muqatil reads a comparison: the Garden in its beauty, bliss and permanence is like the Fire in its torment, severity and permanence. At-Tabari's own choice is that mathal is named while the Garden itself is meant, because its description is nothing other than the Garden.",
+            "bn": "কুরতুবী যাজ্জাজের মতও আনেন। তাঁর মতে আমাদের কাছে যা অদৃশ্য, আল্লাহ তা বুঝিয়েছেন আমাদের দেখা জিনিসের উপমায়: জান্নাতের উপমা এমন এক বাগান, যার তলদেশে নদী বয়ে চলে। আবূ আলী এ ব্যাখ্যা যেমন মানেননি, তেমনি মাসালকে বর্ণনা অর্থে নেওয়াও মানেননি। তাঁর যুক্তি, নদী তো জান্নাতের ভেতরেই, জান্নাতের বর্ণনার ভেতরে নয়। মুকাতিল এখানে তুলনা দেখেন: সৌন্দর্য, নিয়ামত ও স্থায়িত্বে জান্নাতের অবস্থা যেমন, শাস্তি, কঠোরতা ও স্থায়িত্বে জাহান্নামের অবস্থাও তেমন। তাবারী নিজে যে মত বেছে নেন তা হলো, শব্দে মাসাল বলা হয়েছে, কিন্তু উদ্দেশ্য জান্নাত নিজেই, কারণ তার বর্ণনা তার থেকে আলাদা কিছু নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rivers Turned Wherever Wished",
+          "bn": "ইচ্ছেমতো বইয়ে নেওয়া নদী"
+        },
+        "p": [
+          {
+            "en": "Tajri min tahtiha al-anhar: rivers flow beneath it. The Muyassar places them beneath its trees and its palaces. Ibn Kathir pictures them running freely through its regions and sides, wherever its people wish; they make them gush forth and turn them however and wherever they like. He sets beside it 47:15, which opens with the same words and names rivers of water that does not go stale, of milk whose taste does not change, of wine delicious to those who drink, and of purified honey.",
+            "bn": "তাজরী মিন তাহতিহাল আনহার: তার তলদেশে নদী বয়ে চলে। মুয়াসসার বলে, নদীগুলো বয়ে যায় জান্নাতের গাছপালা আর প্রাসাদের নিচ দিয়ে। ইবন কাসীরের ছবিতে নদীগুলো ছড়িয়ে আছে জান্নাতের সব প্রান্তে, আর জান্নাতবাসীরা যেখানে চায় সেখানেই তা বয়ে যায়। তারা ইচ্ছেমতো সেগুলো উৎসারিত করে, যেভাবে খুশি যেদিকে খুশি ঘুরিয়ে নেয়। এরপর তিনি পাশে রাখেন ৪৭:১৫, যা শুরু হয় হুবহু এই শব্দে: মুত্তাকীদের যে জান্নাতের ওয়াদা দেওয়া হয়েছে তার বর্ণনা। সেখানে নাম এসেছে এমন পানির নদীর, যা কখনো দূষিত হয় না; এমন দুধের, যার স্বাদ বদলায় না; পানকারীদের জন্য সুস্বাদু শরাবের; আর পরিশোধিত মধুর।"
+          },
+          {
+            "en": "As-Sa'di names the same four rivers, of honey, wine, milk and water, and adds a detail of his own: they run without channels, watering the gardens and trees so that these bear every kind of fruit. A river here is not something one walks down to; it goes where it is wanted. Read beside the warning of the previous verse, the contrast is pointed. The deniers there had no one to shield them from Allah; here, even the water is at the service of the Garden's people.",
+            "bn": "সা'দীও এই চারটি নদীর নাম করেন: মধু, শরাব, দুধ আর পানির নদী। সঙ্গে নিজের থেকে একটি কথা যোগ করেন: এ নদীগুলো বয়ে চলে কোনো খাদ বা নালা ছাড়াই, আর বাগান ও গাছপালায় পানি দেয়, ফলে সেগুলোতে সব রকমের ফল ধরে। এখানে নদী এমন কিছু নয়, যার কাছে হেঁটে যেতে হয়। যেখানে মন চায়, নদী নিজেই সেখানে যায়। আগের আয়াতের সতর্কবাণীর পাশে রাখলে পার্থক্যটা চোখে পড়ে। সেখানে অস্বীকারকারীদের আল্লাহর পাকড়াও থেকে বাঁচানোর কেউ ছিল না। আর এখানে পানিও জান্নাতবাসীদের সেবায় নিয়োজিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Provision That Never Runs Out",
+          "bn": "যে খাবার কখনো ফুরায় না"
+        },
+        "p": [
+          {
+            "en": "Ukuluha da'im: its food is lasting. At-Tabari explains ukul as what is eaten there, and says it lasts for its people: it is not cut off from them, does not cease and does not perish, but stays fixed without end. Ibn Kathir widens the word to the Garden's foods, fruits and drinks, none of which is interrupted or used up. Al-Baghawi says its fruit and its bliss are never cut off. The Muyassar keeps it shortest of all: its fruit does not stop.",
+            "bn": "উকুলুহা দাইম: তার খাবার চিরস্থায়ী। তাবারী বলেন, উকুল মানে সেখানে যা খাওয়া হয়। জান্নাতবাসীদের জন্য তা স্থায়ী। কখনো তাদের থেকে বিচ্ছিন্ন হয় না, থেমে যায় না, নিঃশেষ হয় না, বরং শেষহীনভাবে টিকে থাকে। ইবন কাসীর শব্দটির পরিসর বাড়িয়ে তাতে আনেন জান্নাতের সব খাবার, ফলমূল আর পানীয়, যার কোনোটাই থামে না, ফুরিয়েও যায় না। বাগাভী বলেন, এর ফল ও নিয়ামত কখনো বিচ্ছিন্ন হয় না। মুয়াসসার সবচেয়ে সংক্ষেপে বলে: এর ফল কখনো বন্ধ হয় না।"
+          },
+          {
+            "en": "Ibn Kathir also supports the clause from the Qur'an. He cites 56:32 and 56:33, fruit in plenty, neither cut off nor forbidden, and 76:14, where the Garden's shade comes close over its people and its clusters are brought low within reach. Al-Qurtubi mentions, as something found in a report, what happens to a fruit once it is picked, and refers the reader to his book at-Tadhkira; Ibn Kathir relays a report on the same subject through at-Tabarani from Thawban. Neither grades it in the text fetched here, so nothing is built on it.",
+            "bn": "ইবন কাসীর এ অংশের সমর্থনে কুরআন থেকেও আয়াত আনেন। ৫৬:৩২ ও ৫৬:৩৩: প্রচুর ফলমূল, যা কখনো শেষ হয় না, নিষিদ্ধও হয় না। আর ৭৬:১৪: জান্নাতের ছায়া তাদের উপর ঝুঁকে থাকে, ফলের থোকা নামিয়ে আনা হয় হাতের নাগালে। কুরতুবী একটি বর্ণনার বরাতে উল্লেখ করেন, জান্নাতের ফল ছিঁড়ে নেওয়ার পর কী ঘটে, আর পাঠককে পাঠান নিজের বই আত-তাযকিরায়। ইবন কাসীরও তাবারানীর সূত্রে সাওবান (রাঃ) থেকে একই বিষয়ে একটি বর্ণনা আনেন। এখানে সংগৃহীত পাঠে তাঁদের কেউই এর মান উল্লেখ করেননি, তাই এর উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cluster Reached For",
+          "bn": "নামাজে হাত বাড়ানো ফলের থোকা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings one narration from the Two Sahihs on this clause. It is not a report about why the verse was revealed; he uses it to show what lasting food means. During the eclipse prayer, the Companions saw the Prophet ﷺ reach for something where he stood and then draw back. In al-Bukhari's wording from Ibn 'Abbas (no. 1052), he answered: \"I saw Paradise and stretched my hands towards a bunch (of its fruits) and had I taken it, you would have eaten from it as long as the world remains.\"",
+            "bn": "এ অংশে ইবন কাসীর দুই সহীহ থেকে একটি হাদীস আনেন। এটি আয়াত নাযিলের প্রেক্ষাপট নয়। চিরস্থায়ী খাবার বলতে কী বোঝায়, তা দেখাতেই তিনি এটি এনেছেন। সূর্যগ্রহণের নামাজে সাহাবীরা দেখলেন, নবী ﷺ দাঁড়ানো অবস্থায় কিছু একটা ধরতে হাত বাড়ালেন, তারপর পিছিয়ে এলেন। বুখারীর বর্ণনায় (নং ১০৫২) ইবন আব্বাস (রাঃ) থেকে, তিনি জবাব দেন: \"আমি জান্নাত দেখেছি। তারপর একটি থোকা ধরতে হাত বাড়িয়েছিলাম। যদি সেটা নিয়ে নিতাম, তাহলে দুনিয়া যতদিন থাকত, তোমরা তা থেকে খেয়ে যেতে পারতে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The point Ibn Kathir draws sits in the final clause: a single cluster, had it been brought into this world, would have fed people for as long as the world lasts. That is the measure of da'im when it is said of the Garden's food. He also relays from Abu Ya'la a report through Jabir on the same theme, noting that Muslim has a narration from Jabir attesting part of it, and from Ahmad a report through 'Utba ibn 'Abd about the size of a grape cluster there. These are mentioned only.",
+            "bn": "ইবন কাসীর যে শিক্ষা টানেন, তা হাদীসের শেষ বাক্যে। জান্নাতের একটিমাত্র থোকা দুনিয়ায় আনা হলে দুনিয়া যতদিন টিকে থাকত, ততদিন তা মানুষের খাবার জোগাত। জান্নাতের খাবারের বেলায় দাইম শব্দের মাপ এটাই। তিনি আবূ ইয়া'লা থেকে জাবির (রাঃ)-এর সূত্রে একই বিষয়ে আরেকটি বর্ণনা আনেন, আর বলেন যে মুসলিমে জাবির (রাঃ) থেকে একটি বর্ণনা আছে, যা এর আংশিক সমর্থন দেয়। আহমাদ থেকে উতবা ইবন আবদ (রাঃ)-এর সূত্রে জান্নাতের আঙুরের থোকার আকার নিয়েও একটি বর্ণনা আনেন। এগুলো শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eating Without Its Burdens",
+          "bn": "ভারহীন খাওয়াদাওয়া"
+        },
+        "p": [
+          {
+            "en": "Food that never ends raises a question people asked even then: what becomes of it? Ibn Kathir answers with a narration of Jabir in Muslim. In Muslim's wording (no. 2835), the Prophet ﷺ said that the people of Paradise would eat and drink, but would not spit, pass water, void excrement or suffer catarrh. Asked what then becomes of the food, he said: \"They would belch and sweat (and it would be over with their food), and their sweat would be that of musk and they would glorify and praise Allah as easily as you breathe.\"",
+            "bn": "যে খাবার কখনো শেষ হয় না, তা নিয়ে সেকালেও মানুষ প্রশ্ন করেছে: খাওয়ার পর সে খাবারের কী হয়? ইবন কাসীর এর জবাবে আনেন মুসলিমে বর্ণিত জাবির (রাঃ)-এর হাদীস। মুসলিমের বর্ণনায় (নং ২৮৩৫) নবী ﷺ বলেন, জান্নাতবাসীরা খাবে, পান করবে, কিন্তু থুতু ফেলবে না, প্রস্রাব-পায়খানা করবে না, নাকও ঝাড়বে না। জিজ্ঞেস করা হলো, তাহলে খাবারের কী হবে? তিনি বলেন: \"ঢেকুর আর ঘাম, মেশকের মতো সুগন্ধি ঘাম। আর তাসবীহ ও হামদ তাদের অন্তরে এমনভাবে জাগিয়ে দেওয়া হবে, যেমন জাগিয়ে দেওয়া হয় শ্বাস-প্রশ্বাস।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Food in this world comes with weight, waste and the need to eat again; food in the Garden is pleasure without any of its burdens. The last clause then turns from the body to worship: glorifying Allah comes to them the way breathing does, not as a task. Ibn Kathir also relays, from Ahmad and an-Nasa'i, a report through Zayd ibn Arqam about a question put by a man from the People of the Book, and from al-Hasan ibn 'Arafa a report through Ibn Mas'ud about the birds of the Garden. Both are mentioned only.",
+            "bn": "দুনিয়ার খাবার সঙ্গে আনে ভার, বর্জ্য, আর আবার খাওয়ার তাগিদ। জান্নাতের খাবার শুধুই আনন্দ, তার কোনো বোঝা নেই। শেষ বাক্যটি শরীর থেকে মনোযোগ ফেরায় ইবাদতের দিকে। আল্লাহর তাসবীহ সেখানে কোনো দায়িত্ব নয়, শ্বাস নেওয়ার মতোই স্বাভাবিক। ইবন কাসীর আহমাদ ও নাসাঈ থেকে যায়দ ইবন আরকাম (রাঃ)-এর সূত্রে আহলে কিতাবের এক ব্যক্তির করা প্রশ্ন বিষয়ে একটি বর্ণনা আনেন। আল-হাসান ইবন আরাফা থেকে ইবন মাসঊদ (রাঃ)-এর সূত্রে জান্নাতের পাখি বিষয়েও একটি বর্ণনা আনেন। দুটোই শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shade With No Sun Behind It",
+          "bn": "সূর্যহীন দেশের ছায়া"
+        },
+        "p": [
+          {
+            "en": "Wa-zilluha: and its shade. The verse names the shade and lets the word lasting carry over to it. Al-Qurtubi spells out the omission: its shade is likewise, meaning its fruit is never cut off and its shade never passes. At-Tabari gives the reason the shade lasts: there is no sun in the Garden. Al-Baghawi calls it a deep shade that does not pass; the Muyassar says it neither passes nor shrinks. Ibn Kathir says it neither passes nor contracts, and cites 4:57, where the believers are admitted into deep shade, zillan zalila.",
+            "bn": "ওয়া যিল্লুহা: আর তার ছায়া। আয়াত ছায়ার নাম নেয়, আর স্থায়ী শব্দটা নিজে থেকেই তার উপরও খাটে। কুরতুবী উহ্য অংশটা খুলে বলেন: তার ছায়াও তেমনই। অর্থাৎ তার ফল কখনো বিচ্ছিন্ন হয় না, তার ছায়াও কখনো সরে যায় না। ছায়া কেন স্থায়ী, তাবারী তার কারণ বলেন: জান্নাতে কোনো সূর্য নেই। বাগাভীর ভাষায় এ ছায়া গভীর, কখনো সরে না। মুয়াসসার বলে, তা সরেও না, কমেও না। ইবন কাসীর বলেন, তা সরে না, সংকুচিতও হয় না। এর সমর্থনে আনেন ৪:৫৭, যেখানে মুমিনদের প্রবেশ করানো হবে গভীর ছায়ায়, যিল্লান যালীলা।"
+          },
+          {
+            "en": "Ibn Kathir then cites from the Two Sahihs the tree whose shade a rider cannot cross. In al-Bukhari's wording from Abu Hurayra (no. 4881), the Prophet ﷺ said: \"In Paradise there is a tree which is so big that a rider can travel in its shade for one hundred years without passing it; and if you wish, you can recite: 'In shade long extended.'\" The verse recited is 56:30. Shade here slides with the sun and is gone by evening; this is a shade a lifetime of riding would not exhaust.",
+            "bn": "এরপর ইবন কাসীর দুই সহীহ থেকে সেই গাছের কথা আনেন, যার ছায়া কোনো আরোহী পার হতে পারে না। বুখারীর বর্ণনায় (নং ৪৮৮১) আবূ হুরায়রা (রাঃ) থেকে, নবী ﷺ বলেন: \"জান্নাতে একটি গাছ আছে, যার ছায়ায় আরোহী একশো বছর চলবে, তবু তা পার হতে পারবে না। চাইলে তোমরা পড়ো: ওয়া যিল্লিম মামদূদ, আর দীর্ঘ বিস্তৃত ছায়া।\" (আমাদের অনুবাদ) পঠিত আয়াতটি ৫৬:৩০। দুনিয়ার ছায়া সূর্যের সঙ্গে সরে যায়, সন্ধ্যা নামতেই হারিয়ে যায়। আর এ এমন ছায়া, যা সারাজীবন ঘোড়া ছুটিয়েও শেষ করা যায় না।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both read this clause as a reply to a group who claimed that the bliss of the Garden would cease and pass away. The verse answers them in its own terms, with food that lasts and shade that lasts. In a world where every shade moves with the sun and every harvest has its season, these are the two comforts the verse chooses to name, and the one quality it gives to both of them is the quality nothing in this world has: it does not end.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই এ অংশকে দেখেন এক দলের দাবির জবাব হিসেবে, যারা বলেছিল জান্নাতের নিয়ামত একসময় থেমে যাবে, নিঃশেষ হয়ে যাবে। আয়াত তাদের জবাব দেয় নিজের ভাষাতেই: খাবার স্থায়ী, ছায়াও স্থায়ী। দুনিয়ায় প্রতিটি ছায়া সূর্যের সঙ্গে সরে যায়, প্রতিটি ফসলের একটা মৌসুম থাকে। এমন জগতে আয়াত বেছে নিয়েছে এই দুটি আরাম। আর দুটিকেই দিয়েছে এমন এক গুণ, যা দুনিয়ার কোনো কিছুর নেই: এর কোনো শেষ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ends in One Sentence",
+          "bn": "এক বাক্যে দুই পরিণাম"
+        },
+        "p": [
+          {
+            "en": "Tilka 'uqba alladhina ttaqaw: that is the outcome of those who were mindful. At-Tabari explains: this Garden that Allah has described is the end of those who feared Allah, avoided disobeying Him and performed His obligations, and the end of those who disbelieve in Allah is the Fire. Al-Qurtubi reads the second half as the end of the deniers' affair, their Hereafter, the Fire which they enter. As-Sa'di closes with a question: how wide, then, is the clear gap between the two parties? The surah used 'uqba before, of the home that greets the patient in 13:24.",
+            "bn": "তিলকা উকবাল্লাযীনাত তাকাও: এটাই মুত্তাকীদের পরিণাম। তাবারী ব্যাখ্যা করেন, আল্লাহ যে জান্নাতের বর্ণনা দিলেন, তা তাদের শেষ ঠিকানা, যারা আল্লাহকে ভয় করেছে, তাঁর নাফরমানি থেকে দূরে থেকেছে আর তাঁর ফরজগুলো আদায় করেছে। আর আল্লাহকে অস্বীকারকারীদের শেষ ঠিকানা আগুন। কুরতুবী দ্বিতীয় অংশের অর্থ করেন এভাবে: মিথ্যা প্রতিপন্নকারীদের ব্যাপারের শেষ, তাদের আখিরাত, সেই আগুন যাতে তারা প্রবেশ করবে। সা'দী শেষ করেন একটি প্রশ্ন দিয়ে: দুই দলের মধ্যে তাহলে কত স্পষ্ট, কত বিশাল ব্যবধান! উকবা শব্দটি সূরায় আগেও এসেছে, ১৩:২৪-এ ধৈর্যশীলদের স্বাগত জানানো আবাসের প্রসঙ্গে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse states two outcomes in the Hereafter and names them by what people were: those who were mindful, and those who disbelieved. It describes what the text describes. It licenses nothing against any living person or community, gives no one the right to pronounce who among the living is headed where, and hands no believer a reason for contempt. Its address turns inward. The same line that holds out the Garden holds out the Fire, and the reader is meant to look to his own end before anyone else's.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি আখিরাতের দুটি পরিণামের কথা বলে, আর মানুষকে চিহ্নিত করে তাদের জীবনের পরিচয় দিয়ে: যারা মুত্তাকী ছিল, আর যারা কুফরি করেছিল। আয়াত যা বর্ণনা করে, শুধু সেটুকুই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। জীবিতদের মধ্যে কে কোথায় যাচ্ছে, সে রায় দেওয়ার অধিকারও কাউকে দেয় না। কোনো মুমিনের হাতে কাউকে তুচ্ছ করার অজুহাতও তুলে দেয় না। এর আহ্বান ভেতরের দিকে। যে লাইন জান্নাতের আশা দেখায়, সেই লাইনেই আগুনের কথা। পাঠকের কাজ অন্যের আগে নিজের পরিণামের দিকে তাকানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Competing for a Lasting Garden",
+          "bn": "স্থায়ী জান্নাতের জন্য প্রতিযোগিতা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his comment with a sermon by Bilal ibn Sa'd, the preacher of Damascus, which he relays through Ibn Abi Hatim. Servants of Allah, Bilal asked, has anyone come to tell you that any of your worship has been accepted, or any of your sins forgiven? He recited 23:115: did you think We created you in vain, and that you would not be returned to Us? Then he swore by Allah that if the reward were paid to them in this world at once, every one of them would think little of what had been made obligatory on them.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শেষ করেন দামেস্কের খতীব বিলাল ইবন সা'দের একটি খুতবা দিয়ে, যা তিনি এনেছেন ইবন আবী হাতিমের সূত্রে। বিলাল জিজ্ঞেস করেছিলেন: আল্লাহর বান্দারা, কেউ কি এসে তোমাদের খবর দিয়েছে যে তোমাদের কোনো ইবাদত কবুল হয়েছে, কিংবা কোনো গুনাহ মাফ হয়েছে? তারপর তিলাওয়াত করেন ২৩:১১৫: তোমরা কি ভেবেছিলে, আমি তোমাদের অনর্থক সৃষ্টি করেছি, আর তোমাদের আমার কাছে ফিরিয়ে আনা হবে না? এরপর আল্লাহর কসম করে বলেন, প্রতিদান যদি দুনিয়াতেই নগদ দিয়ে দেওয়া হতো, তাহলে তোমাদের প্রত্যেকেই নিজের উপর ফরজ করা দায়িত্বকে সামান্য মনে করত।"
+          },
+          {
+            "en": "Then he turned the question on his hearers: do you want obedience to Allah for the sake of hastening your share of this world, and not compete for a Garden whose food is lasting, and its shade? He finished with the rest of this verse, the outcome of the mindful and the outcome of the disbelievers. His point lands on the word da'im. People will labour hard for what pays at once and ends soon. The verse offers what does not end, and Bilal's question still stands: what am I competing for, and does its food last, and its shade?",
+            "bn": "তারপর প্রশ্নটা তিনি ঘুরিয়ে দেন শ্রোতাদের দিকে: তোমরা কি আল্লাহর আনুগত্য চাও দুনিয়ার ভাগ তাড়াতাড়ি পাওয়ার জন্য? আর এমন জান্নাতের জন্য প্রতিযোগিতা করো না, যার খাবার চিরস্থায়ী, ছায়াও? খুতবা শেষ করেন এ আয়াতের বাকি অংশ দিয়ে: মুত্তাকীদের পরিণাম, আর কাফিরদের পরিণাম। তাঁর কথার ভার গিয়ে পড়ে দাইম শব্দের উপর। যা সঙ্গে সঙ্গে ফল দেয় আর দ্রুত ফুরিয়ে যায়, তার পেছনে মানুষ প্রাণপণ খাটে। আয়াত দেয় এমন কিছু, যার শেষ নেই। বিলালের প্রশ্ন আজও প্রতিটি পাঠকের সামনে: আমি কিসের জন্য প্রতিযোগিতা করছি? তার খাবার কি স্থায়ী, তার ছায়া কি স্থায়ী?"
+          }
+        ]
+      }
+    ]
+  },
   "13:36": {
     "sections": [
       {
