@@ -7323,6 +7323,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:100": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Compulsion Was Ruled Out",
+          "bn": "জবরদস্তির প্রশ্নের পরে"
+        },
+        "p": [
+          {
+            "en": "Surah Yunus is nearing its close here, in a run of verses about people whom signs did not move. 10:96 and 10:97 say that those against whom the word of your Lord has come into effect will not believe, even if every sign comes to them, until they see the painful punishment. 10:98 names the one town whose faith came in time, the people of Yunus (AS). 10:99 then says that had your Lord willed, everyone on earth would have believed, and asks the Prophet ﷺ whether he would compel people until they become believers.",
+            "bn": "সূরা ইউনুস এখানে শেষের দিকে এসে পড়েছে। আয়াতগুলো এমন লোকদের নিয়ে, নিদর্শন যাদের টলাতে পারেনি। ১০:৯৬ ও ১০:৯৭ বলে, যাদের ব্যাপারে তোমার রবের বাণী সত্য হয়ে গেছে, তারা ঈমান আনবে না। প্রতিটি নিদর্শন তাদের কাছে এলেও না, যতক্ষণ না যন্ত্রণাদায়ক শাস্তি নিজের চোখে দেখে। ১০:৯৮ একটিমাত্র জনপদের নাম নেয়, যাদের ঈমান সময় থাকতে এসেছিল: ইউনুস (আঃ)-এর কওম। তারপর ১০:৯৯ বলে, তোমার রব চাইলে দুনিয়ার সবাই ঈমান আনত। আর নবী ﷺ-কে জিজ্ঞেস করে, তুমি কি মানুষকে জবরদস্তি করবে, যাতে তারা মুমিন হয়ে যায়?"
+          },
+          {
+            "en": "10:100 carries the same subject one step further. Belief was never in anyone's gift but Allah's, and what settles on those who refuse is tied to a failure of their own: they do not reason. The next verse, 10:101, turns to the remedy and tells the Prophet ﷺ to say, look at what is in the heavens and the earth. The passage then runs on to 10:104 to 10:106, where he declares whom he worships. None of the commentaries consulted reports an occasion of revelation for this verse, so its placement is its context.",
+            "bn": "১০:১০০ একই প্রসঙ্গকে আরেক ধাপ এগিয়ে নেয়। ঈমান দেওয়ার মালিক আল্লাহ ছাড়া আর কেউ কখনো ছিল না। আর যারা মুখ ফিরিয়ে নেয়, তাদের উপর যা চেপে বসে তার সঙ্গে জুড়ে আছে তাদের নিজেদেরই এক ঘাটতি: তারা বুদ্ধি খাটায় না। পরের আয়াত ১০:১০১ প্রতিকারের দিকে ফেরে। নবী ﷺ-কে বলতে বলা হয়, আসমান ও জমিনে কী আছে তা চেয়ে দেখ। এরপর আলোচনা গড়িয়ে যায় ১০:১০৪ থেকে ১০:১০৬ পর্যন্ত, যেখানে তিনি ঘোষণা করেন কার ইবাদত করেন। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের শানে নুযূল উল্লেখ করেনি। তাই আয়াতের অবস্থানই এর প্রেক্ষাপট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fourteen Words, One Pause",
+          "bn": "চৌদ্দ শব্দ, এক বিরতি"
+        },
+        "p": [
+          {
+            "en": "The verse runs to 14 Arabic words, with one pause mark printed after the name of Allah and not counted among them. The first half is a negation with an exception: wa ma kana li-nafsin an tu'mina illa bi-idhni llah, it is not for a soul to believe except by the leave of Allah. The second half is a statement in the present tense: wa yaj'alu r-rijsa 'ala lladhina la ya'qilun, and He places the rijs on those who do not reason. The verb's subject is not named in the line; al-Baghawi and al-Muyassar both supply it: Allah.",
+            "bn": "আয়াতে আরবি শব্দ ১৪টি। আল্লাহর নামের পরে একটি বিরতি-চিহ্ন ছাপা আছে, সেটি শব্দ হিসেবে গোনা হয়নি। প্রথম অর্ধেক একটি না-বাচক বাক্য, সঙ্গে একটি ব্যতিক্রম: ওয়ামা কানা লিনাফসিন আন তু'মিনা ইল্লা বিইযনিল্লাহ, আল্লাহর অনুমতি ছাড়া কোনো প্রাণের পক্ষে ঈমান আনা সম্ভব নয়। দ্বিতীয় অর্ধেক বর্তমান কালের বিবৃতি: ওয়া ইয়াজআলুর রিজসা আলাল্লাযীনা লা ইয়া'কিলূন, আর যারা বুদ্ধি খাটায় না, তিনি তাদের উপর রিজস চাপিয়ে দেন। ক্রিয়ার কর্তার নাম বাক্যে নেই। বাগাভী ও মুয়াসসার দুজনেই তা পূরণ করে দেন: আল্লাহ।"
+          },
+          {
+            "en": "Al-Qurtubi calls the ma a negation and glosses the frame as ma yanbaghi: it is not fitting that any soul believe except by His decree. Al-Baghawi gives the same gloss and then a second, under the words it is said: ma kanat nafsun, no soul was ever one to believe.  The same frame, with the same exception, appears in 3:145: it is not for a soul to die except by the leave of Allah, at a term written down. Read side by side, these verses set believing beside dying as matters that turn on His leave.",
+            "bn": "কুরতুবী বলেন, এখানে মা শব্দটি না-বাচক, আর পুরো কাঠামোর অর্থ মা ইয়ামবাগী: তাঁর ফয়সালা ছাড়া কোনো প্রাণের ঈমান আনা সংগত নয়। বাগাভীও একই ব্যাখ্যা দেন। তারপর 'বলা হয়' কথাটি জুড়ে দ্বিতীয় একটি অর্থ আনেন: মা কানাত নাফসুন, কোনো প্রাণ কখনো এমন ছিল না যে ঈমান আনবে। ঠিক একই কাঠামো, একই ব্যতিক্রমসহ, পাওয়া যায় ৩:১৪৫ আয়াতে: আল্লাহর অনুমতি ছাড়া কোনো প্রাণের মৃত্যু হয় না, মেয়াদ লেখা আছে। আয়াত দুটি পাশাপাশি পড়লে দেখা যায়, ঈমান আনা আর মৃত্যু, দুটোই তাঁর অনুমতির উপর নির্ভর করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Decree, Command, Will, Knowledge",
+          "bn": "ফয়সালা, আদেশ, ইচ্ছা, জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "What is the idhn, the leave, in illa bi-idhni llah? The commentators give a spread of answers. At-Tabari, through a chain that passes through Ibn al-Mubarak, reports Sufyan ath-Thawri saying: by the decree of Allah, bi-qada'i llah. Al-Qurtubi gathers four words into his gloss: by His decree, His measuring out, His will and His intent. Al-Baghawi reports Ibn Abbas (RA) saying: by the command of Allah. He reports Ata' saying: by the will of Allah. And he adds a third, under the words it is said: by the knowledge of Allah.",
+            "bn": "ইল্লা বিইযনিল্লাহ, এখানে ইযন বা অনুমতি বলতে কী বোঝায়? তাফসীরকারেরা কয়েক রকম উত্তর দিয়েছেন। তাবারী ইবনুল মুবারক হয়ে আসা এক সনদে সুফিয়ান সাওরীর কথা আনেন: বিকাদাইল্লাহ, আল্লাহর ফয়সালায়। কুরতুবী তাঁর ব্যাখ্যায় চারটি শব্দ একসঙ্গে রাখেন: তাঁর ফয়সালা, তাঁর তাকদীর, তাঁর ইচ্ছা ও তাঁর অভিপ্রায়। বাগাভী ইবন আব্বাস (রাঃ)-এর কথা আনেন: আল্লাহর আদেশে। আতার কথা আনেন: আল্লাহর ইচ্ছায়। আর 'বলা হয়' কথাটি জুড়ে তৃতীয় একটি অর্থও দেন: আল্লাহর জ্ঞানে।"
+          },
+          {
+            "en": "Al-Muyassar pairs the leave with tawfiq, the granting of success: no soul believes in Allah except by His leave and His enabling. The glosses differ in what they stress. A command is addressed to someone who may obey or refuse; a decree is what comes to pass; knowledge is what precedes both. Theologians have argued long over how these meet in a verse like this, and this article takes no side in that argument. The commentators consulted set the meanings down together, without ranking them, and so do we.",
+            "bn": "মুয়াসসার অনুমতির সঙ্গে তাওফীক জুড়ে দেন: আল্লাহর অনুমতি ও তাঁর তাওফীক ছাড়া কেউ তাঁর প্রতি ঈমান আনতে পারে না। ব্যাখ্যাগুলোর জোর পড়েছে ভিন্ন ভিন্ন জায়গায়। আদেশ দেওয়া হয় এমন কাউকে, যে মানতেও পারে, অমান্যও করতে পারে। ফয়সালা হলো যা ঘটেই যায়। আর জ্ঞান দুটোরই আগে থাকে। এমন আয়াতে এগুলো কীভাবে মেলে, তা নিয়ে কালামশাস্ত্রবিদেরা দীর্ঘ তর্ক করেছেন। এ লেখা সে তর্কে কোনো পক্ষ নিচ্ছে না। যেসব তাফসীর দেখা হয়েছে, সেগুলো অর্থগুলোকে কোনো ক্রম না দিয়ে পাশাপাশি রেখেছে। আমরাও তাই রাখছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room for Faith to Grow",
+          "bn": "ঈমান বেড়ে ওঠার জমি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di joins two senses of the leave explicitly. Illa bi-idhni llah, he says, means by His intent and His will, and by His leave that belongs both to decree and to law. Then he says who receives it. Whoever among creation is receptive to faith, so that faith grows and thrives in him, Allah grants success and guides. On his reading the leave reaches a soul that is open to it, and he does not set the human side and the divine side against each other.",
+            "bn": "সা'দী অনুমতির দুটি দিক স্পষ্ট করে একসঙ্গে রাখেন। তাঁর মতে ইল্লা বিইযনিল্লাহ মানে আল্লাহর অভিপ্রায় ও ইচ্ছায়, আর তাঁর সেই অনুমতিতে, যা একই সঙ্গে তাকদীরের অনুমতি আবার শরীয়তের অনুমতিও। তারপর বলেন, এ অনুমতি কে পায়। সৃষ্টির মধ্যে যে ঈমান গ্রহণের উপযোগী, যার ভেতরে ঈমান বেড়ে ওঠে ও পুষ্ট হয়, আল্লাহ তাকে তাওফীক দেন, হেদায়েত দেন। তাঁর ব্যাখ্যায় অনুমতি পৌঁছায় সেই প্রাণে, যে তার জন্য খোলা। মানুষের দিক আর আল্লাহর দিককে তিনি পরস্পরের বিপরীতে দাঁড় করান না।"
+          },
+          {
+            "en": "Ibn Kathir adds justice to the picture. He is the Just in all of that, he writes, in guiding whom He guides and leaving astray whom He leaves astray. The abridged English of Ibn Kathir, which reads 10:99 and 10:100 together, says that Allah does what He wants, guiding and leaving astray whom He wills, all out of His knowledge, wisdom and justice. At-Tabari makes the same pairing inside the verse: Allah guides whom He wills to faith in you, Muhammad, and gives him leave to believe you, and He places the rijs on those who do not reason.",
+            "bn": "ইবন কাসীর এখানে ন্যায়ের কথা যোগ করেন। তিনি লেখেন, এর সবকিছুতে আল্লাহ ন্যায়পরায়ণ: যাকে হেদায়েত দেন তাকে হেদায়েত দেওয়ায়, আর যাকে পথহারা করেন তাকে পথহারা করায়। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ১০:৯৯ ও ১০:১০০ একসঙ্গে পড়ে বলে, আল্লাহ যা চান তা-ই করেন। যাকে চান হেদায়েত দেন, যাকে চান পথহারা করেন, আর সবই তাঁর জ্ঞান, প্রজ্ঞা ও ন্যায় থেকে। তাবারী আয়াতের ভেতরেই একই জোড় দেখান: হে মুহাম্মাদ, আল্লাহ যাকে চান তোমার প্রতি ঈমানের পথ দেখান, তোমাকে সত্য বলে মানার অনুমতি দেন। আর যারা বুদ্ধি খাটায় না, তাদের উপর রিজস চাপিয়ে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Settles on the Refusers",
+          "bn": "যারা ফিরিয়ে দেয় তাদের উপর"
+        },
+        "p": [
+          {
+            "en": "Then the rijs. At-Tabari explains it as al-'adhab, the punishment, and the anger of Allah, and through his chain to Ibn Abbas (RA) he reports a single word for it: as-sakhat, displeasure. Al-Baghawi also makes it punishment and equates it with rijz. Al-Qurtubi likewise says punishment, and notes that the word is said with the first letter carrying either damma or kasra, rujs or rijs, two dialect forms of one word. Al-Muyassar says punishment and disgrace, placed on those who do not take in His command and prohibition.",
+            "bn": "এবার রিজস। তাবারী এর ব্যাখ্যা করেন আল-আযাব, অর্থাৎ শাস্তি, আর আল্লাহর গজব দিয়ে। তাঁর সনদে ইবন আব্বাস (রাঃ) থেকে এর জন্য একটিমাত্র শব্দ আসে: আস-সাখাত, অসন্তোষ। বাগাভীও একে শাস্তি বলেন এবং রিজযের সমার্থক ধরেন। কুরতুবীও বলেন শাস্তি। সঙ্গে জানান, শব্দের প্রথম অক্ষরে পেশ বা যের দুটোই চলে, রুজস কিংবা রিজস, একই শব্দের দুই আঞ্চলিক রূপ। মুয়াসসার বলেন শাস্তি ও লাঞ্ছনা, যা চাপে তাদের উপর, যারা আল্লাহর আদেশ-নিষেধ বুঝে নেয় না।"
+          },
+          {
+            "en": "Ibn Kathir reads it differently. For him rijs is al-khabal wa d-dalal: khabal, which the abridged English renders as disorder, and misguidance. As-Sa'di says evil and misguidance. So the commentators fall into two readings, and the difference matters. In the first reading, the rijs is what follows, a penalty or a displeasure. In the second, it is a condition that settles on the person, a confusion that keeps him from seeing straight. Both are in the texts fetched for this verse, and none of these commentators argues against the other's reading.",
+            "bn": "ইবন কাসীর ভিন্নভাবে পড়েন। তাঁর কাছে রিজস হলো আল-খাবাল ওয়াদ-দালাল। খাবালকে সংক্ষিপ্ত ইংরেজি সংস্করণ বলেছে বিশৃঙ্খলা, আর দালাল মানে পথভ্রষ্টতা। সা'দী বলেন অনিষ্ট ও পথভ্রষ্টতা। ফলে তাফসীরকারদের কথা দুই ভাগে পড়ে, আর পার্থক্যটা গুরুত্বপূর্ণ। এক ব্যাখ্যায় রিজস হলো পরিণাম, অর্থাৎ শাস্তি বা অসন্তোষ। অন্য ব্যাখ্যায় তা এক অবস্থা, যা মানুষের উপর চেপে বসে, এমন এক বিভ্রান্তি যা তাকে সোজা দেখতে দেয় না। এ আয়াতের জন্য আনা লেখাগুলোতে দুটোই আছে। কেউ অন্যজনের ব্যাখ্যার বিরুদ্ধে যুক্তি দেননি।"
+          },
+          {
+            "en": "The same phrase appears once more, in 6:125: thus Allah places the rijs on those who do not believe. It closes a verse about a chest opened to Islam and a chest made tight and constricted. There the trait named is not believing; here it is not reasoning. A reading also changes the verb from He to We. Al-Qurtubi reports that al-Hasan, the reciter Abu Bakr and al-Mufaddal read wa-naj'alu, with nun, We place, in the plural of majesty. Al-Baghawi names Abu Bakr for it and says the rest read with ya, He places.",
+            "bn": "একই বাক্যাংশ আরেকবার এসেছে, ৬:১২৫ আয়াতে: এভাবে আল্লাহ রিজস চাপিয়ে দেন তাদের উপর, যারা ঈমান আনে না। সে আয়াতের শুরুতে আছে ইসলামের জন্য খুলে দেওয়া বুক, আর এমন বুক যাকে সংকীর্ণ ও রুদ্ধ করে দেওয়া হয়। সেখানে যে স্বভাবের নাম নেওয়া হয়েছে তা ঈমান না আনা, এখানে বুদ্ধি না খাটানো। একটি কিরাআতে ক্রিয়াটি 'তিনি' থেকে 'আমি' হয়ে যায়। কুরতুবী জানান, হাসান, কারী আবু বকর ও মুফাদ্দাল পড়েছেন ওয়া নাজআলু, নূন দিয়ে, অর্থাৎ আমি চাপিয়ে দিই, মর্যাদাবোধক বহুবচনে। বাগাভী এ কিরাআতের জন্য আবু বকরের নাম নেন এবং বলেন, বাকিরা পড়েছেন ইয়া দিয়ে: তিনি চাপিয়ে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reasoning That Has an Object",
+          "bn": "বুদ্ধি খাটানোর বিষয়টি কী"
+        },
+        "p": [
+          {
+            "en": "Who are alladhina la ya'qilun, those who do not reason? At-Tabari answers at length: those who do not take in from Allah His proofs, His admonitions and His signs, by which He pointed to the prophethood of Muhammad ﷺ and to the truth of what he called them to, the oneness of Allah and the casting off of rivals and idols. Ibn Kathir says Allah's proofs and evidences. Al-Qurtubi, al-Baghawi and al-Muyassar give a different object: His command and His prohibition. As-Sa'di joins both, adding that they pay no attention to His counsels and admonitions.",
+            "bn": "আল্লাযীনা লা ইয়া'কিলূন, যারা বুদ্ধি খাটায় না, তারা কারা? তাবারী বিস্তারিত উত্তর দেন। তারা আল্লাহর কাছ থেকে আসা তাঁর প্রমাণ, উপদেশ ও নিদর্শন বুঝে নেয় না, যেগুলো দিয়ে তিনি মুহাম্মাদ ﷺ-এর নবুওয়াত দেখিয়ে দিয়েছেন। দেখিয়ে দিয়েছেন তিনি যে দাওয়াত দিয়েছেন তার সত্যতাও: আল্লাহর একত্ব, আর সব শরিক ও মূর্তি ঝেড়ে ফেলা। ইবন কাসীর বলেন, আল্লাহর প্রমাণ ও দলিল। কুরতুবী, বাগাভী ও মুয়াসসার অন্য বিষয়ের কথা বলেন: তাঁর আদেশ ও নিষেধ। সা'দী দুটোকেই জুড়ে দেন এবং যোগ করেন, তাঁর নসিহত ও উপদেশের দিকে তারা কোনো খেয়ালই দেয় না।"
+          },
+          {
+            "en": "Notice what these glosses share. In every one, the verb has an object, and the object comes from Allah: proofs to be understood, or commands to be taken in. None of them reads la ya'qilun as a remark about native intelligence. What is missing is not a mind but a mind turned toward what was sent. The surah used the same words in 10:42: will you make the deaf hear, even though they do not reason? And the very next verse, 10:101, opens with the command to look at the heavens and the earth.",
+            "bn": "ব্যাখ্যাগুলোর মধ্যে মিল কোথায়, সেটা খেয়াল করার মতো। প্রতিটিতেই ক্রিয়াটির একটা বিষয় আছে, আর সেই বিষয় আসে আল্লাহর কাছ থেকে: বোঝার মতো প্রমাণ, কিংবা মেনে নেওয়ার মতো আদেশ। কেউই লা ইয়া'কিলূনকে জন্মগত মেধার মাপ হিসেবে পড়েননি। ঘাটতিটা বুদ্ধির নয়, ঘাটতি হলো যা পাঠানো হয়েছে তার দিকে বুদ্ধিকে না ফেরানো। এই সূরাতেই ১০:৪২ আয়াতে একই শব্দ এসেছে: তুমি কি বধিরকে শোনাবে, যদিও তারা বুদ্ধি খাটায় না? আর ঠিক পরের আয়াত ১০:১০১ শুরু হয় আসমান ও জমিনের দিকে তাকানোর আদেশ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Convey, Then Leave Them",
+          "bn": "পৌঁছে দেওয়া, তারপর ছেড়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the whole verse as spoken to the Prophet ﷺ. No soul I created, he paraphrases, has any way to believing you, Muhammad, except that I give it leave. So do not exhaust yourself in seeking its guidance. Convey to it the warning of Allah, make known to it what your Lord commanded you to make known, then leave it, for its guidance is in the hand of its Creator. Al-Muyassar says the same in brief: do not exhaust yourself in that, for their affair is with Allah.",
+            "bn": "তাবারী পুরো আয়াতটিকে নবী ﷺ-এর প্রতি সম্বোধন হিসেবে পড়েন। তাঁর ভাষ্যে কথাটা এমন: হে মুহাম্মাদ, আমার সৃষ্ট কোনো প্রাণের পক্ষে তোমাকে সত্য বলে মানার কোনো পথ নেই, যতক্ষণ না আমি তাকে অনুমতি দিই। তাই তার হেদায়েতের খোঁজে নিজেকে নিঃশেষ করো না। আল্লাহর সতর্কবাণী তার কাছে পৌঁছে দাও। তোমার রব যা জানাতে বলেছেন, তা তাকে জানাও। তারপর তাকে ছেড়ে দাও, কারণ তার হেদায়েত তার স্রষ্টার হাতে। মুয়াসসার সংক্ষেপে একই কথা বলেন: এ ব্যাপারে নিজেকে কষ্টে ফেলো না, তাদের বিষয় আল্লাহর কাছে।"
+          },
+          {
+            "en": "In the abridged English, Ibn Kathir reads 10:99 and 10:100 as one passage and gathers its sister verses, among them 11:118 and 11:119, 13:31, 28:56 and 88:21 to 88:22. The entry on 10:99 walks through that list, so naming it is enough here. None of the commentaries consulted attaches a saying of the Prophet ﷺ to this verse. What they bring is the word of a Companion, Ibn Abbas (RA), on two of its words, and of later scholars such as Sufyan and Ata'. That is commentary, not narration, and the place is left empty rather than filled from elsewhere.",
+            "bn": "সংক্ষিপ্ত ইংরেজি সংস্করণে ইবন কাসীর ১০:৯৯ ও ১০:১০০ এক অংশ হিসেবে পড়েন এবং এর সমগোত্রীয় আয়াতগুলো জড়ো করেন। তার মধ্যে আছে ১১:১১৮ ও ১১:১১৯, ১৩:৩১, ২৮:৫৬, আর ৮৮:২১ ও ৮৮:২২। ১০:৯৯ আয়াতের লেখায় তালিকাটি ধরে ধরে আলোচনা আছে, তাই এখানে নাম নেওয়াই যথেষ্ট। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো বাণী জুড়ে দেয়নি। যা এসেছে তা একজন সাহাবি, ইবন আব্বাস (রাঃ)-এর করা দুটি শব্দের ব্যাখ্যা, আর পরের আলেমদের কথা, যেমন সুফিয়ান ও আতা। এগুলো তাফসীর, হাদীস নয়। তাই জায়গাটা অন্য কোথাও থেকে ধার করে ভরানো হয়নি, খালিই রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Label to Throw",
+          "bn": "ছুড়ে মারার তকমা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: a weight placed by Allah on those who will not take in His proofs and His commands. It licenses nothing against any living person or community. It gives no one the standing to decide that a neighbour, a relative or a whole people is beyond the leave of Allah, or to throw the words those who do not reason at whoever disagrees. At-Tabari's reading points the other way: convey what was sent, then leave the outcome with the Creator.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে, ঠিক ততটুকুই বর্ণনা করে: আল্লাহর প্রমাণ ও আদেশ যারা বুঝে নিতে চায় না, তাদের উপর তাঁর চাপিয়ে দেওয়া এক ভার। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কোনো প্রতিবেশী, আত্মীয় বা গোটা কোনো জাতি আল্লাহর অনুমতির বাইরে চলে গেছে, এমন রায় দেওয়ার অধিকার এটি কাউকে দেয় না। যে দ্বিমত করে তার দিকে 'যারা বুদ্ধি খাটায় না' কথাটা ছুড়ে মারার অধিকারও দেয় না। তাবারীর ব্যাখ্যা বরং উল্টো দিকে ইশারা করে: যা পাঠানো হয়েছে তা পৌঁছে দিন, ফলাফল স্রষ্টার হাতে ছেড়ে দিন।"
+          },
+          {
+            "en": "Turned inward, the verse asks two things that are easy to separate and should not be. The first half forbids pride in one's own faith, because it was given. The second forbids using the first half as an excuse. A person who says that faith is in Allah's hand and then never reads, never asks and never weighs a proof has moved toward the people the verse describes. Al-Qurtubi's gloss brings it into ordinary days: the reasoning meant here includes taking in His command and His prohibition, which a believer meets every morning.",
+            "bn": "নিজের দিকে ফেরালে আয়াতটি দুটি জিনিস চায়। এ দুটি আলাদা করে ফেলা সহজ, কিন্তু আলাদা করা উচিত নয়। প্রথম অর্ধেক নিজের ঈমান নিয়ে অহংকার করতে নিষেধ করে, কারণ ঈমান দান হিসেবে পাওয়া। দ্বিতীয় অর্ধেক প্রথম অর্ধেককে অজুহাত বানাতে নিষেধ করে। কেউ যদি বলে ঈমান তো আল্লাহর হাতে, আর তারপর কখনো পড়ে না, প্রশ্ন করে না, কোনো প্রমাণ যাচাই করে না, তবে সে আয়াতে বর্ণিত লোকদের দিকেই সরে গেল। কুরতুবীর ব্যাখ্যা কথাটাকে প্রতিদিনের জীবনে নামিয়ে আনে: এখানে বুদ্ধি খাটানোর মধ্যে আছে আল্লাহর আদেশ ও নিষেধ বুঝে নেওয়া, যার মুখোমুখি একজন মুমিন হয় প্রতিদিন সকালে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking to Be Let In",
+          "bn": "অনুমতি চেয়ে দোয়া"
+        },
+        "p": [
+          {
+            "en": "A supplication can be built from the verse's own words, offered as that and not as a transmitted du'a. O Allah, no soul believes except by Your leave; grant me Your leave and keep it for me. Make me among those who reason about Your signs and take in Your command, and do not place on me the rijs You place on those who do not. For those I love who are still far, I convey what I can, and I leave their hearts with You.",
+            "bn": "আয়াতের নিজের শব্দ দিয়ে একটি দোয়া গড়ে নেওয়া যায়। এটা সেভাবেই দেওয়া হলো, বর্ণিত কোনো দোয়া হিসেবে নয়। হে আল্লাহ, তোমার অনুমতি ছাড়া কোনো প্রাণ ঈমান আনে না। আমাকে তোমার অনুমতি দাও, আর তা আমার জন্য ধরে রাখো। আমাকে তাদের দলে রাখো, যারা তোমার নিদর্শন নিয়ে ভাবে আর তোমার আদেশ বুঝে নেয়। যারা ভাবে না, তাদের উপর যে রিজস তুমি চাপাও, তা আমার উপর চাপিয়ো না। আমার প্রিয় যারা এখনো দূরে, তাদের কাছে আমি যতটুকু পারি পৌঁছে দিই, আর তাদের অন্তর তোমার হাতে ছেড়ে দিই।"
+          },
+          {
+            "en": "Then the questions to carry. When did I last thank Allah for my faith as a gift rather than an achievement? Which of His signs have I passed over this week without stopping to think? Is there anyone I have quietly written off, as if the leave were mine to withhold? And where have I said it is up to Allah as a reason to stop learning, rather than as a reason to keep asking Him?",
+            "bn": "তারপর কিছু প্রশ্ন, যা সঙ্গে রাখা যায়। শেষ কবে নিজের ঈমানের জন্য আল্লাহর শুকরিয়া আদায় করেছি, নিজের অর্জন হিসেবে নয়, তাঁর দান হিসেবে? এ সপ্তাহে তাঁর কোন নিদর্শন পাশ কাটিয়ে গেছি, একটু থেমে ভাবিনি? এমন কেউ কি আছে, যাকে মনে মনে বাতিলের খাতায় তুলে দিয়েছি, যেন অনুমতি আটকে রাখার ক্ষমতা আমার? আর কোথায় 'সব আল্লাহর হাতে' বলে শেখা থামিয়ে দিয়েছি, অথচ কথাটা ছিল তাঁর কাছে চাইতে থাকার কারণ?"
+          }
+        ]
+      }
+    ]
+  },
   "10:102": {
     "sections": [
       {

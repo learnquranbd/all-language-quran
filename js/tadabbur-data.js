@@ -45257,6 +45257,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your road ends with Allah, who is able to raise and to repay. Let that ending shape today: repent while there is time, and keep hope and fear together.",
     "lessonBn": "আপনার পথের শেষ আল্লাহর কাছে, যিনি আবার জীবিত করতে আর প্রতিদান দিতে সক্ষম। সেই শেষটাই আজকের দিনকে গড়ে তুলুক: সময় থাকতে তওবা করুন, আর আশা ও ভয় দুটোকেই সঙ্গে রাখুন।"
+  },
+  "10:100": {
+    "reflectionEn": "Fourteen words, and the first half closes a door I thought I held the key to. No soul believes except by Allah's leave. Not by mine, not by my parents', not by my teacher's. Faith is given, and the giving is His. The second half is just as plain: something heavy settles on those who will not reason, who are shown the signs and decline to think them through. So the verse asks two things of me at once. Ask for the leave, because I cannot manufacture belief, not even my own. And use the reason I was given, because the weight falls on those who refuse to. Am I doing both, or leaning on one to excuse neglecting the other?",
+    "reflectionBn": "মাত্র চৌদ্দটি শব্দ। প্রথম অর্ধেকেই এমন এক দরজা বন্ধ হয়ে যায়, যার চাবি আমার হাতে আছে বলে ভাবতাম। আল্লাহর অনুমতি ছাড়া কেউ ঈমান আনতে পারে না। আমার চেষ্টায় না, বাবা-মায়ের চেষ্টায় না, উস্তাদের চেষ্টায়ও না। ঈমান আসে দান হয়ে, আর দেওয়ার মালিক তিনিই। দ্বিতীয় অর্ধেকও সমান স্পষ্ট: যারা বুদ্ধি খাটায় না, তাদের উপর ভারী কিছু চেপে বসে। নিদর্শন তাদের সামনে আসে, কিন্তু তা নিয়ে ভাবতে তারা রাজি হয় না। তাই আয়াতটি একসাথে দুটো জিনিস চায়। অনুমতি চেয়ে নিন, কারণ ঈমান নিজে বানিয়ে নেওয়া যায় না, নিজেরটাও না। আর যে বুদ্ধি দেওয়া হয়েছে তা কাজে লাগান, কারণ ভারটা পড়ে তাদের উপর, যারা তা খাটাতে চায় না। আমি কি দুটোই করছি, নাকি একটার দোহাই দিয়ে অন্যটা ফেলে রেখেছি?",
+    "pointsEn": [
+      "When I pray about my own faith, do I ask for it as a gift, or assume it is simply mine to keep?",
+      "Which sign in my own life have I been shown more than once and still not stopped to think about?",
+      "Whose guidance have I been carrying as a personal burden, as if their heart were in my hand?",
+      "Do I ever say it is up to Allah as a reason to stop thinking, learning or asking?",
+      "What command or prohibition have I heard clearly and still chosen not to take in?"
+    ],
+    "pointsBn": [
+      "নিজের ঈমানের জন্য যখন দোয়া করি, তখন কি তা দান হিসেবে চাই, নাকি ধরে নিই যে ওটা তো আমার আছেই?",
+      "জীবনে কোন নিদর্শন আমাকে একাধিকবার দেখানো হয়েছে, অথচ আমি থেমে তা নিয়ে একবারও ভাবিনি?",
+      "কার হেদায়েতের বোঝা আমি নিজের কাঁধে তুলে নিয়েছি, যেন তার অন্তরটা আমার হাতে?",
+      "সব আল্লাহর হাতে, এ কথাকে কি কখনো ভাবা, শেখা বা প্রশ্ন করা বন্ধ রাখার অজুহাত বানাই?",
+      "কোন আদেশ বা নিষেধ আমি পরিষ্কার শুনেছি, তবু মনে ঢুকতে দিইনি?"
+    ],
+    "lessonEn": "Belief comes only by Allah's leave, so ask Him for it; and the weight falls on those who will not reason, so keep using the mind you were given on His signs.",
+    "lessonBn": "ঈমান আসে কেবল আল্লাহর অনুমতিতে, তাই তাঁর কাছেই তা চান। আর ভার পড়ে তাদের উপর যারা বুদ্ধি খাটায় না, তাই দেওয়া বুদ্ধিটা তাঁর নিদর্শনের উপর খাটাতে থাকুন।"
   }
 };
 
