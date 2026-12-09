@@ -4939,6 +4939,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:66": {
+    "sections": [
+      {
+        "h": {
+          "en": "Milk Follows the Rain",
+          "bn": "বৃষ্টির পরেই দুধ"
+        },
+        "p": [
+          {
+            "en": "Wa-inna lakum fi al-an'ami la-'ibrah: and indeed, for you in the cattle is a lesson. The verse comes straight after 16:65, where water sent down from the sky gives the dead earth its life. From rain the passage turns to milk, and in 16:67 it moves on to the fruit of the palm and the vine. Ibn Kathir and the Muyassar name the an'am as camels, cattle and sheep. Al-Qurtubi counts four kinds, setting sheep and goats apart.",
+            "bn": "ওয়া ইন্না লাকুম ফিল আনআমি লাইবরাহ: আর নিশ্চয়ই গবাদি পশুর মধ্যে তোমাদের জন্য আছে শিক্ষা। আয়াতটি এসেছে ১৬:৬৫-এর ঠিক পরে। সেখানে আকাশ থেকে নামা পানি মৃত জমিনকে জীবিত করে। বৃষ্টির কথা থেকে বক্তব্য চলে আসে দুধে, আর ১৬:৬৭-এ যায় খেজুর ও আঙুরের ফলে। ইবন কাসীর ও মুয়াসসার আনআম বলতে উট, গরু আর ছাগল-ভেড়া বোঝান। কুরতুবী গোনেন চারটি শ্রেণি, ভেড়া আর ছাগলকে আলাদা ধরে।"
+          },
+          {
+            "en": "What kind of lesson? Ibn Kathir glosses 'ibrah as a sign and a pointer to the power of the Creator, His wisdom, His gentleness and His mercy. At-Tabari, al-Baghawi and the Muyassar all render it as an admonition. Al-Qurtubi goes to the root. An 'ibrah, he says, is at base the likening of a thing to a thing, so that its reality is known by way of the resemblance, and from it comes the command fa'tabiru, so take heed. The cattle are set before the listener so that something beyond them may be understood.",
+            "bn": "কেমন শিক্ষা? ইবন কাসীর ইবরাহর ব্যাখ্যা করেন নিদর্শন হিসেবে, যা স্রষ্টার কুদরত, হিকমত, স্নেহ আর রহমতের দিকে ইশারা করে। তাবারী, বাগাভী ও মুয়াসসার একে বলেন উপদেশ। কুরতুবী যান শব্দের গোড়ায়। তাঁর মতে ইবরাহ মূলত এক জিনিসকে আরেক জিনিসের সঙ্গে মিলিয়ে দেখা, যাতে মিল থেকে তার আসল রূপ চেনা যায়। এখান থেকেই এসেছে ফা'তাবিরূ, অর্থাৎ শিক্ষা নাও। পশুগুলোকে শ্রোতার সামনে রাখা হয়েছে, যাতে তাদের ছাড়িয়ে আরও কিছু বোঝা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Innocent One Carrying a Sinner",
+          "bn": "নিরপরাধের পিঠে অপরাধী"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the lesson as an argument. These are the cattle Allah made subservient for your benefit, and from them you infer the perfection of His power and the breadth of His goodness. He gives you drink from bellies that hold dung and blood, and out of that He brings milk clear of any cloudiness, palatable to drinkers. Palatable, as-Sa'di adds, for two reasons: because it is pleasant, and because it both quenches thirst and nourishes.",
+            "bn": "সা'দী শিক্ষাটাকে পড়েন একটি যুক্তি হিসেবে। এই পশুগুলোকে আল্লাহ তোমাদের উপকারের জন্য অনুগত করে দিয়েছেন। তাদের থেকেই তোমরা বুঝে নাও তাঁর কুদরত কত পূর্ণ আর তাঁর ইহসান কত প্রশস্ত। যে পেটে গোবর আর রক্ত, সেখান থেকেই তিনি তোমাদের পান করান, আর তার মাঝখান থেকে বের করেন সব ঘোলাটে ভাব থেকে মুক্ত দুধ, যা পানকারীর গলায় সহজে নামে। সা'দী এর দুটি কারণ বলেন: দুধ সুস্বাদু, আর তা তৃষ্ণাও মেটায়, পুষ্টিও দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi records a sharper reading from Abu Bakr al-Warraq. The lesson in the cattle, he said, is that they are made subservient to their owners and obey them, while you rebel against your Lord and oppose Him in everything. Then the line al-Qurtubi keeps: among the greatest of lessons is an innocent one carrying a sinner. The camel under its rider has never disobeyed the One who made it. The rider may have. Seen this way, the herd is a mirror held up to the person who milks it.",
+            "bn": "কুরতুবী আবু বকর আল-ওয়াররাকের আরও তীক্ষ্ণ একটি পাঠ উদ্ধৃত করেন। তাঁর কথায়, পশুর মধ্যে শিক্ষা হলো, তারা মালিকের বশ মানে, মালিকের কথা শোনে। আর তুমি তোমার রবের নাফরমানি করো, সব ব্যাপারে তাঁর বিরোধিতা করো। এরপর সেই বাক্য, যা কুরতুবী ধরে রাখেন: সবচেয়ে বড় শিক্ষার একটি হলো, নিরপরাধ বহন করছে অপরাধীকে। যে উট আরোহীকে পিঠে নিয়ে চলে, সে কখনো তার স্রষ্টার অবাধ্য হয়নি। আরোহী হয়তো হয়েছে। এভাবে দেখলে পশুর পাল যেন এক আয়না, যে তাদের দুধ দোয়ায় তারই সামনে ধরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nusqikum or Nasqikum",
+          "bn": "নুসকীকুম, না নাসকীকুম"
+        },
+        "p": [
+          {
+            "en": "The first word of Allah's own action is read two ways. At-Tabari reports that most readers of Makkah, Iraq, Kufa and Basra, except 'Asim, together with Abu Ja'far of Madinah, read nusqikum, from asqa. He relays al-Kisa'i: the Arabs say asqaynahum a river, or milk, when they make it a lasting drink for them, and saqaynahum when they give a single draught. Most readers of Madinah, except Abu Ja'far, and 'Asim among the Iraqis, read nasqikum, from saqa.",
+            "bn": "আয়াতে আল্লাহর নিজের কাজের প্রথম শব্দটি দুইভাবে পড়া হয়। তাবারী জানান, মক্কা, ইরাক, কুফা ও বসরার অধিকাংশ কারী, আসিম ছাড়া, আর মদীনার আবু জা'ফর পড়েছেন নুসকীকুম, আসকা ক্রিয়া থেকে। তিনি কিসাঈর কথা উদ্ধৃত করেন: আরবরা নদী বা দুধকে কারও জন্য স্থায়ী পানীয় বানিয়ে দিলে বলে আসকাইনাহুম। আর একবার এক চুমুক পান করালে বলে সাকাইনাহুম। মদীনার অধিকাংশ কারী, আবু জা'ফর ছাড়া, আর ইরাকিদের মধ্যে আসিম পড়েছেন নাসকীকুম, সাকা থেকে।"
+          },
+          {
+            "en": "At-Tabari then cites a line of Labid describing a cloud, in which the poet uses both verbs together for one meaning: saqa my people, Banu Majd, and asqa Numayr and the tribes of Hilal. So whichever of the two readings a reader follows, he is right. Still, at-Tabari prefers nusqikum. Among the Arabs asqa is the more usual word for a lasting supply, and what Allah gives His servants to drink from the bellies of cattle is lasting for them, never cut off.",
+            "bn": "এরপর তাবারী মেঘের বর্ণনায় লাবীদের একটি পঙক্তি আনেন। সেখানে কবি একই অর্থে দুটি ক্রিয়াই পাশাপাশি ব্যবহার করেছেন: আমার কওম বনু মাজদকে সাকা, আর নুমাইর ও হিলালের গোত্রগুলোকে আসকা। তাই যে কারী যে পাঠই অনুসরণ করুন, তিনি ঠিক। তবু তাবারীর বেশি পছন্দ নুসকীকুম। স্থায়ী পানীয়ের জন্য আরবদের মুখে আসকা শব্দটাই বেশি চলে। আর পশুর পেট থেকে আল্লাহ তাঁর বান্দাদের যা পান করান, তা তাদের জন্য স্থায়ী, কখনো বন্ধ হয় না।"
+          },
+          {
+            "en": "The other commentators list the readers differently. Al-Qurtubi gives nasqikum to the people of Madinah, Ibn 'Amir, and 'Asim in Abu Bakr's transmission; the rest, with Hafs from 'Asim, read nusqikum, the reading of the Kufans and the Makkans. He calls the first the dialect of Quraysh and the second that of Himyar. Al-Baghawi gives nasqikum, here and in al-Mu'minun, to Nafi', Ibn 'Amir, Abu Bakr and Ya'qub, and calls the two forms two dialects. The mushaf printed here follows Hafs: nusqikum.",
+            "bn": "অন্য মুফাসসিররা কারীদের তালিকা দেন অন্যভাবে। কুরতুবীর মতে নাসকীকুম পড়েছেন মদীনাবাসী, ইবন আমির, আর আবু বকরের বর্ণনায় আসিম। বাকিরা, আসিম থেকে হাফস সহ, পড়েছেন নুসকীকুম, যা কুফাবাসী ও মক্কাবাসীর পাঠ। প্রথমটিকে তিনি বলেন কুরাইশের ভাষা, দ্বিতীয়টিকে হিমইয়ারের। বাগাভী এখানে ও সূরা মু'মিনূনে নাসকীকুম পড়ার কথা বলেন নাফি', ইবন আমির, আবু বকর ও ইয়াকুবের নামে, আর দুটিকে বলেন দুটি আঞ্চলিক রূপ। এখানে ছাপা মুসহাফ হাফসের পাঠ অনুসরণ করে: নুসকীকুম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Its Bellies, Not Their Bellies",
+          "bn": "বুতুনিহা নয়, বুতুনিহি"
+        },
+        "p": [
+          {
+            "en": "Mimma fi butunihi: from what is in its bellies. The an'am are plural, yet the pronoun is masculine singular, and in 23:21 the same phrase reads butuniha, their bellies. The commentators give several answers. The first: na'am and an'am mean the same thing, and na'am is masculine, so the pronoun follows it. Al-Baghawi and al-Qurtubi give this to al-Farra'; at-Tabari gives it to some Kufan grammarians and cites their verses. Al-Baghawi adds from Abu 'Ubayda and al-Akhfash that na'am takes either gender.",
+            "bn": "মিম্মা ফী বুতুনিহি: তার পেটগুলোতে যা আছে তা থেকে। আনআম বহুবচন, অথচ সর্বনামটি পুংলিঙ্গ একবচন। আবার ২৩:২১-এ একই বাক্যাংশ এসেছে বুতুনিহা রূপে, তাদের পেটগুলো। মুফাসসিররা এর কয়েকটি জবাব দেন। প্রথম জবাব: নাআম আর আনআম একই জিনিস, আর নাআম শব্দটি পুংলিঙ্গ, তাই সর্বনাম তার অনুসারী। বাগাভী ও কুরতুবী এ মত দেন ফাররার নামে। তাবারী একে বলেন কুফার কিছু ব্যাকরণবিদের মত, সঙ্গে তাদের কবিতার সাক্ষ্যও আনেন। বাগাভী আবু উবাইদা ও আখফাশ থেকে যোগ করেন, নাআম দুই লিঙ্গেই চলে।"
+          },
+          {
+            "en": "The second: the pronoun means \"in the bellies of what We mentioned\". Al-Baghawi and al-Qurtubi name al-Kisa'i for it, and at-Tabari, reporting it unnamed, supports it from the Qur'an: kalla innaha tadhkiratun, fa-man sha'a dhakarahu in 74:54 and 74:55, a feminine reminder taken up by a masculine pronoun, and the gift that becomes masculine when it reaches Sulayman (AS) in 27:35 and 27:36. The third: \"in the bellies of some of them\", since the males give no milk. Al-Qurtubi gives this to al-Kisa'i as well, at-Tabari to a Basran, al-Baghawi to al-Mu'arrij.",
+            "bn": "দ্বিতীয় জবাব: সর্বনামের অর্থ, আমি যা উল্লেখ করেছি তার পেটে। বাগাভী ও কুরতুবী এর জন্য কিসাঈর নাম নেন। তাবারী নাম ছাড়াই মতটি উল্লেখ করে কুরআন থেকে সমর্থন দেখান। ৭৪:৫৪ ও ৭৪:৫৫-এ আছে কাল্লা ইন্নাহা তাযকিরাহ, ফামান শা'আ যাকারাহ: স্ত্রীলিঙ্গের উপদেশকে ধরছে পুংলিঙ্গের সর্বনাম। ২৭:৩৫ ও ২৭:৩৬-এ উপহারের কথা পুংলিঙ্গে আসে, যখন তা সুলাইমান (আঃ)-এর কাছে পৌঁছায়। তৃতীয় জবাব: তাদের কিছু অংশের পেটে, কারণ পুরুষ পশুর দুধ হয় না। কুরতুবী এটাও কিসাঈর নামে দেন, তাবারী বসরার এক ব্যাকরণবিদের নামে, বাগাভী মুআররিজের নামে।"
+          },
+          {
+            "en": "At-Tabari judges the first two answers sounder in Arabic usage than the third. Al-Qurtubi relays Ibn al-'Arabi: the masculine here looks to the word as a plural form, the feminine in al-Mu'minun to the sense of a group, and such pairs in Arabic outnumber the sands of Yabrin. Ma'arif al-Qur'an follows that explanation. Ibn Kathir offers two routes, the sense of na'am or \"the animal\", since the cattle are animals, and says either is possible. The verse settles none of this, and neither will we.",
+            "bn": "তাবারীর বিচারে আরবি ভাষার রীতিতে প্রথম দুটি জবাব তৃতীয়টির চেয়ে বেশি মজবুত। কুরতুবী ইবনুল আরাবীর ব্যাখ্যা আনেন: এখানে পুংলিঙ্গ এসেছে শব্দটির বহুবচন রূপের দিকে তাকিয়ে, আর সূরা মু'মিনূনে স্ত্রীলিঙ্গ এসেছে দল অর্থের দিকে তাকিয়ে। আরবিতে এমন জোড়া ইয়াবরীনের বালুর চেয়েও বেশি। মাআরিফুল কুরআন এই ব্যাখ্যাই অনুসরণ করে। ইবন কাসীর দুটি পথ দেখান: সর্বনাম নাআমের অর্থে ফিরছে, অথবা ফিরছে প্রাণীর দিকে, কারণ গবাদি পশু তো প্রাণীই। তিনি বলেন, দুটোই চলে। আয়াত এর কোনোটির ফয়সালা দেয় না, আমরাও দেব না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Out From Between Farth and Blood",
+          "bn": "ফারস আর রক্তের মাঝখান থেকে"
+        },
+        "p": [
+          {
+            "en": "Min bayni farthin wa-damin labanan khalisan: from between farth and blood, pure milk. Al-Baghawi and al-Qurtubi define farth as the residue in the rumen, and both add that once it leaves the rumen it is no longer called farth. The Muyassar agrees. Khalis, says at-Tabari, means freed from mixing with the blood and the farth, so that neither mingled with it. Al-Baghawi: it carries neither the colour of blood nor the smell of farth. Al-Qurtubi relays Ibn Bahr, for whom khalis means white.",
+            "bn": "মিন বাইনি ফারসিন ওয়া দামিন লাবানান খালিসান: ফারস আর রক্তের মাঝখান থেকে খাঁটি দুধ। বাগাভী ও কুরতুবী ফারসের সংজ্ঞা দেন: পশুর পাকস্থলীর প্রথম কোঠায় জমে থাকা বর্জ্য। দুজনেই যোগ করেন, সেখান থেকে বের হয়ে গেলে তাকে আর ফারস বলা হয় না। মুয়াসসারও তা-ই বলে। তাবারীর মতে খালিস মানে রক্ত আর ফারসের মিশ্রণ থেকে মুক্ত, কোনোটাই তার সঙ্গে মেশেনি। বাগাভীর ভাষায়, তাতে না আছে রক্তের রং, না ফারসের গন্ধ। কুরতুবী ইবন বাহরের কথা আনেন, যাঁর মতে খালিস মানে সাদা।"
+          },
+          {
+            "en": "How does milk come out from between them? Al-Baghawi, al-Qurtubi and Ma'arif al-Qur'an all relay a description from Ibn 'Abbas, without a chain, so it stands here as reported from him. The animal eats its fodder, which settles in the rumen and is worked there; its lowest part becomes farth, its middle milk and its top blood. The liver has charge over the three and divides them: blood runs in the veins, milk runs to the udder, and the farth stays where it is. Al-Baghawi adds: by the decree of Allah.",
+            "bn": "দুধ কীভাবে এ দুইয়ের মাঝখান থেকে বের হয়? বাগাভী, কুরতুবী ও মাআরিফুল কুরআন তিনজনই ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন, সনদ ছাড়া। তাই এখানে তা তাঁর থেকে বর্ণিত কথা হিসেবেই থাকছে। পশু ঘাস-খাবার খায়, তা পাকস্থলীতে গিয়ে জমে আর সেখানে রূপ বদলায়। নিচের অংশ হয় ফারস, মাঝেরটা দুধ, উপরেরটা রক্ত। কলিজার হাতে থাকে তিনটির ভার, সে এগুলোকে ভাগ করে দেয়। রক্ত চলে যায় শিরায়, দুধ যায় ওলানে, আর ফারস যেখানে ছিল সেখানেই থেকে যায়। বাগাভী যোগ করেন: আল্লাহর নির্ধারণ অনুযায়ী।"
+          },
+          {
+            "en": "Ibn Kathir gives his own account. When the food ripens in the stomach, blood is sent from it to the veins, milk to the udder, urine to the bladder and dung to its outlet, and once separated none of them mixes with another or is changed by it. These are the commentators' descriptions in the language of their age; this article makes no physiological claim of its own. The verse's claim is plainer. One vessel holds things no one would drink, and from it comes a drink everyone wants.",
+            "bn": "ইবন কাসীর নিজের ভাষায় বর্ণনা দেন। খাবার পাকস্থলীতে পরিপক্ব হলে তা থেকে রক্ত যায় শিরায়, দুধ ওলানে, প্রস্রাব মূত্রথলিতে, আর মল বেরোনোর পথে। আলাদা হয়ে যাওয়ার পর কোনোটা অন্যটার সঙ্গে মেশে না, অন্যটার কারণে বদলেও যায় না। এগুলো মুফাসসিরদের নিজ যুগের ভাষায় দেওয়া বর্ণনা। শরীরবিদ্যা নিয়ে এ লেখা নিজে কোনো দাবি করছে না। আয়াতের দাবি আরও সোজা। একই আধারে এমন সব জিনিস থাকে যা কেউ পান করবে না, আর সেখান থেকেই বের হয় এমন পানীয় যা সবাই চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Drink That Never Catches",
+          "bn": "যে পানীয় গলায় আটকায় না"
+        },
+        "p": [
+          {
+            "en": "Sa'ighan li-sh-sharibin: palatable to those who drink. At-Tabari explains that it goes down easily for whoever drinks it, so that he does not choke on it as people choke on some foods. Al-Baghawi calls it wholesome, running smoothly down the throat. Al-Qurtubi derives the word: sagha ash-sharab means the drink went easily into the throat. Among his examples of the verb is 14:17, where the drink given in the Fire is gulped and can barely be swallowed.",
+            "bn": "সাইগান লিশ-শারিবীন: পানকারীদের জন্য সহজপাচ্য, সুস্বাদু। তাবারী ব্যাখ্যা করেন, যে পান করে তার গলায় এটা সহজে নেমে যায়, কোনো কোনো খাবারে যেমন বিষম লাগে, এতে তেমন লাগে না। বাগাভীর ভাষায় এটা তৃপ্তিকর, গলা দিয়ে সহজে বয়ে যায়। কুরতুবী শব্দের মূলে যান: সাগাশ শারাব মানে পানীয়টি সহজে গলায় ঢুকে গেল। এ ক্রিয়ার উদাহরণ হিসেবে তিনি আনেন ১৪:১৭, যেখানে জাহান্নামের পানীয় ঢোক ঢোক করে গেলা হয়, অথচ গলা দিয়ে নামতেই চায় না।"
+          },
+          {
+            "en": "Ibn Kathir and the Muyassar put it the same way: no one chokes on it. At-Tabari and al-Baghawi add, with \"it is said\", that no one has ever choked on milk. Al-Qurtubi gives the same line as \"it is reported\", and says it is reported from the Prophet ﷺ as well. None of them gives a chain or a grading for it, so it is noted here and nothing is built on it.",
+            "bn": "ইবন কাসীর ও মুয়াসসারও একই কথা বলেন: এতে কারও বিষম লাগে না। তাবারী ও বাগাভী 'বলা হয়' বলে যোগ করেন যে দুধ খেয়ে কখনো কারও বিষম লাগেনি। কুরতুবী একই কথা আনেন 'বর্ণিত আছে' বলে, আর জানান এটা নবী ﷺ থেকেও বর্ণিত। তাঁদের কেউই এর কোনো সনদ বা মান উল্লেখ করেননি। তাই এখানে কথাটা শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না।"
+          },
+          {
+            "en": "As-Sa'di closes his reading with a question. Is this anything but divine power, he asks, rather than the workings of nature? What in nature turns the fodder an animal eats, and the water it drinks, sweet or salt, into pure milk, palatable to drinkers? Al-Qurtubi makes the same turn in his own words: this is a power fitting only for the One who maintains all things for their good.",
+            "bn": "সা'দী তাঁর ব্যাখ্যা শেষ করেন একটি প্রশ্ন দিয়ে। এ কি আল্লাহর কুদরত ছাড়া আর কিছু, শুধুই প্রকৃতির নিয়ম? প্রকৃতির কোন জিনিস পশুর খাওয়া ঘাস আর পান করা মিঠা বা লোনা পানিকে বদলে দেয় খাঁটি দুধে, যা পানকারীর গলায় সহজে নামে? কুরতুবীও নিজের ভাষায় একই দিকে ফেরেন: এমন কুদরত কেবল তাঁরই সাজে, যিনি সব কিছুকে তার কল্যাণের পথে ধরে রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Du'a Kept for Milk",
+          "bn": "দুধের জন্য আলাদা দোয়া"
+        },
+        "p": [
+          {
+            "en": "The commentators tie no sound hadith to this verse; these narrations are general, on milk. Al-Qurtubi cites Ibn 'Abbas \"from Abu Dawud and others\". At-Tirmidhi (3455) grades it hasan: \"Whoever Allah feeds some food, then let him say: 'O Allah, bless it for us, and feed us better than it, (Allāhumma bārik lanā fīhi wa aṭ`imnā khairan minhu)' and whomsoever Allah gives milk to drink, then let him say: 'O Allah bless it for us, and grant us increase in it (Allāhumma bārik lanā fīhi wa zidnā minhu).' And the Messenger of Allah (ﷺ) said, 'There is nothing that suffices in the place of food and drink except for milk.'\"",
+            "bn": "কোনো মুফাসসির এখানে কোনো সহীহ হাদীসকে এ আয়াত নাযিলের উপলক্ষ হিসেবে জুড়ে দেননি। নিচের বর্ণনাগুলো দুধ নিয়ে সাধারণ বর্ণনা, এ আয়াতের সঙ্গে বাঁধা নয়। কুরতুবী ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন 'আবু দাউদ ও অন্যান্যদের সূত্রে'। তিরমিযীর বর্ণনায় (৩৪৫৫), যাকে তিনি হাসান বলেছেন, আছে: \"আল্লাহ যাকে কোনো খাবার খাওয়ান, সে যেন বলে: হে আল্লাহ, আমাদের জন্য এতে বরকত দিন এবং এর চেয়ে উত্তম খাবার খাওয়ান। আর আল্লাহ যাকে দুধ পান করান, সে যেন বলে: হে আল্লাহ, আমাদের জন্য এতে বরকত দিন এবং আমাদের তা আরও বাড়িয়ে দিন। আর রাসূলুল্লাহ ﷺ বললেন: খাবার ও পানীয়ের জায়গা পূরণ করতে পারে দুধ ছাড়া এমন কিছু নেই।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, via al-Qurtubi, explains why nothing better is asked for here: no food surpasses milk. Al-Qurtubi adds that Allah made milk a sign of this community's guidance, citing \"the Sahih\". Al-Bukhari (4709) has it from Abu Huraira, on the night of the Night Journey, not on this verse: \"Allah's Messenger (ﷺ) was presented with two cups one containing wine and the other milk on the night of his night journey at Jerusalem. He looked at it and took the milk. Gabriel said, 'Thanks to Allah Who guided you to the Fitra (i.e. Islam); if you had taken the wine, your followers would have gone astray.'\"",
+            "bn": "দুধের বেলায় কেন এর চেয়ে উত্তম কিছু চাওয়া হয়নি, মাআরিফুল কুরআন কুরতুবীর সূত্রে তার কারণ বলে: কোনো খাবারই দুধকে ছাড়িয়ে যায় না। কুরতুবী যোগ করেন, আল্লাহ দুধকে এ উম্মতের হেদায়েতের এক আলামত বানিয়েছেন, আর সূত্র দেন 'সহীহ'। বুখারী (৪৭০৯) আবু হুরায়রা (রাঃ) থেকে এটা এনেছেন ইসরার রাতের প্রসঙ্গে, এ আয়াতের প্রসঙ্গে নয়: \"ইসরার রাতে ইলিয়ায় রাসূলুল্লাহ ﷺ-এর সামনে দুটি পেয়ালা আনা হলো, একটিতে মদ, অন্যটিতে দুধ। তিনি দুটির দিকে তাকালেন এবং দুধ নিলেন। জিবরীল (আঃ) বললেন: সমস্ত প্রশংসা আল্লাহর, যিনি আপনাকে ফিতরাতের পথ দেখিয়েছেন। আপনি যদি মদ নিতেন, আপনার উম্মত পথভ্রষ্ট হয়ে যেত।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Al-Qurtubi also draws a ruling from the verse: it shows that sweet and pleasant food may be enjoyed, and that this does not go against zuhd, so long as it is gained the right way and without waste or excess. Ma'arif al-Qur'an gives the same ruling and credits it, through al-Qurtubi, to al-Hasan al-Basri. Al-Qurtubi cites Anas, whose words Muslim (2008) records: \"I served drink to Allah's Messenger (ﷺ) in this cup of mine: honey, Nabidh, water and milk.\" He also relays, as \"it is reported\", a story of al-Hasan and Malik ibn Dinar over a sweet dish.",
+            "bn": "কুরতুবী আয়াত থেকে একটি বিধানও বের করেন: মিষ্টি ও সুস্বাদু খাবার উপভোগ করা জায়েয। হালাল পথে অর্জিত হলে আর অপচয় বা বাড়াবাড়ি না থাকলে তা যুহদের বিরোধী নয়। মাআরিফুল কুরআন একই বিধান দেয়, আর কুরতুবীর সূত্রে কথাটি হাসান বসরীর বলে উল্লেখ করে। কুরতুবী আনাস (রাঃ)-এর কথা আনেন, যা মুসলিম (২০০৮) বর্ণনা করেছেন: \"আমি আমার এই পেয়ালায় রাসূলুল্লাহ ﷺ-কে সব রকম পানীয় পান করিয়েছি: মধু, নাবীয, পানি ও দুধ।\" (আমাদের অনুবাদ) কুরতুবী 'বর্ণিত আছে' বলে হাসান ও মালিক ইবন দীনারের একটি মিষ্টান্ন নিয়ে ঘটনাও উল্লেখ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Again at Every Cup",
+          "bn": "প্রতি পেয়ালায় নতুন পাঠ"
+        },
+        "p": [
+          {
+            "en": "The verse sits in a run of gifts. The next verse, 16:67, opens out from this milk into the fruit of the palm and the vine, and its own article takes up that link. In 16:68 and 16:69 another drink comes out of another belly, the bee's, this time with the feminine butuniha. And 23:21 repeats this verse's words with the feminine pronoun, the pair the grammarians weigh.",
+            "bn": "আয়াতটি নিয়ামতের এক ধারাবাহিকতার মাঝে বসানো। পরের আয়াত ১৬:৬৭ এই দুধ থেকে বক্তব্য নিয়ে যায় খেজুর আর আঙুরের ফলে, সে যোগসূত্রের কথা সেই আয়াতের নিজের লেখায় আছে। ১৬:৬৮ ও ১৬:৬৯-এ আরেক প্রাণীর পেট থেকে বের হয় আরেক পানীয়, এবার মৌমাছির, স্ত্রীলিঙ্গের বুতুনিহা দিয়ে। আর ২৩:২১ এ আয়াতের কথাগুলোই আবার বলে স্ত্রীলিঙ্গের সর্বনামে, যে জোড়া নিয়ে ব্যাকরণবিদরা ভাবেন।"
+          },
+          {
+            "en": "What the verse asks is small and constant. Milk is on the table most days, and what comes every day stops being seen. As-Sa'di's question, al-Warraq's mirror and the Prophet's ﷺ du'a all push the same way: drink with open eyes. The verse opens with lakum, for you, and so places the reader inside it. A few words before the cup, Allahumma barik lana fihi wa zidna minhu, turn a habit back into remembrance of the One who gave it.",
+            "bn": "আয়াতের দাবি ছোট, কিন্তু রোজকার। দুধ প্রায় রোজই খাবারের সঙ্গে থাকে, আর যা রোজ আসে তা একসময় চোখে পড়া বন্ধ হয়ে যায়। সা'দীর প্রশ্ন, ওয়াররাকের আয়না আর নবী ﷺ-এর দোয়া, তিনটিই একই দিকে ঠেলে: চোখ খোলা রেখে পান করুন। আয়াত শুরু হয় লাকুম দিয়ে, তোমাদের জন্য। পাঠককে তা নিজের ভেতরেই দাঁড় করিয়ে দেয়। পেয়ালা মুখে তোলার আগে কয়েকটি শব্দ, আল্লাহুম্মা বারিক লানা ফীহি ওয়া যিদনা মিনহু, একটি অভ্যাসকে আবার ফিরিয়ে আনে দাতার যিকিরে।"
+          }
+        ]
+      }
+    ]
+  },
   "16:67": {
     "sections": [
       {

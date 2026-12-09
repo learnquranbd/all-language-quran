@@ -46857,6 +46857,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you give up something for Allah, trust Him to give you good in its place in this world, and keep in view that the reward of the Hereafter is greater.",
     "lessonBn": "আল্লাহর জন্য কিছু ছাড়লে ভরসা রাখুন, দুনিয়াতেই তিনি তার বদলে কল্যাণ দেবেন। আর মনে রাখুন, আখেরাতের প্রতিদান তার চেয়েও বড়।"
+  },
+  "16:66": {
+    "reflectionEn": "A glass of milk is so ordinary that it rarely stops anyone. This verse stops me. The same animal that carries dung in its gut and blood in its veins gives a drink that keeps the colour, smell and taste of neither, and it goes down without catching in the throat. The Qur'an calls it an 'ibrah, a lesson: something you cross over, from the thing you see to the One who made it. The cow did not plan it, and the drinker did not earn it. Much of what reaches me each day has passed through works I will never see. Do I drink it without a thought, or let it lead me back to the Giver?",
+    "reflectionBn": "এক গ্লাস দুধ এত সাধারণ জিনিস যে তা দেখে কেউ থমকে দাঁড়ায় না। এ আয়াত আমাকে থামিয়ে দেয়। যে পশুর পেটে গোবর আর শিরায় রক্ত, সেই পশুই এমন এক পানীয় দেয় যাতে না গোবরের রং-গন্ধ আছে, না রক্তের স্বাদ। গলায় আটকায়ও না, সহজে নেমে যায়। কুরআন একে বলছে ইবরাহ, শিক্ষা। মানে এমন কিছু, যা পার হয়ে চোখে দেখা জিনিস থেকে তার স্রষ্টার কাছে পৌঁছাতে হয়। গাভী এর কোনো পরিকল্পনা করেনি, পানকারীও এটা উপার্জন করেনি। প্রতিদিন আমার কাছে যা পৌঁছায়, তার অনেকটাই এমন সব কাজের ভেতর দিয়ে আসে যা আমি কখনো দেখব না। আমি কি তা না ভেবেই গিলে ফেলি, নাকি তা আমাকে দাতার দিকে ফিরিয়ে নেয়?",
+    "pointsEn": [
+      "What did I eat or drink today that I took without a single thought of where it came from?",
+      "The verse calls the cattle a lesson. What ordinary thing around me have I stopped reading as a sign?",
+      "Milk comes out clean from between two impure things. Where in my own life has Allah brought something good out of a hard or unpleasant place?",
+      "The animal serves its owner without complaint. Do I answer my Lord's commands as readily as these creatures answer the people who keep them?",
+      "Before I drink, do I ask Allah to bless what is in my hand, or do I only notice blessings once they are gone?"
+    ],
+    "pointsBn": [
+      "আজ কী খেয়েছি বা পান করেছি যা কোথা থেকে এল তা একবারও না ভেবে গ্রহণ করেছি?",
+      "আয়াত গবাদি পশুকে শিক্ষা বলছে। আমার চারপাশের কোন সাধারণ জিনিসকে আমি নিদর্শন হিসেবে দেখা বন্ধ করে দিয়েছি?",
+      "দুটি অপবিত্র জিনিসের মাঝখান থেকে দুধ বের হয় একদম খাঁটি হয়ে। আমার জীবনের কোন কঠিন বা অপ্রিয় জায়গা থেকে আল্লাহ ভালো কিছু বের করে এনেছেন?",
+      "পশু কোনো আপত্তি ছাড়াই তার মালিকের কাজে লাগে। মানুষ যেমন এদের দিয়ে কাজ করিয়ে নেয়, আমার রবের হুকুমে কি আমি ততটা সহজে সাড়া দিই?",
+      "পান করার আগে কি আমি আল্লাহর কাছে হাতের জিনিসটায় বরকত চাই, নাকি নিয়ামত চলে গেলে তবেই তা টের পাই?"
+    ],
+    "lessonEn": "When you drink milk or eat any ordinary food, pause to see the care that brought it to you, ask Allah to bless it, and thank Him.",
+    "lessonBn": "দুধ পান করার সময় বা সাধারণ যে কোনো খাবার খাওয়ার সময় একটু থামুন। কত যত্নে তা আপনার কাছে পৌঁছেছে তা খেয়াল করুন, আল্লাহর কাছে তাতে বরকত চান, আর তাঁর শোকর আদায় করুন।"
   }
 };
 
