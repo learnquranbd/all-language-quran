@@ -11323,6 +11323,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:143": {
+    "sections": [
+      {
+        "h": {
+          "en": "Forty Nights, Then Speech",
+          "bn": "চল্লিশ রাতের শেষে কথা"
+        },
+        "p": [
+          {
+            "en": "The previous verse, 7:142, set the appointment: thirty nights completed with ten, forty in all. This verse opens as the term ends. At-Tabari reads li-miqatina as the time We promised he would meet Us; al-Baghawi as the time We set for speaking to him; as-Sa'di as the time appointed for sending down the Book. Then wa-kallamahu rabbuhu: and his Lord spoke to him. Everything else in the verse grows out of that speech.",
+            "bn": "আগের আয়াত ৭:১৪২ সময়টা ঠিক করে দিয়েছিল: ত্রিশ রাত, তার সঙ্গে আরও দশটি, মোট চল্লিশ। এ আয়াত শুরু হয় ঠিক সেই মেয়াদ শেষ হওয়ার মুহূর্তে। লি-মীকাতিনা কথাটির অর্থ তাবারীর কাছে, যে সময়ে আমার সঙ্গে সাক্ষাতের প্রতিশ্রুতি তাঁকে দিয়েছিলাম। বাগাভীর কাছে, তাঁর সঙ্গে কথা বলার জন্য যে সময় নির্ধারণ করেছিলাম। সা'দীর কাছে, কিতাব নাযিলের জন্য স্থির করা সময়। তারপর ওয়া কাল্লামাহু রাব্বুহু: আর তাঁর রব তাঁর সঙ্গে কথা বললেন। আয়াতের বাকি সবকিছু এই কথা থেকেই জন্ম নেয়।"
+          },
+          {
+            "en": "Al-Qurtubi explains the speaking: He made him hear His speech without an intermediary. Al-Muyassar and as-Sa'di describe what was spoken as revelation, command and prohibition. The next verse, 7:144, names this a distinction given to Musa (AS) over the people. The same root, k-l-m, returns in 7:148, where the calf the people made could not speak to them at all. One scene has a Lord who speaks; the other, an idol that cannot.",
+            "bn": "কুরতুবী কথা বলার ব্যাখ্যা দেন এভাবে: তিনি কোনো মাধ্যম ছাড়াই তাঁকে নিজের কালাম শোনালেন। মুয়াসসার ও সা'দী বলেন, যা বলা হয়েছিল তা ছিল ওহী, আদেশ আর নিষেধ। পরের আয়াত ৭:১৪৪ একে মানুষের উপর মূসা (আঃ)-এর বিশেষ মর্যাদা বলে উল্লেখ করে। একই ক-ল-ম ধাতু ৭:১৪৮-এ আবার ফিরে আসে। সেখানে লোকদের বানানো বাছুর তাদের সঙ্গে একটি কথাও বলতে পারেনি। এক দৃশ্যে রব কথা বলেন, অন্য দৃশ্যে মূর্তি বোবা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Request Born of Longing",
+          "bn": "আকুলতা থেকে জন্ম নেওয়া আবেদন"
+        },
+        "p": [
+          {
+            "en": "Why would a prophet ask this? The commentators answer with one word, longing. Al-Qurtubi says Musa (AS) yearned to see Him once He had made him hear His speech. As-Sa'di says his soul was drawn to it out of love for his Lord. Al-Baghawi raises the question directly, how he could ask when he knew Allah is not seen in this world, and answers with al-Hasan: longing stirred in him, so he asked. He adds a second view, that he asked supposing it might be possible here.",
+            "bn": "একজন নবী এমন কিছু চাইলেন কেন? তাফসীরকারেরা এক কথায় উত্তর দেন: আকুলতা। কুরতুবী বলেন, আল্লাহ যখন মূসা (আঃ)-কে নিজের কালাম শোনালেন, তখন তিনি তাঁকে দেখার জন্য ব্যাকুল হলেন। সা'দী বলেন, রবের প্রতি ভালোবাসায় তাঁর মন সেদিকে টেনে নিয়ে গেল। বাগাভী প্রশ্নটা সরাসরি তোলেন: তিনি তো জানতেন দুনিয়ায় আল্লাহকে দেখা যায় না, তবু চাইলেন কীভাবে? উত্তর দেন হাসানের কথায়: আকুলতা তাঁকে অস্থির করে তুলেছিল, তাই চেয়েছিলেন। বাগাভী আরেকটি মতও আনেন: তিনি ভেবেছিলেন দুনিয়াতেও হয়তো দেখা সম্ভব।"
+          },
+          {
+            "en": "At-Tabari gives two reports that make the longing concrete. Ar-Rabi' was told by someone who had met the Companions that his Lord brought him near, as 19:52 says, until he heard the scratching of the pen, and then, out of longing, he asked. Abu Bakr al-Hudhali says that when Musa (AS) stayed on past the thirty nights and heard Allah's speech, he said: to look at You and then die is dearer to me than to live and not see You.",
+            "bn": "তাবারী দুটি বর্ণনা আনেন, যাতে এই আকুলতা চোখে দেখা যায়। সাহাবীদের সাক্ষাৎ পেয়েছেন এমন একজন রাবী'কে জানিয়েছেন: রব তাঁকে কাছে টেনে নিয়েছিলেন, যেমন ১৯:৫২ বলে, এতটাই কাছে যে তিনি কলমের খসখস শব্দ শুনতে পাচ্ছিলেন। তখনই ব্যাকুল হয়ে তিনি দেখার আবেদন করেন। আবূ বকর হুযালীর বর্ণনায়, ত্রিশ রাতের পরও মূসা (আঃ) থেকে গেলেন, আল্লাহর কালাম শুনলেন, আর বললেন: আপনাকে দেখে তারপর মরে যাওয়া আমার কাছে বেঁচে থেকে আপনাকে না দেখার চেয়ে প্রিয়।"
+          },
+          {
+            "en": "Al-Qurtubi closes off a softer reading, show me a great sign of Your power: the verse says ilayka, to You, and the reply is lan tarani, you will not see Me; a sign he would have been given, as he was given the others. At-Tabari also carries a long account from Ibn Ishaq, who says himself that only this much reached us in Allah's Book, the rest being what the People of the Book claim. Ibn Kathir calls it strange and wondrous, apparently from the Isra'iliyyat. It is left aside here.",
+            "bn": "কুরতুবী একটি নরম ব্যাখ্যার পথ বন্ধ করে দেন: আপনার কুদরতের কোনো বড় নিদর্শন আমাকে দেখান। আয়াতে আছে ইলাইকা, আপনার দিকে, আর উত্তর এসেছে লান তারানী, তুমি আমাকে দেখবে না। নিদর্শন চাইলে অন্যগুলোর মতো তা-ও তিনি পেতেন। তাবারী ইবন ইসহাকের সূত্রে একটি দীর্ঘ বিবরণও আনেন। ইবন ইসহাক নিজেই বলেন, আল্লাহর কিতাবে আমাদের কাছে এটুকুই পৌঁছেছে, বাকিটা আহলে কিতাবের দাবি। ইবন কাসীর একে বলেন অদ্ভুত ও বিস্ময়কর কথা, সম্ভবত ইসরাঈলী বর্ণনা থেকে নেওয়া। এখানে তা বাদ রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lan: Not Here, Not Now",
+          "bn": "লান: এখানে নয়, এখন নয়"
+        },
+        "p": [
+          {
+            "en": "The reply turns on one particle. Ibn Kathir says lan here has troubled many scholars, since it is set for negation for ever, and some theologians took it to mean Allah is seen neither here nor in the Hereafter. He calls that the weakest view: the hadiths that believers will see Allah in the next abode are mutawatir, and he cites 75:22 and 75:23 and, of the disbelievers, 83:15. He records two other readings: that lan negates for ever in this world only, or that the verse is like 6:103.",
+            "bn": "উত্তরটা ঘুরছে একটি অব্যয়কে ঘিরে। ইবন কাসীর বলেন, এখানে লান অনেক আলেমকে ভাবিয়েছে, কারণ শব্দটি চিরকালের নাকচ বোঝায়। কিছু ধর্মতাত্ত্বিক এ থেকে ধরে নিয়েছেন, আল্লাহকে দুনিয়াতেও দেখা যাবে না, আখিরাতেও না। ইবন কাসীরের মতে এটাই সবচেয়ে দুর্বল মত। মুমিনরা আখিরাতে আল্লাহকে দেখবে, এ বিষয়ের হাদীস মুতাওয়াতির। তিনি ৭৫:২২ ও ৭৫:২৩ দেখান, আর কাফিরদের প্রসঙ্গে ৮৩:১৫। আরও দুটি ব্যাখ্যা তিনি উল্লেখ করেন: লান শুধু দুনিয়ার জন্য চিরস্থায়ী নাকচ, অথবা এ আয়াতের কথা ৬:১০৩-এর মতো।"
+          },
+          {
+            "en": "Al-Baghawi answers that reading on its own ground. Lan is not for ever, he says: in 2:95 the Jews are told they will never wish for death, yet 43:77 and 69:27 tell of them wishing for it in the Hereafter. The meaning is not in this world, or not now. Nor was Musa (AS) called ignorant, or told I cannot be seen; the sight was hung on the mountain staying firm, which is not impossible if Allah gives it that strength. Ma'arif al-Qur'an, from Mazhari, notes the wording is lan tarani, not lan ura.",
+            "bn": "বাগাভী ওই ব্যাখ্যার জবাব দেন তারই ভাষার যুক্তিতে। তাঁর মতে লান মানেই চিরকাল নয়। ২:৯৫-এ ইহুদিদের সম্পর্কে বলা হয়েছে, তারা কখনো মৃত্যু কামনা করবে না, অথচ ৪৩:৭৭ ও ৬৯:২৭ জানায়, আখিরাতে তারা মৃত্যু কামনা করবে। তাই অর্থ হলো দুনিয়ায় নয়, কিংবা এখন নয়। মূসা (আঃ)-কে অজ্ঞও বলা হয়নি, আমাকে দেখা যায় না এমন কথাও বলা হয়নি। দেখাকে ঝুলিয়ে রাখা হয়েছে পাহাড়ের স্থির থাকার উপর, আর আল্লাহ শক্তি দিলে তা অসম্ভব নয়। মাআরিফুল কুরআন মাযহারীর বরাতে বলে, শব্দটা লান তারানী, লান উরা নয়।"
+          },
+          {
+            "en": "The shorter commentaries keep to the same line. Al-Muyassar glosses it: you will not be able to see Me in this world. As-Sa'di says Allah formed His creatures in this abode with a make that cannot stand firm for the sight of Him; that is no evidence against the people of the Garden seeing their Lord, which the texts affirm, for He will form them then with a make able to bear it. Ma'arif also cites a narration from Sahih Muslim on the point; its wording could not be confirmed here, so it is only noted.",
+            "bn": "সংক্ষিপ্ত তাফসীরগুলোও একই পথে চলে। মুয়াসসার বলে: দুনিয়ায় তুমি আমাকে দেখতে সক্ষম হবে না। সা'দী বলেন, এই দুনিয়ায় আল্লাহ সৃষ্টিকে এমন গড়নে বানিয়েছেন, যা তাঁর দর্শনের সামনে টিকে থাকতে পারে না। তবে এ থেকে প্রমাণ হয় না যে জান্নাতবাসীরা তাদের রবকে দেখবে না। কুরআন ও হাদীস সে দর্শনের কথা বলে, আর তখন তিনি তাদের এমন গড়ন দেবেন, যা তা সইতে পারে। মাআরিফুল কুরআন এ বিষয়ে সহীহ মুসলিমের একটি বর্ণনাও উল্লেখ করে। তার শব্দ এখানে নিশ্চিত করা যায়নি, তাই শুধু উল্লেখ রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mountain as the Measure",
+          "bn": "মাপকাঠি এক পাহাড়"
+        },
+        "p": [
+          {
+            "en": "Instead of a bare refusal, the reply gives Musa (AS) something to watch. Al-Qurtubi says He struck him a comparison with something stronger and firmer than his own frame: if the mountain holds still, you will see Me; if not, you cannot bear it, as the mountain cannot. Mujahid, in at-Tabari and Ibn Kathir, says: for it is bigger than you and stronger in make. As-Sa'di calls it a way of satisfying Musa (AS) over the refusal; once the mountain gave way, it was clear he was still less able to stand.",
+            "bn": "শুধু না বলে থেমে যাওয়া হয়নি, মূসা (আঃ)-কে দেখার মতো একটা কিছু দেওয়া হয়েছে। কুরতুবী বলেন, তাঁর নিজের দেহের চেয়ে শক্ত ও মজবুত একটি জিনিস দিয়ে তাঁকে উপমা দেওয়া হলো: পাহাড় স্থির থাকলে তুমি আমাকে দেখবে, না থাকলে বুঝে নাও, পাহাড়ের মতো তুমিও সইতে পারবে না। তাবারী ও ইবন কাসীরে মুজাহিদ বলেন: কারণ পাহাড় তোমার চেয়ে বড়, গড়নে শক্ত। সা'দী বলেন, এভাবে না-এর ব্যাপারে মূসা (আঃ)-কে আশ্বস্ত করা হলো। পাহাড় ভেঙে পড়ার পর পরিষ্কার হলো, তিনি টিকে থাকতে আরও কম সক্ষম।"
+          },
+          {
+            "en": "Then fa-lamma tajalla rabbuhu lil-jabal. Al-Qurtubi says tajalla means appeared, from the Arab phrases jalawtu l-'arus, I brought the bride out to be seen, and jalawtu s-sayf, I polished the sword clean of rust; and he records that Qutrub and others read it as His command and His power appeared. At-Tabari glosses it with ittala'a: when the Lord appeared to the mountain. Al-Muyassar keeps to the verse's own words. The commentators go no further than the language and the report, and neither does this article.",
+            "bn": "তারপর ফালাম্মা তাজাল্লা রাব্বুহু লিল-জাবাল। কুরতুবী বলেন, তাজাল্লা মানে প্রকাশিত হলো। আরবরা বলে জালাওতুল আরূস, অর্থাৎ কনেকে সবার সামনে আনলাম, আর জালাওতুস সাইফ, অর্থাৎ তলোয়ার ঘষে মরিচা সাফ করলাম। কুরতুবী আরও জানান, কুতরুব ও অন্যরা অর্থ করেছেন: তাঁর আদেশ ও কুদরত প্রকাশিত হলো। তাবারী শব্দটির ব্যাখ্যা দেন ইত্তালাআ দিয়ে, অর্থাৎ রব যখন পাহাড়ের সামনে প্রকাশিত হলেন। মুয়াসসার আয়াতের নিজের শব্দেই থাকে। তাফসীরকারেরা ভাষা আর বর্ণনার বাইরে যাননি, এ লেখাও যাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Crumbled, or Sunk Level",
+          "bn": "চূর্ণ, নাকি ডেবে সমতল"
+        },
+        "p": [
+          {
+            "en": "Ja'alahu dakkan: He made it crushed. At-Tabari reports that the general body of reciters of Medina and Basra read dakkan, short and with tanwin, meaning Allah pounded the mountain and broke it up, as in 89:21 and 69:14. The general body of the Kufans read dakka'a, long, on the pattern of hamra'; al-Baghawi names Hamza and al-Kisa'i. The grammarians explain dakka' by the Arabs' naqa dakka', a she-camel with no hump: the mountain became flat ground. Al-Muyassar, at-Tabari and al-Baghawi all gloss it as level with the earth.",
+            "bn": "জাআলাহু দাক্কান: তিনি তা চূর্ণ করে দিলেন। তাবারী জানান, মদীনা ও বসরার অধিকাংশ কারী পড়েছেন দাক্কান, হ্রস্ব ও তানউইনসহ। অর্থ: আল্লাহ পাহাড়কে গুঁড়িয়ে টুকরো টুকরো করলেন, যেমন ৮৯:২১ ও ৬৯:১৪ আয়াতে। কূফার অধিকাংশ কারী পড়েছেন দাক্কাআ, দীর্ঘ স্বরে, হামরা শব্দের ধাঁচে। বাগাভী এখানে হামযা ও কিসাঈর নাম বলেন। ব্যাকরণবিদেরা দাক্কা শব্দটি বোঝান আরবদের নাকা দাক্কা কথা দিয়ে, মানে কুঁজহীন উটনী। অর্থাৎ পাহাড় হয়ে গেল সমতল ভূমি। মুয়াসসার, তাবারী ও বাগাভী সবাই ব্যাখ্যা করেন: মাটির সঙ্গে সমান।"
+          },
+          {
+            "en": "At-Tabari prefers dakka'a for a stated reason: the report from the Prophet ﷺ says the mountain sakha, sank, not that it crumbled or turned to dust; once it sank, the ground showed, like a camel whose hump is gone. Al-Qurtubi instead supports dakkan, noting that jabal is masculine. The report is in at-Tirmidhi (3074), from Anas, about the Prophet ﷺ reciting this verse, with a hand gesture shown by its narrators and the word that the mountain sank. At-Tirmidhi grades it hasan gharib sahih, so it is mentioned here and not quoted.",
+            "bn": "তাবারী দাক্কাআ পড়াকে অগ্রাধিকার দেন, কারণসহ। নবী ﷺ থেকে আসা বর্ণনায় আছে পাহাড় সাখা, অর্থাৎ ডেবে গেল, টুকরো হলো বা ধুলো হলো এমন নয়। ডেবে গেলে নিচের মাটি বেরিয়ে পড়ে, যেন কুঁজ হারানো উট। কুরতুবী অবশ্য দাক্কান পড়ার পক্ষে, কারণ জাবাল শব্দটি পুংলিঙ্গ। বর্ণনাটি তিরমিযীতে (৩০৭৪) আনাস (রাঃ) থেকে আছে: নবী ﷺ-এর এ আয়াত তিলাওয়াত, বর্ণনাকারীদের হাতের একটি ইশারা, আর পাহাড় ডেবে যাওয়ার কথা। তিরমিযী একে হাসান গারীব সহীহ বলেছেন, তাই এখানে কেবল উল্লেখ করা হলো, উদ্ধৃত করা হলো না।"
+          },
+          {
+            "en": "At-Tirmidhi grades it hasan gharib sahih, known to him only through Hammad ibn Salama. Ibn Kathir lists weaker routes: through al-A'mash from an unnamed man, through Dawud ibn al-Muhabbar, whom he calls a liar, and through Ibn al-Baylamani, also not sound. Reports on the mountain's fate vary: dust, for Ibn Abbas; heaped sand, for 'Atiyya al-'Awfi; sinking until it reached the sea, for Sufyan; sunk under the earth until the Day of Resurrection, for Abu Bakr al-Hudhali. The verse itself says only that it was made level.",
+            "bn": "তিরমিযী হাদীসটিকে বলেন হাসান গরীব সহীহ, আর জানান, হাম্মাদ ইবন সালামার সূত্র ছাড়া তিনি এটা জানেন না। ইবন কাসীর এর পাশে দুর্বল সূত্রও দেখান: আ'মাশ হয়ে এক অজ্ঞাতনামা লোক থেকে, দাঊদ ইবনুল মুহাব্বার হয়ে, যাঁকে তিনি মিথ্যাবাদী বলেন, আর ইবনুল বাইলামানী হয়ে, যা-ও সহীহ নয়। পাহাড়ের পরিণতি নিয়ে বর্ণনা নানা রকম। ইবন আব্বাস (রাঃ) বলেন, ধুলো হয়ে গেল। আতিয়্যা আল-আওফী বলেন, বালুর বিশাল স্তূপ। সুফিয়ান বলেন, মাটিতে ডেবে সমুদ্র পর্যন্ত পৌঁছল। আবূ বকর হুযালী বলেন, মাটির নিচে চলে গেল, কিয়ামত পর্যন্ত আর দেখা দেবে না। আয়াত নিজে শুধু বলে: তাকে সমতল করে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waking From the Swoon",
+          "bn": "মূর্ছা ভেঙে জেগে ওঠা"
+        },
+        "p": [
+          {
+            "en": "Wa-kharra Musa sa'iqan: and Musa fell down sa'iq. At-Tabari glosses it as in a faint, and reports the same from Ibn Abbas and Ibn Zayd; al-Baghawi gives it from Ibn Abbas and al-Hasan. Qatada and Ibn Jurayj, in at-Tabari's reports, said dead. Ibn Kathir holds to fainting: death is a sound sense of the word, as in 39:68, where the context points to death, but here the context points to a faint, fa-lamma afaqa, since one comes round only from a faint.",
+            "bn": "ওয়া খাররা মূসা সাইকা: আর মূসা সাইক হয়ে লুটিয়ে পড়লেন। তাবারী এর অর্থ করেন মূর্ছিত হয়ে, আর ইবন আব্বাস (রাঃ) ও ইবন যায়দ থেকেও একই কথা আনেন। বাগাভী তা আনেন ইবন আব্বাস (রাঃ) ও হাসান থেকে। তাবারীর বর্ণনায় কাতাদা ও ইবন জুরাইজ বলেছেন: মৃত অবস্থায়। ইবন কাসীর মূর্ছার অর্থই ধরে রাখেন। ভাষায় মৃত্যুর অর্থও ঠিক আছে, যেমন ৩৯:৬৮-এ, যেখানে প্রসঙ্গ মৃত্যুর দিকে ইঙ্গিত করে। কিন্তু এখানে প্রসঙ্গ মূর্ছার দিকে: ফালাম্মা আফাকা, যখন তিনি জ্ঞান ফিরে পেলেন। জ্ঞান ফেরে তো মূর্ছা থেকেই।"
+          },
+          {
+            "en": "Al-Bukhari records a hadith under this verse that recalls the swoon (4638): Narrated Abu Sa`id Al-Khudri: A man from the Jews, having been slapped on his face, came to the Prophet (ﷺ) and said, \"O Muhammad! A man from your companions from the Ansar has slapped me on my face!\" The Prophet (ﷺ) said, \"Call him.\" When they called him, the Prophet (ﷺ) said, \"Why did you slap him?\" He said, \"O Allah's Messenger (ﷺ)! While I was passing by the Jews, I heard him saying, 'By Him Who selected Moses above the human beings,' I said, 'Even above Muhammad?' I became furious and slapped him on the face.\"",
+            "bn": "বুখারী এ আয়াতের অধীনে একটি হাদীস এনেছেন, যাতে এই মূর্ছার কথা ফিরে আসে (৪৬৩৮)। আবূ সাঈদ খুদরী (রাঃ) বর্ণনা করেন: ইহুদিদের একজন লোক, যার মুখে চড় মারা হয়েছিল, নবী ﷺ-এর কাছে এসে বলল, হে মুহাম্মাদ, আনসারদের মধ্য থেকে আপনার এক সাহাবী আমার মুখে চড় মেরেছে। নবী ﷺ বললেন, তাকে ডাকো। ডাকা হলে নবী ﷺ জিজ্ঞেস করলেন, তুমি তাকে চড় মারলে কেন? সে বলল, হে আল্লাহর রাসূল, আমি ইহুদিদের পাশ দিয়ে যাচ্ছিলাম। শুনলাম সে বলছে, সেই সত্তার কসম, যিনি মূসাকে সকল মানুষের উপর বেছে নিয়েছেন। আমি বললাম, মুহাম্মাদের উপরও? আমার রাগ চড়ে গেল, আর আমি তার মুখে চড় মারলাম (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "The Prophet (ﷺ) said, \"Do not give me superiority over the other prophets, for on the Day of Resurrection the people will become unconscious and I will be the first to regain consciousness. Then I will see Moses holding one of the legs of the Throne. I will not know whether he has come to his senses before me or that the shock he had received at the Mountain, (during his worldly life) was sufficient for him.\" The rebuke fell on the one who struck. Ibn Kathir gives four readings of the prohibition, settling none: humility; before he knew; in anger and partisanship; by mere opinion.",
+            "bn": "নবী ﷺ বললেন: অন্য নবীদের উপর আমাকে শ্রেষ্ঠত্ব দিয়ো না। কিয়ামতের দিন মানুষ সংজ্ঞা হারাবে, আর আমিই প্রথম জ্ঞান ফিরে পাব। তখন দেখব, মূসা আরশের একটি পায়া ধরে আছেন। আমি জানি না, তিনি আমার আগে জ্ঞান ফিরে পেয়েছেন, নাকি (দুনিয়ার জীবনে) পাহাড়ে যে মূর্ছা তাঁর হয়েছিল, সেটাই তাঁর জন্য যথেষ্ট হয়েছে (আমাদের অনুবাদ)। তিরস্কারটা পড়েছিল যে চড় মেরেছিল তার উপর। এই নিষেধের চারটি ব্যাখ্যা ইবন কাসীর উল্লেখ করেন, কোনোটির পক্ষে রায় দেন না: বিনয়; বিষয়টি জানার আগের কথা; রাগ ও পক্ষপাত থেকে শ্রেষ্ঠত্ব দেওয়া; নিছক নিজের মত থেকে শ্রেষ্ঠত্ব দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Subhanaka, Then Tubtu Ilayk",
+          "bn": "সুবহানাকা, তারপর তুবতু ইলাইক"
+        },
+        "p": [
+          {
+            "en": "His first words on waking are Subhanaka. At-Tabari reads it as: exalted are You, Lord, above anyone seeing You in this world and then living. Then tubtu ilayk, I turn to You. Mujahid, in four reports in at-Tabari, says: from my asking You for the vision. Ar-Rabi' says that on coming round he knew he had asked for something not fitting for him, and al-Baghawi says the same. As-Sa'di says the request did not suit its occasion, and he sought his Lord's forgiveness for it.",
+            "bn": "জ্ঞান ফিরে তাঁর প্রথম কথা: সুবহানাকা। তাবারীর ব্যাখ্যায়: হে রব, আপনি পবিত্র, দুনিয়ায় কেউ আপনাকে দেখে বেঁচে থাকবে, এর ঊর্ধ্বে। তারপর তুবতু ইলাইক, আমি আপনার দিকে ফিরে এলাম। তাবারীতে মুজাহিদের চারটি বর্ণনা বলে: আপনার কাছে দর্শন চাওয়া থেকে। রাবী' বলেন, জ্ঞান ফেরার পর তিনি বুঝলেন, এমন কিছু চেয়েছিলেন যা তাঁর জন্য সমীচীন ছিল না। বাগাভীও একই কথা বলেন। সা'দী বলেন, আবেদনটি তার উপযুক্ত সময়ে আসেনি, তাই তিনি রবের কাছে ক্ষমা চাইলেন।"
+          },
+          {
+            "en": "Al-Qurtubi adds two readings: that he asked without first seeking leave, or that he said it as a turning back to Allah and humility before Him when the signs appeared. Then he states: the ummah agreed that this repentance was not from a sin, for the prophets are protected. He also mentions, from al-Qushayri, a view that it concerned the killing of the Copt. These are the commentators' positions, named as they give them; the verse does not choose among them, and this article does not either.",
+            "bn": "কুরতুবী আরও দুটি ব্যাখ্যা যোগ করেন: তিনি আগে অনুমতি না নিয়েই চেয়েছিলেন, অথবা নিদর্শন প্রকাশ পাওয়ার সময় আল্লাহর দিকে ফিরে আসা আর বিনয় প্রকাশ হিসেবেই কথাটি বলেছিলেন। তারপর তিনি স্পষ্ট বলেন: উম্মাহ একমত যে এই তওবা কোনো গুনাহর কারণে ছিল না, কেননা নবীগণ মা'সূম। কুশাইরীর বরাতে তিনি আরেকটি মতও উল্লেখ করেন, যা কিবতী লোকটির হত্যার সঙ্গে যুক্ত। এগুলো তাফসীরকারদের মত, তাঁরা যেভাবে বলেছেন সেভাবেই রাখা হলো। আয়াত এদের কোনোটিকে বেছে নেয় না, এ লেখাও নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First of the Believers, in What",
+          "bn": "প্রথম মুমিন, কোন অর্থে"
+        },
+        "p": [
+          {
+            "en": "Wa-ana awwalu l-mu'minin. Abu l-'Aliya, in at-Tabari, says there were believers before him; he means, I am the first to believe that none of Your creation will see You before the Day of Resurrection. Ibn Abbas, through 'Ali, says much the same. Ibn Abbas through as-Suddi's chain, and Mujahid, say: the first of my people, of Bani Isra'il. At-Tabari chooses the first view, because Bani Isra'il already had believers and prophets before Musa (AS), Israel's own sons among them.",
+            "bn": "ওয়া আনা আওয়ালুল মু'মিনীন। তাবারীতে আবুল আলিয়া বলেন, তাঁর আগেও মুমিন ছিল। কথাটির মানে: আমিই প্রথম বিশ্বাস করছি যে কিয়ামতের আগে আপনার সৃষ্টির কেউ আপনাকে দেখবে না। আলীর সূত্রে ইবন আব্বাস (রাঃ)-ও প্রায় একই কথা বলেন। সুদ্দীর সূত্রে ইবন আব্বাস (রাঃ) এবং মুজাহিদ বলেন: আমার কওমের মধ্যে, বনী ইসরাঈলের মধ্যে প্রথম। তাবারী প্রথম মতটি গ্রহণ করেন। কারণ মূসা (আঃ)-এর আগেই বনী ইসরাঈলে মুমিন ও নবী ছিলেন, ইসরাঈলের নিজের ছেলেরাও তাঁদের মধ্যে।"
+          },
+          {
+            "en": "Ibn Kathir reports that Ibn Jarir chose of Bani Isra'il, but at-Tabari's own text argues the other way, and Ibn Kathir himself calls Abu l-'Aliya's reading good. As-Sa'di reads the words as Musa (AS) renewing his faith with what Allah had completed for him. So the scene ends with a refused request answered by glorification, a turning back and faith declared afresh.",
+            "bn": "ইবন কাসীর জানান, ইবন জারীর বনী ইসরাঈলের মত বেছে নিয়েছিলেন। কিন্তু তাবারীর নিজের লেখা উল্টো দিকে যুক্তি দেয়, আর ইবন কাসীর নিজেও আবুল আলিয়ার ব্যাখ্যাকে ভালো বলেন। সা'দী কথাটিকে দেখেন এভাবে: আল্লাহ তাঁকে যা পূর্ণ করে জানালেন, তা দিয়ে মূসা (আঃ) নিজের ঈমান নতুন করে নিলেন। দৃশ্যটি তাই শেষ হয় এভাবে: ফিরিয়ে দেওয়া এক আবেদনের জবাবে আল্লাহর পবিত্রতা ঘোষণা, তাঁর দিকে ফিরে আসা, আর নতুন করে ঈমানের ঘোষণা।"
+          }
+        ]
+      }
+    ]
+  },
   "7:145": {
     "sections": [
       {

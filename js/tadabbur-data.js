@@ -44219,6 +44219,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a door opens for you, go through it humbly: thank Allah, admit your sins and ask Him to put them down, for He forgives and gives the doers of good more.",
     "lessonBn": "আপনার সামনে কোনো দরজা খুললে বিনয়ের সঙ্গে ঢুকুন: আল্লাহর শুকরিয়া আদায় করুন, গুনাহ স্বীকার করুন আর তা ঝরিয়ে দিতে তাঁর কাছে চান। তিনি ক্ষমা করেন, আর সৎকর্মশীলদের আরও বেশি দেন।"
+  },
+  "7:143": {
+    "reflectionEn": "Forty nights end, and Musa (AS) hears his Lord speak to him. Having heard, he wants more: My Lord, show me, so that I may look at You. The answer is no, but it is not a closed door. Look at the mountain, he is told; if it stays where it is, you will see Me. The mountain does not stay. It is levelled, and he falls senseless. When he comes round, his first words are glorification, then a turning back to his Lord, then faith declared afresh. The longing was not blamed, and the refusal came with something to look at. I ask Allah for many things. Do I ever ask for Him? And when an answer is no, do I wake from it praising Him?",
+    "reflectionBn": "চল্লিশ রাত পূর্ণ হলো, আর মূসা (আঃ) শুনলেন তাঁর রব তাঁর সঙ্গে কথা বলছেন। শোনার পর তাঁর মনে আরও চাওয়া জাগল: হে আমার রব, আমাকে দেখা দিন, আমি আপনাকে দেখব। উত্তর এল না-বাচক, তবে দরজা একেবারে বন্ধ করে দেওয়ার মতো করে নয়। বলা হলো, পাহাড়ের দিকে তাকাও। সেটা নিজের জায়গায় স্থির থাকলে তুমি আমাকে দেখবে। পাহাড় স্থির থাকল না। মাটির সঙ্গে মিশে গেল, আর তিনি জ্ঞান হারিয়ে লুটিয়ে পড়লেন। জ্ঞান ফেরার পর তাঁর প্রথম কথা ছিল আল্লাহর পবিত্রতা ঘোষণা, তারপর রবের দিকে ফিরে আসা, তারপর নতুন করে ঈমানের ঘোষণা। আকাঙ্ক্ষাটির জন্য তাঁকে তিরস্কার করা হয়নি, আর না-এর সঙ্গে দেখার মতো একটা কিছুও দেওয়া হয়েছে। আমি আল্লাহর কাছে কত কিছুই তো চাই। কখনো কি তাঁকেই চাই? আর উত্তর যখন না হয়, সেখান থেকে উঠে কি আমি তাঁর প্রশংসা করি?",
+    "pointsEn": [
+      "Hearing his Lord's speech made Musa (AS) long for more of Him. Does what I hear from Allah's Book leave me wanting Him, or only wanting things from Him?",
+      "A no came with a mountain to look at. When a prayer of mine is refused, do I look for what I am being shown instead?",
+      "His first words on waking were Subhanaka. What are my first words when something overwhelms me?",
+      "He turned back to his Lord at the very moment he had been answered with a refusal. Is my repentance tied to my troubles, or to my nearness to Him?",
+      "The mountain could not bear what it was shown. Do I measure my strength honestly before I ask for what I cannot carry?"
+    ],
+    "pointsBn": [
+      "রবের কথা শুনে মূসা (আঃ)-এর মনে তাঁকে আরও কাছে পাওয়ার আকাঙ্ক্ষা জেগেছিল। আল্লাহর কিতাব থেকে যা শুনি, তা কি আমার মনে তাঁকে পাওয়ার টান জাগায়, নাকি শুধু তাঁর কাছ থেকে জিনিস পাওয়ার?",
+      "না-এর সঙ্গে দেখার জন্য একটা পাহাড় দেওয়া হয়েছিল। আমার কোনো দোয়া কবুল না হলে আমি কি খুঁজে দেখি, বদলে আমাকে কী দেখানো হচ্ছে?",
+      "জ্ঞান ফিরে তাঁর প্রথম কথা ছিল সুবহানাকা। কোনো কিছু যখন আমাকে অভিভূত করে ফেলে, আমার মুখে প্রথম কী আসে?",
+      "ঠিক যে মুহূর্তে না শুনলেন, তখনই তিনি রবের দিকে ফিরলেন। আমার তওবা কি শুধু বিপদের সঙ্গে বাঁধা, নাকি তাঁর নৈকট্যের সঙ্গেও?",
+      "যা দেখানো হয়েছিল, পাহাড় তা সইতে পারেনি। যা বইতে পারব না, তা চাওয়ার আগে আমি কি নিজের সাধ্য সৎভাবে মেপে দেখি?"
+    ],
+    "lessonEn": "Let hearing Allah's words make you long for Him; and when an answer is no, glorify Him, turn back to Him and renew your faith.",
+    "lessonBn": "আল্লাহর কথা শুনে তাঁকে পাওয়ার আকাঙ্ক্ষা জাগুক; আর উত্তর না হলে তাঁর পবিত্রতা ঘোষণা করুন, তাঁর দিকে ফিরে আসুন, ঈমান নতুন করে নিন।"
   }
 };
 
