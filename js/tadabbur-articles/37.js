@@ -1939,6 +1939,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:32-33": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words, Then Silence",
+          "bn": "চার শব্দ, তারপর নীরবতা"
+        },
+        "p": [
+          {
+            "en": "The quarrel that began in 37:27 reaches its last spoken line here. The article on 37:28 has set out who the two parties may be, and the article on 37:30 has followed the leaders' denial that they held any authority. In 37:31 the same speakers concede that the word of their Lord has come true against them. Then come four Arabic words: fa-aghwaynakum inna kunna ghawin, so we led you astray; we were ourselves astray. After that the speakers fall silent, and in 37:33 the voice is no longer theirs.",
+            "bn": "৩৭:২৭ আয়াতে যে বিবাদ শুরু হয়েছিল, তার শেষ উচ্চারিত কথাটা এখানে। দুই পক্ষ কারা হতে পারে, ৩৭:২৮ আয়াতের প্রবন্ধে তা বলা হয়েছে। আর নেতারা যে নিজেদের কোনো কর্তৃত্ব থাকার কথা অস্বীকার করেছিল, ৩৭:৩০ আয়াতের প্রবন্ধ সে কথার পেছনে গেছে। ৩৭:৩১ আয়াতে এই বক্তারাই মেনে নেয়, তাদের রবের কথা তাদের বিরুদ্ধে সত্য হয়ে গেছে। তারপর আসে চারটি আরবি শব্দ: ফা-আগওয়াইনাকুম ইন্না কুন্না গাওয়ীন, আমরাই তোমাদের পথভ্রষ্ট করেছিলাম, আমরা নিজেরাও তো পথভ্রষ্ট ছিলাম। এরপর বক্তারা চুপ। ৩৭:৩৩ আয়াতে যে কণ্ঠ শোনা যায়, তা আর তাদের নয়।"
+          },
+          {
+            "en": "The two halves of 37:32 grow from a single root, gh-w-y. Aghwaynakum is the causative verb, to lead someone into error; ghawin names the state of being in it. What the leaders did to others came out of what they already were. The verse as rendered in Ibn Kathir's abridged English makes the link with one word: so we led you astray because we were ourselves astray. The confession carries its own explanation. Those who misled were not standing on firm ground when they called.",
+            "bn": "৩৭:৩২ আয়াতের দুই ভাগ একই ধাতু থেকে এসেছে, গ-ও-য়। আগওয়াইনাকুম ক্রিয়াটির মানে কাউকে ভুল পথে নিয়ে যাওয়া। গাওয়ীন বলে সেই ভুল পথে থাকার অবস্থার কথা। অন্যদের সঙ্গে নেতারা যা করেছে, তা বেরিয়ে এসেছে তারা নিজেরা যা ছিল সেখান থেকেই। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে আয়াতের অনুবাদ এই যোগসূত্রটা ধরিয়ে দেয় একটি শব্দে: আমরা তোমাদের পথভ্রষ্ট করেছিলাম, কারণ আমরা নিজেরাই পথভ্রষ্ট ছিলাম। স্বীকারোক্তির ভেতরেই তার ব্যাখ্যা। যারা পথ ভুলিয়েছিল, ডাকার সময় তারা নিজেরাই শক্ত মাটিতে দাঁড়িয়ে ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Adorned, Whispered, Summoned",
+          "bn": "সাজিয়ে দেখানো, কুমন্ত্রণা, আহ্বান"
+        },
+        "p": [
+          {
+            "en": "The commentators gloss the verb in three ways that sit close together. At-Tabari reads it as we led you away from the path of Allah and from faith in Him, and he renders ghawin as dallin, astray. Al-Baghawi's gloss is near to his: we led you away from guidance and called you to what we were on. Ibn Kathir's Arabic is shorter still: we called you to misguidance. In each of them the leading astray works through a call that is addressed to the hearer.",
+            "bn": "ক্রিয়াটির ব্যাখ্যায় তাফসীরকারেরা তিনটি কাছাকাছি পথ ধরেন। তাবারী এর অর্থ করেন: আমরা তোমাদের আল্লাহর পথ আর তাঁর প্রতি ঈমান থেকে সরিয়ে দিয়েছিলাম। গাওয়ীন শব্দটি তিনি বোঝান দাল্লীন দিয়ে, মানে পথহারা। বাগাভীর ব্যাখ্যা তাঁর খুব কাছের: আমরা তোমাদের হিদায়াত থেকে সরিয়েছিলাম, আর যে পথে আমরা ছিলাম সেদিকে ডেকেছিলাম। ইবন কাসীরের আরবি তাফসীর আরও ছোট: আমরা তোমাদের গোমরাহির দিকে ডেকেছিলাম। সবার কথাতেই পথ ভুলানোর কাজটা চলে একটা ডাকের মাধ্যমে, যে ডাক শ্রোতার কানে পৌঁছায়।"
+          },
+          {
+            "en": "Al-Qurtubi names the means. Fa-aghwaynakum, he says: we made the disbelief you were on look fair to you, zayyanna lakum. The second clause he completes with two nouns, by whispering and by summoning, bil-waswasa wal-istid'a'. Whispering works quietly, inside a person; summoning works in the open. Between them they cover a voice heard within and a voice heard without. The pairing of adorning and leading astray is already in the Qur'an: in Iblis's vow at 15:39 he promises to make things look attractive to them on earth and to lead them all astray.",
+            "bn": "কুরতুবী উপায়টার নাম বলেন। ফা-আগওয়াইনাকুম মানে, তাঁর ভাষায়: তোমরা যে কুফরের উপর ছিলে, আমরা সেটাকে তোমাদের চোখে সুন্দর করে দেখিয়েছিলাম, যাইয়ান্না লাকুম। দ্বিতীয় অংশটা তিনি পূর্ণ করেন দুটি শব্দে: ওয়াসওয়াসা আর ইসতিদআ, কুমন্ত্রণা আর আহ্বান। কুমন্ত্রণা কাজ করে চুপিসারে, মানুষের ভেতরে। আহ্বান চলে প্রকাশ্যে। দুটো মিলে ভেতরের কণ্ঠ আর বাইরের কণ্ঠ, দুটোই ধরা পড়ে। সাজিয়ে দেখানো আর পথ ভুলানো কুরআনে আগেও পাশাপাশি এসেছে। ১৫:৩৯ আয়াতে ইবলিস প্রতিজ্ঞা করে, সে পৃথিবীতে তাদের সামনে সবকিছু আকর্ষণীয় করে তুলবে, আর তাদের সবাইকে পথভ্রষ্ট করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lost Before They Called",
+          "bn": "ডাকার আগেই পথহারা"
+        },
+        "p": [
+          {
+            "en": "The Muyassar gives the clause an order in time. We led you away from the path of Allah and from faith in Him, it renders, for we were astray before you; so we perished because of our disbelief, and we brought you to ruin with us. Three steps sit in that sentence. The leaders strayed first, min qablikum, before you. Their own disbelief destroyed them. Then they drew their followers into the same ruin. What they confess is not one act but a road walked first and then shown to others.",
+            "bn": "মুয়াসসার এই অংশটাকে সময়ের ক্রমে সাজায়। তার ভাষ্যে: আমরা তোমাদের আল্লাহর পথ আর তাঁর প্রতি ঈমান থেকে সরিয়ে দিয়েছিলাম, কারণ তোমাদের আগেই আমরা পথহারা ছিলাম। ফলে নিজেদের কুফরের কারণে আমরা ধ্বংস হয়েছি, আর সঙ্গে তোমাদেরও ধ্বংস করেছি। এক বাক্যে তিনটি ধাপ। নেতারা আগে পথ হারিয়েছে, মিন কাবলিকুম, তোমাদের আগে। তাদের নিজেদের কুফরই তাদের ডুবিয়েছে। তারপর অনুসারীদের তারা টেনে এনেছে সেই একই ধ্বংসে। তাদের স্বীকারোক্তি তাই কোনো একক কাজের নয়। এ এমন এক পথের কথা, যে পথে তারা আগে হেঁটেছে, তারপর অন্যদের দেখিয়েছে।"
+          },
+          {
+            "en": "That order explains why the second clause can work as a reason. A guide passes on what he holds. Al-Baghawi's phrase, we called you to what we were on, and Ibn Kathir's Arabic, we called you to what we are in, make the same point from another side. The leaders offered nothing they did not hold themselves. Whatever conviction they had was no protection for those who listened. A voice can be fully convinced of its road and still be walking the people behind it toward the Fire.",
+            "bn": "এই ক্রম থেকেই বোঝা যায়, দ্বিতীয় অংশটা কেন কারণ হিসেবে দাঁড়াতে পারে। পথপ্রদর্শক নিজের কাছে যা আছে, তা-ই অন্যকে দেয়। বাগাভীর কথা, যে পথে আমরা ছিলাম সেদিকে তোমাদের ডেকেছিলাম, আর ইবন কাসীরের আরবি তাফসীরের কথা, আমরা যার মধ্যে আছি সেদিকে ডেকেছিলাম, অন্য দিক থেকে একই কথা বলে। নেতারা এমন কিছু দেয়নি, যা তারা নিজেরা ধরে ছিল না। তাদের বিশ্বাস যত দৃঢ়ই হোক, যারা শুনেছিল তাদের তা রক্ষা করতে পারেনি। একটা কণ্ঠ নিজের পথ নিয়ে পুরোপুরি নিশ্চিত হয়েও পেছনের মানুষগুলোকে আগুনের দিকে নিয়ে যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Confession Spent on Blame",
+          "bn": "দোষ ঠেলতে খরচ হওয়া স্বীকারোক্তি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di hears the confession turn into a defence. We called you to our way, which we were on, he renders, and that way was error, al-ghawaya; you answered us, so do not blame us, and blame yourselves. Ibn Kathir's Arabic has the same two verbs, we called and you responded, and the article on 37:30 has followed where they lead. What as-Sa'di adds is the closing sentence. The admission is made, but it is used to push the weight back onto the people who heard it.",
+            "bn": "সা'দী শোনেন, স্বীকারোক্তিটা কীভাবে আত্মপক্ষ সমর্থনে বদলে যায়। তাঁর ভাষ্যে: আমরা যে পথে ছিলাম, সেই পথের দিকে তোমাদের ডেকেছিলাম, আর সে পথ ছিল গোমরাহি, আল-গাওয়াইয়া। তোমরা আমাদের ডাকে সাড়া দিয়েছিলে। কাজেই আমাদের দোষ দিয়ো না, নিজেদের দোষ দাও। ইবন কাসীরের আরবি তাফসীরেও এই দুটি ক্রিয়া আছে, আমরা ডেকেছি আর তোমরা সাড়া দিয়েছ। এর পরিণতি ৩৭:৩০ আয়াতের প্রবন্ধে দেখানো হয়েছে। সা'দী যা যোগ করেন, তা শেষ বাক্যটা। স্বীকার করা হলো ঠিকই, কিন্তু সেটা কাজে লাগানো হলো যারা শুনেছিল তাদের ঘাড়েই বোঝা ফিরিয়ে দিতে।"
+          },
+          {
+            "en": "That closing sentence is what the Qur'an gives Satan at 14:22, with us in place of me: so do not blame me, but blame yourselves. The article on 37:30 pointed to 14:22 for its denial of authority; here the echo lies in the clause that follows it. Whoever the speakers of 37:32 are, as-Sa'di's gloss has them speak almost exactly as Satan speaks there. The confession is true as far as it goes. Yet it comes when nothing can be repaired, and it is spent on moving blame rather than on turning back.",
+            "bn": "শেষ বাক্যটা আসলে সেই কথা, যা কুরআন ১৪:২২ আয়াতে শয়তানের মুখে দিয়েছে: কাজেই আমাকে দোষ দিয়ো না, নিজেদের দোষ দাও। পার্থক্য শুধু এটুকু, সেখানে 'আমাকে', এখানে 'আমাদের'। ৩৭:৩০ আয়াতের প্রবন্ধ ১৪:২২ আয়াতের দিকে ইঙ্গিত করেছিল কর্তৃত্ব অস্বীকারের প্রসঙ্গে। এখানে প্রতিধ্বনিটা তার পরের বাক্যে। ৩৭:৩২ আয়াতের বক্তারা যে-ই হোক, সা'দীর ব্যাখ্যায় তাদের কথা প্রায় হুবহু সেখানে শয়তানের কথার মতো শোনায়। স্বীকারোক্তিটা যতটুকু বলে, ততটুকু সত্য। কিন্তু তা আসে তখন, যখন আর কিছুই মেরামত করা যায় না। আর তা খরচ হয় দোষ সরাতে, ফিরে আসতে নয়।"
+          },
+          {
+            "en": "The Qur'an records a close twin of this confession at 28:63, though none of the commentators fetched here draws the link. There, those against whom the word has come true say: our Lord, these are the ones we led astray; we led them astray as we were astray. We declare ourselves clear of them before You. The first phrase matches 37:31, and the second, aghwaynahum kama ghawayna, repeats both halves of 37:32 from the same root. In 37:32 the leaders speak to their followers; at 28:63 they turn to their Lord and disown the followers outright.",
+            "bn": "এই স্বীকারোক্তির খুব কাছের একটি জোড়া কুরআনে আছে ২৮:৬৩ আয়াতে, যদিও এখানে আনা তাফসীরগুলোর কোনোটি এই যোগসূত্র টানেনি। সেখানে যাদের বিরুদ্ধে কথা সত্য হয়ে গেছে, তারা বলে: হে আমাদের রব, এরাই তারা, যাদের আমরা পথভ্রষ্ট করেছিলাম। আমরা যেমন পথভ্রষ্ট ছিলাম, তেমনি এদেরও পথভ্রষ্ট করেছিলাম। আপনার কাছে আমরা এদের দায় থেকে মুক্তি ঘোষণা করছি। প্রথম কথাটা ৩৭:৩১ আয়াতের সঙ্গে মেলে। দ্বিতীয়টা, আগওয়াইনাহুম কামা গাওয়াইনা, একই ধাতু থেকে ৩৭:৩২ আয়াতের দুই ভাগকেই ফিরিয়ে আনে। ৩৭:৩২ আয়াতে নেতারা কথা বলে অনুসারীদের সঙ্গে। ২৮:৬৩ আয়াতে তারা মুখ ফেরায় রবের দিকে, আর অনুসারীদের সরাসরি অস্বীকার করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Creatures Stop Speaking",
+          "bn": "সৃষ্টির কথা যেখানে থামে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari marks the turn at the end of his note on 37:32. This too, he says, is Allah's report of what the jinn and men said; and then: Allah said. What follows is 37:33, and the other commentators open it the same way. Ibn Kathir's Arabic begins with Allah, exalted is He, said; al-Baghawi with Allah, mighty and majestic, said; as-Sa'di with He, exalted, said. The quarrel from 37:27 to 37:32 is speech between creatures. The verdict that closes it is not theirs to give.",
+            "bn": "৩৭:৩২ আয়াতের আলোচনার শেষে তাবারী মোড়টা চিহ্নিত করে দেন। তিনি বলেন, এটাও জিন ও মানুষের কথার বিবরণ, যা আল্লাহ জানিয়েছেন। তারপর লেখেন: আল্লাহ বললেন। এরপরেই ৩৭:৩৩ আয়াত। অন্য তাফসীরকারেরাও আয়াতটা শুরু করেন একইভাবে। ইবন কাসীরের আরবি তাফসীরের শুরু: আল্লাহ তাআলা বললেন। বাগাভীর শুরু: আল্লাহ আযযা ওয়া জাল্লা বললেন। সা'দীর শুরু: তিনি, মহান, বললেন। ৩৭:২৭ থেকে ৩৭:৩২ পর্যন্ত বিবাদটা সৃষ্টির সঙ্গে সৃষ্টির কথা কাটাকাটি। কিন্তু যে রায় দিয়ে তা শেষ হয়, সে রায় দেওয়ার অধিকার তাদের নয়।"
+          },
+          {
+            "en": "Fa-innahum yawma'idhin fil-'adhabi mushtarikun: so indeed they, that Day, are sharers in the punishment. The opening fa ties the verdict to the quarrel before it. At-Tabari and as-Sa'di both gloss yawma'idhin as the Day of Resurrection. Neither party receives the ruling it argued for. The followers wanted the leaders to carry it; the leaders wanted it laid back on the followers. The word mushtarikun answers both at once, and 37:34 goes on to say that this is how Allah deals with the criminals.",
+            "bn": "ফা-ইন্নাহুম ইয়াওমাইযিন ফিল-আযাবি মুশতারিকূন: সেদিন তারা নিশ্চয়ই আযাবে শরিক। শুরুর 'ফা' রায়টাকে আগের বিবাদের সঙ্গে বেঁধে দেয়। তাবারী আর সা'দী দুজনেই ইয়াওমাইযিন, অর্থাৎ সেদিন, বলতে বোঝান কিয়ামতের দিন। কোনো পক্ষই যে রায়ের জন্য তর্ক করেছিল, তা পায় না। অনুসারীরা চেয়েছিল বোঝাটা নেতারা বহন করুক। নেতারা চেয়েছিল তা আবার অনুসারীদের ঘাড়েই ফিরে যাক। মুশতারিকূন শব্দটা দুজনকেই একসঙ্গে জবাব দেয়। আর ৩৭:৩৪ আয়াত জানিয়ে দেয়, অপরাধীদের সঙ্গে আল্লাহ এভাবেই আচরণ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Shares the Punishment",
+          "bn": "আযাবে শরিক কারা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives the fullest answer. The humans who disbelieved in Allah, their azwaj, what they used to worship besides Allah, and those of the jinn who led the humans astray: on the Day of Resurrection all of them share the punishment together in the Fire. His list follows the order of 37:22 and 37:23, where the command is given to gather the wrongdoers, their azwaj and what they worshipped besides Allah. The article on 37:22 sets out what azwaj may mean; here it is enough that the gathering and the sharing name the same company.",
+            "bn": "সবচেয়ে পূর্ণ উত্তর দেন তাবারী। যে মানুষেরা আল্লাহকে অস্বীকার করেছিল, তাদের আযওয়াজ, আল্লাহকে ছেড়ে তারা যাদের ইবাদত করত, আর জিনদের মধ্যে যারা মানুষকে পথভ্রষ্ট করেছিল, কিয়ামতের দিন এরা সবাই মিলে জাহান্নামে আযাবের শরিক। তাঁর এই তালিকা ৩৭:২২ ও ৩৭:২৩ আয়াতের ক্রম মেনে চলে। সেখানে হুকুম আসে জালিমদের, তাদের আযওয়াজকে, আর আল্লাহকে ছেড়ে তারা যাদের ইবাদত করত তাদের একত্র করার। আযওয়াজ শব্দের সম্ভাব্য অর্থ ৩৭:২২ আয়াতের প্রবন্ধে আলোচিত হয়েছে। এখানে এটুকুই যথেষ্ট: যাদের একসঙ্গে জড়ো করা হয়েছিল, আযাবেও শরিক সেই একই দল।"
+          },
+          {
+            "en": "The others name the sides more briefly, and their answers mostly overlap. Ibn Zayd, in the report at-Tabari carries, says: they and the devils. Al-Qurtubi: he who strayed and he who led astray, ad-dall wal-mudill. Al-Baghawi: the chiefs and the followers. The Muyassar: the followers and the followed. Ibn Kathir's Arabic says simply that all of them are in the Fire. However the two parties of 37:28 are identified, every gloss keeps both of them inside the verdict, and none lets either party step out of it.",
+            "bn": "অন্যরা পক্ষগুলোর নাম বলেন আরও সংক্ষেপে, আর তাঁদের উত্তর মোটামুটি মিলে যায়। তাবারীর বর্ণিত রিওয়ায়াতে ইবন যায়দ বলেন: তারা আর শয়তানরা। কুরতুবী বলেন: পথহারা আর পথহারাকারী, আদ-দাল্ল ওয়াল-মুদিল্ল। বাগাভী বলেন: নেতারা আর অনুসারীরা। মুয়াসসার বলে: অনুসারী আর অনুসৃত। ইবন কাসীরের আরবি তাফসীর শুধু বলে, তারা সবাই আগুনে। ৩৭:২৮ আয়াতের দুই পক্ষকে যে নামেই চেনা হোক, প্রতিটি ব্যাখ্যা দুই পক্ষকেই রায়ের ভেতরে রাখে। কোনো পক্ষকে বাইরে বেরিয়ে যেতে দেয় না।"
+          },
+          {
+            "en": "At-Tabari and the Muyassar close with the same comparison, in the same words: as they shared in this world in disobeying Allah, kama ishtaraku fid-dunya fi ma'siyat Allah. The partnership in the punishment mirrors a partnership that came first. One side called and the other answered, and between them the disobedience was joint work. The verse turns neither the followers into mere victims nor the leaders into the only culprits. It shows two parties who built something together in the world and now share what it became.",
+            "bn": "তাবারী আর মুয়াসসার শেষে একই ভাষায় একটা তুলনা টানেন: দুনিয়ায় তারা যেমন আল্লাহর নাফরমানিতে শরিক ছিল, কামা ইশতারাকূ ফিদ-দুনইয়া ফী মাসিয়াতিল্লাহ। আযাবের এই শরিকানা আসলে আগের এক শরিকানারই প্রতিচ্ছবি। এক পক্ষ ডেকেছে, অন্য পক্ষ সাড়া দিয়েছে। নাফরমানিটা ছিল দুজনের যৌথ কাজ। আয়াতটি অনুসারীদের নিছক অসহায় শিকার বানায় না, নেতাদেরও একমাত্র অপরাধী বানায় না। এ আয়াত দেখায় দুই পক্ষকে, যারা দুনিয়ায় মিলে কিছু একটা গড়েছিল, আর এখন তার পরিণতির ভাগীদার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Caller, the Answerer, the Coerced",
+          "bn": "ডাকা, সাড়া দেওয়া, বাধ্য হওয়া"
+        },
+        "p": [
+          {
+            "en": "Sharing does not mean equal shares. As-Sa'di attaches a condition to the word: even though the measures of their punishment differ according to their crime, wa-in tafawatat maqadiru 'adhabihim bi-hasabi jurmihim. Ibn Kathir's each according to what he deserves, which the article on 37:30 has set out, says the same. The verse puts both parties inside one punishment. These two commentators keep the reckoning within it personal, so that nobody's load is lightened because someone beside him is carrying a heavier one.",
+            "bn": "শরিক হওয়া মানে সমান ভাগ নয়। সা'দী শব্দটার সঙ্গে একটা শর্ত জুড়ে দেন: যদিও অপরাধ অনুযায়ী তাদের আযাবের মাত্রা ভিন্ন ভিন্ন হবে, ওয়া ইন তাফাওয়াতাত মাকাদীরু আযাবিহিম বিহাসাবি জুরমিহিম। ইবন কাসীরের কথা, প্রত্যেকে নিজ নিজ প্রাপ্য অনুযায়ী, যা ৩৭:৩০ আয়াতের প্রবন্ধে এসেছে, একই কথা বলে। আয়াতটি দুই পক্ষকেই একই আযাবের ভেতরে রাখে। এই দুই তাফসীরকার তার ভেতরের হিসাবটা রাখেন ব্যক্তিগত। পাশের জন ভারী বোঝা বইছে বলে কারও বোঝা হালকা হয় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws a practical lesson from this verse. Whoever invites another to what is impermissible, and uses his clout to coax him into sin, will incur the punishment of that invitation. But the one who accepts it of his own will and choice cannot be absolved of his deed either, and cannot get away in the Hereafter by saying that this or that person led him astray. Ma'arif then allows one exception: a person who sinned not by choice but under coercion, only to save his life, then, insha'Allah, it is hoped that he will be forgiven.",
+            "bn": "মাআরিফুল কুরআন এই আয়াত থেকে একটি বাস্তব শিক্ষা বের করে। কেউ যদি অন্যকে নাজায়েজ কাজে ডাকে, আর নিজের প্রভাব খাটিয়ে তাকে গুনাহে টেনে আনে, তবে সেই ডাকের শাস্তি তাকে পেতেই হবে। কিন্তু যে নিজের ইচ্ছায়, নিজের বাছাইয়ে সে ডাক মেনে নেয়, সে-ও নিজের কাজের দায় থেকে মুক্ত হয় না। আখিরাতে দাঁড়িয়ে অমুক বা তমুক আমাকে পথভ্রষ্ট করেছে বলে সে পার পাবে না। এরপর মাআরিফ একটিমাত্র ব্যতিক্রম রাখে। যে নিজের ইচ্ছায় নয়, জোরজবরদস্তির মুখে শুধু প্রাণ বাঁচাতে গুনাহ করেছে, ইনশাআল্লাহ তার ক্ষমার আশা করা যায়।"
+          },
+          {
+            "en": "That last sentence is Ma'arif's, framed as a hope, and this article adds no ruling of its own to it. None of the tafsir texts fetched for these two verses attaches a hadith to them, so none is cited here, and none gives an occasion of revelation. The verses describe a scene on the Day of Judgement: leaders and followers in the Fire together. They name no living person, party or group, and they license nothing against anyone in this world. Their warning is for whoever reads them.",
+            "bn": "শেষ কথাটা মাআরিফের, আর তা বলা হয়েছে আশা হিসেবে। এ প্রবন্ধ এর সঙ্গে নিজের কোনো ফতোয়া যোগ করে না। এই দুই আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, তার কোনোটিই এগুলোর সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি, আর কোনো শানে নুযূলও তারা উল্লেখ করেনি। আয়াত দুটি বিচার দিবসের একটি দৃশ্যের বর্ণনা: নেতা আর অনুসারী একসঙ্গে আগুনে। এতে কোনো জীবিত মানুষ, দল বা গোষ্ঠীর নাম নেই। দুনিয়ার কারও বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। এর সতর্কবাণী তার জন্য, যে এটি পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Handing On, Taking Up",
+          "bn": "যা তুলে দিই, যা তুলে নিয়েছি"
+        },
+        "p": [
+          {
+            "en": "Read inwardly, these two verses face both ways. Most of us lead someone: a child, a friend, a younger colleague, the people who read what we post. Whatever I make look attractive to them, I am calling them to. The leaders of 37:32 passed on what they held and treated it as no more than an invitation. The verse after it shows how little that description weighs on the Day it is weighed. The question is not only what I believe, but what I am handing on, and to whom.",
+            "bn": "ভেতরের চোখে পড়লে আয়াত দুটি দুই দিকে মুখ ফেরায়। আমরা প্রায় সবাই কারও না কারও আগে আগে চলি: সন্তান, বন্ধু, কম বয়সী সহকর্মী, কিংবা যারা আমাদের লেখা পড়ে। তাদের চোখে আমি যা-ই সুন্দর করে তুলি, সেদিকেই আমি তাদের ডাকছি। ৩৭:৩২ আয়াতের নেতারা নিজেদের কাছে যা ছিল তা-ই অন্যকে দিয়েছিল, আর ভেবেছিল এ তো নিছক দাওয়াত। পরের আয়াতটি দেখিয়ে দেয়, যেদিন ওজন হবে, সেদিন এই সাফাইয়ের ওজন কত সামান্য। প্রশ্ন শুধু এটা নয় যে আমি কী বিশ্বাস করি। প্রশ্ন হলো, আমি কী তুলে দিচ্ছি, আর কার হাতে।"
+          },
+          {
+            "en": "The other face is the follower's. Every habit and conviction I carry reached me from somewhere. The excuse I may be tempted to rehearse, that someone else led me, is exactly the excuse Ma'arif says will not hold in the Hereafter. So the questions are close at hand. Who first made this habit look harmless to me, and was he on firm ground himself? Whom have I drawn into a wrong that I could have left alone? And which shared wrong could I still step out of, while stepping out is possible?",
+            "bn": "অন্য দিকটা অনুসারীর। আমার প্রতিটি অভ্যাস আর বিশ্বাস কোথাও না কোথাও থেকে আমার কাছে এসেছে। অন্য কেউ আমাকে ভুল পথে নিয়ে গেছে, এই অজুহাতটা মনে মনে ঝালিয়ে রাখার লোভ হতে পারে। অথচ মাআরিফ বলছে, আখিরাতে এ অজুহাত টিকবে না। তাই প্রশ্নগুলো হাতের কাছেই। এই অভ্যাসটাকে প্রথম কে আমার চোখে নিরীহ করে দেখিয়েছিল, আর সে নিজে কি শক্ত মাটিতে দাঁড়িয়ে ছিল? কাকে আমি এমন অন্যায়ে টেনে এনেছি, যা ছেড়ে দিতে পারতাম? আর কোন শরিকানা অন্যায় থেকে এখনো বেরিয়ে আসা যায়, যতক্ষণ বেরোনোর সুযোগ আছে?"
+          }
+        ]
+      }
+    ]
+  },
   "37:35": {
     "sections": [
       {

@@ -51949,6 +51949,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you own, you hold because Allah made it and handed it to you. Look at it with the heart, and let ownership become gratitude.",
     "lessonBn": "যা আপনার মালিকানায় আছে, তা আপনার হাতে আছে কারণ আল্লাহ তা সৃষ্টি করে আপনাকে দিয়েছেন। অন্তর দিয়ে সেদিকে তাকান, আর মালিকানাকে শুকরিয়ায় বদলে দিন।"
+  },
+  "37:32-33": {
+    "reflectionEn": "The ones who once called others away from Allah finally admit it: we led you astray, for we were astray ourselves. It sounds like an honest confession, but it comes when nothing can be undone, and it is half an excuse: we only passed on what we had, and you took it. Then the quarrel stops, because Allah speaks. That Day they all share in the punishment, the ones who called and the ones who answered, as they once shared in the sin. Sharing the Fire is not sharing one measure; each carries his own. The verses leave me two questions. What am I passing on to the people who listen to me? And whose straying have I taken up as my own?",
+    "reflectionBn": "যারা একসময় মানুষকে আল্লাহর পথ থেকে সরিয়ে ডেকে নিয়েছিল, শেষে তারা মেনে নেয়: আমরাই তোমাদের পথভ্রষ্ট করেছিলাম, কারণ আমরা নিজেরাও পথভ্রষ্ট ছিলাম। শুনতে সৎ স্বীকারোক্তির মতো লাগে। কিন্তু কথাটা আসে তখন, যখন আর কিছুই ফেরানো যায় না। আর এর অর্ধেকটা আসলে অজুহাত: আমাদের কাছে যা ছিল তা-ই দিয়েছি, তোমরা নিয়েছ। তারপর বিবাদ থেমে যায়, কারণ এবার আল্লাহ বলেন। সেদিন সবাই আযাবে শরিক, যারা ডেকেছিল আর যারা সাড়া দিয়েছিল। দুনিয়ায় গুনাহতেও তারা এভাবেই শরিক ছিল। তবে আগুনে শরিক হওয়া মানে সবার মাপ এক হওয়া নয়, প্রত্যেকে নিজের বোঝা নিজে বয়। আয়াত দুটি আমার সামনে দুটি প্রশ্ন রেখে যায়। যারা আমার কথা শোনে, তাদের হাতে আমি কী তুলে দিচ্ছি? আর অন্য কারও পথ হারানোকে আমি নিজের পথ বানিয়ে নিয়েছি কি?",
+    "pointsEn": [
+      "What do I make look attractive to others, at home, at work or online, that I would not want to answer for on that Day?",
+      "Is there a habit or belief I took from someone without asking whether they had found the right road themselves?",
+      "When I admit a fault, do I admit it in order to change, or only to hand part of the blame to someone else?",
+      "Who shares a wrong with me now, and would I want to stand beside them when that wrong is accounted for?",
+      "If I have drawn anyone into something wrong, what can I do now, while it can still be undone, to call them back?"
+    ],
+    "pointsBn": [
+      "ঘরে, কাজে বা অনলাইনে আমি অন্যদের সামনে কোন জিনিসকে সুন্দর করে তুলে ধরি, যার জবাব সেদিন দিতে চাইব না?",
+      "এমন কোনো অভ্যাস বা বিশ্বাস কি আমার আছে, যা আমি কারও কাছ থেকে নিয়েছি, অথচ একবারও যাচাই করিনি সে নিজে সঠিক পথ পেয়েছিল কি না?",
+      "ভুল স্বীকার করার সময় আমি কি বদলানোর জন্য স্বীকার করি, নাকি দোষের একটা ভাগ অন্যের ঘাড়ে চাপানোর জন্য?",
+      "আজ কে আমার সঙ্গে কোনো অন্যায়ে শরিক? সেই অন্যায়ের হিসাব যেদিন হবে, সেদিন কি আমি তার পাশে দাঁড়াতে চাইব?",
+      "আমি যদি কাউকে কোনো অন্যায়ে টেনে এনে থাকি, ফেরানোর সুযোগ থাকতে থাকতেই তাকে ফিরিয়ে আনতে আমি এখন কী করতে পারি?"
+    ],
+    "lessonEn": "Leading others astray and following them into it are both answered for. Weigh what you invite others to, and test what you are invited to, before a shared sin becomes a shared punishment.",
+    "lessonBn": "অন্যকে পথভ্রষ্ট করা আর পথভ্রষ্টকে অনুসরণ করা, দুটোরই জবাব দিতে হবে। শরিকানা গুনাহ শরিকানা শাস্তি হয়ে ওঠার আগেই ভেবে দেখুন অন্যকে কীসের দিকে ডাকছেন, আর আপনাকে যেদিকে ডাকা হচ্ছে তা যাচাই করে নিন।"
   }
 };
 
