@@ -46357,6 +46357,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Eat, earn and plan, but never let long hope push death and the return to Allah out of view; turn back to Him today, not someday.",
     "lessonBn": "খান, রোজগার করুন, পরিকল্পনাও করুন, কিন্তু লম্বা আশাকে মৃত্যু আর আল্লাহর কাছে ফেরার কথা আড়াল করতে দেবেন না; তাঁর দিকে ফিরুন আজই, কোনো একদিন নয়।"
+  },
+  "15:25": {
+    "reflectionEn": "The verses before this one walk through the sky, the earth, the winds, the water, then life and death, and then Allah's knowledge of those who went before and those still to come. Here the walk ends in seven words: your Lord, He Himself, will gather them, and He is Wise and Knowing. Nobody is left out, the first or the last, the obedient or the disobedient, the one buried in a grave or the one whose dust was scattered long ago. The One who counted them is the One who brings them back, for a reckoning. If I am going to be gathered with everyone, what am I bringing with me? And do I live as one who knows he will be called?",
+    "reflectionBn": "এর আগের আয়াতগুলো একে একে দেখায় আকাশ, পৃথিবী, বাতাস, পানি, তারপর জীবন আর মৃত্যু, তারপর আল্লাহর জ্ঞান: কারা আগে চলে গেছে আর কারা এখনো আসবে। এখানে এসে সেই পথচলা থামে সাত শব্দে: তোমার রব, তিনি নিজেই তাদের একত্র করবেন, তিনি প্রজ্ঞাময়, সর্বজ্ঞ। কেউ বাদ পড়বে না। প্রথম জন নয়, শেষ জনও নয়। অনুগত নয়, নাফরমানও নয়। কবরে শোয়ানো মানুষ নয়, যার দেহের ধুলো বহু আগে ছড়িয়ে গেছে সে-ও নয়। যিনি তাদের গুনে রেখেছেন, তিনিই তাদের ফিরিয়ে আনবেন হিসাবের জন্য। সবার সঙ্গে যদি আমাকেও একত্র করা হয়, আমি সঙ্গে কী নিয়ে যাচ্ছি? আর আমি কি এমন মানুষের মতো বাঁচি, যে জানে তাকে ডাকা হবে?",
+    "pointsEn": [
+      "If the gathering is certain, which part of my week would I most want to change before I am called?",
+      "When I think of the dead I have known, do I remember that their Lord has counted them and will raise them?",
+      "Does knowing that Allah puts every thing in its place make me calmer about what I cannot see the reason for?",
+      "If each person is raised in the state in which he dies, what state am I keeping myself in today?",
+      "Do I let the thought of the Day frighten me into change, or only into worry that changes nothing?"
+    ],
+    "pointsBn": [
+      "একত্র করা যদি নিশ্চিত হয়, ডাক আসার আগে আমার সপ্তাহের কোন অংশটা সবার আগে বদলাতে চাইব?",
+      "যে মৃতদের আমি চিনতাম, তাদের কথা ভাবলে কি মনে পড়ে যে তাদের রব তাদের গুনে রেখেছেন আর আবার ওঠাবেন?",
+      "আল্লাহ প্রতিটি জিনিস তার জায়গায় রাখেন, এ কথা জানা কি যে কাজের কারণ আমি দেখতে পাই না, তা নিয়ে আমাকে শান্ত রাখে?",
+      "প্রত্যেককে যদি সেই অবস্থায় ওঠানো হয় যে অবস্থায় সে মারা যায়, আজ আমি নিজেকে কোন অবস্থায় রাখছি?",
+      "সেই দিনের কথা ভেবে আমি কি নিজেকে বদলাই, নাকি শুধু এমন দুশ্চিন্তা করি যা কিছুই বদলায় না?"
+    ],
+    "lessonEn": "Your Lord, who knows everyone who came first and everyone still to come, will gather them all for a reckoning: live today as one who will be called.",
+    "lessonBn": "যিনি আগে চলে যাওয়া আর পরে আসা সবাইকে জানেন, আপনার সেই রব হিসাবের জন্য সবাইকে একত্র করবেন। আজ এমনভাবে বাঁচুন, যেন জানেন আপনাকে ডাকা হবে।"
   }
 };
 

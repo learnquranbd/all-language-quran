@@ -1631,6 +1631,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Run of Signs Ends",
+          "bn": "নিদর্শনের সারি যেখানে থামে"
+        },
+        "p": [
+          {
+            "en": "Wa-inna rabbaka huwa yahshuruhum, innahu hakimun 'alim: and indeed your Lord, it is He who will gather them; indeed He is Wise, Knowing. Seven Arabic words close a run of signs that opens with the adorned sky of 15:16 and moves down to the spread earth, the means of living in 15:20, the storehouses of 15:21 and the sent winds and water. Then 15:23 turns from things to people, with life, death and inheritance, and 15:24 to Allah's knowledge of those who went ahead and those who stayed behind.",
+            "bn": "ওয়া ইন্না রাব্বাকা হুয়া ইয়াহশুরুহুম, ইন্নাহু হাকীমুন আলীম: আর নিশ্চয় তোমার রব, তিনিই তাদের একত্র করবেন; নিশ্চয় তিনি প্রজ্ঞাময়, সর্বজ্ঞ। আরবিতে মাত্র সাতটি শব্দ। এগুলো দিয়ে শেষ হয় নিদর্শনের এক লম্বা সারি। সারিটা শুরু হয়েছিল ১৫:১৬ আয়াতের সাজানো আকাশ দিয়ে। তারপর নেমে এসেছে বিছানো পৃথিবীতে, ১৫:২০ আয়াতের জীবিকার ব্যবস্থায়, ১৫:২১ আয়াতের ভাণ্ডারে, পাঠানো বাতাস আর পানিতে। এরপর ১৫:২৩ আয়াত জিনিস ছেড়ে মানুষের দিকে ফেরে: জীবন, মৃত্যু আর উত্তরাধিকার। আর ১৫:২৪ আয়াত বলে আল্লাহর জ্ঞানের কথা, কারা আগে গেছে আর কারা পেছনে রয়ে গেছে।"
+          },
+          {
+            "en": "Ibn Kathir, in the English abridgement that treats 15:21 to 15:25 together, sets a heading over 15:23 to 15:25: the power of Allah to initiate and renew creation. He explains that Allah brings creatures to life out of nothingness, then causes them to die, then will resurrect all of them on the Day He gathers them together; that He inherits the earth and everyone on it, and to Him they return; and that He then tells of His perfect knowledge of them, the first and the last.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ১৫:২১ থেকে ১৫:২৫ পর্যন্ত আয়াতগুলোকে একসঙ্গে আলোচনা করে। ১৫:২৩ থেকে ১৫:২৫ আয়াতের উপর সেখানে শিরোনাম বসানো আছে: সৃষ্টি শুরু করা আর নতুন করে গড়ার ব্যাপারে আল্লাহর ক্ষমতা। ইবন কাসীর ব্যাখ্যা করেন, আল্লাহ শূন্য থেকে প্রাণীদের জীবন দেন, তারপর তাদের মৃত্যু ঘটান, তারপর যেদিন সবাইকে একত্র করবেন সেদিন সবাইকে আবার ওঠাবেন। পৃথিবী আর তার উপর যারা আছে, সবার উত্তরাধিকারী তিনিই, আর তাঁর কাছেই সবাই ফিরে যাবে। এরপর আল্লাহ জানিয়ে দেন, প্রথম থেকে শেষ পর্যন্ত সবার ব্যাপারে তাঁর জ্ঞান পরিপূর্ণ।"
+          },
+          {
+            "en": "Read in that order, the gathering is not a new subject dropped in at the end; the argument has been heading here all along. He who spread the earth and sends down its rain also gives life and takes it, and has counted every generation. The verse draws the conclusion a listener could almost reach unaided: such a Lord will bring them all back. The verses that follow then turn to the making of the first human from clay.",
+            "bn": "এই ক্রমে পড়লে বোঝা যায়, একত্র করার কথাটা শেষে এসে হঠাৎ জুড়ে দেওয়া কোনো নতুন প্রসঙ্গ নয়। পুরো যুক্তিটা এদিকেই এগোচ্ছিল। যিনি পৃথিবী বিছিয়েছেন আর বৃষ্টি নামান, তিনিই জীবন দেন আর জীবন নিয়ে নেন। প্রতিটি প্রজন্মকে তিনি গুনে রেখেছেন। আয়াতটি সেই সিদ্ধান্ত টানে, যেখানে শ্রোতা নিজেই প্রায় পৌঁছে যেতে পারত: এমন রব সবাইকে আবার ফিরিয়ে আনবেন। এর পরের আয়াতগুলো চলে যায় কাদামাটি থেকে প্রথম মানুষ সৃষ্টির প্রসঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From We to Your Lord",
+          "bn": "‘আমরা’ থেকে ‘তোমার রব’"
+        },
+        "p": [
+          {
+            "en": "The two verses before it speak in Allah's first person plural: We give life and cause death, We have known those who went ahead. Here the voice changes to your Lord and He, and the address is to the Prophet ﷺ. At-Tabari makes the address explicit in his gloss: and your Lord, O Muhammad, is He who gathers all the first and the last to Himself on the Day of Resurrection. The first to hear the verse is the Messenger.",
+            "bn": "এর আগের দুটি আয়াতে আল্লাহ কথা বলেছেন বহুবচনের প্রথম পুরুষে: আমরা জীবন দিই আর মৃত্যু ঘটাই, আমরা জানি কারা আগে গেছে। এখানে এসে বলার ধরন বদলে যায়। এখন বলা হচ্ছে ‘তোমার রব’ আর ‘তিনি’, আর সম্বোধন নবী ﷺ-এর প্রতি। তাবারী নিজের ব্যাখ্যায় সম্বোধনটা খুলে বলেন: হে মুহাম্মাদ, তোমার রবই কিয়ামতের দিন আগের ও পরের সবাইকে নিজের কাছে একত্র করবেন। আয়াতটি সবার আগে শুনছেন রাসূল নিজে।"
+          },
+          {
+            "en": "The wording leaves no room for another agent. The sentence opens with inna, indeed; it names your Lord; and before the verb it sets huwa, He, so that the sense is: it is He, and none besides Him, who gathers them. The second half opens with a second inna and names two attributes, Wise and Knowing. At-Tabari reads yahshuruhum as yajma'u, He brings together, and the narrators he quotes keep to that plain sense.",
+            "bn": "শব্দগুলো অন্য কারও জন্য কোনো ফাঁক রাখে না। বাক্য শুরু হয় ‘ইন্না’ দিয়ে, অর্থাৎ নিশ্চয়ই। তারপর আসে ‘তোমার রব’। ক্রিয়ার আগে বসানো হয়েছে ‘হুয়া’, তিনি। ফলে অর্থ দাঁড়ায়: তিনিই, আর কেউ নয়, তাদের একত্র করবেন। দ্বিতীয় অংশ শুরু হয় আরেকটি ‘ইন্না’ দিয়ে, আর সেখানে দুটি গুণের নাম আসে: প্রজ্ঞাময় ও সর্বজ্ঞ। তাবারী ‘ইয়াহশুরুহুম’-এর অর্থ করেন ‘ইয়াজমাউ’, তিনি জড়ো করেন। তিনি যাদের কথা উদ্ধৃত করেন, তারাও এই সোজা অর্থেই থাকেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "This One From Here",
+          "bn": "এ এখান থেকে, ও ওখান থেকে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari spells out who them includes, and he leaves nobody outside it. Your Lord gathers all the first and the last, he says, the people of obedience among them and the people of disobedience, and every single one of His creation, those who went ahead and those who stayed behind. Then he adds that the people of interpretation said the same, and he lists the reports. The pronoun reaches back to 15:24, but at-Tabari widens it to every creature Allah made.",
+            "bn": "‘তাদের’ বলতে কারা, তাবারী তা খুলে বলেন, আর কাউকে বাইরে রাখেন না। তাঁর ভাষায়, তোমার রব আগের ও পরের সবাইকে একত্র করবেন। তাদের মধ্যে যারা আনুগত্য করেছে তাদেরও, যারা নাফরমানি করেছে তাদেরও। তাঁর সৃষ্টির প্রত্যেককে, যারা আগে গেছে আর যারা পেছনে রয়ে গেছে, সবাইকে। তারপর তিনি জানান, তাফসীরের আলেমরাও একই কথা বলেছেন, আর বর্ণনাগুলো একে একে উল্লেখ করেন। সর্বনামটা ফিরে যায় ১৫:২৪ আয়াতের দিকে, কিন্তু তাবারী তাকে ছড়িয়ে দেন আল্লাহর প্রতিটি সৃষ্টির উপর।"
+          },
+          {
+            "en": "The reports are short. From Qatada: that is, the first and the last. From 'Ikrima, a picture rather than a definition: this one from here, and this one from there, as if pointing in two directions at once. From 'Amir ash-Sha'bi: Allah will gather them on the Day of Resurrection, all together. None of the three adds a condition or an exception. Each takes the gathering to be total, and 'Ikrima's words suggest people brought in from wherever they lie.",
+            "bn": "বর্ণনাগুলো ছোট ছোট। কাতাদা বলেন: অর্থাৎ প্রথম জন আর শেষ জন। ইকরিমা সংজ্ঞা দেন না, একটা ছবি আঁকেন: এ এখান থেকে, আর ও ওখান থেকে। যেন একসঙ্গে দুই দিকে আঙুল তুলে দেখাচ্ছেন। আমির আশ-শা'বী বলেন: আল্লাহ কিয়ামতের দিন তাদের সবাইকে একসঙ্গে জড়ো করবেন। তিনজনের কেউই কোনো শর্ত বা ব্যতিক্রম জোড়েন না। প্রত্যেকে একত্র করাকে পূর্ণাঙ্গ বলেই বুঝেছেন। আর ইকরিমার কথায় ইঙ্গিত মেলে, মানুষ যে যেখানে পড়ে আছে, সেখান থেকেই তাকে আনা হবে।"
+          },
+          {
+            "en": "Set beside the verses before it, this matters. The generations of 15:24 are separated by centuries and by every distance on the earth. Some were buried by their families, some were lost at sea, some left no trace at all. The verse does not ask where they are. It says only that their Lord gathers them, and the commentators read that as covering all of them, with none too early or too late to be counted in.",
+            "bn": "আগের আয়াতগুলোর পাশে রাখলে কথাটার ওজন বোঝা যায়। ১৫:২৪ আয়াতের প্রজন্মগুলোর মাঝে শত শত বছরের ফারাক, পৃথিবীর সব দূরত্বের ফারাক। কাউকে পরিবার দাফন করেছে, কেউ সাগরে হারিয়ে গেছে, কারও কোনো চিহ্নই নেই। আয়াত জিজ্ঞেস করে না তারা কোথায়। শুধু বলে, তাদের রব তাদের একত্র করবেন। আর তাফসীরকারেরা কথাটা বুঝেছেন সবার বেলায়। কেউ এত আগে আসেনি বা এত দেরিতে আসবে না যে হিসাবের বাইরে থেকে যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All of Them Dead, Then Raised",
+          "bn": "সবাই মৃত, তারপর ওঠানো"
+        },
+        "p": [
+          {
+            "en": "Some early readers stopped on the order of events. At-Tabari carries a report from Ibn 'Abbas, through 'Ata' al-Khurasani, on this very verse: and all of them are dead, then their Lord gathers them. Al-Baghawi records the same sequence as one opinion, introduced with it is said: He causes all of them to die, then gathers them, the first and the last. In both, the gathering waits until there is no one left alive, so that the last generation does not stand apart from the first.",
+            "bn": "প্রথম যুগের কেউ কেউ ঘটনার ক্রমের দিকে নজর দিয়েছেন। তাবারী এই আয়াতের উপরেই আতা আল-খুরাসানীর সূত্রে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন: তারা সবাই মৃত, তারপর তাদের রব তাদের একত্র করবেন। বাগাভী একই ক্রম একটি মত হিসেবে উল্লেখ করেন, শুরুতে ‘বলা হয়’ কথাটা জুড়ে: তিনি সবার মৃত্যু ঘটাবেন, তারপর আগের ও পরের সবাইকে একত্র করবেন। দুই বর্ণনাতেই একত্র করা অপেক্ষা করে, যতক্ষণ না কেউ জীবিত থাকে। ফলে শেষ প্রজন্মও প্রথম প্রজন্ম থেকে আলাদা হয়ে দাঁড়িয়ে থাকে না।"
+          },
+          {
+            "en": "This fits the verse just before. In 15:23 Allah says that He gives life and causes death, and that He is the inheritor. Ibn Kathir, explaining that line, says that Allah will inherit the earth and everyone on it, and that to Him they will return. When every heir has died, the inheritance is His alone. The gathering in 15:25 then follows as the next step: those whom He caused to die are the very ones He brings back and assembles.",
+            "bn": "এটা ঠিক আগের আয়াতের সঙ্গে মিলে যায়। ১৫:২৩ আয়াতে আল্লাহ বলেন, তিনিই জীবন দেন, মৃত্যু ঘটান, আর তিনিই উত্তরাধিকারী। ইবন কাসীর সেই কথার ব্যাখ্যায় বলেন, পৃথিবী আর তার উপর যারা আছে সবার উত্তরাধিকারী হবেন আল্লাহ, আর তাঁর কাছেই সবাই ফিরে যাবে। প্রত্যেক উত্তরাধিকারী যখন মারা যায়, মালিকানা তখন শুধু তাঁর। ১৫:২৫ আয়াতের একত্র করা আসে এর পরের ধাপ হিসেবে। যাদের তিনি মৃত্যু দিয়েছিলেন, তাদেরই তিনি ফিরিয়ে এনে জড়ো করবেন।"
+          },
+          {
+            "en": "As-Sa'di answers the question a listener might raise about bodies long gone. Allah, he writes, knows what the earth diminishes of them and where their parts have been scattered, a phrase that matches the wording of 50:4. His power is not defeated by anything that might seem to defeat it, so He brings His servants back as a new creation and gathers them to Himself. The knowledge of 15:24 and the power of 15:23 meet in the gathering of 15:25.",
+            "bn": "যে দেহ বহু আগে মাটিতে মিশে গেছে, তার ব্যাপারে শ্রোতার মনে প্রশ্ন জাগতে পারে। সা'দী তার জবাব দেন। তিনি লেখেন, মাটি তাদের কতটুকু ক্ষয় করেছে আর তাদের দেহের অংশ কোথায় কোথায় ছড়িয়ে গেছে, আল্লাহ তা জানেন। কথাটা ৫০:৪ আয়াতের শব্দের সঙ্গে মিলে যায়। যা কিছু তাঁর ক্ষমতাকে অক্ষম করে দিতে পারে বলে মনে হয়, তার কোনোটিই তা পারে না। তাই তিনি তাঁর বান্দাদের নতুন করে সৃষ্টি করবেন আর নিজের কাছে একত্র করবেন। ১৫:২৪ আয়াতের জ্ঞান আর ১৫:২৩ আয়াতের ক্ষমতা মিলিত হয় ১৫:২৫ আয়াতের একত্র করায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Together for a Reckoning",
+          "bn": "হিসাবের জন্যই একত্র"
+        },
+        "p": [
+          {
+            "en": "The verse names the gathering but not its purpose. Two commentators supply it in identical words. The Muyassar reads: and your Lord will gather them for the reckoning and the recompense. Al-Qurtubi, in a note of a single line, says the same: He gathers them, that is, for the reckoning and the recompense. The gathering is not a crowd assembled for its own sake. People are brought together so that what they did can be weighed and repaid.",
+            "bn": "আয়াতটি একত্র করার কথা বলে, কিন্তু কেন, তা বলে না। দুজন তাফসীরকার হুবহু একই শব্দে সেটা জুড়ে দেন। মুয়াসসারে আছে: তোমার রব তাদের একত্র করবেন হিসাব আর প্রতিদানের জন্য। কুরতুবীর এক লাইনের টীকাতেও একই কথা: তিনি তাদের একত্র করবেন, অর্থাৎ হিসাব আর প্রতিদানের জন্য। এ একত্র করা নিছক ভিড় জমানো নয়। মানুষকে জড়ো করা হবে, যাতে তাদের আমল ওজন করে তার প্রতিদান দেওয়া যায়।"
+          },
+          {
+            "en": "As-Sa'di draws the recompense out of the name Wise itself. Under that name he writes that Allah repays every doer by his deed: if good, then good, and if evil, then evil. Read with at-Tabari's people of obedience and people of disobedience, the picture is complete. Both groups stand in the same gathering, under the same Lord, and neither is overlooked. What separates them on that Day is not where they stood in this world but what they brought with them.",
+            "bn": "সা'দী প্রতিদানের কথাটা বের করে আনেন ‘প্রজ্ঞাময়’ নাম থেকেই। এ নামের ব্যাখ্যায় তিনি লেখেন, আল্লাহ প্রত্যেক আমলকারীকে তার আমল অনুযায়ী প্রতিদান দেন: ভালো হলে ভালো, মন্দ হলে মন্দ। তাবারী যে আনুগত্যকারী আর নাফরমানদের কথা বলেছিলেন, তার পাশে রাখলে ছবিটা পূর্ণ হয়। দুই দলই একই সমাবেশে দাঁড়াবে, একই রবের সামনে। কাউকেই উপেক্ষা করা হবে না। সেদিন তাদের মধ্যে পার্থক্য গড়বে দুনিয়ায় কে কোথায় দাঁড়িয়ে ছিল তা নয়, বরং সঙ্গে কী নিয়ে এসেছে তা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised as One Died",
+          "bn": "যে অবস্থায় মৃত্যু, সে অবস্থায় ওঠা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi closes his note on this verse with a narration from Jabir (RA), which he relates through his own chain via al-A'mash and Abu Sufyan. The same report, by the same route, is in Sahih Muslim (2878), where Jabir says: \"I heard Allah's Apostle (ﷺ) as saying. Every servant would be raised (in the same very state) in which he dies.\" Muslim includes it in his Sahih. He does not connect it to this verse; the link is al-Baghawi's choice to set it here.",
+            "bn": "বাগাভী এই আয়াতের টীকা শেষ করেন জাবির (রাঃ)-এর একটি বর্ণনা দিয়ে, যা তিনি নিজের সনদে আ'মাশ ও আবু সুফিয়ানের মাধ্যমে বর্ণনা করেন। একই বর্ণনা একই সূত্রে সহীহ মুসলিমে (২৮৭৮) আছে। সেখানে জাবির (রাঃ) বলেন: আমি আল্লাহর রাসূল ﷺ-কে বলতে শুনেছি, প্রত্যেক বান্দাকে সেই অবস্থায় ওঠানো হবে, যে অবস্থায় সে মারা যায় (আমাদের অনুবাদ)। ইমাম মুসলিম হাদীসটি তাঁর সহীহ গ্রন্থে এনেছেন। তবে তিনি একে এই আয়াতের সঙ্গে যুক্ত করেননি। এখানে তা রাখার সিদ্ধান্ত বাগাভীর।"
+          },
+          {
+            "en": "Placed beside the verse, the hadith fills in what the gathering looks like for one person. The Lord who knows those who went ahead and those who stayed behind brings each back as he was at the end. That is a reason to look at one's own state now, not at anyone else's. The hadith gives no one a way to know how another person died inwardly, and it licenses no verdict on the dead. Their end, like their count, is with the One who knows it.",
+            "bn": "আয়াতের পাশে রাখলে হাদীসটি দেখায়, একজন মানুষের জন্য একত্র হওয়াটা কেমন হবে। যে রব জানেন কারা আগে গেছে আর কারা পেছনে রয়ে গেছে, তিনি প্রত্যেককে ফিরিয়ে আনবেন জীবনের শেষে সে যেমন ছিল তেমন অবস্থায়। এ কথা নিজের এখনকার অবস্থার দিকে তাকানোর কারণ, অন্য কারও দিকে নয়। অন্য কেউ ভেতরে ভেতরে কোন অবস্থায় মারা গেছে, তা জানার কোনো উপায় হাদীসটি দেয় না। মৃতদের ব্যাপারে কোনো রায় দেওয়ার অনুমতিও দেয় না। তাদের শেষ পরিণতি, তাদের সংখ্যার মতোই, তাঁর কাছে, যিনি তা জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wise in Every Life and Death",
+          "bn": "প্রতিটি জন্ম-মৃত্যুতে প্রজ্ঞা"
+        },
+        "p": [
+          {
+            "en": "The verse ends with two names, and at-Tabari preserves an early explanation of both. Dawud ibn Abi Hind said he heard 'Amir ash-Sha'bi explain innahu hakimun 'alim this way: your Lord is wise in His ordering of His creation, in giving them life when He gives them life and in making them die when He makes them die. Wisdom here is not abstract. It is tied to the two events the passage has just named in 15:23, the giving of life and the taking of it.",
+            "bn": "আয়াতটি শেষ হয় দুটি নামে, আর তাবারী দুটিরই একটি প্রাচীন ব্যাখ্যা সংরক্ষণ করেছেন। দাউদ ইবন আবী হিন্দ বলেন, তিনি আমির আশ-শা'বীকে ‘ইন্নাহু হাকীমুন আলীম’-এর ব্যাখ্যা এভাবে করতে শুনেছেন: তোমার রব তাঁর সৃষ্টির ব্যবস্থাপনায় প্রজ্ঞাময়। যখন তাদের জীবন দেন, তখন জীবন দেওয়ায়, আর যখন মৃত্যু দেন, তখন মৃত্যু দেওয়ায়। এখানে প্রজ্ঞা কোনো বিমূর্ত ধারণা নয়। তা বাঁধা আছে সেই দুটি ঘটনার সঙ্গে, যা ঠিক আগে ১৫:২৩ আয়াতে এসেছে: জীবন দেওয়া আর জীবন ফিরিয়ে নেওয়া।"
+          },
+          {
+            "en": "The other commentators give the name its general sense. The Muyassar says simply: wise in His ordering. Al-Qurtubi and as-Sa'di both say that the Wise puts every thing in its place, and as-Sa'di adds that He gives each thing its proper station. Taken together, these explain why a gathering follows a death. A life is given at its time, ended at its time, and then brought to where its deeds are set right.",
+            "bn": "অন্য তাফসীরকারেরা নামটির সাধারণ অর্থ ধরেন। মুয়াসসার শুধু বলে: তাঁর ব্যবস্থাপনায় প্রজ্ঞাময়। কুরতুবী আর সা'দী দুজনেই বলেন, প্রজ্ঞাময় তিনি, যিনি প্রতিটি জিনিসকে তার জায়গায় রাখেন। সা'দী আরও যোগ করেন, তিনি প্রতিটি জিনিসকে তার উপযুক্ত অবস্থানে বসান। সব মিলিয়ে বোঝা যায়, মৃত্যুর পরে কেন একত্র করা আসে। একটা জীবন দেওয়া হয় তার সময়ে, শেষ হয় তার সময়ে। তারপর তাকে আনা হয় সেই জায়গায়, যেখানে তার আমলের হিসাব ঠিক করা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing the Number and the Deeds",
+          "bn": "সংখ্যা আর আমল দুটোই জানা"
+        },
+        "p": [
+          {
+            "en": "On the second name ash-Sha'bi continues: knowing their number and their deeds, the living among them and the dead, the one who went ahead and the one who stayed behind. The Muyassar says: knowing, nothing is hidden from Him. Al-Baghawi adds a short clause after the verse, according to what He knows of them, so that the gathering proceeds on His knowledge. At-Tabari closes with Qatada: all of those Allah has known, meaning those who went ahead and those who stayed behind.",
+            "bn": "দ্বিতীয় নামের ব্যাখ্যায় শা'বী বলে চলেন: তিনি তাদের সংখ্যা আর আমল জানেন। তাদের মধ্যে কে জীবিত, কে মৃত, কে আগে গেছে আর কে পেছনে রয়ে গেছে, সব জানেন। মুয়াসসার বলে: তিনি সর্বজ্ঞ, তাঁর কাছে কিছুই গোপন নয়। বাগাভী আয়াতের পরে ছোট্ট একটি কথা জুড়ে দেন: তাদের ব্যাপারে তিনি যা জানেন, সে অনুযায়ী। অর্থাৎ একত্র করা চলবে তাঁর জ্ঞানের ভিত্তিতে। তাবারী শেষ করেন কাতাদার কথা দিয়ে: এদের সবাইকে আল্লাহ জানেন, মানে যারা আগে গেছে আর যারা পেছনে রয়ে গেছে।"
+          },
+          {
+            "en": "Ibn Kathir, in the English abridgement, relays from Ibn Jarir a conversation on the verse before. 'Awn ibn 'Abdullah was discussing 15:24 with Muhammad ibn Ka'b, and it was said that it refers to the rows of prayer. Muhammad ibn Ka'b said it was not so: those who went ahead are the dead and the slain, those who stay behind are those yet to be created. His answer ends with this verse, and 'Awn said: may Allah help you and reward you with good.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ইবন জারীর থেকে আগের আয়াত নিয়ে একটি আলাপ উদ্ধৃত করে। আওন ইবন আবদুল্লাহ ১৫:২৪ আয়াত নিয়ে মুহাম্মাদ ইবন কা'বের সঙ্গে কথা বলছিলেন। বলা হলো, আয়াতটি নামাজের কাতার প্রসঙ্গে। মুহাম্মাদ ইবন কা'ব বললেন, ব্যাপারটা তা নয়। যারা আগে গেছে তারা মৃত ও নিহত, আর যারা পেছনে আছে তারা এখনো সৃষ্টি হয়নি। তাঁর জবাব শেষ হয় এই আয়াত দিয়ে। আওন বললেন: আল্লাহ আপনাকে তাওফীক দিন আর উত্তম প্রতিদান দিন।"
+          },
+          {
+            "en": "For Muhammad ibn Ka'b, then, 15:25 shows what 15:24 means: the generations Allah knows are the generations He will gather. The Arabic Ibn Kathir under this verse keeps only 'Awn's closing words of approval. The rows reading and the other views on al-mustaqdimin, of which Ma'arif al-Qur'an lists five from the early authorities, belong to 15:24 and are not argued here. This verse is about the gathering itself.",
+            "bn": "মুহাম্মাদ ইবন কা'বের কাছে তাই ১৫:২৫ আয়াতই দেখিয়ে দেয় ১৫:২৪ আয়াতের অর্থ। যে প্রজন্মগুলোকে আল্লাহ জানেন, সেই প্রজন্মগুলোকেই তিনি একত্র করবেন। এই আয়াতের নিচে আরবি ইবন কাসীরে শুধু আওনের শেষ সমর্থনের কথাটুকু রয়ে গেছে। কাতারের ব্যাখ্যা আর ‘আল-মুসতাকদিমীন’ নিয়ে অন্য মতগুলো, যার পাঁচটি মাআরিফুল কুরআন প্রথম যুগের আলেমদের থেকে উল্লেখ করেছে, সেগুলো ১৫:২৪ আয়াতের আলোচনা। এখানে সে বিতর্ক তোলা হচ্ছে না। এ আয়াতের বিষয় একত্র করা নিজেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living as One Who Is Counted",
+          "bn": "গোনা মানুষের মতো বাঁচা"
+        },
+        "p": [
+          {
+            "en": "The verse is addressed first to the Prophet ﷺ, and through him to everyone who recites it. Its comfort and its warning are the same sentence. Nobody who has died is lost, not even a grandparent in an unmarked grave. Each is counted, and each will be brought back. And nobody alive is overlooked either. The one who reads this verse today is among those who stayed behind, and will one day be among those who went ahead.",
+            "bn": "আয়াতটি প্রথমে নবী ﷺ-কে সম্বোধন করে, আর তাঁর মাধ্যমে প্রত্যেক তিলাওয়াতকারীকে। এর সান্ত্বনা আর সতর্কবাণী একই বাক্যে। যে মারা গেছে, সে হারিয়ে যায়নি, নামহীন কবরে শুয়ে থাকা দাদা-নানাও নয়। প্রত্যেককে গোনা হয়েছে, প্রত্যেককে ফিরিয়ে আনা হবে। আর জীবিতদের কেউও উপেক্ষিত নয়। আজ যিনি এ আয়াত পড়ছেন, তিনি পেছনে রয়ে যাওয়াদের একজন। একদিন তিনিও হবেন আগে চলে যাওয়াদের একজন।"
+          },
+          {
+            "en": "If the gathering is for a reckoning, and if each person is raised in the state in which he died, then the question the verse leaves is practical. What state am I keeping myself in now? The Wise puts every thing in its place, and the Knowing has every deed. A believer does not answer that with fear that changes nothing, but by mending what can still be mended, today, while he is still among those who stayed behind.",
+            "bn": "একত্র করা যদি হিসাবের জন্য হয়, আর প্রত্যেককে যদি সেই অবস্থায় ওঠানো হয় যে অবস্থায় সে মারা গেছে, তাহলে আয়াতটি যে প্রশ্ন রেখে যায় তা খুব বাস্তব। আমি এখন নিজেকে কোন অবস্থায় রাখছি? প্রজ্ঞাময় প্রতিটি জিনিসকে তার জায়গায় রাখেন, আর সর্বজ্ঞের কাছে প্রতিটি আমলের খবর আছে। মুমিন এর জবাব দেয় না এমন ভয় দিয়ে, যা কিছুই বদলায় না। জবাব দেয় যা এখনো শোধরানো যায় তা শুধরে নিয়ে, আজই, যতক্ষণ সে পেছনে রয়ে যাওয়াদের দলে আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "15:26": {
     "sections": [
       {
