@@ -13255,6 +13255,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:177": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words to Close a Story",
+          "bn": "নয়টি শব্দে কাহিনির ইতি"
+        },
+        "p": [
+          {
+            "en": "The story began at 7:175 with a man to whom Allah gave His signs and who slipped out of them, and at 7:176 it reached the dog that pants whether chased or left, a likeness widened to the people who denied Our signs. Who the man was, what the panting means and why al-Baghawi called that passage the hardest on scholars are treated there. This verse adds nine Arabic words and passes a verdict: sa'a mathalan al-qawmu alladhina kadhdhabu bi-ayatina wa-anfusahum kanu yazlimun.",
+            "bn": "কাহিনির শুরু ৭:১৭৫ আয়াতে, এমন এক লোককে দিয়ে যাকে আল্লাহ তাঁর নিদর্শন দিয়েছিলেন, আর সে সেগুলো থেকে বেরিয়ে গিয়েছিল। ৭:১৭৬ আয়াতে এল সেই কুকুরের উপমা, তাড়া করলেও যে হাঁপায়, ছেড়ে দিলেও হাঁপায়। সেখানেই উপমাটি ছড়িয়ে দেওয়া হলো পুরো এক সম্প্রদায়ের উপর, যারা আমার নিদর্শনকে মিথ্যা বলেছে। লোকটি কে ছিল, হাঁপানোর মানে কী, আর বাগাভী কেন সেই অংশকে আলেমদের জন্য সবচেয়ে কঠিন আয়াত বলেছেন, সেসব আলোচনা ওখানেই হয়েছে। এ আয়াত আরবিতে নয়টি শব্দ যোগ করে একটি রায় দেয়: সাআ মাসালানিল কাওমুল্লাযীনা কাযযাবূ বিআয়াতিনা ওয়া আনফুসাহুম কানূ ইয়াযলিমূন।"
+          },
+          {
+            "en": "The verse holds two clauses. The first judges the likeness: how evil it is as a likeness, the people who denied Our signs. The second says whom the wrong reached: it was themselves they used to wrong. The next verse, 7:178, turns at once to a rule about guidance and loss, and 7:179 to the many of the jinn and humankind who have hearts and do not understand. Here the reader is asked to stay a moment longer with the picture just drawn, and to look at it.",
+            "bn": "আয়াতে দুটি অংশ। প্রথম অংশ উপমাটির বিচার করে: যারা আমার নিদর্শনকে মিথ্যা বলেছে, উপমা হিসেবে তারা কত মন্দ! দ্বিতীয় অংশ জানায়, অন্যায়টা গিয়ে পড়েছে কার উপর: তারা জুলুম করত নিজেদেরই উপর। পরের আয়াত ৭:১৭৮ সঙ্গে সঙ্গে হিদায়াত আর ক্ষতির একটি নিয়মের দিকে চলে যায়, আর ৭:১৭৯ যায় জিন ও মানুষের সেই বহুজনের দিকে, যাদের হৃদয় আছে কিন্তু তা দিয়ে বোঝে না। এখানে পাঠককে বলা হচ্ছে, সদ্য আঁকা ছবিটার সামনে আরেকটু দাঁড়ান, ভালো করে দেখুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sa'a, a Verb of Ugliness",
+          "bn": "সাআ: কুৎসিত হওয়ার ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi begins with the verb. Two verbs share the form sa'a, he explains. In sa'a al-shay'u, the thing became ugly, it takes no object; in sa'a yasu'u masa'atan, to grieve or harm someone, it does. Here it is the first, and he glosses the clause as: their likeness became ugly. The Muyassar uses the plainer verb qabuha, it was ugly: ugly as a likeness is the likeness of the people who denied Allah's proofs and evidences and rejected them.",
+            "bn": "কুরতুবী শুরু করেন ক্রিয়াটি দিয়ে। তিনি বলেন, 'সাআ' রূপে দুটি আলাদা ক্রিয়া আছে। 'সাআশ শাইউ' মানে জিনিসটা কুৎসিত হলো, এর কোনো কর্ম লাগে না। আর 'সাআ ইয়াসূউ মাসাআতান' মানে কাউকে কষ্ট দেওয়া বা ক্ষতি করা, এর কর্ম লাগে। এখানে প্রথমটি, তাই তিনি অর্থ করেন: তাদের উপমা কুৎসিত হলো। মুয়াসসার আরও সহজ ক্রিয়া ব্যবহার করে, 'কাবুহা', অর্থাৎ কুৎসিত হলো: যে সম্প্রদায় আল্লাহর প্রমাণ ও দলিলকে মিথ্যা বলে অস্বীকার করেছে, উপমা হিসেবে তাদের উপমা কত কুৎসিত!"
+          },
+          {
+            "en": "At-Tabari and al-Baghawi reach for a second verb. At-Tabari reports that some took sa'a here from su', evil, in the sense of bi'sa mathalan: wretched as a likeness. Al-Baghawi opens his comment with the same word, bi'sa mathalu al-qawm, wretched is the likeness of the people. Bi'sa is the word Arabic uses for outright blame. Read with it, the verse does not merely describe the likeness; it condemns it, the way a speaker condemns a deed he has just watched.",
+            "bn": "তাবারী আর বাগাভী অন্য একটি ক্রিয়ার আশ্রয় নেন। তাবারী জানান, কেউ কেউ এখানে 'সাআ'-কে 'সূ' অর্থাৎ মন্দ থেকে নিয়েছেন, 'বি'সা মাসালান' অর্থে: উপমা হিসেবে কত নিকৃষ্ট! বাগাভীও তাঁর ব্যাখ্যা শুরু করেন একই শব্দে: 'বি'সা মাসালুল কাওম', সম্প্রদায়টির উপমা কত নিকৃষ্ট। সরাসরি নিন্দা বোঝাতে আরবি এই 'বি'সা' শব্দই ব্যবহার করে। এভাবে পড়লে আয়াত শুধু উপমার বর্ণনা দেয় না, তার নিন্দা করে। যেমন কেউ সদ্য চোখের সামনে ঘটা কোনো কাজ দেখে তার নিন্দা করে।"
+          },
+          {
+            "en": "Mathalan, al-Qurtubi adds, stands in the accusative as a tamyiz, a word of specification: the verb says something was ugly, and mathalan names in what respect. The effect is close to an exclamation, how evil as a likeness. Nothing in the clause softens it. The verse does not call these people mistaken or unlucky. It says the picture their lives make, set beside the dog of the verse before, is an ugly picture.",
+            "bn": "কুরতুবী আরও বলেন, 'মাসালান' শব্দটি তাময়ীয হিসেবে যবরযুক্ত। তাময়ীয মানে এমন শব্দ, যা খুলে বলে দেয় কোন দিক থেকে কথাটা বলা হচ্ছে। ক্রিয়াটি বলছে কিছু একটা কুৎসিত হয়েছে, আর 'মাসালান' জানাচ্ছে, কুৎসিত উপমা হিসেবে। ফলে বাক্যটা প্রায় বিস্ময়ের মতো শোনায়: উপমা হিসেবে কত মন্দ! বাক্যে নরম করার মতো কিছু নেই। আয়াত তাদের ভুল-করা বা হতভাগা লোক বলে না। বলে, আগের আয়াতের কুকুরের পাশে রাখলে তাদের জীবন যে ছবি আঁকে, সে ছবি কুৎসিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Likeness Left Unsaid",
+          "bn": "যে 'মাসাল' উহ্য রইল"
+        },
+        "p": [
+          {
+            "en": "There is a small puzzle in the wording. Read literally, the clause says how evil as a likeness are the people, as if the people themselves were the likeness. Al-Qurtubi and al-Baghawi both give the full sense as sa'a mathalan mathalu al-qawm: how evil as a likeness is the likeness of the people. A governing word, mathal, has dropped out, and al-Baghawi explains that once it was dropped, al-qawm took its place and took its nominative case.",
+            "bn": "শব্দবিন্যাসে ছোট একটা ধাঁধা আছে। আক্ষরিকভাবে পড়লে বাক্যটা বলে: উপমা হিসেবে কত মন্দ সেই সম্প্রদায়! যেন সম্প্রদায়টাই উপমা। কুরতুবী আর বাগাভী দুজনেই পূর্ণ অর্থটা দেন এভাবে: 'সাআ মাসালান মাসালুল কাওম', অর্থাৎ উপমা হিসেবে কত মন্দ সেই সম্প্রদায়ের উপমা! মাঝখান থেকে 'মাসাল' শব্দটি বাদ পড়েছে। বাগাভী ব্যাখ্যা করেন, শব্দটি বাদ পড়ার পর 'আল-কাওম' তার জায়গায় বসেছে, আর তার পেশও নিয়ে নিয়েছে।"
+          },
+          {
+            "en": "At-Tabari says the same and gives the reason: the word likeness was left out because the meaning of the speech was understood. He points to a parallel in 2:177, wa-lakinna al-birra man amana billah, literally but righteousness is whoever believes in Allah, whose meaning, he says, is: but righteousness is the righteousness of whoever believes. In both places a person stands where a quality or a likeness is meant, and the hearer supplies the missing word without being told.",
+            "bn": "তাবারীও একই কথা বলেন এবং কারণটাও জানান: কথার অর্থ বোঝা যাচ্ছিল বলে 'মাসাল' শব্দটি বাদ দেওয়া হয়েছে। তিনি ২:১৭৭ আয়াতের একটি নজির দেখান: 'ওয়া লাকিন্নাল বিররা মান আমানা বিল্লাহ'। আক্ষরিক অর্থ, কিন্তু নেকি হলো সেই লোক যে আল্লাহর উপর ঈমান আনে। তাবারী বলেন, এর মানে: কিন্তু নেকি হলো যে ঈমান আনে তার নেকি। দুই জায়গাতেই যেখানে একটি গুণ বা উপমা বোঝানো উদ্দেশ্য, সেখানে বসানো হয়েছে মানুষকে। আর শ্রোতা কাউকে বলে না দিলেও হারানো শব্দটা নিজেই পূরণ করে নেয়।"
+          },
+          {
+            "en": "Al-Qurtubi records other ways of parsing it. Al-Akhfash, he reports, said the verse made the people the likeness figuratively. He himself parses al-qawm as a subject, or as the predicate of an unstated subject: evil is the likeness as a likeness, it is the likeness of the people. Abu Ali, he notes, estimated it as al-Baghawi does. Al-Qurtubi adds that 'Asim al-Jahdari and al-A'mash read sa'a mathalu al-qawm, with mathal in the nominative as the verb's subject, which says the omitted word aloud.",
+            "bn": "কুরতুবী বাক্যটির আরও কয়েকটি বিশ্লেষণ উল্লেখ করেন। তিনি জানান, আখফাশ বলেছেন, আয়াত রূপকভাবে সম্প্রদায়টিকেই উপমা বানিয়েছে। কুরতুবী নিজে 'আল-কাওম'-কে উদ্দেশ্য ধরেন, অথবা ধরেন অনুল্লিখিত কোনো উদ্দেশ্যের বিধেয়: উপমা হিসেবে উপমাটা কত মন্দ, সেটা হলো সম্প্রদায়টির উপমা। তিনি উল্লেখ করেন, আবূ আলী বাক্যটির পূর্ণরূপ ধরেছেন বাগাভীর মতোই। কুরতুবী আরও জানান, আসিম আল-জাহদারী ও আ'মাশ পড়েছেন 'সাআ মাসালুল কাওম', 'মাসাল'-কে পেশ দিয়ে ক্রিয়ার কর্তা বানিয়ে। এতে বাদ পড়া শব্দটি মুখেই উচ্চারিত হয়ে যায়।"
+          },
+          {
+            "en": "The readings meet in one place. Whether a word is understood, or the people are made the likeness by a figure of speech, the verse joins the people to the picture so closely that the grammar almost lets the one stand for the other. That closeness is itself a warning. A likeness is usually something outside you that you are compared with. Here, by a long habit of denial, it has come close to being what they are.",
+            "bn": "সব ব্যাখ্যা শেষে এক জায়গায় এসে মেলে। একটা শব্দ উহ্য ধরা হোক, কিংবা রূপক অর্থে সম্প্রদায়টিকেই উপমা বলা হোক, আয়াত মানুষগুলোকে ছবিটার সঙ্গে এমনভাবে জুড়ে দেয় যে ব্যাকরণ প্রায় একটাকে অন্যটার জায়গায় বসতে দেয়। এই নৈকট্যটাই এক সতর্কবাণী। উপমা সাধারণত বাইরের জিনিস, যার সঙ্গে কাউকে তুলনা করা হয়। এখানে দীর্ঘদিন অস্বীকারের অভ্যাসে উপমাটা প্রায় তাদের নিজেদের পরিচয় হয়ে উঠেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Meal or an Appetite",
+          "bn": "এক গ্রাস খাবার, নয়তো লালসা"
+        },
+        "p": [
+          {
+            "en": "Why is the likeness ugly? Ibn Kathir answers directly. Their likeness is evil, he says, in that they were likened to dogs whose only concern is getting a meal or satisfying an appetite. Then he draws a general rule from it: whoever leaves the ground of knowledge and guidance, turns to his own appetite and follows his desire, comes to resemble the dog, and wretched is his likeness. The ugliness lies in the exchange, knowledge and guidance given up for that.",
+            "bn": "উপমাটা কুৎসিত কেন? ইবন কাসীর সরাসরি উত্তর দেন। তিনি বলেন, তাদের উপমা মন্দ, কারণ তাদের তুলনা করা হয়েছে এমন কুকুরের সঙ্গে, যার একমাত্র চিন্তা এক গ্রাস খাবার জোগাড় করা কিংবা কোনো লালসা মেটানো। তারপর তিনি এ থেকে একটি সাধারণ নিয়ম টানেন: যে জ্ঞান ও হিদায়াতের সীমা ছেড়ে বেরিয়ে যায়, নিজের লালসার দিকে মুখ ফেরায় আর খেয়ালখুশির পেছনে চলে, সে কুকুরের মতো হয়ে যায়। আর তার উপমা কত নিকৃষ্ট! কুৎসিত দিকটা এই বিনিময়ে: জ্ঞান আর হিদায়াত ছেড়ে দিয়ে বদলে ওটুকু নেওয়া।"
+          },
+          {
+            "en": "As-Sa'di gives the same verdict through the people it describes: ugly is the likeness of whoever denied Allah's signs and wronged himself with kinds of sin, for their likeness is the likeness of evil. He then raises a question the verses leave open. The man to whom Allah gave His signs may be a specific person who did what Allah mentions, his story told to alert His servants. Or the phrase may name a type, covering everyone Allah gave His signs who then slipped out of them.",
+            "bn": "সা'দী একই রায় দেন, তবে যাদের কথা বলা হচ্ছে তাদের দিক থেকে: যে আল্লাহর আয়াতকে মিথ্যা বলেছে আর নানা রকম গুনাহ করে নিজের উপর জুলুম করেছে, তার উপমা কুৎসিত। কারণ তাদের উপমা হলো মন্দের উপমা। এরপর তিনি এমন এক প্রশ্ন তোলেন, আয়াতগুলো যা খোলা রেখেছে। যাকে আল্লাহ নিদর্শন দিয়েছিলেন, সে হতে পারে নির্দিষ্ট কোনো ব্যক্তি, যার কাছ থেকে আল্লাহর বলা ঘটনাগুলো ঘটেছিল। বান্দাদের সতর্ক করতে আল্লাহ তার কাহিনি শুনিয়েছেন। আবার হতে পারে কথাটা একটা শ্রেণির নাম, যার মধ্যে পড়ে এমন প্রত্যেকে, যাকে আল্লাহ নিদর্শন দিয়েছেন আর সে তা থেকে বেরিয়ে গেছে।"
+          },
+          {
+            "en": "As-Sa'di does not choose between the two, and the verse does not need him to. If it is a single man, the verdict here falls on the people who walked his road; if it is a type, whoever has been given signs is already inside its reach. Either way, the likeness is not kept at a safe distance. It is drawn so that the person who knows may recognise in himself the first steps toward it, while they are still only steps.",
+            "bn": "সা'দী দুটির কোনোটিকে বেছে নেন না, আর আয়াতেরও সে প্রয়োজন নেই। যদি একজন নির্দিষ্ট মানুষ হয়, তবে এখানকার রায় গিয়ে পড়ে তার পথে হাঁটা লোকদের উপর। আর যদি একটা শ্রেণি হয়, তবে যাকেই নিদর্শন দেওয়া হয়েছে, সে আগেই এর আওতায় এসে গেছে। যেভাবেই পড়ি, উপমাটা নিরাপদ দূরত্বে রাখা হয়নি। এটা আঁকা হয়েছে যেন যে জানে, সে নিজের মধ্যে ওই দিকে যাওয়ার প্রথম পা-গুলো চিনে নিতে পারে, যখন সেগুলো এখনো কেবল কয়েকটা পা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Bad Example Is Not Ours",
+          "bn": "মন্দ দৃষ্টান্ত আমাদের জন্য নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir then cites a narration, introducing it with the words for this reason and saying it is established in the Sahih. Al-Bukhari records it from Ibn 'Abbas: The Prophet (ﷺ) said, \"The bad example is not for us. He who takes back his present is like a dog that swallows back its vomit.\" It is in al-Bukhari's Sahih (2622). The phrase mathal as-saw', the bad example, sits close to the verse's own sa'a mathalan.",
+            "bn": "এরপর ইবন কাসীর একটি হাদীস আনেন। শুরুতে বলেন 'এ কারণেই', আর জানান হাদীসটি সহীহ গ্রন্থে প্রতিষ্ঠিত। বুখারী ইবন আব্বাস (রাঃ) থেকে এটি বর্ণনা করেছেন। নবী ﷺ বলেছেন: \"মন্দ দৃষ্টান্ত আমাদের জন্য নয়। যে নিজের উপহার ফিরিয়ে নেয়, সে ওই কুকুরের মতো, যে নিজের বমি আবার গিলে ফেলে।\" (আমাদের অনুবাদ) হাদীসটি সহীহ বুখারীতে আছে (২৬২২)। হাদীসের 'মাসালুস সাও', অর্থাৎ মন্দ দৃষ্টান্ত, কথাটি আয়াতের 'সাআ মাসালান'-এর খুব কাছাকাছি।"
+          },
+          {
+            "en": "The narration is about a gift taken back, and it does not mention this verse; the link between the two is Ibn Kathir's. What the hadith's first sentence states, though, is a principle that sits well beside the verse: the bad likeness is not for us. The Prophet ﷺ did not only forbid a deed there; he refused his community a picture. The verse makes a similar move on a larger scale. It names no penalty here. It shows what a life looks like from outside, and calls the sight ugly.",
+            "bn": "হাদীসটি দেওয়া উপহার ফিরিয়ে নেওয়া নিয়ে, এ আয়াতের কোনো উল্লেখ এতে নেই। দুটিকে পাশাপাশি রেখেছেন ইবন কাসীর। তবু হাদীসের প্রথম বাক্যটি এমন একটি মূলনীতি বলে, যা আয়াতের পাশে বেশ মানিয়ে যায়: মন্দ দৃষ্টান্ত আমাদের জন্য নয়। নবী ﷺ সেখানে কেবল একটা কাজ নিষেধ করেননি, নিজের উম্মতের জন্য একটা ছবিকেই নাকচ করে দিয়েছেন। আয়াতও আরও বড় পরিসরে প্রায় একই কাজ করে। এখানে কোনো শাস্তির কথা বলা হয়নি। বাইরে থেকে একটা জীবন দেখতে কেমন লাগে, তা দেখিয়ে আয়াত বলে দেয়, দৃশ্যটা কুৎসিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Own Shares Cut Short",
+          "bn": "নিজেদের ভাগেই কমতি"
+        },
+        "p": [
+          {
+            "en": "The second clause turns from the picture to the harm: wa-anfusahum kanu yazlimun, and it was themselves they used to wrong. The object, anfusahum, comes before its verb. At-Tabari's paraphrase reads: they used to diminish their own souls' shares and cheat them of their benefits by denying the signs, and no one else's. His closing words, la ghayraha, not anyone else's, make explicit what the order of the words suggests: the wrong stopped with them.",
+            "bn": "দ্বিতীয় অংশ ছবি থেকে চোখ ফেরায় ক্ষতির দিকে: 'ওয়া আনফুসাহুম কানূ ইয়াযলিমূন', আর তারা জুলুম করত নিজেদেরই উপর। এখানে কর্ম 'আনফুসাহুম' ক্রিয়ার আগে বসেছে। তাবারীর ব্যাখ্যা: নিদর্শনকে মিথ্যা বলে তারা নিজেদের প্রাপ্য ভাগই কমিয়ে দিত, নিজেদের উপকার থেকেই নিজেদের বঞ্চিত করত, অন্য কারও নয়। শেষে তাঁর 'লা গাইরাহা', অন্য কারও নয়, কথাটি স্পষ্ট করে দেয় শব্দের ক্রম যে ইঙ্গিত দিচ্ছিল: অন্যায়টা তাদের নিজেদের কাছেই আটকে ছিল।"
+          },
+          {
+            "en": "Ibn Kathir puts it from the other side: Allah did not wrong them; they wronged themselves. He names how. They turned away from following guidance and from obeying their Master, leaning instead on the abode of decay and giving themselves to pleasures and to going along with desire. As-Sa'di names the means as kinds of sin. The Muyassar ties the wrong to the cause the verse has already given: they wronged themselves because they denied these proofs and evidences.",
+            "bn": "ইবন কাসীর কথাটা বলেন উল্টো দিক থেকে: আল্লাহ তাদের উপর জুলুম করেননি, তারাই নিজেদের উপর জুলুম করেছে। কীভাবে, তাও বলেন। তারা হিদায়াতের অনুসরণ আর মাওলার আনুগত্য থেকে মুখ ফিরিয়েছে, ঝুঁকে পড়েছে ক্ষয়ে যাওয়া এই দুনিয়ার দিকে, মজে গেছে ভোগ আর খেয়ালখুশির পেছনে। সা'দী এর উপায় হিসেবে বলেন নানা রকম গুনাহের কথা। আর মুয়াসসার জুলুমটাকে জুড়ে দেয় আয়াতে আগেই বলা কারণের সঙ্গে: এসব প্রমাণ ও দলিলকে মিথ্যা বলার কারণেই তারা নিজেদের উপর জুলুম করেছে।"
+          },
+          {
+            "en": "Kanu, they used to, makes it a habit rather than a lapse. The clause never says the signs were harmed or that Allah, who sent them, lost anything by being denied; every loss lands on the deniers. A near twin of this closing phrase ends 7:160, where the provisions given to the Children of Israel were met with ingratitude: they wronged Us not, but they were wronging themselves. The article there takes it up.",
+            "bn": "'কানূ', অর্থাৎ তারা করত, কথাটা একে একবারের ভুল না রেখে অভ্যাস বানিয়ে দেয়। বাক্যটি কোথাও বলে না যে নিদর্শনের কোনো ক্ষতি হয়েছে, কিংবা অস্বীকার করায় যিনি তা পাঠিয়েছেন তাঁর কিছু কমেছে। সব লোকসান গিয়ে পড়ে অস্বীকারকারীদের উপর। প্রায় একই সমাপ্তি-বাক্য আছে ৭:১৬০ আয়াতের শেষে, যেখানে বনী ইসরাঈলকে দেওয়া রিযিকের জবাব এসেছিল অকৃতজ্ঞতায়: তারা আমার উপর জুলুম করেনি, বরং জুলুম করছিল নিজেদেরই উপর। সেখানকার লেখায় এ নিয়ে আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge That Lifts or Leaves",
+          "bn": "জ্ঞান তোলে, নয়তো ফেলে যায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes the passage with what these verses teach. They encourage acting on knowledge, he says, because that is an elevation from Allah for whoever has it and a protection from Satan. They warn against not acting on it, because that is a descent to the lowest of the low and hands Satan power over a person. And they show that following desire, and a servant's settling into his appetites, becomes a cause of being forsaken.",
+            "bn": "সা'দী এ অংশের আলোচনা শেষ করেন আয়াতগুলোর শিক্ষা দিয়ে। তিনি বলেন, এগুলো জ্ঞান অনুযায়ী আমল করতে উৎসাহ দেয়। কারণ জ্ঞানের অধিকারীর জন্য সেটা আল্লাহর পক্ষ থেকে মর্যাদা, আর শয়তান থেকে সুরক্ষা। আমল না করা থেকে এগুলো সাবধান করে, কারণ সেটা একেবারে নিচের তলায় নেমে যাওয়া, আর মানুষের উপর শয়তানকে ক্ষমতা দিয়ে দেওয়া। আর এগুলো দেখায়, খেয়ালখুশির অনুসরণ এবং বান্দার কামনা-বাসনায় গেড়ে বসা শেষ পর্যন্ত আল্লাহর সাহায্য থেকে বঞ্চিত হওয়ার কারণ হয়ে দাঁড়ায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws its own lessons from the series. No one should boast of his knowledge or be proud of his piety, since things can change without notice; a person should thank Allah for what he knows and keep asking for firmness in faith. He should avoid situations that threaten his faith, above all where wealth and family pull hardest. And he should be wary of gifts and invitations from the misguided; Ma'arif says Bal'am met his end by accepting a gift from the tyrants.",
+            "bn": "মাআরিফুল কুরআন পুরো ধারাবাহিক আলোচনা থেকে নিজের কিছু শিক্ষা বের করে। কেউ যেন নিজের জ্ঞান নিয়ে বড়াই না করে, নিজের তাকওয়া নিয়ে অহংকার না করে, কারণ অবস্থা কোনো আগাম জানান ছাড়াই বদলে যেতে পারে। যা জানে তার জন্য আল্লাহর শোকর করবে, আর ঈমানে অবিচল থাকার দু'আ করতে থাকবে। ঈমানের জন্য বিপজ্জনক পরিস্থিতি এড়িয়ে চলবে, বিশেষ করে যেখানে সম্পদ আর পরিবারের টান সবচেয়ে জোরালো। আর পথভ্রষ্টদের উপহার বা দাওয়াত গ্রহণে সাবধান থাকবে। মাআরিফুল কুরআন বলে, অত্যাচারীদের উপহার গ্রহণ করেই বাল'আমের পতন হয়েছিল।"
+          },
+          {
+            "en": "That Bal'am detail rests on the reports about him, which the article on 7:176 weighs; it is Ma'arif's illustration, not the verse's. Another of its lessons sits close to this verse's second clause: deviation from Allah's commands is itself a punishment, opening the door to influences that lead a person astray without his noticing. So whoever has knowledge should guard it as a treasure, ask Allah's help in keeping it, and keep correcting himself.",
+            "bn": "বাল'আমের এই খুঁটিনাটি তার সম্পর্কে বর্ণিত রিওয়ায়াতের উপর দাঁড়িয়ে, ৭:১৭৬ আয়াতের আলোচনায় যেগুলো যাচাই করা হয়েছে। এটা মাআরিফুল কুরআনের দেওয়া দৃষ্টান্ত, আয়াতের বক্তব্য নয়। মাআরিফুল কুরআনের আরেকটি শিক্ষা এ আয়াতের দ্বিতীয় অংশের খুব কাছাকাছি: আল্লাহর হুকুম থেকে সরে যাওয়াটাই নিজে এক শাস্তি। তা এমন প্রভাবের দরজা খুলে দেয়, যা মানুষকে টেরও পেতে না দিয়ে পথ থেকে সরিয়ে নেয়। তাই যার জ্ঞান আছে, সে যেন তা সম্পদের মতো আগলে রাখে, রক্ষা করতে আল্লাহর সাহায্য চায়, আর নিজেকে শুধরে নিতে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read on Yourself First",
+          "bn": "আগে নিজের উপর পড়ুন"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse passes its verdict on a type: the people who denied Allah's signs, set beside a man whose name the verse withholds. It describes what the text describes and licenses nothing against any living person or community. It gives no one a warrant to call a neighbour, a rival or a group the panting dog. As-Sa'di says the story was told to alert Allah's servants, and the servant reading it is among them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতের রায় একটা শ্রেণির উপর: যারা আল্লাহর নিদর্শনকে মিথ্যা বলেছে, আর তাদের পাশে রাখা হয়েছে এমন এক লোককে, যার নাম আয়াত বলেনি। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। প্রতিবেশী, প্রতিদ্বন্দ্বী বা কোনো দলকে হাঁপাতে থাকা কুকুর বলার কোনো সনদ এখানে কারও জন্য নেই। সা'দীর মতে কাহিনিটা শোনানো হয়েছে আল্লাহর বান্দাদের সতর্ক করতে, আর যে বান্দা এখন পড়ছে, সেও তাদেরই একজন।"
+          },
+          {
+            "en": "So the reader takes it on himself before anyone else. Each clause leaves a question. Is there a sign I know and have stopped acting on, with a desire I have let lead me instead? And when I tell myself a lapse hurts nobody, do I remember that the verse names exactly whom it hurts? Turning knowledge into action quickly, and asking Allah to keep it alive, is how the likeness this verse calls ugly is kept from becoming one's own.",
+            "bn": "তাই পাঠক অন্য কারও আগে আয়াতটা নিজের উপর পড়ে। দুই অংশের প্রত্যেকটি একটা করে প্রশ্ন রেখে যায়। এমন কোনো নিদর্শন কি আছে, যা আমি জানি অথচ সে অনুযায়ী চলা ছেড়ে দিয়েছি, আর তার জায়গায় কোনো খেয়ালখুশিকে আমাকে টেনে নিতে দিয়েছি? আর যখন নিজেকে বোঝাই, এই ছোট্ট ত্রুটিতে কারও ক্ষতি নেই, তখন কি মনে থাকে যে আয়াত ঠিক নাম ধরে বলে দিয়েছে ক্ষতিটা কার? জ্ঞানকে দ্রুত আমলে রূপ দেওয়া আর আল্লাহর কাছে চাওয়া যেন তিনি তা জীবন্ত রাখেন, এভাবেই এ আয়াতের কুৎসিত উপমা নিজের ছবি হয়ে ওঠা থেকে ঠেকানো যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "7:179": {
     "sections": [
       {

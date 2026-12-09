@@ -44079,6 +44079,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Judge what you give yourself to by where it ends: devotion to anything besides Allah comes to ruin, and the work built on it comes to nothing.",
     "lessonBn": "যাতে নিজেকে সঁপে দিচ্ছেন, তার শেষ পরিণাম দেখে বিচার করুন: আল্লাহ ছাড়া অন্য কিছুর প্রতি ভক্তি ধ্বংসে গিয়ে ঠেকে, আর তার উপর গড়া আমল শূন্যে মিলিয়ে যায়।"
+  },
+  "7:177": {
+    "reflectionEn": "The story of the man who slipped out of the signs ends here, not with his fate but with a verdict on the picture itself: how ugly a likeness it is. Then the verse adds whom the harm reached. It was themselves they used to wrong. The denial did not dent the signs or take anything from the One who sent them; every loss landed on the people who denied. That is the part I forget most easily. When I turn from what I know toward what I want, I tell myself I am gaining something. The verse says I am the one being robbed. It names no one living, and I have no business supplying a name. The ugly likeness is one I can only keep from becoming mine.",
+    "reflectionBn": "যে লোক আল্লাহর নিদর্শন পেয়েও তা থেকে খোলস ছাড়ার মতো বেরিয়ে গিয়েছিল, তার কাহিনি এখানে শেষ হয়। শেষটা তার পরিণতি দিয়ে নয়, ছবিটার উপর এক রায় দিয়ে: কত কুৎসিত এই উপমা! তারপর আয়াত জানিয়ে দেয়, ক্ষতিটা গিয়ে পড়েছে কার উপর। তারা জুলুম করত নিজেদেরই উপর। অস্বীকার করে তারা নিদর্শনের গায়ে আঁচড়ও দিতে পারেনি, যিনি পাঠিয়েছেন তাঁর কিছুই কমাতে পারেনি। সব লোকসান জমা হয়েছে অস্বীকারকারীদের খাতায়। এই কথাটাই আমি সবচেয়ে সহজে ভুলে যাই। যা জানি তা ফেলে যখন যা চাই তার দিকে ঝুঁকি, তখন মনে মনে ভাবি কিছু একটা লাভ হচ্ছে। আয়াত বলে, লুট তো হচ্ছি আমিই। আয়াতটি কোনো জীবিত মানুষের নাম নেয় না, সেখানে কারও নাম বসানোর অধিকারও আমার নেই। এই কুৎসিত উপমা যেন আমার নিজের ছবি না হয়ে ওঠে, আমার কাজ শুধু সেটুকু ঠেকানো।",
+    "pointsEn": [
+      "Which thing that I know to be right have I quietly stopped doing, while still counting myself among those who know it?",
+      "Which desire do I most often follow while telling myself it costs no one anything?",
+      "When I fall short, do I picture the harm landing somewhere outside me, or on my own soul?",
+      "If the habits of my last month were drawn as a likeness for others to look at, would I want to be recognised in it?",
+      "Whom have I been quick to fit into this verse, when it asks me to read it on myself first?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসটা ঠিক বলে জানি, অথচ চুপচাপ করা ছেড়ে দিয়েছি, আর তবু নিজেকে জানা লোকদের দলেই গুনে চলেছি?",
+      "কোন খেয়ালখুশির পেছনে আমি সবচেয়ে বেশি ছুটি, আর নিজেকে বোঝাই যে এতে কারও কোনো ক্ষতি নেই?",
+      "কোনো কমতি হলে আমি কি ভাবি ক্ষতিটা আমার বাইরে কোথাও পড়ছে, নাকি মনে রাখি সেটা পড়ছে আমার নিজের উপর?",
+      "গত এক মাসের অভ্যাসগুলো দিয়ে যদি একটা উপমা আঁকা হয় আর লোকে তা দেখে, সেই ছবিতে নিজেকে চেনা যাক, এটা কি আমি চাইব?",
+      "কাকে আমি তাড়াহুড়ো করে এ আয়াতের ভেতরে বসিয়ে দিয়েছি, অথচ আয়াত চায় আমি আগে নিজের উপর এটা পড়ি?"
+    ],
+    "lessonEn": "Every turning away from what you know wrongs your own soul first; keep your knowledge at work, so that the likeness your life draws is not an ugly one.",
+    "lessonBn": "যা জানেন তা থেকে প্রতিটি মুখ ফেরানো সবার আগে আপনার নিজের উপরই জুলুম। জ্ঞানকে আমলে লাগিয়ে রাখুন, যেন আপনার জীবন যে ছবি আঁকে তা কুৎসিত না হয়।"
   }
 };
 
