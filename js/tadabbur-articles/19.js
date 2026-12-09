@@ -3103,6 +3103,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question Before Any Claim",
+          "bn": "দাবির আগে একটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Idh qala li-abihi ya abati lima ta'budu ma la yasma'u wa la yubsiru wa la yughni 'anka shay'a: when he said to his father, O my father, why do you worship what does not hear and does not see and does not avail you at all? The verse before, 19:41, opens the account by telling the Prophet ﷺ to mention Ibrahim (AS) in the Book, a man of truth and a prophet. At-Tabari joins the two: idh qala means, remember him at the time when he said to his father.",
+            "bn": "ইয কালা লি-আবীহি ইয়া আবাতি লিমা তা'বুদু মা লা ইয়াসমা'উ ওয়া লা ইউবসিরু ওয়া লা ইউগনী 'আনকা শাই'আ: যখন তিনি তাঁর পিতাকে বললেন, হে আমার পিতা, আপনি কেন এমন কিছুর ইবাদত করেন, যা শোনে না, দেখে না, আর আপনার কোনো কাজেই আসে না? আগের আয়াত, ১৯:৪১, কাহিনির শুরু। সেখানে নবী ﷺ-কে বলা হয়েছে কিতাবে ইবরাহীম (আঃ)-এর কথা স্মরণ করতে, যিনি ছিলেন সত্যনিষ্ঠ ও নবী। তাবারী দুই আয়াতকে জুড়ে দেন। তাঁর ব্যাখ্যায় ইয কালা মানে: তাঁকে স্মরণ করুন সেই সময়ে, যখন তিনি পিতাকে বলেছিলেন।"
+          },
+          {
+            "en": "So the first scene the Qur'an recalls of this man of truth is not a sermon or a miracle but a question put to his own father. Ibn Kathir, in the abridged English on 19:41 to 19:45, gives the setting of the recital: the Prophet ﷺ is told to recite this to the idol worshippers among his people, who were Ibrahim's descendants and claimed to follow his religion, and to tell them how he forbade his father from worshipping idols. In his Arabic, Ibn Kathir introduces our verse the same way: how he forbade him the worship of idols.",
+            "bn": "অর্থাৎ এই সত্যনিষ্ঠ মানুষটির যে দৃশ্য কুরআন প্রথম মনে করিয়ে দেয়, তা কোনো ভাষণ নয়, কোনো মু'জিযাও নয়। তা নিজের পিতার কাছে রাখা একটি প্রশ্ন। ইবন কাসীর, ১৯:৪১ থেকে ১৯:৪৫ আয়াতের সংক্ষিপ্ত ইংরেজি তাফসীরে, তিলাওয়াতের প্রেক্ষাপট বলে দেন। নবী ﷺ-কে বলা হচ্ছে, তাঁর কওমের যারা মূর্তিপূজা করে, তাদের এ কাহিনি শোনাতে। তারা ইবরাহীমের বংশধর, আর দাবি করে তারা তাঁরই দীনের অনুসারী। তাদের জানাতে হবে, তিনি কীভাবে পিতাকে মূর্তিপূজা থেকে নিষেধ করেছিলেন। আরবী তাফসীরেও ইবন কাসীর আমাদের আয়াতটি এভাবেই শুরু করেন: তিনি কীভাবে পিতাকে মূর্তির ইবাদত থেকে নিষেধ করলেন।"
+          },
+          {
+            "en": "Yet the forbidding arrives as a why, not as a command. Nothing in the sentence tells the father what he is; everything in it asks him to look at what he serves. The call ya abati, which opens this and each of the three sentences after it, is discussed in the article on 19:43 and 19:44, together with what the grammarians said about its final letter. This article stays with the question itself: what it asks, the three things it denies, and the answer it leaves for the listener to reach on his own.",
+            "bn": "তবু নিষেধটা এসেছে প্রশ্নের আকারে, হুকুমের আকারে নয়। বাক্যের কোথাও পিতাকে বলা হয়নি তিনি কী। পুরো বাক্যটা তাঁকে বলে, আপনি যার সেবা করছেন, সেদিকে একবার তাকান। ইয়া আবাতি ডাকটি এই বাক্যের শুরুতে আছে, পরের তিন বাক্যের শুরুতেও আছে। ডাকটি নিয়ে, আর তার শেষ বর্ণ নিয়ে ব্যাকরণবিদদের কথা নিয়ে আলোচনা আছে ১৯:৪৩ ও ১৯:৪৪ আয়াতের প্রবন্ধে। এ প্রবন্ধ থাকবে প্রশ্নটার সঙ্গেই: প্রশ্নটা কী জানতে চায়, কোন তিনটি জিনিস সে অস্বীকার করে, আর কোন উত্তর সে শ্রোতার জন্য রেখে দেয়, যাতে শ্রোতা নিজেই সেখানে পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For What, and to What End",
+          "bn": "কিসের জন্য, কী লাভে"
+        },
+        "p": [
+          {
+            "en": "Lima ta'budu: why do you worship, or more literally, for what do you worship. Al-Qurtubi glosses it as li-ayyi shay'in ta'budu, for what thing do you worship, and adds a short clause to say what the verse means by the thing that does not hear: he means the idols. The Muyassar uses the same words, for what thing, names the father Azar, as 6:74 does, and specifies the object: why do you worship, of the idols, what does not hear or see, and wards nothing off from you, besides Allah?",
+            "bn": "লিমা তা'বুদু: আপনি কেন ইবাদত করেন, শব্দে শব্দে বললে, কিসের জন্য ইবাদত করেন। কুরতুবী এর ব্যাখ্যা দেন লি-আইয়ি শাই'ইন তা'বুদু, অর্থাৎ কোন জিনিসের জন্য আপনি ইবাদত করেন। সঙ্গে ছোট্ট একটি কথা জুড়ে দেন: যা শোনে না, তা বলতে আয়াত মূর্তিগুলোকেই বোঝাচ্ছে। মুয়াসসারও একই শব্দ ব্যবহার করে, কোন জিনিসের জন্য। পিতার নাম বলে আযর, যেমন ৬:৭৪ আয়াতে আছে, আর ইবাদতের বস্তুটাও স্পষ্ট করে: আপনি কেন মূর্তিগুলোর মধ্যে এমন কিছুর ইবাদত করেন, যা শোনে না, দেখে না, আর আল্লাহকে বাদ দিয়ে আপনার উপর থেকে কিছুই সরাতে পারে না?"
+          },
+          {
+            "en": "At-Tabari words it from the other side: ma tasna'u bi-'ibadati l-wathani lladhi la yasma', what do you do with the worship of an idol that does not hear? What do you make of it, what do you get from it? The two glosses agree on the sense and lean differently. One asks for a reason, the other for a return. Neither is a request for information. Each is a question only the father can answer, and each, honestly answered, comes back empty: no reason can be found, and nothing has been gained.",
+            "bn": "তাবারী কথাটা বলেন অন্য দিক থেকে: মা তাসনা'উ বি-'ইবাদাতিল ওয়াসানিল্লাযী লা ইয়াসমা', যে মূর্তি শোনে না, তার ইবাদত দিয়ে আপনি কী করবেন? তা থেকে কী পান, কী আদায় হয়? দুই ব্যাখ্যার অর্থ এক, ঝোঁক আলাদা। একটি কারণ জানতে চায়, অন্যটি প্রাপ্তির হিসাব। কোনোটাই তথ্য চাওয়ার প্রশ্ন নয়। দুটোর উত্তরই দিতে হবে পিতাকে নিজে। আর সৎভাবে উত্তর দিলে দুটোই ফিরে আসে খালি হাতে। কোনো কারণ খুঁজে পাওয়া যায় না, কোনো লাভও হাতে আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Denials in a Row",
+          "bn": "পরপর তিনটি না"
+        },
+        "p": [
+          {
+            "en": "Ma la yasma'u wa la yubsiru wa la yughni 'anka shay'a: what does not hear, and does not see, and does not avail you anything. Each denial has its own la. The verse never names the idol or says what it is made of; it identifies it only by what it lacks. Al-Baghawi supplies the missing objects: it does not hear a voice, and it does not see anything. He also says who was asking whom: Ibrahim (AS) to his father Azar, and the father was worshipping idols.",
+            "bn": "মা লা ইয়াসমা'উ ওয়া লা ইউবসিরু ওয়া লা ইউগনী 'আনকা শাই'আ: যা শোনে না, দেখে না, আর আপনার কোনো কাজে আসে না। প্রতিটি অস্বীকারের আগে আলাদা করে লা বসেছে। আয়াত মূর্তির নাম বলে না, কী দিয়ে তৈরি তাও বলে না। তাকে চেনায় শুধু তার অভাব দিয়ে। কী শোনে না আর কী দেখে না, বাগাভী তা পূরণ করে দেন: কোনো আওয়াজ শোনে না, কিছুই দেখে না। কে কাকে প্রশ্ন করছেন, তাও তিনি বলেন: ইবরাহীম (আঃ) তাঁর পিতা আযরকে, আর পিতা তখন মূর্তির ইবাদত করতেন।"
+          },
+          {
+            "en": "Read in order, the three denials follow the path of anyone who worships. He calls, and wants to be heard. He is in need, and wants to be seen. He is in danger, and wants it lifted. The idol fails at the first step, so the second and third never come. The first two denials are about what the thing is, a pair of senses it does not have. The third is about what it does for the worshipper, and that is where the verse turns from the idol to the father: 'anka, from you.",
+            "bn": "ক্রম ধরে পড়লে তিনটি না যেকোনো ইবাদতকারীর পথ অনুসরণ করে। মানুষ ডাকে, চায় কেউ শুনুক। অভাবে পড়ে, চায় কেউ দেখুক। বিপদে পড়ে, চায় কেউ তা সরিয়ে দিক। মূর্তি প্রথম ধাপেই ব্যর্থ, তাই দ্বিতীয় আর তৃতীয় ধাপ আর আসেই না। প্রথম দুটি না জিনিসটার নিজের সম্পর্কে: দুটি ইন্দ্রিয়, যা তার নেই। তৃতীয়টি ইবাদতকারীর জন্য সে কী করে, সে সম্পর্কে। এখানেই আয়াত মূর্তি থেকে মুখ ফেরায় পিতার দিকে: 'আনকা, আপনার থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Shield Nor Enough",
+          "bn": "না ঢাল, না যথেষ্ট"
+        },
+        "p": [
+          {
+            "en": "Wa la yughni 'anka shay'a. At-Tabari glosses it: it does not ward off from you the harm of anything. Then he says what the idol really is: only a fashioned image, which neither harms nor benefits. Ibn Kathir, in his Arabic, gives the same pair in a single line: it does not benefit you, and it does not ward harm off from you. The abridged English renders his words as: these idols will not benefit you, nor can they protect you from any harm.",
+            "bn": "ওয়া লা ইউগনী 'আনকা শাই'আ। তাবারীর ব্যাখ্যা: কোনো কিছুর ক্ষতিই সে আপনার উপর থেকে সরাতে পারে না। তারপর তিনি বলে দেন মূর্তিটা আসলে কী: গড়ে তোলা একটা ছবি মাত্র, যা না ক্ষতি করতে পারে, না উপকার। ইবন কাসীর আরবী তাফসীরে এক লাইনেই একই জোড়া কথা বলেন: সে আপনার কোনো উপকার করে না, আপনার উপর থেকে কোনো ক্ষতিও ঠেকায় না। সংক্ষিপ্ত ইংরেজি সংস্করণে তাঁর কথা এভাবে এসেছে: এই মূর্তিগুলো আপনার কোনো উপকারে আসবে না, কোনো ক্ষতি থেকে আপনাকে রক্ষাও করতে পারবে না।"
+          },
+          {
+            "en": "Al-Baghawi gives another face of the same word: la yughni 'anka, that is, la yakfika, it does not suffice you. The Muyassar's version, quoted above, keeps to protection: it wards nothing off from you. The glosses do not disagree. Between them they show two things a worshipper asks of what he worships, that it keep harm away and that it be enough for him, and the idol is denied both. The final shay'a, anything, closes the sentence on an open, indefinite word: not even the smallest thing.",
+            "bn": "বাগাভী একই শব্দের আরেকটি দিক দেখান: লা ইউগনী 'আনকা, মানে লা ইয়াকফীকা, সে আপনার জন্য যথেষ্ট নয়। মুয়াসসারের যে ভাষ্য আগে উদ্ধৃত হয়েছে, তা থাকে রক্ষার দিকেই: আপনার উপর থেকে কিছুই সরাতে পারে না। ব্যাখ্যাগুলোর মধ্যে কোনো মতভেদ নেই। একসঙ্গে পড়লে বোঝা যায়, মানুষ যার ইবাদত করে তার কাছে দুটি জিনিস চায়: সে ক্ষতি ঠেকাবে, আর সে যথেষ্ট হবে। মূর্তির কাছে দুটোই নেই। বাক্যের শেষ শব্দ শাই'আ, কোনো কিছু। খোলা, অনির্দিষ্ট এই শব্দ দিয়ে বাক্যটা শেষ হয়: সবচেয়ে ছোট জিনিসটাও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Answer Inside the Question",
+          "bn": "প্রশ্নে লুকানো জবাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not stop at the denials. Having called the idol a fashioned image, he restates the question, so what do you make of worshipping a thing of this description?, and then turns it inside out. Worship Him who, when you call Him, hears your call; who, when you are hemmed in, sees you and comes to your help; and who, when harm comes down on you, wards it off from you. The son's question had carried this answer all along without saying it.",
+            "bn": "তাবারী অস্বীকারগুলোতেই থেমে যান না। মূর্তিকে গড়া ছবি বলার পর তিনি প্রশ্নটা আবার তোলেন: যার এই অবস্থা, তার ইবাদত দিয়ে আপনি কী করবেন? তারপর প্রশ্নটা উল্টে দেন। ইবাদত করুন তাঁর, যাঁকে ডাকলে তিনি আপনার ডাক শোনেন। চারদিক থেকে বিপদ ঘিরে ধরলে যিনি আপনাকে দেখেন আর সাহায্য করেন। আর ক্ষতি নেমে এলে যিনি তা আপনার উপর থেকে সরিয়ে দেন। ছেলের প্রশ্ন মুখে না বলেও এই উত্তরটা শুরু থেকেই বয়ে বেড়াচ্ছিল।"
+          },
+          {
+            "en": "Set beside the verse, at-Tabari's three clauses answer its three denials one by one. Does not hear becomes hears your call. Does not see becomes sees you when you are hemmed in, and helps. Does not avail you becomes wards off the harm that lands on you. The verse speaks only in negatives; his paraphrase writes out the positive each one implies. The father is never told in so many words whom to worship instead. He is shown three empty places, and each has only one possible occupant.",
+            "bn": "আয়াতের পাশে রাখলে দেখা যায়, তাবারীর তিনটি বাক্য আয়াতের তিনটি না-এর জবাব দেয়, একটার পর একটা। শোনে না, হয়ে যায় আপনার ডাক শোনেন। দেখে না, হয়ে যায় বিপদে ঘেরা অবস্থায় আপনাকে দেখেন, সাহায্য করেন। কাজে আসে না, হয়ে যায় নেমে আসা ক্ষতি সরিয়ে দেন। আয়াত কথা বলে শুধু না দিয়ে। তাবারীর ব্যাখ্যা প্রতিটি না-এর ভেতরের হ্যাঁ খুলে লেখে। পিতাকে সরাসরি বলা হয় না, তাহলে কার ইবাদত করবেন। তাঁকে দেখানো হয় তিনটি খালি জায়গা, আর প্রতিটি পূরণ করার মতো আছেন কেবল একজন।"
+          },
+          {
+            "en": "Ibrahim (AS) fills those places himself elsewhere in the Qur'an. In 14:39 he praises Allah for the sons given him in old age and says: indeed my Lord is the Hearer of supplication, sami'u d-du'a, the very hearing the idol lacks. And when Allah sends Musa and Harun to Pharaoh, He tells them in 20:46: fear not, I am with you both; I hear and I see, asma'u wa ara. The two senses the son denies to the idol are the two Allah affirms of Himself to frightened servants.",
+            "bn": "ইবরাহীম (আঃ) নিজেই কুরআনের অন্য জায়গায় সেই খালি জায়গাগুলো পূরণ করেছেন। ১৪:৩৯ আয়াতে বৃদ্ধ বয়সে পাওয়া সন্তানদের জন্য তিনি আল্লাহর প্রশংসা করেন আর বলেন: নিশ্চয়ই আমার রব দোয়া শোনেন, সামী'উদ দু'আ। মূর্তির যে শোনা নেই, ঠিক সেটাই। আবার মূসা ও হারুন (আঃ)-কে ফিরআউনের কাছে পাঠানোর সময় আল্লাহ ২০:৪৬ আয়াতে বলেন: ভয় পেয়ো না, আমি তোমাদের সঙ্গে আছি, আমি শুনি ও দেখি, আসমা'উ ওয়া আরা। ছেলে মূর্তির যে দুটি ইন্দ্রিয় অস্বীকার করেন, আল্লাহ ভীত বান্দাদের সামনে ঠিক সেই দুটিই নিজের বলে ঘোষণা করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lacking in Itself and Its Acts",
+          "bn": "সত্তায় অপূর্ণ, কাজেও অপূর্ণ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di builds the same argument as a proof. Why do you worship idols, he paraphrases, deficient in themselves and in their acts? They do not hear, they do not see, and they own for the one who worships them neither benefit nor harm. Indeed, he adds, they own nothing of benefit even for themselves, and are able to ward nothing off. The idol cannot help its worshipper because it cannot help itself, and the son's question only asks the father to notice this.",
+            "bn": "সা'দী একই কথাকে দাঁড় করান দলিল হিসেবে। তাঁর ব্যাখ্যায় প্রশ্নটা এমন: আপনি কেন এমন মূর্তির ইবাদত করেন, যা নিজের সত্তায় অপূর্ণ, কাজেও অপূর্ণ? সেগুলো শোনে না, দেখে না, যে তাদের ইবাদত করে তার কোনো উপকার বা ক্ষতির মালিক নয়। বরং, তিনি যোগ করেন, নিজেদের জন্যও তারা কোনো উপকারের মালিক নয়, কোনো কিছু ঠেকানোর ক্ষমতাও তাদের নেই। যে নিজেকে সাহায্য করতে পারে না, সে ইবাদতকারীকে কী সাহায্য করবে? ছেলের প্রশ্ন পিতাকে শুধু এটুকু খেয়াল করতে বলে।"
+          },
+          {
+            "en": "Then as-Sa'di names what kind of argument it is: a clear proof that worshipping what is deficient in itself and its acts is ugly by reason and by law, 'aqlan wa shar'an. The first step needs no revelation. Anyone can check whether a carved figure hears. Ma'arif al-Qur'an, on 19:42 to 19:46, reads the opening sentence the same way: guided by prophetic wisdom, he only drew his father's attention to the helplessness of his idols, so that he might himself realise the fallacy of his beliefs.",
+            "bn": "তারপর সা'দী বলে দেন এটা কোন ধরনের যুক্তি: এক স্পষ্ট দলিল যে, সত্তায় ও কাজে অপূর্ণ কিছুর ইবাদত বিবেকের দিক থেকেও মন্দ, শরীয়তের দিক থেকেও মন্দ, 'আকলান ওয়া শার'আন। প্রথম ধাপের জন্য ওহীর দরকার পড়ে না। খোদাই করা একটা মূর্তি শোনে কি না, যে কেউ যাচাই করতে পারে। মাআরিফুল কুরআন ১৯:৪২ থেকে ১৯:৪৬ আয়াতের আলোচনায় প্রথম বাক্যটা এভাবেই পড়ে। নবুয়তের প্রজ্ঞায় তিনি শুধু পিতার দৃষ্টি মূর্তিগুলোর অসহায়ত্বের দিকে টেনেছিলেন, যাতে পিতা নিজেই নিজের বিশ্বাসের ভুল ধরতে পারেন।"
+          },
+          {
+            "en": "The proof has a second half, and as-Sa'di draws it out by what the verse hints and points to. If worship is not owed to the deficient, it is owed to Him who has perfection, from whom alone the servants receive any blessing, and who alone wards off any calamity from them, and He is Allah the Exalted. The verse argues from absence to presence. By describing carefully what the idol is not, it outlines Him whom it never names.",
+            "bn": "দলিলের দ্বিতীয় অর্ধেকও আছে, আর সা'দী তা বের করেন আয়াতের ইঙ্গিত ও ইশারা থেকে। অপূর্ণ কিছু যদি ইবাদতের যোগ্য না হয়, তবে ইবাদতের যোগ্য তিনিই, যাঁর আছে পূর্ণতা। বান্দারা যা কিছু নিয়ামত পায়, পায় কেবল তাঁর কাছ থেকে। কোনো বিপদ তাদের উপর থেকে সরান কেবল তিনিই। তিনি আল্লাহ তা'আলা। আয়াতের যুক্তি চলে না-থাকা থেকে থাকার দিকে। মূর্তি কী নয়, তা যত্ন করে বলে দিয়ে আয়াত তাঁর ছবি এঁকে দেয়, যাঁর নাম সে একবারও নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Test, Many Settings",
+          "bn": "একই পরীক্ষা, ভিন্ন ভিন্ন জায়গায়"
+        },
+        "p": [
+          {
+            "en": "The same test returns whenever Ibrahim (AS) faces idols in the Qur'an, so this verse is no one-off retort. To his people, in 26:72 and 26:73: do they hear you when you call, or do they benefit you, or harm? In 21:66: do you then worship, instead of Allah, what does not benefit you at all, or harm you? In 37:95: do you worship what you yourselves carve? That last echoes at-Tabari's word for the idol, a fashioned image, and 6:74 puts a plain question to the father: do you take idols as gods?",
+            "bn": "কুরআনে যেখানেই ইবরাহীম (আঃ) মূর্তির মুখোমুখি, সেখানেই এই পরীক্ষা ফিরে আসে। তাই এ আয়াত হঠাৎ বলে ফেলা কোনো জবাব নয়। কওমকে তিনি বলেন, ২৬:৭২ ও ২৬:৭৩ আয়াতে: তোমরা যখন ডাকো, তারা কি তোমাদের কথা শোনে? নাকি তোমাদের উপকার বা ক্ষতি করে? ২১:৬৬ আয়াতে: তবে কি তোমরা আল্লাহকে ছেড়ে এমন কিছুর ইবাদত করো, যা তোমাদের কোনো উপকারও করে না, ক্ষতিও না? ৩৭:৯৫ আয়াতে: তোমরা কি তারই ইবাদত করো, যা নিজেরা খোদাই করো? এখানে তাবারীর সেই কথার প্রতিধ্বনি, গড়া ছবি। আর ৬:৭৪ আয়াতে পিতার কাছে সোজা প্রশ্ন: আপনি কি মূর্তিগুলোকে উপাস্য বানিয়ে নিচ্ছেন?"
+          },
+          {
+            "en": "In 26:78 to 26:80 Ibrahim (AS) gives the other half in his own voice, much as at-Tabari wrote it out: the One who created me and guides me, who feeds me and gives me drink, and who heals me when I am ill. And 7:195 asks the same of idols in general, running through the faculties one by one: do they have eyes to see with, or ears to hear with? Across the passages the test keeps its two halves: what the idol cannot do, and what the Lord does.",
+            "bn": "২৬:৭৮ থেকে ২৬:৮০ আয়াতে ইবরাহীম (আঃ) নিজের মুখে বাকি অর্ধেকটা বলেন, অনেকটা তাবারী যেভাবে খুলে লিখেছেন। তিনিই আমাকে সৃষ্টি করেছেন, তিনিই পথ দেখান। তিনিই আমাকে খাওয়ান, পান করান। আর অসুস্থ হলে তিনিই আমাকে সুস্থ করেন। ৭:১৯৫ আয়াত সাধারণভাবে সব মূর্তির ব্যাপারে একই প্রশ্ন তোলে, একটার পর একটা ক্ষমতার কথা ধরে: তাদের কি দেখার চোখ আছে, নাকি শোনার কান? সব জায়গায় পরীক্ষার দুই অংশ থেকে যায়। মূর্তি কী পারে না, আর রব কী করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Exposing the Idol, Sparing the Man",
+          "bn": "দোষ মূর্তির, মানুষটা রেহাই পায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di says Ibrahim (AS) put the question muhajjinan lahu 'ibadata l-awthan, showing his father how ugly the worship of idols is. The ugliness falls on the worship, not on the worshipper. Every predicate in the verse lands on the idol: it does not hear, does not see, does not avail. Of the father the verse says only that he worships, and asks him why. This article keeps the same line, describing the idols as the verse does; Ma'arif's remark on the tone of the whole address is taken up under 19:43 and 19:44.",
+            "bn": "সা'দী বলেন, ইবরাহীম (আঃ) প্রশ্নটা করেছিলেন মুহাজ্জিনান লাহু 'ইবাদাতাল আওসান, অর্থাৎ পিতাকে মূর্তিপূজার কদর্যতা দেখিয়ে দিতে। কদর্যতা গিয়ে পড়ে ইবাদতের উপর, ইবাদতকারীর উপর নয়। আয়াতের প্রতিটি বিধেয় মূর্তিকে ঘিরে: শোনে না, দেখে না, কাজে আসে না। পিতার সম্পর্কে আয়াত শুধু এটুকু বলে যে তিনি ইবাদত করেন, আর জানতে চায় কেন। এ প্রবন্ধও সেই রেখায় থাকে, মূর্তির বর্ণনা দেয় যেভাবে আয়াত দেয়। পুরো সম্বোধনের সুর নিয়ে মাআরিফের মন্তব্যের আলোচনা আছে ১৯:৪৩ ও ১৯:৪৪ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "What came of the question is told in the verses after it: the knowledge claimed in 19:43, the warnings of 19:44 and 19:45, the father's threat in 19:46, and the son's answer of peace in 19:47. Each has its own place, and this article only points to them. No commentator fetched on 19:42 attaches a hadith or an occasion of revelation to the verse, and none is cited here. The verse is carried by its own argument, and by the setting 19:41 gives it.",
+            "bn": "প্রশ্নের পর কী হলো, তা আছে পরের আয়াতগুলোতে। ১৯:৪৩ আয়াতে জ্ঞানের দাবি, ১৯:৪৪ ও ১৯:৪৫ আয়াতে সতর্কবাণী, ১৯:৪৬ আয়াতে পিতার হুমকি, আর ১৯:৪৭ আয়াতে ছেলের সালামের জবাব। প্রতিটির নিজস্ব জায়গা আছে, এ প্রবন্ধ শুধু সেদিকে ইশারা করে। ১৯:৪২ আয়াতের জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস বা শানে নুযূল জোড়ে না, তাই এখানে কোনোটি উদ্ধৃত হয়নি। আয়াত দাঁড়িয়ে আছে নিজের যুক্তির উপর, আর ১৯:৪১ আয়াত তাকে যে প্রেক্ষাপট দিয়েছে তার উপর।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes one father who worshipped idols, in one story, and a question put to him by a son who was a prophet. It describes what it describes and licenses nothing against any living person or community: no mockery of anyone's worship, and no contempt for any parent. The question it leaves the reader runs inward instead. What do I lean on that cannot hear me, cannot see me, and will not avail me at all, and whom do I call when it counts?",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটি কাহিনির ভেতরে মূর্তিপূজারী একজন পিতার কথা বলে, আর তাঁর সন্তান, যিনি নবী, তাঁর রাখা একটি প্রশ্নের কথা। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি সে দেয় না। কারও উপাসনা নিয়ে ঠাট্টার অনুমতি নেই, কোনো মা-বাবাকে তুচ্ছ করার অনুমতিও নেই। পাঠকের জন্য প্রশ্নটা বরং ভেতরের দিকে ঘোরে। আমি কিসের উপর ভর দিয়ে আছি, যা আমার কথা শোনে না, আমাকে দেখে না, কোনো কাজেই আসবে না? আর আসল সময়ে আমি ডাকি কাকে?"
+          }
+        ]
+      }
+    ]
+  },
   "19:43-44": {
     "sections": [
       {

@@ -47873,6 +47873,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep your words about Allah clear of anything unworthy of Him, and never judge what He can do by what is hard for you: His command is a single word.",
     "lessonBn": "আল্লাহ সম্পর্কে আপনার কথা তাঁর অযোগ্য সব কিছু থেকে মুক্ত রাখুন, আর আপনার কাছে যা কঠিন তা দিয়ে কখনো মাপবেন না তিনি কী পারেন: তাঁর হুকুম একটিমাত্র শব্দ।"
+  },
+  "19:42": {
+    "reflectionEn": "A son stands before his father with a question instead of a verdict: why do you worship what does not hear, does not see, and cannot help you in the least? He does not attack the man. He points at the thing, and asks his father to test it against what he can already check for himself. The idol cannot hear the one who calls on it, cannot see him when trouble closes in, cannot lift a single harm from him. Inside the question sits its answer: the One worth worshipping hears, sees and suffices. The question can be turned on me as well. What do I lean on that cannot hear me, cannot see me, and will not avail me when it counts?",
+    "reflectionBn": "একজন ছেলে বাবার সামনে দাঁড়িয়ে আছেন। তাঁর মুখে রায় নয়, প্রশ্ন: আপনি কেন এমন কিছুর ইবাদত করেন, যা শোনে না, দেখে না, আর আপনার কোনো কাজেই আসে না? মানুষটাকে তিনি আক্রমণ করেন না। আঙুল তোলেন জিনিসটার দিকে, আর বাবাকে বলেন নিজের চোখ-কান দিয়েই যাচাই করে দেখতে। মূর্তি তাকে ডাকা মানুষের ডাক শোনে না, বিপদ ঘিরে ধরলে তাকে দেখে না, তার উপর থেকে একটা ক্ষতিও সরাতে পারে না। উত্তরটা প্রশ্নের ভেতরেই আছে: ইবাদত তাঁরই প্রাপ্য, যিনি শোনেন, দেখেন, আর যিনি একাই যথেষ্ট। প্রশ্নটা আমার দিকেও ঘোরানো যায়। আমি কিসের উপর ভর দিয়ে আছি, যা আমার কথা শোনে না, আমাকে দেখে না, আর আসল সময়ে কোনো কাজে আসবে না?",
+    "pointsEn": [
+      "What do I turn to first when I am afraid, and can it hear me, see me, or lift anything from me?",
+      "When I correct someone close to me, do I attack the person, or ask a question that lets them see the problem for themselves?",
+      "When I make du'a, do I call on Allah as the One who truly hears my call and sees exactly where I stand?",
+      "Which habit, person or possession have I been treating as though it could shield me from harm?",
+      "When a hard truth has to be told inside my own family, do I begin with the bond between us?"
+    ],
+    "pointsBn": [
+      "ভয় পেলে আমি সবার আগে কার দিকে ছুটি? সে কি আমার কথা শোনে, আমাকে দেখে, কিংবা আমার উপর থেকে কিছু সরাতে পারে?",
+      "কাছের কাউকে শোধরাতে গিয়ে আমি কি মানুষটাকেই আক্রমণ করি, নাকি এমন প্রশ্ন করি যাতে সমস্যাটা সে নিজেই দেখতে পায়?",
+      "দোয়া করার সময় আমি কি আল্লাহকে ডাকি এই বিশ্বাস নিয়ে যে তিনি সত্যিই আমার ডাক শোনেন আর আমি কোথায় দাঁড়িয়ে আছি তা দেখেন?",
+      "কোন অভ্যাস, কোন মানুষ বা কোন সম্পদকে আমি এমনভাবে ধরে আছি, যেন সে আমাকে ক্ষতি থেকে বাঁচাতে পারবে?",
+      "নিজের পরিবারে কোনো কঠিন সত্য বলতে হলে আমি কি আগে আমাদের সম্পর্কের কথা দিয়ে শুরু করি?"
+    ],
+    "lessonEn": "Ask of anything you rely on whether it hears, sees, and can avail you; only Allah does all three, so give your worship and your trust to Him alone.",
+    "lessonBn": "যার উপর ভরসা করেন, তাকে জিজ্ঞেস করুন: সে কি শোনে, দেখে, কোনো কাজে আসে? তিনটিই পারেন কেবল আল্লাহ। তাই ইবাদত আর ভরসা শুধু তাঁকেই দিন।"
   }
 };
 
