@@ -15823,6 +15823,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:197": {
+    "sections": [
+      {
+        "h": {
+          "en": "Once the Protector Is Named",
+          "bn": "অভিভাবকের নাম বলার পর"
+        },
+        "p": [
+          {
+            "en": "The closing pages of al-A'raf take up the gods of Makkah one verse at a time, and 7:195 ends with a dare: call your partners, then plot against me and give me no respite. The next verse answers the dare and is the hinge for this one. 7:196: indeed, my protector is Allah, who sent down the Book, and He is an ally to the righteous. Only then comes 7:197: and those you call upon besides Him are unable to help you, nor can they help themselves.",
+            "bn": "সূরা আ'রাফের শেষ পাতাগুলো এক এক আয়াতে মক্কার উপাস্যদের কথা তোলে। ৭:১৯৫ শেষ হয় একটি চ্যালেঞ্জে: তোমাদের শরীকদের ডাকো, তারপর আমার বিরুদ্ধে ষড়যন্ত্র করো, আমাকে একটুও অবকাশ দিও না। পরের আয়াত সেই চ্যালেঞ্জের জবাব, আর এ আয়াত দাঁড়িয়ে আছে সেই জবাবের উপরেই। ৭:১৯৬: নিশ্চয়ই আমার অভিভাবক আল্লাহ, যিনি কিতাব নাজিল করেছেন, আর তিনিই সৎকর্মশীলদের অভিভাবকত্ব করেন। এরপরই আসে ৭:১৯৭: তাঁকে ছাড়া যাদের তোমরা ডাকো, তারা তোমাদের সাহায্য করতে পারে না, নিজেদেরও সাহায্য করতে পারে না।"
+          },
+          {
+            "en": "at-Tabari reads the verse as still inside the Prophet's ﷺ own speech. This too, he writes, is a command from Allah to His Prophet to say to the polytheists, and he spells out what is to be said: say to them, Allah is my helper and my backer, nasiri wa zahiri, while those you call upon besides Allah cannot help you. The verse is the second half of a sentence the Prophet ﷺ was told to speak, face to face, to the people he had just dared.",
+            "bn": "তাবারীর পাঠে আয়াতটি তখনও নবী ﷺ-এর নিজের কথার ভেতরেই। তিনি লেখেন, এটাও আল্লাহর পক্ষ থেকে তাঁর নবীর প্রতি নির্দেশ, মুশরিকদের এ কথা বলে দেওয়ার জন্য। কী বলতে হবে, তাও তিনি খুলে বলেন: তাদের বলো, আল্লাহ আমার সাহায্যকারী, আমার পৃষ্ঠপোষক, নাসীরী ওয়া যাহীরী। আর আল্লাহ ছাড়া যাদের তোমরা ডাকো, তারা তোমাদের সাহায্য করতে পারে না। আয়াতটি এমন এক বাক্যের দ্বিতীয় অংশ, যা নবী ﷺ-কে মুখোমুখি বলতে বলা হয়েছিল সেই লোকদের, যাদের তিনি একটু আগেই চ্যালেঞ্জ দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten Words, Three Unchanged",
+          "bn": "দশ শব্দ, শেষ তিনটি অবিকল"
+        },
+        "p": [
+          {
+            "en": "Set the verse beside 7:192 and the overlap is plain. That verse runs to seven Arabic words: wa la yastati'una lahum nasran wa la anfusahum yansurun, they are not able to give them help, nor do they help themselves. This one runs to ten. Its last three, wa la anfusahum yansurun, are the same three words in the same order. What changes is everything before them. The verse now names its subject, alladhina tad'una min dunihi, those you call upon besides Him, and lahum nasran, help for them, becomes nasrakum, your help.",
+            "bn": "আয়াতটিকে ৭:১৯২-এর পাশে রাখলে মিলটা চোখে পড়ে। সে আয়াতে আরবি শব্দ সাতটি: ওয়ালা ইয়াসতাত্বী'ঊনা লাহুম নাসরান ওয়ালা আনফুসাহুম ইয়ানসুরূন, তারা তাদের সাহায্য করতে পারে না, নিজেদেরও সাহায্য করে না। এ আয়াতে শব্দ দশটি। শেষের তিনটি, ওয়ালা আনফুসাহুম ইয়ানসুরূন, হুবহু একই শব্দ, একই ক্রমে। বদলেছে তার আগের সবটুকু। আয়াত এবার তার কর্তাকে নাম ধরে আনে: আল্লাযীনা তাদ'ঊনা মিন দূনিহী, তাঁকে ছাড়া যাদের তোমরা ডাকো। আর লাহুম নাসরান, অর্থাৎ তাদের জন্য সাহায্য, হয়ে যায় নাসরাকুম, তোমাদের সাহায্য।"
+          },
+          {
+            "en": "7:192 needed no named subject, because it carried on the question of 7:191 about what creates nothing. Here the subject has to be supplied again, since 7:196 has come between. The phrase echoes 7:194, inna alladhina tad'una min duni Allah, those you call upon besides Allah, with a small shift: where that verse said the name Allah, this verse says min dunihi, besides Him. The pronoun reaches back to the Allah just named as protector in 7:196.",
+            "bn": "৭:১৯২-এ কর্তার নাম দরকার হয়নি, কারণ সে আয়াত ৭:১৯১-এর প্রশ্নটাই টেনে নিয়ে যাচ্ছিল: যা কিছুই সৃষ্টি করে না, তার কথা। এখানে কর্তাকে আবার আনতে হয়েছে, কারণ মাঝখানে ৭:১৯৬ এসে গেছে। বাক্যাংশটি মনে করিয়ে দেয় ৭:১৯৪-কে: ইন্নাল্লাযীনা তাদ'ঊনা মিন দূনিল্লাহ, আল্লাহ ছাড়া যাদের তোমরা ডাকো। পার্থক্য সামান্য। সেখানে ছিল আল্লাহর নাম, এখানে আছে সর্বনাম: মিন দূনিহী, তাঁকে ছাড়া। এই সর্বনাম ফিরে যায় ৭:১৯৬-এ সদ্য অভিভাবক বলে ঘোষিত আল্লাহর দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ghayba, Then Khitab",
+          "bn": "অনুপস্থিত থেকে সম্বোধনে"
+        },
+        "p": [
+          {
+            "en": "Why say it twice? The commentators fetched for this verse answer briefly, and not in the same way. Ibn Kathir calls the verse mu'akkid li-ma taqaddam, a confirmation of what came before, except that it comes in the form of address, sighat al-khitab, while the earlier verse came in the form of absence, sighat al-ghayba. That, he adds, is why it says: they cannot help you, nor can they help themselves.",
+            "bn": "একই কথা দুবার কেন? এ আয়াতের জন্য যে তাফসীরগুলো সংগ্রহ করা হয়েছে, সেগুলো সংক্ষেপে উত্তর দেয়, তবে একভাবে নয়। ইবন কাসীর আয়াতটিকে বলেন মুআক্কিদুন লিমা তাকাদ্দাম, আগে যা এসেছে তার দৃঢ়ীকরণ। পার্থক্য শুধু এই যে এটি এসেছে সম্বোধনের রূপে, সীগাতুল খিতাব, আর আগেরটি এসেছিল অনুপস্থিতের রূপে, সীগাতুল গাইবা। তিনি যোগ করেন, এ কারণেই বলা হয়েছে: তারা তোমাদের সাহায্য করতে পারে না, নিজেদেরও না।"
+          },
+          {
+            "en": "al-Qurtubi gives his reason in a single clause: karrarahu li-yubayyina anna ma ya'buduna la yanfa'u wa la yadurr, He repeated it to make clear that what they worship neither benefits nor harms. He takes 7:197 and 7:198 under a single heading, and this sentence is all he says on the first of them. The repetition, on his reading, is emphasis, and what is being emphasised is the plainest test of any object of worship: can it bring good, and can it keep harm away?",
+            "bn": "কুরতুবী কারণটা দেন এক বাক্যে: কাররারাহূ লিইউবাইয়িনা আন্না মা ইয়া'বুদূনা লা ইয়ানফা'উ ওয়ালা ইয়াদুর্র। তিনি এটি পুনরায় বলেছেন এ কথা স্পষ্ট করতে যে, তারা যার ইবাদত করে তা না উপকার করে, না ক্ষতি। তিনি ৭:১৯৭ ও ৭:১৯৮ এক শিরোনামে আনেন, আর প্রথমটির ব্যাপারে এই বাক্যটুকুই তাঁর পুরো কথা। তাঁর পাঠে পুনরাবৃত্তি মানে জোর দেওয়া। আর জোর পড়ছে উপাস্য যাচাইয়ের সবচেয়ে সাদামাটা প্রশ্নে: সে কি ভালো এনে দিতে পারে, ক্ষতি ঠেকাতে পারে?"
+          },
+          {
+            "en": "as-Sa'di opens with wa hadha aydan, and this too, and treats the verse as one more statement that these idols deserve no share of worship at all. The reason he gives is the verse's own: they have neither the ability nor the power to help themselves or those who worship them. Then he adds something the verse does not put into words, that they have no faculty of reason and no capacity to respond. al-Baghawi, for his part, quotes the verse and adds no comment of his own, and al-Muyassar restates it in plain words.",
+            "bn": "সা'দী শুরু করেন ওয়া হাযা আইদান দিয়ে, অর্থাৎ এটাও। তাঁর মতে আয়াতটি আরেকবার জানিয়ে দেয় যে এসব মূর্তি ইবাদতের সামান্যতম অংশেরও হকদার নয়। কারণ হিসেবে তিনি আয়াতের কথাটাই বলেন: নিজেদের সাহায্য করার, কিংবা নিজেদের পূজারীদের সাহায্য করার কোনো সামর্থ্য বা ক্ষমতা তাদের নেই। এরপর তিনি এমন একটি কথা যোগ করেন যা আয়াত শব্দে বলেনি: তাদের বুদ্ধির শক্তি নেই, সাড়া দেওয়ার শক্তিও নেই। বাগাভী আয়াতটি উদ্ধৃত করেন, নিজে কোনো মন্তব্য যোগ করেন না। আর মুয়াসসার সহজ ভাষায় আয়াতটি আবার বলে দেয়।"
+          },
+          {
+            "en": "The three explanations do not contradict each other, but they look at different things. Ibn Kathir looks at the form: the move from absence to address is itself what is new. al-Qurtubi looks at the purpose: the verdict on benefit and harm, pressed home a second time. as-Sa'di looks at the ground of the verdict: the idols deserve no worship because they have no power, and he adds reason and response, which looks ahead to 7:198, where those invited to guidance do not hear.",
+            "bn": "তিনটি ব্যাখ্যা পরস্পরবিরোধী নয়, তবে তারা তাকায় তিন দিকে। ইবন কাসীর দেখেন রূপ: অনুপস্থিত থেকে সম্বোধনে চলে আসাটাই এখানে নতুন। কুরতুবী দেখেন উদ্দেশ্য: উপকার ও ক্ষতি নিয়ে রায়টা দ্বিতীয়বার জোর দিয়ে বলা। সা'দী দেখেন রায়ের ভিত্তি: মূর্তিগুলো ইবাদতের হকদার নয়, কারণ তাদের কোনো ক্ষমতা নেই। সঙ্গে তিনি যোগ করেন বুদ্ধি আর সাড়া দেওয়ার কথা, যা সামনে ৭:১৯৮-এর দিকে ইঙ্গিত করে, যেখানে হিদায়াতের দিকে ডাকলেও তারা শোনে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which of the Two Deserves",
+          "bn": "দুজনের কে বেশি যোগ্য"
+        },
+        "p": [
+          {
+            "en": "at-Tabari closes with a question that turns the verse into a choice. Which of these two is more fit for worship and more deserving of godhood: the one who helps his ally and keeps off whoever means him harm, or the one who cannot help his ally and cannot keep off whoever means him harm and comes after him with evil? He leaves the question unanswered. It answers itself, and it places 7:196 and 7:197 side by side as two candidates for one and the same place.",
+            "bn": "তাবারী শেষ করেন এমন এক প্রশ্নে, যা আয়াতটিকে বানিয়ে দেয় বেছে নেওয়ার বিষয়। এ দুজনের কে ইবাদতের বেশি উপযুক্ত, উপাস্য হওয়ার বেশি হকদার? যে নিজের বন্ধুকে সাহায্য করে আর নিজের অনিষ্ট যে চায় তাকে ঠেকায়, সে? নাকি যে নিজের বন্ধুকে সাহায্য করতে পারে না, আর যে তার অনিষ্ট চায় এবং মন্দ নিয়ে তার পিছু নেয়, তাকে ঠেকাতেও অক্ষম, সে? উত্তরটা তিনি দেন না। প্রশ্নই উত্তর দিয়ে দেয়। আর এ প্রশ্ন ৭:১৯৬ ও ৭:১৯৭-কে পাশাপাশি দাঁড় করায়, একই আসনের দুই দাবিদার হিসেবে।"
+          },
+          {
+            "en": "Notice the word at-Tabari uses for the one who is helped: waliyyahu, his ally. It is the word 7:196 used for the helper, inna waliyyiya Allah, my protector is Allah. In at-Tabari's sentence it names the one under care; in the verse it names the One who gives the care. The Prophet ﷺ has a protector and says so. The polytheist has attached himself to a protector that cannot protect. at-Tabari's question, read with 7:196 beside it, is finally a question about which bond of loyalty is worth having.",
+            "bn": "লক্ষ করুন, যাকে সাহায্য করা হয় তার জন্য তাবারী কোন শব্দ ব্যবহার করেন: ওয়ালিইয়াহূ, তার বন্ধু। ৭:১৯৬ এই শব্দটিই ব্যবহার করেছে সাহায্যকারীর জন্য: ইন্না ওয়ালিইয়িয়াল্লাহ, আমার অভিভাবক আল্লাহ। তাবারীর বাক্যে শব্দটি বোঝায় যে আশ্রয়ে আছে তাকে, আর আয়াতে বোঝায় যিনি আশ্রয় দেন তাঁকে। নবী ﷺ-এর একজন অভিভাবক আছেন, আর তিনি তা ঘোষণা করেন। মুশরিক নিজেকে বেঁধেছে এমন এক অভিভাবকের সঙ্গে, যে রক্ষা করতে পারে না। ৭:১৯৬ পাশে রেখে পড়লে তাবারীর প্রশ্নটা শেষ পর্যন্ত দাঁড়ায় এই: কোন বন্ধনটা রাখার মতো?"
+          },
+          {
+            "en": "Both at-Tabari and al-Muyassar insert the same phrase into their paraphrase, antum ayyuha al-mushrikun, you, O polytheists: those you, O polytheists, call upon other than Allah among the gods cannot help you, nor are they able to help themselves. The insertion does in a phrase what Ibn Kathir described with his terms of grammar. It fixes who is being addressed. The verse is spoken to the people who were doing the calling, and not to the believers about them.",
+            "bn": "তাবারী ও মুয়াসসার দুজনেই নিজেদের ব্যাখ্যায় একই কথাটুকু ঢুকিয়ে দেন: আনতুম আইয়ুহাল মুশরিকূন, হে মুশরিকরা, তোমরা। অর্থাৎ, হে মুশরিকরা, আল্লাহ ছাড়া যেসব উপাস্যকে তোমরা ডাকো, তারা তোমাদের সাহায্য করতে পারে না, নিজেদের সাহায্য করারও সামর্থ্য রাখে না। ইবন কাসীর ব্যাকরণের পরিভাষায় যা বলেছেন, এই ছোট্ট সংযোজন একটি বাক্যাংশেই তা করে দেয়। কাকে বলা হচ্ছে, তা নির্দিষ্ট হয়ে যায়। আয়াতটি বলা হচ্ছে তাদেরকে, যারা ডাকছিল। মুমিনদের কাছে তাদের নিয়ে বলা কথা এটি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Help Claimed Just Before",
+          "bn": "ঠিক আগে যে সাহায্যের দাবি"
+        },
+        "p": [
+          {
+            "en": "The help that 7:197 denies is the help that 7:196 has just claimed, so it matters how the commentators read that claim. The abridged Ibn Kathir glosses 7:196 as the Prophet's ﷺ declaration that Allah's support is sufficient for him, that he trusts in Him and takes refuge with Him, and that He is his protector in this life and the Hereafter, and the protector of every righteous believer after him.",
+            "bn": "৭:১৯৭ যে সাহায্য অস্বীকার করে, ৭:১৯৬ ঠিক সেই সাহায্যেরই দাবি করেছে। তাই তাফসীরকারেরা সেই দাবি কীভাবে পড়েন, তা গুরুত্বপূর্ণ। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৭:১৯৬-কে ব্যাখ্যা করে নবী ﷺ-এর ঘোষণা হিসেবে: আল্লাহর সাহায্যই তাঁর জন্য যথেষ্ট। তিনি তাঁর উপরই ভরসা করেন, তাঁরই আশ্রয় নেন। দুনিয়া ও আখিরাতে তিনিই তাঁর অভিভাবক, আর তাঁর পরে প্রত্যেক সৎকর্মশীল মুমিনেরও অভিভাবক।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, on 7:196, takes wali to mean protector and also helper, and reports from Ibn 'Abbas (RA) that the righteous there are all who take no one as equal to Allah. It adds that a righteous believer who is outwardly defeated, for some good reason, has not lost his real aim, which is the pleasure of Allah. Set beside that, 7:197 is blunt. The help Allah gives may be hidden inside an apparent loss; the help the idols give is not hidden anywhere, because there is none, not even for themselves.",
+            "bn": "মাআরিফুল কুরআন ৭:১৯৬-এর আলোচনায় ওয়ালী শব্দের অর্থ নেয় অভিভাবক, সঙ্গে সাহায্যকারীও। ইবন আব্বাস (রাঃ) থেকে বর্ণনা করে যে সেখানে সৎকর্মশীল মানে তারা সবাই, যারা কাউকে আল্লাহর সমকক্ষ বানায় না। সে আরও বলে, কোনো সৎ মুমিন কোনো কল্যাণকর কারণে বাহ্যত পরাজিত হলেও তার আসল লক্ষ্য, আল্লাহর সন্তুষ্টি, হারিয়ে যায় না। এর পাশে ৭:১৯৭ একেবারে সোজাসাপ্টা। আল্লাহর সাহায্য হয়তো লুকিয়ে থাকে বাহ্যিক ক্ষতির ভেতরে। মূর্তিদের সাহায্য কোথাও লুকিয়ে নেই, কারণ তা আদৌ নেই, এমনকি তাদের নিজেদের জন্যও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hud and Ibrahim Before Him",
+          "bn": "তাঁর আগে হূদ ও ইবরাহীম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, commenting on this passage as a whole, 7:191 to 7:198, sets the Prophet's ﷺ dare and declaration beside the words of earlier prophets. The first is Hud (AS), who answered his people, in 11:54 to 11:56, that he called Allah to witness that he was free of what they associated with Him: so plot against me, all of you, and give me no respite. I have put my trust in Allah, my Lord and your Lord; there is no creature but He holds it by its forelock.",
+            "bn": "ইবন কাসীর গোটা অংশটির, অর্থাৎ ৭:১৯১ থেকে ৭:১৯৮-এর, ব্যাখ্যায় নবী ﷺ-এর চ্যালেঞ্জ আর ঘোষণাকে পাশে রাখেন আগের নবীদের কথার সঙ্গে। প্রথমে হূদ (আঃ)। ১১:৫৪ থেকে ১১:৫৬ আয়াতে তিনি তাঁর কওমকে জবাব দেন: আমি আল্লাহকে সাক্ষী রাখছি, আর তোমরাও সাক্ষী থাকো, তোমরা যাদের শরীক করো তাদের থেকে আমি মুক্ত। সুতরাং তোমরা সবাই মিলে আমার বিরুদ্ধে ষড়যন্ত্র করো, আমাকে অবকাশ দিও না। আমি ভরসা করেছি আল্লাহর উপর, যিনি আমার রব এবং তোমাদেরও রব। এমন কোনো প্রাণী নেই, যার কপালের চুল তাঁর মুঠোয় নয়।"
+          },
+          {
+            "en": "He also brings Ibrahim (AS). In 26:75 to 26:78 Ibrahim tells his people that what they and their forefathers worshipped is an enemy to him, except the Lord of the worlds, who created him and guides him. In 43:26 to 43:28 he declares himself free of what they worship except Him who originated him, and the word is left as a lasting legacy among his descendants. Ibn Kathir gathers these around the dare of 7:195 and the declaration of 7:196, not around 7:197 alone.",
+            "bn": "তিনি ইবরাহীম (আঃ)-কেও আনেন। ২৬:৭৫ থেকে ২৬:৭৮ আয়াতে ইবরাহীম (আঃ) তাঁর কওমকে বলেন, তারা ও তাদের পূর্বপুরুষেরা যাদের ইবাদত করত, তারা তাঁর শত্রু, কেবল রাব্বুল আলামীন ছাড়া, যিনি তাঁকে সৃষ্টি করেছেন এবং পথ দেখান। ৪৩:২৬ থেকে ৪৩:২৮ আয়াতে তিনি ঘোষণা করেন, তারা যাদের ইবাদত করে তাদের থেকে তিনি মুক্ত, কেবল তাঁকে ছাড়া যিনি তাঁকে সৃষ্টি করেছেন। আর এই কথাটি তাঁর বংশধরদের মধ্যে স্থায়ী উত্তরাধিকার হয়ে থাকে। ইবন কাসীর এগুলো জড়ো করেন ৭:১৯৫-এর চ্যালেঞ্জ আর ৭:১৯৬-এর ঘোষণার চারপাশে, শুধু ৭:১৯৭-এর সঙ্গে নয়।"
+          },
+          {
+            "en": "What joins the three scenes is that the rejection of the false gods and the naming of the true Lord come in one breath. 7:196 and 7:197 keep the same pairing: my protector is Allah, and those you call upon besides Him cannot help you. Heard this way, the repetition of 7:192 is no longer only an observation. It is the other half of a declaration of trust.",
+            "bn": "তিনটি দৃশ্যকে যা এক সুতোয় গাঁথে, তা হলো মিথ্যা উপাস্যদের প্রত্যাখ্যান আর সত্য রবের নাম একই নিঃশ্বাসে আসে। ৭:১৯৬ ও ৭:১৯৭ এই জোড়টাই রাখে: আমার অভিভাবক আল্লাহ, আর তাঁকে ছাড়া যাদের তোমরা ডাকো তারা তোমাদের সাহায্য করতে পারে না। এভাবে শুনলে ৭:১৯২-এর পুনরাবৃত্তি আর শুধু পর্যবেক্ষণ থাকে না। হয়ে যায় ভরসার এক ঘোষণার অপর অর্ধেক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Makkah's Idol-Worshippers Addressed",
+          "bn": "মক্কার মূর্তিপূজারীদের উদ্দেশে"
+        },
+        "p": [
+          {
+            "en": "No hadith is brought here. None of the commentaries fetched for this verse attaches a narration of the Prophet ﷺ to it, and its argument rests on what any listener could see for himself. The next verse, 7:198, carries the address on: if you invite them to guidance they do not hear, and you see them looking at you while they do not see. The commentators differ over whom that verse describes, and the question belongs to its own place rather than here.",
+            "bn": "এখানে কোনো হাদীস আনা হয়নি। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর নবী ﷺ-এর কোনো বর্ণনা এর সঙ্গে জোড়েনি। আর এর যুক্তি দাঁড়িয়ে আছে এমন জিনিসের উপর, যা যেকোনো শ্রোতা নিজের চোখেই দেখতে পারত। পরের আয়াত ৭:১৯৮ সম্বোধনটা চালিয়ে যায়: তাদের যদি হিদায়াতের দিকে ডাকো, তারা শোনে না, আর তুমি দেখো তারা তোমার দিকে তাকিয়ে আছে, অথচ কিছুই দেখে না। সে আয়াত কাদের বর্ণনা দেয়, তা নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। সে প্রশ্নের জায়গা সেই আয়াতেই, এখানে নয়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: words the Prophet ﷺ was commanded to say to the idol-worshippers of Makkah in his own time, about the gods they called upon. It names no one living and licenses nothing against any living person or community. It gives no one the right to stand over a neighbour and pronounce it at him. Its argument is offered to the hearer's own judgement, and its force depends on the hearer putting the question to himself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা এর শব্দ বর্ণনা করে: নবী ﷺ-কে তাঁর নিজের যুগের মক্কার মূর্তিপূজারীদের উদ্দেশে, তাদের ডাকা উপাস্যদের ব্যাপারে, যে কথা বলার নির্দেশ দেওয়া হয়েছিল। এটি কোনো জীবিত মানুষের নাম নেয় না। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না। প্রতিবেশীর সামনে দাঁড়িয়ে তার দিকে আয়াতটি ছুড়ে দেওয়ার অধিকার এটি কাউকে দেয় না। এর যুক্তি পেশ করা হয়েছে শ্রোতার নিজের বিবেচনার কাছে। আর এর শক্তি নির্ভর করে শ্রোতা প্রশ্নটা নিজেকে করছে কি না, তার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Sentence Turns to You",
+          "bn": "কথাটা যখন আপনার দিকে ফেরে"
+        },
+        "p": [
+          {
+            "en": "The move from absence to address carries a lesson that reaches well past idols of stone. Most of us can agree, at a distance, that created things cannot bear the weight of worship. The harder moment comes when the sentence turns and is spoken to us: what you are calling upon cannot help you. A means can be sound and still not be a protector. The verse asks to be heard in the second person, not as a remark about other people's mistakes.",
+            "bn": "অনুপস্থিত থেকে সম্বোধনে আসার মধ্যে এমন এক শিক্ষা আছে, যা পাথরের মূর্তি ছাড়িয়ে অনেক দূর যায়। দূর থেকে আমরা প্রায় সবাই মানি যে সৃষ্ট জিনিস ইবাদতের ভার বইতে পারে না। কঠিন মুহূর্তটা আসে তখন, যখন বাক্যটা ঘুরে আমাদেরকেই বলা হয়: তুমি যাকে ডাকছ, সে তোমাকে সাহায্য করতে পারে না। কোনো উপায় ভালো হতে পারে, তবু সে রক্ষাকর্তা নয়। আয়াতটি চায় তাকে শোনা হোক সরাসরি নিজের উদ্দেশে বলা কথা হিসেবে, অন্যদের ভুল নিয়ে মন্তব্য হিসেবে নয়।"
+          },
+          {
+            "en": "The order of 7:196 and 7:197 also gives a practice. Name your protector first: Allah, who sent down the Book. Then look at the other things you have been calling upon, in hope or in fear, and let the verse's last three words settle on them: nor can they help themselves. Ma'arif's caution belongs here as well. Help from Allah is not always the outcome you wanted on the day; it may be that your aim was kept safe while the day itself went against you.",
+            "bn": "৭:১৯৬ ও ৭:১৯৭-এর ক্রম একটা অভ্যাসও শিখিয়ে দেয়। আগে নিজের অভিভাবকের নাম বলুন: আল্লাহ, যিনি কিতাব নাজিল করেছেন। তারপর আশায় বা ভয়ে আর যা কিছুকে আপনি ডেকে এসেছেন, সেগুলোর দিকে তাকান। আয়াতের শেষ তিনটি শব্দ সেগুলোর উপর পড়তে দিন: নিজেদেরও তারা সাহায্য করতে পারে না। মাআরিফুল কুরআনের সতর্কবাণীটাও এখানে মনে রাখার মতো। আল্লাহর সাহায্য সবসময় সেদিনের সেই ফল নয়, যা আপনি চেয়েছিলেন। হতে পারে দিনটা আপনার বিপক্ষে গেছে, অথচ আপনার আসল লক্ষ্য নিরাপদেই রয়ে গেছে।"
+          },
+          {
+            "en": "There is a quieter lesson in the repetition itself. The Qur'an did not assume that a point heard once is a point learned. It said the same thing about the idols, then said it again to their worshippers, and al-Qurtubi names the reason: to make clear that what they worship neither benefits nor harms. A believer who keeps reminding himself of what he already knows is not wasting words. He is doing what this passage does: taking a fact he agrees with and turning it into a sentence addressed to himself.",
+            "bn": "পুনরাবৃত্তির ভেতরেই আরও একটা নীরব শিক্ষা আছে। কুরআন ধরে নেয়নি যে একবার শোনা কথা মানেই শেখা কথা। মূর্তিদের সম্পর্কে একই কথা বলেছে, তারপর আবার বলেছে তাদের পূজারীদের উদ্দেশে। কারণটা কুরতুবী বলে দেন: এ কথা স্পষ্ট করতে যে তারা যার ইবাদত করে তা না উপকার করে, না ক্ষতি। যে মুমিন জানা কথাই নিজেকে বারবার মনে করিয়ে দেয়, সে শব্দ নষ্ট করছে না। এ অংশটি যা করে, সেও তা-ই করছে: যে সত্য সে মেনে নিয়েছে, তাকে নিজের উদ্দেশে বলা বাক্যে পরিণত করছে।"
+          }
+        ]
+      }
+    ]
+  },
   "7:200": {
     "sections": [
       {

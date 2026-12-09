@@ -44279,6 +44279,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whatever is called on besides Allah is a servant owned like you; let the test of an answered call show where your asking belongs, and take it to Him first.",
     "lessonBn": "আল্লাহ ছাড়া যাকেই ডাকা হয়, সে আপনারই মতো মালিকানাধীন এক বান্দা। কোন ডাকে সাড়া মেলে, সেই পরীক্ষাই দেখিয়ে দিক আপনার চাওয়ার আসল ঠিকানা, আর চাওয়াটা আগে তাঁর কাছেই নিন।"
+  },
+  "7:197": {
+    "reflectionEn": "The Prophet ﷺ had just been told to dare them: call your partners, plot against me, and give me no respite. Then he names his own protector, Allah who sent down the Book. Only after that does he turn back to their gods, and this time he speaks to the worshippers face to face: those you call upon besides Him cannot help you, and cannot even help themselves. A few verses earlier the same fact was said about them; now it is said to them. A truth heard about other people is easy to nod at. Heard as spoken to me, it asks for an answer. Whom have I named as my protector: the One who sent down the Book, or something that could not save itself?",
+    "reflectionBn": "নবী ﷺ-কে একটু আগেই চ্যালেঞ্জ দিতে বলা হয়েছে: তোমাদের শরীকদের ডাকো, আমার বিরুদ্ধে ষড়যন্ত্র করো, আমাকে একটুও সময় দিও না। তারপর তিনি নিজের অভিভাবকের নাম বলেন: আল্লাহ, যিনি কিতাব নাজিল করেছেন। এর পরেই কেবল তিনি ওদের উপাস্যদের প্রসঙ্গে ফেরেন, আর এবার কথা বলেন পূজারীদের মুখোমুখি দাঁড়িয়ে: তাঁকে ছাড়া যাদের তোমরা ডাকো, তারা তোমাদের সাহায্য করতে পারে না, নিজেদেরও না। কয়েক আয়াত আগে একই কথা বলা হয়েছিল তাদের সম্পর্কে। এখন বলা হচ্ছে সরাসরি তাদেরকে। অন্যের ব্যাপারে বলা সত্যে মাথা নাড়া সহজ। কিন্তু যখন সেটা আমাকে উদ্দেশ করে বলা হয়, তখন সে উত্তর চায়। আমি কাকে আমার অভিভাবক বলে মেনেছি? যিনি কিতাব নাজিল করেছেন তাঁকে, নাকি এমন কিছুকে, যে নিজেকেই বাঁচাতে পারে না?",
+    "pointsEn": [
+      "If someone asked me today who my protector is, what would I honestly name first, and would my week bear that answer out?",
+      "Which truths do I accept easily when they are said about other people, but resist the moment they are said to me?",
+      "What am I calling upon, in hope or in fear, that could not protect itself if it were put to the test?",
+      "Do I declare my reliance on Allah before I weigh the alternatives, or only after every alternative has failed me?",
+      "When I am outnumbered or opposed for doing what is right, where does my steadiness actually come from?"
+    ],
+    "pointsBn": [
+      "আজ কেউ যদি জিজ্ঞেস করে আমার অভিভাবক কে, সত্যি করে আমি কার নাম আগে বলব? আর আমার এ সপ্তাহের জীবন কি সেই উত্তরের সাক্ষ্য দেবে?",
+      "কোন সত্যগুলো অন্যের ব্যাপারে বলা হলে আমি সহজে মেনে নিই, অথচ আমাকে উদ্দেশ করে বলা হলেই বাধা দিই?",
+      "আশায় বা ভয়ে আমি এমন কী ডাকছি, যাকে পরীক্ষায় ফেললে সে নিজেকেই রক্ষা করতে পারবে না?",
+      "বিকল্পগুলো যাচাই করার আগেই কি আমি আল্লাহর উপর ভরসার কথা বলি, নাকি সব বিকল্প ব্যর্থ হওয়ার পরে?",
+      "ঠিক কাজ করতে গিয়ে যখন আমি একা পড়ে যাই বা বাধার মুখে পড়ি, তখন আমার অবিচলতা আসলে কোথা থেকে আসে?"
+    ],
+    "lessonEn": "Name Allah as your protector first; then look honestly at whatever else you call upon, and see that it cannot help you, nor even itself.",
+    "lessonBn": "আগে আল্লাহকে নিজের অভিভাবক বলে মেনে নিন। তারপর আর যা কিছুকে ডাকেন, সেগুলোর দিকে সৎভাবে তাকান: তারা আপনাকে সাহায্য করতে পারে না, নিজেদেরও না।"
   }
 };
 
