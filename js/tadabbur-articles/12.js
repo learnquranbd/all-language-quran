@@ -743,6 +743,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Brothers Answer at Once",
+          "bn": "ভাইদের তাৎক্ষণিক জবাব"
+        },
+        "p": [
+          {
+            "en": "The exchange in Surah Yusuf is short. In 12:11 and 12:12 the brothers ask their father why he will not trust them with Yusuf, and ask him to send the boy with them tomorrow to enjoy himself and play, promising to guard him. In 12:13 Ya'qub (AS) answers with a grief and a fear: it saddens him that they should take the boy away, and he fears a wolf may eat him while they are not paying attention. 12:14 is their reply, nine Arabic words.",
+            "bn": "সূরা ইউসুফে কথোপকথনটা ছোট। ১২:১১ ও ১২:১২ আয়াতে ভাইয়েরা বাবাকে জিজ্ঞেস করে, ইউসুফের ব্যাপারে তিনি তাদের বিশ্বাস করেন না কেন। তারপর আবদার করে, কাল ওকে আমাদের সঙ্গে পাঠান, ও মজা করবে, খেলবে, আমরা ওকে দেখে রাখব। ১২:১৩ আয়াতে ইয়াকুব (আঃ) জবাব দেন একটা দুঃখ আর একটা ভয় দিয়ে। তারা ছেলেটাকে নিয়ে যাবে, এ কথাই তাঁকে কষ্ট দেয়। আর তাঁর ভয় হয়, তারা যখন খেয়াল রাখবে না, তখন নেকড়ে ওকে খেয়ে ফেলবে। ১২:১৪ হলো ছেলেদের পাল্টা জবাব, আরবিতে মাত্র নয়টি শব্দ।"
+          },
+          {
+            "en": "Ibn Kathir notes how quickly it came. They said this, he writes, answering him fi s-sa'ati r-rahinah, there and then, and his English abridgement calls it a spontaneous reply. His paraphrase: if the wolf should set upon him and eat him from among us, while we are a company, then we are ruined and helpless. After this verse the conversation ends. In 12:15 the brothers have already set out with him, and in the same verse they agree to put him at the bottom of the well.",
+            "bn": "জবাবটা কত দ্রুত এসেছিল, ইবন কাসীর তা লক্ষ করেন। তাঁর ভাষায়, তারা কথাটা বলেছিল 'ফিস সাআতির রাহিনাহ', অর্থাৎ তখনই, সেই মুহূর্তে। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণ একে বলে তাৎক্ষণিক জবাব। ইবন কাসীরের ভাষ্যে কথাটা দাঁড়ায় এমন: আমাদের মাঝখান থেকে নেকড়ে যদি ওর উপর চড়াও হয়ে ওকে খেয়ে ফেলে, অথচ আমরা একটা পুরো দল, তাহলে তো আমরা ধ্বংস হয়ে গেলাম, অক্ষম প্রমাণ হলাম। এ আয়াতের পর কথোপকথন আর এগোয় না। ১২:১৫ আয়াতে ভাইয়েরা ততক্ষণে ওকে নিয়ে রওনা হয়ে গেছে, আর সেখানেই তারা ওকে কূপের গভীরে ফেলার ব্যাপারে একমত হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighted at Both Ends",
+          "bn": "বাক্যের দুই মাথায় জোর"
+        },
+        "p": [
+          {
+            "en": "Look at the shape of the sentence. It opens with la'in, if, a lam joined to the conditional in, and it closes with inna, indeed, and a second lam on khasirun. Between them sits idhan, then, in that case, tying the outcome to the condition. The condition itself is the father's fear almost word for word: akalahu adh-dhi'b, the wolf eats him. Only one clause is new, wa-nahnu 'usbah, while we are a band. Everything the brothers add to their father's sentence is about themselves.",
+            "bn": "বাক্যটার গড়ন খেয়াল করুন। শুরু 'লাইন' দিয়ে, অর্থাৎ যদি, যেখানে শর্তের 'ইন'-এর সঙ্গে একটা 'লাম' জোড়া। শেষে 'ইন্না', নিশ্চয়ই, আর 'খাসিরূন' শব্দের আগে আরেকটা 'লাম'। মাঝখানে 'ইযান', মানে তাহলে, সে অবস্থায়, যা ফলটাকে শর্তের সঙ্গে বেঁধে দেয়। শর্তটা প্রায় হুবহু বাবার ভয়ের কথা: 'আকালাহুয যি'ব', নেকড়ে ওকে খেয়ে ফেলে। নতুন শুধু একটা অংশ, 'ওয়া নাহনু উসবাহ', অথচ আমরা একটা দল। বাবার বাক্যে ছেলেরা যা যোগ করেছে, তার সবটাই নিজেদের নিয়ে।"
+          },
+          {
+            "en": "At-Tabari's paraphrase fills in the scene they asked their father to picture. The brothers of Yusuf said to their father Ya'qub: if the wolf should eat Yusuf in the open country, while we are 11 men with him, guarding him, and they are the 'usbah, then we are helpless and ruined. The father had spoken of their inattention, wa-antum 'anhu ghafilun. The sons answer with a picture of a guard, many pairs of eyes on a small boy, and leave the hour of distraction he named unanswered.",
+            "bn": "ছেলেরা বাবার চোখের সামনে যে ছবি তুলে ধরতে চেয়েছিল, তাবারীর ভাষ্যে তা পূর্ণ হয়। ইউসুফের ভাইয়েরা বাবা ইয়াকুবকে বলল: আমরা ১১ জন পুরুষ ওর সঙ্গে থেকে ওকে পাহারা দেব, তারপরও যদি মাঠে-প্রান্তরে নেকড়ে ইউসুফকে খেয়ে ফেলে, তবে আমরা অক্ষম, ধ্বংসপ্রাপ্ত। তাবারী বলেন, এই ১১ জনই সেই 'উসবাহ'। বাবা কথা বলেছিলেন তাদের অমনোযোগ নিয়ে, 'ওয়া আনতুম আনহু গাফিলূন'। ছেলেরা জবাব দেয় পাহারার ছবি এঁকে, এক ছোট্ট ছেলের উপর অনেকগুলো চোখ। বাবা যে বেখেয়ালি মুহূর্তের কথা বলেছিলেন, তার কোনো জবাব তাতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Many Made the Band?",
+          "bn": "দলে ছিল কতজন?"
+        },
+        "p": [
+          {
+            "en": "Almost every commentator fetched for the verse glosses 'usbah the same way: a group, jama'ah. Then each adds something. The Muyassar adds strength, jama'ah qawiyyah, a strong group, and Ibn Kathir's English has them all around him in a strong group. As-Sa'di adds intent: a group, harisun 'ala hifzihi, keen on guarding him. Al-Qurtubi adds sight: a group who would see the wolf and then not drive it off him. Each gloss sharpens the boast a little, from numbers, to strength, to care, to eyes.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো সংগ্রহ করা হয়েছে, প্রায় সবগুলোই 'উসবাহ' শব্দের অর্থ করে একইভাবে: জামাআত, একটা দল। তারপর প্রত্যেকে কিছু যোগ করেন। মুয়াসসার যোগ করে শক্তি, 'জামাআতুন কাবিয়্যাহ', শক্তিশালী দল। ইবন কাসীরের ইংরেজি সংস্করণেও তারা ওর চারপাশে এক শক্ত দল। সা'দী যোগ করেন নিয়ত, 'হারীসূনা আলা হিফযিহী', ওকে রক্ষা করতে আগ্রহী এক দল। কুরতুবী যোগ করেন চোখ: এমন দল, যারা নেকড়েকে দেখবে, তারপরও ওর কাছ থেকে তাড়াবে না? প্রতিটি ব্যাখ্যায় দাবিটা একটু করে ধারালো হয়। সংখ্যা থেকে শক্তি, শক্তি থেকে যত্ন, যত্ন থেকে পাহারাদার চোখ।"
+          },
+          {
+            "en": "On the size of the band the commentators give different figures, and the verse gives none. At-Tabari's paraphrase has the brothers call themselves 11 men with Yusuf. Al-Baghawi glosses 'usbah with a single word, 'asharah, ten. Ma'arif al-Qur'an likewise speaks of a strong group of the ten of them. None of these texts argues for its figure against another, and the verse itself does not count the brothers. The difference is recorded here as it stands, without a choice between the two numbers.",
+            "bn": "দলটা কত বড়, সে বিষয়ে তাফসীরকারেরা ভিন্ন ভিন্ন সংখ্যা দেন, আয়াত কোনো সংখ্যা দেয় না। তাবারীর ভাষ্যে ভাইয়েরা নিজেদের বলে ইউসুফের সঙ্গে থাকা ১১ জন পুরুষ। বাগাভী 'উসবাহ'-র ব্যাখ্যা দেন একটিমাত্র শব্দে, 'আশারাহ', অর্থাৎ দশজন। মাআরিফুল কুরআনও বলে তাদের দশজনের এক শক্ত দলের কথা। কোনো তাফসীর নিজের সংখ্যার পক্ষে অন্যটির বিরুদ্ধে যুক্তি দেয় না, আর আয়াতও ভাইদের গুনে দেখায় না। তাই দুই সংখ্যার কোনোটিকে বেছে না নিয়ে মতভেদটা এখানে যেমন আছে তেমনই রাখা হলো।"
+          },
+          {
+            "en": "The word appears in two other places in the Qur'an. In 28:76 the keys to Qarun's treasures weigh down al-'usbah uli l-quwwah, the band possessed of strength, and in 24:11 those who brought the slander are called an 'usbah from among you. There strength is spelled out with an added phrase. Here the brothers leave it unsaid, and the Muyassar and Ibn Kathir's English supply it: a strong group.",
+            "bn": "শব্দটি কুরআনে আরও দুই জায়গায় এসেছে। ২৮:৭৬ আয়াতে কারূনের ধনভান্ডারের চাবিগুলো এত ভারী যে 'আল-উসবাতু উলিল কুওয়াহ', শক্তিমান এক দলের কাছেও তা বোঝা। আর ২৪:১১ আয়াতে অপবাদ রটনাকারীদের বলা হয়েছে তোমাদেরই মধ্যকার এক 'উসবাহ'। সেখানে শক্তির কথাটা আলাদা শব্দ জুড়ে বলে দেওয়া হয়েছে। এখানে ভাইয়েরা তা মুখে আনে না, মুয়াসসার আর ইবন কাসীরের ইংরেজি সংস্করণ সেটুকু জুড়ে দেয়: শক্তিশালী দল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Losers in Which Sense?",
+          "bn": "কোন অর্থে ক্ষতিগ্রস্ত?"
+        },
+        "p": [
+          {
+            "en": "The verse ends on la-khasirun, losers, and the commentators fill the word in more than one way. The first reading is helplessness and ruin. At-Tabari: we would then be 'ajazah halikun, helpless men, perishing. Ibn Kathir in Arabic: halikun 'ajizun, ruined and helpless, and in his English, the losers and weak. Al-Baghawi: 'ajazah du'afa', helpless and weak. On this reading the brothers are saying that a band unable to protect one boy would have proved itself to have no strength at all.",
+            "bn": "আয়াত শেষ হয় 'লাখাসিরূন' দিয়ে, অর্থাৎ ক্ষতিগ্রস্ত। তাফসীরকারেরা শব্দটার মানে খোলেন একাধিকভাবে। প্রথম পাঠে এর অর্থ অক্ষমতা আর ধ্বংস। তাবারী বলেন, 'আজাযাতুন হালিকূন', তখন আমরা অক্ষম, ধ্বংসপ্রাপ্ত। ইবন কাসীরের আরবি পাঠে 'হালিকূনা আজিযূন', ধ্বংস আর অক্ষম, ইংরেজি সংস্করণে ক্ষতিগ্রস্ত ও দুর্বল। বাগাভীর ভাষায় 'আজাযাতুন দুআফা', অক্ষম ও দুর্বল। এ পাঠে ভাইদের কথার মানে দাঁড়ায়: একটা ছেলেকেও যে দল রক্ষা করতে পারে না, তার যে কোনো শক্তিই নেই, তা প্রমাণ হয়ে যাবে।"
+          },
+          {
+            "en": "The second reading measures the loss in worth rather than in strength. The Muyassar: we would then be losers, la khayra fina, there is no good in us, and no benefit to be hoped from us. As-Sa'di uses nearly the same words: there would be no good in us and no use to be hoped from us, if the wolf ate him and overpowered us for him. Ma'arif al-Qur'an makes a similar point: their very presence around him would be senseless, and they could not be taken as good for anything.",
+            "bn": "দ্বিতীয় পাঠে ক্ষতিটা মাপা হয় শক্তিতে নয়, মূল্যে। মুয়াসসার বলে, তখন আমরা ক্ষতিগ্রস্ত, 'লা খাইরা ফীনা', আমাদের মধ্যে কোনো কল্যাণ নেই, আমাদের কাছে কোনো উপকারের আশাও করা যায় না। সা'দী প্রায় একই শব্দে বলেন: নেকড়ে যদি ওকে খেয়ে ফেলে আর ওর ব্যাপারে আমাদের হারিয়ে দেয়, তবে আমাদের মধ্যে কোনো কল্যাণ নেই, আমাদের কাছে কোনো উপকারের আশাও নেই। মাআরিফুল কুরআনের কথাও কাছাকাছি। ওর চারপাশে তাদের উপস্থিতিই তখন অর্থহীন হয়ে যাবে, আর তাদের আর কোনো কাজের লোক বলে ধরা যাবে না।"
+          },
+          {
+            "en": "Al-Qurtubi gives his own gloss first and two others after it. His own: losers in guarding our flocks, for if we cannot keep the wolf off our brother, we are even less able to keep it off our sheep. Then, each under qila, it is said, two more: la-khasirun means ignorant of his right, and la-khasirun means helpless. He argues for none of them over the rest. The word holds all these senses, and none is settled here.",
+            "bn": "কুরতুবী আগে নিজের ব্যাখ্যা দেন, তারপর আরও দুটি। তাঁর নিজের ব্যাখ্যা: আমরা তখন মেষপাল রক্ষার কাজেও ক্ষতিগ্রস্ত। কারণ ভাইয়ের কাছ থেকেই যদি নেকড়ে ঠেকাতে না পারি, তবে ভেড়াগুলোর কাছ থেকে ঠেকাতে আমরা আরও বেশি অক্ষম। এরপর 'কীলা', বলা হয়, এই শব্দ দিয়ে আরও দুটি মত আনেন। এক মতে 'লাখাসিরূন' মানে ওর হক সম্পর্কে অজ্ঞ, আরেক মতে অক্ষম। কোনোটির পক্ষে তিনি অন্যগুলোর বিরুদ্ধে যুক্তি দেন না। শব্দটা এসব অর্থই ধারণ করে, আর এখানে কোনোটির পক্ষে রায় দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Two Words Again",
+          "bn": "আবার সেই দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-nahnu 'usbah, while we are a band, is not new in the surah. The brothers used exactly these words in 12:8, speaking among themselves: Yusuf and his brother are dearer to our father than we are, wa-nahnu 'usbah, though we are a band. There the phrase carried a grievance. They were many, and still the father's love went to the two. Here, in front of the same father, the same phrase is offered as a guarantee: they are many, so the boy will be safe.",
+            "bn": "'ওয়া নাহনু উসবাহ', অথচ আমরা একটা দল, এ কথা সূরায় প্রথম নয়। ১২:৮ আয়াতে নিজেদের মধ্যে আলাপের সময় ভাইয়েরা হুবহু এই শব্দগুলোই বলেছিল: ইউসুফ আর তার ভাই আমাদের চেয়ে বাবার বেশি প্রিয়, 'ওয়া নাহনু উসবাহ', অথচ আমরা একটা দল। সেখানে কথাটায় ছিল ক্ষোভ। তারা সংখ্যায় বেশি, তবুও বাবার ভালোবাসা গেছে ওই দুজনের দিকে। এখানে সেই একই বাবার সামনে একই কথা আসে নিশ্চয়তা হিসেবে। আমরা এতজন, কাজেই ছেলেটা নিরাপদ থাকবে।"
+          },
+          {
+            "en": "Set side by side, the two verses show one fact put to two opposite uses. Numbers that in private fed a resentment become, in public, the ground of a promise. The Qur'an makes no comment on the repetition; it reports both sentences and lets them stand. A reader who notices it learns to listen for the same words carrying a different weight in a different room. And the reader, who has already heard 12:9 and 12:10, knows which of the two rooms held the brothers' real intention.",
+            "bn": "দুটি আয়াত পাশাপাশি রাখলে দেখা যায়, একই তথ্য দুই উল্টো কাজে লাগানো হয়েছে। যে সংখ্যা গোপনে ক্ষোভের খোরাক ছিল, প্রকাশ্যে সেটাই হয়ে গেল প্রতিশ্রুতির ভিত। এই পুনরাবৃত্তি নিয়ে কুরআন কোনো মন্তব্য করে না। দুটি বাক্যই জানিয়ে দেয়, তারপর ছেড়ে দেয়। যে পাঠক এটা খেয়াল করেন, তিনি শিখে যান, একই কথা ভিন্ন ঘরে ভিন্ন ওজন নিয়ে আসতে পারে। আর পাঠক তো ১২:৯ ও ১২:১০ আয়াত আগেই শুনেছেন। তিনি জানেন, কোন ঘরে ভাইদের আসল মতলব ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Condition They Later Claimed",
+          "bn": "যে শর্ত পরে তাদের দাবি হলো"
+        },
+        "p": [
+          {
+            "en": "The sentence holds an irony that shows only when the story is read on. In 12:17 the brothers come home and say: we went racing each other and left Yusuf with our belongings, fa-akalahu adh-dhi'b, and the wolf ate him. The condition of 12:14, akalahu adh-dhi'b, is now told as a fact. On their own terms, a band that let a wolf take the boy were khasirun. And the reader knows from 12:15 and 12:18 that no wolf was involved. Either way, their own sentence stands against them.",
+            "bn": "গল্পটা আরও এগোলে তবেই বাক্যটার ভেতরের বিদ্রূপ চোখে পড়ে। ১২:১৭ আয়াতে ভাইয়েরা ঘরে ফিরে বলে: আমরা দৌড়ের পাল্লা দিতে গিয়েছিলাম, ইউসুফকে রেখে গিয়েছিলাম মালপত্রের কাছে, 'ফাআকালাহুয যি'ব', তারপর নেকড়ে ওকে খেয়ে ফেলেছে। ১২:১৪ আয়াতের শর্ত 'আকালাহুয যি'ব' এখন ঘটে যাওয়া ঘটনা হিসেবে হাজির। তাদের নিজেদের কথা অনুযায়ী, যে দল নেকড়েকে ছেলেটা নিয়ে যেতে দিল, তারা 'খাসিরূন'। আবার ১২:১৫ ও ১২:১৮ আয়াত থেকে পাঠক জানেন, সেখানে কোনো নেকড়েই ছিল না। যেভাবেই দেখা হোক, তাদের নিজেদের বাক্যই তাদের বিরুদ্ধে দাঁড়ায়।"
+          },
+          {
+            "en": "Where the wolf in their words came from is treated under 12:13. What this verse adds is that before the wolf became an excuse, it was a pledge, and the brothers tied their own standing to it. A promise made to cover a plan does not stay a cover; it becomes a measure. The Qur'an does not need to pass judgement on the brothers here in its own voice. It lets their words wait three verses, and then the words speak for themselves.",
+            "bn": "তাদের মুখে নেকড়ের কথা কোথা থেকে এল, সে আলোচনা ১২:১৩ আয়াতে। এ আয়াত নতুন যা যোগ করে তা হলো, নেকড়ে অজুহাত হওয়ার আগে ছিল একটা অঙ্গীকার, আর ভাইয়েরা নিজেদের মানসম্মান সেই অঙ্গীকারের সঙ্গে বেঁধে দিয়েছিল। কোনো মতলব ঢাকতে দেওয়া প্রতিশ্রুতি শুধু আড়াল হয়ে থাকে না, একসময় সেটাই মাপকাঠি হয়ে যায়। কুরআনকে এখানে নিজের ভাষায় ভাইদের বিচার করতে হয় না। তিনটি আয়াত পর্যন্ত তাদের কথাগুলো অপেক্ষা করে, তারপর কথাগুলোই নিজেদের হয়ে কথা বলে।"
+          },
+          {
+            "en": "The frame of the sentence recurs twice in the Qur'an. In 7:90 the chiefs of Shu'ayb's people who disbelieved tell the others: la'ini ttaba'tum Shu'ayban innakum idhan la-khasirun, if you follow Shu'ayb, you will then be losers. In 23:34 the chiefs of a later people say the same of a messenger sent to them. The brothers are not those chiefs, and the echo says nothing about their faith. What repeats is the shape: a loss staked confidently on a condition, by speakers whose confidence the story does not bear out.",
+            "bn": "বাক্যের এই কাঠামো কুরআনে আরও দুবার এসেছে। ৭:৯০ আয়াতে শুআইব (আঃ)-এর কওমের কাফির নেতারা অন্যদের বলে: 'লাইনিত তাবা'তুম শুআইবান ইন্নাকুম ইযান লাখাসিরূন', তোমরা যদি শুআইবের অনুসরণ করো, তাহলে তোমরা ক্ষতিগ্রস্ত হবে। ২৩:৩৪ আয়াতে পরবর্তী এক জাতির নেতারা তাদের কাছে পাঠানো এক রাসূল সম্পর্কে একই কথা বলে। ভাইয়েরা ওই নেতাদের মতো নয়, আর এই মিল তাদের ঈমান সম্পর্কে কিছুই বলে না। যা ফিরে আসে তা শুধু গড়ন। একটা শর্তের উপর আত্মবিশ্বাসের সঙ্গে ক্ষতির বাজি ধরা, এমন বক্তাদের মুখে, যাদের আত্মবিশ্বাস কাহিনির শেষে টেকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Yes the Text Leaves Out",
+          "bn": "যে সম্মতির কথা আয়াতে নেই"
+        },
+        "p": [
+          {
+            "en": "After 12:14 the Qur'an records no answer from Ya'qub (AS). The next verse opens with fa-lamma dhahabu bihi, so when they took him, and the yes that must have come in between is not narrated. As-Sa'di supplies it in one sentence. Once they had smoothed the way for their father, setting out the reasons that called for sending the boy and removing what stood in the way, he allowed him to go with them, li-ajli unsihi, so that the boy could enjoy their company.",
+            "bn": "১২:১৪ আয়াতের পর কুরআন ইয়াকুব (আঃ)-এর কোনো জবাব উল্লেখ করে না। পরের আয়াত শুরু হয় 'ফালাম্মা যাহাবূ বিহী' দিয়ে, অর্থাৎ তারপর যখন তারা ওকে নিয়ে গেল। মাঝখানে নিশ্চয়ই যে সম্মতি এসেছিল, তার বর্ণনা নেই। সা'দী একটি বাক্যেই সেটুকু পূরণ করেন। ছেলেটাকে পাঠানোর পক্ষের কারণগুলো তুলে ধরে আর পথের বাধাগুলো সরিয়ে যখন তারা বাবার জন্য রাস্তা সমান করে দিল, তখন তিনি ওকে তাদের সঙ্গে যেতে দিলেন, 'লিআজলি উনসিহী', যাতে ছেলেটা তাদের সঙ্গ উপভোগ করতে পারে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the father's restraint with care. He did not say plainly that it was the brothers he feared, it explains, because that would have been painful for all of them and might have deepened their enmity, and so he allowed them to go. None of the commentaries fetched for this verse faults the consent, and the verse passes no judgement on it.",
+            "bn": "বাবার সংযমকে মাআরিফুল কুরআন দেখে যত্নের সঙ্গে। তার ব্যাখ্যায়, তিনি যে ভাইদেরকেই ভয় করছিলেন, তা খোলাখুলি বলেননি। কারণ সে কথা সবার জন্যই কষ্টদায়ক হতো, আর তাতে ভাইদের শত্রুতা আরও বেড়ে যেতে পারত। তাই তিনি তাদের যেতে দিলেন। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এই সম্মতির দোষ ধরে না, আয়াতও এ নিয়ে কোনো রায় দেয় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an then gives a long account of the departure and the road, part of it explicitly from al-Qurtubi following historical narrations: who carried the boy, how he was treated once out of his father's sight, and how a brother pleaded for him. No chain of narration appears in the text for any of it, the verse mentions none of it, and its events belong to 12:15. It is left aside here as story material, not as an explanation of these nine words.",
+            "bn": "এরপর মাআরিফুল কুরআন রওনা আর পথের এক লম্বা বিবরণ দেয়, যার একাংশ সরাসরি কুরতুবীর বরাতে, ঐতিহাসিক বর্ণনা অনুসরণ করে। কে ছেলেটাকে বয়ে নিয়েছিল, বাবার চোখের আড়ালে যাওয়ার পর তার সঙ্গে কেমন আচরণ হয়েছিল, কোন ভাই তার জন্য সুপারিশ করেছিল, এসব তাতে আছে। পাঠে এর কোনোটির পক্ষে বর্ণনাসূত্র নেই, আয়াতেও এর কিছুই নেই, আর এর ঘটনাগুলো ১২:১৫ আয়াতের অংশ। তাই এখানে এগুলোকে এই নয়টি শব্দের ব্যাখ্যা হিসেবে নয়, কাহিনি হিসেবেই পাশে রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength Is Not Safekeeping",
+          "bn": "শক্তি মানেই হেফাজত নয়"
+        },
+        "p": [
+          {
+            "en": "The verse speaks to anyone who has answered a worry with a show of strength. The father named a specific danger, the hour of inattention; the sons answered with their numbers. Strength and safekeeping are not the same thing, and a crowd can be distracted as easily as one person. A parent, a teacher or a friend who is told, I worry you will not notice, has been handed a real question. It deserves an honest answer about attention, not a reminder of how capable we are.",
+            "bn": "কেউ দুশ্চিন্তার কথা বললে যে শক্তি দেখিয়ে জবাব দেয়, এ আয়াত তার জন্যও। বাবা নির্দিষ্ট একটা বিপদের কথা বলেছিলেন, অমনোযোগের মুহূর্ত। ছেলেরা জবাব দিল নিজেদের সংখ্যা দেখিয়ে। শক্তি আর হেফাজত এক জিনিস নয়। একজন মানুষ যেমন অন্যমনস্ক হতে পারে, একটা ভিড়ও ঠিক তেমনি পারে। বাবা-মা, শিক্ষক বা বন্ধু, কাউকে যখন বলা হয়, ভয় হয় তুমি খেয়াল করবে না, তখন তাঁর হাতে আসলে একটা সত্যিকারের প্রশ্ন তুলে দেওয়া হয়। এর প্রাপ্য মনোযোগ নিয়ে সৎ জবাব, আমরা কত সক্ষম তার ফিরিস্তি নয়।"
+          },
+          {
+            "en": "The verse also speaks about the price of words. The brothers staked their own worth on a promise they did not mean to keep, and in the end the stake was collected. Before attaching our name to a guarantee, it is worth asking whether we would accept the verdict of our own sentence if things went wrong. A pledge made lightly to win someone's trust is never small, because the other person builds on it. Ya'qub (AS) built on this pledge, and the verses that follow show what it cost him.",
+            "bn": "কথার দাম নিয়েও আয়াতটি কিছু বলে। ভাইয়েরা এমন এক প্রতিশ্রুতির উপর নিজেদের মূল্য বাজি রেখেছিল, যা রাখার কোনো নিয়ত তাদের ছিল না। শেষ পর্যন্ত সেই বাজির দাম তাদের দিতেই হলো। কোনো কিছুর নিশ্চয়তা দিয়ে নিজের নাম জুড়ে দেওয়ার আগে নিজেকে জিজ্ঞেস করা ভালো: কাজটা ভেস্তে গেলে নিজের বাক্যের রায় কি আমি মেনে নেব? কারও আস্থা জিততে হালকাভাবে দেওয়া কথা কখনো ছোট নয়, কারণ অন্যজন তার উপর ভর করে। ইয়াকুব (আঃ) এই কথার উপর ভর করেছিলেন। পরের আয়াতগুলো দেখায়, তার জন্য তাঁকে কী মূল্য দিতে হয়েছিল।"
+          },
+          {
+            "en": "Two cautions close the reading. The verse describes what these brothers said, inside one family's story; it licenses nothing against any living person or community, and no reader may cast a sibling, a relative or a rival family as Yusuf's brothers on its strength. None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it, and none gives an occasion of revelation. What remains is the sentence itself, nine words that promised safety and in the end measured the men who spoke them.",
+            "bn": "দুটি সতর্কতা দিয়ে আলোচনা শেষ করা দরকার। এ আয়াত একটি পরিবারের কাহিনির ভেতরে এই ভাইদের মুখের কথার বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। এর জোরে কোনো পাঠক নিজের ভাই, আত্মীয় বা প্রতিপক্ষ পরিবারকে ইউসুফের ভাইদের জায়গায় বসাতে পারেন না। আর এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করে না, শানে নুযূলও উল্লেখ করে না। থেকে যায় বাক্যটা নিজেই। নয়টি শব্দ, যা নিরাপত্তার কথা দিয়েছিল, আর শেষে মেপে দিল তাদেরই, যারা কথাটা বলেছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "12:16": {
     "sections": [
       {

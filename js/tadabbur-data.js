@@ -45677,6 +45677,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be among the few who keep their sense and gently forbid wrong, beginning with yourself, and do not let the comfort you were given become the thing you follow.",
     "lessonBn": "যে অল্প কয়েকজন বোধ ধরে রাখে আর নরমভাবে অন্যায় থেকে বারণ করে, নিজেকে দিয়ে শুরু করে তাদের দলে থাকুন। আর আপনাকে দেওয়া আরাম যেন আপনার পথ ঠিক করে না দেয়।"
+  },
+  "12:14": {
+    "reflectionEn": "Nine words, spoken on the spot. A father has just named his fear: a wolf, and sons too busy to notice. The brothers answer at once: if a wolf eats him while we are a whole band, then we are losers indeed. They stake their own worth on the boy's safety, and they say it with all the confidence of numbers. A few verses later they will come home and claim exactly what they said could not happen while they stood together. The sentence meant to reassure becomes the measure they are weighed by. How often do I promise loudly, leaning on my strength? And how often do my own words later stand as the witness against me?",
+    "reflectionBn": "মাত্র নয়টি শব্দ, তাও মুখে মুখে দেওয়া জবাব। বাবা এইমাত্র নিজের ভয়ের কথা বলেছেন: নেকড়ে, আর কাজে ডুবে থাকা ছেলেরা, যারা টেরও পাবে না। ভাইয়েরা সঙ্গে সঙ্গে বলে ওঠে: আমরা এতজন থাকতে নেকড়ে যদি ওকে খেয়ে ফেলে, তাহলে তো আমরা একেবারেই অপদার্থ। ছেলেটার নিরাপত্তার সঙ্গে তারা নিজেদের দামটাই বাজি রাখে, আর বলে দলের জোরে পুরো ভরসা রেখে। কয়েক আয়াত পরেই তারা ঘরে ফিরে ঠিক সেই দাবিটাই করবে, যা তাদের সবাই থাকতে ঘটতেই পারে না বলে তারা জানিয়েছিল। আশ্বাস দিতে বলা বাক্যটাই শেষে তাদের মাপার দাঁড়িপাল্লা হয়ে যায়। আমি কতবার নিজের শক্তির ভরসায় জোর গলায় কথা দিই? আর কতবার আমার নিজের কথাই পরে আমার বিরুদ্ধে সাক্ষী হয়ে দাঁড়ায়?",
+    "pointsEn": [
+      "What promise have I made lately that rested more on how strong I felt than on what I actually meant to do?",
+      "When someone tells me a fear about me, do I answer the fear honestly, or simply talk it down?",
+      "Which of my own words would stand against me if they were read back to me today?",
+      "Have I ever used the weight of a group, a family, a team or a crowd, to make a doubtful thing sound safe?",
+      "What has been placed in my care this week, and what would honest attention to it look like?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি এমন কোন কথা দিয়েছি, যার পেছনে আমার আসল নিয়তের চেয়ে নিজেকে শক্তিশালী মনে হওয়ার ভাবটাই বেশি ছিল?",
+      "কেউ যখন আমাকে নিয়ে তার কোনো ভয়ের কথা বলে, আমি কি সেই ভয়ের সৎ জবাব দিই, নাকি কথার জোরে চাপা দিয়ে দিই?",
+      "আজ যদি আমার নিজের বলা কথাগুলো আমাকে পড়ে শোনানো হয়, তার কোনটা আমার বিরুদ্ধে দাঁড়াবে?",
+      "সন্দেহজনক কোনো কিছুকে নিরাপদ দেখাতে আমি কি কখনো দল, পরিবার, সঙ্গী বা ভিড়ের ভার কাজে লাগিয়েছি?",
+      "এ সপ্তাহে কী আমার দায়িত্বে রাখা হয়েছে, আর তার দিকে সত্যিকারের মনোযোগ দেওয়া দেখতে কেমন?"
+    ],
+    "lessonEn": "Promise only what you mean to keep, and do not lean on numbers or strength to silence someone's honest fear; your own words may one day be your measure.",
+    "lessonBn": "যা রাখার নিয়ত আছে শুধু সেটুকুই কথা দিন। কারও সৎ ভয়কে দলের সংখ্যা বা শক্তির জোরে চাপা দেবেন না, কারণ একদিন আপনার নিজের কথাতেই আপনাকে মাপা হতে পারে।"
   }
 };
 
