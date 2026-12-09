@@ -51131,6 +51131,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Carry with patience what has already come to you, and lean on your Lord for what is still to come; these are the two marks of the workers promised Paradise.",
     "lessonBn": "যা এসে গেছে তা সবরের সঙ্গে বহন করুন, আর যা সামনে আসছে তার জন্য আপনার রবের উপর ভর করুন। জান্নাতের প্রতিশ্রুতি পাওয়া আমলকারীদের চিহ্ন এই দুটোই।"
+  },
+  "29:67": {
+    "reflectionEn": "A town no raider entered, while all around it tribes plundered each other and people were carried off. Those who lived inside that safety asked for a sign, and this verse points them to the one they were standing in: have they not seen? Safety is the easiest favour to stop seeing. It makes no noise and asks for nothing, so it passes for the way things simply are. The verse then sets two misplaced acts side by side: belief given to what is empty, and denial given to a gift. It is a mirror. What safety do I wake inside each day without counting it as a gift? And what proof am I still waiting to see that I have been living in all along?",
+    "reflectionBn": "একটা শহর, যেখানে কোনো লুটেরা ঢুকত না। অথচ তার চারপাশে গোত্রগুলো একে অপরকে লুট করত, মানুষকে ধরে নিয়ে যাওয়া হতো। সেই নিরাপত্তার ভেতরে যারা বাস করত, তারাই নিদর্শন দাবি করে বসল। আয়াতটি তাদের চোখ ফিরিয়ে দেয় সেই নিদর্শনের দিকে, যার ভেতরে তারা নিজেরাই দাঁড়িয়ে: তারা কি দেখে না? নিরাপত্তা এমন নিয়ামত, যা সবচেয়ে সহজে চোখের আড়ালে চলে যায়। তার কোনো শব্দ নেই, সে কিছু চায়ও না, তাই মনে হয় দুনিয়ার নিয়মই বুঝি এমন। এরপর আয়াত পাশাপাশি রাখে দুটি ভুল জায়গায় রাখা কাজ: ঈমান দেওয়া হচ্ছে ফাঁপা জিনিসকে, আর অস্বীকার করা হচ্ছে দানকে। এ আয়াত এক আয়না। রোজ কোন নিরাপত্তার ভেতরে আমি ঘুম ভেঙে উঠি, অথচ তাকে দান বলে গুনি না? আর প্রমাণ হিসেবে এমন কী দেখার অপেক্ষায় আছি, যার ভেতরে আমি এতদিন ধরে বেঁচেই আছি?",
+    "pointsEn": [
+      "Which kinds of safety in my life, a door that locks, a quiet street, a steady income, have I stopped noticing because they never fail?",
+      "When I ask Allah for a sign or a proof, have I first looked at what He has already placed around me?",
+      "When I am afraid, where does my trust actually rest: on Him, or on things that cannot carry its weight?",
+      "Have I ever used fear of what people might do to me as an excuse for not doing what I know is right?",
+      "What would thanking Allah for my safety look like this week, beyond saying the words?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন কোন নিরাপত্তা, তালা দেওয়া দরজা, শান্ত রাস্তা, নিয়মিত রোজগার, কখনো ব্যর্থ হয় না বলে আমি আর খেয়ালই করি না?",
+      "আল্লাহর কাছে নিদর্শন বা প্রমাণ চাওয়ার আগে, তিনি আমার চারপাশে যা আগেই রেখে দিয়েছেন, তার দিকে কি একবার তাকিয়েছি?",
+      "ভয় পেলে আমার ভরসা আসলে কোথায় গিয়ে দাঁড়ায়: তাঁর উপর, নাকি এমন জিনিসের উপর, যা সেই ভার বইতে পারে না?",
+      "মানুষ আমার কী ক্ষতি করবে, এই ভয়কে কি কখনো অজুহাত বানিয়েছি, যে কাজকে সঠিক বলে জানি তা না করার জন্য?",
+      "মুখে বলার বাইরে, এ সপ্তাহে নিরাপত্তার জন্য আল্লাহর শোকর আদায় করার চেহারাটা কেমন হবে?"
+    ],
+    "lessonEn": "Notice the safety you live inside as a gift from Allah, thank Him for it by worshipping Him alone, and do not hand your belief to what is empty.",
+    "lessonBn": "যে নিরাপত্তার ভেতরে আপনি বাস করেন, তাকে আল্লাহর দান বলে চিনুন। একমাত্র তাঁরই ইবাদত করে তাঁর শোকর আদায় করুন, আর ফাঁপা কোনো কিছুর হাতে নিজের ঈমান তুলে দেবেন না।"
   }
 };
 

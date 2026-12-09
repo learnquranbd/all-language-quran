@@ -4455,6 +4455,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "29:67": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sign Already Underfoot",
+          "bn": "পায়ের নিচেই নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "The two verses just before it are set at sea. When they board a ship, 29:65 says, they call on Allah, sincere to Him in religion; when He delivers them to land, at once they associate others with Him. 29:66 follows: so that they will deny what We have granted them, and they will enjoy themselves, but they are going to know. This verse stays on land. It opens with a question, a-wa-lam yaraw, have they not seen, and what it asks them to look at is the ground they live on.",
+            "bn": "ঠিক আগের দুটি আয়াতের দৃশ্য সমুদ্রে। ২৯:৬৫ বলছে, তারা যখন নৌযানে চড়ে, তখন দ্বীনকে আল্লাহর জন্য খাঁটি করে তাঁকেই ডাকে। আর তিনি যখন তাদের নিরাপদে ডাঙায় পৌঁছে দেন, অমনি তারা শরীক করে বসে। ২৯:৬৬ যোগ করে: যার ফলে আমার দানকে তারা অস্বীকার করে আর ভোগে ডুবে থাকে, শীঘ্রই তারা জানতে পারবে। এই আয়াত কিন্তু ডাঙাতেই থাকে। শুরু হয় প্রশ্ন দিয়ে, আওয়া লাম ইয়ারাও, তারা কি দেখে না? আর যে জিনিসের দিকে সে তাকাতে বলে, তা তাদের নিজেদের বসবাসের মাটি।"
+          },
+          {
+            "en": "At-Tabari names who is being asked. Allah, he writes, is reminding these mushrikun of Quraysh, who said why is a sign not sent down to him from his Lord, of the favour He singled them out with above all other people, even as they denied that favour and set up gods and rivals in His worship. Their demand stands at 29:50. Qatada, in at-Tabari, puts the reply in a line: there was a sign for them in that, that people were raided and snatched away while they were safe. The Muyassar glosses the opening verb as have they not witnessed: this is something seen, not something reported.",
+            "bn": "কাকে প্রশ্ন করা হচ্ছে, তাবারী তা বলে দেন। তাঁর ভাষায়, আল্লাহ এখানে কুরাইশের এই মুশরিকদের মনে করিয়ে দিচ্ছেন সেই নিয়ামতের কথা, যা দিয়ে তিনি বাকি সব মানুষের মধ্যে কেবল তাদেরই বিশেষ করেছেন। এরাই বলেছিল, তার রবের পক্ষ থেকে তার উপর কোনো নিদর্শন নাযিল হয় না কেন। অথচ সেই নিয়ামতকেই তারা অস্বীকার করত, আর তাঁর ইবাদতে দেবতা ও সমকক্ষ দাঁড় করাত। তাদের সেই দাবি আছে ২৯:৫০ আয়াতে। তাবারীর বর্ণনায় কাতাদা জবাবটা এক কথায় বলে দেন: এর মধ্যেই তাদের জন্য নিদর্শন ছিল, মানুষের উপর হামলা হতো, তাদের ছিনিয়ে নেওয়া হতো, আর এরা থাকত নিরাপদে। মুয়াসসার শুরুর ক্রিয়াটির ব্যাখ্যা দেয় 'তারা কি প্রত্যক্ষ করেনি' বলে: এ চোখে দেখা জিনিস, শোনা খবর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Closed to Raiders, Safe Within",
+          "bn": "হামলাকারীর জন্য বন্ধ, ভেতরে নিরাপদ"
+        },
+        "p": [
+          {
+            "en": "Haraman aminan: a sanctuary, secure. At-Tabari reads each word by what it did. Haram: Allah made their town forbidden ground, barring people from entering it with a raid or in war. Amin: whoever lived there was safe in it, and found shelter in it from captivity and from fear, which other people did not escape. The place is called safe, though it is the people inside it who are safe; it is described by what it gives. Ibn Zayd, quoted by al-Qurtubi, names it plainly: it is Makkah, they are Quraysh, and Allah made them safe in it.",
+            "bn": "হারামান আমিনান: নিরাপদ হারাম। তাবারী দুটি শব্দই পড়েন তাদের কাজ দিয়ে। হারাম মানে, আল্লাহ তাদের শহরকে নিষিদ্ধ এলাকা বানিয়েছেন, হামলা বা যুদ্ধ নিয়ে সেখানে ঢোকা মানুষের জন্য নিষেধ করেছেন। আমিন মানে, সেখানে যে বাস করত সে নিরাপদ থাকত, বন্দিত্ব আর ভয় থেকে সেখানে আশ্রয় পেত, যা থেকে অন্য মানুষেরা রেহাই পেত না। আয়াত নিরাপদ বলছে জায়গাটিকে, অথচ নিরাপদ আসলে তার ভেতরের মানুষ। জায়গার পরিচয় এখানে সে যা দেয় তা দিয়ে। কুরতুবী ইবন যায়দের কথা আনেন, যিনি সোজাসুজি নাম বলে দেন: এ হলো মক্কা, তারা কুরাইশ, আর আল্লাহ সেখানে তাদের নিরাপদ রেখেছেন।"
+          },
+          {
+            "en": "Ibn Kathir describes the sanctuary in the language of two other verses. Allah made it for people alike, the resident and the visitor from outside, the wording of 22:25; and whoever enters it is safe, the wording of 3:97. Quraysh, he says, lived in great security. The Muyassar spells out what that security covered: the people of Makkah were safe there in their lives and their goods. And 28:57 uses the very pair haraman aminan, have We not established for them a safe sanctuary, in a verse that answers a fear.",
+            "bn": "ইবন কাসীর হারামের বর্ণনা দেন অন্য দুটি আয়াতের ভাষায়। আল্লাহ একে মানুষের জন্য সমান করেছেন, সেখানে অবস্থানকারী আর বাইরে থেকে আসা, উভয়ের জন্য; এ ২২:২৫ আয়াতের শব্দ। আর যে তাতে প্রবেশ করে সে নিরাপদ; এ ৩:৯৭ আয়াতের শব্দ। তাঁর কথায়, কুরাইশ ছিল বিরাট নিরাপত্তার মধ্যে। সেই নিরাপত্তা কতদূর ছড়ানো, মুয়াসসার তা খুলে বলে: মক্কার মানুষ সেখানে জান ও মাল দুদিকেই নিরাপদ ছিল। আর ২৮:৫৭ আয়াতে হুবহু এই জোড়া শব্দ, হারামান আমিনান, এসেছে: আমি কি তাদের জন্য এক নিরাপদ হারাম প্রতিষ্ঠা করিনি? সে আয়াত এসেছে একটা ভয়ের জবাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Snatched From All Around",
+          "bn": "চারপাশ থেকে ছিনিয়ে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-yutakhattafu n-nasu min hawlihim: while people are being snatched away all around them. The verb names nobody doing the snatching; the commentators supply who it was. At-Tabari: the people around them were stripped away by killing and by captivity. Ad-Dahhak, in al-Qurtubi: they killed each other and took each other captive. Al-Baghawi names the people as the Arabs, capturing each other, while the people of Makkah were safe. Al-Qurtubi adds that khatf is taking quickly, and points back to what he wrote under al-Qasas.",
+            "bn": "ওয়া ইউতাখাত্তাফুন নাসু মিন হাওলিহিম: অথচ তাদের চারপাশ থেকে মানুষকে ছিনিয়ে নেওয়া হচ্ছে। কে ছিনিয়ে নিচ্ছে, ক্রিয়াটি তা বলে না। সেই শূন্যস্থান পূরণ করেন তাফসীরকারেরা। তাবারী বলেন, চারপাশের মানুষকে হত্যা আর বন্দি করে কেড়ে নেওয়া হতো। কুরতুবীতে দাহহাক বলেন, তারা একে অপরকে হত্যা করত, একে অপরকে বন্দি করত। বাগাভী মানুষগুলোর পরিচয় দেন: আরবরা, যারা একে অপরকে বন্দি করত, আর মক্কার লোকেরা থাকত নিরাপদে। কুরতুবী যোগ করেন, খাতফ মানে দ্রুত ধরে নেওয়া, আর এ নিয়ে সূরা কাসাসে তিনি যা লিখেছেন, সেদিকে ইঙ্গিত করেন।"
+          },
+          {
+            "en": "The Muyassar draws the line on the map: the people round about were outside the sanctuary, snatched and not safe. Ibn Kathir pictures the bedouin around them plundering and killing each other, and sets beside the verse the whole of Surat Quraysh, 106:1 to 106:4, which ends: let them worship the Lord of this House, who has fed them against hunger and made them safe from fear. As-Sa'di sees both halves: its people in safety, ease and provision, those around them snatched and afraid. Will they not, he asks, worship Him who fed them and made them safe?",
+            "bn": "মুয়াসসার মানচিত্রে দাগ টেনে দেয়: চারপাশের মানুষ ছিল হারামের বাইরে, তাদের ছিনিয়ে নেওয়া হতো, তারা নিরাপদ ছিল না। ইবন কাসীর ছবি আঁকেন চারপাশের বেদুইনদের, যারা একে অপরকে লুট করত, হত্যা করত। আয়াতের পাশে তিনি রাখেন পুরো সূরা কুরাইশ, ১০৬:১ থেকে ১০৬:৪, যার শেষ কথা: তারা যেন এই ঘরের রবের ইবাদত করে, যিনি তাদের ক্ষুধায় খাবার দিয়েছেন আর ভয় থেকে নিরাপদ করেছেন। সা'দী ছবির দুই দিকই দেখান: ভেতরের মানুষ নিরাপত্তা, সচ্ছলতা আর রিযিকের মধ্যে, চারপাশের মানুষ ছিনতাই আর ভয়ের মধ্যে। তারপর তিনি প্রশ্ন তোলেন: যিনি তাদের খাবার দিলেন আর নিরাপদ করলেন, তারা কি তাঁর ইবাদত করবে না?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Excuse Already Answered",
+          "bn": "আগেই জবাব পাওয়া অজুহাত"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, citing Ruh al-Ma'ani, gives the setting it sees behind the verse. Some disbelievers of Makkah, it says, offered a plea: though they accepted Islam as the true faith, converting would risk their lives, because the Arabs, set against Islam, would fall on them and kill them. 28:57 puts the same fear into words: if we were to follow the guidance with you, we would be swept from our land. The verb there, nutakhattaf, comes from the same root as yutakhattafu here.",
+            "bn": "মাআরিফুল কুরআন রূহুল মাআনীর বরাতে আয়াতের পেছনের প্রেক্ষাপট তুলে ধরে। তার বর্ণনায়, মক্কার কিছু কাফির একটা অজুহাত দিত। ইসলামকে সত্য দ্বীন বলে তারা মানত ঠিকই, কিন্তু ইসলাম গ্রহণ করলে জীবনের ঝুঁকি নিতে হবে। আরবরা তো ইসলামের ঘোর বিরোধী, মুসলমান হলেই তারা ঝাঁপিয়ে পড়ে মেরে ফেলবে। ২৮:৫৭ আয়াত এই ভয়কেই ভাষা দেয়: আমরা যদি তোমার সাথে হিদায়াতের অনুসরণ করি, তাহলে আমাদের দেশ থেকে আমাদের ছিনিয়ে নেওয়া হবে। সেখানকার ক্রিয়া নুতাখাত্তাফ, আর এখানকার ইউতাখাত্তাফু, দুটোরই ধাতু এক।"
+          },
+          {
+            "en": "The answer, in Ma'arif's account, is that the excuse was hollow. Allah had given the Makkans an honour no other people had: the whole land of Makkah was a haram, and all Arabs respected it, believers or not. Killing was not allowed there, nor hunting, nor cutting its trees, and any stranger who entered was secure. Read with that plea in mind, the verse turns the fear around. The snatching they dreaded if they believed had always fallen on others, outside the boundary, while they were kept safe.",
+            "bn": "মাআরিফের বর্ণনায় জবাব হলো, অজুহাতটা ছিল ফাঁকা। আল্লাহ মক্কাবাসীকে এমন সম্মান দিয়েছিলেন, যা আর কোনো জাতির ছিল না। মক্কার পুরো ভূমিই হারাম, আর মুমিন হোক বা কাফির, সব আরবই তাকে সম্মান করত। সেখানে হত্যা চলত না, শিকারও না, গাছ কাটাও না। কোনো অচেনা লোক ঢুকলেও তার জান থাকত পুরোপুরি নিরাপদ। এই অজুহাত মাথায় রেখে পড়লে আয়াতটি ভয়টাকেই উল্টে দেয়। ঈমান আনলে যে ছিনতাইয়ের ভয় তারা পেত, তা তো বরাবর ঘটেছে অন্যদের বেলায়, সীমানার বাইরে। আর তাদের রাখা হয়েছে সুরক্ষিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rescued on Land as Well",
+          "bn": "ডাঙাতেও উদ্ধার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reads the verse as a reminder with a purpose. Allah reminded them of this favour, he says, so that they would yield to Him in obedience: He made them a safe sanctuary where they were secure from captivity, raiding and killing. Then comes the sharpest point made on this verse. He rescued them on land as He rescued them at sea, al-Qurtubi writes, yet on land they associated partners with Him and at sea they did not. This, he says, is a wonder at the contradiction in their states.",
+            "bn": "কুরতুবী আয়াতটিকে পড়েন উদ্দেশ্যসহ স্মরণ হিসেবে। তাঁর কথায়, আল্লাহ তাদের এই নিয়ামতের কথা মনে করিয়ে দিলেন, যেন তারা আনুগত্যে তাঁর সামনে মাথা নোয়ায়: তিনি তাদের জন্য নিরাপদ হারাম বানিয়েছেন, যেখানে তারা বন্দিত্ব, হামলা আর হত্যা থেকে নিরাপদ ছিল। এরপর আসে এ আয়াত নিয়ে সবচেয়ে ধারালো কথাটি। কুরতুবী লেখেন, তিনি যেভাবে তাদের সমুদ্রে উদ্ধার করেছেন, সেভাবে ডাঙাতেও উদ্ধার করেছেন। অথচ ডাঙায় তারা শিরক করে, সমুদ্রে করে না। তাঁর ভাষায়, এ হলো তাদের অবস্থার স্ববিরোধ দেখে বিস্ময়।"
+          },
+          {
+            "en": "The sea scene needs no retelling; only its shape matters. At sea, with death close, they called on Allah alone. Back on land they returned to their partners. Read through al-Qurtubi, the land was never neutral ground: the sanctuary they came home to was itself a rescue, renewed every day. Ma'arif al-Qur'an draws a similar line from the verses before. They accepted Allah as the sole Creator and master of everything, as 29:61 and 29:63 report, and knew that only He brought them safely out of calamity; once delivered, they went back to their idols.",
+            "bn": "সমুদ্রের দৃশ্যটি নতুন করে বলার দরকার নেই, এখানে শুধু তার গড়নটুকু কাজে লাগে। সমুদ্রে, মৃত্যু যখন কাছে, তারা কেবল আল্লাহকেই ডেকেছে। ডাঙায় ফিরে আবার গেছে শরীকদের কাছে। কুরতুবীর চোখে দেখলে ডাঙা কখনোই নিরপেক্ষ জমি ছিল না। যে হারামে তারা ফিরে আসত, সেটাই ছিল উদ্ধার, যা রোজ নতুন করে ঘটত। মাআরিফুল কুরআনও আগের আয়াতগুলো থেকে প্রায় একই রেখা টানে। তারা আল্লাহকে একমাত্র স্রষ্টা ও সবকিছুর মালিক বলে মানত, যেমন ২৯:৬১ ও ২৯:৬৩ জানায়। তারা জানত, বিপদ থেকে নিরাপদে বের করে আনেন কেবল তিনিই। তবু রেহাই পেলেই ফিরে যেত মূর্তির কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Falsehood Believed, Favour Denied",
+          "bn": "মিথ্যায় ঈমান, দানে অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "Then the turn: a-fa-bil-batili yu'minuna wa-bi-ni'mati llahi yakfurun, do they then believe in falsehood and disbelieve in the favour of Allah? At-Tabari reads it: do they, by associating partners with Allah, affirm that idols are gods, and deny the favour He singled them out with, their town made a safe sanctuary? Qatada, in at-Tabari, glosses the two words: al-batil is shirk, and yakfurun means they deny. 29:52 has nearly the same pair, those who believed in falsehood and disbelieved in Allah. There the denial is aimed at Allah; here, at His favour.",
+            "bn": "তারপর মোড়: আফাবিল বাতিলি ইউমিনূনা ওয়া বিনিমাতিল্লাহি ইয়াকফুরূন, তবে কি তারা মিথ্যায় ঈমান আনে আর আল্লাহর নিয়ামতকে অস্বীকার করে? তাবারী এভাবে পড়েন: আল্লাহর সাথে শরীক করে তারা কি মূর্তিকে উপাস্য বলে মেনে নেয়, আর তিনি যে নিয়ামত দিয়ে তাদের বিশেষ করেছেন, তাদের শহরকে নিরাপদ হারাম বানিয়েছেন, তা অস্বীকার করে? তাবারীতে কাতাদা দুটি শব্দের ব্যাখ্যা দেন: বাতিল মানে শিরক, আর ইয়াকফুরূন মানে তারা অস্বীকার করে। ২৯:৫২ আয়াতে প্রায় একই জোড়া আছে: যারা মিথ্যায় ঈমান আনে আর আল্লাহকে অস্বীকার করে। সেখানে অস্বীকারের লক্ষ্য আল্লাহ, এখানে তাঁর নিয়ামত।"
+          },
+          {
+            "en": "The article on 29:52 already gathers what al-batil names, and the glosses on this verse run the same way: shirk for Qatada and the Muyassar, Iblis for Yahya ibn Sallam in al-Qurtubi, idols and Satan for al-Baghawi, and for as-Sa'di the shirk and the false words and deeds they lived by. The favour itself is read in widening circles, and the commentators do not settle on a single reading. For at-Tabari and the Muyassar it is the sanctuary He singled them out with.",
+            "bn": "বাতিল বলতে কী বোঝায়, ২৯:৫২ আয়াতের প্রবন্ধে তা আগেই জড়ো করা আছে। এ আয়াতের ব্যাখ্যাও একই পথে চলে: কাতাদা আর মুয়াসসারের কাছে শিরক, কুরতুবীতে ইয়াহইয়া ইবন সাল্লামের কাছে ইবলীস, বাগাভীর কাছে মূর্তি আর শয়তান, আর সা'দীর কাছে সেই শিরক এবং বাতিল কথা ও কাজ, যার উপর তারা চলত। নিয়ামত শব্দের ব্যাখ্যা কিন্তু ক্রমে বড় বৃত্তে ছড়ায়, আর তাফসীরকারেরা কোনো একটি অর্থে এসে থামেন না। তাবারী ও মুয়াসসারের কাছে এ হলো সেই হারাম, যা দিয়ে তিনি তাদের বিশেষ করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi collects more. Ibn 'Abbas (RA): Allah's 'afiya, well-being. Ibn Shajara: His gift and kindness. Ibn Sallam: the guidance the Prophet ﷺ brought. An-Naqqash, as al-Qurtubi relates, makes it His feeding them against hunger and securing them from fear, the words of 106:4. Al-Baghawi reads it widest: the favour is Muhammad ﷺ and Islam. The readings sit side by side, and this article does not choose between them; each names something these people were given and answered with denial.",
+            "bn": "কুরতুবী আরও কয়েকটি মত জড়ো করেন। ইবন আব্বাস (রাঃ): আল্লাহর আফিয়াত, অর্থাৎ সুস্থ ও নিরাপদ থাকা। ইবন শাজারা: তাঁর দান ও অনুগ্রহ। ইবন সাল্লাম: নবী ﷺ যে হিদায়াত নিয়ে এসেছেন। কুরতুবী নাক্কাশের মতও বর্ণনা করেন: ক্ষুধায় তাদের খাবার দেওয়া আর ভয় থেকে নিরাপদ রাখা, যা ১০৬:৪ আয়াতের শব্দ। বাগাভী সবচেয়ে বড় পরিসরে পড়েন: নিয়ামত হলেন মুহাম্মাদ ﷺ এবং ইসলাম। মতগুলো পাশাপাশি থাকে, এ প্রবন্ধ কোনোটিকে বেছে নেয় না। প্রতিটিই এমন কিছুর নাম, যা এরা পেয়েছিল আর জবাবে দিয়েছিল অস্বীকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wonder in a Question's Shape",
+          "bn": "প্রশ্নের আকারে বিস্ময়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi names the kind of question this is. It asks for no information; it is ta'ajjub wa-inkar, wonder and rebuke, he says, set out in the form of a question. As-Sa'di voices the wonder. Where did their minds go, he asks, and how was their understanding stripped away, that they preferred misguidance to guidance, falsehood to truth and wretchedness to felicity, and became the most wrongful of creation? His last phrase reaches into 29:68: who does more wrong than he who invents a lie about Allah or denies the truth when it has come to him?",
+            "bn": "এটা কোন ধরনের প্রশ্ন, কুরতুবী তা বলে দেন। এ প্রশ্ন কোনো তথ্য জানতে চায় না। তাঁর ভাষায়, এ হলো তাআজ্জুব ওয়া ইনকার, বিস্ময় আর ভর্ৎসনা, যা প্রশ্নের আকারে বেরিয়ে এসেছে। সা'দী সেই বিস্ময়কে ভাষা দেন। তিনি জিজ্ঞেস করেন, তাদের বুদ্ধি কোথায় গেল, বিবেক কীভাবে খসে পড়ল, যে তারা হিদায়াতের বদলে গোমরাহি, সত্যের বদলে মিথ্যা, সৌভাগ্যের বদলে দুর্ভাগ্য বেছে নিল, আর হয়ে গেল সৃষ্টির মধ্যে সবচেয়ে বড় যালিম? তাঁর শেষ কথাটি গিয়ে মেশে ২৯:৬৮ আয়াতে: যে আল্লাহর নামে মিথ্যা রচনা করে, কিংবা সত্য আসার পর তাকে অস্বীকার করে, তার চেয়ে বড় যালিম আর কে?"
+          },
+          {
+            "en": "What should the favour have drawn from them? At-Tabari answers in the sentence that names it: that they should thank Him for it and give up their disbelief. Ibn Kathir builds his rebuke on the same word. Was their thanks for this great favour, he asks, to associate partners with Him, worship idols and rivals beside Him, and exchange the favour of Allah for disbelief, in the words of 14:28? What befitted them, he says, was sincere worship of Allah alone, belief in the Messenger ﷺ, and honour and reverence for him.",
+            "bn": "এই নিয়ামত তাদের কাছে কী দাবি করত? যে বাক্যে তাবারী নিয়ামতের কথা বলেন, সেখানেই জবাবও দেন: তারা যেন এর জন্য তাঁর শোকর আদায় করে, আর কুফরি ছেড়ে দেয়। ইবন কাসীর তাঁর ভর্ৎসনা দাঁড় করান এই শোকর শব্দের উপরেই। তিনি প্রশ্ন করেন, এত বড় নিয়ামতের শোকর কি এই যে তারা তাঁর সাথে শরীক করবে, তাঁর পাশাপাশি মূর্তি আর সমকক্ষের ইবাদত করবে, আর ১৪:২৮ আয়াতের ভাষায় আল্লাহর নিয়ামতের বদলে কুফরি বেছে নেবে? তাঁর মতে তাদের জন্য যা শোভন ছিল, তা হলো একমাত্র আল্লাহর খাঁটি ইবাদত, রাসূল ﷺ-এর প্রতি ঈমান, আর তাঁকে সম্মান ও শ্রদ্ধা করা।"
+          },
+          {
+            "en": "Instead, Ibn Kathir goes on, they denied him, fought him and drove him out from among them. So Allah took from them the favour He had given. Some of them were killed at Badr, the upper hand passed to Allah, His Messenger and the believers, and Allah opened Makkah to His Messenger and humbled them. He tells this as the history of that generation of Quraysh, and it is reported here only as that: what happened to the people the verse first addressed.",
+            "bn": "ইবন কাসীর বলে চলেন, তারা বরং তাঁকে মিথ্যাবাদী বলল, তাঁর বিরুদ্ধে লড়ল, নিজেদের মাঝখান থেকে তাঁকে বের করে দিল। তাই আল্লাহ যে নিয়ামত তাদের দিয়েছিলেন, তা কেড়ে নিলেন। বদরে তাদের কিছু লোক নিহত হলো, ক্ষমতা চলে গেল আল্লাহ, তাঁর রাসূল আর মুমিনদের হাতে, আর আল্লাহ তাঁর রাসূলের জন্য মক্কা জয় করে দিলেন, তাদের মাথা নত করে দিলেন। ইবন কাসীর এটা বলেন কুরাইশের সেই প্রজন্মের ইতিহাস হিসেবে, আর এখানেও তা কেবল সেভাবেই আসছে: আয়াত প্রথম যাদের সম্বোধন করেছিল, তাদের কী হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safety That Makes No Noise",
+          "bn": "নিঃশব্দ নিরাপত্তা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the idolaters of Quraysh in the Prophet's ﷺ time, what they were given and what they did with it, and what it says of them it says of them. It licenses nothing against any living person or community, and gives no one a warrant to call another people ungrateful or their safety undeserved. None of the commentaries consulted here attaches a hadith or an occasion of revelation to the verse; what they offer is the reading of its words and the history of those it addressed.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগের কুরাইশ মুশরিকদের কথা বলে: তাদের কী দেওয়া হয়েছিল, আর তা নিয়ে তারা কী করেছিল। তাদের সম্পর্কে যা বলে, তা তাদেরই সম্পর্কে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। অন্য কোনো জাতিকে অকৃতজ্ঞ বলার, কিংবা তারা নিজেদের নিরাপত্তার যোগ্য নয় বলার অধিকারও কাউকে দেয় না। এখানে দেখা তাফসীরগুলোর কোনোটিই এ আয়াতের সাথে কোনো হাদীস বা শানে নুযূল জুড়ে দেয়নি। তারা দেয় শব্দের ব্যাখ্যা, আর যাদের উদ্দেশে আয়াত এসেছিল তাদের ইতিহাস।"
+          },
+          {
+            "en": "For the reader the verse works by turning the eyes. The sign Quraysh asked for was the ground they woke on, and it went unseen because it never failed. Safety is like that. A door that locks, a road travelled without fear, a night without alarm: none of these announces itself, and each is easily taken as simply how things are. Have they not seen, the verse asks, and the question still finds anyone who asks Allah for proof while standing inside His gifts.",
+            "bn": "পাঠকের জন্য আয়াতটি কাজ করে চোখ ফিরিয়ে দিয়ে। কুরাইশ যে নিদর্শন চেয়েছিল, তা ছিল সেই মাটি, যার উপর রোজ তাদের ঘুম ভাঙত। কখনো ব্যর্থ হয়নি বলেই তা চোখে পড়েনি। নিরাপত্তা এমনই। তালা দেওয়া দরজা, ভয় ছাড়া পার হওয়া রাস্তা, আতঙ্কহীন রাত: এর কোনোটিই নিজের কথা ঘোষণা করে না, তাই সহজেই মনে হয় দুনিয়া বুঝি এমনই। তারা কি দেখে না, আয়াত জিজ্ঞেস করে। প্রশ্নটা আজও গিয়ে পৌঁছায় তার কাছে, যে আল্লাহর দানের ভেতরে দাঁড়িয়ে তাঁর কাছে প্রমাণ চায়।"
+          },
+          {
+            "en": "The commentators who read the favour widely hand the reader a wider mirror: well-being, kindness, guidance, food and safety, and Islam itself are all named among the favours here. The answer the verse looks for is the one at-Tabari and Ibn Kathir name, thanks, shown by worshipping Him alone, and 106:3 gives it as a command: let them worship the Lord of this House. Belief belongs with the Giver, not with what can give nothing.",
+            "bn": "যে তাফসীরকারেরা নিয়ামতকে বড় পরিসরে পড়েন, তাঁরা পাঠকের হাতে আরও বড় আয়না তুলে দেন: সুস্থতা, অনুগ্রহ, হিদায়াত, খাবার ও নিরাপত্তা, আর স্বয়ং ইসলাম, সবই এখানে নিয়ামতের তালিকায়। আয়াত যে জবাব চায়, তাবারী ও ইবন কাসীর তার নাম বলেন: শোকর, যা প্রকাশ পায় একমাত্র তাঁর ইবাদতে। ১০৬:৩ আয়াত সেটাকে আদেশের রূপ দেয়: তারা যেন এই ঘরের রবের ইবাদত করে। ঈমানের জায়গা দাতার কাছে, যে কিছুই দিতে পারে না তার কাছে নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "29:69": {
     "sections": [
       {
