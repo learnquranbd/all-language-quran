@@ -43359,6 +43359,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Deliver the truth fully and kindly, then leave hearts and their reckoning to Allah, for you were not made anyone's keeper.",
     "lessonBn": "সত্যটা পুরোপুরি আর নরমভাবে পৌঁছে দিন, তারপর অন্তর আর তার হিসাব আল্লাহর হাতে ছেড়ে দিন। আপনাকে কারও পাহারাদার বানানো হয়নি।"
+  },
+  "6:74": {
+    "reflectionEn": "Ibrahim's first recorded argument in this surah is not with a king or a crowd. It is with his own father. Do you take idols as gods? I see you and your people in plain error. The words are direct, and they do not blur what is true to keep the peace. Yet elsewhere the Quran lets us hear the same son say O my father again and again, wish him peace, and promise to pray for him. Clarity and tenderness come from the same mouth. That is the hard part for me. With the people closest to me, do I soften the truth until it disappears, or say it so sharply that no one can bear to hear it?",
+    "reflectionBn": "এই সূরায় ইবরাহীম (আঃ)-এর প্রথম যে তর্কের কথা আসে, তা কোনো রাজা বা জনতার সঙ্গে নয়। তা নিজের বাবার সঙ্গে। আপনি কি মূর্তিগুলোকে ইলাহ বানিয়ে নিয়েছেন? আমি তো আপনাকে আর আপনার জাতিকে স্পষ্ট গোমরাহিতে দেখছি। কথাগুলো সোজা। শান্তি রক্ষার জন্য সত্যকে তিনি ঝাপসা করেননি। অথচ কুরআনের অন্য জায়গায় শুনি, এই ছেলেই বারবার ডাকছেন, হে আমার বাবা। বাবাকে সালাম দিচ্ছেন, তাঁর জন্য দোয়া করার কথা দিচ্ছেন। স্পষ্টতা আর কোমলতা একই মুখ থেকে বেরিয়েছে। আমার জন্য কঠিন জায়গাটা এখানেই। সবচেয়ে কাছের মানুষদের সঙ্গে আমি কি সত্যকে এত নরম করি যে শেষে তা হারিয়েই যায়? নাকি এত কড়া করে বলি যে কেউ শুনতেই পারে না?",
+    "pointsEn": [
+      "Who in my own home or family have I never spoken to about Allah, because it felt easier to speak to strangers?",
+      "When I disagree with a parent or an elder about faith, does my voice sound more like O my father or like a verdict thrown across the room?",
+      "What have I quietly made into a god in my own life, something I serve, fear and hope in, that cannot hear me or help me?",
+      "Have I mistaken silence for respect, or harshness for honesty?",
+      "Whom do I still pray for by name, though they have not yet listened?"
+    ],
+    "pointsBn": [
+      "নিজের ঘরে বা পরিবারে কার সঙ্গে আমি কখনো আল্লাহর কথা বলিনি, শুধু এই কারণে যে অচেনা মানুষের সঙ্গে বলা সহজ মনে হয়েছে?",
+      "ঈমানের প্রশ্নে বাবা-মা বা কোনো মুরব্বির সঙ্গে মতের অমিল হলে আমার গলা কেমন শোনায়? হে আমার বাবা বলে ডাকার মতো, নাকি ঘরের ওপাশ থেকে ছুড়ে দেওয়া রায়ের মতো?",
+      "নিজের জীবনে কোন জিনিসকে আমি চুপিসারে ইলাহ বানিয়ে ফেলেছি, যার সেবা করি, যাকে ভয় করি, যার কাছে আশা রাখি, অথচ সে আমার কথা শোনেও না, কাজেও আসে না?",
+      "চুপ থাকাকে কি আমি শ্রদ্ধা ভেবে ভুল করেছি? কিংবা কড়া কথাকে সততা?",
+      "কারা এখনো আমার কথা শোনেনি, তবু আমি নাম ধরে তাদের জন্য দোয়া করে যাচ্ছি?"
+    ],
+    "lessonEn": "Say the truth about worship plainly to those closest to you, and say it with the tenderness of a son who still calls his father O my father.",
+    "lessonBn": "ইবাদতের প্রশ্নে সবচেয়ে কাছের মানুষদের কাছে সত্যটা স্পষ্ট করে বলুন, তবে বলুন সেই ছেলের কোমলতা নিয়ে, যে তখনো বাবাকে ডাকে, হে আমার বাবা।"
   }
 };
 

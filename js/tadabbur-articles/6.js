@@ -5683,6 +5683,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:74": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Prophet Told to Remember",
+          "bn": "নবী ﷺ-কে স্মরণ করতে বলা"
+        },
+        "p": [
+          {
+            "en": "Wa-idh qala Ibrahimu li-abihi Azara: and when Ibrahim said to his father Azar. The sentence opens on an implied command, and at-Tabari supplies it. Allah tells His Prophet ﷺ to remember, for his own argument with his people over their gods, the argument of Ibrahim, His intimate friend, with his people, and Ibrahim's turning to Allah alone as protector and helper instead of the idols. Take him as your imam, at-Tabari goes on, and make his conduct among his people the model for yours.",
+            "bn": "ওয়া ইয কালা ইবরাহীমু লি-আবীহি আযারা: আর যখন ইবরাহীম তাঁর পিতা আযরকে বললেন। বাক্যের শুরুতে একটা আদেশ উহ্য আছে, তাবারী সেটা খুলে বলেন। আল্লাহ তাঁর নবী ﷺ-কে বলছেন: দেবদেবী নিয়ে নিজের জাতির সঙ্গে তুমি যে তর্ক করছ, তার জন্য স্মরণ করো আমার অন্তরঙ্গ বন্ধু ইবরাহীমের তর্ক, যা তিনি করেছিলেন তাঁর জাতির সঙ্গে। মনে করো, কীভাবে তিনি মূর্তি ছেড়ে কেবল আল্লাহকেই অভিভাবক ও সাহায্যকারী মেনেছিলেন। তাবারী আরও বলেন: তাঁকে ইমাম বানাও। তাঁর জাতির মধ্যে তাঁর চালচলন যেমন ছিল, তোমার চালচলনের নমুনা সেটাই হোক।"
+          },
+          {
+            "en": "Al-Muyassar keeps the frame in a line: mention, O Messenger, Ibrahim's argument with his father Azar. As-Sa'di says the story is told in praise of Ibrahim (AS) as he calls to tawhid and forbids shirk. Al-Qurtubi relays al-Qushayri's reason for telling it to idolaters: the Arabs, as his descendants, have the most claim to follow him. The passage runs on through the dominion shown to him (6:75), the night of the star, moon and sun (6:76 to 6:78), and his declaration (6:79).",
+            "bn": "মুয়াসসার একই কাঠামো রাখে এক লাইনে: হে রাসূল, পিতা আযরের সঙ্গে ইবরাহীমের তর্কের কথা উল্লেখ করুন। সা'দী বলেন, কাহিনিটা এসেছে ইবরাহীম (আঃ)-এর প্রশংসায়, যখন তিনি তাওহীদের দিকে ডাকছেন আর শিরক থেকে নিষেধ করছেন। মূর্তিপূজকদের কেন এই কাহিনি শোনানো হলো, কুরতুবী তার কারণ আনেন কুশাইরীর কাছ থেকে: তাঁর অনুসরণের সবচেয়ে বেশি হকদার আরবরা, কারণ তারা তাঁরই বংশধর। এরপর অংশটা এগিয়ে যায় ৬:৭৫ আয়াতে তাঁকে দেখানো রাজত্বের কথায়, ৬:৭৬ থেকে ৬:৭৮ আয়াতে তারা, চাঁদ আর সূর্যের রাতে, তারপর ৬:৭৯ আয়াতে তাঁর ঘোষণায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Name, Four Answers",
+          "bn": "এক নাম, চার রকম জবাব"
+        },
+        "p": [
+          {
+            "en": "The commentators do not agree on what Azar is. At-Tabari frames the question: is it a name or a description, and if a name, whose? The first answer is that it is his father's name. At-Tabari reports it from as-Suddi and from Ibn Ishaq, who adds that the father was a man of Kutha, a village in the farmland of Kufa. He also reports Sa'id ibn 'Abd al-'Aziz: he is Azar and he is Tarih, like Isra'il and Ya'qub. Al-Qurtubi adds al-Hasan to this side.",
+            "bn": "আযর আসলে কী, তা নিয়ে তাফসীরকারেরা একমত নন। তাবারী প্রশ্নটা সাজান এভাবে: এটা কি নাম, নাকি বিশেষণ? আর নাম হলে, কার নাম? প্রথম জবাব: এটা ইবরাহীমের পিতার নাম। তাবারী এ কথা আনেন সুদ্দী আর ইবন ইসহাক থেকে। ইবন ইসহাক যোগ করেন, তিনি ছিলেন কূফার কৃষি অঞ্চলের এক গ্রাম কূসার লোক। তাবারী সাঈদ ইবন আবদুল আযীযের কথাও আনেন: তিনিই আযর, তিনিই তারিহ, যেমন ইসরাঈল আর ইয়াকূব একই মানুষ। কুরতুবী এই পক্ষে হাসানের নামও যোগ করেন।"
+          },
+          {
+            "en": "The second answer makes Azar the name of an idol. At-Tabari gives it from Mujahid by more than one chain: Azar was not his father, it is only an idol. Al-Baghawi adds Sa'id ibn al-Musayyib. Ibn Kathir cites Ibn Abi Hatim with a report from 'Ikrima from Ibn 'Abbas that Azar here means the idol and that the father was named Tarih. His own suggestion, closed with Allah knows best, is that the name stuck to the father because he served that idol.",
+            "bn": "দ্বিতীয় জবাবে আযর একটা মূর্তির নাম। তাবারী এ কথা মুজাহিদ থেকে আনেন একাধিক সনদে: আযর তাঁর পিতা ছিলেন না, এটা কেবল একটা মূর্তি। বাগাভী এই পক্ষে সাঈদ ইবনুল মুসাইয়িবের নাম যোগ করেন। ইবন কাসীর ইবন আবী হাতিম থেকে ইকরিমার সূত্রে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন: এখানে আযর মানে মূর্তিটি, আর পিতার নাম ছিল তারিহ। তারপর ইবন কাসীর নিজের একটা ধারণা দেন, শেষে বলেন আল্লাহই ভালো জানেন: ওই মূর্তির সেবা করতেন বলেই হয়তো আযর নামটা পিতার গায়ে লেগে গিয়েছিল।"
+          },
+          {
+            "en": "The third answer reads Azar as a word of reproach. At-Tabari reports, naming no one, that it is a term of blame in their language meaning crooked, for swerving from the truth. Al-Baghawi and al-Qurtubi give this view to Sulayman at-Taymi, and al-Qurtubi has his son al-Mu'tamir report him saying: I have heard that it means crooked, and that it is the harshest word Ibrahim said to his father. Al-Farra', in al-Qurtubi's account, reads it as: you who err.",
+            "bn": "তৃতীয় জবাবে আযর ভর্ৎসনার শব্দ। কারও নাম না নিয়ে তাবারী উল্লেখ করেন, তাদের ভাষায় এটা দোষ ধরার শব্দ, যার মানে বাঁকা, অর্থাৎ সত্য থেকে সরে যাওয়া মানুষ। বাগাভী আর কুরতুবী এই মত সুলাইমান তাইমীর বলে জানান। কুরতুবী তাঁর ছেলে মু'তামিরের বর্ণনা আনেন, তাঁর বাবা বলেছেন: আমার কাছে খবর পৌঁছেছে, এর মানে বাঁকা, আর পিতাকে বলা ইবরাহীমের সবচেয়ে কড়া কথা এটাই। কুরতুবীর বর্ণনায় ফাররা এর অর্থ ধরেন: হে ভুল পথের মানুষ।"
+          },
+          {
+            "en": "A fourth set of explanations works from the word itself. Al-Qurtubi reports ad-Dahhak saying that in Persian it means a decrepit old man, a meaning al-Baghawi gives only as it is said. He quotes al-Jawhari linking it to azara, to help, as the man who helped his people in worshipping idols, and he relays from ath-Tha'labi that the father was called Azar once he became keeper of Nimrod's store of gods.",
+            "bn": "চতুর্থ ধরনের ব্যাখ্যাগুলো শব্দটা থেকেই অর্থ খোঁজে। কুরতুবী দাহহাকের কথা আনেন: ফারসি ভাষায় এর মানে জরাগ্রস্ত বুড়ো। বাগাভী এই অর্থ আনেন শুধু 'বলা হয়' বলে। কুরতুবী জাওহারীর কথা তুলে দেন, যিনি একে জুড়েছেন আযারা শব্দের সঙ্গে, যার মানে সাহায্য করা। অর্থাৎ মূর্তিপূজায় তিনি জাতির সহযোগী ছিলেন। সা'লাবী থেকেও কুরতুবী আনেন: নমরূদের দেবমূর্তির ভাণ্ডারের রক্ষক হওয়ার পর পিতাকে আযর বলে ডাকা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Names, or a Title",
+          "bn": "দুই নাম, নাকি উপাধি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave it open. The word cannot be the object of the verb after the question, he reasons, so it is either the father's name or a description of him, and he prefers the name: Allah has told us that he is his father, and this is the view preserved from the people of knowledge. To the genealogists, who trace Ibrahim to Tarih, he answers that a man may have two names, as many people do, or that one of them may be a title.",
+            "bn": "তাবারী প্রশ্নটা খোলা রাখেন না। তাঁর যুক্তি: প্রশ্নবোধক শব্দের পরের ক্রিয়ার কর্ম এটা হতে পারে না। তাহলে হয় এটা পিতার নাম, নয়তো তাঁর বিশেষণ। এ দুই মতের মধ্যে তিনি নামের মতটাই বেছে নেন। কারণ আল্লাহ জানিয়েছেন, তিনি তাঁর পিতা, আর আলেমদের কাছ থেকে সংরক্ষিত মতও এটাই। বংশবিদেরা ইবরাহীমকে তারিহের সন্তান বলেন। তাঁদের জবাবে তাবারী বলেন, একজন মানুষের দুই নাম থাকতেই পারে, অনেকেরই থাকে। কিংবা একটা হতে পারে উপাধি।"
+          },
+          {
+            "en": "Ibn Kathir calls that answer good and strong. Al-Qurtubi quotes al-Juwayni's claim that no one differs over the father's name being Tarih, and replies that this claimed agreement has none behind it, since Ibn Ishaq, al-Kalbi and ad-Dahhak said that Azar is the father and is Tarih, so that he had two names. He adds that Muqatil made Azar a title and Tarih the name, and that the reverse is equally possible.",
+            "bn": "ইবন কাসীর এই জবাবকে বলেন ভালো ও মজবুত। জুয়াইনী দাবি করেছিলেন, পিতার নাম তারিহ হওয়া নিয়ে কারও কোনো মতভেদ নেই। কুরতুবী তা উদ্ধৃত করে জবাব দেন: যে ঐকমত্যের দাবি করা হয়েছে, তার পেছনে কোনো ঐকমত্য নেই। কারণ ইবন ইসহাক, কালবী আর দাহহাক বলেছেন, আযরই পিতা, আর তিনিই তারিহ। তাহলে তাঁর দুই নাম। কুরতুবী আরও জানান, মুকাতিল আযরকে উপাধি আর তারিহকে নাম ধরেছেন, আর উল্টোটাও হতে পারে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reports that Azar is commonly held to be the father's name, while most historians call him Tarakh, with Azar as a title. It also reports that Imam al-Razi and a group of early scholars held Azar to be an uncle, since Arabic can call an uncle a father. That is their view, given here as theirs. The commentators fetched here leave the matter as a disagreement, and so does this article.",
+            "bn": "মাআরিফুল কুরআন জানায়, প্রচলিত মত হলো আযরই পিতার নাম, তবে বেশির ভাগ ইতিহাসবিদ নামটা বলেন তারাখ, আর আযরকে ধরেন উপাধি। সেখানে এটাও আছে যে ইমাম রাযী ও পূর্বসূরি আলেমদের একটি দল আযরকে চাচা মনে করতেন, কারণ আরবিতে চাচাকেও বাবা বলা চলে। এটা তাঁদের মত, তাঁদের নামেই রাখা হলো। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, সেগুলো বিষয়টাকে মতভেদ হিসেবেই রেখেছে। এই লেখাও সেখানেই থামছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Figures of Stone and Wood",
+          "bn": "পাথর আর কাঠের মূর্তি"
+        },
+        "p": [
+          {
+            "en": "The recitation carries the dispute too. The public reading is Azara, which at-Tabari explains as genitive after li-abihi, without the usual ending because the name is foreign, and prefers because the authoritative readers agree on it. Ya'qub (in al-Baghawi), al-Hasan al-Basri (in at-Tabari) and Ubayy (in al-Qurtubi) are reported reading Azaru, O Azar, which al-Qurtubi says supports its being the father's name. At-Tabari and Ibn Kathir reject the parsing do you take Azar as idols, since a verb after a question cannot govern a word before it.",
+            "bn": "তিলাওয়াতের মধ্যেও মতভেদটা আছে। প্রচলিত পাঠ আযারা। তাবারী বলেন, লি-আবীহি শব্দের অনুসরণে এর অবস্থান যের-যুক্ত, কিন্তু অনারব নাম বলে স্বাভাবিক বিভক্তি নেয়নি। নির্ভরযোগ্য কারীগণ এ পাঠে একমত বলে তিনি এটাকেই বেছে নেন। বাগাভীর বর্ণনায় ইয়াকূব, তাবারীর বর্ণনায় হাসান বসরী আর কুরতুবীর বর্ণনায় উবাই (রাঃ) পড়েছেন আযারু, অর্থাৎ হে আযর। কুরতুবী বলেন, এ পাঠ আযরকে পিতার নাম ধরার মতকে জোর দেয়। 'আপনি কি আযরকে মূর্তি বানাচ্ছেন' এই বিন্যাস তাবারী ও ইবন কাসীর নাকচ করেন, কারণ প্রশ্নের পরের ক্রিয়া প্রশ্নের আগের শব্দের ওপর কাজ করে না।"
+          },
+          {
+            "en": "Then the question: a-tattakhidhu asnaman alihatan, do you take idols as gods? At-Tabari defines a sanam as a figure of stone, wood or anything else in human shape, also called wathan, and fills the question out: you worship them and take them as a lord instead of Allah, who created you, fashioned you and provided for you. As-Sa'di names what the idols lack. They neither benefit nor harm, and they have no share in the command.",
+            "bn": "এবার প্রশ্নটা: আ-তাত্তাখিযু আসনামান আলিহাতান, আপনি কি মূর্তিগুলোকে ইলাহ বানিয়ে নিচ্ছেন? তাবারী বলেন, সানাম হলো মানুষের আকৃতিতে পাথর, কাঠ বা অন্য কিছু দিয়ে গড়া প্রতিমা, যাকে ওয়াসানও বলে। প্রশ্নটা তিনি খুলে বলেন এভাবে: আপনি এগুলোর ইবাদত করছেন, এগুলোকে রব বানাচ্ছেন আল্লাহকে ছেড়ে, অথচ তিনিই আপনাকে সৃষ্টি করেছেন, সুঠাম করেছেন, রিযিক দিয়েছেন। মূর্তিগুলোর কী নেই, সা'দী তা বলে দেন। তারা উপকারও করে না, ক্ষতিও করে না, কোনো বিষয়ে তাদের কোনো হাত নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Error in Plain View",
+          "bn": "চোখের সামনে খোলা গোমরাহি"
+        },
+        "p": [
+          {
+            "en": "Inni araka wa-qawmaka fi dalalin mubin: I see you and your people in manifest error. At-Tabari reads each word. Your people are those who worship the idols with him. Dalal is a departure from the highway of truth. Mubin means that it shows itself as a swerving from the straight road to anyone who looks. They had strayed, he concludes, from the oneness of Allah and from worshipping Him, which His favours upon them had made their due.",
+            "bn": "ইন্নী আরাকা ওয়া কাওমাকা ফী দালালিম মুবীন: আমি তো আপনাকে আর আপনার জাতিকে স্পষ্ট গোমরাহিতে দেখছি। তাবারী প্রতিটি শব্দের অর্থ বলেন। আপনার জাতি মানে যারা তাঁর সঙ্গে মূর্তির ইবাদত করে। দালাল হলো সত্যের রাজপথ থেকে সরে যাওয়া। মুবীন মানে, যে-ই তাকায় তার কাছেই ধরা পড়ে যে এটা সোজা পথ থেকে সরে যাওয়া। শেষে তিনি বলেন: তারা আল্লাহর একত্ব আর তাঁর ইবাদত থেকে সরে গিয়েছিল, অথচ তাঁর দেওয়া নিয়ামতের কারণে সেটাই ছিল তাদের ওপর তাঁর হক।"
+          },
+          {
+            "en": "Ibn Kathir reads your people as those who walk the father's path, and the error as wandering without knowing which way to go, in confusion and ignorance, plain to anyone of sound mind. As-Sa'di names what it consists of. They worshipped what deserves no worship at all, and they abandoned the worship of Him who created them, provides for them and runs their affairs. Neither treats the error as subtle. It stands in plain view, as mubin says.",
+            "bn": "ইবন কাসীরের কাছে আপনার জাতি মানে যারা পিতার পথেই চলে। আর গোমরাহি মানে কোন দিকে যেতে হবে না জেনে বিভ্রান্তি আর অজ্ঞতার মধ্যে ঘুরে বেড়ানো, যা সুস্থ বুদ্ধির যে কারও চোখে পড়ে। গোমরাহিটা আসলে কী, সা'দী তার নাম বলে দেন। যা কোনো ইবাদতেরই যোগ্য নয়, তারা তার ইবাদত করেছে। আর যিনি তাদের সৃষ্টি করেছেন, রিযিক দেন, সব কিছু পরিচালনা করেন, তাঁর ইবাদত ছেড়ে দিয়েছে। তাঁদের কারও কাছেই ভুলটা সূক্ষ্ম নয়। মুবীন শব্দটা যেমন বলে, ভুলটা তেমনি চোখের সামনে খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ya Abati, Four Times Over",
+          "bn": "চারবার ডাক, হে আমার বাবা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets beside this verse 19:41 to 19:48, where Allah tells the same encounter at length. There four verses open with ya abati, O my father: why do you worship what neither hears nor sees nor avails you; knowledge has come to me that has not come to you; do not worship Shaytan; I fear that a punishment from the Most Merciful may touch you. The father threatens to stone him and tells him to keep away. Ibrahim's answer, in Allah's words, is salamun 'alayk, peace be upon you; I will ask my Lord to forgive you.",
+            "bn": "ইবন কাসীর এই আয়াতের পাশে রাখেন ১৯:৪১ থেকে ১৯:৪৮ আয়াত, যেখানে আল্লাহ একই ঘটনা বিস্তারে বলেছেন। সেখানে চারটি আয়াত শুরু হয় ইয়া আবাতি দিয়ে, হে আমার বাবা। আপনি এমন কিছুর ইবাদত কেন করেন যা শোনে না, দেখে না, আপনার কোনো কাজেই আসে না? আমার কাছে এমন জ্ঞান এসেছে যা আপনার কাছে আসেনি। শয়তানের ইবাদত করবেন না। আমার ভয় হয়, দয়াময়ের পক্ষ থেকে কোনো শাস্তি আপনাকে ছুঁয়ে ফেলবে। বাবা তাঁকে পাথর মারার হুমকি দেন, দূরে চলে যেতে বলেন। আল্লাহর ভাষায় ইবরাহীমের জবাব: সালামুন আলাইকা, আপনার ওপর শান্তি। আমি আমার রবের কাছে আপনার জন্য ক্ষমা চাইব।"
+          },
+          {
+            "en": "Ibn Kathir then cites 9:114. Ibrahim (AS) went on asking forgiveness for his father as long as his father lived, and when he died upon shirk and that became clear to him, he stopped and declared himself free of him. Allah's words give the reason and the praise together: it was only because of a promise he had made him, and when it became clear to him that he was an enemy of Allah, he dissociated himself from him. Indeed, Ibrahim was tender-hearted and forbearing.",
+            "bn": "তারপর ইবন কাসীর আনেন ৯:১১৪ আয়াত। বাবা যতদিন বেঁচে ছিলেন, ইবরাহীম (আঃ) তাঁর জন্য ক্ষমা চেয়ে গেছেন। বাবা শিরকের ওপর মারা গেলেন, আর তা যখন তাঁর কাছে স্পষ্ট হলো, তিনি ক্ষমা চাওয়া বন্ধ করলেন, সম্পর্কহীনতা ঘোষণা করলেন। কারণ আর প্রশংসা দুটোই আছে আল্লাহর নিজের কথায়: পিতার জন্য ইবরাহীমের ক্ষমা চাওয়া ছিল কেবল এক প্রতিশ্রুতির কারণে, যা তিনি তাঁকে দিয়েছিলেন। যখন তাঁর কাছে স্পষ্ট হলো যে সে আল্লাহর শত্রু, তিনি তার থেকে সম্পর্ক ছিন্ন করলেন। নিশ্চয়ই ইবরাহীম ছিলেন কোমলহৃদয়, সহনশীল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws a lesson from who heard the call first. Whether father or uncle, Azar was a respected elder of the family, and Ibrahim (AS) began at home, as the Prophet ﷺ was told in 26:214 to warn his nearest kin and gathered his own family at as-Safa. Citing al-Bahr al-Muhit, Ma'arif adds that inviting such an elder to the right path does not go against reverence for him. It is wishing him well.",
+            "bn": "ডাকটা প্রথম কে শুনল, মাআরিফুল কুরআন সেখান থেকে একটা শিক্ষা নেয়। আযর বাবা হোন বা চাচা, তিনি ছিলেন পরিবারের সম্মানিত মুরব্বি। আর ইবরাহীম (আঃ) দাওয়াত শুরু করেছিলেন ঘর থেকেই। যেমন ২৬:২১৪ আয়াতে নবী ﷺ-কে নিকটাত্মীয়দের সতর্ক করার আদেশ দেওয়া হয়েছিল, আর তিনি সাফা পাহাড়ে প্রথমে নিজের পরিবারকে ডেকেছিলেন। আল-বাহরুল মুহীতের বরাতে মাআরিফ আরও বলে: এমন মুরব্বিকে সঠিক পথে ডাকা তাঁর প্রতি শ্রদ্ধার পরিপন্থী নয়। এটা বরং তাঁর কল্যাণ কামনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Son Meets Father Again",
+          "bn": "আবার যখন বাবা-ছেলের দেখা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his comment on the verse with a report he says is established in the Sahih. Al-Bukhari records it in his Sahih (3350) from Abu Hurayra, from the Prophet ﷺ, and it runs in full: Ibrahim will meet his father Azar on the Day of Resurrection, and on Azar's face there will be darkness and dust. Ibrahim will say to him: Did I not tell you not to disobey me? His father will say: Today I will not disobey you.",
+            "bn": "এই আয়াতের আলোচনা ইবন কাসীর শেষ করেন একটি বর্ণনা দিয়ে, যা তাঁর ভাষায় সহীহে প্রমাণিত। বুখারী তাঁর সহীহ গ্রন্থে (৩৩৫০) আবু হুরায়রা (রাঃ)-এর সূত্রে নবী ﷺ থেকে বর্ণনাটি এনেছেন। পুরো বর্ণনাটি এরকম: কিয়ামতের দিন ইবরাহীম তাঁর পিতা আযরের দেখা পাবেন। আযরের মুখে থাকবে কালিমা আর ধুলো। ইবরাহীম তাঁকে বলবেন: আমি কি আপনাকে বলিনি, আমার অবাধ্য হবেন না? তাঁর পিতা বলবেন: আজ আর তোমার অবাধ্য হব না।"
+          },
+          {
+            "en": "Ibrahim will say: My Lord, You promised me that You would not disgrace me on the Day they are raised, so what disgrace is greater than my father, the most far removed? Allah the Exalted will say: I have forbidden Paradise to the disbelievers. Then it will be said: O Ibrahim, what is beneath your feet? He will look, and there will be a male hyena, smeared, and it will be taken by its legs and thrown into the Fire (our translation). Al-Bukhari places the report in his Sahih and attaches no further grading.",
+            "bn": "ইবরাহীম বলবেন: হে আমার রব, আপনি আমাকে কথা দিয়েছিলেন, পুনরুত্থানের দিন আমাকে লাঞ্ছিত করবেন না। আমার পিতা, যিনি সবচেয়ে দূরে সরে আছেন, এর চেয়ে বড় লাঞ্ছনা আর কী হতে পারে? মহান আল্লাহ বলবেন: আমি কাফিরদের জন্য জান্নাত হারাম করে দিয়েছি। তারপর বলা হবে: হে ইবরাহীম, তোমার পায়ের নিচে কী? তিনি তাকাবেন, দেখবেন মাখামাখি অবস্থায় এক পুরুষ হায়েনা। তার পা ধরে তাকে জাহান্নামে ছুড়ে ফেলা হবে। বুখারী বর্ণনাটি তাঁর সহীহ গ্রন্থে রেখেছেন, আলাদা কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "The report lays no blame on Ibrahim (AS). His plea is a son's plea, holding Allah to His promise, and the answer is Allah's own. A son's love did not change the father's choice, and the judgement on that choice was never the son's to give. What was his to give, read beside 9:114, was the plain word of 6:74 and the gentle voice of 19:47.",
+            "bn": "এই বর্ণনা ইবরাহীম (আঃ)-এর ওপর কোনো দোষ চাপায় না। তাঁর আবেদন এক সন্তানের আবেদন, আল্লাহর দেওয়া কথার দোহাই দিয়ে। আর জবাবটা আল্লাহর নিজের। ছেলের ভালোবাসা বাবার বেছে নেওয়া পথ বদলায়নি, আর সেই পথের বিচার করার ভার কখনো ছেলের হাতে ছিল না। ৯:১১৪ আয়াতের পাশে রেখে পড়লে বোঝা যায়, তাঁর হাতে ছিল ৬:৭৪ আয়াতের স্পষ্ট কথা আর ১৯:৪৭ আয়াতের কোমল সুর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plain Word, Gentle Voice",
+          "bn": "স্পষ্ট কথা, কোমল সুর"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. The verse describes Azar and his people as the text describes them, in manifest error in the worship of idols, and it records a prophet's verdict on what he saw in his own time. It licenses no label for any living person or community, and no one may pronounce on the final end of a particular parent, neighbour or nation. That judgement belongs to Allah alone.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি আযর আর তাঁর জাতির বর্ণনা দেয় ততটুকুই, যতটুকু পাঠে আছে: মূর্তিপূজার কারণে তারা স্পষ্ট গোমরাহিতে ছিল। আর এটা লিখে রাখে একজন নবীর রায়, নিজের যুগে যা তিনি দেখেছিলেন তার ওপর। আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের গায়ে তকমা লাগানোর অনুমতি এ আয়াত দেয় না। কোনো নির্দিষ্ট বাবা-মা, প্রতিবেশী বা জাতির চূড়ান্ত পরিণতি ঘোষণা করার অধিকারও কাউকে দেয় না। সেই বিচার কেবল আল্লাহর।"
+          },
+          {
+            "en": "Nor does it license harshness toward parents who do not share one's faith. The Book that records the verdict in 6:74 also records ya abati and salamun 'alayk in 19:42 to 19:47. Elsewhere Allah draws the line for any child in that place: if they strive to make you associate with Me that of which you have no knowledge, do not obey them, yet keep company with them in this world in kindness (31:15). Clarity about worship and kindness to the person come in one command.",
+            "bn": "যে বাবা-মা নিজের ঈমানের সঙ্গী নন, তাঁদের সঙ্গে রূঢ় হওয়ার অনুমতিও এ আয়াত দেয় না। যে কিতাব ৬:৭৪ আয়াতে এই রায় লিখে রেখেছে, সেই কিতাবই ১৯:৪২ থেকে ১৯:৪৭ আয়াতে লিখে রেখেছে ইয়া আবাতি আর সালামুন আলাইকা। এমন অবস্থায় থাকা সন্তানের জন্য আল্লাহ অন্য জায়গায় সীমারেখা টেনে দিয়েছেন: তারা যদি তোমাকে চাপ দেয় আমার সঙ্গে এমন কিছুকে শরিক করতে, যে বিষয়ে তোমার কোনো জ্ঞান নেই, তবে তাদের কথা মেনো না, তবে দুনিয়াতে তাদের সঙ্গে সদ্ভাবে থেকো (৩১:১৫)। ইবাদতের প্রশ্নে স্পষ্টতা আর মানুষটার প্রতি সদাচরণ একই আদেশের দুই অংশ।"
+          },
+          {
+            "en": "For a reader, the verse becomes a question about the people nearest to you. Have you said anything to them about Allah, or left that to strangers? And when you spoke, did it sound like a verdict thrown across the room, or like ya abati, a voice that keeps the door open? Ibrahim's clarity and his gentleness come from the same certainty, and following him means carrying both.",
+            "bn": "পাঠকের জন্য আয়াতটি সবচেয়ে কাছের মানুষদের নিয়ে একটা প্রশ্ন হয়ে দাঁড়ায়। তাঁদের সঙ্গে আল্লাহর ব্যাপারে আপনি কি আদৌ কিছু বলেছেন, নাকি সে আলাপ অচেনা মানুষদের জন্য তুলে রেখেছেন? আর যখন বলেছেন, তা কি শুনিয়েছে ঘরের ওপাশ থেকে ছুড়ে দেওয়া রায়ের মতো? নাকি ইয়া আবাতির মতো, এমন এক ডাক, যা দরজাটা খোলা রাখে? ইবরাহীমের স্পষ্টতা আর কোমলতা একই ইয়াকীন থেকে আসে। তাঁকে অনুসরণ করা মানে দুটোকেই সঙ্গে রাখা।"
+          }
+        ]
+      }
+    ]
+  },
   "6:76": {
     "sections": [
       {
