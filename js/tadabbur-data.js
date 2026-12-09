@@ -43519,6 +43519,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the Qur'an turns a point over once more, listen as someone being taught, not as someone who has heard it all before.",
     "lessonBn": "কুরআন যখন কোনো কথা আরেকবার ঘুরিয়ে বলে, সব আগেই শোনা লোকের মতো নয়, শিখতে বসা মানুষের মতো শুনুন।"
+  },
+  "6:136": {
+    "reflectionEn": "At harvest they set aside two portions: one, they said, for Allah, and one for the partners they worshipped beside Him. Then they kept the accounts in one direction only. If grain fell or water ran from the partners' portion into Allah's, they carried it back. If it went the other way, they left it where it lay, saying Allah has no need of it. The verse calls this a ruling, and an evil one, because the whole harvest was His before any of it was divided. The verse is about them, but the habit is easy to recognise. When something has to give way in my week, what goes first? Is it the time I meant for Allah, because He can wait?",
+    "reflectionBn": "ফসল তোলার সময় তারা দুটো ভাগ আলাদা করত। একটা ভাগ, তাদের কথায়, আল্লাহর জন্য, আরেকটা তাঁর সঙ্গে যাদের তারা পূজা করত সেই শরিকদের জন্য। তারপর হিসাব রাখত কেবল এক দিকে। শরিকদের ভাগ থেকে শস্য পড়ে বা পানি গড়িয়ে আল্লাহর ভাগে গেলে তারা তা তুলে ফেরত আনত। উল্টোটা ঘটলে যেখানে পড়েছে সেখানেই রেখে দিত, আর বলত, আল্লাহর এর দরকার নেই। আয়াত একে বলে তাদের ফায়সালা, আর বড় মন্দ ফায়সালা। কারণ ভাগ করার আগেই পুরো ফসলটা ছিল আল্লাহর। আয়াত তাদের নিয়ে, তবে অভ্যাসটা চিনতে কষ্ট হয় না। আমার সপ্তাহে কিছু একটা ছাড়তে হলে প্রথমে কোনটা বাদ পড়ে? আল্লাহর জন্য রাখা সময়টাই কি, এই ভেবে যে তিনি তো অপেক্ষা করতে পারেন?",
+    "pointsEn": [
+      "Which part of my day did I set aside for Allah, and how often does it survive a busy week untouched?",
+      "When money runs short, which giving do I cut first, and which spending do I protect?",
+      "Do I ever feel I am doing Allah a favour by what I give Him, when all of it came from Him?",
+      "Where do I keep careful accounts for people I want to please, and loose ones for what I owe Allah?",
+      "Is anything I call 'for Allah' quietly shared with a wish to be seen or praised?"
+    ],
+    "pointsBn": [
+      "দিনের কোন অংশটা আমি আল্লাহর জন্য আলাদা করে রেখেছি? ব্যস্ত সপ্তাহে সেটা কতবার অক্ষত থাকে?",
+      "টাকায় টান পড়লে কোন দানটা আমি আগে কাটি, আর কোন খরচটা আগলে রাখি?",
+      "আল্লাহকে যা দিই তা দিয়ে কি কখনো মনে হয় তাঁর উপর দয়া করছি, অথচ সবই তো তাঁর দেওয়া?",
+      "যাদের খুশি রাখতে চাই তাদের হিসাব আমি কোথায় খুঁটিয়ে রাখি, আর আল্লাহর হকের হিসাব রাখি ঢিলেঢালা?",
+      "যা কিছুকে আমি 'আল্লাহর জন্য' বলি, তার ভেতরে কি লোক দেখানো বা প্রশংসার আশাও চুপচাপ ভাগ বসিয়েছে?"
+    ],
+    "lessonEn": "Everything you have came from Allah, so never treat what you set aside for Him as the part that can always be cut when something else needs room.",
+    "lessonBn": "আপনার সবকিছুই আল্লাহর দেওয়া। তাই তাঁর জন্য যা আলাদা করে রেখেছেন, অন্য কিছুর জায়গা লাগলেই সেটা কেটে ফেলার অংশ বানাবেন না।"
   }
 };
 

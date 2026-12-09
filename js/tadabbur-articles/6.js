@@ -10199,6 +10199,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:136": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Portions From One Harvest",
+          "bn": "এক ফসলের দুই ভাগ"
+        },
+        "p": [
+          {
+            "en": "The previous verse ended with a warning: work as you are placed, you will come to know whose the final home will be, and the wrongdoers do not prosper. Now the surah opens the record of what that wrongdoing looked like in practice. As-Sa'di says Allah lists here some of the superstitions of those who denied the Prophet ﷺ, to point out their misguidance and to warn against them.",
+            "bn": "আগের আয়াত শেষ হয়েছে সতর্কবাণী দিয়ে: যার যার অবস্থানে থেকে কাজ করে যাও, শিগগিরই জানবে শেষ আবাস কার, আর জালিমরা সফল হয় না। এবার সূরা খুলে দেখায় সেই জুলুম বাস্তবে দেখতে কেমন ছিল। সাদীর ভাষায়, যারা নবী ﷺ-কে অস্বীকার করেছিল, আল্লাহ এখানে তাদের কিছু কুসংস্কার গুনে গুনে তুলে ধরেছেন। উদ্দেশ্য তাদের পথভ্রষ্টতা চিনিয়ে দেওয়া আর তাদের থেকে সাবধান করা।"
+          },
+          {
+            "en": "From crops and livestock that Allah brought into being, the polytheists set a portion aside and said, this is for Allah, and another, this is for our partners. What was for the partners never reached Allah; what was for Allah reached the partners. The verdict follows in three words: evil is what they rule. None of the commentaries read for it attaches an occasion of revelation to the verse.",
+            "bn": "আল্লাহ যে শস্য আর গবাদি পশু সৃষ্টি করেছেন, মুশরিকরা তা থেকে একটা ভাগ আলাদা করে বলত, এটা আল্লাহর। আরেকটা ভাগ রেখে বলত, এটা আমাদের শরিকদের। শরিকদের ভাগ কখনো আল্লাহর কাছে পৌঁছাত না, অথচ আল্লাহর ভাগ ঠিকই পৌঁছে যেত শরিকদের কাছে। রায় আসে তিনটি শব্দে: কত মন্দ তাদের ফায়সালা! এ আয়াতের জন্য পড়া কোনো তাফসীরে এর সঙ্গে শানে নুযূল জুড়ে দেওয়া নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dhara'a, Nasib and a Missing Clause",
+          "bn": "যারাআ, নাসীব আর উহ্য বাক্যাংশ"
+        },
+        "p": [
+          {
+            "en": "Mimma dhara'a: from what He brought into being. At-Tabari and al-Qurtubi both gloss dhara'a as created. The word places the ownership before the division begins. Nasiban, a portion, at-Tabari explains as a share and a part. Al-Qurtubi and al-Baghawi both note that the sentence is compressed. Only Allah's portion is named in the first clause, and the partners' portion is understood from what follows: and they assigned a portion to their idols as well.",
+            "bn": "মিম্মা যারাআ: তিনি যা অস্তিত্বে এনেছেন তা থেকে। তাবারী আর কুরতুবী দুজনেই যারাআ-র অর্থ করেন সৃষ্টি করেছেন। শব্দটা ভাগ শুরুর আগেই মালিকানা কার, তা ঠিক করে দেয়। নাসীবান, একটা অংশ। তাবারী বলেন, এর মানে ভাগ ও হিস্যা। কুরতুবী আর বাগাভী দুজনেই লক্ষ করেন, বাক্যটা সংক্ষিপ্ত। প্রথম অংশে কেবল আল্লাহর ভাগের নাম আছে। শরিকদের ভাগের কথা বোঝা যায় পরের অংশ থেকে, অর্থাৎ তারা নিজেদের মূর্তিগুলোর জন্যও একটা ভাগ রেখেছিল।"
+          },
+          {
+            "en": "Then bi-za'mihim, by their claim, a phrase that returns two verses later in 6:138. Al-Baghawi defines za'm as speech without reality behind it, and al-Qurtubi calls it plain falsehood, quoting the judge Shurayh: everything has a kunya, and the kunya of lying is 'they claimed'. Both note that al-Kisa'i read zu'mihim with a damma, the rest with a fatha, two dialect forms of one word. Al-Qurtubi adds the reason it was a claim: no revealed law had ever come down with any of it.",
+            "bn": "তারপর বিযা'মিহিম, তাদের দাবি অনুযায়ী। একটু পরে ৬:১৩৮ আয়াতেও কথাটা আবার আসে। বাগাভী যা'ম-এর সংজ্ঞা দেন এমন কথা, যার পেছনে কোনো বাস্তবতা নেই। কুরতুবী একে সোজা মিথ্যা বলেন, আর বিচারক শুরাইহের কথা উদ্ধৃত করেন: প্রত্যেক জিনিসের একটা কুনিয়া থাকে, মিথ্যার কুনিয়া হলো 'তারা দাবি করেছে'। দুজনেই জানান, কিসাঈ পড়েছেন যু'মিহিম, পেশ দিয়ে, বাকিরা যবর দিয়ে। এ দুটো একই শব্দের দুই আঞ্চলিক রূপ। কুরতুবী কারণটাও বলেন: এসবের কোনোটি নিয়ে কোনো শরীয়ত কখনো নাযিল হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grain That Fell One Way",
+          "bn": "যে শস্য একদিকেই পড়ত"
+        },
+        "p": [
+          {
+            "en": "How did one share reach the other? At-Tabari records the first answer from Ibn Abbas through several chains. In Ali ibn Abi Talha's report, they set aside a share of their fruit and wealth for Allah and a share for Shaytan and the idols. If fruit from Allah's share fell into Shaytan's, they left it; if it fell the other way, they picked it up and returned it. If water broke through from a channel watering Allah's share, they let it run; if from the other, they dammed it.",
+            "bn": "এক ভাগ অন্য ভাগে পৌঁছাত কীভাবে? তাবারী প্রথম উত্তরটি ইবনে আব্বাস (রাঃ) থেকে কয়েকটি সূত্রে বর্ণনা করেন। আলী ইবনে আবী তালহার বর্ণনায় আছে: তারা নিজেদের ফল আর সম্পদের একটা ভাগ রাখত আল্লাহর জন্য, আরেকটা শয়তান ও মূর্তিদের জন্য। আল্লাহর ভাগের ফল শয়তানের ভাগে পড়লে সেখানেই রেখে দিত। উল্টোটা হলে কুড়িয়ে নিয়ে ফেরত দিত। আল্লাহর ভাগে পানি দেওয়ার নালা ভেঙে পানি অন্য দিকে গেলে বইতে দিত। অন্য ভাগের নালা ভাঙলে বাঁধ দিয়ে আটকাত।"
+          },
+          {
+            "en": "Al-Awfi's report from Ibn Abbas, which Ibn Kathir also quotes, adds the excuse they gave: when Allah's produce mixed with the idol's, they said this one is poor, and did not return it. In Ikrimah's report it is the wind that blows bundled grain across. Mujahid gives the other half of the excuse: whatever the wind took from Allah's share they left, saying Allah is free of need of this. Qatadah and as-Suddi report the same practice.",
+            "bn": "ইবনে আব্বাস (রাঃ) থেকে আওফীর বর্ণনা, যা ইবনে কাসীরও উদ্ধৃত করেন, তাদের অজুহাতটাও জানায়। আল্লাহর ভাগের ফসল মূর্তির ভাগে মিশে গেলে তারা বলত, এ তো গরিব। তারপর আর ফেরত দিত না। ইকরিমার বর্ণনায় বাতাস আঁটি বাঁধা শস্য উড়িয়ে নিয়ে যায়। মুজাহিদ অজুহাতের বাকি অর্ধেকটা দেন: আল্লাহর ভাগ থেকে বাতাস যা নিয়ে যেত তা রেখে দিত, আর বলত, আল্লাহ এর মুখাপেক্ষী নন। কাতাদা আর সুদ্দীও একই রীতির কথা বলেন।"
+          },
+          {
+            "en": "Where did each share go? Al-Baghawi and the Muyassar say Allah's share went to guests and the poor; al-Baghawi and al-Qurtubi say the idols' share was spent on the idols and those who tended them. Ma'arif al-Qur'an names the latter as the priests and keepers of the idols' temples. Qatadah, in al-Baghawi's and at-Tabari's reports, adds a harder detail: in a year of drought they drew on and ate from what they had set aside for Allah, and left the partners' portion whole.",
+            "bn": "কোন ভাগ কোথায় যেত? বাগাভী আর মুয়াসসার বলেন, আল্লাহর ভাগ যেত মেহমান আর গরিবদের কাছে। আর বাগাভী ও কুরতুবী বলেন, মূর্তিদের ভাগ খরচ হতো মূর্তি ও তাদের সেবকদের পেছনে। মাআরিফুল কুরআন এই সেবকদের চিনিয়ে দেয় পুরোহিত আর মন্দিরের রক্ষক বলে। বাগাভী ও তাবারীর উদ্ধৃত কাতাদার বর্ণনায় আরও কঠিন একটা কথা আছে। খরার বছরে তারা আল্লাহর জন্য রাখা ভাগ থেকে নিয়ে খেয়ে ফেলত, আর শরিকদের ভাগ অক্ষত রেখে দিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Name Over the Slaughter",
+          "bn": "জবাইয়ের সময় কার নাম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then sets out a second reading, from Ibn Zayd. On this view the share is not grain drifting between heaps but the names spoken over animals. Whatever they slaughtered as Allah's, they would never eat until they had also named their gods over it; whatever was slaughtered for the gods, they never named Allah over. So the gods were mentioned on Allah's portion, but Allah was never mentioned on theirs. Ibn Kathir quotes Ibn Zayd after Ibn Abbas, and al-Qurtubi includes him too.",
+            "bn": "এরপর তাবারী ইবনে যায়দ থেকে দ্বিতীয় একটি ব্যাখ্যা আনেন। এ মতে ভাগ মানে এক স্তূপ থেকে অন্য স্তূপে গড়িয়ে পড়া শস্য নয়, বরং পশুর উপর উচ্চারিত নাম। আল্লাহর নামে যা জবাই করত, সঙ্গে নিজেদের দেবদেবীর নাম না নিয়ে তা কখনো খেত না। আর দেবদেবীর জন্য যা জবাই হতো, তার উপর আল্লাহর নাম কখনো নিত না। ফলে আল্লাহর ভাগে দেবদেবীর নাম উঠত, কিন্তু তাদের ভাগে আল্লাহর নাম কখনো উঠত না। ইবনে কাসীর ইবনে আব্বাস (রাঃ)-এর পরে ইবনে যায়দের কথাও উদ্ধৃত করেন, কুরতুবীও তাঁকে এনেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi draws a ruling from it: leaving out Allah's name was blameworthy, and falls under the ban on eating what was slaughtered without His name, the subject of 6:121. At-Tabari, though, prefers the first reading, the one from Ibn Abbas and those who agreed with him. He grounds the choice in the wording. Allah reports that they set aside a measured portion of crops and cattle, and the same for partners whom, at-Tabari notes, the commentators agree were their idols. The verse then speaks of that share reaching or not reaching.",
+            "bn": "কুরতুবী এখান থেকে একটি বিধান টানেন: আল্লাহর নাম বাদ দেওয়া ছিল নিন্দনীয়। তা পড়ে যায় আল্লাহর নাম ছাড়া জবাই করা পশু খাওয়ার নিষেধের আওতায়, যা ৬:১২১ আয়াতের বিষয়। তবে তাবারী প্রথম ব্যাখ্যাটাকেই অগ্রাধিকার দেন, যা ইবনে আব্বাস (রাঃ) আর তাঁর সঙ্গে একমত অন্যদের। তাঁর যুক্তি আয়াতের শব্দ থেকেই নেওয়া। আল্লাহ জানাচ্ছেন, তারা ফসল ও পশুর একটা নির্দিষ্ট অংশ আলাদা করেছিল, আর শরিকদের জন্যও তেমনই। তাবারী বলেন, এই শরিক যে তাদের মূর্তি, সে ব্যাপারে তাফসীরকারেরা একমত। এরপর আয়াত সেই ভাগ পৌঁছানো বা না পৌঁছানোর কথা বলে।"
+          },
+          {
+            "en": "If reaching meant only naming, at-Tabari argues, then the very items Allah says did not reach might in fact have reached, and the reverse. The meat of two animals, one slaughtered for Allah and one for the gods, could be mixed freely under Ibn Zayd's account, since what they disliked was saying Allah's name over the gods' animal, not the mixing of the meat itself. That runs against the plain sense of the verse. Both readings remain in the commentaries; at-Tabari's choice is the first.",
+            "bn": "তাবারীর যুক্তি হলো, পৌঁছানো মানে যদি কেবল নাম নেওয়া হয়, তবে আল্লাহ যে জিনিসগুলো পৌঁছায়নি বলেছেন, সেগুলো হয়তো আসলে পৌঁছে গেছে, আর উল্টোটাও। ইবনে যায়দের বর্ণনা মানলে দুটি পশুর গোশত, একটা আল্লাহর নামে আর একটা দেবদেবীর নামে জবাই করা, অবাধে মিশে যেতে পারত। কারণ তাদের আপত্তি ছিল দেবদেবীর পশুর উপর আল্লাহর নাম নেওয়ায়, গোশত মিশে যাওয়ায় নয়। এটা আয়াতের বাহ্যিক অর্থের বিপরীত। দুটো ব্যাখ্যাই তাফসীরে রয়ে গেছে, তবে তাবারী বেছে নিয়েছেন প্রথমটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Wrongs in One Custom",
+          "bn": "এক রীতিতে তিন অন্যায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di counts not two faults in the custom but three. First, they acted as if they were doing Allah a favour, setting Him a portion and believing it a voluntary gift from themselves, when He was the one who had produced the crops and cattle and made them provision for His servants. Second, they brought in partners who had provided them with nothing and created nothing of it. Third came the unjust ruling itself.",
+            "bn": "সাদী এই রীতিতে দুটি নয়, তিনটি দোষ গোনেন। প্রথমত, তারা এমন ভাব করত যেন আল্লাহর উপর অনুগ্রহ করছে। তাঁর জন্য একটা ভাগ রেখে ভাবত, এ তাদের নিজেদের পক্ষ থেকে স্বেচ্ছায় দেওয়া দান। অথচ ফসল আর পশু তিনিই অস্তিত্বে এনেছেন, বান্দাদের রিজিক বানিয়েছেন। দ্বিতীয়ত, তারা এমন শরিকদের ভাগ বসাল, যারা তাদের কোনো রিজিক দেয়নি, এর কিছুই সৃষ্টি করেনি। তৃতীয়ত সেই অন্যায় ফায়সালা।"
+          },
+          {
+            "en": "On that third fault he is blunt. Whatever was Allah's they did not care about, even if it ended up with the partners; whatever was the partners' they tended and guarded. They said Allah is rich and has no need of it, and that the partners are poor and their share must be made good. He asks what ruling could be worse or more unjust, when they took more care over what belonged to a created thing than over the right of Allah.",
+            "bn": "তৃতীয় দোষ নিয়ে তিনি কোনো রাখঢাক করেন না। যা আল্লাহর, তা নিয়ে তাদের কোনো মাথাব্যথা ছিল না, শরিকদের কাছে চলে গেলেও না। আর যা শরিকদের, তা তারা যত্ন করে আগলে রাখত। বলত, আল্লাহ ধনী, তাঁর এর দরকার নেই, আর শরিকরা গরিব, তাদের ভাগ পূরণ করতেই হবে। সাদী প্রশ্ন করেন, এর চেয়ে মন্দ আর অন্যায় ফায়সালা আর কী হতে পারে? সৃষ্ট বস্তুর পাওনা নিয়ে তারা যতটা খাটত, আল্লাহর হক নিয়ে ততটা নয়।"
+          },
+          {
+            "en": "Then as-Sa'di offers a second possible meaning, resting on a narration he places in the Sahih. Muslim records it from Abu Hurayrah, number 2985: the Messenger of Allah ﷺ said, 'Allah, Blessed and Exalted, said: I am the most free of need of partners from partnership. Whoever does a deed in which he associates others with Me, I leave him and his partnership.' (our translation) On this reading, what they set aside for Allah never reaches Him, being given with shirk; it becomes the partners' portion, since He accepts only what is purely His.",
+            "bn": "এরপর সাদী আরেকটি সম্ভাব্য অর্থ তুলে ধরেন। এর ভিত্তি এমন এক বর্ণনা, যা তাঁর কথায় সহীহ গ্রন্থে প্রমাণিত। ইমাম মুসলিম আবু হুরায়রা (রাঃ) থেকে তা বর্ণনা করেছেন, নম্বর ২৯৮৫: রাসূলুল্লাহ ﷺ বলেছেন, 'আল্লাহ তাবারাকা ওয়া তাআলা বলেন: শরিকদের মধ্যে শিরক থেকে আমি সবচেয়ে বেশি অমুখাপেক্ষী। যে এমন কোনো আমল করে, যাতে আমার সঙ্গে অন্য কাউকে শরিক করে, আমি তাকে আর তার শিরককে ছেড়ে দিই।' এই ব্যাখ্যায় আল্লাহর জন্য রাখা ভাগ তাঁর কাছে মোটেই পৌঁছায় না, কারণ তা দেওয়া হয়েছে শিরকের সঙ্গে। তা শরিকদের ভাগ হয়ে যায়, কেননা তিনি কেবল খাঁটিভাবে তাঁর জন্য করা আমলই কবুল করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Division Wrong Twice Over",
+          "bn": "দুবার ভুল এক বণ্টন"
+        },
+        "p": [
+          {
+            "en": "That narration is general and was not narrated about this verse; as-Sa'di offers it as a possible reading, beside the one he gives first. The closing words, sa'a ma yahkumun, are where Ibn Kathir finds the double wrong. Evil is what they apportion, he says, for they erred first in dividing at all, since Allah is Lord, Owner and Creator of everything and all of it is His. Then, having divided on their own claim, they did not even keep that corrupt division, but cheated within it.",
+            "bn": "হাদীসটি সাধারণ কথা, এই আয়াত প্রসঙ্গে বর্ণিত নয়। সাদী একে প্রথম ব্যাখ্যার পাশে একটি সম্ভাব্য ব্যাখ্যা হিসেবে এনেছেন। শেষ শব্দগুলো, সাআ মা ইয়াহকুমূন, এখানেই ইবনে কাসীর দ্বিগুণ অন্যায় দেখতে পান। তাঁর ভাষায়, তারা যা ভাগ করে তা কত মন্দ! প্রথম ভুল ভাগ করতে বসাতেই। কারণ আল্লাহ সবকিছুর রব, মালিক ও স্রষ্টা, সবকিছুই তাঁর। এরপর নিজেদের দাবিমতো ভাগ করেও সেই বিকৃত ভাগটুকুও তারা রক্ষা করেনি, বরং তার ভেতরেও ঠকিয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir sets the verse beside three others with the same lopsided sharing: they assign daughters to Allah and to themselves what they desire, in 16:57; they assign Him a part from His own servants, in 43:15; and is the male for you and the female for Him, an unfair division indeed, in 53:21 and 53:22. He and at-Tabari also relay from Ibn Abbas a link between this verse's livestock and the animals they declared sacred, the bahirah, sa'ibah, wasilah and ham, which 5:103 names and denies came from Allah.",
+            "bn": "ইবনে কাসীর আয়াতটিকে আরও তিনটি আয়াতের পাশে রাখেন, যেখানে একই একপেশে ভাগ দেখা যায়। ১৬:৫৭ আয়াতে তারা আল্লাহর জন্য কন্যা নির্ধারণ করে, আর নিজেদের জন্য যা মন চায়। ৪৩:১৫ আয়াতে তারা তাঁর বান্দাদের মধ্য থেকেই তাঁর অংশ বানায়। আর ৫৩:২১ ও ৫৩:২২ আয়াতে: তোমাদের জন্য পুত্র আর তাঁর জন্য কন্যা? এ তো বড় অন্যায় বণ্টন। ইবনে কাসীর আর তাবারী দুজনেই ইবনে আব্বাস (রাঃ) থেকে বর্ণনা করেন যে এ আয়াতের পশু বলতে সেই পবিত্র ঘোষিত পশুদেরও বোঝায়: বাহীরা, সাইবা, ওয়াসীলা আর হাম। ৫:১০৩ আয়াত এগুলোর নাম নিয়ে বলে দেয়, আল্লাহ এসব নির্ধারণ করেননি।"
+          },
+          {
+            "en": "At-Tabari reads the verdict as Allah's own complaint: they did wrong in their ruling, for they took from My share for their partners and gave Me nothing from the partners' share. As-Suddi adds that when their gods' crop failed and Allah's flourished they said our gods must have their keep, and took from Allah's; when Allah's failed they said, had He wished He would have made His own grow. At-Tabari's summary: they equated their Creator with things that neither harm nor benefit, then favoured those things over Him.",
+            "bn": "তাবারী রায়টিকে পড়েন আল্লাহর নিজের অভিযোগ হিসেবে: তারা তাদের ফায়সালায় অন্যায় করেছে, আমার ভাগ থেকে নিয়ে শরিকদের দিয়েছে, অথচ শরিকদের ভাগ থেকে আমাকে কিছুই দেয়নি। সুদ্দীর বর্ণনায় আরও আছে: দেবদেবীর ফসল নষ্ট হলে আর আল্লাহর ভাগে ফলন ভালো হলে তারা বলত, আমাদের দেবতাদের খরচ তো চালাতেই হবে। তারপর আল্লাহর ভাগ থেকে নিয়ে নিত। আল্লাহর ভাগ নষ্ট হলে বলত, তিনি চাইলে নিজের ভাগ নিজেই বাড়িয়ে নিতেন। তাবারীর সারকথা: যারা কোনো ক্ষতি বা উপকার করতে পারে না, তাদের তারা স্রষ্টার সমকক্ষ বানাল, তারপর ভাগের বেলায় তাঁর উপরেও তাদের প্রাধান্য দিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Custom Islam Ended",
+          "bn": "ইসলাম যে রীতির ইতি টানল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays, through Sa'id ibn Jubayr, a remark of Ibn Abbas about this stretch of al-An'am and what it shows of the ignorance of the Arabs; he names no collection for it. He then quotes Ibn al-Arabi, who calls the remark sound and adds that taking gods besides Allah was a far greater ignorance than their tampering with the lawful and unlawful, since a wrong against Allah is greater than a wrong against created things.",
+            "bn": "কুরতুবী সাঈদ ইবনে জুবাইরের সূত্রে ইবনে আব্বাস (রাঃ)-এর একটি মন্তব্য আনেন, আনআমের এই অংশ নিয়ে আর তাতে আরবদের অজ্ঞতা কীভাবে ফুটে ওঠে তা নিয়ে। তিনি এর কোনো হাদীসগ্রন্থের নাম দেননি। এরপর তিনি ইবনুল আরাবীর কথা উদ্ধৃত করেন। ইবনুল আরাবী মন্তব্যটিকে সঠিক বলেন, সঙ্গে যোগ করেন: হালাল-হারাম নিয়ে তাদের কারসাজির চেয়ে আল্লাহর পাশাপাশি দেবতা গ্রহণ করা ছিল অনেক বড় অজ্ঞতা। কারণ আল্লাহর বিরুদ্ধে সীমালঙ্ঘন সৃষ্টির বিরুদ্ধে সীমালঙ্ঘনের চেয়ে অনেক গুরুতর।"
+          },
+          {
+            "en": "Al-Qurtubi then asks why such folly is recorded at all. It was something Islam removed, he says, and Allah abolished it by sending the Messenger. It might have seemed better to let it die and be forgotten, yet Allah mentioned it in His text and set it out. The wisdom, he suggests, and Allah knows best, is that His decree had already gone ahead that disbelief and confusion would not cease until the Day of Resurrection. The record stays because the pattern can return.",
+            "bn": "তারপর কুরতুবী প্রশ্ন তোলেন, এমন নির্বুদ্ধিতার বিবরণ আদৌ রাখা হলো কেন? তাঁর কথায়, এ জিনিস ইসলাম দূর করে দিয়েছে, রাসূল পাঠিয়ে আল্লাহ তা বাতিল করেছেন। মনে হতে পারত, একে মরে যেতে আর ভুলে যেতে দেওয়াই ভালো। তবু আল্লাহ নিজের বাণীতে এর উল্লেখ করেছেন, খুলে বলেছেন। কুরতুবীর ধারণা, আর আল্লাহই ভালো জানেন, এর হিকমত হলো: আল্লাহর ফায়সালা আগেই হয়ে আছে যে কুফর আর গোলমাল কিয়ামত পর্যন্ত থামবে না। বিবরণটা তাই রয়ে গেছে, কারণ ধরনটা আবার ফিরে আসতে পারে।"
+          },
+          {
+            "en": "It needs saying plainly. The verse describes what the polytheists of Arabia did with their harvests and herds, a practice al-Qurtubi notes Islam brought to an end. It names no one living and licenses nothing against any person or community today. Nor is it a verdict on anyone's charity, offerings or way of giving. Whatever it teaches a believer now, it teaches by turning the question inward.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে আরবের মুশরিকরা তাদের ফসল আর পশু নিয়ে কী করত। কুরতুবী জানান, ইসলাম সেই রীতির অবসান ঘটিয়েছে। আয়াত আজকের কোনো জীবিত মানুষের নাম নেয় না, কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। কারও দান-সদকা বা দেওয়ার ধরন নিয়েও এটি কোনো রায় নয়। আজ একজন মুমিনকে এ আয়াত যা শেখায়, তা শেখায় প্রশ্নটা নিজের দিকে ফিরিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First Thing to Be Cut",
+          "bn": "সবার আগে যা কাটা পড়ে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws that lesson explicitly. The verse admonishes the disbelievers of Arabia, it says, but by implication it holds a sharp lesson for Muslims. Life, body and mind are all given by Allah, and His right would cover all of them. Yet a believer who fixes some hour of the day for remembrance, prayer and recitation often finds that this is the hour that gives way. An urgent call or appointment arrives, and work and rest are kept untouched.",
+            "bn": "মাআরিফুল কুরআন শিক্ষাটা খোলাখুলি বলে দেয়। তার ভাষায়, আয়াতটি আরবের কাফিরদের তিরস্কার করে, তবে পরোক্ষে মুসলমানদের জন্যও এতে কড়া শিক্ষা আছে। জীবন, শরীর, মন, সবই আল্লাহর দেওয়া, আর তাঁর হক এর সবটুকু জুড়েই। অথচ যে মুমিন দিনের কোনো একটা সময় জিকির, নামায আর তিলাওয়াতের জন্য ঠিক করে রাখেন, প্রায়ই দেখা যায় সেই সময়টাই ছাড় দেয়। জরুরি কোনো ডাক বা সাক্ষাৎ এসে পড়ে, আর কাজ ও বিশ্রামের সময় অক্ষত থেকে যায়।"
+          },
+          {
+            "en": "In Ma'arif's words, the axe falls on nothing but the time set aside for devotion to Allah. The share labelled for Allah is the share allowed to shrink, because He is free of need; the other shares are kept whole, because they press. The excuse the polytheists gave, that Allah has no need of it, is true of Allah and false as a reason, since His freedom from need was never a licence to give Him less.",
+            "bn": "মাআরিফের ভাষায়, কোপ পড়ে কেবল সেই সময়ের উপর, যা আল্লাহর ইবাদতের জন্য রাখা ছিল। আল্লাহর নামে চিহ্নিত ভাগটাকেই ছোট হতে দেওয়া হয়, কারণ তিনি অমুখাপেক্ষী। বাকি ভাগগুলো পুরো থাকে, কারণ সেগুলো তাগাদা দেয়। মুশরিকদের অজুহাত ছিল, আল্লাহর এর দরকার নেই। কথাটা আল্লাহর ব্যাপারে সত্য, কিন্তু অজুহাত হিসেবে মিথ্যা। তাঁর অমুখাপেক্ষিতা কখনোই তাঁকে কম দেওয়ার অনুমতি ছিল না।"
+          },
+          {
+            "en": "As-Sa'di's second reading adds a quieter test. Allah accepts only what is done purely for His face, and a deed shared with another aim is left to that aim. So the question is not only how much is set aside for Allah, but whether it stays His. Mixed intentions and the quiet hope of being seen work the way the wind did in Ikrimah's report, carrying a little across. The verse gives the remedy in its first clause: all of it came from Him.",
+            "bn": "সাদীর দ্বিতীয় ব্যাখ্যা আরও একটা নীরব পরীক্ষার কথা মনে করায়। আল্লাহ কেবল সেই আমল কবুল করেন যা খাঁটিভাবে তাঁর সন্তুষ্টির জন্য। যে আমলে অন্য উদ্দেশ্য ভাগ বসায়, তা সেই উদ্দেশ্যের কাছেই ছেড়ে দেওয়া হয়। তাই প্রশ্ন শুধু এটা নয় যে আল্লাহর জন্য কতটা রাখা হলো, বরং সেটা তাঁরই থাকল কি না। মিশ্র নিয়ত আর লোকে দেখুক এই চাপা আশা, ইকরিমার বর্ণনার বাতাসের মতো, অল্প অল্প করে অন্য দিকে উড়িয়ে নিয়ে যায়। প্রতিকার আয়াতের প্রথম অংশেই আছে: সবকিছুই এসেছে তাঁর কাছ থেকে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:138": {
     "sections": [
       {
