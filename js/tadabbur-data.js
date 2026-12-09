@@ -44359,6 +44359,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Living near a holy place is not owning it: its rightful keepers are the God-fearing, and no keeper may turn worshippers away from Allah's House.",
     "lessonBn": "পবিত্র স্থানের কাছে থাকা মানেই তার মালিক হওয়া নয়। তার প্রকৃত অভিভাবক মুত্তাকীরা, আর কোনো রক্ষকেরই আল্লাহর ঘর থেকে ইবাদতকারীদের ফিরিয়ে দেওয়ার অধিকার নেই।"
+  },
+  "8:12": {
+    "reflectionEn": "Before the order comes the assurance: I am with you. Only then: so make firm those who believe. The verse speaks into the heaviest hour of Badr, when a small band faced a far larger army, and it turns to hearts first. Fear would be cast into one camp; steadiness was to be given to the other. The striking that follows belongs to that battle on that day, and it is no warrant against anyone now. What carries over is the order of things. Courage here is not manufactured by the one who feels it. It is given, and it often arrives through someone who stands close at the right moment. Who has Allah sent to steady me, and whom might I steady in turn?",
+    "reflectionBn": "হুকুমের আগে আসে আশ্বাস: আমি তোমাদের সঙ্গে আছি। তারপরই বলা হয়: অতএব মুমিনদের দৃঢ় রাখো। আয়াতটি বদরের সবচেয়ে ভারী মুহূর্তের কথা বলে। ছোট্ট একটি দল দাঁড়িয়ে আছে অনেক বড় এক বাহিনীর সামনে, আর আল্লাহর কথা প্রথমে যায় অন্তরের দিকে। এক শিবিরের অন্তরে ঢালা হবে ভয়, অন্য শিবিরকে দেওয়া হবে দৃঢ়তা। এরপর আঘাতের যে হুকুম, তা সেই দিনের সেই যুদ্ধের কথা। আজকের কারও বিরুদ্ধে তা কোনো ছাড়পত্র নয়। যা আমাদের কাছে পৌঁছায়, তা হলো ক্রমটা। সাহস এখানে মানুষ নিজে বানায় না। সাহস দেওয়া হয়। আর অনেক সময় তা আসে ঠিক সময়ে পাশে দাঁড়ানো কোনো মানুষের মাধ্যমে। আমাকে দৃঢ় রাখতে আল্লাহ কাকে পাঠিয়েছেন? আর আমি কাকে দৃঢ় রাখতে পারি?",
+    "pointsEn": [
+      "The command to steady others came after the words I am with you. Where do I look for my own steadiness before I try to steady anyone else?",
+      "Who stood beside me in a hard hour and made my footing firmer, and have I thanked both that person and the One who sent them?",
+      "Whose resolve could I strengthen this week with a true word of good news instead of passing on my own worries?",
+      "The verse discloses a help the believers could not see at the time. What help in my own life did I only recognise long afterwards?",
+      "When I read verses about a battle, do I keep them in the place and time the Qur'an itself gives them?"
+    ],
+    "pointsBn": [
+      "অন্যদের দৃঢ় রাখার হুকুম এসেছে 'আমি তোমাদের সঙ্গে আছি' কথাটির পরে। অন্য কাউকে সামলানোর আগে আমি নিজের দৃঢ়তা কোথায় খুঁজি?",
+      "কঠিন সময়ে কে আমার পাশে দাঁড়িয়ে আমার পা শক্ত করে দিয়েছিল? তাকে এবং যিনি তাকে পাঠিয়েছেন, দুজনের শোকরই কি আমি আদায় করেছি?",
+      "নিজের দুশ্চিন্তা ছড়ানোর বদলে সত্য একটা সুসংবাদ দিয়ে এ সপ্তাহে কার মনোবল আমি বাড়াতে পারি?",
+      "আয়াতটি এমন এক সাহায্যের কথা জানায়, যা মুমিনরা তখন চোখে দেখেননি। আমার জীবনের কোন সাহায্য আমি অনেক পরে গিয়ে চিনেছি?",
+      "যুদ্ধের আয়াত পড়ার সময় আমি কি সেগুলোকে কুরআনের দেওয়া স্থান-কালের ভেতরেই রাখি?"
+    ],
+    "lessonEn": "Steadiness is given before it is felt: seek it from Allah first, then be for someone else the true word that makes their footing firm.",
+    "lessonBn": "দৃঢ়তা অনুভব করার আগেই তা দেওয়া হয়: প্রথমে আল্লাহর কাছে তা চান, তারপর অন্য কারও জন্য হয়ে উঠুন সেই সত্য কথা, যা তার পা শক্ত করে দেয়।"
   }
 };
 

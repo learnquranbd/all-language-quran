@@ -619,6 +619,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Favour Disclosed Afterwards",
+          "bn": "পরে জানানো এক অনুগ্রহ"
+        },
+        "p": [
+          {
+            "en": "Idh yuhi rabbuka ila l-mala'ikati: when your Lord was inspiring the angels. Surah al-Anfal walks back through Badr moment by moment: the promise of 8:7, the cry for help and the thousand angels of 8:9, the sleep and the rain of 8:11. Here the recall turns from what the believers felt to what passed above them. The verse reports words they could not have heard, spoken by Allah to the angels, and hands them to the believers.",
+            "bn": "ইয ইউহী রাব্বুকা ইলাল মালাইকাহ: যখন আপনার রব ফেরেশতাদের প্রতি ওহী পাঠাচ্ছিলেন। সূরা আনফাল বদরের দিনটিকে ফিরে দেখে মুহূর্ত ধরে ধরে। ৮:৭ আয়াতে প্রতিশ্রুতি, ৮:৯ আয়াতে সাহায্যের আকুতি আর হাজার ফেরেশতা, ৮:১১ আয়াতে তন্দ্রা আর বৃষ্টি। এবার স্মৃতি সরে যায় মুমিনদের অনুভূতি থেকে তাদের মাথার উপরে যা ঘটছিল সেদিকে। আল্লাহ ফেরেশতাদের যা বলেছিলেন, মুমিনরা তা নিজ কানে শোনার উপায় ছিল না। আয়াতটি সেই কথাই তাদের হাতে তুলে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir calls it a hidden favour that Allah made plain to them so that they would thank Him for it. He inspired the angels He had sent down to support His Prophet, His religion and the believing party, in a communication between Him and them, to make the believers firm. Al-Qurtubi asks what governs the opening idh: the verb yuthabbit at the close of 8:11, so that the feet were made firm at that very time; or li-yarbit before it; or an implied remember.",
+            "bn": "ইবন কাসীর একে বলেন গোপন এক নিয়ামত, যা আল্লাহ তাদের সামনে খুলে দিয়েছেন যাতে তারা এর শোকর আদায় করে। নিজের নবী, নিজের দ্বীন আর মুমিনদের দলকে সাহায্য করতে যে ফেরেশতাদের তিনি নামিয়েছিলেন, তাদের সঙ্গে নিজের একান্ত কথায় তিনি হুকুম দিলেন মুমিনদের দৃঢ় রাখতে। কুরতুবী প্রশ্ন তোলেন, শুরুর 'ইয' শব্দটি কোন ক্রিয়ার সঙ্গে বাঁধা। হতে পারে ৮:১১ আয়াতের শেষের 'ইউসাব্বিত', অর্থাৎ ঠিক সেই সময়েই পা দৃঢ় করা হয়েছিল। হতে পারে তার আগের 'লি-ইয়ারবিত'। আবার হতে পারে উহ্য একটি 'স্মরণ করো'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With You, and Therefore",
+          "bn": "সঙ্গে আছি, তাই"
+        },
+        "p": [
+          {
+            "en": "Anni ma'akum: I am with you. At-Tabari glosses it in a single word, I help you. Al-Baghawi says with aid and victory, al-Qurtubi with victory and help, and as-Sa'di adds support to the pair. The Muyassar, glossing the clause, has Allah tell the angels He had sent to the Muslims at Badr that He was with them, aiding them and giving them victory.",
+            "bn": "আন্নী মাআকুম: আমি তোমাদের সঙ্গে আছি। তাবারী এক শব্দে এর ব্যাখ্যা দেন: আমি তোমাদের সাহায্য করব। বাগাভী বলেন, সহায়তা আর বিজয় দিয়ে সঙ্গে আছি। কুরতুবী বলেন বিজয় আর সাহায্যের কথা, আর সা'দী এ দুটির সঙ্গে জোড়েন সমর্থন। মুয়াসসারের ব্যাখ্যায় আল্লাহ বদরে মুসলিমদের সাহায্যে পাঠানো ফেরেশতাদের জানাচ্ছেন, তিনি তাদের সঙ্গে আছেন, তাদের সহায়তা করছেন, বিজয় দিচ্ছেন।"
+          },
+          {
+            "en": "The assurance comes first and the task second, joined by fa: I am with you, so make firm those who believe. The angels are not asked to give footing to others before they have been told where their own comes from. The same shape runs on through the verse. Allah announces what He Himself will do, sa-ulqi, I will cast, and only after that comes a second fa and a second command. Whatever the verse asks of its agents rests on what Allah has first said He will do.",
+            "bn": "আগে আশ্বাস, পরে দায়িত্ব, মাঝখানে 'ফা' দিয়ে জোড়া: আমি তোমাদের সঙ্গে আছি, অতএব মুমিনদের দৃঢ় রাখো। অন্যকে পায়ের ভিত দিতে বলার আগে ফেরেশতাদের জানিয়ে দেওয়া হয়, তাদের নিজেদের ভিত কোথা থেকে আসে। আয়াতের বাকি অংশেও একই গড়ন। আল্লাহ প্রথমে জানান তিনি নিজে কী করবেন: সা-উলকী, আমি ঢেলে দেব। তার পরেই আসে দ্বিতীয় 'ফা', দ্বিতীয় হুকুম। আয়াত যাদের কাছে যা চায়, তার সবটাই দাঁড়িয়ে আছে আল্লাহ আগে নিজে যা করবেন বলে ঘোষণা দিয়েছেন তার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thabbitu, Read Several Ways",
+          "bn": "সাব্বিতু: নানা পাঠ"
+        },
+        "p": [
+          {
+            "en": "Fa-thabbitu lladhina amanu: so make firm those who believe. At-Tabari's own gloss is inward: strengthen their resolve and set right their intentions in fighting their enemy. Some held that the angels' firming was their presence with the believers in the fight; others, that it was their help in fighting the enemy. Ibn Ishaq, in a report at-Tabari carries, said it means back them up. Ibn Kathir repeats Ibn Ishaq and adds two further sayings: fight alongside them, and swell their numbers.",
+            "bn": "ফা-সাব্বিতুল্লাযীনা আমানূ: অতএব মুমিনদের দৃঢ় রাখো। তাবারীর নিজের ব্যাখ্যা ভেতরের দিকে: তাদের মনোবল শক্ত করো, শত্রুর বিরুদ্ধে লড়াইয়ে তাদের নিয়ত ঠিক করে দাও। কারও মতে ফেরেশতাদের দৃঢ় রাখা মানে যুদ্ধে মুমিনদের সঙ্গে তাদের উপস্থিতি। কারও মতে শত্রুর সঙ্গে লড়াইয়ে তাদের সাহায্য। তাবারীর আনা এক বর্ণনায় ইবন ইসহাক বলেন, এর অর্থ তাদের পাশে দাঁড়িয়ে শক্তি জোগাও। ইবন কাসীর ইবন ইসহাকের কথা আবার আনেন, সঙ্গে আরও দুটি মত: তাদের সঙ্গে মিলে লড়ো, আর তাদের দল ভারী করো।"
+          },
+          {
+            "en": "One report, given by at-Tabari and copied by Ibn Kathir, he says, letter for letter, has an angel come to a man among the Companions and say: I heard these people, meaning the idolaters, saying, By Allah, if they charge us we will be routed. The Muslims passed it among themselves, and their spirits grew strong; that, its tellers said, was Allah's inspiration to His angels. Al-Baghawi, from Muqatil, reads the firming as glad tidings of victory: an angel walked ahead of the rank in the form of a man, saying, Rejoice, for Allah will help you.",
+            "bn": "তাবারীর আনা একটি বর্ণনা ইবন কাসীর হুবহু তুলে দেন, নিজেই সে কথা বলে। তাতে আছে, একজন ফেরেশতা সাহাবিদের একজনের কাছে এসে বলতেন: আমি এদের, মানে মুশরিকদের, বলতে শুনেছি, আল্লাহর কসম, ওরা যদি আমাদের উপর হামলা করে, আমরা ছত্রভঙ্গ হয়ে যাব। মুসলিমরা কথাটা একে অন্যকে বলাবলি করত, আর তাদের মন শক্ত হতো। বর্ণনাকারীরা বলেন, এটাই ছিল ফেরেশতাদের প্রতি আল্লাহর ওহী। বাগাভী মুকাতিলের সূত্রে দৃঢ় রাখাকে পড়েন বিজয়ের সুসংবাদ হিসেবে। একজন ফেরেশতা মানুষের রূপে কাতারের সামনে হেঁটে বলতেন: সুসংবাদ নাও, আল্লাহ তোমাদের সাহায্য করবেন।"
+          },
+          {
+            "en": "Al-Qurtubi gathers several of these: give them news of victory, or fight with them, or be present with them without fighting. In his account the angel in a man's shape before the rank says, March on, for Allah will help you, and the Muslims took him for one of their own. He records too, as a further view, that the firming was the Prophet ﷺ telling the believers that the angels had come down as reinforcement. As-Sa'di reads it as work on the heart: cast into their hearts boldness against their enemy, and make them want jihad and its merit.",
+            "bn": "কুরতুবী এর কয়েকটিকে এক জায়গায় আনেন: তাদের বিজয়ের সুসংবাদ দাও, অথবা তাদের সঙ্গে লড়ো, অথবা না লড়ে শুধু তাদের সঙ্গে হাজির থাকো। তিনিও সেই ফেরেশতার কথা বলেন, যিনি মানুষের রূপে কাতারের সামনে চলতেন আর বলতেন: এগিয়ে চলো, আল্লাহ তোমাদের সাহায্য করবেন। মুসলিমরা ভাবত, তিনি তাদেরই একজন। আরেকটি মত হিসেবে তিনি লেখেন, এই দৃঢ় রাখা ছিল নবী ﷺ-এর মুখে মুমিনদের জানানো যে ফেরেশতারা সাহায্য হয়ে নেমেছেন। সা'দী একে দেখেন অন্তরের কাজ হিসেবে: তাদের অন্তরে শত্রুর বিরুদ্ধে সাহস ঢেলে দাও, আর জিহাদ ও তার মর্যাদার প্রতি আগ্রহ জাগাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dread as the Larger Army",
+          "bn": "ভয়ই সবচেয়ে বড় বাহিনী"
+        },
+        "p": [
+          {
+            "en": "Sa-ulqi fi qulubi lladhina kafaru r-ru'b: I will cast terror into the hearts of those who disbelieved. The verb is in the first person singular; the casting is Allah's own act. At-Tabari explains: I will fill the hearts of those who disbelieved in Me with dread of you, O believers, until they flee from you. The Muyassar names intense fear, abasement and humiliation. Ibn Kathir has the same three fall on whoever opposed My command and denied My Messenger. Al-Baghawi relays 'Ata': He means fear of My allies.",
+            "bn": "সা-উলকী ফী কুলূবিল্লাযীনা কাফারুর রু'ব: যারা কুফরি করেছে, তাদের অন্তরে আমি ভীতি ঢেলে দেব। এখানে আল্লাহ বলছেন 'আমি', একা নিজের কথা। ঢেলে দেওয়ার কাজটি তাঁর নিজের। তাবারী ব্যাখ্যা করেন: যারা আমাকে অস্বীকার করেছে, হে মুমিনগণ, তাদের অন্তর আমি তোমাদের ভয়ে ভরে দেব, যতক্ষণ না তারা তোমাদের সামনে থেকে পালায়। মুয়াসসার বলে তীব্র ভয়, লাঞ্ছনা আর অপমানের কথা। ইবন কাসীরের ব্যাখ্যায় এই তিনটিই নেমে আসে তাদের উপর, যারা আমার হুকুমের বিরোধিতা করেছে আর আমার রসূলকে মিথ্যা বলেছে। বাগাভী আতার কথা আনেন: এখানে উদ্দেশ্য আমার বন্ধুদের প্রতি ভয়।"
+          },
+          {
+            "en": "As-Sa'di calls this terror the greatest army the believers had against their enemy. When Allah makes the believers firm and casts terror into the disbelievers' hearts, he says, the disbelievers cannot hold their ground, and Allah gives the believers their shoulders, that is, their backs in flight. The same words in the plural of majesty, sanulqi, stand at 3:151, after Uhud, and al-Qurtubi refers the reader to his discussion in Al 'Imran.",
+            "bn": "সা'দী এই ভীতিকে বলেন শত্রুর বিরুদ্ধে মুমিনদের সবচেয়ে বড় বাহিনী। তাঁর কথায়, আল্লাহ যখন মুমিনদের দৃঢ় রাখেন আর কাফিরদের অন্তরে ভীতি ঢেলে দেন, তখন কাফিররা আর টিকে থাকতে পারে না। আল্লাহ মুমিনদের হাতে তুলে দেন তাদের কাঁধ, মানে পালানোর সময় তাদের পিঠ। প্রায় একই শব্দ, তবে 'আমরা' রূপে, 'সানুলকী', এসেছে উহুদের পরে ৩:১৫১ আয়াতে। কুরতুবী পাঠককে সূরা আলে ইমরানে তাঁর আলোচনার দিকে ফিরিয়ে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Was Told to Strike",
+          "bn": "আঘাতের হুকুম কাকে"
+        },
+        "p": [
+          {
+            "en": "Fa-dribu fawqa l-a'naq: so strike above the necks. Al-Qurtubi says first that it is a command to the angels, then records the view that it is to the believers. Al-Baghawi gives both as reports and explains the angels' side: the command is joined to fa-thabbitu, so it continues the speech to the angels. He also relays Ibn al-Anbari, that the angels did not know how human beings are killed, so Allah taught them. As-Sa'di holds both open, adding that if the angels are meant, the verse is evidence they fought at Badr.",
+            "bn": "ফাদরিবূ ফাওকাল আ'নাক: অতএব ঘাড়ের উপরে আঘাত করো। কুরতুবী প্রথমে বলেন, এটি ফেরেশতাদের প্রতি হুকুম। তারপর লেখেন আরেকটি মত, যে হুকুমটা মুমিনদের প্রতি। বাগাভী দুটিকেই বর্ণনা হিসেবে আনেন, আর ফেরেশতাদের পক্ষের যুক্তিটা খুলে বলেন। হুকুমটি 'ফা-সাব্বিতু'র সঙ্গে যুক্ত, তাই ফেরেশতাদের প্রতি কথাই এখানে চলছে। তিনি ইবনুল আনবারীর কথাও আনেন: মানুষকে কীভাবে হত্যা করা হয়, ফেরেশতারা তা জানতেন না, তাই আল্লাহ তাদের শিখিয়ে দিলেন। সা'দী দুটি পথই খোলা রাখেন। তিনি যোগ করেন, ফেরেশতারা উদ্দেশ্য হলে আয়াতটি প্রমাণ যে বদরে তারা নিজেরা লড়েছিলেন।"
+          },
+          {
+            "en": "On the other side stands at-Tabari. His conclusion is that Allah commanded the believers, teaching them how to kill the idolaters and strike them with the sword, and he names who they were: the Companions of His Prophet ﷺ who were with him at Badr. The Muyassar writes O believers into the command itself. On this reading, the speech turns at fa-dribu from the angels to the people standing in the ranks.",
+            "bn": "অন্য দিকে আছেন তাবারী। তাঁর সিদ্ধান্ত, আল্লাহ হুকুম দিয়েছিলেন মুমিনদের। মুশরিকদের কীভাবে হত্যা করতে হয়, তলোয়ারে কীভাবে আঘাত করতে হয়, তা তিনি তাদের শিখিয়ে দিচ্ছিলেন। কারা ছিলেন তারা, তাবারী তাও বলে দেন: নবী ﷺ-এর সেই সাহাবিরা, যারা বদরে তাঁর সঙ্গে ছিলেন। মুয়াসসার হুকুমের ভেতরেই 'হে মুমিনগণ' কথাটি বসিয়ে দেয়। এই পাঠে 'ফাদরিবূ' শব্দে এসে কথা ফেরেশতাদের থেকে ঘুরে যায় কাতারে দাঁড়ানো মানুষদের দিকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an does not choose between addressees. It reads the verse as giving the angels two duties: to strengthen the Muslims, whether by appearing, adding to their numbers and fighting beside them or by unseen influence on their hearts; and to fight the disbelievers themselves. It concludes that the angels apparently did both. One line reads an order given to angels; the other reads a lesson given to men. The words of the verse carry either, and this article does not choose.",
+            "bn": "মাআরিফুল কুরআন কোনো একজন সম্বোধিতকে বেছে নেয় না। তার পাঠে আয়াতটি ফেরেশতাদের দুটি দায়িত্ব দেয়। প্রথমটি মুসলিমদের শক্তি জোগানো, হয় সামনে এসে, দল ভারী করে আর পাশে লড়ে, নয়তো অদৃশ্যভাবে তাদের অন্তরে প্রভাব ফেলে। দ্বিতীয়টি নিজেরা কাফিরদের সঙ্গে লড়াই করা। মাআরিফুল কুরআনের উপসংহার, বাহ্যত ফেরেশতারা দুটিই করেছিলেন। এক পাঠে এটি ফেরেশতাদের প্রতি আদেশ, অন্য পাঠে মানুষের প্রতি শিক্ষা। আয়াতের শব্দ দুটিই বহন করে, আর এই লেখা কোনোটিকে বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heads, Necks and Fingertips",
+          "bn": "মাথা, ঘাড় আর আঙুলের ডগা"
+        },
+        "p": [
+          {
+            "en": "Fawqa l-a'naq, above the necks, divided the early authorities. 'Ikrima said it means the heads, since the head is what sits above the neck, and al-Qurtubi has Ibn Abbas (RA) say every head and skull. Those who held this, at-Tabari reports, argued that above the necks cannot simply mean the necks: if it could, a speaker might say below the necks and mean the necks too, which would turn speech upside down.",
+            "bn": "ফাওকাল আ'নাক, অর্থাৎ ঘাড়ের উপরে। এর অর্থ নিয়ে পূর্বসূরিরা একমত নন। ইকরিমা বলেন, এর মানে মাথা, কারণ ঘাড়ের উপরে তো মাথাই থাকে। কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, প্রতিটি মাথা ও খুলি। তাবারী জানান, এ মতের লোকেরা যুক্তি দিতেন: ঘাড়ের উপরে বলে শুধু ঘাড় বোঝানো যায় না। তা যদি যেত, তবে ঘাড়ের নিচে বলেও ঘাড় বোঝানো যেত, আর তাতে কথার অর্থই উল্টে যায়।"
+          },
+          {
+            "en": "'Atiyya and ad-Dahhak said it means the necks themselves, with fawqa as an added word; al-Qurtubi names al-Akhfash with them, and al-Baghawi and Ibn Kathir point to 47:4, which speaks of striking the necks. A third view takes fawqa in the sense of 'ala, on the necks. Against the added-word reading, al-Qurtubi quotes Muhammad ibn Yazid: that is a mistake, since fawqa carries a meaning and cannot be redundant; the sense is that striking the faces and what is near them was made permissible. At-Tabari declines to narrow it at all.",
+            "bn": "আতিয়্যা আর দাহহাক বলেন, এর মানে খোদ ঘাড়, আর 'ফাওকা' এখানে বাড়তি শব্দ। কুরতুবী তাদের সঙ্গে আখফাশের নামও নেন। বাগাভী আর ইবন কাসীর এর সমর্থনে দেখান ৪৭:৪ আয়াত, যেখানে ঘাড়ে আঘাতের কথা আছে। তৃতীয় মতে 'ফাওকা' এখানে 'আলা'র অর্থে, মানে ঘাড়ের উপর। বাড়তি শব্দের মতের বিরুদ্ধে কুরতুবী মুহাম্মাদ ইবন ইয়াযীদের কথা আনেন: এটা ভুল, কারণ 'ফাওকা' অর্থ বহন করে, তাকে বাড়তি বলা চলে না। তাঁর মতে অর্থ হলো, মুখ আর তার কাছের অংশে আঘাত করা বৈধ করা হয়েছিল। তাবারী অর্থটিকে কোনো দিকে সংকুচিত করতে রাজি নন।"
+          },
+          {
+            "en": "In at-Tabari's words, both heads and necks are possible, and with no proof to restrict it the command covers heads, necks, hands and feet. Kulla banan he explains as the plural of bananah, the tips of the fingers and toes. Ibn Abbas, through 'Ali ibn Abi Talha, and Ibn Jurayj and ad-Dahhak said the extremities. 'Atiyya said every joint, as did ad-Dahhak in a second report; 'Ikrima and as-Suddi are reported with both. Al-Qurtubi gives a reason: strike a man's fingers and he can no longer fight, unlike a blow to other limbs.",
+            "bn": "তাবারীর ভাষায়, মাথা আর ঘাড় দুটিই সম্ভব। সংকুচিত করার মতো কোনো প্রমাণ নেই বলে হুকুমে মাথা, ঘাড়, হাত আর পা সবই পড়ে। 'কুল্লা বানান' প্রসঙ্গে তিনি বলেন, বানান হলো বানানাহ শব্দের বহুবচন, অর্থাৎ হাত-পায়ের আঙুলের ডগা। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ), আর ইবন জুরাইজ ও দাহহাক বলেন, অঙ্গপ্রান্ত। আতিয়্যা বলেন প্রতিটি গিঁট, আর দাহহাকের আরেক বর্ণনাতেও তাই। ইকরিমা আর সুদ্দী থেকে দুটি কথাই এসেছে। কুরতুবী একটি কারণ দেখান: আঙুলে আঘাত লাগলে মানুষ আর লড়তে পারে না, অন্য অঙ্গে আঘাতে যা হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Whip Heard Over Badr",
+          "bn": "বদরের আকাশে চাবুকের শব্দ"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi cites one report through his chain to Muslim, and it stands in Sahih Muslim 1763, inside a longer narration whose opening, on the Prophet's ﷺ prayer at Badr, belongs to 8:9. Abu Zumail says Ibn Abbas (RA) told him: 'While on that day a Muslim was chasing a disbeliever who was going ahead of him, he heard over him the swishing of the whip and the voice of the rider saying: Go ahead, Haizum! He glanced at the polytheist who had (now) fallen down on his back.'",
+            "bn": "বাগাভী একটি বর্ণনা আনেন নিজের সনদে, যা মুসলিম পর্যন্ত পৌঁছায়। বর্ণনাটি আছে সহীহ মুসলিম ১৭৬৩-তে, একটি দীর্ঘ হাদীসের ভেতরে, যার শুরুর অংশ বদরে নবী ﷺ-এর দোয়া নিয়ে, আর সে অংশ ৮:৯ আয়াতের প্রসঙ্গ। আবু যুমাইল বলেন, ইবন আব্বাস (রাঃ) তাঁকে বলেছেন: 'সেদিন একজন মুসলিম তার সামনে ছুটে চলা এক মুশরিকের পিছু ধাওয়া করছিলেন। হঠাৎ তিনি মাথার উপরে চাবুকের আঘাতের শব্দ আর এক ঘোড়সওয়ারের কণ্ঠ শুনলেন: এগিয়ে চলো, হাইযূম! তিনি সামনের মুশরিকের দিকে তাকিয়ে দেখলেন, সে চিত হয়ে পড়ে গেছে।' (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The report goes on: 'When he looked at him (carefully he found that) there was a scar on his nose and his face was torn as if it had been lashed with a whip, and had turned green with its poison. An Ansari came to the Messenger of Allah (ﷺ) and related this (event) to him. He said: You have told the truth. This was the help from the third heaven. The Muslims that day (i.e. the day of the Battle of Badr) killed seventy persons and captured seventy.' Al-Baghawi places it under this verse; the narration itself names no verse.",
+            "bn": "বর্ণনাটি চলতে থাকে: 'ভালো করে তাকিয়ে তিনি দেখলেন, তার নাকে দাগ পড়েছে, আর চাবুকের আঘাতের মতো তার মুখ ফেটে গেছে, পুরো জায়গাটা সবুজ হয়ে গেছে। সেই আনসারী রসূলুল্লাহ ﷺ-এর কাছে এসে ঘটনাটি জানালেন। তিনি বললেন: তুমি সত্য বলেছ। এ ছিল তৃতীয় আসমানের সাহায্য। সেদিন মুসলিমরা সত্তরজনকে হত্যা করেছিলেন আর সত্তরজনকে বন্দি করেছিলেন।' (আমাদের অনুবাদ) বাগাভী বর্ণনাটি এই আয়াতের অধীনে এনেছেন, তবে বর্ণনার ভেতরে কোনো আয়াতের নাম নেই।"
+          },
+          {
+            "en": "Other reports here are only mentioned. Al-Baghawi gives, without a chain, accounts from two Companions who fought at Badr, Abu Dawud al-Mazini and Sahl ibn Hunayf, about enemies falling to blows no Muslim had struck, and from Abu l-Yusr on how he captured al-'Abbas (RA). At-Tabari and Ibn Kathir carry, through al-Mas'udi from al-Qasim, a saying ascribed to the Prophet ﷺ about the purpose of his mission. It names no Companion between al-Qasim and the Prophet ﷺ, it is not graded, and nothing here is built on it.",
+            "bn": "এখানে আরও কিছু বর্ণনা আসে, সেগুলোর শুধু উল্লেখ থাকল। বাগাভী সনদ ছাড়াই আনেন বদরে লড়া দুই সাহাবি, আবু দাউদ আল-মাযিনী আর সাহল ইবন হুনাইফের বিবরণ, এমন শত্রুদের নিয়ে যারা কোনো মুসলিমের আঘাত ছাড়াই লুটিয়ে পড়েছিল। আবুল ইয়াসার কীভাবে আব্বাস (রাঃ)-কে বন্দি করেছিলেন, সে বিবরণও তিনি আনেন। তাবারী আর ইবন কাসীর মাসউদীর সূত্রে কাসিম থেকে এমন একটি কথা আনেন, যা নবী ﷺ-এর দিকে সম্পৃক্ত, তাঁর প্রেরণের উদ্দেশ্য নিয়ে। কাসিম আর নবী ﷺ-এর মাঝে কোনো সাহাবির নাম তাতে নেই, এর কোনো মান নির্ণয় করা হয়নি, আর এখানে এর উপর কিছুই দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Inside Its Own Day",
+          "bn": "সেদিনের ভেতরেই রাখা"
+        },
+        "p": [
+          {
+            "en": "The next verse gives the reason in its own words: that is because they opposed Allah and His Messenger, 8:13. As-Sa'di glosses the opposition as making war on Allah and His Messenger and coming out against them openly in enmity. At-Tabari places the command with the Companions who fought at Badr. Ma'arif al-Qur'an calls what befell the Makkan army there a small part of the punishment due to people hostile to Allah and His Messenger, with the heavier part in the Hereafter.",
+            "bn": "পরের আয়াত নিজের ভাষাতেই কারণ জানায়: এর কারণ, তারা আল্লাহ ও তাঁর রসূলের বিরোধিতা করেছিল (৮:১৩)। সা'দী এই বিরোধিতার ব্যাখ্যা দেন: আল্লাহ ও তাঁর রসূলের বিরুদ্ধে যুদ্ধ করা আর প্রকাশ্যে শত্রুতা নিয়ে তাদের মুখোমুখি দাঁড়ানো। তাবারী হুকুমটিকে রাখেন বদরে লড়া সাহাবিদের সঙ্গে। মাআরিফুল কুরআন বলে, সেখানে মক্কার বাহিনীর উপর যা নেমেছিল, তা আল্লাহ ও রসূলের শত্রুদের প্রাপ্য শাস্তির সামান্য অংশ, আর ভারী অংশটি আখিরাতে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: help given at Badr, on a day the Qur'an names, against an army that had come out to fight. It licenses nothing against any living person or community. No reader may lift the words strike above the necks out of that day and turn them on a neighbour, a stranger or a people. The questions it puts to a reader now concern where steadiness comes from, not whom to strike.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ঠিক তা-ই বর্ণনা করে, যা তার শব্দে আছে: বদরের দিনে দেওয়া সাহায্য, এমন এক দিনে যার নাম কুরআন নিজেই নিয়েছে, লড়তে বেরিয়ে আসা এক বাহিনীর বিরুদ্ধে। আজকের কোনো জীবিত মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। 'ঘাড়ের উপরে আঘাত করো' কথাটি সেই দিন থেকে তুলে এনে প্রতিবেশী, অচেনা কেউ বা কোনো জাতির দিকে তাক করার অধিকার কোনো পাঠকের নেই। আজকের পাঠকের সামনে এর প্রশ্ন হলো দৃঢ়তা কোথা থেকে আসে, কাকে আঘাত করতে হবে তা নয়।"
+          },
+          {
+            "en": "What remains for the reader is the shape of the verse. The help began before anyone saw it: words passed between Allah and the angels, and the believers learned of them only when the verse came down. In the reports, steadiness reached them through others, a word in a man's ear, news passed along the rank, a figure walking ahead. A believer under strain today can ask Allah for firm footing first, look for the people He sends to give it, and pass a true word of strength further down the line.",
+            "bn": "পাঠকের জন্য থেকে যায় আয়াতের গড়নটা। সাহায্য শুরু হয়েছিল কেউ তা দেখার আগেই। আল্লাহ আর ফেরেশতাদের মধ্যে কথা হয়েছিল, আর মুমিনরা তা জানলেন আয়াত নাজিল হওয়ার পরে। বর্ণনাগুলোতে দৃঢ়তা তাদের কাছে পৌঁছেছিল অন্যদের হাত ধরে: কারও কানে বলা একটি কথা, কাতারে কাতারে ছড়িয়ে পড়া একটি খবর, সামনে হেঁটে চলা একটি অবয়ব। আজ চাপের মধ্যে থাকা একজন মুমিন প্রথমে আল্লাহর কাছে পায়ের ভিত চাইতে পারেন। তারপর খুঁজে নিতে পারেন সেই মানুষদের, যাদের আল্লাহ সেই ভিত দিতে পাঠান। আর সাহসের একটি সত্য কথা পৌঁছে দিতে পারেন পাশের জনের কাছে।"
+          }
+        ]
+      }
+    ]
+  },
   "8:15": {
     "sections": [
       {
