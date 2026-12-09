@@ -15551,6 +15551,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:225": {
+    "sections": [
+      {
+        "h": {
+          "en": "Do You Not See?",
+          "bn": "তুমি কি দেখ না?"
+        },
+        "p": [
+          {
+            "en": "Alam tara annahum fi kulli wadin yahimun: do you not see that in every valley they roam? It is seven words in Arabic, the second of three verses describing the poets before the exception of 26:227. The verse before it says, And the poets, the deviators follow them (26:224); the verse after it adds, and that they say what they do not do (26:226). Between them stands a picture: a figure moving from valley to valley and never arriving. The Muyassar spells out the address: do you not see, O Prophet, that they go about like the ha'im, wandering headlong?",
+            "bn": "আলাম তারা আন্নাহুম ফী কুল্লি ওয়াদিন ইয়াহীমূন: তুমি কি দেখ না, তারা প্রতিটি উপত্যকায় দিশাহারা হয়ে ঘুরে বেড়ায়? আরবিতে সাতটি শব্দ। কবিদের বর্ণনায় এখানে তিনটি আয়াত, তারপর ২৬:২২৭-এ আসে ব্যতিক্রম, আর এ আয়াতটি তাদের দ্বিতীয়। আগের আয়াত বলেছে, আর কবিদের অনুসরণ করে বিভ্রান্তরা (২৬:২২৪)। পরের আয়াত যোগ করবে, আর তারা যা বলে তা নিজেরা করে না (২৬:২২৬)। এ দুইয়ের মাঝখানে একটা ছবি: কেউ উপত্যকা থেকে উপত্যকায় চলেছে, কোথাও পৌঁছাচ্ছে না। মুয়াসসার সম্বোধনটা খুলে বলে: হে নবী, তুমি কি দেখ না, তারা হাইমের মতো, মুখ যেদিকে সেদিকে চলে যায়?"
+          },
+          {
+            "en": "As-Sa'di fills in what the Prophet is asked to see: do you not see their straying, and how deep their error goes? The question expects a yes. What it points to was visible in Makkah, as plain as a traveller seen crossing from one valley into the next. The passage has been sorting voices since 26:221 asked upon whom the devils descend and 26:222 answered: upon every sinful liar. Now the poets receive their own portrait, and its first stroke is not what they say but how they move.",
+            "bn": "নবীকে কী দেখতে বলা হচ্ছে, সা'দী তা খুলে বলেন: তুমি কি দেখ না তাদের বিপথগামিতা, আর তাদের গোমরাহি কত গভীর? প্রশ্নের উত্তর জানাই আছে: হ্যাঁ। মক্কায় জিনিসটা চোখের সামনেই ছিল, কোনো পথিককে একটা উপত্যকা পেরিয়ে আরেকটায় নামতে দেখার মতোই স্পষ্ট। ২৬:২২১ জিজ্ঞেস করেছিল শয়তানরা কাদের উপর নামে, আর ২৬:২২২ জবাব দিয়েছিল, প্রত্যেক পাপী মিথ্যুকের উপর। তখন থেকেই এ অংশটি কণ্ঠগুলোকে আলাদা করে চেনাচ্ছে। এবার কবিদের পালা। তাদের ছবির প্রথম আঁচড়ে আছে তারা কীভাবে চলে, তারা কী বলে তা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Art, or Idle Talk?",
+          "bn": "শিল্প, নাকি অসার কথা?"
+        },
+        "p": [
+          {
+            "en": "What is the valley, and what is the roaming? The early authorities did not give one answer. At-Tabari opens with Ibn Abbas (RA), through 'Ali ibn Abi Talha: in every laghw, idle and worthless talk, they plunge. Ibn Kathir and al-Baghawi relay the same words from Ibn Abbas, and al-Qurtubi gives them without naming anyone. On this reading the judgement sits inside the word itself. The valleys are kinds of talk with nothing in them, and the poets wade into each in turn.",
+            "bn": "উপত্যকা মানে কী, আর ঘুরে বেড়ানো মানে কী? পূর্বসূরিরা এর একটিমাত্র উত্তর দেননি। তাবারী শুরু করেন ইবন আব্বাস (রাঃ)-এর কথা দিয়ে, আলী ইবন আবী তালহার সূত্রে: তারা প্রতিটি লাগও, অর্থাৎ বেহুদা ও অসার কথায় ডুবে থাকে। ইবন কাসীর ও বাগাভী ইবন আব্বাস থেকে হুবহু এ কথাই আনেন, আর কুরতুবী কথাটি বলেন কারও নাম না নিয়ে। এ পাঠে রায়টা শব্দের ভেতরেই বসানো। উপত্যকাগুলো এমন সব কথা, যার ভেতরে কিছু নেই, আর কবিরা একটার পর একটায় নেমে পড়ে।"
+          },
+          {
+            "en": "A second line, also from Ibn Abbas, describes rather than condemns. Ibn Kathir has it through ad-Dahhak: in every fann, every art, of speech. He adds that Mujahid and others said the same. At-Tabari gives Mujahid's words by two routes. Through Ibn Abi Najih: fi kulli fannin yaftannun, in every art they try their skill. Through Ibn Jurayj, Mujahid glosses each word on its own: the valley is an art, and yahimun means they speak. Al-Baghawi gives the first of these wordings from Mujahid as well.",
+            "bn": "ইবন আব্বাস থেকেই আরেকটি ধারা এসেছে, যা নিন্দা করে না, বর্ণনা করে। ইবন কাসীর দাহহাকের সূত্রে আনেন: কথার প্রতিটি ফান্নে, অর্থাৎ প্রতিটি শাখা বা শিল্পে। তিনি যোগ করেন, মুজাহিদ ও অন্যরাও এ কথাই বলেছেন। তাবারী মুজাহিদের কথা আনেন দুটি সূত্রে। ইবন আবী নাজীহের সূত্রে: ফী কুল্লি ফান্নিন ইয়াফতান্নূন, প্রতিটি শিল্পে তারা কারিগরি দেখায়। ইবন জুরাইজের সূত্রে মুজাহিদ শব্দ দুটির আলাদা আলাদা ব্যাখ্যা দেন: উপত্যকা মানে শিল্প, আর ইয়াহীমূন মানে তারা বলে। বাগাভীও মুজাহিদ থেকে প্রথম ভাষ্যটিই আনেন।"
+          },
+          {
+            "en": "So two readings stand side by side. One hears in the valleys the worthlessness of the talk; the other hears its range, every genre a poet can enter. The difference is real. On the first, the fault lies in the content; on the second, it lies in a tongue that will go anywhere at all, with nothing to hold it to one road. The sources give both, and this article does not choose between them. Read together, they describe one restlessness from two sides.",
+            "bn": "তাহলে দুটি পাঠ পাশাপাশি দাঁড়িয়ে। একটি পাঠ উপত্যকায় দেখে কথার অসারতা, অন্যটি দেখে তার বিস্তার, কবি যত রকম ধারায় ঢুকতে পারে। পার্থক্যটা নিছক শব্দের নয়। প্রথম পাঠে দোষ কথার বিষয়ে। দ্বিতীয় পাঠে দোষ এমন জিহ্বার, যে যেকোনো দিকে চলে যায়, কোনো একটা পথে তাকে ধরে রাখার কিছু নেই। সূত্রগুলো দুটিই দেয়, আর এ লেখা কোনোটির পক্ষ নেয় না। একসঙ্গে পড়লে দুটি পাঠ একই অস্থিরতার দুই দিক দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Headlong, With No Aim",
+          "bn": "লক্ষ্যহীন, যেদিকে মুখ"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi takes the verb on its own. Yahimun, he says, means they veer and turn aside from the road of truth, and al-ha'im is the one who goes off headlong with no aim in view. Then he explains the figure: the valley is a likeness for the arts of speech, as people say, I am in one valley and you are in another. The picture is of feet that keep moving and a mind with no destination, and al-Baghawi lays that picture directly over the poet's tongue.",
+            "bn": "বাগাভী ক্রিয়াটিকে আলাদা করে ধরেন। তাঁর মতে ইয়াহীমূন মানে তারা পথ ছেড়ে সরে যায়, সত্যের রাস্তা থেকে মুখ ফিরিয়ে নেয়। আর হাইম হলো সেই লোক, যে মুখ যেদিকে সেদিকে চলে, কোনো গন্তব্য নেই। তারপর তিনি উপমাটা বুঝিয়ে দেন: উপত্যকা হলো কথার নানা শাখার দৃষ্টান্ত, যেমন লোকে বলে, আমি একটা উপত্যকায় আর তুমি আরেকটায়। ছবিটা এমন পায়ের, যা থামে না, আর এমন মনের, যার কোনো ঠিকানা নেই। বাগাভী এই ছবিটাই সরাসরি বসিয়ে দেন কবির জিহ্বার উপর।"
+          },
+          {
+            "en": "The Muyassar uses the same word in its paraphrase: they go about like the ha'im, headlong. Al-Baghawi then adds one more view, introduced only with qila, it was said: that in every valley means they build rhymes on every letter of the alphabet. It carries no name, and he does not develop it, but it takes the reading of range to its most concrete form. On that view the valleys could almost be counted, and the poet had a rhyme waiting in each of them.",
+            "bn": "মুয়াসসারও তার ব্যাখ্যায় একই শব্দ আনে: তারা হাইমের মতো, মুখ যেদিকে সেদিকে চলে। বাগাভী এরপর আরও একটি মত যোগ করেন, শুধু কীলা, অর্থাৎ বলা হয়েছে, কথাটি দিয়ে: প্রতিটি উপত্যকায় মানে, বর্ণমালার প্রতিটি হরফের উপর তারা অন্ত্যমিল গাঁথে। মতটির সঙ্গে কারও নাম নেই, তিনি এটি নিয়ে আর এগোনও না। তবু বিস্তারের পাঠকে এ মত সবচেয়ে বাস্তব চেহারা দেয়। এ চোখে দেখলে উপত্যকাগুলো প্রায় গুনে ফেলা যায়, আর প্রতিটিতে কবির জন্য একটা মিল তৈরি থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praising Today, Reviling Tomorrow",
+          "bn": "আজ প্রশংসা, কাল গালি"
+        },
+        "p": [
+          {
+            "en": "What does the wandering look like in practice? Qatada answers in at-Tabari, through Ma'mar and 'Abd ar-Razzaq: they praise people falsely and revile people falsely. Ibn Kathir has the same from Qatada in the singular: the poet praises some people with falsehood and condemns others with falsehood. The phrase carrying the weight is bi-batil, with falsehood. Praise is not the fault here, and neither is blame. The fault is that neither is tied to the truth about the person, so either can follow wherever the moment leads.",
+            "bn": "বাস্তবে এই ঘুরে বেড়ানো দেখতে কেমন? তাবারীতে মা'মার ও আবদুর রাযযাকের সূত্রে কাতাদা জবাব দেন: তারা মিথ্যা দিয়ে কিছু লোকের প্রশংসা করে, আর মিথ্যা দিয়েই কিছু লোককে গালি দেয়। ইবন কাসীর কাতাদা থেকে একই কথা আনেন একবচনে: কবি বাতিল দিয়ে কিছু লোকের প্রশংসা করে, আর বাতিল দিয়েই অন্যদের নিন্দা করে। ভারটা বহন করছে বিল-বাতিল কথাটি, অর্থাৎ অসত্য দিয়ে। এখানে প্রশংসা দোষ নয়, নিন্দাও নয়। দোষ হলো, কোনোটাই মানুষটির আসল সত্যের সঙ্গে বাঁধা নয়। তাই মুহূর্তের হাওয়া যেদিকে নেয়, দুটোই সেদিকে চলে যায়।"
+          },
+          {
+            "en": "Al-Hasan al-Basri, in Ibn Kathir's Arabic, speaks as a witness: By Allah, we have seen their valleys in which they roam, once in reviling so-and-so and once in praising so-and-so. His sentence is worth more than a dictionary gloss, because he has watched it happen. The same tongue turns from abuse to praise, from this name to that, and the valleys turn out to be close to home: the good names of particular people.",
+            "bn": "ইবন কাসীরের আরবি তাফসীরে হাসান বসরী কথা বলেন সাক্ষীর মতো: আল্লাহর কসম, আমরা তাদের সেই উপত্যকাগুলো দেখেছি, যেখানে তারা ঘুরে বেড়ায়। একবার অমুকের নিন্দায়, একবার অমুকের প্রশংসায়। তাঁর এ কথার দাম অভিধানের ব্যাখ্যার চেয়ে বেশি, কারণ তিনি নিজের চোখে তা ঘটতে দেখেছেন। একই জিহ্বা গালি থেকে প্রশংসায় যায়, এই নাম থেকে ওই নামে। আর উপত্যকাগুলো দেখা যায় খুব কাছেই: নির্দিষ্ট কিছু মানুষের সুনাম।"
+          },
+          {
+            "en": "As-Sa'di draws the full map of the valleys of poetry. Now in praise, now in disparagement; now in truth, now in lies; at times composing love verse, at others mocking; now merry, now grieving. Then comes his verdict: no resting place holds them, and they keep to no state at all. That last phrase is the centre of the portrait. The trouble is not any single one of these moods. It is that none of them lasts long enough to be answered for.",
+            "bn": "সা'দী কবিতার উপত্যকাগুলোর পুরো মানচিত্র এঁকে দেন। কখনো প্রশংসায়, কখনো নিন্দায়; কখনো সত্যে, কখনো মিথ্যায়; কখনো প্রেমের পদ্য, কখনো ঠাট্টা; কখনো আমোদে, কখনো শোকে। তারপর তাঁর রায়: তাদের কোনো ঠাঁই নেই, কোনো অবস্থাতেই তারা স্থির থাকে না। শেষ কথাটিই এ ছবির কেন্দ্র। সমস্যা এসব মেজাজের কোনো একটা নয়। সমস্যা হলো, কোনোটাই এতক্ষণ টেকে না যে তার দায় নেওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speech That Is Written Down",
+          "bn": "যে কথা লিখে রাখা হয়"
+        },
+        "p": [
+          {
+            "en": "Why does someone wander like this? Al-Qurtubi gives the reason in a sentence. They plunge into every kind of idle talk and do not follow the ways of truth, because whoever follows the truth, and knows that what he says is written down against him, becomes careful, tathabbata, and is not a wanderer going headlong without caring what he says. The cure, on this reading, is not silence. It is the knowledge that words are recorded, which slows the tongue enough to check before it moves.",
+            "bn": "কেউ এভাবে ঘুরে বেড়ায় কেন? কুরতুবী কারণটা এক বাক্যে বলে দেন। তারা সব রকম অসার কথায় ডুবে থাকে, সত্যের পথ ধরে না। কারণ যে সত্যের অনুসরণ করে, আর জানে যে তার প্রতিটি কথা তার বিরুদ্ধে লিখে রাখা হচ্ছে, সে থেমে যাচাই করে নেয় (তাসাব্বাতা)। সে এমন দিশাহারা পথিক হয় না, যে মুখ যেদিকে সেদিকে চলে আর কী বলছে তার পরোয়া করে না। এ পাঠে প্রতিকার চুপ থাকা নয়। প্রতিকার হলো এই জ্ঞান যে কথা লেখা হয়ে যায়। এ জ্ঞান জিহ্বাকে এতটা ধীর করে যে নড়ার আগে সে যাচাই করে নেয়।"
+          },
+          {
+            "en": "The Muyassar names the valleys this wanderer enters: every art of lying and falsehood, the tearing of reputations, attacks on lineages, and the wounding of chaste women. On the next verse it adds that they exaggerate in praising the people of falsehood and belittle the people of truth. This is the restless tongue at its most harmful. It does not stay in harmless play with words. It walks into other people's honour, and wherever it passes, it leaves damage behind.",
+            "bn": "মুয়াসসার সেই উপত্যকাগুলোর নাম বলে, যেখানে এই দিশাহারা লোক ঢোকে: মিথ্যা ও অসত্যের সব রকম শাখা, মানুষের সম্মান ছিন্নভিন্ন করা, বংশ নিয়ে খোঁটা দেওয়া, আর সতী নারীদের চরিত্রে আঘাত করা। পরের আয়াতের আলোচনায় সে যোগ করে, তারা বাতিলপন্থীদের প্রশংসায় বাড়াবাড়ি করে আর হকপন্থীদের ছোট করে। অস্থির জিহ্বার সবচেয়ে ক্ষতিকর রূপ এটাই। সে নিরীহ শব্দের খেলায় আটকে থাকে না। সে ঢুকে পড়ে অন্যের ইজ্জতে, আর যেখান দিয়ে যায়, ক্ষত রেখে যায়।"
+          },
+          {
+            "en": "The contrast the passage wants is with the Messenger ﷺ. Ma'arif al-Qur'an notes that the Makkan idolaters called him a poet, meaning, it says, that they took his words for imagination, and so for a lie. Ibn Kathir answers that his situation was plainly different from theirs, and points to the Qur'an: And We have not taught him poetry, nor is it suitable for him (36:69), and, It is not the word of a poet (69:41). The wanderer says whatever the valley calls for; the Messenger kept to one road.",
+            "bn": "এ অংশটি আসল তুলনা দাঁড় করায় রাসূল ﷺ-এর সঙ্গে। মাআরিফুল কুরআন জানায়, মক্কার মুশরিকরা তাঁকে কবি বলত। এর দ্বারা তারা বোঝাত, তাঁর কথা নিছক কল্পনা, আর সেই সূত্রে মিথ্যা। ইবন কাসীর জবাব দেন, তাঁর অবস্থা তাদের থেকে স্পষ্টতই আলাদা, আর কুরআনের দিকে ইঙ্গিত করেন: আমি তাঁকে কবিতা শেখাইনি, আর তা তাঁর জন্য শোভনীয়ও নয় (৩৬:৬৯); এবং, এটা কোনো কবির কথা নয় (৬৯:৪১)। দিশাহারা লোক উপত্যকা যা চায় তা-ই বলে। রাসূল ﷺ চলেছেন একটিমাত্র পথে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Valleys Were Meant",
+          "bn": "কাদের উপত্যকার কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, closing his comment on this verse and the next, says who is meant: the poets of the idolaters. Al-Qurtubi gives names, without a chain: the verse came down about 'Abdullah ibn az-Zab'ari, Musafi' ibn 'Abd Manaf and Umayya ibn Abi s-Salt. On his account these were particular tongues set against the message, not poets as a class. Ibn Kathir also relays two reports, from 'Ikrima and from Ibn Abbas through al-'Awfi, about rival poets satirising each other before their crowds of supporters.",
+            "bn": "এ আয়াত আর পরেরটির আলোচনা শেষ করতে গিয়ে তাবারী বলেন কাদের বোঝানো হয়েছে: মুশরিকদের কবিরা। কুরতুবী নামও দেন, কোনো সনদ ছাড়া: আয়াতটি নাযিল হয়েছে আবদুল্লাহ ইবনুয যিবা'রা, মুসাফি' ইবন আবদে মানাফ আর উমাইয়া ইবন আবিস সালত সম্পর্কে। তাঁর বর্ণনায় এরা বার্তার বিরুদ্ধে দাঁড়ানো নির্দিষ্ট কিছু কণ্ঠ, গোটা কবিসমাজ নয়। ইবন কাসীর আরও দুটি বর্ণনা আনেন, ইকরিমা থেকে এবং আওফীর সূত্রে ইবন আব্বাস থেকে। দুটিতেই প্রতিদ্বন্দ্বী কবিরা নিজ নিজ সমর্থকদের সামনে একে অপরকে ব্যঙ্গ করছে।"
+          },
+          {
+            "en": "The second report makes one of the two men a man of the Ansar. Ibn Kathir himself, noting that the surah was revealed in Makkah, calls the reports that make the Ansar's poets the occasion of these verses mursal, not to be relied on. This article builds nothing on either report. What stands is the placement: a Makkan passage which, Ibn Kathir says, shows that the Messenger was neither a soothsayer nor a poet, describing the poets who set themselves against him.",
+            "bn": "দ্বিতীয় বর্ণনায় দুজনের একজন আনসারের লোক। ইবন কাসীর নিজেই মনে করিয়ে দেন যে সূরাটি মক্কায় নাযিল হয়েছে। আনসারের কবিদের এসব আয়াতের নাযিলের উপলক্ষ বানায় যে বর্ণনাগুলো, সেগুলোকে তিনি মুরসাল বলেন, যার উপর ভরসা করা যায় না। এ লেখা কোনো বর্ণনার উপরই কিছু দাঁড় করায় না। যা টিকে থাকে তা আয়াতের অবস্থান: মক্কার এমন একটি অংশ, যা ইবন কাসীরের ভাষায় দেখিয়ে দেয় রাসূল গণকও ছিলেন না, কবিও না। আর এ অংশ বর্ণনা দেয় সেই কবিদের, যারা তাঁর বিরুদ্ধে দাঁড়িয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Belly Filled With Verse",
+          "bn": "কবিতায় ঠাসা পেট"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to it. Ma'arif al-Qur'an, in its grouped comment on 26:224 to 27:3, brings a general narration about poetry that is not tied to this verse. In al-Bukhari's wording (Sahih al-Bukhari 6155), Abu Hurayrah (RA) narrated that Allah's Messenger ﷺ said, \"It is better for anyone of you that the inside of his body be filled with pus which may consume his body, than it be filled with poetry.\"",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয় না। মাআরিফুল কুরআন ২৬:২২৪ থেকে ২৭:৩ পর্যন্ত একসঙ্গে আলোচনা করতে গিয়ে কবিতা নিয়ে একটি সাধারণ বর্ণনা আনে, যা এ আয়াতের সঙ্গে বাঁধা নয়। সহীহ বুখারীর ৬১৫৫ নম্বর হাদীসের ভাষায় আবু হুরায়রা (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"তোমাদের কারও পেটের ভেতরটা কবিতায় ভরে যাওয়ার চেয়ে এমন পুঁজে ভরে যাওয়া ভালো, যা তার দেহকে খেয়ে ফেলে।\""
+          },
+          {
+            "en": "The force of the image is that the inside is full, with no room left for anything else. Ma'arif reports al-Bukhari's own reading, from the chapter in which he placed it: the narration describes poetry once it comes to dominate a person, over the remembrance of Allah, over the Qur'an and over learning; poetry kept in check is not blamed. Set beside this verse, the narration shows the wanderer from the inside. A heart given wholly to whatever the next valley offers has no space left for the road that matters.",
+            "bn": "উপমাটার জোর এখানে যে ভেতরটা ভরে গেছে, আর কিছুর জায়গা নেই। মাআরিফুল কুরআন জানায়, বুখারী নিজে যে অধ্যায়ে বর্ণনাটি রেখেছেন, সেখানে তাঁর বোঝাপড়া এই: কবিতা যখন মানুষের উপর এমনভাবে চেপে বসে যে আল্লাহর জিকির, কুরআন আর ইলমকে ছাপিয়ে যায়, তখনকার কথাই এখানে বলা হয়েছে। নিয়ন্ত্রণে রাখা কবিতা দোষের নয়। এ আয়াতের পাশে রাখলে বর্ণনাটি দিশাহারা মানুষটিকে ভেতর থেকে দেখায়। পরের উপত্যকা যা দেয়, যে হৃদয় তাতেই পুরোপুরি ডুবে থাকে, আসল পথের জন্য তাতে আর জায়গা থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict on the Pen",
+          "bn": "কলমের উপর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: the poets of the idolaters, as at-Tabari reads it, whose verse was turned against the message and against people's honour. It licenses nothing against any living person or community. It passes no blanket verdict on poets, on artists, or on anyone who writes today, and no reader may lift it as a label to pin on a writer, a singer or a public voice they happen to dislike.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা এর পাঠ বর্ণনা করে: তাবারীর পাঠে মুশরিকদের সেই কবিরা, যাদের কবিতা বার্তার বিরুদ্ধে আর মানুষের ইজ্জতের বিরুদ্ধে চালানো হয়েছিল। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে আয়াতটি কোনো কিছুর অনুমতি দেয় না। কবি, শিল্পী বা আজ যারা লেখেন, তাদের সবার উপর ঢালাও কোনো রায়ও এটি দেয় না। অপছন্দের কোনো লেখক, গায়ক বা পরিচিত কণ্ঠের গায়ে লাগানোর তকমা হিসেবে কেউ একে তুলে নিতে পারে না।"
+          },
+          {
+            "en": "The surah itself rules out the blanket reading. Two verses on, in 26:227, comes the exception: those who believe, do righteous deeds, remember Allah often and defend themselves after being wronged. That verse has its own article, and the poets it spares are met there. What this verse leaves with the reader is a question about the self rather than a weapon against others: does my own speech have a road, or only valleys?",
+            "bn": "সূরাটি নিজেই ঢালাও পাঠের পথ বন্ধ করে দেয়। দুটি আয়াত পরে, ২৬:২২৭-এ আসে ব্যতিক্রম: যারা ঈমান আনে, নেক আমল করে, আল্লাহর জিকির বেশি বেশি করে, আর জুলুমের শিকার হওয়ার পর আত্মরক্ষা করে। সে আয়াতের নিজস্ব আলোচনা আছে, যে কবিদের সে রেহাই দেয়, তাদের দেখা মিলবে সেখানেই। এ আয়াত পাঠকের হাতে যা তুলে দেয় তা অন্যের বিরুদ্ধে অস্ত্র নয়, নিজের দিকে ফেরানো প্রশ্ন: আমার কথার কি কোনো পথ আছে, নাকি শুধুই উপত্যকা?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Giving the Tongue a Road",
+          "bn": "জিহ্বার জন্য একটি পথ"
+        },
+        "p": [
+          {
+            "en": "Read this way, the verse reaches well beyond verse. Al-Hasan's once and once describe a great deal of speech today: the same voice praising a public figure in the morning and tearing him down by evening, with no new fact in between, only a new mood or a new crowd. The valleys have multiplied, and many of them now fit in a pocket. The question as-Sa'di's phrase leaves behind is simple: does anything in what I say stay put?",
+            "bn": "এভাবে পড়লে আয়াতটি কবিতার গণ্ডি ছাড়িয়ে যায়। হাসান বসরীর সেই একবার আর একবার আজকের অনেক কথারই বর্ণনা। একই কণ্ঠ সকালে কোনো পরিচিত মুখের প্রশংসা করে, সন্ধ্যায় তাকে টেনে নামায়। মাঝখানে নতুন কোনো তথ্য আসেনি, এসেছে শুধু নতুন মেজাজ বা নতুন ভিড়। উপত্যকা এখন অনেক বেড়েছে, তার অনেকগুলো পকেটেই ধরে যায়। সা'দীর কথাটা যে প্রশ্ন রেখে যায় তা সহজ: আমার কথার কোনো কিছু কি এক জায়গায় স্থির থাকে?"
+          },
+          {
+            "en": "Al-Qurtubi's remedy can be practised. Before speaking, ask whether the thing about to be said is true, and remember that it is written down. Praise only what is so and blame only what is so, in the same measure whether the person is in favour this week or not. Enter fewer valleys and walk them with care. The opposite of the wanderer is not the silent man but the one whose words, like his feet, are going somewhere he has chosen.",
+            "bn": "কুরতুবীর প্রতিকার হাতে-কলমে চর্চা করা যায়। মুখ খোলার আগে জিজ্ঞেস করুন, যা বলতে যাচ্ছেন তা সত্য কি না, আর মনে রাখুন, তা লিখে রাখা হচ্ছে। যা সত্য, শুধু তারই প্রশংসা করুন; যা সত্য, শুধু তারই নিন্দা করুন। মানুষটি এ সপ্তাহে প্রিয় হোক বা না হোক, মাপ যেন একই থাকে। কম উপত্যকায় ঢুকুন, আর যেখানে ঢোকেন, সাবধানে হাঁটুন। দিশাহারা পথিকের উল্টো মানুষটি চুপ থাকা লোক নয়। সে এমন মানুষ, যার কথা তার পায়ের মতোই নিজের বেছে নেওয়া কোনো গন্তব্যের দিকে চলে।"
+          }
+        ]
+      }
+    ]
+  },
   "26:227": {
     "sections": [
       {

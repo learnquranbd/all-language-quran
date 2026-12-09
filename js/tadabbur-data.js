@@ -50391,6 +50391,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an is both recited and written, and plain in what it asks. Come to it to be shown, and let what it makes clear change what you do.",
     "lessonBn": "কুরআন একাধারে তিলাওয়াতের জিনিস আর লেখা কিতাব, আর যা চায় তা স্পষ্ট করে বলে। এর কাছে আসুন কিছু দেখার জন্য, আর যা স্পষ্ট হয় তা দিয়ে নিজের আমল বদলান।"
+  },
+  "26:225": {
+    "reflectionEn": "Do you not see that in every valley they roam? The picture is of someone drifting from valley to valley with nowhere to arrive, and the valleys are kinds of speech. Today the tongue praises a person to the skies, tomorrow it tears him down, and neither word was weighed for truth. The verse describes the poets who turned their verse against the message, so it is no sentence on poets or on anyone who writes, and two verses later it spares the believers among them. It is a mirror held up to my own speech. How many of my words this week went wherever my mood went? Do I speak like someone who knows each word is written down?",
+    "reflectionBn": "তুমি কি দেখ না, তারা প্রতিটি উপত্যকায় দিশাহারা হয়ে ঘুরে বেড়ায়? ছবিটা এমন একজনের, যে এক উপত্যকা থেকে আরেক উপত্যকায় ভেসে বেড়ায়, কোথাও পৌঁছানোর নেই। আর উপত্যকাগুলো হলো কথার নানা ধারা। আজ জিহ্বা কাউকে আকাশে তোলে, কাল তাকেই টেনে নামায়, অথচ কোনো কথাই সত্যের দাঁড়িপাল্লায় মাপা হয়নি। আয়াতটি সেই কবিদের কথা বলে, যারা নিজেদের কবিতা বার্তার বিরুদ্ধে চালিয়েছিল। তাই কবি বা লেখকদের উপর এটি কোনো রায় নয়, আর দুই আয়াত পরেই তাদের মধ্যকার মুমিনদের আলাদা করে রেহাই দেওয়া হয়েছে। এ আয়াত আমার নিজের কথার সামনে ধরা আয়না। এ সপ্তাহে আমার কত কথা মেজাজ যেদিকে গেছে সেদিকেই গেছে? আমি কি এমন মানুষের মতো কথা বলি, যে জানে প্রতিটি কথা লিখে রাখা হচ্ছে?",
+    "pointsEn": [
+      "Whom did I praise or blame this week beyond what the truth allowed, and would my words have changed if my mood had?",
+      "Which valley of speech pulls me in most easily: mockery, complaint, flattery, or idle talk that leads nowhere?",
+      "Before I post or pass something on, do I ask whether it is true and where it will lead?",
+      "If every word I spoke today were read back to me, which ones would I want to take back?",
+      "What subject could I give my tongue to, so that my speech has a direction instead of drifting?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কার প্রশংসা বা নিন্দা আমি সত্যের সীমা ছাড়িয়ে করেছি? মেজাজ বদলালে কি আমার কথাও বদলে যেত?",
+      "কথার কোন উপত্যকা আমাকে সবচেয়ে সহজে টেনে নেয়: ঠাট্টা, অভিযোগ, তোষামোদ, নাকি এমন বেহুদা আলাপ যা কোথাও পৌঁছায় না?",
+      "কিছু পোস্ট করার বা অন্যকে পাঠানোর আগে আমি কি জিজ্ঞেস করি, এটা সত্য কি না আর এটা কোথায় গিয়ে দাঁড়াবে?",
+      "আজ আমার বলা প্রতিটি কথা যদি আমাকে পড়ে শোনানো হয়, কোনগুলো আমি ফিরিয়ে নিতে চাইব?",
+      "কোন বিষয়ে আমি আমার জিহ্বাকে লাগাতে পারি, যাতে আমার কথা ভেসে না বেড়িয়ে একটা দিশা পায়?"
+    ],
+    "lessonEn": "Speech that follows mood instead of truth wanders everywhere and arrives nowhere. Weigh each word before it leaves you, since it is written down, and give your tongue a road.",
+    "lessonBn": "যে কথা সত্যের বদলে মেজাজের পিছু নেয়, তা সবখানে ঘোরে, কোথাও পৌঁছায় না। প্রতিটি কথা মুখ থেকে বের হওয়ার আগে মেপে নিন, কারণ তা লিখে রাখা হয়, আর আপনার জিহ্বাকে একটা পথ দিন।"
   }
 };
 
