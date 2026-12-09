@@ -5151,6 +5151,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:70": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Pondering and Knowing",
+          "bn": "ভাবা আর চেনার পরের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The passage has been asking the deniers of Makkah why they turned away. Verse 23:68 asked whether they had not pondered the Word, or whether something had come to them that had not come to their forefathers. Verse 23:69 asked whether they did not know their Messenger. Now 23:70 asks the next question and answers it in the same breath: or do they say, there is madness in him? Rather, he brought them the truth, and most of them are averse to the truth.",
+            "bn": "মক্কার অস্বীকারকারীরা কেন মুখ ফিরিয়ে নিল, এই অংশ সে প্রশ্নই একটার পর একটা করে চলেছে। ২৩:৬৮ আয়াত জিজ্ঞেস করেছে, তারা কি বাণী নিয়ে ভাবেনি? নাকি তাদের কাছে এমন কিছু এসেছে যা তাদের পূর্বপুরুষদের কাছে আসেনি? ২৩:৬৯ আয়াত জিজ্ঞেস করেছে, তারা কি নিজেদের রসূলকে চেনে না? এবার ২৩:৭০ আয়াত পরের প্রশ্নটা তোলে, আর সঙ্গে সঙ্গে তার জবাবও দেয়। নাকি তারা বলে, তার মধ্যে পাগলামি আছে? বরং তিনি তাদের কাছে সত্য নিয়ে এসেছেন, আর তাদের অধিকাংশ সত্যকে অপছন্দ করে।"
+          },
+          {
+            "en": "The verse before sets the ground for this verse. On 23:69, Ibn Kathir's abridged commentary says they knew the honesty, trustworthiness and good character with which Muhammad ﷺ grew up among them, and recalls that even Abu Sufyan, still a disbeliever, admitted as much when Heraclius questioned him. That is the background against which a charge of madness has to be weighed. The people making it had watched this man all his life; the question now is whether their own explanation of his message can stand.",
+            "bn": "আগের আয়াতটাই এই আয়াতের জমি তৈরি করে রেখেছে। ২৩:৬৯ আয়াতের আলোচনায় ইবন কাসীরের সংক্ষিপ্ত তাফসীর বলে, মুহাম্মাদ ﷺ তাদের মাঝেই বড় হয়েছেন, তাঁর সততা, আমানতদারি আর সুন্দর চরিত্র তারা জানত। সেখানে এ কথাও মনে করানো হয়েছে যে আবু সুফিয়ান তখনো ঈমান আনেননি, তবু হেরাক্লিয়াসের প্রশ্নের মুখে তিনিও তা স্বীকার করেছিলেন। পাগলামির অভিযোগটা মাপতে হবে এই পটভূমিতেই। যারা অভিযোগ তুলছিল, তারা এই মানুষটিকে সারা জীবন চোখের সামনে দেখেছে। এখন প্রশ্ন হলো, তাঁর বার্তার যে ব্যাখ্যা তারা দিচ্ছে, তা টেকে কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jinnah, and a Second Charge",
+          "bn": "জিন্নাহ, সঙ্গে আরেক অপবাদ"
+        },
+        "p": [
+          {
+            "en": "Am yaquluna bihi jinnah: or do they say, in him is jinnah? The commentators agree on the word. As-Sa'di and al-Baghawi gloss jinnah simply as junun, madness. At-Tabari spells the question out: do they say there is madness in Muhammad, so that he speaks what has no meaning, is not understood, and does not know what he is saying? Al-Qurtubi reads it as a plea they put forward: do they offer his madness as their argument for not believing in him?",
+            "bn": "আম ইয়াকূলূনা বিহী জিন্নাহ: নাকি তারা বলে, তার মধ্যে জিন্নাহ আছে? শব্দটার অর্থে তাফসীরকারেরা একমত। সা'দী আর বাগাভী সোজা বলে দেন, জিন্নাহ মানে জুনূন, পাগলামি। তাবারী প্রশ্নটা খুলে বলেন এভাবে: তারা কি বলে মুহাম্মাদের মধ্যে পাগলামি আছে? ফলে তিনি এমন কথা বলেন যার কোনো অর্থ নেই, যা বোঝা যায় না, আর নিজেও জানেন না কী বলছেন? কুরতুবী একে দেখেন তাদের এক অজুহাত হিসেবে। তারা কি ঈমান না আনার পক্ষে যুক্তি হিসেবে তাঁর পাগলামির কথা তোলে?"
+          },
+          {
+            "en": "Ibn Kathir widens the charge. The verse, he says, relates what the idolaters said of the Prophet ﷺ: that he had made the Qur'an up himself, forging it, or that he was mad and did not know what he was saying. Yet their hearts, he adds, did not believe it. They knew that what they were saying about the Qur'an was false, because what had reached them was speech of Allah that could be neither withstood nor pushed aside. The accusation, in his reading, was a cover the accusers themselves did not credit.",
+            "bn": "ইবন কাসীর অভিযোগের পরিধি আরও বড় করে দেখান। তাঁর মতে আয়াতটি নবী ﷺ সম্পর্কে মুশরিকদের কথা তুলে ধরছে। তারা বলত, কুরআন তিনি নিজে বানিয়েছেন, মনগড়া রচনা করেছেন। অথবা বলত, তিনি পাগল, কী বলছেন নিজেই জানেন না। তবে ইবন কাসীর যোগ করেন, তাদের অন্তর এ কথা বিশ্বাস করত না। কুরআন নিয়ে তারা যা বলছিল তা যে মিথ্যা, সেটা তারা জানত। কারণ তাদের কাছে যা এসেছিল তা আল্লাহর কালাম, যার মোকাবিলা করা যায় না, যাকে ঠেলে সরানোও যায় না। তাঁর পাঠে অভিযোগটা ছিল একটা আড়াল, অভিযোগকারীরা নিজেরাই যা বিশ্বাস করত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raving Holds No Wisdom",
+          "bn": "প্রলাপে প্রজ্ঞা থাকে না"
+        },
+        "p": [
+          {
+            "en": "Bal ja'ahum bil-haqq: rather, he brought them the truth. At-Tabari explains why this answer is enough. If they say it, he writes, their lie in saying it is plain and evident, because a madman raves and produces speech without meaning, which is neither reasoned nor understood. What Muhammad brought them is the wisdom than which there is none wiser, and the truth whose soundness is hidden from no one of sound natural disposition. How then, he asks, could it be called the speech of a madman?",
+            "bn": "বাল জা-আহুম বিল-হাক্ক: বরং তিনি তাদের কাছে সত্য নিয়ে এসেছেন। এই জবাবটাই কেন যথেষ্ট, তাবারী তা বুঝিয়ে দেন। তারা যদি এমন কথা বলে, তবে তাদের মিথ্যাটা একেবারে খোলা আর স্পষ্ট। পাগল তো প্রলাপ বকে। তার মুখ থেকে বের হয় অর্থহীন কথা, যাতে বুদ্ধির ছাপ নেই, যা বোঝাও যায় না। আর মুহাম্মাদ তাদের কাছে যা এনেছেন তা এমন প্রজ্ঞা, যার চেয়ে বড় প্রজ্ঞা নেই। তা এমন সত্য, সুস্থ ফিতরাতের কোনো মানুষের কাছে যার সঠিকতা লুকানো থাকে না। তাবারীর প্রশ্ন, তাহলে একে পাগলের কথা বলা যায় কীভাবে?"
+          },
+          {
+            "en": "Al-Baghawi's answer runs the same way in fewer words. Jinnah is madness, he says, and he was not so; he brought them the truth, meaning truthfulness and speech whose soundness and beauty are hidden from no one who reasons. Al-Qurtubi answers from the man rather than from his speech: he was not as they claimed, because the signs of madness were absent from him. Between them the refutation has two sides, the words that were recited and the person who recited them, and neither showed what the charge required.",
+            "bn": "বাগাভীর জবাবও একই পথে চলে, তবে আরও কম কথায়। জিন্নাহ মানে পাগলামি, আর তিনি তেমন ছিলেন না। তিনি তাদের কাছে সত্য এনেছেন, অর্থাৎ সত্যবাদিতা আর এমন কথা, বুদ্ধি খাটায় এমন কারও কাছে যার সঠিকতা আর সৌন্দর্য গোপন থাকে না। কুরতুবী জবাব দেন কথার দিক থেকে নয়, মানুষটির দিক থেকে। তারা যা দাবি করত তিনি তেমন ছিলেন না, কারণ তাঁর মধ্যে পাগলামির কোনো লক্ষণ ছিল না। দুজনকে মিলিয়ে পড়লে খণ্ডনের দুটি দিক পাওয়া যায়: যে কথা তিলাওয়াত হচ্ছিল, আর যিনি তিলাওয়াত করছিলেন। অভিযোগ টিকতে হলে যা দরকার, এর কোনোটিতেই তা মেলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measured by What He Carried",
+          "bn": "বহন করা বার্তাই মাপকাঠি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the argument further. A madman, he notes, is not listened to and his words carry no weight, because he raves with falsehood and foolish talk. Against this stands Allah's reply: rather, he brought them al-haqq, which as-Sa'di defines as the established matter, truth and justice, with no discrepancy and no contradiction in it. How, then, could he who brought it have madness in him? He could only stand, says as-Sa'di, at the highest rank of perfection in knowledge, in reason and in noble character.",
+            "bn": "সা'দী যুক্তিটাকে আরও এগিয়ে নেন। তিনি বলেন, পাগলের কথা কেউ শোনে না, তার কথার কোনো দামও নেই, কারণ সে বাতিল আর আজেবাজে কথার প্রলাপ বকে। এর বিপরীতে আল্লাহর জবাব: বরং তিনি তাদের কাছে আল-হাক্ক এনেছেন। সা'দীর সংজ্ঞায় আল-হাক্ক হলো সুপ্রতিষ্ঠিত বিষয়, যা সত্য ও ন্যায়, যাতে কোনো অমিল নেই, কোনো স্ববিরোধও নেই। তাহলে যিনি এমন জিনিস এনেছেন, তাঁর মধ্যে পাগলামি থাকে কী করে? সা'দীর মতে এমন মানুষ জ্ঞান, বুদ্ধি আর মহৎ চরিত্রে পূর্ণতার সর্বোচ্চ স্তরেই থাকতে পারেন, অন্য কোথাও নয়।"
+          },
+          {
+            "en": "Ibn Kathir points to a test the Qur'an itself had set. Allah challenged them, and all the people of the earth with them, to bring something like it; they could not, and, he adds, they never will. As-Sa'di and Ibn Kathir reach the same place from different directions. One looks at the inner order of the message, the other at the open challenge no one met, and both treat the content of what was brought as the evidence about the one who brought it.",
+            "bn": "ইবন কাসীর এমন এক পরীক্ষার দিকে ইঙ্গিত করেন, যা কুরআন নিজেই দিয়ে রেখেছিল। আল্লাহ তাদের, আর তাদের সঙ্গে দুনিয়ার সব মানুষকে, চ্যালেঞ্জ দিয়েছিলেন এর মতো কিছু নিয়ে আসতে। তারা পারেনি। ইবন কাসীর যোগ করেন, কখনো পারবেও না। সা'দী আর ইবন কাসীর ভিন্ন দুই দিক থেকে হেঁটে একই জায়গায় পৌঁছান। একজন দেখেন বার্তার ভেতরের সুশৃঙ্খল গড়ন, অন্যজন দেখেন সেই খোলা চ্যালেঞ্জ যার জবাব কেউ দিতে পারেনি। দুজনের কাছেই যা আনা হয়েছে তার বিষয়বস্তুই বাহকের পক্ষে সাক্ষ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Truth That Was Brought",
+          "bn": "কোন সত্য তিনি এনেছিলেন"
+        },
+        "p": [
+          {
+            "en": "What was the truth he brought? Al-Muyassar and al-Qurtubi answer in nearly the same words: the Qur'an, tawhid, and the true religion. Al-Muyassar first restates the question as a rebuke, did they reckon him mad? and replies that they lied; he brought them only the Qur'an, the oneness of God and the religion of truth. The noun al-haqq comes twice in the verse, once as what he brought and once as what most of them disliked, so the thing they were averse to is the very thing he carried.",
+            "bn": "তিনি কোন সত্য এনেছিলেন? মুয়াসসার আর কুরতুবী প্রায় একই ভাষায় উত্তর দেন: কুরআন, তাওহীদ আর সত্য দ্বীন। মুয়াসসার প্রথমে প্রশ্নটাকে ভর্ৎসনার সুরে নতুন করে বলেন: তারা কি তাঁকে পাগল ভেবেছে? তারপর জবাব দেন, তারা মিথ্যা বলেছে। তিনি তো তাদের কাছে এনেছেন কেবল কুরআন, তাওহীদ আর সত্য দ্বীন। আয়াতে আল-হাক্ক শব্দটা দুবার এসেছে। একবার যা তিনি এনেছেন, আরেকবার যা তাদের অধিকাংশের অপছন্দ। অর্থাৎ যে জিনিস তারা অপছন্দ করত, সেটাই তিনি বয়ে এনেছিলেন।"
+          },
+          {
+            "en": "As-Sa'di singles out its heart. The greatest truth he brought, he says, was devoting worship sincerely to Allah alone and abandoning whatever is worshipped besides Him, and their dislike of this, and their astonishment at it, were already known. He also reads a turn in the verse itself: rather, the real thing that kept them from faith was that he had come to them with the truth. The obstacle, on his reading, lay not in any defect of the Messenger but in what the message asked of them.",
+            "bn": "সা'দী এর মর্মটা আলাদা করে দেখান। তাঁর মতে তিনি যে সত্য এনেছিলেন তার মধ্যে সবচেয়ে বড়টি হলো ইবাদত খাঁটিভাবে একমাত্র আল্লাহর জন্য করা, আর আল্লাহকে ছেড়ে যাদের পূজা করা হয় তাদের ত্যাগ করা। এ বিষয়টা তারা কতটা অপছন্দ করত, এতে কতটা অবাক হতো, তা আগে থেকেই জানা। সা'দী আয়াতের ভেতরে একটা মোড়ও দেখেন। ঈমান আনতে আসলে যা তাদের বাধা দিয়েছিল, তা হলো তিনি তাদের কাছে সত্য নিয়ে এসেছিলেন। তাঁর পাঠে বাধাটা রসূলের কোনো ত্রুটিতে ছিল না, ছিল বার্তা তাদের কাছে যা চাইছিল তাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Truthful, Still Refused",
+          "bn": "সত্যবাদী জেনেও প্রত্যাখ্যান"
+        },
+        "p": [
+          {
+            "en": "Wa-aktharuhum lil-haqqi karihun: and most of them are averse to the truth. At-Tabari makes the sharpest claim here. These disbelievers, he says, were not in this state because they did not know Muhammad to be truthful, nor because Muhammad was mad in their eyes. They knew him to be truthful and in the right, in what he said and in what he called them to. But most of them were averse to yielding to the truth and resentful of following Muhammad, out of envy of him, transgression against him and arrogance in the land.",
+            "bn": "ওয়া আকসারুহুম লিল-হাক্কি কারিহূন: আর তাদের অধিকাংশ সত্যকে অপছন্দ করে। এখানে তাবারী সবচেয়ে ধারালো কথাটা বলেন। এই কাফিরদের অবস্থা এমন হওয়ার কারণ এটা নয় যে মুহাম্মাদকে তারা সত্যবাদী বলে জানত না। এটাও নয় যে তাদের চোখে মুহাম্মাদ পাগল ছিলেন। তারা ভালো করেই জানত তিনি সত্যবাদী, তাঁর কথায় আর তাঁর দাওয়াতে তিনি হকের উপর আছেন। কিন্তু তাদের অধিকাংশ সত্যের সামনে মাথা নোয়াতে নারাজ ছিল, মুহাম্মাদের অনুসরণে ছিল বিরক্ত। কারণ তাঁর প্রতি হিংসা, তাঁর বিরুদ্ধে সীমালঙ্ঘন আর দুনিয়ায় অহংকার।"
+          },
+          {
+            "en": "The others name the same motives with small differences. Al-Muyassar gives two, envy and transgression, hasadan wa-baghyan. Al-Qurtubi gives the same pair and adds a third, taqlid, the blind following of what they had inherited. As-Sa'di draws the conclusion: his bringing the truth, and their being averse to the truth at root, is what led them to deny it: not doubt, and not any belief that the Messenger was lying. For this he cites the verse that says they do not deny you, but the wrongdoers reject the signs of Allah (6:33).",
+            "bn": "অন্যরাও প্রায় একই কারণ বলেন, সামান্য তফাতসহ। মুয়াসসার বলেন দুটি: হিংসা আর সীমালঙ্ঘন, হাসাদান ওয়া বাগইয়ান। কুরতুবী এই দুটির সঙ্গে তৃতীয় একটি যোগ করেন: তাকলীদ, অর্থাৎ বাপদাদার কাছ থেকে পাওয়া জিনিসের অন্ধ অনুসরণ। সা'দী সিদ্ধান্ত টানেন এভাবে: রসূল সত্য এনেছিলেন, আর তারা গোড়া থেকেই সত্যকে অপছন্দ করত। এটাই তাদের অস্বীকারের কারণ। সন্দেহ নয়, রসূলকে মিথ্যাবাদী মনে করাও নয়। এর সমর্থনে তিনি সেই আয়াত উল্লেখ করেন, যেখানে বলা হয়েছে, তারা আপনাকে মিথ্যাবাদী বলে না, বরং জালিমরা আল্লাহর আয়াতকে অস্বীকার করে (৬:৩৩)।"
+          },
+          {
+            "en": "A narration in Sahih al-Bukhari, which none of the commentators we read attaches to this verse, shows the knowledge at-Tabari describes. When 26:214 was revealed, the Prophet ﷺ climbed as-Safa and called the clans of Quraysh together. He said, \"Suppose I told you that there is an (enemy) cavalry in the valley intending to attack you, would you believe me?\" They said, \"Yes, for we have not found you telling anything other than the truth.\" (Bukhari 4770). Their own testimony stood on record before the charge.",
+            "bn": "সহীহ বুখারীর একটি বর্ণনা আছে, যা আমাদের পড়া কোনো তাফসীরকার এই আয়াতের সঙ্গে যুক্ত করেননি। তবু তাবারী যে জানার কথা বলেন, বর্ণনাটি তা দেখিয়ে দেয়। ২৬:২১৪ আয়াত নাজিল হলে নবী ﷺ সাফা পাহাড়ে উঠে কুরাইশের গোত্রগুলোকে ডেকে জড়ো করলেন। তিনি বললেন, \"আমি যদি তোমাদের বলি, উপত্যকায় একদল অশ্বারোহী তোমাদের উপর হামলা করতে আসছে, তোমরা কি আমাকে বিশ্বাস করবে?\" তারা বলল, \"হ্যাঁ, আমরা তো তোমার কাছ থেকে সত্য ছাড়া কিছুই পাইনি।\" (আমাদের অনুবাদ) (বুখারী ৪৭৭০)। অপবাদ ওঠার আগেই তারা নিজেরাই এর উল্টো সাক্ষ্য দিয়ে রেখেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Aktharuhum, Most or All",
+          "bn": "অধিকাংশ, নাকি সবাই"
+        },
+        "p": [
+          {
+            "en": "One word divides the commentators. Al-Qurtubi glosses aktharuhum, most of them, as kulluhum, that is, all of them. At-Tabari, al-Muyassar and Ibn Kathir keep the word as it stands, most of them, and Ibn Kathir's abridged commentary on the passage remembers the wise ones among them who became Muslim and followed the Messenger. Both readings come from named commentators, and we set them side by side. The difference concerns how widely the aversion is drawn, not its cause, on which they agree.",
+            "bn": "একটি শব্দে এসে তাফসীরকারদের পথ আলাদা হয়ে যায়। কুরতুবী আকসারুহুম, অর্থাৎ তাদের অধিকাংশ, শব্দের ব্যাখ্যা দেন কুল্লুহুম দিয়ে, মানে তাদের সবাই। তাবারী, মুয়াসসার আর ইবন কাসীর শব্দটাকে যেমন আছে তেমনই রাখেন: অধিকাংশ। ইবন কাসীরের সংক্ষিপ্ত তাফসীর এই অংশের আলোচনায় তাদের মধ্যকার সেই বুদ্ধিমানদের কথাও মনে করায়, যারা মুসলিম হয়ে রসূলের অনুসরণ করেছিলেন। দুটি পাঠই নামধারী তাফসীরকারদের, আমরা দুটিকে পাশাপাশি রাখছি। তফাতটা অপছন্দের পরিধি নিয়ে, তার কারণ নিয়ে নয়। কারণের ব্যাপারে তাঁরা একমত।"
+          },
+          {
+            "en": "Ibn Kathir also notes a question of grammar in the closing clause. It may be circumstantial, describing the state in which the truth came to them, while most of them disliked it; or it may be a fresh statement standing on its own. He leaves the matter there: Allah knows best. Read the first way, the truth arrived among people already set against it. Read the second way, the verse adds a separate report about those who heard it, after answering the charge of madness.",
+            "bn": "শেষ বাক্যাংশে ইবন কাসীর ব্যাকরণের একটা প্রশ্নও তোলেন। এটা হাল বা অবস্থাবাচক বাক্য হতে পারে, অর্থাৎ সত্য তাদের কাছে এসেছে এমন অবস্থায় যখন তাদের অধিকাংশ তা অপছন্দ করছে। আবার এটা নতুন করে শুরু হওয়া স্বতন্ত্র সংবাদও হতে পারে। এরপর তিনি বিষয়টা সেখানেই রেখে দেন: আল্লাহই ভালো জানেন। প্রথমভাবে পড়লে সত্য এসে পৌঁছেছে এমন লোকদের মাঝে, যারা আগে থেকেই এর বিরুদ্ধে দাঁড়িয়ে। দ্বিতীয়ভাবে পড়লে আয়াতটি পাগলামির অভিযোগের জবাব দেওয়ার পর শ্রোতাদের সম্পর্কে আলাদা একটা খবর যোগ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Healer Comes to Cure",
+          "bn": "ঝাড়ফুঁক করতে এসে বায়আত"
+        },
+        "p": [
+          {
+            "en": "No commentator we read attaches a sound hadith to this verse. Ibn Kathir closes his comment with three reports from Qatada, each introduced as something mentioned to us, about the Prophet ﷺ inviting individual men to Islam who found the invitation heavy. Qatada names no one between himself and the Prophet ﷺ, we could not confirm the reports in any collection, and no grading is given for them in the text we have. We mention them for that reason, and do not quote them or build on them.",
+            "bn": "আমাদের পড়া কোনো তাফসীরকার এই আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেননি। ইবন কাসীর তাঁর আলোচনা শেষ করেন কাতাদা থেকে তিনটি বর্ণনা দিয়ে। প্রতিটির শুরু 'আমাদের কাছে উল্লেখ করা হয়েছে' কথাটি দিয়ে। বিষয় হলো, নবী ﷺ কয়েকজন মানুষকে আলাদাভাবে ইসলামের দাওয়াত দিয়েছিলেন, আর দাওয়াতটা তাদের কাছে ভারী লেগেছিল। কাতাদা নিজের আর নবী ﷺ-এর মাঝে কারও নাম বলেননি। কোনো হাদীসগ্রন্থে আমরা বর্ণনাগুলো যাচাই করতে পারিনি, আর আমাদের হাতে থাকা পাঠে এগুলোর কোনো মান নির্ণয়ও নেই। তাই আমরা শুধু উল্লেখ করছি, উদ্ধৃতি দিচ্ছি না, এর উপর কিছু দাঁড় করাচ্ছিও না।"
+          },
+          {
+            "en": "A sound narration that is likewise not attached to this verse shows the charge of madness in the streets of Makkah. Sahih Muslim (868) reports from Ibn 'Abbas that Dimad, of Azd Shanu'a, came to Makkah; he used to treat people for such afflictions. \"He heard the foolish people of Mecca say that Muhammad (ﷺ) was under the spell.\" The Arabic word there is majnun, mad. Dimad sought him out and offered a cure, and the Prophet ﷺ answered with praise of Allah and the testimony of His oneness.",
+            "bn": "আরেকটি সহীহ বর্ণনা, যাও এই আয়াতের সঙ্গে যুক্ত নয়, মক্কার পথেঘাটে পাগলামির অপবাদটা কেমন চলত তা দেখায়। সহীহ মুসলিম (৮৬৮) ইবন আব্বাস (রাঃ) থেকে বর্ণনা করে, আযদ শানূআ গোত্রের দিমাদ মক্কায় এলেন। তিনি এ ধরনের রোগে আক্রান্তদের ঝাড়ফুঁক করতেন। \"তিনি মক্কার কিছু নির্বোধকে বলতে শুনলেন, মুহাম্মাদ পাগল।\" (আমাদের অনুবাদ) আরবিতে শব্দটা মাজনূন, পাগল। দিমাদ তাঁকে খুঁজে বের করলেন, চিকিৎসার প্রস্তাব দিলেন। জবাবে নবী ﷺ আল্লাহর প্রশংসা করলেন আর তাঁর একত্বের সাক্ষ্য দিলেন।"
+          },
+          {
+            "en": "Dimad asked to hear those words again, and after the third time he said: \"I have heard the words of soothsayers and the words of magicians, and the words of poets, but I have never heard such words as yours, and they reach the depth (of the ocean of eloquence)\". He gave his pledge on Islam then and there. The man who came to treat a madman found in the speech itself the answer to the charge, which is the answer at-Tabari and as-Sa'di draw from the verse.",
+            "bn": "দিমাদ কথাগুলো আবার শুনতে চাইলেন। তৃতীয়বার শোনার পর বললেন, \"আমি গণকদের কথা শুনেছি, জাদুকরদের কথা শুনেছি, কবিদের কথাও শুনেছি। কিন্তু তোমার এই কথাগুলোর মতো কিছু কখনো শুনিনি। এগুলো সাগরের গভীর তলদেশে পৌঁছে গেছে।\" (আমাদের অনুবাদ) সেখানেই তিনি ইসলামের উপর বায়আত দিলেন। যিনি এসেছিলেন এক পাগলের চিকিৎসা করতে, তিনি সেই কথার মধ্যেই অপবাদের জবাব পেয়ে গেলেন। তাবারী আর সা'দী আয়াত থেকে ঠিক এই জবাবটাই বের করে আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Aversion Worth Fearing",
+          "bn": "যে অপছন্দকে ভয় করা উচিত"
+        },
+        "p": [
+          {
+            "en": "This verse describes what it describes: the Quraysh who denied the Prophet ﷺ in his lifetime, their charge of madness, and the aversion Allah names behind it. It licenses nothing against any living person or community. It gives no one the right to call an opponent averse to the truth, or to treat disagreement with oneself as proof of envy or arrogance. The next verse, 23:71, takes up truth that does not follow desires, and 23:74 later speaks of those who do not believe in the Hereafter.",
+            "bn": "এ আয়াত যা বর্ণনা করে, ঠিক তা-ই বর্ণনা করে: নবী ﷺ-এর জীবদ্দশায় যে কুরাইশরা তাঁকে অস্বীকার করেছিল, তাদের তোলা পাগলামির অপবাদ, আর আল্লাহ এর পেছনে যে অপছন্দের কথা বলেছেন। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিপক্ষকে সত্য-অপছন্দকারী বলে দাগানোর অধিকার কাউকে দেয় না। নিজের সঙ্গে কারও দ্বিমতকে হিংসা বা অহংকারের প্রমাণ ধরে নেওয়ারও না। পরের আয়াত ২৩:৭১ বলে, সত্য কারও খেয়ালখুশির অনুসারী হয় না। আর পরে ২৩:৭৪ আয়াত আখিরাতে অবিশ্বাসীদের কথা বলে।"
+          },
+          {
+            "en": "What the verse leaves to its reader is a question about the self. At-Tabari's account is that people can know a thing to be true and still refuse to yield to it, out of envy, transgression or pride in the land. The motives the commentators list, envy, transgression, pride and blind following, are not only matters of past history. When a true word reaches us and we dislike it, the honest response is to weigh what was said, not to look for a fault in the one who said it.",
+            "bn": "পাঠকের জন্য আয়াতটি রেখে যায় নিজের দিকে তাকানোর একটা প্রশ্ন। তাবারীর বর্ণনা থেকে বোঝা যায়, মানুষ কোনো কিছুকে সত্য জেনেও ফিরিয়ে দিতে পারে। হিংসা, সীমালঙ্ঘন বা দুনিয়ায় অহংকার তাকে মাথা নোয়াতে দেয় না। তাফসীরকারেরা যে কারণগুলোর কথা বলেন, হিংসা, সীমালঙ্ঘন, অহংকার আর অন্ধ অনুসরণ, সেগুলো শুধু অতীতের ইতিহাস নয়। কোনো সত্য কথা আমাদের কাছে পৌঁছালে আর তা ভালো না লাগলে, সৎ পথ হলো কথাটা মেপে দেখা, যিনি বলেছেন তাঁর খুঁত খোঁজা নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "23:71": {
     "sections": [
       {

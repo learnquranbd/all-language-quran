@@ -49271,6 +49271,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Those who deny the Hereafter swerve from the straight path; keep the meeting with God in view, and let it steer your daily steps back onto the road whenever you drift.",
     "lessonBn": "যারা আখিরাত অস্বীকার করে, তারা সরল পথ ছেড়ে সরে যায়। আল্লাহর সঙ্গে সাক্ষাতের কথা চোখের সামনে রাখুন, আর যখনই পথ থেকে সরে যান, সেই বিশ্বাস দিয়েই প্রতিদিনের পদক্ষেপ আবার পথে ফেরান।"
+  },
+  "23:70": {
+    "reflectionEn": "Or do they say there is madness in him? The charge was easy to make and hard to believe. The man they called mad was one they had known all his life, and what he recited was not raving: it was ordered and clear, and it asked something of them. The verse then names the real trouble in its closing words: most of them were averse to the truth. They had not failed to understand it; they disliked where it led. That aversion is not only theirs to watch for. When a truth asks me to change, do I weigh what it says, or do I look for a reason to discredit the one who brought it to me?",
+    "reflectionBn": "নাকি তারা বলে, তার মধ্যে পাগলামি আছে? অভিযোগটা তোলা সহজ ছিল, বিশ্বাস করা কঠিন। যাঁকে তারা পাগল বলছিল, তাঁকে তারা চিনত সারা জীবন ধরে। আর তিনি যা তিলাওয়াত করতেন তাতে প্রলাপের ছিটেফোঁটাও ছিল না। তা ছিল গোছানো, স্পষ্ট, আর তাদের কাছে কিছু দাবি করত। আয়াতের শেষ কথাগুলো আসল সমস্যাটা ধরিয়ে দেয়: তাদের অধিকাংশ সত্যকে অপছন্দ করত। তারা সত্য বোঝেনি এমন নয়। সত্য যেদিকে নিয়ে যায়, সেটাই তাদের অপছন্দ। এই অপছন্দ শুধু তাদের ব্যাপার নয়, আমারও সাবধান থাকার জায়গা। কোনো সত্য যখন আমাকে বদলাতে বলে, আমি কি তার কথাটা মেপে দেখি, নাকি যে এনেছে তাকে ছোট করার কোনো ছুতো খুঁজি?",
+    "pointsEn": [
+      "When a true word reaches me and I dislike it, do I ask whether it is true, or only whether it suits me?",
+      "Have I ever dismissed a sound reminder by attacking the person who gave it, instead of answering what they said?",
+      "Which truth do I already know, yet keep at arm's length because accepting it would cost me something?",
+      "Do envy, pride or the habits I inherited quietly decide what I am willing to hear?",
+      "When I call something nonsense, have I actually listened to it first?"
+    ],
+    "pointsBn": [
+      "কোনো সত্য কথা আমার কাছে পৌঁছালে আর তা আমার ভালো না লাগলে, আমি কি জিজ্ঞেস করি সেটা সত্য কি না, নাকি শুধু দেখি সেটা আমার সুবিধামতো কি না?",
+      "কেউ ঠিক কথা মনে করিয়ে দিলে আমি কি কখনো তার কথার জবাব না দিয়ে তাকেই আক্রমণ করে কথাটা উড়িয়ে দিয়েছি?",
+      "কোন সত্যটা আমি আগে থেকেই জানি, অথচ দূরে সরিয়ে রাখি, কারণ মেনে নিলে আমাকে কিছু ছাড়তে হবে?",
+      "হিংসা, অহংকার বা বাপদাদার কাছ থেকে পাওয়া অভ্যাস কি চুপিচুপি ঠিক করে দেয়, আমি কোন কথা শুনতে রাজি?",
+      "কোনো কথাকে অর্থহীন বলে দেওয়ার আগে আমি কি আসলে মন দিয়ে তা শুনেছি?"
+    ],
+    "lessonEn": "Weigh a truth by what it says, not by whether you like where it leads, and never discredit the messenger to escape the message.",
+    "lessonBn": "সত্যকে মাপুন তার কথা দিয়ে, সেটা আপনাকে কোথায় নিয়ে যায় তা পছন্দ হলো কি না দিয়ে নয়। আর বার্তা এড়াতে বার্তাবাহককে কখনো ছোট করবেন না।"
   }
 };
 
