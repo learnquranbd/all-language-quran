@@ -11,6 +11,162 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "13:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Fifteen Words Opening ar-Ra'd",
+          "bn": "সূরা রা'দের প্রথম পনেরো শব্দ"
+        },
+        "p": [
+          {
+            "en": "Surat ar-Ra'd opens with fifteen Arabic words in four movements. First come four detached letters: alif, lam, mim, ra. Then a pointer, tilka ayatu l-kitab: these are the verses of the Book. Then a claim, wa-lladhi unzila ilayka min rabbika l-haqq: and what has been sent down to you from your Lord is the truth. Last comes a sober observation, wa-lakinna akthara n-nasi la yu'minun: but most people do not believe. Six surahs in a row, 10 to 15, open with alif, lam and ra. This is the only one with a mim added.",
+            "bn": "সূরা রা'দ শুরু হয় আরবি পনেরোটি শব্দে, আর তাতে চারটি ধাপ। প্রথমে চারটি আলাদা হরফ: আলিফ, লাম, মীম, রা। তারপর একটি ইশারা, তিলকা আয়াতুল কিতাব: এগুলো কিতাবের আয়াত। তারপর একটি দাবি, ওয়াল্লাযী উনযিলা ইলাইকা মির রাব্বিকাল হাক্ক: আর আপনার রবের কাছ থেকে আপনার প্রতি যা নাযিল হয়েছে, তা সত্য। শেষে এক সংযত পর্যবেক্ষণ, ওয়া লাকিন্না আকসারান নাসি লা ইউ'মিনূন: কিন্তু অধিকাংশ মানুষ ঈমান আনে না। ১০ থেকে ১৫ নম্বর পর্যন্ত পরপর ছয়টি সূরা আলিফ, লাম, রা দিয়ে শুরু। তার মধ্যে শুধু এই সূরাটিতেই বাড়তি একটি মীম আছে।"
+          },
+          {
+            "en": "Even the surah's setting is disputed, and the commentators record the dispute rather than end it. Al-Qurtubi lists al-Hasan, 'Ikrima, 'Ata' and Jabir as calling it Makki, and al-Kalbi and Muqatil as calling it Madani. Ibn 'Abbas and Qatada, he reports, held it Madani except for two verses revealed in Makka, beginning with wa law anna qur'anan suyyirat bihi l-jibal (13:31). Al-Baghawi calls it Makki except for two passages, one in 13:31 and one in 13:43. Ibn Kathir and Ma'arif al-Qur'an call it Makki. The article settles none of this.",
+            "bn": "সূরাটি কোথায় নাযিল হয়েছে, তা নিয়েও মতভেদ আছে। তাফসীরকারেরা মতভেদটা লিখে রেখেছেন, মীমাংসা করেননি। কুরতুবী জানান, হাসান, ইকরিমা, আতা ও জাবিরের মতে সূরাটি মাক্কী, আর কালবী ও মুকাতিলের মতে মাদানী। তাঁর বর্ণনায় ইবন আব্বাস (রাঃ) ও কাতাদা একে মাদানী বলতেন, শুধু দুটি আয়াত বাদে, যা মক্কায় নাযিল হয়। সেই দুটির শুরু ওয়া লাও আন্না কুরআনান সুইয়িরাত বিহিল জিবাল (১৩:৩১) থেকে। বাগাভী একে মাক্কী বলেন, তবে দুটি অংশ বাদে: একটি ১৩:৩১ আয়াতে, অন্যটি ১৩:৪৩ আয়াতে। ইবন কাসীর ও মাআরিফুল কুরআন একে মাক্কী বলেন। এ লেখা এর কোনোটিরই মীমাংসা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Mim Its Sisters Lack",
+          "bn": "যে মীম বোন-সূরাগুলোতে নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, having treated the opening letters earlier in his work, gives here only the reports particular to this surah. What sets it apart, he explains, is that the report from Ibn 'Abbas distinguishes the meaning of its opening, with the mim it has over the other alif-lam-ra surahs, from the meaning of its sisters' opening, which lacks it. Sa'id ibn Jubayr and Abu d-Duha both relate that Ibn 'Abbas said of alif lam mim ra: ana llahu ara, I am Allah, I see.",
+            "bn": "শুরুর হরফগুলো নিয়ে তাবারী তাঁর গ্রন্থে আগেই আলোচনা করেছেন। এখানে তিনি শুধু এই সূরার নিজস্ব বর্ণনাগুলো আনেন। তাঁর ব্যাখ্যায় এই সূরার বিশেষত্ব হলো, ইবন আব্বাস (রাঃ)-এর বর্ণনা এর শুরুর অর্থকে বোন-সূরাগুলোর শুরুর অর্থ থেকে আলাদা করে। কারণ এখানে একটি মীম বেশি, যা আলিফ লাম রা-ওয়ালা অন্য সূরাগুলোতে নেই। সাঈদ ইবন জুবাইর ও আবুদ দুহা দুজনেই বলেন, আলিফ লাম মীম রা সম্পর্কে ইবন আব্বাস (রাঃ) বলেছেন: আনাল্লাহু আরা, আমি আল্লাহ, আমি দেখি।"
+          },
+          {
+            "en": "Al-Baghawi gives Ibn 'Abbas's words in a fuller form: ana llahu a'lamu wa ara, I am Allah, I know and I see. Beside these, at-Tabari places a different kind of answer from Mujahid: fawatihu yaftatihu biha kalamahu, openings with which He opens His speech. Ma'arif al-Qur'an takes a third path. It calls them isolated letters whose meaning is known to Allah alone; the Umma has not been told it, and Ma'arif says it is not fitting for Muslims at large to busy themselves investigating them.",
+            "bn": "বাগাভী ইবন আব্বাস (রাঃ)-এর কথাটি আরেকটু পূর্ণ আকারে আনেন: আনাল্লাহু আ'লামু ওয়া আরা, আমি আল্লাহ, আমি জানি এবং দেখি। এর পাশে তাবারী মুজাহিদের ভিন্ন ধরনের একটি জবাব রাখেন: ফাওয়াতিহু ইয়াফতাতিহু বিহা কালামাহু, এগুলো শুরুর হরফ, যা দিয়ে তিনি তাঁর কালাম শুরু করেন। মাআরিফুল কুরআন তৃতীয় পথ ধরে। তার মতে এগুলো হুরূফে মুকাত্তাআত, যার অর্থ কেবল আল্লাহ জানেন। উম্মাহকে তা জানানো হয়নি। মাআরিফের কথা, সাধারণ মুসলিমদের এর খোঁজে ব্যস্ত হওয়া সমীচীন নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Kathir's Map of Answers",
+          "bn": "ইবন কাসীরের মতামতের নকশা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, at the head of the surah, reproduces his general survey of the opening letters. Some, he says, held that they belong to what Allah kept to Himself, and left their knowledge with Him without explaining them. Al-Qurtubi relates this from Abu Bakr, 'Umar, 'Uthman, 'Ali and Ibn Mas'ud, and it was also said by ash-Sha'bi, Sufyan ath-Thawri and ar-Rabi' ibn Khuthaym. Others explained them and then differed. 'Abd ar-Rahman ibn Zayd ibn Aslam said they are names of the surahs, and Ibn Kathir quotes az-Zamakhshari that most scholars hold this.",
+            "bn": "সূরার শুরুতে ইবন কাসীর শুরুর হরফ নিয়ে তাঁর সাধারণ পর্যালোচনাটি আবার আনেন। তিনি বলেন, কেউ কেউ মনে করতেন এগুলো সেই জ্ঞানের অংশ, যা আল্লাহ নিজের কাছে রেখে দিয়েছেন। তাই তাঁরা ব্যাখ্যা না করে এর জ্ঞান আল্লাহর উপর ছেড়ে দিয়েছেন। কুরতুবী এ মত বর্ণনা করেন আবু বকর, উমর, উসমান, আলী ও ইবন মাসউদ (রাঃ) থেকে। শা'বী, সুফইয়ান সাওরী ও রাবী' ইবন খুসাইমও এ কথা বলেছেন। অন্যরা ব্যাখ্যা করেছেন, তারপর নিজেরাই ভিন্ন ভিন্ন মত দিয়েছেন। আবদুর রহমান ইবন যায়দ ইবন আসলাম বলেছেন, এগুলো সূরাগুলোর নাম। ইবন কাসীর যামাখশারীর কথা উদ্ধৃত করেন যে অধিকাংশ আলিম এ মতেই আছেন।"
+          },
+          {
+            "en": "For the names view, Ibn Kathir points to a report in the two Sahihs from Abu Hurayra. Al-Bukhari's wording (891), as quranx gives it, reads: \"Narrated Abu Huraira: The Prophet (ﷺ) used to recite the following in the Fajr prayer of Friday, \"Alif, Lam, Mim, Tanzil\" (Suratas- Sajda #32) and \"Hal-ata-ala-l-Insani\" (i.e. Surah-Ad-Dahr #76).\" It is in al-Bukhari's Sahih. It is a general report, not about 13:1; it shows a surah being called by its opening letters. No fetched commentary attaches a sound hadith to this verse itself.",
+            "bn": "নামের মতটির সমর্থনে ইবন কাসীর দুই সহীহ গ্রন্থে আবু হুরায়রা (রাঃ) থেকে আসা একটি বর্ণনার দিকে ইঙ্গিত করেন। বুখারীর (৮৯১) ভাষ্য: \"আবু হুরায়রা (রাঃ) থেকে বর্ণিত: নবী ﷺ জুমার দিন ফজরের নামাযে পড়তেন 'আলিফ লাম মীম তানযীল' (সূরা সাজদা, ৩২) এবং 'হাল আতা আলাল ইনসান' (সূরা দাহর, ৭৬)।\" হাদীসটি সহীহ বুখারীতে আছে। এটি সাধারণ বর্ণনা, ১৩:১ আয়াত নিয়ে নয়। এতে দেখা যায়, সূরাকে তার শুরুর হরফ দিয়ে ডাকা হচ্ছে। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটি এই আয়াতের সঙ্গে কোনো সহীহ হাদীস জোড়েনি।"
+          },
+          {
+            "en": "Others in the survey took the letters as names of Allah: Salim ibn 'Abdullah and as-Suddi said so, and as-Suddi said it had reached him that Ibn 'Abbas called alif lam mim the greatest name of Allah. 'Ali ibn Abi Talha relates from Ibn 'Abbas that it is an oath Allah swore by, and 'Ikrima called it an oath. Ibn Kathir's own leaning is that the letters show the Qur'an's inimitability. Every surah opened with them, he observes, goes on to defend the Qur'an and set out its greatness; he counts twenty-nine.",
+            "bn": "পর্যালোচনায় আরেক দল হরফগুলোকে আল্লাহর নাম ধরেছেন। সালিম ইবন আবদুল্লাহ ও সুদ্দী তা-ই বলেছেন। সুদ্দী এ-ও বলেছেন, তাঁর কাছে খবর পৌঁছেছে যে ইবন আব্বাস (রাঃ) আলিফ লাম মীমকে আল্লাহর সবচেয়ে বড় নাম বলেছেন। আলী ইবন আবী তালহা ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এটি এক কসম, যা আল্লাহ করেছেন। ইকরিমাও একে কসম বলেছেন। ইবন কাসীরের নিজের ঝোঁক অন্যদিকে: হরফগুলো কুরআনের অলৌকিকতা দেখায়। তাঁর পর্যবেক্ষণ, যে সূরাই এসব হরফে শুরু, তাতে এরপর কুরআনের পক্ষে কথা আর তার মহত্ত্বের বর্ণনা আসে। এমন সূরা তিনি গোনেন উনত্রিশটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Sent Down in Vain",
+          "bn": "অনর্থক নাযিল হয়নি"
+        },
+        "p": [
+          {
+            "en": "Between the views, Ibn Kathir relays a summary from a scholar that sets the right posture. Allah did not send these letters down in vain or to no purpose, and whoever claims the Qur'an contains words of pure ritual with no meaning at all has made a great mistake. So they have a meaning in reality. If something about them is sound from him who is protected from error, we say it; if not, we stop where we stopped and say, as in 3:7, we believe in it, all is from our Lord.",
+            "bn": "মতগুলোর মাঝখানে ইবন কাসীর এক আলিমের সারকথা তুলে আনেন, যা সঠিক মনোভাবটা ঠিক করে দেয়। আল্লাহ এই হরফগুলো অনর্থক বা উদ্দেশ্যহীনভাবে নাযিল করেননি। যে বলে কুরআনে এমন কথা আছে যা শুধু ইবাদতের জন্য, যার কোনো অর্থই নেই, সে বড় ভুল করেছে। তাই এগুলোর প্রকৃত অর্থ আছে। যিনি ভুল থেকে সুরক্ষিত, তাঁর কাছ থেকে এ বিষয়ে সহীহ কিছু পাওয়া গেলে আমরা তা-ই বলব। না পেলে যেখানে থামার সেখানে থেমে যাব, আর ৩:৭ আয়াতের ভাষায় বলব: আমরা এতে ঈমান আনলাম, সবই আমাদের রবের পক্ষ থেকে।"
+          },
+          {
+            "en": "Ibn Kathir closes one door firmly. Those who claim the letters hold numerical values from which the dates of future events, trials and battles can be extracted have, he says, claimed what is not theirs and flown where they cannot fly. The one report cited for it he calls weak; it rests on Muhammad ibn as-Sa'ib al-Kalbi, whose lone reports are not taken as proof. Whatever alif lam mim ra means, it is no calendar.",
+            "bn": "একটি দরজা ইবন কাসীর শক্ত করে বন্ধ করে দেন। কেউ কেউ দাবি করে, হরফগুলোর সংখ্যামান থেকে ভবিষ্যতের ঘটনা, ফিতনা আর যুদ্ধের সময় বের করা যায়। তাঁর ভাষায়, তারা এমন কিছুর দাবি করেছে যা তাদের নয়, আর উড়েছে এমন আকাশে যেখানে তাদের ওড়ার কথা নয়। এর পক্ষে যে একটি বর্ণনা আনা হয়, তিনি তাকে দুর্বল বলেন। সেটি নির্ভর করে মুহাম্মাদ ইবনুস সাইব কালবীর উপর, যার একক বর্ণনা দলিল হিসেবে গ্রহণ করা হয় না। আলিফ লাম মীম রা-এর অর্থ যা-ই হোক, তা কোনো পঞ্জিকা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Book Is Meant Here",
+          "bn": "এখানে কোন কিতাবের কথা"
+        },
+        "p": [
+          {
+            "en": "Tilka ayatu l-kitab: these are the verses of the Book. Which Book? At-Tabari reads it as earlier scripture: those whose accounts I have narrated to you are verses of the Book I sent down before this, to My messengers before you. He supports it with Qatada, the books that came before the Qur'an, and with Mujahid, the Torah and the Injil. Al-Baghawi gives the same line first: the accounts I narrated to you are verses of the Torah, the Injil and the earlier books.",
+            "bn": "তিলকা আয়াতুল কিতাব: এগুলো কিতাবের আয়াত। কোন কিতাব? তাবারী একে আগের কিতাব হিসেবে পড়েন। অর্থ দাঁড়ায়: যেসব ঘটনা আমি আপনাকে শুনিয়েছি, সেগুলো সেই কিতাবের আয়াত যা এই কিতাবের আগে আপনার পূর্ববর্তী রাসূলদের কাছে নাযিল করেছিলাম। সমর্থনে তিনি আনেন কাতাদার কথা, কুরআনের আগের কিতাবগুলো, আর মুজাহিদের কথা, তাওরাত ও ইনজীল। বাগাভীও প্রথমে এ ব্যাখ্যাই দেন: আপনাকে যেসব ঘটনা শুনিয়েছি, সেগুলো তাওরাত, ইনজীল ও আগের কিতাবগুলোর আয়াত।"
+          },
+          {
+            "en": "Al-Baghawi then gives a second report, from Ibn 'Abbas: by the Book He meant the Qur'an, so the sense is, these are the verses of the Book, that is, the Qur'an. Ibn Kathir takes this side firmly. The verses are those of the Qur'an, he says, and the Torah-and-Injil reading of Mujahid and Qatada is open to question, indeed far-fetched. As-Sa'di, al-Muyassar and Ma'arif al-Qur'an also read the Book as the Qur'an, al-Muyassar adding that its verses are lofty in rank. Both sides are on record; the article names them and chooses neither.",
+            "bn": "এরপর বাগাভী ইবন আব্বাস (রাঃ) থেকে দ্বিতীয় একটি বর্ণনা আনেন: কিতাব বলতে কুরআন বোঝানো হয়েছে। তখন অর্থ হয়, এগুলো কিতাবের, মানে কুরআনের আয়াত। ইবন কাসীর জোর দিয়ে এ পক্ষে দাঁড়ান। তাঁর মতে আয়াতগুলো কুরআনেরই। মুজাহিদ ও কাতাদার তাওরাত-ইনজীলের ব্যাখ্যা প্রশ্নসাপেক্ষ, বরং দূরবর্তী। সা'দী, মুয়াসসার ও মাআরিফুল কুরআনও কিতাব বলতে কুরআন বোঝেন। মুয়াসসার যোগ করে, এর আয়াতগুলো মর্যাদায় উঁচু। দুই পক্ষের কথাই লেখা আছে। এ লেখা দুটোর নাম নেয়, কোনোটি বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Waw, Three Parsings",
+          "bn": "এক ওয়াও, তিন রকম বিশ্লেষণ"
+        },
+        "p": [
+          {
+            "en": "The next clause turns on its first letter. At-Tabari sets out two ways of parsing wa-lladhi unzila ilayka. In the first, it begins a fresh sentence and al-haqq is its predicate: what has been sent down to you from your Lord is the truth. This, he says, is how Mujahid and Qatada took it, both glossing what was sent down as the Qur'an. In the second, wa-lladhi is joined to al-kitab, so the verses are those of the Torah, the Injil and the Qur'an, and al-haqq starts afresh with 'that is' understood: that is the truth.",
+            "bn": "পরের বাক্যাংশটি ঘুরছে তার প্রথম হরফকে ঘিরে। ওয়াল্লাযী উনযিলা ইলাইকা কীভাবে বাক্যে বসবে, তাবারী তার দুটি পথ দেখান। প্রথম পথে এখান থেকে নতুন বাক্য শুরু, আর আল-হাক্ক তার বিধেয়: আপনার রবের কাছ থেকে আপনার প্রতি যা নাযিল হয়েছে, তা সত্য। তিনি বলেন, মুজাহিদ ও কাতাদা এভাবেই বুঝেছেন, আর দুজনেই নাযিল হওয়া জিনিসটিকে কুরআন বলেছেন। দ্বিতীয় পথে ওয়াল্লাযী জুড়ে যায় আল-কিতাবের সঙ্গে। তখন আয়াতগুলো তাওরাত, ইনজীল ও কুরআনের। আর আল-হাক্ক নতুন করে শুরু হয়, আগে একটি 'তা' উহ্য ধরে: তা-ই সত্য।"
+          },
+          {
+            "en": "A third way, at-Tabari allows, would take what was sent down as a description of the Book itself, with the waw inserted the way a poet strings titles that all belong to one man: to the king, the chief, son of al-Humam, the lion of the squadron in the press. Al-Baghawi records the first two; al-Qurtubi records all three, quoting al-Farra' with a prose example: this book reached us from Abu Hafs and al-Faruq, the point being that both name one man. Ibn Kathir calls the first parsing correct, matching Mujahid and Qatada.",
+            "bn": "তাবারী তৃতীয় একটি পথও খোলা রাখেন। নাযিল হওয়া জিনিসটিকে কিতাবেরই বিশেষণ ধরা যায়। তখন মাঝখানের ওয়াও তেমন, যেমন কবি একই মানুষের কয়েকটি উপাধি ওয়াও দিয়ে গেঁথে বলেন: রাজার কাছে, সর্দারের কাছে, হুমামের পুত্রের কাছে, ভিড়ের মাঝে বাহিনীর সিংহের কাছে। বাগাভী প্রথম দুটি লিখে রাখেন। কুরতুবী তিনটিই রাখেন, আর ফাররার একটি গদ্য উদাহরণ আনেন: এই কিতাব আমাদের কাছে এসেছে আবু হাফস ও ফারূকের কাছ থেকে। উদাহরণের মর্ম, দুটো নামই একজন মানুষের। ইবন কাসীর প্রথম বিশ্লেষণকেই সঠিক বলেন, যা মুজাহিদ ও কাতাদার ব্যাখ্যার সঙ্গে মেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recited and Not Recited",
+          "bn": "তিলাওয়াতের ওহি, তিলাওয়াতহীন ওহি"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws a point of its own from that same waw. It grants that what has been sent down to you might mean the Qur'an itself, but says the connective naturally requires the Book and what was sent down to be two things. In that case the Book is the Qur'an, and what was sent down is the revelation given to the Prophet ﷺ beyond the Qur'an, since, Ma'arif says, his revelation was never confined to the Qur'an alone. It cites 53:3: nor does he speak from his own desire.",
+            "bn": "ঐ একই ওয়াও থেকে মাআরিফুল কুরআন নিজস্ব একটি কথা বের করে। মাআরিফ মেনে নেয়, আপনার প্রতি যা নাযিল হয়েছে বলতে খোদ কুরআনও বোঝানো হতে পারে। তবে তার মতে সংযোজক ওয়াও স্বাভাবিকভাবে চায় যে কিতাব আর নাযিল হওয়া জিনিস দুটি আলাদা হোক। তাহলে কিতাব হলো কুরআন, আর নাযিল হওয়া জিনিস হলো কুরআনের বাইরে নবী ﷺ-এর প্রতি আসা ওহি। মাআরিফের যুক্তি, নবী ﷺ-এর ওহি কখনো শুধু কুরআনে সীমাবদ্ধ ছিল না। প্রমাণে সে ৫৩:৩ আয়াত আনে: তিনি নিজের খেয়ালখুশি থেকে কথা বলেন না।"
+          },
+          {
+            "en": "On this reading, Ma'arif says, the Prophet's ﷺ orders outside the Qur'an are also from Allah. The difference is that the Qur'an is recited (matluww) and the rest is not (ghayr matluww): the Qur'an's words and meanings are both from Allah, while in the rulings given in hadith the meanings are revealed but the words are not, which is why they are not recited in the prayer. This is Ma'arif's reading of the waw. Ibn Kathir, al-Qurtubi, al-Baghawi and al-Muyassar take what was sent down here to be the Qur'an.",
+            "bn": "মাআরিফ বলে, এ পাঠে কুরআনের বাইরে নবী ﷺ-এর দেওয়া আদেশগুলোও আল্লাহর পক্ষ থেকে। পার্থক্য শুধু এক জায়গায়। কুরআন মাতলূ, অর্থাৎ তিলাওয়াত করা হয়, আর বাকিটা গাইরে মাতলূ, তিলাওয়াত করা হয় না। কুরআনের শব্দ আর অর্থ দুটোই আল্লাহর। হাদীসে আসা বিধানগুলোর অর্থ ওহি, কিন্তু শব্দ ওহি নয়। তাই নামাযে সেগুলো তিলাওয়াত করা যায় না। এটি ওয়াও নিয়ে মাআরিফের নিজস্ব পাঠ। ইবন কাসীর, কুরতুবী, বাগাভী ও মুয়াসসার এখানে নাযিল হওয়া জিনিসটিকে কুরআন বলেই ধরেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truth Answering a Charge",
+          "bn": "অভিযোগের জবাবে সত্য"
+        },
+        "p": [
+          {
+            "en": "Al-haqq, the truth. As-Sa'di explains why the word fits: its reports are true, its commands and prohibitions are just, and it is backed by decisive proofs. Whoever turns towards it and its knowledge becomes one of those who know the truth, and that knowledge obliges them to act on what Allah loves. At-Tabari and al-Qurtubi draw the same practical line in fewer words: so hold fast to it, and act on what is in it. Al-Baghawi keeps only the first half: hold fast to it.",
+            "bn": "আল-হাক্ক, সত্য। শব্দটি কেন খাটে, সা'দী তা বুঝিয়ে দেন: এর সংবাদগুলো সত্য, আদেশ-নিষেধগুলো ন্যায়সংগত, আর অকাট্য দলিল-প্রমাণ একে সমর্থন করে। যে এর দিকে আর এর জ্ঞানের দিকে মুখ ফেরায়, সে সত্য জানা মানুষদের একজন হয়ে যায়। আর সেই জ্ঞান তাকে আল্লাহ যা ভালোবাসেন তার উপর আমল করতে বাধ্য করে। তাবারী ও কুরতুবী একই কাজের কথা আরও অল্প কথায় বলেন: তাই একে আঁকড়ে ধরুন, আর এতে যা আছে তার উপর আমল করুন। বাগাভী শুধু প্রথম অংশটুকু রাখেন: একে আঁকড়ে ধরুন।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Muyassar both set the word against a charge: the truth, not as the idolaters say, that you bring it of your own accord. Al-Qurtubi and al-Baghawi also relay from Muqatil that the verse came down when the idolaters of Makka said Muhammad was producing the Qur'an himself. That occasion rests on Muqatil's word, given without a chain, and the article builds nothing on it. What stands without it is the verse's own claim about the source of what reached him: min rabbika, from your Lord.",
+            "bn": "কুরতুবী ও মুয়াসসার দুজনেই শব্দটিকে একটি অভিযোগের বিপরীতে দাঁড় করান: এটি সত্য, মুশরিকরা যেমন বলে তেমন নয় যে আপনি এটা নিজের পক্ষ থেকে নিয়ে আসেন। কুরতুবী ও বাগাভী মুকাতিল থেকে এ-ও বর্ণনা করেন যে মক্কার মুশরিকরা যখন বলল মুহাম্মাদ ﷺ কুরআন নিজেই বানাচ্ছেন, তখন আয়াতটি নাযিল হয়। এই প্রেক্ষাপট মুকাতিলের কথার উপর দাঁড়িয়ে, কোনো সনদ ছাড়া। তাই এ লেখা এর উপর কিছু গড়ে না। প্রেক্ষাপট ছাড়াও আয়াতের নিজের দাবিটি টিকে থাকে, যা তাঁর কাছে পৌঁছেছে তার উৎস নিয়ে: মির রাব্বিকা, আপনার রবের পক্ষ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Most Refuse, Then the Proofs",
+          "bn": "অধিকাংশের অস্বীকার, তারপর প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Wa-lakinna akthara n-nasi la yu'minun: but most people do not believe. At-Tabari narrows it to most of the idolaters among the Prophet's people, who would not affirm the truth sent down to him or acknowledge the Qur'an. As-Sa'di names two roads to that refusal: ignorance, turning away and not caring, or else stubbornness and wrongdoing. That, he says, is why most people draw no benefit from the Qur'an: the cause that would bring benefit is missing in them. Ma'arif al-Qur'an points to their lack of concern and reflection.",
+            "bn": "ওয়া লাকিন্না আকসারান নাসি লা ইউ'মিনূন: কিন্তু অধিকাংশ মানুষ ঈমান আনে না। তাবারী একে সীমিত করেন নবী ﷺ-এর কওমের অধিকাংশ মুশরিকের মধ্যে, যারা তাঁর প্রতি নাযিল হওয়া সত্যকে সত্য বলে মানত না, কুরআনকেও স্বীকার করত না। সা'দী এই অস্বীকারের দুটি পথের কথা বলেন। একটি অজ্ঞতা, মুখ ফিরিয়ে নেওয়া আর গুরুত্ব না দেওয়া। অন্যটি জেদ আর জুলুম। তাঁর মতে এ কারণেই অধিকাংশ মানুষ কুরআন থেকে উপকৃত হয় না, কারণ উপকার পাওয়ার যে কারণ দরকার, তা তাদের মধ্যে নেই। মাআরিফুল কুরআন দায়ী করে তাদের উদাসীনতা আর চিন্তাভাবনার অভাবকে।"
+          },
+          {
+            "en": "Ibn Kathir sets the clause beside 12:103, and most people will not believe, however eagerly you wish it, and says they do not believe despite all this explanation and clarity, because of the discord, stubbornness and hypocrisy in them. These words describe the people the verse speaks about. They are not a test for any reader to apply to a neighbour, and the verse licenses nothing against any living person or community. Al-Baghawi notes what comes next: having answered their charge, Allah sets out the proofs of His lordship, beginning with the heavens raised without pillars (13:2).",
+            "bn": "ইবন কাসীর বাক্যটিকে ১২:১০৩ আয়াতের পাশে রাখেন: আপনি যতই চান, অধিকাংশ মানুষ ঈমান আনবে না। তিনি বলেন, এত ব্যাখ্যা আর এত স্পষ্টতার পরও তারা ঈমান আনে না, কারণ তাদের মধ্যে আছে বিরোধ, জেদ আর মুনাফিকি। এ কথাগুলো আয়াত যাদের কথা বলছে, তাদের বর্ণনা। এগুলো এমন কোনো মাপকাঠি নয়, যা কোনো পাঠক তার প্রতিবেশীর উপর খাটাবে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে আয়াতটি কোনো কিছুর অনুমতি দেয় না। বাগাভী জানান পরে কী আসে: তাদের অভিযোগের জবাব দেওয়ার পর আল্লাহ তাঁর রবুবিয়্যাতের প্রমাণ তুলে ধরেন, শুরু করেন খুঁটি ছাড়া উঁচু করা আকাশ দিয়ে (১৩:২)।"
+          },
+          {
+            "en": "The spread earth and the neighbouring plots follow in 13:3 and 13:4, and the hurried demand for punishment and the prostration of all in the heavens and earth come later, in 13:6 and 13:15. The order is worth keeping in view: a claim of truth, an honest count of those who refuse it, and only then the evidence, laid out for anyone who reflects. The few who believe have no cause for pride, and the reader troubled by the many has no cause for despair.",
+            "bn": "বিছিয়ে দেওয়া জমিন আর পাশাপাশি ভূখণ্ডের নিদর্শন আসে ১৩:৩ ও ১৩:৪ আয়াতে। শাস্তির জন্য তাড়াহুড়ার দাবি আর আকাশ ও জমিনের সবকিছুর সিজদার কথা আসে আরও পরে, ১৩:৬ ও ১৩:১৫ আয়াতে। ক্রমটা মনে রাখার মতো। আগে সত্যের দাবি, তারপর যারা মানে না তাদের সৎ হিসাব, আর তারপরই চিন্তাশীলদের সামনে প্রমাণ। যে অল্প কজন ঈমান আনে, তাদের অহংকারের কারণ নেই। আর বহুজনের অবস্থা দেখে যে পাঠক বিচলিত, তাঁর হতাশ হওয়ারও কারণ নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "13:3": {
     "sections": [
       {

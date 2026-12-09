@@ -46137,6 +46137,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer Allah's call now, with your heart and your deeds, while answering still counts; on that Day the whole earth twice over could not buy what a sincere response buys today.",
     "lessonBn": "আল্লাহর ডাকে এখনই সাড়া দিন, অন্তর দিয়ে আর আমল দিয়ে, যতক্ষণ সাড়া দেওয়ার মূল্য আছে। আজ আন্তরিক সাড়া যা এনে দেয়, সেদিন দুই পৃথিবী দিয়েও তা কেনা যাবে না।"
+  },
+  "13:1": {
+    "reflectionEn": "Four letters open the surah, and no explanation follows them. Then comes a pointer, these are the verses of the Book, and a plain claim: what has come down to you from your Lord is the truth. The verse does not end on a note of triumph. It ends on a sober count: most people do not believe. The truth does not wait for a majority before it is true, and a crowd turning away does not make it any less so. Two questions stay with me. Do the letters I cannot explain teach me humility before the words I can? And when I weigh what I hold by how many hold it with me, whose count am I trusting?",
+    "reflectionBn": "চারটি হরফ দিয়ে সূরা শুরু, তারপর কোনো ব্যাখ্যা নেই। এরপর একটি ইশারা: এগুলো কিতাবের আয়াত। তারপর সোজা এক দাবি: আপনার রবের কাছ থেকে আপনার প্রতি যা নাযিল হয়েছে, তা-ই সত্য। আয়াতটি বিজয়ের সুরে শেষ হয় না। শেষ হয় ঠান্ডা মাথার এক হিসাবে: অধিকাংশ মানুষ ঈমান আনে না। সত্যকে সত্য হতে সংখ্যাগরিষ্ঠের অপেক্ষা করতে হয় না। ভিড় মুখ ফিরিয়ে নিলেও সত্য এতটুকু কমে না। দুটো প্রশ্ন মনে থেকে যায়। যে হরফগুলোর অর্থ আমি জানি না, সেগুলো কি আমাকে সেই কথাগুলোর সামনে বিনয়ী করে, যেগুলোর অর্থ আমি জানি? আর যা আঁকড়ে আছি, তা কতজন আমার সঙ্গে আঁকড়ে আছে, সেই হিসাবে যখন তাকে মাপি, তখন আসলে কার গণনায় ভরসা করছি?",
+    "pointsEn": [
+      "When I meet something in the Qur'an I cannot explain, do I stop there with humility, or do I invent a meaning so as not to feel ignorant?",
+      "Do I treat what came down as truth to hold fast to and act on, or only as words to admire and recite?",
+      "How much does the number of people around me who believe, or do not, decide how firmly I hold what I know is true?",
+      "Most people who turn away do so from neglect as much as from stubbornness: what part of the Book have I neglected this week, though I already know it?",
+      "If someone near me hears the Qur'an only as a claim to argue against, what would they see if they watched me live by it?"
+    ],
+    "pointsBn": [
+      "কুরআনে এমন কিছুর সামনে পড়লে যার ব্যাখ্যা আমি জানি না, আমি কি বিনয়ের সঙ্গে সেখানে থেমে যাই, নাকি অজ্ঞ না দেখানোর জন্য নিজে থেকে একটা অর্থ বানিয়ে নিই?",
+      "যা নাযিল হয়েছে, তাকে কি আমি এমন সত্য হিসেবে নিই যা আঁকড়ে ধরতে হয় আর আমল করতে হয়? নাকি শুধু পড়ার আর মুগ্ধ হওয়ার কথা হিসেবে?",
+      "আমার চারপাশে কতজন ঈমান আনে আর কতজন আনে না, সেই সংখ্যা কতটা ঠিক করে দেয় আমি জানা সত্যকে কত শক্ত করে ধরব?",
+      "যারা মুখ ফিরিয়ে নেয়, তাদের অনেকে জেদ থেকে নয়, অবহেলা থেকেই ফেরে। জানা থাকা সত্ত্বেও কিতাবের কোন অংশ আমি এ সপ্তাহে অবহেলা করেছি?",
+      "আমার কাছের কেউ যদি কুরআনকে শুধু তর্ক করার মতো একটা দাবি হিসেবেই শোনে, আমাকে তার উপর চলতে দেখলে সে কী দেখবে?"
+    ],
+    "lessonEn": "Hold what came down from your Lord as the truth and act on it, even when most people around you do not believe.",
+    "lessonBn": "আপনার রবের কাছ থেকে যা নাযিল হয়েছে, তাকে সত্য জেনে আঁকড়ে ধরুন আর তার উপর আমল করুন, আশপাশের অধিকাংশ মানুষ ঈমান না আনলেও।"
   }
 };
 
