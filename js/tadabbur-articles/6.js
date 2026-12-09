@@ -7495,6 +7495,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:107": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Clauses After Turn Away",
+          "bn": "মুখ ফেরানোর পরের তিন বাক্য"
+        },
+        "p": [
+          {
+            "en": "The verse sits inside a short run addressed to the Prophet ﷺ about the limits of his own role. 6:104 has him say that he is not a guardian over his hearers, and 6:106 tells him to follow what has been revealed to him from his Lord and to turn away from those who associate others with Allah. This verse then adds three short clauses: had Allah willed, they would not have associated; We have not made you a hafiz over them; and you are not a wakil over them.",
+            "bn": "আয়াতটি এমন কয়েকটি আয়াতের মাঝখানে, যেগুলোতে নবী ﷺ-কে তাঁর নিজের দায়িত্বের সীমা বুঝিয়ে দেওয়া হচ্ছে। ৬:১০৪ আয়াতে তাঁকে দিয়ে বলানো হয়েছে, আমি তোমাদের পাহারাদার নই। ৬:১০৬ আয়াতে নির্দেশ এসেছে, রবের কাছ থেকে যা ওয়াহী হয়েছে তা মেনে চলো, আর মুশরিকদের থেকে মুখ ফিরিয়ে নাও। এরপর এই আয়াত যোগ করে তিনটি ছোট বাক্য। আল্লাহ চাইলে তারা শিরক করত না। আমি তোমাকে তাদের উপর হাফীয বানাইনি। আর তুমি তাদের উপর ওয়াকীলও নও।"
+          },
+          {
+            "en": "At-Tabari reads the whole verse as the continuation of that command to turn away. He opens his comment by having Allah say to His Prophet: turn away from these people who associate others with Allah, and leave aside arguing with them, disputing with them and trading insults with them. Each clause of the verse then follows as part of that instruction. 6:108, which comes next, takes up the insults directly, and its ruling belongs to that verse. Here the subject is narrower: what the Messenger is and is not answerable for.",
+            "bn": "তাবারী পুরো আয়াতটিকে মুখ ফেরানোর সেই নির্দেশেরই ধারাবাহিকতা হিসেবে পড়েন। ব্যাখ্যার শুরুতেই তিনি আল্লাহর পক্ষ থেকে নবীকে বলা কথাটা এভাবে সাজান: আল্লাহর সঙ্গে শরিককারী এই লোকদের থেকে মুখ ফিরিয়ে নাও, তাদের সঙ্গে তর্ক, বিবাদ আর গালাগালির লেনদেন ছেড়ে দাও। আয়াতের প্রতিটি বাক্য এরপর সেই নির্দেশেরই অংশ হয়ে আসে। গালির প্রসঙ্গ সরাসরি ধরেছে পরের আয়াত, ৬:১০৮, আর সে বিধান সেখানকার আলোচনা। এখানে বিষয়টা আরও সরু: রাসূল কীসের জন্য দায়ী, আর কীসের জন্য নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guidance Within His Reach",
+          "bn": "হিদায়াত তাঁরই হাতে"
+        },
+        "p": [
+          {
+            "en": "Wa-law sha'a Allahu ma ashraku: had Allah willed, they would not have associated. At-Tabari spells out what that willing would have looked like. Had your Lord wanted their guidance and their rescue from their misguidance, he says, He would have been gentle with them by granting them tawfiq, and then they would have associated nothing with Him. They would have believed in you, followed you, and accepted the truth you brought them from your Lord.",
+            "bn": "ওয়া লাও শা-আল্লাহু মা আশরাকূ: আল্লাহ চাইলে তারা শিরক করত না। সেই চাওয়া কেমন হত, তাবারী তা খুলে বলেন। তাঁর ভাষায়, তোমার রব যদি তাদের হিদায়াত চাইতেন, তাদের গোমরাহি থেকে উদ্ধার করতে চাইতেন, তবে তাওফীক দিয়ে তাদের প্রতি কোমল হতেন। তখন তারা তাঁর সঙ্গে কিছুই শরিক করত না। তোমার উপর ঈমান আনত, তোমার অনুসরণ করত, আর রবের কাছ থেকে তুমি যে সত্য এনেছ তা মেনে নিত।"
+          },
+          {
+            "en": "At-Tabari then says the people of interpretation held the same view, and gives a report through Ali ibn Abi Talha from Ibn Abbas. Ibn Abbas glosses the clause in Allah's own voice: had I willed, I would have gathered them all upon guidance. Al-Baghawi gives the shortest form of the same reading: had He willed, He would have made them believers. All three agree that the idolaters' refusal did not lie outside Allah's power. Guidance was never a thing He could not give.",
+            "bn": "এরপর তাবারী বলেন, তাফসীরকারেরাও একই কথা বলেছেন, আর আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন। ইবন আব্বাস (রাঃ) বাক্যটির ব্যাখ্যা দেন আল্লাহর জবানিতে: আমি চাইলে তাদের সবাইকে হিদায়াতের উপর একত্র করতাম। বাগাভী একই ব্যাখ্যা দেন সবচেয়ে সংক্ষেপে: তিনি চাইলে তাদের মুমিন বানিয়ে দিতেন। তিনজনই একমত যে মুশরিকদের অস্বীকার আল্লাহর ক্ষমতার বাইরে ঘটেনি। হিদায়াত দেওয়া কখনো তাঁর সাধ্যের বাইরে ছিল না।"
+          },
+          {
+            "en": "The same sentence returns several times in this stretch of the surah. 6:111 says that even angels, the speaking dead and every thing gathered before them would not have brought them to believe unless Allah should will. 6:112 says of the enemies of every prophet: had your Lord willed, they would not have done it, so leave them. 10:99 puts the point as a question to the Prophet ﷺ: had your Lord willed, all on earth would have believed, so would you compel people until they become believers?",
+            "bn": "সূরার এই অংশে একই কথা বারবার ফিরে আসে। ৬:১১১ আয়াত বলে, ফেরেশতা নামলে, মৃতেরা কথা বললে, সব কিছু তাদের সামনে জড়ো করা হলেও আল্লাহ না চাইলে তারা ঈমান আনত না। ৬:১১২ আয়াতে প্রত্যেক নবীর শত্রুদের সম্পর্কে বলা হয়েছে: তোমার রব চাইলে তারা তা করত না, কাজেই তাদের ছেড়ে দাও। আর ১০:৯৯ আয়াত কথাটা নবী ﷺ-এর সামনে প্রশ্ন আকারে রাখে: তোমার রব চাইলে পৃথিবীর সবাই ঈমান আনত, তবে কি তুমি মানুষকে মুমিন হওয়ার জন্য জবরদস্তি করবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Will, Wisdom and Their Choosing",
+          "bn": "ইচ্ছা, হিকমত ও তাদের বাছাই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir does not stop at power. To Allah, he says, belong the will and the wisdom in what He wills and chooses, and he closes with the words of 21:23: He is not questioned about what He does, but they will be questioned. The abridged English Ibn Kathir turns this into a word to the Prophet ﷺ himself: know that there is wisdom behind the idolaters being left astray, and that had Allah willed, He would have directed all people to guidance.",
+            "bn": "ইবন কাসীর শুধু ক্ষমতার কথায় থামেন না। তিনি বলেন, তিনি যা চান ও বেছে নেন তাতে ইচ্ছাও তাঁর, হিকমতও তাঁর। শেষ করেন ২১:২৩ আয়াতের ভাষায়: তিনি যা করেন সে বিষয়ে তাঁকে জিজ্ঞেস করা হবে না, কিন্তু তাদের জিজ্ঞেস করা হবে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ কথাটাকে নবী ﷺ-এর প্রতি সরাসরি সম্বোধনে রূপ দেয়: জেনে রাখো, মুশরিকদের পথভ্রষ্ট থেকে যাওয়ার পেছনে হিকমত আছে। আর আল্লাহ চাইলে সব মানুষকে হিদায়াতের পথে চালিয়ে দিতেন।"
+          },
+          {
+            "en": "Al-Muyassar sets the will beside the people's own conduct. Had Allah willed that these idolaters not associate, they would not have done so; but He knows beforehand their evil choosing and their following of their crooked desires. Al-Qurtubi calls the clause an explicit statement that their shirk falls within His will. Ma'arif al-Qur'an says that had Allah willed all humanity to be Muslim, shirk would have been impossible for them, but because of their misdeeds He willed that they be punished and created the conditions for it.",
+            "bn": "মুয়াসসার আল্লাহর ইচ্ছার পাশে মানুষের নিজের আচরণকেও রাখেন। আল্লাহ যদি চাইতেন এই মুশরিকরা শিরক না করুক, তবে তারা করত না। কিন্তু তিনি আগে থেকেই জানেন তারা কত মন্দভাবে বেছে নেবে, আর নিজেদের বাঁকা খেয়ালখুশির পেছনে চলবে। কুরতুবী বাক্যটিকে স্পষ্ট দলিল বলেন যে তাদের শিরকও তাঁর ইচ্ছার বাইরে নয়। মাআরিফুল কুরআন বলে, আল্লাহ যদি চাইতেন গোটা মানবজাতি মুসলিম হোক, তবে শিরক তাদের পক্ষে অসম্ভব হত। কিন্তু তাদের মন্দ কাজের কারণে তিনি চেয়েছেন তারা শাস্তি পাক, আর সেজন্য প্রয়োজনীয় অবস্থা তৈরি করেছেন।"
+          },
+          {
+            "en": "The commentators hold the will and the choosing together, and the verse does not ask its first hearer to untangle them. It is said to the Messenger, not handed to the idolaters. In 6:148 the same words appear in their own mouths, had Allah willed we would not have associated, and there the Quran answers them by asking whether they have any knowledge to produce, and saying that they follow nothing but assumption. The sentence comforts the caller; it gives no excuse to those who refuse.",
+            "bn": "তাফসীরকারেরা আল্লাহর ইচ্ছা আর মানুষের বাছাই, দুটোকে একসঙ্গে ধরে রাখেন। আয়াতটিও তার প্রথম শ্রোতাকে এই জট খুলতে বলে না। কথাটা বলা হয়েছে রাসূলকে, মুশরিকদের হাতে তুলে দেওয়া হয়নি। ৬:১৪৮ আয়াতে ঠিক এই কথাই তাদের নিজেদের মুখে এসেছে: আল্লাহ চাইলে আমরা শিরক করতাম না। সেখানে কুরআন জবাবে জিজ্ঞেস করে, তোমাদের কাছে কি পেশ করার মতো কোনো জ্ঞান আছে? তোমরা তো শুধু ধারণার পেছনে চলছ। বাক্যটি দাওয়াতদাতাকে সান্ত্বনা দেয়, অস্বীকারকারীকে অজুহাত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hafiz: Watcher or Shield",
+          "bn": "হাফীয: নজরদার না ঢাল"
+        },
+        "p": [
+          {
+            "en": "Wa-ma ja'alnaka 'alayhim hafizan: We have not made you a hafiz over them. At-Tabari reads hafiz as one who keeps a record. I sent you to them as a messenger who conveys, he has Allah say, and I did not send you as a keeper over what they do, counting it up against them, for that belongs to Us and not to you. Ibn Kathir reads it the same way: a hafiz who keeps hold of their deeds and their words. Al-Muyassar gives raqib, a watcher who keeps their deeds on record.",
+            "bn": "ওয়া মা জাআলনাকা আলাইহিম হাফীযা: আমি তোমাকে তাদের উপর হাফীয বানাইনি। তাবারী হাফীয বলতে বোঝেন হিসাব রাখনেওয়ালা। তাঁর ব্যাখ্যায় আল্লাহ বলছেন, আমি তোমাকে তাদের কাছে পাঠিয়েছি বার্তা পৌঁছানো রাসূল হিসেবে। তারা কী করে তার পাহারা দিয়ে গুনে গুনে তাদের বিরুদ্ধে জমা রাখতে পাঠাইনি। ও কাজ আমার, তোমার নয়। ইবন কাসীরও একইভাবে পড়েন: এমন হাফীয, যে তাদের আমল আর কথা ধরে রাখে। মুয়াসসার শব্দটির অর্থ দেন রাকীব, অর্থাৎ নজরদার, যে তাদের আমল লিখে রাখে।"
+          },
+          {
+            "en": "A second reading turns the word the other way, from watching their deeds to protecting them from the consequence. Al-Baghawi first glosses hafiz as raqib, then quotes Ata': We have not made you a hafiz over them, to hold them back from Me. That is, al-Baghawi explains, you were not sent to guard the idolaters from the punishment; you were sent only to convey. Al-Qurtubi gives the same sense in his own words: you are not able to protect them from Allah's punishment.",
+            "bn": "দ্বিতীয় একটি ব্যাখ্যা শব্দটিকে উল্টো দিকে ঘোরায়: আমলের উপর নজর রাখা থেকে পরিণতি থেকে বাঁচানোর দিকে। বাগাভী প্রথমে হাফীযের অর্থ দেন রাকীব, তারপর আতার কথা আনেন: আমি তোমাকে তাদের উপর হাফীয বানাইনি যে তুমি তাদের আমার থেকে আটকে রাখবে। বাগাভী এর ব্যাখ্যায় বলেন, মুশরিকদের শাস্তি থেকে রক্ষা করার জন্য তোমাকে পাঠানো হয়নি, তোমাকে পাঠানো হয়েছে কেবল পৌঁছে দেওয়ার জন্য। কুরতুবী নিজের ভাষায় একই অর্থ দেন: আল্লাহর শাস্তি থেকে তাদের রক্ষা করা তোমার সাধ্যে নেই।"
+          },
+          {
+            "en": "So there are two sides. For at-Tabari, Ibn Kathir and al-Muyassar the hafiz is a watcher who tallies what people do. For Ata', as al-Baghawi relays him, and for al-Qurtubi, the hafiz is a shield who would keep them safe from Allah's punishment. Each side gives a coherent sense of the word, and the sources do not weigh one against the other. The same word meets the Prophet ﷺ again in 6:104, I am not a guardian over you, and in 42:48, where upon you is only the conveying.",
+            "bn": "তাহলে দুটি মত দাঁড়াল। তাবারী, ইবন কাসীর ও মুয়াসসারের কাছে হাফীয মানে নজরদার, যে মানুষের আমলের হিসাব কষে। আতার কাছে, বাগাভী যেমন বর্ণনা করেছেন, আর কুরতুবীর কাছে হাফীয মানে ঢাল, যে তাদের আল্লাহর শাস্তি থেকে বাঁচিয়ে রাখত। দুই মতেই শব্দটির একটা সংগত অর্থ দাঁড়ায়, আর সূত্রগুলো একটিকে অন্যটির উপর প্রাধান্য দেয় না। একই শব্দ নবী ﷺ-এর সামনে আবার আসে ৬:১০৪ আয়াতে, আমি তোমাদের পাহারাদার নই, আর ৪২:৪৮ আয়াতে, যেখানে বলা হয়েছে তোমার দায়িত্ব কেবল পৌঁছে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wakil: Provision or Welfare",
+          "bn": "ওয়াকীল: রিযিক না কল্যাণ"
+        },
+        "p": [
+          {
+            "en": "Wa-ma anta 'alayhim bi-wakil: nor are you a wakil over them. At-Tabari makes the wakil a qayyim, a steward who sees to someone's needs: you are not a steward over them who sees to their provisions and their food, nor to their keeping. Ibn Kathir glosses it as entrusted with their provisions and their affairs. Al-Muyassar says: you are not a steward over them who manages their interests. Al-Baghawi quotes the clause and adds no gloss of his own.",
+            "bn": "ওয়া মা আনতা আলাইহিম বিওয়াকীল: আর তুমি তাদের উপর ওয়াকীলও নও। তাবারী ওয়াকীলকে বলেন কাইয়িম, অর্থাৎ যে কারও প্রয়োজন দেখাশোনা করে। তাঁর ব্যাখ্যা: তুমি তাদের এমন তত্ত্বাবধায়ক নও যে তাদের রিযিক আর খাবারের ব্যবস্থা করবে, কিংবা তাদের হেফাজত করবে। ইবন কাসীর পড়েন এভাবে: তাদের রিযিক ও বিষয়-আশয়ের দায়িত্ব যার উপর ন্যস্ত। মুয়াসসার বলেন: তুমি তাদের এমন তত্ত্বাবধায়ক নও যে তাদের কল্যাণের ব্যবস্থা করবে। বাগাভী বাক্যটি উদ্ধৃত করেন, নিজের কোনো ব্যাখ্যা যোগ করেন না।"
+          },
+          {
+            "en": "Al-Qurtubi widens the word. The wakil, for him, is a steward of their affairs in what is good for them, in their religion or in their world, so that you would work gently to see them obtain what is due to them. Then he pairs the two words: you are no hafiz in the one and no wakil in the other; you are only a conveyor. Here too there are two sides, provision for at-Tabari and Ibn Kathir, the wider welfare of religion and world for al-Qurtubi, and neither is set aside.",
+            "bn": "কুরতুবী শব্দটির পরিধি বাড়িয়ে দেন। তাঁর কাছে ওয়াকীল হল এমন তত্ত্বাবধায়ক, যে তাদের দ্বীন বা দুনিয়ার কল্যাণের বিষয়গুলো সামলায়, যাতে তুমি কোমলভাবে চেষ্টা করবে, তাদের যা প্রাপ্য তা যেন তারা পায়। তারপর তিনি শব্দ দুটি পাশাপাশি রাখেন: একটির বেলায় তুমি হাফীয নও, অন্যটির বেলায় ওয়াকীল নও, তুমি কেবল পৌঁছে দেনেওয়ালা। এখানেও দুটি মত। তাবারী ও ইবন কাসীরের কাছে রিযিকের দায়িত্ব, কুরতুবীর কাছে দ্বীন-দুনিয়ার বৃহত্তর কল্যাণ। কোনোটিকেই বাদ দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Owed but the Message",
+          "bn": "দায় শুধু বার্তা পৌঁছানোর"
+        },
+        "p": [
+          {
+            "en": "Where the commentators part over the two words, they meet over what is left. At-Tabari: I sent you as a messenger who conveys. Al-Baghawi: you were sent only to convey. Al-Qurtubi: you are only a conveyor. Ibn Kathir: upon you is nothing but al-balagh, the delivering, and he joins two other verses to it. 88:21 and 88:22: so remind, you are only a reminder; you are not a controller over them. And 13:40: upon you is only the conveying, and upon Us is the reckoning.",
+            "bn": "দুটি শব্দের ব্যাখ্যায় তাফসীরকারেরা যেখানে আলাদা হয়েছেন, বাকি অংশে তাঁরা এক জায়গায় মিলেছেন। তাবারী: আমি তোমাকে পাঠিয়েছি বার্তা পৌঁছানো রাসূল হিসেবে। বাগাভী: তোমাকে পাঠানো হয়েছে কেবল পৌঁছে দেওয়ার জন্য। কুরতুবী: তুমি কেবল পৌঁছে দেনেওয়ালা। ইবন কাসীর: তোমার উপর বালাগ ছাড়া আর কিছু নেই, অর্থাৎ পৌঁছে দেওয়া। তিনি এর সঙ্গে আরও দুটি আয়াত জুড়ে দেন। ৮৮:২১ ও ৮৮:২২: কাজেই উপদেশ দাও, তুমি তো কেবল উপদেশদাতা, তুমি তাদের উপর জবরদস্তিকারী নও। আর ১৩:৪০: তোমার দায়িত্ব শুধু পৌঁছে দেওয়া, হিসাব নেওয়ার ভার আমার।"
+          },
+          {
+            "en": "The division is clean. The message is his to carry, whole and clear; the hearts it reaches, and the account they will give, are Allah's. 6:66 uses the second of the two words in the same way, say: I am not a wakil over you. None of the commentators read here attaches a hadith or an occasion of revelation to this verse, so the article quotes none. Al-Qurtubi closes his comment by noting that this was before the Prophet ﷺ was commanded to fight.",
+            "bn": "ভাগটা পরিষ্কার। বার্তা বয়ে নেওয়ার দায় তাঁর, পুরোটা আর স্পষ্টভাবে। সেই বার্তা যে অন্তরে পৌঁছায় আর সেই অন্তরকে যে হিসাব দিতে হবে, দুটোই আল্লাহর এখতিয়ারে। ৬:৬৬ আয়াতে দুটি শব্দের দ্বিতীয়টি একই অর্থে এসেছে: বলো, আমি তোমাদের উপর ওয়াকীল নই। এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের প্রেক্ষাপট জোড়েনি, তাই এ লেখায় কোনো হাদীস উদ্ধৃত হয়নি। কুরতুবী তাঁর ব্যাখ্যা শেষ করেন এই মন্তব্যে যে, এটা ছিল নবী ﷺ-কে যুদ্ধের নির্দেশ দেওয়ার আগের কথা।"
+          },
+          {
+            "en": "Al-Qurtubi is placing the verse in the sequence of the Prophet's mission, and that is all the remark does. This article draws no ruling from it and applies it to no situation today. What the verse itself says, and what all four of those commentators repeat, is that the Messenger's charge was to convey. Nothing in the clause about fighting changes that charge, and nothing in this verse is about force at all; it removes a burden rather than adding one.",
+            "bn": "কুরতুবী এখানে আয়াতটিকে নবী ﷺ-এর মিশনের ধারাক্রমে বসাচ্ছেন, মন্তব্যটির কাজ এটুকুই। এ লেখা সেখান থেকে কোনো বিধান বের করে না, আর আজকের কোনো পরিস্থিতিতে সেটা প্রয়োগও করে না। আয়াত নিজে যা বলে, আর ওই চারজন তাফসীরকার যা বারবার বলেন, তা হল রাসূলের দায়িত্ব ছিল বার্তা পৌঁছে দেওয়া। যুদ্ধ নিয়ে মন্তব্যটি সেই দায়িত্ব বদলায় না। এই আয়াতে বলপ্রয়োগের কোনো কথাই নেই। আয়াতটি বোঝা বাড়ায় না, বরং একটা বোঝা নামিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Relief, Not Reproach",
+          "bn": "ভর্ৎসনা নয়, স্বস্তি"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an reads the verse as a lifting of anxiety. Allah did not make him stand guard over what they do, nor authorise him to bring punishment on them for their misdeeds, and so, it concludes, he should not have any anxiety on account of what they do to themselves or for themselves. The verse does not correct the Prophet ﷺ. It lifts from him the very anxiety that Ma'arif names, the weight of other people's refusal, which was never his to carry.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে দুশ্চিন্তা থেকে মুক্তি হিসেবে পড়ে। আল্লাহ তাঁকে তাদের কাজের পাহারায় দাঁড় করাননি, তাদের মন্দ কাজের জন্য শাস্তি নামানোর এখতিয়ারও দেননি। তাই, মাআরিফ বলে, তারা নিজেদের সঙ্গে বা নিজেদের জন্য যা-ই করুক, তা নিয়ে তাঁর কোনো উদ্বেগের কারণ নেই। আয়াতটি নবী ﷺ-কে শুধরে দিচ্ছে না। মাআরিফ যে উদ্বেগের কথা বলে, অন্যের অস্বীকারের সেই ভার, যা বহন করা কখনো তাঁর দায়িত্ব ছিল না, আয়াতটি তাঁর কাঁধ থেকে সেটাই নামিয়ে দিচ্ছে।"
+          },
+          {
+            "en": "Ibn Kathir, commenting on the preceding command in the same grouped passage, explains turning away as forgiving them, bearing with them and enduring their harm until Allah brings relief, support and victory. So the turning away is patience, not contempt. The verse describes the idolaters who opposed the Prophet ﷺ at that time, and it licenses nothing against any living person or community: no contempt, no harm, and no verdict on how anyone's life will end. That judgement the Quran leaves with Allah: upon Us is the reckoning.",
+            "bn": "ইবন কাসীর একই সম্মিলিত আলোচনায় আগের আয়াতের নির্দেশ ব্যাখ্যা করে বলেন, মুখ ফেরানো মানে তাদের ক্ষমা করা, সহনশীল থাকা, আর আল্লাহ স্বস্তি, সাহায্য ও বিজয় না দেওয়া পর্যন্ত তাদের দেওয়া কষ্ট সয়ে যাওয়া। অর্থাৎ মুখ ফেরানো এখানে ধৈর্য, তাচ্ছিল্য নয়। আয়াতটি সেই সময়ের মুশরিকদের কথা বলে, যারা নবী ﷺ-এর বিরোধিতা করেছিল। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। তাচ্ছিল্য নয়, ক্ষতি নয়, কারও শেষ পরিণতি নিয়ে রায় দেওয়াও নয়। সে বিচার কুরআন আল্লাহর হাতেই রেখেছে: হিসাব নেওয়ার ভার আমার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carrying Only Your Own Share",
+          "bn": "শুধু নিজের ভাগটুকু বহন"
+        },
+        "p": [
+          {
+            "en": "Most of us never carry a message to a nation, but many carry one to a child, a sibling, a student or a friend. The temptation the verse names is familiar there: to keep watch over every lapse, to count, and to feel that another person's faith is a project we will be judged on succeeding at. The verse separates two things that anxious people fuse. You are answerable for saying the truth clearly and kindly. You are not the keeper of how it lands.",
+            "bn": "গোটা জাতির কাছে বার্তা পৌঁছানোর দায় আমাদের বেশির ভাগের নেই। কিন্তু সন্তান, ভাইবোন, ছাত্র বা বন্ধুর কাছে অনেকেই কোনো না কোনো বার্তা নিয়ে যান। সেখানে আয়াতের ইঙ্গিত করা প্রলোভনটা খুব চেনা। প্রতিটি ভুলের উপর নজর রাখা, গুনে রাখা, আর মনে করা অন্যের ঈমান যেন আমার একটা প্রকল্প, সফল না হলে আমাকেই জবাব দিতে হবে। দুশ্চিন্তাগ্রস্ত মানুষ যে দুটি জিনিস গুলিয়ে ফেলে, আয়াতটি সে দুটি আলাদা করে দেয়। সত্যটা স্পষ্ট আর নরমভাবে বলার দায় আপনার। কথাটা কোথায় গিয়ে পড়ল, তার পাহারাদার আপনি নন।"
+          },
+          {
+            "en": "That release is not permission to stop caring. The surah itself goes straight on giving him words to say, as 6:109 shows. What changes is the posture. Say the truth more than once and in different ways. Pray for the person by name. Then stop keeping a private ledger of their faults, and refuse both of the easy exits, the despair that gives up and the pressure that tries to force what only Allah gives. 10:99 already asked the question: would you compel people until they believe?",
+            "bn": "এই মুক্তি মানে যত্ন নেওয়া বন্ধ করার অনুমতি নয়। সূরাটি নিজেই এর পরপরই তাঁকে বলার মতো কথা দিয়ে যায়, যেমন ৬:১০৯ আয়াতে। বদলায় শুধু ভঙ্গিটা। সত্য কথাটা একাধিকবার বলুন, ভিন্ন ভিন্ন উপায়ে বলুন। মানুষটির নাম ধরে তার জন্য দোয়া করুন। তারপর তার দোষের গোপন খাতা রাখা বন্ধ করুন। দুটি সহজ পালানোর পথই এড়িয়ে চলুন: হাল ছেড়ে দেওয়া হতাশা, আর যে জিনিস কেবল আল্লাহ দেন তা জোর করে আদায়ের চাপ। ১০:৯৯ আয়াত প্রশ্নটা আগেই রেখেছে: তবে কি তুমি মানুষকে ঈমান আনার জন্য জবরদস্তি করবে?"
+          }
+        ]
+      }
+    ]
+  },
   "6:108": {
     "sections": [
       {

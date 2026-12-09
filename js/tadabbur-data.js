@@ -43341,6 +43341,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold to the truth even when those closest to you deny it, convey it clearly, and leave their hearts to Allah, for you were never made their keeper.",
     "lessonBn": "কাছের মানুষেরা অস্বীকার করলেও সত্যকে আঁকড়ে থাকুন, পরিষ্কার করে পৌঁছে দিন, আর তাদের অন্তরের ভার আল্লাহর হাতে ছেড়ে দিন, কারণ আপনাকে তাদের তত্ত্বাবধায়ক বানানো হয়নি।"
+  },
+  "6:107": {
+    "reflectionEn": "Some burdens are not yours to carry, and this verse says so to the Prophet ﷺ himself. He had just been told to follow what was revealed to him and to turn away from those who associated partners with Allah. Now comes the reason their refusal need not crush him: had Allah willed, they would not have done it. He was not made their keeper, counting every deed, nor their manager, answerable for their affairs. His task was to deliver the message whole. That frees a caller from despair without freeing him from effort. I can explain, advise and keep the door open. I cannot carry another person's heart across the threshold. Do I know the difference?",
+    "reflectionBn": "কিছু বোঝা আপনার বইবার নয়। এ কথা আয়াতটি বলছে খোদ নবী ﷺ-কে। একটু আগেই তাঁকে বলা হয়েছে, যা ওয়াহী হয়েছে তা মেনে চলো, আর মুশরিকদের থেকে মুখ ফিরিয়ে নাও। এবার এল কারণ, কেন তাদের অস্বীকার তাঁকে ভেঙে দেবে না: আল্লাহ চাইলে তারা শিরক করত না। তাদের প্রতিটি আমল গুনে রাখার পাহারাদার তাঁকে বানানো হয়নি। তাদের সব বিষয়ের দায় কাঁধে নেওয়া কর্মবিধায়কও তিনি নন। তাঁর কাজ বার্তাটা পুরোপুরি পৌঁছে দেওয়া। এতে দাওয়াতদাতা হতাশা থেকে মুক্তি পান, চেষ্টা থেকে নয়। আমি বোঝাতে পারি, নসিহত করতে পারি, দরজা খোলা রাখতে পারি। কিন্তু অন্যের অন্তরকে চৌকাঠ পার করিয়ে দেওয়া আমার সাধ্যে নেই। এই দুইয়ের তফাত কি আমি বুঝি?",
+    "pointsEn": [
+      "Whose choices am I carrying as if they were my own failures, and what would change if I set them down?",
+      "When someone I love turns away from the truth, do I keep conveying it gently, or do I either give up or start forcing?",
+      "Have I confused being responsible for the message with being responsible for how it is received?",
+      "Is there anyone whose faults I keep counting, when my part is only to advise and to pray for them?"
+    ],
+    "pointsBn": [
+      "কার সিদ্ধান্ত আমি নিজের ব্যর্থতা ভেবে কাঁধে বয়ে বেড়াচ্ছি? সেগুলো নামিয়ে রাখলে কী বদলাত?",
+      "প্রিয় কেউ সত্য থেকে মুখ ফিরিয়ে নিলে আমি কি নরমভাবে কথাটা পৌঁছাতে থাকি, নাকি হাল ছেড়ে দিই অথবা জোর খাটাতে শুরু করি?",
+      "বার্তা পৌঁছানোর দায় আর মানুষ সেটা কীভাবে নিল তার দায়, এ দুটোকে কি আমি গুলিয়ে ফেলেছি?",
+      "কারও দোষ কি আমি গুনে রাখছি, যেখানে আমার ভাগে আছে শুধু নসিহত করা আর তার জন্য দোয়া করা?"
+    ],
+    "lessonEn": "Deliver the truth fully and kindly, then leave hearts and their reckoning to Allah, for you were not made anyone's keeper.",
+    "lessonBn": "সত্যটা পুরোপুরি আর নরমভাবে পৌঁছে দিন, তারপর অন্তর আর তার হিসাব আল্লাহর হাতে ছেড়ে দিন। আপনাকে কারও পাহারাদার বানানো হয়নি।"
   }
 };
 
