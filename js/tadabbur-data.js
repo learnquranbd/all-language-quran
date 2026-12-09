@@ -53009,6 +53009,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When standing for the truth brings denial, remember Musa (AS): Allah sent him with clear proof and made the outcome his. And let a clear proof rule your heart.",
     "lessonBn": "সত্যের পক্ষে দাঁড়িয়ে প্রত্যাখ্যান জুটলে মূসা (আঃ)-কে মনে করুন: আল্লাহ তাঁকে সুস্পষ্ট প্রমাণ দিয়ে পাঠিয়েছিলেন, আর শেষ ফল দিয়েছিলেন তাঁরই পক্ষে। আর স্পষ্ট প্রমাণকে আপনার অন্তরের উপর রাজত্ব করতে দিন।"
+  },
+  "40:59": {
+    "reflectionEn": "Three short clauses. The Hour is coming. There is no doubt about it. Most people do not believe. The verse does not say the Hour is unclear or that the case for it is thin; it sets certainty and unbelief side by side and lets the gap speak. Just before it, the Qur'an said the blind and the seeing are not equal, and the Hour is where that difference will finally show. Belief here is more than a nod of the mind. It means living as someone who expects to be raised and asked. So the question turns inward. If someone watched my week, would they guess that I believe a Day is coming?",
+    "reflectionBn": "তিনটি ছোট কথা। কিয়ামত আসবেই। এতে কোনো সন্দেহ নেই। অথচ অধিকাংশ মানুষ ঈমান আনে না। আয়াত বলছে না যে কিয়ামতের খবর ঝাপসা, কিংবা তার পক্ষে প্রমাণ কম। নিশ্চয়তা আর অবিশ্বাসকে পাশাপাশি রেখে দেয়, মাঝের ফাঁকটা নিজেই কথা বলে। ঠিক আগের আয়াতে কুরআন বলেছে, অন্ধ আর চক্ষুষ্মান সমান নয়। সেই পার্থক্য শেষ পর্যন্ত ধরা পড়বে কিয়ামতের দিনেই। এখানে ঈমান মানে শুধু মনে মনে সায় দেওয়া নয়। এর মানে এমনভাবে বাঁচা, যেন জানি আমাকে আবার ওঠানো হবে, হিসাব চাওয়া হবে। তাই প্রশ্নটা ঘুরে আসে নিজের দিকে। কেউ যদি আমার গোটা একটা সপ্তাহ খেয়াল করে দেখে, সে কি আন্দাজ করতে পারবে যে আমি একটা দিনের আগমনে বিশ্বাস করি?",
+    "pointsEn": [
+      "If someone watched my last week, what would they guess I believe about the Day that is coming?",
+      "Is there a doubt about the Hour that I have never said aloud, and what would facing it honestly look like?",
+      "Which part of my preparation for that Day do I keep putting off, as if there will always be more time?",
+      "When the people around me live as if nothing is coming, what keeps me from simply drifting along with them?",
+      "What would I want to have repented of before the Hour, and what is stopping me from turning back today?"
+    ],
+    "pointsBn": [
+      "কেউ যদি আমার গত সপ্তাহটা দেখে, আসন্ন সেই দিন নিয়ে আমার বিশ্বাস সম্পর্কে সে কী আন্দাজ করবে?",
+      "কিয়ামত নিয়ে এমন কোনো সন্দেহ কি মনে আছে, যা কখনো মুখে আনিনি? সৎভাবে তার মুখোমুখি হলে কেমন হতো?",
+      "সেই দিনের প্রস্তুতির কোন অংশটা আমি বারবার পিছিয়ে দিচ্ছি, যেন সময় সবসময় হাতে থাকবে?",
+      "চারপাশের মানুষ যখন এমনভাবে চলে যেন কিছুই আসছে না, তখন কোন জিনিস আমাকে তাদের স্রোতে ভেসে যাওয়া থেকে আটকায়?",
+      "কিয়ামতের আগে কোন গুনাহ থেকে তওবা করে ফেলতে চাই? আজই ফিরে আসতে আমাকে কী আটকে রাখছে?"
+    ],
+    "lessonEn": "The Hour is certain, even when most people live as if it were not. Let your belief in it show in how you act and how soon you repent.",
+    "lessonBn": "কিয়ামত নিশ্চিত, যদিও অধিকাংশ মানুষ এমনভাবে চলে যেন তা আসবে না। আপনার কাজে আর দ্রুত তওবায় সেই বিশ্বাসের ছাপ পড়ুক।"
   }
 };
 

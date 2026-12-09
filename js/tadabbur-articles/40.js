@@ -4027,6 +4027,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:59": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Blind and the Seeing",
+          "bn": "অন্ধ ও চক্ষুষ্মানের পরে"
+        },
+        "p": [
+          {
+            "en": "The verse comes at the close of a short run. In 40:56 the Qur'an spoke of those who dispute about Allah's signs with no proof that has come to them, with nothing in their breasts but pride. Then 40:57 set the creation of the heavens and the earth beside the creation of people and called the first greater, though most people do not know. Then 40:58 said the blind and the seeing are not equal, nor the believer who does good and the one who does evil. Only then comes the plain statement: the Hour is coming.",
+            "bn": "আয়াতটি এসেছে ছোট একটি ধারার শেষে। ৪০:৫৬ আয়াতে কুরআন বলেছে তাদের কথা, যারা নিজেদের কাছে আসা কোনো প্রমাণ ছাড়াই আল্লাহর আয়াত নিয়ে তর্ক করে, আর যাদের বুকে অহংকার ছাড়া কিছু নেই। তারপর ৪০:৫৭ আয়াত আসমান-যমীনের সৃষ্টিকে মানুষের সৃষ্টির পাশে রেখে জানিয়েছে, প্রথমটিই বড়, যদিও অধিকাংশ মানুষ তা জানে না। এরপর ৪০:৫৮ আয়াতের কথা: অন্ধ আর চক্ষুষ্মান সমান নয়, সমান নয় ঈমান এনে সৎকাজ করা মানুষ আর মন্দকারী। এতগুলো কথার পরেই আসে সোজা ঘোষণা: কিয়ামত আসছে।"
+          },
+          {
+            "en": "Ibn Kathir, in the abridged English, reads 40:57 to 40:59 together as a single passage under the heading Life after Death. His thread runs like this. Allah will bring back His creation on the Day of Resurrection, and that is easy for Him, because creating the heavens and the earth is greater than creating people, whether the first time or again. He who is able to do that is able to do anything less. He adds that many Arabs granted that Allah created the heavens and the earth, yet rejected the resurrection: they accepted the greater and denied the lesser.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর ৪০:৫৭ থেকে ৪০:৫৯ পর্যন্ত আয়াতগুলোকে এক সঙ্গে পড়ে, শিরোনাম দেয় মৃত্যুর পরের জীবন। তাঁর যুক্তির ধারা এমন। কিয়ামতের দিন আল্লাহ তাঁর সৃষ্টিকে আবার ফিরিয়ে আনবেন, আর সেটা তাঁর জন্য সহজ। কারণ আসমান-যমীন সৃষ্টি করা মানুষ সৃষ্টির চেয়ে বড় কাজ, প্রথমবার হোক বা দ্বিতীয়বার। যিনি বড়টা পারেন, তার চেয়ে ছোট যেকোনো কাজও তিনি পারেন। তিনি আরও বলেন, আরবদের অনেকেই মানত যে আসমান-যমীন আল্লাহর সৃষ্টি, অথচ পুনরুত্থান অস্বীকার করত। বড়টা মেনে নিয়ে ছোটটাকেই তারা অস্বীকার করেছিল।"
+          },
+          {
+            "en": "So this verse is the conclusion the passage has been building toward. The proof itself belongs to 40:57 and is only pointed to here. What matters for 40:59 is the order. The Qur'an does not open the subject of the Hour with a bare claim. It first sets the heavens before the listener, then the unequal pairs of the blind and the seeing, the doer of good and the doer of evil, and only after that names the Hour. Certainty is offered after the evidence, not in place of it.",
+            "bn": "অর্থাৎ পুরো ধারাটা যে সিদ্ধান্তের দিকে এগোচ্ছিল, এই আয়াত সেই সিদ্ধান্ত। প্রমাণের মূল আলোচনা ৪০:৫৭ আয়াতের, এখানে শুধু সেদিকে ইশারা করা হলো। ৪০:৫৯ আয়াতের বেলায় খেয়াল করার মতো বিষয় হলো ক্রম। কুরআন কিয়ামতের প্রসঙ্গ খালি একটা দাবি দিয়ে শুরু করেনি। আগে শ্রোতার সামনে আসমানকে তুলে ধরেছে। তারপর দেখিয়েছে অসম জোড়াগুলো: অন্ধ ও চক্ষুষ্মান, সৎকর্মশীল ও মন্দকারী। এরপরই কিয়ামতের নাম এসেছে। নিশ্চয়তা আসে প্রমাণের পরে, প্রমাণের বদলে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lam That Slid Back",
+          "bn": "জায়গা ছেড়ে সরে বসা লাম"
+        },
+        "p": [
+          {
+            "en": "Inna al-sa'ata la-atiyatun: indeed the Hour is surely coming. Al-Baghawi glosses the Hour with a single word, al-qiyama, the Resurrection. At-Tabari fills it out: the Hour in which Allah gives life to the dead, for reward and for punishment. Ibn Kathir explains la-atiyatun as ka'ina wa waqi'a, it will be and it will take place. So the verse is not speaking of an end of things in the abstract. It speaks of a day on which the dead are raised and every deed meets its return.",
+            "bn": "ইন্নাস সাআতা লা-আতিয়াতুন: নিশ্চয়ই কিয়ামত অবশ্যই আসছে। বাগাভী সাআত শব্দের অর্থ দেন এক কথায়: আল-কিয়ামাহ, পুনরুত্থান। তাবারী আরেকটু খুলে বলেন: সেই সময়, যখন আল্লাহ মৃতদের জীবিত করবেন পুরস্কার ও শাস্তির জন্য। ইবন কাসীর লা-আতিয়াতুন বোঝান কাইনাহ ওয়া ওয়াকিআহ দিয়ে, অর্থাৎ তা হবেই, ঘটবেই। কাজেই আয়াতটি কোনো বিমূর্ত মহাপ্রলয়ের কথা বলছে না। বলছে এমন এক দিনের কথা, যেদিন মৃতরা উঠে দাঁড়াবে আর প্রতিটি আমল তার প্রতিদান পাবে।"
+          },
+          {
+            "en": "Al-Qurtubi pauses on the small la- before atiyatun. It is the lam of emphasis, he says, entering the predicate of inna. Its proper place is the front of the sentence, since it strengthens the whole statement, but it slid from its place, as Sibawayh put it. It was moved back so that it would not stand next to inna, because the two convey one meaning. The plain upshot for a reader: the sentence carries two markers of emphasis, inna at its head and the lam on its last word.",
+            "bn": "আতিয়াতুন শব্দের আগের ছোট্ট লা-এর কাছে কুরতুবী একটু থামেন। তিনি বলেন, এটি তাকিদের লাম, ইন্না-র খবরের উপর এসে বসেছে। এর আসল জায়গা বাক্যের শুরুতে, কারণ এটি গোটা বাক্যকে জোরালো করে। কিন্তু সিবাওয়াইহ যেমন বলেছেন, লামটি নিজের জায়গা থেকে সরে গেছে। তাকে পেছনে সরানো হয়েছে যাতে ইন্না-র পাশাপাশি না বসে, কারণ দুটোর অর্থ একই। পাঠকের জন্য সোজা কথা এটুকু: বাক্যে জোর দেওয়ার চিহ্ন দুটি, শুরুতে ইন্না, আর শেষ শব্দে লাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Doubt Without a Foothold",
+          "bn": "সন্দেহের পা রাখার জায়গা নেই"
+        },
+        "p": [
+          {
+            "en": "La rayba fiha: there is no doubt in it. Al-Qurtubi glosses the phrase as no doubt and no wavering, la shakk wa la mirya. At-Tabari's wording is that there is no doubt about its coming. The phrase does not claim that nobody has ever doubted, since the very next clause admits that most people do not believe. It speaks about the Hour itself. Whatever a person may feel, nothing in the matter gives doubt a real place to stand.",
+            "bn": "লা রাইবা ফীহা: এতে কোনো সন্দেহ নেই। কুরতুবী এর ব্যাখ্যা দেন লা শাক্ক ওয়া লা মিরইয়া, অর্থাৎ না আছে সন্দেহ, না আছে দোটানা। তাবারীর ভাষায়, এর আগমনে কোনো সন্দেহ নেই। কথাটার দাবি এই নয় যে কেউ কখনো সন্দেহ করেনি। পরের অংশেই তো আয়াত স্বীকার করছে, অধিকাংশ মানুষ ঈমান আনে না। কথাটা কিয়ামত নিয়েই। কারও মনে যা-ই চলুক, বিষয়টার ভেতরে সন্দেহের দাঁড়ানোর মতো সত্যিকারের কোনো ভিত নেই।"
+          },
+          {
+            "en": "As-Sa'di explains why the verse can say this so flatly. The messengers told of the Hour, and they are the most truthful of creation. The heavenly books spoke of it, and everything those books report stands at the highest degree of truth. Visible witnesses bear on it, and so do the signs spread across the horizons. Four lines of evidence meet on a single point, then: the word of the messengers, the word of the books, what the eye can see, and what the wide world displays.",
+            "bn": "আয়াত এত দ্ব্যর্থহীনভাবে কথাটা বলতে পারে কেন, সা'দী তার কারণ দেখান। কিয়ামতের খবর দিয়েছেন রাসূলগণ, আর সৃষ্টির মধ্যে তাঁরাই সবচেয়ে সত্যবাদী। আসমানি কিতাবগুলো এর কথা বলেছে, আর সেসব কিতাবের প্রতিটি খবর সত্যের সর্বোচ্চ স্তরে। চোখে দেখা সাক্ষ্যও এর পক্ষে দাঁড়িয়ে আছে, দাঁড়িয়ে আছে দিগন্তজুড়ে ছড়ানো নিদর্শনও। মানে চারটি ধারার প্রমাণ এক বিন্দুতে এসে মিলেছে: রাসূলদের কথা, কিতাবের কথা, চোখ যা দেখে, আর বিশাল জগৎ যা মেলে ধরে।"
+          },
+          {
+            "en": "He then reads the closing clause against that list. Most people do not believe, he says, despite these matters, which call for complete affirmation and submission. On his reading, the unbelief the verse reports is not a reasonable answer to thin evidence. The evidence is full, and the refusal comes from somewhere else. That fits the passage, which opened in 40:56 with people who dispute without any proof that has come to them, and whose breasts hold nothing but pride.",
+            "bn": "এরপর তিনি আয়াতের শেষ অংশকে এই তালিকার পাশে রেখে পড়েন। তাঁর কথায়, এসব কিছু থাকার পরেও অধিকাংশ মানুষ ঈমান আনে না, অথচ এগুলো পূর্ণ সত্যায়ন আর আত্মসমর্পণ দাবি করে। তাঁর পাঠে আয়াত যে অবিশ্বাসের কথা বলছে, তা দুর্বল প্রমাণের যুক্তিসংগত জবাব নয়। প্রমাণে কোনো ঘাটতি নেই, অস্বীকারের উৎস অন্য কোথাও। গোটা ধারার সঙ্গে কথাটা মিলে যায়। ধারাটা শুরু হয়েছিল ৪০:৫৬ আয়াতে, এমন লোকদের কথা দিয়ে, যারা কোনো প্রমাণ ছাড়াই তর্ক করে আর যাদের বুকে অহংকার ছাড়া কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Be Certain, Then Turn Back",
+          "bn": "আগে দৃঢ় বিশ্বাস, তারপর তওবা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari hears a command inside the statement. In his paraphrase, Allah is saying: the Hour is coming, O people, with no doubt about its coming, so be certain of it, and certain that you will be raised after your deaths and repaid for your deeds, so turn in repentance to your Lord. The news is not given for its own sake. On his reading it is given so that the listener becomes certain, and so that the certainty becomes repentance.",
+            "bn": "তাবারী এই খবরের ভেতরে একটা আদেশ শুনতে পান। তাঁর ব্যাখ্যায় আল্লাহ মানুষকে বলছেন, কিয়ামত আসছে, এর আগমনে কোনো সন্দেহ নেই। তাই তারা যেন এ ব্যাপারে নিশ্চিত হয়। নিশ্চিত হয় যে মৃত্যুর পরে তাদের আবার ওঠানো হবে, আর নিজেদের আমলের প্রতিদান দেওয়া হবে। কাজেই তারা যেন তওবা করে নিজেদের রবের দিকে ফিরে আসে। খবরটা শুধু জানিয়ে রাখার জন্য দেওয়া হয়নি। তাঁর পাঠে খবরের উদ্দেশ্য হলো শ্রোতা নিশ্চিত হবে, আর সেই নিশ্চয়তা তাকে তওবায় পৌঁছে দেবে।"
+          },
+          {
+            "en": "Al-Muyassar draws the same implied command, so be certain of its coming, and gives its ground: just as the messengers told. Both commentators hear a verse that only reports something as though it ended with an instruction. It informs, but it informs people who still have time to act on what they hear. Two verses earlier, in 40:55, the Prophet ﷺ himself was told to be patient, to seek forgiveness and to glorify his Lord with praise morning and evening.",
+            "bn": "মুয়াসসারও একই অন্তর্নিহিত আদেশ বের করে: মানুষ যেন এর আগমনে দৃঢ় বিশ্বাস রাখে। সঙ্গে ভিত্তিটাও জানায়: ঠিক যেমন রাসূলগণ খবর দিয়েছেন। খবরের আকারে বলা একটা আয়াতকে দুজন মুফাসসিরই এমনভাবে পড়েন, যেন তার শেষে একটা নির্দেশ জুড়ে আছে। আয়াত খবর দেয় ঠিকই, কিন্তু দেয় এমন মানুষকে, যাদের হাতে শোনা কথার উপর আমল করার সময় এখনো আছে। দুই আয়াত আগে, ৪০:৫৫ আয়াতে, স্বয়ং নবী ﷺ-কে বলা হয়েছিল ধৈর্য ধরতে, ক্ষমা চাইতে, আর সকাল-সন্ধ্যা প্রশংসার সঙ্গে রবের পবিত্রতা ঘোষণা করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Many Who Do Not Believe",
+          "bn": "যে অধিকাংশ ঈমান আনে না"
+        },
+        "p": [
+          {
+            "en": "Wa lakinna akthara al-nasi la yu'minun: but most of the people do not believe. At-Tabari gives the words a near target. Most of Quraysh, he says, do not affirm its coming. Notice how his paraphrase moves. Earlier in the same sentence it addresses everyone, O people, with the news and the call to repent. The clause about unbelief he ties to Quraysh. The other commentators fetched for this verse do not narrow it; al-Qurtubi says only that they do not affirm it.",
+            "bn": "ওয়া লাকিন্না আকসারান নাসি লা ইউমিনূন: কিন্তু অধিকাংশ মানুষ ঈমান আনে না। তাবারী কথাটার একটা কাছের লক্ষ্য ঠিক করে দেন। তাঁর কথায়, কুরাইশের অধিকাংশ এর আগমনকে সত্য বলে মানে না। তাঁর ব্যাখ্যার গতিটা খেয়াল করুন। একই বাক্যের শুরুতে খবর আর তওবার ডাক তিনি দেন সবাইকে, হে মানুষ বলে। কিন্তু অবিশ্বাসের অংশটা জুড়ে দেন কুরাইশের সঙ্গে। এই আয়াতের জন্য আনা বাকি তাফসীরগুলো কথাটাকে এভাবে সীমিত করে না। কুরতুবী শুধু বলেন, তারা একে সত্য বলে মানে না।"
+          },
+          {
+            "en": "Ibn Kathir takes the denial further. They do not affirm it, he says; rather they call its very existence a lie, yukadhdhibuna bi-wujudiha. The abridged English puts it as doubting its existence altogether. On this reading, most people are not merely unsure about its timing or its details. They deny that such a Day will be at all. That matches the picture he drew from 40:57, of people who granted the greater creation and rejected the lesser.",
+            "bn": "ইবন কাসীর অস্বীকারের মাত্রাটা আরও গভীরে দেখান। তাঁর কথায়, তারা একে সত্য বলে মানে না, বরং এর অস্তিত্বকেই মিথ্যা বলে, ইউকাযযিবূনা বি-উজূদিহা। সংক্ষিপ্ত ইংরেজি তাফসীরে কথাটা এসেছে এভাবে: এর অস্তিত্ব নিয়েই তারা পুরোপুরি সন্দিহান। এই পাঠে অধিকাংশ মানুষের সমস্যা কিয়ামতের সময় বা খুঁটিনাটি নিয়ে দ্বিধা নয়। এমন কোনো দিন আদৌ আসবে, সেটাই তারা মানে না। ৪০:৫৭ আয়াত থেকে তিনি যে ছবি এঁকেছেন, তার সঙ্গে এটা মেলে: বড় সৃষ্টিটা মেনে নিয়ে ছোটটা অস্বীকার করা মানুষ।"
+          },
+          {
+            "en": "Al-Muyassar adds a second half that the others leave unspoken. Most people, it says, do not affirm the Hour's coming, and they do not work for it. Belief in the Hour, on this gloss, is not complete when the mind assents. Someone who says yes to the Hour and then sets nothing aside for it has stopped short of the belief described here. The phrase is short, but it moves the question from what a person thinks to how a person spends the days.",
+            "bn": "মুয়াসসার আরেকটা দিক যোগ করে, যা অন্যরা মুখে বলেননি। অধিকাংশ মানুষ কিয়ামতের আগমনকে সত্য বলে মানে না, আর তার জন্য আমলও করে না। এই ব্যাখ্যায় কিয়ামতের প্রতি ঈমান শুধু মনের সায়ে পূর্ণ হয় না। কেউ মুখে কিয়ামত মেনে নিল, অথচ সেই দিনের জন্য কিছুই জমা রাখল না, তাহলে এখানে যে ঈমানের কথা বলা হয়েছে, সে তার আগেই থেমে গেল। কথাটা ছোট, কিন্তু প্রশ্নের জায়গা বদলে দেয়। প্রশ্ন আর শুধু এটুকু থাকে না যে মানুষ মনে মনে কী ভাবে। প্রশ্ন হয়ে ওঠে, সে দিনগুলো কীভাবে কাটায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Know, Believe, Give Thanks",
+          "bn": "জানা, মানা, শোকর করা"
+        },
+        "p": [
+          {
+            "en": "Read the surrounding verses aloud and a refrain stands out. In 40:57, most people do not know. In 40:59, most people do not believe. In 40:61, after the night given for rest and the day given for sight, most people are not grateful. Three times within five verses a verse closes on akthar al-nas, most of the people, and each time the verb changes. The same failing is named from a different side each time.",
+            "bn": "আশপাশের আয়াতগুলো জোরে পড়ে দেখুন, একটা ধুয়া কানে বাজবে। ৪০:৫৭ আয়াতে: অধিকাংশ মানুষ জানে না। ৪০:৫৯ আয়াতে: অধিকাংশ মানুষ ঈমান আনে না। ৪০:৬১ আয়াতে, বিশ্রামের জন্য রাত আর দেখার জন্য দিন দেওয়ার কথা বলার পরে: অধিকাংশ মানুষ শোকর করে না। পাঁচ আয়াতের মধ্যে তিনবার আয়াত শেষ হয়েছে আকসারান নাস, অর্থাৎ অধিকাংশ মানুষ দিয়ে, আর প্রতিবার ক্রিয়াটা বদলে গেছে। একই ত্রুটি প্রতিবার ধরা পড়েছে আরেক দিক থেকে।"
+          },
+          {
+            "en": "None of the commentators fetched here remarks on the sequence, so take what follows as a reader's observation only. Not knowing comes first: Ibn Kathir says of 40:57 that such people do not think about or ponder the proof of creation. Not believing comes next, the refusal of a Day that the evidence points to. Not thanking comes last, the forgetting of gifts that arrive every evening and morning. A person who will not look at the heavens finds the Hour hard to accept, and one who does not expect to meet his Lord easily forgets to thank Him.",
+            "bn": "এই ক্রম নিয়ে এখানে আনা কোনো তাফসীর কিছু বলেনি, তাই সামনের কথাগুলো একজন পাঠকের পর্যবেক্ষণ মাত্র। প্রথমে না জানা। ৪০:৫৭ আয়াত প্রসঙ্গে ইবন কাসীর বলেন, এমন লোকেরা সৃষ্টির প্রমাণ নিয়ে ভাবে না, চিন্তা করে না। তারপর না মানা, অর্থাৎ প্রমাণ যে দিনের দিকে ইশারা করে, সেই দিনকে অস্বীকার করা। শেষে শোকর না করা, প্রতি সন্ধ্যা আর সকালে আসা নিয়ামতগুলো ভুলে যাওয়া। যে আসমানের দিকে তাকাতেই চায় না, তার পক্ষে কিয়ামত মেনে নেওয়া কঠিন। আর যে রবের সামনে দাঁড়ানোর আশা রাখে না, সে সহজেই তাঁর শোকর ভুলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Gap Comes to Light",
+          "bn": "ফারাক যেখানে প্রকাশ পায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ends his short note with a line that ties the verse back to the one before it: at the Hour, the difference between the obedient and the disobedient becomes clear. Verse 40:58 had said the blind and the seeing are not equal, and Ibn Kathir explains that the righteous believers and the immoral disbelievers are not equal either. In this life that inequality is often hidden. The obedient and the disobedient share streets, markets and seasons. The Hour is where the difference stops being hidden.",
+            "bn": "কুরতুবী তাঁর ছোট্ট আলোচনা শেষ করেন এমন একটি কথায়, যা আয়াতটিকে আগের আয়াতের সঙ্গে বেঁধে দেয়: কিয়ামতের সময়ই অনুগত আর নাফরমানের ফারাক স্পষ্ট হবে। ৪০:৫৮ আয়াত বলেছিল, অন্ধ আর চক্ষুষ্মান সমান নয়। ইবন কাসীর ব্যাখ্যা করেন, সৎকর্মশীল মুমিন আর পাপাচারী কাফিরও সমান নয়। দুনিয়ায় এই অসমতা প্রায়ই চোখে পড়ে না। অনুগত আর নাফরমান একই রাস্তায় হাঁটে, একই বাজারে যায়, একই মৌসুম পার করে। কিয়ামতেই সেই ফারাক আর আড়ালে থাকে না।"
+          },
+          {
+            "en": "That gives the verse two edges. For someone mocked for their faith, it promises that the difference will not stay hidden for ever. For someone tempted to read their standing from outward success, it warns that the sorting has not yet happened. Neither reading lets anyone do the sorting now. The verse says the difference will show at the Hour. It does not hand the reader the task of exposing it in advance, or of deciding where other people will stand.",
+            "bn": "এতে আয়াতটির দুটি দিক দাঁড়ায়। ঈমানের কারণে যাকে ঠাট্টা সইতে হয়, তার জন্য এ এক প্রতিশ্রুতি: ফারাকটা চিরকাল চাপা থাকবে না। আর বাইরের সাফল্য দেখে যে নিজের মর্যাদা মেপে নিতে চায়, তার জন্য এ এক সতর্কবাণী: বাছাই এখনো হয়নি। কোনো পাঠই কাউকে এখনই বাছাইয়ের দায়িত্ব দেয় না। আয়াত বলছে, ফারাক প্রকাশ পাবে কিয়ামতে। আগেভাগে তা ফাঁস করার, বা অন্য কে কোথায় দাঁড়াবে তা ঠিক করে দেওয়ার কাজ পাঠকের হাতে তুলে দেয় না।"
+          },
+          {
+            "en": "Ibn Kathir closes his Arabic comment with a report that Ibn Abi Hatim relays from Malik, from an old shaykh of the people of Yemen, about conditions as the Hour draws near. It is not a saying of the Prophet ﷺ. The shaykh is unnamed, he gives it only as something he heard, and no grading accompanies it, so it is mentioned here for completeness and nothing in this study rests on it. None of the commentators fetched for this verse attaches a hadith to it.",
+            "bn": "ইবন কাসীর তাঁর আরবি তাফসীরের শেষে একটি বর্ণনা আনেন, যা ইবন আবী হাতিম ইমাম মালিক থেকে, তিনি ইয়ামানের এক প্রবীণ শাইখ থেকে বর্ণনা করেছেন। বিষয়: কিয়ামত কাছে এলে অবস্থা কেমন হবে। এটি নবী ﷺ-এর বাণী নয়। শাইখের নাম জানা যায় না, তিনি কথাটা দিয়েছেন শুধু শোনা কথা হিসেবে, আর এর কোনো মান নির্ণয়ও সঙ্গে নেই। তাই এখানে কেবল পূর্ণতার খাতিরে এর উল্লেখ, এই আলোচনার কিছুই এর উপর দাঁড়িয়ে নেই। এই আয়াতের জন্য আনা কোনো তাফসীর আয়াতটির সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mirror, Not a Census",
+          "bn": "আয়না, আদমশুমারি নয়"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. The verse reports that most people do not believe in the Hour, and at-Tabari, in his gloss, names most of Quraysh. It describes; it does not authorise. It licenses nothing against any living person or community, gives no one the right to count their neighbours among an unbelieving majority, and offers no ground for contempt or harm. The verses around it speak of disputing out of pride, and turning this verse into a weapon would walk straight into that fault.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি জানায়, অধিকাংশ মানুষ কিয়ামতে ঈমান আনে না, আর তাবারী তাঁর ব্যাখ্যায় নাম নেন কুরাইশের অধিকাংশের। আয়াত বর্ণনা দেয়, অনুমতি দেয় না। জীবিত কোনো ব্যক্তি বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশীকে অবিশ্বাসী অধিকাংশের দলে গুনে ফেলার অধিকারও কাউকে দেয় না, তুচ্ছতাচ্ছিল্য বা ক্ষতি করার কোনো ভিত্তিও দেয় না। আশপাশের আয়াতগুলো অহংকার থেকে তর্ক করার কথা বলে। এ আয়াতকে অস্ত্র বানালে সেই দোষেই গিয়ে পড়তে হয়।"
+          },
+          {
+            "en": "The more useful question points the other way. Which side of the clause am I on, not in what I would answer if asked, but in how my week is spent? Al-Muyassar's two-part gloss is a fair test: affirming the Hour, and working for it. At-Tabari's paraphrase supplies the step to take: be certain, then turn back to your Lord. The verse states the Hour and, in the same breath, is still being recited to people who can answer it.",
+            "bn": "বেশি কাজের প্রশ্নটা বরং উল্টো দিকে তাকায়। আয়াতের কোন অংশে আমি আছি? কেউ জিজ্ঞেস করলে কী জবাব দেব, সেটা দিয়ে নয়, আমার সপ্তাহটা কীভাবে কাটে, সেটা দিয়ে। মুয়াসসারের দুই ভাগের ব্যাখ্যাই এর ভালো মাপকাঠি: কিয়ামতকে সত্য বলে মানা, আর তার জন্য আমল করা। কোন পদক্ষেপ নিতে হবে, তা তাবারীর ব্যাখ্যা থেকেই পাওয়া যায়: আগে দৃঢ় বিশ্বাস, তারপর রবের দিকে তওবা করে ফেরা। আয়াত কিয়ামতের ঘোষণা দেয়, আর সেই একই নিঃশ্বাসে তা এখনো তিলাওয়াত হয় এমন মানুষের সামনে, যারা এর ডাকে সাড়া দিতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "40:60": {
     "sections": [
       {
