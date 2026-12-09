@@ -911,6 +911,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Wretched, the Blessed",
+          "bn": "হতভাগাদের পরে সৌভাগ্যবানেরা"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha yudkhilu alladhina amanu wa 'amilu al-salihat: indeed, Allah will admit those who believed and did righteous deeds. The verse comes straight after a run of portraits that are hard to look at: the one who disputes about Allah without knowledge (22:8 to 22:10), the one who worships Him on an edge (22:11), and the one who calls on what can neither harm nor help him, a wretched protector and a wretched companion (22:12 and 22:13). Then, with no joining word at all, the scene changes.",
+            "bn": "ইন্নাল্লাহা ইউদখিলুল্লাযীনা আমানূ ওয়া আমিলুস সালিহাত: নিশ্চয় আল্লাহ দাখিল করবেন তাদের, যারা ঈমান এনেছে আর নেক আমল করেছে। এর ঠিক আগে পরপর কয়েকটি ছবি এসেছে, যেগুলোর দিকে তাকানো কঠিন। একজন জ্ঞান ছাড়াই আল্লাহকে নিয়ে তর্ক করে (২২:৮ থেকে ২২:১০)। একজন কিনারায় দাঁড়িয়ে তাঁর ইবাদত করে (২২:১১)। আরেকজন এমন কিছুকে ডাকে যা তার ক্ষতিও করতে পারে না, উপকারও না। কত মন্দ সে অভিভাবক, কত মন্দ সে সঙ্গী (২২:১২ ও ২২:১৩)। তারপর কোনো সংযোগ-শব্দ ছাড়াই দৃশ্য বদলে যায়।"
+          },
+          {
+            "en": "Ibn Kathir names the turn in two pairs of words. Having spoken of the people of misguidance, the wretched, Allah now speaks of the righteous, the blessed. He reads the verse's closing words in the same light: since Allah had told of how He sent those astray and guided these, He said, Allah does what He intends. Al-Qurtubi draws the frame a little wider. Once the state of the idolaters, and of the hypocrites and the devils, had been told, the verse tells the state of the believers in the Hereafter as well.",
+            "bn": "ইবন কাসীর এই মোড়টাকে দুই জোড়া শব্দে ধরেন। পথভ্রষ্ট হতভাগাদের কথা বলার পর আল্লাহ এবার বলছেন নেককার সৌভাগ্যবানদের কথা। আয়াতের শেষ বাক্যটাও তিনি এই আলোয় পড়েন। আল্লাহ জানিয়েছেন যে ওদের তিনি পথভ্রষ্ট করেছেন আর এদের পথ দেখিয়েছেন, তাই বললেন: আল্লাহ যা চান তা-ই করেন। কুরতুবী ছবিটা একটু বড় করে আঁকেন। মুশরিকদের অবস্থা, আর মুনাফিক ও শয়তানদের অবস্থা বলা শেষ হয়েছে। এবার আয়াত বলছে আখিরাতে মুমিনদের অবস্থা কী হবে।"
+          },
+          {
+            "en": "As-Sa'di sees the passage built in two matching pairs. The one who disputes with falsehood, he says, had been shown to come in two kinds, the imitator and the one who calls others. Now those who carry the name of faith are shown in two kinds as well. One is the person into whose heart faith never entered, as described just before. The other is the believer in reality, who confirmed the faith he holds with righteous deeds. On his reading, 22:14 answers not only open disbelief but a faith that is a name and little more.",
+            "bn": "সাদী অনুচ্ছেদটাকে দেখেন দুটো মিলে যাওয়া জোড়া হিসেবে। তিনি বলেন, বাতিল নিয়ে যে তর্ক করে, আগে দেখানো হয়েছে সে দুই রকম: একজন অন্ধ অনুসারী, আরেকজন অন্যদের ডেকে আনে। এবার যারা ঈমানের নাম বহন করে, তাদেরও দেখানো হলো দুই রকমে। একজনের অন্তরে ঈমান ঢোকেইনি, যেমনটা একটু আগে বলা হয়েছে। অন্যজন প্রকৃত মুমিন, নিজের ঈমানকে যে নেক আমল দিয়ে সত্য প্রমাণ করেছে। তাঁর পাঠে ২২:১৪ শুধু খোলাখুলি কুফরের জবাব নয়। নামসর্বস্ব ঈমানেরও জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith That Deeds Confirm",
+          "bn": "যে ঈমানের সাক্ষী আমল"
+        },
+        "p": [
+          {
+            "en": "The commentators unfold the two verbs in nearly the same shape. Ibn Kathir: they believed with their hearts and confirmed their faith with their actions, doing righteous deeds of every kind that draws a servant near, and leaving what is wrong. At-Tabari: they affirmed the truth of Allah and His Messenger, acted on what Allah commanded them in this world, and stopped short of what He forbade them in it. Neither lets belief stand alone, and neither lets the deeds float free of belief.",
+            "bn": "দুটি ক্রিয়াকে তাফসীরকারেরা প্রায় একই ছাঁচে খোলেন। ইবন কাসীর বলেন: তারা অন্তর দিয়ে ঈমান এনেছে, তারপর কাজ দিয়ে সে ঈমানকে সত্য প্রমাণ করেছে। আল্লাহর নৈকট্য এনে দেয় এমন সব রকমের নেক আমল তারা করেছে, আর মন্দ কাজ ছেড়ে দিয়েছে। তাবারী বলেন: তারা আল্লাহ ও তাঁর রাসূলকে সত্য বলে মেনেছে, দুনিয়াতে আল্লাহর আদেশ মতো চলেছে, আর তিনি যা নিষেধ করেছেন তা থেকে থেমে গেছে। কেউই ঈমানকে একা দাঁড়াতে দেন না, আবার আমলকেও ঈমান থেকে আলাদা হয়ে ভেসে বেড়াতে দেন না।"
+          },
+          {
+            "en": "Both add a half the verse does not spell out. The words are only 'amilu al-salihat, they did righteous deeds, yet at-Tabari's gloss includes stopping at what Allah forbade, and Ibn Kathir's includes leaving what is wrong. In the Arabic edition that last phrase sits in square brackets; the abridged English carries it as avoiding evil actions. On both readings, righteous deeds are not only things added to a life. They also include the things a believer declines to do, the doors he does not open.",
+            "bn": "দুজনেই এমন একটা দিক জুড়ে দেন, যা আয়াতে খুলে বলা নেই। আয়াতের শব্দ শুধু আমিলুস সালিহাত, অর্থাৎ তারা নেক আমল করেছে। অথচ তাবারীর ব্যাখ্যায় আছে আল্লাহর নিষেধের সামনে থেমে যাওয়া, আর ইবন কাসীরের ব্যাখ্যায় আছে মন্দ কাজ ছেড়ে দেওয়া। আরবি সংস্করণে শেষ কথাটি বন্ধনীর ভেতরে রাখা, আর সংক্ষিপ্ত ইংরেজি সংস্করণে তা এসেছে মন্দ কাজ এড়িয়ে চলা হিসেবে। দুই পাঠেই নেক আমল মানে শুধু জীবনে কিছু যোগ করা নয়। মুমিন যা করতে অস্বীকার করে, যে দরজা সে খোলে না, সেটাও এর অংশ।"
+          },
+          {
+            "en": "One verb recurs in this small cluster of commentary: saddaqa, to confirm as true. Ibn Kathir says the blessed confirmed their faith with their actions; as-Sa'di says the true believer confirmed the faith he holds with righteous deeds. Faith is treated as a claim, and the deed as its witness. The verse sets the two side by side in one breath, and the commentators order them: the heart first, then the hands. A reader can test the claim on an ordinary week.",
+            "bn": "এই অল্প কয়েকটি ব্যাখ্যায় একটি ক্রিয়া বারবার ফিরে আসে: সাদ্দাকা, অর্থাৎ সত্য বলে প্রমাণ করা। ইবন কাসীর বলেন, সৌভাগ্যবানেরা কাজ দিয়ে নিজেদের ঈমান সত্য প্রমাণ করেছে। সাদী বলেন, প্রকৃত মুমিন নেক আমল দিয়ে নিজের ঈমানকে সত্য প্রমাণ করেছে। এখানে ঈমান যেন একটা দাবি, আর আমল তার সাক্ষী। আয়াত দুটিকে একই নিঃশ্বাসে পাশাপাশি রাখে। তাফসীরকারেরা ক্রমটা সাজিয়ে দেন: আগে অন্তর, তারপর হাত। দাবিটা যাচাই করতে কোনো সাধারণ সপ্তাহই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word Held Firm",
+          "bn": "অবিচল থাকার শর্ত"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar's gloss carries one phrase the others lack. Those admitted, it says, are the ones who believed in Allah and His Messenger, and held firm on that, and did righteous deeds. The firmness, thabatu, sits between the faith and the deeds, as though it were the hinge that keeps the one fastened to the other. Al-Muyassar does not stop to explain the addition, and none of the other commentaries fetched for this verse repeats it, so it is best read as his gloss and no more.",
+            "bn": "মুয়াসসারের ব্যাখ্যায় এমন একটি কথা আছে, যা অন্যদের ব্যাখ্যায় নেই। সেখানে বলা হয়েছে, যাদের দাখিল করা হবে তারা আল্লাহ ও তাঁর রাসূলের প্রতি ঈমান এনেছে, তার উপর অবিচল থেকেছে, আর নেক আমল করেছে। অবিচলতা, অর্থাৎ সাবাতূ, বসেছে ঈমান আর আমলের মাঝখানে। যেন এটাই সেই কবজা, যা একটাকে অন্যটার সঙ্গে আটকে রাখে। মুয়াসসার কথাটার ব্যাখ্যা দিতে থামেনি। এ আয়াতের জন্য সংগ্রহ করা অন্য কোনো তাফসীরেও কথাটা নেই। তাই একে মুয়াসসারের নিজের ব্যাখ্যা হিসেবেই পড়া ভালো, তার বেশি নয়।"
+          },
+          {
+            "en": "Read beside the verses just before, the word lands with weight. Verse 22:11 has already drawn a worship that holds only while things go well, and that portrait need not be redrawn here. What al-Muyassar's word adds is plain: the faith rewarded in this verse is a faith that stayed. As-Sa'di makes a matching distinction in his own terms, between one who merely takes the name of faith and the believer in reality, and he locates the difference in the deeds that confirm it.",
+            "bn": "ঠিক আগের আয়াতগুলোর পাশে রেখে পড়লে কথাটার ওজন বোঝা যায়। ২২:১১ আয়াত আগেই এমন এক ইবাদতের ছবি এঁকেছে, যা শুধু সুসময়েই টিকে থাকে। সে ছবি এখানে আবার আঁকার দরকার নেই। মুয়াসসারের কথাটা যা যোগ করে তা সোজা: এ আয়াতে যে ঈমানের প্রতিদান, সে ঈমান টিকে থেকেছে। সাদীও নিজের ভাষায় একই রকম পার্থক্য টানেন। একদিকে যে শুধু ঈমানের নামটা নিজের গায়ে লাগিয়েছে, অন্যদিকে প্রকৃত মুমিন। আর পার্থক্যটা তিনি খোঁজেন সেই আমলে, যা ঈমানকে সত্য প্রমাণ করে।"
+          },
+          {
+            "en": "None of this asks for a faith that never feels doubt or weariness; the commentaries say nothing of the kind. What they ask for is a faith that keeps its deeds going when the feeling behind them thins. A prayer kept on a dull evening, a charity given in a lean month, a wrong left alone when no one would know: these are what holding firm looks like in an ordinary life, and they are the deeds the verse sets beside belief.",
+            "bn": "এর মানে এমন ঈমান নয়, যেখানে কখনো সংশয় বা ক্লান্তি আসে না। তাফসীরগুলো এমন কিছু বলে না। তারা চায় এমন ঈমান, যার পেছনের অনুভূতি ফিকে হয়ে এলেও আমল থেমে যায় না। নিস্তেজ এক সন্ধ্যায়ও নামায আদায় করা, টানাটানির মাসেও দান করা, কেউ জানবে না এমন জায়গায়ও অন্যায় থেকে দূরে থাকা। সাধারণ জীবনে অবিচল থাকার চেহারা এমনই। আর এগুলোই সেই আমল, যা আয়াত ঈমানের পাশে বসিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Garden That Enfolds",
+          "bn": "যে বাগান ঢেকে রাখে"
+        },
+        "p": [
+          {
+            "en": "Jannatin tajri min tahtiha al-anhar: gardens beneath which the rivers flow. The noun is plural and indefinite, gardens rather than the Garden. At-Tabari glosses it with the everyday word for an orchard or planted garden, basatin, so that the first picture is one any listener already knew from the world. As-Sa'di goes to the name itself and asks a different question: why is the Garden called janna at all, and what does the word say about the place it names?",
+            "bn": "জান্নাতিন তাজরী মিন তাহতিহাল আনহার: এমন সব বাগান, যার নিচ দিয়ে নদী বয়ে চলে। বিশেষ্যটি বহুবচন, আর অনির্দিষ্ট। একটি নির্দিষ্ট জান্নাত নয়, অনেক বাগান। তাবারী এর ব্যাখ্যা দেন ফলের বাগান বোঝাতে আরবিতে প্রচলিত সাধারণ শব্দ দিয়ে: বাসাতীন। ফলে প্রথম ছবিটা এমন, যা যেকোনো শ্রোতা দুনিয়াতেই চেনে। সাদী যান নামটার কাছে, আর ভিন্ন একটা প্রশ্ন তোলেন। জান্নাতকে জান্নাত বলা হয় কেন? শব্দটা যে জায়গার নাম, তার সম্পর্কে শব্দটা নিজে কী বলে?"
+          },
+          {
+            "en": "His answer: it is called janna because it holds dwellings, palaces, trees and growing plants that cover whoever is inside it, so that he is screened by them through their sheer abundance. The name, on his reading, describes a place so full that its dweller is enfolded by it. That is a picture of shelter more than of display. It is not a lawn to be crossed and admired from the edge, but growth that closes round whoever lives within it.",
+            "bn": "তাঁর উত্তর: একে জান্নাত বলা হয় কারণ এতে আছে বাসস্থান, প্রাসাদ, গাছপালা আর নানা উদ্ভিদ, যা ভেতরে থাকা মানুষকে ঢেকে রাখে। এত প্রাচুর্য যে সে এগুলোর আড়ালে ঢাকা পড়ে যায়। তাঁর পাঠে নামটা এমন এক জায়গার বর্ণনা, যা এতটাই পরিপূর্ণ যে বাসিন্দাকে চারদিক থেকে জড়িয়ে নেয়। এ ছবি প্রদর্শনের চেয়ে বেশি আশ্রয়ের। এ এমন মাঠ নয় যা পেরিয়ে যাওয়া যায় বা কিনারে দাঁড়িয়ে দেখা যায়। এ এমন সবুজের ঘেরাটোপ, যা ভেতরের মানুষটিকে ঘিরে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rivers, Ranks and a Short Stop",
+          "bn": "নদী, মর্যাদা আর সংক্ষিপ্ত বিরতি"
+        },
+        "p": [
+          {
+            "en": "The verse says only that the rivers run from beneath it, the pronoun pointing back to the gardens. Each commentator fills the pronoun with what stands in a garden. At-Tabari: the rivers run from beneath its trees. Al-Muyassar: from beneath its palaces and its trees. As-Sa'di's list of what the gardens hold also has palaces in it. The difference is small, a matter of what each one pictures standing above the water, and nothing in their wording sets them against each other.",
+            "bn": "আয়াত শুধু বলে, এর নিচ দিয়ে নদী বয়ে চলে। সর্বনামটি বাগানের দিকে ইঙ্গিত করে। বাগানে যা দাঁড়িয়ে থাকে, প্রত্যেক তাফসীরকার সর্বনামটিকে তা দিয়ে ভরে দেন। তাবারী বলেন, নদী বয়ে চলে এর গাছপালার নিচ দিয়ে। মুয়াসসার বলে, এর প্রাসাদ আর গাছপালার নিচ দিয়ে। বাগানে কী কী আছে, সাদীর সে তালিকাতেও প্রাসাদ আছে। পার্থক্যটা সামান্য। পানির উপরে কে কী দাঁড়িয়ে থাকতে দেখছেন, শুধু সেটুকু। তাঁদের কথায় এমন কিছু নেই যা একজনকে অন্যজনের বিপরীতে দাঁড় করায়।"
+          },
+          {
+            "en": "Ibn Kathir adds height. That faith and those deeds, he says, made them heirs to the dwelling of the lofty ranks in the meadows of the gardens; the abridged English renders it as inheriting dwellings in the lofty ranks of the gardens of Paradise. The verse itself names no ranks. The degrees are his reading, and they sit easily with the verse's plural: more than one garden, and, on his account, more than one height within them.",
+            "bn": "ইবন কাসীর যোগ করেন উচ্চতা। তিনি বলেন, সেই ঈমান আর সেই আমলই তাদের বানিয়েছে জান্নাতের বাগিচায় সুউচ্চ মর্যাদার আবাসের উত্তরাধিকারী। সংক্ষিপ্ত ইংরেজি সংস্করণে কথাটা এসেছে এভাবে: তারা জান্নাতের সুউচ্চ স্তরে বাসস্থানের উত্তরাধিকারী হবে। আয়াত নিজে কোনো স্তরের নাম নেয় না। স্তরের কথাটা ইবন কাসীরের পাঠ। তবে আয়াতের বহুবচনের সঙ্গে তা সহজেই মিলে যায়: বাগান একটি নয়, অনেক। আর তাঁর বর্ণনায় সেগুলোর ভেতরেও উচ্চতা এক রকম নয়।"
+          },
+          {
+            "en": "Then the description stops. Nine verses on, 22:23 opens with the same words, Allah will admit those who believed and did righteous deeds to gardens beneath which the rivers flow, and goes on to what the people of the gardens will wear. Here there is none of that. The verse names the gardens and their rivers in one clause and turns at once to Allah's will. Its weight falls less on what is given than on who gives it.",
+            "bn": "তারপর বর্ণনা থেমে যায়। নয়টি আয়াত পরে ২২:২৩ শুরু হয় হুবহু একই কথায়: যারা ঈমান এনেছে আর নেক আমল করেছে, আল্লাহ তাদের দাখিল করবেন এমন বাগানে যার নিচ দিয়ে নদী বয়ে চলে। তারপর সে আয়াত বলে বাগানের বাসিন্দারা কী পরবে। এখানে তার কিছুই নেই। আয়াত এক বাক্যে বাগান আর নদীর কথা বলে, তারপরই চলে যায় আল্লাহর ইচ্ছার কথায়। এর ভার যা দেওয়া হবে তার উপর যতটা, তার চেয়ে বেশি যিনি দেবেন তাঁর উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whatever He Intends, Done",
+          "bn": "তিনি যা চান, তা-ই হয়"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha yaf'alu ma yurid: indeed, Allah does what He intends. The verse opens with inna Allaha and closes with it, so the promise of the gardens stands framed between two statements about Him. At-Tabari reads the closing words as a word about giving. He gives whatever He wills of His honour to the people of His obedience, and whatever He wills of abasement to the people of His disobedience. Both sit under the one will.",
+            "bn": "ইন্নাল্লাহা ইয়াফআলু মা ইউরীদ: নিশ্চয় আল্লাহ যা চান তা-ই করেন। আয়াত শুরু হয় ইন্নাল্লাহা দিয়ে, শেষও হয় তা দিয়েই। ফলে বাগানের প্রতিশ্রুতিটা তাঁকে নিয়ে দুটি ঘোষণার মাঝখানে বাঁধানো। তাবারী শেষ বাক্যটিকে পড়েন দান করার কথা হিসেবে। তাঁর আনুগত্যকারীদের তিনি নিজের সম্মান থেকে যতটা চান দেন। আর তাঁর নাফরমানদের দেন লাঞ্ছনা থেকে যতটা চান। সম্মান আর লাঞ্ছনা, দুটোই একই ইচ্ছার অধীন।"
+          },
+          {
+            "en": "As-Sa'di gives the phrase its full reach. Whatever Allah wills, He does, with none to prevent Him and none to oppose Him, and part of that is bringing the people of the Garden into it. Then he stops explaining and prays: may Allah make us among them, by His grace and generosity. The commentator's own answer to the promise is to ask for it.",
+            "bn": "সাদী বাক্যটিকে তার পূর্ণ বিস্তারে পড়েন। আল্লাহ যা চান তা-ই করেন, তাঁকে বাধা দেওয়ার কেউ নেই, তাঁর বিরোধিতা করারও কেউ নেই। আর এরই একটি হলো জান্নাতবাসীদের জান্নাতে পৌঁছে দেওয়া। তারপর তিনি ব্যাখ্যা থামিয়ে দোয়া করেন: আল্লাহ তাঁর অনুগ্রহ ও দয়ায় আমাদের তাদের অন্তর্ভুক্ত করুন। প্রতিশ্রুতির জবাবে তাফসীরকারের নিজের সাড়া হলো সেটা চেয়ে নেওয়া।"
+          },
+          {
+            "en": "The surah keeps returning to this phrase. Two verses on, 22:16 says Allah guides whom He intends, and 22:18 closes with Allah does what He wills. The same words as here close 2:253, after messengers' followers differed and fought; 11:107 calls Allah an effecter of what He intends, in a passage on the two abodes; and 85:16 says it of the Owner of the Throne.",
+            "bn": "সূরাটি বারবার এ বাক্যে ফিরে আসে। দুটি আয়াত পরে ২২:১৬ বলে, আল্লাহ যাকে চান পথ দেখান। আর ২২:১৮ শেষ হয়: আল্লাহ যা ইচ্ছা করেন তা-ই করেন। ঠিক এই শব্দগুলো দিয়েই শেষ হয় ২:২৫৩, যেখানে রাসূলদের অনুসারীরা মতভেদ করে লড়াইয়ে জড়িয়েছিল। ১১:১০৭ আল্লাহকে বলে, তিনি যা চান তা অবশ্যই করেন, দুই আবাসের বর্ণনার মাঝে। আর ৮৫:১৬ একই কথা বলে আরশের মালিক সম্পর্কে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By Favour and by Justice",
+          "bn": "অনুগ্রহে আর ইনসাফে"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar puts the will to work in two words. Allah does what He intends: He rewards the people of His obedience as a favour, tafaddulan, and punishes the people of His disobedience as justice, 'adlan. The reward is not called a debt paid, and the punishment is called nothing but fair. Four verses back, the surah has already said that Allah is not ever unjust to His servants (22:10).",
+            "bn": "মুয়াসসার দুটি শব্দে ইচ্ছার কাজটা দেখিয়ে দেয়। আল্লাহ যা চান তা-ই করেন: আনুগত্যকারীদের প্রতিদান দেন অনুগ্রহ হিসেবে, তাফাদ্দুলান। আর নাফরমানদের শাস্তি দেন ইনসাফ হিসেবে, আদলান। প্রতিদানকে এখানে শোধ করা ঋণ বলা হয়নি। আর শাস্তিকে বলা হয়েছে ন্যায্য, এর বেশি কিছু নয়। চারটি আয়াত আগেই সূরাটি বলে দিয়েছে, আল্লাহ তাঁর বান্দাদের প্রতি কখনো যুলুম করেন না (২২:১০)।"
+          },
+          {
+            "en": "Al-Qurtubi says much the same, then takes one step into theology. Allah rewards whom He wills and punishes whom He wills. The believers have the Garden by the ruling of His true promise and by His favour; the disbelievers have the Fire by what has gone before of His justice. Then a closing clause: not that the Lord's act is caused by the acts of His servants.",
+            "bn": "কুরতুবীও প্রায় একই কথা বলেন, তারপর আকীদার দিকে এক পা এগোন। আল্লাহ যাকে চান প্রতিদান দেন, যাকে চান শাস্তি দেন। মুমিনরা জান্নাত পাবে তাঁর সত্য প্রতিশ্রুতির বিধানে আর তাঁর অনুগ্রহে। কাফিররা আগুন পাবে তাঁর আগে থেকে স্থির ইনসাফের কারণে। তারপর শেষে একটা বাক্যাংশ: এমন নয় যে রবের কাজের কারণ বান্দাদের কাজ।"
+          },
+          {
+            "en": "Ibn Kathir, earlier, said that faith and deeds made the blessed heirs to their high dwelling. Side by side, the two place the weight differently: one on what the deeds led to, the other on guarding the divine act from being made a mere effect. Neither text argues with the other, and this article leaves the question where they leave it. The verse holds both: it describes those admitted by their faith and deeds, and names Allah as the One who admits.",
+            "bn": "আগেই দেখা গেছে, ইবন কাসীর বলেন ঈমান আর আমলই সৌভাগ্যবানদের সুউচ্চ আবাসের উত্তরাধিকারী বানিয়েছে। দুটি কথা পাশাপাশি রাখলে ভার পড়ে দুই জায়গায়। একজনের জোর আমল কোথায় পৌঁছে দিল তার উপর। অন্যজনের জোর আল্লাহর কাজকে নিছক কোনো কিছুর ফল বানানো থেকে রক্ষা করার উপর। কোনো লেখাই অন্যটির সঙ্গে তর্কে নামে না। এ লেখাও প্রশ্নটা সেখানেই রেখে দেয়, যেখানে তাঁরা রেখেছেন। আয়াত নিজে দুটোই ধরে রাখে। যাদের দাখিল করা হবে তাদের পরিচয় দেয় ঈমান আর আমল দিয়ে, আর দাখিলকারী হিসেবে নাম নেয় আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope Without a Receipt",
+          "bn": "রসিদ ছাড়া আশা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, so none is quoted here. One more thing needs saying plainly. The verse describes the believers as a group, by two marks, and names no one. It gives no reader the right to declare any living person admitted or shut out, and the portraits before it license nothing against any living person or community.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি। আরেকটা কথা সোজাসুজি বলা দরকার। আয়াত মুমিনদের বর্ণনা দেয় একটি দল হিসেবে, দুটি চিহ্ন দিয়ে। কারও নাম নেয় না। জীবিত কোনো মানুষকে জান্নাতে দাখিল বা জান্নাত থেকে বাদ ঘোষণা করার অধিকার এ আয়াত কোনো পাঠককে দেয় না। আর এর আগের ছবিগুলোও জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছুরই অনুমতি দেয় না।"
+          },
+          {
+            "en": "What the verse leaves with its reader is a pair of habits. The first is to let deeds keep pace with the claim of faith, since the verse never names one without the other. The second is to hope for the gardens as a gift rather than tally them as wages, since it closes on His will, not on the servant's account. As-Sa'di's closing prayer holds both: may Allah make us among them.",
+            "bn": "আয়াতটি পাঠকের হাতে দুটি অভ্যাস তুলে দেয়। প্রথমটি হলো ঈমানের দাবির সঙ্গে আমলকে তাল মিলিয়ে চলতে দেওয়া, কারণ আয়াত একটিকে অন্যটি ছাড়া কখনো উল্লেখ করে না। দ্বিতীয়টি হলো বাগানগুলোকে মজুরি হিসেবে গুনে না রেখে দান হিসেবে আশা করা, কারণ আয়াত শেষ হয় তাঁর ইচ্ছায়, বান্দার হিসাবের খাতায় নয়। সাদীর শেষ দোয়ায় দুটোই ধরা আছে: আল্লাহ আমাদের তাদের অন্তর্ভুক্ত করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "22:15": {
     "sections": [
       {

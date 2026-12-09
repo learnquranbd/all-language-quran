@@ -48853,6 +48853,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The One who trades hours between night and day can turn a wrong around, and He hears and sees everything; bring Him your complaint, and guard what you say and do.",
     "lessonBn": "যিনি রাত ও দিনের মধ্যে সময় অদলবদল করেন, অন্যায়ের মোড়ও তিনি ঘোরাতে পারেন, আর তিনি সবকিছু শোনেন ও দেখেন। ফরিয়াদ তাঁর কাছেই নিন, আর নিজের কথা ও কাজ সামলে রাখুন।"
+  },
+  "22:14": {
+    "reflectionEn": "The verses before this one show faith held loosely, and prayers sent to what can neither harm nor help. Then the verse turns. Allah will admit those who believed and did righteous deeds to gardens with rivers running beneath them. Two things are named, and they come as a pair: faith held in the heart, and deeds that show it is really there. The verse does not say they will walk in on their own. He admits them, and the verse closes by saying He does whatever He intends. So I am asked two things at once. Does my faith show up in what I actually do? And do I hope for the Garden as a gift from Him, or count it as a wage I am owed?",
+    "reflectionBn": "এর আগের আয়াতগুলোতে দেখা যায় আলগা হাতে ধরা ঈমান, আর এমন কিছুর কাছে প্রার্থনা, যা না ক্ষতি করতে পারে, না উপকার। তারপর আয়াতটি মোড় নেয়। যারা ঈমান এনেছে আর নেক আমল করেছে, আল্লাহ তাদের দাখিল করবেন এমন জান্নাতে, যার নিচ দিয়ে নদী বয়ে চলে। দুটো জিনিসের নাম এসেছে, আর এসেছে জোড়া বেঁধে: অন্তরে ধরা ঈমান, আর এমন আমল যা দেখিয়ে দেয় ঈমানটা সত্যিই আছে। আয়াত বলে না যে তারা নিজেরাই ঢুকে পড়বে। তিনিই তাদের দাখিল করবেন। আর শেষ কথা: তিনি যা চান, তা-ই করেন। তাই আমার সামনে একসঙ্গে দুটো প্রশ্ন। আমার ঈমান কি আমার কাজে ধরা পড়ে? আর জান্নাতকে আমি কি তাঁর দান হিসেবে আশা করি, নাকি পাওনা মজুরি বলে হিসাব করি?",
+    "pointsEn": [
+      "If someone watched only what I did this past week, what would they conclude I believe?",
+      "Does my faith hold steady through loss as well as gain, or does it rise and fall with how things go for me?",
+      "Do I think of the Garden as a wage I have earned, or as a gift I hope for from the One who does what He intends?",
+      "Which righteous deed have I kept putting off, as if belief on its own would carry me?",
+      "When I hear that Allah does whatever He intends, does it unsettle me, comfort me, or move me to act?"
+    ],
+    "pointsBn": [
+      "গত সপ্তাহে আমি যা করেছি, কেউ যদি শুধু সেটুকুই দেখত, তাহলে আমার বিশ্বাস সম্পর্কে সে কী বুঝত?",
+      "লাভের সময়ের মতো ক্ষতির সময়েও কি আমার ঈমান অটল থাকে, নাকি অবস্থা ভালো-মন্দ হলে তা-ও ওঠানামা করে?",
+      "জান্নাতকে আমি কি নিজের উপার্জিত মজুরি ভাবি, নাকি সেই সত্তার কাছে আশা করা দান, যিনি যা চান তা-ই করেন?",
+      "কোন নেক আমলটা আমি বারবার পিছিয়ে দিচ্ছি, যেন শুধু বিশ্বাসই আমাকে পার করে দেবে?",
+      "আল্লাহ যা চান তা-ই করেন, এ কথা শুনলে আমার মনে কী জাগে: অস্থিরতা, প্রশান্তি, নাকি কাজে নামার তাগিদ?"
+    ],
+    "lessonEn": "Let your deeds confirm the faith you claim, hold to it in ease and hardship, and hope for the Garden as Allah's gift, for He does whatever He intends.",
+    "lessonBn": "যে ঈমানের দাবি করেন, আমল দিয়ে তা সত্য প্রমাণ করুন, সুখে-দুঃখে তার উপর অটল থাকুন, আর জান্নাতকে আল্লাহর দান হিসেবে আশা করুন, কারণ তিনি যা চান তা-ই করেন।"
   }
 };
 
