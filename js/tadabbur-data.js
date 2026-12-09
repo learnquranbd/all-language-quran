@@ -45897,6 +45897,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Set your terms plainly and in advance, keep them fair, and let firmness stand beside the generosity you have already shown rather than replace it.",
     "lessonBn": "শর্ত সোজাসুজি ও আগেভাগে জানিয়ে দিন, শর্ত ন্যায্য রাখুন, আর দৃঢ়তা যেন আগের উদারতাকে মুছে না দেয়, বরং তার পাশে দাঁড়ায়।"
+  },
+  "12:75": {
+    "reflectionEn": "The brothers are asked what the penalty should be if the missing cup turns up among them, and they answer at once: the man in whose bag it is found is himself the penalty. That, they add, is how we deal with wrongdoers. They speak like men who have nothing to fear, and about this theft they had nothing to fear. Yet the rule they name so easily is about to close around their youngest brother, whom they promised their father to bring home. It is easy to set a hard standard when I am sure it will fall on someone else. When I speak of what others deserve, do I speak as if my own family might be the ones it reaches?",
+    "reflectionBn": "ভাইদের জিজ্ঞেস করা হল, হারানো পাত্রটা যদি তাদের কাছে পাওয়া যায়, তবে শাস্তি কী হবে। তারা এক মুহূর্তও না ভেবে জবাব দিল: যার মালপত্রে ওটা মিলবে, সে নিজেই হবে তার শাস্তি। সঙ্গে বলল, অপরাধীদের আমরা এভাবেই সাজা দিই। তাদের কথায় কোনো ভয় নেই, আর এই চুরির ব্যাপারে ভয়ের কিছু ছিলও না। অথচ যে নিয়ম তারা এত সহজে মুখে আনল, সেটাই একটু পরে তাদের ছোট ভাইকে আটকে ফেলবে। এই ভাইকেই বাড়ি ফিরিয়ে আনার কথা তারা বাবাকে দিয়ে এসেছিল। কঠিন মাপকাঠি বেঁধে দেওয়া সহজ, যখন মনে হয় তা অন্য কারও ঘাড়ে পড়বে। অন্যের কী প্রাপ্য, সে কথা বলার সময় আমি কি মনে রাখি, সেই মাপ আমার নিজের আপনজনের উপরও পড়তে পারে?",
+    "pointsEn": [
+      "When did I last name a punishment for someone else that I would find hard to accept for my own child, sibling or friend?",
+      "Do I speak most confidently about justice exactly when I am sure it cannot touch me?",
+      "If the words I said in anger or certainty this week were applied to me tomorrow, which of them would I want to take back?",
+      "Is there a rule I hold others to at home or at work that I quietly exempt myself and my people from?",
+      "When I am cleared of a charge, do I stay humble enough to ask what the same rule will mean for the people beside me?"
+    ],
+    "pointsBn": [
+      "শেষ কবে অন্যের জন্য এমন শাস্তির কথা বলেছি, যা নিজের সন্তান, ভাই বা বন্ধুর বেলায় মেনে নিতে আমার কষ্ট হত?",
+      "ন্যায়বিচার নিয়ে আমার গলা কি ঠিক তখনই সবচেয়ে চড়া হয়, যখন নিশ্চিত থাকি যে এর আঁচ আমার গায়ে লাগবে না?",
+      "এ সপ্তাহে রাগে বা নিশ্চয়তার ঝোঁকে যেসব কথা বলেছি, কাল যদি সেগুলো আমার উপরই খাটানো হয়, কোনগুলো ফিরিয়ে নিতে চাইব?",
+      "ঘরে বা কাজের জায়গায় এমন কোনো নিয়ম কি আছে, যা অন্যের উপর চাপাই অথচ নিজেকে আর নিজের লোকদের চুপচাপ ছাড় দিই?",
+      "কোনো অভিযোগ থেকে রেহাই পেলে আমি কি এতটা বিনয়ী থাকি যে ভাবি, একই নিয়ম পাশের মানুষগুলোর জন্য কী বয়ে আনবে?"
+    ],
+    "lessonEn": "Be careful with the penalties you name for others while you feel safe, because the standard you set may one day reach someone you love, or you yourself.",
+    "lessonBn": "নিজেকে নিরাপদ ভেবে অন্যের জন্য যে শাস্তির কথা বলেন, তাতে সাবধান থাকুন। যে মাপকাঠি আপনি ঠিক করেন, তা একদিন আপনার প্রিয় কারও উপর, এমনকি আপনার নিজের উপরও পড়তে পারে।"
   }
 };
 

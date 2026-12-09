@@ -5727,6 +5727,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:75": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Accused Set the Penalty",
+          "bn": "সাজা ঠিক করল অভিযুক্তরাই"
+        },
+        "p": [
+          {
+            "en": "Qalu jaza'uhu man wujida fi rahlihi fa-huwa jaza'uhu, kadhalika najzi az-zalimin: they said, its recompense is that he in whose bag it is found is himself its recompense; thus do we recompense the wrongdoers. Eleven Arabic words answer a question of six. In 12:74 the men who had cried out after the caravan asked what the thief's penalty should be if the brothers turned out to be lying. This verse is the whole of the reply, and it is given before a single bag has been opened; the search follows in 12:76.",
+            "bn": "কালু জাযাউহু মান উজিদা ফী রাহলিহী ফাহুয়া জাযাউহু, কাযালিকা নাজযিয যালিমীন: তারা বলল, এর সাজা হল, যার মালপত্রে এটি পাওয়া যাবে সে নিজেই এর সাজা; যালিমদের আমরা এভাবেই প্রতিফল দিই। ছয়টি আরবি শব্দের প্রশ্নের জবাব এসেছে ১১টি শব্দে। ১২:৭৪ আয়াতে কাফেলার পেছনে যারা হাঁক দিয়েছিল, তারা জানতে চেয়েছিল: ভাইয়েরা মিথ্যাবাদী প্রমাণিত হলে চোরের সাজা কী হবে? এ আয়াত সেই প্রশ্নের পুরো উত্তর। তখনো কোনো বস্তা খোলা হয়নি। তল্লাশির কথা আসে পরে, ১২:৭৬ আয়াতে।"
+          },
+          {
+            "en": "The plural qalu, they said, is filled in the same way by the commentaries consulted. At-Tabari paraphrases it as and the brothers of Yusuf said; al-Baghawi adds in brackets, meaning the brothers of Yusuf; the Muyassar, al-Qurtubi and Ma'arif al-Qur'an likewise make the brothers the speakers. So the king's men asked, and the accused set the penalty themselves. None of these commentaries attaches a hadith or an occasion of revelation to this verse, and none is brought here.",
+            "bn": "কালু, তারা বলল: এই বহুবচনের পেছনে কারা, সে ব্যাপারে এখানে দেখা তাফসীরগুলো একমত। তাবারী ব্যাখ্যায় লেখেন, ইউসুফের ভাইয়েরা বলল। বাগাভী বন্ধনীর ভেতরে জুড়ে দেন, অর্থাৎ ইউসুফের ভাইয়েরা। মুয়াসসার, কুরতুবী আর মাআরিফুল কুরআনও ভাইদেরকেই বক্তা ধরে। অর্থাৎ প্রশ্ন করেছিল রাজার লোকেরা, আর সাজা ঠিক করে দিল অভিযুক্তরা নিজেরাই। এ আয়াতের সঙ্গে এসব তাফসীরের কোনোটি হাদীস বা শানে নুযূল জোড়েনি, তাই এখানেও কিছু আনা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jaza'uhu, Spoken Twice",
+          "bn": "জাযাউহু, দুবার উচ্চারিত"
+        },
+        "p": [
+          {
+            "en": "The answer repeats its key word: jaza'uhu at the start, jaza'uhu at the end. At-Tabari explains the sense first. The penalty of the theft is the man in whose bag it is found, as if it were said, its penalty is the enslavement of that man; the word enslavement is dropped because the meaning was known, and then a fresh sentence begins, he is its recompense. He adds that the words can be parsed in other ways too, and on the last of them the meaning becomes: he is enslaved and made a servant.",
+            "bn": "জবাবের মূল শব্দটি দুবার এসেছে: শুরুতে জাযাউহু, শেষেও জাযাউহু। তাবারী আগে অর্থটা খুলে বলেন। চুরির সাজা সেই লোক, যার মালপত্রে তা পাওয়া যায়। যেন বলা হয়েছে, এর সাজা হল সেই লোককে দাস বানানো। 'দাস বানানো' কথাটা বাদ পড়েছে, কারণ অর্থ সবার জানা ছিল। তারপর নতুন বাক্য শুরু: সে-ই এর সাজা। তিনি আরও জানান, বাক্যটিকে অন্যভাবেও বিশ্লেষণ করা যায়। তার শেষটিতে অর্থ দাঁড়ায়: তাকে দাস বানানো হবে, গোলাম করে রাখা হবে।"
+          },
+          {
+            "en": "Al-Qurtubi reads it more simply. Jaza'uhu opens the sentence and man wujida fi rahlihi completes it, with the meaning: its penalty is the enslavement of whoever it is found with, so that huwa, he, stands for that enslavement. The sentence, he says, carries the sense of emphasis, as when you say the penalty of whoever steals is cutting, and that is his penalty. The doubling, then, is not padding. The brothers name the penalty and then seal it, the way people speak when they expect no argument.",
+            "bn": "কুরতুবী বিষয়টা আরও সহজে পড়েন। বাক্য শুরু হয় জাযাউহু দিয়ে, আর মান উজিদা ফী রাহলিহী তা পূর্ণ করে। অর্থ দাঁড়ায়: এর সাজা হল যার কাছে পাওয়া যাবে তাকে দাস বানানো। 'হুয়া', অর্থাৎ 'সে', শব্দটি সেই দাসত্বের দিকেই ইঙ্গিত করে। তাঁর মতে বাক্যটিতে জোর দেওয়ার ভাব আছে। যেমন কেউ বলে, চুরি করলে সাজা হাত কাটা, এটাই তার সাজা। শব্দের এই পুনরাবৃত্তি তাই অকারণ নয়। ভাইয়েরা সাজার নাম বলে, তারপর তাতে সিলমোহর মেরে দেয়। তর্কের কোনো আশঙ্কা না থাকলে মানুষ এভাবেই কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Surrendered Along With the Cup",
+          "bn": "পাত্রসহ মালিকের হাতে"
+        },
+        "p": [
+          {
+            "en": "What does it mean for a man to be the recompense himself? At-Tabari gives the sense: whoever had it in his bag, his penalty is to be handed over, with what he stole, to the man he stole from, until that man takes him as a slave. Two short reports in his commentary say the same. Ibn Ishaq glosses fa-huwa jaza'uhu as sullima bihi, he is surrendered for it. As-Suddi puts it in the brothers' mouths as an offer: you take him, and he is yours.",
+            "bn": "মানুষ নিজেই সাজা, কথাটার মানে কী? তাবারী অর্থটা বলে দেন: যার মালপত্রে পাওয়া যাবে, তার সাজা হল চুরির মালসহ তাকে সেই লোকের হাতে তুলে দেওয়া, যার মাল সে চুরি করেছে, যাতে ওই লোক তাকে দাস বানিয়ে রাখে। তাঁর তাফসীরে দুটি ছোট বর্ণনাও একই কথা বলে। ইবন ইসহাক ফাহুয়া জাযাউহুর ব্যাখ্যা দেন 'সুল্লিমা বিহী': তাকে সোপর্দ করা হবে। সুদ্দী কথাটা ভাইদের মুখে বসান প্রস্তাবের সুরে: তাকে নিয়ে যান, সে আপনাদের।"
+          },
+          {
+            "en": "The other commentaries agree on the substance. The Muyassar says he is handed over with his theft to the man robbed until he becomes a slave with him, and it names the penalty as istirqaq, enslavement. Al-Qurtubi glosses the phrase as yusta'bad wa yustaraqq, he is made a servant and a slave. As-Sa'di says the owner of the stolen goods takes possession of him, and explains that in their religion a thief whose theft was proven became the property of the man whose wealth he took.",
+            "bn": "বাকি তাফসীরগুলোও মূল কথায় একমত। মুয়াসসার বলে, চুরির মালসহ তাকে মালিকের হাতে তুলে দেওয়া হবে, যতক্ষণ না সে তার দাস হয়ে যায়। এ সাজার নামও সেখানে আছে: ইসতিরকাক, দাস বানানো। কুরতুবী ব্যাখ্যা করেন 'ইউসতা'বাদু ওয়া ইউসতারাক্কু' বলে: তাকে গোলাম ও দাস বানানো হবে। সা'দী বলেন, চুরি যাওয়া মালের মালিক তাকে নিজের মালিকানায় নেবে। কারণও তিনি জানান: তাদের ধর্মে নিয়ম ছিল, কারও চুরি প্রমাণিত হলে সে যার মাল নিয়েছে তার সম্পত্তি হয়ে যেত।"
+          },
+          {
+            "en": "Al-Baghawi alone, among the commentaries consulted, gives the enslavement a term: the owner keeps him as a slave for a year. The others name no length, and the difference is left as it stands. All of this describes a penalty that particular men in this story named as their own custom. The article reports it as their stated law and applies it to no person; it is not offered as a ruling for any later time or place.",
+            "bn": "এখানে দেখা তাফসীরগুলোর মধ্যে কেবল বাগাভী দাসত্বের মেয়াদ বলেন: মালিক তাকে এক বছর দাস করে রাখবে। বাকিরা কোনো মেয়াদের কথা বলেননি, আর এই পার্থক্য যেমন আছে তেমনই রাখা হল। পুরো বিবরণটাই এমন সাজার, যা এই কাহিনির নির্দিষ্ট কিছু মানুষ নিজেদের রীতি বলে উল্লেখ করেছিল। এ লেখা সেটাকে তাদের মুখে বলা আইন হিসেবেই তুলে ধরছে, কারও উপর প্রয়োগ করছে না। পরের কোনো যুগ বা দেশের জন্য বিধান হিসেবেও তা পেশ করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Law They Named",
+          "bn": "কার আইন তারা শোনাল"
+        },
+        "p": [
+          {
+            "en": "Whose rule were the brothers quoting? The commentaries give it different names, and the article keeps them apart. Ibn Kathir, in his Arabic, says: thus was the law of Ibrahim (AS), that the thief is handed over to the man he stole from. His English abridgement says the same in its own words: this was the law of Prophet Ibrahim, that the thief be given as a slave to the victim of theft. On this account the brothers were invoking a law that reached back to their great-grandfather.",
+            "bn": "ভাইয়েরা আসলে কার নিয়ম উদ্ধৃত করছিল? তাফসীরগুলো একে ভিন্ন ভিন্ন নামে ডাকে, আর এ লেখা সেগুলো আলাদা করেই রাখছে। ইবন কাসীর তাঁর আরবি তাফসীরে বলেন: ইবরাহীম (আঃ)-এর শরীয়ত এমনই ছিল, চোরকে তুলে দেওয়া হবে তার হাতে, যার মাল চুরি হয়েছে। তাঁর ইংরেজি সংক্ষেপও নিজের ভাষায় একই কথা বলে: চোরকে দাস হিসেবে দিয়ে দেওয়া হবে চুরির শিকার লোকটিকে, আর এটাই ছিল নবী ইবরাহীম (আঃ)-এর বিধান। এই ব্যাখ্যায় ভাইয়েরা এমন এক বিধানের কথা বলছিল, যা তাদের প্রপিতামহ পর্যন্ত পৌঁছে যায়।"
+          },
+          {
+            "en": "Others tie it to Ya'qub (AS) and his household. Al-Qurtubi says this was part of the religion of Ya'qub and his ruling. Al-Baghawi calls it the sunna of the family of Ya'qub in judging a thief. As-Sa'di says only that it was in their religion. Ma'arif al-Qur'an speaks of the Shari'ah of Ya'qub, under which the owner of stolen property could take the thief as his slave, and calls it Jacobian law. The Muyassar puts the claim in the brothers' own mouths: this is our religion and our custom with thieves.",
+            "bn": "অন্যরা একে ইয়াকুব (আঃ) ও তাঁর পরিবারের সঙ্গে যুক্ত করেন। কুরতুবীর ভাষায়, এটা ছিল ইয়াকুবের দ্বীন ও বিচারের অংশ। বাগাভী বলেন, চোরের বিচারে এটা ছিল ইয়াকুব-পরিবারের সুন্নাত, মানে চলে আসা রীতি। সা'দী শুধু এটুকু বলেন যে এটা তাদের ধর্মে ছিল। মাআরিফুল কুরআন বলে ইয়াকুবের শরীয়তের কথা, যেখানে চুরি যাওয়া মালের মালিক চোরকে দাস করে নিতে পারত। একে সে ইয়াকুবি আইন নামেও ডাকে। মুয়াসসার দাবিটা বসিয়ে দেয় ভাইদের নিজেদের মুখে: চোরদের ব্যাপারে এটাই আমাদের দ্বীন, এটাই আমাদের রীতি।"
+          },
+          {
+            "en": "A third framing is local rather than ancestral. Ma'mar, in at-Tabari, introduces it with balaghana, it has reached us, so it comes as a report he heard and not as a saying he traces further back: the brothers told Yusuf what was ruled in their land, that whoever steals is taken as a slave. Law of Ibrahim, religion of Ya'qub, custom of their land: the three need not exclude each other, but the commentators name them differently, and none of them settles the matter for the others.",
+            "bn": "তৃতীয় ব্যাখ্যাটা পূর্বপুরুষের দিকে নয়, দেশের দিকে তাকায়। তাবারীর তাফসীরে মা'মার কথাটা শুরু করেন 'বালাগানা' দিয়ে, অর্থাৎ আমাদের কাছে খবর পৌঁছেছে। তাই এটা তাঁর শোনা খবর, এর পেছনের সূত্র তিনি দেখাননি। তাঁর কথায়, ভাইয়েরা ইউসুফকে জানিয়েছিল তাদের দেশে কী বিচার হয়: যে চুরি করে, তাকে গোলাম করে নেওয়া হয়। ইবরাহীমের শরীয়ত, ইয়াকুবের দ্বীন, নিজেদের দেশের প্রথা: এই তিনটি ব্যাখ্যা একে অন্যকে বাতিল করে না। তবে তাফসীরকারেরা একে আলাদা নামে ডাকেন, আর কেউই অন্যদের হয়ে বিষয়টার মীমাংসা করে দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fine in Egypt Instead",
+          "bn": "মিসরে ছিল জরিমানা"
+        },
+        "p": [
+          {
+            "en": "The penalty the brothers named was not the penalty of the country they stood in. Al-Baghawi says the ruling of the king of Egypt was that the thief be beaten and made to pay twice the value of what he stole. Al-Qurtubi gives the Egyptian ruling as paying double what was taken, and attributes it to al-Hasan, as-Suddi and others. So under the law of the land a thief paid; under the brothers' answer, he could be kept. The king's law itself is taken up in 12:76 with its own reports, and is not retold here.",
+            "bn": "ভাইয়েরা যে সাজার কথা বলল, তারা যে দেশে দাঁড়িয়ে ছিল, সে দেশের সাজা তা ছিল না। বাগাভী বলেন, মিসরের রাজার বিধান ছিল চোরকে প্রহার করা আর চুরি করা মালের দ্বিগুণ দাম আদায় করা। কুরতুবী মিসরবাসীর বিধান হিসেবে বলেন নেওয়া মালের দ্বিগুণ জরিমানার কথা, আর তা উল্লেখ করেন হাসান, সুদ্দী ও আরও কয়েকজনের বরাতে। অর্থাৎ দেশের আইনে চোর দাম চুকিয়ে দিত, কিন্তু ভাইদের জবাব অনুযায়ী তাকে রেখে দেওয়া যেত। রাজার আইনের আলোচনা নিজস্ব বর্ণনাসহ ১২:৭৬ আয়াতে আছে, এখানে তা আবার বলা হল না।"
+          },
+          {
+            "en": "Al-Qurtubi closes his note on the verse with a legal remark, which the article only records. He refers back to Surat al-Ma'ida, where, he says, it has already been stated that cutting the hand for theft abrogated what earlier laws had held, or abrogated the enslavement of a thief in the law of Ya'qub, and he ends with wa-Allahu a'lam, and Allah knows best. That question belongs to his discussion of the later law, and nothing more is built on it here.",
+            "bn": "আয়াতের আলোচনা কুরতুবী শেষ করেন একটি ফিকহি মন্তব্যে, এ লেখা শুধু তা উল্লেখ করে যাচ্ছে। তিনি সূরা মায়িদার আলোচনার দিকে ফিরিয়ে দেন। সেখানে, তাঁর ভাষায়, আগেই বলা হয়েছে যে চুরির শাস্তি হিসেবে হাত কাটার বিধান আগের শরীয়তগুলোর বিধান রহিত করেছে, কিংবা ইয়াকুবের শরীয়তে চোরকে দাস বানানোর বিধান রহিত করেছে। শেষে তিনি বলেন, ওয়াল্লাহু আ'লাম, আল্লাহই ভালো জানেন। প্রশ্নটা পরের শরীয়তের আলোচনার বিষয়, এখানে এর উপর আর কিছু দাঁড় করানো হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Men With No Doubt",
+          "bn": "নিঃসংশয় মানুষের জবাব"
+        },
+        "p": [
+          {
+            "en": "Why would men name so heavy a penalty for themselves? Al-Qurtubi answers in a clause: theirs was the speech of men who had no doubt about themselves, since they bound themselves to the enslavement of whoever the cup was found with. People who suspect themselves leave a way out; these left none. Their oath in 12:73 had already said they were not thieves, and about this cup they were telling the truth. What they could not see was where it lay.",
+            "bn": "নিজেদের জন্য এত ভারী সাজার কথা মানুষ কেন বলবে? কুরতুবী এক বাক্যে উত্তর দেন: এটা এমন লোকদের কথা, যাদের নিজেদের ব্যাপারে কোনো সন্দেহ ছিল না। কেননা যার কাছে পাত্র পাওয়া যাবে, তাকে দাস বানানোর দায় তারা নিজেরাই নিজেদের উপর চাপিয়ে নিয়েছিল। নিজের উপর যার সন্দেহ থাকে, সে কথার ফাঁকে বের হওয়ার পথ রেখে দেয়। এরা কোনো পথ রাখেনি। ১২:৭৩ আয়াতে শপথ করে তারা আগেই বলেছিল, তারা চোর নয়। এই পাত্রের ব্যাপারে তারা সত্যই বলছিল। তারা শুধু জানত না, পাত্রটা আসলে কোথায় আছে।"
+          },
+          {
+            "en": "Several commentators see the answer as the turn the plan needed. Al-Baghawi says Yusuf (AS) wanted to keep his brother with him, so he turned the ruling back to them, to be able to hold him under their own judgement. Ibn Kathir says of the law they named: this is what Yusuf wanted. Ma'arif al-Qur'an says the state functionaries had the brothers state the thief's penalty under their own law, and so committed them to hand over Binyamin by their own decision once the goods were recovered from his baggage.",
+            "bn": "কয়েকজন তাফসীরকার এ জবাবকে দেখেন পরিকল্পনার মোড় হিসেবে। বাগাভী বলেন, ইউসুফ (আঃ) ভাইকে নিজের কাছে রাখতে চেয়েছিলেন। তাই বিচারের ভার তিনি তাদের হাতেই ফিরিয়ে দিলেন, যাতে তাদের রায় দিয়েই তাকে আটকে রাখতে পারেন। ওদের বলা আইনের ব্যাপারে ইবন কাসীর বলেন: ইউসুফ এটাই চেয়েছিলেন। মাআরিফুল কুরআনের মতে রাষ্ট্রের কর্মচারীরা ভাইদের মুখ থেকেই তাদের আইনে চোরের সাজা বলিয়ে নেয়। এভাবে বিনইয়ামীনের মালপত্র থেকে জিনিস উদ্ধার হলে নিজেদের সিদ্ধান্তেই তাকে তুলে দিতে তারা বাধ্য হয়ে যায়।"
+          },
+          {
+            "en": "The Qur'an names whose planning it was in 12:76: kadhalika kidna li-Yusuf, thus did We plan for Yusuf. Ibn Kathir's English abridgement calls it a good plan that Allah likes, because it seeks a benefit through wisdom. The questions that plan raises, and the search itself, belong to 12:70 and 12:76 and are not retold. Al-Baghawi notes only the next step: the messenger said their packs must now be searched, and he adds, with ruwiya, it is narrated, that they were taken back to Yusuf (AS), who ordered the search in his presence.",
+            "bn": "পরিকল্পনাটা কার, কুরআন নিজেই ১২:৭৬ আয়াতে তা বলে দিয়েছে: কাযালিকা কিদনা লি-ইউসুফ, এভাবে আমি ইউসুফের জন্য কৌশল করেছিলাম। ইবন কাসীরের ইংরেজি সংক্ষেপ একে বলে উত্তম কৌশল, যা আল্লাহ পছন্দ করেন, কেননা এর লক্ষ্য হিকমতের পথে কল্যাণ হাসিল করা। এ কৌশল ঘিরে যত প্রশ্ন, আর তল্লাশির পুরো ঘটনা, ১২:৭০ ও ১২:৭৬ আয়াতের আলোচ্য বিষয়, এখানে আবার বলা হল না। বাগাভী শুধু পরের ধাপটুকু জানান: দূত বলল, এবার তোমাদের মালপত্র তল্লাশি করতেই হবে। 'রুউইয়া', বর্ণিত আছে, বলে তিনি এটাও যোগ করেন যে তাদের ইউসুফ (আঃ)-এর কাছে ফিরিয়ে নেওয়া হয়, আর তিনি নিজের সামনে তল্লাশির আদেশ দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Zalimin Meaning Thieves",
+          "bn": "যালিম মানে এখানে চোর"
+        },
+        "p": [
+          {
+            "en": "Kadhalika najzi az-zalimin: thus do we recompense the wrongdoers. At-Tabari explains it as thus we do with whoever does wrong, doing what is not his to do by taking another's property through theft. Al-Baghawi defines the zalimin in nearly the same words. Ibn Ishaq, in at-Tabari, makes it narrower still: thus we deal with whoever steals from us. The Muyassar says wrongdoers by theft, and al-Qurtubi says that when such people steal, they are enslaved.",
+            "bn": "কাযালিকা নাজযিয যালিমীন: যালিমদের আমরা এভাবেই প্রতিফল দিই। তাবারীর ব্যাখ্যায় এর মানে: যে অন্যায় করে, যা করার অধিকার তার নেই তা-ই করে, চুরি করে অন্যের মাল নিয়ে নেয়, তার সঙ্গে আমরা এমনই করি। বাগাভী যালিমদের পরিচয় দেন প্রায় একই ভাষায়। তাবারীর তাফসীরে ইবন ইসহাকের ব্যাখ্যা আরও সরু: যে আমাদের মাল চুরি করে, তার সঙ্গে আমরা এমনই আচরণ করি। মুয়াসসার বলে, চুরির মাধ্যমে যারা যুলুম করে। আর কুরতুবী বলেন, এমন লোকেরা চুরি করলে তাদের দাস বানানো হয়।"
+          },
+          {
+            "en": "In the commentaries consulted, these are still the brothers speaking: najzi, we recompense, is their we, the voice of a household reporting its own practice. As-Sa'di ties the clause to what came before: because a proven thief became the property of the man he robbed, they said, thus do we recompense the wrongdoers. So the word zalimin here has a narrow, concrete sense. It means thieves, in the brothers' own definition, and nothing in the verse widens it.",
+            "bn": "এখানে দেখা তাফসীরগুলোতে এ অংশটুকুও ভাইদের কথা। নাজযী, আমরা প্রতিফল দিই: এই 'আমরা' তাদেরই, একটি পরিবার নিজেদের প্রথার কথা জানাচ্ছে। সা'দী বাক্যটাকে আগের কথার সঙ্গে জুড়ে দেন: চুরি প্রমাণিত হলে চোর যেহেতু যার মাল নিয়েছে তার সম্পত্তি হয়ে যেত, সে কারণেই তারা বলেছিল, যালিমদের আমরা এভাবেই প্রতিফল দিই। কাজেই এখানে যালিম শব্দের অর্থ সংকীর্ণ ও নির্দিষ্ট। ভাইদের নিজেদের সংজ্ঞায় এর মানে চোর, আর আয়াতের কোনো কিছুই অর্থটাকে এর বাইরে টেনে নেয় না।"
+          },
+          {
+            "en": "This needs saying plainly. The verse reports what particular men in one story said their law was, and the wrongdoers it names are thieves by their own words. It describes; it does not prescribe. It licenses nothing against any living person or community, gives no ground for enslaving anyone, and lets no reader call another a zalim on its authority. The brother on whom this penalty was about to fall had not stolen at all: 12:70 says the cup was placed in his bag.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। একটি কাহিনির নির্দিষ্ট কিছু মানুষ নিজেদের আইন বলে যা জানিয়েছিল, আয়াতটি তা-ই বর্ণনা করে। যে যালিমদের কথা এখানে আছে, তারা ওদের নিজেদের ভাষাতেই চোর। আয়াতটি ঘটনার বিবরণ দেয়, কোনো বিধান জারি করে না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কাউকে দাস বানানোর কোনো ভিত্তি এতে নেই, এর দোহাই দিয়ে কাউকে যালিম বলারও সুযোগ নেই। আর যে ভাইয়ের উপর সাজাটা নামতে যাচ্ছিল, সে চুরিই করেনি। ১২:৭০ আয়াত জানায়, পাত্রটা তার বস্তায় রেখে দেওয়া হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Rule That Came Home",
+          "bn": "যে নিয়ম ঘরে ফিরল"
+        },
+        "p": [
+          {
+            "en": "Step back from the commentary and the verse shows something every reader knows. The brothers named the penalty for whoever had the cup, sure it would fall on none of them, and it fell on the youngest, the brother they had promised in 12:66 to bring back to their father. Their words were true about themselves and still turned against their own house. In 12:79 Yusuf (AS) will hold them to exactly this answer, refusing to take anyone but the man with whom the property was found.",
+            "bn": "তাফসীরের আলোচনা থেকে একটু সরে দাঁড়ালে আয়াতটি এমন কিছু দেখায়, যা সব পাঠকই চেনেন। ভাইয়েরা সাজার কথা বলল 'যার কাছে পাওয়া যাবে' তার জন্য, নিশ্চিত হয়ে যে তা তাদের কারও উপর পড়বে না। অথচ পড়ল সবচেয়ে ছোটজনের উপর, যাকে বাবার কাছে ফিরিয়ে আনার কথা তারা ১২:৬৬ আয়াতে দিয়ে এসেছিল। নিজেদের ব্যাপারে তাদের কথা সত্য ছিল, তবু তা ঘুরে এসে পড়ল তাদেরই ঘরে। ১২:৭৯ আয়াতে ইউসুফ (আঃ) তাদের এই জবাবেই তাদের বেঁধে রাখবেন: যার কাছে মাল পাওয়া গেছে, তাকে ছাড়া আর কাউকে তিনি নেবেন না।"
+          },
+          {
+            "en": "So the verse turns to the reader. Most of us will never sit in judgement over a theft, but we name penalties all the time: for the colleague who cut corners, the neighbour's son caught lying, the people in the news. We speak freely when we are sure it cannot reach us. The brothers were sure, and right to be, and the rule still came home to their own brother. Before I say what others deserve, I can ask whether I would say the same if the bag were my child's.",
+            "bn": "তাই আয়াতটি এবার পাঠকের দিকে ফেরে। আমাদের বেশির ভাগই কোনোদিন চুরির বিচারে বসব না, কিন্তু সাজা ঠিক করে দিই প্রায় প্রতিদিন। ফাঁকি দেওয়া সহকর্মীর জন্য, মিথ্যা বলে ধরা পড়া প্রতিবেশীর ছেলের জন্য, খবরের পাতার মানুষগুলোর জন্য। নিশ্চিত থাকি যে আঁচ গায়ে লাগবে না, তাই মুখ চলে অবাধে। ভাইয়েরাও নিশ্চিত ছিল, আর সে নিশ্চয়তা ভুলও ছিল না। তবু নিয়মটা ঘুরে এসে পড়ল তাদেরই ভাইয়ের উপর। অন্যের কী প্রাপ্য বলার আগে নিজেকে জিজ্ঞেস করা যায়: বস্তাটা যদি আমার সন্তানের হত, তখনও কি একই কথা বলতাম?"
+          }
+        ]
+      }
+    ]
+  },
   "12:76": {
     "sections": [
       {
