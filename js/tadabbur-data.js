@@ -44439,6 +44439,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a share, a reward or credit starts a quarrel, let the matter go to its rightful judge and spend your effort mending what lies between you and others.",
     "lessonBn": "ভাগ, পুরস্কার বা কৃতিত্ব নিয়ে ঝগড়া বাধলে বিষয়টা তার ন্যায্য ফয়সালাকারীর হাতে ছেড়ে দিন, আর নিজের শ্রম দিন অন্যদের সঙ্গে সম্পর্ক ঠিক করায়।"
+  },
+  "8:52": {
+    "reflectionEn": "The verse opens mid-comparison: like the custom of Pharaoh's people and those before them. A custom is what keeps happening. The deniers in this surah were not the first to be shown signs and turn away, and what met them was not the first answer to that turning. Two habits face each other in one sentence, the people's and their Lord's. Between them sits a short phrase, for their sins: the seizing had a cause, and the cause was their own. Then the close: Allah is Powerful and severe in penalty, and no one outruns Him. The verse describes a past people and names no one living. Its question is for me: which of my habits would I dread to see written down as a custom?",
+    "reflectionBn": "আয়াতটি শুরু হয় একটা তুলনার মাঝখান থেকে: ফিরআউনের লোকজন আর তাদের আগের লোকদের রীতির মতো। রীতি মানে যা বারবার ঘটে। এ সূরার অস্বীকারকারীরাই প্রথম নয়, যারা নিদর্শন দেখেও মুখ ফিরিয়েছে। আর তাদের যে পরিণতি হয়েছে, তাও এমন মুখ ফেরানোর প্রথম জবাব নয়। এক বাক্যে দুটি অভ্যাস মুখোমুখি দাঁড়িয়ে আছে, একটা মানুষের, আরেকটা তাদের রবের। মাঝখানে ছোট্ট একটা কথা: তাদের গুনাহের কারণে। পাকড়াওয়ের পেছনে কারণ ছিল, আর সে কারণ তাদের নিজেদেরই। শেষে আসে: আল্লাহ শক্তিমান, শাস্তিদানে কঠোর। তাঁর হাত এড়িয়ে কেউ পালাতে পারে না। আয়াতটি অতীতের এক জাতির কথা বলে, আজকের কারও নাম নেয় না। প্রশ্নটা তাই আমার নিজের জন্য: আমার কোন অভ্যাসকে রীতি হিসেবে লিখে রাখা হলে আমি ভয় পাব?",
+    "pointsEn": [
+      "Which sign have I been shown more than once and still set aside, telling myself I will look at it later?",
+      "When something goes wrong in my life, do I look first at my own record, or straight at someone else's?",
+      "Have I taken Allah's patience with me as proof that nothing will ever be asked of me?",
+      "Which of my habits has quietly become just how I am, and would I defend it if it were read back to me?",
+      "When I read about a people who were seized, do I look for whom it fits today, or check whether it fits me?"
+    ],
+    "pointsBn": [
+      "কোন নিদর্শন আমাকে একাধিকবার দেখানো হয়েছে, তবু আমি 'পরে ভেবে দেখব' বলে সরিয়ে রেখেছি?",
+      "জীবনে কিছু উল্টাপাল্টা হলে আমি কি আগে নিজের আমলনামার দিকে তাকাই, নাকি সোজা অন্যের দিকে আঙুল তুলি?",
+      "আল্লাহ আমাকে যে অবকাশ দিচ্ছেন, সেটাকে কি আমি ধরে নিয়েছি এই প্রমাণ হিসেবে যে আমাকে কখনো কিছু জিজ্ঞেস করা হবে না?",
+      "আমার কোন অভ্যাস চুপচাপ 'আমি তো এমনই' হয়ে গেছে? সেটা যদি আমাকে পড়ে শোনানো হয়, আমি কি তার পক্ষে কিছু বলতে পারব?",
+      "পাকড়াও হওয়া কোনো জাতির কথা পড়লে আমি কি খুঁজি আজ কার সঙ্গে তা মেলে, নাকি দেখি আমার সঙ্গে মেলে কি না?"
+    ],
+    "lessonEn": "A refusal repeated becomes a custom, and Allah's way with such customs does not change; look at your own habits while they are still habits.",
+    "lessonBn": "বারবার করা অস্বীকার একসময় রীতি হয়ে যায়, আর এমন রীতির ব্যাপারে আল্লাহর নিয়ম বদলায় না। তাই নিজের অভ্যাসগুলো অভ্যাস থাকতেই সেগুলোর দিকে তাকান।"
   }
 };
 

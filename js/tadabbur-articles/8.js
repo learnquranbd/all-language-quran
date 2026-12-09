@@ -3835,6 +3835,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Comparison Without a Subject",
+          "bn": "যে তুলনার কর্তা উহ্য"
+        },
+        "p": [
+          {
+            "en": "The verses just before stand at the moment of death. 8:50 pictures the angels taking the souls of those who disbelieved, striking their faces and their backs, and 8:51 gives the reason: that is for what your hands sent ahead, and Allah is never unjust to His servants. Then 8:52 opens with no stated subject at all. Its first words are ka-da'bi Ali Fir'awn, like the custom of Pharaoh's people, and the reader has to carry the subject over from the verses before. The comparison leans back on what has just been said.",
+            "bn": "এর আগের আয়াতগুলো দাঁড়িয়ে আছে মৃত্যুর মুহূর্তে। ৮:৫০ আয়াত ছবি আঁকে: ফেরেশতারা কাফিরদের প্রাণ কবজ করছেন, আঘাত করছেন তাদের মুখে আর পিঠে। ৮:৫১ আয়াত কারণ জানায়: এ তোমাদের নিজেদের হাতের আগে পাঠানো কাজের ফল, আর আল্লাহ বান্দাদের উপর কখনো জুলুম করেন না। এরপর ৮:৫২ আয়াত শুরু হয় কোনো কর্তা না বলেই। প্রথম শব্দগুলো কা-দা'বি আলি ফিরআউন, অর্থাৎ ফিরআউনের লোকজনের রীতির মতো। কার রীতি, সেটা পাঠককে আগের আয়াত থেকে টেনে আনতে হয়। তুলনাটা ভর দিয়ে আছে সদ্য বলা কথার উপর।"
+          },
+          {
+            "en": "Who, then, is being compared? At-Tabari names them: the idolaters of Quraysh who were killed at Badr. Al-Muyassar speaks of what came down on the idolaters that day, and Ibn Kathir of the idolaters who denied what Muhammad ﷺ was sent with. After the verse, 8:53 states a principle and 8:54 repeats the same opening comparison in changed words; that second telling has its own article and is not retold here. The commentaries fetched on this verse give no reason for the repetition, so none is offered. This article stays with the first telling.",
+            "bn": "তাহলে তুলনা করা হচ্ছে কাদের? তাবারী নাম বলে দেন: কুরাইশের সেই মুশরিকরা, যারা বদরে নিহত হয়েছিল। মুয়াসসার বলে সেদিন মুশরিকদের উপর যা নেমে এসেছিল তার কথা। ইবন কাসীর বলেন সেই মুশরিকদের কথা, যারা মুহাম্মাদ ﷺ-কে যা দিয়ে পাঠানো হয়েছে তা অস্বীকার করেছিল। এ আয়াতের পর ৮:৫৩ একটি মূলনীতি জানায়, আর ৮:৫৪ একই শুরুর তুলনাটা ফিরিয়ে আনে বদলানো শব্দে। দ্বিতীয় সেই বর্ণনার আলাদা প্রবন্ধ আছে, এখানে তা আবার বলা হচ্ছে না। এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এই পুনরাবৃত্তির কারণ বলে না, তাই এখানেও কোনো কারণ দাঁড় করানো হচ্ছে না। এ প্রবন্ধ প্রথম বর্ণনাতেই থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Da'b, What People Keep Doing",
+          "bn": "দা'ব: যা বারবার করা হয়"
+        },
+        "p": [
+          {
+            "en": "The commentators who stop on da'b agree on its sense. At-Tabari gives ash-sha'n wa-l-'ada, the state of things and the habit, and notes that he has explained the word earlier in his work and will not repeat it. Al-Qurtubi gives al-'ada, habit, and he too points back to Al 'Imran, where 3:11 opens with the same words. Al-Baghawi spreads it over three nouns, the doing, the practice and the habit of Pharaoh's people. Ma'arif al-Qur'an gives habit or way, and Ibn Kathir, read below, uses the same word, 'ada.",
+            "bn": "দা'ব শব্দে যাঁরা থেমেছেন, অর্থের ব্যাপারে তাঁরা সবাই একমত। তাবারী বলেন আশ-শা'ন ওয়াল-আদা, অর্থাৎ অবস্থা ও অভ্যাস। তিনি জানিয়ে দেন, শব্দটি তিনি আগেই ব্যাখ্যা করেছেন, এখানে আর পুনরাবৃত্তি করবেন না। কুরতুবী বলেন আল-আদা, অভ্যাস। তিনিও পাঠককে ফিরিয়ে দেন সূরা আলে ইমরানে, যেখানে ৩:১১ আয়াত শুরু হয় হুবহু এই শব্দগুলো দিয়ে। বাগাভী অর্থটা ছড়িয়ে দেন তিনটি শব্দে: ফিরআউনের লোকজনের কাজ, তাদের কর্মধারা, তাদের অভ্যাস। মাআরিফুল কুরআন বলে অভ্যাস বা পথ। ইবন কাসীরও, যাঁর কথা নিচে আসছে, একই শব্দ ব্যবহার করেন: আদা।"
+          },
+          {
+            "en": "So the word does not describe a single deed. One refusal is an event; a da'b is what is done often enough to be known as someone's way. That is what lets the comparison work. Pharaoh's people and the nations before them are not brought in because one event resembles another, but because a pattern can be recognised across them. The word also carries a quiet warning: a pattern, unlike an event, can be seen forming. The rest of the verse fills the pattern in, in three steps: disbelief in the signs, the seizing, and a closing description of Allah.",
+            "bn": "তাই শব্দটা একটিমাত্র কাজের বর্ণনা নয়। একটা অস্বীকার নিছক একটা ঘটনা। দা'ব হলো সেই কাজ, যা এত বেশিবার করা হয় যে সেটাই কারও পথ বলে পরিচিত হয়ে যায়। তুলনাটা দাঁড়ায় এ কারণেই। ফিরআউনের লোকজন আর তাদের আগের জাতিগুলোকে আনা হয়েছে একটা ঘটনার সঙ্গে আরেকটা ঘটনার মিল দেখাতে নয়। আনা হয়েছে, কারণ তাদের সবার মধ্যে একই ধারা চেনা যায়। শব্দটার ভেতরে একটা নীরব সতর্কবার্তাও আছে। ঘটনা হঠাৎ ঘটে, কিন্তু ধারা গড়ে ওঠার সময় তা চোখে পড়ে। আয়াতের বাকি অংশ ধারাটাকে তিনটি ধাপে পূর্ণ করে: নিদর্শন অস্বীকার, পাকড়াও, আর শেষে আল্লাহর পরিচয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Customs in One Sentence",
+          "bn": "এক বাক্যে দুই রীতি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads da'b as the people's own conduct. The doing of these idolaters of Quraysh killed at Badr, he writes, is like the habit of Pharaoh's people, their practice and their doing, and the doing of the past nations who denied Allah's proofs and His messengers. He supports it with a report from 'Amir (ash-Sha'bi), Mujahid and 'Ata': like the doing of Pharaoh's people, like the sunan, the ways, of Pharaoh's people. Al-Baghawi says the same in his own words: the habit of these in their disbelief is like the habit of Pharaoh's people.",
+            "bn": "তাবারী দা'ব পড়েন মানুষের নিজেদের আচরণ হিসেবে। তিনি লেখেন, বদরে নিহত কুরাইশের এই মুশরিকদের কাজ ফিরআউনের লোকজনের অভ্যাসের মতো, তাদের কর্মধারা ও কাজের মতো। আর মিলে যায় অতীতের সেই জাতিগুলোর কাজের সঙ্গেও, যারা আল্লাহর প্রমাণ ও তাঁর রসূলদের মিথ্যা বলেছিল। এর সমর্থনে তিনি আমির (শা'বী), মুজাহিদ ও আতা থেকে একটি বর্ণনা আনেন: ফিরআউনের লোকজনের কাজের মতো, ফিরআউনের লোকজনের সুনান বা রীতিনীতির মতো। বাগাভীও নিজের ভাষায় একই কথা বলেন: কুফরিতে এদের অভ্যাস ফিরআউনের লোকজনের অভ্যাসের মতো।"
+          },
+          {
+            "en": "Ibn Kathir reads from the other side. These idolaters, he writes, did as the denying nations before them did, so We did with them what is Our da'b, that is, Our habit and Our sunna with their like among the deniers. The custom in his gloss is Allah's. Al-Muyassar says the same without the first-person voice: what came down on the idolaters that day is the sunna of Allah in punishing the tyrants of earlier nations, such as Pharaoh and those before him. Ma'arif al-Qur'an likewise speaks of the customary practice of Allah.",
+            "bn": "ইবন কাসীর পড়েন উল্টো দিক থেকে। তিনি লেখেন, এই মুশরিকরা তাদের আগের অস্বীকারকারী জাতিগুলোর মতোই কাজ করেছে, তাই আমি তাদের সঙ্গে তা-ই করেছি যা আমার দা'ব, অর্থাৎ তাদের মতো অস্বীকারকারীদের ব্যাপারে আমার অভ্যাস ও সুন্নাহ। তাঁর ব্যাখ্যায় রীতিটা আল্লাহর। মুয়াসসার একই কথা বলে, তবে আল্লাহর নিজের জবানিতে নয়: সেদিন মুশরিকদের উপর যা নেমেছিল, তা আগের জাতিগুলোর সীমালঙ্ঘনকারীদের শাস্তি দেওয়ার ব্যাপারে আল্লাহর সুন্নাহ, যেমন ফিরআউন ও তার আগের লোকেরা। মাআরিফুল কুরআনও বলে আল্লাহর চিরাচরিত নিয়মের কথা।"
+          },
+          {
+            "en": "The two readings do not shut each other out. At-Tabari, after describing the people's habit, adds: so We did with them as We did with those. Ibn Kathir, before naming Our da'b, begins with what the people did. Each holds both halves and leans on one, so the difference is one of emphasis, and the reader need not choose. Keep only the first half and the verse becomes a history of other people's mistakes; keep only the second and it becomes a threat with no cause. The verse joins them with a single letter, the fa of fa-akhadhahum, so He seized them.",
+            "bn": "দুটি পাঠ একটা আরেকটাকে বাতিল করে না। তাবারী মানুষের অভ্যাসের কথা বলার পর যোগ করেন: তাই আমি তাদের সঙ্গে তা-ই করেছি, যা ওদের সঙ্গে করেছিলাম। ইবন কাসীরও 'আমার দা'ব' বলার আগে শুরু করেন মানুষের কাজ দিয়ে। দুজনের ব্যাখ্যাতেই দুটো দিক আছে, শুধু জোর পড়েছে আলাদা দিকে। তাই পাঠককে একটা বেছে নিতে হয় না। শুধু প্রথম দিকটা রাখলে আয়াতটা হয়ে যায় অন্যদের ভুলের ইতিহাস। শুধু দ্বিতীয়টা রাখলে হয়ে যায় কারণহীন এক হুমকি। আয়াত দুটোকে জুড়ে দেয় একটিমাত্র অক্ষরে: ফা-আখাযাহুম শব্দের 'ফা', অর্থাৎ ফলে তিনি তাদের পাকড়াও করলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At Death, or on the Field",
+          "bn": "মৃত্যুর সময়, নাকি রণাঙ্গনে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi asks a different question: what exactly is being likened? His first answer ties the verse to the scene before it. The custom meant, he says, is the custom in punishing them at the taking of their souls and in the graves, like the custom of Pharaoh's people. On this reading 8:52 continues 8:50 directly: the striking at death is not new, and those who went before met it too. He then adds a second view, introduced with qila, it is said: these were repaid with killing and captivity, as Pharaoh's people were repaid with drowning.",
+            "bn": "কুরতুবী অন্য একটা প্রশ্ন তোলেন: ঠিক কোন জিনিসের তুলনা করা হচ্ছে? তাঁর প্রথম উত্তর আয়াতটিকে আগের দৃশ্যের সঙ্গে বেঁধে দেয়। তিনি বলেন, এখানে রীতি মানে প্রাণ কবজের সময় ও কবরে তাদের শাস্তি দেওয়ার রীতি, যেমনটা ছিল ফিরআউনের লোকজনের বেলায়। এ পাঠে ৮:৫২ সরাসরি ৮:৫০ আয়াতের ধারাবাহিকতা। মৃত্যুর সময়ের সেই আঘাত নতুন কিছু নয়, আগের লোকেরাও তার মুখোমুখি হয়েছে। এরপর তিনি দ্বিতীয় একটি মত আনেন 'কীলা', অর্থাৎ 'বলা হয়' শব্দ দিয়ে: এদের প্রতিফল দেওয়া হয়েছে হত্যা ও বন্দিত্ব দিয়ে, যেমন ফিরআউনের লোকজনকে প্রতিফল দেওয়া হয়েছিল ডুবিয়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an widens the frame to both worlds. Those who close their eyes to every warning, it says, meet the inevitable practice of Allah: punishment in this world, and the everlasting punishment of the Hereafter as well. For those before them it names 'Ad and Thamud, peoples struck by kinds of punishment that wiped them out; that identification is Ma'arif's, since the verse itself says only those before them. As-Sa'di keeps to the verse's own reach and glosses the phrase as the nations that denied, and Ibn Kathir as the earlier nations that rejected the messengers.",
+            "bn": "মাআরিফুল কুরআন ছবিটাকে দুই জগৎ পর্যন্ত ছড়িয়ে দেয়। যারা প্রতিটি সতর্কবাণীতে চোখ বন্ধ করে রাখে, তাদের জন্য আল্লাহর অনিবার্য নিয়ম হলো দুনিয়াতেও শাস্তি, আর আখিরাতে চিরস্থায়ী শাস্তি। 'তাদের আগের লোকেরা' বলতে মাআরিফ আদ ও সামূদের নাম নেয়, যাদের নানা রকম আজাব একেবারে নিশ্চিহ্ন করে দিয়েছিল। এই নাম দুটি মাআরিফের নিজের চিহ্নিতকরণ, কারণ আয়াত নিজে শুধু বলে 'তাদের আগের লোকেরা'। সা'দী আয়াতের নিজের পরিসরেই থাকেন, এর অর্থ বলেন অস্বীকারকারী জাতিগুলো। ইবন কাসীর বলেন, আগের সেই জাতিগুলো যারা রসূলদের প্রত্যাখ্যান করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certain, and Still Denying",
+          "bn": "নিশ্চিত জেনেও অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "Kafaru bi-ayati Allah: they disbelieved in the signs of Allah. What kind of disbelief was it? Al-Baghawi relays a reading from Ibn 'Abbas (RA): Pharaoh's people were certain that Musa (AS) was a prophet from Allah, and they called him a liar; so too these, to whom Muhammad ﷺ came with the truth, and they called him a liar, so Allah sent down punishment on them as He sent it down on Pharaoh's people. On this reading, what the two share is not ignorance. It is refusal set against what they already knew.",
+            "bn": "কাফারূ বি-আয়াতিল্লাহ: তারা আল্লাহর নিদর্শনগুলো অস্বীকার করেছিল। কেমন সেই অস্বীকার? বাগাভী ইবন আব্বাস (রাঃ) থেকে একটি ব্যাখ্যা আনেন। ফিরআউনের লোকজন নিশ্চিতভাবে জানত যে মূসা (আঃ) আল্লাহর নবী, তবু তারা তাঁকে মিথ্যাবাদী বলেছিল। এরাও তেমন। মুহাম্মাদ ﷺ তাদের কাছে সত্য নিয়ে এসেছিলেন, আর তারা তাঁকে মিথ্যাবাদী বলেছিল। তাই আল্লাহ ফিরআউনের লোকজনের উপর যেমন শাস্তি নামিয়েছিলেন, এদের উপরও তেমনি নামালেন। এ পাঠে দুই দলের মিল অজ্ঞতায় নয়। মিল হলো জেনেশুনে প্রত্যাখ্যানে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains how such a refusal comes to be a custom by describing what comes before the seizing. Allah gives His servants reason and understanding; around them are countless things that lead to knowing Him and His power; then He sends Books and Messengers as further warning, and the Messengers leave no stone unturned, going as far as miracles. Only when a person or a people close their eyes to all of it does the practice follow. At-Tabari names the signs in his own terms: Allah's hujaj, His proofs, and His messengers.",
+            "bn": "এমন প্রত্যাখ্যান কীভাবে রীতিতে পরিণত হয়, মাআরিফুল কুরআন তা বোঝায় পাকড়াওয়ের আগের ধাপগুলো দেখিয়ে। আল্লাহ বান্দাদের বুদ্ধি ও বোঝার ক্ষমতা দেন। চারপাশে ছড়িয়ে রাখেন অগণিত জিনিস, যা দেখে তাঁকে আর তাঁর ক্ষমতাকে চেনা যায়। তারপর বাড়তি সতর্ক করতে পাঠান কিতাব ও রসূল। রসূলরা বোঝানোর কোনো চেষ্টা বাকি রাখেন না, মুজিজা পর্যন্ত দেখান। কোনো ব্যক্তি বা জাতি যখন এর সবকিছুতে চোখ বন্ধ করে রাখে, কেবল তখনই সেই নিয়ম কার্যকর হয়। তাবারী নিদর্শনগুলোর নাম দেন নিজের ভাষায়: আল্লাহর হুজাজ, অর্থাৎ তাঁর প্রমাণসমূহ, আর তাঁর রসূলগণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cause Comes First",
+          "bn": "আগে কারণ, তারপর পাকড়াও"
+        },
+        "p": [
+          {
+            "en": "Fa-akhadhahumu Allahu bi-dhunubihim: so Allah seized them for their sins. The commentators keep the cause in view. At-Tabari: Allah punished them for denying His proofs and His messengers and for disobeying their Lord, as He punished their likes and the nations before them. Ibn Kathir: because of their sins He destroyed them, and seized them with the seizing of the Mighty, the All-Able, akhdha 'azizin muqtadir, words the Qur'an itself uses at 54:42. As-Sa'di supplies what the verb leaves unstated: He seized them with punishment. Al-Muyassar: He sent down His punishment on them because of their sins.",
+            "bn": "ফা-আখাযাহুমুল্লাহু বি-যুনূবিহিম: ফলে আল্লাহ তাদের গুনাহের কারণে তাদের পাকড়াও করলেন। তাফসীরকারেরা কারণটা চোখের সামনে রাখেন। তাবারী বলেন, আল্লাহ তাদের শাস্তি দিয়েছেন তাঁর প্রমাণ ও রসূলদের মিথ্যা বলার জন্য আর রবের নাফরমানির জন্য, যেমন শাস্তি দিয়েছিলেন তাদের মতো লোকদের আর আগের জাতিগুলোকে। ইবন কাসীর বলেন, তাদের গুনাহের কারণে তিনি তাদের ধ্বংস করেছেন, পাকড়াও করেছেন মহাপরাক্রমশালী ও ক্ষমতাবানের পাকড়াওয়ে। 'আখযা আযীযিম মুকতাদির' কথাটা কুরআনেরই, ৫৪:৪২ আয়াতে। সা'দী ক্রিয়াটির না-বলা অংশ পূরণ করেন: শাস্তি দিয়ে পাকড়াও করলেন। মুয়াসসার বলে, তাদের গুনাহের কারণে তিনি তাদের উপর শাস্তি নামিয়েছেন।"
+          },
+          {
+            "en": "Set beside 8:51, the phrase completes an argument. There the souls being taken are told: that is for what your hands sent ahead, and Allah is never unjust to His servants. Here the same reasoning reaches whole nations across history. The cause sits in their own record, and nowhere else. The small preposition bi carries the weight; Ibn Kathir's paraphrase turns it into bi-sababi dhunubihim, by reason of their sins. Nothing in the verse presents the seizing as a display of power for its own sake. The power is named only after the cause has been given.",
+            "bn": "৮:৫১ আয়াতের পাশে রাখলে কথাটা একটা যুক্তি পূর্ণ করে। সেখানে যাদের প্রাণ কবজ হচ্ছে, তাদের বলা হয়: এ তোমাদের নিজেদের হাতের আগে পাঠানো কাজের ফল, আর আল্লাহ বান্দাদের উপর কখনো জুলুম করেন না। এখানে একই যুক্তি ছড়িয়ে পড়ে ইতিহাসের গোটা জাতিগুলোর উপর। কারণটা তাদের নিজেদের আমলনামাতেই, আর কোথাও নয়। ছোট্ট অব্যয় 'বি' এখানে পুরো ভার বহন করে। ইবন কাসীর নিজের ব্যাখ্যায় একে খুলে বলেন 'বি-সাবাবি যুনূবিহিম', অর্থাৎ তাদের গুনাহের কারণে। পাকড়াওকে আয়াত কোথাও নিছক ক্ষমতার প্রদর্শনী হিসেবে দেখায় না। কারণ বলা শেষ হওয়ার পরেই কেবল ক্ষমতার কথা আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "None Outruns, None Overturns",
+          "bn": "কেউ পালাতে পারে না, ফেরাতেও না"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha qawiyyun shadidu l-'iqab: indeed Allah is Powerful and severe in penalty. Ibn Kathir glosses qawiyy with two short clauses: no overcomer overcomes Him, and no fugitive escapes Him. At-Tabari has the first and adds more: none overcomes Him and none turns back His decree; He carries out His command and executes His decree among His creation. His gloss of severe in penalty is qualified: severe in His punishment for whoever disbelieves in His signs and rejects His proofs. In at-Tabari's reading the severity has an address.",
+            "bn": "ইন্নাল্লাহা কাওয়িয়্যুন শাদীদুল ইকাব: নিশ্চয়ই আল্লাহ শক্তিমান, শাস্তিদানে কঠোর। ইবন কাসীর কাওয়ী শব্দের ব্যাখ্যা দেন দুটি ছোট বাক্যে: কোনো বিজয়ী তাঁকে পরাস্ত করতে পারে না, কোনো পলাতক তাঁর হাত ফসকে যেতে পারে না। তাবারীর কাছেও প্রথম কথাটি আছে, সঙ্গে আরও কিছু: কেউ তাঁকে পরাস্ত করতে পারে না, কেউ তাঁর ফয়সালা ফিরিয়ে দিতে পারে না। তিনি নিজের আদেশ কার্যকর করেন, সৃষ্টির মধ্যে নিজের ফয়সালা চালু করেন। 'শাস্তিদানে কঠোর' কথাটির ব্যাখ্যায় তিনি একটা শর্ত জুড়ে দেন: কঠোর তার জন্য, যে তাঁর নিদর্শন অস্বীকার করে আর তাঁর প্রমাণ প্রত্যাখ্যান করে। তাবারীর পাঠে কঠোরতার একটা নির্দিষ্ট ঠিকানা আছে।"
+          },
+          {
+            "en": "As-Sa'di glosses the strength as this: no one He means to seize can escape Him, and he then cites 11:56, there is no creature but He holds it by its forelock. Al-Muyassar adds a condition that changes how the warning reads: Powerful and never overpowered, severe in penalty to whoever disobeys Him and does not repent of his sin. The door of repentance is written into his gloss of the very word for severity. Ma'arif al-Qur'an reads the close as the reason events ran as they did: no one claiming strength and valour can, on that basis alone, get away from His punishment.",
+            "bn": "সা'দী শক্তির ব্যাখ্যা দেন এভাবে: যাকে তিনি পাকড়াও করতে চান, সে কেউ তাঁকে অক্ষম করে পালাতে পারে না। এরপর তিনি ১১:৫৬ আয়াত উদ্ধৃত করেন: এমন কোনো প্রাণী নেই, যার কপালের চুল তাঁর হাতে নয়। মুয়াসসার এমন একটা শর্ত যোগ করে, যাতে সতর্কবাণীর সুরই বদলে যায়: তিনি শক্তিমান, কেউ তাঁকে দমাতে পারে না, আর শাস্তিদানে কঠোর তার জন্য, যে তাঁর নাফরমানি করে এবং গুনাহ থেকে তওবা করে না। কঠোরতার শব্দটির ব্যাখ্যার ভেতরেই তওবার দরজা খোলা রাখা হয়েছে। মাআরিফুল কুরআন আয়াতের শেষাংশকে দেখে ঘটনাগুলোর কারণ হিসেবে: শক্তি আর বীরত্বের দাবি করে কেউ শুধু সেই জোরে তাঁর শাস্তি এড়াতে পারে না।"
+          },
+          {
+            "en": "The closing pair is not unique to this verse. 3:11 opens with the same comparison and ends, and Allah is severe in penalty, without the word qawiyy. 40:22, about peoples whose messengers came to them with clear proofs and who disbelieved, ends exactly as ours does: indeed He is Powerful and severe in penalty. The commentaries fetched here draw no lesson from these differences, and none is drawn here either. No tafsir consulted on this verse attaches a hadith to it, and none is brought.",
+            "bn": "শেষের এই জোড়া শব্দ শুধু এ আয়াতেই নেই। ৩:১১ আয়াত শুরু হয় একই তুলনা দিয়ে, আর শেষ হয় 'আল্লাহ শাস্তিদানে কঠোর' বলে, সেখানে কাওয়ী শব্দটি নেই। ৪০:২২ আয়াতে সেই জাতিগুলোর কথা, যাদের কাছে রসূলরা স্পষ্ট প্রমাণ নিয়ে এসেছিলেন আর তারা কুফরি করেছিল। সে আয়াত শেষ হয় ঠিক আমাদের আয়াতের মতো: নিশ্চয়ই তিনি শক্তিমান, শাস্তিদানে কঠোর। এখানে দেখা তাফসীরগুলো এই মিল-অমিল থেকে কোনো শিক্ষা বের করে না, তাই এখানেও করা হচ্ছে না। এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করে না, তাই কোনো হাদীস আনা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Past People, a Present Reader",
+          "bn": "অতীতের এক জাতি, আজকের পাঠক"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: Pharaoh's people, the nations before them, and, in the commentators' reading, the idolaters of Quraysh who fell at Badr. It licenses nothing against any living person or community. Nobody is given the right to cast a present-day nation, party or neighbour as Pharaoh's people, or to treat a calamity that falls on someone as this verse's sentence on them. The verse reports a judgement that Allah made and carried out; it hands no reader the means to pass another.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ঠিক ততটুকুই বর্ণনা করে, যতটুকু এর ভাষায় আছে: ফিরআউনের লোকজন, তাদের আগের জাতিগুলো, আর তাফসীরকারদের পাঠে বদরে নিহত কুরাইশের মুশরিকরা। আজকের কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো জাতি, দল বা প্রতিবেশীকে ফিরআউনের লোকজন বানানোর অধিকার কাউকে দেওয়া হয়নি। কারও উপর কোনো বিপদ নেমে এলে সেটাকে এ আয়াতের রায় বলে ধরে নেওয়ার অধিকারও কারও নেই। আয়াতটি জানায় আল্লাহর নিজের করা ও কার্যকর করা এক ফয়সালার কথা। অন্যের উপর রায় দেওয়ার উপকরণ এটি কোনো পাঠকের হাতে তুলে দেয় না।"
+          },
+          {
+            "en": "What the verse does point at is the reader's own habits. Ibn 'Abbas's reading, as al-Baghawi relays it, finds the fault in denying what one already knows to be true, and that is a habit anyone can form. Al-Muyassar keeps the door open in the same breath as the warning: the severity falls on whoever disobeys and does not repent. A practical step is to name one truth you have been shown more than once and keep setting aside, a prayer you keep delaying or a wrong you have not put right, and act on it today, before a repeated choice settles into a way.",
+            "bn": "আয়াতটি যার দিকে আঙুল তোলে, তা হলো পাঠকের নিজের অভ্যাস। বাগাভীর বর্ণনায় ইবন আব্বাসের ব্যাখ্যা দোষটা খুঁজে পায় জানা সত্যকে অস্বীকার করার মধ্যে। এমন অভ্যাস যে কারও মধ্যে গড়ে উঠতে পারে। মুয়াসসার সতর্কবাণীর সঙ্গে একই নিঃশ্বাসে দরজাটাও খোলা রাখে: কঠোরতা তার জন্য, যে নাফরমানি করে আর তওবা করে না। কাজের কথা হলো, এমন একটা সত্যের নাম নিন যা আপনাকে একাধিকবার দেখানো হয়েছে, তবু আপনি বারবার সরিয়ে রাখছেন। হতে পারে সেটা পিছিয়ে রাখা কোনো নামাজ, কিংবা এমন কোনো অন্যায় যার প্রতিকার এখনো করেননি। বারবারের সিদ্ধান্ত পথ হয়ে জমে যাওয়ার আগেই আজ সেটা নিয়ে কাজ শুরু করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "8:54": {
     "sections": [
       {
