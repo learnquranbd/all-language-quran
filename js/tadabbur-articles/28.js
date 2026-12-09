@@ -2803,6 +2803,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Clauses Before the Sea",
+          "bn": "সমুদ্রের আগে দুটি কথা"
+        },
+        "p": [
+          {
+            "en": "The preceding verse ends with Pharaoh ordering Haman to fire clay for a tower and calling Musa (AS) a liar (28:38). The next opens with the seizure: 'So We took him and his soldiers and threw them into the sea. So see how was the end of the wrongdoers' (28:40). Between them stand twelve Arabic words that narrate no event. Wa-stakbara huwa wa-junuduhu fi l-ardi bi-ghayri l-haqqi wa-zannu annahum ilayna la yurja'un: and he was arrogant, he and his soldiers, in the land, without right, and they thought that they would not be returned to Us.",
+            "bn": "আগের আয়াত শেষ হয়েছে ফেরাউনের হুকুমে। হামান যেন মাটি পুড়িয়ে তার জন্য মিনার গড়ে দেয়, আর মূসা (আঃ) নাকি মিথ্যাবাদী (২৮:৩৮)। পরের আয়াত শুরু হয় পাকড়াও দিয়ে: ‘কাজেই আমি তাকে ও তার বাহিনীকে পাকড়াও করলাম, অতঃপর তাদেরকে সমুদ্রে নিক্ষেপ করলাম। এখন দেখ, যালিমদের পরিণতি কী হয়েছিল’ (২৮:৪০)। হুকুম আর সমুদ্রের মাঝখানে বারোটি আরবি শব্দ, যাতে কোনো ঘটনার বিবরণ নেই। ওয়াসতাকবারা হুয়া ওয়া জুনূদুহু ফিল আরদি বিগাইরিল হাক্কি ওয়া যান্নূ আন্নাহুম ইলাইনা লা ইউরজাঊন: সে ও তার বাহিনী দেশে অন্যায়ভাবে অহংকার করেছিল, আর তারা ভেবেছিল যে, আমার কাছে তাদের ফিরিয়ে আনা হবে না।"
+          },
+          {
+            "en": "The verse has two clauses: how they stood in the land, and what they thought about the end. The first is conduct and the second a belief, joined by a plain wa, and. Musa's words in 28:37 end on 'Indeed, wrongdoers do not succeed', and 28:40 closes on 'the end of the wrongdoers'. This verse fills the space between warning and outcome, and this article stays there: the tower belongs to 28:38, the sea to 28:40, and the leaders inviting to the Fire to 28:41 and 28:42.",
+            "bn": "আয়াতের দুটি অংশ। প্রথম অংশ জানায়, দেশে তারা কীভাবে চলত। দ্বিতীয় অংশ জানায়, শেষ পরিণাম নিয়ে তারা কী ভাবত। প্রথমটা আচরণ, দ্বিতীয়টা বিশ্বাস, আর আয়াত দুটোকে জুড়েছে সাদামাটা ‘ওয়া’ (এবং) দিয়ে। ২৮:৩৭ আয়াতে মূসা (আঃ)-এর কথা শেষ হয়েছিল এভাবে: ‘যালিমরা কক্ষনো সাফল্য লাভ করবে না।’ আর ২৮:৪০ শেষ হয় ‘যালিমদের পরিণতি’ দিয়ে। সেই সতর্কবাণী আর তার ফলের মাঝের ফাঁকটুকু এই আয়াত ভরে দেয়। এ লেখাও সেই ফাঁকেই থাকবে। মিনারের আলোচনা ২৮:৩৮-এর, সমুদ্রের আলোচনা ২৮:৪০-এর, আর জাহান্নামের দিকে ডাকা নেতাদের আলোচনা ২৮:৪১ ও ২৮:৪২-এর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He First, Then His Soldiers",
+          "bn": "আগে সে, তারপর তার বাহিনী"
+        },
+        "p": [
+          {
+            "en": "The first verb, istakbara, is singular, and its subject is Pharaoh. Then comes huwa, he, and after it wa-junuduhu, and his soldiers. The second verb, zannu, they thought, is plural. Al-Qurtubi's gloss follows the same shape. He explains istakbara as ta'azzama, he held himself great, then explains 'he and his soldiers' with the plural ta'azzamu: they held themselves too great for faith in Musa. At-Tabari and al-Muyassar name Pharaoh and his soldiers together from their first words, and as-Sa'di writes his whole comment in the plural: istakbaru, they were arrogant.",
+            "bn": "প্রথম ক্রিয়া ‘ইসতাকবারা’ একবচন, তার কর্তা ফেরাউন। তারপর আসে ‘হুয়া’, সে। তার পরে ‘ওয়া জুনূদুহু’, আর তার বাহিনী। দ্বিতীয় ক্রিয়া ‘যান্নূ’, তারা ভেবেছিল, বহুবচন। কুরতুবীর ব্যাখ্যাও এই গড়ন মেনে চলে। ইসতাকবারার অর্থ তিনি করেন ‘তাআযযামা’, সে নিজেকে বড় ভাবল। তারপর ‘সে ও তার বাহিনী’ বোঝাতে আনেন বহুবচন ‘তাআযযামূ’: মূসা (আঃ)-এর প্রতি ঈমান আনার চেয়ে তারা নিজেদের বড় ভাবল। তাবারী আর মুয়াসসার প্রথম কথাতেই ফেরাউন ও তার বাহিনীকে একসঙ্গে ধরেন। আর সা'দী পুরো ব্যাখ্যাই লেখেন বহুবচনে: ‘ইসতাকবারূ’, তারা অহংকার করল।"
+          },
+          {
+            "en": "The soldiers are not new to the surah. In 28:6 Allah would show 'Pharaoh and Haman and their soldiers' what they had feared; 28:8 says that 'Pharaoh and Haman and their soldiers were deliberate sinners'; and 28:40 takes 'him and his soldiers' into the sea together. Each time the Qur'an counts them with him. Whatever their share in the orders, the arrogance and the false belief about the return are ascribed to them as much as to him; the verse does not pause to separate the man who commanded from those who obeyed.",
+            "bn": "সূরায় এই বাহিনী নতুন নয়। ২৮:৬ আয়াতে আল্লাহ ‘ফেরাউন, হামান ও তাদের সৈন্য বাহিনীকে’ সেই জিনিস দেখিয়ে দিতে চেয়েছেন, যার আশঙ্কা তারা করত। ২৮:৮ বলে, ‘ফেরাউন, হামান ও তাদের বাহিনীর লোকেরা তো ছিল অপরাধী।’ আর ২৮:৪০ ‘তাকে ও তার বাহিনীকে’ একসঙ্গে সমুদ্রে নিয়ে যায়। প্রতিবারই কুরআন তাদের গুনেছে তার সঙ্গে। হুকুম দেওয়ায় তাদের ভাগ যতটুকুই থাকুক, এ আয়াতে অহংকার আর ফেরা নিয়ে ভুল ধারণা, দুটোই যতটা তার, ততটা তাদেরও। কে হুকুম দিল আর কে তা মানল, সেই ভাগাভাগি করতে আয়াত এখানে থামে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Too Great to Believe",
+          "bn": "ঈমানের চেয়ে নিজেকে বড় ভাবা"
+        },
+        "p": [
+          {
+            "en": "Arrogant against what? At-Tabari answers first with a place, then with an object. Pharaoh and his soldiers held themselves too great, in the land of Egypt, to believe Musa and follow him in what he called them to: the tawhid of Allah and the acknowledgement of servanthood to Him. Al-Muyassar keeps nearly the same words but renders istakbara as ista'la, rose high. That verb shares its root, '-l-w, with 'ala in 28:4, 'Indeed, Pharaoh exalted himself in the land', the line that opens the whole story and ends, 'Indeed, he was of the corrupters.'",
+            "bn": "অহংকার কীসের বিরুদ্ধে? তাবারী আগে জায়গার কথা বলেন, তারপর বিষয়ের। ফেরাউন ও তার বাহিনী মিসর দেশে নিজেদের এত বড় ভাবল যে, মূসা (আঃ)-কে সত্য বলে মানতে আর তাঁর ডাকে সাড়া দিতে রাজি হল না। সেই ডাক ছিল আল্লাহর তাওহীদের দিকে, তাঁর বান্দা হওয়ার স্বীকৃতির দিকে। মুয়াসসারের কথাও প্রায় একই, তবে ইসতাকবারার জায়গায় সেখানে আছে ‘ইসতা'লা’, উঁচুতে চড়ে বসল। এ ক্রিয়ার ধাতু আইন-লাম-ওয়াও, আর ২৮:৪ আয়াতের ‘আলা’ শব্দের ধাতুও তা-ই: ‘ফেরাউন দেশে উদ্ধত হয়ে গিয়েছিল।’ এই আয়াত দিয়েই পুরো কাহিনির শুরু, আর তার শেষ কথা: ‘সে ছিল ফাসাদ সৃষ্টিকারী।’"
+          },
+          {
+            "en": "Ibn Kathir names conduct rather than an object: taghaw wa-tajabbaru, they transgressed and acted as tyrants, and they multiplied corruption in the land. As-Sa'di names two objects. They were arrogant over Allah's servants, whom they made taste the worst of punishment, samuhum su'a l-'adhab, the Qur'an's own phrase in 2:49 for what Pharaoh's people did to the Children of Israel. And they were arrogant over Allah's messengers and the signs they brought, which they denied, claiming that what they themselves were on was higher and better.",
+            "bn": "ইবন কাসীর বিষয়ের বদলে আচরণের নাম বলেন: ‘তাগাও ওয়া তাজাব্বারূ’, তারা সীমা ছাড়াল, জবরদস্তি চালাল, আর দেশে ফাসাদ বাড়িয়ে তুলল। সা'দী দুটি বিষয়ের নাম করেন। তারা অহংকার করেছিল আল্লাহর বান্দাদের উপর, যাদের তারা নিকৃষ্ট শাস্তির স্বাদ দিত: ‘সামূহুম সূআল আযাব’। বনী ইসরাঈলের উপর ফেরাউন গোষ্ঠীর জুলুম বোঝাতে কুরআন ২:৪৯ আয়াতে নিজেই এই কথা বলেছে। আবার তারা অহংকার করেছিল আল্লাহর রাসূলদের আর তাঁদের আনা নিদর্শনের উপর। সেগুলোকে মিথ্যা বলল, আর দাবি করল, তারা নিজেরা যার উপর আছে, সেটাই বেশি উঁচু, বেশি উত্তম।"
+          },
+          {
+            "en": "Set side by side, the answers widen the verse rather than compete over it. For at-Tabari, al-Muyassar and al-Qurtubi the arrogance is the refusal of a message; for Ibn Kathir it is a way of ruling, heavy-handed and corrupting; as-Sa'di holds both, arrogance over Allah's servants and over His messengers and their signs. None of the five contradicts another, and the verse's wording leaves room for all of it: arrogance in the land takes in what was done to its people as well as what was said to Musa.",
+            "bn": "পাশাপাশি রাখলে বোঝা যায়, এই উত্তরগুলো একে অপরের সঙ্গে লড়ে না, বরং আয়াতের পরিধি বাড়ায়। তাবারী, মুয়াসসার ও কুরতুবীর কাছে এই অহংকার এক বার্তাকে প্রত্যাখ্যান। ইবন কাসীরের কাছে তা শাসনের এক ধরন, যা জোর খাটায় আর ফাসাদ ছড়ায়। সা'দী একই ব্যাখ্যায় দুটোকেই ধরেন: আল্লাহর বান্দাদের উপর অহংকার, আর তাঁর রাসূল ও তাঁদের নিদর্শনের উপর অহংকার। পাঁচজনের কেউ অন্যজনকে খণ্ডন করেন না। আয়াতের শব্দে সবটারই জায়গা আছে। দেশে অহংকারের মধ্যে পড়ে দেশের মানুষের সঙ্গে যা করা হয়েছে তা-ও, আর মূসা (আঃ)-কে যা বলা হয়েছে তা-ও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Stand With No Proof",
+          "bn": "দলিল ছাড়া দাঁড়িয়ে থাকা"
+        },
+        "p": [
+          {
+            "en": "Bi-ghayri l-haqq, without right, gets two glosses. At-Tabari reads it as conduct: ta'addiyan wa-'utuwwan 'ala rabbihim, transgressing and acting insolently against their Lord. Al-Qurtubi gives bi-l-'udwan, by aggression, and then a sharper gloss: he had no proof to push back what Musa had brought. Al-Qurtubi does not cite 28:36 here, but the surah's own account fits his words. What they set against clear signs was a label and an appeal to their fathers: 'This is not except invented magic, and we have not heard of this among our forefathers' (28:36).",
+            "bn": "‘বিগাইরিল হাক্ক’, অন্যায়ভাবে, অধিকার ছাড়া। এর দুটি ব্যাখ্যা পাওয়া যায়। তাবারী একে আচরণ হিসেবে পড়েন: ‘তাআদ্দিয়ান ওয়া উতুওয়ান আলা রব্বিহিম’, নিজেদের রবের বিরুদ্ধে সীমালঙ্ঘন আর ঔদ্ধত্য। কুরতুবী প্রথমে বলেন ‘বিল-উদওয়ান’, আগ্রাসন দিয়ে। তারপর দেন আরও ধারালো ব্যাখ্যা: মূসা (আঃ) যা নিয়ে এসেছিলেন, তা ঠেকানোর মতো কোনো দলিল ফেরাউনের হাতে ছিল না। কুরতুবী এখানে ২৮:৩৬ আয়াতের কথা তোলেননি, তবে সূরার নিজের বর্ণনা তাঁর কথার সঙ্গে মেলে। সুস্পষ্ট নিদর্শনের জবাবে তারা দিয়েছিল একটা তকমা আর বাপদাদার দোহাই: ‘এতো অলীক যাদু মাত্র, আমাদের পূর্বপুরুষদের যামানায় এ সবের কথা তো শুনিনি’ (২৮:৩৬)।"
+          },
+          {
+            "en": "The words recur elsewhere in the Qur'an. Of 'Ad it says, 'they were arrogant upon the earth without right and said, \"Who is greater than us in strength?\"' (41:15). On the Day, those exposed to the Fire are told they are repaid 'because you were arrogant upon the earth without right' (46:20). Each time, arrogance in the land and 'without right' come as a single phrase. In the case of 'Ad a boast of strength follows it; in Pharaoh's, the soldiers are named inside it.",
+            "bn": "কুরআনের অন্য জায়গাতেও এই কথাগুলো ফিরে আসে। আদ জাতি সম্পর্কে: ‘দুনিয়াতে তারা না-হক অহংকার করেছিল, আর বলেছিল- আমাদের চেয়ে বেশি শক্তিশালী আর কে আছে?’ (৪১:১৫)। আর সেই দিন জাহান্নামের সামনে হাজির করা লোকদের বলা হবে, তাদের এই প্রতিফল ‘কেননা তোমরা দুনিয়াতে অন্যায়ভাবে অহঙ্কার করেছিলে’ (৪৬:২০)। প্রতিবারই দেশে বা দুনিয়াতে অহংকার আর ‘অন্যায়ভাবে’ আসে একসঙ্গে, একটিমাত্র বাক্যাংশে। আদের বেলায় এর পরেই আসে শক্তির বড়াই। ফেরাউনের বেলায় এর ভেতরেই আছে তার বাহিনীর নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reckoned, Fancied, or Believed",
+          "bn": "হিসাব, কল্পনা, না বিশ্বাস"
+        },
+        "p": [
+          {
+            "en": "Then the second clause, wa-zannu annahum ilayna la yurja'un. The commentators gloss zann with three different verbs. At-Tabari and al-Muyassar use hasibu, they reckoned: that after their deaths they would not be raised. Al-Qurtubi uses tawahhamu, they fancied: that there was no ma'ad, no return, and no ba'th, no raising. Ibn Kathir uses i'taqadu, they held it as belief: that there was no ma'ad and no qiyama, no Resurrection. The verbs differ in weight, from a reckoning to a fancy to a settled conviction, but none of them argues over the choice.",
+            "bn": "এরপর দ্বিতীয় অংশ: ‘ওয়া যান্নূ আন্নাহুম ইলাইনা লা ইউরজাঊন’। ‘যান্ন’ বোঝাতে তাফসীরকারেরা তিনটি আলাদা ক্রিয়া ব্যবহার করেন। তাবারী আর মুয়াসসার বলেন ‘হাসিবূ’, তারা হিসাব কষে ধরে নিল যে মৃত্যুর পর তাদের আর ওঠানো হবে না। কুরতুবী বলেন ‘তাওয়াহহামূ’, তারা কল্পনা করল যে মাআদ, মানে ফিরে যাওয়া, নেই, আর বা'স, মানে পুনরুত্থান, নেই। ইবন কাসীর বলেন ‘ই'তাকাদূ’, তারা বিশ্বাস করে বসল যে মাআদ নেই, কিয়ামত নেই। তিন ক্রিয়ার ওজন তিন রকম: কোথাও হিসাব, কোথাও কল্পনা, কোথাও পাকা বিশ্বাস। তবু শব্দ বাছাই নিয়ে তাঁদের কেউ তর্ক করেন না।"
+          },
+          {
+            "en": "At-Tabari spells out what that belief took away: no raising after death, no reward, no punishment. 'Fa-rakibu ahwa'ahum', he says, so they rode their desires, not knowing that Allah was watching for them, lahum bi-l-mirsad, and would repay them for their foul deeds. Ibn Kathir, on the same verse, cites 89:13 and 89:14: 'So your Lord poured upon them a scourge of punishment. Indeed, your Lord is in observation.' At-Tabari's word, mirsad, is the word on which 89:14 closes. One commentator paraphrases and the other cites, and both reach for the same image.",
+            "bn": "এই বিশ্বাস তাদের কাছ থেকে কী কেড়ে নিয়েছিল, তাবারী তা খুলে বলেন। মৃত্যুর পর ওঠা নেই, পুরস্কার নেই, শাস্তি নেই। তাঁর ভাষায়: ‘ফা-রাকিবূ আহওয়াআহুম’, তাই তারা খেয়ালখুশির পিঠে চড়ে বসল। তারা জানত না যে আল্লাহ তাদের উপর সতর্ক দৃষ্টি রেখে আছেন (লাহুম বিল-মিরসাদ), আর তাদের জঘন্য কাজের প্রতিফল তিনি দেবেনই। ইবন কাসীর এই আয়াতেই উদ্ধৃত করেন ৮৯:১৩ ও ৮৯:১৪: ‘অতঃপর তোমার প্রতিপালক তাদের উপর শাস্তির চাবুক হানলেন। তোমার প্রতিপালক অবশ্যই সতর্ক দৃষ্টি রাখছেন।’ তাবারীর শব্দ ‘মিরসাদ’ দিয়েই ৮৯:১৪ শেষ হয়। একজন নিজের ভাষায় বলেন, অন্যজন আয়াত তুলে আনেন, আর দুজনেই পৌঁছান একই ছবিতে।"
+          },
+          {
+            "en": "The Qur'an puts the same thought as a question in 23:115: 'Then did you think that We created you uselessly and that to Us you would not be returned?' The verb there is hasibtum, the very verb at-Tabari and al-Muyassar use to explain zann in this verse, and ilayna la turja'un differs from this verse's ending only in speaking to 'you'. In 23:115 the denial of return comes paired with a second error: the thought that life was created 'abathan, for nothing.",
+            "bn": "এই একই ভাবনাকে কুরআন ২৩:১১৫ আয়াতে প্রশ্নের আকারে রেখেছে: ‘তোমরা কি ভেবেছিলে যে, আমি তোমাদেরকে তামাশার বস্তু হিসেবে সৃষ্টি করেছি আর তোমাদেরকে আমার কাছে ফিরিয়ে আনা হবে না?’ সেখানে ক্রিয়াটি ‘হাসিবতুম’, ঠিক সেই ক্রিয়া, যা দিয়ে তাবারী আর মুয়াসসার এ আয়াতের ‘যান্ন’ বুঝিয়েছেন। আর ‘ইলাইনা লা তুরজাঊন’ এ আয়াতের শেষাংশ থেকে আলাদা কেবল এক জায়গায়: সেখানে কথা বলা হচ্ছে সরাসরি ‘তোমাদের’ সঙ্গে। ২৩:১১৫ আয়াতে ফেরা অস্বীকারের পাশে আরেকটি ভুলও জোড়া আছে: জীবন নাকি সৃষ্টি হয়েছে ‘আবাসান’, অনর্থক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Return, or Be Brought Back",
+          "bn": "ফিরে আসা, না ফিরিয়ে আনা"
+        },
+        "p": [
+          {
+            "en": "The last word has two readings. Al-Baghawi reports that Nafi', Hamza, al-Kisa'i and Ya'qub read la yarji'un, with fatha on the ya and kasra on the jim: they would not return. The rest read la yurja'un, with damma on the ya and fatha on the jim: they would not be returned. Al-Qurtubi gives the same division, adds Ibn Muhaysin, Shayba and Humayd to the first group, and describes the first reading as active and the second as passive. He also records that Abu 'Ubayd chose the passive and Abu Hatim the active.",
+            "bn": "শেষ শব্দটির দুটি কিরাআত আছে। বাগাভী জানান, নাফি', হামযা, কিসাঈ ও ইয়াকূব পড়েছেন ‘লা ইয়ারজিঊন’, ইয়া-তে যবর আর জীমে যের দিয়ে: তারা ফিরে আসবে না। বাকিরা পড়েছেন ‘লা ইউরজাঊন’, ইয়া-তে পেশ আর জীমে যবর দিয়ে: তাদের ফিরিয়ে আনা হবে না। কুরতুবীও একই ভাগ দেখান, আর প্রথম দলে যোগ করেন ইবন মুহাইসিন, শাইবা ও হুমাইদকে। তিনি বলেন, প্রথম পাঠে কাজটা তাদের নিজেদের, দ্বিতীয় পাঠে কাজটা তাদের উপর ঘটে, কর্তার নাম ছাড়া। তিনি এটাও জানান যে আবূ উবাইদ বেছে নিয়েছেন দ্বিতীয় পাঠ, আর আবূ হাতিম প্রথমটি।"
+          },
+          {
+            "en": "The two readings state one denial from two sides: in the first they deny that they would go back to Allah, in the second that anyone would bring them back. Neither al-Baghawi nor al-Qurtubi states a preference of his own, and this article keeps both. In either reading the verse speaks of Pharaoh as 'he', then ends in Allah's own voice, ilayna, to Us, and 28:40 stays in that voice: 'So We took him.' The return they denied is named by the One they would return to.",
+            "bn": "দুই কিরাআত একই অস্বীকারকে দুই দিক থেকে বলে। প্রথমটিতে তারা অস্বীকার করে যে নিজেরা আল্লাহর কাছে ফিরে যাবে, দ্বিতীয়টিতে অস্বীকার করে যে কেউ তাদের ফিরিয়ে নেবে। বাগাভী বা কুরতুবী কেউই নিজের পছন্দ জানাননি, এ লেখাও দুটোকেই রাখছে। যে পাঠই ধরুন, আয়াত ফেরাউনকে ‘সে’ বলে শুরু হয়, আর শেষ হয় আল্লাহর নিজের কণ্ঠে: ‘ইলাইনা’, আমার কাছে। ২৮:৪০ আয়াতও সেই কণ্ঠেই চলে: ‘কাজেই আমি তাকে... পাকড়াও করলাম।’ যে ফেরাকে তারা অস্বীকার করেছিল, তার কথা বলছেন তিনিই, যাঁর কাছে তাদের ফিরতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Their Daring Came From",
+          "bn": "দুঃসাহস এল কোথা থেকে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ties the two clauses together. On 'they thought that they would not be returned to Us' he writes: fa-li-dhalika tajarra'u, that is why they dared; had they known, or even supposed, that they would return to Allah, what came from them would not have come. On his reading the second clause is the ground of the first. The arrogance in the land stands on the belief that there is no return, and a mere supposition of return would have been enough to stop it. At-Tabari's 'so they rode their desires' draws the same line from the other end.",
+            "bn": "সা'দী আয়াতের দুই অংশকে এক সুতোয় বাঁধেন। ‘তারা ভেবেছিল, আমার কাছে তাদের ফিরিয়ে আনা হবে না’, এর ব্যাখ্যায় তিনি লেখেন: ‘ফা-লিযালিকা তাজাররাঊ’, এ কারণেই তারা এত দুঃসাহস দেখিয়েছিল। তারা যদি জানত, এমনকি শুধু ধারণাও করত যে আল্লাহর কাছে ফিরতে হবে, তবে তাদের হাতে যা ঘটেছে তা ঘটত না। তাঁর পাঠে দ্বিতীয় অংশটাই প্রথম অংশের ভিত। দেশে অহংকার দাঁড়িয়ে আছে এই বিশ্বাসের উপর যে, ফেরা নেই। ফেরার নিছক একটা ধারণাও তা থামিয়ে দিতে যথেষ্ট ছিল। তাবারীর ‘তাই তারা খেয়ালখুশির পিঠে চড়ে বসল’ একই রেখা টানে উল্টো প্রান্ত থেকে।"
+          },
+          {
+            "en": "Musa (AS) named the same pair himself, in answer to Pharaoh. When Pharaoh said, 'Let me kill Moses and let him call upon his Lord' (40:26), Musa replied: 'Indeed, I have sought refuge in my Lord and your Lord from every arrogant one who does not believe in the Day of Account' (40:27). In that sentence the arrogant man and the denier of the Day are a single person. What as-Sa'di draws out of this verse, a prophet said to Pharaoh's face, and the Qur'an kept both.",
+            "bn": "মূসা (আঃ) নিজেই এই জোড়ার কথা বলেছিলেন, ফেরাউনের জবাবে। ফেরাউন যখন বলল, ‘ছেড়ে দাও আমাকে, আমি মূসাকে হত্যা করব, ডাকুক সে তার রব্বকে’ (৪০:২৬), মূসা (আঃ) বললেন: ‘আমি আমার ও তোমাদের প্রতিপালকের আশ্রয় গ্রহণ করছি সকল দাম্ভিক অহংকারীদের হতে, যারা বিচার দিবসে বিশ্বাস করে না’ (৪০:২৭)। সেই বাক্যে অহংকারী আর বিচার দিবস অস্বীকারকারী একই মানুষ। সা'দী এ আয়াত থেকে যা বের করে আনেন, একজন নবী তা ফেরাউনের মুখের উপরই বলে দিয়েছিলেন। আর কুরআন দুটো কথাই রেখে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pride Weighed in a Heart",
+          "bn": "অন্তরে মাপা অহংকার"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a hadith to it. A general narration, which none of them connects to this verse, defines pride itself. Muslim records it in his Sahih (91) from 'Abdullah ibn Mas'ud (RA), that the Messenger of Allah ﷺ said: 'He who has in his heart the weight of a mustard seed of pride shall not enter Paradise. A person (amongst his hearers) said: Verily a person loves that his dress should be fine, and his shoes should be fine. He (the Holy Prophet) remarked: Verily, Allah is Graceful and He loves Grace. Pride is disdaining the truth (out of self-conceit) and contempt for the people.'",
+            "bn": "এ আয়াতের যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। তবে একটি সাধারণ বর্ণনা অহংকারের সংজ্ঞা দেয়, যাকে তাঁদের কেউই এ আয়াতের সঙ্গে জোড়েননি। মুসলিম তাঁর সহীহ গ্রন্থে (৯১) আবদুল্লাহ ইবন মাসউদ (রাঃ) থেকে বর্ণনা করেছেন, রাসূলুল্লাহ ﷺ বলেছেন: ‘যার অন্তরে অণু পরিমাণ অহংকার আছে, সে জান্নাতে প্রবেশ করবে না।’ এক ব্যক্তি বলল, ‘মানুষ তো চায় তার পোশাক সুন্দর হোক, তার জুতা সুন্দর হোক।’ তিনি বললেন, ‘আল্লাহ সুন্দর, তিনি সৌন্দর্য ভালোবাসেন। অহংকার হল সত্যকে দম্ভভরে প্রত্যাখ্যান করা আর মানুষকে তুচ্ছ জ্ঞান করা।’ (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Set beside as-Sa'di's comment, the definition falls into the same two parts. Disdaining the truth answers to the arrogance he names over Allah's messengers and their signs, and contempt for the people to the arrogance over Allah's servants. The pairing is ours, not his. It needs saying plainly that this verse describes Pharaoh and his soldiers in the time of Musa (AS). The soldiers are named with him, but the verse licenses no verdict on any army, state or people today, and gives no one a warrant to call anyone living Pharaoh or his soldiers.",
+            "bn": "সা'দীর ব্যাখ্যার পাশে রাখলে সংজ্ঞাটি একই দুই ভাগে ভাগ হয়ে যায়। সত্যকে প্রত্যাখ্যান মেলে আল্লাহর রাসূল আর তাঁদের নিদর্শনের উপর অহংকারের সঙ্গে, যার কথা তিনি বলেছেন। মানুষকে তুচ্ছ করা মেলে আল্লাহর বান্দাদের উপর অহংকারের সঙ্গে। এই জোড়া আমাদের মেলানো, সা'দীর নয়। আরেকটি কথা সোজাসুজি বলা দরকার। এ আয়াত মূসা (আঃ)-এর যুগের ফেরাউন ও তার বাহিনীর বর্ণনা। বাহিনীর নাম তার সঙ্গেই এসেছে, কিন্তু আজকের কোনো সেনাবাহিনী, রাষ্ট্র বা জাতির উপর আয়াতটি কোনো রায় দেয় না। আজ বেঁচে থাকা কাউকে ফেরাউন বা তার সৈন্য বলে দাগিয়ে দেওয়ার অনুমতিও কাউকে দেয় না।"
+          },
+          {
+            "en": "What remains is a question for the reader, and as-Sa'di's line frames it. If even a supposition of return would have held them back, then the words believers say when disaster strikes, 'Indeed we belong to Allah, and indeed to Him we will return' (2:156), are more than words for a loss. They affirm the very thing this verse says Pharaoh and his soldiers denied. Near the surah's end, 28:83 gives the home of the Hereafter 'to those who do not desire exaltedness upon the earth or corruption'. Where am I living as though I will not be returned?",
+            "bn": "বাকি থাকে পাঠকের জন্য একটা প্রশ্ন, আর সা'দীর কথাই তার কাঠামো দেয়। ফেরার নিছক ধারণাও যদি তাদের থামিয়ে দিতে পারত, তবে বিপদে পড়ে মুমিনরা যে কথা বলেন, ‘আমরা আল্লাহরই আর আমরা তাঁরই দিকে প্রত্যাবর্তনকারী’ (২:১৫৬), তা শুধু শোকের বুলি নয়। এ আয়াত বলছে ফেরাউন ও তার বাহিনী ঠিক যে জিনিস অস্বীকার করেছিল, এই কথা সেটাকেই স্বীকার করে। সূরার শেষ দিকে ২৮:৮৩ আখিরাতের ঘর রেখেছে ‘তাদের জন্য যারা পৃথিবীর বুকে ঔদ্ধত্য প্রকাশ ও বিপর্যয় সৃষ্টি করতে চায় না’। আমি কোথায় এমনভাবে চলছি, যেন আমাকে ফিরিয়ে আনা হবে না?"
+          }
+        ]
+      }
+    ]
+  },
   "28:41-42": {
     "sections": [
       {

@@ -50931,6 +50931,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Nothing you do is left unattended and no one outruns Allah; when a wrong starts to feel easy, check what you have quietly assumed about Him.",
     "lessonBn": "আপনার কোনো কাজই অলক্ষ্যে পড়ে থাকে না, আর আল্লাহকে ছাড়িয়ে কেউ পালাতে পারে না। কোনো অন্যায় সহজ লাগতে শুরু করলে দেখুন, তাঁর সম্পর্কে মনে মনে কী ধরে নিয়েছেন।"
+  },
+  "28:39": {
+    "reflectionEn": "A king and his army stand tall in a land they treat as their own. They have been shown clear signs and called to their Lord, and they answer with contempt, too great to believe and too strong to need it. The verse names the root under that height: they thought they would not be returned to Him. Take away the return and nothing is left to answer to, no reckoning, no reward, no cost, and arrogance comes easily. The verse passes no verdict on any army or ruler of today. It describes them, and then the question turns to me. Where am I living as if I will not go back to Allah? And what would I stop doing tonight if I were certain that I will?",
+    "reflectionBn": "এক রাজা আর তার বাহিনী মাথা উঁচু করে দাঁড়িয়ে আছে এমন এক দেশে, যাকে তারা নিজেদের জমিদারি ভাবে। সুস্পষ্ট নিদর্শন তারা দেখেছে, রবের দিকে ডাকও শুনেছে। জবাবে দিয়েছে তাচ্ছিল্য: ঈমান আনার পক্ষে তারা অনেক বড়, আর এর দরকারও নেই, এত শক্তি তাদের হাতে। এই উঁচু মাথার নিচে শিকড়টা কোথায়, আয়াত তা বলে দেয়। তারা ভেবেছিল, তাঁর কাছে তাদের আর ফিরিয়ে আনা হবে না। ফেরা যদি না থাকে, তবে কারও কাছে জবাবদিহিও নেই। না হিসাব, না পুরস্কার, না কোনো মাশুল। তখন অহংকার আসে খুব সহজে। আয়াতটি আজকের কোনো বাহিনী বা শাসকের উপর রায় দেয় না। এ শুধু তাদের বর্ণনা, তারপর প্রশ্নটা ঘুরে আসে আমার দিকে। কোথায় আমি এমনভাবে চলছি, যেন আল্লাহর কাছে আমাকে ফিরতে হবে না? আর ফেরাটা নিশ্চিত জানলে আজ রাতেই কোন কাজটা আমি ছেড়ে দিতাম?",
+    "pointsEn": [
+      "Where in my life do I act as though no one will ever ask me about it?",
+      "When a truth reaches me through someone I consider beneath me, do I weigh the truth or the person who brought it?",
+      "Whose orders have I followed into something wrong, telling myself the blame belongs only to the one who gave them?",
+      "How would I treat the people under my hand at home or at work if I truly expected to stand before Allah?",
+      "When I say at a loss that to Him we return, do I also let those words hold me back before I wrong someone?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন জায়গায় আমি এমনভাবে চলি, যেন এ নিয়ে কেউ কোনোদিন আমাকে কিছু জিজ্ঞেস করবে না?",
+      "যাকে আমি নিজের চেয়ে ছোট ভাবি, তার মুখ দিয়ে কোনো সত্য এলে আমি কী মাপি, সত্যটা, নাকি মানুষটাকে?",
+      "কার হুকুম মেনে আমি অন্যায়ে জড়িয়েছি, আর নিজেকে বুঝিয়েছি যে দোষ শুধু হুকুমদাতার?",
+      "আল্লাহর সামনে দাঁড়াতে হবে, এ কথা সত্যিই মানলে ঘরে বা কাজে আমার অধীন মানুষগুলোর সঙ্গে আমার আচরণ কেমন হত?",
+      "বিপদে পড়ে যখন বলি, আমরা তাঁরই কাছে ফিরে যাব, তখন কি এই কথাকে কারও উপর অন্যায় করার আগেও আমার হাত টেনে ধরতে দিই?"
+    ],
+    "lessonEn": "Arrogance grows where the return to Allah is forgotten. Keep the meeting with Him in view, and let it hold you back from looking down on the truth or on people.",
+    "lessonBn": "আল্লাহর কাছে ফেরার কথা ভুলে গেলেই অহংকার বাড়ে। তাঁর সঙ্গে সাক্ষাতের কথা চোখের সামনে রাখুন, আর সেই চিন্তাই আপনাকে সত্য বা মানুষকে তুচ্ছ করা থেকে ফিরিয়ে রাখুক।"
   }
 };
 
