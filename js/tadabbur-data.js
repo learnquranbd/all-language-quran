@@ -52329,6 +52329,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not turn your back on a call to Allah because the crowd is leaving; and if you are the one left behind, use the space for the task you were kept for.",
     "lessonBn": "ভিড় চলে যাচ্ছে বলে আল্লাহর দিকে ডাক থেকে পিঠ ফেরাবেন না। আর যদি আপনিই পেছনে থেকে যান, তবে যে কাজের জন্য রাখা হয়েছে, সেই ফাঁকা সময়টা তাতেই লাগান।"
+  },
+  "37:117": {
+    "reflectionEn": "Three words, and the gift is a Book. It comes after the rescue and the victory, given to Musa and Harun together, and it is described by a word the Qur'an uses nowhere else: mustabin, clear. The verb behind that word is used in two ways. A thing becomes clear by itself, and a person makes it out. Reading needs both. A page can be plain and still lie unread; a ruling can be obvious and still be put off. I hold a clear Book too. Is its clarity reaching me, or am I standing beside it, agreeing that it is clear, and not yet making out what it asks of me?",
+    "reflectionBn": "মাত্র তিন শব্দ, আর দানটা হলো কিতাব। উদ্ধার আর বিজয়ের পরে এটি এসেছে, মূসা ও হারূন (আঃ) দুজনকে একসঙ্গে দেওয়া হয়েছে। কিতাবটির বিশেষণ এমন এক শব্দ, যা কুরআনে আর কোথাও আসেনি: মুসতাবীন, সুস্পষ্ট। শব্দটির পেছনের ক্রিয়া দুইভাবে চলে। কোনো জিনিস নিজে থেকে স্পষ্ট হয়ে ওঠে, আবার কোনো মানুষ সেটা বুঝে নেয়। পড়ার বেলায় দুটোই লাগে। পাতা পরিষ্কার হলেও তা অপঠিত পড়ে থাকতে পারে, বিধান স্পষ্ট হলেও মানার দিনটা পিছিয়ে দেওয়া যায়। আমার হাতেও আছে এক সুস্পষ্ট কিতাব। তার স্পষ্টতা কি আমার ভেতরে পৌঁছাচ্ছে? নাকি আমি পাশে দাঁড়িয়ে মেনে নিচ্ছি যে কিতাবটা স্পষ্ট, অথচ সে আমার কাছে কী চায়, তা এখনো বুঝে নিইনি?",
+    "pointsEn": [
+      "When did I last read a passage of the Qur'an slowly enough to make out what it asks of me, not only what it says?",
+      "Which ruling is already plain to me, yet I keep treating it as unclear because acting on it would cost me something?",
+      "Do I count the Book in my hands among Allah's favours to me, as this passage counts it among His favours to Musa and Harun?",
+      "Of the guidance, the detail and the rulings a clear Book sets out, which do I tend to read past?",
+      "When something in the Book is not yet clear to me, do I go looking for its meaning, or settle for leaving it unclear?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোনো অংশ শেষ কবে এত ধীরে পড়েছি যে শুধু কী বলছে তা নয়, আমার কাছে কী চাইছে তাও বুঝে নিয়েছি?",
+      "কোন বিধানটা আমার কাছে আগে থেকেই পরিষ্কার, তবু মানতে গেলে কিছু ছাড়তে হবে বলে আমি সেটাকে অস্পষ্ট ধরে নিয়ে চলছি?",
+      "মূসা ও হারূন (আঃ)-এর প্রতি আল্লাহর অনুগ্রহের হিসাবে এ অংশ কিতাবকেও গুনেছে। আমার হাতের কিতাবকে কি আমি আমার প্রতি তাঁর অনুগ্রহের মধ্যে গুনি?",
+      "সুস্পষ্ট কিতাব যে হেদায়েত, বিশদ বিবরণ আর বিধান তুলে ধরে, তার কোনটা আমি সাধারণত পাশ কাটিয়ে পড়ে যাই?",
+      "কিতাবের কোনো কথা এখনো আমার কাছে পরিষ্কার না হলে আমি কি তার অর্থ খুঁজতে নামি, নাকি অস্পষ্ট রেখেই নিশ্চিন্ত থাকি?"
+    ],
+    "lessonEn": "A clear Book is a gift, not a guarantee. Its clarity was given; making out what it asks, and acting on it, is the reader's part.",
+    "lessonBn": "সুস্পষ্ট কিতাব এক দান, নিশ্চয়তা নয়। স্পষ্টতা আল্লাহ দিয়েছেন; সে কী চায় তা বুঝে নেওয়া আর সে অনুযায়ী চলা পাঠকের দায়িত্ব।"
   }
 };
 

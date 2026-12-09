@@ -7795,6 +7795,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:117": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Book Given to Two",
+          "bn": "দুজনের হাতে এক কিতাব"
+        },
+        "p": [
+          {
+            "en": "Wa-ataynahuma al-kitaba al-mustabin: and We gave the two of them the clear Book. In Arabic it is three words, and it stands in a run of gifts to Musa and Harun (AS) that began at 37:114 with We did certainly confer favour upon Musa and Harun. The rescue came at 37:115 and the support that let them prevail at 37:116, and this article does not retell them. Here the gift changes kind. What is given now is not safety or a win but a Book, and a word to describe it.",
+            "bn": "ওয়া আতাইনাহুমাল কিতাবাল মুসতাবীন: আর আমি তাঁদের দুজনকে দিয়েছিলাম সুস্পষ্ট কিতাব। আরবিতে মোট তিনটি শব্দ। মূসা ও হারূন (আঃ)-এর প্রতি দানের যে ধারা ৩৭:১১৪ আয়াতে শুরু হয়েছিল, এ আয়াত তারই অংশ। সেখানে বলা হয়েছিল, আমি মূসা ও হারূনের প্রতি অনুগ্রহ করেছিলাম। ৩৭:১১৫ আয়াতে এসেছে উদ্ধার, ৩৭:১১৬ আয়াতে সেই সাহায্য, যার জোরে তাঁরা বিজয়ী হন। এ লেখায় সে কাহিনি আর বলা হবে না। এখানে এসে দানের ধরন বদলে যায়। এবার যা দেওয়া হলো তা নিরাপত্তাও নয়, জয়ও নয়, বরং কিতাব, আর সঙ্গে তার পরিচয় দেওয়ার মতো একটি শব্দ।"
+          },
+          {
+            "en": "The verb is ataynā, We gave, and the pronoun for the receivers is dual: the Book went to both brothers, a point developed at 37:119 and not repeated here. The commentators restate the verb in two ways. At-Tabari keeps it: We gave Musa and Harun the Book. As-Sa'di and Ibn Kathir both turn it into sending down, inzal. As-Sa'di has Allah send the Book down upon the two of them; Ibn Kathir has Him send it down upon Musa, then cites 21:48, where both are named. None of them makes the difference a point to argue.",
+            "bn": "ক্রিয়াটি আতাইনা, আমি দিয়েছি, আর যাঁরা পেলেন তাঁদের সর্বনাম দ্বিবচন। অর্থাৎ কিতাব পেয়েছিলেন দুই ভাই-ই। এ দিকটি ৩৭:১১৯ আয়াতের আলোচনায় এসেছে, এখানে আর বলা হচ্ছে না। তাফসীরকারেরা ক্রিয়াটিকে নিজের ভাষায় বলেন দুইভাবে। তাবারী 'দেওয়া'-ই রাখেন: আমি মূসা ও হারূনকে কিতাব দিয়েছি। সা'দী আর ইবন কাসীর দুজনেই একে বলেন নাযিল করা, ইনযাল। সা'দীর ভাষায় আল্লাহ কিতাব নাযিল করেছেন তাঁদের দুজনের উপর। ইবন কাসীরের ভাষায় নাযিল করেছেন মূসার উপর, তারপর তিনি ২১:৪৮ আয়াতের উল্লেখ করেন, যেখানে দুজনেরই নাম আছে। এই পার্থক্য নিয়ে তাঁদের কেউ তর্ক তোলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Without a Rival",
+          "bn": "নামে কোনো দ্বিমত নেই"
+        },
+        "p": [
+          {
+            "en": "The verse does not name the Book. Every commentary fetched for it that glosses the verse does, and all give the same name, the Tawrah. At-Tabari's paraphrase says so outright, then backs it with a report through his own chain, Bishr from Yazid from Sa'id from Qatada, in which Qatada's whole comment on the verse is a single word: at-Tawrah. Al-Qurtubi opens his note with the same identification, and al-Baghawi ends his one line with it. As-Sa'di and Ibn Kathir each follow their description of the Book with the clause wa-huwa at-Tawrah, and it is the Tawrah.",
+            "bn": "আয়াতে কিতাবের নাম নেই। এ আয়াতের জন্য দেখা তাফসীরগুলোর মধ্যে যেগুলো আয়াতটির ব্যাখ্যা দেয়, তাদের প্রত্যেকটি নাম বলে দেয়, আর নাম একই: তাওরাত। তাবারী তাঁর ব্যাখ্যায় সরাসরি তা বলেন। তারপর নিজের সনদে একটি বর্ণনা আনেন: বিশর থেকে, তিনি ইয়াযীদ থেকে, তিনি সাঈদ থেকে, তিনি কাতাদা থেকে। সে বর্ণনায় আয়াতটি নিয়ে কাতাদার পুরো মন্তব্য মাত্র এক শব্দ: তাওরাত। কুরতুবী তাঁর আলোচনা শুরুই করেন এই পরিচয় দিয়ে, আর বাগাভী তাঁর এক লাইনের ব্যাখ্যা শেষ করেন এটি দিয়ে। সা'দী ও ইবন কাসীর দুজনেই কিতাবের বর্ণনার পরে জুড়ে দেন: ওয়া হুয়াত তাওরাত, আর সেটি হলো তাওরাত।"
+          },
+          {
+            "en": "Al-Muyassar goes a step further and writes the name into its paraphrase of the verse itself: We gave them the clear Tawrah, al-Tawrah al-bayyina. The English translation used in this app does the same with a bracket. On the identity of the Book, then, there is nothing to weigh: no fetched commentary offers a second candidate, and at-Tabari records a single report with no other view beside it. The sources fetched for this verse attach no hadith to it and give no occasion of revelation, so what follows rests on the commentators' wording.",
+            "bn": "মুয়াসসার আরও এক ধাপ এগিয়ে নামটি আয়াতের ব্যাখ্যার ভেতরেই বসিয়ে দেয়: আমি তাঁদের দিয়েছিলাম সুস্পষ্ট তাওরাত, আত-তাওরাতুল বাইয়িনা। এ অ্যাপে ব্যবহৃত ইংরেজি অনুবাদও বন্ধনীতে তাওরাতের নাম জুড়ে দিয়েছে। তাই কিতাবটি কোনটি, সে প্রশ্নে মাপজোখের কিছু নেই। সংগৃহীত কোনো তাফসীর দ্বিতীয় কোনো নাম আনে না, আর তাবারী মাত্র একটি বর্ণনা দেন, পাশে অন্য কোনো মত রাখেন না। এ আয়াতের জন্য সংগৃহীত সূত্রগুলো কোনো হাদীস এর সঙ্গে যুক্ত করে না, শানে নুযূলও বলে না। তাই সামনের আলোচনা দাঁড়িয়ে আছে কেবল তাফসীরকারদের ভাষার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Root Form Used Twice",
+          "bn": "যে রূপ এসেছে মাত্র দুবার"
+        },
+        "p": [
+          {
+            "en": "Al-mustabin comes from the root b-y-n, the root of bayan, clarity, and of mubin, clear, a word the Qur'an uses more than a hundred times. The form here is rarer: the tenth form of the verb, istabana, whose participle is mustabin. A search of the Qur'an's text with the word-by-word grammatical tagging this app draws on finds that form only twice. One is this verse. The other is 6:55: wa-kadhalika nufassilu l-ayati wa-li-tastabina sabilu l-mujrimin, and thus do We detail the verses, so that the way of the criminals becomes clear.",
+            "bn": "মুসতাবীন এসেছে ব-য়-ন ধাতু থেকে। বায়ান, মানে স্পষ্টতা, এই ধাতুরই শব্দ। মুবীন, মানে সুস্পষ্ট, তাও এখান থেকে, আর কুরআনে সে শব্দ এসেছে একশোর বেশি বার। কিন্তু এ আয়াতের রূপটি বিরল: ক্রিয়ার দশম রূপ ইসতাবানা, যা থেকে মুসতাবীন শব্দটি গড়া। এ অ্যাপ কুরআনের প্রতিটি শব্দের যে ব্যাকরণগত বিশ্লেষণ ব্যবহার করে, তা দিয়ে খুঁজলে এই রূপ মেলে মাত্র দুই জায়গায়। একটি এই আয়াত। অন্যটি ৬:৫৫: ওয়া কাযালিকা নুফাসসিলুল আয়াতি ওয়া লিতাসতাবীনা সাবীলুল মুজরিমীন, এভাবেই আমি আয়াতগুলো বিশদভাবে বর্ণনা করি, যাতে অপরাধীদের পথ স্পষ্ট হয়ে যায়।"
+          },
+          {
+            "en": "When the Qur'an calls a Book clear, the word it uses most often is mubin. Al-kitab al-mubin appears at 12:1, 26:2 and 28:2 after the opening letters, and Allah swears by it at 43:2 and 44:2. Only here, at 37:117, is a Book called al-mustabin, and the participle occurs nowhere else in the Qur'an. None of the commentators fetched for this verse remarks on the choice of form, and the article supplies no reason of its own. What can be said is that the word was used once, for the Book given to Musa and Harun (AS).",
+            "bn": "কুরআন কোনো কিতাবকে সুস্পষ্ট বললে সবচেয়ে বেশি যে শব্দটি আনে, তা মুবীন। ১২:১, ২৬:২ ও ২৮:২ আয়াতে শুরুর হরফগুলোর পরেই আছে আল-কিতাবুল মুবীন, আর ৪৩:২ ও ৪৪:২ আয়াতে আল্লাহ এর কসম করেছেন। কোনো কিতাবকে আল-মুসতাবীন বলা হয়েছে শুধু এখানে, ৩৭:১১৭ আয়াতে, আর শব্দটি কুরআনের আর কোথাও নেই। এ আয়াতের জন্য দেখা কোনো তাফসীরকার এই রূপ বেছে নেওয়ার কারণ নিয়ে কিছু বলেননি, আর এ লেখাও নিজের পক্ষ থেকে কোনো কারণ বানাবে না। এটুকু বলা যায়: শব্দটি একবারই এসেছে, মূসা ও হারূন (আঃ)-কে দেওয়া কিতাবের বেলায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clear by Itself, or Made Out",
+          "bn": "নিজে স্পষ্ট, নাকি বুঝে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the lexical side in a single sentence. After naming the Book as the Tawrah, he notes how the verb is used. One says istabana such-and-such, meaning it became clear, sara bayyinan. And one says so-and-so istabanahu, meaning a person made it out. He sets this beside tabayyana, which works the same two ways: a thing tabayyana by itself, and a person tabayyanahu. The verb, on his account, can describe what happens to a thing and also what a person does with it.",
+            "bn": "শব্দের দিকটা কুরতুবী সারেন একটিমাত্র বাক্যে। কিতাবকে তাওরাত বলে চিহ্নিত করার পর তিনি দেখান, ক্রিয়াটি কীভাবে চলে। বলা হয় ইসতাবানা কাযা, অর্থাৎ অমুক জিনিস স্পষ্ট হয়ে গেল, সারা বাইয়িনান। আবার বলা হয় ইসতাবানাহু ফুলান, অর্থাৎ অমুক লোক বিষয়টা বুঝে নিল। এর পাশে তিনি রাখেন তাবাইয়ানা ক্রিয়াটি, যা একই দুইভাবে চলে: জিনিসটি নিজে থেকে স্পষ্ট হলো, আবার কোনো লোক তা বুঝে নিল। তাঁর বর্ণনা অনুযায়ী ক্রিয়াটি বলতে পারে জিনিসটির কী হলো, আবার মানুষ জিনিসটি নিয়ে কী করল, তাও।"
+          },
+          {
+            "en": "Al-Qurtubi records both uses and stops there. He does not say which of them the participle in this verse carries, and no other commentator fetched for 37:117 takes up the question. The article leaves the matter where he left it. It would be easy to build a lesson on one use and present it as the verse's meaning; nothing in the sources supports that, so nothing here should be read as a choice between them. What his note does establish is that the verb has both uses.",
+            "bn": "কুরতুবী দুটি ব্যবহারই লিখে রাখেন, তারপর থেমে যান। এ আয়াতের শব্দটি কোন অর্থ বহন করছে, তা তিনি বলেন না। ৩৭:১১৭ আয়াতের জন্য দেখা অন্য কোনো তাফসীরকারও প্রশ্নটি তোলেননি। এ লেখাও বিষয়টি সেখানেই রাখছে, যেখানে তিনি রেখেছেন। যেকোনো একটি ব্যবহারের উপর শিক্ষা দাঁড় করিয়ে তাকে আয়াতের অর্থ বলে চালিয়ে দেওয়া সহজ। কিন্তু সূত্রে তার কোনো ভিত্তি নেই, তাই এখানকার কোনো কথাকে দুইয়ের মধ্যে বাছাই বলে পড়া ঠিক হবে না। তাঁর টীকা যা প্রতিষ্ঠা করে তা এটুকুই: ক্রিয়াটির দুটি ব্যবহারই আছে।"
+          },
+          {
+            "en": "At-Tabari reaches for the same comparison without stating it. He glosses al-mustabin with al-mutabayyin, the participle of tabayyana, the verb al-Qurtubi sets beside it. So two of the commentators explain this rare word through tabayyana, a verb the Qur'an uses far more often: one by stating the parallel, the other by putting it to work. At-Tabari then says what it is about the Book that is made clear, and his answer is taken up after the other commentators' glosses.",
+            "bn": "তাবারীও একই তুলনার দিকে যান, যদিও মুখে তা বলেন না। তিনি আল-মুসতাবীনের অর্থ করেন আল-মুতাবাইয়িন দিয়ে, যা তাবাইয়ানা ক্রিয়া থেকে গড়া। এ সেই ক্রিয়া, কুরতুবী যাকে এর পাশে রেখেছেন। অর্থাৎ দুজন তাফসীরকার এই বিরল শব্দটি বোঝান তাবাইয়ানা দিয়ে, যে ক্রিয়া কুরআনে এসেছে অনেক বেশি বার। একজন তুলনাটা সরাসরি বলেন, অন্যজন সেটা কাজে লাগান। এরপর তাবারী বলেন, কিতাবের ঠিক কোন কোন বিষয় স্পষ্ট করা হয়েছে। অন্য তাফসীরকারদের ব্যাখ্যা দেখার পরে সে উত্তরে আসা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lit, Plain, Great, Manifest",
+          "bn": "আলো, স্পষ্টতা আর মহত্ত্ব"
+        },
+        "p": [
+          {
+            "en": "The other commentators gloss the word each in a single stroke, and each takes a slightly different angle. Al-Baghawi says al-mustabin means al-mustanir, and it is the Tawrah. Mustanir comes from the root of nur, light: something lit up and giving light. His gloss carries a word about clarity over into the language of light. Al-Muyassar stays inside the verse's own root and writes al-Tawrah al-bayyina, the clear Tawrah, putting the common adjective bayyin in place of the rare participle.",
+            "bn": "অন্য তাফসীরকারেরা শব্দটির অর্থ বলেন এক টানে, আর প্রত্যেকের দেখার কোণ একটু আলাদা। বাগাভী বলেন, আল-মুসতাবীন মানে আল-মুসতানীর, আর সেটি তাওরাত। মুসতানীর এসেছে নূর, অর্থাৎ আলোর ধাতু থেকে: যা আলোয় উজ্জ্বল, যা আলো ছড়ায়। তাঁর ব্যাখ্যায় স্পষ্টতার শব্দটি গিয়ে দাঁড়ায় আলোর ভাষায়। মুয়াসসার আয়াতের নিজের ধাতুর ভেতরেই থাকে এবং লেখে আত-তাওরাতুল বাইয়িনা, সুস্পষ্ট তাওরাত। বিরল শব্দটির জায়গায় সেখানে বসেছে চেনা বিশেষণ বাইয়িন।"
+          },
+          {
+            "en": "Ibn Kathir does something else again. In the Arabic text he places the verse's word at the end of a row of descriptions: al-kitab al-'azim al-wadih al-jali al-mustabin, the great Book, plain, manifest, clear. Al-wadih and al-jali sit close to mustabin in meaning, so the row works as a gloss by accumulation, with greatness set at its head. The abridged English version compresses the row to the Clear and Mighty Book. Set beside at-Tabari's mutabayyin, the four glosses differ in angle, not in substance, and none of them argues with another.",
+            "bn": "ইবন কাসীর করেন আরেক রকম কাজ। আরবি পাঠে তিনি আয়াতের শব্দটিকে বসান এক সারি বিশেষণের শেষে: আল-কিতাবুল আযীমুল ওয়াদিহুল জালিয়্যুল মুসতাবীন, মহান কিতাব, পরিষ্কার, প্রকাশ্য, সুস্পষ্ট। ওয়াদিহ আর জালি অর্থের দিক থেকে মুসতাবীনের খুব কাছের শব্দ। তাই সারিটা কাছাকাছি অর্থের শব্দ পরপর সাজিয়ে মানে বোঝায়, আর সবার আগে বসে মহত্ত্ব। সংক্ষিপ্ত ইংরেজি সংস্করণ সারিটাকে ছেঁটে লিখেছে সুস্পষ্ট ও মহান কিতাব। তাবারীর মুতাবাইয়িনের পাশে রাখলে চারটি ব্যাখ্যার পার্থক্য দেখার কোণে, মূল কথায় নয়। কেউ কারও সঙ্গে বিরোধে যাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What at-Tabari Finds Made Clear",
+          "bn": "তাবারীর চোখে কী স্পষ্ট"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not stop at a synonym. His full gloss reads: by al-mustabin He means al-mutabayyin huda ma fihi wa-tafsiluhu wa-ahkamuhu, the Book whose guidance, in what it contains, and whose detailing and rulings are made clear. Clarity in his gloss has objects. It attaches to three things: the guidance the Book holds, the way it sets matters out, and what it rules. On his reading, then, the word describes the Book by what it contains.",
+            "bn": "তাবারী শুধু সমার্থক শব্দে থেমে থাকেন না। তাঁর পুরো ব্যাখ্যা এই: আল-মুসতাবীন বলে বোঝানো হয়েছে আল-মুতাবাইয়িন হুদা মা ফীহি ওয়া তাফসীলুহু ওয়া আহকামুহু, অর্থাৎ সেই কিতাব, যার ভেতরের হেদায়েত, যার বিশদ বিবরণ আর যার বিধান স্পষ্ট করে দেওয়া হয়েছে। তাঁর ব্যাখ্যায় স্পষ্টতা শূন্যে ঝুলে নেই, তার নির্দিষ্ট বিষয় আছে। তিনটি জিনিস স্পষ্ট: কিতাবের ভেতরের হেদায়েত, বিষয়গুলো খুলে বলার ধরন, আর তার বিধান। তাঁর পাঠে তাই শব্দটি কিতাবকে চেনায় তার ভেতরের বিষয় দিয়ে।"
+          },
+          {
+            "en": "The three need little unpacking. Huda ma fihi is the guidance contained in the Book, what it points its reader toward. Tafsil is setting out in detail, matter by matter, rather than in summary. Ahkam are its rulings. At-Tabari gives no example of any of them in the text fetched, and the article adds none of its own. The point he makes is enough for the verse: to call the Book mustabin is to say that these three were plain in it.",
+            "bn": "তিনটির কোনোটাই খুব বেশি খোলাসার দরকার রাখে না। হুদা মা ফীহি হলো কিতাবে থাকা হেদায়েত, পাঠককে সে যেদিকে পথ দেখায়। তাফসীল মানে সংক্ষেপে না সেরে বিষয় ধরে ধরে খুলে বলা। আহকাম হলো তার বিধানসমূহ। সংগৃহীত পাঠে তাবারী এগুলোর কোনো উদাহরণ দেননি, এ লেখাও নিজে থেকে কোনো উদাহরণ যোগ করছে না। আয়াতের জন্য তাঁর কথাটুকুই যথেষ্ট: কিতাবকে মুসতাবীন বলা মানে এই তিনটি জিনিস তাতে স্পষ্ট ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rulings, Admonitions, Everything Detailed",
+          "bn": "বিধান, উপদেশ, সবকিছুর বিবরণ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse as one item in a list of favours. His gloss opens: Allah mentions His favour, minna, upon His two servants and messengers, Musa and Harun, the sons of 'Imran. The items that follow are prophethood, messengership and the call to Allah, then the rescue and the victory, then the sending down of the clear Book, then the straight path. In his telling the Book sits in the same list as the rescue, counted as a favour like the others.",
+            "bn": "সা'দী আয়াতটিকে পড়েন অনুগ্রহের এক তালিকার একটি অংশ হিসেবে। তাঁর ব্যাখ্যা শুরু হয় এভাবে: আল্লাহ তাঁর দুই বান্দা ও রাসূল, ইমরানের দুই পুত্র মূসা ও হারূন (আঃ)-এর প্রতি নিজের অনুগ্রহ, মিন্নাহ, স্মরণ করাচ্ছেন। এরপর একে একে আসে নবুওয়াত, রিসালাত আর আল্লাহর দিকে দাওয়াত, তারপর উদ্ধার ও বিজয়, তারপর সুস্পষ্ট কিতাব নাযিল, তারপর সরল পথ। তাঁর বর্ণনায় কিতাব আর উদ্ধার একই তালিকায় বসে। কিতাবও গোনা হয় বাকিগুলোর মতোই এক অনুগ্রহ হিসেবে।"
+          },
+          {
+            "en": "He then says what the Book held: it is the Tawrah, in which are the rulings, the admonitions and the detailing of everything, al-ahkam wa-l-mawa'iz wa-tafsil kull shay'. Placed next to at-Tabari's gloss, the two lists overlap. Both name rulings and both name detailing, and as-Sa'di extends the detailing to everything. Where at-Tabari has guidance, as-Sa'di has admonitions, mawa'iz. The article treats them as two descriptions of one Book, each made in its author's own words, not as rival accounts to be weighed.",
+            "bn": "তারপর তিনি বলেন কিতাবে কী ছিল: সেটি তাওরাত, যাতে আছে বিধান, উপদেশ আর সব বিষয়ের বিশদ বিবরণ, আল-আহকাম ওয়াল মাওয়াইয ওয়া তাফসীলু কুল্লি শাই। তাবারীর ব্যাখ্যার পাশে রাখলে দুটি তালিকা অনেকখানি মিলে যায়। দুজনেই বিধানের কথা বলেন, দুজনেই বিশদ বিবরণের কথা বলেন, আর সা'দী বিবরণকে ছড়িয়ে দেন সব বিষয়ে। তাবারী যেখানে হেদায়েত বলেন, সা'দী সেখানে বলেন উপদেশ, মাওয়াইয। এ লেখা দুটিকে একই কিতাবের দুই বর্ণনা হিসেবে দেখে, যা প্রত্যেকে নিজের ভাষায় দিয়েছেন। এগুলো ওজন করে বাছাই করার মতো পরস্পরবিরোধী ভাষ্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Words for Musa",
+          "bn": "মূসার কিতাবে একই শব্দ"
+        },
+        "p": [
+          {
+            "en": "The same words turn up in the Qur'an's own account of what Musa (AS) was given. At 6:154: then We gave Musa the Scripture, making complete the favour upon him who did good, and as a detailing of all things, tafsilan li-kulli shay'in, and guidance and mercy. At 7:145, of the tablets: We wrote for him on the tablets something of every thing, an admonition, maw'izatan, and a detailing of all things. Guidance, admonition and detailing, the words at-Tabari and as-Sa'di use, all appear across those two verses.",
+            "bn": "মূসা (আঃ)-কে কী দেওয়া হয়েছিল, কুরআন নিজে যেখানে তা বলেছে, সেখানেও এই শব্দগুলোই পাওয়া যায়। ৬:১৫৪ আয়াতে: তারপর আমি মূসাকে কিতাব দিয়েছিলাম, যে সৎকর্ম করেছে তার প্রতি অনুগ্রহ পূর্ণ করতে, আর সব বিষয়ের বিশদ বিবরণ, তাফসীলান লিকুল্লি শাই, এবং হেদায়েত ও রহমত হিসেবে। ৭:১৪৫ আয়াতে, ফলকগুলোর কথায়: আমি তাঁর জন্য ফলকে লিখে দিয়েছিলাম সব বিষয়ের কিছু কিছু, উপদেশ, মাওইযাতান, আর সব বিষয়ের বিশদ বিবরণ। তাবারী আর সা'দী যে শব্দগুলো ব্যবহার করেন, অর্থাৎ হেদায়েত, উপদেশ আর বিশদ বিবরণ, সবই এই দুই আয়াতে আছে।"
+          },
+          {
+            "en": "Neither at-Tabari nor as-Sa'di cites these verses in the text fetched for 37:117, so the article does not say that either drew on them; the overlap is noted as a fact of the Qur'an's wording. One more verse belongs beside them. At 6:55, the only other place the root's tenth form occurs, detailing and becoming clear stand in a single sentence: thus do We detail the verses, so that the way of the criminals becomes clear. The same pairing, tafsil and the clarity of mutabayyin, sits inside at-Tabari's gloss.",
+            "bn": "সংগৃহীত পাঠে তাবারী বা সা'দী কেউই ৩৭:১১৭ আয়াতের আলোচনায় এই আয়াতগুলোর উল্লেখ করেননি। তাই এ লেখা দাবি করছে না যে তাঁরা এগুলো থেকে নিয়েছেন। মিলটা এখানে রাখা হলো কুরআনের নিজের শব্দচয়নের তথ্য হিসেবে। এর পাশে আরও একটি আয়াত রাখা যায়। ৬:৫৫ আয়াতে, যেখানে এই ধাতুর দশম রূপ আর একবারই এসেছে, বিশদ বর্ণনা আর স্পষ্ট হওয়া এক বাক্যে দাঁড়িয়ে আছে: এভাবেই আমি আয়াতগুলো বিশদভাবে বর্ণনা করি, যাতে অপরাধীদের পথ স্পষ্ট হয়ে যায়। তাবারীর ব্যাখ্যাতেও এই জোড়া আছে: তাফসীল, আর মুতাবাইয়িনের স্পষ্টতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clarity Given, Reading Owed",
+          "bn": "স্পষ্টতা দান, পড়া দায়িত্ব"
+        },
+        "p": [
+          {
+            "en": "The next verse turns from the Book to the path, And We guided them on the straight path, and what the commentators say of that path belongs to 37:118. This verse closes on the Book alone and on its one adjective. Gathered together, the sources fetched for it say three things: the Book was the Tawrah; it was given to both brothers as a favour; and it was clear, in its guidance, its detailing and its rulings, or, in al-Baghawi's word, lit up.",
+            "bn": "পরের আয়াত কিতাব থেকে পথের দিকে যায়: আর আমি তাঁদের দুজনকে সরল পথে পরিচালিত করেছিলাম। সে পথ নিয়ে তাফসীরকারদের কথা ৩৭:১১৮ আয়াতের আলোচনার বিষয়। এ আয়াত থামে শুধু কিতাবে, আর তার একমাত্র বিশেষণে। এ আয়াতের জন্য সংগৃহীত সূত্রগুলো একসঙ্গে মেলালে তিনটি কথা দাঁড়ায়। কিতাবটি তাওরাত। দুই ভাইকেই তা দেওয়া হয়েছিল অনুগ্রহ হিসেবে। আর তা ছিল সুস্পষ্ট, তার হেদায়েতে, বিশদ বিবরণে আর বিধানে, কিংবা বাগাভীর শব্দে, আলোয় উজ্জ্বল।"
+          },
+          {
+            "en": "For a reader today the verse can be held up as a measure without deciding which use of the verb it carries. Al-Qurtubi's two uses happen to name the two halves of any reading: a text that is plain, and a person who makes it out. A clear Book was a favour to Musa and Harun (AS), and a reader of the Qur'an holds a Book as well. The clarity is the gift. Whether it is made out, and then acted on, is left to whoever holds it.",
+            "bn": "ক্রিয়াটির কোন ব্যবহার এখানে, সে প্রশ্নের মীমাংসা না করেও আজকের পাঠক আয়াতটিকে নিজের মাপকাঠি হিসেবে ধরতে পারেন। কুরতুবীর দেখানো দুই ব্যবহার যেকোনো পড়ার দুই দিককে মনে করিয়ে দেয়: লেখাটা স্পষ্ট হওয়া, আর পাঠকের তা বুঝে নেওয়া। মূসা ও হারূন (আঃ)-এর জন্য সুস্পষ্ট কিতাব ছিল এক অনুগ্রহ। কুরআনের পাঠকের হাতেও আছে কিতাব। স্পষ্টতাই দান। তা বুঝে নেওয়া হবে কি না, তারপর সে অনুযায়ী আমল হবে কি না, সে দায় যার হাতে কিতাব, তার উপর।"
+          }
+        ]
+      }
+    ]
+  },
   "37:119": {
     "sections": [
       {
