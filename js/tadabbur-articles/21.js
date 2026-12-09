@@ -1903,6 +1903,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "Who the Pronoun Points To",
+          "bn": "আয়াতের ‘তারা’ কারা"
+        },
+        "p": [
+          {
+            "en": "Ya'lamu ma bayna aydihim wa ma khalfahum: He knows what is before them and what is behind them. The verse continues a reply that began two verses earlier. In 21:26 the idolaters say that the Most Merciful has taken offspring, and the answer comes at once: rather, they are honoured servants. Ibn Kathir explains that some of the Arabs believed the angels were the daughters of Allah, and Ma'arif al-Qur'an, commenting on 21:27, names the pagans of Makkah as the ones who made that claim.",
+            "bn": "ইয়া'লামু মা বাইনা আইদীহিম ওয়ামা খালফাহুম: তাদের সামনে যা আছে আর পেছনে যা আছে, তিনি জানেন। আয়াতটি এমন এক জবাবের অংশ, যার শুরু দুই আয়াত আগে। ২১:২৬ আয়াতে মুশরিকরা বলে, দয়াময় সন্তান গ্রহণ করেছেন। সঙ্গে সঙ্গে জবাব আসে: না, তারা সম্মানিত বান্দা। ইবন কাসীর ব্যাখ্যা করেন, আরবদের কিছু লোক বিশ্বাস করত ফেরেশতারা আল্লাহর কন্যা। মাআরিফুল কুরআন ২১:২৭ আয়াতের আলোচনায় জানায়, দাবিটা ছিল মক্কার মুশরিকদের।"
+          },
+          {
+            "en": "So the pronoun throughout is the angels, and the commentators say so outright. At-Tabari opens his gloss with the words 'what is before His angels'. The Muyassar speaks of the deeds of the angels, and al-Qurtubi, reaching the clause about fear, adds 'that is, the angels'. The verse then makes three statements about these servants: what Allah knows of them, what they may do on behalf of others, and what they feel before Him. Each statement takes something away from the claim that they are His children or His partners.",
+            "bn": "তাই পুরো আয়াতে ‘তারা’ মানে ফেরেশতারা, আর তাফসীরকারেরা তা খোলাখুলিই বলেন। তাবারী তাঁর ব্যাখ্যা শুরুই করেন ‘তাঁর ফেরেশতাদের সামনে যা আছে’ বলে। মুয়াসসার কথা বলে ফেরেশতাদের আমল নিয়ে, আর কুরতুবী ভয়ের অংশে এসে যোগ করেন: অর্থাৎ ফেরেশতারা। এরপর আয়াত এই বান্দাদের সম্পর্কে তিনটি কথা বলে। আল্লাহ তাদের কী জানেন, অন্যের পক্ষে তারা কী করতে পারে, আর তাঁর সামনে তাদের মনের অবস্থা কেমন। প্রতিটি কথাই তাঁর সন্তান বা শরীক হওয়ার দাবি থেকে কিছু না কিছু কেড়ে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ahead of Them, Behind Them",
+          "bn": "সামনের আর পেছনের হিসাব"
+        },
+        "p": [
+          {
+            "en": "What lies before them and what lies behind them is read in more than one way. At-Tabari takes 'before them' as what they have not yet reached, and whatever they will be saying and doing in it, and 'behind them' as what has passed before today, the ages and eras they have left behind and what they did in them. All of it, he says, is counted for them and against them, and none of it is hidden from Him. The Muyassar says much the same: no deed of the angels, earlier or later, escapes His knowledge and His reckoning.",
+            "bn": "সামনে আর পেছনে যা আছে, এর ব্যাখ্যা একাধিক। তাবারীর মতে ‘সামনে’ মানে যে সময়ে তারা এখনো পৌঁছায়নি, আর সেখানে তারা যা বলবে ও করবে। ‘পেছনে’ মানে আজকের আগে যা পেরিয়ে গেছে: যে যুগ আর কাল তারা পেছনে ফেলে এসেছে, আর সেখানে যা করেছে। তিনি বলেন, এর সবই তাদের পক্ষে ও বিপক্ষে গুনে রাখা আছে, কোনো কিছুই তাঁর কাছে গোপন নয়। মুয়াসসারও প্রায় একই কথা বলে: ফেরেশতাদের আগের বা পরের কোনো আমল আল্লাহর জ্ঞান আর হিসাবের বাইরে নয়।"
+          },
+          {
+            "en": "Others draw the line differently. At-Tabari also relays from Ibn 'Abbas, through the chain of al-'Awfi, that it means what they sent ahead and what they let slip of their deeds, a reading about their record rather than their timeline. Al-Baghawi gives 'what they have done and what they will do', then adds, under the words 'it is said', a wider reading: what was before their creation and what will be after it. As-Sa'di keeps it general, as their past and their future affairs.",
+            "bn": "অন্যরা রেখাটা টানেন অন্যভাবে। তাবারী আওফীর সূত্রে ইবন আব্বাস (রাঃ)-এর ব্যাখ্যাও আনেন: তারা যে আমল আগে পাঠিয়েছে আর যা হেলায় হারিয়েছে। এ ব্যাখ্যা সময়ের হিসাব নয়, আমলনামার হিসাব। বাগাভী বলেন, তারা যা করেছে আর যা করবে। তারপর ‘বলা হয়’ কথাটি জুড়ে আরও বিস্তৃত এক অর্থ আনেন: তাদের সৃষ্টির আগে যা ছিল আর সৃষ্টির পরে যা হবে। সা'দী কথাটা সাধারণ রাখেন: তাদের অতীত ও ভবিষ্যতের সব ব্যাপার।"
+          },
+          {
+            "en": "The readings measure different things, time in some and deeds in another, but they arrive at the same place. As-Sa'di states it: His knowledge has encompassed them, so there is no going out of His knowledge for them, just as there is no going out of His command and His governance. That is the answer to the claim. Whatever the angels are, they are known to Him completely, before and after, and a being so wholly known and so wholly governed is a servant, not a partner of the One it serves.",
+            "bn": "ব্যাখ্যাগুলো মাপে ভিন্ন ভিন্ন জিনিস, কোনোটা সময়, কোনোটা আমল। কিন্তু সবাই পৌঁছায় একই জায়গায়। সা'দী কথাটা বলেন এভাবে: আল্লাহর জ্ঞান তাদের ঘিরে রেখেছে। তাঁর আদেশ আর পরিচালনার বাইরে যেমন তাদের যাওয়ার পথ নেই, তেমনি তাঁর জ্ঞানের বাইরেও নেই। মুশরিকদের দাবির জবাব এখানেই। ফেরেশতারা যা-ই হোক, আগের-পরের সবকিছুসহ তারা তাঁর কাছে পুরোপুরি জানা। যে এভাবে পুরোপুরি জানা আর পুরোপুরি পরিচালিত, সে বান্দা। যাঁর ইবাদত সে করে, তাঁর অংশীদার সে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge Before Any Plea",
+          "bn": "সুপারিশের আগে জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "The order of the clauses is worth noticing: knowledge comes first and intercession second, and the same pairing stands in the Throne Verse. In 2:255 the question 'Who is it that can intercede with Him except by His permission?' is followed directly by 'He knows what is before them and what will be after them'. Ibn Kathir sets the clause on intercession in our verse beside that verse and beside 34:23, where intercession does not benefit with Him except for the person He permits, and he adds that many verses carry the same meaning.",
+            "bn": "আয়াতের অংশগুলোর ক্রমও লক্ষ করার মতো। আগে জ্ঞান, পরে সুপারিশ। আয়াতুল কুরসীতেও এই জুটি একসঙ্গে আছে। ২:২৫৫ আয়াতে প্রশ্ন আসে, কে আছে যে তাঁর অনুমতি ছাড়া তাঁর কাছে সুপারিশ করবে? ঠিক পরেই আসে: তাদের সামনে ও পেছনে যা আছে, তিনি জানেন। ইবন কাসীর আমাদের আয়াতের সুপারিশের অংশটিকে রাখেন ওই আয়াতের পাশে, আর ৩৪:২৩ আয়াতের পাশে। সেখানে বলা হয়েছে, তিনি যাকে অনুমতি দেন সে ছাড়া কারও পক্ষে সুপারিশ তাঁর কাছে কোনো কাজে আসে না। তিনি যোগ করেন, এ অর্থের আয়াত অনেক।"
+          },
+          {
+            "en": "The pairing makes sense. Among people, a go-between is valued for what he knows of the case or for the weight he carries with the one in charge. Neither holds here. The One who already knows all that lies before and behind His servants learns nothing new from their pleading, and needs none of them. As-Sa'di draws the link to the verse before: one of the particulars of their not preceding Him in speech is that they intercede for no one without His permission and His pleasure. Their silence until He speaks covers their pleading too.",
+            "bn": "জুটিটার মানে বোঝা কঠিন নয়। মানুষের মধ্যে মধ্যস্থতাকারীর কদর হয় দুই কারণে: ব্যাপারটা সে এমন কিছু জানে যা কর্তা জানে না, অথবা কর্তার কাছে তার নিজের একটা ওজন আছে। এখানে এর কোনোটাই খাটে না। বান্দাদের সামনে-পেছনের সবকিছু যিনি আগেই জানেন, তাদের অনুরোধ তাঁকে নতুন কিছু জানায় না, আর তাদের কাউকে তাঁর প্রয়োজনও নেই। সা'দী আগের আয়াতের সঙ্গে যোগসূত্র টানেন। তারা তাঁর আগে কথা বলে না, এরই একটা দিক হলো: তাঁর অনুমতি ও সন্তুষ্টি ছাড়া তারা কারও জন্য সুপারিশ করে না। তিনি বলার আগে তারা চুপ, আর সেই নীরবতা তাদের সুপারিশকেও বেঁধে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Whom He Has Approved",
+          "bn": "যাঁর পছন্দ, তাঁরই সিদ্ধান্ত"
+        },
+        "p": [
+          {
+            "en": "Wa la yashfa'una illa li-man irtada: and they do not intercede except for the person He has approved. Who is that person? At-Tabari relays from Ibn 'Abbas, through 'Ali ibn Abi Talha, that it means those for whom He has approved the testimony that there is no god but Allah. Al-Qurtubi reports Ibn 'Abbas as saying they are the people of that testimony, and al-Baghawi reports him as saying it is whoever said la ilaha illa llah. On this reading the approval is tied to the creed itself.",
+            "bn": "ওয়ালা ইয়াশফাঊনা ইল্লা লিমানির তাদা: তিনি যার প্রতি সন্তুষ্ট, তার জন্য ছাড়া তারা সুপারিশ করে না। কে সেই মানুষ? তাবারী আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন: যাদের জন্য তিনি ‘আল্লাহ ছাড়া কোনো ইলাহ নেই’ এই সাক্ষ্যকে পছন্দ করেছেন। কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, তারা এই সাক্ষ্যের লোক। বাগাভীর বর্ণনায় তিনি বলেন, যে লা ইলাহা ইল্লাল্লাহ বলেছে। এ ব্যাখ্যায় সন্তুষ্টি বাঁধা আছে খোদ কালিমার সঙ্গে।"
+          },
+          {
+            "en": "Mujahid reads it more broadly: for whoever He is pleased with. At-Tabari carries this from him by way of Ibn Abi Najih and of Ibn Jurayj, and al-Qurtubi and al-Baghawi each set it beside the report from Ibn 'Abbas. At-Tabari's other report from Ibn 'Abbas, through al-'Awfi, runs the same way: the angels intercede only for whoever Allah is pleased with. The Muyassar phrases it from the angels' side: they do not come forward with intercession except for those for whom Allah has approved their intercession.",
+            "bn": "মুজাহিদের ব্যাখ্যা আরও প্রশস্ত: যার প্রতি তিনি সন্তুষ্ট। তাবারী তাঁর কাছ থেকে এটি আনেন ইবন আবী নাজীহ ও ইবন জুরাইজের সূত্রে, আর কুরতুবী ও বাগাভী দুজনেই ইবন আব্বাস (রাঃ)-এর বর্ণনার পাশে এটি রাখেন। আওফীর সূত্রে তাবারীর আনা ইবন আব্বাস (রাঃ)-এর অন্য বর্ণনাও এ দিকেই যায়: আল্লাহ যার প্রতি সন্তুষ্ট, ফেরেশতারা কেবল তার জন্যই সুপারিশ করে। মুয়াসসার কথাটা বলে ফেরেশতাদের দিক থেকে: যাদের জন্য তাদের সুপারিশকে আল্লাহ পছন্দ করেছেন, তাদের ছাড়া আর কারও জন্য তারা সুপারিশ নিয়ে এগোয় না।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi place the two readings side by side without choosing, and so does this article. The difference is real: Ibn 'Abbas, in the report through 'Ali ibn Abi Talha, ties the approval to the testimony of tawhid, while Mujahid leaves its measure with Allah, whoever He is pleased with. As-Sa'di, naming neither side, states what pleases Him: He approves of no word or deed except what is done sincerely for His sake, following the Messenger ﷺ. On every reading the decision is His, made before any angel speaks.",
+            "bn": "কুরতুবী আর বাগাভী দুটি ব্যাখ্যা পাশাপাশি রাখেন, কোনোটিকে বেছে নেন না। এ লেখাও বেছে নেয় না। তবে পার্থক্যটা সত্যিকারের। আলী ইবন আবী তালহার সূত্রের বর্ণনায় ইবন আব্বাস (রাঃ) সন্তুষ্টিকে বাঁধেন তাওহীদের সাক্ষ্যের সঙ্গে। মুজাহিদ মাপকাঠি রেখে দেন আল্লাহর হাতে: যার প্রতি তিনি সন্তুষ্ট। সা'দী কোনো পক্ষের নাম না নিয়ে বলেন, কিসে তিনি সন্তুষ্ট হন: যে কথা ও আমল খাঁটিভাবে তাঁরই জন্য, আর যাতে রাসূল ﷺ-এর অনুসরণ আছে, এর বাইরে কিছুতে নয়। যে ব্যাখ্যাই ধরা হোক, সিদ্ধান্ত তাঁর, আর তা হয়ে যায় কোনো ফেরেশতা মুখ খোলার আগেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On That Day, and Now",
+          "bn": "সেদিন, আর এখনো"
+        },
+        "p": [
+          {
+            "en": "When does this intercession take place? Qatada answers in a word: on the Day of Resurrection. At-Tabari carries his gloss by way of Sa'id and by way of Ma'mar, and both have the same sense: they will not intercede on the Day of Resurrection except for whoever He has approved. Read this way, the clause looks ahead to the Day itself. On that Day the angels will plead, but only inside a boundary Allah has already drawn, and only for people He has already accepted.",
+            "bn": "এই সুপারিশ কখন? কাতাদা এক কথায় উত্তর দেন: কিয়ামতের দিন। তাবারী তাঁর ব্যাখ্যা আনেন সাঈদের সূত্রে এবং মা'মারের সূত্রে, দুটোরই অর্থ অভিন্ন: কিয়ামতের দিন তিনি যার প্রতি সন্তুষ্ট, তার জন্য ছাড়া তারা সুপারিশ করবে না। এভাবে পড়লে অংশটি তাকিয়ে আছে সেই দিনের দিকে। সেদিন ফেরেশতারা সুপারিশ করবে ঠিকই, তবে আল্লাহর আগে থেকে টেনে দেওয়া সীমার ভেতরে, আর কেবল তাদের জন্য, যাদের তিনি আগেই কবুল করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi widens the frame. The angels intercede tomorrow in the Hereafter, he says, and in this world as well, for they ask forgiveness for the believers and for those on the earth, as the revelation states. He does not name the verses in this passage, but the Qur'an says both things plainly: the bearers of the Throne and those around it ask forgiveness for those who have believed (40:7), and the angels ask forgiveness for those on earth (42:5). On his reading, their pleading for others has already begun.",
+            "bn": "কুরতুবী পরিসরটা বড় করেন। তাঁর মতে ফেরেশতারা আগামীতে আখিরাতে সুপারিশ করবে, আর এই দুনিয়াতেও করে। কারণ তারা মু'মিনদের জন্য আর পৃথিবীতে যারা আছে তাদের জন্য ক্ষমা চায়, যেমনটা কুরআনে বলা আছে। এখানে তিনি আয়াতগুলোর উল্লেখ করেন না। তবে কুরআন কথা দুটো সোজাসুজিই বলে: আরশ বহনকারী আর তার চারপাশের ফেরেশতারা মু'মিনদের জন্য ক্ষমা চায় (৪০:৭), আর ফেরেশতারা পৃথিবীবাসীর জন্য ক্ষমা চায় (৪২:৫)। তাঁর ব্যাখ্যায়, অন্যদের জন্য তাদের আবেদন এখনই শুরু হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Angels Have Interceded",
+          "bn": "ফেরেশতারা সুপারিশ করেছে"
+        },
+        "p": [
+          {
+            "en": "For the Hereafter, al-Qurtubi points to Sahih Muslim 'and others' without giving a number. We located the matching wording at Muslim 183, the long hadith of Abu Sa'id al-Khudri about the Day of Resurrection, in which the believers plead for their brethren in the Fire. Near its end comes this sentence: 'Then Allah, Exalted and Great, would say: The angels have interceded, the apostles have interceded and the believers have interceded, and no one remains (to grant pardon) but the Most Merciful of the mercifuls.' Muslim placed it in his Sahih and gives it no separate grading.",
+            "bn": "আখিরাতের সুপারিশের ব্যাপারে কুরতুবী সহীহ মুসলিম ‘ও অন্যান্য গ্রন্থের’ দিকে ইঙ্গিত করেন, কোনো নম্বর দেন না। মিলে যাওয়া শব্দগুলো আমরা পেয়েছি মুসলিম ১৮৩ নম্বরে। এটি কিয়ামতের দিন নিয়ে আবু সাঈদ খুদরী (রাঃ)-এর দীর্ঘ হাদীস, যেখানে মু'মিনরা জাহান্নামে থাকা তাদের ভাইদের জন্য আবেদন জানায়। শেষের দিকে আছে এই বাক্য: ‘তখন মহিমান্বিত মহান আল্লাহ বলবেন: ফেরেশতারা সুপারিশ করেছে, নবীরা সুপারিশ করেছে, মু'মিনরা সুপারিশ করেছে, এখন দয়ালুদের শ্রেষ্ঠ দয়ালু ছাড়া আর কেউ বাকি নেই’ (আমাদের অনুবাদ)। মুসলিম এটি তাঁর সহীহ গ্রন্থে রেখেছেন, আলাদা কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "Two cautions keep the sentence in its place. The hadith does not mention this verse; it is a general narration about intercession on the Day, not a report attached to 21:28, and al-Qurtubi cites it only to show that the angels do intercede. And in it, as in the verse, the angels plead within limits, and after them it is the Most Merciful Himself who acts. As-Sa'di draws the doctrinal point from the verse alone: it is among the proofs that intercession is real and that the angels intercede, once He permits it and approves the person they plead for.",
+            "bn": "দুটি সতর্কতা বাক্যটিকে তার জায়গায় রাখে। হাদীসটিতে এ আয়াতের উল্লেখ নেই। এটি কিয়ামতের দিনের সুপারিশ নিয়ে সাধারণ বর্ণনা, ২১:২৮ আয়াতের সঙ্গে জুড়ে বর্ণিত নয়। কুরতুবী এটি আনেন শুধু এটুকু দেখাতে যে ফেরেশতারা সত্যিই সুপারিশ করবে। আর সেখানেও, আয়াতের মতোই, ফেরেশতাদের সুপারিশ সীমার ভেতরে। তাদের পরে কাজ করেন দয়াময় নিজে। আকীদার কথাটি সা'দী টানেন শুধু আয়াত থেকেই: সুপারিশ যে সত্য এবং ফেরেশতারা যে সুপারিশ করে, এ আয়াত তার অন্যতম দলিল। তবে তা তখনই, যখন তিনি অনুমতি দেন আর যার জন্য সুপারিশ, তার প্রতি সন্তুষ্ট হন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Secure From His Plan",
+          "bn": "তাঁর কৌশল থেকে নির্ভয় নয়"
+        },
+        "p": [
+          {
+            "en": "Wa hum min khashyatihi mushfiqun: and they, from fear of Him, are apprehensive. Ibn Kathir glosses min khashyatihi as from fear of Him and dread of Him. At-Tabari spells out both halves. They are in fear of Allah and on guard lest His punishment fall upon them, and mushfiqun means wary: careful not to disobey Him or go against His command and His prohibition. The Muyassar says the same in fewer words. Their fear is not only a feeling; it shows itself as constant watchfulness over obedience.",
+            "bn": "ওয়াহুম মিন খাশইয়াতিহী মুশফিকূন: আর তারা তাঁর ভয়ে সন্ত্রস্ত। ইবন কাসীর মিন খাশইয়াতিহী-র অর্থ করেন: তাঁর ভয় ও আতঙ্ক থেকে। তাবারী দুটো দিকই খুলে বলেন। তারা আল্লাহকে ভয় করে, আর সাবধান থাকে যেন তাঁর শাস্তি তাদের উপর নেমে না আসে। মুশফিকূন মানে সতর্ক: তাঁর নাফরমানি থেকে, তাঁর আদেশ-নিষেধের বিরুদ্ধে যাওয়া থেকে তারা সজাগ। মুয়াসসারও অল্প কথায় একই কথা বলে। তাদের ভয় শুধু মনের অনুভূতি নয়। তা প্রকাশ পায় আনুগত্যের ব্যাপারে সারাক্ষণের সতর্কতায়।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi gloss mushfiqun with the same phrase: kha'ifun la ya'manuna makrahu, afraid, not feeling safe from His makr. The phrase needs care. The Qur'an uses it of Allah in 7:99, after asking whether the people of the towns felt secure from His punishment coming by night or by day: no one feels secure from the plan of Allah except the losing people. The verb of feeling secure there shares its root with theirs. So the phrase does not mean the angels suspect Him of wrong. It means they never treat their nearness as a guarantee.",
+            "bn": "কুরতুবী আর বাগাভী মুশফিকূন-এর অর্থ দেন একই কথায়: খাইফূনা লা ইয়া'মানূনা মাকরাহু, তারা ভীত, তাঁর মাকর থেকে নিজেদের নিরাপদ ভাবে না। কথাটা সাবধানে বোঝা দরকার। কুরআন ৭:৯৯ আয়াতে শব্দটি আল্লাহর ক্ষেত্রে ব্যবহার করেছে। তার আগে প্রশ্ন রাখা হয়েছে, জনপদের লোকেরা কি রাতে বা দিনে তাঁর শাস্তি আসা থেকে নিজেদের নিরাপদ ভেবেছিল? তারপর বলা হয়েছে: ক্ষতিগ্রস্ত সম্প্রদায় ছাড়া আল্লাহর কৌশল থেকে কেউ নির্ভয় হয় না। সেখানে নিরাপদ ভাবার ক্রিয়াটি আর তাঁদের ব্যবহৃত ক্রিয়াটি একই ধাতুর। অর্থাৎ ফেরেশতারা আল্লাহর ব্যাপারে অন্যায়ের সন্দেহ করে, এমন নয়। তারা নিজেদের নৈকট্যকে কখনো নিশ্চয়তার সনদ ধরে নেয় না।"
+          },
+          {
+            "en": "As-Sa'di describes the same fear from the inside: afraid and trembling, they have humbled themselves before His majesty, and their faces are lowered before His might and His beauty. Here the argument of the passage closes. The idolaters made the angels into daughters and partners; the verse shows them as servants who are fully known, who plead only where He has approved, and who stand in awe of Him. The beings the idolaters raised to divinity are themselves afraid of Him, and their fear is the clearest sign of what they are.",
+            "bn": "সা'দী একই ভয়কে দেখান ভেতর থেকে: তারা ভীত, কম্পিত। তাঁর প্রতাপের সামনে তারা মাথা নুইয়েছে, তাঁর পরাক্রম আর সৌন্দর্যের সামনে তাদের মুখ অবনত। এখানে এসে পুরো যুক্তি পূর্ণ হয়। মুশরিকরা ফেরেশতাদের বানিয়েছিল কন্যা ও শরীক। আয়াত দেখায়, তারা বান্দা: তাঁর কাছে পুরোপুরি জানা, তিনি যেখানে সন্তুষ্ট শুধু সেখানেই সুপারিশকারী, আর তাঁর সামনে ভয়ে বিনত। মুশরিকরা যাদের ইলাহের আসনে বসিয়েছিল, তারা নিজেরাই তাঁকে ভয় করে। তারা আসলে কী, এই ভয়ই তার সবচেয়ে স্পষ্ট প্রমাণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near, Yet Never Presuming",
+          "bn": "কাছের, তবু নিশ্চিন্ত নয়"
+        },
+        "p": [
+          {
+            "en": "The next verse, 21:29, completes the reply: whoever of them should say 'I am a god besides Him', him We would recompense with Hell. Ibn Kathir notes that this is a conditional sentence whose condition need not ever happen, and sets it beside 43:81 and 39:65, which are built the same way; that verse is its own subject. What must be said plainly here is this: these verses describe the idolaters of that time who called the angels daughters of Allah, and they license nothing against any living person or community.",
+            "bn": "পরের আয়াত ২১:২৯ জবাবটি সম্পূর্ণ করে: তাদের মধ্যে যে বলবে, তিনি ছাড়া আমিই ইলাহ, তাকে আমি প্রতিফল দেব জাহান্নাম। ইবন কাসীর মন্তব্য করেন, এটি শর্তবাচক বাক্য, আর শর্তটি কখনো ঘটতেই হবে এমন নয়। তিনি এর পাশে রাখেন ৪৩:৮১ ও ৩৯:৬৫ আয়াত, যেগুলোর গঠনও এমনই। সে আয়াতের আলোচনা আলাদা। এখানে যা সোজাসুজি বলা দরকার: এ আয়াতগুলো সেই সময়ের মুশরিকদের কথা বলে, যারা ফেরেশতাদের আল্লাহর কন্যা বলত। আজকের কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এগুলো কোনো কিছুরই অনুমতি দেয় না।"
+          },
+          {
+            "en": "What the verse leaves with the reader is hope and fear held together. Intercession is real, as as-Sa'di says, but it cannot be bought, borrowed or claimed through a connection; it reaches only those Allah is pleased with. The commentators name what that pleasure rests on: the testimony that there is no god but Allah, in Ibn 'Abbas's report, and sincere deeds that follow the Messenger ﷺ, in as-Sa'di's words. And the fear that keeps the angels watchful is no sign of distance from Him. The honoured servants of 21:26 are the ones who do not feel safe.",
+            "bn": "আয়াতটি পাঠকের হাতে রেখে যায় আশা আর ভয়, দুটো একসঙ্গে। সা'দী যেমন বলেন, সুপারিশ সত্য। কিন্তু তা কেনা যায় না, ধার করা যায় না, কারও সঙ্গে সম্পর্কের জোরে দাবিও করা যায় না। তা পৌঁছায় কেবল তাদের কাছে, যাদের প্রতি আল্লাহ সন্তুষ্ট। এই সন্তুষ্টি কিসের উপর দাঁড়িয়ে, তাফসীরকারেরা তা বলে দেন: ইবন আব্বাস (রাঃ)-এর বর্ণনায় ‘আল্লাহ ছাড়া কোনো ইলাহ নেই’ এই সাক্ষ্য, আর সা'দীর ভাষায় রাসূল ﷺ-এর অনুসরণে খাঁটি আমল। আর যে ভয় ফেরেশতাদের সজাগ রাখে, তা তাঁর থেকে দূরত্বের চিহ্ন নয়। ২১:২৬ আয়াতের সম্মানিত বান্দারাই নিজেদের নিরাপদ ভাবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "21:30": {
     "sections": [
       {

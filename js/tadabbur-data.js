@@ -48513,6 +48513,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an holds your honour, but only for the one who acts on it; read it as a Book about you and let it change what you do.",
     "lessonBn": "কুরআনে আপনার মর্যাদা আছে, তবে তা কেবল তার জন্য যে এর উপর আমল করে। একে নিজের কথা বলা কিতাব হিসেবে পড়ুন, আর তা আপনার কাজ বদলে দিক।"
+  },
+  "21:28": {
+    "reflectionEn": "The idolaters called the angels daughters of God, as though nearness to Him made them family. This verse answers with three plain facts. Allah knows everything that lies ahead of the angels and everything behind them; nothing in them is hidden from Him or independent of Him. They intercede only for someone He is already pleased with, so their pleading follows His approval and never overrides it. And these honoured servants are themselves wary and afraid of Him. If they do not feel safe, what of me? I cannot buy a hearing with Allah through anyone's name. I can only work to be among those He is pleased with, and keep both my fear and my hope awake.",
+    "reflectionBn": "মুশরিকরা ফেরেশতাদের বলত আল্লাহর কন্যা, যেন তাঁর কাছের হলেই তাঁর পরিবারের সদস্য হয়ে যায়। এ আয়াত জবাব দেয় তিনটি সাদা কথায়। ফেরেশতাদের সামনে যা আছে আর পেছনে যা আছে, সবই আল্লাহ জানেন। তাদের কিছুই তাঁর অজানা নয়, কিছুই তাঁর থেকে স্বাধীন নয়। তারা সুপারিশ করে কেবল তার জন্য, যার প্রতি তিনি আগে থেকেই সন্তুষ্ট। তাদের সুপারিশ চলে তাঁর সন্তুষ্টির পেছনে পেছনে, কখনো তা ডিঙিয়ে নয়। আর এই সম্মানিত বান্দারা নিজেরাই তাঁর ভয়ে সন্ত্রস্ত, সদা সতর্ক। তারাই যদি নিজেদের নিরাপদ না ভাবে, আমার অবস্থা কী? কারও নামের জোরে আল্লাহর দরবারে জায়গা কেনা যায় না। আমি শুধু চেষ্টা করতে পারি, তিনি যাদের প্রতি সন্তুষ্ট তাদের দলে থাকতে, আর ভয় ও আশা দুটোকেই জাগিয়ে রাখতে।",
+    "pointsEn": [
+      "Whose name, family or connection have I quietly counted on to cover for me before Allah, instead of seeking His pleasure myself?",
+      "If His honoured servants stay wary of disobeying Him, where has my own sense of safety grown careless?",
+      "He knows what lies ahead of me and what I have left behind; does that change what I plan for tomorrow?",
+      "When I hope that someone will intercede for me, am I also working to be someone He is pleased with?",
+      "Has my fear of Allah drawn me closer to Him in humility, or have I let it fade into presumption?"
+    ],
+    "pointsBn": [
+      "কার নাম, কোন বংশ বা কোন সম্পর্কের উপর আমি চুপচাপ ভরসা করে বসে আছি যে আল্লাহর কাছে সে আমাকে বাঁচিয়ে দেবে, অথচ নিজে তাঁর সন্তুষ্টি খুঁজছি না?",
+      "তাঁর সম্মানিত বান্দারা যদি তাঁর নাফরমানি থেকে সারাক্ষণ সতর্ক থাকে, তাহলে আমার নিশ্চিন্ত ভাব কোথায় কোথায় গাফিলতিতে গড়িয়েছে?",
+      "আমার সামনে যা আছে আর যা পেছনে ফেলে এসেছি, সবই তিনি জানেন। এ কথা কি আগামীকালের পরিকল্পনায় কোনো বদল আনে?",
+      "কেউ আমার জন্য সুপারিশ করবে, এই আশা যখন করি, তখন কি এমন মানুষ হওয়ার চেষ্টাও করি যার প্রতি তিনি সন্তুষ্ট?",
+      "আল্লাহর ভয় কি আমাকে বিনয়ের সঙ্গে তাঁর কাছে টেনে নিয়েছে, নাকি সে ভয় ফিকে হয়ে নিশ্চিন্ত অহংকারে পরিণত হয়েছে?"
+    ],
+    "lessonEn": "No one wins a hearing with Allah over His head; even the angels intercede only for those He approves, and they fear Him. Seek His pleasure, and never feel safe.",
+    "lessonBn": "আল্লাহকে ডিঙিয়ে কেউ তাঁর কাছে সুপারিশ পায় না; ফেরেশতারাও সুপারিশ করে কেবল তাঁর পছন্দের মানুষের জন্য, আর তারাও তাঁকে ভয় করে। তাঁর সন্তুষ্টি খুঁজুন, আর কখনো নিজেকে নিরাপদ ভাববেন না।"
   }
 };
 
