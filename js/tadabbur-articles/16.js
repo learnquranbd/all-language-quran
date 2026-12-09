@@ -1655,6 +1655,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked What Came Down",
+          "bn": "কী নাযিল হলো, সেই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Wa-idha qila lahum madha anzala rabbukum: and when it is said to them, what has your Lord sent down? The them is the group just described. At-Tabari names them as those of the idolaters who do not believe in the Hereafter, and al-Qurtubi as those whose hearts deny the resurrection, carrying 16:22 forward. The verse before, 16:23, said that Allah knows what they conceal and what they declare. Here is something they declared aloud. Their answer is two words, qalu asatiru al-awwalin: they said, legends of the former peoples.",
+            "bn": "ওয়া ইযা কীলা লাহুম মাযা আনযালা রাব্বুকুম: আর যখন তাদের বলা হয়, তোমাদের রব কী নাযিল করেছেন? এই 'তাদের' হলো ঠিক আগে যাদের কথা এসেছে। তাবারী বলেন, এরা মুশরিকদের সেই দল, যারা আখিরাতে ঈমান রাখে না। কুরতুবী ১৬:২২-এর ধারাবাহিকতা ধরে বলেন, এরা তারা, যাদের অন্তর পুনরুত্থান অস্বীকার করে। ঠিক আগের আয়াত ১৬:২৩ জানিয়েছে, তারা যা গোপন করে আর যা প্রকাশ করে, আল্লাহ সবই জানেন। এখানে তাদের প্রকাশ্যে বলা একটা কথা উঠে এল। জবাব মাত্র দুই শব্দের, কালু আসাতীরুল আওয়ালীন: তারা বলল, পূর্ববর্তীদের কল্পকাহিনি।"
+          },
+          {
+            "en": "Al-Qurtubi reads the reply as half a sentence. Asatiru, he says, is the predicate of a subject that has been left out, and he supplies it: what He sent down is legends of the former peoples. Filled out that way, the reply keeps the question's own verb and then empties it. Ibn Kathir describes the speakers as turning away from the answer and gives their sense as: He sent down nothing. The reflection on 16:30 sets this reply beside the believers' khayran and explains the case endings, so that contrast is not repeated here.",
+            "bn": "কুরতুবীর মতে জবাবটা আধখানা বাক্য। আসাতীরু শব্দটি এমন এক উদ্দেশ্যের বিধেয়, যা বাক্য থেকে বাদ পড়েছে। তিনি সেটা পূরণ করে দেন: তিনি যা নাযিল করেছেন, তা পূর্ববর্তীদের কল্পকাহিনি। এভাবে পূর্ণ করলে দেখা যায়, জবাবে প্রশ্নের ক্রিয়াটাই রাখা হয়েছে, কিন্তু ভেতরটা ফাঁকা করে দেওয়া হয়েছে। ইবন কাসীর বলেন, তারা জবাব এড়িয়ে মুখ ফিরিয়ে নিয়েছিল, আর তাদের কথার মর্ম ছিল: তিনি কিছুই নাযিল করেননি। মুমিনদের 'খাইরান' জবাবের পাশে এই জবাবকে রেখে শব্দের শেষের স্বরচিহ্নের পার্থক্য ১৬:৩০-এর আলোচনায় বোঝানো হয়েছে। এখানে তা আর নতুন করে বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Accounts of the Asker",
+          "bn": "প্রশ্নকারী কে, তিন বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Who put the question? The verse uses the passive, qila, it was said, and the commentators fill the gap differently. Al-Qurtubi opens with a report introduced by it is said, naming an-Nadr b. al-Harith as the one who said it and adding that the verse came down about him. He had gone out to al-Hira and bought the tales of Kalila wa Dimna, and he would read them to Quraysh and say: what Muhammad ﷺ reads to his companions is only legends of the ancients, meaning it is not sent down by our Lord.",
+            "bn": "প্রশ্নটা কে করেছিল? আয়াতে আছে কর্মবাচ্য 'কীলা', বলা হয়, তাই প্রশ্নকারীর নাম নেই। তাফসীরকারেরা এই ফাঁক ভরেছেন ভিন্ন ভিন্নভাবে। কুরতুবী শুরু করেন 'বলা হয়' দিয়ে আনা একটি বর্ণনায়। তাতে নাদর ইবনুল হারিসকে কথাটার বক্তা বলা হয়েছে, আর বলা হয়েছে আয়াতটি তাকে নিয়েই নাযিল হয়। সে হীরায় গিয়ে কালীলা ওয়া দিমনার কাহিনি কিনে এনেছিল। তারপর কুরাইশদের সেগুলো পড়ে শোনাত আর বলত: মুহাম্মাদ ﷺ তাঁর সাথীদের যা পড়ে শোনান, তা পূর্ববর্তীদের কল্পকাহিনি ছাড়া কিছু নয়। অর্থাৎ তা আমাদের রবের নাযিল করা নয়।"
+          },
+          {
+            "en": "Al-Qurtubi does not say which half of the exchange that report fills, though the story he attaches has an-Nadr giving the reply. His second view, again introduced with it is said, makes the believers the askers: they put the question to the deniers as a test, and the deniers answered asatir al-awwalin, so confessing their own denial. At-Tabari, through Qatada, places the scene on a road. Some idolaters of the Arabs sat on the path of those coming to the Prophet ﷺ, and when a believer passed on his way to him, they told him: legends of the ancients.",
+            "bn": "কথোপকথনের কোন অংশে নাদরকে ধরা হচ্ছে, কুরতুবী তা স্পষ্ট করেননি। তবে সঙ্গে যে কাহিনি দিয়েছেন, তাতে জবাবটা নাদরের মুখে। তাঁর দ্বিতীয় মতটিও 'বলা হয়' দিয়ে শুরু। এ মতে প্রশ্ন করেছিল মুমিনরা, অস্বীকারকারীদের যাচাই করার জন্য। তারা জবাবে আসাতীরুল আওয়ালীন বলে নিজেদের অস্বীকারের কথা নিজেরাই মেনে নিল। তাবারী কাতাদার সূত্রে দৃশ্যটা রাখেন একটা রাস্তার উপর। আরবের কিছু মুশরিক নবী ﷺ-এর কাছে আসা লোকদের পথে বসে থাকত। কোনো মুমিন তাঁর কাছে যাওয়ার পথে পাশ দিয়ে গেলে তারা তাকে বলত: পূর্ববর্তীদের কল্পকাহিনি।"
+          },
+          {
+            "en": "Al-Baghawi identifies them as the idolaters of Makka who divided its mountain roads among themselves, ready for when a pilgrim asked. His verb, iqtasamu, comes from the same root as al-muqtasimin in 15:90, and a reader of that surah will recognise the picture. None of the texts consulted presents any of these accounts as settled, so none is settled here. The report of envoys arriving in the season, and Ma'arif al-Qur'an's remark that the Qur'an left the asker unnamed on purpose, are given in the reflection on 16:30.",
+            "bn": "বাগাভীর বর্ণনায় এরা মক্কার মুশরিক। হাজিরা কিছু জিজ্ঞেস করলে জবাব দেওয়ার জন্য তারা মক্কার পাহাড়ি পথগুলো নিজেদের মধ্যে ভাগ করে নিয়েছিল। তাঁর ব্যবহৃত ক্রিয়া ইকতাসামূ, আর ১৫:৯০ আয়াতের আল-মুকতাসিমীন একই ধাতু থেকে এসেছে। সে সূরার পাঠক ছবিটা চিনে নেবেন। এখানে দেখা কোনো তাফসীর এসব বর্ণনার কোনোটিকে মীমাংসিত বলে দেখায়নি, তাই এখানেও কারও পক্ষ নেওয়া হলো না। মৌসুমে আসা দূতদের বর্ণনা আর প্রশ্নকারীর নাম কুরআন ইচ্ছা করেই খোলা রেখেছে বলে মাআরিফুল কুরআনের মন্তব্য, দুটোই ১৬:৩০-এর আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lines Written by the Ancients",
+          "bn": "আগের লোকদের লিখে রাখা কথা"
+        },
+        "p": [
+          {
+            "en": "What are asatir? At-Tabari's paraphrase puts the reply this way: what was sent down is what the ancients before us set down in lines, of falsehoods. His verb, sattarahu, shares the root of asatir, s-t-r, to write in lines, and the reflection on 6:25 follows that root further. He then gives two early glosses. Ibn Abbas (RA), in a report at-Tabari carries, says: the tales of the ancients. Qatada says: the tales of the ancients and their falsehood. One gloss stops at old stories; the other adds that they are false.",
+            "bn": "আসাতীর জিনিসটা কী? তাবারী জবাবটা নিজের ভাষায় এভাবে বলেন: যা নাযিল হয়েছে, তা আমাদের আগের লোকদের সারি বেঁধে লিখে রাখা অসার কথা। তাঁর ব্যবহৃত ক্রিয়া সাত্তারাহু আর আসাতীর একই ধাতু স-ত-র থেকে এসেছে, যার অর্থ সারি বেঁধে লেখা। এ ধাতুর কথা ৬:২৫-এর আলোচনায় আরও বিস্তারে এসেছে। এরপর তাবারী দুটি প্রাচীন ব্যাখ্যা আনেন। তাঁর আনা এক বর্ণনায় ইবন আব্বাস (রাঃ) বলেন: পূর্ববর্তীদের কাহিনি। কাতাদা বলেন: পূর্ববর্তীদের কাহিনি আর তাদের অসার কথা। প্রথম ব্যাখ্যা পুরোনো গল্পেই থেমে যায়, দ্বিতীয়টি যোগ করে যে সেগুলো মিথ্যাও।"
+          },
+          {
+            "en": "The other commentators divide along the same two words. Al-Baghawi joins them: their tales and their falsehoods. The Muyassar has the deniers say, lying, that he brought nothing but the stories of earlier peoples and their falsehoods. Al-Qurtubi puts the weight on the second: al-abatil wa-t-turrahat, falsehoods and trifles, and notes that he has already discussed the word in al-An'am. So asatir can lean towards old and borrowed, or towards false and idle, and most of the glosses hold both together.",
+            "bn": "বাকি তাফসীরকারেরাও এই দুই অর্থের মধ্যেই ভাগ হয়েছেন। বাগাভী দুটোকে একসঙ্গে রাখেন: তাদের কাহিনি আর তাদের অসার কথা। মুয়াসসারে অস্বীকারকারীরা মিথ্যা বানিয়ে বলে, তিনি আগের লোকদের গল্প আর তাদের অসার কথা ছাড়া কিছুই আনেননি। কুরতুবী জোর দেন দ্বিতীয়টির উপর: আল-আবাতীল ওয়াত-তুররাহাত, মিথ্যা আর বাজে কথা। তিনি জানান, শব্দটির আলোচনা আগেই সূরা আনআমে করে এসেছেন। ফলে আসাতীর কখনো পুরোনো আর ধার করা অর্থের দিকে ঝোঁকে, কখনো মিথ্যা আর অসার অর্থের দিকে। বেশির ভাগ ব্যাখ্যা দুটোকেই একসঙ্গে ধরে রাখে।"
+          },
+          {
+            "en": "As-Sa'di draws out what the charge implied. In their mouths, he says, it meant a lie that Muhammad ﷺ invented against Allah, nothing but the stories of the ancients which people pass along generation after generation, some of them true and some false. On his reading the complaint was not chiefly that every story was untrue. It was about origin: whatever the Qur'an contained, they claimed, it came from people and not from their Lord. And origin was exactly what the question had asked about.",
+            "bn": "অভিযোগটার ভেতরে কী ছিল, সা'দী তা খুলে দেখান। তাঁর মতে তাদের মুখে কথাটার মানে ছিল: এ এক মিথ্যা, যা মুহাম্মাদ ﷺ আল্লাহর নামে বানিয়েছেন। এ আসলে পূর্ববর্তীদের কাহিনি ছাড়া কিছু নয়, যা মানুষ এক প্রজন্ম থেকে আরেক প্রজন্মে হাতবদল করে চলেছে। তার কিছু সত্য, কিছু মিথ্যা। এই পাঠে আপত্তির মূল কথা প্রতিটি কাহিনিকে মিথ্যা বলা নয়, আপত্তিটা উৎস নিয়ে। তাদের দাবি ছিল, কুরআনে যা-ই থাক, তা এসেছে মানুষের কাছ থেকে, তাদের রবের কাছ থেকে নয়। অথচ প্রশ্নটা ছিল ঠিক এই উৎস নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Labels, One Settled",
+          "bn": "অনেক নাম, শেষে একটি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads asatir al-awwalin as a claim about source: what is recited to us is taken from the books of earlier people. He sets 25:5 beside it, where the same words grow into a description of method: legends of the former peoples which he has had written down, and they are dictated to him morning and evening. In his reading the deniers were not reporting what they had found in the revelation. They were inventing against the Messenger ﷺ, saying things that were, in his words, various and contradictory, and all of them false.",
+            "bn": "ইবন কাসীর আসাতীরুল আওয়ালীনকে উৎস সম্পর্কে একটা দাবি হিসেবে পড়েন: আমাদের সামনে যা তিলাওয়াত করা হয়, তা আগের লোকদের কিতাব থেকে নেওয়া। এর পাশে তিনি রাখেন ২৫:৫, যেখানে একই কথা আরও এগিয়ে কাজের পদ্ধতির বিবরণ হয়ে যায়: পূর্ববর্তীদের কল্পকাহিনি, যা সে লিখিয়ে নিয়েছে, আর সকাল-সন্ধ্যা তাকে তা পড়ে শোনানো হয়। তাঁর পাঠে অস্বীকারকারীরা ওহিতে কী পেয়েছে তার খবর দিচ্ছিল না। তারা রাসূল ﷺ-এর নামে মিথ্যা বানাচ্ছিল। তাঁর ভাষায় তাদের কথাগুলো ছিল নানা রকম, একটা আরেকটার উল্টো, আর সবগুলোই বাতিল।"
+          },
+          {
+            "en": "For that he cites 25:9: see how they strike likenesses for you, so they have strayed and cannot find a way. He draws a principle from it: whoever leaves the truth errs, whatever he says. Then he lists what they used to call the Prophet ﷺ: a sorcerer, a poet, a soothsayer, a madman. The list itself shows what he means by contradictory. The labels cannot all be true of one man at once, and none of them is the same charge as copying from old books.",
+            "bn": "এর সমর্থনে তিনি আনেন ২৫:৯: দেখো, তারা তোমার জন্য কেমন সব উপমা বানায়! ফলে তারা পথ হারিয়েছে, আর কোনো পথ খুঁজে পাবে না। এখান থেকে তিনি একটা নীতি টানেন: যে সত্য থেকে বেরিয়ে যায়, সে যা-ই বলুক, ভুলই বলে। এরপর তিনি গুনে দেখান, তারা নবী ﷺ-কে কী কী বলত: জাদুকর, কবি, গণক, পাগল। 'পরস্পরবিরোধী' বলতে তিনি কী বোঝান, তালিকাটাই তা বুঝিয়ে দেয়। একই মানুষের বেলায় সবগুলো একসঙ্গে সত্য হতে পারে না। আর কোনোটাই পুরোনো কিতাব থেকে নকল করার অভিযোগের সঙ্গে মেলে না।"
+          },
+          {
+            "en": "Ibn Kathir says their matter finally came to rest on what their elder, al-Walid b. al-Mughira al-Makhzumi, devised for them, and he quotes 74:18 to 74:24: he thought and measured ... then frowned and scowled, then turned back in pride and said, this is nothing but magic yu'thar. Ibn Kathir glosses yu'thar as passed on and retold, and says they then dispersed holding to his word and opinion. Asatir al-awwalin and sihr yu'thar make the same move. Both deny the Qur'an an origin with Allah by giving it a past among people.",
+            "bn": "ইবন কাসীর বলেন, শেষ পর্যন্ত তাদের ব্যাপারটা স্থির হয় তাদের মুরব্বি ওয়ালীদ ইবনুল মুগীরা আল-মাখযূমীর বানানো কথায়। তিনি ৭৪:১৮ থেকে ৭৪:২৪ উদ্ধৃত করেন: সে চিন্তা করল, হিসাব কষল... তারপর ভ্রু কোঁচকাল, মুখ বিকৃত করল, তারপর অহংকারে পিঠ ফিরিয়ে বলল, এ তো চলে আসা জাদু ছাড়া কিছু নয়। ইবন কাসীর 'ইউ'সার' শব্দের ব্যাখ্যা দেন: যা এক মুখ থেকে আরেক মুখে বর্ণিত হয়ে আসে। তিনি জানান, এরপর তারা তার কথা আর মত মেনে নিয়েই যার যার পথে চলে যায়। আসাতীরুল আওয়ালীন আর সিহরুন ইউ'সার একই কাজ করে। দুটোই কুরআনকে মানুষের মধ্যে একটা অতীত দিয়ে দেয়, আর এভাবে আল্লাহর কাছ থেকে আসার কথাটা অস্বীকার করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gift Met With Scorn",
+          "bn": "নিয়ামতের জবাবে তাচ্ছিল্য"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di frames the verse as news of how severe the idolaters' denial of Allah's signs was. He hears the question as an invitation. They were being asked about the Qur'an and the revelation, which he calls the greatest blessing Allah has bestowed on His servants: what do you say about it? Do you thank Allah for this blessing and acknowledge it, or do you deny it and resist? Put that way, the question already holds a choice between gratitude and ingratitude, and the reply shows which one they took.",
+            "bn": "সা'দী আয়াতটিকে দেখেন মুশরিকদের অস্বীকার কতটা তীব্র ছিল, তার খবর হিসেবে। প্রশ্নটার মধ্যে তিনি শোনেন একটা আহ্বান। তাদের জিজ্ঞেস করা হচ্ছিল কুরআন আর ওহি নিয়ে, যাকে তিনি বলেন বান্দাদের উপর আল্লাহর দেওয়া সবচেয়ে বড় নিয়ামত। এ বিষয়ে তোমাদের কথা কী? এই নিয়ামতের শুকরিয়া আদায় করবে আর তা স্বীকার করবে, নাকি অকৃতজ্ঞ হয়ে জেদ ধরবে? এভাবে দেখলে প্রশ্নের ভেতরেই কৃতজ্ঞতা আর অকৃতজ্ঞতার মধ্যে বেছে নেওয়ার সুযোগ ছিল। তারা কোনটা বেছে নিল, জবাবই তা বলে দেয়।"
+          },
+          {
+            "en": "Their answer, he says, was the ugliest and most tasteless of answers. He adds a closing line that matters for what follows: they said this, and called their followers to it. Ma'arif al-Qur'an, whose comment covers 16:24 to 16:33 together, draws the same link. The deniers, it says, refused to acknowledge that any word of Allah had really been revealed and dismissed the Qur'an as tales of people from early ages, and by telling others so they led them astray as well. The next verse, 16:25, takes up that consequence.",
+            "bn": "সা'দীর ভাষায় তাদের জবাব ছিল সবচেয়ে কুৎসিত আর সবচেয়ে বিস্বাদ জবাব। শেষে তিনি এমন একটি কথা যোগ করেন, যা পরের আয়াতের জন্য জরুরি: তারা এ কথা বলেছে, আর নিজেদের অনুসারীদেরও এর দিকে ডেকেছে। মাআরিফুল কুরআন ১৬:২৪ থেকে ১৬:৩৩ পর্যন্ত একসঙ্গে আলোচনা করে, আর সেখানেও একই যোগসূত্র টানে। তার কথায়, অস্বীকারকারীরা মানতেই রাজি ছিল না যে আল্লাহর কোনো বাণী সত্যিই নাযিল হয়েছে। কুরআনকে তারা প্রাচীন যুগের লোকদের গল্প বলে উড়িয়ে দিত, আর অন্যদের তা বলে তাদেরও পথভ্রষ্ট করত। পরের আয়াত ১৬:২৫ সেই পরিণতির কথাই তোলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to Whoever Passed By",
+          "bn": "যে-ই পাশ দিয়ে যেত, তাকেই"
+        },
+        "p": [
+          {
+            "en": "Set side by side, the reports share one feature: the reply is never kept to oneself. In al-Qurtubi's story it is read out to Quraysh. In Qatada's it is said to each believer on the road. In al-Baghawi's it waits at the mountain passes for any pilgrim who asks. As-Sa'di says they called their followers to it. A label is easy to carry and easy to hand on, far easier than the reading it replaces, and that is why it travels. Whoever receives it is spared the trouble of reading, and loses the chance as well.",
+            "bn": "বর্ণনাগুলো পাশাপাশি রাখলে একটা মিল চোখে পড়ে: জবাবটা কেউ নিজের কাছে রেখে দেয়নি। কুরতুবীর কাহিনিতে তা কুরাইশদের পড়ে শোনানো হয়। কাতাদার বর্ণনায় রাস্তা দিয়ে যাওয়া প্রত্যেক মুমিনকে বলা হয়। বাগাভীর বর্ণনায় তা পাহাড়ি পথের মুখে অপেক্ষা করে, যে হাজিই জিজ্ঞেস করুক তার জন্য। সা'দী বলেন, তারা অনুসারীদের এর দিকে ডেকেছিল। তকমা বয়ে বেড়ানো সহজ, অন্যের হাতে তুলে দেওয়াও সহজ, যে পড়াশোনার জায়গা সে দখল করে তার চেয়ে অনেক সহজ। এ জন্যই তা দূরে ছড়ায়। যে তা পায়, পড়ার কষ্ট থেকে সে রেহাই পায়, কিন্তু পড়ার সুযোগটাও হারায়।"
+          },
+          {
+            "en": "16:25 names the cost: they will bear their own burdens in full on the Day of Resurrection, and some of the burdens of those they misguide without knowledge. That verse will have its own reflection, and the detail belongs there. In his comment on it, Ibn Kathir's abridged English cites the narration on calling to guidance or to misguidance, which the reflection on 16:88 quotes from Muslim. None of the tafsirs consulted for this verse attaches a hadith to 16:24 itself, so what is said here rests on the verse and its commentators.",
+            "bn": "এর মূল্য কী, ১৬:২৫ তা জানিয়ে দেয়: কিয়ামতের দিন তারা নিজেদের বোঝা পুরোপুরি বহন করবে, আর যাদের তারা না জেনে পথভ্রষ্ট করেছে, তাদের বোঝারও কিছু অংশ। সে আয়াতের আলাদা আলোচনা হবে, বিস্তারিত কথা সেখানেই মানায়। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ সে আয়াতের আলোচনায় হিদায়াত বা গোমরাহির দিকে ডাকার হাদীসটি উল্লেখ করে। ১৬:৮৮-এর আলোচনায় সেটি মুসলিম থেকে উদ্ধৃত হয়েছে। এখানে দেখা কোনো তাফসীর ১৬:২৪ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই এখানকার কথা দাঁড়িয়ে আছে আয়াত আর তাফসীরকারদের উপরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Record, Not a Roll Call",
+          "bn": "বিবরণ, নামের তালিকা নয়"
+        },
+        "p": [
+          {
+            "en": "The same phrase recurs across the Qur'an. In 6:25 the deniers say it when they come to dispute; in 23:83 it follows their doubt that the dead will be raised; in 46:17 a son says it to his believing parents; and 25:5 adds that it is written down and dictated morning and evening. Here it answers a plain question. 6:25 and 46:17 have their own reflections. Together they show one dismissive phrase reused in very different settings, never with an argument attached.",
+            "bn": "একই কথা কুরআনের নানা জায়গায় ফিরে আসে। ৬:২৫ আয়াতে অস্বীকারকারীরা বিতর্ক করতে এসে এ কথা বলে। ২৩:৮৩ আয়াতে কথাটা আসে মৃতরা আবার উঠবে কি না, সেই সন্দেহের পরে। ৪৬:১৭ আয়াতে এক ছেলে তা বলে তার মুমিন বাবা-মাকে। আর ২৫:৫ যোগ করে, এগুলো লিখিয়ে নেওয়া হয়, সকাল-সন্ধ্যা পড়ে শোনানো হয়। এখানে কথাটা এসেছে একটা সোজা প্রশ্নের জবাবে। ৬:২৫ আর ৪৬:১৭-এর আলাদা আলোচনা আছে। একসঙ্গে পড়লে দেখা যায়, তাচ্ছিল্যের একই বুলি ভিন্ন ভিন্ন পরিস্থিতিতে ফিরে এসেছে, কোথাও কোনো যুক্তি সঙ্গে নিয়ে নয়।"
+          },
+          {
+            "en": "A word on limits. The verse describes what certain deniers in Makka said, in the settings the commentators report, and the verses after it describe what awaits them. It licenses nothing against any living person or community. It gives no one the right to pin the label of these deniers on a neighbour, a colleague, or anyone today who doubts or rejects the Qur'an. The verse records the deniers' answer; what it asks of its reader is an honest answer of their own to the same question.",
+            "bn": "সীমার কথাও বলে রাখা দরকার। আয়াতটি বর্ণনা করে, তাফসীরকারদের জানানো পরিস্থিতিতে মক্কার কিছু অস্বীকারকারী কী বলেছিল। পরের আয়াতগুলো জানায় তাদের জন্য কী অপেক্ষা করছে। আয়াতটি কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। আজ যে কুরআন নিয়ে সন্দেহ করে বা তা অস্বীকার করে, এমন প্রতিবেশী, সহকর্মী বা অন্য কারও গায়ে এই অস্বীকারকারীদের তকমা সেঁটে দেওয়ার অধিকারও কাউকে দেয় না। আয়াত তাদের জবাবটা লিখে রেখেছে। পাঠকের কাছে তার চাওয়া একই প্রশ্নের একটা সৎ জবাব, পাঠকের নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Old Stories, Sent Down Now",
+          "bn": "পুরোনো কাহিনি, আজকের বার্তা"
+        },
+        "p": [
+          {
+            "en": "There is a quieter form of the same reply. Much of the Qur'an does tell of earlier peoples: Nuh, Hud and Salih (AS) and their nations, and, in the very next verse, 16:26, those before whose building Allah struck at its foundations. A reader can come to such passages as familiar history, known since childhood, and pass over them. No one in that state says asatir al-awwalin. Yet the effect can be close: the account is heard as being about them, back then, rather than as sent down to me, now.",
+            "bn": "একই জবাবের একটা নীরব রূপও আছে। কুরআনের অনেকটা জুড়েই আগের জাতিগুলোর কথা: নূহ, হূদ ও সালিহ (আঃ) আর তাঁদের কওম, আর ঠিক পরের আয়াত ১৬:২৬-এ তারা, যাদের ইমারত আল্লাহ ভিত থেকে উপড়ে ফেলেছিলেন। পাঠক এসব অংশে আসতে পারেন ছোটবেলা থেকে জানা ইতিহাসের মতো করে, আর পাশ কাটিয়ে চলে যেতে পারেন। এমন অবস্থায় কেউ মুখে আসাতীরুল আওয়ালীন বলে না। তবু ফল প্রায় একই দাঁড়াতে পারে। বিবরণটা কানে আসে তাদের কথা হিসেবে, সেই আমলের কথা হিসেবে, আমার কাছে আজ নাযিল হওয়া কথা হিসেবে নয়।"
+          },
+          {
+            "en": "The deniers' reply cost them nothing, because it did not require them to open anything. That is its warning for a believer too. Every opinion held about a surah never read closely, every summary repeated without checking, is a small borrowed label. As-Sa'di heard in the question a choice between thanks and denial. Thanks for a book begins with reading it, slowly enough to learn what it actually says before saying anything about it.",
+            "bn": "অস্বীকারকারীদের জবাবে তাদের কোনো খরচ হয়নি, কারণ সেজন্য কিছু খুলে পড়তে হয়নি। মুমিনের জন্যও এখানে একটা সতর্কবার্তা আছে। যে সূরা কখনো মন দিয়ে পড়িনি, তার সম্পর্কে পুষে রাখা প্রতিটি ধারণা, যাচাই না করে আওড়ানো প্রতিটি সারকথা, এক একটা ছোট ধার করা তকমা। সা'দী প্রশ্নটার মধ্যে শুনেছিলেন শুকরিয়া আর অস্বীকারের মধ্যে বাছাই। কোনো কিতাবের শুকরিয়া শুরু হয় তা পড়া থেকে, এতটা ধীরে পড়া, যাতে কিছু বলার আগে জানা যায় সেখানে আসলে কী আছে।"
+          },
+          {
+            "en": "The verse also leaves a responsibility with whoever answers. In Qatada's account the believer on the road was on his way to the Prophet ﷺ, and the label was put in his path. When someone asks us about the Qur'an, our answer travels in a similar way and shapes what the listener does next. Before passing on what we think a passage says, it is worth reading it again. A truthful answer, given with care, is what the mindful offered in 16:30.",
+            "bn": "আয়াতটি জবাবদাতার কাঁধেও একটা দায় রেখে যায়। কাতাদার বর্ণনায় রাস্তার সেই মুমিন যাচ্ছিলেন নবী ﷺ-এর কাছে, আর তকমাটা রাখা হয়েছিল তাঁর পথের উপর। কেউ যখন আমাদের কাছে কুরআন সম্পর্কে জানতে চায়, আমাদের জবাবও এভাবে এগিয়ে যায়, আর শ্রোতা এরপর কী করবে তা গড়ে দেয়। কোনো অংশ সম্পর্কে নিজের ধারণা অন্যকে বলার আগে অংশটা আরেকবার পড়ে নেওয়া ভালো। যত্ন নিয়ে দেওয়া সত্য জবাবই ১৬:৩০-এর মুত্তাকীরা দিয়েছিলেন।"
+          }
+        ]
+      }
+    ]
+  },
   "16:26": {
     "sections": [
       {

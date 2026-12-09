@@ -46737,6 +46737,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call on the One who creates. Whatever else you are tempted to rely on was itself made, and needs Him in order to exist just as you do.",
     "lessonBn": "যিনি সৃষ্টি করেন, তাঁকেই ডাকুন। আর যার উপর ভরসা করতে মন চায়, সে নিজেও বানানো, আপনার মতোই টিকে থাকার জন্য তাঁর মুখাপেক্ষী।"
+  },
+  "16:24": {
+    "reflectionEn": "Someone stops you on the road and asks a plain question: what has your Lord sent down? The people in this verse could have said nothing, or admitted they did not know. Instead they reached for a label: legends of the former peoples, old stories passed from hand to hand. The label cost no effort and needed no reading. It answered nothing, yet it could be handed to the next traveller who asked. I am not them, but I know the shortcut. I can file an ayah under stories I already know and walk past it. When the Qur'an speaks of peoples long gone, do I hear only history, or a message sent down to me?",
+    "reflectionBn": "পথে কেউ আপনাকে থামিয়ে সোজা একটা প্রশ্ন করল: তোমাদের রব কী নাযিল করেছেন? এ আয়াতের লোকেরা চুপ থাকতে পারত, কিংবা বলতে পারত, জানি না। তা না করে তারা একটা তকমা লাগিয়ে দিল: পূর্ববর্তীদের কল্পকাহিনি, হাতে হাতে ঘোরা পুরোনো গল্প। এ তকমার জন্য কোনো খাটুনি লাগেনি, কিছু পড়ারও দরকার হয়নি। প্রশ্নের জবাব এতে কিছুই মেলেনি, তবু পরের পথিক জিজ্ঞেস করলে তার হাতেও এটা ধরিয়ে দেওয়া যেত। আমি তাদের দলের নই, কিন্তু এই সহজ রাস্তাটা আমার চেনা। কোনো আয়াতকে 'এ গল্প তো জানা' বলে তাকে তুলে রেখে পাশ কাটিয়ে যাওয়া আমার পক্ষেও সম্ভব। কুরআন যখন অতীতের জাতিগুলোর কথা বলে, আমি কি শুধু ইতিহাস শুনি, নাকি আমার কাছে পাঠানো বার্তা?",
+    "pointsEn": [
+      "When I recite the Qur'an's accounts of earlier peoples, do I treat them as history I already know, or as words sent down to me today?",
+      "Is there a verse I dismissed with a quick label before I had really read it?",
+      "If someone asked me today what my Lord has sent down, what would I say, and would the way I live back up my answer?",
+      "Which opinion about the Qur'an did I take on without checking it myself, and have I passed it on to others in the same way?",
+      "Which passage could I read slowly this week, so that I answer from the text and not from what I have heard about it?"
+    ],
+    "pointsBn": [
+      "কুরআনে আগের জাতিগুলোর যে বিবরণ আছে, তিলাওয়াতের সময় আমি কি সেগুলোকে জানা ইতিহাস ভাবি, নাকি আজ আমার কাছে নাযিল হওয়া কথা হিসেবে শুনি?",
+      "এমন কোনো আয়াত কি আছে, যা ভালো করে পড়ার আগেই একটা তড়িঘড়ি তকমা দিয়ে আমি সরিয়ে রেখেছি?",
+      "আজ কেউ যদি জিজ্ঞেস করে, আমার রব কী নাযিল করেছেন, আমি কী বলব? আর আমার জীবনযাপন কি সেই জবাবের পক্ষে সাক্ষ্য দেবে?",
+      "কুরআন সম্পর্কে কোন ধারণা আমি নিজে যাচাই না করেই মেনে নিয়েছি? আর সেটাই কি একইভাবে অন্যদের কাছে পৌঁছে দিয়েছি?",
+      "এ সপ্তাহে কোন অংশটা আমি ধীরে পড়তে পারি, যাতে শোনা কথা থেকে নয়, মূল পাঠ থেকে জবাব দিতে পারি?"
+    ],
+    "lessonEn": "Answer the question of what your Lord sent down by reading it yourself. Do not dismiss revelation with a borrowed label, and do not hand that label on to others.",
+    "lessonBn": "আপনার রব কী নাযিল করেছেন, সে প্রশ্নের জবাব দিন নিজে পড়ে। ধার করা তকমা দিয়ে ওহিকে উড়িয়ে দেবেন না, সে তকমা অন্যের হাতেও তুলে দেবেন না।"
   }
 };
 
