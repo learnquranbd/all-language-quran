@@ -52629,6 +52629,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an asks no wage and calls itself a reminder for all the worlds. Come to it to be reminded, and act on what it brings back to you.",
     "lessonBn": "কুরআন কোনো পারিশ্রমিক চায় না, নিজেকে বলে সারা জগতের জন্য উপদেশ। মনে করিয়ে দেওয়ার জন্যই এর কাছে আসুন, আর যা সে মনে করিয়ে দেয় তার ওপর আমল করুন।"
+  },
+  "40:13": {
+    "reflectionEn": "Rain falls on the field of the person who believes and on the field of the person who denies. The same sky shows everyone its sun, its clouds and its seasons. The verse says so plainly: it is He who shows you His signs and sends down provision for you from the sky. Nothing is kept back from anybody. Then the sentence narrows: none takes the reminder except whoever turns back to Him. The signs are not hidden; what is often missing is the turning. Three times a day I eat what the rain grew. How often does the meal carry my thoughts beyond the plate? Perhaps the question is not whether I have seen enough, but whether I have turned towards the One who keeps showing me.",
+    "reflectionBn": "যে মানুষ ঈমান আনে, তার খেতেও বৃষ্টি পড়ে, আর যে অস্বীকার করে, তার খেতেও। একই আকাশ সবাইকে দেখায় তার সূর্য, তার মেঘ, তার ঋতুবদল। আয়াতটি সোজা কথাতেই বলে: তিনিই তোমাদের তাঁর নিদর্শন দেখান আর আকাশ থেকে তোমাদের জন্য রিযিক নামান। কারও কাছ থেকে কিছুই আড়াল রাখা হয়নি। তারপর বাক্যটা সরু হয়ে আসে: যে তাঁর দিকে ফিরে আসে, সে ছাড়া কেউ উপদেশ নেয় না। নিদর্শন লুকানো নেই। প্রায়ই যা থাকে না, তা হলো ফিরে আসা। দিনে তিনবার আমি সেই খাবার খাই, যা বৃষ্টির পানিতে জন্মেছে। সেই খাবার কতবার আমার ভাবনাকে থালার বাইরে নিয়ে যায়? হয়তো প্রশ্নটা এই নয় যে আমি যথেষ্ট দেখেছি কি না। প্রশ্ন হলো, যিনি বারবার দেখিয়েই চলেছেন, তাঁর দিকে আমি ফিরেছি কি না।",
+    "pointsEn": [
+      "What did I eat today that began as rain, and did any of it turn my thoughts to Allah?",
+      "Which sign do I pass every day, a sunrise, a tree, my own breath, without letting it point me anywhere?",
+      "When I tell myself I need more proof, is the proof really missing, or is my turning?",
+      "In which of my affairs do I still turn to Allah only when things go wrong?",
+      "Has a blessing ever made me forget its Giver instead of making me grateful?"
+    ],
+    "pointsBn": [
+      "আজ যা খেয়েছি, তার কোনটা বৃষ্টি থেকে শুরু হয়েছিল? তার কোনো কিছু কি আমার মনকে আল্লাহর দিকে ফিরিয়েছে?",
+      "রোজ কোন নিদর্শনের পাশ দিয়ে আমি চলে যাই, ভোরের সূর্য, একটা গাছ, নিজের শ্বাস, অথচ তাকে কোনো দিকে ইশারা করতে দিই না?",
+      "যখন নিজেকে বলি আরও প্রমাণ দরকার, তখন কি সত্যিই প্রমাণের অভাব, নাকি অভাবটা আমার ফিরে আসার?",
+      "জীবনের কোন কোন ব্যাপারে আমি এখনো শুধু বিপদে পড়লেই আল্লাহর দিকে ফিরি?",
+      "কোনো নিয়ামত কি কখনো আমাকে কৃতজ্ঞ করার বদলে দাতার কথাই ভুলিয়ে দিয়েছে?"
+    ],
+    "lessonEn": "Allah shows everyone His signs and sends provision from the sky to all; only those who turn to Him take the reminder. So turn, and let what you see lead you to Him.",
+    "lessonBn": "আল্লাহ সবাইকে তাঁর নিদর্শন দেখান, আকাশ থেকে সবার জন্য রিযিক নামান; কিন্তু উপদেশ নেয় কেবল তারাই, যারা তাঁর দিকে ফিরে আসে। তাই ফিরে আসুন, আর যা দেখছেন তা যেন আপনাকে তাঁর কাছে পৌঁছে দেয়।"
   }
 };
 

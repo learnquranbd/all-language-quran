@@ -763,6 +763,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Verdict in the Fire",
+          "bn": "আগুনের ভেতরের রায়ের পর"
+        },
+        "p": [
+          {
+            "en": "The preceding verses stand inside the Fire, from 40:10 to 40:12. Those who disbelieved hear that Allah's loathing of them was greater than their loathing of themselves now. They ask whether there is any way out, and the reason is given: when Allah was called on alone they disbelieved, and when partners were joined to Him they believed. 40:12 closes on So the judgement is with Allah, the Most High, the Grand. Ibn Kathir, in the abridged English edition, reads that close as: He is the Judge of His creation, the Just who is never unjust.",
+            "bn": "এর আগের আয়াতগুলোর দৃশ্য জাহান্নামের ভেতরে, ৪০:১০ থেকে ৪০:১২ পর্যন্ত। যারা কুফরি করেছিল, তাদের শোনানো হয়: আজ নিজেদের প্রতি তোমাদের যে ঘৃণা, তোমাদের প্রতি আল্লাহর ঘৃণা ছিল তার চেয়েও বড়। তারা জানতে চায়, বের হওয়ার কোনো পথ আছে কি না। কারণও বলে দেওয়া হয়: যখন শুধু আল্লাহকে ডাকা হতো, তারা অস্বীকার করত, আর তাঁর সঙ্গে শরিক জুড়লে বিশ্বাস করত। ৪০:১২ শেষ হয় এই কথায়: হুকুম তো আল্লাহরই, যিনি সর্বোচ্চ, মহান। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এর ব্যাখ্যা দেয় এভাবে: তিনিই তাঁর সৃষ্টির বিচারক, এমন ন্যায়বান যিনি কখনো অবিচার করেন না।"
+          },
+          {
+            "en": "Then, with no joining word, the address turns to the living: huwa alladhi yurikum ayatihi, It is He who shows you His signs. At-Tabari supplies the addressee in his gloss: you, O people. The scene in the Fire showed where refusing the call to Allah alone ends. This verse sets out, for those still able to answer, what He has already placed before their eyes. The next verse, 40:14, draws the conclusion from it, and that is left to its own place.",
+            "bn": "তারপর কোনো সংযোগ-শব্দ ছাড়াই কথা ফেরে জীবিতদের দিকে: হুয়াল্লাযী ইউরীকুম আয়াতিহী, তিনিই তোমাদের তাঁর নিদর্শন দেখান। কাদের দেখান, তাবারী তাঁর ব্যাখ্যায় তা জুড়ে দেন: হে মানুষ, তোমাদের। জাহান্নামের দৃশ্য দেখিয়েছে, শুধু আল্লাহকে ডাকার আহ্বান ফিরিয়ে দিলে শেষটা কোথায় গিয়ে দাঁড়ায়। আর এ আয়াত, যারা এখনো সাড়া দিতে পারে, তাদের সামনে মেলে ধরে তিনি আগে থেকেই তাদের চোখের সামনে কী রেখে দিয়েছেন। এ থেকে সিদ্ধান্ত টানে পরের আয়াত, ৪০:১৪। সে আলোচনা তার নিজের জায়গার জন্য রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proofs, or Power Made Visible",
+          "bn": "দলিল, নাকি দৃশ্যমান কুদরত"
+        },
+        "p": [
+          {
+            "en": "What are the signs? The commentators fetched agree on the direction and differ on where they put the weight. At-Tabari reads ayatihi as argument: His proofs and evidences, hujajahu wa-adillatahu, of His oneness and His lordship. On that reading the signs are shown the way evidence is shown, to settle a claim, and the claim is the very point refused in 40:12, that Allah alone is to be called on. Al-Qurtubi's gloss runs close to it: the proofs of His oneness and of His power.",
+            "bn": "নিদর্শন বলতে কী বোঝানো হয়েছে? তাফসীরকারেরা দিকটা একই দেখেন, তবে জোর দেন ভিন্ন ভিন্ন জায়গায়। তাবারী আয়াতিহী শব্দকে পড়েন যুক্তি হিসেবে: তাঁর একত্ব ও রুবুবিয়্যাতের পক্ষে তাঁর দলিল-প্রমাণ, হুজাজাহু ওয়া আদিল্লাতাহু। এই পাঠে নিদর্শন দেখানো হয় ঠিক যেভাবে কোনো দাবির পক্ষে সাক্ষ্য পেশ করা হয়। আর দাবিটা সেটাই, যা ৪০:১২ আয়াতের লোকেরা মানেনি: ডাকতে হবে কেবল আল্লাহকে। কুরতুবীর ব্যাখ্যাও এর কাছাকাছি: তাঁর একত্ব ও তাঁর কুদরতের দলিল।"
+          },
+          {
+            "en": "Ibn Kathir puts the weight on what is seen. He shows you His signs means that He makes His power manifest to His creation through the mighty signs they witness in it, above and below, signs that point to the perfection of their Creator, their Originator and their Maker. Al-Muyassar keeps almost his very words: He shows you, O people, His power through the mighty signs you witness. Neither reading cancels the other. A proof can be a thing seen, and a thing seen can be a proof; the commentators simply enter the verse from different sides.",
+            "bn": "ইবন কাসীর জোর দেন চোখে দেখার উপর। তাঁর ব্যাখ্যায়, তিনি তোমাদের নিদর্শন দেখান মানে, উপরের ও নিচের সৃষ্টিজগতে মানুষ যেসব বিরাট নিদর্শন দেখে, সেগুলো দিয়ে তিনি নিজের কুদরত প্রকাশ করেন। আর সেসব নিদর্শন ইশারা করে তাদের স্রষ্টা, উদ্ভাবক ও নির্মাতার পূর্ণতার দিকে। মুয়াসসার প্রায় তাঁর কথাগুলোই রাখে: হে মানুষ, তোমরা যেসব বিরাট নিদর্শন দেখো, সেগুলো দিয়ে তিনি তোমাদের সামনে তাঁর কুদরত প্রকাশ করেন। কোনো পাঠই অন্যটিকে বাতিল করে না। চোখে দেখা জিনিসও প্রমাণ হতে পারে, প্রমাণও হতে পারে চোখে দেখা। তাফসীরকারেরা কেবল ভিন্ন ভিন্ন দিক থেকে আয়াতটি ধরেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stars, Winds and Old Ruins",
+          "bn": "তারা, বাতাস আর পুরোনো ধ্বংসাবশেষ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi is the commentator who names the signs. They are, he says, the heavens and the earths and what is in them and between them: the sun, the moon and the stars, the winds and the clouds, the seas, the rivers and the springs, the mountains and the trees, and the traces of a people who perished, athar qawmin halaku. The last item stands apart from the rest. For him the signs are not only in nature; a ruin is a sign too. The surah itself sends its hearers to look at the ruins a few verses later, in 40:21.",
+            "bn": "কোন কোন জিনিস নিদর্শন, তার নাম ধরে তালিকা দেন কুরতুবী। তাঁর ভাষায় সেগুলো হলো আসমানসমূহ, জমিনসমূহ, আর এগুলোর ভেতরে ও মাঝখানে যা কিছু আছে: সূর্য, চাঁদ, তারা, বাতাস, মেঘ, সমুদ্র, নদী, ঝরনা, পাহাড়, গাছপালা, আর ধ্বংস হয়ে যাওয়া এক জাতির রেখে যাওয়া চিহ্ন, আসারু কাওমিন হালাকূ। শেষ জিনিসটা বাকিগুলো থেকে আলাদা। তাঁর কাছে নিদর্শন কেবল প্রকৃতিতে নয়, ধ্বংসাবশেষও নিদর্শন। সূরাটি নিজেও কয়েক আয়াত পরে, ৪০:২১ আয়াতে, শ্রোতাদের সেই ধ্বংসাবশেষ দেখতে পাঠায়।"
+          },
+          {
+            "en": "As-Sa'di sorts the signs into three kinds instead of listing them: signs in the self, nafsiyya, signs in the horizons, afaqiyya, and signs of the Qur'an, qur'aniyya. All of them, he says, point to everything that is sought, and make guidance clear from misguidance, so that whoever looks into them and ponders them is left without the least doubt in knowing the realities. His first two kinds pair what the Qur'an itself pairs in 41:53, Our signs in the horizons and within themselves. The third adds the revealed verses, which carry the very same name, ayat.",
+            "bn": "সা'দী তালিকা না দিয়ে নিদর্শনগুলোকে তিনটি ভাগে সাজান: মানুষের নিজের ভেতরের নিদর্শন, নাফসিয়্যা; দিগন্তের নিদর্শন, আফাকিয়্যা; আর কুরআনের নিদর্শন, কুরআনিয়্যা। তাঁর কথায়, এগুলো প্রতিটি কাঙ্ক্ষিত লক্ষ্যের দিকে পথ দেখায়, হিদায়াতকে গোমরাহি থেকে আলাদা করে স্পষ্ট করে দেয়। ফলে যে এগুলোর দিকে তাকায় আর ভেবে দেখে, সত্য চিনতে তার মনে বিন্দুমাত্র সন্দেহ থাকে না। তাঁর প্রথম দুটি ভাগ কুরআনেরই জোড়া, ৪১:৫৩ আয়াতে: আমি তাদের আমার নিদর্শন দেখাব দিগন্তে এবং তাদের নিজেদের মধ্যে। তৃতীয় ভাগে আসে নাযিল হওয়া আয়াত, যার নামও সেই একই, আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Truth Left Ambiguous",
+          "bn": "সত্যকে অস্পষ্ট রাখা হয়নি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not treat the showing as a bare fact. He opens his comment by counting it among Allah's great favours to His servants, and among the greatest of them: He did not leave the truth doubtful or the right course confused. He varied the indications and made the signs plain, so that, in words he borrows from 8:42, whoever perished would perish upon clear evidence and whoever lived would live upon clear evidence. Clarity, on his reading, is itself a favour, given before anything is asked of the person who receives it.",
+            "bn": "সা'দী নিদর্শন দেখানোকে নিছক একটা ঘটনা হিসেবে দেখেন না। ব্যাখ্যার শুরুতেই তিনি একে গণ্য করেন বান্দাদের প্রতি আল্লাহর বড় নিয়ামতগুলোর একটি হিসেবে, বরং সবচেয়ে বড়গুলোর একটি। তিনি সত্যকে সন্দেহের মধ্যে ফেলে রাখেননি, সঠিক পথকে ঘোলাটে রাখেননি। তিনি প্রমাণের ধরন বাড়িয়েছেন, নিদর্শনকে স্পষ্ট করেছেন। এর পর সা'দী ৮:৪২ আয়াতের শব্দ ধার করে বলেন: যাতে যে ধ্বংস হয় সে স্পষ্ট প্রমাণ দেখেই ধ্বংস হয়, আর যে বেঁচে থাকে সে স্পষ্ট প্রমাণ দেখেই বেঁচে থাকে। তাঁর পাঠে স্পষ্টতা নিজেই এক নিয়ামত, যা মানুষের কাছে কিছু চাওয়ার আগেই তাকে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "He then states a principle: the weightier a question, the more numerous and the easier its proofs. Tawhid, the oneness of Allah, is among the greatest of questions, indeed the greatest, so its proofs, rational and transmitted alike, are many and varied; Allah has struck parables for it and multiplied the reasoning for it. That, he says, is why it is raised at this point in the surah. The principle leaves the reader a fair question: if the proofs of the greatest matter are the most plentiful, what have I done with them?",
+            "bn": "এরপর তিনি একটি নীতি বলেন: প্রশ্ন যত গুরুতর, তার দলিল তত বেশি আর তত সহজ। তাওহীদ, অর্থাৎ আল্লাহর একত্ব, সবচেয়ে বড় প্রশ্নগুলোর একটি, বরং সবচেয়ে বড়টিই। তাই এর পক্ষে যুক্তির দলিল আর বর্ণনার দলিল দুটোই অনেক, নানা রকমের। আল্লাহ এর জন্য উপমা দিয়েছেন, বারবার যুক্তি পেশ করেছেন। সা'দী বলেন, এ কারণেই সূরার এই জায়গায় প্রসঙ্গটি এসেছে। নীতিটা পাঠকের সামনে একটা ন্যায্য প্রশ্ন রেখে যায়: সবচেয়ে বড় বিষয়ের প্রমাণই যদি সবচেয়ে বেশি হয়, তবে সেগুলো নিয়ে আমি কী করেছি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Provision That Falls as Rain",
+          "bn": "বৃষ্টি হয়ে নামা রিযিক"
+        },
+        "p": [
+          {
+            "en": "Wa-yunazzilu lakum mina s-sama'i rizqa: and He sends down for you provision from the sky. What comes down is water, yet the verse calls it provision, and the commentators fetched, al-Qurtubi aside, name the rain. At-Tabari: He sends down some of your provision from the sky by pouring down the rain, bi-idrar al-ghayth, by which your foodstuffs come out of the earth, and the nourishment of your livestock. Al-Baghawi puts it in a phrase: the rain that is the cause of provisions. Al-Muyassar: rain by which you are provided. As-Sa'di: rain by which you and your animals are provided and live.",
+            "bn": "ওয়া ইউনাযযিলু লাকুম মিনাস সামাই রিযকা: আর তিনি আকাশ থেকে তোমাদের জন্য রিযিক নামান। নেমে আসে পানি, অথচ আয়াত তাকে বলছে রিযিক। কুরতুবী ছাড়া বাকি তাফসীরকারেরা এখানে বৃষ্টির নামই নেন। তাবারী: তিনি আকাশ থেকে তোমাদের রিযিকের একাংশ নামান অঝোর বৃষ্টি বর্ষণের মাধ্যমে, বি-ইদরারিল গাইস, যার দ্বারা জমিন থেকে তোমাদের খাদ্য বের হয়, আর তোমাদের পশুর খোরাকও। বাগাভী বলেন এক কথায়: সেই বৃষ্টি, যা রিযিকের কারণ। মুয়াসসার: এমন বৃষ্টি, যা দিয়ে তোমাদের রিযিক দেওয়া হয়। সা'দী: এমন বৃষ্টি, যা দিয়ে তোমরা ও তোমাদের পশুরা রিযিক পাও আর বেঁচে থাকো।"
+          },
+          {
+            "en": "Ibn Kathir dwells on what the rain brings out: crops and fruits, plain to the senses, differing in their colours, tastes, scents and shapes, though it is one water; by His great power He made these things differ. The Qur'an makes the same observation at 13:4, of neighbouring plots watered with one water, some made better than others to eat. The provision on a plate, on this reading, is a sign as well as a meal. The gift and the proof arrive together, and the person who eats has been handed both.",
+            "bn": "বৃষ্টি যা বের করে আনে, ইবন কাসীর সেখানে থামেন: শস্য আর ফলমূল, যা ইন্দ্রিয় দিয়েই টের পাওয়া যায়। রঙে, স্বাদে, ঘ্রাণে, আকারে সেগুলো আলাদা, অথচ পানি একই। মহান কুদরতে তিনিই এগুলোর মধ্যে পার্থক্য গড়েছেন। কুরআনও ১৩:৪ আয়াতে একই কথা বলে: পাশাপাশি ভূখণ্ড, একই পানিতে সিক্ত, অথচ খাওয়ার স্বাদে কতককে কতকের উপর শ্রেষ্ঠত্ব দেওয়া হয়েছে। এই পাঠে থালার খাবার শুধু খাবার নয়, একটি নিদর্শনও। দান আর প্রমাণ আসে একসাথে, আর যে খায়, তার হাতে দুটোই তুলে দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Religions and Bodies Sustained",
+          "bn": "দ্বীনের খোরাক, দেহের খোরাক"
+        },
+        "p": [
+          {
+            "en": "Why are signs and provision joined in a single sentence? Al-Qurtubi answers in two balanced clauses: He joined the showing of signs with the sending down of provision because by the signs religions are upheld, and by provision bodies are upheld, qiwam al-adyan and qiwam al-abdan. The person is addressed whole. The rain keeps the body standing; the signs keep the faith standing. Neither is left to anyone else, and neither is offered as a favour from some other giver.",
+            "bn": "নিদর্শন আর রিযিক কেন একই বাক্যে জোড়া? কুরতুবী উত্তর দেন দুটি সমান মাপের কথায়: নিদর্শন দেখানো আর রিযিক নামানোকে তিনি একসাথে এনেছেন, কারণ নিদর্শন দিয়েই দ্বীন টিকে থাকে, আর রিযিক দিয়ে টিকে থাকে দেহ, কিওয়ামুল আদইয়ান ও কিওয়ামুল আবদান। মানুষকে এখানে পুরোটা ধরে সম্বোধন করা হয়েছে। বৃষ্টি দেহকে খাড়া রাখে, নিদর্শন রাখে ঈমানকে। কোনোটাই অন্য কারও হাতে ছেড়ে দেওয়া হয়নি, আর কোনোটাই অন্য কোনো দাতার অনুগ্রহ হিসেবে আসে না।"
+          },
+          {
+            "en": "As-Sa'di reads the pair as an argument. Having said that Allah shows His servants His signs, the verse points to a single great sign, the rain. It shows that every blessing is His: the blessings of religion, meaning its questions, their proofs and the deeds that follow, and every worldly blessing, like those that spring from the rain that gives life to lands and servants. This, he says, proves decisively that He alone is to be worshipped with sincere religion, just as He alone gives. The next verse, 40:14, turns that conclusion into a command.",
+            "bn": "সা'দী এই জোড়াকে পড়েন একটি যুক্তি হিসেবে। আল্লাহ বান্দাদের নিদর্শন দেখান, এ কথা বলার পর আয়াতটি একটি বড় নিদর্শনের দিকে মনোযোগ ফেরায়: বৃষ্টি। এতে বোঝা যায়, সব নিয়ামতই তাঁর। দ্বীনের নিয়ামত, অর্থাৎ দ্বীনের বিষয়গুলো, সেগুলোর দলিল আর সে অনুযায়ী আমল; আর দুনিয়ার সব নিয়ামত, যেমন সেই বৃষ্টি থেকে আসা নিয়ামত, যা জনপদ ও বান্দাদের বাঁচিয়ে রাখে। সা'দী বলেন, এটি অকাট্যভাবে প্রমাণ করে যে ইবাদত কেবল তাঁরই, দ্বীনকে খাঁটি করতে হবে কেবল তাঁর জন্য, যেমন নিয়ামতদাতাও কেবল তিনিই। পরের আয়াত, ৪০:১৪, এই সিদ্ধান্তকেই আদেশে রূপ দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Sign to Its Meaning",
+          "bn": "নিদর্শন থেকে তার অর্থে"
+        },
+        "p": [
+          {
+            "en": "Wa-ma yatadhakkaru: and none remembers. The commentators do not take the word as memory in the narrow sense. At-Tabari: none remembers the proofs of Allah that He made evidence of His oneness, so as to take a lesson from them and be admonished, and to know the reality of what they point to. Al-Qurtubi: none takes admonition from these signs and so affirms the oneness of Allah. Ibn Kathir: none takes a lesson, reflects on these things and reasons from them to the greatness of their Creator. Al-Baghawi: none takes admonition from these signs.",
+            "bn": "ওয়ামা ইয়াতাযাক্কারু: আর কেউ উপদেশ নেয় না। তাফসীরকারেরা শব্দটিকে শুধু মনে রাখার সংকীর্ণ অর্থে নেন না। তাবারী: আল্লাহ তাঁর একত্বের পক্ষে যেসব দলিল রেখেছেন, কেউ সেগুলো স্মরণ করে না এমনভাবে যে তা থেকে শিক্ষা নেবে, উপদেশ গ্রহণ করবে, আর সেগুলো যে সত্যের দিকে ইশারা করে তা জানবে। কুরতুবী: এই নিদর্শনগুলো থেকে কেউ উপদেশ নিয়ে আল্লাহর একত্বে বিশ্বাস স্থাপন করে না। ইবন কাসীর: কেউ শিক্ষা নেয় না, এসব নিয়ে ভাবে না, এগুলো থেকে এদের স্রষ্টার মহত্ত্বের দলিল টানে না। বাগাভী: এই নিদর্শনগুলো থেকে কেউ উপদেশ নেয় না।"
+          },
+          {
+            "en": "As-Sa'di adds a moment: none remembers by the signs at the time he is reminded by them. Across their glosses, remembering is a movement. It begins at the thing seen and ends at what it points to: the lesson, the admonition, the oneness, the greatness of the Maker. Seeing the rain is shared by everybody under the sky. Passing from the rain to its Sender is the tadhakkur, and the verse says plainly that not everybody makes that passage.",
+            "bn": "সা'দী এতে একটা মুহূর্ত যোগ করেন: নিদর্শন দিয়ে যখন উপদেশ দেওয়া হয়, তখন কেউ উপদেশ নেয় না। সব ব্যাখ্যা মিলিয়ে দেখলে উপদেশ নেওয়া মানে চলা। শুরু হয় চোখে দেখা জিনিস থেকে, আর শেষ হয় সে যার দিকে ইশারা করে সেখানে: শিক্ষা, উপদেশ, একত্ব, স্রষ্টার মহত্ত্ব। বৃষ্টি দেখে আকাশের নিচের সবাই। কিন্তু বৃষ্টি থেকে বৃষ্টিদাতার কাছে পৌঁছানোটাই তাযাক্কুর। আর আয়াত সোজা বলে দেয়, সবাই সে পথটুকু পাড়ি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Turn, Described",
+          "bn": "যারা ফেরে, তাদের পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Illa man yunib: except whoever turns back. Al-Qurtubi: whoever returns to the obedience of Allah. At-Tabari: whoever returns to His oneness and comes forward to His obedience, and he cites as-Suddi, with his chain: whoever comes forward to the obedience of Allah. Al-Baghawi widens the scope: whoever returns to Allah in all his affairs. Al-Muyassar joins two things in his gloss: whoever returns to the obedience of Allah and makes his worship sincere for Him. The glosses differ in breadth, not in direction; each names a return.",
+            "bn": "ইল্লা মাই ইউনীব: তবে যে ফিরে আসে, সে ছাড়া। কুরতুবী: যে আল্লাহর আনুগত্যে ফিরে আসে। তাবারী: যে তাঁর একত্বে ফিরে আসে আর তাঁর আনুগত্যের দিকে এগিয়ে যায়। এর সমর্থনে তিনি সনদসহ সুদ্দীর কথা আনেন: যে আল্লাহর আনুগত্যের দিকে এগিয়ে যায়। বাগাভী পরিধি বাড়িয়ে দেন: যে তার সব কাজে আল্লাহর দিকে ফিরে আসে। মুয়াসসার তার ব্যাখ্যায় দুটি জিনিস একসাথে রাখে: যে আল্লাহর আনুগত্যে ফিরে আসে এবং ইবাদতকে খাঁটি করে কেবল তাঁর জন্য। ব্যাখ্যাগুলোর পার্থক্য পরিধিতে, দিকে নয়। প্রতিটিই কোনো না কোনো ফিরে আসার কথা বলে।"
+          },
+          {
+            "en": "Ibn Kathir puts sight beside the turning: whoever has insight, basir, and turns to Allah. As-Sa'di describes the turning from within: coming forward to Allah with love for Him, fear of Him, obedience to Him and humble pleading before Him. Such a person, he says, is the one who benefits from the signs; they become a mercy in his case, and by them he grows in insight. The same word closes 50:8, where the sky built above, the spread earth and its plants are insight and a reminder li-kulli 'abdin munib, for every servant who turns, and rain sent down from the sky follows in 50:9.",
+            "bn": "ইবন কাসীর ফিরে আসার পাশে রাখেন দৃষ্টিকে: যে অন্তর্দৃষ্টির অধিকারী, বাসীর, আর আল্লাহর দিকে ফিরে আসে। সা'দী ফিরে আসার বর্ণনা দেন ভেতর থেকে: আল্লাহর ভালোবাসা, তাঁর ভয়, তাঁর আনুগত্য আর তাঁর কাছে বিনীত কাকুতি নিয়ে তাঁর দিকে এগিয়ে যাওয়া। তিনি বলেন, এমন মানুষই নিদর্শন থেকে উপকার পায়। তার বেলায় নিদর্শন রহমত হয়ে যায়, আর তা দিয়ে তার অন্তর্দৃষ্টি বাড়ে। একই শব্দে শেষ হয় ৫০:৮ আয়াত, যেখানে উপরে গড়া আকাশ, বিছানো জমিন আর তার উদ্ভিদকে বলা হয়েছে প্রত্যেক ফিরে আসা বান্দার জন্য অন্তর্দৃষ্টি ও উপদেশ, লিকুল্লি আবদিম মুনীব। আর পরের আয়াত, ৫০:৯, বলে আকাশ থেকে বৃষ্টি নামানোর কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Rain on Every Roof",
+          "bn": "সবার ছাদে একই বৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "No commentator fetched attaches a hadith to this verse. Ibn Kathir relays an after-prayer narration from Ibn az-Zubayr, but under the words of the next verse, on sincerity, and it belongs there. Nor do these verses license anything against anyone. The people in the Fire in 40:10 to 40:12 are described as the text describes them, and neither they nor al-Qurtubi's perished people give grounds for a verdict on any living person or community. Their place in the passage is to warn the reader about himself.",
+            "bn": "যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। ইবন কাসীর নামাযের পরের একটি বর্ণনা ইবনুয যুবাইর (রাঃ) থেকে আনেন বটে, তবে পরের আয়াতের ইখলাস-সংক্রান্ত শব্দের আলোচনায়, আর সেটা সেখানেই থাকার কথা। এ আয়াতগুলো কারও বিরুদ্ধে কোনো অনুমতিও দেয় না। ৪০:১০ থেকে ৪০:১২ আয়াতে জাহান্নামের লোকদের যেভাবে বর্ণনা করা হয়েছে, কথা ততটুকুই। তারা হোক বা কুরতুবীর উল্লেখ করা ধ্বংসপ্রাপ্ত জাতি, কোনোটাই আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে রায় দেওয়ার ভিত্তি নয়। এ অংশে তাদের কাজ পাঠককে তার নিজের ব্যাপারে সতর্ক করা।"
+          },
+          {
+            "en": "Read slowly, the verse sets its gifts apart from their use. The showing is for you, all of you; the rain falls on every roof. The remembering is for whoever turns. That leaves the verse's question with the reader rather than with the world: not whether enough signs have been given, but whether the heart has turned towards the Giver. The rain will come again this season. For the person who turns, as-Sa'di says, the signs become a mercy and leave more insight behind.",
+            "bn": "ধীরে পড়লে দেখা যায়, আয়াতটি দান আর দানের ব্যবহারকে আলাদা করে রেখেছে। দেখানো হয় তোমাদের সবাইকে; বৃষ্টি পড়ে প্রতিটি ছাদে। কিন্তু উপদেশ নেয় কেবল সে, যে ফিরে আসে। তাই আয়াতের প্রশ্নটা দুনিয়ার কাছে নয়, পাঠকের নিজের কাছে। প্রশ্ন এই নয় যে যথেষ্ট নিদর্শন দেওয়া হয়েছে কি না। প্রশ্ন হলো, অন্তর দাতার দিকে ফিরেছে কি না। এ মৌসুমেও আবার বৃষ্টি আসবে। সা'দী বলেন, যে ফিরে আসে, তার জন্য নিদর্শন রহমত হয়ে যায় আর পেছনে রেখে যায় আরও অন্তর্দৃষ্টি।"
+          }
+        ]
+      }
+    ]
+  },
   "40:15": {
     "sections": [
       {
