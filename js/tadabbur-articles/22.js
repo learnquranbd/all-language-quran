@@ -5223,6 +5223,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:67": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Man Is Called Ungrateful",
+          "bn": "অকৃতজ্ঞতার পরে ইবাদতের কথা"
+        },
+        "p": [
+          {
+            "en": "Li-kulli ummatin ja'alna mansakan hum nasikuhu: for every community We appointed a mansak which they perform. The verse comes straight after a run of signs. Verses 22:63 to 22:66 show rain greening the earth, the earth and the ships made to serve, the sky held from falling, and life given, taken and given again, closing on a blunt line: indeed, man is ungrateful. Our verse turns from what Allah gives to how He is worshipped, and to those who quarrelled over it.",
+            "bn": "লিকুল্লি উম্মাতিন জাআলনা মানসাকান হুম নাসিকূহু: প্রত্যেক উম্মতের জন্য আমি এক মানসাক নির্ধারণ করেছি, যা তারা পালন করে। আয়াতটি এসেছে একের পর এক নিদর্শনের ঠিক পরে। ২২:৬৩ থেকে ২২:৬৬ আয়াতে বৃষ্টিতে মাটি সবুজ হয়, পৃথিবী আর নৌযান মানুষের কাজে লাগে, আকাশকে পড়ে যাওয়া থেকে ধরে রাখা হয়, জীবন দেওয়া হয়, নেওয়া হয়, আবার দেওয়া হয়। শেষ হয় এক কাটা কাটা বাক্যে: মানুষ বড়ই অকৃতজ্ঞ। আমাদের আয়াত আল্লাহর দানের কথা থেকে চলে আসে তাঁর ইবাদতের ধরনে, আর তা নিয়ে যারা বিবাদ করত তাদের কথায়।"
+          },
+          {
+            "en": "The surah has used almost these words before. Verse 22:34 opens wa-li-kulli ummatin ja'alna mansakan, then speaks of Allah's name mentioned over the livestock and of good news for the humble. That verse belongs to the sacrifice; this one belongs to a dispute and a call. The next verse, 22:68, gives the Prophet ﷺ words for a dispute that persists: say, Allah knows best what you do. Here the subject is the ground under those words.",
+            "bn": "প্রায় এই শব্দগুলো সূরাটি আগেও ব্যবহার করেছে। ২২:৩৪ আয়াত শুরু হয় ওয়া লিকুল্লি উম্মাতিন জাআলনা মানসাকান দিয়ে, তারপর বলে গবাদি পশুর উপর আল্লাহর নাম নেওয়ার কথা, আর বিনয়ীদের সুসংবাদের কথা। সে আয়াতের জায়গা কুরবানি। এ আয়াতের জায়গা একটা বিবাদ আর একটা দাওয়াত। পরের আয়াত, ২২:৬৮, বিবাদ না থামলে নবী ﷺ-কে বলার কথা শিখিয়ে দেয়: বলো, তোমরা যা কর আল্লাহ তা ভালো জানেন। এখানে আলোচনা সেই কথার নিচের ভিত নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Festival, Blood, or Law",
+          "bn": "উৎসব, রক্ত, নাকি শরীয়ত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens by saying that the people of interpretation differed over which mansak is meant. From Ibn 'Abbas, through 'Ali ibn Abi Talha, he reports a single word: 'id, a festival, the one each nation keeps by habit. From Mujahid he reports the shedding of blood at Makka, and in a second chain, on hum nasikuhu, the shedding of the blood of the hady, the animals sent as offerings. From Qatada he reports two words together: slaughter and Hajj. Three early authorities give three different pictures of one noun.",
+            "bn": "তাবারী শুরুতেই বলেন, কোন মানসাক বোঝানো হয়েছে তা নিয়ে তাফসীরকারদের মতভেদ আছে। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে তিনি একটিমাত্র শব্দ আনেন: ঈদ, অর্থাৎ উৎসব, যা প্রত্যেক জাতি অভ্যাসমতো পালন করে। মুজাহিদ থেকে আনেন মক্কায় রক্ত প্রবাহিত করা। আরেক সূত্রে হুম নাসিকূহুর ব্যাখ্যায় মুজাহিদ বলেন: হাদির রক্ত প্রবাহিত করা, অর্থাৎ কুরবানির জন্য পাঠানো পশুর রক্ত। কাতাদা থেকে আনেন দুটি শব্দ একসঙ্গে: জবাই আর হজ্জ। প্রথম যুগের তিনজন একই শব্দের তিন রকম ছবি দেন।"
+          },
+          {
+            "en": "Al-Baghawi widens the list. From Ibn 'Abbas he reports a shari'a they act on, and, as a second report from him, a festival. From Qatada and Mujahid he gives a place of offering where they slaughter. Then come two views introduced only with qila, it is said: a place of worship, and a familiar place people grow attached to. Al-Qurtubi gives one gloss, shar', a law. Al-Muyassar runs the same way: a law and an act of worship that Allah commanded each past nation, which it carried out.",
+            "bn": "বাগাভী তালিকাটা আরও বড় করেন। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন: এমন শরীয়ত, যার উপর তারা আমল করে। তাঁর থেকেই দ্বিতীয় বর্ণনায় আনেন: উৎসব। কাতাদা ও মুজাহিদ থেকে আনেন কুরবানির জায়গা, যেখানে তারা জবাই করে। তারপর 'কীলা', অর্থাৎ 'বলা হয়' বলে আরও দুটি মত দেন: ইবাদতের জায়গা, আর এমন পরিচিত জায়গা যার প্রতি মানুষের টান জন্মে যায়। কুরতুবী একটিই অর্থ দেন: শার', অর্থাৎ বিধান। মুয়াসসারও একই পথে: আগের প্রত্যেক জাতিকে আল্লাহ এক শরীয়ত আর এক ইবাদতের হুকুম দিয়েছিলেন, আর তারা তা পালন করত।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reports that most commentators take mansak here as the general rules of a shari'a, naming Ibn Jarir, Ibn Kathir, al-Qurtubi and Ruh al-Ma'ani, though at-Tabari's fetched text, as shown below, settles on something narrower. As-Sa'di holds both sides at once: ma'bad wa 'ibada, a place and an act of worship, which may differ between nations in some matters while agreeing on justice and wisdom. He cites 5:48: to each of you We prescribed a law and a method.",
+            "bn": "মাআরিফুল কুরআন জানায়, বেশির ভাগ তাফসীরকার এখানে মানসাক বলতে শরীয়তের সাধারণ বিধান বোঝেন। এ দলে সে ইবন জারীর, ইবন কাসীর, কুরতুবী ও রূহুল মাআনীর নাম নেয়। তবে তাবারীর যে লেখা আমরা হাতে পেয়েছি, তা নিচে দেখা যাবে, আরও সংকীর্ণ এক অর্থে থামে। সা'দী শব্দটির দুই দিকই একসঙ্গে ধরেন: মা'বাদ ওয়া ইবাদা, ইবাদতের জায়গা এবং ইবাদতের কাজ। জাতিভেদে কিছু বিষয়ে তা আলাদা হতে পারে, কিন্তু ন্যায় আর হিকমতে সবাই এক। তিনি ৫:৪৮ উদ্ধৃত করেন: তোমাদের প্রত্যেকের জন্য আমি নির্ধারণ করেছি এক শরীয়ত আর এক পথ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Pronoun in Nasikuhu",
+          "bn": "নাসিকূহুর সর্বনামটি"
+        },
+        "p": [
+          {
+            "en": "The root sense pulls towards place. Ibn Kathir relays Ibn Jarir: every prophet's nation had its mansak, and in the speech of the Arabs a mansak is first the place a person frequents and returns to, for good or for evil; hence the rites of Hajj are called manasik, because people keep returning to them and staying at them. Ma'arif al-Qur'an gives the same root sense and adds the prayer of 2:128, show us our manasik, for ways of worship.",
+            "bn": "শব্দটির মূল অর্থ টানে জায়গার দিকে। ইবন কাসীর ইবন জারীরের কথা আনেন: প্রত্যেক নবীর উম্মতের ছিল নিজস্ব মানসাক। আরবদের ভাষায় মানসাক আসলে সেই জায়গা, যেখানে মানুষ বারবার যায়, বারবার ফিরে আসে, ভালো কাজে হোক বা মন্দ কাজে। তিনি বলেন, এ কারণেই হজ্জের আমলগুলোকে মানাসিক বলা হয়, কারণ মানুষ বারবার সেগুলোর কাছে ফিরে যায় আর সেখানে অবস্থান করে। মাআরিফুল কুরআনও একই মূল অর্থ দেয়, আর ইবাদতের নিয়ম অর্থে শব্দটির ব্যবহার দেখাতে ২:১২৮ আয়াতের দোয়া আনে: আমাদের মানাসিক আমাদের দেখিয়ে দাও।"
+          },
+          {
+            "en": "Al-Qurtubi reads the verse's own grammar the other way. Hum nasikuhu, they perform it, shows that the mansak is a masdar, the act itself, he argues; had it meant the place, the phrase would have been hum nasikuna fihi, they perform rites in it. The glosses of the others agree on the act: Ibn Kathir has fa'iluhu, doing it, and al-Qurtubi and al-Baghawi have 'amiluna bihi, acting on it.",
+            "bn": "কুরতুবী আয়াতের নিজের ব্যাকরণ থেকে উল্টো দিকে যান। তাঁর যুক্তি: হুম নাসিকূহু, তারা তা পালন করে, এ কথা দেখায় যে মানসাক এখানে মাসদার, অর্থাৎ কাজটাই। জায়গা বোঝালে বলা হতো হুম নাসিকূনা ফীহি, তারা সেখানে ইবাদত করে। অন্যদের ব্যাখ্যাও কাজের দিকেই যায়। ইবন কাসীর বলেন ফাইলূহু, তারা তা করে। কুরতুবী ও বাগাভী বলেন আমিলূনা বিহি, তারা তার উপর আমল করে।"
+          },
+          {
+            "en": "At-Tabari, after laying out his reports, chooses the narrowest reading. The mansak meant here, he says, is the shedding of blood on the days of sacrifice at Mina, because those were the rites over which the idolaters disputed with the Messenger ﷺ. He grants that they also argued over the blood of slaughtered livestock, as Allah reports of them in Surat al-An'am, but that was not a rite; rites are only offerings, hady or udhiyya. For him the occasion of the quarrel decides the meaning of the word.",
+            "bn": "তাবারী সব বর্ণনা সাজিয়ে দেওয়ার পর সবচেয়ে সংকীর্ণ অর্থটি বেছে নেন। তাঁর মতে এখানে মানসাক মানে মিনায় কুরবানির দিনগুলোতে রক্ত প্রবাহিত করা। কারণ মুশরিকরা রাসূল ﷺ-এর সঙ্গে ঠিক এই আমলগুলো নিয়েই তর্ক করেছিল। তিনি মানেন, সাধারণ গবাদি পশু জবাইয়ের রক্ত নিয়েও তারা তর্ক করেছিল, যেমন সূরা আনআমে আল্লাহ তাদের কথা জানিয়েছেন। কিন্তু সেটা কোনো ইবাদতের আমল ছিল না। ইবাদতের আমল তো কেবল হাদি বা উদহিয়া, অর্থাৎ কুরবানি। তাঁর কাছে ঝগড়ার উপলক্ষই শব্দটির অর্থ ঠিক করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Appointed by Law or Decree",
+          "bn": "শরীয়তে নির্ধারিত, নাকি তাকদীরে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir does not decide which kind of appointing ja'alna means; he sets out both. If it is by law, each prophet's nation given its rites, then those told not to contend are the idolaters. If it is by decree, as in 2:148, for each there is a direction he turns to, then the pronoun in hum nasikuhu returns to those nations: they act by Allah's decree and will, so do not let their contention move you or turn you from the truth you are on.",
+            "bn": "জাআলনা দিয়ে কোন ধরনের নির্ধারণ বোঝানো হয়েছে, ইবন কাসীর তা চূড়ান্ত করেন না। তিনি দুটো সম্ভাবনাই সামনে রাখেন। যদি শরীয়তের মাধ্যমে নির্ধারণ হয়, অর্থাৎ প্রত্যেক নবীর উম্মতকে তার ইবাদতের নিয়ম দেওয়া হয়েছে, তাহলে যাদের বিবাদ করতে নিষেধ করা হচ্ছে তারা মুশরিকরা। আর যদি তাকদীরের মাধ্যমে নির্ধারণ হয়, যেমন ২:১৪৮ আয়াতে আছে, প্রত্যেকের এক দিক আছে যেদিকে সে মুখ ফেরায়, তাহলে হুম নাসিকূহুর সর্বনাম ফিরে যায় ওই জাতিগুলোর দিকে। তারা যা করে, আল্লাহর তাকদীর আর ইচ্ছাতেই করে। তাই তিনি বলেন, তাদের বিবাদ যেন নবী ﷺ-কে নাড়া না দেয়, তিনি যে সত্যের উপর আছেন তা থেকে সরিয়ে না দেয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws a line between this verse and 22:34. There, it says, mansak belongs to the Hajj and means the sacrifice of animals; here it means the rules of slaughter or of worship in general, which is why this verse, unlike 22:34, opens without the conjunction wa. It records two interpretations: one, from Ruh al-Ma'ani, makes the verse an answer to an argument over slaughter; the other, which it calls the view of most commentators, makes mansak the whole shari'a.",
+            "bn": "মাআরিফুল কুরআন এ আয়াত আর ২২:৩৪ আয়াতের মধ্যে একটা পার্থক্য টানে। তার মতে সেখানে মানসাক হজ্জের আমলের অংশ, অর্থ পশু কুরবানি। আর এখানে অর্থ জবাইয়ের নিয়ম, কিংবা ইবাদতের সাধারণ বিধান। সে ব্যাখ্যা করে, এ কারণেই ২২:৩৪ আয়াতের মতো এ আয়াতের শুরুতে 'ওয়া' অব্যয়টি নেই। সে দুটি ব্যাখ্যা উল্লেখ করে। রূহুল মাআনী থেকে নেওয়া প্রথমটিতে আয়াতটি জবাই নিয়ে এক তর্কের জবাব। দ্বিতীয়টি, যাকে সে বেশির ভাগ তাফসীরকারের মত বলে, মানসাককে গোটা শরীয়ত অর্থে নেয়।"
+          },
+          {
+            "en": "It then reconciles them: the verse may have come down over one dispute about slaughter, yet its words reach every ruling. In its account each nation's shari'a bound it until the next came, so no one may dispute the latest with the Prophet ﷺ because an older law differed. Al-Muyassar runs close: let the idolaters of Quraysh not contend with you over your shari'a and the rites Allah commanded you. These are the commentators' positions; the article chooses none.",
+            "bn": "এরপর মাআরিফুল কুরআন দুটিকে মিলিয়ে দেয়। আয়াতটি হয়তো জবাই নিয়ে একটি বিবাদ উপলক্ষে নাযিল হয়েছে, কিন্তু এর শব্দ সব বিধানেই পৌঁছায়। তাই দুই ব্যাখ্যায় কোনো সংঘাত নেই। তার বর্ণনায় প্রত্যেক জাতিকে এমন শরীয়ত দেওয়া হয়েছিল, যা পরেরটি আসা পর্যন্ত তার উপর বাধ্যতামূলক ছিল। পুরোনো কোনো বিধান আলাদা ছিল বলে সর্বশেষ শরীয়ত নিয়ে নবী ﷺ-এর সঙ্গে বিবাদ করার অধিকার কারও নেই। মুয়াসসারের কথাও কাছাকাছি: হে রাসূল, কুরাইশের মুশরিকরা যেন তোমার শরীয়ত আর আল্লাহর দেওয়া ইবাদতের নিয়ম নিয়ে তোমার সঙ্গে বিবাদ না করে। এগুলো তাফসীরকারদের মত, পাশাপাশি রাখা হলো। এ লেখা কোনোটিকেই বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Allah Killed, They Said",
+          "bn": "মরা পশু নিয়ে তাদের যুক্তি"
+        },
+        "p": [
+          {
+            "en": "What was the quarrel? At-Tabari, explaining fa-la yunazi'unnaka fi al-amr, quotes the idolaters' saying: do you eat what you have killed, and not eat the carrion that Allah killed? Let them not contend with you, Muhammad, over your slaughter and your rite, he writes, for you have more right to the truth than they do. He quotes Mujahid on fi al-amr: the slaughter. As-Sa'di reports the same saying and calls it a corrupt analogy, one of their objections alongside the claim in 2:275 that trade is only like usury.",
+            "bn": "ঝগড়াটা কী নিয়ে ছিল? ফালা ইউনাযিউন্নাকা ফিল আমর ব্যাখ্যা করতে গিয়ে তাবারী মুশরিকদের কথাটা তুলে আনেন: তোমরা নিজেরা যা মারো তা খাও, আর আল্লাহ যে মরা পশু মেরেছেন তা খাও না? তিনি লেখেন, হে মুহাম্মাদ, তারা যেন তোমার জবাই আর তোমার ইবাদত নিয়ে তোমার সঙ্গে বিবাদ না করে, কারণ সত্যের উপর তাদের চেয়ে তোমার হক বেশি। ফিল আমর সম্পর্কে তিনি মুজাহিদের কথা আনেন: অর্থাৎ জবাই। সা'দীও একই কথা উল্লেখ করে একে ভ্রান্ত কিয়াস বলেন। তাঁর মতে এটা তাদের আরেক আপত্তির মতোই, যা ২:২৭৫ আয়াতে আছে: ব্যবসা তো সুদেরই মতো।"
+          },
+          {
+            "en": "Whether that argument occasioned the verse is reported less firmly. Al-Qurtubi writes that a group narrated, rawat firqa, that it came down over the disbelievers' arguing about slaughtered animals, and refers back to al-An'am. Al-Baghawi says it came down about Budayl ibn Warqa', Bishr ibn Sufyan and Yazid ibn Khunays, who asked the Companions why they ate what they killed and not what Allah had killed. He gives no chain. Ma'arif al-Qur'an, citing Ruh al-Ma'ani, gives it as one interpretation of two.",
+            "bn": "এই তর্কই আয়াত নাযিলের উপলক্ষ কি না, সে বর্ণনা ততটা দৃঢ় নয়। কুরতুবী লেখেন, 'রাওয়াত ফিরকা', একদল বর্ণনা করেছে যে জবাই করা পশু নিয়ে কাফিরদের তর্কের কারণে আয়াতটি নাযিল হয়েছে। আর এ আলোচনার জন্য তিনি সূরা আনআমের দিকে ইঙ্গিত করেন। বাগাভী বলেন, আয়াতটি নাযিল হয়েছে বুদাইল ইবন ওয়ারকা, বিশর ইবন সুফিয়ান আর ইয়াযীদ ইবন খুনাইস সম্পর্কে। তারা সাহাবীদের জিজ্ঞেস করেছিল, নিজেরা যা মারো তা খাও, আর আল্লাহ যা মেরেছেন তা খাও না কেন? তিনি কোনো সনদ দেন না। মাআরিফুল কুরআন রূহুল মাআনীর বরাতে এটিকে দুই ব্যাখ্যার একটি হিসেবে রাখে।"
+          },
+          {
+            "en": "So the occasion stands as a report the commentators relay, which the fetched texts do not establish, and the three names belong to al-Baghawi alone. Ma'arif, again from Ruh al-Ma'ani, adds that carrion was forbidden in all the earlier codes too, so the objection had no footing even there. Read with al-Qurtubi's gloss, that there were laws in every age, the verse's wording makes its point without the report: each nation received its mansak from Allah, and the Prophet ﷺ received his.",
+            "bn": "তাই এ উপলক্ষ এমন এক বর্ণনা, যা তাফসীরকারেরা উল্লেখ করেন, কিন্তু আমাদের হাতে থাকা লেখাগুলো তা প্রতিষ্ঠিত করে না। আর তিনজনের নাম কেবল বাগাভীর বর্ণনায় আছে। মাআরিফুল কুরআন আবারও রূহুল মাআনীর বরাতে যোগ করে, আগের সব শরীয়তেও মরা পশু খাওয়া হারাম ছিল। ফলে পুরোনো বিধানেও এ আপত্তির কোনো ভিত্তি ছিল না। কুরতুবীর কথা, প্রত্যেক যুগেই শরীয়ত ছিল, সেটা মাথায় রেখে পড়লে আয়াতের শব্দই বর্ণনা ছাড়া কথাটা বুঝিয়ে দেয়। প্রত্যেক জাতি তার মানসাক পেয়েছে আল্লাহর কাছ থেকে, আর নবী ﷺ পেয়েছেন তাঁর নিজেরটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worded to Them, Meant for Him",
+          "bn": "শব্দে তারা, উদ্দেশ্যে তিনি"
+        },
+        "p": [
+          {
+            "en": "Fa-la yunazi'unnaka: let them not contend with you. The command is grammatically aimed at the disbelievers, yet az-Zajjaj, whom both al-Qurtubi and al-Baghawi relay, reads it as: do not you contend with them. That works only for a verb of mutual action. Al-Baghawi explains that munaza'a, like mukhasama, needs two to be complete, so when one of them leaves off, no dispute remains. Al-Qurtubi asks how it can say let them not, when they did contend with him, and answers in the same way.",
+            "bn": "ফালা ইউনাযিউন্নাকা: তারা যেন তোমার সঙ্গে বিবাদ না করে। ব্যাকরণে নিষেধটা কাফিরদের দিকে। কিন্তু যাজ্জাজ, যাঁর কথা কুরতুবী ও বাগাভী দুজনেই আনেন, এর অর্থ করেন: তুমি তাদের সঙ্গে বিবাদ করো না। এমন অর্থ চলে কেবল সেই ক্রিয়ায়, যেখানে কাজটা দুই পক্ষের মধ্যে হয়। বাগাভী বুঝিয়ে বলেন, মুনাযাআ, মুখাসামার মতোই, দুজন ছাড়া পূর্ণ হয় না। একজন ছেড়ে দিলে বিবাদ আর থাকে না। কুরতুবী প্রশ্ন তোলেন, তারা তো বিবাদ করেছিলই, তাহলে 'তারা যেন না করে' বলা হলো কীভাবে? উত্তরও তিনি দেন একইভাবে।"
+          },
+          {
+            "en": "Al-Qurtubi adds that the verse came down before the command to fight, and records a different reading from Abu Mijlaz: fa-la yanzi'annaka, from naza'a, to pull away, which he glosses as let them not get the better of you in your religion. The body of reciters read it from munaza'a. In both readings, he says, the prohibition is worded to the disbelievers and the Prophet ﷺ is the one meant. Either way the sentence is a direction for the road ahead, and the assurance comes in the same verse.",
+            "bn": "কুরতুবী আরও বলেন, আয়াতটি যুদ্ধের নির্দেশ আসার আগে নাযিল হয়েছে। তিনি আবু মিজলাযের একটি ভিন্ন কিরাআতও উল্লেখ করেন: ফালা ইয়ানযিআন্নাকা, নাযাআ থেকে, যার অর্থ টেনে সরিয়ে নেওয়া। তাঁর ব্যাখ্যায় অর্থ দাঁড়ায়: তোমার দ্বীনের ব্যাপারে তারা যেন তোমাকে পরাস্ত করতে না পারে। সাধারণ কারীরা পড়েন মুনাযাআ থেকে। তিনি বলেন, দুই কিরাআতেই নিষেধের শব্দ কাফিরদের উদ্দেশে, আর উদ্দিষ্ট নবী ﷺ। যেভাবেই পড়া হোক, বাক্যটি সামনের পথচলার নির্দেশ। আর আশ্বাসটাও আসে একই আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Root Before the Branches",
+          "bn": "ডালপালার আগে শিকড়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a method out of the verse. Once a messenger's message is established by its proofs, all he brings is to be received with acceptance, and objection set aside. The deniers instead picked at single rulings, like the argument over carrion, while rejecting the message itself. Such objections, he says, need not be answered one by one: li-kulli maqamin maqal, every situation has its fitting word. If such a person claims he argues to be guided, the discussion is whether the message is established; staying on the detail shows his aim is obstinacy.",
+            "bn": "সা'দী আয়াতটি থেকে একটা পদ্ধতি বের করে আনেন। রাসূলের রিসালাত দলিল দিয়ে প্রমাণিত হয়ে গেলে তিনি যা আনেন সবই মেনে নিতে হয়, আপত্তি ছেড়ে দিতে হয়। কিন্তু অস্বীকারকারীরা আলাদা আলাদা বিধানে খুঁত ধরত, যেমন মরা পশুর তর্ক, অথচ রিসালাতটাকেই মানত না। তাঁর মতে এমন আপত্তির জবাব একটা একটা করে দেওয়া জরুরি নয়। লিকুল্লি মাকামিন মাকাল: প্রত্যেক অবস্থার জন্য আছে তার উপযুক্ত কথা। এমন কেউ যদি দাবি করে যে সঠিক পথ পেতেই তর্ক করছে, তাহলে আলোচনা হবে রিসালাত প্রমাণিত কি না, তা নিয়ে। আর শুধু খুঁটিনাটিতে আটকে থাকলে বোঝা যায়, তার উদ্দেশ্য জেদ।"
+          },
+          {
+            "en": "Yet as-Sa'di does not set reason aside. The closing words, innaka la-'ala hudan mustaqim, also point, he says, to answers for those who object to particular rulings, answers given by sound reason. Hudan describes everything the Messenger brought, in its roots and its branches alike, and these are matters whose goodness, justice and wisdom are recognised by sound reason and an unspoiled fitra. That, he adds, is learned by reflecting on the details of what is commanded and what is forbidden.",
+            "bn": "তবু সা'দী যুক্তিকে বাদ দেন না। তিনি বলেন, আয়াতের শেষ কথা, ইন্নাকা লাআলা হুদাম মুস্তাকীম, বিশেষ বিশেষ বিধানে যারা আপত্তি তোলে তাদের জবাবের দিকেও ইশারা করে, সুস্থ যুক্তির জবাব। রাসূল যা কিছু এনেছেন, মূলনীতি হোক বা শাখা-প্রশাখা, সবই হুদা। আর এগুলো এমন বিষয়, যার সৌন্দর্য, ইনসাফ আর হিকমত সুস্থ বুদ্ধি আর নির্মল ফিতরাত চিনে নেয়। তিনি যোগ করেন, কী আদেশ করা হয়েছে আর কী নিষেধ, তার খুঁটিনাটি নিয়ে চিন্তা করলেই তা জানা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certain Footing, Open Call",
+          "bn": "নিশ্চিত পায়ে, খোলা দাওয়াত"
+        },
+        "p": [
+          {
+            "en": "Wad'u ila rabbik: and invite to your Lord. At-Tabari keeps the call inside the dispute: invite those who contend over your rite to follow your Lord's command in it, eating only what they slaughter after following you and leaving slaughter for idols. Al-Qurtubi makes it a call to His oneness, His religion and faith in Him; al-Muyassar, to your Lord's oneness, sincere worship and His command. Ibn Kathir sets beside it 28:87: never let them avert you from the verses of Allah after they have been revealed to you, and invite to your Lord.",
+            "bn": "ওয়াদউ ইলা রাব্বিক: আর তোমার রবের দিকে ডাকো। তাবারী দাওয়াতটাকে বিবাদের ভেতরেই রাখেন: যারা তোমার ইবাদত নিয়ে বিবাদ করে, তাদের ডাকো এ বিষয়ে তোমার রবের হুকুম মানতে। অর্থাৎ তোমার অনুসরণ করার পর তারা যা জবাই করবে কেবল তা-ই খাবে, আর দেবদেবী ও মূর্তির নামে জবাই থেকে দূরে থাকবে। কুরতুবীর মতে দাওয়াত তাঁর তাওহীদ, তাঁর দ্বীন আর তাঁর উপর ঈমানের দিকে। মুয়াসসারের মতে রবের তাওহীদ, তাঁর জন্য খাঁটি ইবাদত আর তাঁর হুকুম মানার দিকে। ইবন কাসীর এর পাশে রাখেন ২৮:৮৭ আয়াত: আল্লাহর আয়াত তোমার কাছে নাযিল হওয়ার পর তারা যেন কিছুতেই তোমাকে তা থেকে ফিরিয়ে না রাখে, আর তুমি তোমার রবের দিকে ডাকো।"
+          },
+          {
+            "en": "Then the assurance: innaka la-'ala hudan mustaqim, indeed you are upon straight guidance. Ibn Kathir: a clear, straight road that reaches the goal. At-Tabari: a straight road that never leaves the highway of truth, while those who dispute have strayed. As-Sa'di: you are confident of your affair and certain of your religion, not on a doubtful matter or an invented report that would halt you before people's whims, and that certainty gives firmness. He compares 27:79: so rely upon Allah; indeed, you are upon the clear truth.",
+            "bn": "তারপর আশ্বাস: ইন্নাকা লাআলা হুদাম মুস্তাকীম, তুমি তো সরল হিদায়াতের উপর আছ। ইবন কাসীরের ব্যাখ্যায় এ এক স্পষ্ট সোজা পথ, যা গন্তব্যে পৌঁছে দেয়। তাবারীর ভাষায়: এমন সোজা পথ, যা সত্যের রাজপথ থেকে সরে যায় না, আর বিবাদকারীরা সে পথ থেকে বিচ্যুত। সা'দী বলেন, তুমি নিজের বিষয়ে আস্থাবান, নিজের দ্বীনে নিশ্চিত। তুমি সন্দেহজনক কোনো বিষয় বা বানানো কোনো কথার উপর নেই, যা তোমাকে মানুষের খেয়ালখুশির সামনে থামিয়ে দেবে। এই নিশ্চয়তাই দৃঢ়তা দেয়। তিনি তুলনা করেন ২৭:৭৯ আয়াতের সঙ্গে: অতএব আল্লাহর উপর ভরসা করো, তুমি তো সুস্পষ্ট সত্যের উপর আছ।"
+          },
+          {
+            "en": "These verses concern the idolaters who disputed with the Prophet ﷺ over his rites and his message, as the commentators report. The verse describes what the text describes and licenses nothing against any living person or community. None of the fetched commentaries attaches a hadith to it, so none is cited here. What it leaves a reader is a posture: when objections gather around a detail, look to the root, keep the invitation open, and draw steadiness, not heat, from knowing the road you stand on.",
+            "bn": "এ আয়াতগুলো সেই মুশরিকদের নিয়ে, যারা নবী ﷺ-এর ইবাদতের নিয়ম আর তাঁর রিসালাত নিয়ে তাঁর সঙ্গে বিবাদ করেছিল, তাফসীরকারেরা যেমন জানান। আয়াতটি কেবল সেটুকুই বর্ণনা করে যা এর শব্দে আছে, আর আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। আমাদের হাতে থাকা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি, তাই এখানে কোনো হাদীস উল্লেখ করা হয়নি। পাঠকের জন্য আয়াতটি রেখে যায় একটা অবস্থান। খুঁটিনাটি ঘিরে আপত্তি জমলে শিকড়ের দিকে তাকান, দাওয়াতের দরজা খোলা রাখুন। আর যে পথে দাঁড়িয়ে আছেন তা জানেন বলেই শান্ত থাকুন, উত্তেজিত নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "22:69": {
     "sections": [
       {

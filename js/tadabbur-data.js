@@ -48993,6 +48993,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A warning is a mercy that comes with time to act. Do not take Allah's delay for safety; turn back while the warning is still a warning.",
     "lessonBn": "সতর্কবাণী এক রহমত, যা আসে কাজ করার সময় সঙ্গে নিয়ে। আল্লাহর দেরিকে নিরাপত্তা ভাববেন না; সতর্কবাণী যতক্ষণ সতর্কবাণী আছে, ততক্ষণে ফিরে আসুন।"
+  },
+  "22:67": {
+    "reflectionEn": "Every community before this one was given its own rites, a way of worship it carried out. Then the verse turns to the Prophet ﷺ: let them not contend with you over the matter, and invite to your Lord, for you are upon straight guidance. Those who denied the message would argue over its details, a rite here, a ruling there, while the message itself went unexamined. The answer does not chase the detail. It points to the road, and tells him he is standing on it. Doubts often come like that, aimed at a branch while the root is never questioned. When an objection unsettles me, do I ask what it really rests on? And does my certainty make me calmer with people, or only louder?",
+    "reflectionBn": "এর আগের প্রত্যেক উম্মতকে দেওয়া হয়েছিল নিজস্ব ইবাদতের নিয়ম, যা তারা পালন করত। তারপর আয়াত ফেরে নবী ﷺ-এর দিকে: তারা যেন এ বিষয়ে তোমার সঙ্গে বিবাদ না করে, তুমি তোমার রবের দিকে ডাকো, তুমি তো সরল হিদায়াতের উপর আছ। যারা বার্তাটাই অস্বীকার করত, তারা তর্ক বাধাত খুঁটিনাটি নিয়ে। কখনো এক আমল নিয়ে, কখনো এক বিধান নিয়ে। অথচ মূল বার্তাটা নিয়ে তারা ভেবেও দেখত না। জবাব খুঁটিনাটির পেছনে ছোটে না। দেখিয়ে দেয় আসল পথটা, আর জানিয়ে দেয়, তিনি সে পথেই দাঁড়িয়ে আছেন। সংশয় প্রায়ই এভাবেই আসে। ডালে আঘাত করে, শিকড়ের প্রশ্ন কখনো তোলে না। কোনো আপত্তি মনে খটকা জাগালে আমি কি খুঁজে দেখি, আসলে সেটা কিসের উপর দাঁড়িয়ে? আর আমার দৃঢ় বিশ্বাস কি মানুষের সঙ্গে আমাকে শান্ত রাখে, নাকি শুধু গলা চড়ায়?",
+    "pointsEn": [
+      "Which objection to my faith has unsettled me lately, and have I asked whether it is really about a detail or about the root?",
+      "When I am sure I am right, does that certainty make me steadier and gentler, or quicker to quarrel?",
+      "Do I keep inviting people to Allah after a conversation has gone badly, or do I stop calling once I stop winning?",
+      "Have I ever argued over a ruling while leaving aside whether I truly accept the One who gave it?",
+      "Is the way I worship today something I took from guidance, or only something I have grown used to?"
+    ],
+    "pointsBn": [
+      "ইদানীং ঈমান নিয়ে কোন আপত্তিটা আমার মনে খটকা জাগিয়েছে? আমি কি ভেবে দেখেছি, সেটা আসলে কোনো খুঁটিনাটি নিয়ে, নাকি মূল নিয়ে?",
+      "নিজেকে সঠিক বলে নিশ্চিত জানলে সেই নিশ্চয়তা কি আমাকে আরও স্থির আর নরম করে, নাকি ঝগড়ায় আরও তৎপর করে তোলে?",
+      "কোনো আলাপ খারাপভাবে শেষ হলেও কি আমি মানুষকে আল্লাহর দিকে ডাকতে থাকি, নাকি তর্কে জিততে না পারলেই ডাকা থামিয়ে দিই?",
+      "কখনো কি কোনো বিধান নিয়ে তর্ক করেছি, অথচ যিনি বিধান দিয়েছেন তাঁকে মন থেকে মানি কি না, সে প্রশ্ন পাশে সরিয়ে রেখেছি?",
+      "আজ আমি যেভাবে ইবাদত করি, তা কি হিদায়াত থেকে নেওয়া, নাকি শুধু অভ্যাসে দাঁড়িয়ে গেছে?"
+    ],
+    "lessonEn": "When people pick at the details of your faith, look to its root, keep inviting to your Lord, and let certainty of the straight path make you steady, not quarrelsome.",
+    "lessonBn": "কেউ আপনার দ্বীনের খুঁটিনাটি নিয়ে খোঁচালে মূলের দিকে তাকান, রবের দিকে ডাকা চালিয়ে যান, আর সরল পথের নিশ্চয়তা যেন আপনাকে স্থির করে, ঝগড়াটে নয়।"
   }
 };
 
