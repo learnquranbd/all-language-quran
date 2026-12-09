@@ -2003,6 +2003,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Leaves of the Garden",
+          "bn": "জান্নাতের পাতার পরে"
+        },
+        "p": [
+          {
+            "en": "The account of the Garden closed on leaves. In 7:22, once the two had tasted the tree, their private parts showed and they began fastening leaves of the Garden over themselves. By 7:25 the descent had been announced, with a life on the earth, a death in it and a raising from it. Then 7:26 turns from the parents to their descendants, and the first thing it gives them is a gift. Covering had been lost in the story; here it is handed back, and more besides.",
+            "bn": "জান্নাতের কাহিনি শেষ হয়েছিল গাছের পাতায়। ৭:২২ আয়াতে গাছের স্বাদ নেওয়ার পর তাঁদের দুজনের লজ্জাস্থান প্রকাশ হয়ে পড়ে, আর তাঁরা জান্নাতের পাতা দিয়ে নিজেদের ঢাকতে থাকেন। ৭:২৫ আয়াতে নেমে যাওয়ার ঘোষণা এসে গেছে: পৃথিবীতেই জীবন, সেখানেই মৃত্যু, সেখান থেকেই আবার ওঠানো। এরপর ৭:২৬ আয়াত বাবা-মা থেকে চোখ ফেরায় সন্তানদের দিকে, আর তাদের হাতে প্রথমেই তুলে দেয় একটি উপহার। কাহিনিতে যে আবরণ হারিয়ে গিয়েছিল, এখানে তা ফিরিয়ে দেওয়া হলো, সঙ্গে আরও কিছু।"
+          },
+          {
+            "en": "At-Tabari hears the verse as aimed at the Arabs of the Jahiliyya who stripped to circle the House, following Satan's lead. It shows them, he says, that Satan had dealt with them as he dealt with their parents, Adam (AS) and Hawwa, deceiving them until he took the covering Allah had given. Mujahid in at-Tabari and Qatadah in al-Baghawi describe that unclothed circling, and 7:31 takes up its occasion. Ma'arif al-Qur'an adds that the address is to every child of Adam. The verse describes a past practice and licenses nothing against any living person or community.",
+            "bn": "তাবারীর মতে আয়াতটির লক্ষ্য জাহিলী যুগের সেই আরবরা, যারা শয়ত্বানের কথামতো কাপড় খুলে কাবা তাওয়াফ করত। তিনি বলেন, আয়াত তাদের দেখিয়ে দিচ্ছে: তাদের বাবা-মা আদম (আঃ) ও হাওয়াকে ধোঁকা দিয়ে শয়ত্বান আল্লাহর দেওয়া আবরণ কেড়ে নিয়েছিল, তাদের সঙ্গেও সে ঠিক একই আচরণ করেছে। নগ্ন তাওয়াফের বর্ণনা তাবারীতে এসেছে মুজাহিদ থেকে, আর বাগাভীতে কাতাদা থেকে; এর প্রেক্ষাপট নিয়ে আলোচনা আছে ৭:৩১ আয়াতে। মাআরিফুল কুরআন যোগ করে, সম্বোধনটা আদমের প্রতিটি সন্তানের প্রতি। আয়াতটি অতীতের একটি প্রথার বর্ণনা দেয়, আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent Down, Though It Grows",
+          "bn": "নামানো, অথচ জন্মায় মাটিতে"
+        },
+        "p": [
+          {
+            "en": "The verb is anzalna, We sent down, yet cloth comes up out of the ground. Al-Baghawi first glosses it as khalaqna, We created for you. He then gives two further explanations. Clothing comes from what the earth grows, and what grows depends on what comes down from the sky, so what was sent down is its causes. Or every blessing of the earth is credited to the blessings of the sky, as in 57:25, We sent down iron, although iron is dug out of the earth.",
+            "bn": "ক্রিয়াটি আনযালনা, আমি নামিয়েছি। অথচ কাপড় তো ওঠে মাটি থেকে। বাগাভী প্রথমে এর অর্থ করেন খালাকনা, আমি তোমাদের জন্য সৃষ্টি করেছি। এরপর আরও দুটি ব্যাখ্যা আনেন। পোশাক তৈরি হয় মাটিতে যা জন্মায় তা থেকে, আর সে জন্মানো নির্ভর করে আকাশ থেকে যা নামে তার উপর; তাই নামানো হয়েছে পোশাকের কারণ ও উপকরণগুলো। অথবা পৃথিবীর সব বরকতকেই আকাশের বরকতের দিকে সম্পর্কিত করা হয়, যেমন ৫৭:২৫ আয়াতে: আমি লোহা নামিয়েছি, যদিও লোহা খুঁড়ে তোলা হয় মাটি থেকেই।"
+          },
+          {
+            "en": "Al-Qurtubi names the rain that grows cotton and flax and sustains the livestock that give wool, fur and hair, and calls the verb a figure of speech like 39:6, He sent down for you of the cattle eight in pairs. Others, he reports, say some clothing came down with Adam (AS) and Hawwa as a model; Sa'id ibn Jubayr takes anzalna as We created, citing the same 39:6; and some say it means We taught you how to make it. At-Tabari reads it as His creating clothing for them and providing it. The commentators lay these side by side without ruling between them.",
+            "bn": "কুরতুবী বলেন, এখানে উদ্দেশ্য সেই বৃষ্টি, যা তুলা ও তিসি জন্মায় আর সেই পশুদের বাঁচিয়ে রাখে, যাদের থেকে আসে পশম, লোম ও চুল। তাঁর মতে শব্দটি রূপক, ঠিক ৩৯:৬ আয়াতের মতো: তিনি তোমাদের জন্য পশুদের মধ্য থেকে আটটি নামিয়েছেন, জোড়ায় জোড়ায়। তিনি আরও কয়েকটি মত জানান। কেউ বলেন, আদম (আঃ) ও হাওয়ার সঙ্গে কিছু পোশাক নামানো হয়েছিল নমুনা হিসেবে। সাঈদ ইবন জুবাইর আনযালনার অর্থ করেন সৃষ্টি করেছি, দলিল হিসেবে আনেন সেই ৩৯:৬ আয়াতই। কেউ বলেন, অর্থ হলো: পোশাক বানানোর কৌশল আমি তোমাদের শিখিয়ে দিয়েছি। তাবারীর মতে নামানো মানে তাদের জন্য পোশাক সৃষ্টি করা ও রিযক হিসেবে দেওয়া। মুফাসসিররা মতগুলো পাশাপাশি রেখেছেন, কোনোটির পক্ষে রায় দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for What Grieves",
+          "bn": "যে নামে লজ্জার কষ্ট"
+        },
+        "p": [
+          {
+            "en": "Yuwari saw'atikum: it covers your private parts. At-Tabari explains saw'at as a veiled word for the 'awrat. Its singular, saw'ah, comes from su', harm, and the part is so named because its exposure grieves its owner; al-Baghawi gives the same reason. Ibn Kathir then ranks the two gifts. Clothing that covers is among the necessities, and rish among the completions and additions. The Muyassar puts it in its own words: a garment of necessity, and a garment of adornment that belongs to fullness and ease.",
+            "bn": "ইউওয়ারী সাওআতিকুম: যা তোমাদের লজ্জাস্থান ঢেকে রাখে। তাবারী বলেন, সাওআত শব্দটি আওরাত বা গোপন অঙ্গের ইঙ্গিতবাচক নাম। এর একবচন সাওআহ, এসেছে সূ' থেকে, যার অর্থ মন্দ বা কষ্ট। নামটা এ জন্য যে, এ অঙ্গ খুলে গেলে মানুষ নিজেই কষ্ট পায়; বাগাভীও একই কারণ দেন। ইবন কাসীর এরপর দুই নিয়ামাতের স্তর ঠিক করে দেন। ঢেকে রাখার পোশাক জরুরি প্রয়োজনের মধ্যে পড়ে, আর রীশ পূর্ণতা ও বাড়তি পাওনার মধ্যে। মুয়াসসারও নিজের ভাষায় একই কথা বলে: এক পোশাক প্রয়োজনের, আরেক পোশাক সাজসজ্জার, যা স্বাচ্ছন্দ্য ও পূর্ণতার অংশ।"
+          },
+          {
+            "en": "Al-Qurtubi reports that many scholars take the verse as proof that covering the 'awra is obligatory, while a group says it shows only a favour. He calls the first view sounder, since covering is itself part of the favour, and adds that scholars do not differ on the duty to cover it from people's eyes. Its limits are a question of law he treats at length elsewhere in the passage. As-Sa'di widens the point: Allah eased for His servants both the necessary and the beautiful in clothing, food, drink and the rest, not as ends in themselves but as help towards His worship.",
+            "bn": "কুরতুবী জানান, অনেক আলেম এ আয়াতকে আওরাত ঢাকা ফরজ হওয়ার দলিল মনে করেন, আর একদল বলেন, এতে শুধু নিয়ামাতের কথা আছে। তাঁর মতে প্রথম মতটিই বেশি সঠিক, কারণ ঢেকে রাখাটাও নিয়ামাতেরই অংশ। তিনি আরও বলেন, মানুষের চোখ থেকে আওরাত ঢেকে রাখা ফরজ, এ নিয়ে আলেমদের মধ্যে কোনো মতভেদ নেই। এর সীমা কোথায়, সে এক ফিকহি প্রশ্ন, যা তিনি একই আলোচনায় বিস্তারিত বলেছেন। সা'দী কথাটাকে আরও ছড়িয়ে দেন। পোশাক, খাবার, পানীয়, সব কিছুতেই আল্লাহ বান্দার জন্য প্রয়োজনীয়টা আর সুন্দরটা দুটোই সহজ করে দিয়েছেন। কোনোটাই নিজে উদ্দেশ্য নয়; এসব দিয়েছেন তাঁর ইবাদতে সাহায্য হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Feathers, Wealth and Finery",
+          "bn": "পালক, সম্পদ আর সাজ"
+        },
+        "p": [
+          {
+            "en": "The second gift is rish. At-Tabari says the readers of the cities in general read rishan, without an alif, and that Zirr ibn Hubaysh and al-Hasan al-Basri are reported to have read riyashan. Al-Qurtubi adds Abu 'Abd ar-Rahman to that reading, with particular transmissions from 'Asim and Abu 'Amr. At-Tabari holds rish correct because the authoritative body of readers agrees on it. He mentions a report that the Prophet ﷺ read riyash and says its chain needs looking into. In the Arabs' usage, he explains, rish is goods and wealth, sometimes clothing and garb in particular.",
+            "bn": "দ্বিতীয় উপহার রীশ। তাবারী বলেন, বিভিন্ন নগরের সাধারণ কারীরা পড়েছেন রীশান, আলিফ ছাড়া; আর যির ইবন হুবাইশ ও হাসান বসরী থেকে বর্ণিত, তাঁরা পড়তেন রিয়াশান। কুরতুবী এ পাঠে আবু আবদির রহমানের নামও যোগ করেন, সঙ্গে আসিম ও আবু আমর থেকে নির্দিষ্ট কিছু বর্ণনাধারা। তাবারীর মতে রীশই সঠিক, কারণ কারীদের নির্ভরযোগ্য দল এতে একমত। নবী ﷺ রিয়াশ পড়েছেন বলে একটি বর্ণনার কথাও তিনি তোলেন, তবে বলেন তার সনদ খতিয়ে দেখার মতো। তিনি জানান, আরবদের ব্যবহারে রীশ মানে মালপত্র ও সম্পদ, কখনো বিশেষ করে পোশাক ও সাজসরঞ্জাম।"
+          },
+          {
+            "en": "Al-Qurtubi says most linguists take rish as whatever covers, of clothing or livelihood, and that a bird's rish is the plumage Allah covered it with. The early commentators gloss it variously. Wealth: Ibn 'Abbas in the report of 'Ali ibn Abi Talhah, and Mujahid, as-Suddi, 'Urwah ibn az-Zubayr and ad-Dahhak. Clothing, living and comfort: al-'Awfi's report from Ibn 'Abbas. Livelihood: Ma'bad al-Juhani. Beauty: Ibn Zayd. Read together, they describe what a person has, and shows, beyond bare need.",
+            "bn": "কুরতুবী বলেন, অধিকাংশ ভাষাবিদের মতে রীশ হলো যা ঢেকে রাখে, পোশাক হোক বা জীবিকা; আর পাখির রীশ সেই পালক, যা দিয়ে আল্লাহ তাকে ঢেকে দিয়েছেন। প্রথম যুগের মুফাসসিররা এর নানা অর্থ করেছেন। সম্পদ: আলী ইবন আবী তালহার বর্ণনায় ইবন আব্বাস (রাঃ), আর মুজাহিদ, সুদ্দী, উরওয়া ইবনুয যুবাইর ও যাহহাক। পোশাক, জীবনযাপন ও স্বাচ্ছন্দ্য: আওফীর বর্ণনায় ইবন আব্বাস (রাঃ)। জীবিকা: মা'বাদ আল-জুহানী। সৌন্দর্য: ইবন যায়দ। সব মিলিয়ে পড়লে কথা একটাই দাঁড়ায়: প্রয়োজনের বাইরে মানুষের যা আছে, আর যা সে অন্যকে দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith, Modesty, or Armour",
+          "bn": "ঈমান, লজ্জা, নাকি বর্ম"
+        },
+        "p": [
+          {
+            "en": "Then the verse names a third garment, libas at-taqwa. Qatadah, as-Suddi and Ibn Jurayj say it is faith. Ma'bad al-Juhani says haya', modesty, and al-Baghawi gives the same from al-Hasan, because modesty prompts taqwa. Ibn 'Abbas, in al-'Awfi's report, says righteous deeds; in another report, a good bearing in the face, which al-Baghawi also gives from 'Uthman. 'Urwah says fear of Allah, and al-Kalbi, in al-Baghawi, chastity. 'Ikrimah, in Ibn Kathir, passes on as something said that it is what the God-fearing will wear on the Day of Resurrection.",
+            "bn": "এরপর আয়াত তৃতীয় এক পোশাকের নাম নেয়: লিবাসুত তাকওয়া। কাতাদা, সুদ্দী ও ইবন জুরাইজ বলেন, এটা ঈমান। মা'বাদ আল-জুহানী বলেন, হায়া বা লজ্জাশীলতা; বাগাভী হাসান বসরী থেকেও একই কথা আনেন, কারণ লজ্জা মানুষকে তাকওয়ার দিকে ঠেলে দেয়। আওফীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, নেক আমল; আরেক বর্ণনায় বলেন, চেহারার সুন্দর ভাবভঙ্গি, বাগাভী একই কথা আনেন উসমান (রাঃ) থেকেও। উরওয়া বলেন, আল্লাহর ভয়; আর বাগাভীতে কালবী বলেন, চারিত্রিক পবিত্রতা। ইবন কাসীরে ইকরিমা 'বলা হয়' বলে জানান, এ সেই পোশাক যা মুত্তাকীরা কিয়ামাতের দিন পরবে।"
+          },
+          {
+            "en": "Others keep closer to the cloth. Ibn Zayd says a person fears Allah and so covers his 'awra, and that is the garment of taqwa. Al-Baghawi brings Ibn al-Anbari in the same direction: it is the first garment, repeated to say that covering is better than nakedness at the tawaf. Zayd ibn 'Ali, in al-Baghawi and al-Qurtubi, takes it as what protects in battle: the coat of mail, the helmet, the guards for arm and leg. And some, both report, take it as the wool and coarse clothing of the scrupulous.",
+            "bn": "আরেক দল কাপড়ের কাছাকাছি থেকেছেন। ইবন যায়দ বলেন, মানুষ আল্লাহকে ভয় করে বলেই নিজের আওরাত ঢাকে, আর সেটাই তাকওয়ার পোশাক। বাগাভী ইবনুল আম্বারীর মতও এদিকেই আনেন: এ আসলে প্রথম পোশাকটিই, আবার বলা হয়েছে এ কথা জানাতে যে তাওয়াফে নগ্ন হওয়ার চেয়ে ঢেকে থাকা উত্তম। বাগাভী ও কুরতুবী দুজনেই যায়দ ইবন আলীর মত আনেন: যুদ্ধে যা দিয়ে আত্মরক্ষা হয়, বর্ম, শিরস্ত্রাণ, হাত ও পায়ের আবরণ। আর কেউ কেউ বলেন, এ হলো পরহেজগারদের পরা পশমি ও মোটা কাপড়; এ মতটিও দুজনেই উল্লেখ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi weighs them. The correct view, he says, is sensing taqwa of Allah inwardly in what He commanded and forbade, and the sayings of Ibn 'Abbas and 'Urwah return to it. Zayd ibn 'Ali's view is good, because it urges striving in Allah's path. Ibn Zayd's repeats what the verse said in its opening. The coarse-wool view is a mere claim, since the most excellent of the scholars wore fine clothes while having taqwa. Ibn Kathir, for his part, calls all these readings close to each other.",
+            "bn": "কুরতুবী মতগুলো মেপে দেখেন। তাঁর মতে সঠিক কথা হলো: আল্লাহ যা আদেশ করেছেন আর যা নিষেধ করেছেন, সে ব্যাপারে অন্তরে তাঁর তাকওয়া অনুভব করা; ইবন আব্বাস (রাঃ) ও উরওয়ার কথাও এখানেই এসে মেলে। যায়দ ইবন আলীর মতটিকে তিনি ভালো বলেন, কারণ তা জিহাদে উৎসাহ দেয়। ইবন যায়দের মতে পুনরাবৃত্তি আছে, কারণ আয়াতের শুরুতেই সে কথা বলা হয়ে গেছে। আর মোটা পশমি কাপড়ের মতটিকে তিনি নিছক দাবি বলেন, কেননা শ্রেষ্ঠ আলেমরা তাকওয়া থাকা সত্ত্বেও উন্নত কাপড় পরতেন। ইবন কাসীর অবশ্য বলেন, এ সব মত একে অন্যের কাছাকাছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worn Inside, Seen Outside",
+          "bn": "ভেতরে পরা, বাইরে দেখা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gathers the list together. The most correct reading, he says, is the soul's inward sensing of taqwa: refraining from what Allah forbade and doing what He commanded. That gathers faith, righteous deeds, modesty, fear of Allah and good bearing. Whoever fears Allah believes in Him, acts on His command, fears Him, keeps watch for Him, and is ashamed to be seen by Him where He dislikes. In such a person the marks of good appear: his bearing becomes good, and the radiance and light of faith are seen on him.",
+            "bn": "তাবারী পুরো তালিকাকে এক জায়গায় এনে জোড়া দেন। তাঁর মতে সবচেয়ে সঠিক ব্যাখ্যা হলো, মনের ভেতরে আল্লাহর তাকওয়া অনুভব করা: তিনি যা নিষেধ করেছেন তা থেকে বিরত থাকা, আর যা আদেশ করেছেন তা পালন করা। এর মধ্যেই আছে ঈমান, নেক আমল, লজ্জা, আল্লাহর ভয় আর সুন্দর ভাবভঙ্গি। যে আল্লাহকে ভয় করে, সে তাঁর উপর ঈমান রাখে, তাঁর আদেশ মানে, তাঁকে ভয় পায়, সবসময় তাঁর নজরের কথা মনে রাখে, আর তিনি অপছন্দ করেন এমন অবস্থায় তাঁর চোখে পড়তে লজ্জা পায়। এমন মানুষের মধ্যে কল্যাণের চিহ্ন ফুটে ওঠে। তার চালচলন সুন্দর হয়, আর তার উপর ঈমানের দীপ্তি ও নূর দেখা যায়।"
+          },
+          {
+            "en": "He also explains why the word is libas. Whoever wears a thing so that it, or its trace, is seen on him is its wearer; that is why spouses are a garment for each other in 2:187, and the night a garment in 78:10. As-Sa'di draws the contrast. The garment of taqwa stays with the servant and does not wear out; it is the beauty of heart and soul. Lose outward clothing and the outward 'awra shows, which does no harm when there is no choice. Lose taqwa and the inward 'awra is exposed, with disgrace.",
+            "bn": "শব্দটা কেন লিবাস, তাও তাবারী ব্যাখ্যা করেন। কেউ কোনো কিছু এমনভাবে গায়ে নিলে যে সেটা বা তার ছাপ তার উপর দেখা যায়, সে-ই তার পরিধানকারী। তাই ২:১৮৭ আয়াতে স্বামী-স্ত্রীকে একে অপরের পোশাক বলা হয়েছে, আর ৭৮:১০ আয়াতে রাতকে বলা হয়েছে পোশাক। সা'দী পার্থক্যটা স্পষ্ট করেন। তাকওয়ার পোশাক বান্দার সঙ্গে থেকে যায়, পুরোনো হয় না, নষ্টও হয় না; এ হলো অন্তর ও আত্মার সৌন্দর্য। বাইরের কাপড় না থাকলে খুলে যায় বাইরের আওরাত, তবে নিরুপায় অবস্থায় তাতে ক্ষতি নেই। তাকওয়া না থাকলে খুলে যায় ভেতরের আওরাত, সঙ্গে আসে লাঞ্ছনা ও অপমান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Libasa or Libasu",
+          "bn": "লিবাসা নাকি লিবাসু"
+        },
+        "p": [
+          {
+            "en": "The phrase is read two ways. Al-Baghawi names the people of Madinah, Ibn 'Amir and al-Kisa'i for libasa, in the accusative; at-Tabari gives it to the readers of Madinah and some of Kufah, and gives libasu, in the nominative, to most readers of Makkah, Kufah and Basrah. With libasa the sentence runs on: We sent down clothing, finery, and the garment of taqwa. With libasu a new sentence begins. Al-Baghawi notes that Ibn Mas'ud and Ubayy read it without dhalika; al-Qurtubi gives that from al-A'mash and calls it contrary to the mushaf.",
+            "bn": "অংশটি দুইভাবে পড়া হয়। বাগাভী বলেন, মদীনার কারীরা, ইবন আমির ও কিসাঈ পড়েছেন যবরসহ লিবাসা। তাবারী এ পাঠ দেন মদীনার সাধারণ কারী ও কুফার কয়েকজনকে, আর পেশসহ লিবাসু দেন মক্কা, কুফা ও বসরার অধিকাংশ কারীকে। লিবাসা পড়লে বাক্য চলতেই থাকে: আমি নামিয়েছি পোশাক, সাজ, আর তাকওয়ার পোশাকও। লিবাসু পড়লে শুরু হয় নতুন বাক্য। বাগাভী জানান, ইবন মাসউদ (রাঃ) ও উবাই (রাঃ) যালিকা শব্দটি ছাড়াই পড়েছেন। কুরতুবী আ'মাশ থেকেও এমন পাঠ আনেন, তবে বলেন তা মুসহাফের বিপরীত।"
+          },
+          {
+            "en": "The reading shapes the meaning, and the commentators divide. At-Tabari prefers libasa. On it, he says, all that was sent down, the covering, the finery and the garment of taqwa, is better than stripping at the tawaf; the verse is not telling them that some of what He sent is better than the rest. He reads the verses that follow, up to 7:33, as pressing the same command: dress, believe, and leave the stripping. Al-Qurtubi, reading libasu, takes the garment of taqwa as better than cloth, and as-Sa'di and the Muyassar read it the same way. This article settles neither.",
+            "bn": "পাঠের সঙ্গে অর্থও বদলায়, আর মুফাসসিররা এখানে দুই ভাগ। তাবারী লিবাসা পাঠকে অগ্রাধিকার দেন। তাঁর মতে এ পাঠে অর্থ দাঁড়ায়: যা কিছু নামানো হয়েছে, ঢাকার পোশাক, সাজ আর তাকওয়ার পোশাক, সবই তাওয়াফে কাপড় খুলে ফেলার চেয়ে উত্তম। আয়াত এখানে বলছে না যে নামানো জিনিসের একটি অন্যটির চেয়ে ভালো। পরের আয়াতগুলো, ৭:৩৩ পর্যন্ত, তাঁর মতে একই আদেশ জোর দিয়ে বলে: কাপড় পরো, ঈমান আনো, নগ্নতা ছাড়ো। কুরতুবী লিবাসু পড়ে অর্থ করেন, তাকওয়ার পোশাক কাপড়ের পোশাকের চেয়ে উত্তম; সা'দী ও মুয়াসসারও একই অর্থ নেন। এ লেখা কোনো পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Kept to the Margin",
+          "bn": "প্রান্তে রাখা বর্ণনাগুলো"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to it. Ibn Kathir relays from Ahmad, through Abu Umamah from 'Umar, a supplication for putting on a new garment. At-Tirmidhi records it and grades it gharib, and Ibn Kathir notes that its narrator Abu l-'Ala' ash-Shami is known by this hadith alone. Ibn Kathir also relays from Ahmad a report from 'Ali, through Abu Matar, on what to say when clothed, without grading it. Both are mentioned here and not quoted.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। ইবন কাসীর আহমাদ থেকে আবু উমামা (রাঃ)-এর সূত্রে উমার (রাঃ)-এর একটি বর্ণনা আনেন, নতুন কাপড় পরার সময়ের একটি দোয়া নিয়ে। তিরমিযী এটি সংকলন করে একে গরীব বলেছেন, আর ইবন কাসীর জানান, এর বর্ণনাকারী আবুল আলা আশ-শামী শুধু এই হাদীসের মাধ্যমেই পরিচিত। ইবন কাসীর আহমাদ থেকে আবু মাতারের সূত্রে আলী (রাঃ)-এর আরেকটি বর্ণনাও আনেন, কাপড় পরার সময় কী বলতে হয় সে বিষয়ে, কোনো মান উল্লেখ না করে। দুটিরই এখানে শুধু উল্লেখ, উদ্ধৃতি নয়।"
+          },
+          {
+            "en": "At-Tabari also carries, through al-Hasan, a report that 'Uthman spoke from the minbar about deeds done in secret, raised a saying on it to the Prophet ﷺ, and that this verse was then recited. Ibn Kathir notes that the chain runs through Sulayman ibn Arqam and has weakness in it. Ma'arif al-Qur'an quotes the saying as the Prophet's own word; this article does not, and builds nothing on it. A supplication for new clothing that Abu Dawud records is discussed with 7:31, where the command to take adornment at every masjid comes.",
+            "bn": "তাবারী হাসান বসরীর সূত্রে আরেকটি বর্ণনা আনেন: উসমান (রাঃ) মিম্বারে দাঁড়িয়ে গোপনে করা আমল নিয়ে কথা বলেন, এ বিষয়ে একটি কথা নবী ﷺ-এর দিকে সম্পর্কিত করেন, তারপর এ আয়াত তিলাওয়াত করা হয়। ইবন কাসীর জানান, এর সনদ সুলাইমান ইবন আরকামের মধ্য দিয়ে গেছে এবং তাতে দুর্বলতা আছে। মাআরিফুল কুরআন কথাটিকে নবী ﷺ-এর নিজের বাণী হিসেবে উদ্ধৃত করেছে; এ লেখা তা করে না, এর উপর কিছু দাঁড় করায়ও না। নতুন কাপড় পরার যে দোয়া আবু দাউদ সংকলন করেছেন, তার আলোচনা আছে ৭:৩১ আয়াতে, যেখানে প্রতিটি মসজিদে সাজ গ্রহণের আদেশ এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sign Put On Daily",
+          "bn": "রোজ গায়ে চড়ানো নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "The verse closes: that is among the signs of Allah, so that they may remember. At-Tabari takes the clothing and finery as among Allah's proofs, by which those who disbelieve may know the truth of His oneness and the error they persist in; He made it so that they would remember, take heed and turn back, as a mercy to His servants. Al-Qurtubi says it shows they have a Creator. For the Muyassar, it is so that you remember these favours and give thanks. As-Sa'di: by it people remember what helps and harms them, and the outward garment brings the inward one to mind.",
+            "bn": "আয়াতের শেষ কথা: এ আল্লাহর নিদর্শনগুলোর একটি, যাতে তারা উপদেশ গ্রহণ করে। তাবারীর মতে পোশাক ও সাজ আল্লাহর সেই প্রমাণগুলোর অন্তর্ভুক্ত, যা দিয়ে কুফরকারী তাঁর একত্বের সত্যতা আর নিজের পথভ্রষ্টতার ভুল চিনতে পারে। তিনি বলেন, আল্লাহ এমন করেছেন যাতে তারা স্মরণ করে, শিক্ষা নেয় আর সত্যের দিকে ফেরে; এ তাঁর বান্দাদের প্রতি রহমত। কুরতুবী বলেন, এ দেখিয়ে দেয় যে তাদের একজন স্রষ্টা আছেন। মুয়াসসার বলে, যাতে তোমরা এ নিয়ামাতগুলো মনে রাখো আর শুকরিয়া আদায় করো। সা'দী বলেন, এর মাধ্যমে মানুষ বোঝে কীসে তার লাভ আর কীসে ক্ষতি, আর বাইরের পোশাক দেখে ভেতরের পোশাকের কথা মনে পড়ে।"
+          },
+          {
+            "en": "Clothing may be the sign most people handle every day without reading it. The few minutes of dressing can carry two thoughts the verse puts side by side: this covering was provided, and another covering is better. A full wardrobe can leave a person exposed in as-Sa'di's sense, and a plain one can sit over a heart that is well dressed. None of this is a rule about fabric or price; al-Qurtubi has already refused that reading. The question is which garment gets the most attention, and which one is checked before leaving the house.",
+            "bn": "পোশাক হয়তো সেই নিদর্শন, যা মানুষ রোজ হাতে নেয়, কিন্তু পড়ে দেখে না। কাপড় পরার ওই কয়েক মিনিটে দুটি কথা মনে রাখা যায়, যা আয়াত পাশাপাশি রেখেছে: এই আবরণ আমাকে দেওয়া হয়েছে, আর এর চেয়েও উত্তম আরেক আবরণ আছে। ভরা আলমারি থাকার পরও সা'দীর অর্থে মানুষ অনাবৃত থাকতে পারে, আবার সাদামাটা কাপড়ের নিচে থাকতে পারে সুন্দর করে সাজানো একটি অন্তর। এটা কাপড়ের ধরন বা দামের কোনো নিয়ম নয়; কুরতুবী সে ব্যাখ্যা আগেই নাকচ করেছেন। প্রশ্নটা হলো, কোন পোশাকের দিকে সবচেয়ে বেশি মনোযোগ যায়, আর ঘর থেকে বেরোনোর আগে কোনটা মিলিয়ে দেখা হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "7:27": {
     "sections": [
       {

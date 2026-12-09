@@ -43759,6 +43759,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold your religion as a command to act on, not a pastime, and do not let the near life's glitter make you leave the work its meeting asks of you.",
     "lessonBn": "দ্বীনকে অবসরের বিনোদন নয়, আমল করার হুকুম হিসেবে ধরে রাখুন। হাতের কাছের দুনিয়ার চাকচিক্য যেন আপনাকে সেই সাক্ষাতের জন্য প্রয়োজনীয় আমল থেকে সরিয়ে না দেয়।"
+  },
+  "7:26": {
+    "reflectionEn": "The story of the Garden ends with two people reaching for leaves to cover themselves. The next thing their children hear is that covering has been provided: clothing to hide what shames, and finery beyond the need. Then one line reorders the whole wardrobe: the garment of taqwa, that is better. Most of us give real thought to what we wear, whether it fits, what it says, whether it is enough. The verse does not mock that; it calls clothing one of Allah's signs. But it asks about what no mirror shows. What am I wearing inside? Is there fear of Allah there, modesty, honest deeds? Or is the outside well dressed over something left uncovered?",
+    "reflectionBn": "জান্নাতের কাহিনি শেষ হয় এমন দুজন মানুষে, যারা নিজেদের ঢাকতে গাছের পাতা খুঁজছে। এরপর তাদের সন্তানেরা প্রথম যে কথা শোনে, তা হলো: আবরণের ব্যবস্থা করে দেওয়া হয়েছে। লজ্জা ঢাকার পোশাক আছে, প্রয়োজনের বাইরে সাজও আছে। তারপর একটি বাক্য গোটা আলমারির হিসাব উল্টে দেয়: তাকওয়ার পোশাক, সেটাই উত্তম। কী পরব, গায়ে মানাবে কি না, লোকে কী ভাববে, যথেষ্ট হলো কি না, এসব নিয়ে আমরা অনেকেই বেশ ভাবি। আয়াত এ ভাবনাকে তুচ্ছ করে না, পোশাককে বরং আল্লাহর নিদর্শন বলে। কিন্তু সে এমন এক জিনিসের কথা জিজ্ঞেস করে, যা কোনো আয়নায় ধরা পড়ে না। ভেতরে আমি কী পরে আছি? সেখানে কি আল্লাহর ভয় আছে, লজ্জা আছে, সৎ আমল আছে? নাকি বাইরেটা সুন্দর করে সাজানো, আর ভেতরে কিছু রয়ে গেছে খোলা?",
+    "pointsEn": [
+      "When I dressed this morning, did I remember even for a moment who provided what I put on?",
+      "How much of my care over clothing is about covering and how much about being seen, and is that a balance I could defend?",
+      "Which part of me would feel most exposed if it were seen as plainly as my clothes are?",
+      "What one habit of modesty or honest work could I put on this week as deliberately as a coat?",
+      "Do I judge anyone's faith by the cut or the cost of their clothes, when the better garment cannot be seen?"
+    ],
+    "pointsBn": [
+      "আজ সকালে কাপড় পরার সময় এক মুহূর্তের জন্য হলেও কি মনে পড়েছে, এ কাপড় কে দিয়েছেন?",
+      "পোশাক নিয়ে আমার যত্নের কতটা ঢেকে রাখার জন্য, আর কতটা লোককে দেখানোর জন্য? এই ভাগাভাগি কি আমি সমর্থন করতে পারব?",
+      "আমার কোন দিকটা আমার কাপড়ের মতো খোলাখুলি দেখা গেলে আমি সবচেয়ে বেশি লজ্জায় পড়তাম?",
+      "লজ্জাশীলতা বা সৎ আমলের কোন একটি অভ্যাস এ সপ্তাহে আমি জামা গায়ে দেওয়ার মতো সচেতনভাবে গায়ে চড়াতে পারি?",
+      "উত্তম পোশাকটি যখন চোখেই দেখা যায় না, তখন কারও কাপড়ের ধরন বা দাম দেখে আমি কি তার ঈমান মাপতে বসি?"
+    ],
+    "lessonEn": "Thank Allah for the clothing that covers and adorns you, and take greater care over the garment of taqwa, which is better than both.",
+    "lessonBn": "যে পোশাক আপনাকে ঢেকে রাখে ও সাজায়, তার জন্য আল্লাহর শুকরিয়া আদায় করুন, আর তাকওয়ার পোশাকের প্রতি আরও বেশি যত্ন নিন, কারণ সেটাই দুটোর চেয়ে উত্তম।"
   }
 };
 
