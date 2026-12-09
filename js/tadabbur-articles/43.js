@@ -4731,6 +4731,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:62": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words After the Path",
+          "bn": "সরল পথের পরে সাত শব্দ"
+        },
+        "p": [
+          {
+            "en": "The previous verse closes on a straight path: follow Me, this is a straight path. Whose command that is, and what the pronoun in 43:61 points to, are taken up in that verse's own article. This verse follows at once with seven Arabic words: wa-la yasuddannakumu sh-shaytan, innahu lakum 'aduwwun mubin. And let not Satan turn you aside; indeed he is to you a clear enemy. A prohibition comes first, then its reason. Ibn Kathir reads across the verse break without a pause: this is the straight path, and let not Satan hinder you, meaning from following the truth.",
+            "bn": "আগের আয়াত শেষ হয়েছে সরল পথের কথায়: আমার অনুসরণ করো, এটাই সরল পথ। হুকুমটা কার মুখের, আর ৪৩:৬১ আয়াতের সর্বনাম কাকে বোঝায়, সে আলোচনা ওই আয়াতের নিজস্ব প্রবন্ধে আছে। তার ঠিক পরেই আসে এ আয়াতের সাতটি আরবি শব্দ: ওয়া লা ইয়াসুদ্দান্নাকুমুশ শাইতান, ইন্নাহু লাকুম আদুওউম মুবীন। শয়তান যেন কিছুতেই তোমাদের ফিরিয়ে না দেয়, সে তো তোমাদের প্রকাশ্য শত্রু। আগে নিষেধ, তারপর তার কারণ। ইবন কাসীর দুই আয়াতের মাঝখানে থামেন না, টানা পড়ে যান: এটাই সরল পথ, আর শয়তান যেন তোমাদের বাধা না দেয়। অর্থাৎ সত্যের অনুসরণ থেকে।"
+          },
+          {
+            "en": "The verb has an echo inside the passage. The passage began at 43:57 with your people, minhu yasiddun, raising an outcry at the example of the son of Maryam, and the same root letters, s-d-d, stand in both words. Ibn Kathir's notes on that verse record glosses of laughter from Ibn 'Abbas, Mujahid and others, Qatadah's they were repelled and laughed, and Ibrahim an-Nakha'i's they turned away. A passage that opened on people turning from an example now warns its listeners against being turned. The same verb is used of the devil-companions in 43:37, whose article covers that verse.",
+            "bn": "ক্রিয়াটির একটা প্রতিধ্বনি আছে এই অংশের ভেতরেই। অংশটির শুরু ৪৩:৫৭ আয়াতে। মারইয়াম-পুত্রের দৃষ্টান্ত তোলা হলে তোমার জাতি মিনহু ইয়াসিদ্দূন, হইচই জুড়ে দিল। দুই শব্দেই একই মূল অক্ষর: স-দ-দ। ইবন কাসীর ওই আয়াতের ব্যাখ্যায় ইবন আব্বাস (রাঃ), মুজাহিদ প্রমুখের কাছ থেকে হাসাহাসির অর্থ এনেছেন। কাতাদার ভাষায় তারা বিরক্ত হয়ে হেসেছিল, আর ইবরাহীম নাখঈর ভাষায় তারা মুখ ফিরিয়ে নিয়েছিল। যে অংশের শুরু দৃষ্টান্ত থেকে মুখ ফেরানো মানুষ দিয়ে, সেটাই এখন শ্রোতাদের সাবধান করছে, কেউ যেন তোমাদের ফিরিয়ে দিতে না পারে। ৪৩:৩৭ আয়াতে শয়তান-সঙ্গীদের বেলায়ও একই ক্রিয়া এসেছে। সে আয়াতের আলোচনা তার নিজের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forbidding the Tempter, Warning the Hearer",
+          "bn": "নিষেধ শয়তানকে, সতর্কতা শ্রোতাকে"
+        },
+        "p": [
+          {
+            "en": "In its grammar the prohibition falls on Satan: let him not turn you aside. Yet the sentence is spoken to the listeners, not to him, and the commentators turn it toward them. Al-Qurtubi rephrases it as a command to the hearers: la taghtarru bi-wasawisihi, do not be taken in by his whisperings. At-Tabari spells out what being turned would mean for them: that you go against what I command for something else, swerve from the straight path, and stray. The verb ends in a doubled nun, a mark of emphasis that the glosses keep: at-Tabari's la ya'dilannakum and al-Baghawi's la yasrifannakum, let him not turn you away.",
+            "bn": "ব্যাকরণের দিক থেকে নিষেধটা শয়তানের উপর: সে যেন তোমাদের ফিরিয়ে না দেয়। অথচ কথাটা বলা হচ্ছে শ্রোতাদের, শয়তানকে নয়। তাফসীরকারেরাও বাক্যটা শ্রোতাদের দিকেই ঘুরিয়ে দেন। কুরতুবী একে শ্রোতাদের প্রতি সরাসরি হুকুমে বদলে নেন: লা তাগতাররূ বিওয়াসাওয়িসিহি, তার কুমন্ত্রণায় ধোঁকা খেয়ো না। ফিরে যাওয়ার মানে কী, তাবারী তা খুলে বলেন: আমার হুকুমের বিরুদ্ধে গিয়ে অন্য কিছু ধরা, সরল পথ থেকে বেঁকে যাওয়া, তারপর পথ হারানো। ক্রিয়ার শেষে আছে তাশদীদযুক্ত নূন, জোর দেওয়ার চিহ্ন। ব্যাখ্যাগুলোতেও সেটা থেকে গেছে: তাবারীর লা ইয়া'দিলান্নাকুম আর বাগাভীর লা ইয়াসরিফান্নাকুম। দুটোরই অর্থ, সে যেন তোমাদের সরিয়ে না দেয়।"
+          },
+          {
+            "en": "The Qur'an uses the same shape elsewhere when it warns about Satan. In 7:27: O children of Adam, la yaftinannakumu sh-shaytan, let not Satan tempt you as he removed your parents from the Garden. In 20:117 Adam (AS) is told that this is an enemy to him and his wife, fa-la yukhrijannakuma, so let him not remove you from the Garden. In 35:5: let not the Deceiver deceive you about Allah. Each time the grammar forbids the tempter, while the duty falls on the hearer, who has been told in advance what the tempter wants. The commentaries fetched here do not cite these verses; the shared wording links them.",
+            "bn": "শয়তান সম্পর্কে সাবধান করতে গিয়ে কুরআন অন্য জায়গাতেও এই গড়ন ব্যবহার করেছে। ৭:২৭ আয়াতে: হে আদম সন্তান, লা ইয়াফতিনান্নাকুমুশ শাইতান, শয়তান যেন তোমাদের ফিতনায় না ফেলে, যেমন সে তোমাদের পিতা-মাতাকে জান্নাত থেকে বের করেছিল। ২০:১১৭ আয়াতে আদম (আঃ)-কে বলা হয়, এ তোমার আর তোমার স্ত্রীর শত্রু, ফালা ইউখরিজান্নাকুমা, সে যেন তোমাদের জান্নাত থেকে বের করে না দেয়। ৩৫:৫ আয়াতে: সেই প্রতারক যেন আল্লাহ সম্পর্কে তোমাদের প্রতারিত না করে। প্রতিবারই ব্যাকরণ নিষেধ করছে প্রলোভনদাতাকে, আর দায়িত্ব পড়ছে শ্রোতার উপর। সে কী চায়, শ্রোতাকে তা আগেই জানিয়ে দেওয়া হয়েছে। এখানে যে তাফসীরগুলো দেখা হয়েছে, সেগুলো এ আয়াতগুলোর উল্লেখ করেনি। শব্দের মিলই এদের এক সুতোয় গেঁথেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned Aside From What",
+          "bn": "সরিয়ে দেওয়া কিসের থেকে"
+        },
+        "p": [
+          {
+            "en": "The verse names no object: turn you aside from what? Most commentators supply a general one. Ibn Kathir: from following the truth. At-Tabari and the Muyassar: from obedience in what is commanded and what is forbidden, and the Muyassar adds the means, bi-wasawisihi, by his whisperings. As-Sa'di: from what Allah has commanded you. Al-Baghawi: from the religion of Allah. The wording varies, but on all these readings the ground Satan contests is the whole of what Allah asks of a person, and the verse warns against losing any part of it.",
+            "bn": "আয়াতে বলা নেই, কিসের থেকে ফিরিয়ে দেওয়া। বেশির ভাগ তাফসীরকার একটা ব্যাপক অর্থ বসিয়ে দেন। ইবন কাসীর বলেন, সত্যের অনুসরণ থেকে। তাবারী আর মুয়াসসার বলেন, যা হুকুম করা হয়েছে আর যা নিষেধ করা হয়েছে, তার আনুগত্য থেকে। মুয়াসসার মাধ্যমটাও জুড়ে দেয়: বিওয়াসাওয়িসিহি, তার কুমন্ত্রণা দিয়ে। সা'দী বলেন, আল্লাহ তোমাদের যা হুকুম করেছেন তা থেকে। বাগাভী বলেন, আল্লাহর দ্বীন থেকে। ভাষা আলাদা, কিন্তু সব ব্যাখ্যাতেই শয়তানের লড়াইয়ের ময়দান হলো আল্লাহ মানুষের কাছে যা চান তার পুরোটা। আয়াত সাবধান করছে, এর কোনো অংশই যেন হাতছাড়া না হয়।"
+          },
+          {
+            "en": "Al-Qurtubi reads the verse closer to its setting. Do not be taken in, he says, by Satan's whisperings and by the doubts, shubah, of the disbelievers who dispute, for the laws of the prophets did not differ on tawhid, nor on what they reported of the knowledge of the Hour and the Garden or Fire it brings. His word for the disputers, al-mujadilin, recalls the jadal of 43:58, and his mention of the Hour reaches back to 43:61. The others leave the object open. The two readings differ in scope rather than direction, and the sources leave them side by side.",
+            "bn": "কুরতুবী আয়াতটাকে পড়েন তার প্রেক্ষাপটের আরও কাছে থেকে। তিনি বলেন, শয়তানের কুমন্ত্রণায় আর তর্কবাজ কাফিরদের সংশয়ে, শুবাহে, ধোঁকা খেয়ো না। কেননা তাওহীদের প্রশ্নে নবীদের শরীয়তে কোনো অমিল ছিল না। কিয়ামতের জ্ঞান এবং তার সঙ্গে আসা জান্নাত বা জাহান্নামের যে খবর তাঁরা দিয়েছেন, তাতেও না। তর্কবাজদের জন্য তাঁর শব্দ আল-মুজাদিলীন মনে করিয়ে দেয় ৪৩:৫৮ আয়াতের জাদালকে, আর কিয়ামতের উল্লেখ ফিরে যায় ৪৩:৬১ আয়াতে। অন্যরা বিষয়টা খোলা রেখেছেন। দুই ব্যাখ্যার তফাত পরিধিতে, দিকে নয়। সূত্রগুলো দুটোকে পাশাপাশিই রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Obedience Is Meant",
+          "bn": "আনুগত্য কার প্রতি"
+        },
+        "p": [
+          {
+            "en": "A small word divides the commentators: the me in obedience to me. At-Tabari opens his gloss with yaqulu jalla thana'uhu, He, exalted be His praise, says, and then: let not Satan turn you aside from obedience to Me in what I command you and forbid you. The speaker is Allah, continuing the wa-ttabi'un, follow Me, of the verse before. The Muyassar uses nearly the same words here, 'an ta'ati fima amurukum bihi wa-anhakum 'anhu. But on 43:61 it had glossed follow me as follow me in what I tell you from Allah, and there the speaker is the Messenger ﷺ.",
+            "bn": "ছোট্ট একটি শব্দে তাফসীরকারদের মধ্যে ভিন্নতা: আমার আনুগত্য কথাটার আমি কে। তাবারী ব্যাখ্যা শুরু করেন ইয়াকূলু জাল্লা সানাউহু দিয়ে, অর্থাৎ মহিমান্বিত আল্লাহ বলছেন। তারপর: শয়তান যেন আমার আনুগত্য থেকে তোমাদের সরিয়ে না দেয়, যা আমি তোমাদের হুকুম করি আর যা থেকে নিষেধ করি তাতে। এখানে বক্তা আল্লাহ, আগের আয়াতের ওয়াত্তাবিঊন, আমার অনুসরণ করো, তারই ধারাবাহিকতা। মুয়াসসার এখানে প্রায় একই শব্দ ব্যবহার করে: আন তাআতী ফীমা আমুরুকুম বিহী ওয়া আনহাকুম আনহু। কিন্তু ৪৩:৬১ আয়াতে সে আমার অনুসরণ করো কথাটার ব্যাখ্যা দিয়েছিল এভাবে: আল্লাহর পক্ষ থেকে আমি যা জানাই তাতে আমার অনুসরণ করো। সেখানে বক্তা রাসূল ﷺ।"
+          },
+          {
+            "en": "Read in sequence, the Muyassar's me here would be the Messenger's ﷺ, though it does not say so again in this verse; at-Tabari's is Allah's, and he says so. As-Sa'di and al-Baghawi step around the question in the third person: from what Allah has commanded you, from the religion of Allah. Ibn Kathir's from following the truth does the same. The difference over the speaker is kept here as the sources keep it, without a ruling; its root lies in 43:61. On either reading the obedience has the same content: commands and prohibitions that come from Allah.",
+            "bn": "ধারাবাহিকভাবে পড়লে মুয়াসসারের এই আমি হবেন রাসূল ﷺ, যদিও এ আয়াতে সে কথা আবার বলা হয়নি। তাবারীর আমি আল্লাহ, আর তিনি তা স্পষ্ট করেই বলেছেন। সা'দী আর বাগাভী আমি শব্দটাই এড়িয়ে গেছেন, সরাসরি আল্লাহর নাম নিয়ে বলেছেন: আল্লাহ তোমাদের যা হুকুম করেছেন তা থেকে, আল্লাহর দ্বীন থেকে। ইবন কাসীরের সত্যের অনুসরণ থেকে কথাটাও একই কাজ করে। বক্তা নিয়ে এই ভিন্নতা এখানে কোনো রায় ছাড়াই রাখা হলো, সূত্রগুলো যেভাবে রেখেছে। এর গোড়া ৪৩:৬১ আয়াতে। যেভাবেই পড়া হোক, আনুগত্যের বিষয়বস্তু একই: আল্লাহর কাছ থেকে আসা হুকুম আর নিষেধ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Enmity Shown Since Adam",
+          "bn": "আদম (আঃ) থেকেই প্রকাশ্য শত্রুতা"
+        },
+        "p": [
+          {
+            "en": "Then the reason: innahu lakum 'aduwwun mubin, he is to you a clear enemy. At-Tabari describes the enmity by what it does: he calls you to what holds your ruin and bars you from the right road, to lead you into places of destruction. Mubin he glosses with a verb: he has made his enmity plain to you. And he says how: by refusing to prostrate to your father Adam (AS), and by bringing him down through deception, idla'ihi bi-l-ghurur, until he got him out of the Garden, out of envy and wrongful aggression, hasadan wa-baghyan.",
+            "bn": "এরপর কারণ: ইন্নাহু লাকুম আদুওউম মুবীন, সে তোমাদের প্রকাশ্য শত্রু। তাবারী শত্রুতাটা চেনান তার কাজ দিয়ে। সে তোমাদের ডাকে এমন কিছুর দিকে, যাতে তোমাদের সর্বনাশ। সঠিক রাস্তা থেকে আটকে রাখে, যাতে ধ্বংসের ঘাটে নিয়ে নামাতে পারে। মুবীন শব্দের ব্যাখ্যা তিনি দেন একটি ক্রিয়া দিয়ে: সে তার শত্রুতা তোমাদের সামনে খুলে দেখিয়েছে। কীভাবে, তাও বলেন: তোমাদের পিতা আদম (আঃ)-কে সিজদা করতে অস্বীকার করে, আর ধোঁকা দিয়ে তাঁকে নিচে নামিয়ে এনে, ইদলাইহী বিল-গুরূর। এভাবে শেষ পর্যন্ত তাঁকে জান্নাত থেকে বের করে ছেড়েছে, হিংসা আর সীমালঙ্ঘনের বশে, হাসাদান ওয়া বাগইয়ান।"
+          },
+          {
+            "en": "At-Tabari's phrase is the Qur'an's own. In 7:22 Satan fa-dallahuma bi-ghurur, made the two of them fall through deception, and their Lord called to them: did I not tell you that Satan is to you a clear enemy? The refusal to prostrate is told in 2:34 and 7:11. The Muyassar keeps to the adjective, bayyin al-'adawa, plain in enmity. Between the two glosses the word holds both senses: an enemy whose hostility is evident, and an enemy who has himself made it evident. Either way, his hostility is no secret the reader must uncover; Allah has stated it.",
+            "bn": "তাবারীর শব্দগুলো কুরআনেরই শব্দ। ৭:২২ আয়াতে শয়তান ফাদাল্লাহুমা বিগুরূর, ধোঁকা দিয়ে দুজনকে নিচে নামিয়ে আনল। তখন তাদের রব তাদের ডেকে বললেন: আমি কি তোমাদের বলিনি যে শয়তান তোমাদের প্রকাশ্য শত্রু? সিজদা না করার ঘটনা আছে ২:৩৪ ও ৭:১১ আয়াতে। মুয়াসসার বিশেষণটাতেই থেমে থাকে: বাইয়িনুল আদাওয়াহ, শত্রুতায় স্পষ্ট। দুই ব্যাখ্যা মিলিয়ে শব্দটার দুটো অর্থই ধরা পড়ে। এমন শত্রু যার শত্রুতা স্পষ্ট, আবার এমন শত্রু যে নিজেই তা স্পষ্ট করে দেখিয়েছে। যেভাবেই ধরা হোক, তার শত্রুতা খুঁজে বের করার মতো গোপন কিছু নয়। আল্লাহ নিজেই তা জানিয়ে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Note Left for al-Baqarah",
+          "bn": "ব্যাখ্যা রাখা আছে আল-বাকারায়"
+        },
+        "p": [
+          {
+            "en": "On the second clause al-Qurtubi writes only that it was treated earlier, in al-Baqarah and elsewhere. At 2:168, where the same words close a command not to follow Satan's footsteps, he gives that treatment. Allah has reported that Satan is an enemy, and His report is truth. So the reasonable person must take his guard against this enemy, who has shown his enmity since the time of Adam (AS) and spent himself and his lifetime corrupting the affairs of the children of Adam. He then lists verses of warning, among them 5:91 and 35:6, and calls this the utmost in warning.",
+            "bn": "দ্বিতীয় অংশটুকু নিয়ে কুরতুবী শুধু এটুকু লেখেন যে এর আলোচনা আগে আল-বাকারা ও অন্যান্য জায়গায় হয়ে গেছে। ২:১৬৮ আয়াতে, যেখানে শয়তানের পদাঙ্ক অনুসরণ না করার হুকুমের শেষে এই একই কথা এসেছে, সেখানে তিনি সেই আলোচনা করেছেন। আল্লাহ জানিয়েছেন শয়তান শত্রু, আর তাঁর খবর সত্য। কাজেই বুদ্ধিমান মানুষের কর্তব্য এই শত্রু থেকে সাবধান থাকা। আদম (আঃ)-এর সময় থেকেই সে নিজের শত্রুতা খুলে দেখিয়েছে, আর আদম সন্তানের হাল বিগড়ে দিতে নিজেকে আর নিজের গোটা আয়ু ঢেলে দিয়েছে। এরপর তিনি সতর্কবাণীর কয়েকটি আয়াত তুলে আনেন, তার মধ্যে ৫:৯১ ও ৩৫:৬। তাঁর ভাষায়, সতর্ক করার এটাই চূড়ান্ত রূপ।"
+          },
+          {
+            "en": "As-Sa'di describes the enemy in the present tense: keen to lead you astray, spending his effort in it. Al-Qurtubi's spent himself and his lifetime and as-Sa'di's spending his effort meet from two sides. The enmity is not a closed episode with Adam (AS) but a campaign still under way. At 2:168 al-Qurtubi also relays a narration from at-Tirmidhi on the remembrance of Allah. At-Tirmidhi, on the page checked for this article, grades it hasan sahih gharib; because of that last word it is only mentioned here, and nothing is built on it.",
+            "bn": "সা'দী শত্রুটার বর্ণনা দেন বর্তমান কালে: তোমাদের পথভ্রষ্ট করতে সে মরিয়া, এতে সে নিজের সবটুকু চেষ্টা ঢেলে দেয়। কুরতুবীর নিজেকে আর নিজের আয়ু ঢেলে দেওয়া আর সা'দীর চেষ্টা ঢেলে দেওয়া, কথা দুটো দুই দিক থেকে এসে এক জায়গায় মেলে। এই শত্রুতা আদম (আঃ)-এর সঙ্গে ঘটে যাওয়া কোনো পুরোনো অধ্যায় নয়। এ এক অভিযান, যা এখনো চলছে। ২:১৬৮ আয়াতে কুরতুবী তিরমিযী থেকে আল্লাহর জিকির বিষয়ে একটি বর্ণনাও এনেছেন। এ প্রবন্ধের জন্য যে পৃষ্ঠা মিলিয়ে দেখা হয়েছে, তাতে তিরমিযী একে হাসান সহীহ গরীব বলেছেন। শেষ শব্দটির কারণে এখানে কেবল উল্লেখটুকু রইল, এর উপর কিছুই দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waiting on the Straight Path",
+          "bn": "সরল পথেই তার ঘাঁটি"
+        },
+        "p": [
+          {
+            "en": "The closing words recur across the Qur'an. Innahu lakum 'aduwwun mubin ends 2:168, 2:208 and 6:142, each after do not follow the footsteps of Satan, and 36:60, where the children of Adam are asked whether they were not charged to refrain from worshipping him. The verb of this verse appears with Satan too: in 5:91 he wants to bar you from the remembrance of Allah and from prayer, through intoxicants and gambling.",
+            "bn": "আয়াতের শেষ কথাটি কুরআনে বারবার ফিরে এসেছে। ইন্নাহু লাকুম আদুওউম মুবীন দিয়ে শেষ হয়েছে ২:১৬৮, ২:২০৮ ও ৬:১৪২ আয়াত, প্রতিবারই শয়তানের পদাঙ্ক অনুসরণ না করার নিষেধের পরে। ৩৬:৬০ আয়াতেও, যেখানে আদম সন্তানকে জিজ্ঞেস করা হয়, তাদের কি শয়তানের ইবাদত না করার নির্দেশ দেওয়া হয়নি? এ আয়াতের ক্রিয়াটিও শয়তানের সঙ্গে অন্যত্র এসেছে। ৫:৯১ আয়াতে মদ আর জুয়ার মাধ্যমে সে তোমাদের আল্লাহর জিকির আর নামাজ থেকে আটকাতে চায়।"
+          },
+          {
+            "en": "A parallel bears on the very place where this verse stands. In 7:16 Iblis says: I will surely sit in wait for them on Your straight path, siratak al-mustaqim. In 43:61 a straight path has just been named, and at-Tabari's gloss here speaks of swerving from it. By the enemy's own vow, his post is on that path, not off in some other country. Nor does he come looking like an enemy: in 7:21 he swore to Adam (AS) and his wife that he was a sincere adviser. The commentaries fetched for this verse cite none of these passages; their shared wording sets them here.",
+            "bn": "একটি আয়াত সরাসরি এ আয়াতের অবস্থানের সঙ্গে মেলে। ৭:১৬ আয়াতে ইবলীস বলে: আমি অবশ্যই তোমার সরল পথে তাদের জন্য ওত পেতে বসে থাকব, সিরাতাকাল মুস্তাকীম। ৪৩:৬১ আয়াতে এইমাত্র একটি সরল পথের কথা বলা হলো, আর তাবারীর ব্যাখ্যায় এখানে সেই পথ থেকে বেঁকে যাওয়ার কথা। শত্রুর নিজের কসম অনুযায়ী তার ঘাঁটি ওই পথের উপরেই, দূরে কোথাও নয়। আবার সে শত্রুর চেহারা নিয়েও আসে না। ৭:২১ আয়াতে সে আদম (আঃ) ও তাঁর স্ত্রীর কাছে কসম খেয়ে বলেছিল, আমি তোমাদের হিতাকাঙ্ক্ষী। এ আয়াতের জন্য দেখা তাফসীরগুলো এসব আয়াতের কোনোটির উল্লেখ করেনি। শব্দের মিলই এদের এখানে এনেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blood, Suspicion and a Door",
+          "bn": "রক্তপ্রবাহ, সন্দেহ আর বন্ধ দরজা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse, at-Tabari, al-Qurtubi, Ibn Kathir, as-Sa'di, al-Baghawi, the Muyassar or Ma'arif al-Qur'an, attaches a hadith to it or reports a cause of revelation. A general narration, not attached to this verse, shows how near the enemy works. Al-Bukhari records at 3281, from Safiyya bint Huyay (RA), that she visited the Prophet ﷺ at night during his i'tikaf, and he rose to walk her home. Two men of the Ansar saw them and hastened away. He said to them, \"Don't hurry! It is Safiya, the daughter of Huyay (i.e. my wife).\"",
+            "bn": "এ আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটিই, তাবারী, কুরতুবী, ইবন কাসীর, সা'দী, বাগাভী, মুয়াসসার বা মাআরিফুল কুরআন, আয়াতটির সঙ্গে কোনো হাদীস জোড়েনি, শানে নুযূলও বলেনি। এ আয়াতের সঙ্গে যুক্ত নয়, এমন একটি সাধারণ বর্ণনা দেখায় শত্রু কত কাছে থেকে কাজ করে। বুখারী ৩২৮১-তে সাফিয়্যা বিনতে হুয়াই (রাঃ)-এর বর্ণনা এনেছেন। নবী ﷺ তখন ইতিকাফে ছিলেন, আর সাফিয়্যা (রাঃ) রাতে তাঁর সঙ্গে দেখা করতে যান। ফেরার সময় নবী ﷺ উঠে তাঁকে এগিয়ে দিতে চললেন। আনসারের দুজন লোক তাঁদের দেখে তাড়াতাড়ি চলে যাচ্ছিল। তিনি তাদের বললেন, \"তাড়াহুড়া কোরো না, এ তো সাফিয়্যা বিনতে হুয়াই, (আমার স্ত্রী)।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "They said, \"Glorified be Allah! O Allah's Messenger (ﷺ)! (How dare we suspect you?)\" He said, \"Satan circulates in the human mind as blood circulates in it, and I was afraid that Satan might throw an evil thought (or something) into your hearts.\" The hadith stands in al-Bukhari's Sahih. The Muyassar names whisperings as the means of the barring, and the narration shows where they land. The Prophet ﷺ did not lean on the two men's good opinion of him; he shut the door before a whisper could pass through it.",
+            "bn": "তারা বলল, \"সুবহানাল্লাহ! হে আল্লাহর রাসূল!\" অর্থাৎ আপনাকে সন্দেহ করার প্রশ্নই ওঠে না। তিনি বললেন, \"শয়তান মানুষের মধ্যে রক্তের মতো চলাচল করে। আমার আশঙ্কা হলো, সে তোমাদের মনে কোনো মন্দ ধারণা, অথবা তিনি বললেন কোনো কিছু, ঢেলে দেবে।\" (আমাদের অনুবাদ) হাদীসটি বুখারীর সহীহ গ্রন্থে আছে। মুয়াসসার বলেছে, ফিরিয়ে দেওয়ার মাধ্যম হলো কুমন্ত্রণা। বর্ণনাটি দেখায়, সেই কুমন্ত্রণা গিয়ে কোথায় পড়ে। দুজন লোক তাঁর সম্পর্কে ভালো ধারণাই রাখবে, নবী ﷺ এ ভরসায় বসে থাকেননি। কোনো কুমন্ত্রণা ঢোকার আগেই তিনি দরজাটা বন্ধ করে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Enemy Is Not a Neighbour",
+          "bn": "শত্রু কোনো প্রতিবেশী নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The enemy this verse names is Satan. Al-Qurtubi joins Satan's whisperings to the doubts of the disbelievers who disputed with the Prophet ﷺ. The verse describes what the text describes, in its own setting, and licenses nothing against any living person or community. No reader may take it as permission to call a rival, a neighbour or a group the clear enemy of 43:62. In 17:53 the same warning follows a command to speak what is best, because this enemy sows discord among people, and the discord is part of his work.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াত যাকে শত্রু বলেছে, সে শয়তান। কুরতুবী শয়তানের কুমন্ত্রণার সঙ্গে নবী ﷺ-এর সঙ্গে তর্ক করা কাফিরদের সংশয়কে জুড়েছেন। আয়াতটি তা-ই বর্ণনা করে যা তার পাঠে আছে, নিজের প্রেক্ষাপটে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। প্রতিদ্বন্দ্বী, প্রতিবেশী বা কোনো দলকে ৪৩:৬২ আয়াতের প্রকাশ্য শত্রু বলে দাগিয়ে দেওয়ার অনুমতি কোনো পাঠকের নেই। ১৭:৫৩ আয়াতে একই সতর্কবাণী এসেছে উত্তম কথা বলার হুকুমের পরে, কারণ এই শত্রু মানুষের মাঝে বিবাদ বাধায়। বিবাদ বাধানোটাই তার কাজের অংশ।"
+          },
+          {
+            "en": "Read inwardly, the verse asks less what I believe about Satan than how I meet him. At-Tabari's account of the barring is quiet: going against a command for something else. Al-Qurtubi's word for the right response, at 2:168, is hadhar, staying on guard. So the question for a day is concrete: which command did I set aside today, and for what? However plain the enemy is in what Allah has said, he arrives as an adviser with a reason. The straight path of 43:61 is walked a command at a time, and the turning off it happens the same way.",
+            "bn": "নিজের দিকে ফিরিয়ে পড়লে আয়াতটি জানতে চায় না, শয়তান সম্পর্কে আমি কী বিশ্বাস করি। জানতে চায়, তার মোকাবিলা আমি কীভাবে করি। তাবারী ফিরিয়ে দেওয়ার যে ছবি আঁকেন, তা নিঃশব্দ: হুকুম ছেড়ে অন্য কিছুর দিকে চলে যাওয়া। ২:১৬৮ আয়াতে কুরতুবী সঠিক জবাবের নাম দিয়েছেন হাযার, অর্থাৎ সাবধান থাকা। তাই দিনশেষের প্রশ্নটা একেবারে বাস্তব: আজ কোন হুকুমটা পাশে সরিয়ে রেখেছি, আর কিসের জন্য? আল্লাহর কথায় শত্রুটা যত স্পষ্টই হোক, সে আসে যুক্তি হাতে উপদেশদাতার বেশে। ৪৩:৬১ আয়াতের সরল পথে চলা হয় এক এক হুকুম ধরে। সেখান থেকে সরে যাওয়াও ঘটে ঠিক সেভাবেই।"
+          }
+        ]
+      }
+    ]
+  },
   "43:65": {
     "sections": [
       {

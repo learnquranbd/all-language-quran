@@ -53689,6 +53689,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Dislike is not proof. When a truth made plain reaches you, weigh it and follow it now, before turning away from it hardens into who you are.",
     "lessonBn": "অপছন্দ কোনো প্রমাণ নয়। স্পষ্ট করে বলা সত্য যখন আপনার কাছে পৌঁছায়, তা মেপে দেখুন আর এখনই মেনে নিন, মুখ ফিরিয়ে নেওয়াটা আপনার স্বভাব হয়ে যাওয়ার আগেই।"
+  },
+  "43:62": {
+    "reflectionEn": "The verse before it points to a straight path and says, follow. This verse names who waits on that path: let not Satan turn you aside, for he is to you a clear enemy. Clear, yet he seldom arrives looking like an enemy. In the Garden he swore that he was a sincere adviser, and he did not tell Adam (AS) to abandon the command; he offered a better-sounding reason to set it aside. From the inside, being turned aside usually feels like that: a small detour, a sensible exception, a doubt dressed up as a question. In what Allah has told us, the enemy is plain. The question is whether I measure my own day against that account. What good-sounding reason moved me off a command I already knew?",
+    "reflectionBn": "আগের আয়াত একটি সরল পথ দেখিয়ে বলেছে, অনুসরণ করো। এ আয়াত জানিয়ে দেয়, সেই পথে কে ওত পেতে আছে: শয়তান যেন কিছুতেই তোমাদের ফিরিয়ে দিতে না পারে, সে তোমাদের প্রকাশ্য শত্রু। শত্রুতা প্রকাশ্য, অথচ সে খুব কমই শত্রুর চেহারা নিয়ে আসে। জান্নাতে সে কসম খেয়ে বলেছিল, আমি তোমাদের হিতাকাঙ্ক্ষী। আদম (আঃ)-কে সে হুকুম ছেড়ে দিতে বলেনি। হুকুমটা পাশে সরিয়ে রাখার একটা সুন্দর অজুহাত ধরিয়ে দিয়েছিল। ভেতর থেকে পথ থেকে সরে যাওয়াটা সাধারণত এমনই লাগে। ছোট্ট একটু ঘুরপথ, যুক্তিসংগত একটা ব্যতিক্রম, প্রশ্নের পোশাক পরা একটা সন্দেহ। আল্লাহ যা জানিয়েছেন, তাতে শত্রুটা একেবারে স্পষ্ট। প্রশ্ন হলো, নিজের দিনটাকে আমি সেই বিবরণের সঙ্গে মিলিয়ে দেখি কি না। জানা একটা হুকুম থেকে কোন সুন্দর যুক্তি আমাকে সরিয়ে নিয়ে গেছে?",
+    "pointsEn": [
+      "Which command I already know have I drifted from lately, not by refusing it but by finding something else to do instead?",
+      "When a doubt about my faith comes to me, do I take it to people of knowledge, or let it argue with me alone until it wins?",
+      "Do I treat Satan as an enemy in practice, guarding the hours, places and screens where I know I am weakest?",
+      "In my next quarrel, will I remember that the enemy this verse names is Satan, and not the person in front of me?",
+      "What advice that sounded sincere has led me away from a clear command, and did I check it against what Allah has said?"
+    ],
+    "pointsBn": [
+      "জানা কোন হুকুম থেকে ইদানীং আমি সরে গেছি? অস্বীকার করে নয়, বরং তার জায়গায় অন্য কিছু করতে করতে?",
+      "ঈমান নিয়ে কোনো সন্দেহ মনে এলে আমি কি তা আলেমদের কাছে নিয়ে যাই, নাকি একা একা তর্ক করতে দিই, যতক্ষণ না সন্দেহটাই জিতে যায়?",
+      "শয়তানকে কি আমি সত্যিই শত্রু হিসেবে দেখি? যে সময়, যে জায়গা আর যে পর্দার সামনে আমি সবচেয়ে দুর্বল, সেগুলো কি পাহারা দিয়ে রাখি?",
+      "পরের ঝগড়ায় কি আমার মনে থাকবে, এ আয়াত যাকে শত্রু বলেছে সে শয়তান, সামনের মানুষটি নয়?",
+      "কোন আন্তরিক শোনানো পরামর্শ আমাকে স্পষ্ট হুকুম থেকে দূরে সরিয়ে নিয়েছে? আল্লাহ যা বলেছেন, তার সঙ্গে কি সেটা মিলিয়ে দেখেছিলাম?"
+    ],
+    "lessonEn": "Satan's enmity is plain in what Allah has told us, though he comes dressed as advice; hold to what Allah commands, and let no sensible-sounding detour turn you from it.",
+    "lessonBn": "আল্লাহ যা জানিয়েছেন, তাতে শয়তানের শত্রুতা স্পষ্ট, যদিও সে আসে উপদেশের চেহারায়। আল্লাহর হুকুম আঁকড়ে ধরুন, আর যুক্তিসংগত শোনানো কোনো ঘুরপথ যেন আপনাকে তা থেকে সরিয়ে না নেয়।"
   }
 };
 
