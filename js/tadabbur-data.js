@@ -47275,6 +47275,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's way with those who drive out the truth does not change; hold to what is right even when it costs you, and leave the outcome to Him.",
     "lessonBn": "যারা সত্যকে বের করে দেয়, তাদের প্রতি আল্লাহর নিয়ম বদলায় না। দাম দিতে হলেও ঠিক পথে অটল থাকুন, আর পরিণতি তাঁর হাতে ছেড়ে দিন।"
+  },
+  "17:98": {
+    "reflectionEn": "A scene of the Last Day has just been drawn: people gathered on their faces, blind, dumb and deaf. Then one short verse turns back to explain it. That is their recompense, and the reason follows in the same breath: they rejected Our signs, and they said, when we are bones and crumbled dust, will we really be raised as a new creation? A sentence that might pass for an idle doubt is named as a cause. What a person says about the return is never only talk; it shapes how he lives toward it. So I ask how I receive the signs I am shown, and whether the way I spend my days says that I expect to stand again.",
+    "reflectionBn": "শেষ দিনের একটি দৃশ্য এইমাত্র আঁকা হলো: মানুষকে মুখের ভরে জড়ো করা হচ্ছে, অন্ধ, বোবা আর বধির অবস্থায়। তারপর ছোট্ট একটি আয়াত ফিরে তাকায় সেই দৃশ্যের কারণের দিকে। এটাই তাদের প্রতিফল। কারণটাও আসে সঙ্গে সঙ্গে: তারা আমার নিদর্শন প্রত্যাখ্যান করেছিল, আর বলেছিল, হাড় আর চূর্ণ ধুলো হয়ে যাওয়ার পরও কি আমাদের নতুন করে ওঠানো হবে? যে কথাকে নিছক এক সংশয় মনে হতে পারত, আয়াত তাকেই কারণ বলে চিহ্নিত করছে। ফিরে যাওয়ার ব্যাপারে মানুষ যা বলে, তা কখনো শুধু মুখের কথা থাকে না। সেই কথাই ঠিক করে দেয় সে কোন দিকে মুখ করে বাঁচবে। তাই নিজেকে জিজ্ঞেস করি, যে নিদর্শন আমাকে দেখানো হয় তা আমি কীভাবে গ্রহণ করি? আর আমার দিনগুলো যেভাবে কাটে, তা দেখে কি মনে হয় আমি আবার উঠে দাঁড়ানোর অপেক্ষায় আছি?",
+    "pointsEn": [
+      "When a sign of Allah reaches me, in a verse, a reminder or an event, do I stop and take it in, or explain it away before it can reach me?",
+      "If someone judged only by how I spend my time and money, would they guess that I expect to be raised and asked?",
+      "Which of my habits rest quietly on the thought that what is buried is finished?",
+      "When I speak about the Hereafter, do I speak as someone who expects to meet it, or as someone repeating a lesson?",
+      "Do I treat this verse as a warning about my own path, rather than a list on which to place other people?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোনো নিদর্শন যখন আমার কাছে আসে, হোক তা কোনো আয়াত, কোনো উপদেশ বা কোনো ঘটনা, আমি কি থেমে তা গ্রহণ করি? নাকি মনে পৌঁছানোর আগেই কোনো ব্যাখ্যা দিয়ে সরিয়ে দিই?",
+      "কেউ যদি শুধু দেখে আমি সময় আর টাকা কোথায় খরচ করি, সে কি বুঝতে পারবে যে আমি আবার উঠব আর জিজ্ঞাসিত হব বলে বিশ্বাস করি?",
+      "আমার কোন অভ্যাসগুলো চুপচাপ এই ধারণার উপর দাঁড়িয়ে আছে যে, যা কবরে গেল তা শেষ হয়ে গেল?",
+      "আখিরাতের কথা যখন বলি, তখন কি এমন মানুষের মতো বলি যে সত্যিই তার মুখোমুখি হবে? নাকি মুখস্থ পাঠ আওড়াই?",
+      "এ আয়াতকে কি আমি নিজের পথের সতর্কবাণী হিসেবে পড়ি, নাকি অন্যদের নাম বসানোর তালিকা বানিয়ে ফেলি?"
+    ],
+    "lessonEn": "What you believe and say about the return shapes the end you reach. Take Allah's signs seriously, and live each day as one who expects to be raised and asked.",
+    "lessonBn": "ফিরে যাওয়ার ব্যাপারে আপনি যা বিশ্বাস করেন ও বলেন, তা-ই ঠিক করে দেয় আপনার পরিণতি। আল্লাহর নিদর্শনকে গুরুত্ব দিন, আর প্রতিটি দিন এমনভাবে কাটান যেন আপনি আবার উঠবেন এবং জিজ্ঞাসিত হবেন।"
   }
 };
 

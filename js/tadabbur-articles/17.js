@@ -7247,6 +7247,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:98": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Line Drawn Under the Scene",
+          "bn": "দৃশ্যের নিচে টানা রেখা"
+        },
+        "p": [
+          {
+            "en": "Dhalika jaza'uhum bi-annahum kafaru bi-ayatina: that is their recompense, because they disbelieved in Our signs. The verse runs to fourteen Arabic words, and it follows directly on 17:97, which ended the long exchange with the Makkan deniers by describing how those left to stray will be gathered on the Day of Resurrection and where they will come to rest. Verse 98 adds nothing to that picture. It turns back to explain it, calling the whole scene a recompense and giving the reasons for it within the same sentence.",
+            "bn": "যালিকা জাযাউহুম বিআন্নাহুম কাফারূ বিআয়াতিনা: এটাই তাদের প্রতিফল, কারণ তারা আমার নিদর্শন অস্বীকার করেছিল। আয়াতে আরবি শব্দ চৌদ্দটি। এর ঠিক আগে ১৭:৯৭ আয়াত মক্কার অস্বীকারকারীদের সঙ্গে দীর্ঘ কথোপকথনের ইতি টেনেছে। সেখানে বলা হয়েছে, যাদের পথভ্রষ্ট অবস্থায় ছেড়ে দেওয়া হয়, কিয়ামতের দিন তাদের কীভাবে জড়ো করা হবে আর শেষে তারা কোথায় গিয়ে ঠাঁই নেবে। ৯৮ নম্বর আয়াত সেই ছবিতে নতুন কিছু যোগ করে না। বরং পেছন ফিরে ছবিটার ব্যাখ্যা দেয়। পুরো দৃশ্যটাকে সে প্রতিফল বলে, আর একই বাক্যে জানিয়ে দেয় তার কারণ।"
+          },
+          {
+            "en": "At-Tabari opens by naming who is meant. Allah, he writes, is saying: this that We have described of what We will do on the Day of Resurrection with these mushrikun, those who set up partners with Him. Al-Muyassar uses the same word, calling the punishment described a penalty for the mushrikin. The verse itself names no one; it speaks only of them. None of the commentaries fetched for this verse attaches a hadith to it, and none reports an occasion of revelation, so it is read here in its place in the passage.",
+            "bn": "কাদের কথা বলা হচ্ছে, তাবারী শুরুতেই তা বলে দেন। তাঁর ভাষায় আল্লাহ বলছেন: কিয়ামতের দিন এই মুশরিকদের সঙ্গে আমি যা করব বলে বর্ণনা দিয়েছি, এই সেই জিনিস। মুশরিক মানে যারা আল্লাহর সঙ্গে শরিক দাঁড় করায়। মুয়াসসারও একই শব্দ ব্যবহার করে বলে, বর্ণিত শাস্তিটা মুশরিকদের সাজা। আয়াত নিজে অবশ্য কারও নাম নেয় না, শুধু 'তারা' বলে। এ আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করে না, কোনো শানে নুযূলও বলে না। তাই আয়াতটি এখানে পড়া হচ্ছে আলোচনার ধারায় তার নিজের জায়গা থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Much That Gathers",
+          "bn": "'এটা' কতটুকু ধরে"
+        },
+        "p": [
+          {
+            "en": "The demonstrative dhalika, that, gathers up what came before, and the commentators differ a little over how much it gathers. Ibn Kathir, in the Arabic, keeps it narrow: this with which We recompensed them, the raising in blindness, dumbness and deafness, is the recompense they deserve. The abridged English says the same: this punishment, being resurrected blind, dumb and deaf, is what they deserve. At-Tabari draws the circle wider. For him that covers the gathering on their faces, blind, dumb and deaf, and also their being made to burn in the Fire, in the state the previous verse set out.",
+            "bn": "যালিকা, অর্থাৎ 'এটা', আগের কথাগুলোকে এক জায়গায় জড়ো করে। কতটুকু জড়ো করে, তা নিয়ে তাফসীরকারদের মধ্যে সামান্য পার্থক্য আছে। ইবন কাসীর আরবি তাফসীরে পরিধিটা সংকীর্ণ রাখেন। তাঁর ভাষায়: অন্ধ, বোবা আর বধির অবস্থায় ওঠানোর যে প্রতিফল আমি তাদের দিয়েছি, সেটাই তাদের প্রাপ্য প্রতিফল। সংক্ষিপ্ত ইংরেজি সংস্করণেও একই কথা: অন্ধ, বোবা ও বধির হয়ে পুনরুত্থিত হওয়ার এই শাস্তিই তাদের প্রাপ্য। তাবারী বৃত্তটা বড় করে আঁকেন। তাঁর মতে 'এটা'র মধ্যে আছে মুখের ভরে অন্ধ, বোবা ও বধির অবস্থায় জড়ো করা। আরও আছে আগের আয়াতে বর্ণিত অবস্থায় তাদের আগুনে দগ্ধ করা।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Muyassar do not list the parts. Al-Qurtubi says simply: dhalika al-'adhab, that punishment, is the recompense of their kufr, their disbelief. Al-Muyassar calls what has been described of the punishment an 'iqab, a penalty, for the mushrikin. The difference lies in scope, not in substance. Whether that points to the manner of the gathering alone, or to the gathering and the Fire together, all four read it as the punishment of 17:97 and none reads it as anything else. What follows in the verse is an explanation, not a new scene.",
+            "bn": "কুরতুবী আর মুয়াসসার অংশগুলো আলাদা করে গোনেন না। কুরতুবী সংক্ষেপে বলেন: যালিকাল আযাব, অর্থাৎ সেই শাস্তিই তাদের কুফরের প্রতিফল। মুয়াসসার বর্ণিত শাস্তিকে বলে ইকাব, মুশরিকদের জন্য সাজা। পার্থক্যটা পরিধির, মূল কথার নয়। 'এটা' শুধু জড়ো করার ধরনকে বোঝাক, কিংবা জড়ো করা আর আগুন দুটোকেই, চারজনই একে ১৭:৯৭ আয়াতের শাস্তি হিসেবে পড়েন। অন্য কোনো অর্থে কেউ পড়েন না। তাই আয়াতের বাকি অংশ নতুন কোনো দৃশ্য নয়, আগের দৃশ্যেরই ব্যাখ্যা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Earned, Not Imposed",
+          "bn": "অর্জিত, চাপিয়ে দেওয়া নয়"
+        },
+        "p": [
+          {
+            "en": "The key word is jaza', recompense, and the commentators gloss it with words that carry the sense of something owed. Ibn Kathir calls it their recompense alladhi yastahiqqunahu, which they deserve, to which their own deeds gave the claim. At-Tabari's word is thawabuhum, the word more often heard for the reward of good deeds, used here simply for what their deeds brought back to them: their thawab for their disbelief in the world. Al-Qurtubi ties the two ends together: that punishment is the jaza' of their kufr.",
+            "bn": "মূল শব্দটি জাযা, প্রতিফল। তাফসীরকারেরা এর ব্যাখ্যায় এমন শব্দ আনেন, যাতে পাওনার অর্থ আছে। ইবন কাসীর বলেন, এ তাদের সেই প্রতিফল আল্লাযী ইয়াসতাহিক্কূনাহ, যার তারা যোগ্য, যার দাবি তাদের নিজেদের কাজই তৈরি করেছে। তাবারী শব্দ বেছে নেন সাওয়াবুহুম। শব্দটা সাধারণত নেক কাজের পুরস্কার বোঝাতে শোনা যায়। এখানে এর অর্থ শুধু এটুকু: তাদের কাজ তাদের কাছে যা ফিরিয়ে এনেছে। তাবারীর ভাষায়, দুনিয়ায় তাদের কুফরের সাওয়াব। কুরতুবী দুই প্রান্তকে বেঁধে দেন: সেই শাস্তি তাদের কুফরের জাযা।"
+          },
+          {
+            "en": "Then comes the ba' of cause: bi-annahum, because they. The verse does not leave the recompense unexplained even for the length of a clause, and the commentators all read the link the same way: bi-kufrihim, by their disbelief, says at-Tabari; bi-sabab kufrihim, on account of their disbelief, says al-Muyassar; li-annahum kadhdhabu, because they belied, says Ibn Kathir. In the verse's own order the judgement comes first and its reason directly after, so the scene of 17:97 cannot be read as a fate that falls without cause.",
+            "bn": "তারপর আসে কারণ বোঝানো অব্যয় বা: বিআন্নাহুম, কারণ তারা। প্রতিফলের কথা বলে আয়াত এক মুহূর্তও তার কারণ না জানিয়ে থাকে না। তাফসীরকারেরাও সবাই এই সংযোগ একইভাবে পড়েন। তাবারী বলেন বিকুফরিহিম, তাদের কুফরের দরুন। মুয়াসসার বলে বিসাবাবি কুফরিহিম, তাদের কুফরের কারণে। ইবন কাসীর বলেন লিআন্নাহুম কাযযাবূ, কেননা তারা মিথ্যা বলে উড়িয়ে দিয়েছিল। আয়াতের নিজের বিন্যাসে রায় আগে, তার কারণ ঠিক পরে। ফলে ১৭:৯৭ আয়াতের দৃশ্যকে কারণহীন কোনো নিয়তি হিসেবে পড়ার সুযোগ থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proofs That Came as Messengers",
+          "bn": "যে প্রমাণ এসেছিল রাসূল হয়ে"
+        },
+        "p": [
+          {
+            "en": "What were the ayat they disbelieved in? The word is rendered both as verses and as signs, and the commentators here reach for proof. Ibn Kathir glosses bi-ayatina as bi-adillatina wa-hujajina, by Our evidences and Our arguments; the abridged English has Our proof and evidence. At-Tabari begins in the same place: His evidences and His arguments. Al-Muyassar speaks of their disbelief in the signs of Allah and His arguments. On this reading the denial was not a refusal of something hidden. It was a refusal of what had been shown and argued.",
+            "bn": "কোন আয়াত তারা অস্বীকার করেছিল? আয়াত শব্দের অনুবাদ কখনো হয় কুরআনের আয়াত, কখনো নিদর্শন। এখানে তাফসীরকারেরা অর্থ নেন প্রমাণ। ইবন কাসীর বিআয়াতিনা-র ব্যাখ্যা করেন বিআদিল্লাতিনা ওয়া হুজাজিনা, আমার দলিল আর আমার যুক্তি দিয়ে। সংক্ষিপ্ত ইংরেজি সংস্করণে আছে, আমার প্রমাণ ও সাক্ষ্য। তাবারীও শুরু করেন একই জায়গা থেকে: তাঁর দলিল আর তাঁর যুক্তি। মুয়াসসার বলে, আল্লাহর নিদর্শন ও তাঁর প্রমাণের প্রতি তাদের কুফর। এ পাঠে অস্বীকারটা লুকানো কোনো কিছুর বিরুদ্ধে ছিল না। যা দেখানো হয়েছিল, যুক্তি দিয়ে বোঝানো হয়েছিল, তারা তা-ই প্রত্যাখ্যান করেছিল।"
+          },
+          {
+            "en": "Then at-Tabari adds a clause none of the others has in this form: wa-hum rusuluhu, and they are His messengers, who called them to worship Him and to single Him out as God, apart from the idols and images. The proofs, in this gloss, are not only arguments on a page. They are people, sent and speaking, who brought the call to the deniers' own doors. Al-Muyassar comes close from another side. Beside the disbelief in signs it sets a second charge, their takdhib, calling His messengers liars, the messengers who called them to His worship.",
+            "bn": "এরপর তাবারী এমন একটি কথা যোগ করেন, যা এই রূপে আর কারও কাছে নেই: ওয়া হুম রুসুলুহু, আর তাঁরা হলেন তাঁর রাসূলগণ। তাঁরা মানুষকে ডেকেছিলেন আল্লাহর ইবাদতের দিকে, মূর্তি আর প্রতিমা বাদ দিয়ে কেবল তাঁকেই ইলাহ মানার দিকে। এ ব্যাখ্যায় প্রমাণ শুধু পাতায় লেখা যুক্তি নয়। প্রমাণ হলেন জীবন্ত মানুষ, যাঁদের পাঠানো হয়েছিল, যাঁরা কথা বলেছিলেন, ডাক পৌঁছে দিয়েছিলেন অস্বীকারকারীদের দরজায়। মুয়াসসার অন্য দিক থেকে কাছাকাছি কথা বলে। নিদর্শনের প্রতি কুফরের পাশে সে দ্বিতীয় একটি অভিযোগ রাখে: তাকযীব, অর্থাৎ যে রাসূলগণ তাদের আল্লাহর ইবাদতের দিকে ডেকেছিলেন, তাঁদের মিথ্যাবাদী বলা।"
+          },
+          {
+            "en": "That gloss sits well with the verses just before. The exchange of 17:90 to 17:96 turned on a messenger: the deniers demanded signs of him, and what held them back, 17:94 says, was the objection that Allah had sent a human being as a messenger. On at-Tabari's reading, their disbelief in Our ayat takes in that refusal too, the turning away from the man who stood before them with the message.",
+            "bn": "এ ব্যাখ্যা আগের আয়াতগুলোর সঙ্গে বেশ মিলে যায়। ১৭:৯০ থেকে ১৭:৯৬ পর্যন্ত পুরো কথোপকথন ঘুরেছে একজন রাসূলকে ঘিরে। অস্বীকারকারীরা তাঁর কাছে নিদর্শন দাবি করেছিল। আর ১৭:৯৪ আয়াত বলছে, তাদের ঈমান আনতে বাধা দিয়েছিল একটাই আপত্তি: আল্লাহ কি একজন মানুষকে রাসূল করে পাঠালেন? তাবারীর পাঠ ধরলে, আমার আয়াতের প্রতি তাদের কুফরের মধ্যে এই প্রত্যাখ্যানও পড়ে। বার্তা নিয়ে যে মানুষটি তাদের সামনে দাঁড়িয়েছিলেন, তাঁর থেকে মুখ ফিরিয়ে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Given to a Call",
+          "bn": "ডাকের জবাবে বলা কথা"
+        },
+        "p": [
+          {
+            "en": "The second cause is a sentence they spoke: wa-qalu, and they said. At-Tabari tells us when they said it. It was their saying idha umiru bil-iman bil-mi'ad, when they were commanded to believe in the appointed return, and in Allah's reward and punishment in the Hereafter. Al-Muyassar places it at the same moment: when they were commanded to affirm the raising. Both hear the question about bones as a reply given to a call, not a musing overheard on its own. Someone invited them to believe, and this is what they said back.",
+            "bn": "দ্বিতীয় কারণটা তাদের মুখের একটা কথা: ওয়া কালূ, আর তারা বলেছিল। কথাটা কখন বলেছিল, তাবারী তা জানিয়ে দেন। ইযা উমিরূ বিলঈমানি বিলমীআদ: যখন তাদের আদেশ করা হতো প্রতিশ্রুত প্রত্যাবর্তনে বিশ্বাস আনতে, আখিরাতে আল্লাহর পুরস্কার আর শাস্তিতে ঈমান আনতে। মুয়াসসারও কথাটাকে রাখে ঠিক সেই মুহূর্তে: যখন তাদের পুনরুত্থানকে সত্য বলে মানতে বলা হতো। দুজনের কাছেই হাড় নিয়ে প্রশ্নটা আপনমনে বলা কোনো ভাবনা নয়। এ ছিল এক আহ্বানের জবাব। কেউ তাদের ঈমানের দিকে ডেকেছিল, আর তারা ফিরিয়ে দিয়েছিল এই কথা।"
+          },
+          {
+            "en": "Ibn Kathir names the attitude behind the words. They istab'adu wuqu' al-ba'th: they held the raising to be remote, unlikely ever to happen; the abridged English renders it as they did not think the resurrection could ever happen. So the verse sets two things side by side, a disbelief and a saying, joined by a plain and. It does not let the spoken words stand apart as a private opinion with no weight. What they said is placed inside the reason for what they meet.",
+            "bn": "কথার পেছনের মনোভাবটা ইবন কাসীর চিহ্নিত করেন। ইসতাবআদূ উকূআল বা'স: তারা পুনরুত্থানকে বহু দূরের ব্যাপার ভাবত, যা কখনো ঘটবে বলে মনে হয় না। সংক্ষিপ্ত ইংরেজি সংস্করণ বলছে, পুনরুত্থান কখনো ঘটতে পারে, এটা তারা ভাবেনি। এভাবে আয়াত দুটি জিনিস পাশাপাশি রাখে, একটা কুফর আর একটা উক্তি। দুটোকে জোড়ে সাদামাটা একটি 'আর'। মুখের কথাকে আয়াত ওজনহীন ব্যক্তিগত মত হিসেবে আলাদা করে রাখে না। তারা যা বলেছিল, তা ঢুকে গেছে তাদের পরিণতির কারণের ভেতরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Too Far for Their Minds",
+          "bn": "তাদের বুদ্ধির নাগালের বাইরে"
+        },
+        "p": [
+          {
+            "en": "The question itself repeats 17:49 word for word, and the article on that verse traces its vocabulary closely, so here the glosses are kept brief. At-Tabari reads 'izaman as bones baliya, worn away, and rufatan as qad sirna turaban, we have become dust. Al-Qurtubi also gives turab. Al-Muyassar adds a step before the bones, when we have died, and renders the pair as decayed bones and crumbled parts. Ibn Kathir has bones decayed and rotted, after we have come to what we have come to: wearing away, perishing, scattering and passing into the earth.",
+            "bn": "প্রশ্নটা হুবহু ১৭:৪৯ আয়াতের কথা। সেই আয়াতের প্রবন্ধে এর শব্দগুলো খুঁটিয়ে দেখা হয়েছে, তাই এখানে ব্যাখ্যা সংক্ষেপে। তাবারী ইযামান পড়েন বালিয়া, অর্থাৎ ক্ষয়ে যাওয়া হাড়, আর রুফাতান পড়েন কাদ সিরনা তুরাবান, আমরা মাটি হয়ে গেছি। কুরতুবীও অর্থ দেন তুরাব, মাটি। মুয়াসসার হাড়ের আগে আরেকটি ধাপ যোগ করে: যখন আমরা মারা যাব। তারপর জোড়াটার অর্থ করে জীর্ণ হাড় আর গুঁড়িয়ে যাওয়া অংশ। ইবন কাসীরের কাছে এ হলো পচে-গলে যাওয়া হাড়। তাঁর ভাষায়, আমরা যে দশায় পৌঁছেছি তার পরে: ক্ষয়, বিনাশ, ছড়িয়ে পড়া, মাটিতে মিশে যাওয়া।"
+          },
+          {
+            "en": "How did they mean the question? At-Tabari hears three things in it: istinkar, refusing to accept it; isti'zam, finding it too great; and ta'ajjub, wonder that such a thing could ever be. Al-Qurtubi states the upshot plainly: fa-ankaru al-ba'th, so they denied the raising. As-Sa'di reads the question as a flat no: this will not be, because it lies at the furthest distance from their minds, which he calls fasida, corrupted. On his reading the distance lay in their minds, not in the event. They judged the raising impossible because they could not see it from where they stood.",
+            "bn": "প্রশ্নটা তারা কোন অর্থে করেছিল? তাবারী এতে তিনটি জিনিস শোনেন। ইসতিনকার, মেনে নিতে অস্বীকার। ইসতি'যাম, ব্যাপারটাকে অনেক বড় মনে করা। আর তাআজ্জুব, এমন কিছু আদৌ হতে পারে ভেবে বিস্ময়। কুরতুবী পরিণতিটা সোজা কথায় বলেন: ফাআনকারুল বা'স, ফলে তারা পুনরুত্থান অস্বীকার করল। সা'দী প্রশ্নটাকে পড়েন সরাসরি 'না' হিসেবে: এমনটা হবে না, কারণ এটা তাদের বুদ্ধি থেকে বহু দূরে। সেই বুদ্ধিকে তিনি বলেন ফাসিদা, বিকৃত। তাঁর পাঠে দূরত্বটা ছিল তাদের মনে, ঘটনার মধ্যে নয়। যেখানে তারা দাঁড়িয়ে ছিল, সেখান থেকে দেখতে পায়নি বলেই পুনরুত্থানকে তারা অসম্ভব ঠাউরেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answered Within a Breath",
+          "bn": "এক নিঃশ্বাসেই জবাব"
+        },
+        "p": [
+          {
+            "en": "The objection is not left standing. Al-Baghawi's comment on this verse is almost nothing but a pointer: fa-ajabahum Allah ta'ala, and Allah the Exalted answered them, and then he quotes the opening of 17:99, have they not seen that Allah, who created the heavens and the earth. Ibn Kathir, in the Arabic and the English alike, makes the same move at greater length. Allah argued against them, he writes, and drew their attention to His power to do it: He created the heavens and the earth, so His power to bring them back is easier than that.",
+            "bn": "আপত্তিটাকে দাঁড়িয়ে থাকতে দেওয়া হয়নি। এ আয়াতে বাগাভীর পুরো মন্তব্য প্রায় একটি ইশারা মাত্র: ফাআজাবাহুমুল্লাহু তাআলা, তখন মহান আল্লাহ তাদের জবাব দিলেন। তারপর তিনি উদ্ধৃত করেন ১৭:৯৯ আয়াতের শুরু: তারা কি দেখে না যে আল্লাহ, যিনি আসমান ও যমীন সৃষ্টি করেছেন। ইবন কাসীর আরবি ও ইংরেজি দুই সংস্করণেই একই কাজ করেন, একটু বিস্তারে। তিনি লেখেন, আল্লাহ তাদের বিরুদ্ধে যুক্তি দাঁড় করালেন, এ কাজে তাঁর ক্ষমতার দিকে তাদের দৃষ্টি ফেরালেন। আসমান ও যমীন তিনিই সৃষ্টি করেছেন। কাজেই তাদের ফিরিয়ে আনা তাঁর জন্য এর চেয়ে সহজ।"
+          },
+          {
+            "en": "He sets three passages beside it. In 40:57 the creation of the heavens and the earth is greater than the creation of mankind. In 46:33 the One who created them and was not wearied by their creation is able to give life to the dead. And 36:81 and 36:82 ask the same question and end with His command, be, and it is. The argument itself belongs to 17:99 and is left for that verse, as the question of who will bring us back is left for 17:51. Here it is enough to see that the denial is answered within a breath of being quoted.",
+            "bn": "এর পাশে তিনি তিনটি অংশ রাখেন। ৪০:৫৭ আয়াতে আছে, মানুষ সৃষ্টির চেয়ে আসমান ও যমীন সৃষ্টি বড় ব্যাপার। ৪৬:৩৩ আয়াত বলে, যিনি সেগুলো সৃষ্টি করেছেন আর তাতে ক্লান্ত হননি, তিনি মৃতকে জীবিত করতে সক্ষম। ৩৬:৮১ ও ৩৬:৮২ আয়াতে একই প্রশ্ন, আর শেষে তাঁর আদেশ: হও, আর তা হয়ে যায়। যুক্তিটার পূর্ণ আলোচনা ১৭:৯৯ আয়াতের, সেখানেই তা থাকুক। তেমনি কে আমাদের ফিরিয়ে আনবে, এ প্রশ্নও ১৭:৫১ আয়াতের জন্য রইল। এখানে এটুকু দেখাই যথেষ্ট যে অস্বীকারের কথা উদ্ধৃত হওয়ার পর এক নিঃশ্বাসের মধ্যেই জবাব এসে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning Without a Verdict",
+          "bn": "নিজের জন্য সতর্কতা, অন্যের রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: the recompense of those who rejected the signs and denied the raising, set out as their end on the Day. It licenses nothing against any living person or community. It names no one alive today, and it gives no one the right to declare another person among those it describes, or to treat anyone who doubts the resurrection, or asks honestly how it can be, with contempt or harm. The reply the Qur'an gives in the very next verse is an argument from creation.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি শুধু ততটুকুই বর্ণনা করে, যতটুকু তার শব্দে আছে: যারা নিদর্শন প্রত্যাখ্যান করেছিল আর পুনরুত্থান অস্বীকার করেছিল, কিয়ামতের দিন তাদের পরিণতি হিসেবে তাদের প্রতিফল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কারও নাম এতে নেই। অন্য কাউকে এ আয়াতে বর্ণিত লোকদের একজন বলে ঘোষণা করার অধিকারও কাউকে দেওয়া হয়নি। যে পুনরুত্থান নিয়ে সন্দেহ করে, বা আন্তরিকভাবে জানতে চায় এটা কীভাবে সম্ভব, তাকে অবজ্ঞা বা আঘাতের নিশানা বানানোর সুযোগও নেই। ঠিক পরের আয়াতে কুরআন যে জবাব দেয়, তা সৃষ্টি থেকে নেওয়া যুক্তি।"
+          },
+          {
+            "en": "What the verse offers the reader is the shape of a cause. A recompense is named, the reason comes with it, and the reason has two parts: how the signs were received, and what was said about the return. Both lie within a person's reach today. I can ask how I meet a verse that unsettles me, or a reminder that comes to me through another person: do I take it in, or explain it away before it lands? And I can ask whether my talk about the Hereafter is the talk of someone who expects to arrive there.",
+            "bn": "পাঠকের সামনে আয়াত তুলে ধরে একটি কারণের কাঠামো। প্রতিফলের নাম বলা হয়েছে, সঙ্গে এসেছে তার কারণ। কারণের দুটি দিক: নিদর্শনকে কীভাবে গ্রহণ করা হয়েছিল, আর ফিরে যাওয়া নিয়ে কী বলা হয়েছিল। দুটোই আজও মানুষের হাতের নাগালে। আমি নিজেকে জিজ্ঞেস করতে পারি, যে আয়াত আমাকে অস্বস্তিতে ফেলে, বা অন্য কারও মুখে যে উপদেশ আমার কাছে আসে, তার সঙ্গে আমি কেমন আচরণ করি। মনে বসতে দিই, নাকি পৌঁছানোর আগেই ব্যাখ্যা দিয়ে সরিয়ে দিই? আরও জিজ্ঞেস করতে পারি, আখিরাত নিয়ে আমার কথাবার্তা কি এমন কারও মতো, যে সত্যিই সেখানে পৌঁছানোর অপেক্ষায় আছে?"
+          },
+          {
+            "en": "The deniers spoke of bones and dust as an end beyond which nothing could come. A believer is not safe from that thought merely by rejecting it in words. It can live on quietly in a repentance put off for later, in a wrong done because no one saw, in a life arranged as though the grave closed the account. The verse answers that thought before it is ever spoken aloud. What a person does with the signs he is shown, and what he says of the return, do not crumble with the bones. They are what he will meet.",
+            "bn": "অস্বীকারকারীরা হাড় আর ধুলোকে এমন এক সমাপ্তি ভেবেছিল, যার পরে আর কিছু আসতে পারে না। মুখে এ ধারণা নাকচ করলেই একজন মুমিন এর হাত থেকে নিরাপদ হয়ে যায় না। ধারণাটা চুপচাপ বেঁচে থাকতে পারে পরে করব বলে ফেলে রাখা তওবার মধ্যে, কেউ দেখেনি বলে করে ফেলা অন্যায়ের মধ্যে, কবরেই হিসাব বন্ধ, এমনভাবে সাজানো জীবনের মধ্যে। মুখে উচ্চারিত হওয়ার আগেই আয়াত এ ধারণার জবাব দিয়ে রাখে। মানুষ তাকে দেখানো নিদর্শন নিয়ে কী করে, আর ফিরে যাওয়া নিয়ে কী বলে, তা হাড়ের সঙ্গে গুঁড়িয়ে যায় না। সামনে গিয়ে সে তারই মুখোমুখি হবে।"
+          }
+        ]
+      }
+    ]
+  },
   "17:101": {
     "sections": [
       {
