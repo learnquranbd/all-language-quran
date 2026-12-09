@@ -3143,6 +3143,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Clause Opens, One Closes",
+          "bn": "এক বাক্যে খোলা, এক বাক্যে বন্ধ"
+        },
+        "p": [
+          {
+            "en": "Wa ma kana lahum min awliya'a yansurunahum min duni llah: and there will not be for them any allies to aid them other than Allah. Wa man yudlili llahu fa-ma lahu min sabil: and whoever Allah sends astray, for him there is no way. The second sentence is not new. Two verses earlier, 42:44 opened with nearly the same words: wa man yudlili llahu fa-ma lahu min waliyyin min ba'dih, whoever Allah sends astray has no protector beyond Him. The clause that opened the scene now closes it.",
+            "bn": "ওয়া মা কানা লাহুম মিন আওলিয়াআ ইয়ানসুরূনাহুম মিন দূনিল্লাহ: আর আল্লাহ ছাড়া তাদের এমন কোনো অভিভাবক থাকবে না, যারা তাদের সাহায্য করবে। ওয়া মাই ইউদলিলিল্লাহু ফামা লাহূ মিন সাবীল: আর আল্লাহ যাকে পথভ্রষ্ট করেন, তার কোনো পথ নেই। দ্বিতীয় বাক্যটা পাঠকের কাছে নতুন নয়। দুই আয়াত আগে ৪২:৪৪ শুরু হয়েছিল প্রায় একই শব্দে: ওয়া মাই ইউদলিলিল্লাহু ফামা লাহূ মিন ওয়ালিয়্যিম মিম বা'দিহ, আল্লাহ যাকে পথভ্রষ্ট করেন, তাঁর পরে তার কোনো অভিভাবক নেই। যে বাক্য দিয়ে দৃশ্যটা খুলেছিল, সেই বাক্যেই এখন তা বন্ধ হচ্ছে।"
+          },
+          {
+            "en": "Between the two, the scene unfolds. The wrongdoers see the punishment and ask, hal ila maraddin min sabil: is there any way to a return? In 42:45 they are brought up to the Fire, bowed by disgrace. This verse then answers both halves of what came before. The protector, wali, that 42:44 denied them becomes the allies, awliya', who are not there, and the road, sabil, they asked about becomes the road they do not have. No commentary fetched for this verse draws this frame; it is the verses' own wording, set side by side.",
+            "bn": "এই দুইয়ের মাঝখানে দৃশ্যটা এগোয়। যালিমরা শাস্তি দেখে জিজ্ঞেস করে, হাল ইলা মারাদ্দিম মিন সাবীল: ফিরে যাওয়ার কোনো পথ আছে কি? ৪২:৪৫ আয়াতে তাদের আগুনের সামনে হাজির করা হয়, অপমানে তাদের মাথা নোয়ানো। এরপর এ আয়াত আগের দুই কথারই জবাব দেয়। ৪২:৪৪ যে ওয়ালী, অর্থাৎ অভিভাবকের কথা নাকচ করেছিল, এখানে তা হয়ে যায় আওলিয়া, যারা হাজির নেই। আর যে সাবীল বা পথের কথা তারা জিজ্ঞেস করেছিল, সেটাই হয়ে যায় এমন পথ, যা তাদের নেই। এ আয়াতের জন্য আনা কোনো তাফসীর এই কাঠামোর কথা বলে না। এটা আয়াতগুলোর নিজেদের শব্দ, পাশাপাশি রেখে দেখা।"
+          },
+          {
+            "en": "Ibn Kathir, in the abridged English of his tafsir, does read 42:44 to 42:46 as one passage. He opens it with a principle: whatever Allah wills happens, whatever He does not will does not happen, and whomever He leads astray, none can guide. He cites 18:17 for this. He also sets the wrongdoers' wish for a return beside 6:27 and 6:28, where people held over the Fire wish they could be sent back.",
+            "bn": "ইবন কাসীর অবশ্য তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে ৪২:৪৪ থেকে ৪২:৪৬ পর্যন্ত একটি অংশ হিসেবেই পড়েন। শুরুতেই তিনি একটি মূলনীতি দেন: আল্লাহ যা চান তা-ই হয়, যা চান না তা হয় না, আর তিনি যাকে পথভ্রষ্ট করেন, তাকে কেউ পথ দেখাতে পারে না। এর দলিল হিসেবে তিনি ১৮:১৭ উদ্ধৃত করেন। ফিরে যাওয়ার যে আকুতি যালিমরা জানায়, তার পাশে তিনি রাখেন ৬:২৭ ও ৬:২৮, যেখানে আগুনের কিনারে দাঁড় করানো লোকেরা আফসোস করে, আহা, যদি আমাদের ফেরত পাঠানো হত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allies Who Never Arrive",
+          "bn": "যে সাহায্যকারীরা আসে না"
+        },
+        "p": [
+          {
+            "en": "Who are these awliya'? At-Tabari places the verse on the Day of Resurrection: these disbelievers, when Allah punishes them then, have no allies to hold Allah's punishment off them, nor to take their side against their Lord for the punishment that has struck them. Al-Qurtubi and al-Muyassar gloss awliya' as a'wan and nusara', helpers and supporters. Al-Muyassar, like at-Tabari, sets the scene at the moment Allah punishes them on the Day of Resurrection, with no helpers there to aid them against His punishment.",
+            "bn": "এই আওলিয়া কারা? তাবারী আয়াতটিকে স্থাপন করেন কিয়ামতের দিনে। তাঁর ভাষ্যে, আল্লাহ যখন সেদিন এই কাফিরদের শাস্তি দেবেন, তখন এমন কোনো অভিভাবক তাদের থাকবে না, যারা আল্লাহর শাস্তি তাদের থেকে ঠেকিয়ে রাখবে। যে শাস্তি তাদের উপর নেমেছে, তা নিয়ে রবের বিরুদ্ধে কেউ তাদের পক্ষও নেবে না। কুরতুবী আর মুয়াসসার আওলিয়ার অর্থ করেন আ'ওয়ান ও নুসারা, সাহায্যকারী ও সমর্থক। মুয়াসসারও তাবারীর মতো দৃশ্যটা রাখে কিয়ামতের দিন, আল্লাহ যখন শাস্তি দেবেন সেই মুহূর্তে। সেখানে তাঁর শাস্তি থেকে তাদের বাঁচানোর মতো কোনো সাহায্যকারী নেই।"
+          },
+          {
+            "en": "Min duni llah appears in the translation here as other than Allah. Al-Qurtubi glosses the phrase directly: min duni llah, that is, from His punishment. On his reading, what is missing is help against the punishment, not merely help from someone other than Allah. Ibn Kathir's Arabic gives the missing allies a single task: to rescue them, yunqidhunahum, from what they are in, al-'adhab wa an-nakal, the punishment and the exemplary penalty. The verb is in the past, ma kana lahum, and at-Tabari keeps it so in his gloss, lam yakun lahum, while tying it to that Day.",
+            "bn": "এখানে দেখানো অনুবাদে মিন দূনিল্লাহর অর্থ করা আছে আল্লাহ ছাড়া। কুরতুবী শব্দগুচ্ছটির সরাসরি ব্যাখ্যা দেন: মিন দূনিল্লাহ, অর্থাৎ তাঁর শাস্তি থেকে। তাঁর পাঠে যা নেই, তা হল শাস্তির মোকাবিলায় সাহায্য, শুধু আল্লাহ ছাড়া অন্য কারও সাহায্য নয়। ইবন কাসীরের আরবি তাফসীর অনুপস্থিত অভিভাবকদের একটাই কাজের কথা বলে: তারা যে আযাব ও নাকালের মধ্যে আছে, অর্থাৎ শাস্তি আর দৃষ্টান্তমূলক সাজার মধ্যে, তা থেকে তাদের উদ্ধার করা, ইউনকিযূনাহুম। ক্রিয়াটি অতীত কালের, মা কানা লাহুম। তাবারী তাঁর ব্যাখ্যাতেও অতীতই রাখেন, লাম ইয়াকুন লাহুম, যদিও কথাটা বাঁধেন সেই দিনের সঙ্গেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hopes Cut at the Rising",
+          "bn": "কিয়ামতে ছিঁড়ে যাওয়া আশা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the line against what these people expected in this world. They used to promise themselves such allies there, he says; at the Rising it becomes plain, to them and to others, that the means, asbab, they had hoped in are cut, and that when Allah's punishment came it was not turned away from them. A reader may set beside his wording 2:166, where, on seeing the punishment, wa taqatta'at bihimu al-asbab, the ties are cut. The verb and the noun are the same, though as-Sa'di does not cite that verse here.",
+            "bn": "সা'দী লাইনটা পড়েন দুনিয়ায় এদের প্রত্যাশার বিপরীতে রেখে। তাঁর কথায়, দুনিয়ায় তারা এমন সাহায্যকারীর আশায় নিজেদের মন ভোলাত। কিয়ামতে তাদের কাছে, আর অন্যদের কাছেও, পরিষ্কার হয়ে যায় যে যেসব আসবাব বা অবলম্বনের উপর তারা আশা রেখেছিল, সেগুলো ছিঁড়ে গেছে। আর আল্লাহর শাস্তি যখন এল, তা তাদের থেকে সরানো হল না। তাঁর এই শব্দের পাশে পাঠক রাখতে পারেন ২:১৬৬, যেখানে শাস্তি দেখার মুহূর্তে বলা হয়েছে, ওয়া তাকাত্তা'আত বিহিমুল আসবাব, তাদের সব বন্ধন ছিন্ন হয়ে যায়। ক্রিয়া আর বিশেষ্য দুটোই এক, যদিও সা'দী এখানে সে আয়াত উদ্ধৃত করেননি।"
+          },
+          {
+            "en": "Set the glosses side by side and each names a different kind of help. At-Tabari has two: man', holding the punishment off, and intisar, taking someone's side against an opponent. Al-Qurtubi and al-Muyassar use nasr, aiding. Ibn Kathir uses inqadh, pulling someone out of what he is already in. As-Sa'di uses daf', turning a blow away. Between them they cover help before the blow, during it and after it. The verse denies every one of them, and it does so in a single clause.",
+            "bn": "ব্যাখ্যাগুলো পাশাপাশি রাখলে দেখা যায়, প্রত্যেকে আলাদা ধরনের সাহায্যের নাম নিচ্ছেন। তাবারী আনেন দুটি: মান', মানে শাস্তি ঠেকিয়ে রাখা, আর ইনতিসার, মানে প্রতিপক্ষের বিরুদ্ধে কারও পক্ষ নেওয়া। কুরতুবী আর মুয়াসসার বলেন নাসর, সাহায্য করা। ইবন কাসীর বলেন ইনকায, কেউ যে বিপদে পড়েই আছে, তা থেকে তাকে টেনে বের করা। সা'দী বলেন দাফ', আঘাতটা সরিয়ে দেওয়া। সব মিলিয়ে আঘাতের আগে, আঘাতের সময় আর আঘাতের পরে, সব রকমের সাহায্যের কথাই এখানে আছে। আয়াতটি একটিমাত্র বাক্যে এর প্রত্যেকটিকে নাকচ করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words the Surah Used Before",
+          "bn": "সূরায় আগেও এসেছে যে শব্দ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's second verb deserves a pause. Wa la yantasiruna lahum min rabbihim: nor do they take up their cause against their Lord. It shares the root n-s-r with yansurunahum in this verse, and it is the very form the surah has just used twice. 42:39 praises those who, when tyranny strikes them, yantasirun, defend themselves. 42:41 says that whoever intasara after being wronged bears no blame. The word that allowed the wronged to stand up for themselves in this world now names what no one can do against Allah.",
+            "bn": "তাবারীর দ্বিতীয় ক্রিয়াটায় একটু থামা দরকার। ওয়া লা ইয়ানতাসিরূনা লাহুম মিন রাব্বিহিম: তাদের রবের বিরুদ্ধে কেউ তাদের পক্ষ নিয়ে দাঁড়ায় না। এর ধাতু ন-স-র, এ আয়াতের ইয়ানসুরূনাহুম শব্দেরও তা-ই। আর ক্রিয়ার রূপটা ঠিক সেটাই, যা সূরাটি একটু আগে দুবার ব্যবহার করেছে। ৪২:৩৯ প্রশংসা করে তাদের, যারা যুলুমের শিকার হলে ইয়ানতাসিরূন, নিজেদের রক্ষা করে। ৪২:৪১ বলে, যুলুমের শিকার হওয়ার পর যে ইনতাসারা, তার কোনো দোষ নেই। দুনিয়ায় যে শব্দ মজলুমকে নিজের পক্ষে দাঁড়ানোর অনুমতি দিয়েছিল, এখানে সেই শব্দই বোঝায় এমন কাজ, যা আল্লাহর বিরুদ্ধে কেউ করতে পারে না।"
+          },
+          {
+            "en": "The same passage uses sabil in another sense. Of the one who answers a wrong, 42:41 says ma 'alayhim min sabil, there is no case against them, and 42:42 places the sabil on those who wrong people. There the translation renders it as a cause for blame against someone; here it is a road. None of the commentators fetched for this verse remarks on the repetition. It is simply there in the text, two words carried from the courts of this world to the court of the next.",
+            "bn": "একই অংশে সাবীল শব্দটাও এসেছে অন্য অর্থে। যুলুমের জবাব যে দেয়, তার সম্পর্কে ৪২:৪১ বলে, মা 'আলাইহিম মিন সাবীল, তাদের বিরুদ্ধে কোনো অভিযোগ নেই। আর ৪২:৪২ সাবীল রাখে তাদের উপর, যারা মানুষের উপর যুলুম করে। সেখানে শব্দটির মানে দাবি, কারও বিরুদ্ধে ব্যবস্থা নেওয়ার পথ। এখানে এর মানে রাস্তা। এ আয়াতের জন্য আনা কোনো তাফসীরকার এই পুনরাবৃত্তির কথা বলেন না। শব্দ দুটি কেবল পাঠের ভেতরেই আছে, দুনিয়ার আদালত থেকে উঠে এসেছে পরকালের আদালতে।"
+          },
+          {
+            "en": "Awliya' too has a history in the surah. 42:6 speaks of those who take allies besides Him, and 42:9 asks whether they have taken allies besides Him, then answers: Allah, He is the Protector, al-Wali. 42:8 closes with the wrongdoers having no protector and no helper, and 42:31 tells its hearers they have none besides Allah. What those verses stated as a fact, this verse shows as an event: on the Day of Resurrection the allies are simply not there. The commentators fetched here do not draw these links.",
+            "bn": "আওলিয়া শব্দেরও এ সূরায় একটা ইতিহাস আছে। ৪২:৬ বলে তাদের কথা, যারা তাঁকে ছাড়া অন্যদের অভিভাবক বানিয়েছে। ৪২:৯ প্রশ্ন করে, তারা কি তাঁকে ছাড়া অভিভাবক গ্রহণ করেছে? তারপর নিজেই জবাব দেয়: আল্লাহই অভিভাবক, আল-ওয়ালী। ৪২:৮ শেষ হয় এ কথায় যে যালিমদের কোনো অভিভাবক নেই, সাহায্যকারীও নেই। আর ৪২:৩১ শ্রোতাদের বলে, আল্লাহ ছাড়া তাদেরও কেউ নেই। ওই আয়াতগুলো যা তথ্য হিসেবে বলেছিল, এ আয়াত তা ঘটনা হিসেবে দেখায়: কিয়ামতের দিন অভিভাবকেরা সেখানে নেই। এখানে আনা তাফসীরগুলো এসব যোগসূত্র টানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Road Is Closed?",
+          "bn": "কোন পথটা বন্ধ?"
+        },
+        "p": [
+          {
+            "en": "Fa-ma lahu min sabil: for him there is no way. A way to what? Here the commentators divide. At-Tabari reads it as a road to the truth: whomever Allah forsakes from the road of truth has no road by which to reach it. As-Sa'di likewise: no way by which his guidance comes about. Al-Qurtubi and al-Muyassar name two destinations, a road reaching the truth in this world and the Garden in the next, and give a reason: the ways of salvation, an-najat, have been blocked to him.",
+            "bn": "ফামা লাহূ মিন সাবীল: তার কোনো পথ নেই। কিসের পথ? এখানে তাফসীরকারদের পথও আলাদা হয়ে যায়। তাবারী একে পড়েন সত্যে পৌঁছানোর রাস্তা হিসেবে: আল্লাহ যাকে সত্যের পথ থেকে ছেড়ে দেন, সেখানে পৌঁছানোর কোনো রাস্তা তার নেই। সা'দীও তেমনই বলেন: এমন কোনো পথ নেই, যা দিয়ে তার হিদায়াত আসবে। কুরতুবী আর মুয়াসসার দুটি গন্তব্যের নাম নেন: দুনিয়ায় সত্যে পৌঁছানোর রাস্তা, আর আখিরাতে জান্নাতে পৌঁছানোর রাস্তা। কারণও তাঁরা বলে দেন: নাজাতের, অর্থাৎ মুক্তির পথ তার জন্য বন্ধ হয়ে গেছে।"
+          },
+          {
+            "en": "Al-Baghawi has a road to what is right and to reaching the truth in this world, and to the Garden in the hereafter, and adds that the road of good has been closed to them. Ibn Kathir reads the word differently. His Arabic has laysa lahu khalas, he has no way out, and the abridged English renders it as no salvation. On this reading the sabil is an escape from the punishment, the very thing the wrongdoers asked for in 42:44.",
+            "bn": "বাগাভীর ব্যাখ্যায় এটি সঠিকের দিকে যাওয়ার রাস্তা: দুনিয়ায় সত্যে পৌঁছানোর, আর আখিরাতে জান্নাতে পৌঁছানোর। তিনি যোগ করেন, কল্যাণের পথ তাদের জন্য রুদ্ধ হয়ে গেছে। ইবন কাসীর শব্দটা পড়েন ভিন্নভাবে। তাঁর আরবি তাফসীরে আছে, লাইসা লাহূ খালাস, তার কোনো নিস্তার নেই। সংক্ষিপ্ত ইংরেজি সংস্করণে এর অনুবাদ করা হয়েছে, মুক্তি নেই। এই পাঠে সাবীল মানে শাস্তি থেকে বেরোনোর পথ, ঠিক যেটা যালিমরা ৪২:৪৪ আয়াতে চেয়েছিল।"
+          },
+          {
+            "en": "So the word faces two ways. For at-Tabari and as-Sa'di it is the road to the truth and to guidance, and al-Baghawi, al-Qurtubi and al-Muyassar run that road on to the Garden. For Ibn Kathir it is a way out of the punishment itself. One reading looks to guidance, the other to rescue. The commentators fetched here set down their glosses without arguing against each other, and this article leaves the question open.",
+            "bn": "তাহলে শব্দটা দুই দিকে মুখ করে আছে। তাবারী আর সা'দীর কাছে এটা সত্য আর হিদায়াতের পথ। বাগাভী, কুরতুবী আর মুয়াসসার সেই পথটাকে টেনে নিয়ে যান জান্নাত পর্যন্ত। ইবন কাসীরের কাছে এটা খোদ শাস্তি থেকে বেরোনোর পথ। একটি পাঠের নজর হিদায়াতের দিকে, অন্যটির নজর উদ্ধারের দিকে। এখানে আনা তাফসীরকারেরা একে অন্যের বিরুদ্ধে যুক্তি না দিয়ে নিজ নিজ ব্যাখ্যা রেখে গেছেন। এ লেখাও প্রশ্নটার মীমাংসা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom He Sends Astray",
+          "bn": "যাকে তিনি পথভ্রষ্ট করেন"
+        },
+        "p": [
+          {
+            "en": "Wa man yudlili llahu: whoever Allah sends astray. At-Tabari glosses the verb as forsaking: whomever He forsakes, yakhdhuluhu, from the road of truth. He then gives the reason no road to it remains: guidance and misguidance are in His hand, to the exclusion of everyone besides Him. Al-Muyassar keeps that last clause almost word for word, and adds a cause on the human side. Its gloss reads: whomever Allah sends astray because of his disbelief and his wrongdoing, bi-sababi kufrihi wa zulmihi.",
+            "bn": "ওয়া মাই ইউদলিলিল্লাহ: আল্লাহ যাকে পথভ্রষ্ট করেন। তাবারী ক্রিয়াটির অর্থ করেন ছেড়ে দেওয়া: সত্যের পথ থেকে যাকে তিনি ছেড়ে দেন, ইয়াখযুলুহু। তারপর বলেন, সেখানে পৌঁছানোর কোনো রাস্তা কেন আর থাকে না: হিদায়াত আর পথভ্রষ্ট করা তাঁরই হাতে, আর কারও হাতে নয়। মুয়াসসার শেষ কথাটা প্রায় হুবহু রাখে, সঙ্গে মানুষের দিক থেকে একটা কারণ যোগ করে। তার ব্যাখ্যা: আল্লাহ যাকে তার কুফর আর যুলুমের কারণে পথভ্রষ্ট করেন, বিসাবাবি কুফরিহী ওয়া যুলমিহ।"
+          },
+          {
+            "en": "As-Sa'di ties the straying to what these people did. They went astray, he says, when they claimed for their partners the power to bring benefit and to ward off harm; then, on that Day, their straying became plain. Ibn Kathir, in the abridged English, sets the whole passage under the divine will: whatever He wills happens, and whomever He leads astray, none can guide. So at-Tabari stresses that the matter is in Allah's hand, al-Muyassar joins to it disbelief and wrongdoing, and as-Sa'di names a false claim that came first.",
+            "bn": "সা'দী পথভ্রষ্টতাকে যুক্ত করেন এদের নিজেদের কাজের সঙ্গে। তাঁর কথায়, তারা পথ হারিয়েছিল তখনই, যখন নিজেদের শরিকদের ব্যাপারে দাবি করেছিল যে তারা উপকার করতে পারে, ক্ষতি ঠেকাতে পারে। তারপর সেই দিনে তাদের পথভ্রষ্টতা প্রকাশ হয়ে পড়ে। ইবন কাসীর সংক্ষিপ্ত ইংরেজি সংস্করণে পুরো অংশটাকে রাখেন আল্লাহর ইচ্ছার অধীনে: তিনি যা চান তা-ই হয়, আর তিনি যাকে পথভ্রষ্ট করেন, তাকে কেউ পথ দেখাতে পারে না। তাহলে তাবারী জোর দেন বিষয়টা আল্লাহর হাতে, মুয়াসসার এর সঙ্গে জুড়ে দেয় কুফর আর যুলুম, আর সা'দী নাম নেন আগে করা এক মিথ্যা দাবির।"
+          },
+          {
+            "en": "These are the commentators' own emphases, and they are reported here as such. How Allah's sending astray relates to a person's own choices is a question theologians have argued at length, and this article takes no side in it. What the verse itself states is that whoever He sends astray has no way. At-Tabari and al-Muyassar add the reason in nearly the same words: guidance and misguidance belong to Him, and to no one besides.",
+            "bn": "এগুলো তাফসীরকারদের নিজেদের জোর দেওয়ার জায়গা, এখানে সেভাবেই তুলে ধরা হল। আল্লাহর পথভ্রষ্ট করার সঙ্গে মানুষের নিজের বেছে নেওয়ার সম্পর্ক কী, তা নিয়ে কালামবিদরা দীর্ঘ বিতর্ক করেছেন। এ লেখা সে বিতর্কে কোনো পক্ষ নেয় না। আয়াত নিজে যা বলে তা হল, আল্লাহ যাকে পথভ্রষ্ট করেন, তার কোনো পথ নেই। তাবারী আর মুয়াসসার প্রায় একই শব্দে কারণটা যোগ করেন: হিদায়াত আর পথভ্রষ্ট করা তাঁরই, আর কারও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Door Before the Day",
+          "bn": "সেই দিনের আগে খোলা দরজা"
+        },
+        "p": [
+          {
+            "en": "The next verse turns from the scene to its hearers: istajibu li-rabbikum, respond to your Lord, before a Day comes from Allah, la maradda lahu, that cannot be turned back. Marad was the wrongdoers' word in 42:44, their plea for a way to return; in 42:47 the same word is denied to the Day itself. Ma lakum min malja'in yawma'idhin: no refuge for you that Day. Ma'arif al-Qur'an, reading these verses together, says verse 47 advises them to repent and embrace faith before the scourge of Doomsday comes.",
+            "bn": "পরের আয়াত দৃশ্য থেকে মুখ ফেরায় শ্রোতাদের দিকে: ইসতাজীবূ লিরাব্বিকুম, তোমাদের রবের ডাকে সাড়া দাও, আল্লাহর পক্ষ থেকে এমন এক দিন আসার আগে, লা মারাদ্দা লাহূ, যা আর ফেরানো যাবে না। মারাদ্দ শব্দটা ছিল ৪২:৪৪ আয়াতে যালিমদের মুখে, ফিরে যাওয়ার পথ চেয়ে তাদের আকুতিতে। ৪২:৪৭ আয়াতে সেই শব্দই নাকচ হয় খোদ দিনটির বেলায়। মা লাকুম মিম মালজাইঁ ইয়াওমাইযিন: সেদিন তোমাদের কোনো আশ্রয় থাকবে না। মাআরিফুল কুরআন আয়াতগুলো একসঙ্গে পড়ে বলে, ৪৭ নম্বর আয়াতে তাদের উপদেশ দেওয়া হয়েছে, কিয়ামতের বিপর্যয় আসার আগে তওবা করে ঈমান আনতে।"
+          },
+          {
+            "en": "So the closed road is shown while the road is still open. No commentary fetched for this verse attaches a hadith to it. A general narration, not tied to this verse, shows the Prophet ﷺ asking for the very thing the verse says can be lost. In Sahih Muslim (2721), 'Abdullah reported that Allah's Messenger ﷺ used to supplicate in these words: \"O Allah. I beg of Thee the right guidance, safeguard against evils, chastity and freedom from want.\" Muslim places it in his Sahih. If the one who brought guidance asked for it, no one else is past needing to.",
+            "bn": "বন্ধ পথটা তাই দেখানো হচ্ছে এমন সময়ে, যখন পথ এখনো খোলা। এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করে না। এ আয়াতের সঙ্গে যুক্ত নয় এমন একটি সাধারণ বর্ণনায় দেখা যায়, আয়াতটি যা হারিয়ে যেতে পারে বলে জানায়, নবী ﷺ নিজে ঠিক সেটাই চাইতেন। সহীহ মুসলিমে (২৭২১) আবদুল্লাহ (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ এই শব্দে দু'আ করতেন: \"হে আল্লাহ, আমি তোমার কাছে হিদায়াত, তাকওয়া, পবিত্রতা আর অভাবমুক্তি চাই।\" (আমাদের অনুবাদ) মুসলিম একে তাঁর সহীহ গ্রন্থে স্থান দিয়েছেন। হিদায়াত যিনি নিয়ে এসেছেন, তিনিই যদি তা চেয়ে নিতেন, তবে আর কেউ তা চাওয়ার প্রয়োজনের ঊর্ধ্বে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Names on This Road",
+          "bn": "এ পথে কারও নাম নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of the wrongdoers of 42:44 and 42:45 on the Day of Resurrection; at-Tabari calls them these disbelievers, and Ibn Kathir's abridged English, the idolaters. It describes what the text describes and licenses nothing against any living person or community. It names no one alive among those Allah has sent astray, and no reader may supply the names. To call a relative, a neighbour or a whole people beyond guidance is to claim a knowledge the verse leaves with Allah alone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কিয়ামতের দিনে ৪২:৪৪ ও ৪২:৪৫ আয়াতের যালিমদের কথা বলছে। তাবারী তাদের বলেন এই কাফিররা, আর ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বলে মুশরিকরা। আয়াতটি কেবল তা-ই বর্ণনা করে, যা পাঠে আছে। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আল্লাহ যাদের পথভ্রষ্ট করেছেন, তাদের মধ্যে কোনো জীবিত মানুষের নাম এতে নেই, আর কোনো পাঠক সেখানে নাম বসাতে পারে না। কোনো আত্মীয়, প্রতিবেশী বা গোটা কোনো জাতিকে হিদায়াতের বাইরে ঘোষণা করা মানে এমন জ্ঞানের দাবি করা, যা আয়াতটি কেবল আল্লাহর কাছেই রেখেছে।"
+          },
+          {
+            "en": "The turn the verse asks for is inward. The same surah says in 42:13 that Allah guides to Himself whoever turns back to Him, and in 42:52 it calls the revelation a light by which He guides whom He wills. Every prayer already carries the request: ihdina as-sirat al-mustaqim, guide us to the straight path, in 1:6. Whoever hears of a road that closes does best to ask, for himself first, for the road that stays open, and to leave the sorting of others to Him who holds guidance.",
+            "bn": "আয়াতটি যে মোড় ফেরাতে বলে, তা নিজের ভেতরের দিকে। এই সূরাই ৪২:১৩ আয়াতে বলে, যে তাঁর দিকে ফিরে আসে, আল্লাহ তাকে নিজের দিকে পথ দেখান। আর ৪২:৫২ আয়াতে ওহীকে বলে এমন আলো, যা দিয়ে তিনি যাকে চান পথ দেখান। প্রতিটি নামাজেই এই চাওয়াটা আছে: ইহদিনাস সিরাতাল মুসতাকীম, আমাদের সরল পথ দেখাও, ১:৬ আয়াতে। বন্ধ হয়ে যাওয়া পথের কথা যে শোনে, তার জন্য ভালো হল সবার আগে নিজের জন্য সেই পথ চাওয়া, যা খোলা থাকে। আর অন্যদের বাছাইয়ের ভার ছেড়ে দেওয়া তাঁর হাতে, হিদায়াত যাঁর হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "42:48": {
     "sections": [
       {

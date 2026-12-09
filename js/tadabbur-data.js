@@ -53589,6 +53589,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Admitting that Allah alone created all things is only a beginning; let that admission shape whom you worship, whom you fear and how you act when unseen.",
     "lessonBn": "সবকিছু আল্লাহ একাই সৃষ্টি করেছেন, এ স্বীকারোক্তি কেবল শুরু। কার ইবাদত করবেন, কাকে ভয় করবেন আর কেউ না দেখলে কেমন চলবেন, সবকিছু সেই স্বীকারোক্তি দিয়ে গড়ে তুলুন।"
+  },
+  "42:46": {
+    "reflectionEn": "Two verses apart, the same sentence opens a scene and then closes it. Whoever Allah sends astray has no protector after Him, and now, no road. Between the two, the wrongdoers see the punishment and ask whether there is any way back, and the answer is the Fire. The allies they had counted on are nowhere. No one holds the punishment off them, and no one takes their side against their Lord. They asked for a road and are told there is none. Yet the verse is heard today, and the next one says: respond to your Lord before that Day comes. The closed road is shown to me while mine is still open. Whom am I leaning on, and which way am I walking?",
+    "reflectionBn": "দুই আয়াতের ব্যবধানে একই বাক্য একটা দৃশ্য খোলে, তারপর সেটা বন্ধও করে। আল্লাহ যাকে পথভ্রষ্ট করেন, তাঁর পরে তার কোনো অভিভাবক নেই। আর এখানে বলা হল, তার কোনো পথও নেই। মাঝখানে যালিমরা শাস্তি দেখে জানতে চায়, ফিরে যাওয়ার কোনো পথ আছে কি? জবাবে সামনে আসে আগুন। যাদের ভরসায় তারা ছিল, সেই সাহায্যকারীদের কোনো খোঁজ নেই। কেউ শাস্তিটা ঠেকায় না, রবের বিরুদ্ধে কেউ তাদের পক্ষও নেয় না। তারা পথ চেয়েছিল, শুনল পথ নেই। তবু আয়াতটি শোনানো হচ্ছে আজ, আর পরের আয়াত বলছে: সেই দিন আসার আগে তোমাদের রবের ডাকে সাড়া দাও। বন্ধ পথটা আমাকে দেখানো হচ্ছে এমন সময়ে, যখন আমার পথ এখনো খোলা। আমি কার উপর ভর দিয়ে আছি, আর কোন পথে হাঁটছি?",
+    "pointsEn": [
+      "If everything I lean on were taken away tomorrow, whose help would I still be certain of?",
+      "What am I quietly hoping a person, a position or a habit will shield me from, when only Allah can?",
+      "When did I last ask Allah for guidance as someone who truly needs it, and not out of habit?",
+      "Have I ever spoken of someone as beyond guidance, as if I knew what only Allah knows?",
+      "Which step towards my Lord am I putting off, as though the road will stay open for ever?"
+    ],
+    "pointsBn": [
+      "যাদের উপর ভর দিয়ে আছি, কাল যদি সবাইকে সরিয়ে নেওয়া হয়, তখনো কার সাহায্যের ব্যাপারে আমি নিশ্চিত থাকব?",
+      "কোন মানুষ, কোন পদ বা কোন অভ্যাস আমাকে কিছু থেকে বাঁচাবে বলে মনে মনে আশা করে আছি, অথচ বাঁচাতে পারেন কেবল আল্লাহ?",
+      "শেষ কবে আল্লাহর কাছে হিদায়াত চেয়েছি সত্যিকারের অভাবী মানুষের মতো, নিছক অভ্যাসের বশে নয়?",
+      "কখনো কি কারও সম্পর্কে বলেছি যে সে আর হিদায়াত পাবে না, যেন আমি জানি যা কেবল আল্লাহ জানেন?",
+      "রবের দিকে কোন পদক্ষেপটা আমি পিছিয়ে রাখছি, যেন পথটা চিরকাল খোলা থাকবে?"
+    ],
+    "lessonEn": "Lean on no helper in place of Allah, and ask Him for guidance while the way is still open, leaving to Him the judgement of who else has lost it.",
+    "lessonBn": "আল্লাহর জায়গায় অন্য কোনো সাহায্যকারীর উপর ভর দেবেন না। পথ খোলা থাকতেই তাঁর কাছে হিদায়াত চান, আর কে পথ হারিয়েছে সেই বিচার তাঁর হাতেই ছেড়ে দিন।"
   }
 };
 
