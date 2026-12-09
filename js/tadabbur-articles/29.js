@@ -2971,6 +2971,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "29:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "Why Not Sent Down, Then",
+          "bn": "তবে কেন নামল না"
+        },
+        "p": [
+          {
+            "en": "Wa-qalu lawla unzila 'alayhi ayatun min rabbihi: and they say, why are signs not sent down to him from his Lord? The verse comes straight after the Qur'an has spoken of the Book sent down to the Prophet ﷺ, believed by some of those given earlier scripture (29:47), and held as clear signs in the breasts of those given knowledge (29:49). Into that talk of signs already given, the deniers drop a demand for signs of another kind. In Arabic the verse is sixteen words: their question, then a two-part reply the Prophet ﷺ is told to give, each part opening with innama, only.",
+            "bn": "ওয়া কালূ লাওলা উনযিলা 'আলাইহি আয়াতুম মির রাব্বিহী: তারা বলে, তার কাছে তার রবের পক্ষ থেকে নিদর্শন নামানো হয় না কেন? ঠিক আগের আয়াতগুলোতে কুরআন কথা বলেছে নবী ﷺ-এর কাছে নাযিল হওয়া কিতাব নিয়ে। আগে কিতাব পাওয়া লোকদের কেউ কেউ তাতে ঈমান আনে (২৯:৪৭), আর যাদের জ্ঞান দেওয়া হয়েছে তাদের বুকে তা সুস্পষ্ট নিদর্শন হয়ে আছে (২৯:৪৯)। আগেই দেওয়া নিদর্শনের এই আলোচনার মাঝখানে অস্বীকারকারীরা অন্য রকম নিদর্শনের দাবি তোলে। আরবিতে আয়াতটি ষোলো শব্দের। প্রথমে তাদের প্রশ্ন, তারপর দুই অংশের জবাব, যা নবী ﷺ-কে বলে দিতে বলা হয়েছে। দুটো অংশই শুরু হয়েছে ইন্নামা দিয়ে, মানে কেবল।"
+          },
+          {
+            "en": "The particle lawla here asks and presses at once. At-Tabari, al-Qurtubi and the Muyassar all gloss it with hal-la, why not, a question that is really a demand. Who was asking? At-Tabari names the idolaters of Quraysh. The Muyassar, al-Qurtubi and Ibn Kathir say the mushrikun, al-Qurtubi adding that they said it to the Messenger of Allah ﷺ himself. As-Sa'di calls them the wrongdoers who denied the Messenger and what he brought, and says they raised an objection, proposing signs that they themselves had specified.",
+            "bn": "লাওলা শব্দটা এখানে একসঙ্গে প্রশ্নও করে, চাপও দেয়। তাবারী, কুরতুবী আর মুয়াসসার, তিনজনই এর ব্যাখ্যা দেন হাল্লা দিয়ে: কেন নয়? এ প্রশ্ন আসলে দাবি। প্রশ্নকারী কারা? তাবারী বলেন কুরাইশের মুশরিকরা। মুয়াসসার, কুরতুবী আর ইবন কাসীর বলেন মুশরিকরা, আর কুরতুবী যোগ করেন, কথাটা তারা সরাসরি রাসূলুল্লাহ ﷺ-কেই বলেছিল। সা'দী তাদের বলেন সেই জালিমরা, যারা রাসূলকে আর তাঁর আনা বাণীকে মিথ্যা বলেছিল। তাঁর কথায় তারা আপত্তি তুলেছিল, আর দাবি করেছিল এমন নিদর্শন, যা তারা নিজেরাই ঠিক করে দিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Sign or Many",
+          "bn": "এক নিদর্শন, না অনেক"
+        },
+        "p": [
+          {
+            "en": "Not every reader recited the word the same way. Al-Qurtubi and al-Baghawi both report that the reciter Ibn Kathir, not the commentator, together with Abu Bakr, Hamza and al-Kisa'i, read aya, a sign, in the singular, while the rest read ayat, signs, in the plural. Al-Qurtubi adds that the plural was the choice of Abu 'Ubayd, because of the reply that follows: say, the signs are only with Allah. Al-Baghawi gives that same reason for the plural reading without naming anyone. The text printed with this verse carries the plural.",
+            "bn": "শব্দটা সব কারী একইভাবে পড়েননি। কুরতুবী আর বাগাভী দুজনেই জানান, কারী ইবন কাসীর (তাফসীরকার ইবন কাসীর নন), সঙ্গে আবু বকর, হামযা ও কিসাঈ পড়েছেন আয়াহ, একবচনে, অর্থাৎ একটি নিদর্শন। বাকিরা পড়েছেন আয়াত, বহুবচনে, অর্থাৎ নিদর্শনসমূহ। কুরতুবী যোগ করেন, বহুবচনটাই ছিল আবু উবাইদের পছন্দ, কারণ পরের জবাবেই আছে: বল, নিদর্শন তো কেবল আল্লাহর কাছে। বাগাভীও বহুবচনের পক্ষে ঠিক এই কারণটাই দেন, তবে কারও নাম নেন না। এখানে আয়াতের সঙ্গে যে পাঠ ছাপা আছে, তাতে বহুবচনই।"
+          },
+          {
+            "en": "Both readings are reported, and this article settles nothing between them. On the singular, the deniers ask for a single sign; on the plural, for signs, in the very word the reply then uses. It is worth noticing that at-Tabari and al-Qurtubi, explaining the plural text, both paraphrase the demand in the singular: why has a sign not been sent down to him? The Muyassar goes the other way, with proofs and arguments in the plural. Al-Qurtubi and al-Baghawi agree on the pattern behind the demand: a sign like those the prophets before him were given.",
+            "bn": "দুটি কিরাআতই বর্ণিত, আর এ লেখা এদের মধ্যে কোনো ফয়সালা দেয় না। একবচনে পড়লে তারা চাইছে একটিমাত্র নিদর্শন। বহুবচনে পড়লে চাইছে একাধিক নিদর্শন, ঠিক সেই শব্দে, যা পরে জবাবেও এসেছে। একটা ব্যাপার লক্ষ করার মতো। তাবারী আর কুরতুবী বহুবচনের পাঠ ব্যাখ্যা করতে গিয়েও দাবিটা নিজেদের ভাষায় বলেন একবচনে: তার কাছে কোনো নিদর্শন নামানো হয় না কেন? মুয়াসসার যায় উল্টো দিকে, বলে প্রমাণ ও দলিলসমূহ, বহুবচনে। আর কুরতুবী ও বাগাভী একমত যে দাবির পেছনে ছিল একটা আদল: আগের নবীদের যেমন নিদর্শন দেওয়া হয়েছিল, তেমন কিছু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Camel, Staff and Table",
+          "bn": "উটনী, লাঠি আর দস্তরখান"
+        },
+        "p": [
+          {
+            "en": "Which signs did they have in mind? The commentators give different lists, and each list belongs to its own author. Ibn Kathir names the she-camel of Salih (AS): they wanted signs, he says, to guide them to the truth that Muhammad is the Messenger of Allah, as Salih came with his she-camel. At-Tabari pairs the she-camel with the table, al-ma'ida, made a sign for 'Isa (AS), and has the deniers ask for a sign that would stand as Allah's proof against them. The Muyassar names the she-camel and the staff of Musa (AS): proofs, in its words, that we can see.",
+            "bn": "তাদের মনে কোন নিদর্শন ছিল? তাফসীরকারেরা আলাদা আলাদা তালিকা দেন, আর প্রতিটি তালিকা যাঁর, তাঁর নামেই থাকুক। ইবন কাসীর বলেন সালিহ (আঃ)-এর উটনীর কথা। তাঁর ভাষায়, তারা এমন নিদর্শন চাইছিল যা তাদের দেখিয়ে দেবে যে মুহাম্মাদ আল্লাহর রাসূল, যেমন সালিহ এসেছিলেন তাঁর উটনী নিয়ে। তাবারী উটনীর সঙ্গে জোড়েন দস্তরখান, আল-মায়িদা, যা ঈসা (আঃ)-এর জন্য নিদর্শন করা হয়েছিল। তাঁর বর্ণনায় অস্বীকারকারীরা চায় এমন নিদর্শন, যা তাদের বিরুদ্ধে আল্লাহর প্রমাণ হয়ে দাঁড়াবে। মুয়াসসার বলে উটনী আর মূসা (আঃ)-এর লাঠির কথা, তার ভাষায় এমন প্রমাণ, যা আমরা চোখে দেখতে পাই।"
+          },
+          {
+            "en": "Al-Qurtubi, under qila, it is said, gives the longer list: as Salih (AS) came with the she-camel, Musa (AS) with the staff, and 'Isa (AS) with bringing the dead to life. Al-Baghawi keeps it general: as signs were sent down on the prophets before. As-Sa'di does not reach back to earlier prophets at all. For him these were signs the deniers had named themselves, and he cites their words in 17:90: we will not believe you until you make a spring gush forth from the earth for us. A demand of the same shape, a sign like the ones the first messengers were sent with, returns at 21:5.",
+            "bn": "কুরতুবী 'কীলা', অর্থাৎ বলা হয়, কথাটা জুড়ে দিয়ে আরও লম্বা তালিকা দেন: যেমন সালিহ (আঃ) এসেছিলেন উটনী নিয়ে, মূসা (আঃ) লাঠি নিয়ে, আর ঈসা (আঃ) মৃতকে জীবিত করার নিদর্শন নিয়ে। বাগাভী কথাটা সাধারণ রাখেন: আগের নবীদের ওপর যেমন নিদর্শন নামানো হয়েছিল। সা'দী আগের নবীদের দিকে ফিরেই তাকান না। তাঁর কাছে এগুলো এমন নিদর্শন, যা অস্বীকারকারীরা নিজেরাই ঠিক করে দিয়েছিল। তিনি তুলে আনেন ১৭:৯০ আয়াতে তাদের কথা: আমরা তোমার ওপর ঈমান আনব না, যতক্ষণ না তুমি আমাদের জন্য মাটি থেকে একটা ঝরনা বইয়ে দাও। একই ধাঁচের দাবি, আগের রাসূলরা যেমন নিদর্শন নিয়ে এসেছিলেন তেমন কিছু, আবার ফিরে আসে ২১:৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not in My Hand",
+          "bn": "আমার হাতে নেই"
+        },
+        "p": [
+          {
+            "en": "Qul innama l-ayatu 'inda llah: say, the signs are only with Allah. The commentators read the clause as a statement of where the power lies. At-Tabari: none but He is able to bring them. The Muyassar: the matter of these signs belongs to Allah; if He wills, He sends them down, and if He wills, He withholds them. As-Sa'di uses the same pair: He sends them down or withholds them, as He wills. Al-Baghawi calls Him al-qadir, able to send them, who sends them when He wills, and in his gloss the Prophet ﷺ says: sending down the signs is not in my hand.",
+            "bn": "কুল ইন্নামাল আয়াতু 'ইনদাল্লাহ: বল, নিদর্শন তো কেবল আল্লাহর কাছে। তাফসীরকারেরা এ বাক্যে পড়েন ক্ষমতা কার হাতে, তার ঘোষণা। তাবারী বলেন, তিনি ছাড়া আর কেউ তা আনতে পারে না। মুয়াসসার বলে, এসব নিদর্শনের বিষয়টা আল্লাহর। তিনি চাইলে নামান, চাইলে আটকে রাখেন। সা'দীও এই জোড়াটাই আনেন: তিনি চাইলে নামান, অথবা আটকে রাখেন। বাগাভী আল্লাহকে বলেন আল-কাদির, যিনি তা পাঠাতে সক্ষম, আর চাইলেই পাঠান। তাঁর ব্যাখ্যায় নবী ﷺ-এর কথা দাঁড়ায় এমন: নিদর্শন নামানো আমার হাতে নেই।"
+          },
+          {
+            "en": "Al-Qurtubi gives the clause its other half. He brings them as He wishes, he writes; when He wills He sends them, wa-laysat 'indi, and they are not with me. That is the work innama does here. The reply does not say that signs cannot come, nor that Allah is unable to send them. It removes a single assumption: that the signs were the Messenger's to produce on request. What they demanded of him lay with Someone else, and he was told to say so plainly.",
+            "bn": "কুরতুবী বাক্যটার অন্য অর্ধেকটাও খুলে দেন। তিনি লেখেন, আল্লাহ তা আনেন যেমন চান, চাইলে পাঠান, ওয়া লাইসাত 'ইনদী, আর সেগুলো আমার কাছে নেই। এখানে ইন্নামা এই কাজটাই করছে। জবাব বলে না যে নিদর্শন আসতে পারে না, বা আল্লাহ তা পাঠাতে অক্ষম। সে শুধু একটা ধারণা সরিয়ে দেয়: ফরমায়েশ পেলেই নিদর্শন হাজির করা রাসূলের কাজ। তারা তাঁর কাছে যা দাবি করছিল, তা ছিল অন্য এক সত্তার এখতিয়ারে, আর তাঁকে সেটা সোজাসুজি বলে দিতে বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Easy for Him, Yet Withheld",
+          "bn": "তাঁর কাছে সহজ, তবু দেননি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains why the request was not granted, and his answer is about the askers, not about Allah's power. The matter rests with Allah, he says; had He known that you would be guided, He would have answered your request, because that is easy for Him, simple for Him. But He knows of you that your aim is only ta'annut and imtihan, stubborn obstruction and putting him to the test, so He does not answer you. On this reading the demand was refused not because it was too great, but because it was not a sincere question.",
+            "bn": "অনুরোধটা কেন রাখা হলো না, ইবন কাসীর তার কারণ বলেন। তাঁর জবাব আল্লাহর ক্ষমতা নিয়ে নয়, প্রশ্নকারীদের নিয়ে। তিনি বলেন, বিষয়টা আল্লাহর হাতে। তিনি যদি জানতেন তোমরা হিদায়াত পাবে, তবে তোমাদের চাওয়া পূরণ করতেন, কারণ তা তাঁর জন্য সহজ, একেবারে মামুলি। কিন্তু তিনি তোমাদের ব্যাপারে জানেন, তোমাদের উদ্দেশ্য শুধু তা'আন্নুত আর ইমতিহান: জেদ ধরে বাধা দেওয়া আর পরীক্ষা করে দেখা। তাই তিনি সাড়া দেন না। এই ব্যাখ্যায় দাবিটা নাকচ হয়েছে এ জন্য নয় যে তা খুব বড়, বরং এ জন্য যে তা আন্তরিক প্রশ্নই ছিল না।"
+          },
+          {
+            "en": "He supports this with 17:59: nothing stops Us from sending the signs but that the people of old denied them, and We sent the she-camel to Thamud as a clear sign, but they did her wrong. The sign Ibn Kathir names in their demand, the she-camel of Salih (AS), is the very sign that verse names. It was given, and it was wronged. Ibn Kathir lets the quotation make the point and does not argue it further. Set side by side, the two verses show a requested sign, and what became of such a sign once before.",
+            "bn": "এর সমর্থনে তিনি আনেন ১৭:৫৯: আগের লোকেরা নিদর্শন অস্বীকার করেছিল, এ ছাড়া আর কিছুই আমাকে নিদর্শন পাঠাতে বিরত রাখেনি। আর আমি সামূদকে উটনী দিয়েছিলাম স্পষ্ট নিদর্শন হিসেবে, কিন্তু তারা তার ওপর যুলম করল। তাদের দাবিতে ইবন কাসীর যে নিদর্শনের নাম নেন, সালিহ (আঃ)-এর উটনী, ঠিক সেটাই ওই আয়াতে আছে। তা দেওয়া হয়েছিল, আর তার ওপর যুলম করা হয়েছিল। ইবন কাসীর উদ্ধৃতিটাকেই কথা বলতে দেন, এর বেশি যুক্তি সাজান না। দুই আয়াত পাশাপাশি রাখলে দেখা যায় চাওয়া নিদর্শন, আর আগে একবার এমন নিদর্শনের পরিণতি কী হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Chosen by the Asker",
+          "bn": "প্রশ্নকারীর বেছে নেওয়া নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di takes the verse further than any other commentary fetched for it. The deniers, he says, proposed signs that they themselves had specified. But fixing which signs should come belongs neither to them nor to the Messenger ﷺ, because that would be tadbir ma'a Allah, managing the affair alongside Allah, as if to say: it would be better so, it ought to be so. And no one has any share in the matter. That, he says, is why the verse goes on: say, the signs are only with Allah.",
+            "bn": "এ আয়াতকে সা'দী যতদূর নিয়ে যান, এর জন্য আনা অন্য কোনো তাফসীর ততদূর যায় না। তিনি বলেন, অস্বীকারকারীরা নিজেরাই নির্দিষ্ট করে নিদর্শন দাবি করেছিল। কিন্তু কোন নিদর্শন আসবে তা ঠিক করা তাদের কাজ নয়, রাসূল ﷺ-এরও নয়। কারণ তাতে হয় তাদবীর মা'আল্লাহ, আল্লাহর পাশাপাশি নিজেও ব্যবস্থাপনায় নেমে পড়া, যেন বলা হচ্ছে: এমন হলে ভালো হতো, এমনটাই হওয়া উচিত। অথচ এ বিষয়ে কারও কোনো এখতিয়ার নেই। তিনি বলেন, এ কারণেই আয়াত এগিয়ে যায়: বল, নিদর্শন তো কেবল আল্লাহর কাছে।"
+          },
+          {
+            "en": "Then he turns to what a sign is for. If the aim is to make the truth clear from falsehood, and that aim has been reached by any route at all, then proposing particular signs for it is, in his words, zulm and jawr, wrongdoing and injustice, and arrogance towards Allah and towards the truth. The demand, on his reading, is not an honest request for more light. It is an attempt to set the terms on which a truth already made clear will be accepted.",
+            "bn": "এরপর তিনি দেখান, নিদর্শনের কাজটা আসলে কী। উদ্দেশ্য যদি হয় সত্যকে মিথ্যা থেকে আলাদা করে স্পষ্ট করা, আর সেই উদ্দেশ্য যদি যে-কোনো পথে পূরণ হয়ে যায়, তবে তার জন্য বিশেষ বিশেষ নিদর্শনের প্রস্তাব দেওয়া তাঁর ভাষায় যুলম আর জাওর, অন্যায় আর অবিচার, সেই সঙ্গে আল্লাহ ও সত্যের সামনে অহংকার। তাঁর ব্যাখ্যায় এ দাবি আরও আলো পাওয়ার সৎ অনুরোধ নয়। যে সত্য আগেই স্পষ্ট হয়ে গেছে, সেটা কোন শর্তে মানা হবে, তা নিজেরা ঠিক করে দেওয়ার চেষ্টা।"
+          },
+          {
+            "en": "His last step goes deeper. Suppose, he says, the signs they named were sent down, while in their hearts they would believe in the truth only through those signs. That would not be faith. It would be something that happened to suit their desires, so they believed, not because it was the truth but because of the signs. Then what would sending them have achieved, even on that supposition? The point is sharp: a belief that rests only on a wonder chosen in advance is attached to the wonder, not to the truth.",
+            "bn": "তাঁর শেষ ধাপটা আরও গভীরে যায়। ধরা যাক, তিনি বলেন, তাদের চাওয়া নিদর্শনগুলো নামানো হলো, অথচ তাদের মনে রয়ে গেল যে ওই নিদর্শন ছাড়া তারা সত্যে ঈমান আনত না। তাহলে সেটা ঈমান নয়। সেটা এমন কিছু, যা তাদের খেয়াল-খুশির সঙ্গে মিলে গেছে বলে তারা মেনেছে। সত্য বলে মানেনি, মেনেছে ওই নিদর্শনের কারণে। তাহলে এই কাল্পনিক অবস্থাতেও সেগুলো নামিয়ে কী লাভ হতো? কথাটা ধারালো। আগে থেকে বেছে রাখা কোনো অলৌকিক ঘটনার ওপর যে বিশ্বাস দাঁড়িয়ে থাকে, তা বাঁধা থাকে সেই ঘটনার সঙ্গে, সত্যের সঙ্গে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Office of the Warner",
+          "bn": "সতর্ককারীর দায়িত্ব"
+        },
+        "p": [
+          {
+            "en": "Wa-innama ana nadhirun mubin: and I am only a clear warner. At-Tabari spells out what the warning carries: I warn you of Allah's might and His punishment for your disbelief in His messenger and in what he brought you from your Lord; and mubin, for him, means the warner has made his warning plain to you. The Muyassar: I caution you against the severity of His might and punishment, mubayyin, making plain the way of truth from falsehood. Al-Baghawi: he warns the people of disobedience of the Fire. The same closing words return in 67:26, where it is the knowledge they ask about that is placed with Allah.",
+            "bn": "ওয়া ইন্নামা আনা নাযীরুম মুবীন: আর আমি তো কেবল একজন স্পষ্ট সতর্ককারী। সতর্কবাণীতে কী আছে, তাবারী তা খুলে বলেন: আমি তোমাদের সাবধান করছি আল্লাহর পাকড়াও আর শাস্তি সম্পর্কে, যা আসবে তাঁর রাসূলকে আর রবের কাছ থেকে তিনি যা এনেছেন তা অস্বীকার করার কারণে। তাঁর কাছে মুবীন মানে, সতর্ককারী নিজের সতর্কবাণী তোমাদের কাছে স্পষ্ট করে দিয়েছেন। মুয়াসসার বলে: আমি তোমাদের তাঁর কঠিন পাকড়াও ও শাস্তি থেকে সাবধান করি, আর আমি মুবায়্যিন, সত্যের পথকে মিথ্যা থেকে আলাদা করে দেখাই। বাগাভী বলেন, তিনি নাফরমানদের জাহান্নামের ভয় দেখান। এই সমাপ্তি-বাক্যই ফিরে আসে ৬৭:২৬ আয়াতে, সেখানে তারা যে জ্ঞান জানতে চাইছিল, সেটাকে রাখা হয়েছে আল্লাহর কাছে।"
+          },
+          {
+            "en": "Ibn Kathir reads the clause as a statement of duty: I was sent to you only as a warner, plain in warning, so what is on me is to convey Allah's message to you. He adds 18:17, whom Allah guides, he is the rightly guided, and whom He sends astray, for him you will find no guide to lead him; and 2:272, not upon you is their guidance, but Allah guides whom He wills. As-Sa'di's gloss is the shortest of all: and I have no rank above this rank.",
+            "bn": "ইবন কাসীর বাক্যটাকে পড়েন দায়িত্বের ঘোষণা হিসেবে: আমাকে তোমাদের কাছে পাঠানো হয়েছে কেবল সতর্ককারী করে, এমন সতর্ককারী যার সতর্কবাণী স্পষ্ট। তাই আমার দায়িত্ব তোমাদের কাছে আল্লাহর বাণী পৌঁছে দেওয়া। এরপর তিনি আনেন ১৮:১৭: আল্লাহ যাকে পথ দেখান সে-ই সঠিক পথে, আর যাকে তিনি পথভ্রষ্ট করেন, তার জন্য তুমি পথ দেখানোর মতো কোনো অভিভাবক পাবে না। আর আনেন ২:২৭২: তাদের হিদায়াতের দায় তোমার ওপর নয়, বরং আল্লাহ যাকে চান হিদায়াত দেন। সা'দীর ব্যাখ্যা সবচেয়ে ছোট: এই মর্যাদার ওপরে আমার আর কোনো মর্যাদা নেই।"
+          },
+          {
+            "en": "That last line needs reading in its place. As-Sa'di says it about the demand for signs: producing wonders on request is not a rank the Messenger ﷺ claims. The rank he does hold is the warning, and he holds it fully. The innama limits what he is with regard to their demand, not his standing with Allah. A warner who makes the truth plain from falsehood, and conveys what he was sent with, has done all that was asked of him, whatever his hearers then choose.",
+            "bn": "শেষ বাক্যটা তার নিজের জায়গায় রেখে পড়তে হবে। সা'দী কথাটা বলেছেন নিদর্শন দাবির প্রসঙ্গে: ফরমায়েশ মতো অলৌকিক ঘটনা হাজির করা এমন কোনো মর্যাদা নয়, যা রাসূল ﷺ নিজের বলে দাবি করেন। তাঁর যে মর্যাদা আছে তা হলো সতর্ক করা, আর সেটা তিনি পুরোপুরিই ধারণ করেন। এখানে ইন্নামা সীমা টানে শুধু তাদের দাবির প্রশ্নে, আল্লাহর কাছে তাঁর মর্যাদার প্রশ্নে নয়। যে সতর্ককারী সত্যকে মিথ্যা থেকে আলাদা করে স্পষ্ট করেন আর যা নিয়ে পাঠানো হয়েছেন তা পৌঁছে দেন, তাঁর কাছে চাওয়া সব কাজই তিনি শেষ করেছেন, শ্রোতারা এরপর যা-ই বেছে নিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked Then, Read Now",
+          "bn": "সেদিনের দাবি, আজকের পাঠ"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it; the sound report Ibn Kathir brings on this passage comes after 29:51 and is taken up with 29:52. Nor do they give an occasion of revelation beyond naming who asked. The verse reports what the Makkan idolaters who demanded signs said, and the answer the Prophet ﷺ was told to give. It describes them. It licenses nothing against any living person or community, and gives no one leave to treat a sincere questioner today as the askers here are described.",
+            "bn": "এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিই আয়াতটির সঙ্গে কোনো হাদীস যুক্ত করে না। এ অংশে ইবন কাসীর যে সহীহ বর্ণনা আনেন, তা আসে ২৯:৫১ আয়াতের পরে, আর তার আলোচনা হয়েছে ২৯:৫২ আয়াতের সঙ্গে। প্রশ্নকারীরা কারা ছিল, তা জানানো ছাড়া তাফসীরগুলো কোনো শানে নুযূলও দেয় না। আয়াতটি জানায়, মক্কার যে মুশরিকরা নিদর্শন দাবি করেছিল তারা কী বলেছিল, আর নবী ﷺ-কে কী জবাব দিতে বলা হয়েছিল। এ কেবল তাদের বর্ণনা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না। আজ কেউ আন্তরিকভাবে প্রশ্ন করলে তাকে এখানকার দাবিদারদের মতো গণ্য করার অনুমতিও কাউকে দেয় না।"
+          },
+          {
+            "en": "What the verse leaves with the reader is a question about the terms we set. It is easy to say: if this prayer is answered, I will be certain; if this door opens, I will obey. The logic of as-Sa'di's argument reaches there too. A faith that waits on a sign of our own choosing is a faith in the sign. The reply in the verse still stands: the signs are with Allah, sent and withheld by His knowledge. And the next verse points to the sign already given: is it not enough for them that We sent down to you the Book, recited to them (29:51)?",
+            "bn": "পাঠকের হাতে আয়াতটি রেখে যায় একটা প্রশ্ন: আমরা নিজেরা কী শর্ত বেঁধে দিই? বলা সহজ, এই দোয়াটা কবুল হলে আমি নিশ্চিত হব, এই দরজাটা খুললে আমি মেনে চলব। সা'দীর যুক্তি সেখানেও পৌঁছায়। নিজের পছন্দের নিদর্শনের অপেক্ষায় যে ঈমান বসে থাকে, তা আসলে ঈমান ওই নিদর্শনের ওপর। আয়াতের জবাব আজও বহাল: নিদর্শন আল্লাহর কাছে, তাঁর জ্ঞান অনুযায়ী তিনি তা পাঠান বা আটকে রাখেন। আর পরের আয়াত দেখিয়ে দেয় আগেই দেওয়া নিদর্শনটির দিকে: তাদের জন্য কি এটুকু যথেষ্ট নয় যে আমি তোমার ওপর কিতাব নাযিল করেছি, যা তাদের সামনে তিলাওয়াত করা হয় (২৯:৫১)?"
+          }
+        ]
+      }
+    ]
+  },
   "29:52": {
     "sections": [
       {

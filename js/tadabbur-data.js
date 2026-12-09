@@ -51031,6 +51031,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave for Allah whatever stands between you and Him; He repays in this world without reducing the next, and what counts is the guidance you carry, not the line you come from.",
     "lessonBn": "আল্লাহ আর আপনার মাঝে যা বাধা হয়ে দাঁড়ায়, তাঁর জন্য তা ছেড়ে দিন। তিনি দুনিয়াতেও প্রতিদান দেন, আখিরাতের পাওনা না কমিয়েই। আর আসল কথা আপনি কোন হিদায়াত বয়ে চলেছেন, কোন বংশ থেকে এসেছেন তা নয়।"
+  },
+  "29:50": {
+    "reflectionEn": "They asked for a sign of the kind they had heard of from earlier prophets: a she-camel, a staff, something they could see with their own eyes. The reply did not haggle over which sign. It moved the question somewhere else: the signs are with Allah, and I am only a clear warner. The Messenger would not take orders for wonders, and the warning he carried was no small thing. I know the shape of that demand in myself. If this prayer is answered, then I will be certain. If this door opens, then I will obey. Is my faith waiting on a sign I picked for myself, while the signs already given lie open in front of me, recited and still unread?",
+    "reflectionBn": "আগের নবীদের যেসব নিদর্শনের কথা তারা শুনেছিল, তেমনই কিছু চাইছিল: একটা উটনী, একটা লাঠি, চোখে দেখা যায় এমন কিছু। জবাবে কোন নিদর্শন আসবে তা নিয়ে দর-কষাকষি হয়নি। প্রশ্নটাই অন্য জায়গায় সরে গেল: নিদর্শন আল্লাহর কাছে, আর আমি কেবল একজন স্পষ্ট সতর্ককারী। ফরমায়েশ মতো অলৌকিক কিছু হাজির করা রাসূলের কাজ ছিল না, আর যে সতর্কবাণী তিনি বহন করতেন তাও কোনো ছোট জিনিস নয়। এই দাবির চেহারাটা আমি নিজের ভেতরেও চিনি। এই দোয়াটা কবুল হলে তবেই আমি নিশ্চিত হব। এই দরজাটা খুললে তবেই আমি মেনে চলব। আমার ঈমান কি নিজের বেছে নেওয়া কোনো নিদর্শনের অপেক্ষায় বসে আছে, অথচ যে নিদর্শন আগেই দেওয়া হয়েছে তা আমার সামনে খোলা, তিলাওয়াত হচ্ছে, আর আমি এখনো পড়ে দেখিনি?",
+    "pointsEn": [
+      "What have I quietly made the condition of my obedience, as if Allah had to meet my terms before I would move?",
+      "When I ask for a sign, am I asking to be guided, or asking for leave to do what I already wanted?",
+      "Which of the signs already given to me, in the Qur'an and in my own life, have I walked past without stopping?",
+      "When I call someone to the good, do I try to force a result that is not in my hands, or do I speak clearly and leave the rest to Allah?",
+      "If the very sign I asked for came tomorrow, would my faith then rest on the truth, or only on the sign?"
+    ],
+    "pointsBn": [
+      "নিজের অজান্তে কোন জিনিসকে আমি আনুগত্যের শর্ত বানিয়ে রেখেছি, যেন আমার শর্ত পূরণ না হলে আল্লাহর হুকুম মানার দায় আমার নেই?",
+      "নিদর্শন চাওয়ার সময় আমি কি সত্যিই হিদায়াত চাই, নাকি যা আগে থেকেই করতে চাইছিলাম তার অনুমতি খুঁজি?",
+      "কুরআনে আর আমার নিজের জীবনে যে নিদর্শনগুলো আগেই দেওয়া হয়েছে, তার কোনগুলো আমি না থেমেই পার হয়ে গেছি?",
+      "কাউকে ভালোর দিকে ডাকার সময় যে ফল আমার হাতে নেই তা কি জোর করে আদায় করতে চাই, নাকি পরিষ্কার করে বলে বাকিটা আল্লাহর ওপর ছেড়ে দিই?",
+      "যে নিদর্শনটা চেয়েছি ঠিক সেটাই যদি কাল এসে যায়, তখন আমার ঈমান কি সত্যের ওপর দাঁড়াবে, নাকি শুধু ওই নিদর্শনের ওপর?"
+    ],
+    "lessonEn": "Stop setting Allah terms for your faith; heed the signs He has already given, and leave what lies in His hands with Him.",
+    "lessonBn": "নিজের ঈমানের জন্য আল্লাহকে শর্ত বেঁধে দেওয়া বন্ধ করুন। তিনি যে নিদর্শন আগেই দিয়েছেন তা মেনে নিন, আর যা তাঁর হাতে তা তাঁর কাছেই ছেড়ে দিন।"
   }
 };
 
