@@ -52609,6 +52609,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Act now on the best of what Allah sent down, obeying what He commands and leaving what He forbids, because what is coming will give no notice.",
     "lessonBn": "আল্লাহ যা নাযিল করেছেন তার উত্তমটির উপর এখনই আমল করুন: তাঁর আদেশ মানুন, নিষেধ ছেড়ে দিন। কারণ যা আসছে, তা আগাম খবর দিয়ে আসবে না।"
+  },
+  "38:87": {
+    "reflectionEn": "The surah is nearly over. After Iblis's vow and Allah's answer, the Prophet ﷺ is told to say to his people: I ask you no wage for it, and I am no pretender. Then five Arabic words: it is nothing but a reminder for the worlds. The surah opened by swearing by the Qur'an that holds the reminder, and it closes by calling the Qur'an a reminder. A reminder is for people who forget, and everyone forgets. It is offered to all, it rescues whoever believes in it, and it stands as a proof against whoever refuses it. So the question is not whether the Qur'an reaches me. It is whether, when I read it, I let it remind me.",
+    "reflectionBn": "সূরাটি প্রায় শেষ। ইবলীসের কসম আর আল্লাহর জবাবের পর নবী ﷺ-কে বলতে বলা হলো: এর বদলে আমি তোমাদের কাছে কোনো পারিশ্রমিক চাই না, আর আমি ভান করার লোক নই। তারপর আরবিতে পাঁচটি শব্দ: এ তো বিশ্বজগতের জন্য কেবলই এক উপদেশ। সূরার শুরুতে কসম ছিল উপদেশে ভরা কুরআনের নামে, আর শেষে কুরআনকেই বলা হলো উপদেশ। উপদেশ লাগে তাদের, যারা ভুলে যায়। আর ভুলে তো সবাই যায়। এ উপদেশ সবার সামনে রাখা, যে এতে ঈমান আনে তাকে এ বাঁচায়, আর যে ফিরিয়ে দেয় তার বিরুদ্ধে এ-ই হয়ে দাঁড়ায় প্রমাণ। তাই প্রশ্নটা এ নয় যে কুরআন আমার কাছে পৌঁছেছে কি না। প্রশ্ন হলো, পড়ার সময় আমি কি তাকে আমাকে মনে করিয়ে দিতে দিই?",
+    "pointsEn": [
+      "What has the Qur'an already told me that I have since let slip, and when did I last let it remind me?",
+      "Do I open the Qur'an expecting to be reminded, or only to finish a set portion?",
+      "Is there a verse I have heard so often that I no longer hear it at all?",
+      "Where do I forget through heedlessness, and where do I forget by simply leaving a duty undone?",
+      "Whom have I quietly assumed the Qur'an was not meant for, and have I ever counted myself among them?"
+    ],
+    "pointsBn": [
+      "কুরআন আমাকে যা আগেই বলে দিয়েছে, তার কোনটা আমি এর মধ্যে ভুলে বসে আছি? শেষ কবে তাকে আমাকে মনে করিয়ে দিতে দিয়েছি?",
+      "কুরআন খোলার সময় আমি কি মনে করিয়ে দেওয়ার আশা নিয়ে খুলি, নাকি শুধু নির্ধারিত অংশটুকু শেষ করতে?",
+      "এমন কোনো আয়াত কি আছে, যা এত বেশি শুনেছি যে এখন আর কানেই ঢোকে না?",
+      "কোথায় আমি গাফিলতিতে ভুলে যাই, আর কোথায় ভুলে যাই কাজটা স্রেফ ফেলে রেখে?",
+      "মনে মনে কাদের ধরে নিয়েছি যে কুরআন তাদের জন্য নয়? কখনো কি নিজেকেও সেই দলে গুনেছি?"
+    ],
+    "lessonEn": "The Qur'an asks no wage and calls itself a reminder for all the worlds. Come to it to be reminded, and act on what it brings back to you.",
+    "lessonBn": "কুরআন কোনো পারিশ্রমিক চায় না, নিজেকে বলে সারা জগতের জন্য উপদেশ। মনে করিয়ে দেওয়ার জন্যই এর কাছে আসুন, আর যা সে মনে করিয়ে দেয় তার ওপর আমল করুন।"
   }
 };
 

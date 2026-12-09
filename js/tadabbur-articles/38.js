@@ -5818,5 +5818,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "38:87": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words Before the Last",
+          "bn": "শেষ আয়াতের আগের পাঁচ শব্দ"
+        },
+        "p": [
+          {
+            "en": "Surah Sad is almost done. Iblis has vowed to mislead, and Allah has answered him with an oath of His own (38:82 to 38:85). Then the address turns back to the Prophet's listeners. 38:86 opens with qul, say: I ask you no wage for it, and I am not of the pretenders. Then comes 38:87, five Arabic words: in huwa illa dhikrun lil-'alamin, it is nothing but a reminder for the worlds. After it stands only 38:88, and the surah ends.",
+            "bn": "সূরা সাদ শেষের মুখে। ইবলীস পথভ্রষ্ট করার কসম খেয়েছে, আর আল্লাহ নিজের কসম দিয়ে তার জবাব দিয়েছেন (৩৮:৮২ থেকে ৩৮:৮৫)। এবার কথা ফিরে আসে নবী ﷺ-এর শ্রোতাদের দিকে। ৩৮:৮৬ শুরু হয় কুল, অর্থাৎ বলুন, দিয়ে: এর বদলে আমি তোমাদের কাছে কোনো পারিশ্রমিক চাই না, আর আমি ভান করার লোকদের কেউ নই। তারপর ৩৮:৮৭, আরবিতে পাঁচটি শব্দ: ইন হুয়া ইল্লা যিকরুল লিল আলামীন। এ তো বিশ্বজগতের জন্য উপদেশ ছাড়া আর কিছু নয়। এর পরে কেবল ৩৮:৮৮, তারপরই সূরা শেষ।"
+          },
+          {
+            "en": "At-Tabari keeps the verse inside that command. Allah, he writes, is saying to His Prophet ﷺ: say to these polytheists of your people, in huwa, meaning this Qur'an is nothing, illa dhikr, except a reminding from Allah. He and al-Baghawi both gloss the opening in as ma, not, so the sentence first denies and then excepts. Every other description is shut out, and a single description is kept: the Qur'an is a reminder. The verse is the Prophet's speech, spoken at Allah's command.",
+            "bn": "তাবারী আয়াতটিকে ওই আদেশের ভেতরেই রাখেন। তাঁর ব্যাখ্যায় আল্লাহ তাঁর নবী ﷺ-কে বলছেন: তোমার কওমের এই মুশরিকদের বলো, ইন হুয়া, মানে এ কুরআন আর কিছুই নয়, ইল্লা যিকর, আল্লাহর পক্ষ থেকে মনে করিয়ে দেওয়া ছাড়া। তাবারী ও বাগাভী দুজনেই শুরুর ইন শব্দকে মা অর্থে নেন, অর্থাৎ 'নয়'। তাই বাক্যটি আগে অস্বীকার করে, তারপর ব্যতিক্রম টানে। বাকি সব পরিচয় বাদ পড়ে যায়, টিকে থাকে শুধু একটি: কুরআন উপদেশ। কথাটি নবী ﷺ-এর মুখের, তবে বলা হয়েছে আল্লাহর আদেশে।"
+          },
+          {
+            "en": "A reader of the whole surah may notice that the same frame appeared near its start, in other mouths. In 38:7 the deniers said of what they had heard: in hadha illa khtilaq, this is nothing but a fabrication. Near the close, at Allah's command, comes in huwa illa dhikr, it is nothing but a reminder. The two sentences share their shape and differ in their verdict. This is an observation on the text itself; none of the commentators fetched for this verse draws the line.",
+            "bn": "পুরো সূরা যিনি পড়েছেন, তিনি হয়তো খেয়াল করবেন, একই কাঠামো সূরার শুরুর দিকেও এসেছিল, অন্য লোকের মুখে। ৩৮:৭ আয়াতে অস্বীকারকারীরা যা শুনেছিল তা নিয়ে বলেছিল: ইন হাযা ইল্লাখতিলাক, এ তো বানানো কথা ছাড়া আর কিছু নয়। আর শেষের দিকে আল্লাহর আদেশে আসে: ইন হুয়া ইল্লা যিকর, এ তো উপদেশ ছাড়া কিছু নয়। দুটি বাক্যের গড়ন এক, রায় সম্পূর্ণ উল্টো। এটি আয়াতের পাঠ থেকেই করা পর্যবেক্ষণ। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তাদের কেউ এ দুটিকে পাশাপাশি রাখেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Commentator Names the Qur'an",
+          "bn": "সব তাফসীরে একই উত্তর: কুরআন"
+        },
+        "p": [
+          {
+            "en": "Huwa, it, has no noun of its own in the verse, and the commentators supply it without dispute. At-Tabari: this Qur'an. Ibn Kathir: the Qur'an is a reminder for all who are held accountable. Al-Qurtubi and al-Baghawi each add ya'ni al-Qur'an, he means the Qur'an. The Muyassar words it as at-Tabari does: this Qur'an is nothing but a reminding. As-Sa'di widens the phrase a little: hadha l-wahy wa-l-Qur'an, this revelation and the Qur'an. No alternative appears in any text fetched for this verse.",
+            "bn": "হুয়া, অর্থাৎ 'এ', সর্বনামটির নিজের কোনো বিশেষ্য আয়াতে নেই। তাফসীরকারেরা কোনো মতভেদ ছাড়াই সেটি পূরণ করে দেন। তাবারী বলেন: এ কুরআন। ইবন কাসীর বলেন: কুরআন সেই সবার জন্য উপদেশ, যাদের কাছে হিসাব নেওয়া হবে। কুরতুবী ও বাগাভী দুজনেই যোগ করেন ইয়া'নিল কুরআন, অর্থাৎ এখানে কুরআন বোঝানো হয়েছে। মুয়াসসারের ভাষা তাবারীর মতোই: এ কুরআন মনে করিয়ে দেওয়া ছাড়া কিছু নয়। সা'দী কথাটা একটু বড় করে বলেন: হাযাল ওয়াহয়ু ওয়াল কুরআন, এই ওহী ও কুরআন। এ আয়াতের জন্য আনা কোনো তাফসীরেই ভিন্ন কোনো উত্তর নেই।"
+          },
+          {
+            "en": "That agreement stands out in this surah. Its first verse divides the commentators over a single letter and over what dhi dh-dhikr means, and the great news of 38:67 is read three ways: as the Qur'an, as the reckoning, and as the sending of the Messenger. Here, at the close, none of them hesitates. The deniers had their own name for what they heard, and the surah recorded it. Its last description of the Qur'an is the Qur'an's own, and every commentator fetched reads that description in the same way.",
+            "bn": "এ সূরায় এমন ঐকমত্য চোখে পড়ার মতো। প্রথম আয়াতেই তাফসীরকারেরা একটিমাত্র হরফ নিয়ে ভিন্ন ভিন্ন কথা বলেছেন, যিয যিকর মানে কী তা নিয়েও। ৩৮:৬৭ আয়াতের মহা সংবাদকে কেউ বুঝেছেন কুরআন, কেউ হিসাবের দিন, কেউ রাসূল প্রেরণ, এই তিনটি অর্থে। অথচ এখানে, সূরার শেষে, কেউ দ্বিধা করেননি। অস্বীকারকারীরা যা শুনেছিল তার একটা নাম তারা নিজেরাই দিয়েছিল, সূরা সেটাও লিখে রেখেছে। কিন্তু কুরআনের শেষ পরিচয়টি কুরআনের নিজের দেওয়া, আর যত তাফসীর দেখা হয়েছে সবাই তা একইভাবে পড়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reminding Sent From Allah",
+          "bn": "আল্লাহর পাঠানো স্মরণ"
+        },
+        "p": [
+          {
+            "en": "Dhikr itself receives several glosses, and they sit together rather than compete. At-Tabari reads it as tadhkir min Allah, a reminding from Allah, using the verbal noun of the act itself: something Allah does for His listeners. Al-Baghawi gives maw'iza, admonition. The Muyassar and as-Sa'di both say what the reminder is for: by it they recall what benefits them, in the interests of their religion and of their world. All of these words, tadhkir, dhikr and the verb yatadhakkarun, come from the same root.",
+            "bn": "যিকর শব্দটির ব্যাখ্যা কয়েক রকম, তবে সেগুলো একটি আরেকটির প্রতিদ্বন্দ্বী নয়, পাশাপাশি চলে। তাবারী একে পড়েন তাযকীরুম মিনাল্লাহ, আল্লাহর পক্ষ থেকে মনে করিয়ে দেওয়া। তিনি কাজটির ক্রিয়াবাচক বিশেষ্যই বেছে নেন, অর্থাৎ এটা আল্লাহ নিজে তাঁর শ্রোতাদের জন্য করছেন। বাগাভী বলেন মাওইযা, নসীহত। মুয়াসসার ও সা'দী দুজনেই বলেন উপদেশটা কীসের জন্য: এ দিয়ে তারা মনে করে নেয় কী তাদের উপকারে আসে, দ্বীনের কল্যাণে আর দুনিয়ার কল্যাণে। তাযকীর, যিকর, ইয়াতাযাক্কারূন, এ সবই একই ধাতু থেকে আসা।"
+          },
+          {
+            "en": "Their gloss deserves a slow reading. It does not confine the reminder to the next life. It names the interests of religion and of this world together, and as-Sa'di adds kull: everything that benefits them. A reader who keeps the Qur'an for the prayer and runs the rest of life by other lights has narrowed what these two commentators say it covers. If that is so, the reminder has something to say about how a person earns, speaks at home and decides in private, since benefit and harm are found there too.",
+            "bn": "তাঁদের এই ব্যাখ্যা ধীরে পড়ার মতো। উপদেশকে তাঁরা শুধু আখিরাতের মধ্যে আটকে রাখেননি। দ্বীনের কল্যাণ আর দুনিয়ার কল্যাণ, দুটোর কথাই একসঙ্গে বলেছেন। সা'দী আরও যোগ করেছেন কুল্ল শব্দটি: যা কিছু তাদের উপকারে আসে, তার সবই। কেউ যদি কুরআনকে নামাজের জন্য রেখে দেন আর জীবনের বাকিটা চালান অন্য কোনো আলোয়, তবে এই দুই তাফসীরকার কুরআনের যে পরিসরের কথা বলেছেন, তিনি তা ছোট করে ফেলেছেন। তা-ই যদি হয়, তবে মানুষ কীভাবে রোজগার করে, ঘরে কীভাবে কথা বলে, একা কী সিদ্ধান্ত নেয়, এসব নিয়েও উপদেশের কিছু বলার আছে। কারণ উপকার আর ক্ষতি সেখানেও ঘটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reminded in Order to Rescue",
+          "bn": "উদ্ধারের জন্যই মনে করানো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari ends his short comment with a clause the others do not have. Dhakkarahum rabbuhum iradata stinqadhi man amana bihi minhum mina l-halaka: their Lord reminded them, wanting to rescue from ruin those of them who believe in it. The reminding is addressed to all, the jinn and men, but the rescue he names reaches a narrower circle: those of them who believe. In his reading the reminder is given with a purpose, and the purpose is rescue. Halaka is ruin, and istinqadh is pulling someone clear of it.",
+            "bn": "তাবারী তাঁর ছোট্ট ব্যাখ্যা শেষ করেন এমন একটি বাক্যাংশ দিয়ে, যা অন্যদের লেখায় নেই। যাক্কারাহুম রাব্বুহুম ইরাদাতাসতিনকাযি মান আমানা বিহী মিনহুম মিনাল হালাকা। অর্থাৎ তাদের রব তাদের মনে করিয়ে দিয়েছেন, এই চেয়ে যে তাদের মধ্যে যারা এতে ঈমান আনবে, তাদের তিনি ধ্বংস থেকে উদ্ধার করবেন। মনে করিয়ে দেওয়া হয়েছে সবাইকে, জিন ও মানুষ সকলকে। কিন্তু তাবারী যে উদ্ধারের কথা বলেন, তা পৌঁছায় ছোট একটি গণ্ডিতে: তাদের মধ্যে যারা ঈমান আনে। তাঁর ব্যাখ্যায় উপদেশের পেছনে একটা উদ্দেশ্য আছে, আর সেই উদ্দেশ্য হলো উদ্ধার। হালাকা মানে ধ্বংস, আর ইসতিনকায মানে সেখান থেকে টেনে বের করে আনা।"
+          },
+          {
+            "en": "As-Sa'di describes the same reminder by its two outcomes. For those who act on it, it becomes sharaf wa-rif'a, honour and rising; and it is iqamat hujja, the establishing of a proof, against the obstinate. Set beside at-Tabari's clause, the picture holds together: the reminder is offered to everyone, and what it becomes depends on the hearer. For whoever believes and acts, it is rescue and honour. For whoever hears it and refuses, the same words remain as the proof that they were told.",
+            "bn": "সা'দী একই উপদেশকে দেখেন তার দুই পরিণতি দিয়ে। যারা এর ওপর আমল করে, তাদের জন্য এটি হয়ে ওঠে শারাফ ওয়া রিফআ, সম্মান ও উচ্চতা। আর যারা গোঁ ধরে অস্বীকার করে, তাদের বিরুদ্ধে এটি ইকামাতু হুজ্জা, প্রমাণ দাঁড় করানো। তাবারীর বাক্যাংশের পাশে রাখলে ছবিটা মিলে যায়। উপদেশ সবার সামনেই রাখা হয়েছে, কিন্তু তা কী হয়ে দাঁড়াবে, সেটা নির্ভর করে শ্রোতার ওপর। যে ঈমান আনে ও আমল করে, তার জন্য এ উদ্ধার আর সম্মান। আর যে শুনেও ফিরিয়ে দেয়, তার বেলায় এই একই কথাগুলো সাক্ষী হয়ে থাকে যে তাকে জানানো হয়েছিল।"
+          },
+          {
+            "en": "At-Tabari names the first hearers plainly: the polytheists of the Prophet's own people. That describes who stood before him in Makka when these words were said. It names an audience in history, and it licenses nothing against any living person or community. Those same hearers were offered the reminder as a rescue, and the commentators read lil-'alamin as reaching far beyond them. The verse places no reader outside the offer, and it gives no reader the right to place someone else there.",
+            "bn": "তাবারী প্রথম শ্রোতাদের পরিষ্কার নাম দেন: নবী ﷺ-এর নিজের কওমের মুশরিকরা। এ কথা শুধু জানায়, এ বাণী যখন উচ্চারিত হয়, তখন মক্কায় তাঁর সামনে কারা ছিল। এটি ইতিহাসের একটি শ্রোতাদলের বর্ণনা। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। ওই শ্রোতাদের সামনেও উপদেশটা রাখা হয়েছিল উদ্ধারের প্রস্তাব হিসেবে। আর তাফসীরকারেরা লিল আলামীন পড়েছেন তাদের ছাড়িয়ে বহু দূর পর্যন্ত। আয়াতটি কোনো পাঠককে এই প্রস্তাবের বাইরে রাখে না, আর অন্য কাউকে বাইরে ঠেলে দেওয়ার অধিকারও কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jinn and Men, or All Creation",
+          "bn": "জিন ও মানুষ, নাকি গোটা সৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "Lil-'alamin, for the worlds, is the second word the commentators stop at. Ibn Kathir explains it as all the mukallafin, those held accountable, among men and jinn, and says this was the view of Ibn 'Abbas (RA). He then gives the report through Ibn Abi Hatim: from his father, from Abu Ghassan Malik ibn Isma'il, from Qays, from 'Ata' ibn as-Sa'ib, from Sa'id ibn Jubayr, from Ibn 'Abbas, who said of lil-'alamin: al-jinn wa-l-ins, the jinn and mankind. Ibn Kathir gives no grading for this chain.",
+            "bn": "লিল আলামীন, বিশ্বজগতের জন্য, এ শব্দেও তাফসীরকারেরা থেমেছেন। ইবন কাসীর এর ব্যাখ্যা দেন: মানুষ ও জিনের মধ্যে সমস্ত মুকাল্লাফ, অর্থাৎ যাদের কাছে হিসাব নেওয়া হবে। তিনি বলেন, এটি ইবন আব্বাস (রাঃ)-এর মত। তারপর ইবন আবী হাতিমের সূত্রে বর্ণনাটি আনেন: তাঁর পিতা থেকে, আবু গাসসান মালিক ইবন ইসমাঈল থেকে, কায়স থেকে, আতা ইবনুস সায়িব থেকে, সাঈদ ইবন জুবাইর থেকে, ইবন আব্বাস থেকে। লিল আলামীন সম্পর্কে ইবন আব্বাস বলেছেন: আল জিন্নু ওয়াল ইনস, জিন ও মানুষ। এই সনদের কোনো মান ইবন কাসীর উল্লেখ করেননি।"
+          },
+          {
+            "en": "At-Tabari, al-Qurtubi and the Muyassar read the word the same way: of the jinn and men. Al-Baghawi words it differently: lil-khalqi ajma'in, for all of creation. Ibn Kathir's term mukallafin ties the reminder to accountability; al-Baghawi's phrase ties it to creation as a whole. Both readings are recorded here as the commentators give them, without a choice between them, and nothing is added to either list that the texts do not name. Beyond Ibn 'Abbas's word, no fetched source attaches a hadith to 38:87.",
+            "bn": "তাবারী, কুরতুবী ও মুয়াসসার শব্দটি একইভাবে পড়েন: জিন ও মানুষের জন্য। বাগাভীর ভাষা আলাদা: লিল খালকি আজমাঈন, সমগ্র সৃষ্টির জন্য। ইবন কাসীরের মুকাল্লাফ শব্দ উপদেশকে জুড়ে দেয় জবাবদিহির সঙ্গে। আর বাগাভীর কথা একে জুড়ে দেয় পুরো সৃষ্টির সঙ্গে। দুটি পাঠই এখানে রাখা হলো তাফসীরকারেরা যেভাবে দিয়েছেন সেভাবে, কোনোটিকে বেছে না নিয়ে। দুই তালিকার কোনোটিতেই এমন কিছু যোগ করা হয়নি, যা মূল লেখায় নেই। ইবন আব্বাস (রাঃ)-এর এই কথার বাইরে, যেসব উৎস দেখা হয়েছে তার কোনোটিই ৩৮:৮৭ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beyond the First Listeners",
+          "bn": "প্রথম শ্রোতাদের ছাড়িয়ে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir says this verse is like two others. The first is 6:19, where the Prophet ﷺ is told to say that this Qur'an was revealed to him that I may warn you thereby and whomever it reaches. The second is 11:17: whoever of the factions disbelieves in it, the Fire is his promised destination. Both have their own articles in this module, and the detail belongs there. Who falls under the warning of 11:17 is Allah's judgment, and this verse hands that judgment to no reader.",
+            "bn": "ইবন কাসীর বলেন, এ আয়াত আরও দুটি আয়াতের মতো। প্রথমটি ৬:১৯, যেখানে নবী ﷺ-কে বলতে বলা হয়েছে, এ কুরআন আমার কাছে ওহী করা হয়েছে, যাতে এর মাধ্যমে আমি তোমাদের সতর্ক করি, আর যার কাছে এটি পৌঁছাবে তাকেও। দ্বিতীয়টি ১১:১৭: দলগুলোর মধ্যে যে এটি অস্বীকার করবে, জাহান্নামই তার প্রতিশ্রুত ঠিকানা। দুটি আয়াত নিয়েই এ মডিউলে আলাদা লেখা আছে, বিস্তারিত সেখানে। ১১:১৭ আয়াতের সতর্কবাণীর আওতায় কে পড়বে, সে ফয়সালা আল্লাহর। এ আয়াত সেই ফয়সালা কোনো পাঠকের হাতে তুলে দেয় না।"
+          },
+          {
+            "en": "Read beside lil-'alamin, the two verses speak of reach. The words were first said to the Prophet's own people in a single city, yet if the Qur'an is a reminder for the worlds, it was also said for whoever it would reach later, in any land and in any language. The copy a person holds today is the same reminder that was recited in Makka, with nothing taken from its claim. Distance in time from the first audience does not turn anyone into a bystander.",
+            "bn": "লিল আলামীনের পাশে রাখলে এই দুই আয়াত পৌঁছে যাওয়ার কথাই বলে। কথাগুলো প্রথম বলা হয়েছিল একটি শহরে, নবী ﷺ-এর নিজের কওমকে। কিন্তু কুরআন যদি বিশ্বজগতের জন্য উপদেশ হয়, তবে তা বলা হয়েছে পরে যার কাছেই পৌঁছাবে তার জন্যও, যে দেশে আর যে ভাষাতেই হোক। আজ কারও হাতে যে কুরআন, তা মক্কায় তিলাওয়াত হওয়া সেই একই উপদেশ, এর দাবি থেকে কিছুই কমেনি। প্রথম শ্রোতাদের থেকে সময়ের দূরত্ব কাউকে নিছক দর্শক বানিয়ে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Its Oath to Its Close",
+          "bn": "কসম দিয়ে শুরু, উপদেশে শেষ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di steps back from the verse to the whole surah. This great surah, he writes, holds the wise reminder and the great news; it sets out proofs against whoever denied the Qur'an, opposed it and denied him who brought it; and it tells of Allah's sincere servants and of the recompense of the God-fearing and the transgressors. For this reason, he says, Allah swore at its beginning that the Qur'an is dhu dh-dhikr, possessed of the reminder, and described it at its end as dhikr lil-'alamin.",
+            "bn": "সা'দী এ আয়াত থেকে একটু সরে গিয়ে পুরো সূরার দিকে তাকান। তিনি লেখেন, এই মহান সূরায় আছে প্রজ্ঞাময় উপদেশ আর মহা সংবাদ। যারা কুরআনকে মিথ্যা বলেছে, এর বিরোধিতা করেছে আর এর বাহককে মিথ্যাবাদী বলেছে, তাদের বিরুদ্ধে এতে আছে প্রমাণ ও দলীল। আছে আল্লাহর একনিষ্ঠ বান্দাদের খবর, মুত্তাকীদের প্রতিদান আর সীমালঙ্ঘনকারীদের পরিণতির কথা। এ কারণেই, তাঁর ভাষায়, আল্লাহ সূরার শুরুতে কসম করেছেন যে কুরআন যুয যিকর, উপদেশে ভরা। আর শেষে একে বলেছেন যিকরুল লিল আলামীন।"
+          },
+          {
+            "en": "Between the two ends, he adds, the reminding is frequent, and he quotes four phrases without giving their places. Three are Sad's own: wa-dhkur 'abdana, and remember Our servant, at 38:17 for Dawud (AS) and at 38:41 for Ayyub (AS); wa-dhkur 'ibadana, and remember Our servants, at 38:45; and hadha dhikr, this is a reminder, at 38:49. The fourth, rahmatan min 'indina wa-dhikra, is the wording of 21:84 in Surah al-Anbiya'. Sad's own phrase about Ayyub (AS), at 38:43, is rahmatan minna wa-dhikra li-uli l-albab: a mercy from Us and a reminder for those of understanding.",
+            "bn": "তিনি আরও বলেন, এই দুই প্রান্তের মাঝে উপদেশের কথা এসেছে বারবার। উদাহরণ হিসেবে চারটি বাক্যাংশ তিনি উদ্ধৃত করেন, তবে কোনোটির আয়াত নম্বর দেননি। তিনটি সূরা সাদেরই: ওয়াযকুর আবদানা, আমার বান্দাকে স্মরণ করো, যা দাঊদ (আঃ)-এর বেলায় ৩৮:১৭ আয়াতে আর আইয়ুব (আঃ)-এর বেলায় ৩৮:৪১ আয়াতে এসেছে। ওয়াযকুর ইবাদানা, আমার বান্দাদের স্মরণ করো, ৩৮:৪৫ আয়াতে। আর হাযা যিকর, এ এক উপদেশ, ৩৮:৪৯ আয়াতে। চতুর্থটি, রাহমাতাম মিন ইনদিনা ওয়া যিকরা, আসলে সূরা আম্বিয়ার ২১:৮৪ আয়াতের শব্দ। আইয়ুব (আঃ) প্রসঙ্গে সূরা সাদের নিজের শব্দ ৩৮:৪৩ আয়াতে: রাহমাতাম মিন্না ওয়া যিকরা লি উলিল আলবাব, আমার পক্ষ থেকে রহমত আর বোধসম্পন্ন লোকদের জন্য উপদেশ।"
+          },
+          {
+            "en": "The surah's own text carries the thread further than his list. In 38:8 the deniers ask whether the dhikr has been sent down to him, of all of them, and the verse answers that they are in doubt about My dhikr. In 38:29 the Book is sent down so that people reflect on its verses and those of understanding take heed. As-Sa'di does not cite these two; they are noted here from the text itself. The dispute over dhi dh-dhikr in the first verse is set out in this module's 38:1 article and is not repeated here.",
+            "bn": "সূরার নিজের পাঠ এ সুতোকে তাঁর তালিকার চেয়েও দূরে নিয়ে যায়। ৩৮:৮ আয়াতে অস্বীকারকারীরা প্রশ্ন তোলে, আমাদের সবাইকে বাদ দিয়ে তার ওপরই কি যিকর নাযিল হলো? আর আয়াতই জবাব দেয়, আসলে তারা আমার যিকর নিয়েই সন্দেহে আছে। ৩৮:২৯ আয়াতে কিতাব নাযিল হয় যাতে মানুষ এর আয়াত নিয়ে চিন্তা করে, আর বোধসম্পন্ন লোকেরা উপদেশ নেয়। সা'দী এই দুটি আয়াত উল্লেখ করেননি। এখানে এগুলো আনা হয়েছে সরাসরি আয়াতের পাঠ থেকে। প্রথম আয়াতের যিয যিকর নিয়ে মতভেদ এ মডিউলের ৩৮:১ আয়াতের লেখায় বিস্তারিত আছে, এখানে আর তা বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ways of Forgetting",
+          "bn": "গাফিলতির ভুল, ছেড়ে দেওয়ার ভুল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his comment with a prayer of his own: Allahumma 'allimna minhu ma jahilna, wa-dhakkirna minhu ma nasina, nisyana ghafla wa-nisyana tark. O Allah, teach us from it what we do not know, and remind us from it of what we have forgotten, the forgetting of heedlessness and the forgetting of leaving off. The prayer asks the same Book for two gifts: knowledge where there was ignorance, and reminding where there was forgetting. It suits a verse that has just called the Book a reminder.",
+            "bn": "সা'দী তাঁর ব্যাখ্যা শেষ করেন নিজের একটি দোয়া দিয়ে: আল্লাহুম্মা আল্লিমনা মিনহু মা জাহিলনা, ওয়া যাক্কিরনা মিনহু মা নাসীনা, নিসইয়ানা গাফলাতিন ওয়া নিসইয়ানা তারক। হে আল্লাহ, এ থেকে আমাদের শেখান যা আমরা জানি না, আর এ থেকে মনে করিয়ে দিন যা আমরা ভুলে গেছি, গাফিলতির ভুল আর ছেড়ে দেওয়ার ভুল। একই কিতাবের কাছে এ দোয়া দুটি জিনিস চায়: যেখানে অজ্ঞতা, সেখানে জ্ঞান, আর যেখানে ভুলে যাওয়া, সেখানে মনে করিয়ে দেওয়া। যে আয়াত এইমাত্র কিতাবকে উপদেশ বলল, তার শেষে এ দোয়া ঠিক মানিয়ে যায়।"
+          },
+          {
+            "en": "The two kinds of forgetting he names are worth holding apart. Nisyan ghafla, as the words suggest, is the forgetting of a mind that has drifted: the reminder is simply absent from it. Nisyan tark is the forgetting of leaving a thing off, where the knowledge may still be there but is no longer acted on. The second is harder to notice, because it can feel like knowing. A reader can recite a verse fluently and still have forgotten it in this second sense, and the prayer asks to be reminded of both.",
+            "bn": "তিনি যে দুই রকম ভুলে যাওয়ার কথা বলেছেন, সে দুটিকে আলাদা করে দেখা দরকার। নিসইয়ানু গাফলা, শব্দ থেকেই বোঝা যায়, অন্যমনস্ক মনের ভুল। উপদেশটা তখন মনে থাকেই না। নিসইয়ানু তারক হলো কোনো কিছু ছেড়ে দেওয়ার ভুল। জ্ঞানটা হয়তো তখনও আছে, কিন্তু সে অনুযায়ী আর আমল হয় না। দ্বিতীয়টা ধরা কঠিন, কারণ একে জানার মতোই মনে হয়। কেউ একটি আয়াত অনায়াসে তিলাওয়াত করতে পারেন, অথচ এই দ্বিতীয় অর্থে তা ভুলে বসে আছেন। দোয়াটি দুই রকম ভুল থেকেই মনে করিয়ে দেওয়ার প্রার্থনা।"
+          },
+          {
+            "en": "The next verse, 38:88, closes the surah: and you will surely know its news after a while. After death, said Qatada; on the Day of Resurrection, said 'Ikrima; and Ibn Kathir sees no contradiction, since whoever dies comes under the rulings of that Day. Until then the reminder asks nothing for itself, for 38:86 has already said there is no wage. What it asks is to be heard as a reminder and acted on, the condition on which at-Tabari's rescue and as-Sa'di's honour both rest.",
+            "bn": "পরের আয়াত, ৩৮:৮৮, সূরাটি শেষ করে: কিছুকাল পরেই এর সংবাদ তোমরা অবশ্যই জানতে পারবে। কাতাদা বলেছেন, মৃত্যুর পরে। ইকরিমা বলেছেন, কিয়ামতের দিন। আর ইবন কাসীর এতে কোনো বিরোধ দেখেন না, কারণ যে মারা যায়, সে সেই দিনের বিধানের আওতায় চলে আসে। ততক্ষণ উপদেশ নিজের জন্য কিছু চায় না। ৩৮:৮৬ আয়াত আগেই বলে দিয়েছে, কোনো পারিশ্রমিক নেই। সে শুধু চায়, তাকে উপদেশ হিসেবে শোনা হোক আর তার ওপর আমল হোক। তাবারীর বলা উদ্ধার আর সা'দীর বলা সম্মান, দুটোই এই শর্তের ওপর দাঁড়িয়ে।"
+          }
+        ]
+      }
+    ]
   }
 });
