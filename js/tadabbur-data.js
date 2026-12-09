@@ -48153,6 +48153,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before a hard task, ask Allah for what the task needs rather than escape from it: a patient heart, clear speech, the right approach and good helpers.",
     "lessonBn": "কঠিন কাজের সামনে আল্লাহর কাছে কাজ থেকে রেহাই না চেয়ে কাজের জন্য যা দরকার তা চান: ধৈর্যশীল হৃদয়, স্পষ্ট কথা, সঠিক পদ্ধতি আর ভালো সাহায্যকারী।"
+  },
+  "20:1": {
+    "reflectionEn": "The surah begins with a sound before it begins with a sentence: Ṭā, Hā. Those who first heard it did not all hear the same thing. Some took it as a call, O man, spoken to the one who carried the revelation. Some heard an oath. Many counted it among the opening letters whose meaning Allah has kept to Himself. No one can settle it for me, and I do not need it settled in order to be addressed by it. The verses that follow speak plainly enough. Do I come to the Qur'an only for what I can master, or can I also sit humbly before what I cannot, and still hear in it a voice that wants my good?",
+    "reflectionBn": "সূরাটা কোনো বাক্য দিয়ে শুরু হয়নি, শুরু হয়েছে দুটি ধ্বনি দিয়ে: ত্বা, হা। যাঁরা প্রথম শুনেছিলেন, তাঁরা সবাই একই জিনিস শোনেননি। কেউ একে ডাক হিসেবে বুঝেছেন: হে মানুষ! ওহী যিনি বহন করছিলেন, তাঁকেই ডাকা হচ্ছে। কেউ এতে শপথ শুনেছেন। অনেকে একে গুনেছেন সূরার শুরুর সেই হরফগুলোর মধ্যে, যার অর্থ আল্লাহ নিজের কাছে রেখেছেন। এ প্রশ্নের চূড়ান্ত মীমাংসা কেউ আমাকে দিতে পারবে না। আর মীমাংসা না হলেও এ ডাক আমার কাছে পৌঁছাতে বাধা নেই। পরের আয়াতগুলো তো যথেষ্ট পরিষ্কার। আমি কি কুরআনের কাছে যাই শুধু ততটুকুর জন্য, যা আমার আয়ত্তে আসে? নাকি যা বুঝি না, তার সামনেও বিনয় নিয়ে বসতে পারি, আর তবুও শুনতে পাই এমন এক কণ্ঠ, যে আমার ভালো চায়?",
+    "pointsEn": [
+      "When I reach a verse I cannot explain, do I hurry past it, or stop and let it make me humble?",
+      "If the surah's first word may be a call to a person, how would I stand if I heard that call addressed to me?",
+      "Do differences among the learned unsettle me, or can I hold several sound readings side by side without forcing one?",
+      "What would change in my recitation if I began each surah remembering that the One speaking knows far more than He has told me?",
+      "Am I at ease saying \"Allah knows best\" where knowledge really stops, and only there?"
+    ],
+    "pointsBn": [
+      "যে আয়াতের ব্যাখ্যা আমি জানি না, সেখানে পৌঁছে কি তাড়াহুড়ো করে পেরিয়ে যাই? নাকি থেমে গিয়ে নিজেকে একটু বিনয়ী হতে দিই?",
+      "সূরার প্রথম শব্দটি যদি সত্যিই কোনো মানুষকে ডাক হয়, তবে সেই ডাক আমার নামে এলে আমি কীভাবে দাঁড়াতাম?",
+      "আলেমদের মতভেদ কি আমাকে অস্থির করে তোলে? নাকি কোনো একটা জোর করে বেছে না নিয়ে কয়েকটি গ্রহণযোগ্য ব্যাখ্যা পাশাপাশি রাখতে পারি?",
+      "প্রতিটি সূরা শুরুর সময় যদি মনে রাখতাম, যিনি কথা বলছেন তিনি যা জানিয়েছেন তার চেয়ে অনেক বেশি জানেন, তবে আমার তিলাওয়াতে কী বদলাত?",
+      "যেখানে জ্ঞান সত্যিই থেমে যায়, সেখানে \"আল্লাহই ভালো জানেন\" বলতে কি আমি স্বস্তি পাই? আর শুধু সেখানেই কি বলি?"
+    ],
+    "lessonEn": "Meet the Qur'an with humility: take what it makes plain, and leave to Allah what He has kept, without forcing a meaning on it.",
+    "lessonBn": "বিনয় নিয়ে কুরআনের কাছে যান। যা সে স্পষ্ট করেছে তা গ্রহণ করুন, আর যা আল্লাহ নিজের কাছে রেখেছেন তার ওপর জোর করে কোনো অর্থ না চাপিয়ে তা তাঁর ওপরই ছেড়ে দিন।"
   }
 };
 

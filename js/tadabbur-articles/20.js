@@ -11,6 +11,162 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "20:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Letters Before Any Sentence",
+          "bn": "বাক্যের আগে দুটি হরফ"
+        },
+        "p": [
+          {
+            "en": "Ta, Ha (20:1). In the Arabic it is a single word made of two letters, and it stands alone as a verse before the surah says anything else. Al-Qurtubi opens his commentary by noting that the surah is Makkan by the word of all, and that it came down before 'Umar accepted Islam. The next verse turns to the Prophet ﷺ directly, so whatever these two letters mean, they stand at the threshold of an address made to him.",
+            "bn": "ত্বা, হা (২০:১)। আরবিতে এটি দুই হরফের একটিমাত্র শব্দ, আর সূরা অন্য কিছু বলার আগেই এটি একা একটি আয়াত হয়ে দাঁড়িয়ে আছে। কুরতুবী তাঁর তাফসীর শুরু করেন এ কথা বলে যে সবার মতেই সূরাটি মক্কী, আর এটি নাযিল হয়েছিল উমর (রাঃ)-এর ইসলাম গ্রহণের আগে। পরের আয়াতেই সরাসরি নবী ﷺ-কে সম্বোধন করা হয়েছে। তাই এই দুটি হরফের অর্থ যা-ই হোক, এরা দাঁড়িয়ে আছে তাঁর প্রতি এক সম্বোধনের দোরগোড়ায়।"
+          },
+          {
+            "en": "What the two letters mean is a real question, and the commentators say so openly. At-Tabari begins with ikhtalafa ahl at-ta'wil, the people of interpretation differed. He then lists their positions: that it means O man; that it is a name of Allah and an oath He swore by; that it is letters of the alphabet; and that it is disjoined letters, each pointing to a meaning. Al-Qurtubi's list is longer. This article sets out the sides as the sources give them, and settles none of them.",
+            "bn": "হরফ দুটির অর্থ নিয়ে প্রশ্নটা সত্যিকারের, আর তাফসীরকারেরা তা খোলাখুলিই বলেন। তাবারী শুরু করেন ইখতালাফা আহলুত তাবীল দিয়ে, অর্থাৎ ব্যাখ্যাকারেরা মতভেদ করেছেন। তারপর তিনি তাঁদের মতগুলো সাজান। কারও মতে এর অর্থ হে মানুষ। কারও মতে এটি আল্লাহর একটি নাম, আর তিনি এর নামে শপথ করেছেন। কারও মতে এগুলো বর্ণমালার হরফ। আবার কারও মতে বিচ্ছিন্ন হরফ, যার প্রতিটি একেকটি অর্থের দিকে ইঙ্গিত করে। কুরতুবীর তালিকা আরও দীর্ঘ। এ লেখায় সূত্রগুলো যেভাবে মতগুলো দিয়েছে সেভাবেই রাখা হলো, কোনোটির পক্ষে রায় দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "O Man, in Which Tongue",
+          "bn": "হে মানুষ, কোন ভাষায়"
+        },
+        "p": [
+          {
+            "en": "The view reported most widely is that Ta-Ha means ya rajul, O man. Ibn Kathir, after sending the reader back to al-Baqara for the disjoined letters, relays it through Ibn Abi Hatim from Sa'id ibn Jubayr from Ibn 'Abbas, and adds that the same was narrated from Mujahid, 'Ikrima, Sa'id ibn Jubayr, 'Ata', Muhammad ibn Ka'b, Abu Malik, 'Atiyya al-'Awfi, al-Hasan, Qatada, ad-Dahhak, as-Suddi and Ibn Abza. At-Tabari carries it through several chains from Ibn 'Abbas and 'Ikrima; one of 'Ikrima's reports has ya insan, O human being.",
+            "bn": "সবচেয়ে বেশি বর্ণিত মত হলো, ত্বা-হা মানে ইয়া রাজুল, হে মানুষ। আল-বাকারার শুরুতে বিচ্ছিন্ন হরফের আলোচনা হয়ে গেছে, ইবন কাসীর পাঠককে সেদিকে ফিরিয়ে দেন। তারপর তিনি ইবন আবী হাতিমের সূত্রে সাঈদ ইবন জুবাইর থেকে ইবন আব্বাস (রাঃ)-এর এ মত আনেন। সঙ্গে জানান, একই কথা বর্ণিত আছে মুজাহিদ, ইকরিমা, সাঈদ ইবন জুবাইর, আতা, মুহাম্মাদ ইবন কা'ব, আবু মালিক, আতিয়্যা আল-আওফী, হাসান, কাতাদা, দাহহাক, সুদ্দী ও ইবন আবযা থেকে। তাবারী এটি এনেছেন ইবন আব্বাস (রাঃ) ও ইকরিমা থেকে কয়েকটি সূত্রে। ইকরিমার এক বর্ণনায় আছে ইয়া ইনসান, অর্থ একই: হে মানুষ।"
+          },
+          {
+            "en": "Where the reporters part is the language. Nabataean is the most frequent answer: at-Tabari gives it from Ibn 'Abbas through 'Ikrima, and from 'Ikrima and ad-Dahhak themselves, and Ibn Kathir has a report from Ibn 'Abbas, Sa'id ibn Jubayr and ath-Thawri that it is a Nabataean word. Syriac is the answer of Qatada, and of Sa'id ibn Jubayr in another report, both in at-Tabari. Al-Qurtubi relays from ath-Tha'labi that 'Ikrima also called it the tongue of Abyssinia. Abu Salih, in Ibn Kathir, calls it a word taken into Arabic.",
+            "bn": "বর্ণনাকারীদের পথ আলাদা হয়েছে ভাষার প্রশ্নে। সবচেয়ে বেশি এসেছে নাবাতী ভাষার কথা। তাবারী এটি এনেছেন ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে, আবার ইকরিমা ও দাহহাকের নিজেদের কথা হিসেবেও। ইবন কাসীরের এক বর্ণনায় ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবাইর ও সাওরী বলেন, এটি নাবাতী শব্দ। তাবারীতে কাতাদা আর এক বর্ণনায় সাঈদ ইবন জুবাইর একে বলেছেন সুরিয়ানি। কুরতুবী সা'লাবী থেকে জানান, ইকরিমা একে হাবশার ভাষাও বলেছেন। আর ইবন কাসীরে আবু সালিহ বলেন, শব্দটি বাইরে থেকে আরবিতে ঢুকেছে।"
+          },
+          {
+            "en": "Others keep the word inside Arabic. Al-Baghawi has al-Kalbi say it means O human being in the dialect of 'Akk, and al-Qurtubi gives al-Kalbi's illustration: call a man of 'Akk ya rajul and he will not answer until you say Ta-Ha. Qutrub assigns it to the dialect of Tayyi', with a line of poetry as witness. Al-Qurtubi then gives his own judgement: the sound view is that, even if it is found in another language, it belongs to the speech of the Arabs, a Yemeni dialect in 'Akk, Tayyi' and 'Ukl.",
+            "bn": "বাগাভীতে কালবী বলেন, আক্ক গোত্রের ভাষায় এর অর্থ হে মানুষ। কুরতুবী কালবীর দেওয়া উদাহরণটাও আনেন: আক্কের কোনো লোককে ইয়া রাজুল বলে ডাকলে সে সাড়া দেবে না, যতক্ষণ না ত্বা-হা বলবেন। কুতরুব একে তায়ি গোত্রের ভাষা বলেছেন, সাক্ষী হিসেবে এনেছেন কবিতার এক চরণ। এরপর কুরতুবী নিজের রায় দেন। তাঁর মতে সঠিক কথা হলো, অন্য ভাষায় পাওয়া গেলেও শব্দটি আরবদেরই ভাষার অংশ, আক্ক, তায়ি ও উকল গোত্রে চলা ইয়েমেনি এক উপভাষা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari's Reason for Choosing",
+          "bn": "তাবারী কেন এ মত বাছলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the question open. The view nearest to correct, he writes, is that it means O man, because it is a word known in 'Akk, as it has reached him, carrying that meaning among them. He cites Mutammim ibn Nuwayra: \"I called out Ta-Ha in the fighting and he did not answer, so I feared for him that he had fled\" (our translation). He adds a line by an unnamed poet and states his principle: when a meaning is known among the Arabs, the interpretation must follow it, above all when it agrees with the Companions and Successors.",
+            "bn": "তাবারী প্রশ্নটা খোলা রাখেননি। তাঁর মতে সঠিকের সবচেয়ে কাছের কথা হলো, এর অর্থ হে মানুষ। কারণ, তাঁর কাছে যতটুকু খবর পৌঁছেছে, আক্ক গোত্রে শব্দটি পরিচিত, আর তাদের মধ্যে এর অর্থ এটাই। সাক্ষী হিসেবে তিনি মুতাম্মিম ইবন নুওয়াইরার চরণ আনেন: \"যুদ্ধের মধ্যে আমি ত্বা-হা বলে ডাকলাম, সে সাড়া দিল না। তখন ভয় হলো, সে বুঝি পালিয়ে গেছে\" (আমাদের অনুবাদ)। নাম না জানা আরেক কবির একটি চরণও যোগ করেন। তারপর নিজের নীতিটা বলেন: আরবদের মধ্যে কোনো অর্থ পরিচিত হলে ব্যাখ্যা সেদিকেই নিতে হবে, বিশেষ করে যখন তা সাহাবি ও তাবেয়িদের ব্যাখ্যার সঙ্গে মিলে যায়।"
+          },
+          {
+            "en": "On that choice he reads the opening as one sentence: O man, We did not send the Qur'an down to you to make you wretched, nor to burden you with work beyond your strength (20:2). A gentler form of the call also appears. Al-Qurtubi relays, through al-Ghaznawi, that 'Abdullah ibn 'Amr said it means O my beloved in the dialect of 'Akk. Ma'arif al-Qur'an gives O my dear as the view of Ibn 'Umar. The names differ, so each is reported as its own book gives it.",
+            "bn": "এই মত ধরে তিনি শুরুটাকে একটি বাক্য হিসেবে পড়েন: হে মানুষ, আমি তোমার প্রতি কুরআন নাযিল করিনি তোমাকে দুর্দশায় ফেলতে, তোমার সাধ্যের বাইরের আমলের বোঝা চাপাতেও নয় (২০:২)। ডাকটির আরও কোমল একটি রূপও পাওয়া যায়। কুরতুবী গাযনাবীর সূত্রে জানান, আবদুল্লাহ ইবন আমর (রাঃ) বলেছেন, আক্কের ভাষায় এর অর্থ হে আমার প্রিয়। মাআরিফুল কুরআন একই অর্থ দিয়েছে ইবন উমর (রাঃ)-এর মত হিসেবে। নাম দুটি আলাদা, তাই প্রতিটি কথা তার নিজের কিতাবের বরাতেই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Oath by His Bounty",
+          "bn": "তাঁর অনুগ্রহের নামে শপথ"
+        },
+        "p": [
+          {
+            "en": "A second view makes the word belong to Allah rather than to the one addressed. At-Tabari gives it from Ibn 'Abbas through 'Ali ibn Abi Talha: it is an oath Allah swore, and it is one of the names of Allah. Al-Qurtubi notes that this too is narrated from Ibn 'Abbas, and al-Baghawi records both halves with it is said: an oath, and a name of Allah. Al-Baghawi then brings Muhammad ibn Ka'b al-Qurazi, who read the two letters as an oath Allah swore by His tawl, His bounty, and by His guidance.",
+            "bn": "দ্বিতীয় মতে শব্দটি সম্বোধিত ব্যক্তির নয়, আল্লাহর সঙ্গে যুক্ত। তাবারী আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন: এটি আল্লাহর করা একটি শপথ, আর এটি আল্লাহর নামগুলোর একটি। কুরতুবী জানান, এ মতও ইবন আব্বাস (রাঃ) থেকে বর্ণিত। বাগাভী দুটি কথাই 'বলা হয়' দিয়ে উল্লেখ করেন: এটি শপথ, আবার আল্লাহর একটি নাম। এরপর বাগাভী আনেন মুহাম্মাদ ইবন কা'ব আল-কুরাযীর কথা। তাঁর মতে হরফ দুটিতে আল্লাহ শপথ করেছেন তাঁর তাওল, অর্থাৎ অনুগ্রহের নামে, আর তাঁর হিদায়াতের নামে।"
+          },
+          {
+            "en": "A third family of readings takes each letter as the first sound of a word. Sa'id ibn Jubayr, in al-Baghawi, said the ta opens His name at-Tahir, the Pure, and the ha opens His name al-Hadi, the Guide; al-Qurtubi gives the same report with Tayyib beside Tahir. Mujahid and Muhammad ibn al-Hanafiyya, in al-Qurtubi, said Ta-Ha means tuba li-man ihtada, bliss for whoever is guided. Al-Qurtubi also lists, with it is said, that the ta is the tree of Tuba and the ha the Fire called al-Hawiya, as though Allah swore by the Garden and the Fire.",
+            "bn": "তৃতীয় এক দল ব্যাখ্যায় প্রতিটি হরফকে ধরা হয়েছে কোনো শব্দের প্রথম ধ্বনি হিসেবে। বাগাভীতে সাঈদ ইবন জুবাইর বলেন, ত্বা দিয়ে শুরু তাঁর নাম আত-তাহির, পবিত্র। আর হা দিয়ে শুরু তাঁর নাম আল-হাদী, পথপ্রদর্শক। কুরতুবীও একই বর্ণনা এনেছেন, তাহিরের পাশে তায়্যিব যোগ করে। কুরতুবীতে মুজাহিদ ও মুহাম্মাদ ইবনুল হানাফিয়্যা বলেন, ত্বা-হা মানে তূবা লিমানিহতাদা, যে হিদায়াত পেল তার জন্য সুসংবাদ। কুরতুবী 'বলা হয়' দিয়ে আরও একটি মত আনেন: ত্বা হলো তূবা গাছ, আর হা হলো হাবিয়া নামের আগুন। যেন আল্লাহ জান্নাত ও জাহান্নামের নামে শপথ করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi explains how a letter can stand for a whole: the Arabs express a thing entire by a part of it. He lists further readings of this kind, each introduced only with it is said and tied to no named authority; those are left aside here. The named reports share something worth noticing: whether the letters swear by Allah's bounty, name Him as the Pure and the Guide, or promise bliss to the guided, they set the opening under guidance.",
+            "bn": "একটি হরফ কীভাবে পুরো জিনিস বোঝাতে পারে, কুরতুবী তাও বুঝিয়ে দেন: আরবরা অংশ বলে গোটা জিনিস বোঝায়। এ ধরনের আরও কিছু ব্যাখ্যা তিনি দিয়েছেন, তবে শুধু 'বলা হয়' দিয়ে, কোনো নামধারী আলেমের সঙ্গে যুক্ত না করে। সেগুলো এখানে বাদ রইল। নাম উল্লেখ করা বর্ণনাগুলোর মধ্যে একটা মিল চোখে পড়ে। হরফ দুটি আল্লাহর অনুগ্রহের নামে শপথ হোক, তাঁকে পবিত্র ও পথপ্রদর্শক বলে ডাকুক, কিংবা হিদায়াতপ্রাপ্তকে সুসংবাদ দিক, সূরার শুরুটা এরা হিদায়াতের ছায়ায় রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Among the Kept Secrets",
+          "bn": "গোপন রাখা রহস্যের মধ্যে"
+        },
+        "p": [
+          {
+            "en": "Several commentators assign the letters no meaning here at all. Al-Muyassar says only that the disjoined letters were discussed at the opening of al-Baqara (2:1), and Ibn Kathir makes the same reference first. As-Sa'di counts it among the disjoined letters with which many surahs open. Ma'arif al-Qur'an calls the most obvious explanation that of Abu Bakr and the majority of scholars: like the other isolated letters, it is among the mutashabihat, whose meaning is known only to Allah. Al-Qurtubi relays the same from Abu Bakr through al-Ghaznawi: it is among the secrets.",
+            "bn": "কয়েকজন তাফসীরকার এখানে হরফ দুটির কোনো অর্থই নির্ধারণ করেননি। মুয়াসসার শুধু বলে, বিচ্ছিন্ন হরফের আলোচনা আল-বাকারার শুরুতে (২:১) হয়ে গেছে। ইবন কাসীরও প্রথমে একই দিকে ইঙ্গিত করেন। সা'দী একে গণ্য করেন সেই বিচ্ছিন্ন হরফগুলোর মধ্যে, যা দিয়ে বহু সূরা শুরু হয়েছে। মাআরিফুল কুরআনের মতে সবচেয়ে স্পষ্ট ব্যাখ্যা আবু বকর (রাঃ) ও অধিকাংশ আলেমের: অন্য বিচ্ছিন্ন হরফের মতো এটিও মুতাশাবিহাতের অন্তর্ভুক্ত, যার অর্থ শুধু আল্লাহই জানেন। কুরতুবীও গাযনাবীর সূত্রে আবু বকর (রাঃ) থেকে একই কথা আনেন: এটি রহস্যগুলোর একটি।"
+          },
+          {
+            "en": "The Prophet ﷺ himself is the subject of the sharpest difference. Al-Qurtubi records, with it is said, that Ta-Ha is a name Allah gave His Prophet ﷺ as He named him Muhammad, and he mentions a narration, raised to the Prophet ﷺ and given without a chain or grading, about the names he has with his Lord; it is not quoted here. Ma'arif al-Qur'an notes the suggestion in passing. As-Sa'di, in a single line, says the opposite: it is not a name of the Prophet ﷺ. Both statements stand in the sources, and this article takes neither side.",
+            "bn": "সবচেয়ে তীক্ষ্ণ মতভেদ নবী ﷺ-কে ঘিরে। কুরতুবী 'বলা হয়' দিয়ে উল্লেখ করেন যে ত্বা-হা নবী ﷺ-এর একটি নাম, আল্লাহ তাঁকে এ নাম দিয়েছেন, যেমন দিয়েছেন মুহাম্মাদ নাম। এ প্রসঙ্গে তিনি নবী ﷺ-এর দিকে সম্পৃক্ত একটি বর্ণনার কথা বলেন, যার বিষয় রবের কাছে তাঁর নামগুলো। কোনো সনদ বা মান তিনি দেননি, তাই বর্ণনাটি এখানে উদ্ধৃত করা হলো না। মাআরিফুল কুরআন সম্ভাবনাটির কথা উল্লেখ করেই থেমে যায়। সা'দী এক বাক্যে উল্টো কথা বলেন: এটি নবী ﷺ-এর নাম নয়। সূত্রে দুটি কথাই আছে, আর এ লেখা কোনো পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Feet on the Ground",
+          "bn": "দুই পা-ই মাটিতে"
+        },
+        "p": [
+          {
+            "en": "One more reading hears a verb in the two letters: ta' al-ard, tread the earth. Ibn Kathir quotes Qadi 'Iyad, who in ash-Shifa' gives it by a chain through the tafsir of 'Abd ibn Humayd from ar-Rabi' ibn Anas: when the Prophet ﷺ prayed, he would stand on one foot and raise the other, and Allah sent down Ta-Ha, meaning tread the earth, O Muhammad. Al-Qurtubi carries the same from ash-Shifa'. Ar-Rabi' was a Successor, and none of the sources grades the report. The quoted passage ends by remarking on the honour and kindness it shows.",
+            "bn": "আরেকটি ব্যাখ্যায় হরফ দুটির মধ্যে একটি ক্রিয়া শোনা যায়: ত্বা আল-আরদ, মাটিতে পা রাখো। ইবন কাসীর কাযী ইয়াযের কথা আনেন। কাযী ইয়ায তাঁর আশ-শিফা কিতাবে আবদ ইবন হুমাইদের তাফসীরের সূত্র ধরে রাবী ইবন আনাস থেকে এটি বর্ণনা করেছেন। নবী ﷺ নামাযে দাঁড়ালে এক পায়ে ভর দিয়ে অন্য পা তুলে রাখতেন। তখন আল্লাহ নাযিল করলেন ত্বা-হা, অর্থাৎ হে মুহাম্মাদ, মাটিতে পা রাখো। কুরতুবীও আশ-শিফা থেকে একই কথা এনেছেন। রাবী ছিলেন তাবেয়ি, আর কোনো সূত্রই বর্ণনাটির মান নির্ণয় করেনি। উদ্ধৃত অংশের শেষে বলা হয়েছে, এতে সম্মান আর কোমল আচরণের ছাপ লুকানো নেই।"
+          },
+          {
+            "en": "Others give the same sense. Al-Baghawi has Muqatil ibn Hayyan say it means tread the earth with your feet, in the night prayer. Al-Qurtubi relays from az-Zamakhshari that al-Hasan read it as a command to tread, the original ta' having its hamza turned into ha. Ibn al-Anbari, also in al-Qurtubi, explains that the Prophet ﷺ bore the strain of prayer until his feet nearly swelled, and he was told to set both feet down so as not to tire himself. On this reading the letters are not a rebuke at all. They are ease given to him.",
+            "bn": "অন্যরাও একই অর্থ দিয়েছেন। বাগাভীতে মুকাতিল ইবন হাইয়ান বলেন, এর মানে রাতের নামাযে দুই পা দিয়েই মাটিতে দাঁড়াও। কুরতুবী যামাখশারী থেকে জানান, হাসান একে পড়েছেন পা রাখার আদেশ হিসেবে। মূল শব্দ ছিল ত্বা, তার হামযা বদলে হা হয়েছে। কুরতুবীতে ইবনুল আনবারীর ব্যাখ্যাও আছে। নবী ﷺ নামাযের কষ্ট এতটা বহন করতেন যে তাঁর পা প্রায় ফুলে যেত। তাই তাঁকে বলা হলো দুই পা মাটিতে রাখতে, যাতে নিজেকে ক্লান্ত না করেন। এ ব্যাখ্যায় হরফ দুটি কোনো তিরস্কার নয়। এ হলো তাঁকে দেওয়া স্বস্তি।"
+          },
+          {
+            "en": "Al-Qurtubi also relays, from Zirr ibn Hubaysh, a report in which Ibn Mas'ud corrected how a man voiced the opening, held to his own reading when the man appealed to this sense of treading, and traced it to the Prophet ﷺ. Al-Qurtubi gives no grading, so the report is mentioned and not quoted, and nothing is built on it.",
+            "bn": "কুরতুবী যির ইবন হুবাইশ থেকে আরেকটি বর্ণনাও আনেন। এক ব্যক্তির উচ্চারণ ইবন মাসঊদ (রাঃ) শুধরে দেন। লোকটি পা রাখার এই অর্থের দোহাই দিলেও তিনি নিজের পড়াতেই অটল থাকেন, আর তা নবী ﷺ-এর শেখানো বলে জানান। কুরতুবী এর কোনো মান উল্লেখ করেননি। তাই এখানে বর্ণনাটির শুধু উল্লেখ রইল, উদ্ধৃতি নয়, আর এর ওপর কিছু দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Open Vowels or Inclined",
+          "bn": "খোলা স্বর, না হেলানো"
+        },
+        "p": [
+          {
+            "en": "The reciters also differ over how the two letters sound. Al-Baghawi records that Abu 'Amr read the ta open and the ha inclined toward i, that Hamza, al-Kisa'i and Abu Bakr inclined both, and that the rest read both open. Al-Qurtubi's list is fuller: he names al-A'mash among those who inclined both, and says Abu Ja'far, Shayba and Nafi' read between the two, which Abu 'Ubayd preferred. He quotes ath-Tha'labi that all of these are sound usages, then an-Nahhas, who held that most grammarians see no ground for inclining here, since there is no ya or kasra to call for it and the ta resists it.",
+            "bn": "কারীরাও হরফ দুটির উচ্চারণে ভিন্ন ভিন্ন পথে গেছেন। বাগাভী লেখেন, আবু আমর ত্বা পড়েছেন খোলা স্বরে আর হা-কে হেলিয়েছেন ই-এর দিকে। হামযা, কিসায়ী ও আবু বকর দুটোকেই হেলিয়ে পড়েছেন, আর বাকিরা দুটোই খোলা স্বরে। কুরতুবীর তালিকা আরও পূর্ণ। দুটো হেলিয়ে পড়া কারীদের মধ্যে তিনি আমাশের নামও রাখেন। তিনি জানান, আবু জা'ফর, শাইবা ও নাফে পড়েছেন দুইয়ের মাঝামাঝি, আর আবু উবাইদ এটাই পছন্দ করেছেন। সা'লাবীর কথা তিনি আনেন যে এগুলো সবই শুদ্ধ রীতি। তারপর আনেন নাহহাসকে। তাঁর মতে অধিকাংশ ব্যাকরণবিদের কাছে এখানে হেলানোর কোনো ভিত্তি নেই, কারণ এখানে ইয়া বা কাসরা নেই, আর ত্বা হরফ নিজেই হেলানো ঠেকায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Gathered at the Threshold",
+          "bn": "সূরার দোরগোড়ায় জমা বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens the surah with a report Ibn Khuzayma gives in Kitab at-Tawhid from Abu Hurayra, raised to the Prophet ﷺ, about Ta-Ha and Ya-Sin before the creation of Adam. Ibn Kathir judges it gharib, with nakara, an odd report with objectionable content, and says two of its narrators were criticised. Al-Qurtubi gives a version from ad-Darimi's Musnad. Its content is not quoted here. Al-Baghawi opens with a report through 'Ikrima from Ibn 'Abbas, also raised to the Prophet ﷺ, about where Ta-Ha and other surahs came from; he gives no grading, so it too is only mentioned.",
+            "bn": "ইবন কাসীর সূরার শুরুতেই একটি বর্ণনা আনেন। ইবন খুযাইমা কিতাবুত তাওহীদে এটি আবু হুরায়রা (রাঃ) থেকে নবী ﷺ-এর বাণী হিসেবে এনেছেন, বিষয় আদমের (আঃ) সৃষ্টির আগে ত্বা-হা ও ইয়া-সীন। ইবন কাসীর নিজেই একে বলেছেন গরীব, তাতে নাকারা আছে, অর্থাৎ বর্ণনাটি অপরিচিত, আর এর বক্তব্যে আপত্তিকর কিছু আছে। তিনি জানান, এর দুজন বর্ণনাকারী সমালোচিত। কুরতুবী দারিমীর মুসনাদ থেকে এর একটি রূপ এনেছেন। এর বক্তব্য এখানে উদ্ধৃত হলো না। বাগাভী শুরু করেন ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে নবী ﷺ-এর দিকে সম্পৃক্ত আরেক বর্ণনা দিয়ে, যার বিষয় ত্বা-হা ও অন্য কিছু সূরা কোথা থেকে এসেছে। তিনি এর কোনো মান বলেননি, তাই এরও শুধু উল্লেখ রইল।"
+          },
+          {
+            "en": "Al-Qurtubi also tells how 'Umar came to Islam through this surah, from ad-Daraqutni's Sunan on the authority of Anas and at length from Ibn Ishaq. 'Umar set out armed, learned that his sister Fatima and her husband Sa'id ibn Zayd had accepted Islam, and found Khabbab reading them a sheet that held Ta-Ha. Later he asked for it, and Fatima told him only the pure may touch it; he washed and read. Her words stay hers within the story, and no ruling is drawn from them. Al-Qurtubi grades none of this, and no tafsir fetched attaches a sound hadith to this verse.",
+            "bn": "কুরতুবী আরও বলেন, এই সূরার মাধ্যমেই উমর (রাঃ) ইসলামে এসেছিলেন। দারাকুতনীর সুনানে আনাস (রাঃ)-এর সূত্রে, আর বিস্তারিতভাবে ইবন ইসহাক থেকে তিনি ঘটনাটি আনেন। উমর অস্ত্র হাতে বেরিয়েছিলেন। পথে শুনলেন, তাঁর বোন ফাতিমা আর ভগ্নিপতি সাঈদ ইবন যায়দ ইসলাম গ্রহণ করেছেন। গিয়ে দেখেন, খাব্বাব তাঁদের একটি পাতা থেকে পড়ে শোনাচ্ছেন, তাতে ত্বা-হা লেখা। পরে তিনি পাতাটি চাইলেন। ফাতিমা বললেন, পবিত্র না হলে এটি ছোঁয়া যাবে না। তিনি গোসল করে পড়লেন। ফাতিমার কথা ঘটনার ভেতরে তাঁরই কথা, এখান থেকে কোনো বিধান টানা হচ্ছে না। কুরতুবী এর কোনো মান বলেননি। আর যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called Before Being Comforted",
+          "bn": "সান্ত্বনার আগে একটি ডাক"
+        },
+        "p": [
+          {
+            "en": "Set side by side, the readings show how much the first hearers found in two letters. Some heard a call to a man, some an oath or a name of Allah, some letters whose meaning stays with Him, some a word of ease to a tired worshipper. Ibn Kathir, though he refers the letters back to al-Baqara, still relays the call O man from Ibn 'Abbas.",
+            "bn": "মতগুলো পাশাপাশি রাখলে বোঝা যায়, প্রথম শ্রোতারা দুটি হরফের মধ্যে কত কিছু খুঁজে পেয়েছিলেন। কেউ শুনেছেন এক মানুষের প্রতি ডাক, কেউ শপথ বা আল্লাহর নাম। কারও কাছে এগুলো এমন হরফ, যার অর্থ তাঁর কাছেই থাকে, আবার কারও কাছে ক্লান্ত এক ইবাদতকারীর জন্য স্বস্তির কথা। ইবন কাসীর হরফগুলোর আলোচনা আল-বাকারায় ফিরিয়ে দিলেও ইবন আব্বাস (রাঃ) থেকে হে মানুষ ডাকটি ঠিকই এনেছেন।"
+          },
+          {
+            "en": "What follows is plain. The next verse tells the one addressed that the Qur'an was not sent down to make him wretched, and the opening passage soon names its Sender as the Most Merciful (20:5). Whatever Ta-Ha means, the surah moves from it straight into reassurance. A reader can take that order as a quiet lesson: to approach the Book with what it makes clear, to leave with Allah what He has kept, and to hear, in either case, a voice that intends his good.",
+            "bn": "এরপর যা আসে, তা স্পষ্ট। পরের আয়াত সম্বোধিত মানুষটিকে জানায়, কুরআন তাঁকে দুর্দশায় ফেলার জন্য নাযিল হয়নি। শুরুর অংশেই অল্প পরে এর প্রেরককে বলা হয়েছে পরম দয়াময় (২০:৫)। ত্বা-হা-র অর্থ যা-ই হোক, সূরা সেখান থেকে সোজা আশ্বাসের দিকে এগিয়ে যায়। পাঠক এই ক্রম থেকে নীরব একটা শিক্ষা নিতে পারেন। কিতাব যা স্পষ্ট করেছে তা নিয়ে এর কাছে আসুন। যা আল্লাহ নিজের কাছে রেখেছেন, তা তাঁর কাছেই থাকতে দিন। আর দুই অবস্থাতেই শুনুন এমন এক কণ্ঠ, যা আপনার কল্যাণ চায়।"
+          }
+        ]
+      }
+    ]
+  },
   "20:2": {
     "sections": [
       {
