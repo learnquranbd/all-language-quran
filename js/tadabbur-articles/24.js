@@ -4467,6 +4467,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:60": {
+    "sections": [
+      {
+        "h": {
+          "en": "Easing After the Private Hours",
+          "bn": "নিভৃত সময়ের পর আরেক সহজতা"
+        },
+        "p": [
+          {
+            "en": "Wa-l-qawa'idu mina n-nisa': and the women who have sat down, from among women. The verse follows two on asking leave inside the household: 24:58 on the three private hours, and 24:59 on children who reach puberty, which closes, 'Thus does Allah make clear to you His verses; and Allah is Knowing and Wise.' Ma'arif al-Qur'an counts two exemptions in the surah's earlier rules on covering, then calls this verse a third, granted on the basis of a woman's own situation.",
+            "bn": "ওয়াল-কাওয়াইদু মিনান-নিসা: আর নারীদের মধ্যে যাঁরা বসে গেছেন। এর আগের দুই আয়াত ঘরের ভেতরে অনুমতি চাওয়া নিয়ে। ২৪:৫৮ আয়াতে তিনটি নিভৃত সময়ের কথা, আর ২৪:৫৯ আয়াতে প্রাপ্তবয়স্ক হয়ে ওঠা সন্তানদের কথা, যার শেষে আছে: এভাবে আল্লাহ তোমাদের জন্য তাঁর আয়াতসমূহ স্পষ্ট করে বর্ণনা করেন, আর আল্লাহ সর্বজ্ঞ, প্রজ্ঞাময়। মাআরিফুল কুরআন বলে, আবরণের বিধানে সূরাটি আগেই দুটি ছাড় দিয়েছে। এ আয়াত তৃতীয় ছাড়, যার ভিত্তি নারীর নিজের অবস্থা।"
+          },
+          {
+            "en": "The verse has four parts. Falaysa 'alayhinna junahun: there is no blame on them, which at-Tabari glosses as no constraint and no sin, in laying aside their garments. A condition follows at once: ghayra mutabarrijatin bi-zina, not displaying adornment. Then a preference: wa an yasta'fifna khayrun lahunna, and that they hold back is better for them. Last come two names: Allah is Hearing, Knowing. Each part has drawn its own discussion, and the sections below take them in turn.",
+            "bn": "আয়াতটির চারটি অংশ। প্রথমে ফালাইসা আলাইহিন্না জুনাহুন: তাঁদের উপর কোনো দোষ নেই। তাবারী এর ব্যাখ্যা দেন, কোনো সংকীর্ণতা নেই, কোনো গুনাহও নেই, কাপড় খুলে রাখায়। সঙ্গে সঙ্গেই শর্ত: গাইরা মুতাবাররিজাতিন বিযীনাহ, সাজসজ্জা প্রদর্শন না করে। তারপর একটি উত্তম পথের কথা: ওয়া আন ইয়াসতা'ফিফনা খাইরুল লাহুন্না, সংযত থাকা তাঁদের জন্য উত্তম। শেষে আল্লাহর দুটি নাম: তিনি সর্বশ্রোতা, সর্বজ্ঞ। প্রতিটি অংশ নিয়েই আলাদা আলোচনা আছে, নিচের অংশগুলো একে একে সেগুলো দেখবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Women Who Have Sat Down",
+          "bn": "যাঁরা বয়সে বসে গেছেন"
+        },
+        "p": [
+          {
+            "en": "Who are al-qawa'id? Most commentators tie the word to the body. At-Tabari: women who have sat down from bearing children because of age, so that they neither menstruate nor give birth. Ibn Kathir relays the same from Sa'id ibn Jubayr, Muqatil ibn Hayyan, Qatada and ad-Dahhak: women whose menstruation has stopped and who have despaired of a child. Al-Baghawi agrees, and al-Qurtubi describes old women who have sat down from moving about, from childbearing and from menstruation, calling this the view of most scholars.",
+            "bn": "কাওয়াইদ কারা? বেশির ভাগ তাফসীরকার শব্দটিকে শরীরের অবস্থার সঙ্গে জুড়েছেন। তাবারী বলেন, যাঁরা বার্ধক্যের কারণে সন্তান জন্মদান থেকে বসে গেছেন, ফলে তাঁদের আর হায়েযও হয় না, সন্তানও হয় না। ইবন কাসীর সাঈদ ইবন জুবায়র, মুকাতিল ইবন হাইয়ান, কাতাদা ও দাহহাক থেকে একই কথা আনেন: যাঁদের হায়েয বন্ধ হয়ে গেছে আর সন্তানের আশা ফুরিয়েছে। বাগাভীও তা-ই বলেন। কুরতুবী বলেন, এঁরা সেই বৃদ্ধা, বয়সের কারণে যাঁদের চলাফেরা কমে গেছে, সন্তান জন্মদান ও হায়েযও থেমে গেছে। তাঁর ভাষায়, এটাই অধিকাংশ আলিমের মত।"
+          },
+          {
+            "en": "Two narrower or different lines are recorded. Abu 'Ubayda, in al-Qurtubi, defined them as women past childbearing alone; al-Qurtubi then quotes al-Mahdawi's objection that this is not right, since a woman may stop bearing children while still being desired. Rabi'a, cited by both al-Qurtubi and al-Baghawi, defined them as women so aged that men find them unappealing when they see them. Al-Baghawi draws the consequence: a woman in whom some beauty remains, and who is still an object of desire, is not within this verse.",
+            "bn": "এর পাশে আরও দুটি মত পাওয়া যায়। কুরতুবীর বর্ণনায় আবূ উবাইদা বলেছেন, এঁরা শুধু সন্তান জন্মদানের বয়স পেরোনো নারী। কুরতুবী এরপর মাহদাভীর আপত্তি তুলে ধরেন: কথাটা ঠিক নয়, কারণ সন্তান জন্মদান থেমে গেলেও একজন নারী তখনো আকর্ষণীয় থাকতে পারেন। রাবীআর সংজ্ঞা কুরতুবী ও বাগাভী দুজনেই এনেছেন: এঁরা এতটাই বৃদ্ধা যে পুরুষেরা দেখলে আর আকর্ষণ বোধ করে না। বাগাভী এর ফলটাও বলে দেন। যাঁর মধ্যে সৌন্দর্যের কিছু বাকি আছে, যিনি এখনো আকর্ষণের পাত্র, তিনি এ আয়াতের আওতায় পড়েন না।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar describe them by desire rather than by the body: women who have sat down from intimacy and desire, who neither seek marriage nor are sought for it. As-Sa'di gives two reasons a woman may be so: she is old and no longer desired, or her appearance is such that she neither desires nor is desired. The definitions therefore run from a bodily marker to the absence of desire on either side. Since this sets whom the concession covers, the difference stands as the commentators left it.",
+            "bn": "সা'দী ও মুয়াসসার শরীরের চেয়ে আকাঙ্ক্ষার দিক থেকে বর্ণনা দেন: যাঁরা দাম্পত্য সুখ ও কামনা থেকে বসে গেছেন, বিয়ে চান না, কেউ তাঁদের বিয়ের প্রস্তাবও দেয় না। সা'দী এমন হওয়ার দুটি কারণ বলেন। হয় তিনি বৃদ্ধা, তাঁর প্রতি আর আকর্ষণ নেই। নয়তো তাঁর গড়ন এমন যে তিনি নিজেও কামনা করেন না, তাঁকেও কেউ কামনা করে না। ফলে সংজ্ঞাগুলো শরীরের একটি চিহ্ন থেকে শুরু করে দুই দিকেই আকাঙ্ক্ষার অনুপস্থিতি পর্যন্ত ছড়ানো। ছাড়টি কাদের জন্য, তা এ থেকেই ঠিক হয়, তাই মতভেদটা তাফসীরকারেরা যেমন রেখেছেন তেমনই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qa'id With No Feminine Ending",
+          "bn": "স্ত্রীবাচক চিহ্নহীন কাইদ"
+        },
+        "p": [
+          {
+            "en": "The singular is qa'id, and al-Qurtubi notes that it has no feminine ending: dropping it shows that this is the sitting of old age, just as the Arabs say hamil, without the ending, of a woman carrying a child. With the ending, qa'ida means a woman sitting in her house. Al-Baghawi cites Ibn Qutayba: an aged woman is called qa'id because she sits so much. Al-Qurtubi adds that the Arabs call an old woman who has put off her khimar wadi', she who has laid down.",
+            "bn": "একবচনে শব্দটি কাইদ। কুরতুবী লক্ষ করেন, এতে স্ত্রীবাচক চিহ্ন নেই। চিহ্নটি বাদ পড়ায় বোঝা যায়, এ বসা বার্ধক্যের বসা। আরবরা যেমন গর্ভবতী নারীকে চিহ্ন ছাড়াই হামিল বলে। চিহ্ন যোগ করলে কাইদা মানে ঘরে বসে থাকা নারী। বাগাভী ইবন কুতাইবার কথা আনেন: বয়স্কা নারীকে কাইদ বলা হয় কারণ তিনি বেশি সময় বসে থাকেন। কুরতুবী আরও বলেন, যে বৃদ্ধা নারী খিমার নামিয়ে রেখেছেন, আরবরা তাঁকে বলে ওয়াদি', অর্থাৎ যিনি নামিয়ে রেখেছেন।"
+          },
+          {
+            "en": "Then alla-ti la yarjuna nikahan, who do not hope for marriage. Mujahid, in at-Tabari, says simply: they do not want it. At-Tabari reads it as despair of husbands, so that they do not long for them, and Ibn Kathir as having no remaining eagerness to marry. Al-Baghawi says they do not want men because of their age. As-Sa'di and al-Muyassar make it two-sided: they do not seek marriage and are not sought. The verse itself frames the matter by the women's own hope.",
+            "bn": "তারপর আল্লাতী লা ইয়ারজূনা নিকাহা: যাঁরা বিয়ের আশা রাখেন না। তাবারীর বর্ণনায় মুজাহিদ সোজা বলেন: তাঁরা বিয়ে চান না। তাবারী বলেন, স্বামী পাওয়ার আশা তাঁদের ফুরিয়েছে, তাই আর আকাঙ্ক্ষাও নেই। ইবন কাসীরের ভাষায়, বিয়ের প্রতি কোনো আগ্রহ তাঁদের আর অবশিষ্ট নেই। বাগাভী বলেন, বয়সের কারণে তাঁরা পুরুষের প্রতি আগ্রহী নন। সা'দী ও মুয়াসসার দুই দিক থেকেই দেখেন: তাঁরা বিয়ে চান না, তাঁদেরও কেউ চায় না। আয়াত নিজে কথাটা বলেছে নারীদের নিজেদের আশার ভাষায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Wrap Above the Khimar",
+          "bn": "খিমারের উপরের চাদর"
+        },
+        "p": [
+          {
+            "en": "Which garments may be laid aside? At-Tabari's own answer is their jilbabs: the qina' worn over the khimar, and the rida' worn over the clothes. There is no blame, he says, in laying these aside before mahram men and before non-mahram strangers, so long as there is no display. He then gives Ibn Mas'ud by several chains. One has 'the jilbab or the rida'', with a note that Sufyan was unsure which; others have 'the rida'', 'the milhafa', a wrapping sheet, and 'the jilbab'.",
+            "bn": "কোন কাপড় খুলে রাখা যাবে? তাবারীর নিজের উত্তর: তাঁদের জিলবাব। অর্থাৎ খিমারের উপরে পরা কিনা', আর অন্য কাপড়ের উপরে জড়ানো রিদা। তিনি বলেন, মাহরাম পুরুষ ও গায়রে মাহরাম অপরিচিতদের সামনে এগুলো খুলে রাখায় দোষ নেই, যদি সাজ দেখানো না হয়। এরপর তিনি ইবন মাসউদ (রাঃ)-এর কথা কয়েকটি সনদে আনেন। একটিতে আছে: জিলবাব অথবা রিদা, আর সঙ্গে টীকা যে সুফইয়ান নিশ্চিত ছিলেন না কোনটি। অন্যগুলোতে আছে রিদা, মিলহাফা অর্থাৎ গা ঢাকার চাদর, আর জিলবাব।"
+          },
+          {
+            "en": "At-Tabari also relays Ibn 'Abbas: such a woman may sit in her house in a dir' and khimar and lay aside the jilbab, so long as she does not display what Allah dislikes. For Mujahid it is their jilbabs, and in the house and the inner room, as one chain adds. Ash-Sha'bi: the woman who has grown frail and not married lays aside the jilbab. Sa'id ibn Jubayr: the rida'. Ibn Kathir adds Ibn 'Umar, al-Hasan, an-Nakha'i, Qatada, az-Zuhri, al-Awza'i and others to this view.",
+            "bn": "তাবারী ইবন আব্বাস (রাঃ)-এর কথাও আনেন: এমন নারী নিজের ঘরে দির' ও খিমার পরে বসতে পারেন, জিলবাব খুলে রাখতে পারেন, যতক্ষণ না আল্লাহর অপছন্দের কিছু প্রদর্শন করেন। মুজাহিদের মতে, এ হলো তাঁদের জিলবাব। একটি সনদে আরও আছে: বাড়িতে ও ভেতরের কামরায়। শা'বী বলেন, যে নারী বয়সে অক্ষম হয়েছেন আর বিয়ে হয়নি, তিনি জিলবাব খুলে রাখবেন। সাঈদ ইবন জুবায়রের মতে, এ হলো রিদা। ইবন কাসীর এ মতের সঙ্গে ইবন উমার (রাঃ), হাসান, নাখঈ, কাতাদা, যুহরী, আওযাঈ ও আরও অনেকের নাম যোগ করেন।"
+          },
+          {
+            "en": "On this view the khimar stays. Ibn Kathir relays Abu Salih: she lays aside the jilbab and stands before a man in her dir' and khimar. From Sa'id ibn Jubayr and others he adds that she may lay it aside before a stranger or anyone else, once a thick khimar is on her. Al-Baghawi states it outright: as for the khimar, laying it aside is not allowed. Al-Qurtubi calls this the correct view, crediting Ibn Mas'ud, Ibn Jubayr and others: she is like a young woman in covering, except for the jilbab.",
+            "bn": "এ মতে খিমার থেকে যায়। ইবন কাসীর আবূ সালিহের কথা আনেন: তিনি জিলবাব খুলে রাখবেন, আর দির' ও খিমার পরে পুরুষের সামনে দাঁড়াবেন। সাঈদ ইবন জুবায়র ও অন্যদের থেকে তিনি যোগ করেন, গায়ে মোটা খিমার থাকলে অপরিচিত বা যে কারও সামনে জিলবাব খুলে রাখায় আপত্তি নেই। বাগাভী সরাসরি বলেন: খিমার খুলে রাখা জায়েয নয়। কুরতুবী একে সঠিক মত বলেন, আর কৃতিত্ব দেন ইবন মাসউদ (রাঃ), ইবন জুবায়র ও অন্যদের। তাঁর কথায়, আবরণে তিনি তরুণীরই মতো, শুধু জিলবাবটুকু বাদে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Khimar Is Set Down",
+          "bn": "যে মতে খিমারও নামে"
+        },
+        "p": [
+          {
+            "en": "The other side is also on record. At-Tabari relays Ibn Zayd: the garment is the khimar. She who does not hope for marriage has reached the point where she has no need of men, nor men of her; when women reach that, they lay aside the khimar, without display. Ibn Zayd adds that his father used to say all of this. Al-Qurtubi reports a group who held that if such a woman's hair shows there is no harm, so that on their view she may lay aside the khimar.",
+            "bn": "অন্য মতটিও লিপিবদ্ধ আছে। তাবারী ইবন যায়দের কথা আনেন: এখানে কাপড় মানে খিমার। যিনি বিয়ের আশা রাখেন না, তিনি এমন পর্যায়ে পৌঁছেছেন যে পুরুষের প্রতি তাঁর কোনো প্রয়োজন নেই, তাঁর প্রতিও পুরুষের নেই। নারীরা এ পর্যায়ে পৌঁছালে সাজ না দেখিয়ে খিমার খুলে রাখতে পারেন। ইবন যায়দ বলেন, তাঁর বাবাও এ সবই বলতেন। কুরতুবী একদল লোকের মত উল্লেখ করেন: এমন নারীর চুল দেখা গেলে দোষ নেই। সে হিসেবে তাঁদের মতে তিনি খিমারও খুলে রাখতে পারেন।"
+          },
+          {
+            "en": "As-Sa'di reads the garments as the outer ones, such as the khimar, the garment named in 24:31, and says these women may uncover their faces, since the feared harm is safe both from them and for them. Ma'arif al-Qur'an frames it differently: for such a woman strangers are treated like mahrams, so she need not cover before them what need not be covered before mahrams. 'Ata', in al-Qurtubi, limited it to their homes, outside which the jilbab stays; al-Qurtubi finds what follows from that far-fetched. The article records each side and settles none.",
+            "bn": "সা'দীর মতে, এখানে কাপড় মানে বাইরের পোশাক, যেমন খিমার, ২৪:৩১ আয়াতে যার নাম এসেছে। তিনি বলেন, এই নারীরা মুখ খোলা রাখতে পারেন, কারণ যে ক্ষতির আশঙ্কা, তা থেকে তাঁরাও নিরাপদ, তাঁদের দিক থেকেও নিরাপদ। মাআরিফুল কুরআন বিষয়টি দেখে ভিন্নভাবে: এমন নারীর জন্য অপরিচিতরা মাহরামের মতো, তাই মাহরামের সামনে যা ঢাকতে হয় না, তাদের সামনেও তা ঢাকতে হবে না। কুরতুবীর বর্ণনায় আতা এ ছাড় ঘরের ভেতরে সীমিত রেখেছেন, বাইরে গেলে জিলবাব খোলা চলবে না। কুরতুবী এর পরিণতিকে দূরবর্তী মনে করেন। এ লেখা প্রতিটি মত তুলে রাখল, কোনোটির পক্ষে রায় দিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reported Readings, One Exception",
+          "bn": "বর্ণিত পাঠ, একটি ব্যতিক্রম"
+        },
+        "p": [
+          {
+            "en": "Several Companions are reported to have read the phrase differently. Al-Qurtubi gives an yada'na min thiyabihinna, some of their garments, from Ibn Mas'ud, Ubayy and Ibn 'Abbas, with Ibn 'Abbas explaining it as the jilbab; he also reports min jalabibihinna, of their jilbabs, and wa an yata'affafna from Ibn Mas'ud. At-Tabari has ash-Sha'bi credit min to Ubayy. The commentators use these reported readings to explain the verse; what is recited is an yada'na thiyabahunna and wa an yasta'fifna.",
+            "bn": "কয়েকজন সাহাবী বাক্যটি ভিন্নভাবে পড়েছেন বলে বর্ণিত আছে। কুরতুবী ইবন মাসউদ, উবাই ও ইবন আব্বাস (রাঃ) থেকে আনেন আন ইয়াদা'না মিন সিয়াবিহিন্না, অর্থাৎ তাঁদের কিছু কাপড়। ইবন আব্বাস (রাঃ) এর ব্যাখ্যা দেন জিলবাব বলে। ইবন মাসউদ (রাঃ) থেকে কুরতুবী আরও আনেন মিন জালাবীবিহিন্না, অর্থাৎ তাঁদের জিলবাব থেকে, আর ওয়া আন ইয়াতাআফফাফনা। তাবারীর বর্ণনায় শা'বী মিন শব্দটি উবাই (রাঃ)-এর পাঠ বলে উল্লেখ করেন। তাফসীরকারেরা এসব বর্ণিত পাঠ আয়াত বোঝাতে ব্যবহার করেন। তিলাওয়াত হয় আন ইয়াদা'না সিয়াবাহুন্না ও ওয়া আন ইয়াসতা'ফিফনা দিয়েই।"
+          },
+          {
+            "en": "Ibn Kathir also cites Abu Dawud, who records from Ibn 'Abbas (Abu Dawud 4111): The verse: \"And say to the believing women that they should lower gaze was partly abrogated by the verse: \"Such elderly women as are past the prospect of marriage.\" The Arabic of the report says 24:31 was abrogated and an exception made from it. This is Ibn 'Abbas's own reading of how the two verses meet, not a saying of the Prophet ﷺ, and no tafsir read for this verse attaches to it any saying of the Prophet ﷺ.",
+            "bn": "ইবন কাসীর আবূ দাউদের বর্ণনাও আনেন। আবূ দাউদ ইবন আব্বাস (রাঃ) থেকে লিপিবদ্ধ করেছেন (আবূ দাউদ ৪১১১): মুমিন নারীদের বলো তারা যেন দৃষ্টি নত রাখে, এ আয়াতের বিধান রহিত হয়েছে, আর তা থেকে ব্যতিক্রম করা হয়েছে এ আয়াত দিয়ে: নারীদের মধ্যে যাঁরা বসে গেছেন, যাঁরা বিয়ের আশা রাখেন না (আমাদের অনুবাদ)। অর্থাৎ ২৪:৩১ আয়াতের সাধারণ বিধান থেকে এ আয়াত একটি অংশ আলাদা করেছে। দুই আয়াত কীভাবে মেলে, এ তাঁর নিজের বোঝাপড়া, নবী ﷺ-এর বাণী নয়। এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো বাণী যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Laid Aside, Not Laid Open",
+          "bn": "খুলে রাখা, মেলে ধরা নয়"
+        },
+        "p": [
+          {
+            "en": "Ghayra mutabarrijatin bi-zina sets the limit. At-Tabari: there is no blame in laying aside their wraps when they do not mean, by doing so, to show men the adornment on them; and tabarruj is a woman showing of her beauty what she ought to cover. Sa'id ibn Jubayr, in Ibn Kathir: they should not make a display by laying aside the jilbab so that their adornment is seen. Al-Baghawi says the same. The permission turns on what the woman intends.",
+            "bn": "গাইরা মুতাবাররিজাতিন বিযীনাহ, এখানেই সীমা টানা। তাবারী বলেন, চাদর খুলে রাখায় দোষ নেই যদি তা করে পুরুষদের সামনে নিজের সাজ দেখানোর উদ্দেশ্য না থাকে। আর তাবাররুজ মানে নারী তাঁর সৌন্দর্যের এমন কিছু প্রকাশ করা, যা ঢেকে রাখা উচিত। ইবন কাসীরের বর্ণনায় সাঈদ ইবন জুবায়র বলেন, জিলবাব খুলে এমনভাবে নিজেকে প্রদর্শন করবেন না যাতে তাঁদের সাজ দেখা যায়। বাগাভীও একই কথা বলেন। অনুমতিটা তাই ঝুলে আছে নারীর নিয়তের উপর।"
+          },
+          {
+            "en": "Al-Qurtubi takes tabarruj from buruj: it is uncovering and appearing to the eyes, as with buruj mushayyada, lofty towers, and the towers of the sky and of city walls, with nothing in front to screen them. As-Sa'di explains why the condition was needed: lifting the blame might be taken to allow anything, so the verse guards against that. Mere adornment on a woman, he adds, even when she is covered and even when she is not desired, can still draw an onlooker into trouble.",
+            "bn": "কুরতুবী তাবাররুজ শব্দটি বুরূজ থেকে নেন: খুলে যাওয়া, চোখের সামনে প্রকাশ পাওয়া। যেমন বুরূজুম মুশাইয়াদা, সুউচ্চ দুর্গ, কিংবা আকাশের বুরূজ ও নগরপ্রাচীরের বুরূজ, যাদের সামনে আড়াল করার কিছু নেই। শর্তটি কেন দরকার ছিল, সা'দী তা বুঝিয়ে বলেন। দোষ তুলে নেওয়া থেকে কেউ ভাবতে পারত সবকিছুই জায়েয, তাই আয়াত আগেভাগে সে পথ বন্ধ করেছে। তিনি আরও বলেন, নারীর গায়ে শুধু সাজ থাকাই, তিনি ঢাকা থাকলেও, তাঁর প্রতি আকর্ষণ না থাকলেও, দর্শককে বিপদে ফেলতে পারে।"
+          },
+          {
+            "en": "Ibn Kathir relays two scenes. Asked about henna, dyes, earrings, anklets, gold rings and thin clothes, 'A'isha told the women: 'Your story is all one: Allah has made adornment lawful for you, not as a display' (our translation). As-Suddi recalls a partner, Muslim, freedman of Hudhayfa ibn al-Yaman's wife, who came to market with henna on his hand from dyeing her hair. As-Suddi objected and was taken to her. She said: 'I am one of the qawa'id who do not hope for marriage, and Allah has said about that what you have heard' (our translation).",
+            "bn": "ইবন কাসীর দুটি ঘটনা আনেন। মেহেদি, রং, কানের দুল, নূপুর, সোনার আংটি আর পাতলা কাপড় সম্পর্কে জিজ্ঞেস করা হলে আয়েশা (রাঃ) নারীদের বলেন: তোমাদের সবার কাহিনি একই। আল্লাহ তোমাদের জন্য সাজ হালাল করেছেন, প্রদর্শনের জন্য নয় (আমাদের অনুবাদ)। সুদ্দী তাঁর এক অংশীদার মুসলিমের কথা বলেন, যিনি হুযাইফা ইবনুল ইয়ামান (রাঃ)-এর স্ত্রীর মুক্ত দাস। একদিন তিনি হাতে মেহেদির দাগ নিয়ে বাজারে আসেন, মনিবের চুলে রং দিয়ে। সুদ্দী আপত্তি করলে তাঁকে তাঁর কাছে নিয়ে যাওয়া হয়। তিনি বলেন: আমি সেই কাওয়াইদের একজন, যারা বিয়ের আশা রাখে না, আর এ বিষয়ে আল্লাহ যা বলেছেন তা তো তুমি শুনেছ (আমাদের অনুবাদ)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Holding Back Is Better",
+          "bn": "সংযমেই বেশি কল্যাণ"
+        },
+        "p": [
+          {
+            "en": "Wa an yasta'fifna khayrun lahunna. Each reading of the garment carries into this clause. For Mujahid, holding back means wearing their jilbabs; for ash-Sha'bi, leaving the garments on; for Ibn Zayd, keeping the khimar on her head. At-Tabari: if they refrain from laying aside their jilbabs and wraps and keep them on, that is better than laying them aside. Ibn Kathir: leaving them on, even though removal is allowed, is better and more excellent for them.",
+            "bn": "ওয়া আন ইয়াসতা'ফিফনা খাইরুল লাহুন্না। কাপড়ের প্রতিটি ব্যাখ্যা এ অংশেও এসে পড়ে। মুজাহিদের মতে সংযম মানে জিলবাব পরে থাকা। শা'বীর মতে কাপড় খুলে না রাখা। ইবন যায়দের মতে মাথায় খিমার রাখা। তাবারী বলেন, জিলবাব ও চাদর খুলে না রেখে যদি তাঁরা পরেই থাকেন, তবে খুলে রাখার চেয়ে সেটাই উত্তম। ইবন কাসীরের ভাষায়, খুলে রাখা জায়েয হলেও না খোলাই তাঁদের জন্য উত্তম ও অধিক মর্যাদার।"
+          },
+          {
+            "en": "Others widen the word. Al-Qurtubi: their guarding themselves, refraining from laying the garments aside, and keeping to what young women keep to, is better for them. As-Sa'di defines isti'faf as seeking chastity by taking up its means, among them marriage, and leaving what may lead to temptation. Ma'arif al-Qur'an: it is better for them to avoid appearing before non-mahrams altogether. In every reading the verse first grants the ease and then names a better way, leaving the choice with the women themselves.",
+            "bn": "কেউ কেউ শব্দটিকে আরও প্রশস্ত করেন। কুরতুবী বলেন, নিজেদের হেফাজত করা, কাপড় খুলে রাখা থেকে বিরত থাকা আর তরুণীরা যা মেনে চলেন তা মেনে চলাই তাঁদের জন্য উত্তম। সা'দীর কাছে ইসতি'ফাফ মানে পবিত্রতার উপায় গ্রহণ করে পবিত্রতা চাওয়া, যার মধ্যে বিয়েও আছে, আর যাতে ফিতনার ভয়, তা ছেড়ে দেওয়া। মাআরিফুল কুরআন বলে, গায়রে মাহরামদের সামনে একেবারেই না আসা তাঁদের জন্য ভালো। যে ব্যাখ্যাই ধরা হোক, আয়াত আগে সহজতা দেয়, তারপর একটি উত্তম পথ দেখায়, আর বেছে নেওয়ার ভার থাকে নারীদের নিজেদের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Hears the Unspoken Aim",
+          "bn": "না-বলা উদ্দেশ্যও তিনি শোনেন"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu sami'un 'alim. At-Tabari: Hearing what you say with your tongues, Knowing what your breasts conceal, so fear Him, lest you speak what He has forbidden or harbour what He dislikes. As-Sa'di: Hearing every voice, Knowing intentions and aims, so let them beware of every corrupt word and aim, and know that Allah repays it. Al-Muyassar: Hearing your words, Knowing your intentions and deeds. A permission that turns on what a woman means by it closes with Him who knows what she means.",
+            "bn": "ওয়াল্লাহু সামীউন আলীম। তাবারী বলেন, তোমরা মুখে যা বলো তিনি তা শোনেন, অন্তরে যা লুকাও তা জানেন। তাই তাঁকে ভয় করো, যেন নিষিদ্ধ কথা মুখে না আনো, আর তাঁর অপছন্দের কিছু মনে পুষে না রাখো। সা'দী বলেন, তিনি সব আওয়াজ শোনেন, নিয়ত ও উদ্দেশ্য জানেন। তাই প্রতিটি মন্দ কথা ও মন্দ উদ্দেশ্য থেকে সাবধান থাকা উচিত, জেনে রাখা উচিত যে আল্লাহ এর প্রতিদান দেবেন। মুয়াসসার বলে, তিনি তোমাদের কথা শোনেন, নিয়ত ও আমল জানেন। যে অনুমতির ভিত্তি নারীর নিয়ত, তার শেষে আছেন সেই সত্তা, যিনি নিয়ত জানেন।"
+          },
+          {
+            "en": "Al-Qurtubi gives the reason for the concession: Allah singled out these women because hearts turn away from them, allowed them what He did not allow others, and lifted from them the tiring burden of constant guarding. The verse is a kindness to them, spoken to them and to their own conscience. It licenses nobody to inspect, rank or police any woman, young or old, or to remark on anyone's age or looks; it speaks to the women themselves, before Him who hears and knows.",
+            "bn": "ছাড়টির কারণ কুরতুবী বলে দেন: আল্লাহ এই নারীদের আলাদা করেছেন, কারণ মানুষের মন তাঁদের দিক থেকে ফিরে থাকে। অন্যদের যা অনুমতি দেননি, তাঁদের তা দিয়েছেন, আর সারাক্ষণ সতর্ক থাকার ক্লান্তিকর বোঝা তাঁদের কাঁধ থেকে নামিয়ে দিয়েছেন। আয়াতটি তাই তাঁদের প্রতি এক দয়া, বলা হয়েছে তাঁদেরকেই, তাঁদের নিজেদের বিবেকের কাছে। কোনো নারীকে, তরুণী হোন বা বৃদ্ধা, খুঁটিয়ে দেখার, মাপজোখ করার বা পাহারা দেওয়ার অধিকার এ আয়াত কাউকে দেয় না। কারও বয়স বা চেহারা নিয়ে মন্তব্যের অনুমতিও দেয় না। আয়াত কথা বলে নারীদের নিজেদের সঙ্গে, সেই সত্তার সামনে, যিনি শোনেন ও জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "24:61": {
     "sections": [
       {

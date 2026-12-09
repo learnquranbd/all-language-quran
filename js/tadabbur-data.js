@@ -49571,6 +49571,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your obedience speak through what you do rather than through oaths, for Allah is aware of the deed behind every promise.",
     "lessonBn": "আপনার আনুগত্য কসমে নয়, কাজে প্রকাশ পাক। কারণ প্রতিটি প্রতিশ্রুতির পেছনে কী কাজ আছে, আল্লাহ তা পুরোপুরি জানেন।"
+  },
+  "24:60": {
+    "reflectionEn": "After the verses on asking leave at the private hours, the surah turns to women who have grown old, past bearing children and no longer looking to marry. To them God says there is no blame in laying aside their outer garments, so long as they do not set out to display their adornment. Then He adds that holding back is better for them, and closes by naming Himself the Hearing, the Knowing. A concession, a condition, a better way, and a reminder of who sees the heart. The verse lifts a weight where it has grown heavy, and leaves the better choice in their hands. When God eases something for me, do I take it with thanks, and still reach for the better?",
+    "reflectionBn": "ঘরের ভেতরে নির্দিষ্ট সময়ে অনুমতি চাওয়ার আয়াতগুলোর পর সূরাটি ফিরে তাকায় সেই নারীদের দিকে, যাঁদের বয়স হয়েছে, সন্তান জন্মদানের সময় পেরিয়ে গেছে, বিয়ের আশাও আর নেই। আল্লাহ তাঁদের বলছেন, উপরের কাপড় খুলে রাখায় তাঁদের কোনো দোষ নেই, যদি সাজসজ্জা দেখানোর উদ্দেশ্য না থাকে। তারপর জুড়ে দিচ্ছেন, সংযত থাকাই তাঁদের জন্য উত্তম। শেষে নিজের পরিচয় দিচ্ছেন সর্বশ্রোতা, সর্বজ্ঞ বলে। একটি ছাড়, একটি শর্ত, একটি উত্তম পথ, আর মনের খবর কে রাখেন তার স্মরণ। যেখানে ভার ভারী হয়ে উঠেছে, আয়াত সেখান থেকে বোঝা নামিয়ে দেয়, আর উত্তমটা বেছে নেওয়ার ভার রাখে তাঁদের নিজেদের হাতে। আল্লাহ আমার জন্য কিছু সহজ করলে আমি কি তা শুকরিয়ার সঙ্গে নিই, আর তবুও উত্তমটার দিকে হাত বাড়াই?",
+    "pointsEn": [
+      "When God lightens a duty for me, do I take the ease with gratitude, or treat it as a gap to push wider?",
+      "Where am I allowed the lesser choice this week, yet could still choose the better one?",
+      "Is the intention behind what I wear and show one I would be content for God to hear and know?",
+      "How do I speak of the older women in my family: with honour for their years, or with careless remarks about their looks?",
+      "Have I ever made myself the judge of an ease that God gave to someone else?"
+    ],
+    "pointsBn": [
+      "আল্লাহ আমার কোনো দায়িত্ব হালকা করলে আমি কি সেই সহজতাকে শুকরিয়ার সঙ্গে নিই, নাকি ফাঁক ধরে আরও বড় করার সুযোগ খুঁজি?",
+      "এ সপ্তাহে কোথায় আমার জন্য কম কিছুতেও চলত, অথচ চাইলে উত্তমটা বেছে নিতে পারি?",
+      "আমি যা পরি আর যা দেখাই, তার পেছনের নিয়তটা কি এমন যে আল্লাহ তা শুনুন আর জানুন, তাতে আমি নিশ্চিন্ত থাকতে পারি?",
+      "পরিবারের বয়স্ক নারীদের নিয়ে আমি কীভাবে কথা বলি: তাঁদের বয়সের সম্মান রেখে, নাকি চেহারা নিয়ে বেখেয়াল মন্তব্য করে?",
+      "আল্লাহ অন্য কাউকে যে ছাড় দিয়েছেন, আমি কি কখনো নিজেকে তার বিচারক বানিয়ে বসেছি?"
+    ],
+    "lessonEn": "God eases the duty of covering for elderly women, on condition of no display, and calls restraint better; take His eases with thanks and leave others' to them.",
+    "lessonBn": "আল্লাহ বয়স্কা নারীদের জন্য আবরণের দায় সহজ করেছেন, সাজ দেখানো যাবে না এই শর্তে, আর সংযমকে বলেছেন উত্তম। তাঁর দেওয়া সহজতা শুকরিয়ার সঙ্গে নিন, আর অন্যের ছাড় তার নিজের কাছেই থাকতে দিন।"
   }
 };
 
