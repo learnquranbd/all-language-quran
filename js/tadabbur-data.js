@@ -48493,6 +48493,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Test every claim to the sacred by what it can truly do, not by the name attached to it, and never fill an absent teacher's silence with blame.",
     "lessonBn": "পবিত্রতার যেকোনো দাবি যাচাই করুন সেটা আসলে কী করতে পারে তা দিয়ে, গায়ে কার নাম লাগানো তা দিয়ে নয়। আর অনুপস্থিত শিক্ষকের নীরবতা কখনো দোষারোপ দিয়ে ভরাবেন না।"
+  },
+  "21:10": {
+    "reflectionEn": "After the excuses, the verse turns and speaks straight to its listeners: We have sent down to you a Book in which is your dhikr. The word holds more than one sense: your mention, your reminder, your honour. Whichever is meant, the Book has their name in it before they have opened it. Then comes a short question: will you not use your minds? The honour is offered, not handed over. It belongs to the one who takes the Book up, believes what it tells and does what it asks. A copy kept on the shelf is not yet my honour. Have I read the page that speaks of me, or only kept the book that holds it?",
+    "reflectionBn": "অজুহাতের পালা শেষ হলে আয়াতটি সরাসরি শ্রোতাদের দিকে ফেরে: আমি তোমাদের প্রতি এমন এক কিতাব নাযিল করেছি, যাতে আছে তোমাদের যিকর। শব্দটির অর্থ একাধিক: তোমাদের কথা, তোমাদের উপদেশ, তোমাদের মর্যাদা। যে অর্থই ধরি, খোলার আগেই কিতাবটিতে তাদের নাম লেখা হয়ে আছে। তারপর ছোট্ট একটি প্রশ্ন: তবুও কি তোমরা বুঝবে না? মর্যাদাটা সামনে রাখা হয়েছে, জোর করে হাতে গুঁজে দেওয়া হয়নি। তা পায় সে, যে কিতাবটা হাতে তুলে নেয়, এর খবর বিশ্বাস করে আর এর হুকুম মেনে চলে। তাকে তুলে রাখা একটা কপি এখনো আমার মর্যাদা হয়ে ওঠেনি। যে পাতায় আমার কথা আছে, তা কি আমি পড়েছি, নাকি শুধু বইটা যত্ন করে রেখে দিয়েছি?",
+    "pointsEn": [
+      "If the Qur'an is where my honour lies, where do I actually go looking for standing and respect: to it, or somewhere else?",
+      "Which command in the Book have I read many times and still not acted on?",
+      "When I read, do I look for myself in the verses, or only for other people?",
+      "Will you not reason? What would a fair-minded observer conclude from the way I treated the Qur'an this week?",
+      "Do I count my link to the Qur'an, through family, language or habit, as an honour I already own without having earned it?"
+    ],
+    "pointsBn": [
+      "কুরআনেই যদি আমার মর্যাদা থাকে, তবে সম্মান আর প্রতিপত্তির খোঁজে আমি আসলে কোথায় যাই: কুরআনের কাছে, নাকি অন্য কোথাও?",
+      "কিতাবের কোন হুকুমটা আমি বহুবার পড়েছি, অথচ আজও আমলে আনিনি?",
+      "পড়ার সময় আমি কি আয়াতগুলোর ভেতরে নিজেকে খুঁজি, নাকি শুধু অন্যদের খুঁজি?",
+      "তবুও কি তোমরা বুঝবে না? এ সপ্তাহে কুরআনের সঙ্গে আমার আচরণ দেখে একজন ন্যায়বান মানুষ কী সিদ্ধান্তে পৌঁছাবে?",
+      "পরিবার, ভাষা বা অভ্যাসের সূত্রে কুরআনের সঙ্গে আমার যে সম্পর্ক, সেটাকে কি আমি অর্জন না করেই পাওয়া মর্যাদা বলে ধরে নিই?"
+    ],
+    "lessonEn": "The Qur'an holds your honour, but only for the one who acts on it; read it as a Book about you and let it change what you do.",
+    "lessonBn": "কুরআনে আপনার মর্যাদা আছে, তবে তা কেবল তার জন্য যে এর উপর আমল করে। একে নিজের কথা বলা কিতাব হিসেবে পড়ুন, আর তা আপনার কাজ বদলে দিক।"
   }
 };
 

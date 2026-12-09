@@ -595,6 +595,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Turning From Them to You",
+          "bn": "তাদের কথা থেকে আপনাদের দিকে"
+        },
+        "p": [
+          {
+            "en": "The passage before this verse is a record of excuses. In 21:5 the Qur'an is called a jumble of dreams, then a forgery, then poetry, and a sign is demanded like those the earlier messengers brought. Verse 21:6 answers that no town destroyed before them had believed, 21:7 and 21:8 that every messenger was a man who ate food and did not live forever, and 21:9 that Allah kept His promise to them. Then 21:10 stops describing the listeners and speaks to them: la-qad anzalna ilaykum kitaban fihi dhikrukum, afala ta'qilun.",
+            "bn": "এ আয়াতের আগের অংশটা যেন অজুহাতের এক তালিকা। ২১:৫ আয়াতে কুরআনকে প্রথমে বলা হয় এলোমেলো স্বপ্ন, তারপর বানানো কথা, তারপর কবিতা। সঙ্গে দাবি ওঠে, আগের রাসূলদের মতো কোনো নিদর্শন আনা হোক। ২১:৬ আয়াত জবাব দেয়, এদের আগে যত জনপদ ধ্বংস হয়েছে, তাদের একটিও ঈমান আনেনি। ২১:৭ ও ২১:৮ আয়াত বলে, প্রত্যেক রাসূল ছিলেন মানুষ, খাবার খেতেন, চিরকাল বেঁচে থাকেননি। ২১:৯ আয়াত বলে, আল্লাহ তাঁদের দেওয়া ওয়াদা পূরণ করেছেন। এরপর ২১:১০ আয়াত শ্রোতাদের বর্ণনা থামিয়ে সরাসরি তাদের সম্বোধন করে: লাকাদ আনযালনা ইলাইকুম কিতাবান ফীহি যিকরুকুম, আফালা তা'কিলূন।"
+          },
+          {
+            "en": "The verse is eight Arabic words. Al-Qurtubi identifies kitaban, a Book, as the Qur'an, and reads fihi dhikrukum as a small sentence of its own that describes the Book: a Book, in it your dhikr. Ibn Kathir opens his comment by saying that Allah here draws attention to the honour of the Qur'an and urges them to know its worth. The verse does not argue. It states what has been sent down and to whom, then asks one question and leaves the listeners to answer it.",
+            "bn": "আরবিতে আয়াতটি মাত্র আটটি শব্দ। কুরতুবী বলেন, কিতাবান মানে কুরআন। আর ফীহি যিকরুকুম তাঁর মতে আলাদা একটি ছোট বাক্য, যা কিতাবের পরিচয় দেয়: এক কিতাব, যার ভেতরে তোমাদের যিকর। ইবন কাসীর তাঁর আলোচনা শুরু করেন এই বলে যে, আল্লাহ এখানে কুরআনের মর্যাদার দিকে দৃষ্টি ফেরাচ্ছেন এবং তাদের উৎসাহ দিচ্ছেন এর কদর বুঝতে। আয়াতটি তর্কে যায় না। কী নাযিল হয়েছে আর কার প্রতি, শুধু এটুকু জানিয়ে একটি প্রশ্ন রাখে, উত্তরের ভার ছেড়ে দেয় শ্রোতার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Quraysh, the Arabs, or All",
+          "bn": "কুরাইশ, আরব, নাকি সবাই"
+        },
+        "p": [
+          {
+            "en": "Ilaykum, to you, is plural, and the commentators fetched for this verse draw its edge in three places. Al-Baghawi fills it in with a direct call: O company of Quraysh. Ma'arif al-Qur'an reads it through the language of the revelation, saying that the sending down of the Qur'an in Arabic is a great honour and lasting renown for the Arabs, which they should value as such. As-Sa'di widens the address to everyone to whom the Messenger was sent.",
+            "bn": "ইলাইকুম, অর্থাৎ তোমাদের প্রতি, শব্দটি বহুবচন। এ আয়াতের যে তাফসীরগুলো হাতে আছে, তারা এর সীমা টানেন তিনটি জায়গায়। বাগাভী সরাসরি সম্বোধন জুড়ে দেন: হে কুরাইশের দল। মাআরিফুল কুরআন শব্দটি পড়ে নাযিলের ভাষার দিক থেকে। তার মতে কুরআন আরবিতে নাযিল হওয়া আরবদের জন্য বিরাট সম্মান আর চিরস্থায়ী খ্যাতি, এর কদর তাদের বোঝা উচিত। সা'দী সম্বোধনকে আরও ছড়িয়ে দেন: যাদের কাছেই রাসূলকে পাঠানো হয়েছে, তারা সবাই।"
+          },
+          {
+            "en": "These read less like rival claims than like circles of different width. The first hearers in Makkah were Quraysh, the Book came in the speech of the Arabs, and the Messenger was sent beyond both. As-Sa'di's circle is the widest, and it is this circle that lets a later reader hear the verse as spoken to them. Al-Baghawi, in the same sentence that names Quraysh, adds that the honour is for whoever believes in the Book, and Ma'arif, as the last section shows, ties the Arabs' standing to the Qur'an rather than to tribe or language.",
+            "bn": "তিনটি মতকে পরস্পরবিরোধী না ভেবে ভিন্ন ভিন্ন মাপের বৃত্ত ভাবাই সহজ। মক্কায় প্রথম শ্রোতা ছিল কুরাইশ। কিতাব এসেছে আরবদের ভাষায়। আর রাসূলকে পাঠানো হয়েছে এ দুইয়েরও বাইরে। সা'দীর বৃত্তটাই সবচেয়ে বড়, আর সেটাই পরের যুগের পাঠককে আয়াতটি নিজের প্রতি বলা কথা হিসেবে শুনতে দেয়। বাগাভী যে বাক্যে কুরাইশের নাম নেন, সেখানেই যোগ করেন, এ মর্যাদা তার জন্য যে কিতাবের উপর ঈমান আনে। আর মাআরিফুল কুরআন, শেষ অংশে যেমন দেখা যাবে, আরবদের অবস্থানকে বংশ বা ভাষার সঙ্গে নয়, কুরআনের সঙ্গে বেঁধে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Dhikrukum Holds",
+          "bn": "যিকরুকুম শব্দে কী আছে"
+        },
+        "p": [
+          {
+            "en": "The commentators fetched here give dhikrukum several senses and do not all settle on one. Ibn Kathir lists three early answers in a row. Ibn 'Abbas (RA) said: your honour. Mujahid said: your talk, hadithukum. Al-Hasan said: your religion. At-Tabari opens his entry by saying that the people of interpretation differed over the meaning. He gives Mujahid's reading first, through two separate chains, one by way of Ibn Abi Najih and one by way of Ibn Jurayj, and both end in the same single word: hadithukum, your talk.",
+            "bn": "এখানে যে তাফসীরগুলো দেখা হয়েছে, তারা যিকরুকুম শব্দের একাধিক অর্থ দেন, সবাই একটিতে এসে থামেন না। ইবন কাসীর পরপর তিনটি প্রাচীন মত আনেন। ইবন আব্বাস (রাঃ) বলেছেন: তোমাদের মর্যাদা। মুজাহিদ বলেছেন: তোমাদের কথা, হাদীসুকুম। হাসান বলেছেন: তোমাদের দ্বীন। তাবারী আলোচনা শুরু করেন এই বলে যে, এর অর্থ নিয়ে তাফসীরবিদদের মধ্যে মতভেদ আছে। প্রথমে তিনি আনেন মুজাহিদের মত, দুটি আলাদা সনদে। একটি ইবন আবী নাজীহের সূত্রে, অন্যটি ইবন জুরাইজের সূত্রে। দুটিই শেষ হয় একই শব্দে: হাদীসুকুম, তোমাদের কথা।"
+          },
+          {
+            "en": "At-Tabari then relays a saying of Sufyan: the Qur'an came down with noble traits of character, makarim al-akhlaq, and Sufyan quotes this very verse as his evidence. Al-Baghawi reports al-Hasan more fully: in it is the mention of what you need of the matter of your religion. Al-Qurtubi gathers the most. Besides honour and Mujahid's talk, he gives, under the words it is said, the mention of your religion, the rulings of your law and the reward or punishment you are heading for; and, again as it is said, your noble traits and good deeds.",
+            "bn": "এরপর তাবারী সুফইয়ানের একটি কথা আনেন: কুরআন নাযিল হয়েছে উত্তম চরিত্র, মাকারিমুল আখলাক নিয়ে। আর প্রমাণ হিসেবে সুফইয়ান এই আয়াতটিই পড়ে শোনান। বাগাভী হাসানের মতটি আরেকটু বিস্তারিতভাবে আনেন: এতে আছে তোমাদের দ্বীনের যা কিছু তোমাদের দরকার, তার উল্লেখ। সবচেয়ে বেশি মত জড়ো করেন কুরতুবী। মর্যাদা আর মুজাহিদের 'কথা' ছাড়াও তিনি 'বলা হয়' বলে আনেন আরেকটি মত: তোমাদের দ্বীনের বিষয়, তোমাদের শরীয়তের বিধান, আর যে সওয়াব বা শাস্তির দিকে তোমরা চলেছ, তার উল্লেখ। আবার 'বলা হয়' বলেই আনেন: তোমাদের উত্তম চরিত্র আর ভালো আমল।"
+          },
+          {
+            "en": "He adds one more, from Sahl ibn 'Abdullah: acting on that in which your life lies. So the readings sit side by side: honour, talk, religion, character, and the life that comes from acting on the Book. Ibn Kathir names Ibn 'Abbas for honour; at-Tabari, who prefers honour, credits it only to others who said so. The Muyassar joins two words, might and honour, and adds both worlds to them: in it is your might and your honour in this world and the next, if you take its reminder.",
+            "bn": "কুরতুবী আরও একটি মত যোগ করেন সাহল ইবন আবদুল্লাহর কাছ থেকে: যাতে তোমাদের জীবন, সেটার উপর আমল করা। তাহলে মতগুলো পাশাপাশি দাঁড়ায় এভাবে: মর্যাদা, কথা, দ্বীন, চরিত্র, আর কিতাবের উপর আমল করে পাওয়া জীবন। মর্যাদার মতটি ইবন কাসীর ইবন আব্বাস (রাঃ)-এর নামে আনেন। তাবারী নিজে এই মতকেই অগ্রাধিকার দেন, কিন্তু তিনি এটি শুধু 'অন্যরা বলেছেন' বলে উল্লেখ করেন। মুয়াসসার দুটি শব্দ একসঙ্গে আনে, ইজ্জত আর মর্যাদা, সঙ্গে দুই জগৎ: এতে আছে দুনিয়া ও আখিরাতে তোমাদের ইজ্জত ও মর্যাদা, যদি তোমরা এর থেকে উপদেশ নাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Closest to the Word",
+          "bn": "শব্দের অর্থের সবচেয়ে কাছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does what the others mostly leave undone: he chooses. After setting out talk on one side and honour on the other, Abu Ja'far says that the second saying is closer to the meaning of the word. He then reaches back to Sufyan and says the preferred reading is close to what Sufyan said. His reason comes in a single clause: it is an honour for whoever follows the Book and acts on what is in it. The choice is stated as his own.",
+            "bn": "অন্যরা যা সাধারণত করেন না, তাবারী তা করেন: তিনি একটি মত বেছে নেন। একদিকে 'কথা', অন্যদিকে 'মর্যাদা', দুটো মত সাজিয়ে আবু জা'ফর বলেন, দ্বিতীয় মতটিই শব্দের অর্থের বেশি কাছাকাছি। তারপর সুফইয়ানের কথায় ফিরে গিয়ে বলেন, এই পছন্দের মতটি সুফইয়ানের কথারই কাছাকাছি। কারণটা তিনি দেন এক বাক্যে: যে কিতাবের অনুসরণ করে আর এর ভেতরে যা আছে তার উপর আমল করে, তার জন্য এটি মর্যাদা। এই বাছাই তিনি নিজের মত হিসেবেই বলেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi reaches a similar place by another road. He puts honour first, and after listing the rest he says in his own voice that these sayings share one meaning and the first takes them all in, since every one of them is an honour. Mujahid, in at-Tabari's second chain, also adds a pointer on the closing words afala ta'qilun. He points to 23:71 in al-Mu'minun: bal ataynahum bi-dhikrihim, fa-hum 'an dhikrihim mu'ridun, We brought them their dhikr, and from their dhikr they turn away.",
+            "bn": "কুরতুবী অন্য পথ ধরে প্রায় একই জায়গায় পৌঁছান। তিনি মর্যাদার মতটি প্রথমে রাখেন। বাকি মতগুলো গুনিয়ে নিজের ভাষায় বলেন, এসব মতের অর্থ আসলে একটাই, আর প্রথম মতটি সবগুলোকে ধারণ করে, কারণ এর প্রতিটিই মর্যাদা। এদিকে তাবারীর দ্বিতীয় সনদে মুজাহিদ আয়াতের শেষ কথা আফালা তা'কিলূন-এর উপর একটি ইঙ্গিতও জুড়ে দেন। তিনি দেখিয়ে দেন সূরা মু'মিনূনের ২৩:৭১ আয়াত: বাল আতাইনাহুম বিযিকরিহিম, ফাহুম আন যিকরিহিম মু'রিদূন। অর্থাৎ আমি তাদের কাছে তাদের যিকর এনেছি, অথচ নিজেদের যিকর থেকেই তারা মুখ ফিরিয়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honour That Must Be Taken Up",
+          "bn": "যে মর্যাদা হাতে তুলে নিতে হয়"
+        },
+        "p": [
+          {
+            "en": "On one point the sources agree with unusual consistency: the honour is conditional. At-Tabari says it is an honour for whoever follows the Book and acts on what is in it. Al-Baghawi says it is an honour for whoever believes in it. Al-Qurtubi says the Book is an honour for our Prophet ﷺ because it is his miracle, and an honour for us if we act on what is in it. The Muyassar and as-Sa'di both write the same condition into their gloss with one phrase: if you take its reminder.",
+            "bn": "একটি বিষয়ে তাফসীরগুলো আশ্চর্য রকম একমত: মর্যাদাটা শর্তসাপেক্ষ। তাবারী বলেন, যে কিতাবের অনুসরণ করে আর এর উপর আমল করে, তার জন্য এটি মর্যাদা। বাগাভী বলেন, যে এর উপর ঈমান আনে, তার জন্য মর্যাদা। কুরতুবী বলেন, কিতাবটি আমাদের নবী ﷺ-এর জন্য মর্যাদা, কারণ এটি তাঁর মু'জিযা। আর আমাদের জন্য মর্যাদা, যদি আমরা এর উপর আমল করি। মুয়াসসার ও সা'দী দুজনেই তাদের ব্যাখ্যায় একই শর্ত একই কথায় বসিয়ে দেন: যদি তোমরা এর থেকে উপদেশ নাও।"
+          },
+          {
+            "en": "As-Sa'di spells out what taking the reminder involves. Your honour, your pride and your elevation lie in it, he says, if you take reminder from the true reports it carries and believe them, carry out what it commands and keep away from what it forbids. The verb he uses, tadhakkartum, comes from the same root as dhikr, so in his sentence the reminder and the honour are drawn from one word: the Book reminds, and the one who takes the reminder is raised.",
+            "bn": "উপদেশ নেওয়া বলতে কী বোঝায়, সা'দী তা খুলে বলেন। তাঁর ভাষায়, তোমাদের মর্যাদা, গৌরব আর উন্নতি এতেই আছে। তবে শর্ত হলো, এতে যে সত্য খবরগুলো আছে, তা থেকে উপদেশ নিয়ে সেগুলো বিশ্বাস করবে, এর হুকুম পালন করবে, আর এর নিষেধ থেকে দূরে থাকবে। তিনি যে ক্রিয়াটি ব্যবহার করেন, তাযাক্কারতুম, সেটি যিকর শব্দের একই ধাতু থেকে এসেছে। ফলে তাঁর বাক্যে উপদেশ আর মর্যাদা একই শব্দ থেকে উঠে আসে। কিতাব মনে করিয়ে দেয়, আর যে মনে রাখে, সে উপরে ওঠে।"
+          },
+          {
+            "en": "Ibn Kathir, al-Baghawi and al-Qurtubi each set beside this verse another from Surah az-Zukhruf: wa-innahu la-dhikrun laka wa-li-qawmika, wa-sawfa tus'alun, and indeed it is a dhikr for you and your people, and you will be questioned (43:44). They cite it as the parallel and leave it there. For the reader the conditional honour has a plain consequence. A Book that raises those who act on it is not a family heirloom. It comes as a trust, and the honour and the responsibility arrive in the same hand.",
+            "bn": "ইবন কাসীর, বাগাভী ও কুরতুবী তিনজনই এ আয়াতের পাশে সূরা যুখরুফের একটি আয়াত রাখেন: ওয়া ইন্নাহু লাযিকরুল লাকা ওয়ালি কাওমিকা, ওয়া সাওফা তুস'আলূন। অর্থাৎ নিশ্চয়ই এটি তোমার ও তোমার কওমের জন্য যিকর, আর অচিরেই তোমাদের জিজ্ঞেস করা হবে (৪৩:৪৪)। তাঁরা এটিকে সমান্তরাল আয়াত হিসেবে উল্লেখ করেই থেমে যান। পাঠকের জন্য শর্তসাপেক্ষ মর্যাদার ফল খুব সোজা। যে কিতাব তার উপর আমলকারীকে উঁচু করে, তা কোনো পারিবারিক উত্তরাধিকার নয়। এটি আসে আমানত হিসেবে। মর্যাদা আর দায়িত্ব, দুটোই আসে একই হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proof For You or Against",
+          "bn": "পক্ষে প্রমাণ, নাকি বিপক্ষে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes his comment with a saying of the Prophet ﷺ as evidence that the Book honours those who act on it: al-Qur'anu hujjatun laka aw 'alayka, the Qur'an is a proof for you or against you. He names no collection. The words are found inside a longer saying that Muslim records in his Sahih. It is not a report about this verse or its occasion; al-Qurtubi brings it in as a general teaching that fits the verse.",
+            "bn": "কুরতুবী তাঁর আলোচনা শেষ করেন নবী ﷺ-এর একটি বাণী দিয়ে, প্রমাণ হিসেবে যে কিতাব তার উপর আমলকারীকেই মর্যাদা দেয়: আলকুরআনু হুজ্জাতুন লাকা আও আলাইকা, কুরআন তোমার পক্ষে অথবা তোমার বিপক্ষে প্রমাণ। তিনি কোনো হাদীসগ্রন্থের নাম বলেননি। কথাটি পাওয়া যায় একটি দীর্ঘ হাদীসের ভেতরে, যা মুসলিম তাঁর সহীহ গ্রন্থে বর্ণনা করেছেন। হাদীসটি এ আয়াত বা এর নাযিলের প্রেক্ষাপট নিয়ে নয়। কুরতুবী একে এনেছেন একটি সাধারণ শিক্ষা হিসেবে, যা আয়াতের সঙ্গে মিলে যায়।"
+          },
+          {
+            "en": "Sahih Muslim 223: \"Abu Malik at-Ash'ari reported: The Messenger of Allah (ﷺ) said: Cleanliness is half of faith and al-Hamdu Lillah (all praise and gratitude is for Allah alone) fills the scale, and Subhan Allah (Glory be to Allah) and al-Hamdu Lillah fill up what is between the heavens and the earth, and prayer is a light, and charity is proof (of one's faith) and endurance is a brightness and the Holy Qur'an is a proof on your behalf or against you. All men go out early in the morning and sell themselves, thereby setting themselves free or destroying themselves.\"",
+            "bn": "সহীহ মুসলিম ২২৩: \"আবু মালিক আশআরী (রাঃ) বলেন, রাসূলুল্লাহ ﷺ বলেছেন: পবিত্রতা ঈমানের অর্ধেক। আলহামদুলিল্লাহ মীযানের পাল্লা ভরে দেয়। সুবহানাল্লাহ আর আলহামদুলিল্লাহ আসমান ও যমীনের মাঝখানের সবকিছু ভরে দেয়। নামায আলো, সদকা প্রমাণ, সবর উজ্জ্বল দীপ্তি, আর কুরআন তোমার পক্ষে অথবা তোমার বিপক্ষে প্রমাণ। প্রত্যেক মানুষ ভোরে বেরিয়ে পড়ে নিজেকে বিক্রি করে। তাতে কেউ নিজেকে মুক্ত করে, কেউ নিজেকে ধ্বংস করে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Read beside 21:10, the clause turns the honour of the verse into something with two sides. The same Book that is your dhikr can be called as a witness for you or against you, and which of the two it becomes depends on what you do with it. The saying's closing line points the same way: every person goes out in the morning and sells himself, either setting himself free or ruining himself. Al-Qurtubi himself uses only the clause about the Qur'an.",
+            "bn": "২১:১০ আয়াতের পাশে রেখে পড়লে এই বাক্যটি আয়াতের মর্যাদাকে দুই দিকওয়ালা করে তোলে। যে কিতাব আপনার যিকর, সেই কিতাবই আপনার পক্ষে সাক্ষী হতে পারে, আবার বিপক্ষেও। কোনটা হবে, তা নির্ভর করে কিতাবটি নিয়ে আপনি কী করেন তার উপর। হাদীসের শেষ বাক্যও একই দিকে ইশারা করে: প্রত্যেক মানুষ সকালে বেরিয়ে নিজেকে বিক্রি করে, হয় নিজেকে মুক্ত করে, নয়তো ধ্বংস করে। কুরতুবী নিজে কেবল কুরআন সম্পর্কিত অংশটুকুই ব্যবহার করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Question That Halts",
+          "bn": "যে প্রশ্ন থামিয়ে দেয়"
+        },
+        "p": [
+          {
+            "en": "The verse ends on afala ta'qilun, will you not reason? Al-Qurtubi calls it a question whose meaning is tawqif: asked not to gain information but to bring the listener to a stop before the matter. Ibn Kathir's English abridgement glosses it: will you not understand this blessing, and accept it? The Muyassar asks: will you not understand what I have favoured you with over others? Each makes the question about the gift just named.",
+            "bn": "আয়াতটি শেষ হয় আফালা তা'কিলূন দিয়ে: তবুও কি তোমরা বুঝবে না? কুরতুবী বলেন, এ প্রশ্নের অর্থ তাওকীফ। কিছু জানার জন্য প্রশ্নটা করা হয়নি, করা হয়েছে শ্রোতাকে বিষয়টির সামনে দাঁড় করিয়ে থামিয়ে দিতে। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণের ব্যাখ্যা: তোমরা কি এই নিয়ামত বুঝবে না, আর গ্রহণ করবে না? মুয়াসসারের প্রশ্ন: অন্যদের উপর তোমাদের যা দিয়ে আমি শ্রেষ্ঠত্ব দিয়েছি, তা কি বুঝবে না? প্রত্যেকেই প্রশ্নটাকে বেঁধে দেন সদ্য উল্লেখ করা দানের সঙ্গে।"
+          },
+          {
+            "en": "As-Sa'di asks it as: will you not understand what benefits you and what harms you? Then he presses it hard. How can you not be content with, and work for, what holds your honour in this world and the next? Had you sound minds, he says, you would have taken this path; since you did not, and took other roads that hold your lowliness and misery in both worlds, it is known that you have no sound reasoning. In his reading reason is not cleverness. It shows itself in what a person chooses to follow.",
+            "bn": "সা'দী প্রশ্নটা পড়েন এভাবে: কিসে তোমাদের লাভ আর কিসে ক্ষতি, তা কি তোমরা বুঝবে না? তারপর তিনি কঠিন চাপ দেন। দুনিয়া ও আখিরাতে যাতে তোমাদের মর্যাদা, তাতে তোমরা কেন সন্তুষ্ট হও না, কেন তার জন্য কাজ করো না? তাঁর কথায়, তোমাদের যদি বুদ্ধি থাকত, এ পথেই চলতে। যেহেতু চলোনি, বরং এমন পথ ধরেছ যাতে দুই জগতেই তোমাদের হীনতা আর দুর্ভাগ্য, তাই বোঝা গেল তোমাদের সুস্থ বিবেচনা নেই। সা'দীর পাঠে বুদ্ধি মানে চালাকি নয়। মানুষ কিসের অনুসরণ বেছে নেয়, তাতেই বুদ্ধির পরিচয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not by Tribe or Tongue",
+          "bn": "বংশ বা ভাষার জোরে নয়"
+        },
+        "p": [
+          {
+            "en": "Two commentators look to history. As-Sa'di says the verse is borne out by what happened: those who believed in the Messenger and took reminder from the Qur'an, the Companions and those after them, gained elevation, renown and honour over kings, while those who did not raise their heads with it met contempt and lowliness. Ma'arif al-Qur'an says the Arabs held sway over the world for a long time by the blessing of the Qur'an, and adds its own caveat: not because of any tribal or linguistic supremacy, but because of the Qur'an.",
+            "bn": "দুজন তাফসীরকার ইতিহাসের দিকে তাকান। সা'দী বলেন, যা ঘটেছে তা-ই এ আয়াতের সত্যতার সাক্ষী। যারা রাসূলের উপর ঈমান এনে কুরআন থেকে উপদেশ নিয়েছিলেন, সাহাবারা আর তাঁদের পরের লোকেরা, তাঁরা পেয়েছিলেন উন্নতি, খ্যাতি আর রাজাদের উপরেও মর্যাদা। আর যারা এ কুরআন দিয়ে মাথা তোলেনি, তাদের ভাগ্যে জুটেছে ঘৃণা আর হীনতা। মাআরিফুল কুরআন বলে, কুরআনের বরকতে আরবরা দীর্ঘকাল দুনিয়ায় প্রভাব বিস্তার করেছিল। সঙ্গে নিজেই একটি শর্ত জুড়ে দেয়: এটা কোনো গোত্রীয় বা ভাষাগত শ্রেষ্ঠত্বের কারণে নয়, কুরআনের কারণে।"
+          },
+          {
+            "en": "Those are their readings, given as theirs. The verse itself names no nation and promises no rule. It was addressed to Quraysh, to the Arabs and to all to whom the Messenger was sent, and it questions those who do not reason about the Book. It licenses no pride of blood or language, no contempt for any living person or community, and no claim about any present-day state or politics. As-Sa'di's own sentence draws the line in the right place: what raised people was taking the reminder, and what lowered them was leaving it.",
+            "bn": "এগুলো তাঁদের নিজস্ব পাঠ, তাঁদের নামেই বলা হলো। আয়াতটি নিজে কোনো জাতির নাম নেয় না, কোনো শাসনের প্রতিশ্রুতিও দেয় না। এর সম্বোধন কুরাইশ, আরব আর যাদের কাছে রাসূলকে পাঠানো হয়েছে তাদের সবার প্রতি। আর যারা কিতাব নিয়ে ভাবে না, আয়াত তাদের প্রশ্ন করে। এ আয়াত বংশ বা ভাষার অহংকারের অনুমতি দেয় না। জীবিত কোনো মানুষ বা সম্প্রদায়কে তুচ্ছ করার অনুমতি দেয় না। আজকের কোনো রাষ্ট্র বা রাজনীতির পক্ষে দাবি তোলারও অনুমতি দেয় না। সা'দীর নিজের বাক্যই সীমাটা ঠিক জায়গায় টানে: মানুষকে উঁচু করেছিল উপদেশ গ্রহণ, আর নিচু করেছিল তা ছেড়ে দেওয়া।"
+          },
+          {
+            "en": "Which brings the verse back to the reader. A Book has been sent down in which is my dhikr, whichever sense of the word lies closest: my honour, my talk, my religion, my character, my life. None of these is mine by owning a copy or by being born near the language it came in. The honour arrives in the doing: believing its reports, carrying out its commands, keeping clear of what it forbids. The question at the end is still open, and it is put to me: will you not reason?",
+            "bn": "কথাটা তাহলে পাঠকের কাছেই ফিরে আসে। এমন এক কিতাব নাযিল হয়েছে, যাতে আমার যিকর আছে। শব্দটির যে অর্থই সবচেয়ে কাছের হোক: আমার মর্যাদা, আমার কথা, আমার দ্বীন, আমার চরিত্র, আমার জীবন। এর কোনোটাই আমার হয়ে যায় না একটা কপি ঘরে রাখলে, কিংবা যে ভাষায় কিতাব এসেছে তার কাছাকাছি জন্ম নিলে। মর্যাদা আসে আমলের ভেতর দিয়ে: এর খবর বিশ্বাস করা, হুকুম মানা, নিষেধ থেকে দূরে থাকা। শেষের প্রশ্নটা এখনো খোলা, আর তা আমাকেই জিজ্ঞেস করা হচ্ছে: তবুও কি তোমরা বুঝবে না?"
+          }
+        ]
+      }
+    ]
+  },
   "21:11": {
     "sections": [
       {
