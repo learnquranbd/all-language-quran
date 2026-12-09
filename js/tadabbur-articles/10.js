@@ -1519,6 +1519,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "Straight After Their Demand",
+          "bn": "দাবির ঠিক পরেই"
+        },
+        "p": [
+          {
+            "en": "The verse arrives straight after a demand. In 10:20 the deniers ask why no sign is sent down to him from his Lord, and the Prophet ﷺ is told to answer that the unseen belongs to Allah: wait, and I am waiting with you. Then 10:21 turns from the sign they demand to what they do with signs already in their hands. People who said they needed one more proof are shown meeting a mercy, which is itself a sign, with plotting. The next verse, 10:22, follows the same turn out to sea.",
+            "bn": "আয়াতটি আসে একটি দাবির ঠিক পরে। ১০:২০ আয়াতে অস্বীকারকারীরা জানতে চায়, তাঁর রবের পক্ষ থেকে তাঁর কাছে কোনো নিদর্শন নামে না কেন। নবী ﷺ-কে জবাব শিখিয়ে দেওয়া হয়: গায়েবের মালিক আল্লাহ, কাজেই অপেক্ষা করো, আমিও তোমাদের সঙ্গে অপেক্ষায় আছি। এরপর ১০:২১ চাওয়া নিদর্শন ছেড়ে নজর দেয় হাতে পাওয়া নিদর্শনগুলোর দিকে, সেগুলো নিয়ে তারা কী করে। যারা বলছিল আরও একটা প্রমাণ দরকার, তাদেরকেই দেখা যায় রহমতের জবাবে কূটচাল করতে, অথচ সেই রহমতটাই একটা নিদর্শন। পরের আয়াত ১০:২২ একই ধারাকে নিয়ে যায় সমুদ্রে।"
+          },
+          {
+            "en": "The verse runs to twenty-two Arabic words in three movements. Wa-idha adhaqna an-nasa rahmatan min ba'di darra'a massat-hum: and when We let people taste mercy after hardship has touched them. Idha lahum makrun fi ayatina: at once they have a plot in Our signs. Then the Prophet ﷺ is given a sentence to say, qul Allahu asra'u makra, and the verse closes on a statement of fact: inna rusulana yaktubuna ma tamkurun, Our messengers are writing down whatever you plot. Two small verbs, a taste and a touch, frame the whole test.",
+            "bn": "আরবিতে আয়াতটি বাইশ শব্দের, চলে তিনটি ধাপে। ওয়া ইযা আযাকনান নাসা রাহমাতাম মিম বা'দি দাররাআ মাসসাতহুম: আর যখন আমি মানুষকে কষ্ট ছুঁয়ে যাওয়ার পর রহমতের স্বাদ দিই। ইযা লাহুম মাকরুন ফী আয়াতিনা: অমনি আমার নিদর্শন নিয়ে তাদের কূটচাল শুরু হয়। তারপর নবী ﷺ-কে একটি বাক্য বলতে দেওয়া হয়, কুলিল্লাহু আসরাউ মাকরা: বলো, কৌশলে আল্লাহ আরও দ্রুত। শেষে আসে একটি খবর: ইন্না রুসুলানা ইয়াকতুবূনা মা তামকুরূন, তোমরা যে কূটচাল করো আমার দূতেরা তা লিখে রাখছে। স্বাদ আর ছোঁয়া, এই দুটি ছোট ক্রিয়াই পুরো পরীক্ষাটিকে ঘিরে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Mercy, Which Hardship",
+          "bn": "কোন রহমত, কোন কষ্ট"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the verse as speaking of the idolaters: when We grant those who associate partners with Allah relief after anguish and ease after a hardship that struck them. Then, under 'it is said', he records that rain after drought is meant. Darra', he says, is the hardship and rahma the relief. Al-Baghawi says 'the people' means the disbelievers, and glosses the mercy as rest and ease after hardship and affliction, again adding with 'it is said' that it is rain after drought. The Muyassar names the idolaters and lists ease, relief and comfort after difficulty and distress.",
+            "bn": "তাবারী আয়াতটিকে পড়েন মুশরিকদের কথা হিসেবে: আল্লাহর সঙ্গে যারা শরীক করে, তাদের যখন আমি দুশ্চিন্তার পর মুক্তি আর বিপদের পর সচ্ছলতা দিই। তারপর 'বলা হয়েছে' বলে তিনি আরেকটি মত লিখে রাখেন: এখানে খরার পর বৃষ্টির কথা বলা হয়েছে। তাঁর ব্যাখ্যায় দাররা মানে কষ্ট, আর রহমত মানে মুক্তি। বাগাভীর মতে 'মানুষ' বলতে কাফিরদের বোঝানো হয়েছে। রহমতের অর্থ তিনি করেন কষ্ট ও বিপদের পর আরাম ও সচ্ছলতা, আর তিনিও 'বলা হয়েছে' বলে যোগ করেন, এর মানে খরার পর বৃষ্টি। মুয়াসসার মুশরিকদের নাম নেয় এবং গুনে বলে কাঠিন্য, বিপদ ও দুশ্চিন্তার পর সহজতা, মুক্তি ও সচ্ছলতা।"
+          },
+          {
+            "en": "Al-Qurtubi is the most specific about the people: he means the disbelievers of Makkah. Under 'it is said' he gives the mercy as ease after hardship and fertility after barrenness. Ibn Kathir gives three pairs as examples, ease after hardship, fertility after barrenness and rain after drought, and adds 'and the like'. As-Sa'di widens the range into ordinary lives: health after sickness, wealth after poverty, safety after fear. They forget the harm that touched them, he says, give Allah no thanks for the ease, and carry on in their transgression and their plotting.",
+            "bn": "মানুষগুলো কারা, তা সবচেয়ে নির্দিষ্ট করে বলেন কুরতুবী: তাঁর মতে এখানে মক্কার কাফিরদের বোঝানো হয়েছে। 'বলা হয়েছে' বলে তিনি রহমতের অর্থ দেন কষ্টের পর সচ্ছলতা আর অজন্মার পর ফসলের প্রাচুর্য। ইবন কাসীর উদাহরণ হিসেবে তিনটি জোড়া দেন: কাঠিন্যের পর সহজতা, অজন্মার পর উর্বরতা, খরার পর বৃষ্টি, আর সঙ্গে জুড়ে দেন 'এবং এ জাতীয় আরও'। সা'দী পরিধিটা নিয়ে আসেন সাধারণ মানুষের জীবনে: অসুখের পর সুস্থতা, অভাবের পর সচ্ছলতা, ভয়ের পর নিরাপত্তা। তিনি বলেন, যে কষ্ট তাদের ছুঁয়ে গিয়েছিল তা তারা ভুলে যায়, স্বস্তির জন্য আল্লাহর শুকরিয়া আদায় করে না, বরং নিজেদের সীমালঙ্ঘন আর কূটচালেই লেগে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mockery, or a Star's Name",
+          "bn": "ঠাট্টা, নাকি তারার নাম"
+        },
+        "p": [
+          {
+            "en": "What was the plot? At-Tabari answers with Mujahid: mockery and denial, istihza' wa takdhib. He gives it through three chains, two from Ibn Abi Najih and one from Ibn Jurayj, each ending at Mujahid with the same words. Ibn Kathir, al-Qurtubi and al-Baghawi give the same gloss, and the Muyassar says they deny and mock Allah's verses. Ibn Kathir sets beside it 10:12, where harm touches a person and he calls on Allah lying down, sitting and standing, then, once the harm is removed, passes on as if he had never called.",
+            "bn": "কূটচালটা কী ছিল? তাবারী জবাব দেন মুজাহিদের কথা দিয়ে: ঠাট্টা আর মিথ্যা প্রতিপন্ন করা, ইসতিহযা ওয়া তাকযীব। কথাটি তিনি আনেন তিনটি সনদে, দুটি ইবন আবী নাজীহ থেকে, একটি ইবন জুরাইজ থেকে, আর প্রতিটিই একই শব্দে মুজাহিদে গিয়ে শেষ হয়। ইবন কাসীর, কুরতুবী ও বাগাভীও একই ব্যাখ্যা দেন। মুয়াসসার বলে, তারা আল্লাহর আয়াতকে মিথ্যা বলে আর তা নিয়ে উপহাস করে। ইবন কাসীর এর পাশে রাখেন ১০:১২ আয়াত। সেখানে মানুষকে কষ্ট ছুঁলে সে শুয়ে, বসে, দাঁড়িয়ে আল্লাহকে ডাকে। কষ্ট সরিয়ে নিলেই এমনভাবে চলে যায় যেন কখনো ডাকেইনি।"
+          },
+          {
+            "en": "Two other readings sit beside Mujahid's. Al-Baghawi cites Muqatil ibn Hayyan: they do not say that this is from Allah's provision; they say, we were given rain by such-and-such a star. The report links this to 56:82, where people make denial their response to the provision they are given. As-Sa'di reads the plot as an active campaign: they strive with falsehood in order to void the truth with it. One reading places the plot in mocking speech, one in a habit of crediting the wrong cause, one in a sustained effort against the truth. The sources set them side by side, and so does this article.",
+            "bn": "মুজাহিদের মতের পাশে আরও দুটি পাঠ আছে। বাগাভী উদ্ধৃত করেন মুকাতিল ইবন হাইয়ানকে: তারা বলে না যে এটা আল্লাহর দেওয়া রিযিক, বলে, অমুক তারার কারণে আমরা বৃষ্টি পেয়েছি। বর্ণনাটি একে যুক্ত করে ৫৬:৮২ আয়াতের সঙ্গে, যেখানে মানুষ নিজেদের পাওয়া রিযিকের জবাব দেয় অস্বীকার দিয়ে। সা'দী কূটচালকে দেখেন সক্রিয় চেষ্টা হিসেবে: তারা বাতিল নিয়ে দৌড়ঝাঁপ করে, যাতে তা দিয়ে হককে নস্যাৎ করতে পারে। একটি পাঠে কূটচাল মুখের ঠাট্টায়, আরেক পাঠে ভুল কারণকে কৃতিত্ব দেওয়ার অভ্যাসে, তৃতীয় পাঠে হকের বিরুদ্ধে লাগাতার প্রচেষ্টায়। উৎসগুলো তিনটিকে পাশাপাশি রেখেছে, এ লেখাও তাই রাখছে।"
+          },
+          {
+            "en": "Al-Qurtubi ends his comment with a report introduced only by 'it is said'. It concerns Abu Sufyan, a drought, and rain that came after the Prophet ﷺ prayed for it. Al-Qurtubi gives it no chain and names no source, and none of the other commentaries fetched for this verse carries it. It is noted here as al-Qurtubi's aside, and nothing is built on it. What the commentators agree on is narrower and firmer: the plot was a response to mercy, it came quickly, and it was aimed at Allah's signs.",
+            "bn": "কুরতুবী তাঁর আলোচনা শেষ করেন শুধু 'বলা হয়েছে' দিয়ে শুরু হওয়া একটি বর্ণনায়। বিষয় আবু সুফইয়ান, একটি খরা, আর নবী ﷺ বৃষ্টির জন্য দোয়া করার পর আসা বৃষ্টি। কুরতুবী এর কোনো সনদ দেননি, কোনো উৎসের নামও নেননি। এ আয়াতের জন্য দেখা অন্য কোনো তাফসীরেও বর্ণনাটি নেই। তাই এটিকে কুরতুবীর একটি পার্শ্বমন্তব্য হিসেবেই উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না। তাফসীরকারেরা যে কথায় একমত, তা আরও ছোট আর আরও মজবুত: কূটচালটা ছিল রহমতের জবাব, তা এসেছিল দ্রুত, আর তার নিশানা ছিল আল্লাহর নিদর্শন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Morning at Hudaybiyya",
+          "bn": "হুদায়বিয়ার সেই সকাল"
+        },
+        "p": [
+          {
+            "en": "Under this verse Ibn Kathir brings a narration about rain and the words people say after it. His Arabic text cites it as 'in the Sahih'; the English abridgement names al-Bukhari. It is in Sahih al-Bukhari (846, and again at 1038), from Zaid ibn Khalid al-Juhani (RA). It was not revealed about this verse and is not given as its occasion; it is a general narration that Ibn Kathir places alongside it. None of the commentaries fetched gives an occasion of revelation for 10:21, so the verse is read here from its place in the surah.",
+            "bn": "এ আয়াতের আলোচনায় ইবন কাসীর বৃষ্টি আর বৃষ্টির পর মানুষের মুখের কথা নিয়ে একটি বর্ণনা আনেন। তাঁর আরবি পাঠে বলা আছে 'সহীহ গ্রন্থে', আর ইংরেজি সংক্ষিপ্ত সংস্করণ বুখারীর নাম নেয়। হাদীসটি সহীহ বুখারীতে আছে (৮৪৬, আবার ১০৩৮ নম্বরে), যায়েদ ইবন খালিদ আল-জুহানী (রাঃ) থেকে। এটি এ আয়াত নিয়ে নাযিল হয়নি, আয়াতের শানে নুযূল হিসেবেও আসেনি। এটি একটি সাধারণ বর্ণনা, ইবন কাসীর যাকে আয়াতের পাশে রেখেছেন। দেখা তাফসীরগুলোর কোনোটিই ১০:২১ আয়াতের কোনো শানে নুযূল দেয়নি, তাই আয়াতটিকে এখানে সূরার ভেতরে তার অবস্থান থেকেই পড়া হচ্ছে।"
+          },
+          {
+            "en": "In al-Bukhari's wording (846), the narration opens on the scene: 'Narrated Zaid bin Khalid Al-Juhani: The Prophet (ﷺ) led us in the Fajr prayer at Hudaibiya after a rainy night. On completion of the prayer, he faced the people and said, \"Do you know what your Lord has said (revealed)?\" The people replied, \"Allah and His Apostle know better.\"' The answer that follows sorts the people of that morning by a single sentence each of them spoke.",
+            "bn": "বুখারীর ভাষ্যে (৮৪৬) বর্ণনাটি শুরু হয় দৃশ্যটি দিয়ে: যায়েদ ইবন খালিদ আল-জুহানী (রাঃ) বর্ণনা করেন, নবী ﷺ বৃষ্টির এক রাতের পর হুদায়বিয়ায় আমাদের ফজরের সালাত পড়ালেন। সালাত শেষে তিনি লোকদের দিকে ফিরে বললেন, 'তোমরা কি জানো তোমাদের রব কী বলেছেন?' তারা বলল, 'আল্লাহ ও তাঁর রাসূলই ভালো জানেন।' এরপর যে জবাব আসে, তা সেই সকালের মানুষদের ভাগ করে দেয় প্রত্যেকের মুখের একটিমাত্র বাক্য দিয়ে।"
+          },
+          {
+            "en": "The narration continues: 'He said, \"Allah has said, 'In this morning some of my slaves remained as true believers and some became non-believers; whoever said that the rain was due to the Blessings and the Mercy of Allah had belief in Me and he disbelieves in the stars, and whoever said that it rained because of a particular star had no belief in Me but believes in that star.' \"' Its place in al-Bukhari's Sahih is the narration's standing, and nothing is added to it here.",
+            "bn": "বর্ণনাটি এগিয়ে চলে: তিনি বললেন, 'আল্লাহ বলেছেন: আজ সকালে আমার বান্দাদের কেউ রইল আমার প্রতি মুমিন, কেউ হলো কাফির। যে বলেছে আল্লাহর অনুগ্রহ ও রহমতে বৃষ্টি হয়েছে, সে আমার প্রতি ঈমান রাখে এবং তারাকে অস্বীকার করে। আর যে বলেছে অমুক তারার কারণে বৃষ্টি হয়েছে, সে আমাকে অস্বীকার করে এবং সেই তারার প্রতি ঈমান রাখে।' বর্ণনাটির মর্যাদা এটুকুই যে তা সহীহ বুখারীতে আছে, এখানে তার সঙ্গে কিছু যোগ করা হচ্ছে না।"
+          },
+          {
+            "en": "What the narration brings to the verse is the shape of the test. The rain fell alike on everyone who woke that morning at Hudaybiyya; the difference lay in a sentence spoken about it. Muqatil's reading in al-Baghawi and this narration meet at exactly that sentence: a mercy can be received in a way that turns it into an occasion of disbelief, simply by naming the wrong cause for it. The verse's 'at once' shows how short that distance is, and how little time the turn needs.",
+            "bn": "আয়াতের সঙ্গে বর্ণনাটি যা যোগ করে, তা হলো পরীক্ষাটির আকার। সেদিন সকালে হুদায়বিয়ায় যারা জেগেছিল, বৃষ্টি সবার উপর একই রকম পড়েছিল। পার্থক্য ছিল কেবল বৃষ্টি নিয়ে বলা একটি বাক্যে। বাগাভীতে মুকাতিলের ব্যাখ্যা আর এই বর্ণনা ঠিক সেই বাক্যে এসে মেলে। ভুল কারণের নাম নিলেই একটি রহমত কুফরের উপলক্ষ হয়ে যেতে পারে। আয়াতের 'অমনি' শব্দটি দেখায়, দূরত্বটা কত কম, আর মোড় ঘুরতে কত অল্প সময় লাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Swifter Than Their Plotting",
+          "bn": "তাদের কূটচালের চেয়ে দ্রুত"
+        },
+        "p": [
+          {
+            "en": "Qul Allahu asra'u makra. At-Tabari spells out the address: say, O Muhammad, to these idolaters who mock Our proofs, Allah is swifter in mihal against you, in drawing you on step by step (istidraj) and in punishment, than you are in plotting against His signs. The Muyassar says the same: swifter in plotting, in drawing you on and in punishing you. Al-Qurtubi notes on the grammar that makran specifies in what respect He is swifter.",
+            "bn": "কুলিল্লাহু আসরাউ মাকরা। তাবারী সম্বোধনটা খুলে বলেন: হে মুহাম্মাদ, আমার প্রমাণ নিয়ে যে মুশরিকরা ঠাট্টা করে, তাদের বলো, আল্লাহর নিদর্শন নিয়ে তোমাদের কূটচালের চেয়ে তোমাদের বিরুদ্ধে তাঁর মিহাল, ধাপে ধাপে টেনে নেওয়া (ইসতিদরাজ) আর শাস্তি আরও দ্রুত। মুয়াসসারও একই কথা বলে: কৌশলে, ধাপে ধাপে টেনে নেওয়ায় আর তোমাদের শাস্তি দেওয়ায় আল্লাহ আরও দ্রুত। কুরতুবী ব্যাকরণের দিক থেকে বলেন, মাকরান শব্দটি স্পষ্ট করে কোন দিক থেকে তিনি দ্রুততর।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both gloss the phrase as a'jalu 'uquba, quicker in punishment. For al-Qurtubi it is punishment as the recompense of their plotting: the punishment that comes to them is swifter in destroying them than the plotting they brought. Al-Baghawi adds two more comparatives, harder in seizing and more able to recompense, and explains: His punishment, in destroying you, reaches you faster than what you put forward to push the truth away. In both, His speed is measured against theirs.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই বাক্যাংশটির অর্থ করেন আ'জালু উকূবা, শাস্তিতে দ্রুততর। কুরতুবীর কাছে এ হলো তাদের কূটচালের প্রতিফল হিসেবে শাস্তি। তাদের উপর যে আযাব আসে, তা তাদের ধ্বংসে সেই কূটচালের চেয়েও দ্রুত, যা তারা নিয়ে এসেছিল। বাগাভী আরও দুটি তুলনা যোগ করেন: পাকড়াওয়ে কঠোরতর, প্রতিফল দিতে অধিক সক্ষম। তারপর ব্যাখ্যা করেন: হক ঠেকাতে তোমরা যা করো, তার চেয়ে তোমাদের ধ্বংসে তাঁর শাস্তি তোমাদের কাছে দ্রুত পৌঁছায়। দুজনের ব্যাখ্যাতেই তাঁর গতি মাপা হয়েছে তাদের গতির সঙ্গে তুলনা করে।"
+          },
+          {
+            "en": "Ibn Kathir reads 'swifter' through respite: more severe in drawing them on and granting delay, until the criminal supposes he will not be punished, while he is only in a period of grace, and then he is taken unawares. As-Sa'di, in words that echo 35:43, says that evil plotting encircles none but its own people, so what they aimed at turns back on them. Why punishment is delayed at all is the subject of 10:11, and the question stays there.",
+            "bn": "ইবন কাসীর 'দ্রুততর' কথাটি পড়েন অবকাশের ভেতর দিয়ে: ধাপে ধাপে টেনে নেওয়া আর ঢিল দেওয়ায় তিনি কঠোরতর। এক সময় অপরাধী ভাবে, তার কোনো শাস্তি হবে না, অথচ সে শুধু অবকাশের ভেতরে আছে। তারপর অপ্রস্তুত অবস্থায় তাকে ধরা হয়। সা'দী ৩৫:৪৩ আয়াতের প্রতিধ্বনি তোলা শব্দে বলেন, মন্দ কূটচাল তার নিজের লোকদেরই ঘিরে ধরে, ফলে তাদের উদ্দেশ্য উল্টে তাদের দিকেই ফিরে আসে। শাস্তি আদৌ কেন দেরিতে আসে, সে প্রশ্ন ১০:১১ আয়াতের বিষয়, প্রশ্নটি সেখানেই থাকছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Plan, Not a Trick",
+          "bn": "কৌশল, প্রতারণা নয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an stops on the word itself. Makr, it says, means a secret plan or move that could be good or bad. Where the word has passed into everyday speech, as in Urdu, the language the commentary was written in, it has come to mean deception, so care is needed not to render it that way, and Allah, it adds, is obviously free of that. This article therefore uses 'planning' when the verse speaks of Allah.",
+            "bn": "মাআরিফুল কুরআন শব্দটির উপরই থামে। তার ব্যাখ্যায় মাকর মানে গোপন পরিকল্পনা বা চাল, যা ভালোও হতে পারে, মন্দও হতে পারে। যে ভাষায় শব্দটি দৈনন্দিন কথায় ঢুকে গেছে, যেমন উর্দুতে, যে ভাষায় তাফসীরটি লেখা, সেখানে এর অর্থ দাঁড়িয়েছে প্রতারণা। তাই সে অর্থে অনুবাদ না করতে সতর্ক থাকা দরকার। তাফসীরটি যোগ করে, আল্লাহ যে তা থেকে পবিত্র, এ তো স্পষ্ট। এ কারণেই আয়াত যখন আল্লাহর কথা বলে, এ লেখা তখন 'কৌশল' শব্দ রাখে, প্রতারণা নয়।"
+          },
+          {
+            "en": "The other commentators reach the same place through their glosses. None of them explains Allah's makr as trickery: they give drawing on and punishment, swifter punishment and firmer seizing, respite followed by seizure, and the plot recoiling on its makers. The verse itself uses the word of Allah only in reply to theirs: they have a plot in Our signs, and Allah is swifter in it. This article keeps to those glosses and goes no further.",
+            "bn": "অন্য তাফসীরকারেরা নিজেদের ব্যাখ্যার ভেতর দিয়েই একই জায়গায় পৌঁছান। তাঁদের কেউই আল্লাহর মাকরকে চালাকি বলে ব্যাখ্যা করেননি। তাঁরা বলেন ধাপে ধাপে টেনে নেওয়া আর শাস্তির কথা, দ্রুততর শাস্তি আর কঠোরতর পাকড়াওয়ের কথা, অবকাশের পর পাকড়াওয়ের কথা, আর কূটচাল তার কারিগরদের উপরই ফিরে আসার কথা। আয়াত নিজেও শব্দটি আল্লাহর বেলায় এনেছে শুধু তাদের কূটচালের জবাবে: আমার নিদর্শন নিয়ে তাদের কূটচাল, আর তাতে আল্লাহ আরও দ্রুত। এ লেখা ওই ব্যাখ্যাগুলোর মধ্যেই থাকছে, তার বাইরে যাচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guardians Who Keep the Record",
+          "bn": "রক্ষী ফেরেশতাদের খাতা"
+        },
+        "p": [
+          {
+            "en": "Inna rusulana: Our messengers. At-Tabari, al-Qurtubi, al-Baghawi and the Muyassar all identify them as al-hafaza, the guardian angels. In at-Tabari's words: Our guardians whom We send to you, O people, write against you what you plot in Our signs; the Muyassar adds, then We will hold you to account for it. Ibn Kathir calls them the noble scribes, who count everything and present it to the Knower of the unseen and the seen, who repays the slight and the great, down to an-naqir and al-qitmir, the tiniest marks on a date stone.",
+            "bn": "ইন্না রুসুলানা: আমার দূতেরা। তাবারী, কুরতুবী, বাগাভী ও মুয়াসসার সবাই বলেন, এরা হাফাযা, রক্ষী ফেরেশতা। তাবারীর ভাষায়: হে মানুষ, আমার যে রক্ষীদের আমি তোমাদের কাছে পাঠাই, আমার নিদর্শন নিয়ে তোমাদের কূটচাল তারা তোমাদের বিপক্ষে লিখে রাখে। মুয়াসসার যোগ করে: তারপর আমি সে জন্য তোমাদের হিসাব নেব। ইবন কাসীর তাঁদের বলেন সম্মানিত লেখকগণ। তাঁরা সবকিছু গুনে রাখেন, তারপর পেশ করেন গায়েব ও প্রকাশ্যের জ্ঞানী আল্লাহর সামনে। তিনি ছোট-বড় সবকিছুর প্রতিফল দেন, এমনকি নাকীর আর কিতমীরের, অর্থাৎ খেজুর বিচির গায়ের সবচেয়ে ক্ষুদ্র চিহ্নের।"
+          },
+          {
+            "en": "Two smaller points of language. The common reading is tamkurun, 'you plot', addressing them directly, as al-Qurtubi notes. Al-Baghawi reports that Ya'qub read yamkurun, 'they plot'; al-Qurtubi names Ya'qub in the transmission of Ruways and Abu 'Amr in that of Harun al-'Ataki, reading it so to match 'idha lahum makr' earlier in the verse. On the second idha, at-Tabari says the Arabs let it stand in place of the verb, so the sense is 'they plotted'; al-Qurtubi, following al-Khalil and Sibawayh, makes it the answer to the first.",
+            "bn": "ভাষার আরও দুটি ছোট কথা। প্রচলিত পাঠ তামকুরূন, 'তোমরা কূটচাল করো', যা সরাসরি তাদের সম্বোধন করে, কুরতুবী তা উল্লেখ করেন। বাগাভী জানান, ইয়াকুব পড়েছেন ইয়ামকুরূন, 'তারা কূটচাল করে'। কুরতুবী নির্দিষ্ট করে বলেন, রুওয়াইসের বর্ণনায় ইয়াকুব আর হারুন আল-আতাকীর বর্ণনায় আবু আমর এভাবে পড়েছেন, আয়াতের শুরুর 'ইযা লাহুম মাকর'-এর সঙ্গে মিল রেখে। দ্বিতীয় ইযা নিয়ে তাবারী বলেন, আরবরা ক্রিয়ার জায়গায় একে বসিয়েই যথেষ্ট মনে করে, ফলে অর্থ দাঁড়ায় 'তারা কূটচাল করল'। কুরতুবী খলীল ও সীবাওয়াইহর মত অনুসারে একে প্রথম ইযার জবাব ধরেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When My Own Drought Breaks",
+          "bn": "আমার খরা যখন ভাঙে"
+        },
+        "p": [
+          {
+            "en": "The commentators who name the people in this verse name the idolaters of Makkah, who met relief with mockery and denial of the signs. The verse describes what it describes. It licenses nothing against any living person or community, and gives no one the right to brand a neighbour a disbeliever over a careless remark about the weather. On the verse that follows, Ibn Kathir cites the parallel of 17:67, people who call on Allah alone at sea and turn away once on land; 10:23 carries this account forward and is left to its own place.",
+            "bn": "যে তাফসীরকারেরা এ আয়াতের মানুষদের পরিচয় দেন, তাঁরা বলেন মক্কার মুশরিকদের কথা, যারা স্বস্তির জবাব দিয়েছিল নিদর্শন নিয়ে ঠাট্টা আর অস্বীকার দিয়ে। আয়াত যা বর্ণনা করে, ঠিক তাই বর্ণনা করে। কোনো জীবিত মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। আবহাওয়া নিয়ে অসতর্ক কোনো কথার জন্য প্রতিবেশীকে কাফির বলে দাগিয়ে দেওয়ার অধিকারও কাউকে দেয় না। পরের আয়াতের আলোচনায় পরের আয়াতের আলোচনায় ইবন কাসীর সমান্তরাল হিসেবে আনেন ১৭:৬৭, যেখানে মানুষ সমুদ্রে কেবল আল্লাহকে ডাকে আর ডাঙায় পৌঁছেই মুখ ফিরিয়ে নেয়। ১০:২৩ আয়াত কাহিনিটিকে আরও এগিয়ে নেয়, সেটি তার নিজের জায়গার জন্য রাখা হলো।"
+          },
+          {
+            "en": "Read as a mirror, the verse asks about the first sentence I speak when relief arrives, after an illness, a debt or a fear. The narration from Hudaybiyya shows the believer's version: crediting the rain to the blessing and mercy of Allah. The plot the verse describes need not be an argument; in Muqatil's reading it is a habit of speech that hands the credit elsewhere, in Mujahid's a joke at the expense of the signs. Both are written down. When the next drought in my life breaks, what will be written first?",
+            "bn": "আয়নার মতো করে পড়লে আয়াতটি জানতে চায়, অসুখ, ঋণ বা ভয়ের পর স্বস্তি এলে আমার মুখ থেকে প্রথম কোন কথাটা বের হয়। হুদায়বিয়ার বর্ণনা মুমিনের কথাটা দেখিয়ে দেয়: বৃষ্টির কৃতিত্ব আল্লাহর অনুগ্রহ ও রহমতকে দেওয়া। আয়াত যে কূটচালের কথা বলে, তা তর্ক হতেই হবে এমন নয়। মুকাতিলের পাঠে সেটা কথার এক অভ্যাস, যা কৃতিত্ব অন্যখানে তুলে দেয়। মুজাহিদের পাঠে সেটা নিদর্শন নিয়ে ঠাট্টা। দুটোই লিখে রাখা হয়। আমার জীবনের পরের খরাটা যখন ভাঙবে, প্রথমে কী লেখা হবে?"
+          }
+        ]
+      }
+    ]
+  },
   "10:23": {
     "sections": [
       {

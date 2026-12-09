@@ -45057,6 +45057,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every soul meets only what it sent ahead, and every false support goes missing. Send good ahead now, and lean on Allah alone, your Master in truth.",
     "lessonBn": "প্রতিটি প্রাণ কেবল তার আগে পাঠানো আমলেরই মুখোমুখি হবে, আর সব মিথ্যা ভরসা হারিয়ে যাবে। তাই এখনই ভালো আমল আগে পাঠান, আর ভরসা রাখুন একমাত্র আল্লাহর উপর, যিনি আপনার সত্যিকারের মাওলা।"
+  },
+  "10:21": {
+    "reflectionEn": "Rain after a long drought, health after an illness that frightened you, safety after months of fear. The verse stops at the moment relief arrives and watches what people do with it. No sooner has the taste of mercy reached them than they are busy with Allah's signs: mocking them, denying them, or crediting the relief to anything except the One who sent it. The answer they are given is short. Allah is swifter in planning, and His messengers are writing down every plan. This is not only a verse about other people. When my last hardship lifted, whose name did I put on the relief? Did I thank Him, or name a cause, a person or my own cleverness and carry on as if I had never asked?",
+    "reflectionBn": "দীর্ঘ খরার পর বৃষ্টি, ভয় ধরিয়ে দেওয়া অসুখের পর সুস্থতা, মাসের পর মাস আতঙ্কের পর নিরাপত্তা। আয়াতটি ঠিক সেই মুহূর্তে থামে, যখন স্বস্তি এসে পৌঁছায়, আর দেখে মানুষ তা নিয়ে কী করে। রহমতের স্বাদ মুখে লাগতে না লাগতেই তারা আল্লাহর নিদর্শন নিয়ে কূটচালে মেতে ওঠে। কেউ ঠাট্টা করে, কেউ অস্বীকার করে, কেউ স্বস্তির কৃতিত্ব দেয় যিনি পাঠিয়েছেন তাঁকে ছাড়া আর সবকিছুকে। তাদের জবাব খুব ছোট: কৌশলে আল্লাহ আরও দ্রুত, আর তাঁর পাঠানো ফেরেশতারা প্রতিটি কৌশল লিখে রাখছেন। আয়াতটি কেবল অন্যদের কথা নয়। আমার শেষ কষ্টটা যখন কেটে গেল, স্বস্তির গায়ে আমি কার নাম বসালাম? আমি কি তাঁর শুকরিয়া আদায় করেছি, নাকি কোনো কারণ, কোনো মানুষ বা নিজের বুদ্ধির নাম নিয়ে এমনভাবে চলে গেছি যেন কখনো কিছু চাইনি?",
+    "pointsEn": [
+      "Which relief in my life have I already explained to myself without mentioning Allah at all?",
+      "When a hardship lifts, how many days does my gratitude last before the old habits come back?",
+      "Have I met any of Allah's verses with a joke or a shrug that I would not want written down?",
+      "If every plan I made this week were recorded word for word, which one would I least want read back to me?",
+      "When I see someone seem to get away with wrong, do I remember that a delay is not the same as safety?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন স্বস্তিটা আমি আল্লাহর নাম একবারও না নিয়েই নিজের কাছে ব্যাখ্যা করে ফেলেছি?",
+      "কষ্ট কেটে গেলে আমার শুকরিয়া কয় দিন টেকে, তারপর পুরোনো অভ্যাস কখন ফিরে আসে?",
+      "আল্লাহর কোনো আয়াতকে কি আমি এমন ঠাট্টা বা অবহেলায় পাশ কাটিয়েছি, যা লিখে রাখা হোক আমি চাই না?",
+      "এ সপ্তাহে আমার করা প্রতিটি পরিকল্পনা যদি হুবহু লেখা থাকে, কোনটা আমাকে পড়ে শোনানো হোক তা আমি সবচেয়ে কম চাইব?",
+      "কাউকে অন্যায় করে পার পেয়ে যেতে দেখলে আমি কি মনে রাখি যে ঢিল দেওয়া আর নিরাপদ থাকা এক কথা নয়?"
+    ],
+    "lessonEn": "When relief follows hardship, credit it to Allah and meet His signs with thanks, not mockery. Every plan is being written, and His is swifter.",
+    "lessonBn": "কষ্টের পর স্বস্তি এলে তার কৃতিত্ব আল্লাহকে দিন, আর ঠাট্টা নয়, শুকরিয়া নিয়ে তাঁর নিদর্শনের মুখোমুখি হোন। প্রতিটি কৌশল লেখা হচ্ছে, আর তাঁর কৌশল আরও দ্রুত।"
   }
 };
 
