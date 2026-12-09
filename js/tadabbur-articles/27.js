@@ -1895,6 +1895,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Letter to the Room",
+          "bn": "চিঠি থেকে সভার দিকে"
+        },
+        "p": [
+          {
+            "en": "The letter has been read out. In 27:29 to 27:31 the queen of Sheba called it noble before her court and recited its demand: do not rise above me, and come to me in submission. Now she turns from the letter to the people in the room: ya ayyuha al-mala'u, O chiefs. Al-Qurtubi defines al-mala' as the nobles of a people. At-Tabari has her speaking to the nobles of her people, and the Muyassar's paraphrase opens the same way, O nobles. She turns to them before any answer goes back to Sulayman (AS).",
+            "bn": "চিঠি পড়া শেষ। ২৭:২৯ থেকে ২৭:৩১ আয়াতে সাবার রানী দরবারের সামনে চিঠিটাকে সম্মানিত বলেছেন, আর তার দাবিটা পড়ে শুনিয়েছেন: আমার উপর বড় হতে চেয়ো না, অনুগত হয়ে আমার কাছে চলে এসো। এবার তিনি চিঠি থেকে চোখ তুলে তাকান সভায় বসা মানুষগুলোর দিকে: ইয়া আইয়ুহাল মালাউ, ওহে সভাসদগণ। কুরতুবী আল-মালা শব্দের অর্থ বলেন জাতির সম্ভ্রান্ত লোকেরা। তাবারীও বলেন, রানী কথা বলছিলেন তাঁর জাতির অভিজাতদের সঙ্গে। মুয়াসসারের ব্যাখ্যাও একইভাবে শুরু হয়: ওহে অভিজাতরা। সুলাইমান (আঃ)-এর কাছে কোনো জবাব যাওয়ার আগে রানী ফেরেন এদের দিকেই।"
+          },
+          {
+            "en": "Ibn Kathir ties the two moments together. When she had read Sulayman's letter to them, he says, she consulted them about her affair and about what had come down upon her, ma qad nazala biha, and that is why she spoke as she did. The letter had arrived unasked, and now it was hers to answer. Al-Qurtubi also records, from Ibn Abbas and from an unnamed report beside it, how many lesser kings stood under her. Those figures belong with 27:23, where the hoopoe first describes her rule, and they are left there.",
+            "bn": "ইবন কাসীর দুটি মুহূর্তকে জুড়ে দেন। তিনি বলেন, সুলাইমানের চিঠি সভাসদদের পড়ে শোনানোর পর রানী নিজের ব্যাপারে আর তাঁর উপর যা এসে পড়েছে সে ব্যাপারে তাদের পরামর্শ চাইলেন। ইবন কাসীরের ভাষায়, মা কাদ নাযালা বিহা, যা তাঁর উপর নেমে এসেছে। এ কারণেই তিনি এ কথা বলেছিলেন। চিঠিটা এসেছিল না চাইতেই, আর এখন তার জবাব দেওয়ার দায় তাঁর। কুরতুবী ইবন আব্বাস (রাঃ) থেকে, আর পাশে নামহীন আরেকটা বর্ণনা থেকে, এটাও উল্লেখ করেন যে কতজন ছোট রাজা তাঁর অধীনে ছিল। সেই সংখ্যাগুলোর জায়গা ২৭:২৩ আয়াতে, যেখানে হুদহুদ প্রথম তাঁর রাজত্বের বিবরণ দেয়। এখানে সেগুলো তোলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Aftuni, Asking for a Verdict",
+          "bn": "আফতূনী: রায় চাওয়ার ভাষা"
+        },
+        "p": [
+          {
+            "en": "Her request is a single Arabic word: aftuni, give me your fatwa. Ma'arif al-Qur'an explains that the word comes from fatwa, which means answering some specific issue, and that here it means giving counsel or expressing one's views. At-Tabari makes the same move and names it. He glosses aftuni as ashiru 'alayya, advise me, and then adds a short remark of his own: she made consultation a fatwa, fa-ja'alat al-mashura futya. The Muyassar keeps only the plain sense: advise me in this matter.",
+            "bn": "রানীর অনুরোধ আরবিতে একটিমাত্র শব্দ: আফতূনী, আমাকে তোমাদের ফতোয়া দাও। মাআরিফুল কুরআন বলে, শব্দটা এসেছে ফতোয়া থেকে, যার মানে নির্দিষ্ট কোনো প্রশ্নের জবাব দেওয়া। এখানে এর অর্থ পরামর্শ দেওয়া বা নিজের মত জানানো। তাবারীও একই কাজ করেন, আর ব্যাপারটার নামও দিয়ে দেন। আফতূনীর ব্যাখ্যায় তিনি লেখেন আশীরূ আলাইয়া, আমাকে পরামর্শ দাও। তারপর নিজে ছোট একটা মন্তব্য জোড়েন: রানী পরামর্শকে ফতোয়া বানিয়ে নিলেন, ফা-জাআলাতিল মাশূরাতা ফুতইয়া। মুয়াসসার কেবল সোজা অর্থটুকু রাখে: এ বিষয়ে আমাকে পরামর্শ দাও।"
+          },
+          {
+            "en": "Al-Baghawi's gloss carries two verbs. Advise me in what has come up for me, he writes, and answer me in what I consult you about. The second verb keeps the shape of the word the queen chose, since a fatwa is an answer to a question put. Read this way, she is not asking her chiefs to feel included in a general way. She sets a defined case before them, the letter and its demand, and asks them to answer it. She expects from them something she can act on.",
+            "bn": "বাগভীর ব্যাখ্যায় দুটি ক্রিয়া আছে। তিনি লেখেন, আমার সামনে যা এসেছে তাতে আমাকে পরামর্শ দাও, আর যে বিষয়ে তোমাদের মত চাইছি তার জবাব দাও। দ্বিতীয় ক্রিয়াটা রানীর বেছে নেওয়া শব্দের আসল চেহারা ধরে রাখে, কারণ ফতোয়া মানেই করা প্রশ্নের জবাব। এভাবে পড়লে বোঝা যায়, সভাসদদের শুধু খুশি রাখতে তিনি তাদের ডাকেননি। তিনি তাদের সামনে রেখেছেন একটা নির্দিষ্ট বিষয়: চিঠি আর তার দাবি। আর চেয়েছেন সেই বিষয়ের জবাব। তিনি তাদের কাছে এমন কিছু আশা করছেন যার উপর ভর করে কাজে নামা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yield, or What Else?",
+          "bn": "মেনে নেব, নাকি অন্য কিছু?"
+        },
+        "p": [
+          {
+            "en": "What exactly was she asking? At-Tabari defines her affair, amri, as the affair that had come upon her from the writer of the letter cast before her. As-Sa'di spells the question out in full and puts it in her mouth as a set of options: tell me what we should answer him. Shall we come under his obedience and yield? Or what shall we do? In his telling the first option is the very thing the letter demanded, named without disguise, and the question is left open.",
+            "bn": "রানী আসলে কী জানতে চাইছিলেন? তাবারী আমরী, আমার ব্যাপার, কথাটার ব্যাখ্যা দেন এভাবে: তাঁর সামনে ফেলে যাওয়া চিঠির লেখকের পক্ষ থেকে যে ব্যাপারটা তাঁর কাছে এসে পড়েছে। সা'দী প্রশ্নটা পুরো খুলে বলেন, রানীর মুখে কয়েকটা পথ সাজিয়ে দেন: বলো, আমরা তাঁকে কী জবাব দেব? আমরা কি তাঁর আনুগত্যে ঢুকে পড়ব, মেনে নেব? নাকি কী করব? সা'দীর বর্ণনায় প্রথম পথটাই চিঠির দাবি, কোনো আড়াল ছাড়াই বলা। তারপর প্রশ্নটা খোলা রাখা হয়।"
+          },
+          {
+            "en": "As-Sa'di also explains why the scene unfolds this way. It was part of her prudence and her good sense, he says, that she gathered the great men of her state and the men of her kingdom before answering. His paraphrase puts her question in the plural: what shall we answer, shall we yield. The letter had been cast to her alone, as she says in 27:29, but the reply she seeks is framed as a reply her realm will give together. A decision that would bind them all is set before them all.",
+            "bn": "দৃশ্যটা কেন এভাবে এগোয়, সা'দী তার কারণও বলেন। তাঁর মতে এটা ছিল রানীর দূরদর্শিতা আর বুদ্ধির পরিচয় যে জবাব দেওয়ার আগে তিনি রাজ্যের বড় বড় কর্তা আর রাজত্বের লোকজনকে এক জায়গায় জড়ো করলেন। সা'দীর ব্যাখ্যায় প্রশ্নটা বহুবচনে: আমরা কী জবাব দেব, আমরা কি মেনে নেব। ২৭:২৯ আয়াতে রানী নিজেই বলেছেন, চিঠি ফেলা হয়েছে তাঁরই কাছে। তবু যে জবাব তিনি খুঁজছেন, সেটাকে দাঁড় করান গোটা রাজ্যের সম্মিলিত জবাব হিসেবে। যে সিদ্ধান্ত সবাইকে বাঁধবে, তা রাখা হলো সবার সামনেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qati'a, the Hand That Closes",
+          "bn": "কাতিআ: যে হাত বিষয় চুকায়"
+        },
+        "p": [
+          {
+            "en": "Then comes her standing rule: ma kuntu qati'atan amran hatta tashhadun. The key word is qati'a. At-Tabari explains it as qadiya, deciding: I would not be deciding a matter in this until you are present, so that I may consult you about it. He then cites Ibn Zayd, whose report begins, she called her people to consult them, and who hears the phrase as ordinary speech. In everyday talk, Ibn Zayd says, people say: I would not cut off a matter without you, nor decide a matter. That is why she said qati'atan amran, meaning deciding.",
+            "bn": "এরপর আসে রানীর বাঁধা নিয়ম: মা কুনতু কাতিআতান আমরান হাত্তা তাশহাদূন। মূল শব্দ কাতিআ। তাবারী এর ব্যাখ্যা দেন কাদিয়া, অর্থাৎ ফয়সালাকারী: তোমরা উপস্থিত না হওয়া পর্যন্ত আমি এ ব্যাপারে কোনো ফয়সালা করব না, যাতে তোমাদের সঙ্গে পরামর্শ করে নিতে পারি। তারপর তিনি ইবন যায়দের কথা আনেন। ইবন যায়দ শুরু করেন এই বলে যে রানী পরামর্শের জন্য তাঁর লোকদের ডাকলেন। আয়াতের কথাটাকে তিনি দেখেন রোজকার কথার ধরন হিসেবে। মানুষ বলে, তোমাকে বাদ দিয়ে আমি কোনো বিষয় কেটে দিই না, কোনো ফয়সালাও করি না। সেজন্যই রানী বললেন কাতিআতান আমরান, অর্থাৎ ফয়সালাকারী।"
+          },
+          {
+            "en": "Al-Baghawi gives two words for it, qadiya wa fasila, deciding and settling. The Muyassar uses that second verb: I would not settle a matter except in your presence and with your counsel. Ma'arif al-Qur'an renders the clause, I am not the one who decides a matter absolutely unless you are present with me. Every gloss here names the final step, deciding or settling, and none names the thinking that comes before it. What she withholds without her chiefs is the closing of the matter, the point where a choice becomes final and is hard to undo.",
+            "bn": "বাগভী এর জন্য দুটি শব্দ দেন: কাদিয়া ওয়া ফাসিলা, ফয়সালা করা আর নিষ্পত্তি করা। মুয়াসসার দ্বিতীয় ক্রিয়াটাই ব্যবহার করে: তোমাদের উপস্থিতি আর পরামর্শ ছাড়া কোনো বিষয়ের নিষ্পত্তি আমি করি না। মাআরিফুল কুরআন বাক্যটার অনুবাদ করে এভাবে: আমি এমন একজন নই যে তোমরা আমার সঙ্গে উপস্থিত না থাকলেও কোনো বিষয়ের চূড়ান্ত সিদ্ধান্ত নিয়ে ফেলি। এখানে প্রতিটি ব্যাখ্যাই শেষ ধাপটার নাম, ফয়সালা বা নিষ্পত্তি। তার আগের ভাবনার কথা কোনোটাতেই নেই। সভাসদদের ছাড়া রানী যা করেন না, তা হলো বিষয়টা চুকিয়ে দেওয়া। সেই মুহূর্ত, যখন সিদ্ধান্ত চূড়ান্ত হয়ে যায় আর ফেরানো কঠিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Present, and Speaking Up",
+          "bn": "উপস্থিত, আর মুখে মত"
+        },
+        "p": [
+          {
+            "en": "The clause ends on hatta tashhadun. The verb comes from the root of witnessing, and the English translation quoted above keeps that sense: until you witness [for] me. The commentators read it as presence. Al-Baghawi's gloss is a single word, tahdurun, you are present. At-Tabari's paraphrase, quoted above, ties the presence to its purpose: they are to be there so that she may consult them. Nobody in these glosses pictures the chiefs as an audience gathered to hear a ruling announced. They are summoned because the ruling is not yet made.",
+            "bn": "বাক্যটা শেষ হয় হাত্তা তাশহাদূন দিয়ে। ক্রিয়াটার মূল সাক্ষ্য দেওয়ার ধাতু। উপরে উদ্ধৃত ইংরেজি অনুবাদেও সেই অর্থটা রয়ে গেছে: যতক্ষণ না তোমরা আমার পক্ষে সাক্ষী হও। তাফসীরকারেরা এটাকে পড়েন উপস্থিতি হিসেবে। বাগভীর ব্যাখ্যা একটিমাত্র শব্দ, তাহদুরূন, তোমরা উপস্থিত হও। তাবারীর যে ব্যাখ্যা আগে এসেছে, তা উপস্থিতিকে তার উদ্দেশ্যের সঙ্গে বেঁধে দেয়: তারা থাকবে, যাতে রানী তাদের সঙ্গে পরামর্শ করতে পারেন। এসব ব্যাখ্যায় কেউই সভাসদদের এমন শ্রোতা হিসেবে দেখেন না, যারা জড়ো হয়েছে ঘোষিত রায় শুনতে। তাদের ডাকা হয়েছে কারণ রায় তখনো হয়নি।"
+          },
+          {
+            "en": "Ibn Kathir goes a step further and joins two verbs: hatta tahdurun wa tushirun, until you are present and give counsel. The English abridgement of his tafsir puts it as, until you come together and offer me your advice. The Muyassar's paraphrase does the same with nouns: in your presence and with your counsel. On this reading she is not asking for silent witnesses lined up to approve a decision already taken. She is asking for presence that speaks. The chiefs are to be in the room, and they are to say what they think.",
+            "bn": "ইবন কাসীর আরেক ধাপ এগিয়ে দুটি ক্রিয়া পাশাপাশি বসান: হাত্তা তাহদুরূনা ওয়া তুশীরূন, যতক্ষণ না তোমরা উপস্থিত হও আর পরামর্শ দাও। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে কথাটা এমন: যতক্ষণ না তোমরা একত্র হও আর আমাকে তোমাদের পরামর্শ দাও। মুয়াসসারও একই কাজ করে বিশেষ্য দিয়ে: তোমাদের উপস্থিতিতে আর তোমাদের পরামর্শে। এভাবে পড়লে রানী নীরব সাক্ষী চাইছেন না, যারা সারি বেঁধে দাঁড়িয়ে আগে থেকে নেওয়া সিদ্ধান্তে সায় দেবে। তিনি চাইছেন এমন উপস্থিতি, যা মুখ খোলে। সভাসদরা ঘরে থাকবে, আর মনে যা ভাবছে তা বলবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Her Rule in Every Matter",
+          "bn": "সব বিষয়ে রানীর রীতি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reads the verse as an act of good manners. She took up husn al-adab, fine courtesy, with her people, he says, and consulted them in her affair, and she let them know that this was her settled practice in every matter that came up. His word for that practice is muttarid, constant, running on without a break. Then he draws out the argument folded inside her sentence: if she decided nothing without them in ordinary matters, how much more so in this great event, hadhihi al-nazila al-kubra.",
+            "bn": "কুরতুবী আয়াতটাকে পড়েন সুন্দর আচরণের দৃষ্টান্ত হিসেবে। তিনি বলেন, রানী তাঁর লোকদের সঙ্গে হুসনুল আদব, অর্থাৎ চমৎকার শিষ্টাচার দেখালেন, নিজের ব্যাপারে তাদের পরামর্শ চাইলেন, আর জানিয়ে দিলেন যে যেকোনো বিষয় সামনে এলে এটাই তাঁর বাঁধা রীতি। এই রীতির জন্য কুরতুবীর শব্দ মুত্তারিদ: সব সময় চলে আসা, কোনো ছেদ ছাড়া। তারপর রানীর বাক্যের ভেতরে লুকানো যুক্তিটা তিনি বের করে আনেন। সাধারণ বিষয়েই যদি তিনি তাদের ছাড়া কিছু চূড়ান্ত না করেন, তবে এই বড় ঘটনায় তো আরও বেশি। কুরতুবীর ভাষায়, হাযিহিন নাযিলাতুল কুবরা।"
+          },
+          {
+            "en": "That turns the clause from a promise into a record. Ma kuntu, I was not one to, looks back over how she had always governed, and al-Qurtubi takes it in exactly that sense. As-Sa'di's gloss points the same way: I am not one to act alone, mustabidda, on a matter without your view and your counsel. Al-Qurtubi's word for the crisis, nazila, comes from the same root as Ibn Kathir's phrase about what had come down upon her. A habit kept on quiet days is what gives her request its weight on this day.",
+            "bn": "এতে বাক্যটা আর প্রতিশ্রুতি থাকে না, হয়ে যায় অতীতের একটা হিসাব। মা কুনতু, আমি এমন একজন ছিলাম না, কথাটা পেছন ফিরে দেখায় রানী বরাবর কীভাবে রাজ্য চালিয়েছেন। কুরতুবীও ঠিক এ অর্থেই নেন। সা'দীর ব্যাখ্যাও একই দিকে যায়: তোমাদের মত আর পরামর্শ ছাড়া কোনো বিষয়ে আমি একা সিদ্ধান্ত নিই না। তাঁর শব্দ মুসতাবিদ্দা, যে একা চলে। সংকটের জন্য কুরতুবীর শব্দ নাযিলা। ইবন কাসীর যে বলেছিলেন রানীর উপর কিছু নেমে এসেছে, সেই কথারও মূল একই। শান্ত দিনগুলোয় মেনে চলা অভ্যাসই আজকের দিনে রানীর জিজ্ঞাসাকে ভার দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fine Exchange, All Round",
+          "bn": "দুই পক্ষের সুন্দর আলাপ"
+        },
+        "p": [
+          {
+            "en": "The next verse gives the chiefs' reply, and al-Qurtubi reads it together with her request as a single scene. In 27:33 they say: we are men of strength and of great might, but the command is yours, so see what you will command. Al-Qurtubi says they answered her with what would gladden her eye, telling her of their strength and their might, and then they surrendered the matter to her judgement. He closes with a verdict on the whole conversation: hadhihi muhawara hasana min al-jami', this is a fine exchange from all of them.",
+            "bn": "পরের আয়াতে আছে সভাসদদের জবাব, আর কুরতুবী রানীর প্রশ্ন আর এই জবাবকে একটাই দৃশ্য হিসেবে পড়েন। ২৭:৩৩ আয়াতে তারা বলে: আমরা শক্তির অধিকারী, কঠোর যোদ্ধা, তবে হুকুম আপনারই, কাজেই ভেবে দেখুন কী আদেশ করবেন। কুরতুবী বলেন, তারা রানীকে এমন জবাব দিল যাতে তাঁর চোখ জুড়ায়। নিজেদের শক্তি আর দাপটের কথা জানাল, তারপর বিষয়টা তুলে দিল তাঁর বিবেচনার হাতে। গোটা আলাপ নিয়ে কুরতুবী শেষে একটা রায়ও দেন: হাযিহি মুহাওয়ারাতুন হাসানাতুন মিনাল জামী, এ হলো সবার দিক থেকে সুন্দর এক কথোপকথন।"
+          },
+          {
+            "en": "His praise falls on both sides of the room. She asked without pretending the decision was theirs, and they answered without taking it from her. The word amr, matter or command, runs through the two verses and traces the movement. It is fi amri, in my affair, when she asks, and qati'atan amran, deciding a matter, when she states her rule. Then the chiefs reply wa-l-amru ilayki, the matter is yours, and madha ta'murin, what you will command, a verb from the same root. The matter goes round the council and comes back to her.",
+            "bn": "কুরতুবীর প্রশংসা পড়ে ঘরের দুই দিকেই। রানী জিজ্ঞেস করলেন, অথচ ভান করলেন না যে সিদ্ধান্তটা তাদের। সভাসদরা জবাব দিল, অথচ সিদ্ধান্তটা তাঁর হাত থেকে কেড়ে নিল না। দুই আয়াত জুড়ে আমর শব্দটা ঘুরে আসে, যার মানে বিষয় বা হুকুম, আর এই আসা-যাওয়াটা দেখিয়ে দেয়। রানী যখন জিজ্ঞেস করেন, তখন ফী আমরী, আমার ব্যাপারে। নিজের রীতি বলার সময় কাতিআতান আমরান, কোনো বিষয়ের ফয়সালা। তারপর সভাসদদের জবাবে ওয়াল আমরু ইলাইকি, বিষয়টা আপনার হাতে। আর মা-যা তা'মুরীন, আপনি কী হুকুম দেবেন, একই মূলের ক্রিয়া। বিষয়টা সভা ঘুরে আবার রানীর কাছেই ফিরে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counsel as a Measure of Resolve",
+          "bn": "পরামর্শে মাপা মনোবল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's second point steps back from the scene. This verse, he says, is evidence that consultation is sound. He cites 3:159, where the Prophet ﷺ is told to consult them in the matter, and gives two ways of reading the command: either as drawing help from people's opinions, or as gentle courtesy towards allies. He cites 42:38, where God praises the virtuous with the words, and their affair is consultation among them. And consultation, he adds, is an ancient practice, especially in war. He argues here from verses, and none of the commentaries consulted for this verse attaches a hadith to it.",
+            "bn": "কুরতুবীর দ্বিতীয় কথাটা দৃশ্য থেকে একটু সরে দাঁড়িয়ে বলা। তিনি বলেন, এ আয়াত প্রমাণ করে পরামর্শ করা সঠিক কাজ। তিনি ৩:১৫৯ আয়াতের উল্লেখ করেন, যেখানে নবী ﷺ-কে বলা হয়েছে, কাজে-কর্মে তাদের সঙ্গে পরামর্শ করুন। এই আদেশ পড়ার দুটি ধরনও তিনি দেন: হয় মানুষের মতামত থেকে সাহায্য নেওয়া, নয়তো সঙ্গী-সাথিদের প্রতি কোমল সৌজন্য। তিনি ৪২:৩৮ আয়াতেরও উল্লেখ করেন, যেখানে আল্লাহ সৎকর্মশীলদের প্রশংসা করেছেন এই বলে: তাদের কাজ চলে নিজেদের মধ্যে পরামর্শে। আর তিনি যোগ করেন, পরামর্শ বহু পুরোনো রীতি, বিশেষ করে যুদ্ধের বেলায়। এখানে তাঁর দলিল আয়াত। এ আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস জোড়েনি।"
+          },
+          {
+            "en": "Then he turns to the queen as his proof that the practice is old, and he describes her plainly: this is Bilqis, a woman of the Jahiliyya who worshipped the sun. He also gives her reasons. She asked, he says, in order to test their resolve to resist their enemy, their firmness in what would keep their affairs standing, and their readiness to carry through in obedience to her. She knew that unless they gave their lives, their wealth and their blood for her, she had no strength to meet her enemy.",
+            "bn": "তারপর রীতিটা যে পুরোনো, তার প্রমাণ হিসেবে কুরতুবী রানীর কথা আনেন, আর কোনো রাখঢাক ছাড়াই তাঁর পরিচয় দেন: ইনি বিলকীস, জাহিলিয়াতের এক নারী, যিনি সূর্যের পূজা করতেন। রানীর কারণগুলোও তিনি বলেন। তাঁর মতে রানী জিজ্ঞেস করেছিলেন সভাসদদের পরখ করতে। শত্রুর মোকাবিলায় তাদের সংকল্প কতটা, যে কাজে তাদের ব্যাপার টিকে থাকবে তাতে তারা কতটা অটল, আর তাঁর আনুগত্যে শেষ পর্যন্ত তারা কতটা অবিচল থাকবে। রানী জানতেন, তারা যদি তাঁর জন্য নিজেদের জীবন, সম্পদ আর রক্ত ঢেলে না দেয়, তবে শত্রুর সামনে দাঁড়ানোর শক্তি তাঁর নেই।"
+          },
+          {
+            "en": "Al-Qurtubi goes on. If their purpose and determination were not joined, that would help their enemy against them. If she did not test what they had and learn the measure of their resolve, she would not see their position clearly. Acting alone on her own opinion might put a weakness into their obedience, while consulting them would add to their force and their defence. Do you not see, he asks, what they said in reply: we are men of strength and great might? This is a test of her council, not of Sulayman (AS); the test by gift comes in 27:35.",
+            "bn": "কুরতুবী আরও বলেন, তাদের উদ্দেশ্য আর দৃঢ়তা যদি এক না হয়, তবে তা শত্রুকেই সাহায্য করবে। রানী যদি তাদের ভেতরের অবস্থা পরখ না করেন, তাদের সংকল্পের মাপ না জানেন, তবে তাদের ব্যাপারে তাঁর দৃষ্টি পরিষ্কার থাকবে না। একা নিজের মতে সিদ্ধান্ত নিলে তাদের আনুগত্যে দুর্বলতা ঢুকতে পারে। আর তাদের সঙ্গে পরামর্শ করলে তাদের শক্তি আর প্রতিরোধ আরও বাড়বে। কুরতুবী প্রশ্ন রাখেন, দেখছেন না, জবাবে তারা কী বলল: আমরা শক্তির অধিকারী, কঠোর যোদ্ধা? এ পরীক্ষা রানীর নিজের সভার, সুলাইমান (আঃ)-এর নয়। উপহার দিয়ে পরীক্ষার কথা আসে ২৭:৩৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Matter Is Closed",
+          "bn": "বিষয় চুকানোর আগে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports the words of a queen to her council, in a kingdom that worshipped the sun, within a story the Qur'an tells. It honours the way she sought counsel, and the commentators praise her for it. It licenses nothing against any person or community today, neither against those who worship as her people then worshipped nor against anyone else. What a reader takes from it is a matter of personal conduct: how a person asks before deciding, and how those who are asked reply.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কুরআনের বলা একটি কাহিনির ভেতরে এক রানীর কথা তুলে ধরে, যা তিনি বলেছিলেন সূর্যপূজারি এক রাজ্যে নিজের সভাসদদের। রানী যেভাবে পরামর্শ চেয়েছেন, আয়াত তার মর্যাদা দেয়, আর তাফসীরকারেরা এ জন্য তাঁর প্রশংসা করেন। কিন্তু আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। যারা আজ সেভাবে উপাসনা করে যেভাবে তখন তাঁর জাতি করত, তাদের বিরুদ্ধেও না, অন্য কারও বিরুদ্ধেও না। পাঠক এখান থেকে নেবেন ব্যক্তিগত আচরণের শিক্ষা: সিদ্ধান্তের আগে মানুষ কীভাবে জিজ্ঞেস করে, আর যাদের জিজ্ঞেস করা হয় তারা কীভাবে জবাব দেয়।"
+          },
+          {
+            "en": "The verse leaves the reader a few quiet questions. Do I bring people in before a matter is closed, or only afterwards, to approve it? Do I ask in ordinary weeks, so that my asking means something when a hard week comes? When I ask, do I set out the option I fear as plainly as the ones I like? And when I am the person asked, do I answer honestly and then leave the decision with whoever must carry it? She did not close the matter alone, and her chiefs did not take it from her.",
+            "bn": "আয়াতটা পাঠকের জন্য কয়েকটা শান্ত প্রশ্ন রেখে যায়। বিষয়টা চুকে যাওয়ার আগেই কি আমি মানুষকে ডাকি, নাকি পরে, শুধু সায় নেওয়ার জন্য? সাধারণ সপ্তাহগুলোতেও কি জিজ্ঞেস করি, যাতে কঠিন সপ্তাহ এলে আমার জিজ্ঞাসার একটা দাম থাকে? জিজ্ঞেস করার সময় যে পথটাকে ভয় পাই, সেটাও কি পছন্দের পথগুলোর মতো সোজাসুজি সামনে রাখি? আর আমাকে যখন জিজ্ঞেস করা হয়, আমি কি সৎভাবে জবাব দিয়ে সিদ্ধান্তটা তার হাতেই ছেড়ে দিই, যাকে এর ভার বইতে হবে? রানী একা বিষয়টা চুকিয়ে দেননি, আর সভাসদরাও তা তাঁর হাত থেকে কেড়ে নেয়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "27:34": {
     "sections": [
       {

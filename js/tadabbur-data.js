@@ -50431,6 +50431,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A deed's pleasing look proves nothing. Keep the Hereafter in your reckoning, and weigh what you do by what pleases Allah, not by how good it feels.",
     "lessonBn": "কোনো আমল দেখতে সুন্দর লাগলেই তা ঠিক প্রমাণ হয় না। আখিরাতকে হিসাবের মধ্যে রাখুন, আর নিজের কাজ মাপুন আল্লাহর সন্তুষ্টি দিয়ে, ভালো লাগা দিয়ে নয়।"
+  },
+  "27:32": {
+    "reflectionEn": "A letter has just been read aloud in a queen's court, and it asks her to come in submission. She could answer it alone; the throne is hers. Instead she turns to her chiefs and asks for their verdict, aftuni, the word for a question that needs a ruling. Then she tells them something about herself: she is not one to cut a matter off until they are present. This is no courtesy invented for a crisis. It is a habit she already kept, and the habit is what makes her asking believable. They answer, and then hand the decision back to her. Before I settle something that will fall on others, whom have I asked? And when I ask, do I mean it?",
+    "reflectionBn": "রানীর দরবারে এইমাত্র একটা চিঠি পড়ে শোনানো হয়েছে। চিঠির দাবি, অনুগত হয়ে চলে এসো। রানী চাইলে একাই জবাব ঠিক করে ফেলতে পারতেন, সিংহাসন তো তাঁরই। তা না করে তিনি সভাসদদের দিকে ফেরেন। বলেন আফতূনী, আমাকে মত দাও। শব্দটা সেই জিজ্ঞাসার, যার জবাবে একটা ফয়সালা লাগে। তারপর নিজের সম্পর্কে একটা কথা জানিয়ে দেন: তোমরা উপস্থিত না থাকলে কোনো বিষয় আমি চূড়ান্ত করি না। বিপদের দিনে হঠাৎ দেখানো ভদ্রতা এটা নয়। এ তাঁর আগে থেকে মেনে চলা অভ্যাস, আর এই অভ্যাসই তাঁর জিজ্ঞাসাকে বিশ্বাসযোগ্য করে। সভাসদরা জবাব দেয়, তারপর সিদ্ধান্তটা আবার তাঁর হাতেই তুলে দেয়। যে সিদ্ধান্তের ভার অন্যদের ঘাড়েও পড়বে, তা নেওয়ার আগে আমি কাকে জিজ্ঞেস করেছি? আর যখন জিজ্ঞেস করি, মন থেকে করি তো?",
+    "pointsEn": [
+      "Which decision am I about to make alone that will land on people I have not asked?",
+      "Do I ask for counsel in ordinary matters too, or only when a crisis leaves me no choice?",
+      "When I ask for advice, am I ready for an answer I did not want, or am I only collecting agreement?",
+      "When someone asks my view, do I give it honestly and then leave the decision with the one who must carry it?",
+      "Is there a matter I cut off too quickly this month that I should reopen with the people it concerns?"
+    ],
+    "pointsBn": [
+      "এমন কোন সিদ্ধান্ত আমি একা নিতে যাচ্ছি, যার ভার গিয়ে পড়বে এমন মানুষদের উপর যাদের আমি জিজ্ঞেসই করিনি?",
+      "সাধারণ দিনের ছোটখাটো ব্যাপারেও কি আমি পরামর্শ চাই, নাকি কেবল বিপদে আটকে গেলে তবেই?",
+      "পরামর্শ চাওয়ার সময় অপছন্দের জবাব শোনার জন্য আমি কি তৈরি থাকি, নাকি আসলে শুধু সায় জোগাড় করি?",
+      "কেউ আমার মত জানতে চাইলে আমি কি সৎভাবে তা বলি, তারপর সিদ্ধান্তটা তার হাতেই ছেড়ে দিই যাকে এর ভার বইতে হবে?",
+      "এ মাসে তাড়াহুড়া করে কোন ব্যাপারটা আমি চুকিয়ে ফেলেছি, যা সংশ্লিষ্ট মানুষদের নিয়ে আবার খুলে বসা উচিত?"
+    ],
+    "lessonEn": "Before you settle a matter that touches others, ask them in earnest, and make asking a habit of ordinary days so that it is trusted when a hard day comes.",
+    "lessonBn": "অন্যদের জীবন ছুঁয়ে যায় এমন কোনো বিষয় চূড়ান্ত করার আগে তাদের আন্তরিকভাবে জিজ্ঞেস করুন। আর সাধারণ দিনেই পরামর্শ চাওয়াকে অভ্যাস বানিয়ে নিন, যাতে কঠিন দিনে আপনার জিজ্ঞাসায় মানুষ ভরসা পায়।"
   }
 };
 
