@@ -11,6 +11,150 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "34:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Saba' Opens With Al-Hamd",
+          "bn": "হামদ দিয়ে সাবার সূচনা"
+        },
+        "p": [
+          {
+            "en": "Surat Saba' opens with al-hamdu lillah, praise belongs to Allah. Ibn Kathir calls the surah Makkan. Al-Qurtubi says it is Makkan in the view of all, except for a single verse on which they differed, 34:6, and he counts fifty-four verses in it. Al-Ahzab has just closed at 33:73. Saba' does not begin with a story, a command or a warning. It begins by praising Allah, and then, before the verse is out, says what that praise rests on.",
+            "bn": "সূরা সাবার শুরু আলহামদু লিল্লাহ দিয়ে: সমস্ত প্রশংসা আল্লাহর। ইবন কাসীর সূরাটিকে মাক্কী বলেন। কুরতুবীর ভাষ্যে সবার মতেই এটি মাক্কী, কেবল একটি আয়াত নিয়ে মতভেদ আছে, সেটি ৩৪:৬। তিনি এর আয়াত গোনেন চুয়ান্নটি। ঠিক আগে ৩৩:৭৩ আয়াতে সূরা আহযাব শেষ হয়েছে। সাবা কোনো কাহিনি, আদেশ বা সতর্কবাণী দিয়ে শুরু হয় না। শুরু হয় আল্লাহর প্রশংসা দিয়ে, আর আয়াত ফুরানোর আগেই জানিয়ে দেয়, সে প্রশংসা কিসের ওপর দাঁড়িয়ে।"
+          },
+          {
+            "en": "The verse moves in three steps. The first praises Allah, to whom belongs whatever is in the heavens and whatever is in the earth. The second carries the praise forward: wa lahu l-hamdu fi l-akhira, and His is the praise in the Hereafter. The third names Him: wa huwa l-hakimu l-khabir, and He is the Wise, the Aware. None of the commentaries fetched for this verse attaches a hadith to it or reports an occasion of revelation, so what follows rests on the words and on what the commentators say of them.",
+            "bn": "আয়াতটি তিনটি ধাপে এগোয়। প্রথম ধাপে প্রশংসা সেই আল্লাহর, আকাশে যা আছে আর পৃথিবীতে যা আছে, সবকিছু যাঁর। দ্বিতীয় ধাপে প্রশংসা সামনে এগিয়ে যায়: ওয়া লাহুল হামদু ফিল আখিরাহ, আখিরাতেও প্রশংসা তাঁরই। তৃতীয় ধাপে তাঁর পরিচয়: ওয়া হুয়াল হাকীমুল খাবীর, তিনিই প্রজ্ঞাময়, সব বিষয়ে অবহিত। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস জোড়েনি, নাযিলের কোনো উপলক্ষও বলেনি। তাই সামনের আলোচনা দাঁড়িয়ে আছে আয়াতের শব্দ আর মুফাসসিরদের ব্যাখ্যার ওপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praised for Bounty and for Justice",
+          "bn": "দানের জন্য, ইনসাফের জন্যও"
+        },
+        "p": [
+          {
+            "en": "What is the hamd being claimed? At-Tabari glosses it as complete thanks and full praise, all of it belonging to the One who is worshipped. Al-Qurtubi calls it complete praise and all-embracing commendation, all of it Allah's, since every blessing comes from Him, and he sends his reader back to what he wrote at the opening of al-Fatiha. The old question of whether hamd and shukr are one word or two belongs there. Here a different definition earns its place, as-Sa'di's, because it explains why praise is due even where no gift is felt.",
+            "bn": "এখানে যে হামদের দাবি, তা আসলে কী? তাবারীর ব্যাখ্যায় এ হলো পূর্ণ শুকরিয়া আর পরিপূর্ণ প্রশংসা, যার সবটাই সেই সত্তার, যাঁর ইবাদত করা হয়। কুরতুবী বলেন, পূর্ণ প্রশংসা আর সর্বব্যাপী গুণগান সবটাই আল্লাহর, কারণ সব নিয়ামত তাঁরই কাছ থেকে আসে। বিস্তারিত জানতে তিনি পাঠককে সূরা ফাতিহার শুরুর আলোচনায় ফিরে যেতে বলেন। হামদ আর শুকর একই শব্দ, নাকি দুটি আলাদা শব্দ, সে পুরোনো প্রশ্নের জায়গাও সেখানে। এখানে বরং সা'দীর সংজ্ঞাটি বেশি কাজের। যেখানে কোনো দান চোখে পড়ে না, সেখানেও কেন প্রশংসা প্রাপ্য, তা এ সংজ্ঞা থেকেই বোঝা যায়।"
+          },
+          {
+            "en": "As-Sa'di defines al-hamd as praise for praiseworthy attributes and for good acts. Every attribute of Allah is praised, he says, because each is an attribute of perfection. His acts are praised as well, because they lie between two things: fadl, bounty, for which He is praised and thanked, and 'adl, justice, for which He is praised and His wisdom in it acknowledged. He then says that Allah praised Himself here for this very thing: that whatever is in the heavens and the earth is His.",
+            "bn": "সা'দীর মতে হামদ হলো প্রশংসনীয় গুণাবলি ও উত্তম কাজের জন্য প্রশংসা। আল্লাহর প্রতিটি গুণের জন্য তাঁর প্রশংসা হয়, কারণ প্রতিটি গুণই পূর্ণতার গুণ। তাঁর কাজের জন্যও প্রশংসা হয়, কারণ তাঁর সব কাজ দুটি জিনিসের মধ্যে ঘোরে। একটি ফাদল, অর্থাৎ অনুগ্রহ, যার জন্য তাঁর প্রশংসা ও শুকরিয়া করা হয়। অন্যটি আদল, অর্থাৎ ইনসাফ, যার জন্য তাঁর প্রশংসা করা হয় এবং এর ভেতরের হিকমত স্বীকার করা হয়। তিনি আরও বলেন, এখানে আল্লাহ নিজের প্রশংসা করেছেন ঠিক এ কারণে যে আকাশ ও পৃথিবীর সবকিছু তাঁরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Owner of Any of It",
+          "bn": "মালিক তিনি ছাড়া কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "Alladhi lahu ma fi s-samawati wa ma fi l-ard: the One to whom belongs whatever is in the heavens and whatever is in the earth. At-Tabari presses the point of exclusiveness. The praise is for the One who owns all that is in the seven heavens and the seven earths, rather than everything they worship and rather than anything besides Him, since there is no owner of any of it but Him. The clause names the ground of the praise and, in the same breath, leaves every rival without a claim to it.",
+            "bn": "আল্লাযী লাহূ মা ফিস সামাওয়াতি ওয়া মা ফিল আরদ: আকাশে যা আছে আর পৃথিবীতে যা আছে, সবকিছু যাঁর। তাবারী এখানে মালিকানার একচ্ছত্রতার ওপর জোর দেন। প্রশংসা একমাত্র তাঁরই, যিনি সাতটি আসমান আর সাতটি জমিনের সবকিছুর মালিক। তারা যাদের ইবাদত করে, তাদের নয়; তিনি ছাড়া অন্য কোনো কিছুরও নয়। কারণ এর কোনো কিছুরই তিনি ছাড়া আর কোনো মালিক নেই। বাক্যটি এক নিঃশ্বাসে প্রশংসার ভিত্তি জানিয়ে দেয়, আবার প্রতিদ্বন্দ্বী সবার দাবিও খারিজ করে দেয়।"
+          },
+          {
+            "en": "The others describe the ownership in pairs. Al-Baghawi says it is His as possession and as creation. As-Sa'di says it is His as possession and as servants, and that He disposes of them bi-hamdih, with His praise. Ibn Kathir says all of it is His dominion and His servants, under His subjugation and His disposal, and sets beside it 92:13: and indeed to Us belong the last and the first. Al-Muyassar keeps it plain: His is the dominion of what is in the heavens and the earth.",
+            "bn": "অন্য মুফাসসিররা এ মালিকানাকে জোড়ায় জোড়ায় বর্ণনা করেন। বাগাভী বলেন, এসব তাঁর মালিকানা, আবার তাঁর সৃষ্টিও। সা'দী বলেন, এসব তাঁর মালিকানা, আবার তাঁর বান্দাও, আর তিনি এদের পরিচালনা করেন বিহামদিহি, তাঁর প্রশংসার সঙ্গে। ইবন কাসীরের ভাষায়, সবকিছুই তাঁর রাজত্ব ও তাঁর বান্দা, তাঁর পরাক্রমের অধীন, তাঁর পরিচালনার আওতায়। পাশে তিনি রাখেন ৯২:১৩ আয়াত: আর নিশ্চয় শেষ ও প্রথম, দুটিই আমার। মুয়াসসার সোজা কথায় থামে: আকাশ ও পৃথিবীতে যা আছে, তার রাজত্ব তাঁরই।"
+          },
+          {
+            "en": "Al-Qurtubi notes in passing that the word alladhi, who, can be parsed in any of three grammatical cases; in each it points back to the name before it. The weight of the clause, though, is practical. If the praise is owed because of the ownership, then whatever a person calls his own, a house, a body, an hour of the day, is held inside a dominion the verse assigns wholly to Allah. Praise on these terms is not a compliment paid from outside. It is the acknowledgement of one who lives on another's property.",
+            "bn": "কুরতুবী প্রসঙ্গক্রমে জানান, আল্লাযী শব্দটির ব্যাকরণগত অবস্থান তিনটি হতে পারে, তবে প্রতিটিতেই শব্দটি আগের নাম, অর্থাৎ আল্লাহকেই বোঝায়। বাক্যটির আসল ভার অবশ্য জীবনের সঙ্গে জড়ানো। মালিকানার কারণেই যদি প্রশংসা প্রাপ্য হয়, তবে মানুষ যা কিছুকে নিজের বলে, তার ঘর, তার শরীর, দিনের একটি ঘণ্টা, সবই এমন এক রাজত্বের ভেতরে রাখা, যা আয়াতের ভাষায় পুরোপুরি আল্লাহর। এ হিসাবে প্রশংসা বাইরে থেকে ছুড়ে দেওয়া তারিফ নয়। এ হলো অন্যের জমিতে বাস করা মানুষের স্বীকারোক্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Praise, Carried Over",
+          "bn": "একই প্রশংসা, ওপারেও"
+        },
+        "p": [
+          {
+            "en": "Wa lahu l-hamdu fi l-akhira: and His is the praise in the Hereafter. The clause names the Hereafter and leaves this world unnamed, and at-Tabari supplies the other half. His is complete thanks in the Hereafter, he says, just as it is His in this hasty world, because from Him come all the blessings on everyone in the heavens and the earth now, and from Him they will come then. So praise is Allah's alone, in the near world and the deferred one, since every blessing is from Him and no one shares it with Him.",
+            "bn": "ওয়া লাহুল হামদু ফিল আখিরাহ: আখিরাতেও প্রশংসা তাঁরই। বাক্যটি আখিরাতের নাম নেয়, দুনিয়ার কথা মুখে আনে না। বাকি অর্ধেকটা তাবারী জুড়ে দেন। তাঁর ব্যাখ্যায়, এই নগদ দুনিয়ায় যেমন পূর্ণ শুকরিয়া তাঁর প্রাপ্য, আখিরাতেও তেমনি। কারণ আকাশ ও পৃথিবীর সবার ওপর আজ যত নিয়ামত, সব তাঁরই কাছ থেকে, আর আখিরাতেও আসবে তাঁরই কাছ থেকে। তাই কাছের দুনিয়া আর দূরের আখিরাত, দুই জায়গাতেই প্রশংসা খাঁটিভাবে একমাত্র আল্লাহর। নিয়ামত সবই তাঁর দেওয়া, তাতে আর কেউ শরিক নেই।"
+          },
+          {
+            "en": "Al-Baghawi says the same in a line: as it is His in this world, since the blessings in both abodes are all from Him. Ibn Kathir reads the whole verse in that key. He begins: Allah tells of Himself that absolute praise is His in this world and the next, because He is the giver to the people of both, the owner of all of it and the judge over all of it, and he leans on 28:70, where the praise is His in the first and the last. On this clause itself he says: He is the One worshipped forever, praised for as long as time runs.",
+            "bn": "বাগাভী একই কথা বলেন এক লাইনে: দুনিয়ায় যেমন প্রশংসা তাঁর, আখিরাতেও তেমনি, কারণ দুই জগতের সব নিয়ামতই তাঁর কাছ থেকে। ইবন কাসীর গোটা আয়াতটিই এ সুরে পড়েন। তাঁর শুরুর কথা: আল্লাহ এখানে নিজের সম্পর্কে জানাচ্ছেন, দুনিয়া ও আখিরাতে নিঃশর্ত প্রশংসা তাঁরই। কারণ দুই জগতের মানুষকে দান করেন আল্লাহই, সবকিছুর মালিক তিনি, সবকিছুর ওপর ফয়সালাও তাঁর। এর সমর্থনে তিনি আনেন ২৮:৭০ আয়াত, যেখানে প্রথম ও শেষ, দুই জীবনেই প্রশংসা তাঁর। আর এ বাক্যটি সম্পর্কে তিনি বলেন: চিরকাল তাঁরই ইবাদত হবে, কালের শেষ সীমা পর্যন্ত তিনিই প্রশংসিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words the Garden Will Speak",
+          "bn": "জান্নাতবাসীর মুখের কথা"
+        },
+        "p": [
+          {
+            "en": "A second reading, which al-Baghawi and al-Qurtubi both introduce with qila, it is said, hears in the clause the praise that the people of the Garden themselves speak. Al-Baghawi cites two of their sentences: praise be to Allah, who has removed grief from us (35:34), and praise be to Allah, who has been true to us in His promise (39:74). Al-Qurtubi gives the second of these, and with a separate qila adds 10:10: and the last of their call will be, praise be to Allah, Lord of the worlds.",
+            "bn": "দ্বিতীয় একটি ব্যাখ্যা বাগাভী ও কুরতুবী দুজনেই আনেন কীলা, অর্থাৎ 'বলা হয়' কথাটি দিয়ে। এ ব্যাখ্যায় বাক্যটিতে শোনা যায় জান্নাতবাসীদের নিজেদের মুখের প্রশংসা। বাগাভী তাদের দুটি কথা উদ্ধৃত করেন: সমস্ত প্রশংসা আল্লাহর, যিনি আমাদের থেকে দুঃখ দূর করেছেন (৩৫:৩৪); আর সমস্ত প্রশংসা আল্লাহর, যিনি আমাদের প্রতি তাঁর ওয়াদা সত্য করেছেন (৩৯:৭৪)। কুরতুবী এর দ্বিতীয়টি আনেন, তারপর আলাদা আরেকটি 'বলা হয়' দিয়ে যোগ করেন ১০:১০ আয়াত: আর তাদের শেষ ডাক হবে, সমস্ত প্রশংসা আল্লাহর, যিনি সৃষ্টিকুলের রব।"
+          },
+          {
+            "en": "The two readings answer different questions. On the first, the clause is a statement about Allah: the praise is His there as it is His here. On the second, it is something His servants will say, in a wording the Qur'an has already recorded for them. Al-Baghawi gives the first in his own voice and the second as qila. Al-Qurtubi relays both of his readings as qila, then ends the passage with the line: He is praised in the Hereafter as He is praised in this world, and He owns the last as He owns the first.",
+            "bn": "দুই ব্যাখ্যা দুই ভিন্ন প্রশ্নের জবাব দেয়। প্রথমটিতে বাক্যটি আল্লাহ সম্পর্কে এক বিবরণ: এখানে যেমন প্রশংসা তাঁর, সেখানেও তেমনি। দ্বিতীয়টিতে এ হলো তাঁর বান্দাদের মুখের কথা, যার শব্দগুলো কুরআন আগেই তাদের জন্য লিখে রেখেছে। বাগাভী প্রথম ব্যাখ্যাটি দেন নিজের কথা হিসেবে, দ্বিতীয়টি 'বলা হয়' দিয়ে। কুরতুবী তাঁর দুটি ব্যাখ্যাই আনেন 'বলা হয়' দিয়ে, তারপর আলোচনা শেষ করেন এই বাক্যে: দুনিয়ায় যেমন তিনি প্রশংসিত, আখিরাতেও তিনিই প্রশংসিত; প্রথম জগতের যেমন তিনি মালিক, শেষ জগতেরও তিনিই মালিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise That Appears Only There",
+          "bn": "যে প্রশংসা প্রকাশ পাবে সেখানেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives a third angle. His is the praise in the Hereafter, he says, because there His praise and the commendation of Him come into view as they do not in this world. When Allah judges between all creatures, and they see what He has ruled, the perfection of His justice and His wisdom in it, they all praise Him for it. Then comes a sentence that is his and should be heard as his: even the people of punishment do not enter the Fire except with hearts full of His praise, knowing it is the outcome of their own deeds and that He is just in punishing them.",
+            "bn": "সা'দী তৃতীয় এক দিক থেকে দেখেন। তাঁর মতে আখিরাতে প্রশংসা তাঁর, কারণ সেখানে তাঁর প্রশংসা ও গুণগান এমনভাবে প্রকাশ পাবে, যেভাবে দুনিয়ায় পায় না। আল্লাহ যখন সমস্ত সৃষ্টির মধ্যে ফয়সালা করবেন, আর সবাই দেখবে তিনি কী রায় দিলেন, দেখবে তাঁর ইনসাফের পূর্ণতা আর তাতে নিহিত হিকমত, তখন সবাই এর জন্য তাঁর প্রশংসা করবে। এরপর তাঁর একটি বাক্য, যা তাঁর কথা হিসেবেই শোনা উচিত: এমনকি শাস্তিপ্রাপ্তরাও জাহান্নামে ঢুকবে অন্তর তাঁর প্রশংসায় ভরা অবস্থায়। তারা জানবে, এ তাদের নিজেদের আমলেরই ফল, আর তাদের শাস্তি দেওয়ার রায়ে তিনি ন্যায়বান।"
+          },
+          {
+            "en": "Of the abode of bliss and reward, as-Sa'di says that scriptural and rational evidence agree on how His praise appears there. Its people see blessing follow blessing, His good pouring down, His gifts wide, until no wish or desire is left in their hearts without their being given more than they wished; they are even given good that their hopes never reached and that never crossed their hearts. So what, he asks, do you suppose their praise of their Lord will be in such a state?",
+            "bn": "নিয়ামত ও প্রতিদানের ঘর জান্নাতে তাঁর প্রশংসা কীভাবে প্রকাশ পাবে, সে বিষয়ে সা'দী বলেন, শরীয়তের দলিল আর বুদ্ধির দলিল দুটোই এখানে একমত। জান্নাতবাসীরা দেখবে, একের পর এক নিয়ামত আসছে, তাঁর কল্যাণ ঝরছে অবিরাম, তাঁর দান অঢেল। শেষে তাদের অন্তরে এমন কোনো আকাঙ্ক্ষা বা ইচ্ছা বাকি থাকবে না, যার চেয়ে বেশি তাদের দেওয়া হয়নি। বরং তাদের এমন কল্যাণও দেওয়া হবে, যে পর্যন্ত তাদের আশা কখনো পৌঁছায়নি, যা কখনো মনেও আসেনি। তিনি প্রশ্ন রাখেন: এমন অবস্থায় রবের প্রতি তাদের প্রশংসা কেমন হবে, ভেবে দেখুন তো?"
+          },
+          {
+            "en": "He adds that in the Garden the hindrances that cut a person off from knowing Allah, loving Him and praising Him fade away, and that this becomes dearer to its people than every bliss and sweeter than every delight. When they see Allah and hear His speech as He addresses them, he says, it draws them away from every other bliss, and dhikr becomes for them like breath, continuous at all times. Add to this what appears to them at every moment of their Lord's greatness, majesty and beauty, and it calls from them praise in its fullest form.",
+            "bn": "তিনি আরও বলেন, জান্নাতে সেই সব বাধা মিলিয়ে যাবে, যা মানুষকে আল্লাহকে চেনা, তাঁকে ভালোবাসা আর তাঁর প্রশংসা করা থেকে আটকে রাখে। জান্নাতবাসীদের কাছে এটিই হবে সব নিয়ামতের চেয়ে প্রিয়, সব স্বাদের চেয়ে মধুর। তাঁর ভাষায়, যখন তারা আল্লাহকে দেখবে আর তাদের সম্বোধন করার সময় তাঁর কালাম শুনবে, তখন তা তাদের অন্য সব নিয়ামত ভুলিয়ে দেবে। আর জিকির তাদের জন্য হয়ে যাবে নিঃশ্বাসের মতো, সব সময় অবিরাম। এর সঙ্গে যোগ করুন প্রতিটি মুহূর্তে তাদের সামনে রবের মহিমা, প্রতাপ ও সৌন্দর্যের যা প্রকাশ পাবে। তাঁর মতে, এসব মিলেই তাদের প্রশংসা পূর্ণতায় পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wise in Command, Aware of Creation",
+          "bn": "আদেশে প্রজ্ঞাময়, সৃষ্টির খবর জানেন"
+        },
+        "p": [
+          {
+            "en": "The verse closes on two names: wa huwa l-hakimu l-khabir, and He is the Wise, the Aware. At-Tabari gives Qatada's gloss through his own chain: wise in His command, aware of His creation. Ibn Kathir reports through Malik that az-Zuhri said: aware of His creation, wise in His command. It is the same pair of glosses in reverse order, from two early authorities by two different routes. Al-Qurtubi and al-Muyassar give the same pairing in their own words: wise in His acts, aware of the affairs of His creation.",
+            "bn": "আয়াত শেষ হয় দুটি নামে: ওয়া হুয়াল হাকীমুল খাবীর, তিনিই প্রজ্ঞাময়, সব বিষয়ে অবহিত। তাবারী নিজের সনদে কাতাদার ব্যাখ্যা আনেন: তিনি তাঁর আদেশে প্রজ্ঞাময়, তাঁর সৃষ্টি সম্পর্কে অবহিত। ইবন কাসীর মালিকের সূত্রে যুহরীর কথা আনেন: তিনি তাঁর সৃষ্টি সম্পর্কে অবহিত, তাঁর আদেশে প্রজ্ঞাময়। একই জোড়া ব্যাখ্যা, শুধু ক্রমটা উল্টো, দুজন প্রাচীন আলিমের কাছ থেকে, দুই ভিন্ন সূত্রে। কুরতুবী আর মুয়াসসারও নিজ নিজ ভাষায় একই জোড় বাঁধেন: তিনি তাঁর কাজে প্রজ্ঞাময়, সৃষ্টির সব ব্যাপারে অবহিত।"
+          },
+          {
+            "en": "The fuller glosses open each name out. At-Tabari: wise in arranging His creation and in turning them about within His decree; aware of them and of what sets them right, of what they have done and what they will do, encompassing all of it. Ibn Kathir: wise in His words and acts, His law and His decree; aware, so that nothing hidden is hidden from Him and nothing is absent from Him. As-Sa'di: wise in His dominion and its management, wise in His command and prohibition; aware, acquainted with the secrets of matters and their hidden sides.",
+            "bn": "বিস্তারিত ব্যাখ্যায় প্রতিটি নাম আরও খুলে যায়। তাবারীর মতে, তিনি প্রজ্ঞাময় তাঁর সৃষ্টির ব্যবস্থাপনায়, আর নিজের নির্ধারণের ভেতরে তাদের এদিক-ওদিক চালানোয়। তিনি অবহিত তাদের সম্পর্কে, কিসে তাদের কল্যাণ সে সম্পর্কে, তারা কী করেছে আর কী করবে সে সম্পর্কেও; সবকিছুই তাঁর জ্ঞানের বেষ্টনে। ইবন কাসীরের মতে, তিনি প্রজ্ঞাময় তাঁর কথায় ও কাজে, তাঁর শরীয়তে ও তাকদীরে; আর এমন অবহিত যে কোনো গোপন বিষয় তাঁর কাছে গোপন নয়, কিছুই তাঁর অগোচরে নয়। সা'দীর মতে, তিনি প্রজ্ঞাময় তাঁর রাজত্ব ও পরিচালনায়, তাঁর আদেশ ও নিষেধে; আর অবহিত সব বিষয়ের ভেতরের রহস্য ও গোপন দিক সম্পর্কে।"
+          },
+          {
+            "en": "Set beside the rest of the verse, the two names round it off. It has said that He owns everything; al-hakim says the Owner manages what He owns with wisdom, and al-khabir that nothing in it escapes Him. Ibn Kathir's Arabic ends his gloss with wa li-hadha qal, and for this reason He said, and runs straight on into 34:2: He knows what penetrates into the earth and what emerges from it, and what descends from the heaven and what ascends therein.",
+            "bn": "আয়াতের বাকি অংশের পাশে রাখলে নাম দুটি বাক্যটিকে পূর্ণ করে। আয়াত বলেছে, সবকিছুর মালিক তিনি। আল-হাকীম জানায়, নিজের মালিকানার সবকিছু তিনি চালান প্রজ্ঞার সঙ্গে; আর আল-খাবীর জানায়, তার কোনো কিছুই তাঁর নজর এড়ায় না। ইবন কাসীরের আরবি ভাষ্য তাঁর ব্যাখ্যা শেষ করে ওয়া লিহাযা কাল, 'আর এ কারণেই তিনি বলেছেন' কথাটি দিয়ে, আর সোজা চলে যায় ৩৪:২ আয়াতে: তিনি জানেন যা ভূমিতে প্রবেশ করে আর যা তা থেকে বের হয়, যা আকাশ থেকে নামে আর যা তাতে ওঠে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Verse Asks Today",
+          "bn": "আজ আয়াতটি যা চায়"
+        },
+        "p": [
+          {
+            "en": "What does the verse ask of a reader now? First, an honest reckoning with ownership. Whatever we call ours sits inside a dominion that, on at-Tabari's reading, has no other owner, so our praise is that of people holding on trust. Second, as-Sa'di's two grounds. Bounty is easy to thank for; justice asks more. When a ruling we did not want falls on us, the praise owed is for a wisdom we may not yet see, acknowledged before it is understood.",
+            "bn": "আজকের পাঠকের কাছে আয়াতটি কী চায়? প্রথমত, মালিকানা নিয়ে সৎ হিসাব। আমরা যা কিছুকে নিজের বলি, তা এমন এক রাজত্বের ভেতরে, তাবারীর ব্যাখ্যায় যার আর কোনো মালিক নেই। তাই আমাদের প্রশংসা আমানতদারের প্রশংসা। দ্বিতীয়ত, সা'দীর দুই ভিত্তি। দানের জন্য শুকরিয়া সহজ, ইনসাফ চায় আরও বেশি। অপছন্দের কোনো ফয়সালা যখন আমাদের ওপর আসে, তখন প্রশংসা প্রাপ্য এমন হিকমতের জন্য, যা হয়তো এখনো চোখে পড়েনি। বোঝার আগেই তা স্বীকার করে নিতে হয়।"
+          },
+          {
+            "en": "Third, the clause about the Hereafter gives praise a future. On one reading it is His there as it is here; on another, the people of the Garden will speak it in words the Qur'an has already given them; on as-Sa'di's, it rises from all once His judgement is seen. Read any way, the tongue that says al-hamdu lillah today is practising a sentence that does not end with this life. The two closing names keep the practice steady: what we cannot see in His arrangement, al-Khabir sees, and what we cannot explain, al-Hakim has set in its place.",
+            "bn": "তৃতীয়ত, আখিরাতের বাক্যটি প্রশংসাকে একটা ভবিষ্যৎ দেয়। এক ব্যাখ্যায় সেখানেও প্রশংসা তাঁর, যেমন এখানে। আরেক ব্যাখ্যায় জান্নাতবাসীরা তা উচ্চারণ করবে সেই শব্দে, যা কুরআন আগেই তাদের দিয়ে রেখেছে। সা'দীর ব্যাখ্যায়, তাঁর ফয়সালা চোখের সামনে এলে সবার মুখ থেকেই তা উঠে আসবে। যেভাবেই পড়ি, আজ যে জিহ্বা আলহামদুলিল্লাহ বলে, সে এমন এক বাক্যের অনুশীলন করছে, যা এ জীবনে শেষ হয় না। আর শেষের নাম দুটি এ অনুশীলনকে স্থির রাখে: তাঁর ব্যবস্থার যা আমরা দেখি না, আল-খাবীর তা দেখেন; যা আমরা ব্যাখ্যা করতে পারি না, আল-হাকীম তা যথাস্থানে রেখেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "34:3": {
     "sections": [
       {

@@ -51689,6 +51689,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Remember the blessings Allah has already given you; since He alone creates and provides, worship Him alone, and ask what keeps turning your heart elsewhere.",
     "lessonBn": "আল্লাহ যে নিয়ামত ইতিমধ্যে দিয়েছেন তা স্মরণ করুন। সৃষ্টি ও রিযিক যেহেতু একা তাঁরই হাতে, ইবাদতও একা তাঁরই করুন, আর নিজেকে জিজ্ঞেস করুন, কী আপনার মনকে বারবার অন্যদিকে ফিরিয়ে নেয়।"
+  },
+  "34:1": {
+    "reflectionEn": "Before the surah tells a single story, it praises, and it gives the reason in the same breath: whatever is in the heavens and whatever is in the earth is His. Not most of it. Not His alongside another owner. So the house I live in, the body I move and the hour I am spending are all held inside His dominion. Then the verse looks ahead: His is the praise in the Hereafter too. The praise I give now is not a passing courtesy; it is a sentence that carries on past this life. The verse closes with two names, the Wise and the Aware. When something He has arranged makes no sense to me, which of the two have I forgotten?",
+    "reflectionBn": "কোনো কাহিনি শুরু করার আগেই সূরাটি প্রশংসা করে, আর সঙ্গে সঙ্গে কারণটাও জানিয়ে দেয়: আকাশে যা আছে, পৃথিবীতে যা আছে, সবই তাঁর। বেশির ভাগ নয়, সবটাই। অন্য কোনো মালিকের সঙ্গে ভাগাভাগিতেও নয়। তাহলে যে ঘরে আমি থাকি, যে শরীর নিয়ে চলি, যে সময়টুকু এখন কাটাচ্ছি, সবই তাঁর মালিকানার ভেতরে। এরপর আয়াত সামনে তাকায়: আখিরাতেও প্রশংসা তাঁরই। তাই আজ আমার মুখের প্রশংসা নিছক ভদ্রতা নয়। এ এমন এক কথা, যা এই জীবন পেরিয়েও চলতে থাকবে। আয়াত শেষ হয় দুটি নামে: তিনি প্রজ্ঞাময়, তিনি সব বিষয়ে অবহিত। তাঁর কোনো ব্যবস্থা যখন আমার বুঝে আসে না, তখন এ দুই নামের কোনটি আমি ভুলে বসি?",
+    "pointsEn": [
+      "What in my life do I quietly treat as mine alone, though the verse places everything in the heavens and the earth in His possession?",
+      "Do I praise Allah only for what He gives, or also for His justice in what I did not choose?",
+      "If His praise will be spoken in the Hereafter, what have I said today that I would be glad to go on saying there?",
+      "Where am I passing judgement on an arrangement whose hidden side only the Aware can see?",
+      "Is al-hamdu lillah on my tongue a habit of the lips, or a conclusion I have actually reached about Him?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন জিনিসটাকে আমি মনে মনে একান্ত নিজের বলে ধরে রেখেছি, অথচ আয়াত বলছে আকাশ ও পৃথিবীর সবকিছুর মালিক তিনি?",
+      "আমি কি শুধু তাঁর দানের জন্য আল্লাহর প্রশংসা করি, নাকি যা আমি বেছে নিইনি, তাতে তাঁর ইনসাফের জন্যও?",
+      "আখিরাতে যদি তাঁরই প্রশংসা উচ্চারিত হয়, তবে আজ আমি এমন কী বলেছি, যা সেখানেও খুশি মনে বলে যেতে চাইব?",
+      "কোন ব্যবস্থার বিচার আমি নিজেই করে বসছি, যার আড়ালের দিকটা কেবল সর্বজ্ঞ আল্লাহই দেখেন?",
+      "আমার মুখের আলহামদুলিল্লাহ কি নিছক অভ্যাসের বুলি, নাকি তাঁকে নিয়ে সত্যিই ভেবে পৌঁছানো এক সিদ্ধান্ত?"
+    ],
+    "lessonEn": "Everything in the heavens and the earth belongs to Allah; praise Him now for His bounty and His justice alike, as the praise that will be His in the Hereafter.",
+    "lessonBn": "আকাশ ও পৃথিবীর সবকিছু আল্লাহর; তাই তাঁর দান আর তাঁর ইনসাফ, দুয়ের জন্যই এখন থেকে তাঁর প্রশংসা করুন, যে প্রশংসা আখিরাতেও তাঁরই।"
   }
 };
 
