@@ -47753,6 +47753,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Build your defences with full care and strength, then credit their holding to Allah's mercy, remembering that every wall stands only for the time He has set.",
     "lessonBn": "নিজের সুরক্ষা পুরো যত্ন আর শক্তি দিয়ে গড়ুন, তারপর তা টিকে থাকার কৃতিত্ব দিন আল্লাহর রহমতকে। মনে রাখুন, প্রতিটি দেয়াল দাঁড়িয়ে থাকে কেবল তাঁর ঠিক করা সময় পর্যন্ত।"
+  },
+  "19:10": {
+    "reflectionEn": "He had already been told: a son, named Yahya, and his Lord had said it was easy for Him. Still he asked for a sign, the way someone who trusts a promise still longs to see its first trace. The sign he was given was a strange one. For three nights he would not be able to speak to people, though nothing at all was wrong with him. His tongue was held back from them and left free for his Lord. The good news turned into a season of remembrance. Asking for my heart to settle is not doubting the One who promised. But while I wait for what He has promised, do I fill the time with talk, or with Him?",
+    "reflectionBn": "সুসংবাদ তিনি আগেই পেয়ে গেছেন: একটি পুত্র, নাম ইয়াহইয়া। তাঁর রব এ-ও বলে দিয়েছেন, কাজটা তাঁর কাছে সহজ। তবু তিনি একটা চিহ্ন চাইলেন। ঠিক যেমন কেউ ওয়াদায় পুরো আস্থা রেখেও তার প্রথম আভাসটুকু দেখার জন্য ব্যাকুল থাকে। যে চিহ্ন এল, তা বড় অদ্ভুত। তিন রাত তিনি মানুষের সঙ্গে কথা বলতে পারবেন না, অথচ শরীরে কোনো রোগ নেই, কোনো ত্রুটি নেই। জিহ্বা আটকে গেল মানুষের জন্য, খোলা রইল রবের জন্য। সুসংবাদটাই হয়ে উঠল জিকিরের এক মৌসুম। হৃদয়কে স্থির করার জন্য চাওয়া মানে ওয়াদাকারীকে সন্দেহ করা নয়। কিন্তু তিনি যা দেবেন বলেছেন, তার অপেক্ষার সময়টা আমি কী দিয়ে ভরি? কথায়, নাকি তাঁকে দিয়ে?",
+    "pointsEn": [
+      "Which promise of Allah do I accept in my mind while my heart still waits to be settled about it?",
+      "When I ask Allah for reassurance, do I ask as one who doubts Him, or as one who longs to see what he already believes?",
+      "If my tongue were held from people for three days, how much of what I would lose would I actually miss?",
+      "What would change if I spent my waiting on Allah's promise remembering Him instead of talking about it?",
+      "Do I notice the signs He has already given me in my own life, or do I only keep asking for new ones?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন ওয়াদা আমি মাথায় মেনে নিয়েছি, অথচ হৃদয় সে ব্যাপারে এখনো স্থির হওয়ার অপেক্ষায় আছে?",
+      "আল্লাহর কাছে যখন মনের প্রশান্তি চাই, তখন কি সন্দেহ নিয়ে চাই? নাকি যা আগে থেকেই বিশ্বাস করি, তা চোখে দেখার আকুলতা নিয়ে?",
+      "তিন দিন যদি মানুষের সঙ্গে আমার কথা বন্ধ থাকত, তাতে যা হারাতাম তার কতটুকুর অভাব আমি সত্যিই টের পেতাম?",
+      "আল্লাহর ওয়াদার অপেক্ষার সময়টা যদি তা নিয়ে কথা না বলে তাঁর জিকিরে কাটাতাম, তাহলে কী বদলে যেত?",
+      "আমার নিজের জীবনে তিনি যেসব নিদর্শন আগেই দিয়েছেন, সেগুলো কি আমার চোখে পড়ে? নাকি আমি শুধু নতুন নতুন নিদর্শনই চেয়ে যাই?"
+    ],
+    "lessonEn": "Asking Allah to settle your heart is not doubting Him. When good news comes, give the waiting to remembrance: speak less to people and more to your Lord.",
+    "lessonBn": "হৃদয়ের প্রশান্তির জন্য আল্লাহর কাছে চাওয়া তাঁকে সন্দেহ করা নয়। সুসংবাদ এলে অপেক্ষার সময়টা জিকিরে দিন: মানুষের সঙ্গে কথা কমান, রবের সঙ্গে বাড়ান।"
   }
 };
 

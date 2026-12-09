@@ -467,6 +467,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asking After the Answer",
+          "bn": "উত্তর পাওয়ার পরেও চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Qala rabbi j'al li ayah: he said, My Lord, make for me a sign. The speaker is Zakariyya (AS), and the moment matters. He has prayed for an heir, received the good news of a boy named Yahya, asked in wonder how that could be, and been answered that it is easy for his Lord, who created him before when he was nothing. Only then does he ask for a sign. The reply follows at once: ayatuka alla tukallima n-nasa thalatha layalin sawiyya, your sign is that you will not speak to people for three nights, sound.",
+            "bn": "কালা রাব্বিজ‘আল লী আয়াহ: সে বলল, হে আমার রব, আমার জন্য একটি নিদর্শন ঠিক করে দিন। বক্তা যাকারিয়্যা (আঃ), আর মুহূর্তটা গুরুত্বপূর্ণ। তিনি উত্তরাধিকারী চেয়ে দোয়া করেছেন। ইয়াহইয়া নামের এক পুত্রের সুসংবাদ পেয়েছেন। বিস্ময়ে জিজ্ঞেস করেছেন, এ কীভাবে হবে। জবাব এসেছে, এ তাঁর রবের কাছে সহজ, যিনি তাঁকে আগেই সৃষ্টি করেছেন যখন তিনি কিছুই ছিলেন না। এতসবের পরে তিনি নিদর্শন চাইলেন। উত্তর এল সঙ্গে সঙ্গে: আয়াতুকা আল্লা তুকাল্লিমান নাসা সালাসা লায়ালিন সাবিয়্যা, তোমার নিদর্শন এই যে, তুমি সুস্থ থেকেও তিনটি রাত মানুষের সঙ্গে কথা বলবে না।"
+          },
+          {
+            "en": "Ayah here means a mark and a proof. Ibn Kathir glosses it as 'alama wa-dalil, a sign and an indication that what was promised has come into being. At-Tabari has 'alam wa-dalil, a marker and an indication of what the angels had announced of this boy, by Allah's command and message. Al-Qurtubi notes where the request falls: after the angels' good news, and after the words of 19:9, I created you before when you were nothing. The verse before this one asked how the gift could come; this one asks for something to see.",
+            "bn": "এখানে আয়াহ মানে আলামত ও প্রমাণ। ইবন কাসীর এর ব্যাখ্যা দেন আলামাহ ওয়া দালীল দিয়ে: যা ওয়াদা করা হয়েছে, তা যে বাস্তবে ঘটছে, তার চিহ্ন ও প্রমাণ। তাবারী লেখেন আলাম ওয়া দালীল। অর্থাৎ ফেরেশতারা আল্লাহর আদেশ ও বার্তা নিয়ে এই পুত্রের যে সুসংবাদ দিয়েছেন, তার নিশানা ও প্রমাণ। কুরতুবী খেয়াল করিয়ে দেন, চাওয়াটা কোথায় এসেছে। ফেরেশতাদের সুসংবাদের পরে, আর ১৯:৯ আয়াতের কথার পরে: আমি তোমাকে আগেই সৃষ্টি করেছি, যখন তুমি কিছুই ছিলে না। আগের আয়াতে প্রশ্ন ছিল দানটা কীভাবে আসবে। এ আয়াতে চাওয়া হচ্ছে চোখে দেখার মতো একটা কিছু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So the Heart Can Settle",
+          "bn": "হৃদয় যেন থিতু হয়"
+        },
+        "p": [
+          {
+            "en": "Why ask for a sign after so clear a promise? Ibn Kathir answers in Zakariyya's voice: so that my soul may settle and my heart be at ease with what You promised me. He then sets the request beside Ibrahim's in 2:260, My Lord, show me how You give life to the dead, and the reply, Do you not believe? Yes, but so that my heart may be at rest. At-Tabari gives the same aim in his gloss, so that my heart may be reassured by it. Al-Muyassar opens its line with it: Zakariyya said this as an increase in his reassurance.",
+            "bn": "এত স্পষ্ট ওয়াদার পরে আবার নিদর্শন কেন? ইবন কাসীর উত্তর দেন যাকারিয়্যা (আঃ)-এর জবানিতে: যাতে আমার মন স্থির হয়, আর আপনি যে ওয়াদা করেছেন তাতে আমার হৃদয় প্রশান্তি পায়। তারপর তিনি এই চাওয়াকে পাশে রাখেন ২:২৬০ আয়াতে ইবরাহীম (আঃ)-এর চাওয়ার সঙ্গে: হে আমার রব, আমাকে দেখান আপনি কীভাবে মৃতকে জীবিত করেন। প্রশ্ন এল, তুমি কি ঈমান আনোনি? তিনি বললেন, অবশ্যই, তবে যাতে আমার হৃদয় প্রশান্ত হয়। তাবারীও তাঁর ব্যাখ্যায় একই উদ্দেশ্যের কথা বলেন: যাতে এতে আমার হৃদয় নিশ্চিন্ত হয়। মুয়াসসারের প্রথম কথাও এটাই: যাকারিয়্যা (আঃ) এ কথা বলেছিলেন নিজের প্রশান্তি আরও বাড়াতে।"
+          },
+          {
+            "en": "As-Sa'di says it most directly: this is not doubt in Allah's news. It is, he writes, like what al-Khalil said, and Zakariyya sought an increase in knowledge, reaching 'ayn al-yaqin, the certainty of seeing, after 'ilm al-yaqin, the certainty of knowing. Allah granted his request, as-Sa'di adds, out of mercy to him. Al-Qurtubi uses the same word as al-Muyassar, ziyadat tuma'nina, more reassurance. On this reading a person can be certain of a thing and still long to see it, and the request belongs to that longing, not to any wavering.",
+            "bn": "সা'দী কথাটা বলেন সবচেয়ে সোজাসুজি: এটা আল্লাহর খবরে সন্দেহ নয়। তাঁর ভাষায়, এ হলো খলীল ইবরাহীম (আঃ)-এর সেই কথার মতো। যাকারিয়্যা (আঃ) জ্ঞান আরও বাড়াতে চেয়েছিলেন। ইলমুল ইয়াকীন, অর্থাৎ জেনে নিশ্চিত হওয়ার পরে, আইনুল ইয়াকীন, অর্থাৎ দেখে নিশ্চিত হওয়ার স্তরে পৌঁছাতে চেয়েছিলেন। সা'দী যোগ করেন, আল্লাহ তাঁর প্রতি রহম করে তাঁর চাওয়া পূরণ করলেন। কুরতুবীও মুয়াসসারের মতো একই শব্দ ব্যবহার করেন: যিয়াদাতু তুমানীনাহ, প্রশান্তির আরও বৃদ্ধি। এ ব্যাখ্যা অনুযায়ী, কোনো বিষয়ে নিশ্চিত থেকেও মানুষ তা চোখে দেখতে চাইতে পারে। এ চাওয়া সেই আকুলতা থেকেই, কোনো দোদুল্যমানতা থেকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sign Pointing to What",
+          "bn": "নিদর্শনটা কিসের"
+        },
+        "p": [
+          {
+            "en": "The commentators name what the sign was to point to in slightly different terms. Al-Baghawi has Zakariyya ask for an indication of his wife's pregnancy, and al-Qurtubi likewise says he sought a sign of her conception. Ma'arif al-Qur'an calls what followed a miracle and a sign from Allah about his wife's pregnancy. Ibn Kathir keeps it general: a sign of the coming into being of what Allah had promised. Wahb ibn Munabbih, in a report at-Tabari carries through Ibn Ishaq, says the three days were what Allah made a sign confirming the gift He had promised him.",
+            "bn": "নিদর্শনটা কিসের দিকে ইশারা করবে, তাফসীরকারেরা তা বলেন একটু ভিন্ন ভিন্ন ভাষায়। বাগাভীর বর্ণনায় যাকারিয়্যা (আঃ) চেয়েছিলেন স্ত্রীর গর্ভধারণের আলামত। কুরতুবীও বলেন, তিনি স্ত্রীর গর্ভসঞ্চারের নিদর্শন চেয়েছিলেন। মাআরিফুল কুরআন পরের ঘটনাকে বলে মুজিযা, আর স্ত্রীর গর্ভধারণ সম্পর্কে আল্লাহর পক্ষ থেকে এক নিদর্শন। ইবন কাসীর কথাটা রাখেন সাধারণভাবে: আল্লাহ যা ওয়াদা করেছেন তা ঘটছে, তার নিদর্শন। তাবারী ইবন ইসহাকের সূত্রে ওয়াহব ইবন মুনাব্বিহের একটি বর্ণনা আনেন। সেখানে ওয়াহব বলেন, ওই তিনটি দিনকেই আল্লাহ নিদর্শন বানিয়েছিলেন, তিনি যে সন্তান দানের ওয়াদা করেছিলেন তার সত্যতার প্রমাণ হিসেবে।"
+          },
+          {
+            "en": "Al-Qurtubi gives the request a warm reading: complete the blessing by giving me a sign, and that sign would itself be a further blessing and an honour, ziyadat ni'ma wa-karama. At-Tabari, after his own gloss, cites two early voices. Ibn Zayd says Zakariyya asked, Make for me a sign that this is from You. As-Suddi has him say, My Lord, if this voice is from You, then make a sign for me. Both phrase the request around the source of the news he had heard, not around whether Allah could do what He had said.",
+            "bn": "কুরতুবী চাওয়াটাকে পড়েন উষ্ণ দৃষ্টিতে: একটি নিদর্শন দিয়ে আমার প্রতি নিয়ামত পূর্ণ করুন। আর সেই নিদর্শন নিজেই হবে বাড়তি নিয়ামত ও সম্মান, যিয়াদাতু নি‘মাতিন ওয়া কারামাহ। তাবারী নিজের ব্যাখ্যার পরে প্রথম যুগের দুজনের কথা আনেন। ইবন যায়দ বলেন, যাকারিয়্যা (আঃ) চেয়েছিলেন: আমাকে এমন নিদর্শন দিন, যাতে বুঝি এটা আপনার পক্ষ থেকে। সুদ্দীর বর্ণনায় তিনি বলেন: হে রব, এই আওয়াজ যদি আপনার পক্ষ থেকে হয়, তবে আমার জন্য একটি নিদর্শন ঠিক করে দিন। দুজনের কথাতেই প্রশ্নটা খবরের উৎস নিয়ে, যা তিনি শুনেছিলেন। আল্লাহ যা বলেছেন তা করতে পারেন কি না, সে প্রশ্ন সেখানে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Lines Kept as Theirs",
+          "bn": "দুটি মত, যার যার নামে"
+        },
+        "p": [
+          {
+            "en": "Two further readings exist, and they are reported here as their owners' words. Al-Qurtubi relates, under the formula it is said, that Zakariyya sought a sign showing that the good news of Yahya was from Allah and not from Satan, because Iblis had put that thought to him. He names ad-Dahhak for it and says it is the sense of as-Suddi's words too. Then he objects: fihi nazar, this is open to question, because Allah has told us that the angels called him, as Surat Al 'Imran has already related.",
+            "bn": "আরও দুটি ব্যাখ্যা আছে। সেগুলো এখানে আনা হচ্ছে যাঁদের কথা, তাঁদের নামেই। কুরতুবী 'বলা হয়' শব্দে একটি মত বর্ণনা করেন: যাকারিয়্যা (আঃ) এমন নিদর্শন চেয়েছিলেন, যাতে বোঝা যায় ইয়াহইয়ার সুসংবাদ আল্লাহর পক্ষ থেকে, শয়তানের পক্ষ থেকে নয়। কারণ ইবলিস তাঁর মনে এমন ধারণা জাগিয়েছিল। কুরতুবী এ মত যাহহাকের নামে আনেন এবং বলেন, সুদ্দীর কথার অর্থও এটাই। তারপর তিনি আপত্তি তোলেন: ফীহি নাযার, এতে প্রশ্ন আছে। কারণ আল্লাহ নিজেই জানিয়েছেন, ফেরেশতারা তাঁকে ডেকেছিলেন, যেমনটা সূরা আলে ইমরানে আগেই বলা হয়েছে।"
+          },
+          {
+            "en": "The second is Qatada's, in at-Tabari. After glossing sawiyya as without harm or muteness, Qatada says Zakariyya was penalised with this only because he asked for a sign after the angels had spoken to him face to face, and his tongue was taken so that he could only gesture. That is Qatada's view as at-Tabari carries it. The other commentaries fetched for this verse read the request as a search for reassurance, and as-Sa'di and al-Qurtubi speak of the sign itself as an answer given in mercy and an added honour.",
+            "bn": "দ্বিতীয় মতটি কাতাদার, তাবারীর বর্ণনায়। সাবিয়্যার অর্থ কোনো ক্ষতি ও বোবামি ছাড়া বলে ব্যাখ্যা করার পর কাতাদা বলেন, ফেরেশতারা মুখোমুখি কথা বলার পরেও নিদর্শন চাওয়ায় তাঁকে এর মাধ্যমে শাস্তি দেওয়া হয়েছিল। তাঁর জিহ্বা ধরে রাখা হলো, ফলে তিনি কেবল ইশারাই করতে পারতেন। এটা কাতাদার মত, তাবারী যেভাবে এনেছেন। এ আয়াতের জন্য সংগৃহীত বাকি তাফসীরগুলো চাওয়াটাকে পড়ে প্রশান্তির খোঁজ হিসেবে। আর সা'দী ও কুরতুবী নিদর্শনটাকেই বলেন রহমত থেকে দেওয়া জবাব এবং বাড়তি সম্মান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held Tongue, Healthy Body",
+          "bn": "জিহ্বা বাঁধা, দেহ সুস্থ"
+        },
+        "p": [
+          {
+            "en": "Then the sign itself, and with it the verse's one real dispute: the last word, sawiyya. On the first reading it describes Zakariyya. At-Tabari paraphrases: while you are sound and healthy, with no defect of muteness or illness keeping you from speech, and he adds that the people of interpretation said the same. Ibn Kathir: your tongue held back from speech for three nights while you are healthy and sound, without illness or defect. Al-Baghawi: healthy and whole, with no harm and no muteness. Al-Muyassar: unable to speak to people, though healthy and well.",
+            "bn": "এবার নিদর্শনটি, আর তার সঙ্গে আয়াতের একমাত্র আসল মতভেদ: শেষ শব্দ সাবিয়্যা। প্রথম ব্যাখ্যায় শব্দটি যাকারিয়্যা (আঃ)-এর অবস্থা বোঝায়। তাবারী অর্থ করেন: তুমি থাকবে সুস্থ, নিখুঁত। বোবামি বা রোগের এমন কোনো ত্রুটি থাকবে না, যা তোমাকে কথা বলতে বাধা দেয়। তিনি যোগ করেন, তাফসীরবিদেরাও এ কথাই বলেছেন। ইবন কাসীর বলেন: তিনটি রাত তোমার জিহ্বা কথা থেকে আটকে থাকবে, অথচ তুমি থাকবে সুস্থ-সবল, কোনো রোগ বা দোষ ছাড়াই। বাগাভীর ভাষায়: সুস্থ ও অক্ষত, কোনো ক্ষতি নেই, বোবামিও নেই। মুয়াসসার বলে: মানুষের সঙ্গে কথা বলতে পারবে না, যদিও থাকবে সুস্থ ও নিরাপদ।"
+          },
+          {
+            "en": "At-Tabari lists the early names behind this. Ibn 'Abbas, in one chain: his tongue was held without illness; in another: without muteness. Mujahid: no illness keeps you from speaking. 'Ikrima: sound, without muteness. Qatada: without harm or muteness. Wahb ibn Munabbih: Allah took hold of his tongue without any ill. As-Suddi: without muteness, except by sign. Ibn Kathir names most of the same and adds Malik from Zayd ibn Aslam: sawiyya means without muteness. Ma'arif al-Qur'an says the word was added to show the loss of speech came from no illness.",
+            "bn": "এ মতের পেছনে প্রথম যুগের যাঁরা আছেন, তাবারী তাঁদের নাম গুনিয়ে দেন। ইবন আব্বাস (রাঃ) এক সূত্রে বলেন: রোগ ছাড়াই তাঁর জিহ্বা আটকে গিয়েছিল। আরেক সূত্রে: বোবামি ছাড়াই। মুজাহিদ: কোনো রোগ তোমাকে কথা বলা থেকে আটকাবে না। ইকরিমা: সুস্থ, বোবামি ছাড়া। কাতাদা: কোনো ক্ষতি বা বোবামি ছাড়া। ওয়াহব ইবন মুনাব্বিহ: কোনো অসুখ ছাড়াই আল্লাহ তাঁর জিহ্বা ধরে রাখলেন। সুদ্দী: বোবামি ছাড়া, তবে ইশারা চলবে। ইবন কাসীর প্রায় একই নামগুলো আনেন, সঙ্গে যোগ করেন মালিকের সূত্রে যায়দ ইবন আসলামের কথা: সাবিয়্যা মানে বোবামি ছাড়া। মাআরিফুল কুরআন বলে, শব্দটি যোগ হয়েছে এটা বোঝাতে যে কথা হারানোর পেছনে কোনো রোগ ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Three Nights in a Row",
+          "bn": "নাকি পরপর তিন রাত"
+        },
+        "p": [
+          {
+            "en": "The second reading moves the word from the man to the nights. At-Tabari introduces it as the view of others: sawiyy is a description of the days, and the meaning is, your sign is that you will not speak to people for three consecutive nights. He gives it from Ibn 'Abbas through a separate family chain. Ibn Kathir reports the same from Ibn 'Abbas through al-'Awfi: three nights sawiyya, that is, consecutive. Al-Baghawi lists it with the formula it is said. So Ibn 'Abbas stands behind both readings, through different chains of transmission.",
+            "bn": "দ্বিতীয় ব্যাখ্যা শব্দটিকে মানুষ থেকে সরিয়ে রাতের সঙ্গে জুড়ে দেয়। তাবারী একে আনেন অন্যদের মত হিসেবে: সাবিয়্য হলো দিনগুলোর বিশেষণ। তখন অর্থ দাঁড়ায়, তোমার নিদর্শন এই যে, তুমি পরপর তিনটি রাত মানুষের সঙ্গে কথা বলবে না। তিনি এটা আনেন ইবন আব্বাস (রাঃ) থেকে, আলাদা একটি পারিবারিক সূত্রে। ইবন কাসীর একই কথা আনেন আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে: সালাসা লায়ালিন সাবিয়্যা, অর্থাৎ একটানা তিনটি রাত। বাগাভী এটাকে উল্লেখ করেন 'বলা হয়' শব্দে। ফলে দুটি ব্যাখ্যার পেছনেই আছেন ইবন আব্বাস (রাঃ), ভিন্ন ভিন্ন বর্ণনাসূত্রে।"
+          },
+          {
+            "en": "The commentators who weigh the two give the first the preference. Ibn Kathir says the first statement, reported from Ibn 'Abbas and from the majority, is sounder, and he supports it from 3:41. Al-Baghawi closes his note with the same verdict: the first is sounder. At-Tabari writes the first reading into his own paraphrase and says the people of interpretation held it, before setting out the second as the view of others. That preference belongs to them. Either way the shape of the sign is the same: three nights in which he could not address people.",
+            "bn": "যাঁরা দুটি মত মিলিয়ে দেখেছেন, তাঁরা প্রথমটিকে অগ্রাধিকার দেন। ইবন কাসীর বলেন, ইবন আব্বাস (রাঃ) ও অধিকাংশ আলিম থেকে বর্ণিত প্রথম মতটিই বেশি সঠিক। এর সমর্থনে তিনি ৩:৪১ আয়াত আনেন। বাগাভীও নিজের টীকা শেষ করেন একই রায়ে: প্রথমটিই বেশি সঠিক। তাবারী প্রথম ব্যাখ্যাটি নিজের অর্থ বর্ণনার মধ্যেই রেখেছেন। তিনি বলেন, তাফসীরবিদেরা এ মতই পোষণ করেছেন, তারপর দ্বিতীয়টিকে আনেন অন্যদের মত হিসেবে। এই অগ্রাধিকার তাঁদের রায়। যে মতই নেওয়া হোক, নিদর্শনের চেহারা একই থাকে: তিনটি রাত তিনি মানুষের সঙ্গে কথা বলতে পারেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nights Here, Days in Al 'Imran",
+          "bn": "এখানে রাত, আলে ইমরানে দিন"
+        },
+        "p": [
+          {
+            "en": "Surat Al 'Imran tells the same sign in 3:41: thalathata ayyamin illa ramza, three days except by gesture. Here it is three nights. As-Sa'di says the meaning is one: the Qur'an sometimes expresses it with nights and sometimes with days, and both come to the same. Al-Muyassar writes three nights and their days. Ibn Kathir reads the two verses together and draws the conclusion: this is proof that he did not speak to people during these three nights and their days, except by gesture. As-Suddi, in at-Tabari, says his tongue was held three days and three nights.",
+            "bn": "সূরা আলে ইমরানের ৩:৪১ আয়াতে একই নিদর্শনের কথা আছে: সালাসাতা আইয়ামিন ইল্লা রামযা, ইশারা ছাড়া তিনটি দিন। এখানে বলা হয়েছে তিনটি রাত। সা'দী বলেন, অর্থ একটাই। কুরআন কখনো রাত দিয়ে প্রকাশ করে, কখনো দিন দিয়ে, আর দুটোর ফল একই। মুয়াসসার লেখে: তিনটি রাত ও সেগুলোর দিন। ইবন কাসীর দুটি আয়াত পাশাপাশি পড়ে সিদ্ধান্ত টানেন: এ থেকে প্রমাণ হয়, এই তিনটি রাত ও তার দিনগুলোতে তিনি ইশারা ছাড়া মানুষের সঙ্গে কথা বলেননি। তাবারীর বর্ণনায় সুদ্দী বলেন, তিনটি দিন ও তিনটি রাত তাঁর জিহ্বা আটকে ছিল।"
+          },
+          {
+            "en": "Al-Qurtubi, for his part, does not repeat himself: the explanation, he says, was given under Al 'Imran, so there is no point in going over it again. As-Sa'di dwells on what kind of sign it was. He counts it among the wondrous signs: to be kept from speech for three days and unable to speak, without muteness or defect, sound with nothing lacking, is among the proofs of Allah's power that break through the ordinary course of things. How Zakariyya then came out to his people and signalled to them is the subject of 19:11.",
+            "bn": "কুরতুবী অবশ্য এখানে পুনরাবৃত্তি করেন না। তিনি বলেন, সূরা আলে ইমরানে এর ব্যাখ্যা দেওয়া হয়ে গেছে, তাই আবার বলার কোনো অর্থ নেই। সা'দী থামেন নিদর্শনটির ধরন নিয়ে। তিনি একে গণ্য করেন বিস্ময়কর নিদর্শনগুলোর একটি হিসেবে। তিনটি দিন কথা থেকে আটকে থাকা, কথা বলতে অক্ষম হওয়া, অথচ বোবামি বা কোনো ত্রুটি নেই, পুরোপুরি সুস্থ, কোনো কমতি নেই। তাঁর মতে এ হলো আল্লাহর সেই কুদরতের প্রমাণ, যা চিরাচরিত নিয়ম ভেঙে দেয়। এরপর যাকারিয়্যা (আঃ) কীভাবে নিজের কওমের কাছে বেরিয়ে এসে ইশারা করলেন, সে কথা ১৯:১১ আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Silent to People, Not to Allah",
+          "bn": "মানুষের কাছে চুপ, রবের কাছে নয়"
+        },
+        "p": [
+          {
+            "en": "What exactly was held back? As-Sa'di draws the line clearly. Zakariyya was kept from the speech that concerns human beings and addressing them; glorification, tahlil, remembrance and the like were not withheld from him. That, he says, is why the other verse adds, and remember your Lord much and glorify Him in the evening and the morning (3:41). Al-Baghawi, citing what is told in the story, says he could not talk with people, but when he wished to remember Allah his tongue was set free. Ma'arif al-Qur'an says that throughout the three days he could utter words of prayer and supplication.",
+            "bn": "ঠিক কী আটকে রাখা হয়েছিল? সা'দী সীমারেখাটা স্পষ্ট করে টানেন। যাকারিয়্যা (আঃ)-কে বিরত রাখা হয়েছিল মানুষের সঙ্গে সম্পর্কিত কথা আর তাদের সম্বোধন করা থেকে। তাসবীহ, তাহলীল, জিকির ও এ জাতীয় কিছুতে তাঁর কোনো বাধা ছিল না। সা'দী বলেন, এ জন্যই অন্য আয়াতে যোগ হয়েছে: আর তোমার রবকে বেশি বেশি স্মরণ করো এবং সন্ধ্যা ও সকালে তাঁর তাসবীহ পাঠ করো (৩:৪১)। বাগাভী কাহিনিতে যা বলা হয় তার বরাতে লেখেন, তিনি মানুষের সঙ্গে কথা বলতে পারতেন না, কিন্তু আল্লাহর জিকির করতে চাইলে জিহ্বা খুলে যেত। মাআরিফুল কুরআন বলে, পুরো তিনটি দিন তিনি দোয়া ও মুনাজাতের শব্দ উচ্চারণ করতে পারতেন।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, describes the same days: his tongue was held so that he could not speak to anyone, and all the while he glorified Allah and read the Torah and the Injil, and when he wanted to speak to people he could not. That wording is Ibn Zayd's, and nothing here rests on its detail. Ibn Kathir quotes him briefly: he would recite and glorify, but could not speak to his people except by gesture. As-Sa'di ends on the outcome: his heart was reassured, he rejoiced at the great good news, and he answered the command to give thanks with worship and remembrance, keeping to his prayer chamber.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দও সেই দিনগুলোর কথা বলেন। তাঁর জিহ্বা আটকে রাখা হয়েছিল, তিনি কারও সঙ্গে কথা বলতে পারতেন না। অথচ সারাক্ষণ তিনি তাসবীহ করতেন, তাওরাত ও ইনজীল পড়তেন। মানুষের সঙ্গে কথা বলতে চাইলে পারতেন না। এ ভাষা ইবন যায়দের, আর এখানে কোনো কথা এর খুঁটিনাটির উপর দাঁড় করানো হয়নি। ইবন কাসীর তাঁর কথা আনেন সংক্ষেপে: তিনি তিলাওয়াত ও তাসবীহ করতেন, কিন্তু ইশারা ছাড়া নিজের কওমের সঙ্গে কথা বলতে পারতেন না। সা'দী শেষ করেন পরিণতির কথায়। তাঁর হৃদয় প্রশান্ত হলো, মহান সুসংবাদে তিনি আনন্দিত হলেন। শোকর আদায়ের আদেশ তিনি পালন করলেন ইবাদত ও জিকির দিয়ে, মিহরাবে নিজেকে আটকে রেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mercy Inside the Silence",
+          "bn": "নীরবতার ভেতরে রহমত"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, so no report from the Prophet ﷺ is built on here. What the verse gives instead is a pattern. A servant who has already accepted a promise asks for his heart to be settled about it. Ibn Kathir and as-Sa'di both set the request beside Ibrahim's, and as-Sa'di states outright that it was not doubt. The answer, as al-Qurtubi and as-Sa'di describe it, was itself a gift: an added honour in the one's words, a request granted in mercy in the other's.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীরে এর সঙ্গে যুক্ত কোনো হাদীস নেই। তাই নবী ﷺ-এর কোনো বর্ণনার উপর এখানে কিছু দাঁড় করানো হয়নি। আয়াতটি বরং একটা ধরন দেখায়। যে বান্দা ওয়াদা আগেই মেনে নিয়েছে, সে চায় তার হৃদয়টা এ ব্যাপারে থিতু হোক। ইবন কাসীর ও সা'দী দুজনেই এই চাওয়াকে রাখেন ইবরাহীম (আঃ)-এর চাওয়ার পাশে। আর সা'দী পরিষ্কার বলে দেন, এটা সন্দেহ ছিল না। কুরতুবী ও সা'দীর বর্ণনায় জবাবটাও ছিল এক উপহার। একজনের ভাষায় বাড়তি সম্মান, আরেকজনের ভাষায় রহমত থেকে পূরণ করা চাওয়া।"
+          },
+          {
+            "en": "For the reader, two things follow. Asking Allah to steady the heart about something He has promised sits within the manners of the prophets, as these commentators read the request. And the form of the sign carries its own reminder: the tongue was closed to people and left open to its Lord. Someone waiting on a hoped-for good can take a smaller share of the same, with less talk about the hope and more remembrance of the One who gives it. The verse commands no one to fall silent. It shows what one prophet's three nights were filled with.",
+            "bn": "পাঠকের জন্য এখান থেকে দুটি কথা আসে। আল্লাহ যা ওয়াদা করেছেন, সে বিষয়ে হৃদয় স্থির করে দেওয়ার জন্য তাঁর কাছে চাওয়া নবীদের আদবের ভেতরেই পড়ে, এই তাফসীরকারেরা চাওয়াটাকে যেভাবে পড়েছেন সে অনুযায়ী। আর নিদর্শনের চেহারাতেই আছে এক স্মরণিকা। জিহ্বা বন্ধ হলো মানুষের জন্য, খোলা রইল রবের জন্য। কোনো কল্যাণের আশায় যিনি অপেক্ষা করছেন, তিনিও এর ছোট্ট একটা অংশ নিতে পারেন। আশা নিয়ে কথা কম, আর যিনি দেন তাঁর জিকির বেশি। আয়াতটি কাউকে চুপ থাকার হুকুম দেয় না। এক নবীর তিনটি রাত কী দিয়ে ভরা ছিল, শুধু সেটুকু দেখায়।"
+          }
+        ]
+      }
+    ]
+  },
   "19:11": {
     "sections": [
       {
