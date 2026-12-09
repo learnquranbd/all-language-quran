@@ -50531,6 +50531,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Describe what you see truly and fairly, giving even those you disagree with their due, and let no throne, however great, become your measure of what is right.",
     "lessonBn": "যা দেখেন তা সত্যভাবে, ন্যায্যভাবে বলুন। যার সঙ্গে মতের অমিল, তারও প্রাপ্য স্বীকার করুন। আর কোনো সিংহাসন যত বড়ই হোক, তাকে ন্যায়-অন্যায়ের মাপকাঠি বানাবেন না।"
+  },
+  "27:50": {
+    "reflectionEn": "Nine men met in secret, swore an oath and fixed a night. Their plan was careful: strike in the dark, deny it by day, and keep it hidden even from their own people. Seven Arabic words answer it: they plotted a plot, and We planned a plan, while they did not perceive. The same word stands on both sides, yet the two are nothing alike. Theirs was treachery against a man who did not know; His was the answer to it, unseen by the very men who thought they saw everything. The verse speaks to two readers. To the one being schemed against it says: you are not the only one awake tonight. To the one tempted to scheme it says: you are watched more closely than you watch.",
+    "reflectionBn": "নয়জন লোক গোপনে বসল, শপথ নিল, রাত ঠিক করল। পরিকল্পনা ছিল নিখুঁত: অন্ধকারে আঘাত হানবে, দিনের আলোয় অস্বীকার করবে, আর পুরো ব্যাপারটা নিজেদের লোকদের কাছ থেকেও লুকিয়ে রাখবে। এর জবাব এসেছে মাত্র সাতটি আরবি শব্দে: তারা এক চক্রান্ত করল, আর আমিও এক কৌশল করলাম, অথচ তারা টেরও পেল না। দুই দিকে একই শব্দ, কিন্তু দুটোর মধ্যে কোনো মিল নেই। তাদেরটা ছিল এমন এক মানুষের বিরুদ্ধে বিশ্বাসঘাতকতা, যিনি কিছুই জানতেন না। আল্লাহরটা ছিল তার জবাব, আর যারা ভাবছিল সবকিছু তাদের চোখের সামনে, ঠিক তারাই সেটা দেখতে পেল না। আয়াতটি দুই রকম পাঠকের সঙ্গে কথা বলে। যার বিরুদ্ধে চক্রান্ত চলছে, তাকে বলে: আজ রাতে আপনি একা জেগে নেই। আর যার মনে চক্রান্তের লোভ জাগে, তাকে বলে: আপনি যতটা নজর রাখেন, তার চেয়ে অনেক বেশি নজরে আছেন আপনি নিজে।",
+    "pointsEn": [
+      "Is there a plan I am keeping from the very people who would stop me if they knew, and what does that secrecy say about it?",
+      "When I feel outmanoeuvred by someone's scheming, do I remember that nothing they hide is hidden from Allah?",
+      "Where am I most confident that no one can see me, and how would I act there if I truly believed I was seen?",
+      "Have I taken the absence of consequences as a sign that Allah is pleased with what I am doing?",
+      "Who near me is being wronged quietly, and could I be the one who stands in front of them?"
+    ],
+    "pointsBn": [
+      "এমন কোনো পরিকল্পনা কি আমার আছে, যা জানলে কাছের মানুষেরাই আমাকে থামিয়ে দিত বলে আমি তাদের কাছ থেকে লুকিয়ে রাখি? এই লুকোচুরি পরিকল্পনাটা সম্পর্কে কী বলে?",
+      "কারও চক্রান্তে যখন নিজেকে কোণঠাসা মনে হয়, তখন কি মনে রাখি যে তারা যা লুকায়, আল্লাহর কাছে তার কিছুই লুকানো নেই?",
+      "কোথায় আমি সবচেয়ে বেশি নিশ্চিত থাকি যে কেউ আমাকে দেখছে না? সত্যিই যদি বিশ্বাস করতাম যে আমাকে দেখা হচ্ছে, সেখানে আমি কেমন আচরণ করতাম?",
+      "কোনো কাজের মন্দ ফল এখনো আসেনি বলে কি ধরে নিয়েছি যে আল্লাহ আমার কাজে খুশি?",
+      "আমার আশেপাশে কে নীরবে অন্যায়ের শিকার হচ্ছে? আমি কি তার সামনে গিয়ে দাঁড়াতে পারি?"
+    ],
+    "lessonEn": "No scheme is hidden from Allah: the one who plots in secret is the one truly unaware. Never plot against another, and never despair when others plot against you.",
+    "lessonBn": "আল্লাহর কাছে কোনো চক্রান্তই গোপন নয়। গোপনে যে চক্রান্ত করে, আসলে বেখবর সে নিজেই। কারও বিরুদ্ধে কখনো চক্রান্ত করবেন না, আর অন্যরা আপনার বিরুদ্ধে চক্রান্ত করলে হতাশ হবেন না।"
   }
 };
 

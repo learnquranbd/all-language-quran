@@ -3539,6 +3539,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words Against an Oath",
+          "bn": "শপথের জবাবে সাতটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "The nine men of Thamud have just sworn their oath by Allah in 27:49: to fall on Salih (AS) and his household by night, then meet his kin with a careful denial. The next verse does not narrate that night. It answers the oath in seven Arabic words, half the length of the verse that carries it: wa-makaru makran wa-makarna makran wa-hum la yash'uruna, and they plotted a plot, and We planned a plan, while they did not perceive.",
+            "bn": "২৭:৪৯ আয়াতে সামূদের নয়জন লোক সবে আল্লাহর নামে শপথ নিয়েছে: রাতের আঁধারে সালিহ (আঃ) আর তাঁর পরিবারের উপর হামলা করবে, তারপর তাঁর আত্মীয়দের সামনে সাজানো অস্বীকৃতি নিয়ে দাঁড়াবে। পরের আয়াত সেই রাতের ঘটনা শোনায় না। শপথের জবাব দেয় মাত্র সাতটি আরবি শব্দে, শপথের আয়াতটির ঠিক অর্ধেক দৈর্ঘ্যে: ওয়া মাকারু মাকরান ওয়া মাকারনা মাকরান ওয়া হুম লা ইয়াশউরূন। তারা এক চক্রান্ত করল, আর আমিও এক কৌশল করলাম, অথচ তারা টেরও পেল না।"
+          },
+          {
+            "en": "The verse turns on a single verb used twice. Makaru, they plotted, and makarna, We planned, come from the same root, each followed by its own makran. A translation usually needs two words, plot and plan, where the Arabic repeats the same word, and the commentators spend their effort on what makes the two sides different. The verb also changes its speaker, from they to We: the nine had talked at length in the verse before, and now Allah speaks. The last clause, wa-hum la yash'uruna, turns from deeds to awareness.",
+            "bn": "পুরো আয়াত দাঁড়িয়ে আছে একটি ক্রিয়ার উপর, যা দুবার এসেছে। মাকারু, তারা চক্রান্ত করল; মাকারনা, আমি কৌশল করলাম। দুটোই একই ধাতু থেকে, আর দুটোর পরেই আছে নিজ নিজ মাকরান। অনুবাদে সাধারণত দুটি আলাদা শব্দ লাগে, চক্রান্ত আর কৌশল, অথচ আরবিতে শব্দটা একই। তাফসীরকারদের মনোযোগও তাই এই প্রশ্নে: দুই দিকের পার্থক্য কোথায়। বক্তাও বদলে যায়। আগের আয়াতে নয়জন অনেক কথা বলেছে, এবার কথা বলছেন আল্লাহ, 'আমি' বলে। শেষ অংশ, ওয়া হুম লা ইয়াশউরূন, কাজ থেকে নজর সরিয়ে আনে জানা আর না-জানার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Treachery Laid by Night",
+          "bn": "রাতের আঁধারে বিশ্বাসঘাতকতা"
+        },
+        "p": [
+          {
+            "en": "What was their makr? At-Tabari answers with a word for betrayal: the nine who spread corruption in the land acted treacherously (ghadara) against Salih, going to him by night to kill him and his household, while Salih did not perceive it. Al-Baghawi glosses makaru makran the same way, ghadaru ghadran, they betrayed with a betrayal, when they set out to take Salih by night and murder him. Al-Muyassar calls it a stratagem (hila) they devised to destroy Salih and his family.",
+            "bn": "তাদের মাকর কী ছিল? তাবারী জবাব দেন বিশ্বাসঘাতকতার শব্দে। যে নয়জন দেশে ফাসাদ ছড়াত, তারা সালিহ (আঃ)-এর সঙ্গে গাদর, অর্থাৎ বিশ্বাসঘাতকতা করল। রাতে তাঁর কাছে গেল তাঁকে আর তাঁর পরিবারকে হত্যা করতে, আর সালিহ তার কিছুই টের পাননি। বাগাভীও মাকারু মাকরান-এর ব্যাখ্যা দেন একইভাবে: গাদারু গাদরান, তারা চরম বিশ্বাসঘাতকতা করল, যখন রাতের আঁধারে সালিহকে ধরে খুন করার মতলব আঁটল। মুয়াসসার একে বলে হীলা, সালিহ ও তাঁর পরিবারকে ধ্বংস করতে তাদের বানানো এক ফন্দি।"
+          },
+          {
+            "en": "As-Sa'di adds a detail the others leave out. They arranged their affair, he says, to kill Salih and his household in secret, hidden even from their own people, out of fear of his kin. Al-Qurtubi fixes the time: the pact was made at the start of the three days after the she-camel was hamstrung, once Salih had told them the punishment was coming, an account he attributes to Mujahid and others. The oath's wording and the planned alibi are read closely at 27:48 and 27:49.",
+            "bn": "সা'দী এমন একটি খুঁটিনাটি যোগ করেন, যা অন্যরা বলেননি। তাঁর ভাষায়, তারা সালিহ আর তাঁর পরিবারকে গোপনে হত্যার ছক কষেছিল, এমনকি নিজেদের লোকদের কাছ থেকেও লুকিয়ে, কারণ তাঁর আত্মীয়স্বজনকে তারা ভয় পেত। কুরতুবী সময়টা ঠিক করে দেন। উটনীকে হত্যার পর যে তিনটি দিন বেঁধে দেওয়া হয়েছিল, আর সালিহ যখন তাদের আযাব আসার খবর জানিয়ে দিয়েছেন, সেই দিনগুলোর শুরুতেই তারা এই চুক্তি করে। কুরতুবী বর্ণনাটি আনেন মুজাহিদ ও অন্যদের সূত্রে। শপথের ভাষা আর পরিকল্পিত অজুহাতের খুঁটিনাটি আলোচনা হয়েছে ২৭:৪৮ ও ২৭:৪৯ আয়াতে।"
+          },
+          {
+            "en": "At-Tabari also lists a brief saying on makr and treachery attributed to 'Ali (RA), but its chain passes through a man left unnamed, so it is noted here and not built on. Put together, the readings above describe a plan that had to hide twice: from its victim, who was to be taken in the night, and from the plotters' own town, where his kin might rise for him. That double hiding is offered as a reflection on the texts, not as any commentator's reading.",
+            "bn": "তাবারী মাকর আর বিশ্বাসঘাতকতা নিয়ে আলী (রাঃ)-এর নামে একটি ছোট উক্তিও আনেন। কিন্তু তার সনদের মাঝে আছেন এমন এক ব্যক্তি, যাঁর নাম বলা হয়নি। তাই উক্তিটির কথা এখানে শুধু উল্লেখ করে রাখছি, এর উপর কিছু দাঁড় করাচ্ছি না। ওপরের ব্যাখ্যাগুলো একসঙ্গে রাখলে দেখা যায়, পরিকল্পনাটাকে দুদিক থেকে লুকাতে হয়েছিল। একদিকে যাঁকে মারবে তাঁর কাছ থেকে, যাতে রাতে অসতর্ক অবস্থায় ধরা যায়। অন্যদিকে নিজেদের জনপদের কাছ থেকে, যেখানে তাঁর আত্মীয়রা তাঁর পক্ষে রুখে দাঁড়াতে পারত। এই দুমুখো গোপনীয়তার কথাটা তাফসীরগুলো পড়ে আমাদের ভাবনা, কোনো তাফসীরকারের বক্তব্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Unaware Were the Plotters",
+          "bn": "বেখবর ছিল চক্রান্তকারীরাই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss sets up a reversal that the verse completes. The nine came by night, he says, while Salih did not perceive it. The verse closes on the same verb turned around: wa-hum la yash'uruna, and they did not perceive, which at-Tabari fills out as bi-makrina, Our plan. The man they meant to catch unaware was not the one caught. Ibn Zayd, as at-Tabari relays him, states the balance outright: they did not perceive Our plan, and We perceived theirs.",
+            "bn": "তাবারীর ব্যাখ্যায় একটা উল্টো ছবি তৈরি হয়, আয়াত নিজেই যা পূর্ণ করে। তিনি বলেন, নয়জন রাতে এল, আর সালিহ (আঃ) তা টের পাননি। আয়াত শেষ হয় সেই একই ক্রিয়া দিয়ে, কিন্তু এবার উল্টো দিকে ঘোরানো: ওয়া হুম লা ইয়াশউরূন, আর তারা টের পেল না। তাবারী সঙ্গে জুড়ে দেন বি-মাকরিনা, আমার কৌশল। যাঁকে তারা অসতর্ক অবস্থায় ধরতে চেয়েছিল, ধরা পড়লেন না তিনি, ধরা পড়ল তারাই। তাবারীর সূত্রে ইবন যায়দ কথাটা সোজাসুজি বলেন: তারা আমার কৌশল টের পায়নি, আর আমি তাদের চক্রান্ত টের পেয়েছি।"
+          },
+          {
+            "en": "Ibn Zayd's opening words carry the same balance: ihtalu li-amrihim, wa-htala Allahu lahum, they contrived for their affair, and Allah contrived for them. His report then goes on to the cave account read at 27:52. Al-Muyassar gives the closing clause as: they did not expect Our scheme against them. In every version the plotters' strength was concealment, and concealment is exactly what they never had. Nothing in the dark of that night was dark to Him who was answering them.",
+            "bn": "ইবন যায়দের শুরুর কথাতেও সেই ভারসাম্য: ইহতালু লি-আমরিহিম, ওয়াহতালাল্লাহু লাহুম। তারা নিজেদের কাজের জন্য ফন্দি আঁটল, আর আল্লাহও তাদের জন্য ব্যবস্থা নিলেন। এরপর তাঁর বর্ণনা গুহার ঘটনায় চলে যায়, যা ২৭:৫২ আয়াতের আলোচনায় এসেছে। মুয়াসসার শেষ অংশের অর্থ করে এভাবে: আমি যে তাদের বিরুদ্ধে কৌশল করছি, তারা তা আশাও করেনি। প্রতিটি বর্ণনায় চক্রান্তকারীদের ভরসা ছিল গোপনীয়তা, আর ঠিক সেই গোপনীয়তাই তাদের কখনো ছিল না। সেই রাতের অন্ধকারের কিছুই অন্ধকার ছিল না তাঁর কাছে, যিনি তাদের জবাব দিচ্ছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Requital and Rescue",
+          "bn": "প্রতিফল আর উদ্ধার"
+        },
+        "p": [
+          {
+            "en": "What, then, is Allah's makr in this verse? The commentators fetched for it answer by naming what Allah did. At-Tabari: We seized them with Our punishment and hastened the torment upon them. Al-Qurtubi, in a single sentence: Allah's makr is His requiting them for that. Al-Baghawi: We requited them for their plot by hastening their punishment. Al-Muyassar: We seized them unawares, as recompense for their scheming. Ibn Kathir uses kada, to outwit: Allah outmanoeuvred them and turned the reversal (ad-da'ira) against them.",
+            "bn": "তাহলে এ আয়াতে আল্লাহর মাকর কী? এখানে দেখা তাফসীরগুলো জবাব দেয় আল্লাহ কী করেছেন তা বলে। তাবারী: আমি তাদের শাস্তি দিয়ে পাকড়াও করলাম আর আযাব দ্রুত নামিয়ে দিলাম। কুরতুবী এক বাক্যে বলেন: আল্লাহর মাকর হলো তাদের ওই কাজের প্রতিফল দেওয়া। বাগাভী: তাদের শাস্তি ত্বরান্বিত করে আমি তাদের চক্রান্তের প্রতিফল দিলাম। মুয়াসসার: তাদের অজান্তে আমি তাদের পাকড়াও করলাম, তাদের চক্রান্তের প্রতিদান হিসেবে। ইবন কাসীর আনেন কাদা ক্রিয়া, যার অর্থ কৌশলে হারিয়ে দেওয়া: আল্লাহ তাদের কৌশলে পরাস্ত করলেন আর বিপদের চাকা তাদের দিকেই ঘুরিয়ে দিলেন।"
+          },
+          {
+            "en": "As-Sa'di reads the same clause from the other side. Allah's plan, he says, was His help for His prophet Salih (AS), the easing of his affair, and the destruction of his people who denied him. Al-Muyassar holds both sides together: We helped Our prophet Salih, and seized them unawares. The readings therefore carry two emphases rather than a quarrel. For the plotters, the plan was a punishment arriving unseen; for Salih, the same plan was rescue, and 27:53 adds that those who believed were saved.",
+            "bn": "সা'দী একই অংশ পড়েন অন্য দিক থেকে। তাঁর মতে আল্লাহর কৌশল ছিল তাঁর নবী সালিহ (আঃ)-কে সাহায্য করা, তাঁর কাজ সহজ করে দেওয়া, আর তাঁকে অস্বীকারকারী সম্প্রদায়কে ধ্বংস করা। মুয়াসসার দুটি দিক একসঙ্গে ধরে: আমি আমার নবী সালিহকে সাহায্য করলাম, আর তাদের অজান্তে পাকড়াও করলাম। তাই এখানে মতবিরোধ নেই, আছে দুটি ভিন্ন জোর। চক্রান্তকারীদের কাছে এই কৌশল ছিল না-দেখা পথে আসা শাস্তি। সালিহ (আঃ)-এর কাছে সেই একই কৌশল ছিল উদ্ধার। ২৭:৫৩ আয়াত যোগ করে, যারা ঈমান এনেছিল তাদের রক্ষা করা হয়েছিল।"
+          },
+          {
+            "en": "How a word like makr is said of Allah is a question this article leaves to the theologians; it takes no side. What the fetched texts allow is narrower. Each commentator here explains the divine makr in this verse as an answer: requital for treachery, help for a threatened prophet. The verse orders it the same way, their plot first and Allah's plan second, and al-Muyassar's word for it, jaza', recompense, says that the second exists because of the first.",
+            "bn": "আল্লাহর ক্ষেত্রে মাকরের মতো শব্দ কীভাবে বলা হয়, সে প্রশ্ন এ লেখা আকীদার আলেমদের হাতেই ছেড়ে দিচ্ছে, কোনো পক্ষ নিচ্ছে না। এখানে দেখা তাফসীরগুলো থেকে যতটুকু বলা যায়, তা আরও সীমিত। এখানকার প্রত্যেক তাফসীরকার এ আয়াতে আল্লাহর মাকরকে জবাব হিসেবেই ব্যাখ্যা করেন: বিশ্বাসঘাতকতার প্রতিফল, বিপন্ন নবীর জন্য সাহায্য। আয়াতের ক্রমও তা-ই বলে, আগে তাদের চক্রান্ত, পরে আল্লাহর কৌশল। মুয়াসসার যে শব্দটি ব্যবহার করে, জাযা বা প্রতিদান, তাতেও বোঝা যায় দ্বিতীয়টি এসেছে প্রথমটির কারণেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taken in Heedlessness",
+          "bn": "গাফিল অবস্থায় পাকড়াও"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not stop at this verse. He refers back to where he had already explained what Allah's makr against a person means, and summarises it: it is His seizing whom He seizes unawares ('ala ghirra), or His drawing on (istidraj) whom He draws on in disbelief and disobedience, and then bringing the punishment down on him unawares and in heedlessness. He adds that the people of interpretation said the like. Both senses rest on the same fact: the punished do not see it coming.",
+            "bn": "তাবারী এ আয়াতেই থেমে থাকেন না। আল্লাহর মাকর বলতে কী বোঝায়, তা তিনি আগেই অন্য জায়গায় ব্যাখ্যা করেছেন, এখানে সেদিকে ইঙ্গিত করে সারকথা দেন। এক অর্থে, যাকে তিনি পাকড়াও করেন, অপ্রস্তুত অবস্থায় করেন। আরেক অর্থে, কুফর আর নাফরমানির মধ্যেই কাউকে ধাপে ধাপে ছাড় দিয়ে এগিয়ে নেন, যাকে বলে ইস্তিদরাজ, তারপর তার গাফিল অবস্থায় হঠাৎ শাস্তি নামিয়ে দেন। তিনি বলেন, তাফসীরের আলেমরাও এমনটাই বলেছেন। দুটি অর্থের ভিত্তি একই: শাস্তি যার উপর আসে, সে তা আসতে দেখে না।"
+          },
+          {
+            "en": "The second sense is the more sobering for a reader. Nothing in the plotters' days felt like a warning. Their oath held, their plan was settled, and the night arrived on time. Read beside at-Tabari's definition, ease of that kind proves nothing about safety; this is offered as a reflection, not as his words. The question it leaves is not about Thamud at all: where in my own life has the absence of consequences started to feel like permission?",
+            "bn": "পাঠকের জন্য দ্বিতীয় অর্থটাই বেশি ভাবনার। চক্রান্তকারীদের দিনগুলোতে কিছুই সতর্কবার্তার মতো লাগেনি। শপথ টিকে ছিল, পরিকল্পনা পাকা ছিল, রাতও এল ঠিক সময়ে। তাবারীর সংজ্ঞার পাশে রেখে পড়লে বোঝা যায়, এমন স্বস্তি নিরাপত্তার কোনো প্রমাণ নয়। কথাটা আমাদের ভাবনা, তাঁর নিজের বক্তব্য নয়। আর এর রেখে যাওয়া প্রশ্নটা সামূদকে নিয়ে নয়, আমাকে নিয়ে: আমার জীবনের কোন জায়গায় মন্দ ফল না আসাটাকে আমি অনুমতি বলে ধরে নিতে শুরু করেছি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports That Will Not Settle",
+          "bn": "যে বর্ণনাগুলো মেলে না"
+        },
+        "p": [
+          {
+            "en": "How the plan reached the nine the verse does not say, and the reports the commentators carry do not agree. Al-Qurtubi relays from Ibn Abbas (RA) that Allah sent angels that night until Salih's house was filled with them. The nine came to the house with their swords drawn, and the angels killed them by pelting them with stones. They could see the stones, the report says, but not who was throwing them.",
+            "bn": "পরিকল্পনাটা নয়জনের উপর কীভাবে এসে পড়ল, আয়াত তা বলে না। আর তাফসীরকারেরা যে বর্ণনাগুলো আনেন, সেগুলোও এক কথা বলে না। কুরতুবী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: সে রাতে আল্লাহ ফেরেশতা পাঠালেন, সালিহ (আঃ)-এর ঘর তাঁদের দিয়ে ভরে গেল। নয়জন খোলা তলোয়ার হাতে সেই ঘরে এল, আর ফেরেশতারা পাথর ছুড়ে তাদের মেরে ফেললেন। বর্ণনা অনুযায়ী তারা পাথর দেখতে পাচ্ছিল, কিন্তু কে ছুড়ছে তা দেখতে পাচ্ছিল না।"
+          },
+          {
+            "en": "Qatada's report reaches us in several wordings. In Ibn Kathir, it was told that while the nine were hurrying to Salih to assassinate him, Allah sent a rock upon them that left them lifeless. At-Tabari's chain from Qatada says only that Allah set a rock upon them and it killed them. Al-Qurtubi's wording from Qatada puts the rock in an angel's hand. As-Suddi, in al-Qurtubi, has no rock at all: they halted on a bank of earth, it gave way beneath them, and Allah destroyed them under it.",
+            "bn": "কাতাদার বর্ণনা পাওয়া যায় কয়েক রকম ভাষায়। ইবন কাসীরে আছে, আমাদের কাছে বলা হয়েছে: নয়জন যখন সালিহকে গুপ্তহত্যা করতে তাঁর দিকে ছুটে যাচ্ছিল, তখন আল্লাহ তাদের উপর এক পাথর পাঠালেন, যা তাদের নিথর করে দিল। কাতাদা থেকে তাবারীর সনদে শুধু এটুকু আছে যে আল্লাহ তাদের উপর এক পাথর চাপিয়ে দিলেন, আর তা তাদের মেরে ফেলল। কুরতুবীর বর্ণনায় কাতাদা পাথরটা রেখেছেন এক ফেরেশতার হাতে। আর কুরতুবীতে সুদ্দীর বর্ণনায় পাথরের কথাই নেই: তারা মাটির এক খাড়া পাড়ের উপর থেমেছিল, পাড়টা ধসে পড়ল, আর আল্লাহ তাদের তার নিচে ধ্বংস করে দিলেন।"
+          },
+          {
+            "en": "A further account, which al-Qurtubi introduces with qila, it is said, and which Ibn Kathir and at-Tabari carry through Ibn Abi Hatim and Ibn Zayd, has the nine caught in a cave by a rock; it is read at 27:52. None of these is a hadith; each is a report from an early authority, and the commentators set them side by side without choosing. This article does not choose either. The verse names the plan and leaves its instrument unnamed, and the reader loses nothing by leaving it there.",
+            "bn": "আরেকটি বর্ণনা কুরতুবী আনেন 'কীলা', অর্থাৎ 'বলা হয়' বলে, আর ইবন কাসীর ও তাবারী তা আনেন যথাক্রমে ইবন আবী হাতিম ও ইবন যায়দের সূত্রে। সেখানে নয়জন এক গুহায় পাথরের কবলে পড়ে। সে আলোচনা হয়েছে ২৭:৫২ আয়াতে। এগুলোর কোনোটিই হাদীস নয়। প্রতিটি প্রথম যুগের কোনো আলেমের বর্ণনা, আর তাফসীরকারেরা কোনোটিকে বেছে না নিয়ে পাশাপাশি রেখে দেন। এ লেখাও বেছে নিচ্ছে না। আয়াত কৌশলের কথা বলে, কিন্তু কোন উপায়ে তা ঘটল তা বলে না। পাঠক বিষয়টা সেখানেই রেখে দিলে কিছুই হারান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Clan Stood Armed",
+          "bn": "অস্ত্র হাতে তাঁর গোত্র"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir carries from Muhammad ibn Ishaq an account that goes on past the night itself. When the nine were slow to come back, their companions went to Salih's house and found them crushed, struck down by stones. They said to Salih: you killed them, and they moved against him. Then his clan stood in front of him and put on their weapons. By Allah, they told the others, you will never kill him.",
+            "bn": "ইবন কাসীর মুহাম্মাদ ইবন ইসহাক থেকে একটি বর্ণনা আনেন, যা সেই রাত পেরিয়ে আরও এগোয়। নয়জনের ফিরতে দেরি দেখে তাদের সঙ্গীরা সালিহ (আঃ)-এর বাড়িতে এল, আর দেখল তারা পাথরের আঘাতে থেঁতলে পড়ে আছে। তারা সালিহকে বলল, তুমিই এদের মেরেছ, তারপর তাঁর দিকে তেড়ে গেল। তখন তাঁর গোত্রের লোকেরা অস্ত্র পরে তাঁর সামনে দাঁড়িয়ে গেল, আর ওদের বলল: আল্লাহর কসম, তোমরা কখনোই তাঁকে হত্যা করতে পারবে না।"
+          },
+          {
+            "en": "Their reasoning is recorded too. He has promised you that the punishment will come down on you in three days. If he is truthful, do not add to your Lord's anger against you; if he is lying, you will have what you want. And the others went away from them that night. The three days are those of 11:65, enjoy yourselves in your homes for three days, which Ibn Abi Hatim's report quotes. The account is Ibn Ishaq's narrative, relayed by Ibn Kathir; it is not a hadith.",
+            "bn": "তাদের যুক্তিটাও বর্ণনায় আছে। তিনি তো তোমাদের কথা দিয়েছেন, তিন দিনের মধ্যে তোমাদের উপর আযাব নামবে। তিনি সত্যবাদী হলে নিজেদের উপর রবের ক্রোধ আর বাড়িয়ো না। আর মিথ্যাবাদী হলে তোমরা যা চাও তা তো পেয়েই যাবে। সে রাতে অন্যরা তাদের ছেড়ে ফিরে গেল। এই তিনটি দিন হলো ১১:৬৫ আয়াতের সেই সময়: তোমরা নিজেদের ঘরে তিন দিন ভোগ করে নাও। ইবন আবী হাতিমের বর্ণনায় আয়াতটি উদ্ধৃত আছে। পুরো বর্ণনাটি ইবন ইসহাকের, ইবন কাসীর তা এনেছেন। এটি হাদীস নয়।"
+          },
+          {
+            "en": "Set beside as-Sa'di's note, the account gains an edge. The nine hid their plan, he says, for fear of Salih's kin; in Ibn Ishaq's telling, that kin is exactly who stood armed at his door. And the clan argued with the same two branches, truthful or lying, that the nine had used to justify the killing, as read at 27:48 and 27:49, now turned to stop a killing. The fetched commentators do not join these threads, so the link is our reflection.",
+            "bn": "সা'দীর কথার পাশে রাখলে বর্ণনাটা আরও ধারালো হয়ে ওঠে। তাঁর মতে নয়জন পরিকল্পনা লুকিয়েছিল সালিহ (আঃ)-এর আত্মীয়দের ভয়ে। আর ইবন ইসহাকের বর্ণনায় ঠিক সেই আত্মীয়রাই অস্ত্র হাতে তাঁর দরজায় দাঁড়াল। গোত্রের লোকেরা যুক্তিও দিল সেই দুই শাখায়, সত্যবাদী নয়তো মিথ্যাবাদী, যে দুই শাখা দিয়ে নয়জন হত্যাকে জায়েজ বানাতে চেয়েছিল। সে আলোচনা ২৭:৪৮ ও ২৭:৪৯ আয়াতে। এবার সেই যুক্তিই দাঁড়াল একটি হত্যা ঠেকাতে। এখানে দেখা তাফসীরগুলো এই সুতোগুলো জোড়া দেয়নি, তাই এই যোগসূত্র আমাদের নিজেদের ভাবনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Mirrors, No Target",
+          "bn": "দুই আয়না, কোনো নিশানা নয়"
+        },
+        "p": [
+          {
+            "en": "No commentator fetched for this verse attaches a sound hadith of the Prophet ﷺ to it, so the reflection rests on the verse and its readings. The verse concerns nine men of Thamud and what was done to them, and it licenses nothing against any person, group, city or people today. No one may name a present-day community as the likeness of the nine, and no flood, earthquake or collapse in our time may be read as such a plan against those who suffer it.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো সহীহ হাদীস যুক্ত করেনি। তাই এই ভাবনা দাঁড়িয়ে আছে আয়াত আর তার ব্যাখ্যার উপর। আয়াতটি সামূদের নয়জন লোক আর তাদের পরিণতির কথা বলে। আজকের কোনো ব্যক্তি, দল, শহর বা জাতির বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো জনগোষ্ঠীকে ওই নয়জনের প্রতিরূপ বলার অধিকার কারও নেই। আর আমাদের সময়ের কোনো বন্যা, ভূমিকম্প বা ধসকে, যারা তাতে কষ্ট পায় তাদের বিরুদ্ধে এমন কোনো কৌশল বলে পড়া যাবে না।"
+          },
+          {
+            "en": "What the verse does leave is a pair of mirrors. The first faces whoever is being schemed against: a plot hatched in secret was seen whole, and the man it targeted was guarded even while he knew nothing of it. The second faces whoever is tempted to scheme. The cleverest plan still depends on not being seen, and the verse says plainly that it was the planners who did not see. 27:51 then gives the outcome: look how was the outcome of their plan, that We destroyed them and their people, all.",
+            "bn": "আয়াতটি যা রেখে যায়, তা দুটি আয়না। প্রথমটি তার দিকে মুখ করা, যার বিরুদ্ধে চক্রান্ত চলছে: গোপনে আঁটা চক্রান্তও পুরোটা দেখা হয়েছিল, আর যাঁকে নিশানা করা হয়েছিল তিনি কিছু না জেনেও সুরক্ষিত ছিলেন। দ্বিতীয়টি তার দিকে, যার মনে চক্রান্তের লোভ জাগে। সবচেয়ে চতুর পরিকল্পনাও টিকে থাকে লোকচক্ষুর আড়ালে থাকার উপর, আর আয়াত সাফ জানিয়ে দেয়, দেখতে পায়নি পরিকল্পনাকারীরাই। এরপর ২৭:৫১ আয়াত পরিণতি জানায়: অতঃপর দেখ তাদের চক্রান্তের পরিণতি কেমন হয়েছিল, আমিই তাদের ও তাদের সম্প্রদায়কে, সকলকে ধ্বংস করে দিয়েছিলাম।"
+          },
+          {
+            "en": "For the reader in between, wa-hum la yash'uruna is a question. Where am I surest that no one sees? Which of my plans would I drop if it were spoken aloud among my own people? The nine took care to hide from Salih and from his kin. They never thought to hide from the One by whose name they had sworn, and that was the only concealment that mattered, and the only one impossible.",
+            "bn": "আর যে পাঠক দুইয়ের মাঝখানে, তার জন্য ওয়া হুম লা ইয়াশউরূন একটি প্রশ্ন। কোথায় আমি সবচেয়ে নিশ্চিত যে কেউ দেখছে না? আমার কোন পরিকল্পনাটা নিজের লোকদের সামনে মুখে উচ্চারণ করলে আমি নিজেই বাদ দিতাম? নয়জন সালিহ (আঃ) আর তাঁর আত্মীয়দের কাছ থেকে লুকানোর ব্যাপারে খুব সতর্ক ছিল। কিন্তু যাঁর নামে শপথ করেছিল, তাঁর কাছ থেকে লুকানোর কথা তাদের মাথাতেও আসেনি। অথচ সেটাই ছিল একমাত্র গোপনীয়তা যার দাম ছিল, আর সেটাই ছিল অসম্ভব।"
+          }
+        ]
+      }
+    ]
+  },
   "27:52": {
     "sections": [
       {
