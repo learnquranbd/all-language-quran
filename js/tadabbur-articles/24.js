@@ -4766,5 +4766,169 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "24:63": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Call Unlike Any Other",
+          "bn": "যে ডাক আর কারও মতো নয়"
+        },
+        "p": [
+          {
+            "en": "The preceding verse praised the believers who, when gathered with the Messenger on a matter that concerns them all, do not leave until they have asked his leave (24:62). This verse turns to the other side of that gathering. La taj'alu du'a'a r-rasuli baynakum ka-du'a'i ba'dikum ba'da: do not make the du'a' of the Messenger among you like the du'a' of some of you to others. Then: Allah already knows those of you who slip away, screening themselves. Then a warning for those who go against his command.",
+            "bn": "আগের আয়াতে প্রশংসা এসেছে সেই মুমিনদের, যারা সবার স্বার্থের কোনো কাজে রসূলের সঙ্গে একত্র হলে তাঁর অনুমতি না নিয়ে চলে যায় না (২৪:৬২)। এ আয়াত সেই মজলিসের উল্টো দিকটা দেখায়। লা তাজআলূ দুআআর রসূলি বাইনাকুম কাদুআই বা'দিকুম বা'দা: রসূলের দুআকে তোমরা নিজেদের মধ্যে তোমাদের একের প্রতি অন্যের দুআর মতো বানিয়ো না। তারপর: তোমাদের মধ্যে যারা আড়াল নিয়ে চুপিসারে সরে পড়ে, আল্লাহ তাদের জানেন। শেষে সতর্কবাণী তাদের জন্য, যারা তাঁর আদেশের বিরুদ্ধে চলে।"
+          },
+          {
+            "en": "Everything in the first clause turns on du'a', which covers calling, addressing, and praying for or against someone. And du'a' ar-rasul, the Messenger's du'a', can point either way: the call made to him, or the call he makes. The commentators read the clause in three ways, each with early names behind it, and all three are worth holding side by side before reaching for any of them.",
+            "bn": "প্রথম বাক্যের সবকিছু ঘুরছে দুআ শব্দটিকে ঘিরে। এর মানে কাউকে ডাকা, সম্বোধন করা, আবার কারও পক্ষে বা বিপক্ষে প্রার্থনা করা। দুআউর রসূল কথাটাও দুই দিকে যেতে পারে: রসূলকে করা ডাক, অথবা রসূলের নিজের ডাক। তাফসীরকারেরা বাক্যটি তিনভাবে পড়েছেন, প্রতিটির পেছনে প্রথম যুগের আলেমরা। কোনোটির দিকে হাত বাড়ানোর আগে তিনটি পাঠই পাশাপাশি রেখে দেখার মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not by His Bare Name",
+          "bn": "শুধু নাম ধরে নয়"
+        },
+        "p": [
+          {
+            "en": "The first reading takes the Messenger as the person called. Ibn Kathir opens with ad-Dahhak's report from Ibn 'Abbas: they used to say, O Muhammad, O Abu l-Qasim, and Allah forbade it out of reverence for His Prophet, so they said, O Messenger of Allah, O Prophet of Allah. Mujahid and Sa'id ibn Jubayr, he adds, said the same. Muqatil adds O son of 'Abd Allah to the forms to avoid, and says: honour him instead.",
+            "bn": "প্রথম পাঠে রসূল হলেন যাঁকে ডাকা হচ্ছে। ইবন কাসীর শুরু করেন দাহহাকের সূত্রে ইবন আব্বাস (রাঃ)-এর বর্ণনা দিয়ে: লোকেরা বলত, ইয়া মুহাম্মাদ, ইয়া আবাল কাসিম। নবীর সম্মানের খাতিরে আল্লাহ তা নিষেধ করলেন, তখন তারা বলতে লাগল, ইয়া রসূলাল্লাহ, ইয়া নাবিয়্যাল্লাহ। ইবন কাসীর জানান, মুজাহিদ ও সাঈদ ইবন জুবাইরও একই কথা বলেছেন। মুকাতিল এড়িয়ে চলার তালিকায় যোগ করেন ইয়া ইবনা আবদিল্লাহ। তাঁর কথা, এর বদলে তাঁকে সম্মান দিয়ে ডাকো।"
+          },
+          {
+            "en": "Others stress manner as much as name. In at-Tabari, Mujahid says they were told to call him O Messenger of Allah with gentleness and humility, not O Muhammad with a frown; Qatada says they were told to hold him in honour and dignity. Al-Qurtubi pictures a man shouting from a distance, O Abu l-Qasim, and points to 49:3 on those who lower their voices. Al-Baghawi and al-Muyassar give the same sense.",
+            "bn": "কেউ কেউ নামের পাশাপাশি ধরনের উপরও জোর দেন। তাবারীর বর্ণনায় মুজাহিদ বলেন, তাদের বলা হয়েছিল নরম ও বিনয়ী সুরে ইয়া রসূলাল্লাহ বলে ডাকতে, মুখ গোমড়া করে ইয়া মুহাম্মাদ বলে নয়। কাতাদা বলেন, তাঁকে মর্যাদা ও সম্মান দিতে বলা হয়েছিল। কুরতুবী ছবি আঁকেন এমন লোকের, যে দূর থেকে চেঁচিয়ে ডাকছে, ইয়া আবাল কাসিম! তিনি মনে করিয়ে দেন ৪৯:৩ আয়াত, যেখানে রসূলের কাছে কণ্ঠ নিচু রাখা লোকদের প্রশংসা। বাগাভী ও মুয়াসসারও একই অর্থ দেন।"
+          },
+          {
+            "en": "Ibn Kathir calls this the apparent sense of the context and sets it beside 2:104, say unzurna rather than ra'ina, and the opening of al-Hujurat, 49:2 to 49:5, on not raising voices over the Prophet's or calling him from behind the private rooms. All of this, he says, belongs to the courtesy of speaking to the Prophet. On this reading the clause teaches adab: the bearer of the message is not hailed like a neighbour.",
+            "bn": "ইবন কাসীর এটাকে প্রসঙ্গের বাহ্যিক অর্থ বলেন। পাশে রাখেন ২:১০৪ আয়াত, যেখানে রা'ইনা না বলে উনযুরনা বলতে বলা হয়েছে, আর সূরা হুজুরাতের শুরু, ৪৯:২ থেকে ৪৯:৫, যেখানে নবীর কণ্ঠের উপর কণ্ঠ উঁচু না করার আর ঘরের পেছন থেকে তাঁকে না ডাকার কথা। তাঁর ভাষায়, এসবই নবীর সঙ্গে কথা বলার আদবের অধ্যায়। এ পাঠে বাক্যটি আদবের শিক্ষা। যিনি বাণী নিয়ে এসেছেন, তাঁকে প্রতিবেশীর মতো হাঁক দিয়ে ডাকা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer Not to Provoke",
+          "bn": "যে দুআ ডেকে আনতে নেই"
+        },
+        "p": [
+          {
+            "en": "The second reading makes the Messenger the caller, and du'a' his prayer against someone. At-Tabari gives it through the 'Awfi family chain from Ibn 'Abbas: the Messenger's prayer against you is binding, so beware of it. In his own words: do not expose yourselves to it by doing what angers him, for his prayer is not like other people's. Ibn Kathir reports that Ibn Abi Hatim recorded this from Ibn 'Abbas, al-Hasan al-Basri and 'Atiyya al-'Awfi.",
+            "bn": "দ্বিতীয় পাঠে রসূল নিজেই ডাকছেন, আর দুআ মানে কারও বিরুদ্ধে তাঁর বদদুআ। তাবারী এটি আনেন আওফী পরিবারের সূত্রে ইবন আব্বাস (রাঃ) থেকে: তোমাদের বিরুদ্ধে রসূলের দুআ অবধারিত, কাজেই তা থেকে সাবধান থাকো। নিজের ভাষায় তাবারী বলেন: তাঁর অসন্তুষ্টির কাজ করে তাঁর বদদুআর মুখে নিজেদের ঠেলে দিয়ো না, কারণ তাঁর দুআ অন্য মানুষের দুআর মতো নয়। ইবন কাসীর জানান, ইবন আবী হাতিম এটি বর্ণনা করেছেন ইবন আব্বাস, হাসান বসরী ও আতিয়্যা আওফী থেকে।"
+          },
+          {
+            "en": "Al-Baghawi gives it from Ibn 'Abbas too: his prayer against you, if you anger him, brings down affliction. So Ibn 'Abbas is reported on both sides: through ad-Dahhak for the first reading, and through the 'Awfi chain, al-Baghawi and al-Qurtubi for the second. The sources carry both reports, and none of the commentators here tries to reconcile them.",
+            "bn": "বাগাভীও ইবন আব্বাস (রাঃ) থেকে এটি আনেন: রসূলকে অসন্তুষ্ট করলে তোমাদের বিরুদ্ধে তাঁর দুআ বিপদ নামিয়ে আনে। তাহলে ইবন আব্বাস (রাঃ)-এর নাম আসছে দুই দিকেই। দাহহাকের সূত্রে তিনি প্রথম পাঠের প্রবক্তা, আর আওফী সূত্রে এবং বাগাভী ও কুরতুবীর বর্ণনায় দ্বিতীয় পাঠের। সূত্রগুলো দুটি বর্ণনাই বহন করে। এখানকার কোনো তাফসীরকার দুটোকে মেলানোর চেষ্টা করেননি।"
+          },
+          {
+            "en": "At-Tabari judges this the sounder reading, and his reason is the context. What comes before, in 24:62, forbids leaving the Messenger's gathering in a way he dislikes; what comes after threatens those who leave without his permission. A clause between them, he argues, fits better as a warning not to anger him until he is driven to pray against them than as a command to honour him in speech, which nothing around it mentions.",
+            "bn": "তাবারী এটিকেই বেশি সঠিক পাঠ মনে করেন, আর তাঁর যুক্তি প্রসঙ্গ। আগে ২৪:৬২ আয়াত নিষেধ করেছে রসূলের অপছন্দের ভঙ্গিতে তাঁর মজলিস ছেড়ে যেতে। পরে আসছে বিনা অনুমতিতে চলে যাওয়া লোকদের প্রতি হুমকি। তাঁর মতে, মাঝখানের বাক্যটা সম্মানের সঙ্গে সম্বোধনের আদেশ হিসেবে কম মানায়, কারণ আশপাশে সে প্রসঙ্গের উল্লেখই নেই। বেশি মানায় সতর্কবাণী হিসেবে: তাঁকে এমন অসন্তুষ্ট করো না যে তিনি তোমাদের বিরুদ্ধে দুআ করতে বাধ্য হন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When He Summons, Come",
+          "bn": "তিনি ডাকলে সাড়া দিন"
+        },
+        "p": [
+          {
+            "en": "A third reading also makes the Messenger the caller, but hears a summons rather than a prayer. As-Sa'di says: when the Messenger calls you, answering him is a duty, even during prayer; no one's word binds the whole community except his, because he is protected from error and we are addressed with following him. He cites 8:24: answer Allah and the Messenger when he calls you to what gives you life.",
+            "bn": "তৃতীয় পাঠেও রসূল ডাকছেন, তবে এ ডাক বদদুআ নয়, আহ্বান। সা'দীর কথা: রসূল তোমাদের ডাকলে সাড়া দেওয়া ফরজ, এমনকি নামাযের মধ্যেও। রসূল ছাড়া আর কারও কথা গোটা উম্মাহর জন্য মেনে নেওয়া ও সে অনুযায়ী আমল করা বাধ্যতামূলক নয়। কারণ তিনি ভুল থেকে সুরক্ষিত, আর আমাদের তাঁকেই অনুসরণ করতে বলা হয়েছে। সা'দী উদ্ধৃত করেন ৮:২৪: আল্লাহ ও রসূলের ডাকে সাড়া দাও, যখন তিনি তোমাদের এমন কিছুর দিকে ডাকেন যা তোমাদের জীবন দেয়।"
+          },
+          {
+            "en": "Then as-Sa'di adds the first reading too: do not call the Messenger as you call each other, O Muhammad or O Muhammad son of 'Abd Allah, but O Messenger of Allah, O Prophet of Allah, as befits his honour and his distinction from everyone else. For him the senses do not compete. The verse governs the call in both directions, his to us and ours to him.",
+            "bn": "এরপর সা'দী প্রথম পাঠটিও যোগ করেন। রসূলকে তোমরা পরস্পরকে ডাকার মতো ডেকো না। ইয়া মুহাম্মাদ বা ইয়া মুহাম্মাদ ইবনা আবদিল্লাহ নয়, বলো ইয়া রসূলাল্লাহ, ইয়া নাবিয়্যাল্লাহ, কারণ তাঁর মর্যাদা আর সবার থেকে তাঁর বিশেষত্ব এটাই দাবি করে। তাঁর কাছে দুই অর্থে কোনো টানাপোড়েন নেই। ডাক দুই দিকেই চলে, তাঁর থেকে আমাদের দিকে আর আমাদের থেকে তাঁর দিকে, আর আয়াতটি দুটোরই নিয়ম বেঁধে দেয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an finds the summons reading more fitting in context, noting that Mazhari and Bayan al-Qur'an adopted it: when he calls, going to him is obligatory and leaving without his permission unlawful. It records the address reading as the one Ibn Kathir and al-Qurtubi relate from Ibn 'Abbas, and notes a courtesy inferred from it: elders too are called by titles of respect. So the three readings stand, each with its supporters; this article does not choose.",
+            "bn": "মাআরিফুল কুরআন প্রসঙ্গের বিচারে আহ্বানের পাঠটিকে বেশি উপযুক্ত মনে করে, আর জানায় যে তাফসীরে মাযহারী ও বায়ানুল কুরআন এটিই গ্রহণ করেছে। তিনি ডাকলে তাঁর কাছে যাওয়া ফরজ, অনুমতি ছাড়া মজলিস ছেড়ে যাওয়া হারাম। সম্বোধনের পাঠটিকে সে উল্লেখ করে সেই ব্যাখ্যা হিসেবে, যা ইবন কাসীর ও কুরতুবী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন। এ পাঠ থেকে টানা একটা আদবের কথাও সে জানায়: মুরব্বিদেরও সম্মানসূচক সম্বোধনে ডাকা উচিত। তিনটি পাঠই তাই টিকে থাকে, প্রত্যেকটির নিজস্ব সমর্থক আছে। এ লেখা তাদের মধ্যে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Screened Behind One Another",
+          "bn": "একে অন্যের আড়ালে"
+        },
+        "p": [
+          {
+            "en": "Qad ya'lamu llahu lladhina yatasallaluna minkum liwadha. Al-Qurtubi explains tasallul as slipping out, and liwadh as taking cover behind something for fear of being seen. At-Tabari, al-Baghawi and al-Qurtubi agree that liwadh is the verbal noun of lawadha, the mutual form, which is why the waw stays. The grammar is itself a picture: not a single person hiding, but a group screening each other, this man behind that.",
+            "bn": "কাদ ইয়া'লামুল্লাহুল্লাযীনা ইয়াতাসাল্লালূনা মিনকুম লিওয়াযা। কুরতুবী বলেন, তাসাল্লুল মানে চুপিসারে বেরিয়ে যাওয়া, আর লিওয়ায মানে কেউ দেখে ফেলবে এই ভয়ে কোনো কিছুর আড়াল নেওয়া। তাবারী, বাগাভী ও কুরতুবী একমত, লিওয়ায হলো লাওয়াযা ক্রিয়ার মাসদার, যার মধ্যে পারস্পরিকতার অর্থ আছে, তাই ওয়াও অক্ষরটা বদলায়নি। ব্যাকরণটাই একটা ছবি এঁকে দেয়। কেউ একা লুকাচ্ছে না, একদল লোক পরস্পরকে আড়াল দিচ্ছে, এ ওর পেছনে, ও এর পেছনে।"
+          },
+          {
+            "en": "Where did this happen? Ibn Kathir carries Muqatil ibn Hayyan's account: the hypocrites found the Friday sermon heavy and would shelter behind some of the Companions until they were out of the mosque. No one was to leave during the sermon without the Prophet's permission; a man who needed to go would point with his finger and be permitted without a word. Al-Baghawi gives the Friday account from Ibn 'Abbas, and al-Qurtubi from an-Naqqash.",
+            "bn": "ঘটনাটা ঘটত কোথায়? ইবন কাসীর মুকাতিল ইবন হাইয়ানের বিবরণ আনেন: জুমুআর খুতবা মুনাফিকদের কাছে ভারী লাগত, তাই তারা কোনো কোনো সাহাবীর আড়াল নিয়ে মসজিদ থেকে বেরিয়ে যেত। খুতবা চলাকালে নবী ﷺ-এর অনুমতি ছাড়া কারও বের হওয়ার নিয়ম ছিল না। কারও যাওয়ার দরকার হলে সে আঙুল দিয়ে ইশারা করত, আর মুখে কোনো কথা ছাড়াই অনুমতি পেত। বাগাভী জুমুআর এ বিবরণ আনেন ইবন আব্বাস (রাঃ) থেকে, আর কুরতুবী আনেন নাক্কাশ থেকে।"
+          },
+          {
+            "en": "Others place the scene elsewhere: the digging of the Trench, as a view in al-Baghawi; slipping back from a campaign, in al-Qurtubi, with al-Hasan's gloss of liwadh as flight from jihad. As-Suddi, in Ibn Kathir, says that in a congregation they hid behind each other so he would not see them. Sufyan says: from the row. Mujahid says: khilafan, in opposition. In at-Tabari, ad-Dahhak says they screened themselves behind each other and stood up to go, and Ibn Zayd names them as the hypocrites who went back without permission.",
+            "bn": "কেউ কেউ দৃশ্যটা অন্য জায়গায় দেখেন। বাগাভীতে একটি মত খন্দকের পরিখা খোঁড়ার কথা বলে। কুরতুবীতে আরেকটি মত বলে যুদ্ধাভিযান থেকে চুপিচুপি ফিরে আসার কথা, সঙ্গে হাসান বসরীর ব্যাখ্যা: লিওয়ায মানে জিহাদ থেকে পালানো। ইবন কাসীরের বর্ণনায় সুদ্দী বলেন, জামাআতে তারা একে অন্যের পেছনে লুকাত, যাতে তিনি দেখতে না পান। সুফইয়ান বলেন: কাতার থেকে। মুজাহিদ বলেন: খিলাফান, বিরুদ্ধাচরণ করে। তাবারীর বর্ণনায় দাহহাক বলেন, তারা একে অন্যের আড়ালে থেকে উঠে চলে যেত। আর ইবন যায়দ বলেন, এরা সেই মুনাফিক, যারা অনুমতি ছাড়াই ফিরে যেত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hidden From Him, Not From Allah",
+          "bn": "তাঁর চোখ এড়ালেও আল্লাহর নয়"
+        },
+        "p": [
+          {
+            "en": "Qad ya'lamu: Allah already knows. At-Tabari draws it out for those who leave the Prophet without permission, under cover and in secret: even if what they do is hidden from the Messenger, it is not hidden from Allah. Al-Baghawi calls the sentence a threat of recompense. As-Sa'di ties it to 24:62: having praised those who stay until they ask leave, Allah threatens those who go without asking, and will repay them in full.",
+            "bn": "কাদ ইয়া'লামু: আল্লাহ অবশ্যই জানেন। যারা আড়াল নিয়ে গোপনে অনুমতি ছাড়া নবীর কাছ থেকে চলে যায়, তাদের জন্য তাবারী কথাটা খুলে বলেন: তাদের কাজ রসূলের চোখ এড়িয়ে গেলেও আল্লাহর কাছে গোপন থাকে না। বাগাভী বলেন, বাক্যটি প্রতিফলের হুমকি। সা'দী একে জুড়ে দেন ২৪:৬২ আয়াতের সঙ্গে। যারা অনুমতি চাওয়া পর্যন্ত থেকে যায়, তাদের প্রশংসার পর আল্লাহ হুমকি দিচ্ছেন তাদের, যারা না জিজ্ঞেস করেই চলে যায়। তিনি তাদের পুরো প্রতিদান দেবেন।"
+          },
+          {
+            "en": "As-Sa'di then reasons from the lesser case to the greater. Those who left were off to some affair of their own, against the command of Allah and His Messenger; how much worse for someone who abandons Allah's command with no affair at all. Slipping away is rarely loud. It usually borrows someone else's shadow, and the verse names that shadow as no shelter.",
+            "bn": "এরপর সা'দী ছোট থেকে বড়র দিকে যুক্তি টানেন। যারা চলে গেছে, তারা গেছে নিজেদের কোনো কাজে, আল্লাহ ও তাঁর রসূলের আদেশের বিপরীতে। তাহলে যার কোনো কাজই নেই, তবু আল্লাহর আদেশ ফেলে চলে যায়, তার অবস্থা কত খারাপ! সরে পড়া খুব কমই শোরগোল করে হয়। সাধারণত তা অন্যের ছায়া ধার করে, আর আয়াতটি জানিয়ে দেয় সেই ছায়া কোনো আশ্রয় নয়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes particular people in the Messenger's lifetime, whom the commentators identify as hypocrites, and condemns what they did. It names no one living and licenses nothing against any present person or community. It gives no reader the right to call a neighbour who leaves a sermon early a hypocrite. Its mirror faces the reader's own heart, which alone knows why it leaves.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি রসূলের জীবদ্দশার নির্দিষ্ট কিছু লোকের কথা বলে, তাফসীরকারেরা যাদের মুনাফিক বলে চিহ্নিত করেছেন, আর তাদের কাজের নিন্দা করে। আজকের কোনো জীবিত মানুষের নাম এতে নেই, বর্তমানের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এটি দেয় না। খুতবা শেষের আগে উঠে যাওয়া প্রতিবেশীকে মুনাফিক বলার অধিকার এ আয়াত কাউকে দেয় না। এর আয়না পাঠকের নিজের অন্তরের দিকে ধরা, যে অন্তর একাই জানে সে কেন উঠে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Command, and Turning From",
+          "bn": "কার আদেশ, কোন দিকে মুখ"
+        },
+        "p": [
+          {
+            "en": "Fal-yahdhari lladhina yukhalifuna 'an amrihi: so let those beware who go against his command. Whose command? Al-Qurtubi records both answers: Allah's, said Yahya ibn Sallam; the Messenger's, said Qatada. Ibn Kathir and al-Muyassar take it as the Messenger's. Ibn Kathir explains it as his way, his Sunna and his law, against which all words and deeds are weighed: what agrees is accepted, and what differs is returned to whoever said or did it.",
+            "bn": "ফালইয়াহযারিল্লাযীনা ইউখালিফূনা আন আমরিহী: কাজেই যারা তাঁর আদেশের বিরুদ্ধে চলে, তারা সাবধান হোক। কার আদেশ? কুরতুবী দুটি উত্তরই লিখে রাখেন: ইয়াহইয়া ইবন সাল্লামের মতে আল্লাহর, কাতাদার মতে রসূলের। ইবন কাসীর ও মুয়াসসার একে রসূলের আদেশ ধরেন। ইবন কাসীরের ব্যাখ্যায় এ হলো তাঁর পথ, তাঁর সুন্নাহ ও শরীয়ত, যার পাল্লায় সব কথা ও কাজ মাপা হবে। যা মেলে তা গ্রহণযোগ্য, আর যা মেলে না তা বক্তা বা কর্তার দিকেই ফিরিয়ে দেওয়া হবে।"
+          },
+          {
+            "en": "Here Ibn Kathir cites a general narration, not about this verse, as established in the two Sahihs and elsewhere. Muslim's wording, from 'A'isha (1718b): \"He who did any act for which there is no sanction from our behalf, that is to be rejected.\" Al-Qurtubi notes that jurists argue from this verse that a command makes its content obligatory: Allah has warned against going against it and threatened punishment, so going against it is forbidden and complying is required.",
+            "bn": "এখানে ইবন কাসীর একটি সাধারণ হাদীস আনেন, যা এ আয়াত প্রসঙ্গে বর্ণিত নয়। তাঁর ভাষায় এটি দুই সহীহ গ্রন্থ ও অন্যত্র প্রমাণিত। আয়েশা (রাঃ) থেকে মুসলিমের (1718b) শব্দে: \"যে এমন কোনো আমল করল, যার উপর আমাদের নির্দেশনা নেই, তা প্রত্যাখ্যাত\" (আমাদের অনুবাদ)। কুরতুবী জানান, ফকীহগণ এ আয়াত থেকে প্রমাণ নেন যে আদেশ বাধ্যবাধকতা বোঝায়। কারণ আল্লাহ তাঁর আদেশ অমান্য করা থেকে সাবধান করেছেন আর শাস্তির হুমকি দিয়েছেন। কাজেই অমান্য করা হারাম, আর পালন করা ফরজ।"
+          },
+          {
+            "en": "Then a small word, the 'an of 'an amrihi. Al-Qurtubi reports that Abu 'Ubayda and al-Akhfash held it redundant, and al-Baghawi's first gloss calls it a connective. Al-Khalil and Sibawayh, in al-Qurtubi, held it meaningful: after his command, as in 18:50, fa-fasaqa 'an amri rabbihi. At-Tabari reads in it the sense of turning: those who slip away from his command and turn their backs on it.",
+            "bn": "এবার ছোট্ট একটি শব্দ, আন আমরিহী কথাটার আন। কুরতুবী জানান, আবূ উবায়দা ও আখফাশের মতে এটি অতিরিক্ত, আর বাগাভীর প্রথম ব্যাখ্যাও একে সংযোজক অব্যয় বলে। কুরতুবীর বর্ণনায় খলীল ও সীবাওয়াইহের মত ভিন্ন: এটি অর্থবহ, মানে তাঁর আদেশের পরে, যেমন ১৮:৫০ আয়াতে ফাফাসাকা আন আমরি রব্বিহী। তাবারী এতে মুখ ফিরিয়ে নেওয়ার অর্থ দেখেন: যারা তাঁর আদেশ থেকে সরে পড়ে আর পিঠ দেখিয়ে চলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Trial Within, a Pain Without",
+          "bn": "ভেতরের ফিতনা, বাইরের যন্ত্রণা"
+        },
+        "p": [
+          {
+            "en": "An tusibahum fitnatun: lest a fitna strike them. In at-Tabari, ad-Dahhak says the heart is sealed, and such a man is not safe from voicing disbelief; at-Tabari says their hearts are sealed and they disbelieve; and the line after Ibn Zayd's report reads: the fitna here is disbelief. Al-Qurtubi adds being killed, from Ibn 'Abbas; earthquakes and terrors, from 'Ata'; an unjust ruler set over them, from Ja'far ibn Muhammad. Al-Baghawi gives Mujahid: trial in this world.",
+            "bn": "আন তুসীবাহুম ফিতনাতুন: যাতে কোনো ফিতনা তাদের পেয়ে না বসে। তাবারীর বর্ণনায় দাহহাক বলেন, অন্তরে মোহর পড়ে যায়, তখন মুখে কুফর প্রকাশ করে ফেলা থেকেও সে নিরাপদ থাকে না। তাবারী নিজেও বলেন, অন্তরে মোহর পড়বে আর তারা কুফরিতে লিপ্ত হবে। ইবন যায়দের বর্ণনার পরের লাইনে আছে: এখানে ফিতনা মানে কুফর। কুরতুবী আরও মত যোগ করেন: ইবন আব্বাস (রাঃ)-এর মতে নিহত হওয়া, আতার মতে ভূমিকম্প আর ভয়াবহ বিপদ, জাফর ইবন মুহাম্মাদের মতে তাদের উপর চাপিয়ে দেওয়া এক জালিম শাসক। বাগাভী আনেন মুজাহিদের মত: দুনিয়ার বিপদ।"
+          },
+          {
+            "en": "Ibn Kathir puts the fitna in the heart: disbelief, hypocrisy or innovation; as-Sa'di says shirk and evil. Then aw yusibahum 'adhabun alim: or a painful punishment strike them. At-Tabari places it in this world, and Ibn Kathir too, naming killing, a prescribed penalty or prison. Al-Muyassar places it in the Hereafter, as does al-Baghawi, who adds that some said it comes soon, in this world. These are readings of a warning, and none hands any reader a sentence to carry out.",
+            "bn": "ইবন কাসীরের মতে এ ফিতনা অন্তরের ভেতরে: কুফর, নিফাক বা বিদআত। সা'দী বলেন শিরক আর অনিষ্ট। তারপর আও ইউসীবাহুম আযাবুন আলীম: অথবা যন্ত্রণাদায়ক শাস্তি তাদের পাকড়াও করবে। তাবারী একে দুনিয়াতেই রাখেন, ইবন কাসীরও, আর তিনি উল্লেখ করেন হত্যা, নির্ধারিত দণ্ড বা কারাবাসের কথা। মুয়াসসার একে রাখে আখিরাতে, বাগাভীও তাই, যদিও তিনি জানান কেউ কেউ বলেছেন এটি দুনিয়াতেই দ্রুত আসবে। এগুলো এক সতর্কবাণীর ব্যাখ্যা। কোনো পাঠকের হাতে কারও উপর রায় কার্যকর করার ভার এদের কোনোটিই তুলে দেয় না।"
+          },
+          {
+            "en": "Ibn Kathir closes with a second general narration, not told about this verse, which he cites from Ahmad and says al-Bukhari and Muslim recorded. Muslim's wording through the same Hammam chain from Abu Hurayra (2284c): \"A person lit fire and when the atmosphere was aglow, moths and insects began to fall into the fire, but I am there to hold them back, but they are plunging into it despite my efforts, and he further added: That is your example and mine. I am there to hold you back from fire and to save you from it, but you are plunging into it despite my efforts.\"",
+            "bn": "ইবন কাসীর শেষ করেন আরেকটি সাধারণ হাদীস দিয়ে, যা এ আয়াত প্রসঙ্গে বর্ণিত নয়। তিনি এটি আহমাদ থেকে আনেন এবং বলেন, বুখারী ও মুসলিম এটি বর্ণনা করেছেন। আবূ হুরায়রা (রাঃ) থেকে একই হাম্মাম সূত্রে মুসলিমের (2284c) শব্দে: \"আমার দৃষ্টান্ত সেই লোকের মতো, যে আগুন জ্বালাল। চারপাশ যখন আলোকিত হলো, তখন পতঙ্গ আর আগুনে পড়া এসব প্রাণী তাতে পড়তে লাগল। সে তাদের ঠেকাতে লাগল, কিন্তু তারা তাকে হারিয়ে দিয়ে আগুনে ঝাঁপিয়ে পড়তে থাকল। তিনি বললেন: এটাই আমার আর তোমাদের দৃষ্টান্ত। আমি তোমাদের কোমরবন্ধ ধরে আগুন থেকে টেনে রাখছি, আগুন থেকে সরে এসো, আগুন থেকে সরে এসো। কিন্তু তোমরা আমাকে হারিয়ে দিয়ে তাতে ঝাঁপিয়ে পড়ছ।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "That image gathers the whole verse. The caller is not calling for himself; his summons is a hand on the belt, pulling back from the fire, and slipping away is breaking free of that hand. To honour his name, to fear provoking him, to answer when he calls: every reading arrives at the same place. A believer does not weigh his word as merely another voice among many.",
+            "bn": "ছবিটা পুরো আয়াতকে এক জায়গায় জড়ো করে। যিনি ডাকছেন, তিনি নিজের জন্য ডাকছেন না। তাঁর ডাক যেন কোমরবন্ধে রাখা হাত, যা আগুন থেকে পেছনে টেনে রাখে, আর চুপিসারে সরে পড়া মানে সেই হাত ছাড়িয়ে নেওয়া। তাঁর নাম সম্মানের সঙ্গে নেওয়া, তাঁকে অসন্তুষ্ট করতে ভয় পাওয়া, তিনি ডাকলে সাড়া দেওয়া: প্রতিটি পাঠ একই জায়গায় পৌঁছায়। মুমিন তাঁর কথাকে আরও অনেক কণ্ঠের মতো আরেকটা কণ্ঠ বলে মাপে না।"
+          }
+        ]
+      }
+    ]
   }
 });

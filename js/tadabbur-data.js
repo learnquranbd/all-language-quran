@@ -49651,6 +49651,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ease and long comfort are gifts, not proof that one is right; do not let them crowd out the remembrance of God, or the good they were given for will wither.",
     "lessonBn": "আরাম আর দীর্ঘ স্বাচ্ছন্দ্য আল্লাহর দান, নিজে ঠিক পথে থাকার প্রমাণ নয়। এগুলোকে আল্লাহর জিকির ঠেলে সরাতে দেবেন না, নইলে যে ভালোর জন্য এগুলো দেওয়া হয়েছিল, সেটাই শুকিয়ে যাবে।"
+  },
+  "24:63": {
+    "reflectionEn": "A gathering is still going on, and someone wants to leave without asking. He waits until another man stands up, steps in behind him, and is gone before anyone notices. The verse sees him, because Allah sees him. Before that, it asks something quieter: do not treat the Messenger's call the way you treat one another's. Some hear it as how we address him, some as his prayer, which is answered, and some as his summons, which is not ours to ignore. Each reading asks the same of me. His word is not one voice among many that I may take or leave. When his guidance reaches me, do I answer it, or slip out behind someone else's back?",
+    "reflectionBn": "মজলিস তখনো চলছে, আর একজন অনুমতি না নিয়েই উঠে যেতে চায়। সে অপেক্ষা করে, কখন আরেকজন উঠবে। তারপর তার আড়ালে গা ঢাকা দিয়ে কেউ টের পাওয়ার আগেই বেরিয়ে যায়। আয়াতটি তাকে দেখে, কারণ আল্লাহ তাকে দেখেন। তার আগে আয়াত আরও নরম একটা কথা বলে: রসূলের ডাককে তোমরা নিজেদের পরস্পরের ডাকের মতো বানিয়ো না। কেউ এর অর্থ বোঝেন, আমরা তাঁকে কীভাবে সম্বোধন করি। কেউ বোঝেন তাঁর দুআ, যা কবুল হয়। কেউ বোঝেন তাঁর আহ্বান, যা উপেক্ষা করার অধিকার আমাদের নেই। প্রতিটি অর্থ আমার কাছে একই জিনিস চায়। তাঁর কথা অনেক কণ্ঠের মধ্যে আরেকটা কণ্ঠ নয় যে ইচ্ছা হলে নেব, না হলে রেখে দেব। তাঁর হিদায়াত যখন আমার কাছে পৌঁছায়, আমি কি সাড়া দিই, নাকি অন্য কারও আড়ালে চুপচাপ সরে পড়ি?",
+    "pointsEn": [
+      "When I speak of the Prophet ﷺ, or hear others speak of him, does the way I name him carry the honour this verse asks for?",
+      "Which of his teachings do I already know but keep treating as advice I may take or leave?",
+      "Where in my life do I hide behind what everyone else is doing, so that my own leaving goes unnoticed?",
+      "If no one at all would see me slip away from a duty, what would still hold me in place?",
+      "What would change if I weighed my habits against his way before weighing them against my own convenience?"
+    ],
+    "pointsBn": [
+      "নবী ﷺ-এর কথা বলার সময়, বা অন্যদের মুখে শোনার সময়, তাঁকে যে নামে ডাকা হয় তাতে কি এ আয়াতের চাওয়া সম্মানটুকু থাকে?",
+      "তাঁর কোন শিক্ষা আমি আগে থেকেই জানি, অথচ এখনো এমন পরামর্শ বলে ধরে রেখেছি যা ইচ্ছা হলে মানব, না হলে মানব না?",
+      "জীবনের কোন জায়গায় আমি সবাই যা করছে তার আড়ালে লুকাই, যাতে আমার সরে পড়াটা কারও চোখে না পড়ে?",
+      "কোনো দায়িত্ব থেকে চুপিসারে সরে গেলে কেউই যদি না দেখত, তবু কোন জিনিস আমাকে জায়গায় ধরে রাখত?",
+      "নিজের সুবিধার পাল্লায় মাপার আগে যদি নিজের অভ্যাসগুলো তাঁর পথের পাল্লায় মাপতাম, তাহলে কী বদলাত?"
+    ],
+    "lessonEn": "The Messenger's call is not like anyone else's: honour him when you name him, answer him when he summons, and do not slip away from his way behind another's back.",
+    "lessonBn": "রসূলের ডাক আর কারও ডাকের মতো নয়: তাঁর নাম নিলে সম্মানের সঙ্গে নিন, তিনি ডাকলে সাড়া দিন, আর অন্যের আড়ালে লুকিয়ে তাঁর পথ থেকে সরে পড়বেন না।"
   }
 };
 
