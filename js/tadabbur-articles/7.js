@@ -2323,6 +2323,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reply Comes in One Verse",
+          "bn": "জবাব এল এক আয়াতেই"
+        },
+        "p": [
+          {
+            "en": "Qul amara rabbi bil-qist: say, my Lord has commanded justice. The verse tells the Prophet ﷺ to answer someone, and that someone stands in 7:28: people who committed an indecency and said they had found their fathers doing it and that Allah had commanded it. At-Tabari reads 7:29 as the reply to exactly them: say to those who claim, lying against Allah, that He ordered them to indecency, my Lord did not command what you say; He commanded justice. Ma'arif al-Qur'an names the practice as their unclothed circling of the Ka'ba, which 7:31 takes up. The sentence runs on into 7:30, which completes it.",
+            "bn": "কুল আমারা রাব্বী বিল-কিসত: বলো, আমার রব ন্যায়ের হুকুম দিয়েছেন। নবী ﷺ-কে বলা হচ্ছে কাউকে জবাব দিতে, আর তারা আছে ৭:২৮ আয়াতে। তারা অশ্লীল কাজ করে বলত, বাপ-দাদাদের এমন করতে দেখেছি, আর আল্লাহই আমাদের এর হুকুম দিয়েছেন। তাবারী ৭:২৯ আয়াতকে ঠিক তাদেরই জবাব হিসেবে পড়েন: যারা আল্লাহর নামে মিথ্যা বলে দাবি করে যে তিনি তাদের অশ্লীলতার হুকুম দিয়েছেন, তাদের বলে দাও, তোমরা যা বলছ আমার রব তার হুকুম দেননি, তিনি হুকুম দিয়েছেন ন্যায়ের। মাআরিফুল কুরআন জানায়, সেই রীতি ছিল বস্ত্রহীন অবস্থায় কাবা তাওয়াফ, যার প্রসঙ্গ ৭:৩১ আয়াতে এসেছে। বাক্যটি গড়িয়ে গেছে ৭:৩০ আয়াত পর্যন্ত, সেখানেই তা পূর্ণ হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qist, and What It Holds",
+          "bn": "কিসত শব্দে কী কী আছে"
+        },
+        "p": [
+          {
+            "en": "What is the qist that was commanded? Through at-Tabari, Mujahid and as-Suddi both gloss it as justice, al-'adl. Ibn Kathir widens it: justice and uprightness, al-istiqama. As-Sa'di says where it applies: justice in worship and in dealings, as against wrong and oppression. Ma'arif al-Qur'an, drawing on Ruh al-Ma'ani, takes qist as balance, conduct that neither falls short of the appointed limits nor exceeds them, which takes in every act of worship and every ruling of the Shari'a.",
+            "bn": "যে কিসতের হুকুম এল, সেটা কী? তাবারীর বর্ণনায় মুজাহিদ ও সুদ্দী দুজনেই এর অর্থ বলেন আদল, অর্থাৎ ন্যায়। ইবন কাসীর অর্থটা একটু বড় করেন: ন্যায় আর ইস্তিকামাত, মানে সোজা পথে অটল থাকা। সা'দী বলে দেন এর জায়গা কোথায়: ইবাদতে ইনসাফ, লেনদেনে ইনসাফ, জুলুম আর অবিচারের বিপরীতে। মাআরিফুল কুরআন রূহুল মাআনীর বরাতে কিসতকে দেখে ভারসাম্য হিসেবে। এমন আচরণ, যা নির্ধারিত সীমার নিচেও নামে না, সীমা ছাড়িয়েও যায় না। সেই হিসেবে প্রতিটি ইবাদত আর শরীয়তের প্রতিটি বিধানই এর ভেতরে পড়ে।"
+          },
+          {
+            "en": "Al-Baghawi records three glosses side by side. Ibn 'Abbas: with la ilaha illallah. Ad-Dahhak: with tawhid. Mujahid and as-Suddi: with justice. Al-Qurtubi also puts Ibn 'Abbas's reading first, then justice as something said by others, and notes a word left unsaid in the sentence: He commanded justice, so obey Him. Neither commentator sets the glosses against each other, and the word is wide enough to hold both a declaration of His oneness and just dealing.",
+            "bn": "বাগাভী তিনটি ব্যাখ্যা পাশাপাশি রাখেন। ইবন আব্বাস (রাঃ): লা ইলাহা ইল্লাল্লাহ। দাহহাক: তাওহীদ। মুজাহিদ ও সুদ্দী: ন্যায়। কুরতুবীও প্রথমে ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা আনেন, তারপর 'বলা হয়' বলে আনেন ন্যায়ের অর্থ। তিনি দেখান, বাক্যে একটা কথা উহ্য আছে: তিনি ন্যায়ের হুকুম দিয়েছেন, সুতরাং তাঁর আনুগত্য করো। কোনো মুফাসসিরই ব্যাখ্যাগুলোকে মুখোমুখি দাঁড় করান না। শব্দটা এত প্রশস্ত যে তাঁর একত্বের ঘোষণা আর ন্যায্য লেনদেন, দুটোই এতে ধরে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faces Set at Every Masjid",
+          "bn": "প্রতিটি মসজিদে মুখ স্থির"
+        },
+        "p": [
+          {
+            "en": "Wa aqimu wujuhakum 'inda kulli masjid: and set your faces aright at every masjid. At-Tabari reports two views. One: turn your faces to the Ka'ba wherever you pray. Mujahid, through Ibn Abi Najih, adds in the church and elsewhere; as-Suddi says the masjid here is the Ka'ba; Ibn Zayd says set them to the qibla Allah commanded you. The other, voiced by ar-Rabi', is sincerity: that you call on none but Him and make the religion purely His.",
+            "bn": "ওয়া আকীমূ উজূহাকুম ইনদা কুল্লি মাসজিদ: আর প্রতিটি মসজিদে নিজেদের মুখ ঠিক রাখো। তাবারী দুই মত উল্লেখ করেন। একটি মত: যেখানেই নামাজ পড়ো, মুখ ফেরাও কাবার দিকে। ইবন আবী নাজীহের সূত্রে মুজাহিদ যোগ করেন, গির্জায় হোক বা অন্য কোথাও। সুদ্দী বলেন, এখানে মসজিদ মানে কাবা। ইবন যায়দ বলেন, মুখ রাখো সেই কিবলার দিকে, যার হুকুম আল্লাহ তোমাদের দিয়েছেন। অন্য মতটি রাবী'-র: এর অর্থ ইখলাস। তাঁকে ছাড়া কাউকে ডাকবে না, দীনকে শুধু তাঁর জন্য খাঁটি রাখবে।"
+          },
+          {
+            "en": "At-Tabari prefers ar-Rabi''s reading. The verse, he says, addresses Arab idolaters who had no churches or synagogues; those belonged to the people of the two Books, and it makes no sense to tell someone who never prays in a church to face the Ka'ba inside it. So they were to turn their prayer to their Lord, not to idols, and to make their call purely His, not the muka' and tasdiya, the two words 8:35 uses for their prayer at the House.",
+            "bn": "তাবারী রাবী'-র ব্যাখ্যাকেই অগ্রাধিকার দেন। তাঁর যুক্তি, আয়াতের সম্বোধন আরবের মুশরিকদের প্রতি, যাদের কোনো গির্জা বা উপাসনালয় ছিল না। ওগুলো ছিল দুই কিতাবের অনুসারীদের। যে কখনো গির্জায় নামাজ পড়ে না, তাকে গির্জার ভেতরে কাবার দিকে মুখ ফেরাতে বলা অর্থহীন। তাই তারা নামাজে মুখ ফেরাবে রবের দিকে, মূর্তির দিকে নয়। তাদের ডাক হবে শুধু তাঁর জন্য, মুকা আর তাসদিয়া নয়। ৮:৩৫ আয়াত কাবার কাছে তাদের নামাজের বর্ণনায় এই দুই শব্দই ব্যবহার করেছে।"
+          },
+          {
+            "en": "Others read the phrase as a word about place. Al-Qurtubi glosses it: turn to Him in every prayer towards the qibla, in whichever masjid you are. Al-Baghawi reports ad-Dahhak: when the prayer is due and you are at a masjid, pray in it, and let none of you say, I will pray in my own masjid. Ma'arif al-Qur'an notes that most commentators take masjid here as prostration, so the command is to be upright at every prayer.",
+            "bn": "কেউ কেউ বাক্যাংশটি জায়গার কথা হিসেবে পড়েন। কুরতুবীর ব্যাখ্যা: প্রতিটি নামাজে কিবলার দিকে তাঁর অভিমুখী হও, যে মসজিদেই থাকো। বাগাভী দাহহাকের কথা আনেন: নামাজের সময় হলে আর তোমরা কোনো মসজিদের কাছে থাকলে সেখানেই পড়ে নাও। কেউ যেন না বলে, আমি আমার নিজের মসজিদেই পড়ব। মাআরিফুল কুরআন জানায়, বেশির ভাগ মুফাসসির এখানে মসজিদ বলতে সিজদা বুঝেছেন। তাহলে হুকুমটা হলো প্রতিটি নামাজে ঠিকঠাক থাকা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Correct and Sincere Together",
+          "bn": "সঠিকও, খাঁটিও"
+        },
+        "p": [
+          {
+            "en": "Wad'uhu mukhlisina lahu d-din: and call on Him, making the religion sincerely His. At-Tabari reads the call as action: work for your Lord, sincere to Him in religion and obedience, mixing no shirk into it. Ar-Rabi' sets the clause in order: make the religion, the call and the deed purely His, then turn towards the Sacred House. As-Sa'di notes that du'a here covers both the call of asking and the call of worship, and adds: do not show off, and seek in it nothing but servitude to Allah and His pleasure.",
+            "bn": "ওয়াদঊহু মুখলিসীনা লাহুদ-দীন: আর দীনকে তাঁর জন্য খাঁটি রেখে তাঁকে ডাকো। তাবারী এ ডাককে আমল হিসেবে পড়েন: দীন আর আনুগত্যে খাঁটি থেকে রবের জন্য কাজ করো, এতে শিরকের কোনো মিশেল রেখো না। রাবী' অংশটাকে ধাপে ধাপে সাজান: দীন, ডাক আর আমল তাঁর জন্য খাঁটি করো, তারপর মুখ ফেরাও বাইতুল হারামের দিকে। সা'দী মনে করিয়ে দেন, এখানে দোয়া দুই রকমই বোঝায়, চাওয়ার দোয়া আর ইবাদতের দোয়া। তাঁর কথা: লোক দেখিয়ো না, আর এ ডাকে আল্লাহর বন্দেগি ও তাঁর সন্তুষ্টি ছাড়া কিছু খুঁজো না।"
+          },
+          {
+            "en": "Ibn Kathir reads the two commands as a pair: uprightness in worship, which is following the messengers in what they brought, and sincerity; for Allah does not accept a deed until it joins two pillars, that it be correct and agree with the Shari'a, and that it be free of shirk. Ma'arif al-Qur'an makes the same pairing as outward and inward, the face set aright and the sincere call, neither enough without the other, and it calls showing off, riya', a concealed shirk.",
+            "bn": "ইবন কাসীর দুটি হুকুমকে জোড়া হিসেবে পড়েন: ইবাদতে সোজা থাকা, মানে রাসূলগণ যা এনেছেন তার অনুসরণ, আর ইখলাস। কারণ দুটি স্তম্ভ একসাথে না থাকলে আল্লাহ কোনো আমল কবুল করেন না: আমলটা সঠিক হবে, শরীয়তের সাথে মিলবে, আর শিরক থেকে মুক্ত থাকবে। মাআরিফুল কুরআন একই জোড়াকে দেখে বাইরে আর ভেতরে ভাগ করে: ঠিক করে রাখা মুখ আর খাঁটি ডাক, একটা ছাড়া অন্যটা যথেষ্ট নয়। লোক দেখানো, অর্থাৎ রিয়াকে সেখানে বলা হয়েছে গোপন শিরক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As He Began You",
+          "bn": "যেভাবে তিনি শুরু করেছেন"
+        },
+        "p": [
+          {
+            "en": "Kama bada'akum ta'udun: as He began you, you will return. Ibn Kathir says openly that the meaning was disputed. The first reading is resurrection. Mujahid, through Ibn Abi Najih: He will bring you to life after your death. Al-Hasan al-Basri: as He began you in this world, so you will return living on the Day of Resurrection. Qatada: He created them when they were nothing, then they passed away, then He will bring them back. 'Abd ar-Rahman ibn Zayd: as He began you first, He will bring you back last.",
+            "bn": "কামা বাদাআকুম তাঊদূন: যেভাবে তিনি তোমাদের শুরু করেছেন, সেভাবেই তোমরা ফিরবে। ইবন কাসীর খোলাখুলি বলেন, এর অর্থ নিয়ে মতভেদ আছে। প্রথম ব্যাখ্যা পুনরুত্থান। ইবন আবী নাজীহের সূত্রে মুজাহিদ: মৃত্যুর পর তিনি তোমাদের আবার জীবিত করবেন। হাসান বসরী: দুনিয়ায় তিনি যেভাবে তোমাদের শুরু করেছেন, কিয়ামতের দিন তোমরা সেভাবেই জীবিত হয়ে ফিরবে। কাতাদা: তারা কিছুই ছিল না, তিনি তাদের সৃষ্টি করলেন, তারপর তারা চলে গেল, তারপর তিনি আবার তাদের ফিরিয়ে আনবেন। আবদুর রহমান ইবন যায়দ: প্রথমে যেভাবে শুরু করেছেন, শেষে সেভাবেই ফিরিয়ে আনবেন।"
+          },
+          {
+            "en": "Ibn Kathir reports that at-Tabari chose this reading. The copy of at-Tabari's commentary used for this page stops before the clause, so his choice is given only as Ibn Kathir reports it. As-Sa'di takes the same reading and draws out its argument: the One able to begin your creation is able to repeat it, and the repeating is easier than the beginning. The Muyassar reads it as a call to believe in the raising after death: as He brought you out of nothing, He is able to give you life again.",
+            "bn": "ইবন কাসীর জানান, তাবারী এই ব্যাখ্যাই বেছে নিয়েছেন। এ লেখার জন্য তাবারীর তাফসীরের যে কপি পড়া হয়েছে, তা এই অংশের আগেই থেমে গেছে। তাই তাঁর পছন্দের কথা শুধু ইবন কাসীরের বর্ণনা থেকে নেওয়া। সা'দীও একই ব্যাখ্যা নেন এবং তা থেকে যুক্তি বের করেন: যিনি তোমাদের সৃষ্টি শুরু করতে পেরেছেন, তিনি তা আবার করতেও পারেন। বরং আবার করা শুরু করার চেয়ে সহজ। মুয়াসসার একে পড়ে মৃত্যুর পর পুনরুত্থানে ঈমান আনার আহ্বান হিসেবে: যিনি তোমাদের শূন্য থেকে অস্তিত্বে এনেছেন, তিনি আবার তোমাদের জীবন দিতে সক্ষম।"
+          },
+          {
+            "en": "Others set the clause beside other verses. Al-Qurtubi gives 6:94 as its counterpart, where people come to Allah alone as He created them the first time, and reports az-Zajjaj linking it to 7:25: from it you will be brought forth, as He began you. Al-Baghawi gives Qatada's other wording: from dust He began them and to dust they return, with 20:55 as its parallel. Ma'arif al-Qur'an, citing Ruh al-Ma'ani, sees in you will return, rather than We will raise you, a hint at how little the return asks of His power.",
+            "bn": "কেউ কেউ অংশটিকে অন্য আয়াতের পাশে রাখেন। কুরতুবী এর সমতুল্য হিসেবে আনেন ৬:৯৪ আয়াত, যেখানে মানুষ আল্লাহর কাছে আসে একা, ঠিক যেভাবে তিনি প্রথমবার তাদের সৃষ্টি করেছিলেন। তিনি যাজ্জাজের কথাও আনেন, যিনি অংশটিকে জুড়ে দেন ৭:২৫ আয়াতের সাথে: সেখান থেকেই তোমাদের বের করা হবে, যেভাবে তিনি তোমাদের শুরু করেছিলেন। বাগাভী কাতাদার আরেকটি ভাষ্য আনেন: মাটি থেকে তিনি তাদের শুরু করেছেন, মাটিতেই তারা ফিরবে। এর সমতুল্য ২০:৫৫ আয়াত। মাআরিফুল কুরআন রূহুল মাআনীর বরাতে লক্ষ করে, বলা হয়েছে তোমরা ফিরবে, আমি তোমাদের ওঠাব নয়। হয়তো এতে ইঙ্গিত আছে, ফিরিয়ে আনা তাঁর কুদরতের জন্য কত সামান্য ব্যাপার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Barefoot Before Him Again",
+          "bn": "আবার খালি পায়ে তাঁর সামনে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, Ibn Kathir says, supported the resurrection reading with a hadith of Ibn 'Abbas, and Ibn Kathir adds that it is in both Sahihs. Al-Bukhari gives it in several narrations. In one (6525), Ibn 'Abbas says: I heard Allah's Messenger ﷺ while he was delivering a sermon on a pulpit, saying, \"You will meet Allah barefooted, naked, and uncircumcised.\" Al-Bukhari includes it in his Sahih, and it puts a picture on what returning as one began will look like.",
+            "bn": "ইবন কাসীর জানান, তাবারী পুনরুত্থানের ব্যাখ্যার পক্ষে ইবন আব্বাস (রাঃ)-এর একটি হাদীস এনেছেন। ইবন কাসীর যোগ করেন, হাদীসটি দুই সহীহতেই আছে। বুখারী এটি কয়েকটি বর্ণনায় এনেছেন। একটিতে (৬৫২৫) ইবন আব্বাস (রাঃ) বলেন: আমি রাসূলুল্লাহ ﷺ-কে মিম্বারে খুতবা দেওয়ার সময় বলতে শুনেছি, \"তোমরা আল্লাহর সাথে সাক্ষাৎ করবে খালি পায়ে, বস্ত্রহীন অবস্থায়, খতনাবিহীন।\" বুখারী এটি তাঁর সহীহতে রেখেছেন। যেভাবে শুরু হয়েছিল সেভাবে ফেরা দেখতে কেমন হবে, এ হাদীস তার একটা ছবি চোখের সামনে এনে দেয়।"
+          },
+          {
+            "en": "Another narration in the same collection (4740), through Shu'ba from al-Mughira ibn an-Nu'man, the chain Ibn Kathir names, has the Prophet ﷺ follow those words by reciting 21:104: as We began the first creation, We shall repeat it, a promise binding on Us. The return mirrors the beginning down to the body: no shoe, no garment. The surah will soon tell the children of Adam to take their adornment at every masjid (7:31); here it shows how they will stand on the Day.",
+            "bn": "একই গ্রন্থের আরেক বর্ণনায় (৪৭৪০), শু'বা থেকে মুগীরা ইবন নু'মানের সূত্রে, যে সনদের কথা ইবন কাসীর বলেছেন, নবী ﷺ ওই কথার পর ২১:১০৪ আয়াত তিলাওয়াত করেন: যেভাবে আমি প্রথম সৃষ্টির সূচনা করেছিলাম, সেভাবেই তার পুনরাবৃত্তি করব, এ আমার দায়িত্বে থাকা প্রতিশ্রুতি। ফেরাটা শুরুর হুবহু প্রতিচ্ছবি, দেহ পর্যন্ত: পায়ে জুতা নেই, গায়ে কাপড় নেই। একটু পরেই ৭:৩১ আয়াতে এই সূরা আদম সন্তানকে বলবে প্রতিটি মসজিদে সাজসজ্জা নিতে। আর এখানে দেখাচ্ছে, কিয়ামতের দিন তারা কীভাবে দাঁড়াবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised on What Was Written",
+          "bn": "যা লেখা ছিল, তার উপরই ওঠা"
+        },
+        "p": [
+          {
+            "en": "The second reading takes the return as a return to what was decreed. 'Ali ibn Abi Talha reports from Ibn 'Abbas: Allah began the creation of the children of Adam as believer and disbeliever, as in 64:2, and He returns them on the Day of Resurrection as He began them. Waqa' ibn Iyas reports from Mujahid: the Muslim is raised a Muslim and the disbeliever a disbeliever. Abu l-'Aliya: they were returned to His knowledge of them.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় ফেরা মানে তাকদীরে যা লেখা, সেখানে ফেরা। আলী ইবন আবী তালহা ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: আল্লাহ আদম সন্তানের সৃষ্টি শুরু করেছেন মুমিন ও কাফির হিসেবে, যেমন ৬৪:২ আয়াতে আছে। কিয়ামতের দিন তিনি তাদের সেভাবেই ফিরিয়ে আনবেন, যেভাবে শুরু করেছিলেন। ওয়াক্কা' ইবন ইয়াস মুজাহিদ থেকে বর্ণনা করেন: মুসলিমকে ওঠানো হবে মুসলিম হিসেবে, কাফিরকে কাফির হিসেবে। আবুল আলিয়া বলেন: তাদের ফিরিয়ে দেওয়া হলো তাদের সম্পর্কে তাঁর জ্ঞানের দিকে।"
+          },
+          {
+            "en": "Sa'id ibn Jubayr: as it was written for you, so you will be. Muhammad ibn Ka'b al-Qurazi: whoever Allah began on wretchedness comes to it even if he did the deeds of the happy, as Iblis did, and whoever He began on happiness comes to it even if he did the deeds of the wretched, as the sorcerers did. As-Suddi, reading on into 7:30: as We created you, a party guided and a party astray, so you will return. Ibn Kathir says a hadith of Ibn Mas'ud in al-Bukhari, on the decree and a person's final deeds, supports this reading.",
+            "bn": "সাঈদ ইবন জুবায়র বলেন: তোমাদের জন্য যা লেখা হয়েছে, তোমরা তা-ই হবে। মুহাম্মাদ ইবন কা'ব কুরাযীর কথা: আল্লাহ যার সৃষ্টি শুরু করেছেন দুর্ভাগ্যের উপর, সে শেষে সেখানেই পৌঁছায়, যদিও সে সৌভাগ্যবানদের আমল করে থাকে, যেমন করেছিল ইবলীস। আর যার শুরু সৌভাগ্যের উপর, সে সেখানেই পৌঁছায়, যদিও দুর্ভাগাদের আমল করে থাকে, যেমন করেছিল জাদুকরেরা। সুদ্দী ৭:৩০ আয়াত পর্যন্ত মিলিয়ে পড়ে বলেন: আমি যেভাবে তোমাদের সৃষ্টি করেছি, একদল হিদায়াতপ্রাপ্ত আর একদল পথভ্রষ্ট, সেভাবেই তোমরা ফিরবে। ইবন কাসীর বলেন, বুখারীতে থাকা ইবন মাসউদ (রাঃ)-এর একটি হাদীস, যা তাকদীর আর মানুষের শেষ আমল নিয়ে, এই ব্যাখ্যাকে সমর্থন করে।"
+          },
+          {
+            "en": "He adds Sahl ibn Sa'd's hadith, which he places in al-Bukhari's account of a man at Uhud. On al-Bukhari's page (6607), a man who fought harder than anyone, of whom the Prophet ﷺ had said that he was of the people of the Fire, took his own life when wounded; the Prophet ﷺ then said that deeds are decided by their endings. Al-Baghawi and Ibn Kathir both bring Jabir's hadith, which Muslim records in his Sahih (2878): \"Every servant would be raised (in the same very state) in which he dies.\"",
+            "bn": "এরপর ইবন কাসীর সাহল ইবন সা'দ (রাঃ)-এর হাদীস আনেন, যেটিকে তিনি বুখারীতে উহুদের এক ব্যক্তির ঘটনার অংশ বলেন। বুখারীর পাতায় (৬৬০৭) আছে, এক ব্যক্তি সবার চেয়ে প্রবল লড়াই করছিল, অথচ নবী ﷺ তার সম্পর্কে বলেছিলেন সে জাহান্নামের লোক। আহত হয়ে লোকটি নিজের প্রাণ নিজেই নিয়ে নিল। তখন নবী ﷺ বললেন, আমলের ফয়সালা হয় শেষ আমল দিয়ে। বাগাভী ও ইবন কাসীর দুজনেই জাবির (রাঃ)-এর হাদীস আনেন, যা মুসলিম তাঁর সহীহতে বর্ণনা করেছেন (২৮৭৮): \"প্রত্যেক বান্দাকে সেই অবস্থাতেই ওঠানো হবে, যে অবস্থায় সে মারা যায়।\""
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fitra Held Beside the Decree",
+          "bn": "ফিতরা আর তাকদীর পাশাপাশি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir does not leave the second reading standing alone. If it is the meaning, he says, it must be held together with 30:30, the fitra of Allah on which He created people, and with the hadith from both Sahihs through Abu Hurayra that every child is born on the fitra and its parents make it a Jew, a Christian or a Magian (al-Bukhari 1385 carries it). He adds a long hadith of 'Iyad ibn Himar in Muslim (2865), in which Allah says He created His servants all upright, hunafa', and devils drew them away from their religion.",
+            "bn": "ইবন কাসীর দ্বিতীয় ব্যাখ্যাকে একা দাঁড় করিয়ে রাখেন না। তিনি বলেন, অর্থ যদি এটাই হয়, তবে একে মেলাতে হবে ৩০:৩০ আয়াতের সাথে, আল্লাহর সেই ফিতরা, যার উপর তিনি মানুষ সৃষ্টি করেছেন। মেলাতে হবে দুই সহীহতে আবু হুরায়রা (রাঃ)-এর সূত্রে আসা হাদীসের সাথেও: প্রতিটি শিশু জন্মায় ফিতরার উপর, তারপর তার বাবা-মা তাকে ইহুদি, খ্রিস্টান বা অগ্নিপূজক বানায় (বুখারী ১৩৮৫ এটি বর্ণনা করেছে)। তিনি মুসলিম থেকে ইয়াদ ইবন হিমার (রাঃ)-এর একটি দীর্ঘ হাদীসও আনেন (২৮৬৫)। সেখানে আল্লাহ বলেন, তিনি তাঁর সব বান্দাকে হানীফ, অর্থাৎ সরল পথের উপর সৃষ্টি করেছেন, পরে শয়তানেরা এসে তাদের দীন থেকে সরিয়ে নিয়ে গেছে।"
+          },
+          {
+            "en": "His way of holding them together: Allah created all people knowing Him and His oneness, took their covenant on it and set it in their natures, and with that decreed that some would be wretched and some happy, so that believer and disbeliever appear later, in a second state. He cites 64:2 again, with 87:3, who measured and then guided, and 20:50. The fitra is where everyone begins; what the decree holds is shown to no one in advance.",
+            "bn": "দুটোকে তিনি এভাবে মেলান। আল্লাহ সব মানুষকে সৃষ্টি করেছেন তাঁকে আর তাঁর একত্বকে চেনার স্বভাব দিয়ে, এর উপর তাদের থেকে অঙ্গীকার নিয়েছেন, আর তা তাদের স্বভাবে গেঁথে দিয়েছেন। সেই সাথে নির্ধারণ করেছেন, কেউ হবে দুর্ভাগা, কেউ সৌভাগ্যবান। ফলে মুমিন আর কাফির আলাদা হয় পরে, দ্বিতীয় অবস্থায়। তিনি আবার ৬৪:২ আয়াত আনেন, সাথে ৮৭:৩, যিনি পরিমাপ করেছেন তারপর পথ দেখিয়েছেন, আর ২০:৫০। ফিতরা সবার শুরুর জায়গা। তাকদীরে কী আছে, তা আগে থেকে কাউকে দেখানো হয় না।"
+          },
+          {
+            "en": "Two things follow. First, these are two readings of one clause, each with early authorities behind it, and the tafsirs give both; this page does not choose between them, nor settle what theologians have long argued about the decree. Second, the reading about decree gives no one knowledge of another person's ending; Sahl's hadith itself turns on a man whose end the onlookers did not foresee. Both readings send the reader back to the same place: the deed in hand.",
+            "bn": "এ থেকে দুটি কথা আসে। এক, এগুলো একই বাক্যাংশের দুটি ব্যাখ্যা, প্রত্যেকটির পেছনে আছেন পূর্বসূরি আলেমরা, আর তাফসীরগুলো দুটোই এনেছে। এ লেখা এর কোনোটিকে বেছে নেয় না, আর তাকদীর নিয়ে কালামশাস্ত্রবিদদের দীর্ঘ তর্কের মীমাংসাও এখানে হচ্ছে না। দুই, তাকদীরের ব্যাখ্যা কাউকে অন্য কারও শেষ পরিণতির জ্ঞান দেয় না। সাহল (রাঃ)-এর হাদীসটাই এমন এক লোককে ঘিরে, যার শেষ পরিণতি দর্শকেরা আঁচ করতে পারেনি। দুই ব্যাখ্যাই পাঠককে ফিরিয়ে আনে একই জায়গায়: হাতের সামনের আমল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Return Comes",
+          "bn": "ফেরার দিন আসার আগে"
+        },
+        "p": [
+          {
+            "en": "The verse was spoken, at-Tabari says, to Arab idolaters who claimed Allah had commanded their indecency. It describes and answers them; it licenses nothing against any living person or community, and the reading about decree licenses no one to say of anyone that he was written for the Fire. What it asks of each reader is narrower: justice in every dealing and act of worship, a face turned to Him at every prayer, a call with no one else inside it, and a check on whether a habit in worship comes from His command or only from the fathers. What goes back with us is what we do today.",
+            "bn": "তাবারী বলেন, আয়াতটি বলা হয়েছিল আরবের সেই মুশরিকদের, যারা দাবি করত আল্লাহই তাদের অশ্লীল কাজের হুকুম দিয়েছেন। আয়াত তাদের অবস্থা বর্ণনা করে আর তাদের জবাব দেয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। তাকদীরের ব্যাখ্যাও কাউকে এ অনুমতি দেয় না যে সে কারও সম্পর্কে বলবে, তার জন্য জাহান্নাম লেখা আছে। প্রত্যেক পাঠকের কাছে আয়াতের চাওয়া আরও সরু: প্রতিটি লেনদেন আর ইবাদতে ইনসাফ, প্রতিটি নামাজে তাঁর দিকে ফেরানো মুখ, এমন ডাক যার ভেতরে আর কেউ নেই। আর যাচাই করা, ইবাদতের কোনো অভ্যাস তাঁর হুকুম থেকে এসেছে, নাকি শুধু বাপ-দাদাদের দেখাদেখি। ফেরার দিন সঙ্গে যাবে সেই আমল, যা আজ করছি।"
+          }
+        ]
+      }
+    ]
+  },
   "7:31": {
     "sections": [
       {

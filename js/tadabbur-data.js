@@ -43779,6 +43779,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for the clothing that covers and adorns you, and take greater care over the garment of taqwa, which is better than both.",
     "lessonBn": "যে পোশাক আপনাকে ঢেকে রাখে ও সাজায়, তার জন্য আল্লাহর শুকরিয়া আদায় করুন, আর তাকওয়ার পোশাকের প্রতি আরও বেশি যত্ন নিন, কারণ সেটাই দুটোর চেয়ে উত্তম।"
+  },
+  "7:29": {
+    "reflectionEn": "Some people defended a shameful practice by saying God had commanded it. The reply takes one verse. My Lord commands justice. Set your faces aright at every place of prostration. Call on Him with a religion that is His alone. Then, without a pause, it turns to the end of the road: as He began you, you will return. The command and the return stand side by side, as if a deed cannot be judged apart from where its doer is heading. Justice in what I owe, a face turned only to Him, a call with no one else inside it. Do I measure my worship by this verse, or by habit and what others did before me? If I return as I began, what am I carrying back?",
+    "reflectionBn": "কিছু লোক একটা লজ্জাজনক রীতির পক্ষে যুক্তি দিত: আল্লাহই নাকি এর হুকুম দিয়েছেন। জবাব এল এক আয়াতে। আমার রব ন্যায়ের হুকুম দিয়েছেন। প্রতিটি সিজদার জায়গায় নিজের মুখ ঠিক রাখো। তাঁকে ডাকো এমন দীন নিয়ে, যা শুধু তাঁরই। তারপর কোনো বিরতি ছাড়াই আয়াত চলে যায় পথের শেষ মাথায়: তিনি যেভাবে তোমাদের শুরু করেছেন, সেভাবেই তোমরা ফিরবে। হুকুম আর ফেরা পাশাপাশি রাখা, যেন বলা হচ্ছে, মানুষ কোথায় যাচ্ছে তা বাদ দিয়ে তার আমলের বিচার হয় না। পাওনার বেলায় ইনসাফ, শুধু তাঁর দিকে ফেরানো মুখ, আর এমন ডাক যার ভেতরে আর কেউ নেই। আমি কি আমার ইবাদত মাপি এই আয়াত দিয়ে, নাকি অভ্যাস আর আগের লোকদের দেখাদেখি? আর যেভাবে শুরু হয়েছিলাম সেভাবেই যদি ফিরি, তবে সঙ্গে করে কী নিয়ে ফিরব?",
+    "pointsEn": [
+      "Is there something I do in worship only because I found others doing it, without ever asking whether Allah commanded it?",
+      "Where in my dealings this week did I lean towards myself and away from justice?",
+      "When I stand to pray, is my face turned to Him alone, or also to whoever might be watching?",
+      "If I were raised on the state I am in today, would I be content with it?",
+      "What deed would I want to be my last, and what is keeping me from doing it now?"
+    ],
+    "pointsBn": [
+      "ইবাদতে এমন কিছু কি করি, যা শুধু অন্যদের করতে দেখেছি বলে করি, আল্লাহ এর হুকুম দিয়েছেন কি না তা কখনো জিজ্ঞেস না করেই?",
+      "এ সপ্তাহে লেনদেনের কোন জায়গায় আমি ইনসাফ ছেড়ে নিজের দিকে ঝুঁকে পড়েছি?",
+      "নামাজে দাঁড়ালে আমার মুখ কি শুধু তাঁর দিকেই ফেরানো থাকে, নাকি যে দেখছে তার দিকেও?",
+      "আজ যে অবস্থায় আছি, সে অবস্থাতেই যদি আমাকে ওঠানো হয়, আমি কি তাতে খুশি থাকব?",
+      "কোন আমলটা আমার জীবনের শেষ আমল হোক বলে চাই, আর সেটা এখনই করতে আমাকে কী আটকে রেখেছে?"
+    ],
+    "lessonEn": "Worship Allah with justice, a face set towards Him and a sincere call, and live knowing you will return to Him as He first made you.",
+    "lessonBn": "ইনসাফ, তাঁর দিকে স্থির মুখ আর খাঁটি ডাক নিয়ে আল্লাহর ইবাদত করুন, আর মনে রেখে বাঁচুন যে তিনি যেভাবে প্রথম বানিয়েছেন, সেভাবেই তাঁর কাছে ফিরবেন।"
   }
 };
 
