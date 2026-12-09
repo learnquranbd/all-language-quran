@@ -48533,6 +48533,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No one wins a hearing with Allah over His head; even the angels intercede only for those He approves, and they fear Him. Seek His pleasure, and never feel safe.",
     "lessonBn": "আল্লাহকে ডিঙিয়ে কেউ তাঁর কাছে সুপারিশ পায় না; ফেরেশতারাও সুপারিশ করে কেবল তাঁর পছন্দের মানুষের জন্য, আর তারাও তাঁকে ভয় করে। তাঁর সন্তুষ্টি খুঁজুন, আর কখনো নিজেকে নিরাপদ ভাববেন না।"
+  },
+  "20:98": {
+    "reflectionEn": "The sentence on the Samiri has been passed, and Musa (AS) turns from the one man to the whole crowd. Your god is only Allah, besides whom there is no god. When the calf first appeared, they had pointed at it and said, this is your god. Now the same words come back with the true name after them. Then one last clause: He has encompassed all things in knowledge. The calf could not answer a single word, and held no harm or benefit for anyone. The One who alone deserves worship knows every leaf that falls. So the verse leaves me a plain test: what do I love, hope in, fear and call on most, and does it know me at all?",
+    "reflectionBn": "সামিরীর শাস্তি ঘোষণা হয়ে গেছে। এবার মূসা (আঃ) একজন মানুষের দিক থেকে মুখ ফেরান গোটা জনতার দিকে: তোমাদের ইলাহ তো কেবল আল্লাহ, তিনি ছাড়া কোনো ইলাহ নেই। বাছুরটা যখন প্রথম বেরিয়ে এসেছিল, তারা সেটার দিকে আঙুল তুলে বলেছিল, এই তো তোমাদের ইলাহ। এখন সেই একই কথা ফিরে আসে, তবে সঙ্গে আসল নামটি নিয়ে। তারপর শেষ একটি বাক্য: সব কিছুকে তিনি জ্ঞান দিয়ে ঘিরে রেখেছেন। বাছুরটা একটা কথারও জবাব দিতে পারত না, কারও ক্ষতি বা উপকারের ক্ষমতাও তার ছিল না। আর যিনি একাই ইবাদতের হকদার, গাছ থেকে ঝরে পড়া প্রতিটি পাতার খবরও তিনি রাখেন। তাই আয়াতটি আমার সামনে একটা সোজা পরীক্ষা রেখে যায়: আমি সবচেয়ে বেশি কাকে ভালোবাসি, কার কাছে আশা রাখি, কাকে ভয় করি, বিপদে কাকে ডাকি? আর সে কি আদৌ আমার খবর রাখে?",
+    "pointsEn": [
+      "If someone watched where my hopes and fears went in an ordinary week, what would they say my god is?",
+      "Is there something I keep turning to, a person, a habit, a source of comfort, that cannot answer me and holds no real harm or benefit?",
+      "When I say there is no god but Him, do I hear a sentence I know by heart, or a claim on my love, hope and fear?",
+      "How would today change if I kept in mind that nothing in me, spoken or hidden, falls outside His knowledge?",
+      "When I correct someone's wrong, do I end by pointing them to Allah, or only to their fault?"
+    ],
+    "pointsBn": [
+      "সাধারণ একটা সপ্তাহে আমার আশা আর ভয় কোন দিকে যায়, কেউ যদি তা খেয়াল করে দেখে, সে আমার ইলাহ বলে কাকে চিনবে?",
+      "এমন কিছু কি আছে, কোনো মানুষ, কোনো অভ্যাস বা সান্ত্বনার কোনো উৎস, যার কাছে আমি বারবার ফিরে যাই, অথচ সে আমার ডাকের জবাব দিতে পারে না, আসল কোনো ক্ষতি বা উপকারও তার হাতে নেই?",
+      "'তিনি ছাড়া কোনো ইলাহ নেই' বলার সময় আমি কি শুধু মুখস্থ একটা বাক্য শুনি, নাকি টের পাই যে এ কথা আমার ভালোবাসা, আশা আর ভয়ের উপর দাবি রাখে?",
+      "আমার ভেতরের কিছুই, মুখে বলা হোক বা গোপন থাকুক, তাঁর জ্ঞানের বাইরে নেই। এ কথা মনে রাখলে আজকের দিনটা কেমন বদলে যেত?",
+      "কারও ভুল শোধরানোর সময় আমি কি শেষে তাকে আল্লাহর দিকে ফিরিয়ে দিই, নাকি শুধু তার দোষটাই দেখিয়ে থামি?"
+    ],
+    "lessonEn": "Let Allah alone hold the place of god in your heart: love Him, hope in Him, fear Him and call on Him, for He alone knows everything.",
+    "lessonBn": "আপনার অন্তরে ইলাহর আসনে কেবল আল্লাহকেই রাখুন। ভালোবাসা, আশা, ভয় আর ডাক সবই তাঁর জন্য, কারণ সব কিছুর জ্ঞান একমাত্র তাঁরই।"
   }
 };
 

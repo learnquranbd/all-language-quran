@@ -6807,6 +6807,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:98": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Scene's Closing Sentence",
+          "bn": "দৃশ্যের শেষ বাক্য"
+        },
+        "p": [
+          {
+            "en": "Innama ilahukumu llahu lladhi la ilaha illa huwa, wasi'a kulla shay'in 'ilma: your god is only Allah, besides whom there is no god; He has encompassed all things in knowledge. Twelve Arabic words close the scene of the calf. Musa (AS) has come back angry and grieved and questioned his people (20:86), then his brother (20:92), then the Samiri (20:95), and has passed sentence in 20:97. The English translation used here closes his quotation at the end of this verse, and the next verse turns to the Prophet ﷺ: thus We relate to you from the news of what has preceded (20:99).",
+            "bn": "ইন্নামা ইলাহুকুমুল্লাহুল্লাযী লা ইলাহা ইল্লা হুয়া, ওয়াসিআ কুল্লা শাইয়িন ইলমা: তোমাদের ইলাহ তো কেবল আল্লাহ, যিনি ছাড়া কোনো ইলাহ নেই; সব কিছুকে তিনি জ্ঞান দিয়ে ঘিরে রেখেছেন। আরবিতে বারোটি শব্দ, আর এতেই বাছুরের দৃশ্যটা শেষ হয়। মূসা (আঃ) রাগে ও দুঃখে ভরা মন নিয়ে ফিরে এসেছেন। প্রথমে নিজের কওমকে প্রশ্ন করেছেন (২০:৮৬), তারপর ভাইকে (২০:৯২), তারপর সামিরীকে (২০:৯৫)। ২০:৯৭ আয়াতে রায়ও শুনিয়ে দিয়েছেন। এখানে যে ইংরেজি অনুবাদ ব্যবহার হচ্ছে, তা মূসা (আঃ)-এর উদ্ধৃতি এ আয়াতের শেষেই বন্ধ করে। পরের আয়াত ফেরে নবী ﷺ-এর দিকে: এভাবেই আমি আপনাকে আগের ঘটনার কিছু খবর শোনাই (২০:৯৯)।"
+          },
+          {
+            "en": "Read against what comes just before it, the verse turns in two ways. In 20:97 Musa (AS) told the Samiri to look at ilahuka, your god, in the singular: the calf that one man had stayed devoted to. Here the word becomes ilahukum, your god, in the plural, and it is spoken to everyone. It also answers a sentence from earlier in the story. When the calf was brought out, they said hadha ilahukum wa ilahu Musa, this is your god and the god of Musa (20:88). The same word ilahukum now comes back, with the true name after it.",
+            "bn": "ঠিক আগের আয়াতের পাশে রেখে পড়লে দুটি মোড় চোখে পড়ে। ২০:৯৭ আয়াতে মূসা (আঃ) সামিরীকে বলেছিলেন ইলাহুকা-র দিকে তাকাতে। শব্দটা একবচন, তোর ইলাহ, মানে সেই বাছুর যাকে ঘিরে লোকটা পড়ে ছিল। এখানে শব্দটা হয়ে যায় ইলাহুকুম, তোমাদের ইলাহ, বহুবচনে, আর কথাটা এখন সবার উদ্দেশে। কাহিনির আগের একটা বাক্যেরও জবাব আসে এতে। বাছুরটা বের করে আনার পর তারা বলেছিল, হাযা ইলাহুকুম ওয়া ইলাহু মূসা, এই তো তোমাদের ইলাহ আর মূসারও ইলাহ (২০:৮৮)। সেই একই শব্দ ইলাহুকুম এবার ফিরে আসে, তবে পেছনে আসল নামটি নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken by Musa, or to All",
+          "bn": "মূসার মুখে, নাকি সবার উদ্দেশে"
+        },
+        "p": [
+          {
+            "en": "Who speaks these words? Ibn Kathir is direct: Musa (AS) says to them, laysa hadha ilahakum, this is not your god; your god is only Allah. Al-Qurtubi, glossing the verse, adds two words that point at the same contrast: la al-'ijl, not the calf. The Muyassar frames the address more widely. It inserts ayyuha n-nas, O people, so that the sentence speaks to people at large. As-Sa'di and al-Baghawi explain the meaning without naming a speaker or a listener.",
+            "bn": "এ কথাগুলো কে বলছেন? ইবন কাসীর সোজাসুজি বলেন: মূসা (আঃ) তাদের বলছেন, লাইসা হাযা ইলাহাকুম, এটা তোমাদের ইলাহ নয়; তোমাদের ইলাহ তো কেবল আল্লাহ। কুরতুবী আয়াতের ব্যাখ্যায় দুটি শব্দ জুড়ে দেন, যা একই বৈপরীত্যের দিকে আঙুল তোলে: লাল ইজল, বাছুর নয়। মুয়াসসার সম্বোধনটাকে আরও প্রশস্ত করে। সে মাঝখানে বসিয়ে দেয় আইয়্যুহান নাস, হে মানুষ। ফলে বাক্যটা কথা বলে সব মানুষের সঙ্গে। সা'দী আর বাগাভী অর্থ খুলে বলেন, তবে কে বলছেন বা কাকে বলছেন, তা উল্লেখ করেন না।"
+          },
+          {
+            "en": "These readings are noted here, not settled. A sentence first spoken by Musa (AS) to a crowd reaches every later reader once it is kept in the Qur'an, and the Muyassar's wider address does not erase the first. What should not be lost is the setting. The words were first heard by people who had stayed devoted to the calf, and al-Qurtubi's la al-'ijl keeps that in view. Before Musa (AS) returned, Harun (AS) had told the same people, your Lord is the Most Merciful (20:90). Now the brother who was away gives the other half: your god is Allah.",
+            "bn": "এ পাঠগুলো এখানে শুধু তুলে রাখা হলো, কোনোটির পক্ষে রায় দেওয়া হলো না। মূসা (আঃ) প্রথমে একদল মানুষকে যে কথা বলেছিলেন, কুরআনে সংরক্ষিত হওয়ায় তা পরের প্রত্যেক পাঠকের কাছেও পৌঁছায়। মুয়াসসারের প্রশস্ত সম্বোধন প্রথম সম্বোধনকে মুছে দেয় না। তবে প্রেক্ষাপটটা হারানো চলবে না। কথাগুলো প্রথম শুনেছিল সেই লোকেরা, যারা বাছুরকে ঘিরে বসে ছিল। কুরতুবীর 'বাছুর নয়' কথাটা সেটাই মনে রাখে। মূসা (আঃ) ফেরার আগে হারূন (আঃ) এই মানুষদেরই বলেছিলেন, তোমাদের রব তো পরম দয়াময় (২০:৯০)। এবার যে ভাই দূরে ছিলেন, তিনি বাকি অর্ধেকটা বলেন: তোমাদের ইলাহ আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard First, Then Handed On",
+          "bn": "আগে শোনা, পরে পৌঁছে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The middle clause, la ilaha illa huwa, there is no god but He, is not new in this surah. It stands near the opening: Allah, there is no deity except Him; to Him belong the best names (20:8). And it was among the first things Musa (AS) heard when his Lord called him from beside the fire: innani ana llahu la ilaha illa ana, indeed I am Allah, there is no deity except Me, so worship Me and establish prayer for My remembrance (20:14). The surah sets the sentence down before the story of Musa (AS) has properly begun.",
+            "bn": "মাঝের বাক্যটি, লা ইলাহা ইল্লা হুয়া, তিনি ছাড়া কোনো ইলাহ নেই, এ সূরায় নতুন নয়। সূরার শুরুর দিকেই আছে: আল্লাহ, তিনি ছাড়া কোনো ইলাহ নেই, সুন্দর নামগুলো তাঁরই (২০:৮)। আর আগুনের পাশ থেকে রব যখন মূসা (আঃ)-কে ডাকলেন, তখন প্রথম দিকের কথাগুলোর মধ্যেই তিনি শুনেছিলেন: ইন্নানী আনাল্লাহু লা ইলাহা ইল্লা আনা, আমিই আল্লাহ, আমি ছাড়া কোনো ইলাহ নেই; তাই আমার ইবাদত করো, আর আমাকে স্মরণ করার জন্য নামায কায়েম করো (২০:১৪)। মূসা (আঃ)-এর কাহিনি ভালো করে শুরু হওয়ার আগেই সূরাটি বাক্যটি সামনে রেখে দেয়।"
+          },
+          {
+            "en": "Set the two side by side. At 20:14 the sentence comes in the first person: I am Allah, no god but Me. At 20:98 Musa (AS) gives the same claim in the third person: your god is Allah, no god but He. What he received at the fire he now passes on, to a people who had exchanged it for a figure made from the ornaments they had thrown. The verse also opens with innama, which the translation renders as only. Before the clause that denies every other god, the sentence has already narrowed the word ilah to one name.",
+            "bn": "দুটি আয়াত পাশাপাশি রাখুন। ২০:১৪ আয়াতে আল্লাহ নিজের কথা বলছেন 'আমি' দিয়ে: আমিই আল্লাহ, আমি ছাড়া কোনো ইলাহ নেই। ২০:৯৮ আয়াতে মূসা (আঃ) একই দাবি করেন 'তিনি' দিয়ে: তোমাদের ইলাহ আল্লাহ, তিনি ছাড়া কোনো ইলাহ নেই। আগুনের পাশে যা তিনি পেয়েছিলেন, তা-ই এখন পৌঁছে দিচ্ছেন এমন এক কওমের কাছে, যারা ওই কথার বদলে নিয়েছিল তাদের ছুড়ে ফেলা অলংকার দিয়ে গড়া এক মূর্তি। আয়াতটি শুরুও হয় ইন্নামা দিয়ে, অনুবাদে যার অর্থ কেবল। অন্য সব ইলাহকে নাকচ করার বাক্য আসার আগেই ইলাহ শব্দটিকে বাক্যটি একটিমাত্র নামে বেঁধে ফেলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Claim Owed to None Else",
+          "bn": "এ হক আর কারও নয়"
+        },
+        "p": [
+          {
+            "en": "What does ilah mean here? Ibn Kathir answers in terms of right. La yastahiqqu dhalika 'ala l-'ibadi illa huwa: no one has that claim on the servants but He. Wa la tanbaghi l-'ibadatu illa lah: worship befits no one but Him. Then he gives the reason: fa-inna kulla shay'in faqirun ilayh, 'abdun li-rabbih, for everything is in need of Him, a servant of its Lord. Read with the calf in view, the reason is sharp. A figure shaped by hands sits among the things that are in need, not with Him whom they need.",
+            "bn": "এখানে ইলাহ মানে কী? ইবন কাসীর উত্তর দেন হকের ভাষায়। লা ইয়াসতাহিক্কু যালিকা আলাল ইবাদি ইল্লা হুয়া: বান্দাদের উপর এ হক তিনি ছাড়া আর কারও নেই। ওয়া লা তাম্বাগিল ইবাদাতু ইল্লা লাহ: ইবাদত আর কারও জন্য শোভা পায় না। তারপর কারণটা বলেন: ফা-ইন্না কুল্লা শাইয়িন ফাকীরুন ইলাইহি, আবদুন লি-রাব্বিহ, কেননা সব কিছুই তাঁর মুখাপেক্ষী, প্রত্যেকেই নিজের রবের বান্দা। বাছুরের কথা মাথায় রেখে পড়লে কারণটা আরও ধারালো হয়ে ওঠে। হাতে গড়া মূর্তির জায়গা মুখাপেক্ষীদের সারিতে, যাঁর মুখাপেক্ষী সবাই, তাঁর পাশে নয়।"
+          },
+          {
+            "en": "The Muyassar adds a qualifier that is easy to pass over. It renders the clause la ma'buda bi-haqqin illa huwa, there is none worshipped by right except Him. The words bi-haqq, by right, admit what the story has just shown. Other things do get worshipped: the people had said they would not stop staying devoted to the calf until Musa (AS) came back to them (20:91). The verse does not deny that such worship happened. It denies that any of it was owed. The Bengali translation carries the same sense when it speaks of no true deity besides Him.",
+            "bn": "মুয়াসসার একটা শর্ত জুড়ে দেয়, যা সহজেই চোখ এড়িয়ে যায়। বাক্যটির অর্থ সে করে লা মা'বূদা বিহাক্কিন ইল্লা হুয়া, ন্যায্যভাবে তিনি ছাড়া আর কেউ উপাস্য নয়। বিহাক্ক, ন্যায্যভাবে, এ শব্দ মেনে নেয় কাহিনি এইমাত্র যা দেখাল। অন্য জিনিসেরও উপাসনা হয়। লোকেরা তো বলেছিল, মূসা (আঃ) ফিরে না আসা পর্যন্ত তারা বাছুরকে ঘিরেই বসে থাকবে (২০:৯১)। এমন উপাসনা যে হয়েছিল, আয়াত তা অস্বীকার করে না। অস্বীকার করে এটুকু যে, এর কোনোটাই কারও প্রাপ্য ছিল না। বাংলা অনুবাদও একই অর্থ ধরে রাখে, যখন বলে, যিনি ছাড়া সত্যিকারের কোন ইলাহ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Loved, Hoped In, Feared, Called",
+          "bn": "ভালোবাসা, আশা, ভয়, ডাক"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di unpacks the clause through what a heart gives. La ma'buda illa wajhuhu l-karim: there is none worshipped but His noble Face. So none is to be taken as god, loved, hoped in, feared or called upon except Him. His reason has two parts. Allah is the Perfect, to whom belong al-asma' al-husna, the most beautiful names, and the highest attributes, whose knowledge encompasses all things. And there is no blessing on the servants except from Him, and no one wards off harm except Him. So there is no god but He.",
+            "bn": "সা'দী বাক্যটি খোলেন অন্তর যা দেয়, তার হিসাব দিয়ে। লা মা'বূদা ইল্লা ওয়াজহুহুল কারীম: তাঁর সম্মানিত চেহারা ছাড়া আর কোনো উপাস্য নেই। তাই তিনি ছাড়া কাউকে ইলাহ বানানো যায় না, কাউকে সেভাবে ভালোবাসা যায় না, কারও কাছে আশা রাখা যায় না, কাউকে ভয় করা যায় না, কাউকে ডাকা যায় না। এর কারণ তিনি দুই ভাগে বলেন। প্রথমত, আল্লাহ পরিপূর্ণ। আল-আসমাউল হুসনা, সুন্দরতম নামগুলো আর সর্বোচ্চ গুণাবলি তাঁরই, তাঁর জ্ঞান সব কিছুকে ঘিরে আছে। দ্বিতীয়ত, বান্দাদের কাছে যত নিয়ামত আসে, সবই তাঁর কাছ থেকে, আর তিনি ছাড়া কেউ বিপদ দূর করতে পারে না। তাই তিনি ছাড়া কোনো ইলাহ নেই।"
+          },
+          {
+            "en": "Put his list beside the Qur'an's own comment on the calf: did they not see that it could not return to them any speech, and that it did not possess for them any harm or benefit (20:89)? It could not be called on, because it gave no answer. It could not be feared or hoped in, because it held neither harm nor benefit. As-Sa'di does not draw this line himself; the two verses simply sit a few verses apart in one surah. And the phrase al-asma' al-husna in his note is the surah's own, from 20:8.",
+            "bn": "তাঁর এ তালিকা রাখুন বাছুর নিয়ে কুরআনের নিজের মন্তব্যের পাশে: তারা কি দেখে না যে, সেটা তাদের কথার কোনো জবাব দেয় না, আর তাদের কোনো ক্ষতি বা উপকার করার ক্ষমতাও রাখে না (২০:৮৯)? তাকে ডাকা অর্থহীন, কারণ সে সাড়া দেয় না। তাকে ভয় করা বা তার কাছে আশা রাখাও অর্থহীন, কারণ ক্ষতি বা উপকার কোনোটাই তার হাতে নেই। এ যোগসূত্র সা'দী নিজে টানেননি। একই সূরায় আয়াত দুটি মাত্র কয়েক আয়াতের ব্যবধানে বসে আছে, এই যা। আর তাঁর লেখায় আল-আসমাউল হুসনা কথাটা এ সূরারই নিজের শব্দ, ২০:৮ আয়াত থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge as Specification",
+          "bn": "জ্ঞান শব্দের ব্যাকরণ"
+        },
+        "p": [
+          {
+            "en": "The verse ends on wasi'a kulla shay'in 'ilma, He has encompassed all things in knowledge. The last word, 'ilman, carries the accusative ending, and two commentators name its job. Ibn Kathir calls it nasb 'ala t-tamyiz, accusative of specification. Al-Qurtubi says it is accusative 'ala t-tafsir, by way of explanation. The labels differ, but they do the same work: the word tells in what respect He encompasses everything. Ibn Kathir then states the sense plainly: huwa 'alimun bi-kulli shay', He knows everything.",
+            "bn": "আয়াতটি শেষ হয় ওয়াসিআ কুল্লা শাইয়িন ইলমা দিয়ে, সব কিছুকে তিনি জ্ঞান দিয়ে ঘিরে রেখেছেন। শেষ শব্দ ইলমান, তার শেষে যবরের চিহ্ন। শব্দটি বাক্যে কী কাজ করছে, দুজন মুফাসসির তার নাম দেন। ইবন কাসীর বলেন, নাসব আলাত তাময়ীয, অর্থাৎ কোন দিক থেকে, তা নির্দিষ্ট করার জন্য। কুরতুবী বলেন, নাসব আলাত তাফসীর, ব্যাখ্যা হিসেবে। নাম আলাদা, কাজ একই: শব্দটি জানিয়ে দেয়, তিনি সব কিছুকে কোন দিক থেকে ঘিরে আছেন। তারপর ইবন কাসীর অর্থটা সোজা কথায় বলেন: হুয়া আলিমুন বিকুল্লি শাই', তিনি সব কিছু জানেন।"
+          },
+          {
+            "en": "Three commentators restate the clause by moving knowledge into the subject. Al-Qurtubi writes wasi'a kulla shay'in 'ilmuhu, His knowledge encompassed everything, and al-Baghawi and the Muyassar write wasi'a 'ilmuhu kulla shay', to the same effect. Al-Qurtubi then adds a clause of his own: yaf'alu l-fi'la 'an al-'ilm, He does what He does from knowledge. He also records that Mujahid and Qatada read this phrase in another way, but the text consulted here does not show the form of their reading clearly, so it is noted here and not rebuilt.",
+            "bn": "তিনজন মুফাসসির বাক্যটি নতুন করে বলেন জ্ঞানকে কর্তার জায়গায় এনে। কুরতুবী লেখেন ওয়াসিআ কুল্লা শাইয়িন ইলমুহু, তাঁর জ্ঞান সব কিছুকে ঘিরে আছে। বাগাভী আর মুয়াসসার লেখেন ওয়াসিআ ইলমুহু কুল্লা শাই', অর্থ একই। এরপর কুরতুবী নিজের একটি ছোট বাক্য যোগ করেন: ইয়াফআলুল ফি'লা আনিল ইলম, তিনি যা করেন, জেনেই করেন। তিনি এ-ও উল্লেখ করেন যে মুজাহিদ ও কাতাদা বাক্যাংশটি ভিন্নভাবে পড়েছেন। কিন্তু হাতে থাকা পাঠে সেই কিরাআতের রূপ পরিষ্কার দেখা যায় না, তাই এখানে কেবল উল্লেখ করা হলো, নতুন করে গড়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Leaf and a Buried Grain",
+          "bn": "একটি পাতা, একটি দানা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir does not leave the clause on its own. He sets a chain of verses beside it, among them 65:12, Allah has encompassed all things in knowledge, and 6:59: not a leaf falls but that He knows it, and no grain is there within the darknesses of the earth, and no moist or dry thing, but that it is in a clear record. He closes the chain by saying that the verses on this are very many. The knowledge named in 20:98 is no vague claim. It reaches the single falling leaf and the buried seed.",
+            "bn": "ইবন কাসীর বাক্যটিকে একা ছেড়ে দেন না। পাশে সাজিয়ে দেন একসারি আয়াত। তার মধ্যে আছে ৬৫:১২, আল্লাহ জ্ঞান দিয়ে সব কিছুকে ঘিরে রেখেছেন। আর আছে ৬:৫৯: এমন একটি পাতাও ঝরে না যা তিনি জানেন না; মাটির গভীর অন্ধকারে এমন কোনো দানা নেই, ভেজা বা শুকনো এমন কিছু নেই, যা সুস্পষ্ট কিতাবে লেখা নেই। সারির শেষে তিনি বলেন, এ বিষয়ে আয়াত অনেক, অনেক। তাই ২০:৯৮ আয়াতের জ্ঞান কোনো ঝাপসা দাবি নয়। ঝরে পড়া একটি পাতা আর মাটিতে চাপা একটি দানা পর্যন্ত তা পৌঁছে যায়।"
+          },
+          {
+            "en": "Ta-Ha itself carries the thread. Earlier, Pharaoh asked about the former generations, and Musa (AS) answered: the knowledge thereof is with my Lord in a record; my Lord neither errs nor forgets (20:52). A little after this verse comes the other side: He knows what is before them and what is after them, but they do not encompass it in knowledge (20:110). The same accusative 'ilman closes both 20:98 and 20:110. The knowledge runs one way: His takes in everything, and theirs cannot take it in. Beside that, the Samiri's boast in 20:96, I saw what they did not see, is one man's glimpse.",
+            "bn": "তা-হা সূরা নিজেই সুতোটা ধরে রাখে। আগে ফেরাউন জানতে চেয়েছিল আগের প্রজন্মগুলোর কথা, আর মূসা (আঃ) উত্তর দিয়েছিলেন: সে জ্ঞান আমার রবের কাছে এক কিতাবে আছে; আমার রব ভুল করেন না, ভুলেও যান না (২০:৫২)। এ আয়াতের কিছু পরে আসে অন্য দিকটা: তাদের সামনে ও পেছনে যা আছে, তিনি জানেন, কিন্তু তারা জ্ঞান দিয়ে তা আয়ত্ত করতে পারে না (২০:১১০)। ২০:৯৮ আর ২০:১১০, দুটি আয়াতই শেষ হয় একই শব্দ ইলমা দিয়ে। জ্ঞান এখানে একমুখী: তাঁর জ্ঞান সব কিছুকে ঘিরে আছে, আর তাদের জ্ঞান তা ঘিরতে পারে না। এর পাশে সামিরীর গর্ব, আমি দেখেছি যা ওরা দেখেনি (২০:৯৬), একজন মানুষের এক পলকের দেখা মাত্র।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Added, Nothing Licensed",
+          "bn": "বাড়তি কিছু নয়, অনুমতিও নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted for this verse attaches a hadith to it, so none is brought in. None gives a cause of revelation either; the verse belongs to a story, and its setting is that story. Ma'arif al-Qur'an groups it with 20:97 and spends its words on the Samiri's punishment and the burning of the calf, which belong to that verse. At-Tabari's commentary, in the text consulted here, passes from 20:97 straight to 20:99 without a separate comment on this one. What remains is short commentary on a short verse, and this reading keeps to it.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো হাদীস জুড়ে দেয়নি, তাই এখানেও কোনো হাদীস আনা হয়নি। শানে নুযূলও কেউ উল্লেখ করেননি। আয়াতটি একটি কাহিনির অংশ, আর সেই কাহিনিই তার প্রেক্ষাপট। মাআরিফুল কুরআন একে ২০:৯৭ আয়াতের সঙ্গে এক জায়গায় রেখে সামিরীর শাস্তি আর বাছুর পোড়ানোর আলোচনায় কথা খরচ করে, যা ওই আয়াতেরই বিষয়। তাবারীর তাফসীর, এখানে দেখা পাঠে, ২০:৯৭ থেকে সরাসরি চলে যায় ২০:৯৯-এ, এ আয়াত নিয়ে আলাদা কিছু বলে না। ফলে হাতে থাকে ছোট এক আয়াতের ছোট ব্যাখ্যা, আর এ আলোচনা তার মধ্যেই থাকে।"
+          },
+          {
+            "en": "Something else must be said plainly. The verse was spoken to those among the people of Musa (AS) who had taken the calf, and the story describes what they did. It licenses nothing against any living person or community. Notice too where Musa's (AS) last word to them lands. After the questions and the sentence, it is not a curse but a creed: your god is only Allah. A reader who takes the verse to heart turns it first on his own worship, before anyone else's.",
+            "bn": "আরেকটা কথা সোজাসুজি বলা দরকার। আয়াতটি বলা হয়েছিল মূসা (আঃ)-এর কওমের সেই লোকদের, যারা বাছুরকে উপাস্য বানিয়েছিল। কাহিনিটি তাদের কাজের বর্ণনা দেয়, এর বেশি কিছু নয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আর খেয়াল করুন, মূসা (আঃ)-এর শেষ কথাটা কোথায় গিয়ে থামে। এত প্রশ্ন আর রায়ের পর তা কোনো বদদোয়া নয়, ঈমানের ঘোষণা: তোমাদের ইলাহ তো কেবল আল্লাহ। যে পাঠক আয়াতটি মনে গেঁথে নেন, তিনি প্রথমে তা মেলান নিজের ইবাদতের সঙ্গে, অন্য কারও আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Calf Once Stood",
+          "bn": "বাছুরের সেই শূন্য জায়গা"
+        },
+        "p": [
+          {
+            "en": "The calf is gone, but the place it held is not peculiar to that people. As-Sa'di's list gives a way to look. What do I love most, hope in most, fear most, and call on first when things go wrong? If the honest answer is a person, a position, money, or the fear of losing face, then something sits where ilah belongs, even if I would never bow to it. The verse does not argue with such things one by one. It simply names the One who alone has the right.",
+            "bn": "বাছুরটা নেই, কিন্তু যে জায়গাটা সে দখল করে ছিল, তা শুধু ওই কওমের ব্যাপার নয়। সা'দীর তালিকা দেখার একটা উপায় দেয়। আমি সবচেয়ে বেশি কাকে ভালোবাসি? সবচেয়ে বেশি আশা রাখি কার কাছে, ভয় পাই কাকে? বিপদ এলে সবার আগে কাকে ডাকি? সৎ উত্তরটা যদি হয় কোনো মানুষ, কোনো পদ, টাকা, কিংবা মান হারানোর ভয়, তাহলে ইলাহর জায়গায় অন্য কিছু বসে আছে, যদিও তার সামনে আমি কখনো মাথা নোয়াব না। আয়াতটি এসবের সঙ্গে একে একে তর্কে যায় না। শুধু তাঁর নাম বলে দেয়, যাঁর একার এ হক।"
+          },
+          {
+            "en": "The closing clause makes this personal. A god who has encompassed all things in knowledge also knows what sits in my heart, whether or not I admit it. That is a warning, and it is also a comfort: nothing I bring to Him needs to be explained from the beginning. The next verse turns to the Prophet ﷺ and the reminder he was given, and 20:100 speaks of whoever turns away from it. The scene of the calf ends here, on the sentence that should have been enough from the start.",
+            "bn": "শেষ বাক্যটি কথাটাকে একেবারে ব্যক্তিগত করে তোলে। যিনি জ্ঞান দিয়ে সব কিছুকে ঘিরে রেখেছেন, আমার অন্তরে কী বসে আছে, তাও তিনি জানেন, আমি স্বীকার করি বা না করি। এ এক সতর্কবাণী, আবার সান্ত্বনাও। তাঁর কাছে যা-ই নিয়ে যাই, গোড়া থেকে বুঝিয়ে বলার দরকার পড়ে না। পরের আয়াত ফেরে নবী ﷺ-এর দিকে আর তাঁকে দেওয়া উপদেশের দিকে, আর ২০:১০০ আয়াত বলে তার কথা, যে এ থেকে মুখ ফিরিয়ে নেয়। বাছুরের দৃশ্য এখানেই শেষ হয়, সেই বাক্যে, যা শুরু থেকেই যথেষ্ট হওয়ার কথা ছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "20:100": {
     "sections": [
       {
