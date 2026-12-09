@@ -46197,6 +46197,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh a message by what it says and who sent it, not by how ordinary its bearer looks, and rest your affairs on Allah rather than on yourself.",
     "lessonBn": "বার্তাকে মাপুন তার কথা আর প্রেরক দিয়ে, বাহককে কতটা সাধারণ দেখায় তা দিয়ে নয়। আর নিজের কাজের ভার নিজের উপর নয়, আল্লাহর উপর রাখুন।"
+  },
+  "14:52": {
+    "reflectionEn": "The surah ends by naming what it was for. Hadha balaghun li-n-nas: this is a message delivered to people. Then three purposes follow: that they be warned by it, that they know He is one God, and that people of understanding take heed. The scenes just before it, the changed earth and the wrongdoers bound together, were not told to pass the time. They were told so that someone would be warned while a warning can still help. A delivered message has done its part once it arrives. What remains is the reader's part. Has it reached me as news I already know, or as a notice meant for me? And when I close the page, does anything in my day change because I read it?",
+    "reflectionBn": "সূরাটি শেষ হয় নিজের উদ্দেশ্যের কথা বলে। হাযা বালাগুল লিন-নাস: এ হলো মানুষের কাছে পৌঁছে দেওয়া বার্তা। তারপর তিনটি উদ্দেশ্য: যাতে তারা এর দ্বারা সতর্ক হয়, যাতে জানে যে তিনি একমাত্র ইলাহ, আর যাতে বুদ্ধিমানেরা উপদেশ নেয়। ঠিক আগের ছবিগুলো, বদলে যাওয়া পৃথিবী আর শিকলে একসঙ্গে বাঁধা অপরাধীরা, সময় কাটানোর গল্প ছিল না। বলা হয়েছিল যাতে কেউ সতর্ক হয়, সতর্ক হওয়ার সময় থাকতে থাকতেই। বার্তা পৌঁছে গেলেই বার্তার কাজ শেষ। বাকি থাকে পাঠকের কাজ। এটা কি আমার কাছে পৌঁছেছে জানা খবর হয়ে, নাকি আমার নামে আসা নোটিশ হয়ে? আর পাতা বন্ধ করার পর আমার দিনের কোনো কিছু কি বদলায়, এটা পড়েছি বলে?",
+    "pointsEn": [
+      "Which part of the Qur'an have I read many times without once taking it as a message addressed to me?",
+      "What warning in it do I agree with and then live as though it were meant for someone else?",
+      "Do I hold that Allah is one only as a sentence I can recite, or can I name the signs that brought me to it?",
+      "What did I last read in the Qur'an that made me stop doing something, or start doing something?",
+      "Where do I use my mind well in worldly matters and leave it idle before His signs?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন অংশ আমি বহুবার পড়েছি, অথচ একবারও আমার উদ্দেশে পাঠানো বার্তা বলে ধরিনি?",
+      "এর কোন সতর্কবাণীতে আমি মাথা নেড়ে সায় দিই, তারপর এমনভাবে চলি যেন কথাটা অন্য কারও জন্য?",
+      "আল্লাহ এক, এ কথা কি আমার কাছে শুধু মুখস্থ এক বাক্য, নাকি যে নিদর্শনগুলো আমাকে এ বিশ্বাসে পৌঁছে দিয়েছে, সেগুলোর নাম আমি বলতে পারি?",
+      "কুরআনে শেষ কোন কথাটা পড়ে আমি কোনো কাজ ছেড়ে দিয়েছি, বা নতুন কোনো কাজ শুরু করেছি?",
+      "দুনিয়ার কাজে আমি বুদ্ধি ঠিকই খাটাই, অথচ তাঁর নিদর্শনের সামনে সেটা অলস ফেলে রাখি কোথায়?"
+    ],
+    "lessonEn": "Read the Qur'an as a message delivered to you: let its warnings stir you, its proofs settle your belief in one God, and its reminders change what you do.",
+    "lessonBn": "কুরআনকে পড়ুন আপনার কাছে পৌঁছে দেওয়া বার্তা হিসেবে: এর সতর্কবাণী আপনাকে নাড়া দিক, এর প্রমাণ এক আল্লাহর প্রতি বিশ্বাসকে মজবুত করুক, আর এর উপদেশ আপনার কাজ বদলে দিক।"
   }
 };
 

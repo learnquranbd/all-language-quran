@@ -3010,5 +3010,165 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "14:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Surah's Last Thirteen Words",
+          "bn": "সূরার শেষ তেরোটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Hadha balaghun li-n-nasi wa-li-yundharu bihi wa-li-ya'lamu annama huwa ilahun wahidun wa-li-yadhdhakkara ulu l-albab. In Arabic it is thirteen words, and it is the last verse of Surat Ibrahim. At-Tabari, al-Qurtubi, as-Sa'di and Ibn Kathir each close their commentary on the surah directly after it. It follows 14:48 to 14:51, the scenes of the Day when the earth is changed and every soul is repaid for what it earned, and it turns from those scenes to whoever has just read them.",
+            "bn": "হাযা বালাগুল লিন-নাসি ওয়া লিয়ুনযারূ বিহী ওয়া লিয়া'লামূ আন্নামা হুয়া ইলাহুন ওয়াহিদুন ওয়া লিয়াযযাক্কারা উলুল আলবাব। আরবিতে তেরোটি শব্দ, আর এটিই সূরা ইবরাহীমের শেষ আয়াত। তাবারী, কুরতুবী, সা'দী আর ইবন কাসীর, চারজনই এর পরপরই সূরার তাফসীর শেষ করেছেন। আয়াতটি আসে ১৪:৪৮ থেকে ১৪:৫১-এর পরে। সেখানে কিয়ামতের দিনের ছবি: পৃথিবী বদলে যাচ্ছে, প্রত্যেক প্রাণ তার কামাইয়ের প্রতিদান পাচ্ছে। সেই ছবি থেকে এবার আয়াতটি মুখ ফেরায় তার দিকে, যে এইমাত্র ছবিগুলো পড়ে উঠল।"
+          },
+          {
+            "en": "The verse names one thing and three purposes for it. The thing is a balagh, and it is given to an-nas, people. The purposes follow as a chain of clauses: that they be warned by it, that they know He is one God, and that those with minds take heed. The surah opened in 14:1 by giving its Book a stated job, to bring people out of the darknesses into the light. Its last verse states the job again from the side of those who receive it.",
+            "bn": "আয়াতে একটি জিনিসের কথা, আর তার তিনটি উদ্দেশ্যের কথা। জিনিসটি হলো বালাগ, আর তা দেওয়া হয়েছে আন-নাস, মানুষকে। উদ্দেশ্যগুলো আসে একের পর এক বাক্যাংশে: যাতে তারা এর দ্বারা সতর্ক হয়, যাতে জানে যে তিনি একমাত্র ইলাহ, আর যাতে বুদ্ধিমানেরা উপদেশ নেয়। সূরার শুরুতে ১৪:১ আয়াত কিতাবের কাজ ঠিক করে দিয়েছিল: মানুষকে অন্ধকাররাশি থেকে আলোর দিকে বের করে আনা। শেষ আয়াতে সেই কাজের কথাই আবার আসে, এবার যারা বার্তা পায় তাদের দিক থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Hadha Points Back To",
+          "bn": "হাযা: ইঙ্গিত কোন দিকে"
+        },
+        "p": [
+          {
+            "en": "Hadha, this, is the verse's first word, and the commentators supply what it refers to. At-Tabari opens his gloss with it: this Qur'an is a conveyance to people. He closes with a report from Ibn Zayd, through Yunus and Ibn Wahb: on hadha balaghun li-n-nas Ibn Zayd said, the Qur'an, and on wa-li-yundharu bihi, by the Qur'an. Ibn Kathir and al-Baghawi gloss the word the same way, and the Muyassar makes the addressee explicit: this Qur'an which We sent down to you, O Messenger.",
+            "bn": "হাযা, অর্থাৎ এটা, আয়াতের প্রথম শব্দ। এটা বলতে কী বোঝানো হয়েছে, তাফসীরকারেরা তা খুলে বলেন। তাবারী শুরুতেই বলেন: এই কুরআন মানুষের জন্য পৌঁছে দেওয়া বার্তা। আলোচনার শেষে তিনি ইউনুস ও ইবন ওয়াহবের সূত্রে ইবন যায়দের বক্তব্য আনেন। হাযা বালাগুল লিন-নাস সম্পর্কে ইবন যায়দ বলেছেন: কুরআন। আর ওয়া লিয়ুনযারূ বিহী সম্পর্কে: কুরআন দিয়ে। ইবন কাসীর আর বাগাভীও শব্দটির ব্যাখ্যা দেন এই কুরআন বলে। মুয়াসসার সম্বোধনটাও স্পষ্ট করে দেয়: এই কুরআন, যা হে রাসূল, আমরা আপনার প্রতি নাযিল করেছি।"
+          },
+          {
+            "en": "Al-Qurtubi words it more loosely: this which We sent down to you. As-Sa'di frames the verse as a sequel. Once Allah had made the clear explanation plain in this Qur'an, he writes, He said in its praise: this is a balagh for people. On that reading hadha looks back over what has just been laid out, and the verse is a word of praise for the Book that laid it out. Ma'arif al-Qur'an ties it more tightly to the passage just before.",
+            "bn": "কুরতুবীর ভাষা একটু খোলা: এটা, যা আমরা আপনার প্রতি নাযিল করেছি। সা'দী আয়াতটিকে দেখেন আগের কথার ধারাবাহিকতায়। তাঁর ভাষায়, এই কুরআনে আল্লাহ যখন সুস্পষ্ট বয়ান পরিষ্কার করে দিলেন, তখন এর প্রশংসায় বললেন: এ হলো মানুষের জন্য বালাগ। এ পাঠে হাযা পেছনে ফিরে তাকায়, এইমাত্র যা খুলে বলা হলো তার দিকে। আর আয়াতটি হয়ে ওঠে সেই কিতাবের প্রশংসা, যে কিতাব তা খুলে বলেছে। মাআরিফুল কুরআন আয়াতটিকে বাঁধে আরও কাছ থেকে, ঠিক আগের অংশটির সঙ্গে।"
+          },
+          {
+            "en": "In its account, the last verse makes clear that the description of what people will face on the Day of Resurrection, given in 14:48 to 14:51, was meant to warn them, so that they would realise that no being is worthy of worship and obedience except Allah. So the sides are these: the Qur'an as a whole, named outright by at-Tabari, Ibn Kathir, al-Baghawi and the Muyassar, with Ibn Zayd's report behind them; and the scenes just finished, which Ma'arif al-Qur'an makes the matter of the warning. Both are given here as their authors give them.",
+            "bn": "তার বর্ণনায়, শেষ আয়াতটি পরিষ্কার করে দেয় যে ১৪:৪৮ থেকে ১৪:৫১-এ কিয়ামতের দিনে মানুষ যা দেখবে তার যে বিবরণ, তা দেওয়া হয়েছিল তাদের সতর্ক করতে, যাতে তারা বোঝে যে আল্লাহ ছাড়া ইবাদত ও আনুগত্যের যোগ্য আর কেউ নেই। তাহলে দুই দিক দাঁড়াল এই। এক দিকে পুরো কুরআন: তাবারী, ইবন কাসীর, বাগাভী আর মুয়াসসার সরাসরি এ নামই নেন, পেছনে আছে ইবন যায়দের বক্তব্য। অন্য দিকে এইমাত্র শেষ হওয়া দৃশ্যগুলো, যাকে মাআরিফুল কুরআন সতর্কবাণীর বিষয় বানায়। দুটোই এখানে রাখা হলো, যেভাবে তাঁরা বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Delivered, With No Excuse Left",
+          "bn": "পৌঁছে গেছে, অজুহাত আর নেই"
+        },
+        "p": [
+          {
+            "en": "Balagh comes from the root b-l-gh, the root of reaching. Al-Baghawi and al-Qurtubi gloss it with the same two words, tabligh wa-'izah: a conveyance and an admonition. The Muyassar pairs it differently, balagh wa-i'lam, a conveyance and a notification, and gives the reason in the same breath: to counsel people and to make them afraid. On these glosses the word names a message that has been carried all the way to its hearers and that speaks to them as it arrives.",
+            "bn": "বালাগ শব্দটি এসেছে ব-ল-গ ধাতু থেকে, যার মূলে আছে পৌঁছানো। বাগাভী আর কুরতুবী একই দুই শব্দে এর ব্যাখ্যা দেন, তাবলীগ ওয়া ইযাহ: পৌঁছে দেওয়া এবং উপদেশ। মুয়াসসার জোড়াটা বাঁধে অন্যভাবে, বালাগ ওয়া ই'লাম: পৌঁছে দেওয়া এবং জানিয়ে দেওয়া। কারণটাও সে সঙ্গে সঙ্গে বলে দেয়: মানুষকে নসীহত করা আর ভয় দেখানো। এসব ব্যাখ্যায় শব্দটি এমন এক বার্তার নাম, যা শ্রোতাদের কাছে পুরোপুরি পৌঁছে গেছে, আর পৌঁছেই তাদের সঙ্গে কথা বলছে।"
+          },
+          {
+            "en": "At-Tabari puts the weight on what the delivery does to the hearers' case. By it, he writes, Allah conveyed to them the proof against them, and a'dhara ilayhim, left them no excuse, through the admonitions and lessons He sent down in it. Ibn Kathir turns to how far the message travels. He compares 6:19, la-undhirakum bihi wa-man balagha, that I may warn you by it and whomever it reaches, and says it is a conveyance to all creation, humans and jinn alike, as the surah said at its opening in 14:1.",
+            "bn": "তাবারী জোর দেন অন্য জায়গায়: বার্তা পৌঁছানোর পর শ্রোতাদের অবস্থা কী দাঁড়ায়। তাঁর ভাষায়, এর মাধ্যমে আল্লাহ তাদের কাছে তাদের বিরুদ্ধে প্রমাণ পৌঁছে দিয়েছেন। আর এতে নাযিল করা নসীহত ও শিক্ষা দিয়ে আ'যারা ইলাইহিম, তাদের জন্য কোনো অজুহাত বাকি রাখেননি। ইবন কাসীরের নজর বার্তার নাগালের দিকে। তিনি ৬:১৯ আয়াতের সঙ্গে মেলান: লিউনযিরাকুম বিহী ওয়া মান বালাগা, যাতে আমি এর দ্বারা তোমাদের সতর্ক করি এবং যার কাছে এটা পৌঁছায় তাকেও। তাঁর মতে এ বার্তা সমস্ত সৃষ্টির জন্য, মানুষ ও জিন সবার জন্য, যেমন সূরার শুরুতে ১৪:১ আয়াতে বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Provision for the Climb",
+          "bn": "উপরে ওঠার পাথেয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads balagh from another side of the root. Yatabalaghuna bihi wa-yatazawwaduna, he writes: they make it their sufficiency and their provision on the way, until they arrive at the highest stations and the finest honours. The Book can do this, he explains, because it holds the roots and the branches, and all the kinds of knowledge that servants need. In his reading the word looks forward, to where the reader may yet go, and not only back to the moment the message arrived.",
+            "bn": "সা'দী বালাগ শব্দটিকে পড়েন ধাতুর আরেক দিক থেকে। তাঁর ভাষায়: ইয়াতাবাল্লাগূনা বিহী ওয়া ইয়াতাযাওয়াদূন। অর্থাৎ মানুষ একে নিজেদের যথেষ্ট সম্বল বানায়, পথের পাথেয় বানায়, যতক্ষণ না সবচেয়ে উঁচু মর্যাদা আর সেরা সম্মানে পৌঁছে যায়। কিতাব তা পারে, কারণ তাঁর ব্যাখ্যায় এতে আছে মূলনীতি আর শাখা-প্রশাখা, বান্দাদের যত রকম জ্ঞান দরকার তার সবই। তাঁর পাঠে শব্দটি শুধু পেছনে, বার্তা পৌঁছানোর মুহূর্তের দিকে তাকায় না। তাকায় সামনেও, পাঠক যতদূর যেতে পারে সেদিকে।"
+          },
+          {
+            "en": "The two lines of gloss do different work. At-Tabari's balagh closes a case: the proof has reached them, and no one can now say they were never told. As-Sa'di's balagh opens a road: what has reached them is enough to carry them a long way. The same message can do both at once. For the one who sets it aside, it ends every excuse. For the one who takes it up, it is food for a journey whose end, in as-Sa'di's words, is the highest of stations.",
+            "bn": "দুই ধারার ব্যাখ্যা দুই রকম কাজ করে। তাবারীর বালাগ একটা মামলা বন্ধ করে দেয়। প্রমাণ পৌঁছে গেছে, কেউ আর বলতে পারবে না যে তাকে জানানো হয়নি। সা'দীর বালাগ একটা পথ খুলে দেয়। যা পৌঁছেছে, তা দিয়েই অনেক দূর যাওয়া যায়। একই বার্তা দুটো কাজ একসঙ্গে করতে পারে। যে একে সরিয়ে রাখে, তার সব অজুহাত এতে শেষ। আর যে একে হাতে তুলে নেয়, তার জন্য এ এক সফরের খাবার। সা'দীর ভাষায় সে সফরের শেষ মাথায় আছে সবচেয়ে উঁচু মর্যাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Warned of What Is Coming",
+          "bn": "সামনে যা আসছে, তার হুঁশিয়ারি"
+        },
+        "p": [
+          {
+            "en": "Wa-li-yundharu bihi: and so that they may be warned by it. At-Tabari glosses: so that they be warned of Allah's punishment and, by it, be wary of His retributions. Al-Qurtubi has them made to fear Allah's punishment, and al-Baghawi says simply, that they be made to fear. As-Sa'di names what in the Book does the warning: its deterring from evil deeds, and its account of the punishment Allah has prepared for those who do them. Ibn Kathir glosses the verb differently: so that they take admonition from it.",
+            "bn": "ওয়া লিয়ুনযারূ বিহী: আর যাতে এর দ্বারা তাদের সতর্ক করা হয়। তাবারীর ব্যাখ্যা: যাতে তারা আল্লাহর শাস্তি সম্পর্কে সতর্ক হয়, আর এর মাধ্যমে তাঁর প্রতিশোধ থেকে বেঁচে চলে। কুরতুবীর কথায়, যাতে তারা আল্লাহর শাস্তিকে ভয় করে। বাগাভী শুধু বলেন: যাতে তাদের ভয় দেখানো হয়। কিতাবের কোন জিনিসটা সতর্ক করে, সা'দী তার নাম বলেন: মন্দ কাজ থেকে ভয় দেখিয়ে ফেরানো, আর মন্দকারীদের জন্য আল্লাহ যে শাস্তি তৈরি রেখেছেন তার বিবরণ। ইবন কাসীর ক্রিয়াটির ব্যাখ্যা দেন ভিন্নভাবে: যাতে তারা এ থেকে উপদেশ নেয়।"
+          },
+          {
+            "en": "Al-Qurtubi adds two short notes here, one on reading and one on grammar. He reports, without naming who read it, a reading wa-li-yandharu, with fatha on the ya and the dhal, and explains the verb: to learn of a thing and make ready for it. And he says the lam in all three clauses, li-yundharu, li-ya'lamu and li-yadhdhakkara, attaches to something left unsaid, which he supplies as: and for that We sent it down.",
+            "bn": "এখানে কুরতুবী ছোট্ট দুটি কথা যোগ করেন, একটি কিরাআত নিয়ে, অন্যটি ব্যাকরণ নিয়ে। কে পড়েছেন তা না বলে তিনি একটি কিরাআত উল্লেখ করেন: ওয়া লিয়ানযারূ, ইয়া আর যাল-এ যবর দিয়ে। ক্রিয়াটির অর্থও বলে দেন: কোনো বিষয় জেনে তার জন্য প্রস্তুত হওয়া। আর বলেন, লিয়ুনযারূ, লিয়া'লামূ আর লিয়াযযাক্কারা, তিনটির লাম যুক্ত হয়েছে এক উহ্য অংশের সঙ্গে, যা তিনি পূরণ করেন এভাবে: আর এ জন্যই আমরা তা নাযিল করেছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Oneness Known Through Proofs",
+          "bn": "প্রমাণের পথ ধরে তাওহীদ"
+        },
+        "p": [
+          {
+            "en": "Wa-li-ya'lamu annama huwa ilahun wahid: and so that they may know that He is only one God. Five of the commentators read for this verse say how that knowledge comes: by proofs. At-Tabari: so that they know, by the proofs He set out against them in the Qur'an, that He is one God and not many gods, as those who associate partners with Allah say. Al-Qurtubi: so that they know Allah's oneness through the proofs and demonstrations He established. Al-Baghawi: so that they reason from these verses to Allah's oneness.",
+            "bn": "ওয়া লিয়া'লামূ আন্নামা হুয়া ইলাহুন ওয়াহিদ: আর যাতে তারা জানে যে তিনিই একমাত্র ইলাহ। এ আয়াতের জন্য পড়া তাফসীরকারদের পাঁচজন বলে দেন এই জানা আসে কোন পথে: প্রমাণের পথে। তাবারী বলেন, যাতে কুরআনে তাদের সামনে তিনি যে প্রমাণগুলো দাঁড় করিয়েছেন, তা দিয়ে তারা জানে যে তিনি এক ইলাহ। অনেক ইলাহ নয়, যেমনটা আল্লাহর সঙ্গে শরীককারীরা বলে। কুরতুবী বলেন, যাতে তিনি যে দলিল-প্রমাণ কায়েম করেছেন, তা দিয়ে তারা আল্লাহর একত্ব জানে। বাগাভী বলেন, যাতে এসব আয়াত থেকে তারা আল্লাহর একত্বের দলিল নেয়।"
+          },
+          {
+            "en": "Ibn Kathir uses the same verb as al-Baghawi: so that they draw the inference, from the arguments and indications in it, that there is no god but He. As-Sa'di says Allah varied in the Qur'an the proofs and demonstrations of His divinity and His oneness until the matter became haqq al-yaqin, certainty itself. The Muyassar carries the knowing straight into practice: so that they be certain that Allah is the one God, and so worship Him alone, with no partner beside Him.",
+            "bn": "ইবন কাসীরও বাগাভীর মতো একই ক্রিয়া ব্যবহার করেন: যাতে এর যুক্তি আর নিদর্শন থেকে তারা এই সিদ্ধান্তে পৌঁছে যে তিনি ছাড়া কোনো ইলাহ নেই। সা'দী বলেন, আল্লাহ কুরআনে তাঁর উলূহিয়্যাত আর একত্বের দলিল-প্রমাণ নানা রূপে ঘুরিয়ে ফিরিয়ে এনেছেন, শেষে বিষয়টি হয়ে গেছে হাক্কুল ইয়াকীন, একেবারে নিশ্চিত সত্য। মুয়াসসার জানাটাকে সোজা আমলে নিয়ে যায়: যাতে তারা দৃঢ় বিশ্বাস করে যে আল্লাহই একমাত্র ইলাহ, আর তাই শরীকহীনভাবে শুধু তাঁরই ইবাদত করে।"
+          },
+          {
+            "en": "At-Tabari then lists what that one God has done. He is the One to whom belongs what is in the heavens and the earth, who subjected the sun and the moon, the night and the day, sent down water from the sky and brought out fruits by it as provision, made the ships run on the sea by His command, and subjected the rivers. Each favour on that list, from the sun and moon to the rivers, is among the blessings counted earlier in this same surah, at 14:32 and 14:33.",
+            "bn": "এরপর তাবারী সেই এক ইলাহের কাজের একটা তালিকা দেন। আসমান ও জমিনে যা আছে সবই তাঁর। তিনি সূর্য-চাঁদ আর রাত-দিনকে বশ করে দিয়েছেন। আকাশ থেকে পানি নামিয়ে তা দিয়ে রিযিক হিসেবে ফলমূল বের করেছেন। তাঁর হুকুমে জাহাজকে সাগরে চলার উপযোগী করেছেন, আর নদীগুলোকেও বশ করে দিয়েছেন। সূর্য-চাঁদ থেকে নদী পর্যন্ত এ তালিকার প্রতিটি নিয়ামত এই সূরাতেই আগে গোনা হয়েছে, ১৪:৩২ ও ১৪:৩৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Albab Do With It",
+          "bn": "আলবাব এ দিয়ে কী করে"
+        },
+        "p": [
+          {
+            "en": "Wa-li-yadhdhakkara ulu l-albab: and so that those of understanding may take heed. At-Tabari says what the heed is about. The people of intellect remember and take admonition from the proofs Allah set out in this Qur'an, and so hold back from making another god beside Him or joining anything to Him in worship. They are the people of reflection and recollection, he says, unlike those without minds or understanding, who are like cattle, nay further astray from the path, in the wording of 25:44.",
+            "bn": "ওয়া লিয়াযযাক্কারা উলুল আলবাব: আর যাতে বোধসম্পন্ন মানুষেরা উপদেশ গ্রহণ করে। উপদেশটা কী নিয়ে, তাবারী তা বলে দেন। বুদ্ধিমানেরা এই কুরআনে আল্লাহর দাঁড় করানো প্রমাণগুলো স্মরণ করে, তা থেকে উপদেশ নেয়। ফলে তাঁর সঙ্গে আর কোনো ইলাহ বানানো থেকে, বা তাঁর ইবাদতে কাউকে শরীক করা থেকে বিরত থাকে। তাবারীর ভাষায়, এরাই চিন্তা আর স্মরণের মানুষ। যাদের বুদ্ধি-বিবেচনা নেই তারা এদের মতো নয়। ২৫:৪৪ আয়াতের ভাষায় তারা চতুষ্পদ জন্তুর মতো, বরং পথ থেকে তার চেয়েও বেশি বিচ্যুত।"
+          },
+          {
+            "en": "Ibn Kathir glosses ulu l-albab as those with minds, and the Muyassar as people of sound minds. As-Sa'di describes what such a mind does with the Book. Complete minds recall what benefits them and do it, and what harms them and leave it, and that is how they came to be people of minds and insight. Through the Qur'an, he writes, their knowledge and judgement grew and their thinking was lit, because they took it fresh, and it calls only to the highest character and deeds and argues only by the strongest and clearest proofs.",
+            "bn": "ইবন কাসীর উলুল আলবাবের অর্থ করেন বুদ্ধিমান লোকেরা, আর মুয়াসসার করে সুস্থ বিবেকের অধিকারীরা। এমন বুদ্ধি কিতাব নিয়ে কী করে, সা'দী তার ছবি আঁকেন। পূর্ণ বুদ্ধি মনে রাখে কোনটা তার উপকার করে, তাই সে তা করে। আর কোনটা ক্ষতি করে, তাই সে তা ছেড়ে দেয়। এভাবেই তারা বুদ্ধি ও অন্তর্দৃষ্টির মানুষ হয়ে উঠেছে। সা'দী লেখেন, কুরআনের মাধ্যমে তাদের জ্ঞান আর বিবেচনা বেড়েছে, চিন্তা আলোকিত হয়েছে। কারণ তারা একে নিয়েছে টাটকা অবস্থায়, আর কুরআন ডাকে শুধু সবচেয়ে উঁচু চরিত্র ও আমলের দিকে, যুক্তি দেয় শুধু সবচেয়ে শক্ত ও সবচেয়ে পরিষ্কার প্রমাণ দিয়ে।"
+          },
+          {
+            "en": "As-Sa'di ends his commentary on the surah with a rule for the reader: when an intelligent servant trains himself by this principle, he keeps rising and climbing, without pause, in every praiseworthy trait. Ma'arif al-Qur'an makes the last clause just as practical. Its purpose, in that commentary's words, is that whoever has some sense left would desist from shirk while there was still the time to do so. On both readings, understanding shows itself in what a person then does.",
+            "bn": "সা'দী সূরার তাফসীর শেষ করেন পাঠকের জন্য একটা নিয়ম রেখে: কোনো বুদ্ধিমান বান্দা যখন এ নীতিতে নিজেকে গড়ে তোলে, তখন প্রতিটি প্রশংসনীয় গুণে সে অবিরাম উপরে উঠতেই থাকে। মাআরিফুল কুরআনও শেষ বাক্যাংশটিকে একইরকম বাস্তব করে তোলে। তার ভাষায় উদ্দেশ্য হলো, যার মধ্যে কিছুটা বিবেক এখনো বাকি আছে, সে যেন সময় থাকতে থাকতেই শিরক থেকে ফিরে আসে। দুই পাঠেই বুদ্ধির পরিচয় মেলে মানুষ পরে কী করে তাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports, and No Hadith",
+          "bn": "দুটি বর্ণনা, হাদীস নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays two reports at the end of the surah, and both are given here only as reports. He says Yaman ibn Ri'ab narrated that this verse came down about Abu Bakr as-Siddiq (RA). He gives no chain, no grading and no detail, and nothing in this article is built on it. He also records that one of them was asked whether the Book of Allah has a title, an 'unwan. The answer was yes, and when asked where it is, he named this verse, from hadha balaghun li-n-nas to its end.",
+            "bn": "সূরার শেষে কুরতুবী দুটি বর্ণনা আনেন। এখানে দুটোই শুধু বর্ণনা হিসেবে রাখা হলো। তিনি বলেন, ইয়ামান ইবন রিআব বর্ণনা করেছেন যে আয়াতটি আবু বকর সিদ্দীক (রাঃ)-কে নিয়ে নাযিল হয়েছিল। কুরতুবী এর কোনো সনদ দেন না, মান নির্ণয় করেন না, বিস্তারিতও বলেন না। এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। তিনি আরও উল্লেখ করেন, তাঁদের একজনকে জিজ্ঞেস করা হয়েছিল, আল্লাহর কিতাবের কি কোনো শিরোনাম, উনওয়ান আছে? তিনি বললেন, হ্যাঁ। কোথায়, জানতে চাইলে তিনি এই আয়াতটির কথা বললেন, হাযা বালাগুল লিন-নাস থেকে শেষ পর্যন্ত।"
+          },
+          {
+            "en": "As for hadith, none of the commentators read for this verse attaches a saying of the Prophet ﷺ to it. The narrations Ma'arif al-Qur'an gives in the same passage concern 14:48 and the changed earth, not this verse. That is the full record. The commentators read it instead through other verses: 6:19 and 14:1 with Ibn Kathir, 25:44 with at-Tabari.",
+            "bn": "হাদীসের কথা বললে, এ আয়াতের জন্য পড়া তাফসীরকারদের কেউই নবী ﷺ-এর কোনো বাণী এর সঙ্গে যুক্ত করেননি। মাআরিফুল কুরআন একই আলোচনায় যে বর্ণনাগুলো আনে, সেগুলো ১৪:৪৮ আর বদলে যাওয়া পৃথিবী নিয়ে, এ আয়াত নিয়ে নয়। রেকর্ড এটুকুই। তাফসীরকারেরা বরং আয়াতটিকে পড়েছেন অন্য আয়াতের আলোয়: ইবন কাসীর ৬:১৯ ও ১৪:১ দিয়ে, তাবারী ২৫:৪৪ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Notice Reaches You",
+          "bn": "নোটিশ যখন আপনার হাতে"
+        },
+        "p": [
+          {
+            "en": "A balagh puts its reader on the receiving end. The verse does not say the message is for scholars or for the people of one town; it says li-n-nas, for people, and Ibn Kathir widens it to all creation. Whoever hears it is among those it has reached. At-Tabari's gloss then applies directly: the proof has arrived, and the excuse of not having been told is gone.",
+            "bn": "বালাগ তার পাঠককে দাঁড় করায় প্রাপকের জায়গায়। আয়াত বলে না যে বার্তাটি আলেমদের জন্য, বা কোনো এক শহরের মানুষের জন্য। বলে লিন-নাস, মানুষের জন্য। ইবন কাসীর একে বিস্তৃত করেন সমস্ত সৃষ্টি পর্যন্ত। যে-ই এটা শোনে, সে তাদেরই একজন যাদের কাছে বার্তা পৌঁছে গেছে। তখন তাবারীর ব্যাখ্যা সরাসরি খাটে: প্রমাণ এসে গেছে, জানানো হয়নি বলার অজুহাত আর নেই।"
+          },
+          {
+            "en": "The warning here looks back to the scenes of 14:48 to 14:51, and those scenes describe what the text describes. They license nothing against any living person or community, and they hand no reader a verdict on anyone else. The three purposes turn on the one who reads: to be warned himself, to know for himself that Allah is one God, and to take heed in what he does next. The surah's last words are ulu l-albab, and the place to show one belongs among them is the day after reading it.",
+            "bn": "এখানকার সতর্কবাণী ফিরে তাকায় ১৪:৪৮ থেকে ১৪:৫১-এর দৃশ্যগুলোর দিকে। সেসব দৃশ্য ঠিক ততটুকুই বলে, যতটুকু পাঠ বলে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে তা কোনো কিছুর অনুমতি দেয় না। কোনো পাঠকের হাতে অন্য কারও বিরুদ্ধে রায়ও তুলে দেয় না। তিনটি উদ্দেশ্যই ফেরে পাঠকের নিজের দিকে: নিজে সতর্ক হওয়া, আল্লাহ যে এক ইলাহ তা নিজে জানা, আর পরের কাজে উপদেশটা মেনে চলা। সূরার শেষ শব্দ উলুল আলবাব। তাদের একজন হওয়ার প্রমাণ দেওয়ার জায়গা হলো পড়া শেষের পরের দিনটি।"
+          }
+        ]
+      }
+    ]
   }
 });
