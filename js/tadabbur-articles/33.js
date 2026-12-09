@@ -2703,6 +2703,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Same Word, Lifted Twice",
+          "bn": "একই শব্দ, দুবার তুলে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Ma kana 'ala n-nabiyyi min haraj: there is no blame on the Prophet. The verse follows 33:37 directly. That verse told how Zayd ended his need of his wife and how Allah married her to the Prophet ﷺ, and it named its purpose: so that there be no haraj on the believers concerning the wives of their adopted sons. Now the same word, haraj, is lifted from the Prophet ﷺ himself. What 33:37 removed for the believers at large, 33:38 removes for him, so the passage closes the question from both sides.",
+            "bn": "মা কানা 'আলান নাবিয়্যি মিন হারাজ: নবীর উপর কোনো দোষ নেই। আয়াতটি এসেছে ঠিক ৩৩:৩৭-এর পরে। সেখানে বলা হয়েছিল, যায়েদ (রাঃ) কীভাবে স্ত্রীর সঙ্গে সম্পর্ক শেষ করলেন আর আল্লাহ কীভাবে যায়নাব (রাঃ)-কে নবী ﷺ-এর সঙ্গে বিয়ে দিলেন। উদ্দেশ্যটাও সেখানে বলা ছিল: পালকপুত্রদের স্ত্রীদের ব্যাপারে মু'মিনদের উপর যেন কোনো হারাজ না থাকে। এবার সেই হারাজ শব্দটিই তুলে নেওয়া হলো খোদ নবী ﷺ-এর উপর থেকে। ৩৩:৩৭ যা সাধারণ মু'মিনদের জন্য সরিয়েছে, ৩৩:৩৮ তা সরাল খোদ তাঁর জন্য। প্রশ্নটা তাই দুদিক থেকেই বন্ধ হয়ে গেল।"
+          },
+          {
+            "en": "The two verses also end alike. 33:37 closes with wa-kana amru llahi maf'ula, and the command of Allah is ever done; 33:38 closes with wa-kana amru llahi qadaran maqdura, and the command of Allah is ever a decree decreed. Between its opening and that close stand three clauses: a blame denied, a precedent named, a decree affirmed. After it, 33:39 describes the prophets who went before, and 33:40 says Muhammad is the father of none of your men.",
+            "bn": "দুটি আয়াতের শেষটাও এক রকম। ৩৩:৩৭ শেষ হয় ওয়া কানা আমরুল্লাহি মাফ'উলা দিয়ে: আল্লাহর আদেশ কার্যকর হয়েই থাকে। আর ৩৩:৩৮ শেষ হয় ওয়া কানা আমরুল্লাহি কাদারাম মাকদূরা দিয়ে: আল্লাহর আদেশ নির্ধারিত এক ফয়সালা। আয়াতের ভেতরে তিনটি অংশ। প্রথমে দোষ অস্বীকার, তারপর পূর্ববর্তীদের দৃষ্টান্ত, শেষে ফয়সালার ঘোষণা। এর পরে ৩৩:৩৯ বর্ণনা করে আগের নবীদের কথা, আর ৩৩:৪০ বলে, মুহাম্মাদ তোমাদের কোনো পুরুষের পিতা নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Haraj Read as Sin",
+          "bn": "হারাজ মানে গুনাহ"
+        },
+        "p": [
+          {
+            "en": "What is the haraj that is denied? At-Tabari answers min ithm, of sin: there is no sin on the Prophet ﷺ in what Allah made lawful for him, namely marrying the wife of the man he had adopted, after that man had parted from her. As-Sa'di gives two words, ithm wa-dhanb, sin and wrongdoing. The Muyassar uses dhanb alone and frames the clause the same way: no wrongdoing on the Prophet Muhammad ﷺ in what Allah made lawful for him, the marriage of the wife of the one he had adopted, after her divorce.",
+            "bn": "যে হারাজ অস্বীকার করা হলো, তা আসলে কী? তাবারীর উত্তর: মিন ইসম, অর্থাৎ গুনাহ। আল্লাহ নবী ﷺ-এর জন্য যা হালাল করেছেন, তাতে তাঁর কোনো গুনাহ নেই। সেই হালাল জিনিসটি হলো পালকপুত্রের কাছ থেকে আলাদা হয়ে যাওয়ার পর তাঁর সাবেক স্ত্রীকে বিয়ে করা। সা'দী দুটি শব্দ দেন: ইসম ও যানব, গুনাহ ও অপরাধ। মুয়াসসার শুধু যানব শব্দটি নেয়, আর কথাটা সাজায় একইভাবে। পালকপুত্রের তালাক দেওয়া স্ত্রীকে বিয়ে করা আল্লাহ নবী মুহাম্মাদ ﷺ-এর জন্য হালাল করেছেন, তাই এতে তাঁর কোনো অপরাধ নেই।"
+          },
+          {
+            "en": "Three of the commentators fetched for this verse gloss haraj, and all three reach for a word of wrongdoing rather than of mere hardship. The verse is read as an acquittal, not a consolation: the question it settles is whether anything blameworthy attached to the marriage, and it says that nothing did. The Muyassar adds a phrase that leads into the rest of the verse, kama abahahu li-l-anbiya'i qablahu, just as He permitted it to the prophets before him.",
+            "bn": "এ আয়াতের যে তাফসীরগুলো হাতে আছে, তার তিনটি হারাজ শব্দের ব্যাখ্যা দিয়েছে। তিনটিই বেছে নিয়েছে অপরাধ বোঝায় এমন শব্দ, নিছক কষ্ট বা অস্বস্তি বোঝায় এমন নয়। তাই আয়াতটি পড়া হয় সান্ত্বনা হিসেবে নয়, দায়মুক্তির ঘোষণা হিসেবে। প্রশ্ন ছিল, এই বিয়েতে দোষের কিছু ছিল কি না। আয়াত সোজাসুজি বলে দেয়, কিছুই ছিল না। মুয়াসসার এর সঙ্গে একটি কথা জোড়ে, যা আয়াতের পরের অংশের দিকে নিয়ে যায়: কামা আবাহাহু লিল আম্বিয়াই কাবলাহু, যেমন তিনি তাঁর আগের নবীদের জন্যও তা বৈধ করেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Permitted, and Also Commanded",
+          "bn": "বৈধ, সঙ্গে আদেশও"
+        },
+        "p": [
+          {
+            "en": "Fima farada llahu lahu: in what Allah has ordained for him. Qatada, in at-Tabari, glosses it with a different verb: ahalla llahu lah, what Allah made lawful for him. Al-Baghawi gives the same gloss, and so does the Muyassar. On this reading the clause names a permission, and the verse says that acting on it carried no blame. Ibn Kathir widens the gloss by one phrase: what was permitted to him and what he was commanded to do. He names it as his marrying Zaynab, whom his adopted son Zayd ibn Harithah had divorced.",
+            "bn": "ফীমা ফারাদাল্লাহু লাহু: আল্লাহ তাঁর জন্য যা নির্ধারণ করেছেন তাতে। তাবারীর বর্ণনায় কাতাদা এর ব্যাখ্যা দেন অন্য একটি ক্রিয়া দিয়ে: আহাল্লাল্লাহু লাহু, আল্লাহ তাঁর জন্য যা হালাল করেছেন। বাগাভী একই ব্যাখ্যা দেন, মুয়াসসারও তাই। এ পাঠে বাক্যাংশটি একটি অনুমতির কথা বলে, আর আয়াত জানায়, সেই অনুমতি কাজে লাগানোয় কোনো দোষ ছিল না। ইবন কাসীর ব্যাখ্যায় আরেকটু যোগ করেন: যা তাঁর জন্য বৈধ করা হয়েছে এবং যার আদেশ তাঁকে দেওয়া হয়েছে। সেটা কী, তাও তিনি বলে দেন: যায়নাব (রাঃ)-কে বিয়ে করা, যাঁকে নবী ﷺ-এর পালকপুত্র যায়েদ ইবন হারিসা (রাঃ) তালাক দিয়েছিলেন।"
+          },
+          {
+            "en": "The difference is small but real. A permission leaves room to choose; a command does not, and on Ibn Kathir's wording the marriage was both. As-Sa'di reads the clause more widely again: what Allah decreed for him of wives. For him the verse is not about Zaynab alone. It answers whoever faulted the Messenger ﷺ for the number of his wives, and he calls that an attack made with what gives no ground for attack. So the commentators set the verse's reach differently: one marriage for at-Tabari, Ibn Kathir and the Muyassar, the marriages of the Prophet ﷺ as a whole for as-Sa'di.",
+            "bn": "পার্থক্যটা ছোট, কিন্তু আছে। অনুমতি থাকলে বেছে নেওয়ার সুযোগ থাকে, আদেশ থাকলে থাকে না। ইবন কাসীরের ভাষায় এই বিয়ে ছিল দুটোই। সা'দী বাক্যাংশটিকে পড়েন আরও বিস্তৃত করে: স্ত্রী হিসেবে আল্লাহ তাঁর জন্য যাঁদের নির্ধারণ করেছেন। তাঁর মতে আয়াতটি শুধু যায়নাব (রাঃ)-কে নিয়ে নয়। রসূল ﷺ-এর স্ত্রীর সংখ্যা নিয়ে যারা খোঁটা দিত, আয়াত তাদের জবাব। সা'দী বলেন, তাদের আক্রমণ ছিল এমন বিষয়ে, যেখানে আক্রমণের কোনো সুযোগই নেই। আয়াতের পরিধি তাই তাফসীরকারেরা ভিন্নভাবে টানেন। তাবারী, ইবন কাসীর ও মুয়াসসারের কাছে এটি একটি বিয়ের কথা, সা'দীর কাছে নবী ﷺ-এর সব বিয়ের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Defect Only Imagined",
+          "bn": "ত্রুটি ছিল শুধু কল্পনায়"
+        },
+        "p": [
+          {
+            "en": "Who needed the answer? Ibn Kathir says the verse is a refutation of those of the hypocrites who imagined a defect in his marrying the wife of Zayd, his freed man and the son he had adopted. As-Sa'di frames it as the repelling of an attack. Ma'arif al-Qur'an calls the sentence on Allah's sunna a preface to the doubts that would follow this marriage, especially over why it drew so much concern when there were already other wives in the household. Each reads the verse as a reply to something said, not as a ruling given into silence.",
+            "bn": "জবাবটা কাদের জন্য দরকার ছিল? ইবন কাসীর বলেন, আয়াতটি সেই মুনাফিকদের খণ্ডন, যারা কল্পনা করেছিল যে যায়েদ (রাঃ)-এর স্ত্রীকে বিয়ে করায় নবী ﷺ-এর কোনো ত্রুটি হয়েছে। যায়েদ (রাঃ) ছিলেন তাঁর আযাদ করা গোলাম, আর তাঁকেই তিনি পালকপুত্র করেছিলেন। সা'দী একে দেখেন একটি আক্রমণ ঠেকানো হিসেবে। মাআরিফুল কুরআনের মতে আয়াতের সুন্নাহ-বিষয়ক বাক্যটি সেই সব সংশয়ের জবাবের ভূমিকা, যা এই বিয়ের পর উঠবে। বিশেষ করে প্রশ্ন উঠবে, ঘরে আরও স্ত্রী থাকতে এই বিয়ে নিয়ে এত গুরুত্ব কেন। সবাই আয়াতটিকে পড়েন কোনো কথার জবাব হিসেবে, শূন্য থেকে আসা নতুন বিধান হিসেবে নয়।"
+          },
+          {
+            "en": "Ibn Kathir's verb is tawahhama, to imagine: the defect existed only in the mind of whoever saw it. The verse describes what critics said in their own time and answers it there. It licenses nothing against any living person or community, and it is no warrant to call anyone today a hypocrite for asking a question. Nothing in it lowers Zayd or Zaynab. Nor does it give the reader a ruling on his or her own marriage, or on how many wives anyone may take; those are questions for the scholars of law.",
+            "bn": "ইবন কাসীর যে ক্রিয়াটি ব্যবহার করেন, তা তাওয়াহহামা, অর্থাৎ কল্পনা করা। ত্রুটিটা ছিল শুধু যে দেখেছে তার মনের ভেতরে। আয়াত বর্ণনা করে সেই সময়ের সমালোচকেরা কী বলেছিল, আর জবাবও দেয় সেখানেই। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। প্রশ্ন করলেই আজ কাউকে মুনাফিক বলার সনদও এটি নয়। যায়েদ (রাঃ) বা যায়নাব (রাঃ), কারও মর্যাদা এতে এতটুকু কমে না। নিজের বিয়ে নিয়ে, বা কে কয়জন স্ত্রী রাখতে পারে তা নিয়ে, পাঠক এ আয়াত থেকে কোনো বিধান পান না। সেসব প্রশ্ন ফিকহবিদদের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Earlier Messengers Not Held Sinful",
+          "bn": "আগের রসূলেরাও দায়মুক্ত"
+        },
+        "p": [
+          {
+            "en": "Sunnata llahi fi lladhina khalaw min qabl: the way of Allah with those who passed on before. At-Tabari explains it as a parallel. Allah was not going to hold His Prophet ﷺ sinful in what He made lawful for him, just as He dealt with the messengers who went before him: He did not hold them sinful for what He made lawful to them. Al-Baghawi gives the same sense. Ibn Kathir: this is Allah's ruling among the prophets before him; He would not command them anything that brought them blame.",
+            "bn": "সুন্নাতাল্লাহি ফিল্লাযীনা খালাও মিন কাবল: যাঁরা আগে গত হয়েছেন, তাঁদের বেলায় আল্লাহর নিয়ম। তাবারী একে ব্যাখ্যা করেন একটি তুলনা হিসেবে। আল্লাহ তাঁর নবী ﷺ-এর জন্য যা হালাল করেছেন, তাতে তাঁকে গুনাহগার সাব্যস্ত করবেন না। আগের রসূলদের সঙ্গেও তিনি এমনই করেছেন: তাঁদের জন্য যা হালাল করেছিলেন, তার জন্য তাঁদের গুনাহগার ধরেননি। বাগাভীও একই অর্থ দেন। ইবন কাসীর বলেন, আগের নবীদের বেলায় আল্লাহর বিধান এটাই। তিনি তাঁদের এমন কিছুর আদেশ দিতেন না, যাতে তাঁদের উপর দোষ আসে।"
+          },
+          {
+            "en": "At-Tabari then draws a consequence that echoes wa-takhsha n-nas, and you feared the people, in 33:37: it was not for His Prophet ﷺ to fear people in what Allah commanded him or made lawful for him. The very next verse, 33:39, describes the prophets in those terms: alladhina yuballighuna risalati llahi wa-yakhshawnahu wa-la yakhshawna ahadan illa llah, those who convey the messages of Allah and fear Him and fear no one but Allah. On at-Tabari's reading, then, what Allah has permitted His Prophet ﷺ is no place for fearing what people will say.",
+            "bn": "এরপর তাবারী একটি সিদ্ধান্ত টানেন। আল্লাহ যা আদেশ করেছেন বা হালাল করেছেন, তাতে মানুষকে ভয় করা তাঁর নবী ﷺ-এর কাজ নয়। কথাটা মনে করিয়ে দেয় ৩৩:৩৭-এর ওয়া তাখশান নাস, আর তুমি মানুষকে ভয় করছিলে। ঠিক পরের আয়াত ৩৩:৩৯ নবীদের বর্ণনা দেয় এ ভাষাতেই: আল্লাযীনা ইউবাল্লিগূনা রিসালাতিল্লাহি ওয়া ইয়াখশাওনাহু ওয়া লা ইয়াখশাওনা আহাদান ইল্লাল্লাহ, যাঁরা আল্লাহর বাণী পৌঁছে দেন, তাঁকে ভয় করেন, আর আল্লাহ ছাড়া কাউকে ভয় করেন না। তাবারীর পাঠে তাই আল্লাহ নবী ﷺ-এর জন্য যা বৈধ করেছেন, সেখানে লোকে কী বলবে, সেই ভয়ের কোনো জায়গা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Marriage Itself, or Its Number",
+          "bn": "বিয়ে নিজেই, নাকি সংখ্যা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi records two further readings, each under qila, it has been said. One takes the sunna to be marriage itself, since marriage is among the ways of the prophets (AS). The other takes it to be the number of wives, as with Dawud and Sulayman (AS). Al-Qurtubi gives the second as his own explanation: Allah laid down for Muhammad ﷺ a widening in marriage, the practice of the earlier prophets such as Dawud and Sulayman. Ma'arif al-Qur'an follows it, saying such marriages were permitted under beneficial religious considerations and run against neither a prophet's dignity nor zuhd and taqwa.",
+            "bn": "বাগাভী আরও দুটি পাঠ উল্লেখ করেন, দুটিই কীলা দিয়ে, অর্থাৎ 'বলা হয়েছে'। একটি পাঠে সুন্নাহ মানে বিয়ে নিজেই, কারণ বিয়ে নবীদের (আঃ) সুন্নাহর অংশ। অন্যটিতে সুন্নাহ মানে একাধিক স্ত্রী, যেমনটা ছিল দাউদ (আঃ) ও সুলাইমান (আঃ)-এর বেলায়। কুরতুবী দ্বিতীয়টিকেই নিজের ব্যাখ্যা হিসেবে দেন: আল্লাহ মুহাম্মাদ ﷺ-এর জন্য বিয়েতে প্রশস্ততা রেখেছেন, আর এটাই দাউদ ও সুলাইমানের মতো আগের নবীদের রীতি। মাআরিফুল কুরআনও এ পথে চলে। সেখানে বলা হয়, দ্বীনের কল্যাণের বিবেচনায় এমন বিয়ের অনুমতি দেওয়া হয়েছিল। তা নবীর মর্যাদার পরিপন্থী নয়, যুহদ ও তাকওয়ারও বিরোধী নয়।"
+          },
+          {
+            "en": "Both al-Qurtubi and Ma'arif give numbers for the two prophets without citing a source, and they are left out here. What remains is a real difference. At-Tabari and Ibn Kathir explain the sunna as the ruling that earlier prophets bore no blame for what Allah allowed them; al-Qurtubi and Ma'arif lean to the widening in marriage; al-Baghawi gives the first plainly and the other two under qila.",
+            "bn": "কুরতুবী ও মাআরিফুল কুরআন দুটিই এই দুই নবী সম্পর্কে কিছু সংখ্যা দেয়, কিন্তু কোনো সূত্র উল্লেখ করে না, তাই সংখ্যাগুলো এখানে রাখা হলো না। বাকি থাকে সত্যিকারের এক মতভেদ। তাবারী ও ইবন কাসীরের কাছে সুন্নাহ মানে এই বিধান যে, আল্লাহ যা বৈধ করেছেন তাতে আগের নবীদের কোনো দোষ ছিল না। কুরতুবী ও মাআরিফ ঝোঁকেন বিয়েতে প্রশস্ততার দিকে। বাগাভী প্রথম পাঠটি দেন সরাসরি, বাকি দুটি 'বলা হয়েছে' দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Case of Sunnata",
+          "bn": "সুন্নাতা শব্দের ব্যাকরণ"
+        },
+        "p": [
+          {
+            "en": "The word sunnata is in the accusative, and the commentators account for it in several ways, each shading the sense. At-Tabari takes it to mean a truth from Allah, as though Allah said: We did that as a sunna from Us. Al-Qurtubi takes it as a verbal noun: Allah laid down for him a wide sunna. Al-Baghawi reads it as like the sunna of Allah, with the preposition dropped, and records under qila that it is a call to hold fast: keep to the sunna of Allah.",
+            "bn": "সুন্নাতা শব্দটি মানসূব, অর্থাৎ যবরযুক্ত। কেন, তা তাফসীরকারেরা কয়েকভাবে ব্যাখ্যা করেন। প্রতিটি ব্যাখ্যায় অর্থের রং একটু বদলায়। তাবারীর মতে এর মানে আল্লাহর পক্ষ থেকে এক সত্য, যেন আল্লাহ বলছেন: আমি এটা করেছি আমার পক্ষ থেকে এক সুন্নাহ হিসেবে। কুরতুবী একে ধরেন মাসদার হিসেবে: আল্লাহ তাঁর জন্য এক প্রশস্ত সুন্নাহ নির্ধারণ করেছেন। বাগাভীর পাঠে এর মানে আল্লাহর সুন্নাহর মতো, মাঝখানের অব্যয়টি বাদ পড়েছে। 'বলা হয়েছে' দিয়ে তিনি আরেকটি মতও আনেন: এটি আঁকড়ে ধরার আহ্বান, আল্লাহর সুন্নাহকে ধরে রাখো।"
+          },
+          {
+            "en": "Al-Qurtubi adds that the sentence is Allah's address to the whole Umma, telling them that this and its like is the oldest practice among the prophets: that they receive what He made lawful for them. Who are alladhina khalaw, those who passed on? Al-Baghawi says the past prophets. Al-Qurtubi agrees and takes his evidence from the next words, which describe them as alladhina yuballighuna risalati llah, those who convey the messages of Allah. The same phrase, sunnata llahi fi lladhina khalaw min qabl, returns at 33:62 on another matter, followed there by: and you will not find in the way of Allah any change.",
+            "bn": "কুরতুবী আরও বলেন, বাক্যটি গোটা উম্মাহর প্রতি আল্লাহর সম্বোধন। এতে তিনি তাদের জানিয়ে দিচ্ছেন, এটা এবং এ জাতীয় বিষয় নবীদের মধ্যে সবচেয়ে পুরোনো রীতি: আল্লাহ যা তাঁদের জন্য হালাল করেছেন, তাঁরা তা লাভ করেন। আল্লাযীনা খালাও, যাঁরা গত হয়েছেন, তাঁরা কারা? বাগাভী বলেন, অতীতের নবীগণ। কুরতুবীও তাই বলেন, আর প্রমাণ নেন ঠিক পরের শব্দগুলো থেকে, যেখানে তাঁদের পরিচয় আল্লাযীনা ইউবাল্লিগূনা রিসালাতিল্লাহ, যাঁরা আল্লাহর বাণী পৌঁছে দেন। হুবহু এই বাক্যাংশ, সুন্নাতাল্লাহি ফিল্লাযীনা খালাও মিন কাবল, ৩৩:৬২-তে আবার আসে ভিন্ন এক প্রসঙ্গে। সেখানে এর পরে আছে: আর আল্লাহর নিয়মে তুমি কোনো পরিবর্তন পাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Decree Carried Through",
+          "bn": "যে ফয়সালা ঘটবেই"
+        },
+        "p": [
+          {
+            "en": "Wa-kana amru llahi qadaran maqdura: and the command of Allah is ever a decree decreed. At-Tabari glosses it qada'an maqdiyya, a judgement judged. Al-Baghawi repeats that and adds ka'inan madiya, coming to be and carried through. Ibn Kathir: His command which He decrees is bound to be, happening with no escape and no turning aside from it; what Allah wills is, and what He does not will is not. The Muyassar and as-Sa'di say simply that it must happen.",
+            "bn": "ওয়া কানা আমরুল্লাহি কাদারাম মাকদূরা: আল্লাহর আদেশ নির্ধারিত এক ফয়সালা। তাবারী এর ব্যাখ্যা দেন কাদাআম মাকদিয়্যা, মীমাংসিত এক মীমাংসা। বাগাভী একই কথা বলে যোগ করেন কাইনাম মাদিয়া, যা ঘটবেই এবং পূর্ণ হবেই। ইবন কাসীর বলেন, আল্লাহ যে আদেশ নির্ধারণ করেন তা হবেই। তা থেকে পালানোর পথ নেই, পাশ কাটানোর উপায় নেই। আল্লাহ যা চান তা হয়, যা চান না তা হয় না। মুয়াসসার ও সা'দী সংক্ষেপে বলেন, তা ঘটতেই হবে।"
+          },
+          {
+            "en": "At-Tabari also gives a longer account from Ibn Zayd. Allah's knowledge was with Him before He created anything. He settled in His knowledge that He would create a creation, command and forbid them, and appoint reward for the obedient and punishment for the disobedient. When He resolved on that He decreed it, and when He decreed it He wrote it, and it was hidden; He named it the unseen and the Mother of the Book. On that writing He created creation: their provisions, their terms, their deeds, and the ease and hardship that reach them.",
+            "bn": "তাবারী ইবন যায়দের একটি দীর্ঘ বক্তব্যও আনেন। সব কিছু সৃষ্টির আগেই আল্লাহর জ্ঞান তাঁর সঙ্গে ছিল। সেই জ্ঞানে তিনি স্থির করলেন, এক সৃষ্টি বানাবেন, তাদের আদেশ ও নিষেধ করবেন, আনুগত্যকারীর জন্য পুরস্কার আর নাফরমানের জন্য শাস্তি রাখবেন। বিষয়টি স্থির করার পর তিনি তা নির্ধারণ করলেন। নির্ধারণের পর লিখে রাখলেন, আর তা গোপন রইল। তিনি এর নাম দিলেন গায়ব এবং উম্মুল কিতাব। তারপর সেই লেখার উপর তিনি সৃষ্টি করলেন সৃষ্টিকে: তাদের রিযিক, তাদের আয়ু, তাদের আমল, আর তাদের জীবনে আসা সচ্ছলতা ও কষ্ট।"
+          },
+          {
+            "en": "Ibn Zayd goes on through 7:37 and other verses to an argument this article leaves aside. Ma'arif al-Qur'an applies the clause to the marriage itself. Marriage, it says, is like provision: who will marry whom is decided by Allah, and what is written in the eternal destiny has to occur. In the story of Zayd and Zaynab it counts their differing temperaments, Zayd's displeasure and then his resolve to divorce as links in that chain. It assigns blame to neither; each step sits inside a matter Allah had already settled.",
+            "bn": "ইবন যায়দ এরপর ৭:৩৭ ও আরও কিছু আয়াত টেনে এমন এক যুক্তিতে যান, যা এ লেখায় আনা হলো না। মাআরিফুল কুরআন বাক্যাংশটিকে খোদ এই বিয়ের উপর প্রয়োগ করে। তার মতে বিয়েও রিযিকের মতো। কার সঙ্গে কার বিয়ে হবে, তা আল্লাহর ফয়সালা, আর চিরন্তন তাকদীরে যা লেখা আছে তা ঘটবেই। যায়েদ (রাঃ) ও যায়নাব (রাঃ)-এর ঘটনায় দুজনের মেজাজের অমিল, যায়েদের অসন্তোষ, তারপর তালাকের সিদ্ধান্ত, সবগুলোকেই মাআরিফ দেখে সেই এক শিকলের কড়া হিসেবে। কাউকে সে দোষ দেয় না। প্রতিটি ধাপ এমন এক বিষয়ের ভেতরে, যা আল্লাহ আগেই স্থির করে রেখেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighing Talk by the Lawful",
+          "bn": "হালালের পাল্লায় লোকের কথা"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs fetched for this verse attaches a hadith to it. What the verse offers the reader is a way of weighing talk. It separates what is blameworthy from what is merely unfamiliar, and it measures blame by what Allah has made lawful, not by custom or rumour. That measure is first a defence of the Prophet ﷺ; for the reader it is a caution against calling a fault what Allah has not called one.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। আয়াতটি পাঠককে দেয় লোকের কথা মাপার একটি পাল্লা। যা দোষের, আর যা শুধু অপরিচিত, এ দুটোকে আয়াত আলাদা করে। দোষ মাপে আল্লাহ যা হালাল করেছেন তা দিয়ে, রীতি বা গুজব দিয়ে নয়। এই মাপকাঠি প্রথমত নবী ﷺ-এর পক্ষে আল্লাহর জবাব। পাঠকের জন্য এটা এক সতর্কবার্তা: আল্লাহ যাকে দোষ বলেননি, তাকে দোষ বলবেন না।"
+          },
+          {
+            "en": "The last clause turns from talk to decree. The command of Allah was going to happen whether people approved or not, and here it did. The reader may draw steadiness from that when a matter is right and settled. But the verse speaks about the Prophet ﷺ and one decision Allah made for him. It does not tell anyone what to do in his or her own household, and it should never be used to silence an honest question.",
+            "bn": "শেষ বাক্যাংশটি লোকের কথা থেকে সরে যায় আল্লাহর ফয়সালার দিকে। মানুষ মেনে নিক বা না নিক, আল্লাহর আদেশ ঘটারই ছিল, আর এখানে তা ঘটেছে। কোনো বিষয় যখন ন্যায্য এবং মীমাংসিত, পাঠক এখান থেকে স্থিরতা নিতে পারেন। তবে আয়াতটি নবী ﷺ এবং তাঁর জন্য আল্লাহর নেওয়া একটি সিদ্ধান্ত নিয়ে। কারও নিজের সংসারে কী করতে হবে, তা এ আয়াত বলে না। আর আন্তরিক কোনো প্রশ্নের মুখ বন্ধ করতে একে কখনো ব্যবহার করা উচিত নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "33:41-42": {
     "sections": [
       {

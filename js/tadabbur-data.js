@@ -51509,6 +51509,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "All that reaches you is arranged by Allah and sent down from above; meet it as His decree, and send up to Him deeds worth the ascent.",
     "lessonBn": "আপনার কাছে যা কিছু পৌঁছায়, আল্লাহই তা পরিচালনা করে উপর থেকে পাঠান। একে তাঁর ফয়সালা বলে গ্রহণ করুন, আর তাঁর কাছে এমন আমল পাঠান যা ওই আরোহণের যোগ্য।"
+  },
+  "33:38": {
+    "reflectionEn": "A marriage had just taken place by Allah's own command, and tongues were busy. Some claimed to see a fault in it. This verse answers in three strokes. There is no blame on the Prophet ﷺ in what Allah has ordained for him. This has been Allah's way with those who went before. And the command of Allah is a decree, set and carried out. The answer does not chase the talkers point by point; it moves the question to where it belongs. What is lawful does not turn wrong because people dislike it, and what Allah has decreed will happen whatever they say. So I ask what I hold back from only for fear of talk, and what I fault in others that Allah never called a fault.",
+    "reflectionBn": "আল্লাহর নিজের আদেশে একটি বিয়ে সবে হয়েছে, আর এর মধ্যেই কানাঘুষা শুরু। কেউ কেউ দাবি করল, এতে তারা দোষ দেখতে পাচ্ছে। এ আয়াত জবাব দেয় তিনটি বাক্যে। আল্লাহ নবী ﷺ-এর জন্য যা নির্ধারণ করেছেন, তাতে তাঁর কোনো দোষ নেই। আগে যাঁরা গত হয়েছেন, তাঁদের বেলাতেও আল্লাহর নিয়ম এটাই ছিল। আর আল্লাহর আদেশ এমন ফয়সালা, যা স্থির হয়ে আছে, কার্যকর হবেই। জবাবটা সমালোচকদের প্রতিটি কথার পেছনে ছোটে না। প্রশ্নটাকে নিয়ে যায় তার আসল জায়গায়। মানুষ অপছন্দ করলেই হালাল জিনিস অন্যায় হয়ে যায় না। আর আল্লাহ যা ফয়সালা করেছেন, লোকে যা-ই বলুক, তা ঘটবেই। তাই নিজেকে জিজ্ঞেস করি: শুধু লোকের কথার ভয়ে আমি কোন কাজ থেকে পিছিয়ে আছি? আর অন্যের কোন জিনিসকে আমি দোষ বলি, যাকে আল্লাহ কখনো দোষ বলেননি?",
+    "pointsEn": [
+      "Is there something lawful and good that I keep putting off only because of what people might say about it?",
+      "When I hear someone being faulted, do I first ask whether Allah counts it a fault at all?",
+      "Whose opinion do I fear most in my daily choices, and does that fear ever outrank my fear of Allah?",
+      "Do I measure people by what Allah has made lawful, or by the habits and customs of those around me?",
+      "Which part of my life have I not yet accepted as decreed, and how would accepting it change what I do next?"
+    ],
+    "pointsBn": [
+      "হালাল ও ভালো এমন কোনো কাজ কি আছে, যা আমি শুধু লোকে কী বলবে সেই ভয়ে পিছিয়ে রাখছি?",
+      "কাউকে নিয়ে দোষের কথা কানে এলে আমি কি আগে ভাবি, আল্লাহর কাছে এটা আদৌ দোষ কি না?",
+      "রোজকার সিদ্ধান্তে কার মতামতকে আমি সবচেয়ে বেশি ভয় পাই? সেই ভয় কি কখনো আল্লাহর ভয়কেও ছাপিয়ে যায়?",
+      "মানুষকে আমি কী দিয়ে মাপি: আল্লাহ যা হালাল করেছেন তা দিয়ে, নাকি আশপাশের লোকের রীতি আর অভ্যাস দিয়ে?",
+      "জীবনের কোন অংশকে আমি এখনো তাকদীর বলে মেনে নিতে পারিনি? মেনে নিলে আমার পরের পদক্ষেপ কীভাবে বদলাত?"
+    ],
+    "lessonEn": "Let what Allah has made lawful steady you against people's talk, and never call something a fault that He has not called one.",
+    "lessonBn": "আল্লাহ যা হালাল করেছেন, লোকের কথার সামনে তা-ই হোক আপনার ভরসা। আর আল্লাহ যাকে দোষ বলেননি, তাকে কখনো দোষ বলবেন না।"
   }
 };
 
