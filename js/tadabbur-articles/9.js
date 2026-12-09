@@ -2863,6 +2863,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Address Turns to Him",
+          "bn": "সম্বোধন ফিরল তাঁর দিকে"
+        },
+        "p": [
+          {
+            "en": "'Afa Allahu 'anka, lima adhinta lahum: Allah has pardoned you; why did you give them leave? In Arabic the whole verse is thirteen words. It follows 9:42, which reports what the men who stayed behind would swear: law istata'na la-kharajna ma'akum, had we been able, we would have gone out with you. The surah has been calling the believers to march, from 9:38 to 9:41, and describing those who held back. Now, for one verse, it speaks to the Prophet ﷺ himself.",
+            "bn": "আফাল্লাহু আনকা, লিমা আযিনতা লাহুম: আল্লাহ তোমাকে ক্ষমা করেছেন; তুমি কেন তাদের অনুমতি দিলে? আরবিতে পুরো আয়াতটি মাত্র তেরো শব্দের। এর ঠিক আগে ৯:৪২ জানিয়ে দেয়, পেছনে থেকে যাওয়া লোকেরা কী কসম খাবে: লাউ ইসতাতা'না লাখারাজনা মা'আকুম, আমাদের সামর্থ্য থাকলে অবশ্যই তোমাদের সঙ্গে বের হতাম। ৯:৩৮ থেকে ৯:৪১ পর্যন্ত সূরাটি মুমিনদের অভিযানে বের হওয়ার ডাক দিয়েছে, আর যারা পিছিয়ে ছিল তাদের ছবি এঁকেছে। এবার একটি আয়াতের জন্য কথা সরাসরি নবী ﷺ-এর দিকে ফেরে।"
+          },
+          {
+            "en": "At-Tabari calls the verse an 'itab, a reproach from Allah to His Prophet ﷺ over the leave he gave to some of the hypocrites to stay behind when he set out for Tabuk to fight the Byzantines. Ma'arif al-Qur'an places it at the head of a section of seventeen verses, most of which concern hypocrites who had secured exemption from the Tabuk campaign on false pretexts. It remarks that this first verse begins in a subtle manner, and much of what follows is about that subtlety.",
+            "bn": "তাবারী আয়াতটিকে বলেন ইতাব, অর্থাৎ নবী ﷺ-এর প্রতি আল্লাহর মৃদু ভর্ৎসনা। প্রসঙ্গ হলো, রোমানদের বিরুদ্ধে লড়তে তিনি যখন তাবুকের পথে রওনা দিলেন, তখন কয়েকজন মুনাফিককে পেছনে থেকে যাওয়ার অনুমতি দিয়েছিলেন। মাআরিফুল কুরআন একে সতেরো আয়াতের একটি অংশের শুরুতে রাখে। সে অংশের বেশির ভাগ আয়াত সেই মুনাফিকদের নিয়ে, যারা মিথ্যা বাহানা দেখিয়ে তাবুক অভিযান থেকে ছাড় আদায় করেছিল। মাআরিফ বলে, এই প্রথম আয়াতের সূচনা বড় সূক্ষ্ম। পরের আলোচনার অনেকটাই সেই সূক্ষ্মতা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pause After the Pardon",
+          "bn": "ক্ষমার পরে একটু থামা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets out two readings of the opening. On the first, 'afa Allahu 'anka is an opening of address, the way one says: may Allah set you right, honour you and have mercy on you, such and such happened. On that reading, he says, it is good to pause after 'afa Allahu 'anka, and he reports this from Makki, al-Mahdawi and an-Nahhas. The words are then a courteous prayer spoken before the matter is raised.",
+            "bn": "শুরুর অংশটি পড়ার দুটি ধরন কুরতুবী তুলে ধরেন। প্রথম মতে আফাল্লাহু আনকা হলো কথার সূচনা, যেমন কেউ বলে: আল্লাহ আপনার কল্যাণ করুন, আপনাকে সম্মানিত করুন, আপনার প্রতি রহম করুন, ব্যাপারটা এমন এমন ঘটেছে। কুরতুবী বলেন, এ ব্যাখ্যায় আফাল্লাহু আনকা বলে থামা ভালো। এ মত তিনি মাক্কী, মাহদাভী ও নাহহাস থেকে বর্ণনা করেন। তখন শব্দগুলো হয়ে যায় মূল কথায় যাওয়ার আগে সৌজন্যের একটি দোয়া।"
+          },
+          {
+            "en": "On the second reading the sentence runs on without a break: Allah has pardoned you for the permission itself, for your having given them leave. The pardon is then tied to its object, and a pause after the opening words is not good, since it would cut the two apart. Al-Qurtubi says al-Mahdawi reports this reading as well, and that an-Nahhas chose it. Where the reciter pauses follows the reading he adopts.",
+            "bn": "দ্বিতীয় মতে বাক্যটি না থেমে এগিয়ে যায়: তাদের অনুমতি দেওয়ার ব্যাপারটিই আল্লাহ তোমাকে ক্ষমা করে দিয়েছেন। এভাবে ক্ষমা তার বিষয়ের সঙ্গে জুড়ে যায়। তাই শুরুর শব্দগুলোর পরে থামা ভালো নয়, কারণ তাতে দুটি অংশ আলাদা হয়ে পড়ে। কুরতুবী জানান, এ মতও মাহদাভী বর্ণনা করেছেন, আর নাহহাস এটিকেই বেছে নিয়েছেন। তিলাওয়াতকারী কোথায় থামবেন, তা নির্ভর করে তিনি কোন ব্যাখ্যা গ্রহণ করেন তার উপর।"
+          },
+          {
+            "en": "Al-Baghawi gives the first reading its warmth. It is said, he writes, that Allah honoured the Prophet ﷺ and raised his standing by opening the speech with a prayer for him, as a man speaks to someone dear to him: may Allah pardon you, what did you do about my need? May Allah be pleased with you, will you not visit me? He also records a view that the words mean may Allah keep His pardon always upon you.",
+            "bn": "বাগাভী প্রথম মতটিকে আরও উষ্ণতা দেন। তিনি লেখেন, বলা হয়েছে যে দোয়া দিয়ে কথা শুরু করে আল্লাহ নবী ﷺ-কে সম্মান দিয়েছেন, তাঁর মর্যাদা উঁচু করেছেন। প্রিয় কাউকে মানুষ যেভাবে বলে: আল্লাহ তোমাকে মাফ করুন, আমার কাজটার কী করলে? আল্লাহ তোমার উপর সন্তুষ্ট হোন, আমার কাছে একবার আসো না কেন? বাগাভী আরেকটি মতও উল্লেখ করেন: শব্দগুলোর অর্থ, আল্লাহ তোমার জন্য তাঁর ক্ষমা চিরস্থায়ী রাখুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Softness Before the Question",
+          "bn": "প্রশ্নের আগে কোমলতা"
+        },
+        "p": [
+          {
+            "en": "Whichever reading is taken, the commentators notice the order: the pardon comes before the question. Al-Baghawi quotes Sufyan ibn 'Uyayna: look at this gentleness, He began with the pardon before He reproached him. Ibn Kathir records 'Awn's remark to the same effect, which this module's commentary on 9:44 already gives. Al-Qurtubi supplies a reason for the order: Allah told him of the pardon first, so that his heart would not take flight in fear.",
+            "bn": "যে ব্যাখ্যাই নেওয়া হোক, মুফাসসিররা ক্রমটা লক্ষ করেন: প্রশ্নের আগে ক্ষমা। বাগাভী সুফইয়ান ইবন উয়াইনার কথা উদ্ধৃত করেন: এই কোমলতাটা দেখো, ভর্ৎসনার আগে তিনি শুরু করলেন ক্ষমা দিয়ে। ইবন কাসীর একই ধরনের একটি মন্তব্য আওন থেকে বর্ণনা করেন, যা এ মডিউলে ৯:৪৪ আয়াতের আলোচনায় আগেই এসেছে। ক্রমটির একটি কারণও কুরতুবী দেন: আল্লাহ আগে ক্ষমার খবর দিলেন, যাতে ভয়ে তাঁর মন উড়ে না যায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an develops the point at length. The words why did you give them leave have, in their outward form, the shape of a questioning. Those with insight into the bond between Allah and His Prophet ﷺ, it says, held that his heart could not have borne such a question had it come first. So the pardon was placed before it, serving two purposes: it told him that something had happened which Allah did not like, and it told him beforehand that he had been forgiven.",
+            "bn": "মাআরিফুল কুরআন কথাটা বিস্তারিত বলে। তুমি কেন তাদের অনুমতি দিলে, এ শব্দগুলোর বাহ্যিক চেহারা জিজ্ঞাসাবাদের মতো। মাআরিফ বলে, আল্লাহ ও তাঁর নবী ﷺ-এর সম্পর্ক যাঁরা গভীরভাবে বোঝেন, তাঁদের মতে এমন প্রশ্ন শুরুতেই এলে তাঁর মন তা সইতে পারত না। তাই ক্ষমার কথাটি আগে রাখা হয়েছে, আর তাতে দুটি উদ্দেশ্য পূরণ হয়েছে। এক, তিনি জানলেন এমন কিছু ঘটেছে যা আল্লাহ পছন্দ করেননি। দুই, আগেভাগেই জানলেন যে তাঁকে ক্ষমা করা হয়েছে, যাতে পরের কথায় তাঁর মন ভেঙে না যায়।"
+          },
+          {
+            "en": "Al-Qurtubi relays from al-Qushayri that this is a reproach of gentleness, 'itab talattuf, precisely because it says may Allah pardon you. Ma'arif concedes a certain displeasure in the outward frame of the words, but says it is coated with tender regard, and that the real purpose is not to show anger: it is to say that the motives and moves of such people should in future be watched carefully.",
+            "bn": "কুরতুবী কুশাইরী থেকে বর্ণনা করেন, এটি কোমলতার ভর্ৎসনা, ইতাবু তালাত্তুফ, কারণ এর শুরুতেই আছে আল্লাহ তোমাকে ক্ষমা করুন। মাআরিফ মেনে নেয় যে, শব্দের বাহ্যিক কাঠামোয় কিছুটা অসন্তোষ আছে। তবে তার মতে তা স্নেহের যত্নে মোড়া, আর আসল উদ্দেশ্য রাগ দেখানো নয়। উদ্দেশ্য হলো এটা বুঝিয়ে দেওয়া যে, এ ধরনের লোকদের মতলব ও চালচলন ভবিষ্যতে সতর্কভাবে যাচাই করতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Better of Two Courses",
+          "bn": "দুই পথের উত্তমটি"
+        },
+        "p": [
+          {
+            "en": "What was the pardon for? The Muyassar answers in one phrase: Allah pardoned the Prophet ﷺ for what came from him of leaving what was more fitting and more complete, tark al-awla wa-l-akmal, namely his leave to the hypocrites to sit out the campaign. Al-Qurtubi gives the same explanation under the name of some scholars: what came from him was only the leaving of the better course, so Allah put the pardon ahead of an address that has the form of a reproach.",
+            "bn": "ক্ষমাটা কীসের জন্য? মুয়াসসার এক কথায় উত্তর দেয়: নবী ﷺ-এর কাছ থেকে যা ঘটেছিল, তা ছিল অধিকতর উপযুক্ত ও পূর্ণাঙ্গ পথটি ছেড়ে দেওয়া, তারকুল আওলা ওয়াল আকমাল। অর্থাৎ মুনাফিকদের অভিযান থেকে বসে থাকার অনুমতি দেওয়া। আল্লাহ সেটুকুই ক্ষমা করেছেন। কুরতুবীও একই ব্যাখ্যা আনেন কিছু আলেমের নামে: তাঁর কাছ থেকে কেবল উত্তম পথটি ছেড়ে দেওয়াটুকু ঘটেছিল। তাই যে সম্বোধনের চেহারা ভর্ৎসনার মতো, আল্লাহ তার আগে ক্ষমাকে রেখেছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an meets the obvious objection directly. Someone may ask what pardon means for a prophet who was ma'sum, protected from sin, when pardon is usually given for crimes and sins. Its answer is that just as there is pardon for sin, there can be pardon for what is contrary to the preferred way, khilaf al-awla, or merely undesirable, and that this does not touch a prophet's 'isma. As-Sa'di's gloss stays close to the words: He has excused you and forgiven what you carried out.",
+            "bn": "স্বাভাবিক আপত্তিটির মুখোমুখি মাআরিফুল কুরআন সরাসরি হয়। কেউ প্রশ্ন তুলতে পারে, ক্ষমা তো সাধারণত অপরাধ ও গুনাহের জন্য হয়, আর নবী ছিলেন মা'সূম, গুনাহ থেকে সুরক্ষিত। তাহলে এখানে ক্ষমার অর্থ কী? মাআরিফের জবাব: গুনাহের যেমন ক্ষমা আছে, তেমনি পছন্দনীয় পথের বিপরীত কাজ, খিলাফুল আওলা, কিংবা নিছক অবাঞ্ছিত কাজেরও ক্ষমা হতে পারে। তাতে নবীর ইসমত, অর্থাৎ নিষ্পাপ থাকার মর্যাদায় কোনো আঁচড় লাগে না। সা'দীর ব্যাখ্যা শব্দের কাছাকাছি থাকে: তিনি তোমাকে ছাড় দিয়েছেন, আর তুমি যা করেছ তা মাফ করে দিয়েছেন।"
+          },
+          {
+            "en": "Al-Qurtubi also relays from al-Qushayri that the Prophet ﷺ had given the permission without a revelation having come down about it. At-Tabari and al-Baghawi report from 'Amr ibn Maymun, a Successor, that this was one of two matters in which the Prophet ﷺ acted without being commanded, the other being the ransom taken from captives, whom al-Baghawi names as those of Badr (see 8:67 and 8:68). Al-Qurtubi gives the report under Qatada's name too. These are the commentators' framings, and the article adds none of its own.",
+            "bn": "কুরতুবী কুশাইরী থেকে আরও বর্ণনা করেন যে, এ বিষয়ে কোনো ওহি নাযিল হওয়ার আগেই নবী ﷺ অনুমতিটি দিয়েছিলেন। তাবারী ও বাগাভী তাবেয়ী আমর ইবন মাইমূন থেকে বর্ণনা করেন, এটি ছিল এমন দুটি বিষয়ের একটি, যেখানে নবী ﷺ আদেশ আসার আগেই কাজ করেছিলেন। অন্যটি বন্দিদের কাছ থেকে নেওয়া মুক্তিপণ, আর বাগাভী বলেন বন্দিরা ছিল বদরের (দেখুন ৮:৬৭ ও ৮:৬৮)। কুরতুবী বর্ণনাটি কাতাদার নামেও আনেন। এগুলো মুফাসসিরদের নিজেদের উপস্থাপন। এ লেখা তার সঙ্গে নিজের কোনো মন্তব্য জোড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leave to Stay, or to Go",
+          "bn": "থাকার অনুমতি, না যাওয়ার"
+        },
+        "p": [
+          {
+            "en": "Which permission is meant? Most of the commentators read here answer at once: leave to stay behind. At-Tabari speaks of the hypocrites who asked leave not to go out and to remain behind. As-Sa'di and al-Baghawi gloss the leave as fi at-takhalluf, for staying behind. Al-Qurtubi, though, reports two views, and his second is this same reading: why did you give them leave to sit at home when they pleaded excuses?",
+            "bn": "কোন অনুমতির কথা হচ্ছে? এখানে পড়া বেশির ভাগ মুফাসসির সঙ্গে সঙ্গেই বলেন: পেছনে থেকে যাওয়ার অনুমতি। তাবারী বলেন সেই মুনাফিকদের কথা, যারা বের না হয়ে পেছনে থাকার অনুমতি চেয়েছিল। সা'দী ও বাগাভী অনুমতির ব্যাখ্যা দেন ফিত তাখাল্লুফ, অর্থাৎ পিছিয়ে থাকার ব্যাপারে। তবে কুরতুবী দুটি মত বর্ণনা করেন। তাঁর দ্বিতীয় মতটি এটাই: ওরা যখন নানা অজুহাত দেখাল, তখন ঘরে বসে থাকার অনুমতি কেন দিলে?"
+          },
+          {
+            "en": "The first view he reports runs the other way: why did you give them leave to go out with you, when their going out without preparation and without a true intention would have been a corruption, fasad? Al-Qurtubi says al-Qushayri mentioned both, and he lists them without choosing. The two views differ in earnest about what the leave was for. Those who hold the first view have 9:47 beside them, which says what such men would have added to the ranks.",
+            "bn": "তাঁর বর্ণিত প্রথম মতটি উল্টো দিকে যায়: তোমার সঙ্গে বের হওয়ার অনুমতি কেন দিলে? প্রস্তুতি আর খাঁটি নিয়ত ছাড়া তাদের বের হওয়া তো ফাসাদ, অর্থাৎ বিশৃঙ্খলা ডেকে আনত। কুরতুবী জানান, দুটি মতই কুশাইরী উল্লেখ করেছেন। তিনি নিজে দুটি মত পাশাপাশি রাখেন, কোনোটি বেছে নেন না। অনুমতিটা কীসের জন্য ছিল, এ নিয়ে মতভেদটা সত্যিকারের। প্রথম মতের পক্ষে পাশে আছে ৯:৪৭, যা বলে এমন লোকেরা সারিতে ঢুকলে কী যোগ করত।"
+          },
+          {
+            "en": "Mujahid's report, given by at-Tabari, Ibn Kathir and al-Qurtubi, describes what the askers had already agreed among themselves: ask the Messenger of Allah ﷺ for leave; if he gives it, sit, and if he does not, sit. Ma'arif al-Qur'an draws the consequence. Refused, they would still not have gone, but their hypocrisy would then have been exposed, and they would have lost the chance to go about congratulating themselves on having deceived him. 9:49 later quotes one such request.",
+            "bn": "মুজাহিদের বর্ণনাটি তাবারী, ইবন কাসীর ও কুরতুবী তিনজনই এনেছেন। অনুমতি যারা চাইছিল, তারা আগেই নিজেদের মধ্যে ঠিক করে রেখেছিল: আল্লাহর রাসূল ﷺ-এর কাছে অনুমতি চাও; দিলে বসে থাকো, না দিলেও বসে থাকো। মাআরিফুল কুরআন এর ফলটা দেখায়। অনুমতি না পেলেও তারা যেত না। কিন্তু তখন তাদের মুনাফেকি ধরা পড়ে যেত, আর নবীকে ধোঁকা দিতে পেরেছে বলে বাহবা নিয়ে বেড়ানোর সুযোগও তারা পেত না। পরে ৯:৪৯ এমনই একটি অনুমতি-প্রার্থনা উদ্ধৃত করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Telling the Truthful Apart",
+          "bn": "সত্যবাদীদের আলাদা করে চেনা"
+        },
+        "p": [
+          {
+            "en": "Then the clause that gives the verse its edge: hatta yatabayyana laka alladhina sadaqu wa ta'lama al-kadhibin, until those who were truthful became clear to you and you knew the liars. At-Tabari reads it as a limit. It was not fitting, he says, to give them leave when they said had we been able we would have gone out with you, until you knew who had an excuse for staying behind and who had none, so that any leave you gave rested on knowledge of the excuse.",
+            "bn": "এরপর সেই অংশ, যা আয়াতটিকে ধার দেয়: হাত্তা ইয়াতাবাইয়ানা লাকাল্লাযীনা সাদাকূ ওয়া তা'লামাল কাযিবীন, যতক্ষণ না সত্যবাদীরা তোমার কাছে স্পষ্ট হয় আর তুমি মিথ্যাবাদীদের চিনে নাও। তাবারী একে সীমা হিসেবে পড়েন। তাঁর ভাষায়, তারা যখন বলল আমাদের সামর্থ্য থাকলে তোমাদের সঙ্গে বের হতাম, তখনই অনুমতি দেওয়া তোমার উচিত ছিল না। আগে জানা দরকার ছিল কার পিছিয়ে থাকার সত্যিকারের ওজর আছে আর কার নেই। তাহলে যাকে অনুমতি দিতে, তার ওজর জেনেবুঝেই দিতে।"
+          },
+          {
+            "en": "Al-Qurtubi glosses the clause as a purpose instead: so that it would become clear to you who had been truthful and who had played the hypocrite. As-Sa'di names the means: by testing them, so that the truthful are told from the liars and you excuse those who deserve it and not those who do not. Ibn Kathir specifies what the truth was about, the excuses they put forward, and al-Baghawi agrees: truthful in their excuses, and the liars in them, meaning those who had no excuse at all.",
+            "bn": "কুরতুবী অংশটির ব্যাখ্যা দেন উদ্দেশ্য হিসেবে: যাতে তোমার কাছে স্পষ্ট হয় কে সত্য বলেছে আর কে মুনাফেকি করেছে। সা'দী পথটাও বলে দেন: তাদের পরীক্ষা করে, যাতে সত্যবাদী আর মিথ্যাবাদী আলাদা হয়ে যায়, আর যে ওজরের যোগ্য কেবল তাকেই তুমি ছাড় দাও, অযোগ্যকে নয়। সত্যটা কোন বিষয়ে, ইবন কাসীর তা নির্দিষ্ট করেন: তারা যে অজুহাত পেশ করেছিল, সেই বিষয়ে। বাগাভীও একমত: অজুহাতে যারা সত্যবাদী, আর অজুহাতে যারা মিথ্যাবাদী, অর্থাৎ যাদের আদৌ কোনো ওজর ছিল না।"
+          },
+          {
+            "en": "Why had the leave come before the test? Al-Baghawi reports Ibn 'Abbas: the Messenger of Allah ﷺ did not know the hypocrites at that time. Al-Qurtubi gives the same report with a further line, that he came to know them only after Surat at-Tawbah came down. On Qatada's view, which at-Tabari and Ibn Kathir report and the 9:44 commentary already covers, a later verse, 24:62, let the Prophet ﷺ give leave to whomever he wished; al-Qurtubi relays through an-Nahhas that Qatada called this an abrogation.",
+            "bn": "পরীক্ষার আগেই অনুমতি কেন এসে গেল? বাগাভী ইবন আব্বাস (রাঃ)-এর কথা বর্ণনা করেন: আল্লাহর রাসূল ﷺ তখনো মুনাফিকদের চিনতেন না। কুরতুবী একই বর্ণনা আরেকটু বাড়িয়ে আনেন: সূরা তাওবা নাযিল হওয়ার পরেই কেবল তিনি তাদের চিনেছিলেন। কাতাদার মতও আছে, যা তাবারী ও ইবন কাসীর বর্ণনা করেন এবং ৯:৪৪ আয়াতের আলোচনায় আগেই এসেছে: পরে ২৪:৬২ আয়াত নবী ﷺ-কে যাকে ইচ্ছা অনুমতি দেওয়ার সুযোগ দেয়। কুরতুবী নাহহাসের সূত্রে জানান, কাতাদা একে নাসখ, অর্থাৎ রহিতকরণ বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Hadith, and No Warrant",
+          "bn": "হাদীসও নেই, ছাড়পত্রও নেই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it, and none is brought in here. The reports above, from Ibn 'Abbas, Mujahid, Qatada, 'Amr ibn Maymun, 'Awn and Sufyan ibn 'Uyayna, are the words of early authorities explaining the verse and its occasion, not sayings of the Prophet ﷺ. The commentators relay them without a grading, and they are given here only as their authors' words.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। এখানেও কোনো হাদীস আনা হয়নি। ওপরে ইবন আব্বাস (রাঃ), মুজাহিদ, কাতাদা, আমর ইবন মাইমূন, আওন ও সুফইয়ান ইবন উয়াইনার যেসব বর্ণনা এসেছে, সেগুলো আয়াত ও তার প্রেক্ষাপট বোঝাতে প্রথম যুগের আলেমদের কথা, নবী ﷺ-এর বাণী নয়। মুফাসসিররা কোনো মান নির্ণয় ছাড়াই এগুলো এনেছেন। এখানেও এগুলো কেবল বক্তাদের নিজেদের কথা হিসেবেই রাখা হলো।"
+          },
+          {
+            "en": "The people this verse describes are the hypocrites of that campaign who swore to false excuses. It describes what it describes about them and licenses nothing against any living person or community. Ibn 'Abbas's report is itself a caution: on that day even the Prophet ﷺ did not know who they were, and the knowledge came with the revelation of the surah. No reader receives such knowledge now, and until the truthful became clear is no method for sorting one's neighbours into the sincere and the false.",
+            "bn": "এ আয়াত যাদের কথা বলে, তারা সেই অভিযানের মুনাফিক, যারা মিথ্যা অজুহাতের পক্ষে কসম খেয়েছিল। তাদের সম্পর্কে আয়াতে যা আছে, আয়াত শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো ছাড়পত্র দেয় না। ইবন আব্বাস (রাঃ)-এর বর্ণনাই একটা সতর্কবার্তা: সেদিন স্বয়ং নবী ﷺ-ও জানতেন না তারা কারা, সে জ্ঞান এসেছিল সূরাটি নাযিল হওয়ার সঙ্গে। আজ কোনো পাঠকের কাছে তেমন জ্ঞান আসে না। তাই যতক্ষণ না সত্যবাদীরা স্পষ্ট হয়, এ কথা প্রতিবেশীদের খাঁটি আর মিথ্যুকে ভাগ করার কোনো পদ্ধতি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Testing My Own Excuses",
+          "bn": "নিজের অজুহাতের পরীক্ষা"
+        },
+        "p": [
+          {
+            "en": "Where the verse can be carried is inward. Its clause asks for an excuse to be tested before it is accepted, and the excuses a person tests least are usually his own. The verse's order, clarity first and permission after, is a fair discipline for that private court, where the one asking and the one granting are the same person.",
+            "bn": "আয়াতটিকে বহন করার জায়গা মানুষের নিজের ভেতর। আয়াত চায়, কোনো অজুহাত মেনে নেওয়ার আগে যাচাই হোক। আর মানুষ সবচেয়ে কম যাচাই করে নিজের অজুহাতই। আগে স্পষ্টতা, পরে অনুমতি, আয়াতের এই ক্রম সেই গোপন আদালতের জন্য ভালো নিয়ম। সেখানে অনুমতি যে চায় আর যে দেয়, দুজনই একই মানুষ।"
+          },
+          {
+            "en": "Mujahid's report sharpens it. The men he describes had decided before they asked: if he permits, sit; if not, sit. A request whose answer will change nothing is not really a request. It is worth noticing how often a person seeks advice, permission or a ruling after the decision has quietly been made, only so that it can be carried out with an easy conscience. As-Sa'di's word, testing, is the remedy: let the excuse face a question it could fail.",
+            "bn": "মুজাহিদের বর্ণনা কথাটাকে আরও ধারালো করে। তিনি যাদের কথা বলেন, তারা জিজ্ঞেস করার আগেই ঠিক করে ফেলেছিল: অনুমতি দিলে বসে থাকব, না দিলেও বসে থাকব। যে প্রশ্নের উত্তরে কিছুই বদলাবে না, তা আসলে প্রশ্নই নয়। খেয়াল করে দেখার মতো, আমরা কতবার মনে মনে সিদ্ধান্ত নিয়ে ফেলার পর পরামর্শ, অনুমতি বা ফতোয়া চাই, শুধু নিশ্চিন্ত মনে কাজটা সেরে ফেলার জন্য। সা'দীর শব্দটাই এর ওষুধ: পরীক্ষা। অজুহাতকে এমন প্রশ্নের সামনে দাঁড় করান, যাতে সে ফেলও করতে পারে।"
+          },
+          {
+            "en": "And there is the manner of the verse itself. The commentators dwell on the pardon placed before the question, on the gentleness Sufyan told his hearers to look at, and on a heart spared alarm before the reproach arrived. Anyone who must correct a child, a student or a colleague has a pattern here: let the first words make it safe to listen, and let the correction aim, as Ma'arif al-Qur'an says of this one, at what should be done in future rather than at venting displeasure.",
+            "bn": "আর আছে আয়াতের নিজের ভঙ্গি। মুফাসসিররা বারবার থামেন প্রশ্নের আগে রাখা ক্ষমার কাছে, সুফইয়ান যে কোমলতার দিকে তাকাতে বলেছিলেন তার কাছে, আর সেই হৃদয়ের কাছে, ভর্ৎসনা পৌঁছানোর আগেই যাকে ভয় থেকে আগলে রাখা হয়েছিল। সন্তান, ছাত্র বা সহকর্মীকে যাঁকে শুধরে দিতে হয়, তাঁর জন্য এখানে একটা নমুনা আছে। প্রথম কথাগুলো এমন হোক, যাতে শুনতে ভয় না লাগে। আর মাআরিফুল কুরআন এ আয়াত সম্পর্কে যেমন বলে, সংশোধনের লক্ষ্য হোক ভবিষ্যতে কী করা উচিত তা, মনের ঝাল মেটানো নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "9:44": {
     "sections": [
       {

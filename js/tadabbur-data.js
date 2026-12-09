@@ -44677,6 +44677,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Test your pious-sounding excuses: the harm you claim to avoid may be imagined, while the harm of refusing the duty is certain and already done.",
     "lessonBn": "দ্বীনি শোনায় এমন অজুহাত যাচাই করুন। যে ক্ষতি এড়ানোর কথা বলছেন তা হয়তো কল্পনার, অথচ দায়িত্ব ফিরিয়ে দেওয়ার ক্ষতি নিশ্চিত এবং তা ঘটেই গেছে।"
+  },
+  "9:43": {
+    "reflectionEn": "The verse opens with a pardon and only then asks its question: Allah has pardoned you; why did you give them leave? Men had come with excuses for staying behind from a long, hard march, and leave was given before anyone could see whose excuse was true and whose was not. The question does not shut a door. It arrives wrapped in kindness, and its point is the order of things: clarity first, then permission. I make excuses too, and I grant them to myself quickly. Would mine still stand if someone tested them? And when I must correct another person, do I begin, as this verse does, by making it safe for their heart to hear me?",
+    "reflectionBn": "আয়াতটি শুরু হয় ক্ষমা দিয়ে, প্রশ্ন আসে তার পরে: আল্লাহ তোমাকে ক্ষমা করেছেন; তুমি কেন তাদের অনুমতি দিলে? দীর্ঘ ও কঠিন এক অভিযান থেকে পিছিয়ে থাকার জন্য কিছু লোক অজুহাত নিয়ে এসেছিল। কার অজুহাত সত্য আর কারটা মিথ্যা, তা বোঝার আগেই অনুমতি মিলে গিয়েছিল। প্রশ্নটা কিন্তু দরজা বন্ধ করে দেয় না। আসে কোমলতায় মোড়া হয়ে, আর তার আসল কথা হলো ক্রম: আগে স্পষ্টতা, তারপর অনুমতি। অজুহাত আমিও দিই, আর নিজেকে খুব তাড়াতাড়ি ছাড় দিয়ে ফেলি। কেউ যাচাই করলে আমার অজুহাতগুলো কি টিকবে? আর কাউকে শুধরে দিতে হলে আমি কি এ আয়াতের মতো আগে তার মনকে নিশ্চিন্ত করি, যাতে সে কথাটা শুনতে পারে?",
+    "pointsEn": [
+      "Which of my present excuses would still stand if someone took the time to test it?",
+      "Have I ever asked for permission after already deciding what I would do whatever the answer?",
+      "When I correct someone, what do I say first, and does it make the correction easier or harder to hear?",
+      "Do I give myself leave faster than I would give it to anyone else?",
+      "Where am I rushing to a decision before the truth of the matter has become clear to me?"
+    ],
+    "pointsBn": [
+      "আমার এখনকার অজুহাতগুলোর কোনটা কেউ সময় নিয়ে যাচাই করলেও টিকে থাকবে?",
+      "উত্তর যা-ই হোক, কী করব তা আগেই ঠিক করে রেখে আমি কি কখনো অনুমতি চেয়েছি?",
+      "কাউকে শুধরে দেওয়ার সময় আমার প্রথম কথাটা কী থাকে? তাতে কি সংশোধনটা শোনা সহজ হয়, নাকি কঠিন?",
+      "অন্য কাউকে যত দ্রুত ছাড় দিই, নিজেকে কি তার চেয়েও দ্রুত দিয়ে ফেলি?",
+      "কোন বিষয়ে আসল সত্য পরিষ্কার হওয়ার আগেই আমি সিদ্ধান্তের দিকে ছুটছি?"
+    ],
+    "lessonEn": "Allow yourself only the excuses that would survive a test, and when you must correct someone, begin with kindness before the question.",
+    "lessonBn": "নিজেকে শুধু সেই অজুহাতগুলোই দিন যা যাচাইয়ে টিকবে, আর কাউকে শুধরে দিতে হলে প্রশ্নের আগে কোমলতা দিয়ে শুরু করুন।"
   }
 };
 
