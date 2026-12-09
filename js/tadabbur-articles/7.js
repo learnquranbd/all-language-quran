@@ -12807,6 +12807,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:168": {
+    "sections": [
+      {
+        "h": {
+          "en": "Straight After a Proclamation",
+          "bn": "এক ঘোষণার ঠিক পরে"
+        },
+        "p": [
+          {
+            "en": "This verse follows a proclamation. In 7:167 Allah declared that He would keep sending against them, until the Day of Resurrection, those who would afflict them with the worst torment. Now the passage turns from that declaration to the shape of the people's life on the earth. In a few words it says three things: they were cut up into communities, they were not all of one character, and they were tested from both sides.",
+            "bn": "আয়াতটি আসে একটি ঘোষণার পরপরই। ৭:১৬৭ আয়াতে আল্লাহ জানিয়েছিলেন, কিয়ামত পর্যন্ত তিনি তাদের উপর এমন লোক পাঠাতে থাকবেন, যারা তাদের কঠিনতম শাস্তি দেবে। এবার কথা ঘোরে পৃথিবীর বুকে এই জাতির জীবনের চেহারার দিকে। অল্প কয়েকটি শব্দে আয়াতটি তিনটি কথা বলে। তাদের টুকরো টুকরো করে নানা দলে ভাগ করা হয়েছিল। তারা সবাই এক রকম ছিল না। আর দুই দিক থেকেই তাদের পরীক্ষা নেওয়া হয়েছিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the opening clause as the second punishment the passage mentions, after the one declared in 7:167. The next verse, 7:169, moves to a later generation that inherited the Scripture and grasped at the goods of this lower life; that belongs to its own verse and stays there. What 7:168 holds is the ground between a sentence passed and a generation that failed: a scattered people, a mixed people, a tested people, and a door marked la'allahum yarji'un, so that perhaps they would return.",
+            "bn": "মাআরিফুল কুরআন প্রথম বাক্যাংশটিকে এ অংশে বর্ণিত দ্বিতীয় শাস্তি হিসেবে পড়ে, ৭:১৬৭ আয়াতে ঘোষিত শাস্তির পরেরটি। পরের আয়াত, ৭:১৬৯, চলে যায় পরবর্তী এক প্রজন্মের কথায়, যারা কিতাবের উত্তরাধিকারী হয়ে দুনিয়ার তুচ্ছ সম্পদ আঁকড়ে ধরেছিল। সে আলোচনা সেই আয়াতেরই, সেখানেই থাকুক। ৭:১৬৮ দাঁড়িয়ে আছে মাঝখানের জমিতে। একদিকে ঘোষিত রায়, অন্যদিকে ব্যর্থ এক প্রজন্ম। মাঝে এক বিক্ষিপ্ত জাতি, মিশ্র চরিত্রের জাতি, পরীক্ষিত জাতি। আর আছে একটি খোলা দরজা: লাআল্লাহুম ইয়ারজিঊন, যাতে তারা ফিরে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Verb, Now Scattering",
+          "bn": "একই ক্রিয়া, এবার ছড়িয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa qatta'nahum fi l-ardi umaman: and We cut them up in the earth into communities. It is the verb of 7:160, where the dividing of the twelve tribes was an act of order. Here it carries another weight. At-Tabari glosses it as farraqna, We dispersed the Children of Israel in the land, and umam as scattered groups, apart from each other. He then relays Ibn 'Abbas on the clause: in every land that a party of the Jews enters. Mujahid, in his own chain, says only: the Jews.",
+            "bn": "ওয়া কাত্তা'নাহুম ফিল আরদি উমামা: আর আমি তাদের পৃথিবীতে টুকরো টুকরো করে নানা দলে ভাগ করেছি। ৭:১৬০ আয়াতেও এই ক্রিয়া এসেছে, যেখানে বারোটি গোত্রে ভাগ করা ছিল শৃঙ্খলার কাজ। এখানে এর ভার অন্য রকম। তাবারী এর অর্থ করেন ফাররাকনা: আমি বনী ইসরাঈলকে দেশে দেশে ছড়িয়ে দিয়েছি। আর উমাম মানে তাঁর কাছে বিচ্ছিন্ন নানা দল, একে অন্যের থেকে আলাদা। তারপর তিনি এ বাক্যাংশে ইবন আব্বাস (রাঃ)-এর কথা আনেন: ইহুদিদের কোনো দল যে দেশেই প্রবেশ করে, সেখানে। মুজাহিদ তাঁর নিজের সূত্রে শুধু বলেন: ইহুদিরা।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi put the sense in terms of the people's affair rather than their map. Al-Qurtubi: We dispersed them through the lands, and what is meant is the breaking up of their affair, so that no single word was ever gathered for them. Al-Baghawi says nearly the same: He scattered them, so their affair was split and no word united them. As-Sa'di adds a marker of time. We divided them and tore them apart in the land, he writes, after they had been gathered together.",
+            "bn": "কুরতুবী আর বাগাভী অর্থটা বোঝান মানচিত্র দিয়ে নয়, জাতির সামগ্রিক অবস্থা দিয়ে। কুরতুবীর ভাষায়: আমি তাদের নানা দেশে ছড়িয়ে দিয়েছি, আর উদ্দেশ্য হলো তাদের বিষয়কে খণ্ডবিখণ্ড করা, ফলে তাদের জন্য কখনো এক কথা জোটেনি। বাগাভীও প্রায় একই কথা বলেন: তিনি তাদের ছড়িয়ে দিলেন, তাদের বিষয় বিক্ষিপ্ত হলো, কোনো এক কথা তাদের একত্র করতে পারল না। সা'দী যোগ করেন সময়ের একটি ইঙ্গিত। তিনি লেখেন, আমি তাদের ভাগ করে ছিন্নভিন্ন করেছি পৃথিবীতে, অথচ এর আগে তারা একত্রে ছিল।"
+          },
+          {
+            "en": "Ibn Kathir explains umam as factions and parties, and sets beside the verse 17:104, where the Children of Israel are told to dwell in the land until the last promise comes and they are brought as a mixed crowd. Ma'arif al-Qur'an takes a general principle from the clause: being held together as a whole is a blessing from Allah, and being broken into separated parts is a punishment from Him.",
+            "bn": "ইবন কাসীর উমামের অর্থ করেন নানা দল ও উপদল। আয়াতের পাশে তিনি রাখেন ১৭:১০৪, যেখানে বনী ইসরাঈলকে বলা হয়েছে দেশে বসবাস করতে, আর শেষ প্রতিশ্রুতি এলে তাদের সবাইকে মিশ্র এক দল করে আনা হবে। মাআরিফুল কুরআন এ বাক্যাংশ থেকে একটি সাধারণ নীতি টানে। একতাবদ্ধ হয়ে থাকা আল্লাহর নিয়ামত, আর বিচ্ছিন্ন টুকরোয় ভেঙে পড়া তাঁর পক্ষ থেকে শাস্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Counted as Righteous",
+          "bn": "সৎকর্মশীল কারা ছিলেন"
+        },
+        "p": [
+          {
+            "en": "Minhum as-salihun: some of them were the righteous. The verse does not say who they were, and the commentators answer in several ways. At-Tabari says the righteous are those who believe in Allah and His messengers, and he fixes the time. Allah described them this way, he writes, before they turned from their religion and disbelieved in their Lord, and that was before 'Isa son of Maryam (AS) was sent among them. On his reading the clause looks back over the long stretch of history before that turning.",
+            "bn": "মিনহুমুস সালিহূন: তাদের কেউ কেউ ছিল সৎকর্মশীল। এরা কারা, আয়াত তা বলে না, আর তাফসীরকারেরা উত্তর দেন একাধিকভাবে। তাবারী বলেন, সৎকর্মশীল তারা, যারা আল্লাহ ও তাঁর রাসূলদের উপর ঈমান রাখে। সময়টাও তিনি বেঁধে দেন। তাঁর ভাষায়, আল্লাহ তাদের এভাবে বর্ণনা করেছেন তারা দ্বীন থেকে ফিরে যাওয়ার আগে, রবকে অস্বীকার করার আগে। আর সেটা ছিল মারইয়ামের পুত্র ঈসা (আঃ)-কে তাদের মধ্যে পাঠানোর আগের কথা। তাঁর পাঠে বাক্যাংশটি তাকায় সেই মোড় ঘোরার আগের দীর্ঘ ইতিহাসের দিকে।"
+          },
+          {
+            "en": "Al-Baghawi relays from Ibn 'Abbas and Mujahid that the righteous are those who lived to meet the Messenger of Allah ﷺ and believed in him. Al-Qurtubi gives that reading first, those who believed in Muhammad ﷺ, and adds a second group: those among them who changed nothing and died before the law of Musa (AS) was abrogated. Ma'arif al-Qur'an names those who followed the commandments of the Torah faithfully and did not distort them, and then allows the other reading as well, those who later believed in the Prophet ﷺ.",
+            "bn": "বাগাভী ইবন আব্বাস (রাঃ) ও মুজাহিদ থেকে বর্ণনা করেন, সৎকর্মশীল তারা, যারা আল্লাহর রাসূল ﷺ-এর সময় পর্যন্ত বেঁচে ছিল এবং তাঁর উপর ঈমান এনেছিল। কুরতুবী এ পাঠটিই প্রথমে আনেন: যারা মুহাম্মাদ ﷺ-এর উপর ঈমান এনেছে। তারপর আরেক দল যোগ করেন। তাদের মধ্যে যারা কিছুই বদলায়নি, আর মূসা (আঃ)-এর শরীয়ত রহিত হওয়ার আগেই মারা গেছে। মাআরিফুল কুরআন বলে তাদের কথা, যারা তাওরাতের বিধান বিশ্বস্তভাবে মেনে চলেছে, বিকৃত করেনি। সঙ্গে অন্য পাঠটিও মেনে নেয়: যারা পরে নবী ﷺ-এর উপর ঈমান এনেছে।"
+          },
+          {
+            "en": "One more report appears in two of the commentaries. Al-Baghawi relays from al-Kalbi that the righteous are a people far off, beyond China, and al-Qurtubi refers back to the same idea as something he mentioned earlier. The article notes the report and builds nothing on it. The main readings differ on time and on group: at-Tabari looks to the time before 'Isa (AS), Ibn 'Abbas and Mujahid to those who met the Prophet ﷺ. The article sets them side by side and does not choose.",
+            "bn": "আরেকটি বর্ণনা দুটি তাফসীরে এসেছে। বাগাভী কালবী থেকে বর্ণনা করেন, সৎকর্মশীলেরা হলো দূরের এক জাতি, চীনেরও ওপারে। কুরতুবীও একই ধারণার দিকে ইঙ্গিত করেন, আগে উল্লেখ করেছেন বলে। এ লেখা বর্ণনাটি শুধু উল্লেখ করছে, এর উপর কিছু দাঁড় করাচ্ছে না। মূল পাঠগুলোর পার্থক্য সময় আর দল নিয়ে। তাবারী তাকান ঈসা (আঃ)-এর আগের সময়ের দিকে, ইবন আব্বাস (রাঃ) ও মুজাহিদ তাকান নবী ﷺ-এর সাক্ষাৎ পাওয়া মানুষদের দিকে। এ লেখা দুটিকে পাশাপাশি রাখছে, কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Below That, Read Two Ways",
+          "bn": "তার নিচে যারা, দুই পাঠ"
+        },
+        "p": [
+          {
+            "en": "Wa minhum duna dhalik: and some of them were below that. The phrase is short, and the commentators fill it differently. Al-Qurtubi says those meant are the disbelievers among them. Al-Baghawi says the same in other words: those who remained upon disbelief. Ma'arif al-Qur'an widens it to the unbelievers and to those who obstinately disobeyed their prophets. At-Tabari keeps to the plainest gloss, below the righteous, and names no group. On these readings the phrase marks the line between faith and its absence.",
+            "bn": "ওয়া মিনহুম দূনা যালিক: আর তাদের কেউ কেউ ছিল তার নিচে। বাক্যাংশটি ছোট, আর তাফসীরকারেরা তা ভরাট করেন ভিন্ন ভিন্নভাবে। কুরতুবী বলেন, এখানে উদ্দেশ্য তাদের মধ্যকার কাফিররা। বাগাভী অন্য শব্দে একই কথা বলেন: যারা কুফরির উপরই থেকে গেছে। মাআরিফুল কুরআন পরিসরটা বাড়িয়ে নেয় অবিশ্বাসীদের পর্যন্ত, আর তাদের পর্যন্ত, যারা জেদ ধরে নিজেদের নবীদের নাফরমানি করেছে। তাবারী থাকেন সবচেয়ে সরল ব্যাখ্যায়: সৎকর্মশীলদের নিচে। কোনো দলের নাম তিনি নেন না। এসব পাঠে বাক্যাংশটি ঈমান আর ঈমানহীনতার মাঝের সীমারেখা টানে।"
+          },
+          {
+            "en": "As-Sa'di reads it more gently. Duna dhalik, he writes, means below righteousness: either those who keep to a middle course, or those who wrong themselves. Al-Muyassar sets the two sides out in the same spirit. On one side are those who uphold the rights of Allah and the rights of His servants; on the other, those who fall short and wrong themselves. Here the phrase marks a shortfall inside the community rather than a line outside it. The two readings stand as they are, and the article settles neither.",
+            "bn": "সা'দী পড়েন আরও নরমভাবে। তাঁর মতে দূনা যালিক মানে সততার স্তরের নিচে: হয় যারা মাঝামাঝি পথে চলে, নয়তো যারা নিজেদের উপর জুলুম করে। মুয়াসসার একই সুরে দুই দিক সাজায়। এক দিকে যারা আল্লাহর হক আর তাঁর বান্দাদের হক আদায় করে। অন্য দিকে যারা ত্রুটি করে নিজেদের উপর জুলুম করে। এ পাঠে বাক্যাংশটি সম্প্রদায়ের বাইরের কোনো সীমারেখা নয়, বরং ভেতরের ঘাটতির কথা বলে। দুটি পাঠ যেমন আছে তেমনই থাকছে, এ লেখা কোনোটির পক্ষে রায় দিচ্ছে না।"
+          },
+          {
+            "en": "Two notes sharpen the wording. Al-Qurtubi relays from an-Nahhas that duna here is in the accusative as an adverb of place, and that no one is known to have read it in the nominative; it works like the English beneath that, a position on a scale. And Ibn Kathir sets beside it 72:11, where the jinn say almost the same of themselves: among us are the righteous, and among us are those below that.",
+            "bn": "দুটি টীকা শব্দগুলোকে আরও স্পষ্ট করে। কুরতুবী নাহহাস থেকে বর্ণনা করেন, এখানে দূনা স্থানবাচক ক্রিয়াবিশেষণ হিসেবে যবরযুক্ত, আর কেউ একে পেশ দিয়ে পড়েছে বলে জানা নেই। অর্থাৎ শব্দটি কোনো আলাদা নাম নয়, একটি মাপকাঠিতে অবস্থান বোঝায়: তার নিচে। আর ইবন কাসীর এর পাশে রাখেন ৭২:১১, যেখানে জিনেরা নিজেদের সম্পর্কে প্রায় একই কথা বলে: আমাদের মধ্যে কেউ কেউ সৎকর্মশীল, আর কেউ কেউ তার নিচে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tested From Both Sides",
+          "bn": "দুই দিক থেকেই পরীক্ষা"
+        },
+        "p": [
+          {
+            "en": "Wa balawnahum bil-hasanati was-sayyi'at: and We tested them with good things and bad. At-Tabari and Ibn Kathir both gloss balawna as ikhtabarna, We put them to the test, and at-Tabari spells out each side. The good things are ease in living, a lighter load in this world, calm, and abundant provision. The bad things are hardship in living, its harshness, and the calamities and losses that strike wealth. Al-Muyassar keeps the same pairs: ease of life and wide provision, then hardship and calamities.",
+            "bn": "ওয়া বালাওনাহুম বিল হাসানাতি ওয়াস সাইয়্যিআত: আর আমি তাদের পরীক্ষা করেছি ভালো আর মন্দ দিয়ে। তাবারী ও ইবন কাসীর দুজনেই বালাওনার অর্থ করেন ইখতাবারনা, অর্থাৎ আমি তাদের যাচাই করেছি। তাবারী দুই দিকই খুলে বলেন। ভালো মানে জীবনে স্বচ্ছলতা, দুনিয়ায় বোঝা হালকা থাকা, নিশ্চিন্ত থাকা, আর রিজিকের প্রাচুর্য। মন্দ মানে জীবনের কষ্ট, তার রুক্ষতা, আর সম্পদের উপর নেমে আসা বিপদ ও ক্ষতি। মুয়াসসার একই জোড়াগুলো রাখে: জীবনের স্বচ্ছলতা আর প্রশস্ত রিজিক, তারপর কষ্ট আর বিপদাপদ।"
+          },
+          {
+            "en": "Ibn Kathir lists the test in three pairs: ease and hardship, desire and dread, well-being and affliction. Al-Qurtubi and al-Baghawi tie it to the land: the good things are fertile years and well-being, the bad things drought and hardships. As-Sa'di adds a phrase that widens the clause. We tested them, he writes, according to Our custom and Our sunna, with hardship and with ease. The words Our custom place what happened to this people inside the way Allah habitually deals with people, rather than outside it.",
+            "bn": "ইবন কাসীর পরীক্ষাটিকে তিনটি জোড়ায় সাজান: স্বচ্ছলতা ও কষ্ট, আশা ও ভয়, নিরাপত্তা ও বিপদ। কুরতুবী আর বাগাভী একে বাঁধেন জমির সঙ্গে: ভালো মানে ফসলের বছর আর সুস্থতা, মন্দ মানে খরা আর দুর্দশা। সা'দী এমন একটি কথা যোগ করেন, যা বাক্যাংশের পরিসর বাড়িয়ে দেয়। তিনি লেখেন, আমি তাদের পরীক্ষা করেছি আমার রীতি আর আমার সুন্নাহ অনুযায়ী, কষ্ট দিয়ে আর স্বাচ্ছন্দ্য দিয়ে। আমার রীতি কথাটি এই জাতির ঘটনাকে মানুষের সঙ্গে আল্লাহর চিরাচরিত আচরণের ভেতরেই রাখে, তার বাইরে নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says both methods were used with them. Prosperity was given to see whether they would show gratitude to their Lord, and when that test was failed, hardships followed. It points to words recorded elsewhere in the Qur'an as theirs in each condition, 3:181 for the time of plenty and 5:64 for the time of want. Its point is how far a turned way of thinking can go: it found a wrong word for both kinds of day.",
+            "bn": "মাআরিফুল কুরআন বলে, তাদের বেলায় দুই পদ্ধতিই কাজে লাগানো হয়েছিল। প্রাচুর্য দেওয়া হয়েছিল দেখার জন্য, তারা রবের শোকর আদায় করে কিনা। সে পরীক্ষায় ব্যর্থ হলে এলো কষ্টের পালা। প্রতিটি অবস্থায় কুরআনের অন্য জায়গায় তাদের নামে যে কথা উদ্ধৃত হয়েছে, মাআরিফ সেদিকে ইঙ্গিত করে: প্রাচুর্যের সময়ের জন্য ৩:১৮১, অভাবের সময়ের জন্য ৫:৬৪। মাআরিফ দেখাতে চায়, বাঁকা চিন্তা কতদূর যেতে পারে: দুই ধরনের দিনের জন্যই সে খুঁজে নিয়েছিল ভুল কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Return From What, To What",
+          "bn": "কী থেকে ফেরা, কীসের দিকে"
+        },
+        "p": [
+          {
+            "en": "La'allahum yarji'un: so that perhaps they would return. The commentators agree that a return is meant and name it in different ways. At-Tabari says: so that they return to the obedience of their Lord, turn back to it in penitence, and repent of disobeying Him. Al-Muyassar and al-Baghawi stay close to that wording, a return to obedience and repentance. Al-Qurtubi, who read duna dhalik as the disbelievers among them, names the return accordingly: so that they would return from their disbelief.",
+            "bn": "লাআল্লাহুম ইয়ারজিঊন: যাতে তারা ফিরে আসে। ফেরার কথাই যে বলা হচ্ছে, এ নিয়ে তাফসীরকারেরা একমত, তবে নাম দেন ভিন্ন ভিন্ন। তাবারী বলেন: যাতে তারা রবের আনুগত্যে ফিরে আসে, অনুতপ্ত হয়ে সেদিকে ঝোঁকে, আর তাঁর নাফরমানি থেকে তওবা করে। মুয়াসসার আর বাগাভী প্রায় একই ভাষায় বলেন: আনুগত্যে ফেরা আর তওবা। কুরতুবী আগেই দূনা যালিক বলতে তাদের মধ্যকার কাফিরদের বুঝেছিলেন। তাই ফেরার নামও তিনি দেন সেই অনুযায়ী: যাতে তারা নিজেদের কুফরি থেকে ফিরে আসে।"
+          },
+          {
+            "en": "As-Sa'di gives the return two ends. They are to turn back from the ruin they persist in, he writes, and come back to the guidance they were created for. That second phrase makes the return a homecoming as much as a correction. The same closing words, wa la'allahum yarji'un, end 7:174 a few verses later, after Allah says that He sets out the signs in detail. Ease, hardship and explained signs all point toward one turning.",
+            "bn": "সা'দী ফেরার দুই প্রান্ত দেখান। তাঁর ভাষায়, তারা যে ধ্বংসের পথে টিকে আছে তা থেকে ফিরবে, আর ফিরে যাবে সেই হিদায়াতের দিকে, যার জন্য তাদের সৃষ্টি করা হয়েছে। দ্বিতীয় কথাটি ফেরাকে শুধু সংশোধন রাখে না, বানায় ঘরে ফেরা। কয়েক আয়াত পরে ৭:১৭৪ শেষ হয়েছে ঠিক এই শব্দে: ওয়া লাআল্লাহুম ইয়ারজিঊন। সেখানে আল্লাহ বলেন, তিনি নিদর্শনগুলো বিশদভাবে বর্ণনা করেন। স্বচ্ছলতা, কষ্ট আর বিশদ নিদর্শন, সবই একই ফেরার দিকে ইশারা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Arrived as Guests",
+          "bn": "দুজনই এসেছিল অতিথি হয়ে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws out a wider implication. Prosperity and poverty, happiness and suffering, are sent to people as a test, to judge the faith and love of the created for the Creator. Since both are temporary and must end, it says, neither should be of real concern to people of understanding, and it is not wise to grow arrogant over prosperity or dejected over poverty. Here the verse becomes a measure for any reader's own week.",
+            "bn": "মাআরিফুল কুরআন এখান থেকে আরও বড় একটি শিক্ষা বের করে। প্রাচুর্য আর অভাব, সুখ আর দুঃখ, মানুষের কাছে আসে পরীক্ষা হয়ে, যাতে সৃষ্টির ঈমান আর স্রষ্টার প্রতি তার ভালোবাসা যাচাই হয়। দুটোই ক্ষণস্থায়ী, একদিন শেষ হবেই। তাই বুঝদার মানুষের কাছে এর কোনোটিই আসল চিন্তার বিষয় হওয়া উচিত নয়। প্রাচুর্যে অহংকার করা বা অভাবে ভেঙে পড়া, কোনোটিই বুদ্ধিমানের কাজ নয়। এখানে এসে আয়াতটি হয়ে ওঠে যেকোনো পাঠকের নিজের সপ্তাহ মাপার মাপকাঠি।"
+          },
+          {
+            "en": "It closes the point with a Persian couplet, which it renders: Neither happiness awarded us with real benefit nor did sorrow make us weep. Both came as guests to our resolute spirit. A guest is received, served and then seen off, and a guest does not own the house. Read beside this verse, the couplet asks two things. Have my good days moved in as if they were mine to keep? And have my hard days been allowed to take over rooms they were never given?",
+            "bn": "কথাটি মাআরিফ শেষ করে একটি ফারসি শের দিয়ে, যার ভাবার্থ: সুখ আমাদের আসল কোনো লাভ দেয়নি, দুঃখও আমাদের কাঁদাতে পারেনি। দৃঢ় মনের কাছে দুজনই এসেছিল অতিথি হয়ে। অতিথিকে অভ্যর্থনা করা হয়, আপ্যায়ন করা হয়, তারপর বিদায় দেওয়া হয়। ঘরের মালিক অতিথি নয়। এ আয়াতের পাশে রেখে পড়লে শেরটি দুটি প্রশ্ন তোলে। আমার সুখের দিনগুলো কি এমনভাবে ঘরে ঢুকে বসেছে, যেন চিরকাল আমারই থাকবে? আর কষ্টের দিনগুলোকে কি এমন সব ঘর দখল করতে দিয়েছি, যা তাদের কখনো দেওয়া হয়নি?"
+          },
+          {
+            "en": "In practice the return the verse hopes for looks different in each season. In ease it looks like gratitude that reaches the hands: provision shared, prayer kept on time when nothing forces it, and a tongue that does not forget whose gift this is. In hardship it looks like turning back rather than turning bitter: asking forgiveness, holding to what Allah has made obligatory, and refusing to accuse Him. The verse's test comes from both directions, and so does its invitation.",
+            "bn": "বাস্তবে আয়াতটি যে ফেরার আশা করে, তার চেহারা মৌসুমভেদে আলাদা। স্বচ্ছলতায় তা এমন শোকর, যা হাত পর্যন্ত পৌঁছায়। রিজিক ভাগ করে নেওয়া, কেউ বাধ্য না করলেও সময়মতো নামায আদায় করা, আর মুখে এ কথা ভুলে না যাওয়া যে এ দান কার। কষ্টের দিনে তা তিক্ত হয়ে যাওয়া নয়, ফিরে আসা। ইস্তিগফার করা, আল্লাহ যা ফরজ করেছেন তা আঁকড়ে থাকা, আর তাঁকে দোষারোপ না করা। আয়াতের পরীক্ষা আসে দুই দিক থেকে, তার আহ্বানও আসে দুই দিক থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Half Nobody Should Drop",
+          "bn": "যে অর্ধেক বাদ দেওয়া যায় না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: a people of the past, scattered, mixed in character, and tested. It licenses nothing against any living person or community. The verse itself names righteous people among them, and the commentators read them as those who believed in Allah and His messengers, or kept the Torah faithfully, or believed in the Prophet ﷺ when he came. Anyone who uses this verse to condemn a whole people today has dropped the half of it that refuses to do so.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে কেবল ততটুকুই, যতটুকু এর শব্দে আছে: অতীতের এক জাতি, যারা ছড়িয়ে পড়েছিল, যাদের চরিত্র ছিল মিশ্র, আর যাদের পরীক্ষা নেওয়া হয়েছিল। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। আয়াত নিজেই বলে, তাদের মধ্যে সৎকর্মশীল লোক ছিল। তাফসীরকারেরা তাদের চিনেছেন এভাবে: যারা আল্লাহ ও তাঁর রাসূলদের উপর ঈমান রেখেছে, কিংবা তাওরাত বিশ্বস্তভাবে মেনেছে, কিংবা নবী ﷺ আসার পর তাঁর উপর ঈমান এনেছে। কেউ যদি আজ গোটা এক জাতিকে দোষী সাব্যস্ত করতে এ আয়াত টেনে আনে, তবে সে আয়াতের সেই অর্ধেকটাই ফেলে দিল, যা ঢালাও রায় দিতে অস্বীকার করে।"
+          },
+          {
+            "en": "None of the tafsir texts read for this verse attaches a hadith to it, so none is brought here. What remains is the verse's turn toward whoever reads it. The scattering, the mixed ranks and the two kinds of test are told so that those who hear them might ask where they themselves stand. Every reader has days of ease and days of hardship, and every reader can be among the righteous or below that. The hope in la'allahum yarji'un is finally addressed to the one reading it.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস আনা হচ্ছে না। বাকি থাকে পাঠকের দিকে আয়াতের ফিরে তাকানো। ছড়িয়ে পড়া, মিশ্র স্তর আর দুই ধরনের পরীক্ষার কথা বলা হয়েছে, যাতে শ্রোতা নিজেকে জিজ্ঞেস করে, সে নিজে কোথায় দাঁড়িয়ে। প্রত্যেক পাঠকের জীবনে স্বচ্ছলতার দিন আছে, কষ্টের দিনও আছে। প্রত্যেকেই হতে পারে সৎকর্মশীলদের একজন, আবার হতে পারে তার নিচে। লাআল্লাহুম ইয়ারজিঊনের আশা শেষ পর্যন্ত তাঁরই উদ্দেশে, যিনি এখন এটি পড়ছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "7:170": {
     "sections": [
       {

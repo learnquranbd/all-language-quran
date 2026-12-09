@@ -44099,6 +44099,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every turning away from what you know wrongs your own soul first; keep your knowledge at work, so that the likeness your life draws is not an ugly one.",
     "lessonBn": "যা জানেন তা থেকে প্রতিটি মুখ ফেরানো সবার আগে আপনার নিজের উপরই জুলুম। জ্ঞানকে আমলে লাগিয়ে রাখুন, যেন আপনার জীবন যে ছবি আঁকে তা কুৎসিত না হয়।"
+  },
+  "7:168": {
+    "reflectionEn": "A people once gathered are spread across the earth, and the verse still refuses to lump them together. Some of them were righteous, it says, and some fell short of that. Then it names the two hands of the test: good times and bad, ease and hardship, both sent so that they might return. Nothing here lets me stand outside as a spectator. My own life has had its seasons of plenty and of want, and each came with the same quiet question attached. Did ease make me grateful, or careless? Did hardship turn me back, or only make me bitter? And when I speak of any group of people, do I keep the fairness of a verse that says some of them were righteous?",
+    "reflectionBn": "একসময় যারা এক জায়গায় ছিল, তারা ছড়িয়ে পড়ল সারা পৃথিবীতে। তবু আয়াতটি সবাইকে এক পাল্লায় মাপে না। বলে, তাদের কেউ কেউ ছিল সৎকর্মশীল, আর কেউ কেউ তার চেয়ে নিচে। তারপর পরীক্ষার দুই হাতের কথা: ভালো সময় আর মন্দ সময়, স্বচ্ছলতা আর কষ্ট। দুটোই পাঠানো হয়েছিল, যাতে তারা ফিরে আসে। এখানে দর্শক হয়ে বাইরে দাঁড়ানোর সুযোগ আমার নেই। আমার জীবনেও প্রাচুর্যের মৌসুম এসেছে, টানাটানির মৌসুমও এসেছে, আর প্রতিটির সঙ্গে একই নীরব প্রশ্ন জোড়া ছিল। স্বচ্ছলতা কি আমাকে শোকরগুজার বানিয়েছে, নাকি গাফেল? কষ্ট কি আমাকে ফিরিয়ে এনেছে, নাকি শুধু তিক্ত করেছে? আর কোনো জনগোষ্ঠীর কথা বলতে গিয়ে আমি কি সেই ইনসাফ ধরে রাখি, যে ইনসাফে এ আয়াত বলে তাদের মধ্যেও সৎ লোক ছিল?",
+    "pointsEn": [
+      "Which season am I in right now, ease or hardship, and what would returning to Allah look like inside this one?",
+      "The last time things went well, did my gratitude grow, or did my attention to Allah quietly thin out?",
+      "Have I let a hard stretch make me bitter when it may have been sent to turn me back?",
+      "When I speak about a whole community, do I keep the fairness of a verse that says some of them were righteous?",
+      "What is one thing I can do this week so that both the good and the hard bring me nearer rather than further?"
+    ],
+    "pointsBn": [
+      "এখন আমি কোন মৌসুমে আছি, স্বচ্ছলতার নাকি কষ্টের? এই মৌসুমের ভেতরেই আল্লাহর দিকে ফিরে আসা দেখতে কেমন হবে?",
+      "শেষবার যখন সব ভালো যাচ্ছিল, আমার শোকর কি বেড়েছিল, নাকি আল্লাহর দিকে মনোযোগ চুপচাপ পাতলা হয়ে গিয়েছিল?",
+      "কঠিন কোনো সময় হয়তো আমাকে ফেরানোর জন্যই এসেছিল। আমি কি সেটাকে শুধু তিক্ততায় বদলে যেতে দিয়েছি?",
+      "গোটা একটা জনগোষ্ঠী নিয়ে কথা বলার সময় আমি কি সেই ইনসাফ রাখি, যে ইনসাফে এ আয়াত বলে তাদের কেউ কেউ ছিল সৎ?",
+      "এ সপ্তাহে এমন কী একটা কাজ করতে পারি, যাতে ভালো সময় আর কঠিন সময় দুটোই আমাকে দূরে না সরিয়ে কাছে টানে?"
+    ],
+    "lessonEn": "Ease and hardship are both tests sent so that you return to Allah; meet the good with gratitude and the bad with turning back, and judge no people wholesale.",
+    "lessonBn": "স্বচ্ছলতা আর কষ্ট দুটোই পরীক্ষা, পাঠানো হয় যাতে আপনি আল্লাহর দিকে ফিরে আসেন। ভালো সময়ে শোকর করুন, মন্দ সময়ে ফিরে আসুন, আর কোনো জনগোষ্ঠীকে ঢালাওভাবে বিচার করবেন না।"
   }
 };
 
