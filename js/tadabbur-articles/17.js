@@ -2499,6 +2499,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "Said Back to the Idolaters",
+          "bn": "মূর্তিপূজকদের উদ্দেশে জবাব"
+        },
+        "p": [
+          {
+            "en": "Qul law kana ma'ahu alihatun: say, if there had been with Him gods. The verse is thirteen Arabic words, and it opens with a command to the Prophet ﷺ to speak. At-Tabari names the audience: say, O Muhammad, to these idolaters who have set up another god alongside Allah. The Muyassar says the same in a line: say, O Messenger, to the idolaters. Al-Qurtubi places it in the surah. He says it is connected to the command do not set up another god with Allah, which is 17:39, and that it is a reply to those who worship idols.",
+            "bn": "কুল লাও কানা মাআহু আলিহাতুন: বলুন, যদি তাঁর সঙ্গে আরও ইলাহ থাকত। আরবিতে আয়াতটি তেরো শব্দের, আর শুরু হয়েছে নবী ﷺ-কে কথা বলার নির্দেশ দিয়ে। কাদের বলতে হবে, তাবারী তা স্পষ্ট করেন: হে মুহাম্মাদ, এই মুশরিকদের বলুন, যারা আল্লাহর সঙ্গে আরেক ইলাহ দাঁড় করিয়েছে। মুয়াসসারও এক লাইনে একই কথা বলে: হে রাসূল, মুশরিকদের বলুন। কুরতুবী আয়াতটিকে সূরার ভেতরে তার জায়গায় বসান। তাঁর মতে এটি জুড়ে আছে ১৭:৩৯ আয়াতের সেই নির্দেশের সঙ্গে, আল্লাহর সঙ্গে অন্য কোনো ইলাহ স্থির করো না। আর এটি মূর্তিপূজকদের প্রতি এক জবাব।"
+          },
+          {
+            "en": "So the verse is not a free-standing statement about God. It is an answer handed to the Prophet ﷺ to give, in the middle of a running exchange. Just before it, 17:41 describes how the varied reminders of the Qur'an only increased some hearers in aversion. Straight after it, 17:43 answers the claim itself with glorification: exalted is He, high above what they say. Our verse sits between them, and it does something neither does. It takes the claim of partners seriously for a moment, follows it to its end, and lets the listener see where it leads.",
+            "bn": "তাই আয়াতটি আল্লাহ সম্পর্কে আলাদা কোনো ঘোষণা নয়। চলমান এক কথোপকথনের মাঝখানে নবী ﷺ-এর হাতে তুলে দেওয়া একটি জবাব। ঠিক আগে ১৭:৪১ আয়াত জানায়, কুরআনের নানা রকম উপদেশ কিছু শ্রোতার মধ্যে কেবল বিমুখতাই বাড়িয়েছে। ঠিক পরে ১৭:৪৩ আয়াত দাবিটির জবাব দেয় তাসবীহ দিয়ে: তিনি পবিত্র, তারা যা বলে তার বহু ঊর্ধ্বে। আমাদের আয়াত এ দুয়ের মাঝখানে, আর এর কাজটা দুটো থেকেই আলাদা। শরিকের দাবিটাকে কিছুক্ষণের জন্য গুরুত্ব দিয়ে নেয়, শেষ পর্যন্ত টেনে নিয়ে যায়, আর শ্রোতাকে দেখিয়ে দেয় সেটা কোথায় গিয়ে ঠেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Say, or You Say",
+          "bn": "তারা বলে, নাকি তোমরা বলো"
+        },
+        "p": [
+          {
+            "en": "Two readings of one word are recorded here. Al-Qurtubi and al-Baghawi both report that Ibn Kathir and Hafs read kama yaquluna, as they say, with the letter ya', and that the other readers read kama taquluna, as you say, with ta', as direct address. The Ibn Kathir in this report is a reciter of the Qur'an, not the commentator Ibn Kathir quoted later in this article. The translation printed with the verse follows the reading of Hafs: as they say.",
+            "bn": "এখানে একটি শব্দের দুটি কিরাআত বর্ণিত আছে। কুরতুবী ও বাগাভী দুজনেই জানান, ইবন কাসীর ও হাফস পড়েছেন কামা ইয়াকূলূনা, যেমন তারা বলে, ইয়া অক্ষর দিয়ে। আর বাকি কারীরা পড়েছেন কামা তাকূলূনা, যেমন তোমরা বলো, তা অক্ষর দিয়ে, সরাসরি সম্বোধনে। এই বর্ণনার ইবন কাসীর কুরআনের একজন কারী। এই লেখায় পরে যে মুফাসসির ইবন কাসীরের উদ্ধৃতি আসবে, তিনি ভিন্ন মানুষ। আয়াতের সঙ্গে ছাপা অনুবাদটি হাফসের কিরাআত অনুসরণ করেছে: যেমন তারা বলে।"
+          },
+          {
+            "en": "The difference is one of voice, and the commentators report both without choosing. With ya', the Prophet ﷺ is told about the idolaters in the third person, and the words he is to say keep them at a distance. With ta', the words he is to say turn and face them. Both at-Tabari and the Arabic Ibn Kathir, paraphrasing the command, have the Prophet ﷺ speak to them directly: if the matter were as you say. The meaning is the same claim either way, answered either way.",
+            "bn": "পার্থক্যটা বলার ভঙ্গিতে, আর তাফসীরকারেরা দুটিই উল্লেখ করেন, কোনোটিকে বেছে নেন না। ইয়া দিয়ে পড়লে মুশরিকদের কথা বলা হচ্ছে তাদের অনুপস্থিতিতে, যেন তারা সামনে নেই, আর যে কথা তিনি বলবেন তাতে তারা খানিক দূরে থাকে। তা দিয়ে পড়লে সেই কথাই ঘুরে সরাসরি তাদের মুখোমুখি হয়। তাবারী এবং আরবি ইবন কাসীর দুজনেই নির্দেশটির ব্যাখ্যা দিতে গিয়ে নবী ﷺ-এর মুখে সরাসরি সম্বোধন বসিয়েছেন: ব্যাপারটা যদি তোমরা যেমন বলো তেমন হতো। দুই পাঠেই দাবি একটাই, আর জবাবও একটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Granting the Claim to Test It",
+          "bn": "যাচাই করতে দাবিটা মেনে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "The verse is built as a supposition: law, if, followed by idhan, then. It grants the opponents their premise only in order to show what follows from it. The commentators are careful to say that granting it is not accepting it. At-Tabari's paraphrase stops to add, and that is not as you say. In one of the two reports from Qatada that he relays, the same disclaimer is there: they would have sought nearness to Him, though it is not as they say. As-Sa'di glosses kama yaquluna as on what their claim and their fabrication require.",
+            "bn": "আয়াতটি একটি অনুমানের আকারে গড়া: লাও, যদি, তারপর ইযান, তাহলে। প্রতিপক্ষের মূল দাবিটা সে মেনে নেয় কেবল দেখানোর জন্য যে তা থেকে কী বেরিয়ে আসে। তাফসীরকারেরা সাবধানে বলে দেন, মেনে নেওয়া মানে স্বীকার করা নয়। তাবারী ব্যাখ্যার মাঝখানে থেমে যোগ করেন: আর ব্যাপারটা তোমরা যেমন বলো তেমন নয়। তিনি কাতাদা থেকে যে দুটি বর্ণনা আনেন, তার একটিতেও একই সতর্কতা আছে: তারা তাঁর নৈকট্য খুঁজত, যদিও ব্যাপারটা তারা যেমন বলে তেমন নয়। সা'দী কামা ইয়াকূলূনার ব্যাখ্যা দেন এভাবে: তাদের দাবি আর মনগড়া কথা যা দাবি করে, সে অনুযায়ী।"
+          },
+          {
+            "en": "Then who does the seeking? La-btaghaw, they would have sought: al-Qurtubi and al-Baghawi both stop on the pronoun and say it means the gods. Ibn Kathir in the Arabic says the same in his own words, those who are worshipped. So the subject of the verb is the very thing the idolaters had raised up. The argument does not ask what the worshippers would do. It asks what their objects of worship would do if they were real, and lets the answer come from the logic of godhood itself.",
+            "bn": "তাহলে পথ খুঁজত কারা? লাবতাগাও, তারা খুঁজত: কুরতুবী ও বাগাভী দুজনেই এই সর্বনামে থেমে বলেন, এর মানে সেই ইলাহরা। আরবি ইবন কাসীরও নিজের ভাষায় একই কথা বলেন: যাদের ইবাদত করা হয় তারা। অর্থাৎ ক্রিয়ার কর্তা ঠিক সেই জিনিসগুলো, যাদের মুশরিকরা উঁচু আসনে বসিয়েছিল। যুক্তিটা জানতে চায় না পূজারিরা কী করত। জানতে চায়, তাদের পূজার পাত্ররা সত্যিই থাকলে কী করত। আর উত্তরটা আসতে দেয় ইলাহ হওয়ার নিজস্ব যুক্তি থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rivals Climbing Toward the Throne",
+          "bn": "আরশের দিকে প্রতিদ্বন্দ্বীদের অভিযান"
+        },
+        "p": [
+          {
+            "en": "The first reading takes the way they would have sought as a way to fight. Al-Qurtubi relays it from Ibn Abbas: they would have sought contention and combat with Allah, as the kings of this world do to each other. He relays from Sa'id ibn Jubayr: they would have sought a road to reach Him, to remove His dominion, because they would be His partners. The Muyassar gives this reading alone, in a single line: those gods would have sought a road to overpowering Allah, the Owner of the mighty Throne.",
+            "bn": "প্রথম ব্যাখ্যায় তারা যে পথ খুঁজত, তা লড়াইয়ের পথ। কুরতুবী এটি ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: দুনিয়ার রাজারা যেমন একে অপরের সঙ্গে করে, তেমনি তারা আল্লাহর সঙ্গে বিবাদ আর যুদ্ধ বাঁধাতে চাইত। সাঈদ ইবন জুবাইর থেকে তিনি আনেন: তারা তাঁর কাছে পৌঁছানোর পথ খুঁজত তাঁর রাজত্ব কেড়ে নিতে, কারণ তারা তো তাঁর শরিক। মুয়াসসার শুধু এই ব্যাখ্যাটিই দেয়, এক লাইনে: ওই ইলাহরা মহান আরশের অধিপতি আল্লাহকে পরাস্ত করার পথ খুঁজত।"
+          },
+          {
+            "en": "Al-Baghawi states it as his main gloss: they would have sought a way to the Owner of the Throne by force and subjugation, to remove His dominion, as the kings of this world do to each other. He then gives the other reading, introduced only with it is said, quotes Qatada for it, and closes with a verdict of his own: the first is more correct. On this view the verse argues from rivalry. Partners in rule do not stay partners. Each would reach for what the other holds, and the struggle itself would show that none of them was what a god must be.",
+            "bn": "বাগাভী এটিকেই মূল ব্যাখ্যা হিসেবে দেন: দুনিয়ার রাজারা যেমন একে অপরের সঙ্গে করে, তেমনি তারা জোর খাটিয়ে আর দমন করে আরশের মালিকের দিকে পথ খুঁজত, তাঁর রাজত্ব সরিয়ে দিতে। তারপর অন্য ব্যাখ্যাটি আনেন 'বলা হয়' শব্দে, তার পক্ষে কাতাদার উক্তি উদ্ধৃত করেন, আর শেষে নিজের রায় দেন: প্রথমটিই বেশি সঠিক। এই মতে আয়াতের যুক্তি প্রতিদ্বন্দ্বিতা থেকে। রাজত্বের অংশীদাররা অংশীদার হয়ে থাকে না। প্রত্যেকে অন্যের হাতের জিনিসের দিকে হাত বাড়াত। আর সেই টানাটানিই দেখিয়ে দিত, তাদের কেউই ইলাহ হওয়ার যোগ্য নয়।"
+          },
+          {
+            "en": "As-Sa'di gives this reading second, as a meaning the words can bear, and he takes it a step further. They would have sought the way and striven to overpower Allah. Either they would rise above Him, and then whoever rose and prevailed would be the Lord, the god. But the idolaters themselves admit that the gods they worship besides Allah are overpowered and subdued, with no share in the command. So why take them, in that state? He compares 23:91, where any god would have gone off with what it created, and some would have risen over others.",
+            "bn": "সা'দী এই ব্যাখ্যাটি দেন দ্বিতীয় স্থানে, শব্দগুলো যা বহন করতে পারে তেমন এক সম্ভাবনা হিসেবে, আর তিনি এটিকে এক ধাপ এগিয়ে নেন। তারা পথ খুঁজত, আল্লাহকে পরাস্ত করার চেষ্টা চালাত। হয় তারা তাঁর উপর বিজয়ী হতো, তখন যে বিজয়ী হলো আর দমন করল, সে-ই হতো রব, সে-ই ইলাহ। কিন্তু মুশরিকরা নিজেরাই মানে, আল্লাহকে ছেড়ে তারা যাদের পূজা করে, তারা পরাজিত ও অধীন, কোনো বিষয়ে তাদের কোনো হাত নেই। তাহলে এই দশায় তাদের গ্রহণ করা কেন? তিনি পাশে রাখেন ২৩:৯১ আয়াত, যেখানে প্রত্যেক ইলাহ নিজের সৃষ্টি নিয়ে আলাদা হয়ে যেত, আর একে অপরের উপর চড়াও হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seekers of Nearness Themselves",
+          "bn": "তারাও নৈকট্যের প্রার্থী"
+        },
+        "p": [
+          {
+            "en": "The second reading takes the way as a way of approach. At-Tabari gives no other. Then those gods would have sought nearness, qurbah, from Allah, the Owner of the mighty Throne, and looked for closeness, zulfah, to Him, and a rank from Him. He supports it with Qatada through two chains. In the first, Qatada says: had there been gods with Him, they would have known His excellence, His rank and His standing above them, and sought what would bring them near to Him. In the second: they would have sought nearness to Him.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় পথটি কাছে যাওয়ার পথ। তাবারী শুধু এটিই দেন। তাহলে ওই ইলাহরা মহান আরশের অধিপতি আল্লাহর কাছে কুরবাহ, অর্থাৎ নৈকট্য খুঁজত, তাঁর কাছে যুলফাহ, অর্থাৎ ঘনিষ্ঠতা চাইত, আর তাঁর কাছ থেকে মর্যাদা চাইত। এর পক্ষে তিনি দুটি সনদে কাতাদার উক্তি আনেন। প্রথমটিতে কাতাদা বলেন: তাঁর সঙ্গে আরও ইলাহ থাকলে তারা চিনত তাঁর শ্রেষ্ঠত্ব, তাঁর মর্যাদা আর তাদের উপর তাঁর অবস্থান, আর এমন কিছু খুঁজত যা তাদের তাঁর কাছে নিয়ে যায়। দ্বিতীয়টিতে: তারা তাঁর নৈকট্য খুঁজত।"
+          },
+          {
+            "en": "In al-Qurtubi's account, Qatada's reading comes with a further step that shows why it defeats the claim. The people believed that their idols would bring them near to Allah in closeness. So if they themselves held that the idols were in need of Allah, they had already undone the idols' standing as gods. The worshippers' own reason for worship gives the case away. They said these beings were a way to Allah. The verse replies that, on your own account, they would be seeking a way to Him themselves, which makes them servants, not gods.",
+            "bn": "কুরতুবীর বর্ণনায় কাতাদার ব্যাখ্যার সঙ্গে আরও এক ধাপ আছে, যা দেখায় কেন এটি দাবিটাকে ভেঙে দেয়। লোকেরা বিশ্বাস করত, তাদের মূর্তিগুলো তাদের আল্লাহর ঘনিষ্ঠ করে দেবে। তাহলে মূর্তিরা নিজেরাই আল্লাহর মুখাপেক্ষী, এ কথা যদি তারা মানে, তবে মূর্তিদের ইলাহ হওয়ার দাবি তারা নিজেরাই বাতিল করে দিয়েছে। পূজারিদের পূজার কারণটাই তাদের মামলা হারিয়ে দেয়। তারা বলত, এরা আল্লাহর কাছে পৌঁছানোর পথ। আয়াত জবাব দেয়: তোমাদের নিজেদের কথা অনুযায়ীই তো এরা নিজেরা তাঁর দিকে পথ খুঁজত। তাহলে এরা বান্দা, ইলাহ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worship Him as They Would",
+          "bn": "তারা যেভাবে করত, সেভাবে ইবাদত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, in the Arabic, builds his whole comment on this second reading and draws a practical conclusion from it. If the matter were as you say, those you worship would themselves be worshipping Him, drawing near to Him and seeking the means, al-wasilah, of approach. So worship Him alone, as those you call on besides Him worship Him. You have no need of an object of worship to stand between you and Him. He does not love that or accept it; He dislikes and refuses it, and He forbade it on the tongues of all His messengers and prophets.",
+            "bn": "আরবি ইবন কাসীর তাঁর পুরো ব্যাখ্যাটাই এই দ্বিতীয় অর্থের উপর দাঁড় করান, আর তা থেকে একটি বাস্তব সিদ্ধান্ত টানেন। ব্যাপারটা যদি তোমরা যেমন বলো তেমন হতো, তাহলে তোমরা যাদের পূজা করো তারা নিজেরাই তাঁর ইবাদত করত, তাঁর নৈকট্য খুঁজত, তাঁর কাছে পৌঁছানোর উপায়, অর্থাৎ ওয়াসীলা চাইত। কাজেই তোমরা কেবল তাঁরই ইবাদত করো, তাঁকে ছেড়ে যাদের ডাকো তারা যেমন তাঁর ইবাদত করে। তোমাদের আর তাঁর মাঝখানে দাঁড়ানোর জন্য কোনো উপাস্যের প্রয়োজন তোমাদের নেই। তিনি তা ভালোবাসেন না, পছন্দ করেন না। বরং অপছন্দ করেন, প্রত্যাখ্যান করেন। আর তাঁর সব রাসূল ও নবীর মুখে তিনি তা নিষেধ করেছেন।"
+          },
+          {
+            "en": "As-Sa'di gives this reading first. They would have taken a way to Allah by worshipping Him, turning back to Him, drawing near and seeking the means. Then he asks how a needy servant, aware of his need to serve his Lord, could be made a god alongside Allah. Is that anything but the worst of wrongs and the most foolish of folly? On this meaning, he says, the verse is like 17:57, where those they call on seek the means to their Lord, and like 25:17 and 25:18, where on the Day of gathering the worshipped say it was not fitting for them to take protectors besides Him.",
+            "bn": "সা'দী এই ব্যাখ্যাটি দেন প্রথমে। তারা আল্লাহর দিকে পথ ধরত তাঁর ইবাদত করে, তাঁর দিকে ফিরে, তাঁর নৈকট্য আর ওয়াসীলা খুঁজে। তারপর তিনি প্রশ্ন তোলেন: যে অভাবী বান্দা দেখে, রবের দাসত্ব তার কত বেশি প্রয়োজন, তাকে কীভাবে আল্লাহর সঙ্গে ইলাহ বানানো যায়? এটা কি সবচেয়ে বড় জুলুম আর সবচেয়ে বড় নির্বুদ্ধিতা ছাড়া আর কিছু? তাঁর কথায়, এই অর্থ ধরলে আয়াতটি ১৭:৫৭ আয়াতের মতো, যেখানে বলা হয়েছে, তারা যাদের ডাকে, তারাই রবের দিকে ওয়াসীলা খোঁজে। আর ২৫:১৭ ও ২৫:১৮ আয়াতের মতো, যেখানে হাশরের দিনে উপাস্যরা বলবে, আপনাকে ছেড়ে অন্য কাউকে অভিভাবক বানানো আমাদের শোভা পেত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Roads, Neither Closed",
+          "bn": "দুই পথ, কোনোটিই বন্ধ নয়"
+        },
+        "p": [
+          {
+            "en": "This is a real disagreement, and it is best left as one. On one side stand Ibn Abbas and Sa'id ibn Jubayr as al-Qurtubi relays them, the Muyassar, and al-Baghawi, who calls the reading of contention the more correct. On the other stand Qatada, through at-Tabari's two chains and in al-Qurtubi, at-Tabari's own paraphrase, and Ibn Kathir in the Arabic, who read it as seeking nearness. As-Sa'di holds both, the second first and the first as a possibility. Nothing in the files fetched for this verse decides between them, and this article does not try to.",
+            "bn": "এটি সত্যিকারের মতভেদ, আর মতভেদ হিসেবেই রাখা ভালো। এক পক্ষে আছেন ইবন আব্বাস (রাঃ) ও সাঈদ ইবন জুবাইর, কুরতুবীর বর্ণনায়। আছে মুয়াসসার। আর আছেন বাগাভী, যিনি লড়াইয়ের ব্যাখ্যাটিকেই বেশি সঠিক বলেন। অন্য পক্ষে আছেন কাতাদা, তাবারীর দুই সনদে ও কুরতুবীর বর্ণনায়। আছে তাবারীর নিজের ব্যাখ্যা, আর আরবি ইবন কাসীর। তাঁরা এটিকে নৈকট্য খোঁজা অর্থে নেন। সা'দী দুটিই রাখেন: দ্বিতীয়টি আগে, প্রথমটি একটি সম্ভাবনা হিসেবে। এই আয়াতের জন্য সংগৃহীত তাফসীরগুলোর কোনোটিই এর মীমাংসা করে না, আর এই লেখাও সে চেষ্টা করছে না।"
+          },
+          {
+            "en": "What can be said is that the two readings reach the same end by different roads. On the first, a god beside Him would be a rival, and rivalry in rule would expose every rival as limited. On the second, a god beside Him would be a servant, and servanthood would expose it as needy. Either way the premise collapses. A being who must seek a way to the Owner of the Throne, whether to seize it or to approach it, is not the Owner, and cannot be a god with Him.",
+            "bn": "এটুকু বলা যায় যে দুই ব্যাখ্যা দুই পথ ধরে একই জায়গায় পৌঁছায়। প্রথম ব্যাখ্যায় তাঁর পাশের ইলাহ হতো প্রতিদ্বন্দ্বী, আর রাজত্বের প্রতিদ্বন্দ্বিতা প্রত্যেক প্রতিদ্বন্দ্বীর সীমাবদ্ধতা খুলে দিত। দ্বিতীয় ব্যাখ্যায় সে হতো বান্দা, আর দাসত্ব তার অভাব খুলে দিত। দুই পথেই মূল দাবিটা ধসে পড়ে। আরশের মালিকের দিকে যাকে পথ খুঁজতে হয়, দখল করতে হোক বা কাছে যেতে হোক, সে আরশের মালিক নয়। তাঁর সঙ্গে ইলাহও সে হতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Name the Throne's Owner",
+          "bn": "কেন আরশের মালিকের নাম"
+        },
+        "p": [
+          {
+            "en": "The verse does not say a way to Allah. It says ila dhi l-'arsh, to the Owner of the Throne. At-Tabari and the Muyassar both expand it in their paraphrase to the Owner of the mighty Throne. The title fits either reading. Those who would contend would be contending for the seat of rule, which is why Sa'id ibn Jubayr and al-Baghawi speak of removing His dominion, and Ibn Abbas of combat. Those who would draw near would be drawing near to Him whose rank above them, in Qatada's words, they would have recognised.",
+            "bn": "আয়াত বলে না, আল্লাহর দিকে পথ। বলে, ইলা যিল আরশ, আরশের মালিকের দিকে। তাবারী ও মুয়াসসার দুজনেই ব্যাখ্যায় একে বাড়িয়ে বলেন: মহান আরশের অধিপতি। উপাধিটি দুই ব্যাখ্যার সঙ্গেই মানানসই। যারা লড়াই করত, তারা লড়ত রাজত্বের আসন নিয়ে। তাই সাঈদ ইবন জুবাইর আর বাগাভী তাঁর রাজত্ব সরিয়ে দেওয়ার কথা বলেন, আর ইবন আব্বাস (রাঃ) বলেন যুদ্ধের কথা। আর যারা কাছে যেতে চাইত, তারা যেতে চাইত তাঁর দিকে, যাঁর মর্যাদা তাদের উপরে, কাতাদার ভাষায়, তারা চিনতে পারত।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the verse as a proof of the oneness of Allah: if He had partners in godhead, differences would necessarily have arisen among them, and with difference the whole order of the universe would have gone to ruin, since lasting peace between them is not to be expected. It adds that books of 'Ilm al-Kalam, scholastic theology, set out the reasoning in detail, and leaves the learned to consult them. Its argument from discord among partners sits nearer the first reading, of rivalry, than the second.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে আল্লাহর একত্বের একটি প্রমাণ হিসেবে পড়ে: ইলাহ হওয়ায় তাঁর শরিক থাকলে তাদের মধ্যে মতভেদ অবশ্যই দেখা দিত, আর মতভেদ হলে গোটা বিশ্বব্যবস্থা ধ্বংস হয়ে যেত, কারণ তাদের মধ্যে স্থায়ী শান্তি আশা করা যায় না। সেখানে আরও বলা হয়, ইলমুল কালামের বইগুলোতে এই যুক্তির বিস্তারিত বিশ্লেষণ আছে, আগ্রহী জ্ঞানীরা সেখানে দেখে নিতে পারেন। শরিকদের মধ্যে বিরোধ থেকে টানা এই যুক্তি দ্বিতীয় ব্যাখ্যার চেয়ে প্রথমটির, অর্থাৎ প্রতিদ্বন্দ্বিতার ব্যাখ্যার বেশি কাছাকাছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Standing in Between",
+          "bn": "মাঝখানে কারও প্রয়োজন নেই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, so none is offered here. The verse was spoken, as at-Tabari and al-Qurtubi say, to idolaters who set up gods beside Allah, and it describes their claim and answers it. It licenses nothing against any living person or community, and it gives no one a warrant to cast a neighbour as the target of its rebuke. Its edge is turned first towards the reader's own heart.",
+            "bn": "এই আয়াতের জন্য সংগৃহীত তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস জোড়েনি, তাই এখানে কোনো হাদীস আনা হলো না। তাবারী ও কুরতুবীর কথা অনুযায়ী আয়াতটি বলা হয়েছিল সেই মূর্তিপূজকদের উদ্দেশে, যারা আল্লাহর পাশে অন্য ইলাহ দাঁড় করিয়েছিল। আয়াত তাদের দাবির বর্ণনা দেয় আর তার জবাব দেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। প্রতিবেশীকে এর তিরস্কারের লক্ষ্য বানানোর অধিকারও কাউকে দেয় না। এর ধার প্রথমে পাঠকের নিজের অন্তরের দিকেই ফেরানো।"
+          },
+          {
+            "en": "Ibn Kathir's conclusion is the verse's own call: worship Him alone, as those you call on would worship Him. For a reader today it can reach past idols of stone to whatever the heart treats as able to carry it without Him: wealth, a patron, standing, a plan. Each of these is itself in need. A god who would have to seek a way to the Owner of the Throne is no god, and the next verse, 17:43, answers with glorification.",
+            "bn": "ইবন কাসীরের সিদ্ধান্তই আয়াতের নিজের আহ্বান: কেবল তাঁরই ইবাদত করো, তোমরা যাদের ডাকো তারা যেমন তাঁর ইবাদত করত। আজকের পাঠকের কাছে এ ডাক পাথরের মূর্তি ছাড়িয়েও পৌঁছাতে পারে, অন্তর যাকে তাঁকে ছাড়াই নিজের ভার বইতে সক্ষম ভাবে তার কাছে: সম্পদ, কোনো পৃষ্ঠপোষক, পদমর্যাদা, কোনো পরিকল্পনা। এগুলোর প্রত্যেকটি নিজেই মুখাপেক্ষী। আরশের মালিকের দিকে যাকে পথ খুঁজতে হতো, সে ইলাহ নয়। আর পরের আয়াত, ১৭:৪৩, এর জবাব দেয় তাসবীহ দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "17:44": {
     "sections": [
       {

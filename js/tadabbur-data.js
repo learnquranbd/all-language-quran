@@ -47015,6 +47015,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Treat every good command as part of one wisdom revealed by Allah, keep your worship for Him alone, and let nothing stand beside Him in your heart.",
     "lessonBn": "প্রতিটি ভালো হুকুমকে আল্লাহর ওয়াহী করা একই হিকমাতের অংশ হিসেবে নিন, ইবাদত শুধু তাঁর জন্য রাখুন, আর অন্তরে তাঁর পাশে কিছুকেই দাঁড়াতে দেবেন না।"
+  },
+  "17:42": {
+    "reflectionEn": "The Prophet ﷺ is told to take their claim at its word for a moment. Suppose there really were other gods with Him. What would they do? They would be looking for a way to the Owner of the Throne. Read one way, they would be climbing towards it to contest His rule. Read the other way, they would be reaching towards Him to draw near, as servants do. Either way, a god who must seek a way to someone else is no god at all. The question then turns to me. What do I lean on as if it could carry me to Him, or stand in for Him, when it is itself in need of Him?",
+    "reflectionBn": "নবী ﷺ-কে বলা হচ্ছে, এক মুহূর্তের জন্য তাদের দাবিটা মেনে নিয়ে দেখুন। ধরা যাক, সত্যিই তাঁর সঙ্গে আরও ইলাহ আছে। তাহলে তারা কী করত? তারা আরশের মালিকের দিকে পথ খুঁজে বেড়াত। এক ব্যাখ্যায়, তারা তাঁর রাজত্ব নিয়ে লড়তে সেই দিকে উঠতে চাইত। অন্য ব্যাখ্যায়, বান্দারা যেমন করে, তেমনি তাঁর নৈকট্য পেতে তাঁর দিকে হাত বাড়াত। যেভাবেই পড়ি, অন্যের কাছে পৌঁছানোর পথ যাকে খুঁজতে হয়, সে ইলাহ হতে পারে না। এরপর প্রশ্নটা আমার দিকে ফেরে। কোন জিনিসের উপর আমি এমনভাবে ভর দিই, যেন সেটাই আমাকে তাঁর কাছে পৌঁছে দেবে বা তাঁর জায়গা নেবে, অথচ সে নিজেই তাঁর মুখাপেক্ষী?",
+    "pointsEn": [
+      "Whom or what do I treat as a go-between with Allah, when I could turn to Him directly?",
+      "If even those people call on would themselves be seeking a way to Him, why do I seek it through them?",
+      "Where in my life do I expect from a created thing what only the Owner of the Throne can give?",
+      "When I argue for the truth, can I take the other side's claim seriously enough to show where it leads, without mocking it?",
+      "What would it mean this week to seek nearness to Him the way the best of His servants do?"
+    ],
+    "pointsBn": [
+      "আল্লাহর সঙ্গে আমি কাকে বা কোন জিনিসকে মধ্যস্থ বানিয়ে রাখি, অথচ সরাসরি তাঁর কাছেই ফিরতে পারতাম?",
+      "মানুষ যাদের ডাকে, তারাই যদি তাঁর দিকে পথ খুঁজত, তাহলে আমি কেন তাদের মাধ্যমে পথ খুঁজি?",
+      "জীবনের কোন জায়গায় আমি কোনো সৃষ্টির কাছে এমন কিছু আশা করি, যা কেবল আরশের মালিকই দিতে পারেন?",
+      "সত্যের পক্ষে কথা বলার সময় আমি কি অন্য পক্ষের দাবিটা ঠাট্টা না করে এতটা গুরুত্ব দিয়ে দেখতে পারি, যাতে দেখানো যায় সেটা কোথায় গিয়ে ঠেকে?",
+      "তাঁর সেরা বান্দারা যেভাবে তাঁর নৈকট্য খোঁজেন, এ সপ্তাহে আমি সেভাবে খুঁজলে তা কেমন দেখাবে?"
+    ],
+    "lessonEn": "Turn to Allah directly: anything you might set beside Him would itself need a way to Him, so worship Him alone, as His nearest servants do.",
+    "lessonBn": "সরাসরি আল্লাহর দিকেই ফিরুন। তাঁর পাশে যাকেই দাঁড় করান, তাকেও তাঁর দিকে পথ খুঁজতে হতো। তাই তাঁর নিকটতম বান্দারা যেভাবে করেন, সেভাবে কেবল তাঁরই ইবাদত করুন।"
   }
 };
 
