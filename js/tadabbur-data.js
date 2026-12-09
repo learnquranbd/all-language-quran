@@ -52309,6 +52309,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Saying about Allah what you do not know is itself a kind of lie. Speak of Him only from what He has said, and leave the rest unsaid.",
     "lessonBn": "আল্লাহর ব্যাপারে না জেনে কিছু বলাও এক ধরনের মিথ্যা। তাঁর সম্পর্কে শুধু ততটুকুই বলুন যা তিনি নিজে বলেছেন, বাকিটা না বলাই থাক।"
+  },
+  "37:90": {
+    "reflectionEn": "Three Arabic words, and a whole town is gone. Ibrahim (AS) had said, I am ill, and his people turned their backs on him and went. Some read their going as fear that the illness he spoke of would pass to them; others say they simply set off for their festival and left him behind. Either way, the crowd's leaving became the opening he needed: the idols stood unwatched, and the truth had the town to itself. Being left behind by everyone is not always defeat. Sometimes it is the space Allah clears for the one task you were kept back to do. And the verse turns the question on me: when a call to Allah comes near, do I turn my back and walk off with the crowd?",
+    "reflectionBn": "আরবিতে মাত্র তিনটি শব্দ, আর তাতেই গোটা জনপদ ফাঁকা। ইবরাহীম (আঃ) বলেছিলেন, আমি অসুস্থ। তাঁর জাতির লোকেরা পিঠ ফিরিয়ে চলে গেল। কেউ বলেন, তারা ভয় পেয়েছিল তাঁর বলা অসুখ তাদের গায়ে লাগবে। কেউ বলেন, তারা স্রেফ উৎসবের পথে রওনা দিয়েছিল, তাঁকে পেছনে ফেলে। যেভাবেই পড়ুন, জনতার চলে যাওয়াই হয়ে উঠল তাঁর দরকারি সুযোগ। মূর্তিগুলো পড়ে রইল পাহারাহীন, আর গোটা জনপদে সত্য পেল নিজের জায়গা। সবাই ফেলে চলে গেলে সেটা সবসময় হার নয়। কখনো কখনো ওটাই সেই ফাঁকা জায়গা, যা আল্লাহ খালি করে দেন সেই একটি কাজের জন্য, যার জন্য আপনাকে রেখে যাওয়া হয়েছে। আর আয়াতটি প্রশ্নটা আমার দিকেও ফেরায়: আল্লাহর দিকে ডাক কাছে এলে আমি কি পিঠ ফিরিয়ে ভিড়ের সঙ্গে হাঁটা দিই?",
+    "pointsEn": [
+      "When everyone around me moves on and I am left alone, do I read it as rejection, or ask what Allah has kept me here to do?",
+      "Which crowd am I quickest to follow out the door, even when it is walking away from something true?",
+      "When a reminder becomes inconvenient, do I turn my back on it the way a whole town once turned its back on one man?",
+      "If an empty hour were handed to me for the sake of the truth, what would I actually do with it?",
+      "Has a celebration, a habit or a gathering ever carried me away from a call I should have stayed to hear?"
+    ],
+    "pointsBn": [
+      "চারপাশের সবাই এগিয়ে গেলে আর আমি একা পড়ে থাকলে, আমি কি একে প্রত্যাখ্যান ভাবি, নাকি খুঁজি আল্লাহ আমাকে কোন কাজের জন্য এখানে রেখে দিলেন?",
+      "কোন ভিড়ের পেছনে দরজা দিয়ে বেরিয়ে যেতে আমি সবচেয়ে বেশি তাড়াহুড়ো করি, এমনকি যখন সেই ভিড় কোনো সত্য থেকে মুখ ফিরিয়ে চলে যাচ্ছে?",
+      "কোনো নসিহত অস্বস্তিকর হয়ে উঠলে আমি কি তার দিকে পিঠ ফেরাই, যেমন এক জনপদ একদিন একজন মানুষের দিকে পিঠ ফিরিয়েছিল?",
+      "সত্যের খাতিরে যদি একটা ফাঁকা ঘণ্টা আমার হাতে তুলে দেওয়া হয়, আসলে আমি তা দিয়ে কী করব?",
+      "কোনো উৎসব, অভ্যাস বা জমায়েত কি কখনো আমাকে এমন ডাক থেকে টেনে নিয়ে গেছে, যা শোনার জন্য আমার থেকে যাওয়া উচিত ছিল?"
+    ],
+    "lessonEn": "Do not turn your back on a call to Allah because the crowd is leaving; and if you are the one left behind, use the space for the task you were kept for.",
+    "lessonBn": "ভিড় চলে যাচ্ছে বলে আল্লাহর দিকে ডাক থেকে পিঠ ফেরাবেন না। আর যদি আপনিই পেছনে থেকে যান, তবে যে কাজের জন্য রাখা হয়েছে, সেই ফাঁকা সময়টা তাতেই লাগান।"
   }
 };
 

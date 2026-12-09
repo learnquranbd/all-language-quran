@@ -6159,6 +6159,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:90": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Whole People Walks Off",
+          "bn": "গোটা জাতি পিঠ ফিরিয়ে চলল"
+        },
+        "p": [
+          {
+            "en": "Fa-tawallaw 'anhu mudbirin: so they turned away from him, departing. The verse is three Arabic words, and it moves a whole people. Those who turn away are the people Ibrahim (AS) had asked what they worshipped (37:85); the one they leave behind is Ibrahim (AS) himself. Its opening fa ties it to the sentence just before, his words, I am ill (37:89), and the verse after it has him turn to their gods once they are gone (37:91). Between a sentence and a deed, the town empties.",
+            "bn": "ফাতাওয়াল্লাও আনহু মুদবিরীন: অতঃপর তারা তাঁর দিক থেকে মুখ ফিরিয়ে চলে গেল। আরবিতে আয়াতটি তিনটি শব্দ, অথচ তাতেই গোটা একটা জাতি সরে যায়। যারা মুখ ফেরায়, তারা সেই জাতি, যাদের ইবরাহীম (আঃ) জিজ্ঞেস করেছিলেন তারা কিসের ইবাদত করে (৩৭:৮৫)। আর যাঁকে তারা পেছনে ফেলে যায়, তিনি ইবরাহীম (আঃ) নিজে। শুরুর 'ফা' আয়াতটিকে বেঁধে দেয় ঠিক আগের বাক্যের সঙ্গে, তাঁর সেই কথা: আমি অসুস্থ (৩৭:৮৯)। পরের আয়াতে তারা চলে যাওয়ার পর তিনি তাদের উপাস্যদের দিকে যান (৩৭:৯১)। একটি কথা আর একটি কাজের মাঝখানে গোটা জনপদ ফাঁকা হয়ে যায়।"
+          },
+          {
+            "en": "Two commentators read that fa as giving a reason, not only a sequence. As-Sa'di writes it out as fa-li-hadha, so for this they turned away; al-Qurtubi as fa-li-dhalika, so for that. The going answers the saying. Al-Muyassar, commenting on 37:89 and this verse together, calls that saying ta'rid, indirect speech, and Ma'arif al-Qur'an calls it tauriyah. The page for 37:88 sets out those readings and the hadith that bears on them. This page stays with the people's response.",
+            "bn": "দুই তাফসীরকার এই 'ফা'-কে শুধু পরম্পরা নয়, কারণ হিসেবেও পড়েন। সা'দী খুলে লেখেন ফা-লিহাযা: এ কারণেই তারা মুখ ফেরাল। কুরতুবী লেখেন ফা-লিযালিকা: সে কারণে। অর্থাৎ চলে যাওয়াটা ছিল ওই কথারই জবাব। মুয়াসসার ৩৭:৮৯ আর এ আয়াত একসঙ্গে ব্যাখ্যা করতে গিয়ে কথাটিকে বলে তা'রীদ, মানে ইঙ্গিতে বলা কথা। মাআরিফুল কুরআন একে বলে তাওরিয়া। সেসব ব্যাখ্যা আর এর সঙ্গে জড়িত হাদীস আছে ৩৭:৮৮ আয়াতের পাতায়। এ লেখা থাকবে লোকদের প্রতিক্রিয়া নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words for One Retreat",
+          "bn": "এক প্রস্থানের দুই শব্দ"
+        },
+        "p": [
+          {
+            "en": "Two of the three words carry the motion, and each adds something. Tawallaw 'anhu: they turned away from him. Mudbirin shares its root with dubur, the back, the word used for the shirt torn from behind in 12:25: they went with their backs to him. The verse could have said only that they left. Instead it shows the crowd from where Ibrahim (AS) stood, a town of backs growing smaller. Al-Muyassar says it plainly: fa-tarakuhu wara'a zuhurihim, they left him behind their backs.",
+            "bn": "তিনটি শব্দের দুটি বহন করে চলার ছবি, আর প্রতিটি কিছু না কিছু যোগ করে। তাওয়াল্লাও আনহু: তারা তাঁর দিক থেকে মুখ ফিরিয়ে নিল। মুদবিরীন শব্দের ধাতু আর দুবুর, মানে পিঠ বা পেছন, একই। ১২:২৫ আয়াতে পেছন থেকে ছেঁড়া জামার বেলায় এই শব্দই এসেছে। অর্থাৎ তারা গেল তাঁর দিকে পিঠ দিয়ে। আয়াত শুধু বলতে পারত, তারা চলে গেল। তা না বলে সে জনতাকে দেখায় ইবরাহীম (আঃ) যেখানে দাঁড়িয়ে, সেখান থেকে: সারি সারি পিঠ, ক্রমে ছোট হয়ে আসছে। মুয়াসসার সোজা কথায় বলে: ফাতারাকূহু ওয়ারাআ যুহূরিহিম, তারা তাঁকে পিঠের পেছনে ফেলে গেল।"
+          },
+          {
+            "en": "Qatada, whom at-Tabari cites through his own chain, glosses each word in turn. Fa-tawallaw: fa-nakasu 'anhu, they drew back from him. Mudbirin: muntaliqin, setting off. The verb he chooses is a verb the Qur'an uses for turning back on the heels. Satan nakasa 'ala 'aqibayhi, turned on his heels, when the two armies sighted each other (8:48), and those to whom the verses were recited were 'ala a'qabikum tankisun, turning back on your heels (23:66). In Qatada's two glosses the movement is first a drawing back, then a setting out.",
+            "bn": "কাতাদার ব্যাখ্যা তাবারী এনেছেন নিজের সনদে। কাতাদা একে একে দুটি শব্দেরই মানে বলেন। ফাতাওয়াল্লাও মানে ফানাকাসূ আনহু, তারা তাঁর কাছ থেকে পিছিয়ে গেল। মুদবিরীন মানে মুনতালিকীন, রওনা দিয়ে। কাতাদা যে ক্রিয়াটি বেছে নেন, কুরআন সেটি ব্যবহার করে গোড়ালির উপর ভর দিয়ে উল্টো দিকে ফিরে যাওয়া বোঝাতে। দুই বাহিনী মুখোমুখি হলে শয়তান নাকাসা আলা আকিবাইহি, পেছন ফিরে পালাল (৮:৪৮)। আর যাদের সামনে আয়াত তিলাওয়াত করা হতো, তাদের বলা হয়েছে আলা আ'কাবিকুম তানকিসূন, তোমরা পেছন ফিরে সরে যেতে (২৩:৬৬)। কাতাদার দুই ব্যাখ্যায় চলাটা তাই আগে পিছিয়ে আসা, তারপর রওনা দেওয়া।"
+          },
+          {
+            "en": "None of these glosses yet says why they went. They give only a direction and a posture: distance opening between a people and one man, backs turned. On the motive the commentators divide. First, though, nearly the same pair of words has been heard once before in Ibrahim (AS)'s story, from his own mouth, and they show what this departure meant to the one who stayed.",
+            "bn": "এসব ব্যাখ্যার কোনোটিই এখনো বলে না, তারা কেন গেল। এগুলো দেয় শুধু দিক আর ভঙ্গি: একটি জাতি আর একজন মানুষের মাঝে দূরত্ব বাড়ছে, পিঠ ফেরানো। কারণের প্রশ্নে তাফসীরকারেরা দুই ভাগ হয়ে যান। তবে তার আগে একটা কথা। প্রায় এই একই শব্দজোড়া ইবরাহীম (আঃ)-এর কাহিনিতে আগেও একবার শোনা গেছে, তাঁর নিজের মুখে। আর সেটাই দেখায়, যিনি থেকে গেলেন, তাঁর কাছে এই চলে যাওয়ার মানে কী ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Moment He Had Named",
+          "bn": "যে মুহূর্তের কথা আগেই বলা ছিল"
+        },
+        "p": [
+          {
+            "en": "In Surat al-Anbiya', Ibrahim (AS) swears: wa-ta-llahi la-akidanna asnamakum ba'da an tuwallu mudbirin, by Allah, I will surely plan against your idols after you turn away, departing (21:57). Tuwallu comes from the same root as tawallaw, here addressed to the people; mudbirin is the same word exactly. What he named there as the condition for his plan, this verse reports as done. The people did what he had said they would do, and the way stood open. Who heard that oath, and when, is discussed on the page for 21:57.",
+            "bn": "সূরা আল-আম্বিয়ায় ইবরাহীম (আঃ) কসম খেয়ে বলেন: ওয়া তাল্লাহি লাআকীদান্না আসনামাকুম বা'দা আন তুওয়াল্লূ মুদবিরীন, আল্লাহর কসম, তোমরা পিঠ ফিরিয়ে চলে যাওয়ার পর আমি অবশ্যই তোমাদের মূর্তিগুলোর বিরুদ্ধে কৌশল করব (২১:৫৭)। তুওয়াল্লূ আর তাওয়াল্লাও একই ধাতু থেকে, সেখানে কথাটা লোকদের সম্বোধন করে বলা। আর মুদবিরীন হুবহু একই শব্দ। সেখানে যে ঘটনাকে তিনি নিজের পরিকল্পনার শর্ত বলে উল্লেখ করেছিলেন, এ আয়াত জানায় তা ঘটে গেছে। তিনি যা বলেছিলেন, লোকেরা ঠিক তা-ই করল, আর পথ খুলে গেল। সেই কসম কে শুনেছিল, কখন, তার আলোচনা ২১:৫৭ আয়াতের পাতায়।"
+          },
+          {
+            "en": "Al-Baghawi's gloss on this verse reads like the second half of that oath. Fa-tawallaw 'anhu mudbirin, he writes, ila 'idihim, to their festival; fa-dakhala Ibrahimu 'ala l-asnami fa-kasaraha, then Ibrahim went in to the idols and broke them. Ibn Kathir's short note at this point already explains the next verse's verb: he went to them swiftly and out of sight. That gloss belongs with fa-ragha in 37:91, not with the turning away. Even so, it begins from the departure: ba'da ma kharaju, after they had gone out.",
+            "bn": "এ আয়াতে বাগাভীর ব্যাখ্যা পড়লে মনে হয় সেই কসমেরই দ্বিতীয় অর্ধেক। তিনি লেখেন, ফাতাওয়াল্লাও আনহু মুদবিরীন, ইলা ঈদিহিম, তাদের উৎসবের দিকে। ফাদাখালা ইবরাহীমু আলাল আসনামি ফাকাসারাহা, তারপর ইবরাহীম মূর্তিগুলোর কাছে ঢুকে সেগুলো ভেঙে ফেললেন। এ জায়গায় ইবন কাসীরের ছোট্ট মন্তব্যটি আসলে পরের আয়াতের ক্রিয়ার ব্যাখ্যা: তিনি দ্রুত আর লোকচক্ষুর আড়ালে সেগুলোর কাছে গেলেন। ব্যাখ্যাটি ৩৭:৯১ আয়াতের ফারাগা শব্দের, মুখ ফেরানোর নয়। তবু তার শুরুও এই প্রস্থান থেকে: বা'দামা খারাজূ, তারা বেরিয়ে যাওয়ার পর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Afraid It Would Spread",
+          "bn": "রোগ ছড়ানোর ভয়"
+        },
+        "p": [
+          {
+            "en": "Why did they go? The first answer is fear. At-Tabari explains the verse in a single clause: they turned away from Ibrahim, khawfan min an yu'diyahum as-suqmu lladhi dhakara annahu bihi, for fear that the sickness he had mentioned being in him would pass to them. He does not say what was in Ibrahim (AS); he says what he had mentioned, and what his hearers feared from it. Al-Qurtubi gives the same reason more briefly: they turned away farrina minhu khawfan mina l-'adwa, fleeing from him for fear of contagion.",
+            "bn": "তারা গেল কেন? প্রথম উত্তর: ভয়ে। তাবারী আয়াতটি ব্যাখ্যা করেন এক বাক্যে। তারা ইবরাহীমের দিক থেকে পিঠ ফিরিয়ে চলে গেল, খাওফান মিন আন ইউ'দিয়াহুমুস সুকমুল্লাযী যাকারা আন্নাহু বিহি: তিনি নিজের যে অসুখের কথা উল্লেখ করেছিলেন, তা তাদের মধ্যে ছড়িয়ে পড়বে, এই ভয়ে। ইবরাহীম (আঃ)-এর ভেতরে আসলে কী ছিল, তা তিনি বলেন না। তিনি বলেন, ইবরাহীম কী উল্লেখ করেছিলেন, আর শ্রোতারা তা থেকে কী ভয় পেল। কুরতুবী একই কারণ দেন আরও সংক্ষেপে: তারা মুখ ফেরাল ফাররীনা মিনহু খাওফাম মিনাল আদওয়া, ছোঁয়াচের ভয়ে তাঁর কাছ থেকে পালিয়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, in its grouped comment on this passage, offers an explanation that sits easily with this reading. It calls most reasonable the view that Ibrahim (AS) was in fact somewhat unwell, though not so unwell as to keep him from the festival, and that he spoke of it where his listeners took it for a serious illness that made going impossible. The fear, then, was theirs, drawn from what they heard. Contagion here is the people's fear as the commentators report it, and nothing more is drawn from it.",
+            "bn": "মাআরিফুল কুরআন এ অংশের সম্মিলিত আলোচনায় যে ব্যাখ্যা দেয়, তা এই পাঠের সঙ্গে সহজেই মেলে। মাআরিফ সবচেয়ে যুক্তিসংগত বলে এই মতকে: ইবরাহীম (আঃ) সে সময় সত্যিই কিছুটা অসুস্থ ছিলেন, যদিও এতটা নয় যে উৎসবে যেতে পারতেন না। আর তিনি কথাটা বলেছিলেন এমন পরিবেশে, যেখানে শ্রোতারা একে ধরে নিল গুরুতর অসুখ, যার কারণে যাওয়া অসম্ভব। এ হিসেবে ভয়টা ছিল তাদের, যা শুনেছিল তা থেকেই জন্ম। ছোঁয়াচের কথাটা এখানে লোকদের ভয়, তাফসীরকারেরা যেভাবে জানান। এর বেশি কিছু এখান থেকে টানা হচ্ছে না।"
+          },
+          {
+            "en": "At-Tabari follows his gloss with a report on the same theme of plague, carried from Ibn 'Abbas (RA) through Sa'id ibn Jubayr. He introduces it with huddithtu, I was told, and one link in its chain appears only as 'some of his companions', with no name given. It is noted here as a report at-Tabari relays, and nothing is built on it. The reading of his words as plague, and the reports behind it, are discussed on the page for 37:88; this page does not repeat them.",
+            "bn": "নিজের ব্যাখ্যার পরেই তাবারী প্লেগ প্রসঙ্গে একটি বর্ণনা আনেন, যা সাঈদ ইবন জুবাইরের মাধ্যমে ইবন আব্বাস (রাঃ) থেকে এসেছে। শুরুতে তিনি বলেন হুদ্দিসতু, আমাকে জানানো হয়েছে। আর এর সনদের একজন বর্ণনাকারীর নাম নেই, শুধু বলা আছে 'তাঁর কোনো কোনো সঙ্গী'। তাই এখানে একে শুধু তাবারীর উদ্ধৃত একটি বর্ণনা হিসেবে উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না। তাঁর কথাকে প্লেগ অর্থে পড়ার ব্যাখ্যা আর তার পেছনের বর্ণনাগুলো আছে ৩৭:৮৮ আয়াতের পাতায়। এ লেখা সেগুলো আবার বলবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Old Fear, Quickly Stirred",
+          "bn": "পুরোনো ভয়, সহজেই জাগে"
+        },
+        "p": [
+          {
+            "en": "In at-Tabari's text that report ends with a remark attributed to Sa'id ibn Jubayr himself, and it is worth hearing for what it notices: in kana l-firaru mina t-ta'uni la-qadiman, fleeing from plague is an old thing indeed. Sa'id reads Ibrahim (AS)'s people through a habit he knew: flight from plague, he says, did not begin in his day. On this reading the verse shows a fear already settled in a people, ready to move a whole town at a single word.",
+            "bn": "তাবারীর পাঠে সেই বর্ণনা শেষ হয় সাঈদ ইবন জুবাইরের নিজের নামে বর্ণিত একটি মন্তব্যে। মন্তব্যটি যা লক্ষ করে, তার জন্যই শোনার মতো: ইন কানাল ফিরারু মিনাত তাঊনি লাকাদীমা, প্লেগ থেকে পালানো সত্যিই বহু পুরোনো ব্যাপার। সাঈদ ইবরাহীম (আঃ)-এর জাতিকে দেখেন তাঁর চেনা এক অভ্যাসের আলোয়। তাঁর কথায়, প্লেগ থেকে পালানো তাঁর সময়ে শুরু হয়নি। এ পাঠে আয়াতটি দেখায় একটি জাতির ভেতরে আগে থেকেই বসে থাকা এক ভয়, যা একটি মাত্র কথায় গোটা জনপদকে সরিয়ে দিতে পারে।"
+          },
+          {
+            "en": "On this reading there is also a quiet irony. The people guarded themselves against something they feared in one man, and in leaving they left their idols with no one to guard them. What they took care to protect was their own bodies; what they walked away from was what they worshipped. What Ibrahim (AS) said to those idols once he stood before them belongs to 37:91 and 37:92. This verse only empties the room.",
+            "bn": "এ পাঠে একটা নিঃশব্দ পরিহাসও আছে। একজন মানুষের মধ্যে যা ভয় পেয়েছিল, তা থেকে লোকেরা নিজেদের বাঁচাল। কিন্তু চলে যাওয়ার সময় নিজেদের মূর্তিগুলোকে রেখে গেল পাহারাহীন। যত্ন করে বাঁচাল নিজেদের শরীর। আর যাদের ইবাদত করত, তাদের ফেলে গেল। মূর্তিগুলোর সামনে দাঁড়িয়ে ইবরাহীম (আঃ) কী বললেন, তা ৩৭:৯১ ও ৩৭:৯২ আয়াতের বিষয়। এ আয়াত শুধু ঘরটা খালি করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gone to Their Festival",
+          "bn": "তারা গেল নিজেদের উৎসবে"
+        },
+        "p": [
+          {
+            "en": "The second answer names no fear at all. Al-Baghawi gives a destination: ila 'idihim, to their festival. Al-Muyassar, whose grouped comment on 37:89 and this verse has Ibrahim (AS) thinking over how to excuse himself from going out with them to their festivals, ends with the people simply leaving him behind their backs. Qatada's glosses, drawing back and setting off, describe the motion and give no motive. As-Sa'di ties the going to what Ibrahim (AS) had said, li-hadha, for this, and says nothing about contagion.",
+            "bn": "দ্বিতীয় উত্তরে ভয়ের কোনো উল্লেখই নেই। বাগাভী জানান গন্তব্য: ইলা ঈদিহিম, তাদের উৎসবের দিকে। মুয়াসসার ৩৭:৮৯ ও এ আয়াতের সম্মিলিত ব্যাখ্যায় দেখায়, ইবরাহীম (আঃ) ভাবছিলেন তাদের সঙ্গে উৎসবে বেরোনো থেকে কীভাবে অব্যাহতি চাইবেন। আর শেষে বলে, লোকেরা স্রেফ তাঁকে পিঠের পেছনে ফেলে চলে গেল। কাতাদার ব্যাখ্যা, পিছিয়ে আসা আর রওনা দেওয়া, চলার ছবি দেয়, কোনো কারণ দেয় না। সা'দী চলে যাওয়াকে বাঁধেন ইবরাহীম (আঃ)-এর কথার সঙ্গে, লিহাযা, এ কারণে। ছোঁয়াচ নিয়ে তিনি কিছুই বলেন না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an tells the same scene as a plain sequence: his people took his excuse to be valid, left him alone and went away to enjoy their festival. Why they had pressed him to come with them in the first place is told on the page for 37:88. On this side of the question, the festival is what drew the town out, and his words simply settled that he would not go with them.",
+            "bn": "মাআরিফুল কুরআন একই দৃশ্য বলে সরল পরম্পরায়: তাঁর জাতি তাঁর অপারগতাকে যথার্থ বলে মেনে নিল, তাঁকে একা রেখে উৎসব উপভোগ করতে চলে গেল। তারা কেন তাঁকে সঙ্গে নিতে এত পীড়াপীড়ি করছিল, তা বলা আছে ৩৭:৮৮ আয়াতের পাতায়। প্রশ্নের এই দিক থেকে দেখলে, উৎসবই জনপদকে টেনে বের করেছিল। তাঁর কথায় শুধু এটুকু স্থির হলো যে তিনি তাদের সঙ্গে যাচ্ছেন না।"
+          },
+          {
+            "en": "So the commentaries read here give two accounts. At-Tabari and al-Qurtubi say they turned away for fear of catching the sickness he had spoken of. Al-Baghawi, al-Muyassar, Qatada and as-Sa'di speak of a people going off to their festival and mention no fear. None of these texts joins the two accounts, and this page leaves them side by side, as the commentators left them.",
+            "bn": "তাহলে এখানে পড়া তাফসীরগুলো দুই ধরনের বিবরণ দেয়। তাবারী ও কুরতুবী বলেন, তাঁর বলা অসুখ গায়ে লাগার ভয়ে তারা মুখ ফিরিয়ে নিয়েছিল। বাগাভী, মুয়াসসার, কাতাদা ও সা'দী বলেন এক জাতির উৎসবে চলে যাওয়ার কথা, ভয়ের কোনো উল্লেখ করেন না। এই তাফসীরগুলোর কোনোটিই দুই বিবরণকে জোড়া লাগায় না। এ লেখাও দুটোকে পাশাপাশিই রাখছে, তাফসীরকারেরা যেভাবে রেখে গেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Opening Their Absence Made",
+          "bn": "তাদের অনুপস্থিতিই খুলে দিল পথ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's gloss does not stop at the departure. Fa-li-hadha tawallaw 'anhu mudbirin, he writes, and then at once, fa-lamma wajada l-fursa, so when he found the opportunity. The clause runs on into the next verse, but it names what the departure meant from where Ibrahim (AS) stood. The people's leaving was the opening. The empty town and the unwatched idols came to him through the crowd's own turned backs, not through anything he had to force.",
+            "bn": "সা'দীর ব্যাখ্যা প্রস্থানে এসে থামে না। তিনি লেখেন, ফা-লিহাযা তাওয়াল্লাও আনহু মুদবিরীন, আর সঙ্গে সঙ্গে: ফালাম্মা ওয়াজাদাল ফুরসা, অতঃপর যখন তিনি সুযোগ পেলেন। বাক্যটি গড়িয়ে যায় পরের আয়াতে, তবু ইবরাহীম (আঃ) যেখানে দাঁড়িয়ে, সেখান থেকে এই প্রস্থানের মানে কী, তা সে স্পষ্ট করে দেয়। লোকদের চলে যাওয়াই ছিল সুযোগ। ফাঁকা জনপদ আর পাহারাহীন মূর্তি তাঁর হাতে এসেছিল জনতার নিজেদের ফেরানো পিঠের পথ ধরে। এর জন্য তাঁকে জোর খাটাতে হয়নি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes what Ibrahim (AS) meant to do with that opening. While his people were away at their festival, he would have time to go into their temple and break their idols, so that on their return they would see the helplessness of their false gods with their own eyes. It adds the hope behind the plan: that the sight might light the spark of true faith in someone's heart, and that he might turn away from shirk. On this account the departure served a call, not a quarrel.",
+            "bn": "সেই সুযোগ দিয়ে ইবরাহীম (আঃ) কী করতে চেয়েছিলেন, মাআরিফুল কুরআন তা বর্ণনা করে। তাঁর জাতি উৎসবে থাকার সময় তিনি তাদের উপাসনালয়ে ঢুকে মূর্তিগুলো ভাঙার সময় পাবেন। ফিরে এসে তারা যেন নিজের চোখে দেখে, তাদের মিথ্যা উপাস্যরা কতটা অসহায়। মাআরিফ এ পরিকল্পনার পেছনের আশাটাও জানায়: হয়তো সেই দৃশ্য কারও অন্তরে সত্যিকারের ঈমানের স্ফুলিঙ্গ জ্বালাবে, আর সে শিরক থেকে ফিরে আসবে। এ বিবরণে প্রস্থানটা কাজে লেগেছিল দাওয়াতের, বিবাদের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Backs Turned, Faces Returning",
+          "bn": "ফেরানো পিঠ, ফিরে আসা মুখ"
+        },
+        "p": [
+          {
+            "en": "The story answers this verse four verses later. Here the people are mudbirin, showing their backs; in 37:94 they return, fa-aqbalu ilayhi yaziffun, then they came toward him, hastening. The Qur'an sets these two words against each other elsewhere. When Musa (AS) saw his staff writhing like a snake, walla mudbiran, he turned in flight, and he was told, ya Musa aqbil, O Musa, come forward (28:31). In this story the backs that left the town come back as faces, all turned toward one man.",
+            "bn": "চারটি আয়াত পরে কাহিনি এ আয়াতের জবাব দেয়। এখানে লোকেরা মুদবিরীন, পিঠ দেখিয়ে চলে যাচ্ছে। ৩৭:৯৪ আয়াতে তারা ফিরে আসে: ফাআকবালূ ইলাইহি ইয়াযিফফূন, তখন তারা দ্রুত তাঁর দিকে এগিয়ে এল। কুরআন অন্য জায়গায় এই দুই শব্দকে মুখোমুখি দাঁড় করিয়েছে। মূসা (আঃ) যখন নিজের লাঠিকে সাপের মতো নড়তে দেখলেন, তখন ওয়াল্লা মুদবিরা, তিনি পিঠ ফিরিয়ে ছুটলেন। আর তাঁকে বলা হলো, ইয়া মূসা আকবিল, হে মূসা, সামনে এসো (২৮:৩১)। এ কাহিনিতে যে পিঠগুলো জনপদ ছেড়ে গিয়েছিল, সেগুলো ফিরে আসে মুখ হয়ে, সবাই একজন মানুষের দিকে ফেরানো।"
+          },
+          {
+            "en": "None of the commentaries read for this verse attaches a hadith of the Prophet ﷺ to it, and none gives an occasion of revelation. The well-known report about Ibrahim (AS)'s three statements bears on the sentence before it, and it is set out, with what the commentators say of it, on the page for 37:88. What stands under these three words is the commentators' own explanation and the remarks of early figures such as Qatada and Sa'id ibn Jubayr, given above as at-Tabari carries them.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীরই এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করে না, নাযিলের কোনো প্রেক্ষাপটও বলে না। ইবরাহীম (আঃ)-এর তিনটি উক্তি নিয়ে যে প্রসিদ্ধ বর্ণনা, তা এর আগের বাক্যের সঙ্গে সম্পর্কিত। তাফসীরকারেরা সে বিষয়ে যা বলেন, তাসহ সেটি আছে ৩৭:৮৮ আয়াতের পাতায়। এই তিনটি শব্দের নিচে যা আছে, তা তাফসীরকারদের নিজেদের ব্যাখ্যা, আর কাতাদা ও সাঈদ ইবন জুবাইরের মতো প্রথম যুগের মানুষদের মন্তব্য, তাবারী যেভাবে এনেছেন, উপরে সেভাবেই দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Crowd Turns Its Back",
+          "bn": "জনতা যখন পিঠ ফেরায়"
+        },
+        "p": [
+          {
+            "en": "This also needs saying plainly. The verse describes how an ancient people, Ibrahim (AS)'s own, turned their backs on him and went, whether in fear of the sickness he had spoken of or toward their festival. It licenses no verdict on any community alive today, and it gives no one leave to treat people who walk away from a reminder as enemies to be punished. The Qur'an tells what they did and moves straight on to what Ibrahim (AS) did next. The judgment of their turning was never handed to the reader.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে প্রাচীন এক জাতির কথা, ইবরাহীম (আঃ)-এর নিজের জাতি, যারা তাঁর দিকে পিঠ ফিরিয়ে চলে গিয়েছিল, তাঁর বলা অসুখের ভয়েই হোক বা উৎসবের টানে। আজকের কোনো জীবিত সম্প্রদায়ের ব্যাপারে এ আয়াত কোনো রায় দেওয়ার অনুমতি দেয় না। যারা নসিহত শুনে মুখ ফিরিয়ে চলে যায়, তাদের শাস্তিযোগ্য শত্রু ভাবার ছাড়পত্রও কাউকে দেয় না। কুরআন তাদের কাজটুকু জানিয়ে সোজা চলে যায় ইবরাহীম (আঃ) এরপর কী করলেন, সেখানে। তাদের মুখ ফেরানোর বিচার পাঠকের হাতে কখনো তুলে দেওয়া হয়নি।"
+          },
+          {
+            "en": "What the verse asks of the reader is closer to home. Elsewhere the Qur'an uses a near twin of this phrase for the deaf, who cannot be made to hear a call idha wallaw mudbirin, when they have turned their backs and gone (27:80, 30:52). A turned back is the posture of not listening. Fear, festivity and the pull of a crowd carried a whole town away from the one man speaking to them of their Lord. It is worth asking which of these moves us, and what we leave behind when we go.",
+            "bn": "পাঠকের কাছে আয়াতটির দাবি বরং নিজের ঘরের কাছের। কুরআন অন্য জায়গায় প্রায় এই একই শব্দজোড়া ব্যবহার করেছে বধিরদের বেলায়: ইযা ওয়াল্লাও মুদবিরীন, যখন তারা পিঠ ফিরিয়ে চলে যায়, তখন তাদের কোনো ডাক শোনানো যায় না (২৭:৮০ ও ৩০:৫২)। ফেরানো পিঠ মানে না শোনার ভঙ্গি। ভয়, উৎসবের আমেজ আর ভিড়ের টান মিলে গোটা জনপদকে সরিয়ে নিয়ে গেল সেই একজন মানুষের কাছ থেকে, যিনি তাদের রবের কথা বলছিলেন। নিজেকে জিজ্ঞেস করার মতো প্রশ্ন: এর কোনটি আমাকে টানে, আর চলে যাওয়ার সময় আমি পেছনে কী ফেলে যাই?"
+          }
+        ]
+      }
+    ]
+  },
   "37:92": {
     "sections": [
       {
