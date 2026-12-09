@@ -4403,6 +4403,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:62": {
+    "sections": [
+      {
+        "h": {
+          "en": "Fifteen Words of Defiance",
+          "bn": "পনেরো শব্দের ঔদ্ধত্য"
+        },
+        "p": [
+          {
+            "en": "Qala ara'aytaka hadha alladhi karramta 'alayya: he said, do You see this one whom You have honoured above me? The speaker is Iblis, and this is his second speech in a short passage. In 17:61 the angels prostrated to Adam and he refused, asking whether he should bow to a being created from clay. Here, in fifteen Arabic words, he goes further. He names Adam's honour as his grievance, asks to be delayed until the Day of Resurrection, and swears to take hold of Adam's descendants, all but a few.",
+            "bn": "কালা আরাআইতাকা হাযাল্লাযী কাররামতা আলাইয়্যা: সে বলল, দেখছেন তো, একে আপনি আমার উপর সম্মান দিলেন? বক্তা ইবলীস, আর ছোট এই অংশে এটি তার দ্বিতীয় কথা। ১৭:৬১ আয়াতে ফেরেশতারা আদমকে সাজদা করেছিল, আর সে অস্বীকার করে প্রশ্ন তুলেছিল, মাটি থেকে বানানো কাউকে কি সে সাজদা করবে? এখানে আরবিতে পনেরো শব্দে সে আরও একটা ধাপ এগোয়। আদমের সম্মানকেই সে নিজের ক্ষোভের কারণ বলে ঘোষণা করে। কিয়ামত পর্যন্ত অবকাশ চায়। আর কসম খায়, অল্প কজন ছাড়া আদমের বংশধরদের সে কবজা করে নেবে।"
+          },
+          {
+            "en": "As-Sa'di places the moment: when Allah's preference for Adam had become clear to Iblis, he spoke, addressing Allah directly. Al-Muyassar names the tone: he said it in audacity against Allah and in disbelief in Him. These are the words of an enemy, and the Qur'an quotes them so that the reader knows what the enemy wants; quoting them is not endorsing them. The reply comes at once, in 17:63 to 17:65. This article stays with the boast itself and leaves the reply to its own verses.",
+            "bn": "সা'দী মুহূর্তটা চিনিয়ে দেন: আল্লাহ যে আদমকে মর্যাদা দিয়েছেন, তা যখন ইবলীসের কাছে স্পষ্ট হয়ে গেল, তখন সে সরাসরি আল্লাহকে সম্বোধন করে এ কথা বলল। মুয়াসসার জানিয়ে দেয় কথার সুর: আল্লাহর বিরুদ্ধে ধৃষ্টতা আর তাঁর প্রতি কুফরি থেকে সে এ কথা বলেছিল। এগুলো এক শত্রুর কথা। কুরআন তা উদ্ধৃত করে, যাতে পাঠক জানে শত্রু কী চায়। উদ্ধৃত করা মানে সমর্থন করা নয়। জবাব আসে সঙ্গে সঙ্গে, ১৭:৬৩ থেকে ১৭:৬৫ আয়াতে। এ লেখা দম্ভটুকুর উপরই থাকবে, জবাবের আলোচনা থাকবে সেই আয়াতগুলোর জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ara'aytaka, a Demand to Look",
+          "bn": "আরাআইতাকা: তাকিয়ে দেখার দাবি"
+        },
+        "p": [
+          {
+            "en": "Ara'aytaka is built on the verb of seeing, with a kaf of address joined to its end. Al-Baghawi glosses the whole as 'tell me', and he and al-Qurtubi say the same thing about that final kaf: it is there to strengthen the address. So the phrase is not a question about sight. It is a demand for attention, aimed at the Lord Himself. Al-Qurtubi adds the grammar of what follows: hadha, this one, is governed by ara'ayta, and alladhi, whom, is its descriptive clause.",
+            "bn": "আরাআইতাকা শব্দটি গড়া দেখার ক্রিয়া থেকে, শেষে যুক্ত হয়েছে সম্বোধনের একটি কাফ। বাগাভী পুরোটার অর্থ করেন 'আমাকে বলুন'। শেষের কাফটি নিয়ে তিনি আর কুরতুবী একই কথা বলেন: সম্বোধনকে জোরালো করার জন্যই সেটা এসেছে। তাই বাক্যটা চোখে দেখা নিয়ে প্রশ্ন নয়। এ হলো মনোযোগ দাবি করা, আর সে দাবি তোলা হচ্ছে স্বয়ং রবের সামনে। কুরতুবী পরের শব্দগুলোর ব্যাকরণও জানিয়ে দেন: হাযা, অর্থাৎ 'এই লোক', আরাআইতা ক্রিয়ার কর্ম, আর আল্লাযী, অর্থাৎ 'যাকে', তার বিশেষণ।"
+          },
+          {
+            "en": "Al-Qurtubi then asks what the sentence leaves unsaid, and gives two answers. On the first, something is dropped because the listener already knows it: tell me about this one You preferred over me, why did You prefer him when You created me from fire and him from clay? On the second, introduced with 'it is said', nothing needs supplying: do You see this one You have honoured over me? I will surely do such and such to him. Read the first way, the boast opens as a complaint; read the second way, it opens as a threat.",
+            "bn": "এরপর কুরতুবী প্রশ্ন তোলেন, বাক্যটা কী না বলে রেখে দিয়েছে। দুটি উত্তর দেন তিনি। প্রথম মতে একটা অংশ উহ্য, কারণ শ্রোতা তা আগে থেকেই জানে। পুরো কথাটা হবে: যাকে আপনি আমার উপর প্রাধান্য দিলেন, তার ব্যাপারে আমাকে বলুন, আমাকে আগুন থেকে আর তাকে মাটি থেকে সৃষ্টি করার পরও কেন তাকে প্রাধান্য দিলেন? দ্বিতীয় মতটি তিনি আনেন 'বলা হয়েছে' কথাটি দিয়ে। এ মতে কিছুই উহ্য ধরার দরকার নেই: যাকে আপনি আমার উপর সম্মান দিলেন, তাকে দেখছেন তো? আমি তার সঙ্গে অবশ্যই এই এই করব। প্রথমভাবে পড়লে দম্ভের শুরু অভিযোগ দিয়ে, দ্বিতীয়ভাবে পড়লে হুমকি দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honoured Over Me, Iblis Says",
+          "bn": "'আমার উপর সম্মান', ইবলীসের নালিশ"
+        },
+        "p": [
+          {
+            "en": "Karramta 'alayya: You honoured him above me. At-Tabari spells out what Iblis meant: this one whom You honoured over me, so that You commanded me to prostrate to him, and he adds that the one meant is Adam. Al-Qurtubi and al-Baghawi both gloss karramta as faddaltahu, You preferred him. Al-Qurtubi also stops on the word itself: ikram, he says, is a comprehensive name for everything that is praised. The grievance, then, is not about one gift. It is about the standing Allah gave Adam.",
+            "bn": "কাররামতা আলাইয়্যা: আপনি তাকে আমার উপর সম্মান দিলেন। ইবলীস কী বোঝাতে চেয়েছে, তাবারী খুলে বলেন: এই সেই, যাকে আপনি আমার উপর সম্মান দিয়েছেন, আর তাকে সাজদা করার হুকুম দিয়েছেন আমাকে। তিনি জানিয়ে দেন, এখানে উদ্দেশ্য আদম। কুরতুবী ও বাগাভী দুজনেই কাররামতার অর্থ করেন ফাদ্দালতাহু, অর্থাৎ আপনি তাকে প্রাধান্য দিলেন। কুরতুবী শব্দটার উপর আলাদা করে থামেন। তাঁর কথায়, ইকরাম এমন এক ব্যাপক নাম, যার মধ্যে প্রশংসনীয় সবকিছু পড়ে। ক্ষোভটা তাই কোনো একটা দানকে ঘিরে নয়। ক্ষোভ আল্লাহ আদমকে যে মর্যাদা দিয়েছেন, তা নিয়ে।"
+          },
+          {
+            "en": "The others keep the same line in their own words. Al-Muyassar has 'this creature whom You distinguished over me'. Ibn Kathir paraphrases 'this one whom You ennobled and made great over me'. His abridged English places the verse in the story of Adam and Iblis, calls the enmity an ancient one dating from Adam's creation, and says Iblis spoke to his Lord with disbelief and insolence, while the Lord bore it patiently. The reasons Iblis gave for his own rank belong to 17:61; here the complaint is simply that another was raised.",
+            "bn": "বাকিরাও একই কথা বলেন নিজের ভাষায়। মুয়াসসারে আছে: এই সৃষ্টি, যাকে আপনি আমার উপর আলাদা মর্যাদা দিলেন। ইবন কাসীরের ভাষ্য: এই লোক, যাকে আপনি আমার উপর সম্মানিত ও বড় করলেন। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ আয়াতটিকে রাখে আদম ও ইবলীসের কাহিনির ভেতরে। সেখানে বলা হয়, এ শত্রুতা পুরোনো, আদমের সৃষ্টির সময় থেকে চলে আসছে। ইবলীস তার রবের সঙ্গে কথা বলেছিল কুফরি আর ঔদ্ধত্য নিয়ে, আর রব তা ধৈর্যের সঙ্গে সয়ে গেছেন। নিজের শ্রেষ্ঠত্বের পক্ষে ইবলীস যে যুক্তি দিয়েছিল, তার আলোচনা ১৭:৬১-এর। এখানে নালিশ শুধু এটুকু যে আরেকজনকে উঁচু করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Respite Requested for Harm",
+          "bn": "ক্ষতির জন্য অবকাশ প্রার্থনা"
+        },
+        "p": [
+          {
+            "en": "La-in akhkhartani ila yawm al-qiyamah: if You delay me until the Day of Resurrection. At-Tabari reads the clause as an oath. The enemy of Allah swore, he says, and what he asked to have delayed was his own destruction: if You put off destroying me until the Day of Resurrection. Al-Baghawi glosses akhkhartani as amhaltani, You granted me respite; Ibn Kathir as anzartani, You gave me time; al-Muyassar as 'if You keep me alive until the Day of Resurrection'. The wording differs, but the request is the same.",
+            "bn": "লাইন আখখারতানি ইলা ইয়াওমিল কিয়ামাহ: আপনি যদি আমাকে কিয়ামতের দিন পর্যন্ত অবকাশ দেন। তাবারী বাক্যটিকে কসম হিসেবে পড়েন। তাঁর কথায়, আল্লাহর শত্রু কসম খেয়েছিল, আর সে পিছিয়ে দিতে বলেছিল নিজের ধ্বংসকে: আমাকে ধ্বংস করাটা যদি কিয়ামতের দিন পর্যন্ত পিছিয়ে দেন। বাগাভী আখখারতানির অর্থ করেন আমহালতানি, আপনি আমাকে অবকাশ দিলেন। ইবন কাসীর করেন আনযারতানি, আপনি আমাকে সময় দিলেন। মুয়াসসারে আছে: আপনি যদি আমাকে কিয়ামতের দিন পর্যন্ত জীবিত রাখেন। শব্দ আলাদা, চাওয়া একটাই।"
+          },
+          {
+            "en": "What stands out is what the respite is for. A request for more time could be a request to make amends. This one is joined, in the same sentence, to a promise of harm, and the verb that follows carries the heavy nun of emphasis: la-ahtanikanna, I will surely take hold. The verse holds no word of regret. The answer in 17:63 opens with a single command, idhhab, go, and the verses after it set the limits of what he may do. Those limits belong to their own verses; here the request stands as he spoke it.",
+            "bn": "চোখে পড়ার মতো বিষয় হলো, অবকাশটা সে চাইছে কীসের জন্য। বাড়তি সময় চাওয়া হতে পারত ভুল শোধরানোর জন্য। কিন্তু এ চাওয়া একই বাক্যে জুড়ে আছে ক্ষতির প্রতিজ্ঞার সঙ্গে। পরের ক্রিয়াটিতে আছে জোর বোঝানোর ভারী নূন: লাআহতানিকান্না, আমি অবশ্যই কবজা করে নেব। আয়াতে অনুশোচনার একটি শব্দও নেই। ১৭:৬৩ আয়াতের জবাব শুরু হয় একটিমাত্র হুকুমে, ইযহাব, চলে যাও। তার পরের আয়াতগুলো ঠিক করে দেয় সে কতদূর যেতে পারবে। সে সীমার আলোচনা সেই আয়াতগুলোর। এখানে চাওয়াটা রয়ে যায় সে যেভাবে বলেছিল, ঠিক সেভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mastery, Encircling, Misleading",
+          "bn": "দখল, বেষ্টন, পথভ্রষ্টতা"
+        },
+        "p": [
+          {
+            "en": "The key word is la-ahtanikanna, and the early glosses of it differ in wording. Ibn 'Abbas, in the report of 'Ali ibn Abi Talhah, says: I will surely gain mastery over them, la-astawliyanna; al-Qurtubi notes that al-Farra' said the same. Mujahid says: I will surely encompass them, la-ahtawiyannahum. Ibn Zayd says: I will surely lead them astray. At-Tabari gives all three with their chains of narration, and Ibn Kathir and al-Qurtubi repeat them, both opening with Ibn 'Abbas.",
+            "bn": "মূল শব্দটি লাআহতানিকান্না, আর পূর্বসূরিদের ব্যাখ্যায় এর শব্দরূপ আলাদা আলাদা। আলী ইবন আবী তালহার বর্ণনায় ইবন আব্বাস (রাঃ) বলেন: লাআসতাওলিয়ান্না, আমি অবশ্যই তাদের উপর আধিপত্য কায়েম করব। কুরতুবী জানান, ফাররাও একই কথা বলেছেন। মুজাহিদ বলেন: লাআহতাওয়িয়ান্নাহুম, আমি অবশ্যই তাদের ঘিরে ফেলব। ইবন যায়দ বলেন: আমি অবশ্যই তাদের পথভ্রষ্ট করব। তাবারী তিনটি ব্যাখ্যাই সনদসহ উল্লেখ করেন। ইবন কাসীর ও কুরতুবীও সেগুলো আনেন, দুজনেই শুরু করেন ইবন আব্বাস (রাঃ)-এর কথা দিয়ে।"
+          },
+          {
+            "en": "At-Tabari does not set these against each other. His own gloss joins three verbs: I will gain mastery over them, I will uproot them, I will draw them away. Then he explains why the early authorities agree: these words, though they differ, are close in meaning, because mastering and encompassing are one meaning, and if he masters them he has misled them. Ibn Kathir says simply that all of them are close, and paraphrases the whole: if You give me time, I will lead his descendants astray, all but a few of them.",
+            "bn": "তাবারী এগুলোকে একটার বিপরীতে আরেকটা দাঁড় করান না। তাঁর নিজের ব্যাখ্যায় তিনটি ক্রিয়া একসঙ্গে: আমি তাদের উপর আধিপত্য কায়েম করব, তাদের সমূলে উপড়ে ফেলব, তাদের নিজের দিকে টেনে নেব। তারপর তিনি বুঝিয়ে দেন, পূর্বসূরিরা কেন একমত। শব্দগুলো আলাদা হলেও অর্থে কাছাকাছি। কারণ আধিপত্য আর বেষ্টন একই অর্থ বহন করে, আর কারও উপর আধিপত্য পেলেই সে তাকে পথভ্রষ্ট করে ফেলেছে। ইবন কাসীর সংক্ষেপে বলেন, সবগুলোই কাছাকাছি। পুরো আয়াতের ভাব তিনি এভাবে বলেন: আমাকে সময় দিলে অল্প কজন ছাড়া তার বংশধরদের আমি পথভ্রষ্ট করব।"
+          },
+          {
+            "en": "Al-Qurtubi also calls the meaning close and draws it to a point: I will uproot his descendants by seduction and leading astray, and sweep them away. As-Sa'di and al-Baghawi use the same uprooting verb, with misleading named as the means; al-Muyassar has mastery 'by seduction and corruption'. Ma'arif al-Qur'an, citing al-Qurtubi, gives the range in English: to exterminate or uproot something, or to subdue and overpower it completely. Wherever a gloss names the means, it is never force. It is seduction and misguidance.",
+            "bn": "কুরতুবীও অর্থকে কাছাকাছি বলেন এবং এক বিন্দুতে নিয়ে আসেন: প্রলোভন আর পথভ্রষ্টতা দিয়ে আমি তার বংশধরদের সমূলে উপড়ে ফেলব, ভাসিয়ে নিয়ে যাব। সা'দী ও বাগাভী একই 'উপড়ে ফেলা' ক্রিয়া ব্যবহার করেন, আর উপায় হিসেবে বলেন পথভ্রষ্ট করার কথা। মুয়াসসারে আছে, প্রলোভন আর বিপর্যয় ছড়িয়ে দখল নেওয়া। মাআরিফুল কুরআন কুরতুবীর বরাতে ইংরেজিতে অর্থের পরিধি জানায়: কোনো কিছুকে নির্মূল করা বা উপড়ে ফেলা, অথবা পুরোপুরি বশে এনে কাবু করা। যে ব্যাখ্যাতেই উপায়ের নাম আছে, সেখানে তা কখনো জোর-জবরদস্তি নয়। তা হলো প্রলোভন আর পথভ্রষ্ট করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Locusts and a Halter Rope",
+          "bn": "পঙ্গপাল আর লাগামের দড়ি"
+        },
+        "p": [
+          {
+            "en": "Where does the word come from? Al-Qurtubi and al-Baghawi report two origins. The first is a saying of the Arabs: ihtanaka al-jarad al-zar', said of locusts when they consume a crop entirely. The second comes from the bridle. Al-Qurtubi cites hanaktu al-faras, said when you put the halter rope in a horse's mouth, and says ihtanakahu is the same. Al-Baghawi has hanaka al-dabbah, said when one ties a rope under an animal's lower jaw to lead it. On that sense the oath means: I will lead them however I please.",
+            "bn": "শব্দটা এল কোথা থেকে? কুরতুবী ও বাগাভী দুটি উৎসের কথা বলেন। প্রথমটি আরবদের একটি কথা: ইহতানাকাল জারাদুয যার', পঙ্গপাল যখন পুরো ফসল খেয়ে সাফ করে ফেলে, তখন এভাবে বলা হয়। দ্বিতীয়টি এসেছে লাগাম থেকে। কুরতুবী উল্লেখ করেন হানাকতুল ফারাস, যখন ঘোড়ার মুখে লাগামের দড়ি পরানো হয়, আর বলেন ইহতানাকাহুও একই অর্থে। বাগাভীর কথায় হানাকাদ দাব্বাহ, যখন পশুর নিচের চোয়ালে দড়ি বেঁধে তাকে টেনে নেওয়া হয়। এ অর্থে কসমের মানে দাঁড়ায়: আমি তাদের যেদিকে খুশি টেনে নিয়ে যাব।"
+          },
+          {
+            "en": "Al-Qurtubi then joins the two. The first view, he says, is close to the second, because the locust comes upon the crop only with its jaw, the hanak. One picture is a field stripped bare, the other an animal on a lead, and both pass through the same jaw. At-Tabari adds a sense from ordinary usage: it is said that a man ihtanaka what another had of wealth, knowledge or anything else. A note in the printed edition of his tafsir gives Abu 'Ubaydah's gloss: he took all of it and left nothing behind.",
+            "bn": "এরপর কুরতুবী দুটি উৎসকে মিলিয়ে দেন। তাঁর কথায়, প্রথম মতটি দ্বিতীয়টির কাছাকাছি, কারণ পঙ্গপাল ফসলের উপর চড়াও হয় চোয়াল দিয়েই, আর চোয়ালকেই বলে হানাক। একটা ছবি সাফ হয়ে যাওয়া খেতের, আরেকটা দড়িতে বাঁধা পশুর, আর দুটোরই পথ চোয়াল। তাবারী সাধারণ ব্যবহার থেকে আরেকটি অর্থ যোগ করেন। বলা হয়, অমুক অমুকের সম্পদ, জ্ঞান বা অন্য যা কিছু ছিল, তা ইহতানাকা করল। তাবারীর তাফসীরের মুদ্রিত সংস্করণের এক টীকায় আছে আবু উবাইদার ব্যাখ্যা: সে সবটুকু নিয়ে নিল, কিছুই বাকি রাখল না।"
+          },
+          {
+            "en": "At-Tabari and al-Qurtubi both bring a few lines of rajaz verse as a witness. In at-Tabari's wording: we complain to You of a year that has ruined us, hardship upon hardship, and weakened us; it has stripped (ihtanakat) our wealth and flayed it (our translation). Al-Qurtubi's lines open in the singular, I complain to You, and end on another form of the same final verb. In both, a year of drought acts like the locust: it takes everything and leaves bare ground. That is the word Iblis chose for what he meant to do.",
+            "bn": "তাবারী ও কুরতুবী দুজনেই সাক্ষী হিসেবে রাজায ছন্দের কয়েকটি চরণ আনেন। তাবারীর পাঠে: আমরা আপনার কাছে নালিশ জানাই এমন এক বছরের, যা আমাদের সর্বনাশ করেছে, কষ্টের উপর কষ্ট চাপিয়ে দুর্বল করে দিয়েছে, আমাদের সম্পদ সাফ করে (ইহতানাকাত) চামড়া ছাড়িয়ে নিয়েছে (আমাদের অনুবাদ)। কুরতুবীর চরণ শুরু হয় একবচনে, আমি আপনার কাছে নালিশ জানাই, আর শেষ হয় একই শেষ ক্রিয়ার অন্য একটি রূপে। দুই পাঠেই খরার বছরটা যেন পঙ্গপাল: সব খেয়ে নেয়, পড়ে থাকে খালি মাটি। ইবলীস তার মতলব বোঝাতে বেছে নিয়েছিল এই শব্দটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Few Outside His Reach",
+          "bn": "নাগালের বাইরের অল্প কজন"
+        },
+        "p": [
+          {
+            "en": "Illa qalila: except a few. Al-Qurtubi and al-Baghawi say the few are the protected ones, those Allah Himself excepted when He said, in 15:42, that over His servants Iblis has no authority. Al-Muyassar names them by their quality: the sincere among them in faith, and they are few. The same assurance returns two verses later, in 17:65. So the exception in the oath is not a favour Iblis grants anyone. It is a limit he names himself, and the Qur'an has already drawn it.",
+            "bn": "ইল্লা কালীলা: অল্প কজন ছাড়া। কুরতুবী ও বাগাভী বলেন, এই অল্প কজন হলেন সুরক্ষিত বান্দারা। ১৫:৪২ আয়াতে আল্লাহ নিজেই তাঁদের আলাদা করে বলেছেন, তাঁর বান্দাদের উপর ইবলীসের কোনো ক্ষমতা নেই। মুয়াসসার তাঁদের চেনায় গুণ দিয়ে: ঈমানে যারা খাঁটি, আর তাঁরা সংখ্যায় অল্প। একই আশ্বাস ফিরে আসে দুই আয়াত পরে, ১৭:৬৫ আয়াতে। কাজেই কসমের এই ব্যতিক্রম কারও প্রতি ইবলীসের দয়া নয়। এ এক সীমা, যার কথা সে নিজের মুখেই বলে, আর কুরআন সে সীমা আগেই টেনে দিয়েছে।"
+          },
+          {
+            "en": "How could Iblis know there would be a few, or that the rest would follow him? As-Sa'di says only that the wicked one knew some of them were bound to oppose him and disobey him. Al-Qurtubi lists three explanations. He said it as a guess, as Allah says in 34:20 that Iblis found his assumption about them true. Or he knew from human nature that desire is built into people. Or he built on the angels' question in 2:30, whether Allah would place on earth one who would cause corruption in it.",
+            "bn": "ইবলীস কীভাবে জানল যে অল্প কজন থাকবে, আর বাকিরা তার পেছনে চলবে? সা'দী শুধু এটুকু বলেন যে খবিস জানত, তাদের মধ্যে কেউ কেউ অবশ্যই তার শত্রুতা করবে আর তার অবাধ্য হবে। কুরতুবী তিনটি ব্যাখ্যা দেন। এক, সে কথাটা বলেছিল অনুমানে, যেমন আল্লাহ ৩৪:২০ আয়াতে বলেছেন, তাদের ব্যাপারে ইবলীস তার ধারণা সত্য পেয়েছিল। দুই, মানুষের স্বভাব থেকে সে জানত যে তাদের ভেতরে কামনা গেঁথে দেওয়া আছে। তিন, সে ভরসা করেছিল ২:৩০ আয়াতে ফেরেশতাদের প্রশ্নের উপর: আল্লাহ কি পৃথিবীতে এমন একজনকে রাখবেন, যে সেখানে বিপর্যয় ঘটাবে?"
+          },
+          {
+            "en": "Al-Qurtubi also reports from al-Hasan that Iblis assumed this because he had whispered to Adam and, in al-Hasan's words, found no firm resolve in him. That is al-Hasan's account of how Iblis reasoned, relayed by al-Qurtubi, and this article adds nothing to it about Adam (AS). What the explanations share is that the boast rested on a guess or an inference about people, not on certainty. The few named in his own oath show that he never claimed all of them.",
+            "bn": "কুরতুবী আল-হাসান থেকেও বর্ণনা করেন: ইবলীস এমন ধারণা করেছিল, কারণ সে আদমকে কুমন্ত্রণা দিয়েছিল, আর আল-হাসানের ভাষায়, তাঁর মধ্যে দৃঢ় সংকল্প পায়নি। এ হলো ইবলীস কীভাবে হিসাব কষেছিল, তা নিয়ে আল-হাসানের ব্যাখ্যা, যা কুরতুবী বর্ণনা করেছেন। আদম (আঃ) সম্পর্কে এ লেখা এর সঙ্গে নিজে থেকে কিছু যোগ করে না। সব ব্যাখ্যার মিল এক জায়গায়: দম্ভটার ভিত্তি ছিল মানুষ সম্পর্কে অনুমান বা আন্দাজ, নিশ্চিত জ্ঞান নয়। তার নিজের কসমে উল্লেখ করা অল্প কজনই দেখিয়ে দেয়, সবাইকে নিয়ে নেওয়ার দাবি সে কখনো করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Enemy's Boast, Not a Ruling",
+          "bn": "শত্রুর দম্ভ, কোনো রায় নয়"
+        },
+        "p": [
+          {
+            "en": "Some cautions follow from the verse's own shape. These are the words of Iblis, reported by the Qur'an; they show his intent, not a fact about any person. 'His descendants' here means Adam's descendants as a whole, the many he hoped to take, and the verse names no group among them. It gives no licence to call any living person or community one of those he has mastered, and it says nothing about who today is among the few. That judgment belongs to Allah alone.",
+            "bn": "আয়াতের গঠন থেকেই কয়েকটি সতর্কতা বেরিয়ে আসে। এগুলো ইবলীসের কথা, কুরআন তা বর্ণনা করেছে মাত্র। এতে প্রকাশ পায় তার মতলব, কোনো মানুষ সম্পর্কে কোনো তথ্য নয়। এখানে 'তার বংশধর' মানে গোটা আদম সন্তান, যাদের বেশির ভাগকে সে কবজা করার আশা করেছিল। আয়াত তাদের মধ্যে কোনো দলের নাম নেয় না। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়কে তার কবজায় পড়া লোকদের একজন বলে দাগানোর কোনো অনুমতি এ আয়াত দেয় না। আজ কে সেই অল্প কজনের মধ্যে আছে, সে ব্যাপারেও কিছু বলে না। সে বিচার শুধু আল্লাহর।"
+          },
+          {
+            "en": "None of the tafsirs read for this verse attaches a hadith to it, and none reports an occasion of revelation; the verse simply stands in its place in the story, between the refusal of 17:61 and the reply that follows. Nor is the boast the last word. The next verse answers it with 'go', and 17:65 states that over Allah's servants he has no authority. The surah sets the enemy's oath and Allah's limit on it within a few lines of each other, so that neither is read alone.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, আর কোনোটিতেই নাযিলের প্রেক্ষাপটের বর্ণনা নেই। আয়াতটি কাহিনির ভেতরে নিজের জায়গায় দাঁড়িয়ে আছে, ১৭:৬১ আয়াতের অস্বীকৃতি আর পরের জবাবের মাঝখানে। দম্ভটাও শেষ কথা নয়। পরের আয়াত তার জবাব দেয় 'চলে যাও' বলে, আর ১৭:৬৫ আয়াত জানিয়ে দেয়, আল্লাহর বান্দাদের উপর তার কোনো ক্ষমতা নেই। সূরাটি শত্রুর কসম আর তার উপর আল্লাহর টেনে দেওয়া সীমাকে রেখেছে কয়েক লাইনের ব্যবধানে, যাতে কোনোটাকেই আলাদা করে পড়া না হয়।"
+          },
+          {
+            "en": "For the reader the verse works as a briefing. It tells you what the enemy asked for, which was time; what he means to do with it, which is to take hold, uproot and lead by the jaw; and his means, which is misguidance rather than force. It also tells you he expected to fail with some. The halter image is worth keeping: a led animal walks on its own legs and still goes wherever the rope goes. The work the verse leaves a believer is to notice the rope, and to keep asking to be among the few.",
+            "bn": "পাঠকের জন্য আয়াতটি যেন শত্রু সম্পর্কে এক গোপন খবর। এতে জানা যায়, শত্রু কী চেয়েছিল: সময়। সে সময় দিয়ে কী করতে চায়: কবজা করা, উপড়ে ফেলা, চোয়ালে দড়ি বেঁধে টেনে নেওয়া। আর তার হাতিয়ার কী: জোর নয়, পথভ্রষ্ট করা। এটাও জানা যায়, কারও কারও বেলায় সে ব্যর্থ হবে বলে নিজেই ধরে নিয়েছিল। লাগামের ছবিটা মনে রাখার মতো। দড়িতে বাঁধা পশু নিজের পায়েই হাঁটে, তবু যায় দড়ি যেদিকে টানে। মুমিনের কাজ তাই দড়িটাকে চিনে ফেলা, আর বারবার চাওয়া যেন সে সেই অল্প কজনের মধ্যে থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "17:64": {
     "sections": [
       {

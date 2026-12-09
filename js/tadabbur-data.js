@@ -47195,6 +47195,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whatever carries you towards your livelihood is driven for you by your Lord's mercy: seek His bounty, and remember whose bounty it is.",
     "lessonBn": "রোজগারের পথে যা কিছু আপনাকে বয়ে নিয়ে যায়, আপনার রব নিজের রহমতে তা আপনার জন্য চালিয়ে নেন। তাঁর অনুগ্রহ খুঁজুন, আর মনে রাখুন সে অনুগ্রহ কার।"
+  },
+  "17:62": {
+    "reflectionEn": "Having refused to bow, Iblis does not turn back. He points at Adam and asks: do You see this one You have honoured above me? Then he asks for time, not forgiveness, and spends the request on a threat: delay me until the Day of Resurrection and I will take hold of his descendants, all but a few. The delay he wants is a delay in which to do harm. His boast tells me who is aiming at me and how far he hopes to reach. It also tells me where his reach stops, because even in his own oath a few slip his grip. The question for me is not whether he is trying. It is which side of his exception I am living on today.",
+    "reflectionBn": "সাজদা করতে অস্বীকার করার পরও ইবলীস ফিরে আসে না। সে আদমের দিকে ইশারা করে বলে: দেখছেন তো, একে আপনি আমার উপর সম্মান দিলেন? তারপর সে সময় চায়, ক্ষমা নয়। আর সেই চাওয়াটাও খরচ করে হুমকিতে: কিয়ামত পর্যন্ত আমাকে অবকাশ দিলে অল্প কজন ছাড়া তার বংশধরদের আমি কবজা করে নেব। যে অবকাশ সে চায়, তা ক্ষতি করার অবকাশ। তার এই দম্ভ আমাকে জানিয়ে দেয়, কে আমাকে নিশানা করছে, আর কত দূর পৌঁছানোর আশা রাখে। এটাও জানিয়ে দেয়, তার নাগাল কোথায় থামে। কারণ তার নিজের কসমেই অল্প কজন তার মুঠো থেকে ফসকে যায়। আমার প্রশ্ন তাই এ নয় যে সে চেষ্টা করছে কি না। প্রশ্ন হলো, আজ আমি তার ব্যতিক্রমের কোন পাশে বাস করছি।",
+    "pointsEn": [
+      "When I am corrected, do I ask for time to change, or for time to keep doing what I was already doing?",
+      "Whose honour do I quietly resent because it seems to have been given over my head?",
+      "Where in my day am I being led like an animal on a halter, walking freely yet going wherever the rope pulls?",
+      "What would it take, this week, for me to be counted among the few he could not take hold of?",
+      "Do I hear his boast as a warning to myself, or as a verdict I am ready to pass on other people?"
+    ],
+    "pointsBn": [
+      "কেউ আমার ভুল ধরিয়ে দিলে আমি কি বদলানোর জন্য সময় চাই, নাকি যা করছিলাম তা চালিয়ে যাওয়ার জন্য?",
+      "কার সম্মান দেখে আমি মনে মনে জ্বলি, শুধু এই ভেবে যে সেটা আমার মাথার উপর দিয়ে তাকে দেওয়া হয়েছে?",
+      "দিনের কোন জায়গায় আমাকে লাগাম-পরা পশুর মতো টেনে নেওয়া হচ্ছে, যেখানে আমি ভাবছি নিজের ইচ্ছায় হাঁটছি, অথচ যাচ্ছি দড়ির টানে?",
+      "এ সপ্তাহে কী করলে আমি সেই অল্প কজনের মধ্যে গণ্য হতে পারি, যাদের সে কবজা করতে পারেনি?",
+      "তার দম্ভকে আমি কি নিজের জন্য সতর্কবাণী হিসেবে শুনি, নাকি অন্যদের উপর রায় দেওয়ার হাতিয়ার বানাই?"
+    ],
+    "lessonEn": "Iblis asked for time only to mislead; use the time you are given to stay among the few he cannot master, and never treat his boast as a verdict on others.",
+    "lessonBn": "ইবলীস সময় চেয়েছিল শুধু পথভ্রষ্ট করার জন্য। আপনাকে যে সময় দেওয়া হয়েছে, তা কাজে লাগান সেই অল্প কজনের মধ্যে থাকতে, যাদের সে কবজা করতে পারে না। আর তার দম্ভকে কখনো অন্যদের উপর রায় বানাবেন না।"
   }
 };
 
