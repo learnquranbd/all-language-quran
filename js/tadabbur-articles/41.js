@@ -4115,6 +4115,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "41:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "Favour In, Face Away",
+          "bn": "নিয়ামত এল, মুখ ফিরল"
+        },
+        "p": [
+          {
+            "en": "Wa idha an'amna 'ala al-insani a'rada wa na'a bi-janibihi, wa idha massahu al-sharru fa-dhu du'a'in 'arid: and when We bestow favour on man, he turns away and draws himself aside, and when evil touches him, he is full of broad supplication. It is 13 Arabic words in two sentences, each opening with idha, when. The passage began in 41:49 with a man who never tires of asking for good, and 41:50 gave the words he speaks once relief arrives. This verse gives his posture.",
+            "bn": "ওয়া ইযা আনআমনা আলাল ইনসানি আ'রাদা ওয়া নাআ বিজানিবিহী, ওয়া ইযা মাসসাহুশ শাররু ফাযু দু'আইন আরীদ: আমি যখন মানুষকে নিয়ামত দিই, সে মুখ ফিরিয়ে নেয় আর পাশ কাটিয়ে দূরে সরে যায়; আর মন্দ যখন তাকে ছোঁয়, তখন সে লম্বা-চওড়া দু'আয় মেতে ওঠে। আরবিতে মোট ১৩টি শব্দ, দুটি বাক্য, আর দুটিই শুরু হয়েছে ইযা দিয়ে, মানে যখন। প্রসঙ্গের শুরু ৪১:৪৯ আয়াতে, যেখানে মানুষ কল্যাণ চাইতে চাইতে কখনো ক্লান্ত হয় না। ৪১:৫০ আয়াত শুনিয়েছে স্বস্তি ফিরে পাওয়ার পর তার মুখের কথা। এ আয়াত দেখায় তার ভঙ্গি।"
+          },
+          {
+            "en": "What is the favour? Al-Muyassar and as-Sa'di answer alike: health, or provision, or the like. At-Tabari draws it out: We lift the harm that was on him, provide him wealth and room to live, and grant him a sound body and wellbeing. The evil that touches him is glossed just as plainly. As-Sa'di says sickness, or poverty, or the like; Ibn Kathir says hardship, al-shidda; al-Qurtubi says whatever he dislikes, al-makruh. These are the ordinary turns of a life, the ones every reader has lived through.",
+            "bn": "নিয়ামত বলতে কী বোঝানো হয়েছে? মুয়াসসার আর সা'দী একই উত্তর দেন: সুস্থতা, রিযিক, বা এ ধরনের কিছু। তাবারী আরেকটু খুলে বলেন: তার উপর যে কষ্ট ছিল তা সরিয়ে দিই, তাকে সচ্ছলতা আর প্রশস্ততা দিই, শরীরের সুস্থতা আর নিরাপদ জীবন দান করি। যে মন্দ তাকে ছোঁয়, তার ব্যাখ্যাও তেমনি সাদামাটা। সা'দী বলেন রোগ, বা অভাব, বা এ জাতীয় কিছু। ইবন কাসীর বলেন কঠিন অবস্থা, আশ-শিদ্দাহ। কুরতুবী বলেন যা সে অপছন্দ করে, আল-মাকরূহ। এগুলো জীবনের চেনা ওঠানামা, প্রত্যেক পাঠক যার ভেতর দিয়ে গেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Names in One Report",
+          "bn": "এক বর্ণনায় তিনটি নাম"
+        },
+        "p": [
+          {
+            "en": "Who is al-insan here? At-Tabari's paraphrase answers at once: when We bestow favour on the disbeliever. Al-Qurtubi opens the same way, saying the verse means the disbeliever, and then adds a report from Ibn 'Abbas that he gives without a chain: the verse means 'Utba ibn Rabi'a, Shayba ibn Rabi'a and Umayya ibn Khalaf, who turned away from Islam and kept themselves far from it. Ma'arif al-Qur'an likewise reads the verse as a statement of the nature of an infidel.",
+            "bn": "এখানে আল-ইনসান, অর্থাৎ মানুষ, বলতে কে? তাবারীর ব্যাখ্যা সঙ্গে সঙ্গেই উত্তর দেয়: আমি যখন কাফিরকে নিয়ামত দিই। কুরতুবীও শুরু করেন একইভাবে, এখানে উদ্দেশ্য কাফির। তারপর তিনি ইবন আব্বাস (রাঃ)-এর বর্ণনা যোগ করেন, কোনো সনদ ছাড়াই: আয়াতে বোঝানো হয়েছে উতবা ইবন রাবীআ, শাইবা ইবন রাবীআ আর উমাইয়া ইবন খালাফকে, যারা ইসলাম থেকে মুখ ফিরিয়েছিল আর তা থেকে দূরে সরে ছিল। মাআরিফুল কুরআনও আয়াতটিকে পড়ে কাফিরের স্বভাবের বর্ণনা হিসেবে।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di keep the verse's own word, man, and do nothing to narrow it. As-Sa'di closes with a sentence that widens it: no patience in hardship and no thanks in ease, except for whoever Allah guides and favours. On that reading the verse describes a pull found in people at large, and the way out of it is itself a favour from Allah. The commentaries read here do not argue the point against each other. The article keeps both readings and settles neither.",
+            "bn": "মুয়াসসার আর সা'দী আয়াতের নিজের শব্দটাই রেখে দেন, মানুষ, আর তার পরিধি ছোট করেন না। সা'দী শেষ করেন এমন বাক্যে, যা পরিধিটা আরও বাড়িয়ে দেয়: বিপদে ধৈর্য নেই, সুখে শোকর নেই, তবে আল্লাহ যাকে হিদায়াত দেন আর অনুগ্রহ করেন, সে ছাড়া। এ পাঠে আয়াতটি মানুষের সাধারণ এক ঝোঁকের কথা বলে, আর সেখান থেকে বেরোনোর পথটাও আল্লাহরই দান। এখানে পড়া তাফসীরগুলো এ নিয়ে পরস্পরের সঙ্গে তর্কে যায় না। এ প্রবন্ধও দুটি পাঠই রাখছে, কোনোটির পক্ষে রায় দিচ্ছে না।"
+          },
+          {
+            "en": "Something must be said plainly about the three names. They describe three men of that time, named in a report that al-Qurtubi relays without a chain. The verse describes what it describes. It licenses nothing against any tribe, any descendant of those men, or any living person or community, and gives no one leave to point at a neighbour as the man of this verse. Reading it as a portrait of someone else is the easiest way to avoid reading it at all.",
+            "bn": "তিনটি নাম নিয়ে কথাটা সোজাসুজি বলা দরকার। এরা সে যুগের তিনজন মানুষ, যাদের নাম এসেছে এমন বর্ণনায়, যা কুরতুবী সনদ ছাড়া উল্লেখ করেছেন। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। কোনো গোত্র, ওই লোকদের কোনো বংশধর, কিংবা জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। প্রতিবেশীর দিকে আঙুল তুলে তাকে এ আয়াতের মানুষ বলার অধিকারও কারও নেই। আয়াতটিকে অন্যের ছবি বানিয়ে পড়া আসলে তা না পড়ার সবচেয়ে সহজ উপায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Face Turned Aside",
+          "bn": "ফিরিয়ে নেওয়া মুখ"
+        },
+        "p": [
+          {
+            "en": "A'rada: he turned away. As-Suddi, in at-Tabari's chain, pictures it: he turned his face aside, sadda bi-wajhihi. At-Tabari names what was turned from: what We called him to, obedience to Him, and he shied away from it. Ibn Kathir gives the same movement a further layer: he turned from obedience and was too proud to submit to the commands of Allah, and he sets beside it 51:39, fa-tawalla bi-ruknihi, said of Pharaoh. In Ibn 'Abbas's report in al-Qurtubi, the three men turn away from Islam.",
+            "bn": "আ'রাদা: সে মুখ ফিরিয়ে নিল। তাবারীর সনদে সুদ্দী ছবিটা এঁকে দেন: সে চেহারা ঘুরিয়ে নিল, সাদ্দা বিওয়াজহিহী। কী থেকে মুখ ফেরাল, তাবারী তা বলে দেন: আমি তাকে যেদিকে ডেকেছিলাম, তাঁর আনুগত্যের দিকে, সেখান থেকে সে সরে গেল। ইবন কাসীর এর সঙ্গে আরেকটি স্তর যোগ করেন: সে আনুগত্য থেকে মুখ ফিরিয়েছে, আর আল্লাহর হুকুম মেনে নিতে অহংকার করেছে। এর পাশে তিনি রাখেন ৫১:৩৯ আয়াত, ফাতাওয়াল্লা বিরুকনিহী, যা ফেরাউন সম্পর্কে বলা। কুরতুবীতে ইবন আব্বাস (রাঃ)-এর বর্ণনায় ওই তিনজন মুখ ফেরায় ইসলাম থেকে।"
+          },
+          {
+            "en": "As-Sa'di puts two objects after the verb: he turns away from his Lord, and from thanking Him. On at-Tabari's and Ibn Kathir's wording the man turns from a command; on as-Sa'di's he turns from a Giver, and from the thanks the gift should have drawn out of him. Ma'arif al-Qur'an describes how it happens: the man becomes so absorbed in wealth, honour and peace, and so intoxicated by them, that he moves even further from the true Benefactor, while his pride and heedlessness grow.",
+            "bn": "সা'দী ক্রিয়াটির পরে দুটি জিনিস বসান: সে মুখ ফেরায় তার রব থেকে, আর তাঁর শোকর থেকে। তাবারী ও ইবন কাসীরের ভাষায় মানুষটি মুখ ফেরায় হুকুম থেকে। সা'দীর ভাষায় সে মুখ ফেরায় দাতার কাছ থেকে, আর সেই শোকর থেকে, দান পেয়ে যা তার মুখে আসার কথা ছিল। কীভাবে এমন হয়, মাআরিফুল কুরআন তা বলে: সম্পদ, সম্মান আর শান্তিতে সে এমন ডুবে যায়, এমন মাতাল হয়ে পড়ে যে আসল অনুগ্রহদাতা থেকে আরও দূরে সরে যায়, আর তার অহংকার ও উদাসীনতা বাড়তেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Holding the Side Aloof",
+          "bn": "পাশ ফিরিয়ে দূরে"
+        },
+        "p": [
+          {
+            "en": "Wa na'a bi-janibihi: and he draws off with his side. As-Suddi glosses na'a as taba'ada, he moved away, and at-Tabari reads bi-janibihi as bi-nahiyatihi, with his side: he drew far from answering what We called him to. Al-Qurtubi gives two senses. First, he rose above submitting to the truth and was arrogant towards the prophets of Allah; then, introduced with it was said, simply that he drew far. Al-Muyassar keeps the first sense. As-Sa'di names its inner cause: he held his side aloof out of self-admiration and pride.",
+            "bn": "ওয়া নাআ বিজানিবিহী: আর সে নিজের পাশ নিয়ে দূরে সরে যায়। সুদ্দী নাআ শব্দের অর্থ করেন তাবাআদা, দূরে সরে গেল। তাবারী বিজানিবিহী বোঝান বিনাহিয়াতিহী দিয়ে, অর্থাৎ নিজের পাশ নিয়ে: আমি যেদিকে ডেকেছিলাম, তাতে সাড়া দেওয়া থেকে সে দূরে সরে গেল। কুরতুবী দুটি অর্থ দেন। প্রথমটি হলো, সত্যের সামনে মাথা নোয়ানোর ঊর্ধ্বে সে নিজেকে তুলে ধরল, আর আল্লাহর নবীদের সঙ্গে অহংকার দেখাল। তারপর 'বলা হয়েছে' বলে আনেন সাদামাটা অর্থটি: সে দূরে সরে গেল। মুয়াসসার প্রথম অর্থটিই রাখেন। সা'দী এর ভেতরের কারণটা বলে দেন: আত্মমুগ্ধতা আর অহংকারে সে নিজের পাশ উঁচু করে দূরে সরিয়ে রাখে।"
+          },
+          {
+            "en": "Al-Qurtubi then sets out the word's family. Na'aytuhu and na'aytu 'anhu both mean I drew away from him; an'aytuhu fa-nta'a, I put him far and he went far; tana'aw, they drew apart; and al-munta'a is the distant place. For that last word he quotes a line of an-Nabigha: For you are like the night that will overtake me, even if I imagined the distance from you to be wide (our translation). He cites it for the word alone, though the line carries its own picture: a distance that seemed wide and did not hold.",
+            "bn": "এরপর কুরতুবী শব্দটির পরিবার সাজিয়ে দেখান। নাআইতুহু আর নাআইতু আনহু, দুটোরই অর্থ আমি তার কাছ থেকে দূরে সরে গেলাম। আনআইতুহু ফানতাআ: আমি তাকে দূরে সরালাম, সে দূরে চলে গেল। তানাআও: তারা পরস্পর থেকে দূরে সরে গেল। আর আল-মুনতাআ মানে দূরের জায়গা। শেষ শব্দটির জন্য তিনি নাবিগার একটি চরণ আনেন: তুমি তো সেই রাতের মতো, যে আমাকে ধরে ফেলবেই, যদিও ভেবেছিলাম তোমার থেকে সরে যাওয়ার জায়গা অনেক বিস্তৃত (আমাদের অনুবাদ)। চরণটি তিনি আনেন শুধু শব্দটির জন্য। তবু চরণটির নিজেরও একটা ছবি আছে: যে দূরত্ব বিশাল মনে হয়েছিল, তা শেষ পর্যন্ত টেকেনি।"
+          },
+          {
+            "en": "Al-Qurtubi also records a variant reading. Yazid ibn al-Qa'qa' read naa'a bi-janibihi, with the alif placed before the hamza, where the mushaf text has the hamza first. Al-Qurtubi allows two explanations: it may come from naa'a in the sense of rising up, or it may be the same word with the hamza shifted, keeping the first meaning. He weighs them no further, and the article leaves them as he does.",
+            "bn": "কুরতুবী একটি ভিন্ন কিরাআতও উল্লেখ করেন। ইয়াযীদ ইবনুল কা'কা' পড়েছেন না-আ বিজানিবিহী, হামযার আগে আলিফ রেখে, অথচ মুসহাফের লেখায় হামযা আগে। কুরতুবী দুটি ব্যাখ্যার সুযোগ রাখেন: হয়তো শব্দটি না-আ থেকে এসেছে, যার অর্থ উঠে দাঁড়ানো; আবার হতে পারে এটি একই শব্দ, শুধু হামযার জায়গা বদলেছে, অর্থ প্রথমটিই। তিনি এর বেশি বিচার করেন না, এ প্রবন্ধও বিষয়টি সেভাবেই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer Measured in Breadth",
+          "bn": "প্রস্থে মাপা দু'আ"
+        },
+        "p": [
+          {
+            "en": "Fa-dhu du'a'in 'arid: then he is a man of broad prayer. The word 'arid shares its root with a'rada, the turning away at the start of the verse, and the idiom at-Tabari cites uses that very verb. As-Suddi, in his chain, says 'arid means much. That, at-Tabari adds, is how people talk: they say a man lengthened his prayer when he prayed a great deal, and in the same way, a'rada du'a'ahu, he broadened it. The verb that turned the man's face from his Lord now measures how much he says to Him.",
+            "bn": "ফাযু দু'আইন আরীদ: তখন সে চওড়া দু'আর মানুষ। আরীদ শব্দের ধাতু আর আয়াতের শুরুর আ'রাদা, মানে মুখ ফেরানো, একই ধাতু থেকে। তাবারী যে বাগধারা উদ্ধৃত করেন, তাতেও ঠিক ওই ক্রিয়াটিই আছে। তাবারীর সনদে সুদ্দী বলেন, আরীদ মানে অনেক। তাবারী যোগ করেন, মানুষ এভাবেই কথা বলে: কেউ বেশি বেশি দু'আ করলে বলে, অমুক দু'আ লম্বা করেছে। আর একইভাবে বলে, আ'রাদা দু'আআহু, সে দু'আ চওড়া করেছে। যে ক্রিয়া মানুষটির মুখ রব থেকে ফিরিয়ে দিয়েছিল, সেটাই এখন মাপছে রবের কাছে সে কত কথা বলে।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi give the general rule: the Arabs use length and breadth for abundance, so people say a man lengthened his speech and broadened his prayer, meaning he did a great deal of it. As-Sa'di agrees on the sense and adds a cause: very much indeed, because he has no patience. Ma'arif al-Qur'an reaches length by another path, since what is wider is also longer, and points to 3:133, where Paradise is described by its breadth.",
+            "bn": "বাগাভী আর কুরতুবী সাধারণ নিয়মটা বলে দেন: আধিক্য বোঝাতে আরবরা দৈর্ঘ্য আর প্রস্থ দুটোই ব্যবহার করে। তাই বলা হয়, অমুক কথা লম্বা করেছে, দু'আ চওড়া করেছে, মানে অনেক বেশি করেছে। সা'দী অর্থে একমত, সঙ্গে কারণও জুড়ে দেন: খুবই বেশি, কারণ তার ধৈর্য নেই। মাআরিফুল কুরআন দৈর্ঘ্যে পৌঁছায় অন্য পথে, কারণ যা বেশি চওড়া তা লম্বাও বেশি। সেখানে ইঙ্গিত করা হয়েছে ৩:১৩৩ আয়াতের দিকে, যেখানে জান্নাতের বর্ণনা এসেছে তার প্রস্থ দিয়ে।"
+          },
+          {
+            "en": "Two other readings give the prayer a particular colour. Ibn 'Abbas, in al-Qurtubi, glosses it as beseeching and crying for help, tadarru' wa istighatha. Ibn Kathir describes it more critically: he drags out his asking over one single thing. Broad speech, he explains, is long in its words and small in its meaning; its opposite is the concise, ma qalla wa dalla, little that says much. He points to 10:12 as a parallel. The commentators agree that the prayer is abundant, and differ on what the abundance is made of.",
+            "bn": "আরও দুটি পাঠ দু'আটিকে আলাদা রং দেয়। কুরতুবীতে ইবন আব্বাস (রাঃ) এর অর্থ করেন কাকুতি-মিনতি আর সাহায্যের আর্তি, তাদাররু ওয়া ইসতিগাসা। ইবন কাসীরের বর্ণনা বেশি সমালোচনামূলক: সে একটিমাত্র জিনিস নিয়ে চাওয়াটা টেনে লম্বা করে। তিনি বুঝিয়ে বলেন, চওড়া কথা হলো যার শব্দ লম্বা আর অর্থ কম। এর উল্টো হলো সংক্ষিপ্ত কথা, মা কাল্লা ওয়া দাল্লা: অল্প শব্দ, পূর্ণ অর্থ। সমান্তরাল দৃষ্টান্ত হিসেবে তিনি ১০:১২ আয়াতের দিকে ইঙ্গিত করেন। তাফসীরকারেরা একমত যে দু'আটি প্রচুর, মতভেদ শুধু এই প্রাচুর্য কী দিয়ে গড়া, তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is the Long Prayer Faulted?",
+          "bn": "লম্বা দু'আই কি দোষের?"
+        },
+        "p": [
+          {
+            "en": "Here a reader can go wrong. If broad prayer belongs to a blamed portrait, is long prayer itself to blame? Ma'arif al-Qur'an raises exactly this and answers no. Lengthy supplications in themselves, it says, are praiseworthy and desirable, and it refers, without giving numbers, to narrations in al-Bukhari and Muslim on the manners of supplication, in which beseeching tearfully and repeatedly is desirable. What is denounced, it says, is the mean disposition: pride when blessed, and in distress a wailing complaint told to people, where the aim is to lament rather than to supplicate.",
+            "bn": "এখানে পাঠক ভুল বুঝতে পারেন। চওড়া দু'আ যদি নিন্দিত ছবির অংশ হয়, তাহলে কি লম্বা দু'আ নিজেই দোষের? মাআরিফুল কুরআন ঠিক এ প্রশ্নটাই তোলে, আর উত্তর দেয়: না। তার ভাষায়, লম্বা দু'আ নিজে প্রশংসনীয় ও কাম্য। সেখানে দু'আর আদব নিয়ে বুখারী ও মুসলিমের বর্ণনার কথা বলা হয়েছে, কোনো নম্বর ছাড়া, যেখানে কেঁদে কেঁদে বারবার মিনতি করাকে কাম্য বলা হয়েছে। মাআরিফের মতে নিন্দা আসলে হীন স্বভাবের: নিয়ামত পেলে অহংকার, আর বিপদে পড়লে বিলাপ আর অভিযোগ, যা মানুষকে শুনিয়ে বেড়ানো হয়। তখন উদ্দেশ্য দু'আ নয়, নিজের দুর্ভাগ্য নিয়ে কান্না।"
+          },
+          {
+            "en": "The other commentators place the weight differently. Ibn Kathir's gloss puts it in the prayer as this man prays it: many words circling one need, with little meaning in them. As-Sa'di puts it in the impatience behind it. Al-Muyassar says the much prayer is that Allah remove his harm, so relief is its whole content. These are two emphases, the shape of the prayer and the state of the heart, and the commentaries read here leave both standing. None of them says that a long prayer, as such, is blamed.",
+            "bn": "অন্য তাফসীরকারেরা জোরটা দেন ভিন্ন জায়গায়। ইবন কাসীরের ব্যাখ্যায় সমস্যাটা দু'আর ভেতরেই, যেভাবে এই মানুষটি তা করে: একটিমাত্র প্রয়োজন ঘিরে অনেক শব্দ, অথচ অর্থ সামান্য। সা'দী সমস্যাটা দেখেন তার পেছনের অধৈর্যে। মুয়াসসার বলেন, এই প্রচুর দু'আর বিষয় হলো আল্লাহ যেন তার কষ্ট দূর করে দেন, অর্থাৎ পুরো দু'আটাই শুধু মুক্তি চাওয়া। জোর দুটি জায়গায়: দু'আর গড়নে, আর অন্তরের অবস্থায়। এখানে পড়া তাফসীরগুলো দুটিকেই রেখে দেয়। তাদের কেউই বলেন না যে লম্বা দু'আ নিজে নিন্দনীয়।"
+          },
+          {
+            "en": "No commentary read here attaches a hadith to this verse. A sound narration, not attached to it, shows the Prophet ﷺ himself pressing his Lord in a hard hour. In Sahih al-Bukhari (2915), Ibn 'Abbas reports that on the day of Badr, in a tent, he said, \"O Allah! I ask you the fulfillment of Your Covenant and Promise. O Allah! If You wish (to destroy the believers) You will never be worshipped after today.\" Abu Bakr caught him by the hand and said, \"This is sufficient, O Allah's Apostle! You have asked Allah pressingly.\"",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। তবে একটি সহীহ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়, দেখায় কঠিন মুহূর্তে নবী ﷺ নিজে কীভাবে নাছোড় হয়ে রবের কাছে চেয়েছেন। সহীহ বুখারীতে (২৯১৫) ইবন আব্বাস (রাঃ) বর্ণনা করেন, বদরের দিন একটি তাঁবুতে তিনি বলছিলেন: হে আল্লাহ, আমি তোমার অঙ্গীকার আর প্রতিশ্রুতির দোহাই দিয়ে চাইছি। হে আল্লাহ, তুমি যদি চাও, তবে আজকের পর আর তোমার ইবাদত হবে না (আমাদের অনুবাদ)। আবু বকর (রাঃ) তাঁর হাত ধরে বললেন: যথেষ্ট হয়েছে, হে আল্লাহর রাসূল, আপনি রবের কাছে পীড়াপীড়ি করে চেয়েছেন (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "He then went out reciting 54:45 and 54:46. Abu Bakr's Arabic is alhahta 'ala rabbika, you have pressed your Lord insistently. The narration says nothing about this verse, and no commentary here links them. It does show that pressing hard in prayer during a hard hour is something the Prophet ﷺ himself did. Whatever this verse faults, it is not that.",
+            "bn": "এরপর তিনি ৫৪:৪৫ ও ৫৪:৪৬ আয়াত পড়তে পড়তে বেরিয়ে আসেন। আবু বকর (রাঃ)-এর আরবি শব্দ ছিল আলহাহতা আলা রাব্বিকা, আপনি রবের কাছে নাছোড় হয়ে চেয়েছেন। বর্ণনাটি এ আয়াত নিয়ে কিছু বলে না, আর এখানে কোনো তাফসীরও দুটিকে মেলায়নি। তবে এটুকু পরিষ্কার: কঠিন সময়ে রবের কাছে নাছোড় হয়ে চাওয়া নবী ﷺ নিজে করেছেন। আয়াতটি যা-ই নিন্দা করুক, সেটা এই নাছোড় চাওয়া নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known in Trouble, Lost in Ease",
+          "bn": "বিপদে চেনা, সুখে ভোলা"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar sums the man up in a line: he knows his Lord in hardship, and does not know Him in ease. Al-Qurtubi ends his comment on the verse with nearly the same sentence, but gives it a subject: the disbeliever knows his Lord in affliction and not in ease. The two lines differ in that word alone, and it is the same difference met earlier over who al-insan is.",
+            "bn": "মুয়াসসার এক লাইনে মানুষটির সারকথা বলে দেন: বিপদে সে রবকে চেনে, সুখের দিনে চেনে না। কুরতুবীও আয়াতের আলোচনা শেষ করেন প্রায় একই বাক্যে, তবে শুরুতে বসিয়ে দেন কর্তা: কাফির বিপদে তার রবকে চেনে, সুখে চেনে না। দুটি বাক্যের তফাত শুধু ওই শব্দে। আর এ তফাত সেই একই, যা আল-ইনসান কে, এ প্রশ্নে আগেই দেখা গেছে।"
+          },
+          {
+            "en": "A careful reader will meet a question here. In 41:49, when evil touches this man he is hopeless and despairing, ya'usun qanut; here, when evil touches him he prays at length. And 17:83 opens with this verse's very words and closes on despair instead: kana ya'usa. How do despair and abundant prayer belong to the same person? None of the commentaries read for this verse sets the two side by side or answers that, and the article will not invent an answer. It stays a question to bring back to the text.",
+            "bn": "মনোযোগী পাঠক এখানে একটা প্রশ্নে এসে থামবেন। ৪১:৪৯ আয়াতে মন্দ ছুঁলে এই মানুষ হতাশ, নিরাশ, ইয়াউসুন কানূত। আর এখানে মন্দ ছুঁলে সে লম্বা দু'আ করে। ১৭:৮৩ আয়াতও শুরু হয় হুবহু এ আয়াতের শব্দে, অথচ শেষ হয় হতাশায়: কানা ইয়াউসা। হতাশা আর প্রচুর দু'আ একই মানুষের মধ্যে কীভাবে থাকে? এ আয়াতের জন্য পড়া কোনো তাফসীর দুটিকে পাশাপাশি রেখে এর উত্তর দেয়নি, আর এ প্রবন্ধও নিজে থেকে উত্তর বানাবে না। প্রশ্নটা প্রশ্ন হয়েই থাকুক, পাঠক তা নিয়ে আবার আয়াতের কাছে ফিরবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks While It Is Well",
+          "bn": "ভালো দিনের শোকর"
+        },
+        "p": [
+          {
+            "en": "What, then, does the verse ask of its reader? Not to weigh anyone else's prayer. Someone praying at length and in tears in a hospital corridor may be doing exactly what Ma'arif calls praiseworthy, and no one sees the disposition behind another's words. The verse turns inward instead, and leaves a question: does my own remembrance of Allah keep a season, and has ease quietly become the time when He goes unmentioned?",
+            "bn": "তাহলে পাঠকের কাছে আয়াতটি কী চায়? অন্যের দু'আ মাপতে বসা নয়। হাসপাতালের বারান্দায় কেউ কেঁদে কেঁদে লম্বা দু'আ করছেন। তিনি হয়তো ঠিক তা-ই করছেন, যাকে মাআরিফ প্রশংসনীয় বলেছে। অন্যের কথার পেছনের স্বভাব কেউ দেখতে পায় না। আয়াতটি বরং ভেতরের দিকে ফেরে, আর একটা প্রশ্ন রেখে যায়: আল্লাহকে আমার স্মরণেরও কি একটা মৌসুম আছে? সুখের দিনগুলো কি চুপিসারে এমন সময় হয়ে গেছে, যখন তাঁর নাম মুখে আসে না?"
+          },
+          {
+            "en": "As-Sa'di's line already holds both failures, no patience in hardship and no thanks in ease, and its exception points the way out: whoever Allah guides and favours. Thanks in ease is asked for, like everything else. Then it is practised: thank Him for the recovery, the income, the quiet week, in the detail you used when asking. Keep praying after the trouble lifts, so that the long prayer of the hard hour is not your only one.",
+            "bn": "সা'দীর বাক্যে দুটি ব্যর্থতাই আছে, বিপদে ধৈর্য নেই আর সুখে শোকর নেই। আর তার ব্যতিক্রমটাই বেরোনোর পথ দেখায়: আল্লাহ যাকে হিদায়াত দেন আর অনুগ্রহ করেন। সুখের দিনের শোকরও আল্লাহর কাছে চেয়ে নিতে হয়, আর সবকিছুর মতোই। তারপর চর্চা: সুস্থ হয়ে ওঠা, আয়-রোজগার, নিরিবিলি একটা সপ্তাহ, এসবের জন্য তাঁর শোকর করুন ততটা খুঁটিনাটি দিয়ে, যতটা খুঁটিনাটি দিয়ে এগুলো চেয়েছিলেন। বিপদ কেটে গেলেও দু'আ চালিয়ে যান, যাতে কঠিন সময়ের লম্বা দু'আই আপনার একমাত্র দু'আ না হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "41:53": {
     "sections": [
       {

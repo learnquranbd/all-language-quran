@@ -53409,6 +53409,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's will does not excuse what He has forbidden: learn what He wants from His revelation, not from what He lets happen, and never use the decree to defend a wrong.",
     "lessonBn": "আল্লাহর ইচ্ছা তাঁর নিষেধ করা কাজের অজুহাত নয়। তিনি কী চান তা জানুন তাঁর ওহী থেকে, তিনি যা ঘটতে দেন তা থেকে নয়, আর কোনো অন্যায়ের পক্ষে তাকদীরকে ঢাল বানাবেন না।"
+  },
+  "41:51": {
+    "reflectionEn": "Two scenes, one person. In the first, a favour arrives: health, provision, a way out of trouble. He turns his face away and draws himself off to one side, as though the gift had come from nowhere and was owed no thanks. In the second, harm touches him, and at once he is all prayer, wide and long and urgent. The length of that prayer is not the problem; pressing one's Lord in a hard hour is no shame. The problem is that his prayer keeps a season. He knows his Lord when it hurts and loses Him when it heals. So I ask which scene I am standing in today, and whether I am speaking to my Lord in it.",
+    "reflectionBn": "দৃশ্য দুটি, মানুষ একজনই। প্রথম দৃশ্যে নিয়ামত আসে: সুস্থতা, রিযিক, বিপদ থেকে বেরোনোর পথ। সে মুখ ফিরিয়ে নেয়, পাশ কাটিয়ে দূরে সরে যায়, যেন দানটা কোথাও থেকে আসেনি আর কারও শোকর তার উপর পাওনা নেই। দ্বিতীয় দৃশ্যে বিপদ তাকে ছোঁয়, আর সঙ্গে সঙ্গে সে দু'আয় ডুবে যায়। লম্বা, চওড়া, ব্যাকুল দু'আ। দু'আ লম্বা হওয়াটা দোষ নয়। কঠিন সময়ে রবের কাছে নাছোড়ভাবে চাইতে লজ্জার কিছু নেই। দোষ হলো, তার দু'আর একটা মৌসুম আছে। ব্যথা পেলে সে রবকে চেনে, সেরে উঠলে আর চেনে না। তাই নিজেকে জিজ্ঞেস করি: আজ আমি কোন দৃশ্যে দাঁড়িয়ে আছি, আর সেখানে কি আমি আমার রবের সঙ্গে কথা বলছি?",
+    "pointsEn": [
+      "What favour am I living inside right now that I have stopped noticing, and so stopped thanking Allah for?",
+      "When something went right for me this month, did I thank Allah as specifically as I asked Him while it was going wrong?",
+      "Once a trouble passes, do my prayers go quiet, or do they carry on as thanks?",
+      "When I pray at length in a hard hour, is my heart facing Allah, or mostly facing the hardship?",
+      "When I see someone else pray loudly in a crisis, do I judge their prayer, or look again at my own?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে কোন নিয়ামতের ভেতরে আমি বেঁচে আছি, যা চোখে পড়া বন্ধ হয়ে গেছে, আর তাই তার জন্য আল্লাহর শোকর করাও বন্ধ হয়ে গেছে?",
+      "এ মাসে কোনো কাজ ঠিকঠাক হয়ে গেলে আমি কি আল্লাহর শোকর ততটা খুলে বলেছি, কাজটা বিগড়ে যাওয়ার সময় যতটা খুলে তাঁর কাছে চেয়েছিলাম?",
+      "বিপদ কেটে গেলে আমার দু'আ কি থেমে যায়, নাকি শোকর হয়ে চলতে থাকে?",
+      "কঠিন সময়ে যখন লম্বা দু'আ করি, তখন আমার মন কি আল্লাহর দিকে ফেরানো থাকে, নাকি বেশিরভাগ সময় বিপদটার দিকেই?",
+      "অন্য কাউকে বিপদে পড়ে জোরে জোরে দু'আ করতে দেখলে আমি কি তার দু'আর বিচার করতে বসি, নাকি নিজের দু'আর দিকে আরেকবার তাকাই?"
+    ],
+    "lessonEn": "Remember Allah in ease as you do in hardship: thank Him when favour comes, and do not let your prayer wait for pain before it begins.",
+    "lessonBn": "কষ্টের সময় যেমন আল্লাহকে স্মরণ করেন, সুখের সময়ও তেমনি করুন: নিয়ামত এলে শোকর আদায় করুন, আর দু'আ শুরু করার জন্য বিপদের অপেক্ষায় থাকবেন না।"
   }
 };
 
