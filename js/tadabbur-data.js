@@ -44777,6 +44777,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Blame falls on those who could and chose not to. When you have the means, bring them forward, not an excuse, and never grow content to stay behind while you are able.",
     "lessonBn": "দোষ তাদের, যারা পারত অথচ যায়নি। সামর্থ্য থাকলে অজুহাত নয়, সামর্থ্যটাই সামনে আনুন, আর সক্ষম অবস্থায় পেছনে বসে থাকায় কখনো খুশি হবেন না।"
+  },
+  "9:36": {
+    "reflectionEn": "Before you were born, the year already had a shape: twelve months, written down on the day the heavens and the earth were made, and four of them set apart as sacred. People once shuffled those months to suit their wars, and the verse sets the count back where it was put. Then it says something about you: do not wrong yourselves in them. Wrong is never allowed, yet some days hold more weight, so a fault there sinks deeper and a good deed rises higher. Time is not a blank stretch to be bent around my plans. Which days have I been treating as ordinary, and what would change if I honoured them as they were made?",
+    "reflectionBn": "আপনার জন্মের অনেক আগেই বছরের একটা আকার ঠিক হয়ে আছে। বারো মাস, আসমান আর যমীন সৃষ্টির দিনেই লেখা, তার চারটি আলাদা করে সম্মানিত। একসময় মানুষ নিজেদের যুদ্ধের সুবিধামতো মাসগুলো আগে-পিছে করত। আয়াতটি গণনাটাকে আবার যেখানে রাখা হয়েছিল সেখানে ফিরিয়ে দেয়। তারপর কথাটা আসে আপনার দিকে: এগুলোর মধ্যে নিজেদের উপর যুলম করো না। যুলম কখনোই জায়েয নয়। তবু কিছু দিনের ওজন বেশি, সেখানে গুনাহ আরও গভীরে বসে, নেকিও আরও উঁচুতে ওঠে। সময় কোনো ফাঁকা জায়গা নয় যে আমার পরিকল্পনামতো বাঁকিয়ে নেব। কোন দিনগুলোকে আমি সাধারণ দিন বানিয়ে রেখেছি? যেভাবে সেগুলো বানানো হয়েছে সেভাবে সম্মান করলে আমার কী বদলাত?",
+    "pointsEn": [
+      "Do I know which four months are sacred, and did the last one pass me by without my noticing it?",
+      "Is there a wrong I excuse because it is small, without asking when and where I am doing it?",
+      "Where have I moved a fixed limit to suit my own plans, and then told myself it was still the same limit?",
+      "When I am at odds with someone, does my care for doing right grow weaker or stronger?",
+      "What one act of obedience could I set aside for the next sacred month, so that it carries into the months after it?"
+    ],
+    "pointsBn": [
+      "চারটি সম্মানিত মাস কোনগুলো, আমি কি জানি? শেষটা কি আমার চোখের সামনে দিয়ে নিঃশব্দে চলে গেল?",
+      "এমন কোনো অন্যায় কি আছে যাকে ছোট বলে ছেড়ে দিই, কখন আর কোথায় করছি সে প্রশ্ন না তুলেই?",
+      "কোথায় আমি নিজের সুবিধামতো একটা নির্ধারিত সীমা সরিয়ে দিয়েছি, আর নিজেকে বুঝিয়েছি সীমাটা আগের মতোই আছে?",
+      "কারও সঙ্গে বিরোধ বাধলে ঠিক কাজের প্রতি আমার সতর্কতা কি কমে যায়, নাকি বাড়ে?",
+      "পরের সম্মানিত মাসের জন্য কোন একটা আমল আমি আলাদা করে রাখতে পারি, যাতে তার রেশ পরের মাসগুলোতেও থাকে?"
+    ],
+    "lessonEn": "Allah has given some times more weight than others; guard yourself most carefully in them, without ever treating wrong as allowed at other times.",
+    "lessonBn": "আল্লাহ কিছু সময়কে অন্য সময়ের চেয়ে বেশি ওজন দিয়েছেন। সেসব সময়ে নিজেকে সবচেয়ে বেশি সামলে রাখুন, তবে অন্য সময়ে অন্যায়কে কখনো জায়েয ভাববেন না।"
   }
 };
 

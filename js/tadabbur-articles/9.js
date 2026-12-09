@@ -2563,6 +2563,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "Twelve From the First Day",
+          "bn": "প্রথম দিন থেকেই বারো"
+        },
+        "p": [
+          {
+            "en": "The verse comes between the warning to hoarders (9:34 and 9:35) and the passage on the postponed month (9:37). Inna 'iddata sh-shuhuri 'inda llahi thna 'ashara shahran: the number of months with Allah is twelve. Al-Baghawi glosses 'idda as number. Al-Qurtubi and the Muyassar read 'inda llah as in Allah's ruling and in what is written in the Preserved Tablet; as-Sa'di reads it as in His decree. Mujahid, in at-Tabari, says the count was given so that the matter of the postponed month would be known.",
+            "bn": "আয়াতটির আগে সম্পদ জমাকারীদের প্রতি সতর্কবাণী (৯:৩৪ ও ৯:৩৫), পরে পিছিয়ে দেওয়া মাসের প্রসঙ্গ (৯:৩৭)। ইন্না ইদ্দাতাশ শুহূরি ইনদাল্লাহিসনা আশারা শাহরা: আল্লাহর কাছে মাস বারোটি। বাগাভী বলেন, ইদ্দা মানে সংখ্যা। কুরতুবী ও মুয়াসসারের ব্যাখ্যায় ইনদাল্লাহ মানে আল্লাহর বিধানে, আর লাওহে মাহফূজে যা লেখা আছে তাতে। সা'দী এর অর্থ করেন তাঁর ফয়সালা ও তাকদীরে। তাবারীর বর্ণনায় মুজাহিদ বলেন, সংখ্যাটা জানানো হয়েছে যাতে পিছিয়ে দেওয়া মাসের ব্যাপারটা ধরা পড়ে।"
+          },
+          {
+            "en": "Fi kitabi llah, in the Book of Allah, is the Preserved Tablet for al-Qurtubi and Ma'arif al-Qur'an; al-Baghawi gives Allah's ruling first and the Tablet as a second view, and as-Sa'di reads it as His decree over creation. Al-Qurtubi asks why the phrase follows 'inda llah, and answers that many things are said to be with Allah that are never said to be written in His Book. Yawma khalaqa s-samawati wa-l-ard: as-Sa'di says that on that day Allah set night and day running and divided their times into these twelve.",
+            "bn": "ফী কিতাবিল্লাহ, আল্লাহর কিতাবে। কুরতুবী ও মাআরিফুল কুরআনের মতে এটা লাওহে মাহফূজ। বাগাভী প্রথমে বলেন আল্লাহর বিধান, তারপর দ্বিতীয় মত হিসেবে লাওহের কথা আনেন। সা'দী একে পড়েন সৃষ্টির উপর তাঁর ফয়সালা হিসেবে। ইনদাল্লাহর পরে আবার এ শব্দগুচ্ছ কেন, কুরতুবী সে প্রশ্ন তোলেন। তাঁর জবাব: অনেক কিছুকেই বলা হয় আল্লাহর কাছে আছে, অথচ বলা হয় না যে তা তাঁর কিতাবে লেখা। ইয়াওমা খালাকাস সামাওয়াতি ওয়াল আরদ: সা'দী বলেন, সেদিনই আল্লাহ রাত আর দিনকে চালু করেন এবং তাদের সময়কে এই বারোটি মাসে ভাগ করে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Year Kept by the Moon",
+          "bn": "চাঁদ দেখে গোনা বছর"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi lists the twelve from al-Muharram to Dhu l-Hijja and says the verse means the lunar months, by which Muslims reckon their fasting, their Hajj, their festivals and their other affairs. A solar year, he notes, runs to 365 and a quarter days, while a lunar one usually comes to 354. Al-Qurtubi draws a ruling from this: acts of worship and other rulings hang on the months the Arabs knew, not on the Persian, Roman or Coptic months, whose lengths vary, some passing thirty days, while an Arab month never does.",
+            "bn": "বাগাভী মুহাররাম থেকে যুলহিজ্জা পর্যন্ত বারোটি মাসের নাম গুনে দেন। তিনি বলেন, আয়াতের উদ্দেশ্য চান্দ্র মাস। এ দিয়েই মুসলমানরা রোযা, হজ, ঈদ আর অন্য সব কাজের হিসাব রাখে। তাঁর হিসাবে সৌর বছর ৩৬৫ দিন আর এক দিনের চার ভাগের এক ভাগ, আর চান্দ্র বছর সাধারণত ৩৫৪ দিন। কুরতুবী এখান থেকে একটি বিধান বের করেন। ইবাদত ও অন্য বিধান ঝুলে থাকবে আরবদের চেনা মাসের উপর, পারসিক, রোমান বা কিবতী মাসের উপর নয়। ওসব মাসের দৈর্ঘ্য এক নয়, কোনোটা তিরিশ দিন ছাড়িয়ে যায়। আরবি মাস কখনো তিরিশ ছাড়ায় না।"
+          },
+          {
+            "en": "Dhalika d-dinu l-qayyim: that is the upright din. The word is read several ways. Al-Baghawi takes it as the straight reckoning, and al-Qurtubi as the correct count, fully kept. Al-Qurtubi also relays Ibn 'Abbas, through 'Ali ibn Abi Talha, reading it as the decree, Muqatil as the truth, and Ibn 'Atiyya, who prefers the word's best-known sense: the law and obedience. At-Tabari puts the contrast plainly. This count is Allah's upright religion, and not the postponing, which declared some months of the year lawful and others forbidden.",
+            "bn": "যালিকাদ দীনুল কাইয়িম: এটাই সঠিক দীন। দীন শব্দটি কয়েকভাবে পড়া হয়েছে। বাগাভী অর্থ করেন সোজা হিসাব, কুরতুবী অর্থ করেন নির্ভুল গণনা, পুরোপুরি রক্ষিত। কুরতুবী আরও কয়েকটি মত আনেন। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর মতে এর মানে ফয়সালা, মুকাতিলের মতে সত্য। ইবন আতিয়্যা শব্দটির সবচেয়ে প্রচলিত অর্থটাই বেছে নেন: শরীয়ত ও আনুগত্য। তাবারী বৈপরীত্যটা সোজা করে বলেন। এই গণনাই আল্লাহর সঠিক দীন। মাস পিছিয়ে দেওয়ার যে রীতি বছরের কোনো মাসকে হালাল আর কোনোটাকে হারাম বানাত, তা এ দীন নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three in a Row, One Alone",
+          "bn": "তিনটি পরপর, একটি আলাদা"
+        },
+        "p": [
+          {
+            "en": "Minha arba'atun hurum: of them, four are sacred. Al-Baghawi names them, Rajab, Dhu l-Qa'da, Dhu l-Hijja and al-Muharram, one standing alone and three in a row. Al-Bukhari records that Abu Bakra narrated: the Prophet ﷺ said, \"Time has come back to its original state which it had when Allah created the Heavens and the Earth; the year is twelve months, four of which are sacred. Three of them are in succession; Dhul-Qa'da, Dhul-Hijja and Al-Muharram, and (the fourth being) Rajab Mudar (named after the tribe of Mudar as they used to respect this month) which stands between Jumad (ath-thani) and Sha'ban.\" (Bukhari 4662)",
+            "bn": "মিনহা আরবাআতুন হুরুম: তার মধ্যে চারটি সম্মানিত। বাগাভী নামগুলো বলে দেন: রজব, যুলকা'দা, যুলহিজ্জা আর মুহাররাম। একটি আলাদা, তিনটি পরপর। বুখারী আবু বাকরা (রাঃ)-এর বর্ণনা এনেছেন। নবী ﷺ বলেন: \"সময় ঘুরে তার সেই অবস্থায় ফিরে এসেছে, যেমন ছিল আল্লাহ যেদিন আসমান ও যমীন সৃষ্টি করেছিলেন। বছরে মাস বারোটি, তার চারটি সম্মানিত। তিনটি পরপর: যুলকা'দা, যুলহিজ্জা ও মুহাররাম। আর মুদারের রজব, যা জুমাদা ও শা'বানের মাঝখানে।\" (আমাদের অনুবাদ) (বুখারী ৪৬৬২)"
+          },
+          {
+            "en": "Why Rajab of Mudar? Ibn Kathir explains that the tribe of Rabi'a took the sacred Rajab to be the month between Sha'ban and Shawwal, today's Ramadan, so the Prophet ﷺ named Mudar's Rajab to fix which one was meant. He also gives a reason for the pattern: Dhu l-Qa'da before the Hajj, when they sat back from fighting; Dhu l-Hijja for the rites; al-Muharram so pilgrims could reach their far lands safely; and Rajab in mid-year for those coming to visit the House. At-Tabari says that before Islam a man who met his father's killer in these months would leave him alone.",
+            "bn": "মুদারের রজব কেন? ইবন কাসীর বুঝিয়ে দেন, রাবীআ গোত্র সম্মানিত রজব বলতে বুঝত শা'বান আর শাওয়ালের মাঝের মাসটিকে, আজ যাকে আমরা রমযান বলি। তাই নবী ﷺ মুদারের রজবের নাম নিয়ে নির্দিষ্ট করে দেন কোন মাসের কথা হচ্ছে। এই বিন্যাসের একটা কারণও ইবন কাসীর দেন। হজের আগে যুলকা'দা, তখন তারা যুদ্ধ থেকে বসে থাকত। যুলহিজ্জা হজের আমলের জন্য। মুহাররাম, যাতে হাজীরা নিরাপদে দূর দেশে ফিরতে পারে। আর বছরের মাঝখানে রজব, যারা কা'বা যিয়ারতে আসে তাদের জন্য। তাবারী বলেন, ইসলামের আগে কেউ এ মাসগুলোতে বাবার হত্যাকারীকে সামনে পেলেও তাকে ছেড়ে দিত।"
+          },
+          {
+            "en": "In a report al-Bukhari records, Abu Raja' al-'Utaridi recalls that before Islam they called Rajab munassil al-asinna, the remover of spearheads, and pulled the iron from every spear and arrow. \"Time has come back\" is read two ways. Ibn Kathir takes it as confirming the months as Allah first set them; he reports commentators saying Abu Bakr's Hajj in the ninth year fell in Dhu l-Qa'da, and says that needs looking into. Ma'arif holds that the ninth year's Hajj fell in a month the old reckoning called Dhu l-Qa'da, and that in the tenth the true month and their count met.",
+            "bn": "বুখারীর একটি বর্ণনায় আবু রাজা আল-উতারিদী ইসলামের আগের দিনের কথা স্মরণ করেন। রজব এলে তারা মাসটিকে বলত মুনাসসিলুল আসিন্না, বর্শার ফলা খুলে ফেলার মাস। প্রতিটি বর্শা আর তীর থেকে তারা লোহা খুলে ফেলত। \"সময় ফিরে এসেছে\" কথাটি দুটি ভাবে বোঝা হয়েছে। ইবন কাসীরের মতে এর অর্থ, মাসগুলো আবার সেভাবেই স্থির হলো যেভাবে আল্লাহ শুরুতে সাজিয়েছিলেন। তিনি কিছু মুফাসসিরের কথা আনেন, যাঁরা বলেন নবম বছরে আবু বকর (রাঃ)-এর হজ পড়েছিল যুলকা'দায়। এ বিষয়ে তাঁর মন্তব্য: কথাটা খতিয়ে দেখার মতো। মাআরিফুল কুরআনের মতে নবম বছরের হজ পড়েছিল এমন এক মাসে, পুরোনো হিসাবে যাকে যুলকা'দা বলা হতো। আর দশম বছরে আসল মাস ও তাদের হিসাব এক হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In Them: Twelve or Four?",
+          "bn": "এগুলোতে: বারোটি, নাকি চারটি?"
+        },
+        "p": [
+          {
+            "en": "Fa-la tazlimu fihinna anfusakum: so do not wrong yourselves in them. At-Tabari explains: do not disobey Allah in them or make lawful what He has forbidden you, and so earn His anger for yourselves. Ibn Zayd, in his report, defines wrong as disobeying Allah and abandoning obedience to Him. The question is what fihinna, in them, refers to. Ibn 'Abbas, through 'Ali ibn Abi Talha, says: in all of them. Then Allah singled out four, made them sacred, magnified their sanctity, and made the sin in them greater and the good deed and its reward greater.",
+            "bn": "ফালা তাযলিমূ ফীহিন্না আনফুসাকুম: কাজেই এগুলোর মধ্যে নিজেদের উপর যুলম করো না। তাবারীর ব্যাখ্যা: এ সময়ে আল্লাহর নাফরমানি করো না, তিনি যা হারাম করেছেন তা হালাল করো না, তাহলে নিজেরাই নিজেদের জন্য তাঁর অসন্তুষ্টি কামাই করবে। তাবারীর আনা বর্ণনায় ইবন যায়দ বলেন, যুলম হলো গুনাহর কাজ করা আর আনুগত্য ছেড়ে দেওয়া। প্রশ্ন হলো, ফীহিন্না, এগুলোর মধ্যে, কোন মাসগুলোর কথা? আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন: সবগুলোতে। তারপর আল্লাহ চারটিকে আলাদা করে সম্মানিত করলেন, সেগুলোর মর্যাদা বাড়ালেন। সেখানে গুনাহকে করলেন আরও বড়, নেক আমল আর তার প্রতিদানকেও আরও বড়।"
+          },
+          {
+            "en": "Yusuf ibn Mihran also relays from Ibn 'Abbas, in all the months, and al-Qurtubi relays from Muhammad ibn al-Hanafiyya, in all of them. Qatada takes the four: wrong in the sacred months is a greater sin and burden than in the others, though wrong is grave in every state, but Allah makes great whatever of His command He wills. He lists what Allah chose: messengers from angels and from people, His remembrance from speech, the mosques from the earth, Ramadan and the sacred months, Friday, and Laylat al-Qadr. So honour what Allah has honoured. Al-Qurtubi says most of the interpreters read it this way.",
+            "bn": "ইউসুফ ইবন মিহরানও ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: সব মাসে। কুরতুবী মুহাম্মাদ ইবনুল হানাফিয়্যা থেকে আনেন: সবগুলোতে। কাতাদা ধরেন চারটি মাস। তাঁর কথা, সম্মানিত মাসে যুলম অন্য মাসের চেয়ে বড় গুনাহ, বড় বোঝা। যুলম সব অবস্থায়ই গুরুতর, তবে আল্লাহ নিজের বিষয়ের যেটাকে চান বড় করেন। তারপর তিনি গুনে দেন আল্লাহ কী কী বেছে নিয়েছেন। ফেরেশতা ও মানুষের মধ্য থেকে রসূল, কথার মধ্যে তাঁর যিকির, যমীনের মধ্যে মসজিদ, মাসের মধ্যে রমযান আর সম্মানিত মাসগুলো, দিনের মধ্যে জুমা, রাতের মধ্যে লাইলাতুল কদর। কাজেই আল্লাহ যাকে বড় করেছেন, তোমরাও তাকে বড় জানো। কুরতুবী বলেন, অধিকাংশ মুফাসসির এভাবেই পড়েছেন।"
+          },
+          {
+            "en": "A third reading ties the clause to the custom that 9:37 condemns. Ibn Ishaq says: do not make their forbidden lawful or their lawful forbidden, as the people of shirk did. Al-Hasan ibn Muhammad, in at-Tabari, says that wronging yourselves here is failing to hold the months as sacred as they are. On this reading, the wrong lies in reshuffling the calendar, not only in what is done inside it.",
+            "bn": "তৃতীয় মতে বাক্যটি জুড়ে আছে সেই প্রথার সঙ্গে, ৯:৩৭ যার নিন্দা করে। ইবন ইসহাক বলেন: এগুলোর হারামকে হালাল আর হালালকে হারাম বানিয়ো না, যেমন মুশরিকরা করত। তাবারীর বর্ণনায় হাসান ইবন মুহাম্মাদ বলেন, এখানে নিজের উপর যুলম মানে মাসগুলোর যতটুকু সম্মান প্রাপ্য, ততটুকু সম্মান না দেওয়া। এ মত অনুযায়ী যুলম কেবল মাসের ভেতরের কাজে নয়, খোদ পঞ্জিকা ওলটপালট করাতেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hunna Counts a Few",
+          "bn": "হুন্না গোনে অল্প সংখ্যা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari judges the soundest reading to be: do not wrong yourselves in the four months by treating what is forbidden in them as lawful, for Allah has magnified them. His reason is grammatical. Arabs refer back to a number from three to ten with the plural pronoun hunna, as in li-thalathi layalin khalawna, and above ten with the singular, as in li-thalatha 'ashrata khalat. Had the twelve been meant, the verse would say fiha. He grants that the other usage occurs in verse, but holds that Allah's speech is taken by its clearest, best-known usage. Al-Qurtubi gives the same rule.",
+            "bn": "তাবারীর বিচারে সবচেয়ে সঠিক ব্যাখ্যা হলো: চারটি মাসে সেগুলোর হারামকে হালাল বানিয়ে নিজেদের উপর যুলম করো না, কারণ আল্লাহ সেগুলোকে মহান করেছেন। তাঁর যুক্তি ব্যাকরণের। তিনটি থেকে দশটি পর্যন্ত জিনিসের দিকে ইঙ্গিত করতে আরবরা বহুবচনের সর্বনাম হুন্না ব্যবহার করে, যেমন লিসালাসি লায়ালিন খালাওনা। দশের বেশি হলে একবচন, যেমন লিসালাসা আশরাতা খালাত। বারোটি মাস বোঝানো হলে আয়াতে থাকত ফীহা। তিনি মানেন, কবিতায় অন্য ব্যবহারও পাওয়া যায়। তবু তাঁর মতে আল্লাহর কালামকে ধরতে হবে সবচেয়ে বিশুদ্ধ ও পরিচিত ব্যবহার দিয়ে। কুরতুবীও একই নিয়ম বলেন।"
+          },
+          {
+            "en": "Does that leave wrong permitted in the other eight? At-Tabari answers that it is forbidden at every time; Allah simply honoured these months above the rest and gave sin in them added weight, as He commands guarding all the prayers and then names the middle prayer (2:238) without excusing neglect of the others. Ibn Kathir also takes the four, and likens them to sins in the sacred land, which are multiplied (22:25). As-Sa'di keeps both readings open without choosing: the twelve as measures given to people to fill with obedience and gratitude, or the four with a prohibition added on top of the standing prohibition that never lapses.",
+            "bn": "তাহলে বাকি আটটি মাসে কি যুলম জায়েয? তাবারীর জবাব: না, যুলম সব সময়েই হারাম। আল্লাহ শুধু এ মাসগুলোকে অন্য মাসের উপর মর্যাদা দিয়েছেন, আর সেখানে গুনাহর ওজন বাড়িয়েছেন। যেমন তিনি সব নামায হেফাযত করতে বলেন, তারপর আলাদা করে মধ্যবর্তী নামাযের নাম নেন (২:২৩৮)। এতে অন্য নামাযে গাফিলতির ছাড় মেলে না। ইবন কাসীরও চারটি মাসই ধরেন, আর সেগুলোকে তুলনা করেন হারাম শরীফে করা গুনাহর সঙ্গে, যা বহুগুণ হয়ে যায় (২২:২৫)। সা'দী দুটি পাঠই খোলা রাখেন, কোনোটা বেছে নেন না। হয় বারোটি মাস, যা আল্লাহ মানুষকে দিয়েছেন আনুগত্য আর শোকর দিয়ে ভরিয়ে তোলার মাপকাঠি হিসেবে। নয়তো চারটি মাস, যেখানে সব সময়ের নিষেধের উপর আরেকটি নিষেধ যোগ হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sanctity Laid on Sanctity",
+          "bn": "মর্যাদার উপর মর্যাদা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the wrong two meanings: fighting in these months, a ban he holds was later lifted, or committing sins. On the second he reasons that when Allah honours a thing from one side it carries one sanctity, and from two or more sides its sanctity is multiplied, so the penalty for evil grows as the reward for good does. He points to 33:30. To anyone asking why some times outrank others, he replies that Allah singles out what He wills, and His wisdom is sometimes plain and sometimes hidden.",
+            "bn": "কুরতুবী এখানকার যুলমের দুটি অর্থ দেন। এক, এ মাসগুলোতে যুদ্ধ করা, যে নিষেধ তাঁর মতে পরে উঠে গেছে। দুই, গুনাহ করা। দ্বিতীয়টির পক্ষে তাঁর যুক্তি: আল্লাহ কোনো কিছুকে এক দিক থেকে সম্মান দিলে তার মর্যাদা একটি। দুই বা আরও বেশি দিক থেকে দিলে মর্যাদাও বহুগুণ হয়, তাই নেকির প্রতিদান যেমন বাড়ে, মন্দ কাজের শাস্তিও তেমনি বাড়ে। তিনি ৩৩:৩০ আয়াতের দিকে ইঙ্গিত করেন। কেউ যদি জিজ্ঞেস করে কিছু সময় কেন অন্য সময়ের চেয়ে বড়, তাঁর জবাব: আল্লাহ যাকে চান বেছে নেন। তাঁর হিকমত কখনো স্পষ্ট, কখনো গোপন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an relays al-Jassas from his Ahkam al-Qur'an: whoever gives himself to worship in these months is helped to keep it up in the rest of the year, and whoever works to stay clear of sin in them finds the other months easier. Ma'arif concludes that letting them pass unused is a real loss. Al-Qurtubi also records that jurists differ over whether blood-money for a killing in these months is made heavier.",
+            "bn": "মাআরিফুল কুরআন জাসসাসের আহকামুল কুরআন থেকে উদ্ধৃত করে: যে এ মাসগুলোতে ইবাদতে লেগে থাকে, বছরের বাকি সময়েও তা ধরে রাখার তাওফীক পায়। আর যে এ মাসগুলোতে গুনাহ থেকে বাঁচার চেষ্টা করে, অন্য মাসগুলোতে বাঁচা তার জন্য সহজ হয়ে যায়। মাআরিফের উপসংহার, এ মাসগুলো কাজে না লাগিয়ে পার করে দেওয়া সত্যিকারের ক্ষতি। কুরতুবী আরও উল্লেখ করেন, এ মাসগুলোতে হত্যার দিয়াত ভারী হবে কি না, তা নিয়ে ফকীহদের মতভেদ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is the Ban on Fighting Lifted?",
+          "bn": "যুদ্ধের নিষেধ কি উঠে গেছে?"
+        },
+        "p": [
+          {
+            "en": "Whether fighting in the sacred months is still barred divides the scholars. Al-Baghawi and al-Qurtubi name Qatada, 'Ata' al-Khurasani, az-Zuhri and Sufyan ath-Thawri for the view that the ban was abrogated; al-Baghawi says by wa-qatilu l-mushrikina kaffa, as though it said: in them and outside them. They point out that the Prophet ﷺ fought Hawazin at Hunayn and Thaqif at at-Ta'if, besieging them in Shawwal and part of Dhu l-Qa'da. On the other side, Ibn Jurayj reports that 'Ata' ibn Abi Rabah swore by Allah that raiding in the Haram or the sacred months is not lawful unless people are attacked there, and that this was never abrogated.",
+            "bn": "সম্মানিত মাসে যুদ্ধ এখনো নিষিদ্ধ কি না, এ নিয়ে আলিমদের মধ্যে মতভেদ আছে। বাগাভী ও কুরতুবী কাতাদা, আতা আল-খুরাসানী, যুহরী ও সুফইয়ান সাওরীর নাম নেন। তাঁদের মতে নিষেধটি মানসূখ হয়ে গেছে। বাগাভী বলেন, মানসূখ হয়েছে ওয়া কাতিলুল মুশরিকীনা কাফফাহ দিয়ে, যেন বলা হয়েছে: এ মাসগুলোতেও, বাইরেও। তাঁদের দলিল, নবী ﷺ হুনাইনে হাওয়াযিনের সঙ্গে আর তায়েফে সাকীফের সঙ্গে লড়েছেন, শাওয়াল আর যুলকা'দার কিছু অংশজুড়ে তাদের অবরোধ করে রেখেছেন। অন্য দিকে ইবন জুরাইজ জানান, আতা ইবন আবী রাবাহ আল্লাহর নামে কসম খেয়ে বলেছেন: হারাম শরীফে বা সম্মানিত মাসে হামলা করা জায়েয নয়, যদি না সেখানে আক্রমণ আসে। আর এ বিধান কখনো মানসূখ হয়নি।"
+          },
+          {
+            "en": "Al-Qurtubi calls the first view correct, on the strength of Hunayn and at-Ta'if. Ibn Kathir calls abrogation the better-known view, sets out the verses the other side relies on (5:2 and 2:194), and reads the siege of at-Ta'if as the continuation of a war that Hawazin had started: what is tolerated in carrying on, he says, is not tolerated in beginning. Ma'arif al-Qur'an holds that the ban on fighting was abrogated while the added reverence and devotion in these months remain. As-Sa'di lists both views without choosing.",
+            "bn": "কুরতুবী হুনাইন আর তায়েফের ঘটনার ভিত্তিতে প্রথম মতকেই সঠিক বলেন। ইবন কাসীর মানসূখ হওয়ার মতকে বেশি প্রসিদ্ধ বলেন। অন্য পক্ষ যে আয়াতগুলোর উপর দাঁড়ায় সেগুলোও তিনি তুলে ধরেন (৫:২ ও ২:১৯৪)। তায়েফের অবরোধকে তিনি দেখেন হাওয়াযিনের শুরু করা যুদ্ধের ধারাবাহিকতা হিসেবে। তাঁর কথায়, চালিয়ে যাওয়ার বেলায় যা ছাড় পায়, শুরু করার বেলায় তা পায় না। মাআরিফুল কুরআনের মতে যুদ্ধের নিষেধ মানসূখ হয়েছে, কিন্তু এ মাসগুলোর বাড়তি সম্মান আর ইবাদতের গুরুত্ব আজও বহাল। সা'দী দুটি মতই উল্লেখ করেন, কোনোটা বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kaffa, and Its Measure",
+          "bn": "কাফফাহ, আর তার মাপ"
+        },
+        "p": [
+          {
+            "en": "Wa-qatilu l-mushrikina kaffatan kama yuqatilunakum kaffa. Kaffa means all together. But all of whom? As-Sa'di's first reading: every kind of mushrik, none singled out, all taken as enemies as they took the believers. Ibn 'Abbas and Qatada, in at-Tabari, gloss it simply as together. At-Tabari reads it of the believers: fight united and not divided, as they fight you gathered; as-Suddi says, with your affair gathered.",
+            "bn": "ওয়া কাতিলুল মুশরিকীনা কাফফাতান কামা ইউকাতিলূনাকুম কাফফাহ। কাফফাহ মানে সবাই মিলে। কিন্তু কারা সবাই? সা'দীর প্রথম পাঠে: সব ধরনের মুশরিক, কাউকে আলাদা না করে, সবাইকে শত্রু ধরে, যেমন তারা মুমিনদের শত্রু বানিয়েছিল। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) ও কাতাদা শুধু বলেন: একসঙ্গে। তাবারী শব্দটিকে মুমিনদের সঙ্গে জুড়ে পড়েন: এক হয়ে লড়ো, বিভক্ত না হয়ে, যেমন তারা জোট বেঁধে তোমাদের সঙ্গে লড়ে। সুদ্দীর ভাষায়: তোমাদের বিষয়টি এক জায়গায় জড়ো রেখে।"
+          },
+          {
+            "en": "As-Sa'di's second reading makes every believer bound to march, a duty he says 9:122 abrogated. Al-Qurtubi relays some scholars who held the duty first fell on each person and was later made communal. Ibn 'Atiyya replies that nothing in the Prophet's ﷺ practice shows he ever obliged the whole community to march; the verse urges banding together and a united word, and is then bound by kama yuqatilunakum: our gathering is measured by theirs. Ibn Kathir offers two readings: a call to gather as they gather, or a permission to fight in a sacred month when they begin it (2:194 and 2:191).",
+            "bn": "সা'দীর দ্বিতীয় পাঠে প্রত্যেক মুমিনের উপর বের হওয়া ফরয হয়ে যায়। তিনি বলেন, এ বিধান ৯:১২২ দিয়ে মানসূখ হয়েছে। কুরতুবী কিছু আলিমের মত আনেন, যাঁদের মতে দায়িত্বটা প্রথমে ছিল প্রত্যেক ব্যক্তির উপর, পরে তা ফরযে কিফায়া হয়। ইবন আতিয়্যা এর জবাবে বলেন, নবী ﷺ কখনো গোটা উম্মাহকে একসঙ্গে বের হতে বাধ্য করেছেন, এমন কিছু তাঁর আমলে জানা যায় না। আয়াতটি উৎসাহ দেয় জোট বাঁধতে আর এক কথায় থাকতে। তারপর একে বেঁধে দেয় কামা ইউকাতিলূনাকুম দিয়ে: আমাদের জোট মাপা হবে তাদের জোট দিয়ে। ইবন কাসীর দুটি পাঠ দেন। হয় তারা যেমন জড়ো হয় তেমনি জড়ো হওয়ার ডাক, নয়তো তারা শুরু করলে সম্মানিত মাসেও লড়ার অনুমতি (২:১৯৪ ও ২:১৯১)।"
+          },
+          {
+            "en": "The clause addressed the believers of that time, facing mushrikun who, as as-Sa'di says, had taken them as enemies and spared them no harm. It describes that setting; it is no order to the reader and licenses nothing against any living person or community. The verse closes: Allah is with those who keep taqwa. At-Tabari says that whoever obeys Him has Allah with him, and nothing overcomes anyone whom Allah is with. As-Sa'di urges taqwa in private and in public, above all in fighting, because that is where a believer may drop it in dealing with an enemy.",
+            "bn": "এ বাক্যের সম্বোধন ছিল সে সময়ের মুমিনদের প্রতি। সা'দীর ভাষায়, মুশরিকরা তাঁদের শত্রু বানিয়ে নিয়েছিল, ক্ষতি করতে কোনো কসুর রাখেনি। আয়াতটি সেই পরিস্থিতির বর্ণনা দেয়। পাঠকের প্রতি এটা কোনো হুকুম নয়, আর আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। আয়াতের শেষ কথা: আল্লাহ মুত্তাকীদের সঙ্গে আছেন। তাবারী বলেন, যে তাঁর আনুগত্য করে আল্লাহ তার সঙ্গে থাকেন, আর আল্লাহ যার সঙ্গে, তাকে কিছুই হারাতে পারে না। সা'দী গোপনে ও প্রকাশ্যে তাকওয়া ধরে রাখতে বলেন, বিশেষ করে যুদ্ধের সময়। কারণ শত্রুর সঙ্গে আচরণে মুমিন সেখানেই তাকওয়া ছেড়ে দিতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "9:38": {
     "sections": [
       {
