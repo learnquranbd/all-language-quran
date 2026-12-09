@@ -46837,6 +46837,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Welcome every child Allah gives, and never let fear of what people will say decide how you treat the one placed in your care.",
     "lessonBn": "আল্লাহ যে সন্তানই দেন, তাকে খুশিমনে বরণ করুন। লোকে কী বলবে, সেই ভয় যেন কখনো ঠিক না করে আপনার দায়িত্বে থাকা মানুষটির সঙ্গে আপনি কেমন আচরণ করবেন।"
+  },
+  "16:41": {
+    "reflectionEn": "They had been hurt for their faith, and then they left: houses, kin, the streets they knew. The verse does not promise them back what they lost. It promises that Allah will settle them, here in this world, in something good, and then it says the reward of the Hereafter is greater. Two gifts, one they would see and one still unseen. The verse closes with a sigh: if only they knew. Whoever has let go of something for Allah's sake, a habit, a gain, a comfortable seat among the wrong company, stands somewhere inside this verse. What did I give up, and have I noticed what He put in its place? And do I still believe the larger reward lies ahead?",
+    "reflectionBn": "ঈমানের কারণে তাঁরা কষ্ট পেয়েছিলেন, তারপর বেরিয়ে পড়েছিলেন। ঘরবাড়ি, আত্মীয়স্বজন, চেনা পথঘাট সব পেছনে রেখে। যা হারিয়েছেন তা ফিরিয়ে দেওয়ার কথা আয়াতে নেই। আছে অন্য প্রতিশ্রুতি: আল্লাহ এই দুনিয়াতেই তাঁদের উত্তম জায়গায় থিতু করবেন। তারপর বলা হলো, আখেরাতের প্রতিদান আরও বড়। দুটি দান। একটি চোখে দেখা যাবে, অন্যটি এখনো আড়ালে। আয়াত শেষ হয় এক আক্ষেপে: হায়, তারা যদি জানত! আল্লাহর জন্য যে কিছু ছেড়েছে, হোক তা কোনো অভ্যাস, কোনো লাভ, কিংবা ভুল সঙ্গীদের মাঝে আরামের আসন, সে-ও এ আয়াতের ভেতরে কোথাও দাঁড়িয়ে আছে। আমি কী ছেড়েছি? তার জায়গায় তিনি কী দিয়েছেন, তা কি খেয়াল করেছি? আর বড় প্রতিদানটা যে এখনো সামনে, সে বিশ্বাস কি আমার মনে আজও বেঁচে আছে?",
+    "pointsEn": [
+      "What have I given up for Allah's sake, and have I ever counted what He gave me in its place?",
+      "When doing right has cost me something, do I talk about the loss more than about the good that followed?",
+      "Is there something wrong I keep holding on to only because letting go would cost me people's approval?",
+      "Do I measure Allah's promise only by what I can see in this world, or do I keep the reward of the Hereafter in view as well?",
+      "When someone is wronged for holding to what is right, do I stand beside them, or do I keep my distance?"
+    ],
+    "pointsBn": [
+      "আল্লাহর জন্য আমি কী ছেড়েছি? তার বদলে তিনি কী দিয়েছেন, কখনো কি তা গুনে দেখেছি?",
+      "সঠিক কাজ করতে গিয়ে কিছু হারালে আমি কি ক্ষতির কথাই বেশি বলি, পরে যে কল্যাণ এসেছে তার কথা কম?",
+      "এমন কোনো ভুল কি আঁকড়ে আছি, যা ছাড়লে মানুষের বাহবা হারাতে হবে, শুধু সেই ভয়ে?",
+      "আল্লাহর প্রতিশ্রুতি কি শুধু এই দুনিয়ায় যা চোখে দেখি তা দিয়েই মাপি, নাকি আখেরাতের প্রতিদানও চোখের সামনে রাখি?",
+      "সত্যের উপর অটল থাকার কারণে কারও উপর যখন অন্যায় হয়, আমি কি তার পাশে দাঁড়াই, নাকি দূরে সরে থাকি?"
+    ],
+    "lessonEn": "When you give up something for Allah, trust Him to give you good in its place in this world, and keep in view that the reward of the Hereafter is greater.",
+    "lessonBn": "আল্লাহর জন্য কিছু ছাড়লে ভরসা রাখুন, দুনিয়াতেই তিনি তার বদলে কল্যাণ দেবেন। আর মনে রাখুন, আখেরাতের প্রতিদান তার চেয়েও বড়।"
   }
 };
 

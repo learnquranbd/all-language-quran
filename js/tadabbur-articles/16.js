@@ -3303,6 +3303,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:41": {
+    "sections": [
+      {
+        "h": {
+          "en": "Following the Word 'Be'",
+          "bn": "‘হও’ বলার ঠিক পরে"
+        },
+        "p": [
+          {
+            "en": "The verses just before this one answer an oath. In 16:38 the deniers swear by Allah that He will not raise the dead; 16:39 gives the purpose of the raising, and 16:40 says that when Allah wills a thing, He says to it Be, and it is. Then the passage turns to another group of people: wa-lladhina hajaru fi llahi min ba'di ma zulimu, and those who emigrated in Allah after they had been wronged. To them the verse makes a promise with two parts, and it closes on a sigh.",
+            "bn": "এর ঠিক আগের আয়াতগুলো একটা কসমের জবাব দেয়। ১৬:৩৮ আয়াতে অস্বীকারকারীরা আল্লাহর নামে কসম খেয়ে বলে, যে মরে যায় তাকে তিনি আর ওঠাবেন না। ১৬:৩৯ আয়াত জানায় পুনরুত্থানের উদ্দেশ্য, আর ১৬:৪০ আয়াত বলে, আল্লাহ কোনো কিছু চাইলে শুধু বলেন ‘হও’, আর তা হয়ে যায়। এরপর কথা ঘুরে যায় অন্য একদল মানুষের দিকে: ওয়াল্লাযীনা হাজারূ ফিল্লাহি মিম বা‘দি মা যুলিমূ, আর যারা অত্যাচারিত হওয়ার পর আল্লাহর জন্য হিজরত করেছে। তাদের জন্য আয়াতে আছে দুই অংশের এক প্রতিশ্রুতি, আর শেষে এক আক্ষেপ।"
+          },
+          {
+            "en": "Read slowly, the verse falls into four parts. First a description: they left, they left in Allah, and they left after being wronged. Then the promise, lanubawwi'annahum fi d-dunya hasanatan, We will surely settle them in this world in good, a verb carrying the emphatic lam at its head and the doubled nun at its end. Then wa la-ajru l-akhirati akbar, and the reward of the Hereafter is greater. Last, law kanu ya'lamun, if only they knew. The commentators answer several of the questions these parts raise in different ways.",
+            "bn": "ধীরে পড়লে আয়াতটা চারটি ভাগে ভাগ হয়ে যায়। প্রথমে পরিচয়: তারা ঘর ছেড়েছে, আল্লাহর জন্য ছেড়েছে, আর ছেড়েছে অত্যাচারিত হওয়ার পর। তারপর প্রতিশ্রুতি: লানুবাওয়িআন্নাহুম ফিদ্দুনইয়া হাসানাহ, আমি অবশ্যই তাদের দুনিয়াতে উত্তম জায়গায় থিতু করব। ক্রিয়াটির শুরুতে আছে জোর বোঝানোর লাম, শেষে তাশদীদযুক্ত নূন। তারপর ওয়া লাআজরুল আখিরাতি আকবার, আর আখেরাতের প্রতিদান আরও বড়। শেষে লাও কানূ ইয়া‘লামূন, হায়, তারা যদি জানত! এই ভাগগুলো যে প্রশ্ন তোলে, তার কয়েকটির উত্তর তাফসীরকারেরা দেন ভিন্ন ভিন্নভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving Home in Allah",
+          "bn": "আল্লাহর জন্য ঘর ছাড়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses the emigrants as those who parted from their people, their houses and their homelands, out of enmity towards them in Allah over their disbelief, and went to others. Al-Qurtubi refers back to Surat an-Nisa' for the meaning of hijrah: leaving homelands, family and kin in Allah or in Allah's religion, and leaving evil deeds. He also records a view that fi here stands for li, so the phrase means for Allah. As-Sa'di reads it as in His way and seeking His pleasure.",
+            "bn": "তাবারীর ব্যাখ্যায় এই মুহাজিররা নিজেদের সম্প্রদায়, ঘরবাড়ি আর জন্মভূমি ছেড়ে অন্যদের কাছে চলে গিয়েছিলেন। কারণ, সম্প্রদায়ের কুফরের জন্য আল্লাহর খাতিরে তাদের সঙ্গে শত্রুতা জন্মেছিল। হিজরতের অর্থ জানতে কুরতুবী সূরা আন-নিসার আলোচনার দিকে ফিরিয়ে দেন: আল্লাহর জন্য বা আল্লাহর দ্বীনের জন্য দেশ, পরিবার আর আত্মীয়দের ছেড়ে যাওয়া, এবং গুনাহ ছেড়ে দেওয়া। তিনি একটি মতও উল্লেখ করেন যে এখানে ‘ফী’ শব্দটি ‘লি’-র অর্থে, অর্থাৎ আল্লাহর জন্য। সা'দী পড়েন এভাবে: তাঁর পথে, তাঁর সন্তুষ্টি খুঁজে।"
+          },
+          {
+            "en": "Min ba'di ma zulimu fixes the order: the wrong came first and the leaving second. At-Tabari explains it as after hateful things had been done to their persons for Allah's sake. Al-Qurtubi reads zulimu as they were tortured in Allah, and al-Baghawi as they were tortured and harmed in Allah. As-Sa'di names the means: harm and trial from their own people, who were pressing them to return to disbelief and shirk. So, he says, they left homelands and friends and moved away for the sake of obeying the Most Merciful.",
+            "bn": "মিম বা‘দি মা যুলিমূ কথাটা ক্রম ঠিক করে দেয়: আগে অন্যায়, পরে ঘর ছাড়া। তাবারী ব্যাখ্যা করেন, আল্লাহর খাতিরে তাদের নিজেদের উপর অপ্রিয় কষ্ট চাপানোর পরে। কুরতুবী ‘যুলিমূ’ পড়েন এই অর্থে যে আল্লাহর পথে তাদের শাস্তি দেওয়া হয়েছিল। বাগাভীর ভাষায়, আল্লাহর পথে তাদের শাস্তি আর কষ্ট দেওয়া হয়েছিল। সা'দী উপায়টাও বলে দেন: নিজেদের লোকেরাই তাদের কষ্ট দিত, পরীক্ষায় ফেলত, যাতে তারা কুফর আর শিরকে ফিরে যায়। তাই, তিনি বলেন, দয়াময়ের আনুগত্যের জন্য তারা দেশ আর বন্ধুদের ছেড়ে সরে গিয়েছিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an cites here a saying of the Prophet ﷺ that hijrah demolishes what came before it. The wording is in Sahih Muslim (121), inside 'Amr ibn al-'As's account of his acceptance of Islam, where he asked to be forgiven as his condition and the Prophet ﷺ replied: \"Are you not aware of the fact that Islam wipes out all the previous (misdeeds)? Verily migration wipes out all the previous (misdeeds), and verily the pilgrimage wipes out all the (previous) misdeeds.\" The report is general and not attached to this verse; none of the tafsirs read for it attaches a sound hadith.",
+            "bn": "মাআরিফুল কুরআন এখানে নবী ﷺ-এর একটি বাণী উল্লেখ করে যে হিজরত আগের সবকিছু ভেঙে দেয়। কথাটা আছে সহীহ মুসলিমে (১২১), আমর ইবনুল আস (রাঃ)-এর ইসলাম গ্রহণের বর্ণনার ভেতরে। তিনি শর্ত দিতে চেয়েছিলেন যে তাঁকে মাফ করা হবে। নবী ﷺ বললেন: “তুমি কি জানো না, ইসলাম তার আগের সবকিছু মুছে দেয়, হিজরত তার আগের সবকিছু মুছে দেয়, আর হজ তার আগের সবকিছু মুছে দেয়?” (আমাদের অনুবাদ)। বর্ণনাটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। এ আয়াতের জন্য পড়া কোনো তাফসীরই এর সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abyssinia, Makkah, or Abu Jandal",
+          "bn": "হাবশা, মক্কা, নাকি আবু জানদাল"
+        },
+        "p": [
+          {
+            "en": "Who first heard this promise as their own? Ibn Kathir says only that it may have come down about the emigrants to Abyssinia, whose people's harm in Makkah grew so severe that they left for Abyssinia to be able to worship their Lord. Among their nobles he names 'Uthman ibn 'Affan with his wife Ruqayyah, the daughter of the Messenger ﷺ, Ja'far ibn Abi Talib, the Messenger's cousin, and Abu Salamah ibn 'Abd al-Asad, in a company of close to eighty men and women.",
+            "bn": "এ প্রতিশ্রুতি প্রথম কারা নিজেদের বলে শুনেছিলেন? ইবন কাসীর শুধু এটুকু বলেন যে আয়াতটি হয়তো হাবশার মুহাজিরদের নিয়ে নাযিল হয়েছে। মক্কায় নিজেদের লোকের দেওয়া কষ্ট এত তীব্র হয়েছিল যে রবের ইবাদত করতে পারার জন্য তাঁরা হাবশায় চলে যান। তাঁদের বিশিষ্টদের মধ্যে তিনি নাম নেন উসমান ইবন আফফান (রাঃ)-এর, সঙ্গে তাঁর স্ত্রী রাসূলুল্লাহ ﷺ-এর কন্যা রুকাইয়া (রাঃ); রাসূলের চাচাতো ভাই জাফর ইবন আবী তালিব (রাঃ); আর আবু সালামা ইবন আবদিল আসাদ (রাঃ)। নারী-পুরুষ মিলিয়ে দলটি ছিল প্রায় আশি জনের।"
+          },
+          {
+            "en": "Qatadah, whom at-Tabari, al-Qurtubi and al-Baghawi all carry, gives a wider frame: these are the Companions of Muhammad ﷺ, wronged by the people of Makkah and driven from their homes until groups of them reached Abyssinia; then Allah settled them in Madinah, made it their abode of emigration, and gave them helpers from among the believers. A report from Ibn 'Abbas in at-Tabari describes them as people of Makkah who emigrated to the Messenger ﷺ after the idolaters had wronged them.",
+            "bn": "কাতাদা, যাঁর মত তাবারী, কুরতুবী ও বাগাভী তিনজনই এনেছেন, পরিসরটা বড় করে দেখেন। তাঁর মতে এঁরা মুহাম্মাদ ﷺ-এর সাহাবি। মক্কাবাসী তাঁদের উপর অন্যায় করেছিল, ঘর থেকে বের করে দিয়েছিল, শেষে তাঁদের কয়েক দল হাবশায় গিয়ে পৌঁছায়। তারপর আল্লাহ তাঁদের মদীনায় থিতু করেন, সেটাকে তাঁদের হিজরতের ঘর বানান, আর মুমিনদের মধ্য থেকে তাঁদের জন্য আনসার দেন। তাবারীতে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনায় তাঁরা হলেন মক্কার সেই লোকেরা, মুশরিকদের অন্যায়ের পর যারা রাসূল ﷺ-এর কাছে হিজরত করে এসেছিলেন।"
+          },
+          {
+            "en": "Other names attach to the verse as well. Al-Qurtubi relays from al-Kalbi that it came down about Suhayb, Bilal, Khabbab and 'Ammar, whom the Makkans tortured until they said what was wanted of them, and who emigrated to Madinah once released; al-Baghawi's list adds 'Abis, Jabr and Abu Jandal ibn Suhayl. Their ordeal, and the allowance for the coerced, belong to 16:106 and 16:110. At-Tabari carries from Dawud ibn Abi Hind that the passage, up to and upon their Lord they rely in 16:42, came down about Abu Jandal; al-Qurtubi gives that view as it is said.",
+            "bn": "আয়াতের সঙ্গে আরও কিছু নাম জুড়েছে। কুরতুবী কালবীর সূত্রে আনেন, আয়াতটি নাযিল হয়েছে সুহাইব, বিলাল, খাব্বাব ও আম্মার (রাঃ)-কে নিয়ে। মক্কাবাসী তাঁদের শাস্তি দিতে থাকে, যতক্ষণ না তাঁরা ওদের চাওয়া কথা মুখে আনেন। ছাড়া পাওয়ার পর তাঁরা মদীনায় হিজরত করেন। বাগাভীর তালিকায় আরও আছেন আবিস, জাবর আর আবু জানদাল ইবন সুহাইল। তাঁদের সেই পরীক্ষা আর বাধ্য হওয়া মানুষের ছাড়ের কথা ১৬:১০৬ ও ১৬:১১০ আয়াতের আলোচনায়। তাবারী দাউদ ইবন আবী হিন্দের সূত্রে আনেন, ১৬:৪২ আয়াতের ‘আর তারা তাদের রবের উপরই ভরসা করে’ পর্যন্ত অংশটি নাযিল হয়েছে আবু জানদালকে নিয়ে। কুরতুবী মতটি দেন ‘বলা হয়’ বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Place to Alight In",
+          "bn": "নেমে থিতু হওয়ার জায়গা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari first glosses lanubawwi'annahum as: We will lodge them in this world in a good dwelling they are pleased with. He then reports a second reading from Mujahid, by several chains: We will provide for them in this world a good provision. Weighing the two, he calls the first more correct: the verb means We will make them alight and dwell, because tabawwu' in the speech of the Arabs is alighting at a place and settling in it, and he cites 10:93, We settled the Children of Israel in a true settlement.",
+            "bn": "তাবারী প্রথমে ‘লানুবাওয়িআন্নাহুম’-এর ব্যাখ্যা দেন এভাবে: দুনিয়াতে আমি তাদের এমন ভালো বাসস্থানে রাখব, যাতে তারা খুশি থাকবে। তারপর কয়েকটি সূত্রে মুজাহিদের আরেকটি পাঠ আনেন: দুনিয়াতে আমি তাদের উত্তম রিযিক দেব। দুটি মত মেপে তিনি প্রথমটিকেই বেশি সঠিক বলেন। ক্রিয়াটির অর্থ, আমি তাদের নামিয়ে সেখানে বসবাস করাব। কারণ আরবদের ভাষায় ‘তাবাওউ’ মানে কোনো জায়গায় নেমে সেখানে থিতু হওয়া। প্রমাণ হিসেবে তিনি আনেন ১০:৯৩: আমি বনী ইসরাঈলকে থিতু করেছিলাম এক সত্যিকারের আবাসে।"
+          },
+          {
+            "en": "Others keep close to that. The Muyassar reads: We will house them in this world in a good home. Al-Baghawi says plainly that the meaning is He brought them down to Madinah. Ibn Kathir, who reports the Madinah reading from Ibn 'Abbas, ash-Sha'bi and Qatadah and the provision reading from Mujahid, sees no clash between them. They had left their dwellings and their wealth, and Allah gave them better in this world, since whoever leaves something for Allah, Allah replaces it with what is better for him. And so, he says, it happened.",
+            "bn": "অন্যরাও কাছাকাছি থাকেন। মুয়াসসারের ভাষ্য: দুনিয়াতে আমি তাদের একটা উত্তম ঘরে বসাব। বাগাভী সোজাসুজি বলেন, অর্থ হলো আল্লাহ তাদের মদীনায় নামিয়েছেন। ইবন কাসীর মদীনার ব্যাখ্যাটা আনেন ইবন আব্বাস (রাঃ), শা'বী ও কাতাদা থেকে, আর রিযিকের ব্যাখ্যাটা মুজাহিদ থেকে। তাঁর চোখে দুটোর মধ্যে কোনো বিরোধ নেই। তাঁরা ঘরবাড়ি আর সম্পদ ছেড়ে এসেছিলেন, আল্লাহ দুনিয়াতেই তাঁদের এর চেয়ে ভালো দিয়েছেন। কেননা আল্লাহর জন্য যে কিছু ছাড়ে, আল্লাহ তাকে তার চেয়ে উত্তম কিছু দেন। তিনি বলেন, ঘটেছেও ঠিক তা-ই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Six Goods, All Gathered",
+          "bn": "ছয় রকম কল্যাণ, একসাথে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi lists six readings of hasanah. First, settling in Madinah, held by Ibn 'Abbas, al-Hasan, ash-Sha'bi and Qatadah. Second, good provision, from Mujahid. Third, victory over their enemy, from ad-Dahhak. Fourth, a tongue of truth, a lasting good name, related by Ibn Jurayj. Fifth, the conquered lands and the governorships that came into their hands. Sixth, the praise that remained for them in this world and the honour that passed to their children. Then he closes the list: all of that came together for them, by Allah's favour.",
+            "bn": "কুরতুবী ‘হাসানাহ’-র ছয়টি ব্যাখ্যা গুনে দেন। এক, মদীনায় বসতি; এ মত ইবন আব্বাস (রাঃ), হাসান, শা'বী ও কাতাদার। দুই, উত্তম রিযিক; মুজাহিদের মত। তিন, শত্রুর উপর বিজয়; দাহহাকের মত। চার, ‘লিসানু সিদক’, অর্থাৎ টিকে থাকা সুনাম; ইবন জুরাইজ এটি বর্ণনা করেন। পাঁচ, বিভিন্ন দেশ জয় আর সেসব দেশের শাসনভার, যা তাঁদের হাতে এসেছিল। ছয়, দুনিয়াতে তাঁদের জন্য রয়ে যাওয়া প্রশংসা, আর তাঁদের সন্তানদের যে মর্যাদা মিলেছিল। তালিকা শেষে তিনি বলেন: আল্লাহর অনুগ্রহে এর সবই তাঁদের ভাগ্যে একসাথে জুটেছিল।"
+          },
+          {
+            "en": "As-Sa'di speaks of two rewards, the first paid at once in this world: wide provision and an easy life that they saw with their own eyes after emigrating, victory over their enemies, cities opened, and great spoils, so that they became men of wealth. Ma'arif al-Qur'an, drawing on al-Qurtubi, calls the phrase highly comprehensive and adds good neighbours to a good residence. It describes the promise as fulfilled in plain sight, with Madinah made a real home and hostile neighbours exchanged for generous ones.",
+            "bn": "সা'দী দুটি প্রতিদানের কথা বলেন। প্রথমটি দুনিয়াতেই নগদ: প্রশস্ত রিযিক আর সুখের জীবন, যা হিজরতের পর তাঁরা নিজের চোখে দেখেছেন। সঙ্গে শত্রুর উপর বিজয়, একের পর এক শহর জয়, বিপুল গনীমত, ফলে তাঁরা সম্পদশালী হয়ে ওঠেন। মাআরিফুল কুরআন কুরতুবীর উপর ভর করে কথাটিকে খুব ব্যাপক বলে, আর ভালো বাসস্থানের সঙ্গে যোগ করে ভালো প্রতিবেশী। তার বর্ণনায় প্রতিশ্রুতিটি পূর্ণ হয়েছে সবার চোখের সামনে। মদীনা হয়ে উঠেছিল সত্যিকারের ঘর, আর শত্রু প্রতিবেশীর জায়গায় এসেছিল দরদি প্রতিবেশী।"
+          },
+          {
+            "en": "Al-Baghawi adds two shorter readings, each introduced with it is said. One: We will surely do them good in this world. The other: the good in this world is tawfiq and guidance, being enabled to do right and being guided to it. That last reading looks less at what the emigrants received than at what they were helped to become. Placed beside al-Qurtubi's list, it widens the word further. Taken together, the readings let hasanah hold a home, a living, a good name and a guided heart.",
+            "bn": "বাগাভী আরও দুটি ছোট ব্যাখ্যা যোগ করেন, দুটোই ‘বলা হয়’ বলে। একটি: দুনিয়াতে আমি অবশ্যই তাদের প্রতি সদয় আচরণ করব। অন্যটি: দুনিয়ার কল্যাণ মানে তাওফীক আর হিদায়াত, অর্থাৎ ভালো কাজের সামর্থ্য পাওয়া আর সঠিক পথ পাওয়া। এই শেষ ব্যাখ্যা মুহাজিররা কী পেলেন, তার চেয়ে বেশি দেখে তাঁরা কী হয়ে উঠতে সাহায্য পেলেন। কুরতুবীর তালিকার পাশে রাখলে শব্দটা আরও চওড়া হয়। সব ব্যাখ্যা একসাথে নিলে ‘হাসানাহ’-র মধ্যে ঘর, জীবিকা, সুনাম আর হিদায়াতপ্রাপ্ত হৃদয়, সবই এঁটে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reward Not Yet Seen",
+          "bn": "যে প্রতিদান এখনো অদেখা"
+        },
+        "p": [
+          {
+            "en": "Wa la-ajru l-akhirati akbar: whatever the good in this world turns out to be, the verse sets something larger beside it. At-Tabari explains why it is larger: Allah's reward to them for their emigration is, in the Hereafter, Paradise, whose bliss lasts and does not pass away. He carries Qatadah's oath on it: by Allah, what Allah will reward them with of His Paradise is greater. Ibn Kathir reads the comparison directly: greater than what We gave them in this world.",
+            "bn": "ওয়া লাআজরুল আখিরাতি আকবার: দুনিয়ার কল্যাণ যা-ই হোক, আয়াত তার পাশে আরও বড় কিছু রেখে দেয়। কেন বড়, তাবারী তা বুঝিয়ে বলেন: হিজরতের জন্য আল্লাহ আখেরাতে তাদের যে প্রতিদান দেবেন, তা জান্নাত, যার নিয়ামত চিরস্থায়ী, কখনো ফুরায় না। এ বিষয়ে তিনি কাতাদার কসমও আনেন: আল্লাহর কসম, আল্লাহ তাঁর জান্নাত থেকে তাদের যা দেবেন, তা আরও বড়। ইবন কাসীর তুলনাটা সরাসরি পড়েন: দুনিয়াতে আমি তাদের যা দিয়েছি, তার চেয়ে বড়।"
+          },
+          {
+            "en": "Al-Qurtubi gives the word another edge: greater than anyone can know before he sees it, and he cites 76:20, when you look there, you will see bliss and a great kingdom. As-Sa'di says greater than the reward of this world and quotes 9:20 to 9:22 on those who believed, emigrated and strove. At-Tabari and Ibn Kathir also relay, through Hushaym from al-'Awwam from someone al-'Awwam does not name, that 'Umar recited this verse when handing an emigrant his stipend; al-Qurtubi and al-Baghawi give it as it is narrated. With that gap in its chain, it is only mentioned here.",
+            "bn": "কুরতুবী শব্দটায় আরেকটা মাত্রা দেন: এত বড় যে নিজের চোখে দেখার আগে কেউ তা জানতে পারে না। সঙ্গে তিনি আনেন ৭৬:২০: সেখানে তাকালে তুমি দেখবে নিয়ামত আর বিশাল রাজত্ব। সা'দী বলেন, দুনিয়ার প্রতিদানের চেয়ে বড়, আর যারা ঈমান এনেছে, হিজরত করেছে ও জিহাদ করেছে তাদের নিয়ে ৯:২০ থেকে ৯:২২ উদ্ধৃত করেন। তাবারী ও ইবন কাসীর হুশাইম থেকে, তিনি আওয়াম থেকে, আর আওয়াম এমন একজন থেকে বর্ণনা করেন যাঁর নাম তিনি বলেননি: মুহাজিরকে ভাতা দেওয়ার সময় উমর (রাঃ) এ আয়াত পড়তেন। কুরতুবী ও বাগাভী এটি দেন ‘বর্ণিত আছে’ বলে। সনদে এই ফাঁক থাকায় এখানে শুধু উল্লেখটুকুই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ones Who Did Not Know",
+          "bn": "যারা জানত না, তারা কারা"
+        },
+        "p": [
+          {
+            "en": "Law kanu ya'lamun, if only they knew, but who are they? The commentators split. Al-Qurtubi first takes it as if these wrongdoers knew it, the persecutors; then, as it is said, he reports that it goes back to the believers: had they seen the reward of the Hereafter with their own eyes, they would know it is greater than the good of this world. Al-Baghawi turns it to the idolaters, because the believers already knew it.",
+            "bn": "লাও কানূ ইয়া‘লামূন, হায়, তারা যদি জানত! কিন্তু ‘তারা’ কারা? এখানে তাফসীরকারেরা ভাগ হয়ে যান। কুরতুবী প্রথমে বলেন, এই জালিমরা যদি জানত, অর্থাৎ যারা নির্যাতন করেছিল। তারপর ‘বলা হয়’ বলে আরেকটি মত আনেন: কথাটা মুমিনদের দিকে ফেরে। আখেরাতের প্রতিদান তাঁরা যদি নিজের চোখে দেখতেন, তবে জানতেন তা দুনিয়ার কল্যাণের চেয়ে বড়। বাগাভী কথাটা ঘুরিয়ে দেন মুশরিকদের দিকে, কারণ মুমিনরা তো তা আগে থেকেই জানতেন।"
+          },
+          {
+            "en": "Ibn Kathir reads they as those who stayed behind and did not emigrate with them: if only they knew what Allah has stored up for whoever obeys Him and follows His Messenger. The Muyassar names the same group and completes the thought: had they known with certainty the reward with Allah for those who emigrate in His way, not one of them would have stayed behind. As-Sa'di says the same without naming anyone: if they had knowledge and certainty, no one would have held back. The readings stand side by side, and the verse leaves room for each.",
+            "bn": "ইবন কাসীরের মতে ‘তারা’ হলো সেই লোকেরা, যারা পেছনে রয়ে গিয়েছিল, তাঁদের সঙ্গে হিজরত করেনি। আল্লাহর আনুগত্য করে যে তাঁর রাসূলের অনুসরণ করে, তার জন্য আল্লাহ কী জমা রেখেছেন, তারা যদি তা জানত! মুয়াসসারও একই দলের কথা বলে, আর চিন্তাটা শেষ করে: আল্লাহর পথে যারা হিজরত করে তাদের জন্য তাঁর কাছে কী প্রতিদান আছে, তা নিশ্চিতভাবে জানলে একজনও পেছনে থাকত না। সা'দী কারও নাম না নিয়ে একই কথা বলেন: তাদের জ্ঞান আর দৃঢ় বিশ্বাস থাকলে কেউই পিছিয়ে থাকত না। পাঠগুলো পাশাপাশি দাঁড়িয়ে আছে, আর আয়াতে প্রত্যেকটির জায়গা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Promise Reaches",
+          "bn": "প্রতিশ্রুতি কাদের ছুঁয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "Having listed the reports, al-Qurtubi says the verse covers them all. Ma'arif al-Qur'an records that some scholars confined the promise to those Companions, the emigrants to Abyssinia or later to Madinah, for whom it was already fulfilled. It then quotes Abu Hayyan's al-Bahr al-Muhit that the phrase is general, taking in the first emigrants and the last, and itself extends the promise to emigrants of all times, citing 4:100. In the same passage it adds that the Qur'an sets qualifications for emigrants and conditions for hijrah. That is Ma'arif's position, in its words.",
+            "bn": "বর্ণনাগুলো তুলে ধরার পর কুরতুবী বলেন, আয়াতটি তাঁদের সবাইকে শামিল করে। মাআরিফুল কুরআন জানায়, কিছু আলেম প্রতিশ্রুতিটিকে সেই সাহাবিদের মধ্যেই সীমিত রেখেছেন, যাঁরা হাবশায় বা পরে মদীনায় হিজরত করেছিলেন এবং যাঁদের বেলায় তা পূর্ণ হয়ে গেছে। তারপর গ্রন্থটি আবু হাইয়ানের আল-বাহরুল মুহীত থেকে উদ্ধৃত করে যে কথাটা ব্যাপক, প্রথম মুহাজির থেকে শেষ মুহাজির পর্যন্ত সবাই এর ভেতরে। মাআরিফ নিজেও ৪:১০০ দেখিয়ে প্রতিশ্রুতিটাকে সব যুগের মুহাজিরদের পর্যন্ত বিস্তৃত করে। একই আলোচনায় মাআরিফ যোগ করে, কুরআন মুহাজিরদের গুণ আর হিজরতের শর্তও ঠিক করে দিয়েছে। এটি মাআরিফের মত, তার নিজের ভাষায়।"
+          },
+          {
+            "en": "Two things need saying plainly. The verse describes the Makkan persecutors as the text and the commentators describe them, and it licenses nothing against any living person or community. Nor does this article draw from it any judgement on anyone's migration today, on asylum, or on any state. When hijrah becomes a duty is a question of law, which Ma'arif refers to its discussion of 4:97, and it belongs to scholars of law, not to a reflection on one verse.",
+            "bn": "দুটি কথা সোজাসুজি বলা দরকার। মক্কার নির্যাতনকারীদের আয়াত যেভাবে বর্ণনা করে, আর তাফসীরকারেরা যেভাবে বর্ণনা করেন, আয়াতের কথা ততটুকুই। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এ লেখাও এ আয়াত থেকে আজকের কারও দেশান্তর, আশ্রয় প্রার্থনা বা কোনো রাষ্ট্র নিয়ে কোনো রায় টানে না। হিজরত কখন ফরজ হয়, সেটা ফিকহের প্রশ্ন। মাআরিফ এ বিষয়ে পাঠককে ৪:৯৭ আয়াতের আলোচনায় পাঠায়। প্রশ্নটা ফিকহবিদদের, একটি আয়াতের উপর লেখা এক চিন্তার নয়।"
+          },
+          {
+            "en": "The next verse, 16:42, describes these emigrants as those who were patient and relied on their Lord, which Ibn Kathir reads as bearing their people's harm with patience. Read with it, this verse leaves a question rather than a map. What have I let go of for Allah's sake, a gain, a habit, a seat among the wrong company? Have I trusted Him with what comes in its place? The good He promises in this world is real, and the verse still says the greater reward lies ahead.",
+            "bn": "পরের আয়াত ১৬:৪২ এই মুহাজিরদের পরিচয় দেয়: যারা ধৈর্য ধরেছে আর নিজেদের রবের উপর ভরসা করে। ইবন কাসীর এর অর্থ করেন, নিজেদের লোকের দেওয়া কষ্ট তাঁরা ধৈর্যের সঙ্গে সয়েছেন। দুটো আয়াত একসাথে পড়লে হাতে আসে কোনো মানচিত্র নয়, একটা প্রশ্ন। আল্লাহর জন্য আমি কী ছেড়েছি? কোনো লাভ, কোনো অভ্যাস, নাকি ভুল সঙ্গীদের মাঝে একটা আসন? তার জায়গায় যা আসবে, সে ব্যাপারে কি তাঁর উপর ভরসা রেখেছি? দুনিয়াতে তিনি যে কল্যাণের কথা দিয়েছেন, তা সত্যি। তবু আয়াত বলে দেয়, বড় প্রতিদান এখনো সামনে।"
+          }
+        ]
+      }
+    ]
+  },
   "16:43": {
     "sections": [
       {
