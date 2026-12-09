@@ -1763,6 +1763,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked What, Answered Lord",
+          "bn": "প্রশ্ন ‘কী’, উত্তরে ‘রব’"
+        },
+        "p": [
+          {
+            "en": "Qala rabbu s-samawati wa-l-ardi wa-ma baynahuma, in kuntum muqinin: he said, the Lord of the heavens and the earth and what is between them, if you would be certain. The verse answers a question. Allah had sent Musa and Harun (AS) to Pharaoh with the words, we are the messenger of the Lord of the worlds (26:16). After the exchange over Musa's upbringing and the killing, which closes at 26:22, Pharaoh turns to the claim itself: wa-ma rabbu l-'alamin, and what is the Lord of the worlds? (26:23).",
+            "bn": "কালা রাব্বুস সামাওয়াতি ওয়াল আরদি ওয়া মা বাইনাহুমা, ইন কুনতুম মূকিনীন: তিনি বললেন, আসমান, যমীন আর এ দুয়ের মাঝে যা আছে, সবকিছুর রব, যদি তোমরা নিশ্চিত বিশ্বাস করতে চাও। আয়াতটি একটি প্রশ্নের জবাব। আল্লাহ মূসা ও হারূন (আঃ)-কে ফেরাউনের কাছে পাঠিয়েছিলেন এই কথা দিয়ে: আমরা বিশ্বজগতের রবের রাসূল (২৬:১৬)। মূসা (আঃ)-এর লালন-পালন আর সেই হত্যার ঘটনা নিয়ে কথা কাটাকাটি শেষ হয় ২৬:২২ আয়াতে। এরপর ফেরাউন আসল দাবিটা ধরে: ওয়া মা রাব্বুল আলামীন, বিশ্বজগতের রব আবার কী? (২৬:২৩)"
+          },
+          {
+            "en": "The reply has no subject of its own; it begins with the word rabb. At-Tabari supplies the missing word in his gloss: Musa said, He is the Lord of the heavens and the earth, and their Owner. Al-Muyassar opens the same way: Musa said, He is the Owner and Disposer of the heavens and the earth and what is between them. Pharaoh had asked 'what'. Musa offers no definition. He says whose Lord this is: Lord of everything above the king, everything beneath him, and everything in between.",
+            "bn": "জবাবের বাক্যে ‘তিনি’ শব্দটা নেই, শুরুই হয় ‘রব’ দিয়ে। তাবারী তাঁর ব্যাখ্যায় বাদ পড়া শব্দটা বসিয়ে দেন: মূসা বললেন, তিনিই আসমান ও যমীনের রব, এগুলোর মালিক। মুয়াসসারও শুরু করে একইভাবে: মূসা বললেন, তিনিই আসমান, যমীন আর এ দুয়ের মাঝের সবকিছুর মালিক ও পরিচালক। ফেরাউন জানতে চেয়েছিল ‘কী’। মূসা (আঃ) কোনো সংজ্ঞায় যান না। তিনি জানিয়ে দেন, এই রব কীসের রব: রাজার মাথার উপরের সবকিছুর, পায়ের নিচের সবকিছুর, আর মাঝখানের সবকিছুর।"
+          },
+          {
+            "en": "The question had used a broad word, al-'alamin, the worlds. The answer breaks it into its parts, and two commentators explain the answer in the same vocabulary. Ibn Kathir speaks of al-'alam al-'ulwi, the upper world, and al-'alam as-sufli, the lower world. As-Sa'di says the Lord is the One who created al-'alam al-'ulwi wa-s-sufli, the upper and the lower world. The word Pharaoh had thrown down as a challenge comes back to him as a map of everything he could see.",
+            "bn": "প্রশ্নে ছিল একটা বড় শব্দ, আল-আলামীন, বিশ্বজগৎ। জবাব সেটাকে ভেঙে তার অংশগুলোর নাম বলে। দুজন তাফসীরকার জবাবের ব্যাখ্যাও দেন সেই ‘জগৎ’ শব্দ দিয়েই। ইবন কাসীর বলেন আল-আলামুল উলউয়ী, মানে ঊর্ধ্বজগৎ, আর আল-আলামুস সুফলী, মানে নিম্নজগতের কথা। সা'দীও বলেন, রব তিনিই, যিনি ঊর্ধ্ব ও নিম্ন জগৎ সৃষ্টি করেছেন। ফেরাউন যে শব্দটা চ্যালেঞ্জের মতো ছুড়ে দিয়েছিল, তা তার কাছে ফিরে এল একটা মানচিত্র হয়ে, যাতে তার চোখে পড়া সবকিছুই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Above, Below and Between",
+          "bn": "উপরে, নিচে, মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir fills in each part. The Lord of these, he says, is their Creator and Owner, the One who disposes of them, and their God, who has no partner: Allah, who created all things. The upper world holds the fixed stars and the planets, the bright ones. The lower world holds seas and deserts, mountains and trees, animals, plants and fruits. Between the two lie the air and the birds, and whatever the atmosphere holds. He closes with a single clause: all of them are His servants, submissive and humbled before Him.",
+            "bn": "ইবন কাসীর জবাবের প্রতিটি অংশ ভরে দেন। তাঁর ভাষায়, এগুলোর রব মানে এগুলোর স্রষ্টা ও মালিক, এগুলোর ওপর যাঁর হুকুম চলে, এগুলোর একমাত্র ইলাহ, যাঁর কোনো শরীক নেই। তিনি আল্লাহ, যিনি সবকিছু সৃষ্টি করেছেন। ঊর্ধ্বজগতে আছে স্থির তারা আর চলমান গ্রহ, সব উজ্জ্বল। নিম্নজগতে আছে সাগর আর মরুপ্রান্তর, পাহাড় আর গাছপালা, জীবজন্তু, উদ্ভিদ আর ফলমূল। দুই জগতের মাঝে আছে বাতাস, পাখি, আর বায়ুমণ্ডলে যা কিছু আছে। শেষে তিনি এক বাক্যে বলেন: এরা সবাই তাঁর বান্দা, তাঁর সামনে অনুগত ও নত।"
+          },
+          {
+            "en": "The other commentators keep to fewer words, and their words lean on ownership. At-Tabari sets 'their Owner' beside rabb, and glosses wa-ma baynahuma as the Owner of whatever thing lies between the heavens and the earth. Al-Muyassar, as already seen, pairs ownership with management. Al-Baghawi gives a single clause: He is the Creator of both. Creator, Owner, Disposer: each word ties the Lord to things the court could see from where it stood, and asks nothing of the court but to look.",
+            "bn": "অন্য তাফসীরকারেরা কম কথায় সারেন, আর তাঁদের কথার ভর মালিকানার ওপর। তাবারী রব শব্দের পাশে বসিয়ে দেন ‘এগুলোর মালিক’। ওয়া মা বাইনাহুমার ব্যাখ্যায় বলেন: আসমান ও যমীনের মাঝে যা কিছু আছে, তারও মালিক। মুয়াসসার, আগেই যেমন দেখা গেল, মালিকানার সঙ্গে জুড়ে দেয় পরিচালনা। বাগাভী এক কথায় সারেন: তিনিই এ দুয়ের স্রষ্টা। স্রষ্টা, মালিক, পরিচালক: প্রতিটি শব্দ রবকে বেঁধে দেয় এমন সব জিনিসের সঙ্গে, যা দরবারে দাঁড়িয়েই দেখা যেত। দরবারের কাছে দাবি শুধু এটুকু, তাকিয়ে দেখো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Among Them, You Who Listen",
+          "bn": "শ্রোতারাও সেই তালিকায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the answer through three verbs. The Lord of the heavens and the earth is He who created the upper and the lower world, managed it with every kind of management, and nurtured it with every kind of nurture, rabbahu bi-anwa' at-tarbiya. Then he turns to the people in the hall: and among all that are you, the ones being addressed. How, he asks, can you deny the Creator of all created things, the Originator of the earth and the heavens?",
+            "bn": "সা'দী জবাবটা পড়েন তিনটি ক্রিয়ার ভেতর দিয়ে। আসমান ও যমীনের রব তিনি, যিনি ঊর্ধ্ব ও নিম্ন জগৎ সৃষ্টি করেছেন, নানা রকম ব্যবস্থাপনায় তা চালিয়েছেন, আর নানা রকম প্রতিপালনে তা লালন করেছেন: রাব্বাহু বি-আনওয়াইত তারবিয়া। এরপর তিনি দরবারের লোকদের দিকে ফেরেন: আর এসবের মধ্যে তোমরাও আছ, যাদের উদ্দেশে কথা বলা হচ্ছে। তাঁর প্রশ্ন, যিনি সব সৃষ্টির স্রষ্টা, যিনি আসমান ও যমীনকে অস্তিত্বে এনেছেন, তাঁকে তোমরা অস্বীকার করো কীভাবে?"
+          },
+          {
+            "en": "His third verb has an echo earlier in the surah. When Pharaoh reminded Musa of his favour, he used the same verb: a-lam nurabbika fina walidan, did we not raise you among us as a child? (26:18). Pharaoh claimed to have raised one boy in his house. In as-Sa'di's gloss, the Lord whom Musa names has nurtured the whole of the upper and the lower world, the king himself included. No commentator fetched here draws that contrast; it is a reader's observation, set beside his words.",
+            "bn": "তাঁর তৃতীয় ক্রিয়াটির একটা প্রতিধ্বনি এই সূরাতেই আগে আছে। ফেরাউন যখন মূসা (আঃ)-কে নিজের অনুগ্রহের খোঁটা দিচ্ছিল, তখন আরবিতে ঠিক এই ক্রিয়াটাই ব্যবহার করেছিল: আলাম নুরাব্বিকা ফীনা ওয়ালীদা, আমরা কি তোমাকে শিশুকালে আমাদের মধ্যে লালন-পালন করিনি? (২৬:১৮)। ফেরাউনের দাবি, নিজের ঘরে সে একটা ছেলেকে বড় করেছে। সা'দীর ব্যাখ্যায়, মূসা (আঃ) যে রবের কথা বলেন, তিনি গোটা ঊর্ধ্ব ও নিম্ন জগৎকে প্রতিপালন করেছেন, রাজা নিজেও তার বাইরে নয়। এখানে দেখা কোনো তাফসীরকার এই তুলনাটা টানেননি। এটা পাঠকের নিজের চোখে পড়া কথা, সা'দীর শব্দের পাশে রাখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As Sure as Your Eyes",
+          "bn": "চোখের দেখার মতো নিশ্চিত"
+        },
+        "p": [
+          {
+            "en": "The verse ends on a condition, in kuntum muqinin, if you are people of certainty, and leaves its consequence unspoken: there is no 'then' in the Arabic. The commentators supply it. At-Tabari reads it as an argument from sight: if you are certain that what you see before your eyes is as you see it, then be certain in the same way that our Lord is the Lord of the heavens and the earth and what is between them. Al-Muyassar is shorter still: if you are certain of that, then believe.",
+            "bn": "আয়াত শেষ হয় একটা শর্তে, ইন কুনতুম মূকিনীন, যদি তোমরা নিশ্চিত বিশ্বাসের মানুষ হও। শর্তের ফলটা বলা হয় না, আরবিতে ‘তাহলে’ অংশটা নেই। তাফসীরকারেরা সেটা পূরণ করেন। তাবারী একে পড়েন চোখের দেখা থেকে টানা যুক্তি হিসেবে: চোখের সামনে যা দেখছ, তা যে ঠিক তেমনই, এ ব্যাপারে যদি তোমরা নিশ্চিত হও, তবে একইভাবে নিশ্চিত হও যে আমাদের রবই আসমান, যমীন আর এ দুয়ের মাঝের সবকিছুর রব। মুয়াসসার আরও সংক্ষেপে বলে: এ ব্যাপারে নিশ্চিত হলে ঈমান আনো।"
+          },
+          {
+            "en": "Al-Baghawi gives the same reading in the name of ahl al-ma'ani, the scholars of meaning: as you are certain of these things that you see with your eyes, be certain that the God of creation is Allah. Ibn Kathir moves the certainty inward. If you have hearts that are certain, he glosses, and sight that pierces through; the abridged English renders it 'if you have believing hearts and clear insight'. For at-Tabari the eyes are where certainty starts. Ibn Kathir asks for sight that does not stop at the surface.",
+            "bn": "বাগাভী একই পাঠ উদ্ধৃত করেন আহলুল মাআনী, অর্থাৎ অর্থ নিয়ে কাজ করা আলিমদের নামে: চোখে দেখা এই জিনিসগুলো নিয়ে তোমরা যেমন নিশ্চিত, তেমনি নিশ্চিত হও যে সৃষ্টির ইলাহ আল্লাহ। ইবন কাসীর নিশ্চয়তাকে নিয়ে যান ভেতরে। তাঁর ব্যাখ্যা: যদি তোমাদের থাকে নিশ্চিত অন্তর আর ভেদ করে দেখার মতো দৃষ্টি। সংক্ষিপ্ত ইংরেজি সংস্করণে আছে, যদি তোমাদের ঈমানদার অন্তর আর স্বচ্ছ অন্তর্দৃষ্টি থাকে। তাবারীর কাছে নিশ্চয়তার শুরু চোখ থেকে। ইবন কাসীর চান এমন দৃষ্টি, যা উপরিতলে এসে থেমে যায় না।"
+          },
+          {
+            "en": "The verb is plural. Pharaoh asked on his own, qala Fir'awn; Musa's condition is in kuntum, if you, all of you, are certain. As-Sa'di's gloss speaks to the same plural: you, the ones being addressed. The reply is spoken past the king to the court around him. When Musa answers again in 26:28, the condition becomes in kuntum ta'qilun, if you would reason; the article on that verse sets the two endings side by side, so here they are only pointed to.",
+            "bn": "এখানে সম্বোধন বহুবচনে। ফেরাউন প্রশ্ন করেছিল একা, কালা ফিরআউন। মূসা (আঃ)-এর শর্ত কিন্তু ইন কুনতুম, যদি তোমরা, তোমরা সবাই, নিশ্চিত হও। সা'দীর ব্যাখ্যাও সেই বহুবচনকেই ডাকে: তোমরা, যাদের উদ্দেশে কথা বলা হচ্ছে। জবাবটা তাই রাজাকে ছাড়িয়ে পৌঁছায় চারপাশের দরবারে। ২৬:২৮ আয়াতে মূসা (আঃ) যখন আবার জবাব দেন, শর্তটা হয়ে যায় ইন কুনতুম তা'কিলূন, যদি তোমাদের বুদ্ধি থাকে। দুই সমাপ্তি পাশাপাশি রেখে দেখানো হয়েছে সেই আয়াতের আলোচনায়, এখানে শুধু ইশারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Readings of 'What'",
+          "bn": "‘কী’ প্রশ্নের তিন পাঠ"
+        },
+        "p": [
+          {
+            "en": "What did Pharaoh's 'what' ask? The commentators fetched here do not agree. Ibn Kathir, in the abridged English of his commentary, says it was not a question about God's nature or substance. Pharaoh did not believe in the Creator in the first place, so he was in no position to ask about the Creator's nature; he denied that there was a Creator at all. Those among the philosophers and others who read it as a question of essence, Ibn Kathir says, are mistaken. He also relays as-Suddi's comparison with 20:49 and 20:50, where Pharaoh asks who the Lord of the two brothers is.",
+            "bn": "ফেরাউনের ‘কী’ আসলে কী জানতে চেয়েছিল? এখানে দেখা তাফসীরগুলো এ নিয়ে একমত নয়। ইবন কাসীর, তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে, বলেন প্রশ্নটা আল্লাহর স্বরূপ বা সত্তা নিয়ে ছিল না। ফেরাউন তো স্রষ্টাকেই বিশ্বাস করত না, তাই স্রষ্টার স্বরূপ জানতে চাওয়ার জায়গাতেই সে ছিল না। সে স্রষ্টার অস্তিত্বই অস্বীকার করত। দার্শনিকদের মধ্যে ও অন্যদের মধ্যে যাঁরা একে সত্তা নিয়ে প্রশ্ন বলে পড়েছেন, ইবন কাসীরের মতে তাঁরা ভুল করেছেন। তিনি সুদ্দীর একটি তুলনাও উদ্ধৃত করেন ২০:৪৯ ও ২০:৫০ আয়াতের সঙ্গে, যেখানে ফেরাউন জানতে চায় দুই ভাইয়ের রব কে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the question the other way. In its note on 26:23, which it marks as taken from Ruh al-Ma'ani, it says that Pharaoh had asked about Allah's intrinsic self and reality, and that Musa, instead of answering him directly, described Allah's attributes. In this way, it says, he hinted that a man cannot perceive the essence and reality of Allah, so the question was futile. Ma'arif draws a wider point from the verse: the exact reality of Allah's Being cannot be known.",
+            "bn": "মাআরিফুল কুরআন প্রশ্নটা পড়ে উল্টো দিক থেকে। ২৬:২৩ আয়াতের টীকায় মাআরিফ বলে, ফেরাউন জানতে চেয়েছিল আল্লাহর নিজস্ব সত্তা আর প্রকৃত স্বরূপ। মূসা (আঃ) সরাসরি সে প্রশ্নের জবাব না দিয়ে আল্লাহর গুণাবলির কথা বললেন। মাআরিফের ভাষায়, এভাবে তিনি ইঙ্গিত দিলেন যে আল্লাহর সত্তা ও প্রকৃত স্বরূপ মানুষের ধরার বাইরে, তাই প্রশ্নটাই ছিল নিষ্ফল। টীকার শেষে উৎস হিসেবে রূহুল মাআনীর নাম আছে। আয়াত থেকে মাআরিফ একটা বড় কথাও টানে: আল্লাহর সত্তার প্রকৃত রূপ জানা সম্ভব নয়।"
+          },
+          {
+            "en": "Al-Qurtubi, on 26:24 itself, describes the answer as a turning aside. Musa knew Pharaoh's ignorance, he says, so he turned away from his question and told him instead of the greatness of Allah's power, a power that makes plain to the listener that Pharaoh has no share in it. The readings start from different places: the questioner's denial, the question's form, and the questioner's ignorance. This article leaves them side by side. None of them disputes what the answer contains: the heavens, the earth and all between them.",
+            "bn": "কুরতুবী সরাসরি ২৬:২৪ আয়াতের আলোচনায় জবাবটাকে বলেন পাশ কাটিয়ে যাওয়া। তাঁর ভাষায়, মূসা (আঃ) ফেরাউনের অজ্ঞতা বুঝে তার প্রশ্ন থেকে সরে এলেন। তার বদলে জানালেন আল্লাহর বিশাল ক্ষমতার কথা, যে ক্ষমতা শ্রোতার সামনে স্পষ্ট করে দেয়, তাতে ফেরাউনের কোনো ভাগ নেই। তিন পাঠের শুরু তিন জায়গা থেকে: প্রশ্নকর্তার অস্বীকার, প্রশ্নের ধরন, আর প্রশ্নকর্তার অজ্ঞতা। এ আলোচনা তিনটিকে পাশাপাশি রেখে দেয়, কোনোটির পক্ষ নেয় না। জবাবে কী আছে, তা নিয়ে কারও দ্বিমত নেই: আসমান, যমীন আর এ দুয়ের মাঝের সবকিছু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Share for the Throne",
+          "bn": "সিংহাসনের কোনো ভাগ নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's last clause names what the answer did to the man on the throne. Pharaoh's claim is on record in verses Ibn Kathir cites beside this exchange: he told his people, I know of no god for you other than me (28:38), and he fooled his people and they obeyed him (43:54). Against that claim stands the Lord of the heavens, the earth and all between them, which leaves nothing in which a king could share. Pharaoh himself stood on that earth, under that sky, breathing that air.",
+            "bn": "কুরতুবীর শেষ বাক্যটা বলে দেয়, জবাবটা সিংহাসনে বসা লোকটার কী দশা করল। ফেরাউনের দাবি কুরআনেই লেখা আছে, আর ইবন কাসীর এ কথোপকথনের পাশে সেই আয়াতগুলো উদ্ধৃত করেন। সে তার জাতিকে বলেছিল, আমি ছাড়া তোমাদের আর কোনো ইলাহ আছে বলে আমি জানি না (২৮:৩৮)। সে তার জাতিকে বোকা বানিয়েছিল, আর তারাও তার কথা মেনে চলেছিল (৪৩:৫৪)। সেই দাবির মুখোমুখি দাঁড়ান আসমান, যমীন আর এ দুয়ের মাঝের সবকিছুর রব, যেখানে কোনো রাজার ভাগ বসানোর মতো কিছু বাকি থাকে না। ফেরাউন নিজেও দাঁড়িয়ে ছিল সেই যমীনে, সেই আকাশের নিচে, সেই বাতাসে শ্বাস নিয়ে।"
+          },
+          {
+            "en": "Al-Baghawi records the effect: when Musa said that, Pharaoh was left bewildered for an answer. What Pharaoh did next is the following verse: he said to those around him, Do you not hear? (26:25). He disputes neither the heavens nor the earth. He turns to the room. That turn, and the answers that come after it in 26:26 and 26:28, have their own articles. Here it is enough that the first answer left the man who asked the question without a reply of substance.",
+            "bn": "বাগাভী এর ফলটা লিখে রাখেন: মূসা (আঃ) এ কথা বলার পর ফেরাউন জবাব খুঁজতে গিয়ে দিশেহারা হয়ে পড়ল। পরের আয়াতেই আছে সে কী করল: চারপাশের লোকদের বলল, তোমরা শুনছ তো? (২৬:২৫)। আসমান বা যমীন নিয়ে সে কোনো আপত্তি তোলে না। সে ঘুরে যায় দরবারের দিকে। সেই মোড় আর তার পরের জবাবগুলো, ২৬:২৬ ও ২৬:২৮ আয়াতে, আলাদা করে আলোচিত হয়েছে। এখানে এটুকু বলাই যথেষ্ট যে প্রথম জবাবেই প্রশ্নকর্তার হাতে বলার মতো সারবস্তু আর কিছু রইল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Court Scene, Not a Verdict",
+          "bn": "দরবারের দৃশ্য, কারও বিরুদ্ধে রায় নয়"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. The verse records an exchange between God's messenger and a single king in his own court in Egypt. It describes what the text describes: a ruler who denied his Lord, and a prophet who answered him. It licenses nothing against any living person or community, and it is no template for calling a present-day ruler or an opponent Pharaoh. The condemnation in the story falls on that man and on what the Qur'an reports of him; the reader's task is to learn from it, not to hand it out.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি মিসরে একজন রাজার নিজের দরবারে আল্লাহর রাসূলের সঙ্গে তার কথোপকথনের বিবরণ। আয়াত যা বর্ণনা করে, ঠিক ততটুকুই: এক শাসক, যে তার রবকে অস্বীকার করেছিল, আর এক নবী, যিনি তাকে জবাব দিয়েছিলেন। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো শাসক বা প্রতিপক্ষকে ফেরাউন বলে ডাকার ছাঁচও এটা নয়। কাহিনির নিন্দা পড়ে সেই লোকটার ওপর, আর কুরআন তার সম্পর্কে যা জানায় তার ওপর। পাঠকের কাজ এ থেকে শেখা, অন্যের গায়ে তা চাপানো নয়।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it, and none gives an occasion of revelation; the verse belongs to the running exchange that begins at 26:23 and is read inside it. Read that way, it teaches a manner as much as a doctrine. A question meant to belittle was met without belittling. Musa (AS) answered a scoff with the plainest evidence there is, the sky and the ground, and closed on a condition rather than a charge.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই নবী ﷺ-এর কোনো হাদীস আয়াতের সঙ্গে জোড়েনি, নাযিলের কোনো প্রেক্ষাপটও দেয়নি। আয়াতটি ২৬:২৩ থেকে শুরু হওয়া ধারাবাহিক কথোপকথনের অংশ, সেই ধারার ভেতরেই একে পড়তে হয়। এভাবে পড়লে আয়াতটি আকীদার পাশাপাশি আচরণও শেখায়। তুচ্ছ করার জন্য করা প্রশ্নের জবাব এসেছে কাউকে তুচ্ছ না করে। মূসা (আঃ) ঠাট্টার জবাব দিলেন সবচেয়ে স্পষ্ট প্রমাণ দিয়ে, আকাশ আর মাটি দেখিয়ে। আর শেষ করলেন অভিযোগ দিয়ে নয়, একটা শর্ত দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Seeing to Certainty",
+          "bn": "দেখা থেকে নিশ্চয়তায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's reading carries straight into an ordinary day. Each of us is certain of a great deal that we see: that the sky will be there in the morning, that the ground will hold, that there will be air for the next breath. Nobody argues about these things. The verse asks only that this certainty not stop at them. If I am sure of what I see, I am asked to be as sure of the One to whom it belongs. The argument needs no new evidence, only an honest following of the old.",
+            "bn": "তাবারীর পাঠ সোজা চলে আসে আমাদের সাধারণ দিনে। চোখে দেখা অনেক কিছু নিয়েই আমরা নিশ্চিত: সকালে আকাশ থাকবে, পায়ের নিচের মাটি টিকে থাকবে, পরের নিঃশ্বাসের জন্য বাতাস থাকবে। এসব নিয়ে কেউ তর্ক করে না। আয়াত শুধু চায়, এই নিশ্চয়তা যেন জিনিসগুলোতে এসে থেমে না যায়। চোখে যা দেখি তা নিয়ে যদি আমি নিশ্চিত হই, তবে এসব যাঁর, তাঁর ব্যাপারেও আমাকে একই রকম নিশ্চিত হতে বলা হচ্ছে। এ যুক্তির জন্য নতুন প্রমাণ লাগে না। লাগে পুরনো প্রমাণকে সৎভাবে শেষ পর্যন্ত অনুসরণ করা।"
+          },
+          {
+            "en": "It also asks where I place myself in the answer. As-Sa'di's gloss puts the listeners inside the list: and among all that are you. The answer was about the sky, and it was also about the man who asked. The questions it leaves are near ones. When I am asked who my Lord is, can I point to what He has made, rather than to words alone? And is there anyone in my life whom I treat as though what lies between the earth and the sky were in his hands?",
+            "bn": "আয়াতটি এ-ও জিজ্ঞেস করে, জবাবের ভেতরে আমি নিজেকে কোথায় রাখি। সা'দীর ব্যাখ্যা শ্রোতাদেরকেই তালিকার ভেতরে বসিয়ে দেয়: আর এসবের মধ্যে তোমরাও আছ। জবাবটা আকাশ নিয়ে, আবার যে প্রশ্ন করেছিল, তাকে নিয়েও। আয়াত যে প্রশ্নগুলো রেখে যায়, সেগুলো খুব কাছের। কেউ জিজ্ঞেস করলে আমার রব কে, আমি কি শুধু কথা দিয়ে নয়, তাঁর সৃষ্টির দিকে আঙুল তুলে জবাব দিতে পারি? আর আমার জীবনে এমন কেউ কি আছে, যাকে আমি এমনভাবে দেখি যেন আসমান আর যমীনের মাঝের সবকিছু তার হাতে?"
+          }
+        ]
+      }
+    ]
+  },
   "26:26": {
     "sections": [
       {

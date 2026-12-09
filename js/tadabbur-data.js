@@ -49871,6 +49871,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "God could have forced every neck to bow, but the faith that counts is chosen; answer the reminders you already have rather than waiting for a sign that leaves no choice.",
     "lessonBn": "আল্লাহ চাইলে প্রতিটি ঘাড় জোর করে নুইয়ে দিতে পারতেন, কিন্তু কাজে আসে বেছে নেওয়া ঈমান। কোনো উপায় না রাখা নিদর্শনের অপেক্ষা না করে, হাতে থাকা উপদেশগুলোর জবাব দিন।"
+  },
+  "26:24": {
+    "reflectionEn": "Pharaoh asks, \"And what is the Lord of the worlds?\" The question is meant to make Him small enough to wave away. Musa does not answer with a definition. He points instead: the heavens over the palace, the earth under the throne, and everything that moves between them, the air, the birds and the people standing in that hall. All of it has its Lord. Then he adds a quiet condition: if you would be certain. The court was already certain of what its eyes saw every day. The answer asks only that the certainty go one step further, from the things to the One they belong to. I trust my eyes about the sky. Do I let them lead me to its Lord?",
+    "reflectionBn": "ফেরাউন জিজ্ঞেস করে, ‘বিশ্বজগতের রব আবার কী?’ প্রশ্নের উদ্দেশ্য তাঁকে এতটা ছোট করে দেখানো, যাতে এক কথায় উড়িয়ে দেওয়া যায়। মূসা (আঃ) কোনো সংজ্ঞা দেন না। তিনি দেখিয়ে দেন: প্রাসাদের মাথার উপর আসমান, সিংহাসনের নিচে যমীন, আর এ দুয়ের মাঝে যা কিছু চলাফেরা করে। বাতাস, পাখি, এমনকি দরবারে দাঁড়িয়ে থাকা মানুষগুলোও। সবকিছুরই রব আছেন। তারপর জুড়ে দেন একটা শান্ত শর্ত: যদি তোমরা নিশ্চিত বিশ্বাস করতে চাও। রোজ চোখে যা দেখে, তা নিয়ে দরবারের কোনো সন্দেহ ছিল না। জবাবটা শুধু চায়, সেই নিশ্চয়তা আরেক ধাপ এগোক, জিনিস থেকে তার মালিক পর্যন্ত। আকাশের ব্যাপারে আমি নিজের চোখকে বিশ্বাস করি। সেই চোখ কি আমাকে আকাশের রব পর্যন্ত পৌঁছে দেয়?",
+    "pointsEn": [
+      "When I am asked who my Lord is, do I answer with what I have seen Him make and sustain, or only with words I have memorised?",
+      "What am I certain of with my own eyes today, and have I let that certainty carry me to the One who made it?",
+      "Is there a person, an employer or a power in my life that I treat as if all that lies between the earth and the sky depended on it?",
+      "When a question is asked to mock what I believe, can I still answer calmly, with what is plain for anyone to see?",
+      "Which ordinary thing, the sky, the ground or the air I breathe, have I stopped noticing as a sign?"
+    ],
+    "pointsBn": [
+      "কেউ যদি জিজ্ঞেস করে আমার রব কে, আমি কি তাঁর বানানো আর টিকিয়ে রাখা জিনিসগুলো দেখিয়ে জবাব দিই, নাকি শুধু মুখস্থ কিছু কথা বলে থামি?",
+      "আজ নিজের চোখে দেখে আমি কী কী নিয়ে নিশ্চিত? সেই নিশ্চয়তা কি আমাকে তার স্রষ্টা পর্যন্ত নিয়ে গেছে?",
+      "আমার জীবনে এমন কোনো মানুষ, মালিক বা ক্ষমতা কি আছে, যাকে আমি এমনভাবে দেখি যেন আসমান আর যমীনের মাঝের সবকিছু তার ওপর নির্ভর করে?",
+      "আমার বিশ্বাস নিয়ে কেউ ঠাট্টার ছলে প্রশ্ন তুললে আমি কি শান্ত থেকে এমন কিছু দিয়ে জবাব দিতে পারি, যা সবার চোখের সামনে স্পষ্ট?",
+      "আকাশ, মাটি, নিঃশ্বাসের বাতাস: কোন সাধারণ জিনিসকে আমি নিদর্শন হিসেবে দেখা ছেড়ে দিয়েছি?"
+    ],
+    "lessonEn": "Let the certainty you already have about what you see lead you on to its Lord; the heavens, the earth and everything between them, you included, belong to Him.",
+    "lessonBn": "চোখে যা দেখেন, তা নিয়ে আপনার যে নিশ্চয়তা, তাকে তার রব পর্যন্ত পৌঁছাতে দিন। আসমান, যমীন আর এ দুয়ের মাঝের সবকিছু, আপনি নিজেও, তাঁরই।"
   }
 };
 
