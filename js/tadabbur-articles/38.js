@@ -1343,6 +1343,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Whens, One Entrance",
+          "bn": "দুই 'যখন', এক প্রবেশ"
+        },
+        "p": [
+          {
+            "en": "Idh dakhalu 'ala Dawuda: when they entered upon Dawud (AS). The verse runs to 23 Arabic words and completes the sentence that 38:21 opened with the news of the litigants who climbed over into the mihrab. It holds the entry, the alarm, the reassurance and the request; the case itself follows in 38:23 and the verdict in 38:24. Across the two verses the word idh, when, appears twice, and the commentators pause to ask why a single scene needs two of them.",
+            "bn": "ইয দাখালূ আলা দাঊদ: যখন তারা দাঊদ (আঃ)-এর কাছে প্রবেশ করল। আরবিতে আয়াতটি ২৩ শব্দের। ৩৮:২১ আয়াত যে বাক্য শুরু করেছিল প্রাচীর টপকে মিহরাবে নামা বিবাদীদের খবর দিয়ে, এ আয়াত সেটি শেষ করে। এখানে আছে প্রবেশ, ভয়, আশ্বাস আর আবেদন। মামলার বিবরণ আসে ৩৮:২৩ আয়াতে, রায় ৩৮:২৪ আয়াতে। দুই আয়াত মিলিয়ে 'ইয' মানে 'যখন' শব্দটি এসেছে দুবার। একটি দৃশ্যের জন্য দুটি 'যখন' কেন লাগল, মুফাসসিরগণ সেখানে থেমে প্রশ্নটা তোলেন।"
+          },
+          {
+            "en": "At-Tabari reports one grammarian's answer. The two may mean the same thing, as when you say, I struck you when you came in on me, when you dared, so that the coming in is itself the daring. Or one of them may carry the sense of lamma, which ties two events in order, as in I gave to him when he asked, where the asking comes first. Al-Qurtubi gives a plainer reason, that there are two actions, names al-Farra' for the lamma reading, and adds a view that the second idh, with what follows it, explains the first.",
+            "bn": "তাবারী একজন আরবি ব্যাকরণবিদের জবাব উল্লেখ করেন। দুটির অর্থ একই হতে পারে। যেমন কেউ বলে: তাকে মেরেছি যখন সে আমার কাছে ঢুকল, যখন সে দুঃসাহস দেখাল। এখানে ঢোকাটাই দুঃসাহস। আবার একটিকে 'লাম্মা' অর্থে নেওয়া যায়, যা দুটি ঘটনাকে আগে-পরে বাঁধে। যেমন: সে চাইলে আমি তাকে দিলাম, এখানে চাওয়াটা আগে। কুরতুবী সহজ কারণ দেন: কাজ দুটি, তাই 'ইয'ও দুটি। লাম্মা-ব্যাখ্যাটি তিনি ফাররার নামে উল্লেখ করেন। আরেকটি মতও তিনি আনেন: দ্বিতীয় 'ইয' তার পরের অংশসহ প্রথমটিকে ব্যাখ্যা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Over the Wall, Not the Door",
+          "bn": "দরজা দিয়ে নয়, দেয়াল টপকে"
+        },
+        "p": [
+          {
+            "en": "Fa-fazi'a minhum: and he was alarmed by them. At-Tabari raises the obvious question, why fear two people who had only come with a dispute, and answers that they came in on him by a way other than the door that served as the entrance, and entering like that startled him. He adds, as something said, that they came by night, outside the time when he sat to hear people's cases. As-Sa'di likewise says they did not come in through a door, so when they appeared that way he was alarmed and afraid.",
+            "bn": "ফাফাযিআ মিনহুম: আর তিনি তাদের দেখে ভয় পেয়ে গেলেন। তাবারী স্বাভাবিক প্রশ্নটাই তোলেন: দুজন লোক তো শুধু একটা বিবাদ নিয়ে এসেছিল, তাদের দেখে ভয় কেন? তাঁর জবাব, তারা ঢুকেছিল প্রবেশের জন্য রাখা দরজা দিয়ে নয়, অন্য পথে। এভাবে ঢোকাটাই তাঁকে চমকে দিয়েছিল। 'বলা হয়' বলে তিনি আরও আনেন যে তারা এসেছিল রাতে, মানুষের মামলা শোনার নির্ধারিত সময়ের বাইরে। সা'দীও বলেন, তারা দরজা দিয়ে ঢোকেনি। তাই ওভাবে সামনে আসতেই তিনি চমকে উঠলেন, ভয় পেলেন।"
+          },
+          {
+            "en": "Al-Baghawi says they burst in on him in his mihrab without his permission, and that he asked them, what brought you in to me? Ibn Kathir explains the alarm from the place. Dawud (AS) was in his mihrab, the noblest part of his house, and had ordered that no one come in that day; he was aware of nothing until two figures had climbed over into it. Al-Qurtubi gathers the reasons into one list: night, outside the hours for litigants; no permission; and the wall in place of the door.",
+            "bn": "বাগাভী বলেন, তারা অনুমতি ছাড়াই তাঁর মিহরাবে হুড়মুড় করে ঢুকে পড়েছিল, আর তিনি জিজ্ঞেস করেছিলেন: কী তোমাদের আমার কাছে ঢোকাল? ইবন কাসীর ভয়ের কারণ খোঁজেন জায়গাটার মধ্যে। দাঊদ (আঃ) ছিলেন তাঁর মিহরাবে, ঘরের সবচেয়ে সম্মানিত অংশে। সেদিন কেউ যেন না ঢোকে, এমন হুকুমও দিয়ে রেখেছিলেন। হঠাৎ দেখেন দুজন লোক দেয়াল টপকে ভেতরে এসে গেছে। কুরতুবী কারণগুলো একটি তালিকায় জড়ো করেন: রাত, বিবাদীদের আসার সময়ের বাইরে; অনুমতি ছাড়া; আর দরজার বদলে দেয়াল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Prophet Feels Fear",
+          "bn": "নবীর মনেও যখন ভয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi asks the question directly. Dawud (AS) was a prophet; prophethood had strengthened him, revelation had settled his heart, he trusted the rank Allah had given him, and he was of the utmost courage. Why, then, was he alarmed? His answer is that this was the way of the prophets before him: they did not feel safe from being killed or harmed, and it was these that he feared. He points to Musa and Harun (AS), who said, we fear that he may hasten against us or transgress (20:45), and to Allah's reply, do not fear (20:46).",
+            "bn": "কুরতুবী প্রশ্নটা সরাসরি করেন। দাঊদ (আঃ) ছিলেন নবী। নবুওয়াত তাঁকে শক্ত করেছিল, ওহি তাঁর মনকে স্থির করেছিল, আল্লাহর দেওয়া মর্যাদার উপর তাঁর ভরসা ছিল, আর সাহসে তিনি ছিলেন সবার উপরে। তবু ভয় পেলেন কেন? কুরতুবীর জবাব: তাঁর আগের নবীদের পথও এই ছিল। নিহত হওয়া বা কষ্ট পাওয়া থেকে তাঁরা নিজেদের নিরাপদ ভাবতেন না। দাঊদ (আঃ)-এর ভয়ও ছিল এসবেরই। তিনি দেখান মূসা ও হারূন (আঃ)-এর কথা: আমরা ভয় করি, সে আমাদের উপর চড়াও হবে বা সীমা ছাড়াবে (২০:৪৫)। আর আল্লাহর জবাব: তোমরা ভয় করো না (২০:৪৬)।"
+          },
+          {
+            "en": "He adds the messengers' words to Lut (AS), do not fear (29:33), and notes that the two who came to Dawud said the same. Ma'arif al-Qur'an then meets an objection from 33:39, which praises those who fear none but Allah. Following al-Raghib al-Isfahani's al-Mufradat, it separates khawf, fear of being hurt by what causes pain, from khashya, the awe one feels before someone great and majestic. Prophets hold khashya for no one but Allah, it says, while natural fear of harm does not conflict with their rank; what is wrong is letting fear take over and abandoning one's duties.",
+            "bn": "এরপর তিনি আনেন লূত (আঃ)-কে বলা দূতদের কথা: ভয় করবেন না (২৯:৩৩)। আর বলেন, দাঊদ (আঃ)-এর কাছে আসা দুজনও ঠিক এ কথাই বলেছিল। মাআরিফুল কুরআন এখানে ৩৩:৩৯ আয়াত থেকে একটি আপত্তির জবাব দেয়। সে আয়াত তাঁদের প্রশংসা করে, যাঁরা আল্লাহ ছাড়া কাউকে ভয় করেন না। রাগিব ইসফাহানীর আল-মুফরাদাত অনুসরণ করে মাআরিফ দুই ভয়কে আলাদা করে। খাওফ হলো কষ্টদায়ক কিছু থেকে আঘাত পাওয়ার ভয়। খাশইয়া হলো মহান, প্রতাপশালী কারও সামনে ভীতিমেশানো সম্ভ্রম। নবীরা আল্লাহ ছাড়া কারও খাশইয়া রাখেন না। কিন্তু ক্ষতির স্বাভাবিক ভয় তাঁদের মর্যাদার পরিপন্থী নয়। দোষ হলো ভয়কে মন দখল করতে দেওয়া আর দায়িত্ব ছেড়ে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Men or Angels in the Mihrab",
+          "bn": "মিহরাবে মানুষ, না ফেরেশতা"
+        },
+        "p": [
+          {
+            "en": "Many books of tafsir hang a long story on this scene. Ibn Kathir says most of it is taken from the isra'iliyyat, that nothing in it is established from the Prophet ﷺ that must be followed, and that the one raised report, relayed by Ibn Abi Hatim, has no sound chain; the article on 38:24 gives his counsel. This one leaves the story untold, and none of the tafsirs read for this verse attaches a sound hadith to it. What the commentators do weigh on the verse's own words is who the visitors were.",
+            "bn": "অনেক তাফসীরের বই এ দৃশ্যের সঙ্গে একটা লম্বা কাহিনি জুড়ে দেয়। ইবন কাসীর বলেন, এর বেশির ভাগই ইসরাঈলিয়্যাত থেকে নেওয়া, এতে নবী ﷺ থেকে এমন কিছু প্রমাণিত নেই যা মানতে হবে। আর ইবন আবী হাতিম যে একটি মারফূ বর্ণনা আনেন, তার সনদ সহীহ নয়। তাঁর পরামর্শ ৩৮:২৪ আয়াতের প্রবন্ধে আছে। এ প্রবন্ধ সে কাহিনি বলবে না। এ আয়াতের জন্য পড়া কোনো তাফসীরও এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না। আয়াতের নিজের শব্দের উপর দাঁড়িয়ে মুফাসসিরগণ যা বিচার করেন, তা হলো আগন্তুকেরা কারা ছিল।"
+          },
+          {
+            "en": "Al-Qurtubi lists the answers without forcing them together. They were two humans, said an-Naqqash. They were two angels, said a group, and some named them as Jibril and Mika'il. Others said two angels in the form of men. Ath-Tha'labi reports, as something said, that they were two brothers of the Children of Israel, of one father and mother, yet he calls the angel reading the better one, and al-Qurtubi says most of the people of interpretation hold it. Ibn Ishaq, also in al-Qurtubi, says Allah sent two angels to put a dispute to him as a parable.",
+            "bn": "কুরতুবী মতগুলো পাশাপাশি সাজান, জোর করে মেলান না। নাক্কাশ বলেন, তারা ছিল দুজন মানুষ। একদল বলেন, দুজন ফেরেশতা। কেউ কেউ নামও বলেন: জিবরীল ও মীকাঈল। অন্যরা বলেন, মানুষের রূপে দুজন ফেরেশতা। সা'লাবী 'বলা হয়' বলে আনেন যে তারা ছিল বনী ইসরাঈলের দুই ভাই, একই বাবা-মায়ের সন্তান। তবে তিনি ফেরেশতা-মতটিকেই উত্তম বলেন, আর কুরতুবী বলেন, অধিকাংশ তাফসীরবিদ এ মতের পক্ষে। ইবন ইসহাকের কথাও কুরতুবীতে আছে: আল্লাহ দুজন ফেরেশতা পাঠিয়েছিলেন, যারা দৃষ্টান্ত হিসেবে তাঁর সামনে একটি বিবাদ পেশ করবে।"
+          },
+          {
+            "en": "The other mufassirs leave the question where the verse leaves it. At-Tabari calls them simply the two litigants, al-Muyassar the two disputants, and Ibn Kathir two figures who had climbed into the mihrab. Al-Baghawi's wording assumes angels, since he goes on to ask how angels could speak of wrongdoing. The verse says khasm, litigants, and adds nothing about their nature. Those who see men and those who see angels both stand on named authority, and the difference stays open.",
+            "bn": "বাকি মুফাসসিরগণ প্রশ্নটাকে সেখানেই রাখেন, যেখানে আয়াত রেখেছে। তাবারী তাদের শুধু বলেন বিবাদের দুই পক্ষ, মুয়াসসার বলে দুই বিবদমান, আর ইবন কাসীর বলেন দুজন লোক, যারা দেয়াল টপকে মিহরাবে ঢুকেছিল। বাগাভীর ভাষ্য ধরে নেয় তারা ফেরেশতা, কারণ এরপরই তিনি প্রশ্ন তোলেন, ফেরেশতারা জুলুমের কথা বলে কীভাবে। আয়াত শুধু বলে 'খাসম', মানে বিবাদী, তাদের স্বরূপ নিয়ে আর কিছু বলে না। যাঁরা মানুষ দেখেন আর যাঁরা ফেরেশতা দেখেন, দুই দলের পেছনেই নামধারী আলেম আছেন। মতভেদটা খোলাই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Suppose Two Litigants Came",
+          "bn": "ধরুন, দুই বিবাদী এল"
+        },
+        "p": [
+          {
+            "en": "If the visitors were angels, a difficulty follows. They say, one of us has wronged the other, yet angels do not wrong anyone and do not lie. Al-Baghawi answers that the sentence means: what would you say of two litigants, one of whom wronged the other? It belongs, he says, to ma'arid al-kalam, indirect speech that frames a case without asserting a real wrong by either speaker. Al-Qurtubi gives the same answer in his own words: a supposition must be understood, as though they said, suppose we were two litigants, one of whom wronged the other.",
+            "bn": "আগন্তুকেরা যদি ফেরেশতা হন, একটা প্রশ্ন ওঠে। তাঁরা বলছেন, আমাদের একজন অন্যজনের উপর জুলুম করেছে। অথচ ফেরেশতারা কারও উপর জুলুম করেন না, মিথ্যাও বলেন না। বাগাভীর জবাব: বাক্যটির অর্থ হলো, এমন দুই বিবাদী সম্পর্কে আপনি কী বলবেন, যাদের একজন অন্যজনের উপর জুলুম করেছে? তাঁর ভাষায় এটি 'মাআরীদুল কালাম', ঘুরিয়ে বলা কথা। এতে একটা মামলার ছবি দাঁড় করানো হয়, বক্তাদের কারও আসল জুলুম দাবি করা হয় না। কুরতুবী নিজের ভাষায় একই জবাব দেন: এখানে একটা অনুমান উহ্য আছে, যেন তাঁরা বললেন, ধরুন আমরা দুই বিবাদী, যাদের একজন অন্যজনের উপর জুলুম করেছে।"
+          },
+          {
+            "en": "Al-Qurtubi then quotes al-Mawardi, who is firmer still: they were two angels, neither litigants nor wrongdoers, and no lie could come from them; the sense of their words is, what would you say if two litigants came to you and said, one of us has wronged the other? Al-Qurtubi applies the same reading to the account of the ewes in 38:23, which has the form of a report but is meant as a supposed case. On the reading that the visitors were men, no such question arises, since a real quarrel is being brought.",
+            "bn": "এরপর কুরতুবী মাওয়ার্দীর কথা আনেন, যিনি আরও দৃঢ়। তাঁর মতে তাঁরা ছিলেন দুজন ফেরেশতা, সত্যিকারের বিবাদী বা জালিম নন, আর তাঁদের থেকে মিথ্যা আসতেই পারে না। তাঁদের কথার মর্ম হলো: যদি দুই বিবাদী আপনার কাছে এসে বলে, আমাদের একজন অন্যজনের উপর জুলুম করেছে, আপনি কী বলবেন? ৩৮:২৩ আয়াতের দুম্বার বিবরণেও কুরতুবী একই ব্যাখ্যা খাটান। কথাটা খবরের আকারে, কিন্তু উদ্দেশ্য একটা কল্পিত মামলা পেশ করা। আর যাঁরা বলেন আগন্তুকেরা মানুষ ছিল, তাঁদের মতে এ প্রশ্ন ওঠেই না, কারণ তখন সত্যিকারের একটা ঝগড়াই বিচারের জন্য আনা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We, Left Unsaid",
+          "bn": "না-বলা 'আমরা'"
+        },
+        "p": [
+          {
+            "en": "Khasmani, two litigants, stands without its subject. At-Tabari explains that a word has been dropped because the rest of the speech makes it plain: we are two litigants. Arabs, he says, leave unsaid the pronoun of the speaker and of the one addressed, since both are present and the hearer knows who is meant. He quotes lines of poetry, and among his examples are the Prophet's ﷺ words a'ibuna ta'ibuna, returning, repenting (our translation), where we is likewise understood.",
+            "bn": "খাসমান, মানে দুই বিবাদী, শব্দটি এসেছে কর্তা ছাড়া। তাবারী বলেন, একটা শব্দ বাদ পড়েছে, কারণ বাকি কথাই তা বুঝিয়ে দেয়: আমরা দুই বিবাদী। আরবরা বক্তা আর যাকে বলা হচ্ছে, তাদের সর্বনাম প্রায়ই মুখে আনে না। দুজনেই সামনে উপস্থিত, শ্রোতা জানেন কার কথা হচ্ছে। তিনি কবিতার কয়েকটি পঙ্‌ক্তি উদ্ধৃত করেন। তাঁর উদাহরণের মধ্যে আছে নবী ﷺ-এর কথা: আয়িবূনা তায়িবূনা, ফিরছি, তওবা করছি (আমাদের অনুবাদ)। এখানেও 'আমরা' উহ্য।"
+          },
+          {
+            "en": "Those words are not tied to this verse, but they are recorded in Sahih al-Bukhari 1797, where Ibn 'Umar (RA) narrates the Prophet's ﷺ remembrance on returning from a campaign, Hajj or 'Umra. Al-Qurtubi meets a second puzzle: the visitors climbed in the plural, tasawwaru, yet speak as a pair. Al-Khalil says two may be spoken of as a plural, as two people say, we did. Al-Kisa'i says the plural served the narration, and the dual came when the two spoke for themselves. Az-Zajjaj reads simply, we are two litigants.",
+            "bn": "এ কথাগুলো এই আয়াতের সঙ্গে যুক্ত নয়। তবে সহীহ বুখারী ১৭৯৭-এ এগুলো আছে, যেখানে ইবন উমর (রাঃ) বর্ণনা করেন, যুদ্ধ, হজ বা উমরা থেকে ফেরার সময় নবী ﷺ কী জিকির করতেন। কুরতুবী আরেকটি ধাঁধার জবাব দেন। আগন্তুকেরা প্রাচীর টপকাল বহুবচনে, 'তাসাওওয়ারূ', অথচ কথা বলল দ্বিবচনে। খলীল বলেন, দুজনকেও বহুবচনে বলা যায়, যেমন দুজন মানুষ বলে, আমরা করেছি। কিসাঈ বলেন, বর্ণনার অংশে বহুবচন ছিল, আর দুজন যখন নিজেদের কথা নিজেরা বলল, তখন এল দ্বিবচন। যাজ্জাজ সোজাসুজি পড়েন: আমরা দুই বিবাদী।"
+          },
+          {
+            "en": "Then the verb for the wrong. At-Tabari glosses bagha ba'duna 'ala ba'd as one of us overstepped against his fellow without right. Al-Qurtubi defines baghy as transgression and leaving what is due, and shows its range: a wound is said to bagha when its pain grows beyond measure and spreads. The litigants describe their quarrel as a crossing of limits, and in the next breath they ask the judge not to cross a limit himself.",
+            "bn": "এরপর জুলুম বোঝাতে যে ক্রিয়া এসেছে। 'বাগা বা'দুনা আলা বা'দ' তাবারীর ব্যাখ্যায়: আমাদের একজন তার সঙ্গীর উপর অন্যায়ভাবে সীমা লঙ্ঘন করেছে। কুরতুবী 'বাগই'-এর সংজ্ঞা দেন সীমালঙ্ঘন আর প্রাপ্য হক থেকে সরে যাওয়া। শব্দটির পরিধিও দেখান: ক্ষতের ব্যথা মাত্রা ছাড়িয়ে ছড়িয়ে পড়লে আরবরা বলে, ক্ষতটি 'বাগা' করেছে। বিবাদীরা নিজেদের ঝগড়াকে বর্ণনা করছে সীমা পেরোনো বলে। আর পরের নিঃশ্বাসেই বিচারককে বলছে তিনি নিজে যেন সীমা না পেরোন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing Out the Intruders",
+          "bn": "অনুপ্রবেশকারীদের কথা শোনা"
+        },
+        "p": [
+          {
+            "en": "The visitors had climbed a wall, come without leave, and startled a king in his mihrab. Ibn al-'Arabi, quoted by al-Qurtubi, asks why Dawud (AS) did not order them out or discipline them, and offers four possible answers. First, we do not know how his law dealt with screening and permission; even in our own law, he notes, these matters were at first left open until Allah made them clear. Second, if such rules did apply, the sudden alarm may have taken his attention from them.",
+            "bn": "আগন্তুকেরা দেয়াল টপকেছে, অনুমতি ছাড়া ঢুকেছে, মিহরাবে এক বাদশাহকে চমকে দিয়েছে। কুরতুবীর উদ্ধৃতিতে ইবনুল আরাবী প্রশ্ন করেন: দাঊদ (আঃ) তাদের বের করে দিতে বললেন না কেন, শাসন করলেন না কেন? তিনি চারটি সম্ভাব্য জবাব দেন। প্রথমত, তাঁর শরীয়তে পর্দা আর অনুমতির বিধান কেমন ছিল, আমরা জানি না। আমাদের শরীয়তেও শুরুতে এসব বিধান খোলা ছিল, পরে আল্লাহ স্পষ্ট করে দিয়েছেন। দ্বিতীয়ত, এমন বিধান থাকলেও আকস্মিক ভয় হয়তো তাঁর মনোযোগ সেদিক থেকে সরিয়ে দিয়েছিল।"
+          },
+          {
+            "en": "Third, he wished to hear in full what they had come to say, to learn how the matter ended, and to judge whether their intrusion could be borne and whether they had an excuse. Fourth, he may have been in a mosque, where nobody needs permission because no one is barred. Al-Qurtubi adds a fifth answer from al-Qushayri: the two said that since the gatekeepers would not let them in, they reached him by climbing, fearing the quarrel between them would grow worse. Dawud (AS) accepted their excuse and listened to them.",
+            "bn": "তৃতীয়ত, তারা যা বলতে এসেছে তা তিনি পুরোটা শুনতে চেয়েছিলেন। ব্যাপারটা কোথায় গিয়ে দাঁড়ায় জানতে চেয়েছিলেন, আর বুঝতে চেয়েছিলেন, এমন অনুপ্রবেশ সহ্য করা যায় কি না, তাদের কোনো ওজর আছে কি না। চতুর্থত, তিনি হয়তো মসজিদে ছিলেন, যেখানে কাউকে অনুমতি নিতে হয় না, কারণ সেখানে কারও জন্য বাধা নেই। কুরতুবী কুশাইরী থেকে পঞ্চম জবাব যোগ করেন। দুজন বলেছিল: পাহারাদাররা আমাদের ঢুকতে দেয়নি, তাই প্রাচীর বেয়ে এসেছি, ভয় ছিল আমাদের ঝগড়া আরও বেড়ে যাবে। দাঊদ (আঃ) তাদের ওজর মেনে নিলেন, মন দিয়ে তাদের কথা শুনলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws the practical lesson. When someone does something irregular, do not rebuke him on the spot; first hear what he has to say, to learn whether he had a reason. It also notes the boldness of la tushtit: strangers who came late and over a wall began by telling a prophet to be just. Dawud (AS), it says, bore it patiently and answered nothing harsh. As-Sa'di sees the same restraint: since their aim was plainly the truth, he did not take offence at their admonition and did not reproach them.",
+            "bn": "মাআরিফুল কুরআন এখান থেকে কাজের শিক্ষা নেয়। কেউ হঠাৎ নিয়মবিরুদ্ধ কিছু করলে তখনই ধমক দেবেন না। আগে তার কথা শুনুন, জানুন তার কোনো কারণ ছিল কি না। মাআরিফ 'ওয়ালা তুশতিত' কথাটার দুঃসাহসও লক্ষ করে। অচেনা লোক, এসেছে দেরিতে, দেয়াল টপকে, আর শুরুতেই এক নবীকে ইনসাফের উপদেশ দিচ্ছে! মাআরিফ বলে, দাঊদ (আঃ) সবর করলেন, কোনো কড়া কথা বললেন না। সা'দীও একই সংযম দেখেন। তাদের উদ্দেশ্য যে স্পষ্টতই হক, তা জানা ছিল। তাই তিনি তাদের উপদেশে বিরক্ত হননি, তাদের তিরস্কারও করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Do Not Drift Far",
+          "bn": "হক থেকে দূরে নয়"
+        },
+        "p": [
+          {
+            "en": "Fa-hkum baynana bi-l-haqq: judge between us with truth, which at-Tabari glosses as with justice. Then wa la tushtit, which he explains as do not be unjust, and do not go too far in your ruling by leaning with one of us against the other. The early glosses he reports turn the word several ways: Qatada, do not lean; as-Suddi, do not act unjustly; Ibn Zayd, do not depart from the truth. Al-Qurtubi adds al-Akhfash: do not be excessive.",
+            "bn": "ফাহকুম বাইনানা বিলহাক্ক: আমাদের মাঝে হক অনুযায়ী বিচার করুন। তাবারীর ব্যাখ্যায়, ইনসাফের সঙ্গে। তারপর 'ওয়ালা তুশতিত'। তাবারী এর মানে করেন: অবিচার করবেন না, আমাদের একজনের দিকে ঝুঁকে অন্যজনের বিপক্ষে রায়ে বাড়াবাড়ি করবেন না। তিনি পূর্বসূরিদের যে ব্যাখ্যাগুলো আনেন, তাতে শব্দটি নানা দিকে মোড় নেয়। কাতাদা বলেন, ঝুঁকবেন না। সুদ্দী বলেন, অন্যায় করবেন না। ইবন যায়দ বলেন, হক থেকে সরে যাবেন না। কুরতুবী যোগ করেন আখফাশের ব্যাখ্যা: মাত্রা ছাড়াবেন না।"
+          },
+          {
+            "en": "The root is distance, al-Baghawi and al-Qurtubi agree: shattat ad-dar, the house lay far off. Al-Baghawi defines the word as passing beyond the limit, and al-Qurtubi quotes Abu 'Amr: shatat is going beyond the measure in anything. He finds the same word in 18:14, laqad qulna idhan shatata, which he explains as unjust speech, far from the truth. The request, then, is that the ruling not drift from where the truth stands.",
+            "bn": "বাগাভী ও কুরতুবী দুজনেই বলেন, শব্দটির মূলে আছে দূরত্ব: 'শাত্তাতিদ দার', বাড়িটা দূরে সরে গেল। বাগাভী এর সংজ্ঞা দেন সীমা পেরিয়ে যাওয়া। কুরতুবী আবূ আমরের কথা আনেন: যেকোনো ব্যাপারে মাপ ছাড়িয়ে যাওয়াই 'শাতাত'। একই শব্দ তিনি পান ১৮:১৪ আয়াতে, 'লাকাদ কুলনা ইযান শাতাতা', আর এর ব্যাখ্যা দেন অন্যায় কথা, হক থেকে দূরে। তাহলে আবেদনটা হলো, রায় যেন হক যেখানে দাঁড়িয়ে আছে সেখান থেকে সরে না যায়।"
+          },
+          {
+            "en": "Wa-hdina ila sawa' as-sirat: and guide us to the level of the path. At-Tabari reads it as the direct course of the straight road. Qatada said, to its justice and its good; as-Suddi, to just judgment; Ibn Zayd, to the truth that is the truth. Ibn Ishaq relays from Wahb ibn Munabbih, through some people of knowledge: carry us on the truth and do not take us aside from it. Both parties make this request together, so each asks to be guided, whichever way the ruling falls.",
+            "bn": "ওয়াহদিনা ইলা সাওয়াইস সিরাত: আর আমাদের পথের মাঝবরাবর চালান। তাবারী পড়েন: সোজা রাস্তার সরল গতিপথে আমাদের পৌঁছে দিন। কাতাদা বলেন, এর ইনসাফ আর কল্যাণের দিকে। সুদ্দী বলেন, ন্যায্য রায়ের দিকে। ইবন যায়দ বলেন, সেই হকের দিকে, যা আসলেই হক। ইবন ইসহাক কয়েকজন আলেমের মাধ্যমে ওয়াহব ইবন মুনাব্বিহ থেকে আনেন: আমাদের হকের উপর চালান, তা থেকে অন্য দিকে নিয়ে যাবেন না। আবেদনটা দুই পক্ষ একসঙ্গে করছে। তাই রায় যার পক্ষেই যাক, দুজনেই চাইছে সঠিক পথ।"
+          }
+        ]
+      }
+    ]
+  },
   "38:24": {
     "sections": [
       {

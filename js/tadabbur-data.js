@@ -52489,6 +52489,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Life now is the interval; the final cry will grant no pause and will not be turned back. Use the time you are given to hear the reminder and turn to Allah.",
     "lessonBn": "এখনকার জীবনটাই বিরতি। শেষ আওয়াজ কোনো বিরতি দেবে না, তাকে ফেরানোও যাবে না। তাই হাতে পাওয়া সময়ে উপদেশ শুনুন আর আল্লাহর দিকে ফিরে আসুন।"
+  },
+  "38:22": {
+    "reflectionEn": "Two men come over the wall of a prayer chamber instead of through its door, and a prophet-king, given strength and wisdom, is startled. Before he can speak, they tell him not to be afraid, name themselves as two sides of a quarrel, and tell him how to judge: with truth, without leaning, and showing them the straight way. He does not have them thrown out. He lets them talk. The verse makes room for honest fear, since a sudden intrusion alarms even the best of people. It also sets a standard for anyone who must settle a dispute. When someone comes at me the wrong way, or lectures me on fairness, do I shut them out, or do I hear what brought them?",
+    "reflectionBn": "নামাজের ঘরে দুজন লোক ঢুকল দরজা দিয়ে নয়, দেয়াল টপকে। যে নবী-বাদশাহকে শক্তি আর প্রজ্ঞা দেওয়া হয়েছিল, তিনিও চমকে উঠলেন। তিনি মুখ খোলার আগেই তারা বলল, ভয় পাবেন না। নিজেদের পরিচয় দিল এক ঝগড়ার দুই পক্ষ বলে। তারপর বিচারটা কেমন হওয়া চাই, তাও বলে দিল: হক মতো করুন, কারও দিকে ঝুঁকবেন না, আর আমাদের সোজা পথ দেখান। তিনি তাদের বের করে দিলেন না, কথা বলতে দিলেন। হঠাৎ কেউ ঢুকে পড়লে ভালো মানুষও ভয় পান, আয়াতটি সেই সৎ ভয়ের জায়গা রাখে। আবার যাকে বিবাদ মেটাতে হয়, তার সামনে একটা মাপকাঠিও দাঁড় করায়। কেউ ভুল পথে আমার কাছে এলে, কিংবা ইনসাফ নিয়ে আমাকেই উপদেশ দিলে, আমি কি দরজা বন্ধ করে দিই, নাকি শুনি কী তাকে এখানে টেনে এনেছে?",
+    "pointsEn": [
+      "When someone breaks in on my time or my space, is my first move anger, or a question about what brought them?",
+      "Do I treat my own fear at a sudden threat as a failing, or accept it and still do what is due?",
+      "When someone who needs my help also tells me how to do my job, can I bear the tone and attend to the need?",
+      "In the quarrels I settle at home or at work, which side am I already leaning toward before I have heard both?",
+      "When I ask for a fair hearing, do I also ask to be guided to what is right, even if it goes against me?"
+    ],
+    "pointsBn": [
+      "কেউ যখন হুট করে আমার সময়ে বা আমার জায়গায় ঢুকে পড়ে, আমার প্রথম প্রতিক্রিয়া কি রাগ, নাকি জানতে চাওয়া যে কী তাকে এখানে আনল?",
+      "হঠাৎ বিপদ দেখে ভয় পেলে আমি কি নিজেকে দুর্বল ভাবি, নাকি ভয়টা মেনে নিয়েও যা করার তা করে যাই?",
+      "যে আমার সাহায্য চাইছে, সে-ই যদি আমার কাজ কীভাবে করতে হবে তা শেখাতে আসে, আমি কি তার সুরটা সয়ে নিয়ে তার প্রয়োজনটা দেখতে পারি?",
+      "ঘরে বা কর্মস্থলে যেসব ঝগড়া আমি মেটাই, দুই পক্ষের কথা শোনার আগেই আমি মনে মনে কোন দিকে ঝুঁকে থাকি?",
+      "ন্যায্য শুনানি চাওয়ার সময় আমি কি এটাও চাই যে আমাকে সঠিক পথ দেখানো হোক, রায় আমার বিপক্ষে গেলেও?"
+    ],
+    "lessonEn": "When someone comes to you the wrong way or speaks too boldly, hear them out before you rebuke, and judge between people with truth, leaning toward neither side.",
+    "lessonBn": "কেউ ভুল পথে এলে বা বেশি কড়া কথা বললে ধমক দেওয়ার আগে তার কথা শুনুন, আর মানুষের মাঝে হক মতো বিচার করুন, কোনো পক্ষের দিকে না ঝুঁকে।"
   }
 };
 
