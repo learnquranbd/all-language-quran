@@ -46657,6 +46657,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live as one who will be asked, by a Lord who already knows the answer, about what you did, and let your deeds make your words of faith true.",
     "lessonBn": "এমনভাবে বাঁচুন যেন আপনাকে জিজ্ঞেস করা হবে আপনি কী করেছেন, আর প্রশ্নকর্তা রব উত্তরটা আগেই জানেন। আপনার আমল যেন আপনার ঈমানের কথাকে সত্য প্রমাণ করে।"
+  },
+  "15:97": {
+    "reflectionEn": "The verses before this one promise protection from the mockers. This one turns to the person being mocked. Allah does not say the insults were harmless, or that they should not hurt. He says: We already know that your chest grows tight at what they say. The tightness is named, and nothing in the words blames it. Being known comes first, before any instruction. Only then does the next verse give something to do: glorify, bow down, keep worshipping. When words aimed at my faith sting, do I hide the sting from Allah as if it were a weakness to be ashamed of? Or do I bring it to Him, knowing He already knows, and let that steady me enough to carry on?",
+    "reflectionBn": "আগের আয়াতগুলোতে ঠাট্টাকারীদের হাত থেকে রক্ষার প্রতিশ্রুতি। এ আয়াত ফিরে তাকায় সেই মানুষটির দিকে, যাঁকে নিয়ে ঠাট্টা হচ্ছে। আল্লাহ বলেন না যে কথাগুলো নিরীহ ছিল, কিংবা এতে কষ্ট পাওয়ার কিছু নেই। তিনি বলেন: আমি তো জানি, তারা যা বলে তাতে তোমার বুক সংকুচিত হয়। কষ্টটার নাম নেওয়া হলো, অথচ কোনো দোষারোপ নেই। আগে আসে জানা, কোনো নির্দেশের আগেই। তারপর পরের আয়াত হাতে কাজ তুলে দেয়: তাসবীহ পড়ো, সিজদা করো, ইবাদতে লেগে থাকো। আমার ঈমান নিয়ে বলা কথা যখন বুকে বেঁধে, আমি কি সেই ব্যথা আল্লাহর কাছ থেকে লুকাই, যেন এটা লজ্জার দুর্বলতা? নাকি তাঁর কাছেই নিয়ে যাই, এই ভরসায় যে তিনি আগে থেকেই জানেন, আর সেই জানাটুকুই আমাকে সামনে চলার জোর দেয়?",
+    "pointsEn": [
+      "When something said about my faith hurts, do I treat the hurt as a failure to be hidden, or as something Allah already knows?",
+      "Whose words have tightened my chest lately, and have I let them slow down what I was meant to keep doing?",
+      "Do I notice the hurt carried by the people who stand beside me, and not only my own?",
+      "When a matter presses on me, is prayer the first place I go or the last?",
+      "Can I bear a delay in seeing wrong answered without deciding that it will never be answered?"
+    ],
+    "pointsBn": [
+      "আমার ঈমান নিয়ে কেউ কিছু বললে যে কষ্ট হয়, সেটাকে কি আমি লুকিয়ে রাখার মতো ব্যর্থতা ভাবি, নাকি এমন কিছু, যা আল্লাহ আগেই জানেন?",
+      "ইদানীং কার কথায় আমার বুক ভারী হয়েছে? সেই কথা কি আমার করণীয় কাজের গতি কমিয়ে দিয়েছে?",
+      "আমার পাশে যারা দাঁড়িয়ে আছে, তাদের বুকের ভারটাও কি আমার চোখে পড়ে, নাকি শুধু নিজেরটাই দেখি?",
+      "কোনো বিষয় যখন চেপে ধরে, সালাত কি আমার প্রথম আশ্রয়, নাকি সবশেষের?",
+      "অন্যায়ের জবাব আসতে দেরি হলে আমি কি ধৈর্য ধরতে পারি, নাকি ধরে নিই যে জবাব আর কোনোদিন আসবে না?"
+    ],
+    "lessonEn": "When people's words tighten your chest, remember that Allah already knows; let that steady you, then turn to praise and prayer and keep doing what you were given to do.",
+    "lessonBn": "মানুষের কথায় বুক সংকুচিত হলে মনে রাখুন, আল্লাহ আগেই জানেন। এই জানা আপনাকে স্থির রাখুক। তারপর তাসবীহ আর সালাতে ফিরুন, আর যে দায়িত্ব পেয়েছেন তা চালিয়ে যান।"
   }
 };
 

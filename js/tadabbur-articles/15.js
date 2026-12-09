@@ -7231,6 +7231,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:97": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Mockers to Him",
+          "bn": "ঠাট্টাকারীদের থেকে তাঁর দিকে"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad na'lamu annaka yadiqu sadruka bi-ma yaqulun: and We already know that your chest grows tight at what they say. Seven Arabic words, set close to the end of Surat al-Hijr. Just before them, 15:94 to 15:96 command the Prophet ﷺ to proclaim what he is commanded and to turn away from the mushrikun, promise that Allah is sufficient for him against the mockers, and warn those who set up another god beside Allah that they will come to know.",
+            "bn": "ওয়া লাকাদ না'লামু আন্নাকা ইয়াদীকু সাদরুকা বিমা ইয়াকূলূন: আর আমি তো জানি, তারা যা বলে তাতে তোমার বুক সংকুচিত হয়। আরবিতে সাতটি শব্দ, সূরা হিজরের একেবারে শেষ প্রান্তে। এর ঠিক আগে ১৫:৯৪ থেকে ১৫:৯৬ আয়াতে তিনটি কথা এসেছে। নবী ﷺ-কে হুকুম দেওয়া হয়েছে, যা আদেশ করা হয় তা প্রকাশ্যে ঘোষণা করতে আর মুশরিকদের থেকে মুখ ফিরিয়ে নিতে। ঠাট্টাকারীদের বিরুদ্ধে আল্লাহই তাঁর জন্য যথেষ্ট, এই প্রতিশ্রুতি দেওয়া হয়েছে। আর যারা আল্লাহর সাথে অন্য ইলাহ দাঁড় করায়, তাদের সতর্ক করা হয়েছে: শীঘ্রই তারা জানতে পারবে।"
+          },
+          {
+            "en": "This verse changes the direction of the speech. Those verses face outward, towards the message and the people opposing it. This verse faces inward, towards what the opposition was doing to the man who carried the message. Right after it, 15:98 gives two commands, glorify with the praise of your Lord and be among those who prostrate, and 15:99 extends them to the end of life. The article on 15:99 follows those commands; this article stays with the sentence that comes before them.",
+            "bn": "এ আয়াতে এসে কথার মুখ ঘুরে যায়। আগের আয়াতগুলোর নজর বাইরের দিকে: বার্তার দিকে, আর যারা তার বিরোধিতা করছে তাদের দিকে। এ আয়াতের নজর ভেতরের দিকে। বিরোধিতা বার্তাবাহকের মনে কী করছিল, সেটাই এখানে কথা। এর পরেই ১৫:৯৮ আয়াতে দুটি হুকুম: তোমার রবের প্রশংসাসহ তাসবীহ পাঠ করো, আর সিজদাকারীদের অন্তর্ভুক্ত হও। ১৫:৯৯ আয়াত সেই হুকুম জীবনের শেষ পর্যন্ত টেনে নেয়। ১৫:৯৯-এর প্রবন্ধে হুকুমগুলোর আলোচনা আছে। এখানে আমরা থামব তার আগের বাক্যটিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Before Being Told",
+          "bn": "হুকুমের আগে জানা"
+        },
+        "p": [
+          {
+            "en": "The sentence opens not with a command or a promise but with knowledge. Na'lamu, We know, is in the present tense, and the commentators keep it at the front. At-Tabari restates it as an address: and We already know, O Muhammad, that your chest grows tight. Ibn Kathir recasts the opening with inna and the lam of emphasis, wa-inna la-na'lamu ya Muhammad: and indeed We surely know, O Muhammad. The Muyassar keeps the plain form and adds its own vocative: We know of the constriction of your chest, O Messenger.",
+            "bn": "বাক্যটি শুরু হয় হুকুম বা প্রতিশ্রুতি দিয়ে নয়, জানা দিয়ে। না'লামু, আমি জানি: ক্রিয়াটি বর্তমান কালের, আর তাফসীরকারেরাও একে সামনেই রাখেন। তাবারী একে সম্বোধনের রূপ দেন: হে মুহাম্মাদ, আমি তো জানি, তোমার বুক সংকুচিত হয়। ইবন কাসীর শুরুটা বলেন ইন্না আর জোর দেওয়ার লাম যোগ করে: ওয়া ইন্না লা-না'লামু ইয়া মুহাম্মাদ, হে মুহাম্মাদ, নিশ্চয়ই আমি ভালো করেই জানি। মুয়াসসার সাদামাটা রূপটাই রাখে, সঙ্গে নিজের একটি সম্বোধন জুড়ে দেয়: হে রাসূল, তোমার বুকের সংকোচন আমি জানি।"
+          },
+          {
+            "en": "Read in order, the passage tells the Prophet ﷺ that he is known before it tells him what to do. Nothing in the wording reproaches the tightness. No clause says the chest should not have tightened, or that feeling it fell short of anything. The verse reports Allah's knowledge of it, and the remedy follows in the next verse as work to be done, not as a correction. Whoever carries truth to people who resent it hears this first: the weight you carry has been seen.",
+            "bn": "ক্রম ধরে পড়লে দেখা যায়, কী করতে হবে তা বলার আগে নবী ﷺ-কে জানানো হচ্ছে যে তাঁর অবস্থা জানা। শব্দগুলোতে সংকোচনের জন্য কোনো তিরস্কার নেই। কোথাও বলা হয়নি যে বুক সংকুচিত হওয়া উচিত হয়নি, কিংবা এই অনুভূতি কোনো ঘাটতির লক্ষণ। আয়াতটি শুধু জানায়, আল্লাহ তা জানেন। প্রতিকার আসে পরের আয়াতে, করণীয় কাজ হিসেবে, সংশোধন হিসেবে নয়। যে মানুষ বিরূপ লোকদের কাছে সত্য নিয়ে যায়, সে প্রথমে এই কথাটাই শোনে: তোমার বোঝা দেখা হয়েছে।"
+          },
+          {
+            "en": "That order is worth keeping in mind before any lesson is drawn. A reader who jumps straight to glorify and prostrate can turn 15:98 into a brisk instruction: stop feeling, start praying. The passage itself does not move that fast. It stays for one sentence with the person, and only then sets him to praise. The practice that follows grows out of that knowledge rather than replacing it, and the one who prays does so as someone already understood.",
+            "bn": "কোনো শিক্ষা টানার আগে এই ক্রমটা মনে রাখা ভালো। যে পাঠক সরাসরি তাসবীহ আর সিজদার হুকুমে চলে যান, তিনি ১৫:৯৮-কে একটা তাড়াহুড়োর নির্দেশ বানিয়ে ফেলতে পারেন: অনুভূতি থামাও, সালাত শুরু করো। আয়াতগুলো এত তাড়াহুড়ো করে না। পুরো একটি বাক্য সেগুলো মানুষটির কাছে থামে, তারপর তাঁকে প্রশংসায় লাগায়। পরের আমল সেই জানা থেকেই জন্ম নেয়, তার জায়গা দখল করে না। যিনি সালাত পড়েন, তিনি পড়েন এমন একজন হিসেবে, যাঁর অবস্থা আগেই বোঝা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Heart Is Housed",
+          "bn": "হৃদয়ের ঘর বুক"
+        },
+        "p": [
+          {
+            "en": "Yadiqu sadruka: your chest grows tight. Al-Qurtubi explains sadr as qalb, your heart, and gives the reason in a clause: because the chest is the seat of the heart. The tightening the verse names is therefore inward. It is not a physical complaint but the heart's own narrowing under pressure. Ibn Kathir pairs two words for it, inqibad and diq sadr, a contraction and a tightness of the chest, and says it comes over the Prophet ﷺ from their harm towards him.",
+            "bn": "ইয়াদীকু সাদরুকা: তোমার বুক সংকুচিত হয়। কুরতুবী সাদর শব্দের ব্যাখ্যা দেন কলব, অর্থাৎ তোমার অন্তর। কারণটাও এক কথায় বলেন: বুকই অন্তরের ঠিকানা। তাই আয়াত যে সংকোচনের কথা বলছে, তা ভেতরের। শরীরের কোনো অসুখ নয়, চাপের নিচে অন্তরের নিজেরই গুটিয়ে আসা। ইবন কাসীর এর জন্য দুটি শব্দ পাশাপাশি রাখেন: ইনকিবাদ আর দীকুস সাদর, গুটিয়ে আসা আর বুকের সংকীর্ণতা। তিনি বলেন, এটা নবী ﷺ-এর মনে আসে তাঁর প্রতি তাদের দেওয়া কষ্ট থেকে।"
+          },
+          {
+            "en": "At-Tabari adds a third word. After restating the verse he says: and that this yuhrijuka, from the root h-r-j, which gives haraj, narrowness and strain. The Muyassar uses only the first of Ibn Kathir's pair, the inqibad of your chest. Between them the commentators describe a single experience from slightly different sides: a heart drawn in on itself, a chest that feels short of room, a person hemmed in by what he keeps on hearing.",
+            "bn": "তাবারী যোগ করেন তৃতীয় একটি শব্দ। আয়াতটি নিজের ভাষায় বলার পর তিনি লেখেন: আর এটা তোমাকে ইউহরিজুকা করে। ধাতু হ-র-জ, যা থেকে এসেছে হারাজ, অর্থাৎ সংকীর্ণতা আর টানাপোড়েন। মুয়াসসার ইবন কাসীরের জোড়ার প্রথম শব্দটিই নেয়: তোমার বুকের ইনকিবাদ। সব মিলিয়ে তাফসীরকারেরা একটিই অভিজ্ঞতা ভিন্ন ভিন্ন দিক থেকে দেখান। অন্তর নিজের ভেতরে গুটিয়ে আসে, বুকে যেন জায়গা কমে যায়, আর যা বারবার কানে আসে তার চাপে মানুষটি চারদিক থেকে ঘেরাও হয়ে পড়ে।"
+          },
+          {
+            "en": "The verb yadiqu is in the imperfect, and Ibn Kathir keeps that sense in his own words: yahsulu laka, it comes over you. That fits the setting. The words of the mockers were not a single remark; 15:91 and 15:95 speak of people who cut the Book into labelled portions and of mockers. The tightness rose with each new round of it. The verse describes a heart that felt each blow, which is what caring for a message looks like when the message is refused by the very people it was meant to reach.",
+            "bn": "ইয়াদীকু ক্রিয়াটি এসেছে চলমান রূপে। ইবন কাসীরও নিজের ভাষায় সেই ভাব রাখেন: ইয়াহসুলু লাকা, তোমার উপর তা এসে পড়ে। প্রেক্ষাপটের সাথে এটা মেলে। ঠাট্টাকারীদের কথা একবার বলা হয়ে থেমে যায়নি। ১৫:৯১ ও ১৫:৯৫ আয়াত এমন লোকদের কথা বলে, যারা কিতাবকে টুকরো টুকরো করে তকমা লাগাত, আর ঠাট্টাকারীদের কথা। প্রতিটি নতুন দফায় বুকের চাপও বাড়ত। আয়াতটি এমন এক অন্তরের ছবি আঁকে, যা প্রতিটি আঘাত টের পেয়েছে। যাদের কাছে পৌঁছানোর আশা ছিল, তারাই যখন বার্তা ফিরিয়ে দেয়, তখন বার্তার প্রতি দরদ এভাবেই দেখা দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denial, Mockery and the Ear",
+          "bn": "অস্বীকার, বিদ্রূপ আর কান"
+        },
+        "p": [
+          {
+            "en": "Bi-ma yaqulun: at what they say. The verse leaves the content of their speech unstated, and the commentators fill it in from the context. At-Tabari: what these mushrikun of your people say in their denial of you and their mockery of you and of what you brought them. As-Sa'di names the same pair, takdhib and istihza', denial and mockery. The Muyassar widens it a little: what the mushrikun say about you and about your call.",
+            "bn": "বিমা ইয়াকূলূন: তারা যা বলে তাতে। কী বলত, আয়াত তা খুলে বলে না। তাফসীরকারেরা প্রসঙ্গ থেকে তা পূরণ করেন। তাবারীর ভাষায়: তোমার কওমের এই মুশরিকরা যা বলে, তোমাকে মিথ্যা বলা আর তোমাকে ও তোমার আনা বাণীকে নিয়ে ঠাট্টা করা। সা'দীও একই জোড়ার নাম নেন: তাকযীব আর ইস্তিহযা, মিথ্যা প্রতিপন্ন করা আর উপহাস। মুয়াসসার পরিধিটা একটু বাড়ায়: মুশরিকরা তোমার সম্পর্কে আর তোমার দাওয়াত সম্পর্কে যা বলে।"
+          },
+          {
+            "en": "Al-Qurtubi turns from the speakers to the listener: what you hear of the denial of you and the rejection of your word. In his reading the injury lies in what reaches the ear, the steady sound of one's message being turned back. Al-Baghawi's note on this verse begins mid-sentence, carrying on from his discussion of 15:91 and 15:95. It adds a report he introduces with qila, it was said: that when certain surahs came down, the mockers would gather and say in mockery, this is in Surat al-Baqarah, this is in Surat an-Nahl, this is in Surat al-'Ankabut, and Allah sent down this verse.",
+            "bn": "কুরতুবী বক্তাদের থেকে চোখ ফেরান শ্রোতার দিকে: তোমাকে মিথ্যা বলা আর তোমার কথা ফিরিয়ে দেওয়ার যা কিছু তুমি শোনো। তাঁর পাঠে আঘাতটা লাগে কানে পৌঁছানো কথায়, নিজের বার্তা অবিরাম ফেরত আসার শব্দে। এ আয়াতে বাগাভীর আলোচনা শুরু হয় একটি বাক্যের মাঝখান থেকে, ১৫:৯১ ও ১৫:৯৫-এর আলোচনার জের ধরে। তিনি একটি বর্ণনা যোগ করেন 'কীলা', অর্থাৎ 'বলা হয়েছে' বলে। তাতে আছে, কিছু সূরা নাযিল হলে ঠাট্টাকারীরা জড়ো হয়ে উপহাস করে বলত: এটা সূরা বাকারায়, এটা সূরা নাহলে, এটা সূরা আনকাবূতে। তখন আল্লাহ এ আয়াত নাযিল করেন।"
+          },
+          {
+            "en": "Al-Baghawi gives that report under qila and with no chain in this note, so it is a mention and not an established cause of revelation; none of the commentators fetched here gives an established sabab for the verse. A word is also owed about the people it describes. The verse speaks of the mushrikun of Makkah who mocked the Prophet ﷺ and what he brought. It describes what the text describes, and it licenses nothing against any living person or community.",
+            "bn": "বাগাভী বর্ণনাটি এনেছেন 'কীলা' বলে, আর এই আলোচনায় কোনো সনদ দেননি। তাই এটা শুধু উল্লেখ, নাযিলের প্রতিষ্ঠিত কারণ নয়। এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের প্রতিষ্ঠিত শানে নুযূল দেয় না। যাদের কথা আয়াতে এসেছে, তাদের ব্যাপারেও একটি কথা বলা দরকার। আয়াতটি মক্কার সেই মুশরিকদের কথা বলে, যারা নবী ﷺ আর তাঁর আনা বাণী নিয়ে ঠাট্টা করত। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Companions Heard It Too",
+          "bn": "সাহাবিরাও শুনেছেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's gloss on bi-ma yaqulun does not stop at the Prophet ﷺ. It goes on: and what befalls you, and what befalls your Companions from your enemies. The verbs in both clauses come from n-y-l, to reach or to befall. In his reading, the knowledge announced in the verse takes in the harm that reached the believers around the Prophet ﷺ as well as the harm aimed at him. None of the other commentators fetched here says this; it is al-Qurtubi's addition, and it is worth carrying.",
+            "bn": "বিমা ইয়াকূলূন-এর ব্যাখ্যায় কুরতুবী শুধু নবী ﷺ-এ থেমে যান না। তিনি আরও বলেন: আর শত্রুদের হাতে যা তোমার উপর এসে পড়ে, আর যা তোমার সাহাবিদের উপর এসে পড়ে। দুই বাক্যাংশেরই ক্রিয়া ন-য়-ল ধাতু থেকে, যার অর্থ পৌঁছানো বা উপর এসে পড়া। তাঁর পাঠে আয়াতে যে জানার ঘোষণা, তাতে নবী ﷺ-কে লক্ষ্য করে দেওয়া কষ্ট যেমন আছে, তেমনি আছে তাঁর আশপাশের মুমিনদের উপর আসা কষ্টও। এখানে দেখা অন্য কোনো তাফসীরকার এ কথা বলেননি। এটা কুরতুবীর সংযোজন, আর মনে রাখার মতো।"
+          },
+          {
+            "en": "It suits the passage. Mockery of a messenger is never only personal. Those who believed with him heard the same labels and shared the same ridicule. Al-Qurtubi's single clause folds them into the address: what they suffered was known as well. Anyone who has stood beside a person being mocked for their faith knows that the hurt spreads to those standing close, and that much of it is never spoken aloud.",
+            "bn": "আয়াতগুলোর সাথে কথাটা খাপ খায়। একজন রাসূলকে নিয়ে বিদ্রূপ কখনো শুধু তাঁর একার ব্যাপার থাকে না। যারা তাঁর সাথে ঈমান এনেছিলেন, তাঁরাও একই তকমা শুনেছেন, একই উপহাসের ভাগ নিয়েছেন। কুরতুবীর একটি বাক্যাংশ তাঁদেরও এই সম্বোধনের ভেতরে টেনে আনে: তাঁদের কষ্টও জানা ছিল। ঈমানের কারণে কাউকে ঠাট্টার শিকার হতে দেখে যে পাশে দাঁড়িয়েছে, সে জানে, কষ্টটা কাছের মানুষদের গায়েও লাগে। আর তার বেশিরভাগই কখনো মুখে আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Respite Without Neglect",
+          "bn": "অবকাশ আছে, অবহেলা নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse with a turn the others do not make. After naming the denial and the mockery, he writes: so We are able to uproot them with punishment and to hasten for them what they deserve, but Allah gives them respite and does not neglect them. In Arabic the last phrase pairs two verbs, yumhiluhum wa-la yuhmiluhum. The first, from m-h-l, means to grant time; the second, from h-m-l, means to leave unattended. The same three letters, in a different order, mark the difference between delay and disregard.",
+            "bn": "সা'দী আয়াতটিকে এমন এক দিকে নিয়ে যান, যেদিকে অন্যরা যান না। অস্বীকার আর বিদ্রূপের কথা বলার পর তিনি লেখেন: আমি তাদের আযাব দিয়ে সমূলে উপড়ে ফেলতে পারি, তাদের প্রাপ্য শাস্তি এখনই দিতে পারি। কিন্তু আল্লাহ তাদের অবকাশ দেন, অবহেলা করেন না। আরবিতে শেষ কথাটি দুটি ক্রিয়ার জোড়: ইউমহিলুহুম ওয়া লা ইউহমিলুহুম। প্রথমটি ম-হ-ল ধাতু থেকে, অর্থ সময় দেওয়া। দ্বিতীয়টি হ-ম-ল থেকে, অর্থ খেয়াল না রেখে ফেলে রাখা। একই তিনটি অক্ষর, শুধু ক্রম আলাদা, আর তাতেই দেরি আর উপেক্ষার মধ্যে পার্থক্য।"
+          },
+          {
+            "en": "As-Sa'di's reading explains why the knowledge in this verse is not followed by an immediate blow. The Prophet's ﷺ distress is known, the mockers' words are known, and the power to end the matter at once is not in doubt. What remains is a delay, and as-Sa'di insists the delay is not indifference. 15:96 has already said fa-sawfa ya'lamun, they will come to know; his line describes the space between that warning and its arrival.",
+            "bn": "এ আয়াতে জানার ঘোষণার পর কেন তৎক্ষণাৎ কোনো আঘাত আসে না, সা'দীর পাঠ তার ব্যাখ্যা দেয়। নবী ﷺ-এর কষ্ট জানা, ঠাট্টাকারীদের কথাও জানা, আর বিষয়টা এক মুহূর্তে শেষ করে দেওয়ার ক্ষমতা নিয়েও কোনো সন্দেহ নেই। বাকি থাকে শুধু সময়ের ব্যবধান। সা'দী জোর দিয়ে বলেন, এই ব্যবধান উদাসীনতা নয়। ১৫:৯৬ আয়াত আগেই বলেছে, ফা-সাওফা ইয়া'লামূন, শীঘ্রই তারা জানবে। সতর্কবাণী আর তার বাস্তবায়নের মাঝের সময়টুকুকেই সা'দীর বাক্য বর্ণনা করে।"
+          },
+          {
+            "en": "For a reader, this separates two things that pain tends to merge. A wrong left unanswered today is easily taken as a wrong that will never be answered. As-Sa'di's pairing refuses that step: time given is not a verdict of innocence. It does not, however, make anyone the judge of when or how the reckoning comes, and it gives no one leave to hasten it on Allah's behalf. The respite is His, and so is the reckoning.",
+            "bn": "পাঠকের জন্য এ কথা এমন দুটি জিনিস আলাদা করে দেয়, যা কষ্টের সময় মিশে যায়। আজ যে অন্যায়ের জবাব আসেনি, মন সহজেই ধরে নেয় তার জবাব আর কখনো আসবে না। সা'দীর জোড়া শব্দ এই লাফটা মানে না। সময় দেওয়া মানে নির্দোষ ঘোষণা নয়। তবে এতে কেউ বিচারক হয়ে যায় না যে ঠিক করবে হিসাব কবে বা কীভাবে হবে। আল্লাহর পক্ষ হয়ে সেটা তাড়াতাড়ি ঘটানোর অনুমতিও কাউকে দেওয়া হয়নি। অবকাশ তাঁর, হিসাবও তাঁর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports on Turning to Prayer",
+          "bn": "সালাতে ফেরার দুটি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads this verse with 15:98, and his paraphrase of the remedy is followed in the article on 15:99. Here he adds two narrations, neither of which mentions this verse. The first he cites from Imam Ahmad through Nu'aym ibn Hammar, noting that Abu Dawud narrated it through Makhul from Kathir ibn Murrah in similar wording. Abu Dawud's text (1289) reads: \"Narrated Nu'aym ibn Hammar: I heard the Messenger of Allah (ﷺ) say: Allah, the Exalted, says: Son of Adam, do not be helpless in performing four rak'ahs for Me at the beginning of the day: I will supply what you need till the end of it.\"",
+            "bn": "ইবন কাসীর এ আয়াত পড়েন ১৫:৯৮-এর সাথে মিলিয়ে। প্রতিকার নিয়ে তাঁর ব্যাখ্যা ১৫:৯৯-এর প্রবন্ধে আলোচিত হয়েছে। এখানে তিনি দুটি বর্ণনা যোগ করেন, যার কোনোটিতেই এ আয়াতের উল্লেখ নেই। প্রথমটি তিনি আনেন ইমাম আহমাদ থেকে, নুআইম ইবন হাম্মার (রাঃ)-এর সূত্রে। সাথে জানান, আবু দাউদ এটি মাকহুল হয়ে কাসীর ইবন মুররার সূত্রে কাছাকাছি শব্দে বর্ণনা করেছেন। আবু দাউদের পাঠ (১২৮৯): \"নুআইম ইবন হাম্মার (রাঃ) বলেন, আমি রাসূলুল্লাহ ﷺ-কে বলতে শুনেছি: মহান আল্লাহ বলেন, হে আদম সন্তান, দিনের শুরুতে আমার জন্য চারটি রাকআত আদায়ে অপারগ হয়ো না, দিনের শেষ পর্যন্ত তোমার যা দরকার আমি জোগাব।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Abu Dawud gives no grading of his own for it. Ibn Kathir brings it in to illustrate be among those who prostrate: prayer at the start of the day, answered by Allah's sufficiency for the rest of it. The second narration is a sentence Ibn Kathir states without naming a source: that the Messenger of Allah ﷺ, when a matter distressed him, prayed. Abu Dawud records it (1319): \"Hudhaifah said: When anything distressed the Prophet (ﷺ), he prayed.\" Here too Abu Dawud adds no grading.",
+            "bn": "আবু দাউদ নিজে এর কোনো মান উল্লেখ করেননি। ইবন কাসীর এটি আনেন 'সিজদাকারীদের অন্তর্ভুক্ত হও' কথাটির দৃষ্টান্ত হিসেবে: দিনের শুরুতে সালাত, আর তার জবাবে বাকি দিনের জন্য আল্লাহর যথেষ্ট হয়ে যাওয়া। দ্বিতীয় বর্ণনাটি ইবন কাসীর এক বাক্যে বলেন, কোনো সূত্রের নাম না নিয়ে: কোনো বিষয় রাসূলুল্লাহ ﷺ-কে চিন্তায় ফেললে তিনি সালাত পড়তেন। আবু দাউদ এটি লিপিবদ্ধ করেছেন (১৩১৯): \"হুযাইফা (রাঃ) বলেন: কোনো বিষয় নবী ﷺ-কে চিন্তায় ফেললে তিনি সালাত আদায় করতেন।\" (আমাদের অনুবাদ) এখানেও আবু দাউদ কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "Both reports are general. They speak of prayer and of distress, not of this verse, and no commentator fetched here attaches a sound hadith to 15:97 itself. What the reports show is a habit the passage points towards: a chest that tightens under pressure is brought to prayer, and He who already knows it is addressed directly. The verse names the pressure; the reports show how it was met, day after day, in practice.",
+            "bn": "দুটি বর্ণনাই সাধারণ। এগুলো সালাত আর দুশ্চিন্তার কথা বলে, এ আয়াতের কথা নয়। এখানে দেখা কোনো তাফসীরকার ১৫:৯৭ আয়াতের সাথে কোনো সহীহ হাদীস যুক্ত করেননি। বর্ণনাগুলো যা দেখায় তা এক অভ্যাস, যার দিকে আয়াতগুলো ইঙ্গিত করে। চাপে বুক সংকুচিত হলে তা সালাতে নিয়ে যাওয়া হয়, আর যিনি আগেই জানেন, তাঁকেই সরাসরি ডাকা হয়। আয়াত চাপের নাম বলে দেয়। বর্ণনাগুলো দেখায়, দিনের পর দিন বাস্তবে সেই চাপের মোকাবিলা কীভাবে হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carrying On, Already Known",
+          "bn": "জানা আছে, তাই চলা"
+        },
+        "p": [
+          {
+            "en": "Taken together, the commentators give the verse four strands. The knowing comes first and carries no reproach. The tightness sits in the heart, the seat al-Qurtubi names, and at-Tabari calls it haraj. The words that caused it are denial and mockery, and in al-Qurtubi's reading they reached the Companions as well as the Prophet ﷺ. Behind the knowing, in as-Sa'di's reading, stands a power that could act at once, and that gives time without ever ceasing to attend.",
+            "bn": "সব মিলিয়ে তাফসীরকারেরা আয়াতটিতে চারটি সুতো দেখান। জানাটা আসে সবার আগে, কোনো তিরস্কার ছাড়া। সংকোচনের জায়গা অন্তর, যে ঠিকানার কথা কুরতুবী বলেন, আর তাবারী একে বলেন হারাজ। যে কথায় এই কষ্ট, তা অস্বীকার আর বিদ্রূপ। কুরতুবীর পাঠে সে কষ্ট নবী ﷺ-এর মতো সাহাবিদের কাছেও পৌঁছেছিল। আর সা'দীর পাঠে এই জানার পেছনে আছে এমন ক্ষমতা, যা চাইলে এখনই ব্যবস্থা নিতে পারে, অথচ সময় দেয়, আর কখনো খেয়াল রাখা ছাড়ে না।"
+          },
+          {
+            "en": "For a reader today the verse gives no licence to cast oneself as a prophet or one's critics as the mockers of Makkah. What it offers is a way to hold a tight chest. Hurt at the rejection of truth is not hidden from Allah, and the verse does not count it against the one who feels it. It is known, and the knowing comes before the instruction. The next step, in 15:98, is praise and prostration; the one after it, in 15:99, is to keep on until the end.",
+            "bn": "আজকের পাঠকের জন্য এ আয়াত নিজেকে নবীর আসনে আর সমালোচকদের মক্কার ঠাট্টাকারীদের আসনে বসানোর কোনো অনুমতি দেয় না। এটি যা দেয়, তা হলো সংকুচিত বুক নিয়ে চলার একটি পথ। সত্য প্রত্যাখ্যাত হওয়ার কষ্ট আল্লাহর কাছে গোপন নয়। আর আয়াতটি যে কষ্ট পায় তার বিরুদ্ধে সেটা গণ্য করে না। কষ্টটা জানা, আর জানা আসে নির্দেশের আগে। পরের ধাপ ১৫:৯৮ আয়াতে: প্রশংসা আর সিজদা। তার পরেরটি ১৫:৯৯ আয়াতে: শেষ পর্যন্ত লেগে থাকা।"
+          }
+        ]
+      }
+    ]
+  },
   "15:99": {
     "sections": [
       {
