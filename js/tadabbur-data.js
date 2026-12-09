@@ -50311,6 +50311,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every story of ruin in this surah closes on His mercy. Read such stories as a warning to yourself, never as a verdict on others, and turn back while the door is open.",
     "lessonBn": "এ সূরায় ধ্বংসের প্রতিটি কাহিনি শেষ হয় তাঁর রহমতের নামে। এমন কাহিনি নিজের জন্য সতর্কবাণী হিসেবে পড়ুন, অন্যের উপর রায় হিসেবে কখনো নয়, আর দরজা খোলা থাকতেই ফিরে আসুন।"
+  },
+  "26:184": {
+    "reflectionEn": "Shuʿayb has told his people to fill the measure, keep the scale straight and stop shorting what belongs to others. Then he names what stands beneath all of it: fear the One who created you, and the generations who came before you. Those earlier crowds also bargained, hoarded and weighed, and every one of them is gone; what they did went back with them to the One who made them. He brought me into being and has kept supplying me ever since. That asks two things of me: that I worship Him alone, and that I thank Him. Short weight given to a customer He also made is ingratitude dressed as trade. Who made me, and whom do I act as though I answer to?",
+    "reflectionBn": "শু‘আয়ব (আঃ) তাঁর কওমকে বলেছেন মাপ পুরো দিতে, দাঁড়িপাল্লা সোজা রাখতে, মানুষের পাওনা থেকে কেটে না রাখতে। তারপর তিনি সব কথার তলার কারণটা বলে দেন: ভয় করো তাঁকে, যিনি তোমাদের সৃষ্টি করেছেন, আর সৃষ্টি করেছেন তোমাদের আগের প্রজন্মগুলোকেও। সেই আগের মানুষেরাও দরদাম করেছে, মজুত করেছে, ওজন করেছে। আজ তাদের কেউ নেই। যা তারা করে গেছে, তা সঙ্গে নিয়েই তারা ফিরে গেছে তাদের স্রষ্টার কাছে। আমাকেও তিনিই অস্তিত্বে এনেছেন, আর সেদিন থেকে একটানা জুগিয়ে যাচ্ছেন। এর জবাবে আমার কাছে দুটো জিনিস পাওনা: শুধু তাঁরই ইবাদত, আর তাঁর শোকর। যে ক্রেতাকে আমি ওজনে ঠকাই, তাকেও তো তিনিই বানিয়েছেন। এমন ঠকানো আসলে ব্যবসার পোশাক পরা নাশোকরি। আমাকে বানিয়েছেন কে, আর আমার চলাফেরা দেখে মনে হয় আমি জবাব দিই কার কাছে?",
+    "pointsEn": [
+      "When I think of the generations who lived and traded before me, what do I believe is left of their bargains, and what will be left of mine?",
+      "If the One who made me also made every person I buy from and sell to, what should change in how I weigh, charge and pay?",
+      "Which of His favours have reached me so steadily for so long that I no longer notice them, let alone give thanks?",
+      "Is there a custom, an elder's way or a habit of my trade that I obey more readily than the One who created me?",
+      "When I say I fear Allah, is it the fear a creature feels before its Maker, or only a word I have learned to repeat?"
+    ],
+    "pointsBn": [
+      "আমার আগে যে প্রজন্মগুলো বেঁচে ছিল, কেনাবেচা করেছে, তাদের দরদামের কী বাকি আছে বলে আমি মনে করি? আর আমার দরদামের কী বাকি থাকবে?",
+      "যিনি আমাকে বানিয়েছেন, তিনিই যদি আমার প্রত্যেক ক্রেতা আর বিক্রেতাকেও বানিয়ে থাকেন, তাহলে আমার ওজন, দাম আর পাওনা মেটানোয় কী বদলানো দরকার?",
+      "তাঁর কোন নিয়ামত এত দিন ধরে এত নিয়মিত আসছে যে আমি আর খেয়ালই করি না, শোকর তো দূরের কথা?",
+      "এমন কোনো রেওয়াজ, মুরব্বিদের কোনো চলন বা ব্যবসার কোনো অভ্যাস কি আছে, যা আমি আমার স্রষ্টার হুকুমের চেয়েও সহজে মেনে চলি?",
+      "আমি যখন বলি আল্লাহকে ভয় করি, তা কি স্রষ্টার সামনে সৃষ্টির ভয়, নাকি শুধু মুখে শেখা একটা কথা, যা অভ্যাসে বলে যাই?"
+    ],
+    "lessonEn": "Fear and thank the One who made you and every generation before you: worship Him alone, and deal with His creatures knowing you will soon join those who went before.",
+    "lessonBn": "যিনি আপনাকে আর আপনার আগের সব প্রজন্মকে বানিয়েছেন, তাঁকেই ভয় করুন, তাঁরই শোকর করুন। ইবাদত করুন শুধু তাঁর, আর তাঁর সৃষ্টির সঙ্গে লেনদেন করুন এই কথা মনে রেখে যে শিগগিরই আপনিও আগের মানুষদের দলে গিয়ে মিলবেন।"
   }
 };
 

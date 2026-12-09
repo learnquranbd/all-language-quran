@@ -12771,6 +12771,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:184": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last Line Before Their Answer",
+          "bn": "জবাবের আগে শেষ কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-ttaqu alladhi khalaqakum wa-l-jibillata l-awwalin: and fear Him who created you and the first generations. Five Arabic words close the appeal of Shuʿayb (AS) to the people of the thicket, and the very next verse is their answer. After the commands on measure, weight and people's goods that begin in 26:181, he adds no further rule for the market. He names instead the One they are to fear, and he names Him not by a title but by a deed: He created you. Then he widens the circle to take in everyone who lived before them.",
+            "bn": "ওয়াত্তাকুল্লাযী খালাকাকুম ওয়াল জিবিল্লাতাল আওয়ালীন: আর ভয় করো তাঁকে, যিনি তোমাদের আর আগের প্রজন্মগুলোকে সৃষ্টি করেছেন। আরবিতে মাত্র পাঁচটি শব্দ। এ দিয়েই আইকাবাসীর কাছে শু‘আয়ব (আঃ)-এর আহ্বান শেষ হয়, আর ঠিক পরের আয়াতেই আসে তাদের জবাব। ২৬:১৮১ থেকে মাপ, ওজন আর মানুষের জিনিসপত্র নিয়ে যে আদেশগুলো শুরু হয়েছিল, তার পরে তিনি বাজারের জন্য নতুন কোনো নিয়ম জোড়েন না। বরং বলে দেন কাকে ভয় করতে হবে। কোনো উপাধি দিয়ে নয়, তাঁর একটি কাজ দিয়ে: তিনি তোমাদের সৃষ্টি করেছেন। তারপর বৃত্তটা বড় করে তিনি টেনে আনেন তাদের আগে যারা বেঁচে ছিল, তাদের সবাইকে।"
+          },
+          {
+            "en": "Al-Qurtubi settles how the sentence hangs together: al-jibilla is joined to the kum, the 'you' of created you, so both are objects of the one verb. At-Tabari makes the same reading plain by repeating the verb when he restates the verse: fear the punishment of your Lord, who created you and created the first generations. Al-Muyassar repeats it too, and so does Ibn Kathir, who has Allah creating them and creating their earliest fathers. The verse does not set the listeners beside a vague past. It sets them, and every generation behind them, under one act of making by one Maker.",
+            "bn": "বাক্যটা কীভাবে জোড়া লেগেছে, কুরতুবী তা মীমাংসা করে দেন। আল-জিবিল্লা শব্দটি যুক্ত হয়েছে 'কুম' অর্থাৎ 'তোমাদের' শব্দের সঙ্গে, ফলে দুটোই একই ক্রিয়ার কর্ম। তাবারী আয়াতটি নিজের ভাষায় বলার সময় ক্রিয়াটা দ্বিতীয়বার বসিয়ে অর্থটা স্পষ্ট করে দেন: তোমাদের রবের শাস্তিকে ভয় করো, যিনি তোমাদের সৃষ্টি করেছেন এবং সৃষ্টি করেছেন আগের প্রজন্মগুলোকে। মুয়াসসারও ক্রিয়াটা দুবার আনে, ইবন কাসীরও। তাঁর ভাষায় আল্লাহ তাদের সৃষ্টি করেছেন, সৃষ্টি করেছেন তাদের আদি পিতৃপুরুষদেরও। তাই আয়াত শ্রোতাদের কোনো ঝাপসা অতীতের পাশে দাঁড় করায় না। তাদের আর তাদের পেছনের সব প্রজন্মকে রাখে একই স্রষ্টার একই সৃষ্টিকর্মের নিচে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Names, One Meaning",
+          "bn": "পাঁচ নাম, এক অর্থ"
+        },
+        "p": [
+          {
+            "en": "What is the jibilla? On this the commentators speak with one voice. Ibn Kathir names five early authorities, Ibn 'Abbas, Mujahid, as-Suddi, Sufyan ibn 'Uyayna and 'Abd ar-Rahman ibn Zayd ibn Aslam, and gives their gloss in two words: khalq al-awwalin, the creation of the first ones. At-Tabari brings three of them with their chains of transmission. Through a chain that ends with Ibn 'Abbas he has the same two words. From Mujahid he has al-khaliqa, the created beings. From Ibn Zayd he has the first creation, followed by a plain definition: al-jibilla is creation.",
+            "bn": "জিবিল্লা কী? এ প্রশ্নে তাফসীরকারেরা একই সুরে কথা বলেন। ইবন কাসীর প্রথম যুগের পাঁচজন আলেমের নাম নেন: ইবন আব্বাস (রাঃ), মুজাহিদ, সুদ্দী, সুফিয়ান ইবন উয়াইনা আর আবদুর রহমান ইবন যায়দ ইবন আসলাম। তাঁদের ব্যাখ্যা তিনি দেন দুই শব্দে: খালকুল আওয়ালীন, আগের মানুষদের সৃষ্টি। তাবারী এঁদের তিনজনের কথা আনেন বর্ণনাসূত্রসহ। ইবন আব্বাস (রাঃ) পর্যন্ত পৌঁছানো এক সূত্রে তিনি ঠিক এই দুই শব্দই উদ্ধৃত করেন। মুজাহিদ থেকে আনেন আল-খালীকা, অর্থাৎ সৃষ্ট জীবকুল। আর ইবন যায়দ থেকে আনেন 'প্রথম সৃষ্টি', সঙ্গে এক সোজা সংজ্ঞা: জিবিল্লা মানে সৃষ্টি।"
+          },
+          {
+            "en": "The later commentators add their own shades without leaving that sense. Al-Baghawi glosses the jibilla as al-khaliqa and al-awwalin as the earlier nations, and names the verb behind the noun: jubila, meaning he was created. Al-Muyassar speaks of the nations that came before you, and as-Sa'di of the first creatures. Al-Qurtubi gives Mujahid's gloss and then al-Harawi's, for whom the word means a gathering of great number among people. Al-Harawi finds it again in 36:62, the verse Ibn Zayd also recited: and indeed he did lead astray a great multitude of you. There is no real dispute here to report.",
+            "bn": "পরের তাফসীরকারেরা নিজ নিজ রং যোগ করেন, তবে মূল অর্থ ছেড়ে যান না। বাগাভী জিবিল্লার অর্থ করেন আল-খালীকা, আর আল-আওয়ালীনের অর্থ আগের উম্মতগুলো। শব্দের পেছনের ক্রিয়াটাও তিনি জানিয়ে দেন: জুবিলা, অর্থাৎ তাকে সৃষ্টি করা হয়েছে। মুয়াসসার বলে তোমাদের আগে চলে যাওয়া জাতিগুলোর কথা, সা'দী বলেন প্রথম সৃষ্টজীবের কথা। কুরতুবী মুজাহিদের ব্যাখ্যা দিয়ে তারপর আনেন হারাভীর কথা। তাঁর মতে শব্দটির অর্থ মানুষের বিপুল সংখ্যার এক সমষ্টি। হারাভী শব্দটি ৩৬:৬২ আয়াতেও খুঁজে পান, যে আয়াত ইবন যায়দও পড়ে শুনিয়েছিলেন: আর সে তো তোমাদের এক বিরাট দলকে পথভ্রষ্ট করেছিল। এখানে বলার মতো কোনো মতভেদ নেই।"
+          },
+          {
+            "en": "The word itself comes in more than one shape. At-Tabari says the Arabs have two forms, jibilla and jubulla, and that without the final ha' the form with damma is the commoner. He quotes 36:62 in that reading, jubulan, where the mushaf in common use reads jibillan, and notes a third shape, al-jibl, in a line of Abu Dhu'ayb. Al-Qurtubi, drawing on an-Nahhas, lists still more. In this verse, he reports, al-Hasan read wa-l-jubullata, though the report from him is disputed, and the same is narrated from Shayba and al-A'raj; everyone else read with kasra. Every shape carries one meaning: what was made.",
+            "bn": "শব্দটির চেহারা একাধিক। তাবারী বলেন, আরবদের মধ্যে এর দুটি রূপ চালু: জিবিল্লা আর জুবুল্লা। শেষের 'হা' বাদ দিলে পেশওয়ালা রূপটিই বেশি চলে। উদাহরণ হিসেবে তিনি ৩৬:৬২ উদ্ধৃত করেন জুবুলান পাঠে, যেখানে প্রচলিত মুসহাফে আছে জিবিল্লান। আবু যুআইবের এক চরণে তিনি তৃতীয় একটি রূপও দেখান: আল-জিবল। কুরতুবী নাহহাসের সূত্রে আরও কয়েকটি রূপ গোনেন। তিনি জানান, এ আয়াতে হাসান পড়েছেন ওয়াল জুবুল্লাতা, যদিও তাঁর থেকে এ বর্ণনায় মতভেদ আছে। শাইবা আর আ'রাজ থেকেও এমন বর্ণিত। বাকি সবাই পড়েছেন যের দিয়ে। সব রূপের অর্থ কিন্তু একটাই: যা সৃষ্টি করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fathers Who Were Also Made",
+          "bn": "পিতৃপুরুষেরাও ছিল সৃষ্ট"
+        },
+        "p": [
+          {
+            "en": "Why bring the first generations into a speech about weights? Ibn Kathir's reading is that Shuʿayb (AS) is making them fear the ba's, the striking power, of Allah, who created them and created their earliest fathers. He sets the line beside the reply of Musa (AS) in Pharaoh's court in 26:26: your Lord and the Lord of your first forefathers. Two messengers face two different audiences and make the same move, placing the living and their dead under one Lord. At-Tabari and al-Muyassar keep to the warning itself. For both, what the people must guard against is the punishment of the One who made them.",
+            "bn": "ব্যবসার কথার মাঝে আগের প্রজন্মগুলোকে টেনে আনা কেন? ইবন কাসীরের পাঠ হলো, শু‘আয়ব (আঃ) এখানে তাদের ভয় দেখাচ্ছেন আল্লাহর 'বা'স' দিয়ে, অর্থাৎ তাঁর পাকড়াওয়ের শক্তি দিয়ে, যিনি তাদের সৃষ্টি করেছেন আর সৃষ্টি করেছেন তাদের আদি পিতৃপুরুষদের। এর পাশে তিনি রাখেন ফিরআউনের দরবারে মূসা (আঃ)-এর জবাব, ২৬:২৬: তোমাদের রব, আর তোমাদের আগের পিতৃপুরুষদেরও রব। দুই রাসূল, দুই ভিন্ন শ্রোতা, অথচ কথার ধরন একই। জীবিতদের আর তাদের মৃত পূর্বপুরুষদের রাখা হয় এক রবের অধীনে। তাবারী আর মুয়াসসার সতর্কবাণীটুকুতেই থাকেন। দুজনের কাছেই যা থেকে বাঁচতে বলা হচ্ছে, তা হলো স্রষ্টার শাস্তি।"
+          },
+          {
+            "en": "The Qur'an does not say here what the ancestors meant to these listeners. But in Surah Hud the people of Madyan, to whom Shuʿayb (AS) was also sent, answer him in 11:87 by joining two things, asking whether his prayer commands them to leave what their fathers worship, or to stop doing with their wealth whatever they please. Whether the thicket's people and Madyan were one community is weighed at 26:176. Set beside that reply, this verse gains an edge. The fathers held up as the measure of right and wrong were themselves created, and they stand before the same Maker as their sons.",
+            "bn": "এই শ্রোতাদের কাছে পূর্বপুরুষদের কী মূল্য ছিল, কুরআন এখানে তা বলে না। কিন্তু সূরা হূদে মাদইয়ানবাসী, যাদের কাছেও শু‘আয়ব (আঃ) প্রেরিত হয়েছিলেন, ১১:৮৭ আয়াতে তাঁর জবাবে দুটি কথা একসঙ্গে জুড়ে দেয়। তারা জানতে চায়, তাঁর নামাজ কি তাঁকে এই হুকুম দেয় যে বাপ-দাদারা যার ইবাদত করত তা তারা ছেড়ে দেবে, কিংবা নিজেদের সম্পদ নিয়ে যা খুশি তা করা বন্ধ করবে? আইকাবাসী আর মাদইয়ান একই সম্প্রদায় কি না, সে আলোচনা আছে ২৬:১৭৬-এ। ওই জবাবের পাশে রাখলে এ আয়াতের ধার বেড়ে যায়। যে বাপ-দাদাদের চলনকে ঠিক-বেঠিকের মাপকাঠি বানানো হয়, তারাও ছিল সৃষ্ট। সন্তানদের মতো তারাও একই স্রষ্টার সামনে দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Alone in Making, Alone in Worship",
+          "bn": "সৃষ্টিতে একা, ইবাদতেও একা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a further line from the same words. He glosses the jibilla as the first creatures, then reasons from the verb: as Allah was alone in creating you and creating those before you, with no partner sharing that with Him, so single Him out in worship and in tawhid. The argument runs from what He did to what is owed to Him. No idol shaped a single one of the earlier generations, and no patron of the market formed one child in the womb. Whoever had no share in the making has no claim on the worship. Taqwa here begins with the question of whom you serve.",
+            "bn": "একই শব্দ থেকে সা'দী আরও একটি রেখা টানেন। জিবিল্লার অর্থ তিনি করেন প্রথম সৃষ্টজীব, তারপর যুক্তি দাঁড় করান ক্রিয়াটি থেকে। আল্লাহ যেমন তোমাদের আর তোমাদের আগের মানুষদের সৃষ্টিতে একা ছিলেন, এ কাজে তাঁর কোনো শরিক ছিল না, তেমনি ইবাদত আর তাওহীদে তাঁকেই একক করে নাও। যুক্তিটা চলে তিনি যা করেছেন তা থেকে তাঁর যা প্রাপ্য তার দিকে। আগের প্রজন্মগুলোর একজনকেও কোনো মূর্তি গড়েনি। বাজারের কোনো মুরব্বি মায়ের পেটে একটি শিশুকেও আকার দেয়নি। গড়ার কাজে যার কোনো ভাগ নেই, ইবাদতেও তার কোনো দাবি নেই। তাই এখানে তাকওয়ার শুরু এই প্রশ্ন দিয়ে: আপনি কার বান্দা?"
+          },
+          {
+            "en": "The Qur'an makes the same argument in almost the same words elsewhere. In 2:21 it says: O mankind, worship your Lord, who created you and those before you, that you may become righteous. The two objects are those of this verse, you and those who came before, and the closing word, tattaqun, comes from the same root as the command Shuʿayb (AS) gives. One verse moves from creation to worship and arrives at taqwa; the other commands taqwa and grounds it in creation. Read together, they suggest that fearing Allah and worshipping Him alone are a single lesson seen from two ends.",
+            "bn": "কুরআন অন্য জায়গায় প্রায় একই ভাষায় এ যুক্তি দেয়। ২:২১ আয়াতে আছে: হে মানুষ, তোমাদের সেই রবের ইবাদত করো, যিনি তোমাদের আর তোমাদের আগের মানুষদের সৃষ্টি করেছেন, যাতে তোমরা তাকওয়া অর্জন করতে পারো। কর্ম দুটি এ আয়াতেরই: তোমরা, আর তোমাদের আগে যারা ছিল। শেষ শব্দ তাত্তাকূন এসেছে সেই ধাতু থেকে, যে ধাতু থেকে শু‘আয়ব (আঃ)-এর আদেশ। একটি আয়াত সৃষ্টি থেকে ইবাদত হয়ে তাকওয়ায় পৌঁছায়। অন্যটি তাকওয়ার আদেশ দিয়ে তার ভিত্তি রাখে সৃষ্টির উপর। পাশাপাশি পড়লে মনে হয়, আল্লাহকে ভয় করা আর শুধু তাঁরই ইবাদত করা আসলে একই শিক্ষা, দুই দিক থেকে দেখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought to Being, Then Supplied",
+          "bn": "অস্তিত্ব দিলেন, তারপর জোগালেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's second inference turns from worship to thanks. As Allah blessed you with ijad, bringing you into being, and with imdad, supplying you with favours, meet Him with gratitude. The two nouns name two stages of one kindness. The first happened once, before anyone could ask for it. The second has not stopped since: every breath, every meal, every season of trade belongs to it. A people who measured and weighed all day were handling some of that supply in every load. To shave a little off it for themselves was to treat the gift as though it had no Giver.",
+            "bn": "সা'দীর দ্বিতীয় সিদ্ধান্ত ইবাদত থেকে শোকরের দিকে ফেরে। আল্লাহ তোমাদের উপর অনুগ্রহ করেছেন ঈজাদ দিয়ে, মানে অস্তিত্বে এনে, আর ইমদাদ দিয়ে, মানে একের পর এক নিয়ামত জুগিয়ে। তাই শোকর দিয়ে তাঁর এ অনুগ্রহের জবাব দাও। শব্দ দুটি একই দয়ার দুই ধাপ। প্রথমটা ঘটেছে একবার, কেউ চাওয়ার আগেই। দ্বিতীয়টা তারপর থেকে আর থামেনি। প্রতিটি নিঃশ্বাস, প্রতিটি আহার, ব্যবসার প্রতিটি মৌসুম তারই অংশ। যে লোকেরা সারাদিন মাপত আর ওজন করত, প্রতিটি বোঝায় তারা আসলে সেই জোগানেরই কিছুটা নাড়াচাড়া করত। তা থেকে একটু কেটে নিজের জন্য রাখা মানে দানটাকে এমনভাবে দেখা, যেন এর কোনো দাতা নেই।"
+          },
+          {
+            "en": "His second word deserves a pause. Imdad comes from the verb Hud (AS) used to his own people earlier in this surah, in 26:132: and fear Him who supplied you, amaddakum, with what you know. Those are the only two verses in the surah where a messenger says fear Him who and then names something Allah did. Hud grounds the fear in what Allah keeps giving; Shuʿayb (AS) grounds it in the creating that came before any gift. As-Sa'di's pair of words holds both together. The gifts Hud went on to list are taken up at 26:133.",
+            "bn": "তাঁর দ্বিতীয় শব্দটির কাছে একটু থামা দরকার। ইমদাদ এসেছে সেই ক্রিয়া থেকে, যা এ সূরাতেই আগে হূদ (আঃ) তাঁর কওমকে বলেছিলেন, ২৬:১৩২ আয়াতে: ভয় করো তাঁকে, যিনি তোমাদের জুগিয়েছেন (আমাদ্দাকুম) সেসব, যা তোমরা জানো। গোটা সূরায় শুধু এ দুটি আয়াতেই কোনো রাসূল 'ভয় করো তাঁকে, যিনি' বলে তারপর আল্লাহর কোনো কাজের নাম নেন। হূদ (আঃ) ভয়ের ভিত্তি রাখেন আল্লাহ যা দিয়ে চলেছেন তার উপর। শু‘আয়ব (আঃ) রাখেন সৃষ্টির উপর, যা সব দানের আগে। সা'দীর শব্দজোড়ায় দুটোই একসঙ্গে ধরা আছে। হূদ (আঃ) পরে যে দানগুলোর তালিকা দেন, তার আলোচনা ২৬:১৩৩-এ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Crowds Death Passed Over",
+          "bn": "মৃত্যু যাদের উপর দিয়ে গেছে"
+        },
+        "p": [
+          {
+            "en": "The two lines of poetry the commentators bring for this word share a subject. The one al-Qurtubi quotes, without naming its poet, says that death is the greatest event of all that passes over the jibilla. The line of Abu Dhu'ayb that at-Tabari cites begins with fated deaths that draw doom near to people, openly. Both poets reached for the word when they spoke of death moving through the human crowd. The first generations of this verse are exactly such a crowd: a great multitude, in al-Harawi's sense of the word, and every one of them now gone.",
+            "bn": "এ শব্দের সাক্ষী হিসেবে তাফসীরকারেরা কবিতার যে দুটি চরণ আনেন, দুটোর বিষয় একই। কুরতুবী কবির নাম না নিয়ে যে চরণটি উদ্ধৃত করেন, তাতে আছে: জিবিল্লার উপর দিয়ে যা কিছু বয়ে যায়, মৃত্যুই তার মধ্যে সবচেয়ে বড় ঘটনা। তাবারী আবু যুআইবের যে চরণটি আনেন, তার শুরু নিয়তির সেই মৃত্যুগুলোর কথা দিয়ে, যারা মানুষের কাছে ধ্বংসকে প্রকাশ্যে টেনে আনে। দুই কবিই শব্দটির কাছে গেছেন মানুষের ভিড়ের ভেতর দিয়ে মৃত্যুর বয়ে চলার কথা বলতে গিয়ে। এ আয়াতের আগের প্রজন্মগুলোও তেমনই এক ভিড়। হারাভীর অর্থে তারা মানুষের বিপুল এক সমষ্টি, আর আজ তাদের কেউ নেই।"
+          },
+          {
+            "en": "Read that way, the verse places the listener in a line. Before the traders of the thicket came generation after generation who also bought, sold, weighed and stored, and none of them carried a single load out of the world. Their scales are gone. What they did with those scales is not gone; it went with them to the One who made them. Shuʿayb (AS) tells his people to fear that One, and the fear fits the facts. You were made as they were made, and you will go as they went. What remains open is what you will carry when you do.",
+            "bn": "এভাবে পড়লে আয়াতটি শ্রোতাকে এক সারিতে দাঁড় করায়। আইকার ব্যবসায়ীদের আগে প্রজন্মের পর প্রজন্ম এসেছে, যারাও কিনেছে, বেচেছে, ওজন করেছে, মজুত করেছে। কিন্তু দুনিয়া থেকে একটা বোঝাও তারা সঙ্গে নিয়ে যেতে পারেনি। তাদের দাঁড়িপাল্লা আজ নেই। সেই দাঁড়িপাল্লা দিয়ে তারা যা করেছে, তা কিন্তু হারায়নি। তা তাদের সঙ্গেই চলে গেছে তাদের স্রষ্টার কাছে। শু‘আয়ব (আঃ) তাঁর কওমকে সেই স্রষ্টাকেই ভয় করতে বলেন, আর এ ভয় বাস্তবতার সঙ্গে মিলে যায়। আপনাকেও তাদের মতোই বানানো হয়েছে, তাদের মতোই আপনি চলে যাবেন। খোলা প্রশ্ন শুধু একটাই: যাওয়ার সময় সঙ্গে কী নিয়ে যাবেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answered With an Insult",
+          "bn": "জবাব এল অপবাদে"
+        },
+        "p": [
+          {
+            "en": "The answer comes at once. In 26:185 they said: you are only one of those bewitched. A man had named their Maker and the Maker of their ancestors, asking no wage for it, as he had told them in 26:180, and they replied by questioning his mind. The rest of the exchange, their charge that he is a man like them and a liar, their dare, his reply and what seized them on the day of the shade, is told from 26:186 to 26:189. The surah's closing refrain on the story follows at 26:191, after the verse that names it a sign.",
+            "bn": "জবাব আসে সঙ্গে সঙ্গে। ২৬:১৮৫ আয়াতে তারা বলল: তুমি তো কেবল জাদুগ্রস্তদের একজন। একজন মানুষ তাদের স্রষ্টার কথা বলেছেন, তাদের বাপ-দাদার স্রষ্টার কথা বলেছেন, আর ২৬:১৮০ আয়াতে জানিয়ে দিয়েছেন এর বিনিময়ে তিনি কিছুই চান না। তারা জবাবে তাঁর মাথার সুস্থতা নিয়েই প্রশ্ন তুলল। বাকি কথোপকথন আছে ২৬:১৮৬ থেকে ২৬:১৮৯ আয়াতে: তিনি তাদেরই মতো মানুষ আর মিথ্যাবাদী, এই অভিযোগ, তাদের চ্যালেঞ্জ, তাঁর উত্তর, আর ছায়ার দিনে যে শাস্তি তাদের পাকড়াও করল। এরপর এক আয়াতে ঘটনাটিকে নিদর্শন বলা হয়, আর সূরার ধুয়া আসে ২৬:১৯১-এ।"
+          },
+          {
+            "en": "This needs saying plainly. The verse records what one messenger said to one people, the people of the thicket, and the surah goes on to tell how they answered and what came upon them. It describes what the text describes. It licenses nothing against any living person or community: not against traders, not against those who mock a preacher, not against any people said to descend from them or to live where they once lived. The warning was given to them by a prophet. What reaches the reader is the command itself, to be turned first on his own heart.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এক সম্প্রদায়কে এক রাসূলের বলা কথা ধরে রাখে, আর সেই সম্প্রদায় আইকাবাসী। তারা কী জবাব দিল আর তাদের উপর কী নেমে এল, সূরা পরে তা জানায়। আয়াত শুধু সেটুকুই বর্ণনা করে, যা পাঠে আছে। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কোনো কিছুরই অনুমতি দেয় না। ব্যবসায়ীদের বিরুদ্ধে নয়, কোনো দাঈকে যারা ঠাট্টা করে তাদের বিরুদ্ধে নয়, তাদের বংশধর বলে পরিচিত বা তাদের পুরোনো এলাকায় বসবাসকারী কোনো জাতির বিরুদ্ধেও নয়। সতর্কবাণী তাদের দিয়েছিলেন একজন নবী। পাঠকের কাছে যা পৌঁছায়, তা আদেশটুকু, যা আগে নিজের অন্তরের দিকেই ফেরাতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Upon a Nature",
+          "bn": "যে স্বভাবে গড়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a phrase from ordinary Arabic: jubila fulanun 'ala kadha, so-and-so was made upon such-and-such, meaning he was created with it. The word for the first generations is the word for being formed. Whatever you are made of, your strength and weakness, your temper and talent, your pull toward gain, was set in you by the One this verse names. That is a reason for humility, since none of it was your own work. It is also a reason for hope. In 67:14 the Qur'an asks: does He who created not know, while He is the Subtle, the Aware?",
+            "bn": "কুরতুবী সাধারণ আরবি ভাষা থেকে একটি কথা জুড়ে দেন: জুবিলা ফুলানুন 'আলা কাযা, অমুককে অমুক স্বভাবের উপর গড়া হয়েছে, অর্থাৎ সেভাবেই তাকে সৃষ্টি করা হয়েছে। আগের প্রজন্মগুলোর জন্য যে শব্দ, গড়ে ওঠার জন্যও সেই শব্দ। আপনি যা দিয়ে গড়া, আপনার শক্তি আর দুর্বলতা, মেজাজ আর মেধা, লাভের দিকে মনের টান, সবই আপনার ভেতরে রেখেছেন সেই সত্তা, যাঁর কথা এ আয়াত বলছে। এতে বিনয়ের কারণ আছে, কেননা এর কিছুই আপনার নিজের গড়া নয়। আশারও কারণ আছে। ৬৭:১৪ আয়াতে কুরআন প্রশ্ন করে: যিনি সৃষ্টি করেছেন, তিনি কি জানবেন না? অথচ তিনি সূক্ষ্মদর্শী, সব খবর রাখেন।"
+          },
+          {
+            "en": "So the verse leaves a short test for any day of buying and selling. Before you set the weight, remember who made you. Then remember who made the person across the counter, and every trader whose scale has long since rusted. Fear Him enough to keep your hand honest. Thank Him enough to worship no one beside Him: not wealth, not custom, not the approval of those who came before. And when you go to join the first generations, as you will, go as someone who knew who made him and lived as though he knew it.",
+            "bn": "তাই কেনাবেচার যেকোনো দিনের জন্য আয়াতটি একটা ছোট পরীক্ষা রেখে যায়। ওজন বসানোর আগে মনে করুন, কে আপনাকে বানিয়েছেন। তারপর মনে করুন, দোকানের ওপাশে দাঁড়ানো মানুষটিকে কে বানিয়েছেন, আর সেই সব ব্যবসায়ীকে, যাদের দাঁড়িপাল্লায় কবেই মরচে ধরে গেছে। তাঁকে এতটা ভয় করুন যাতে হাত সৎ থাকে। তাঁর এতটা শোকর করুন যাতে তাঁর পাশে আর কারও ইবাদত না হয়: না টাকার, না রেওয়াজের, না পূর্বপুরুষদের বাহবার। আর যখন আগের প্রজন্মগুলোর দলে গিয়ে মিলবেন, যা আপনি মিলবেনই, তখন যেন এমন মানুষ হয়ে যান, যে জানত কে তাকে বানিয়েছেন, আর সেই জানা নিয়েই বেঁচেছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "26:186": {
     "sections": [
       {
