@@ -45817,6 +45817,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be trustworthy where no one sees, and let the truth about you come out in its time; standing that rests on proven trust is worth waiting for.",
     "lessonBn": "যেখানে কেউ দেখে না সেখানেও বিশ্বস্ত থাকুন, আর নিজের সত্যকে তার সময়ে প্রকাশ পেতে দিন। পরীক্ষিত আমানতের উপর দাঁড়ানো মর্যাদার জন্য অপেক্ষা করা যায়।"
+  },
+  "12:26": {
+    "reflectionEn": "Until this moment Yusuf has said nothing against her. Only when she accuses him before her husband does he speak, and then in four plain Arabic words: it was she who sought to seduce me. No insult, no long story, no demand that she be punished. Then a voice from her own family proposes a test anyone could check: look at where the shirt is torn. The truth did not need to shout; it needed a fair hearing and an honest look at what was in front of them. This verse puts two questions to me. When I am wronged, can I answer with the truth and nothing extra? And when two people contradict each other before me, do I look for the torn shirt, or believe whoever spoke first?",
+    "reflectionBn": "এ মুহূর্তের আগে ইউসুফ (আঃ) মহিলার বিরুদ্ধে একটা কথাও বলেননি। স্বামীর সামনে সে যখন উল্টো তাঁকেই দোষী বানাল, কেবল তখনই তিনি মুখ খুললেন। আরবিতে মাত্র চারটি শব্দ: সে-ই আমাকে ফুসলাতে চেয়েছিল। কোনো গালি নেই, লম্বা কাহিনি নেই, তার শাস্তির দাবিও নেই। তারপর মহিলার নিজের পরিবারের একজন এমন এক পরীক্ষার কথা বলল, যা যে কেউ যাচাই করতে পারে: দেখো, জামাটা কোন দিক থেকে ছেঁড়া। সত্যের চিৎকার করার দরকার হয়নি। দরকার ছিল ন্যায্য শুনানি আর চোখের সামনে যা আছে তার দিকে সৎভাবে তাকানো। আয়াতটি আমাকে দুটো প্রশ্ন করে। কেউ আমার উপর অন্যায় করলে আমি কি শুধু সত্যটুকু বলে থামতে পারি, বাড়তি কিছু না জুড়ে? আর দুজন মানুষ আমার সামনে পরস্পরবিরোধী কথা বললে আমি কি ছেঁড়া জামাটা খুঁজি, নাকি যে আগে বলেছে তাকেই বিশ্বাস করে বসি?",
+    "pointsEn": [
+      "When someone wrongs me, does my answer stay with the truth, or do I pile insults and extra blame on top of it?",
+      "Is there someone's fault I have been keeping quiet about, and do I know when quiet stops being kindness and starts harming the truth?",
+      "When two people give me opposite accounts, what evidence do I actually look at before I decide?",
+      "Would I speak for the truth if it went against my own family or my own side?",
+      "Do I give more weight to whoever speaks first, or has more standing, than to the one who answers second?"
+    ],
+    "pointsBn": [
+      "কেউ আমার উপর অন্যায় করলে আমার জবাব কি সত্যের মধ্যেই থাকে, নাকি তার উপর গালি আর বাড়তি দোষ চাপিয়ে দিই?",
+      "কারও কোনো দোষের কথা কি আমি চেপে রেখেছি? কখন চুপ থাকাটা আর দয়া থাকে না, বরং সত্যের ক্ষতি করে, তা কি আমি বুঝি?",
+      "দুজন মানুষ আমাকে উল্টো দুই রকম কথা বললে সিদ্ধান্ত নেওয়ার আগে আমি আসলে কোন প্রমাণের দিকে তাকাই?",
+      "সত্য যদি আমার নিজের পরিবার বা নিজের দলের বিপক্ষে যায়, তবু কি আমি সত্যের পক্ষে কথা বলব?",
+      "যে আগে কথা বলে বা যার মর্যাদা বেশি, তার কথাকে কি আমি পরে জবাব দেওয়া মানুষটির কথার চেয়ে বেশি ভার দিই?"
+    ],
+    "lessonEn": "When you are falsely accused, answer with the plain truth and nothing more, and when you judge between people, look honestly at the evidence, even when it goes against your own side.",
+    "lessonBn": "মিথ্যা অভিযোগ এলে বাড়তি কিছু না জুড়ে শুধু সত্যটা বলুন। আর মানুষের মাঝে বিচার করতে গেলে প্রমাণের দিকে সৎভাবে তাকান, তা নিজের পক্ষের বিরুদ্ধে গেলেও।"
   }
 };
 

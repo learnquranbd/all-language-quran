@@ -1819,6 +1819,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "Silent Until She Accused",
+          "bn": "অভিযোগের আগ পর্যন্ত নীরব"
+        },
+        "p": [
+          {
+            "en": "Qala hiya rawadatni 'an nafsi: he said, it was she who sought to seduce me. In 12:25 she had accused him first. This verse gives Yusuf (AS) his answer, four words in the Arabic, and they turn back on her the very verb of 12:23, rawadathu, she sought to seduce him. At-Tabari reads the words as a denial given to repel the charge: it was not I who sought her; it was she who sought me.",
+            "bn": "কালা হিয়া রাওয়াদাতনী আন নাফসী: তিনি বললেন, সে-ই আমাকে ফুসলাতে চেয়েছিল। ১২:২৫ আয়াতে মহিলাই আগে তাঁকে অভিযুক্ত করেছিল। এ আয়াতে ইউসুফ (আঃ)-এর জবাব। আরবিতে মাত্র চারটি শব্দ, আর তাতে ১২:২৩ আয়াতের সেই ক্রিয়াটিই তার দিকে ফিরে আসে: রাওয়াদাতহু, সে তাঁকে ফুসলাতে চেয়েছিল। তাবারীর ব্যাখ্যায় এ কথা অভিযোগ ঠেকানোর জন্য অস্বীকার। আমি তাকে চাইনি, সে-ই আমাকে চেয়েছিল।"
+          },
+          {
+            "en": "Why had he said nothing until now? At-Tabari relays from Nawf ash-Shami that Yusuf did not want to mention it at all, until she said, what is the recompense of one who intended evil for your wife; then he grew angry and said, it was she who sought to seduce me. Al-Baghawi gives the same under the words it is said, and al-Qurtubi has it from Nawf and others: Yusuf had not set out to expose the affair, and spoke the truth only once she wronged him. Ma'arif al-Qur'an puts his silence down to prophetic gentleness.",
+            "bn": "এতক্ষণ তিনি চুপ ছিলেন কেন? তাবারী নাওফ আশ-শামী থেকে বর্ণনা করেন, ইউসুফ বিষয়টা মুখেই আনতে চাননি। কিন্তু মহিলা যখন বলল, যে তোমার স্ত্রীর অনিষ্ট চেয়েছে তার সাজা কী, তখন তিনি রেগে গেলেন এবং বললেন, সে-ই আমাকে ফুসলাতে চেয়েছিল। বাগাভী একই কথা এনেছেন 'বলা হয়' বলে। কুরতুবী এনেছেন নাওফ ও অন্যদের সূত্রে: ঘটনা ফাঁস করার ইচ্ছা ইউসুফের ছিল না, মহিলা যখন তাঁর উপর জুলুম করল, কেবল তখনই তিনি সত্যটা বললেন। মাআরিফুল কুরআন তাঁর এ নীরবতার কারণ বলেছে নবীসুলভ কোমলতা।"
+          },
+          {
+            "en": "Ibn Kathir describes the reply in two words, barran sadiqan, upright and truthful, and adds that Yusuf (AS) told how she had followed him, pulling him towards her until she tore his shirt. As-Sa'di says simply that he cleared himself of what she had thrown at him. Al-Qurtubi notes a contrast: she cleared herself at his expense, and so, he says, was not true in her love, since a lover puts the beloved first. Against her slander, Yusuf spoke the truth, and he added nothing beyond it.",
+            "bn": "ইবন কাসীর তাঁর জবাবকে দুই শব্দে বর্ণনা করেন: বাররান সাদিকান, সৎ ও সত্যবাদী। তিনি আরও বলেন, ইউসুফ (আঃ) জানালেন কীভাবে মহিলা তাঁর পিছু নিয়ে তাঁকে নিজের দিকে টেনেছে, শেষে জামাটাই ছিঁড়ে ফেলেছে। সা'দী সোজা কথায় বলেন, মহিলা তাঁর উপর যে দোষ ছুড়ে দিয়েছিল, তিনি নিজেকে তা থেকে মুক্ত করলেন। কুরতুবী একটা বৈপরীত্য দেখান। মহিলা নিজেকে বাঁচাল তাঁর ঘাড়ে দোষ চাপিয়ে। কুরতুবীর মতে এতেই বোঝা যায় তার ভালোবাসা খাঁটি ছিল না, কারণ যে ভালোবাসে সে প্রিয়জনকে নিজের আগে রাখে। মহিলার অপবাদের জবাবে ইউসুফ সত্যটুকুই বললেন, তার বেশি একটা কথাও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Claims Before One Master",
+          "bn": "এক কর্তার সামনে দুই দাবি"
+        },
+        "p": [
+          {
+            "en": "Now two accounts stand against each other before the master of the house. As-Sa'di describes the moment exactly: the situation could bear the truth of either of them, and which one it was could not be known. Al-Qurtubi gives the same reason for what comes next: since the two contradicted each other, the man in charge, whom he calls al-malik, needed a witness to tell the truthful from the liar. Ma'arif al-Qur'an calls the matter dense and delicate, and says it was hard for the 'Aziz of Egypt to decide whom to believe.",
+            "bn": "এখন ঘরের কর্তার সামনে দুটি ভাষ্য মুখোমুখি। সা'দী মুহূর্তটা হুবহু ধরেছেন: অবস্থা এমন যে দুজনের যে কেউ সত্যবাদী হতে পারে, আর কে সত্যবাদী তা জানার উপায় নেই। পরের ঘটনার কারণও কুরতুবী একইভাবে বলেন। দুজনের কথা যখন পরস্পরবিরোধী হলো, তখন কর্তার একজন সাক্ষী দরকার হলো, যাতে সত্যবাদী আর মিথ্যাবাদী আলাদা করা যায়। কুরতুবী এই কর্তাকে বলেছেন আল-মালিক। মাআরিফুল কুরআনের ভাষায় ব্যাপারটা ছিল জটিল ও নাজুক, কাকে বিশ্বাস করবেন তা ঠিক করা মিসরের আযীযের জন্য কঠিন হয়ে পড়েছিল।"
+          },
+          {
+            "en": "There was no confession to settle it and no outsider who had seen. She held rank in the house and had spoken first; he had been bought as a boy, as 12:21 recalls. A hearing decided by standing alone would have gone her way. As-Sa'di adds: Allah has set signs and markers that point to the truth, which people sometimes know and sometimes do not, and in this case He granted knowledge of which of the two was truthful, to clear His prophet Yusuf (AS).",
+            "bn": "মীমাংসা করার মতো কোনো স্বীকারোক্তি ছিল না, বাইরের কোনো চাক্ষুষ সাক্ষীও ছিল না। ঘরে মহিলার মর্যাদা ছিল, আর কথাও সে-ই আগে বলেছিল। অন্যদিকে ইউসুফকে কিনে আনা হয়েছিল বালক বয়সে, ১২:২১ আয়াত তা মনে করিয়ে দেয়। শুধু মর্যাদা দেখে শুনানি হলে রায় মহিলার পক্ষেই যেত। সা'দী যোগ করেন, আল্লাহ সত্যের জন্য কিছু আলামত ও চিহ্ন রেখেছেন, মানুষ কখনো তা জানে, কখনো জানে না। এ ঘটনায় তিনি জানিয়ে দিলেন দুজনের কে সত্যবাদী, যাতে তাঁর নবী ইউসুফ (আঃ) নির্দোষ প্রমাণিত হন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verdict From Her Kin",
+          "bn": "তারই আপনজনের রায়"
+        },
+        "p": [
+          {
+            "en": "Wa-shahida shahidun min ahliha: and a witness from her family testified. Several commentators read shahida here as giving judgement rather than bearing witness. At-Tabari records from Mujahid, through al-Farra', that it means hakama hakim, a judge gave judgement. Al-Baghawi glosses it the same way, and al-Qurtubi explains why: what the man offered was a ruling from him, and not testimony. The verse does not describe him watching the scene. He proposes a test that anyone could carry out, and the Qur'an still calls him a witness.",
+            "bn": "ওয়া শাহিদা শাহিদুম মিন আহলিহা: আর মহিলার পরিবারের একজন সাক্ষী সাক্ষ্য দিল। কয়েকজন তাফসীরকার এখানে শাহিদা শব্দের অর্থ নিয়েছেন সাক্ষ্য দেওয়া নয়, রায় দেওয়া। তাবারী ফাররার সূত্রে মুজাহিদ থেকে বর্ণনা করেন, এর মানে হাকামা হাকিম, একজন বিচারক রায় দিলেন। বাগাভীও একই অর্থ করেছেন। কুরতুবী কারণটা ব্যাখ্যা করেন: লোকটি যা বলেছিল তা তার নিজের রায়, সাক্ষ্য নয়। আয়াত তাকে ঘটনা দেখতে দেখায় না। সে এমন এক পরীক্ষার কথা বলে, যা যে কেউ করে দেখতে পারে। তবু কুরআন তাকে সাক্ষীই বলেছে।"
+          },
+          {
+            "en": "Min ahliha: from her family. The voice that clears Yusuf (AS) comes from the accuser's own side, so no one could wave it away as partisanship. Ibn Ishaq, in at-Tabari, has the man open with the words: I testify, if his shirt is torn from the front, she has told the truth and he is of the liars. He states first the case that would have upheld his own kinswoman's charge, and leaves to 12:27 the case that would overturn it.",
+            "bn": "মিন আহলিহা: তার পরিবার থেকে। যে কণ্ঠ ইউসুফ (আঃ)-কে নির্দোষ প্রমাণ করে, তা এসেছে অভিযোগকারিণীর নিজের দিক থেকে। ফলে কেউ একে পক্ষপাত বলে উড়িয়ে দিতে পারত না। তাবারীতে ইবন ইসহাকের বর্ণনায় লোকটি কথা শুরু করে এভাবে: আমি সাক্ষ্য দিচ্ছি, তার জামা যদি সামনে থেকে ছেঁড়া হয়, তবে মহিলা সত্য বলেছে আর সে মিথ্যাবাদীদের একজন। লক্ষ করুন, প্রথমে সে সেই সম্ভাবনাটাই বলে, যা তার আত্মীয়ার অভিযোগকে সত্য প্রমাণ করত। যে সম্ভাবনা অভিযোগ উল্টে দেয়, তা রেখে দেয় ১২:২৭ আয়াতের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Infant or Grown Counsellor?",
+          "bn": "দোলনার শিশু, না প্রবীণ পরামর্শক?"
+        },
+        "p": [
+          {
+            "en": "Who was this witness? Al-Qurtubi counts four views, and at-Tabari lays out the chains behind them. The first is that he was an infant in the cradle. At-Tabari carries it from Sa'id ibn Jubayr by several routes, from Hilal ibn Yasaf, from ad-Dahhak, who says a child whom Allah made speak, and from Ibn 'Abbas (RA) in al-'Awfi's report. The Muyassar adopts it in a phrase, a child in the cradle from her family, and Ma'arif al-Qur'an pictures the infant lying in a cradle in that very house.",
+            "bn": "এই সাক্ষী কে ছিল? কুরতুবী চারটি মত গুনেছেন, আর তাবারী প্রতিটির পেছনের সনদ সাজিয়ে দিয়েছেন। প্রথম মত, সে ছিল দোলনার এক শিশু। তাবারী এ মত এনেছেন সাঈদ ইবন জুবাইর থেকে কয়েকটি সূত্রে, হিলাল ইবন ইয়াসাফ থেকে, দাহহাক থেকে, যিনি বলেন: এক শিশু, যাকে আল্লাহ কথা বলিয়েছিলেন। আর আওফীর বর্ণনায় ইবন আব্বাস (রাঃ) থেকে। মুয়াসসার এক কথায় এ মতই গ্রহণ করেছে: তার পরিবারের দোলনার এক শিশু। মাআরিফুল কুরআন ছবিটা আঁকে এভাবে: শিশুটি শুয়ে ছিল ওই ঘরেরই এক দোলনায়।"
+          },
+          {
+            "en": "The second view makes him a grown man. Ibn 'Abbas, in 'Ikrima's report, says he was dhu lihya, a bearded man, and in Ibn Abi Mulayka's report, that he was of the king's inner circle. 'Ikrima, told that the witness was a child, answered that he was no child but a wise man. Mujahid, in Mansur's report, says a man; Qatada, a wise man of her family; al-Hasan, a man of judgement who gave his counsel. As-Suddi names him her cousin. Ibn Ishaq calls him an adviser whose opinion was sought.",
+            "bn": "দ্বিতীয় মত, সে ছিল পূর্ণবয়স্ক পুরুষ। ইকরিমার বর্ণনায় ইবন আব্বাস বলেন, সে ছিল যু লিহয়া, দাড়িওয়ালা এক পুরুষ। ইবন আবী মুলাইকার বর্ণনায় তিনি বলেন, সে ছিল রাজার ঘনিষ্ঠ মহলের লোক। কেউ ইকরিমাকে বলল সাক্ষী ছিল শিশু, তিনি জবাব দিলেন, সে শিশু ছিল না, ছিল এক জ্ঞানী পুরুষ। মানসূরের বর্ণনায় মুজাহিদ বলেন, এক পুরুষ। কাতাদা বলেন, তার পরিবারের এক জ্ঞানী লোক। হাসান বলেন, বিবেচনাসম্পন্ন এক লোক, যে নিজের মত জানিয়েছিল। সুদ্দী তাকে বলেছেন মহিলার চাচাতো ভাই। ইবন ইসহাকের মতে সে ছিল এক উপদেষ্টা, যার পরামর্শ নেওয়া হতো।"
+          },
+          {
+            "en": "Al-Qurtubi quotes an-Nahhas: it fits the meaning better that he was a sensible, wise man whom the ruler consulted, for had an infant spoken, his speech would itself have been a miracle and made an argument from ordinary experience unnecessary. Al-Qurtubi adds his own note in the same direction, and, after as-Suddi's cousin and a matching report from Ibn 'Abbas, calls this the sound view in the chapter. At-Tabari, on the other side, judges the infant view correct. The article leaves the two where the commentators left them.",
+            "bn": "কুরতুবী নাহহাসের কথা উদ্ধৃত করেন: অর্থের সঙ্গে বেশি মানানসই হলো, সে ছিল এক বুদ্ধিমান, জ্ঞানী পুরুষ, শাসক যার পরামর্শ নিতেন। কারণ কোনো শিশু কথা বললে তার কথাই হতো এক মু'জিযা, তখন সাধারণ অভিজ্ঞতা থেকে যুক্তি টানার দরকারই পড়ত না। কুরতুবী নিজেও একই দিকে একটা মন্তব্য জুড়েছেন। সুদ্দীর চাচাতো ভাইয়ের কথা আর ইবন আব্বাস থেকে সেই মর্মের একটি বর্ণনা আনার পর তিনি এ মতকেই এ বিষয়ে বিশুদ্ধ বলেছেন। অন্যদিকে তাবারী শিশুর মতকেই সঠিক ধরেছেন। দুই পক্ষকে তাফসীরকারেরা যেখানে রেখেছেন, এ লেখাও সেখানেই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Shirt as Its Own Witness",
+          "bn": "জামা নিজেই যখন সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "Two further views are reported from Mujahid. Through Ibn Abi Najih he says the witness was the shirt itself, torn from behind: that was the testimony. Through Layth he says the witness was not human but a matter from Allah. Al-Qurtubi grants that the first is sound Arabic, since the tongue of a state speaks louder than the tongue of speech, yet both he and at-Tabari reject it, and al-Qurtubi rejects the second too, on two words: min ahliha. At-Tabari puts it plainly: no one says of a shirt that it belongs to someone's family.",
+            "bn": "আরও দুটি মত মুজাহিদ থেকে বর্ণিত। ইবন আবী নাজীহের সূত্রে তিনি বলেন, সাক্ষী ছিল জামাটাই, যা পেছন থেকে ছেঁড়া: সেটাই ছিল সাক্ষ্য। লাইসের সূত্রে তিনি বলেন, সাক্ষী মানুষ ছিল না, ছিল আল্লাহর পক্ষ থেকে এক ব্যাপার। কুরতুবী মানেন, প্রথম কথাটা আরবি ভাষায় চলে, কারণ অবস্থার ভাষা মুখের ভাষার চেয়ে জোরালো। তবু তিনি ও তাবারী দুজনেই এটা প্রত্যাখ্যান করেছেন। দ্বিতীয় মতকেও কুরতুবী প্রত্যাখ্যান করেছেন। দুই ক্ষেত্রেই ভিত্তি দুটি শব্দ: মিন আহলিহা। তাবারী সোজা কথায় বলেন, জামা সম্পর্কে কেউ বলে না যে সেটা কারও পরিবারের লোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Children Who Spoke Too Early",
+          "bn": "যে শিশুরা সময়ের আগে কথা বলেছিল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari carries from Ibn 'Abbas (RA), as his own words, that four spoke in the cradle while small: the son of the woman who dressed the hair of Pharaoh's daughter, the witness of Yusuf, the companion of Jurayj, and 'Isa son of Maryam (AS). At-Tabari also gives a version raised to the Prophet ﷺ and grounds his preference on it; al-Baghawi relays a raised version too, and Ma'arif al-Qur'an names collections that carry it. We have not confirmed that raised wording on a collection page, so nothing here rests on it.",
+            "bn": "তাবারী ইবন আব্বাস (রাঃ)-এর নিজের কথা হিসেবে বর্ণনা করেন: চারজন ছোট অবস্থায় দোলনায় কথা বলেছিল। ফিরআউনের কন্যার কেশসজ্জাকারিণীর ছেলে, ইউসুফের সাক্ষী, জুরাইজের ঘটনার শিশু, আর মারইয়ামের পুত্র ঈসা (আঃ)। তাবারী এর একটি রূপ নবী ﷺ পর্যন্ত পৌঁছানো সনদেও এনেছেন এবং নিজের পছন্দের ভিত্তি করেছেন সেটাকেই। বাগাভীও নবী ﷺ পর্যন্ত পৌঁছানো একটি রূপ উল্লেখ করেছেন, আর মাআরিফুল কুরআন কয়েকটি হাদীসগ্রন্থের নাম বলেছে। নবী ﷺ-এর মুখের সেই শব্দগুলো আমরা কোনো হাদীসগ্রন্থের পাতায় যাচাই করতে পারিনি, তাই এ লেখার কোনো কথা তার উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "Al-Bukhari's Sahih carries a related narration, checked for this article at number 3436, from Abu Hurayrah (RA): the Prophet ﷺ said that none spoke in the cradle except three. The three it goes on to describe are 'Isa (AS); an infant in the story of Jurayj, a devout man of the Children of Israel whom a woman falsely named as the father of her child; and a nursing baby who spoke as a rider and then a slave girl passed by. Yusuf's witness is not one of the three.",
+            "bn": "সহীহ বুখারীতে এ বিষয়ের কাছাকাছি একটি বর্ণনা আছে, এ লেখার জন্য ৩৪৩৬ নম্বরে তা যাচাই করা হয়েছে। আবু হুরায়রা (রাঃ) থেকে বর্ণিত, নবী ﷺ বলেছেন, দোলনায় তিনজন ছাড়া কেউ কথা বলেনি। এরপর হাদীসে সেই তিনজনের বিবরণ আসে। একজন ঈসা (আঃ)। আরেকজন জুরাইজের ঘটনার শিশু। জুরাইজ ছিলেন বনী ইসরাঈলের এক ইবাদতগুজার মানুষ, এক নারী মিথ্যা করে তাঁকে নিজের সন্তানের বাবা বলে দাবি করেছিল। তৃতীয়জন দুধ খাওয়া এক শিশু, যে কথা বলেছিল এক ঘোড়সওয়ার আর পরে এক দাসী পাশ দিয়ে যাওয়ার সময়। এই তিনজনের মধ্যে ইউসুফের সাক্ষী নেই।"
+          },
+          {
+            "en": "Al-Qurtubi relays from as-Suhayli a hadith of only three that names Yusuf's witness among them; that is not al-Bukhari's wording. None of the commentaries consulted attaches a sound hadith to this verse, and none gives an occasion of revelation for it. Al-Bukhari's narration is brought here only because the debate over the witness turns on it. Its Jurayj story carries a quiet echo all the same: a man falsely accused by a woman, cleared by a voice nobody expected.",
+            "bn": "কুরতুবী সুহাইলী থেকে 'কেবল তিনজন' মর্মের একটি হাদীসের কথা আনেন, যেখানে ইউসুফের সাক্ষীর নামও আছে। বুখারীর শব্দ কিন্তু এমন নয়। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি, আয়াত নাজিলের কোনো প্রেক্ষাপটও বলেনি। বুখারীর বর্ণনাটি এখানে এসেছে শুধু এজন্য যে সাক্ষী নিয়ে বিতর্ক এর চারপাশেই ঘোরে। তবু জুরাইজের কাহিনিতে একটা নীরব মিল আছে। একজন মানুষ, এক নারীর মিথ্যা অভিযোগ, আর এমন এক কণ্ঠে তাঁর মুক্তি, যার কথা কেউ ভাবেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading the Torn Seam",
+          "bn": "ছেঁড়া জামা কী বলে"
+        },
+        "p": [
+          {
+            "en": "In kana qamisuhu qudda min qubulin fa-sadaqat wa-huwa mina l-kadhibin: if his shirt is torn from the front, she has told the truth and he is of the liars. At-Tabari gives the reasoning: one who flees and is pursued is caught from behind, so a tear at the front would mean he was not fleeing but advancing and being pushed back, and that would testify against him. Ibn Kathir pictures her pushing at his chest, and as-Sa'di has her fending him off, so the shirt tears at the front.",
+            "bn": "ইন কানা কামীসুহু কুদ্দা মিন কুবুলিন ফাসাদাকাত ওয়া হুয়া মিনাল কাযিবীন: তার জামা যদি সামনে থেকে ছেঁড়া হয়, তবে মহিলা সত্য বলেছে আর সে মিথ্যাবাদীদের একজন। যুক্তিটা দেন তাবারী। যে পালায় আর যাকে তাড়া করা হয়, তাকে ধরা হয় পেছন থেকে। তাই সামনে ছেঁড়া থাকলে বোঝা যেত সে পালাচ্ছিল না, বরং এগিয়ে আসছিল আর তাকে ঠেলে সরানো হচ্ছিল। তখন সেটাই হতো তার বিরুদ্ধে সাক্ষ্য। ইবন কাসীরের ছবিতে মহিলা তার বুকে ধাক্কা দেয়, সা'দীর ছবিতে মহিলা তাকে নিজের থেকে সরাতে চায়, আর তাতেই জামা সামনে ছিঁড়ে যায়।"
+          },
+          {
+            "en": "Al-Qurtubi pauses on a point of grammar. A conditional particle normally turns a past verb toward the future, yet here kana stays past. He reports al-Mubarrad's answer, that kana is strong enough to stand for every verb, and az-Zajjaj's, that the sense is if it be known, since the knowing had not yet happened. He also notes a reading min qubulu from Yahya ibn Ya'mar and Ibn Abi Ishaq. The verse stops at the front; 12:27 gives the back, and 12:28 the husband's verdict.",
+            "bn": "কুরতুবী এখানে ব্যাকরণের একটা প্রশ্নে থামেন। শর্তের অব্যয় সাধারণত অতীত ক্রিয়াকে ভবিষ্যতের দিকে ঘুরিয়ে দেয়, অথচ এখানে কানা অতীতই থেকে গেছে। তিনি মুবাররাদের জবাব আনেন: কানা এত শক্তিশালী যে সব ক্রিয়ার জায়গা নিতে পারে। যাজ্জাজের জবাবও আনেন: অর্থ হলো, যদি জানা যায়, কারণ জানাটা তখনও ঘটেনি। ইয়াহইয়া ইবন ইয়া'মার ও ইবন আবী ইসহাকের একটি কিরাআতের কথাও তিনি বলেন, মিন কুবুলু। আয়াত থামে সামনের দিকে ছেঁড়ার কথায়। পেছনের কথা আসে ১২:২৭ আয়াতে, আর স্বামীর রায় ১২:২৮ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Markers Decide a Case",
+          "bn": "আলামত দেখে মীমাংসা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a legal ruling from the verse and makes it hang on the disagreement over the witness. If he was an infant, the verse is no evidence for acting on signs, since the proof would have been the miracle. If he was a man, it supports judging by markers: in lost property and in many other places. He cites Malik on goods found with thieves: when people claim them without proof, the ruler waits, and if no one else comes forward, hands the goods to them. Shurayh and Iyas ibn Mu'awiya, he says, judged by signs, and the root of that is this verse.",
+            "bn": "কুরতুবী এ আয়াত থেকে একটি ফিকহি বিধান বের করেন, আর সেটাকে ঝুলিয়ে রাখেন সাক্ষী নিয়ে মতভেদের উপর। সাক্ষী যদি শিশু হয়, তবে আলামত দেখে আমল করার পক্ষে এ আয়াত কোনো দলিল নয়, কারণ তখন প্রমাণ ছিল মু'জিযা নিজেই। আর যদি সে পূর্ণবয়স্ক পুরুষ হয়, তবে আয়াতটি আলামত দেখে ফয়সালা করার পক্ষে দলিল হয়: হারানো জিনিসের ক্ষেত্রে, আরও বহু জায়গায়। তিনি চোরদের কাছে পাওয়া মালামাল নিয়ে মালিকের মত আনেন। কিছু লোক প্রমাণ ছাড়া সেগুলো দাবি করলে শাসক অপেক্ষা করবেন। আর কেউ দাবি নিয়ে না এলে মাল তাদের হাতে তুলে দেবেন। কুরতুবী বলেন, শুরাইহ ও ইয়াস ইবন মুআবিয়া বিচারে আলামতের উপর আমল করতেন, আর এর মূল এই আয়াত।"
+          },
+          {
+            "en": "The scene also shows the order in which a fair hearing runs. The witness did not ask who was more respectable or who had spoken first. He named a test before anyone looked, said in advance what each result would mean, including the one that would expose his own kinswoman, and then let the shirt decide. Ma'arif al-Qur'an, which holds the infant view, makes a similar point: apart from the miracle of an infant speaking, what he said was something everyone present could understand on its own.",
+            "bn": "ন্যায্য শুনানি কোন ক্রমে চলে, দৃশ্যটি সেটাও দেখায়। সাক্ষী জিজ্ঞেস করেনি কে বেশি সম্মানী, বা কে আগে কথা বলেছে। কেউ দেখার আগেই সে একটা পরীক্ষা ঠিক করে দিল। প্রতিটি ফলের মানে কী হবে তাও আগেভাগে বলে দিল, এমনকি সেই ফলও, যা তার নিজের আত্মীয়াকেই মিথ্যাবাদী প্রমাণ করত। তারপর জামাকেই রায় দিতে দিল। মাআরিফুল কুরআন শিশুর মতটাই নিয়েছে, তবু একই ধরনের কথা বলে: শিশুর মুখে কথা ফোটার মু'জিযা তো ছিলই, তার বাইরেও সে যা বলেছিল, উপস্থিত সবাই তা নিজে থেকেই বুঝতে পারত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A False Charge, Not a Rule",
+          "bn": "একটি মিথ্যা অভিযোগ, কোনো নিয়ম নয়"
+        },
+        "p": [
+          {
+            "en": "One thing must be said plainly. The verse describes what it describes: one false accusation, made by one woman, in one household, and the Qur'an clears the man she accused. It licenses nothing against any living person or community: not disbelief toward people who report being wronged, and not suspicion of women as a class. What it does teach runs the other way. Hear both sides; let the evidence speak even when it cuts against your own family; and when you are the one accused, answer with the truth and stop there, as Yusuf (AS) did.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: এক ঘরে এক নারীর করা একটিমাত্র মিথ্যা অভিযোগ, আর যাকে অভিযুক্ত করা হয়েছিল, কুরআন নিজেই তাঁকে নির্দোষ ঘোষণা করেছে। বর্তমানের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। যারা বলে তাদের উপর অন্যায় হয়েছে, তাদের অবিশ্বাস করার অনুমতি দেয় না। নারীদের গোটা জাতকে সন্দেহ করার অনুমতিও দেয় না। এর শিক্ষা বরং উল্টো দিকে। দুই পক্ষের কথাই শুনুন। প্রমাণ নিজের পরিবারের বিপক্ষে গেলেও তাকে কথা বলতে দিন। আর অভিযোগ যদি আপনার উপর আসে, ইউসুফ (আঃ)-এর মতো সত্যটুকু বলে থামুন।"
+          },
+          {
+            "en": "No commentary consulted attaches a supplication of the Sunnah to this verse, so here is a short prayer in its own vocabulary, offered as such and not as a narration: O Allah, when I am wronged, let me answer with the truth and nothing beyond it; and when I must judge between others, let me look honestly at what is in front of me, even against my own. A question to carry: whom have I believed only because they spoke first?",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে সুন্নাহর কোনো দোয়া যুক্ত করেনি। তাই আয়াতের নিজের শব্দভান্ডার থেকে একটি ছোট দোয়া, দোয়া হিসেবেই, কোনো বর্ণনা হিসেবে নয়: হে আল্লাহ, কেউ আমার উপর অন্যায় করলে আমাকে সত্য দিয়ে জবাব দেওয়ার তাওফীক দিন, তার বেশি নয়। আর মানুষের মাঝে বিচার করতে হলে চোখের সামনে যা আছে তার দিকে সৎভাবে তাকাতে দিন, তা আমার আপনজনের বিপক্ষে গেলেও। সঙ্গে নেওয়ার মতো প্রশ্ন: কাকে আমি শুধু এজন্য বিশ্বাস করেছি যে সে আগে কথা বলেছিল?"
+          }
+        ]
+      }
+    ]
+  },
   "12:28": {
     "sections": [
       {
