@@ -44917,6 +44917,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not hold your own ease above following the Messenger ﷺ. Every thirst, weariness and step taken for Allah is written, and He lets no doer of good lose his reward.",
     "lessonBn": "রাসূল ﷺ-কে অনুসরণের চেয়ে নিজের আরামকে বড় করে দেখবেন না। আল্লাহর জন্য সওয়া প্রতিটি পিপাসা, ক্লান্তি আর প্রতিটি পদক্ষেপ লেখা হয়, আর তিনি কোনো সৎকর্মশীলের প্রতিদান নষ্ট করেন না।"
+  },
+  "10:6": {
+    "reflectionEn": "Every evening the light leaves and the dark arrives on time, and every morning the order is reversed. Nothing about it is rare, which is why it is so easy to stop seeing it. This verse sets that daily handover beside everything Allah made in the heavens and the earth, calls the whole of it signs, and then names who the signs are for: a people who guard themselves and fear Him. The proof is open to anyone whose nature is sound. What taqwa adds is that I stop arguing against what I have already seen. So the question is not whether the signs are clear. It is whether, having seen them, I let them reshape what I want and what I fear.",
+    "reflectionBn": "প্রতি সন্ধ্যায় আলো সরে যায়, আঁধার আসে ঠিক সময়মতো। প্রতি ভোরে আবার উল্টো। এতে দুর্লভ কিছু নেই, আর সে কারণেই একে দেখা বন্ধ করে দেওয়া এত সহজ। এ আয়াত রাত-দিনের এই প্রতিদিনের হাতবদলকে রাখে আকাশ ও পৃথিবীতে আল্লাহর সৃষ্ট সবকিছুর পাশে। সবটাকে বলে নিদর্শন। তারপর জানিয়ে দেয় নিদর্শন কাদের জন্য: যারা নিজেকে বাঁচিয়ে চলে, তাঁকে ভয় করে। যার স্বভাব সুস্থ, প্রমাণ তার সামনে খোলা। তাকওয়া যা যোগ করে তা হলো, যা নিজের চোখে দেখেছি তার বিরুদ্ধে আর তর্ক না করা। তাই প্রশ্নটা এই নয় যে নিদর্শন স্পষ্ট কি না। প্রশ্ন হলো, দেখার পর আমি কি সেগুলোকে আমার চাওয়া আর আমার ভয়ের চেহারা বদলাতে দিই?",
+    "pointsEn": [
+      "When did I last watch a dawn or a sunset and let it point me to the One who brings it, and not only to the time on the clock?",
+      "Is there a truth I have seen clearly that my own wants keep arguing me out of?",
+      "Do the signs around me become a stronger wish for good and a real dread of wrong, or do they stay as interesting facts?",
+      "What would change in my evening if I took each nightfall as a reminder that the world runs on a measure I did not set?",
+      "Am I quick to say that others cannot see the signs, while I walk past the same signs every day?"
+    ],
+    "pointsBn": [
+      "শেষ কবে ভোর বা সূর্যাস্ত দেখে মনটা ঘড়ির সময়ের দিকে না গিয়ে তাঁর দিকে গেছে, যিনি ভোর আনেন আর সন্ধ্যা নামান?",
+      "এমন কোনো সত্য কি আছে, যা আমি স্পষ্ট দেখেছি, অথচ আমার নিজের চাওয়া বারবার আমাকে তা থেকে সরিয়ে নিতে চায়?",
+      "চারপাশের নিদর্শনগুলো কি আমার ভেতরে ভালোর প্রতি আগ্রহ আর মন্দের প্রতি সত্যিকার ভয় জাগায়, নাকি শুধু মজার তথ্য হয়েই থেকে যায়?",
+      "প্রতিটি রাত নামাকে যদি মনে করিয়ে দেওয়া হিসেবে নিতাম যে দুনিয়া চলছে এমন এক মাপে যা আমি ঠিক করিনি, তাহলে আমার সন্ধ্যাগুলো কতটা বদলাত?",
+      "অন্যরা নিদর্শন দেখতে পায় না, এ কথা বলতে আমি কি খুব তৎপর, অথচ নিজেই রোজ সেই একই নিদর্শনের পাশ দিয়ে হেঁটে যাই?"
+    ],
+    "lessonEn": "The turning of night and day is open proof of the One who orders it. Do not let your desires argue you out of what you have clearly seen.",
+    "lessonBn": "রাত আর দিনের পালাবদল তাঁরই স্পষ্ট প্রমাণ, যিনি এর বিধান করেন। যা স্পষ্ট দেখেছেন, নিজের খেয়ালখুশিকে তার বিরুদ্ধে তর্ক করতে দেবেন না।"
   }
 };
 

@@ -467,6 +467,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Two Lights to Everything",
+          "bn": "দুই আলো থেকে গোটা সৃষ্টিতে"
+        },
+        "p": [
+          {
+            "en": "Surah Yunus opens on a charge: revelation has come to a man from among the people, so the disbelievers call him a plain magician (10:2). The verses that follow do not argue about the man; they point past him to his Sender. 10:3 names the Lord who created the heavens and the earth and arranges every matter, 10:4 promises the return to Him, and 10:5 makes the sun a radiance and the moon a light, ending on signs for a people who know. Then come these fourteen Arabic words.",
+            "bn": "সূরা ইউনুস শুরু হয় এক অভিযোগ দিয়ে। তাদেরই একজন মানুষের কাছে ওহি এসেছে, তাই কাফিররা তাঁকে বলে প্রকাশ্য জাদুকর (১০:২)। পরের আয়াতগুলো মানুষটিকে নিয়ে তর্কে যায় না। তারা আঙুল তোলে তাঁর প্রেরকের দিকে। ১০:৩ সেই রবের পরিচয় দেয়, যিনি আকাশ ও পৃথিবী সৃষ্টি করেছেন এবং সব বিষয় পরিচালনা করেন। ১০:৪ তাঁর কাছে ফিরে যাওয়ার প্রতিশ্রুতি দেয়। ১০:৫ সূর্যকে করে দীপ্তি, চাঁদকে আলো, আর শেষ হয় জ্ঞানী সম্প্রদায়ের জন্য নিদর্শনের কথায়। তারপর আসে এই চৌদ্দ শব্দের আয়াত।"
+          },
+          {
+            "en": "As-Sa'di frames the passage this way: having established Allah's lordship and His sole right to worship, the verses bring proofs drawn from the horizons, proofs the mind can follow, from the sun and moon to the heavens, the earth and every kind of creature in them. This verse widens the frame of 10:5. There it was two lights and the stations of one; here it is the whole handover of night and day, and then everything made above and below.",
+            "bn": "সা'দী এই অংশের কাঠামো বোঝান এভাবে: আল্লাহর রুবুবিয়্যাত আর একমাত্র তাঁরই ইবাদতের হক প্রতিষ্ঠার পর আয়াতগুলো দিগন্ত থেকে নেওয়া প্রমাণ সামনে আনে। এগুলো এমন প্রমাণ, যা বুদ্ধি দিয়ে অনুসরণ করা যায়: সূর্য, চাঁদ, আকাশ, পৃথিবী আর তাতে থাকা সব রকম সৃষ্টি। এ আয়াত ১০:৫-এর পরিসর বড় করে দেয়। সেখানে ছিল দুটি আলো আর একটির মানযিল। এখানে রাত-দিনের পুরো হাতবদল, তারপর উপরে-নিচে যা কিছু বানানো হয়েছে সব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Comes, the Other Goes",
+          "bn": "একটি আসে, অন্যটি যায়"
+        },
+        "p": [
+          {
+            "en": "Inna fi-khtilafi l-layli wa n-nahar: indeed, in the alternation of the night and the day. Each commentary fetched for this verse that glosses ikhtilaf reads it as succession. At-Tabari's word is i'tiqab, each following on the other: when this one goes, that one comes, and when this one comes, that one goes. Ibn Kathir uses ta'aqub in the same mirrored phrasing and adds that neither lags behind the other in the slightest. Al-Muyassar also has ta'aqub, and Ma'arif al-Qur'an speaks of the night coming after the day and the day after the night.",
+            "bn": "ইন্না ফি-খতিলাফিল লাইলি ওয়ান নাহার: নিশ্চয়ই রাত ও দিনের আবর্তনে। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোর যেগুলো ইখতিলাফ শব্দের ব্যাখ্যা দেয়, সবগুলোই একে পড়ে পালাক্রম অর্থে। তাবারীর শব্দ ই'তিকাব, অর্থাৎ একটির পেছনে আরেকটির আসা: এটা গেলে ওটা আসে, ওটা এলে এটা যায়। ইবন কাসীর একই উল্টো-পাল্টা বাক্যে বলেন তা'আকুব, আর যোগ করেন যে কেউ কারও থেকে এতটুকুও পিছিয়ে থাকে না। মুয়াসসারও বলে তা'আকুব। মাআরিফুল কুরআনের ভাষায়, দিনের পরে রাত আসে, রাতের পরে দিন।"
+          },
+          {
+            "en": "Ibn Kathir then lays three verses beside this verse. In 7:54 the night covers the day, seeking it swiftly. In 36:40 it is not for the sun to overtake the moon, nor does the night outstrip the day. In 6:96 Allah is the Cleaver of daybreak, who made the night for rest and the sun and moon for reckoning. Al-Qurtubi, for his part, says only that the meaning was explained earlier, in al-Baqara and elsewhere; the 2:164 article covers that ground.",
+            "bn": "এরপর ইবন কাসীর এ আয়াতের পাশে আরও তিনটি আয়াত রাখেন। ৭:৫৪ আয়াতে রাত দিনকে ঢেকে দেয়, দ্রুত তার পিছু নেয়। ৩৬:৪০ আয়াতে সূর্যের সাধ্য নেই চাঁদকে ধরে ফেলার, রাতও দিনকে ছাড়িয়ে যেতে পারে না। ৬:৯৬ আয়াতে আল্লাহ ভোরের উন্মেষকারী, যিনি রাতকে করেছেন বিশ্রামের সময়, আর সূর্য ও চাঁদকে হিসাবের মাপ। কুরতুবী শুধু বলেন, এর অর্থ আগেই বলা হয়েছে সূরা বাকারা ও অন্যত্র। ২:১৬৪-এর প্রবন্ধে সে আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Above, Below, and Unnumbered",
+          "bn": "উপরে, নিচে, অগণিত"
+        },
+        "p": [
+          {
+            "en": "Wa ma khalaqa llahu fi s-samawati wa l-ard: and in what Allah has created in the heavens and the earth. At-Tabari fills in both halves. In the heavens: the sun, the moon and the stars. In the earth: the wonders of creation that show it has a Maker, one like whom there is nothing. Al-Muyassar names the wonders of creation too, and adds the originality and the order found in the heavens and the earth. Ibn Kathir keeps it brief: the phrase means the signs that point to Allah's greatness.",
+            "bn": "ওয়া মা খালাকাল্লাহু ফিস সামাওয়াতি ওয়াল আরদ: আর আকাশমণ্ডলী ও পৃথিবীতে আল্লাহ যা সৃষ্টি করেছেন তাতে। তাবারী দুই অংশই খুলে বলেন। আকাশে আছে সূর্য, চাঁদ আর তারকারাজি। পৃথিবীতে আছে সৃষ্টির নানা বিস্ময়, যা জানিয়ে দেয় এর একজন স্রষ্টা আছেন, যাঁর মতো কিছুই নেই। মুয়াসসারও সৃষ্টির বিস্ময়ের কথা বলে, আর যোগ করে আকাশ ও পৃথিবীর অভিনব নির্মাণ আর তাদের শৃঙ্খলার কথা। ইবন কাসীর সংক্ষেপে সারেন: এ কথার মানে সেই নিদর্শনগুলো, যা আল্লাহর মহত্ত্বের দিকে ইঙ্গিত করে।"
+          },
+          {
+            "en": "Ibn Kathir supports the phrase with three further verses: 12:105, on how many a sign in the heavens and the earth people pass by while turning away; 10:101, the command to look at what is in the heavens and the earth, with its warning that signs and warners do not avail a people who will not believe; and 34:9, which asks whether they do not see what lies before and behind them of sky and earth. As for la-ayat, at-Tabari explains ayat as proofs, arguments and clear waymarks.",
+            "bn": "ইবন কাসীর কথাটির সমর্থনে আরও তিনটি আয়াত আনেন। ১২:১০৫ আয়াতে আকাশ ও পৃথিবীর কত নিদর্শন, যার পাশ দিয়ে মানুষ মুখ ফিরিয়ে চলে যায়। ১০:১০১ আয়াতে আদেশ আসে আকাশ ও পৃথিবীতে কী আছে তা দেখার, সঙ্গে সতর্কবাণী: যারা ঈমান আনবে না, নিদর্শন আর সতর্ককারী তাদের কোনো কাজে আসে না। ৩৪:৯ আয়াত প্রশ্ন করে, তারা কি দেখে না তাদের সামনে-পেছনে আকাশ ও পৃথিবীর কী আছে? আর লা-আয়াত শব্দের ব্যাখ্যায় তাবারী বলেন, আয়াত মানে দলিল, যুক্তি আর স্পষ্ট নিশানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guarding Against What, Exactly",
+          "bn": "বাঁচা, কিন্তু কিসের থেকে"
+        },
+        "p": [
+          {
+            "en": "The verse closes li-qawmin yattaqun: for a people who have taqwa. Here sits its real question. Whom are the signs for, and what does their taqwa guard against? The commentaries fetched for this verse give three answers. The first, and the most widely stated, is fear of Allah's punishment. At-Tabari explains it as those who have taqwa of Allah, so that they fear His threat and dread His punishment. Ibn Kathir glosses it as fearing Allah's punishment, His wrath and His torment, and al-Muyassar uses the same three words.",
+            "bn": "আয়াত শেষ হয় লি-কাওমিন ইয়াত্তাকূন দিয়ে: তাকওয়া অবলম্বনকারী সম্প্রদায়ের জন্য। আয়াতের আসল প্রশ্নটা এখানেই। নিদর্শন কাদের জন্য, আর তাদের তাকওয়া কিসের থেকে বাঁচায়? এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোতে তিন রকম উত্তর পাওয়া যায়। প্রথম উত্তর, এবং সবচেয়ে বেশি যা বলা হয়েছে, আল্লাহর শাস্তির ভয়। তাবারীর ব্যাখ্যায় তারা আল্লাহকে ভয় করে, ফলে তাঁর হুঁশিয়ারিকে ডরায় আর তাঁর শাস্তিকে ভয় পায়। ইবন কাসীর এর অর্থ করেন আল্লাহর শাস্তি, ক্রোধ ও আযাবের ভয়। মুয়াসসারও ঠিক এই তিনটি শব্দই ব্যবহার করে।"
+          },
+          {
+            "en": "The second answer is al-Qurtubi's: those who guard against shirk, associating partners with Allah. He adds a pointed sentence: as for one who associates partners and does not draw the inference, the sign is no sign for him. The third is al-Baghawi's, who glosses yattaqun with a single word, yu'minun: those who believe. The three readings stand in the sources side by side; none of these commentators argues against the others, and this article does not choose between them. The reader is left with three descriptions of the people the signs are for: those who fear punishment, those free of shirk, and those who believe.",
+            "bn": "দ্বিতীয় উত্তর কুরতুবীর: যারা শিরক থেকে, অর্থাৎ আল্লাহর সঙ্গে শরিক করা থেকে, বেঁচে থাকে। তিনি একটি ধারালো বাক্যও যোগ করেন: যে শিরক করে আর প্রমাণ থেকে সিদ্ধান্তে পৌঁছায় না, তার কাছে নিদর্শন আর নিদর্শন থাকে না। তৃতীয় উত্তর বাগাভীর। তিনি ইয়াত্তাকূন শব্দের ব্যাখ্যা দেন একটিমাত্র শব্দে, ইউ'মিনূন: যারা ঈমান আনে। তিনটি ব্যাখ্যা উৎসগুলোতে পাশাপাশি দাঁড়িয়ে আছে। এই তাফসীরকারদের কেউ অন্যদের খণ্ডন করেন না, আর এ প্রবন্ধও তাদের মধ্যে কোনোটিকে বেছে নেয় না। নিদর্শন কাদের জন্য, পাঠকের সামনে তার তিনটি বর্ণনা রইল: যারা শাস্তিকে ভয় করে, যারা শিরকমুক্ত, আর যারা ঈমান আনে।"
+          },
+          {
+            "en": "Ibn Kathir draws one more contrast. He sets this ending beside 3:190, where the creation of the heavens and the earth and the alternation of night and day are likewise called signs, but for uli l-albab, which he glosses as people of intellect. Here, he notes, the same kind of signs are for those who have taqwa, which he takes as fear of Allah's punishment. He glosses each ending and leaves the pairing there.",
+            "bn": "ইবন কাসীর আরও একটি তুলনা টানেন। তিনি এই সমাপ্তিকে রাখেন ৩:১৯০ আয়াতের পাশে। সেখানেও আকাশ ও পৃথিবীর সৃষ্টি আর রাত-দিনের আবর্তনকে নিদর্শন বলা হয়েছে, তবে উলুল আলবাবের জন্য, যার অর্থ তিনি করেন বুদ্ধিমান লোক। আর এখানে, তিনি দেখান, একই ধরনের নিদর্শন তাকওয়া অবলম্বনকারীদের জন্য, যার অর্থ তাঁর কাছে আল্লাহর শাস্তির ভয়। দুটি সমাপ্তির অর্থ বলে দিয়েই তিনি থামেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plain to Every Sound Nature",
+          "bn": "সুস্থ ফিতরার কাছে স্পষ্ট"
+        },
+        "p": [
+          {
+            "en": "At-Tabari raises the obvious objection himself. If someone asks whether what Allah created in the heavens and the earth holds no evidence of its Maker except for whoever has taqwa, he replies that the evidence in it is clear to everyone whose fitra is sound and whose heart is free of defects. The verse, he says, was not meant to report that the evidence exists only for someone who has already clothed himself in taqwa. The signs are not locked away from anyone; they are set out in plain view.",
+            "bn": "স্বাভাবিক আপত্তিটা তাবারী নিজেই তোলেন। কেউ যদি জিজ্ঞেস করে, আকাশ ও পৃথিবীতে আল্লাহর সৃষ্টির মধ্যে কি স্রষ্টার কোনো প্রমাণ নেই, শুধু মুত্তাকী ছাড়া আর কারও জন্য? তাঁর উত্তর: যার ফিতরা সুস্থ আর অন্তর রোগমুক্ত, তাদের প্রত্যেকের জন্য এতে স্পষ্ট প্রমাণ আছে। তিনি বলেন, আয়াতের উদ্দেশ্য এ খবর দেওয়া নয় যে প্রমাণ শুধু তারই জন্য, যে আগে থেকেই তাকওয়ার পোশাক পরে নিয়েছে। নিদর্শন কারও কাছ থেকে তালাবদ্ধ নয়। সবার চোখের সামনে খোলা।"
+          },
+          {
+            "en": "What the verse does mean, at-Tabari continues, is this: there are signs in it for the one who fears Allah's punishment, so that his own desire does not carry him against the truth that has become clear to him. For the creation shows every person of sound nature that he has a Disposer of his affairs, who alone deserves submission in worship, and not the gods and rivals set up beside Him. On this reading taqwa is not what lets a person see. It is what keeps him from turning away once he has seen.",
+            "bn": "তাবারী এরপর বলেন আয়াতের আসল অর্থ কী। এতে নিদর্শন আছে তার জন্য, যে আল্লাহর শাস্তিকে ভয় করে, ফলে তার প্রবৃত্তি তাকে সেই সত্যের বিরুদ্ধে টেনে নিয়ে যায় না, যা তার সামনে স্পষ্ট হয়ে গেছে। কারণ সৃষ্টি প্রত্যেক সুস্থ স্বভাবের মানুষকে দেখিয়ে দেয়, তার একজন পরিচালক আছেন। ইবাদতে আনুগত্য একমাত্র তাঁরই প্রাপ্য, তাঁর পাশে দাঁড় করানো উপাস্য আর প্রতিদ্বন্দ্বীদের নয়। এই ব্যাখ্যায় তাকওয়া এমন কিছু নয়, যা মানুষকে দেখতে সাহায্য করে। তাকওয়া হলো সেই জিনিস, যা দেখার পর তাকে মুখ ফিরিয়ে নিতে দেয় না।"
+          },
+          {
+            "en": "This guards the verse from a misreading. Li-qawmin yattaqun does not divide people into those who can see the signs and those who cannot, and it gives no one leave to say that others are blind while he alone has sight. On at-Tabari's account the dividing line runs elsewhere: between the one who follows what he has seen and the one whose desire pulls him away from it. That line runs through every reader, including the one who has just finished reading this verse.",
+            "bn": "এই ব্যাখ্যা আয়াতটিকে একটি ভুল পাঠ থেকে রক্ষা করে। লি-কাওমিন ইয়াত্তাকূন মানুষকে এমন দুই দলে ভাগ করে না, যাদের একদল নিদর্শন দেখতে পায় আর আরেক দল পায় না। কেউ যে বলবে অন্যরা অন্ধ আর শুধু সে-ই চোখে দেখে, সে অনুমতিও আয়াত দেয় না। তাবারীর ব্যাখ্যায় বিভাজনরেখা অন্যখানে। যে দেখার পর তা মেনে চলে, আর যার প্রবৃত্তি তাকে দেখা জিনিস থেকে টেনে সরিয়ে নেয়, তাদের মাঝখানে। এ রেখা প্রত্যেক পাঠকের ভেতর দিয়ে যায়, যে এইমাত্র আয়াতটি পড়া শেষ করল, তার ভেতর দিয়েও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge Finds, Taqwa Moves",
+          "bn": "জ্ঞান খোঁজে, তাকওয়া চালায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the two endings together: li-qawmin ya'lamun in 10:5 and li-qawmin yattaqun here. Knowledge, he says, guides a person to what the signs indicate and to how the proof is drawn from them by the nearest route. Taqwa produces in the heart desire for good and dread of evil, both arising from the proofs and demonstrations, and from knowledge and certainty. The 10:5 article dwells on the knowing; this verse carries the second half. A sign has done its work when it reaches what a person wants and what he fears.",
+            "bn": "সা'দী দুই আয়াতের সমাপ্তি একসঙ্গে পড়েন: ১০:৫-এর লি-কাওমিন ইয়া'লামূন আর এখানকার লি-কাওমিন ইয়াত্তাকূন। তাঁর ভাষায়, জ্ঞান মানুষকে দেখিয়ে দেয় নিদর্শন কিসের দিকে ইঙ্গিত করছে, আর সবচেয়ে কাছের পথে কীভাবে তা থেকে প্রমাণ বের করতে হয়। তাকওয়া হৃদয়ে জন্ম দেয় ভালোর প্রতি আগ্রহ আর মন্দের প্রতি ভয়। দুটোই আসে দলিল-প্রমাণ থেকে, জ্ঞান আর ইয়াকীন থেকে। ১০:৫-এর প্রবন্ধ জানার দিকটা নিয়ে কথা বলে। এ আয়াত বহন করে দ্বিতীয় অর্ধেক। নিদর্শনের কাজ পূর্ণ হয় তখন, যখন তা মানুষের চাওয়া আর ভয় পর্যন্ত পৌঁছায়।"
+          },
+          {
+            "en": "He then reads the signs layer by layer. The bare fact that these things were created with these qualities shows the perfection of Allah's power, knowledge, life and qayyumiyya, His sustaining of all. The mastery, precision, originality and beauty in them show the perfection of His wisdom, the excellence of His making and the breadth of His knowledge. Their many benefits, such as the sun made a radiance and the moon a light, show His mercy, His care for His servants and His vast goodness. And their particular distinctions show His will, which is always carried out.",
+            "bn": "এরপর তিনি নিদর্শনগুলো পড়েন স্তরে স্তরে। শুধু এ কথাটুকুই যে এগুলো এই গুণাবলিসহ সৃষ্টি হয়েছে, তা আল্লাহর পূর্ণ কুদরত, ইলম, হায়াত আর কাইয়ূমিয়্যাতের প্রমাণ, অর্থাৎ তিনিই সবকিছুকে ধরে রেখেছেন। এগুলোর নিপুণতা, নিখুঁত গঠন, অভিনবত্ব আর সৌন্দর্য দেখায় তাঁর হিকমতের পূর্ণতা, তাঁর সৃষ্টির উৎকর্ষ আর তাঁর জ্ঞানের ব্যাপ্তি। এগুলোর নানা উপকার, যেমন সূর্যকে দীপ্তি আর চাঁদকে আলো বানানো, প্রমাণ করে তাঁর রহমত, বান্দাদের প্রতি তাঁর যত্ন আর তাঁর বিপুল অনুগ্রহ। আর প্রতিটি জিনিসের নিজস্ব বৈশিষ্ট্য দেখায় তাঁর ইচ্ছা, যা সবসময় কার্যকর হয়।"
+          },
+          {
+            "en": "Where does the reading lead? To this, in as-Sa'di's words: that Allah alone is the one worshipped, loved and praised, the possessor of majesty and honour; that desire and dread are fitting toward none but Him; and that sincere supplication is turned to no one else, not to any created thing that is itself in need of Allah in all its affairs. He ends with a warning that the 10:5 article carries in full: neglecting this reflection is carelessness with what Allah commanded, and it leaves the mind frozen.",
+            "bn": "এই পাঠ কোথায় নিয়ে যায়? সা'দীর ভাষায় এখানে: একমাত্র আল্লাহই ইবাদতের যোগ্য, ভালোবাসার যোগ্য, প্রশংসার যোগ্য, মহিমা ও সম্মানের অধিকারী। আগ্রহ আর ভয় তাঁকে ছাড়া আর কারও দিকে যাওয়া সাজে না। খাঁটি দু'আ তিনি ছাড়া আর কারও দিকে ফেরানো যায় না, এমন কোনো সৃষ্টির দিকে তো নয়ই, যে নিজেই তার সব বিষয়ে আল্লাহর মুখাপেক্ষী। শেষে তিনি একটি সতর্কবাণী দেন, ১০:৫-এর প্রবন্ধে যা পুরোটা উদ্ধৃত আছে: এই চিন্তা অবহেলা করা আল্লাহর আদেশকে হালকা করে দেখা, আর তা মনকে জমিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Order That Implies Reckoning",
+          "bn": "যে শৃঙ্খলা হিসাবের ইঙ্গিত দেয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an finds two things proved by these signs: the oneness of Allah, and the certainty of the Hereafter. The first, it says, is not hard to see. He has the power to make things happen and makes them as no one else can. He creates without materials, without helpers and without a prototype, and He runs what He has made under a system that never breaks down and never has to be replaced.",
+            "bn": "মাআরিফুল কুরআন এই নিদর্শনগুলো থেকে দুটি বিষয়ের প্রমাণ পায়: আল্লাহর একত্ব আর আখিরাতের অনিবার্যতা। প্রথমটি, তার ভাষায়, বুঝতে কঠিন নয়। ঘটানোর ক্ষমতা তাঁর আছে, আর তিনি এমনভাবে বানান যেভাবে আর কেউ পারে না। তিনি সৃষ্টি করেন উপকরণ ছাড়া, সাহায্যকারী ছাড়া, কোনো নমুনা ছাড়া। আর যা বানিয়েছেন তা চালান এমন এক ব্যবস্থায়, যা কখনো ভেঙে পড়ে না, বদলাতেও হয় না।"
+          },
+          {
+            "en": "The second proof takes a few more steps, and Ma'arif lays them out. A Creator who made things of such proportion for the benefit of human beings, and set them on so stable a course, would not have made those human beings, the served ones of this universe, for nothing. If duties apply to them, those who keep them and those who do not must face an accounting. Yet in this world a criminal may live better than someone innocent and God-fearing. So there must be a Day for deeds, rewards and punishments: the Last Day and the Hereafter.",
+            "bn": "দ্বিতীয় প্রমাণে আরও কয়েকটি ধাপ আছে, মাআরিফ সেগুলো সাজিয়ে দেখায়। যে স্রষ্টা মানুষের উপকারের জন্য এমন মাপজোখ করা জিনিস বানিয়েছেন, আর সেগুলোকে এমন স্থির নিয়মে চালিয়েছেন, তিনি মানুষকে বিনা উদ্দেশ্যে সৃষ্টি করেননি, অথচ এ বিশ্বজগতের সব সেবা তাদেরই জন্য। তাদের উপর দায়িত্ব থাকলে, যারা তা পালন করে আর যারা করে না, সবাইকে একদিন হিসাব দিতেই হবে। অথচ এ দুনিয়ায় একজন অপরাধী নির্দোষ, আল্লাহভীরু মানুষের চেয়েও ভালো থাকতে পারে। তাই হিসাব, পুরস্কার আর শাস্তির জন্য একটি দিন থাকতেই হবে: কিয়ামত আর আখিরাত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Having Seen, Not Looking Away",
+          "bn": "দেখার পর চোখ না ফেরানো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also relays, under the words it has been said and with Ibn 'Abbas's name attached, a report that the occasion of this verse was the people of Makka asking for a sign, and that they were sent back to reflecting on what Allah has made. He gives no chain for it, so it is noted here and nothing is built on it. None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it, and none is brought in from elsewhere.",
+            "bn": "কুরতুবী 'বলা হয়েছে' কথাটি দিয়ে, ইবন আব্বাস (রাঃ)-এর নাম যুক্ত করে, একটি বর্ণনাও উল্লেখ করেন: মক্কার লোকেরা একটি নিদর্শন চেয়েছিল, আর তাদেরকে ফিরিয়ে দেওয়া হয়েছিল আল্লাহর সৃষ্টি নিয়ে চিন্তা করার দিকে। এটাই নাকি আয়াত নাযিলের উপলক্ষ। তিনি এর কোনো সনদ দেন না। তাই এখানে কেবল উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোর কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, আর বাইরে থেকেও কোনো হাদীস আনা হয়নি।"
+          },
+          {
+            "en": "The verse itself asks very little equipment of its reader. Night will fall this evening and lift tomorrow, without asking leave and without arriving late. At-Tabari has already said that the proof in them is plain to any sound nature, so the open question is not whether the signs are clear. It is what happens next: whether what I see is allowed to shape what I want and what I dread, or whether my desire is allowed to argue it away.",
+            "bn": "আয়াতটি পাঠকের কাছে খুব বেশি সরঞ্জাম চায় না। আজ সন্ধ্যায় রাত নামবে, কাল ভোরে উঠে যাবে, অনুমতি না চেয়ে, দেরি না করে। তাবারী আগেই বলেছেন, এগুলোর মধ্যে থাকা প্রমাণ যেকোনো সুস্থ স্বভাবের কাছে স্পষ্ট। তাই খোলা প্রশ্নটা এই নয় যে নিদর্শন স্পষ্ট কি না। প্রশ্ন হলো এরপর কী ঘটে। যা দেখি, তাকে কি আমার চাওয়া আর ভয়ের রূপ দিতে দিই, নাকি আমার প্রবৃত্তিকে সুযোগ দিই সেটাকে তর্ক করে উড়িয়ে দিতে?"
+          },
+          {
+            "en": "The next verse, 10:7, names those who are heedless of Allah's signs, and the 10:8 article follows that thread. This verse ends, by contrast, on the people the signs reach. What separates them is not eyesight. Ibn Kathir's parallel in 12:105 describes signs that people pass by while turning away; the reader of 10:6 is asked to stop. Watching one dusk with that question in mind, asking who brought it and what He asks of me, is a small way to begin.",
+            "bn": "পরের আয়াত ১০:৭ তাদের কথা বলে, যারা আল্লাহর নিদর্শন থেকে উদাসীন। সে ধারা ধরে এগিয়েছে ১০:৮-এর প্রবন্ধ। এ আয়াত, তার বিপরীতে, শেষ হয় সেই মানুষদের কথায়, নিদর্শন যাদের কাছে পৌঁছায়। তাদের পার্থক্য চোখের দৃষ্টিতে নয়। ইবন কাসীরের আনা ১২:১০৫ আয়াত এমন নিদর্শনের কথা বলে, যার পাশ দিয়ে মানুষ মুখ ফিরিয়ে চলে যায়। ১০:৬-এর পাঠককে বলা হচ্ছে থেমে দাঁড়াতে। এই প্রশ্ন মনে রেখে একটিমাত্র সন্ধ্যা দেখা, কে এটা আনল আর আমার কাছে তিনি কী চান, শুরু করার একটি ছোট্ট উপায়।"
+          }
+        ]
+      }
+    ]
+  },
   "10:8": {
     "sections": [
       {
