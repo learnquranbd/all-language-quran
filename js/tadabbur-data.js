@@ -51829,6 +51829,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your place on earth was held by others before you and will pass to others after you; spend your years so that they raise you with Allah, not add to your loss.",
     "lessonBn": "পৃথিবীতে আপনার জায়গা আপনার আগে অন্যদের হাতে ছিল, আপনার পরে অন্যদের হাতে যাবে। বছরগুলো এমনভাবে কাটান যাতে তা আল্লাহর কাছে আপনার মর্যাদা বাড়ায়, ক্ষতি নয়।"
+  },
+  "35:12": {
+    "reflectionEn": "Two waters, and the verse says plainly that they are not alike. One is sweet and goes down easily; the other is salt and bitter. Yet from each comes fresh food, from the sea come ornaments to wear, and across it ships carry people out to seek their living. The difference is not a flaw waiting to be fixed. The river is sweet so that people, fields and orchards can drink, and the sea has its own work to do. Then the verse closes on a hope: perhaps you will be grateful. Much in my own life is unlike, too: people, days, gifts that taste bitter beside others that taste sweet. Do I resent the difference, or look for what each one carries?",
+    "reflectionBn": "দুই রকম পানি, আর আয়াত সোজাসুজি বলে দিচ্ছে, এরা এক নয়। একটা মিঠা, সহজেই গলা দিয়ে নেমে যায়। অন্যটা লোনা, তেতো। তবু দুটো থেকেই আসে তাজা খাবার, সাগর থেকে ওঠে পরার অলংকার, আর তার বুক চিরে জাহাজ মানুষকে নিয়ে যায় রুজির খোঁজে। এই অমিল কোনো খুঁত নয়, যা সারিয়ে নিতে হবে। নদী মিঠা, যাতে মানুষ, খেত আর বাগান পানি পায়। সাগরেরও আছে নিজের কাজ। তারপর আয়াত থামে এক আশায়: হয়তো তোমরা শোকর করবে। আমার জীবনেও কত কিছু এক রকম নয়। মানুষ, দিন, নিয়ামত: কোনোটা মিঠা লাগে, কোনোটা তেতো। আমি কি এই অমিলে বিরক্ত হই, নাকি খুঁজে দেখি প্রত্যেকটা কী বয়ে আনে?",
+    "pointsEn": [
+      "When did I last drink a glass of water and actually notice that it was sweet?",
+      "Which person or situation in my life have I written off as bitter without asking what it brings me?",
+      "What do I take from both the easy and the hard parts of my days, and have I thanked Allah for either?",
+      "Do I seek the work that feeds me as His bounty, or think of it as something I earned alone?",
+      "Which of His gifts do I use every day without ever having said al-hamdu lillah for it?"
+    ],
+    "pointsBn": [
+      "শেষ কবে এক গ্লাস পানি খেয়ে সত্যিই খেয়াল করেছি যে তা মিঠা?",
+      "জীবনের কোন মানুষ বা কোন পরিস্থিতিকে আমি তেতো বলে বাতিল করে দিয়েছি, অথচ একবারও ভাবিনি সে আমার জন্য কী নিয়ে আসে?",
+      "দিনের সহজ আর কঠিন, দুই অংশ থেকেই আমি কী পাই? আর এর কোনোটার জন্য কি আল্লাহর শোকর আদায় করেছি?",
+      "যে কাজ আমার রুজি জোগায়, তা কি আমি তাঁর অনুগ্রহ হিসেবে খুঁজি, নাকি ভাবি সবটাই আমার একার উপার্জন?",
+      "তাঁর কোন নিয়ামত আমি রোজ ব্যবহার করি, অথচ তার জন্য একবারও আলহামদুলিল্লাহ বলিনি?"
+    ],
+    "lessonEn": "Unlike things can each be a gift: drink the sweet with thanks, take what the salt holds, and seek your living as His bounty.",
+    "lessonBn": "ভিন্ন ভিন্ন জিনিসের প্রত্যেকটাই নিয়ামত হতে পারে: মিঠা পানি পান করুন শোকরের সঙ্গে, লোনা যা দেয় তা গ্রহণ করুন, আর রুজি খুঁজুন তাঁর অনুগ্রহ হিসেবে।"
   }
 };
 

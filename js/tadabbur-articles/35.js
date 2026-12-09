@@ -751,6 +751,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "35:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Dust and the Sun",
+          "bn": "মাটি আর সূর্যের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Wa-ma yastawi al-bahran: and the two seas are not alike. The verse sits in the middle of a run of signs. Just before it, 35:11 tells how Allah created you from dust and then from a drop, and how no life is lengthened or shortened except in a record. Just after it, 35:13 turns to the night entering the day and the sun and moon made subject, and closes: that is Allah, your Lord, to Him belongs the dominion, and those you call on besides Him do not own even the skin of a date stone.",
+            "bn": "ওয়া মা ইয়াসতাওয়িল বাহরান: আর দুই সাগর এক রকম নয়। আয়াতটি বসানো আছে নিদর্শনের এক ধারার মাঝখানে। ঠিক আগে ৩৫:১১ বলেছে, আল্লাহ তোমাদের সৃষ্টি করেছেন মাটি থেকে, তারপর শুক্রবিন্দু থেকে। কারও আয়ু বাড়ে বা কমে, সবই লেখা থাকে এক কিতাবে। ঠিক পরে ৩৫:১৩ চলে যায় রাতের দিনে ঢুকে পড়ায়, সূর্য আর চাঁদের বশ হয়ে চলায়। তারপর শেষ হয় এই কথায়: তিনিই আল্লাহ, তোমাদের রব, রাজত্ব তাঁরই। তাঁকে ছাড়া যাদের তোমরা ডাকো, তারা খেজুরের আঁটির পাতলা খোসারও মালিক নয়।"
+          },
+          {
+            "en": "Ibn Kathir opens by saying that Allah is drawing attention here to His great power in creating things that differ. As-Sa'di calls the verse a report of His power, wisdom and mercy: He made the two seas for the good of the whole earthly world. Its scenes of fish, ornament, ships, bounty and thanks already have a page at 16:14, so this page keeps to what the verse adds: two waters that are not equal. The same words, wa-ma yastawi, return at 35:19 for the blind and the seeing; those fetched here that state the verse's purpose call it a sign of His power, and none joins the two.",
+            "bn": "ইবন কাসীর শুরুতেই বলেন, ভিন্ন ভিন্ন জিনিস সৃষ্টিতে আল্লাহ এখানে নিজের মহান কুদরতের দিকে দৃষ্টি ফেরাচ্ছেন। সা'দীর ভাষায় আয়াতটি তাঁর কুদরত, হিকমত আর রহমতের খবর: দুই সাগর তিনি বানিয়েছেন পৃথিবীর গোটা জগতের কল্যাণে। মাছ, অলংকার, জাহাজ, অনুগ্রহ আর শোকরের দৃশ্যগুলো নিয়ে ১৬:১৪ আয়াতের পাতায় আগেই আলোচনা হয়েছে। এ পাতা তাই থাকছে আয়াতের নিজস্ব কথায়: দুই পানি সমান নয়। ওয়া মা ইয়াসতাওয়ি কথাটি ৩৫:১৯ আয়াতে আবার আসে, অন্ধ আর চক্ষুষ্মানের প্রসঙ্গে। তবে এ আয়াতের যেসব তাফসীর দেখা হয়েছে, তার মধ্যে যাঁরা আয়াতের উদ্দেশ্য বলেছেন, তাঁরা একে কুদরতের নিদর্শন হিসেবেই পড়েন। দুটোকে কেউ জোড়া দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sweetest of the Sweet",
+          "bn": "মিঠার চেয়েও মিঠা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari restates the opening: the two seas are not of one level, so as to be equal. One of them is 'adhbun furat, and furat, he says, is the sweetest of the sweet. The other is milhun ujaj, which he names the water of the green sea, and ujaj is the bitter, the most salty of waters. He gives Qatada's gloss: ujaj is bitter. Al-Qurtubi begins his first point with Ibn 'Abbas (RA): furat is sweet and ujaj is bitter. Al-Baghawi, for his part, brings ad-Dahhak saying the same of ujaj.",
+            "bn": "তাবারী শুরুর কথাটি খুলে বলেন: দুই সাগর এক মাপের নয় যে সমান হবে। একটি আযবুন ফুরাত, আর তাঁর ভাষায় ফুরাত মানে মিঠার মধ্যে সবচেয়ে মিঠা। অন্যটি মিলহুন উজাজ, যাকে তিনি বলেন সবুজ সাগরের পানি। উজাজ মানে তেতো, সব পানির মধ্যে সবচেয়ে লোনা। কাতাদার ব্যাখ্যাও তিনি আনেন: উজাজ মানে তেতো। কুরতুবী তাঁর প্রথম আলোচনা শুরু করেন ইবন আব্বাস (রাঃ)-এর কথা দিয়ে: ফুরাত মিঠা, উজাজ তেতো। বাগাভীও যাহহাকের সূত্রে উজাজের একই অর্থ আনেন।"
+          },
+          {
+            "en": "Sa'ighun sharabuh, its drink goes down easily, is glossed by al-Baghawi as passing smoothly through the throat, wholesome, and the Muyassar adds that it takes the thirst away. For the other water al-Baghawi has intensely salty, and Ibn Kathir sets three words in a row: salt, zu'aq and bitter. Al-Qurtubi notes two readings in passing. Talha read malihun for milhun, and 'Isa and Ibn Abi Ishaq read sayyighun for sa'ighun. Read either way, the contrast stands: one water the throat welcomes, and one it turns away.",
+            "bn": "সাইগুন শারাবুহু, যার পানীয় সহজে নেমে যায়। বাগাভী এর অর্থ করেন, গলা দিয়ে অনায়াসে নামে, তৃপ্তিকর। মুয়াসসার যোগ করে, তা তৃষ্ণা মিটিয়ে দেয়। অন্য পানির বেলায় বাগাভী বলেন প্রচণ্ড লোনা, আর ইবন কাসীর পরপর তিনটি শব্দ বসান: লোনা, যুআক, তেতো। কুরতুবী প্রসঙ্গক্রমে দুটি কিরাআত উল্লেখ করেন। তালহা মিলহুনের জায়গায় পড়েছেন মালিহুন, আর ঈসা ও ইবন আবী ইসহাক সাইগুনের জায়গায় পড়েছেন সাইয়িগুন। যেভাবেই পড়া হোক, বৈপরীত্য একই থাকে: এক পানিকে গলা সাদরে নেয়, অন্যটিকে ফিরিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rivers Running Among People",
+          "bn": "মানুষের মাঝে বয়ে চলা নদী"
+        },
+        "p": [
+          {
+            "en": "Which waters are these? The commentaries fetched for this verse answer without dispute. Ibn Kathir says the sweet is these rivers running among people, great and small, according to the need for them, in every region and city, in settled land, wilderness and desert. The salt, he says, is the still sea on which the great ships travel. As-Sa'di likewise sets the rivers against the sea, and al-Baghawi says simply that the two are the sweet and the salt.",
+            "bn": "এ দুই পানি কোনগুলো? এ আয়াতের যেসব তাফসীর দেখা হয়েছে, সেগুলো বিতর্ক ছাড়াই উত্তর দেয়। ইবন কাসীরের মতে মিঠা পানি হলো মানুষের মাঝে বয়ে চলা এই নদীগুলো, ছোট-বড়, যেখানে যতটা দরকার। প্রতিটি অঞ্চলে, শহরে, জনপদে, প্রান্তরে আর মরুভূমিতে তারা বয়ে যায়। আর লোনা পানি, তাঁর ভাষায়, সেই স্থির সাগর, যার বুকে বড় বড় জাহাজ চলে। সা'দীও এক দিকে নদী আর অন্য দিকে সাগর রাখেন। বাগাভী সংক্ষেপে বলেন, দুটি হলো মিঠা আর লোনা।"
+          },
+          {
+            "en": "That agreement is worth noticing. On 55:19, where two seas are let loose to meet, the commentators differ over which two are meant, and that page sets out their debate. No commentator fetched here raises the question, and at-Tabari plainly calls the salt the water of the green sea. The rivers that water a town and the sea that carries its trade are both in plain view, and the verse asks the listener to look at them side by side.",
+            "bn": "এই মিলটুকু লক্ষ করার মতো। ৫৫:১৯ আয়াতে, যেখানে দুই সাগরকে মিলিত হতে ছেড়ে দেওয়া হয়েছে, কোন দুটি উদ্দেশ্য তা নিয়ে তাফসীরকারদের মতভেদ আছে। সে বিতর্ক ওই পাতায় আছে। এখানে দেখা কোনো তাফসীরকার সে প্রশ্ন তোলেন না, আর তাবারী সোজাসুজি লোনা পানিকে বলেন সবুজ সাগরের পানি। যে নদী কোনো শহরকে পানি দেয় আর যে সাগর তার বাণিজ্য বয়ে নেয়, দুটোই চোখের সামনে। আয়াত শ্রোতাকে দুটো পাশাপাশি রেখে দেখতে বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why He Left Them Unequal",
+          "bn": "অমিলটুকু কেন রাখা হলো"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di takes up the question the opening words invite: why are they not alike? Allah did not make them equal, he answers, because the general good requires it. The rivers must be sweet and palatable so that drinkers, planters and farmers can benefit from them. The sea must be salt and bitter, lest the air surrounding the earth be corrupted by the smells of the animals that die in the sea, and because it is still and does not flow, so that its saltness keeps it from changing.",
+            "bn": "শুরুর কথাগুলো যে প্রশ্ন জাগায়, সা'দী সেটাই তোলেন: এরা এক রকম নয় কেন? তাঁর উত্তর, আল্লাহ এদের সমান করেননি, কারণ কল্যাণের দাবি তা-ই। নদীর পানি হওয়া চাই মিঠা আর সুপেয়, যাতে পানকারী, গাছ রোপণকারী আর চাষি তা থেকে উপকার পায়। আর সাগরের হওয়া চাই লোনা, তেতো। কারণ সাগরে যেসব প্রাণী মারা যায়, তাদের গন্ধে যেন পৃথিবীকে ঘিরে থাকা বাতাস নষ্ট না হয়। তা ছাড়া সাগর স্থির, বয়ে যায় না, তাই তার লবণই তাকে বদলে যাওয়া থেকে রক্ষা করে।"
+          },
+          {
+            "en": "He gives one more reason: so that its animals may be better and more delicious, and that, he says, is why the verse goes on, and from each you eat fresh meat. These are as-Sa'di's reasons, given as his; this page makes no claim of its own about seawater. What stays with the reader is the shape of his answer. He does not leave the difference between the two waters as a bare fact. He reads it as wisdom and mercy, each water made as it is for someone's good.",
+            "bn": "তিনি আরও একটি কারণ দেন: যাতে সাগরের প্রাণীগুলো আরও ভালো আর সুস্বাদু হয়। তাঁর মতে এ কারণেই আয়াত এরপর বলে, আর প্রত্যেকটি থেকে তোমরা তাজা গোশত খাও। কারণগুলো সা'দীর, তাঁর কথা হিসেবেই এখানে রাখা হলো। সাগরের পানি নিয়ে এ পাতা নিজে থেকে কোনো দাবি করছে না। পাঠকের মনে যা থেকে যায়, তা তাঁর উত্তরের ধরন। দুই পানির অমিলকে তিনি নিছক তথ্য হিসেবে ফেলে রাখেন না। তিনি একে পড়েন হিকমত আর রহমত হিসেবে: প্রতিটি পানি যেমন, তেমন করে বানানো হয়েছে কারও না কারও কল্যাণে।"
+          },
+          {
+            "en": "The lesson reaches beyond water. Much in a life is unequal, in gifts, in temperaments, in the work that falls to different people, and it is easy to read all of it as unfairness. The verse sets two unlike things before us and then lists what each yields. A reader can try the same reading on his own surroundings. Before resenting that something is not like something else, ask what it was made for, and what would be lost if the two were the same.",
+            "bn": "শিক্ষাটা পানির সীমা ছাড়িয়ে যায়। জীবনে অনেক কিছুই সমান নয়: নিয়ামত, স্বভাব, একেকজনের ভাগে পড়া কাজ। এসবকে খুব সহজেই অবিচার বলে মনে হয়। আয়াত দুটি অমিল জিনিস সামনে রাখে, তারপর গুনে গুনে বলে প্রত্যেকটি কী দেয়। পাঠকও নিজের চারপাশকে এভাবে পড়ে দেখতে পারেন। কোনো কিছু অন্য কিছুর মতো নয় বলে বিরক্ত হওয়ার আগে জিজ্ঞেস করুন, এটা কীসের জন্য বানানো, আর দুটো এক রকম হলে কী হারিয়ে যেত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pearls From Which Water",
+          "bn": "মুক্তা ওঠে কোন পানি থেকে"
+        },
+        "p": [
+          {
+            "en": "Wa-min kullin ta'kuluna lahman tariyya: and from each you eat fresh meat. On this clause al-Qurtubi reports no disagreement at all: the fish comes from both. At-Tabari says the same, fish from the sweet and from the salt, with Qatada's gloss, from both of them together. The next clause is harder. Wa-tastakhrijuna hilyatan talbasunaha, and you bring out ornament that you wear, seems by its place to come from each as well, yet at-Tabari says the pearls and coral are brought out of the salt.",
+            "bn": "ওয়া মিন কুল্লিন তা'কুলূনা লাহমান তারিয়্যা: আর প্রত্যেকটি থেকে তোমরা তাজা গোশত খাও। এই অংশ নিয়ে কুরতুবী কোনো মতভেদই উল্লেখ করেন না: মাছ আসে দুটো থেকেই। তাবারীও তাই বলেন, মাছ মিঠা থেকেও, লোনা থেকেও, সঙ্গে কাতাদার ব্যাখ্যা: দুটো থেকেই একসঙ্গে। পরের অংশটা কঠিন। ওয়া তাসতাখরিজূনা হিলইয়াতান তালবাসূনাহা, আর তোমরা বের করো অলংকার, যা পরিধান করো। বাক্যে তার অবস্থান দেখে মনে হয়, এটাও প্রত্যেকটি থেকে। অথচ তাবারী বলেন, মুক্তা আর প্রবাল তোলা হয় লোনা পানি থেকে।"
+          },
+          {
+            "en": "Al-Qurtubi sets out four answers. Abu Ishaq held that ornament comes only from the salt, and that from both is said because the two waters are mixed. Another said the shells that hold the pearl come from places where sweet and salt meet, since there are springs of sweet water in the sea, and the pearl comes out between them where they mingle; al-Baghawi gives this view too, introduced with it is said. A third answer, also introduced that way, is that it comes from the rain of the sky.",
+            "bn": "কুরতুবী চারটি উত্তর সাজিয়ে দেন। আবূ ইসহাকের মত, অলংকার ওঠে কেবল লোনা থেকে, আর দুটো থেকে বলা হয়েছে কারণ দুই পানি মিশে থাকে। আরেকজন বলেন, মুক্তা ধরে রাখা ঝিনুক আসে সেসব জায়গা থেকে, যেখানে মিঠা আর লোনা মেলে। কারণ সাগরের ভেতরে মিঠা পানির ঝরনা আছে, আর দুইয়ের মিশে যাওয়ার জায়গায় মুক্তা বের হয়। বাগাভীও 'বলা হয়' বলে এই মত আনেন। তৃতীয় উত্তরও আসে 'বলা হয়' দিয়ে: তা আসে আকাশের বৃষ্টি থেকে।"
+          },
+          {
+            "en": "The fourth is Muhammad ibn Yazid's: ornament comes from the salt alone. An-Nahhas, quoted by al-Qurtubi, called it the best of them. The two waters, he explains, are named together, and then something is said of only one of them, as in 28:73: of His mercy He made for you the night and the day, that you may rest in it and seek of His bounty. So here both waters share the fish, and the salt alone has the ornament. Al-Baghawi's own first line agrees: from the salt and not the sweet.",
+            "bn": "চতুর্থ উত্তরটি মুহাম্মাদ ইবন ইয়াযীদের: অলংকার ওঠে শুধু লোনা থেকে। কুরতুবীর উদ্ধৃতিতে নাহহাস একে সবগুলোর মধ্যে সেরা বলেছেন। তাঁর ব্যাখ্যা, দুই পানির নাম একসঙ্গে নেওয়া হয়েছে, তারপর একটি কথা বলা হয়েছে কেবল একটির সম্পর্কে। যেমন ২৮:৭৩ আয়াতে: তিনি নিজ রহমতে তোমাদের জন্য রাত ও দিন বানিয়েছেন, যাতে তোমরা তাতে বিশ্রাম নাও আর তাঁর অনুগ্রহ খোঁজো। এখানেও তেমনি মাছে দুই পানিই শরিক, আর অলংকার কেবল লোনার। বাগাভীর নিজের প্রথম কথাও এর সঙ্গে মেলে: লোনা থেকে, মিঠা থেকে নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the clause the other way. Drawing on Ruh al-Ma'ani, it says the words show that pearls form in both waters, far less in sweet water and far more in the sea, against the popular belief that they come only from the salt. On 16:14 al-Qurtubi had said the reverse: as far as is known, ornament is drawn only from the salt. Ibn Kathir simply sets the clause beside 55:22, out of both come pearl and coral. Each claim stays its author's; this page makes none about how pearls form.",
+            "bn": "মাআরিফুল কুরআন অংশটি পড়ে উল্টো দিক থেকে। রূহুল মাআনীর সূত্রে তার বক্তব্য, শব্দগুলো দেখায় যে মুক্তা জন্মায় দুই পানিতেই, মিঠা পানিতে অনেক কম, সাগরে অনেক বেশি। প্রচলিত ধারণা হলো, মুক্তা আসে কেবল লোনা থেকে, আর এ কথা তার বিপরীত। ১৬:১৪ আয়াতে কুরতুবী বলেছিলেন ঠিক উল্টোটা: যতদূর জানা যায়, অলংকার তোলা হয় কেবল লোনা থেকে। ইবন কাসীর অংশটিকে শুধু ৫৫:২২ আয়াতের পাশে রাখেন: দুটো থেকেই বের হয় মুক্তা ও প্রবাল। প্রত্যেকের কথা তাঁরই নামে থাকল। মুক্তা কীভাবে জন্মায়, সে বিষয়ে এ পাতা নিজে কোনো দাবি করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Thing Worn Its Own Way",
+          "bn": "যার যেখানে, সেখানেই পরা"
+        },
+        "p": [
+          {
+            "en": "Talbasunaha, that you wear, draws al-Qurtubi to the verb itself. It shows, he says, that the wearing of each thing is according to what it is: the ring goes on the finger, the bracelet on the arm, the necklace on the neck and the anklet on the foot. He then brings two reports that use the same verb broadly. In al-Bukhari and an-Nasa'i, he says, Ibn Sirin asked 'Ubayda whether spreading silk as a furnishing is like wearing it, and 'Ubayda said yes; that answer is his own, not a saying of the Prophet ﷺ.",
+            "bn": "তালবাসূনাহা, যা তোমরা পরিধান করো, এই ক্রিয়াটিই কুরতুবীর নজর কাড়ে। তাঁর মতে শব্দটি দেখায়, প্রতিটি জিনিসের পরিধান তার নিজের ধরন অনুযায়ী। আংটি থাকে আঙুলে, বালা বাহুতে, হার গলায় আর নূপুর পায়ে। এরপর তিনি দুটি বর্ণনা আনেন, যেখানে একই ক্রিয়া এই প্রশস্ত অর্থে এসেছে। তাঁর ভাষায়, বুখারী ও নাসাঈতে আছে, ইবন সীরীন উবাইদাকে জিজ্ঞেস করেছিলেন, রেশম বিছানা হিসেবে বিছানো কি তা পরিধানেরই মতো? উবাইদা বলেছিলেন, হ্যাঁ। উত্তরটি উবাইদার নিজের, নবী ﷺ-এর বাণী নয়।"
+          },
+          {
+            "en": "He also points to Anas's report in the Sahihs about a mat of his family's. In Sahih al-Bukhari (380), Anas (RA) describes it as darkened by long use, and the Arabic word for use there is lubisa, the verb of wearing. None of the commentaries fetched attaches a hadith of the Prophet ﷺ to this verse's meaning, and these reports serve only the sense of a word. No ruling on silk or jewellery is drawn from them here, just as the 16:14 page leaves its disputes over talbasunaha without a verdict.",
+            "bn": "সহীহ গ্রন্থগুলো থেকে তিনি আনাস (রাঃ)-এর একটি বর্ণনার দিকেও ইঙ্গিত করেন, তাঁদের পরিবারের এক চাটাই নিয়ে। সহীহ বুখারীতে (৩৮০) আনাস (রাঃ) জানান, দীর্ঘ ব্যবহারে চাটাইটি কালো হয়ে গিয়েছিল। সেখানে ব্যবহারের আরবি শব্দটি লুবিসা, পরিধানেরই ক্রিয়া। এ আয়াতের অর্থের সঙ্গে নবী ﷺ-এর কোনো হাদীস দেখা কোনো তাফসীর জুড়ে দেয়নি। এই বর্ণনাগুলো এসেছে কেবল একটি শব্দের অর্থ বোঝাতে। রেশম বা অলংকার নিয়ে কোনো বিধান এখান থেকে টানা হচ্ছে না। ১৬:১৪ আয়াতের পাতাও তালবাসূনাহা নিয়ে মতভেদগুলো কোনো রায় ছাড়াই রেখে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In It, or in Both",
+          "bn": "এক পানিতে, না দুটোতেই"
+        },
+        "p": [
+          {
+            "en": "Wa-tara al-fulka fihi mawakhir: and you see the ships in it, cleaving through. The pronoun is singular, fihi, in it, though two waters have just been named. An-Nahhas, in al-Qurtubi, takes it strictly: the salt water alone is meant, otherwise He would have said fihima, in the two of them. At-Tabari reads it more widely: you see the ships in all those seas, cleaving the water with their breasts. The two readings are set here side by side, and neither is preferred.",
+            "bn": "ওয়া তারাল ফুলকা ফীহি মাওয়াখির: আর তুমি দেখো তাতে জাহাজগুলো পানি চিরে চলছে। সর্বনামটি একবচন, ফীহি, তাতে, অথচ এইমাত্র দুই পানির নাম নেওয়া হয়েছে। কুরতুবীর উদ্ধৃতিতে নাহহাস একে কড়াভাবে পড়েন: এখানে শুধু লোনা পানি উদ্দেশ্য, নইলে বলা হতো ফীহিমা, দুটোর মধ্যে। তাবারী পড়েন আরও প্রশস্তভাবে: তুমি জাহাজগুলো দেখো ওই সব সাগরে, বুক দিয়ে পানি চিরে চলছে। দুই পাঠই এখানে পাশাপাশি রাখা হলো, কোনোটিকে প্রাধান্য দেওয়া হয়নি।"
+          },
+          {
+            "en": "Ibn Kathir pictures the cleaving: the ship parts the water with its hayzum, the raised prow that resembles a bird's breast. Then li-tabtaghu min fadlih, that you may seek of His bounty. Mujahid, in al-Qurtubi, says it is trade by ship to distant lands in a short time; another view, introduced with it is said, makes it what is drawn out of the sea's ornament and caught of its fish. As-Sa'di sees the ships carrying travellers, their loads and their trade from region to region, and through that, he says, much of Allah's bounty comes.",
+            "bn": "জাহাজ কীভাবে পানি চেরে, ইবন কাসীর তার ছবি আঁকেন: নিজের হাইযূম দিয়ে, অর্থাৎ সামনের উঁচু গলুই, যা দেখতে পাখির বুকের মতো। তারপর লিতাবতাগূ মিন ফাদলিহি: যাতে তোমরা তাঁর অনুগ্রহ খোঁজো। কুরতুবীর উদ্ধৃতিতে মুজাহিদ বলেন, এ হলো জাহাজে করে দূর দেশে বাণিজ্য, অল্প সময়ের মধ্যে। 'বলা হয়' দিয়ে আরেকটি মত আসে: সাগরের অলংকার থেকে যা তোলা হয় আর তার মাছ থেকে যা শিকার করা হয়। সা'দী দেখেন, জাহাজগুলো যাত্রী, তাদের মালপত্র আর বাণিজ্য বয়ে নিয়ে যায় এক অঞ্চল থেকে আরেক অঞ্চলে। তাঁর ভাষায়, এর মাধ্যমেই আল্লাহর অনুগ্রহের অনেক কিছু হাসিল হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks for a Subdued Sea",
+          "bn": "বশ মানা সাগরের শোকর"
+        },
+        "p": [
+          {
+            "en": "Wa-la'allakum tashkurun: and that perhaps you will give thanks. For what? Al-Qurtubi gives two answers: for the bounty He has given you, and, introduced with it is said, for His saving you from the sea's terror. Ibn Kathir reads it as thanks to your Lord for subjecting to you this mighty creation, the sea, so that you go about in it as you wish and travel wherever you want, and nothing of it is barred to you. At-Tabari adds the good provision and the splendid ornament He gave from it.",
+            "bn": "ওয়া লা'আল্লাকুম তাশকুরূন: আর যাতে তোমরা শোকর করো। কীসের জন্য? কুরতুবী দুটি উত্তর দেন। এক, তিনি তাঁর অনুগ্রহ থেকে তোমাদের যা দিয়েছেন তার জন্য। আর 'বলা হয়' দিয়ে আনেন দ্বিতীয়টি: সাগরের বিভীষিকা থেকে তিনি তোমাদের যে বাঁচিয়েছেন তার জন্য। ইবন কাসীরের মতে এ হলো তোমাদের রবের শোকর, কারণ তিনি সাগরের মতো এক বিশাল সৃষ্টিকে তোমাদের বশ করে দিয়েছেন। তোমরা তাতে যেমন খুশি চলাফেরা করো, যেখানে চাও যাও, তার কিছুই তোমাদের জন্য রুদ্ধ নয়। তাবারী যোগ করেন সাগর থেকে দেওয়া উত্তম রিযক আর চমৎকার অলংকারের কথা।"
+          },
+          {
+            "en": "The Muyassar sets one sentence before the thanks: in this is a proof of Allah's power and His oneness. That returns the verse to its place in the run of signs, which 35:13 closes by naming their Lord. The practice can start with a single glass of water, whose sweetness is easy to stop noticing. To say that this water is sweet, that one is not, and both are from Him, is a small step toward the thanks the verse hopes for. It ends on that hope, leaving the thanks for the listener to give.",
+            "bn": "মুয়াসসার শোকরের আগে একটি বাক্য বসায়: এতে আছে আল্লাহর কুদরত আর তাঁর একত্বের প্রমাণ। এ কথা আয়াতটিকে ফিরিয়ে আনে নিদর্শনের সেই ধারায়, যা ৩৫:১৩ শেষ করে তাদের রবের নাম নিয়ে। চর্চা শুরু হতে পারে এক গ্লাস পানি দিয়েই, যার মিঠা স্বাদ খেয়াল করা খুব সহজেই বন্ধ হয়ে যায়। এই পানি মিঠা, ওই পানি নয়, আর দুটোই তাঁর দান: এটুকু বলতে পারা আয়াতের আশা করা শোকরের দিকে ছোট্ট এক পা। আয়াত শেষ হয় সেই আশাতেই, শোকরটা শ্রোতার হাতে ছেড়ে দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "35:15": {
     "sections": [
       {
