@@ -727,6 +727,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:9-10": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Name Given at the Fire",
+          "bn": "আগুনের ধারে নিজের পরিচয়"
+        },
+        "p": [
+          {
+            "en": "These two verses stand between a fire and a commission. In 27:7 Musa (AS) sees a fire and walks towards it; in 27:8 he reaches it and is called: Blessed is whoever is at the fire and whoever is around it, and exalted is Allah, Lord of the worlds. Then come six Arabic words: Ya Musa innahu ana Allahu l-'Azizu l-Hakim, O Musa, it is I, Allah, the Mighty, the Wise. Before anything is asked of him, he is told who is speaking.",
+            "bn": "এই দুই আয়াত দাঁড়িয়ে আছে একটি আগুন আর একটি দায়িত্বের মাঝখানে। ২৭:৭ আয়াতে মূসা (আঃ) আগুন দেখে সেদিকে এগিয়ে যান। ২৭:৮ আয়াতে সেখানে পৌঁছালে তাঁকে ডাকা হয়: বরকতময় যে আগুনের মধ্যে আছে আর যে আছে তার চারপাশে, আর পবিত্র আল্লাহ, জগৎসমূহের রব। এরপর আরবিতে মাত্র ছয়টি শব্দ: ইয়া মূসা ইন্নাহু আনাল্লাহুল আযীযুল হাকীম, হে মূসা, আমিই আল্লাহ, মহাপরাক্রমশালী, প্রজ্ঞাময়। তাঁর কাছে কিছু চাওয়ার আগেই তাঁকে জানানো হলো, কে কথা বলছেন।"
+          },
+          {
+            "en": "Ibn Kathir reads the verse in just that way: Allah let him know that the One addressing him and speaking to him in confidence was his Lord, Allah. Al-Baghawi: then He made Himself known to Musa by His attributes. As-Sa'di and al-Muyassar add what the name carries, that He is Allah who alone deserves worship, and as-Sa'di points to the fuller wording of the same moment in 20:14. The staff, the snake and the mission all come after the name.",
+            "bn": "ইবন কাসীর আয়াতটি ঠিক এভাবেই পড়েন। আল্লাহ তাঁকে জানিয়ে দিলেন, যিনি তাঁকে সম্বোধন করছেন আর একান্তে কথা বলছেন, তিনি তাঁর রব আল্লাহ। বাগাভী এক কথায় বলেন: তারপর তিনি নিজের গুণাবলি দিয়ে মূসার কাছে নিজের পরিচয় দিলেন। সা'দী আর মুয়াসসার নামটির ভেতরের কথাটা যোগ করেন: তিনিই আল্লাহ, একমাত্র তিনিই ইবাদতের হকদার। সা'দী একই মুহূর্তের আরও পূর্ণ বাক্যের দিকে ইঙ্গিত করেন ২০:১৪ আয়াতে। লাঠি, সাপ আর দায়িত্ব, সবই এসেছে এই নামের পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Small Word Before the Name",
+          "bn": "নামের আগের ছোট্ট শব্দটি"
+        },
+        "p": [
+          {
+            "en": "Before ana Allah, I am Allah, the verse places innahu, literally indeed it. At-Tabari reports two views of that -hu: some Arabists call it a ha' of 'imad, a support that is a noun never shown, while some Kufan grammarians call it the unknown ha', meaning the matter and the case is: I am Allah. Al-Qurtubi assigns 'imad, not a pronoun, to the Kufans and calls the matter-and-case reading correct; al-Baghawi lists both.",
+            "bn": "আনাল্লাহ, আমি আল্লাহ, কথাটির আগে আয়াতে বসেছে ইন্নাহু, শাব্দিক অর্থে নিশ্চয় এটা। তাবারী এই হু নিয়ে দুটি মত জানান: কিছু আরবি ভাষাবিদ একে বলেন ইমাদ বা ঠেকনা হিসেবে আসা হা, এমন এক বিশেষ্য যা কখনো দেখা যায় না; আর কূফার কিছু ব্যাকরণবিদ একে বলেন অজ্ঞাত হা, যার অর্থ: বিষয় ও ব্যাপার এই যে, আমিই আল্লাহ। কুরতুবী ইমাদের মতটি কূফাবাসীদের বলে উল্লেখ করেন, সেখানে হা সর্বনাম নয়, আর বিষয় ও ব্যাপারের মতটিকে সঠিক বলেন। বাগাভী দুটিই উল্লেখ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi then records, under qila, it has been said, a reading that turns the word into an answer. Musa (AS) asked, O Lord, who is it that called? and was told innahu, meaning: the one calling you is I, Allah. On that reading the it points back to the caller he had asked about. Either way, the sentence lands on ana Allah, and the scene rests on those two words.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' কথাটি দিয়ে আরেকটি ব্যাখ্যা আনেন, যেখানে শব্দটি হয়ে যায় একটি প্রশ্নের জবাব। মূসা (আঃ) জিজ্ঞেস করেছিলেন, হে রব, কে ডাকলেন? তাঁকে বলা হলো ইন্নাহু, অর্থাৎ যে তোমাকে ডাকছে, সে আমি, আল্লাহ। এই ব্যাখ্যায় হু ফিরে যায় সেই ডাকদাতার দিকে, যাঁর কথা তিনি জানতে চেয়েছিলেন। যেভাবেই পড়া হোক, বাক্যটি গিয়ে থামে আনাল্লাহ শব্দ দুটিতে, আর পুরো দৃশ্য দাঁড়িয়ে আছে এর উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mighty Enough to Lean On",
+          "bn": "যাঁর উপর ভর করা যায়"
+        },
+        "p": [
+          {
+            "en": "The closing two names are glossed with small differences. At-Tabari: mighty in His vengeance on His enemies, wise in His management of His creation. Ibn Kathir: the Mighty who overpowered, subdued and prevailed over all things, wise in His acts and His words. Al-Qurtubi: the Overcoming, like whom there is nothing, wise in His command and His act. As-Sa'di: He who subdued all things, to whom every creature yields. Al-Muyassar keeps at-Tabari's two glosses.",
+            "bn": "আয়াতের শেষের দুটি নামের ব্যাখ্যায় তাফসীরকারদের মধ্যে ছোট ছোট পার্থক্য আছে। তাবারীর মতে, তিনি শত্রুদের শাস্তি দেওয়ায় পরাক্রমশালী, আর সৃষ্টির ব্যবস্থাপনায় প্রজ্ঞাময়। ইবন কাসীর বলেন, তিনি সেই পরাক্রমশালী যিনি সবকিছুকে পরাভূত ও বশীভূত করেছেন, আর তাঁর কাজে ও কথায় প্রজ্ঞাময়। কুরতুবীর মতে, তিনি প্রবল, যাঁর মতো কিছুই নেই, আর তাঁর আদেশে ও কাজে প্রজ্ঞাময়। সা'দী বলেন, তিনি সবকিছুকে বশ করেছেন, প্রতিটি সৃষ্টি তাঁর কাছে মাথা নত করে। মুয়াসসার তাবারীর দুটি ব্যাখ্যাই রেখেছে।"
+          },
+          {
+            "en": "As-Sa'di then turns the names towards Musa (AS) himself. Of His wisdom, he says, is that He sent His servant Musa son of 'Imran, whom Allah knew to be fit for His message, His revelation and His speech. Of His might is that you rely on Him and do not feel lonely at being alone, nor at the number and tyranny of your enemies, for their forelocks are in Allah's hand. One man is about to be sent to Pharaoh and his people (27:12).",
+            "bn": "সা'দী এরপর নাম দুটিকে মূসা (আঃ)-এর নিজের দিকে ঘুরিয়ে দেন। তিনি বলেন, তাঁর প্রজ্ঞার একটি দিক হলো, তিনি তাঁর বান্দা ইমরানের পুত্র মূসাকে পাঠালেন, যাঁকে আল্লাহ জানতেন তাঁর রিসালাত, ওহি আর কথোপকথনের যোগ্য হিসেবে। আর তাঁর পরাক্রমের দাবি হলো, আপনি তাঁর উপরই ভরসা রাখবেন। একা পড়ে গেছেন বলে, কিংবা শত্রুর সংখ্যা আর দাপট দেখে নিজেকে নিঃসঙ্গ ভাববেন না, কারণ তাদের কপালের চুল আল্লাহর হাতে। একজন মানুষকে পাঠানো হচ্ছে ফিরআউন আর তার সম্প্রদায়ের কাছে (২৭:১২)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Wordings of One Call",
+          "bn": "এক ডাক, চার রকম শব্দ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an lines up the call as the Qur'an tells it in three surahs: It is Me, your Lord (20:12); it is I, Allah, the Mighty, the Wise (27:9); I am Allah, there is no god but I (20:14); and I am Allah, the Lord of the worlds (28:30). It suggests the call may have been repeated, now in one wording, now in another. The tellings differ in their words, while the event and its subject are one.",
+            "bn": "মাআরিফুল কুরআন তিনটি সূরায় বর্ণিত ডাকটিকে পাশাপাশি সাজায়। ২০:১২ আয়াতে: আমিই তোমার রব। ২৭:৯ আয়াতে: আমিই আল্লাহ, মহাপরাক্রমশালী, প্রজ্ঞাময়। ২০:১৪ আয়াতে: আমিই আল্লাহ, আমি ছাড়া কোনো ইলাহ নেই। আর ২৮:৩০ আয়াতে: আমিই আল্লাহ, জগৎসমূহের রব। তাফসীরটির মতে, হতে পারে ডাকটি বারবার এসেছিল, কখনো এক শব্দে, কখনো আরেক শব্দে। বর্ণনার শব্দ আলাদা, কিন্তু ঘটনা আর তার মূল কথা একই।"
+          },
+          {
+            "en": "It also explains why every telling presses tawhid. The voice was heard from a fire or a tree, and in such a setting, it says, people are commonly led into error and into worshipping idols; so in each telling the Oneness of Allah is stated alongside, here through exalted is Allah in 27:8, in Ta-Ha through there is no god but I. The fire, Ma'arif concludes, was shown to Musa (AS) because he needed fire and light; it had no connection with Allah's essence and was a creature like others.",
+            "bn": "প্রতিটি বর্ণনায় তাওহীদের উপর এত জোর কেন, তাফসীরটি তারও কারণ বলে। আওয়াজটি শোনা গিয়েছিল আগুন বা গাছের দিক থেকে। এমন অবস্থায় মানুষ সাধারণত ভুলে জড়িয়ে পড়ে, মূর্তিপূজায় নেমে যায়। তাই প্রতিটি বর্ণনায় সঙ্গে সঙ্গে আল্লাহর একত্বের কথা মনে করিয়ে দেওয়া হয়েছে: এই সূরায় ২৭:৮ আয়াতের 'পবিত্র আল্লাহ' কথাটি দিয়ে, সূরা ত্বা-হায় 'আমি ছাড়া কোনো ইলাহ নেই' দিয়ে। মাআরিফের উপসংহার: আগুনটি মূসা (আঃ)-কে দেখানো হয়েছিল, কারণ তাঁর তখন আগুন আর আলোর প্রয়োজন ছিল। আল্লাহর সত্তার সঙ্গে সেই আগুনের কোনো সম্পর্ক ছিল না। সেটা ছিল আর দশটা সৃষ্টির মতোই একটি সৃষ্টি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Throw Down the Staff",
+          "bn": "লাঠি ফেলার আদেশ কেন"
+        },
+        "p": [
+          {
+            "en": "The second verse opens with a command, wa-alqi 'asak, and throw down your staff, then moves straight to what Musa (AS) saw. At-Tabari and al-Qurtubi both point to the gap: something is left unsaid because what is said makes it plain, namely so he threw it and it became a snake. Why the command at all? Al-Qurtubi relays from Wahb ibn Munabbih that Musa thought Allah had commanded him to discard the staff, and so he discarded it.",
+            "bn": "দ্বিতীয় আয়াত শুরু হয় একটি আদেশ দিয়ে: ওয়া আলকি আসাক, আর তোমার লাঠি ফেলে দাও। তারপর সোজা চলে যায় মূসা (আঃ) কী দেখলেন সেখানে। তাবারী আর কুরতুবী দুজনেই মাঝের ফাঁকটি দেখিয়ে দেন। একটি কথা উহ্য রাখা হয়েছে, কারণ যা বলা হয়েছে তা থেকেই সেটা বোঝা যায়: তিনি লাঠি ফেললেন, আর তা সাপ হয়ে গেল। কিন্তু আদেশটা কেন? কুরতুবী ওয়াহব ইবন মুনাব্বিহ থেকে বর্ণনা করেন, মূসা ভেবেছিলেন আল্লাহ তাঁকে লাঠিটা ত্যাগ করতে বলছেন, তাই তিনি তা ছেড়ে দিলেন।"
+          },
+          {
+            "en": "Al-Qurtubi then gives another explanation under qila: the command came so that Musa would know that the One speaking to him was Allah and that he was His messenger, for every prophet must have a sign in himself by which he knows his prophethood. Ibn Kathir's reason is close: to show him a clear proof that He is the Doer who acts by choice and is able to do all things. Al-Baghawi says He showed Musa a sign of His power. The messenger saw the proof before Pharaoh did.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' দিয়ে আরেকটি কারণ আনেন। আদেশটি এসেছিল যাতে মূসা নিশ্চিত হন, যিনি তাঁর সঙ্গে কথা বলছেন তিনি আল্লাহ, আর তিনি নিজে আল্লাহর রাসূল। কারণ প্রত্যেক নবীর নিজের মধ্যেই একটি নিদর্শন থাকা দরকার, যা দিয়ে তিনি নিজের নবুওয়াত চিনতে পারেন। ইবন কাসীরের কারণও কাছাকাছি: তাঁকে স্পষ্ট প্রমাণ দেখানো যে, আল্লাহই সেই কর্তা যিনি নিজ ইচ্ছায় করেন, আর সবকিছুর উপর ক্ষমতাবান। বাগাভী বলেন, তিনি মূসাকে নিজের কুদরতের একটি নিদর্শন দেখালেন। ফিরআউনের আগে প্রমাণটা দেখলেন রাসূল নিজেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jann, and the Snakes of Houses",
+          "bn": "জান্ন, আর ঘরের সাপ"
+        },
+        "p": [
+          {
+            "en": "The staff moved, tahtazzu, as if it were jann, and the commentators differ on what kind of snake the word names. Al-Qurtubi calls it the light snake with a small body, and al-Baghawi the small snake that writhes a great deal; al-Kalbi, in al-Qurtubi, says neither small nor large. At-Tabari glosses it as a great snake, and as-Sa'di as the male snake, quick to move. Al-Qurtubi also records, under qila, that it became now a small snake, now a hayya that moves, the female, and now a thu'ban, the large male.",
+            "bn": "লাঠিটা নড়ছিল, তাহতাযযু, যেন তা জান্ন। এই শব্দটি কোন ধরনের সাপ বোঝায়, তা নিয়ে তাফসীরকারদের মত আলাদা। কুরতুবীর মতে, এটি হালকা, ছোট দেহের সাপ। বাগাভীর মতে, ছোট সাপ যা খুব ছটফট করে। কুরতুবী কালবী থেকে আনেন: ছোটও নয়, বড়ও নয়। তাবারীর ব্যাখ্যায় এটি বিশাল সাপ, আর সা'দীর ব্যাখ্যায় দ্রুতগামী পুরুষ সাপ। কুরতুবী 'বলা হয়' দিয়ে আরও আনেন, লাঠিটা একবার হয়েছিল ছোট সাপ, আরেকবার চলমান হাইয়্যা, যা স্ত্রী সাপ, আরেকবার সু'বান, বড় পুরুষ সাপ।"
+          },
+          {
+            "en": "At-Tabari says a rajaz poet meant this kind of snake in a line on necks of jinnan lifted by night. Jinnan is the plural, al-Qurtubi notes; he and Ibn Kathir both mention the hadith on house jinnan. Al-Bukhari's Sahih carries it (3312): \"Narrated Nafi`: Ibn `Umar used to kill snakes but when Abu Lubaba informed him that the Prophet (ﷺ) had forbidden the killing of snakes living in houses, he gave up killing them.\" Its Arabic has jinnan al-buyut; it is not about this verse, but shows the word in use.",
+            "bn": "তাবারী বলেন, রাজায ছন্দের এক কবি রাতের বেলা জিন্নানের ঘাড় উঁচু করার কথা বলতে গিয়ে এই জাতের সাপকেই বুঝিয়েছেন। কুরতুবী জানান, জান্ন শব্দের বহুবচন জিন্নান। তিনি আর ইবন কাসীর দুজনেই ঘরের জিন্নান সম্পর্কিত হাদীসটির উল্লেখ করেন। সহীহ বুখারীতে (৩৩১২) হাদীসটি আছে: \"নাফি' বলেন, ইবন উমার সাপ মারতেন। কিন্তু আবু লুবাবা যখন তাঁকে জানালেন যে নবী ﷺ ঘরে বাস করা সাপ মারতে নিষেধ করেছেন, তখন তিনি সেগুলো মারা ছেড়ে দিলেন।\" (আমাদের অনুবাদ) হাদীসের আরবিতে শব্দটি জিন্নানুল বুয়ূত। এই বর্ণনা এ আয়াত নিয়ে নয়; এটি শুধু শব্দটির ব্যবহার দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Glance Behind Him",
+          "bn": "পেছনে একবারও না তাকিয়ে"
+        },
+        "p": [
+          {
+            "en": "Walla mudbiran wa-lam yu'aqqib: he turned his back in flight and did not yu'aqqib. Mujahid and Ibn Zayd, in at-Tabari, gloss it as he did not come back, and Qatada as he did not turn to look. At-Tabari derives it from the saying 'aqqaba fulan, used when someone goes back on his heel to where he began; al-Baghawi adds that everyone who returns is a mu'aqqib. Ibn Kathir: he did not turn round, from the intensity of his dread.",
+            "bn": "ওয়াল্লা মুদবিরান ওয়া লাম ইউআক্কিব: তিনি পেছন ফিরে পালালেন, আর ইউআক্কিব করলেন না। তাবারীর বর্ণনায় মুজাহিদ ও ইবন যায়দ এর অর্থ করেন, তিনি ফিরে এলেন না। কাতাদার অর্থ, তিনি ফিরে তাকালেন না। তাবারী শব্দটির উৎস দেখান আরবদের কথা 'আক্কাবা ফুলান' থেকে: কেউ যখন গোড়ালির উপর ভর দিয়ে যেখান থেকে শুরু করেছিল সেখানে ফিরে যায়। বাগাভী যোগ করেন, যে-ই ফিরে আসে, সে-ই মুআক্কিব। ইবন কাসীরের ব্যাখ্যা: ভয়ের তীব্রতায় তিনি ঘুরে তাকাননি।"
+          },
+          {
+            "en": "None of these commentators treats the flight as a fault. Al-Qurtubi calls him afraid, as is the way of human beings; as-Sa'di, alarmed at the snake he saw, as human nature requires; al-Baghawi says he fled out of fear, and at-Tabari, in fear of it. The staff he leaned on (20:18) was suddenly alive at his feet. The Qur'an records the reaction without softening it, and records the answer straight after: O Musa, do not fear.",
+            "bn": "এই তাফসীরকারদের কেউই পালানোটাকে দোষ হিসেবে দেখেন না। কুরতুবী বলেন, তিনি ভয় পেয়েছিলেন, মানুষের যেমন স্বভাব। সা'দী বলেন, যে সাপ দেখলেন তাতে তিনি আঁতকে উঠেছিলেন, মানুষের প্রকৃতি যেমন দাবি করে। বাগাভী বলেন, তিনি ভয়ে পালালেন, আর তাবারী বলেন, সাপের ভয়ে। যে লাঠিতে তিনি ভর দিতেন (২০:১৮), তা হঠাৎ তাঁর পায়ের কাছে জীবন্ত হয়ে উঠেছে। কুরআন প্রতিক্রিয়াটা একটুও নরম না করে বর্ণনা করে, আর ঠিক তার পরেই বলে দেয় জবাবটা: হে মূসা, ভয় পেয়ো না।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, tells the calming in stages. When the staff became a snake, Musa (AS) was terrified and distressed. Allah said, in My presence the messengers do not fear, and he was not reassured by that. He said, come forward and do not fear, you are among the secure (28:31), and still nothing steadied him, until He said, We will return it to its first state (20:21). Then he looked, and it was a staff as before; he went back and took it, and later grew strong enough to send it against Pharaoh and take it back. This is Ibn Zayd's account, not a hadith.",
+            "bn": "তাবারীর আনা এক বর্ণনায় ইবন যায়দ ধাপে ধাপে শান্ত হওয়ার কথা বলেন। লাঠি সাপ হয়ে গেলে মূসা (আঃ) ভীষণ ভয় পেলেন, অস্থির হয়ে পড়লেন। আল্লাহ বললেন, আমার কাছে রাসূলরা ভয় পায় না, কিন্তু তাতে তিনি আশ্বস্ত হলেন না। তিনি বললেন, সামনে এসো, ভয় পেয়ো না, তুমি নিরাপদদের একজন (২৮:৩১)। তখনও কিছুই তাঁকে স্থির করতে পারল না। শেষে তিনি বললেন, আমি একে আগের অবস্থায় ফিরিয়ে দেব (২০:২১)। তখন তিনি তাকিয়ে দেখলেন, সেটা আগের মতোই লাঠি। তিনি ফিরে গিয়ে তা তুলে নিলেন। পরে তিনি এতটা শক্ত হলেন যে লাঠিটা ফিরআউনের দিকে ছেড়ে দিতেন, আবার তুলে নিতেন। এটি ইবন যায়দের নিজের বর্ণনা, হাদীস নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Fear That Stays",
+          "bn": "যে ভয় থেকে যায়"
+        },
+        "p": [
+          {
+            "en": "Then comes the reason: inni la yakhafu ladayya l-mursalun, in My presence the messengers do not fear. Ibn Kathir: do not fear what you see, for I want to choose you as a messenger and make you a prophet of high standing. As-Sa'di reads it more widely: every fear falls within His decree and His command, so those He chose for His message and His revelation should fear nothing besides Allah, above all when brought near and honoured with His speech.",
+            "bn": "এরপর আসে কারণটি: ইন্নী লা ইয়াখাফু লাদাইয়াল মুরসালূন, আমার কাছে রাসূলরা ভয় পায় না। ইবন কাসীরের ব্যাখ্যা: যা দেখছ তাকে ভয় পেয়ো না, কারণ আমি তোমাকে রাসূল হিসেবে বেছে নিতে আর মর্যাদাবান নবী বানাতে চাই। সা'দী কথাটিকে আরও বড় পরিসরে পড়েন। সব ভয়ই আল্লাহর ফয়সালা আর আদেশের অধীন। তাই যাঁদের তিনি নিজের রিসালাত আর ওহির জন্য বেছে নিয়েছেন, আল্লাহ ছাড়া আর কিছুকে ভয় করা তাঁদের সাজে না। বিশেষ করে যখন তাঁরা তাঁর আরও কাছে আসেন, তাঁর সঙ্গে কথা বলার সম্মান পান।"
+          },
+          {
+            "en": "Al-Baghawi draws a line between two fears. The verse means, he says, that when I give them safety, they do not fear; but the fear that is a condition of faith never leaves them. He supports this with a saying of the Prophet ﷺ about his own fear of Allah, naming no collection. On his reading the verse lifts one fear and leaves the other where it was.",
+            "bn": "বাগাভী দুই রকম ভয়ের মধ্যে রেখা টানেন। তাঁর মতে আয়াতের অর্থ: আমি যখন তাদের নিরাপত্তা দিই, তারা ভয় পায় না। কিন্তু যে ভয় ঈমানের শর্ত, তা কখনো তাঁদের ছেড়ে যায় না। এর সমর্থনে তিনি নবী ﷺ-এর একটি কথা আনেন, যেখানে তিনি আল্লাহর প্রতি নিজের ভয়ের কথা বলেছেন। তবে কোন সংকলনে আছে, তা বলেননি। তাঁর পাঠে আয়াতটি একটি ভয় সরিয়ে দেয়, আর অন্যটিকে আগের জায়গাতেই রেখে দেয়।"
+          },
+          {
+            "en": "Al-Bukhari (5063) has a hadith in that sense. Anas reports that three men, thinking their worship too little beside the Prophet's ﷺ, vowed to pray all night, fast every day and never marry. He came to them and said: \"Are you the same people who said so-and-so? By Allah, I am more submissive to Allah and more afraid of Him than you; yet I fast and break my fast, I do sleep and I also marry women. So he who does not follow my tradition in religion, is not from me (not one of my followers).\" It is not a report about this verse.",
+            "bn": "এই অর্থের একটি হাদীস আছে সহীহ বুখারীতে (৫০৬৩)। আনাস (রাঃ) বর্ণনা করেন, তিনজন লোক নবী ﷺ-এর ইবাদতের খবর জেনে নিজেদের ইবাদত কম মনে করল। একজন বলল সারা রাত নামায পড়বে, একজন বলল সারা বছর রোযা রাখবে, আর একজন বলল কখনো বিয়ে করবে না। তিনি তাদের কাছে এসে বললেন: \"তোমরাই কি এমন এমন কথা বলেছ? আল্লাহর কসম, আমি তোমাদের মধ্যে আল্লাহকে সবচেয়ে বেশি ভয় করি, সবচেয়ে বেশি তাকওয়া রাখি। তবু আমি রোযা রাখি, আবার ছেড়েও দিই, নামায পড়ি, আবার ঘুমাই, আর নারীদের বিয়েও করি। যে আমার সুন্নাত থেকে মুখ ফিরিয়ে নেয়, সে আমার দলের নয়।\" (আমাদের অনুবাদ) এটি এ আয়াত সম্পর্কিত বর্ণনা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Except Whoever Wronged",
+          "bn": "তবে যে যুলুম করেছে"
+        },
+        "p": [
+          {
+            "en": "The next verse begins illa man zalama: except whoever wronged, then exchanged good after evil (27:11). At-Tabari reads it as an exception from the messengers themselves: My messengers do not fear in My presence, except one of them who wronged and did other than what he was permitted. He brings Ibn Jurayj: Allah does not frighten the prophets except for a sin one of them commits. And from al-Hasan, in Allah's voice: I only frightened you for your killing the soul.",
+            "bn": "পরের আয়াত শুরু হয় ইল্লা মান যলামা দিয়ে: তবে যে যুলুম করেছে, তারপর মন্দের পরে তা বদলে ভালো করেছে (২৭:১১)। তাবারী একে পড়েন খোদ রাসূলদের থেকে ব্যতিক্রম হিসেবে: আমার রাসূলরা আমার কাছে ভয় পায় না, তবে তাদের মধ্যে যে একজন যুলুম করেছে, যে কাজের অনুমতি ছিল তার বাইরে কিছু করেছে, সে ছাড়া। তিনি ইবন জুরাইজের কথা আনেন: আল্লাহ নবীদের ভয় দেখান না, তবে তাঁদের কোনো একজনের গুনাহ হয়ে গেলে ভিন্ন কথা। আল-হাসান থেকে আনেন, আল্লাহর জবানিতে: আমি তোমাকে ভয় দেখিয়েছি কেবল তোমার প্রাণহত্যার কারণে।"
+          },
+          {
+            "en": "Others close the sentence before the exception. Al-Qurtubi, after the messengers do not fear, writes: and the speech is complete. Ibn Kathir, in the English abridgement, calls it an exception of the exclusionary type and reads 27:11 as good news for mankind: whoever does evil, then gives it up and repents, Allah accepts his repentance, as in 20:82. Al-Muyassar: whoever oversteps the limit with a sin, then repents and replaces the ugliness of the sin with the beauty of repentance, I am Forgiving to him, so let no one despair of Allah's mercy.",
+            "bn": "অন্যরা ব্যতিক্রমের আগেই বাক্য শেষ ধরেন। কুরতুবী 'রাসূলরা ভয় পায় না' কথাটির পরে লেখেন: কথা এখানে পূর্ণ হলো। ইবন কাসীর, তাঁর তাফসীরের ইংরেজি সংক্ষেপে, একে বলেন বিচ্ছিন্ন ধরনের ব্যতিক্রম, আর ২৭:১১ আয়াতকে পড়েন সব মানুষের জন্য সুসংবাদ হিসেবে: যে মন্দ কাজ করে, তারপর তা ছেড়ে দিয়ে তওবা করে, আল্লাহ তার তওবা কবুল করেন, যেমন ২০:৮২ আয়াতে আছে। মুয়াসসার বলে: যে গুনাহ করে সীমা ছাড়িয়েছে, তারপর তওবা করে গুনাহর কদর্যতার জায়গায় তওবার সৌন্দর্য এনেছে, আমি তার প্রতি ক্ষমাশীল। কাজেই কেউ যেন আল্লাহর রহমত থেকে নিরাশ না হয়।"
+          },
+          {
+            "en": "At-Tabari adds that the Arabic grammarians differ over how illa works here, since an exception should state the opposite of what precedes it. This article chooses none of the readings. Whichever is taken, 27:11 itself ends on forgiveness for whoever exchanges good after evil. And in the verse before it, the fear of Musa (AS) is answered with a call by name: O Musa, do not fear.",
+            "bn": "তাবারী আরও জানান, এখানে ইল্লা কীভাবে কাজ করছে তা নিয়ে আরবি ব্যাকরণবিদদের মধ্যে মতভেদ আছে, কারণ ব্যতিক্রমের পরের অংশ আগের অংশের উল্টো কথা বলার কথা। এই লেখা কোনো মতকেই বেছে নিচ্ছে না। যে মতই নেওয়া হোক, ২৭:১১ আয়াত নিজে শেষ হয় ক্ষমার কথায়, যে মন্দের পরে ভালো এনেছে তার জন্য। আর তার আগের আয়াতে মূসা (আঃ)-এর ভয়ের জবাব এসেছে নাম ধরে এক ডাকে: হে মূসা, ভয় পেয়ো না।"
+          }
+        ]
+      }
+    ]
+  },
   "27:12": {
     "sections": [
       {

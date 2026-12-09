@@ -50471,6 +50471,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be firm about duty, but before you punish an absence, leave room for an excuse and hear it, and let the size of the fault, not your anger, set the penalty.",
     "lessonBn": "দায়িত্বের ব্যাপারে দৃঢ় থাকুন, কিন্তু কারও অনুপস্থিতির শাস্তি দেওয়ার আগে তার ওজরের জন্য জায়গা রাখুন, ওজর শুনুন, আর শাস্তির মাপ ঠিক করুক দোষের পরিমাণ, আপনার রাগ নয়।"
+  },
+  "27:9-10": {
+    "reflectionEn": "A man walks towards a fire to ask the way and hears his own name. Then he hears who is speaking: I am Allah, the Mighty, the Wise. The first command that follows is small. Throw down the staff in your hand. It writhes like a snake, and the man who will one day stand before Pharaoh turns and runs without looking back. He is not scolded for the fear. He is called again: do not fear; in My presence the messengers do not fear. The fear was human, and the answer came from the One who had just named Himself. What sends me running? And when I run, do I still hear the voice that calls me back?",
+    "reflectionBn": "পথের খোঁজ নিতে এক মানুষ আগুনের দিকে এগিয়ে যান, আর সেখানে শোনেন নিজের নাম। তারপর জানতে পারেন কে কথা বলছেন: আমিই আল্লাহ, মহাপরাক্রমশালী, প্রজ্ঞাময়। এরপর যে আদেশ আসে, তা খুব ছোট: হাতের লাঠিটা ফেলে দাও। লাঠি সাপের মতো ছটফট করে ওঠে। যে মানুষ একদিন ফিরআউনের সামনে গিয়ে দাঁড়াবেন, তিনি পেছন ফিরে দৌড় দেন, ফিরেও তাকান না। এই ভয়ের জন্য তাঁকে বকা দেওয়া হয় না। আবার ডাক আসে: ভয় পেয়ো না, আমার কাছে রাসূলরা ভয় পায় না। ভয়টা ছিল মানুষের স্বভাব থেকে। আর জবাব এসেছিল তাঁর কাছ থেকে, যিনি এইমাত্র নিজের পরিচয় দিয়েছেন। কোন জিনিস আমাকে দৌড়ে পালাতে বাধ্য করে? আর পালানোর মুহূর্তেও কি আমি সেই ডাক শুনতে পাই, যা আমাকে ফিরিয়ে আনে?",
+    "pointsEn": [
+      "Before I face something hard this week, do I remember that the One who sends me is Mighty over everything that frightens me?",
+      "What ordinary thing do I hold every day that I am sure I understand, and would I still trust His word if it changed before my eyes?",
+      "When fear makes me turn away from a duty, how long do I stay turned away before I come back to it?",
+      "Which of my fears are fears of people and circumstances that are all under Allah's decree, and what would change if I feared Him above them?",
+      "When someone near me is frightened, do I scold the fear, or call them back gently with a word of assurance?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কঠিন কিছুর মুখোমুখি হওয়ার আগে কি আমার মনে থাকে, যিনি আমাকে পাঠাচ্ছেন, আমাকে ভয় দেখানো সবকিছুর উপর তিনিই প্রবল?",
+      "রোজ হাতে রাখি এমন কোন সাধারণ জিনিসকে আমি পুরোপুরি চিনি বলে ভাবি? চোখের সামনে সেটা বদলে গেলেও কি আমি তাঁর কথায় ভরসা রাখতে পারব?",
+      "ভয় পেয়ে কোনো দায়িত্ব থেকে মুখ ফিরিয়ে নিলে কতক্ষণ সেভাবে থাকি, তারপর কখন আবার সেই কাজে ফিরে আসি?",
+      "আমার কোন ভয়গুলো মানুষ আর পরিস্থিতিকে নিয়ে, যারা সবাই আল্লাহর ফয়সালার অধীন? তাঁকে সবার উপরে ভয় করলে আমার ভেতরে কী বদলাত?",
+      "কাছের কেউ ভয় পেলে আমি কি তার ভয় নিয়ে বকাঝকা করি, নাকি আশ্বাসের কথা বলে নরমভাবে তাকে ফিরিয়ে আনি?"
+    ],
+    "lessonEn": "Being afraid is human. Answer the fear by turning back to Allah, the Mighty and the Wise, and let your fear of Him outweigh every other fear.",
+    "lessonBn": "ভয় পাওয়া মানুষের স্বভাব। সেই ভয়ের জবাবে মহাপরাক্রমশালী, প্রজ্ঞাময় আল্লাহর দিকে ফিরে আসুন, আর তাঁর ভয়কে বাকি সব ভয়ের চেয়ে ভারী হতে দিন।"
   }
 };
 
