@@ -45877,6 +45877,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never let an innocent person carry another's penalty, however moving the plea, and keep your words to what you actually know.",
     "lessonBn": "আবেদন যত হৃদয়ছোঁয়াই হোক, একজনের শাস্তি কখনো নির্দোষ আরেকজনের ঘাড়ে চাপাবেন না, আর আপনার কথা রাখুন শুধু ততটুকুতে, যা আপনি সত্যিই জানেন।"
+  },
+  "12:60": {
+    "reflectionEn": "The full measure has been loaded and the hosting was generous. Then comes the condition: bring your brother, or there is no measure for you here, and do not come near. The terms are stated before the brothers leave, not sprung on them when they return, and the generosity already given is not taken back. A condition stated plainly is something a person can meet. I think of the times I have held what someone else needed: a decision, a reference, a chance. Did I spell out what I expected, or leave it vague so I could refuse later? And when I am the one handed a hard condition, do I complain about the terms, or go home and try to meet them?",
+    "reflectionBn": "পুরো বরাদ্দ উটের পিঠে তোলা হয়ে গেছে, আপ্যায়নেও কোনো কমতি ছিল না। তারপর আসে শর্ত: তোমাদের ভাইকে নিয়ে এসো, নইলে আমার কাছে তোমাদের জন্য কোনো বরাদ্দ নেই, আমার কাছেও এসো না। শর্তটা জানানো হলো বিদায়ের আগেই, ফিরে আসার পর হঠাৎ চাপিয়ে দেওয়া হলো না। আর যা দেওয়া হয়ে গেছে, তা ফেরতও নেওয়া হলো না। সোজাসুজি বলা শর্ত মানুষ পূরণ করতে পারে। ভাবি, অন্যের দরকারি কিছু কখন আমার হাতে ছিল: একটা সিদ্ধান্ত, একটা সুপারিশ, একটা সুযোগ। আমি কি পরিষ্কার বলেছিলাম কী চাই, নাকি অস্পষ্ট রেখেছিলাম, যাতে পরে না বলা সহজ হয়? আর কঠিন শর্ত যখন আমার সামনে আসে, আমি কি শর্ত নিয়ে অভিযোগ করি, নাকি ঘরে ফিরে তা পূরণের চেষ্টা করি?",
+    "pointsEn": [
+      "When I hold something another person needs, do I state my conditions clearly and in advance?",
+      "Are the conditions I set tied to something fair, such as honesty, or only to my own convenience?",
+      "When I have to be firm, do I let it cancel the kindness I have already shown, or can both stand together?",
+      "When I am given a difficult condition, do I argue with it, or go and do what I can to meet it?",
+      "Is my word trusted enough that no one would need to put it to the test?"
+    ],
+    "pointsBn": [
+      "অন্যের দরকারি কিছু যখন আমার হাতে থাকে, আমি কি নিজের শর্তগুলো আগেভাগে পরিষ্কার করে জানাই?",
+      "আমার শর্তগুলো কি সততার মতো ন্যায্য কিছুর সঙ্গে বাঁধা, নাকি শুধু আমার নিজের সুবিধার সঙ্গে?",
+      "দৃঢ় হতে হলে আমি কি আগের দয়াটুকু মুছে ফেলি, নাকি দুটোকে একসঙ্গে দাঁড়াতে দিই?",
+      "কঠিন কোনো শর্ত পেলে আমি কি তা নিয়ে তর্ক করি, নাকি গিয়ে যতটুকু পারি পূরণের চেষ্টা করি?",
+      "আমার কথা কি এতটা বিশ্বাসযোগ্য যে কাউকে তা পরীক্ষা করে দেখতে হয় না?"
+    ],
+    "lessonEn": "Set your terms plainly and in advance, keep them fair, and let firmness stand beside the generosity you have already shown rather than replace it.",
+    "lessonBn": "শর্ত সোজাসুজি ও আগেভাগে জানিয়ে দিন, শর্ত ন্যায্য রাখুন, আর দৃঢ়তা যেন আগের উদারতাকে মুছে না দেয়, বরং তার পাশে দাঁড়ায়।"
   }
 };
 

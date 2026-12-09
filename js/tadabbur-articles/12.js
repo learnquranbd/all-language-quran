@@ -4559,6 +4559,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:60": {
+    "sections": [
+      {
+        "h": {
+          "en": "Terms Set at the Parting",
+          "bn": "বিদায়ের মুখে বেঁধে দেওয়া শর্ত"
+        },
+        "p": [
+          {
+            "en": "Fa-in lam ta'tuni bihi fa-la kayla lakum 'indi wa la taqrabun: but if you do not bring him to me, there is no measure for you with me, and do not come near me. In Arabic the verse runs to ten words, and it is the second half of a speech that opens in 12:59. There, once the brothers' loads were ready, Yusuf (AS) asked them to bring a brother of theirs from their father, and reminded them that he gave full measure and was the best of hosts.",
+            "bn": "ফাইন লাম তা'তূনী বিহী ফালা কাইলা লাকুম ইন্দী ওয়ালা তাকরাবূন: তোমরা যদি তাকে আমার কাছে না আনো, তবে আমার কাছে তোমাদের জন্য কোনো বরাদ্দ নেই, আর আমার কাছেও এসো না। আরবিতে আয়াতটি দশটি শব্দের। এটি আসলে একটি বক্তব্যের দ্বিতীয় অংশ, যার শুরু ১২:৫৯ আয়াতে। সেখানে ভাইদের মালপত্র তৈরি হয়ে যাওয়ার পর ইউসুফ (আঃ) তাদের বলেছিলেন, পিতার দিক থেকে তোমাদের যে ভাই আছে, তাকে নিয়ে এসো। সঙ্গে মনে করিয়ে দিয়েছিলেন, তিনি পুরো মাপে দেন, আর তিনিই সবচেয়ে ভালো মেহমানদার।"
+          },
+          {
+            "en": "Ibn Kathir's English abridgement, which takes 12:58 to 12:62 as one passage, reads the pair as a change of tone: the words of 12:59 encouraged them to come back, and then he threatened them. In the Arabic of Ibn Kathir and in as-Sa'di the verb is the same, rahhabahum, he made them afraid. A promise of fair dealing, then a warning of what they stood to lose: the two verses make a single offer with a condition attached, and this verse is the condition.",
+            "bn": "ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ ১২:৫৮ থেকে ১২:৬২ পর্যন্ত আয়াতগুলোকে একটি অংশ হিসেবে পড়ে, আর এই জোড়ার মধ্যে সুরের বদল দেখে। ১২:৫৯ আয়াতের কথাগুলো ছিল ফিরে আসার উৎসাহ, তারপর তিনি তাদের হুমকি দিলেন। ইবন কাসীরের আরবি তাফসীরে এবং সা'দীর তাফসীরে ক্রিয়াটি একই, রাহহাবাহুম: তিনি তাদের মনে ভয় ধরিয়ে দিলেন। আগে ন্যায্য লেনদেনের আশ্বাস, তারপর কী হারাতে পারে তার সতর্কবার্তা। দুটি আয়াত মিলে একটিই প্রস্তাব, যার সঙ্গে জুড়ে আছে শর্ত। এই আয়াতটি সেই শর্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Brother Is Meant",
+          "bn": "কোন ভাইয়ের কথা হচ্ছে"
+        },
+        "p": [
+          {
+            "en": "The pronoun in bihi, him, points back to the request just made. At-Tabari spells it out in a phrase: bi-akhikum min abikum, with your brother from your father. Ibn Kathir's abridgement gives the name, Binyamin. It adds that the brothers who came were ten, because Ya'qub (AS) had kept Binyamin at home; after Yusuf (AS), he was the dearest of his sons to him. So the condition could not be met on the spot. The brother asked for was far away, in his father's keeping.",
+            "bn": "বিহী শব্দের সর্বনাম, 'তাকে', ইঙ্গিত করে এইমাত্র করা অনুরোধের দিকে। তাবারী ছোট্ট একটি বাক্যাংশে তা খুলে বলেন: বিআখীকুম মিন আবীকুম, তোমাদের পিতার দিক থেকে তোমাদের ভাইকে নিয়ে। ইবন কাসীরের সংক্ষিপ্ত সংস্করণ নামটাও জানায়: বিনইয়ামিন। সেখানে আরও আছে, ভাইয়েরা এসেছিল দশজন, কারণ ইয়াকুব (আঃ) বিনইয়ামিনকে বাড়িতে রেখে দিয়েছিলেন। ইউসুফ (আঃ)-এর পর ছেলেদের মধ্যে তিনিই ছিলেন তাঁর সবচেয়ে প্রিয়। তাই শর্তটা সেখানে দাঁড়িয়ে পূরণ করার উপায় ছিল না। যাকে চাওয়া হয়েছে, সে অনেক দূরে, পিতার আগলে রাখা।"
+          },
+          {
+            "en": "Why would a ruler in Egypt want a brother left behind in Canaan? The abridgement gives his reason with 12:59: bring him, so that I know you have told me the truth. Ma'arif al-Qur'an inserts a bracket into this verse along the same line: no measure, because failing to bring him would prove they had lied. On both accounts the condition is a test of their word. Their reply in 12:61, as the same abridgement paraphrases it, takes it that way: they would spare no effort to prove they were truthful.",
+            "bn": "মিসরের এক শাসক কেনানে রেখে আসা এক ভাইকে দেখতে চাইবেন কেন? সংক্ষিপ্ত সংস্করণটি ১২:৫৯ আয়াতের সঙ্গে তাঁর কারণও জানায়: তাকে নিয়ে এসো, যাতে আমি জানতে পারি তোমরা আমাকে সত্য বলেছ। মাআরিফুল কুরআন এই আয়াতে বন্ধনীর ভেতরে একই সুরে একটি কথা জুড়ে দেয়: বরাদ্দ মিলবে না, কারণ তাকে না আনলে প্রমাণ হবে তোমরা মিথ্যা বলেছ। দুই ভাষ্যেই শর্তটা তাদের কথার সত্যতার পরীক্ষা। ১২:৬১ আয়াতে তাদের জবাবও, ওই সংস্করণের ভাষায়, এভাবেই নেওয়া: নিজেদের সত্যবাদী প্রমাণ করতে তারা কোনো চেষ্টা বাকি রাখবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Grain Measured Out",
+          "bn": "মেপে দেওয়ার মতো শস্য নেই"
+        },
+        "p": [
+          {
+            "en": "Fa-la kayla lakum 'indi. At-Tabari, al-Baghawi and al-Muyassar gloss it in almost the same words: you have no food with me that I would measure out for you. Ibn Kathir uses another word, mira, provisions, and makes the timing explicit: if you do not come with him the second time, there are no provisions for you with me. His English abridgement frames it as trade: if they came back without Binyamin, they would not be allowed to buy the food they needed. Every one of these readings looks ahead to a later journey; none suggests that the grain just sold was at risk.",
+            "bn": "ফালা কাইলা লাকুম ইন্দী। তাবারী, বাগাভী ও মুয়াসসার প্রায় একই শব্দে এর ব্যাখ্যা দেন: আমার কাছে তোমাদের জন্য এমন কোনো খাদ্য নেই, যা আমি মেপে দেব। ইবন কাসীর অন্য একটি শব্দ আনেন, মীরা, অর্থাৎ রসদ। সময়টাও তিনি স্পষ্ট করে দেন: দ্বিতীয়বার যদি তাকে সঙ্গে নিয়ে না আসো, আমার কাছে তোমাদের জন্য কোনো রসদ নেই। তাঁর ইংরেজি সংক্ষিপ্ত সংস্করণ কথাটাকে কেনাবেচার ভাষায় বলে: বিনইয়ামিনকে ছাড়া ফিরে এলে প্রয়োজনের খাদ্য তারা কিনতে পারবে না। এসব ব্যাখ্যার প্রতিটিই পরের সফরের দিকে তাকায়। সদ্য বিক্রি করা শস্য ঝুঁকিতে ছিল, এমন ইঙ্গিত কোনোটিতেই নেই।"
+          },
+          {
+            "en": "Al-Qurtubi reads it as a refusal to sell: I will sell you nothing hereafter. He also says why the warning looks forward and not back: he had already given them their measure in full this time. So the brothers do not leave this audience empty-handed. What is at stake is the next visit, and the grain that would come with it. The word 'indi, with me, places the measure in his hands; the speaker is the man who asked, in 12:55, to be set over the storehouses of the land.",
+            "bn": "কুরতুবী একে পড়েন বিক্রি করতে অস্বীকৃতি হিসেবে: এরপর আমি তোমাদের কাছে আর কিছুই বিক্রি করব না। সতর্কবার্তাটা কেন সামনের দিকে তাকায়, পেছনে নয়, তার কারণও তিনি বলেন: এবারের বরাদ্দ তো তিনি তাদের পুরোপুরি দিয়েই দিয়েছেন। তাই এ সাক্ষাৎ থেকে ভাইয়েরা খালি হাতে ফিরছে না। ঝুঁকিতে আছে পরের সফর, আর তার সঙ্গে আসা শস্য। ইন্দী, আমার কাছে, শব্দটি মাপার ভার রাখে তাঁরই হাতে। কথা বলছেন সেই মানুষ, যিনি ১২:৫৫ আয়াতে দেশের ধনভান্ডারের দায়িত্ব চেয়ে নিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Noun That Keeps Returning",
+          "bn": "যে শব্দ বারবার ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "Read the neighbouring verses and the word kayl keeps coming back. In 12:59 he says ufi l-kayl, I give full measure. Here it is fa-la kayla, no measure. In 12:63 the brothers tell their father muni'a minna l-kayl, measure has been withheld from us, and ask him to send their brother so that naktal, we may be given measure. In 12:65 they count on kayla ba'ir, a camel's load more, and call it kaylun yasir, an easy measure. The whole errand turns on that noun.",
+            "bn": "আশপাশের আয়াতগুলো পড়লে কাইল শব্দটি বারবার ফিরে আসে। ১২:৫৯ আয়াতে তিনি বলেন উফিল কাইল, আমি পুরো মাপে দিই। এখানে ফালা কাইলা, কোনো মাপ নেই। ১২:৬৩ আয়াতে ভাইয়েরা পিতাকে বলে মুনিআ মিন্নাল কাইল, আমাদের বরাদ্দ আটকে দেওয়া হয়েছে। তাই তারা ভাইকে সঙ্গে পাঠাতে বলে, যাতে নাকতাল, আমরা বরাদ্দ পাই। ১২:৬৫ আয়াতে তারা আশা করে কাইলা বাঈর, এক উট-বোঝাই বাড়তি শস্য, আর একে বলে কাইলুন ইয়াসীর, সহজ মাপ। গোটা সফরটাই ঘোরে এই শব্দটিকে ঘিরে।"
+          },
+          {
+            "en": "Placed side by side, the verses show how the warning travelled. Spoken in Egypt as a condition about the next journey, it reaches their father's house as a report that measure has been withheld. The words in 12:63 are theirs, and this verse shows what lay behind them: not grain refused on the spot, since they came home loaded, but a refusal waiting for any return without the brother. The pressure the household now felt came from a sentence about the future.",
+            "bn": "আয়াতগুলো পাশাপাশি রাখলে দেখা যায়, সতর্কবার্তাটি কীভাবে পথ পাড়ি দিল। মিসরে কথাটা ছিল পরের সফরের শর্ত। পিতার ঘরে পৌঁছে তা হয়ে গেল খবর: আমাদের বরাদ্দ আটকে দেওয়া হয়েছে। ১২:৬৩ আয়াতের কথাগুলো ভাইদের নিজেদের, আর এই আয়াত দেখায় তার পেছনে কী ছিল। সেখানে দাঁড়িয়ে শস্য ফিরিয়ে দেওয়া হয়নি, তারা তো বোঝাই নিয়েই ফিরেছিল। আসল কথা সেই অস্বীকৃতি, যা অপেক্ষা করছে ভাইকে ছাড়া ফিরে এলে। পরিবারের ওপর এখন যে চাপ, তা এসেছে ভবিষ্যৎ নিয়ে বলা একটি বাক্য থেকে।"
+          },
+          {
+            "en": "The same speaker calls himself, in 12:59, the one who gives full measure, and here he says there will be no measure. The two claims do not pull against each other. The full measure belongs to what was weighed and paid for on this visit, and nothing in the verse takes any of it back. The refusal concerns a sale not yet made. Fairness in what has been agreed and firmness about what comes next can sit in the same speech, and in this passage they do.",
+            "bn": "যে মানুষ ১২:৫৯ আয়াতে নিজেকে পুরো মাপে দেওয়া লোক বলে পরিচয় দেন, তিনিই এখানে বলছেন, কোনো মাপ মিলবে না। কথা দুটি একে অপরের বিরুদ্ধে যায় না। পুরো মাপের কথা এই সফরে যা মাপা হয়েছে আর যার দাম দেওয়া হয়েছে, তার বেলায়। আয়াতের কোথাও তার কিছুই ফেরত নেওয়া হয়নি। অস্বীকৃতি কেবল সেই বেচাকেনার, যা এখনো হয়নি। যা ঠিক হয়ে গেছে তাতে ন্যায্যতা, আর সামনে যা আসছে তা নিয়ে দৃঢ়তা: দুটোই একই বক্তব্যে থাকতে পারে, আর এখানে আছেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Barred, or Kept at Arm's Length?",
+          "bn": "নিষেধ, নাকি দূরত্ব রাখা?"
+        },
+        "p": [
+          {
+            "en": "Wa la taqrabun, and do not come near me, is read in two ways. At-Tabari puts it in terms of territory: do not come near my land. Al-Baghawi has do not come near my house and my land after that, and al-Muyassar keeps to the person: do not come to me. On these glosses the clause adds a second penalty to the first, so that without the brother they would neither receive grain nor be received. At-Tabari, al-Baghawi and al-Qurtubi all parse it as a prohibition in the jussive; at-Tabari and al-Qurtubi add that the ya' of taqrabuni has dropped, al-Qurtubi because the word closes a verse.",
+            "bn": "ওয়ালা তাকরাবূন, আর আমার কাছে এসো না: কথাটি দুইভাবে পড়া হয়েছে। তাবারী একে দেখেন ভূখণ্ডের দিক থেকে: আমার দেশের কাছে এসো না। বাগাভী বলেন, এরপর আমার বাড়ি ও আমার দেশের কাছে এসো না। মুয়াসসার থাকেন ব্যক্তির দিকে: আমার কাছে এসো না। এসব ব্যাখ্যায় বাক্যাংশটি প্রথম শাস্তির সঙ্গে আরেকটি যোগ করে। ভাইকে ছাড়া তারা শস্যও পাবে না, অভ্যর্থনাও না। তাবারী, বাগাভী ও কুরতুবী তিনজনই একে নিষেধ অর্থে জযমের রূপ হিসেবে ধরেন। তাবারী ও কুরতুবী যোগ করেন, তাকরাবূনী শব্দের শেষের ইয়া পড়ে গেছে। কুরতুবীর মতে এর কারণ, শব্দটি আয়াতের শেষে।"
+          },
+          {
+            "en": "Al-Qurtubi reads it differently. For him la taqrabun means: I will not give you the standing of someone near to me, I will not lodge you with me in the place of those who are close. He adds his reason: Yusuf (AS) did not mean that they should stay away from him and not come back, because he was urging them to come back. On his reading the clause withdraws a closeness of welcome, not the right of return. The verse carries both readings, and they are given here as the commentators give them.",
+            "bn": "কুরতুবী একে ভিন্নভাবে পড়েন। তাঁর মতে লা তাকরাবূন মানে: আমি তোমাদের কাছের মানুষের মর্যাদা দেব না, আপনজনের জায়গায় তোমাদের ঠাঁই দেব না। সঙ্গে তিনি কারণও দেখান: ইউসুফ (আঃ) বোঝাতে চাননি যে তারা তাঁর কাছ থেকে দূরে থাকবে আর ফিরে আসবে না, কারণ তিনি তো তাদের ফিরে আসতেই উৎসাহ দিচ্ছিলেন। এই পাঠে বাক্যাংশটি কেড়ে নেয় আন্তরিক অভ্যর্থনার নৈকট্য, ফিরে আসার অধিকার নয়। আয়াতে দুটি পাঠেরই জায়গা আছে। তাফসীরকারেরা যেভাবে দিয়েছেন, এখানে সেভাবেই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear That Pulls Them Back",
+          "bn": "যে ভয় ফিরিয়ে আনে"
+        },
+        "p": [
+          {
+            "en": "Why a warning at all, after so generous a parting? We met the verb rahhabahum above. As-Sa'di gives the reason for it: he knew they were compelled to come to him, and that this compulsion would carry them to bring the brother. In his reading the warning works through their need. It names something they could not do without and ties it to something they would otherwise not do, and it leaves the choice with them.",
+            "bn": "এত উদার বিদায়ের পর সতর্কবার্তার দরকার কী ছিল? রাহহাবাহুম ক্রিয়াটি আগেই দেখেছি। সা'দী এর কারণ বলেন: তিনি জানতেন, তাঁর কাছে আসা ছাড়া তাদের উপায় নেই, আর এই বাধ্যবাধকতাই তাদের ভাইকে সঙ্গে আনতে বাধ্য করবে। সা'দীর পাঠে সতর্কবার্তাটি কাজ করে তাদের প্রয়োজনের পথ ধরে। যা ছাড়া তাদের চলবে না, তার সঙ্গে জুড়ে দেওয়া হলো এমন কাজ, যা এমনিতে তারা করত না। আর সিদ্ধান্তটা রইল তাদেরই হাতে।"
+          },
+          {
+            "en": "Ibn Kathir's abridgement sets encouragement and warning side by side, and al-Qurtubi, on the second clause, notes that the speaker was urging them to return. Different as their glosses are, all three point the same way: the words were meant to bring the brothers back, and back with Binyamin. None of the tafsirs read for this verse presents the warning as harshness for its own sake, and it is not read so here. The text records firm words from the man in charge of the stores; the commentators explain what the firmness was for.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত সংস্করণ উৎসাহ আর সতর্কবার্তাকে পাশাপাশি রাখে। কুরতুবী দ্বিতীয় বাক্যাংশ প্রসঙ্গে মনে করিয়ে দেন, বক্তা তাদের ফিরে আসতে উৎসাহ দিচ্ছিলেন। ব্যাখ্যা আলাদা হলেও তিনজনই একই দিকে ইঙ্গিত করেন: কথাগুলোর উদ্দেশ্য ছিল ভাইদের ফিরিয়ে আনা, আর বিনইয়ামিনকে সঙ্গে নিয়েই ফিরিয়ে আনা। এ আয়াতের জন্য পড়া কোনো তাফসীরই সতর্কবার্তাটিকে নিছক কঠোরতা হিসেবে দেখায় না, এখানেও সেভাবে পড়া হচ্ছে না। আয়াতে আছে ধনভান্ডারের দায়িত্বে থাকা মানুষটির দৃঢ় কথা। সেই দৃঢ়তা কিসের জন্য, তাফসীরকারেরা তা খুলে বলেন।"
+          },
+          {
+            "en": "The order of things is worth noticing. The full measure came first, then the reminder of hospitality, then the condition. Nothing already given was held back to force the request, and the consequence was spelled out before they left rather than sprung on them at the next visit. Terms stated openly and in advance leave the other side free to weigh them. The brothers weighed them and, in 12:61, said they would try to win their father over.",
+            "bn": "ঘটনার ক্রমটাও লক্ষ করার মতো। আগে এসেছে পুরো বরাদ্দ, তারপর আতিথেয়তার কথা, তারপর শর্ত। যা দেওয়া হয়ে গেছে, তার কিছুই আটকে রেখে অনুরোধ আদায় করা হয়নি। পরিণতিটাও জানিয়ে দেওয়া হয়েছে বিদায়ের আগেই, পরের সফরে হঠাৎ চাপিয়ে দেওয়া হয়নি। আগে থেকে খোলাখুলি বলা শর্ত অন্য পক্ষকে ভেবে দেখার সুযোগ দেয়। ভাইয়েরা ভেবে দেখল, আর ১২:৬১ আয়াতে বলল, পিতাকে রাজি করাতে তারা চেষ্টা করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Kept Beside the Verse",
+          "bn": "আয়াতের পাশে রাখা বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays two reports that go beyond the wording. From as-Suddi, that Yusuf (AS) asked for a hostage until they returned, and a brother named Sham'un was held; from al-Kalbi, a reason why that brother was chosen. The verse mentions no hostage and is complete as it stands. These reports stay where al-Qurtubi puts them, as accounts from early narrators, and nothing in this article is built on them. Al-Qurtubi names the narrators and gives no grading for either report.",
+            "bn": "কুরতুবী এমন দুটি বর্ণনা উদ্ধৃত করেন, যা আয়াতের শব্দের বাইরে যায়। সুদ্দী থেকে: ইউসুফ (আঃ) তাদের ফিরে আসা পর্যন্ত জামিন হিসেবে কাউকে রাখতে চেয়েছিলেন, আর শামউন নামের এক ভাইকে রেখে দেওয়া হয়। কালবী থেকে: ওই ভাইকেই কেন বেছে নেওয়া হলো, তার একটি কারণ। আয়াতে কোনো জামিনের উল্লেখ নেই, যেভাবে আছে সেভাবেই তা সম্পূর্ণ। বর্ণনা দুটি থাকুক কুরতুবী যেখানে রেখেছেন সেখানেই, প্রথম যুগের বর্ণনাকারীদের বর্ণনা হিসেবে। এ লেখার কোনো কথা তাদের ওপর দাঁড় করানো হয়নি। কুরতুবী বর্ণনাকারীদের নাম বলেন, কিন্তু কোনো বর্ণনার মান নিয়ে কিছু বলেন না।"
+          },
+          {
+            "en": "The longer story material in Ibn Kathir's abridgement, the account of drought and rationing he gives from as-Suddi, Muhammad ibn Ishaq and others, and as-Suddi's account of the questioning in which the brothers were asked whether they were spies, belongs to 12:58 and 12:59 and is not retold here. None of the tafsirs fetched for this verse attaches a hadith to it, and none names an occasion of revelation. The verse belongs to the story of the sura and is read in its place.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত সংস্করণে আরও বিস্তারিত কাহিনি আছে। সুদ্দী, মুহাম্মাদ ইবন ইসহাক ও অন্যদের সূত্রে খরা আর রেশনের বিবরণ, আর সুদ্দীর বর্ণনায় সেই জিজ্ঞাসাবাদ, যেখানে ভাইদের প্রশ্ন করা হয়েছিল তারা গুপ্তচর কি না। এসব ১২:৫৮ ও ১২:৫৯ আয়াতের প্রসঙ্গ, এখানে আর বলা হচ্ছে না। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, কোনো শানে নুযূলও উল্লেখ করেনি। আয়াতটি সূরার কাহিনিরই অংশ, তাই তা পড়া হয় নিজের জায়গায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clear Terms, Open Door",
+          "bn": "স্পষ্ট শর্ত, খোলা দরজা"
+        },
+        "p": [
+          {
+            "en": "This verse records what a ruler said to ten brothers at a turning point in a long story. It describes what it describes. It licenses nothing against any living person or community, and it is no warrant for using someone's hunger as a lever to get what we want. The commentators read the condition inside this story and for its purpose, and the verse after next shows the same man quietly arranging for the brothers to come back (12:62).",
+            "bn": "একটি দীর্ঘ কাহিনির মোড় ঘোরানো মুহূর্তে এক শাসক দশজন ভাইকে যা বলেছিলেন, এ আয়াত তা লিপিবদ্ধ করে। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। বেঁচে থাকা কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। নিজের চাওয়া আদায় করতে কারও ক্ষুধাকে হাতিয়ার বানানোর ছাড়পত্রও এখানে নেই। তাফসীরকারেরা শর্তটিকে পড়েন এই কাহিনির ভেতরে, এর নিজস্ব উদ্দেশ্যের সঙ্গে মিলিয়ে। আর এর পরের পরের আয়াত দেখায়, সেই মানুষটিই নীরবে ভাইদের ফিরে আসার ব্যবস্থা করছেন (১২:৬২)।"
+          },
+          {
+            "en": "What remains for a reader is the manner of it. The terms were set out before the parting. The generosity came first and was not withdrawn. The condition was tied to a test of truthfulness, something the brothers were able to meet. When we hold what another person needs, a decision, a reference or a place, the verse invites us to say our conditions openly, to keep them tied to what is fair, and to keep the door open for whoever meets them.",
+            "bn": "পাঠকের জন্য যা থেকে যায়, তা হলো কাজটা করার ধরন। শর্তগুলো জানানো হয়েছিল বিদায়ের আগে। উদারতা এসেছিল আগে, আর তা ফিরিয়ে নেওয়া হয়নি। শর্তটা বাঁধা ছিল সত্যবাদিতার পরীক্ষার সঙ্গে, যা পূরণ করা ভাইদের সাধ্যের মধ্যে ছিল। অন্যের দরকারি কিছু যখন আমাদের হাতে থাকে, হোক তা কোনো সিদ্ধান্ত, সুপারিশ বা পদ, আয়াতটি আমাদের ডাকে শর্তগুলো খোলাখুলি বলতে, সেগুলো ন্যায্যতার সঙ্গে বেঁধে রাখতে, আর যে শর্ত পূরণ করে তার জন্য দরজা খোলা রাখতে।"
+          },
+          {
+            "en": "There is also the other side. Sometimes we are the ones handed a condition we would rather not face, and we must go home and ask for something hard. The brothers' answer in 12:61 was to try. Whatever lay in their past, at this point they accepted the terms and set out to meet them, and the story moves forward from that acceptance. A hard condition, honestly stated and honestly taken up, can open the way for what has long been broken to begin to mend.",
+            "bn": "অন্য দিকটাও আছে। কখনো কখনো আমরাই সেই মানুষ, যার হাতে এমন শর্ত তুলে দেওয়া হয়, যার মুখোমুখি হতে মন চায় না। তখন ঘরে ফিরে কঠিন কিছু চাইতে হয়। ১২:৬১ আয়াতে ভাইদের জবাব ছিল: চেষ্টা করব। অতীতে যা-ই থাকুক, এই মুহূর্তে তারা শর্ত মেনে নিল আর তা পূরণ করতে রওনা দিল। কাহিনি সামনে এগোয় সেই মেনে নেওয়া থেকেই। সততার সঙ্গে বলা আর সততার সঙ্গে গ্রহণ করা কঠিন শর্ত কখনো কখনো খুলে দেয় সেই পথ, যেখান দিয়ে বহুদিনের ভাঙন জোড়া লাগতে শুরু করে।"
+          }
+        ]
+      }
+    ]
+  },
   "12:62": {
     "sections": [
       {
