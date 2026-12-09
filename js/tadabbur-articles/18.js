@@ -4019,6 +4019,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:54": {
+    "sections": [
+      {
+        "h": {
+          "en": "Turning Back to the Book",
+          "bn": "দৃশ্য থেকে কিতাবের দিকে"
+        },
+        "p": [
+          {
+            "en": "The preceding verses have stood the reader inside the Day itself. People are presented before their Lord in rows (18:48), the record is set down and leaves nothing small or great (18:49), the partners they claimed are called and give no answer (18:52), and the guilty see the Fire with no way to turn from it (18:53). Then the surah steps back from the scene to the book that described it: wa laqad sarrafna fi hadha l-Qur'ani li-n-nasi min kulli mathal, and We have certainly turned about in this Qur'an, for people, every kind of likeness.",
+            "bn": "এর আগের আয়াতগুলো পাঠককে দাঁড় করিয়েছে খোদ সেই দিনের মাঝখানে। মানুষকে সারি বেঁধে রবের সামনে হাজির করা হচ্ছে (১৮:৪৮)। আমলনামা রাখা হয়েছে, ছোট-বড় কিছুই তা বাদ দেয়নি (১৮:৪৯)। যাদের শরীক বলে দাবি করা হত, তাদের ডাকা হচ্ছে, কিন্তু কেউ সাড়া দিচ্ছে না (১৮:৫২)। অপরাধীরা আগুন দেখছে, সেখান থেকে সরে যাওয়ার কোনো পথ নেই (১৮:৫৩)। তারপর সূরা দৃশ্য থেকে সরে আসে সেই কিতাবের দিকে, যা এসব দৃশ্য বর্ণনা করেছে: ওয়া লাকাদ সাররাফনা ফী হাযাল কুরআনি লিন্নাসি মিন কুল্লি মাসাল। আমি এই কুরআনে মানুষের জন্য সব রকমের দৃষ্টান্ত নানাভাবে ঘুরিয়ে ফিরিয়ে বলেছি।"
+          },
+          {
+            "en": "The commentators gloss the verb in plain terms. Al-Baghawi gives bayyanna, We made clear. Ibn Kathir sets three verbs side by side: We made clear, We made matters plain, We laid them out in detail. Al-Muyassar joins two ideas, clarifying and varying, and speaks of many kinds of likenesses. The verse then closes on a clause that seems to pull against all this clarity: wa kana l-insanu akthara shay'in jadala, and man has ever been, more than anything, given to dispute. What follows takes the two halves in turn, and then the narrations attached to the second.",
+            "bn": "তাফসীরকারেরা ক্রিয়াটির অর্থ দেন সহজ কথায়। বাগাভী বলেন বাইয়ান্না, অর্থাৎ আমি স্পষ্ট করেছি। ইবন কাসীর পাশাপাশি তিনটি ক্রিয়া রাখেন: আমি বুঝিয়ে দিয়েছি, বিষয়গুলো খোলাসা করেছি, খুঁটিনাটিসহ আলাদা করে বলেছি। মুয়াসসার দুটি ভাবনা এক সঙ্গে আনে, স্পষ্ট করা আর বৈচিত্র্য আনা, এবং বলে অনেক রকমের দৃষ্টান্তের কথা। এত স্পষ্টতার পর আয়াতের শেষ বাক্যটা যেন উল্টো দিকে টানে: ওয়া কানাল ইনসানু আকসারা শাইয়িন জাদালা, আর মানুষ সব কিছুর চেয়ে বেশি তর্কপ্রিয়। নিচে আয়াতের দুই অংশ একে একে দেখা হবে, তারপর দ্বিতীয় অংশের সঙ্গে জুড়ে থাকা বর্ণনাগুলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deterrence and Clear Proof",
+          "bn": "সতর্কবাণী আর স্পষ্ট প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reads min kulli mathal in two ways. The first is what Allah recounted to them of lessons and of the generations that have passed. The second is what He made plain to them of the proofs of His lordship. On the first reading the likeness works as zajr, a deterrent; on the second it works as bayan, a clarification. He adds that the matter was already treated in Subhan, the surah also called al-Isra, where a near-identical sentence opens 17:89.",
+            "bn": "কুরতুবী মিন কুল্লি মাসাল কথাটির দুই রকম অর্থ করেন। এক, আল্লাহ তাদের কাছে যেসব শিক্ষা আর বিগত প্রজন্মের কাহিনি শুনিয়েছেন। দুই, রুবূবিয়্যাতের যেসব প্রমাণ তিনি তাদের সামনে খুলে দিয়েছেন। প্রথম অর্থে দৃষ্টান্তের কাজ যাজর, মানে ধমক দিয়ে ফেরানো। দ্বিতীয় অর্থে তার কাজ বায়ান, মানে বুঝিয়ে বলা। তিনি জানান, বিষয়টি আগেই সূরা সুবহান, অর্থাৎ সূরা ইসরায় আলোচিত হয়েছে। সেখানে ১৭:৮৯ আয়াত প্রায় একই বাক্যে শুরু হয়।"
+          },
+          {
+            "en": "At-Tabari spreads the phrase across three verbs of his own. We have struck in this Qur'an every likeness for people, admonished them in it with every admonition, and argued against them in it with every argument. The purpose follows in a chain: so that they would remember and turn back, take heed and be admonished, and desist from what they persisted in, shirk with Allah and the worship of idols. The closing clause he glosses as mira' and khusuma, wrangling and quarrel: man does not turn back for a truth, nor desist at an admonition.",
+            "bn": "তাবারী কথাটিকে নিজের তিনটি ক্রিয়ায় ছড়িয়ে দেন। আমি এই কুরআনে মানুষের জন্য সব রকম দৃষ্টান্ত দিয়েছি, এতে সব রকম নসীহত করেছি, আর এতে তাদের বিরুদ্ধে সব রকম যুক্তি পেশ করেছি। উদ্দেশ্যও তিনি একটার পর একটা সাজান: যাতে তারা স্মরণ করে ফিরে আসে, শিক্ষা নিয়ে উপদেশ গ্রহণ করে, আর যে শিরক ও মূর্তিপূজায় তারা আঁকড়ে ছিল তা থেকে বিরত হয়। আয়াতের শেষ বাক্যের অর্থ তিনি করেন মিরা আর খুসূমা, অর্থাৎ বাদানুবাদ আর ঝগড়া। মানুষ সত্যের দিকে ফেরে না, উপদেশেও থামে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Road to Every Benefit",
+          "bn": "প্রতিটি কল্যাণের রাস্তা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di begins with what the verse tells of: the greatness of the Qur'an, its majesty and its reach. He reads mathal broadly, as every path that leads to beneficial knowledge and lasting happiness, and every path that guards against evil and ruin. So the Qur'an holds likenesses of the lawful and the forbidden, of the recompense of deeds, of encouragement and warning, and true reports that benefit hearts in belief, in calm and in light. On this reading a mathal is not only a parable; it is every route the Qur'an opens toward the good.",
+            "bn": "সা'দী শুরু করেন আয়াতটি যা জানায় তা দিয়ে: কুরআনের মহত্ত্ব, তার মর্যাদা আর তার ব্যাপকতা। মাসাল শব্দটি তিনি পড়েন বড় পরিসরে। যে পথ উপকারী জ্ঞান আর চিরস্থায়ী সৌভাগ্যের দিকে নিয়ে যায়, আর যে পথ মন্দ ও ধ্বংস থেকে বাঁচায়, এর সবই মাসাল। তাই কুরআনে আছে হালাল-হারামের দৃষ্টান্ত, আমলের প্রতিদানের কথা, আগ্রহ জাগানো আর ভয় দেখানো, আর এমন সত্য সংবাদ, যা অন্তরকে বিশ্বাস, প্রশান্তি ও আলো দেয়। এই পাঠে মাসাল কেবল উপমা নয়। কল্যাণের দিকে কুরআন যত রাস্তা খুলে দেয়, সবই এর ভেতরে পড়ে।"
+          },
+          {
+            "en": "From this breadth he draws an obligation. A book like this requires surrender to it, receiving it with compliance and obedience, and not contending with it in any matter. Yet many people, he writes, dispute about the truth after it has become clear, and dispute with falsehood to refute the truth, using words from 18:56. Ibn Kathir frames the aim in the same direction: matters were explained and set out in detail so that people would not stray from the truth or leave the road of guidance. Al-Baghawi and al-Muyassar give the aim as remembrance, admonition and belief.",
+            "bn": "এই ব্যাপকতা থেকে তিনি একটা দায় বের করেন। এমন কিতাবের সামনে আত্মসমর্পণ করতে হয়। আনুগত্য আর মান্যতা নিয়ে তাকে গ্রহণ করতে হয়, কোনো বিষয়েই তার সঙ্গে টানাটানি চলে না। তবু তিনি লেখেন, অনেক মানুষ সত্য স্পষ্ট হয়ে যাওয়ার পরও তা নিয়ে তর্ক করে, আর মিথ্যা দিয়ে তর্ক করে সত্যকে টলিয়ে দিতে। এখানে তিনি ১৮:৫৬ আয়াতের শব্দ ব্যবহার করেন। ইবন কাসীরের ব্যাখ্যাও একই দিকে যায়: বিষয়গুলো বুঝিয়ে খুলে বলা হয়েছে, যাতে মানুষ সত্য থেকে বিচ্যুত না হয়, হিদায়াতের পথ ছেড়ে বেরিয়ে না যায়। বাগাভী আর মুয়াসসার উদ্দেশ্য বলেন স্মরণ, উপদেশ গ্রহণ আর ঈমান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Most Given to Argument",
+          "bn": "সবচেয়ে বেশি ঝগড়াটে"
+        },
+        "p": [
+          {
+            "en": "The second half turns on jadal. Al-Qurtubi gives it as jidal and mujadala, disputing and disputation. Al-Baghawi narrows it to khusuma fi l-batil, quarrelling on behalf of falsehood. Al-Muyassar reads akthara shay'in against all created things: man is the most contentious and disputatious of creatures. Ibn Kathir describes man as much given to disputing, quarrelling and opposing the truth with falsehood, and then adds an exception that the verse leaves unspoken: except those whom Allah guides and gives sight of the path of salvation.",
+            "bn": "আয়াতের দ্বিতীয় অংশ ঘুরছে জাদাল শব্দকে ঘিরে। কুরতুবী এর অর্থ করেন জিদাল ও মুজাদালা, অর্থাৎ তর্ক আর বিতর্ক। বাগাভী অর্থটা আরও সরু করেন: খুসূমা ফিল বাতিল, বাতিলের পক্ষে ঝগড়া। মুয়াসসার আকসারা শাইয়িন কথাটি মাপেন গোটা সৃষ্টির সঙ্গে: সৃষ্টিকুলের মধ্যে মানুষই সবচেয়ে বেশি ঝগড়া ও তর্ক করে। ইবন কাসীর বলেন, মানুষ খুব বেশি তর্ক করে, ঝগড়া করে, আর মিথ্যা দিয়ে সত্যের বিরোধিতা করে। তারপর তিনি এমন এক ব্যতিক্রম যোগ করেন, যা আয়াতে মুখে বলা নেই: তবে আল্লাহ যাকে হিদায়াত দেন এবং মুক্তির পথ দেখিয়ে দেন, সে আলাদা।"
+          },
+          {
+            "en": "As-Sa'di makes the cause explicit. Their disputing and contending over the Qur'an, he says, is neither fitting for them nor fair on their part. What brought it about, together with their refusal to believe in Allah, is only wrongdoing and obstinacy, not any shortfall in its clarity, its argument or its proof. Had the punishment come to them as it came to those before, he adds, they would not be in this state, and with that he moves to the next verse. On his reading the fault sits with the hearer, never with the message.",
+            "bn": "সা'দী কারণটা খোলাখুলি বলে দেন। কুরআন নিয়ে তাদের এই তর্ক আর টানাটানি তাদের মানায় না, ন্যায্যও নয়। এর পেছনে, আর আল্লাহর প্রতি ঈমান না আনার পেছনে, আছে কেবল যুলম আর জেদ। কুরআনের বর্ণনা, যুক্তি বা প্রমাণে কোনো ঘাটতি এর কারণ নয়। তিনি আরও বলেন, আগের লোকদের ওপর যেমন আযাব এসেছিল, তাদের ওপরও তেমন এলে তাদের এই দশা থাকত না। এ কথা বলেই তিনি পরের আয়াতে চলে যান। তাঁর পাঠে দোষ শ্রোতার, বার্তার কখনো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Man Is Meant",
+          "bn": "আয়াতের মানুষটি কোন জন"
+        },
+        "p": [
+          {
+            "en": "Who is al-insan here? The sources give four answers. Al-Baghawi reports from Ibn 'Abbas that the verse meant an-Nadr ibn al-Harith and his disputing over the Qur'an, and al-Qurtubi gives the same identification without naming who held it. Al-Baghawi reports from al-Kalbi that it meant Ubayy ibn Khalaf al-Jumahi, and al-Qurtubi gives this one under 'it is said'. Az-Zajjaj, in al-Qurtubi's report, takes it as the disbeliever, and al-Baghawi gives the same view under 'it is said'. Both cite the words of 18:56 as evidence: and those who disbelieve dispute with falsehood.",
+            "bn": "এখানে আল-ইনসান কে? সূত্রগুলো চারটি উত্তর দেয়। বাগাভী ইবন আব্বাস থেকে বর্ণনা করেন যে আয়াতের লক্ষ্য নাদর ইবনুল হারিস আর কুরআন নিয়ে তার তর্ক। কুরতুবীও একই ব্যক্তির নাম নেন, তবে কার মত তা বলেন না। বাগাভী কালবী থেকে বর্ণনা করেন যে এর লক্ষ্য উবাই ইবন খালাফ আল-জুমাহী। কুরতুবী এটাকে আনেন 'বলা হয়' কথাটি দিয়ে। কুরতুবীর বর্ণনায় যাজ্জাজের মতে এখানে মানুষ মানে কাফির, আর বাগাভীও 'বলা হয়' দিয়ে এই মত আনেন। দুজনেই প্রমাণ হিসেবে ১৮:৫৬ আয়াতের কথা টানেন: আর কাফিররা বাতিল দিয়ে তর্ক করে।"
+          },
+          {
+            "en": "The fourth answer is the general one. Al-Baghawi reports it as well, also under 'it is said', and then gives his own judgement: it is general, and this is more correct. Ibn Kathir's wording reads the same way, man at large, with the exception of those Allah guides, and al-Muyassar's 'most contentious of creatures' speaks of the kind rather than of one person. At-Tabari names no individual. The four answers stand here side by side; beyond noting al-Baghawi's preference, none is chosen.",
+            "bn": "চতুর্থ উত্তরটি সাধারণ। বাগাভী এটাও আনেন 'বলা হয়' দিয়ে, তারপর নিজের রায় দেন: আয়াতটি সবার জন্য সাধারণ, আর এটাই বেশি সঠিক। ইবন কাসীরের ভাষাও একই দিকে যায়। তাঁর কথায় মানুষ মানে সাধারণভাবে মানুষ, শুধু আল্লাহ যাদের হিদায়াত দেন তারা বাদে। মুয়াসসারের 'সৃষ্টিকুলের মধ্যে সবচেয়ে ঝগড়াটে' কথাটিও কোনো এক ব্যক্তির নয়, গোটা মানবজাতির কথা বলে। তাবারী কোনো ব্যক্তির নাম নেন না। এখানে চারটি উত্তর পাশাপাশি রাখা হলো। বাগাভী কোন দিকে ঝুঁকেছেন তা জানানো ছাড়া কোনোটিকে অন্যটির ওপর বেছে নেওয়া হলো না।"
+          },
+          {
+            "en": "One point needs saying plainly. An-Nadr ibn al-Harith, Ubayy ibn Khalaf and 'the disbeliever' are named in these reports as the people the verse described in its first setting. The verse describes what it describes, and it licenses nothing against any living person or community. It hands no one a label to fix on an opponent in an argument today. If anything, the general reading turns the verse back toward its reader, since no one who argues stands outside al-insan.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। নাদর ইবনুল হারিস, উবাই ইবন খালাফ আর 'কাফির', এই বর্ণনাগুলোতে তাদের নাম এসেছে আয়াতের প্রথম প্রেক্ষাপটে বর্ণিত মানুষ হিসেবে। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। তর্কের প্রতিপক্ষের গায়ে সেঁটে দেওয়ার মতো কোনো তকমাও এটা কারও হাতে তুলে দেয় না। বরং সাধারণ অর্থের পাঠ আয়াতটিকে ঘুরিয়ে পাঠকের দিকেই ফেরায়। যে-ই তর্ক করে, সে-ও তো আল-ইনসানের বাইরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nations Answering Their Prophets",
+          "bn": "নবীদের মুখের ওপর জবাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari adds a narration from Ibn Zayd, through Yunus and Ibn Wahb: jadal is quarrel, the quarrel of peoples with their prophets and their throwing back at them what the prophets brought. Ibn Zayd then recited a run of verses. One is the chiefs' line in 23:33, this is only a man like you, who eats of what you eat and drinks of what you drink; another is the phrase from 23:24, he wants to set himself above you. He also recited 6:7, on a writing sent down on parchment, and 15:14 and 15:15, on a gate opened in the sky.",
+            "bn": "তাবারী ইউনুস ও ইবন ওয়াহবের সূত্রে ইবন যায়দের একটি বর্ণনা আনেন। জাদাল মানে ঝগড়া: নিজেদের নবীদের সঙ্গে জাতিগুলোর ঝগড়া, আর নবীরা যা নিয়ে এসেছিলেন তা তাঁদের মুখের ওপর ফিরিয়ে দেওয়া। এরপর ইবন যায়দ পরপর কয়েকটি আয়াত তিলাওয়াত করেন। একটি ২৩:৩৩ আয়াতে সর্দারদের কথা: এ তো তোমাদের মতোই একজন মানুষ, তোমরা যা খাও সে-ও তা খায়, তোমরা যা পান কর সে-ও তা পান করে। আরেকটি ২৩:২৪ আয়াতের কথা: সে তোমাদের ওপর বড় হতে চায়। তিনি ৬:৭ আয়াতও পড়েন, কাগজে লেখা কিতাব নাযিল হওয়ার কথা, আর ১৫:১৪ ও ১৫:১৫ আয়াত, আকাশে দরজা খুলে দেওয়ার কথা।"
+          },
+          {
+            "en": "These verses share the shape Ibn Zayd saw in jadal. In each, a messenger brings something and the reply is an objection: he is only a man, he is after rank, a page you could touch would be called plain magic, a gate to heaven would be called a trick played on the eyes. On 15:14 he remarked, 'they, not you', making the people the ones who would climb. Read through his narration, the verse's man is less a single quarreller than a long line of answering back. The verses are cited here only as he recited them.",
+            "bn": "ইবন যায়দ জাদালের যে চেহারা দেখেছিলেন, এই আয়াতগুলো সেই চেহারারই। প্রতিটিতে একজন রাসূল কিছু নিয়ে আসেন, আর জবাব আসে আপত্তি হয়ে। সে তো একজন মানুষ মাত্র। সে বড়ত্ব চায়। হাতে ছোঁয়া যায় এমন কাগজের কিতাব এলেও বলা হত স্পষ্ট জাদু। আকাশের দরজা খুলে গেলেও বলা হত, চোখে ধাঁধা লেগেছে। ১৫:১৪ আয়াত সম্পর্কে তিনি বলেন, 'তারা, তুমি নও', অর্থাৎ ওপরে উঠত তারাই। তাঁর বর্ণনার আলোয় আয়াতের মানুষ কোনো এক ঝগড়াটে ব্যক্তি নয়, বরং মুখে মুখে জবাব দেওয়ার এক দীর্ঘ ধারা। আয়াতগুলো এখানে শুধু ততটুকুই আনা হলো, যতটুকু তিনি পড়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recited Over a Reply",
+          "bn": "এক উত্তরের পর তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari records it in his Sahih (7347) from 'Ali ibn Abi Talib (RA): \"That Allah's Messenger (ﷺ) came to him and Fatima the daughter of Allah's Messenger (ﷺ) at their house at night and said, 'Won't you pray?' `Ali replied, 'O Allah's Messenger (ﷺ)! Our souls are in the Hands of Allah and when he wants us to get up, He makes us get up.' When `Ali said that to him, Allah's Messenger (ﷺ) left without saying anything to him. While the Prophet (ﷺ) was leaving, `Ali heard him striking his thigh (with his hand) and saying, 'But man is quarrelsome more than anything else.'\"",
+            "bn": "বুখারী তাঁর সহীহ গ্রন্থে (৭৩৪৭) আলী ইবন আবী তালিব (রাঃ) থেকে বর্ণনাটি এনেছেন: \"রাতের বেলা আল্লাহর রাসূল ﷺ তাঁর আর আল্লাহর রাসূল ﷺ-এর কন্যা ফাতিমার ঘরে এলেন এবং বললেন, 'তোমরা কি নামায পড়বে না?' আলী জবাব দিলেন, 'হে আল্লাহর রাসূল ﷺ! আমাদের প্রাণ তো আল্লাহর হাতে। তিনি যখন আমাদের জাগাতে চান, জাগিয়ে দেন।' আলী এ কথা বলার পর আল্লাহর রাসূল ﷺ তাঁকে কিছু না বলে চলে গেলেন। যাওয়ার সময় আলী শুনলেন, নবী ﷺ (হাত দিয়ে) নিজের ঊরুতে চাপড় দিচ্ছেন আর বলছেন, 'মানুষ সব কিছুর চেয়ে বেশি তর্কপ্রিয়।'\""
+          },
+          {
+            "en": "The commentators bring the report by different roads. Ibn Kathir gives it from Imam Ahmad, with a chain through Abu l-Yaman, Shu'ayb and az-Zuhri, and says both Sahihs have it. Al-Qurtubi cites it from Sahih Muslim. Al-Baghawi gives it with his own chain through Muhammad ibn Isma'il from Abu l-Yaman, the same route from Abu l-Yaman onward that al-Bukhari uses in 1127. Al-Bukhari records it in four places in his Sahih, at 1127, 4724, 7347 and 7465, and Muslim records it in his Sahih at 775.",
+            "bn": "তাফসীরকারেরা বর্ণনাটি আনেন ভিন্ন ভিন্ন সূত্রে। ইবন কাসীর এটি আনেন ইমাম আহমাদ থেকে, আবুল ইয়ামান, শুআইব ও যুহরীর সনদে, আর বলেন দুই সহীহ গ্রন্থেই এটি আছে। কুরতুবী এটি উদ্ধৃত করেন সহীহ মুসলিম থেকে। বাগাভী এটি আনেন নিজের সনদে, মুহাম্মাদ ইবন ইসমাঈলের মাধ্যমে আবুল ইয়ামান থেকে। আবুল ইয়ামান থেকে সামনের অংশে এটি সেই একই পথ, যা বুখারী ১১২৭ নম্বরে ব্যবহার করেছেন। বুখারী তাঁর সহীহ গ্রন্থে এটি চারটি জায়গায় এনেছেন: ১১২৭, ৪৭২৪, ৭৩৪৭ ও ৭৪৬৫ নম্বরে। মুসলিম তাঁর সহীহ গ্রন্থে এনেছেন ৭৭৫ নম্বরে।"
+          },
+          {
+            "en": "Two things in the report deserve to be kept in view. The Prophet (ﷺ) made no counter-argument; he turned away, struck his thigh and let a verse speak. And the verse he recited names al-insan, man, in the general wording that al-Baghawi judged more correct, and al-Baghawi places the narration immediately after stating that judgement. The narration passes no verdict on 'Ali (RA), and none should be drawn from it. It shows the verse recited among believers, at night, in its general sense, as a word that reaches anyone.",
+            "bn": "বর্ণনাটির দুটি দিক মনে রাখার মতো। নবী ﷺ পাল্টা যুক্তি দেননি। তিনি ফিরে গেলেন, ঊরুতে চাপড় দিলেন, আর একটি আয়াতকে কথা বলতে দিলেন। আর যে আয়াত তিনি পড়লেন, তাতে আল-ইনসান, মানুষ, শব্দটি এসেছে সেই সাধারণ অর্থে, যাকে বাগাভী বেশি সঠিক বলেছেন। বাগাভী নিজের সেই রায় জানানোর ঠিক পরেই বর্ণনাটি এনেছেন। এ বর্ণনা আলী (রাঃ) সম্পর্কে কোনো রায় দেয় না, আর এ থেকে কোনো রায় টানাও ঠিক নয়। এতে দেখা যায়, রাতের বেলা মুমিনদের মাঝে আয়াতটি পড়া হচ্ছে তার সাধারণ অর্থে, এমন এক কথা হিসেবে যা যে-কারও কাছে পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Contending Down to the Limbs",
+          "bn": "অঙ্গপ্রত্যঙ্গ পর্যন্ত তর্ক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi brings a second narration, from Anas (RA), about a disbeliever on the Day of Resurrection who disputes the testimony brought against him. He ties it to this verse and says that Muslim has it in meaning from Anas. Ma'arif al-Qur'an repeats al-Qurtubi's version under this verse and names him as its source. That longer wording comes with no reference or grading of its own, so it is mentioned here, not quoted. Muslim's own wording is shorter and differs.",
+            "bn": "কুরতুবী আনাস (রাঃ) থেকে দ্বিতীয় একটি বর্ণনা আনেন। বিষয়: কিয়ামতের দিন এক কাফির, যে তার বিরুদ্ধে আনা সাক্ষ্য নিয়ে তর্ক করে। কুরতুবী বর্ণনাটিকে এই আয়াতের সঙ্গে জুড়ে দেন এবং বলেন, মুসলিম আনাস থেকে এর মর্মার্থ বর্ণনা করেছেন। মাআরিফুল কুরআন এই আয়াতের আলোচনায় কুরতুবীর সংস্করণটিই আবার আনে এবং তাঁকেই সূত্র হিসেবে উল্লেখ করে। সেই দীর্ঘ ভাষ্যের সঙ্গে আলাদা কোনো সূত্র বা মান উল্লেখ নেই। তাই এখানে শুধু তার উল্লেখ রইল, উদ্ধৃতি নয়। মুসলিম নিজে যা এনেছেন, তা ছোট এবং তার বয়ানও আলাদা।"
+          },
+          {
+            "en": "In Muslim's Sahih (2969), Anas reports that the Prophet (ﷺ) laughed and told them why: at the servant's address to his Lord. The servant asks whether he was not promised protection from injustice, and being told yes, says he will allow no witness against himself except a witness from himself. He is told his own self suffices that day, with the noble scribes as witnesses. His mouth is sealed, his limbs speak of his deeds, and once free to talk he turns on them: it was for you that I was contending. Muslim's wording names neither this verse nor a disbeliever.",
+            "bn": "সহীহ মুসলিমে (২৯৬৯) আনাস (রাঃ) বর্ণনা করেন, নবী ﷺ হাসলেন এবং হাসির কারণ জানালেন: রবের সঙ্গে বান্দার কথোপকথন। বান্দা বলবে, আপনি কি আমাকে যুলম থেকে নিরাপত্তা দেননি? উত্তর আসবে, হ্যাঁ। তখন সে বলবে, আমার নিজের ভেতর থেকে আসা সাক্ষী ছাড়া আর কারও সাক্ষ্য আমি মানব না। তাকে বলা হবে, আজ তোমার নিজের সত্তাই সাক্ষী হিসেবে যথেষ্ট, সঙ্গে সম্মানিত লেখক ফেরেশতারা। তারপর তার মুখে মোহর পড়বে, অঙ্গপ্রত্যঙ্গ তার আমলের কথা বলবে। কথা বলার সুযোগ ফিরে পেয়ে সে তাদেরই ধিক্কার দেবে: তোমাদের জন্যই তো আমি লড়ছিলাম। মুসলিমের বর্ণনায় এই আয়াতের উল্লেখ নেই, কাফির শব্দও নেই।"
+          },
+          {
+            "en": "Set side by side, the verse's two halves explain each other. The likenesses are many and varied, so the failure is not in the telling; as-Sa'di places the cause in wrongdoing and obstinacy, and Ibn Kathir leaves the door open for those whom Allah guides. Muslim's narration, though it does not cite this verse, shows a servant still contending after every witness has spoken. The question the verse leaves its reader is simple: faced with a likeness meant for him, does he reach first for an answer, or for what it asks of him?",
+            "bn": "পাশাপাশি রাখলে আয়াতের দুই অংশ একে অপরকে বুঝিয়ে দেয়। দৃষ্টান্ত অনেক, নানা রকমের, তাই ঘাটতি বলার মধ্যে নয়। সা'দী কারণ খুঁজে পান যুলম আর জেদের মধ্যে, আর ইবন কাসীর আল্লাহ যাদের হিদায়াত দেন তাদের জন্য পথ খোলা রাখেন। মুসলিমের বর্ণনা এই আয়াতের নাম না নিলেও দেখায়, সব সাক্ষী কথা বলার পরও এক বান্দা তর্ক চালিয়ে যাচ্ছে। আয়াত পাঠকের সামনে একটা সহজ প্রশ্ন রেখে যায়। তার জন্যই বলা কোনো দৃষ্টান্তের সামনে দাঁড়িয়ে আপনি আগে কী খোঁজেন, পাল্টা জবাব, নাকি দৃষ্টান্তটি আপনার কাছে যা চায় তা?"
+          }
+        ]
+      }
+    ]
+  },
   "18:55": {
     "sections": [
       {

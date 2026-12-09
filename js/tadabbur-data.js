@@ -47613,6 +47613,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Means are given to be used. Choose the road in front of you, take it up with diligence, and remember that both the road and the strength to walk it came from Allah.",
     "lessonBn": "উপায় দেওয়া হয় কাজে লাগানোর জন্য। সামনের পথটা বেছে নিন, পরিশ্রম দিয়ে তা ধরে চলুন, আর মনে রাখুন পথ আর পথে চলার শক্তি দুটোই আল্লাহর দান।"
+  },
+  "18:54": {
+    "reflectionEn": "The verses before this have shown the Day: rows before the Lord, the record laid open, the Fire in sight. Then the surah turns back to the Book in your hands. Every kind of likeness is set out in it, turned this way and that, so that no one could say it was never made plain. One line names what stands in the way: man is, of all things, the most given to argument. The trouble it names is not a lack of light. It is the habit of meeting light with a reply. When a verse reaches me and asks something, how quickly do I find a reason why it is not meant for me? And how often have I argued where I was only asked to act?",
+    "reflectionBn": "এর আগের আয়াতগুলো খোদ সেই দিনটাকে চোখের সামনে এনেছে: রবের সামনে সারি বাঁধা মানুষ, খুলে রাখা আমলনামা, চোখের সামনে আগুন। তারপর সূরা ফিরে আসে সেই কিতাবের দিকে, যা এখন আপনার হাতে। এতে সব রকমের দৃষ্টান্ত সাজানো হয়েছে, নানা দিক থেকে ঘুরিয়ে ফিরিয়ে, যাতে কেউ বলতে না পারে যে কথাটা পরিষ্কার করে বলা হয়নি। তবু একটা বাক্য জানিয়ে দেয়, পথ আটকে আছে কীসে: মানুষ সব কিছুর চেয়ে বেশি তর্কপ্রিয়। সমস্যা আলোর অভাব নয়। সমস্যা হলো আলোর সামনে দাঁড়িয়ে পাল্টা জবাব খোঁজার অভ্যাস। কোনো আয়াত যখন আমার কাছে পৌঁছে আমার কাছে কিছু চায়, আমি কত তাড়াতাড়ি যুক্তি বের করে ফেলি যে এটা আমার জন্য নয়? আর যেখানে শুধু কাজটা করতে বলা হয়েছিল, সেখানে আমি কতবার তর্ক করেছি?",
+    "pointsEn": [
+      "Which reminder from the Qur'an have I heard so often that I now meet it with a ready answer instead of a response?",
+      "When someone urges me toward a good deed, is my first word a step toward it or an explanation of why not now?",
+      "In my last real argument, was I trying to reach the truth, or to stay exactly where I already stood?",
+      "Which of the Qur'an's likenesses, the ruined garden or the rain that greens the earth and then dries, have I read as a story about others rather than a mirror held up to me?",
+      "Is there a matter on which I would rather win the discussion than be guided?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন উপদেশটা আমি এত বার শুনেছি যে এখন তাতে সাড়া না দিয়ে একটা তৈরি জবাব দিয়ে দিই?",
+      "কেউ যখন আমাকে কোনো নেক কাজের দিকে ডাকে, আমার মুখের প্রথম কথাটা কি সেদিকে এক পা এগোনো, নাকি এখন কেন নয় তার ব্যাখ্যা?",
+      "শেষবার যখন সত্যিকারের তর্কে জড়িয়েছি, আমি কি সত্যে পৌঁছাতে চাইছিলাম, নাকি যেখানে ছিলাম সেখানেই থেকে যেতে?",
+      "কুরআনের কোন দৃষ্টান্তটা, যেমন উজাড় হয়ে যাওয়া বাগান কিংবা যে বৃষ্টি মাটিকে সবুজ করে আবার শুকিয়ে দেয়, আমি অন্যদের কাহিনি বলে পড়েছি, নিজের আয়না হিসেবে নয়?",
+      "এমন কোনো বিষয় কি আছে, যেখানে হিদায়াত পাওয়ার চেয়ে তর্কে জেতাই আমার কাছে বেশি প্রিয়?"
+    ],
+    "lessonEn": "The Qur'an has made its case in every form. When it reaches you, meet it with surrender rather than argument; a ready reply is no substitute for the deed.",
+    "lessonBn": "কুরআন সব রকমভাবে তার কথা বুঝিয়ে দিয়েছে। তা যখন আপনার কাছে পৌঁছায়, তর্ক নয়, আত্মসমর্পণ দিয়ে তাকে গ্রহণ করুন। তৈরি জবাব কখনো আমলের জায়গা নিতে পারে না।"
   }
 };
 
