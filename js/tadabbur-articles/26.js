@@ -2759,6 +2759,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words Spent on Time",
+          "bn": "সময়ের জন্য তিনটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-jumi'a s-saharatu li-miqati yawmin ma'lum: so the magicians were gathered for the appointment of a known day. The verse stands between a piece of advice and a public summons. Just before it, the chiefs tell Pharaoh that his musterers will bring him every learned, skilled magician (26:37); just after it, the people are asked whether they will assemble (26:39). The opening 'so' turns advice into fact. As-Sa'di supplies the step in between: Pharaoh acted on their counsel, sent men into the cities to collect the magicians, and put real effort into the task.",
+            "bn": "ফাজুমি'আস সাহারাতু লিমীকাতি ইয়াওমিম মা'লূম: অতঃপর যাদুকরদের জড়ো করা হলো এক সুবিদিত দিনের নির্ধারিত সময়ের জন্য। আয়াতটির এক পাশে পরামর্শ, অন্য পাশে জনতার প্রতি ডাক। ঠিক আগে প্রধানরা ফেরাউনকে বলে, তার লোকেরা প্রত্যেক অভিজ্ঞ, দক্ষ যাদুকরকে এনে হাজির করবে (২৬:৩৭)। ঠিক পরে লোকদের জিজ্ঞেস করা হয়, তোমরা কি জড়ো হবে (২৬:৩৯)। শুরুর 'ফা', অর্থাৎ 'অতঃপর', পরামর্শকে ঘটনায় পরিণত করে। মাঝের ধাপটা সা'দী জুড়ে দেন: ফেরাউন তাদের পরামর্শমতো কাজ করল, যাদুকরদের জড়ো করতে নগরে নগরে লোক পাঠাল, আর এ কাজে প্রাণপণ চেষ্টা চালাল।"
+          },
+          {
+            "en": "The verse has five words in Arabic, and three of them are about time: miqat, the appointed time; yawm, a day; and ma'lum, known. It names no count of magicians, no city they came from and no road they travelled. Those details, where the commentators give them, belong to the verses around it, 26:36 and 26:40, and are taken up there. Here the Qur'an spends its words on the clock. Whatever else the story holds, this verse wants the reader to notice that a date had been fixed before anyone arrived.",
+            "bn": "আরবিতে আয়াতটি পাঁচটি শব্দের, আর তার তিনটিই সময় নিয়ে: মীকাত, অর্থাৎ নির্ধারিত সময়; ইয়াওম, দিন; আর মা'লূম, সুবিদিত। যাদুকর কতজন ছিল, কোন নগর থেকে এল, কোন পথ ধরে এল, আয়াত তার কিছুই বলে না। তাফসীরকারেরা এসব খুঁটিনাটি যেখানে দেন, সেগুলো আশপাশের আয়াতের প্রসঙ্গ, ২৬:৩৬ ও ২৬:৪০, আর সেখানেই সেগুলোর আলোচনা। এখানে কুরআন তার শব্দ খরচ করছে ঘড়ির পেছনে। কাহিনিতে আর যা-ই থাকুক, এ আয়াত চায় পাঠক লক্ষ করুক: কেউ এসে পৌঁছানোর আগেই একটা তারিখ ঠিক হয়ে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Did the Gathering",
+          "bn": "জড়ো করল কারা"
+        },
+        "p": [
+          {
+            "en": "Jumi'a is passive: they were gathered, and the verse does not say by whom. At-Tabari fills the gap at once. The ones who gathered them, he writes, were the musterers whom Pharaoh had sent out to round up the magicians. On this reading the passive simply leaves out the people who did the legwork, since the previous verses had already sent them on their way. The verb's hidden subject is a band of officials, and behind them stands the king who dispatched them and waited for what they would bring.",
+            "bn": "জুমি'আ ক্রিয়াটি কর্মবাচ্যে: তাদের জড়ো করা হলো, কিন্তু কে করল, আয়াত তা বলে না। তাবারী সঙ্গে সঙ্গে ফাঁকটা পূরণ করেন। তাঁর ভাষায়, যাদুকরদের জড়ো করেছিল সেই হাশিররা, যাদুকর সংগ্রহের জন্য ফেরাউন যাদের পাঠিয়েছিল। এ পাঠে কর্মবাচ্য শুধু খেটেখুটে কাজটা যারা করেছে তাদের নাম বাদ দেয়, কারণ আগের আয়াতগুলো তাদের আগেই রওনা করিয়ে দিয়েছে। ক্রিয়ার আড়ালের কর্তা একদল কর্মচারী। আর তাদের পেছনে সেই রাজা, যে তাদের পাঠিয়ে অপেক্ষা করছিল তারা কাদের নিয়ে ফেরে।"
+          },
+          {
+            "en": "As-Sa'di looks past the officials to a purpose they did not hold. This, he writes, was of Allah's lutf, His gentle kindness: that He show His servants the falsity of what Pharaoh had dressed up, the claim that what Musa (AS) brought was magic. So He moved the chiefs to call together the people skilled in magic, so that the meeting would be held before a vast crowd, the truth would appear over falsehood, and the people of knowledge and of the craft would themselves confess that what Musa brought was sound and was no magic.",
+            "bn": "সা'দী কর্মচারীদের ছাড়িয়ে এমন এক উদ্দেশ্যের দিকে তাকান, যা তাদের মাথায় ছিল না। তিনি বলেন, এ ছিল আল্লাহর লুতফ, তাঁর কোমল অনুগ্রহ। মূসা (আঃ) যা এনেছেন তা যাদু, ফেরাউন এই কথাটা সাজিয়ে-গুছিয়ে চালু করেছিল। আল্লাহ তাঁর বান্দাদের সে দাবির অসারতা দেখাতে চাইলেন। তাই তিনি প্রধানদের দিয়ে যাদুবিদ্যায় দক্ষ লোকদের জড়ো করালেন, যাতে বিশাল জনতার সামনে মজলিস বসে, সত্য মিথ্যার উপর প্রকাশ পায়, আর জ্ঞানী ও এই পেশার লোকেরা নিজেরাই স্বীকার করে যে মূসা যা এনেছেন তা সত্য, যাদু নয়।"
+          },
+          {
+            "en": "The two readings do not compete. At-Tabari answers who carried out the order; as-Sa'di answers what the order was made to serve. Pharaoh, in as-Sa'di's words, strove at the task and took it seriously, and all of that effort went into building the setting where his own claim would fail. The passive verb leaves room for both hands. People did the gathering that the text describes, and the purpose that came out of it was not theirs to choose.",
+            "bn": "দুটি পাঠ পরস্পরবিরোধী নয়। হুকুমটা কারা পালন করেছিল, তাবারী সে প্রশ্নের জবাব দেন। সেই হুকুম আসলে কোন উদ্দেশ্য পূরণ করল, সা'দী জবাব দেন সে প্রশ্নের। সা'দীর ভাষায় ফেরাউন এ কাজে খুব খেটেছিল, একে গুরুত্ব দিয়েছিল। আর সেই খাটুনির পুরোটাই গেল এমন এক মঞ্চ তৈরিতে, যেখানে তার নিজের দাবিই ধসে পড়বে। কর্মবাচ্যের ক্রিয়ায় দুই হাতেরই জায়গা আছে। জড়ো করার কাজটা করেছে মানুষ, কিন্তু তা থেকে যে উদ্দেশ্য পূরণ হলো, তা বেছে নেওয়ার এখতিয়ার তাদের ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Hour Within a Day",
+          "bn": "দিনের ভেতরের একটি প্রহর"
+        },
+        "p": [
+          {
+            "en": "Li-miqati yawmin: for the appointed time of a day. At-Tabari glosses miqat as waqt, a time, and reads the phrase as the time of a known day. He then names both. The day is the Day of Adornment, yawm az-zina, and the time within it is the one Ta-Ha gives, that the people be assembled at forenoon (20:59). Al-Muyassar puts it the same way: a known time was fixed for them, the forenoon of the Day of Adornment. The verse sets an hour inside a day, not merely a date on a calendar.",
+            "bn": "লিমীকাতি ইয়াওমিন: একটি দিনের নির্ধারিত সময়ের জন্য। তাবারী মীকাতের অর্থ করেন ওয়াক্ত, অর্থাৎ সময়, আর পুরো কথাটাকে পড়েন এক সুবিদিত দিনের একটি সময় হিসেবে। তারপর দুটোরই নাম বলেন। দিনটি ইয়াওমুয যীনাহ, সাজসজ্জার দিন। আর তার ভেতরের সময়টা সেটাই, যা সূরা ত্বা-হা বলে দিয়েছে: লোকজনকে জড়ো করা হবে পূর্বাহ্ণে (২০:৫৯)। মুয়াসসারও একই কথা বলে: তাদের জন্য একটি সুবিদিত সময় নির্ধারণ করা হলো, আর তা সাজসজ্জার দিনের পূর্বাহ্ণ। আয়াতটি তাই শুধু পঞ্জিকার একটা তারিখ নয়, দিনের ভেতরের একটি প্রহর ঠিক করে দেয়।"
+          },
+          {
+            "en": "Al-Baghawi agrees on the name: it was the Day of Adornment. He then adds a report introduced with ruwiya, 'it is narrated', from Ibn 'Abbas (RA), placing that day within the week and the year. He gives no chain for it here and builds nothing on it, and neither do we. What the commentaries consulted for this verse share is the name of the day and, in at-Tabari and al-Muyassar, its hour. Beyond that, the Qur'an's own word is enough for the reader: the day was ma'lum, known.",
+            "bn": "বাগাভীও নামটিতে একমত: সেটি ছিল সাজসজ্জার দিন। এরপর তিনি রুউইয়া, অর্থাৎ 'বর্ণিত আছে' বলে ইবন আব্বাস (রাঃ)-এর সূত্রে একটি বর্ণনা আনেন, যা জানায় দিনটি সপ্তাহ আর বছরের হিসাবে কোথায় পড়েছিল। এখানে তিনি এর কোনো সনদ দেন না, এর উপর কিছু দাঁড়ও করান না, আমরাও করব না। এ আয়াতের জন্য দেখা তাফসীরগুলোতে মিল দিনটির নামে, আর তাবারী ও মুয়াসসারে তার প্রহরেও। এর বাইরে পাঠকের জন্য কুরআনের নিজের শব্দই যথেষ্ট: দিনটি ছিল মা'লূম, সুবিদিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Appointment Was It",
+          "bn": "সময়টা ঠিক করেছিল কে"
+        },
+        "p": [
+          {
+            "en": "Who fixed the time? The two commentators answer differently. At-Tabari: it was the time Pharaoh appointed with Musa (AS) for meeting him. As-Sa'di: it was the day Musa had appointed for them. Both use the same Arabic verb, wa'ada, to make an appointment with someone, and each gives it a different subject. On at-Tabari's reading the king set the date and the prophet was summoned to it; on as-Sa'di's, the prophet named the day and the court came to it.",
+            "bn": "সময়টা ঠিক করেছিল কে? দুই তাফসীরকারের উত্তর দুই রকম। তাবারীর মতে, এটি সেই সময়, যখন মূসা (আঃ)-এর সঙ্গে সাক্ষাতের জন্য ফেরাউন তাঁর সঙ্গে ওয়াদা করেছিল। সা'দীর মতে, এটি সেই দিন, যার ওয়াদা মূসা তাদের সঙ্গে করেছিলেন। দুজনেই একই আরবি ক্রিয়া ব্যবহার করেন, ওয়া'আদা, অর্থাৎ কারও সঙ্গে সাক্ষাতের সময় ঠিক করা, কিন্তু কর্তা বসান আলাদা। তাবারীর পাঠে রাজা তারিখ ঠিক করল আর নবীকে সেখানে ডাকা হলো। সা'দীর পাঠে নবী দিনের নাম বললেন আর দরবার সেদিন হাজির হলো।"
+          },
+          {
+            "en": "Surah Ta-Ha tells how the appointment was made (20:58 and 20:59), and the reader can turn there for the exchange itself. This article leaves the difference where the two commentators leave it, with both names and no ruling between them. What they share matters more for this verse. On both readings the day was fixed in advance, set between the two sides and known to everyone. Neither party could later say it had been taken by surprise, or that the contest had been sprung on it in secret.",
+            "bn": "সময় ঠিক করার ঘটনাটি সূরা ত্বা-হা বলেছে (২০:৫৮ ও ২০:৫৯), কথোপকথনটা পড়তে চাইলে পাঠক সেখানে যেতে পারেন। দুই তাফসীরকার মতভেদটা যেখানে রেখেছেন, এ প্রবন্ধও সেখানেই রাখছে: দুজনের নামসহ, কারও পক্ষে রায় না দিয়ে। এ আয়াতের জন্য বেশি জরুরি তাঁদের মিলের জায়গাটা। দুই পাঠেই দিনটা আগে থেকে ঠিক করা, দুই পক্ষের মধ্যে নির্ধারিত, আর সবার জানা। পরে কোনো পক্ষই বলতে পারত না যে তাকে অপ্রস্তুত অবস্থায় ধরা হয়েছে, কিংবা গোপনে হঠাৎ প্রতিযোগিতা চাপিয়ে দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Day Kept Free of Work",
+          "bn": "কাজকর্ম থেকে ছুটির দিন"
+        },
+        "p": [
+          {
+            "en": "What kind of day was it? Al-Muyassar describes the Day of Adornment as the day on which people were free of their work, came together and dressed up, and it adds that the time was set for the meeting with Musa (AS). As-Sa'di gives the same feature in fewer words: the day on which they were free of their occupations. Neither commentary says more about the festival itself, and nothing in the verse asks us to. What matters is the kind of day it was: a public holiday, when people had time to watch.",
+            "bn": "দিনটা কেমন ছিল? মুয়াসসার সাজসজ্জার দিনের বর্ণনা দেয় এভাবে: সেদিন মানুষ কাজকর্ম থেকে অবসর পেত, একত্র হতো, সাজগোজ করত। সঙ্গে বলে, সময়টা ঠিক হয়েছিল মূসা (আঃ)-এর সঙ্গে সাক্ষাতের জন্য। সা'দী একই বৈশিষ্ট্য বলেন আরও অল্প কথায়: সেই দিন, যেদিন তারা কাজকর্ম থেকে অবসর পেত। উৎসবটি নিয়ে এর বেশি কিছু এ দুই তাফসীরে নেই, আর আয়াতও আমাদের তা খুঁজতে বলে না। জরুরি হলো দিনটার ধরন: সর্বজনীন ছুটির দিন, যখন দেখার মতো সময় মানুষের হাতে ছিল।"
+          },
+          {
+            "en": "Put the pieces together and the contest is set on a holiday, at forenoon, in full daylight, with a whole town at leisure. Whoever named the day, the effect is the same: nothing would happen in a corner. The next verse turns to the crowd (26:39), and al-Muyassar says the people were urged to come in the hope that victory would go to the magicians. That hope belongs to 26:40. For this verse it is enough to see that a claim about a prophet was going to be tested where everyone could see it.",
+            "bn": "টুকরোগুলো জোড়া দিলে ছবিটা দাঁড়ায় এমন: প্রতিযোগিতা হবে ছুটির দিনে, পূর্বাহ্ণে, দিনের পূর্ণ আলোয়, যখন গোটা শহর অবসরে। দিনের নাম যে-ই বলে থাকুক, ফল একই: কিছুই আড়ালে ঘটবে না। পরের আয়াত ফেরে জনতার দিকে (২৬:৩৯)। মুয়াসসার বলে, লোকদের আসতে উৎসাহ দেওয়া হয়েছিল এই আশায় যে জয় যাদুকরদের হবে। সেই আশার আলোচনা ২৬:৪০-এর। এ আয়াতের জন্য এটুকু দেখাই যথেষ্ট যে এক নবী সম্পর্কে একটি দাবি এমন জায়গায় পরখ হতে যাচ্ছিল, যেখানে সবাই তা দেখতে পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Argument to Deed",
+          "bn": "তর্ক থেকে কাজে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens his comment on this passage with a phrase worth pausing on: al-munazara al-fi'liyya, the contest carried out in deeds, between Musa (AS) and al-Qibt, his name here for Pharaoh's people. Allah tells it, he notes, in three places: Surat al-A'raf, Surah Ta-Ha and this surah. The adjective invites a contrast with what came before. Earlier in this surah the exchange was in words: Pharaoh's question about the Lord of the worlds (26:23), his threat of prison (26:29), and Musa's offer of something manifest (26:30).",
+            "bn": "এ অংশের আলোচনা ইবন কাসীর শুরু করেন এমন এক শব্দবন্ধ দিয়ে, যেখানে একটু থামা দরকার: আল-মুনাযারা আল-ফি'লিয়্যা, অর্থাৎ কাজের মাধ্যমে মোকাবিলা, মূসা (আঃ) আর আল-কিবতের মধ্যে। কিবত এখানে ফেরাউনের লোকদের জন্য তাঁর ব্যবহৃত নাম। তিনি বলেন, আল্লাহ এ ঘটনা তিনটি জায়গায় বলেছেন: সূরা আরাফে, সূরা ত্বা-হায় আর এই সূরায়। ফি'লিয়্যা বিশেষণটি আগের অংশের সঙ্গে একটা তুলনার দিকে ইশারা করে। এ সূরায় এর আগে লেনদেন চলছিল কথায়: বিশ্বজগতের রব সম্পর্কে ফেরাউনের প্রশ্ন (২৬:২৩), কারাগারের হুমকি (২৬:২৯), আর মূসার স্পষ্ট কিছু হাজির করার প্রস্তাব (২৬:৩০)।"
+          },
+          {
+            "en": "Ibn Kathir's abridged English commentary, on the passage 26:38 to 26:47, adds that the incident is described here more briefly, and quotes Ta-Ha for the exchange before the throwing; Ta-Ha tells that part at length (20:64 to 20:66). The difference shows in this very verse. Where Ta-Ha gives the planning and the challenge in full, Ash-Shu'ara compresses the whole muster into five words and moves on. The argument has run out of words. From here the matter will be settled by what each side can actually do in front of the crowd.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর ২৬:৩৮ থেকে ২৬:৪৭ অংশের আলোচনায় যোগ করে, এখানে ঘটনাটি সংক্ষেপে বলা হয়েছে। নিক্ষেপের আগের কথোপকথনের জন্য সেটি সূরা ত্বা-হা থেকে উদ্ধৃতি দেয়, আর ত্বা-হা ওই অংশ বলেছে বিস্তারিতভাবে (২০:৬৪ থেকে ২০:৬৬)। পার্থক্যটা এ আয়াতেই চোখে পড়ে। পরিকল্পনা আর চ্যালেঞ্জের কথা ত্বা-হা পুরোটা বলে, আর সূরা শু'আরা গোটা জমায়েতকে পাঁচটি শব্দে গুটিয়ে এনে সামনে এগিয়ে যায়। তর্কের কথা ফুরিয়ে গেছে। এখন থেকে মীমাংসা হবে জনতার সামনে কে আসলে কী করতে পারে, তা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Faith Meets Disbelief",
+          "bn": "ঈমান আর কুফরের মুখোমুখি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir then says why the contest went as it did. Pharaoh's people wanted to put out the light of Allah with their mouths, and Allah refused anything but to complete His light, though the disbelievers dislike it. And this, he says, is the way of disbelief and faith: they never faced each other and met but faith overcame. He gives two verses: 'Rather, We dash the truth upon falsehood, and it destroys it, and thereupon it departs' (21:18), and 'Truth has come, and falsehood has departed' (17:81).",
+            "bn": "এরপর ইবন কাসীর বলেন, মোকাবিলাটা কেন এভাবে শেষ হলো। ফেরাউনের লোকেরা মুখের ফুঁয়ে আল্লাহর নূর নিভিয়ে দিতে চেয়েছিল, আর আল্লাহ তাঁর নূর পূর্ণ না করে ছাড়েননি, কাফেরদের তা যতই অপছন্দ হোক। তিনি বলেন, কুফর আর ঈমানের ধারাই এই: এরা যখনই মুখোমুখি হয়েছে, ঈমান জিতেছে। প্রমাণ হিসেবে তিনি দুটি আয়াত আনেন: 'বরং আমি সত্যকে মিথ্যের উপর নিক্ষেপ করি, অতঃপর তা মিথ্যের মস্তক চূর্ণ-বিচূর্ণ করে দেয়, তৎক্ষণাৎ মিথ্যে নিশ্চিহ্ন হয়ে যায়' (২১:১৮), আর 'সত্য এসে গেছে আর মিথ্যা বিলুপ্ত হয়েছে' (১৭:৮১)।"
+          },
+          {
+            "en": "As-Sa'di and Ibn Kathir reach the same scene from two sides. As-Sa'di names the purpose: that the truth appear over falsehood, and that the experts themselves confess what Musa (AS) brought was no magic. Ibn Kathir names the pattern that purpose belongs to. Neither says the magicians knew any of this when they arrived. Before the throwing they will bargain with Pharaoh for a reward, and he will promise them a place near him (26:42). The verse gathers men who expect a fee; what happens to them is told at 26:46.",
+            "bn": "সা'দী আর ইবন কাসীর একই দৃশ্যে পৌঁছান দুই দিক থেকে। সা'দী উদ্দেশ্যটা বলেন: সত্য যেন মিথ্যার উপর প্রকাশ পায়, আর বিশেষজ্ঞরা নিজেরাই স্বীকার করে যে মূসা (আঃ) যা এনেছেন তা যাদু নয়। ইবন কাসীর বলেন সেই ধারার কথা, যার অংশ এই উদ্দেশ্য। যাদুকররা আসার সময় এসবের কিছু জানত, এমন কথা তাঁদের কেউ বলেন না। নিক্ষেপের আগে তারা ফেরাউনের সঙ্গে পুরস্কার নিয়ে দর-কষাকষি করবে, আর সে তাদের নিজের কাছের লোক বানানোর প্রতিশ্রুতি দেবে (২৬:৪২)। আয়াতটি জড়ো করে পারিশ্রমিকের আশায় আসা লোকদের। তাদের শেষে কী ঘটল, তা আছে ২৬:৪৬-এ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Story That Arms No One",
+          "bn": "এ কাহিনি কাউকে অস্ত্র দেয় না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what Pharaoh's court did in one story: it gathered magicians for a contest meant to discredit a prophet. It licenses nothing against any person or community living today. Ibn Kathir's word al-Qibt is his name for Pharaoh's people in this account, and it gives no warrant against any living person or community. The magicians gathered here as the court's instruments are the same men who fall down in prostration at 26:46.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটিমাত্র কাহিনিতে ফেরাউনের দরবারের কাজের বর্ণনা দেয়: এক নবীকে মিথ্যা প্রমাণ করার উদ্দেশ্যে সাজানো প্রতিযোগিতার জন্য দরবার যাদুকরদের জড়ো করেছিল। আজ বেঁচে থাকা কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। ইবন কাসীরের ব্যবহৃত 'আল-কিবত' শব্দটি এ কাহিনিতে ফেরাউনের লোকদের নাম। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এতে কোনো ছাড়পত্র নেই। দরবারের হাতিয়ার হয়ে যে যাদুকররা এখানে জড়ো হয়েছিল, তারাই ২৬:৪৬-এ সিজদায় লুটিয়ে পড়ে।"
+          },
+          {
+            "en": "A note on sources. None of the commentaries consulted for this verse attaches a hadith to it, and none gives a cause of revelation; the verse is part of a narrative, and its setting is the story itself. Al-Baghawi's report from Ibn 'Abbas (RA) is relayed with 'it is narrated', and it stays at the edge of this reading. What remains is the text and what the commentators drew from it: a known day, a fixed hour, and a gathering whose purpose was larger than the people who arranged it.",
+            "bn": "উৎস নিয়ে একটি কথা। এ আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করে না, আর কোনোটিই শানে নুযূল দেয় না। আয়াতটি একটি কাহিনির অংশ, আর তার প্রেক্ষাপট কাহিনিটিই। ইবন আব্বাস (রাঃ)-এর সূত্রে বাগাভীর বর্ণনাটি এসেছে 'বর্ণিত আছে' বলে, তাই তা এই পাঠের কিনারায় থাকে। বাকি থাকে পাঠ্য আর তা থেকে তাফসীরকারদের নেওয়া শিক্ষা: একটি সুবিদিত দিন, একটি নির্ধারিত প্রহর, আর এমন এক জমায়েত, যার উদ্দেশ্য আয়োজকদের চেয়ে অনেক বড় ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gathered for Another Known Day",
+          "bn": "আরেক সুবিদিত দিনের জমায়েত"
+        },
+        "p": [
+          {
+            "en": "The wording of this verse returns later in the Qur'an. In 56:49 and 56:50 the Prophet ﷺ is told to say that the former and later peoples 'are to be gathered together for the appointment of a known Day'. The Arabic there is miqati yawmin ma'lum, the same three words as here with a different preposition before them, and the word for gathered, majmu'un, comes from the same root as jumi'a. None of the commentaries consulted for 26:38 draws this link. We offer it as an observation on the wording, not as their explanation.",
+            "bn": "এ আয়াতের শব্দগুলো কুরআনে পরে আবার ফিরে আসে। ৫৬:৪৯ ও ৫৬:৫০ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছে, পূর্ববর্তী ও পরবর্তী সবাইকে 'একত্রিত করা হবে একটা নির্ধারিত দিনে যা (আল্লাহর) জানা আছে'। আরবিতে সেখানেও মীকাতি ইয়াওমিন মা'লূম, এখানকার সেই তিনটি শব্দই, শুধু আগের অব্যয়টি আলাদা। আর 'একত্রিত' বোঝাতে যে শব্দ, মাজমূ'ঊন, তা জুমি'আর ধাতু থেকেই এসেছে। ২৬:৩৮-এর জন্য দেখা তাফসীরগুলোর কোনোটিই এ যোগসূত্র টানে না। আমরা এটি শব্দচয়ন নিয়ে একটি পর্যবেক্ষণ হিসেবে রাখছি, তাঁদের ব্যাখ্যা হিসেবে নয়।"
+          },
+          {
+            "en": "Read side by side, the two verses make a quiet point. The magicians came to their known day hoping to win and be paid (26:41), and nothing in the verse suggests they foresaw what that morning would ask of them. The day in al-Waqi'a is known in the same sense: fixed in advance, and waiting for everyone summoned to it. A reader who has watched the court gather the experts and call the crowd may ask what they are arranging for that other appointment, and whether it is anything more than a stage.",
+            "bn": "দুটি আয়াত পাশাপাশি রাখলে একটা নিঃশব্দ কথা বেরিয়ে আসে। যাদুকররা তাদের সুবিদিত দিনে এসেছিল জেতার আর পারিশ্রমিক পাওয়ার আশায় (২৬:৪১)। সেই সকাল তাদের কাছে কী দাবি করবে, তারা তা আগে আঁচ করেছিল, আয়াতে এমন কোনো ইঙ্গিত নেই। সূরা ওয়াকি'আর দিনটিও একই অর্থে সুবিদিত: আগে থেকে নির্ধারিত, আর যাদের ডাকা হবে তাদের সবার জন্য অপেক্ষমাণ। দরবার কীভাবে বিশেষজ্ঞদের জড়ো করল আর জনতাকে ডাকল, তা যে পাঠক দেখেছেন, তিনি নিজেকে জিজ্ঞেস করতে পারেন: সেই অন্য সাক্ষাতের জন্য আমি কী সাজাচ্ছি? সেটা কি শুধু একটা মঞ্চ, নাকি তার চেয়ে বেশি কিছু?"
+          }
+        ]
+      }
+    ]
+  },
   "26:40": {
     "sections": [
       {

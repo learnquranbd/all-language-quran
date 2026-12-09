@@ -49931,6 +49931,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep your worship free of any rival to Allah, never touch a life He made sacred, and guard your chastity, for what you refuse marks you as His servant.",
     "lessonBn": "ইবাদতে আল্লাহর কোনো শরিক রাখবেন না, তিনি যে প্রাণকে হারাম করেছেন তাতে হাত দেবেন না, আর নিজের চরিত্র হেফাজত করুন। কারণ আপনি কী প্রত্যাখ্যান করেন, তা থেকেই চেনা যায় আপনি তাঁর বান্দা।"
+  },
+  "26:38": {
+    "reflectionEn": "Five short words, and three of them are about time. The magicians were gathered for the appointment of a known day: fixed beforehand, on a festival morning when the whole town was free to come and watch. Pharaoh's court meant it as the day a prophet would be exposed as a trickster. It gathered the experts and summoned the crowd, yet it could not choose the outcome. A day set aside to bury the truth became the day everyone saw it. Some days in my own life are fixed like that, and no excuse will move them. And one known day waits for all of us. Am I getting ready for it, or only arranging the stage?",
+    "reflectionBn": "পাঁচটি ছোট শব্দ, তার তিনটিই সময় নিয়ে। যাদুকরদের জড়ো করা হলো এক সুবিদিত দিনের নির্ধারিত সময়ে। দিনটা আগে থেকেই ঠিক করা, উৎসবের দিনের পূর্বাহ্ণ, যখন গোটা শহর ছুটিতে আর দেখতে আসার অবসর সবার। ফেরাউনের দরবার ভেবেছিল, এদিনই এক নবীকে ভেলকিবাজ বলে প্রমাণ করা যাবে। দরবার ওস্তাদদের জড়ো করল, জনতাকে ডাকল, কিন্তু ফলাফলটা বেছে নেওয়ার ক্ষমতা তার ছিল না। সত্যকে কবর দেওয়ার জন্য যে দিন ঠিক হয়েছিল, সেদিনই সবাই সত্যকে চোখের সামনে দেখল। আমার জীবনেও কিছু দিন এভাবে আগে থেকে ঠিক করা, কোনো অজুহাতে সেগুলো সরে না। আর একটি সুবিদিত দিন অপেক্ষা করছে আমাদের সবার জন্য। আমি কি সেদিনের প্রস্তুতি নিচ্ছি, নাকি শুধু মঞ্চ সাজাচ্ছি?",
+    "pointsEn": [
+      "When a truth I dislike is put in front of me, do I first ask whether it is true, or how I can make it lose?",
+      "Which appointments in my life are already fixed, and am I preparing for them or hoping they will somehow move?",
+      "Have I ever gathered opinions or experts only to confirm what I had already decided?",
+      "Would the things I hold to survive being tested in daylight, before everyone, on a day announced in advance?",
+      "If a day of reckoning is as fixed as that festival morning, what will I do this week to be ready for it?"
+    ],
+    "pointsBn": [
+      "অপছন্দের কোনো সত্য সামনে এলে আমি কি আগে জিজ্ঞেস করি এটা সত্য কি না, নাকি ভাবি কীভাবে একে হারানো যায়?",
+      "আমার জীবনে কোন কোন দিন আগে থেকেই ঠিক হয়ে আছে? আমি কি সেগুলোর জন্য প্রস্তুত হচ্ছি, নাকি আশা করছি কোনোভাবে সেগুলো সরে যাবে?",
+      "যা আগেই ঠিক করে ফেলেছি, শুধু সেটাকে পাকা করতে কি কখনো লোকের মত বা বিশেষজ্ঞ জড়ো করেছি?",
+      "আগে থেকে ঘোষিত কোনো দিনে, দিনের আলোয়, সবার সামনে পরখ করা হলে আমি যা আঁকড়ে আছি তা কি টিকবে?",
+      "হিসাবের দিন যদি সেই উৎসবের সকালের মতোই নির্ধারিত হয়, তবে তার জন্য তৈরি হতে এ সপ্তাহে আমি কী করব?"
+    ],
+    "lessonEn": "Fixed days arrive whether we are ready or not; prepare for them honestly, and never gather experts or crowds to defeat a truth you have not first weighed.",
+    "lessonBn": "নির্ধারিত দিন আসবেই, আমরা তৈরি থাকি বা না থাকি। সৎভাবে তার প্রস্তুতি নিন, আর যে সত্যকে আগে মেপে দেখেননি, তাকে হারাতে বিশেষজ্ঞ বা জনতা জড়ো করবেন না।"
   }
 };
 
