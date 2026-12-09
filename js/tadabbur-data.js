@@ -44259,6 +44259,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your spouse was made for rest; when you pray for a child, ask for soundness of body, faith and mind, and stay grateful after the weight lifts.",
     "lessonBn": "জীবনসঙ্গীকে বানানো হয়েছে শান্তির জন্য। সন্তানের জন্য দোয়া করলে শরীর, দ্বীন ও বুদ্ধি তিনটিরই সুস্থতা চান, আর ভার নেমে যাওয়ার পরও শোকরগুজার থাকুন।"
+  },
+  "7:194": {
+    "reflectionEn": "For one moment the verse accepts the worshippers' own claim. Very well: you call on them, so call on them now, and let them answer you, if you are telling the truth. Before the dare it says what they really are: servants like you, owned as you are owned, made as you were made. A servant cannot be the right address for what only a master can give. The test is plain and anyone can run it: the one worth calling is the one who hears the call and answers it. So I can put the same test to my own calls. When I am frightened or in need, where do my words actually go first, and has anything there ever answered them?",
+    "reflectionBn": "এক মুহূর্তের জন্য আয়াতটি মুশরিকদের দাবিটাই মেনে নেয়। বেশ, তোমরা তো তাদের ডাকো, তাহলে এখনই ডাকো, আর তারা তোমাদের ডাকে সাড়া দিক, যদি তোমরা সত্যবাদী হও। চ্যালেঞ্জ ছোড়ার আগে আয়াত জানিয়ে দেয় তারা আসলে কী: তোমাদেরই মতো বান্দা। তোমরা যেমন আল্লাহর মালিকানায়, তারাও তেমনি। তোমরা যেমন সৃষ্ট, তারাও তেমনি। যা কেবল মালিক দিতে পারেন, তা চাওয়ার ঠিকানা কোনো বান্দা হতে পারে না। পরীক্ষাটা সহজ, যে কেউ করে দেখতে পারে: ডাকার যোগ্য তিনিই, যিনি ডাক শোনেন এবং সাড়া দেন। একই পরীক্ষা আমি নিজের ডাকগুলোর উপরও চালাতে পারি। ভয়ে বা অভাবে পড়লে আমার কথাগুলো আগে কোথায় যায়? আর সেখান থেকে কখনো কি কোনো সাড়া এসেছে?",
+    "pointsEn": [
+      "When I am in real need, whose name reaches my lips first, and is it someone owned and made just as I am?",
+      "What have I been asking of people, plans or things that only the One who hears and gives can actually provide?",
+      "If I put this verse's test to the thing I lean on most, called on it and waited for an answer, what would I honestly find?",
+      "Do I turn to Allah only after everything else has failed to answer, or do I begin with Him?",
+      "My Lord has said, call on Me and I will answer you; when did I last take Him at His word and wait?"
+    ],
+    "pointsBn": [
+      "সত্যিকারের প্রয়োজনে পড়লে কার নাম আগে আমার মুখে আসে? সে কি আমারই মতো অন্যের মালিকানায়, আমারই মতো সৃষ্ট নয়?",
+      "যা কেবল সেই সত্তা দিতে পারেন যিনি শোনেন ও দেন, তেমন কী আমি মানুষ, পরিকল্পনা বা জিনিসপত্রের কাছে চেয়ে বসে আছি?",
+      "যার উপর আমি সবচেয়ে বেশি ভরসা করি, এ আয়াতের পরীক্ষাটা যদি তার উপর চালাই, তাকে ডেকে সাড়ার অপেক্ষা করি, সত্যি বলতে কী পাব?",
+      "সবকিছু সাড়া দিতে ব্যর্থ হওয়ার পরই কি আমি আল্লাহর দিকে ফিরি, নাকি শুরুটাই তাঁকে দিয়ে করি?",
+      "আমার রব বলেছেন, আমাকে ডাকো, আমি সাড়া দেব। শেষ কবে আমি তাঁর কথায় আস্থা রেখে তাঁকে ডেকেছি আর অপেক্ষা করেছি?"
+    ],
+    "lessonEn": "Whatever is called on besides Allah is a servant owned like you; let the test of an answered call show where your asking belongs, and take it to Him first.",
+    "lessonBn": "আল্লাহ ছাড়া যাকেই ডাকা হয়, সে আপনারই মতো মালিকানাধীন এক বান্দা। কোন ডাকে সাড়া মেলে, সেই পরীক্ষাই দেখিয়ে দিক আপনার চাওয়ার আসল ঠিকানা, আর চাওয়াটা আগে তাঁর কাছেই নিন।"
   }
 };
 

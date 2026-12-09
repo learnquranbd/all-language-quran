@@ -15527,6 +15527,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:194": {
+    "sections": [
+      {
+        "h": {
+          "en": "Now Addressed as You",
+          "bn": "এবার সরাসরি 'তোমরা' বলে"
+        },
+        "p": [
+          {
+            "en": "From 7:191 the verses have spoken about the idol-worshippers in the third person: do they associate with Allah what creates nothing, and what can help neither them nor itself? With 7:194 the verse speaks to them, and every pronoun in it is you: tad'una, amthalukum, fa-d'uhum, lakum, kuntum. At-Tabari reads it as Allah addressing these mushrikun who worshipped idols, rebuking them for worshipping what neither harms nor benefits them. Al-Qurtubi gives its purpose in one verb: hajjahum, He argued with them over the worship of idols.",
+            "bn": "৭:১৯১ থেকে যে আয়াতগুলো শুরু, সেগুলো এতক্ষণ মূর্তিপূজারীদের কথা বলছিল দূর থেকে, 'তারা' বলে: তারা কি আল্লাহর সঙ্গে এমন কিছু শরীক করে, যা কিছুই সৃষ্টি করে না, যা না তাদের সাহায্য করতে পারে, না নিজেকে? ৭:১৯৪-এ এসে আয়াত সরাসরি তাদের সঙ্গে কথা বলে। এর প্রতিটি সর্বনামই 'তোমরা': তাদ'ঊনা, আমসালুকুম, ফাদ'ঊহুম, লাকুম, কুনতুম। তাবারীর মতে এখানে আল্লাহ মূর্তিপূজারী এই মুশরিকদের সম্বোধন করছেন। যা তাদের কোনো ক্ষতিও করে না, উপকারও করে না, তার ইবাদত করার জন্য তিনি তাদের তিরস্কার করছেন। কুরতুবী আয়াতের উদ্দেশ্য বলেন একটিমাত্র ক্রিয়ায়: হাজ্জাহুম, মূর্তিপূজা নিয়ে তিনি তাদের সঙ্গে যুক্তিতর্কে নামলেন।"
+          },
+          {
+            "en": "Fourteen Arabic words carry two moves. The first is a description: inna lladhina tad'una min duni llahi 'ibadun amthalukum, those you call upon besides Allah are servants like you. The second is a dare built on it: fa-d'uhum fal-yastajibu lakum in kuntum sadiqin, so call upon them and let them answer you, if you are truthful. The verses around it say what the idols cannot create (7:191), cannot defend (7:192) and cannot do with feet, hands, eyes and ears (7:195). This verse keeps to narrower ground: the word servants, and the act of calling.",
+            "bn": "চৌদ্দটি আরবি শব্দে দুটি ধাপ। প্রথম ধাপে একটি বর্ণনা: ইন্নাল্লাযীনা তাদ'ঊনা মিন দূনিল্লাহি 'ইবাদুন আমসালুকুম, আল্লাহ ছাড়া যাদের তোমরা ডাকো, তারা তোমাদেরই মতো বান্দা। দ্বিতীয় ধাপে সেই বর্ণনার উপর দাঁড়ানো একটি চ্যালেঞ্জ: ফাদ'ঊহুম ফালইয়াসতাজীবূ লাকুম ইন কুনতুম সাদিকীন, তাহলে তাদের ডাকো, আর তারা তোমাদের ডাকে সাড়া দিক, যদি তোমরা সত্যবাদী হও। আশপাশের আয়াতগুলো বলে দিয়েছে মূর্তিরা কী সৃষ্টি করতে পারে না (৭:১৯১), কাকে রক্ষা করতে পারে না (৭:১৯২), আর হাত, পা, চোখ, কান দিয়ে কী করতে পারে না (৭:১৯৫)। এ আয়াতের জমিন তার চেয়ে সরু। এখানে আলোচনা দুটি জিনিস নিয়ে: 'বান্দা' শব্দটি, আর ডাকার কাজটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling That Is Worship",
+          "bn": "যে ডাক আসলে ইবাদত"
+        },
+        "p": [
+          {
+            "en": "Tad'una, you call upon. Al-Qurtubi glosses it: ta'buduna, you worship. He records a second reading under qila, it is said: you call them gods, that is, you give them that name. Al-Muyassar's paraphrase follows the first: those you worship other than Allah. At-Tabari keeps both strands in a single sentence: those you call upon, O mushrikun, as gods besides Allah, and worship, out of shirk on your part and disbelief in Allah. On each of these readings the calling is no casual summons. It is what a worshipper does toward whatever he treats as a god.",
+            "bn": "তাদ'ঊনা, তোমরা ডাকো। কুরতুবী সরাসরি এর ব্যাখ্যা দেন: তা'বুদূনা, তোমরা ইবাদত করো। 'কীলা', অর্থাৎ 'বলা হয়' শব্দে তিনি আরেকটি ব্যাখ্যাও আনেন: তোমরা তাদের ইলাহ বলে ডাকো, মানে তাদের ওই নাম দাও। মুয়াসসার প্রথম অর্থটিই নেয়: আল্লাহ ছাড়া যাদের তোমরা ইবাদত করো। তাবারী দুটো সুতোই এক বাক্যে ধরে রাখেন: হে মুশরিকরা, আল্লাহ ছাড়া যাদের তোমরা ইলাহ বলে ডাকো এবং ইবাদত করো, তোমাদের শিরক আর আল্লাহর সঙ্গে কুফরির কারণে। যে ব্যাখ্যাই নিন, এ ডাক হালকা কোনো ডাকাডাকি নয়। কাউকে ইলাহ মেনে নিয়ে উপাসক তার দিকে যা করে, এ সেই ডাক।"
+          },
+          {
+            "en": "The command fa-d'uhum, so call upon them, is read the same two ways. Ibn 'Abbas (RA), as both al-Qurtubi and al-Baghawi relay him, said it means fa'buduhum, worship them. Al-Baghawi's version runs on: worship them, and see whether they reward you or overlook you, if you are truthful that you have some benefit with them. Al-Qurtubi also gives the plainer sense: fa-tlubu minhum, ask them for benefit and harm. So the dare has two edges. Keep worshipping them and wait for a return; or put a request to them and wait for a reply.",
+            "bn": "ফাদ'ঊহুম, তাহলে তাদের ডাকো, এই আদেশটিও একই দুইভাবে পড়া হয়েছে। কুরতুবী ও বাগাভী দুজনেই ইবন আব্বাস (রাঃ)-এর কথা উদ্ধৃত করেন: এর অর্থ ফা'বুদূহুম, তাদের ইবাদত করো। বাগাভীর বর্ণনায় কথাটা আরেকটু এগোয়: তাদের ইবাদত করে দেখো, তারা তোমাদের প্রতিদান দেয়, নাকি তোমাদের এড়িয়ে যায়, যদি তোমরা সত্যবাদী হও যে তাদের কাছে তোমাদের কোনো উপকার আছে। কুরতুবী সহজ অর্থটিও দেন: ফাতলুবূ মিনহুম, তাদের কাছে উপকার আর ক্ষতি চেয়ে দেখো। ফলে চ্যালেঞ্জের দুটি দিক। হয় তাদের ইবাদত চালিয়ে যাও আর বিনিময়ের অপেক্ষা করো, নয়তো তাদের কাছে কিছু চাও আর জবাবের অপেক্ষা করো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owned Exactly as You Are",
+          "bn": "আপনাদেরই মতো মালিকানাধীন"
+        },
+        "p": [
+          {
+            "en": "'Ibadun amthalukum: servants like you. Most of the commentators fetched here read 'ibad through ownership. At-Tabari: hum amlakun li-rabbikum kama antum lahu mamalik, they are possessions of your Lord just as you are His possessions. Al-Muyassar says the same in its own words, they are owned by their Lord as you are owned by your Lord, and al-Baghawi's first gloss is mamlukatun amthalukum, owned like you. As-Sa'di draws the consequence: la farqa baynakum wa-baynahum, there is no difference between you and them, for all of you are servants of Allah, owned.",
+            "bn": "'ইবাদুন আমসালুকুম: তোমাদেরই মতো বান্দা। এখানে যে তাফসীরগুলো দেখা হয়েছে, তার বেশিরভাগ 'ইবাদ শব্দটি পড়ে মালিকানার অর্থে। তাবারী বলেন: হুম আমলাকুন লিরাব্বিকুম কামা আনতুম লাহূ মামালীক, তোমরা যেমন তোমাদের রবের মালিকানাধীন, তারাও তেমনি তাঁর মালিকানাধীন। মুয়াসসার একই কথা বলে নিজের ভাষায়: তোমরা যেমন তোমাদের রবের মালিকানায়, তারাও তাদের রবের মালিকানায়। বাগাভীর প্রথম ব্যাখ্যা: মামলূকাতুন আমসালুকুম, তোমাদের মতোই মালিকানাধীন। সা'দী এর ফল টেনে বলেন: লা ফারকা বাইনাকুম ওয়া বাইনাহুম, তোমাদের আর তাদের মাঝে কোনো তফাত নেই। তোমরা সবাই আল্লাহর বান্দা, সবাই তাঁর মালিকানায়।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same reason and adds a second quality: the idols were called 'ibad because they are mamlukatun lillahi musakhkharah, owned by Allah and subjected. Al-Baghawi records that subjection as a reading of its own, under qila: like you in taskhir, made to serve and brought low to whatever is willed of them. Then there is creation. Al-Qurtubi cites al-Hasan: the meaning is that the idols are created like you. Ibn Kathir says the same, makhluqat mithlahum, and adds that people are in fact more complete than the idols, which 7:195 goes on to show.",
+            "bn": "কুরতুবী শব্দটির একই কারণ দেন, সঙ্গে আরেকটি গুণ জুড়ে দেন: মূর্তিদের 'ইবাদ বলা হয়েছে, কারণ তারা মামলূকাতুন লিল্লাহি মুসাখখারাহ, আল্লাহর মালিকানাধীন এবং তাঁর অধীনে কাজে বাঁধা। বাগাভী এই অধীনতাকে আলাদা একটি ব্যাখ্যা হিসেবে আনেন, 'কীলা' বলে: তাসখীরে তারা তোমাদের মতো, অর্থাৎ তাদের দিয়ে যা চাওয়া হয়েছে, তার কাছে তারা বাধ্য ও নত। এরপর আসে সৃষ্টির প্রসঙ্গ। কুরতুবী আল-হাসানের কথা আনেন: অর্থ হলো, মূর্তিরা তোমাদের মতোই সৃষ্ট। ইবন কাসীরও একই কথা বলেন, মাখলূকাত মিসলাহুম, আর যোগ করেন যে মানুষ বরং মূর্তির চেয়ে পূর্ণতর। ৭:১৯৫ পরে সেটাই দেখায়।"
+          },
+          {
+            "en": "What these glosses share is the word amthalukum, like you. Whatever the worshipper is in relation to Allah, owned, made, set to a task, the thing he worships is exactly that and no more. The verse does not lift the idol to the worshipper's level to honour it; it brings the claim made for the idol down to the level of the one making the claim. A servant who turns to another servant for what only the Master gives has turned sideways, not upward.",
+            "bn": "এই সব ব্যাখ্যার মিলের জায়গা একটি শব্দ: আমসালুকুম, তোমাদের মতো। আল্লাহর সামনে উপাসক যা, অর্থাৎ মালিকানাধীন, সৃষ্ট, কাজে বাঁধা, তার উপাস্যও ঠিক তা-ই, তার বেশি কিছু নয়। আয়াতটি মূর্তিকে সম্মান দিয়ে উপাসকের সমান করছে না। বরং মূর্তির পক্ষে যে দাবি তোলা হয়, সেটাকে নামিয়ে আনছে দাবিদারের নিজের স্তরে। যা কেবল মালিক দিতে পারেন, তা চাইতে যে বান্দা আরেক বান্দার দিকে ফেরে, সে উপরে তাকায়নি, তাকিয়েছে পাশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Muqatil Reads It as Angels",
+          "bn": "মুকাতিলের পাঠে ফেরেশতা"
+        },
+        "p": [
+          {
+            "en": "One early reading moves the verse away from stone altogether. Al-Baghawi relays from Muqatil that 'ibadun amthalukum means the angels, and that the address is to a people who used to worship the angels. On that reading 'ibad keeps its ordinary sense of conscious servants of Allah, and like you needs no figure of speech at all. Al-Baghawi, who opened his comment with ya'ni l-asnam, meaning the idols, gives his judgement in two words: wal-awwalu asahh, and the first is sounder.",
+            "bn": "প্রাচীন একটি ব্যাখ্যা আয়াতটিকে পাথরের মূর্তি থেকে পুরোপুরি সরিয়ে নেয়। বাগাভী মুকাতিলের মত উদ্ধৃত করেন: 'ইবাদুন আমসালুকুম বলে ফেরেশতাদের বোঝানো হয়েছে, আর সম্বোধন এমন এক কওমের প্রতি, যারা ফেরেশতাদের ইবাদত করত। এই পাঠে 'ইবাদ শব্দটি তার স্বাভাবিক অর্থেই থাকে, সচেতন বান্দা, যারা আল্লাহর দাসত্ব করে। 'তোমাদের মতো' কথাটিও তখন কোনো রূপক ছাড়াই খাটে। বাগাভী নিজে তাঁর আলোচনা শুরু করেছিলেন ইয়া'নিল আসনাম, অর্থাৎ মূর্তিগুলো, এই কথা দিয়ে। মুকাতিলের মত আনার পর তিনি নিজের রায় দেন দুই শব্দে: ওয়াল আওয়ালু আসাহ, প্রথমটিই বেশি বিশুদ্ধ।"
+          },
+          {
+            "en": "Both positions are on record, and this article does not choose between them; none of the other commentaries fetched here mentions Muqatil's reading. The verse's argument holds on either. If those called upon are carved idols, they are owned and made. If they are angels, they are owned and made as well, and that very servanthood is why they cannot stand in their Lord's place.",
+            "bn": "দুটি মতই লিপিবদ্ধ আছে, আর এ লেখা তাদের কোনোটিকে বেছে নিচ্ছে না। এ আয়াতের জন্য দেখা অন্য তাফসীরগুলোর কোনোটিতে মুকাতিলের এই পাঠের উল্লেখ নেই। কোনো পক্ষ না নিয়েও বলা যায়, আয়াতের যুক্তি দুই পাঠেই টেকে। ডাকা হচ্ছে যদি খোদাই করা মূর্তিকে, তবে তারা মালিকানাধীন ও সৃষ্ট। যদি ফেরেশতাদের, তবে তাঁরাও মালিকানাধীন ও সৃষ্ট। আর তাঁদের এই বান্দা হওয়াটাই কারণ, যে জন্য তাঁরা তাঁদের রবের জায়গায় দাঁড়াতে পারেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grammar That Concedes the Claim",
+          "bn": "দাবি মেনে নেওয়া ব্যাকরণ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi points to something in the verse's grammar. Because the mushrikun believed the idols could harm and benefit, the verse ajraha majra n-nas, treats them as it would treat people. It says fa-d'uhum, call them, in the masculine plural used for persons, not fa-d'uhunna, the feminine plural in which lifeless things are usually spoken of. It says 'ibad, servants, and inna lladhina, those who, not inna llati, those which. So the grammar first grants what the worshipper believes, that these are persons who can be addressed, and only then asks for what a god should be able to do.",
+            "bn": "কুরতুবী আয়াতের ব্যাকরণের একটি দিকে আঙুল রাখেন। মুশরিকরা বিশ্বাস করত মূর্তিরা ক্ষতি ও উপকার করতে পারে। তাই আয়াতটি আজরাহা মাজরান নাস, তাদের সঙ্গে মানুষের মতো আচরণ করেছে। আয়াত বলেছে ফাদ'ঊহুম, তাদের ডাকো, মানুষের জন্য ব্যবহৃত পুংলিঙ্গ বহুবচনে। প্রাণহীন জিনিসের বেলায় সাধারণত যে স্ত্রীলিঙ্গ বহুবচন আসে, সেই ফাদ'ঊহুন্না বলেনি। বলেছে 'ইবাদ, বান্দা। বলেছে ইন্নাল্লাযীনা, যার মানে 'যারা', ইন্নাল্লাতী নয়। অর্থাৎ ব্যাকরণ আগে উপাসকের বিশ্বাসটা মেনে নেয়, এরা কেউ একজন, এদের সম্বোধন করা যায়। তারপরই দাবি করে সেই কাজ, যা কোনো ইলাহের পারা উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Are Truthful",
+          "bn": "যদি তোমরা সত্যবাদী হও"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di names the kind of speech in his first words: wa-hadha min naw'i t-tahaddi, this is a kind of challenge to the mushrikun who worshipped idols. So the imperative fa-d'uhum is a dare, and fal-yastajibu lakum, let them answer you, is a demand placed on the idols rather than on their worshippers. The condition in kuntum sadiqin names the claim under test, and the commentators state it slightly differently: that worshipping idols brings benefit (al-Qurtubi); that they are gods (al-Baghawi); that they deserve some share of worship (al-Muyassar, as-Sa'di).",
+            "bn": "সা'দী তাঁর প্রথম কথাতেই বলে দেন এটা কোন ধরনের বক্তব্য: ওয়া হাযা মিন নাও'ইত তাহাদ্দী, মূর্তিপূজারী মুশরিকদের প্রতি এটা এক ধরনের চ্যালেঞ্জ। তাই ফাদ'ঊহুম আদেশটি আসলে চ্যালেঞ্জ। আর ফালইয়াসতাজীবূ লাকুম, তারা তোমাদের সাড়া দিক, এই দাবি চাপানো হয়েছে মূর্তিদের উপর, উপাসকদের উপর নয়। ইন কুনতুম সাদিকীন শর্তটি বলে দেয় কোন দাবির পরীক্ষা হচ্ছে। তাফসীরকারেরা দাবিটা একটু ভিন্নভাবে বলেন। কুরতুবীর মতে দাবি হলো মূর্তিপূজায় উপকার আছে। বাগাভীর মতে, তারা ইলাহ। মুয়াসসার ও সা'দীর মতে, তারা কিছুটা হলেও ইবাদত পাওয়ার যোগ্য।"
+          },
+          {
+            "en": "At-Tabari sets out the logic most fully. If you are truthful that they harm and benefit, and that they deserve your worship for the benefit they bring you, then let them answer your call when you call them. If they do not answer you, because they do not hear your call, then be certain that they neither benefit nor harm. For harm and benefit come only from whoever, when asked, hears the asker's request, and gives, and gives generously; and who, when a complaint is brought to him, hears it, harms whoever deserves punishment and benefits whoever does not deserve harm.",
+            "bn": "যুক্তিটি সবচেয়ে বিস্তারিত সাজান তাবারী। তোমরা যদি সত্যি বলে থাকো যে তারা ক্ষতি ও উপকার করে, আর সেই উপকারের কারণে তোমাদের ইবাদত তাদের প্রাপ্য, তাহলে তোমরা ডাকলে তারা তোমাদের ডাকে সাড়া দিক। আর যদি সাড়া না দেয়, কারণ তোমাদের ডাক তারা শুনতেই পায় না, তাহলে নিশ্চিত হয়ে যাও যে তারা উপকারও করে না, ক্ষতিও করে না। কেননা ক্ষতি আর উপকার আসে কেবল তাঁর কাছ থেকে, যাঁর কাছে চাইলে তিনি প্রার্থীর আবেদন শোনেন, দেন এবং উদার হাতে দেন। যাঁর কাছে কোনো অভিযোগ আনলে তিনি শোনেন, শাস্তির যোগ্যকে শাস্তি দেন, আর যে ক্ষতির যোগ্য নয় তার উপকার করেন।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di close the same argument from the other end, in almost the same words. If the idols answer you and bring about what you are after, so be it; wa-illa, and if not, tabayyana annakum kadhibuna muftaruna 'ala llahi a'zama l-firyah: it becomes clear that you are liars, forging against Allah the greatest of forgeries. As-Sa'di specifies that they are liars fi hadhihi d-da'wa, in this very claim. The verse itself never says how the test will come out. It leaves the result to what the worshipper has already seen, and lets silence deliver the verdict.",
+            "bn": "মুয়াসসার ও সা'দী একই যুক্তি শেষ করেন অন্য প্রান্ত থেকে, প্রায় একই ভাষায়। মূর্তিরা যদি সাড়া দেয় আর তোমাদের চাওয়া পূরণ করে, তাহলে তো হলোই। ওয়া ইল্লা, আর যদি না করে, তাবাইয়ানা আন্নাকুম কাযিবূনা মুফতারূনা 'আলাল্লাহি আ'যামাল ফিরইয়াহ: তখন স্পষ্ট হয়ে যায় যে তোমরা মিথ্যাবাদী, আল্লাহর নামে সবচেয়ে বড় মিথ্যা রটনাকারী। সা'দী নির্দিষ্ট করে বলেন, তারা মিথ্যাবাদী ফী হাযিহিদ দা'ওয়া, ঠিক এই দাবিতেই। পরীক্ষার ফল কী হবে, আয়াত নিজে তা কখনো বলে না। ফলাফল সে ছেড়ে দেয় উপাসকের নিজের দেখা অভিজ্ঞতার উপর। রায়টা দেয় নীরবতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verb of Answering Elsewhere",
+          "bn": "সাড়া দেওয়ার ক্রিয়া অন্যত্র"
+        },
+        "p": [
+          {
+            "en": "The verb istajaba, to answer a call, carries this test through other surahs. 13:14 says that those they call upon besides Him do not answer them with anything, except as a man stretching his hands toward water for it to reach his mouth, and it will not reach it. 46:5 asks who is more astray than a man who calls, besides Allah, on what will not answer him until the Day of Resurrection, while they are unaware of the calling. Ibn Kathir, at 7:198, quotes 35:14: if you call them, they do not hear your call.",
+            "bn": "ইসতাজাবা, ডাকে সাড়া দেওয়া, এই ক্রিয়াটি পরীক্ষাটিকে অন্য সূরাগুলোতেও বয়ে নিয়ে যায়। ১৩:১৪ বলে, তাঁকে ছাড়া যাদের তারা ডাকে, তারা তাদের কোনো সাড়াই দেয় না। তারা যেন সেই লোক, যে পানির দিকে দুই হাত বাড়িয়ে রাখে যাতে পানি তার মুখে পৌঁছায়, অথচ তা কখনো পৌঁছাবে না। ৪৬:৫ প্রশ্ন করে, তার চেয়ে বড় পথভ্রষ্ট কে, যে আল্লাহ ছাড়া এমন কাউকে ডাকে যে কিয়ামত পর্যন্ত তার ডাকে সাড়া দেবে না, আর তারা তাদের ডাক সম্পর্কে বেখবর? ৭:১৯৮-এর আলোচনায় ইবন কাসীর ৩৫:১৪ উদ্ধৃত করেন: তোমরা তাদের ডাকলে তারা তোমাদের ডাক শোনে না।"
+          },
+          {
+            "en": "Set against these is the call that is answered. 40:60: wa-qala rabbukumu d'uni astajib lakum, and your Lord has said, call upon Me, I will answer you. 2:186 has the very form this verse uses: I answer the call of the caller when he calls upon Me, fal-yastajibu li, so let them respond to Me. Here fal-yastajibu lakum demands that the idols answer people; there fal-yastajibu li asks people to answer Allah, who has already promised to answer them. Side by side, the dare in 7:194 reads almost as a definition: worth calling upon is whoever answers the call.",
+            "bn": "এর বিপরীতে আছে সেই ডাক, যার সাড়া মেলে। ৪০:৬০: ওয়া কালা রাব্বুকুমুদ'ঊনী আসতাজিব লাকুম, তোমাদের রব বলেছেন, আমাকে ডাকো, আমি তোমাদের সাড়া দেব। ২:১৮৬-এ ঠিক সেই রূপটিই আছে, যা এ আয়াতে এসেছে: আহ্বানকারী যখন আমাকে ডাকে, আমি তার ডাকে সাড়া দিই, ফালইয়াসতাজীবূ লী, সুতরাং তারাও আমার ডাকে সাড়া দিক। এখানে ফালইয়াসতাজীবূ লাকুম দাবি করে, মূর্তিরা মানুষের ডাকে সাড়া দিক। সেখানে ফালইয়াসতাজীবূ লী মানুষকে বলে আল্লাহর ডাকে সাড়া দিতে, যিনি আগেই তাদের সাড়া দেওয়ার ওয়াদা করেছেন। পাশাপাশি রাখলে ৭:১৯৪-এর চ্যালেঞ্জ প্রায় একটি সংজ্ঞা হয়ে দাঁড়ায়: ডাকার মতো সত্তা তিনিই, যিনি সাড়া দেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, taking 7:194 and 7:195 together, reads them as the Prophet ﷺ being told to say to the unbelievers that their false gods are nothing but slaves like them, unable to help themselves, far from coming to your help in your need; and if they are not sure, call them, and they should respond. None of the commentaries fetched for this verse attaches a hadith to it, so none is brought here. The story of 'Amr ibn al-Jamuh's idol, which Ibn Kathir tells in this same passage, belongs to 7:192 and is told there.",
+            "bn": "মাআরিফুল কুরআন ৭:১৯৪ ও ৭:১৯৫ একসঙ্গে পড়ে। তার মতে নবী ﷺ-কে বলা হচ্ছে কাফিরদের জানিয়ে দিতে যে তাদের মিথ্যা উপাস্যরা তাদেরই মতো দাস ছাড়া কিছু নয়। তারা নিজেদেরই সাহায্য করতে পারে না, তোমাদের প্রয়োজনে তোমাদের সাহায্য করা তো দূরের কথা। আর যদি তারা নিশ্চিত না হয়, তবে ডেকে দেখুক, তারা যেন সাড়া দেয়। এ আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস আনা হলো না। আমর ইবনুল জামূহের মূর্তির কাহিনি ইবন কাসীর এই অংশেই বলেছেন, তবে তা ৭:১৯২-এর বিষয়, সেখানেই বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Putting the Test to Yourself",
+          "bn": "পরীক্ষাটা নিজের উপর"
+        },
+        "p": [
+          {
+            "en": "First, what the verse does not do. In at-Tabari's words it is addressed to the mushrikun who worshipped idols, and its first listeners were the idol-worshippers of the Prophet's ﷺ own time. It describes what they did and sets a test for them. It licenses no verdict on any living person's practice, names no community of today, and gives no one a label to fasten on a neighbour. What a reader may rightly do with it is put the test to himself, and that is where it is most useful.",
+            "bn": "আগে বলা দরকার আয়াতটি কী করে না। তাবারীর ভাষায় এর সম্বোধন মূর্তিপূজারী মুশরিকদের প্রতি, আর এর প্রথম শ্রোতা ছিল নবী ﷺ-এর নিজের সময়ের মূর্তিপূজারীরা। আয়াতটি তাদের কাজের বর্ণনা দেয় এবং তাদের সামনেই পরীক্ষাটা রাখে। কোনো জীবিত মানুষের আমল নিয়ে রায় দেওয়ার অনুমতি এটি দেয় না, আজকের কোনো গোষ্ঠীর নামও নেয় না। প্রতিবেশীর গায়ে লাগিয়ে দেওয়ার মতো কোনো তকমাও এখানে নেই। পাঠক এ আয়াত নিয়ে যা ন্যায্যভাবে করতে পারেন তা হলো, পরীক্ষাটা নিজের উপর চালানো। কাজেও লাগে সবচেয়ে বেশি সেখানেই।"
+          },
+          {
+            "en": "Most of what people lean on today is not carved stone. It is a person, a position, a hope that some arrangement will hold. The verse's two phrases still reach it. Amthalukum: is what I am counting on owned and made just as I am, with needs and an end of its own? Fal-yastajibu lakum: when I call on it in the hour when nothing else is left, does it hear, and can it give? Taking ordinary means is not the same as calling upon them. The question is where the asking is finally addressed.",
+            "bn": "আজ মানুষ যার উপর ভর দেয়, তার বেশিরভাগই খোদাই করা পাথর নয়। কোনো মানুষ, কোনো পদ, কোনো ব্যবস্থা টিকে থাকবে বলে একটা আশা। আয়াতের দুটি কথা তবু সেখানে পৌঁছায়। আমসালুকুম: যার উপর আমি ভরসা করছি, সে কি আমারই মতো মালিকানাধীন, আমারই মতো সৃষ্ট, যার নিজের অভাব আছে, শেষও আছে? ফালইয়াসতাজীবূ লাকুম: যখন আর কিছুই বাকি থাকে না, সেই মুহূর্তে তাকে ডাকলে সে কি শোনে, দিতে পারে? সাধারণ উপায় অবলম্বন করা আর সেই উপায়কে ডাকা এক জিনিস নয়। আসল প্রশ্ন হলো, শেষ পর্যন্ত চাওয়াটা কার দরবারে পৌঁছায়।"
+          },
+          {
+            "en": "The other side of the test brings hope. The Lord who issues this dare is He who said ud'uni astajib lakum, and the verse's own measure points to Him: He hears, and He gives. So the questions to carry away are short. Whom did I call on first this week, and why? What have I asked of a servant that only the Master gives? And when did I last ask Him plainly, without first trying everyone else, and then wait for His answer with the patience I give to people?",
+            "bn": "পরীক্ষার অন্য দিকটি আশার। যে রব এই চ্যালেঞ্জ ছুড়েছেন, তিনিই বলেছেন উদ'ঊনী আসতাজিব লাকুম। আয়াতের নিজের মাপকাঠিও তাঁর দিকেই ইশারা করে: তিনি শোনেন, তিনি দেন। তাই সঙ্গে নিয়ে যাওয়ার প্রশ্নগুলো ছোট। এ সপ্তাহে আমি সবার আগে কাকে ডেকেছি, আর কেন? যা কেবল মালিক দিতে পারেন, এমন কী আমি কোনো বান্দার কাছে চেয়েছি? আর শেষ কবে আমি অন্য সবার দরজায় ঘোরার আগেই সরাসরি তাঁর কাছে চেয়েছি, তারপর মানুষের জন্য যতটা ধৈর্য রাখি, ততটা ধৈর্য নিয়ে তাঁর সাড়ার অপেক্ষা করেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "7:195": {
     "sections": [
       {
