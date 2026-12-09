@@ -5703,6 +5703,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:72": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Second Half of a Sentence",
+          "bn": "এক বাক্যের শেষ অর্ধেক"
+        },
+        "p": [
+          {
+            "en": "Fi al-hamimi thumma fi al-nari yusjarun: in the boiling water, then in the Fire they are kindled. The verse has six Arabic words, and its first words lean on the last word of 40:71. That verse set the collars on their necks, and the chains, and stopped on yushabun, they are dragged. This verse says where. Ibn Kathir, quoting the passage, writes the clause as one: yushabuna fi al-hamim thumma fi al-nar yusjarun. Ma'arif al-Qur'an quotes it the same way, so the two verses are read here as one picture.",
+            "bn": "ফিল হামীমি সুম্মা ফিন নারি ইউসজারূন: ফুটন্ত পানিতে, তারপর আগুনে তাদের জ্বালানো হবে। আয়াতে আরবি শব্দ ছয়টি, আর শুরুর শব্দগুলো ভর দিয়ে আছে ৪০:৭১ আয়াতের শেষ শব্দের উপর। সে আয়াত তাদের গলায় বেড়ি পরিয়েছে, সঙ্গে শিকল, তারপর থেমেছে ইউসহাবূন শব্দে: তাদের টেনে নেওয়া হবে। কোথায়, তা বলছে এ আয়াত। ইবন কাসীর অংশটি উদ্ধৃত করার সময় পুরো বাক্য একসঙ্গে লেখেন: ইউসহাবূনা ফিল হামীমি সুম্মা ফিন নারি ইউসজারূন। মাআরিফুল কুরআনও একইভাবে উদ্ধৃত করে। তাই এখানে দুই আয়াতকে একটি ছবি হিসেবে পড়া হয়েছে।"
+          },
+          {
+            "en": "Both verbs are passive, and the commentators name the hands behind them. At-Tabari says the zabaniya of the punishment drag those who denied the Book in this world, on the Day of Resurrection. Al-Muyassar puts the collars on their necks and the chains on their feet while the zabaniya pull them along. Ibn Kathir, in the abridged English, says the chains are fastened to the collars and the keepers of Hell drag them on their faces. Who these people are, 40:70 has already said; this article stays with the scene.",
+            "bn": "দুটি ক্রিয়াতেই কাজটা কে করছে, আয়াত তা বলে না। তাফসীরকারেরা সেই হাতগুলোর পরিচয় দেন। তাবারী বলেন, দুনিয়ায় যারা কিতাবকে মিথ্যা বলেছিল, কিয়ামতের দিন আযাবের যাবানিয়া তাদের টেনে নেবে। মুয়াসসারের বর্ণনায় তাদের গলায় বেড়ি, পায়ে শিকল, আর যাবানিয়া তাদের টেনে নিয়ে চলে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বলে, শিকলগুলো বেড়ির সঙ্গে জোড়া থাকবে, আর জাহান্নামের রক্ষীরা তাদের উপুড় করে মুখের উপর দিয়ে টেনে নেবে। এরা কারা, ৪০:৭০ আয়াত আগেই বলেছে। এ লেখা দৃশ্যটির কাছেই থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Water at the Limit of Heat",
+          "bn": "তাপের শেষ সীমার পানি"
+        },
+        "p": [
+          {
+            "en": "Al-hamim is the first place named. At-Tabari defines it as water whose heat has come to its end and reached its limit. Al-Qurtubi says the same briefly, al-mutanahi fi al-harr, the utmost in heat, and then adds a second view under the words it was said: boiling pus. He names no one for it. As-Sa'di and al-Muyassar both describe water whose boiling and heat have grown fierce, and Ma'arif al-Qur'an gives simply boiling hot water.",
+            "bn": "প্রথম যে জায়গার নাম আসে, তা আল-হামীম। তাবারীর সংজ্ঞায় এটি এমন পানি, যার তাপ শেষ প্রান্তে পৌঁছে চূড়ান্ত সীমা ছুঁয়েছে। কুরতুবী সংক্ষেপে একই কথা বলেন: আল-মুতানাহী ফিল হাররি, তাপে চরমে পৌঁছানো। তারপর 'বলা হয়েছে' বলে আরেকটি মত আনেন: ফুটন্ত পুঁজ। মতটি কার, তা তিনি বলেন না। সা'দী ও মুয়াসসার দুজনেই এমন পানির কথা বলেন, যার ফোটা আর তাপ তীব্র হয়ে উঠেছে। মাআরিফুল কুরআন সোজা বলে: ফুটন্ত গরম পানি।"
+          },
+          {
+            "en": "So most of the commentators read the word as water, and al-Qurtubi keeps a second reading with it was said. The same word has already appeared in this surah in its other sense. In 40:18 the wrongdoers will have no hamim, rendered there as a devoted friend, and no intercessor who is obeyed. Here the only hamim near them is the boiling water. The small word fi deserves notice too: it means in. They are not dragged to the water but through it, and both translations in this app keep that.",
+            "bn": "অর্থাৎ বেশির ভাগ তাফসীরকার শব্দটিকে পানি হিসেবেই পড়েন, আর কুরতুবী দ্বিতীয় পাঠটি রেখে দেন 'বলা হয়েছে' দিয়ে। এ সূরায় শব্দটি আগেও এসেছে, অন্য অর্থে। ৪০:১৮ আয়াতে যালিমদের কোনো হামীম থাকবে না, সেখানে এর অর্থ অন্তরঙ্গ বন্ধু, আর এমন সুপারিশকারীও থাকবে না যার কথা মানা হবে। এখানে তাদের কাছে যে হামীম আছে, তা কেবল ফুটন্ত পানি। ছোট্ট শব্দ ফী-ও লক্ষ করার মতো, এর মানে ভেতরে। তাদের পানির দিকে নয়, পানির ভেতর দিয়ে টেনে নেওয়া হয়। এ অ্যাপের দুই অনুবাদেই তা রক্ষা হয়েছে, বাংলায় যেমন 'ফুটন্ত পানিতে'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First the Water, Then the Fire",
+          "bn": "আগে পানি, তারপর আগুন"
+        },
+        "p": [
+          {
+            "en": "Thumma, then, sets the water before the Fire, and here Ma'arif al-Qur'an raises a question. The verse seems to say the people of Jahannam will first be put into the hamim and then into the Jahim, that is, Jahannam, and so it seems to place the hamim somewhere outside Jahannam. Ma'arif sees the same suggestion in 37:68: then their return is to the Jahim. On this reading they are brought there to drink its water and are then returned to Jahannam.",
+            "bn": "সুম্মা, অর্থাৎ তারপর, শব্দটি পানিকে আগুনের আগে বসিয়েছে, আর এখানেই মাআরিফুল কুরআন একটি প্রশ্ন তোলে। আয়াত দেখে মনে হয়, জাহান্নামীদের প্রথমে হামীমে, তারপর জাহীমে, মানে জাহান্নামে, ঢোকানো হবে। তাতে মনে হয়, হামীম জাহান্নামের বাইরে কোথাও। মাআরিফ ৩৭:৬৮ আয়াতেও একই ইঙ্গিত দেখে: তারপর তাদের ফেরা জাহীমের দিকেই। এ পাঠ অনুযায়ী পানি পান করাতে তাদের সেখানে আনা হবে, তারপর আবার জাহান্নামে ফিরিয়ে নেওয়া হবে।"
+          },
+          {
+            "en": "Other verses point the other way. In 55:43 and 55:44 they go round between Jahannam and boiling water, which Ma'arif reads as placing the hamim within it. He then reconciles the two: Jahannam has many strata and sections for many kinds of punishment, and the hamim may be one of them, called outside because its place is separate, and called Jahannam because it belongs to it. Ibn Kathir draws the movement differently: they are dragged sometimes to the boiling water and sometimes to the Fire.",
+            "bn": "অন্য কিছু আয়াত উল্টো দিকে ইঙ্গিত করে। ৫৫:৪৩ ও ৫৫:৪৪ আয়াতে তারা জাহান্নাম আর ফুটন্ত পানির মাঝে ঘুরতে থাকে। মাআরিফ এ থেকে বোঝে, হামীমও জাহান্নামের ভেতরে। তারপর দুই কথা মিলিয়ে দেয়: জাহান্নামের অনেক স্তর আর অংশ আছে, নানা রকম শাস্তির নানা জায়গা। হামীম হতে পারে তার একটি। জায়গাটা আলাদা বলে একে বাইরে বলা যায়, আবার জাহান্নামেরই অংশ বলে একে জাহান্নামও বলা যায়। চলাচলের ছবিটা ইবন কাসীর আঁকেন অন্যভাবে: তাদের কখনো টেনে নেওয়া হবে ফুটন্ত পানিতে, কখনো আগুনে।"
+          },
+          {
+            "en": "These are two ways of reading the same words. Ma'arif reads thumma as an order of stages, water first and Fire after. Ibn Kathir's sometimes this, sometimes that describes a going back and forth, and Ma'arif quotes it at the end of his note without setting it against his own reading. Neither calls the other wrong, and the words can carry both. What both share is the grip: to neither place do they walk on their own feet.",
+            "bn": "একই শব্দ পড়ার এ দুটি ধরন। মাআরিফ সুম্মাকে পড়ে ধাপের ক্রম হিসেবে: আগে পানি, পরে আগুন। ইবন কাসীরের 'কখনো এটা, কখনো ওটা' বোঝায় বারবার আসা-যাওয়া। মাআরিফ নিজেই নোটের শেষে কথাটি উদ্ধৃত করে, নিজের ব্যাখ্যার বিপক্ষে দাঁড় না করিয়ে। কেউ কাউকে ভুল বলেন না, আর শব্দগুলো দুটোই বহন করতে পারে। দুই ব্যাখ্যায় যা সমান, তা হলো বাঁধন: কোনো জায়গাতেই তারা নিজের পায়ে হেঁটে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "People as the Fuel",
+          "bn": "মানুষই যখন জ্বালানি"
+        },
+        "p": [
+          {
+            "en": "Yusjarun is where the commentators spend most of their words. The first reading is Mujahid's, and three tafsirs carry it. At-Tabari gives it with its chain through Ibn Abi Najih: the Fire is kindled with them. Al-Qurtubi relays Mujahid as: they are thrown into it and become its fuel. Al-Baghawi gives Mujahid as: they become fuel for the Fire, and adds Muqatil with the same idea, the Fire is kindled with them. Al-Muyassar ends its gloss on the same words: in the fire of Jahannam it is kindled with them.",
+            "bn": "তাফসীরকারেরা সবচেয়ে বেশি কথা বলেন ইউসজারূন নিয়ে। প্রথম ব্যাখ্যাটি মুজাহিদের, আর তিনটি তাফসীর তা বহন করে। তাবারী ইবন আবী নাজীহের সূত্রসহ তা আনেন: তাদের দিয়ে আগুন জ্বালানো হবে। কুরতুবী মুজাহিদের কথা আনেন এভাবে: তাদের আগুনে ছুড়ে ফেলা হবে, আর তারা হবে তার জ্বালানি। বাগাভীর বর্ণনায় মুজাহিদ বলেন, তারা আগুনের জ্বালানি হয়ে যাবে। বাগাভী মুকাতিলের কথাও আনেন, একই ভাবনায়: তাদের দিয়ে আগুন জ্বালানো হবে। মুয়াসসারও তার ব্যাখ্যা শেষ করে একই কথায়: জাহান্নামের আগুনে তাদের দিয়ে আগুন জ্বালানো হবে।"
+          },
+          {
+            "en": "At-Tabari's own wording holds two things together. He says first that they are burned in the fire of Jahannam, then that Jahannam is kindled with them, and adds that the people of interpretation said much the same. The word al-Qurtubi uses for fuel, waqud, is the Qur'an's own word in 2:24 and 66:6, a Fire whose fuel is people and stones. On this reading the dragged are not only inside the Fire. They are what keeps it burning.",
+            "bn": "তাবারীর নিজের ভাষায় দুটি কথা একসঙ্গে আছে। প্রথমে তিনি বলেন, জাহান্নামের আগুনে তাদের পোড়ানো হবে। তারপর বলেন, তাদের দিয়েই জাহান্নাম জ্বালানো হবে। সঙ্গে যোগ করেন, তাফসীরের আলেমরাও প্রায় এমনই বলেছেন। জ্বালানির জন্য কুরতুবী যে শব্দ ব্যবহার করেন, ওয়াকূদ, তা কুরআনেরই শব্দ: ২:২৪ ও ৬৬:৬ আয়াতে সেই আগুনের কথা, যার জ্বালানি মানুষ ও পাথর। এ ব্যাখ্যায় টেনে আনা মানুষগুলো শুধু আগুনের ভেতরে নয়। তারাই আগুনকে জ্বালিয়ে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Kindled Over Them",
+          "bn": "নাকি শিখা তাদের মাথার উপর"
+        },
+        "p": [
+          {
+            "en": "Two other early readings do not make the people the fuel. At-Tabari gives as-Suddi plainly: they are burned in the Fire. Then he gives Ibn Zayd: yusjarun in the Fire means it is kindled over them there. Between Mujahid and Ibn Zayd the difference is a single preposition, bihim, with them, against 'alayhim, over them. With the first the people feed the fire; with the second the fire is heaped above them.",
+            "bn": "আরও দুটি পুরোনো ব্যাখ্যা মানুষকে জ্বালানি বানায় না। তাবারী সুদ্দীর কথা আনেন সোজাসুজি: তাদের আগুনে পোড়ানো হবে। তারপর আনেন ইবন যাইদের কথা: ইউসজারূন ফিন নার মানে, সেখানে তাদের উপর আগুন জ্বালানো হবে। মুজাহিদ আর ইবন যাইদের ব্যাখ্যার ফারাক কেবল একটি ছোট শব্দে: বিহিম, তাদের দিয়ে, আর আলাইহিম, তাদের উপরে। প্রথমটিতে মানুষই আগুনের খোরাক। দ্বিতীয়টিতে আগুনের স্তূপ জ্বলে তাদের মাথার উপর।"
+          },
+          {
+            "en": "As-Sa'di follows the second picture: a great flame is kindled over them, and they roast in it. Then, he adds, they are rebuked for their shirk and their lying, which is where 40:73 goes next. At-Tabari lists Mujahid, as-Suddi and Ibn Zayd in turn, under his remark that the people of interpretation said much what he said, and weighs none against the others. This article does the same and leaves them side by side: kindled with them, burned, kindled over them.",
+            "bn": "সা'দী দ্বিতীয় ছবিটি নেন: তাদের উপর বিশাল শিখা জ্বালানো হবে, আর তারা তাতে দগ্ধ হবে। তারপর, তিনি যোগ করেন, শিরক আর মিথ্যাচারের জন্য তাদের তিরস্কার করা হবে। ৪০:৭৩ আয়াত ঠিক সেদিকেই যায়। তাবারী মুজাহিদ, সুদ্দী আর ইবন যাইদকে পরপর সাজান, এ মন্তব্যের নিচে যে তাফসীরের আলেমরাও প্রায় তাঁর মতোই বলেছেন। কাউকে কারও বিপক্ষে তিনি মাপেন না। এ লেখাও তাই করে, ব্যাখ্যাগুলো পাশাপাশি রেখে দেয়: তাদের দিয়ে জ্বালানো, পোড়ানো, তাদের উপর জ্বালানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kindled, and Also Filled",
+          "bn": "জ্বালানো, আবার ভরাটও"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens a second door in the word itself. Sajartu al-tannur, he says, means I kindled the oven, and sajartuhu also means I filled it. From that sense comes al-bahr al-masjur in 52:6, which he explains as the sea that is filled. On this sense, he says, the meaning is that the Fire is filled with them. He supports it with a line of poetry describing a mountain goat that comes, when it wishes, upon a masjura, which he glosses as a spring that is full.",
+            "bn": "কুরতুবী শব্দটির ভেতরেই আরেকটি দরজা খোলেন। তিনি বলেন, সাজারতুত তান্নূর মানে আমি তন্দুর জ্বালালাম। আবার সাজারতুহু মানে আমি সেটা ভরে দিলাম। এ অর্থ থেকেই ৫২:৬ আয়াতের আল-বাহরুল মাসজূর, যার ব্যাখ্যা তিনি দেন: ভরাট সমুদ্র। এ অর্থ ধরলে, তিনি বলেন, আয়াতের মানে দাঁড়ায়: তাদের দিয়ে আগুন ভরে দেওয়া হবে। পক্ষে তিনি এক কবির একটি চরণ আনেন, যেখানে এক পাহাড়ি ছাগল ইচ্ছে হলেই এক মাসজূরার কাছে পৌঁছে যায়। মাসজূরার অর্থ তিনি বলেন: পানিতে ভরা ঝরনা।"
+          },
+          {
+            "en": "Translators have felt both senses. The English rendering in this app gives 40:72 as 'they will be filled [with flame]', which holds the two together, while it gives 52:6 as 'the sea set on fire'. Its Bengali rendering of 40:72 chooses burning instead. None of this settles which sense the verse intends. Al-Qurtubi himself gives Mujahid's reading first and the filling sense after it, and leaves both on the page without ranking them.",
+            "bn": "অনুবাদকেরাও দুই অর্থই টের পেয়েছেন। এ অ্যাপের ইংরেজি অনুবাদ ৪০:৭২ আয়াতে লিখেছে 'they will be filled [with flame]', অর্থাৎ শিখায় ভরে দেওয়া হবে। এতে দুই অর্থ একসঙ্গে ধরা আছে। অথচ ৫২:৬ আয়াতে একই অনুবাদ লিখেছে 'the sea set on fire', আগুন জ্বালানো সমুদ্র। আর এ অ্যাপের বাংলা অনুবাদ ৪০:৭২ আয়াতে বেছে নিয়েছে পোড়ানোর অর্থ: আগুনে দগ্ধ করা হবে। এসবের কোনোটিই ঠিক করে দেয় না আয়াত কোন অর্থ চায়। কুরতুবী নিজেও আগে মুজাহিদের ব্যাখ্যা দেন, পরে ভরাটের অর্থ, আর কোনোটিকে এগিয়ে না রেখে দুটোই পাতায় রেখে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Passages Laid Alongside",
+          "bn": "পাশাপাশি রাখা চারটি অংশ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the verse mostly by laying other verses beside it. In 55:43 and 55:44, this is Jahannam which the criminals denied, and they go round between it and boiling water. In 37:68, after they have eaten Zaqqum and drunk boiling water, their return is to the Jahim. In 56:41 to 56:56 the companions of the left are in scorching wind and boiling water, in a shade of black smoke, neither cool nor pleasant; they eat from the tree of Zaqqum and drink boiling water on top of it like thirsty camels.",
+            "bn": "ইবন কাসীর আয়াতটি ব্যাখ্যা করেন মূলত পাশে অন্য আয়াত রেখে। ৫৫:৪৩ ও ৫৫:৪৪ আয়াতে: এই সেই জাহান্নাম, অপরাধীরা যাকে মিথ্যা বলত, আর তারা এর ও ফুটন্ত পানির মাঝে ঘুরতে থাকবে। ৩৭:৬৮ আয়াতে, যাক্কূম খাওয়া আর ফুটন্ত পানি পানের পর, তাদের ফেরা জাহীমের দিকেই। ৫৬:৪১ থেকে ৫৬:৫৬ আয়াতে বাম দিকের লোকেরা থাকবে গরম লু হাওয়া আর ফুটন্ত পানিতে, কালো ধোঁয়ার ছায়ায়, যা না শীতল, না আরামের। তারা যাক্কূম গাছ থেকে খাবে, তার উপর ফুটন্ত পানি পান করবে পিপাসা-কাতর উটের মতো।"
+          },
+          {
+            "en": "That, says 56:56, is their hospitality on the Day of Recompense. The fourth passage, 44:43 to 44:50, has the sinner seized and dragged into the middle of the Jahim, with the torment of boiling water poured over his head, and then the words: taste, you were the mighty, the generous. Ibn Kathir says this is said to them by way of reproach and rebuke, belittling and diminishing, sarcasm and mockery. What the four passages share with this verse is a pairing, hamim with fire.",
+            "bn": "৫৬:৫৬ আয়াত বলে, প্রতিফল দিবসে এটাই তাদের আপ্যায়ন। চতুর্থ অংশটি ৪৪:৪৩ থেকে ৪৪:৫০ আয়াত। সেখানে পাপীকে ধরে জাহীমের মাঝখানে টেনে নেওয়া হয়, তার মাথার উপর ঢালা হয় ফুটন্ত পানির আযাব, তারপর বলা হয়: স্বাদ নাও, তুমি তো ছিলে ক্ষমতাশালী, সম্মানী। ইবন কাসীর বলেন, এ কথা তাদের বলা হয় ধিক্কার আর ভর্ৎসনা হিসেবে, হেয় আর তুচ্ছ করতে, বিদ্রূপ আর উপহাস করতে। চারটি অংশের সঙ্গে এ আয়াতের মিল একটি জোড়ায়: হামীম আর আগুন, পাশাপাশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report Ibn Kathir Calls Strange",
+          "bn": "যে বর্ণনাকে ইবন কাসীর গরীব বলেন"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs fetched for this verse attaches a sound hadith to it. Ibn Kathir does relay one report here, from Ibn Abi Hatim with its chain to Ya'la ibn Munya, raised to the Prophet ﷺ, on the people of the Fire. He closes it with his own verdict: hadha hadithun gharib, this is a strange hadith. Since the one who relays it judges it so, its content is not quoted here, and nothing in this article rests on it.",
+            "bn": "এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। ইবন কাসীর এখানে একটি বর্ণনা আনেন ইবন আবী হাতিম থেকে, সনদসহ ইয়ালা ইবন মুনইয়া পর্যন্ত। বর্ণনাটি নবী ﷺ পর্যন্ত পৌঁছানো, বিষয় জাহান্নামবাসী। শেষে তিনি নিজেই রায় দেন: হাযা হাদীসুন গরীব, এটি একটি গরীব, অর্থাৎ অপরিচিত, হাদীস। যিনি বর্ণনাটি আনছেন, তিনিই যখন এমন বলেন, তখন এর বিষয়বস্তু এখানে উদ্ধৃত করা হলো না। এ লেখার কোনো কথাও এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "A sound narration that is not attached to this verse speaks to the heat it describes. Al-Bukhari records it in his Sahih (3265): \"Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"Your (ordinary) fire is one of 70 parts of the (Hell) Fire.\" Someone asked, \"O Allah's Messenger (ﷺ) This (ordinary) fire would have been sufficient (to torture the unbelievers),\" Allah's Apostle said, \"The (Hell) Fire has 69 parts more than the ordinary (worldly) fire, each part is as hot as this (worldly) fire.\"\"",
+            "bn": "এমন একটি সহীহ বর্ণনা আছে, যা এ আয়াতের সঙ্গে জোড়া নয়, তবে আয়াতে বর্ণিত তাপের কথা বলে। বুখারী তাঁর সহীহ গ্রন্থে (৩২৬৫) আবু হুরায়রা (রাঃ) থেকে তা এনেছেন। রাসূলুল্লাহ ﷺ বলেছেন: \"তোমাদের আগুন জাহান্নামের আগুনের ৭০টি ভাগের একটি ভাগ।\" বলা হলো, হে আল্লাহর রাসূল, এটাই তো যথেষ্ট ছিল। তিনি বললেন: \"তাকে এর চেয়ে আরও ৬৯ ভাগ বাড়িয়ে দেওয়া হয়েছে, প্রতিটি ভাগের তাপ এর মতোই।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The question put to him is one any listener might ask: surely ordinary fire would have been enough. The answer does not argue the point. It measures, using the only scale a listener already has, the heat of a fire that can be touched in this world, and it places the Fire of the Hereafter far beyond it. Read beside 40:72, the narration is a reason not to let words like boiling and kindled slide past as familiar.",
+            "bn": "তাঁকে যে প্রশ্ন করা হয়েছিল, যে কোনো শ্রোতার মনেও তা আসতে পারে: দুনিয়ার আগুনই তো যথেষ্ট ছিল। উত্তরে তর্ক নেই, আছে মাপ। শ্রোতার হাতে যে একমাত্র মাপকাঠি আছে, এ দুনিয়ার ছোঁয়া যায় এমন আগুনের তাপ, সেটা দিয়েই মাপা হয়েছে। আর আখিরাতের আগুনকে রাখা হয়েছে তার বহু ঊর্ধ্বে। ৪০:৭২ আয়াতের পাশে রাখলে এ বর্ণনা মনে করিয়ে দেয়, ফুটন্ত আর জ্বালানো শব্দগুলোকে চেনা শব্দ ভেবে পার হয়ে যাওয়া চলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken Early, to the Living",
+          "bn": "আগেভাগে, জীবিতদের জন্য"
+        },
+        "p": [
+          {
+            "en": "One thing must be said plainly. The verse describes what it describes: the end of those whom 40:70 names, who denied the Book and what the messengers were sent with. It licenses nothing against any living person or community. No reader is given the knowledge or the right to place a neighbour, a rival or a whole people in that line of the dragged. It is a warning spoken to the living, and its first listener is whoever is reading it.",
+            "bn": "একটি কথা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: ৪০:৭০ আয়াত যাদের পরিচয় দিয়েছে, যারা কিতাবকে আর রাসূলদের যা দিয়ে পাঠানো হয়েছিল তাকে মিথ্যা বলেছিল, তাদের পরিণতি। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। প্রতিবেশী, প্রতিদ্বন্দ্বী বা গোটা কোনো জাতিকে টেনে নেওয়া মানুষের ওই সারিতে বসানোর জ্ঞান বা অধিকার কোনো পাঠককে দেওয়া হয়নি। এ এক সতর্কবাণী, জীবিতদের উদ্দেশে বলা। এর প্রথম শ্রোতা যিনি পড়ছেন, তিনি নিজেই।"
+          },
+          {
+            "en": "The surah has already said, in 40:68, that He is the one who gives life and causes death, and soon after this scene, in 40:77, it turns to the Prophet ﷺ with a call to patience. Between them stands this picture, shown in advance. In 66:6 a Fire whose fuel is people and stones is set before believers with a command: protect yourselves and your families from it. The dragged in 40:72 can no longer choose a single step. The one reading still can.",
+            "bn": "এ সূরা ৪০:৬৮ আয়াতে আগেই বলেছে, তিনিই জীবন দেন, তিনিই মৃত্যু ঘটান। আর এ দৃশ্যের কিছু পরেই, ৪০:৭৭ আয়াতে, সূরা নবী ﷺ-কে ধৈর্যের দিকে ডাকে। এ দুইয়ের মাঝে দাঁড়িয়ে আছে এই ছবি, আগেভাগে দেখিয়ে দেওয়া। ৬৬:৬ আয়াতে মুমিনদের সামনে রাখা হয়েছে এমন আগুন, যার জ্বালানি মানুষ ও পাথর, সঙ্গে একটি আদেশ: নিজেদের আর পরিবারকে তা থেকে বাঁচাও। ৪০:৭২ আয়াতের টেনে নেওয়া মানুষগুলো আর একটি পা-ও নিজের ইচ্ছায় ফেলতে পারে না। যিনি পড়ছেন, তিনি এখনো পারেন।"
+          }
+        ]
+      }
+    ]
+  },
   "40:75": {
     "sections": [
       {

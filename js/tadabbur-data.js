@@ -53129,6 +53129,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turn to Allah yourself while He still hears you, and ask Him for what matters most, before the only request left is one lighter day.",
     "lessonBn": "আল্লাহ যখন এখনো শোনেন, তখনই নিজে তাঁর দিকে ফিরুন আর সবচেয়ে জরুরি জিনিসটা চেয়ে নিন। এমন সময় আসার আগে, যখন চাওয়ার মতো বাকি থাকবে শুধু একটা হালকা দিন।"
+  },
+  "40:72": {
+    "reflectionEn": "The sentence began in the verse before: collars on their necks, the chains, and they are dragged. Here it ends, in six Arabic words. Dragged through water whose heat has reached its limit, then into the Fire, which is kindled with them. Both verbs are passive. Those who once argued against Allah's signs now do nothing at all; everything is done to them. The verse is not given to me so that I can picture someone I dislike in that line. It is a warning spoken early, while my feet still go where I send them. What truth am I arguing against today that I could never argue against there, and what would it take to stop?",
+    "reflectionBn": "বাক্যটা শুরু হয়েছিল আগের আয়াতে: গলায় বেড়ি, সঙ্গে শিকল, আর তাদের টেনে নেওয়া হচ্ছে। এখানে আরবি ছয়টি শব্দে তা শেষ হয়। টেনে নেওয়া হবে এমন পানির ভেতর দিয়ে, যার তাপ শেষ সীমায় পৌঁছে গেছে। তারপর আগুনে, যে আগুন জ্বালানো হয় তাদের দিয়েই। খেয়াল করার মতো, দুটো কাজের কোনোটাই তারা নিজে করে না। যারা একসময় আল্লাহর নিদর্শন নিয়ে তর্ক করত, এখন তারা কিছুই করে না, সবকিছু করা হয় তাদের সঙ্গে। অপছন্দের কাউকে ওই সারিতে কল্পনা করার জন্য আয়াতটা আমাকে দেওয়া হয়নি। এ এক আগাম সতর্কবাণী, যখন আমার পা এখনো আমার কথামতো চলে। আজ কোন সত্যের বিরুদ্ধে আমি তর্ক করছি, যার বিরুদ্ধে সেখানে একটি কথাও বলা যাবে না? আর থামতে আমার কী লাগবে?",
+    "pointsEn": [
+      "When I reach a verse about the Fire, do I hurry past it, or let it slow me down long enough to change one thing?",
+      "Which truth am I resisting today only because accepting it would cost me comfort or pride?",
+      "Have I ever read a warning like this and placed someone else in it, when it was spoken to me?",
+      "The verse shows people who can no longer choose a single step. Which steps am I still free to choose this week, and where are they heading?",
+      "Whom in my care would I most want to keep from this, and what am I doing for them now?"
+    ],
+    "pointsBn": [
+      "জাহান্নামের কথা আছে এমন আয়াতে পৌঁছালে আমি কি তাড়াতাড়ি পার হয়ে যাই, নাকি এতটা থামি যাতে অন্তত একটা কিছু বদলায়?",
+      "কোন সত্যটা আমি আজ ঠেকিয়ে রাখছি শুধু এই কারণে যে মেনে নিলে আমার আরাম বা অহংকারে টান পড়বে?",
+      "এমন সতর্কবাণী পড়ে আমি কি কখনো অন্য কাউকে তার ভেতরে বসিয়েছি, অথচ কথাটা বলা হয়েছিল আমাকেই?",
+      "আয়াতে এমন মানুষ, যারা আর একটি পা-ও নিজের ইচ্ছায় ফেলতে পারে না। এ সপ্তাহে কোন পদক্ষেপগুলো এখনো আমার হাতে, আর সেগুলো কোন দিকে যাচ্ছে?",
+      "আমার দায়িত্বে থাকা কাকে আমি সবচেয়ে বেশি এ থেকে বাঁচাতে চাই, আর তার জন্য এখন আমি কী করছি?"
+    ],
+    "lessonEn": "Hear the Qur'an's picture of the Fire as a warning given in time: accept the truth while your steps are still your own, and never assign that fate to anyone else.",
+    "lessonBn": "কুরআনের এই জাহান্নামের ছবিকে সময় থাকতে দেওয়া সতর্কবাণী হিসেবে শুনুন: পা যতক্ষণ নিজের বশে, সত্য মেনে নিন, আর ওই পরিণতি কখনো অন্য কারও ঘাড়ে চাপাবেন না।"
   }
 };
 
