@@ -3807,6 +3807,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:51-52": {
+    "sections": [
+      {
+        "h": {
+          "en": "Night or Day, Then Now?",
+          "bn": "রাতে বা দিনে, তারপর এখন?"
+        },
+        "p": [
+          {
+            "en": "Both verses answer one demand. In 10:48 the deniers ask when this promise will come, if you are truthful, and 10:50 turns the demand back on them: if His punishment came upon you by night or by day, what part of it would the criminals be hastening? These verses follow that question without a pause. 10:51 asks what their belief would be worth once the thing had actually fallen, and 10:52 gives what will be said to them after that. Then 10:53 brings their next question: is it true?",
+            "bn": "দুটি আয়াতই একটি দাবির জবাব। ১০:৪৮ আয়াতে অস্বীকারকারীরা জানতে চায়, তোমরা সত্যবাদী হলে বলো, এই প্রতিশ্রুতি কবে আসবে? ১০:৫০ আয়াত দাবিটা তাদের দিকেই ফিরিয়ে দেয়: তাঁর শাস্তি যদি রাতে বা দিনে তোমাদের উপর এসে পড়ে, অপরাধীরা তার কোন অংশটা তাড়াতাড়ি আনতে চায়? সেই প্রশ্নের পরপরই এ আয়াতগুলো। ১০:৫১ জিজ্ঞেস করে, জিনিসটা সত্যিই এসে পড়ার পর তাদের ঈমানের দাম কতটুকু। ১০:৫২ জানায়, তারপর তাদের কী বলা হবে। এরপর ১০:৫৩ আয়াতে আসে তাদের পরের প্রশ্ন: এটা কি সত্য?"
+          },
+          {
+            "en": "Ibn Kathir opens his comment on the passage by saying that Allah is telling of the idolaters who rejected faith by demanding that the punishment be hurried, and by asking about its time. Beside it he sets 42:18: those who do not believe in it seek to hasten it, while those who believe are fearful of it and know that it is the truth. Those are the two postures in front of these verses. One side asks for the date as a dare; the other fears what is coming and gets ready. 10:51 shows the dare on the day the date arrives.",
+            "bn": "এ অংশের আলোচনা ইবন কাসীর শুরু করেন এভাবে: আল্লাহ এখানে সেই মুশরিকদের কথা জানাচ্ছেন, যারা শাস্তি তাড়াতাড়ি নিয়ে আসার দাবি তুলে কুফরি করত আর জানতে চাইত তা কবে আসবে। পাশে তিনি রাখেন ৪২:১৮ আয়াত: যারা তাতে ঈমান রাখে না তারাই তা তাড়াতাড়ি চায়, আর যারা ঈমান এনেছে তারা তাকে ভয় করে এবং জানে যে তা সত্য। এ আয়াতগুলোর সামনে মানুষের অবস্থান এই দুটি। একটা পক্ষ তারিখ জানতে চায় চ্যালেঞ্জ ছুঁড়ে দিতে। অন্য পক্ষ যা আসছে তাকে ভয় করে আর প্রস্তুত হয়। ১০:৫১ দেখায়, তারিখটা যেদিন সত্যিই আসে, সেদিন সেই চ্যালেঞ্জের চেহারা কেমন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Fused to Thumma",
+          "bn": "সুম্মার সামনে প্রশ্নের হামযা"
+        },
+        "p": [
+          {
+            "en": "The verse opens with a-thumma: the conjunction thumma, 'then', with the question letter fused to its front. Al-Qurtubi reads it so. The question hamza has entered on thumma, he says, and its sense is taqrir and tawbikh, pressing them to own the fact and rebuking them for it; it also shows that the second sentence comes after the first. He supplies what the verse leaves unsaid: do you feel safe that the punishment will come down on you, and that it will then be said to you, once it lands, now you believe in it?",
+            "bn": "আয়াতের শুরু আসুম্মা দিয়ে। অব্যয় সুম্মা মানে 'তারপর', আর তার সামনে জুড়ে আছে প্রশ্নের হরফ। কুরতুবী এভাবেই পড়েন। তিনি বলেন, প্রশ্নের হামযা সুম্মার উপর এসেছে, আর এর অর্থ তাকরীর ও তাওবীখ: তাদের দিয়ে বিষয়টা স্বীকার করানো এবং সেজন্য ভর্ৎসনা করা। এতে আরও বোঝা যায়, দ্বিতীয় বাক্যের অর্থ প্রথমটির পরে আসে। আয়াত যে কথাটুকু উহ্য রেখেছে, তিনি তা পূরণ করে দেন: তোমরা কি নিশ্চিন্ত আছ যে শাস্তি তোমাদের উপর নেমে আসবে, আর নেমে আসার পর তোমাদের বলা হবে, এখন তোমরা তাতে ঈমান আনলে?"
+          },
+          {
+            "en": "At-Tabari reads the same letters another way. For him a-thumma here means a-hunalika, 'is it there, at that point?', and he states that this thumma is not the one that comes as a conjunction. Al-Baghawi gives the same reading under 'it is said', glossing it as 'there, and at that time'. Al-Qurtubi reports it as a further view, thumma taken as thamma, an adverb meaning 'there', and calls it the view of at-Tabari; on that reading, he adds, the sentence carries no question at all.",
+            "bn": "তাবারী একই হরফগুলো পড়েন অন্যভাবে। তাঁর মতে এখানে আসুম্মা মানে আহুনালিকা, অর্থাৎ 'সেখানে, সেই মুহূর্তে কি?' তিনি স্পষ্ট বলেন, এই সুম্মা সংযোজক অব্যয় হিসেবে আসা সুম্মা নয়। বাগাভীও 'বলা হয়' বলে একই পাঠ দেন, আর ব্যাখ্যা করেন 'সেখানে, সেই সময়ে' বলে। কুরতুবী একে আরেকটি মত হিসেবে উল্লেখ করেন: সুম্মাকে পড়া হয় সাম্মা, যার অর্থ 'সেখানে'। তিনি বলেন, এটি তাবারীর মত, আর এ পাঠে বাক্যে কোনো প্রশ্নই থাকে না।"
+          },
+          {
+            "en": "The difference stands as a difference. At-Tabari's editor, in a footnote, quotes Abu Hayyan calling at-Tabari's reading a mere claim. Either way, the moment the verse fixes is the same: the punishment has already fallen. On al-Qurtubi's reading the question itself carries the rebuke. On at-Tabari's, the question sits in what is said to them next, which he renders as: now you affirm it, when before now you were hastening it?",
+            "bn": "মতভেদটা মতভেদ হিসেবেই থাকছে। তাবারীর সম্পাদক এক পাদটীকায় আবু হাইয়ানের কথা উদ্ধৃত করেন, যিনি তাবারীর এ পাঠকে নিছক দাবি বলেছেন। যেভাবেই পড়া হোক, আয়াত যে মুহূর্তটা ধরে রাখে তা একই: শাস্তি ততক্ষণে এসে পড়েছে। কুরতুবীর পাঠে প্রশ্নটাই ভর্ৎসনা বহন করে। তাবারীর পাঠে প্রশ্নটা আসে পরে তাদের যা বলা হবে তার ভেতরে। তিনি সে কথা এভাবে তুলে ধরেন: এখন তোমরা তা সত্য বলে মানছ, অথচ এর আগে তো তা তাড়াতাড়ি চাইছিলে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Line Between Two Times",
+          "bn": "দুই সময়ের মাঝের রেখা"
+        },
+        "p": [
+          {
+            "en": "Then comes a word that stands on its own: a-l-ana, 'now?' Al-Qurtubi records what is said about the word itself. One view makes it in origin a verb, like hana, 'its time came', turned into a noun by the article. Al-Khalil says it is fixed in form, with the article marking a known time and pointing to it, and that it is the boundary between two times. Read with this verse, that boundary is exact: on one side, belief that would have been accepted; on the other, belief that comes too late.",
+            "bn": "এরপর আসে এমন একটি শব্দ, যা একাই দাঁড়িয়ে থাকে: আলআন, 'এখন?' শব্দটি নিয়ে যা বলা হয়েছে, কুরতুবী তা উল্লেখ করেন। একটি মত হলো, মূলে এটি 'হানা' (সময় হলো) জাতীয় একটি ক্রিয়া ছিল, আলিফ-লাম যুক্ত হয়ে তা নামবাচক শব্দে পরিণত হয়েছে। খলীল বলেন, শব্দটির রূপ স্থির। আলিফ-লাম এখানে একটি জানা সময় বোঝায় আর সেদিকে ইশারা করে, আর শব্দটি দুই সময়ের সীমারেখা। এ আয়াতের সঙ্গে মিলিয়ে পড়লে সীমারেখাটা একেবারে স্পষ্ট। তার এপাশে এমন ঈমান, যা কবুল হতো। ওপাশে এমন ঈমান, যা দেরিতে এসেছে।"
+          },
+          {
+            "en": "Who says it? The verse leaves the speaker unnamed, and the commentators fill the gap differently. Al-Qurtubi gives two views, both introduced with 'it is said': that it is the angels, speaking in mockery of them, and that it is the speech of Allah Most High. Al-Baghawi names no speaker and marks only an implied clause: it will be said to you, now you believe, when the punishment has fallen? At-Tabari and the Muyassar likewise write 'and it was said to you then'. No side is settled here either.",
+            "bn": "কথাটা কে বলে? আয়াতে বক্তার নাম নেই, আর তাফসীরকারেরা এই ফাঁকটা পূরণ করেন ভিন্ন ভিন্নভাবে। কুরতুবী দুটি মত আনেন, দুটোই 'বলা হয়' দিয়ে শুরু। এক, ফেরেশতারা তাদের নিয়ে উপহাস করে কথাটা বলেন। দুই, এটি মহান আল্লাহর নিজের বাণী। বাগাভী কোনো বক্তার নাম বলেন না, শুধু একটি উহ্য বাক্যের দিকে ইশারা করেন: তোমাদের বলা হবে, শাস্তি এসে পড়ার পর এখন ঈমান আনছ? তাবারী ও মুয়াসসারও লেখেন, 'তখন তোমাদের বলা হলো'। এখানেও কোনো পক্ষকে চূড়ান্ত ধরা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Belief in Allah, or the Punishment",
+          "bn": "ঈমান, কিন্তু কিসের উপর"
+        },
+        "p": [
+          {
+            "en": "Amantum bihi, 'you believed in it': believed in what? Al-Baghawi gives two answers. The first is that they would believe in Allah at the time of despair. The second, under 'it is said', is that they would affirm the punishment itself at the moment it came down. At-Tabari takes the second line, glossing the belief as affirming, saddaqtum: you affirmed it in a state in which affirming no longer benefits you. Both readings arrive at the same place. What they would accept at last is what they had mocked, and only once it had come.",
+            "bn": "আমানতুম বিহি, 'তোমরা তাতে ঈমান আনলে'। কিসের উপর ঈমান? বাগাভী দুটি জবাব দেন। প্রথমটি হলো, হতাশার সময়ে তারা আল্লাহর উপর ঈমান আনবে। দ্বিতীয়টি তিনি আনেন 'বলা হয়' দিয়ে: শাস্তি নেমে আসার মুহূর্তে তারা সেই শাস্তিকেই সত্য বলে মেনে নেবে। তাবারী দ্বিতীয় পথ ধরেন। তিনি ঈমানের ব্যাখ্যা দেন সাদ্দাকতুম দিয়ে, মানে সত্য বলে মেনে নিলে: তোমরা তা মেনে নিলে এমন অবস্থায়, যখন মেনে নেওয়া আর কোনো কাজে আসে না। দুই পাঠই শেষে এক জায়গায় গিয়ে মেলে। যা নিয়ে তারা ঠাট্টা করত, শেষমেশ সেটাই তারা মানবে, আর মানবে কেবল তা এসে পড়ার পর।"
+          },
+          {
+            "en": "The verse closes with wa-qad kuntum bihi tasta'jilun, 'when you were hastening it'. Al-Qurtubi takes the 'it' to be the punishment, and al-Baghawi says they hastened it in denial and mockery. At-Tabari draws the line between before and now: before now you were hastening it while denying it would ever come down, so taste now what you used to deny. The Muyassar keeps the bare shape of the verse: after Allah's punishment has fallen on you, O mushrikun, do you believe at a time when faith does not benefit you?",
+            "bn": "আয়াত শেষ হয় ওয়া কাদ কুনতুম বিহি তাসতা'জিলূন দিয়ে, 'অথচ তোমরা তো তা তাড়াতাড়ি চাইছিলে'। কুরতুবী বলেন, এখানে 'তা' মানে শাস্তি। বাগাভী বলেন, তারা তা তাড়াতাড়ি চাইত অস্বীকার আর উপহাসের সুরে। তাবারী আগে আর এখনের মাঝে রেখা টানেন: এর আগে তোমরা তা তাড়াতাড়ি চাইতে, আর বলতে তা কখনো নামবে না। কাজেই যা অস্বীকার করতে, এখন তার স্বাদ নাও। মুয়াসসার আয়াতের সাদামাটা কাঠামোটুকু ধরে রাখে: হে মুশরিকরা, আল্লাহর শাস্তি তোমাদের উপর এসে পড়ার পর কি এমন সময়ে ঈমান আনছ, যখন ঈমান আর কাজে আসে না?"
+          },
+          {
+            "en": "As-Sa'di hears 'now?' as rebuke and reproach, spoken in the very state in which they claim to believe: now you believe, in hardship and distress? He ends his comment on the verse with a sentence that binds the hastening to its result: this is what your own hands did, and this is what you were hastening. The thing they had called for is the thing that came, and nothing in the verse lets them say it arrived unannounced.",
+            "bn": "সা'দী 'এখন?' শব্দে শোনেন তিরস্কার আর ভর্ৎসনা। কথাটা বলা হয় ঠিক সেই অবস্থায়, যখন তারা দাবি করছে যে ঈমান এনেছে: এই কষ্ট আর বিপদের মধ্যে এখন ঈমান আনছ? আয়াতের আলোচনা তিনি শেষ করেন এমন একটি বাক্যে, যা তাড়াহুড়োকে তার পরিণতির সঙ্গে বেঁধে দেয়: এ তোমাদের নিজের হাতের কামাই, আর এটাই তোমরা তাড়াতাড়ি চাইছিলে। যা তারা ডেকে এনেছিল, এসেছে ঠিক সেটাই। আগে থেকে জানানো হয়নি, এমন অজুহাত দেওয়ার সুযোগ আয়াত তাদের রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Accepted Before It Falls",
+          "bn": "নেমে আসার আগেই কবুল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di states the rule behind the verse. Faith does not benefit once Allah's punishment has descended. It is Allah's way with His servants, he says, that He accepts their plea when they turn to Him before the punishment falls; once it has fallen, no soul's faith benefits it. He brings two witnesses from the Qur'an. One is Pharaoh, whose 'I believe' as the drowning overtook him was answered in 10:91 with the same word, 'now?'. The other is 40:85: their faith did not help them once they saw Our might.",
+            "bn": "আয়াতের পেছনের নিয়মটা সা'দী স্পষ্ট করে বলেন। আল্লাহর শাস্তি নেমে আসার পর ঈমান আর কাজে আসে না। তিনি বলেন, বান্দাদের সঙ্গে আল্লাহর রীতি হলো, শাস্তি নেমে আসার আগে তারা ফিরে এসে মাফ চাইলে তিনি তা কবুল করেন। আর শাস্তি একবার নেমে এলে কারও ঈমান তার কোনো উপকারে আসে না। এর পক্ষে তিনি কুরআন থেকে দুটি সাক্ষ্য আনেন। একটি ফিরআউন। ডুবে যাওয়ার মুহূর্তে সে বলেছিল 'আমি ঈমান আনলাম', আর ১০:৯১ আয়াতে তার জবাব এসেছে ঠিক এই শব্দে: 'এখন?' অন্যটি ৪০:৮৫: আমার শাস্তি দেখার পর তাদের ঈমান তাদের কোনো কাজে আসেনি।"
+          },
+          {
+            "en": "Ibn Kathir reaches for the same pattern. When the punishment comes to them, he says, they will speak as 32:12 records, saying that now they have seen and heard. He also quotes 40:84 and 40:85, where those who saw Allah's might declared belief in Him alone, and their faith did not help them, the way of Allah with His servants. So as-Sa'di and Ibn Kathir, writing on this verse, both turn to Surat Ghafir for the same rule. The Qur'an states it in more than one place, and each time the lateness is the point.",
+            "bn": "ইবন কাসীরও একই ধারার দিকে হাত বাড়ান। তিনি বলেন, শাস্তি যখন তাদের কাছে আসবে, তারা সেই কথা বলবে যা ৩২:১২ আয়াতে আছে: এবার আমরা দেখলাম আর শুনলাম। এরপর তিনি উদ্ধৃত করেন ৪০:৮৪ ও ৪০:৮৫ আয়াত। সেখানে যারা আল্লাহর শাস্তি দেখল, তারা এক আল্লাহর উপর ঈমানের ঘোষণা দিল, কিন্তু সে ঈমান তাদের কোনো কাজে আসেনি। বান্দাদের সঙ্গে আল্লাহর রীতি এমনই। ফলে এ আয়াতের আলোচনায় সা'দী আর ইবন কাসীর দুজনেই একই নিয়মের জন্য সূরা গাফিরের দিকে ফেরেন। কুরআন কথাটা একাধিক জায়গায় বলেছে, আর প্রতিবারই আসল বিষয় হলো দেরি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen Coming From a Distance",
+          "bn": "দূর থেকে দেখা শাস্তি"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an widens the moment: the punishment may come at the time of death, or before it. It adds that in this world repentance can be accepted if it comes before the punishment actually falls, and that once the punishment strikes it is not accepted. Under this very rule it places the people of Yunus (AS), whose story comes near the end of the surah at 10:98: they saw the punishment coming from a distance, repented earnestly, and it was withdrawn. Had it struck them first, Ma'arif says, their repentance would have stayed unaccepted.",
+            "bn": "মাআরিফুল কুরআন মুহূর্তটাকে আরও বড় করে দেখে: শাস্তি আসতে পারে মৃত্যুর সময়ে, আবার তার আগেও। সেখানে আরও বলা হয়, দুনিয়াতে শাস্তি সত্যিই নেমে আসার আগে তওবা করলে তা কবুল হতে পারে। শাস্তি একবার আঘাত হানলে তওবা আর কবুল হয় না। এই নিয়মের মধ্যেই সে ইউনুস (আঃ)-এর কওমকে রাখে, যাদের কথা সূরার শেষ দিকে ১০:৯৮ আয়াতে আসছে। তারা দূর থেকে শাস্তি আসতে দেখেছিল, মন থেকে তওবা করেছিল, ফলে শাস্তি তুলে নেওয়া হয়। মাআরিফুল কুরআন বলে, শাস্তি আগে আঘাত হানলে তাদের তওবাও কবুল হতো না।"
+          },
+          {
+            "en": "That story has its own verse, and it is pointed to here only because Ma'arif ties it to this rule. Ma'arif also cites a narration on how long repentance stays open as death approaches, without naming a collection. At-Tirmidhi records a report on that subject (no. 3537) and grades it hasan gharib; Ibn Majah records one (no. 4253) and gives no grading. Since the collector who grades it calls it gharib, it is only mentioned here and nothing is built on it. None of the tafsir read for these verses attaches a sound hadith to them.",
+            "bn": "সে কাহিনির জন্য আলাদা আয়াত আছে। এখানে শুধু ইঙ্গিত দেওয়া হলো, কারণ মাআরিফুল কুরআন তাকে এ নিয়মের সঙ্গে যুক্ত করে। মৃত্যু ঘনিয়ে এলে তওবার দরজা কতক্ষণ খোলা থাকে, সে বিষয়ে মাআরিফুল কুরআন একটি বর্ণনাও আনে, তবে কোনো সংকলনের নাম বলে না। তিরমিযী এ বিষয়ের একটি বর্ণনা এনেছেন (নং ৩৫৩৭) এবং একে হাসান গারীব বলেছেন। ইবন মাজাহও একটি বর্ণনা এনেছেন (নং ৪২৫৩), কোনো মান উল্লেখ করেননি। মান যিনি বলেছেন তিনি একে গারীব বলেছেন বলে এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি। এ আয়াতগুলোর জন্য পড়া কোনো তাফসীর এগুলোর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Taste That Does Not Lift",
+          "bn": "যে স্বাদ আর কাটে না"
+        },
+        "p": [
+          {
+            "en": "10:52 opens with thumma again, and none of the commentators read here stops on it: thumma qila, then it will be said. Al-Qurtubi names the speakers as the keepers of Hell. Ibn Kathir places the words on the Day of Resurrection, said to them by way of reproach and rebuke, and sets beside them 52:13 to 52:16, where they are driven into the Fire they used to deny. As-Sa'di dates them to the moment when they are paid their deeds in full on that Day.",
+            "bn": "১০:৫২ আয়াতও শুরু হয় সুম্মা দিয়ে, আর এখানে পড়া তাফসীরগুলোর কোনোটিই শব্দটি নিয়ে থামে না: সুম্মা কীলা, তারপর বলা হবে। কুরতুবী বক্তাদের পরিচয় দেন: জাহান্নামের রক্ষীরা কথাটা বলবে। ইবন কাসীর কথাটাকে রাখেন কিয়ামতের দিনে, যখন তা বলা হবে তিরস্কার আর ভর্ৎসনা হিসেবে। পাশে তিনি রাখেন ৫২:১৩ থেকে ৫২:১৬ আয়াত, যেখানে তাদের ঠেলে নেওয়া হয় সেই আগুনের দিকে, যাকে তারা মিথ্যা বলত। সা'দী সময়টা ঠিক করেন সেদিন, যখন তাদের আমলের পুরো প্রতিদান বুঝিয়ে দেওয়া হবে।"
+          },
+          {
+            "en": "Dhuqu 'adhaba l-khuld: taste the punishment of permanence. At-Tabari glosses the taste with a harder verb, tajarra'u, gulp it down: Allah's punishment, lasting for you forever, which has no perishing and no passing away. Al-Qurtubi defines it as the punishment that is not cut off. As-Sa'di: the punishment in which you will abide forever, which will not be eased for you for an hour. The three glosses look at the word from three sides: no end, no break, and no relief.",
+            "bn": "যূকূ আযাবাল খুলদ: স্থায়ী শাস্তির স্বাদ নাও। তাবারী 'স্বাদ নাও'-এর ব্যাখ্যায় আরও কঠিন একটি ক্রিয়া আনেন, তাজাররাউ, মানে ঢোকে ঢোকে গিলে নাও। এ আল্লাহর সেই শাস্তি, যা তোমাদের জন্য চিরকাল থাকবে, যার কোনো বিনাশ নেই, কোনো অবসান নেই। কুরতুবীর সংজ্ঞায় এ সেই শাস্তি, যা কখনো থামে না। সা'দী বলেন, এ সেই শাস্তি যাতে তোমরা চিরকাল থাকবে, আর এক মুহূর্তের জন্যও তা হালকা করা হবে না। তিনটি ব্যাখ্যা শব্দটাকে দেখে তিন দিক থেকে: শেষ নেই, বিরতি নেই, স্বস্তিও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wronged Whom, Earned What",
+          "bn": "কার উপর যুলম, কী কামাই"
+        },
+        "p": [
+          {
+            "en": "Lilladhina zalamu, to those who wronged. At-Tabari and the Muyassar both supply whom they wronged: themselves, by their disbelief in Allah. Al-Baghawi glosses the verb with a single word, ashraku, they associated partners with Him. So there are two glosses: the wrong is the disbelief by which they harmed themselves, or it is the setting up of partners beside Allah. Either way the wrong is their own, and so, the verse goes on to say, is the repayment.",
+            "bn": "লিল্লাযীনা যালামূ, যারা যুলম করেছিল তাদের। কার উপর যুলম, তাবারী ও মুয়াসসার দুজনেই তা স্পষ্ট করেন: নিজেদের উপর, আল্লাহর সঙ্গে কুফরি করে। বাগাভী ক্রিয়াটির ব্যাখ্যা দেন এক শব্দে, আশরাকূ: তারা আল্লাহর সঙ্গে শরীক করেছিল। তাহলে ব্যাখ্যা দুটি। যুলম মানে হয় সেই কুফরি, যা দিয়ে তারা নিজেদের ক্ষতি করেছে, নয়তো আল্লাহর সঙ্গে শরীক দাঁড় করানো। যেটাই হোক, যুলমটা তাদের নিজেদের। আর আয়াত সামনে গিয়ে জানায়, প্রতিদানটাও তাদের নিজেদের কামাই।"
+          },
+          {
+            "en": "Hal tujzawna illa bima kuntum taksibun: are you being repaid except for what you used to earn? At-Tabari renders it 'look, are you being requited', and names the earnings: what you did in your lives, before your deaths, of disobedience to Allah. As-Sa'di lists them: disbelief, denial and sins. Al-Qurtubi calls it the repayment for your disbelief, and al-Baghawi adds two words, fi d-dunya, in the world. The question is built so that only one answer is possible, and that answer is a statement of justice.",
+            "bn": "হাল তুজযাওনা ইল্লা বিমা কুনতুম তাকসিবূন: তোমরা যা কামাতে, তা ছাড়া অন্য কিছুর প্রতিদান কি পাচ্ছ? তাবারী একে এভাবে বলেন: দেখো তো, তোমাদের কি অন্য কিছুর প্রতিফল দেওয়া হচ্ছে? কামাই বলতে তিনি বোঝান মৃত্যুর আগে জীবদ্দশায় আল্লাহর যত নাফরমানি তোমরা করেছ। সা'দী তালিকা দেন: কুফরি, মিথ্যা প্রতিপন্ন করা আর গুনাহ। কুরতুবী বলেন, এ তোমাদের কুফরির প্রতিদান। বাগাভী দুটি শব্দ যোগ করেন, ফিদ দুনইয়া, মানে দুনিয়াতে। প্রশ্নটা এমনভাবে গড়া যে জবাব হতে পারে একটাই, আর সেই জবাব ইনসাফের ঘোষণা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering Now While It Counts",
+          "bn": "সময় থাকতেই জবাব"
+        },
+        "p": [
+          {
+            "en": "These verses address the mushrikun who demanded that the punishment be hastened, as at-Tabari and the Muyassar name them, and they tell what will be said to those who meet it in that state. They describe what the text describes and license nothing against any living person or community. No reader is given the right to tell another that his door is shut, or to pronounce 'now?' over anyone. The verses are meant to be read in the first person.",
+            "bn": "এ আয়াতগুলোর সম্বোধন সেই মুশরিকদের প্রতি, যারা শাস্তি তাড়াতাড়ি নিয়ে আসার দাবি করত। তাবারী ও মুয়াসসার তাদের এ নামেই ডাকেন। আর আয়াতগুলো জানায়, সেই অবস্থায় যারা শাস্তির মুখোমুখি হবে, তাদের কী বলা হবে। কুরআনের ভাষ্যে যা আছে, আয়াতগুলো শুধু তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এগুলো কোনো অনুমতি দেয় না। কাউকে 'তোমার দরজা বন্ধ' বলার, কিংবা কারও উপর 'এখন?' উচ্চারণ করার অধিকার কোনো পাঠককে দেওয়া হয়নি। আয়াতগুলো পড়তে হয় নিজের দিকে তাকিয়ে।"
+          },
+          {
+            "en": "Three questions are left over. What do I accept as true in principle but mean to act on only once I can see it? Which warning have I turned into a joke, or a 'so when?', so that I would not have to carry it? And what am I earning now, knowing that 10:52 promises repayment of exactly that and nothing beyond it? The verse asked its first hearers when they would believe. It puts the same question to every reader, and it wants the answer while an answer can still be given.",
+            "bn": "শেষে তিনটি প্রশ্ন থেকে যায়। কোন কথাকে আমি নীতিগতভাবে সত্য মানি, অথচ ঠিক করে রেখেছি চোখে দেখার পরেই সে অনুযায়ী চলব? কোন সতর্কবাণীকে আমি ঠাট্টা বানিয়েছি, কিংবা 'তা কবে আসবে?' বলে উড়িয়ে দিয়েছি, যাতে তার ভার বইতে না হয়? আর আজ আমি কী কামাচ্ছি, যখন জানি ১০:৫২ আয়াত হুবহু তারই প্রতিদানের কথা বলে, তার বেশি কিছুর নয়? আয়াতটি তার প্রথম শ্রোতাদের জিজ্ঞেস করেছিল, তারা কবে ঈমান আনবে। একই প্রশ্ন সে রাখে প্রত্যেক পাঠকের সামনে, আর জবাব চায় এমন সময়ে, যখন জবাব দেওয়া এখনো সম্ভব।"
+          }
+        ]
+      }
+    ]
+  },
   "10:54": {
     "sections": [
       {

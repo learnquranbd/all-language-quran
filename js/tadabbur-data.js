@@ -45117,6 +45117,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Their end is told so that you heed your own warning now. Stay in the company of those who follow the truth, and hold what you inherit as a trust.",
     "lessonBn": "তাদের পরিণামের কথা বলা হয়েছে, যেন আপনি এখনই নিজের সতর্কবাণীতে কান দেন। সত্যের অনুসারীদের সঙ্গে থাকুন, আর যা উত্তরাধিকার সূত্রে পেয়েছেন তাকে আমানত হিসেবে ধরে রাখুন।"
+  },
+  "10:51-52": {
+    "reflectionEn": "They kept asking when the promised punishment would come, as if they were asking for it. The answer turns their question round: when it has actually fallen, will you believe in it then? Now? The word stands alone in the verse, one short question with all the lost time inside it. Belief that waits for the blow is refused not because it is false but because it is late. Then comes the word for those who wronged: taste the punishment that lasts, and know you are repaid only for what you earned. Nothing is added to them and nothing is invented. The time for believing is today, while nothing has struck. Which truth am I still waiting to see before I accept it?",
+    "reflectionBn": "তারা বারবার জানতে চাইত, প্রতিশ্রুত শাস্তি কবে আসবে। প্রশ্নের ভঙ্গিটা ছিল যেন শাস্তিটাই তারা চেয়ে নিচ্ছে। জবাব তাদের প্রশ্নটাই উল্টে দেয়: যখন তা সত্যিই এসে পড়বে, তখন কি ঈমান আনবে? এখন? আয়াতে শব্দটা একা দাঁড়িয়ে আছে। ছোট্ট একটা প্রশ্ন, অথচ তার ভেতরে হারিয়ে যাওয়া সব সময়। আঘাতের অপেক্ষায় থাকা ঈমান মিথ্যা বলে ফেরত যায় না, ফেরত যায় দেরি হয়ে গেছে বলে। এরপর যারা যুলম করেছে তাদের বলা হয়: চিরস্থায়ী শাস্তির স্বাদ নাও, আর জেনে রাখো, যা কামিয়েছ শুধু তারই প্রতিদান পাচ্ছ। তাদের উপর কিছু বাড়িয়ে চাপানো হয় না, বানিয়েও কিছু বলা হয় না। ঈমানের সময় আজই, যখন কিছুই এসে পড়েনি। কোন সত্যটা মেনে নেওয়ার আগে আমি এখনো নিজের চোখে দেখার অপেক্ষায় বসে আছি?",
+    "pointsEn": [
+      "What do I already know to be true but am waiting to see with my own eyes before I act on it?",
+      "Have I ever joked about a warning, or asked \"so when?\", as a way of not taking it seriously?",
+      "If a repentance I keep postponing were refused for being late, which one would it be?",
+      "Do I read Allah's delay as forgetting, or as the time He has given me to turn back?",
+      "What am I earning today that I would be content to be repaid with exactly?"
+    ],
+    "pointsBn": [
+      "কোন কথাটা সত্য বলে আমি জানি, অথচ নিজের চোখে না দেখা পর্যন্ত সে অনুযায়ী চলছি না?",
+      "কোনো সতর্কবাণীকে গুরুত্ব না দেওয়ার জন্য আমি কি কখনো তা নিয়ে ঠাট্টা করেছি, কিংবা বলেছি, \"তা কবে আসবে?\"",
+      "যে তওবা আমি দিনের পর দিন পিছিয়ে যাচ্ছি, দেরির কারণে তা যদি কবুল না হয়, সেটা কোনটা হবে?",
+      "আল্লাহর দেরি করাকে আমি কি ভুলে যাওয়া ভাবি, নাকি ফিরে আসার জন্য তাঁর দেওয়া সময়?",
+      "আজ আমি এমন কী কামাচ্ছি, যার হুবহু প্রতিদান পেলে আমি খুশি থাকব?"
+    ],
+    "lessonEn": "Believe and turn back while it still counts. Faith that waits for the punishment to arrive comes too late, and everyone is repaid only for what they earned.",
+    "lessonBn": "যতক্ষণ তা কাজে আসে, ততক্ষণেই ঈমান আনুন আর ফিরে আসুন। শাস্তি নেমে আসার অপেক্ষায় থাকা ঈমান দেরিতে আসে, আর প্রত্যেকে শুধু নিজের কামাইয়েরই প্রতিদান পায়।"
   }
 };
 
