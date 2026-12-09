@@ -51051,6 +51051,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stop setting Allah terms for your faith; heed the signs He has already given, and leave what lies in His hands with Him.",
     "lessonBn": "নিজের ঈমানের জন্য আল্লাহকে শর্ত বেঁধে দেওয়া বন্ধ করুন। তিনি যে নিদর্শন আগেই দিয়েছেন তা মেনে নিন, আর যা তাঁর হাতে তা তাঁর কাছেই ছেড়ে দিন।"
+  },
+  "29:43": {
+    "reflectionEn": "A parable is quickly heard and easily enjoyed. A spider spins a house, and it is the frailest of houses. The picture is vivid, and the listener nods. Then this verse pauses and says that the parables are struck for people, yet only those who know truly grasp them. Grasping is more than nodding. It means seeing what the picture was struck for, turning it over, applying it to my own life, and keeping it in the heart. The verse is not a ranking of other people. It is a mirror. When I meet a parable in the Qur'an, do I take in its meaning, or only admire the image and move on?",
+    "reflectionBn": "উপমা শুনতে সময় লাগে না, ভালো লাগতেও না। মাকড়সা ঘর বানায়, আর সে ঘর সব ঘরের চেয়ে দুর্বল। ছবিটা চোখে ভাসে, শ্রোতা মাথা নাড়ে। এ আয়াত ঠিক সেখানে থেমে বলে, উপমাগুলো মানুষের জন্যই দেওয়া, অথচ সত্যিকারভাবে বোঝে কেবল জ্ঞানীরা। বোঝা মানে মাথা নাড়া নয়। বোঝা মানে দেখা, ছবিটা কীসের জন্য আঁকা; বারবার নেড়েচেড়ে দেখা; নিজের জীবনের সঙ্গে মিলিয়ে নেওয়া; আর অন্তরে ধরে রাখা। অন্যদের মাপার তালিকা এ আয়াত নয়, এ এক আয়না। কুরআনের কোনো উপমার সামনে দাঁড়ালে আমি কি তার অর্থটা নিই, নাকি শুধু ছবির তারিফ করে এগিয়ে যাই?",
+    "pointsEn": [
+      "Which parable of the Qur'an have I heard many times without asking what in my own life it was struck for?",
+      "When a verse leaves me puzzled, do I come back to it, or let it pass and forget that I did not understand?",
+      "Has what I know about Allah reached my heart, or does it stay in my memory, ready to be quoted?",
+      "Have I ever used a verse like this to judge someone else's understanding instead of testing my own?",
+      "Which parable could I sit with this week until it changes how I see something in my life?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন উপমা আমি বহুবার শুনেছি, অথচ কখনো ভাবিনি আমার নিজের জীবনের কোন জায়গার জন্য সেটা দেওয়া?",
+      "কোনো আয়াত বুঝতে না পারলে আমি কি আবার তার কাছে ফিরে যাই, নাকি পাশ কাটিয়ে ভুলে যাই যে বুঝিনি?",
+      "আল্লাহ সম্পর্কে যা জানি, তা কি আমার অন্তরে পৌঁছেছে, নাকি শুধু স্মৃতিতে জমা আছে, উদ্ধৃতি দেওয়ার অপেক্ষায়?",
+      "নিজের বোঝাটা যাচাই না করে এমন আয়াত দিয়ে আমি কি কখনো অন্যের বোঝা মেপেছি?",
+      "এ সপ্তাহে কোন উপমাটা নিয়ে আমি এতক্ষণ বসতে পারি, যতক্ষণ না জীবনের কোনো কিছুকে আমি নতুন চোখে দেখি?"
+    ],
+    "lessonEn": "Do not stop at admiring the Qur'an's parables; ponder them, apply them to your own life, and let what you learn of Allah reach your heart.",
+    "lessonBn": "কুরআনের উপমার শুধু তারিফ করে থেমে যাবেন না; সেগুলো নিয়ে ভাবুন, নিজের জীবনে মিলিয়ে নিন, আর আল্লাহ সম্পর্কে যা শেখেন তা অন্তরে পৌঁছাতে দিন।"
   }
 };
 

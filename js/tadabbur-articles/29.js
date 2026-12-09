@@ -2523,6 +2523,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "29:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Comment After the Web",
+          "bn": "জালের উপমার পরে মন্তব্য"
+        },
+        "p": [
+          {
+            "en": "Wa tilka l-amthalu nadribuha li-n-nas, wa ma ya'qiluha illa l-'alimun: and these parables We strike for people, and none grasps them but those who know. The Arabic has eight words, and no new parable among them. The verse steps back from the parable just given. In 29:41 those who take protectors besides Allah were likened to the spider that takes a house, the frailest of houses, and 29:42 added that Allah knows whatever they call on besides Him. Now the passage speaks about its own method.",
+            "bn": "ওয়া তিলকাল আমসালু নাদরিবুহা লিন্নাস, ওয়া মা ইয়া'কিলুহা ইল্লাল 'আলিমূন: এসব উপমা আমি মানুষের জন্য দিই, আর জ্ঞানীরা ছাড়া কেউ সেগুলো বোঝে না। আরবিতে আটটি শব্দ, তার মধ্যে নতুন কোনো উপমা নেই। এইমাত্র যে উপমা এল, আয়াতটি তা থেকে একটু সরে দাঁড়িয়ে কথা বলে। ২৯:৪১ আয়াতে আল্লাহকে ছেড়ে যারা অভিভাবক ধরে, তাদের তুলনা করা হয়েছে ঘর বানানো মাকড়সার সঙ্গে, আর সে ঘর সব ঘরের চেয়ে ঠুনকো। ২৯:৪২ আয়াত যোগ করেছে, আল্লাহকে ছেড়ে তারা যাকেই ডাকুক, আল্লাহ তা জানেন। এবার আলোচনা নিজের পদ্ধতির দিকে ফেরে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the link this way: after the weakness of the disbelievers' gods has been compared with a cobweb, Allah stresses that He gives such clear examples to make the truth of His Oneness plain, though only the knowledgeable draw benefit from them and people at large do not ponder. Al-Baghawi widens the reference. The parables meant, he says, are those of the Qur'an that liken the state of this community's disbelievers to the state of the disbelievers of earlier nations. That fits what came just before: 'Ad, Thamud, Qarun, Pharaoh and Haman, each seized for his sin, in 29:38 to 29:40.",
+            "bn": "মাআরিফুল কুরআনের ব্যাখ্যায় যোগসূত্রটা এমন: কাফিরদের উপাস্যদের দুর্বলতাকে মাকড়সার জালের সঙ্গে তুলনা করার পর আল্লাহ জোর দিয়ে জানাচ্ছেন, তাওহীদের সত্য স্পষ্ট করতেই তিনি এমন পরিষ্কার উপমা দেন। তবে উপকার পায় কেবল জ্ঞানীরা, সাধারণ মানুষ এ নিয়ে ভাবে না। বাগাভী পরিসরটা আরও বড় করেন। তাঁর মতে এখানে কুরআনের সেই উপমাগুলোর কথা, যেগুলো এই উম্মাহর কাফিরদের অবস্থাকে আগের জাতিগুলোর কাফিরদের অবস্থার সঙ্গে মিলিয়ে দেখায়। ঠিক আগের আয়াতগুলোর সঙ্গে কথাটা মেলে। ২৯:৩৮ থেকে ২৯:৪০ আয়াতে আদ, সামূদ, কারূন, ফেরাউন ও হামান, প্রত্যেককে তার গুনাহর কারণে পাকড়াও করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Likenesses Set Side by Side",
+          "bn": "পাশাপাশি রাখা সাদৃশ্য"
+        },
+        "p": [
+          {
+            "en": "At-Tabari defines the noun first. Al-amthal, he says, are al-ashbah wa-n-naza'ir, the likenesses and counterparts, things set side by side because each resembles the other. Then the verb. Nadribuha li-n-nas becomes, in his paraphrase, numaththiluha wa nushabbihuha wa nahtajju biha li-n-nas: We set them up as likenesses, We draw the resemblance, and We argue by them for people. The last of his three verbs deserves notice. Read that way, a parable is not ornament laid over an argument. It is itself the argument, given in a form the hearer can check against what he already knows.",
+            "bn": "তাবারী আগে বিশেষ্যটির অর্থ বলেন। তাঁর ভাষায় আল-আমসাল হলো আল-আশবাহ ওয়ান-নাযাইর: সাদৃশ্য আর প্রতিরূপ, অর্থাৎ যেসব জিনিসের একটার সঙ্গে আরেকটার মিল আছে বলে পাশাপাশি রাখা হয়। তারপর ক্রিয়া। নাদরিবুহা লিন্নাস কথাটাকে তিনি খুলে বলেন তিনটি ক্রিয়া দিয়ে: আমি সেগুলোকে সাদৃশ্য হিসেবে দাঁড় করাই, মিলটা দেখিয়ে দিই, আর সেগুলো দিয়ে মানুষের সামনে যুক্তি দিই। শেষ ক্রিয়াটা খেয়াল করার মতো। এভাবে পড়লে উপমা যুক্তির গায়ে চাপানো অলংকার নয়। উপমাটাই যুক্তি, এমন রূপে দেওয়া, যা শ্রোতা নিজের জানা জিনিসের সঙ্গে মিলিয়ে যাচাই করতে পারে।"
+          },
+          {
+            "en": "To show that striking a parable was ordinary Arabic speech, at-Tabari quotes a line of the poet al-A'sha: hal tadhkuru l-'ahda min Tanammusa idh tadribu li qa'idan biha mathala, do you remember the time at Tanammus, when you sat there and struck a parable for me? The poet uses the same verb, daraba, for setting out a likeness in conversation. So the Qur'an did not coin the phrase. It took a way of speaking that its first hearers already used among themselves, and turned it to its own purpose.",
+            "bn": "উপমা দেওয়া যে আরবদের রোজকার কথাবার্তারই অংশ ছিল, তা দেখাতে তাবারী কবি আ'শার একটি চরণ আনেন: হাল তাযকুরুল 'আহদা মিন তানাম্মুসা ইয তাদরিবু লী কা'ইদান বিহা মাসালা। অর্থাৎ, তানাম্মুসের সেই দিনগুলোর কথা মনে আছে, যখন তুমি সেখানে বসে আমাকে একটা উপমা শুনিয়েছিলে? কথার মাঝে সাদৃশ্য তুলে ধরতে কবিও একই ক্রিয়া ব্যবহার করেছেন, দারাবা। কাজেই কথাটা কুরআনের নতুন বানানো নয়। প্রথম শ্রোতারা নিজেদের মধ্যে যেভাবে কথা বলত, কুরআন সেই ভঙ্গিটাই নিয়েছে, আর তাকে কাজে লাগিয়েছে নিজের উদ্দেশ্যে।"
+          },
+          {
+            "en": "Al-Baghawi glosses al-amthal with the same word, al-ashbah, and then defines the single parable: al-mathal is kalam sa'ir, a saying that circulates, carrying a likening of what comes later to what came before. A saying circulates because it keeps fitting new cases, each measured against the old words. For nadribuha he and al-Qurtubi both give nubayyinuha, We make them clear. The commentators thus hold two sides of the verb together. At-Tabari stresses the likening and the arguing; al-Baghawi and al-Qurtubi stress the making plain.",
+            "bn": "বাগাভীও আল-আমসালের অর্থ করেন একই শব্দে, আল-আশবাহ। তারপর আলাদা করে মাসালের সংজ্ঞা দেন: মাসাল হলো কালামুন সাইর, লোকমুখে চলতে থাকা কথা, যাতে পরের কোনো কিছুকে আগের কোনো কিছুর সঙ্গে তুলনা করা থাকে। এমন কথা মুখে মুখে ঘোরে, কারণ নতুন নতুন ঘটনায় তা খাপ খেয়ে যায়, আর প্রতিটি ঘটনা মাপা হয় পুরোনো কথাটা দিয়ে। নাদরিবুহা শব্দের অর্থে বাগাভী ও কুরতুবী দুজনেই বলেন নুবাইয়িনুহা: আমি সেগুলো স্পষ্ট করে দিই। ফলে ক্রিয়াটির দুই দিকই তাফসীরকারদের হাতে একসঙ্গে ধরা থাকে। তাবারীর জোর তুলনা আর যুক্তির উপর, বাগাভী ও কুরতুবীর জোর স্পষ্ট করে দেওয়ার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Struck for Whom",
+          "bn": "উপমা কাদের জন্য"
+        },
+        "p": [
+          {
+            "en": "Li-n-nas: for people. Al-Baghawi reports Muqatil's narrower reading, that the people meant are the disbelievers of Makka, the first to hear the spider's house and the roll of ruined nations before it. As-Sa'di reads the preposition as purpose: for their sake, for their benefit and their teaching. Parables, he explains, are among the ways that make knowledge clear, because they bring things known by reason near through things known by the senses, and so the meaning sought comes into view. For that reason he calls them a benefit for people in general.",
+            "bn": "লিন্নাস: মানুষের জন্য। বাগাভী মুকাতিলের একটি সংকীর্ণ ব্যাখ্যা আনেন: এখানে মানুষ মানে মক্কার কাফিররা। মাকড়সার ঘরের উপমা আর তার আগে ধ্বংস হওয়া জাতিগুলোর তালিকা প্রথম তারাই শুনেছিল। সা'দী অব্যয়টিকে পড়েন উদ্দেশ্য হিসেবে: তাদের জন্য, তাদের উপকার আর শিক্ষার জন্য। তিনি বুঝিয়ে বলেন, জ্ঞানকে স্পষ্ট করার যত পথ আছে, উপমা তার একটি। কারণ যা বুদ্ধি দিয়ে বুঝতে হয়, উপমা তাকে কাছে এনে দেয় এমন কিছুর মাধ্যমে, যা ইন্দ্রিয় দিয়ে ধরা যায়। তখন কাঙ্ক্ষিত অর্থটা পরিষ্কার হয়ে ওঠে। এ কারণেই তিনি উপমাকে বলেন সব মানুষের জন্য কল্যাণ।"
+          },
+          {
+            "en": "The Muyassar puts it in a short clause: We strike these parables for people so that they may benefit from them and learn from them. The readings do not pull against each other. Muqatil names who first heard the verse; as-Sa'di and the Muyassar name what the parables are for, and that purpose reaches whoever hears them afterwards. What the verse goes on to say is that, though they are set before everyone, they are taken up by some: the hearing is shared, the grasping is not.",
+            "bn": "মুয়াসসার কথাটা বলে ছোট এক বাক্যে: এসব উপমা আমি মানুষের জন্য দিই, যাতে তারা উপকৃত হয় আর এগুলো থেকে শেখে। ব্যাখ্যাগুলো পরস্পরের বিরুদ্ধে যায় না। মুকাতিল জানান আয়াতটি প্রথম কারা শুনেছিল। সা'দী ও মুয়াসসার জানান উপমাগুলো কীসের জন্য, আর সেই উদ্দেশ্য পরে যে-ই শুনুক, তার কাছেও পৌঁছায়। কিন্তু আয়াতের পরের অংশ জানিয়ে দেয়, সবার সামনে রাখা হলেও হাতে তুলে নেয় কেউ কেউ। শোনাটা সবার, বোঝাটা সবার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grasping, Not Merely Hearing",
+          "bn": "শোনা নয়, ধরতে পারা"
+        },
+        "p": [
+          {
+            "en": "Wa ma ya'qiluha: and none grasps them. The verb is ya'qilu, the verb of 'aql, reason. Al-Qurtubi glosses it with a single word, yafhamuha, understands them. Ibn Kathir uses two: ma yafhamuha wa yatadabbaruha, none understands them and ponders them. The second verb carries the reader beyond the first. A parable can be understood in the moment of hearing it. Pondering it means coming back to it, turning it over, and following it to where it points, which takes longer than a moment and asks more of the hearer.",
+            "bn": "ওয়া মা ইয়া'কিলুহা: আর কেউ সেগুলো বোঝে না। ক্রিয়াটি ইয়া'কিলু, যা আকল বা বুদ্ধির ক্রিয়া। কুরতুবী এর অর্থ দেন এক শব্দে, ইয়াফহামুহা: সেগুলো বোঝে। ইবন কাসীর দেন দুটি শব্দ: মা ইয়াফহামুহা ওয়া ইয়াতাদাব্বারুহা, কেউ সেগুলো বোঝে না, সেগুলো নিয়ে গভীরভাবে ভাবেও না। দ্বিতীয় ক্রিয়াটি পাঠককে প্রথমটির চেয়ে বেশি দূর নিয়ে যায়। শোনার মুহূর্তেই উপমা বোঝা যেতে পারে। কিন্তু তা নিয়ে ভাবা মানে বারবার ফিরে আসা, নেড়েচেড়ে দেখা, আর উপমাটা যেদিকে ইঙ্গিত করে সেদিকে এগোনো। এতে সময় বেশি লাগে, শ্রোতার কাছে দাবিও বেশি।"
+          },
+          {
+            "en": "At-Tabari spells out what is grasped. None of them, he says, grasps that these parables We strike for people hit what is right and true in the matter they were struck to illustrate, except those who know. On his reading, to grasp a parable is to see that it fits. Applied to this passage, that means seeing that the spider's house really is what reliance on anything besides Allah amounts to. A hearer who enjoys the picture but never checks it against its target has heard the parable without yet grasping it.",
+            "bn": "কী বুঝতে হবে, তাবারী তা খুলে বলেন। তাঁর কথায়, মানুষের জন্য দেওয়া এসব উপমা যে বিষয়ের জন্য দেওয়া হয়েছে, সে বিষয়ে ঠিক আর সত্য কথাটাই ধরেছে, এটা জ্ঞানীরা ছাড়া কেউ বোঝে না। তাঁর ব্যাখ্যায় উপমা বোঝা মানে দেখতে পাওয়া যে উপমাটা খাপে খাপে মিলে যায়। এ অংশে প্রয়োগ করলে এর মানে দাঁড়ায়, মানুষ চিনতে পারে যে আল্লাহ ছাড়া অন্য কিছুর উপর ভরসা আসলেই মাকড়সার ঘরের মতো। যে শ্রোতা ছবিটা উপভোগ করে, কিন্তু যার জন্য ছবিটা আঁকা তার সঙ্গে কখনো মিলিয়ে দেখে না, সে উপমাটা শুনেছে, এখনো ধরতে পারেনি।"
+          },
+          {
+            "en": "As-Sa'di gathers the grasping into four acts: understanding the parable, pondering it, applying it to what it was struck for, and holding it in the heart, 'aqluha fi l-qalb. The third is at-Tabari's point again, put as something the reader does. The fourth carries it further. A parable understood and applied can still be set aside and forgotten; held in the heart, it goes on working on whoever holds it. Read together, his four acts make grasping less a flash of insight than a habit of attention that keeps returning.",
+            "bn": "সা'দী বোঝার কাজটিকে চারটি ধাপে সাজান: উপমাটা বোঝা, তা নিয়ে ভাবা, যে বিষয়ের জন্য দেওয়া হয়েছে তার উপর সেটা প্রয়োগ করা, আর অন্তরে তা ধরে রাখা, 'আকলুহা ফিল কালব। তৃতীয় ধাপটা আসলে তাবারীর কথাই, তবে পাঠকের নিজের কাজ হিসেবে বলা। চতুর্থ ধাপ কথাটাকে আরও এগিয়ে নেয়। বোঝা হলো, প্রয়োগও হলো, তবু উপমা সরিয়ে রেখে ভুলে যাওয়া সম্ভব। অন্তরে ধরে রাখলে সেটা ধারকের ভেতরে কাজ করে যেতেই থাকে। চারটি ধাপ একসঙ্গে পড়লে বোঝা আর হঠাৎ এক ঝলকের উপলব্ধি থাকে না, হয়ে ওঠে মনোযোগের অভ্যাস, যা বারবার ফিরে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowers of What, Exactly",
+          "bn": "জ্ঞানী বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "Illa l-'alimun: except those who know. Know what? The commentators answer in a widening series. Al-Qurtubi: al-'alimun bi-llah, those who know Allah. At-Tabari: those who know Allah and His signs. The Muyassar: those who know Allah, His signs and His law. Each adds an object without dropping the earlier ones, and in all three glosses the first thing known is Allah Himself. The signs and the law follow, as what that knowledge reaches towards.",
+            "bn": "ইল্লাল 'আলিমূন: জ্ঞানীরা ছাড়া। কীসের জ্ঞান? তাফসীরকারদের উত্তর ধাপে ধাপে বিস্তৃত হয়। কুরতুবী বলেন, আল-'আলিমূনা বিল্লাহ, যারা আল্লাহকে জানে। তাবারী বলেন, যারা আল্লাহকে ও তাঁর আয়াতসমূহকে জানে। মুয়াসসার বলে, যারা আল্লাহকে, তাঁর আয়াতসমূহকে আর তাঁর শরীয়তকে জানে। প্রত্যেকে আগেরটা বাদ না দিয়ে নতুন কিছু যোগ করেন। তিনটি ব্যাখ্যাতেই প্রথম জানার বিষয় স্বয়ং আল্লাহ। আয়াত আর শরীয়ত আসে তার পরে, সেই জ্ঞান যেদিকে প্রসারিত হয়।"
+          },
+          {
+            "en": "Ibn Kathir describes the knowers by depth rather than by object: ar-rasikhun fi l-'ilm al-mutadalli'un minhu, those firmly rooted in knowledge and filled with it. The English abridgement of his commentary has those possessed of deep knowledge. The phrase ar-rasikhun fi l-'ilm is the Qur'an's own, from 3:7, though he does not cite that verse here. His picture is of knowledge that has gone down and taken root, not of knowledge that lies on the surface, can be recited on demand, and changes nothing beneath it.",
+            "bn": "ইবন কাসীর জ্ঞানীদের চিনিয়ে দেন জ্ঞানের বিষয় দিয়ে নয়, গভীরতা দিয়ে: আর-রাসিখূনা ফিল 'ইলম আল-মুতাদাল্লি'ঊনা মিনহু, যারা জ্ঞানে দৃঢ়ভাবে প্রোথিত আর জ্ঞানে পরিপূর্ণ। তাঁর তাফসীরের ইংরেজি সংক্ষিপ্ত সংস্করণে আছে, গভীর জ্ঞানের অধিকারীরা। আর-রাসিখূনা ফিল 'ইলম কথাটা কুরআনেরই, ৩:৭ আয়াতে আছে, যদিও এখানে তিনি সে আয়াতের উল্লেখ করেননি। তাঁর ছবিতে জ্ঞান ভেতরে নেমে গিয়ে শিকড় গেড়েছে। এ সেই জ্ঞান নয়, যা ওপরে ভেসে থাকে, চাইলেই মুখস্থ বলা যায়, অথচ ভেতরে কিছুই বদলায় না।"
+          },
+          {
+            "en": "Al-Baghawi and as-Sa'di move the description inward. For al-Baghawi the knowers are the scholars alladhina ya'qiluna 'an Allah, who take their understanding from Allah. As-Sa'di calls them ahl al-'ilm al-haqiqi, the people of real knowledge, alladhina wasala l-'ilmu ila qulubihim, whose knowledge has reached their hearts. That phrase sets a measure a reader can apply to himself. Knowledge kept only in the memory can be accurate and still idle. Knowledge that has reached the heart has changed how its holder sees, and it is that knowledge the verse credits with grasping the parables.",
+            "bn": "বাগাভী ও সা'দী বর্ণনাটিকে ভেতরের দিকে নিয়ে যান। বাগাভীর মতে জ্ঞানীরা সেই আলিমগণ, আল্লাযীনা ইয়া'কিলূনা 'আনিল্লাহ, যারা আল্লাহর কাছ থেকে বুঝ নেয়। সা'দী তাঁদের বলেন আহলুল 'ইলমিল হাকীকী, প্রকৃত জ্ঞানের অধিকারী, আল্লাযীনা ওয়াসালাল 'ইলমু ইলা কুলূবিহিম, যাদের জ্ঞান তাদের অন্তর পর্যন্ত পৌঁছেছে। কথাটা এমন এক মাপকাঠি, যা পাঠক নিজের উপর প্রয়োগ করতে পারেন। কেবল স্মৃতিতে জমা জ্ঞান নির্ভুল হতে পারে, তবু অলস পড়ে থাকতে পারে। অন্তরে পৌঁছানো জ্ঞান ধারকের দেখার চোখটাই বদলে দেয়। উপমা বোঝার কৃতিত্ব আয়াতটি দিচ্ছে সেই জ্ঞানকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Great Matters in Plain Pictures",
+          "bn": "বড় বিষয়, সহজ ছবি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws three things from the verse: praise for the parables Allah strikes, encouragement to ponder and grasp them, and praise for whoever grasps them, as a sign that he is among the people of knowledge. Then he states the converse without softening it: it is known from this that whoever does not grasp them is not among the knowers. On his reading, failing to grasp the parables is itself a mark of standing outside the company of those who know.",
+            "bn": "আয়াত থেকে সা'দী তিনটি কথা বের করেন: আল্লাহ যে উপমা দেন তার প্রশংসা, সেগুলো নিয়ে ভাবতে ও বুঝতে উৎসাহ, আর যে সেগুলো বোঝে তার প্রশংসা, কারণ এটাই প্রমাণ যে সে জ্ঞানীদের দলে। তারপর উল্টো দিকটাও তিনি নরম না করেই বলেন: এ থেকে জানা গেল, যে সেগুলো বোঝে না, সে জ্ঞানীদের অন্তর্ভুক্ত নয়। তাঁর ব্যাখ্যায় উপমা বুঝতে না পারাটাই জ্ঞানীদের দলের বাইরে থাকার আলামত।"
+          },
+          {
+            "en": "He grounds this in a single argument. The parables Allah strikes in the Qur'an are for the great matters, the high aims and the weighty questions. The people of knowledge see that these come first, because Allah has given them such care and urged His servants to grasp and ponder them, so they spend their effort on knowing them. Whoever leaves them ungrasped, for all their importance, shows he is not of that company: missing what matters most, he is all the likelier to miss the rest.",
+            "bn": "এর পেছনে তাঁর যুক্তি একটাই। কুরআনে আল্লাহ যেসব উপমা দেন, সেগুলো বড় বড় বিষয়ের জন্য, উঁচু লক্ষ্য আর গুরুত্বপূর্ণ প্রশ্নের জন্য। জ্ঞানীরা বোঝেন, এগুলোর স্থান সবার আগে। কারণ আল্লাহ নিজে এগুলোর প্রতি এত যত্ন নিয়েছেন, আর বান্দাদের তাগিদ দিয়েছেন এগুলো বুঝতে ও এগুলো নিয়ে ভাবতে। তাই তাঁরা এগুলো জানতে নিজেদের চেষ্টা ঢেলে দেন। এত গুরুত্ব সত্ত্বেও যে এগুলো বোঝে না, সে দেখিয়ে দেয় যে সে জ্ঞানীদের দলের নয়। সবচেয়ে জরুরি কথাটাই যার চোখ এড়িয়ে যায়, বাকিগুলো তার আরও সহজে এড়াবে।"
+          },
+          {
+            "en": "That is why, as-Sa'di adds, Allah strikes parables most often in the foundations of the religion and matters like them. Ma'arif al-Qur'an said as much of the spider: it was given to make the truth of Oneness plain. 13:17 closes its parable of foam on the torrent and on smelted metal with kadhalika yadribu llahu l-amthal, thus Allah strikes the parables, and 39:27 says that Allah has struck for people in this Qur'an every kind of parable, that they may remember.",
+            "bn": "এ কারণেই, সা'দী যোগ করেন, আল্লাহ সবচেয়ে বেশি উপমা দেন দ্বীনের মূল বিষয়গুলোতে আর সেগুলোর মতো বিষয়ে। মাকড়সার উপমা সম্পর্কে মাআরিফুল কুরআনও একই কথা বলেছে: তাওহীদের সত্য স্পষ্ট করতেই তা দেওয়া। ১৩:১৭ আয়াতে স্রোতের ফেনা আর গলানো ধাতুর ফেনার উপমা শেষ হয় এই কথায়: কাযালিকা ইয়াদরিবুল্লাহুল আমসাল, এভাবেই আল্লাহ উপমা দেন। আর ৩৯:২৭ আয়াত বলে, এই কুরআনে আল্লাহ মানুষের জন্য সব ধরনের উপমা দিয়েছেন, যাতে তারা উপদেশ গ্রহণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Named, Not Relied On",
+          "bn": "বর্ণনা আছে, ভিত্তি নয়"
+        },
+        "p": [
+          {
+            "en": "No sound hadith tied to this verse appears in the sources read for it. Two reports travel with it, and both are only mentioned here. The first, from Jabir and raised to the Prophet ﷺ, says that he recited this verse and spoke of who the true knower is. Al-Baghawi gives it with his own chain through ath-Tha'labi, al-Qurtubi cites it from Jabir, and Ma'arif al-Qur'an relays it from al-Baghawi. None of them grades it, so its wording is not quoted and nothing here rests on it.",
+            "bn": "এ আয়াতের জন্য পড়া সূত্রগুলোতে আয়াতটির সঙ্গে যুক্ত কোনো সহীহ হাদীস পাওয়া যায়নি। আয়াতটির সঙ্গে দুটি বর্ণনা ঘোরে, আর এখানে দুটিরই কেবল উল্লেখ থাকছে। প্রথমটি জাবির (রাঃ) থেকে, নবী ﷺ পর্যন্ত পৌঁছানো। বর্ণনাটি বলে, তিনি এ আয়াত তিলাওয়াত করে প্রকৃত জ্ঞানী কে, সে বিষয়ে কথা বলেছিলেন। বাগাভী এটি আনেন নিজের সনদে, সা'লাবীর সূত্র ধরে। কুরতুবী এটি উদ্ধৃত করেন জাবির (রাঃ) থেকে, আর মাআরিফুল কুরআন আনে বাগাভী থেকে। তাঁদের কেউই এর মান উল্লেখ করেননি। তাই এর ভাষা এখানে উদ্ধৃত হলো না, এর উপর কিছু দাঁড় করানোও হলো না।"
+          },
+          {
+            "en": "The second is from Imam Ahmad, relayed by Ibn Kathir: 'Amr ibn al-'As speaks of the parables he took in from the Messenger ﷺ. Ibn Kathir counts it a great merit for 'Amr, since this verse says that only those who know grasp the parables. He gives it through Ahmad's chain alone, with no grading, so it too is mentioned and left there. His third report, from 'Amr ibn Murra through Ibn Abi Hatim, is discussed in the article on 29:41 and is not repeated.",
+            "bn": "দ্বিতীয়টি ইমাম আহমাদের সূত্রে, ইবন কাসীর তা আনেন: আমর ইবনুল আস (রাঃ) রাসূলুল্লাহ ﷺ-এর কাছ থেকে শেখা উপমাগুলোর কথা বলেন। ইবন কাসীর একে আমর (রাঃ)-এর বড় মর্যাদা বলে গণ্য করেন, কারণ এ আয়াত বলছে, জ্ঞানীরা ছাড়া কেউ উপমা বোঝে না। তিনি এটি আনেন কেবল আহমাদের সনদে, কোনো মান উল্লেখ না করে। তাই এটিরও শুধু উল্লেখই রইল। তাঁর তৃতীয় বর্ণনাটি, ইবন আবী হাতিমের সূত্রে আমর ইবন মুররা থেকে, ২৯:৪১ আয়াতের প্রবন্ধে আলোচিত হয়েছে, এখানে আর দোহরানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Measure Turned Inward",
+          "bn": "মাপকাঠি নিজের দিকে"
+        },
+        "p": [
+          {
+            "en": "A word on how the verse may be used. Muqatil names the disbelievers of Makka as its first audience, and al-Baghawi reads its parables as likening them to the ruined nations. The verse describes them as the text describes them; it licenses nothing against any living person or community. Nor does as-Sa'di's converse hand anyone a tool for ranking others. It is a measure of knowledge, and a measure is first held against oneself. Using it to call a neighbour ignorant misses the parable while quoting the verse.",
+            "bn": "আয়াতটি কীভাবে কাজে লাগানো যায়, সে বিষয়ে একটি কথা। মুকাতিলের মতে এর প্রথম শ্রোতা মক্কার কাফিররা, আর বাগাভীর মতে এর উপমাগুলো তাদের তুলনা করে ধ্বংস হওয়া জাতিগুলোর সঙ্গে। আয়াতটি তাদের সম্পর্কে ঠিক ততটুকুই বলে, যতটুকু পাঠে আছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। সা'দীর উল্টো দিকের কথাটাও অন্যদের মাপার হাতিয়ার কারও হাতে তুলে দেয় না। ওটা জ্ঞানের মাপকাঠি, আর মাপকাঠি প্রথমে ধরতে হয় নিজের গায়ে। এ দিয়ে প্রতিবেশীকে অজ্ঞ বললে আয়াতটি উদ্ধৃত হয় ঠিকই, কিন্তু উপমাটা হাতছাড়া হয়ে যায়।"
+          },
+          {
+            "en": "So the reader's question is plain. Meeting the spider's house, or the foam carried off by the torrent, do I enjoy the picture and move on, or ask what in my own life it was struck for? Have the parables I know reached my heart, or only my memory? The next verse, 29:44, turns to creation itself: Allah created the heavens and the earth in truth, and in that is a sign for the believers. The same attention is asked there.",
+            "bn": "তাই পাঠকের সামনে প্রশ্নটা সোজা। মাকড়সার ঘর, কিংবা স্রোতে ভেসে যাওয়া ফেনার উপমার সামনে দাঁড়িয়ে আমি কি ছবিটা উপভোগ করে এগিয়ে যাই, নাকি জিজ্ঞেস করি, আমার জীবনের কোন জায়গার জন্য এটা দেওয়া? যে উপমাগুলো আমি জানি, সেগুলো কি আমার অন্তর পর্যন্ত পৌঁছেছে, নাকি কেবল স্মৃতি পর্যন্ত? পরের আয়াত, ২৯:৪৪, ফেরে সৃষ্টির দিকে: আল্লাহ আসমানসমূহ ও পৃথিবী যথাযথভাবে সৃষ্টি করেছেন, এতে মুমিনদের জন্য অবশ্যই নিদর্শন আছে। সেখানেও একই মনোযোগ চাওয়া হয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "29:45": {
     "sections": [
       {
