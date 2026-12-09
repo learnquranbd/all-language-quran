@@ -2543,6 +2543,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Arrivals Still Pending",
+          "bn": "বাকি থাকা দুই আগমন"
+        },
+        "p": [
+          {
+            "en": "The passage has just shown two deathbeds. In 16:28 the angels take those who were wronging themselves, who protest that they did no evil, and 16:29 sends them through the gates of Hell. In 16:32 the angels take the good, greet them with peace and send them into the Garden that 16:31 describes. Between those scenes and the argument that follows, this verse turns back to the deniers with a question: hal yanzuruna, are they waiting for anything except this?",
+            "bn": "এই অংশটি সবে দুটি মৃত্যুশয্যা দেখিয়েছে। ১৬:২৮ আয়াতে ফেরেশতারা তাদের প্রাণ নেয়, যারা নিজেদের প্রতি যুলম করছিল। তারা তখনো দাবি করে, কোনো মন্দ কাজ তারা করেনি। আর ১৬:২৯ আয়াত তাদের পাঠিয়ে দেয় জাহান্নামের দরজা দিয়ে। ১৬:৩২ আয়াতে ফেরেশতারা প্রাণ নেয় নেককারদের, সালাম জানায়, তারপর পাঠায় সেই জান্নাতে, যার বিবরণ আছে ১৬:৩১ আয়াতে। এই দুই দৃশ্য আর পরের যুক্তির মাঝখানে এ আয়াত আবার অস্বীকারকারীদের দিকে ফেরে, একটি প্রশ্ন নিয়ে: হাল ইয়ানযুরূনা, তারা কি এ ছাড়া আর কিছুর অপেক্ষায় আছে?"
+          },
+          {
+            "en": "The question carries a negation inside it. Al-Muyassar opens its gloss with ma yantaziru: the mushriks await nothing but this. At-Tabari and Ibn Kathir both restate it as hal yantaziru ha'ula'i, are these people waiting for anything else. Ibn Kathir sets the tone in his first line: Allah says this as a threat to the mushriks, for their persistence in falsehood and for being deluded by this world. As-Sa'di names who is meant: those to whom the signs came and who did not believe, who were reminded and did not take the reminder.",
+            "bn": "প্রশ্নের ভেতরেই লুকিয়ে আছে একটি 'না'। মুয়াসসার তার ব্যাখ্যা শুরু করে মা ইয়ানতাযিরু দিয়ে: মুশরিকরা এ ছাড়া আর কিছুর অপেক্ষা করছে না। তাবারী আর ইবন কাসীর দুজনেই কথাটা নতুন করে বলেন হাল ইয়ানতাযিরু হাউলা দিয়ে: এরা কি আর কিছুর অপেক্ষায়? ইবন কাসীর প্রথম বাক্যেই সুর বেঁধে দেন। তাঁর মতে আল্লাহ এ কথা বলছেন মুশরিকদের হুমকি দিয়ে, কারণ তারা বাতিলের উপর অটল আর দুনিয়া নিয়ে ধোঁকায় পড়ে আছে। সা'দী বলে দেন কাদের কথা হচ্ছে: যাদের কাছে নিদর্শন এসেছিল, তবু তারা ঈমান আনেনি। যাদের উপদেশ দেওয়া হয়েছিল, তবু তারা উপদেশ নেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angels Sent for the Soul",
+          "bn": "প্রাণ নিতে আসা ফেরেশতা"
+        },
+        "p": [
+          {
+            "en": "On the first arrival the commentators agree. The angels come li-qabdi arwahihim, to take their souls: the phrase is at-Tabari's, and al-Baghawi, al-Qurtubi and as-Sa'di use the same words. Al-Muyassar adds that they take them wa hum 'ala al-kufr, while they are still on disbelief. Al-Qurtubi adds wa hum zalimuna li-anfusihim, while they are wronging themselves, which is very nearly the description of the dying in 16:28. Ibn Kathir gives the same meaning and names Qatadah as the one who said it.",
+            "bn": "প্রথম আগমন নিয়ে তাফসীরকারদের মধ্যে কোনো মতভেদ নেই। ফেরেশতারা আসবে লি-কাবদি আরওয়াহিহিম, তাদের প্রাণ কবজ করতে। কথাটা তাবারীর, আর বাগাভী, কুরতুবী ও সা'দীও একই শব্দ ব্যবহার করেন। মুয়াসসার যোগ করে: ওয়া হুম আলাল কুফর, অর্থাৎ তখনো তারা কুফরের উপর। কুরতুবী যোগ করেন: ওয়া হুম যালিমূনা লি-আনফুসিহিম, তখন তারা নিজেদের প্রতি যুলম করছে। ১৬:২৮ আয়াতে মৃত্যুপথযাত্রীদের যে বিবরণ, এ প্রায় হুবহু সেটাই। ইবন কাসীরও একই অর্থ দেন, আর জানান যে কথাটা কাতাদার।"
+          },
+          {
+            "en": "At-Tabari gives the two early reports with their chains. Qatadah, through Bishr, Yazid and Sa'id, said of the angels' coming: bil-mawt, with death. He then pointed to another verse, 8:50, where the angels take the souls of those who disbelieved, and added: that is the angel of death, and he has messengers. Mujahid, through al-Muthanna, Abu Hudhayfah, Shibl and Ibn Abi Najih, said: at death, when they take them. Neither report goes beyond the moment of dying.",
+            "bn": "তাবারী এ বিষয়ে পূর্বসূরিদের দুটি বর্ণনা সনদসহ আনেন। বিশর, ইয়াযীদ ও সাঈদের সূত্রে কাতাদা ফেরেশতাদের আগমন সম্পর্কে বলেছেন: বিল-মাওত, মৃত্যু নিয়ে। তারপর তিনি আরেকটি আয়াতের দিকে ইশারা করেন, ৮:৫০, যেখানে ফেরেশতারা কাফিরদের প্রাণ নেয়। সঙ্গে বলেন: তিনি হলেন মৃত্যুর ফেরেশতা, আর তাঁর কিছু দূত আছে। আল-মুসান্না, আবু হুযাইফা, শিবল ও ইবন আবী নাজীহের সূত্রে মুজাহিদ বলেছেন: মৃত্যুর সময়, যখন তারা তাদের প্রাণ নেয়। কোনো বর্ণনাই মৃত্যুর মুহূর্ত ছাড়িয়ে যায় না।"
+          },
+          {
+            "en": "One difference in the reciting sits on the first verb. Al-Qurtubi reports that al-A'mash, Ibn Waththab, Hamzah, al-Kisa'i and Khalaf read yatiyahum, with the letter ya, and the rest read tatiyahum, with ta, which is what the text printed here has; he refers back to an earlier place for the discussion. Either way the same verb, to come, is used twice in the verse: the angels come, or the command comes. The restriction names these two arrivals and no others.",
+            "bn": "প্রথম ক্রিয়াপদে কিরাআতের একটি পার্থক্য আছে। কুরতুবী জানান, আ'মাশ, ইবন ওয়াসসাব, হামযা, কিসাঈ ও খালাফ পড়েছেন ইয়া'তিয়াহুম, ইয়া অক্ষর দিয়ে। বাকিরা পড়েছেন তা'তিয়াহুম, তা অক্ষর দিয়ে, আর এখানে ছাপা পাঠেও তা-ই আছে। আলোচনার জন্য তিনি আগের এক জায়গার কথা বলেন। যে পাঠই হোক, আয়াতে 'আসা' ক্রিয়াটি এসেছে দুবার: ফেরেশতারা আসবে, অথবা হুকুম আসবে। 'এ ছাড়া আর কিছু নয়' বলে আয়াত কেবল এই দুই আগমনের কথাই বলে, তৃতীয় কোনোটির নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Coming Is Meant",
+          "bn": "হুকুম আসবে কোন রূপে"
+        },
+        "p": [
+          {
+            "en": "On the second arrival, aw ya'tiya amru rabbika, or the command of your Lord comes, the commentators divide. One side takes it as the Day of Resurrection. Qatadah said: that is the Day of Resurrection; Mujahid said the same; both come through at-Tabari's chains. At-Tabari's own gloss is that the command comes bi-hashrihim li-mawqifi al-qiyamah, by gathering them for the Standing of the Resurrection. Ibn Kathir reads it as the Day of Resurrection and the terrors they will see in it. Al-Baghawi gives this reading first.",
+            "bn": "দ্বিতীয় আগমন, আও ইয়া'তিয়া আমরু রাব্বিকা, অথবা তোমার রবের হুকুম আসবে, এখানে এসে তাফসীরকারেরা দুই ভাগ হয়ে যান। একটি পক্ষের মতে এটি কিয়ামতের দিন। কাতাদা বলেছেন: সেটা কিয়ামতের দিন। মুজাহিদও তা-ই বলেছেন, আর দুটি বর্ণনাই এসেছে তাবারীর সনদে। তাবারী নিজে ব্যাখ্যা করেন: হুকুম আসবে বি-হাশরিহিম লি-মাওকিফিল কিয়ামাহ, কিয়ামতের দিন দাঁড়ানোর জায়গায় তাদের একত্র করার মাধ্যমে। ইবন কাসীরের কাছেও এটি কিয়ামতের দিন, সঙ্গে সেদিনের বিভীষিকা, যা তারা নিজের চোখে দেখবে। বাগাভীও এ মতটি আগে উল্লেখ করেন।"
+          },
+          {
+            "en": "The other side takes it as punishment. Al-Muyassar: the command of Allah comes bi-'adhabin 'ajil, with a hastened punishment that destroys them. As-Sa'di: the punishment that will come down on them, since they have already earned its falling on them. Al-Qurtubi puts this reading first and makes it concrete: punishment by killing, as on the day of Badr, or by an earthquake and the earth swallowing them, in this world. Then he adds, wa qila, and it is said: what is meant is the Day of Resurrection.",
+            "bn": "অন্য পক্ষের মতে এটি আযাব। মুয়াসসার বলে: আল্লাহর হুকুম আসবে বি-আযাবিন আজিল, দ্রুত নেমে আসা এমন আযাব নিয়ে, যা তাদের ধ্বংস করে দেবে। সা'দী বলেন: সেই আযাব, যা তাদের উপর নেমে আসবে, কারণ তা নেমে আসার যোগ্য তারা আগেই হয়ে গেছে। কুরতুবী এ মতটিকে প্রথমে আনেন এবং নির্দিষ্ট করে বলেন: হত্যার শাস্তি, যেমন হয়েছিল বদরের দিন, অথবা ভূমিকম্প আর মাটিতে ধসে যাওয়া, এই দুনিয়াতেই। তারপর তিনি যোগ করেন, ওয়া কীলা, আর বলা হয়: এখানে উদ্দেশ্য কিয়ামতের দিন।"
+          },
+          {
+            "en": "Al-Baghawi has the two readings in the opposite order, the Day of Resurrection first and then wa qila, the punishment. Neither commentator rejects the reading he places second, and the words amru rabbika, the command of your Lord, carry both without strain. This article leaves the question where they leave it. One detail is worth noting: at-Tabari, who reads the command as the gathering, ends his comment on the verse by saying their disobedience and disbelief made them deserve His punishment, fa-'ajjala lahum, and so it was hastened to them.",
+            "bn": "বাগাভীর কাছে মত দুটির ক্রম উল্টো: আগে কিয়ামতের দিন, তারপর ওয়া কীলা, আযাব। যে মতটি যিনি দ্বিতীয় স্থানে রেখেছেন, তা তিনি খণ্ডন করেননি। আর আমরু রাব্বিকা, তোমার রবের হুকুম, শব্দ দুটি কোনো টানাটানি ছাড়াই দুই অর্থই ধারণ করে। তাঁরা প্রশ্নটা যেখানে রেখেছেন, এ লেখাও সেখানেই রাখছে। তবে একটি খুঁটিনাটি লক্ষ করার মতো। তাবারী হুকুমকে একত্র করার দিন বলে ব্যাখ্যা করেছেন। অথচ আয়াতের আলোচনা শেষ করেন এই বলে যে, তাদের নাফরমানি আর কুফর তাদেরকে তাঁর শাস্তির যোগ্য করেছে, ফা-আজ্জালা লাহুম, তাই তা তাদের কাছে দ্রুত এসে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waiting Without Believing",
+          "bn": "বিশ্বাস ছাড়াই অপেক্ষা"
+        },
+        "p": [
+          {
+            "en": "A careful reader might object that these people were not waiting for angels or for any command of Allah; they denied both. Al-Qurtubi meets the objection directly. The people, he says, did not wait for these things, because they did not believe in them. But their refusal of faith made the punishment binding on them, so the waiting is ascribed to them: their outcome was the punishment. The verb describes where their road was taking them, not what they hoped for.",
+            "bn": "মনোযোগী পাঠকের মনে আপত্তি জাগতে পারে: এরা তো ফেরেশতা বা আল্লাহর হুকুমের অপেক্ষা করছিল না, দুটোকেই তারা অস্বীকার করত। কুরতুবী সরাসরি এ প্রশ্নের জবাব দেন। তিনি বলেন, এরা এসবের অপেক্ষা করেনি, কারণ এসবে তাদের ঈমানই ছিল না। কিন্তু ঈমান আনতে অস্বীকার করায় আযাব তাদের জন্য অবধারিত হয়ে গেল। তাই অপেক্ষাটা তাদের দিকে সম্পর্কিত করা হয়েছে, অর্থাৎ তাদের পরিণতি ছিল আযাব। ক্রিয়াটি তাদের আশার কথা বলছে না। বলছে, তাদের পথ তাদের কোথায় নিয়ে যাচ্ছিল।"
+          },
+          {
+            "en": "That is a sobering way to read the word. A person can be heading for something he refuses to expect, and every day he spends refusing it brings it a day nearer. The next verse, 16:34, tells how it ended for those before them: the evil of what they did struck them, and what they used to mock closed in around them. Ibn Kathir, on that verse, recalls what will be said to such people on the Day of Resurrection in 52:14: this is the Fire which you used to deny.",
+            "bn": "শব্দটা এভাবে পড়লে মন ভারী হয়ে আসে। মানুষ এমন কিছুর দিকেও এগিয়ে যেতে পারে, যার আসাটা সে মানতেই রাজি নয়। আর না মেনে কাটানো প্রতিটি দিন সেটাকে এক দিন কাছে টেনে আনে। পরের আয়াত, ১৬:৩৪, জানায় তাদের পূর্বসূরিদের কী হয়েছিল: নিজেদের কাজের মন্দ ফল তাদের উপর এসে পড়ল, আর যা নিয়ে তারা ঠাট্টা করত, তা-ই তাদের ঘিরে ফেলল। সে আয়াতের আলোচনায় ইবন কাসীর মনে করিয়ে দেন, কিয়ামতের দিন এমন লোকদের যা বলা হবে, ৫২:১৪ আয়াতে: এই সেই আগুন, যাকে তোমরা মিথ্যা বলতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forebears on the Same Road",
+          "bn": "একই পথের পূর্বসূরিরা"
+        },
+        "p": [
+          {
+            "en": "Kadhalika fa'ala alladhina min qablihim: thus did those before them. Ibn Kathir explains: in this way their forebears, their peers and those like them among the mushriks persisted in their shirk, until they tasted the might of Allah and came into the punishment and torment they are in. At-Tabari reads the likeness through the waiting itself: as these wait for the angels to take their souls or for Allah's command, so did their forebears among the disbelievers, because that is found in every mushrik.",
+            "bn": "কাযালিকা ফাআলাল্লাযীনা মিন কাবলিহিম: তাদের আগের লোকেরাও এমনই করেছিল। ইবন কাসীর ব্যাখ্যা করেন: এভাবেই তাদের পূর্বপুরুষ, সমকালীন আর তাদের মতো অন্য মুশরিকরা শিরকে অটল থেকেছিল। শেষে তারা আল্লাহর পাকড়াওয়ের স্বাদ পেল, আর যে আযাব ও শাস্তির মধ্যে আছে, তাতে গিয়ে পড়ল। তাবারী মিলটা দেখেন অপেক্ষার মধ্যেই। এরা যেমন অপেক্ষা করছে কখন ফেরেশতারা প্রাণ নিতে আসবে বা আল্লাহর হুকুম আসবে, তেমনি করেছিল তাদের কাফির পূর্বসূরিরাও। কারণ, তাঁর ভাষায়, এ স্বভাব প্রত্যেক মুশরিকের মধ্যেই থাকে।"
+          },
+          {
+            "en": "The others keep to the outline of the story. Al-Qurtubi: they persisted in disbelief, Allah's command came to them, and they perished. As-Sa'di: they denied and disbelieved, and did not believe until the punishment came down on them. Al-Baghawi: they disbelieved. The same phrase returns two verses later, in 16:35, attached to a different excuse, and that verse has its own article. In 16:36 the reader is told to travel through the land and see how the deniers ended.",
+            "bn": "বাকিরা কাহিনির মূল রেখাটুকুই ধরে রাখেন। কুরতুবী: তারা কুফরে অটল ছিল, তারপর আল্লাহর হুকুম এল, আর তারা ধ্বংস হয়ে গেল। সা'দী: তারা মিথ্যা বলেছে, কুফরি করেছে, আর আযাব নেমে আসার আগ পর্যন্ত ঈমান আনেনি। বাগাভী: তারা কুফরি করেছিল। একই বাক্যাংশ দুই আয়াত পরে আবার আসে, ১৬:৩৫ আয়াতে, ভিন্ন এক অজুহাতের সঙ্গে, আর সে আয়াতের জন্য আলাদা লেখা আছে। ১৬:৩৬ আয়াতে পাঠককে বলা হয় দেশে দেশে ঘুরে দেখতে, অস্বীকারকারীদের পরিণতি কী হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Wrong Was Their Own",
+          "bn": "যুলমটা ছিল নিজেদেরই"
+        },
+        "p": [
+          {
+            "en": "Then the verse closes: wa ma zalamahumu Allahu wa lakin kanu anfusahum yazlimun, Allah did not wrong them, but they were wronging themselves. Ibn Kathir gives the reason for the first half: Allah had left them no excuse and set up His proofs against them, by sending His messengers and sending down His books. For the second half he names the deed: they wronged themselves by opposing the messengers and denying what they brought.",
+            "bn": "তারপর আয়াতের শেষ কথা: ওয়া মা যালামাহুমুল্লাহু ওয়া লাকিন কানূ আনফুসাহুম ইয়াযলিমূন, আল্লাহ তাদের প্রতি যুলম করেননি, বরং তারা নিজেরাই নিজেদের প্রতি যুলম করত। প্রথম অংশের কারণ ইবন কাসীর এভাবে বলেন: আল্লাহ তাদের কোনো অজুহাতের সুযোগ রাখেননি। রসূল পাঠিয়ে আর কিতাব নাযিল করে তিনি তাদের সামনে নিজের প্রমাণ দাঁড় করিয়ে দিয়েছেন। দ্বিতীয় অংশে তিনি কাজটার নাম বলেন: রসূলদের বিরোধিতা করে আর তাঁদের আনা বাণীকে মিথ্যা বলে তারা নিজেদের প্রতি যুলম করেছে।"
+          },
+          {
+            "en": "The others name the wrong that was denied and the wrong that was real. At-Tabari: Allah did not wrong them by bringing His displeasure down on them; they wronged themselves by disobeying their Lord and disbelieving in Him, until they deserved His punishment. Al-Qurtubi: He did not wrong them by punishing and destroying them; they wronged themselves through shirk. Al-Baghawi: not by His punishing them. Al-Muyassar: they were the ones wronging themselves, by what made them deserving of the punishment.",
+            "bn": "অন্যরাও বলে দেন, কোন যুলম অস্বীকার করা হচ্ছে আর কোনটা আসল। তাবারী: তাদের উপর নিজের অসন্তোষ নামিয়ে আল্লাহ তাদের প্রতি যুলম করেননি। রবের নাফরমানি করে আর তাঁকে অস্বীকার করে তারা নিজেরাই নিজেদের প্রতি যুলম করেছে, শেষে তাঁর শাস্তির যোগ্য হয়েছে। কুরতুবী: শাস্তি দিয়ে আর ধ্বংস করে তিনি তাদের প্রতি যুলম করেননি, শিরক করে তারা নিজেরাই নিজেদের প্রতি যুলম করেছে। বাগাভী: তাদের শাস্তি দেওয়ায় যুলম হয়নি। মুয়াসসার: যা তাদের আযাবের যোগ্য করেছে, তা দিয়েই তারা নিজেদের প্রতি যুলম করছিল।"
+          },
+          {
+            "en": "The wording of the clause adds weight of its own. Kanu ... yazlimun pairs a past verb with a present-tense verb: they had been wronging themselves, as a pattern over time rather than a single slip. And the phrase echoes 16:28, where the angels take the dying while they are zalimi anfusihim, wronging themselves. None of the commentaries fetched for this verse attaches a hadith to it, and this article quotes none.",
+            "bn": "বাক্যটির গঠনও আলাদা ভার বহন করে। কানূ ... ইয়াযলিমূন অতীত ক্রিয়ার সঙ্গে চলমান ক্রিয়া জুড়ে দেয়। মানে, তারা নিজেদের প্রতি যুলম করে আসছিল দীর্ঘ সময় ধরে, অভ্যাস হিসেবে, একবারের ভুল হিসেবে নয়। কথাটা ১৬:২৮ আয়াতের প্রতিধ্বনিও বটে, যেখানে ফেরেশতারা মৃত্যুপথযাত্রীদের প্রাণ নেয় যালিমী আনফুসিহিম অবস্থায়, অর্থাৎ নিজেদের প্রতি যুলম করা অবস্থায়। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, আর এ লেখাও কোনো হাদীস উদ্ধৃত করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Souls Made for Honour",
+          "bn": "সম্মানের জন্য গড়া প্রাণ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains how a person can wrong his own self at all. The self, he says, was created for the worship of Allah, so that its end would be Allah's honour. These people wronged their selves: they left aside the very thing their selves were made for, and exposed them to lasting humiliation and a misery that would not let go. On this reading the wrong is a kind of misuse, taking something made for honour and spending it on its own ruin.",
+            "bn": "মানুষ নিজের প্রতি যুলম করে কীভাবে, সা'দী তা খুলে বলেন। তাঁর মতে নফসকে সৃষ্টি করা হয়েছে আল্লাহর ইবাদতের জন্য, যাতে তার শেষ ঠিকানা হয় আল্লাহর দেওয়া সম্মান। এরা নিজেদের নফসের উপর যুলম করেছে। যে কাজের জন্য নফসকে বানানো হয়েছিল, সেটাই তারা ছেড়ে দিয়েছে। ফলে নফসকে ঠেলে দিয়েছে স্থায়ী লাঞ্ছনা আর এমন দুর্ভাগ্যের দিকে, যা আর পিছু ছাড়ে না। এভাবে পড়লে যুলমটা এক ধরনের অপব্যবহার: সম্মানের জন্য গড়া জিনিসকে তার নিজের সর্বনাশে খরচ করে ফেলা।"
+          },
+          {
+            "en": "That gives the closing clause a reach beyond the people first addressed. Every Muslim knows the gap between what he was made for and what he spends his days on. The verse does not let anyone place the cost of that gap on Allah or on other people. Allah sent the messengers and the books; the choice to listen or turn away remained with the hearer, and so did the harm of turning away.",
+            "bn": "এতে শেষ বাক্যটির পরিধি প্রথম শ্রোতাদের ছাড়িয়ে যায়। কিসের জন্য সৃষ্টি হয়েছি আর দিন কাটাচ্ছি কিসে, এ দুইয়ের ফারাক প্রত্যেক মুসলিমই চেনেন। সেই ফারাকের দায় আল্লাহর উপর বা অন্য মানুষের উপর চাপানোর সুযোগ আয়াতটি কাউকে দেয় না। আল্লাহ রসূল পাঠিয়েছেন, কিতাব পাঠিয়েছেন। শোনা বা মুখ ফিরিয়ে নেওয়ার সিদ্ধান্ত রয়ে গেছে শ্রোতার হাতে, আর মুখ ফেরানোর ক্ষতিও তারই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then, and Not Now",
+          "bn": "সেদিনের কথা, আজকের রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks about the mushriks who were rejecting the message when it came down, and about earlier peoples whose end the Qur'an reports. It describes what the text describes, and it licenses nothing against any living person or community. No reader is handed the angels' appointment or the timing of Allah's command to announce over a neighbour, a relative or a nation. The commentators' words are hal yantaziru ha'ula'i, are these people waiting, and these people were named by the revelation, not by us.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কথা বলছে সেই মুশরিকদের নিয়ে, যারা ওহী নাযিলের সময় বাণীটিকে প্রত্যাখ্যান করছিল, আর সেই পূর্ববর্তী জাতিগুলো নিয়ে, যাদের পরিণতির খবর কুরআন দিয়েছে। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কোনো পাঠকের হাতে ফেরেশতাদের আগমনের সময়সূচি বা আল্লাহর হুকুমের দিনক্ষণ তুলে দেওয়া হয়নি, যা সে প্রতিবেশী, আত্মীয় বা কোনো জাতির উপর ঘোষণা করবে। তাফসীরকারদের ভাষা হাল ইয়ানতাযিরু হাউলা, এরা কি অপেক্ষা করছে। আর এই 'এরা' কারা, তা ঠিক করেছে ওহী, আমরা নই।"
+          },
+          {
+            "en": "It is a warning, not a verdict. Ibn Kathir calls it a threat aimed at their persistence, and as-Sa'di describes its subjects as people who were reminded and did not take the reminder. A threat and a reminder are both spoken to people who can still stop. Whoever reads this verse and thinks first of others has put himself outside its question. The safer reading starts with the reader's own delays.",
+            "bn": "এ আয়াত সতর্কবাণী, রায় নয়। ইবন কাসীর একে বলেন তাদের অটলতার বিরুদ্ধে হুমকি। আর সা'দী যাদের কথা বলছেন, তারা এমন লোক, যাদের উপদেশ দেওয়া হয়েছিল, কিন্তু তারা উপদেশ নেয়নি। হুমকি আর উপদেশ, দুটোই বলা হয় তাদের উদ্দেশে, যাদের এখনো থামার সুযোগ আছে। যে পাঠক এ আয়াত পড়ে প্রথমেই অন্যের কথা ভাবেন, তিনি নিজেকে প্রশ্নটার বাইরে রেখে দিলেন। নিরাপদ পাঠ সেটাই, যা শুরু হয় পাঠকের নিজের গড়িমসি দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Myself the Question",
+          "bn": "নিজের কাছে করা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "So I put the question to myself: what am I waiting for? There is a repentance I keep for a quieter season, a debt I mean to settle, a prayer I mean to guard once things calm down. The verse names only two arrivals ahead, and neither of them asks whether I am ready. The angels of 16:32 greet some people with peace; the angels of 16:28 hear others still insisting they did nothing wrong. Which of the two meetings am I preparing for?",
+            "bn": "তাই প্রশ্নটা নিজেকেই করি: আমি কিসের অপেক্ষায়? একটা তওবা তুলে রেখেছি আরেকটু শান্ত সময়ের জন্য। একটা দেনা শোধ করব ভাবছি। ঝামেলা মিটলে নামাযটা ঠিকঠাক ধরব, এমন নিয়তও আছে। আয়াত সামনে কেবল দুই আগমনের কথা বলে, আর কোনোটিই জিজ্ঞেস করে না আমি প্রস্তুত কি না। ১৬:৩২ আয়াতের ফেরেশতারা কিছু মানুষকে সালাম দিয়ে বরণ করে। ১৬:২৮ আয়াতের ফেরেশতারা শোনে, কেউ তখনো জোর দিয়ে বলছে সে কোনো অন্যায় করেনি। এ দুটি সাক্ষাতের কোনটির জন্য আমি তৈরি হচ্ছি?"
+          },
+          {
+            "en": "And when harm comes from my own choices, I can stop handing it to someone else. The closing clause of the verse is a mercy as well as a charge: if the wrong is mine, then the remedy is within my reach too. Allah has already sent the reminder and the proof. What remains is to answer it today, while the question is still a question and has not yet become the answer.",
+            "bn": "আর নিজের সিদ্ধান্তের ফলে ক্ষতি এলে সে দায় অন্যের হাতে তুলে দেওয়া বন্ধ করতে পারি। আয়াতের শেষ বাক্যটি অভিযোগও, আবার রহমতও। যুলমটা যদি আমার নিজের হয়, তবে প্রতিকারও আমার নাগালেই আছে। উপদেশ আর প্রমাণ আল্লাহ আগেই পাঠিয়ে দিয়েছেন। বাকি শুধু আজই তার জবাব দেওয়া, যতক্ষণ প্রশ্নটা প্রশ্নই আছে, এখনো উত্তর হয়ে যায়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "16:35": {
     "sections": [
       {

@@ -46777,6 +46777,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Trace your water and your food back past every hand to the One who sends the rain, and let each drink and each meal become a moment of thanks.",
     "lessonBn": "আপনার পানি আর খাবারের পথ ধরে প্রতিটি হাত পেরিয়ে পিছিয়ে যান সেই সত্তা পর্যন্ত, যিনি বৃষ্টি পাঠান। প্রতিটি চুমুক আর প্রতিটি লোকমা হয়ে উঠুক শোকরের মুহূর্ত।"
+  },
+  "16:33": {
+    "reflectionEn": "The verse before this one showed angels greeting the good at death with peace. Now a question turns to those who have heard every sign and still hold back: what are they waiting for? Only two arrivals remain. The angels may come to take their souls, or the command of their Lord may come. Neither leaves room for a second thought. People before them took the same road and met the same end. Then the verse shuts the door on blaming anyone else: Allah did not wrong them; they were wronging themselves. The question is put to them, yet I can hear it too. What am I putting off, and until when?",
+    "reflectionBn": "আগের আয়াতে ফেরেশতারা নেককারদের মৃত্যুর সময় সালাম জানিয়ে বরণ করে নেয়। এবার প্রশ্নটা ঘুরে যায় তাদের দিকে, যারা সব নিদর্শন শুনেও পিছিয়ে আছে: তারা আর কিসের অপেক্ষায়? বাকি আছে কেবল দুই আগমন। হয় ফেরেশতারা আসবে তাদের প্রাণ নিতে, নয়তো আসবে তাদের রবের হুকুম। এর কোনোটার পরে নতুন করে ভাবার সুযোগ থাকে না। তাদের আগের লোকেরাও এই পথেই হেঁটেছে, পৌঁছেছে একই পরিণতিতে। তারপর আয়াতটি অন্যের ঘাড়ে দোষ চাপানোর পথ বন্ধ করে দেয়: আল্লাহ তাদের প্রতি যুলম করেননি, তারা নিজেরাই নিজেদের প্রতি যুলম করত। প্রশ্নটা তাদের উদ্দেশে, তবু আমার কানেও বাজে। আমি কী ফেলে রেখেছি, আর কত দিন ফেলে রাখব?",
+    "pointsEn": [
+      "What good have I been meaning to start later, and what exactly am I waiting for before I begin?",
+      "If the angels came for me today, what would I wish I had already set right with Allah and with people?",
+      "When a reminder reaches me, do I act on it, or put it aside for a better moment that may not come?",
+      "Where do I blame circumstances, other people or fate for harm I chose for myself?",
+      "Whose road can I see clearly ending badly, and am I still walking it?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজটা আমি 'পরে করব' বলে রেখে দিয়েছি? শুরু করার আগে ঠিক কিসের অপেক্ষা করছি?",
+      "আজই যদি ফেরেশতারা আমার কাছে আসে, আল্লাহর সঙ্গে আর মানুষের সঙ্গে কোন হিসাবটা মিটিয়ে রাখলে ভালো হত বলে মনে হবে?",
+      "কোনো উপদেশ কানে এলে আমি কি তখনই আমল করি, নাকি এমন এক ভালো সময়ের জন্য তুলে রাখি, যা হয়তো আর আসবে না?",
+      "নিজের বেছে নেওয়া ক্ষতির দায় আমি কোথায় পরিস্থিতি, অন্য মানুষ বা তাকদীরের উপর চাপাই?",
+      "কার পথ মন্দ পরিণতিতে শেষ হতে আমি স্পষ্ট দেখতে পাই, অথচ সেই পথেই এখনো হাঁটছি?"
+    ],
+    "lessonEn": "Do not wait for death or Allah's command to make you change. Turn to Him now, and own the wrong you do to yourself instead of blaming anyone else.",
+    "lessonBn": "মৃত্যু বা আল্লাহর হুকুম এসে আপনাকে বদলাবে, সেই অপেক্ষায় থাকবেন না। এখনই তাঁর দিকে ফিরুন, আর নিজের প্রতি করা যুলমের দায় অন্যের উপর না চাপিয়ে নিজে স্বীকার করুন।"
   }
 };
 
