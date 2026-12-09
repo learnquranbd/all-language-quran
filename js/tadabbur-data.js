@@ -53189,6 +53189,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold what you know with humility and let the clear proofs Allah sends correct it, instead of resting content with your own learning and mocking what you have not yet seen.",
     "lessonBn": "যা জানেন তা বিনয়ের সঙ্গে ধরে রাখুন, আর আল্লাহর পাঠানো স্পষ্ট প্রমাণকে তা শুধরে দেওয়ার সুযোগ দিন। নিজের বিদ্যায় তৃপ্ত হয়ে যা এখনো দেখেননি তা নিয়ে বিদ্রূপ করবেন না।"
+  },
+  "41:13": {
+    "reflectionEn": "The passage has just walked through the making of the world: the earth in its days, the mountains set firm, its provision measured out, the sky that was smoke, seven heavens completed and the nearest one hung with lamps. Then comes a sentence of nine Arabic words: if they turn away, say, I have warned you of a sudden, ruinous blow like the one that struck 'Ad and Thamud. The warning does not replace the evidence; it follows it. The reasons come first, and only then is the cost of refusing them named. And the warning arrives as words, before anything has fallen. So I ask what I do with a reminder I would rather not hear. Do I weigh it, or look the other way?",
+    "reflectionBn": "আগের আয়াতগুলো দুনিয়া গড়ার কথা শুনিয়ে এসেছে: দিনে দিনে যমীন, তার বুকে গেঁথে দেওয়া পাহাড়, মেপে রাখা রিযিক, ধোঁয়া হয়ে থাকা আকাশ, পূর্ণ করা সাত আসমান, আর প্রদীপে সাজানো নিকটতম আসমান। তারপর আরবিতে মাত্র নয় শব্দের এক বাক্য: তারা যদি মুখ ফিরিয়ে নেয়, বলে দিন, 'আদ ও সামূদের ওপর যে আকস্মিক সর্বনাশ নেমেছিল, তেমন সর্বনাশের ভয় আমি তোমাদের দেখিয়ে দিয়েছি। সতর্কবাণী প্রমাণের জায়গা নেয় না, প্রমাণের পরে আসে। আগে যুক্তিগুলো সামনে রাখা হয়, তারপর জানানো হয় সেগুলো ফিরিয়ে দেওয়ার দাম। আর সতর্কবাণী আসে কথা হয়ে, কিছু নেমে আসার আগেই। তাই নিজেকে জিজ্ঞেস করি, যে উপদেশ শুনতে মন চায় না, তা নিয়ে আমি কী করি? ভেবে দেখি, নাকি অন্যদিকে মুখ ঘুরিয়ে নিই?",
+    "pointsEn": [
+      "When a clear reminder reaches me, what is my first move: to weigh it, or to find a reason to look away?",
+      "Which signs of Allah's making do I pass every day without letting them ask anything of me?",
+      "When someone warns me before harm arrives, do I hear it as an insult or as a kindness?",
+      "Which warnings, in the Qur'an or in my own life, have I already been given and keep putting off?",
+      "When I speak to others about Allah, do I lay out the reasons first, or reach straight for the threat?"
+    ],
+    "pointsBn": [
+      "স্পষ্ট কোনো উপদেশ যখন আমার কাছে পৌঁছায়, প্রথমে আমি কী করি? ভেবে দেখি, নাকি এড়িয়ে যাওয়ার অজুহাত খুঁজি?",
+      "আল্লাহর সৃষ্টির কোন কোন নিদর্শনের পাশ দিয়ে আমি রোজ হেঁটে যাই, অথচ সেগুলোকে আমার কাছে কিছুই চাইতে দিই না?",
+      "ক্ষতি আসার আগে কেউ সাবধান করলে আমি সেটাকে অপমান ভাবি, নাকি দয়া?",
+      "কুরআনে কিংবা নিজের জীবনে কোন কোন সতর্কবাণী আমি আগেই পেয়ে গেছি, অথচ বারবার পিছিয়ে রাখছি?",
+      "অন্যকে আল্লাহর কথা বলার সময় আমি কি আগে যুক্তিগুলো সাজাই, নাকি সোজা ভয় দেখানোয় চলে যাই?"
+    ],
+    "lessonEn": "The signs of Allah's making come first and the warning after them; when a warning reaches you, heed it while it is still words, before it becomes an event.",
+    "lessonBn": "আল্লাহর সৃষ্টির নিদর্শন আগে আসে, সতর্কবাণী আসে তার পরে। সতর্কবাণী যখন আপনার কাছে পৌঁছায়, তা কথা থাকতে থাকতেই মেনে নিন, ঘটনা হয়ে ওঠার আগে।"
   }
 };
 

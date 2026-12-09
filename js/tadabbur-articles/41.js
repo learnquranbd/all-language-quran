@@ -747,6 +747,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "41:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words After the Heavens",
+          "bn": "আসমানের পরে নয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-in a'radu fa-qul andhartukum sa'iqatan mithla sa'iqati 'Adin wa Thamud: but if they turn away, say, I have warned you of a sa'iqa like the sa'iqa of 'Ad and Thamud. In Arabic the verse is nine words. It follows directly on the passage about creation that began at 41:9, where the Prophet ﷺ was told to ask: do you really disbelieve in Him who created the earth in two days, and set up rivals to Him? Verses 41:10 to 41:12 went on to the mountains and the measured provision of the earth, the sky that was smoke, and the heavens completed and adorned.",
+            "bn": "ফা-ইন আ'রাদূ ফাকুল আনযারতুকুম সা'ইকাতান মিসলা সা'ইকাতি 'আদিন ওয়া সামূদ: তারা যদি মুখ ফিরিয়ে নেয়, তবে বলুন, 'আদ ও সামূদের সা'ইকার মতো এক সা'ইকার ভয় আমি তোমাদের দেখিয়েছি। আরবিতে আয়াতটি মাত্র নয়টি শব্দের। এর ঠিক আগে সৃষ্টির যে আলোচনা, তার শুরু ৪১:৯ আয়াতে। সেখানে নবী ﷺ-কে প্রশ্ন করতে বলা হয়েছিল: যিনি দুই দিনে যমীন সৃষ্টি করেছেন, তোমরা কি সত্যিই তাঁকে অস্বীকার করছ, আর তাঁর সমকক্ষ দাঁড় করাচ্ছ? এরপর ৪১:১০ থেকে ৪১:১২ আয়াতে এসেছে পাহাড় আর যমীনের মেপে রাখা খাদ্যের কথা, ধোঁয়া হয়ে থাকা আকাশের কথা, আর পূর্ণ ও সুসজ্জিত আসমানগুলোর কথা।"
+          },
+          {
+            "en": "The verse opens with fa-in, so if: the particle fa ties it to what came before, and in makes it a condition. Nothing new is argued here. The proofs have been set out, and this verse says what is to be said if they are refused. It names the cost of turning away, and it names it through two peoples of the past. Ma'arif al-Qur'an, commenting on 41:13 to 41:15 together, notes that a brief account of what happened to these peoples is given in this context, and the verses that follow begin that account.",
+            "bn": "আয়াতের শুরু ফা-ইন দিয়ে, অর্থাৎ তবে যদি। ফা আগের কথার সঙ্গে আয়াতটিকে জুড়ে দেয়, আর ইন একে শর্তের রূপ দেয়। এখানে নতুন কোনো যুক্তি নেই। প্রমাণগুলো আগেই সামনে রাখা হয়েছে। সেগুলো ফিরিয়ে দিলে কী বলতে হবে, এ আয়াত সেটাই জানায়। মুখ ফিরিয়ে নেওয়ার দাম কী, তা বলে অতীতের দুই জাতির নাম নিয়ে। মাআরিফুল কুরআন ৪১:১৩ থেকে ৪১:১৫ আয়াত একসঙ্গে আলোচনা করে বলে, এই প্রসঙ্গে ওই জাতিগুলোর কী হয়েছিল তার সংক্ষিপ্ত বিবরণ দেওয়া হয়েছে। পরের আয়াতগুলো সেই বিবরণই শুরু করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Turns, and From What",
+          "bn": "কে ফেরে, কীসের থেকে"
+        },
+        "p": [
+          {
+            "en": "Who turns away, and from what? At-Tabari answers from the passage just read. These idolaters, he says, turn away from this proof that you have made plain to them, O Muhammad, and to which you drew their attention, so that they neither believe in it nor admit that the doer of all this is Allah, besides whom there is no god. On his reading the turning away is a refusal to follow the creation just described back to its Maker.",
+            "bn": "কে মুখ ফেরায়, আর কীসের থেকে? তাবারী উত্তর খোঁজেন এইমাত্র পড়া অংশেই। তাঁর ভাষায়, হে মুহাম্মাদ, যে প্রমাণ আপনি এই মুশরিকদের সামনে খুলে বলেছেন আর যার দিকে তাদের মনোযোগ টেনেছেন, তারা তা থেকে মুখ ফেরায়। তাতে ঈমান আনে না, আর মানে না যে এসব যিনি করেছেন তিনি আল্লাহ, যিনি ছাড়া কোনো ইলাহ নেই। তাবারীর পাঠে মুখ ফেরানো মানে, এইমাত্র বর্ণিত সৃষ্টি থেকে তার স্রষ্টা পর্যন্ত পৌঁছাতে অস্বীকার করা।"
+          },
+          {
+            "en": "Al-Baghawi keeps the same people and shifts the object a little: these idolaters, turning from faith after this clear statement, ba'da hadha l-bayan. Al-Qurtubi names them: the disbelievers of Quraysh, turning from the faith to which you call them, O Muhammad. Ma'arif al-Qur'an speaks of the people of Makkah and gives the purpose of the passage as a warning to them: if, even after seeing the manifest proofs of Allah's Oneness, they do not accept the Prophet's ﷺ call, they may face a punishment like that which 'Ad and Thamud faced before them.",
+            "bn": "বাগাভী লোকগুলোকে একই রাখেন, তবে মুখ ফেরানোর বিষয়টা একটু সরিয়ে দেন: এমন স্পষ্ট বর্ণনার পরেও, বা'দা হাযাল বায়ান, এই মুশরিকরা ঈমান থেকে মুখ ফেরায়। কুরতুবী তাদের পরিচয় দেন: কুরাইশের কাফিররা। হে মুহাম্মাদ, আপনি তাদের যে ঈমানের দিকে ডাকছেন, তারা তা থেকে মুখ ফেরায়। মাআরিফুল কুরআন বলে মক্কার লোকদের কথা। তার মতে অংশটির উদ্দেশ্য তাদের সতর্ক করা। আল্লাহর একত্বের স্পষ্ট প্রমাণ দেখার পরও যদি তারা নবী ﷺ-এর দাওয়াত না মানে, তবে তাদের আগে 'আদ ও সামূদ যে শাস্তির মুখে পড়েছিল, তেমন শাস্তি তাদের ওপরও আসতে পারে।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di open with nearly the same words: if these deniers turn away after what has been made clear to them of the praised qualities of the Qur'an and the attributes of the Great God. The surah began with such qualities. Verses 41:2 to 41:4 call the Qur'an a revelation from the Most Merciful, a Book whose verses are set out in detail, a giver of good tidings and a warner, and then say: but most of them turn away, so they do not hear. The verb there, a'rada, is the verb of this verse.",
+            "bn": "মুয়াসসার আর সা'দী শুরু করেন প্রায় একই কথায়: কুরআনের প্রশংসিত গুণাবলি আর মহান ইলাহের সিফাত স্পষ্ট করে বলার পরও এই মিথ্যারোপকারীরা যদি মুখ ফিরিয়ে নেয়। সূরার শুরুটাই ছিল এমন গুণের বর্ণনা। ৪১:২ থেকে ৪১:৪ আয়াত কুরআনকে বলে পরম দয়াময়ের কাছ থেকে নাযিল হওয়া বাণী, এমন কিতাব যার আয়াতগুলো খুলে খুলে বলা, সুসংবাদদাতা ও সতর্ককারী। তারপর বলে: কিন্তু তাদের অধিকাংশই মুখ ফিরিয়ে নিয়েছে, তাই তারা শোনে না। সেখানে যে ক্রিয়া, আ'রাদা, এ আয়াতেও সেই ক্রিয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken Of, Then Spoken To",
+          "bn": "যাদের কথা, তাদেরকেই বলা"
+        },
+        "p": [
+          {
+            "en": "Notice who is spoken of and who is spoken to. The condition speaks about them: if they turn away. The words the Prophet ﷺ is told to say speak to them: I have warned you. Ibn Kathir's paraphrase carries the whole verse into direct address. Say, O Muhammad, to these idolaters who deny the truth you brought them: if you turn away from what I have brought you from Allah, then I warn you of the descent of Allah's vengeance, niqma, upon you, as it descended upon the past nations who denied the messengers.",
+            "bn": "কার সম্পর্কে বলা হচ্ছে আর কাকে বলা হচ্ছে, সেটা খেয়াল করার মতো। শর্তটা তাদের সম্পর্কে: তারা যদি মুখ ফিরিয়ে নেয়। আর নবী ﷺ-কে যে কথা বলতে বলা হলো, তা সরাসরি তাদেরকে: আমি তোমাদের সতর্ক করেছি। ইবন কাসীর পুরো আয়াতটাই সরাসরি সম্বোধনে নিয়ে আসেন। হে মুহাম্মাদ, আপনি যে সত্য এনেছেন তাকে মিথ্যা বলা এই মুশরিকদের বলুন: আল্লাহর কাছ থেকে আমি যা এনেছি, তোমরা যদি তা থেকে মুখ ফেরাও, তবে আমি তোমাদের সতর্ক করছি। তোমাদের ওপর নেমে আসবে আল্লাহর প্রতিশোধ, নিকমা, যেমন নেমেছিল রসূলদের মিথ্যা বলা অতীতের জাতিগুলোর ওপর।"
+          },
+          {
+            "en": "At-Tabari does the same in his own words: say to them, I have warned you, O people, ayyuha n-nas, of a sa'iqa that will destroy you, like the sa'iqa of 'Ad and Thamud. Both keep the verse's command, qul, say. The warning is not presented as the Prophet's ﷺ own threat. He is told to deliver it, and he delivers it in the first person, as the messenger who brought what came from Allah. The surah has already called the Qur'an itself nadhir, a warner, in 41:4, and andhartukum comes from the same root.",
+            "bn": "তাবারীও নিজের ভাষায় একই কাজ করেন: তাদের বলুন, হে লোকসকল, আইয়ুহান নাস, আমি তোমাদের এমন সা'ইকার ভয় দেখিয়েছি যা তোমাদের ধ্বংস করে দেবে, 'আদ ও সামূদের সা'ইকার মতো। দুজনেই আয়াতের আদেশ কুল, অর্থাৎ বলুন, ধরে রাখেন। সতর্কবাণীটা নবী ﷺ-এর নিজের হুমকি হিসেবে আসেনি। তাঁকে তা পৌঁছে দিতে বলা হয়েছে, আর তিনি তা পৌঁছান নিজের মুখে, আল্লাহর কাছ থেকে যা এনেছেন তার বাহক হিসেবে। সূরাটি ৪১:৪ আয়াতে কুরআনকেই বলেছে নাযীর, সতর্ককারী। আনযারতুকুম শব্দটিও একই ধাতু থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Warned, and Made to Fear",
+          "bn": "সতর্ক করা, ভয় দেখানো"
+        },
+        "p": [
+          {
+            "en": "Andhartukum is past in form: I have warned you. Al-Muyassar keeps the past and strengthens it with qad: qad andhartukum, I have indeed warned you, of a punishment that will uproot you. Ibn Kathir's paraphrase uses the present, I warn you. Al-Qurtubi and al-Baghawi gloss the verb with another, khawwaftukum, I have made you fear. In al-Qurtubi the sentence becomes: I have made you fear a destruction like the destruction of 'Ad and Thamud. Al-Baghawi's wording is close: a destruction like theirs.",
+            "bn": "আনযারতুকুম শব্দটি অতীত কালের: আমি তোমাদের সতর্ক করেছি। মুয়াসসার অতীতটা রেখে দেয়, আর কাদ যোগ করে তাতে জোর আনে: কাদ আনযারতুকুম, আমি তোমাদের অবশ্যই সতর্ক করেছি এমন শাস্তি সম্পর্কে, যা তোমাদের সমূলে উপড়ে ফেলবে। ইবন কাসীরের ভাষ্যে ক্রিয়াটা বর্তমান কালের: আমি তোমাদের সতর্ক করছি। কুরতুবী আর বাগাভী অন্য এক ক্রিয়া দিয়ে এর অর্থ বলেন, খাওওয়াফতুকুম, আমি তোমাদের ভয় দেখিয়েছি। কুরতুবীর কথায় বাক্যটা দাঁড়ায়: 'আদ ও সামূদের ধ্বংসের মতো ধ্বংসের ভয় আমি তোমাদের দেখিয়েছি। বাগাভীর ভাষাও কাছাকাছি: তাদের ধ্বংসের মতো ধ্বংস।"
+          },
+          {
+            "en": "Between them the glosses hold both sides of the word: notice given, and fear stirred. The verse itself names no time and no form for what it warns of. It reports what has been said, not what has fallen, and it hangs on a condition: if they turn away. A warning of this kind is spoken while the condition is still open. Those who hear it learn the cost of refusing before the cost is paid, and that is the only point at which such knowledge can still be used.",
+            "bn": "ব্যাখ্যাগুলো মিলিয়ে পড়লে শব্দটির দুই দিকই ধরা পড়ে: আগাম জানিয়ে দেওয়া, আর মনে ভয় জাগানো। আয়াত নিজে যে বিপদের সতর্কবাণী দেয়, তার সময় বা রূপ কিছুই বলে না। যা বলা হয়েছে তা জানায়, যা নেমে এসেছে তা নয়। আর পুরো কথাটা ঝুলে আছে এক শর্তের ওপর: তারা যদি মুখ ফেরায়। এমন সতর্কবাণী উচ্চারিত হয় শর্তটা খোলা থাকতেই। যে শোনে, সে দাম দেওয়ার আগেই দামটা জেনে যায়। আর এই জানা কাজে লাগানোর সময় কেবল তখনই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Counts as a Sa'iqa",
+          "bn": "সা'ইকা কাকে বলে"
+        },
+        "p": [
+          {
+            "en": "Sa'iqa is the word the verse turns on, and at-Tabari defines it by pointing back to an earlier place in his commentary. He had shown there, he says, that a sa'iqa is anything that ruins a thing and changes it from its form, kullu ma afsada sh-shay'a wa ghayyarahu 'an hay'atihi. Then he adds what was said about this place in particular: that it means a waqi'a, a striking blow, from Allah, and a punishment. He cites Qatada for it: I have warned you of the blow that struck 'Ad and Thamud, meaning a punishment like theirs.",
+            "bn": "আয়াতের কেন্দ্রে সা'ইকা শব্দটি। এর সংজ্ঞা দিতে তাবারী নিজের তাফসীরের আগের এক জায়গার দিকে ফিরিয়ে দেন। তিনি বলেন, সেখানে দেখানো হয়েছে, কোনো জিনিসকে যা নষ্ট করে দেয় আর তার আকৃতি বদলে ফেলে, তা-ই সা'ইকা: কুল্লু মা আফসাদাশ শাইআ ওয়া গাইয়ারাহু 'আন হাইআতিহি। তারপর বিশেষ করে এই জায়গা নিয়ে যা বলা হয়েছে তা যোগ করেন। এখানে এর মানে আল্লাহর পক্ষ থেকে এক আঘাত, ওয়াকী'আ, আর শাস্তি। এর পক্ষে তিনি কাতাদার কথা আনেন: 'আদ ও সামূদের ওপর যে আঘাত পড়েছিল, আমি তোমাদের তার ভয় দেখিয়েছি, অর্থাৎ তাদের শাস্তির মতো শাস্তি।"
+          },
+          {
+            "en": "Al-Baghawi gives the widest definition: the sa'iqa is al-muhlika min kulli shay', whatever destroys, of any kind. As-Sa'di describes it by what it does: a punishment that uproots you and sweeps you away, yasta'silukum wa yajtahukum. Al-Muyassar has the first of those verbs, a punishment that uproots you. Al-Qurtubi and al-Baghawi, as seen above, render it halak, destruction. None of these glosses ties the word to a single form of ruin. What they share is the outcome: a people brought to an end.",
+            "bn": "বাগাভীর সংজ্ঞা সবচেয়ে বিস্তৃত: সা'ইকা হলো আল-মুহলিকা মিন কুল্লি শাই, যা-ই ধ্বংস করে, তা যে ধরনেরই হোক। সা'দী একে চেনান এর কাজ দিয়ে: এমন শাস্তি যা তোমাদের সমূলে উপড়ে ফেলবে আর ভাসিয়ে নিয়ে যাবে, ইয়াসতা'সিলুকুম ওয়া ইয়াজতাহুকুম। মুয়াসসারে আছে প্রথম ক্রিয়াটি: এমন শাস্তি যা তোমাদের সমূলে উপড়ে ফেলবে। আর কুরতুবী ও বাগাভী, ওপরে যেমন দেখা গেল, একে বলেন হালাক, ধ্বংস। এর কোনো ব্যাখ্যাই শব্দটিকে ধ্বংসের কোনো নির্দিষ্ট রূপে বেঁধে দেয় না। সবার মিল ফলাফলে: গোটা এক জাতির শেষ হয়ে যাওয়া।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains the word's root in its next section, which covers 41:16 to 41:18. Sa'iqa, it says, originally means something that renders a person unconscious. That is why a thunderbolt is called sa'iqa, and so is an unforeseen calamity or disaster. It adds that the storm which entrapped 'Ad was also a sa'iqa. The English rendering thunderbolt therefore catches part of the word's range, not the whole of it, and the commentators' glosses keep that wider range in view.",
+            "bn": "শব্দটির মূল অর্থ মাআরিফুল কুরআন ব্যাখ্যা করে তার পরের অংশে, যেখানে ৪১:১৬ থেকে ৪১:১৮ আয়াতের আলোচনা। তার কথায়, সা'ইকার আসল মানে এমন কিছু যা মানুষকে বেহুঁশ করে দেয়। এ কারণেই বজ্রপাতকে সা'ইকা বলা হয়, আবার আকস্মিক বিপদ ও দুর্যোগকেও। সঙ্গে বলে, যে ঝড় 'আদ জাতিকে ঘিরে ধরেছিল, সেটাও ছিল সা'ইকা। তাই শুধু বজ্রপাত দিয়ে অনুবাদ করলে শব্দটির একটা অংশ ধরা পড়ে, পুরোটা নয়। তাফসীরকারদের ব্যাখ্যা সেই বড় পরিসরটা চোখের সামনে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Peoples Under One Word",
+          "bn": "এক শব্দে দুই জাতি"
+        },
+        "p": [
+          {
+            "en": "Why 'Ad and Thamud? As-Sa'di calls them simply the two well-known tribes, al-qabilatayn al-ma'rufatayn. The punishment swept them away and came down upon them, he writes, a grievous penalty, and that for their wrongdoing and their disbelief, bi-zulmihim wa kufrihim. Al-Muyassar gives the cause in other words: when they disbelieved in their Lord and disobeyed His messengers. Both place the cause in what the two peoples themselves did.",
+            "bn": "'আদ ও সামূদ কেন? সা'দী এদের পরিচয় দেন সাদামাটাভাবে: পরিচিত দুই গোত্র, আল-কাবীলাতাইন আল-মা'রূফাতাইন। তিনি লেখেন, শাস্তি তাদের ভাসিয়ে নিয়ে গিয়েছিল, তাদের ওপর নেমে এসেছিল কঠিন সাজা। আর তা হয়েছিল তাদের জুলুম ও কুফরের কারণে, বি-যুলমিহিম ওয়া কুফরিহিম। মুয়াসসার কারণটা বলে অন্য ভাষায়: যখন তারা তাদের রবকে অস্বীকার করেছিল আর তাঁর রসূলদের অমান্য করেছিল। দুটো ব্যাখ্যাই কারণ খোঁজে ওই দুই জাতির নিজেদের কাজে।"
+          },
+          {
+            "en": "The verse gives both peoples one word, yet the surah tells their ends in different terms. For 'Ad, 41:16 speaks of a screaming wind; for Thamud, 41:17 speaks of the sa'iqa of a humiliating punishment. Those verses have their own pages, and this verse only points ahead to them. Al-Qurtubi and al-Baghawi place the likeness, mithl, in the destruction itself: a destruction like theirs. Ibn Kathir widens the comparison beyond the two: and whoever resembled them and did as they did, man shakalahuma mimman fa'ala ka-fi'lihima.",
+            "bn": "আয়াত দুই জাতির জন্য একটাই শব্দ ব্যবহার করে, অথচ সূরা তাদের পরিণতি বলে ভিন্ন ভিন্ন ভাষায়। 'আদের বেলায় ৪১:১৬ আয়াত বলে প্রচণ্ড ঝঞ্ঝা বাতাসের কথা, আর সামূদের বেলায় ৪১:১৭ আয়াত বলে লাঞ্ছনাকর শাস্তির সা'ইকার কথা। ওই আয়াতগুলোর আলোচনা তাদের নিজেদের পাতায়, এ আয়াত কেবল সেদিকে ইঙ্গিত করে। কুরতুবী ও বাগাভী মিল, মিসল, খোঁজেন ধ্বংসের মধ্যেই: তাদের ধ্বংসের মতো ধ্বংস। ইবন কাসীর তুলনাটা দুই জাতির বাইরেও ছড়িয়ে দেন: আর তাদের মতো যারা ছিল, যারা তাদের মতো কাজ করেছে, মান শাকালাহুমা মিম্মান ফা'আলা কাফি'লিহিমা।"
+          },
+          {
+            "en": "Ibn Kathir, reading on into 41:14 in the English abridgement of his commentary, cites 46:21, where the brother of 'Ad, Hud (AS), warned his people at al-Ahqaf, and warners had passed before him and after him. Messengers run through the glosses on this verse too. Ibn Kathir speaks of the past nations who denied the messengers, al-mukadhdhibin bi-l-mursalin; al-Muyassar says 'Ad and Thamud disobeyed His messengers. The next verse, 41:14, takes up that thread with the messengers who came to those peoples, and this verse leaves it there.",
+            "bn": "ইংরেজিতে সংক্ষেপিত তাফসীরে ইবন কাসীর ৪১:১৪ আয়াতের আলোচনায় ৪৬:২১ আয়াত উল্লেখ করেন, যেখানে 'আদের ভাই হূদ (আঃ) আহকাফে তাঁর কওমকে সতর্ক করেছিলেন, আর তাঁর আগে ও পরে সতর্ককারীরা গত হয়েছিলেন। এ আয়াতের ব্যাখ্যাতেও রসূলদের কথা ঘুরে ঘুরে আসে। ইবন কাসীর বলেন রসূলদের মিথ্যা বলা অতীতের জাতিগুলোর কথা, আল-মুকাযযিবীনা বিল-মুরসালীন। মুয়াসসার বলে, 'আদ ও সামূদ আল্লাহর রসূলদের অমান্য করেছিল। পরের আয়াত, ৪১:১৪, সেই সূত্র ধরে তাদের কাছে আসা রসূলদের কথা বলে। এ আয়াত সেখানেই থামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Here First, Then on That Day",
+          "bn": "আগে দুনিয়ায়, পরে সেদিন"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an adds that the passage carries a second reminder. Besides the warning drawn from 'Ad and Thamud, the people of Makkah are also reminded that their punishment on the Day of Judgment will be much more severe, and that they will not be able to escape it, because even the organs of their bodies will testify against them. The surah does move that way. At 41:19 it turns to the Day when the enemies of Allah are gathered to the Fire, and 41:20 to 41:22 give the testimony of hearing, sight and skin.",
+            "bn": "মাআরিফুল কুরআন যোগ করে, এই অংশ আরেকটি কথাও মনে করিয়ে দেয়। 'আদ ও সামূদের দৃষ্টান্তে সতর্ক করার পাশাপাশি মক্কার লোকদের জানানো হয়েছে, কিয়ামতের দিন তাদের শাস্তি হবে আরও অনেক কঠিন। সেদিন তারা পালাতেও পারবে না, কারণ তাদের শরীরের অঙ্গগুলোই তাদের বিরুদ্ধে সাক্ষ্য দেবে। সূরাও সেদিকেই এগোয়। ৪১:১৯ আয়াতে আসে সেই দিনের কথা, যেদিন আল্লাহর দুশমনদের জাহান্নামের দিকে জড়ো করা হবে। আর ৪১:২০ থেকে ৪১:২২ আয়াতে আসে কান, চোখ ও চামড়ার সাক্ষ্য।"
+          },
+          {
+            "en": "So the warning in this verse points to what befell peoples within history, while the passage around it reaches past history. Verse 41:16 already sets the two side by side for 'Ad: the disgrace tasted in the life of this world, and the punishment of the Hereafter, more disgracing still. None of the commentaries fetched for this verse attaches a hadith to it or gives an occasion of revelation, and no narration is added here. The verse rests on the passage around it: the proofs before it, the account after it, and the Day beyond.",
+            "bn": "তাহলে এ আয়াতের সতর্কবাণী ইতিহাসের ভেতরে কয়েকটি জাতির ওপর যা ঘটেছে, সেদিকে ইঙ্গিত করে। আর চারপাশের অংশটি পৌঁছে যায় ইতিহাসের বাইরেও। ৪১:১৬ আয়াত 'আদের বেলায় এ দুটিকে আগেই পাশাপাশি রেখেছে: দুনিয়ার জীবনে লাঞ্ছনার স্বাদ, আর আখিরাতের শাস্তি, যা আরও বেশি লাঞ্ছনাকর। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয় না, নাযিলের কোনো প্রেক্ষাপটও বলে না। এখানেও তাই কোনো বর্ণনা যোগ করা হয়নি। আয়াতটি দাঁড়িয়ে আছে চারপাশের আয়াতগুলোর ওপর: আগের প্রমাণ, পরের বিবরণ, আর তারও পরে সেই দিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Warning in Its Setting",
+          "bn": "সতর্কবাণী তার নিজের প্রেক্ষাপটে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse addresses those in Makkah who turned away, whom the commentators call the idolaters, the deniers and the disbelievers of Quraysh, and it recalls two peoples of the past, 'Ad and Thamud. It licenses nothing against any living person or community. It gives no one the standing to name a present-day people as the next 'Ad or Thamud, or to call a storm, a quake or any disaster that strikes people today the sa'iqa of this verse. The warning was Allah's, delivered by His Messenger ﷺ, in its own setting.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি মক্কার সেই লোকদের উদ্দেশে, যারা মুখ ফিরিয়ে নিয়েছিল। তাফসীরকারেরা তাদের বলেন মুশরিক, মিথ্যারোপকারী, কুরাইশের কাফির। আর আয়াতটি মনে করিয়ে দেয় অতীতের দুই জাতি, 'আদ ও সামূদের কথা। আজ বেঁচে থাকা কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের কোনো জাতিকে নতুন 'আদ বা সামূদ বলার অধিকার এটা কাউকে দেয় না। আজ মানুষের ওপর আসা কোনো ঝড়, ভূমিকম্প বা দুর্যোগকে এ আয়াতের সা'ইকা বলে রায় দেওয়ারও না। সতর্কবাণী ছিল আল্লাহর, তাঁর রসূল ﷺ তা পৌঁছে দিয়েছিলেন, তার নিজের প্রেক্ষাপটে।"
+          },
+          {
+            "en": "What the verse leaves the reader is a lesson in order. The signs came first: the earth and its provision, the mountains, the sky that was smoke. The warning came after them, and it came as words, before anything fell. A reader can ask where he stands in relation to that order. Which signs has he been shown and walked past? Which reminders has he set aside because they asked too much of him? The question is for the self, not for anyone else, and it is best asked while a reminder is still only words.",
+            "bn": "আয়াতটি পাঠকের জন্য রেখে যায় ক্রমের এক শিক্ষা। আগে এসেছে নিদর্শন: যমীন আর তার খাদ্য, পাহাড়, ধোঁয়া হয়ে থাকা আকাশ। সতর্কবাণী এসেছে তার পরে, আর এসেছে কথা হয়ে, কিছু নেমে আসার আগে। নিজেকে জিজ্ঞেস করুন, এই ক্রমের কোথায় আপনি দাঁড়িয়ে। কোন কোন নিদর্শন আপনাকে দেখানো হয়েছে, আর আপনি পাশ কাটিয়ে চলে গেছেন? কোন কোন উপদেশ বেশি কিছু চায় বলে সরিয়ে রেখেছেন? প্রশ্নটা নিজের জন্য, অন্য কারও জন্য নয়। আর তা করার সবচেয়ে ভালো সময় তখনই, যখন উপদেশটা কেবল কথা হয়েই আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "41:15": {
     "sections": [
       {
