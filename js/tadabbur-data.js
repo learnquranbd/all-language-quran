@@ -48693,6 +48693,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Knowing that something cannot help you is not enough; let that knowledge decide what you serve, and turn your reason on your own habits before anyone else's.",
     "lessonBn": "কোনো কিছু যে আপনার কোনো উপকার করতে পারে না, শুধু তা জানাই যথেষ্ট নয়। সেই জানাকেই ঠিক করতে দিন আপনি কার পেছনে লাগবেন, আর বুদ্ধির আলো অন্যের আগে নিজের অভ্যাসের উপর ফেলুন।"
+  },
+  "21:76": {
+    "reflectionEn": "The verse gives Noah's call a single word and does not quote it. What it dwells on is the reply: We answered him, We saved him and his family, from the great distress. Behind that one word lay centuries of calling his people by night and by day, met mostly with denial and harm. Whether the distress means the flood itself or the long years of rejection before it, it was heavy and it was long. And the family saved with him were the ones who shared his faith. So I ask what I do with a hardship that drags on. Do I keep doing what is right and keep calling on my Lord, trusting that His answer has its time?",
+    "reflectionBn": "আয়াতটি নূহ (আঃ)-এর ডাককে একটিমাত্র শব্দে সেরে দেয়, ডাকের কথাগুলোও এখানে উদ্ধৃত করে না। আয়াতের মনোযোগ জবাবের দিকে: আমি সাড়া দিলাম, তাকে আর তার পরিবারকে মহাসংকট থেকে উদ্ধার করলাম। ওই এক শব্দের পেছনে আছে শত শত বছর। দিনে-রাতে তিনি কওমকে ডেকেছেন, বদলে পেয়েছেন বেশির ভাগ প্রত্যাখ্যান আর কষ্ট। সংকট মানে প্লাবন হোক, কিংবা তার আগের দীর্ঘ প্রত্যাখ্যানের বছরগুলো, তা ছিল ভারী, ছিল দীর্ঘ। আর যে পরিবার তাঁর সঙ্গে বাঁচল, তারা তাঁর ঈমানের শরিক। তাই নিজেকে জিজ্ঞেস করি, কোনো কষ্ট যখন টেনে লম্বা হয়, আমি কী করি? সঠিক কাজটা চালিয়ে যাই, রবকে ডাকতে থাকি, এই ভরসায় যে তাঁর জবাবের একটা সময় আছে?",
+    "pointsEn": [
+      "Is there a distress I have carried for so long that I no longer bring it to Allah at all?",
+      "Noah kept calling his people by night and by day; how quickly do I give up on inviting someone to what is good?",
+      "Am I helping the people of my own home toward the faith that made Noah's family his family on the day of rescue?",
+      "When I read of a people who were drowned, do I look first at other people's denials, or at my own?",
+      "After a prayer of mine is answered, do I stay close to the One who answered, or only enjoy the relief?"
+    ],
+    "pointsBn": [
+      "এমন কোনো কষ্ট কি আছে, যা এত দিন ধরে বয়ে বেড়াচ্ছি যে আল্লাহর কাছে তা নিয়ে যাওয়াই ছেড়ে দিয়েছি?",
+      "নূহ (আঃ) দিনে-রাতে কওমকে ডেকে গেছেন। কাউকে ভালোর দিকে ডাকতে গিয়ে আমি কত তাড়াতাড়ি হাল ছেড়ে দিই?",
+      "উদ্ধারের দিনে যে ঈমান নূহ (আঃ)-এর পরিবারকে সত্যিকারের পরিবার বানিয়েছিল, আমার নিজের ঘরের মানুষদের সেই ঈমানের দিকে কি আমি এগিয়ে দিচ্ছি?",
+      "ডুবে যাওয়া এক জাতির কথা পড়লে আমি কি আগে অন্যদের অস্বীকার খুঁজি, নাকি নিজেরটা?",
+      "কোনো দোয়া কবুল হওয়ার পর আমি কি যিনি কবুল করলেন তাঁর কাছাকাছি থাকি, নাকি শুধু স্বস্তিটুকু উপভোগ করি?"
+    ],
+    "lessonEn": "However long a hardship runs, keep calling on Allah and keep doing what is right; He answers, and saves with you those who share your faith.",
+    "lessonBn": "কষ্ট যত দীর্ঘই হোক, আল্লাহকে ডাকতে থাকুন আর সঠিক কাজটা করে যান। তিনি সাড়া দেন, আর আপনার সঙ্গে তাদেরও বাঁচান যারা আপনার ঈমানের শরিক।"
   }
 };
 

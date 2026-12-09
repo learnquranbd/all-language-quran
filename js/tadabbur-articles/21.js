@@ -5427,6 +5427,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:76": {
+    "sections": [
+      {
+        "h": {
+          "en": "Remember Nuh Too",
+          "bn": "নূহকেও স্মরণ করুন"
+        },
+        "p": [
+          {
+            "en": "Wa-Nuhan idh nada min qablu: and Nuh, when he called before. The verse opens with a name and no verb in front of it, and the commentators supply the missing command. At-Tabari reads it as: and remember, O Muhammad, Nuh. Al-Muyassar addresses the same command to the Messenger, and al-Qurtubi gives it as: and remember Nuh. The name is set down as the next entry in a roll the surah has been building, and the listener is told to bring it to mind, not simply to hear it.",
+            "bn": "ওয়া নূহান ইয নাদা মিন কাবলু: আর নূহ, যখন তিনি আগে ডেকেছিলেন। আয়াতের শুরুতে শুধু একটি নাম, তার আগে কোনো ক্রিয়া নেই। বাদ পড়া আদেশটুকু তাফসীরকারেরা জুড়ে দেন। তাবারীর পাঠে: হে মুহাম্মাদ, নূহকে স্মরণ করুন। মুয়াসসারও একই আদেশ রাসূলকে উদ্দেশ করে বলে, আর কুরতুবী লেখেন: নূহকে স্মরণ করুন। সূরাটি নবীদের যে তালিকা গড়ে তুলছে, তাতে এ নাম পরের ঘর। শ্রোতাকে বলা হচ্ছে শুধু শুনতে নয়, মনে জাগিয়ে রাখতে।"
+          },
+          {
+            "en": "As-Sa'di adds the tone in which that remembering is meant. He paraphrases: and remember Our servant and Our messenger Nuh, peace be upon him, praising him and commending him. The command is not to recall a date in history but to speak well of a man. The roll this verse belongs to began with the account of Ibrahim (AS) at 21:51 and moved through Lut (AS) in 21:74 and 21:75. After Nuh comes the judgement of Dawud and Sulayman (AS) in 21:78, which has its own article.",
+            "bn": "সা'দী জানিয়ে দেন, এ স্মরণ কোন সুরে। তাঁর ব্যাখ্যায়: আমার বান্দা ও আমার রাসূল নূহ (আঃ)-কে স্মরণ করুন, তাঁর প্রশংসা আর গুণগান করে। তাহলে আদেশটা ইতিহাসের কোনো তারিখ মনে করার নয়, একজন মানুষের ভালো কথা বলার। এ আয়াত যে তালিকার অংশ, তা শুরু হয়েছে ২১:৫১ আয়াতে ইবরাহীম (আঃ)-এর বৃত্তান্ত দিয়ে, তারপর ২১:৭৪ ও ২১:৭৫ আয়াতে লূত (আঃ)। নূহের পরে আসে ২১:৭৮ আয়াতে দাঊদ ও সুলায়মান (আঃ)-এর বিচার, যার আলাদা প্রবন্ধ আছে।"
+          },
+          {
+            "en": "The shape of the verse is worth seeing before its details. Nuh does a single thing: he calls. Every verb after that belongs to Allah. Fa-stajabna lahu, so We answered him; fa-najjaynahu wa-ahlahu, so We saved him and his family; min al-karbi al-'azim, from the great distress. The next verse, 21:77, carries the story on to the people who denied and their drowning. The same pairing of a call with fa-stajabna lahu returns later in the surah for Ayyub, Yunus and Zakariyya, at 21:84, 21:88 and 21:90.",
+            "bn": "খুঁটিনাটিতে যাওয়ার আগে আয়াতের গড়নটা দেখে নেওয়া ভালো। নূহ (আঃ) করেন কেবল একটি কাজ: ডাকেন। এরপর প্রতিটি ক্রিয়ার কর্তা আল্লাহ। ফাসতাজাবনা লাহু, তখন আমি তার ডাকে সাড়া দিলাম। ফানাজ্জাইনাহু ওয়া আহলাহু, তাকে ও তার পরিবারকে উদ্ধার করলাম। মিনাল কারবিল আযীম, মহাসংকট থেকে। পরের আয়াত ২১:৭৭ কাহিনিকে নিয়ে যায় অস্বীকারকারী কওম আর তাদের ডুবে যাওয়ার দিকে। ডাক আর তার জবাবে ফাসতাজাবনা লাহু, এই জোড়া সূরার পরের অংশে আবার আসে আইয়ুব, ইউনুস ও যাকারিয়া (আঃ)-এর বেলায়, ২১:৮৪, ২১:৮৮ ও ২১:৯০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Whom, Exactly",
+          "bn": "কার আগে, সেই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Min qablu, before, is left open in the Arabic: the verse does not say before what. Three of the commentaries close it the same way. Al-Qurtubi and al-Baghawi each write: before Ibrahim and Lut. Ma'arif al-Qur'an spells it out as before the time of Ibrahim and Lut, whose account has just preceded in the previous verses. On this reading the phrase looks back along the roll itself. The two prophets whose stories were told first lived later, and Nuh's call came before both of them.",
+            "bn": "মিন কাবলু, অর্থাৎ আগে। কিসের আগে, আরবিতে তা খোলা রাখা হয়েছে। তিনটি তাফসীর ফাঁকটা একইভাবে পূরণ করে। কুরতুবী আর বাগাভী দুজনেই লেখেন: ইবরাহীম ও লূতের আগে। মাআরিফুল কুরআন আরেকটু খুলে বলে, ইবরাহীম ও লূত (আঃ)-এর যুগের আগে, যাঁদের বৃত্তান্ত ঠিক আগের আয়াতগুলোতে এসেছে। এ পাঠে শব্দটি তালিকার ভেতরেই পেছনে তাকায়। যে দুই নবীর কাহিনি আগে বলা হলো, তাঁরা এসেছেন পরে। নূহ (আঃ)-এর ডাক ছিল তাঁদের দুজনেরই আগে।"
+          },
+          {
+            "en": "At-Tabari and al-Muyassar widen the frame. At-Tabari's paraphrase is: remember, O Muhammad, Nuh when he called his Lord before you, and before Ibrahim and Lut. Al-Muyassar has the same two layers: before you, and before Ibrahim and Lut. There is no conflict between the readings, since whatever came before Ibrahim also came before the Prophet ﷺ. The addition turns the phrase toward the one being addressed. What follows is an old story, older than the prophets just named, and it is being told to him.",
+            "bn": "তাবারী আর মুয়াসসার ফ্রেমটা আরও বড় করেন। তাবারীর ব্যাখ্যা: হে মুহাম্মাদ, নূহকে স্মরণ করুন, যখন তিনি আপনার আগে, আর ইবরাহীম ও লূতেরও আগে, তাঁর রবকে ডেকেছিলেন। মুয়াসসারেও একই দুই স্তর: আপনার আগে, আর ইবরাহীম ও লূতের আগে। দুই পাঠে কোনো বিরোধ নেই। যা ইবরাহীম (আঃ)-এর আগের, তা নবী ﷺ-এরও আগের। বাড়তি কথাটুকু শব্দটিকে ঘুরিয়ে দেয় যাঁকে সম্বোধন করা হচ্ছে তাঁর দিকে। সামনে যা আসছে তা পুরোনো কাহিনি, এইমাত্র বলা নবীদের চেয়েও পুরোনো, আর তা শোনানো হচ্ছে তাঁকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Call Without Its Words",
+          "bn": "যে ডাকের ভাষা এখানে নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both gloss nada with one word: da'a, he supplicated. What the verse leaves out is the supplication itself. Its neighbours in the surah quote their prophets: Ayyub's words stand in 21:83, Yunus's in 21:87, Zakariyya's in 21:89. Here there is only the verb, followed at once by the answer. So the commentators reach into other surahs to give the call its words, and on this verse they reach for two passages, one from Surah Nuh and one from Surah al-Qamar.",
+            "bn": "কুরতুবী আর বাগাভী দুজনেই নাদা শব্দের অর্থ দেন এক কথায়: দাআ, অর্থাৎ তিনি দোয়া করলেন। আয়াত যা বাদ রাখে, তা হলো দোয়াটা নিজেই। সূরায় পাশের আয়াতগুলো নবীদের কথা উদ্ধৃত করে। আইয়ুব (আঃ)-এর কথা আছে ২১:৮৩ আয়াতে, ইউনুস (আঃ)-এর ২১:৮৭ আয়াতে, যাকারিয়া (আঃ)-এর ২১:৮৯ আয়াতে। এখানে শুধু ক্রিয়াটা, আর সঙ্গে সঙ্গেই জবাব। তাই ডাকের ভাষা খুঁজতে তাফসীরকারেরা অন্য সূরায় যান। এ আয়াতে তাঁরা হাত বাড়ান দুটি জায়গায়, একটি সূরা নূহে, অন্যটি সূরা কামারে।"
+          },
+          {
+            "en": "At-Tabari describes the call as a request that Allah destroy his people, who had denied Allah's threatened punishment and denied Nuh in the truth he brought from his Lord, and he quotes 71:26: my Lord, do not leave upon the earth any dweller from the disbelievers. As-Sa'di quotes 71:26 and 71:27 together. Al-Qurtubi quotes 71:26 and adds that when they denied him he said, I am overcome, so help (54:10). Ibn Kathir and Ma'arif al-Qur'an likewise give both 54:10 and 71:26.",
+            "bn": "তাবারীর বর্ণনায় এ ডাক ছিল কওমকে ধ্বংস করে দেওয়ার আবেদন। তারা আল্লাহর ঘোষিত শাস্তিকে মিথ্যা বলেছিল, আর রবের কাছ থেকে নূহ (আঃ) যে সত্য এনেছিলেন তাতেও তাঁকে মিথ্যাবাদী বলেছিল। তাবারী উদ্ধৃত করেন ৭১:২৬: হে আমার রব, পৃথিবীতে কাফিরদের একজন বাসিন্দাকেও ছেড়ে দেবেন না। সা'দী ৭১:২৬ ও ৭১:২৭ একসঙ্গে আনেন। কুরতুবী ৭১:২৬ উদ্ধৃত করে যোগ করেন, তারা যখন তাঁকে অস্বীকার করল, তিনি বললেন: আমি পরাভূত, অতএব আপনি সাহায্য করুন (৫৪:১০)। ইবন কাসীর আর মাআরিফুল কুরআনও ৫৪:১০ ও ৭১:২৬ দুটোই আনেন।"
+          },
+          {
+            "en": "On this verse, then, the commentaries do not split over which prayer is meant. Some give one passage, some give both, and none sets one against the other. The article on 37:75, where a parallel verse names Nuh's call, takes up the question of which prayer is meant. Al-Muyassar and al-Baghawi supply no words at all and let the verse's silence stand. None of the commentaries gathered for this verse attaches a hadith to it, and this article adds none.",
+            "bn": "তাহলে এ আয়াতে কোন দোয়া উদ্দেশ্য, তা নিয়ে তাফসীরগুলো ভাগ হয় না। কেউ একটি জায়গা আনেন, কেউ দুটোই। কেউ একটিকে অন্যটির বিপরীতে দাঁড় করান না। কোন দোয়া উদ্দেশ্য, সে প্রশ্ন নিয়ে আলোচনা আছে ৩৭:৭৫-এর প্রবন্ধে, যেখানে আরেক আয়াতে নূহ (আঃ)-এর ডাকের উল্লেখ আছে। মুয়াসসার আর বাগাভী কোনো ভাষাই জুড়ে দেন না, আয়াতের নীরবতাকে নীরবই থাকতে দেন। এ আয়াতের জন্য সংগৃহীত তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, এ প্রবন্ধও করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nine and a Half Centuries",
+          "bn": "সাড়ে নয়শো বছরের ডাক"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di places the prayer at the end of a very long road. Nuh remained among his people a thousand years less fifty, the span also named in 29:14, calling them to the worship of Allah and forbidding them to associate partners with Him. He began and began again, calling them secretly and openly, by night and by day. Only when he saw that admonition did them no good and warning did not move them did he call on his Lord with the words of Surah Nuh.",
+            "bn": "সা'দী দোয়াটিকে রাখেন অনেক দীর্ঘ এক পথের শেষ মাথায়। নূহ (আঃ) কওমের মাঝে ছিলেন পঞ্চাশ কম এক হাজার বছর, অর্থাৎ ৯৫০ বছর, যে সময়ের কথা ২৯:১৪ আয়াতেও আছে। তিনি তাদের ডেকেছেন আল্লাহর ইবাদতের দিকে, নিষেধ করেছেন তাঁর সঙ্গে শিরক করতে। বারবার শুরু করেছেন, আবার নতুন করে বলেছেন। গোপনে ডেকেছেন, প্রকাশ্যে ডেকেছেন, রাতে ডেকেছেন, দিনে ডেকেছেন। যখন দেখলেন উপদেশে তাদের কোনো উপকার হয় না, সতর্কবাণী তাদের নাড়া দেয় না, কেবল তখনই সূরা নূহের ভাষায় রবকে ডাকলেন।"
+          },
+          {
+            "en": "Ibn Kathir fills in what those years held. He stayed among them calling to Allah, and only a few believed. His people set out to harm him, and they urged each other, century after century and generation after generation, to oppose him. Ma'arif al-Qur'an puts the turn simply: when his people did not listen to him at all, he prayed. The length of that stay has its own article under 29:14, and the point here is only how much stood behind the single verb nada.",
+            "bn": "সেই বছরগুলোতে কী ঘটেছিল, ইবন কাসীর তা খুলে বলেন। তিনি তাদের মাঝে থেকে আল্লাহর দিকে ডেকেছেন, অথচ ঈমান এনেছে অল্প কজন। কওম তাঁকে কষ্ট দিতে উঠেপড়ে লেগেছিল। যুগের পর যুগ, প্রজন্মের পর প্রজন্ম, তারা একে অপরকে তাঁর বিরোধিতা করার উপদেশ দিয়ে গেছে। মাআরিফুল কুরআন মোড়টা সহজ করে বলে: কওম যখন তাঁর কথা একেবারেই শুনল না, তখন তিনি দোয়া করলেন। এত দীর্ঘ অবস্থানের আলোচনা ২৯:১৪-এর আলাদা প্রবন্ধে আছে। এখানে কথা কেবল এটুকু: নাদা, এই এক ক্রিয়ার পেছনে কতখানি জমে ছিল।"
+          },
+          {
+            "en": "The commentators quote 71:26 and 54:10 to name the call, and they leave it there. None of them presents it as a pattern for anyone else, and this article does not either. What the verse reports is a prophet's prayer, made after 950 years of patient calling, and answered by Allah. A reader who is mocked or opposed today has not been given that place. The verse offers no warrant for calling down ruin on people one disagrees with, however hard they are to bear.",
+            "bn": "তাফসীরকারেরা ৭১:২৬ আর ৫৪:১০ উদ্ধৃত করেন ডাকটিকে চেনানোর জন্য, এর বেশি কিছু নয়। তাঁদের কেউই একে অন্যদের জন্য অনুসরণের নমুনা বানাননি, এ প্রবন্ধও বানায় না। আয়াত জানাচ্ছে একজন নবীর দোয়ার কথা, যা এসেছে ৯৫০ বছর ধৈর্য ধরে ডাকার পর, আর আল্লাহ তা কবুল করেছেন। আজ যে পাঠক বিদ্রূপ বা বিরোধিতার মুখে, তিনি সেই অবস্থানে নেই। যাদের সঙ্গে মতের অমিল, তাদের যত কষ্টকরই মনে হোক, তাদের ধ্বংস চেয়ে বদদোয়া করার কোনো সনদ এ আয়াত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grief at Its Heaviest",
+          "bn": "দুঃখের সবচেয়ে ভারী রূপ"
+        },
+        "p": [
+          {
+            "en": "Four of the commentaries pause on the word karb, and they agree on its sense. At-Tabari defines it as shiddat al-ghamm, the severity of grief, and gives a line of ordinary usage: this matter has distressed me, karabani, and it keeps distressing me. Al-Qurtubi calls it al-ghamm al-shadid, severe grief, and al-Baghawi ashadd al-ghamm, the most severe grief. Al-Muyassar renders the whole phrase with al-Qurtubi's two words. Karb, on all four accounts, is already the far end of sorrow before any adjective is added.",
+            "bn": "চারটি তাফসীর কারব শব্দে এসে থামে, আর অর্থ নিয়ে তারা একমত। তাবারী এর সংজ্ঞা দেন শিদ্দাতুল গাম্ম, দুঃখের তীব্রতা। সঙ্গে দেন রোজকার আরবি ব্যবহারের একটি নমুনা: কারাবানী, এই ব্যাপারটা আমাকে কষ্টে ফেলেছে, এখনো ফেলছে। কুরতুবী বলেন আল-গাম্মুশ শাদীদ, কঠিন দুঃখ। বাগাভী বলেন আশাদ্দুল গাম্ম, সবচেয়ে কঠিন দুঃখ। মুয়াসসার পুরো কথাটা প্রকাশ করে কুরতুবীর ওই দুই শব্দেই। চারজনের হিসাবেই কারব নিজেই দুঃখের শেষ সীমা, বিশেষণ যোগ হওয়ার আগেই।"
+          },
+          {
+            "en": "Then the verse adds al-'azim, great. Almost the same phrase, najjaynahu wa-ahlahu min al-karbi al-'azim, stands again in 37:76, opening there with wa where this verse has fa, and Nuh's call in 37:75 is likewise followed by his rescue. And the word the commentators use to explain karb here, ghamm, is the word the surah itself uses later for what Yunus was saved from in 21:88. Grief is named differently in different places, but the one who lifts it is the same in each.",
+            "bn": "তারপর আয়াত যোগ করে আল-আযীম, মহা। প্রায় হুবহু এই কথা, নাজ্জাইনাহু ওয়া আহলাহু মিনাল কারবিল আযীম, আবার আছে ৩৭:৭৬ আয়াতে। পার্থক্য শুধু শুরুর অব্যয়ে, এখানে ফা, সেখানে ওয়া। সেখানেও ৩৭:৭৫ আয়াতে নূহ (আঃ)-এর ডাকের পরই আসে তাঁর উদ্ধার। আরেকটি মিলও চোখে পড়ে। এখানে কারব বোঝাতে তাফসীরকারেরা যে শব্দ ব্যবহার করেন, সেই গাম্ম শব্দই সূরা নিজে একটু পরে ব্যবহার করে ২১:৮৮ আয়াতে, ইউনুস (আঃ) যা থেকে উদ্ধার পেলেন তার নাম হিসেবে। দুঃখের নাম জায়গাভেদে বদলায়, কিন্তু যিনি তা সরিয়ে দেন, তিনি সবখানে একই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Flood, Denial, or Both",
+          "bn": "প্লাবন, প্রত্যাখ্যান, না দুটোই"
+        },
+        "p": [
+          {
+            "en": "What the great distress was, the commentators do not settle in one way. At-Tabari is specific: the great distress is the punishment that came down on those who denied, the flood and the drowning. Al-Qurtubi says the same in two words: from the drowning. On this reading the rescue named in the verse is the rescue from the water, the moment when everything around the ship was lost and those inside it were kept. The distress belongs to the day of the flood.",
+            "bn": "মহাসংকট বলতে কী বোঝায়, তাফসীরকারেরা তা একভাবে মীমাংসা করেন না। তাবারী নির্দিষ্ট করে বলেন: মহাসংকট মানে সেই আযাব, যা মিথ্যাবাদীদের উপর নেমে এসেছিল, অর্থাৎ প্লাবন আর ডুবে মরা। কুরতুবী একই কথা বলেন দুই শব্দে: ডুবে যাওয়া থেকে। এ পাঠে আয়াতের উদ্ধার মানে পানি থেকে উদ্ধার। নৌকার চারপাশে সব হারিয়ে গেল, আর যারা ভেতরে ছিল তারা রক্ষা পেল। সংকটটা প্লাবনের দিনের।"
+          },
+          {
+            "en": "Ibn Kathir reads it differently: from hardship, denial and harm, because Nuh remained among them for 950 years calling them to Allah while they plotted against him. Here the distress is what Nuh lived through before the flood ever came. Al-Baghawi reports from Ibn Abbas (RA) a reading that holds both: from the drowning and from his people's denial. He then adds a reason, under the words it is said: Nuh was the longest-lived of the prophets and the most severely tried.",
+            "bn": "ইবন কাসীরের পাঠ ভিন্ন: কষ্ট, মিথ্যারোপ আর নির্যাতন থেকে উদ্ধার, কারণ নূহ (আঃ) ৯৫০ বছর তাদের মাঝে থেকে আল্লাহর দিকে ডেকেছেন, আর তারা তাঁর বিরুদ্ধে চক্রান্ত করেছে। এখানে সংকট মানে প্লাবন আসার আগেই নূহ (আঃ) যা সয়েছেন। বাগাভী ইবন আব্বাস (রাঃ) থেকে এমন এক পাঠ আনেন, যাতে দুটোই আছে: ডুবে যাওয়া থেকে, আর কওমের মিথ্যারোপ থেকে। এরপর 'বলা হয়' কথাটি জুড়ে তিনি একটি কারণ আনেন: নবীদের মধ্যে নূহ (আঃ)-এর আয়ু ছিল সবচেয়ে দীর্ঘ, আর পরীক্ষাও সবচেয়ে কঠিন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets the two side by side and leaves them there: the terrible agony refers either to the drowning in the deluge that annihilated the entire people, or to the torture that Nuh and his followers suffered at the hands of those people. As-Sa'di does not gloss the word at all, but tells the outcome: Allah drowned them and saved Nuh, his family and the believers with him. The sources keep the question open, and so does this article. On every reading, the distress was real and the rescue was Allah's.",
+            "bn": "মাআরিফুল কুরআন দুটি অর্থ পাশাপাশি রেখে সেখানেই থামে: ভয়াবহ কষ্ট বলতে হয় সেই প্লাবনের ডুবে যাওয়া, যা গোটা জাতিকে নিশ্চিহ্ন করেছিল, নয়তো সেই নির্যাতন, যা নূহ (আঃ) ও তাঁর অনুসারীরা ওই লোকদের হাতে সয়েছিলেন। সা'দী শব্দটির আলাদা ব্যাখ্যা দেন না, শুধু পরিণতি জানান: আল্লাহ তাদের ডুবিয়ে দিলেন, আর নূহ (আঃ), তাঁর পরিবার ও সঙ্গী মুমিনদের বাঁচালেন। উৎসগুলো প্রশ্নটা খোলা রাখে, এ প্রবন্ধও খোলা রাখে। যে পাঠই ধরুন, সংকট ছিল সত্যি, আর উদ্ধার ছিল আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Family Defined by Faith",
+          "bn": "ঈমানের সূত্রে পরিবার"
+        },
+        "p": [
+          {
+            "en": "Wa-ahlahu, and his family, is read by the commentators in a particular way. At-Tabari says it means the people of faith among his children, together with their wives. Al-Qurtubi gives it as the believers among them, and al-Muyassar as his family who believed in him. As-Sa'di widens it: Nuh, his family and those of the believers who were with him in the laden ship, and Allah made his offspring the ones who remained, in words close to 37:77. On every account, belief is what marks out the household that was saved.",
+            "bn": "ওয়া আহলাহু, আর তার পরিবার। তাফসীরকারেরা এর একটি নির্দিষ্ট অর্থ করেন। তাবারী বলেন, এর মানে তাঁর সন্তানদের মধ্যে যারা ঈমানদার, আর তাদের স্ত্রীরা। কুরতুবীর ভাষায় তাদের মধ্যকার মুমিনরা, আর মুয়াসসারের ভাষায় তাঁর পরিবারের যারা তাঁর উপর ঈমান এনেছিল। সা'দী পরিধি আরও বাড়ান: নূহ (আঃ), তাঁর পরিবার, আর বোঝাই নৌকায় তাঁর সঙ্গী মুমিনরা। আল্লাহ তাঁর বংশধরদেরই টিকিয়ে রাখলেন, যে কথা ৩৭:৭৭ আয়াতের ভাষার খুব কাছাকাছি। সব ব্যাখ্যাতেই উদ্ধার পাওয়া ঘরটিকে চিহ্নিত করে ঈমান।"
+          },
+          {
+            "en": "Ibn Kathir explains the word through another verse. His family here means those who believed with him, as Allah says in 11:40: and your family, except the one against whom the word has already gone forth, and those who have believed; and none had believed with him except a few. The household is defined by an exception inside it. That exception, and the son it concerns, are taken up in the articles on 11:40 and 11:42, and this verse does not reopen them. Here the word is simply the believers who were kept.",
+            "bn": "ইবন কাসীর শব্দটি বোঝান আরেকটি আয়াত দিয়ে। এখানে তাঁর পরিবার মানে যারা তাঁর সঙ্গে ঈমান এনেছিল, যেমন আল্লাহ ১১:৪০ আয়াতে বলেন: আর তোমার পরিবারকে, তবে যার ব্যাপারে আগেই কথা স্থির হয়ে গেছে সে ছাড়া, আর যারা ঈমান এনেছে তাদের। আর তাঁর সঙ্গে ঈমান এনেছিল অল্প কজনই। তাহলে পরিবারের সংজ্ঞায় ভেতরেই একটা ব্যতিক্রম আছে। সেই ব্যতিক্রম আর যে ছেলেকে নিয়ে তা, সে আলোচনা আছে ১১:৪০ ও ১১:৪২-এর প্রবন্ধে। এ আয়াত তা আবার খোলে না। এখানে শব্দটি শুধু সেই মুমিনদের কথা, যাদের রক্ষা করা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer, Not a Precedent",
+          "bn": "জবাব, নজির নয়"
+        },
+        "p": [
+          {
+            "en": "The next verse, 21:77, tells what became of the rest: they were a people of evil, so We drowned them all. Ibn Kathir notes that not one of them was left on the face of the earth, as their prophet had prayed, and as-Sa'di that Allah left none of them. This needs saying plainly. The verses describe what they describe, a people of one age who denied their prophet for centuries and were judged by Allah. They license nothing against any living person or community, and no reader may hand that verdict to anyone today.",
+            "bn": "পরের আয়াত ২১:৭৭ জানায় বাকিদের কী হলো: তারা ছিল এক মন্দ সম্প্রদায়, তাই আমি তাদের সবাইকে ডুবিয়ে দিলাম। ইবন কাসীর লেখেন, তাদের নবী যেমন দোয়া করেছিলেন, পৃথিবীর বুকে তাদের একজনও আর রইল না। সা'দী বলেন, আল্লাহ তাদের কাউকেই বাকি রাখলেন না। কথাটা সোজাসুজি বলা দরকার। আয়াতগুলো যা বর্ণনা করে, কেবল তাই বর্ণনা করে: এক যুগের এক জাতি, যারা শতাব্দীর পর শতাব্দী নিজেদের নবীকে অস্বীকার করেছিল, আর আল্লাহ তাদের বিচার করেছেন। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। সেই রায় আজ কারও গায়ে চাপানোর অধিকার কোনো পাঠকের নেই।"
+          },
+          {
+            "en": "What a reader can carry away is the order of the verse. A servant calls; his Lord answers; the answer takes the form of rescue, and the rescue reaches those who shared his faith. Nuh's call came only after a lifetime of patient work, and the verse spends almost nothing on the call and everything on the reply. Later in the surah the pattern is made general: and thus do We save the believers (21:88). Whatever grief a believer is carrying, the address for it is the same.",
+            "bn": "পাঠক যা সঙ্গে নিয়ে যেতে পারেন, তা আয়াতের ক্রম। বান্দা ডাকে, রব সাড়া দেন। সেই সাড়া আসে উদ্ধার হয়ে, আর উদ্ধার পৌঁছায় তাদের কাছে, যারা তার ঈমানের শরিক। নূহ (আঃ)-এর ডাক এসেছিল সারা জীবনের ধৈর্যশীল মেহনতের পর। অথচ আয়াত ডাকের জন্য প্রায় কিছুই খরচ করে না, সবটুকু রাখে জবাবের জন্য। সূরার পরের অংশে এ ধারাকে সবার জন্য খুলে দেওয়া হয়েছে: আর এভাবেই আমি মুমিনদের উদ্ধার করি (২১:৮৮)। মুমিন যে দুঃখই বয়ে বেড়ান, তা নিয়ে যাওয়ার ঠিকানা একটাই।"
+          }
+        ]
+      }
+    ]
+  },
   "21:78": {
     "sections": [
       {
